@@ -21,6 +21,9 @@ source_papers:
   - wiki/digital-workflow/ramos-morro-2026-patient-perception-reliability-reproducibility-chairside.md
   - wiki/digital-workflow/borbola-2024-virtual-fit-complete-arch-ios-accuracy.md
   - wiki/digital-workflow/mayer-2025-edentulous-span-ios-accuracy.md
+  - wiki/digital-workflow/guimaraes-2025-full-arch-implant-ios-accuracy.md
+  - wiki/inlay/park-2023-primescan-inlay-preparation-accuracy.md
+  - wiki/inlay/kwon-2024-adjacent-material-primescan-accuracy.md
 tags: [primescan, primescan-2, ios, intraoral-scanner, accuracy, trueness, precision, digital-workflow, cerec, dentsply-sirona, clinical-decision]
 ---
 
@@ -36,6 +39,9 @@ tags: [primescan, primescan-2, ios, intraoral-scanner, accuracy, trueness, preci
 > - **고정식 교정 장치 환경**: schlenz-2022에서 최속 스캔(92–115 s), 전통 알지네이트 대비 정확도 우위.
 > - **임상 의사결정 분기**: ① 단순 단일치 왕관 → 프라임스캔 우선 선택 ② 전부 비니어 구개측 준비 → TRIOS 계열 고려 ③ 포스트 준비 → 프라임스캔 가능(**8 mm 이하**; 10 mm 이상 주의) ④ 완전궁(유치열) → 프라임스캔 2위(42 µm, borbola-2024); EmeraldS·Mediti700도 동등 ⑤ **무치악 경간 길이 증가 → TRIOS 3 유리** (mayer-2025: R²=0.892 프라임스캔 더 민감); 완전 무치악 → SPG 우선.
 > - **완전궁 7-way 비교(가상적합법, borbola-2024)**: 프라임스캔 변연 간격 2위(42 µm); MAE 정밀도 2그룹; EmeraldS·Mediti700이 新 경쟁자로 등장 — 단일 IOS에 의존 말 것.
+> - **전악 임플란트 각도 정확도 최우수(guimaraes-2025)**: 6-implant 모델에서 프라임스캔 각도 편차 0.35° 1위; 3D 위치 정확도는 Medit i900 우위(35.25 µm) — 지표에 따라 선호 기기 달라짐. 수평형 스캔바디가 각도 오차 감소.
+> - **인레이 준비 형태(park-2023)**: 넓고-깊은 준비(2×2.5 mm)에서 trueness 최우수; 임상 팁 — 프라임스캔 인레이 스캔 시 협측 근심 상자를 최대한 넓고 깊게.
+> - **인레이 인접 재료(kwon-2024)**: 지르코니아 인접 크라운 → 프라임스캔 trueness 최악; 금 인접 → 최우수; 프라임스캔 CEREC 3종 중 precision 1위. 지르코니아 인접 케이스에서는 시적(try-in) 단계 주의.
 > - **인레이·온레이 디지털 인상**: 프라임스캔 인레이 진도성 **12.29 µm** — 비교 IOS 중 최우수(revilla-leon-2025 SR+MA). 디지털·전통 인상 간 변연 불일치 유의차 없음; 비니어는 근거 불충분.
 > - **근관치료 접근와 스캔(신규)**: 프라임스캔으로 근관구 위치·개수 판독 가능(현미경·CBCT 동등); 접근와 결함 87.5% 진단 정확도; 석회화 근관구에서는 중등도(79.2%) — 그 경우 CBCT 보완 필요(grazziotin-2026).
 > - **환자 경험**: IOS는 전통 인상 대비 의자옆시간(chair-side time) 대폭 단축(12 vs 75.5 min; ramos-morro-2026), 환자 편의 개선 — 프라임스캔은 이 편익에서 타 IOS와 동등.
@@ -78,6 +84,9 @@ For the majority of single- and multi-unit restorative scenarios, Primescan deli
 | [[digital-workflow/grazziotin-2026-primescan-accuracy-endodontic-access]] | In vitro | 24 molars | Endodontic access opening | Orifice location accurate vs microscope & CBCT; defect detection 87.5%; calcified orifice 79.2% (moderate) | in-vitro |
 | [[digital-workflow/borbola-2024-virtual-fit-complete-arch-ios-accuracy]] | In vitro | 4 arches × 7 IOS | Complete arch (virtual-fit) | Primescan marginal gap **42 µm** (2nd best, same subset as Mediti700); MAE precision 2nd subset (behind Trios5/Mediti700/EmeraldS) | in-vitro |
 | [[digital-workflow/mayer-2025-edentulous-span-ios-accuracy]] | In vitro | 240 scans | Complete arch with edentulous spans | TRIOS 3 RMS **0.296 mm** vs Primescan **0.338 mm**; Primescan span-length dependence R²=0.892 vs TRIOS 3 R²=0.674 | in-vitro |
+| [[digital-workflow/guimaraes-2025-full-arch-implant-ios-accuracy]] | In vitro | 6-implant maxilla | Full-arch implant (6 IOS, 2 scanbody types) | Primescan best angular deviation trueness (**0.35°**); i900 best 3D positional trueness (35.25 µm); SBH scanbody reduces angular error | in-vitro |
+| [[inlay/park-2023-primescan-inlay-preparation-accuracy]] | In vitro | 4 prep designs | Inlay prep geometry (Primescan AC) | Wide-deep (2×2.5 mm) best trueness; both depth and width independently affect trueness | in-vitro |
+| [[inlay/kwon-2024-adjacent-material-primescan-accuracy]] | In vitro | 3 materials × 3 scanners | Inlay + adjacent material | Zirconia adjacent → worst trueness; gold → best; Primescan best CEREC precision; Bluecam with powder ≈ Primescan trueness | in-vitro |
 
 ---
 
@@ -105,10 +114,12 @@ For the majority of single- and multi-unit restorative scenarios, Primescan deli
 - **Caveat**: TRIOS-based workflows require different setup (1000 lx/5500 K); do not apply Primescan lighting guideline to other scanners
 - **Action**: If clinic has mixed IOS, standardize to Primescan's optimum (dental lamp at 2500 lx) unless TRIOS is primary scanner
 
-### 5. Fully edentulous full-arch implant impressions
-- **Evidence gap**: No Primescan-specific data in this scenario; vankos-2026 SR+MA shows IOS ≈ conventional (no significant difference in RMS) but accuracy still debated
-- **Decision**: Both techniques clinically acceptable per current SR; stereophotogrammetry (SPG) superior in accuracy per pozzi-2025 NMA
-- **Action**: For precision full-arch fixed implant prosthetics, SPG preferred; IOS acceptable for diagnostics or simpler cases
+### 5. Full-arch implant impressions (partially or fully edentulous)
+- **Angular accuracy**: Primescan has the best angular deviation (0.35°) among 6 IOS in a 6-implant maxillary model (guimaraes-2025) — angular accuracy is critical for tilted implant and long-span fixed prosthetics
+- **3D positional accuracy**: Medit i900 outperforms Primescan for 3D position (35.25 µm) — metric-dependent scanner preference
+- **Scanbody choice**: Horizontal scanbody (SBH) reduces angular error; cylindrical (SBC) reduces 3D positional error — choose based on prosthetic priority
+- **Fully edentulous**: SPG still superior per pozzi-2025 NMA; IOS acceptable for diagnostics or simpler cases
+- **Action**: For implant-supported full-arch cases where angular accuracy is the priority (tilted implants, all-on-4), Primescan is the preferred IOS; for cases where 3D position accuracy is paramount, consider Medit i900
 
 ---
 
