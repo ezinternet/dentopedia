@@ -1328,3 +1328,10 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-11-27 | korea-moel-2026-labor-standards-act-pregnant-worker-protection | source-data-issue | Legal text from korean-law MCP stored as papers/*.txt under source_collection pubmed-text (only txt-artifact branch lint accepts); not a PubMed record |
 | 2026-11-27 | kelaranta-2016-dental-xray-fetal-breast-dose-lead-shield | empty-pmc-text | PMC5083886 returned empty body; built from abstract, full_text:false |
 | 2026-11-27 | mainprize-2023-ionizing-radiation-pregnancy-fetal-effects | supersession-judgment | Fetal-threshold batch (5 papers): no existing page superseded — new topic; consistent with benavides-2023 (no fetal shielding) |
+| 2026-11-27 | rood-1990-radiological-prediction-ian-injury-third-molar | abstract-only | PubMed abstract only (no PMC full text / publisher withholds XML); pages built from abstract |
+| 2026-11-27 | del-lhano-2020-panoramic-vs-cbct-ian-paresthesia-sr-ma | abstract-only | PubMed abstract only (no PMC full text / publisher withholds XML); pages built from abstract |
+| 2026-11-27 | telles-araujo-2020-cbct-vs-panoramic-neurosensory-third-molar-sr-ma | abstract-only | PubMed abstract only (no PMC full text / publisher withholds XML); pages built from abstract |
+| 2026-11-27 | reia-2021-cbct-vs-panoramic-ian-exposure-accuracy-sr-ma | abstract-only | PubMed abstract only (no PMC full text / publisher withholds XML); pages built from abstract |
+| 2026-11-27 | telles-araujo-2020-cbct-vs-panoramic-neurosensory-third-molar-sr-ma | source-data-issue | abstract prints CI as '0,788-1734'; interpreted 0.788-1.734, effect metric unstated |
+| 2026-11-27 | rood-1990-radiological-prediction-ian-injury-third-molar | other | sign names and sample size taken from Othman 2026 secondary extraction (abstract does not name the 3 significant signs) |
+| 2026-11-27 | othman-2026-panoramic-signs-ian-injury-diagnostic-accuracy-sr-ma | other | overview third-molar-ian-risk-protocol §2-2 corrected: removed unsupported 'each sign ~30% risk (Sarikov 2014)', replaced with per-sign DTA table |
