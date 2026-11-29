@@ -1,0 +1,15 @@
+TITLE: Panoramic versus CBCT used to reduce inferior alveolar nerve paresthesia after third molar extractions: a systematic review and meta-analysis
+AUTHORS: Del Lhano Nathalia Calzavara, Ribeiro Rosangela Almeida, Martins Carolina Castro, Assis Neuza Maria Souza Picorelli, Devito Karina Lopes
+JOURNAL: Dentomaxillofacial Radiology
+ID[pmcid]: PMC7213531
+ID[pmcid-ver]: PMC7213531.1
+ID[pmcaid]: 7213531
+ID[pmcaiid]: 7213531
+ID[pmid]: 31724883
+ID[doi]: 10.1259/dmfr.20190265
+
+## ABSTRACT
+Objectives:The aim of this systematic review was to verify whether CBCT in comparison with panoramic radiography reduced the cases of temporary paresthesias of the inferior alveolar nerve (IAN) associated with third molar extractions.
+Methods:The literature search included five databases (PubMed, Scopus, Web of Science, Cochrane, SciELO), in addition to gray literature and hand search of reference list of included studies. Two reviewers independently screened titles/abstracts, and full texts according to eligibility criteria, extracted data and evaluated risk of bias through Revised Cochrane Risk of Bias Tool for Randomized Trials (RoB 2.0). Data were meta-analyzed by comparing CBCT versus panoramic radiographs for number of events (temporary paresthesia after third molar surgery). Fixed effect model was used for non-significant heterogeneity; relative risk (RR) and 95% CI were calculated. The certainty of evidence was evaluated by Grading of Recommendations, Assessment, Development, and Evaluation (GRADE).
+Results:Four randomized controlled trials (RCTs) were included in meta-analysis, and for the majority of domains they presented low risk of bias. RR was 1.23 (95% IC: 0.75–2.02; I2: 0%; p = 0.43) favouring panoramic radiography, but without significant effect, and with moderate certainty of evidence.
+Conclusions:We concluded that both interventions had a similar ability to reduce temporary paresthesia of the IAN after third molar surgery with moderate certainty of evidence.
