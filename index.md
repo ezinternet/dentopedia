@@ -1637,6 +1637,9 @@ tags: []
 - [[digital-workflow/buhl-2025-intraoral-scanner-full-arch-accuracy-invitro]] — 최신 IOS 전악 정확도 in vitro 직접 비교 — trueness 50–200μm, 기기 간 유의 차이, 구치부 연장 시 오차 증가.
 - [[digital-workflow/borbola-2024-virtual-fit-complete-arch-ios-accuracy]] — in vitro(7개 IOS, 가상적합법): 프라임스캔 변연 간격 42 µm 2위(Mediti700·EmeraldS 동일그룹); MAE 정밀도 2그룹; 4개 IOS(EmeraldS·Mediti700·Primescan·Trios5) 완전궁 기준 충족 (2024)
 - [[digital-workflow/mayer-2025-edentulous-span-ios-accuracy]] — in vitro(12 무치악 경간 시나리오, Primescan vs TRIOS 3): TRIOS 3 RMS 0.296 mm < Primescan 0.338 mm; 프라임스캔 경간 의존성 더 강함(R²=0.892 vs 0.674) — 경간 길이 증가 시 TRIOS 3 유리 (2025)
+- [[digital-workflow/cordaro-2023-full-arch-ios-scan-strategy]] — 임상 파일럿(1환자 상악, 5오퍼레이터, 40스캔): 스캔 전략·IOS 기종·오퍼레이터가 전악 정확도에 영향 없음(RMS 84.7 vs 79.6 µm); 스캔 시간만 유의차 — 전략 유연성 허용 첫 임상 근거 (2023)
+- [[digital-workflow/donmez-2023-multiple-implant-fpd-ios-accuracy]] — in vitro(임플란트 FPD 3모델, Primescan vs TRIOS 3, n=14): 후방 3-unit FPD에서 Primescan 3D 정확도 우위; FPD 경간 위치/길이가 IOS보다 더 큰 영향 (2023)
+- [[digital-workflow/nuytens-2023-reverse-scanbody-workflow-ios-accuracy]] — in vitro(전악 임플란트 역방향 스캔바디, 4 IOS + 데스크탑, n=20): TRIOS 5만 임상 허용 기준 충족(84.6 µm); 프라임스캔 v5.2 미달(106.4 µm); 데스크탑 E4 RED 최우수 (2023)
 - [[digital-workflow/ender-2026-complete-arch-accuracy-six-ios]] — 임상연구(10명, 6 IOS): Primescan 전악 trueness 41 µm로 최우수; Primescan 2 동등 성능; Emerald S 최하; 전통 인상 정밀도 여전히 우위 (2026)
 - [[digital-workflow/guo-2026-lighting-conditions-ios-accuracy-clinical]] — 임상연구(10명, 4 조도 조건): Primescan은 2500 lx/4100 K에서 최적, TRIOS 4는 1000 lx/5500 K에서 최적 — 스캐너별 조명 맞춤 필요 (2026)
 - [[digital-workflow/wildhagen-2026-accuracy-ios-post-preparations]] — in vitro µ-CT(소구치 20개): 포스트 준비 공간 스캔 Primescan > TRIOS 4; 깊이 증가 시 정확도 감소; IOS 포스트 디지털 인상 첫 타당성 검증 (2026)
