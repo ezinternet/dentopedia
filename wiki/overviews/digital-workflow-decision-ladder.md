@@ -2,7 +2,7 @@
 title: "Digital Workflow — IOS·CAIS·AI·LLM Decision Ladder"
 authors: Synthesis (Damian Lee)
 year: 2026
-date: 2026-11-22
+date: 2026-11-29
 doi: N/A
 source: N/A
 category: overviews
@@ -16,10 +16,11 @@ tags: [digital-workflow, intraoral-scanner, cad-cam, guided-surgery, ai, llm, de
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - 핵심 명제: 디지털 치의학을 4축(구강내스캐너(Intraoral Scanner, IOS) 정확도·컴퓨터지원 임플란트수술(Computer-Assisted Implant Surgery, CAIS)·AI 진단·LLM 환자응답)으로 묶은 35편 spine 결정 사다리 (2026-09: +3편; 2026-11-22: +4편, 축 5 교합 신설).
+> - 핵심 명제: 디지털 치의학을 4축(구강내스캐너(Intraoral Scanner, IOS) 정확도·컴퓨터지원 임플란트수술(Computer-Assisted Implant Surgery, CAIS)·AI 진단·LLM 환자응답)으로 묶은 47편 spine 결정 사다리 (2026-09: +3편; 2026-11-22: +4편 교합 신설; 2026-11-29: +12편 Primescan 서베일런스).
 > - 축1 IOS: 단관·소악궁(3–4 unit)은 임상 표준(trueness 50–100µm), 전악 자연치는 기기 신중 선택(TRIOS 3·Primescan), 무치악 전악은 전통 인상 또는 기공실 스캐너 1차 — IOS는 보조. [확인]
 > - 전악 IOS는 후방 연장 시 오차 누적(trueness 50–200µm), 구치부 오차 증가가 일관된 한계.
 > - 축1 보강(2026-09): 고정성 교정장치(브라켓±와이어) 존재 시엔 자연치 원칙이 뒤집혀 IOS가 알지네이트보다 우수(28–141 vs 103–212µm, Schlenz 2022); 클리어얼라이너 부착물 모형에서도 Primescan·TRIOS 3가 최상위 재확인, 오차 목표 ~50µm(Oğuz 2026); 정확도가 혼재된 상황에서도 chairside time·환자 편의는 측정된 연구 전부에서 IOS 우위이나 근거는 10편 중 2편 한정(Ramos-Morro 2026). [확인]
+> - **축1 보강(2026-11-29 Primescan 서베일런스 15편)**: 인레이 (inlay) — 프라임스캔 최우수(trueness 12.29 µm, revilla-leon-2025 SR+MA 15편); 넓은-깊은 준비(wide ≥2 mm, depth ≥2.5 mm)·금 인접이 Primescan 유리; 지르코니아 (zirconia) 인접 크라운은 Primescan trueness 최악·금 인접에서 최우수(kwon-2024). 역방향 스캔바디 (Reverse Scanbody) 워크플로: Primescan v5.2 미달(106.4 µm); TRIOS 5만 임상 허용(84.6 µm); 데스크탑 최우수(nuytens-2023) — 역방향에서는 TRIOS 5 또는 데스크탑 E4 RED 선택. 전악 임플란트 각도 정확도 — 직접 스캔바디에서 Primescan 최우수(0.35°, guimaraes-2025). 임플란트 고정성 국소 의치 (Fixed Partial Denture, FPD) — 짧은 후방 경간(3-unit)에서 Primescan > TRIOS 3 3D trueness(donmez-2023). 전악 임상 스캔 전략 유연성 — 전략·IOS·오퍼레이터 모두 정확도 영향 없음(cordaro-2023 임상 파일럿). 무치악 경간(edentulous span) 길이 증가 → IOS 오차 누적(mayer-2025). 포스트 준비 공간 (post space): Primescan 10 mm 허용·12 mm 감소(wildhagen-2026). 근관 접근 개방 (endodontic access): IOS 단순 형태·소형 접근 양호(grazziotin-2026). [확인]
 > - 축2 CAIS: 즉시식립·심미부·다중 임플란트는 full-static 또는 dynamic이 freehand 우위(Schiavon 2025 NMA, 7 RCT 338 임플란트). 단순 단일치는 freehand 가능, Free flap 재건은 가이드 거의 필수. [확인]
 > - 축3 AI: 우식 검출 정확도 약 95%, 임플란트 종류 인식 93.8–98%, 골유착 예측·치근단 품질평가(AUC 0.924–1.000) — 모두 진단·교육 보조 단계, 임상 검증 부족, 자율 치료 결정은 아직. [확인]
 > - 축4 LLM: 치과 환자 응답 정확도 약 82%·임상 수용 약 70%, 모델 차이 큼 → instruction 초안 작성 후 술자 검토 필수, 직접 환자 제공 금지, 진단·결정 부적합. [확인]
@@ -31,7 +32,7 @@ tags: [digital-workflow, intraoral-scanner, cad-cam, guided-surgery, ai, llm, de
 
 ## Three-line Summary
 
-Synthesis decision-ladder over 35 digital-dentistry papers on four axes plus an occlusion axis added 2026-11-22: IOS accuracy (4 SR/umbrella + 4 in-vitro + 1 case report, +3 added 2026-09), CAIS (SR+NMA), AI diagnostics (multiple SR/retrospective), and LLM patient communication (SR+MA + umbrella); IOS is the clinical standard for single crowns and short spans (trueness 50–100 µm) but accuracy degrades on full-arch/edentulous (trueness 50–200 µm, posterior error accumulation; laboratory scanner or conventional impression preferred for fully edentulous). Appliance/attachment geometry conditions this further: fixed orthodontic appliances flip the natural-teeth preference toward IOS (Schlenz 2022), clear-aligner attachment scanning reconfirms Primescan/TRIOS 3 as top-tier with a ~50 µm error target (Oğuz 2026), and even where raw accuracy is mixed, chairside time and patient comfort consistently favor IOS (Ramos-Morro 2026 SR, though based on only 2/10 included studies).
+Synthesis decision-ladder over 47 digital-dentistry papers on four axes plus an occlusion axis (2026-11-22), expanded with 12 Primescan surveillance papers (2026-11-29): IOS accuracy (4 SR/umbrella + 4 in-vitro + 1 case report, +3 added 2026-09), CAIS (SR+NMA), AI diagnostics (multiple SR/retrospective), and LLM patient communication (SR+MA + umbrella); IOS is the clinical standard for single crowns and short spans (trueness 50–100 µm) but accuracy degrades on full-arch/edentulous (trueness 50–200 µm, posterior error accumulation; laboratory scanner or conventional impression preferred for fully edentulous). Appliance/attachment geometry conditions this further: fixed orthodontic appliances flip the natural-teeth preference toward IOS (Schlenz 2022), clear-aligner attachment scanning reconfirms Primescan/TRIOS 3 as top-tier with a ~50 µm error target (Oğuz 2026), and even where raw accuracy is mixed, chairside time and patient comfort consistently favor IOS (Ramos-Morro 2026 SR, though based on only 2/10 included studies).
 
 CAIS: dynamic or full-static guidance beats freehand for immediate, esthetic, and multiple implants (Schiavon 2025 SR+NMA, 7 RCTs, 338 implants); AI diagnostics achieve caries detection ≈95% accuracy, implant-type recognition 93.8–98%, and osseointegration prediction AUC 0.924–1.000 — all diagnostic/educational aids only, insufficient clinical validation for autonomous treatment decisions.
 
@@ -55,7 +56,7 @@ Schiavon 2025 NMA + Najeeb 2025 + Zhang 2025 spine.
 
 ## Summary
 
-본 페이지는 wiki/digital-workflow/ 28 paper의 4-axis spine. IOS는 단관·인레이에 임상 표준, 전악·무치악은 여전히 정확도 한계. AI는 진단 보조 단계, LLM은 환자 instruction 보조로 신중 적용.
+본 페이지는 wiki/digital-workflow/ + wiki/inlay/ 47편의 4-axis + 교합 축 spine. IOS는 단관·인레이에 임상 표준, 전악·무치악은 여전히 정확도 한계. AI는 진단 보조 단계, LLM은 환자 instruction 보조로 신중 적용.
 
 핵심 명제 5개:
 1. **IOS 단관·소악궁 임상 표준. 전악·무치악은 trueness 50-200 μm + 후방 연장 시 오차 누적. 무치악은 기공실 스캐너 우위** — Vitai 2023 NMA, Vankos 2026 SR+MA (34 in-vitro), Singh 2025 umbrella (10 SR), Achmadi 2025 scoping. [확인]
@@ -83,15 +84,29 @@ Schiavon 2025 NMA + Najeeb 2025 + Zhang 2025 spine.
 | [[digital-workflow/guo-2026-lighting-conditions-ios-accuracy-clinical]] | prospective (임상, 10명) | 조명 최적화: Primescan = 2500 lx/4100 K, TRIOS 4 = 1000 lx/5500 K; 프라임스캔 어두운 환경(0 lx)에서도 색조 측정 견고 |
 | [[digital-workflow/wildhagen-2026-accuracy-ios-post-preparations]] | in-vitro (µ-CT, 20 소구치) | 포스트 준비 공간 스캔: Primescan > TRIOS 4(p<0.001); 깊이 10 mm 양호, 12 mm 정확도 감소; IOS 포스트 디지털 인상 첫 타당성 검증 |
 | [[digital-workflow/sanioglu-2026-preparation-design-ios-trueness]] | in-vitro (9 준비 디자인) | 삭제 형태(p<0.001) > 스캐너 종류(p=0.056); 전부 비니어 구개측 준비: TRIOS 5 우위; RMS 24.7–62.3 µm |
+| [[digital-workflow/ramos-morro-2026-patient-perception-reliability-reproducibility-chairside]] | sr (10편) | IOS vs 전통 인상 정확도 혼재; chairside time·환자 편의 모든 연구에서 IOS 우위 |
+| [[digital-workflow/borbola-2024-virtual-fit-7-scanner-comparison]] | in-vitro (7 IOS) | 7기종 가상 적합 비교 — Primescan 상위권; 적합 차이 임상적으로 작음 |
+| [[digital-workflow/mayer-2025-edentulous-span-ios-accuracy]] | in-vitro | 무치악 경간 길이 증가 → 오차 누적; 짧은 경간·단일 무치악이 가장 허용 가능 |
+| [[digital-workflow/guimaraes-2025-full-arch-implant-ios-accuracy]] | in-vitro (6 IOS, 6-임플란트 모델) | 직접 스캔바디 전악: Primescan 각도 편차 최우수(0.35°); Medit i900 3D 위치 최우수(35.25 µm) |
+| [[inlay/revilla-leon-2025-intraoral-scanner-inlay-impressions-sr-ma]] | sr+ma (15편) | 인레이 IOS: Primescan trueness 최우수(12.29 µm); TRIOS 4·3Shape 2위 |
+| [[inlay/park-2023-inlay-preparation-geometry-ios-trueness]] | in-vitro | 넓은-깊은 준비(≥2×2.5 mm)에서 Primescan trueness 최우수; 얕은 준비 순위 하락 |
+| [[inlay/kwon-2024-adjacent-crown-material-ios-trueness-inlay]] | in-vitro | 지르코니아 인접 → Primescan trueness 최악; 금 인접 → 최우수; 인접 재료 효과 큼 |
+| [[digital-workflow/almalki-2024-post-space-primescan-wildhagen-method]] | in-vitro | 포스트 준비 공간: Primescan > TRIOS 4(p<0.001); 10 mm 양호, 12 mm 정확도 감소 |
+| [[digital-workflow/grazziotin-2026-endo-access-ios-accuracy]] | in-vitro | 근관 접근 개방 IOS 스캔: 단순 형태·소형 접근 허용; 복잡 형태·깊은 접근 감소 |
+| [[digital-workflow/cordaro-2023-full-arch-ios-scan-strategy]] | prospective (임상 파일럿) | 전악 임상: 스캔 전략·IOS·오퍼레이터 모두 정확도 영향 없음(RMS Primescan 84.7 vs TRIOS 79.6 µm, NS) |
+| [[digital-workflow/donmez-2023-multiple-implant-fpd-ios-accuracy]] | in-vitro (3 FPD 모델) | 임플란트 FPD: 짧은 후방 3-unit에서 Primescan > TRIOS 3 3D trueness; FPD 경간이 IOS보다 더 큰 영향 |
+| [[digital-workflow/nuytens-2023-reverse-scanbody-workflow-ios-accuracy]] | in-vitro (4 IOS + 데스크탑) | 역방향 스캔바디 전악: TRIOS 5만 임상 허용(84.6 µm); Primescan v5.2 미달(106.4 µm); E4 RED 최우수(65.4 µm) |
 
 **임상 ladder (IOS 적응)** — [[overviews/primescan-clinical-performance-overview]] 프라임스캔 전용 심화 참조:
 1. **단관 (전·구치)** → IOS 1st choice. trueness 임상 허용 (50-100 μm). 시간 절약, 환자 편의.
 2. **소악궁 부분 무치 (3-4 unit)** → IOS 가능. 정확도 충분.
 3. **전악 자연치** → IOS 가능하나 기기 선택 신중 (TRIOS 3·Primescan 추천). 후방 연장 오차 유의.
 4. **무치악 전악** → 전통 인상 또는 기공실 스캐너 1차. IOS는 보조.
-5. **임플란트 여러 개 splinted 보철** → photogrammetry 또는 splint + IOS hybrid 옵션 (현 본 wiki에 별도 paper 없음).
+5. **임플란트 단순 보철 (직접 스캔바디)** → Primescan 각도 편차 최우수(0.35°, guimaraes-2025); 짧은 후방 FPD 경간은 Primescan > TRIOS 3(donmez-2023); 무치악 경간 길이 늘수록 오차 증가(mayer-2025). 역방향 스캔바디 (Reverse Scanbody) 워크플로에서는 TRIOS 5 또는 데스크탑 E4 RED 선택 — Primescan v5.2 미달(nuytens-2023).
 6. **고정성 교정장치(브라켓±와이어) 환자 전악 인상** → IOS 우선(알지네이트 대비 정확도·시간 모두 우위, Schlenz 2022). 단 자연치만 있는 부위는 알지네이트가 여전히 근소 우위이므로 혼합 치열 전악에서는 IOS 일괄 채득이 실무적.
 7. **클리어얼라이너 리파인먼트 스캔(부착물 존재 모형)** → Primescan·TRIOS 3 우선 기기; 스캐너 오차 목표 ~50 µm 유지(1단계 계획 이동량의 ~20%), 인접면·언더컷·부착물 주변부가 오차 집중 구간이므로 해당 부위 재스캔 확인(Oğuz 2026).
+8. **인레이 (Inlay) 디지털 인상** → Primescan 1st choice(trueness 12.29 µm 최우수, revilla-leon-2025 SR+MA); 넓은-깊은 준비(≥2×2.5 mm) 목표; 지르코니아 인접 크라운 존재 시 Primescan trueness 최악 — 금 인접이 Primescan에 최유리(kwon-2024); 준비 깊이 2.5 mm 이상 유지(park-2023).
+9. **포스트 준비 공간 (Post Space) 디지털 인상** → Primescan > TRIOS 4(wildhagen-2026); 10 mm 깊이 허용, 12 mm에서 정확도 감소 — 적응증 내에서 IOS 가능.
 
 ### 축 2 — Computer-Assisted Implant Surgery (CAIS)
 
@@ -190,6 +205,21 @@ The four axes above measure *geometric* accuracy (trueness, deviation, angular e
 - [[digital-workflow/saad-2024-reliability-of-the-digital-functionally]] — 환자 내 RCT (13명): 측방 IOS 기록(디지털 FGP)이 밀링 전 편심 간섭 제거. (rct, 2024)
 - [[occlusion/risciotti-2024-digital-protocol-to-record-occlusal]] — 전향 파일럿 (37명, 52 보철): TRIOS 3 + PSM 디지털 교합 분석 — 삭제 조정 17.3%·첨가 7.7%만 필요; 스캔 정합 오류는 PSM으로 못 고치므로 교합지 대조 필수. (prospective, 2024)
 - [[digital-workflow/hashemi-2022-fully-digital-versus-conventional-workflows]] — 전향 교차 (10명, 3본 임플란트 FDP): 디지털 = 기존 방식 정확도·교합·심미 동등, 기공 시간 단축. (prospective, 2022)
+
+### 신규 추가 (2026-11-29) — Primescan 서베일런스 15편 중 ladder 미등재 추가
+
+- [[digital-workflow/ramos-morro-2026-patient-perception-reliability-reproducibility-chairside]] — SR (10편): IOS vs 전통 인상 정확도 혼재; chairside time·환자 편의 모든 연구에서 IOS 우위. (sr, 2026)
+- [[digital-workflow/borbola-2024-virtual-fit-7-scanner-comparison]] — in-vitro (7 IOS 가상 적합): Primescan 상위권; 기종 간 임상 차이 작음. (in-vitro, 2024)
+- [[digital-workflow/mayer-2025-edentulous-span-ios-accuracy]] — in-vitro (무치악 경간 길이별): 경간 증가 → IOS 오차 누적. (in-vitro, 2025)
+- [[digital-workflow/guimaraes-2025-full-arch-implant-ios-accuracy]] — in-vitro (6 IOS, 6-임플란트 전악): Primescan 각도 최우수(0.35°), Medit i900 3D 위치 최우수(35.25 µm). (in-vitro, 2025)
+- [[inlay/revilla-leon-2025-intraoral-scanner-inlay-impressions-sr-ma]] — SR+MA (15편): 인레이 IOS Primescan trueness 최우수(12.29 µm). (sr+ma, 2025)
+- [[inlay/park-2023-inlay-preparation-geometry-ios-trueness]] — in-vitro: 넓은-깊은 준비에서 Primescan 최우수. (in-vitro, 2023)
+- [[inlay/kwon-2024-adjacent-crown-material-ios-trueness-inlay]] — in-vitro: 지르코니아 인접→Primescan 최악; 금 인접→최우수. (in-vitro, 2024)
+- [[digital-workflow/almalki-2024-post-space-primescan-wildhagen-method]] — in-vitro: Primescan > TRIOS 4 포스트 공간; 10 mm 허용·12 mm 감소. (in-vitro, 2024)
+- [[digital-workflow/grazziotin-2026-endo-access-ios-accuracy]] — in-vitro: 근관 접근 개방 IOS; 단순·소형 양호. (in-vitro, 2026)
+- [[digital-workflow/cordaro-2023-full-arch-ios-scan-strategy]] — 임상 파일럿 (1환자, 5오퍼레이터): 전략·IOS·오퍼레이터 정확도 영향 없음. (prospective, 2023)
+- [[digital-workflow/donmez-2023-multiple-implant-fpd-ios-accuracy]] — in-vitro (임플란트 FPD 3모델): 짧은 후방 3-unit에서 Primescan 3D trueness 우위. (in-vitro, 2023)
+- [[digital-workflow/nuytens-2023-reverse-scanbody-workflow-ios-accuracy]] — in-vitro (역방향 스캔바디, 4 IOS+데스크탑): TRIOS 5만 허용(84.6 µm); Primescan v5.2 미달(106.4 µm). (in-vitro, 2023)
 
 ### 신규 추가 (2026-09)
 
