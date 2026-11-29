@@ -24,6 +24,9 @@ source_papers:
   - wiki/digital-workflow/guimaraes-2025-full-arch-implant-ios-accuracy.md
   - wiki/inlay/park-2023-primescan-inlay-preparation-accuracy.md
   - wiki/inlay/kwon-2024-adjacent-material-primescan-accuracy.md
+  - wiki/digital-workflow/cordaro-2023-full-arch-ios-scan-strategy.md
+  - wiki/digital-workflow/donmez-2023-multiple-implant-fpd-ios-accuracy.md
+  - wiki/digital-workflow/nuytens-2023-reverse-scanbody-workflow-ios-accuracy.md
 tags: [primescan, primescan-2, ios, intraoral-scanner, accuracy, trueness, precision, digital-workflow, cerec, dentsply-sirona, clinical-decision]
 ---
 
@@ -40,6 +43,9 @@ tags: [primescan, primescan-2, ios, intraoral-scanner, accuracy, trueness, preci
 > - **임상 의사결정 분기**: ① 단순 단일치 왕관 → 프라임스캔 우선 선택 ② 전부 비니어 구개측 준비 → TRIOS 계열 고려 ③ 포스트 준비 → 프라임스캔 가능(**8 mm 이하**; 10 mm 이상 주의) ④ 완전궁(유치열) → 프라임스캔 2위(42 µm, borbola-2024); EmeraldS·Mediti700도 동등 ⑤ **무치악 경간 길이 증가 → TRIOS 3 유리** (mayer-2025: R²=0.892 프라임스캔 더 민감); 완전 무치악 → SPG 우선.
 > - **완전궁 7-way 비교(가상적합법, borbola-2024)**: 프라임스캔 변연 간격 2위(42 µm); MAE 정밀도 2그룹; EmeraldS·Mediti700이 新 경쟁자로 등장 — 단일 IOS에 의존 말 것.
 > - **전악 임플란트 각도 정확도 최우수(guimaraes-2025)**: 6-implant 모델에서 프라임스캔 각도 편차 0.35° 1위; 3D 위치 정확도는 Medit i900 우위(35.25 µm) — 지표에 따라 선호 기기 달라짐. 수평형 스캔바디가 각도 오차 감소.
+> - **임플란트 FPD 경간 의존성(donmez-2023)**: 후방 3-unit FPD에서 Primescan이 TRIOS 3 대비 3D 정확도 유의 우위; 경간 위치/길이가 IOS 종류보다 대부분 지표에 더 큰 영향 — 짧은 후방 경간이 Primescan 최적 임플란트 스캔 조건.
+> - **역방향 스캔바디 워크플로 주의(nuytens-2023)**: 프라임스캔 v5.2 trueness 106.4 µm로 임상 허용 기준 **미달**; TRIOS 5(84.6 µm)만 IOS 중 기준 충족; 데스크탑 E4 RED(65.4 µm) 최우수 — **역방향 스캔바디 워크플로에서는 Primescan 단독 사용 비권장**.
+> - **전악 임상 스캔 전략 유연성(cordaro-2023)**: 임상 파일럿에서 스캔 전략·오퍼레이터가 전악 정확도에 영향 없음(RMS 84.7 vs 79.6 µm, Primescan vs TRIOS); 스캔 시간만 차이 — 술자별 전략 적응이 정확도를 해치지 않음.
 > - **인레이 준비 형태(park-2023)**: 넓고-깊은 준비(2×2.5 mm)에서 trueness 최우수; 임상 팁 — 프라임스캔 인레이 스캔 시 협측 근심 상자를 최대한 넓고 깊게.
 > - **인레이 인접 재료(kwon-2024)**: 지르코니아 인접 크라운 → 프라임스캔 trueness 최악; 금 인접 → 최우수; 프라임스캔 CEREC 3종 중 precision 1위. 지르코니아 인접 케이스에서는 시적(try-in) 단계 주의.
 > - **인레이·온레이 디지털 인상**: 프라임스캔 인레이 진도성 **12.29 µm** — 비교 IOS 중 최우수(revilla-leon-2025 SR+MA). 디지털·전통 인상 간 변연 불일치 유의차 없음; 비니어는 근거 불충분.
@@ -87,6 +93,9 @@ For the majority of single- and multi-unit restorative scenarios, Primescan deli
 | [[digital-workflow/guimaraes-2025-full-arch-implant-ios-accuracy]] | In vitro | 6-implant maxilla | Full-arch implant (6 IOS, 2 scanbody types) | Primescan best angular deviation trueness (**0.35°**); i900 best 3D positional trueness (35.25 µm); SBH scanbody reduces angular error | in-vitro |
 | [[inlay/park-2023-primescan-inlay-preparation-accuracy]] | In vitro | 4 prep designs | Inlay prep geometry (Primescan AC) | Wide-deep (2×2.5 mm) best trueness; both depth and width independently affect trueness | in-vitro |
 | [[inlay/kwon-2024-adjacent-material-primescan-accuracy]] | In vitro | 3 materials × 3 scanners | Inlay + adjacent material | Zirconia adjacent → worst trueness; gold → best; Primescan best CEREC precision; Bluecam with powder ≈ Primescan trueness | in-vitro |
+| [[digital-workflow/cordaro-2023-full-arch-ios-scan-strategy]] | Clinical pilot | 1 patient, 5 operators, 40 scans | Full-arch (clinical, 2 strategies × 2 IOS) | Primescan vs TRIOS accuracy NOT significantly different (RMS 84.7 vs 79.6 µm); strategy and operator have no effect — only scan time varies | prospective |
+| [[digital-workflow/donmez-2023-multiple-implant-fpd-ios-accuracy]] | In vitro | 3 models × 2 IOS, n=14 | Multi-implant FPD (partial arch) | Primescan > TRIOS 3 for 3D trueness in posterior 3-unit FPD (p≤0.002); FPD span situation dominates angular metrics | in-vitro |
+| [[digital-workflow/nuytens-2023-reverse-scanbody-workflow-ios-accuracy]] | In vitro | 4 IOS + desktop, n=20 | Reverse scanbody workflow (complete arch) | Primescan v5.2 trueness **106.4 µm** — does NOT meet clinical threshold; TRIOS 5 (**84.6 µm**) only IOS to qualify; desktop E4 RED best (65.4 µm) | in-vitro |
 
 ---
 
@@ -101,7 +110,8 @@ For the majority of single- and multi-unit restorative scenarios, Primescan deli
 - **Decision**: Primescan acceptable for dentate complete-arch (< 100 µm trueness in vivo, ender-2026; 42 µm marginal gap 2nd-best in virtual-fit 7-way, borbola-2024)
 - **Caveat 1**: Error accumulates in posterior segments; conventional impression still superior in precision (21 µm, ender-2026)
 - **Caveat 2 (new — edentulous spans)**: When edentulous spans are present, TRIOS 3 significantly outperforms Primescan (RMS 0.296 vs 0.338 mm; 9/12 scenarios, mayer-2025); Primescan accuracy declines more steeply with span length (R²=0.892)
-- **Action**: For fully dentate complete-arch, Primescan clinically sufficient. For cases with ≥1 long edentulous span, prefer TRIOS-class confocal IOS or validate with try-in; EmeraldS and Mediti700 are emerging competitors now meeting fit criteria
+- **Clinical confirmation**: Cordaro 2023 pilot (real patient, 5 operators, 40 scans) confirms Primescan = TRIOS accuracy in a dentate arch in vivo (RMS 84.7 vs 79.6 µm, NS); scan strategy flexibility is permissible without accuracy penalty
+- **Action**: For fully dentate complete-arch, Primescan clinically sufficient; strategy choice is operator-preference (accuracy unaffected). For cases with ≥1 long edentulous span, prefer TRIOS-class confocal IOS or validate with try-in; EmeraldS and Mediti700 are emerging competitors now meeting fit criteria
 
 ### 3. Post-and-core (endodontically treated teeth)
 - **Decision**: Primescan feasible for digital post impression (wildhagen-2026 µ-CT; almalki-2024 typodont — converging evidence)
@@ -119,7 +129,9 @@ For the majority of single- and multi-unit restorative scenarios, Primescan deli
 - **3D positional accuracy**: Medit i900 outperforms Primescan for 3D position (35.25 µm) — metric-dependent scanner preference
 - **Scanbody choice**: Horizontal scanbody (SBH) reduces angular error; cylindrical (SBC) reduces 3D positional error — choose based on prosthetic priority
 - **Fully edentulous**: SPG still superior per pozzi-2025 NMA; IOS acceptable for diagnostics or simpler cases
-- **Action**: For implant-supported full-arch cases where angular accuracy is the priority (tilted implants, all-on-4), Primescan is the preferred IOS; for cases where 3D position accuracy is paramount, consider Medit i900
+- **Short posterior FPD spans**: Primescan > TRIOS 3 for 3D trueness in posterior 3-unit FPD (Donmez 2023); shorter spans and posterior location are Primescan's most favorable implant-scanning scenario — FPD span situation matters more than IOS for angular metrics
+- **Reverse scanbody workflow caveat**: In the chairside reverse scanbody workflow, Primescan v5.2 trueness **106.4 µm** does NOT meet the clinically acceptable threshold (Nuytens 2023); only TRIOS 5 (84.6 µm) qualifies among IOS; desktop scanner (E4 RED, 65.4 µm) remains the gold standard for this workflow
+- **Action**: For implant-supported full-arch cases where angular accuracy is the priority (tilted implants, all-on-4), Primescan is the preferred IOS for direct scanbody workflows; for cases where 3D position accuracy is paramount, consider Medit i900. **For the reverse scanbody workflow specifically, do not use Primescan without desktop verification — prefer TRIOS 5 or desktop scanner**
 
 ---
 
@@ -142,6 +154,8 @@ This mechanistic distinction allows prediction of when to prefer TRIOS: any prep
 4. **Primescan 2 expanded evidence**: ender-2026 is the only study to date — further direct comparisons in complex scenarios (anterior palatal veneers, post spaces, edentulous spans) needed
 5. **Longitudinal fit outcomes**: No study links IOS trueness values to crown marginal gap, prosthetic survival, or patient outcomes — the accuracy literature assumes 100 µm threshold without clinical fit validation
 6. **Mixed lighting field validation**: guo-2026 tested only at manufacturer-recommended color temperatures — cross-temperature testing (Primescan under 5500 K, TRIOS under 4100 K) not evaluated
+7. **Reverse scanbody workflow clinical threshold**: nuytens-2023 establishes Primescan does not meet the threshold (106.4 µm vs ~100 µm threshold); but the clinical consequence of this 6-µm excess is unknown — a clinical fit study comparing reverse scanbody vs direct IOS scanbody outcomes is needed
+8. **Scan strategy in clinical practice**: cordaro-2023 is a single-patient pilot; multi-patient, multi-arch study needed to confirm that strategy flexibility holds across different arch morphologies
 
 ---
 
