@@ -1,0 +1,13 @@
+TITLE: CBCT does not reduce neurosensory disturbances after third molar removal compared to panoramic radiography: a systematic review and meta-analysis
+AUTHORS: de Toledo Telles-Araujo G, Peralta-Mamani M, Caminha RDG, de Fatima Moraes-da-Silva A, Rubira CMF, Honorio HM, Rubira-Bullen IRF
+JOURNAL: Clin Oral Investig 2020 Mar;24(3):1137-1149
+ID[pmid]: 32052178
+ID[doi]: 10.1007/s00784-020-03231-6
+NOTE: abstract-only — full text not retrieved (no PMC record)
+
+## ABSTRACT
+OBJECTIVES: The current dentistry scenario is showing an increase in the availability of cone-beam computed tomography (CBCT) in dental offices. Oral surgeons are using three-dimensional information as an additional tool to assess preoperative data for lower third molar (LTM) removal in moderate and high-risk cases of inferior alveolar nerve (IAN) injury diagnosed through the panoramic radiography (PR). The aim of this study is to identify whether CBCT examination reduces neurosensoric disturbances (ND) following the removal of the LTM when compared to PR.
+MATERIALS AND METHODS: PubMed, Embase, Web of Science, Science Direct, and Scopus electronic databases were searched for studies published up to February 2019. The gray literature was also searched including papers that eventually met the eligibility criteria. Meta-analysis was performed using the comprehensive meta-analysis software, p < 0.05 considered significant.
+RESULTS: Among the search, 6 studies met all eligibility criteria. There was no statistically significant difference between the two groups (PR and CBCT) in all six studies regarding reducing ND (95%. Confidence interval, 0,788-1734; heterogeneity: Q = 10,361; I2 = 22.788%).
+CONCLUSIONS: CBCT was not superior to PR in avoiding ND. However, further studies are necessary with standardized parameters for a better comparability between variables in the studies.
+CLINICAL RELEVANCE: To better understand the CBCT clinical applicability in LTM removal to avoid unnecessary extra radiation when compared to PR to the patient and to improve patient's prognosis.
