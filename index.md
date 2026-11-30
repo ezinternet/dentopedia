@@ -5860,6 +5860,9 @@ tags: []
 - [[implants/mbl/hamudi-2022-the-association-of-one-abutment]] — Hamudi 2022 · rct(21명·인접 비매몰 PS 원뿔 연결, 3년): 최종 다유닛 지대주 비탈착 −0.35±0.69 mm vs 치유 지대주 3~5회 탈착 −0.57±0.80 mm(유의), 생존·성공 100%, 주위점막염 38.1% vs 41.9% — 저자는 0.22 mm 차이의 임상 유의성 유보 [Abayov SR+MA 포함 RCT, p=0.005]
 - [[implants/mbl/moreira-2021-one-abutment-one-time-effect]] — Moreira 2021 · rct(이중맹검 2기관, 후방부 PS 53개, 1년): DA 0.14±0.18 mm vs PA 0.23±0.29 mm(6개월), 0.14±0.21 vs 0.21±0.27 mm(12개월) 모두 비유의, 총 골소실 p=0.330, 생존 100% — OAOT의 '동등성'을 보여준 null RCT [Abayov 포함]
 - [[implants/mbl/wang-2017-one-time-versus-repeated-abutment]] — Wang 2017 · sr+ma(8편: RCT 7 + CCT 1, 197 vs 214개): 1회 연결이 골변화·연조직 변화에서 우위(6개월 SMD 0.41/3.23, 12개월 1.51/14.81, 3년 2.47/2.47) PD·합병증 비유의 — 무작위효과 SMD 과대, 방향성만 신뢰; 2026 SR+MA가 MD −0.23 mm로 수정
+- [[implants/mbl/vigolo-2009-platform-switched-wide-diameter-external-hex-5year]] — Vigolo 2009 · prospective (EH 5mm 광경 임플란트 182개·144명, 비무작위 악궁사분면 할당): 1년 PM 0.9±0.3mm vs PS 0.6±0.2mm(유의); 2–5년 추가 골소실 없음; 생존 100% — EH 외측 육각 PM 5년 MBL의 위키 내 유일한 원저 수치 [abstract-only]
+- [[implants/mbl/pinto-2025-external-hex-morse-taper-ps-pm-3year-rct]] — Pinto 2025 · rct (4군 스플릿마우스 3년): EH+PS > MT+PS(vMBL, p<0.05), MT+PM > MT+PS(p<0.05), EH+PS ≈ EH+PM(NS); MT+PS 수평MBL 시간경과 증가(p=0.009) — 연결방식×플랫폼 구성 상호작용 첫 직접 비교 RCT; MT에서 PS가 PM보다 불리 [abstract-only]
+- [[implants/mbl/canullo-2012-inward-inclined-platform-switching-18month]] — Canullo 2012 · rct (EH 18개월): PM 1.6±0.3mm + 연조직 소실 2.4mm vs 내향경사 PS 0.5±0.1mm + 0.6mm — 위키 내 EH PM vs PS 최대 차이(골 3×, 연조직 4×); 연조직 동시 측정으로 3층 기전 직접 지지 [abstract-only]
 
 ## Batch ingest (added 2026-11-26) — 치경부(NCCL) 레진 수복물 탈락 PubMed 서베일런스 (7편: 전문 2 + 초록 5)
 - [[resin-bonding/mahn-2015-bonding-parameters-cervical-restorations-ma]] — Mahn 2015 · sr+ma(치경부 수복 전향 임상시험 81편·185실험, 초록만): 5년 탈락 12.3%·변연변색 27.9%·변연적합도 저하 34.6%; 러버댐+상아질 조면화 시 유지율↑(p<0.05), 법랑질 베벨 무영향, 1단계 SE가 2단계 SE(p=0.026)·3단계 ER(p=0.002)보다 불량
