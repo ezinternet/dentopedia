@@ -257,6 +257,9 @@ tags: []
 - [[implants/full-arch/lin-2026-global-consensus-survey-fixed-removable-prostheses]] — Lin 2026 · cross-sectional · 상악 무치악 GCCG 고정성·가철성 보철 전문가 설문(230명 초청, 121명, 52.6%): 합의 — 최소 직경 3.5 mm(81.0%), 최원심 제1대구치(81.8%), 나사 유지형(93.4%), 안면 정중선+상순(94.2%); 재료·임시보철·유지관리는 합의 없음 (DOI 10.1111/clr.70027)
 - [[implants/full-arch/francisco-2026-implant-number-full-arch-maxilla-pro]] — Francisco 2026 · sr · 상악 전악 고정성 보철 임플란트 개수(4 vs ≥6) PRO/ClinRO 측정지표 SR: 전향 11편(RCT 5), 4 vs 6 직접 비교 RCT 1편(5년 실패 1.25% vs 5%, p=0.246), 측정도구 이질성 — GCCG Group 1 근거 (DOI 10.1111/clr.70020)
 - [[implants/full-arch/thoma-2026-short-standard-zygomatic-edentulous-maxilla-pro]] — Thoma 2026 · sr · 상악 무치악 고정성 전악 단(≤6mm)·표준·관골 임플란트 PRO/ClinRO 측정지표 SR: 14편(575명·임플란트 3367개), OHIP 7/14, 합병증 14/14·MBL 10/14, 임상가 인식 ClinRO 1편 — GCCG Group 2 근거 (DOI 10.1111/clr.14468)
+- [[implants/full-arch/pala-2026-global-consensus-edentulous-maxilla-group2]] — Pala 2026 · consensus · 상악 무치악 GCCG 그룹2 합의 — 관골·표준길이·단경 임플란트 6개 권고(합의 75–90%, 투표 89–91명): 관골은 골이식 불가 시·숙련 술자만(87%), 단경 단독 권고 불가(77%), 초기고정+교차악궁 안정 시 고정성 임시보철 즉시로딩(인쇄 75%, 실계산 66/89=74.2%) (DOI 10.1111/clr.70081)
+- [[implants/full-arch/stilwell-2026-global-consensus-edentulous-maxilla-group4]] — Stilwell 2026 · consensus · 상악 무치악 GCCG 그룹4 합의 — 총의치·IOD·고정성 보철 14개 권고(76–98%, 투표 60–84명): 공유의사결정, 만족하는 총의치는 추가치료 불필요(97%), 스크류 유지 고정성(95%); 초록(합의 6·강한 8)과 본문 라벨(합의 10·강한 4) 불일치 (DOI 10.1111/clr.70069)
+- [[implants/full-arch/brunello-2026-global-consensus-core-outcome-set]] — Brunello 2026 · consensus · 상악 무치악 GCCG 핵심결과집합(COS) 델파이 — 3라운드 응답률 87.6/95.2/92.4%, 109개 중 34개 선정(PRO 10·객관 ClinRO 22·주관 2); 환자는 델파이 미참여 (DOI 10.1111/clr.70075)
 
 ## 임플란트 — 표면처리·골유착 심화 (Osseointegration Theory)
 - [[implants/albrektsson-1981-osseointegrated-titanium-implants-requirements]] — 랜드마크(1981): 골유착을 직접 골-임플란트 접촉으로 정의(최초 인체 TEM)+6대 전제(재료·디자인·표면·골상태·술식·부하조건)
