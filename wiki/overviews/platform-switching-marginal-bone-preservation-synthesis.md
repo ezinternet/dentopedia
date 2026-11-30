@@ -2,9 +2,9 @@
 title: "Platform Switching — Marginal Bone Preservation Evidence Synthesis (플랫폼 스위칭·변연골 보존 근거 종합)"
 authors: synthesis (llm-wiki)
 year: 2026
-date: 2026-11-23
+date: 2026-11-30
 category: [overviews]
-tags: [platform-switching, marginal-bone-loss, crestal-bone, biologic-width, implant-abutment-junction, peri-implant, FEA, oaot, one-abutment-one-time, supracrestal-tissue-height, overview]
+tags: [platform-switching, marginal-bone-loss, crestal-bone, biologic-width, implant-abutment-junction, peri-implant, FEA, oaot, one-abutment-one-time, supracrestal-tissue-height, external-hexagon, morse-taper, overview]
 source_papers:
   - implants/mbl/lazzara-2006-platform-switching-new-concept
   - implants/mbl/salimi-2011-platform-switching-current-results
@@ -42,6 +42,9 @@ source_papers:
   - implants/mbl/hermann-2000-crestal-bone-changes-around-titanium
   - implants/mbl/hermann-2001-influence-size-microgap-crestal
   - implants/mbl/atieh-2010-platform-switching-marginal-bone-preservation
+  - implants/mbl/vigolo-2009-platform-switched-wide-diameter-external-hex-5year
+  - implants/mbl/canullo-2012-inward-inclined-platform-switching-18month
+  - implants/mbl/pinto-2025-external-hex-morse-taper-ps-pm-3year-rct
 evidence_level: synthesis
 source: synthesis
 relations:
@@ -70,6 +73,7 @@ relations:
 > - **[2026-10-17 추가] STH × 식립깊이 상호작용**: Terzioglu 2024 RCT(60개, 3군)에서 초치조정 조직 높이(STH, Supracrestal Tissue Height) ≤3mm + 치조정 식립(equicrestal)이 최대 MBL; 두꺼운 STH(>3mm) 또는 하방 식립이 얇은 조직 부위의 MBL을 보완. STH는 PS 임플란트 MBL의 독립 예측 인자 — 얇은 연조직 부위에서 치조정 PS 단독으로는 골소실이 충분히 억제되지 않음. Stacchi 2023 crossover RCT(102개 PS 원뿔 연결, 1mm vs 2mm 하방)에서 2mm 하방이 1년 임플란트 표면 노출 0% vs 11.8%(1mm) — MBL 차이는 NS지만 표면 피개 면에서 우위.
 > - **[2026-08-10 추가] 얼마나 벌려야 하나(offset magnitude)**: 기존 9편은 전부 "PS 했다/안 했다"만 비교했지 오프셋 크기 자체는 다루지 않았음 — 신규 4편(Hürzeler 2007·Canullo & Rasperini 2007·Rodríguez-Ciurana 2009·이들을 엮은 Gupta 2019 리뷰)이 실제 편측 미스매치 수치를 공급. Hürzeler 2007: **편측 0.45mm 축소가 골소실 방지에 "충분"**하다는, 이 위키에서 가장 구체적인 임계값 주장(단, 소규모·비무작위·단일 오프셋 시험). Canullo 2007은 1.0mm(가장 큰 값)도 효과 있었음을 보고(대조군 없는 증례군). 그러나 어느 연구도 오프셋 크기를 독립변수로 통제한 용량-반응 시험은 아니므로, **검증된 최소 임계값이나 dose-response 곡선은 여전히 확립되지 않음**. Rodríguez-Ciurana 2009는 별개로 임플란트 간 거리(<3mm 근접배치에서도 PS가 골첨부 보존) 데이터도 제공 — 오프셋 크기 질문과 혼동 금지.
 > - **기초 근거 3편 추가(2026-11-10)**: ① Hermann 2000(개 실험, 59개): 2피스 임플란트에서 마이크로갭 (Microgap)이 치조정 높이 이하에 있으면 그 위치가 골흡수를 정한다(계면~골 1.25–1.68 mm); 매식·비매식 차이 없음. ② Hermann 2001(60개): 골소실을 좌우하는 것은 **갭의 크기가 아니라 부품의 움직임** — 레이저 용접 1.06–1.28 mm vs 나사 유지 1.65–1.72 mm, 갭 크기(<10·50·100 µm)는 무영향. ③ Atieh 2010 SR+MA(10편·1,239개): 플랫폼 스위칭 (Platform Switching, PS)이 변연골 소실을 0.37 mm 줄이고(95% CI −0.55~−0.20) 실패율은 동일; 불일치 ≥0.4 mm에서 더 유리. 세 편 모두 초록 기반.
+> - **[2026-11-30 추가] EH(외측 육각, External Hexagon) 클러스터 — 연결방식이 PS 효과를 조건부로 만든다**: ① Vigolo 2009(전향적 대조, EH 광경 5mm 182개, 비무작위): 1년 PM 0.9±0.3mm vs PS 0.6±0.2mm(유의); 2–5년 추가 소실 없음 — **이 위키의 EH PM 5년 MBL 유일 원저 수치**. ② Canullo 2012(RCT, 18개월): EH-PM 1.6±0.3mm + 연조직 소실 2.4mm vs 내향경사(inward-inclined) PS 0.5±0.1mm + 0.6mm — 이 위키에서 EH PM vs PS 최대 차이(골 3×, 연조직 4×); 연조직 동시 측정으로 3층 기전 직접 지지. ③ **Pinto 2025(4군 스플릿마우스 RCT, 3년)**: EH+PS > MT+PS(vMBL, p<0.05); **MT+PM > MT+PS(p<0.05) — 모어스 테이퍼(MT)에서는 PM이 PS보다 오히려 유리**; EH+PS ≈ EH+PM(NS); MT+PS 수평MBL 시간경과 증가(p=0.009). 핵심: "PS는 항상 유리"는 단순화 — MT 임플란트에서는 반전. EH에서는 3년 기준 PS≈PM.
 > - **[2026-11-23 추가] 연조직 두께가 PS의 "보존력"을 조건부로 만든다 — 신규 5편**: ① Linkevicius 2015(103명·수평 일치 연결, 전문): 얇은 점막 1.65~1.81 mm vs 동종이식막 두껍게 0.31~0.34 mm vs 자연 두꺼움 0.44~0.47 mm — **연조직 증식만으로 매칭 연결에서도 골소실이 두꺼운 점막 수준으로 감소**. ② Linkevicius 2015(PS 80개, 초록): 점막 ≤2 mm에서 1년 1.17 mm vs >2 mm 0.21 mm(p<0.001) — **얇으면 스위칭만으로 부족**. ③ Linkevicius 2020(≤2 mm 32명·40개 2년 RCT): 1.5 mm 하방 식립 0.18±0.32 mm vs 골정상 텐팅 0.51±0.4 mm(p=.001); 텐팅은 두께 1.85→3.65 mm로 늘렸으나 골보존은 하방 식립이 우위 — **연조직 증가 ≠ 골보존**. ④ Terzioglu 2024(80개 RCT, 초록): STH ≤2 mm+치조정 식립에서 6개월 근심측 변화 유의 증가, STH >2 mm에선 깊이 무영향 — 기존 3 mm 논문과 함께 **임계값은 2 mm vs 3 mm로 아직 불일치**. ⑤ Zukauskas 2021(66명 증례대조, 초록): 얇은 연조직+하방 PS군이 2개월 −0.69 mm로 두꺼운 연조직+상방 매칭군 0.2 mm보다 **더 큰 골소실** — 연결·깊이·조직 3변수가 동시에 달라 인과 귀속 불가, "얇으면 무조건 하방 PS"에 대한 유일한 역신호. 종합: PS의 골보존은 **수평 오프셋 단독이 아니라 IAJ 주변 연조직 공간(두께·깊이·증식술식)의 조건부 결과**다.
 
 ## Three-line Summary
@@ -133,6 +137,9 @@ Platform switching is one of the more strongly convergent implant design questio
 | [[implants/mbl/linkevicius-2020-submerged-healing-abutment-subcrestal-soft-tissue]] | rct (2yr, thin tissue ≤2 mm, PS bone-level), abstract-only | 32 patients / 40 implants | 1.5 mm subcrestal: 0.18±0.32 mm crestal loss | Epicrestal + soft-tissue tenting: 0.51±0.4 mm | p=.001; tenting raised tissue 1.85→3.65 mm (p=.005) but did not match subcrestal bone preservation |
 | [[implants/mbl/terzioglu-2024-supracrestal-height-marginal-bone-level-crestal-subcrestal]] | rct (12mo, STH≤2 vs >2 mm × crestal/subcrestal, PS), abstract-only | 34 patients / 80 implants | STH>2 mm: no difference by depth | STH≤2 mm + crestal: significantly greater mesial ΔMBC at 6mo | Threshold here is **2 mm**, not the 3 mm of the other Terzioglu 2024 paper |
 | [[implants/mbl/zukauskas-2021-implant-placement-depth-soft-tissue-crestal-stability]] | case-control (2mo and 1yr), abstract-only | 66 patients | Thin tissue + subcrestal PS: −0.69 mm (2mo), −0.6 mm (1yr) | Thick tissue + supracrestal matching: 0.2 mm (2mo), 0.28 mm (1yr) | P<0.05 — **contrary direction**, but connection type, depth and tissue thickness co-vary; no single-factor attribution |
+| [[implants/mbl/vigolo-2009-platform-switched-wide-diameter-external-hex-5year]] | prospective controlled (5yr, **EH wide-diameter**, non-randomized jaw-quadrant) | 182 implants / 144 patients | PS 0.6 ± 0.2 mm @1yr; stable 2–5yr; 100% survival | PM 0.9 ± 0.3 mm @1yr; stable 2–5yr | Significant @1yr; NS yr 2–5 — **EH PM 5yr MBL reference datum in this wiki** |
+| [[implants/mbl/canullo-2012-inward-inclined-platform-switching-18month]] | rct (18mo, **EH control** vs inward-inclined PS) | abstract-only | Inward-inclined PS: 0.5 ± 0.1 mm MBL + 0.6 mm ST loss | EH-PM: 1.6 ± 0.3 mm MBL + 2.4 mm ST loss | All timepoints significant — largest EH PS vs PM contrast in this wiki; simultaneous ST measurement |
+| [[implants/mbl/pinto-2025-external-hex-morse-taper-ps-pm-3year-rct]] | **4-arm split-mouth RCT** (3yr; EH+PS, EH+PM, MT+PS, MT+PM) | abstract-only | EH+PS: best vMBL among EH groups (NS vs EH+PM); MT+PM: best vMBL overall; MT+PS hMBL ↑ over time (p=0.009) | EH+PS ≈ EH+PM (NS); **MT+PM > MT+PS (p<0.05)** | EH+PS > MT+PS (p<0.05); MT+PM > MT+PS (p<0.05) — **connection × configuration interaction; reversed pattern for MT** |
 
 ## Offset Magnitude — How Much Mismatch Is Needed?
 
@@ -215,6 +222,39 @@ Five newly ingested papers move the tissue question from a footnote to a central
 9. **[Added 2026-10-17] Use OAOT where the restorative protocol allows it** — OAOT reduces MBL by an additional ~0.23 mm in PS conical-connection implants (Abayov 2026 SR+MA, Calatrava 2024 strongest RCT). Place the final abutment at or immediately after second-stage surgery and avoid provisional-to-final exchanges. Where a provisional phase is unavoidable, minimize the number of abutment changes. The 5-year data (Sanz-Sánchez 2024) shows the effect is numerically persistent but failed significance — do not overstate long-term certainty.
 10. **[Added 2026-10-17; revised 2026-11-23] Thin STH at a PS implant site calls for subcrestal placement or soft-tissue thickening — not equicrestal PS alone** — measure tissue height pre-operatively. The numeric cutoff is not settled: one Terzioglu 2024 RCT uses ≤3 mm, another (2026-11-23 addition) uses ≤2 mm; both agree that thin + equicrestal is the worst combination and that >2–3 mm permits equicrestal placement. For ≤2 mm tissue, the strongest direct comparison is Linkevicius 2020's 2-year RCT: 1.5 mm subcrestal beat epicrestal tenting on bone loss (0.18 vs 0.51 mm, p=.001), even though tenting successfully thickened the tissue. If soft-tissue augmentation is chosen instead, Linkevicius 2015 shows a membrane thickening procedure can restore thick-mucosa-level bone outcomes even with a *matching* connection. In esthetic zones, 2 mm subcrestal also reduces implant surface exposure (0% vs 11.8%, Stacchi 2023). Zukauskas 2021 is a confounded counter-signal — do not claim the rule is universal.
 
+## External Hexagon Connection — Connection-Type × Platform-Configuration Interaction
+
+**[Added 2026-11-30, 3 papers]** The synthesis above implicitly assumes the platform-switching effect applies uniformly across connection types, because every SR+MA in the cluster pools heterogeneous designs. Three newly ingested papers address external-hexagon (EH) implants specifically — the original Brånemark-era external-hex design — and the most recent one provides the first 4-arm RCT crossing connection type against platform configuration simultaneously.
+
+### EH Reference Values
+
+**What PM costs with EH — the 5-year datum.** [[implants/mbl/vigolo-2009-platform-switched-wide-diameter-external-hex-5year]] (non-randomized prospective, 182 EH 5mm-diameter single implants, 144 patients, jaw-quadrant allocation, posterior jaws) is the only 5-year controlled study in this wiki reporting EH platform-matched bone loss directly: PM 0.9±0.3mm vs PS 0.6±0.2mm at 1 year (significant); years 2–5 showed no additional significant change in either group; 100% survival both groups. The 0.9mm 1-year PM value is consistent with the Kim 2022 retrospective's EH 1.23mm at 1 year (non-specified PM/PS status) and places EH matched-connection bone loss in the 0.5–1.5mm first-year expected range. The 2-to-5-year stabilization finding aligns with the Hermann 2000/2001 mechanistic data: once biologic width has reestablished around the crestal interface, further loss stops. **Non-randomized jaw-quadrant assignment is the key limitation** — systematic anatomical differences between quadrants cannot be excluded.
+
+**Largest PS vs PM contrast with EH — simultaneous soft-tissue measurement.** [[implants/mbl/canullo-2012-inward-inclined-platform-switching-18month]] (RCT, 18 months, EH-PM control vs inward-inclined amplified-PS abutment, same implant body) showed the largest EH PM vs PS difference in this wiki: 1.6±0.3mm + 2.4mm soft-tissue loss (PM control) vs 0.5±0.1mm + 0.6mm (inward-inclined PS), all timepoints significant. This is the only paper in this wiki cluster that simultaneously measures marginal bone loss and soft-tissue level change — the 4× soft-tissue advantage of PS directly supports the three-layer biologic mechanism: when the IAJ sits at the crestal bone, biologic width remodeling takes bone and soft tissue; shifting the IAJ inward allows biologic width to form laterally within the platform step rather than apically. **The inward-inclined design amplifies the standard PS offset** — it may not generalize directly to commercially available PS abutments with smaller per-side mismatch.
+
+### Pinto 2025 — The Connection × Configuration Interaction
+
+[[implants/mbl/pinto-2025-external-hex-morse-taper-ps-pm-3year-rct]] (4-arm split-mouth RCT, 3 years; EH+PS, EH+PM, MT+PS, MT+PM) is the first study in this wiki that tests connection type and platform configuration as crossed independent variables, isolating their interaction. Its findings require a revision of the "PS reduces MBL regardless of implant design" framing:
+
+| Comparison | Direction | Significance |
+|---|---|---|
+| EH+PS vs MT+PS (vMBL) | EH+PS better | p<0.05 |
+| **MT+PM vs MT+PS (vMBL)** | **MT+PM better** | **p<0.05** |
+| EH+PS vs EH+PM (vMBL) | NS | p>0.05 |
+| MT+PS horizontal MBL over time | Increases | p=0.009 |
+
+**The counterintuitive finding**: for MT implants, PM produced *better* outcomes than PS at 3 years, and MT+PS showed progressive horizontal MBL increase. For EH implants, PS and PM were equivalent at 3 years — contrary to the direction shown in meta-analyses that pool across connection types, though consistent with Vigolo 2009's stabilization finding (PS advantage early; both groups stable long-term).
+
+**Mechanistic reasoning.** The MT connection's cold-weld conical seal may already contain the bacterial and mechanical challenge at the IAJ, so the inward microgap shift that benefits EH (by moving an otherwise-exposed crestal microgap away from bone) provides no additional advantage for MT — and may instead create an unfavorable stress pattern at the interface. The MT+PS horizontal MBL increase over time (p=0.009) is a distinct warning: it suggests progressive change rather than early-only remodeling, though without full text the clinical magnitude is unknown.
+
+**Reconciling Canullo 2012 and Pinto 2025 for EH.** Canullo 2012 showed EH-PM 1.6mm vs inward-inclined PS 0.5mm at 18 months (p<0.05); Pinto 2025 showed EH+PS ≈ EH+PM at 3 years (NS). These need not be contradictory:
+1. Canullo's inward-inclined design is a larger-offset amplified PS geometry; standard PS components likely show a smaller difference than 1.1mm.
+2. Vigolo 2009 shows EH bone loss concentrates in year 1 and stabilizes; the EH+PS and EH+PM groups in Pinto 2025 may both have undergone year-1 remodeling and converged by year 3 — consistent with Vigolo's observation.
+
+**Practical upshot for clinical practice.** For EH implants: PS shows an early advantage (~0.3mm at 1 year per Vigolo 2009) that is not detectable at 3 years for standard (non-amplified) offsets; for amplified inward-inclined designs the difference persists to 18 months (Canullo 2012). For MT implants: Pinto 2025 raises a flag that MT+PM may outperform MT+PS at 3 years — a finding that, if confirmed, would significantly restrict the universal PS recommendation. One 3-year 4-arm RCT from an abstract is insufficient to change practice, but MT+PS should not be recommended over MT+PM until this finding is replicated.
+
+**Update to Clinical Decision Point #1 (revised 2026-11-30):** The recommendation to "default to platform switching when the restorative system allows it" now carries a connection-type caveat: for EH implants the evidence supports PS (or at minimum does not contradict it at any follow-up); for MT implants, Pinto 2025 raises a flag that MT+PM may outperform MT+PS at 3 years.
+
 ## Gaps & Future Research
 
 - **[Partially closed 2026-08-10]** How much horizontal mismatch is needed was previously an unaddressed question — 4 newly ingested papers ([[implants/mbl/hurzeler-2007-peri-implant-bone-level-platform-switched]], [[implants/mbl/canullo-2007-platform-switching-immediate-extraction-sockets]], [[implants/mbl/rodriguez-ciurana-2009-interimplant-distance-platform-switched-bone-crest]], [[implants/mbl/gupta-2019-platform-switching-crestal-bone-loss-sr]]) now supply per-study offset dimensions (see § Offset Magnitude above) and one specific threshold claim (0.45mm/side, Hürzeler 2007). Still open: no study within this wiki varies offset magnitude as its own controlled independent variable, so a true dose-response curve or validated minimum-effective threshold remains unestablished.
@@ -232,6 +272,10 @@ Five newly ingested papers move the tissue question from a footnote to a central
 - **[Partially closed 2026-10-17] Stacchi 2023 closes part of the "1mm vs 2mm subcrestal" gap**: MBL is not different, but surface exposure is. The question of whether reduced surface exposure translates to lower long-term peri-implantitis incidence is not addressed by the 1-year data — it remains an open question.
 - **[New 2026-11-23] The thin-tissue cutoff is unresolved: 2 mm vs 3 mm.** The two Terzioglu 2024 papers (different DOI, different coauthors, n=60 and n=80) use ≤3 mm and ≤2 mm thresholds respectively; Linkevicius 2015 uses 2 mm for the PS subgroup analysis. All agree on direction, but no dose-response or power-calibrated threshold study exists. The 2–3 mm range should be presented as a clinical guide, not a validated boundary.
 - **[New 2026-11-23] Subcrestal placement vs soft-tissue thickening has one direct comparison, and it favors placement.** Linkevicius 2020's 2-year RCT (subcrestal 0.18 mm vs epicrestal + tenting 0.51 mm) suggests that simply increasing tissue thickness does not reproduce the bone benefit of a deeper IAJ. The membrane-thickening result (Linkevicius 2015, matching connection) came from a different design and cannot be pooled with it. No study has compared the two remedies head-to-head in the same thin-tissue PS population at >2 years.
+- **[New 2026-11-30] MT connection + PS is the largest unresolved question in this cluster.** Pinto 2025 is a single 4-arm split-mouth RCT (abstract-only), and its finding that MT+PM > MT+PS (p<0.05) is not supported or contradicted by any other study in this wiki that stratifies by MT specifically. All existing SR+MA pool connection types. Replication with a full-text, powered, parallel-group RCT is needed before clinical guidance for MT systems can be revised.
+- **[New 2026-11-30] Vigolo 2009's jaw-quadrant allocation introduces systematic anatomic confounding.** The right vs left jaw-quadrant assignment means the two groups may differ in bone density, occlusal loading pattern, and musculature — confounders the study cannot control. No other parallel-group EH PM/PS study with 5-year follow-up exists in this wiki.
+- **[New 2026-11-30] Canullo 2012's inward-inclined design may not generalize to commercial PS components.** The abstract does not specify the per-side offset; the inward-inclined geometry is a research prototype that amplifies the standard PS horizontal offset. Whether standard PS abutments would reproduce the 1.1mm and 2.4mm advantages at 18 months cannot be determined from what the wiki holds.
+- **[New 2026-11-30] MT+PS horizontal MBL increase over time (Pinto 2025, p=0.009) has no magnitude data.** The direction is known from the abstract, but the absolute change and the clinical significance of "increases over time" cannot be assessed without full-text data or additional studies.
 - **[New 2026-11-23] The one contrary signal cannot be resolved from the abstract.** Zukauskas 2021 co-varies connection type, placement depth and tissue thickness, so its larger bone loss in thin/subcrestal PS sites may reflect any of the three. A factorial design holding two of them constant is needed before the "thin → subcrestal PS" rule can be treated as causal rather than associational.
 
 ## Related Papers
@@ -279,6 +323,12 @@ Five newly ingested papers move the tissue question from a footnote to a central
 - [[implants/mbl/linkevicius-2020-submerged-healing-abutment-subcrestal-soft-tissue]] — 2-year RCT (32 patients, thin ≤2 mm), abstract-only: 1.5 mm subcrestal 0.18±0.32 mm vs epicrestal + tenting 0.51±0.4 mm (p=.001); tenting gained tissue thickness but not bone preservation
 - [[implants/mbl/terzioglu-2024-supracrestal-height-marginal-bone-level-crestal-subcrestal]] — RCT (80 implants), abstract-only, **distinct from the other Terzioglu 2024 paper**: STH ≤2 mm + crestal placement → greater 6-month mesial ΔMBC; STH >2 mm → no depth effect
 - [[implants/mbl/zukauskas-2021-implant-placement-depth-soft-tissue-crestal-stability]] — case-control (66 patients), abstract-only: the only contrary signal (thin + subcrestal PS −0.69 mm vs thick + supracrestal matching 0.2 mm at 2 months), confounded by three co-varying variables
+
+**[Added 2026-11-30, 3 papers — EH connection cluster]**
+
+- [[implants/mbl/vigolo-2009-platform-switched-wide-diameter-external-hex-5year]] — prospective controlled (EH wide-diameter, 182 implants, 5yr): EH PM 0.9±0.3mm vs PS 0.6±0.2mm @1yr; stable 2–5yr; 100% survival — the EH PM 5-year reference datum in this wiki; abstract-only
+- [[implants/mbl/canullo-2012-inward-inclined-platform-switching-18month]] — RCT (EH, 18mo): inward-inclined amplified PS 0.5±0.1mm + ST 0.6mm vs EH-PM 1.6±0.3mm + ST 2.4mm; largest PS vs PM contrast in this wiki; simultaneous ST measurement confirms three-layer biologic mechanism; abstract-only
+- [[implants/mbl/pinto-2025-external-hex-morse-taper-ps-pm-3year-rct]] — **4-arm split-mouth RCT** (3yr; EH+PS, EH+PM, MT+PS, MT+PM): EH+PS > MT+PS and MT+PM > MT+PS (both p<0.05); EH+PS ≈ EH+PM (NS); MT+PS hMBL ↑ over time (p=0.009); first study in this wiki crossing connection type × platform configuration; abstract-only
 
 ## Related Overviews
 
