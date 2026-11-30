@@ -1,0 +1,529 @@
+<!--
+---
+title: "3Y·4Y·5Y 지르코니아 — 미세구조에서 다층 디스크까지 (인터랙티브 설명서)"
+type: interactive
+date: 2026-11-30
+status: done
+category: prosth
+agenda: agenda/2026-11-30_zirconia-yttria-grades-explainer.md
+source_wiki:
+  - wiki/overviews/zirconia-yttria-grades-microstructure-explainer.md
+  - wiki/dental-materials/zirconia/zhang-2017-novel-zirconia-materials-in-dentistry.md
+  - wiki/dental-materials/zirconia/yan-2018-load-bearing-capacity-lithium-disilicate.md
+  - wiki/dental-materials/zirconia/nassary-zadeh-2018-flexural-strength-fracture-toughness-translucency.md
+  - wiki/dental-materials/zirconia/inokoshi-2023-layer-characteristics-strength-gradient-multilayered.md
+  - wiki/dental-materials/zirconia/hergeroder-2022-testing-designs-flexural-strength-3ytzp-5ypsz.md
+  - wiki/dental-materials/zirconia/cesar-2024-dental-zirconia-15years-material-processing.md
+  - wiki/dental-materials/zirconia/ban-2023-dental-zirconia-types-development-review.md
+  - wiki/prosthetic-materials/kui-2023-translucent-zirconia-fixed-prosthodontics-overview.md
+  - wiki/dental-materials/zirconia/kengtanyakich-2020-hydrothermal-degradation-cubic-translucent-zirconia.md
+  - wiki/prosthetic-materials/waldecker-2026-multilayer-zirconia-rbfpd-load-bearing.md
+tags: [zirconia, 3y-tzp, 4y-psz, 5y-psz, multilayer, translucency, flexural-strength, explainer, interactive]
+---
+-->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3Y·4Y·5Y 지르코니아</title>
+<style>
+  :root {
+    --bg: #F2F3EF;
+    --surface: #FFFFFF;
+    --text: #1A2030;
+    --muted: #5F6675;
+    --line: #D9DCD3;
+    --accent: #2F7FD1;
+    --accent-soft: #CFE3F7;
+    --tetra: #E7E9E3;
+    --mono: #E58A3A;
+    --ok: #2E8B57;
+    --warn: #C98A12;
+    --bad: #C0392B;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font-family: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+    line-height: 1.55; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 20px 16px 64px; }
+  header h1 { font-size: 28px; line-height: 1.2; margin: 8px 0 6px; letter-spacing: -0.5px; }
+  header h1 em { color: var(--accent); font-style: normal; }
+  header p { color: var(--muted); margin: 0 0 12px; font-size: 14px; }
+  .grade-bar { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 10px 0;
+    display: flex; gap: 8px; align-items: center; flex-wrap: wrap; border-bottom: 1px solid var(--line); }
+  .grade-bar span { font-size: 13px; color: var(--muted); margin-right: 4px; }
+  .gbtn { border: 1px solid var(--line); background: var(--surface); color: var(--text);
+    padding: 8px 16px; border-radius: 999px; font-weight: 700; cursor: pointer; font-size: 15px; }
+  .gbtn[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+  section.fig { background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+    padding: 18px; margin-top: 18px; }
+  .figno { font-size: 12px; letter-spacing: 2px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+  .fig h2 { font-size: 22px; margin: 4px 0 4px; line-height: 1.25; }
+  .fig h2 em { color: var(--accent); font-style: normal; }
+  .lead { color: var(--muted); font-size: 14px; margin: 0 0 12px; }
+  canvas { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid var(--line); background: #fff; }
+  .row { display: flex; gap: 14px; flex-wrap: wrap; }
+  .row > * { flex: 1 1 260px; min-width: 0; }
+  .stat { font-size: 30px; font-weight: 800; color: var(--accent); line-height: 1.1; }
+  .stat small { font-size: 13px; color: var(--muted); font-weight: 500; display: block; }
+  .src { font-size: 12px; color: var(--muted); margin-top: 10px; }
+  .src b { color: var(--text); font-weight: 600; }
+  .btn { border: 1px solid var(--accent); background: var(--surface); color: var(--accent);
+    padding: 7px 14px; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 14px; }
+  .btn.solid { background: var(--accent); color: #fff; }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0; }
+  .chip { font-size: 12px; border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px;
+    cursor: pointer; background: var(--surface); user-select: none; }
+  .chip[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); }
+  .bars { margin-top: 8px; }
+  .barrow { display: grid; grid-template-columns: 150px 1fr; gap: 8px; align-items: center; margin: 6px 0; font-size: 13px; }
+  .track { position: relative; height: 22px; background: #F4F5F1; border-radius: 6px; border: 1px solid var(--line); }
+  .seg { position: absolute; top: 3px; height: 14px; border-radius: 4px; background: var(--accent); opacity: .85; }
+  .seg.lds { background: #7B8794; }
+  .seg.pt { width: 6px !important; margin-left: -3px; background: var(--text); }
+  .seg .lab { position: absolute; left: 100%; margin-left: 6px; top: -2px; white-space: nowrap; font-size: 12px; color: var(--text); }
+  .axis { display: grid; grid-template-columns: 150px 1fr; gap: 8px; font-size: 11px; color: var(--muted); }
+  .axis div:last-child { display: flex; justify-content: space-between; }
+  .callout { border-left: 4px solid var(--accent); background: #F3F8FD; padding: 10px 12px; border-radius: 6px; font-size: 14px; margin-top: 12px; }
+  .callout.warn { border-color: var(--warn); background: #FDF7EA; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; }
+  .v { font-weight: 700; white-space: nowrap; }
+  .v.ok { color: var(--ok); } .v.warn { color: var(--warn); } .v.bad { color: var(--bad); }
+  .tablewrap { overflow-x: auto; }
+  .legend { display: flex; gap: 14px; font-size: 12px; color: var(--muted); margin-top: 8px; flex-wrap: wrap; }
+  .sw { display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: -2px; margin-right: 4px; border: 1px solid #9AA0A6; }
+  input[type=range] { width: 100%; }
+  .readout { font-size: 15px; margin-top: 8px; }
+  .readout b { color: var(--accent); }
+  footer { margin-top: 28px; font-size: 12px; color: var(--muted); }
+  @media (max-width: 560px) {
+    header h1 { font-size: 23px; }
+    .barrow, .axis { grid-template-columns: 96px 1fr; }
+    .fig h2 { font-size: 19px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="figno">Dental Materials · Explainer</div>
+    <h1>지르코니아는 <em>한 가지 재료가 아니다</em></h1>
+    <p>3Y·4Y·5Y의 숫자 하나가 미세구조 → 강도 → 투광성 → 적응증 → 다층 디스크까지 결정한다. 수치는 위키 보유 논문에서만 가져왔고, 출처를 그림마다 표기했다. 결정립 그림은 개념도(schematic)다.</p>
+  </header>
+
+  <div class="grade-bar" role="group" aria-label="지르코니아 grade 선택">
+    <span>Grade</span>
+    <button class="gbtn" data-g="3Y" aria-pressed="true">3Y-TZP</button>
+    <button class="gbtn" data-g="4Y" aria-pressed="false">4Y-PSZ</button>
+    <button class="gbtn" data-g="5Y" aria-pressed="false">5Y-PSZ</button>
+  </div>
+
+  <!-- FIG 01 -->
+  <section class="fig" id="f1">
+    <div class="figno">Fig. 01 — Monolithic zirconia</div>
+    <h2>숫자는 <em>이트리아 함량</em>이다</h2>
+    <p class="lead">3Y = 3 mol%, 4Y = 4 mol%, 5Y = 5 mol% 이트리아(Yttria, Y₂O₃). 이트리아가 많을수록 입방정(cubic phase)이 안정화된다.</p>
+    <div class="row">
+      <div><canvas id="cv1" width="520" height="300" aria-label="선택 grade의 결정립 개념도"></canvas>
+        <div class="legend"><span><i class="sw" style="background:var(--tetra)"></i>정방정 (tetragonal)</span><span><i class="sw" style="background:var(--accent)"></i>입방정 (cubic)</span></div>
+      </div>
+      <div>
+        <div class="stat" id="f1mol">3 mol%<small>이트리아 (Y₂O₃)</small></div>
+        <div class="stat" id="f1cub" style="margin-top:14px">29%<small>입방정 비율 — Yan 2018 Rietveld 실측 (Luxisse 한 제품군)</small></div>
+        <div class="stat" id="f1grain" style="margin-top:14px">0.54 µm<small>평균 결정립 크기 — Yan 2018</small></div>
+      </div>
+    </div>
+    <div class="src">출처: <b>Yan 2018</b> J Mech Behav Biomed Mater (전문) · <b>Ban 2023</b> grade 체계</div>
+  </section>
+
+  <!-- FIG 02 -->
+  <section class="fig" id="f2">
+    <div class="figno">Fig. 02 — The microstructure</div>
+    <h2>이트리아↑ → <em>입방정↑</em> — 그러나 grade 라벨이 비율을 고정하진 않는다</h2>
+    <p class="lead">같은 "3Y"라도 출처마다 입방정 비율이 다르다. 출처를 바꿔 보라.</p>
+    <div class="chips" id="f2src" role="group" aria-label="입방정 비율 출처">
+      <span class="chip" data-s="yan" aria-pressed="true">Yan 2018 (Rietveld)</span>
+      <span class="chip" data-s="cesar" aria-pressed="false">Cesar 2024 (리뷰)</span>
+      <span class="chip" data-s="keng" aria-pressed="false">Kengtanyakich 2020 (상용 범주)</span>
+      <span class="chip" data-s="card" aria-pressed="false">SNS 카드뉴스 주장</span>
+    </div>
+    <div class="bars" id="f2bars"></div>
+    <div class="axis"><div></div><div><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div></div>
+    <div class="callout warn" id="f2note"></div>
+  </section>
+
+  <!-- FIG 03 -->
+  <section class="fig" id="f3">
+    <div class="figno">Fig. 03 — Why 3Y is tough</div>
+    <h2>정방정 결정립이 <em>균열을 멈춘다</em></h2>
+    <p class="lead">균열 첨단의 정방정 결정이 단사정(monoclinic)으로 변하며 부피가 늘어 국소 압축응력을 만든다 — 변태강화(transformation toughening). 입방정은 변하지 않는다.</p>
+    <canvas id="cv3" width="620" height="300" aria-label="균열 진행 개념도"></canvas>
+    <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">
+      <button class="btn solid" id="f3go">균열 진행 ▶</button>
+      <button class="btn" id="f3reset">초기화</button>
+    </div>
+    <div class="legend"><span><i class="sw" style="background:var(--tetra)"></i>정방정</span><span><i class="sw" style="background:var(--accent)"></i>입방정</span><span><i class="sw" style="background:var(--mono)"></i>변태된 단사정</span></div>
+    <div class="readout" id="f3read"></div>
+    <div class="src">기전: <b>Ban 2023</b>, <b>Hergeröder 2022</b>(서론·고찰) · 파괴인성: 3Y-TZP 3.5–4.5 vs LDS 2–2.5 MPa·m½ (<b>Yan 2018</b> 서론), 입방정 &gt;30% grade &lt;3.5 MPa·m½ (<b>Kengtanyakich 2020</b>) · 개념도는 정량 모델이 아님</div>
+  </section>
+
+  <!-- FIG 04 -->
+  <section class="fig" id="f4">
+    <div class="figno">Fig. 04 — Strength</div>
+    <h2>한 단계마다 <em>강도를 치른다</em></h2>
+    <p class="lead">서열(3Y &gt; 4Y &gt; 5Y)은 일관되지만 절대값은 문헌·시험법마다 다르다. 출처를 켜고 꺼 보라. 막대 = 범위, 점 = 단일 실측값.</p>
+    <div class="chips" id="f4src" role="group" aria-label="강도 출처"></div>
+    <div class="bars" id="f4bars"></div>
+    <div class="axis"><div></div><div><span>0</span><span>400</span><span>800</span><span>1200</span><span>1600 MPa</span></div></div>
+    <div class="callout">같은 시편이라도 ball-on-three-balls가 piston-on-three-balls보다 약 20% 높게 나온다 (<b>Hergeröder 2022</b>). 강도 수치를 볼 땐 시험법부터 확인할 것.</div>
+  </section>
+
+  <!-- FIG 05 -->
+  <section class="fig" id="f5">
+    <div class="figno">Fig. 05 — Translucency</div>
+    <h2>빛은 더 들어온다. <em>그래도 유리는 아니다.</em></h2>
+    <p class="lead">입방정은 광학적으로 등방성이라 결정립 경계 산란이 적다. 5Y의 투광성은 리튬다이실리케이트(LDS)에 근접하지만 같지는 않다.</p>
+    <canvas id="cv5" width="620" height="260" aria-label="투광성 개념도"></canvas>
+    <div class="callout">상용 입방/정방 지르코니아 6종: 모두 LDS보다 투광성·와이블 신뢰도가 낮았고, 강도는 통계적으로 같아도(P=.259) 투광성은 제품마다 크게 달랐다 (<b>Nassary Zadeh 2018</b>, 초록). → 같은 grade 안에서도 제품 선택이 투광성을 좌우한다.</div>
+    <div class="src">5Y &gt; 4Y &gt; 3Y, 5Y ≈ LDS 근접: <b>Yan 2018</b> (1 mm, 한 제품군) · 광선 개수는 개념도</div>
+  </section>
+
+  <!-- FIG 06 -->
+  <section class="fig" id="f6">
+    <div class="figno">Fig. 06 — Where each one goes</div>
+    <h2>단독 강도와 <em>접착 후 하중지지력</em>은 다르다</h2>
+    <p class="lead">상아질 유사 기판에 접착하면 탄성계수가 낮은 LDS(95 GPa)가 지르코니아(210 GPa)보다 지지조직과 덜 어긋나 서열이 바뀐다.</p>
+    <div class="chips" role="group" aria-label="조건">
+      <span class="chip" data-m="free" aria-pressed="true">자유지지 이축강도 (MPa)</span>
+      <span class="chip" data-m="bond" aria-pressed="false">상아질 접착 하중지지 (N)</span>
+    </div>
+    <div class="bars" id="f6bars"></div>
+    <div class="callout" id="f6note"></div>
+    <div class="callout warn"><b>근거 공백 — ISO 6872 등급.</b> 카드뉴스는 "≥300 MPa 단관 · ≥500 MPa 대구치 포함 3유닛 · ≥800 MPa 4유닛 이상"(ISO 6872:2015)을 제시했지만, 규격 원문은 위키에 없다. 보유 근거의 적응증: 자유지지 다수 유닛 브릿지 → 3Y/4Y (<b>Yan 2018</b>, <b>Ban 2023</b>), 전치부 4–5Y는 단관 한정 (<b>Kui 2023</b>), 5Y 단독 RBFPD는 하중 안전역 부족 (<b>Waldecker 2026</b>).</div>
+    <div class="src">출처: <b>Yan 2018</b> (Luxisse 3Y/4Y/5Y vs IPS e.max CAD, n=10, 단조하중·평판). 3Y·4Y 자유지지 강도는 본문의 "LDS의 약 2배·1.5배"를 환산한 근사값. 피로하중에선 LDS가 더 빨리 열화할 수 있음(SCG 지수 20 vs 25).</div>
+  </section>
+
+  <!-- FIG 07 -->
+  <section class="fig" id="f7">
+    <div class="figno">Fig. 07 — Multilayer discs</div>
+    <h2>디스크 하나, <em>강도 둘</em></h2>
+    <p class="lead">강도구배(strength-gradient) 디스크는 층마다 이트리아가 다르다. 보철물을 위아래로 옮겨 연결부(connector)가 어느 층에 놓이는지 보라.</p>
+    <div class="chips" role="group" aria-label="디스크 제품">
+      <span class="chip" data-d="prime" aria-pressed="true">IPS e.max ZirCAD Prime</span>
+      <span class="chip" data-d="yml" aria-pressed="false">KATANA Zirconia YML</span>
+    </div>
+    <canvas id="cv7" width="620" height="320" aria-label="다층 디스크와 보철물 위치"></canvas>
+    <label for="f7pos" style="font-size:13px;color:var(--muted)">디스크 안 보철물 높이 (네스팅 위치)</label>
+    <input type="range" id="f7pos" min="0" max="100" value="45">
+    <div class="readout" id="f7read"></div>
+    <div class="callout">층 경계를 가로지른 시편의 강도는 enamel과 body 사이 — 계면은 약점이 아니다 (<b>Inokoshi 2023</b>). 3Y/5Y 다층 RBFPD는 블랭크 중심부 네스팅이 상단부보다 하중지지가 높았다 (<b>Waldecker 2026</b>, in-vitro).</div>
+    <div class="callout warn">"다층"이 전부 강도구배는 아니다. Katana UTML은 전 층 5Y의 <b>색상</b> 다층이라 층간 강도 차이의 근거가 아니며 (<b>Hergeröder 2022</b>), 5Y-PSZ 내면 알루미나 에어어브레이전은 강도를 562 → 358 MPa로 떨어뜨렸다(같은 논문).</div>
+    <div class="src">특성강도(Weibull scale, 4점 굽힘): <b>Inokoshi 2023</b> (초록) — YML body 1 값은 초록 미보고</div>
+  </section>
+
+  <!-- AUDIT -->
+  <section class="fig" id="audit">
+    <div class="figno">Fact-check</div>
+    <h2>카드뉴스 수치, <em>위키 근거와 대조</em></h2>
+    <div class="tablewrap"><table>
+      <thead><tr><th>카드 주장</th><th>보유 근거</th><th>판정</th></tr></thead>
+      <tbody>
+        <tr><td>3Y/4Y/5Y = 이트리아 함량</td><td>Yan 2018, Ban 2023</td><td class="v ok">확인</td></tr>
+        <tr><td>3Y 입방정 &lt;15%</td><td>29% (Yan) · 0% (Kengtanyakich T군)</td><td class="v bad">근거 없음</td></tr>
+        <tr><td>4Y &gt;25% · 5Y &gt;50% 입방정</td><td>4Y &gt;30% · 5Y &gt;50% (Cesar) · 57% · 69% (Yan)</td><td class="v ok">방향 확인</td></tr>
+        <tr><td>정방정이 균열을 멈춘다 (Hannink 2000)</td><td>Ban 2023, Hergeröder 2022 — Hannink 원문은 미보유</td><td class="v ok">기전 확인</td></tr>
+        <tr><td>3Y 900–1500 · 4Y 600–1000 · 5Y 400–900 MPa</td><td>리뷰 3Y 900–1200 · 4Y 700–900 · 5Y 400–700 / 실측 3Y 1133 · 5Y 562–593</td><td class="v warn">범위 겹침·카드가 넓음</td></tr>
+        <tr><td>투광성 3Y &lt; 4Y &lt; 5Y</td><td>Yan 2018 (한 제품군) · Nassary Zadeh 초록은 grade별 서열 없음</td><td class="v ok">확인 (Yan)</td></tr>
+        <tr><td>ISO 6872 ≥300 / ≥500 / ≥800 MPa 등급</td><td>규격 원문 미보유</td><td class="v warn">근거 공백</td></tr>
+        <tr><td>enamel 535–634 · body 911–989 MPa</td><td>Inokoshi 2023</td><td class="v ok">확인</td></tr>
+        <tr><td>다층 디스크 근거로 Hergeröder 2022</td><td>UTML = 색상 다층 5Y</td><td class="v bad">부적절 인용</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <footer>
+    근거 페이지: wiki/overviews/zirconia-yttria-grades-microstructure-explainer · Zhang &amp; Lawn 2018, Nassary Zadeh 2018, Inokoshi 2023은 초록만 보유. 결정립·균열·광선 그림은 개념도이며 정량 시뮬레이션이 아니다. 임상 적용의 최종 판단은 시술자의 몫.
+  </footer>
+</div>
+
+<script>
+/* llm-wiki cache-refresh */
+(function(){
+  /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
+  const PAGE_VERSION = '20261130-v1';
+  const _VK = 'zirconia_yttria_grades_explainer_ver';
+  const _HK = 'zirconia_yttria_grades_explainer_hidden';
+  try {
+    const sv = localStorage.getItem(_VK);
+    if (sv && sv !== PAGE_VERSION) { localStorage.setItem(_VK, PAGE_VERSION); location.reload(true); }
+    else localStorage.setItem(_VK, PAGE_VERSION);
+  } catch(e) {}
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) {
+      try { localStorage.setItem(_HK, Date.now()); } catch(e) {}
+    } else {
+      try {
+        const ht = parseInt(localStorage.getItem(_HK) || '0');
+        if (ht && (Date.now() - ht) > 30 * 60 * 1000) { localStorage.setItem(_HK, '0'); location.reload(true); }
+      } catch(e) {}
+    }
+  });
+})();
+
+/* ---------- 데이터 (모두 위키 보유 논문) ---------- */
+const GRADES = {
+  '3Y': { mol: 3, cubicYan: 0.29, grain: 0.54 },
+  '4Y': { mol: 4, cubicYan: 0.57, grain: 0.95 },
+  '5Y': { mol: 5, cubicYan: 0.69, grain: 1.33 },
+};
+const CUBIC_SRC = {
+  yan:   { label: 'Yan 2018 Rietveld', v: { '3Y': [29,29], '4Y': [57,57], '5Y': [69,69] },
+           note: 'Luxisse 한 제품군의 실측값. 3Y도 입방정이 29% — 카드뉴스의 "3Y <15%"와 다르다.' },
+  cesar: { label: 'Cesar 2024 리뷰', v: { '3Y': null, '4Y': [30,100], '5Y': [50,100] },
+           note: '리뷰는 하한만 제시(4Y >30%, 5Y >50%). 3Y 값은 제시되지 않음.' },
+  keng:  { label: 'Kengtanyakich 2020', v: { '3Y': [0,0], '4Y': [30,50], '5Y': [50,100] },
+           note: '상용 제품을 입방정 범주로 분류(T 0% · XT 30–50% · P >50%). grade 라벨 대응은 근사. 입방정 >30% 범주는 122 °C/8 h 노화 후 단사정 미검출(LTD 저항).' },
+  card:  { label: 'SNS 카드 주장', v: { '3Y': [0,15], '4Y': [25,100], '5Y': [50,100] },
+           note: '카드뉴스 주장(Zhang & Lawn 2018 인용). 원 리뷰는 초록만 보유해 수치 확인 불가 — 3Y <15%는 보유 실측과 불일치.' },
+};
+const STRENGTH_SRC = [
+  { id:'cesar', label:'Cesar 2024 (리뷰)', on:true, d:{ '3Y':[900,1200], '4Y':[700,900], '5Y':[600,700] } },
+  { id:'kui',   label:'Kui 2023 (리뷰)', on:true, d:{ '3Y':[1000,1200], '5Y':[400,600] } },
+  { id:'herg',  label:'Hergeröder 2022 (실측, Katana HT/UTML)', on:true, d:{ '3Y':[1133], '5Y':[562] } },
+  { id:'yan',   label:'Yan 2018 (실측)', on:true, d:{ '5Y':[593], 'LDS':[488] } },
+  { id:'card',  label:'SNS 카드 주장', on:false, d:{ '3Y':[900,1500], '4Y':[600,1000], '5Y':[400,900] } },
+];
+const BOND = {
+  free: { unit:'MPa', max:1300, rows:[ ['3Y-TZP',976,'≈976*'], ['4Y-PSZ',732,'≈732*'], ['5Y-PSZ',593,'593'], ['LDS (e.max CAD)',488,'488'] ],
+          note:'* 본문 "LDS의 약 2배·1.5배" 환산 근사값. 자유지지 상태에선 3Y > 4Y > 5Y ≈ LDS. 다수 유닛·장경간처럼 지지 없이 응력을 받는 보철엔 3Y/4Y가 적합(Yan 2018).' },
+  bond: { unit:'N', max:1400, rows:[ ['3Y-TZP',1195,'1195 ± 195'], ['4Y-PSZ',864,'864'], ['5Y-PSZ',715,'715'], ['LDS (e.max CAD)',872,'872'] ],
+          note:'상아질 접착 시 LDS 872 N ≈ 4Y 864 N > 5Y 715 N. 접착·법랑질 보존이 가능한 최소침습 수복에서 LDS가 5Y보다 유리할 수 있다(Yan 2018).' },
+};
+const DISCS = {
+  prime: { name:'IPS e.max ZirCAD Prime', layers:[ ['Enamel',535,0.25], ['Transition',693,0.20], ['Body',989,0.55] ] },
+  yml:   { name:'KATANA Zirconia YML',   layers:[ ['Enamel',634,0.25], ['Body 1',null,0.25], ['Body 2',923,0.25], ['Body 3',911,0.25] ] },
+};
+
+let grade = '3Y';
+
+/* ---------- 결정립 장 (개념도) ---------- */
+function rng(seed){ let s = seed >>> 0; return () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; }; }
+function makeField(w, h, n, seed){
+  const r = rng(seed), pts = [];
+  for (let i=0;i<n;i++) pts.push({ x:r()*w, y:r()*h, k:r() });
+  const owner = new Int16Array(w*h);
+  for (let y=0;y<h;y++) for (let x=0;x<w;x++){
+    let best=1e12, bi=0;
+    for (let i=0;i<n;i++){ const dx=pts[i].x-x, dy=pts[i].y-y, d=dx*dx+dy*dy; if (d<best){best=d;bi=i;} }
+    owner[y*w+x]=bi;
+  }
+  return { w, h, pts, owner };
+}
+function hexRGB(v){ const c=getComputedStyle(document.documentElement).getPropertyValue(v).trim(); const n=parseInt(c.slice(1),16); return [(n>>16)&255,(n>>8)&255,n&255]; }
+function paintField(ctx, F, cubicFrac, opts){
+  opts = opts || {};
+  const img = ctx.createImageData(F.w, F.h), d = img.data;
+  const T = hexRGB('--tetra'), C = hexRGB('--accent'), M = hexRGB('--mono'), L=[90,96,105];
+  for (let y=0;y<F.h;y++) for (let x=0;x<F.w;x++){
+    const i=y*F.w+x, o=F.owner[i];
+    const edge = (x>0 && F.owner[i-1]!==o) || (y>0 && F.owner[i-F.w]!==o);
+    let col = F.pts[o].k < cubicFrac ? C : T;
+    if (opts.mono && opts.mono.has(o)) col = M;
+    if (edge) col = L;
+    d[i*4]=col[0]; d[i*4+1]=col[1]; d[i*4+2]=col[2]; d[i*4+3]=255;
+  }
+  ctx.putImageData(img, 0, 0);
+}
+
+/* FIG 1 */
+const cv1 = document.getElementById('cv1'), c1 = cv1.getContext('2d');
+const F1 = makeField(cv1.width, cv1.height, 140, 7);
+function drawF1(){
+  const g = GRADES[grade];
+  paintField(c1, F1, g.cubicYan);
+  document.getElementById('f1mol').firstChild.nodeValue = g.mol + ' mol%';
+  document.getElementById('f1cub').firstChild.nodeValue = Math.round(g.cubicYan*100) + '%';
+  document.getElementById('f1grain').firstChild.nodeValue = g.grain.toFixed(2) + ' µm';
+}
+
+/* FIG 2 */
+let cubicSrc = 'yan';
+function drawF2(){
+  const s = CUBIC_SRC[cubicSrc], box = document.getElementById('f2bars');
+  box.innerHTML = '';
+  ['3Y','4Y','5Y'].forEach(g => {
+    const v = s.v[g], row = document.createElement('div'); row.className='barrow';
+    const name = document.createElement('div'); name.textContent = g + (g===grade?' ◀':''); name.style.fontWeight = g===grade?'700':'400';
+    const tr = document.createElement('div'); tr.className='track';
+    if (v){
+      const seg = document.createElement('div'); seg.className='seg' + (v[0]===v[1]?' pt':'');
+      seg.style.left = v[0] + '%'; seg.style.width = Math.max(v[1]-v[0],0) + '%';
+      const lab = document.createElement('span'); lab.className='lab';
+      lab.textContent = v[0]===v[1] ? v[0]+'%' : (v[1]===100 ? '>'+v[0]+'%' : (v[0]===0 ? '<'+v[1]+'%' : v[0]+'–'+v[1]+'%'));
+      if (v[0]===v[1]) { seg.style.width='6px'; }
+      if (v[1]===100) { lab.style.left='auto'; lab.style.right='4px'; lab.style.marginLeft='0'; lab.style.color='#fff'; }
+      seg.appendChild(lab); tr.appendChild(seg);
+    } else {
+      const na = document.createElement('span'); na.textContent='제시 안 됨'; na.style.cssText='font-size:12px;color:var(--muted);padding-left:8px;line-height:20px'; tr.appendChild(na);
+    }
+    row.appendChild(name); row.appendChild(tr); box.appendChild(row);
+  });
+  document.getElementById('f2note').textContent = s.note;
+}
+document.querySelectorAll('#f2src .chip').forEach(ch => ch.addEventListener('click', () => {
+  cubicSrc = ch.dataset.s;
+  document.querySelectorAll('#f2src .chip').forEach(c => c.setAttribute('aria-pressed', c===ch));
+  drawF2();
+}));
+
+/* FIG 3 — 균열 */
+const cv3 = document.getElementById('cv3'), c3 = cv3.getContext('2d');
+const F3 = makeField(cv3.width, cv3.height, 170, 23);
+let crackAnim = null, crackT = 0;
+const crackPath = (() => { const r = rng(5), p=[]; let x = cv3.width/2; for (let y=0;y<=cv3.height;y+=12){ p.push([x,y]); x += (r()-0.5)*26; } return p; })();
+function stopDepth(){ return grade==='3Y' ? 0.42 : grade==='4Y' ? 0.68 : 1.01; }
+function drawF3(){
+  const g = GRADES[grade], stop = stopDepth(), t = Math.min(crackT, stop);
+  const tipIdx = Math.floor(t*(crackPath.length-1)), tip = crackPath[tipIdx];
+  const mono = new Set();
+  if (crackT >= stop && stop < 1){
+    F3.pts.forEach((p,i) => { if (p.k >= g.cubicYan){ const dx=p.x-tip[0], dy=p.y-tip[1]; if (dx*dx+dy*dy < 62*62) mono.add(i); } });
+  }
+  paintField(c3, F3, g.cubicYan, { mono });
+  c3.strokeStyle = '#111'; c3.lineWidth = 3; c3.beginPath();
+  for (let i=0;i<=tipIdx;i++){ const p=crackPath[i]; i?c3.lineTo(p[0],p[1]):c3.moveTo(p[0],p[1]); }
+  c3.stroke();
+  const rd = document.getElementById('f3read');
+  if (crackT === 0) rd.innerHTML = '선택: <b>'+grade+'</b> — "균열 진행"을 눌러 보라.';
+  else if (crackT >= stop && stop < 1) rd.innerHTML = '<b>'+grade+'</b>: 균열 첨단 주변 정방정이 단사정(주황)으로 변태 → 압축응력 → <b>균열 정지</b>' + (grade==='4Y' ? ' (정방정이 적어 더 깊이 진행)' : '') + '.';
+  else if (crackT >= 1) rd.innerHTML = '<b>5Y</b>: 입방정 위주라 변태할 정방정이 부족 → <b>균열이 관통</b>.';
+}
+function runCrack(){
+  cancelAnimationFrame(crackAnim); crackT = 0;
+  const step = () => { crackT += 0.012; drawF3(); if (crackT < Math.min(stopDepth(),1)) crackAnim = requestAnimationFrame(step); else { crackT = Math.max(crackT, stopDepth()>=1?1:stopDepth()); drawF3(); } };
+  step();
+}
+document.getElementById('f3go').addEventListener('click', runCrack);
+document.getElementById('f3reset').addEventListener('click', () => { cancelAnimationFrame(crackAnim); crackT = 0; drawF3(); });
+
+/* FIG 4 — 강도 */
+function drawF4chips(){
+  const box = document.getElementById('f4src'); box.innerHTML='';
+  STRENGTH_SRC.forEach(s => { const c=document.createElement('span'); c.className='chip'; c.textContent=s.label; c.setAttribute('aria-pressed', s.on);
+    c.addEventListener('click', () => { s.on=!s.on; c.setAttribute('aria-pressed', s.on); drawF4(); }); box.appendChild(c); });
+}
+function drawF4(){
+  const box = document.getElementById('f4bars'); box.innerHTML='';
+  const MAX = 1600;
+  ['3Y','4Y','5Y','LDS'].forEach(g => {
+    STRENGTH_SRC.filter(s => s.on && s.d[g]).forEach((s, j) => {
+      const v = s.d[g], row=document.createElement('div'); row.className='barrow';
+      const nm=document.createElement('div'); nm.style.fontSize='12px';
+      nm.innerHTML = (j===0 ? '<b>'+(g==='LDS'?'LDS':g)+(g===grade?' ◀':'')+'</b> ' : '') + '<span style="color:var(--muted)">'+s.label.split(' (')[0]+'</span>';
+      const tr=document.createElement('div'); tr.className='track';
+      const seg=document.createElement('div'); seg.className='seg'+(g==='LDS'?' lds':'')+(v.length===1?' pt':'');
+      seg.style.left=(v[0]/MAX*100)+'%'; seg.style.width= v.length===1 ? '6px' : ((v[1]-v[0])/MAX*100)+'%';
+      if (s.id==='card') { seg.style.background='transparent'; seg.style.border='2px dashed var(--muted)'; }
+      if (g===grade) seg.style.opacity='1'; else seg.style.opacity='.45';
+      const lab=document.createElement('span'); lab.className='lab'; lab.textContent = v.length===1 ? v[0] : v[0]+'–'+v[1];
+      seg.appendChild(lab); tr.appendChild(seg); row.appendChild(nm); row.appendChild(tr); box.appendChild(row);
+    });
+  });
+}
+
+/* FIG 5 — 투광성 (개념도) */
+const cv5 = document.getElementById('cv5'), c5 = cv5.getContext('2d');
+function drawF5(){
+  const W=cv5.width, H=cv5.height; c5.clearRect(0,0,W,H);
+  const cols = [ ['3Y',0.29], ['4Y',0.57], ['5Y',0.69], ['LDS',0.8] ];
+  const cw = 70, gap = (W - cols.length*cw)/(cols.length+1), rays = 9;
+  c5.font = '700 16px system-ui'; c5.textAlign='center';
+  cols.forEach(([n,f],i) => {
+    const x = gap + i*(cw+gap), top=20, h=190;
+    c5.fillStyle = n==='LDS' ? '#F6F7F4' : '#E9ECE5'; c5.fillRect(x, top, cw, h);
+    c5.strokeStyle = n===grade ? '#2F7FD1' : '#9AA0A6'; c5.lineWidth = n===grade?3:1.5; c5.strokeRect(x, top, cw, h);
+    if (n==='LDS'){ c5.strokeStyle='#9AA0A6'; c5.lineWidth=1; const r=rng(3); for(let k=0;k<26;k++){ const a=x+6+r()*(cw-12), b=top+6+r()*(h-12), L=8+r()*8, th=r()*Math.PI; c5.beginPath(); c5.moveTo(a,b); c5.lineTo(a+Math.cos(th)*L, b+Math.sin(th)*L); c5.stroke(); } }
+    else { const r=rng(11+i); c5.strokeStyle='#B6BCB2'; c5.lineWidth=1; for(let k=0;k<20;k++){ const yy=top+r()*h; c5.beginPath(); c5.moveTo(x,yy); c5.lineTo(x+cw,yy+(r()-0.5)*10); c5.stroke(); } }
+    const pass = Math.round(rays * f);
+    for (let k=0;k<rays;k++){
+      const y = top + 14 + k*(h-28)/(rays-1);
+      c5.strokeStyle='#9AA0A6'; c5.setLineDash([6,4]); c5.lineWidth=2; c5.beginPath(); c5.moveTo(x-gap*0.6,y); c5.lineTo(x-4,y); c5.stroke();
+      if (k < pass){ c5.strokeStyle='#2F7FD1'; c5.beginPath(); c5.moveTo(x+cw+4,y); c5.lineTo(x+cw+gap*0.6,y); c5.stroke(); }
+      c5.setLineDash([]);
+    }
+    c5.fillStyle = '#1A2030'; c5.fillText(n, x+cw/2, top+h+26);
+  });
+}
+
+/* FIG 6 — 접착 */
+let bondMode = 'free';
+function drawF6(){
+  const m = BOND[bondMode], box=document.getElementById('f6bars'); box.innerHTML='';
+  m.rows.forEach(([n,v,lab]) => {
+    const row=document.createElement('div'); row.className='barrow';
+    const nm=document.createElement('div'); const isSel = n.startsWith(grade); nm.innerHTML = isSel?'<b>'+n+' ◀</b>':n;
+    const tr=document.createElement('div'); tr.className='track';
+    const seg=document.createElement('div'); seg.className='seg'+(n.startsWith('LDS')?' lds':'');
+    seg.style.left='0'; seg.style.width=(v/m.max*62)+'%'; seg.style.opacity = isSel||n.startsWith('LDS') ? '1' : '.55';
+    const l=document.createElement('span'); l.className='lab'; l.textContent = lab + ' ' + m.unit; seg.appendChild(l);
+    tr.appendChild(seg); row.appendChild(nm); row.appendChild(tr); box.appendChild(row);
+  });
+  document.getElementById('f6note').textContent = m.note;
+}
+document.querySelectorAll('#f6 .chip').forEach(ch => ch.addEventListener('click', () => {
+  bondMode = ch.dataset.m; document.querySelectorAll('#f6 .chip').forEach(c => c.setAttribute('aria-pressed', c===ch)); drawF6();
+}));
+
+/* FIG 7 — 다층 디스크 */
+const cv7 = document.getElementById('cv7'), c7 = cv7.getContext('2d');
+let disc = 'prime';
+function drawF7(){
+  const W=cv7.width, H=cv7.height, D=DISCS[disc]; c7.clearRect(0,0,W,H);
+  const x0=40, x1=W-40, top=20, bot=H-20, hh=bot-top;
+  let y=top; const bands=[];
+  D.layers.forEach(([n,mpa,frac],i) => {
+    const h = frac*hh, t = i/(D.layers.length-1);
+    const r = Math.round(207 - t*120), g = Math.round(227 - t*95), b = Math.round(247 - t*60);
+    c7.fillStyle = 'rgb('+r+','+g+','+b+')'; c7.fillRect(x0,y,x1-x0,h);
+    c7.fillStyle = '#1A2030'; c7.font='600 13px system-ui'; c7.textAlign='left';
+    c7.fillText(n + (mpa ? ' · '+mpa+' MPa' : ' · 미보고'), x0+8, y+18);
+    if (i>0){ c7.strokeStyle='#ffffff'; c7.setLineDash([6,4]); c7.beginPath(); c7.moveTo(x0,y); c7.lineTo(x1,y); c7.stroke(); c7.setLineDash([]); }
+    bands.push([y,y+h,n,mpa]); y+=h;
+  });
+  c7.strokeStyle='#1A2030'; c7.lineWidth=1.5; c7.strokeRect(x0,top,x1-x0,hh);
+  /* 3유닛 브릿지 외형 — 교합면 위(절단측), 연결부는 높이의 약 60% */
+  const pos = +document.getElementById('f7pos').value/100;
+  const bh = 120, by = top + pos*(hh-bh), bx = W/2-150, bw = 300;
+  c7.strokeStyle='#C0392B'; c7.lineWidth=3; c7.fillStyle='rgba(255,255,255,.35)';
+  c7.beginPath();
+  c7.moveTo(bx,by+10); c7.quadraticCurveTo(bx+50,by-6,bx+100,by+10); c7.quadraticCurveTo(bx+150,by-6,bx+200,by+10); c7.quadraticCurveTo(bx+250,by-6,bx+300,by+10);
+  c7.lineTo(bx+bw-6,by+bh); c7.lineTo(bx+bw-60,by+bh); c7.lineTo(bx+bw-70,by+bh*0.7); c7.lineTo(bx+bw-100,by+bh*0.62);
+  c7.lineTo(bx+100,by+bh*0.62); c7.lineTo(bx+70,by+bh*0.7); c7.lineTo(bx+60,by+bh); c7.lineTo(bx+6,by+bh); c7.closePath(); c7.fill(); c7.stroke();
+  const cy = by + bh*0.62;
+  c7.fillStyle='#C0392B'; [bx+100,bx+200].forEach(cx => { c7.beginPath(); c7.arc(cx,cy,6,0,Math.PI*2); c7.fill(); });
+  c7.font='600 12px system-ui'; c7.textAlign='center'; c7.fillText('연결부', bx+150, cy+18);
+  const band = bands.find(b => cy>=b[0] && cy<b[1]) || bands[bands.length-1];
+  const inc = bands.find(b => by+8>=b[0] && by+8<b[1]) || bands[0];
+  const rd = document.getElementById('f7read');
+  const body = /^Body/.test(band[2]);
+  rd.innerHTML = D.name + ' — 연결부 위치: <b>' + band[2] + '</b>' + (band[3] ? ' ('+band[3]+' MPa)' : ' (강도 미보고)') +
+    ' · 교합/절단면: <b>' + inc[2] + '</b>. ' + (body ? '연결부가 body 층에 있음 — 강도구배 디스크의 의도대로 배치.' : '<span style="color:var(--bad)">연결부가 enamel/transition 층에 걸림 — 보철물을 아래로 내려 body 층에 두는 편이 안전.</span>');
+}
+document.querySelectorAll('#f7 .chip').forEach(ch => ch.addEventListener('click', () => {
+  disc = ch.dataset.d; document.querySelectorAll('#f7 .chip').forEach(c => c.setAttribute('aria-pressed', c===ch)); drawF7();
+}));
+document.getElementById('f7pos').addEventListener('input', drawF7);
+
+/* grade 전역 선택 */
+function renderAll(){ drawF1(); drawF2(); drawF3(); drawF4(); drawF5(); drawF6(); drawF7(); }
+document.querySelectorAll('.gbtn').forEach(b => b.addEventListener('click', () => {
+  grade = b.dataset.g; document.querySelectorAll('.gbtn').forEach(x => x.setAttribute('aria-pressed', x===b));
+  cancelAnimationFrame(crackAnim); crackT = 0; renderAll();
+}));
+drawF4chips(); renderAll();
+</script>
+</body>
+</html>
