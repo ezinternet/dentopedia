@@ -2,7 +2,7 @@
 title: "골재생 (general) — bone-regeneration"
 authors: navigation
 year: 2026
-date: 2026-11-19
+date: 2026-11-30
 doi: N/A
 source: navigation
 category: bone-regeneration
@@ -16,21 +16,21 @@ tags: [navigation, category-index, bone-regeneration]
 > - **분야**: 골재생 (general)
 > - **범위**: Guided bone regeneration (GBR), barrier membranes (collagen/crosslinked/PTFE), bone graft substitutes (DBBM/BCP/β-TCP) & biomaterials, horizontal/vertical augmentation, peri-implantitis GBR, animal/biomechanics models.
 > - **하위 카테고리**: [[ridge-preservation]]
-> - **수록 논문**: 116편
+> - **수록 논문**: 117편
 
 ## Three-line Summary
 
 **Scope**: Guided bone regeneration (GBR), barrier membranes (collagen/crosslinked/PTFE), bone graft substitutes (DBBM/BCP/β-TCP) & biomaterials, horizontal/vertical augmentation, peri-implantitis GBR, animal/biomechanics models.
-**Indexed papers**: 116 papers in `wiki/bone-regeneration/`.
+**Indexed papers**: 117 papers in `wiki/bone-regeneration/`.
 **Sub-categories**: [[ridge-preservation]]
 
 ## 세줄요약
 
 **분야**: 골재생 (general)
-**수록 논문**: 116편
+**수록 논문**: 117편
 **하위 카테고리**: ridge-preservation
 
-## Papers in this Category (116)
+## Papers in this Category (117)
 
 | Paper |
 |---|
@@ -120,6 +120,7 @@ tags: [navigation, category-index, bone-regeneration]
 | [[rao-2026-allogeneic-bone-plug-versus-dbbm-gbr-pilot-rct|Partially demineralized allogeneic cancellous bone plug versus deproteinized bovine bone mineral for guided bone regeneration: a pilot randomized controlled clinical trial]] |
 | [[rogova-2025-histomorphometric-non-decalcified-bone-substitute-sr|Histomorphometric Assessment of Non-Decalcified Plastic-Embedded Specimens for Evaluation of Bone Regeneration Using Bone Substitute Materials — A Systematic Review]] |
 | [[rokn-2011-bone-formation-two-grafting-materials|Bone Formation with Two Types of Grafting Materials: A Histologic and Histomorphometric Study]] |
+| [[saleh-2026-ridge-augmentation-edentulous-maxilla-outcome-measures|Outcome Measures in Alveolar Ridge Augmentation in the Edentulous Maxilla: A Systematic Review and COSMIN Analysis]] |
 | [[sasaki-2021-barrier-membranes-tissue-regeneration-review|Barrier membranes for tissue regeneration in dentistry]] |
 | [[sculean-2015-wound-models-periodontal-bone-regeneration|Wound healing models for the regeneration of periodontal and bone defects]] |
 | [[seiler-2026-resorbable-scaffolds-alveolar-ridge-augmentation-sr|Resorbable scaffolds for alveolar ridge augmentation procedures: A systematic review]] |
