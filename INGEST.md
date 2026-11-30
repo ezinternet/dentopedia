@@ -445,6 +445,16 @@ When the audit flags one, read both pages and pick:
 
 **There is no 6th type, and this was tested — do not re-propose one without new evidence.** A ~13% minority of pairs are genuinely "orthogonal axes of the same decision" (e.g. arginine-dentifrice efficacy vs free-sugar intake threshold — same caries decision, non-overlapping measurement, neither extends the other). A `complements` type was evaluated 2026-07-17 and rejected on a natural experiment: of 20 randomly sampled pairs where an author had written "complementary" in prose, only **2 (10%)** were actually orthogonal — the rest were `reinforces`, `extends`, or nothing at all (one pair's only real link was "ingested in the same batch"). The relation is real but the label would be misapplied 9 times in 10. Leave those in prose `## Related Papers`.
 
+### 컨센서스 시리즈 — 권고 문구는 그룹 원 보고서에서 인용
+
+총괄 지침(umbrella guideline) + 그룹별 합의 보고서로 나뉜 컨센서스 시리즈를 인제스트할 때:
+
+1. **권고 문구의 1차 출처는 해당 그룹의 원 보고서다.** 총괄 지침 위키 페이지의 요약·의역을 다른 페이지나 overview에 옮겨 적지 않는다. 동의율, 투표수(찬성/반대/기권), 근거 라벨(aligned / not evaluable)도 원 보고서에서 가져온다.
+2. **인제스트할 때 기존 인용을 대조한다.** 새 그룹 보고서가 들어오면 그 권고 번호(예: `WG1_Rec4`)로 `grep -rn` 해서, 이미 그 권고를 인용한 wiki·overview 페이지의 문구를 원문과 비교한다. 어긋나면 `log-deviation.py <stem> source-data-issue "..."`로 기록하고, overview 정정은 별도 PR로 낸다.
+3. **동의율은 계산해 본다.** 인쇄된 %를 투표수로 다시 계산해서, 합의 기준선 근처(예: 75%) 값이 실제로는 미달인 경우를 표시한다.
+
+*Why (2026-11-30)*: 위키의 Schwarz 2026 총괄 지침 페이지는 GCCG `WG1_Rec4`를 "5–6개 선호"로 의역해 두었는데, Group 1 원 보고서 원문은 "최소 4개, 6개 제안(we suggest 6)"이었다. 이 의역이 four-vs-six overview의 결정 규칙("해부학이 허락하면 5–6개")에 그대로 옮겨져 있었다. WG4_Rec10·12도 같은 방향으로 원문보다 강하게 적혀 있었다. 또 Group 2 Rec6는 75%로 인쇄돼 있었지만 투표수로 계산하면 66/89 = 74.2%로 합의 기준선 미달이었다(같은 보고서의 다른 권고 5개는 인쇄값과 일치). 정정 기록: PR #25–#27.
+
 ## Step 4 — Update `index.md` (+ 카테고리 랜딩)
 
 Add a one-line entry under the correct category.
