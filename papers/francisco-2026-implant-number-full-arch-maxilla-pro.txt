@@ -1,0 +1,529 @@
+TITLE: Patient‐ and Clinician‐Reported Outcomes and Outcome Measures Evaluating Maxillary Full Arch Fixed Prostheses Supported by Different Numbers of Implants: A Systematic Review
+AUTHORS: Francisco Helena, Pinto Catarina, Romito Giuseppe A., Panutti Claudio M., Marques Duarte, Caramês João
+JOURNAL: Clinical Oral Implants Research
+ID[pmcid]: PMC12930126
+ID[pmcid-ver]: PMC12930126.1
+ID[pmcaid]: 12930126
+ID[pmcaiid]: 12930126
+ID[pmid]: 41732069
+ID[doi]: 10.1111/clr.70020
+ID[publisher-id]: CLR70020
+ID[other]: COIR-Dec-24-SYR-11153.R4
+
+## ABSTRACT
+ABSTRACT
+ObjectivesThis systematic review aimed to evaluate both patient‐reported outcomes (PROs) and clinician‐reported outcomes (ClinROs) and their outcome measures (PROMs and CROMs), related to the number of implants used for an implant‐supported full arch fixed dental prosthesis (IFADPs) in the edentulous maxilla.
+Materials and MethodsLiterature search was conducted in five electronic databases from January 2014 to June 2024. Randomized controlled trials (RCTs) and prospective clinical studies reporting the number of implants, PROs, ClinROs, PROMs, and CROMs were included. Screening, data extraction, and reporting followed the PRISMA guidelines for systematic reviews. The Cochrane risk of bias tool was used to assess RCTs; ROBINS‐I tool was used for non‐RCTs.
+ResultsOut of 1466 articles, 31 full‐text articles were assessed for eligibility; 11 were included. The studies reported PROs such as oral health‐related quality of life, satisfaction, postoperative symptoms, and comfort. These were assessed using various tools, including Oral Health Impact Profile questionnaires and visual or verbal rating scales. ClinROs included surgical time, implant survival, insertion torque, complications, and marginal bone loss. These were measured through clinical examinations, radiographic assessments, and standard indices. RCTs showed low to high risk of bias, and prospective studies demonstrated a moderate‐to‐serious risk of bias.
+ConclusionsHigh implant and prosthesis survival rates, enhanced quality of life, mild postoperative symptoms, and increased patient satisfaction indicate favorable outcomes for IFADPs in the edentulous maxilla. However, evidence linking the PROs and ClinROs in relation to the number of implants used for IFADPs in the edentulous maxilla remains limited.
+
+## Introduction
+
+Implant‐supported full arch fixed dental prostheses (IFADPs) for the edentulous maxilla are a well‐recognized treatment option for the completely edentulous jaw (Daudt Polido et al. 2018; De Bruyn et al. 2014, 2008). Current research indicates that maxillary edentulism can be effectively managed using various approaches that involve four, five, six, or more implants, and the immediate loading of IFADPs has become increasingly popular among both clinicians and patients (Daudt Polido et al. 2018; De Bruyn et al. 2014, 2008; Esposito et al. 2013; Lambert et al. 2009; Lindquist et al. 1996; Morton et al. 2018). Furthermore, patient satisfaction with this treatment modality remains consistently high and superior to conventional dentures (da Cunha et al. 2015; Dierens et al. 2009; Scala et al. 2012).
+
+The optimal number of implants needed to support a full‐arch fixed rehabilitation has been controversial since their introduction in the 1980s. (Caramês 2019; Daudt Polido et al. 2018; Heydecke et al. 2012; La Monaca et al. 2022; Tallarico et al. 2018). Initial approaches involving a relatively high number of implants have evolved to the current practice of using four to six implants or more per jaw (de Luna Gomes et al. 2019; Mericske‐Stern and Worni 2014). This evolution was partially driven by the need to accommodate implants in situations of reduced bone volume and to consider critical anatomical structures like the mandibular alveolar canal or maxillary sinus.
+
+Overall, several factors need to be considered when determining the number of implants per jaw, including prosthesis material, one‐piece or segmented prostheses, esthetic factors (lip support, smile line), opposing dentition, available prosthetic space, edentulous ridge anatomy, implant distribution in the arch, cantilever length, oral hygiene aspects, patient preference and compliance, treatment cost, and patient risk factors (Caramês 2019; Carames et al. 2021; Daudt Polido et al. 2018; Mericske‐Stern and Worni 2014). Although the current literature reports that the use of fewer than five implants to rehabilitate the edentulous maxilla or mandible with a one‐piece fixed prosthesis demonstrates implant and prosthesis survival rates comparable to those achieved with five or more implants per arch (Daudt Polido et al. 2018), there is a need for direct clinical comparative studies.
+
+A crucial factor in the success of IFADPs treatments is patient perception, which includes functional and esthetic outcomes, as well as the overall experience during the implant procedure (De Bruyn et al. 2015). Patient‐reported outcomes (PROs), such as expectations of treatment results, quality of life, and discomfort from dental implant surgery, have recently received increasing attention. These outcomes are now commonly used as primary or secondary measures in clinical investigations to enhance the clinician–patient relationship (Wu et al. 2022). Several questionnaires have been created and employed to evaluate PROs (John 2018; Reissmann 2021). PROs primarily aim to evaluate the impact of oral health on patients' daily lives, commonly referred to as oral health‐related quality of life (OHRQoL). Additionally, they assess patients' satisfaction with their oral health status (Newsome and McGrath 2006). Post‐operative patient‐reported outcome measures (PROMs) can provide valuable insights into the early healing process and any inflammatory conditions that may occur following dental implant placement (Wu et al. 2022). However, measuring these variables is inherently difficult, making it a major challenge (Gotfredsen et al. 2021).
+
+Clinician‐reported outcomes (ClinROs) are objective evaluations performed by professionals to assess the performance of dental implants. They provide essential clinical data that help determine the long‐term efficacy and overall success of implant treatments (Powers 3rd et al. 2017). Clinician‐reported outcome measures (CROMs) involve assessments made by healthcare professionals based on clinical observations and objective tests (Powers 3rd et al. 2017). These appraisals require special training to accurately interpret signs, behaviors, and other condition‐related manifestations (Powers 3rd et al. 2017). Several systematic reviews in the literature have examined the optimal number of implants needed for fixed reconstructions. However, in most of these reviews, PROMs and CROMs are not the primary or secondary outcome measures.
+
+The primary objective of this systematic review is to identify the PROs and ClinROs used in studies evaluating the number of implants required for IFADPs in the edentulous maxilla. The secondary objective is to identify and examine the methods of assessment of PROs and ClinROs.
+
+## Materials and Methods
+
+### Protocol and Registration
+
+This systematic review was reported following the Preferred Reporting Items for Systematic Reviews and Meta‐Analysis (PRISMA) guidelines (Liberati et al. 2009) and the Cochrane Handbook for Systematic Reviews of Interventions (Green 2017). The review is registered in the International Prospective Register of Ongoing Systematic Reviews (PROSPERO) database under the trial number CRD42024521407. The PRISMA checklist is available in Table S1.
+
+### PICO Elements and Focused PICO Question
+
+#### PICO Question and Focused Questions
+
+The PICO question (population, intervention, comparison, and outcome) was formulated with the following:
+
+Population (P): patients with an edentulous maxilla or those with residual dentition scheduled for extraction and in need of an implant‐supported prosthesis.
+
+Intervention (I): implant‐fixed prosthesis supported by four implants.
+
+Comparison (C): implant‐fixed prosthesis supported by more than four implants.
+
+Outcomes (O): Primary outcomes: PROs and ClinROs; Secondary outcomes: PROMs and CROMs.
+
+Study (S): Prospective interventional and observational studies.
+
+#### Focused Questions
+
+Question 1
+In patients with an edentulous maxilla undergoing implant therapy or those with residual dentition scheduled for extraction with IFADPs and a different number of implants placed, which PROs and ClinROs are commonly reported?
+
+Question 2
+2In patients with an edentulous maxilla undergoing implant therapy or those with residual dentition scheduled for extraction with IFADPs and a different number of implants placed, which assessment methods are commonly used to report PROMs and CROMs?
+
+### Selection Criteria
+
+#### Inclusion Criteria
+
+Studies comparing the outcomes of implants placed in the edentulous maxilla for full‐arch rehabilitation clearly report the number of implants used.Prospective interventional and observational studies (e.g., randomized controlled trials [RCTs], non‐RCTs, prospective cohort studies).Studies report on patients with a completely edentulous maxilla or those scheduled for all maxillary teeth extraction, who will receive implants and complete‐arch fixed implant‐supported prostheses.Studies include at least 10 patients per study group.Studies reporting PROs and ClinROs with PROMs and/or CROMsStudies published within the past 10 years (from January 2014 to June 2024) focus on recent practices.
+
+#### Exclusion Criteria
+
+Retrospective studies, cross‐sectional studies, case reports, in vitro, and preclinical studies.Studies involving implants that had already been placed prior to study initiation.Studies involving implants placed in the pterygoid or zygomatic bones.
+
+For cases where multiple publications pertain to the same study population, only the study with the longest follow‐up period was used to report the results. However, earlier publications were reviewed to retrieve any information that was not included in the most recent one.
+
+### Search Methodology
+
+An electronic search was conducted in five databases (Medline via PubMed, Scopus via Elsevier, Web of Science via Clarivate, LILACS via iAHx‐Integrated Access to Health Information and Cochrane Central Register of Controlled Trials via Cochrane) for publications from January 2014 to June 2024. The search strategies were first developed for PubMed and then adapted to each database, considering variations related to controlled vocabulary and syntax rules. Additionally, a manual search of gray literature was conducted using Google Scholar by previously established methods (Bramer et al. 2017; Haddaway et al. 2015). The bibliographic references of relevant studies and systematic reviews were also manually reviewed for additional evidence. The references were managed using a bibliographic software program (EndNote 20, Thomson Reuters, New York, NY, USA). The search strategies are detailed in Table S2.
+
+### Screening of Studies
+
+Study selection followed a three‐stage assessment process. In the first stage, two independent reviewers, H.F. and C.P., screened the titles and abstracts according to the eligibility criteria using the Rayyan platform (Ouzzani et al. 2016). The interrater reliability test (Cohen's kappa coefficient ± asymptotic standard error) was calculated to measure the agreement between the two reviewers by applying a pilot test for 10% of the retrieved studies. Full‐text articles were retrieved based on the selection of abstracts. Full texts were also obtained if the abstract was unavailable or had missing information. Disagreements were solved through discussion between reviewers, with consultation from a third reviewer (D.M.) if needed.
+
+The second stage involved reviewing the full texts of relevant papers and applying the same eligibility criteria. In the third stage, two reviewers (H.F. and C.P.) evaluated the chosen articles by considering the scientific merit of each selected article. Conflicts were solved by a third reviewer (D.M.) through discussion until reaching a consensus. In cases where multiple publications reported on the same study population, only the study with the longest follow‐up was included in the results. However, earlier studies were reviewed to extract any additional information not available in the most recent publication.
+
+All corresponding authors of potentially relevant articles or those requiring further clarification were contacted via email. They were asked about additional research on the subject or any ongoing projects that might also be relevant for assessment.
+
+### Data Extraction
+
+The data extraction tables were initially drafted by H.F. and D.M., based on the predefined study objectives and inclusion criteria. Before use, they were tested by C.P. and J.C. to ensure clarity, consistency, and comprehensiveness.
+
+Two reviewers (H.F. and C.P.) extracted data independently using data extraction tables (Microsoft Excel, Redmond, USA). In cases of missing data, the authors of the included studies were contacted via email to request the missing or additional information. The following parameters were extracted from the included articles:
+
+Study parameters: author and year, study setting, study design, number of arms, number of implants placed in the patient's maxilla, number of patients (included/baseline/last follow‐up), mean age (years), sex (female/male), study's maximum follow‐up, and primary outcome.
+Maxillary full‐arch parameters: implant location, total number of maxillary arches (baseline/last follow‐up), total number of implants (baseline/last follow‐up), initial status of the maxilla, timing of implant placement, timing of implant loading, position of the implants, type of implants/manufacturer, provisional prosthesis/final prosthesis type, retention method (cemented or screw retained), and mandibular condition.
+Outcomes: PROS; ClinROs, type of PROMs/CROMs, evaluated question (key aspects/domains), PROMs/CROMs evaluation methods, interpretation, method of aggregation, results, and time point.
+
+### Quality Assessment
+
+The Cochrane Handbook for Systematic Reviews of Interventions (Higgins et al. 2019) was used to evaluate the included RCTs' risk of bias. Two previously trained independent authors (H.F. and C.P.) performed this quality assessment following common markers of internal validity from the Cochrane risk of bias tool. The parameters evaluated were rated as having a low, unclear, or high risk of bias. Any disagreements between the two reviewers were resolved through consensus with a third reviewer (D.M.). The following parameters were assessed: random sequence generation (selection bias), allocation concealment (selection bias), blinding of participants and personnel (performance bias), blinding of outcome assessment (detection bias), incomplete outcome data (attrition bias), selective reporting (reporting bias), and other bias.
+
+Non‐RCTs were evaluated using the Cochrane Collaboration's endorsed Risk of Bias in Nonrandomized Clinical Trials—of Interventions (ROBINS‐I) tool (Sterne et al. 2016). This tool checks bias related to confounding, selection, exposure classification, deviations from intended interventions, missing data, outcome measurements, and selection of reported results. Bias is categorized as “Low risk,” “Moderate risk,” “Serious risk,” “Critical risk,” or “No information.”
+
+### Statistical Analyses
+
+This systematic review performed a descriptive analysis of the articles. Cohen's kappa coefficient ± asymptotic standard error was used to evaluate the interrater agreement for the first‐stage screening process and risk of bias. The scale used was the following: the lowest agreement when kappa values were less than 0, slight agreement when between 0.01 and 0.20, fair agreement when between 0.21 and 0.40, moderate agreement when between 0.41 and 0.60, substantial agreement when between 0.61 and 0.80, and almost perfect agreement when between 0.81 and 0.99 (Landis and Koch 1977). After the overall appraisal, none of the studies was excluded.
+
+## Results
+
+The screening process is summarized in Figure 1. A total of 1466 publication titles were identified through the search (683 in PubMed, 148 in Lilacs, 133 in Cochrane, 296 in Scopus, and 206 in Web of Science). After removing duplicates across databases (514 duplicates), title and abstract screening was performed, and the remaining articles were evaluated for inclusion. In the first stage of the screening process, the interrater reliability, measured by Cohen's kappa, averaged a score of 0.82 with an asymptotic standard error of 0.03 corresponding to an almost perfect agreement between the two reviewers. A total of 31 full articles were initially included for data extraction, of which 20 were excluded from the final analysis for not meeting the inclusion criteria. The reasons for excluding articles are summarized in Table S3. Ultimately, 11 studies met the inclusion criteria: five RCTs (Cannizzaro et al. 2018; Markovic et al. 2022; Menini et al. 2016; Montero et al. 2021; Tallarico et al. 2016) and six prospective studies (Erkapers et al. 2017; Misumi et al. 2015; Nobre et al. 2020; Penarrocha‐Oltra et al. 2014; Yamada et al. 2015; Zhang et al. 2016). These 11 studies were included in this systematic review.
+
+[FIGURE] The PRISMA flow diagram summarizing the screening process.
+
+### General Characteristics of the Included Studies
+
+The characteristics of the included studies are presented in Tables 1 and 2. Seven studies were university‐based (Erkapers et al. 2017; Markovic et al. 2022; Menini et al. 2016; Misumi et al. 2015; Montero et al. 2021; Penarrocha‐Oltra et al. 2014; Zhang et al. 2016), whereas four studies were conducted in private practice (Nobre et al. 2020; Tallarico et al. 2016; Yamada et al. 2015). The RCTs employed a two‐arm, parallel‐group, randomized controlled design, while the prospective studies used a single‐arm design. The studies follow‐up periods ranged from a minimum of 48 (Menini et al. 2016) to a maximum of 10 years (Zhang et al. 2016) after implant placement. All studies reported the primary outcome, which was PROMs in five of them (Erkapers et al. 2017; Menini et al. 2016; Misumi et al. 2015; Montero et al. 2021; Penarrocha‐Oltra et al. 2014).
+
+[TABLE] Characteristics of the studies.
+Misumi et al. (2015) | University | Prospective | One | 4–6 | 10/10/10 | 62 years (range 53–76 years) | 7 male 3 female | 3 months after the final prosthesis placement | OHIP‐14 scores
+Penarrocha‐Oltra et al. (2014) | University | Prospective | Two | 6–8 | 30/30/29 | IL (53.1 ± 10.6) DL (57.6 ± 8.8) | 13 male 16 female | 1 year | Patient satisfaction and postoperative pain and swelling
+Yamada et al. (2015) | Private practice | Prospective | One | 4–6 (4 implants in 2 patients, five implants in 6 patients, and six implants in 40 patients) | 50/48/48 | 56.0 ± 8.3 years (range: 34–74 years) | 26 male 22 female | 1 year | 1‐year survival rate of implants
+Tallarico et al. (2016) | Private practice | RCT | Two | 4–6 | 40/40 | 63 years, range (42–87) | 21 male 19 female | 5 years minimum (mean 63.8 months, range 60–84) | The primary outcome measures were implant and prosthetic survival rates, and any biologic (pain, swelling, mobility, suppuration) and/or technical complications (framework and/or veneering material fracture, screw loosening)
+Zhang et al. (2016) | University | Prospective | One | 6–8 | 12/11 | 56.3 years (range: 40–73 years) | 4 male 8 female | 10 years | Success criteria
+Menini et al. (2016) | University | RCT | Two | 4 | 11/11/11 | 63.4 years (range: 51–75 years) | 3 male 8 female | 48 h after implant placement | Swelling and pain control
+Erkapers et al. (2017) | University | Prospective | One | 6 | 51/51/45 | 65.8 (range: 47–83 years) | 27 female 24 male | 3 years after implant placement | OHIP‐49 scores
+Cannizzaro et al. (2018) | Private practice | RCT | Two | 6 | 30/26 | 60.85 ± 9.6 (38–80) | 14 female | 5 years | Prosthesis failure/implant failure/biological or prosthetic complications/peri‐implant marginal bone levels
+Nobre et al. (2020) | Private Practice | Prospective | One | Four implants | 37/34 | 38 to 78 years (average: 59.8 years) | 8 male/29 female | 3 years | Prosthetic survival
+Montero et al. (2021) | University | RCT | Two | 6.3 ± 2.3 | 34/34/27 | 65 ± 10 years | 19 male 15 female | 1 year | Functional and subjective outcomes of implant‐support ed. Full‐arch hybrid rehabilitations made of PEEK‐NFC
+Markovic et al. (2022) | University | RCT | Two | 6 | 24/24/24 | IL (61.25 ± 7.47) EL (60.0 ± 5.41) | 5 male 19 female | 6 weeks | Implant stability
+
+[TABLE] Characteristics of the implants and prosthesis.
+Misumi et al. (2015) | Maxilla or maxilla and mandible | 10 maxilla 4 mandible | 65 dental implants: 49 and 16 in the maxilla and mandible, respectively | Maxillary edentulism | DIP | IL | Anterior and posterior | (NobelSpeedy Groovy or Nobel external Mark IV; Nobel Biocare, Tokyo, Japan) | Acrylic provisional full‐arch screw‐retained prostheses | CAD/CAM‐fabricated titanium framework and reinforced composite resin facing/fixed (screw‐retained) | NR
+Penarrocha‐Oltra et al. (2014) | Maxilla | 30/29 | Baseline: 193 (IL: 94; CL:99) | Unfavorable prognosis of the maxillary teeth | IIP/DIP | IL/DL | Anterior region (92; IL: 49; CL: 43) Premolar region (64; IL: 30; CL: 34) Molar region (37; IL:15; CL: 22) | Kohno SP implants (Sweden & Martina) | Acrylic provisional full‐arch screw‐retained metal‐reinforced prostheses versus provisional removable denture | Screw‐retained one piece full‐arch metal‐ceramic fixed prostheses | Natural or fixed tooth‐supported (13; IL: 6; DL: 7); fixed metal‐acrylic resin implant‐supported (7; IL: 4; DL: 3); fixed metal‐ceramic implant‐supported (6; IL: 2; DL: 4), removable implant‐supported (3; IL: 2; CL: 1)
+Yamada et al. (2015) | Maxilla | 50/48 | 290/278 | Maxillary edentulism | DIP | IL | Anterior and tilted posterior | Nobel Active implants (Nobel Biocare AG) | Prefabricated provisional prostheses made of autopolymerized resin (and cobalt‐chromium (Co–Cr) metal framework) | Three types of Screw‐retained one piece full‐arch prosthesis: 1. Denture base veneered with acrylic resin and synthetic hard resin artificial teeth: 2. Hybrid resin type veneered with only hybrid resin, and individual crown type with denture base veneered with hybrid resin. 3. Porcelain‐fused‐to‐metal crowns | Two patients (8%) wore complete mandibular dentures; the remaining 46 (92.0%) had natural teeth and/or fixed prostheses in the mandible
+Tallarico et al. (2016) | Maxilla | 40/40 | 200/193 | Edentulous patients or patients presenting a failing dentition | IIP/DIP | IL | Anterior and tilted posterior | Nobel Speedy Groovy implants (Nobel Biocare AG) | Prefabricated, screw‐retained, fully acrylic, or metal reinforced acrylic resin provisional restoration | Screw‐retained one piece full‐arch metal‐ceramic fixed prostheses or Screw‐retained one piece full‐arch hybrid fixed prostheses | Natural dentition (n = 23); opposite implants (n = 11); complete removable denture (n = 6)
+Zhang et al. (2016) | Maxilla | 12/11 | 91/83 | Fully edentulous maxilla or planned full maxillary clearance | IIP/DIP | EL | NR | Straumann implants (Straumann AG, Basel, Switzerland) | NR | Segmented, cement‐retain ed. Fixed metal‐ceramic fixed prostheses | Natural dentition Removable prosthesis (complete denture, partial denture) Fixed prosthesis (complete, partial)
+Menini et al. (2016) | Maxilla and mandible | 9/9 | 44 | Patients affected by total edentulism or with a few hopeless residual teeth | IIP/DIP | IL | Anterior region and distal tilted implants | Full Osseotite; Biomet 3i, Palm Beach Gardens, FL, USA) | Fixed provisional restoration | Fixed (the method of retention was not reported) | NR
+Erkapers et al. (2017) | Maxilla | 51/45 | 306/270 | Maxillary edentulism | DIP | IL | Anterior and posterior | OsseoSpeed Dentsply Implants, Mölndal, Sweden | Provisional fixed prosthesis within 24 h after surgery | Fixed screw retained metal‐acrylic implant bridge | Natural teeth, implants and prosthetic appliances (fixed partial dentures, removable partial dental prosthesis, implant supported prosthesis or overdentures)
+Cannizzaro et al. (2018) | Maxilla and mandible | 14/9 | 30/27 | Patients presenting a failing dentition | IIP/DIP | IL | NR | 5 mm long Supershort NanoTite or 11.5 mm‐long tapered NT NanoTite (Biomet 3i, Palm Beach, FL, USA) | No provisional | Screw‐retained definitive frameworks casted using a non‐precious metal alloy with resin teeth | Dentures (8)
+Nobre et al. (2020) | Maxilla; Maxilla and mandible | 12 maxillary rehabilitationsand 12 bimaxillary rehabilitations | 96/— | Patients presenting a failing dentition | IIP/DIP | IL | Anterior and tilted posterior | NobelspeedyTM, Nobel Biocare AB, Zurich, Switzerland) | Immediate implant‐supported fixed prosthesis of high‐density acrylic resin with a minimum of 10 teeth | Screw‐retained definitive hybrid polymer‐acrylic resin featuring a PEEK infrastructure | Full‐arch mandible implants (12) Natural teeth and implant‐supported prosthesis Mandibular Mucosal‐retained full‐arch prosthesis Implant‐supported prosthesis Natural teeth
+Montero et al. (2021) | Maxilla and mandible | 11 (IL:5; DL: 6) | 210/210 | Complete or partial edentulous patients | IIP/DIP | IL/DL | Placement of at least four dental implants distributed usually in the canine and molar regions | NR | Provisional fixed rehabilitation made of PMMA for IL group; Removable transitional prostheses (precedent ones or transitional tooth supported fixed prostheses) for CL | Screw retained hybrid PEEK‐NFC Fixed prosthesis | Fixed implant supported prosthesis (10; IL:4; DL:6) fixed implant supported prosthesis, fixed tooth‐supported dentures/Natural teeth (21; IL:12; DL: 9) Partial denture (3; IL:–; DL: 3)
+Markovic et al. (2022) | Maxilla | 24/24 | Baseline 144 (IL: 72; EL: 72) | Complete maxillary edentulism | DIP | IL/EL | Anterior region premolar region molar region | Bone level tapered SLActive (Straumann) | IL group: fixed provisional for polymethyl methacrylate (PMMA); EL Group: did not receive any kind of prosthetic temporization | Screw‐retained one piece full‐arch metal‐ceramic prostheses | NR
+
+The number of patients reported in the included studies ranged from 10 (Misumi et al. 2015) to 51 (Erkapers et al. 2017). The patients' average age ranged from 56 years (Yamada et al. 2015) to 87 years (Tallarico et al. 2016). The total number of implants placed ranged from 44 (Menini et al. 2016) to 306 (Erkapers et al. 2017).
+
+The number of implants placed per maxilla varied, with some studies reporting four (Menini et al. 2016; Nobre et al. 2020), whereas other studies reported four to six (Misumi et al. 2015; Tallarico et al. 2016; Yamada et al. 2015), six (Cannizzaro et al. 2018; Erkapers et al. 2017; Markovic et al. 2022; Montero et al. 2021), and even six to eight (Penarrocha‐Oltra et al. 2014; Zhang et al. 2016). The total number of implants placed across all the studies ranged from 44 (Menini et al. 2016) to 306 (Erkapers et al. 2017). In five studies, implants were exclusively placed in the maxilla (Erkapers et al. 2017; Markovic et al. 2022; Penarrocha‐Oltra et al. 2014; Tallarico et al. 2016; Yamada et al. 2015). In one of the studies (Misumi et al. 2015), implants were placed in either the maxilla or both the maxilla and mandible, whereas in four studies (Cannizzaro et al. 2018; Menini et al. 2016; Montero et al. 2021; Nobre et al. 2020), the implants were placed in both maxilla and mandible.
+
+Regarding the initial condition of the maxilla, four studies reported that the patients were completely edentulous (Erkapers et al. 2017; Markovic et al. 2022; Misumi et al. 2015; Yamada et al. 2015). Three studies reported that implants were placed in patients with unfavorable prognosis of the maxillary teeth (Cannizzaro et al. 2018; Nobre et al. 2020; Penarrocha‐Oltra et al. 2014). Four studies included both completely edentulous patients and patients with unfavorable prognosis of the maxillary teeth (Menini et al. 2016; Montero et al. 2021; Tallarico et al. 2016; Zhang et al. 2016). The timing of implant placement varied across the studies: delayed implant placement in four studies (Erkapers et al. 2017; Markovic et al. 2022; Misumi et al. 2015; Yamada et al. 2015), immediate implant placement in one study (Penarrocha‐Oltra et al. 2014), and both delayed and immediate implant placement in six studies (Cannizzaro et al. 2018; Menini et al. 2016; Montero et al. 2021; Nobre et al. 2020; Tallarico et al. 2016; Zhang et al. 2016).
+
+The loading protocols were different among the studies. In seven studies, the implants were loaded immediately after implant placement (Cannizzaro et al. 2018; Erkapers et al. 2017; Menini et al. 2016; Misumi et al. 2015; Nobre et al. 2020; Tallarico et al. 2016; Yamada et al. 2015). Additionally, one study used early loading (Zhang et al. 2016); two studies used both immediate and delayed loading protocols (Montero et al. 2021; Penarrocha‐Oltra et al. 2014); and another study applied both immediate and early loading protocols (Markovic et al. 2022).
+
+This systematic review included nine studies that used screw‐retained IFADPs (Cannizzaro et al. 2018; Erkapers et al. 2017; Markovic et al. 2022; Misumi et al. 2015; Montero et al. 2021; Nobre et al. 2020; Penarrocha‐Oltra et al. 2014; Tallarico et al. 2016; Yamada et al. 2015). Additionally, one study utilized cement‐retained IFADPs (Zhang et al. 2016), whereas another did not provide information regarding the type of retention (Menini et al. 2016).
+
+### Outcomes and Measures Related to PROs
+
+The PROs and methodologies are presented in Table 3.
+
+[TABLE] Patient‐reported outcomes (PROs) and patient‐reported outcome measures (PROMs).
+Misumi et al. (2015) | Oral Health Impact Profile (OHIP‐J14) | Oral health‐related quality of life (domains: functional limitation, physical pain, psychologic discomfort, physical disability, psychological disability, social disability, and handicap) | OHIP‐14 (Japanese version): 14 questions under seven subscales (two items each) using one of five choices for self‐reported patients' oral health‐related quality of life. Each question offers five response categories:
+“Never” = 0,“Hardly ever” = 1“Sometimes” = 2“Fairly often” = 3“Very often” = 4 | The total OHIP‐J14 score (range 0–56) and subscale scores (range 0–8) were then calculated with a higher score suggesting lower OHRQoL | OHIP‐14 (domains and overall score): mean (SD) | The total OHIP‐J14 score significantly reduced only at T3 (p < 0.05). “Functional limitation,” “physical pain,” “physical disability,” and “psychological disability” scores significantly decreased at T3, and “psychological discomfort” scores also significantly dropped at T2“Social disability” and “handicap” scores remained unchanged throughout | T0: Before the surgeryT1: 1 week after the initial interim prosthesesT2: 1 week after secondary interim prosthesesT3: 3 months after definitive prosthesis placement
+Penarrocha‐Oltra et al. (2014) | Satisfaction (VAS)SwellingPain | Patients were asked to mark their responses on 10‐cm VAS with a scale ranging from 0 (completely dissatisfied) to 10 (completely satisfied)VAS to report on pain and swelling | VAS to report overall satisfaction, esthetics, chewing function, speech function, comfort, self‐esteem, ease of cleaning, treatment durationVAS to report on pain and swelling | 0 VAS with a scale ranging from 0 (completely dissatisfied) to 10 (completely satisfied)VAS with “absence of pain/swelling” and “extreme pain/swelling” as left‐ and rightened anchorage words were used | Mean, median, standard deviation, range values for VAS scores | Baseline (mean ± SD)
+Overall satisfaction: IL 4.5 ± 1.8; CL 4.8 ± 1.7Esthetics: IL 4.0 ± 2.2; CL 3.5 ± 2Chewing function: IL 5 ± 1.7; CL 5 ± 1.7Speech function: IL 8 ± 1.4; CL 7.6 ± 1.6Comfort: IL 5 ± 1.6; CL 5 ± 1.7Self‐esteem: IL 4.5 ± 1.3; CL 4.5 ± 1.5Ease of cleaning: NRTreatment duration: NR
+
+3 months (mean ± SD)
+Overall satisfaction: IL 8.3 ± 1.1; CL 4.9 ± 1.3Esthetics: IL 7.6 ± 1.8; CL 6.4 ± 1.3Chewing function: IL 7.7 ± 2; CL 2.9 ± 2Speech function: IL 7.6 ± 1.9; CL 4.7 ± 1.7Comfort: IL 8.3 ± 1.6; CL 2.7 ± 2.2Self‐esteem: IL 8 ± 1.7; CL 4.6 ± 1.6Ease of cleaning: IL 7.4 ± 2.1; CL 7.9 ± 1.2Treatment duration: IL 8.9 ± 1.2; CL 4.9 ± 0.9
+
+12 months (mean ± SD)
+Overall satisfaction: IL 8.9 ± 0.7; CL 8.8 ± 1Esthetics: IL 8.9 ± 0.9; CL 9.3 ± 1.2Chewing function: IL 9.1 ± 1; CL 9.4 ± 0.9Speech function: IL 9.1 ± 0.9; CL 8.9 ± 1.1Comfort: IL 9.1 ± 0.8; CL 9.2 ± 0.9Self‐esteem: IL 9.0 ± 1; CL 9.2 ± 0.9Ease of cleaning: IL 8.2 ± 1.1; CL 8.5 ± 1.5Treatment duration: IL 9.0 ± 1.1; CL 7.9 ± 2.2
+
+Pain (mean ± SD)
+24 h: IL 2.9 ± 2.4; CL 2.8 ± 2.648 h: IL 2.5 ± 2.5; CL 2.7 ± 2.472 h: IL 2.1 ± 2.6; CL 2.5 ± 2.296 h: IL 1.6 ± 2.7; CL 2.3 ± 2.1120 h: IL 1.4 ± 2.6; CL 1.9 ± 2.0144 h: IL 1.0 ± 1.9; CL 1.5 ± 1.8168 h: IL 0.8 ± 1.5; CL 1.1 ± 1.4
+
+Swelling (mean ± SD)
+24 h: IL 2.5 ± 2.1; CL 3.4 ± 3.348 h: IL 3.7 ± 3.0; CL 4.8 ± 3.072 h: IL 3.9 ± 3.3; CL 4.7 ± 3.096 h: IL 3.4 ± 3.3; CL 4.1 ± 2.9120 h: IL 2.6 ± 2.3; CL 3.5 ± 2.9144 h: IL 1.8 ± 1.9; CL 2.5 ± 2.2168 h: IL 1.1 ± 1.7; CL 1.7 ± 1.9 | Overall satisfaction, esthetics, chewing function, speech function, comfort, self‐esteem, ease of cleaning, treatment duration at baseline, 3 months, 12 months after implant placementPostoperative Pain and Swelling (Recorded Daily for 1 Week) with Both Loading Protocols
+Yamada et al. (2015) | Oral Health Impact Profile (OHIP‐J49) – Japanese VersionPostoperative pain (VAS)Swelling | Oral health‐related quality of life (domains: 54 items within the following seven subdomains: functional limitation, physical pain, psychologic discomfort, physical disability, psychologic disability, social disability, and handicap), as well as additional Japanese itemsPostoperative pain: VAS ScaleSwelling: The level of postoperative swelling was evaluated using a scale | OHIP‐J49: Each item could be scored from 0 to 4, Each question offers five response categories:“Never” = 0,“Hardly ever” = 1“Sometimes” = 2“Fairly often” = 3“Very often” = 4
+Postoperative pain: measured subjectively with a 100‐mmvisual analog scale (VAS)
+Swelling: The level of postoperative swelling was evaluated on the following scale: 0 = no visible swelling; 1 = mild to moderate swelling visible in the mouth; 2 = moderate visible facial swelling; 3 = excessive swelling up to the orbital border; and 4 = severe swelling affecting the eyelid, facial muscles, and swallowing | OHIP‐J49: The total score ranges from 0 to 216, with higher scores indicating more severe disability. The total scores were calculated from the seven subdomains and additional Japanese items
+Postoperative pain: Higher scores on VAS indicate greater postoperative pain severity
+Swelling: Higher scores indicate greater postoperative swelling | OHIP‐J49 domains and overall score: mean (SD).
+Postoperative pain: mean (SD)Swelling: percentage (%) | OHIP total score: BT 77.0 (30.8); PP 40.8 (26.5); DP 12.9 (14.8)
+Functional limitation: BT 17.3 (7.2); PP 9.9 (5.1); DP 3.8 (3.4)
+Physical pain: BT 10.9 (4.4); PP 5.6 (4.3); DP 1.7 (2.7)
+Psychologic discomfort: BT 8.2 (4.5); PP 4.1 (4.0); DP 1.2 (2.1)
+Physical disability: BT 14.9 (6.5); PP 8.7 (5.4); DP 2.7 (3.3)
+Psychologic Disability: BT 7.6 (4.7); PP 3.1 (3.4); DP 0.9 (1.9)
+Social disability: BT 4.1 (3.5); PP 2.0 (2.4); DP 0.5 (1.4)
+Handicap: BT 6.7 (4.8); PP 3.5 (4.0); DP 1.0 (1.8)
+Additional Japanese items: BT 7.5 (3.3); PP 4.1 (3.4); DP 1.1 (1.5)
+VAS score for postoperative pain: The average postoperative VAS pain score was 14.7 (range, 0 to 43; SD 9.3)
+Swelling: 45 patients (93.7%) exhibited level 0 (no visible swelling) and 3 (6.3%) exhibited level 1 (mild to moderate swelling visible in the mouth); no patients exhibited evident swelling beyond the oral cavity | OHIP‐J49: before treatment, after insertion of the provisional prosthesis and after delivery of the definitive prosthesis
+Postoperative pain and swelling: NR
+Tallarico et al. (2016) | PainSwelling | Patients reported pain and swelling | No evaluation method | No interpretation | No method of aggregation | 4 implants group: 1 patient6 implants group: 1 patient | During healing
+Zhang et al. (2016) | Patient satisfaction with the prosthesis | Patient satisfaction, determined by asking them verbal questions about the appearance, comfort, ability to masticate and general satisfaction | Patient satisfaction: Patients were asked to grade those parameters as excellent, good, fair or poor | Ratings of “excellent” and “good” reflect positive satisfaction, while “fair” and “poor” indicate areas where the patient experienced dissatisfaction or challenges | No method of aggregation | Nine patients graded their general satisfaction as excellent and three graded theirs as good) and the scores remained stable throughout the whole observation time (eight patients graded their general satisfaction as excellent and three graded theirs as good at the 10‐year follow‐up). No patients gave “poor” or “fair” regarding the appearance, comfort, ability to masticate and general satisfaction of the prostheses | Baseline (immediately after prosthesis placement), 1, 3, 5 and 10 years
+Menini et al. (2016) | PainPsychosocial impact (comfort) of using the Device RecoveryRx | PainPsychosocial impact (comfort) of using the RecoveryRx device, a noninvasive, disposable patch for managing postoperative swelling and pain with a 27.12 MHz electromagnetic field, was evaluated based on invasiveness, hygiene maneuvers, alimentation, and rest | Pain: Verbal rating scale (VRS) with six levels: no pain, slight pain, moderate pain, severe pain, very severe pain, and the worst possible pain
+Psychosocial impact (comfort) of using the device RecoveryRx: 11‐point numerical rating scale (NRS), with 0 indicating no discomfort and 10 indicating maximum discomfort. Patients rated their discomfort for each item | Pain: Classified into six levels: no pain, slight pain, moderate pain, severe pain, very severe pain, and the worst possible pain
+Psychosocial impact: The higher the number, the higher the discomfort | Pain: Frequency of occurrences in each category: none, slight, moderate, severe, very severe, and worst pain
+Psychosocial Impact (Comfort): numerical rating scale (NRS) an 11‐point scale (from value 0 to value 10) 0 corresponded to no discomfort, while a value of 10 | Pain: patients reported no pain, slight pain, or moderate pain.
+Swelling: Only two patients presented swelling at 48 h after surgery; patient 3 had slight swelling on the right and the left side; patient 6 had moderate swelling on the right and left sides. The examiners did not observe severe swelling at 48 h after surgery in any patient
+Psychosocial impact (degree of discomfort):
+Invasivity: Value 10 (2 patients); Value 8 (1 patient); Value 5 (2 patients)
+Alimentation: Value 10 (1 patient); Value 5 (1 patient); Value 3 (2 patients); Value 2 (1 patient)
+Hygiene: Value 10 (1 patient); Value 8 (1 patient); Value 6 (1 patient); Value 5 (2 patients); Value 4 (1 patient); Value 3 (1 patient); Value 2 (1 patient); Value 1 (1 patient)
+Rest: Value 5 (2 patients); Value 2 (1 patient) | Pain: Assessed 48 h after the surgery.
+
+Psychosocial impact: Assessed 48 h after the surgery
+Erkapers et al. (2017) | Oral Health Impact Profile (OHIP‐49) | Oral health‐related quality of life (domains: functional limitation, physical pain, psychologic discomfort, physical disability, psychological disability, social disability, and handicap) | OHIP‐49: a 49‐item questionnaire that measures self‐reported patients' oral health‐related quality of life. Each question offers five response categories: “never” = 0
+“hardly ever” = 1
+“sometimes” = 2
+“fairly often” = 3
+“very often” = 4 | OHIP‐49: The total range is 0–196 points, with lower scores indicating better oral health‐related quality of life, and higher scores indicating more significant impacts on the patient's daily life due to oral health issues | OHIP‐49 (domains and overall score): Reported as mean (SD) | OHQoL improved after treatment. A plateau of OHQoL improvement was observed at 12 months after surgery. The seven domains improved at different pace, 12 weeks to 12 months after treatment. OHIP showed continuously low scores with no significant changes at consecutive visits 12 months to 3 years after treatment | Baseline (before implant placement), 12 weeks, 6 months, 1, 2, and 3 years after implant placement
+Nobre et al. (2020) | Visual Analog Scale | Comprised the aspects: “in‐mouth comfort,” specified as the patients overall evaluation according to expectations when submitting the prosthesis to function, and “overall chewing feeling,” associated with the specific feeling during food mastication | Visual analog scale ranging between 0 and 10 (poor to excellent) | Visual analog scale ranging between 0 and 10 (poor to excellent) | Percentage (%) | 3 years follow‐up: 90% “in‐mouth comfort” and “overall chewing feeling”1 year follow‐up 88% in‐mouth comfort and 84%, “overall chewing feeling” | 1 year and 3 years
+Montero et al. (2021) | OHIP‐20—Spanish versionSelf‐reported chewing ability (Leake Index)Self‐reported satisfaction (VAS)Self‐assessment of the well‐being change by global transitional items Masticatory performance | OHIP‐20, chewing ability, oral functions, masticatory performance and satisfactionSelf‐reported satisfaction (VAS) | OHIP‐20: functional limitation, pain, psychological discomfort, physical disability, psychological disability, social disability, and handicap.
+Self‐reported chewing ability (self‐reported difficulty in chewing apple, salads, meat, boiled vegetables and carrots)
+Self‐reported satisfaction (VAS)
+Self‐assessment of the well‐being change by global transitional items masticatory performance (answers were Likert‐type from much worse to much better than before treatment) | OHIP‐20: The frequency responses of the 20 items were coded numerically from 0 = never to 4 = very often as Likert scales. The total scores of the OHIP‐20 were calculated by simply counting the number of items recorded as occasionally or more frequently (≥ 2). Hence, the OHIP‐20 summary score ranged from 0 to 20 | OHIP‐20: summary score, masticatory performance | Self‐reported ability to chew increased 1 year after treatmentSelf‐rated global satisfaction increased (within the range from 4.2 to 5.5), the satisfaction with esthetics (within the range from 4.0 to 5.7), and the satisfaction with mastication (within the range from 5.4 to 6.3). IL group reported significantly higher values of satisfaction than the CL groupThe baseline records indicate that the most affected dimensions were pain (3.2   1.0; 95% CI = 95% CI: 2.8–3.5), physical disability (2.9   1.4; 95% CI: 2.4–3.4), and functional limitation (2.5   0.7; 95% CI: 2.2–2.7).After treatment with PEEK hybrid prostheses, the only domain with a certain impact (0.4   0.7; 95% CI: 0.2–0.7) in both groups was functional limitation (2.0   0.8). | Pre‐treatment, post‐treatment (1 year)
+Markovic et al. (2022) | OHIP‐19VAS | Oral health‐related quality of life (divided into seven domains: functional limitation, physical pain, psychological discomfort, physical disability, psychological disability, social disability, and handicap)
+VAS: Patients were asked to mark their responses on 10‐cm VAS with a scale ranging from 0 (completely dissatisfied) to 10 (completely satisfied) | OHIP‐19: This questionnaire consisted of 19 questions. The score for each domain was calculated and the sum of the 7‐domain scores represented the total OHIP‐19 score
+
+VAS: function, esthetics, discomfort/pain | OHIP‐19: Responses were delivered on a 5‐point Likert type scale ranging from 0‐never to 4‐constantly
+
+VAS: 0 VAS with a scale ranging from 0 (completely dissatisfied) to 10 (completely satisfied) | Change from baseline, mean ranks | There was a statistically significant effect of time on: (1) OHIP functional limitation score, (2) OHIP physical pain score, (3) OHIP psychological discomfort score, (4) OHIP physical disability score, (5) OHIP psychological disability score (6) OHIP social disability and (7) OHIP handicap score, and (8) OHIP total scoreThere was a statistically significant effect of group on: (1) OHIP physical pain score, (2) OHIP psychological disability score, (3) VAS function score, and (4) VAS esthetics score | Prior to implant placement, 1 month after definitive prosthetic restoration
+
+#### OHRQoL Outcome Measures
+
+The evaluation of OHRQoL across different studies has shown significant improvements after dental implant treatment. OHRQoL was evaluated in five (Erkapers et al. 2017; Markovic et al. 2022; Misumi et al. 2015; Montero et al. 2021; Yamada et al. 2015) out of 11 studies. This assessment included domains, such as functional limitation, physical pain, psychological discomfort, physical disability, psychological disability, social disability, and handicap. Several versions of the Oral Health Impact Profile (OHIP) were used for this evaluation: OHIP‐20 was employed in one study (Montero et al. 2021), OHIP‐49 in two studies (Erkapers et al. 2017; Yamada et al. 2015), OHIP‐19 in one study (Markovic et al. 2022), and OHIP‐J14 in another (Misumi et al. 2015). Moreover, two studies included OHIP questionnaires with Japanese‐specific questions (Misumi et al. 2015; Yamada et al. 2015).
+
+In 2014, Misumi et al. (2015) employed the OHIP‐J14 (Japanese version) and reported a significant reduction in total scores at 3 months posttreatment (T3, p < 0.05), especially in functional limitation, physical pain, physical disability, and psychological disability. Similarly, another study employing OHIP‐J49 (Japanese version) found a substantial decrease in total OHIP‐J49 scores after implant placement, indicating a notable enhancement in patient quality of life (Yamada et al. 2015). Erkapers et al. (2017) also used the OHIP‐49 questionnaire and reported improved OHRQoL after treatment, with significant enhancements across various domains observed within 12 months. One study that applied OHIP‐20 (Spanish version) documented improvements in functional limitation, pain, and physical disability 1 year after treatment (Montero et al. 2021). Markovic et al. (2022) demonstrated that OHIP‐19 scores significantly improved across all measured domains after treatment, further supporting the positive impact of dental implants on patients' quality of life.
+
+#### Postoperative Outcome Measures
+
+Postoperative pain and swelling were significant factors examined in multiple studies. Peñarrocha‐Oltra et al. evaluated both pain and swelling daily during the first week of healing. The authors used the VAS scale and observed a progressive decline in pain and swelling over the 1 week following the surgery (Penarrocha‐Oltra et al. 2014).
+
+Tallarico et al. (2016) assessed pain and swelling verbally during the healing period and reported that patients in both the four‐ and six‐implant groups experienced pain and swelling during the healing process; although the authors did not quantify the severity.
+
+Menini et al. (2016) utilized a Verbal Rating Scale (VRS) 48 h postsurgery with six levels: no pain, slight pain, moderate pain, severe pain, very severe pain, and the worst possible pain and an 11‐point numerical rating scale to evaluate postoperative discomfort. Their findings showed that most patients reported no pain or mild to moderate pain. Slight to moderate swelling was observed in two patients 48 h after the surgery.
+
+Yamada et al. (2015) assessed postoperative pain using a 100‐mm VAS scale, and the average postoperative pain was 14.7 (range, 0–43; SD 9.3). The authors also evaluated the level of postoperative swelling using the following scale: 0 = no visible swelling, 1 = mild to moderate swelling visible in the mouth, 2 = moderate visible facial swelling, 3 = excessive swelling up to the orbital border, and 4 = severe swelling affecting the eyelid, facial muscles, and swallowing. In this study, 45 patients (93.7%) exhibited level 0 (no visible swelling) and three (6.3%) exhibited level 1 (mild to moderate swelling visible in the mouth); no patients exhibited evident swelling beyond the oral cavity.
+
+#### Patient Satisfaction
+
+Four studies evaluated patient satisfaction (Markovic et al. 2022; Montero et al. 2021; Penarrocha‐Oltra et al. 2014; Zhang et al. 2016). In 2002, Markovic et al. placed six implants in the maxilla and used a 10‐cm VAS; patients were asked to mark their responses using a scale ranging from 0 (completely dissatisfied) to 10 (completely satisfied). This assessment was done before implant placement and 1 month after the final prosthetic restoration. After full‐arch rehabilitation, patients reported a notable enhancement in their oral health‐related quality of life compared to the time before implant placement, regardless of the loading protocol employed. Moreover, according to the authors, it seems that immediate loading may significantly decrease physical pain and psychological distress when compared to early loading. Montero et al. (2021) evaluated global satisfaction, aesthetic satisfaction, and chewing at the 1‐year follow‐up. One study evaluated patient satisfaction regarding esthetics, chewing function, speech function, comfort, self‐esteem, ease of cleaning, and treatment duration by asking them to mark their responses using a 10‐cm VAS ranging from 0 (completely dissatisfied) to 10 (completely satisfied) at baseline and 3 and 12 months after implant placement (Penarrocha‐Oltra et al. 2014). The authors reported significant improvements at 3 and 12 months, especially in esthetics, comfort, and self‐esteem (Penarrocha‐Oltra et al. 2014).
+
+Zhang et al. (2016) evaluated patient satisfaction with the prosthesis through verbal questions about the appearance, comfort, ability to masticate, and general satisfaction immediately after prosthesis placement and after 1, 3, 5, and 10 years. The authors reported that satisfaction levels remained consistent throughout the follow‐up period, which lasted up to 10 years after treatment.
+
+In Montero et al. (2021) evaluated changes in self‐rated chewing, aesthetic, and global satisfaction on a 0–10 scale after prosthetic treatments 1 year after the prosthetic treatment. The authors showed that the rehabilitation with PEEK‐Hybrid dentures significantly increased the global satisfaction (within the range from 4.2 to 5.5), the satisfaction with esthetics (within the range from 4.0 to 5.7), and the satisfaction with mastication (within the range from 5.4 to 6.3). Additionally, the IL group reported significantly higher values of satisfaction than the CL group across the domains of satisfaction: global, esthetic, and chewing capacity. Chewing ability, as measured by the Leake Index, showed a significant improvement 1 year after treatment with PEEK‐hybrid dentures.
+
+Nobre et al. (2020) utilized a VAS to evaluate “in‐mouth comfort” and “overall chewing feeling”, at 1 and 3 years. The authors reported a 88% (16%) and 90% (9.5%) for “in‐mouth comfort” and 84% (19%) and 90% (13.6%) for “overall chewing feeling”.
+
+### Outcomes and Measures Related to ClinROs
+
+The ClinROs and methodologies are depicted in Table 4. Eight studies reported on ClinROs.
+
+[TABLE] Clinician‐reported outcomes (ClinROs) and clinician‐reported outcomes measures (CROMs).
+Yamada et al. (2015) | Insertion TorqueSurgical timeSwellingSurgical complicationsProvisional complicationsPostoperative complicationsMarginal Bone LossImplant survival rates | Insertion Torque: The insertion torque of every implant was measured using an implant insertion micromotor (one operator only)
+Surgical time: defined as the time between placement of the surgical template in the patient's maxilla and removal of the surgical template after implant placement
+Swelling: postoperative swelling was evaluated on the following scale:0 = no visible swelling1 = mild to moderate swelling visible in the mouth2 = moderate visible facial swelling3 = excessive swelling up to the orbital border4 = severe swelling affecting the eyelid, facial muscles, and swallowing
+Surgical complications: misfit of surgical guide, misfit of occlusal index, limited oral aperture, fracture of surgical guide, absence of primary stability, and bone perforation
+Provisional complications: misfit of provisional prosthesis and major occlusal adjustments
+Postoperative complications: abutment screw loosening, fracture of provisional prosthesis, minor bleeding and mobility of implant
+Marginal bone loss: standardized intraoral radiographs were taken at each follow‐up visit (at placement and 6 and 12 months later) with a customized indicator
+Implant survival rates: The 1‐year survival rate of implants was calculated based on the results of clinical evaluation conducted 13–19 months after immediate loading | Insertion Torque: the operator was able to measure the insertion torque of every implant between 0 and 70 Ncm in increments of 5 Ncm
+Surgical time: the shorter the operation time, less morbidity to the patient
+Swelling: As the score increases from 0 to 4, the severity and extent of swelling become more pronounced and impact larger areas and functions
+Surgical complications, provisional complications, and postoperative complications: number of events
+Marginal bone loss: The distances between the threads (microthreads: 0.4 mm) served as a known standard to measure the exact marginal bone level on the mesial and distal sides of the implants. These measurements were rounded to the nearest 0.1 mm and used to calculate the marginal bone level changes
+Implant survival rates: An implant was considered as surviving if it was still present without signs of mobility or discomfort, symptoms of neurologic problems, or signs of peri‐implantitis. The superstructure was defined as surviving if there had been no remake of the definitive prosthesis | Insertion Torque: mean (range; SD).
+Surgical time: mean (range; SD).
+Swelling: reported as frequencies following a scale from 0 to 4.
+Surgical complications, provisional complications, and postoperative complications: number of events/total
+Marginal bone loss: mean (range; SD).
+Implant survival rates: percentage | Insertion Torque: The average insertion torque was 57.7 ± 16.6 Ncm
+Surgical time: The average operative time was 22.9 min (range, 14 to 34 min; SD 4.7)
+Swelling: 45 patients (93.7%) exhibited level 0 (no visible swelling) and three (6.3%) exhibited level 1 (mild to moderate swelling visible in the mouth); no patients exhibited evident swelling beyond the oral cavity.
+Surgical complications: 0 events
+Provisional complications: 0 events
+Postoperative complications:Abutment screw loosening: 10/278Fracture of provisional prosthesis: 1/48Minor bleeding: 1/48Mobility of implant: 4/278
+Marginal bone level: Mean marginal bone level changes were −0.32 ± 0.43 mm
+Implant and prosthesis survival rates: the survival rate of the implants was 98.6%, and definitive prostheses was 100%. The implant survival rates for smokers (13 patients, 27.1%) and nonsmokers (35 patients, 72.9%) were 94.5% and 100%, respectively | Insertion Torque: at implant placement
+Surgical time: during implant surgery
+Swelling: NR
+Surgical complications, provisional complications and postoperative complications: during the healing period
+Marginal Bone Loss: evaluated at placement and 6 and 12 months later).
+Implant survival rates: 1‐year survival rate of implants
+Tallarico et al. (2016) | Implant survival ratesProsthetic survival ratesBiological complications (pain, swelling, mobility, and suppuration)Technical complications (framework and/or veneering material fracture, screw loosening)Marginal bone lossSoft tissue Parameters | Implant survival ratesProsthetic survival ratesBiological complicationsTechnical complications
+Marginal bone loss: The distance from the most coronal margin of the implant collar and the most coronal point of bone‐to‐implant contact was taken as marginal bone loss (MBL)
+Soft tissue parameters: The sulcus bleeding index (SBI) was evaluated at four sites around each implant according to Mombelli Index. Plaque index (PI) was evaluated at one site for implant | Implant survival ratesProsthetic survival ratesBiological complicationsTechnical complications
+Marginal bone loss: It was evaluated on intraoral digital radiographs taken with the paralleling technique using a film‐holder at implant placement (baseline) and then yearly up to 5 years on function. All readable radiographs were displayed in an image analysis program (DFW2.8 for windows, Soredex, Tuusula, Finland) calibrated for every single image using the known distance of two consecutive implant threads pitch. Measurements of the mesial and distal bone crest level adjacent to each implant were made to the nearest 0.05 mm and averaged at patient level | Implant survival rates: percentageProsthetic survival rates: percentageBiological complications: number of eventsTechnical complications: number of events
+Marginal bone levels: mean ± standard deviation and median with confidence interval (95% CI).
+Soft tissue Parameters: Relative risk (95% CI) p value | Implant survival rates: Seven implants failed at the 5‐year follow‐up examination: six in the All‐on‐6 group (5%) and one in the All‐on‐4 group (1.25%), with no statistically significant differences (p = 0.246)
+Prosthetic survival rates: No prosthesis failed
+Biological complications: Pain and swelling without suppuration were reported in one patient of both groups during osseointegration, around distal implants
+Technical complications: Two prosthetic screws loosening in the provisional restorations of two patients treated according to the All‐on‐4 concept. Both groups experienced one fracture of the fully acrylic provisional prostheses, Fracture of the veneering material of the definitive implant‐supported complete FDP occurred in four patients (three All‐on‐4 group and one All‐on‐6 group)
+Marginal bone levels: Mean marginal bone level changes from baseline to the 5‐year follow‐up were not statistically different between groups (difference = 0.20 1 0.06 mm; 95% CI 0.08–0.18; p = 0.117)
+Soft tissue Parameters: At the 5‐year follow‐up examination, in the All‐on‐ 4 group, positive SBI was reported around five implant/abutment complexes (6.25%) of three patients. whereas in the All‐on‐6 group, positive SBI was detected around nine implant/abutment complexes (7.5%) of five patients. No difference was founded between groups (p = 1.0). Positive PI was reported around 16 implant/abutment complexes (20%) of eight All‐on‐4 restorations, whereas in the All‐on‐6 group, positive PI was detected around 11 implant/abutment complexes (9.2%) of six patients. No difference was founded between groups (p = 0.064)The All‐on‐4 treatment concept showed a slightly risk of complications during the entire follow‐up period (p = 0.661; Relative Risk (RR) = 1.39; 95% CI 0.64–2.45), whereas the All‐on‐6 group experienced a higher risk of implant failure (p = 0.246; RR = 1.4; 95% CI 0.70–1.70) | Overall complications after definitive prosthesis deliveryOverall complications during the entire follow‐up (5 years)
+Soft tissue parameters: assessed at the 5‐year examination
+Zhang et al. (2016) | Success criteriaTechnical complicationsPeri‐implant soft tissue conditionRadiographic evaluation | Success Criteria: no clinical detectable implant mobility; no pain or any subjective sensation, no recurrent peri‐implant infection, and no continuous radiolucency around the implant; Prosthesis success
+Technical Complications: veneer ceramic chipping, loss of retention, abutment oosening, fracture of framework, abutment, screw, and implant.
+Peri‐Implant Soft Tissue Condition: modified plaque index (mPLI), pocket probing depth (PPD), modified bleeding index (mBI) measured with probe
+Radiographic Evaluation: Panoramic and intraoral radiographs | Success Criteria: Presence or absence of the event
+Technical Complications: Presence or absence of the event
+Peri‐Implant Soft Tissue Condition: Peri‐implantitis was defined as marginal bone loss exceeding 3 mm in combination with bleeding on probing or suppuration, or both
+Radiographic Evaluation: marginal bone level and peri‐implant radiolucency around each implant. Vertical distances from the reference point to the most coronal level of bone‐to‐implant contact at both mesial, and distal sites were measured | Success Criteria: percentage
+Technical Complications: Presence or absence of the event
+Peri‐Implant Soft Tissue Condition: Median and interquartile range (IQ) as well as mean and standard deviation (SD)
+Radiographic Evaluation: Median and interquartile range (IQ) as well as mean and standard deviation (SD) | Success Criteria: The implant success rate at implant level was 97.6% and at patient level was 81.8%; success rate of prostheses was 55.3% at prosthesis level and 27.3% at patient level
+Technical Complications: chipping of the ceramic veneer (5 patients); abutments loosening at the 10‐year follow‐up
+Peri‐Implant Soft Tissue Condition: The mean PPD of all patients at the 10‐year examination was 2.78 mm (SD, 0.50), and the median value was 2.80 mm (IQ, 0.50). The PPD values were statistically significant higher at the 1‐year follow‐up than the measurements at the baseline.
+Radiographic Evaluation: 1‐year (n = 90) 0.41 ± 60.55 0.43 (0.45); 3‐year (n = 90) 0.53 ± 60.43 0.49 (0.46); 5‐year (n = 89) 0.68 ± 60.76 0.72 (0.69): 10‐year (n = 83) 1.01 ± 60.85 0.93 (0.76) | Baseline 1, 3, 5, and 10 years after prosthesis delivery
+Menini et al. (2016) | Swelling | Clinical evaluationComparable clinical photographs of the face of the patient (frontal and right and left side images) sitting up straightPhotos taken 24–48 h before surgery to photographs taken at 48 h after surgery | Swelling was classified into four categories: none, slight, moderate, or severe | Swelling: Frequency of occurrences in each category: none, slight, moderate, and severe | No statistically significant difference in swelling was found between the test site and the control site (p = 0.564)Only two patients presented swelling at 48 after surgery (patient 3 had slight swelling on the right and the left side; patient 6 had moderate swelling on the right and left sides)No severe swelling was observed at 48 after surgery in any patient. | Assessed 48 h after the surgery
+Erkapers et al. (2017) | Implant survivalProsthetic complications | Fractured denture toothInaccurate seating of angled titanium cylinderFractured resin provisional bridgeExcessive occlusal contactsFood impactionFramework fractureAbutment fractureAbutment loosePhonetic problemsIrregularitiesBridge screw looseningConstruction too bulky | Presence or absence of the event | Number of events | Fractured denture tooth: 15Inaccurate seating of angled titanium cylinder: 2Fractured resin provisional bridge: 1Excessive occlusal contacts: 1Food impaction: 2Framework fracture: 3Abutment fracture: 1Abutment loose: 2Phonetic problems: 1Irregularities: 1Bridge screw loosening: 3Construction too bulky: 1 | 3 years
+Cannizzaro et al. (2018) | Prosthesis failureImplant failureBiological complicationProsthetic complicationsPeri‐implant marginal bone levels | Prosthesis failure: planned prosthesis that could not be placed due to implant failure(s), loss of the prosthesis secondary to implant failure(s), and replacement of the prosthesis for any reasons
+Implant failure: implant mobility, removal of stable implants dictated by progressive marginal bone loss or infection, and any mechanical complications rendering the implant not usableBiological complicationProsthetic complications
+Peri‐implant marginal bone levels changes: evaluated on periapical radiographs taken at implant placement/prosthesis delivery | Presence or absence of the event | Prosthesis failure: planned prosthesis that could not be placed due to implant failure(s), loss of the prosthesis secondary to implant failure(s), and replacement of the prosthesis for any reasons
+Implant failure: implant mobility, removal of stable implants dictated by progressive marginal bone loss or infection, and any mechanical complications rendering the implant not usable
+Biological complication: number of events
+Prosthetic complications: number of events
+Peri‐implant marginal bone levels changes: Mean (SD) 95% CI | Prosthesis failure: 1 out of 25
+Implant failure: 3 out of 25
+Biological complication: Hyperplastic soft tissue with ulcers (1), Peri‐implantitis at distal right implant (1), Mucositis at central implants (1).
+Prosthetic complications: Detachment of central incisors (1)
+Peri‐implant marginal bone levels changes: implant placement (30 ± 0.24; 0.15 to 0.33); 1 year after loading (30 ± 0.70; 0.51–0.88); 5 years after loading 26 ± 0.87; 0.67–1.07 | 1 and 5 years after loading
+Nobre et al. (2020) | Prosthetic survivalImplant survivalMarginal bone lossPlaque scoresBleeding scoresProblems during manufacturingBiological complicationsMechanical complications | Prosthetic survival: considering the necessity of replacing the prosthesis
+Implant survival: considering the implants' function, censoring as a failure the first implant to fail in a given patient
+Marginal bone loss: periapical radiographs
+Plaque scores: modified plaque index (mPLI)
+Bleeding scores: modified bleeding index
+Problems during manufacturing: veneer adhesion and framework integrity
+Biological complications: soft tissue reaction, suppuration, abscess, fistulae and peri‐implant pathology
+Mechanical complications: prosthesis, abutments or prosthetic screw fracture or loosening | Prosthetic survival: evaluates the longevity of the prosthesis, with failure defined as the need for replacement
+Implant survival: assesses whether the implant remains functional over time, with failure recorded when the first implant in a patient fails
+Marginal bone level was defined as the distance between the implant's platform and the most apical bone‐implant contact, while the measurement difference between baseline (connection of the definitive prosthesis) and the 3 years
+Modified plaque index (mPLI): 0 = absence of plaque; 1 = plaque only visible after testing; 2 = plaque visible by the naked eye; 3 = abundance of soft matter
+Modified bleeding index (mBI): 0 = absence of bleeding; 1 = isolated bleeding spot visible; 2 = bleeding confluent on margin; 3 = heavy or profuse bleeding
+Biological complications: presence of tissue reaction, suppuration, abscess, fistulae and peri‐implant pathology
+Mechanical complications: presence of prosthesis, abutments or prosthetic screw fracture or loosening | Prosthetic survival: the cumulative survival rate (CSR)
+Implant survival: the cumulative survival rate (CSR)
+Marginal bone loss: mean (with 95% confidence intervals) standard deviation
+Plaque scores: median
+Bleeding scores: median
+Problems during manufacturing: estimated frequencies
+Biological complications: estimated frequencies
+Mechanical complications: estimated frequencies | Prosthetic survival: 98% CSR
+Implant survival: 100% CSR
+Marginal bone loss: Maxilla Single arch (1 year: 0.38 ± 0.83; 3 years:  0.50 ± 0.81); Bimaxillary Maxilla (1 year: 0.29 ± 0.09; 3 years 0.29 ± 0.73)
+Plaque scores: 0 = 3%; 1 = 44%; 2 = 50%; 3 = 3%
+Bleeding scores: 0 = 15%; 1 = 62%; 2 = 20%; 3 = 1%
+Problems during manufacturing: 3 maxillary cases had problems in the veneer adhesion s between acrylic resin and polyetheretherketone (PEEK) infrastructure
+Biological complications: no biological complications in the maxilla.
+Mechanical complications: Acrylic Resin Crown Fracture (in the maxilla in same patient teeth 12 and 22); Prosthetic Screw Loosening (in two patients in the maxilla) | 3 years
+Markovic et al. (2022) | Implant StabilityInsertion TorqueProsthetic complicationsVAS for clinician satisfaction on esthetics | Implant Stability: recorded by Osstell Mentor and Penguin using resonance frequency analysis (RFA).
+Insertion torque: measured with a torque wrench
+Prosthetic complication: porcelain chipping
+VAS for clinician satisfaction on esthetics on: abutment visibility, papilla appearance and presence, esthetic characteristics of restorations, presence of pink ceramics, and external patient appearance and speech | Implant Stability: The higher the ISQ, the more stable the implant was
+VAS: 0 VAS with a scale ranging from 0 (completely dissatisfied) to 10 (completely satisfied) | Implant Stability: Results were recorded as an implant stability quotient (ISQ) from 1 to 100.
+Insertion torque: recorded in NcmThe Spearman correlation coefficient between patients' VAS aesthetics score and clinicians' VAS score Mean, range | Implant stability: Median change of implant stability measured by Osstell was 2 with 95% CI (0.5, 3.5) for the test group and 2 with 95% CI (0.0, 3.5) for the control group. Median change in implant stability measured by Penguin was 1 with 95% CI ( 1.5, 2.0) for the test group and 1 with 95% CI.( 1.5, 2.5) for the control group. Further, the effect of group on changes of implant stability measured by Osstell (Z. 0.219, P. 828) or Penguin (Z.  0.152, P. 0.881) was not statistically significant
+Insertion Torque: The IT value of implants assigned for immediate and early loading group was 27.17 ± 9.55 Ncm and 25.01 ± 11.06 Ncm, respectively
+Prosthetic Complication: porcelain chipping in one patient and chipping of bridge was identified after 1‐month function
+VAS: Clinicians expressed a moderate level of esthetics satisfaction | Implant Stability: at the time of implant placement (baseline) and at postop week 6 (prior to delivery of definitive prosthetic restoration)
+Prosthetic complications: at the time of final restoration placement and 1‐month function
+VAS: 1 month after final prosthetic restoration
+
+#### Intraoperative Outcome Measures
+
+##### Insertion Torque and Surgical Time
+
+Regarding intraoperative outcome measures, Yamada et al. (2015) placed four to six implants in each patient with flapless guided surgery and evaluated insertion torque and surgical time. Operation time was defined as the duration from the placement of the surgical template in the patient's maxilla to its removal following implant placement. The average insertion torque was 57.7 ± 16.6 Ncm, and the average surgical time was 22.9 ± 4.7 min.
+
+Markovic et al. (2022) also evaluated insertion torque. The insertion torque value of implants assigned for immediate and early loading groups was 27.17 ± 9.55 Ncm and 25.01 ± 11.06 Ncm, respectively.
+
+##### Surgical Complications
+
+In the study by Yamada et al., no surgery‐related complications, such as an inability to place the surgical template or insert the drills, fracture of the surgical template, insufficient primary implant stability, or perforation of bone, were reported.
+
+No surgical or provisional complications were reported, and postoperative complications were limited, with minor cases of abutment screw loosening and implant mobility (Yamada et al. 2015).
+
+#### Postoperative Outcome Measures
+
+Tallarico et al. (2016) reported a slightly higher risk of complications in the all‐on‐4 treatment concept during the entire follow‐up period (p = 0.661; Relative Risk (RR) = 1.39; 95% CI 0.64–2.45), whereas the all‐on‐6 group experienced a higher risk of implant failure (p = 0.246; RR = 1.4; 95% CI 0.70–1.70). Both groups experienced technical and biological complications; however, the differences between them were not statistically significant (p > 0.05). At the 5‐year follow‐up, seven implants failed: six in the all‐on‐6 group (5%) and one in the All‐on‐4 group (1.25%). The difference was not statistically significant (p = 0.246).
+
+##### Implant and Prosthetic Survival Rates
+
+According to Yamada et al. (2015), 1 year after immediate loading, the implant survival rate was 98.6%, whereas the survival rate of the final e prostheses was 100%. Among smokers (13 patients, 27.1%) and nonsmokers (35 patients, 72.9%), the implant survival rates were 94.5% and 100%, respectively.
+
+In a study by Tallarico et al. (2016), seven implants failed at the 5‐year follow‐up examination: six in the All‐on‐6 group (5%) and one in the All‐on‐4 group (1.25%), with no statistically significant differences (p = 0.246). This RCT also evaluated prosthetic survival rates, and no prostheses failed during the 5‐year follow‐up period.
+
+In a 10‐year follow‐up prospective study by Zhang et al. (2016), defined implant success criteria based on implant mobility, pain absence, and lack of peri‐implant infection and no continuous radiolucency around the implant. The prosthesis was considered successful if it remained unchanged and required no intervention during the observation period, whereas prostheses that needed to be replaced were classified as failures. The implant success rate was 97.6% at the implant level and 81.8% at the patient level. Their findings revealed an implant success rate of 97.6% at the implant level but only 81.8% at the patient level, with prosthesis success rates dropping to 55.3% at the prosthesis level and 27.3% at the patient level.
+
+Nobre et al. (2020) also evaluated prosthetic and implant survival rates using the all all‐on‐4 concept and reported a cumulative survival rate (CSR) 98% for prosthetic survival rate and 100% for implant survival rate using fixed implant‐supported hybrid prosthesis made of polyetheretherketone (PEEK)‐acrylic resin.
+
+##### Swelling
+
+Two studies analyzed postoperative swelling using different methodologies (Menini et al. 2016; Yamada et al. 2015). Menini et al. (2016) evaluated swelling using comparable clinical photographs of the patient's face (frontal, right, and left side images) with the patient sitting up straight. These photos were taken 24/48 h before surgery and compared to those taken 48 h after surgery. Swelling was classified into four categories: none, slight, moderate, or severe.
+
+They found no significant difference between test and control sites, with only two patients presenting slight to moderate swelling at 48 h post‐surgery. The precise timing of the postoperative evaluation was not reported (Menini et al. 2016).
+
+Yamada et al. (2015) evaluated postoperative swelling using the following scale: 0 = no visible swelling; 1 = mild to moderate swelling visible in the mouth; 2 = moderate visible facial swelling; 3 = excessive swelling up to the orbital border; 4 = severe swelling affecting the eyelid, facial muscles, and swallowing. The authors reported minimal postoperative swelling; 45 patients (93.7%) exhibited level 0 (no visible swelling) and three (6.3%) exhibited level 1 (mild to moderate swelling visible in the mouth); no patients exhibited evident swelling beyond the oral cavity, with 93.7% of patients showing no visible swelling (Yamada et al. 2015).
+
+##### Marginal Bone Loss
+
+Yamada et al. evaluated marginal bone loss using standardized intraoral radiographs at each follow‐up visit (at placement and 6 and 12 months later) with a customized indicator. Mean marginal bone level changes following implant insertion were –0.31 mm (SD 0.39; range, −2.8 to 0.4 mm) from placement to 6 months, −0.02 mm (SD 0.14; range, −0.7 to 0.6 mm) from 6 to 12 months, and –0.32 mm (SD 0.43; range, −2.9 to 0.8 mm) from placement to 12 months. The marginal bone loss observed from 6 to 12 months was significantly lower than the one observed between implant insertion and 6 months (p < 0.001).
+
+In the study by Tallarico et al. (2016), marginal bone levels were also evaluated using intraoral digital radiographs taken with the paralleling technique. The distance from the most coronal margin of the implant collar and the most coronal point of bone‐to‐implant contact was taken as marginal bone loss. The authors reported that the mean marginal bone level changes from baseline to the 5‐year follow‐up were not statistically different between groups (difference = 0.20 ± 0.06 mm; 95% CI 0.08–0.18; p = 0.117).
+
+Zhang et al. (2016) reported a mean marginal bone loss of 0.41 ± 0.55 mm, 0.53 ± 0.43 mm, 0.68 ± 0.76 mm, and 1.01 ± 0.85 mm at the 1‐, 3‐, 5‐, and 10‐year follow‐up, respectively. A statistically significant difference in marginal bone level was found only between the baseline and the first year (p = 0.002).
+
+Nobre et al. (2020) evaluated marginal bone levels for the implants placed in the maxilla at 1 and 3 years, reporting mean values of 0.33 mm (SD 0.52 mm) and 0.38 mm (SD 0.77 mm), respectively.
+
+In the study by Cannizzaro et al. (2018), patients with short maxillary implants experienced an average peri‐implant bone loss of 0.30 mm at 5 years, while those with long maxillary implants lost 0.89 mm. Short implants demonstrated significantly less bone loss compared to long implants, with the difference at 5 years being statistically significant (mean difference = 0.59 mm; 95% CI: 0.33–0.86 mm; p < 0.0001).
+
+##### Prosthetic Complications
+
+Yamada et al. (2015) reported no surgical or provisional complications. However, they noted postoperative complications such as abutment screw loosening (10 implants out of 278), fracture of provisional prosthesis (one prosthesis out of 48), minor bleeding (one patient out of 48), and mobility of the implant (four implants out of 278). The implant loss was reported in two patients where six implants were placed in the maxilla, before the delivery of the final prosthesis.
+
+According to Tallarico et al., technical complications included the loosening of two prosthetic screws in the provisional restorations of two patients treated with the All‐on‐4 concept. Both groups experienced one fracture of the fully acrylic provisional prosthesis. Additionally, fractures of the veneering material in the final prosthesis occurred in four patients—three in the All‐on‐4 group and one in the All‐on‐6 group.
+
+Zhang et al. (2016) also reported on technical complications such as veneer ceramic chipping, loss of retention, abutment loosening, fracture of framework, abutment, screw, and implant. The most common technical complication of the prostheses was chipping of the ceramic veneer, which was observed in five patients. Other complications included loss of retention in three patients and abutment loosening in one patient. No additional technical complications were noted over the 10‐year observation period.
+
+Erkapers et al. (2017) evaluated prosthodontic complications after a 3‐year follow‐up period. Thirteen participants (29%) had one or more prosthetic complications after 3 years. The most frequently reported prosthetic complication was fracture of the denture tooth. Other complications included inaccurate seating of the angled titanium cylinder, fractured resin provisional bridge, excessive occlusal contacts, food impaction, framework fracture, abutment fracture, loose abutments, phonetic problems, surface irregularities, bridge screw loosening, and a bulky prosthesis design. These complications were assessed based on presence or absence, highlighting the challenges associated with long‐term prosthesis use. An interesting finding was that patients who experienced prosthetic complications showed no significant differences in any of the seven OHIP domains or in the overall OHIP improvement compared to those without complications at the three‐year follow‐up.
+
+Additionally, Markovic et al. (2022) reported prosthetic complications, including porcelain chipping in one patient and bridge chipping in another. Moreover, Nobre et al. (2020) reported veneer adhesion as the only technical complication when using a hybrid polymer‐acrylic resin with a PEEK infrastructure, affecting 8 patients, and it was resolved in all cases. Nine patients (with 11 prostheses) experienced mechanical complications, all of which were resolved. These included fractures of acrylic resin crowns (3 patients), prosthetic screw loosening (4 patients), abutment screw loosening (3 patients), and abutment wear (1 patient). In addition, during the manufacturing of the IFADPs, three maxillary cases experienced problems with veneer adhesion between the acrylic resin and the polyetheretherketone (PEEK) framework (Nobre et al. 2020).
+
+Cannizzaro et al. (2018) further investigated prosthetic complications using metal‐ceramic IFADPs in the maxilla and reported only one issue: detachment of the central incisors at 3 months, which was repaired; followed by occlusal adjustment.
+
+##### Soft Tissue Parameters
+
+At the 5‐year follow‐up, Tallarico et al. (2016) reported on the soft tissue parameters. In the All‐on‐4 group, a positive Sulcus Bleeding Index (SBI) was observed around 5 implant/abutment complexes (6.25%) in 3 patients. In the All‐on‐6 group, positive SBI was found around 9 implant/abutment complexes (7.5%) in 5 patients. No significant difference was found between the groups (p = 1.0). For the Plaque Index (PI), positive PI was reported around 16 implant/abutment complexes (20%) in 8 All‐on‐4 restorations, and around 11 implant/abutment complexes (9.2%) in 6 patients from the All‐on‐6 group. This difference was not statistically significant (p = 0.064).
+
+In the prospective study by Zhang et al. (2016), peri‐implant soft tissue conditions were evaluated using the modified plaque index, pocket probing depth, and modified bleeding index measured with a periodontal probe. None of the 11 patients exhibited a modified plaque index or modified bleeding index (mBI) of 3. Only one patient showed a pocket probing depth > 3 mm. Peri‐implantitis was diagnosed around one implant in a patient after 4 years of loading. The mean pocket probing depth of all patients at the 10‐year examination was 2.78 mm (SD 0.50), with a median value of 2.80 mm (IQR 0.50). Probing depth values at the 1‐year follow‐up were significantly higher compared to baseline measurements.
+
+In another study, the scores for mPLI and mBI were also characterized at 6 months by median scores of 1 (plaque only visible after performing the test) and 1 (isolated bleeding spot visible). On the mid‐term outcome, the mPLI and mBI scores remained unaltered between 1‐ and 3‐years of follow‐up, with a median score of 2 (corresponding to visible plaque) and 1 (isolated bleeding spot visible).
+
+##### Biological Complications
+
+In the study by Nobre et al. (2020), one patient developed a biological complication (peri‐implant pathology) that was effectively treated with nonsurgical therapy.
+
+Cannizzaro et al. (2018) also reported biological complications, including hyperplastic soft tissue with ulcers at the 8‐month follow‐up, which were resolved through prosthesis adjustment; peri‐implantitis at the distal right implant at 38 months, which led to implant removal at 45 months; and mucositis at the central implant, successfully treated with debridement.
+
+Tallarico et al. (2016) observed pain and swelling without suppuration in one patient in both groups during osseointegration, around distal implants.
+
+##### Clinicians Satisfaction
+
+Markovic et al. (2022) used a VAS for clinicians to evaluate satisfaction with esthetic outcomes 1 month after the final prosthetic restoration in areas such as abutment visibility, papilla appearance and presence, esthetic characteristics of restorations, presence of pink ceramics, external patient appearance, and speech. The VAS ranged from 0 (completely dissatisfied) to 10 (completely satisfied), with clinicians expressing moderate esthetic satisfaction.
+
+### Quality Assessment of the Included Articles
+
+The potential for bias in the included studies was assessed using the guidelines from the Cochrane Handbook for Systematic Reviews of Interventions (Higgins et al. 2019). This assessment is summarized in Table 5 for RCTs and Table 6 for prospective studies. The interrater reliability, measured by Cohen's kappa, averaged a score of 0.88 with an asymptotic standard error of 0.06 across all studies. Specifically, for RCTs, the average score was 0.89 ± 0.06, and for prospective studies, it was 0.87 ± 0.07, indicating almost perfect agreement between the two reviewers in quality assessment. Among the RCTs, two studies had a low risk of bias (Markovic et al. 2022; Tallarico et al. 2016), two had a moderate risk of bias (Cannizzaro et al. 2018; Menini et al. 2016), and one had a high risk of bias (Montero et al. 2021).
+
+[TABLE] Risk of bias assessment of the randomized controlled clinical trials.
+Tallarico et al. (2016) | Low | Low | Low | Low | Low | None | Low
+Menini et al. (2016) | Unclear | Low | Low | Low | Unclear | None | Unclear
+Cannizzaro et al. (2018) | Low | High | Moderate | Moderate | Low | Unclear | Unclear
+Montero et al. (2021) | Low | High | Unclear | Unclear | Unclear | None | High
+Markovic et al. (2022) | Low | Low | Low | Low | Unclear | None | Low
+
+[TABLE] Risk of bias assessment of the prospective studies.
+Penarrocha‐Oltra et al. (2014) | Moderate | Low | Low | Low | Low | Low | Moderate | Moderate
+Misumi et al. (2015) | Serious | Serious | Low | Low | Moderate | Low | Low | Serious
+Yamada et al. (2015) | Moderate | Low | Moderate | Low | Serious | Moderate | Moderate | Serious
+Zhang et al. (2016) | Serious | Moderate | Moderate | Moderate | Moderate | Serious | Serious | Serious
+Erkapers et al. (2017) | Moderate | Moderate | Low | Low | Low | Low | Low | Moderate
+Nobre et al. (2020) | Moderate | Low | Low | Moderate | Moderate | Moderate | Moderate | Moderate
+
+Most included RCTs adequately reported the methods for generating randomized sequences (Markovic et al. 2022; Montero et al. 2021; Tallarico et al. 2016), except for Menini et al. (2016), which was unclear. Three RCTs (Markovic et al. 2022; Menini et al. 2016; Tallarico et al. 2016) were classified as low‐risk for the “blinding of outcome assessment” (detection bias) parameter due to clearly stated methods, while the remaining articles were classified as “unclear” (Cannizzaro et al. 2018; Menini et al. 2016) and with “high” risk of bias (Montero et al. 2021). Regarding the “incomplete outcome data (attrition bias)” parameter, only one article was classified as unclear. Only one article (Tallarico et al. 2016) was classified as low risk for the “selective reporting (reporting bias)” parameter.
+
+The overall risk of bias for six prospective studies was assessed using the ROBINS‐I tool. Out of these, three studies (Erkapers et al. 2017; Nobre et al. 2020; Penarrocha‐Oltra et al. 2014) had a moderate risk of bias; three studies (Misumi et al. 2015; Yamada et al. 2015; Zhang et al. 2016) had a serious risk of bias.
+
+## Discussion
+
+This systematic review aimed to evaluate not only the PROs and ClinROs utilized in studies assessing the number of implants required for IFADPs in the edentulous maxilla but also the methods employed to assess these outcomes in studies focusing on implant therapy for the edentulous maxilla and the number of implants placed.
+
+Despite a comprehensive search, none of the included articles addressed the formulated PICO question. Only Tallarico et al. (2016) RCT, with a small cohort of 40 patients and 200 implants, directly compared the use of four or six implants in the maxilla. The primary outcomes were implant and prosthetic survival rates, biological complications (pain, swelling, mobility, suppuration), and/or technical complications (framework and/or veneering material fracture, screw loosening). The authors concluded that both treatment options could be a viable and predictable solution for IFADPs in the medium term. However, PROMs and CROMs were not a primary focus of that study.
+
+Implant‐supported complete prosthesis, whether fixed or removable, is a highly predictable treatment for edentulous patients, effectively restoring masticatory function, esthetics, and psychological well‐being (de Bruyn et al. 1997; Dierens et al. 2009). PROMs, assessed through parameters such as OHRQoL, patient satisfaction, and patient preference, provide valuable insight into how well these prostheses meet functional and esthetic needs (De Bruyn et al. 2015; Pommer et al. 2014).
+
+The number of implants used to support an IFADPs has been a key topic in implant dentistry since its inception and remains of interest due to its significant implications for treatment outcomes. The decision to use fewer or more implants may affect various factors and outcomes of IFADPs (Daudt Polido et al. 2018). Thus, before determining the number of implants, the clinician should carefully evaluate biological considerations, including bone quality and quantity, soft‐tissue conditions, medical factors, oral hygiene, the opposing jaw's biomechanical profile, and parafunctional habits (Messias et al. 2021; Schwarz et al. 2016). If there is enough bone volume, rehabilitation with an IFADPS (either one‐piece or segmented) can be performed using an adequate number of axially placed, parallel standard implants distributed across the maxillary arch (Caramês 2019; Carames et al. 2021; Messias et al. 2021). However, in certain anatomical situations, grafting procedures, tilted implants, shorter/narrow implants, or extra alveolar implants might be needed (pterygoid and zygomatic implants; Caramês 2019; Carames et al. 2021; Messias et al. 2021).
+
+In the study by Tallarico et al. (2016), the placement of four implants in the maxilla was associated with more biological and technical complications throughout the entire treatment process, including screw loosening, fractures of the fully acrylic provisional prostheses, and fractures of the veneering material in the final rehabilitation. However, implant failure was higher in the treatment group with six implants. These findings align with the study by Yamada et al. (2015), where implant loss occurred exclusively in patients with six implants. Nevertheless, these results should be interpreted with caution, as comparing the two studies is challenging.
+
+Indirect comparisons using meta‐analytical approaches have yielded inconclusive results regarding the optimal number of implants required to support IFADPs (Caramês 2019; Daudt Polido et al. 2018; de Luna Gomes et al. 2019; Heydecke et al. 2012; Lambert et al. 2009; Mericske‐Stern and Worni 2014; Morton et al. 2018). These approaches were constrained by high variability and low comparability between study setups, stressing the need for direct comparative studies. In this systematic review, the number of implants per maxilla varied among studies between four (Menini et al. 2016; Nobre et al. 2020), four to six (Misumi et al. 2015; Tallarico et al. 2016; Yamada et al. 2015), six (Cannizzaro et al. 2018; Erkapers et al. 2017; Markovic et al. 2022; Montero et al. 2021), or six to eight implants (Penarrocha‐Oltra et al. 2014; Zhang et al. 2016). This variability hinders direct clinical comparisons focusing on the number of implants for full‐arch restorations and highlights the scarcity and low quality of evidence on this topic (Daudt Polido et al. 2018). The lack of report on PROs and PROMs highlights the importance of their incorporation, as they are crucial for achieving a more comprehensive and patient‐centered understanding of treatment outcomes.
+
+The most relevant question is whether the quantity of implants placed for an IFADPS influences the OHRQoL of the patient. The condition of the original dentition, placement timing and loading, the prosthesis material, and the number of teeth involved in the final prosthesis (12 or 14 teeth) need to be considered.
+
+In a study on PROs of immediate‐loading IFADPs, Dierens et al. (2009) observed a significant increase in patient satisfaction and self‐reported outcomes, including comfort, function, and esthetics, compared to baseline measurements taken before treatment. The primary concern among the patients in this study was eating comfort, which showed the most significant improvement. This highlights the importance of a structured diagnosis and risk assessment in a patient‐centered approach, ensuring that treatment plans are tailored to address each patient's specific needs effectively (Carames et al. 2021).
+
+### PROs
+
+The studies considered in this review assessed PROs through various methods, such as assessing OHRQoL in five out of 11 studies with various forms of the OHIP including functional limitation, pain, and psychological and social items (Erkapers et al. 2017; Markovic et al. 2022; Misumi et al. 2015; Montero et al. 2021; Yamada et al. 2015). Two studies employed OHIP questionnaires with Japanese‐specific items (Misumi et al. 2015; Yamada et al. 2015). Postoperative pain was assessed in four studies employing surrogate measures like VRS and visual analog scales VAS with variation in pain timing and description (Menini et al. 2016; Nobre et al. 2020; Penarrocha‐Oltra et al. 2014; Tallarico et al. 2016). Patient satisfaction was measured in other studies, with categories such as aesthetics, chewing capacity, speech, comfort, self‐esteem, and ease of hygiene (Markovic et al. 2022; Montero et al. 2021; Penarrocha‐Oltra et al. 2014; Zhang et al. 2016). Several measures, such as VAS scales and verbal questionnaires, were used, with follow‐ups from immediately after prosthesis placement to 10 years. These findings highlight the heterogeneity in assessment tools and techniques used across studies to quantify PROs in implant therapy.
+
+PROs have received increasing research attention recently (Yao et al. 2018). The number of studies utilizing PROs as primary or secondary outcomes has significantly increased over the past decade, particularly in evaluating quality of life and patient satisfaction (De Bruyn et al. 2015; Lang et al. 2012; McGrath et al. 2012; Nickenig et al. 2024; Yao et al. 2018), which aligns with our study's findings, as most of the included articles focused on PROMs to assess quality of life and satisfaction. Additionally, surgical outcomes such as pain and swelling were also commonly reported. Understanding PROs allows clinicians to incorporate patients' perceptions of their needs and patient preferences into clinical decision‐making and build clinician‐patient trust (De Bruyn et al. 2015; Lang et al. 2012).
+
+OHRQoL captures an individual's perception of their oral health and can be used to gauge the benefits of prosthetic rehabilitation strategies (Strassburger et al. 2006). The OHIP questionnaire is one of the tools for evaluating OHRQoL (Locker 1995), and its various versions are currently the most used methods for those assessments (Yao et al. 2018; Zani et al. 2009). The full OHIP questionnaire comprises 49 questions divided into seven areas: functional limitation, physical pain, psychological discomfort, physical disability, psychological disability, social disability, and handicap (Allen and Locker 2002). Two studies used the complete OHIP‐49 (Erkapers et al. 2017; Yamada et al. 2015), while other studies used shorter versions (OHIP‐J14, OHIP 20, and OHIP‐19; Markovic et al. 2022; Misumi et al. 2015; Montero et al. 2021). The OHIP‐20 and OHIP‐19 are shorter versions of the OHIP‐49 specifically developed for partially dentate or edentulous populations, ensuring the relevance of the assessed domains. The OHIP‐14 is the shortest version of the OHIP‐49 and was developed primarily for patients with teeth, being less sensitive for completely edentulous patients or patients with significant tooth loss (Allen and Locker 2002). The use of different questionnaires makes comparison between studies difficult.
+
+Four studies reported patients' satisfaction using different methods at diverse time points (Markovic et al. 2022; Montero et al. 2021; Penarrocha‐Oltra et al. 2014; Zhang et al. 2016). The VAS was used in two studies (Montero et al. 2021; Penarrocha‐Oltra et al. 2014) to evaluate questions regarding general comfort, retention, chewing, language, maintenance of hygiene, esthetics, and pain/discomfort (Mumcu et al. 2020). However, having different VAS complicates comparisons. Another study asked patients about appearance, comfort, ability to masticate, and general satisfaction immediately after prosthesis placement and after 1, 3, 5, and 10 years of use (Zhang et al. 2016). VAS is useful for measuring subjective characteristics due to its simplicity and ease of use in both clinical and research settings (Heller et al. 2016). However, one of the main limitations of the VAS is its subjectivity, as the scale interpretation can vary significantly between individuals, making result comparisons across different populations difficult. Penarrocha‐Oltra et al. (2014) used the VAS to evaluate swelling 1 week after implant surgery. Another study used the VAS to evaluate postoperative pain after full‐arch implant placement in the maxilla (Yamada et al. 2015). Other studies evaluated postoperative pain using a VRS (Menini et al. 2016) or verbal communication alone (Tallarico et al. 2016). The VRS is a straightforward method to assess patients’ subjective experiences, such as pain. It can be administered quickly, making it efficient in clinical settings. However, it is reported to have limited precision as the scale is less precise than numerical scales or VASs due to relying on verbal descriptors (mild, moderate, severe). Moreover, different studies may use different verbal descriptors or interpret them differently, complicating comparisons across studies.
+
+### ClinROs
+
+ClinROs are measurable changes in a patient's symptoms, overall health, functional ability, quality of life, or survival that require the expertise and judgment of a medical professional (Powers 3rd et al. 2017). Eight studies in this systematic review reported on ClinROs (Cannizzaro et al. 2018; Erkapers et al. 2017; Markovic et al. 2022; Menini et al. 2016; Nobre et al. 2020; Tallarico et al. 2016; Yamada et al. 2015; Zhang et al. 2016). Two studies reported postoperative swelling using different evaluation methods, preventing comparisons between studies: while Menini et al. (2016) used standardized pictures of the patient, Yamada et al. (2015) relied on a subjective rating system to judge the swelling after surgery. Swelling after implant surgery is a normal body reaction, and its monitoring helps doctors check how well the healing is going and track any problems like infections or slow wound healing. Regarding the timing of the postoperative swelling evaluation, one study did it at 48 h (Menini et al. 2016), and the other did not report it (Yamada et al. 2015). Establishing the baseline level of swelling immediately postsurgery is crucial to allow comparisons over the healing period.
+
+Shorter surgeries generally result in less trauma and quicker recovery times, while prolonged surgical times increase the risk of complications. One study reported the surgical time (Yamada et al. 2015). Two studies reported ClinROs related to complications during surgery and with the prosthesis (Tallarico et al. 2016; Yamada et al. 2015). These outcomes are crucial for early detection and management of complications, ensuring optimal patient outcomes in full‐arch implant therapy.
+
+Esthetic outcomes were evaluated using VAS in an RCT (Markovic et al. 2022) but only 1 month after the final restoration, highlighting the need for longer follow‐ups in IFADPs evaluations.
+
+CROMs provide valuable data to guide clinical practice, improve patient care, and establish treatment effectiveness. The articles in this review demonstrate the integral role of ClinROs and CROMs in assessing surgical, prosthetic, and long‐term outcomes in dental and implantology studies. They were also highly variable in evaluation measures, fields, and test times. The variation in measuring swelling, implant complications, and prosthetic problems suggests requiring more standardized methodologies to enable improved cross‐study comparison. Employing CROMs that are universally accepted would make outcome measurements more reliable and enable improved clinical decision‐making.
+
+The number of implants used to support a prosthesis is a key factor in its stability, function, and overall success. A greater number of implants generally enhances support by distributing occlusal forces more evenly, leading to improved chewing efficiency and comfort. Additionally, the number of implants placed can influence the extent of posterior occlusion, allowing for either first molar or second molar occlusion, which may further impact function and patient satisfaction. This increased stability may contribute to improved PROs, particularly in terms of comfort, phonetics, and ease of maintenance. While our systematic review did not find a direct correlation between implant number and PROs, it is possible that a greater number of implants enhances patient satisfaction by improving prosthesis security and reducing functional limitations. Further research is needed to explore the specific impact of implant number on long‐term patient‐centered outcomes.
+
+### Study Limitations and Future Research
+
+This systematic review has some limitations, including the number of studies reviewed and the absence of data from RCTs, hindering the evaluation of the influence of the number of implants on PROs and ClinROs. Including both RCTs and prospective studies introduces bias in result interpretation due to the heterogeneity in study designs, risk of bias, quality, follow‐up timing, and clinical context applicability. Despite these limitations, systematic reviews that include both RCTs and prospective studies can provide a comprehensive overview of the evidence, offering insights into both the efficacy and real‐world effectiveness of interventions. Another limitation is that none of the included studies focused mainly on the number of implants or had PROMs or CROMs as primary outcome measures. Nevertheless, studies reported significantly high levels of OHRQoL and satisfaction.
+
+Two of the RCTs were at low risk of bias (Markovic et al. 2022; Tallarico et al. 2016), which is to say that their findings are reliable and free from significant methodological errors. Two studies had a doubtful risk of bias, indicating some doubts that could affect the result but not to a degree that would disqualify the studies (Cannizzaro et al. 2018; Menini et al. 2016). Additionally, one of the studies was highly biased and its validity and reliability were challenged (Montero et al. 2021). The prospective studies included in this systematic review were at moderate‐to‐serious risk of bias. Therefore, while most of the studies demonstrated an acceptable level of bias, some of them faced serious challenges that could compromise their validity and reliability.
+
+Improved definition of ClinROs/CROMs and more detailed treatment of their methodologies, fields, and points of assessment are needed. Standardized assessment techniques, like objective measurements like radiographic evaluation and clinician‐weighted scales, are critical to providing consistent and comparable clinical results. Future research must aim at developing these measures and incorporating PROs for a more complete evaluation of treatment outcome.
+
+The lack of studies available on the influence of the number of implants on PROs and ClinROs indicates a need for more high‐quality, well‐conducted research. Future studies should use consistent and standardized methods, applying PROMs and CROMs to allow for meaningful comparisons. These studies should go beyond survival rates to provide deeper insights into therapy involving dental implants in the completely edentulous maxilla. Integrating these measurements with patients' experiences can improve healthcare provision, leading to better treatment outcomes and facilitating evidence‐based decision‐making.
+
+## Conclusion
+
+There is a lack of research examining how the number of implants relates to PROs and ClinROs in IFADPs. The current evidence is limited by the quality of available studies, stressing the need for more long‐term, randomized studies to accurately determine the effectiveness of the treatment approach. The PROMs and CROMs evaluated in the included studies demonstrate considerable diversity in domains, assessment methodologies, and reporting.
+
+## Author Contributions
+
+Helena Francisco: conceptualization, methodology, writing – original draft, writing – review and editing. Catarina Pinto: methodology, investigation, writing – original draft. Giuseppe A. Romito: conceptualization, writing – review and editing. Claudio M. Panutti: conceptualization, writing – review and editing. Duarte Marques: validation, writing – original draft, methodology, investigation. João Caramês: writing – review and editing, conceptualization, supervision.
+
+## Conflicts of Interest
+
+The authors declare no conflicts of interest.
+
+## Supporting information
