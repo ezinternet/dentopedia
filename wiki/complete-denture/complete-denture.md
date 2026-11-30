@@ -2,7 +2,7 @@
 title: "총의치·가철성보철 — complete-denture"
 authors: navigation
 year: 2026
-date: 2026-11-18
+date: 2026-11-30
 doi: N/A
 source: navigation
 category: complete-denture
@@ -15,20 +15,20 @@ tags: [navigation, category-index, complete-denture]
 > [!summary] 한국어 핵심요약
 > - **분야**: 총의치·가철성보철
 > - **범위**: Complete/removable denture prosthodontics — occlusal vertical dimension (OVD/VDO) determination (rest position, freeway space, anthropometric/facial, phonetics, cephalometric), jaw relation records, signs of excessive/reduced VD, edentulous prosthodontics.
-> - **수록 논문**: 57편
+> - **수록 논문**: 59편
 
 ## Three-line Summary
 
 **Scope**: Complete/removable denture prosthodontics — occlusal vertical dimension (OVD/VDO) determination (rest position, freeway space, anthropometric/facial, phonetics, cephalometric), jaw relation records, signs of excessive/reduced VD, edentulous prosthodontics.
-**Indexed papers**: 57 papers in `wiki/complete-denture/`.
+**Indexed papers**: 59 papers in `wiki/complete-denture/`.
 
 ## 세줄요약
 
 **분야**: 총의치·가철성보철
-**수록 논문**: 57편
+**수록 논문**: 59편
 **하위 카테고리**: 없음
 
-## Papers in this Category (57)
+## Papers in this Category (59)
 
 | Paper |
 |---|
@@ -58,11 +58,13 @@ tags: [navigation, category-index, complete-denture]
 | [[leao-2018-splinted-unsplinted-overdenture-attachment-systems|Splinted and unsplinted overdenture attachment systems: A systematic review and meta-analysis]] |
 | [[li-2021-optical-jaw-tracking-edentulous-jaw-relations-in-vitro|Accuracy of recording edentulous jaw relations by using an optical jaw tracking system: An in vitro study]] |
 | [[li-2022-digital-edentulous-maxillomandibular-relationship-jaw-tracking|Digital Determination and Recording of Edentulous Maxillomandibular Relationship Using a Jaw Movement Tracking System]] |
+| [[lin-2026-denture-to-implant-overdenture-maxilla-pro|Transitioning From Conventional Dentures to Implant-Retained Overdentures in the Edentulous Maxilla: A Systematic Review on Patient-Reported and Clinician-Reported Outcomes]] |
 | [[matsuda-2014-vertical-dimension-eeg-complete-denture|The influence of vertical dimension of occlusion changes on the electroencephalograms of complete denture wearers]] |
 | [[milic-lemic-2025-single-two-implant-mandibular-overdenture-umbrella-review|Analysis of Clinical and Patient-Reported Outcomes Between Single- and Two-Implant Mandibular Overdenture — An Umbrella Review]] |
 | [[muehlemann-2025-cost-efficiency-digital-conventional-denture|Cost-efficiency of digital versus conventional workflow for removable complete dentures: A systematic review and meta-analysis]] |
 | [[ng-2026-prosthetic-outcomes-implant-assisted-maxillary-restorations-sr-ma|Prosthetic Outcomes of Implant-Assisted Maxillary Restorations in the Edentulous Maxilla: A Systematic Review and Meta-Analysis]] |
 | [[padmanabhan-2020-single-implant-retained-overdenture-treatment|Single Implant Retained Overdenture Treatment Protocol: A Systematic Review and Meta-Analysis]] |
+| [[park-2026-implant-overdenture-edentulous-maxilla-pro|Patient- and Clinician-Reported Outcomes and Outcome Measures for Edentulous Maxilla Rehabilitated With Implant-Assisted Overdentures: A Systematic Review]] |
 | [[patel-2025-implant-overdenture-attachment-systems-sr-ma|Comparative Evaluation of Various Implant Overdenture Attachment Systems in Terms of Survival Rate, Tissue Response, and Patient Satisfaction: A Systematic Review and Meta-Analysis]] |
 | [[potdukhe-2023-extraoral-gothic-arch-condylar-guidance-sr-ma|Evaluation of accuracy between extraoral Gothic arch tracing and various other methods assessing horizontal condylar guidance angle in completely edentulous patients: A systematic review and meta-analysis]] |
 | [[prasad-2024-attachment-systems-mandibular-implant|Attachment systems for mandibular implant-supported overdentures: A systematic review and meta-analysis of randomized controlled trials]] |

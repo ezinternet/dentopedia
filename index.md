@@ -1431,6 +1431,8 @@ tags: []
 - [[complete-denture/khan-2023-index-finger-length-vertical-dimension-edentulous-rct]] — Khan 2023 · rct (n=80 무작위/71 분석, PMC 전문) · 무치악서 오른손 검지(2D) 길이↔Sn–Me 수직고경 상관: 여성 r=0.966(p<0.001), 실험군 1주 만족 97.0% vs 대조군 84.2%(단 **유의 연관 변수 없음**). 상관≠개별환자 정확도(Bland-Altman 없음), 1주는 OVD 합병증 판단에 너무 짧음, 파키스탄 단일집단·동전던지기 무작위화 — goyal-2026의 "보조 지표" 판정을 뒤집지 못함 (DOI 10.1038/s41598-023-33722-x)
 - [[complete-denture/li-2022-digital-edentulous-maxillomandibular-relationship-jaw-tracking]] — Li 2022 · prospective (초록전용, n=10) · 자체제작 턱운동추적으로 무치악 악간관계를 디지털 결정 — 하악안정위 (Mandibular Rest Position, MRP) 2mm 상방 평면으로 수직, 궤적 최고밀도점으로 수평 결정. 전방기준점은 차이 없으나 **전체 악궁 3D 편차 유의(95% CI 0.76–1.35mm, p<0.001)** = 회전성 오차 시사; 저자 자평 "정확도 개선 필요" — 검증된 술식 아님. 대조군이 관행제작 의치라 ground truth 아님 (DOI 10.1111/jopr.13529)
 - [[complete-denture/li-2021-optical-jaw-tracking-edentulous-jaw-relations-in-vitro]] — Li 2021 · in-vitro (초록전용) · 광학 턱추적의 무치악 편심위(전방·측방·소개구) 기록 정확도, 교합기상 3D 편차 112–133 μm(<200 μm). **같은 팀 임상판(li-2022)은 0.76–1.35mm로 약 6–10배 열화** — 벤치 정확도가 구강으로 얼마나 이월되는지 보여주는 정량적 사례. 중심위 자체가 아닌 궤적 포착의 검증임에 유의 (DOI 10.11607/ijp.7126)
+- [[complete-denture/park-2026-implant-overdenture-edentulous-maxilla-pro]] — Park 2026 · sr · 상악 IOD PRO/ClinRO 측정 SR(21편·14코호트, 462명·임플란트 2140개; RCT 7): PROM 이질적(OHIP 8·VAS 8·비표준화 11), 임플란트 생존 80.6–100%(미니 5년 76.8%), 임상가 지각 ClinRO 전무 (GCCG, DOI 10.1111/clr.14461)
+- [[complete-denture/lin-2026-denture-to-implant-overdenture-maxilla-pro]] — Lin 2026 · sr · 상악 총의치→IOD 전환 SR(9편: RCT 5·코호트 4, 260/278명): 모든 연구에서 OHRQoL·만족도 유의 개선, 4 vs 6 바 임플란트 만족도 유사, 임플란트 생존 78.4%(미니 3년)–100%; CD와 ClinRO 직접 비교 없음 (GCCG, DOI 10.1111/clr.14446)
 
 ## 국소의치 — 선택 결정 (Removable Partial Denture: Selection Decision — added 2026-08-26)
 
@@ -2403,6 +2405,7 @@ tags: []
 - [[evidence-appraisal/choi-2015-statistical-validity-insadol-clinical-effectiveness]] — 고려대·Mayo Clinic 비판분석 (대한치과의사협회지 2015, 53권 7호): 인사돌 (옥수수 불검화 정량추출물, Zea mays L. unsaponifiable) 임상효능 근거 4건 시험 (1982·1988·1991·1994) — 무작위배정 실패·표본수 근거 부재·부적절 통계검정·맹검 불명확 등 통계적 타당성 결여; 1994 이후 20년 추가 시험 부재 — Insadol 마케팅 근거 비판
 - [[evidence-appraisal/al-abedalla-2022-unusual-findings-trials-evaluating-adjuncts]] — CONSORT + trial-registration audit of 32 SRP-adjunct RCTs from a single group; low reporting quality, registration discrepancies, implausible timelines → distrust the unusually large effects
 - [[evidence-appraisal/habibzadeh-2024-reinterpretation-results-randomized-clinical-trials]] — Habibzadeh 2024 PLOS ONE · 코크란(Cochrane) RCT 22,500편 재해석: p<0.05 유의 28.5% → p<0.005 14.2% → 유연 문턱(α≤0.05·검정력≥80%) 9.9% (기존 유의 RCT의 약 2/3가 비유의 전환); 문턱을 낮추면 거짓음성↑, 최적 문턱은 사후 분산 필요 → 빈도주의 한계·베이즈 제안 (DOI 10.1371/journal.pone.0305575)
+- [[evidence-appraisal/saleh-2026-clinical-outcome-assessments-implant-research]] — Saleh 2026 · narrative-review · 임플란트 치의학 임상결과평가(COA) 방법론 논평: 생존 결과·바이오마커·FDA COA 4유형(PRO/ClinRO/ObsRO/PerfO)을 환자 의미성×판단 필요도로 배치, 측정도구≠종점, '필수' 결과는 COSMIN 충족 시만 (GCCG, DOI 10.1111/clr.70066)
 
 ## 골생물학 (Bone Biology — Molecular / Cellular)
 - [[bone-biology/chen-2023-occlusal-force-alveolar-bone-type-h-angiogenesis]] — Mouse + in-vitro 기전 연구(J Dent Res 2023): 교합력 소실이 일으키는 치조골 폐용성 골다공증(ABDO) 기전 — PDL의 type H 혈관(CD31^high/EMCN^high)·OSX⁺ 골전구세포 감소가 핵심; PIEZO1/Ca²⁺/HIF-1α/SLIT3 회로, 재조합 SLIT3 국소주사로 부분 회복

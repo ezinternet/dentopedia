@@ -2,7 +2,7 @@
 title: "근거평가·통계방법론 — evidence-appraisal"
 authors: navigation
 year: 2026
-date: 2026-10-11
+date: 2026-11-30
 doi: N/A
 source: navigation
 category: evidence-appraisal
@@ -15,20 +15,20 @@ tags: [navigation, category-index, evidence-appraisal]
 > [!summary] 한국어 핵심요약
 > - **분야**: 근거평가·통계방법론
 > - **범위**: EBM/EBD critical appraisal, SR/MA methodology, biostatistics (p-value/CI/OR/RR/HR/NNT), common mistakes
-> - **수록 논문**: 16편
+> - **수록 논문**: 17편
 
 ## Three-line Summary
 
 **Scope**: EBM/EBD critical appraisal, SR/MA methodology, biostatistics (p-value/CI/OR/RR/HR/NNT), common mistakes
-**Indexed papers**: 16 papers in `wiki/evidence-appraisal/`.
+**Indexed papers**: 17 papers in `wiki/evidence-appraisal/`.
 
 ## 세줄요약
 
 **분야**: 근거평가·통계방법론
-**수록 논문**: 16편
+**수록 논문**: 17편
 **하위 카테고리**: 없음
 
-## Papers in this Category (16)
+## Papers in this Category (17)
 
 | Paper |
 |---|
@@ -45,6 +45,7 @@ tags: [navigation, category-index, evidence-appraisal]
 | [[kiriakou-2014-evidence-based-dentistry-skills-interpret|Developing evidence-based dentistry skills: how to interpret randomized clinical trials and systematic reviews]] |
 | [[monaghan-2021-odds-ratios-relative-risk-absolute|Foundational Statistical Principles in Medical Research: A Tutorial on Odds Ratios, Relative Risk, Absolute Risk, and Number Needed to Treat]] |
 | [[nam-2012-statistical-methods-medical-studies|Statistical methods for medical studies (의학논문에 필요한 통계)]] |
+| [[saleh-2026-clinical-outcome-assessments-implant-research|Clinical Outcome Assessments in Implant Dentistry Clinical Research]] |
 | [[shin-ih-2009-meta-analysis-critical-interpretation|Meta analysis 결과의 비판적 해석]] |
 | [[shin-wj-2015-systematic-review-meta-analysis-introduction|An Introduction of the Systematic Review and Meta-Analysis (체계적 고찰과 메타분석의 개요)]] |
 | [[singh-2026-is-your-research-statistically-significant|Is your research statistically significant? Myth or truth]] |
