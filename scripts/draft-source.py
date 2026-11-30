@@ -34,7 +34,7 @@ import json
 import sys
 from pathlib import Path
 
-REPO = Path("/Users/oracleneo/llm-wiki")
+REPO = Path(__file__).resolve().parent.parent  # 리포 루트 (스크립트 위치 기준)
 WIKI = REPO / "wiki"
 PAPERS = REPO / "papers"
 SOURCES = REPO / "sources"

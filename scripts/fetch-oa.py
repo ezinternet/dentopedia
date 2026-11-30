@@ -14,7 +14,8 @@ from xml.etree import ElementTree as ET
 
 EMAIL = "aramid@naver.com"
 TOOL = "llm-wiki"
-PAPERS = "/Users/oracleneo/llm-wiki/papers"
+# 리포 루트 기준 — Mac·클라우드 체크아웃 모두 동작
+PAPERS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "papers")
 UA = {"User-Agent": "Mozilla/5.0 (llm-wiki fetch-oa)"}
 CTX = ssl.create_default_context()
 

@@ -1,7 +1,8 @@
 #!/bin/bash
 # qmd embed를 10개씩 나눠서 완료될 때까지 반복
 export PATH="/opt/homebrew/bin:$PATH"
-cd /Users/oracleneo/llm-wiki
+REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"  # 리포 루트 (스크립트 위치 기준)
+cd "$REPO_ROOT"
 
 ROUND=0
 

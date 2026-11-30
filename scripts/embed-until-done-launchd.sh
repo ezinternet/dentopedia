@@ -25,5 +25,6 @@
 #
 set -euo pipefail
 export PATH="/opt/homebrew/bin:$PATH"
-cd /Users/oracleneo/llm-wiki
+REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"  # 리포 루트 (스크립트 위치 기준)
+cd "$REPO_ROOT"
 exec bash scripts/embed-until-done.sh

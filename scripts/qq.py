@@ -28,7 +28,7 @@ import shutil
 import subprocess
 import sys
 
-REPO_ROOT = "/Users/oracleneo/llm-wiki"
+REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # 리포 루트 (스크립트 위치 기준)
 
 # ── ANSI colors (disabled when not a TTY or NO_COLOR set) ──────────────
 _TTY = sys.stdout.isatty() and os.environ.get("NO_COLOR") is None

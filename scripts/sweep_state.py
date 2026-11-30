@@ -30,7 +30,7 @@ import sys
 from pathlib import Path
 
 # allowedDirectory 기준. 필요 시 --base 로 덮어쓸 수 있다.
-DEFAULT_BASE = Path("/Users/oracleneo/llm-wiki/.surveillance")
+DEFAULT_BASE = Path(__file__).resolve().parent.parent / ".surveillance"  # 리포 루트 기준
 
 # init 시 깔아둘 시드 토픽 (쿼리식은 references/topic-queries.md 와 동기화해서 운영)
 SEED_TOPICS = {
