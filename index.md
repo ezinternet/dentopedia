@@ -613,6 +613,7 @@ tags: []
 - [[bone-regeneration/ridge-preservation/li-2026-effect-reactive-soft-tissue-combined]] — 후향 코호트 (제4형 중증결손 구치부 40부위, 6개월 CBCT): RST + 주입형 혈소판농축피브린 (injectable Platelet-Rich Fibrin, iPRF) + DBBM 실링 vs 콜라겐막+스펀지 골유도재생술 (Guided Bone Regeneration, GBR) — 치조정 수직 변화 (T2−T1) +0.34 vs −0.88 mm (p=0.023), 이식재 잔존율 92.84% vs 68.04% (p=0.003), 수평 폭경·단기 생존 (양군 100%) 동등 (abstract-only)
 
 - [[bone-regeneration/ferraz-2023-bone-grafts-dental-medicine-overview-autografts]] — 자가골·동종골·이종골·합성골을 비교한 2023년 narrative review: 자가골은 골형성·골유도·골전도 모두 갖춘 gold standard이나 공여부 이환율·공급 제한, 이종골(Bio-Oss, Ca/P 1.67)은 치과에서 가장 널리 쓰이나 골유도성 논란, 합성재(인산칼슘 시멘트·HA·TCP·생활성유리·폴리머)는 가용성·조작성이 장점이나 임계크기(>5 mm) 결손에서 골유도성 부족; 중간엽세포·성장인자 결합 시 신생골 형성이 가장 좋았고 인체 비교연구 필요.
+- [[bone-regeneration/saleh-2026-ridge-augmentation-edentulous-maxilla-outcome-measures]] — Saleh 2026 · sr(전향 연구 14편=11 코호트, COSMIN): 상악 무치악 치조제 증대술 결과 측정도구 지도화 — PROM 보고 45.5%, 방사선 골수준 63.6%·합병증 45.5%; OHIP-49NL·DSQ 우수, OHIP-19E 구조타당도 의심 (GCCG Group 3 근거 SR, DOI 10.1111/clr.70060)
 
 ## PDRN — 폴리데옥시리보뉴클레오티드 (Polydeoxyribonucleotide)
 - [[overviews/pdrn-dentistry-evidence-synthesis]] — Synthesis 2026-05-31 (17편 종합): 기전(A2A 수용체+salvage pathway) 탄탄. 근거가 둘로 갈림 — **진통·항염**은 human 근거 강함(발치 RCT 1 + TMJ 후향코호트 1 + 비치과 SR/MA 2), **재생**은 전부 animal·in vitro·zone/outcome 한정·시간 전엽(초기 가속 후 종점 수렴); 1차 골유착(BIC/BAFO)·연조직 volume 무차이; dose 비선형; autograft 대체 미입증; MRONJ 기전 근거 추가; 저위험 adjunct로 합리적.
@@ -909,6 +910,7 @@ tags: []
 - [[sinus-lift/lateral/urechescu-2026-psaa-localization-lateral-window-sinus]] — 후향 CBCT (n=1152 상악동, 루마니아): PSAA 검출 68.1%·점막하 48.6%·골내 17.6%; 동저 거리 8.3±4.3mm; 대형창(>11mm)에서 골내형 유의 증가(p=0.004) — 측방창 높이별 PSAA 위험도 4분류 체계 (DOI 10.1186/s12903-026-08146-4)
 - [[sinus-lift/lateral/radmand-2023-anatomic-evaluation-posterior-superior-alveolar]] — SR+MA (37편, 11,402상악동): PSAA 검출률 79%·골내형 64%·직경 1.06mm(55%<1mm·2%>2mm); 동저 거리 8.85mm·치조정 거리 16.71mm — "상악동거상술 중 PSAA 손상으로 인한 중증 출혈은 실질적 임상 문제가 아님"; 직경>2mm(2%)만 과다출혈 위험 (DOI 10.5624/isd.20230009)
 - [[sinus-lift/lateral/basma-2021-large-artery-management-maxillary-sinus]] — 증례보고: CT 확인 대직경 PSA 분지를 피에조전기 기구로 슈나이더막과 함께 출혈 없이 거상 → 대직경 PSAA 발견 시 절제 대신 "막과 함께 거상" 전략으로 출혈 합병증 예방 (DOI 10.1002/cap.10104)
+- [[sinus-lift/sabri-2026-sinus-floor-elevation-edentulous-maxilla-proms]] — Sabri 2026 · sr(전향 연구 18편, COSMIN): 상악 무치악 상악동거상술의 PROM·ClinRO 지도화 — 임플란트 생존 61.1%·골수준 50%가 대부분, SFE 특화 결과(골높이 27.7%·조직학 16.6%) 과소보고, PROM 보고 50%; OHIP-49·DSQ 최우수(COSMIN) (GCCG Group 3 근거 SR, DOI 10.1111/clr.14457)
 
 ## 상악동거상술 — 경치조골·골밀도화 (Sinus Lift: Transcrestal / Osseodensification)
 - [[sinus-lift/transcrestal/better-2026-umbrella-review-meta-analyses-transcrestal-sinus-floor-elevation]] — Better 2026 · sr (엄브렐러, 메타분석 30편; AMSTAR 2 high 0/moderate 9/low 11/critically low 10): 치조정접근 상악동 거상(TSFE) — 모든 비교에서 생존 95–100%, **술식 간 순위 근거 없음**; BPPV 신호는 주로 망치식 오스테오톰(30편 중 4편, 인과 아님); Starch-Jensen 2025를 LOW로 재평가 (DOI 10.3390/dj14080483)
