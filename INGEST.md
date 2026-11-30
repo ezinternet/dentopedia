@@ -170,7 +170,7 @@ print(text[:12000])
 
 PubMed MCP `get_full_text_article`로 전문을 받은 경우 PDF가 없다. PDF 복사 대신 받은 전문을 `papers/{stem}.txt`로 저장하고, 그 텍스트로 Step 2·3을 작성한다. PMC 전문은 JATS 기반이라 pypdf 추출본보다 깨끗한 경우가 많다.
 
-전문 저장은 `python3 scripts/pubmed-fetch-fulltext.py <PMID> [<PMID> ...]`로 한 번에 된다 — PMC 기록이 있는 PMID마다 `papers/{stem}.txt`(stem 규칙 포함)를 쓰고, PMC 기록이 없는 PMID는 파일을 만들지 않는다(그 경우 아래 `full_text: false` 초록 전용으로 직접 `.txt`를 만든다).
+전문 저장은 `python3 scripts/pubmed-fetch-fulltext.py <PMID> [<PMID> ...]`로 한 번에 된다 — PMC 기록이 있는 PMID마다 `papers/{stem}.txt`(stem 규칙 포함)를 쓰고, PMC 기록이 없는 PMID는 파일을 만들지 않는다(그 경우 아래 `full_text: false` 초록 전용으로 직접 `.txt`를 만든다). 자동 stem(`{제1저자}-{연도}-{제목 앞 5단어}`)이 이미 다른 PMID에 쓰이고 있으면(같은 실행 또는 기존 `papers/`·`sources/`) 덮어쓰지 않고 `-pmid{PMID}`를 붙이고 `[warn] stem collision`을 출력한다 — 인제스트 전에 고유한 서술형 stem으로 바꾼다. 저장 위치는 스크립트 기준 `<repo>/papers`라 Mac·클라우드 체크아웃 모두에서 동작한다. (2026-11-30: GCCG 배치에서 `lin-2026-1st-global-consensus-for-clinical` 2편이 같은 stem이라 하나가 덮어써졌다.)
 
 sources/·wiki/ frontmatter는 Step 2·3과 동일하되 아티팩트 필드만 교체:
 
