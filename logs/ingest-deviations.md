@@ -1338,3 +1338,6 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-11-30 | vigolo-2009-platform-switched-wide-diameter-external-hex-5year | abstract-only | pubmed abstract, full text paywalled |
 | 2026-11-30 | pinto-2025-external-hex-morse-taper-ps-pm-3year-rct | abstract-only | pubmed abstract, full text paywalled |
 | 2026-11-30 | canullo-2012-inward-inclined-platform-switching-18month | abstract-only | pubmed abstract, full text paywalled |
+| 2026-11-30 | donos-2026-global-consensus-edentulous-maxilla-group1 | qmd-unavailable | qmd not installed in cloud container; wikilink/relation lookup done with find/grep fallback |
+| 2026-11-30 | donos-2026-global-consensus-edentulous-maxilla-group1 | source-data-issue | WG1_Rec4 wording: primary Group 1 report says 'at least 4, we suggest 6'; existing schwarz-2026 wiki/source and four-vs-six overview say '5–6 preferred when anatomy allows'. Schwarz PDF unavailable in session; existing pages not edited |
+| 2026-11-30 | donos-2026-global-consensus-edentulous-maxilla-group1 | relation-judgment | extends (not reinforces) to schwarz-2026 umbrella: group report is source material of umbrella guideline — reinforces would be circular |
