@@ -1,0 +1,10 @@
+TITLE: Novel Zirconia Materials in Dentistry
+AUTHORS: Zhang Y, Lawn BR
+JOURNAL: J Dent Res 2018;97(2):140-147 (epub 2017-10-16)
+ID[pmid]: 29035694
+ID[pmcid]: PMC5784474
+ID[doi]: 10.1177/0022034517737483
+NOTE: ABSTRACT ONLY — PMC returned no full-text XML (publisher restriction); PMC PDF / OA download blocked in this environment (2026-11-30).
+
+## ABSTRACT
+Zirconias, the strongest of the dental ceramics, are increasingly being fabricated in monolithic form for a range of clinical applications. Y-TZP (yttria-stabilized tetragonal zirconia polycrystal) is the most widely used variant. However, current Y-TZP ceramics on the market lack the aesthetics of competitive glass-ceramics and are therefore somewhat restricted in the anterior region. This article reviews the progressive development of currently available and next-generation zirconias, representing a concerted drive toward greater translucency while preserving adequate strength and toughness. Limitations of efforts directed toward this end are examined, such as reducing the content of light-scattering alumina sintering aid or incorporating a component of optically isotropic cubic phase into the tetragonal structure. The latest fabrication routes based on refined starting powders and dopants, with innovative sintering protocols and associated surface treatments, are described. The need to understand the several, often complex, mechanisms of long-term failure in relation to routine laboratory test data is presented as a vital step in bridging the gaps among material scientist, dental manufacturer, and clinical provider.

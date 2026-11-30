@@ -1,0 +1,135 @@
+TITLE: Comparison of Testing Designs for Flexural Strength of 3Y-TZP and 5Y-PSZ Considering Different Surface Treatment
+AUTHORS: Hergeröder Carsten, Wille Sebastian, Kern Matthias, Sort Jordi
+JOURNAL: Materials
+ID[pmcid]: PMC9181921
+ID[pmcid-ver]: PMC9181921.1
+ID[pmcaid]: 9181921
+ID[pmcaiid]: 9181921
+ID[pmid]: 35683212
+ID[doi]: 10.3390/ma15113915
+ID[publisher-id]: materials-15-03915
+
+## ABSTRACT
+The aim of this study was to analyze the influence of different surface treatments and the corresponding surface roughness on the ball-on-three-balls test and piston-on-three-balls test for measuring flexural strength 3Y-TZP and 5Y-PSZ. Additionally, the influence of cutting the material into the specimens when pre-sintered or fully sintered was analyzed. A total of 120 specimens for each material group, 3Y-TZP zirconia (Katana HT, Kuraray) and the 4 different layers of multilayered 5Y-PSZ zirconia (Katana UTML, Kuraray), were produced. The used material was cut into half of the specimens in a fully sintered stage, the other half was cut when pre-sintered. Each subgroup was divided into 3 different surface treatment groups being air abraded with 50 µm alumina particles at 1 bar pressure, ground with 600 SiC paper or polished up to 1 µm with a polycristalline diamond suspension. These were then analyzed by X-ray diffraction (XRD) (N = 3) and tested for flexural strength using the ball-on-three-balls test (N = 10) or piston-on-three-balls test (N = 10). For 3Y-TZP groups different surface roughness did not result in statistically significant differences in flexural strength but cutting the specimens in fully sintered state significantly reduced flexural strength of 1133 ± 109 to 741 ± 81 MPa. For 5Y-PSZ groups air abrasion of the specimens with alumina particles significantly reduced the flexural strength of 562 ± 68 MPa to 358 ± 58 MPa. Cutting and surface treatment in pre-sintered or fully sintered state had no significant influence. Flexural strength testing with the ball-on-three-balls test resulted in about 20% higher strengths compared to the piston-on-three-balls test. Results of both tests showed the same tendencies when compared.
+
+## 1. Introduction
+
+In dentistry, the demand for esthetic and natural looking materials is increasing. For this reason, tooth-colored restorations are receiving more interest in comparison to metal and metal-ceramic restorations. Ceramics are therefore becoming increasingly popular. Oxide ceramics have high strength, especially yttrium-stabilized tetragonal zirconia polycrystalline ceramic (Y-TZP). The advantage of adding yttrium oxide is that it stabilizes the ceramic against damage as it occurs. When mechanical or thermal impact occurs, the microstructure changes from tetragonal to monoclinic in the region of the ongoing fracture. This leads to a local compressive stress, then to a counterforce and a fracture stop [1,2].
+
+Compared to enamel and dentin, zirconia is more opaque [3]. To improve translucency, a higher amount (5 mol%) of yttrium oxide is added, making it 5 yttria stabilized zirconia (5Y-PSZ). This results in better translucency, but also reduced flexural strength compared to 3Y-TZP. The reduced amount of tetragonal phase reduces the fracture toughness [4].
+
+For 3Y-TZP, many studies investigated a possible influence on the material when it is treated pre-sintered or fully sintered [5,6,7]. According to these studies the treatment of fully sintered 3Y-TZP, for example, air-abrasion, leads to reduced flexural strength.
+
+An important parameter for the evaluation of dental zirconia is the flexural strength. Various methods have been established for analyzing flexural strength, for example, the three-point bending test and four-point bending test as uniaxial tests [8,9,10]. However, the piston-on-three-balls test is typically used to measure the biaxial flexural strength [5,11,12,13]. Biaxial tests have prevailed over uniaxial tests because of their greater tolerance in specimen preparation and the easier miniaturization [14]. The possible anisotropy of a specimen would not be measured in a uniaxial test. For flaws in the specimen that are not in the tested loading axis, this would not result in a lower flexural strength, grinding of 3Y-TZP specimens reduced their flexural strength [14,15,16].
+
+The influence of different surface treatments of zirconia on the flexural strength was analyzed [17]. The specimens were polished or treated with air-abrasion. Polished zirconia specimens showed higher flexural strength than those air-abraded with 50 μm alumina particles. In the above studies, the surface roughness of the specimens was evaluated for a possible influence on the flexural strength. However, a possible influence of surface roughness on the flexural strength testing design was not evaluated.
+
+A comparison of flexural strength testing setups showed a higher flexural strength for 3Y-TZP with the ball-on-three-balls test instead of the piston-on-three-balls test [18,19]. A possible reason for this result could be the influence of surface roughness on the piston-on-three-balls test, which was tested with a specific surface roughness. An objective of this study was to evaluate a possible influence of surface roughness of 3Y-TZP and 5Y-PSZ on the piston-on-three-balls test and ball-on-three-balls testing setup.
+
+For 5Y-PSZ the flexural strength was only investigated after hydrothermal aging or different sintering procedures [20,21,22].
+
+Since the treatment of 5Y-PSZ in the fully sintered or pre-sintered condition in the aspect of flexural strength has not been analyzed yet, another objective of this study was to investigate a possible influence of treatment in different sintering stages on flexural strength.
+
+Concluding from this, the null hypothesis is that there is no difference in flexural strength between the two test setups and that there is no influence of the different surface treatment on the test setup.
+
+## 2. Materials and Methods
+
+### 2.1. Specimen Fabrication
+
+In this study, Katana HT was used as 3Y-TZP and Katana UTML (both Kuraray, Tokyo, Japan) was used as 5Y-PSZ. Since 5Y-PSZ was a multicolor material, the factory disks were cut into the different color layers and tested separately. The different LOT Numbers and subgroups are listed in Table 1.
+
+For each material 120 specimens were fabricated. To analyze the influence of cutting the specimens at different sintering stages on the flexural strength, half of the specimens were fully sintered before cutting, the other half were fully sintered after cutting. The specimens were milled with a final diameter of 12 mm when fully sintered from all four layers of the multilayered 5Y-PSZ and of the 3Y-TZP single layered material. For the milling process, an automated milling machine (Zenotec Hydro, Wieland Dental, Pforzheim, Germany) was used. The four 5Y-PSZ layers consisted of enamel layer, transition layer 1 (TL1), transition layer 2 (TL2) and dentin layer. Since the material was milled from the factory disks into cylinders with a thickness of 22 mm, they had to be cut into specimens of nearly 1.2 mm thickness in the fully sintered state using the IsoMet Speed Pro (Buehler, IL, USA). The specimens were divided into two groups: for one group, the cylinders were cut to the specimen thickness before the final sintering process, and the other group was cut after being fully sintered. The sintering process followed the manufacturer’s instructions (1500 °C for 3Y-TZP, 1550 °C for 5Y-PSZ; holding time 2 h). The specimens were then leveled to a thickness of 1.2 ± 0.02 mm using the EcoMet 250 Pro (Buehler, IL, USA). The specimens of the different layers were then divided into 3 different subgroups (N = 20) for surface treatment. Specimens were treated on both sides. One group was treated with SiC Paper 600 Grit with water cooling using the EcoMet 250 Pro (Buehler, IL, USA); 1 group was polished up to 1 µm with polycrystalline diamond suspension MetaDi Supreme (Buehler, IL, USA). The last group was treated with air abrasion with alumina particles of 50 µm at a pressure of 1 bar from a distance of 10 mm. For this purpose, the specimens were marked with a dye pen and then air abraded until the color fully disappeared. A flowchart of the different groups and subgroups is shown in Figure 1.
+
+### 2.2. Surface Analysis
+
+To analyze the surface roughness obtained, 3 specimens from each group were randomly selected and examined using a laser scanning microscope (VK-X100, Keyence, Osaka, Japan) at a laser wavelength of 658 nm. The mean Ra value of the three specimens of each group was evaluated. In addition, possible color variation between the specimens was visually analyzed if they were cut before or after final sintering.
+
+### 2.3. Analysis of Grain Size
+
+To acknowledge a possible change in grain size in the different layers of the multilayered ceramic images with a scanning electron microscope Zeiss Ultra Plus (Carl Zeiss AG, Oberkochen, Germany). The measurement was performed with an acceleration voltage of 5 kV with a measuring distance of 7.5 mm. Three specimens of each layer were analyzed.
+
+### 2.4. Structural Analysis
+
+To evaluate possible phase changes due to surface treatment, the specimens were subjected to X-ray diffraction. For this purpose, three randomly selected specimens from each group were measured before and again after surface treatment using the Smartlab (Rigaku, Tokyo, Japan) to investigate the crystalline structure. The measurement range for 2θ was 20° to 40° in steps of 0.04°.
+
+### 2.5. Flexural Strength Testing
+
+After surface treatment the specimens were divided randomly into 2 subgroups each (N = 10) and tested for flexural strength in two different flexural strength tests. A universal testing machine (Z010, Zwick, Ulm, Germany) with a speed of 0.5 mm/min was used to measure the force in both tests.
+
+### 2.6. Piston-on-Three-Balls Test
+
+For the piston-on-three-balls test the specimens were positioned on 3 balls with the radius r = 3.4 mm and a resulting loading circle with a diameter of 10 mm. The force was applied by a flat piston with a diameter of 1.5 mm. The flexural strength (in MPa) was calculated using the equation [23]:(1)σ =−0.2387×PX−Yb2
+
+Parameters were: P: Loading force measured in the experimental setup, b: thickness of the specimen (mm), X = (1 + v)·ln(r2/r3)2 + [(1 − v)/2]·(r2/r3)2, Y = (1 + v)·[1 + ln(r1/r3)2] + (1 − v)·(r1/r3)2, v: Poisson ratio (0.25), r1: radius of the loading circle (mm), r2: radius of the applied force area (mm), r3: radius of the specimen (mm).
+
+### 2.7. Ball-on-Three-Balls Test
+
+For the other subgroup (N = 10), the biaxial flexural strength was measured with the ball-on-three-balls test. For this purpose, the specimens were positioned on 3 equally sized balls with a diameter of 8 mm. The force was applied by another ball of the same size with a diameter of 8 mm. The results were then evaluated using the tool provided by the Montan University [14].
+
+### 2.8. Statistical Analysis
+
+Different methods for the statistical evaluation were used for the results of the flexural strength tests. The Shapiro-Wilk Test was used to test the results for normal distribution and with the Levene Test for homogeneity of variances. For the statistical level p ≤ 0.05 was used. The results showed no normal distribution for only a few groups and no homogenous distribution between groups. Therefore, the results were analyzed with one-way ANOVA and Games-Howell post-hoc analysis.
+
+## 3. Results
+
+### 3.1. Sintering State during Cutting Process
+
+The cutting process of pre-sintered or fully sintered specimens showed a significant difference only for 3Y-TZP, not for 5Y-PSZ. For 3Y-TZP cutting the specimens when pre-sintered resulted in a higher flexural strength. Cutting fully sintered specimens also resulted in an inhomogeneous color saturation of the specimens as shown in Figure 2.
+
+### 3.2. Surface Roughness Evaluation
+
+The analysis of surface roughness with the laser scanning microscope showed detectable variations as shown in Table 2. Similar surface roughness of 3Y-TZP and 5Y-PSZ groups was measured. Only after grinding the specimens with 600 SiC paper was the Ra value for 3Y-TZP was lower in comparison to 5Y-PSZ.
+
+### 3.3. Analysis of Grain Size
+
+In Table 3 the mean grain sizes for the different layers of 5Y-PSZ and for 3Y-TZP are listed. The results show no significant difference in between the layers of 5Y-PSZ.
+
+### 3.4. Phase Analysis
+
+A typical XRD spectrum for the different materials is shown in Figure 3, Figure 4, Figure 5, Figure 6, Figure 7, Figure 8 and Figure 9. The XRD analysis showed no significant difference between the groups, neither for the pre-sintered or fully sintered, nor after different surface treatment. Based on the existing peaks compared with current studies, specimens from 5Y-PSZ showed a cubic phase whereas 3Y-TZP specimens showed a tetragonal structure. Only minimal phase changes for the 3Y-TZP specimens were detected [21,24].
+
+### 3.5. Biaxial Flexural Strength Testing
+
+Table 4 and Table 5 show the mean values of the flexural strength of the test groups measured by the piston-on-three-balls test or the ball-on-three-balls test, respectively.
+
+The different surface treatments only showed a statistically significant difference for 5Y-PSZ between specimens air-abraded with alumina particles and polished to 1 µm or ground with 600 SiC paper. Surface roughness had no influence on biaxial flexural strength in the other subgroups.
+
+The ball-on-three-balls test showed about 20% higher flexural strength than the piston-on-three balls test. The results of both tests showed the same tendency for all test groups and the differences occurred in both testing setups.
+
+## 4. Discussion
+
+The null hypothesis must be rejected since the two testing setups led to different flexural strength of the materials. Furthermore, alumina particle air-abrasion significantly reduced the flexural strength of 5Y-PSZ.
+
+Conventional 3Y-TZP was used as the control group. The flexural strength for the 3Y-TZP is affirmative with multiple studies, which ensures the reliability of the test method [5,13]. For the 3Y-TZP in each different group the treatment of cutting the specimens pre-sintered or fully sintered made a statistically significant difference on the flexural strength. Cutting the fully sintered 3Y-TZP reduced the flexural strength, confirming results published by Aboushelib and Wang [9]. In their study, the flexural strength of zirconia was tested after grinding with a diamond point, which is comparable to the cutting of fully sintered 3Y-TZP performed in this study. For fully sintered 3Y-TZP, the force applied for cutting was higher because of the higher strength of the material. This results in higher stress for the material leading to reduced flexural strength. Microcracks caused by the treatment of 3Y-TZP in the pre-sintered stage are subsequently closed during the final sintering process. The crack propagation could not be stopped by phase transformation observed after surface treatment, possibly due to the high force and the lack of healing of the microcracks when the specimens are already finally sintered [13]. In an overview on strength of ceramics possible reasons for a decrease in flexural strength are described. As described in the overview, the machining can lead to defects of specimens and thus to a reduced flexural strength [25]. Another possible reason could be an induced higher internal stress of the specimen during treatment in the fully sintered state, which was not investigated in this study.
+
+The flexural strength results for 5Y-PSZ show the similar values when the specimens were not alumina particle air-abraded compared to existing studies [26,27]. This confirms the correct production of the specimen and the course of the test.
+
+The SEM analysis showed a significantly different grain size for 3Y-TZP in comparison to 5Y-PSZ. The difference in grain size is consistent with previous studies [28,29].
+
+Monolithic zirconia is usually milled and treated in the pre-sintered state. In the experimental setup each different layer of the 5Y-PSZ did not show any significant difference whether they were treated pre-sintered or fully sintered, no matter which surface treatment was applied. A possible reason for this could be the cubic phase structure in comparison to the tetragonal phase of the 3Y-TZP [30]. Since the force applied to cut the specimens of 5Y-PSZ is lower compared to 3Y-TZP, this might have led to a reduced damage and fewer microcracks in the material. The specimens which were treated in a fully sintered state showed color degradation towards the center of the specimen. This could be due to a lack of oxygen diffusion towards the center during the sintering process. However, the flexural strength showed no significant difference for the 5Y-PSZ being treated in a pre-sintered or fully sintered state. Dental restorations should therefore be milled, cut in a pre-sintered state to achieve lower material consumption, higher flexural strength and optimal translucency and color especially for 3Y-TZP, as confirmed by this study.
+
+A study of Karakoca et al. investigated different surface treatments of 3Y-TZP [13]. The specimens were treated with air-abrasion using alumina particles, ground with a diamant bur or had no treatment. The specimens were treated at 4 bar pressure in comparison to 1 bar, used in the current study. The results show an increase in flexural strength when treated with air abrasion with aluminum oxide particles. The Ra obtained was significantly higher in the study by Karakoca et al. [13]. A possible reason therefore could be the 4 times higher air pressure used for air abrasion, which might also lead to a higher extend of phase transformation. This could have led to a toughening of the material, compared to the present study, where no significant phase transformation occurred.
+
+These results contrast with the study by Inokoshi et al. [31]. where the surface treatment led to a phase transformation towards a monoclinic phase. Possible reasons for the different results could be the use of different materials. Even in the study by Inokoshi et al., the various materials led to differing levels of phase transformation.
+
+Biaxial flexural strength was significantly lower for the 5Y-PSZ specimens in each layer when treated with alumina particle air-abrasion compared to polishing and grinding. Since this difference occurred regardless of the layer and regardless of sintering before or after cutting in 5Y-PSZ but not for the 3Y-TZP specimens, these results should not be considered as an effect of surface roughness on the experimental setup but on the material itself. This could be due to irreparable damage from air-abrasion and the lack of phase transformation strengthening. The reduced flexural strength of 5Y-PSZ after air-abrasion should be critically considered for clinical usage.
+
+A study of Börger et al. investigated the influence of various parameters on the ball-on-three-balls-test, for example, the friction forces between the specimen and the balls of the test setup [32]. It was found that the friction between the specimen and balls had only a minor influence on the measured flexural strength. Since the ball-on-three-balls test gave even higher results for the flexural strength, it seems that the influence of friction between specimen and the balls can be neglected.
+
+In a study by Amarante et al., the effect of surface roughness on flexural strength was analyzed. The authors concluded that alumina particle air-abrasion reduced the flexural strength for 5Y-PSZ by 37.5% in comparison to polishing the specimens [26]. The study by Amarante et al. underlines the results of the current study, although alumina particles of different size were used, and the air pressure was three times higher. This could also be the reason for the differences in Ra measured in the studies.
+
+The flexural strength for 3Y-TZP and 5Y-PSZ measured with the ball-on-three-balls test was significantly higher than the results obtained with the piston-on-three-balls test. This is due to a smaller effective volume when using the ball-on-three-balls test. This has already been described for the comparison between 4-point, 3-point, biaxial flexural strength tests [33].
+
+Since there are no studies available to date on testing flexural strength with the B3B test, it is difficult to compare the obtained results. Further studies on the comparison and reliability of the tests are recommended. Accordingly, when specifying the biaxial flexural strength for a material, it should additionally be stated which test method was used similar to the different uniaxial flexural strength tests [18].
+
+## 5. Conclusions
+
+The following conclusions can be drawn:
+
+For 3Y-TZP and 5Y-PSZ, different surface roughness had no influence on the experimental results for flexural strength for the piston-on-three-balls test and ball-on-three-balls test.
+
+Piston-on-three-balls test and ball-on-three-balls test showed the same relations between different investigated groups for flexural strength, but about 20% higher results with the ball-on-three-balls test.
+
+Alumina particle air-abrasion significantly reduced the flexural strength of 5Y-PSZ zirconia. Air-abrasion of 5Y-PSZ should therefore be caried out with caution.
+
+Cutting pre-sintered or fully sintered 3Y-TZP zirconia had a significant influence on flexural strength. Therefore, 3Y-TZP zirconia should only be treated in the pre-sintered stage to achieve maximum flexural strength.
