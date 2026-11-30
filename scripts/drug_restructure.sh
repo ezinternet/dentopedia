@@ -1,5 +1,6 @@
 #!/bin/bash
-cd /Users/oracleneo/llm-wiki
+REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"  # 리포 루트 (스크립트 위치 기준)
+cd "$REPO_ROOT"
 mkdir -p wiki/drug/antibiotics wiki/drug/mronj wiki/drug/anticoagulants wiki/drug/analgesics wiki/drug/systemic-disease
 git mv "wiki/drug/adami-2021-needle-free-mucoadhesive-patch-anesthesia-cohort.md" "wiki/local-anesthesia/adami-2021-needle-free-mucoadhesive-patch-anesthesia-cohort.md"
 git mv "wiki/drug/al-ansari-2022-diabetes-mellitus-dental-implants-sr-ma.md" "wiki/drug/systemic-disease/al-ansari-2022-diabetes-mellitus-dental-implants-sr-ma.md"

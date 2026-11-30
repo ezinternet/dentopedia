@@ -1,5 +1,6 @@
 #!/bin/bash
-cd /Users/oracleneo/llm-wiki
+REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"  # 리포 루트 (스크립트 위치 기준)
+cd "$REPO_ROOT"
 mkdir -p wiki/implants/soft-tissue
 
 git mv wiki/implants/oh-2024-keratinized-mucosa-augmentation-functioning-implants.md wiki/implants/soft-tissue/

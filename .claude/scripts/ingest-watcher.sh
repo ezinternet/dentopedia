@@ -29,7 +29,7 @@
 # CLI at $CLAUDE_BIN below. Both are outside this repo; a fresh machine needs them
 # installed before this agent does anything.
 
-WIKI_DIR="/Users/oracleneo/llm-wiki"
+WIKI_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"  # 리포 루트 (스크립트 위치 기준)
 PAPERS_DIR="$WIKI_DIR/papers"
 LOG_FILE="$WIKI_DIR/.claude/scripts/ingest-watcher.log"
 CLAUDE_BIN="/Users/oracleneo/.local/bin/claude"

@@ -24,7 +24,7 @@
 
 set -euo pipefail
 export PATH="/opt/homebrew/bin:/Users/oracleneo/.local/bin:/usr/local/bin:/usr/bin:/bin"
-WIKI_DIR="/Users/oracleneo/llm-wiki"
+WIKI_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"  # 리포 루트 (스크립트 위치 기준)
 LOG_FILE="$WIKI_DIR/.claude/scripts/qmd-cleanup.log"
 DB="$HOME/.cache/qmd/index.sqlite"
 cd "$WIKI_DIR"

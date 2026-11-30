@@ -8,7 +8,7 @@
 # =============================================================================
 set -euo pipefail
 
-WIKI="/Users/oracleneo/llm-wiki"
+WIKI="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"  # 리포 루트 (스크립트 위치 기준)
 # 다국어(한국어) 임베딩 모델 — Qwen3. 한 번 정하면 바꿀 때 전체 재임베딩 필요.
 EMBED_MODEL="hf:Qwen/Qwen3-Embedding-0.6B-GGUF/Qwen3-Embedding-0.6B-Q8_0.gguf"
 
