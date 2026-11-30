@@ -4823,6 +4823,11 @@ tags: []
 - [[dental-materials/zirconia/nasri-2025-surface-conditioning-zirconia-bonding-umbrella]] — 우산 리뷰(SR 8편, 원저 233편): APA+10-MDP가 가장 검증된 지르코니아 접착 프로토콜, NAC/SIE/펨토초레이저는 유망하나 미성숙 [sr]
 - [[dental-materials/zirconia/davoudi-2025-zirconia-abutments-biological-mechanical-esthetic]] — 우산리뷰(14편 SR/MA, n=6,456명): 지르코니아 지대주는 티타늄 대비 생물학적·심미적으로 동등 이상, 생존율도 통계적 동등(Zr 98.6~98.8% vs Ti 98.62~99.4%) [sr+ma]
 - [[dental-materials/zirconia/hmaidouch-2014-surface-roughness-of-zirconia-for]] — in-vitro(n=30, Rmax): FZ 3단 연삭만으로 유약 수준 회복, 연마 시 유약 이하 조도(2.41 µm); VFZ는 연삭 홈·응축 기포로 연마 후에도 미회복 [in-vitro]
+- [[dental-materials/zirconia/zhang-2017-novel-zirconia-materials-in-dentistry]] — 내러티브 리뷰(J Dent Res 2018): 단일체 지르코니아의 투광성 개선 두 경로(알루미나 감량·입방정 도입)와 강도·인성 trade-off; 초록만 확보, SNS 인용 수치 미검증 [narrative-review]
+- [[dental-materials/zirconia/nassary-zadeh-2018-flexural-strength-fracture-toughness-translucency]] — in-vitro(6종 입방/정방 지르코니아 vs LiDi, ISO 6872): 지르코니아끼리 강도·인성 차이 없고 투광성만 차이, LiDi보다 투광성·와이블 낮음; 초록 [in-vitro]
+- [[dental-materials/zirconia/yan-2018-load-bearing-capacity-lithium-disilicate]] — in-vitro(3Y/4Y/5Y vs LiDi, 상아질 유사 기판 접착): 접착 시 LiDi 872 N ≈ 4Y 864 N > 5Y 715 N, 3Y 1195 N; 입방정 29/57/69% [in-vitro]
+- [[dental-materials/zirconia/inokoshi-2023-layer-characteristics-strength-gradient-multilayered]] — in-vitro(KATANA YML·ZirCAD Prime 강도구배 다층): enamel 층 535–634 MPa vs body 911–989 MPa, 층 계면은 약점 아님; 초록 [in-vitro]
+- [[dental-materials/zirconia/hergeroder-2022-testing-designs-flexural-strength-3ytzp-5ypsz]] — in-vitro(Katana HT vs UTML 색층): 5Y 에어어브레이전 562→358 MPa, 3Y 완전소결 후 절단 1133→741 MPa, B3B가 약 20% 높음 [in-vitro]
 
 ### artificial-intelligence
 - [[artificial-intelligence/alfaraj-2026-harnessing-ai-prosthodontics-implant-dentistry]] — 보철·임플란트 AI 엄브렐러 리뷰 (11편 SR, 임플란트 식별 ~95.6%, 예후예측 62.4–80.5%, AMSTAR-2 55% critically low) [sr]
