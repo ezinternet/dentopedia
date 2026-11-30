@@ -1,0 +1,49 @@
+{
+  "overview": "edentulous-maxilla-implants-gccg-consensus-overview",
+  "date": "2026-11-30",
+  "title": "상악 무치악 GCCG 글로벌 컨센서스 종합 — 리콜",
+  "source_wiki": [
+    "wiki/overviews/edentulous-maxilla-implants-gccg-consensus-overview.md"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "q": "GCCG 권고의 동의율(%)을 어떻게 읽어야 하나?",
+      "opts": [
+        "동의율이 높을수록 효과 근거가 강하다",
+        "권고는 설문으로 초안을 만들고 근거로 나중에 라벨링했다 — 동의율은 전문가 의견의 강도이고, 효과 근거 여부는 근거 라벨(Group 1은 12개 중 6개만 '근거 일치')과 인용 RCT로 판단한다",
+        "모든 권고가 RCT로 뒷받침된다",
+        "강한 합의(>95%)만 근거가 있다"
+      ],
+      "ans": 1,
+      "rat": "그룹 보고서는 권고가 '주로 구조화 설문 결과에서 도출'됐다고 명시하고, 근거 라벨을 따로 단다. Group 1 6/12, Group 2 5/6, Group 4 12/14가 근거 일치. 예: 교합양식 권고는 100% 강한 합의지만 '근거 평가 불가'.",
+      "cite": "overviews/edentulous-maxilla-implants-gccg-consensus-overview"
+    },
+    {
+      "id": "q2",
+      "q": "GCCG 상악 무치악 임플란트 개수 권고(Group 1 원 보고서 문구)는?",
+      "opts": [
+        "고정성 최소 2개, 오버덴처 2개",
+        "고정성 최소 4개·6개 제안(79%, 기술적 합병증 근거), 오버덴처 최소 4개(81%)",
+        "고정성 반드시 6개 이상, 오버덴처 2개 허용",
+        "개수는 생존율 차이로 결정되며 6개가 생존 우위"
+      ],
+      "ans": 1,
+      "rat": "Rec4: 적절히 분포한 최소 4개, 합병증 감소를 위해 6개 제안 — Toia 2025 RCT에서 5년 MBL·생존 차이 없이 4개가 기술적 합병증↑. Rec5: 상악 오버덴처 4개 미만은 임플란트 소실↑(Kern 2016). 위키 Schwarz 페이지의 '5–6개 선호'는 원 보고서보다 강한 표현.",
+      "cite": "overviews/edentulous-maxilla-implants-gccg-consensus-overview"
+    },
+    {
+      "id": "q3",
+      "q": "상악 무치악 전악 재활에서 임플란트 생존율만 보고하면 놓치는 것은?",
+      "opts": [
+        "아무것도 없다 — 생존율이 핵심 결과다",
+        "유지관리 부담 — 보철 소실은 4.6%로 드물지만 무합병증 보철 생존 61.9%(Ng 2026), 최장기 상악 오버덴처 10년 보철 생존 57.9%(4개)/29.4%(6개)(Park 2026)",
+        "임플란트 생존율은 항상 80% 미만이다",
+        "고정성 보철은 합병증이 없다"
+      ],
+      "ans": 1,
+      "rat": "Ng 2026 SR+MA: 보철 소실 4.6%·환자 수준 무합병증 임플란트 생존 46.5%. 고정성은 아크릴 베니어 파절, 오버덴처는 의치상·인공치 수리·이장이 지배. COS 34개 중 21개가 유지관리 단계에 매핑된 이유.",
+      "cite": "overviews/edentulous-maxilla-implants-gccg-consensus-overview"
+    }
+  ]
+}
