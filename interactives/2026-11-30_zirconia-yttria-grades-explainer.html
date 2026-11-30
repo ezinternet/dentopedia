@@ -126,10 +126,10 @@ tags: [zirconia, 3y-tzp, 4y-psz, 5y-psz, multilayer, translucency, flexural-stre
     <div class="figno">Fig. 01 — Monolithic zirconia</div>
     <h2>숫자는 <em>이트리아 함량</em>이다</h2>
     <p class="lead">3Y = 3 mol%, 4Y = 4 mol%, 5Y = 5 mol% 이트리아(Yttria, Y₂O₃). 이트리아가 많을수록 입방정(cubic phase)이 안정화된다.</p>
-    <div class="row">
-      <div><canvas id="cv1" width="520" height="300" aria-label="선택 grade의 결정립 개념도"></canvas>
-        <div class="legend"><span><i class="sw" style="background:var(--tetra)"></i>정방정 (tetragonal)</span><span><i class="sw" style="background:var(--accent)"></i>입방정 (cubic)</span></div>
-      </div>
+    <canvas id="cv1" width="660" height="330" aria-label="3Y·4Y·5Y 단일체 크라운 단면 개념도"></canvas>
+    <div class="legend"><span><i class="sw" style="background:var(--tetra)"></i>정방정 (tetragonal)</span><span><i class="sw" style="background:var(--accent)"></i>입방정 (cubic)</span><span>Monolithic crowns · in section — 입방정 비율은 Yan 2018 실측(29/57/69%)으로 채색</span></div>
+    <div class="row" style="margin-top:14px">
+      <div><canvas id="cv1b" width="520" height="220" aria-label="선택 grade 확대 결정립 개념도"></canvas></div>
       <div>
         <div class="stat" id="f1mol">3 mol%<small>이트리아 (Y₂O₃)</small></div>
         <div class="stat" id="f1cub" style="margin-top:14px">29%<small>입방정 비율 — Yan 2018 Rietveld 실측 (Luxisse 한 제품군)</small></div>
@@ -160,7 +160,7 @@ tags: [zirconia, 3y-tzp, 4y-psz, 5y-psz, multilayer, translucency, flexural-stre
     <div class="figno">Fig. 03 — Why 3Y is tough</div>
     <h2>정방정 결정립이 <em>균열을 멈춘다</em></h2>
     <p class="lead">균열 첨단의 정방정 결정이 단사정(monoclinic)으로 변하며 부피가 늘어 국소 압축응력을 만든다 — 변태강화(transformation toughening). 입방정은 변하지 않는다.</p>
-    <canvas id="cv3" width="620" height="300" aria-label="균열 진행 개념도"></canvas>
+    <canvas id="cv3" width="640" height="330" aria-label="3Y 정방정 vs 5Y 입방정 균열 진행 개념도"></canvas>
     <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">
       <button class="btn solid" id="f3go">균열 진행 ▶</button>
       <button class="btn" id="f3reset">초기화</button>
@@ -196,6 +196,26 @@ tags: [zirconia, 3y-tzp, 4y-psz, 5y-psz, multilayer, translucency, flexural-stre
     <div class="figno">Fig. 06 — Where each one goes</div>
     <h2>단독 강도와 <em>접착 후 하중지지력</em>은 다르다</h2>
     <p class="lead">상아질 유사 기판에 접착하면 탄성계수가 낮은 LDS(95 GPa)가 지르코니아(210 GPa)보다 지지조직과 덜 어긋나 서열이 바뀐다.</p>
+    <svg viewBox="0 0 640 250" width="100%" role="img" aria-label="세라믹·시멘트·상아질 3층 구조 단면도 (Yan 2018 시험 구성)" style="display:block;border:1px solid var(--line);border-radius:8px;background:#fff;margin-bottom:10px">
+      <defs><marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--text)"/></marker></defs>
+      <text x="16" y="24" style="fill:var(--muted);font:700 11px system-ui;letter-spacing:2px">TRILAYER · CROSS-SECTION (YAN 2018)</text>
+      <line x1="230" y1="34" x2="230" y2="58" style="stroke:var(--text);stroke-width:2" marker-end="url(#ah)"/>
+      <text x="242" y="48" style="fill:var(--text);font:600 12px system-ui">하중 (구형 압자 r 3.18 mm)</text>
+      <circle cx="230" cy="80" r="20" style="fill:#9AA0A6"/>
+      <rect x="40" y="100" width="380" height="40" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.5"/>
+      <rect x="40" y="140" width="380" height="10" style="fill:#F1D39A"/>
+      <rect x="40" y="150" width="380" height="80" style="fill:#EFE6D6"/>
+      <path d="M230 140 L224 132 L233 126 L226 118 M230 140 L240 133 L236 125 L244 117" style="fill:none;stroke:var(--bad);stroke-width:2.5"/>
+      <path d="M150 138 q80 -14 160 0" style="fill:none;stroke:var(--bad);stroke-width:1.5;stroke-dasharray:4 3"/>
+      <text x="440" y="118" style="fill:var(--text);font:700 13px system-ui">세라믹 1 mm</text>
+      <text x="440" y="134" style="fill:var(--muted);font:12px system-ui">지르코니아 210 · LDS 95 GPa</text>
+      <text x="440" y="152" style="fill:var(--text);font:700 13px system-ui">레진 시멘트 ≈40 µm</text>
+      <text x="440" y="168" style="fill:var(--muted);font:12px system-ui">7.9 GPa</text>
+      <text x="440" y="192" style="fill:var(--text);font:700 13px system-ui">상아질 유사 기판 (G10)</text>
+      <text x="440" y="208" style="fill:var(--muted);font:12px system-ui">18.6 GPa</text>
+      <text x="56" y="176" style="fill:var(--bad);font:600 12px system-ui">방사균열은 접착면(내면)의 굽힘 인장응력에서 시작</text>
+      <text x="56" y="194" style="fill:var(--muted);font:12px system-ui">→ 세라믹이 지지체보다 훨씬 단단할수록(탄성 불일치↑) 더 잘 휜다</text>
+    </svg>
     <div class="chips" role="group" aria-label="조건">
       <span class="chip" data-m="free" aria-pressed="true">자유지지 이축강도 (MPa)</span>
       <span class="chip" data-m="bond" aria-pressed="false">상아질 접착 하중지지 (N)</span>
@@ -253,7 +273,7 @@ tags: [zirconia, 3y-tzp, 4y-psz, 5y-psz, multilayer, translucency, flexural-stre
 /* llm-wiki cache-refresh */
 (function(){
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION = '20261130-v1';
+  const PAGE_VERSION = '20261130-v2';
   const _VK = 'zirconia_yttria_grades_explainer_ver';
   const _HK = 'zirconia_yttria_grades_explainer_hidden';
   try {
@@ -330,7 +350,8 @@ function paintField(ctx, F, cubicFrac, opts){
   for (let y=0;y<F.h;y++) for (let x=0;x<F.w;x++){
     const i=y*F.w+x, o=F.owner[i];
     const edge = (x>0 && F.owner[i-1]!==o) || (y>0 && F.owner[i-F.w]!==o);
-    let col = F.pts[o].k < cubicFrac ? C : T;
+    const cub = typeof cubicFrac === 'function' ? cubicFrac(F.pts[o]) : F.pts[o].k < cubicFrac;
+    let col = cub ? C : T;
     if (opts.mono && opts.mono.has(o)) col = M;
     if (edge) col = L;
     d[i*4]=col[0]; d[i*4+1]=col[1]; d[i*4+2]=col[2]; d[i*4+3]=255;
@@ -338,12 +359,53 @@ function paintField(ctx, F, cubicFrac, opts){
   ctx.putImageData(img, 0, 0);
 }
 
-/* FIG 1 */
+/* 오프스크린에 결정립을 그려 반환 (clip과 함께 drawImage 하기 위함) */
+function fieldCanvas(F, cubic, opts){
+  const oc = document.createElement('canvas'); oc.width = F.w; oc.height = F.h;
+  paintField(oc.getContext('2d'), F, cubic, opts); return oc;
+}
+function pill(ctx, text, x, y, fg, bg){
+  ctx.font = '700 12px system-ui'; const w = ctx.measureText(text).width + 18;
+  ctx.fillStyle = bg; ctx.strokeStyle = fg; ctx.lineWidth = 1.5;
+  ctx.beginPath(); ctx.roundRect ? ctx.roundRect(x, y-15, w, 22, 11) : ctx.rect(x, y-15, w, 22); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = fg; ctx.textAlign = 'left'; ctx.fillText(text, x+9, y);
+}
+/* 대구치 단일체 크라운 단면 (말굽형) */
+function crownPath(ctx, x, y, w, h){
+  ctx.beginPath();
+  ctx.moveTo(x+0.10*w, y+h);
+  ctx.bezierCurveTo(x-0.02*w, y+0.60*h, x-0.02*w, y+0.16*h, x+0.12*w, y+0.07*h);
+  ctx.quadraticCurveTo(x+0.25*w, y-0.03*h, x+0.37*w, y+0.08*h);
+  ctx.quadraticCurveTo(x+0.50*w, y+0.20*h, x+0.63*w, y+0.08*h);
+  ctx.quadraticCurveTo(x+0.75*w, y-0.03*h, x+0.88*w, y+0.07*h);
+  ctx.bezierCurveTo(x+1.02*w, y+0.16*h, x+1.02*w, y+0.60*h, x+0.90*w, y+h);
+  ctx.lineTo(x+0.72*w, y+h);
+  ctx.bezierCurveTo(x+0.76*w, y+0.58*h, x+0.72*w, y+0.38*h, x+0.50*w, y+0.38*h);
+  ctx.bezierCurveTo(x+0.28*w, y+0.38*h, x+0.24*w, y+0.58*h, x+0.28*w, y+h);
+  ctx.closePath();
+}
+
+/* FIG 1 — 크라운 3개 + 선택 grade 확대 */
 const cv1 = document.getElementById('cv1'), c1 = cv1.getContext('2d');
-const F1 = makeField(cv1.width, cv1.height, 140, 7);
+const CW = 180, CH = 210;
+const CROWNF = ['3Y','4Y','5Y'].map((g,i) => makeField(CW, CH, 70, 31+i*7));
+const cv1b = document.getElementById('cv1b'), c1b = cv1b.getContext('2d');
+const F1 = makeField(cv1b.width, cv1b.height, 120, 7);
 function drawF1(){
   const g = GRADES[grade];
-  paintField(c1, F1, g.cubicYan);
+  c1.clearRect(0,0,cv1.width,cv1.height);
+  ['3Y','4Y','5Y'].forEach((n,i) => {
+    const x = 30 + i*(CW+30), y = 24, sel = n===grade;
+    c1.save(); crownPath(c1, x, y, CW, CH); c1.clip();
+    c1.drawImage(fieldCanvas(CROWNF[i], GRADES[n].cubicYan), x, y); c1.restore();
+    crownPath(c1, x, y, CW, CH); c1.lineWidth = sel ? 5 : 3; c1.strokeStyle = sel ? '#2F7FD1' : '#1A2030'; c1.stroke();
+    c1.textAlign = 'center'; c1.fillStyle = '#1A2030'; c1.font = '800 34px system-ui'; c1.fillText(n, x+CW/2, y+CH+46);
+    c1.font = '700 11px system-ui'; c1.fillStyle = '#5F6675'; c1.fillText(GRADES[n].mol+' MOL% YTTRIA · 입방정 '+Math.round(GRADES[n].cubicYan*100)+'%', x+CW/2, y+CH+66);
+  });
+  paintField(c1b, F1, g.cubicYan);
+  const t = F1.pts.find(p => p.k >= g.cubicYan && p.y > 140 && p.x < 220), cb = F1.pts.find(p => p.k < g.cubicYan && p.x > 320 && p.y < 120);
+  if (t){ c1b.strokeStyle='#1A2030'; c1b.lineWidth=1.5; c1b.beginPath(); c1b.arc(t.x,t.y,4,0,7); c1b.stroke(); c1b.beginPath(); c1b.moveTo(t.x,t.y); c1b.lineTo(20,200); c1b.stroke(); pill(c1b,'TETRAGONAL',12,206,'#1A2030','#fff'); }
+  if (cb){ c1b.strokeStyle='#1A2030'; c1b.lineWidth=1.5; c1b.beginPath(); c1b.arc(cb.x,cb.y,4,0,7); c1b.stroke(); c1b.beginPath(); c1b.moveTo(cb.x,cb.y); c1b.lineTo(430,200); c1b.stroke(); pill(c1b,'CUBIC',414,206,'#1A2030','#CFE3F7'); }
   document.getElementById('f1mol').firstChild.nodeValue = g.mol + ' mol%';
   document.getElementById('f1cub').firstChild.nodeValue = Math.round(g.cubicYan*100) + '%';
   document.getElementById('f1grain').firstChild.nodeValue = g.grain.toFixed(2) + ' µm';
@@ -379,31 +441,48 @@ document.querySelectorAll('#f2src .chip').forEach(ch => ch.addEventListener('cli
   drawF2();
 }));
 
-/* FIG 3 — 균열 */
+/* FIG 3 — 3Y vs 5Y 이중 패널 균열 */
 const cv3 = document.getElementById('cv3'), c3 = cv3.getContext('2d');
-const F3 = makeField(cv3.width, cv3.height, 170, 23);
+const PW = 296, PH = 280, PY = 36, PX = [16, 328];
+const F3 = [ makeField(PW, PH, 95, 23), makeField(PW, PH, 95, 41) ];
+const P3 = [ { n:'3Y · TETRAGONAL', frac:0.29, stop:0.45 }, { n:'5Y · MOSTLY CUBIC', frac:0.69, stop:1 } ];
+const crackPath = (() => { const r = rng(5), p=[]; let x = PW/2; for (let y=0;y<=PH;y+=10){ p.push([x,y]); x += (r()-0.5)*22; } return p; })();
 let crackAnim = null, crackT = 0;
-const crackPath = (() => { const r = rng(5), p=[]; let x = cv3.width/2; for (let y=0;y<=cv3.height;y+=12){ p.push([x,y]); x += (r()-0.5)*26; } return p; })();
-function stopDepth(){ return grade==='3Y' ? 0.42 : grade==='4Y' ? 0.68 : 1.01; }
+function arrow(ctx, x1, y1, x2, y2){
+  ctx.strokeStyle='#fff'; ctx.fillStyle='#fff'; ctx.lineWidth=3; ctx.beginPath(); ctx.moveTo(x1,y1); ctx.lineTo(x2,y2); ctx.stroke();
+  const a = Math.atan2(y2-y1, x2-x1); ctx.beginPath(); ctx.moveTo(x2,y2); ctx.lineTo(x2-10*Math.cos(a-0.5), y2-10*Math.sin(a-0.5)); ctx.lineTo(x2-10*Math.cos(a+0.5), y2-10*Math.sin(a+0.5)); ctx.closePath(); ctx.fill();
+  ctx.strokeStyle='#1A2030'; ctx.lineWidth=1; ctx.stroke();
+}
 function drawF3(){
-  const g = GRADES[grade], stop = stopDepth(), t = Math.min(crackT, stop);
-  const tipIdx = Math.floor(t*(crackPath.length-1)), tip = crackPath[tipIdx];
-  const mono = new Set();
-  if (crackT >= stop && stop < 1){
-    F3.pts.forEach((p,i) => { if (p.k >= g.cubicYan){ const dx=p.x-tip[0], dy=p.y-tip[1]; if (dx*dx+dy*dy < 62*62) mono.add(i); } });
-  }
-  paintField(c3, F3, g.cubicYan, { mono });
-  c3.strokeStyle = '#111'; c3.lineWidth = 3; c3.beginPath();
-  for (let i=0;i<=tipIdx;i++){ const p=crackPath[i]; i?c3.lineTo(p[0],p[1]):c3.moveTo(p[0],p[1]); }
-  c3.stroke();
+  c3.clearRect(0,0,cv3.width,cv3.height);
+  P3.forEach((P, k) => {
+    const ox = PX[k], t = Math.min(crackT, P.stop), tipIdx = Math.floor(t*(crackPath.length-1)), tip = crackPath[tipIdx];
+    const done = crackT >= P.stop, mono = new Set();
+    if (done && P.stop < 1) F3[k].pts.forEach((p,i) => { if (p.k >= P.frac){ const dx=p.x-tip[0], dy=p.y-tip[1]; if (dx*dx+dy*dy < 58*58) mono.add(i); } });
+    c3.drawImage(fieldCanvas(F3[k], P.frac, { mono }), ox, PY);
+    c3.strokeStyle='#1A2030'; c3.lineWidth=2; c3.strokeRect(ox, PY, PW, PH);
+    c3.fillStyle='#5F6675'; c3.font='700 12px system-ui'; c3.textAlign='left'; c3.fillText(P.n, ox, 22);
+    if (crackT > 0){
+      c3.strokeStyle='#fff'; c3.lineWidth=7; c3.beginPath();
+      for (let i=0;i<=tipIdx;i++){ const p=crackPath[i]; i?c3.lineTo(ox+p[0],PY+p[1]):c3.moveTo(ox+p[0],PY+p[1]); } c3.stroke();
+      c3.strokeStyle='#1A2030'; c3.lineWidth=3; c3.stroke();
+    }
+    if (done && P.stop < 1){
+      const tx = ox+tip[0], ty = PY+tip[1];
+      arrow(c3, tx-78, ty, tx-16, ty); arrow(c3, tx+78, ty, tx+16, ty);
+      pill(c3, '균열 정지 · CRACK STOPS', ox+PW-190, PY+PH-46, '#1A2030', '#CFE3F7');
+      pill(c3, '변태된 결정립 (t→m)', ox+12, PY+PH-14, '#1A2030', '#fff');
+    }
+    if (done && P.stop >= 1) pill(c3, '관통 · CRACK RUNS', ox+PW-160, PY+PH-14, '#C0392B', '#fff');
+  });
   const rd = document.getElementById('f3read');
-  if (crackT === 0) rd.innerHTML = '선택: <b>'+grade+'</b> — "균열 진행"을 눌러 보라.';
-  else if (crackT >= stop && stop < 1) rd.innerHTML = '<b>'+grade+'</b>: 균열 첨단 주변 정방정이 단사정(주황)으로 변태 → 압축응력 → <b>균열 정지</b>' + (grade==='4Y' ? ' (정방정이 적어 더 깊이 진행)' : '') + '.';
-  else if (crackT >= 1) rd.innerHTML = '<b>5Y</b>: 입방정 위주라 변태할 정방정이 부족 → <b>균열이 관통</b>.';
+  if (crackT === 0) rd.innerHTML = '"균열 진행"을 누르면 두 재료에 같은 균열이 동시에 들어간다.';
+  else if (crackT < 1) rd.innerHTML = '균열 진행 중…';
+  else rd.innerHTML = '<b>3Y</b>: 균열 첨단 주변 정방정이 단사정(주황)으로 변태 → 부피 팽창이 압축응력(흰 화살표)을 만들어 <b>균열 정지</b>. <b>5Y</b>: 변태할 정방정이 부족 → <b>균열 관통</b>.';
 }
 function runCrack(){
   cancelAnimationFrame(crackAnim); crackT = 0;
-  const step = () => { crackT += 0.012; drawF3(); if (crackT < Math.min(stopDepth(),1)) crackAnim = requestAnimationFrame(step); else { crackT = Math.max(crackT, stopDepth()>=1?1:stopDepth()); drawF3(); } };
+  const step = () => { crackT = Math.min(crackT + 0.012, 1); drawF3(); if (crackT < 1) crackAnim = requestAnimationFrame(step); };
   step();
 }
 document.getElementById('f3go').addEventListener('click', runCrack);
@@ -480,18 +559,18 @@ document.querySelectorAll('#f6 .chip').forEach(ch => ch.addEventListener('click'
 /* FIG 7 — 다층 디스크 */
 const cv7 = document.getElementById('cv7'), c7 = cv7.getContext('2d');
 let disc = 'prime';
+const F7 = makeField(cv7.width-80, cv7.height-40, 230, 57);
 function drawF7(){
   const W=cv7.width, H=cv7.height, D=DISCS[disc]; c7.clearRect(0,0,W,H);
   const x0=40, x1=W-40, top=20, bot=H-20, hh=bot-top;
   let y=top; const bands=[];
-  D.layers.forEach(([n,mpa,frac],i) => {
-    const h = frac*hh, t = i/(D.layers.length-1);
-    const r = Math.round(207 - t*120), g = Math.round(227 - t*95), b = Math.round(247 - t*60);
-    c7.fillStyle = 'rgb('+r+','+g+','+b+')'; c7.fillRect(x0,y,x1-x0,h);
-    c7.fillStyle = '#1A2030'; c7.font='600 13px system-ui'; c7.textAlign='left';
-    c7.fillText(n + (mpa ? ' · '+mpa+' MPa' : ' · 미보고'), x0+8, y+18);
-    if (i>0){ c7.strokeStyle='#ffffff'; c7.setLineDash([6,4]); c7.beginPath(); c7.moveTo(x0,y); c7.lineTo(x1,y); c7.stroke(); c7.setLineDash([]); }
-    bands.push([y,y+h,n,mpa]); y+=h;
+  D.layers.forEach(([n,mpa,frac]) => { bands.push([y,y+frac*hh,n,mpa]); y+=frac*hh; });
+  /* 결정립 질감: 위(enamel)일수록 입방정 많게 — 개념도 */
+  const L = bands.length;
+  const cubicAt = p => { const yy = top + p.y; const bi = Math.max(0, bands.findIndex(b => yy>=b[0] && yy<b[1])); return p.k < (0.62 - 0.4*bi/(L-1)); };
+  c7.drawImage(fieldCanvas(F7, cubicAt), x0, top);
+  bands.forEach(([b0,b1,n,mpa],i) => {
+    if (i>0){ c7.strokeStyle='#1A2030'; c7.lineWidth=1.5; c7.setLineDash([7,5]); c7.beginPath(); c7.moveTo(x0,b0); c7.lineTo(x1,b0); c7.stroke(); c7.setLineDash([]); }
   });
   c7.strokeStyle='#1A2030'; c7.lineWidth=1.5; c7.strokeRect(x0,top,x1-x0,hh);
   /* 3유닛 브릿지 외형 — 교합면 위(절단측), 연결부는 높이의 약 60% */
@@ -504,7 +583,9 @@ function drawF7(){
   c7.lineTo(bx+100,by+bh*0.62); c7.lineTo(bx+70,by+bh*0.7); c7.lineTo(bx+60,by+bh); c7.lineTo(bx+6,by+bh); c7.closePath(); c7.fill(); c7.stroke();
   const cy = by + bh*0.62;
   c7.fillStyle='#C0392B'; [bx+100,bx+200].forEach(cx => { c7.beginPath(); c7.arc(cx,cy,6,0,Math.PI*2); c7.fill(); });
-  c7.font='600 12px system-ui'; c7.textAlign='center'; c7.fillText('연결부', bx+150, cy+18);
+  pill(c7, '연결부 (connector)', bx+92, cy+26, '#C0392B', '#fff');
+  /* 층 라벨은 브릿지 위에 — 가려지지 않게 마지막에 */
+  bands.forEach(([b0,b1,n,mpa],i) => pill(c7, n.toUpperCase() + (mpa ? ' · '+mpa+' MPa' : ' · 미보고'), x0+10, b0+24, '#1A2030', i===0 ? '#CFE3F7' : '#fff'));
   const band = bands.find(b => cy>=b[0] && cy<b[1]) || bands[bands.length-1];
   const inc = bands.find(b => by+8>=b[0] && by+8<b[1]) || bands[0];
   const rd = document.getElementById('f7read');
