@@ -2,7 +2,7 @@
 title: "임플란트·변연골소실 — mbl"
 authors: navigation
 year: 2026
-date: 2026-11-25
+date: 2026-11-30
 doi: N/A
 source: navigation
 category: implants/mbl
@@ -15,20 +15,20 @@ tags: [navigation, category-index, mbl]
 > [!summary] 한국어 핵심요약
 > - **분야**: 임플란트·변연골소실
 > - **범위**: Marginal bone loss (MBL) / crestal bone loss — platform switching (PS vs PM), bone-level vs tissue-level MBL, implant-tooth proximity bone loss, emergence angle, inter-implant distance, risk-factor umbrella SRs
-> - **수록 논문**: 83편
+> - **수록 논문**: 91편
 
 ## Three-line Summary
 
 **Scope**: Marginal bone loss (MBL) / crestal bone loss — platform switching (PS vs PM), bone-level vs tissue-level MBL, implant-tooth proximity bone loss, emergence angle, inter-implant distance, risk-factor umbrella SRs
-**Indexed papers**: 83 papers in `wiki/implants/mbl/`.
+**Indexed papers**: 91 papers in `wiki/implants/mbl/`.
 
 ## 세줄요약
 
 **분야**: 임플란트·변연골소실
-**수록 논문**: 83편
+**수록 논문**: 91편
 **하위 카테고리**: 없음
 
-## Papers in this Category (83)
+## Papers in this Category (91)
 
 | Paper |
 |---|
@@ -44,6 +44,7 @@ tags: [navigation, category-index, mbl]
 | [[bhatt-2025-effect-platform-switching-peri-implant|Effect of Platform Switching on Peri-implant Bone Preservation: A 12-Month Clinical Trial]] |
 | [[calatrava-2024-effect-one-time-placement-definitive-abutment|Effect of One-Time Placement of Definitive Abutment on Peri-Implant Soft and Hard Tissue: A Randomized Controlled Trial]] |
 | [[canullo-2007-platform-switching-immediate-extraction-sockets|Preservation of Peri-implant Soft and Hard Tissues Using Platform Switching of Implants Placed in Immediate Extraction Sockets: A Proof-of-Concept Study with 12- to 36-Month Follow-Up]] |
+| [[canullo-2012-inward-inclined-platform-switching-18month|Clinical and radiological outcomes of implants placed with inward inclined platform-switching technique]] |
 | [[chien-2016-effect-platform-switching-periimplant-crevicular|The Effect of Platform Switching on Periimplant Crevicular Fluid Content During Early Wound Healing]] |
 | [[cosola-2020-bone-tissue-level-radiological-sr|Radiological Outcomes of Bone-Level and Tissue-Level Dental Implants: Systematic Review]] |
 | [[couso-queiruga-2025-misfit-implant-prosthesis-bone-loss|Impact of Marginal Misfit in Implant-Supported Fixed Dental Prostheses on Peri-Implant Bone Levels: A Retrospective Quantitative Analysis]] |
@@ -85,6 +86,7 @@ tags: [navigation, category-index, mbl]
 | [[oh-2002-causes-early-implant-bone-loss|The causes of early implant bone loss: myth or science?]] |
 | [[perezsayans-2022-impact-abutment-geometry-early-marginal|Impact of abutment geometry on early implant marginal bone loss. A double-blind, randomized, 6-month clinical trial]] |
 | [[pico-2019-abutment-height-implant-depth-thin-mucosa|Influence of abutment height and implant depth position on interproximal peri-implant bone in sites with thin mucosa: A 1-year randomized clinical trial]] |
+| [[pinto-2025-external-hex-morse-taper-ps-pm-3year-rct|Comparison of marginal bone loss around external hex and Morse taper implants with platform switching and platform matching: a 3-year randomized clinical trial]] |
 | [[prati-2026-cover-screw-vs-healing-abutment-rct|Clinical Parameters of Implants with Cover Screw vs Healing Abutment: 6-Month RCT]] |
 | [[puisys-2015-influence-mucosal-tissue-thickening-crestal-bone|The influence of mucosal tissue thickening on crestal bone stability around bone-level implants. A prospective controlled clinical trial.]] |
 | [[raabe-2026-crestal-bone-loss-peri-implant|Crestal Bone Loss and Peri-Implant Conditions at Tissue-Level Implants: Influence of Prosthesis Type After 25 Years]] |
@@ -99,6 +101,11 @@ tags: [navigation, category-index, mbl]
 | [[schwarz-2013-implant-abutment-connection-platform-switching|Impact of implant-abutment connection, positioning of the machined collar/microgap, and platform switching on crestal bone level changes. Camlog Foundation Consensus Report.]] |
 | [[scognamiglio-2026-influence-implant-type-clinical-radiologic|Influence of Implant Type on Clinical and Radiologic Outcomes: A Cross-Sectional Private Practice-Based Analysis]] |
 | [[solderer-2025-tissue-level-implant-bone-loss-factors|Retrospective assessment of biological and host factors on radiographic bone loss following tissue-level implant placement]] |
+| [[spinato-2018-minimum-abutment-height-to-eliminate|Minimum Abutment Height to Eliminate Bone Loss: Influence of Implant Neck Design and Platform Switching]] |
+| [[spinato-2019-biological-width-establishment-around-dental|Biological width establishment around dental implants is influenced by abutment height irrespective of vertical mucosal thickness: A cluster randomized controlled trial]] |
+| [[spinato-2020-influence-of-abutment-height-and|Influence of abutment height and vertical mucosal thickness on early marginal bone loss around implants: A randomised clinical trial with an 18-month post-loading clinical and radiographic evaluation.]] |
+| [[spinato-2022-influence-of-apico-coronal-positioning|Influence of apico-coronal positioning of tissue-level implants on marginal bone stability during supracrestal tissue height establishment: A multi-center prospective study]] |
+| [[spinato-2025-marginal-bone-changes-around-tissue|Marginal Bone Changes Around Tissue-Level Implants After Prosthesis Delivery: A Multicenter Prospective Study]] |
 | [[stacchi-2023-marginal-bone-changes-platform-switched-conical|Marginal bone changes around platform-switched conical connection implants placed 1 or 2 mm subcrestally: A multicenter crossover randomized controlled trial]] |
 | [[strietzel-2015-platform-switching-mbl-sr-ma|Impact of platform switching on marginal peri-implant bone-level changes. A systematic review and meta-analysis]] |
 | [[sun-2023-clinical-radiographic-results-crestal-subcrestal|Clinical and Radiographic Results of Platform-Switched Implants Placed at Crestal vs 1 mm Subcrestal Level: A Randomized Split-Mouth Clinical Trial]] |
@@ -110,6 +117,7 @@ tags: [navigation, category-index, mbl]
 | [[ting-2017-surgical-patient-factors-affecting-marginal|Surgical and Patient Factors Affecting Marginal Bone Levels Around Dental Implants: A Comprehensive Overview of Systematic Reviews]] |
 | [[vamos-2024-nicotine-containing-products-peri-implant-network-ma|The Effect of Nicotine-Containing Products on Peri-Implant Tissues: A Systematic Review and Network Meta-Analysis]] |
 | [[verma-2024-comparison-bone-loss-submerged-nonsubmerged|Comparison of bone loss around submerged and non-submerged implants during osseointegration phase]] |
+| [[vigolo-2009-platform-switched-wide-diameter-external-hex-5year|Platform-switched restorations on wide-diameter implants: a 5-year clinical prospective study]] |
 | [[wach-2026-emergence-angle-marginal-bone-loss|Emergence Angle, Marginal Bone Loss, and Radiographic Corticalization Around MIS Implants: A 5-Year Retrospective Study of Single, Splinted, and Bridge Restorations]] |
 | [[wang-2017-one-time-versus-repeated-abutment|One-time versus repeated abutment connection for platform-switched implant: A systematic review and meta-analysis]] |
 | [[yadav-2025-finite-element-analysis-platform-switching|Finite Element Analysis of Platform Switching Effects on Stress Distribution in Posterior Implants Placed in Different Bone Types Under Axial and Oblique Loading Conditions]] |

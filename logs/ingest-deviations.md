@@ -1335,3 +1335,6 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-11-27 | telles-araujo-2020-cbct-vs-panoramic-neurosensory-third-molar-sr-ma | source-data-issue | abstract prints CI as '0,788-1734'; interpreted 0.788-1.734, effect metric unstated |
 | 2026-11-27 | rood-1990-radiological-prediction-ian-injury-third-molar | other | sign names and sample size taken from Othman 2026 secondary extraction (abstract does not name the 3 significant signs) |
 | 2026-11-27 | othman-2026-panoramic-signs-ian-injury-diagnostic-accuracy-sr-ma | other | overview third-molar-ian-risk-protocol §2-2 corrected: removed unsupported 'each sign ~30% risk (Sarikov 2014)', replaced with per-sign DTA table |
+| 2026-11-30 | vigolo-2009-platform-switched-wide-diameter-external-hex-5year | abstract-only | pubmed abstract, full text paywalled |
+| 2026-11-30 | pinto-2025-external-hex-morse-taper-ps-pm-3year-rct | abstract-only | pubmed abstract, full text paywalled |
+| 2026-11-30 | canullo-2012-inward-inclined-platform-switching-18month | abstract-only | pubmed abstract, full text paywalled |
