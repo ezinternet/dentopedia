@@ -71,9 +71,10 @@ tags: [full-arch, all-on-four, all-on-six, fixed-complete-denture, implant-numbe
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
+> - **갱신 2026-11-30 (합의 축 문구 정정)**: GCCG Group 1 원 보고서([[implants/full-arch/donos-2026-global-consensus-edentulous-maxilla-group1]])를 인제스트해 보니 WG1_Rec4 원문은 **"최소 4개, 6개 제안(we suggest 6)"**(79% 합의, 근거 일치)이고 "5–6개 선호"가 아니다 — 기존 문구는 Schwarz 총괄 지침 위키 페이지의 의역이었다. 같은 방식으로 WG4_Rec10(원문: 금속-도재 또는 밀링 바+지르코니아, 모놀리식은 캔틸레버 최소 시 조건부)·WG4_Rec12(이상기능 시 '특히' 교합장치, 근거 평가 불가)·WG1_Rec6–8(초기고정 등 조건부 '제안')도 원 보고서 문구로 정정. 결정 규칙의 기본값도 **"해부학이 허락하면 6개"**로 바뀐다 — 두 합의(GCCG·Rapone) 어느 쪽도 5개를 따로 권하지 않고, 비교 근거(Toia RCT·FEA)도 4 vs 6뿐이라 5개는 연구되지 않은 중간값이다. 종합은 [[overviews/edentulous-maxilla-implants-gccg-consensus-overview]].
 > - **갱신 2026-10-11 (미종합 16편 본문 편입 → 총 49편)**: 식립 시기·원위 지지(축 8), 연결부·PEEK 프레임워크(축 9), 디지털 인상(축 10)을 신설하고 관골 임플란트 4편·Gaonkar·Storelli를 기존 축에 편입. 결정 규칙은 불변이나 3가지 보완 — ① 관골 임플란트 장기(평균 8.3년) 임플란트 수준 생존율 95.9% vs 일반 98.7%(Uesugi 2026, p=0.0178), 부비동염이 주된 실패 양상(Fan 2026 28.5%), 구개측 플랫폼 HR 18.2; ② PEEK 프레임워크는 1년·30명 RCT에서 주위 조직 지표가 좋았으나(Aboelez 2026) 적합도는 불량(Emam 2025) — '강성 프레임워크 우선' 원칙 유지; ③ 축성 vs 경사 임플란트 생존율 동등(Gaonkar 2021). Pera 2021·Bagnasco 2024는 동일 코호트의 3년·6년 보고이며 원문 대조 결과 일치(초기 2개 탈락·즉시 재식립; 누적 생존율 97.5–97.7% → 97.2–97.4%), 위키에 있던 '6년 100%'는 전사 오류라 정정.
 > - **갱신 2026-10-06 (서베일런스 2차 +14편 → 총 33편)**: Tier A 9편(재료 SR+MA·베니어 SR·보철 유형 SR+MA·장기 합병증·지르코니아 CAD 임계값·코노메트릭·재료 비교) + Tier B 5편(식립 파라미터·악궁형태·술기 시간·분절형 디지털·지르코니아 높이) 추가. 핵심 결론은 유지되나 실질적 갱신 5가지 — ① 재료 근거 SR+MA 수준 확립(Marinkovic 2026), ② 구체적 CAD 설계 임계값 수치화(Papaspyridakos, Tirone), ③ 코노메트릭 유지 옵션 임상 근거 확보(Biscaro), ④ 임시 vs 최종 보철의 보철 유형(고정 vs 피개의치) SR+MA 비교(Lan 2025), ⑤ 악궁 형태·식립 파라미터의 계획 변수화(Garza, Midha).
-> - **무치악 고정성 풀아치 수복에서 임플란트 4개 vs 6개 결정**을 임상 성적(생존·변연골·합병증), 생체역학(유한요소분석, Finite Element Analysis, FEA), 2개 컨센서스 프로세스로 종합. 핵심 긴장: **생존율은 4개 ≈ 6개, 그러나 합병증·생체역학·합의는 5–6개 쪽**. 기본값은 **"해부학이 허락하면 5–6개, 4개는 근거가 받쳐주는 최소치"**.
+> - **무치악 고정성 풀아치 수복에서 임플란트 4개 vs 6개 결정**을 임상 성적(생존·변연골·합병증), 생체역학(유한요소분석, Finite Element Analysis, FEA), 2개 컨센서스 프로세스로 종합. 핵심 긴장: **생존율은 4개 ≈ 6개, 그러나 합병증·생체역학·합의는 6개 쪽**. 기본값은 **"해부학이 허락하면 6개, 4개는 근거가 받쳐주는 최소치"** (2026-11-30 정정 — 이전 '5–6개'는 Schwarz 페이지 의역에 근거).
 > - **SR+MA 수준 확인 (Shao 2026, 55편)**: 단기(1년) 생존율 All-on-4 99.20% / All-on-6 100%; 장기(≥5년) 98.14% / 97.50% — 모두 비열등. 단 장기 변연골소실(MBL) All-on-4 1.28 mm vs All-on-6 0.94 mm로 5년 이후 분기.
 > - **산형 리뷰(umbrella review, Figueiredo 2025, 8 SR)**: All-on-4 누적생존율(Cumulative Survival Rate, CSR) 94.8–99.3%; 포함 SR 대부분 낮은 질·높은 비뚤림 위험.
 > - **체계적 문헌고찰(Huber 2026, 20편, vs FDP4+)**: All-on-4 보철 생존율 85–100% vs FDP4+ 88.2–100% — 통계적 차이 없음; 금속-도재(Metal-Ceramic) 파절률 7.27–18.2%로 금속-아크릴(Metal-Acrylic) 7.3–36.7%보다 낮음 → **최종 보철에 금속-도재 권장**.
@@ -84,7 +85,7 @@ tags: [full-arch, all-on-four, all-on-six, fixed-complete-denture, implant-numbe
 > - **골 유형 변수 (Topdagi 2026)**: Type 4 골 CSR 89.1% vs Type 1 98.3% (p<0.05); 보철 합병증 금속-아크릴 26.9% vs 단일체 지르코니아 8.9% (p<0.001).
 > - **위축 상악 대안 경로 — 경유 상악동(Trans-Sinus) SR+MA (Gianfreda 2025, 10편)**: 경유 상악동(Trans-Sinus Implant, TSI) vs 수직·경사 실패율 RR=2.80, p=0.076 (NS) — 생존율 동등; 대규모 골이식 없는 전악수복 대안.
 > - **위축 상악 대안 경로 — 접합골(Zygomatic Implant) 혼합형 (Grandi 2025 1년 / Menchini-Fabris 2025 >3년)**: 동일 연구진(이탈리아) 동일 접근법, 임플란트 생존율 100% 유지; Grandi 1년 보철 94.3%, Menchini-Fabris >3년 보철 100%·성공 87%; 접합골 임플란트 분류(Zygomatic Implant Classification Level, ZICL) 1이 80–95%로 양호.
-> - **결정 규칙 (2026-10-06 갱신)**: 해부학이 무증대로 5–6개 가능 → 5–6개. 해부학 부족 + 골이식 불가 → 경유 상악동 또는 접합골 혼합형 경로. 4개 선택 시 골 유형 1–3 우선·나사유지 강성 프레임(Ti/CoCr/모놀리식 지르코니아)·캔틸레버 최소화·**구조화 유지관리**. **유지관리는 치료다** — Rapone OR=14.59, Acar 실측.
+> - **결정 규칙 (2026-10-06 갱신, 2026-11-30 합의 문구 정정)**: 해부학이 무증대로 6개 가능 → 6개(GCCG '6개 제안'; 5개는 비교 근거 없는 중간값). 해부학 부족 + 골이식 불가 → 경유 상악동 또는 접합골 혼합형 경로. 4개 선택 시 골 유형 1–3 우선·나사유지 강성 프레임(Ti/CoCr/모놀리식 지르코니아)·캔틸레버 최소화·**구조화 유지관리**. **유지관리는 치료다** — Rapone OR=14.59, Acar 실측.
 > - **재료 SR+MA 수준 확립 (Marinkovic 2026)**: 금속-지르코니아(Metal-Zirconia) vs 금속-아크릴(Metal-Acrylic) — 마모(Wear) RR=0.29, 임플란트 주위염(Peri-implantitis) RR=0.67. 금속-지르코니아가 명확한 우위.
 > - **베니어 설계 (Bishti 2026 SR)**: 전악 3년 성공률 75.56%; 연간 칩핑(Chipping) 6.9%; 교합 접촉은 지르코니아 표면 우선 권고.
 > - **장기 합병증 궤도 (Pelser 2026, 17년)**: Ti-레진(Ti-Resin) HR=4.25(총 합병증), HR=7.11(베니어 파절); 49.5%만 합병증 없이 생존. **재료 선택은 단기 생존뿐 아니라 17년 합병증 누적에 결정적**.
@@ -287,20 +288,25 @@ All-on-Four vs All-on-Six across titanium, zirconia, PEEK, PEKK, Trilor, Trinia 
 
 ---
 
-## Axis 3 — Consensus: minimum 4, prefer 5–6
+## Axis 3 — Consensus: minimum 4, six suggested
 
-### Schwarz 2026 (S2k guideline, 105 experts / 26 countries, 36 recommendations)
-**Source**: [[implants/full-arch/schwarz-2026-global-consensus-edentulous-maxilla-guidelines]]
-- **Implant number (WG1_Rec4):** a fixed full-arch prosthesis requires **a minimum of four implants, with five or six preferred when anatomy allows**, to improve support and stability and reduce overload and technical-complication risk; implants should maximize anteroposterior spread, be rigidly splinted cross-arch, and the extra implants serve to shorten the cantilever.
-- **Definitive prosthesis (WG4_Rec9–10):** screw retention strongly recommended over cementation; metal-based framework (titanium or cobalt–chromium) with layered ceramic, or monolithic milled zirconia, with **minimal cantilever**; one-piece cross-arch framework, segmentation not routine.
-- **Immediate protocols (WG1_Rec6–7):** immediate loading with a screw-retained provisional full-arch prosthesis recommended whenever possible (immediate or healed sites with good bone quality).
-- **Parafunction (WG4_Rec12):** hard acrylic night guard for bruxism or heavy occlusal forces.
-- **Planning (WG1_Rec2–3):** CBCT or CT for every full-arch patient; prosthetically driven guided surgery where feasible.
+### Global Consensus (GCCG) 2026 — umbrella guideline + primary working-group reports
+**Sources**: [[implants/full-arch/schwarz-2026-global-consensus-edentulous-maxilla-guidelines]] (umbrella S2k guideline, 105 experts / 26 countries, 36 recommendations); [[implants/full-arch/donos-2026-global-consensus-edentulous-maxilla-group1]] (Group 1); [[implants/full-arch/stilwell-2026-global-consensus-edentulous-maxilla-group4]] (Group 4)
+
+> [!note] Wording corrected 2026-11-30
+> Earlier versions of this axis quoted the wiki's Schwarz page, which paraphrases WG1_Rec4 as "five or six preferred when anatomy allows". The primary Group 1 report reads "at least 4, we suggest 6". The bullets below follow the primary group reports; the Schwarz PDF wording has not yet been re-checked.
+
+- **Implant number (WG1_Rec4, 79% consensus, aligned with evidence):** the number should be based on patient-specific needs and clinical judgment; **at least four appropriately distributed implants, with six suggested to reduce the potential for complications**. The cited support is technical-complication data (Toia 2025 RCT: no 5-year difference in MBL or survival, more technical complications with four), not survival. Distal implants may be tilted parallel to the anterior sinus wall to limit augmentation. Expert survey: 72.6% favoured six, below the survey's consensus threshold.
+- **Overdenture (WG1_Rec5, 81%):** at least four implants.
+- **Definitive prosthesis (WG4_Rec9–10):** screw-retained with cleanable contours (95%); definitive fixed prosthesis as a **metal framework with ceramic veneer, or a milled bar with milled monolithic or micro-veneered zirconia**; monolithic zirconia is an option **only with minimal cantilever** (84%). Conventionally veneered zirconia is discouraged (chipping, framework fracture).
+- **Immediate protocols (WG1_Rec6–9):** immediate placement may be presented when favourable (77%, not evaluable); immediate placement + loading with a one-piece screw-retained provisional is suggested **provided the situation is favourable and primary stability is achieved** (86%); healed-site immediate loading (90%) and a one-piece fixed screw-retained cross-arch provisional splinting at least four primarily stable implants (95%) are expert opinion (not evaluable).
+- **Parafunction (WG4_Rec12, 94%, not evaluable):** an occlusal guard for fixed implant prostheses, **particularly** with parafunction — expert opinion, not an evidence-based bruxism protocol.
+- **Planning (WG1_Rec2–3):** CBCT for every full-arch patient (97%); prosthetically guided rather than completely freehand placement (81%).
 
 ### Fiorellini 2026 (Working Group 3 — imaging, augmentation, complications)
 **Source**: [[implants/full-arch/fiorellini-2026-global-consensus-edentulous-maxilla-group3]]
 - Expert survey: with adequate anterior maxillary bone, **50.0% preferred implants confined to the anterior region without grafting**; in severe atrophy, **55.1% favored standard-length implants with sinus augmentation or grafting** over short or zygomatic implants.
-- Recommendations cover rigid fixation of graft and membrane in vertical augmentation (WG3_Rec2) and soft-tissue grafting for insufficient keratinized mucosa (WG3_Rec3) — the surgical costs a five-to-six plan incurs when anatomy does *not* allow it.
+- Recommendations cover rigid fixation of graft and membrane in vertical augmentation (WG3_Rec2) and soft-tissue grafting for insufficient keratinized mucosa (WG3_Rec3) — the surgical costs a six-implant plan incurs when anatomy does *not* allow it.
 
 ### Rapone 2026 (Italian Consensus Conference, 29 experts, GRADE)
 **Source**: [[implants/full-arch/rapone-2026-italian-consensus-full-arch-grade]]
@@ -312,7 +318,7 @@ Second independent international consensus (modified Delphi, 3 rounds, ≥90% th
 - **Statement 6 — maintenance (High, 98%):** structured maintenance reduces peri-implantitis risk **~75%**; intervals: low-risk 6 months, moderate-risk 4 months, high-risk 3 months. Non-compliance OR=14.59 for implant loss (Roccuzzo 20-yr data).
 - **Statement 7 — systemic risk (Moderate, 94%):** absolute contraindications include active malignancy, high-dose head-neck irradiation (>50–60 Gy), high-dose bone-modifying agents (HD-BMA); osteoporosis + low-dose BMA feasible with multidisciplinary consultation.
 
-**Axis-3 verdict:** Two independent international consensus processes now converge identically — minimum four implants, five to six preferred when anatomy allows; rigid screw-retained metal-based or monolithic zirconia framework; bruxism warrants six implants and monolithic zirconia as a package. Maintenance compliance is not optional — non-compliance OR=14.59 for implant loss.
+**Axis-3 verdict (corrected 2026-11-30):** The two consensus processes agree on the floor and the direction but not on every detail. Both accept **four as the minimum** and lean to **six** — GCCG suggests six for complication reduction in the maxilla (79%); Rapone finds four and six equivalent at 5 years in the mandible but recommends six with bruxism, severe atrophy or systemic risk. **Neither recommends five specifically.** On material they differ: GCCG Group 4 favours metal-ceramic or a milled bar with zirconia and treats monolithic zirconia as conditional on a minimal cantilever, whereas Rapone's bruxism package uses monolithic zirconia. Both make maintenance part of treatment — non-compliance OR=14.59 for implant loss (Rapone).
 
 ---
 
@@ -543,9 +549,9 @@ SR+MA directly comparing four-implant overdenture (IOD) vs four-implant fixed re
 
 ## Reconciling the six dimensions (decision rule, revised 2026-10-06 surveillance 2)
 
-The six dimensions are compatible once framed correctly. **Equivalent survival in the strongest clinical designs (RCT + SR+MA) means four implants stay within physiological bone-loading limits in standard cases**, so the FEA stress difference is a **safety-margin difference, not a failure-rate difference**. But a safety margin is exactly what absorbs the outcomes that *do* differ — technical complications (Toia 5-yr; Acar 2026: all major failures in bruxers), MBL divergence at ≥5 years (Shao 2026: 0.34 mm more with All-on-4), possibly biological complications (La Monaca), and overload in low-quality bone (Topdagi: Type 4 89.1%). Two independent consensus processes price that margin in by preferring five to six whenever anatomy permits. The new Axes 4–7 add: a definitive material hierarchy (metal-zirconia ≫ metal-acrylic ≫ Ti-resin), specific CAD design numbers to hit before delivery, a retention system option (conometric for permanent phase), a modality choice (fixed ≫ IOD for prosthesis survival), and two actionable planning variables (arch morphology, implant positioning).
+The six dimensions are compatible once framed correctly. **Equivalent survival in the strongest clinical designs (RCT + SR+MA) means four implants stay within physiological bone-loading limits in standard cases**, so the FEA stress difference is a **safety-margin difference, not a failure-rate difference**. But a safety margin is exactly what absorbs the outcomes that *do* differ — technical complications (Toia 5-yr; Acar 2026: all major failures in bruxers), MBL divergence at ≥5 years (Shao 2026: 0.34 mm more with All-on-4), possibly biological complications (La Monaca), and overload in low-quality bone (Topdagi: Type 4 89.1%). Two independent consensus processes price that margin in by leaning to six (GCCG "suggest 6"; Rapone six with risk factors) whenever anatomy permits. The new Axes 4–7 add: a definitive material hierarchy (metal-zirconia ≫ metal-acrylic ≫ Ti-resin), specific CAD design numbers to hit before delivery, a retention system option (conometric for permanent phase), a modality choice (fixed ≫ IOD for prosthesis survival), and two actionable planning variables (arch morphology, implant positioning).
 
-| | Four implants | Five to six implants |
+| | Four implants | Six implants |
 |---|---|---|
 | Survival / MBL (standard case, short-medium term) | Non-inferior (RCT + large retrospective + SR+MA) | Reference |
 | MBL at ≥5 years | Slightly greater (1.28 vs 0.94 mm; Shao 2026) | Lower |
@@ -555,18 +561,18 @@ The six dimensions are compatible once framed correctly. **Equivalent survival i
 | Bone quality Type 4 | CSR 89.1% (Topdagi) — intensified monitoring needed | Preferred in Type 4 bone |
 | Cost / augmentation | Lower cost, augmentation-avoiding | Higher; may require grafting |
 | Biomechanical safety margin | Smaller; cantilever-sensitive | Larger (FEA) |
-| Global Consensus (maxilla) | Acceptable minimum (WG1_Rec4) | Preferred when anatomy allows |
+| Global Consensus (maxilla) | Minimum (WG1_Rec4) | Suggested to reduce complications (WG1_Rec4, 79%) |
 | Italian Consensus (mandible) | Equivalent at 5yr (98.6% vs 99.4%) | Preferred with bruxism/atrophy/systemic risk |
 | Prosthetic material | Monolithic zirconia / metal-ceramic — 4 independent sources | Same |
 | Maintenance | **Critical: non-compliance OR=14.59; 100% minor complications by 4–10yr (Acar 2026)** | Same |
 | Insufficient anatomy for conventional placement | → Atrophic maxilla pathway (trans-sinus or zygomatic hybrid) | Same |
-| Best fit | Anatomy precludes 5–6 without augmentation; cost decisive; bone type 1–3 | Anatomy allows; bruxism; low bone quality; long cantilever; heavy opposing load; maxilla |
+| Best fit | Anatomy precludes six without augmentation; cost decisive; bone type 1–3 | Anatomy allows; bruxism; low bone quality; long cantilever; heavy opposing load; maxilla |
 
 **Decision rule:**
-- **Anatomy allows five to six without augmentation → place five to six** (both consensus processes; FEA safety margin; fewer technical complications in Toia 5-yr data; Rapone confirms equivalent outcomes with 6 even in mandible).
+- **Anatomy allows six without augmentation → place six** (GCCG WG1_Rec4 "suggest 6"; Rapone six for risk factors; FEA safety margin; fewer technical complications in Toia 5-yr data). Five is an intermediate that no held trial or consensus addresses directly — reasonable when anatomy allows five but not six, but not separately evidenced.
 - **More implants would require grafting, or cost is decisive → four is an evidence-backed option** (survival non-inferior at SR+MA level) — but **counsel that prosthetic maintenance is mandatory** (100% minor complications by ~3yr, Acar 2026; VAS satisfaction stays high), use a **rigid framework (Ti/Co–Cr metal-based or monolithic zirconia; never PEEK/PEKK)**, **minimize the distal cantilever (≤15 mm mandible / ≤10 mm maxilla)**, screw-retain, and assess bone type pre-operatively.
 - **Anatomy insufficient for conventional placement (severe atrophy) → atrophic maxilla pathway:** trans-sinus implants (statistically equivalent survival, less invasive; Gianfreda 2025 SR+MA) or zygomatic + conventional hybrid (100% implant survival at 1yr and >3yr; Grandi 2025, Menchini-Fabris 2025). Note: Global Consensus (Fiorellini WG3) still favors augmentation + standard implants in severe atrophy by a small margin (55.1%); the zygomatic/trans-sinus pathway is a legitimate alternative, not the consensus-preferred default.
-- **Lean further toward five to six** with **bruxism/parafunction** (Rapone: monolithic zirconia + no cantilever + 6 implants + night guard as a package; Acar 2026: all major technical failures in bruxers), **Type 4 bone** (Topdagi: CSR 89.1% vs 98.3%), **a long required cantilever**, **a heavily loaded opposing dentition** (opposing natural teeth raised MBL in La Monaca), or **the maxilla** (Caramés HR 1.815; Schwarz consensus built on maxillary data).
+- **Lean further toward six** with **bruxism/parafunction** (Rapone: monolithic zirconia + no cantilever + 6 implants + night guard as a package; Acar 2026: all major technical failures in bruxers), **Type 4 bone** (Topdagi: CSR 89.1% vs 98.3%), **a long required cantilever**, **a heavily loaded opposing dentition** (opposing natural teeth raised MBL in La Monaca), or **the maxilla** (Caramés HR 1.815; Schwarz consensus built on maxillary data).
 - **Watch the jaw, not just the number:** the maxilla is the consistent risk signal across all designs.
 
 **Supplementary-evidence implications (added 2026-10-11, 16 papers; none changes the decision rule):**
@@ -603,7 +609,10 @@ The six dimensions are compatible once framed correctly. **Equivalent survival i
 - [[implants/full-arch/cabbarova-2026-all-on-four-six-framework-fea]] — FEA + 6 framework materials; Ti/Zr optimal, PEEK/PEKK contraindicated
 
 **Consensus axis:**
-- [[implants/full-arch/schwarz-2026-global-consensus-edentulous-maxilla-guidelines]] — S2k guideline (Delphi, 105 experts, 26 countries): minimum four implants with five to six preferred; screw-retained metal-based or monolithic zirconia with minimal cantilever
+- [[implants/full-arch/schwarz-2026-global-consensus-edentulous-maxilla-guidelines]] — S2k umbrella guideline (Delphi, 105 experts, 26 countries); its wiki page paraphrases WG1_Rec4 as "five to six preferred" — see the primary reports below
+- [[implants/full-arch/donos-2026-global-consensus-edentulous-maxilla-group1]] — Group 1 primary report: at least four implants, six suggested (79%); immediate loading conditional on primary stability
+- [[implants/full-arch/stilwell-2026-global-consensus-edentulous-maxilla-group4]] — Group 4 primary report: screw-retained; metal-ceramic or milled bar + zirconia, monolithic zirconia conditional on minimal cantilever
+- [[overviews/edentulous-maxilla-implants-gccg-consensus-overview]] — synthesis of the whole GCCG series (agreement vs evidence labels)
 - [[implants/full-arch/fiorellini-2026-global-consensus-edentulous-maxilla-group3]] — Working Group 3: imaging, augmentation, complications; severe atrophy 55.1% favor augmentation + standard implants
 - [[implants/full-arch/rapone-2026-italian-consensus-full-arch-grade]] — Italian Delphi GRADE (29 experts): 4 vs 6 equivalent@5yr; monolithic zirconia 97.23%; maintenance ~75% risk reduction; non-compliance OR=14.59
 
