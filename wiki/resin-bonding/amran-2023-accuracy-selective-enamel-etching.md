@@ -3,7 +3,7 @@ title: "Accuracy of Selective Enamel Etching: A Computer-assisted Imaging Analys
 authors: T Amran, D Meier, J Amato, T Connert, M B Blatz, R Weiger, F Eggmann
 year: 2023
 doi: 10.2341/22-114-L
-source: pubmed-abstract
+source: amran-2023-accuracy-selective-enamel-etching.md
 source_collection: pubmed-abstract
 category: resin-bonding
 evidence_level: in-vitro
