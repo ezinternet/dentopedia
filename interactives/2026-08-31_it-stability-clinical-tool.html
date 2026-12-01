@@ -3,7 +3,7 @@
 title: "삽입토크 & 안정성 임상 해석기"
 type: interactive
 date: 2026-10-06
-updated: 2026-10-06  # khayat-2011(176Ncm 전부골유착), manfredini-2025(하악 MBL 1.53 vs 1.03mm), nascimento-2024(표면이 해악, 토크 수치 아님)
+updated: 2026-12-01  # high-IT overview 2026-12-01 반영 — Monje 2019(IT→MBL 연속 메타회귀 P=.027), Atieh 2021·Roca-Millan 2020(이분법 null), Canullo 2026(HFT 술식→MBL 0.46 vs 1.34mm, 3y), Kanayama 2024(피질골 와 +50μm 최소 MBL U자형), Canullo 2022(파일럿)
 status: done
 reviewed: 2026-10-13
 category: implant-stability
@@ -28,7 +28,7 @@ description: "IT 값 입력 → 임상 해석·ISQ 궤적 / 식립 발열 위험
   var HK='_cr_h_2026_08_31_it_stability_clinical_tool';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261121-v1';
+  const PAGE_VERSION='20261201-v1';
   var VK='_cr_v_2026_08_31_it_stability_clinical_tool';
   try{
     var sv=localStorage.getItem(VK);
@@ -352,7 +352,18 @@ input[type=range]{flex:1;height:6px;accent-color:var(--accent);cursor:pointer;}
     <p class="src"><b>[신규 2026-09-30]</b> khayat-2011 — 전향적 n=66, MIT &gt;70 Ncm (평균 110.6·최대 176 Ncm): 전부 골유착, 1년 MBL 1.24 vs 1.09 mm (NS vs 30–50 Ncm, n=9). 고토크에서도 단기 무의 — 단 추세선은 Marconcini 후기 소실 방향; 역시 사후 분류·대조군 9개</p>
     <p class="src"><b>[신규 2026-09-30]</b> manfredini-2025 — 주제범위 고찰 n=11편: 하악 3년 MBL 1.53 vs 1.03 mm (고vs저 IT), 협측 퇴축 −1.40 vs −0.26 mm; 실패 D1·D4 집중, D2–D3 안전구간 — 수치가 Marconcini 단일 RCT 유래로 독립 확증 아님</p>
     <p class="src"><b>[신규 2026-09-30]</b> nascimento-2024 — 벤치(D2 폴리우레탄, 변형 측정): 사다리꼴 나사·원추형 몸체는 IT↑에도 골상 무손상; <b>기계가공 표면이 균열 유발</b> — 해악은 토크 수치가 아니라 형상·표면 따름; 수치 미보고(초록만)</p>
+    <p class="src"><b>[신규 2026-12-01]</b> monje-2019 — SR+메타회귀 37편(AO 2018 서밋), 전문: IT→MBL 유의(P=.027, ≈0.01 mm/unit, R²=30.8%); ISQ↔MBL 무관(P=.970); I²=98.6%, 연구수준 회귀(생태학적 오류 가능). 이분법 pooled null과의 충돌은 이분법이 용량 정보를 버린 결과로 해석</p>
+    <p class="src"><b>[신규 2026-12-01]</b> atieh-2021 — SR+MA 9편/1,229개(초록만): ≥50 vs &lt;50 Ncm, RCT 실패 RR 0.85(0.07–10.52) · MBL NS — 신뢰구간 너무 넓어 어느 쪽 이익도 해석 불가. Lemos 이분법 반복</p>
+    <p class="src"><b>[신규 2026-12-01]</b> roca-millan-2020 — SR+MA 7편, 3편 정량(초록만): ≥50 vs &lt;50 Ncm · 3·6·12–15개월 MBL NS — 같은 이분법 반복, 독립 확증 아님</p>
+    <p class="src"><b>[신규 2026-12-01]</b> canullo-2026 — 전향 비무작위 대조, 87개/43명, 3년: 선택적 피질골 준비 + 수질골 압밀(Hybrid Funnel Technique, HFT) → MBL 0.46 vs 기존 1.34 mm(p&lt;0.001); 다변량에서 <strong>삭제 술식만 독립 예측인자, IT는 무관</strong> — "토크 숫자가 아니라 피질골에 무엇을 했는가"</p>
+    <p class="src"><b>[신규 2026-12-01]</b> kanayama-2024 — 개 하악(초록만): 피질골 와 ±준비 폭 — +50 μm 최소 MBL(협측 0.2 mm) · −175·+200 μm 모두 0.7 mm → <strong>U자형: 감압은 '조금'이지 '많이'가 아님</strong></p>
+    <p class="src"><b>[신규 2026-12-01]</b> canullo-2022 — 파일럿 7명, 대조군 없음(전문): 평균 IT 28.8 Ncm에서 HFT 1년 MBL 0.17 mm — 술식 단독 효과와 저토크 분리 불가</p>
   </div>
+</div>
+
+<div style="background:var(--surface2,#f8f8f8);border-left:3px solid var(--warn,#f59e0b);padding:12px 16px;margin:16px 0;border-radius:0 8px 8px 0;font-size:0.93rem;line-height:1.7">
+  <strong>🆕 2026-12-01 핵심 업데이트 — 토크 이분법 vs 연속변수, 그리고 피질골 술식</strong><br>
+  이분법 SR+MA 3편(Lemos·Roca-Millan·Atieh)은 모두 같은 ≥50 Ncm 컷으로 pooled null을 반복한다. 연속변수로 보면(Monje 2019 메타회귀) IT↑→MBL↑ 신호가 나온다 — 이분법이 용량 정보를 버렸기 때문. 임상적 귀결: Canullo 2026(HFT, 3년)에서 술식 선택이 토크보다 독립적으로 MBL을 예측했다. Kanayama 2024(개)는 피질골 와 +50 μm 최소 MBL(U자형)을 보여준다. <em>메시지: 숫자가 아니라 피질골에 무엇을 했는가가 변연골을 결정한다.</em>
 </div>
 
 <script>
@@ -369,11 +380,11 @@ const ZONES = [
     note:'Baldi 2018 (n=75): 이 구간에서만 IT-ISQ 상관 유의 (ρ=0.481). 표준 임상 목표 범위. Song 2026 (3년 MBL): IT ≥ 30 Ncm = 즉시부하 기준선.',
     load:'표준 로딩 프로토콜 적용. IT ≥ 30 Ncm이면 즉시부하 검토 가능 (Song 2026). ISQ 독립 측정으로 검증 권장 (r²<0.25).' },
   { max: 65, cls:'warn', label:'고토크  (45–65 Ncm)',
-    note:'Baldi 2018: 두 임플란트 실패 모두 이 구간. 치조정 피질골 손상 위험 증가 (high-IT overview). Monje 2025 (BLX vs BL): tapered BLX IT 42.35 Ncm > cylindrical BL 30.63 Ncm — 그러나 6주 ISQ는 BL > BLX (IT-ISQ 탈동조화). Manfredini 2025 (scoping review, 11편): IT >50 Ncm 하악 3년 MBL 1.53 vs 1.03 mm, 실패 D1·D4 집중 — 고토크 해악은 치밀 피질골 부위와 분리 불가.',
-    load:'⚠ 치밀 피질골(D1, 하악구치부) 주의. 치조정 방사선 추적 권장. IT ≠ 안정성. Tapered 고토크가 ISQ 우위를 보장하지 않음.' },
+    note:'Baldi 2018: 두 임플란트 실패 모두 이 구간. Monje 2025 (BLX vs BL): tapered BLX IT 42.35 Ncm > cylindrical BL — 그러나 6주 ISQ는 BL > BLX (IT-ISQ 탈동조화). Manfredini 2025: IT >50 Ncm 하악 3년 MBL 1.53 vs 1.03 mm, 실패 D1·D4 집중. Monje 2019 메타회귀(37편): IT 연속변수 → MBL↑ P=.027; 이분법 pooled null(Lemos·Atieh·Roca-Millan)은 용량 정보를 버린 결과. Canullo 2026(HFT): 선택적 피질골 준비로 MBL 0.46 vs 1.34mm — 술식이 토크보다 MBL을 독립 예측. Kanayama 2024(개): 피질골 와 +50μm 최소 MBL(U자형).',
+    load:'⚠ 치밀 피질골(D1, 하악구치부) 주의. 치조정 방사선 추적 권장. 가능하면 HFT(선택적 피질골 준비) 적용 검토. IT ≠ 안정성.' },
   { max:100, cls:'bad',  label:'초고토크 (>65 Ncm)',
-    note:'Marconcini 2018·Aldahlawi 2018: 치조정 골소실·생존율 저하 신호. Coyac 2019: 미세골절·골세포사멸 기전(전임상, 수치 미보고). Khayat 2011 (전향, n=66, 최대 176 Ncm): 전부 골유착·1년 MBL NS — 단 추세는 후기 소실 방향, 대조군 n=9·1년 추적이 한계. Nascimento 2024 (벤치): 기계가공 표면이 균열 — 해악은 토크 수치 아닌 형상·표면.',
-    load:'⛔ 즉시 부하 금지. ISQ 독립 측정 필수. 치조정 방사선 필수 추적.' },
+    note:'Marconcini 2018·Aldahlawi 2018: 치조정 골소실·생존율 저하 신호. Coyac 2019: 미세골절·골세포사멸 기전(전임상). Khayat 2011 (n=66, 최대 176 Ncm): 전부 골유착·1년 MBL NS — 대조군 n=9·1년 추적이 한계. Nascimento 2024: 기계가공 표면이 균열 — 해악은 형상·표면. Monje 2019 메타회귀: IT 연속↑ → MBL↑ P=.027. 이분법 SR 3편(Lemos·Atieh 2021·Roca-Millan 2020): 모두 ≥50 Ncm 컷 사용, pooled null — 이분법 한계. Canullo 2026: 이 구간에서도 HFT로 MBL 0.46mm 달성(vs 1.34mm).',
+    load:'⛔ 즉시 부하 금지. ISQ 독립 측정 필수. 치조정 방사선 필수 추적. HFT(피질골 감압 + 수질골 압밀) 적용 시 MBL 개선 가능.' },
 ];
 
 function getZone(v) { return ZONES.find(z => v <= z.max) || ZONES[4]; }
