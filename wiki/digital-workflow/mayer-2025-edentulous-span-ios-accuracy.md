@@ -6,7 +6,7 @@ date: 2025-09-18
 doi: "10.3290/j.qi.b639465"
 source: mayer-2025-edentulous-span-ios-accuracy.md
 category: [digital-workflow]
-confidence: in-vitro
+evidence_level: in-vitro
 source_collection: pubmed-abstract
 tags: [intraoral-scanner, ios, primescan, trios-3, complete-arch, edentulous-span, accuracy, trueness, span-length, rms, implant, partial-edentulous]
 relations:
@@ -16,6 +16,14 @@ relations:
 
 ## Three-line Summary
 In vitro study (12 edentulous span scenarios, Primescan vs TRIOS 3, n=240): TRIOS 3 achieved lower overall RMS (0.296 ± 0.043 mm) than Primescan (0.338 ± 0.049 mm), with significant differences in 9/12 scenarios. Primescan showed stronger span-length dependence (R²=0.892) than TRIOS 3 (R²=0.674), indicating its active-triangulation technique is more sensitive to missing occlusal reference points. Both devices were highly reliable but showed accuracy decline with increasing span.
+
+## 세줄요약
+
+In vitro 연구(무치악 경간 12단계, 프라임스캔(Primescan) vs TRIOS 3, n=240): TRIOS 3 전체 평균제곱근편차(RMS) 더 낮음(0.296 ± 0.043 mm vs 프라임스캔 0.338 ± 0.049 mm, 12단계 중 9단계 유의).
+
+프라임스캔 경간 길이 의존성 현저히 강함(R²=0.892 vs TRIOS 3 R²=0.674) — 능동 삼각측량 방식이 교합 기준점 소실에 더 취약.
+
+양쪽 모두 높은 신뢰도(정밀도) 유지; 경간 증가에 따라 정확도 감소 — 큰 무치악 경간은 TRIOS 3 계열 선호.
 
 ## 한줄요약
 무치악 경간 12단계(프라임스캔 vs TRIOS 3, n=240): TRIOS 3 전체 RMS 더 낮음(0.296 vs 0.338 mm), 9/12 시나리오 유의차; 프라임스캔 경간 길이 의존성 더 강함(R²=0.892 vs 0.674).
