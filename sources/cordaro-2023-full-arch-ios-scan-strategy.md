@@ -7,6 +7,22 @@ category: [digital-workflow]
 source_collection: pubmed-abstract
 ---
 
+## Three-line Summary
+
+Clinical pilot study (1 patient, 5 operators, 40 scans, Primescan vs TRIOS 3, two scan strategies) evaluating the influence of scan strategy, operator, and IOS device on full-arch digital impression accuracy in vivo.
+
+Neither scan strategy nor IOS device significantly affected trueness (Primescan RMS 84.7 µm vs TRIOS 3 79.6 µm, NS); operator experience also had no influence; only scan time differed significantly.
+
+Clinical operators have flexibility in scan strategy without compromising accuracy; device selection for full-arch in a dentate patient can prioritize workflow preferences over accuracy differences.
+
+## 세줄요약
+
+임상 파일럿(환자 1명, 오퍼레이터 5명, 스캔 40개, 프라임스캔(Primescan) vs TRIOS 3, 2가지 스캔 전략) — 전악 디지털 인상 정확도에 대한 스캔 전략·오퍼레이터·기종 영향 평가.
+
+스캔 전략·기종·오퍼레이터 모두 진도성에 유의한 영향 없음(PS RMS 84.7 µm vs TR 79.6 µm, NS); 스캔 시간만 유의차.
+
+임상 오퍼레이터는 스캔 전략 선택에 유연성이 있음; 유치악 전악 스캔에서 프라임스캔과 TRIOS 3의 정확도 차이는 임상적으로 무의미.
+
 ## Why Ingested
 Pilot RCT-adjacent clinical evidence on full-arch scan accuracy for a real dentate maxilla, contrasting Primescan vs 3Shape TRIOS and two scan strategies — adds human operator / in-vivo dimension absent from most bench studies.
 → [[digital-workflow/primescan-clinical-performance-overview]]
