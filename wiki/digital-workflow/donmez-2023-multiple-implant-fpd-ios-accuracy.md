@@ -6,7 +6,7 @@ date: 2023-06-01
 doi: "10.1111/cid.13190"
 source: donmez-2023-multiple-implant-fpd-ios-accuracy.md
 category: [digital-workflow]
-confidence: in-vitro
+evidence_level: in-vitro
 source_collection: pubmed-abstract
 tags: [intraoral-scanner, ios, primescan, trios-3, implant, fpd, fixed-partial-denture, partial-arch, span, trueness, precision, 3d-deviation, angular-deviation]
 relations:
@@ -18,6 +18,14 @@ relations:
 
 ## Three-line Summary
 In vitro study (3 implant FPD models at different arch positions and spans, Primescan vs TRIOS 3, n=14): Primescan achieved higher 3D accuracy in the posterior 3-unit FPD scenario; FPD span situation (position + length) influenced accuracy more than IOS choice for most deviation metrics. The posterior shorter-span scenario consistently produced the most accurate scans with Primescan.
+
+## 세줄요약
+
+In vitro 연구(임플란트 고정성 국소의치(FPD) 3모델, 경간 위치·길이 다양, 프라임스캔(Primescan) vs TRIOS 3, n=14): 후방 3유닛 FPD에서 프라임스캔 3D 정확도 유의 우수; 대부분 편차 지표에서 FPD 경간 상황이 IOS 선택보다 정확도에 더 큰 영향.
+
+후방 단거리 경간 시나리오에서 프라임스캔이 일관되게 가장 정확한 스캔 결과 달성.
+
+짧은 후방 임플란트 경간 → 프라임스캔 선호; 경간 형태가 스캐너 브랜드보다 강한 정확도 결정 인자.
 
 ## 한줄요약
 인비트로(임플란트 FPD 3모델, Primescan vs TRIOS 3, n=14): 후방 3-unit FPD에서 Primescan 3D 정확도 우위; 경간 위치/길이가 IOS보다 대부분 지표에서 더 큰 영향.
