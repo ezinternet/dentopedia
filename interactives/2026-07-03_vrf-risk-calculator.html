@@ -23,6 +23,7 @@ notes: |
   - Hernando 2026 (SR 12편): OCT 단일 기기 정확도 최고 — Alkhani 2026 OCT 계산기 근거와 수렴, 별도 반영 불필요.
   - Wu 2026, Pryles 2025, Deng 2026 등 나머지: VRF 진단 OR 모델(Lee 2026 기반)과 다른 질문 — 수치 변경 없음.
   기존 비고 유지: 2026-09-21 dong-2026(치주탐침 >5mm OR 2.99·크라운 보호적), Mun 2024 AI AUC 0.82, Corbella 2025 Super-Bond, Iowa Index 수렴 증거.
+  2026-12-01: Ruan 2026(SR+MA 15편, 4–5yr 82.2% very low certainty; Chan 2025는 Ruan 내 재인용으로 독립 근거 아님) + Wongkornchaowalit 2026(n=263, Stage IV-R → 생존 63%/성공 33%) 장기 예후 섹션 추가. VRF OR 모델 수치 무변화.
   로직·OR 수치 변경 없음.
 ---
 -->
@@ -104,7 +105,7 @@ notes: |
   var HK='_cr_h_2026_07_03_vrf_risk_calculator';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261121-v1';
+  const PAGE_VERSION='20261201-v1';
   var VK='_cr_v_2026_07_03_vrf_risk_calculator';
   try{
     var sv=localStorage.getItem(VK);
@@ -274,10 +275,25 @@ notes: |
     <p class="cite">근거: [[cracked-tooth/dong-2026-nomogram-cracked-tooth-rct-5year-survival]] (Acta Odontol Scand 2026, DOI 10.2340/aos.v85.46624) · 후향적 코호트, 단일기관(난징대학교), AUC 0.73</p>
   </div>
 
+  <div class="warn-card">
+    <h3>📊 균열치 장기 생존 — Ruan 2026 SR+MA + Wongkornchaowalit 2026</h3>
+    <p><em>이 계산기는 VRF 발생 위험(진단 보조)을 다룹니다. 아래는 근관치료 후 균열치의 장기 생존 예후 데이터입니다 — 별도 임상 질문.</em></p>
+    <p><b>Ruan 2026 SR+MA</b> (15편, 9편 정량 메타분석, 2024년 10월까지): 근관치료 균열치 <b>4–5년 풀링 생존율 82.2%</b> (95% CI 67.7–91.1%, I² 89.5%, very low certainty). 2nd cohort 10년 54%. ⚠ Chan 2025의 10yr 66%·15yr 55%·aHR 2.48/3.19는 Ruan 2026 내에서 재인용 — 독립 근거가 아님.</p>
+    <p><b>Wongkornchaowalit 2026</b> (n=263 균열치, 평균 40.3개월 추적): <b>Stage IV-R</b>(치근 연장 + PD ≥5mm) → 생존율 63.0%, 성공률 33.3%. 7개 실패 예측인자 중 <i>교합안정장치 없는 이갈이</i>·<i>근관치료치 온레이/복합레진 수복</i> 주목.</p>
+    <table style="margin:10px 0; font-size:.82rem; border-collapse:collapse; width:100%;">
+      <tr style="background:#ece5f7;"><th style="padding:6px 8px; text-align:left;">단계</th><th style="padding:6px 8px;">생존율</th><th style="padding:6px 8px;">성공률</th></tr>
+      <tr><td style="padding:5px 8px;">전체</td><td style="padding:5px 8px; font-weight:700;">4–5yr 82.2%</td><td style="padding:5px 8px;">—</td></tr>
+      <tr><td style="padding:5px 8px;"><b>Stage IV-R (치근 연장 + PD ≥5mm)</b></td><td style="padding:5px 8px; font-weight:700; color:var(--accent);">63.0%</td><td style="padding:5px 8px; color:var(--accent);">33.3%</td></tr>
+    </table>
+    <p><b>임상 함의</b>: 치근 연장(Stage IV)에 PD ≥5mm가 겹치면 생존율·성공률이 현저히 저하 → 보존 vs 발치 동의서에 이 수치를 포함하여 환자에게 설명. Dong 2026의 PD>5mm OR 2.99(5년 치아상실)와 방향 수렴.</p>
+    <p class="cite">근거: [[cracked-tooth/ruan-2026-long-term-survival-endodontically-treated-cracked-teeth-sr-ma]] · [[cracked-tooth/wongkornchaowalit-2026-modified-iowa-index-root-canal-treated-cracked-teeth]] · very low certainty (Ruan 2026)</p>
+  </div>
+
   <div class="footnote">
     출처: [[endodontics/shaping/lee-2026-residual-pericervical-apical-dentine-vertical]] · [[endodontics/shaping/rathke-2024-ex-vivo-minimally-invasive-endodontic]] · [[endodontics/diagnosis/alkhani-2026-optical-coherence-tomography-detection-dental]] · [[artificial-intelligence/mun-2024-deep-learning-cracked-tooth-extraction-panoramic]] · [[resin-bonding/corbella-2025-surgical-techniques-vertical-root-fractures-sr]] · [[overviews/cracked-tooth-syndrome-overview]] · [[cracked-tooth/dong-2026-nomogram-cracked-tooth-rct-5year-survival]]<br>
     ★ 2026-09 서베일런스 신규 근거 (OR 모델 수치 변경 없음): Malentacca 2026 직접 레진 교두피개 5yr 생존 94.1% · Wu 2026 ML 근관치료 필요도 AUC 0.64 · Chan 2025 균열치 10yr 생존 66%/15yr 55% · Zhang 2026 원심변연융선 실패율 최고 · Hernando 2026 OCT 단일 기기 정확도 최고 (Alkhani 2026 수렴)<br>
-    이 도구는 단일 근거 연구 기반 참고 자료이며 진단검사를 대체하지 않습니다. 2026-10-06 갱신. Agenda: agenda/2026-07-03_vrf-risk-calculator-interactive.md
+    ★ 2026-11 추가: Ruan 2026 SR+MA 4–5yr 82.2%(very low certainty) · Wongkornchaowalit 2026 Stage IV-R 생존 63%/성공 33% — 장기 예후 섹션 추가. OR 모델 수치 변경 없음.<br>
+    이 도구는 단일 근거 연구 기반 참고 자료이며 진단검사를 대체하지 않습니다. 2026-12-01 갱신. Agenda: agenda/2026-07-03_vrf-risk-calculator-interactive.md
   </div>
 </div>
 
