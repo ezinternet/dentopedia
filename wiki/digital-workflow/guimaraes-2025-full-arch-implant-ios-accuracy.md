@@ -6,7 +6,7 @@ date: 2025-12-05
 doi: "10.1371/journal.pone.0332174"
 source: guimaraes-2025-full-arch-implant-ios-accuracy.md
 category: [digital-workflow]
-confidence: in-vitro
+evidence_level: in-vitro
 source_collection: pubmed-abstract
 tags: [intraoral-scanner, ios, primescan, trios-4, trios-5, medit-i700, medit-i900, itero-lumina, implant, full-arch, scanbody, angular-deviation, 3d-deviation, trueness, precision]
 relations:
@@ -16,6 +16,14 @@ relations:
 
 ## Three-line Summary
 In vitro study (6-implant maxillary model, 6 IOS, 2 scanbody types, 2 software, n=10): Primescan achieved the best angular deviation trueness (0.35°), while Medit i900 achieved the best 3D positional trueness (35.25 µm). Horizontal scanbody (SBH) reduced angular deviation; cylindrical scanbody (SBC) reduced 3D positional deviation. The choice of IOS, scanbody type, and software all significantly influenced accuracy outcomes.
+
+## 세줄요약
+
+In vitro 연구(6임플란트 상악 모델, 6개 구강내스캐너(IOS), 스캔바디 2종, 소프트웨어 2종, n=10): 프라임스캔(Primescan) 각도 편차(Angular Deviation) 진도성 최우수(0.35°); Medit i900 3D 위치 진도성 최우수(35.25 µm); 수평형 스캔바디(SBH)가 각도 편차 감소, 원통형(SBC)이 3D 위치 편차 감소.
+
+IOS·스캔바디·소프트웨어 모두 정확도 결과에 유의한 영향.
+
+지표별 최적 선택이 다름: 각도 정확도 → 프라임스캔 + 수평형 스캔바디; 3D 위치 → i900 + 원통형.
 
 ## 한줄요약
 타이포돈트 6임플란트 상악 모델(6개 IOS, 스캔바디 2종, n=10): 프라임스캔 각도 편차 최우수(0.35°); Medit i900 3D 위치 최우수(35.25 µm); 수평형 스캔바디가 각도 정확도 개선.
