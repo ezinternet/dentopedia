@@ -1369,3 +1369,17 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-11-30 | zhang-2017-novel-zirconia-materials-in-dentistry | qmd-unavailable | cloud container has no qmd daemon; wikilink targets found with ls/grep fallback; qmd update/embed not run |
 | 2026-11-30 | zhang-2017-novel-zirconia-materials-in-dentistry | step-skipped | ingest-one.py --finish not used for 5-paper batch: it pushes to origin main, session restricted to claude/ branch — index/landing/commit done manually |
 | 2026-11-30 | zhang-2017-novel-zirconia-materials-in-dentistry | date-fallback | stem year 2017 from epub 2017-10-16 per INGEST year priority; print_year 2018 added |
+| 2026-11-30 | ikar-2020-mechanical-stress-implant-surgery-marginal-bone | abstract-only | PubMed abstract only, no PMC |
+| 2026-11-30 | ikar-2020-mechanical-stress-implant-surgery-marginal-bone | qmd-unavailable | cloud container, grep fallback for wikilinks |
+| 2026-11-30 | roca-millan-2020-insertion-torque-marginal-bone-loss-sr-ma | abstract-only | PubMed abstract only, no PMC |
+| 2026-11-30 | roca-millan-2020-insertion-torque-marginal-bone-loss-sr-ma | no-doi | PubMed record shows only PII 901011, no DOI |
+| 2026-11-30 | roca-millan-2020-insertion-torque-marginal-bone-loss-sr-ma | qmd-unavailable | cloud container, grep fallback for wikilinks |
+| 2026-11-30 | atieh-2021-insertion-torque-failure-complication-sr-ma | abstract-only | PubMed abstract only, no PMC |
+| 2026-11-30 | atieh-2021-insertion-torque-failure-complication-sr-ma | qmd-unavailable | cloud container, grep fallback for wikilinks |
+| 2026-11-30 | kanayama-2024-implant-blades-cortical-pressure-mbl-dogs | abstract-only | PubMed abstract only, no PMC |
+| 2026-11-30 | kanayama-2024-implant-blades-cortical-pressure-mbl-dogs | qmd-unavailable | cloud container, grep fallback for wikilinks |
+| 2026-11-30 | stocchero-2016-undersized-implant-preparation-outcomes-sr | abstract-only | PubMed abstract only, no PMC |
+| 2026-11-30 | stocchero-2016-undersized-implant-preparation-outcomes-sr | qmd-unavailable | cloud container, grep fallback for wikilinks |
+| 2026-11-30 | miselli-2025-implant-supracrestal-complex-conditioning-through | qmd-unavailable | cloud container, grep fallback for wikilinks |
+| 2026-11-30 | canullo-2022-hybrid-funnel-technique-a-novel | qmd-unavailable | cloud container, grep fallback for wikilinks |
+| 2026-11-30 | monje-2019-relationship-between-primary-mechanical-and | qmd-unavailable | cloud container, grep fallback for wikilinks |
