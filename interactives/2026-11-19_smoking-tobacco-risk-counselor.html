@@ -19,8 +19,15 @@ source_wiki:
   - wiki/oral-microbiology/la-rosa-2026-electronic-cigarette-oral-microbiota.md
   - wiki/oral-surgery/asmael-2018-novel-application-of-platelet-rich.md
   - wiki/oral-surgery/taberner-vallverdu-2017-efficacy-of-different-methods-used.md
+  - wiki/implants/mbl/vamos-2024-nicotine-containing-products-peri-implant-network-ma.md
+  - wiki/implants/mbl/bangiev-2025-smoking-ecigarette-peri-implant-outcomes-sr-ma.md
+  - wiki/caries/yahya-2026-smoking-induced-changes-saliva-composition-tongue.md
+  - wiki/periodontics/gould-2026-vaping-perio-peri-implant-treatment-sr.md
 tags: [smoking, tobacco, e-cigarette, vaping, ETS, implant, peri-implantitis, periodontitis, extraction, dry-socket, counseling]
 agenda: agenda/2026-11-19_smoking-tobacco-risk-counselor.md
+updated: 2026-12-01
+notes: |
+  updated 2026-12-01: 오버뷰 2026-11-21/22 신규 편입 — Vámos 2024(Bayesian network MA, CS +1.34mm·WP +1.58mm·ST +2.53mm·EC +0.52mm NS), Bangiev 2025(SR+MA, CS +2.16mm·WP +1.90mm·EC +0.83mm), Yahya 2026(흡연자 타액 완충능↓ p=0.002, 혀 피막↑ p=0.008), Gould 2026(SR: EC 치료 결과 CS 수준). 제품별 MBL 비교 표 행 추가, EC 상담 문구 Gould 2026 보강, BOP↓ ≠ 건강 주의 추가. 출처 23→27편.
 ---
 -->
 <!DOCTYPE html>
@@ -78,7 +85,7 @@ agenda: agenda/2026-11-19_smoking-tobacco-risk-counselor.md
   var HK='_cr_h_2026_11_19_smoking_tobacco_risk_counselo';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261121-v1';
+  const PAGE_VERSION='20261201-v1';
   var VK='_cr_v_2026_11_19_smoking_tobacco_risk_counselo';
   try{
     var sv=localStorage.getItem(VK);
@@ -172,8 +179,11 @@ agenda: agenda/2026-11-19_smoking-tobacco-risk-counselor.md
         <tr><td>발치/건성발치와</td><td><span class="tag t-unc">뉘앙스</span></td><td>Taberner-Vallverdú 2017: 흡연 합의된 유의 위험인자 아님(포함 연구 기준), CHX/PRP 유익 가능. Asmael 2018: 흡연자 PRF 연조직 치유 개선, AO/통증/상피화 NS.</td></tr>
         <tr><td>간접흡연(ETS)</td><td><span class="tag t-md">SR+MA</span></td><td>Ye 2026: 비흡연자 치주염 OR 1.47 (코티닌 OR 2.05).</td></tr>
         <tr><td>전자담배/베이핑</td><td><span class="tag t-unc">낮은 확실성</span></td><td>Guney 2024: PD·골소실·IL-1β↑, BOP↓ 신호(이질성↑, GRADE 낮음). "안전한 대안" 근거 없음.</td></tr>
+        <tr><td>제품별 MBL 비교</td><td><span class="tag t-md">Network MA</span></td><td>Vámos 2024(Bayesian, 39연구): CS +1.34mm, WP +1.58mm, ST +2.53mm(최고), EC +0.52mm(NS). Bangiev 2025(SR+MA): CS +2.16mm, WP +1.90mm, EC +0.83mm(유의). ⚠ BOP↓는 흡연(니코틴 혈관수축) 허위신호 — BOP↓ ≠ 건강.</td></tr>
+        <tr><td>EC 치료 결과</td><td><span class="tag t-unc">SR</span></td><td>Gould 2026(SR): EC 사용자의 치주·임플란트주위 치료 결과가 궐련 흡연자와 유사 수준으로 불량. "안전한 대안"으로 상담 불가.</td></tr>
+        <tr><td>타액 방어 (흡연)</td><td><span class="tag t-md">단면연구</span></td><td>Yahya 2026(n=78): 흡연자 타액 완충능↓(p=0.002), 혀 피막 두께↑(p=0.008, p&lt;0.001). 타액 유량·pH 무변화 → 완충능·혀 피막 경로로 우식·구취 위험 증가.</td></tr>
       </table>
-      <div class="warnbox"><b>전자담배/무연담배:</b> "근거 부족·낮은 확실성"은 "안전"을 의미하지 않습니다. Calciolari 2026은 생존/CBL 메타분석 불가를 명시했습니다.</div>
+      <div class="warnbox"><b>전자담배/무연담배:</b> "근거 부족·낮은 확실성"은 "안전"을 의미하지 않습니다. Calciolari 2026은 생존/CBL 메타분석 불가를 명시했습니다. Gould 2026 SR에서 EC 치료 결과는 궐련 수준 — 대안 담배 전환 권고는 금물.</div>
     </aside>
   </div>
 
@@ -181,7 +191,7 @@ agenda: agenda/2026-11-19_smoking-tobacco-risk-counselor.md
     <h2>3) 상담 스크립트 (자동 구성)</h2>
     <p class="lead">선택한 노출/맥락을 바탕으로 환자에게 전달할 문장을 제안합니다. 임상 판단과 개별 위험인자(전신질환, 구강위생, 수술 난이도 등)를 함께 반영하세요.</p>
     <div class="script" id="script"></div>
-    <p class="small" style="margin-top:10px;">출처: [[wiki/overviews/smoking-tobacco-periodontal-implant-overview]] 및 연결된 위키 페이지(23편 종합). 본 도구는 최신 원문을 대체하지 않으며, abstract-only 근거는 원문 확인이 필요합니다.</p>
+    <p class="small" style="margin-top:10px;">출처: [[wiki/overviews/smoking-tobacco-periodontal-implant-overview]] 및 연결된 위키 페이지(27편 종합; 2026-12-01 Vámos 2024·Bangiev 2025·Yahya 2026·Gould 2026 추가). 본 도구는 최신 원문을 대체하지 않으며, abstract-only 근거는 원문 확인이 필요합니다.</p>
   </section>
 
   <footer>LLM Wiki interactive · 2026-11-19 · light-only · evidence-grounded counseling aid</footer>
@@ -207,7 +217,7 @@ agenda: agenda/2026-11-19_smoking-tobacco-risk-counselor.md
     else if(s==='heavy'){ addPill('현재 흡연 ≥10/일','p-high'); addPoint('용량-반응: ≥20개비/일 실패 RR <b>2.02</b> (95% CI 1.63–2.51, Naseri 2020). 다량 흡연은 생존/골소실·임플란트주위염 위험을 더 높입니다.'); }
     else if(s==='former'){ addPill('과거 흡연·현재 금연','p-low'); addPoint('금연 효과: 전향 근거에서 금연자의 실패율·변연골 소실(MBL)이 비흡연자 수준에 근접(Caggiano 2022). 금연 유지가 중요합니다.'); }
     else if(s==='ets'){ addPill('간접흡연(ETS) 노출','p-mod'); addPoint('비흡연자도 환경담배연기(ETS) 노출 시 치주염 위험 증가: OR <b>1.47</b> (95% CI 1.22–1.76), 코티닌 객관평가 OR 2.05 (Ye 2026).'); }
-    else if(s==='ecig'){ addPill('전자담배/베이핑','p-unc'); addPoint('전자담배는 임플란트주위 임상/면역 지표에서 불리 신호(PD·골소실·IL-1β 증가, BOP 감소 보고, Guney 2024, abstract-only·이질성 높음·GRADE 낮음)가 있으나, “안전한 대안”으로 단정할 근거는 없습니다(Calciolari 2026 메타분석 불가, La Rosa 2026·Majid 2025).'); }
+    else if(s==='ecig'){ addPill('전자담배/베이핑','p-unc'); addPoint('전자담배는 임플란트주위 임상/면역 지표에서 불리 신호(PD·골소실·IL-1β 증가, BOP 감소 보고, Guney 2024, abstract-only·이질성 높음·GRADE 낮음)가 있으나, “안전한 대안”으로 단정할 근거는 없습니다(Calciolari 2026 메타분석 불가, La Rosa 2026·Majid 2025).'); addPoint('⚠ <b>Gould 2026 SR</b>: 전자담배 사용자의 치주·임플란트주위 치료 결과가 궐련 흡연자 수준으로 불량 — 대안 담배 전환을 “더 안전하다”고 상담하지 마세요.'); addPoint('⚠ <b>BOP 역설</b>: 흡연·전자담배의 니코틴은 혈관수축을 유발해 BOP를 감소시킵니다. BOP↓는 건강 신호가 아닌 허위음성일 수 있습니다 — BOP↓ ≠ 건강. 탐침깊이·MBL·방사선 사진으로 종합 판단하세요.'); }
     else if(s==='smokeless'){ addPill('무연담배','p-unc'); addPoint('무연담배/전자담배 등 대체 니코틴 제품의 임플란트 생존·골소실에 대한 결론적 근거는 부족합니다(Calciolari 2026: 연구 소수·이질적). “안전한 대안”으로 권고할 수 없습니다.'); }
     else if(s==='never'){ addPill('비흡연','p-low'); addPoint('본인 흡연이 없더라도 가정·직장 간접흡연(ETS) 노출 여부를 문진하세요(Ye 2026: 비흡연자 치주염 OR 1.47).'); }
     else { addPill('노출 평가 필요','p-info'); addPoint('궐련, 전자담배/베이핑, 무연담배, 간접흡연(ETS) 노출을 구체적으로 문진하세요.'); }
