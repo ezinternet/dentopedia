@@ -26,6 +26,7 @@ relations:
 > - Coyac 2019(쥐 발치와, 오정합 배정): 골세포 사멸 영역, 미세골절, TRAP·카텝신 K 증가, 신생골 부재가 관찰되었다. Trisi의 반박은 보편적이지 않고 부위·크기에 한정되는 것으로 좁아진다. 다만 토크가 아니라 오정합을 배정했고 n과 수치가 없다. [확인]
 > - Nascimento 2024(합성골 벤치, 초록만): 기계가공 표면 임플란트가 블록의 기계 저항을 넘어 균열을 일으켰다. 손상은 토크 수치가 아니라 설계와 표면을 따랐다. 수치와 n이 없다. [확인]
 > - Lemos 2020의 무효 결과(생존 RR 0.51, 95% CI 0.06–4.06; MBL MD 0.15 mm, CI −0.14–0.44)는 안전하다는 증거가 아니다. 신뢰구간이 20배 보호부터 4배 해로움까지 걸쳐 있고, 부호가 뒤집히는 모집단을 풀링했기 때문이다. 같은 시기의 Manfredini 2025는 반대로 50 Ncm 초과에서 MBL·퇴축·실패가 많다고 보고하지만 메타분석이 아니고 Lemos를 다루지도 않아 서로 모순이 아니다. [확인]
+> - [2026-12-01 갱신] 이분법(≥50 vs <50 Ncm) SR+MA가 2편 더 들어왔다 — Atieh 2021(9편·1229개, RCT 실패 RR 0.85, 95% CI 0.07–10.52, MBL 무의)과 Roca-Millan 2020(정량 3편, 3·6·12–15개월 MBL 무의). 둘 다 초록만이고 Lemos와 같은 절단점이라 "정보 없음"의 반복이다. 반면 IT를 연속변수로 다룬 Monje 2019 메타회귀(37편)는 IT↑ → MBL↑(P=.027, R² 30.8%)를 찾았다 — 무효 결과는 데이터가 아니라 절단점이 만든다. 단 연구 수준 회귀·I² 98.6%라 부위 층화는 여전히 없다. [확인]
 > - 종합 한 줄: 토크는 투여 용량이 아니라 뼈 가용성과 압박 용량의 지표이므로 부위와 뼈 밀도로 층별 해석해야 한다. 토크를 배정한 인체 연구는 없고, 이 상태로는 임계값을 말할 수 없다. [미검증]
 
 ## Three-line Summary
@@ -110,6 +111,19 @@ Three separate reasons this null cannot be read as "high IT is safe":
 Lemos's own directional signal actually favors high IT (failure 1.1% vs 4.2%), and the authors attribute it largely to a single immediate-loading study (n=50/group). That is worth keeping — see §5.
 
 **The 2025 synthesis runs the other way — and does not resolve the conflict.** Manfredini 2025 (PRISMA-ScR scoping review, 11 human studies, 2011–2024) concludes that IT >50 Ncm is associated with more MBL, more facial recession, and more failure — the opposite bottom line to Lemos. It should not be read as overturning Lemos: it has no meta-analysis, excluded prior SRs (so never engaged Lemos), draws its headline numbers from one trial, and does not discuss post-hoc torque classification. Under §1 the two are not really in contradiction — one synthesis leans on the dense-mandibular-crest stratum where harm lives, the other averages across strata whose sign flips. Separately, Khayat 2011 is very likely one of Lemos's six constituent studies (by its print year, "Khayat 2013"); its per-timepoint data (§3) show a loading→1-year trajectory that a single pooled MBL difference cannot display.
+
+**Two more dichotomous nulls, one continuous signal (2026-12-01).** Lemos is no longer the only pooled analysis held, but the additions sort by *how torque was coded*, not by when they were published:
+
+| Synthesis | IT coding | MBL result |
+|---|---|---|
+| [[implants/isq/lemos-2020-high-insertion-torque-dental-implants-sr-ma\|Lemos 2020]] (6 studies) | ≥50 vs <50 Ncm | MD 0.15 mm (−0.14–0.44), NS |
+| [[implants/isq/roca-millan-2020-insertion-torque-marginal-bone-loss-sr-ma\|Roca-Millan 2020]] (7 studies, 3 pooled; abstract-only) | ≥50 vs <50 Ncm | NS at 3, 6, 12–15 months |
+| [[implants/isq/atieh-2021-insertion-torque-failure-complication-sr-ma\|Atieh 2021]] (9 studies, 1229 implants; abstract-only) | ≥50 vs <50 Ncm | NS; RCT failure RR 0.85 (0.07–10.52) |
+| [[implants/isq/monje-2019-relationship-between-primary-mechanical-and\|Monje 2019]] (37 studies; meta-regression) | continuous | **P=.027**, ≈0.01 mm per unit, R² 30.8% |
+
+Three dichotomous analyses that likely share constituent studies are one finding stated three times, not three findings. Each inherits all three objections above, and Atieh's own authors say the CI "cannot be interpreted with clinically meaningful benefit for using either" torque. The continuous analysis is the only one that keeps the dose information a ≥50 Ncm cut throws away — and it is the only one that sees a signal. That fits this page's reading: a dichotomy that lumps 51 Ncm in atrophic bone with 90 Ncm in a dense mandibular crest averages toward zero, while a slope across studies can still detect a gradient.
+
+Monje's signal is not a clean answer either. It is a study-level (ecological) regression with I² 98.6%, it does not define the IT unit or threshold in its Results, and it is not stratified by site, so the §1 sign flip is invisible to it as well. Its slope is small (a 30 Ncm difference ≈ 0.3 mm, derived here, not reported by the authors). Read together, the pooled evidence moves from "no signal" to "a small average signal that appears only when dose is kept" — which strengthens the case against chasing torque in dense crests without supplying a threshold. Ikar 2020 (narrative review, abstract-only) reaches the same direction qualitatively.
 
 ## Related Overviews
 
