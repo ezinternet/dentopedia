@@ -7,6 +7,22 @@ category: [digital-workflow]
 source_collection: pubmed-abstract
 ---
 
+## Three-line Summary
+
+In vitro study (3 maxillary tissue-level implant FPD models, Primescan vs TRIOS 3, n=14) evaluating IOS accuracy for multi-implant FPD scanning across span lengths and positions.
+
+Primescan achieved significantly higher 3D accuracy in the posterior 3-unit FPD scenario; FPD span situation (position + number of teeth) influenced accuracy more than IOS choice for most metrics; Primescan × posterior 3-unit combination was best.
+
+Clinical implication: shorter posterior implant spans favor Primescan; span geometry is a stronger determinant of scan accuracy than scanner brand.
+
+## 세줄요약
+
+상악 조직-레벨 임플란트 고정성 국소의치(FPD) 3모델(프라임스캔(Primescan) vs TRIOS 3, n=14) — 임플란트 FPD 경간 길이·위치별 구강내스캐너(IOS) 정확도 비교.
+
+후방 3유닛 FPD에서 프라임스캔 3D 정확도 유의 우수; 대부분의 지표에서 FPD 경간 상황이 스캐너 종류보다 정확도에 더 큰 영향; 프라임스캔 × 후방 3유닛 조합 최우수.
+
+짧은 후방 임플란트 경간은 프라임스캔 유리; 경간 형태가 스캐너 브랜드보다 강한 정확도 결정 인자.
+
 ## Why Ingested
 In-vitro study directly comparing Primescan vs TRIOS 3 for multi-implant partial-arch FPD scanning across span lengths (3-unit vs 4-unit) — fills the clinical scenario of implant-supported FPD in the posterior quadrant.
 → [[digital-workflow/primescan-clinical-performance-overview]]
