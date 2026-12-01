@@ -23,6 +23,7 @@ notes: |
   r-CAIS 1.25°·막 천공 2.5%(후방 상악), 비축방향 MBL 0.22 vs 0.10mm(P<.05).
   updated 2026-11-20: overview 2026-11-10 추가분 반영 — 생물역학 탭에 인접 치근 손상 10년
   코호트(Yi 2021: 손상 치아 90.6% 기능 유지, 관찰 전략) 블록 신설. 기존 임계값 무변화.
+  updated 2026-12-01: 하악 전방부 구강저 출혈 탭 추가 (5편: Balaguer-Martí 2015 SR, Law 2017, Sfondrini 2024, Vehmeijer 2016, Mun 2026) — 설측 천공 84% 기도위협, 응급 기도 68%, 안전각 정량값 없음.
 ---
 -->
 <!DOCTYPE html>
@@ -659,7 +660,7 @@ button { cursor: pointer; font-family: inherit; }
   var HK='_cr_h_2026_08_29_implant_placement_direction';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261120-v1';
+  const PAGE_VERSION='20261201-v1';
   var VK='implant_placement_direction_ver';
   try{
     var sv=localStorage.getItem(VK);
@@ -733,6 +734,9 @@ button { cursor: pointer; font-family: inherit; }
     </button>
     <button class="tab-btn" role="tab" aria-selected="false" onclick="switchTab(5)" data-tab="5">
       <span class="tab-risk risk-2">Δ</span> 생물역학
+    </button>
+    <button class="tab-btn" role="tab" aria-selected="false" onclick="switchTab(6)" data-tab="6">
+      <span class="tab-risk risk-4">!</span> 하악 전방부 출혈
     </button>
   </nav>
 </div>
@@ -1316,6 +1320,93 @@ button { cursor: pointer; font-family: inherit; }
   </div>
 </section>
 
+<!-- ══ TAB 6: 하악 전방부 — 구강저 출혈 ══ -->
+<section class="tab-panel" id="panel-6">
+  <div class="region-header">
+    <div class="region-eyebrow">Region 7 · Anterior Mandible — Emergency Risk</div>
+    <h2 class="region-title">하악 전방부 — 구강저 출혈 (Floor-of-Mouth Hemorrhage)</h2>
+    <div class="region-constraint">
+      <span class="constraint-badge danger" style="background:var(--danger-bg);color:var(--danger)">응급 위험</span>
+      설측 피질골 천공 → 설하동맥 (Sublingual Artery) 손상 → 기도 위협 혈종
+    </div>
+  </div>
+
+  <div class="stat-grid">
+    <div class="stat-card danger">
+      <div class="stat-label">설측 천공이 원인인 비율</div>
+      <div class="stat-value">84<span class="unit">%</span></div>
+      <div class="stat-note">Law 2017, 25증례 리뷰</div>
+    </div>
+    <div class="stat-card danger">
+      <div class="stat-label">응급 기도 확보 필요</div>
+      <div class="stat-value">68<span class="unit">%</span></div>
+      <div class="stat-note">기관내삽관 41% · 기관절개술 47%</div>
+    </div>
+    <div class="stat-card warn">
+      <div class="stat-label">최대 지연 출혈 시간</div>
+      <div class="stat-value">7<span class="unit">시간</span></div>
+      <div class="stat-note">즉시 70.6% · 술후 최대 7시간까지</div>
+    </div>
+    <div class="stat-card warn">
+      <div class="stat-label">고위험 임플란트 길이</div>
+      <div class="stat-value">≥15<span class="unit">mm</span></div>
+      <div class="stat-note">Balaguer-Martí 2015 SR, 증례보고 기반</div>
+    </div>
+  </div>
+
+  <div class="visual-section">
+    <h3>발생 패턴 &amp; 고위험 부위</h3>
+    <table class="cpdu-table" style="margin-top:8px">
+      <thead>
+        <tr><th>특성</th><th>내용</th><th>근거</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>최다 부위</strong></td><td>하악 견치부 (canine) — 협설폭이 좁고 설하선 함몰</td><td>Balaguer-Martí 2015 SR</td></tr>
+        <tr><td><strong>손상 혈관</strong></td><td>설하동맥 (sublingual artery) 직접 손상</td><td>Law 2017</td></tr>
+        <tr><td><strong>출혈 시점</strong></td><td>즉시 70.6% · 최대 7시간 지연 → <strong>술후 ≥2시간 관찰 필수</strong></td><td>Balaguer-Martí 2015</td></tr>
+        <tr><td><strong>안전 각도</strong></td><td>⚠ <strong>정량값 없음</strong> — 전 근거가 증례보고 수준</td><td>-</td></tr>
+        <tr><td><strong>가이드 수술 후도</strong></td><td>완전가이드 오스테오토미 후 임플란트 수기 삽입에서 설측 편위 국내 증례 (Mun 2026)</td><td>Mun 2026 (abstract-only)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="visual-section">
+    <h3>응급 처치 순서 (출혈 의심 시)</h3>
+    <ol style="margin:8px 0 0 1.2em;line-height:1.9;font-size:0.95rem;">
+      <li><strong>쌍수 압박 (bimanual compression)</strong> — 구강 내 + 하악하 동시 압박</li>
+      <li><strong>즉시 이송</strong> — 혈종 팽창 속도가 빠르므로 망설이지 말 것</li>
+      <li><strong>기도 확보 우선</strong> — 68%가 응급 기도 확보 필요; 이비인후과 협진</li>
+      <li>외과적 감압 72% (Sfondrini 2024 추가 경로: 치조막 절개 출혈 가능)</li>
+    </ol>
+  </div>
+
+  <div class="visual-section">
+    <h3>예방 원칙</h3>
+    <ul style="margin:8px 0 0 1.2em;line-height:1.9;font-size:0.95rem;">
+      <li>CBCT 필수 — 구강저 혈종 증례의 대부분에서 술전 3D 영상 없었음 (Law 2017: 17증례 중 1예만 CBCT)</li>
+      <li>가능하면 <strong>짧은 임플란트 (≤10mm)</strong> 선호 (견치부 특히)</li>
+      <li>완전가이드 삽입 — 오스테오토미 가이드 사용 후에도 임플란트 삽입은 가이드 사용 (Mun 2026 교훈)</li>
+      <li>술후 <strong>≥2시간 관찰</strong> (지연 출혈 최대 7시간)</li>
+    </ul>
+  </div>
+
+  <div class="paper-badge" style="margin-top:16px">
+    <span class="pi">Balaguer-Martí 2015</span>
+    <span>SR of case reports/series · 견치부 최다 · 임플란트 ≥15mm · 출혈 즉시 70.6% · 삽관 41% · 기관절개 47%</span>
+    <span class="ev">sr</span>
+  </div>
+  <div class="paper-badge">
+    <span class="pi">Law 2017</span>
+    <span>25증례 리뷰 · 설측 천공 84% · 응급 기도 68% · 외과적 처치 72% · CBCT 술전 1/17</span>
+    <span class="ev">retrospective</span>
+  </div>
+  <div class="paper-badge">
+    <span class="pi">Mun 2026</span>
+    <span>국내 증례 (abstract-only) · 심한 하악 흡수 · 완전가이드 오스테오토미 후 수기 임플란트 삽입 → 설측 편위</span>
+    <span class="ev">case-report</span>
+  </div>
+</section>
+
 <!-- ══ COMPARISON TABLE ══ -->
 <div class="compare-section">
   <div class="compare-header">
@@ -1383,6 +1474,14 @@ button { cursor: pointer; font-family: inherit; }
           <td>치조정 골소실; FDP 대합 시 Δ0.373mm</td>
           <td style="font-size:0.89rem;color:var(--ink3)">kim 2026</td>
         </tr>
+        <tr style="background:var(--danger-bg,#fee2e2)">
+          <td><div class="site-label"><div class="site-dot" style="background:var(--danger)"></div>하악 전방부 (응급)</div></td>
+          <td>설측 피질골 → 설하동맥 손상</td>
+          <td>정량 안전각 없음; 짧은 임플란트 + CBCT 필수</td>
+          <td class="mono">≥15mm 위험; ≥2시간 관찰</td>
+          <td>구강저 혈종 → 기도 위협 (응급 기도 68%)</td>
+          <td style="font-size:0.89rem;color:var(--ink3)">Law 2017 · Balaguer-Martí 2015</td>
+        </tr>
       </tbody>
     </table>
   </div>
@@ -1393,7 +1492,7 @@ button { cursor: pointer; font-family: inherit; }
 <!-- FOOTER -->
 <footer class="site-footer">
   <p>llm-wiki · 치과 임플란트 식립방향 근거 종합 · 2026-08-29</p>
-  <p style="margin-top:4px">출처: fettouh 2026 · najm 2024 · behfarnia 2025 · alqaood 2026 · jia 2025 · kim 2026 · yi 2021 (2026-11-20 추가) — 임상 결정은 개별 환자 평가와 CBCT를 병행하여 시행하십시오.</p>
+  <p style="margin-top:4px">출처: fettouh 2026 · najm 2024 · behfarnia 2025 · alqaood 2026 · jia 2025 · kim 2026 · yi 2021 · balaguer-marti 2015 · law 2017 · mun 2026 (2026-12-01 하악 전방부 출혈 탭 추가) — 임상 결정은 개별 환자 평가와 CBCT를 병행하여 시행하십시오.</p>
 </footer>
 
 <script>
