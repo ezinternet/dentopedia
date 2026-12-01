@@ -111,7 +111,7 @@ Five further papers extend this arc along three lines. On the **material-choice 
 - **디지털 캡처 3방식**(임시보철 유지 / 맞춤 scan body / 3D EPF) 등록 정확도 비교 부재 — Monaco(2016)가 초기 선례를, Li(2019)는 "왜", Azpiazu-Flores(2025)는 하나의 "어떻게"를 제시하나 상호 정량 비교는 여전히 없음.
 - **GBR+SCTG 비가산성**(Lim)은 underpowered·NS — 기전 신호이지 증명 아님; 출현윤곽 컨디셔닝과의 상호작용 미검증.
 - **재료 비교 공백은 부분 해결**: Ríos-Osorio(2025) SR+MA가 XCM 하위유형(가교/비가교) vs CTG/FGG 우열을 근거강함 수준으로 확립. 남은 공백은 이 재료 비교가 gomez-meda의 4-zone 윤곽설계·맞춤 치유지대주 프로토콜과 어떻게 상호작용하는지(예: 준임계윤곽 재현에 VCMX가 CTG를 대체할 수 있는지) — 아직 직접 검증 없음.
-- **컨디셔닝 압박의 상한 미정**: 지대주·conformer로 연조직을 *약간* 압박해 성형하는 것은 core 기법들의 공통 전제지만, 어느 정도부터 허혈·퇴축·골소실로 넘어가는지 정량한 보유 논문은 없다. Miselli 2025(증례 2건)가 "excessive tissue compression or ischemia"를 경고하나 측정하지 않았다 — 연조직 쪽 압박 역치는 경골 쪽(피질골 감압, [[overviews/implant-placement-drilling-torque-compression-overview]] Axis 7)보다도 근거가 약하다.
+- **컨디셔닝 압박의 상한 — 여전히 미정, 간접 증거만 존재**: 지대주·conformer·임시보철로 연조직을 *약간* 압박해 성형하는 것은 Wittneben 2013 동적압박술([[immediate-implant/esthetic-soft-tissue/wittneben-2013-dynamic-compression-technique-soft-tissue-conditioning]])을 비롯한 core 기법들의 공통 전제다. 간접 단서는 쌓이고 있으나 임계값을 직접 정량한 논문은 없다. ① **형태 결과**: 볼록 출현윤곽 (convex emergence profile)이 오목형보다 협측 퇴축을 유발함은 Siegenthaler 2022(12개월) → Endres 2025(3년, OR 7.3, p=0.048, [[implants/soft-tissue/endres-2025-convex-versus-concave-emergence-profile]]) → Liu 2026(5년, OR 7.1 비유의 P=0.070, [[implants/soft-tissue/liu-2026-convex-concave-emergence-profile-5year-rct]])로 확인되지만, 어느 압력·어느 형태 넘어서 연속 손상이 시작되는지는 보고하지 않는다. ② **혈류 근거**: Mikecs 2021([[periodontics/mikecs-2021-revisiting-the-vascularity-of-the]])가 자연치 치은에서 1.5 mm 볼 기구 ~20 g·30 s 압박만으로 허혈 폭 0.26–8.76 mm(남 77%·여 50%가 반응)임을 보여 주었으나 이는 자연치 치은 데이터이고, 임플란트 주위 점막을 포함하지 않는다. Pirc 2026(SR+MA, [[implants/peri-implantitis/pirc-2026-concave-convex-emergence-profiles-mucosal-ma]])는 오목형에서 임플란트 주위염(peri-implantitis, PI) 위험 감소를 메타-분석 수준으로 확립했다. ③ **동적압박술은 MBL 중립**: Furze 2016·2019 RCT([[immediate-implant/esthetic-soft-tissue/furze-2016-provisional-dynamic-compression-esthetics-rct]], [[immediate-implant/esthetic-soft-tissue/furze-2019-provisional-dynamic-compression-esthetics-3year-rct]])에서 conditioning군과 비교군 사이 1·3년 변연골소실 (marginal bone loss, MBL) 차이 없음 — 동적압박이 적절히 적용될 때는 적어도 MBL을 가속하지 않는다. ④ **임상 지표**: blanching(치은 백화)이 압박 과부하의 유일한 임상 지표로 쓰이지만(Son 2011, [[implants/soft-tissue/son-2011-gingival-recontouring-by-provisional-implant]]) 20분 이내 소실이 안전 기준이라는 주장은 비측정, 미검증. 결론: 형태·MBL 연구들은 "오목/준임계 우선"을 지지하지만, 어느 압력·시간부터 허혈이 비가역적 퇴축·골소실로 전환되는지의 임계값은 보유 논문 어디에도 없다 — 연조직 쪽 압박 역치는 경골 쪽(피질골 감압, [[overviews/implant-placement-drilling-torque-compression-overview]] Axis 7)보다도 근거가 약하다.
 - **골 우선(Le/Blašković) vs 연조직 우선(gomez-meda/rios-osorio) 전략 간 head-to-head 부재**: "골이 연조직을 이끈다" 원리와 core 3편의 "임시보철·치유지대주가 1차 성형 도구" 원리가 상호배타적인지, 상호보완적인지 직접 비교 연구 없음.
 
 ## Related Papers
@@ -138,6 +138,25 @@ Five further papers extend this arc along three lines. On the **material-choice 
 
 **Digital-capture precedent**
 - [[digital-workflow/monaco-2016-fully-digital-peri-implant-emergence]] — early (2016) two-scan STL-superimposition technique (scanbody + provisional in situ/subgingival) foreshadowing the capture problem Li (2019) quantifies and the unified conditioning-plus-registration logic Azpiazu-Flores (2025) executes
+
+**Compression ceiling — contour outcome RCTs**
+- [[implants/soft-tissue/endres-2025-convex-versus-concave-emergence-profile]] — Zürich trial 3y (Siegenthaler 2022와 동일 시험 연속): CONVEX 46.7% vs CONCAVE 13.3% 퇴축, boOR 7.3 p=0.048
+- [[implants/soft-tissue/siegenthaler-2022-convex-emergence-profile-mucosal-recession-rct]] — Zürich trial 12개월 원보고: 64.3% vs 14.3%, OR 12.69 (Endres 2025에 의해 부분 대체)
+- [[implants/soft-tissue/liu-2026-convex-concave-emergence-profile-5year-rct]] — 독립 5년 RCT: 볼록 45.5% vs 오목 15.4%, OR 7.1 P=0.070(비유의)
+- [[implants/soft-tissue/wang-2025-influence-of-emergence-profile-designs]] — 하악 구치: 점막 ≥2 mm 오목형 퇴축↓; <2 mm 무차이
+
+**Compression ceiling — dynamic conditioning RCTs**
+- [[immediate-implant/esthetic-soft-tissue/furze-2016-provisional-dynamic-compression-esthetics-rct]] — 동적압박 임시수복 1년: 심미↑, MBL 무차이
+- [[immediate-implant/esthetic-soft-tissue/furze-2019-provisional-dynamic-compression-esthetics-3year-rct]] — 같은 시험 3년: 심미 유의(modPES), MBL 무차이
+
+**Compression ceiling — vascular biology**
+- [[periodontics/mikecs-2021-revisiting-the-vascularity-of-the]] — 자연치 치은 압박 → 허혈 0.26–8.76 mm; 임플란트 점막 아님, 임계값 없음
+- [[implants/soft-tissue/mikecs-2021-microvascular-reactivity-peri-implant-mucosa-abutment]] — 지르코니아 지대주에서 반응성충혈 감쇠, 소재 의존 혈관 내성
+- [[implants/soft-tissue/son-2011-gingival-recontouring-by-provisional-implant]] — blanching "20분 이내 소실" 임상 기술, 임계값 미측정
+
+**Compression ceiling — consensus & observational signals**
+- [[implants/peri-implantitis/schwarz-2021-eao-consensus-group3-peri-implantitis-prosthetic-design]] — EAO 2021: 출현각 >30° + 볼록 → PI 위험 증가(일부 근거)
+- [[immediate-implant/esthetic-soft-tissue/schoenbaum-2013-abutment-emergence-modification-immediate-provisional]] — 기성 플레어 지대주 압박 주장, 측정값 없음
 
 **Related overviews**
 - [[overviews/immediate-implant-esthetic-soft-tissue-overview]] — broader immediate-implant esthetic/provisionalization/grafting synthesis
