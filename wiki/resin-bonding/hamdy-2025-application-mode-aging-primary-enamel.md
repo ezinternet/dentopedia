@@ -3,7 +3,7 @@ title: "Effect of Application Mode and Aging on Microtensile Bond Strength of Un
 authors: Dina Hamdy, Stefanie Amend, Susanne Lücker, Roland Frankenberger, Norbert Krämer
 year: 2025
 doi: 10.1111/ipd.13293
-source: pubmed-abstract
+source: hamdy-2025-application-mode-aging-primary-enamel.md
 source_collection: pubmed-abstract
 category: resin-bonding
 evidence_level: in-vitro
