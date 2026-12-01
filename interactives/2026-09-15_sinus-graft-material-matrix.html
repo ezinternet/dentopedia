@@ -7,7 +7,7 @@ status: done
 reviewed: 2026-10-13
 category: sinus-lift
 agenda: agenda/2026-09-14_surveillance-interactives-batch.md
-verified: 2026-09-21  # sinus-lift-lateral-2026-synthesis 2026-09-21 갱신(gai-2026 RCT 추가) — gai-2026은 테이퍼드 vs 원통형 임플란트 디자인 비교; 이 도구는 이식재(graft material) 비교 매트릭스로 임플란트 디자인 선택 scope 밖. 이식재 데이터 무변화 재확인.
+updated: 2026-12-01  # sinus-lift 오버뷰 2026-11-24 반영 — Graftless 항목에 Dongo 2018 IPD MA 수치·Fettouh 2025 RCT 추가. 유지관리 합의(Brunello 2026) 주석 추가.
 source_wiki:
   - wiki/overviews/sinus-lift-lateral-2026-synthesis.md
 ---
@@ -18,7 +18,7 @@ source_wiki:
   var HK='_cr_h_2026_09_15_sinus_graft_material_matrix';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261121-v1';
+  const PAGE_VERSION='20261201-v1';
   var VK='_cr_v_2026_09_15_sinus_graft_material_matrix';
   try{
     var sv=localStorage.getItem(VK);
@@ -215,6 +215,7 @@ td {
   <p class="eyebrow">상악동거상술 · 이식재 선택 근거</p>
   <h1>Sinus Graft Material Comparison Matrix</h1>
   <p class="subtitle">상악동 거상술 이식재 종류별 신생골 형성률(NBF), 부피 안정성, 임플란트 생존율 비교. 필터로 원하는 항목을 선택.</p>
+  <p style="font-size:0.85rem;color:#6b7280;margin:2px 0 10px;line-height:1.5">🔧 <b>유지관리 합의 (Brunello 2026, 116명)</b>: 연 1회 치주낭 측정(85.4%)·구내 방사선(78.5%) 합의; 정기 CBCT는 합의 불성립.</p>
   <div class="sources">
     <span class="src-chip"><strong>Thomas 2026</strong> SR (n=18 studies, PRISMA)</span>
     <span class="src-chip"><strong>Alkandari 2025</strong> SR+MA (BCP vs DBBM, 10 RCTs)</span>
@@ -303,8 +304,8 @@ const DATA = [
     name:'Graftless (bioabsorbable screws)', type:'Graftless — 생분해 나사 공간 유지',
     nbf:37.3, volStab:null, residual:'없음 (이식재 無)', survival:95,
     survTag:'high', survLabel:'>95%',
-    note:'NBF=xenograft(NS, p=0.324). 골높이 8.43 vs 12.07mm(p<0.001). 입자 zero. RBH≤4mm에서 검증.',
-    src:'ElSholkamy 2026 RCT'
+    note:'IPD MA(Dongo 2018, 11편/660개): 생존 97.5%·5yr 93.1%·골획득 5.7mm·천공 20%. NBF xenograft와 동등(NS, Elsholkamy 2026). 골높이 8.43 vs 12.07mm(p<0.001, Elsholkamy 2026). RBH 4–6mm: TSFE와 ISQ 동등(80.9 vs 80.2), 측방 합병증↑(Fettouh 2025). >13mm 임플란트 보호적(HR 0.64).',
+    src:'Dongo 2018 IPD MA · ElSholkamy 2026 RCT · Fettouh 2025 RCT'
   },
 ];
 
