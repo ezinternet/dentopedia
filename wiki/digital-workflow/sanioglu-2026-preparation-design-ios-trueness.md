@@ -6,7 +6,7 @@ date: 2026-09-03
 doi: "10.1111/jerd.70263"
 source: sanioglu-2026-preparation-design-ios-trueness.md
 category: [digital-workflow]
-confidence: in-vitro
+evidence_level: in-vitro
 source_collection: pubmed-abstract
 tags: [intraoral-scanner, ios, preparation-design, accuracy, trueness, precision, primescan, trios-5, crown-preparation, veneer, anterior, posterior, rms]
 ---
