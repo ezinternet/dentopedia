@@ -6,7 +6,7 @@ date: 2023-11-01
 doi: "10.1016/j.jdent.2023.104717"
 source: nuytens-2023-reverse-scanbody-workflow-ios-accuracy.md
 category: [digital-workflow]
-confidence: in-vitro
+evidence_level: in-vitro
 source_collection: pubmed-abstract
 tags: [intraoral-scanner, ios, primescan, trios-3, trios-5, medit-i700, reverse-scanbody, full-arch, implant, trueness, precision, desktop-scanner, clinical-threshold]
 relations:
@@ -18,6 +18,14 @@ relations:
 
 ## Three-line Summary
 In vitro study (complete-arch implant prosthesis, reverse scanbody, 4 IOS + E4 desktop, n=20 each): TRIOS 5 (84.6 µm) was the only IOS to meet clinically acceptable thresholds; Primescan v5.2 (106.4 µm) did not; desktop E4 RED (65.4 µm) best overall. The reverse scanbody workflow with IOS remains clinically suboptimal except with TRIOS 5.
+
+## 세줄요약
+
+In vitro 연구(전악 임플란트 지지 보철, 역방향 스캔바디(Reverse Scanbody), 4개 구강내스캐너(IOS) + E4 데스크탑, 각 n=20): TRIOS 5(84.6 µm)만 임상 허용 기준 달성; 프라임스캔(Primescan) v5.2(106.4 µm) 미달; 데스크탑 E4 RED(65.4 µm) 최우수.
+
+역방향 스캔바디 워크플로우에서 IOS는 TRIOS 5 제외 임상 기준 미달 — 임상적으로 수용 가능한 IOS는 현재 TRIOS 5만.
+
+전악 임플란트 보철에서 역방향 스캔바디 + 프라임스캔 조합은 사용하지 않는 것을 권장; 데스크탑 스캔이 여전히 정확도 기준.
 
 ## 한줄요약
 인비트로(전악 임플란트 역방향 스캔바디, 4 IOS + 데스크탑, n=20): TRIOS 5만 임상 허용 기준 충족(84.6 µm); 프라임스캔 v5.2 미달(106.4 µm); 데스크탑 E4 RED 최우수(65.4 µm).
