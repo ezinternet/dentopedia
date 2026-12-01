@@ -12,6 +12,8 @@ tags: [hybrid-funnel-technique, HFT, osteocompaction, marginal-bone-loss, MBL, o
 relations:
   - type: extends
     target: tomar-2026-osseodensification-conventional-drilling-umbrella
+  - type: extends
+    target: canullo-2022-hybrid-funnel-technique-a-novel
 ---
 
 ## Three-line Summary
@@ -60,6 +62,7 @@ Prospective non-randomized CCT; multicenter (Rome, Genova, Foggia, Bern); n=87 i
 Insertion torque: not independently associated with MBL in multivariate analysis.
 
 ## Related Papers
+- [[implants/canullo-2022-hybrid-funnel-technique-a-novel]] — 2022 pilot (7 patients, 10 implants, 1-year MBL 0.17 mm, no control) that this 3-year controlled trial extends
 
 - [[implants/osseodensification/tomar-2026-osseodensification-conventional-drilling-umbrella]] — OD (Versah) umbrella review; same bone-preservation osteotomy principle
 - [[implants/osseodensification/marzorati-2026-osseodensification-standard-osteotomy-torque-isq-sr-ma]] — OD SR+MA for ISQ/IT
