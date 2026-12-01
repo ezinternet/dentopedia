@@ -7,6 +7,22 @@ category: [digital-workflow]
 source_collection: pubmed-abstract
 ---
 
+## Three-line Summary
+
+In vitro study (4 maxillary arch models, 7 IOS, virtual-fit method, n=12 scans each) comparing complete-arch digital impression accuracy including newer scanners (EmeraldS, Helios600, Mediti700).
+
+Primescan ranked 2nd for marginal gap trueness (42 µm, same subset as Mediti700); EmeraldS best overall; Helios600 worst (118 µm); increasing cement space selectively improved lower-accuracy scanners (Lumina, Aoralscan3) but not Primescan.
+
+IOS rankings are metric-dependent — Primescan excels in trueness but ranks 2nd-tier for precision (MAE); optimal cement space selection can partially compensate for scanner accuracy gaps.
+
+## 세줄요약
+
+타이포돈트 상악 완전궁 4모델(7개 구강내스캐너(IOS), 가상적합(Virtual-fit) 방법, n=12) — EmeraldS·Helios600·Mediti700 등 신형 스캐너 포함 비교.
+
+프라임스캔(Primescan) 변연 간격(Marginal Gap) 진도성 2위(42 µm, Mediti700과 동등), EmeraldS 1위; Helios600 최하위(118 µm); 시멘트 공간 확대는 하위 스캐너만 개선.
+
+지표(Metric) 의존성 주의 — 프라임스캔은 trueness 우수, 정밀도(MAE)는 2그룹; 시멘트 공간 설계로 스캐너 정확도 차이 일부 보정 가능.
+
 ## Why Ingested
 7개 IOS 가상적합(virtual-fit) 방법으로 완전궁 정확도 직접 비교 — 프라임스캔 변연 간격 42 µm 2위 확인.
 → [[digital-workflow/primescan-clinical-performance-overview]]
