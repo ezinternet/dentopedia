@@ -6,7 +6,7 @@ date: 2023-07-24
 doi: "10.1186/s12903-023-03233-2"
 source: park-2023-primescan-inlay-preparation-accuracy.md
 category: [inlay]
-confidence: in-vitro
+evidence_level: in-vitro
 source_collection: pubmed-abstract
 tags: [intraoral-scanner, ios, primescan, inlay, preparation-design, cavity-depth, proximal-width, trueness, precision, cad-cam, preparation-geometry]
 relations:
@@ -18,6 +18,14 @@ relations:
 
 ## Three-line Summary
 In vitro study (4 inlay prep designs, 2 depths × 2 widths, Primescan AC, n=10): wide-deep preparation (2 mm depth × 2.5 mm proximal width) achieved the best trueness; narrow-shallow (1 mm × 1.5 mm) the worst trueness but best precision. Trueness was independently affected by both depth and width; precision was affected only by depth. Paradox: best trueness (wide-deep) ≠ best precision (narrow-shallow).
+
+## 세줄요약
+
+In vitro 연구(인레이 준비 4가지 디자인, 깊이 2단계 × 폭 2단계, 프라임스캔 AC(Primescan AC), n=10): 넓고-깊은 준비(깊이 2 mm × 폭 2.5 mm)가 최우수 진도성(Trueness); 좁고-얕은 준비(1 mm × 1.5 mm)가 최악 진도성·최우수 정밀도(Precision).
+
+진도성은 깊이·폭 양쪽에 독립적으로 영향받음; 정밀도는 깊이만 영향 — 역설: 최우수 진도성(넓고-깊음) ≠ 최우수 정밀도(좁고-얕음).
+
+임상 함의: 더 깊고 넓은 인레이 준비가 프라임스캔 정확도(진도성) 향상; 최소 삭제량으로 진도성·정밀도 동시 최적화는 불가능.
 
 ## 한줄요약
 인공치 인레이 4형태(2깊이×2폭, 프라임스캔 AC, n=10): 넓고-깊은 준비 trueness 최우수; 좁고-얕은 최악 trueness 단 최우수 precision; trueness는 폭·깊이 모두 영향, precision은 깊이만.
