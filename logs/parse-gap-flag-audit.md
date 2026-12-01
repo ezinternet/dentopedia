@@ -1,9 +1,9 @@
-# Parse Gap Flag Audit — 2026-11-28
+# Parse Gap Flag Audit — 2026-12-01
 
-- total sources: 4311
+- total sources: 4346
 - pending flags (WARN ≥30d): 0
 - pending flags (INFO <30d): 0
-- abstract-only: 287 (high-evidence: 23)
+- abstract-only: 305 (high-evidence: 23)
 
 ## Abstract-Only 고근거
 
