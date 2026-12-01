@@ -9,6 +9,22 @@ pdf_filename: N/A
 source_collection: pubmed-abstract
 ---
 
+## Three-line Summary
+
+In vitro study (9 crown preparation designs, Primescan vs TRIOS 5, n=5 scans each) systematically comparing preparation geometry effects on IOS trueness across a comprehensive range of single-tooth designs.
+
+Preparation design was the dominant trueness factor (p<0.001; RMS range 24.7–62.3 µm); scanner type alone was not significant (p=0.056); significant scanner × design interaction indicates optimal scanner varies by preparation type.
+
+No universally superior scanner across all preparation types; anterior palatal veneers are the worst-performing combination for Primescan; confocal (TRIOS 5) outperforms active triangulation (Primescan) for complex multi-surface preparations.
+
+## 세줄요약
+
+단일치 크라운 준비 9가지 디자인(프라임스캔(Primescan) vs TRIOS 5, 조합당 n=5) — 삭제 형태(Preparation Design)가 구강내스캐너(IOS) 진도성(Trueness)에 미치는 영향 체계적 비교.
+
+삭제 형태가 지배적 진도성 결정 인자(p<0.001; RMS 24.7–62.3 µm); 스캐너 종류 단독 효과 무의미(p=0.056); 스캐너 × 디자인 상호작용 유의(p<0.001) — 준비 형태별 최적 스캐너 다름.
+
+준비 형태를 가로지르는 보편적 우위 스캐너 없음; 전방 구개측 비니어는 프라임스캔 최악 조합; 복잡 다면 준비에서는 공초점(TRIOS 5) 우위.
+
 ## Why Ingested
 지대치 삭제 형태(preparation design)가 IOS 정확도에 미치는 영향을 9가지 준비 디자인으로 체계화한 연구 — [[digital-workflow/revilla-leon-2025-tooth-preparation-factors-ios-accuracy-sr]] SR을 개별 디자인별 수치로 보완하며, 프라임스캔의 삭제 형태 의존성을 임상 결정에 직접 연결한다.
 
