@@ -9,6 +9,22 @@ pdf_filename: N/A
 source_collection: pubmed-abstract
 ---
 
+## Three-line Summary
+
+In vivo clinical study (10 volunteers, Primescan vs TRIOS 4, 4 illuminance levels matched to scanner-specific color temperatures) examining the effect of ambient lighting on IOS scanning accuracy and digital shade matching.
+
+Primescan optimal at 2500 lx/4100 K (dental operatory light); TRIOS 4 optimal at 1000 lx/5500 K; both scanners significantly affected by ambient light (p<0.05); Primescan more robust to darkness for shade matching.
+
+Scanner-specific optimal lighting conditions differ — matching operatory lighting to the specific IOS in use is a simple, evidence-based intervention to maximise accuracy.
+
+## 세줄요약
+
+임상연구(10명, 프라임스캔(Primescan) vs TRIOS 4, 스캐너별 색온도 대응 조도 4조건) — 주변 조도(Ambient Lighting)가 구강내스캐너(IOS) 진도성 및 디지털 쉐이드 매칭(Shade Matching)에 미치는 영향.
+
+프라임스캔 최적 조도: 2500 lx/4100 K(치과 조명); TRIOS 4 최적: 1000 lx/5500 K; 두 스캐너 모두 주변 조도 영향 유의(p<0.05); 프라임스캔은 무조명 환경에서 더 견고.
+
+스캐너별 최적 조명 조건이 다름 — 사용 중인 IOS에 맞는 진료실 조명 설정이 간단하고 근거 있는 정확도 개선책.
+
 ## Why Ingested
 유일한 조명 조건별 Primescan 임상 성능 연구 — 프라임스캔이 치과 진료실 조명(2500 lx)에서 최적으로 작동함을 실증하여 [[digital-workflow/digital-workflow.md]] 현장 운용 가이드에 직접 임상 팁을 제공한다.
 
