@@ -4,7 +4,7 @@ title: "상아질 지각과민(DH) 치료 의사결정 계산기"
 type: interactive
 date: 2026-06-07
 status: draft
-verified: 2026-07-21
+updated: 2026-12-01  # DH overview 2026-11-24 반영 — Gormley 2026 NMA(SnF₂·arginine 1차, 높은 확실성) 추가; CPP-ACP 1차→대안 하향; SnF₂/arginine 항목 base 점수 상향.
 category: prevention-maintenance
 agenda: agenda/2026-06-07_dh-irrigation-interactives.md
 source_wiki:
@@ -82,7 +82,7 @@ notes: |
   var HK='_cr_h_2026_06_07_dh_treatment_decision_calcula';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261121-v1';
+  const PAGE_VERSION='20261201-v1';
   var VK='_cr_v_2026_06_07_dh_treatment_decision_calcula';
   try{
     var sv=localStorage.getItem(VK);
@@ -179,9 +179,9 @@ const OPTS = [
     cite:"joshi-2013 SEM: 표면 mineral-like 층으로 세관 폐쇄(대조 대비 ↑)",
     note:"생체적합 tubule occlusion. 임상 RCT는 치약 형태가 주근거." },
   { name:"CPP-ACP (Tooth Mousse) — 브러싱+야간 도포", env:"home", axis:"occ",
-    base:66, durLong:12, durShort:6, ev:"RCT",
-    cite:"ayan-2025 6-arm RCT(n=150, 8주): 5종 가정용 탈감작제 head-to-head 중 CPP-ACP 최고 — 8주 변화 DHEQ-15 56.68±17.87·VAS 6.52±1.48·SSS 2.32±0.56, 순위 CPP-ACP>arginine≈KNO3>NovaMin≈propolis>불소대조 · 단 correa-2025 SR+MA(≥6mo): CPP-ACP 장기(≥6mo) 유의효과 없음",
-    note:"at-home 1차 최선(ayan-2025 8주). 단 장기(≥6mo)효과 미입증(correa-2025) — 지속 사용·재평가 필요." },
+    base:60, durLong:8, durShort:6, ev:"RCT",
+    cite:"ayan-2025 6-arm RCT(n=150, 8주): 5종 head-to-head 중 최고(DHEQ-15 Δ56.68·VAS Δ6.52) — 단, 25명/군 단일 RCT. NMA(Gormley 2026, 93 RCT): CPP-ACP 추정치 초록 미기재; correa-2025 SR+MA(≥6mo): CPP-ACP 장기효과 없음",
+    note:"⚠ 2026-11 NMA 보정: 1차 추천은 SnF₂·arginine(NMA 근거). CPP-ACP는 단일 RCT에서 유효한 대안 — 환자 선호·구입성 고려 시 선택 가능. 장기효과 미입증(correa-2025)." },
   { name:"Bioactive glass(NovaMin/CSP) 치약", env:"home", axis:"occ",
     base:60, durLong:14, durShort:6, ev:"RCT",
     cite:"creeth-2026 RCT(n=215): 5% CSPS/NovaMin이 표준 NaF-실리카 대비 Schiff·Yeaple 모든 시점 우월(군간 p<0.001), 3일 onset·8주까지 증가(DHEQ 군간 NS) · ayan-2025: 5종 중 대조 우월(중위권) · defreitas-2021 SR(15 RCT): 저농도 2.5–7.5% 효과 · joshi-2013: 기전",
@@ -190,10 +190,10 @@ const OPTS = [
     base:56, durLong:12, durShort:4, ev:"RCT",
     cite:"ayan-2025 RCT(8주): KNO3가 표준 불소치약 대비 우월(순위 arginine≈KNO3) · martins-2022 scoping: 포타슘이 최다 활성성분(19%) — 신경 탈민감 기전",
     note:"신경 탈민감 축. 증발·촉각 자극에 흔히 사용." },
-  { name:"불화주석(SnF₂) / Arginine 치약", env:"home", axis:"occ",
-    base:54, durLong:10, durShort:6, ev:"RCT",
-    cite:"qiu-2026 RCT×2(n=104,113): 무수 0.454% SnF₂가 표준 불소치약 대비 Schiff·촉각역치·LMS 통증 4영역 Day28·56 우월(Study1 Day56 Schiff Δ−2.25 vs −0.31, 촉각 Δ+60.07 vs +2.70 g), ADA ≥20% 임상유의차 Day28 도달 · ayan-2025: arginine도 대조 우월(상위권)",
-    note:"at-home occlusion. SnF₂ 4주 내 임상유의 도달(qiu-2026)." }
+  { name:"불화주석(SnF₂) / Arginine 치약 ★ NMA 1위", env:"home", axis:"occ",
+    base:70, durLong:12, durShort:6, ev:"SR+MA·RCT",
+    cite:"Gormley 2026 NMA(93 RCT, 9,548명, 2주): SnF₂ Schiff −0.85(높은 확실성)·Yeaple +14.87g(중등도), arginine −0.78·+9.78g(낮은 확실성) vs 벤치마크 불소치약 — 초록만 확보. qiu-2026 RCT×2(n=104,113): SnF₂ Day28 임상유의 도달.",
+    note:"at-home 1차 (NMA 근거 — Gormley 2026). SnF₂·arginine 선택은 환자 선호·내약성·구입성." }
 ];
 
 const state = { env:"both", dur:"long", pulp:"no", stim:"thermal" };
