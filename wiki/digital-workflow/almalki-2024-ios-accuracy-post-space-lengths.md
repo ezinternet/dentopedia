@@ -6,7 +6,7 @@ date: 2024-04-01
 doi: "10.1111/jerd.13159"
 source: almalki-2024-ios-accuracy-post-space-lengths.md
 category: [digital-workflow]
-confidence: in-vitro
+evidence_level: in-vitro
 source_collection: pubmed-abstract
 tags: [intraoral-scanner, ios, primescan, post-space, post-and-core, accuracy, trueness, post-length, endodontically-treated-tooth, pvs-impression, digital-impression, chairside]
 relations:
