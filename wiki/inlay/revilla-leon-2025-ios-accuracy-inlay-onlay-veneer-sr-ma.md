@@ -6,7 +6,7 @@ date: 2025-03-01
 doi: "10.1111/jerd.13361"
 source: revilla-leon-2025-ios-accuracy-inlay-onlay-veneer-sr-ma.md
 category: [inlay]
-confidence: sr+ma
+evidence_level: sr+ma
 source_collection: pubmed-abstract
 tags: [intraoral-scanner, ios, inlay, onlay, veneer, accuracy, trueness, precision, primescan, trios-3, omnicam, digital-impression, systematic-review, meta-analysis, marginal-discrepancy, internal-discrepancy]
 relations:
