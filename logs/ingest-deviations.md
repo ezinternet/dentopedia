@@ -1383,3 +1383,22 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-11-30 | miselli-2025-implant-supracrestal-complex-conditioning-through | qmd-unavailable | cloud container, grep fallback for wikilinks |
 | 2026-11-30 | canullo-2022-hybrid-funnel-technique-a-novel | qmd-unavailable | cloud container, grep fallback for wikilinks |
 | 2026-11-30 | monje-2019-relationship-between-primary-mechanical-and | qmd-unavailable | cloud container, grep fallback for wikilinks |
+| 2026-12-01 | canullo-2023-abutment-geometry-peri-implant-connective-tissue | abstract-only | no PMC; built from PubMed abstract |
+| 2026-12-01 | canullo-2023-abutment-geometry-peri-implant-connective-tissue | qmd-unavailable | qmd not installed; grep/ls wikilink lookup |
+| 2026-12-01 | schoenbaum-2013-abutment-emergence-modification-immediate-provisional | abstract-only | PubMed abstract only, no PMC text |
+| 2026-12-01 | schoenbaum-2013-abutment-emergence-modification-immediate-provisional | qmd-unavailable | qmd not installed in cloud checkout; wikilinks verified via ls/grep |
+| 2026-12-01 | schwarz-2021-eao-consensus-group3-peri-implantitis-prosthetic-design | abstract-only | PubMed abstract only; no PMC text |
+| 2026-12-01 | schwarz-2021-eao-consensus-group3-peri-implantitis-prosthetic-design | qmd-unavailable | qmd not installed; grep/ls used for wikilink lookup |
+| 2026-12-01 | liu-2026-convex-concave-emergence-profile-5year-rct | qmd-unavailable | qmd not installed; wikilinks verified by ls |
+| 2026-12-01 | liu-2026-convex-concave-emergence-profile-5year-rct | abstract-only | no PMC full text; abstract-only ingest |
+| 2026-12-01 | son-2011-gingival-recontouring-by-provisional-implant | qmd-unavailable | qmd not installed; used grep/ls for wikilinks |
+| 2026-12-01 | wang-2025-influence-of-emergence-profile-designs | empty-pmc-text | PMC text has empty body (abstract only; Chinese article) -> pubmed-text, full_text false |
+| 2026-12-01 | wang-2025-influence-of-emergence-profile-designs | qmd-unavailable | qmd not installed; wikilinks resolved by ls/grep |
+| 2026-12-01 | mikecs-2021-microvascular-reactivity-peri-implant-mucosa-abutment | abstract-only | PubMed abstract only, no PMC text |
+| 2026-12-01 | mikecs-2021-microvascular-reactivity-peri-implant-mucosa-abutment | qmd-unavailable | qmd not installed; grep/ls used for wikilinks |
+| 2026-12-01 | endres-2025-convex-versus-concave-emergence-profile | qmd-unavailable | qmd not installed; used grep/ls for wikilink lookup |
+| 2026-12-01 | endres-2025-convex-versus-concave-emergence-profile | source-data-issue | paper internal inconsistencies: abstract 42 re-examined vs Results 43 remained; text p=0.003 vs Table 1 p=0.030 for 1-year OR 13.3; no briefing numbers used |
+| 2026-12-01 | furze-2016-provisional-dynamic-compression-esthetics-rct | abstract-only | PubMed abstract only, no PMC text |
+| 2026-12-01 | furze-2019-provisional-dynamic-compression-esthetics-3year-rct | abstract-only | PubMed abstract only, no PMC text |
+| 2026-12-01 | furze-2016-provisional-dynamic-compression-esthetics-rct | qmd-unavailable | qmd not installed; used grep/ls |
+| 2026-12-01 | mikecs-2021-revisiting-the-vascularity-of-the | qmd-unavailable | qmd not installed in cloud checkout; used ls/grep for wikilink lookup |
