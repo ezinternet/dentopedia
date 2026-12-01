@@ -6,7 +6,7 @@ date: 2023-12-18
 doi: "10.11607/ijp.8113"
 source: cordaro-2023-full-arch-ios-scan-strategy.md
 category: [digital-workflow]
-confidence: prospective
+evidence_level: prospective
 source_collection: pubmed-abstract
 tags: [intraoral-scanner, ios, primescan, trios, full-arch, scan-strategy, operator, rms, clinical-study, dentate]
 relations:
@@ -18,6 +18,14 @@ relations:
 
 ## Three-line Summary
 Clinical pilot study (1 dentate maxilla patient, 5 operators, 40 total scans, Primescan vs 3Shape TRIOS): neither scan strategy nor IOS device nor operator significantly affected full-arch accuracy (RMS Primescan 84.7 µm vs TRIOS 79.6 µm, NS). Only scan time differed significantly between devices and strategies. The first clinical (non-bench) evidence that strategy flexibility is permissible.
+
+## 세줄요약
+
+임상 파일럿(유치악 상악 환자 1명, 오퍼레이터 5명, 총 스캔 40개, 프라임스캔(Primescan) vs TRIOS 3): 스캔 전략·IOS 기종·오퍼레이터 모두 전악 정확도에 유의한 영향 없음(평균제곱근편차(RMS) 프라임스캔 84.7 µm vs TRIOS 79.6 µm, NS).
+
+스캔 시간만 기종과 전략 간 유의차 — IOS 기종과 전략 선택은 임상 편의에 맞게 유연하게 적용 가능.
+
+스캔 전략 유연성이 임상(비-벤치) 환경에서도 허용됨을 보여주는 첫 번째 임상 근거.
 
 ## 한줄요약
 임상 파일럿(1환자 상악, 5오퍼레이터, 40스캔): 스캔 전략·IOS 기종·오퍼레이터가 전악 정확도에 영향 없음(RMS Primescan 84.7 vs TRIOS 79.6 µm); 스캔 시간만 유의차.
