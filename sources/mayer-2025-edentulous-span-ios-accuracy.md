@@ -7,6 +7,22 @@ category: [digital-workflow]
 source_collection: pubmed-abstract
 ---
 
+## Three-line Summary
+
+In vitro study (12 edentulous span scenarios, Primescan vs TRIOS 3, n=240 total scans) systematically quantifying the effect of edentulous span length on complete-arch IOS accuracy.
+
+TRIOS 3 showed lower overall RMS (0.296 mm vs Primescan 0.338 mm, significant in 9/12 scenarios); Primescan span-length sensitivity markedly higher (R²=0.892 vs R²=0.674 for TRIOS 3); both maintained high precision.
+
+For large edentulous spans, TRIOS-class confocal technology is preferable over Primescan; active triangulation (Primescan) is more vulnerable to missing occlusal reference as span length increases.
+
+## 세줄요약
+
+무치악 경간 12단계(프라임스캔(Primescan) vs TRIOS 3, 총 n=240 스캔) — 경간 길이가 완전궁 구강내스캐너(IOS) 정확도에 미치는 영향 체계적 정량화.
+
+TRIOS 3 전체 평균제곱근편차(RMS) 더 낮음(0.296 vs 프라임스캔 0.338 mm, 12단계 중 9단계 유의); 프라임스캔 경간 길이 의존성 현저히 강함(R²=0.892 vs 0.674); 양쪽 모두 정밀도는 높음.
+
+큰 무치악 경간에서는 공초점 방식(TRIOS)이 프라임스캔보다 유리; 능동 삼각측량 방식(프라임스캔)은 교합 기준 소실에 더 취약.
+
 ## Why Ingested
 무치악 경간 길이와 IOS 정확도 관계 — 프라임스캔이 TRIOS 3보다 경간 길이에 더 민감함을 처음 정량화.
 → [[digital-workflow/primescan-clinical-performance-overview]]
