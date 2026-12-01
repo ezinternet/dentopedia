@@ -9,6 +9,22 @@ pdf_filename: N/A
 source_collection: pubmed-abstract
 ---
 
+## Three-line Summary
+
+In vitro µ-CT-based feasibility study (20 extracted mandibular premolars, Primescan vs TRIOS 4, 2 depths: 10/12 mm, 2 diameters: ISO 090/110) validating IOS accuracy for post space digitisation.
+
+Primescan achieved significantly higher trueness and precision than TRIOS 4 (p<0.001); increasing depth from 10 to 12 mm worsened accuracy for both scanners (p<0.001); preparation diameter had no significant effect on trueness.
+
+Primescan is feasible for post space scanning up to 12 mm; depth is the primary limiting factor (not diameter); µ-CT reference reveals limitations not visible with conventional lab scanner comparisons.
+
+## 세줄요약
+
+발거 하악 소구치 20개 µ-CT 기준 타당성 연구(프라임스캔(Primescan) vs TRIOS 4, 깊이 10/12 mm, 직경 ISO 090/110) — 포스트 준비 공간(Post Space) 구강내스캐너(IOS) 디지털화 정확도 검증.
+
+프라임스캔 진도성(Trueness)·정밀도(Precision) 모두 TRIOS 4 대비 유의 우수(p<0.001); 10 → 12 mm 깊이 증가 시 양쪽 스캐너 모두 정확도 유의 감소(p<0.001); 직경 영향 없음.
+
+프라임스캔 12 mm 이하 포스트 준비 스캔 가능성 확인; 깊이가 1차 제한 인자(직경 아님); µ-CT 기준이 종래 실험실 스캐너 비교에서 보이지 않는 한계 드러냄.
+
 ## Why Ingested
 Primescan이 포스트 준비 공간(post preparation)을 디지털로 취득할 수 있는지 처음 타당성을 검증한 연구 — [[post-and-core/]] 카테고리와 [[digital-workflow/]] 모두에 연결되는 새 임상 시나리오이며, 기존 단순 왕관 준비 정확도 근거를 근관 치료 후 치아로 확장한다.
 
