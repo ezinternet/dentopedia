@@ -9,6 +9,22 @@ pdf_filename: N/A
 source_collection: pubmed-abstract
 ---
 
+## Three-line Summary
+
+Clinical study (10 participants, 6 IOS: Primescan, Primescan 2, TRIOS 5, Medit i900, Emerald S, Aoralscan 3) comparing complete-arch trueness and precision in vivo, with conventional polyether impression as reference.
+
+Primescan achieved the best complete-arch trueness (41 µm) and no significant difference from Primescan 2 or Medit i900; EmeraldS was significantly worse (96 µm); conventional impression precision (21 µm) exceeded all IOS.
+
+First clinical head-to-head evidence confirming Primescan's leading complete-arch performance and establishing Primescan 2 equivalence; conventional impressions remain superior in precision despite IOS trueness advantages.
+
+## 세줄요약
+
+임상연구(참가자 10명, 6종 구강내스캐너(IOS): 프라임스캔(Primescan), 프라임스캔 2, TRIOS 5, Medit i900, Emerald S, Aoralscan 3) — 전악 진도성(Trueness)·정밀도(Precision) in vivo 비교, 폴리에테르 인상 기준.
+
+프라임스캔 전악 진도성 최우수(41 µm); 프라임스캔 2·Medit i900과 차이 없음; EmeraldS 유의 열세(96 µm); 전통 인상 정밀도(21 µm)는 모든 IOS 초과.
+
+프라임스캔 임상 선두 성능 최초 in vivo 직접 근거, 프라임스캔 2 동등성 확인; 정밀도는 전통 인상이 여전히 우위.
+
 ## Why Ingested
 유일한 환자 대상(in vivo) 임상연구로 Primescan의 전악 임상 정확도를 직접 측정 — 기존 위키의 모든 Primescan 비교 근거가 in vitro임을 보완하며 [[digital-workflow/singh-2025-intraoral-scanners-accuracy-umbrella-review]] SR에 임상 근거를 추가한다. 또한 차세대 **Primescan 2**가 처음 등장하는 비교 연구다.
 
