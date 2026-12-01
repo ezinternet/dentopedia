@@ -6,7 +6,7 @@ date: 2024-09-03
 doi: "10.1186/s12903-024-04794-6"
 source: kwon-2024-adjacent-material-primescan-accuracy.md
 category: [inlay]
-confidence: in-vitro
+evidence_level: in-vitro
 source_collection: pubmed-abstract
 tags: [intraoral-scanner, ios, primescan, omnicam, bluecam, cerec, inlay, adjacent-material, zirconia, gold, resin, trueness, precision, cad-cam]
 relations:
@@ -18,6 +18,14 @@ relations:
 
 ## Three-line Summary
 In vitro study (3 adjacent materials × 3 CEREC scanners, n=10): zirconia adjacent crowns produced the worst trueness; gold the best; resin was intermediate. Among CEREC scanners, Primescan achieved the best precision; Bluecam (with powder) achieved comparable trueness to Primescan. Adjacent material and scanner type both independently and significantly affected accuracy.
+
+## 세줄요약
+
+In vitro 연구(인접 수복재 3종 × CEREC 스캐너 3종, n=10): 지르코니아(Zirconia) 인접 크라운 → 최저 진도성(Trueness); 금(Gold) 인접 → 최우수; 레진 중간.
+
+CEREC 스캐너 중 프라임스캔(Primescan)이 정밀도(Precision) 최우수; 분말 처리 블루캠(Bluecam)은 프라임스캔과 동등한 진도성 달성.
+
+인접 치아 수복재 종류와 스캐너 종류 모두 독립적으로 정확도에 유의한 영향 — 지르코니아 인접 시 임상 주의 필요.
 
 ## 한줄요약
 인공치 인레이(인접재 3종 × CEREC 3종, n=10): 지르코니아 인접 → trueness 최악; 금 인접 → 최우수; 프라임스캔 CEREC 3종 중 precision 최우수; Bluecam(파우더) ≈ 프라임스캔 trueness.
