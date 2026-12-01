@@ -3,7 +3,7 @@ title: "The Selective Enamel Etch Technique."
 authors: Mark A Koup, Markus B Blatz
 year: 2024
 doi: unknown
-source: pubmed-abstract
+source: koup-2024-selective-enamel-etch-technique.md
 source_collection: pubmed-abstract
 category: resin-bonding
 evidence_level: narrative-review
