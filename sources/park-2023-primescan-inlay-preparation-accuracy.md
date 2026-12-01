@@ -7,6 +7,22 @@ category: [inlay]
 source_collection: pubmed-abstract
 ---
 
+## Three-line Summary
+
+In vitro study (4 inlay preparation designs: 2 depths × 2 widths, Primescan AC, n=10) evaluating the independent effects of preparation depth and width on IOS scanning accuracy.
+
+Wide-deep preparation (2 mm × 2.5 mm) produced best trueness; narrow-shallow worst trueness but best precision; both depth and width independently affected trueness (p<0.05); only depth affected precision.
+
+Clinically, deeper and wider inlay preparations improve Primescan accuracy; trueness and precision respond to different geometric variables and cannot be simultaneously optimised with minimal preparation.
+
+## 세줄요약
+
+인공치 인레이 준비 4가지 디자인(깊이 2단계 × 폭 2단계, 프라임스캔 AC(Primescan AC), n=10) — 삭제 깊이·폭이 구강내스캐너(IOS) 정확도에 미치는 독립적 영향 평가.
+
+넓고-깊은 준비(2 mm × 2.5 mm) 진도성(Trueness) 최우수; 좁고-얕은 준비 최악 진도성·최우수 정밀도(Precision); 깊이·폭 모두 진도성에 독립 영향(p<0.05); 정밀도는 깊이만 영향.
+
+임상적으로 더 깊고 넓은 인레이 준비가 프라임스캔 정확도 향상; 진도성과 정밀도는 서로 다른 기하학적 변수에 반응하여 최소 삭제량으로 동시 최적화 불가.
+
 ## Why Ingested
 프라임스캔 AC 인레이 준비 형태(깊이·폭) 4가지 → trueness·precision 정량화; 임상 준비 가이드라인 근거.
 → [[inlay/revilla-leon-2025-ios-accuracy-inlay-onlay-veneer-sr-ma]]
