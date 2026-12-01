@@ -6,7 +6,7 @@ date: 2026-01-07
 doi: "10.1016/j.prosdent.2025.12.016"
 source: ender-2026-complete-arch-accuracy-six-ios.md
 category: [digital-workflow]
-confidence: prospective
+evidence_level: prospective
 source_collection: pubmed-abstract
 tags: [intraoral-scanner, ios, digital-impression, accuracy, trueness, precision, primescan, primescan-2, complete-arch, clinical-study, medit-i900, trios-5]
 relations:
