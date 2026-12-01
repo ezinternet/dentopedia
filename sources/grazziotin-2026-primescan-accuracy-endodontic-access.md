@@ -7,6 +7,22 @@ category: [digital-workflow]
 source_collection: pubmed-abstract
 ---
 
+## Three-line Summary
+
+Comparative in vitro study (24 extracted molars) evaluating Primescan for endodontic access opening imaging versus clinical microscope and CBCT as reference standards.
+
+Primescan accurately identified orifice number and location (non-significant vs both references); diagnostic accuracy 87.5% for chamber floor defects; moderate accuracy 79.2% for calcified orifices vs microscope (70.8% vs CBCT).
+
+Primescan is feasible for intraoperative endodontic documentation; calcified orifice detection remains a moderate-accuracy limitation requiring conventional verification.
+
+## 세줄요약
+
+발거 대구치 24개를 이용한 비교 in vitro 연구 — 프라임스캔(Primescan)으로 근관 접근와(Endodontic Access Opening) 영상화를 임상 현미경 및 CBCT와 비교.
+
+근관구 위치·개수 판독 정확(기준 대비 차이 없음); 치수강 바닥 결함 진단 정확도 87.5%; 석회화(Calcified) 근관구 중등도(현미경 대비 79.2%, CBCT 대비 70.8%).
+
+프라임스캔의 근관 치료 중 술중 기록 활용 가능성 첫 확인; 석회화 근관구 탐지는 중등도 정확도로 추가 확인 필요.
+
 ## Why Ingested
 프라임스캔(Primescan)을 근관치료 접근와(access opening) 스캔에 처음 적용한 비교 연구. 치과용 현미경 및 CBCT 대비 정확도를 평가하여 위키의 [[digital-workflow/wildhagen-2026-accuracy-ios-post-preparations]] 및 [[digital-workflow/primescan-clinical-performance-overview]]에서 아직 다루지 못한 근관치료 적응증 근거를 추가한다.
 
