@@ -7,6 +7,22 @@ category: [inlay]
 source_collection: pubmed-abstract
 ---
 
+## Three-line Summary
+
+In vitro study (3 adjacent crown materials: gold, zirconia, resin; 3 CEREC scanners: Primescan, Omnicam, Bluecam; n=10) evaluating how adjacent restorative material affects Primescan inlay scanning accuracy.
+
+Zirconia adjacent crown produced the worst trueness; gold produced the best trueness; Primescan showed the best precision among the three CEREC scanners; Bluecam with powder achieved comparable trueness to Primescan.
+
+Clinical alert: adjacent material type significantly impacts Primescan inlay scanning — zirconia crowns in adjacent teeth require particular caution; powder application can compensate for Bluecam.
+
+## 세줄요약
+
+인접 크라운 재료 3종(금·지르코니아·레진) × CEREC 스캐너 3종(프라임스캔(Primescan)·옴니캠(Omnicam)·블루캠(Bluecam)) 인레이 스캔 정확도 비교(n=10).
+
+지르코니아(Zirconia) 인접 → 최저 진도성(Trueness); 금 인접 → 최우수; 프라임스캔 CEREC 3종 중 정밀도(Precision) 최우수; 분말 처리 블루캠은 프라임스캔과 동등한 진도성.
+
+임상 주의: 인접 치아 수복재 종류가 프라임스캔 인레이 스캔 정확도에 유의 영향 — 인접 지르코니아 크라운 시 주의; 블루캠은 분말로 보정 가능.
+
 ## Why Ingested
 인접 치아 수복재(금·지르코니아·레진) 종류가 프라임스캔 인레이 스캔 정확도에 미치는 영향 — 지르코니아 인접 시 최악, 금 인접 시 최우수.
 → [[inlay/park-2023-primescan-inlay-preparation-accuracy]]
