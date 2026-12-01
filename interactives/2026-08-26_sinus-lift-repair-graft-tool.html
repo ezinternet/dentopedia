@@ -6,7 +6,7 @@ date: 2026-09-19
 status: done
 reviewed: 2026-10-13
 category: bone-graft
-verified: 2026-09-21  # sinus-lift-lateral-2026-synthesis 2026-09-21 갱신(gai-2026 RCT 추가) — gai-2026은 LSFE 동시 식립 시 테이퍼드 vs 원통형 임플란트 ISQ 비교(테이퍼드 ISQ T1 70.48 vs 55.04, p<0.001). 이 도구는 천공 수리 방법·이식재 선택에 집중하며 임플란트 디자인 선택은 다루지 않음 — 반영 대상 아님. 천공 수리·이식재 임계값 무변화 재확인.
+updated: 2026-12-01  # sinus-lift 오버뷰 2026-11-24 반영 — Graftless 항목 근거 업데이트(Elsholkamy 2026 RCT·Fettouh 2025 RCT·Dongo 2018 IPD MA 수치 추가). 유지관리 합의(Brunello 2026) 주석 추가.
 source_wiki:
   - wiki/overviews/sinus-lift-lateral-2026-synthesis.md
 agenda: agenda/2026-08-26_sinus-lift-repair-graft-tool.md
@@ -136,7 +136,7 @@ section { margin-bottom: 14px; }
   var HK='_cr_h_2026_08_26_sinus_lift_repair_graft_tool';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261121-v1';
+  const PAGE_VERSION='20261201-v1';
   var VK='_cr_v_2026_08_26_sinus_lift_repair_graft_tool';
   try{
     var sv=localStorage.getItem(VK);
@@ -159,7 +159,8 @@ section { margin-bottom: 14px; }
 <body>
 
 <h1>상악동 거상 — 슈나이더막 천공 수리 · 이식재 선택</h1>
-<p class="subtitle">Lateral-Window SFE: 천공 수리 결정 + 이식재 선택 | 근거: Soares 2024 · Sala 2024 · Lee 2023 NMA · Tian 2026 · Estrin 2025 · Riben 2012 · Hegde 2016 · Dongo 2018 · Zhai 2018 · Lin 2025</p>
+<p class="subtitle">Lateral-Window SFE: 천공 수리 결정 + 이식재 선택 | 근거: Soares 2024 · Sala 2024 · Lee 2023 NMA · Tian 2026 · Estrin 2025 · Riben 2012 · Hegde 2016 · Dongo 2018 · Zhai 2018 · Lin 2025 · Elsholkamy 2026 · Fettouh 2025 (2026-12-01 Graftless 업데이트)</p>
+<p style="font-size:0.85rem;color:#6b7280;margin:4px 0 12px;line-height:1.5">🔧 <b>유지관리 합의 (Brunello 2026, 116명)</b>: 연 1회 전악 치주낭 측정(85.4%)·구내 방사선(78.5%) 합의; 정기 CBCT는 합의 불성립 → 증상·방사선 의심 시에만.</p>
 
 <!-- INPUTS -->
 <section>
@@ -313,7 +314,7 @@ const GRAFTS = [
   { id:'dbbm-prf', name:'DBBM + PRF 부가', bone:'+7–12% (조직학)', resorb:'잔존 감소', surv:'기준 동등', grade:'중간', limit:'ISQ 이득 없음 → 조기부하 불가' },
   { id:'bcp', name:'BCP (이상다공성칼슘인산염)', bone:'DBBM보다 많음', resorb:'완전흡수', surv:'제한적', grade:'중간', limit:'생존율 우위 데이터 부족' },
   { id:'dpdtm', name:'dpDTM (탈단백화 자가치아기질)', bone:'DBBM과 동등 (6mo)', resorb:'미확인', surv:'0/24 실패 (소표본)', grade:'낮음 (신호)', limit:'소규모 RCT·6개월·조직학 없음. 진료 변경 근거 아직 아님' },
-  { id:'graftless', name:'Graftless (막 텐팅 + 혈병)', bone:'보고 없음 (혈병 기반)', resorb:'해당없음', surv:'초기 SR (Dongo 2018 MA)', grade:'낮음', limit:'3편 초기 SR/리뷰 (Riben 2012·Hegde 2016·Dongo 2018). TSFE 무이식이 근거 더 강함. 천공 시 비적용' },
+  { id:'graftless', name:'Graftless (막 텐팅 + 혈병)', bone:'5.7mm 획득 (IPD MA)', resorb:'해당없음', surv:'IPD MA 97.5%·5yr 93.1% (Dongo 2018)', grade:'낮음-중간', limit:'RBH ≤4mm: 골높이 8.4mm vs DBBM 12.1mm (Elsholkamy 2026 RCT). RBH 4–6mm: 측방 vs TSFE ISQ 동등(80.9 vs 80.2), 측방 합병증 더 많음(Fettouh 2025 RCT). 임플란트 >13mm 보호적(HR 0.64). 천공 시 비적용. TSFE 무이식이 morbidity 낮음' },
 ];
 
 function update() {
