@@ -8,6 +8,11 @@ category: endo
 agenda: ""
 source_wiki:
   - wiki/overviews/cracked-tooth-syndrome-overview.md
+  - wiki/cracked-tooth/ruan-2026-long-term-survival-endodontically-treated-cracked-teeth-sr-ma.md
+  - wiki/cracked-tooth/wongkornchaowalit-2026-modified-iowa-index-root-canal-treated-cracked-teeth.md
+updated: 2026-12-01
+notes: |
+  updated 2026-12-01: 오버뷰 2026-11-24 변경 — Ruan 2026(SR+MA 4–5yr 82.2% very low certainty) + Wongkornchaowalit 2026(Stage IV-R 생존 63%/성공 33%) 추가. evidence-list 행 추가 + Stage IV-R callout 보강. Chan 2025 10yr 66%는 Ruan 2026 내 재인용으로 독립 근거 아님 — 각주 추가.
 ---
 -->
 <!DOCTYPE html>
@@ -286,7 +291,7 @@ source_wiki:
   var HK='_cr_h_2026_09_22_cracked_tooth_decision_tree';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261121-v1';
+  const PAGE_VERSION='20261201-v1';
   var VK='_cr_v_2026_09_22_cracked_tooth_decision_tree';
   try{
     var sv=localStorage.getItem(VK);
@@ -690,7 +695,7 @@ source_wiki:
           <strong style="font-size:14px;">예후 지표</strong><br>
           <div style="margin-top:6px;">${pdText}</div>
           ${hasIowa ? '<div class="callout iowa" style="margin-top:8px;"><strong>Iowa Index 양성</strong> — 탐침 ≥5mm + 원심변연융선 + 치근단 병변 중 2개 이상 → 예후 불량 경고</div>' : ''}
-          ${isPD5 ? '<div class="callout pd" style="margin-top:8px;"><strong>탐침 5mm 초과:</strong> 근관치료 후 5년 치아상실 OR 2.99 (Dong 2026, n=295)</div>' : ''}
+          ${isPD5 ? '<div class="callout pd" style="margin-top:8px;"><strong>탐침 5mm 초과:</strong> 근관치료 후 5년 치아상실 OR 2.99 (Dong 2026, n=295). 치근 연장 동반 시(Stage IV-R): 생존 63%·성공 33% (Wongkornchaowalit 2026). 동의서에 수치 포함 권고.</div>' : ''}
           ${loc === 'type2' ? '<div class="callout note" style="margin-top:8px;">'+locText+'</div>' : (locText ? '<div style="font-size:14px;color:var(--text-sub);margin-top:6px;">'+locText+'</div>' : '')}
           ${f.has('bruxism') ? '<div class="callout note" style="margin-top:8px;"><strong>이갈이 확인:</strong> 균열 진행 주요 위험인자 — 교합안정장치 병행 권고 (Pryles 2025)</div>' : ''}
         </div>
@@ -713,7 +718,9 @@ source_wiki:
           <div class="evidence-item"><span class="ev-tag">SR umbrella</span>Kaur 2026 — endo + full cuspal coverage = 최고 예후</div>
           <div class="evidence-item"><span class="ev-tag">SR+MA</span>Zhang 2024 (27편) — 무피개 발치 위험 정량화</div>
           <div class="evidence-item"><span class="ev-tag">cohort 5yr</span>Dong 2026 (n=295) — PD>5mm OR 2.99, crown OR 0.28</div>
-          <div class="evidence-item"><span class="ev-tag">cohort 10–15yr</span>Chan 2025 — 10yr 생존 66%, 15yr 55%; PD<4mm → 76%/64%</div>
+          <div class="evidence-item"><span class="ev-tag">cohort 10–15yr</span>Chan 2025 — 10yr 생존 66%, 15yr 55%; PD&lt;4mm → 76%/64% (★Ruan 2026 내 재인용)</div>
+          <div class="evidence-item"><span class="ev-tag">SR+MA</span>Ruan 2026 (15편) — 4–5yr 풀링 82.2% (very low certainty); 10yr 2nd cohort 54%</div>
+          <div class="evidence-item"><span class="ev-tag">cohort 40mo</span>Wongkornchaowalit 2026 (n=263) — Stage IV-R(치근연장+PD≥5mm): 생존 63%·성공 33%</div>
           <div class="evidence-item"><span class="ev-tag">보수적 Kwak</span>Kwak 2024 JKDA — unnecessary endo 회피; 모호 시 4–8주 관찰</div>
           <div class="evidence-item"><span class="ev-tag">예방 endo</span>Pryles 2025 (Harvard) — 조기 수복 + 이갈이 조정이 cascade 차단</div>
           <div class="evidence-item"><span class="ev-tag">균열 위치</span>Yang 2024 (n=80) — Type II → 치수 예후 열등</div>
