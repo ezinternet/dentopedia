@@ -7,6 +7,22 @@ category: [digital-workflow]
 source_collection: pubmed-abstract
 ---
 
+## Three-line Summary
+
+In vitro study (6-implant maxillary model, 6 IOS, 2 scanbody types, 2 software platforms, n=10) comparing angular and 3D positional accuracy for full-arch implant scanning.
+
+Primescan achieved the best angular deviation trueness (0.35°); Medit i900 best 3D positional trueness (35.25 µm); iTero Lumina best 3D positional precision; horizontal scanbody reduced angular deviation across scanners.
+
+IOS choice should be metric-specific: Primescan for angular accuracy, i900 for 3D position; horizontal scanbody design is preferable for angular accuracy.
+
+## 세줄요약
+
+타이포돈트 상악 6임플란트 모델(6개 구강내스캐너(IOS), 스캔바디 2종, 소프트웨어 2종, n=10) — 전악 임플란트 스캔 각도 편차 및 3D 위치 편차 비교.
+
+프라임스캔(Primescan) 각도 편차(Angular Deviation) 진도성 최우수(0.35°); Medit i900 3D 위치 진도성 최우수(35.25 µm); 수평형 스캔바디가 각도 정확도 개선.
+
+지표별 최적 스캐너 다름: 각도 정확도 → 프라임스캔, 3D 위치 → i900; 수평형 스캔바디 디자인 권장.
+
 ## Why Ingested
 6개 IOS 전악 임플란트 스캔 비교 — 프라임스캔 각도 편차 최우수(0.35°); 스캔바디 디자인 영향 정량화.
 → [[digital-workflow/primescan-clinical-performance-overview]]
