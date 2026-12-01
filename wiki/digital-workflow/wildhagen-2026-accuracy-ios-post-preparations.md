@@ -6,7 +6,7 @@ date: 2026-06-23
 doi: "10.1016/j.jdent.2026.106851"
 source: wildhagen-2026-accuracy-ios-post-preparations.md
 category: [digital-workflow]
-confidence: in-vitro
+evidence_level: in-vitro
 source_collection: pubmed-abstract
 tags: [intraoral-scanner, ios, post-preparation, post-and-core, accuracy, trueness, precision, primescan, trios-4, micro-ct, endodontically-treated-tooth, narrow-preparation, feasibility]
 ---
