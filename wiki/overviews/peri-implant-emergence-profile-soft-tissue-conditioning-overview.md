@@ -111,6 +111,7 @@ Five further papers extend this arc along three lines. On the **material-choice 
 - **디지털 캡처 3방식**(임시보철 유지 / 맞춤 scan body / 3D EPF) 등록 정확도 비교 부재 — Monaco(2016)가 초기 선례를, Li(2019)는 "왜", Azpiazu-Flores(2025)는 하나의 "어떻게"를 제시하나 상호 정량 비교는 여전히 없음.
 - **GBR+SCTG 비가산성**(Lim)은 underpowered·NS — 기전 신호이지 증명 아님; 출현윤곽 컨디셔닝과의 상호작용 미검증.
 - **재료 비교 공백은 부분 해결**: Ríos-Osorio(2025) SR+MA가 XCM 하위유형(가교/비가교) vs CTG/FGG 우열을 근거강함 수준으로 확립. 남은 공백은 이 재료 비교가 gomez-meda의 4-zone 윤곽설계·맞춤 치유지대주 프로토콜과 어떻게 상호작용하는지(예: 준임계윤곽 재현에 VCMX가 CTG를 대체할 수 있는지) — 아직 직접 검증 없음.
+- **컨디셔닝 압박의 상한 미정**: 지대주·conformer로 연조직을 *약간* 압박해 성형하는 것은 core 기법들의 공통 전제지만, 어느 정도부터 허혈·퇴축·골소실로 넘어가는지 정량한 보유 논문은 없다. Miselli 2025(증례 2건)가 "excessive tissue compression or ischemia"를 경고하나 측정하지 않았다 — 연조직 쪽 압박 역치는 경골 쪽(피질골 감압, [[overviews/implant-placement-drilling-torque-compression-overview]] Axis 7)보다도 근거가 약하다.
 - **골 우선(Le/Blašković) vs 연조직 우선(gomez-meda/rios-osorio) 전략 간 head-to-head 부재**: "골이 연조직을 이끈다" 원리와 core 3편의 "임시보철·치유지대주가 1차 성형 도구" 원리가 상호배타적인지, 상호보완적인지 직접 비교 연구 없음.
 
 ## Related Papers
@@ -121,6 +122,7 @@ Five further papers extend this arc along three lines. On the **material-choice 
 - [[immediate-implant/esthetic-soft-tissue/azpiazu-flores-2025-peri-implant-tissue-3d-printed]] — 3D-printed emergence-profile former unifying conditioning + digital registration
 - [[immediate-implant/esthetic-soft-tissue/kim-2026-immediate-provisional-prosthetic-components-maintaining]] — chairside CHA (immediate implant) and PMMA ovate pontic (tooth-supported FDP) preserving anterior labial contour; 2 cases, 1-month visual superimposition (added 2026-11-24)
 - [[immediate-implant/esthetic-soft-tissue/li-2019-dynamic-peri-implant-soft-tissue-scan]] — kinetic rationale: emergence profile collapses at 0 sec, capture with interim in place
+- [[implants/soft-tissue/miselli-2025-implant-supracrestal-complex-conditioning-through]] — "X technique": second-stage oblique subperiosteal incisions + individualized emergence-profile conformer (slight compression) + active-oxygen gel; 2 case reports, qualitative only, no measurements, no COI statement in the PMC text. Its one transferable line is a caution — "avoid excessive tissue compression or ischemia" — stated, not tested (added 2026-12-01)
 
 **Adjacent — stability & augmentation context**
 - [[immediate-implant/esthetic-soft-tissue/han-2025-immediate-implant-maxillary-esthetic-dual-thread]] — dual-thread macrodesign, esthetic-zone IIP recession/buccal-bone data
