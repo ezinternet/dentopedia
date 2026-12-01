@@ -7,6 +7,22 @@ category: [digital-workflow]
 source_collection: pubmed-abstract
 ---
 
+## Three-line Summary
+
+In vitro study (n=45 typodont maxillary incisors, Primescan, three post-space depths: 6/8/10 mm) measuring IOS accuracy for direct digital post-and-core impressions with PVS as reference.
+
+6 mm and 8 mm post channels produced clinically acceptable accuracy (RMS 58/81 µm, comparable to PVS); 10 mm showed significant apical third accuracy decline (163 µm, p<0.05) while coronal and middle thirds remained unaffected.
+
+Direct IOS impressions are a viable PVS alternative for post channels ≤8 mm; caution is warranted for 10 mm preparations due to apical accuracy deterioration.
+
+## 세줄요약
+
+타이포돈트 상악 중절치 45개(프라임스캔), 포스트 준비 공간 6/8/10 mm 길이별 디지털 인상 정확도를 PVS와 비교한 in vitro 연구.
+
+6·8 mm 포스트 채널은 임상 허용 범위(RMS 58/81 µm, PVS 동등); 10 mm 준비 첨단부 정확도 유의 감소(163 µm) — 중간·치관 1/3은 길이 무관.
+
+≤8 mm 포스트 채널에서 직접 구강내스캐너(IOS) 인상은 PVS 대안으로 가능; 10 mm는 주의.
+
 ## Why Ingested
 프라임스캔(Primescan)으로 포스트 준비 공간(post space) 디지털 인상의 길이 의존성을 체계적으로 측정한 in vitro 연구. 위키의 [[digital-workflow/wildhagen-2026-accuracy-ios-post-preparations]] (µ-CT 기반 타당성 연구)와 직접 비교 가능한 선행 연구로, 같은 적응증에 대해 더 긴 준비(10 mm)와 세분화된 thirds별 분석을 추가한다.
 
