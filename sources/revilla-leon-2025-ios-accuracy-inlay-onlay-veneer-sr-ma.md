@@ -7,6 +7,22 @@ category: [inlay]
 source_collection: pubmed-abstract
 ---
 
+## Three-line Summary
+
+PRISMA-compliant SR+MA (34 studies) synthesising IOS virtual cast accuracy and restoration fit for inlay, onlay, and veneer preparations across multiple IOS devices.
+
+Primescan achieved best inlay trueness (12.29 µm) among tested IOS; impression method (IOS vs conventional) did not significantly affect marginal discrepancy; onlay trueness (64.15 µm) was significantly worse than inlay (27.47 µm).
+
+Insufficient veneer data to draw conclusions; preparation type is a primary driver of digital cast accuracy; Primescan leads for inlay indications at the SR+MA level.
+
+## 세줄요약
+
+PRISMA 준수 체계적 고찰 + 메타분석(SR+MA, 34편) — 인레이·온레이·비니어 준비에서 구강내스캐너(IOS) 가상 모델 정확도 및 수복물 적합 종합.
+
+프라임스캔(Primescan) 인레이 진도성(Trueness) 최우수(12.29 µm); 디지털·전통 인상 간 변연 불일치 유의차 없음; 온레이 진도성(64.15 µm)이 인레이(27.47 µm)보다 유의하게 열세.
+
+비니어 근거 불충분; 준비 형태가 디지털 모델 정확도의 1차 결정 인자; SR+MA 수준에서 인레이 적응증은 프라임스캔 선두.
+
 ## Why Ingested
 프라임스캔(Primescan)의 인레이·온레이·비니어 적응증에서의 디지털 인상 정확도를 종합한 SR+MA. 기존 단일 in vitro 연구를 가로지르는 최초 메타분석으로, 위키의 [[digital-workflow/sanioglu-2026-preparation-design-ios-trueness]] (삭제 형태 의존성) 및 [[digital-workflow/primescan-clinical-performance-overview]] 오버뷰의 인레이·온레이 근거 축을 직접 보강한다.
 
