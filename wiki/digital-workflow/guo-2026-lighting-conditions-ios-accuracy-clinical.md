@@ -6,7 +6,7 @@ date: 2026-06-25
 doi: "10.1111/jerd.70222"
 source: guo-2026-lighting-conditions-ios-accuracy-clinical.md
 category: [digital-workflow]
-confidence: prospective
+evidence_level: prospective
 source_collection: pubmed-abstract
 tags: [intraoral-scanner, ios, digital-impression, accuracy, trueness, lighting, shade-matching, primescan, trios-4, clinical, environmental-factors, color-temperature]
 ---
