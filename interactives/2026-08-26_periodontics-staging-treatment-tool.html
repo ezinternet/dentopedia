@@ -13,6 +13,7 @@ source_wiki:
   - wiki/periodontics/herrera-2022-treatment-stage-iv-periodontitis-efp.md
   - wiki/periodontics/non-surgical-instrumentation/smiley-2015-nonsurgical-periodontitis-srp-guideline.md
 agenda: agenda/2026-08-26_periodontics-staging-treatment-tool.md
+updated: 2026-12-01
 ---
 -->
 
@@ -88,7 +89,7 @@ footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}
   var HK='_cr_h_2026_08_26_periodontics_staging_treatmen';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261121-v1';
+  const PAGE_VERSION='20261201-v1';
   var VK='_cr_v_2026_08_26_periodontics_staging_treatmen';
   try{
     var sv=localStorage.getItem(VK);
@@ -291,7 +292,7 @@ footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}
       SG.push(box("r-go","외과 불필요 — SPT로 전환","재평가에서 잔존 pocket이 없다. 유지 단계로 넘어간다."));
     } else {
       SG.push(box("r-mid","잔존 PPD ≥6mm — 결손 형태로 술식이 갈린다",
-        "<b>3벽 골내낭</b> → GTR(차폐막) + 이식재(DBBM/EMD) <b>병용</b> — 단독보다 NMA에서 우위.<br>"+
+        "<b>3벽 골내낭</b> → GTR+이식재 병용 또는 EMD 단독 — OFD 대비 CAL 우위(Stavropoulos 2021 NMA 30 RCT). <b>⚠ 단 EMD+골이식 vs EMD 단독: CAL 이득 없음</b>(Hasuike 2024 RCT 직접 비교 +0.05mm 비유의; Miron 2026 전문 +0.33mm 미미, very low certainty). '병용>단독' 판정은 GTR+이식재에 한정된 간접 비교 결론이다. EMD 단독 vs OFD: CAL +1.14mm 유의(Miron 2026 전문).<br>"+
         "<b>수평 결손(1벽)</b> → 재생 불가. 치은판막술(OFD) + 보철적 보상."));
       if(cx.indexOf("fur")>=0)
         SG.push('<div class="warn"><b>치근이개부 II–III급</b> — 재생 시도(특히 하악 II급) 또는 치근절제·치아분할, 아니면 발치 후 임플란트. I급은 SRP + 보존으로 SPT 3개월.</div>');
