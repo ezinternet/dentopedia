@@ -6,7 +6,7 @@ date: 2026-02-19
 doi: "10.1111/aej.70065"
 source: grazziotin-2026-primescan-accuracy-endodontic-access.md
 category: [digital-workflow]
-confidence: in-vitro
+evidence_level: in-vitro
 source_collection: pubmed-abstract
 tags: [intraoral-scanner, ios, primescan, endodontics, access-opening, pulp-chamber, orifice, calcification, cbct, microscope, diagnostic-accuracy, novel-indication]
 relations:
