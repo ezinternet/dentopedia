@@ -7,6 +7,22 @@ category: [digital-workflow]
 source_collection: pubmed-abstract
 ---
 
+## Three-line Summary
+
+In vitro study (complete-arch implant-supported prosthesis, reverse scanbody workflow, 4 IOS + E4 RED desktop scanner, n=20) evaluating chairside workflow accuracy against CAD reference.
+
+Only TRIOS 5 (84.6 µm) met the clinical acceptability threshold among IOS; Primescan v5.2 (106.4 µm) did not; desktop scanner E4 RED was best (65.4 µm); milling distortion of the interim prosthesis is a critical variable.
+
+For full-arch implant prostheses using the reverse scanbody approach, TRIOS 5 should be preferred over Primescan v5.2; desktop scanning remains the accuracy benchmark.
+
+## 세줄요약
+
+전악 임플란트 지지 보철(역방향 스캔바디(Reverse Scanbody) 워크플로우, 4개 구강내스캐너(IOS) + E4 RED 데스크탑, n=20) — 의장실 워크플로우 정확도 평가.
+
+TRIOS 5만 임상 허용 기준 달성(84.6 µm); 프라임스캔(Primescan) v5.2 미달(106.4 µm); 데스크탑 E4 RED 최우수(65.4 µm); 보철물 밀링 변형이 주요 변수.
+
+전악 임플란트 역방향 스캔바디 워크플로우에서는 TRIOS 5 선호; 프라임스캔 v5.2는 임상 기준 불충족; 데스크탑 스캔이 정확도 기준.
+
 ## Why Ingested
 Direct head-to-head comparison of reverse scanbody workflow accuracy across 4 IOS (including Primescan v5.2) vs desktop scanner — a workflow increasingly used for full-arch implant prostheses; establishes clinical acceptability threshold for IOS.
 → [[digital-workflow/primescan-clinical-performance-overview]]
