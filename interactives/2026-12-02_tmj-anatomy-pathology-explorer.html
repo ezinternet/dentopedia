@@ -68,6 +68,21 @@ tags: [tmj, anatomy, articular-disc, bilaminar-zone, lateral-pterygoid, disc-dis
   .hit{cursor:pointer}
   .hit:hover{filter:brightness(1.07)}
   .selected{stroke:var(--sel)!important;stroke-width:3!important}
+  /* 움직이는 3부분(과두·원판·이중판대) 강조 */
+  .mover{transition:filter .3s}
+  .moving{filter:url(#glow)}
+  .pulse{animation:pulse 1.1s ease-in-out 2}
+  @keyframes pulse{0%,100%{stroke-width:2.2}50%{stroke-width:5}}
+  .ghost{fill:none;stroke:#6E7686;stroke-width:1.6;stroke-dasharray:5 4;opacity:.75}
+  .stateGroup{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:8px 10px;border-radius:10px;background:#F6F7F4;border:1px solid var(--line)}
+  .states{flex-direction:column;align-items:stretch}
+  .states .grp{font-size:13px;font-weight:700;color:var(--text);min-width:64px}
+  .states button{font-size:15px;padding:7px 14px;font-weight:500}
+  .states button.on{box-shadow:0 0 0 3px rgba(47,111,143,.25)}
+  .playRow{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  .playRow button{font:inherit;font-size:14px;border:1px solid var(--accent);background:var(--surface);color:var(--accent);border-radius:999px;padding:6px 14px;cursor:pointer;font-weight:700}
+  .playRow button.on{background:var(--accent);color:#fff}
+  .playRow small{color:var(--muted);font-size:12.5px}
   .stateNote{margin-top:8px;padding:10px 12px;border-radius:8px;background:var(--accent-bg);font-size:14.5px}
   .stateNote.alert{background:var(--warn-bg)}
   .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
@@ -102,7 +117,7 @@ tags: [tmj, anatomy, articular-disc, bilaminar-zone, lateral-pterygoid, disc-dis
   var HK='_cr_h_2026_12_02_tmj_anatomy_pathology_explorer';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261202-v2';
+  const PAGE_VERSION='20261202-v3';
   var VK='_cr_v_2026_12_02_tmj_anatomy_pathology_explorer';
   try{
     var sv=localStorage.getItem(VK);
@@ -136,6 +151,12 @@ tags: [tmj, anatomy, articular-disc, bilaminar-zone, lateral-pterygoid, disc-dis
             <rect width="10" height="10" fill="#F2CF6B"/>
             <circle cx="5" cy="5" r="1.6" fill="#C77A5A" opacity=".55"/>
           </pattern>
+          <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+            <feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#1F5FD1" flood-opacity=".75"/>
+          </filter>
+          <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0,0 L10,5 L0,10 z" fill="#1F5FD1"/>
+          </marker>
         </defs>
         <rect x="0" y="0" width="600" height="430" fill="#FBF8F3"/>
         <g id="layer"></g>
@@ -148,6 +169,7 @@ tags: [tmj, anatomy, articular-disc, bilaminar-zone, lateral-pterygoid, disc-dis
         <span><i style="background:var(--muscle)"></i>외측익돌근</span>
         <span><i style="background:var(--capsule)"></i>관절낭</span>
       </div>
+      <div id="badges" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:8px"></div>
       <div class="stateNote" id="stateNote"></div>
       <div class="chips" id="chips" aria-label="구조 목록"></div>
     </div>
@@ -320,11 +342,15 @@ E.capA=el('path',{fill:'none',stroke:'var(--capsule)','stroke-width':3,'stroke-d
 E.capP=el('path',{fill:'none',stroke:'var(--capsule)','stroke-width':3,'stroke-dasharray':'2 3'});
 E.capAh=el('path',{fill:'none',stroke:'transparent','stroke-width':14,class:'hit','data-s':'capsule'});
 E.capPh=el('path',{fill:'none',stroke:'transparent','stroke-width':14,class:'hit','data-s':'capsule'});
-E.condyle=el('path',{fill:'#F6EADB',stroke:'var(--bone-line)','stroke-width':1.6,class:'hit','data-s':'condyle'});
-E.bilam=el('path',{fill:'url(#veins)',stroke:'var(--bilam-line)','stroke-width':1.3,class:'hit','data-s':'bilam'});
-E.discP=el('path',{fill:'var(--disc)',stroke:'var(--disc-line)','stroke-width':1.2,class:'hit','data-s':'discP'});
-E.discIZ=el('path',{fill:'#B6DDB2',stroke:'var(--disc-line)','stroke-width':1.2,class:'hit','data-s':'discIZ'});
-E.discA=el('path',{fill:'var(--disc)',stroke:'var(--disc-line)','stroke-width':1.2,class:'hit','data-s':'discA'});
+E.ghostC=el('path',{class:'ghost'});
+E.ghostD=el('path',{class:'ghost',stroke:'#2F7A2B'});
+E.condyle=el('path',{fill:'#F7E3C8',stroke:'#8C6A3F','stroke-width':2.4,class:'hit mover','data-s':'condyle'});
+E.bilam=el('path',{fill:'url(#veins)',stroke:'#A77A10','stroke-width':2.2,class:'hit mover','data-s':'bilam'});
+E.bilamTint=el('path',{fill:'#E2452B',opacity:0,'pointer-events':'none'});
+E.discP=el('path',{fill:'#5DB458',stroke:'#2F7A2B','stroke-width':2.2,class:'hit mover','data-s':'discP'});
+E.discIZ=el('path',{fill:'#A9DCA5',stroke:'#2F7A2B','stroke-width':2.2,class:'hit mover','data-s':'discIZ'});
+E.discA=el('path',{fill:'#5DB458',stroke:'#2F7A2B','stroke-width':2.2,class:'hit mover','data-s':'discA'});
+E.arrow=el('path',{fill:'none',stroke:'#1F5FD1','stroke-width':3,'marker-end':'url(#arr)',opacity:0,'pointer-events':'none'});
 E.pain=el('circle',{r:13,fill:'none',stroke:'#D2361F','stroke-width':2.5,opacity:0});
 
 const labels=document.getElementById('labels');
@@ -339,6 +365,11 @@ const LA=lab(0,0,'A','middle'),LIZ=lab(0,0,'IZ','middle'),LP=lab(0,0,'P','middle
 const Lb=lab(0,0,'이중판대');
 const Lclick=lab(0,0,'','middle');Lclick.setAttribute('font-weight','700');Lclick.setAttribute('fill','#B3541E');
 
+/* ---------- 잔상(폐구 정상 위치) ---------- */
+const Z={dx:0,dy:0,a:0};
+E.ghostC.setAttribute('d',smoothPath(condyleRest.slice(2,condyleRest.length-2)));
+E.ghostD.setAttribute('d',smoothPath(discRegion(38,162)));
+
 /* ---------- 렌더 ---------- */
 let cur={c:{...STATES[0].c},d:{...STATES[0].d}}, stateId='closed';
 function render(c,d){
@@ -350,7 +381,13 @@ function render(c,d){
   const neckBack=tf([360,240],c), neckBack2=tf([351,266],c);
   const sup=[402,190], sup2=[410,207];
   const bil=[po,[ (po[0]+sup[0])/2, Math.min(po[1],sup[1])-6 ],sup,sup2,[ (sup2[0]+neckBack2[0])/2+6,(sup2[1]+neckBack2[1])/2+4 ],neckBack2,neckBack,pi];
-  E.bilam.setAttribute('d',smoothPath(bil));
+  E.bilam.setAttribute('d',smoothPath(bil));E.bilamTint.setAttribute('d',smoothPath(bil));
+  // 이동 화살표: 정상 과두 정상부 → 현재 위치
+  const a0=[PIV.x,PIV.y-R], a1=tf(a0,c), mv=Math.hypot(a1[0]-a0[0],a1[1]-a0[1]);
+  E.arrow.setAttribute('d','M'+a0[0]+','+(a0[1]+30)+' L'+a1[0]+','+(a1[1]+30));
+  E.arrow.setAttribute('opacity',mv>12?.9:0);
+  const showGhost=stateId!=='closed';
+  E.ghostC.setAttribute('opacity',showGhost?.75:0);E.ghostD.setAttribute('opacity',showGhost?.75:0);
   // 외측익돌근 상·하두
   const fovea=tf([296,222],c), dAnt=tf(discAntEnd(),d), neckF=tf([310,266],c), neckF2=tf([309,300],c);
   E.lpmS.setAttribute('d',smoothPath([[0,232],[90,226],[200,224],dAnt,fovea,[200,252],[90,256],[0,258]]));
@@ -369,17 +406,43 @@ function render(c,d){
   // 통증 표지: 과두 정상부가 이중판대에 닿는 상태
   const top=tf([PIV.x,PIV.y-R-6],c);
   E.pain.setAttribute('cx',top[0]);E.pain.setAttribute('cy',top[1]);
-  E.pain.setAttribute('opacity',stateId==='ddwrC'||stateId==='ddwoR'?1:0);
+  const comp=stateId==='ddwrC'||stateId==='ddwoR';
+  E.pain.setAttribute('opacity',comp?1:0);
+  E.bilamTint.setAttribute('opacity',comp?.42:0);
+  const disp=stateId==='ddwrC'||stateId==='ddwoR';
+  for(const k of ['P','IZ','A'])E['disc'+k].setAttribute('stroke',disp?'#C0392B':'#2F7A2B');
   Lclick.textContent=stateId==='ddwrO'?'딸깍!':'';
   const ck=tf([PIV.x-10,PIV.y-R-34],c);Lclick.setAttribute('x',ck[0]);Lclick.setAttribute('y',ck[1]);
 }
 function lerp(a,b,t){return{dx:a.dx+(b.dx-a.dx)*t,dy:a.dy+(b.dy-a.dy)*t,a:a.a+(b.a-a.a)*t};}
 const reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const BADGE={
+ closed:[['과두','제자리','#8C6A3F'],['원판','정상 위치 (11:30–12:30)','#2F7A2B'],['이중판대','휴지','#A77A10']],
+ rot:[['과두','회전 (경첩)','#8C6A3F'],['원판','과두와 함께 회전','#2F7A2B'],['이중판대','휴지','#A77A10']],
+ trans:[['과두','활주 → 융기 아래','#8C6A3F'],['원판','과두 위에 실려 이동','#2F7A2B'],['이중판대','늘어남 · 정맥총 충혈','#A77A10']],
+ ddwrC:[['과두','제자리','#8C6A3F'],['원판','⚠ 전방 변위','#C0392B'],['이중판대','⚠ 과두에 눌림 (통증원)','#C0392B']],
+ ddwrO:[['과두','활주','#8C6A3F'],['원판','✓ 복위 — 딸깍','#2F7A2B'],['이중판대','늘어남','#A77A10']],
+ ddwoR:[['과두','⚠ 활주 막힘','#C0392B'],['원판','⚠ 앞에서 걸림 (복위 안 됨)','#C0392B'],['이중판대','⚠ 압박','#C0392B']]
+};
+function renderBadges(id){
+  const prev=BADGE[lastId]||[];
+  document.getElementById('badges').innerHTML=BADGE[id].map((b,i)=>{
+    const changed=!prev[i]||prev[i][1]!==b[1];
+    return '<div style="border:2px solid '+b[2]+';border-radius:9px;padding:5px 8px;background:'+(changed?'#EEF3FD':'#fff')+';transition:background .6s">'
+      +'<div style="font-size:12px;font-weight:700;color:'+b[2]+'">'+b[0]+(changed?' ●':'')+'</div>'
+      +'<div style="font-size:13.5px;line-height:1.35">'+b[1]+'</div></div>';}).join('');
+}
+let lastId='closed', glowTimer=null;
+function flash(){
+  document.querySelectorAll('.mover').forEach(m=>{m.classList.add('moving');m.classList.remove('pulse');void m.getBBox();m.classList.add('pulse');});
+  clearTimeout(glowTimer);glowTimer=setTimeout(()=>document.querySelectorAll('.mover').forEach(m=>m.classList.remove('moving','pulse')),2300);
+}
 function goState(id){
-  const s=STATES.find(x=>x.id===id);stateId=id;
+  const s=STATES.find(x=>x.id===id);
+  renderBadges(id);lastId=id;stateId=id;flash();
   document.querySelectorAll('#states button').forEach(b=>b.classList.toggle('on',b.dataset.id===id));
   const note=document.getElementById('stateNote');note.innerHTML=s.note;note.classList.toggle('alert',!!s.alert);
-  const from={c:{...cur.c},d:{...cur.d}}, t0=performance.now(), dur=reduce?1:650;
+  const from={c:{...cur.c},d:{...cur.d}}, t0=performance.now(), dur=reduce?1:1100;
   function step(now){const t=Math.min(1,(now-t0)/dur),e=t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
     cur={c:lerp(from.c,s.c,e),d:lerp(from.d,s.d,e)};render(cur.c,cur.d);if(t<1)requestAnimationFrame(step);}
   requestAnimationFrame(step);
@@ -404,9 +467,18 @@ function showTab(t){
 }
 
 /* ---------- 초기화 ---------- */
-const st=document.getElementById('states');let g='';
-STATES.forEach(s=>{if(s.grp!==g){g=s.grp;const sp=document.createElement('span');sp.className='grp';sp.textContent=g;st.appendChild(sp);}
-  const b=document.createElement('button');b.textContent=s.label;b.dataset.id=s.id;b.onclick=()=>goState(s.id);st.appendChild(b);});
+const st=document.getElementById('states');let g='',box=null;
+STATES.forEach(s=>{if(s.grp!==g){g=s.grp;box=document.createElement('div');box.className='stateGroup';const sp=document.createElement('span');sp.className='grp';sp.textContent=g==='정상'?'① 정상 운동':'② 원판변위';box.appendChild(sp);st.appendChild(box);}
+  const b=document.createElement('button');b.textContent=s.label;b.dataset.id=s.id;b.onclick=()=>{stopPlay();goState(s.id);};box.appendChild(b);});
+const pr=document.createElement('div');pr.className='playRow';
+const pb=document.createElement('button');pb.textContent='▶ 연속 재생';
+const hint=document.createElement('small');hint.textContent='6단계를 차례로 보여줍니다';
+pr.appendChild(pb);pr.appendChild(hint);st.appendChild(pr);
+let playT=null,playI=0;
+function stopPlay(){clearInterval(playT);playT=null;pb.classList.remove('on');pb.textContent='▶ 연속 재생';}
+pb.onclick=()=>{if(playT){stopPlay();return;}
+  pb.classList.add('on');pb.textContent='■ 정지';playI=(STATES.findIndex(x=>x.id===stateId)+1)%STATES.length;
+  goState(STATES[playI].id);playT=setInterval(()=>{playI=(playI+1)%STATES.length;goState(STATES[playI].id);},3200);};
 const tabs=document.getElementById('tabs');
 TABS.forEach(([k,l])=>{const b=document.createElement('button');b.textContent=l;b.dataset.t=k;b.onclick=()=>showTab(k);tabs.appendChild(b);});
 const chips=document.getElementById('chips');
