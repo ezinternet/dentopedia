@@ -138,7 +138,7 @@ tags: [tmj, anatomy, articular-disc, bilaminar-zone, lateral-pterygoid, disc-dis
   var HK='_cr_h_2026_12_02_tmj_anatomy_pathology_explorer';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261202-v9';
+  const PAGE_VERSION='20261202-v10';
   var VK='_cr_v_2026_12_02_tmj_anatomy_pathology_explorer';
   try{
     var sv=localStorage.getItem(VK);
@@ -445,6 +445,8 @@ const Lc=lab(0,0,'하악과두','middle');
 const LA=lab(0,0,'A','middle'),LIZ=lab(0,0,'IZ','middle'),LP=lab(0,0,'P','middle');
 [LA,LIZ,LP].forEach(L=>L.setAttribute('class','mini'));
 const Lb=lab(0,0,'이중판대');
+const Lpain=lab(0,0,'','end');Lpain.setAttribute('fill','#C0392B');Lpain.setAttribute('font-weight','700');
+E.painLine=el('path',{fill:'none',stroke:'#C0392B','stroke-width':1.3,opacity:0,'pointer-events':'none'},labels);
 const Lclick=lab(0,0,'','middle');Lclick.setAttribute('font-weight','700');Lclick.setAttribute('fill','#B3541E');
 
 /* ---------- 잔상(폐구 정상 위치) ---------- */
@@ -491,6 +493,10 @@ function render(c,d){
   E.pain.setAttribute('cx',top[0]);E.pain.setAttribute('cy',top[1]);
   const comp=stateId==='ddwrC'||stateId==='ddwoR';
   E.pain.setAttribute('opacity',comp?1:0);
+  // 통증 라벨: 원 좌상단으로 지시선
+  const lx=top[0]-58, ly=top[1]-30;
+  Lpain.textContent=comp?'압박·통증 부위':'';Lpain.setAttribute('x',lx);Lpain.setAttribute('y',ly);
+  E.painLine.setAttribute('d','M'+(lx+3)+','+(ly+3)+' L'+(top[0]-9)+','+(top[1]-9));E.painLine.setAttribute('opacity',comp?.9:0);
   E.bilamTint.setAttribute('opacity',comp?.42:0);
   const disp=stateId==='ddwrC'||stateId==='ddwoR';
   for(const k of ['P','IZ','A'])E['disc'+k].setAttribute('stroke',disp?'#C0392B':'#2E6E2B');
