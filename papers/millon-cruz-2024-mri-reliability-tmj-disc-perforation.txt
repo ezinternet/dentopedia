@@ -1,0 +1,56 @@
+Source: PubMed PMID 38627190 (abstract only; no PMCID / closed access per OpenAlex 2026-12-02)
+
+1. J Craniomaxillofac Surg. 2024 May;52(5):548-557. doi: 
+10.1016/j.jcms.2024.04.005. Epub 2024 Apr 10.
+
+Reliability of magnetic resonance for temporomandibular joint disc perforation: 
+A 12 years retrospective study.
+
+Millón Cruz A(1), Martin-Granizo R(2), Barone S(3), Pérez Rodríguez LM(4), 
+Menéndez SM(5), Falahat Noushzady F(2), Arias Díaz J(6).
+
+Author information:
+(1)Department of Oral and Maxillofacial Surgery, Hospital Universitario Príncipe 
+de Asturias, Madrid, Spain.
+(2)Department of Oral and Maxillofacial Surgery, Hospital Clínico Universitario 
+San Carlos, Madrid, Spain.
+(3)Department of Neurosciences and Reproductive and Dental Sciences, Federico II 
+University of Naples, Naples, Italy. Electronic address: [email redacted].
+(4)School of Dentistry, Universidad Alfonso X, Madrid, Spain.
+(5)Department of Radiology, Hospital Clínico Universitario San Carlos, Madrid, 
+Spain.
+(6)Department of Surgery, School of Medicine, Universidad Complutense, Madrid, 
+Spain.
+
+The aim of this study was to evaluate the reliability of magnetic resonance 
+imaging (MRI) in detecting disc perforations in the temporomandibular joint 
+(TMJ), and to establish diagnostic criteria for this purpose. The retrospective 
+analysis included patients who had undergone preoperative MRI and TMJ 
+arthroscopy at the same hospital. Direct and indirect signs of disc 
+abnormalities on MRI were compared with arthroscopic findings of disc 
+perforation. Out of 355 joints evaluated in 185 patients, arthroscopy confirmed 
+disc perforations in 14.7% of cases. Several MRI findings were significantly 
+associated with disc perforation, including anterior disc displacement without 
+reduction (ADDwoR), signal alterations in the mid-disc area, disc deformity 
+(SAMD), retrocondylar disc fragments, osteophytes, condylar bone marrow 
+degeneration (CBMD), and joint effusion in both joint spaces (ESJS-EIJS). 
+Regression analysis revealed that SAMD, osteophytes, and CBDM were strongly 
+associated with disc perforation. The ROC curve showed that MRI had an 
+AUC = 0.791, with a sensitivity of 88.5% and a specificity of 61.5%. Two 
+diagnostic methods, one based on three findings (osteophytes, ADDwoR, and SAMD) 
+and one based on two direct signs (ADDwoR and SAMD), yielded high sensitivity 
+and specificity values of 80.4% and 69.8%, and 84.3% and 62.5%, respectively. In 
+conclusion, MRI demonstrated acceptable accuracy in the detection of TMJ disc 
+perforations, with specific diagnostic criteria offering high sensitivity and 
+specificity. Significant MRI indicators of disc perforation included SAMD, 
+osteophytes, and CBDM. This study provides valuable information on the use of 
+MRI as a diagnostic tool for TMJ disc perforations.
+
+Copyright © 2024 European Association for Cranio-Maxillo-Facial Surgery. 
+Published by Elsevier Ltd. All rights reserved.
+
+DOI: 10.1016/j.jcms.2024.04.005
+PMID: 38627190 [Indexed for MEDLINE]
+
+Conflict of interest statement: Declaration of competing interest The authors 
+have no conflicts of interest or financial ties to disclose.

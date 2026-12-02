@@ -26,6 +26,11 @@ source_wiki:
   - wiki/botulinum-toxin/bae-2025-ultrasonographic-assessment-lateral-pterygoid-muscle.md
   - wiki/tmj/alqhtani-2022-lateral-pterygoid-disc-displacement-mri.md
   - wiki/tmj/machon-2017-tmj-disc-perforation-arthroscopy-retrospective.md
+  - wiki/tmj/millon-cruz-2024-mri-reliability-tmj-disc-perforation.md
+  - wiki/tmj/shen-2014-mri-diagnosis-tmj-disc-perforation.md
+  - wiki/tmj/yura-2011-fat-saturated-t2-mri-disc-perforation.md
+  - wiki/tmj/kim-2021-deep-learning-mri-tmj-disc-perforation.md
+  - wiki/tmj/iwanaga-2023-tmj-disc-perforation-cadaveric-condyle.md
 tags: [tmj, anatomy, articular-disc, bilaminar-zone, lateral-pterygoid, disc-displacement, interactive]
 ---
 -->
@@ -86,6 +91,9 @@ tags: [tmj, anatomy, articular-disc, bilaminar-zone, lateral-pterygoid, disc-dis
   .stateNote{margin-top:8px;padding:10px 12px;border-radius:8px;background:var(--accent-bg);font-size:14.5px}
   .stateNote.alert{background:var(--warn-bg)}
   .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  .chipsBox{margin:-2px 0 14px;padding-bottom:14px;border-bottom:1px dashed var(--line)}
+  .chipsTitle{font-size:19px;font-weight:700;color:var(--text);margin:0 0 12px;padding-left:10px;border-left:4px solid var(--accent);line-height:1.25;letter-spacing:-.01em}
+  .chipsBox .chips{margin-top:0}
   .chips button.on{border-color:var(--sel);color:var(--sel);font-weight:700}
   .panel h2{font-size:20px;margin:0}
   .panel .en{color:var(--muted);font-size:13.5px;margin:0 0 10px}
@@ -117,7 +125,7 @@ tags: [tmj, anatomy, articular-disc, bilaminar-zone, lateral-pterygoid, disc-dis
   var HK='_cr_h_2026_12_02_tmj_anatomy_pathology_explorer';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261202-v3';
+  const PAGE_VERSION='20261202-v6';
   var VK='_cr_v_2026_12_02_tmj_anatomy_pathology_explorer';
   try{
     var sv=localStorage.getItem(VK);
@@ -171,10 +179,13 @@ tags: [tmj, anatomy, articular-disc, bilaminar-zone, lateral-pterygoid, disc-dis
       </div>
       <div id="badges" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:8px"></div>
       <div class="stateNote" id="stateNote"></div>
-      <div class="chips" id="chips" aria-label="구조 목록"></div>
     </div>
 
     <div class="card panel" id="panel" aria-live="polite">
+      <div class="chipsBox">
+        <h3 class="chipsTitle">해부학 구조물</h3>
+        <div class="chips" id="chips" aria-label="해부학 구조물 목록"></div>
+      </div>
       <h2 id="pTitle"></h2>
       <p class="en" id="pEn"></p>
       <div class="tabs" id="tabs"></div>
@@ -198,7 +209,7 @@ tags: [tmj, anatomy, articular-disc, bilaminar-zone, lateral-pterygoid, disc-dis
   <p class="foot">
     근거 종합: <a href="https://ezinternet.github.io/dentopedia/overviews/tmj-functional-anatomy-structure-role-failure-overview" target="_blank" rel="noopener">TMJ 기능해부 오버뷰</a> ·
     <a href="https://ezinternet.github.io/dentopedia/overviews/tmj-retrodiscal-tissue-disc-displacement-overview" target="_blank" rel="noopener">후방조직 오버뷰</a><br>
-    도식은 학습용 모식도이며 실제 비율과 다릅니다. 해부 배치 10편 중 9편은 초록만 확보했고, 사체 연구는 모두 고령 소표본입니다. 원판 무신경·후방조직 역학은 쥐·돼지 자료입니다.
+    도식은 학습용 모식도이며 실제 비율과 다릅니다. 2026-12-02 신규 15편 중 13편은 초록만 확보했고, 사체 연구는 모두 고령 소표본입니다. 원판 무신경·후방조직 역학은 쥐·돼지 자료입니다.
     <span class="tag u">일반 해부</span> 표시는 위키 논문이 아닌 표준 해부 서술입니다.
   </p>
 </div>
@@ -271,9 +282,9 @@ const S={
  condyle:{ko:'하악과두',en:'Mandibular condyle',
   role:['개구 초반 회전축, 후반엔 원판을 얹고 활주하는 운반체. TMJ는 <b>경첩+활주(ginglymo-arthrodial)</b> 관절. <span class="tag v">Young 2015</span>'],
   normal:['머리는 내외측으로 긴 타원형, 장축은 내측극이 약간 뒤(대후두공 방향)를 향하게 기울어 있다. <span class="tag v">Young 2015</span>'],
-  abn:['<b>피질 연속성 소실(미란·연골하낭종)</b>이 형태변화보다 진단 가중치가 크다. 편평화·피질 내 경화는 노화/리모델링과 구분 불가. <span class="tag v">Song 2023</span>','<b>후방 과두위치</b>는 TMD 지표로 신뢰할 수 없다(편측 TMD 57.1% vs 대조 30.0%, 그러나 감별 불가). <span class="tag v">Ma 2022</span>'],
+  abn:['<b>피질 연속성 소실(미란·연골하낭종)</b>이 형태변화보다 진단 가중치가 크다. 편평화·피질 내 경화는 노화/리모델링과 구분 불가. <span class="tag v">Song 2023</span>','영상의 <b>골극·편평화</b>는 원판 천공을 의심할 신호 — 사체에서 골극·편평화 동반 시 천공 면적↑, 골극은 단독으로 나타나지 않음, 80세 이상 천공 52.9%. <span class="tag v">Iwanaga 2023</span>','<b>후방 과두위치</b>는 TMD 지표로 신뢰할 수 없다(편측 TMD 57.1% vs 대조 30.0%, 그러나 감별 불가). <span class="tag v">Ma 2022</span>'],
   path:['TMJ 골관절염: 과부하 → HIF-1 → VEGF/MMP → 연골·연골하골 파괴. 임상기준(DC/TMD) 민감도 0.55·특이도 0.61이라 영상 필수. <span class="tag v">Song 2023</span>'],
-  refs:[R_('tmj/song-2023-understanding-tmj-osteoarthritis-pathophysiology','Song 2023'),R_('tmj/ma-2022-condyle-position-chewing-side-preference-cbct','Ma 2022 과두위치 CBCT'),R_('tmj/young-2015-internal-derangements-tmj-anatomy-diagnosis-management','Young 2015')]},
+  refs:[R_('tmj/song-2023-understanding-tmj-osteoarthritis-pathophysiology','Song 2023'),R_('tmj/ma-2022-condyle-position-chewing-side-preference-cbct','Ma 2022 과두위치 CBCT'),R_('tmj/iwanaga-2023-tmj-disc-perforation-cadaveric-condyle','Iwanaga 2023 천공·골변화'),R_('tmj/young-2015-internal-derangements-tmj-anatomy-diagnosis-management','Young 2015')]},
  discA:{ko:'관절원판 — 전방대',en:'Articular disc · anterior band (A)',
   role:['원판 앞 테두리. 두꺼운 테두리가 원판을 둥근 과두 위에 앉혀 두는 역할. <span class="tag v">Young 2015</span>','전방 부착: 위로 측두골, 아래로 과두(콜라겐 섬유), 그 사이에 외측익돌근. <span class="tag v">Young 2015</span>'],
   normal:['전방대 &lt; 후방대 두께, 내측 &gt; 외측 두께. <span class="tag v">Young 2015</span>'],
@@ -283,9 +294,9 @@ const S={
  discIZ:{ko:'관절원판 — 중간대',en:'Articular disc · intermediate zone (IZ)',
   role:['원판에서 <b>가장 얇은 중앙부</b>. 정상에서 과두와 관절융기 사이 하중 접촉부. <span class="tag u">일반 해부</span>'],
   normal:['양오목(biconcave), 중앙이 가장 얇다. <span class="tag v">Young 2015</span>','원판 전체가 <b>무신경</b>(pgp9.5 음성, 쥐). <span class="tag v">Alfaro 2025</span>'],
-  abn:['원판 자체 T2 변화는 환측에서만, 후방조직보다 작다. <span class="tag v">Kakimoto 2024</span>'],
+  abn:['원판 자체 T2 변화는 환측에서만, 후방조직보다 작다. <span class="tag v">Kakimoto 2024</span>','<b>천공 MRI 의심 징후</b>: 원판 변형(무정형 OR 44.9·안경형 11.7), 원판 중앙 신호변화, 골극, 과두 골수 저신호, 개구 시 골-골 접촉(OR 45.4). <span class="tag v">Kim 2021 · Millón Cruz 2024</span>','지방억제 T2에서 <b>원판 중앙의 국소 고신호</b> = 천공 (관절경과 7/7 일치, 소표본). <span class="tag v">Yura 2011</span>','<table><tr><th>연구</th><th>n</th><th>MRI 성능</th></tr><tr><td>Shen 2014</td><td>2,524</td><td>AUC 0.808 (양성판독 민감도 약 49%, 재계산)</td></tr><tr><td>Millón Cruz 2024</td><td>355</td><td>AUC 0.791, 민감 88.5%·특이 61.5%</td></tr><tr><td>Kim 2021</td><td>299</td><td>특징+MLP AUC 0.940 (내부검증)</td></tr></table>→ <b>민감하지만 특이도 낮은 선별검사</b>, 확진은 관절경.'],
   path:['원판은 통증을 만들지 않는다 — 변위는 기계적 사건이고 통증은 대신 눌리는 조직에서 온다. <span class="tag v">Alfaro 2025</span>','<b>중앙 천공</b>(원판 중앙·전방): 활막 증식 동반, 원인은 <b>만성 염증</b>. 관절경 유착박리·세척 결과가 후방 천공보다 좋다. <span class="tag v">Machon 2017</span>'],
-  refs:[R_('tmj/alfaro-2025-sensory-fiber-types-mouse-tmj','Alfaro 2025 TMJ 신경분포'),R_('tmj/kakimoto-2024-comparison-t2-values-displaced-unilateral','Kakimoto 2024 T2'),R_('tmj/machon-2017-tmj-disc-perforation-arthroscopy-retrospective','Machon 2017 원판 천공')]},
+  refs:[R_('tmj/alfaro-2025-sensory-fiber-types-mouse-tmj','Alfaro 2025 TMJ 신경분포'),R_('tmj/kakimoto-2024-comparison-t2-values-displaced-unilateral','Kakimoto 2024 T2'),R_('tmj/machon-2017-tmj-disc-perforation-arthroscopy-retrospective','Machon 2017 원판 천공'),R_('tmj/millon-cruz-2024-mri-reliability-tmj-disc-perforation','Millón Cruz 2024 MRI'),R_('tmj/kim-2021-deep-learning-mri-tmj-disc-perforation','Kim 2021 MRI+ML'),R_('tmj/yura-2011-fat-saturated-t2-mri-disc-perforation','Yura 2011 지방억제 T2'),R_('tmj/shen-2014-mri-diagnosis-tmj-disc-perforation','Shen 2014')]},
  discP:{ko:'관절원판 — 후방대',en:'Articular disc · posterior band (P)',
   role:['원판에서 <b>가장 두꺼운</b> 부분. 폐구 시 과두 정상부(11:30–12:30)에 걸려 원판을 붙잡는다. <span class="tag v">Young 2015</span>'],
   normal:['후방대 경계가 과두 11:30 위치보다 뒤. 내·외측은 측부(원판)인대로 과두극에 묶임. <span class="tag v">Young 2015 · Christo 2005</span>'],

@@ -15,20 +15,20 @@ tags: [navigation, category-index, tmj]
 > [!summary] 한국어 핵심요약
 > - **분야**: 턱관절·악관절장애
 > - **범위**: TMD diagnosis & management — arthrocentesis, splint therapy, pharmacotherapy, chronic pain, TMJ osteoarthritis, sleep bruxism; **관절탈구·탈위 (luxation & dislocation)** — acute anterior TMJ dislocation reduction technique & manual/closed/extraoral approaches, anaesthesia & sedation for reduction, recurre…
-> - **수록 논문**: 126편
+> - **수록 논문**: 131편
 
 ## Three-line Summary
 
 **Scope**: TMD diagnosis & management — arthrocentesis, splint therapy, pharmacotherapy, chronic pain, TMJ osteoarthritis, sleep bruxism; **관절탈구·탈위 (luxation & dislocation)** — acute anterior TMJ dislocation reduction technique & manual/closed/extraoral approaches, anaesthesia & sedation for reduction, recurrence-prevention injections, chronic/long-standing dislocation algorithm & surgical treatment, discipline consensus (e.g.
-**Indexed papers**: 126 papers in `wiki/tmj/`.
+**Indexed papers**: 131 papers in `wiki/tmj/`.
 
 ## 세줄요약
 
 **분야**: 턱관절·악관절장애
-**수록 논문**: 126편
+**수록 논문**: 131편
 **하위 카테고리**: 없음
 
-## Papers in this Category (126)
+## Papers in this Category (131)
 
 | Paper |
 |---|
@@ -83,12 +83,14 @@ tags: [navigation, category-index, tmj]
 | [[hoppe-2025-management-of-recurrent-temporomandibular-joint|Management of Recurrent Temporomandibular Joint Dislocation in Children: A Systematic Review]] |
 | [[hoppe-2026-peri-and-intraarticular-injections-with|Peri- and Intraarticular Injections with Isolable Treatment Effects in Recurrent Mandibular Dislocation: A Mapping Review of the Current Evidence]] |
 | [[ijoms-2023-arthrocentesis-conservative-tmd-sr-ma|A systematic review and meta-analysis of randomized controlled trials comparing arthrocentesis with conservative management for painful temporomandibular joint disorder]] |
+| [[iwanaga-2023-tmj-disc-perforation-cadaveric-condyle|Perforation of the temporomandibular joint disc: cadaveric anatomical study]] |
 | [[jeon-2024-chewing-difficulty-tmd-tooth-loss|A comparative analysis of older patients with chewing difficulties due to temporomandibular disorders and tooth loss]] |
 | [[jiang-2024-orofacial-pain-sleep-biobank|Relationships between orofacial pain and sleep: Analysis of UK biobank and genome-wide association studies data]] |
 | [[kakimoto-2024-comparison-t2-values-displaced-unilateral|Retrodiscal Tissue T2 Mapping in Unilateral Disc Displacement (Kakimoto 2024)]] |
 | [[kapos-2020-temporomandibular-disorders-aetiology-diagnosis-review|Temporomandibular disorders: a review of current concepts in aetiology, diagnosis and management]] |
 | [[khalifeh-2024-trismus-following-inferior-alveolar-nerve-block|Trismus Following Inferior Alveolar Nerve Block: A Case Report]] |
 | [[kim-2012-diagnosis-treatment-temporomandibular-disorder|Diagnosis and Treatment of Temporomandibular Disorder]] |
+| [[kim-2021-deep-learning-mri-tmj-disc-perforation|Using deep learning to predict temporomandibular joint disc perforation based on magnetic resonance imaging]] |
 | [[kim-2023-treatment-tmj-osteoarthritis|Treatment of TMJ Osteoarthritis]] |
 | [[koole-2019-spray-stretch-technique-mouth-opening|Spray and stretch technique and its effects on mouth opening]] |
 | [[lin-2026-rapid-reduction-of-temporomandibular-joint|Rapid reduction of temporomandibular joint dislocation with a modified and optimized patient-guided technique: a retrospective case series]] |
@@ -104,6 +106,7 @@ tags: [navigation, category-index, tmj]
 | [[mauro-2024-tmj-management-whats-new-scoping|Temporomandibular Disorders Management—What's New? A Scoping Review]] |
 | [[menendez-torre-2023-dry-needling-vs-manual-therapy-tmd-nma|Effectiveness of deep dry needling versus manual therapy in the treatment of myofascial temporomandibular disorders: a systematic review and network meta-analysis]] |
 | [[michiels-2023-somatosensory-tinnitus-diagnosis-treatment|Somatosensory Tinnitus: Recent Developments in Diagnosis and Treatment]] |
+| [[millon-cruz-2024-mri-reliability-tmj-disc-perforation|Reliability of magnetic resonance for temporomandibular joint disc perforation: A 12 years retrospective study]] |
 | [[minakuchi-2022-sleep-bruxism-management-sr|Managements of sleep bruxism in adult: A systematic review]] |
 | [[naralan-2026-masseter-muscle-stiffness-bruxism-myofascial|Masseter Muscle Stiffness in Bruxism and Myofascial Pain-Related Temporomandibular Disorders: A Systematic Review and Meta-Analysis of Quantitative Ultrasound Elastography Studies]] |
 | [[neff-2021-the-estmjs-european-society-of|The ESTMJS Consensus and Evidence-Based Recommendations on Management of Condylar Dislocation]] |
@@ -130,6 +133,7 @@ tags: [navigation, category-index, tmj]
 | [[saini-2024-evaluating-influence-sports-induced-trauma|Evaluating the influence of sports-induced trauma on temporomandibular disorders: A systematic review and meta-analysis]] |
 | [[salloum-2024-stabilization-splint-ultrasound-myofascial-pain-rct|Stabilization Splint vs. Ultrasound vs. TheraBite vs. Exercises for Myofascial Pain: 4-Arm RCT]] |
 | [[santana-mora-2021-asymmetry-chewing-chronic-tmd|Asymmetry of dental or joint anatomy or impaired chewing function contribute to chronic temporomandibular joint disorders]] |
+| [[shen-2014-mri-diagnosis-tmj-disc-perforation|Magnetic resonance imaging applied to the diagnosis of perforation of the temporomandibular joint]] |
 | [[singh-2024-occlusal-interventions-tmd-cochrane-sr|Occlusal interventions for managing temporomandibular disorders]] |
 | [[song-2023-understanding-tmj-osteoarthritis-pathophysiology|Understanding of Temporomandibular joint osteoarthritis: pathophysiology, epidemiology and diagnosis]] |
 | [[stolbizer-2020-anterior-dislocation-of-the-temporomandibular|Anterior dislocation of the temporomandibular joint: a simplified non-traumatic manual technique]] |
@@ -148,6 +152,7 @@ tags: [navigation, category-index, tmj]
 | [[yao-2023-chronic-tmd-pain-sr-nma-bmj|Management of chronic pain secondary to temporomandibular disorders: a systematic review and network meta-analysis of randomised trials]] |
 | [[young-2015-internal-derangements-tmj-anatomy-diagnosis-management|Internal derangements of the temporomandibular joint: A review of the anatomy, diagnosis, and management]] |
 | [[yuan-2026-distinct-mural-cells-fibroblasts-drive|Cellular Basis of Retrodiscal Tissue Remodeling After Disc Displacement (Yuan 2026)]] |
+| [[yura-2011-fat-saturated-t2-mri-disc-perforation|Diagnostic accuracy of fat-saturated T2-weighted magnetic resonance imaging in the diagnosis of perforation of the articular disc of the temporomandibular joint]] |
 | [[zhang-2020-occlusal-splint-tmd-rct-sr|Efficacy of occlusal splints in the treatment of temporomandibular disorders: a systematic review of randomized controlled trials]] |
 | [[zhang-2021-exercise-vs-splint-tmd-sr-ma|Effectiveness of exercise therapy versus occlusal splint therapy for the treatment of painful temporomandibular disorders: a systematic review and meta-analysis]] |
 | [[zhang-2024-arthrocentesis-injectable-agent-tmd-sr|Arthrocentesis with injectable agents for temporomandibular disorders]] |

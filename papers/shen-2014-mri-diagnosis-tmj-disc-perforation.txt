@@ -1,0 +1,55 @@
+Source: PubMed PMID 24530082 (abstract only; no PMCID / closed access per OpenAlex 2026-12-02)
+
+1. J Craniomaxillofac Surg. 2014 Sep;42(6):874-8. doi:
+10.1016/j.jcms.2014.01.001.  Epub 2014 Jan 21.
+
+Magnetic resonance imaging applied to the diagnosis of perforation of the 
+temporomandibular joint.
+
+Shen P(1), Huo L(1), Zhang SY(2), Yang C(3), Cai XY(1), Liu XM(1).
+
+Author information:
+(1)Department of Oral and Maxillofacial Surgery, Ninth People's Hospital, 
+College of Stomatology, Shanghai Jiao Tong University School of Medicine, 
+Shanghai Key Laboratory of Stomatology & Shanghai Research Institute of 
+Stomatology, No. 639, Zhi Zao Ju Rd, 200011 Shanghai, People's Republic of 
+China.
+(2)Department of Oral and Maxillofacial Surgery, Ninth People's Hospital, 
+College of Stomatology, Shanghai Jiao Tong University School of Medicine, 
+Shanghai Key Laboratory of Stomatology & Shanghai Research Institute of 
+Stomatology, No. 639, Zhi Zao Ju Rd, 200011 Shanghai, People's Republic of 
+China. Electronic address: [email redacted].
+(3)Department of Oral and Maxillofacial Surgery, Ninth People's Hospital, 
+College of Stomatology, Shanghai Jiao Tong University School of Medicine, 
+Shanghai Key Laboratory of Stomatology & Shanghai Research Institute of 
+Stomatology, No. 639, Zhi Zao Ju Rd, 200011 Shanghai, People's Republic of 
+China. Electronic address: [email redacted].
+
+OBJECTIVE: To investigate the diagnostic accuracy of magnetic resonance imaging 
+(MRI) for perforation of temporomandibular joint (TMJ).
+METHODS: Consecutive 1845 patients (2524 joints) diagnosed as internal 
+derangement (ID) of TMJ were collected from April 2003 to March 2010 in our 
+department. All the patients were examined by MRI and treated by arthroscopy or 
+open surgeries. The findings of interpreting MRI were recorded as positive, 
+suspicious and negative according to the MRI radiographic criteria. After 
+comparing the findings of MRI with those of arthroscopy or open surgeries, the 
+numbers of true positive, true negative, false positive and false negative were 
+obtained. Through SPSS16.0, receiver operator characteristic curve (ROC curve) 
+was made with 1-specificity as abscissa and the sensitivity as ordinate, and the 
+area under the ROC curve was calculated. According to the area, the diagnostic 
+value of MRI was evaluated.
+RESULTS: Arthroscopic or open surgeries findings confirmed that 207 joints had 
+disc perforation among all joints. MRI findings showed 189 joints were positive, 
+197 joints suspicious, and 2138 joints negative. The true positive accuracy of 
+MRI findings was 102/189 while true negative accuracy was 2075/2138. 42 of the 
+197 suspicious joints had perforation. The area under the ROC curve was 0.808 
+(0.77, 0.85), P < 0.05.
+CONCLUSION: We concluded that MRI proved to be a good modality to diagnose disc 
+perforation of TMJ, and the diagnostic result of disc perforation by MRI had 
+certain guiding significance in our clinical work.
+
+Copyright © 2014 European Association for Cranio-Maxillo-Facial Surgery. 
+Published by Elsevier Ltd. All rights reserved.
+
+DOI: 10.1016/j.jcms.2014.01.001
+PMID: 24530082 [Indexed for MEDLINE]
