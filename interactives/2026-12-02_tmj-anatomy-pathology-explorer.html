@@ -121,8 +121,13 @@ tags: [tmj, anatomy, articular-disc, bilaminar-zone, lateral-pterygoid, disc-dis
   .foot a{color:var(--accent)}
   .legend{display:flex;flex-wrap:wrap;gap:10px;font-size:12.5px;color:var(--muted);margin-top:6px}
   .legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:4px;vertical-align:-1px}
-  .callout{margin-top:16px}
-  .callout h3{margin:0 0 6px;font-size:16px}
+  /* 임상 결정 포인트: 강조 카드 */
+  .callout{margin-top:20px;border:3px solid var(--accent);border-radius:14px;background:#F3F8FB;padding:18px 20px 16px;box-shadow:0 4px 14px rgba(47,111,143,.12)}
+  .callout h3{margin:0 0 12px;font-size:22px;font-weight:700;color:var(--text);padding-left:12px;border-left:6px solid var(--accent);line-height:1.25;letter-spacing:-.01em}
+  .callout ul{margin:0;padding-left:20px}
+  .callout li{margin:8px 0;font-size:16px;line-height:1.6}
+  .callout li::marker{color:var(--accent)}
+  @media (max-width:520px){.callout{padding:14px 14px 12px}.callout h3{font-size:20px}.callout li{font-size:15px}}
 </style>
 <script>
 /* llm-wiki cache-refresh */
@@ -130,7 +135,7 @@ tags: [tmj, anatomy, articular-disc, bilaminar-zone, lateral-pterygoid, disc-dis
   var HK='_cr_h_2026_12_02_tmj_anatomy_pathology_explorer';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261202-v7';
+  const PAGE_VERSION='20261202-v8';
   var VK='_cr_v_2026_12_02_tmj_anatomy_pathology_explorer';
   try{
     var sv=localStorage.getItem(VK);
