@@ -1,0 +1,520 @@
+<!--
+---
+title: "출현각도 역치 조건부 위험 평가기"
+type: interactive
+date: 2026-12-02
+status: done
+category: prosth
+agenda: agenda/2026-12-02_emergence-angle-threshold-interactive.md
+source_wiki:
+  - wiki/overviews/emergence-angle-threshold-context-dependence-overview.md
+  - wiki/implants/mbl/han-2025-cad-cam-abutment-profile-angle-mbl.md
+  - wiki/implants/mbl/nam-2025-the-link-between-abutment-configuration.md
+  - wiki/implants/soft-tissue/misch-2025-abutment-height-emergence-angle-peri-implant-bone-loss.md
+  - wiki/implants/peri-implantitis/katafuchi-2018-restoration-contour-is-a-risk.md
+  - wiki/implants/mbl/atieh-2023-emergence-angle-contour-marginal-bone-loss-sr-ma.md
+  - wiki/implants/peri-implantitis/wang-2022-buccal-emergence-profile-peri-implant-rct.md
+  - wiki/implants/soft-tissue/siegenthaler-2022-convex-emergence-profile-mucosal-recession-rct.md
+tags: [emergence-angle, abutment, contour, marginal-bone-loss, peri-implantitis, prosthetic-design, calculator]
+---
+-->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>출현각도 역치 조건부 위험 평가기</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Helvetica Neue',sans-serif;background:#f5f4f0;color:#1a1a18;padding:1.25rem;min-height:100vh}
+h1{font-size:19px;font-weight:600;letter-spacing:-.01em}
+.sub{font-size:13px;color:#888780;margin-top:3px;margin-bottom:1.5rem;line-height:1.5}
+.layout{display:grid;grid-template-columns:1fr 1fr;gap:1rem;align-items:start}
+@media(max-width:680px){.layout{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid #d9d7cf;border-radius:10px;padding:1rem}
+.card+.card{margin-top:0}
+.section-title{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:#888780;margin-bottom:.7rem}
+.step-label{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:#1a1a18;color:#fff;font-size:11px;font-weight:700;margin-right:6px;flex-shrink:0}
+.row-title{display:flex;align-items:center;font-size:14px;font-weight:500;margin-bottom:.6rem}
+.btn-group{display:flex;gap:6px;flex-wrap:wrap}
+.btn{padding:6px 14px;border-radius:6px;border:1.5px solid #c8c6be;background:#f5f4f0;font-size:13.5px;cursor:pointer;transition:all .12s;color:#1a1a18;font-family:inherit}
+.btn:hover{border-color:#888780;background:#eeece4}
+.btn.active{background:#1a1a18;border-color:#1a1a18;color:#fff}
+.btn.active-green{background:#1D9E75;border-color:#1D9E75;color:#fff}
+.btn.active-amber{background:#C07820;border-color:#C07820;color:#fff}
+.btn.active-red{background:#C0392B;border-color:#C0392B;color:#fff}
+.field-row{margin-bottom:.85rem}
+.field-label{font-size:13px;color:#5f5e5a;margin-bottom:.35rem}
+input[type=number]{width:90px;padding:6px 10px;border:1.5px solid #c8c6be;border-radius:6px;font-size:14px;font-family:inherit;background:#f9f8f5;color:#1a1a18;outline:none}
+input[type=number]:focus{border-color:#1a1a18}
+.unit{font-size:13px;color:#888780;margin-left:5px}
+.divider{border:none;border-top:1px solid #e8e6de;margin:1rem 0}
+/* results */
+.result-card{background:#fff;border:1px solid #d9d7cf;border-radius:10px;padding:1rem;position:sticky;top:1rem}
+.result-block{margin-bottom:.9rem}
+.result-block:last-child{margin-bottom:0}
+.r-label{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:#888780;margin-bottom:.4rem}
+.cluster-box{border-radius:8px;padding:.6rem .9rem;font-size:14px;font-weight:500;line-height:1.5}
+.cluster-sw{background:#FAEEDA;border:1.5px solid #E8A84E;color:#6B3A05}
+.cluster-sn{background:#FEF3DD;border:1.5px solid #E8C47E;color:#7A5010}
+.cluster-lw{background:#EAF3DE;border:1.5px solid #7DC95A;color:#2A5A10}
+.cluster-ln{background:#E6F7EF;border:1.5px solid #1D9E75;color:#0D5C3A}
+.cluster-na{background:#f1efe8;border:1.5px solid #c8c6be;color:#5f5e5a}
+.angle-box{border-radius:8px;padding:.6rem .9rem;font-size:14px;line-height:1.5}
+.angle-over{background:#FCEBEB;border:1.5px solid #E0837A;color:#6B1A14}
+.angle-ok{background:#E6F7EF;border:1.5px solid #1D9E75;color:#0D5C3A}
+.angle-ns{background:#f1efe8;border:1.5px solid #c8c6be;color:#5f5e5a}
+.contour-box{border-radius:8px;padding:.6rem .9rem;font-size:14px;line-height:1.5}
+.contour-bad{background:#FCEBEB;border:1.5px solid #E0837A;color:#6B1A14}
+.contour-ok{background:#E6F7EF;border:1.5px solid #1D9E75;color:#0D5C3A}
+.risk-pill{display:inline-flex;align-items:center;gap:5px;padding:4px 12px;border-radius:20px;font-size:13px;font-weight:600}
+.risk-low{background:#E6F7EF;color:#0D5C3A}
+.risk-mod{background:#FEF3DD;color:#7A5010}
+.risk-high{background:#FAEEDA;color:#6B3A05}
+.risk-crit{background:#FCEBEB;color:#6B1A14}
+.reco-list{list-style:none;padding:0}
+.reco-list li{font-size:13px;line-height:1.55;padding:5px 0;border-bottom:1px solid #f1efe8;color:#2a2a26}
+.reco-list li:last-child{border-bottom:none}
+.reco-list li::before{content:"→ ";color:#888780;font-size:12px}
+.ref-row{font-size:11.5px;color:#aaa89e;margin-top:4px}
+.tissue-msg{background:#f1efe8;border:1px solid #c8c6be;border-radius:8px;padding:.8rem 1rem;font-size:14px;color:#5f5e5a;line-height:1.6;margin-top:.5rem}
+.placeholder{font-size:13.5px;color:#aaa89e;line-height:1.6;text-align:center;padding:2rem 1rem}
+.small{font-size:12px;color:#888780}
+</style>
+<script>
+const PAGE_VERSION = '20261202-v1';
+const _VK = 'emergence_angle_ver';
+const _HK = 'emergence_angle_hidden';
+try {
+  const sv = localStorage.getItem(_VK);
+  if (sv && sv !== PAGE_VERSION) { localStorage.setItem(_VK, PAGE_VERSION); location.reload(true); }
+  else localStorage.setItem(_VK, PAGE_VERSION);
+} catch(e) {}
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) {
+    try { localStorage.setItem(_HK, Date.now()); } catch(e) {}
+  } else {
+    try {
+      const ht = parseInt(localStorage.getItem(_HK) || '0');
+      if (ht && (Date.now() - ht) > 30 * 60 * 1000) {
+        localStorage.setItem(_HK, '0');
+        location.reload(true);
+      }
+    } catch(e) {}
+  }
+});
+</script>
+</head>
+<body>
+<!-- llm-wiki cache-refresh -->
+<h1>출현각도 역치 조건부 위험 평가기</h1>
+<p class="sub">측정 깊이·기준점·지대주 높이·윤곽·임플란트 형태에 따른 맞춤 역치 판정<br>
+Han 2025 · Nam 2025 · Misch 2025 · Katafuchi 2018 · Atieh 2023 · Siegenthaler 2022</p>
+
+<div class="layout">
+<!-- ===== LEFT: INPUTS ===== -->
+<div>
+
+  <!-- STEP 1: 임플란트 유형 -->
+  <div class="card">
+    <div class="row-title"><span class="step-label">1</span>임플란트 유형</div>
+    <div class="btn-group">
+      <button class="btn" id="btn-bone" onclick="setParam('implant','bone')">골수준 (Bone-level)</button>
+      <button class="btn" id="btn-tissue" onclick="setParam('implant','tissue')">조직수준 (Tissue-level)</button>
+    </div>
+    <div id="tissue-msg" class="tissue-msg" style="display:none">
+      조직수준 임플란트에서는 출현각도와 임플란트주위염 (Peri-implantitis, PI)·변연골소실 (Marginal Bone Loss, MBL)의 연관이 없습니다 (Katafuchi 2018, cross-sectional). 30° 규칙은 <strong>골수준 임플란트 근거</strong>이므로 이 도구는 적용되지 않습니다.
+    </div>
+  </div>
+
+  <!-- STEP 2: 보철 파라미터 -->
+  <div class="card" id="prosth-section" style="display:none;margin-top:.75rem">
+    <div class="row-title"><span class="step-label">2</span>보철 파라미터</div>
+
+    <div class="field-row">
+      <div class="field-label">경점막 지대주 높이 (Transmucosal Abutment Height, TmAH)</div>
+      <div style="display:flex;align-items:center;gap:8px">
+        <input type="number" id="tmah" min="0" max="15" step="0.1" placeholder="예: 2.5" oninput="compute()">
+        <span class="unit">mm</span>
+      </div>
+      <div class="small" style="margin-top:4px">Misch 2025 역치: 2 mm — 짧은(&lt;2 mm) vs 긴(≥2 mm)</div>
+    </div>
+
+    <div class="field-row">
+      <div class="field-label">출현 윤곽 (Contour)</div>
+      <div class="btn-group">
+        <button class="btn" id="btn-concave" onclick="setParam('contour','concave')">오목/평탄 (Concave/Flat)</button>
+        <button class="btn" id="btn-convex" onclick="setParam('contour','convex')">볼록 (Convex)</button>
+      </div>
+    </div>
+
+    <div class="field-row">
+      <div class="field-label">출현각도 (Emergence Angle)</div>
+      <div style="display:flex;align-items:center;gap:8px">
+        <input type="number" id="ea" min="0" max="90" step="0.5" placeholder="예: 28" oninput="compute()">
+        <span class="unit">°</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- STEP 3: 측정 프로토콜 -->
+  <div class="card" id="proto-section" style="display:none;margin-top:.75rem">
+    <div class="row-title"><span class="step-label">3</span>각도 측정 프로토콜</div>
+    <p class="small" style="margin-bottom:.8rem;line-height:1.5">역치 판정의 전제 조건. 연구마다 다른 프로토콜을 사용하므로 비교하려면 먼저 고정해야 합니다.</p>
+
+    <div class="field-row">
+      <div class="field-label">식립 깊이</div>
+      <div class="btn-group">
+        <button class="btn" id="btn-equi" onclick="setParam('depth','equi')">골정 (Equicrestal)</button>
+        <button class="btn" id="btn-sub" onclick="setParam('depth','sub')">골하 &gt;1 mm (Subcrestal)</button>
+      </div>
+    </div>
+
+    <div class="field-row">
+      <div class="field-label">기준점 (Reference)</div>
+      <div class="btn-group">
+        <button class="btn" id="btn-platform" onclick="setParam('ref','platform')">플랫폼 기준</button>
+        <button class="btn" id="btn-bonecrest" onclick="setParam('ref','bonecrest')">골정 기준</button>
+      </div>
+    </div>
+
+    <div class="field-row">
+      <div class="field-label">측정 깊이 창</div>
+      <div class="btn-group">
+        <button class="btn" id="btn-z01" onclick="setParam('zone','0-1')">0–1 mm</button>
+        <button class="btn" id="btn-z12" onclick="setParam('zone','1-2')">1–2 mm</button>
+        <button class="btn" id="btn-z23" onclick="setParam('zone','2-3')">2–3 mm</button>
+      </div>
+    </div>
+
+    <div class="field-row" style="margin-bottom:0">
+      <div class="field-label">측정 방향</div>
+      <div class="btn-group">
+        <button class="btn" id="btn-mesial" onclick="setParam('side','mesial')">근심 (Mesial)</button>
+        <button class="btn" id="btn-distal" onclick="setParam('side','distal')">원심 (Distal)</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ===== RIGHT: RESULTS ===== -->
+<div>
+  <div class="result-card" id="result-panel">
+    <div id="result-placeholder" class="placeholder">
+      임플란트 유형을 선택하면<br>평가가 시작됩니다.
+    </div>
+
+    <div id="result-content" style="display:none">
+
+      <!-- Cluster -->
+      <div class="result-block">
+        <div class="r-label">지대주 높이 × 각도 집합 (Misch 2025)</div>
+        <div id="cluster-box" class="cluster-box cluster-na">—</div>
+        <div class="ref-row" id="cluster-ref"></div>
+      </div>
+
+      <div class="divider"></div>
+
+      <!-- Angle threshold -->
+      <div class="result-block">
+        <div class="r-label">각도 역치 판정 (Han 2025)</div>
+        <div id="angle-box" class="angle-box angle-ns">—</div>
+        <div class="ref-row" id="angle-ref"></div>
+      </div>
+
+      <div class="divider"></div>
+
+      <!-- Contour -->
+      <div class="result-block">
+        <div class="r-label">윤곽 위험도</div>
+        <div id="contour-box" class="contour-box contour-ok">—</div>
+        <div class="ref-row" id="contour-ref"></div>
+      </div>
+
+      <div class="divider"></div>
+
+      <!-- Overall -->
+      <div class="result-block">
+        <div class="r-label">종합 위험도</div>
+        <div id="overall-risk"></div>
+      </div>
+
+      <div class="divider"></div>
+
+      <!-- Recommendations -->
+      <div class="result-block">
+        <div class="r-label">임상 권고</div>
+        <ul class="reco-list" id="reco-list"></ul>
+      </div>
+
+    </div>
+  </div>
+</div>
+</div>
+
+<script>
+// ── State ──────────────────────────────────────────────
+const S = {
+  implant: null,   // 'bone' | 'tissue'
+  tmah: null,      // number mm
+  contour: null,   // 'concave' | 'convex'
+  ea: null,        // number degrees
+  depth: null,     // 'equi' | 'sub'
+  ref: null,       // 'platform' | 'bonecrest'
+  zone: null,      // '0-1' | '1-2' | '2-3'
+  side: null,      // 'mesial' | 'distal'
+};
+
+// Han 2025 thresholds by [zone][side]
+const HAN_THRESH = {
+  '0-1': { mesial: 34, distal: 28 },
+  '1-2': { mesial: 33, distal: 20 },
+  '2-3': null,  // not significant in EI/SB; SI unknown
+};
+
+function setParam(key, val) {
+  S[key] = val;
+  // Update button styles
+  const groups = {
+    implant: ['btn-bone','btn-tissue'],
+    contour: ['btn-concave','btn-convex'],
+    depth:   ['btn-equi','btn-sub'],
+    ref:     ['btn-platform','btn-bonecrest'],
+    zone:    ['btn-z01','btn-z12','btn-z23'],
+    side:    ['btn-mesial','btn-distal'],
+  };
+  const ids = {
+    implant: {bone:'btn-bone', tissue:'btn-tissue'},
+    contour: {concave:'btn-concave', convex:'btn-convex'},
+    depth:   {equi:'btn-equi', sub:'btn-sub'},
+    ref:     {platform:'btn-platform', bonecrest:'btn-bonecrest'},
+    zone:    {'0-1':'btn-z01','1-2':'btn-z12','2-3':'btn-z23'},
+    side:    {mesial:'btn-mesial', distal:'btn-distal'},
+  };
+  if (groups[key]) {
+    groups[key].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.classList.remove('active','active-green','active-amber','active-red');
+    });
+    const activeId = ids[key][val];
+    if (activeId) document.getElementById(activeId).classList.add('active');
+  }
+
+  // Show/hide sections
+  if (key === 'implant') {
+    const isBone = val === 'bone';
+    document.getElementById('tissue-msg').style.display = isBone ? 'none' : 'block';
+    document.getElementById('prosth-section').style.display = isBone ? 'block' : 'none';
+    document.getElementById('proto-section').style.display = isBone ? 'block' : 'none';
+  }
+  compute();
+}
+
+function readInputs() {
+  S.tmah = parseFloat(document.getElementById('tmah').value) || null;
+  S.ea   = parseFloat(document.getElementById('ea').value)   || null;
+}
+
+function compute() {
+  readInputs();
+
+  const content = document.getElementById('result-content');
+  const placeholder = document.getElementById('result-placeholder');
+
+  if (!S.implant) {
+    content.style.display = 'none';
+    placeholder.style.display = 'block';
+    return;
+  }
+  if (S.implant === 'tissue') {
+    content.style.display = 'none';
+    placeholder.style.display = 'block';
+    placeholder.innerHTML = '<span style="color:#888780;font-size:14px;line-height:1.6">조직수준 임플란트 — 근거 없음<br><span style="font-size:12px">Katafuchi 2018: 연관 없음</span></span>';
+    return;
+  }
+
+  content.style.display = 'block';
+  placeholder.style.display = 'none';
+
+  // ── 1. Cluster (Misch 2025) ──
+  const clusterBox = document.getElementById('cluster-box');
+  const clusterRef = document.getElementById('cluster-ref');
+  let clusterKey = null;
+
+  if (S.tmah !== null && S.ea !== null) {
+    const short = S.tmah < 2;
+    const wide  = S.ea >= 30;
+    if (short && wide)   clusterKey = 'SW';
+    else if (short)      clusterKey = 'SN';
+    else if (wide)       clusterKey = 'LW';
+    else                 clusterKey = 'LN';
+  } else if (S.tmah !== null) {
+    clusterKey = S.tmah < 2 ? 'SHORT' : 'LONG';
+  } else if (S.ea !== null) {
+    clusterKey = S.ea >= 30 ? 'WIDE' : 'NARROW';
+  }
+
+  const clusterData = {
+    SW: { cls:'cluster-sw', text:'SW — 짧은 지대주 &lt;2 mm + 넓은 각도 ≥30°', sub:'MBL 0.79 mm · 주위염 OR 4.19 (Misch 2025)', ref:'Misch 2025: SW vs LW +0.43 mm (p=0.001); 5회 임플란트 실패 전부 SW' },
+    SN: { cls:'cluster-sn', text:'SN — 짧은 지대주 &lt;2 mm + 좁은 각도 &lt;30°', sub:'MBL 0.46 mm (Misch 2025)', ref:'Misch 2025: SN vs LN +0.20 mm (p=0.013)' },
+    LW: { cls:'cluster-lw', text:'LW — 긴 지대주 ≥2 mm + 넓은 각도 ≥30°', sub:'MBL 0.27 mm — LN과 유의차 없음 (Misch 2025)', ref:'Misch 2025: LW vs LN +0.08 mm (p=0.444) — 높이가 넓은 각도를 중화' },
+    LN: { cls:'cluster-ln', text:'LN — 긴 지대주 ≥2 mm + 좁은 각도 &lt;30°', sub:'MBL 0.26 mm — 최저 (Misch 2025)', ref:'Misch 2025: 7.43년 추적, 192개 골수준 임플란트' },
+  };
+  const partialData = {
+    SHORT: { cls:'cluster-sw', text:'짧은 지대주 &lt;2 mm', sub:'각도 입력 시 SW(넓음) 또는 SN(좁음)으로 분류됩니다', ref:'' },
+    LONG:  { cls:'cluster-ln', text:'긴 지대주 ≥2 mm', sub:'각도 입력 시 LW(넓음) 또는 LN(좁음)으로 분류됩니다', ref:'' },
+    WIDE:  { cls:'cluster-sw', text:'넓은 각도 ≥30°', sub:'지대주 높이 입력 시 SW(짧음) 또는 LW(긴)으로 분류됩니다', ref:'' },
+    NARROW:{ cls:'cluster-ln', text:'좁은 각도 &lt;30°', sub:'지대주 높이 입력 시 SN(짧음) 또는 LN(긴)으로 분류됩니다', ref:'' },
+  };
+
+  if (clusterKey && clusterData[clusterKey]) {
+    const d = clusterData[clusterKey];
+    clusterBox.className = 'cluster-box ' + d.cls;
+    clusterBox.innerHTML = `<strong>${d.text}</strong><br><span style="font-size:13px;opacity:.85">${d.sub}</span>`;
+    clusterRef.textContent = d.ref;
+  } else if (clusterKey && partialData[clusterKey]) {
+    const d = partialData[clusterKey];
+    clusterBox.className = 'cluster-box ' + d.cls;
+    clusterBox.innerHTML = `<strong>${d.text}</strong><br><span style="font-size:13px;opacity:.85">${d.sub}</span>`;
+    clusterRef.textContent = d.ref;
+  } else {
+    clusterBox.className = 'cluster-box cluster-na';
+    clusterBox.innerHTML = '지대주 높이와 출현각도를 입력하면 집합이 표시됩니다.';
+    clusterRef.textContent = '';
+  }
+
+  // ── 2. Angle threshold (Han 2025) ──
+  const angleBox = document.getElementById('angle-box');
+  const angleRef = document.getElementById('angle-ref');
+
+  if (!S.ea && S.ea !== 0) {
+    angleBox.className = 'angle-box angle-ns';
+    angleBox.innerHTML = '출현각도를 입력하면 역치 판정이 표시됩니다.';
+    angleRef.textContent = '';
+  } else if (!S.zone || !S.side) {
+    angleBox.className = 'angle-box angle-ns';
+    angleBox.innerHTML = '측정 깊이 창과 방향을 선택하면 역치와 비교합니다.';
+    angleRef.textContent = 'Han 2025: 깊이·방향별 역치 (0–1mm: 근심 34°/원심 28°; 1–2mm: 근심 33°/원심 20°)';
+  } else if (S.zone === '2-3') {
+    // Check reference/depth combo
+    const isSI = S.depth === 'sub' && S.ref === 'platform';
+    if (isSI) {
+      angleBox.className = 'angle-box angle-ns';
+      angleBox.innerHTML = `2–3 mm 창, 골하 + 플랫폼 기준 (SI): Nam 2025에서 유의하지만 실제 역치값이 초록에 없음.<br><span style="font-size:12.5px;opacity:.8">방향: ${S.side === 'mesial' ? '근심' : '원심'} · 각도: ${S.ea}°</span>`;
+      angleRef.textContent = 'Nam 2025: SI 프로토콜은 0–1·1–2·2–3mm 모두 유의; 절삭값 미공개 (초록만)';
+    } else {
+      angleBox.className = 'angle-box angle-ns';
+      angleBox.innerHTML = `2–3 mm 창은 골정/플랫폼 기준(EI)·골하/골정 기준(SB)에서 무의미합니다 (Han 2025, p>.05).<br><span style="font-size:12.5px;opacity:.8">각도 ${S.ea}° · 역치 판정 불필요한 창</span>`;
+      angleRef.textContent = 'Han 2025: 2–3mm에서 각도–MBL 상관 p>.05; 의미있는 창은 0–2mm';
+    }
+  } else {
+    const thresh = HAN_THRESH[S.zone] ? HAN_THRESH[S.zone][S.side] : null;
+    if (!thresh) {
+      angleBox.className = 'angle-box angle-ns';
+      angleBox.innerHTML = '측정 조건에 맞는 역치를 찾을 수 없습니다.';
+      angleRef.textContent = '';
+    } else if (S.ea > thresh) {
+      angleBox.className = 'angle-box angle-over';
+      angleBox.innerHTML = `<strong>역치 초과</strong> — ${S.ea}° &gt; ${thresh}° (${S.zone} mm · ${S.side === 'mesial' ? '근심' : '원심'})<br><span style="font-size:12.5px;opacity:.85">이 창에서 MBL과의 유의한 상관 구간 (Han 2025)</span>`;
+      angleRef.textContent = `Han 2025: C-index 역치 ${S.zone}mm ${S.side === 'mesial' ? '근심' : '원심'} = ${thresh}°; 접합부 0–2mm 창에서 볼록 프로파일이 모든 추적 시점에서 더 높은 MBL (p<.001)`;
+    } else {
+      angleBox.className = 'angle-box angle-ok';
+      angleBox.innerHTML = `<strong>역치 이하</strong> — ${S.ea}° ≤ ${thresh}° (${S.zone} mm · ${S.side === 'mesial' ? '근심' : '원심'})<br><span style="font-size:12.5px;opacity:.85">이 창에서 허용 범위 (Han 2025)</span>`;
+      angleRef.textContent = `Han 2025: ${S.zone}mm ${S.side === 'mesial' ? '근심' : '원심'} 역치 ${thresh}°; 역치가 측정 깊이·방향마다 20–34° 범위로 달라짐`;
+    }
+  }
+
+  // ── 3. Contour ──
+  const contourBox = document.getElementById('contour-box');
+  const contourRef = document.getElementById('contour-ref');
+
+  if (!S.contour) {
+    contourBox.className = 'contour-box contour-ok';
+    contourBox.innerHTML = '윤곽 형태를 선택하면 위험도가 표시됩니다.';
+    contourRef.textContent = '';
+  } else if (S.contour === 'convex') {
+    contourBox.className = 'contour-box contour-bad';
+    contourBox.innerHTML = `<strong>볼록 윤곽 — 독립적 위험 인자</strong><br>
+      <span style="font-size:12.5px;opacity:.85">주위염 RR 2.32 · 연조직 퇴축 OR 12.69<br>볼록 + &gt;30° → 주위염 37.8% (각도×윤곽 상호작용 p=.003)</span>`;
+    contourRef.textContent = 'Atieh 2023: 볼록 윤곽 PI RR 2.32 (p=.02) · Siegenthaler 2022: 볼록 연조직 퇴축 64.3% vs 오목 14.3% (OR 12.69, p=.01) · Katafuchi 2018: 볼록+>30° 37.8%';
+  } else {
+    contourBox.className = 'contour-box contour-ok';
+    contourBox.innerHTML = `<strong>오목/평탄 윤곽 — 선호 형태</strong><br>
+      <span style="font-size:12.5px;opacity:.85">연조직 퇴축 14.3% (볼록 64.3% 대비) · Prpic 2026 scoping: 오목이 일관되게 연조직 안정 유리</span>`;
+    contourRef.textContent = 'Siegenthaler 2022: 오목 연조직 퇴축 14.3% vs 볼록 64.3% (MBL은 차이 없음; p=.599) · Prpic 2026: 오목이 일관되게 유리';
+  }
+
+  // ── 4. Overall risk ──
+  const overallEl = document.getElementById('overall-risk');
+  let riskScore = 0;
+  let riskParts = [];
+
+  if (clusterKey === 'SW') { riskScore += 3; riskParts.push('SW 집합(가장 위험)'); }
+  else if (clusterKey === 'SN') { riskScore += 2; riskParts.push('SN 집합(짧은 지대주)'); }
+  else if (clusterKey === 'LW') { riskScore += 1; riskParts.push('LW 집합(넓은 각도)'); }
+  else if (clusterKey === 'LN') { riskParts.push('LN 집합(최저 위험)'); }
+
+  if (S.contour === 'convex') { riskScore += 2; riskParts.push('볼록 윤곽'); }
+
+  // angle threshold exceeded?
+  const zone = S.zone;
+  const side = S.side;
+  const thresh2 = (zone && side && HAN_THRESH[zone]) ? HAN_THRESH[zone][side] : null;
+  if (thresh2 && S.ea > thresh2) { riskScore += 1; riskParts.push(`각도 역치 초과(${S.ea}°>`+thresh2+'°)'); }
+
+  let riskClass, riskLabel;
+  if (riskParts.length === 0) {
+    overallEl.innerHTML = '<span class="small" style="color:#aaa89e">모든 파라미터를 입력하면 종합 위험도가 계산됩니다.</span>';
+  } else {
+    if (riskScore >= 5)      { riskClass = 'risk-crit'; riskLabel = '최고위험 ⬛'; }
+    else if (riskScore >= 3) { riskClass = 'risk-high'; riskLabel = '높음 🔴'; }
+    else if (riskScore >= 1) { riskClass = 'risk-mod';  riskLabel = '보통 🟡'; }
+    else                     { riskClass = 'risk-low';  riskLabel = '낮음 🟢'; }
+    overallEl.innerHTML = `<span class="risk-pill ${riskClass}">${riskLabel}</span>
+      <div style="font-size:12px;color:#888780;margin-top:6px">${riskParts.join(' + ')}</div>`;
+  }
+
+  // ── 5. Recommendations ──
+  const recoList = document.getElementById('reco-list');
+  const recos = [];
+
+  // Always: measurement protocol first
+  if (!S.zone || !S.ref || !S.depth) {
+    recos.push('각도를 측정하기 전에 프로토콜을 먼저 고정하세요: 식립 깊이·기준점·깊이 창·방향 — 미명시 숫자는 문헌의 30°와 비교할 수 없습니다 (Han 2025, Nam 2025).');
+  }
+
+  // Height
+  if (S.tmah !== null && S.tmah < 2) {
+    recos.push(`지대주 높이 ${S.tmah} mm — 2 mm 미만입니다. 가능하면 ≥2 mm로 증가를 검토하세요. 높이 1 mm 증가마다 "MBL 발생" 가능성 OR 0.63으로 감소 (Misch 2025, p=0.003). 각도 조정보다 높이가 더 큰 레버입니다.`);
+  } else if (S.tmah !== null) {
+    recos.push(`지대주 높이 ${S.tmah} mm — ≥2 mm 확보됨. LW(높이+넓은 각도) vs LN(높이+좁은 각도)의 MBL 차이는 0.08 mm (p=0.444)으로 무의미 — 높이가 넓은 각도의 위험을 중화합니다 (Misch 2025).`);
+  } else {
+    recos.push('지대주 높이를 입력하세요 — 높이 ≥2 mm는 각도보다 큰 레버이며, MBL 발생 여부를 가장 잘 예측하는 단일 변수입니다 (Misch 2025).');
+  }
+
+  // Contour
+  if (S.contour === 'convex') {
+    recos.push('볼록 윤곽을 오목/평탄으로 변경을 고려하세요. 윤곽은 각도보다 독립적이고 더 강한 위험 인자입니다 (PI RR 2.32, 연조직 퇴축 OR 12.69). 각도를 미세 조정하기 전에 윤곽을 먼저 수정하세요.');
+  } else if (S.contour === 'concave') {
+    recos.push('오목/평탄 윤곽 — 선호 형태 확인됨. 연조직 안정성에서 볼록 대비 일관되게 유리 (Siegenthaler 2022, Prpic 2026).');
+  }
+
+  // Angle vs threshold
+  if (thresh2 && S.ea > thresh2) {
+    recos.push(`출현각도(${S.ea}°)가 이 창(${zone}mm · ${side === 'mesial' ? '근심' : '원심'})의 역치(${thresh2}°)를 초과합니다. 각도 감소를 고려하되, 실제 역치는 측정 깊이·방향에 따라 20–34°로 달라집니다 — 단일 합격선으로 쓰지 마세요.`);
+  } else if (thresh2) {
+    recos.push(`출현각도(${S.ea}°)가 이 창(${zone}mm · ${side === 'mesial' ? '근심' : '원심'})의 역치(${thresh2}°) 이하입니다. 단, 2–3 mm 창이나 다른 방향도 확인하세요.`);
+  }
+
+  // Implant type note
+  recos.push('이 평가는 골수준 임플란트에만 유효합니다. 플랫폼 스위칭 여부: Atieh 2023에서 플랫폼 비전환(matched) 임플란트에서 ≤30°의 MBL 이득이 더 뚜렷했습니다.');
+
+  // Soft tissue endpoint note
+  recos.push('연조직 퇴축(Wang 2022, Siegenthaler 2022)과 MBL(Misch 2025)은 별도 엔드포인트입니다 — 한쪽의 null 결과가 다른 쪽 위험을 지우지 않습니다.');
+
+  recoList.innerHTML = recos.map(r => `<li>${r}</li>`).join('');
+}
+</script>
+</body>
+</html>
