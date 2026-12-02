@@ -91,6 +91,9 @@ tags: [tmj, anatomy, articular-disc, bilaminar-zone, lateral-pterygoid, disc-dis
   .stateNote{margin-top:8px;padding:10px 12px;border-radius:8px;background:var(--accent-bg);font-size:14.5px}
   .stateNote.alert{background:var(--warn-bg)}
   .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  .chipsBox{margin:-2px 0 14px;padding-bottom:14px;border-bottom:1px dashed var(--line)}
+  .chipsTitle{font-size:14px;font-weight:700;color:var(--muted);margin:0 0 8px;letter-spacing:.02em}
+  .chipsBox .chips{margin-top:0}
   .chips button.on{border-color:var(--sel);color:var(--sel);font-weight:700}
   .panel h2{font-size:20px;margin:0}
   .panel .en{color:var(--muted);font-size:13.5px;margin:0 0 10px}
@@ -122,7 +125,7 @@ tags: [tmj, anatomy, articular-disc, bilaminar-zone, lateral-pterygoid, disc-dis
   var HK='_cr_h_2026_12_02_tmj_anatomy_pathology_explorer';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261202-v4';
+  const PAGE_VERSION='20261202-v5';
   var VK='_cr_v_2026_12_02_tmj_anatomy_pathology_explorer';
   try{
     var sv=localStorage.getItem(VK);
@@ -176,10 +179,13 @@ tags: [tmj, anatomy, articular-disc, bilaminar-zone, lateral-pterygoid, disc-dis
       </div>
       <div id="badges" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:8px"></div>
       <div class="stateNote" id="stateNote"></div>
-      <div class="chips" id="chips" aria-label="구조 목록"></div>
     </div>
 
     <div class="card panel" id="panel" aria-live="polite">
+      <div class="chipsBox">
+        <h3 class="chipsTitle">해부학 구조물</h3>
+        <div class="chips" id="chips" aria-label="해부학 구조물 목록"></div>
+      </div>
       <h2 id="pTitle"></h2>
       <p class="en" id="pEn"></p>
       <div class="tabs" id="tabs"></div>
