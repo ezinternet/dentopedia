@@ -1,0 +1,35 @@
+Source: PubMed PMID 36241801 (abstract only; no PMCID / closed access per OpenAlex 2026-12-02)
+
+1. Br Dent J. 2022 Oct;233(7):539-546. doi: 10.1038/s41415-022-5082-0. Epub 2022 
+Oct 14.
+
+Temporomandibular joint anatomy, function and clinical relevance.
+
+Wilkie G(1), Al-Ani Z(2).
+
+Author information:
+(1)University of Glasgow, Glasgow, UK. [email redacted].
+(2)Senior Lecturer, Restorative Dentistry, Glasgow Dental Hospital and School, 
+University of Glasgow, Glasgow, UK.
+
+The articulatory system comprises the temporomandibular joints (TMJs), 
+intra-articular discs, mandibular/jaw muscles and occlusion. In the simplest 
+terms, the TMJ is the articulation between the upper and lower jaws. The teeth 
+form the contacts between the upper and lower jaws and the muscles are the 
+motors that move the mandible. This system is unique in that the TMJs are 
+paired; any stimulus that affects one joint or any other single part of the 
+articulatory system can have a 'knock-on effect' in the rest of the system.It is 
+important to have a good understanding of anatomy, not only to be able to 
+differentiate between what is physiological and what is pathological, but also 
+to understand the objectives of some treatment options. Sound knowledge of 
+anatomy is essential and an appreciation of the anatomical features associated 
+with the TMJ can serve as a foundation for understanding the clinical management 
+of temporomandibular disorders.This article reviews the functional anatomical 
+features of the articulatory system with a look at the clinical significance of 
+this anatomy.
+
+© 2022. The Author(s), under exclusive licence to the British Dental 
+Association.
+
+DOI: 10.1038/s41415-022-5082-0
+PMID: 36241801 [Indexed for MEDLINE]

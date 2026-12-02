@@ -1,0 +1,417 @@
+<!--
+---
+title: "TMJ 해부 탐색기 — 구조별 역할·정상·이상·병리"
+type: interactive
+date: 2026-12-02
+status: done
+category: occlusion
+agenda: agenda/2026-12-02_tmj-anatomy-pathology-explorer.md
+source_wiki:
+  - wiki/overviews/tmj-functional-anatomy-structure-role-failure-overview.md
+  - wiki/overviews/tmj-retrodiscal-tissue-disc-displacement-overview.md
+  - wiki/tmj/young-2015-internal-derangements-tmj-anatomy-diagnosis-management.md
+  - wiki/tmj/christo-2005-discal-attachments-human-temporomandibular-joint.md
+  - wiki/tmj/matsunaga-2009-muscles-attaching-tmj-articular-disc.md
+  - wiki/tmj/antonopoulou-2012-superior-lateral-pterygoid-attachment-variations.md
+  - wiki/tmj/ok-2026-lateral-pterygoid-maxillary-artery-classification.md
+  - wiki/tmj/pereira-1996-age-related-changes-retrodiscal-tissues-tmj.md
+  - wiki/tmj/tamimi-2025-radiographic-anatomy-temporomandibular-joint.md
+  - wiki/tmj/wilkie-2022-temporomandibular-joint-anatomy-function-clinical.md
+  - wiki/tmj/song-2023-understanding-tmj-osteoarthritis-pathophysiology.md
+  - wiki/tmj/kakimoto-2024-comparison-t2-values-displaced-unilateral.md
+  - wiki/tmj/alfaro-2025-sensory-fiber-types-mouse-tmj.md
+  - wiki/tmj/coombs-2017-structure-function-relationships-temporomandibular-retrodiscal.md
+  - wiki/tmj/donahue-2023-characterization-temporomandibular-joint-disc-complex.md
+  - wiki/tmj/ma-2022-condyle-position-chewing-side-preference-cbct.md
+  - wiki/botulinum-toxin/bae-2025-ultrasonographic-assessment-lateral-pterygoid-muscle.md
+tags: [tmj, anatomy, articular-disc, bilaminar-zone, lateral-pterygoid, disc-displacement, interactive]
+---
+-->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TMJ 해부 탐색기</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#F2F3EF; --surface:#FFFFFF; --text:#1A2030; --muted:#5E6573; --line:#DFE1DA;
+    --accent:#2F6F8F; --accent-bg:#E6F0F4;
+    --bone:#F1E4D2; --bone-line:#C9B394;
+    --disc:#8FCB8B; --disc-line:#4E8F4A;
+    --bilam:#F2CF6B; --bilam-line:#B9922A;
+    --muscle:#C9473A; --muscle-line:#8E2C22;
+    --capsule:#7C93B3; --eac:#9A9A9A;
+    --warn:#B3541E; --warn-bg:#FBEDE3;
+    --sel:#1F5FD1;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--text);
+    font-family:"Noto Sans KR",system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    font-size:16px;line-height:1.6}
+  .wrap{max-width:1100px;margin:0 auto;padding:20px 16px 48px}
+  h1{font-size:24px;margin:0 0 4px;letter-spacing:-.01em}
+  .sub{color:var(--muted);margin:0 0 18px;font-size:15px}
+  .grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:16px;align-items:start}
+  @media (max-width:860px){.grid{grid-template-columns:1fr}}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px}
+  .states{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+  .states button,.chips button,.tabs button{font:inherit;font-size:14px;border:1px solid var(--line);
+    background:var(--surface);color:var(--text);border-radius:999px;padding:5px 12px;cursor:pointer}
+  .states button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  .states .grp{font-size:12px;color:var(--muted);align-self:center;margin-right:2px}
+  svg{width:100%;height:auto;display:block;touch-action:manipulation}
+  .hit{cursor:pointer}
+  .hit:hover{filter:brightness(1.07)}
+  .selected{stroke:var(--sel)!important;stroke-width:3!important}
+  .stateNote{margin-top:8px;padding:10px 12px;border-radius:8px;background:var(--accent-bg);font-size:14.5px}
+  .stateNote.alert{background:var(--warn-bg)}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  .chips button.on{border-color:var(--sel);color:var(--sel);font-weight:700}
+  .panel h2{font-size:20px;margin:0}
+  .panel .en{color:var(--muted);font-size:13.5px;margin:0 0 10px}
+  .tabs{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 10px}
+  .tabs button.on{background:var(--text);color:#fff;border-color:var(--text)}
+  .tabbody{font-size:15px;min-height:180px}
+  .tabbody ul{margin:0;padding-left:18px}
+  .tabbody li{margin:4px 0}
+  .tabbody table{border-collapse:collapse;width:100%;font-size:14px;margin:6px 0}
+  .tabbody th,.tabbody td{border-bottom:1px solid var(--line);padding:5px 4px;text-align:left;vertical-align:top}
+  .tabbody td:nth-child(2){white-space:nowrap}
+  .tag{display:inline-block;font-size:12px;padding:0 7px;border-radius:9px;margin-left:4px;vertical-align:1px}
+  .tag.v{background:#E7F3E6;color:#2E6B2B}
+  .tag.u{background:#F5ECDA;color:#7D5A13}
+  .refs{margin-top:12px;border-top:1px dashed var(--line);padding-top:8px;font-size:13.5px}
+  .refs a{color:var(--accent);text-decoration:none}
+  .refs a:hover{text-decoration:underline}
+  .refs li{margin:2px 0}
+  .foot{margin-top:18px;font-size:13px;color:var(--muted)}
+  .foot a{color:var(--accent)}
+  .legend{display:flex;flex-wrap:wrap;gap:10px;font-size:12.5px;color:var(--muted);margin-top:6px}
+  .legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+  .callout{margin-top:16px}
+  .callout h3{margin:0 0 6px;font-size:16px}
+</style>
+<script>
+/* llm-wiki cache-refresh */
+(function(){
+  var HK='_cr_h_2026_12_02_tmj_anatomy_pathology_explorer';
+  var THRESHOLD=30*60*1000;
+  /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
+  const PAGE_VERSION='20261202-v1';
+  var VK='_cr_v_2026_12_02_tmj_anatomy_pathology_explorer';
+  try{
+    var sv=localStorage.getItem(VK);
+    if(sv&&sv!==PAGE_VERSION){localStorage.setItem(VK,PAGE_VERSION);location.reload(true);}
+    else localStorage.setItem(VK,PAGE_VERSION);
+  }catch(e){}
+  document.addEventListener('visibilitychange',function(){
+    if(document.hidden){
+      try{localStorage.setItem(HK,Date.now());}catch(e){}
+    }else{
+      try{
+        var t=parseInt(localStorage.getItem(HK)||'0');
+        if(t&&(Date.now()-t)>THRESHOLD){localStorage.setItem(HK,'0');location.reload(true);}
+      }catch(e){}
+    }
+  });
+})();
+</script>
+</head>
+<body>
+<div class="wrap">
+  <h1>TMJ 해부 탐색기</h1>
+  <p class="sub">구조를 누르면 <b>역할 · 정상 · 이상 소견 · 병리</b>가 나옵니다. 위쪽 버튼으로 개구 단계와 원판변위 상태를 바꿔 보세요. 시상단면, 왼쪽이 전방.</p>
+
+  <div class="grid">
+    <div class="card">
+      <div class="states" id="states"></div>
+      <svg id="tmj" viewBox="0 0 600 430" role="img" aria-label="측두하악관절 시상단면 도식">
+        <defs>
+          <pattern id="veins" width="10" height="10" patternUnits="userSpaceOnUse">
+            <rect width="10" height="10" fill="#F2CF6B"/>
+            <circle cx="5" cy="5" r="1.6" fill="#C77A5A" opacity=".55"/>
+          </pattern>
+        </defs>
+        <rect x="0" y="0" width="600" height="430" fill="#FBF8F3"/>
+        <g id="layer"></g>
+        <g id="labels" font-size="12.5" fill="#3A4150" pointer-events="none"></g>
+      </svg>
+      <div class="legend">
+        <span><i style="background:var(--bone)"></i>골</span>
+        <span><i style="background:var(--disc)"></i>관절원판</span>
+        <span><i style="background:var(--bilam)"></i>이중판대</span>
+        <span><i style="background:var(--muscle)"></i>외측익돌근</span>
+        <span><i style="background:var(--capsule)"></i>관절낭</span>
+      </div>
+      <div class="stateNote" id="stateNote"></div>
+      <div class="chips" id="chips" aria-label="구조 목록"></div>
+    </div>
+
+    <div class="card panel" id="panel" aria-live="polite">
+      <h2 id="pTitle"></h2>
+      <p class="en" id="pEn"></p>
+      <div class="tabs" id="tabs"></div>
+      <div class="tabbody" id="tabBody"></div>
+      <div class="refs"><b>근거 (위키)</b><ul id="refs"></ul></div>
+    </div>
+  </div>
+
+  <div class="card callout">
+    <h3>임상 결정 포인트</h3>
+    <ul>
+      <li><b>무통성 클릭(정복성 원판변위)</b> — 해부 설명·안심·관찰만. 치료 불필요. <span class="tag v">Young 2015</span></li>
+      <li><b>통증</b>은 원판이 아니라 과두에 눌린 <b>후방조직</b>에서 — 원판은 무신경. 원판 재위치를 성공의 정의로 삼지 말 것. <span class="tag v">Young 2015 · Alfaro 2025</span></li>
+      <li><b>보존 우선</b> — RCT 체계적 고찰에서 보존치료가 침습치료와 대등하거나 근접. <span class="tag v">Sa 2024</span></li>
+      <li><b>편측 변위여도 반대측</b>을 본다 — 무증상 반대측 후방조직 T2도 상승. <span class="tag v">Kakimoto 2024</span></li>
+      <li><b>외측익돌근 대상 술식</b>은 부착 변이와 상악동맥 표층 주행(53.3%)을 전제. <span class="tag v">Ok 2026</span></li>
+      <li><b>골변화</b>는 CT(κ 0.71), <b>원판·삼출·후방조직</b>은 MRI. <span class="tag v">Song 2023</span></li>
+    </ul>
+  </div>
+
+  <p class="foot">
+    근거 종합: <a href="https://ezinternet.github.io/dentopedia/overviews/tmj-functional-anatomy-structure-role-failure-overview" target="_blank" rel="noopener">TMJ 기능해부 오버뷰</a> ·
+    <a href="https://ezinternet.github.io/dentopedia/overviews/tmj-retrodiscal-tissue-disc-displacement-overview" target="_blank" rel="noopener">후방조직 오버뷰</a><br>
+    도식은 학습용 모식도이며 실제 비율과 다릅니다. 해부 배치 8편 중 7편은 초록만 확보했고, 사체 연구는 모두 고령 소표본입니다. 원판 무신경·후방조직 역학은 쥐·돼지 자료입니다.
+    <span class="tag u">일반 해부</span> 표시는 위키 논문이 아닌 표준 해부 서술입니다.
+  </p>
+</div>
+
+<script>
+(function(){
+const BASE='https://ezinternet.github.io/dentopedia/';
+const NS='http://www.w3.org/2000/svg';
+
+/* ---------- 기하 (휴지 좌표) ---------- */
+const PIV={x:330,y:200}, R=42;
+function arcPts(cx,cy,r,a0,a1,n){const o=[];for(let i=0;i<=n;i++){const t=(a0+(a1-a0)*i/n)*Math.PI/180;o.push([cx+r*Math.cos(t),cy-r*Math.sin(t)]);}return o;}
+// 과두: 우측 목 → 머리 호(-20°→200°) → 좌측 목
+const condyleRest=[[352,430],[350,262],[364,236]].concat(arcPts(PIV.x,PIV.y,R,-28,208,44)).concat([[296,236],[310,262],[308,430]]);
+// 원판 두께(θ, 0=후방 수평, 90=정상부, 180=전방)
+function thick(t){
+  const P=18*Math.exp(-Math.pow((t-60)/13,2)), A=12*Math.exp(-Math.pow((t-140)/11,2));
+  return 5+P+A;
+}
+function discRegion(a0,a1){
+  const outer=[],inner=[],n=18;
+  for(let i=0;i<=n;i++){const t=a0+(a1-a0)*i/n,rad=t*Math.PI/180,ri=R+3,ro=R+3+thick(t)*taper(t);
+    outer.push([PIV.x+ro*Math.cos(rad),PIV.y-ro*Math.sin(rad)]);
+    inner.push([PIV.x+ri*Math.cos(rad),PIV.y-ri*Math.sin(rad)]);}
+  return outer.concat(inner.reverse());
+}
+function taper(t){if(t<46)return Math.max(.15,(t-38)/8);if(t>154)return Math.max(.15,(162-t)/8);return 1;}
+const DISC={P:discRegion(38,88),IZ:discRegion(88,114),A:discRegion(114,162)};
+const discPostOuter=()=>{const t=38*Math.PI/180;return[PIV.x+(R+4)*Math.cos(t),PIV.y-(R+4)*Math.sin(t)]};
+const discPostInner=()=>{const t=38*Math.PI/180;return[PIV.x+(R+3)*Math.cos(t),PIV.y-(R+3)*Math.sin(t)]};
+const discAntEnd=()=>{const t=162*Math.PI/180;return[PIV.x+(R+4)*Math.cos(t),PIV.y-(R+4)*Math.sin(t)]};
+
+// 측두골(하악와·관절융기·후관절돌기) — 고정
+const temporal=[[0,0],[600,0],[600,160],[452,166],[436,182],[424,206],[410,207],[398,186],[386,160],[368,140],[345,131],[322,131],[300,139],[282,154],[262,178],[244,198],[226,207],[208,204],[186,190],[150,170],[100,160],[0,154]];
+const fossaHit=[[300,139],[322,131],[345,131],[368,140],[386,160],[372,163],[350,148],[322,147],[304,152]];
+const eminHit=[[282,154],[262,178],[244,198],[226,207],[208,204],[186,190],[196,180],[226,192],[250,176],[270,156]];
+const tympanic=[[436,182],[452,166],[600,160],[600,330],[540,330],[468,292],[440,248],[430,212]];
+
+/* ---------- 상태 (과두·원판 변환: 피벗 회전 + 이동) ---------- */
+const STATES=[
+ {id:'closed',grp:'정상',label:'폐구',c:{dx:0,dy:0,a:0},d:{dx:0,dy:0,a:0},
+  note:'<b>폐구</b> — 원판은 과두 꼭대기 <b>11:30–12:30</b> 위치에 앉고, 두꺼운 후방대가 하악와 안에 끼어 있다. <span class="tag v">Young 2015</span>'},
+ {id:'rot',grp:'정상',label:'초기 개구 · 회전',c:{dx:0,dy:0,a:-14},d:{dx:0,dy:0,a:-14},
+  note:'<b>회전(경첩)</b> — 최대 개구의 <b>약 앞쪽 절반</b>은 과두가 제자리에서 회전한다. <span class="tag v">Young 2015</span>'},
+ {id:'trans',grp:'정상',label:'최대 개구 · 활주',c:{dx:-114,dy:68,a:-26},d:{dx:-114,dy:68,a:-26},
+  note:'<b>활주</b> — 나머지 절반은 과두–원판 복합체가 관절융기를 타고 내려간다. 비워진 뒷공간을 이중판대가 늘어나 채우고, 사이 <b>정맥총이 충혈</b>된다. <span class="tag v">Young 2015</span>'},
+ {id:'ddwrC',grp:'원판변위',label:'정복성 · 폐구',alert:true,c:{dx:0,dy:0,a:0},d:{dx:-4,dy:6,a:-60},
+  note:'<b>정복성 원판변위(DDwR), 폐구</b> — 원판이 11:30보다 앞으로 빠져 있다. 과두 위에 <b>이중판대</b>가 깔려 눌린다 → 신경·혈관이 많은 이 조직이 <b>통증원</b>. 원판 자체는 무신경. <span class="tag v">Young 2015 · Alfaro 2025</span>'},
+ {id:'ddwrO',grp:'원판변위',label:'정복성 · 개구(클릭)',alert:true,c:{dx:-114,dy:68,a:-26},d:{dx:-114,dy:68,a:-26},
+  note:'<b>정복성, 개구</b> — 활주 중 원판이 과두 위로 되돌아오며 <b>딸깍(클릭)</b>. 운동범위는 제한되지 않는다. 진단: 환자 30일 내 1회 이상 + 검사자 운동의 1/3 이상에서 청취. 무통성이면 설명·관찰만. <span class="tag v">Young 2015</span>'},
+ {id:'ddwoR',grp:'원판변위',label:'비정복성 · 개구 제한',alert:true,c:{dx:-36,dy:16,a:-14},d:{dx:-30,dy:26,a:-82},
+  note:'<b>비정복성 원판변위(DDwoR) — 클로즈드 락</b> — 원판이 돌아오지 않고 과두 앞을 막아 활주가 멈춘다. 보조 개구 <b>&lt;40 mm</b>. 후방조직 T2 상승이 가장 큰 아형. 관리: 도수 정복 시도 → 저항점까지 가동 운동 → 불응 시 관절세척술. <span class="tag v">Young 2015 · Kakimoto 2024</span>'}
+];
+
+/* ---------- 구조 데이터 ---------- */
+const R_=(stem,label)=>({stem,label});
+const S={
+ fossa:{ko:'하악와',en:'Mandibular (glenoid) fossa',
+  role:['폐구 시 과두–원판 복합체가 쉬는 소켓.','원판이 관절강을 <b>상관절강(원판–측두골)</b>과 <b>하관절강(원판–과두)</b>으로 나눈다. <span class="tag v">Tamimi 2025</span>'],
+  normal:['관절면이 초자연골이 아니라 <b>섬유성 결합조직</b>으로 덮여 있어, 시간에 따른 손상이 적고 회복이 낫다고 기술됨. <span class="tag v">Young 2015</span>'],
+  abn:['골관절염성 골변화 5유형(편평화·경화·미란·연골하낭종·골극)은 측두측에도 나타난다. <span class="tag v">Song 2023</span>','판독: 골은 CT(κ 0.71) > MRI(0.46) > 파노라마(0.16).'],
+  path:['과부하 → 저산소/HIF-1 → VEGF·MMP → 연골·골 파괴(TMJ 골관절염). <span class="tag v">Song 2023</span>'],
+  refs:[R_('overviews/tmj-functional-anatomy-structure-role-failure-overview','기능해부 오버뷰'),R_('tmj/tamimi-2025-radiographic-anatomy-temporomandibular-joint','Tamimi 2025 영상해부'),R_('tmj/song-2023-understanding-tmj-osteoarthritis-pathophysiology','Song 2023 OA 병태')]},
+ emin:{ko:'관절융기',en:'Articular eminence',
+  role:['개구 후반부에 과두–원판이 타고 내려가는 <b>경사면</b>. 활주로 측방·전방·후방 운동도 이뤄진다. <span class="tag v">Young 2015</span>'],
+  normal:['폐구 시 원판 전방대는 융기 후경사 앞쪽에 놓인다(도식). <span class="tag u">일반 해부</span>'],
+  abn:['골변화 5유형이 융기에도 생길 수 있음. <span class="tag v">Song 2023</span>'],
+  path:['융기 정점을 넘어 되돌아오지 못하면 <b>탈구(luxation)</b> — 별도 오버뷰 참조.'],
+  refs:[R_('overviews/tmj-dislocation-reduction-recurrence-overview','탈구 정복·재발 오버뷰'),R_('tmj/young-2015-internal-derangements-tmj-anatomy-diagnosis-management','Young 2015')]},
+ condyle:{ko:'하악과두',en:'Mandibular condyle',
+  role:['개구 초반 회전축, 후반엔 원판을 얹고 활주하는 운반체. TMJ는 <b>경첩+활주(ginglymo-arthrodial)</b> 관절. <span class="tag v">Young 2015</span>'],
+  normal:['머리는 내외측으로 긴 타원형, 장축은 내측극이 약간 뒤(대후두공 방향)를 향하게 기울어 있다. <span class="tag v">Young 2015</span>'],
+  abn:['<b>피질 연속성 소실(미란·연골하낭종)</b>이 형태변화보다 진단 가중치가 크다. 편평화·피질 내 경화는 노화/리모델링과 구분 불가. <span class="tag v">Song 2023</span>','<b>후방 과두위치</b>는 TMD 지표로 신뢰할 수 없다(편측 TMD 57.1% vs 대조 30.0%, 그러나 감별 불가). <span class="tag v">Ma 2022</span>'],
+  path:['TMJ 골관절염: 과부하 → HIF-1 → VEGF/MMP → 연골·연골하골 파괴. 임상기준(DC/TMD) 민감도 0.55·특이도 0.61이라 영상 필수. <span class="tag v">Song 2023</span>'],
+  refs:[R_('tmj/song-2023-understanding-tmj-osteoarthritis-pathophysiology','Song 2023'),R_('tmj/ma-2022-condyle-position-chewing-side-preference-cbct','Ma 2022 과두위치 CBCT'),R_('tmj/young-2015-internal-derangements-tmj-anatomy-diagnosis-management','Young 2015')]},
+ discA:{ko:'관절원판 — 전방대',en:'Articular disc · anterior band (A)',
+  role:['원판 앞 테두리. 두꺼운 테두리가 원판을 둥근 과두 위에 앉혀 두는 역할. <span class="tag v">Young 2015</span>','전방 부착: 위로 측두골, 아래로 과두(콜라겐 섬유), 그 사이에 외측익돌근. <span class="tag v">Young 2015</span>'],
+  normal:['전방대 &lt; 후방대 두께, 내측 &gt; 외측 두께. <span class="tag v">Young 2015</span>'],
+  abn:['전방 변위 시 전방대가 관절융기 쪽으로 더 나가 있다(MRI 시상면).'],
+  path:['<b>외측익돌근 상두가 전방대에 직접 붙어 원판을 끈다</b>는 교과서 도식은 사체 연구에서 <b>상충</b> — 외측익돌근 항목 참조.'],
+  refs:[R_('tmj/young-2015-internal-derangements-tmj-anatomy-diagnosis-management','Young 2015'),R_('tmj/matsunaga-2009-muscles-attaching-tmj-articular-disc','Matsunaga 2009')]},
+ discIZ:{ko:'관절원판 — 중간대',en:'Articular disc · intermediate zone (IZ)',
+  role:['원판에서 <b>가장 얇은 중앙부</b>. 정상에서 과두와 관절융기 사이 하중 접촉부. <span class="tag u">일반 해부</span>'],
+  normal:['양오목(biconcave), 중앙이 가장 얇다. <span class="tag v">Young 2015</span>','원판 전체가 <b>무신경</b>(pgp9.5 음성, 쥐). <span class="tag v">Alfaro 2025</span>'],
+  abn:['원판 자체 T2 변화는 환측에서만, 후방조직보다 작다. <span class="tag v">Kakimoto 2024</span>'],
+  path:['원판은 통증을 만들지 않는다 — 변위는 기계적 사건이고 통증은 대신 눌리는 조직에서 온다. <span class="tag v">Alfaro 2025</span>'],
+  refs:[R_('tmj/alfaro-2025-sensory-fiber-types-mouse-tmj','Alfaro 2025 TMJ 신경분포'),R_('tmj/kakimoto-2024-comparison-t2-values-displaced-unilateral','Kakimoto 2024 T2')]},
+ discP:{ko:'관절원판 — 후방대',en:'Articular disc · posterior band (P)',
+  role:['원판에서 <b>가장 두꺼운</b> 부분. 폐구 시 과두 정상부(11:30–12:30)에 걸려 원판을 붙잡는다. <span class="tag v">Young 2015</span>'],
+  normal:['후방대 경계가 과두 11:30 위치보다 뒤. 내·외측은 측부(원판)인대로 과두극에 묶임. <span class="tag v">Young 2015 · Christo 2005</span>'],
+  abn:['<b>후방대가 11:30보다 앞</b> = 전방 원판변위(DDwR/DDwoR). <span class="tag v">Young 2015</span>','드물게 <b>후방 변위</b>(내부장애의 0.7–2.2%): 얇은 원판형 84%, 천공형 16%. 환측 구치 이개 약 1 mm. <span class="tag v">Young 2015</span>'],
+  path:['<table><tr><th>아형</th><th>소견</th></tr><tr><td>DDwR</td><td>클릭, 운동범위 정상</td></tr><tr><td>DDwR+간헐 잠김</td><td>가끔 개구 제한</td></tr><tr><td>DDwoR 제한</td><td>보조개구 &lt;40 mm</td></tr><tr><td>DDwoR 비제한</td><td>원판이 멀리 앞/접힘, 과거 제한력</td></tr></table><span class="tag v">Young 2015 (DC/TMD)</span>'],
+  refs:[R_('tmj/young-2015-internal-derangements-tmj-anatomy-diagnosis-management','Young 2015'),R_('tmj/sa-2024-conservative-invasive-tmd-disc-displacement-sr','Sa 2024 치료 SR')]},
+ bilam:{ko:'이중판대 · 후방조직',en:'Bilaminar zone / retrodiscal tissue',
+  role:['원판 후방대를 두개저·과두에 연결하고, 과두가 앞으로 나갈 때 비워진 공간을 채운다.','관절에서 <b>통각수용기가 가장 다양한</b> 조직(비펩타이드성 ~20% + CGRP+ 75%, 쥐). <span class="tag v">Alfaro 2025</span>'],
+  normal:['<b>3층</b>: 탄성 상판 → 고실판 / 콜라겐 하판 → 과두 / 사이 정맥총(전방운동 시 충혈). <span class="tag v">Young 2015</span>','사람 사체: 상판 → 연골성 외이도·고실부, 하판 → 과두 후면. 10관절 중 4개에서 후방대 밑 쐐기형 플랩. <span class="tag v">Christo 2005</span>','강성 &lt;1 MPa(돼지) — <b>원판을 붙잡는 제동장치가 아니다</b>. 하판이 상판보다 2.13배 강함(미니피그). <span class="tag v">Coombs 2017 · Donahue 2023</span>'],
+  abn:['MRI T2: 정상 34.4 → 반대측 37.8 → 환측 41.6 ms, 비정복성에서 최고. <span class="tag v">Kakimoto 2024</span>','<b>노화 교란</b>: 고령(평균 69세)은 원판위치 보정 후에도 섬유아세포↓·혈관↓·치밀결합조직↑. <span class="tag v">Pereira 1996</span>'],
+  path:['원판 전방변위 시 과두가 이 조직을 하악와에 눌러 <b>통증·염증</b>. 만성 하중에 혈관·신경이 섬유조직으로 대체되어 <b>위유사원판(pseudo-disc)</b>으로 기능. <span class="tag v">Young 2015</span>','세포 기전: FB2 전구 섬유아세포 + MC4 벽세포, FGF2·BMP5 신호(돼지). <span class="tag v">Yuan 2026</span>'],
+  refs:[R_('overviews/tmj-retrodiscal-tissue-disc-displacement-overview','후방조직 오버뷰'),R_('tmj/pereira-1996-age-related-changes-retrodiscal-tissues-tmj','Pereira 1996 노화'),R_('tmj/christo-2005-discal-attachments-human-temporomandibular-joint','Christo 2005'),R_('tmj/kakimoto-2024-comparison-t2-values-displaced-unilateral','Kakimoto 2024')]},
+ lpm:{ko:'외측익돌근',en:'Lateral pterygoid muscle (superior & inferior heads)',
+  role:['과두를 앞으로 당겨 활주시키는 근육. 원판과의 관계가 전방 변위의 고전적 설명. <span class="tag u">일반 해부</span>','두 갈래(이두) 93.3%. <span class="tag v">Ok 2026</span>'],
+  normal:['<b>상두가 원판에 붙는가 — 미해결</b>:<table><tr><th>연구</th><th>n</th><th>상두 부착</th></tr><tr><td>Christo 2005</td><td>10관절</td><td>원판 직접부착 <b>없음</b> (익돌근와·중심건·관절낭)</td></tr><tr><td>Matsunaga 2009</td><td>40측</td><td><b>전례</b> 원판 부착</td></tr><tr><td>Antonopoulou 2012</td><td>36관절</td><td>과두+원판관절낭 55.5% / 과두만 27.8% / 원판관절낭만 16.7%</td></tr><tr><td>Ok 2026</td><td>30측</td><td>원판+관절낭 60%</td></tr></table>'],
+  abn:['원판 부착 근육들의 합벡터는 원판을 <b>전방</b>으로 당긴다. <span class="tag v">Matsunaga 2009</span>','원판관절낭에만 붙는 III형이 병리에 관여할 수 있다는 가설(미검증). <span class="tag v">Antonopoulou 2012</span>'],
+  path:['장기 전방재위치장치 → 외측익돌근 단축 → <b>구치부 개방교합</b> 위험. 사용기간 제한. <span class="tag v">Young 2015</span>','<b>주사·수술 안전</b>: 상악동맥 근육 표층 주행 53.3%, 이주 기준 수직 13.5·수평 34.1 mm, 관골궁 깊이 23.3 mm(사체). 생체 초음파 피부→근육 30.9 mm. <span class="tag v">Ok 2026 · Bae 2025</span>'],
+  refs:[R_('tmj/christo-2005-discal-attachments-human-temporomandibular-joint','Christo 2005'),R_('tmj/matsunaga-2009-muscles-attaching-tmj-articular-disc','Matsunaga 2009'),R_('tmj/antonopoulou-2012-superior-lateral-pterygoid-attachment-variations','Antonopoulou 2012'),R_('tmj/ok-2026-lateral-pterygoid-maxillary-artery-classification','Ok 2026'),R_('botulinum-toxin/bae-2025-ultrasonographic-assessment-lateral-pterygoid-muscle','Bae 2025 초음파')]},
+ capsule:{ko:'관절낭 · 활막 · 인대',en:'Capsule, synovium & discal ligaments',
+  role:['관절을 둘러싸고 활액을 만들며, 운동을 제한한다.','활막이 분비한 활액은 <b>운동이 펌프질</b>해 관절면 사이로 순환시킨다. 이를 악물면 관절면에 흡수된 활액이 빠져나가고, 오래 누르면 고갈될 수 있다. <span class="tag v">Young 2015</span>'],
+  normal:['외측: 관절낭과 외측 원판인대가 합쳐져 과두 외측극에 부착. 내측: 근섬유·관절낭·원판이 내측극에 수렴. <span class="tag v">Christo 2005</span>'],
+  abn:['MRI <b>관절삼출</b> — 변위 단독보다 삼출·골관절염·골수부종 동반이 후방조직 T2 상승을 주도. <span class="tag v">Kakimoto 2024</span>'],
+  path:['운동 제한 → 활액 순환 감소 → 염증물질 축적 → 손상. 그래서 클로즈드 락 시 가동 운동, 불응 시 <b>관절세척술</b>(염증물질 제거). 관절경 성공률 78–90%. <span class="tag v">Young 2015</span>'],
+  refs:[R_('tmj/young-2015-internal-derangements-tmj-anatomy-diagnosis-management','Young 2015'),R_('overviews/tmj-inflammatory-arthritis-overview','염증성 관절염 오버뷰'),R_('overviews/tmj-pharmacological-intraarticular-treatment-overview','관절강내 약물 오버뷰')]},
+ eac:{ko:'외이도',en:'External acoustic canal (EAC)',
+  role:['관절 바로 뒤의 경계 구조. 이중판대 상판이 연골성 외이도·고실부에 부착한다. <span class="tag v">Christo 2005</span>'],
+  normal:['도식상 후관절돌기 뒤. <span class="tag u">일반 해부</span>'],
+  abn:['이명–TMD 동반은 역학 연구상 잦지만(TMD 환자의 이명 2–59%) <b>인과는 미입증</b>. <span class="tag v">Saczuk 2024</span>'],
+  path:['TMJ–중이 해부학적 연결(원판추골인대 등)에 대한 해부 논문은 위키에 <b>없음</b> — 기전 주장 불가.'],
+  refs:[R_('tmj/saczuk-2024-tinnitus-tmd-coexistence-interdisciplinary-review','Saczuk 2024 이명–TMD'),R_('tmj/christo-2005-discal-attachments-human-temporomandibular-joint','Christo 2005')]}
+};
+const ORDER=['fossa','emin','condyle','discA','discIZ','discP','bilam','lpm','capsule','eac'];
+const TABS=[['role','역할'],['normal','정상'],['abn','이상 소견'],['path','병리·임상']];
+
+/* ---------- 변환 ---------- */
+function tf(p,T){const a=T.a*Math.PI/180,x=p[0]-PIV.x,y=p[1]-PIV.y;
+  return [PIV.x+x*Math.cos(a)-y*Math.sin(a)+T.dx, PIV.y+x*Math.sin(a)+y*Math.cos(a)+T.dy];}
+const ptsStr=a=>a.map(p=>p[0].toFixed(1)+','+p[1].toFixed(1)).join(' ');
+function smoothPath(a){let d='M'+a[0][0].toFixed(1)+','+a[0][1].toFixed(1);
+  for(let i=1;i<a.length;i++)d+='L'+a[i][0].toFixed(1)+','+a[i][1].toFixed(1);return d+'Z';}
+
+/* ---------- SVG 요소 ---------- */
+const layer=document.getElementById('layer');
+function el(tag,attrs,parent){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);(parent||layer).appendChild(e);return e;}
+const E={};
+E.temporal=el('polygon',{points:ptsStr(temporal),fill:'var(--bone)',stroke:'var(--bone-line)','stroke-width':1.5});
+E.tympanic=el('polygon',{points:ptsStr(tympanic),fill:'#EAD9C2',stroke:'var(--bone-line)','stroke-width':1.2});
+E.eac=el('ellipse',{cx:505,cy:232,rx:34,ry:40,fill:'#BDBDBD',stroke:'#8A8A8A','stroke-width':1.5,class:'hit','data-s':'eac'});
+E.fossa=el('polygon',{points:ptsStr(fossaHit),fill:'transparent',stroke:'transparent','stroke-width':2,class:'hit','data-s':'fossa'});
+E.emin=el('polygon',{points:ptsStr(eminHit),fill:'transparent',stroke:'transparent','stroke-width':2,class:'hit','data-s':'emin'});
+E.lpmS=el('path',{fill:'var(--muscle)',stroke:'var(--muscle-line)','stroke-width':1.2,opacity:.92,class:'hit','data-s':'lpm'});
+E.lpmI=el('path',{fill:'#B53A2E',stroke:'var(--muscle-line)','stroke-width':1.2,opacity:.92,class:'hit','data-s':'lpm'});
+E.capA=el('path',{fill:'none',stroke:'var(--capsule)','stroke-width':3,'stroke-dasharray':'2 3'});
+E.capP=el('path',{fill:'none',stroke:'var(--capsule)','stroke-width':3,'stroke-dasharray':'2 3'});
+E.capAh=el('path',{fill:'none',stroke:'transparent','stroke-width':14,class:'hit','data-s':'capsule'});
+E.capPh=el('path',{fill:'none',stroke:'transparent','stroke-width':14,class:'hit','data-s':'capsule'});
+E.condyle=el('path',{fill:'#F6EADB',stroke:'var(--bone-line)','stroke-width':1.6,class:'hit','data-s':'condyle'});
+E.bilam=el('path',{fill:'url(#veins)',stroke:'var(--bilam-line)','stroke-width':1.3,class:'hit','data-s':'bilam'});
+E.discP=el('path',{fill:'var(--disc)',stroke:'var(--disc-line)','stroke-width':1.2,class:'hit','data-s':'discP'});
+E.discIZ=el('path',{fill:'#B6DDB2',stroke:'var(--disc-line)','stroke-width':1.2,class:'hit','data-s':'discIZ'});
+E.discA=el('path',{fill:'var(--disc)',stroke:'var(--disc-line)','stroke-width':1.2,class:'hit','data-s':'discA'});
+E.pain=el('circle',{r:13,fill:'none',stroke:'#D2361F','stroke-width':2.5,opacity:0});
+
+const labels=document.getElementById('labels');
+function lab(x,y,t,anchor){const e=el('text',{x,y,'text-anchor':anchor||'start'},labels);e.textContent=t;return e;}
+lab(300,40,'측두골','middle');
+lab(335,122,'하악와','middle');
+lab(196,186,'관절융기','middle');
+lab(505,292,'외이도','middle');
+lab(18,226,'외측익돌근');
+const Lc=lab(0,0,'하악과두','middle');
+const LA=lab(0,0,'A','middle'),LIZ=lab(0,0,'IZ','middle'),LP=lab(0,0,'P','middle');
+const Lb=lab(0,0,'이중판대');
+const Lclick=lab(0,0,'','middle');Lclick.setAttribute('font-weight','700');Lclick.setAttribute('fill','#B3541E');
+
+/* ---------- 렌더 ---------- */
+let cur={c:{...STATES[0].c},d:{...STATES[0].d}}, stateId='closed';
+function render(c,d){
+  const cond=condyleRest.map(p=>tf(p,c));
+  E.condyle.setAttribute('d',smoothPath(cond));
+  for(const k of ['P','IZ','A'])E['disc'+k].setAttribute('d',smoothPath(DISC[k].map(p=>tf(p,d))));
+  // 이중판대: 원판 후단 → 고실판 → 과두 후면
+  const po=tf(discPostOuter(),d), pi=tf(discPostInner(),d);
+  const neckBack=tf([360,240],c), neckBack2=tf([351,266],c);
+  const sup=[402,190], sup2=[410,207];
+  const bil=[po,[ (po[0]+sup[0])/2, Math.min(po[1],sup[1])-6 ],sup,sup2,[ (sup2[0]+neckBack2[0])/2+6,(sup2[1]+neckBack2[1])/2+4 ],neckBack2,neckBack,pi];
+  E.bilam.setAttribute('d',smoothPath(bil));
+  // 외측익돌근 상·하두
+  const fovea=tf([296,222],c), dAnt=tf(discAntEnd(),d), neckF=tf([310,266],c), neckF2=tf([309,300],c);
+  E.lpmS.setAttribute('d',smoothPath([[0,232],[90,226],[200,224],dAnt,fovea,[200,252],[90,256],[0,258]]));
+  E.lpmI.setAttribute('d',smoothPath([[0,270],[100,270],[210,276],neckF,neckF2,[210,322],[100,330],[0,334]]));
+  // 관절낭
+  const capA='M206,205 Q'+((206+neckF2[0])/2-18)+','+((205+neckF2[1])/2)+' '+neckF2[0]+','+neckF2[1];
+  const nb=tf([351,300],c);
+  const capP='M412,210 Q'+((428+nb[0])/2+16)+','+((214+nb[1])/2)+' '+nb[0]+','+nb[1];
+  E.capA.setAttribute('d',capA);E.capAh.setAttribute('d',capA);
+  E.capP.setAttribute('d',capP);E.capPh.setAttribute('d',capP);
+  // 라벨
+  const lc=tf([330,300],c);Lc.setAttribute('x',lc[0]);Lc.setAttribute('y',lc[1]);
+  const put=(L,t,r)=>{const rad=t*Math.PI/180,p=tf([PIV.x+r*Math.cos(rad),PIV.y-r*Math.sin(rad)],d);L.setAttribute('x',p[0]);L.setAttribute('y',p[1]+4);};
+  put(LA,138,R+9);put(LIZ,101,R+7.5);put(LP,62,R+11);
+  const lb=[(po[0]+sup[0])/2-2,(po[1]+neckBack[1])/2+2];Lb.setAttribute('x',Math.min(lb[0],460));Lb.setAttribute('y',lb[1]);
+  // 통증 표지: 과두 정상부가 이중판대에 닿는 상태
+  const top=tf([PIV.x,PIV.y-R-6],c);
+  E.pain.setAttribute('cx',top[0]);E.pain.setAttribute('cy',top[1]);
+  E.pain.setAttribute('opacity',stateId==='ddwrC'||stateId==='ddwoR'?1:0);
+  Lclick.textContent=stateId==='ddwrO'?'딸깍!':'';
+  const ck=tf([PIV.x-10,PIV.y-R-34],c);Lclick.setAttribute('x',ck[0]);Lclick.setAttribute('y',ck[1]);
+}
+function lerp(a,b,t){return{dx:a.dx+(b.dx-a.dx)*t,dy:a.dy+(b.dy-a.dy)*t,a:a.a+(b.a-a.a)*t};}
+const reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function goState(id){
+  const s=STATES.find(x=>x.id===id);stateId=id;
+  document.querySelectorAll('#states button').forEach(b=>b.classList.toggle('on',b.dataset.id===id));
+  const note=document.getElementById('stateNote');note.innerHTML=s.note;note.classList.toggle('alert',!!s.alert);
+  const from={c:{...cur.c},d:{...cur.d}}, t0=performance.now(), dur=reduce?1:650;
+  function step(now){const t=Math.min(1,(now-t0)/dur),e=t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
+    cur={c:lerp(from.c,s.c,e),d:lerp(from.d,s.d,e)};render(cur.c,cur.d);if(t<1)requestAnimationFrame(step);}
+  requestAnimationFrame(step);
+}
+
+/* ---------- 패널 ---------- */
+let sel='bilam', tab='role';
+function showStruct(k){
+  sel=k;const s=S[k];
+  document.getElementById('pTitle').textContent=s.ko;
+  document.getElementById('pEn').textContent=s.en;
+  document.querySelectorAll('.hit').forEach(h=>h.classList.toggle('selected',h.dataset.s===k));
+  document.querySelectorAll('#chips button').forEach(b=>b.classList.toggle('on',b.dataset.k===k));
+  const refs=document.getElementById('refs');refs.innerHTML='';
+  s.refs.forEach(r=>{const li=document.createElement('li');const a=document.createElement('a');a.href=BASE+r.stem;a.target='_blank';a.rel='noopener';a.textContent=r.label;li.appendChild(a);refs.appendChild(li);});
+  showTab(tab);
+}
+function showTab(t){
+  tab=t;document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.t===t));
+  const items=S[sel][t];
+  document.getElementById('tabBody').innerHTML='<ul>'+items.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
+}
+
+/* ---------- 초기화 ---------- */
+const st=document.getElementById('states');let g='';
+STATES.forEach(s=>{if(s.grp!==g){g=s.grp;const sp=document.createElement('span');sp.className='grp';sp.textContent=g;st.appendChild(sp);}
+  const b=document.createElement('button');b.textContent=s.label;b.dataset.id=s.id;b.onclick=()=>goState(s.id);st.appendChild(b);});
+const tabs=document.getElementById('tabs');
+TABS.forEach(([k,l])=>{const b=document.createElement('button');b.textContent=l;b.dataset.t=k;b.onclick=()=>showTab(k);tabs.appendChild(b);});
+const chips=document.getElementById('chips');
+ORDER.forEach(k=>{const b=document.createElement('button');b.textContent=S[k].ko.replace('관절원판 — ','원판 ');b.dataset.k=k;b.onclick=()=>showStruct(k);chips.appendChild(b);});
+document.querySelectorAll('.hit').forEach(h=>h.addEventListener('click',()=>showStruct(h.dataset.s)));
+render(cur.c,cur.d);goState('closed');showStruct('bilam');
+})();
+</script>
+</body>
+</html>

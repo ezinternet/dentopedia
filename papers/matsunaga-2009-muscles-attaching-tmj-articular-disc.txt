@@ -1,0 +1,36 @@
+Source: PubMed PMID 19806671 (abstract only; no PMCID / closed access per OpenAlex 2026-12-02)
+
+1. Clin Anat. 2009 Nov;22(8):932-40. doi: 10.1002/ca.20865.
+
+An anatomical study of the muscles that attach to the articular disc of the 
+temporomandibular joint.
+
+Matsunaga K(1), Usui A, Yamaguchi K, Akita K.
+
+Author information:
+(1)Unit of Clinical Anatomy, Graduate School, Tokyo Medical and Dental 
+University, Tokyo, Japan.
+
+The masticatory muscles are generally described as the muscles that originate 
+from the cranium and insert on the mandible. Some of the masticatory muscles 
+also insert into the articular disc of the temporomandibular joint. Although 
+there are numerous reports of studies on the attachment of the fibers to the 
+disc, most reports discuss only one muscle. We have shown that the masticatory 
+muscles are not simply a group of clearly independent muscles, but that these 
+muscles contain various transitional muscle bundles among the major muscles. 
+From this point of view, we carried out minute dissection of the collective 
+muscles and muscle bundles surrounding the temporomandibular joint. We dissected 
+40 head halves of 20 Japanese cadavers (10 males, 10 females: average 79.6 yr). 
+After complete removal of the bony elements, the structures surrounding the 
+temporomandibular joint were investigated en-block. In all specimens, the 
+superior surface of the upper head of lateral pterygoid and the midmedial muscle 
+bundle were attached to the disc. In some specimens, the discotemporal bundle, 
+zygomaticomandibularis, and masseter were attached to the anterior surface of 
+the disc. The total vector of these muscles pulls the disc anteriorly. In 
+contrast, the vector of the muscles to the condylar processes of the mandible 
+pulls the mandible medially. From these observations, it seems that the fibers, 
+which attach to the disc act to steady the disc against the masticatory 
+movement.
+
+DOI: 10.1002/ca.20865
+PMID: 19806671 [Indexed for MEDLINE]

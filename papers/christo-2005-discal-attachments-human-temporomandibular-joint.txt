@@ -1,0 +1,39 @@
+Source: PubMed PMID 16238212 (abstract only; no PMCID / closed access per OpenAlex 2026-12-02)
+
+1. Aust Dent J. 2005 Sep;50(3):152-60. doi: 10.1111/j.1834-7819.2005.tb00354.x.
+
+Discal attachments of the human temporomandibular joint.
+
+Christo JE(1), Bennett S, Wilkinson TM, Townsend GC.
+
+Author information:
+(1)Dental School, The University of Adelaide.
+
+BACKGROUND: Despite its clinical significance, the anatomy of the human 
+temporomandibular joint (TMJ) and its relationship to the lateral pterygoid 
+muscle remains poorly described and often misrepresented in standard texts. The 
+aim of this study was to describe how the anterior and posterior attachments of 
+the TMJ disc vary between lateral, central and medial regions of the joint.
+METHODS: Ten left TMJs were removed en bloc from cadavers and serial sections 
+were made at 3-4mm intervals. Observations were made to ascertain the anterior 
+and posterior attachments of the disc and the joint structures were traced from 
+standardized photographs.
+RESULTS: Laterally, the capsule and lateral discal ligament merged prior to 
+their attachment at the condylar pole. Medially, muscle fibres, capsule and the 
+disc converged on the medial pole of the condyle. There was no evidence that 
+fibres of the upper head of the lateral pterygoid muscle inserted directly into 
+the disc. The upper head inserted into the condyle either directly at the 
+pterygoid fovea or via a central tendon or indirectly via the capsule. 
+Posteriorly, the superior part of the posterior attachment of the disc attached 
+to the cartilaginous meatus and tympanic part of the temporal bone. The inferior 
+part of the posterior attachment of the disc attached to the posterior surface 
+of the condyle. In four joints, this attachment was folded beneath the posterior 
+band of the disc, creating a wedge-shaped flap that ran medio-laterally.
+CONCLUSION: This study is in broad agreement with other anatomical TMJ studies 
+but there are two main points of difference. Firstly, a true muscle insertion of 
+the superior head of the lateral pterygoid muscle to the disc was not observed. 
+Secondly, a wedge-shaped flap of retrodiscal tissue was identified between the 
+condyle and the disc.
+
+DOI: 10.1111/j.1834-7819.2005.tb00354.x
+PMID: 16238212 [Indexed for MEDLINE]

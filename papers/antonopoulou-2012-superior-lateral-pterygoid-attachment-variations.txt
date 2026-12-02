@@ -1,0 +1,39 @@
+Source: PubMed PMID 23265808 (abstract only; no PMCID / closed access per OpenAlex 2026-12-02)
+
+1. J Craniomaxillofac Surg. 2013 Sep;41(6):e91-7. doi:
+10.1016/j.jcms.2012.11.021.  Epub 2012 Dec 20.
+
+Variations of the attachment of the superior head of human lateral 
+pterygoid muscle.
+
+Antonopoulou M(1), Iatrou I, Paraschos A, Anagnostopoulou S.
+
+Author information:
+(1)Department of Anatomy, Medical School, University of Athens, Greece. 
+[email redacted]
+
+INTRODUCTION: The superior head of the lateral pterygoid muscle (LPM), is 
+closely related to the temporomandibular joint (TMJ) and plays a role in the 
+aetiology of temporomandibular disorders. Increased activity of this muscle has 
+been implicated in the anterior displacement of the TMJ disc. However, there is 
+uncertainty about the manner of the LPM attachment to the disc-condyle complex.
+AIM: The aim of this study was to investigate the exact anatomy of the 
+attachment of the superior head of the LPM (SLPM) to the disc-condyle complex of 
+the TMJ.
+MATERIAL AND METHODS: Thirty-six TMJs were examined - both sides of 18 Greek 
+cadavers (eight males and 10 females, mean age 79.6 years). Examination of the 
+attachment of the SLPM was undertaken viewed under the dissecting microscope.
+RESULTS: Variation in the attachment of the SLPM was categorized into three 
+types: in type I, the SLPM inserted into the condyle and the disc-capsule 
+complex (55.5%). In type II, the SLPM only inserted into the condyle (27.8%). In 
+type III, the SLPM inserted purely into the disc-capsule complex (16.7%).
+CONCLUSIONS: This study demonstrates that there are three different attachment 
+types of the SLPM to the disc-condyle complex. The type III variation could be 
+involved in the TMJ pathology. The knowledge of the variations of the SLPM 
+attachment could be useful for precise surgical and pharmaceutical approaches.
+
+Copyright © 2012 European Association for Cranio-Maxillo-Facial Surgery. 
+Published by Elsevier Ltd. All rights reserved.
+
+DOI: 10.1016/j.jcms.2012.11.021
+PMID: 23265808 [Indexed for MEDLINE]
