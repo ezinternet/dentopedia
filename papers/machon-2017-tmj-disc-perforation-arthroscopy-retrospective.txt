@@ -1,0 +1,42 @@
+Source: PubMed PMID 30954090 (abstract only; no PMCID / closed access per OpenAlex 2026-12-02)
+
+1. Int J Oral Maxillofac Surg. 2017 Nov;46(11):1411-1416. doi: 
+10.1016/j.ijom.2017.05.008. Epub 2017 Jun 20.
+
+Temporomandibular joint disc perforation: a retrospective study.
+
+Machon V(1), Levorova J(2), Hirjak D(3), Drahos M(1), Foltan R(1).
+
+Author information:
+(1)Department of Oral and Maxillofacial Surgery, First Faculty of Medicine and 
+General University Hospital, Charles University, Prague, Czech Republic.
+(2)Department of Oral and Maxillofacial Surgery, First Faculty of Medicine and 
+General University Hospital, Charles University, Prague, Czech Republic. 
+Electronic address: [email redacted].
+(3)Department of Oral and Maxillofacial Surgery, Ruzinov University Hospital, 
+Bratislava, Slovakia.
+
+The aim of this study was to evaluate disc perforation diagnosed in patients 
+undergoing arthroscopy of the temporomandibular joint (TMJ). A retrospective 
+analysis of 33 patients with disc perforation (35 joints) was performed. 
+Patients and joints were divided into two groups: those with distal perforation 
+(DP; perforation of the retrodiscal tissue, or the distal area of the disc at 
+the site of ligament insertion into the retrodiscal tissue) and those with 
+central perforation (CP; central and anterior part of the disc). The 
+retrospective evaluation included aetiological factors, clinical symptoms, 
+arthroscopic findings, and the effects of arthroscopic lavage. The most frequent 
+aetiological factors in patients with disc perforation were stress and related 
+parafunctional activities. The most frequent arthroscopic finding in both groups 
+was hyperaemia of the bilaminar zone and synovial tissue. Other predominant 
+arthroscopic findings were the presence of adhesions and anterior disc 
+dislocation in the DP group and synovial hyperplasia in the CP group. Better 
+outcomes of arthroscopic lysis and lavage were found in the CP group than in the 
+DP group. At 12 months after arthroscopic lavage, the results showed that the 
+therapy was satisfactory for 72% of the joints. The most common cause of distal 
+perforation is anterior disc dislocation, whilst chronic inflammatory changes 
+account for central perforation.
+
+Copyright © 2017.
+
+DOI: 10.1016/j.ijom.2017.05.008
+PMID: 30954090 [Indexed for MEDLINE]
