@@ -24,6 +24,8 @@ source_wiki:
   - wiki/tmj/donahue-2023-characterization-temporomandibular-joint-disc-complex.md
   - wiki/tmj/ma-2022-condyle-position-chewing-side-preference-cbct.md
   - wiki/botulinum-toxin/bae-2025-ultrasonographic-assessment-lateral-pterygoid-muscle.md
+  - wiki/tmj/alqhtani-2022-lateral-pterygoid-disc-displacement-mri.md
+  - wiki/tmj/machon-2017-tmj-disc-perforation-arthroscopy-retrospective.md
 tags: [tmj, anatomy, articular-disc, bilaminar-zone, lateral-pterygoid, disc-displacement, interactive]
 ---
 -->
@@ -100,7 +102,7 @@ tags: [tmj, anatomy, articular-disc, bilaminar-zone, lateral-pterygoid, disc-dis
   var HK='_cr_h_2026_12_02_tmj_anatomy_pathology_explorer';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261202-v1';
+  const PAGE_VERSION='20261202-v2';
   var VK='_cr_v_2026_12_02_tmj_anatomy_pathology_explorer';
   try{
     var sv=localStorage.getItem(VK);
@@ -174,7 +176,7 @@ tags: [tmj, anatomy, articular-disc, bilaminar-zone, lateral-pterygoid, disc-dis
   <p class="foot">
     근거 종합: <a href="https://ezinternet.github.io/dentopedia/overviews/tmj-functional-anatomy-structure-role-failure-overview" target="_blank" rel="noopener">TMJ 기능해부 오버뷰</a> ·
     <a href="https://ezinternet.github.io/dentopedia/overviews/tmj-retrodiscal-tissue-disc-displacement-overview" target="_blank" rel="noopener">후방조직 오버뷰</a><br>
-    도식은 학습용 모식도이며 실제 비율과 다릅니다. 해부 배치 8편 중 7편은 초록만 확보했고, 사체 연구는 모두 고령 소표본입니다. 원판 무신경·후방조직 역학은 쥐·돼지 자료입니다.
+    도식은 학습용 모식도이며 실제 비율과 다릅니다. 해부 배치 10편 중 9편은 초록만 확보했고, 사체 연구는 모두 고령 소표본입니다. 원판 무신경·후방조직 역학은 쥐·돼지 자료입니다.
     <span class="tag u">일반 해부</span> 표시는 위키 논문이 아닌 표준 해부 서술입니다.
   </p>
 </div>
@@ -260,8 +262,8 @@ const S={
   role:['원판에서 <b>가장 얇은 중앙부</b>. 정상에서 과두와 관절융기 사이 하중 접촉부. <span class="tag u">일반 해부</span>'],
   normal:['양오목(biconcave), 중앙이 가장 얇다. <span class="tag v">Young 2015</span>','원판 전체가 <b>무신경</b>(pgp9.5 음성, 쥐). <span class="tag v">Alfaro 2025</span>'],
   abn:['원판 자체 T2 변화는 환측에서만, 후방조직보다 작다. <span class="tag v">Kakimoto 2024</span>'],
-  path:['원판은 통증을 만들지 않는다 — 변위는 기계적 사건이고 통증은 대신 눌리는 조직에서 온다. <span class="tag v">Alfaro 2025</span>'],
-  refs:[R_('tmj/alfaro-2025-sensory-fiber-types-mouse-tmj','Alfaro 2025 TMJ 신경분포'),R_('tmj/kakimoto-2024-comparison-t2-values-displaced-unilateral','Kakimoto 2024 T2')]},
+  path:['원판은 통증을 만들지 않는다 — 변위는 기계적 사건이고 통증은 대신 눌리는 조직에서 온다. <span class="tag v">Alfaro 2025</span>','<b>중앙 천공</b>(원판 중앙·전방): 활막 증식 동반, 원인은 <b>만성 염증</b>. 관절경 유착박리·세척 결과가 후방 천공보다 좋다. <span class="tag v">Machon 2017</span>'],
+  refs:[R_('tmj/alfaro-2025-sensory-fiber-types-mouse-tmj','Alfaro 2025 TMJ 신경분포'),R_('tmj/kakimoto-2024-comparison-t2-values-displaced-unilateral','Kakimoto 2024 T2'),R_('tmj/machon-2017-tmj-disc-perforation-arthroscopy-retrospective','Machon 2017 원판 천공')]},
  discP:{ko:'관절원판 — 후방대',en:'Articular disc · posterior band (P)',
   role:['원판에서 <b>가장 두꺼운</b> 부분. 폐구 시 과두 정상부(11:30–12:30)에 걸려 원판을 붙잡는다. <span class="tag v">Young 2015</span>'],
   normal:['후방대 경계가 과두 11:30 위치보다 뒤. 내·외측은 측부(원판)인대로 과두극에 묶임. <span class="tag v">Young 2015 · Christo 2005</span>'],
@@ -272,14 +274,14 @@ const S={
   role:['원판 후방대를 두개저·과두에 연결하고, 과두가 앞으로 나갈 때 비워진 공간을 채운다.','관절에서 <b>통각수용기가 가장 다양한</b> 조직(비펩타이드성 ~20% + CGRP+ 75%, 쥐). <span class="tag v">Alfaro 2025</span>'],
   normal:['<b>3층</b>: 탄성 상판 → 고실판 / 콜라겐 하판 → 과두 / 사이 정맥총(전방운동 시 충혈). <span class="tag v">Young 2015</span>','사람 사체: 상판 → 연골성 외이도·고실부, 하판 → 과두 후면. 10관절 중 4개에서 후방대 밑 쐐기형 플랩. <span class="tag v">Christo 2005</span>','강성 &lt;1 MPa(돼지) — <b>원판을 붙잡는 제동장치가 아니다</b>. 하판이 상판보다 2.13배 강함(미니피그). <span class="tag v">Coombs 2017 · Donahue 2023</span>'],
   abn:['MRI T2: 정상 34.4 → 반대측 37.8 → 환측 41.6 ms, 비정복성에서 최고. <span class="tag v">Kakimoto 2024</span>','<b>노화 교란</b>: 고령(평균 69세)은 원판위치 보정 후에도 섬유아세포↓·혈관↓·치밀결합조직↑. <span class="tag v">Pereira 1996</span>'],
-  path:['원판 전방변위 시 과두가 이 조직을 하악와에 눌러 <b>통증·염증</b>. 만성 하중에 혈관·신경이 섬유조직으로 대체되어 <b>위유사원판(pseudo-disc)</b>으로 기능. <span class="tag v">Young 2015</span>','세포 기전: FB2 전구 섬유아세포 + MC4 벽세포, FGF2·BMP5 신호(돼지). <span class="tag v">Yuan 2026</span>'],
-  refs:[R_('overviews/tmj-retrodiscal-tissue-disc-displacement-overview','후방조직 오버뷰'),R_('tmj/pereira-1996-age-related-changes-retrodiscal-tissues-tmj','Pereira 1996 노화'),R_('tmj/christo-2005-discal-attachments-human-temporomandibular-joint','Christo 2005'),R_('tmj/kakimoto-2024-comparison-t2-values-displaced-unilateral','Kakimoto 2024')]},
+  path:['원판 전방변위 시 과두가 이 조직을 하악와에 눌러 <b>통증·염증</b>. 만성 하중에 혈관·신경이 섬유조직으로 대체되어 <b>위유사원판(pseudo-disc)</b>으로 기능. <span class="tag v">Young 2015</span>','세포 기전: FB2 전구 섬유아세포 + MC4 벽세포, FGF2·BMP5 신호(돼지). <span class="tag v">Yuan 2026</span>','<b>후방 천공</b>(후방조직·원판 후단 인대부착부): 유착·전방 원판탈위 동반, 원인은 <b>전방 원판탈위</b>. 두 천공형 모두 이중판대·활막 충혈이 가장 흔한 관절경 소견, 세척 후 12개월 72% 만족(전체). <span class="tag v">Machon 2017</span>'],
+  refs:[R_('overviews/tmj-retrodiscal-tissue-disc-displacement-overview','후방조직 오버뷰'),R_('tmj/pereira-1996-age-related-changes-retrodiscal-tissues-tmj','Pereira 1996 노화'),R_('tmj/christo-2005-discal-attachments-human-temporomandibular-joint','Christo 2005'),R_('tmj/kakimoto-2024-comparison-t2-values-displaced-unilateral','Kakimoto 2024'),R_('tmj/machon-2017-tmj-disc-perforation-arthroscopy-retrospective','Machon 2017 천공')]},
  lpm:{ko:'외측익돌근',en:'Lateral pterygoid muscle (superior & inferior heads)',
   role:['과두를 앞으로 당겨 활주시키는 근육. 원판과의 관계가 전방 변위의 고전적 설명. <span class="tag u">일반 해부</span>','두 갈래(이두) 93.3%. <span class="tag v">Ok 2026</span>'],
   normal:['<b>상두가 원판에 붙는가 — 미해결</b>:<table><tr><th>연구</th><th>n</th><th>상두 부착</th></tr><tr><td>Christo 2005</td><td>10관절</td><td>원판 직접부착 <b>없음</b> (익돌근와·중심건·관절낭)</td></tr><tr><td>Matsunaga 2009</td><td>40측</td><td><b>전례</b> 원판 부착</td></tr><tr><td>Antonopoulou 2012</td><td>36관절</td><td>과두+원판관절낭 55.5% / 과두만 27.8% / 원판관절낭만 16.7%</td></tr><tr><td>Ok 2026</td><td>30측</td><td>원판+관절낭 60%</td></tr></table>'],
-  abn:['원판 부착 근육들의 합벡터는 원판을 <b>전방</b>으로 당긴다. <span class="tag v">Matsunaga 2009</span>','원판관절낭에만 붙는 III형이 병리에 관여할 수 있다는 가설(미검증). <span class="tag v">Antonopoulou 2012</span>'],
+  abn:['원판 부착 근육들의 합벡터는 원판을 <b>전방</b>으로 당긴다. <span class="tag v">Matsunaga 2009</span>','원판관절낭에만 붙는 III형이 병리에 관여할 수 있다는 가설. <span class="tag v">Antonopoulou 2012</span>','그러나 <b>생체 MRI 61명</b>에서 부착 유형은 원판변위 방향·과두 위치와 <b>무관</b>(카이제곱 비유의) — 해부학적 논쟁만큼 임상적 의미는 크지 않을 수 있다(무증상 대조군 없음). <span class="tag v">Alqhtani 2022</span>'],
   path:['장기 전방재위치장치 → 외측익돌근 단축 → <b>구치부 개방교합</b> 위험. 사용기간 제한. <span class="tag v">Young 2015</span>','<b>주사·수술 안전</b>: 상악동맥 근육 표층 주행 53.3%, 이주 기준 수직 13.5·수평 34.1 mm, 관골궁 깊이 23.3 mm(사체). 생체 초음파 피부→근육 30.9 mm. <span class="tag v">Ok 2026 · Bae 2025</span>'],
-  refs:[R_('tmj/christo-2005-discal-attachments-human-temporomandibular-joint','Christo 2005'),R_('tmj/matsunaga-2009-muscles-attaching-tmj-articular-disc','Matsunaga 2009'),R_('tmj/antonopoulou-2012-superior-lateral-pterygoid-attachment-variations','Antonopoulou 2012'),R_('tmj/ok-2026-lateral-pterygoid-maxillary-artery-classification','Ok 2026'),R_('botulinum-toxin/bae-2025-ultrasonographic-assessment-lateral-pterygoid-muscle','Bae 2025 초음파')]},
+  refs:[R_('tmj/christo-2005-discal-attachments-human-temporomandibular-joint','Christo 2005'),R_('tmj/matsunaga-2009-muscles-attaching-tmj-articular-disc','Matsunaga 2009'),R_('tmj/antonopoulou-2012-superior-lateral-pterygoid-attachment-variations','Antonopoulou 2012'),R_('tmj/ok-2026-lateral-pterygoid-maxillary-artery-classification','Ok 2026'),R_('botulinum-toxin/bae-2025-ultrasonographic-assessment-lateral-pterygoid-muscle','Bae 2025 초음파'),R_('tmj/alqhtani-2022-lateral-pterygoid-disc-displacement-mri','Alqhtani 2022 MRI')]},
  capsule:{ko:'관절낭 · 활막 · 인대',en:'Capsule, synovium & discal ligaments',
   role:['관절을 둘러싸고 활액을 만들며, 운동을 제한한다.','활막이 분비한 활액은 <b>운동이 펌프질</b>해 관절면 사이로 순환시킨다. 이를 악물면 관절면에 흡수된 활액이 빠져나가고, 오래 누르면 고갈될 수 있다. <span class="tag v">Young 2015</span>'],
   normal:['외측: 관절낭과 외측 원판인대가 합쳐져 과두 외측극에 부착. 내측: 근섬유·관절낭·원판이 내측극에 수렴. <span class="tag v">Christo 2005</span>'],

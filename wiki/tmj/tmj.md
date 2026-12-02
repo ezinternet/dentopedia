@@ -15,20 +15,20 @@ tags: [navigation, category-index, tmj]
 > [!summary] 한국어 핵심요약
 > - **분야**: 턱관절·악관절장애
 > - **범위**: TMD diagnosis & management — arthrocentesis, splint therapy, pharmacotherapy, chronic pain, TMJ osteoarthritis, sleep bruxism; **관절탈구·탈위 (luxation & dislocation)** — acute anterior TMJ dislocation reduction technique & manual/closed/extraoral approaches, anaesthesia & sedation for reduction, recurre…
-> - **수록 논문**: 124편
+> - **수록 논문**: 126편
 
 ## Three-line Summary
 
 **Scope**: TMD diagnosis & management — arthrocentesis, splint therapy, pharmacotherapy, chronic pain, TMJ osteoarthritis, sleep bruxism; **관절탈구·탈위 (luxation & dislocation)** — acute anterior TMJ dislocation reduction technique & manual/closed/extraoral approaches, anaesthesia & sedation for reduction, recurrence-prevention injections, chronic/long-standing dislocation algorithm & surgical treatment, discipline consensus (e.g.
-**Indexed papers**: 124 papers in `wiki/tmj/`.
+**Indexed papers**: 126 papers in `wiki/tmj/`.
 
 ## 세줄요약
 
 **분야**: 턱관절·악관절장애
-**수록 논문**: 124편
+**수록 논문**: 126편
 **하위 카테고리**: 없음
 
-## Papers in this Category (124)
+## Papers in this Category (126)
 
 | Paper |
 |---|
@@ -43,6 +43,7 @@ tags: [navigation, category-index, tmj]
 | [[albadi-2026-sleep-disorders-tmj-pain-dysfunction|Association of Sleep Disorders with Temporomandibular Joint Pain Dysfunction Syndrome]] |
 | [[alfaro-2025-sensory-fiber-types-mouse-tmj|Sensory Fiber Types in Mouse TMJ Tissues (Alfaro 2025)]] |
 | [[alowaimer-2024-noninvasive-therapies-tmj-sr|Comparative Efficacy of Non-Invasive Therapies in Temporomandibular Joint Dysfunction: A Systematic Review]] |
+| [[alqhtani-2022-lateral-pterygoid-disc-displacement-mri|The Role of the Lateral Pterygoid Muscle in Articular Disc Displacement: A Cross-sectional Magnetic Resonance Imaging Study]] |
 | [[alshahrani-2024-association-genetic-factors-temporomandibular-disorders|The association between genetic factors and temporomandibular disorders: A systematic literature review]] |
 | [[antonopoulou-2012-superior-lateral-pterygoid-attachment-variations|Variations of the attachment of the superior head of human lateral pterygoid muscle]] |
 | [[bader-alzamanan-2026-arthrocentesis-iprf-tmd-meta-tsa|Arthrocentesis Plus Injectable Platelet-Rich Fibrin in Patients With Temporomandibular Joint Dysfunction: An Updated Meta-Analysis With Trial Sequential Analysis]] |
@@ -96,6 +97,7 @@ tags: [navigation, category-index, tmj]
 | [[ma-2025-tmd-tinnitus-chewing-side-preference-correlation|Preliminary study on the correlation between clinical symptoms of TMD with tinnitus and chewing-side preference]] |
 | [[ma-2026-comparison-ranking-interventions-tmd|Comparison and ranking of interventions for temporomandibular disorders-myofascial pain syndrome: a Bayesian network meta-analysis based on randomized controlled trials]] |
 | [[machado-2025-role-ozone-therapy-treatment-temporomandibular|The Role of Ozone Therapy in the Treatment of Temporomandibular Disorders: A Systematic Review]] |
+| [[machon-2017-tmj-disc-perforation-arthroscopy-retrospective|Temporomandibular joint disc perforation: a retrospective study]] |
 | [[macias-hernandez-2022-home-based-exercise-tmj-osteoarthritis|A home-based exercise program for temporomandibular joint osteoarthritis: pain, functionality, and joint structure]] |
 | [[martin-pintado-2014-spray-stretch-postneedling-soreness-rct|Effects of spray and stretch on postneedling soreness and sensitivity after dry needling of a latent myofascial trigger point]] |
 | [[matsunaga-2009-muscles-attaching-tmj-articular-disc|An anatomical study of the muscles that attach to the articular disc of the temporomandibular joint]] |

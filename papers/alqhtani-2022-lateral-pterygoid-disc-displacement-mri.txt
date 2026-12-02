@@ -1,0 +1,48 @@
+Source: PubMed PMID 34983350 (abstract only; no PMCID / closed access per OpenAlex 2026-12-02)
+
+1. Curr Med Imaging. 2022;18(7):787-795. doi: 10.2174/1573405618666220104113920.
+
+The Role of the Lateral Pterygoid Muscle in Articular Disc Displacement: A 
+Cross-sectional Magnetic Resonance Imaging Study.
+
+Alqhtani N(1), Alshadwi AA(2), Al-Zahrani A(3), Alshagroud RS(3), Al Rafedah 
+A(1), Al Abdulsalam A(1), Almalki A(1), Sakka S(1).
+
+Author information:
+(1)Prince Sattam Bin AbdulAziz University, Department of Oral and Maxillofacial 
+Surgery and Diagnostic Sciences, Riyadh, Saudi Arabia.
+(2)King Faisal Specialist Hospital and Research Centre Department of Oral and 
+Maxillofacial Surgery, John Hopkins Aramco Health Care Services, Riyadh, Saudi 
+Arabia.
+(3)Department of Oral Medicine and Diagnostic Sciences, College of Dentistry, 
+King Saudi University, Riyadh, Saudi Arabia.
+
+OBJECTIVE: The objective of the study is to determine the role of Lateral 
+Pterygoid Muscle LPM in the articular disc displacement ADD, which is considered 
+controversial due to the variations in the pattern of insertion of the Superior 
+Lateral Pterygoid Muscle SPLM.
+BACKGROUND: It is well understood that the superior head of the lateral 
+pterygoid muscle has only a single insertion pattern among individuals, in which 
+the muscle is attached to the articular disc and capsule. However, recent 
+findings in many studies have shown a noticeable variation in the insertion 
+pattern of the upper LPM.
+METHODS: MRI examinations were collected at King Faisal Specialist Hospital & 
+Research Centre, Riyadh, Saudi Arabia. Scans of 61 patients (41 females, 20 
+males; mean age 33 years old) with symptoms of temporomandibular dysfunction 
+were reviewed retrospectively. The direction of their articular disc 
+displacement was evaluated through sagittal and coronal views in both open and 
+closed mouth positions.
+RESULTS: There was no statistical significance found between the LPM attachment 
+types and TMJ disc position. The chi-square test also showed no significant 
+difference between the type of LPM attachment and the condylar location. 
+Forty-five percent of the articular discs were located between the articular 
+eminence and the glenoid fossa. The majority of the disc displacement was in the 
+anterior direction.
+CONCLUSION: There was no statistically significant association found between the 
+type of LPM attachments and the direction of disc displacement.
+
+Copyright© Bentham Science Publishers; For any queries, please email at 
+[email redacted].
+
+DOI: 10.2174/1573405618666220104113920
+PMID: 34983350 [Indexed for MEDLINE]
