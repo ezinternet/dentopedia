@@ -18,7 +18,11 @@ tags: [emergence-profile, convex-profile, concave-profile, mucosal-recession, an
 relations:
   - type: refines
     target: ruhstorfer-2024-customized-vs-conventional-healing-abutments-sr
+superseded_by: endres-2025-convex-versus-concave-emergence-profile, liu-2026-convex-concave-emergence-profile-5year-rct
+superseded_scope: partial
 ---
+
+> [!note] Partially superseded → [[implants/soft-tissue/endres-2025-convex-versus-concave-emergence-profile]] (3-year follow-up of this same trial) and [[implants/peri-implantitis/liu-2026-convex-concave-emergence-profile-5year-rct]] (independent 5-year RCT). The 12-month recession frequencies here (convex 64.3%, concave 14.3%, OR 12.69) and cost/visit data are original-report data not duplicated in those papers.
 
 ## Three-line Summary
 
