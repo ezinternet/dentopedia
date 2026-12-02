@@ -138,7 +138,7 @@ tags: [tmj, anatomy, articular-disc, bilaminar-zone, lateral-pterygoid, disc-dis
   var HK='_cr_h_2026_12_02_tmj_anatomy_pathology_explorer';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261202-v10';
+  const PAGE_VERSION='20261202-v11';
   var VK='_cr_v_2026_12_02_tmj_anatomy_pathology_explorer';
   try{
     var sv=localStorage.getItem(VK);
@@ -465,7 +465,12 @@ function render(c,d){
   const po=tf(discPostOuter(),d), pi=tf(discPostInner(),d);
   const neckBack=tf([360,240],c), neckBack2=tf([351,266],c);
   const sup=[402,190], sup2=[410,207];
-  const bil=[po,[ (po[0]+sup[0])/2, Math.min(po[1],sup[1])-6 ],sup,sup2,[ (sup2[0]+neckBack2[0])/2+6,(sup2[1]+neckBack2[1])/2+4 ],neckBack2,neckBack,pi];
+  // 상판: 원판 후단 → 하악와 천장 곡면을 따라(관절면 4px 아래) → 후관절돌기·고실판 부착
+  const fossaRoof=[[300,139],[322,131],[345,131],[368,140],[386,160],[396,180]];
+  const roof=fossaRoof.filter(p=>p[0]>po[0]+10).map(p=>[p[0],p[1]+4.5]);
+  // 하판: 고실판 → 과두 후면으로 완만히 휘어 내려감 (중간점을 앞쪽으로 당겨 오목하게)
+  const midInf=[(sup2[0]+neckBack2[0])/2-4,(sup2[1]+neckBack2[1])/2+2];
+  const bil=[po].concat(roof).concat([sup,sup2,midInf,neckBack2,neckBack,pi]);
   const bilD=cr(bil,true);E.bilam.setAttribute('d',bilD);E.bilamTint.setAttribute('d',bilD);E.bilamVes.setAttribute('d',bilD);
   // 이동 화살표: 정상 과두 정상부 → 현재 위치
   const a0=[PIV.x,PIV.y-R], a1=tf(a0,c), mv=Math.hypot(a1[0]-a0[0],a1[1]-a0[1]);
