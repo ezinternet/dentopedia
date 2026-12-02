@@ -71,7 +71,9 @@ tags: [tmj, anatomy, articular-disc, bilaminar-zone, lateral-pterygoid, disc-dis
     background:var(--surface);color:var(--text);border-radius:999px;padding:5px 12px;cursor:pointer}
   .states button.on{background:var(--accent);border-color:var(--accent);color:#fff}
   .states .grp{font-size:12px;color:var(--muted);align-self:center;margin-right:2px}
-  svg{width:100%;height:auto;display:block;touch-action:manipulation}
+  svg{width:100%;height:auto;display:block;touch-action:manipulation;border-radius:10px}
+  #labels text{font-weight:600;paint-order:stroke;stroke:#FCFAF6;stroke-width:3.6px;stroke-linejoin:round;letter-spacing:-.01em}
+  #labels text.mini{font-size:10.5px;font-weight:700;fill:#1E4A1C;stroke-width:2.6px}
   .hit{cursor:pointer}
   .hit:hover{filter:brightness(1.07)}
   /* 선택 구조물: 파란 테두리 깜빡임 */
@@ -136,7 +138,7 @@ tags: [tmj, anatomy, articular-disc, bilaminar-zone, lateral-pterygoid, disc-dis
   var HK='_cr_h_2026_12_02_tmj_anatomy_pathology_explorer';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261202-v8';
+  const PAGE_VERSION='20261202-v9';
   var VK='_cr_v_2026_12_02_tmj_anatomy_pathology_explorer';
   try{
     var sv=localStorage.getItem(VK);
@@ -166,10 +168,52 @@ tags: [tmj, anatomy, articular-disc, bilaminar-zone, lateral-pterygoid, disc-dis
       <div class="states" id="states"></div>
       <svg id="tmj" viewBox="0 0 600 430" role="img" aria-label="측두하악관절 시상단면 도식">
         <defs>
-          <pattern id="veins" width="10" height="10" patternUnits="userSpaceOnUse">
-            <rect width="10" height="10" fill="#F2CF6B"/>
-            <circle cx="5" cy="5" r="1.6" fill="#C77A5A" opacity=".55"/>
+          <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#FCFAF6"/><stop offset="1" stop-color="#F3EEE6"/>
+          </linearGradient>
+          <linearGradient id="boneGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#EFE3D0"/><stop offset=".7" stop-color="#F6EDE0"/><stop offset="1" stop-color="#EADBC4"/>
+          </linearGradient>
+          <linearGradient id="tympGrad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#EEE0CB"/><stop offset="1" stop-color="#E2CFB3"/>
+          </linearGradient>
+          <radialGradient id="condGrad" cx=".45" cy=".18" r=".9">
+            <stop offset="0" stop-color="#FFF8EC"/><stop offset=".55" stop-color="#F5E6CF"/><stop offset="1" stop-color="#E6CFAE"/>
+          </radialGradient>
+          <pattern id="trab" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(18)">
+            <circle cx="3" cy="4" r="1.6" fill="none" stroke="#C9AE86" stroke-width=".7" opacity=".55"/>
+            <circle cx="10" cy="10" r="2.2" fill="none" stroke="#C9AE86" stroke-width=".7" opacity=".45"/>
+            <circle cx="11" cy="3" r="1" fill="#D4BC96" opacity=".4"/>
           </pattern>
+          <linearGradient id="discGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#8FD08A"/><stop offset="1" stop-color="#4E9C4A"/>
+          </linearGradient>
+          <linearGradient id="discGradL" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#C9EBC4"/><stop offset="1" stop-color="#93CD8E"/>
+          </linearGradient>
+          <linearGradient id="bilamGrad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#F8E3A0"/><stop offset="1" stop-color="#EDC25E"/>
+          </linearGradient>
+          <pattern id="veins" width="16" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(-25)">
+            <ellipse cx="5" cy="4" rx="2.6" ry="1.4" fill="#B8573F" opacity=".38"/>
+            <ellipse cx="12" cy="9" rx="1.8" ry="1.1" fill="#8E3F66" opacity=".32"/>
+          </pattern>
+          <pattern id="musU" width="200" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-1.5)">
+            <rect width="200" height="7" fill="#CF5747"/>
+            <line x1="0" y1="2" x2="200" y2="2" stroke="#E07A68" stroke-width="1" opacity=".55"/>
+            <line x1="0" y1="5.5" x2="200" y2="5.5" stroke="#A93A2D" stroke-width=".6" opacity=".45"/>
+          </pattern>
+          <pattern id="musL" width="200" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-3)">
+            <rect width="200" height="7" fill="#B94233"/>
+            <line x1="0" y1="2" x2="200" y2="2" stroke="#D36553" stroke-width="1" opacity=".5"/>
+            <line x1="0" y1="5.5" x2="200" y2="5.5" stroke="#8F2C21" stroke-width=".6" opacity=".45"/>
+          </pattern>
+          <radialGradient id="eacGrad" cx=".42" cy=".4" r=".65">
+            <stop offset="0" stop-color="#5D626B"/><stop offset=".7" stop-color="#8C9199"/><stop offset="1" stop-color="#B5B9BF"/>
+          </radialGradient>
+          <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+            <feDropShadow dx="0" dy="1.4" stdDeviation="1.6" flood-color="#5A4630" flood-opacity=".22"/>
+          </filter>
           <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
             <feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#1F5FD1" flood-opacity=".75"/>
           </filter>
@@ -177,9 +221,9 @@ tags: [tmj, anatomy, articular-disc, bilaminar-zone, lateral-pterygoid, disc-dis
             <path d="M0,0 L10,5 L0,10 z" fill="#1F5FD1"/>
           </marker>
         </defs>
-        <rect x="0" y="0" width="600" height="430" fill="#FBF8F3"/>
+        <rect x="0" y="0" width="600" height="430" fill="url(#bgGrad)"/>
         <g id="layer"></g>
-        <g id="labels" font-size="12.5" fill="#3A4150" pointer-events="none"></g>
+        <g id="labels" font-size="12.5" fill="#2E3644" pointer-events="none"></g>
       </svg>
       <div class="legend">
         <span><i style="background:var(--bone)"></i>골</span>
@@ -348,32 +392,47 @@ function tf(p,T){const a=T.a*Math.PI/180,x=p[0]-PIV.x,y=p[1]-PIV.y;
 const ptsStr=a=>a.map(p=>p[0].toFixed(1)+','+p[1].toFixed(1)).join(' ');
 function smoothPath(a){let d='M'+a[0][0].toFixed(1)+','+a[0][1].toFixed(1);
   for(let i=1;i<a.length;i++)d+='L'+a[i][0].toFixed(1)+','+a[i][1].toFixed(1);return d+'Z';}
+// Catmull-Rom → 3차 베지어 (closed=닫힌 도형)
+const fx=p=>p[0].toFixed(1)+','+p[1].toFixed(1);
+function cr(a,closed){const n=a.length,P=i=>closed?a[(i+n)%n]:a[Math.max(0,Math.min(n-1,i))];let d='M'+fx(a[0]);
+  for(let i=0;i<(closed?n:n-1);i++){const p0=P(i-1),p1=P(i),p2=P(i+1),p3=P(i+2);
+    d+='C'+fx([p1[0]+(p2[0]-p0[0])/6,p1[1]+(p2[1]-p0[1])/6])+' '+fx([p2[0]-(p3[0]-p1[0])/6,p2[1]-(p3[1]-p1[1])/6])+' '+fx(p2);}
+  return closed?d+'Z':d;}
 
 /* ---------- SVG 요소 ---------- */
 const layer=document.getElementById('layer');
 function el(tag,attrs,parent){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);(parent||layer).appendChild(e);return e;}
 const E={};
-E.temporal=el('polygon',{points:ptsStr(temporal),fill:'var(--bone)',stroke:'var(--bone-line)','stroke-width':1.5});
-E.tympanic=el('polygon',{points:ptsStr(tympanic),fill:'#EAD9C2',stroke:'var(--bone-line)','stroke-width':1.2});
-E.eac=el('ellipse',{cx:505,cy:232,rx:34,ry:40,fill:'#BDBDBD',stroke:'#8A8A8A','stroke-width':1.5,class:'hit','data-s':'eac'});
+// 캔버스 밖 모서리를 둔 닫힌 스플라인 → 모서리 둥글림이 화면 밖에서 일어남
+const temporalX=[[-30,-30],[630,-30],[630,160]].concat(temporal.slice(3)).concat([[-30,154]]);
+const tympanicX=[[436,182],[452,166],[630,160],[630,345],[540,336],[468,292],[440,248],[430,212]];
+E.temporal=el('path',{d:cr(temporalX,true),fill:'url(#boneGrad)',stroke:'#C4AB86','stroke-width':1.3});
+E.tympanic=el('path',{d:cr(tympanicX,true),fill:'url(#tympGrad)',stroke:'#C4AB86','stroke-width':1.1});
+// 관절면 섬유연골 (하악와·관절융기)
+const artSurf=[[180,186],[208,204],[226,207],[244,198],[262,178],[282,154],[300,139],[322,131],[345,131],[368,140],[386,160],[398,186]];
+E.cartT=el('path',{d:cr(artSurf,false),fill:'none',stroke:'#E3EEF3','stroke-width':3.4,'stroke-linecap':'round','pointer-events':'none'});
+E.eac=el('ellipse',{cx:505,cy:232,rx:34,ry:40,fill:'url(#eacGrad)',stroke:'#7E838B','stroke-width':1,class:'hit','data-s':'eac'});
 E.fossa=el('polygon',{points:ptsStr(fossaHit),fill:'transparent',stroke:'transparent','stroke-width':2,class:'hit','data-s':'fossa'});
 E.emin=el('polygon',{points:ptsStr(eminHit),fill:'transparent',stroke:'transparent','stroke-width':2,class:'hit','data-s':'emin'});
-E.lpmS=el('path',{fill:'var(--muscle)',stroke:'var(--muscle-line)','stroke-width':1.2,opacity:.92,class:'hit','data-s':'lpm'});
-E.lpmI=el('path',{fill:'#B53A2E',stroke:'var(--muscle-line)','stroke-width':1.2,opacity:.92,class:'hit','data-s':'lpm'});
-E.capA=el('path',{fill:'none',stroke:'var(--capsule)','stroke-width':3,'stroke-dasharray':'2 3'});
-E.capP=el('path',{fill:'none',stroke:'var(--capsule)','stroke-width':3,'stroke-dasharray':'2 3'});
+E.lpmS=el('path',{fill:'url(#musU)',stroke:'#8E2C22','stroke-width':.9,class:'hit','data-s':'lpm',filter:'url(#soft)'});
+E.lpmI=el('path',{fill:'url(#musL)',stroke:'#7E261C','stroke-width':.9,class:'hit','data-s':'lpm',filter:'url(#soft)'});
+E.capA=el('path',{fill:'none',stroke:'#7F9CC0','stroke-width':1.7,'stroke-linecap':'round',opacity:.6});
+E.capP=el('path',{fill:'none',stroke:'#7F9CC0','stroke-width':1.7,'stroke-linecap':'round',opacity:.6});
 E.capAh=el('path',{fill:'none',stroke:'transparent','stroke-width':14,class:'hit','data-s':'capsule'});
 E.capPh=el('path',{fill:'none',stroke:'transparent','stroke-width':14,class:'hit','data-s':'capsule'});
 E.ghostC=el('path',{class:'ghost'});
 E.ghostD=el('path',{class:'ghost',stroke:'#2F7A2B'});
-E.condyle=el('path',{fill:'#F7E3C8',stroke:'#8C6A3F','stroke-width':2.4,class:'hit mover','data-s':'condyle'});
-E.bilam=el('path',{fill:'url(#veins)',stroke:'#A77A10','stroke-width':2.2,class:'hit mover','data-s':'bilam'});
+E.condyle=el('path',{fill:'url(#condGrad)',stroke:'#9C7A50','stroke-width':2,class:'hit mover','data-s':'condyle',filter:'url(#soft)'});
+E.condTex=el('path',{fill:'url(#trab)','pointer-events':'none',opacity:.9});
+E.cartC=el('path',{fill:'none',stroke:'#E3EEF3','stroke-width':3.2,'stroke-linecap':'round','pointer-events':'none'});
+E.bilam=el('path',{fill:'url(#bilamGrad)',stroke:'#B8902F','stroke-width':1.6,class:'hit mover','data-s':'bilam',filter:'url(#soft)'});
+E.bilamVes=el('path',{fill:'url(#veins)','pointer-events':'none'});
 E.bilamTint=el('path',{fill:'#E2452B',opacity:0,'pointer-events':'none'});
-E.discP=el('path',{fill:'#5DB458',stroke:'#2F7A2B','stroke-width':2.2,class:'hit mover','data-s':'discP'});
-E.discIZ=el('path',{fill:'#A9DCA5',stroke:'#2F7A2B','stroke-width':2.2,class:'hit mover','data-s':'discIZ'});
-E.discA=el('path',{fill:'#5DB458',stroke:'#2F7A2B','stroke-width':2.2,class:'hit mover','data-s':'discA'});
+E.discP=el('path',{fill:'url(#discGrad)',stroke:'#2E6E2B','stroke-width':1.6,'stroke-linejoin':'round',class:'hit mover','data-s':'discP',filter:'url(#soft)'});
+E.discIZ=el('path',{fill:'url(#discGradL)',stroke:'#2E6E2B','stroke-width':1.6,'stroke-linejoin':'round',class:'hit mover','data-s':'discIZ',filter:'url(#soft)'});
+E.discA=el('path',{fill:'url(#discGrad)',stroke:'#2E6E2B','stroke-width':1.6,'stroke-linejoin':'round',class:'hit mover','data-s':'discA',filter:'url(#soft)'});
 E.arrow=el('path',{fill:'none',stroke:'#1F5FD1','stroke-width':3,'marker-end':'url(#arr)',opacity:0,'pointer-events':'none'});
-E.pain=el('circle',{r:13,fill:'none',stroke:'#D2361F','stroke-width':2.5,opacity:0});
+E.pain=el('circle',{r:13,fill:'rgba(210,54,31,.12)',stroke:'#D2361F','stroke-width':2,opacity:0,'pointer-events':'none'});
 
 const labels=document.getElementById('labels');
 function lab(x,y,t,anchor){const e=el('text',{x,y,'text-anchor':anchor||'start'},labels);e.textContent=t;return e;}
@@ -384,26 +443,28 @@ lab(505,292,'외이도','middle');
 lab(18,226,'외측익돌근');
 const Lc=lab(0,0,'하악과두','middle');
 const LA=lab(0,0,'A','middle'),LIZ=lab(0,0,'IZ','middle'),LP=lab(0,0,'P','middle');
+[LA,LIZ,LP].forEach(L=>L.setAttribute('class','mini'));
 const Lb=lab(0,0,'이중판대');
 const Lclick=lab(0,0,'','middle');Lclick.setAttribute('font-weight','700');Lclick.setAttribute('fill','#B3541E');
 
 /* ---------- 잔상(폐구 정상 위치) ---------- */
 const Z={dx:0,dy:0,a:0};
-E.ghostC.setAttribute('d',smoothPath(condyleRest.slice(2,condyleRest.length-2)));
+E.ghostC.setAttribute('d',cr(condyleRest.slice(2,condyleRest.length-2),true));
 E.ghostD.setAttribute('d',smoothPath(discRegion(38,162)));
 
 /* ---------- 렌더 ---------- */
 let cur={c:{...STATES[0].c},d:{...STATES[0].d}}, stateId='closed';
 function render(c,d){
   const cond=condyleRest.map(p=>tf(p,c));
-  E.condyle.setAttribute('d',smoothPath(cond));
+  const condD=cr(cond,true);E.condyle.setAttribute('d',condD);E.condTex.setAttribute('d',condD);
+  E.cartC.setAttribute('d',cr(arcPts(PIV.x,PIV.y,R-1.2,-8,188,24).map(p=>tf(p,c)),false));
   for(const k of ['P','IZ','A'])E['disc'+k].setAttribute('d',smoothPath(DISC[k].map(p=>tf(p,d))));
   // 이중판대: 원판 후단 → 고실판 → 과두 후면
   const po=tf(discPostOuter(),d), pi=tf(discPostInner(),d);
   const neckBack=tf([360,240],c), neckBack2=tf([351,266],c);
   const sup=[402,190], sup2=[410,207];
   const bil=[po,[ (po[0]+sup[0])/2, Math.min(po[1],sup[1])-6 ],sup,sup2,[ (sup2[0]+neckBack2[0])/2+6,(sup2[1]+neckBack2[1])/2+4 ],neckBack2,neckBack,pi];
-  E.bilam.setAttribute('d',smoothPath(bil));E.bilamTint.setAttribute('d',smoothPath(bil));
+  const bilD=cr(bil,true);E.bilam.setAttribute('d',bilD);E.bilamTint.setAttribute('d',bilD);E.bilamVes.setAttribute('d',bilD);
   // 이동 화살표: 정상 과두 정상부 → 현재 위치
   const a0=[PIV.x,PIV.y-R], a1=tf(a0,c), mv=Math.hypot(a1[0]-a0[0],a1[1]-a0[1]);
   E.arrow.setAttribute('d','M'+a0[0]+','+(a0[1]+30)+' L'+a1[0]+','+(a1[1]+30));
@@ -412,8 +473,8 @@ function render(c,d){
   E.ghostC.setAttribute('opacity',showGhost?.75:0);E.ghostD.setAttribute('opacity',showGhost?.75:0);
   // 외측익돌근 상·하두
   const fovea=tf([296,222],c), dAnt=tf(discAntEnd(),d), neckF=tf([310,266],c), neckF2=tf([309,300],c);
-  E.lpmS.setAttribute('d',smoothPath([[0,232],[90,226],[200,224],dAnt,fovea,[200,252],[90,256],[0,258]]));
-  E.lpmI.setAttribute('d',smoothPath([[0,270],[100,270],[210,276],neckF,neckF2,[210,322],[100,330],[0,334]]));
+  E.lpmS.setAttribute('d',cr([[-20,230],[90,224],[200,222],dAnt,fovea,[200,254],[90,258],[-20,260]],true));
+  E.lpmI.setAttribute('d',cr([[-20,268],[100,268],[210,276],neckF,neckF2,[210,322],[100,332],[-20,336]],true));
   // 관절낭
   const capA='M206,205 Q'+((206+neckF2[0])/2-18)+','+((205+neckF2[1])/2)+' '+neckF2[0]+','+neckF2[1];
   const nb=tf([351,300],c);
@@ -432,7 +493,7 @@ function render(c,d){
   E.pain.setAttribute('opacity',comp?1:0);
   E.bilamTint.setAttribute('opacity',comp?.42:0);
   const disp=stateId==='ddwrC'||stateId==='ddwoR';
-  for(const k of ['P','IZ','A'])E['disc'+k].setAttribute('stroke',disp?'#C0392B':'#2F7A2B');
+  for(const k of ['P','IZ','A'])E['disc'+k].setAttribute('stroke',disp?'#C0392B':'#2E6E2B');
   Lclick.textContent=stateId==='ddwrO'?'딸깍!':'';
   const ck=tf([PIV.x-10,PIV.y-R-34],c);Lclick.setAttribute('x',ck[0]);Lclick.setAttribute('y',ck[1]);
 }
