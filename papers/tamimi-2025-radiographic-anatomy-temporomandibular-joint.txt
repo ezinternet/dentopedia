@@ -1,0 +1,38 @@
+Source: PubMed PMID 41161929 (abstract only; no PMCID / closed access per OpenAlex 2026-12-02)
+
+1. Neuroimaging Clin N Am. 2025 Nov;35(4):425-435. doi:
+10.1016/j.nic.2024.08.012.  Epub 2025 Jul 9.
+
+Radiographic Anatomy of the Temporomandibular Joint.
+
+Tamimi D(1), Bilecenoğlu B(2), Şakul BU(3), Eşme S(2), Orhan K(4), Önder M(5).
+
+Author information:
+(1)Private Practice, Orlando, FL, USA. Electronic address: 
+[email redacted].
+(2)Department of Anatomy, Ankara Medipol University, Ankara, Türkiye.
+(3)Department of Anatomy, Istanbul Medipol University, İstanbul, Türkiye.
+(4)Department of Dentomaxillofacial Radiology, Ankara University, Ankara, 
+Türkiye; Department of Oral Diagnostics, Faculty of Dentistry, Semmelweis 
+University, Budapest, Hungary; Ankara University Medical Design Application and 
+Research Center (MEDITAM), Ankara, Türkiye.
+(5)Department of Dentomaxillofacial Radiology, Ankara University, Ankara, 
+Türkiye.
+
+The temporomandibular joint (TMJ) is an important joint that facilitates 
+movements in the maxillofacial region. It is located between the mandibular 
+fossa of the temporal bone and the articular tubercle of the mandibular bone. 
+Surrounded by a joint capsule, this joint contains a fibrous disc that divides 
+the joint space into 2 parts. Understanding the complex anatomic structure of 
+the TMJ and examining its bone and soft tissue components using the appropriate 
+imaging modality play a critical role in managing TMJ disorders. Proper imaging 
+is essential for accurately assessing the joint's condition, identifying any 
+abnormalities, and guiding effective treatment plans.
+
+Copyright © 2024 Elsevier Inc. All rights reserved.
+
+DOI: 10.1016/j.nic.2024.08.012
+PMID: 41161929 [Indexed for MEDLINE]
+
+Conflict of interest statement: Disclosure The authors have nothing to disclose. 
+There is no conflict of interest among the authors and no funding was provided.

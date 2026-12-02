@@ -1,0 +1,35 @@
+Source: PubMed PMID 41615306 (abstract only; no PMCID / closed access per OpenAlex 2026-12-02)
+
+1. Cranio. 2026 Sep;44(5):928-934. doi: 10.1080/08869634.2026.2622431. Epub 2026 
+Jan 30.
+
+Anatomical relationship between the lateral pterygoid muscle and maxillary 
+artery: Morphological classification and clinical implications.
+
+Ok F(1), Karip B(2), Temizsoy Korkmaz F(1), Keleş P(1).
+
+Author information:
+(1)Department of Anatomy, University of Health Sciences, Istanbul, Turkiye.
+(2)Council of Forensic Medicine, Ministry of Justice, Istanbul, Türkiye.
+
+BACKGROUND: The lateral pterygoid muscle is important for temporomandibular 
+joint function and is closely related to the maxillary artery, which is 
+clinically significant during procedures like botulinum toxin injections and 
+infratemporal fossa surgery.
+METHODS: Thirty hemifaces from human cadavers were dissected. The study 
+documented the number of muscle heads, insertion sites, and the course of the 
+maxillary artery in relation to the muscle (superficial, deep, or transitional). 
+Morphometric measurements included the distance between the maxillary artery and 
+surface landmarks.
+RESULTS: A two-headed lateral pterygoid muscle was observed in 93.3% of 
+specimens. The superior head most commonly inserts into both the articular disc 
+and joint capsule (60%). The maxillary artery most frequently follows a 
+superficial course (53.3%). The mean vertical distance to the tragus is 13.5 mm, 
+the transverse distance is 34.1 mm, and the mean depth from the zygomatic arch 
+is 23.3 mm.
+CONCLUSIONS: The observed anatomical variability and morphometric data offer 
+clinically practical guidance to minimize the risk of vascular injury during 
+temporomandibular joint procedures.
+
+DOI: 10.1080/08869634.2026.2622431
+PMID: 41615306 [Indexed for MEDLINE]
