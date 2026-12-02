@@ -1,0 +1,53 @@
+Source: PubMed PMID 37985265 (abstract only; no PMCID / closed access per OpenAlex 2026-12-02)
+
+1. Int J Oral Maxillofac Surg. 2024 May;53(5):422-429. doi: 
+10.1016/j.ijom.2023.10.033. Epub 2023 Nov 18.
+
+Perforation of the temporomandibular joint disc: cadaveric anatomical study.
+
+Iwanaga J(1), Kitagawa N(2), Fukino K(2), Kikuta S(3), Tubbs RS(4), Yoda T(5).
+
+Author information:
+(1)Department of Oral and Maxillofacial Anatomy, Graduate School of Medical and 
+Dental Sciences, Tokyo Medical and Dental University, Tokyo, Japan; Department 
+of Neurosurgery, Tulane Center for Clinical Neurosciences, Tulane University 
+School of Medicine, New Orleans, LA, USA; Division of Gross and Clinical 
+Anatomy, Department of Anatomy, Kurume University School of Medicine, Kurume, 
+Fukuoka, Japan. Electronic address: [email redacted].
+(2)Department of Oral and Maxillofacial Anatomy, Graduate School of Medical and 
+Dental Sciences, Tokyo Medical and Dental University, Tokyo, Japan.
+(3)Dental and Oral Medical Center, Kurume University School of Medicine, Kurume, 
+Fukuoka, Japan.
+(4)Department of Neurosurgery, Tulane Center for Clinical Neurosciences, Tulane 
+University School of Medicine, New Orleans, LA, USA; Department of Structural 
+and Cellular Biology, Tulane University School of Medicine, New Orleans, LA, 
+USA; Department of Anatomical Sciences, St. George's University, St. George's, 
+Grenada.
+(5)Department of Maxillofacial Surgery, Graduate School of Medical and Dental 
+Sciences, Tokyo Medical and Dental University, Tokyo, Japan.
+
+The aim of this human cadaveric study was to investigate the relationship 
+between temporomandibular joint disc perforation and bony changes of the 
+mandibular condyle. Overall, 135 cadaveric mandibles were used (69 male, 66 
+female; all White). Mean age at death was 78.7 years. Perforation of the disc 
+was investigated. Differences in the area of the perforation according to the 
+different types of bony change (erosion, flattening, osteophyte) were evaluated. 
+Perforation of the disc was observed in 34.8% of all mandibles, occurring 
+unilaterally in 53.2% of cases and bilaterally in 46.8%. The prevalence of 
+perforation was 16.4% in cadavers <80 years old (67 heads) and 52.9% in those 
+≥80 years old (68 heads) (P < 0.001). Osteophyte formation was always identified 
+along with other bony changes (21.7%) and never in isolation. The area of the 
+perforation was significantly larger in the groups with bony changes (one, two, 
+or three changes) than in the 'no bony change' group. The group with osteophyte 
+formation showed a significantly larger perforated area than the group without 
+osteophyte formation; likewise, the group with flattening showed a significantly 
+larger perforated area than the group without flattening. Osteophytes and 
+flattening are probably secondary bony changes that occur following disc 
+perforation. Based on this study, disc perforation should be suspected when 
+these findings are identified on imaging.
+
+Copyright © 2023 International Association of Oral and Maxillofacial Surgeons. 
+Published by Elsevier Inc. All rights reserved.
+
+DOI: 10.1016/j.ijom.2023.10.033
+PMID: 37985265 [Indexed for MEDLINE]

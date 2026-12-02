@@ -1,0 +1,37 @@
+Source: PubMed PMID 21723011 (abstract only; no PMCID / closed access per OpenAlex 2026-12-02)
+
+1. Br J Oral Maxillofac Surg. 2012 Jun;50(4):365-8. doi: 
+10.1016/j.bjoms.2011.05.017. Epub 2011 Jun 30.
+
+Diagnostic accuracy of fat-saturated T2-weighted magnetic resonance imaging in 
+the diagnosis of perforation of the articular disc of the temporomandibular 
+joint.
+
+Yura S(1), Nobata K, Shima T.
+
+Author information:
+(1)Department of Oral and Maxillofacial Surgery, Tonami General Hospital, 1-61, 
+Shintomi-cho, Tonami-city, Toyama-ken 939-1395, Japan. [email redacted]
+
+The accuracy of diagnosing a perforation of the articular disc of the 
+temporomandibular joint (TMJ) is poor with conventional magnetic resonance 
+imaging (MRI). We recently reported that a high signal-intensity area is usually 
+found on fat-saturated T2-weighted MRI in the joint space between the articular 
+disc and cartilage surface in joints in which the disc is displaced. A discrete 
+image with an area of high signal-intensity in the middle of the articular disc 
+may indicate perforation or rupture. The purpose of this study was to compare 
+the accuracy of diagnosis of a perforated articular disc by fat-saturated 
+T2-weighted MRI with that of arthroscopy. We studied 50 joints in 50 patients 
+with closed lock of the TMJ who were examined with MRI and then by arthroscopy 
+using an ultra-thin arthroscope. The agreement between the two methods of 
+diagnosis was assessed using the κ coefficient. Evidence of perforation of the 
+disc on MRI and arthroscopically was found in the same 7 joints; there was 
+complete concordance (κ=1.00, p<0.001). The accuracy of diagnosis of perforation 
+of a disc by fat-saturated MRI was therefore the same as that by arthroscopy 
+using an ultra-thin arthroscope.
+
+Copyright © 2011 The British Association of Oral and Maxillofacial Surgeons. All 
+rights reserved.
+
+DOI: 10.1016/j.bjoms.2011.05.017
+PMID: 21723011 [Indexed for MEDLINE]
