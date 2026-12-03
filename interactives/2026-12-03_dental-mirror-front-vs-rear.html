@@ -1,0 +1,573 @@
+<!--
+---
+title: "치과 미러 전면(FS) vs 후면(RS) 비교"
+type: interactive
+date: 2026-12-03
+status: done
+category: reference
+agenda: agenda/2026-12-03_dental-mirror-front-vs-rear-interactive.md
+source_wiki:
+  - wiki/dental-instruments/dental-mirror-2026-front-vs-rear-surface-reference-summary.md
+  - wiki/dental-instruments/nagasawa-2025-vr-dental-mirror-technique-evaluation.md
+  - wiki/dental-instruments/van-dis-1996-illuminated-vs-conventional-dental-mirror.md
+tags: [dental-mirror, front-surface-mirror, rear-surface-mirror, rhodium, ghost-image, staff-education, instrument-care]
+---
+-->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>치과 미러 전면(FS) vs 후면(RS) 비교</title>
+<style>
+:root{
+  --bg:#F2F3EF; --surface:#FFFFFF; --surface2:#F7F8F5; --line:#DADDD4;
+  --text:#1A2030; --muted:#5C6470; --faint:#8A919B;
+  --rs:#4F6696; --rs-soft:#E6ECF7;
+  --fs:#0E8A82; --fs-soft:#DFF3F0;
+  --ghost:#D9654B; --ghost-soft:#FBE7E1;
+  --glass:#CFE5F1; --glass-edge:#9CC6DC;
+  --metal:#8E98A6; --rhodium:#B9C2CC;
+  --warn:#9A6A00; --warn-soft:#FFF4D6;
+  --ok:#2F7D3B; --ok-soft:#E3F2E5;
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Pretendard','Noto Sans KR','Helvetica Neue',sans-serif;background:var(--bg);color:var(--text);line-height:1.6;padding:24px 16px 60px}
+.wrap{max-width:980px;margin:0 auto}
+header{margin-bottom:18px}
+.eyebrow{font-size:12px;font-weight:600;color:var(--fs);letter-spacing:.04em}
+h1{font-size:26px;font-weight:700;letter-spacing:-.02em;margin:4px 0 6px}
+.lede{color:var(--muted);font-size:15px;max-width:760px}
+.lede b{color:var(--text)}
+.banner{display:flex;gap:10px;align-items:flex-start;background:var(--warn-soft);border:1px solid #EBD9A6;border-radius:12px;padding:12px 14px;margin:16px 0 22px;font-size:13.5px;color:#5D4500}
+.banner .ic{font-size:16px;line-height:1.3}
+nav.toc{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:20px}
+nav.toc a{font-size:13px;text-decoration:none;color:var(--text);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:5px 12px}
+nav.toc a:hover{border-color:var(--fs);color:var(--fs)}
+section.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 22px 20px;margin-bottom:18px}
+h2{font-size:19px;font-weight:700;letter-spacing:-.01em;margin-bottom:4px;display:flex;align-items:center;gap:8px}
+h2 .num{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--text);color:#fff;font-size:13px}
+.sub{color:var(--muted);font-size:14px;margin-bottom:16px}
+.controls{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-bottom:12px}
+.seg{display:inline-flex;background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:3px}
+.seg button{border:0;background:transparent;font:inherit;font-size:14px;padding:7px 14px;border-radius:8px;cursor:pointer;color:var(--muted)}
+.seg button.on[data-m="rs"]{background:var(--rs);color:#fff}
+.seg button.on[data-m="fs"]{background:var(--fs);color:#fff}
+.seg button.on[data-m="both"]{background:var(--text);color:#fff}
+.slider{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--muted)}
+.slider input{width:180px;accent-color:var(--text)}
+.slider output{font-variant-numeric:tabular-nums;color:var(--text);font-weight:600;min-width:38px}
+.btn{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:6px 12px;cursor:pointer}
+.btn:hover{border-color:var(--text)}
+.diagram-grid{display:grid;gap:14px}
+.diagram-grid.two{grid-template-columns:1fr 1fr}
+@media (max-width:760px){.diagram-grid.two{grid-template-columns:1fr}}
+.panel{background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:10px 10px 8px}
+.panel .ptitle{font-size:14px;font-weight:700;margin:2px 4px 6px;display:flex;align-items:center;gap:8px}
+.pill{font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:999px}
+.pill.rs{background:var(--rs-soft);color:var(--rs)}
+.pill.fs{background:var(--fs-soft);color:var(--fs)}
+.pill.gh{background:var(--ghost-soft);color:var(--ghost)}
+svg{display:block;width:100%;height:auto}
+.caption{font-size:12.5px;color:var(--faint);margin-top:8px}
+.callout{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+.callout .box{flex:1 1 260px;border-radius:10px;padding:10px 12px;font-size:13.5px}
+.callout .box.rs{background:var(--rs-soft);border:1px solid #C9D4EA}
+.callout .box.fs{background:var(--fs-soft);border:1px solid #B5E0DA}
+.callout .box b{display:block;margin-bottom:2px}
+.meter{margin-top:10px;font-size:13.5px;color:var(--muted)}
+.meter .bar{height:8px;background:var(--surface2);border:1px solid var(--line);border-radius:6px;overflow:hidden;margin-top:5px}
+.meter .bar i{display:block;height:100%;background:var(--ghost);width:0;transition:width .25s}
+table.cmp{width:100%;border-collapse:separate;border-spacing:0;font-size:14px}
+table.cmp th,table.cmp td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+table.cmp thead th{font-size:13px;color:var(--muted);font-weight:600;background:var(--surface2)}
+table.cmp thead th:nth-child(2){color:var(--rs)}
+table.cmp thead th:nth-child(3){color:var(--fs)}
+table.cmp td:first-child{font-weight:600;white-space:nowrap;width:118px}
+.good{color:var(--ok);font-weight:700}
+.bad{color:var(--ghost);font-weight:700}
+.src{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:999px;margin-left:4px;vertical-align:1px;white-space:nowrap}
+.src.phys{background:#E8EAF6;color:#3F4A8A}
+.src.rev{background:#E3F2E5;color:#2F7D3B}
+.src.mfr{background:#FFF0D9;color:#9A5B00}
+.src.abs{background:#F3E8F7;color:#7A3F8C}
+.src.sum{background:#EEF1F4;color:#4A5563}
+.legend{display:flex;flex-wrap:wrap;gap:10px;font-size:12.5px;color:var(--muted);margin-top:10px}
+.pc{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}
+@media (max-width:760px){.pc{grid-template-columns:1fr}}
+.pc .col{border-radius:12px;padding:14px 16px;border:1px solid var(--line)}
+.pc .col.rs{border-top:4px solid var(--rs)}
+.pc .col.fs{border-top:4px solid var(--fs)}
+.pc h3{font-size:15px;margin-bottom:8px}
+.pc ul{list-style:none;font-size:14px}
+.pc li{padding:4px 0 4px 22px;position:relative}
+.pc li::before{position:absolute;left:0;top:4px;font-weight:700}
+.pc li.p::before{content:"＋";color:var(--ok)}
+.pc li.m::before{content:"－";color:var(--ghost)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.chip{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 14px;cursor:pointer}
+.chip.on{background:var(--text);color:#fff;border-color:var(--text)}
+.rec{border-radius:12px;padding:14px 16px;font-size:14.5px;display:flex;gap:14px;align-items:flex-start;min-height:84px}
+.rec.fs{background:var(--fs-soft);border:1px solid #B5E0DA}
+.rec.rs{background:var(--rs-soft);border:1px solid #C9D4EA}
+.rec .badge{flex:0 0 auto;font-weight:800;font-size:13px;color:#fff;border-radius:10px;padding:8px 10px;text-align:center;line-height:1.2}
+.rec.fs .badge{background:var(--fs)}
+.rec.rs .badge{background:var(--rs)}
+.checklist{list-style:none;display:grid;gap:8px}
+.checklist label{display:flex;gap:10px;align-items:flex-start;background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;font-size:14px}
+.checklist input{margin-top:4px;accent-color:var(--fs);width:16px;height:16px;flex:0 0 auto}
+.checklist .why{display:block;color:var(--muted);font-size:12.5px;margin-top:2px}
+.checklist label.done{opacity:.6}
+.progress{font-size:13px;color:var(--muted);margin-top:10px}
+.tech{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media (max-width:760px){.tech{grid-template-columns:1fr}}
+.tech .t{background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:13.5px}
+.tech .t b{display:block;font-size:14.5px;margin:6px 0 2px}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:14px}
+.kv dt{color:var(--muted)}
+.evid{width:100%;border-collapse:collapse;font-size:13.5px}
+.evid th,.evid td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.evid th{color:var(--muted);font-weight:600;background:var(--surface2)}
+a{color:var(--fs)}
+.gap{background:var(--ghost-soft);border:1px solid #F1C9BD;border-radius:10px;padding:10px 12px;font-size:13.5px;margin-top:12px}
+footer{font-size:12.5px;color:var(--faint);text-align:center;margin-top:26px}
+@keyframes draw{from{stroke-dashoffset:var(--len)}to{stroke-dashoffset:0}}
+.ray{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ray.anim{stroke-dasharray:var(--len);animation:draw .9s ease-out forwards}
+</style>
+<script>
+/* llm-wiki cache-refresh */
+const PAGE_VERSION = '20261203-v1';
+const _VK = 'dental_mirror_fs_rs_ver';
+const _HK = 'dental_mirror_fs_rs_hidden';
+try {
+  const sv = localStorage.getItem(_VK);
+  if (sv && sv !== PAGE_VERSION) { localStorage.setItem(_VK, PAGE_VERSION); location.reload(true); }
+  else localStorage.setItem(_VK, PAGE_VERSION);
+} catch(e) {}
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) {
+    try { localStorage.setItem(_HK, Date.now()); } catch(e) {}
+  } else {
+    try {
+      const ht = parseInt(localStorage.getItem(_HK) || '0');
+      if (ht && (Date.now() - ht) > 30 * 60 * 1000) {
+        localStorage.setItem(_HK, '0');
+        location.reload(true);
+      }
+    } catch(e) {}
+  }
+});
+</script>
+<!-- llm-wiki cache-refresh -->
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="eyebrow">치과 기본기구 · 직원 교육</div>
+  <h1>치과 미러: 후면(RS) vs 전면(FS)</h1>
+  <p class="lede">두 미러의 차이는 <b>반사막이 유리 뒤에 있느냐, 앞에 있느냐</b> 하나로 정해집니다.
+  후면 반사경 (Rear Surface, RS)은 빛이 두 번 반사돼 <b>이중상 (Ghost Image)</b>이 생기고, 전면 반사경 (Front Surface, FS)은 한 번만 반사돼 상이 선명합니다. 대신 전면 미러는 코팅이 겉에 드러나 있어 관리가 필요합니다.</p>
+</header>
+
+<div class="banner"><span class="ic">⚠️</span><div><b>근거 수준 안내.</b> 두 미러를 직접 비교한 임상연구는 PubMed에서 찾지 못했습니다(2026-12-03 서베일런스). 이 페이지는 광학 원리, 교육용 리뷰, 제조사 자료, 초록 수준 연구를 근거로 하며, 항목마다 출처 배지를 달았습니다. 그림은 원리를 보여주는 개념도이고 축척이 아닙니다.</div></div>
+
+<nav class="toc">
+  <a href="#s1">① 빛의 경로</a><a href="#s2">② 미러에 비친 상</a><a href="#s3">③ 손가락 테스트</a><a href="#s4">④ 장단점 비교</a><a href="#s5">⑤ 크기 번호</a><a href="#s6">⑥ 상황별 선택</a><a href="#s7">⑦ 관리 체크리스트</a><a href="#s8">⑧ 잘 쓰는 법</a><a href="#s9">근거</a>
+</nav>
+
+<!-- ① RAY PATH -->
+<section class="card" id="s1">
+  <h2><span class="num">1</span>빛은 어디서 반사되나</h2>
+  <p class="sub">미러 단면을 옆에서 본 그림입니다. 모드와 각도를 바꿔 보세요. 각도는 미러 면에 수직인 선(점선)과 빛이 이루는 각입니다.</p>
+  <div class="controls">
+    <div class="seg" id="modeSeg">
+      <button data-m="rs" class="on">후면 RS</button>
+      <button data-m="fs">전면 FS</button>
+      <button data-m="both">나란히</button>
+    </div>
+    <div class="slider">보는 각도 <input type="range" id="ang" min="5" max="70" value="45" step="1"><output id="angOut">45°</output></div>
+    <button class="btn" id="replay">▶ 다시 보기</button>
+  </div>
+  <div class="diagram-grid" id="rayGrid"></div>
+  <div class="callout">
+    <div class="box rs"><b style="color:var(--rs)">후면 RS · 반사 2회</b>유리 앞면에서 <b style="display:inline;color:var(--ghost)">약한 반사</b>가 한 번, 유리를 통과해 뒷면 금속막에서 <b style="display:inline">주 반사</b>가 한 번 일어납니다. 나란한 두 빛줄기가 눈에 들어와 상이 겹쳐 보이고, 유리를 지나며 굴절 왜곡도 생깁니다. <span class="src phys">광학</span><span class="src rev">리뷰</span></div>
+    <div class="box fs"><b style="color:var(--fs)">전면 FS · 반사 1회</b>반사 코팅(대표적으로 로듐 (Rhodium))이 유리 <b style="display:inline">앞면</b>에 있어서 빛이 유리 속으로 들어가지 않고 바로 반사됩니다. 그래서 상이 하나이고 선명합니다. <span class="src phys">광학</span><span class="src rev">리뷰</span></div>
+  </div>
+  <div class="meter" id="ghostMeter">두 반사광 사이 간격(후면 RS): <b id="ghostK">–</b>
+    <div class="bar"><i id="ghostBar"></i></div>
+    <div class="caption">굴절률 1.5인 유리를 가정해 계산한 광학 개념값입니다. 미러를 정면(0°)으로 볼수록 두 상이 겹쳐 덜 보이고, 비스듬히 볼수록 간격이 벌어집니다. 실제 간격은 유리 두께와 각도에 따라 다릅니다.</div>
+  </div>
+</section>
+
+<!-- ② MIRROR VIEW -->
+<section class="card" id="s2">
+  <h2><span class="num">2</span>미러에 비친 모습</h2>
+  <p class="sub">같은 어금니 교합면을 두 미러로 본 모습입니다. ①의 각도 슬라이더를 움직이면 후면 미러의 고스트 상이 벌어집니다.</p>
+  <div class="diagram-grid two">
+    <div class="panel"><div class="ptitle"><span class="pill rs">후면 RS</span>주 상 + 희미한 고스트 상</div><svg id="viewRS" viewBox="0 0 300 326" aria-label="후면 미러에 비친 치아: 이중상"></svg></div>
+    <div class="panel"><div class="ptitle"><span class="pill fs">전면 FS</span>단일 상</div><svg id="viewFS" viewBox="0 0 300 326" aria-label="전면 미러에 비친 치아: 단일상"></svg></div>
+  </div>
+  <p class="caption">개념 시뮬레이션입니다. 고스트 상의 밝기와 간격은 보기 쉽게 과장했습니다. 미세한 우식 경계나 수복물 마진처럼 정밀하게 봐야 할 때 이중상이 방해가 됩니다.</p>
+</section>
+
+<!-- ③ FINGER TEST -->
+<section class="card" id="s3">
+  <h2><span class="num">3</span>손가락 테스트: 체어사이드 판별법</h2>
+  <p class="sub">장갑 낀 손끝을 거울면에 대고 보세요. <b>손끝과 거울 속 손끝 사이에 틈이 보이면 후면 미러</b>, 틈 없이 맞닿아 보이면 전면 미러입니다. <span class="src rev">리뷰</span></p>
+  <div class="diagram-grid two">
+    <div class="panel"><div class="ptitle"><span class="pill rs">후면 RS</span>틈이 보임</div><svg id="fingerRS" viewBox="0 0 320 250"></svg></div>
+    <div class="panel"><div class="ptitle"><span class="pill fs">전면 FS</span>맞닿아 보임</div><svg id="fingerFS" viewBox="0 0 320 250"></svg></div>
+  </div>
+  <p class="caption">왜 그럴까: 반사막이 유리 뒤에 있으면, 손끝이 유리 앞면에 닿아도 반사막까지 유리 두께만큼 떨어져 있습니다. 그래서 거울 속 손끝이 그만큼 뒤에 맺혀 틈이 생깁니다.</p>
+</section>
+
+<!-- ④ COMPARISON -->
+<section class="card" id="s4">
+  <h2><span class="num">4</span>장단점 한눈에 비교</h2>
+  <p class="sub">출처 배지는 근거의 무게를 뜻합니다. 광학 원리 &gt; 교육용 리뷰 &gt; 초록 &gt; 제조사 주장 순으로 믿을 만합니다. “요약표”는 원내 요약 자료가 세 출처를 종합해 정리한 항목입니다.</p>
+  <table class="cmp">
+    <thead><tr><th>항목</th><th>후면 RS (일반)</th><th>전면 FS</th></tr></thead>
+    <tbody>
+      <tr><td>반사 횟수</td><td><span class="bad">2회</span>: 이중상 + 굴절 왜곡 <span class="src phys">광학</span></td><td><span class="good">1회</span>: 단일 상, 정확한 상 <span class="src phys">광학</span></td></tr>
+      <tr><td>선명도</td><td>상대적으로 흐림. 평면형이 오목형보다 선명하고, 오목형은 확대되는 대신 왜곡됨 <span class="src rev">리뷰</span></td><td class="good">선명. 정밀 진료에 유리 <span class="src rev">리뷰</span></td></tr>
+      <tr><td>긁힘 저항</td><td class="good">강함: 반사막이 유리 밑에 있음 <span class="src rev">리뷰</span></td><td><span class="bad">약함</span>: 막이 노출됨. 로듐은 그중 강한 편이고, 다층 금속산화물(HD·crystal)은 더 밝지만 더 약함 <span class="src rev">리뷰</span></td></tr>
+      <tr><td>반사율</td><td>(자료 없음)</td><td>로듐: 은 대비 약 90% <span class="src mfr">제조사</span><br>희귀금속 없는 시제품: 400–700 nm 평균 99% <span class="src abs">초록</span></td></tr>
+      <tr><td>멸균 내성</td><td>(자료 없음)</td><td>“일반 소독·멸균 모두 견딤”, 데이터 없음 <span class="src mfr">제조사</span><br>반복 멸균 시 열화 정도는 <b>근거 없음</b></td></tr>
+      <tr><td>판별</td><td>손가락과 상 사이에 틈 <span class="src rev">리뷰</span></td><td>틈 없이 맞닿음 <span class="src rev">리뷰</span></td></tr>
+      <tr><td>주 용도</td><td>실습·교육, 저가 교체용 <span class="src sum">요약표</span></td><td>진단, 수복, 현미경 진료, 구내 사진 <span class="src sum">요약표</span></td></tr>
+      <tr><td>가격</td><td>저가 교체용으로 쓰임 <span class="src sum">요약표</span></td><td>시판품 대부분이 희귀금속 코팅이라 비쌈 <span class="src abs">초록</span></td></tr>
+    </tbody>
+  </table>
+  <div class="legend"><span><span class="src phys">광학</span> 물리 원리</span><span><span class="src rev">리뷰</span> Dental Update 교육용 리뷰</span><span><span class="src abs">초록</span> Isozaki 2024 (초록만)</span><span><span class="src mfr">제조사</span> 제조사 주장(독립 검증 없음)</span><span><span class="src sum">요약표</span> 원내 요약 자료의 정리표</span></div>
+
+  <div class="pc">
+    <div class="col rs"><h3 style="color:var(--rs)">후면 RS</h3><ul>
+      <li class="p">긁힘에 강해 오래 씀</li>
+      <li class="p">저렴해서 실습·교체용으로 적합</li>
+      <li class="m">이중상 때문에 경계가 흐림</li>
+      <li class="m">유리 굴절로 왜곡</li>
+    </ul></div>
+    <div class="col fs"><h3 style="color:var(--fs)">전면 FS</h3><ul>
+      <li class="p">단일 상, 선명하고 정확함</li>
+      <li class="p">확대경·현미경·사진과 궁합이 좋음</li>
+      <li class="m">코팅 노출로 긁힘·손상에 약함</li>
+      <li class="m">비싸고, 교체 주기 근거가 없음</li>
+    </ul></div>
+  </div>
+</section>
+
+<!-- ⑤ SIZES -->
+<section class="card" id="s5">
+  <h2><span class="num">5</span>크기 번호</h2>
+  <p class="sub">#0이 14 mm이고, 번호가 하나 오를 때마다 2 mm씩 커집니다. 임상에서는 <b>#4(22 mm)·#5(24 mm)</b>를 가장 많이 씁니다. 원 크기는 실제 비율대로 그렸습니다. <span class="src rev">리뷰</span><span class="src mfr">제조사 규격 일치</span></p>
+  <svg id="sizes" viewBox="0 0 900 190" aria-label="미러 크기 번호별 지름 비교"></svg>
+  <p class="caption">변형 제품: 미세수술용(헤드 약 3 mm), 역각(reverse-angle), 김서림 방지(공기 분사·회전형), 고용량 흡인 (High-Volume Evacuation, HVE) 일체형, 카메라 내장 스마트 미러 등이 있습니다. <span class="src rev">리뷰</span></p>
+</section>
+
+<!-- ⑥ CHOOSER -->
+<section class="card" id="s6">
+  <h2><span class="num">6</span>어떤 상황에 어떤 미러?</h2>
+  <p class="sub">상황을 고르면 권장 미러와 이유가 나옵니다. 권장 내용은 자료의 “주 용도” 정리를 따릅니다.</p>
+  <div class="chips" id="chips"></div>
+  <div id="recBox"></div>
+</section>
+
+<!-- ⑦ CARE -->
+<section class="card" id="s7">
+  <h2><span class="num">7</span>관리 체크리스트 (위생사 실무)</h2>
+  <p class="sub">미러는 <b>반임계 (Semi-critical) 기구</b>입니다. 체크는 이 화면에서만 표시되고 저장되지 않습니다. <span class="src rev">리뷰</span></p>
+  <ul class="checklist" id="care"></ul>
+  <div class="progress" id="careProg"></div>
+</section>
+
+<!-- ⑧ TECHNIQUE -->
+<section class="card" id="s8">
+  <h2><span class="num">8</span>미러를 잘 쓰는 법: 미러 종류만큼 중요한 손기술</h2>
+  <p class="sub">좋은 미러도 각도와 위치가 맞아야 제 성능이 나옵니다. 가상현실 (Virtual Reality, VR) 연구(87명)에서 숙련된 치과의사와 초보자를 가른 세 가지 지표입니다.</p>
+  <div class="tech">
+    <div class="t"><svg viewBox="0 0 160 90" id="t1"></svg><b>① 중심에</b>대상을 미러 한가운데에 맞춥니다. 숙련자 1.18 mm vs 학생 1.56 mm(21번 치아, p=0.003).</div>
+    <div class="t"><svg viewBox="0 0 160 90" id="t2"></svg><b>② 크게</b>대상이 미러를 넓게 채우도록 거리를 조절합니다. 숙련자가 상 면적비가 더 컸습니다(3.01% vs 수련의 2.61%).</div>
+    <div class="t"><svg viewBox="0 0 160 90" id="t3"></svg><b>③ 둥글게</b>둥근 병소가 타원으로 찌그러지면 각도가 틀어진 것입니다. 타원율 0.89 vs 0.86.</div>
+  </div>
+  <div class="callout">
+    <div class="box fs"><b style="color:var(--fs)">비주사용손이 약점</b>한 손에 핸드피스를 들고 다른 손으로 미러를 잡으면 숙련자도 정밀도가 떨어졌습니다(1.11 → 1.25 mm). 미러 손 연습을 따로 하세요. <a href="https://ezinternet.github.io/dentopedia/dental-instruments/nagasawa-2025-vr-dental-mirror-technique-evaluation" target="_blank">Nagasawa 2025</a></div>
+    <div class="box rs"><b style="color:var(--rs)">빛을 반사면으로</b>조명이 달린 미러를 쓰면 학생들의 우식 탐지 민감도가 올랐고, 진찰 시간은 같았습니다(초록만). <a href="https://ezinternet.github.io/dentopedia/dental-instruments/van-dis-1996-illuminated-vs-conventional-dental-mirror" target="_blank">Van Dis 1996</a></div>
+  </div>
+  <p class="caption">VR 연구는 전치부에서 측정 도구의 타당성만 확인했고, VR 연습이 실제 진료 실력을 높이는지는 아직 검증되지 않았습니다.</p>
+</section>
+
+<!-- EVIDENCE -->
+<section class="card" id="s9">
+  <h2>근거와 공백</h2>
+  <table class="evid">
+    <thead><tr><th>자료</th><th>종류</th><th>이 페이지에서 쓴 내용</th></tr></thead>
+    <tbody>
+      <tr><td><a href="https://ezinternet.github.io/dentopedia/dental-instruments/dental-mirror-2026-front-vs-rear-surface-reference-summary" target="_blank">치과 미러 FS·RS 참고자료 요약 (2026)</a></td><td>원내 요약 (narrative)</td><td>반사 원리, 비교표, 손가락 테스트, 크기, 관리, 용도. 근거 3종: Dental Update 교육용 리뷰(Bishayi 외, 50(9):792–797), Hahnenkratt MEGA FS 로듐 제조사 자료, Isozaki 2024 Int J Microdent(초록)</td></tr>
+      <tr><td><a href="https://ezinternet.github.io/dentopedia/dental-instruments/nagasawa-2025-vr-dental-mirror-technique-evaluation" target="_blank">Nagasawa 2025</a></td><td>단면 비교 (VR 파일럿, n=87)</td><td>미러 테크닉 3지표, 비주사용손</td></tr>
+      <tr><td><a href="https://ezinternet.github.io/dentopedia/dental-instruments/van-dis-1996-illuminated-vs-conventional-dental-mirror" target="_blank">Van Dis 1996</a></td><td>임상 비교 (초록만)</td><td>조명 미러와 우식 탐지</td></tr>
+      <tr><td><a href="https://ezinternet.github.io/dentopedia/sinus-lift/lateral/sun-2026-lift-with-precision-microsurgical-application" target="_blank">Sun 2026</a></td><td>미세수술 술식</td><td>치조정접근 상악동 거상 (TSFE)의 간접시야에 전면 미러 + 김서림 방지 권장</td></tr>
+    </tbody>
+  </table>
+  <div class="gap"><b>아직 모르는 것.</b> ① 전면 미러와 후면 미러를 비교한 임상연구(진단 정확도, 술자 피로)가 없습니다. ② 고압멸균을 반복할 때 전면 코팅이 얼마나 열화되는지와 적정 교체 주기에 대한 근거가 없습니다. 원내에서 교체 시점과 손상 유형을 기록해 두면 자체 기준을 만들 수 있습니다.</div>
+</section>
+
+<footer>교육용 요약입니다. 개별 임상 판단은 위키 원문과 원장 확인을 거치세요. · 버전 <span id="ver"></span></footer>
+</div>
+
+<script>
+document.getElementById('ver').textContent = PAGE_VERSION;
+const NS='http://www.w3.org/2000/svg';
+const C={rs:'#4F6696',fs:'#0E8A82',ghost:'#D9654B',glass:'#CFE5F1',glassEdge:'#9CC6DC',metal:'#8E98A6',rh:'#B9C2CC',text:'#1A2030',muted:'#5C6470',faint:'#8A919B'};
+function el(tag,attrs,parent,text){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(text!=null)e.textContent=text;if(parent)parent.appendChild(e);return e;}
+
+/* ---------- ① Ray diagram ---------- */
+const N_GLASS=1.5;
+let mode='rs', angle=45;
+function ghostK(deg){const t=deg*Math.PI/180,s=Math.sin(t);return 2*s*Math.cos(t)/Math.sqrt(N_GLASS*N_GLASS-s*s);} /* perpendicular separation / glass thickness */
+
+function eye(g,x,y,col){
+  el('path',{d:`M${x-16} ${y} Q${x} ${y-11} ${x+16} ${y} Q${x} ${y+11} ${x-16} ${y}Z`,fill:'#fff',stroke:col,'stroke-width':1.6},g);
+  el('circle',{cx:x,cy:y,r:5,fill:col},g);
+}
+function toothIcon(g,x,y){
+  el('path',{d:`M${x-14} ${y-10} Q${x-16} ${y+6} ${x-9} ${y+14} L${x-6} ${y+4} L${x} ${y+8} L${x+6} ${y+4} L${x+9} ${y+14} Q${x+16} ${y+6} ${x+14} ${y-10} Q${x} ${y-18} ${x-14} ${y-10}Z`,fill:'#fff',stroke:C.muted,'stroke-width':1.5},g);
+}
+function ray(g,pts,col,w,dash,opacity,delay){
+  const d='M'+pts.map(p=>p[0].toFixed(1)+' '+p[1].toFixed(1)).join(' L');
+  let len=0;for(let i=1;i<pts.length;i++)len+=Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]);
+  const p=el('path',{d,class:'ray anim',stroke:col,'stroke-width':w,opacity:opacity||1},g);
+  p.style.setProperty('--len',len.toFixed(0));
+  if(dash){p.classList.remove('anim');p.setAttribute('stroke-dasharray',dash);}
+  p.style.animationDelay=(delay||0)+'s';
+  if(!dash){p.style.strokeDashoffset=len;}
+  return p;
+}
+function arrowHead(g,from,to,col){
+  const a=Math.atan2(to[1]-from[1],to[0]-from[0]),L=10;
+  const p1=[to[0]-L*Math.cos(a-0.4),to[1]-L*Math.sin(a-0.4)],p2=[to[0]-L*Math.cos(a+0.4),to[1]-L*Math.sin(a+0.4)];
+  el('path',{d:`M${to[0]} ${to[1]} L${p1[0]} ${p1[1]} L${p2[0]} ${p2[1]}Z`,fill:col},g);
+}
+function drawRay(svg,kind){
+  svg.innerHTML='';
+  const W=600,H=360,y0=232,t=50,x0=240,L=175;
+  const onRayX=(y,off)=>x0+(y0-y)*s/c+off;
+  const th=angle*Math.PI/180,s=Math.sin(th),c=Math.cos(th);
+  const g=el('g',{},svg);
+  /* layers */
+  if(kind==='rs'){
+    el('rect',{x:20,y:y0,width:W-40,height:t,fill:C.glass,stroke:C.glassEdge,'stroke-width':1},g);
+    el('rect',{x:20,y:y0+t,width:W-40,height:16,fill:C.metal},g);
+    el('rect',{x:20,y:y0+t+16,width:W-40,height:20,fill:'#E7E9EC'},g);
+    el('text',{x:W-28,y:y0+30,'text-anchor':'end','font-size':13,fill:'#2F6F8F'},g,'유리');
+    el('text',{x:W-28,y:y0+t+12,'text-anchor':'end','font-size':12.5,fill:'#fff','font-weight':700},g,'금속 반사막');
+    el('text',{x:W-28,y:y0+t+31,'text-anchor':'end','font-size':12,fill:C.muted},g,'보호층');
+  }else{
+    el('rect',{x:20,y:y0,width:W-40,height:6,fill:C.rh,stroke:'#9AA5B1','stroke-width':.8},g);
+    el('rect',{x:20,y:y0+6,width:W-40,height:t-6,fill:'#E9EEF1',stroke:'#D3DBE0','stroke-width':1},g);
+    el('rect',{x:20,y:y0+t,width:W-40,height:22,fill:'#E7E9EC'},g);
+    el('text',{x:W-28,y:y0-8,'text-anchor':'end','font-size':12,fill:'#5E6874','font-weight':700},g,'로듐 코팅 (앞면)');
+    el('text',{x:W-28,y:y0+32,'text-anchor':'end','font-size':13,fill:C.faint},g,'유리 (빛이 들어가지 않음)');
+  }
+  /* normal + angle */
+  el('line',{x1:x0,y1:y0-120,x2:x0,y2:y0+t+8,stroke:C.faint,'stroke-width':1,'stroke-dasharray':'4 4'},g);
+  const ar=34,a0=-Math.PI/2,a1=-Math.PI/2-th;
+  el('path',{d:`M${x0+ar*Math.cos(a0)} ${y0+ar*Math.sin(a0)} A${ar} ${ar} 0 0 0 ${x0+ar*Math.cos(a1)} ${y0+ar*Math.sin(a1)}`,fill:'none',stroke:C.faint,'stroke-width':1},g);
+  el('text',{x:x0-8,y:y0-ar-6,'text-anchor':'end','font-size':12,fill:C.muted},g,angle+'°');
+  /* incident */
+  const P0=[x0-L*s,y0-L*c];
+  toothIcon(g,P0[0]-10,P0[1]-14);
+  el('text',{x:P0[0]+10,y:P0[1]-16,'text-anchor':'start','font-size':13,fill:C.muted},g,'치아(대상)');
+  const col=kind==='rs'?C.rs:C.fs;
+  ray(g,[P0,[x0,y0]],C.text,2.4,null,1,0);
+  if(kind==='rs'){
+    const tt=Math.asin(s/N_GLASS),dx=t*Math.tan(tt);
+    const P1=[x0+dx,y0+t],P2=[x0+2*dx,y0],P3=[P2[0]+L*s,y0-L*c];
+    const Q=[x0+L*s,y0-L*c];
+    ray(g,[[x0,y0],P1,P2,P3],col,3.2,null,1,.8);
+    ray(g,[[x0,y0],Q],C.ghost,2,null,.9,.8);
+    arrowHead(g,P2,P3,col);arrowHead(g,[x0,y0],Q,C.ghost);
+    el('circle',{cx:P1[0],cy:P1[1],r:4,fill:col},g);
+    el('circle',{cx:x0,cy:y0,r:4,fill:C.ghost},g);
+    eye(g,P3[0]+30,P3[1]-6,C.text);
+    el('text',{x:onRayX(Q[1]+34,-12),y:Q[1]+34,'text-anchor':'end','font-size':13.5,fill:C.ghost,'font-weight':700},g,'① 약한 반사 (유리 앞면)');
+    el('text',{x:onRayX(P3[1]+64,(P2[0]-x0)+14),y:P3[1]+64,'text-anchor':'start','font-size':13.5,fill:col,'font-weight':700},g,'② 주 반사 (금속막)');
+    el('text',{x:x0-8,y:y0+t-12,'text-anchor':'end','font-size':12,fill:'#2F6F8F'},g,'굴절 →');
+    el('text',{x:30,y:26,'font-size':16,'font-weight':700,fill:col},g,'후면 RS — 반사 2회 → 이중상');
+  }else{
+    const Q=[x0+L*s,y0-L*c];
+    ray(g,[[x0,y0],Q],col,3.2,null,1,.8);
+    arrowHead(g,[x0,y0],Q,col);
+    el('circle',{cx:x0,cy:y0,r:4,fill:col},g);
+    eye(g,Q[0]+30,Q[1]-6,C.text);
+    el('text',{x:onRayX(Q[1]+64,14),y:Q[1]+64,'font-size':13.5,fill:col,'font-weight':700},g,'반사 1회 (코팅 표면)');
+    el('text',{x:30,y:26,'font-size':16,'font-weight':700,fill:col},g,'전면 FS — 반사 1회 → 단일상');
+  }
+  el('text',{x:30,y:H-6,'font-size':11,fill:C.faint},g,'개념도 · 축척 아님 · 유리 두께 과장');
+}
+function renderRays(){
+  const grid=document.getElementById('rayGrid');
+  grid.className='diagram-grid'+(mode==='both'?' two':'');
+  grid.innerHTML='';
+  const kinds=mode==='both'?['rs','fs']:[mode];
+  kinds.forEach(k=>{
+    const p=document.createElement('div');p.className='panel';
+    const svg=document.createElementNS(NS,'svg');svg.setAttribute('viewBox','0 0 600 360');
+    p.appendChild(svg);grid.appendChild(p);drawRay(svg,k);
+  });
+  const k=ghostK(angle);
+  document.getElementById('ghostK').textContent='유리 두께의 약 '+k.toFixed(2)+'배';
+  document.getElementById('ghostBar').style.width=Math.min(100,k/0.9*100)+'%';
+}
+document.querySelectorAll('#modeSeg button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('#modeSeg button').forEach(x=>x.classList.remove('on'));b.classList.add('on');mode=b.dataset.m;renderRays();
+});
+const angIn=document.getElementById('ang');
+angIn.oninput=()=>{angle=+angIn.value;document.getElementById('angOut').textContent=angle+'°';renderRays();renderViews();};
+document.getElementById('replay').onclick=renderRays;
+
+/* ---------- ② Mirror views ---------- */
+function molar(g,dx,opacity,blur){
+  const grp=el('g',{transform:`translate(${dx} 0)`,opacity},g);
+  if(blur)grp.setAttribute('filter','url(#soft)');
+  el('path',{d:'M150 72 C196 70 222 96 224 138 C227 182 206 226 152 230 C100 233 74 206 76 150 C78 104 104 74 150 72Z',fill:'#F7F2E6',stroke:'#B7AB92','stroke-width':2.5},grp);
+  el('path',{d:'M112 120 Q132 140 150 128 Q170 116 190 134 M150 128 Q148 152 154 176 M118 176 Q136 166 154 176 Q172 186 188 172 M154 176 Q150 196 146 212',fill:'none',stroke:'#9C8D70','stroke-width':2.4,'stroke-linecap':'round'},grp);
+  el('ellipse',{cx:171,cy:150,rx:11,ry:9,fill:'#5A3B22'},grp);
+  el('ellipse',{cx:171,cy:150,rx:16,ry:13,fill:'none',stroke:'#8A6A44','stroke-width':1.6,opacity:.7},grp);
+}
+function mirrorFrame(svg,col){
+  svg.innerHTML='';
+  const defs=el('defs',{},svg);
+  const f=el('filter',{id:'soft',x:'-10%',y:'-10%',width:'120%',height:'120%'},defs);
+  el('feGaussianBlur',{stdDeviation:'0.9'},f);
+  const cp=el('clipPath',{id:'clip'+svg.id},defs);el('circle',{cx:150,cy:150,r:118},cp);
+  el('rect',{x:141,y:270,width:18,height:30,rx:4,fill:'#A7AFBA'},svg);
+  el('circle',{cx:150,cy:150,r:130,fill:'#C5CCD5'},svg);
+  el('circle',{cx:150,cy:150,r:120,fill:'none',stroke:col,'stroke-width':3},svg);
+  const inner=el('g',{'clip-path':`url(#clip${svg.id})`},svg);
+  el('circle',{cx:150,cy:150,r:118,fill:'#EAF0F4'},inner);
+  return inner;
+}
+function renderViews(){
+  const k=ghostK(angle);
+  const rs=mirrorFrame(document.getElementById('viewRS'),C.rs);
+  molar(rs,0,1,true);
+  molar(rs,4+k*16,.32,false);
+  const ghostLab=el('g',{},document.getElementById('viewRS'));
+  el('text',{x:150,y:320,'text-anchor':'middle','font-size':13,fill:C.ghost,'font-weight':700},ghostLab,'고스트 상 간격 ↔ 각도 '+angle+'°');
+  const fs=mirrorFrame(document.getElementById('viewFS'),C.fs);
+  molar(fs,0,1,false);
+  el('text',{x:150,y:320,'text-anchor':'middle','font-size':13,fill:C.fs,'font-weight':700},document.getElementById('viewFS'),'경계가 또렷함');
+}
+
+/* ---------- ③ Finger test ---------- */
+function finger(g,x,yTip,dir,col,dash){
+  /* dir=+1 pointing down (real finger above), -1 pointing up (reflection below) */
+  const h=120,w=40;
+  const yb=yTip-dir*h;
+  const d=`M${x-w/2} ${yb} L${x-w/2} ${yTip-dir*22} Q${x-w/2} ${yTip} ${x} ${yTip} Q${x+w/2} ${yTip} ${x+w/2} ${yTip-dir*22} L${x+w/2} ${yb}`;
+  const p=el('path',{d,fill:dash?'rgba(120,140,170,.12)':'#C9DDF2',stroke:col,'stroke-width':2},g);
+  if(dash)p.setAttribute('stroke-dasharray','5 4');
+  if(!dash)el('path',{d:`M${x-10} ${yTip-dir*16} Q${x} ${yTip-dir*9} ${x+10} ${yTip-dir*16}`,fill:'none',stroke:'#8FB2D6','stroke-width':1.5},g);
+}
+function drawFinger(id,kind){
+  const svg=document.getElementById(id);svg.innerHTML='';
+  const g=el('g',{},svg);
+  const ySurf=118, t=30, x=150;
+  const col=kind==='rs'?C.rs:C.fs;
+  if(kind==='rs'){
+    el('rect',{x:20,y:ySurf,width:280,height:t,fill:C.glass,stroke:C.glassEdge},g);
+    el('rect',{x:20,y:ySurf+t,width:280,height:6,fill:C.metal},g);
+  }else{
+    el('rect',{x:20,y:ySurf,width:280,height:5,fill:C.rh},g);
+    el('rect',{x:20,y:ySurf+5,width:280,height:t-5,fill:'#E9EEF1'},g);
+  }
+  const mirrorPlane=kind==='rs'?ySurf+t:ySurf;
+  const imgTip=2*mirrorPlane-ySurf;
+  /* reflection drawn first, faded */
+  const rg=el('g',{opacity:.8},g);
+  finger(rg,x,imgTip,-1,col,true);
+  /* real finger */
+  finger(g,x,ySurf,1,'#5A7FA8',false);
+  if(kind==='rs'){
+    el('line',{x1:x+34,y1:ySurf,x2:x+34,y2:imgTip,stroke:C.ghost,'stroke-width':2},g);
+    el('line',{x1:x+28,y1:ySurf,x2:x+40,y2:ySurf,stroke:C.ghost,'stroke-width':2},g);
+    el('line',{x1:x+28,y1:imgTip,x2:x+40,y2:imgTip,stroke:C.ghost,'stroke-width':2},g);
+    el('text',{x:x+46,y:(ySurf+imgTip)/2+5,'font-size':13,fill:C.ghost,'font-weight':700},g,'틈');
+  }else{
+    el('text',{x:x+34,y:ySurf+5,'font-size':13,fill:C.fs,'font-weight':700},g,'맞닿음');
+  }
+  el('text',{x:24,y:22,'font-size':12,fill:C.muted},g,'장갑 낀 손끝');
+  el('text',{x:24,y:240,'font-size':12,fill:C.muted},g,'거울 속 손끝(점선)');
+}
+
+/* ---------- ⑤ Sizes ---------- */
+(function(){
+  const svg=document.getElementById('sizes');
+  const scale=5.2;let x=24;
+  for(let n=0;n<=5;n++){
+    const d=14+2*n,r=d*scale/2,cx=x+r,cy=88;
+    const main=(n===4||n===5);
+    el('circle',{cx,cy,r,fill:main?'#DFF3F0':'#EEF1F4',stroke:main?C.fs:'#AAB3BD','stroke-width':main?2.5:1.5},svg);
+    el('text',{x:cx,y:cy+5,'text-anchor':'middle','font-size':16,'font-weight':700,fill:main?C.fs:C.muted},svg,'#'+n);
+    el('text',{x:cx,y:cy+r+20,'text-anchor':'middle','font-size':13,fill:C.text},svg,d+' mm');
+    if(main)el('text',{x:cx,y:cy-r-8,'text-anchor':'middle','font-size':11.5,'font-weight':700,fill:C.fs},svg,'임상 주력');
+    x+=2*r+18;
+  }
+})();
+
+/* ---------- ⑥ Chooser ---------- */
+const SITU=[
+  {k:'진단·검진',m:'fs',why:'단일 상이라 미세한 우식 경계, 균열, 변색을 정확히 볼 수 있습니다. 자료의 “주 용도: 진단”에 해당합니다.'},
+  {k:'수복 (마진 확인)',m:'fs',why:'이중상이 없어 마진과 접촉점 경계가 흐려지지 않습니다. 자료의 “주 용도: 수복”에 해당합니다.'},
+  {k:'현미경·확대경 진료',m:'fs',why:'현미경 치과에서는 고스트 상 때문에 전면 미러를 씁니다(Isozaki 2024 초록의 연구 배경). 미세수술 술식(Sun 2026)도 전면 미러와 김서림 방지를 권합니다.'},
+  {k:'구내 사진',m:'fs',why:'사진에 고스트 상이 찍히지 않습니다. 자료의 “주 용도: 구내 사진”에 해당합니다.'},
+  {k:'실습·교육',m:'rs',why:'긁힘에 강하고 저렴해서 반복 실습에 적합합니다. 자료의 “주 용도: 실습”에 해당합니다.'},
+  {k:'예비·저가 교체용',m:'rs',why:'반사막이 유리 밑에 있어 막 손상 걱정이 적고 교체 비용이 낮습니다. 자료의 “주 용도: 저가 교체용”에 해당합니다.'}
+];
+(function(){
+  const chips=document.getElementById('chips'),box=document.getElementById('recBox');
+  function show(i){
+    chips.querySelectorAll('.chip').forEach((c,j)=>c.classList.toggle('on',i===j));
+    const s=SITU[i];
+    box.innerHTML=`<div class="rec ${s.m}"><div class="badge">${s.m==='fs'?'전면<br>FS':'후면<br>RS'}</div><div><b>${s.k}</b> → ${s.m==='fs'?'전면 미러 권장':'후면 미러로 충분'}<br><span style="color:var(--muted)">${s.why}</span></div></div>`;
+  }
+  SITU.forEach((s,i)=>{const b=document.createElement('button');b.className='chip';b.textContent=s.k;b.onclick=()=>show(i);chips.appendChild(b);});
+  show(0);
+})();
+
+/* ---------- ⑦ Care checklist ---------- */
+const CARE=[
+  ['세척 후 고압멸균, 또는 폐기','반임계 기구로 분류됩니다.'],
+  ['멸균 트레이에서 미러끼리 닿지 않게 분리','특히 코팅이 노출된 전면 미러는 서로 부딪히면 긁힙니다.'],
+  ['세척·보관 시 미러 커버 씌우기','반사면을 보호합니다.'],
+  ['탈착형: 나사산 헐거움, 헤드-생크 납땜부 결함 점검 → 있으면 교체','헤드가 빠지면 삼키거나 흡인할 위험이 있습니다.'],
+  ['레이저 사용 시 모두 보호안경 착용','미러에 반사된 빔이 눈을 다치게 할 수 있습니다.'],
+  ['교체 시점·손상 유형 기록 (원내 로그)','전면 코팅이 멸균에 따라 얼마나 열화되는지와 교체 주기는 근거가 없어서, 원내 기록으로 자체 기준을 만듭니다.']
+];
+(function(){
+  const ul=document.getElementById('care'),prog=document.getElementById('careProg');
+  function upd(){const n=ul.querySelectorAll('input:checked').length;prog.textContent=`${n} / ${CARE.length} 확인`;ul.querySelectorAll('label').forEach(l=>l.classList.toggle('done',l.querySelector('input').checked));}
+  CARE.forEach(([a,w])=>{const li=document.createElement('li');li.innerHTML=`<label><input type="checkbox"><span>${a}<span class="why">${w}</span></span></label>`;ul.appendChild(li);});
+  ul.addEventListener('change',upd);upd();
+})();
+
+/* ---------- ⑧ Technique minis ---------- */
+function miniMirror(id,fn){
+  const svg=document.getElementById(id);
+  [[45,'#D9654B','✕'],[115,'#2F7D3B','✓']].forEach(([cx,col,mk],i)=>{
+    el('circle',{cx,cy:42,r:30,fill:'#EAF0F4',stroke:'#AAB3BD','stroke-width':2},svg);
+    fn(svg,cx,42,i===1);
+    el('text',{x:cx,y:86,'text-anchor':'middle','font-size':13,'font-weight':700,fill:col},svg,mk);
+  });
+}
+miniMirror('t1',(s,cx,cy,good)=>el('circle',{cx:good?cx:cx+17,cy:good?cy:cy-13,r:6,fill:'#5A3B22'},s));
+miniMirror('t2',(s,cx,cy,good)=>el('circle',{cx,cy,r:good?13:4,fill:'#5A3B22'},s));
+miniMirror('t3',(s,cx,cy,good)=>el('ellipse',{cx,cy,rx:good?9:13,ry:good?9:4.5,fill:'#5A3B22'},s));
+
+renderRays();renderViews();drawFinger('fingerRS','rs');drawFinger('fingerFS','fs');
+</script>
+</body>
+</html>
