@@ -1383,3 +1383,4 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-11-30 | miselli-2025-implant-supracrestal-complex-conditioning-through | qmd-unavailable | cloud container, grep fallback for wikilinks |
 | 2026-11-30 | canullo-2022-hybrid-funnel-technique-a-novel | qmd-unavailable | cloud container, grep fallback for wikilinks |
 | 2026-11-30 | monje-2019-relationship-between-primary-mechanical-and | qmd-unavailable | cloud container, grep fallback for wikilinks |
+| 2026-12-03 | dental-mirror-2026-front-vs-rear-surface-reference-summary | no-doi | user-compiled 3-source summary PDF (Dental Update technique tip + Hahnenkratt/Strauss manufacturer page + Isozaki 2024 IJMD abstract); no DOI for the document itself |
