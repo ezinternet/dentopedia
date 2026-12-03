@@ -5930,3 +5930,4 @@ tags: []
 ## 치과 기본기구·진찰기구 (Dental Instruments) — NEW category (added 2026-12-03)
 - [[dental-instruments/nagasawa-2025-vr-dental-mirror-technique-evaluation]] — Nagasawa 2025 · cross-sectional(VR 파일럿, n=87, 전문) · 미러 테크닉(MT) 3지표(중심거리·상 면적비·타원율) 모두 지도의(경력≥9년) 우수 — 21번 중심거리 1.18 vs 학생 1.56 mm(p=0.003); 비주사용손 미러는 전문가도 정밀도↓(1.11→1.25 mm); 전치부·VR만, 학습효과 미검증
 - [[dental-instruments/van-dis-1996-illuminated-vs-conventional-dental-mirror]] — Van Dis 1996 · in-vivo(치대생 환자진찰, 초록만) · 조명 미러 vs 일반 미러+체어조명: 특이도 동등, 민감도는 우식만 유의↑(p≤0.05); 진찰시간·자세변경 동일, 체어조명 조정↓·가시성 자가평가↑; 전면/후면 반사경 비교 근거는 위키에 없음
+- [[dental-instruments/dental-mirror-2026-front-vs-rear-surface-reference-summary]] — 원내 요약 2026 · narrative-review(3자료: Dental Update 리뷰·제조사·Isozaki 2024 초록) · 반사막 위치가 전부: 후면 미러=반사 2회(이중상·굴절왜곡, 긁힘 강함), 전면 미러=1회(선명, 코팅 노출); 손가락 테스트(틈=후면); #0=14 mm·번호당 +2 mm(#4·#5 주력); 로듐 은 대비 ~90%(제조사), 비희귀금속 99%(초록); FS vs RS 임상비교·멸균열화 근거 없음
