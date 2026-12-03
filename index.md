@@ -5926,3 +5926,7 @@ tags: []
 - [[implants/soft-tissue/miselli-2025-implant-supracrestal-complex-conditioning-through]] — Miselli 2025 · case-report(n=2): "X technique" ISC 컨디셔닝 + 개별 emergence profile conformer + blue®m; 정량 측정 없음, COI 진술 없음 — "Umbrella concept" 용어는 논문에 없음 (DOI 10.21142/2523-2754-1302-2025-246)
 - [[implants/isq/monje-2019-relationship-between-primary-mechanical-and]] — Monje 2019 · sr+ma(메타회귀 37편, AO 2018): 1차→2차 RFA 강한 양의 관계; ISQ·IT 모두 생존 예측 못함, ISQ는 MBL 무관(P=.970)이나 IT↑ → MBL↑(P=.027, R² 30.8%) — 고토크 1차안정성이 치조정 골에 불리할 수 있음; I² 98.6–99.9% (DOI 10.11607/jomi.19suppl.g1)
 - [[implants/canullo-2022-hybrid-funnel-technique-a-novel]] — Canullo 2022 · case-report(7명·10개, 전문): HFT(피질골 드릴 제거 + 수질골 압밀) 12개월 생존 100%, MBL 0.17±0.21 mm, 평균 IT 28.8 Ncm; 대조군 없음 — 2026 3년 대조시험의 파일럿 (DOI 10.3390/dj10090157)
+
+## 치과 기본기구·진찰기구 (Dental Instruments) — NEW category (added 2026-12-03)
+- [[dental-instruments/nagasawa-2025-vr-dental-mirror-technique-evaluation]] — Nagasawa 2025 · cross-sectional(VR 파일럿, n=87, 전문) · 미러 테크닉(MT) 3지표(중심거리·상 면적비·타원율) 모두 지도의(경력≥9년) 우수 — 21번 중심거리 1.18 vs 학생 1.56 mm(p=0.003); 비주사용손 미러는 전문가도 정밀도↓(1.11→1.25 mm); 전치부·VR만, 학습효과 미검증
+- [[dental-instruments/van-dis-1996-illuminated-vs-conventional-dental-mirror]] — Van Dis 1996 · in-vivo(치대생 환자진찰, 초록만) · 조명 미러 vs 일반 미러+체어조명: 특이도 동등, 민감도는 우식만 유의↑(p≤0.05); 진찰시간·자세변경 동일, 체어조명 조정↓·가시성 자가평가↑; 전면/후면 반사경 비교 근거는 위키에 없음
