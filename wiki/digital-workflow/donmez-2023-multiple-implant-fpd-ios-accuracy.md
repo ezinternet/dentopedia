@@ -57,4 +57,4 @@ In vitro. Three maxillary models: Model 1 (3-unit posterior, #14+#16), Model 2 (
 ## Related Papers
 - [[digital-workflow/guimaraes-2025-full-arch-implant-ios-accuracy]] — reinforces (Primescan strong for implant scanning; this adds span-specific guidance for FPD scenarios)
 - [[digital-workflow/mayer-2025-edentulous-span-ios-accuracy]] — refines (span length degrades accuracy; this paper specifies that posterior short spans are most forgiving with Primescan)
-- [[digital-workflow/primescan-clinical-performance-overview]] — extends (Clinical Decision Point on implant scanning: posterior short FPD scans are Primescan's strongest scenario)
+- [[overviews/primescan-clinical-performance-overview]] — extends (Clinical Decision Point on implant scanning: posterior short FPD scans are Primescan's strongest scenario)
