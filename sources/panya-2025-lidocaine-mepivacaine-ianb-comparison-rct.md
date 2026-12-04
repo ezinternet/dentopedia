@@ -69,9 +69,9 @@ Provides the empirical baseline for 2% lidocaine 1:100,000 epi IANB success rate
 
 | Outcome | Lidocaine (n=28) | Mepivacaine (n=34) | P-value |
 |---|---|---|---|
-| Onset time (min) | 5.17 ± 1.96 (95% CI: 4.41–5.93) | 5.52 ± 1.57 (95% CI: 4.97–6.07) | **0.435 (NS)** |
-| Duration (min) | 214.25 ± 47.52 (95% CI: 195.82–232.68) | 234.32 ± 39.02 (95% CI: 220.71–247.93) | **0.073 (NS)** |
-| Success ≤10 min | 22/28 = **78.6%** (95% CI: 60.5–89.8%) | 31/34 = **91.2%** (95% CI: 77.0–96.9%) | **0.161 (NS)** |
+| Onset time (min) | 5.17 ± 1.96 (95% CI: 4.41–5.93) | 5.52 ± 1.57 (95% CI: 4.97–6.07) | **0.435 (NS)** (Results, Table 1) |
+| Duration (min) | 214.25 ± 47.52 (95% CI: 195.82–232.68) | 234.32 ± 39.02 (95% CI: 220.71–247.93) | **0.073 (NS)** (Results, Table 1) |
+| Success ≤10 min | 22/28 = **78.6%** (95% CI: 60.5–89.8%) | 31/34 = **91.2%** (95% CI: 77.0–96.9%) | **0.161 (NS)** (Results, Table 2) |
 
 Adverse events: 1 transient headache (mepivacaine group); 0 (lidocaine group); both well tolerated (98.4% no adverse events).
 
