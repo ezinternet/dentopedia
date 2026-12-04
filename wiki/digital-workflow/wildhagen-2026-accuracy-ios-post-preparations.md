@@ -39,4 +39,4 @@ In vitro comparative study. N=20 extracted mandibular premolars; coronal substan
 
 ## Related Papers
 - [[digital-workflow/sanioglu-2026-preparation-design-ios-trueness]] — reinforces (preparation geometry limits IOS accuracy; converging principle across crown and post preparations)
-- [[digital-workflow/oguz-2026-accuracy-different-intraoral-scanners]] — reinforces (Primescan accuracy benchmark consistent across different challenging scenarios)
+- [[digital-workflow/oguz-2026-trueness-precision-intraoral-scanners-3d-printed]] — reinforces (Primescan accuracy benchmark consistent across different challenging scenarios)
