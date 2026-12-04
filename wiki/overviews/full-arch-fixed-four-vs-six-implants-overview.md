@@ -506,8 +506,9 @@ SR+MA directly comparing four-implant overdenture (IOD) vs four-implant fixed re
 ### Aboelez 2026 (RCT, PEEK composite vs titanium-zirconia, maxillary All-on-Six)
 **Source**: [[implants/full-arch/aboelez-2026-clinical-and-prosthetic-outcomes-of]]
 - n=30 (15:15), maxillary All-on-Six opposed by mandibular distal-extension removable partial dentures; 12-month follow-up.
-- **PEEK was biologically better:** vertical bone loss 0.42 ± 0.18 vs 0.89 ± 0.31 mm; probing depth 2.1 vs 3.4 mm; plaque score 0.8 vs 1.6 (all p<0.001).
-- **Ti-Zr had more prosthetic complications:** veneer fracture/separation 26.7% vs 0%; screw loosening 20% vs 6.7%; but better esthetic VAS. 1-yr implant and prosthesis survival 100% in both arms.
+- **Abstract-only** — only the abstract is held (no group means, complication counts or survival figures); magnitudes below cannot be stated.
+- **PEEK was biologically better:** Ti-Zr had significantly higher plaque score, pocket depth and vertical bone loss at 6 and 12 months (Results, abstract).
+- **Ti-Zr had more prosthetic complications:** significantly higher incidence of veneer fracture/separation and prosthetic screw loosening; Ti-Zr scored higher on appearance/natural-teeth resemblance, PEEK on cleaning and chewing (Results, abstract).
 - **Tension with the rest of this page:** the decision rule below advises against PEEK/PEKK frameworks (Axis 4/5 FEA and cantilever evidence). This is a 12-month, n=30 trial in an unusual opposing arch (RPD, i.e. light occlusal load); it does not overturn the rigid-framework rule, but it shows PEEK's drawback may be mechanical-load-dependent rather than universal.
 
 ### Emam 2025 (RCT, zirconia vs PEEK substructure — scan accuracy and fit)
