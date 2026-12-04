@@ -25,7 +25,7 @@ TRIOS 5만 임상 허용 기준 달성(84.6 µm); 프라임스캔(Primescan) v5.
 
 ## Why Ingested
 Direct head-to-head comparison of reverse scanbody workflow accuracy across 4 IOS (including Primescan v5.2) vs desktop scanner — a workflow increasingly used for full-arch implant prostheses; establishes clinical acceptability threshold for IOS.
-→ [[digital-workflow/primescan-clinical-performance-overview]]
+→ [[overviews/primescan-clinical-performance-overview]]
 → [[digital-workflow/guimaraes-2025-full-arch-implant-ios-accuracy]]
 
 ## One-line Summary
