@@ -51,7 +51,7 @@ Erdoğan G, Açıkgöz-Alparslan E, Büyükgöze-Dindar M. Am J Dent 2026 Oct;39
 
 ## 4. Key Results and Benchmarks
 
-All modalities significantly reduced VAS and Schiff over time (P<0.05). DH was highest right after NSPT and fell progressively, most markedly through month 2. Slight recurrence at 6 months but still below baseline. No significant intergroup difference at any evaluation for either outcome (P>0.05).
+All modalities significantly reduced VAS and Schiff over time (P<0.05). (Results, abstract) DH was highest right after NSPT and fell progressively, most markedly through month 2. Slight recurrence at 6 months but still below baseline. No significant intergroup difference at any evaluation for either outcome (P>0.05).
 
 ## 5. Limitations and Future Work
 
