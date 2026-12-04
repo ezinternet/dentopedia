@@ -70,7 +70,7 @@ First split-mouth RCT (n=50 adults, 800 attachments, 140 days) comparing convent
 
 ## 4. Key Results and Benchmarks
 - **Overall failure rate**: 18.75% (150/800 attachments lost and rebonded)
-- **Cox regression**: HR=0.84 (95%CI 0.60–1.16), p=0.293 — no significant group difference
+- **Cox regression**: HR=0.84 (95%CI 0.60–1.16), p=0.293 — no significant group difference (Results, abstract)
 - **Survival at 140 days**: BF 80.5% (76.7–84.5%), CF 83.5% (79.9–87.2%)
 - **McNemar test per tooth**: no significant differences for any individual tooth
 - **Molar vs. premolar failure**: molars consistently higher failure rate in both groups (tooth 17, 27, 37, 47 had n=8–9 failures vs. n=2–3 for premolars)
