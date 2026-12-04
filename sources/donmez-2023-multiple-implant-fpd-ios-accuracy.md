@@ -25,7 +25,7 @@ Clinical implication: shorter posterior implant spans favor Primescan; span geom
 
 ## Why Ingested
 In-vitro study directly comparing Primescan vs TRIOS 3 for multi-implant partial-arch FPD scanning across span lengths (3-unit vs 4-unit) — fills the clinical scenario of implant-supported FPD in the posterior quadrant.
-→ [[digital-workflow/primescan-clinical-performance-overview]]
+→ [[overviews/primescan-clinical-performance-overview]]
 
 ## One-line Summary
 In vitro (3 FPD models, Primescan vs TRIOS 3, n=14): Primescan achieved higher 3D accuracy in posterior 3-unit FPD; FPD span situation influenced accuracy more than IOS choice for most metrics.
