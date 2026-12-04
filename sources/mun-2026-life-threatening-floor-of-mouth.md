@@ -49,7 +49,7 @@ Single case report. A 59-year-old male underwent computer-guided implant placeme
 
 ## 4. Key Results and Benchmarks
 
-- Lingual cortical perforation at the #31 implant site with suspected vascular injury in the floor of the mouth.
+- Lingual cortical perforation at the #31 implant site with suspected vascular injury in the floor of the mouth. (Results, abstract)
 - Only the #31 implant was displaced lingually from its planned position; the remaining five implants were consistent with the plan.
 - Clinical course: sudden intraoral bleeding and sublingual swelling → tongue elevation → impending airway obstruction.
 - Management: emergency nasotracheal intubation + conservative management → progressive hematoma resolution.
