@@ -35,5 +35,5 @@ In vivo clinical study (randomized crossover). N=10 volunteers, maxillary arches
 **Shade accuracy (Vita Classical):** PR best 2500 lx: 96.7 ±10.5%; TR best 1000 lx: 93.3 ±14.1%. TR at 0 lx: significantly lower (p < 0.05).
 
 ## Related Papers
-- [[digital-workflow/ramos-morro-2026-chairside-time-patient-experience-ios]] — reinforces (clinical use factors; this study adds lighting as a key environmental variable)
-- [[digital-workflow/oguz-2026-accuracy-different-intraoral-scanners]] — reinforces (multi-IOS accuracy comparison; Primescan performance consistent)
+- [[digital-workflow/ramos-morro-2026-patient-perception-reliability-reproducibility-chairside]] — reinforces (clinical use factors; this study adds lighting as a key environmental variable)
+- [[digital-workflow/oguz-2026-trueness-precision-intraoral-scanners-3d-printed]] — reinforces (multi-IOS accuracy comparison; Primescan performance consistent)
