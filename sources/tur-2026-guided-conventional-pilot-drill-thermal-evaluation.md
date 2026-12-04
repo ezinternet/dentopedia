@@ -87,16 +87,16 @@ In a standardized bovine in vitro model with automated robotic drilling (160 pre
 
 | Depth | Diameter | Technique | No cooling | External cooling | p (external) |
 |---|---|---|---|---|---|
-| 10 mm | 2.0 mm | GS | 19.19 (2.42) | 9.44 (2.27) | — |
+| 10 mm | 2.0 mm | GS | 19.19 (2.42) | 9.44 (2.27) | — (Results, Table 1) |
 | 10 mm | 2.0 mm | CD | 23.43 (2.67) | 13.40 (3.65) | 0.0107* |
-| 10 mm | 2.8 mm | GS | 26.36 (4.57) | 8.16 (2.43) | — |
-| 10 mm | 2.8 mm | CD | 34.13 (5.69) | 5.62 (2.23) | 0.0256* (GS>CD) |
-| 12 mm | 2.0 mm | GS | 20.03 (2.78) | 12.09 (4.52) | — |
+| 10 mm | 2.8 mm | GS | 26.36 (4.57) | 8.16 (2.43) | — (Results, Table 1) |
+| 10 mm | 2.8 mm | CD | 34.13 (5.69) | 5.62 (2.23) | 0.0256* (GS>CD) (Results, Table 1) |
+| 12 mm | 2.0 mm | GS | 20.03 (2.78) | 12.09 (4.52) | — (Results, Table 1) |
 | 12 mm | 2.0 mm | CD | 26.84 (4.42) | 22.10 (5.85) | 0.0005* |
-| 12 mm | 2.8 mm | GS | 31.46 (4.60) | 10.03 (2.83) | — |
-| 12 mm | 2.8 mm | CD | 36.33 (3.48) | 7.42 (3.12) | 0.0655 NS |
+| 12 mm | 2.8 mm | GS | 31.46 (4.60) | 10.03 (2.83) | — (Results, Table 1) |
+| 12 mm | 2.8 mm | CD | 36.33 (3.48) | 7.42 (3.12) | 0.0655 NS (Results, Table 1) |
 
-*Note: for 2.0 mm rows, GS < CD (p*); for 2.8 mm/10 mm external cooling row, GS > CD (p=0.0256)
+*Note: for 2.0 mm rows, GS < CD (p*); for 2.8 mm/10 mm external cooling row, GS > CD (p=0.0256) (Results, Table 1)
 
 ### Without irrigation (all groups): CD > GS (p = 0.0016 to 0.0162)
 
