@@ -85,14 +85,14 @@ Schiavon 2025 NMA + Najeeb 2025 + Zhang 2025 spine.
 | [[digital-workflow/wildhagen-2026-accuracy-ios-post-preparations]] | in-vitro (µ-CT, 20 소구치) | 포스트 준비 공간 스캔: Primescan > TRIOS 4(p<0.001); 깊이 10 mm 양호, 12 mm 정확도 감소; IOS 포스트 디지털 인상 첫 타당성 검증 |
 | [[digital-workflow/sanioglu-2026-preparation-design-ios-trueness]] | in-vitro (9 준비 디자인) | 삭제 형태(p<0.001) > 스캐너 종류(p=0.056); 전부 비니어 구개측 준비: TRIOS 5 우위; RMS 24.7–62.3 µm |
 | [[digital-workflow/ramos-morro-2026-patient-perception-reliability-reproducibility-chairside]] | sr (10편) | IOS vs 전통 인상 정확도 혼재; chairside time·환자 편의 모든 연구에서 IOS 우위 |
-| [[digital-workflow/borbola-2024-virtual-fit-7-scanner-comparison]] | in-vitro (7 IOS) | 7기종 가상 적합 비교 — Primescan 상위권; 적합 차이 임상적으로 작음 |
+| [[digital-workflow/borbola-2024-virtual-fit-complete-arch-ios-accuracy]] | in-vitro (7 IOS) | 7기종 가상 적합 비교 — Primescan 상위권; 적합 차이 임상적으로 작음 |
 | [[digital-workflow/mayer-2025-edentulous-span-ios-accuracy]] | in-vitro | 무치악 경간 길이 증가 → 오차 누적; 짧은 경간·단일 무치악이 가장 허용 가능 |
 | [[digital-workflow/guimaraes-2025-full-arch-implant-ios-accuracy]] | in-vitro (6 IOS, 6-임플란트 모델) | 직접 스캔바디 전악: Primescan 각도 편차 최우수(0.35°); Medit i900 3D 위치 최우수(35.25 µm) |
-| [[inlay/revilla-leon-2025-intraoral-scanner-inlay-impressions-sr-ma]] | sr+ma (15편) | 인레이 IOS: Primescan trueness 최우수(12.29 µm); TRIOS 4·3Shape 2위 |
-| [[inlay/park-2023-inlay-preparation-geometry-ios-trueness]] | in-vitro | 넓은-깊은 준비(≥2×2.5 mm)에서 Primescan trueness 최우수; 얕은 준비 순위 하락 |
-| [[inlay/kwon-2024-adjacent-crown-material-ios-trueness-inlay]] | in-vitro | 지르코니아 인접 → Primescan trueness 최악; 금 인접 → 최우수; 인접 재료 효과 큼 |
-| [[digital-workflow/almalki-2024-post-space-primescan-wildhagen-method]] | in-vitro | 포스트 준비 공간: Primescan > TRIOS 4(p<0.001); 10 mm 양호, 12 mm 정확도 감소 |
-| [[digital-workflow/grazziotin-2026-endo-access-ios-accuracy]] | in-vitro | 근관 접근 개방 IOS 스캔: 단순 형태·소형 접근 허용; 복잡 형태·깊은 접근 감소 |
+| [[inlay/revilla-leon-2025-ios-accuracy-inlay-onlay-veneer-sr-ma]] | sr+ma (15편) | 인레이 IOS: Primescan trueness 최우수(12.29 µm); TRIOS 4·3Shape 2위 |
+| [[inlay/park-2023-primescan-inlay-preparation-accuracy]] | in-vitro | 넓은-깊은 준비(≥2×2.5 mm)에서 Primescan trueness 최우수; 얕은 준비 순위 하락 |
+| [[inlay/kwon-2024-adjacent-material-primescan-accuracy]] | in-vitro | 지르코니아 인접 → Primescan trueness 최악; 금 인접 → 최우수; 인접 재료 효과 큼 |
+| [[digital-workflow/almalki-2024-ios-accuracy-post-space-lengths]] | in-vitro | 포스트 준비 공간: Primescan > TRIOS 4(p<0.001); 10 mm 양호, 12 mm 정확도 감소 |
+| [[digital-workflow/grazziotin-2026-primescan-accuracy-endodontic-access]] | in-vitro | 근관 접근 개방 IOS 스캔: 단순 형태·소형 접근 허용; 복잡 형태·깊은 접근 감소 |
 | [[digital-workflow/cordaro-2023-full-arch-ios-scan-strategy]] | prospective (임상 파일럿) | 전악 임상: 스캔 전략·IOS·오퍼레이터 모두 정확도 영향 없음(RMS Primescan 84.7 vs TRIOS 79.6 µm, NS) |
 | [[digital-workflow/donmez-2023-multiple-implant-fpd-ios-accuracy]] | in-vitro (3 FPD 모델) | 임플란트 FPD: 짧은 후방 3-unit에서 Primescan > TRIOS 3 3D trueness; FPD 경간이 IOS보다 더 큰 영향 |
 | [[digital-workflow/nuytens-2023-reverse-scanbody-workflow-ios-accuracy]] | in-vitro (4 IOS + 데스크탑) | 역방향 스캔바디 전악: TRIOS 5만 임상 허용(84.6 µm); Primescan v5.2 미달(106.4 µm); E4 RED 최우수(65.4 µm) |
@@ -209,14 +209,14 @@ The four axes above measure *geometric* accuracy (trueness, deviation, angular e
 ### 신규 추가 (2026-11-29) — Primescan 서베일런스 15편 중 ladder 미등재 추가
 
 - [[digital-workflow/ramos-morro-2026-patient-perception-reliability-reproducibility-chairside]] — SR (10편): IOS vs 전통 인상 정확도 혼재; chairside time·환자 편의 모든 연구에서 IOS 우위. (sr, 2026)
-- [[digital-workflow/borbola-2024-virtual-fit-7-scanner-comparison]] — in-vitro (7 IOS 가상 적합): Primescan 상위권; 기종 간 임상 차이 작음. (in-vitro, 2024)
+- [[digital-workflow/borbola-2024-virtual-fit-complete-arch-ios-accuracy]] — in-vitro (7 IOS 가상 적합): Primescan 상위권; 기종 간 임상 차이 작음. (in-vitro, 2024)
 - [[digital-workflow/mayer-2025-edentulous-span-ios-accuracy]] — in-vitro (무치악 경간 길이별): 경간 증가 → IOS 오차 누적. (in-vitro, 2025)
 - [[digital-workflow/guimaraes-2025-full-arch-implant-ios-accuracy]] — in-vitro (6 IOS, 6-임플란트 전악): Primescan 각도 최우수(0.35°), Medit i900 3D 위치 최우수(35.25 µm). (in-vitro, 2025)
-- [[inlay/revilla-leon-2025-intraoral-scanner-inlay-impressions-sr-ma]] — SR+MA (15편): 인레이 IOS Primescan trueness 최우수(12.29 µm). (sr+ma, 2025)
-- [[inlay/park-2023-inlay-preparation-geometry-ios-trueness]] — in-vitro: 넓은-깊은 준비에서 Primescan 최우수. (in-vitro, 2023)
-- [[inlay/kwon-2024-adjacent-crown-material-ios-trueness-inlay]] — in-vitro: 지르코니아 인접→Primescan 최악; 금 인접→최우수. (in-vitro, 2024)
-- [[digital-workflow/almalki-2024-post-space-primescan-wildhagen-method]] — in-vitro: Primescan > TRIOS 4 포스트 공간; 10 mm 허용·12 mm 감소. (in-vitro, 2024)
-- [[digital-workflow/grazziotin-2026-endo-access-ios-accuracy]] — in-vitro: 근관 접근 개방 IOS; 단순·소형 양호. (in-vitro, 2026)
+- [[inlay/revilla-leon-2025-ios-accuracy-inlay-onlay-veneer-sr-ma]] — SR+MA (15편): 인레이 IOS Primescan trueness 최우수(12.29 µm). (sr+ma, 2025)
+- [[inlay/park-2023-primescan-inlay-preparation-accuracy]] — in-vitro: 넓은-깊은 준비에서 Primescan 최우수. (in-vitro, 2023)
+- [[inlay/kwon-2024-adjacent-material-primescan-accuracy]] — in-vitro: 지르코니아 인접→Primescan 최악; 금 인접→최우수. (in-vitro, 2024)
+- [[digital-workflow/almalki-2024-ios-accuracy-post-space-lengths]] — in-vitro: Primescan > TRIOS 4 포스트 공간; 10 mm 허용·12 mm 감소. (in-vitro, 2024)
+- [[digital-workflow/grazziotin-2026-primescan-accuracy-endodontic-access]] — in-vitro: 근관 접근 개방 IOS; 단순·소형 양호. (in-vitro, 2026)
 - [[digital-workflow/cordaro-2023-full-arch-ios-scan-strategy]] — 임상 파일럿 (1환자, 5오퍼레이터): 전략·IOS·오퍼레이터 정확도 영향 없음. (prospective, 2023)
 - [[digital-workflow/donmez-2023-multiple-implant-fpd-ios-accuracy]] — in-vitro (임플란트 FPD 3모델): 짧은 후방 3-unit에서 Primescan 3D trueness 우위. (in-vitro, 2023)
 - [[digital-workflow/nuytens-2023-reverse-scanbody-workflow-ios-accuracy]] — in-vitro (역방향 스캔바디, 4 IOS+데스크탑): TRIOS 5만 허용(84.6 µm); Primescan v5.2 미달(106.4 µm). (in-vitro, 2023)
