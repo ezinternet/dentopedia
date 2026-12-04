@@ -12,7 +12,7 @@ issue: "8"
 pages: "1534-1544"
 source_type: pubmed-text
 source_collection: pubmed-text
-full_text: true
+full_text: false
 text_path: /Users/oracleneo/llm-wiki/papers/aboelez-2026-clinical-and-prosthetic-outcomes-of.txt
 text_filename: aboelez-2026-clinical-and-prosthetic-outcomes-of.txt
 study_type: RCT
@@ -38,18 +38,20 @@ Conclusions: PEEK composite and titanium zirconia fixed implant restorations for
 
 Trial registration: ClinicalTrials.gov identifier: NCT06111391
 
+abstract-only — full text not retrieved (stored text and PMC hold only the abstract; numeric group values previously listed here were not in any held text and were removed 2026-12-04).
+
 ## Three-line Summary
 
-RCT (n=30) comparing PEEK composite (G1, n=15) vs titanium-zirconia (G2, n=15) maxillary All-on-Six fixed prostheses opposing mandibular distal extension removable partial dentures; 12-month follow-up with clinical indices at T0/T6/T12 and VAS satisfaction/prosthetic complications at 1 year.
+Randomized comparative clinical study (n=30, two equal groups) of PEEK composite (G1) vs titanium-zirconia (G2) frameworks for maxillary All-on-Six fixed prostheses opposing mandibular distal-extension removable partial dentures; clinical indices at T0/T6/T12, VAS satisfaction and prosthetic complications at 1 year.
 
-PEEK showed significantly better peri-implant health: VBL at 12 months 0.42±0.18 mm vs 0.89±0.31 mm (p<0.001), probing depth 2.1±0.3 mm vs 3.4±0.5 mm (p<0.001), plaque score 0.8±0.4 vs 1.6±0.5 (p<0.001); Ti-Zr had higher prosthetic complications — veneer fracture/separation 26.7% vs 0%, screw loosening 20% vs 6.7%; but Ti-Zr scored higher on esthetics/natural-teeth resemblance VAS.
+G2 (Ti-Zr) showed significantly higher plaque scores, pocket depth and vertical bone loss than G1 (PEEK) at 6 and 12 months, and a significantly higher incidence of veneer fracture/separation and prosthetic screw loosening (Results, abstract); G2 scored higher on appearance and natural-teeth resemblance, G1 on cleaning and chewing.
 
-PEEK composite frameworks offer superior biological and hygiene outcomes in maxillary All-on-Six opposed by mandibular distal-extension RPDs; titanium-zirconia provides better esthetic satisfaction but carries higher veneer fracture and screw loosening risk; 1-year implant/prosthesis survival 100% in both groups.
+Both materials can be used effectively for maxillary All-on-Six rehabilitation per the authors; no group means, effect sizes or survival figures are available from the abstract.
 
 ## 세줄요약
 
-RCT, 30명(군당 15명), 상악 All-on-Six(6개 임플란트) 고정성 전악 보철, 하악 원심연장 부분의치 대합, PEEK composite vs titanium-zirconia 프레임워크, 12개월 추적.
+무작위 비교 임상연구(30명, 두 군 동수): 하악 원심연장 부분의치와 교합하는 상악 All-on-Six 고정성 보철의 PEEK composite(G1) vs titanium-zirconia(G2) 프레임워크; T0·T6·T12 임상 지표, 1년 만족도(VAS)·보철 합병증.
 
-PEEK군: T12 수직골흡수 0.42±0.18 mm, 탐침 깊이 2.1±0.3 mm, 플라크 0.8±0.4 — Ti-Zr군(0.89±0.31 mm, 3.4±0.5 mm, 1.6±0.5) 대비 **유의하게 우수**(p<0.001); Ti-Zr 베니어 파절 26.7%·나사 풀림 20% vs PEEK 0%·6.7%; 심미 만족도는 Ti-Zr 우위.
+Ti-Zr군이 6·12개월에 플라크·탐침 깊이·수직골흡수가 유의하게 높았고 베니어 파절·탈리와 나사 풀림도 유의하게 많았다; 만족도는 외관·자연치 유사도에서 Ti-Zr, 세정·저작 편의에서 PEEK 우위.
 
-하악 가철성 대합 시 PEEK가 생물학적·위생적 이점 제공; Ti-Zr은 심미 우위이나 베니어 파절·나사 풀림 위험 ↑; 1년 생존율 100% 동일.
+저자 결론은 두 소재 모두 사용 가능; 초록에 군별 수치·효과 크기·생존율이 없다.
