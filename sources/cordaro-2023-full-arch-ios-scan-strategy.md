@@ -25,7 +25,7 @@ Clinical operators have flexibility in scan strategy without compromising accura
 
 ## Why Ingested
 Pilot RCT-adjacent clinical evidence on full-arch scan accuracy for a real dentate maxilla, contrasting Primescan vs 3Shape TRIOS and two scan strategies — adds human operator / in-vivo dimension absent from most bench studies.
-→ [[digital-workflow/primescan-clinical-performance-overview]]
+→ [[overviews/primescan-clinical-performance-overview]]
 
 ## One-line Summary
 Clinical pilot (1 patient, 5 operators, 40 scans, Primescan vs 3Shape): scan strategy and IOS did not influence full-arch accuracy (RMS Primescan 84.7 µm vs TRIOS 79.6 µm, NS); only scan time differed significantly.
