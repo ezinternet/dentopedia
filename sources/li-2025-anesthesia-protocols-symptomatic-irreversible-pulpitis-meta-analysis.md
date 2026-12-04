@@ -59,6 +59,8 @@ Provides the empirical evidence that the clinical default (2% lidocaine IANB alo
 | Fixed-effects | 3.79 | 3.23–4.44 | < 0.001 |
 | Heterogeneity | I² = 0% | P = 0.52 | Low |
 
+*Provenance: (Results)*
+
 ### Subgroup: Geographic region
 | Region | OR | 95% CI | P |
 |---|---|---|---|
@@ -66,11 +68,15 @@ Provides the empirical evidence that the clinical default (2% lidocaine IANB alo
 | United States | 3.62 | 2.91–4.27 | 0.005 |
 | India | 3.26 | 1.70–6.28 | < 0.001 |
 
+*Provenance: (Results)*
+
 ### Subgroup: Anesthesia technique
 | Technique | OR | 95% CI | P |
 |---|---|---|---|
 | **IANB** | **4.03** | 3.38–4.81 | < 0.001 |
 | Buccal infiltration (BI) | — | — | lower |
+
+*Provenance: (Results)*
 
 ### Subgroup: Anesthetic agent (GRADE quality)
 | Agent | OR | 95% CI | GRADE |
@@ -78,15 +84,17 @@ Provides the empirical evidence that the clinical default (2% lidocaine IANB alo
 | **4% articaine** | **4.18** | 2.85–6.16 | Moderate |
 | **2% lidocaine** | **3.94** | 2.42–6.44 | Moderate |
 
+*Provenance: (Results)*
+
 Note: CI ranges overlap between articaine and lidocaine — no statistically significant difference between agents.
 
 ## Publication Bias
-Egger test P = 0.461 > 0.05 → no significant publication bias; funnel plot symmetric.
+Egger test P = 0.461 > 0.05 → no significant publication bias; funnel plot symmetric. (Results)
 
 ## Clinical Significance
 
 - "Conventional treatment" (OR denominator) = IANB with 2% lidocaine alone: failure rate ~12–65%
-- Modified protocols achieve OR 3.34–4.18 — a profound improvement in SIP management
+- Modified protocols achieve OR 3.34–4.18 — a profound improvement in SIP management (Results)
 - Articaine mechanism: thiophene ring → higher lipid solubility → better tissue penetration; BUT in acute pulpitis, diffusion advantage partially counteracted by "bone barrier collapse—high clearance—low threshold blockage" triple effect
 - Practical implication: consider articaine BI after IANB for SIP, or supplemental IOI/ILI
 
