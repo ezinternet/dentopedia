@@ -116,10 +116,10 @@ Lemos's own directional signal actually favors high IT (failure 1.1% vs 4.2%), a
 
 | Synthesis | IT coding | MBL result |
 |---|---|---|
-| [[implants/isq/lemos-2020-high-insertion-torque-dental-implants-sr-ma\|Lemos 2020]] (6 studies) | ≥50 vs <50 Ncm | MD 0.15 mm (−0.14–0.44), NS |
-| [[implants/isq/roca-millan-2020-insertion-torque-marginal-bone-loss-sr-ma\|Roca-Millan 2020]] (7 studies, 3 pooled; abstract-only) | ≥50 vs <50 Ncm | NS at 3, 6, 12–15 months |
-| [[implants/isq/atieh-2021-insertion-torque-failure-complication-sr-ma\|Atieh 2021]] (9 studies, 1229 implants; abstract-only) | ≥50 vs <50 Ncm | NS; RCT failure RR 0.85 (0.07–10.52) |
-| [[implants/isq/monje-2019-relationship-between-primary-mechanical-and\|Monje 2019]] (37 studies; meta-regression) | continuous | **P=.027**, ≈0.01 mm per unit, R² 30.8% |
+| [[implants/isq/lemos-2020-high-insertion-torque-dental-implants-sr-ma]] (6 studies) | ≥50 vs <50 Ncm | MD 0.15 mm (−0.14–0.44), NS |
+| [[implants/isq/roca-millan-2020-insertion-torque-marginal-bone-loss-sr-ma]] (7 studies, 3 pooled; abstract-only) | ≥50 vs <50 Ncm | NS at 3, 6, 12–15 months |
+| [[implants/isq/atieh-2021-insertion-torque-failure-complication-sr-ma]] (9 studies, 1229 implants; abstract-only) | ≥50 vs <50 Ncm | NS; RCT failure RR 0.85 (0.07–10.52) |
+| [[implants/isq/monje-2019-relationship-between-primary-mechanical-and]] (37 studies; meta-regression) | continuous | **P=.027**, ≈0.01 mm per unit, R² 30.8% |
 
 Three dichotomous analyses that likely share constituent studies are one finding stated three times, not three findings. Each inherits all three objections above, and Atieh's own authors say the CI "cannot be interpreted with clinically meaningful benefit for using either" torque. The continuous analysis is the only one that keeps the dose information a ≥50 Ncm cut throws away — and it is the only one that sees a signal. That fits this page's reading: a dichotomy that lumps 51 Ncm in atrophic bone with 90 Ncm in a dense mandibular crest averages toward zero, while a slope across studies can still detect a gradient.
 
