@@ -68,4 +68,4 @@ In vitro comparative study. Artificial inlay prep: 2 mm depth, 1.5 mm proximal w
 ## Related Papers
 - [[inlay/park-2023-primescan-inlay-preparation-accuracy]] — reinforces (companion study from same group; establishes prep geometry + adjacent material as the two independent accuracy variables for Primescan inlay)
 - [[inlay/revilla-leon-2025-ios-accuracy-inlay-onlay-veneer-sr-ma]] — extends (SR+MA shows Primescan best inlay trueness; this study identifies the clinical scenario that challenges that advantage)
-- [[digital-workflow/primescan-clinical-performance-overview]] — extends (adjacent zirconia crowns impair Primescan inlay accuracy — a scenario-specific caveat for the Decision Point on inlay indications)
+- [[overviews/primescan-clinical-performance-overview]] — extends (adjacent zirconia crowns impair Primescan inlay accuracy — a scenario-specific caveat for the Decision Point on inlay indications)
