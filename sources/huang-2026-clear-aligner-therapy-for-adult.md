@@ -41,9 +41,9 @@ Ten retrospective studies (n=421) of clear aligner therapy for adult anterior op
 ## Key Findings
 
 ### Quantitative synthesis
-- **Primary analysis** (5 completed-treatment cohorts, n=206): pooled overbite increase **3.07 mm** (95% CI 2.46–3.69 mm), I²=93%
-- **Extended sensitivity** (7 studies, n=322): **2.89 mm** (95% CI 2.21–3.57 mm), I²=96%
-- Range across individual studies: 1.50 mm (Burashed 2023, attachment-protocol cohort) to 4.26 mm (Arwa 2025, CBCT-based)
+- **Primary analysis** (5 completed-treatment cohorts, n=206): pooled overbite increase **3.07 mm** (95% CI 2.46–3.69 mm), I²=93% (Results)
+- **Extended sensitivity** (7 studies, n=322): **2.89 mm** (95% CI 2.21–3.57 mm), I²=96% (Results)
+- Range across individual studies: 1.50 mm (Burashed 2023, attachment-protocol cohort) to 4.26 mm (Arwa 2025, CBCT-based) (Results)
 
 ### Included studies (n=10, 421 participants, 2017–2025)
 | Study | n | Design | Mean OB increase |
