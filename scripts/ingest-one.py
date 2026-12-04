@@ -4,7 +4,7 @@ ingest-one.py — One-paper-at-a-time sequential ingest helper
 
 Sequential loop:
   1.  python3 scripts/ingest-one.py --next
-      Prints next pending stem + extracted PDF text (up to 12 000 chars).
+      Prints next pending stem + extracted PDF text (up to 40 000 chars).
       Claude reads output, then writes sources/{stem}.md, wiki/{category}/{stem}.md, index.md.
 
   2.  python3 scripts/ingest-one.py --finish <stem>
@@ -33,7 +33,7 @@ PAPERS = REPO / "papers"
 QUEUE_FILE = REPO / ".ingest-queue"
 INDEX = REPO / "index.md"
 
-MAX_CHARS = 12_000
+MAX_CHARS = 40_000  # 12k에서 상향 (2026-12-04): 12k로는 umbrella review 본문 Results(~22.6k자 지점)가 잘림
 MAX_PAGES = 15
 
 

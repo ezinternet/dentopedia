@@ -139,10 +139,12 @@ text = ''
 for page in reader.pages[:15]:
     t = page.extract_text()
     if t: text += t + '\n'
-    if len(text) > 12000: break
-print(text[:12000])
+    if len(text) > 40000: break
+print(text[:40000])
 " "/Users/oracleneo/llm-wiki/papers/{stem}.pdf"
 ```
+
+**추출 상한 40,000자 (2026-12-04, 12,000자에서 상향).** 12k 상한은 9쪽 umbrella review에서 본문 Results(약 22,600자 지점)를 통째로 잘라 모델이 초록 수치만 보게 만들었다 — `[원문 표 대조 필요]` 플래그의 한 원인. 9쪽 논문 전문이 약 41k자(≈10k 토큰)라 40k면 대부분의 논문이 Results·Discussion까지 들어온다. 추출기는 pypdf 유지: 같은 3편 비교에서 markitdown은 토큰 절감이 없었고(+2~42%) 2단 편집 어순을 섞거나 본문을 가짜 표로 쪼갰다.
 
 ### Step 1-P — PMC PoW 다운로드 분기 (출판사/PMC 차단 시)
 

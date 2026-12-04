@@ -162,8 +162,8 @@ reader = pypdf.PdfReader(src); text=''
 for page in reader.pages[:15]:
     t = page.extract_text()
     if t: text += t + '\n'
-    if len(text) > 12000: break
-print('----- TEXT -----'); print(text[:12000])
+    if len(text) > 40000: break
+print('----- TEXT -----'); print(text[:40000])
 " "/path/to/paper.pdf"
 ```
 
