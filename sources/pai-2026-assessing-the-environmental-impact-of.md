@@ -42,7 +42,7 @@ This PRISMA-ScR scoping review synthesized 13 studies (2014–2024) on the envir
 ## Key Contributions
 
 1. First comprehensive PRISMA-ScR mapping of environmental evidence for clear aligner therapy across five sustainability themes.
-2. Quantifies scale: >25 million aligners discarded annually; PET trays persist in landfills up to 100 years.
+2. Quantifies scale: >25 million aligners discarded annually; PET trays persist in landfills up to 100 years. (Results)
 3. Documents LCA evidence that direct 3D printing (DLP) reduces raw material consumption, electricity, and waste vs conventional thermoforming.
 4. Maps CAT environmental challenges to UN SDGs 3, 9, 12, and 13.
 5. Identifies critical evidence gap: no standardized LCA methodology or comprehensive carbon-footprint studies for CAT.
