@@ -25,7 +25,7 @@ TRIOS 3 전체 평균제곱근편차(RMS) 더 낮음(0.296 vs 프라임스캔 0.
 
 ## Why Ingested
 무치악 경간 길이와 IOS 정확도 관계 — 프라임스캔이 TRIOS 3보다 경간 길이에 더 민감함을 처음 정량화.
-→ [[digital-workflow/primescan-clinical-performance-overview]]
+→ [[overviews/primescan-clinical-performance-overview]]
 → [[digital-workflow/ender-2026-complete-arch-accuracy-six-ios]]
 
 ## One-line Summary
