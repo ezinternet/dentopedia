@@ -51,5 +51,5 @@ SR+MA. Five databases (PubMed, Scopus, Embase, Web of Science, Cochrane) + manua
 
 ## Related Papers
 - [[digital-workflow/sanioglu-2026-preparation-design-ios-trueness]] — reinforces (preparation geometry dominant over scanner brand; Primescan advantages most pronounced in simpler/accessible geometries)
-- [[digital-workflow/primescan-clinical-performance-overview]] — primary evidence for Primescan inlay indication
+- [[overviews/primescan-clinical-performance-overview]] — primary evidence for Primescan inlay indication
 - [[inlay/angeletaki-2016-direct-vs-indirect-inlay-onlay-sr-ma]] — reinforces (indirect inlay/onlay favorable; this study adds IOS digital impression as equivalent route)
