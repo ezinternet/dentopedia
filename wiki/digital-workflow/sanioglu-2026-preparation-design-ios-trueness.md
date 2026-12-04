@@ -39,4 +39,4 @@ Simpler, optically accessible preparations → lower RMS for both scanners. Comp
 
 ## Related Papers
 - [[digital-workflow/wildhagen-2026-accuracy-ios-post-preparations]] — reinforces (preparation geometry dominates IOS accuracy; converging evidence across crown and post preparations)
-- [[digital-workflow/oguz-2026-accuracy-different-intraoral-scanners]] — reinforces (Primescan accuracy benchmark; this study adds preparation-type granularity)
+- [[digital-workflow/oguz-2026-trueness-precision-intraoral-scanners-3d-printed]] — reinforces (Primescan accuracy benchmark; this study adds preparation-type granularity)
