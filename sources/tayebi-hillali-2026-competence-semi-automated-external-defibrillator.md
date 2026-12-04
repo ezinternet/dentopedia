@@ -105,6 +105,8 @@ Final-year dental students at the University of Santiago de Compostela showed cr
 | Reevaluation at 2 min | 9.5% | 0% | 0.117 |
 | **Median time to shock (s)** | **143 (95%CI 129–156)** | **116 (95%CI 107–124)** | **<0.001** |
 
+*Provenance: (Results)*
+
 **Context figures**:
 - Europe: 350,000 out-of-hospital cardiac arrests/year; survival <10%
 - Dental practice incidence: ~0.003 cardiac arrest events per dentist per year
