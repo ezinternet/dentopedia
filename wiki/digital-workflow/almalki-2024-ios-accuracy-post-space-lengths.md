@@ -50,4 +50,4 @@ In vitro comparative study. N=45 typodont (Frasaco) maxillary central incisors. 
 ## Related Papers
 - [[digital-workflow/wildhagen-2026-accuracy-ios-post-preparations]] — reinforces (both confirm depth-dependent accuracy decline for Primescan post space scanning; this study adds 6 mm and 8 mm benchmarks not present in wildhagen)
 - [[digital-workflow/grazziotin-2026-primescan-accuracy-endodontic-access]] — reinforces (together: Primescan feasibility across endodontic IOS applications)
-- [[digital-workflow/primescan-clinical-performance-overview]] — extends (clinical threshold data for post-and-core section: ≤8 mm supported, 10 mm borderline)
+- [[overviews/primescan-clinical-performance-overview]] — extends (clinical threshold data for post-and-core section: ≤8 mm supported, 10 mm borderline)
