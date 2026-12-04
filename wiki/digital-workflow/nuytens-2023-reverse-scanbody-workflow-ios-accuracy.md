@@ -63,4 +63,4 @@ Significant differences between all IOS and E4 RED for both metrics.
 ## Related Papers
 - [[digital-workflow/guimaraes-2025-full-arch-implant-ios-accuracy]] — refines (Primescan best angular in direct scanbody; reverse scanbody shows Primescan does NOT meet threshold — workflow context matters)
 - [[digital-workflow/donmez-2023-multiple-implant-fpd-ios-accuracy]] — reinforces (IOS selection matters for implant scanning; different workflows need different evaluation)
-- [[digital-workflow/primescan-clinical-performance-overview]] — extends (Decision Point: reverse scanbody workflow is TRIOS 5 territory; Primescan needs desktop verification)
+- [[overviews/primescan-clinical-performance-overview]] — extends (Decision Point: reverse scanbody workflow is TRIOS 5 territory; Primescan needs desktop verification)
