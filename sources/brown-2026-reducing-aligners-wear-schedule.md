@@ -73,8 +73,8 @@ Deviation between predicted and achieved mandibular incisor tooth movement after
 - Both within ABO clinical threshold of 0.5 mm
 
 **Angular deviations**
-- Tooth 31: statistically significant deviation (p = 0.040)
-- Tooth 41: statistically significant deviation (p = 0.003)
+- Tooth 31: statistically significant deviation (p = 0.040) (Results, abstract)
+- Tooth 41: statistically significant deviation (p = 0.003) (Results, abstract)
 - Tooth 41 buccolingual inclination: p = 0.005
 - None exceeded the 2° clinical threshold
 
