@@ -48,4 +48,4 @@ Comparative in vitro study. N=24 extracted molars; coronal substance loss and en
 ## Related Papers
 - [[digital-workflow/wildhagen-2026-accuracy-ios-post-preparations]] — reinforces (both demonstrate Primescan feasibility for narrow intraradicular scanning; together build the case for endodontic IOS applications)
 - [[digital-workflow/almalki-2024-ios-accuracy-post-space-lengths]] — reinforces (Primescan post space accuracy at multiple depths — complementary endodontic IOS evidence)
-- [[digital-workflow/primescan-clinical-performance-overview]] — extends (novel endodontic indication for Primescan)
+- [[overviews/primescan-clinical-performance-overview]] — extends (novel endodontic indication for Primescan)
