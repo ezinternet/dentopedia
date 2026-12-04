@@ -79,7 +79,7 @@ This double-blind randomized trial (Clinical Oral Implants Research 2022;33(10):
 - [[implants/mbl/pico-2019-abutment-height-implant-depth-thin-mucosa]] — thin-mucosa RCT of height + subcrestal depth, no shape comparison.
 - [[implants/mbl/linkevicius-2020-submerged-healing-abutment-subcrestal-soft-tissue]] — implant-depth RCT in thin tissue; present trial placed implants subcrestally in both arms.
 - [[implants/rios-santos-2020-one-abutment-one-time-rct]] — the same one-abutment-one-time protocol tested against repeated abutment disconnection.
-- [[implants/soft-tissue/camacho-alonso-2024-histological-and-immunohistochemical-soft-tissue]] — histologic RCT in which concave abutments improved the soft-tissue seal; a mechanism for the MBL difference seen here.
+- [[implants/camacho-alonso-2024-histological-and-immunohistochemical-soft-tissue]] — histologic RCT in which concave abutments improved the soft-tissue seal; a mechanism for the MBL difference seen here.
 - [[implants/mbl/liu-2025-abutment-shape-marginal-bone-loss-crestal-bone-remodeling]] — SR+MA finding no overall shape effect on MBL but more crestal bone remodeling with convex/wide profiles.
 - [[implants/soft-tissue/calazans-neto-2026-abutment-design-peri-implant-esthetic-sr-ma]] — RCT-only SR+MA including this trial; its Table 4 entry for this study is erroneous and its pooled result imprecise.
 - [[overviews/abutment-emergence-profile-peri-implant-tissue-overview]] — cross-paper synthesis of abutment shape, height and emergence angle.
