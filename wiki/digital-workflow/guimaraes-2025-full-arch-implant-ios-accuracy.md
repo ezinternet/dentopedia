@@ -63,4 +63,4 @@ In vitro lab study. Master model with 6 maxillary implants in standardized posit
 ## Related Papers
 - [[digital-workflow/ender-2026-complete-arch-accuracy-six-ios]] — reinforces (Primescan top-tier in multiple full-arch accuracy studies; this adds implant-specific angular deviation advantage)
 - [[digital-workflow/mayer-2025-edentulous-span-ios-accuracy]] — reinforces (Primescan limitations in edentulous scenarios; angular accuracy may partially compensate)
-- [[digital-workflow/primescan-clinical-performance-overview]] — extends (Clinical Decision Point #5: Primescan has best angular accuracy for implant full-arch; scanbody design matters)
+- [[overviews/primescan-clinical-performance-overview]] — extends (Clinical Decision Point #5: Primescan has best angular accuracy for implant full-arch; scanbody design matters)
