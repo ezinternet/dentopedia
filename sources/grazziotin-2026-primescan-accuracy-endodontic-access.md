@@ -24,7 +24,7 @@ Primescan is feasible for intraoperative endodontic documentation; calcified ori
 프라임스캔의 근관 치료 중 술중 기록 활용 가능성 첫 확인; 석회화 근관구 탐지는 중등도 정확도로 추가 확인 필요.
 
 ## Why Ingested
-프라임스캔(Primescan)을 근관치료 접근와(access opening) 스캔에 처음 적용한 비교 연구. 치과용 현미경 및 CBCT 대비 정확도를 평가하여 위키의 [[digital-workflow/wildhagen-2026-accuracy-ios-post-preparations]] 및 [[digital-workflow/primescan-clinical-performance-overview]]에서 아직 다루지 못한 근관치료 적응증 근거를 추가한다.
+프라임스캔(Primescan)을 근관치료 접근와(access opening) 스캔에 처음 적용한 비교 연구. 치과용 현미경 및 CBCT 대비 정확도를 평가하여 위키의 [[digital-workflow/wildhagen-2026-accuracy-ios-post-preparations]] 및 [[overviews/primescan-clinical-performance-overview]]에서 아직 다루지 못한 근관치료 적응증 근거를 추가한다.
 
 ## One-line Summary
 Comparative in vitro study (24 extracted molars): Primescan accurately identified orifice number/location vs microscope and CBCT; diagnostic accuracy for access defects 87.5%, for calcified orifices 79.2% (moderate) vs microscope.
