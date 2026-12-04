@@ -75,7 +75,9 @@ The key clinical message: articaine ≠ higher success rate over lidocaine; adva
 | Pain (VAS) | **−4.41** | −7.62, −1.21 | 0.007 | 63% | Moderate |
 | Success rate | RR 1.03 | 0.98, 1.08 | 0.30 | 15% | Moderate |
 
-Subgroup (lidocaine 1:100,000 epi, 10 studies): RR = 1.02 (95% CI: 0.98–1.06; P = 0.37; I² = 6%)
+*Provenance: (Results)*
+
+Subgroup (lidocaine 1:100,000 epi, 10 studies): RR = 1.02 (95% CI: 0.98–1.06; P = 0.37; I² = 6%) (Results)
 
 ## Nerve Block Anesthesia Results (4% articaine vs 2% lidocaine)
 
@@ -86,15 +88,17 @@ Subgroup (lidocaine 1:100,000 epi, 10 studies): RR = 1.02 (95% CI: 0.98–1.06; 
 | Pain (VAS) | +1.13 | −0.49, 2.75 | 0.17 | 0% | Moderate |
 | Success rate | RR 1.06 | 0.90, 1.24 | 0.49 | 33% | Low |
 
-Subgroup (lidocaine 1:100,000 epi, 4 studies): RR = 1.03 (95% CI: 0.88–1.20; P = 0.72; I² = 0%)
+*Provenance: (Results)*
+
+Subgroup (lidocaine 1:100,000 epi, 4 studies): RR = 1.03 (95% CI: 0.88–1.20; P = 0.72; I² = 0%) (Results)
 
 ## Key Infiltration Subgroups
 
 | Subgroup | Onset (MD) | P | Duration (MD) | P |
 |---|---|---|---|---|
-| Premolars | −1.81 min | < 0.001 | +27.34 min | 0.003 |
-| Molars | −0.57 min | 0.006 | NS | 0.22 |
-| Objective assessment | −2.20 min | < 0.001 | +27.34 min | 0.003 |
+| Premolars | −1.81 min | < 0.001 | +27.34 min | 0.003 (Results) |
+| Molars | −0.57 min | 0.006 | NS | 0.22 (Results) |
+| Objective assessment | −2.20 min | < 0.001 | +27.34 min | 0.003 (Results) |
 | Subjective assessment | NS | 0.45 | NS | 0.15 |
 
 ## Paresthesia Safety Note
@@ -115,11 +119,11 @@ Why success rates don't differ despite pharmacologic advantages:
 
 ## Clinical Insights
 
-1. **Onset/duration = modest practical benefit** — 1.34 min faster onset for infiltration; 53.63 min longer nerve block duration. Both are potentially useful (anxious patients; lengthy procedures) but not decisive for most cases.
+1. **Onset/duration = modest practical benefit** — 1.34 min faster onset for infiltration; 53.63 min longer nerve block duration. Both are potentially useful (anxious patients; lengthy procedures) but not decisive for most cases. (Results)
 
 2. **Success rate equality** — choosing articaine over lidocaine to achieve higher success is NOT supported by this evidence. Both achieve comparable procedural success.
 
-3. **Infiltration analgesic advantage** — articaine significantly reduces intraoperative pain for infiltration cases (MD −4.41 VAS), particularly for molar extractions (MD −2.38).
+3. **Infiltration analgesic advantage** — articaine significantly reduces intraoperative pain for infiltration cases (MD −4.41 VAS), particularly for molar extractions (MD −2.38). (Results)
 
 4. **IANB duration** — 53.63 min longer with articaine for nerve blocks = clinically meaningful if post-op analgesia is desired; less relevant for short procedures.
 
