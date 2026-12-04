@@ -160,7 +160,7 @@ This mechanistic distinction allows prediction of when to prefer TRIOS: any prep
 ---
 
 ## Related Papers
-- [[digital-workflow/digital-workflow-decision-ladder]] — parent decision framework; Primescan placed in top IOS tier (this overview provides scanner-specific depth)
+- [[overviews/digital-workflow-decision-ladder]] — parent decision framework; Primescan placed in top IOS tier (this overview provides scanner-specific depth)
 - [[digital-workflow/buhl-2025-intraoral-scanner-full-arch-accuracy-invitro]] — reinforces (in vitro predecessor with same group, same scanner cohort)
 - [[digital-workflow/ender-2026-complete-arch-accuracy-six-ios]] — reinforces (primary clinical evidence for this overview's thesis)
 - [[digital-workflow/sanioglu-2026-preparation-design-ios-trueness]] — refines (preparation-geometry boundary conditions for Primescan use)
