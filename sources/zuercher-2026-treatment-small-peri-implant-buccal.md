@@ -85,6 +85,8 @@ Small sample limits inferential analysis; adequately powered RCTs needed; EFP S3
 | TW-1 median | −0.32 mm | −0.17 mm | +0.10 mm |
 | TW-3 median | −0.14 mm | −0.03 mm | −0.18 mm |
 
+*Provenance: (Results)*
+
 Positive = volume gain; negative = volume loss. All changes minimal — both groups stable.
 
 ### Peri-implant parameters at 3 years
@@ -92,8 +94,8 @@ Positive = volume gain; negative = volume loss. All changes minimal — both gro
 | Parameter | SCTG | GBR | Control |
 |---|---|---|---|
 | PD mean (mm) | 3.4 (SD 1.1) | 3.1 (SD 0.7) | 3.1 (SD 0.7) |
-| BOP mean | 0.3 (SD 0.2) | 0.3 (SD 0.2) | 0.1 (SD 0.2) |
-| PCR mean | 0.3 (SD 0.2) | 0.2 (SD 0.1) | 0.1 (SD 0.2) |
+| BOP mean | 0.3 (SD 0.2) | 0.3 (SD 0.2) | 0.1 (SD 0.2) (Results) |
+| PCR mean | 0.3 (SD 0.2) | 0.2 (SD 0.1) | 0.1 (SD 0.2) (Results) |
 | KM width mean (mm) | 3.0 (SD 2.0) | 2.1 (SD 1.2) | 3.0 (SD 1.4) |
 
 ### Buccal bone thickness at 3 years (medians)
@@ -104,7 +106,9 @@ Positive = volume gain; negative = volume loss. All changes minimal — both gro
 | BBT-1 (−1 mm) | 1.53 mm | 0.82 mm | 1.74 mm |
 | BBT-3 (−3 mm) | 2.26 mm | 0.98 mm | 2.07 mm |
 
-ICC for BBT: 0.96 (95% CI: 0.79–0.99).
+*Provenance: (Results)*
+
+ICC for BBT: 0.96 (95% CI: 0.79–0.99). (Results)
 
 ### Marginal bone loss at 3 years
 
@@ -114,9 +118,11 @@ ICC for BBT: 0.96 (95% CI: 0.79–0.99).
 | GBR | 0.3 mm | (0.0, 2.1) |
 | Control | 0.2 mm | (−0.1, 0.9) |
 
-ICC for MBL: 0.99 (95% CI: 0.96–0.99).
+*Provenance: (Results)*
 
-OHIP-14 medians: SCTG 0.0, GBR 0.0, control 3.0 — all favorable.
+ICC for MBL: 0.99 (95% CI: 0.96–0.99). (Results)
+
+OHIP-14 medians: SCTG 0.0, GBR 0.0, control 3.0 — all favorable. (Results)
 
 ## 5. Limitations and Future Work
 
