@@ -24,7 +24,7 @@ PRISMA 준수 체계적 고찰 + 메타분석(SR+MA, 34편) — 인레이·온�
 비니어 근거 불충분; 준비 형태가 디지털 모델 정확도의 1차 결정 인자; SR+MA 수준에서 인레이 적응증은 프라임스캔 선두.
 
 ## Why Ingested
-프라임스캔(Primescan)의 인레이·온레이·비니어 적응증에서의 디지털 인상 정확도를 종합한 SR+MA. 기존 단일 in vitro 연구를 가로지르는 최초 메타분석으로, 위키의 [[digital-workflow/sanioglu-2026-preparation-design-ios-trueness]] (삭제 형태 의존성) 및 [[digital-workflow/primescan-clinical-performance-overview]] 오버뷰의 인레이·온레이 근거 축을 직접 보강한다.
+프라임스캔(Primescan)의 인레이·온레이·비니어 적응증에서의 디지털 인상 정확도를 종합한 SR+MA. 기존 단일 in vitro 연구를 가로지르는 최초 메타분석으로, 위키의 [[digital-workflow/sanioglu-2026-preparation-design-ios-trueness]] (삭제 형태 의존성) 및 [[overviews/primescan-clinical-performance-overview]] 오버뷰의 인레이·온레이 근거 축을 직접 보강한다.
 
 ## One-line Summary
 SR+MA (34 studies): Primescan achieved the best inlay trueness (12.29 µm) among tested IOS; impression method did not significantly affect marginal discrepancy of inlay/onlay restorations.
