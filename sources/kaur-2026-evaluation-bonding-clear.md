@@ -70,31 +70,31 @@ Key clinical conclusion: hydrofluoric acid etching for 1 min + Filtek Z350 compo
 ### Shear Bond Strength — By Material
 
 **Lithium Disilicate:**
-- Alsaud 2022 (Saudi Arabia, n=120): Air abrasion + Assure Universal Bond + Filtek Z350 = best (21.80 ± 3.86 MPa); PhA + SBU + Z350 flowable = worst (0.96 ± 1.86 MPa); AUB > SBU overall
+- Alsaud 2022 (Saudi Arabia, n=120): Air abrasion + Assure Universal Bond + Filtek Z350 = best (21.80 ± 3.86 MPa); PhA + SBU + Z350 flowable = worst (0.96 ± 1.86 MPa); AUB > SBU overall (Results, Table 5)
 - Fayyadh 2024 (Egypt, n=80): HFA + Filtek Z350 > HFA + flowable (16.43 ± 2.09 MPa) > air abrasion (15.00 ± 2.55 MPa) > Er,Cr:YSGG > phosphoric acid (4.421 MPa)
 
 **Monolithic Zirconia:**
-- Alhunayni 2025 (Egypt, n=66): HFA highest; sandblasting (10.59 ± 2.76 MPa) > laser (8.33 ± 1.37 MPa) with Z350; SBU used throughout
-- Nitasnoraset 2024 (Thailand, n=50): All treated with 9.6% HFA; silane + Superbond C&B = highest (33.25 ± 4.57 MPa); bonding agent alone = lowest (4.55 ± 0.99 MPa)
-- Arslan 2023 (Turkey, n=102): Filtek Z250 + silane + diamond bur > flowable + AA 110µm (2.22 MPa); flowable + diamond bur = worst (1.58 MPa)
+- Alhunayni 2025 (Egypt, n=66): HFA highest; sandblasting (10.59 ± 2.76 MPa) > laser (8.33 ± 1.37 MPa) with Z350; SBU used throughout (Results, Table 5)
+- Nitasnoraset 2024 (Thailand, n=50): All treated with 9.6% HFA; silane + Superbond C&B = highest (33.25 ± 4.57 MPa); bonding agent alone = lowest (4.55 ± 0.99 MPa) (Results, Table 5)
+- Arslan 2023 (Turkey, n=102): Filtek Z250 + silane + diamond bur > flowable + AA 110µm (2.22 MPa); flowable + diamond bur = worst (1.58 MPa) (Results)
 - Nguyen 2025 (Vietnam, n=108): 30s sandblasting + Universal/MDP primer = highest; silane at all durations < MDP/Universal; silane + 10s sandblasting = lowest
 
 **Mixed (LD + MZ):**
-- Çokakoğlu 2024 (Turkey, n=40): MZ + AA + Monobond Plus = highest (14.20 ± 6.26 MPa); LD + HFA + Monobond Plus = lowest (6.02 ± 2.19 MPa)
+- Çokakoğlu 2024 (Turkey, n=40): MZ + AA + Monobond Plus = highest (14.20 ± 6.26 MPa); LD + HFA + Monobond Plus = lowest (6.02 ± 2.19 MPa) (Results)
 
 **3D-Printed Definitive Resin:**
-- Criollo-Barrios 2025 (Mexico, n=72): AA + Single Bond Universal = best (14.84 ± 2.24 MPa); AA + TXT = 10.36 ± 1.76 MPa; control = lowest
+- Criollo-Barrios 2025 (Mexico, n=72): AA + Single Bond Universal = best (14.84 ± 2.24 MPa); AA + TXT = 10.36 ± 1.76 MPa; control = lowest (Results)
 
 **Bis-Acryl Composite:**
-- Shahin 2024 (Saudi Arabia, n=120): NTPT = highest; Er:YAG (9.68 ± 2.03 MPa) and sandblasting (9.15 ± 3.29 MPa) ↑; carbide/diamond burs = lowest
+- Shahin 2024 (Saudi Arabia, n=120): NTPT = highest; Er:YAG (9.68 ± 2.03 MPa) and sandblasting (9.15 ± 3.29 MPa) ↑; carbide/diamond burs = lowest (Results)
 
 ### Surface Roughness (5/9 studies)
 
-- **LD (Alsaud)**: AA = highest Ra (1.20 ± 0.30 µm); HFA > PhA; no treatment = lowest (0.24 ± 0.08 µm)
-- **LD (Fayyadh)**: Sandblasting = highest Ra (1.253 ± 0.12 µm); PhA = lowest Ra (0.399 ± 0.08 µm)
-- **MZ (Alhunayni)**: HFA = highest Ra (0.82 µm) > AA (0.67) > laser (0.63)
+- **LD (Alsaud)**: AA = highest Ra (1.20 ± 0.30 µm); HFA > PhA; no treatment = lowest (0.24 ± 0.08 µm) (Results)
+- **LD (Fayyadh)**: Sandblasting = highest Ra (1.253 ± 0.12 µm); PhA = lowest Ra (0.399 ± 0.08 µm) (Results)
+- **MZ (Alhunayni)**: HFA = highest Ra (0.82 µm) > AA (0.67) > laser (0.63) (Results)
 - **Zirconia (Nguyen)**: Sandblasting 30s > 20s > 10s
-- **3D-resin (Criollo-Barrios)**: AA = highest (2.21 ± 0.30 µm); HFA = 0.81 ± 0.20 µm; control = lowest (0.07 ± 0.03 µm)
+- **3D-resin (Criollo-Barrios)**: AA = highest (2.21 ± 0.30 µm); HFA = 0.81 ± 0.20 µm; control = lowest (0.07 ± 0.03 µm) (Results)
 
 **Key finding**: Ra ↑ does not = SBS ↑ (non-linear); adhesion governed by roughness + surface energy + wettability + chemical bonding + adhesive properties together.
 
