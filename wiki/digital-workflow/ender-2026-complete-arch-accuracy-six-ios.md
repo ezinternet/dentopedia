@@ -11,7 +11,7 @@ source_collection: pubmed-abstract
 tags: [intraoral-scanner, ios, digital-impression, accuracy, trueness, precision, primescan, primescan-2, complete-arch, clinical-study, medit-i900, trios-5]
 relations:
   - type: extends
-    target: buhl-2025-complete-arch-accuracy-six-ios
+    target: buhl-2025-intraoral-scanner-full-arch-accuracy-invitro
 ---
 
 ## Three-line Summary
@@ -39,6 +39,6 @@ Clinical study (in vivo, prospective cross-sectional), single operator. N=10 adu
 All IOS trueness < 100 µm (clinical acceptability threshold). EME significantly inferior to all others on both metrics.
 
 ## Related Papers
-- [[digital-workflow/buhl-2025-complete-arch-accuracy-six-ios]] — extends (in vitro predecessor from same group; this study adds in vivo confirmation)
+- [[digital-workflow/buhl-2025-intraoral-scanner-full-arch-accuracy-invitro]] — extends (in vitro predecessor from same group; this study adds in vivo confirmation)
 - [[digital-workflow/singh-2025-intraoral-scanners-accuracy-umbrella-review]] — reinforces (umbrella review of IOS accuracy SRs; adds 2026 clinical data point)
-- [[digital-workflow/oguz-2026-accuracy-different-intraoral-scanners]] — reinforces (another multi-IOS accuracy comparison)
+- [[digital-workflow/oguz-2026-trueness-precision-intraoral-scanners-3d-printed]] — reinforces (another multi-IOS accuracy comparison)
