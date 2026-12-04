@@ -25,7 +25,7 @@ IOS rankings are metric-dependent — Primescan excels in trueness but ranks 2nd
 
 ## Why Ingested
 7개 IOS 가상적합(virtual-fit) 방법으로 완전궁 정확도 직접 비교 — 프라임스캔 변연 간격 42 µm 2위 확인.
-→ [[digital-workflow/primescan-clinical-performance-overview]]
+→ [[overviews/primescan-clinical-performance-overview]]
 → [[digital-workflow/ender-2026-complete-arch-accuracy-six-ios]]
 
 ## One-line Summary
