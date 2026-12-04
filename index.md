@@ -921,6 +921,7 @@ tags: []
 - [[sinus-lift/lateral/radmand-2023-anatomic-evaluation-posterior-superior-alveolar]] — SR+MA (37편, 11,402상악동): PSAA 검출률 79%·골내형 64%·직경 1.06mm(55%<1mm·2%>2mm); 동저 거리 8.85mm·치조정 거리 16.71mm — "상악동거상술 중 PSAA 손상으로 인한 중증 출혈은 실질적 임상 문제가 아님"; 직경>2mm(2%)만 과다출혈 위험 (DOI 10.5624/isd.20230009)
 - [[sinus-lift/lateral/basma-2021-large-artery-management-maxillary-sinus]] — 증례보고: CT 확인 대직경 PSA 분지를 피에조전기 기구로 슈나이더막과 함께 출혈 없이 거상 → 대직경 PSAA 발견 시 절제 대신 "막과 함께 거상" 전략으로 출혈 합병증 예방 (DOI 10.1002/cap.10104)
 - [[sinus-lift/sabri-2026-sinus-floor-elevation-edentulous-maxilla-proms]] — Sabri 2026 · sr(전향 연구 18편, COSMIN): 상악 무치악 상악동거상술의 PROM·ClinRO 지도화 — 임플란트 생존 61.1%·골수준 50%가 대부분, SFE 특화 결과(골높이 27.7%·조직학 16.6%) 과소보고, PROM 보고 50%; OHIP-49·DSQ 최우수(COSMIN) (GCCG Group 3 근거 SR, DOI 10.1111/clr.14457)
+- [[sinus-lift/molina-2022-complications-sinus-lifting-classification-management]] — Molina 2022 · narrative-review · Periodontology 2000: 측방창 (LWSFE)·치조정접근 상악동 거상 (TSFE) 합병증 분류·관리 — 막천공 ~20–25% 최다; 출혈·만성 상악동염·자연공 폐쇄·BPPV·임플란트 전위; 피에조·수압 거상은 근거 불충분
 
 ## 상악동거상술 — 경치조골·골밀도화 (Sinus Lift: Transcrestal / Osseodensification)
 - [[sinus-lift/transcrestal/better-2026-umbrella-review-meta-analyses-transcrestal-sinus-floor-elevation]] — Better 2026 · sr (엄브렐러, 메타분석 30편; AMSTAR 2 high 0/moderate 9/low 11/critically low 10): 치조정접근 상악동 거상(TSFE) — 모든 비교에서 생존 95–100%, **술식 간 순위 근거 없음**; BPPV 신호는 주로 망치식 오스테오톰(30편 중 4편, 인과 아님); Starch-Jensen 2025를 LOW로 재평가 (DOI 10.3390/dj14080483)
@@ -3975,6 +3976,8 @@ tags: []
 - [[drug/anticoagulants/kyyak-2023-platelet-rich-fibrin-ensures-hemostasis]] — Xa 인자 억제제 복용 21명 분할구강 RCT(발치와 42개): 혈소판풍부피브린(PRF) vs 젤라틴 스펀지, 경미한 스며나옴 28/42(67%)·거즈압박 30분 내 24건·최장 1.5시간, 출혈 합병증 없음, 두 군 차이 없음(p>0.05)
 - [[drug/anticoagulants/ockerman-2021-tranexamic-acid-bleeding-noac-dental-extraction]] — NOAC 복용 발치 환자 RCT(n=222, 10% 트라넥삼산 양치액 vs 위약): 7일 내 구강 출혈 26.4% vs 28.6%로 차이 없음(RR 0.92, 0.60–1.42); 지연 출혈(비율비 0.32)·2개 이상 발치(0.40)는 감소(탐색적); 계획 236명 중 222명에서 무용성으로 조기 종료
 - [[drug/anticoagulants/katz-2024-platelet-rich-fibrin-hemostatic-agent-dental-extractions]] — 항응고제·항혈소판제 환자 발치 후 자가 혈소판풍부섬유소 (PRF) 지혈 체계적 고찰(임상연구 11편, 864명, 메타분석 없음): 봉합만·마른 거즈·셀룰로오스보다 우수, 키토산·트라넥삼산·젤라틴과는 출혈 차이 유의하지 않음, 지혈 속도는 키토산보다 느림; DOAC는 소규모 RCT 1편뿐
+- [[drug/anticoagulants/lauer-2019-protamine-sulfate-for-the-reversal]] — Lauer 2019 · case-report · 에녹사파린 (Enoxaparin) 마지막 투여 21.5시간 후 복벽 혈종: 항-Xa 0.8 IU/mL에서 프로타민 황산염 (Protamine Sulfate) 50 mg IV; 신기능 저하 시 12시간 넘게 치료 농도 유지 가능 — 용량은 초기 항-Xa 기준
+- [[drug/anticoagulants/mah-2025-oral-anticoagulant-periprocedural-management-in]] — Mah 2025 · prospective · 전국 관찰(n=523, 평균 74세) 구강·임플란트·치주 수술 30일: 혈전색전증 0, 출혈 62건 모두 국소 지혈; DOAC 지속 시 출혈 VKA 대비 3배(15.97 vs 5.92/100 인월), 단기 중단(중앙값 2일)은 VKA 지속과 유사
 - [[drug/analgesics/abusamak-2025-perioperative-anti-inflammatory-periodontal-surgery-sr-ma]] — SR+MA (JDR Clin Trans Res 2025, PMC OA): NSAIDs vs corticosteroids perioperative analgesia after periodontal surgery — pain VAS, swelling, trismus
 - [[drug/analgesics/buesing-2019-vitamin-b12-pain-nerve-regeneration-review]] — Buesing 2019 · narrative-review · 비타민B12(메코발라민·시아노코발라민·히드록소코발라민) 신경통·신경재생 기전 및 임상: 동물실험 복수 메커니즘, 요통 IM 1000µg/d×2주 → 통증 −87%; 최적 용량 미확립 (Pain Physician)
 - [[drug/analgesics/han-2010-dexamethasone-trigeminal-neuropathic-pain-animal]] — Han et al. 2010 · animal · 악교정 임플란트 rat IAN 손상 모델: 조기 dexamethasone(25·50 mg/kg i.p.) → 기계적 이질통 예방; 이미 확립된 통증에는 무효 → 조기 투여 시기가 결정적 (J Dent Res)
@@ -5843,6 +5846,8 @@ tags: []
 - [[sinus-lift/lateral/spinu-2025-collagenated-porcine-xenograft-severe-atrophy-case-series]] — Spînu 2025 · case-report · RBH≤2mm 돼지 이종골 3증례: 수직증가 12.0mm·46.8개월 생존 100%·NB 20–30% (DOI 10.3390/dj13120584)
 - [[sinus-lift/lateral/stacchi-2017-sintered-nanohydroxyapatite-vs-bovine-sinus-rct]] — Stacchi 2017 · rct · 스플릿마우스 28명: NHA vs 우골 신생골 34.9% vs 38.5%(p=0.428), 생존 96.4% — 영가설 채택 (DOI 10.1155/2017/9489825)
 - [[sinus-lift/lateral/zhou-2026-bone-quality-resorbed-posterior-maxilla-osteogenesis]] — Zhou 2026 · retrospective · 후방 상악 원래 골소주 40.0%가 DBBM 거상 후 신생골 18.8%와 약한 양의 상관(r=0.23, p=.04) (DOI 10.1016/j.identj.2025.109397)
+- [[sinus-lift/lateral/stank-2023-alveolar-antral-artery-cone-beam]] — Stank 2023 · cross-sectional · CBCT 148명: 치조동맥 (Alveolar Antral Artery, AAA) 57.0% 검출, 남성에서 관경 큼; 관경 >3 mm 출혈은 결찰, 관내형은 이중창, 동굴내형은 피에조 수술 제안
+- [[sinus-lift/lateral/yamamoto-2023-application-of-a-titanium-screw]] — Yamamoto 2023 · case-report · 측방창 중 후상치조동맥 (PSAA) 골 채널 박동성 출혈이 거즈·지혈제·골왁스·전기소작에 불응 → 티타늄 스크류(1.4×6.0 mm) 삽입으로 즉시 지혈, 5개월 후 제거·임플란트 식립
 
 ## Surveillance ingest (added 2026-11-17) — IIP 성공 기준 가이드 4편
 
