@@ -52,4 +52,4 @@ Clinical pilot study. Single patient (dentate maxilla), 5 expert operators. Devi
 ## Related Papers
 - [[digital-workflow/ender-2026-complete-arch-accuracy-six-ios]] — reinforces (Primescan top-tier in bench studies; this clinical pilot confirms comparable accuracy in vivo)
 - [[digital-workflow/mayer-2025-edentulous-span-ios-accuracy]] — reinforces (edentulous spans challenge IOS; this study confirms dentate arches are more forgiving)
-- [[digital-workflow/primescan-clinical-performance-overview]] — extends (clinical evidence adding to predominantly bench-based overview)
+- [[overviews/primescan-clinical-performance-overview]] — extends (clinical evidence adding to predominantly bench-based overview)
