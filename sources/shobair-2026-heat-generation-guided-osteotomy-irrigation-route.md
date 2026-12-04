@@ -76,6 +76,8 @@ Internal irrigation via a 3D-printed guide with dedicated channels produced the 
 | External irrigation | 9.48 | 2.45 |
 | Internal irrigation | 3.50 | 0.84 |
 
+*Provenance: (Results, abstract)*
+
 - Bilayered < Solid for ΔT by infrared thermography (p = 0.009)
 - Thermistor measurements: less consistent difference between model types
 - Internal irrigation consistently produced the lowest ΔT across both models and both measurement methods
