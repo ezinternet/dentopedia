@@ -25,7 +25,7 @@ IOS choice should be metric-specific: Primescan for angular accuracy, i900 for 3
 
 ## Why Ingested
 6개 IOS 전악 임플란트 스캔 비교 — 프라임스캔 각도 편차 최우수(0.35°); 스캔바디 디자인 영향 정량화.
-→ [[digital-workflow/primescan-clinical-performance-overview]]
+→ [[overviews/primescan-clinical-performance-overview]]
 → [[digital-workflow/ender-2026-complete-arch-accuracy-six-ios]]
 
 ## One-line Summary
