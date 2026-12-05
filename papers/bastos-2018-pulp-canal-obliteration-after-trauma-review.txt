@@ -1,0 +1,14 @@
+ABSTRACT-ONLY — full text not retrieved (no PMC record; paywalled).
+Source: PubMed PMID 30365616
+
+Title: Pulp canal obliteration after traumatic injuries in permanent teeth - scientific fact or fiction?
+Authors: Bastos JV, Côrtes MIS
+Journal: Brazilian oral research (Braz Oral Res)
+Date: {'year': '2018', 'month': 'Oct', 'day': '18'}
+Citation: vol 32, issue suppl 1, pp e75
+DOI: 10.1590/1807-3107bor-2018.vol32.0075
+Publication types: Journal Article, Review
+MeSH: Dental Pulp Cavity, Dental Pulp Diseases, Dentition, Permanent, Humans, Radiography, Dental, Tooth Avulsion, Tooth Crown, Tooth Discoloration, Tooth Fractures
+
+Abstract:
+Pulp canal obliteration (PCO) is a frequent finding associated with pulpal revascularization after luxation injuries of young permanent teeth. The underlying mechanisms of PCO are still unclear, and no experimental scientific evidence is available, except the results of a single histopathological study. The lack of sound knowledge concerning this process gives rise to controversies, including the most suitable denomination. More than a mere semantic question, the denomination is an important issue, because it reflects the nature of this process, and directly impacts the treatment plan decision. The hypothesis that accelerated dentin deposition is related to the loss of neural control over odontoblastic secretory activity is well accepted, but demands further supportive studies. PCO is seen radiographically as a rapid narrowing of pulp canal space, whereas common clinical features are yellow crown discoloration and a lower or non-response to sensibility tests. Late development of pulp necrosis and periapical disease are rare complications after PCO, rendering prophylactic endodontic intervention useless. Indeed, yellowish or gray crown discoloration may pose a challenge to clinicians, and may demand endodontic intervention to help restore aesthetics. This literature review was conducted to discuss currently available information concerning PCO after traumatic dental injuries (TDI), and was gathered according to three topics: I) physiopathology of PCO after TDI; II) frequency and predictors of pulpal healing induced by PCO; and III) clinical findings related to PCO. Review articles, original studies and case reports were included aiming to support clinical decisions during the follow-up of teeth with PCO, and highlight future research strategies.

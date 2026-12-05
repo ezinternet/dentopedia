@@ -5955,3 +5955,15 @@ tags: []
 - [[endodontics/vpt/smith-2001-trans-dentinal-stimulation-tertiary-dentinogenesis]] — Smith 2001 · narrative-review(초록만): 상아질 기질 격리 TGF-β 등 성장인자가 손상·와동처리·재료 용출 시 방출되어 상아질 경유로 3차 상아질 형성을 신호
 - [[endodontics/vpt/murray-2000-human-odontoblast-numbers-after-dental-injury]] — Murray 2000 · in-vivo(9–17세 27명, 소구치 5급 비노출 와동, RDT 0.5 mm, 초록만): 와동 형성 후 상아모세포 수는 유지, 반응성 상아질 분비능은 연령 의존
 - [[endodontics/vpt/sangwan-2013-tertiary-dentinogenesis-calcium-hydroxide-mechanisms]] — Sangwan 2013 · narrative-review(초록만): 수산화칼슘의 3차 상아질 유도 기전(직접 자극 ~ 상아질 기질 생리활성분자 방출) 정리, 효능 수치 없음
+
+## 근관 석회화·근관 폐쇄·치수결석 (Pulp Canal Calcification / Obliteration, Pulp Stones) — PubMed batch (added 2026-12-05)
+### dental-trauma
+- [[dental-trauma/abreu-2024-pulp-canal-obliteration-after-trauma-sr-ma]] — Abreu 2024 · sr+ma(관찰연구 34편, 전문): 외상 후 PCO 통합 유병률 영구치 27.6%(95%CI 18.7–37.7)·유치 21.9%(16.0–28.4); 영구치 치근파절 78.6%·유치 측방탈구 29.4% 최고, GRADE 미시행·이질성 큼
+- [[dental-trauma/bastos-2018-pulp-canal-obliteration-after-trauma-review]] — Bastos 2018 · narrative-review(초록만): 외상 후 PCO에서 늦은 치수괴사·근단질환은 드물어 예방적 근관치료는 무용, 변색 시 심미 목적 처치만 고려
+### endodontics/anatomy
+- [[endodontics/anatomy/mccabe-2012-pulp-canal-obliteration-diagnosis-treatment-challenge]] — McCabe 2012 · narrative-review(초록만): 외상치 약 4–24%에서 PCO, 그중 7–27%만 근단병소 동반 괴사; 최대 75%는 무증상으로 방사선 경과관찰, 감각검사 신뢰 불가
+- [[endodontics/anatomy/vinagre-2021-pulp-canal-obliteration-management-case-reports-sr]] — Vinagre 2021 · sr(증례보고 20편, 33개 치아, 전문): 무증상·변색 PCO에 예방적 근관치료 비권장, 경과관찰·외부미백 우선; 표본 내 괴사 36.4%는 증례보고 비율(전향연구 1–16%)
+- [[endodontics/anatomy/vera-2023-pulp-canal-obliteration-periapical-pathology-cbct]] — Vera 2023 · cross-sectional(CBCT 2161건, 전치부, 초록만): PCO 관련 유의 인자는 연령뿐, PCO 치아의 근단 저밀도 병소 10%
+- [[endodontics/anatomy/chaniotis-2024-calcified-canal-negotiation-brat]] — Chaniotis 2024 · narrative-review(전문): 석회화 근관 탐색법(CBCT 깊이 측정·현미경·초음파·지속 킬레이션·가이드)과 BRAT 술식 소개, BRAT 자체 결과 데이터 없음
+- [[endodontics/anatomy/connert-2025-guided-endodontics-potential-limitations]] — Connert 2025 · narrative-review(전문): 정적·동적 가이드 근관치료 적응증·한계; 133치 연구에서 가이드 59/60 vs 프리핸드 59/73(천공 0 vs 7), 직선 근관·구치부·응급 불가·비용
+- [[endodontics/anatomy/sanches-2026-pulp-stones-prevalence-factors-sr-ma]] — Sanches 2026 · sr+ma(단면연구 24편, 전문): 치수결석 유병률 개인 46%·치아 20%, CBCT vs 일반 방사선 차이 없음(p=0.765), 전신질환·치아유형이 이질성 일부 설명, GRADE 매우 낮음
