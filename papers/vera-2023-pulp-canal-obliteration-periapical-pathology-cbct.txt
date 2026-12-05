@@ -1,0 +1,14 @@
+ABSTRACT-ONLY — full text not retrieved (no PMC record; paywalled).
+Source: PubMed PMID 35877115
+
+Title: Prevalence of pulp canal obliteration and periapical pathology in human anterior teeth: A three-dimensional analysis based on CBCT scans.
+Authors: Vera J, Thepris-Charaf J, Hernández-Ramírez A, García JG, Romero M, Vazquez-Carcaño M, Arias A
+Journal: Australian endodontic journal : the journal of the Australian Society of Endodontology Inc (Aust Endod J)
+Date: {'year': '2023', 'month': 'Aug'}
+Citation: vol 49, issue 2, pp 351-357
+DOI: 10.1111/aej.12669
+Publication types: Journal Article
+MeSH: Humans, Dental Pulp Cavity, Prevalence, Spiral Cone-Beam Computed Tomography, Root Canal Therapy, Dental Pulp Diseases, Cone-Beam Computed Tomography
+
+Abstract:
+This study aimed to determine the prevalence of pulp canal obliteration (PCO) and its association with periapical pathology (Hypodense areas) in cone-beam computed tomography (CBCT) scans of anterior teeth. A total of 2161 CBCT scans from patients 18 years or older taken between 2000 and 2020 were selected. Patient-, tooth- and scan-related data were registered. Two calibrated evaluators recorded the number of teeth with PCO ≥4 mm in the cervical third of the roots and the presence or absence of periapical hypodensities (PH). The length of the root canal that was calcified was also determined. Logistic regression analysis was used to determine whether any of the recorded factors influenced the presence of PCO and the presence of periapical pathology in teeth presenting with PCO. The only factor significantly related to the presence of PCO was patient age. The prevalence of PH in teeth exhibiting PCO was 10%.

@@ -1396,3 +1396,5 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-12-05 | lee-2023-physiologic-dentin-regeneration-review | relation-judgment | refines nowicka-2015: review adds tubular vs bone-like quality axis to bridge-formation assessment; no separate secondary-dentin content in paper |
 | 2026-12-05 | nudel-2021-secondary-dentin-formation-attrition-microct | relation-judgment | No natural relation of the 5 types to existing pages; used weak 'extends' to giri-2025 (physiologic background of canal narrowing); sibling papers linked in prose only |
 | 2026-12-05 | goldberg-2011-dentin-structure-composition-mineralization | relation-judgment | refines->nowicka-2015: Goldberg frames reparative dentin as progenitor-derived/bone-like, qualifying how a DPC 'dentin bridge' should be read; not a direct finding-vs-finding comparison |
+| 2026-12-05 | batch-2026-12-05-pco | qmd-unavailable | Cloud container has no qmd; link targets verified via ls |
+| 2026-12-05 | batch-2026-12-05-pco | step-skipped | ingest-one.py --finish pushes origin main; PHASE 2 done manually on session branch |

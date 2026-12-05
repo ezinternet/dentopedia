@@ -1,0 +1,343 @@
+TITLE: Prevalence and factors associated with pulp stones: a systematic review with meta-analysis and meta-regression
+AUTHORS: Sanches Yasmin Alves, Weissheimer Theodoro, Haas Alex Nogueira, da Rosa Ricardo Abreu, Só Gabriel Barcelos, Só Marcus Vinicius Reis
+JOURNAL: Journal of Applied Oral Science
+ID[pmcid]: PMC13777235
+ID[pmcid-ver]: PMC13777235.1
+ID[pmcaid]: 13777235
+ID[pmcaiid]: 13777235
+ID[pmid]: 42561213
+ID[doi]: 10.1590/1678-7765-2026-0252
+ID[other]: 01402
+
+## ABSTRACT
+Abstract
+Introduction Pulp stones are radiopaque calcified masses located within the coronal or radicular pulp tissue. They are typically asymptomatic and detected incidentally on radiographic examination. Global prevalence estimates vary widely, and methodological inconsistencies across studies hinder a comprehensive understanding of their epidemiology. Therefore, this systematic review aimed to answer the following question: “What is the global prevalence of pulp stones, and what factors are associated with their occurrence?” Aim: To systematically review and synthesize the evidence on the global prevalence of pulp stones and to identify factors associated with their occurrence.
+Methodology Six electronic databases were searched up to March 2024. Data extraction included participant demographics, diagnostic methods, tooth type, and the presence of systemic diseases. Risk of bias was assessed using the JBI checklist, and prevalence was pooled using random-effects meta-analyses at individual and tooth levels. Meta-regression was performed to explore potential sources of heterogeneity, and the certainty of evidence was assessed using GRADE.
+Results Twenty-four studies comprising 10,738 individuals and 94,416 teeth met the inclusion criteria. Pulp stones were present in 46% of individuals and 20% of teeth, with substantial heterogeneity across studies. Meta-regression identified systemic conditions and tooth type as significant contributors to prevalence variability. Individuals with both cardiovascular and renal diseases exhibited a higher prevalence (β=0.31, p=0.04), whereas those with cardiovascular diseases alone showed a lower prevalence (β=-0.33, p=0.04) than healthy participants (R2= 26.0). Risk of bias was moderate in most studies, and the overall certainty of evidence was very low.
+Conclusion Pulp stones are highly prevalent, and their occurrence may be influenced by systemic conditions and tooth-related factors. However, these findings are based on very-low-certainty evidence and are limited by heterogeneity and methodological inconsistencies across the included studies.
+
+## Introduction
+
+Pulp stones (PS) are dystrophic calcifications located within the pulp chamber or root canals of teeth. Their etiology remains incompletely understood. Osteopontin1 and calcifying nanoparticles,2 formerly known as nanobacteria, have been suggested to play a role in their formation. Ageing and physiological changes, dental caries and periodontal disease favoring the penetration of bacterial toxins and chronic irritation of the dental pulp, trauma, occlusal forces, orthodontic movements, systemic diseases, genetic syndromes, and idiopathic factors3 have also been associated with PS occurrence.
+
+Pulp stones can be classified according to their anatomical location and histopathological structure. Anatomically, they are categorized as “free” when entirely surrounded by pulp tissue, “embedded” when enclosed within dentin, and “adherent” when continuous with the surrounding dentin.3 Histopathologically, “true” pulp stones resemble dentin in structure and may exhibit a peripheral odontoblastic layer, whereas “false” pulp stones consist of concentric mineral deposits surrounding a central nidus.4
+
+Despite their frequent occurrence, the global prevalence of pulp stones remains poorly understood, with studies reporting highly variable rates across different populations and demographic groups. For instance, prevalence rates have been reported to range from as low as 4.6%5 in some populations to as high as 98.3%6 in others, depending on many factors. This variability highlights the need for a more standardized and comprehensive approach to studying their epidemiology.
+
+Pulp stones can complicate dental procedures, particularly endodontic treatments, by obstructing access to the pulp chamber and root canals. In addition, pulp stones have been associated with pain resembling trigeminal neuralgia, as described in a classic case report.7 Beyond their clinical implications, pulp stones may also serve as potential indicators of broader health issues, such as cardiovascular8-11 and renal diseases.8,12 Therefore, understanding their prevalence is critical for both dental and systemic health management.
+
+Despite these findings, significant gaps remain in the understanding of the global burden of pulp stones. Most studies have been limited to specific populations and have employed inconsistent diagnostic criteria and methodologies. This lack of standardization hinders definitive conclusions regarding their global prevalence and associated risk factors. A previous systematic review13 investigating the global prevalence of pulp stones reported a prevalence of 36.53% at the individual level and 9.57% at the tooth level. However, several additional studies have been published since its publication, warranting an updated analysis. Thus, this study aims to synthesize the available data on the global prevalence of dental pulp stones. By examining their distribution across diverse populations and identifying associated risk factors, this review seeks to address the following focused question: “What is the global prevalence of pulp stones, and what factors are associated with their occurrence?”
+
+## Methodology
+
+This systematic review followed the Preferred Reporting Items for Systematic Review and Meta-Analysis (PRISMA) recommendations14 and was registered on the PROSPERO database (CRD42024528752).
+
+### Search Strategy
+
+The search was performed independently by two reviewers in the following electronic databases: MEDLINE/PubMed, Cochrane Library, Web of Science, EMBASE, Scopus, and OpenAIRE Graph (grey literature). The search was conducted up to March 2024, with no restrictions on publication year or language. The electronic search strategy was developed using the most cited descriptors from previous publications on this topic, combining Medical Subject Headings (MeSH) and text words (tw.). For each database, the following terms were combined: “Dental Pulp Calcification;” “Calcification, Dental Pulp;” “Pulp Calcification, Dental;” “Dental Pulp Stone;” “Pulp Stones, Dental;” “Stone, Dental Pulp;” “Pulp Stones;” “Dental Pulp Stones;” “Denticles;” “Denticle;” “Pulp Stone, Dental;” “Stones, Dental Pulp;” “Coronal Dentin Dysplasia;” “Dentin Dysplasia, Shields Type 2;” “Anomalous Dysplasia of Dentin;” “Dentin Dysplasia, Type II;” “Dentin Dysplasia, Shields Type II;” “Dentin Dysplasia, Coronal;” “Pulpal Dysplasia;” “Prevalence;” “Period Prevalence;” “Point Prevalence;” “Cross-Sectional Studies;” “Cross Sectional Analysis;” “Disease Frequency Surveys;” Cross-Sectional Survey;” “Surveys, Disease Frequency;” “Analysis, Cross-Sectional;” “Prevalence Studies.” The Boolean operators ‘AND’ and ‘OR’ were applied to combine the search terms. The search strategies for each database and the corresponding results are summarized in Table 1. Furthermore, the reference lists of the selected studies were screened, and related articles were searched in PubMed. All retrieved records were imported into Mendeley© (Mendeley Ltd, London, United Kingdom) to catalogue the references and facilitate duplicate removal.
+
+Table 1– Search strategy and results per database searched.DatabaseSearch strategyResultsMEDLINE/PubMed#1: (Dental Pulp Calcification) OR (Calcification, Dental Pulp) OR (Pulp Calcification, Dental) OR (Dental Pulp Stone) OR (Pulp Stones, Dental) OR (Stone, Dental Pulp) OR (Pulp Stones) OR (Dental Pulp Stones) OR (Denticles) OR (Denticle) OR (Pulp Stone, Dental) OR (Stones, Dental Pulp) OR (Coronal Dentin Dysplasia) OR (Dentin Dysplasia, Shields Type 2) OR (Anomalous Dysplasia of Dentin) OR (Dentin Dysplasia, Type II) OR (Dentin Dysplasia, Shields Type II) OR (Dentin Dysplasia, Coronal) OR (Pulpal Dysplasia)2.342#2: (Prevalence) OR (Period Prevalence) OR (Point Prevalence) OR (Cross-Sectional Studies) OR (Cross Sectional Analysis) OR (Disease Frequency Surveys) OR (Cross-Sectional Survey) OR (Surveys, Disease Frequency) OR (Analysis, Cross-Sectional) OR (Prevalence Studies)4,020,072#1 AND #2173Cochrane Library#1: Dental Pulp Calcification OR Calcification, Dental Pulp OR Pulp Calcification, Dental OR Dental Pulp Stone OR Pulp Stones, Dental OR Stone, Dental Pulp OR Pulp Stones OR Dental Pulp Stones OR Denticles OR Denticle OR Pulp Stone, Dental OR Stones, Dental Pulp OR Coronal Dentin Dysplasia OR Dentin Dysplasia, Shields Type 2 OR Anomalous Dysplasia of Dentin OR Dentin Dysplasia, Type II OR Dentin Dysplasia, Shields Type II OR Dentin Dysplasia, Coronal OR Pulpal Dysplasia46#2: Prevalence OR Period Prevalence OR Point Prevalence OR Cross-Sectional Studies OR Cross-Sectional Analysis OR Disease Frequency Surveys OR Cross-Sectional Survey OR Surveys, Disease Frequency OR Analysis, Cross-Sectional OR Prevalence Studies69.594#1 AND #22Scopus#1: ( TITLE-ABS-KEY ( dental AND pulp AND calcification ) OR TITLE-ABS-KEY ( calcification, AND dental AND pulp ) OR TITLE-ABS-KEY ( pulp AND calcification, AND dental ) OR TITLE-ABS-KEY ( dental AND pulp AND stone ) OR TITLE-ABS-KEY ( pulp AND stones, AND dental ) OR TITLE-ABS-KEY ( stone, AND dental AND pulp ) OR TITLE-ABS-KEY ( pulp AND stones ) OR TITLE-ABS-KEY ( dental AND pulp AND stones ) OR TITLE-ABS-KEY ( denticles ) OR TITLE-ABS-KEY ( denticle ) OR TITLE-ABS-KEY ( pulp AND stone, AND dental ) OR TITLE-ABS-KEY ( stones, AND dental AND pulp ) OR TITLE-ABS-KEY ( coronal AND dentin AND dysplasia ) OR TITLE-ABS-KEY ( dentin AND dysplasia, AND shields AND type 2 ) OR TITLE-ABS-KEY ( anomalous AND dysplasia AND of AND dentin ) OR TITLE-ABS-KEY ( dentin AND dysplasia, AND type AND ii ) OR TITLE-ABS-KEY ( dentin AND dysplasia, AND shields AND type AND ii ) OR TITLE-ABS-KEY ( dentin AND dysplasia, AND coronal ) OR TITLE-ABS-KEY ( pulpal AND dysplasia ) )4.919#2: ( TITLE-ABS-KEY ( prevalence ) OR TITLE-ABS-KEY ( period AND prevalence ) OR TITLE-ABS-KEY ( point AND prevalence ) OR TITLE-ABS-KEY ( cross-sectional AND studies ) OR TITLE-ABS-KEY ( cross AND sectional AND analysis ) OR TITLE-ABS-KEY ( disease AND frequency AND surveys ) OR TITLE-ABS-KEY ( cross-sectional AND survey ) OR TITLE-ABS-KEY ( surveys, AND disease AND frequency ) OR TITLE-ABS-KEY ( analysis, AND cross-sectional ) OR TITLE-ABS-KEY ( prevalence AND studies ) )2,046,073#1 AND #2172Web of Science#1: TS=(Dental Pulp Calcification OR Calcification, Dental Pulp OR Pulp Calcification, Dental OR Dental Pulp Stone OR Pulp Stones, Dental OR Stone, Dental Pulp OR Pulp Stones OR Dental Pulp Stones OR Denticles OR Denticle OR Pulp Stone, Dental OR Stones, Dental Pulp OR Coronal Dentin Dysplasia OR Dentin Dysplasia, Shields Type 2 OR Anomalous Dysplasia of Dentin OR Dentin Dysplasia, Type II OR Dentin Dysplasia, Shields Type II OR Dentin Dysplasia, Coronal OR Pulpal Dysplasia)2.776#2: TS=(Prevalence OR Period Prevalence OR Point Prevalence OR Cross-Sectional Studies OR Cross Sectional Analysis OR Disease Frequency Surveys OR Cross-Sectional Survey OR Surveys, Disease Frequency OR Analysis, Cross-Sectional OR Prevalence Studies)1,648,330#1 AND #2131EMBASE#1: dental AND pulp AND calcification OR (calcification, AND dental AND pulp) OR (pulp AND calcification, AND dental) OR (dental AND pulp AND stone) OR (pulp AND stones, AND dental) OR (stone, AND dental AND pulp) OR (pulp AND stones) OR (dental AND pulp AND stones) OR denticles OR denticle OR (pulp AND stone, AND dental) OR (stones, AND dental AND pulp) OR (coronal AND dentin AND dysplasia) OR (dentin AND dysplasia, AND shields AND type AND 2) OR (anomalous AND dysplasia AND of AND dentin) OR (dentin AND dysplasia, AND type AND ii) OR (dentin AND dysplasia, AND shields AND type AND ii) OR (dentin AND dysplasia, AND coronal) OR (pulpal AND dysplasia)1.566#2: prevalence OR (period AND prevalence) OR (point AND prevalence) OR (‘cross sectional’ AND studies) OR (cross AND sectional AND analysis) OR (disease AND frequency AND surveys) OR (‘cross sectional’ AND survey) OR (surveys, AND disease AND frequency) OR (analysis, AND ‘cross sectional’) OR (prevalence AND studies)1.890.256#1 AND #2113OpenAIRE Graph#1: Dental Pulp Calcification OR Calcification, Dental Pulp OR Pulp Calcification, Dental OR Dental Pulp Stone OR Pulp Stones, Dental OR Stone, Dental Pulp OR Pulp Stones OR Dental Pulp Stones OR Denticles OR Denticle OR Pulp Stone, Dental OR Stones, Dental Pulp OR Coronal Dentin Dysplasia OR Dentin Dysplasia, Shields Type 2 OR Anomalous Dysplasia of Dentin OR Dentin Dysplasia, Type II OR Dentin Dysplasia, Shields Type II OR Dentin Dysplasia, Coronal OR Pulpal Dysplasia0#2: Prevalence OR Period Prevalence OR Point Prevalence OR Cross-Sectional Studies OR Cross-Sectional Analysis OR Disease Frequency Surveys OR Cross-Sectional Survey OR Surveys, Disease Frequency OR Analysis, Cross-Sectional OR Prevalence Studies0#1 AND #20
+
+### Eligibility criteria
+
+The eligibility criteria were based on the CoCoPop strategy15,16 as follows:
+
+Condition (Co): prevalence of pulp stones;Context (Co): worldwide;Population (Pop): adults only.
+
+Only studies reporting the prevalence of pulp stones in adult populations (≥18 years), regardless of the country in which the study was conducted, were included. Pediatric populations were excluded because pulp stone formation is primarily considered an age-related degenerative phenomenon. Thus, including this demographic could artificially skew the overall prevalence estimates.
+
+### Exclusion Criteria
+
+Studies that included pediatric populations (<18 years) and/or evaluated the effects of orthodontic tooth movement on pulp stone prevalence were excluded. Additionally, histological studies, pilot studies, animal studies, systematic reviews (with or without meta-analysis), literature reviews, opinion articles, letters, conference abstracts, case reports, case series, and laboratory studies were excluded.
+
+### Study Selection
+
+Two reviewers were responsible for study selection. Duplicate records were identified and removed. Titles and abstracts for potentially eligible studies were screened. When the title and/or abstract did not provide sufficient information to determine eligibility, the full text was retrieved and assessed.
+
+Studies that met the inclusion criteria underwent full-text review. Both reviewers independently assessed the selected studies, and any disagreements were resolved by a third reviewer, a senior investigator with over 30 years of experience in dental research.
+
+### Data Extraction
+
+The following information was extracted from each study: author(s), year of publication, country of origin, number of participants, age, sex, teeth evaluated, diagnostic methods, presence of systemic diseases, and main findings. Data extraction was performed independently by two reviewers. Any disagreements were resolved by a third and more experienced reviewer. All extracted data were recorded in an Excel spreadsheet.
+
+### Risk of Bias Assessment
+
+The risk of bias of the included studies was assessed using the JBI Critical Appraisal Checklist for Studies Reporting Prevalence Data,17 which consists of nine questions:
+
+Was the sample frame appropriate to address the target population?
+
+Were study participants sampled in an appropriate way?
+
+Was the sample size adequate?
+
+Were the study subjects and the setting described in detail?
+
+Was the data analysis conducted with sufficient coverage of the identified sample?
+
+Were valid methods used for the identification of the condition?
+
+Was the condition measured in a standard, reliable way for all participants?
+
+Was there appropriate statistical analysis?
+
+Was the response rate adequate, and if not, was the low response rate managed appropriately?
+
+Each item was rated as “yes,” “no,” “unclear,” or “not applicable.” The overall risk of bias was determined as follows: each “yes” response received 1 point, while “no,” “unclear,” and “not applicable” responses received 0 points. The total score for each study was then used to classify the risk of bias as follows: 0–3 points indicated high risk, 4–6 points indicated moderate risk, and 7–9 points indicated low risk.
+
+### Statistical analyses
+
+Meta-analyses were conducted to estimate the prevalence of pulp stones. Two models were used to estimate the prevalence at the individual and tooth levels. Prevalence rates were analyzed using the metaprop command in Stata (version 14 for Macintosh). The I2 statistic, which ranges from 0 to 100%, was used to quantify inconsistencies across studies. Random-effects models were applied due to high heterogeneity. Publication bias was assessed using Egger’s test. Sensitivity analyses were performed by stratifying studies according to their risk of bias based on the JBI assessment (high, moderate, and low risk). Subgroup analyses were also performed.
+
+Meta-regression was performed to investigate potential sources of heterogeneity in prevalence estimates at the individual level. Model building began with a full model including all variables considered potentially associated with heterogeneity and pulp stone prevalence. Variables were retained in the final model if they had a p-value < 0.05 or acted as confounders, defined as producing a change greater than 35% in the coefficient of another variable. This was assessed by manually removing and re-entering each variable into the model. The following variables were evaluated during model building: sex, inclusion of older adults, country, systemic diseases, tooth type, and diagnostic method. Due to significant inconsistency and variability in the reporting of these data across the primary literature, the categorizations described as follows were considered the only feasible options.
+
+To evaluate the potential influence of sex, studies were initially categorized according to the proportion of male and female participants. However, several studies failed to report this distribution. Therefore, sex was categorized based on whether a statistically significant difference in pulp stone prevalence between sexes was reported in each primary study. Coding was assigned as follows: 0 = no significant difference between sexes; 1 = higher prevalence in males; 2 = higher prevalence in females. A similar approach was applied for age, as multiple studies did not report the age ranges for their samples. Consequently, studies were dichotomized according to the inclusion of older adults. Specifically, this variable was coded as follows: 0 = no individuals aged ≥ 60 years included; 1 = individuals aged ≥60 years included.
+
+The included studies were conducted across eight countries (Brazil, India, Iran, Jordan, Lithuania, Peru, Saudi Arabia, and Turkey). Saudi Arabia (n=8) and Turkey (n=6) were the most frequently represented countries, collectively accounting for just over 50% of the included studies. To accommodate this distribution while maintaining statistical power, countries were categorized into Saudi Arabia (2), Turkey (1), and others (0), based on the geographic distribution of the final search results.
+
+Systemic diseases were categorized based on cardiovascular and renal status of participants in studies that explicitly evaluated this variable. Since only one study included patients with renal disease, it was grouped into a combined category of renal and cardiovascular diseases. Coding was as follows: 0 = no systemic conditions reported, including systemically healthy individuals; 1 = presence of cardiovascular diseases; 2 = presence of both cardiovascular and renal diseases.
+
+Tooth type was categorized based on the range of teeth evaluated: 0 = not specified; 1 = all teeth; 2 = premolars and molars; 3 = molars only. Lastly, the diagnostic method was categorized, considering cone-beam computed tomography (CBCT) as reference imaging modality. Coding was as follows: 1 = diagnostic methods other than CBCT; 2 = use of CBCT. One study was excluded from meta-regression due to missing information regarding the imaging modality used. Therefore, 23 studies were included in the final model.
+
+Strength of evidence
+
+The strength of evidence of the included studies was assessed using the Grading of Recommendations Assessment, Development, and Evaluation (GRADE) approach. The evaluation was performed using the GRADEpro Guideline Development Tool (GRADEpro GDT; McMaster University, 2015, developed by Evidence Prime, Inc.), available at: https://gdt.gradepro.org.18 The GRADE system considers five domains that may lead to downgrading the quality of evidence: risk of bias, inconsistency, indirectness, imprecision, and other considerations (including publication bias, significant effect, plausible confounding, and dose–response gradient) (GRADE Working Group, 2004).
+
+## Results
+
+### Study Selection
+
+Figure 1 illustrates the flow diagram of the study selection process. Database searches identified 591 potentially relevant studies. After removal of 306 duplicates, 285 studies remained for title and abstract screening. Of these, 235 were excluded, and 50 full-text articles were assessed for eligibility. Twenty-six studies were excluded (reasons for exclusion are listed in Supplementary File). Ultimately, 24 studies5,6,19-40 met the eligibility criteria and were included in the review. No additional studies were identified via manual searches of reference lists.
+
+Figure 1Flow diagram of the systematic search according to PRISMA 2020 guidelines.
+
+### Data Extraction
+
+Table 2 presents a summary of the descriptive data from the included studies. The total number of participants was 10,738, and the combined tooth sample size comprised 94,416 teeth. Participants’ ages ranged from 18 to 93 years. The overall prevalence of pulp stones ranged from 4.6% to 98.3% among patients and from 3.3% to 52.1% among teeth.
+
+Table 2Characteristics of the included studies.Author(s) - year of publication - country of originParticipants sample size (per group/gender)Teeth sample size (per group/gender)Evaluated teethAge (in years)Diagnostic methodsAssociated diseasesMain findings (Individual level)Main findings (Tooth level)Alaajam WH, et al.19 (2021) - Saudi Arabia
+n = 600(F = 300; M = 300)
+n = 9600 (not reported)Pre-molars and molars20-50Panoramic and interproximal radiographsNot evaluated
+Overall prevalence: 14.7% (88/600).Gender was not a predictor (F: 48/300 – 16%, M: 40/300 – 13.3%).Age was a predictive factor: 20–30y (23/199 – 11.6%), 31–40y (43/201 – 21.4%), 41–50y (22/200 – 11%)
+
+Tooth prevalence: 4.6% (437/9600).Higher prevalence in molars (14% - 84/600)
+Alqahtani AS20 (2024) - Saudi Arabia
+n = 228(F = 93; M = 135)
+Not evaluatedPre-molars and molars19-60Cone-beam computed tomographyPeriodontal disease
+Overall prevalence: 17.5% (40/228).Male gender was a significant predictor (F: 13/93 – 5.7%; M: 27/135 – 11.8%).Age was not a predictive factor
+
+Higher prevalence in molars (37/228 – 16.2%)No significant differences in periodontitis patients
+Alsweed A, et al.5 (2019) - Saudi Arabia
+n = 2013(F = 801; M = 1212)
+Not evaluatedPre-molars and molars18-77Panoramic radiographAtherosclerosis
+Overall prevalence: 4.6% (93/2013).Gender was not a predictor (F: 32/801 – 4%; M: 61/1212 – 5%).Age was a predictor: 18–25y (49/712 – 6.9%), 26–40y (28/624 – 4.5%), 41–54y (11/473 – 2.3%), ≥55y (5/204 – 2.5%).No significant differences between atherosclerosis and pulp stones
+
+-
+Bains SK, et al.21 (2014) - India
+n = 500(F = 243; M = 257)
+n = 5333 (not reported)Molars18-67Interproximal radiographDental carious lesions, restored teeth; periodontal disease, atherosclerosis, cholelithiasis, kidney stones
+Overall prevalence: 41.8% (209/500).Female gender was a significant predictor (F = 111/243 – 45.7%; M = 98/257 – 38.1%).Age was not a predictive factor.Pulp stones prevalence and systemic diseases were not significant.
+
+Tooth prevalence: 9.09% (485/5333).Higher prevalence in periodontal patients (16.41%)
+Calero-Hinostroza GC, et al.22 (2021) - Peru
+n = 67(F = 36; M = 31)
+n = 1263 (not reported)All teeth18+Cone-beam computed tomographyDental carious lesion and teeth restoration
+Overall prevalence: 82.08% (55/67).Female gender was a significant predictor (F = 18.4%; M = 12.4%).Age was a significant predictor: 18–28y (63/253 – 5%), 29–38y (64/234 – 5.1%), 39–48y (127/354 – 10.1%), 49–58y (77/229 – 6.1%), ≥59y (58/193 – 4.6%).
+
+Tooth prevalence: 30.8% (389/1263).Highest prevalence in maxillary first molars (10.7%).Higher prevalence in teeth with carious lesion (11%).
+Silva EJ, et al.23 (2016) - Brazil
+n = 382(F = 222; M = 160)
+n = 2833 (not reported)All teeth (except third molars)19-75Cone-beam computed tomographyTeeth restoration
+Overall prevalence: 31.9% (122/382).Gender was not a predictive factor (F = 32.5%; M = 31.2%)
+
+Tooth prevalence: 9.5% (270/2833).Highest prevalence in maxillary molars (29.1%).Restored teeth showed higher prevalence (13%) than sound (6.4%) teeth.
+Tarim Ertas E, et al.24 (2014) - Turkey
+n = 232(Study group: 116; Control group: 116)(F = 106; M = 126)
+n = 2795 (F = 1341; M = 1454)Pre-molars and molars (except third molars)20-74Interproximal radiographKidney stones
+Overall prevalence per condition: kidney stone group (72.4% - 84/116), control group (74.1% - 86/116).Female gender was a significant predictor (kidney stone group: F=83.3%, M=67.5%; control control: F=77.1%, M=69.6%).Age was not a predictive factor.
+
+Tooth prevalence: 20.9% (585/2795).Highest prevalence in first (45% and second (34%) molars.
+Ezoddini-Ardakani F, et al.25 (2010) - Iran
+n = 61(Study group: n = 38; Control group: n = 23)(F = 29; M = 32)
+Not evaluatedNot specified20-55Panoramic radiographAtherosclerosis
+Overall prevalence per condition: atherosclerotic group 82% (31/38), control group 48% (11/23).Female gender was a predictor in the atherosclerotic group (15/29 – 51.7%).Age ≥40 years (23/33 – 69.7%) in the atherosclerotic group was a predictive factor.
+
+-
+Gulsahi A, Cebeci AI, Ozden S26 (2009) - Turkey
+n = 519(F = 313; M = 206)
+n = 13474 (F = 8028; M = 5446)All teeth18-54Periapical radiographDental carious lesions, teeth restorations, cardiovascular diseases, autoimmune diseases and collagen diseases
+Overall prevalence: 12% (60/519).Gender was not significant (F=37%, M=63%).Age was a significant predictor: 18y (1.47%), 19–29y (12.38%), 30–39y (13.38%), >40y (18.54%).No differences with systemic diseases.
+
+Tooth prevalence: 5% (627/13,474).No significant differences with caries or restorations.Highest prevalence in molars.
+al-Hadi Hamasha A, Darwazeh A27 (1998) - Jordania
+n = 814(F = 332; M = 482)
+n = 4573 (not reported)All teeth18-69Interproximal radiographNot evaluated
+Overall prevalence: 51.4% (418/814).Gender was not significant (F=40%, M=60%).Age was not a predictive factor.
+
+Tooth prevalence: 22.4% (1028/4573).Highest prevalence in first molars (42%).No differences between maxilla and mandible.
+Ivanauskaité D, et al.28 (2021) - Lithuania
+n = 531 (for analysis of overall pulp stone prevalence);n = 517 (for analysis of pulp stone prevalence by gender)*(F = 285; M = 232)n = 494 (for analysis of pulp stone prevalence by age)*
+n = 2384 (not reported)Molars18-93Periapical and interproximal radiographsNot evaluated
+Overall prevalence: 58.75% (312/531).Gender was not significant (F=57.9%, M=59.5%).Age was a significant predictor: 18–27y (49.6%), 28–37y (68.3%), >38y (71%).
+
+Tooth prevalence: 34.9% (832/2384).Highest prevalence in first molars (46.53%) and maxillary (42%) teeth.
+Kaabi HH, et al.6 (2023) - Saudi Arabia
+n = 300(F = 178; M = 122)
+n = 3858 (not reported)All teeth (except third molars)18+Cone-beam computed tomographyDental carious lesion and teeth restoration
+Overall prevalence: 98.3% (295/300).Male gender was a significant predictor.Age was not a predictive factor.
+
+Tooth prevalence: 52.1% (2009/3858).Higher prevalence in first molars and maxillary teeth.Highest prevalence in carious/restored teeth.
+Sönmez Kaplan S, Kaplan T, Sezgin GP29 (2021) - Turkey
+n = 1207(F = 645; M = 562)
+Not evaluatedNot specified18+Panoramic radiographAtherosclerosis and idiophatic osteoclerosis
+Overall prevalence: 23.8% (287/1207).Female gender was a significant predictor (F: 28.5%, M: 18.3%).Age was a significant predictor: 18–29y (15.8%), 30–39y (31.2%), 40–49y (25.2%), 50–59y (25.2%), ≥60y (17.3%).No significant differences between pulp stones and atherosclerosis or idiopathic osteosclerosis.
+
+-
+Kenawi LM, et al.30 (2024) - Saudi Arabia
+n = 390(F = 192; M = 198)
+n = 10326 (F = 5244; M = 5082)All teeth18+Cone-beam computed tomographyDental carious lesion and teeth restoration, periodontal diseases, cardiovascular diseases, renal diseases and diabetes mellitus
+Overall prevalence: 78.97% (308/390).Prevalence per condition: control group (84.61%), cardiovascular group (76.19%), renal group (62.5%), diabetes group (64.29%).Gender was not significant (F=78.65%, M=79.19%).Age was significant 18–30y (71.78%), 31–40y (82.14%), 41–50y (87.69%), ≥51y (84%)
+
+Tooth prevalence:15.92% (1644/10326).Tooth type was a significant predictor: first molars (46.59%), second molars (34.18%), third molars (19.79%), second (7.56%) and first premolars (6.56%), canine (4.75%), lateral (2.12%), central incisors (1.54%).No differences between maxilla and mandible.Higher prevalence in carious (20.47%) and restored teeth (31.82%).
+Mahajan B, et al.31 (2023) - India
+n = 100(F = 34; M = 66)
+Not evaluatedNot specified20-50Not specifiedAtherosclerosis and kidney stones
+Overall prevalence: 41% (41/100).Prevalence per condition: atherosclerotic group (4%), kidney stone group (2%).Female gender was a significant predictor (F=48.4%; M=37.9%).
+
+-
+Mirah MA, et al.32 (2023) - Saudi Arabia
+n = 500(F = 250; M = 250)
+n = 3009 (F = 1469; M = 1540)All teeth18+Cone-beam computed tomographyDental carious lesion, teeth restoration and periodontal disease
+Overall prevalence: 26% (130/500).Gender was not significant (F=26.8%, M=25.2%).Age was a significant predictor: 18–24y (16.09%), 25–34y (29.17%), 35–44y (27.87%), 45–54y (34.52%), 55–64y (22.41%), and ≥65y (17.24%)
+
+Tooth prevalence: 9.23% (278/3009; F=11.71%, M=8.75%).Higher prevalence in molars (85.6%), and maxillary teeth (66.9%).
+Maranhão de Moura AA, Paiva JG33 - (1987) - Brazil
+n = 50(Atherosclerosis group = 25; Control group = 25)(Males only)
+Not evaluatedNot specified40-60Periapical radiographAtherosclerosis
+Overall prevalence per condition:Atherosclerotic group 92% (23/25), control group 40% (10/25)
+
+-
+Patil SR, et al.34 (2018) - Saudi Arabia
+n = 428(F = 236; M = 192)
+n = 2982All teeth18+Cone-beam computed tomographyDental carious lesion, teeth restoration, attrition and periodontal disease
+Overall prevalence: 50.93% (218/428).Male gender was a significant predictor (M: 58.9%; F: 41.15%).Age was a significant predictor: 19–28y (38.98%), 29–38y (47.22%), 39–48y (52.47%), 49–58y (62.92%), ≥59y (43.48%).
+
+Tooth prevalence: 13.35% (398/2982).No differences between maxilla-mandible teeth.Sound teeth had lower prevalence (3.25%) than carious (22.46%), restored (20.51%), attrition (26.29%), and periodontally affected teeth (17.34%).
+Ravanshad S, Khayat S, Freidonpour N35 (2015) - Iran
+n = 652(F = 450; M = 202)
+n = 8244Pre-molars and molars (except third molars)18-70Periapical and interproximal radiographsDental carious lesion and teeth restoration
+Overall prevalence: 46.9% (306/652).Female gender was a significant predictor (F: 51%, M: 37.6%)
+
+Tooth prevalence: 11.25% (928/8244).Higher prevalence in first molars and maxillary teeth.No differences between dental status and pulp stones
+Sezgin GP, Sönmez Kaplan S, Kaplan T36 (2021) - Turkey
+n = 637(F = 362; M = 310)
+n = 11494All teeth18-75Cone-beam computed tomographyTeeth restoration
+Overall prevalence: 24.2% (163/637).Female gender was a significant predictor (F: 28.9%; M: 18.7%).Age was a significant predictor: 18–29y (18.5%), 30–39y (31.1%), 40–49y (24.2%), 50–59y (24.3%), ≥60y (17.3%).
+
+Tooth prevalence: 3.3% (379/11494).Higher prevalence in molars (92.1%) and in maxilla (69.4%).Medium-depth restorations had higher prevalence (46.8%) than shallow (26.6%) and deep restorations (26.6%).
+Srivastava KC, et al.37 (2020) - Saudi Arabia
+n = 229(Cardiovascular group = 73; Diabetes group = 76; Control group = 80)(F = 110; M = 119)
+n = 4807 (Cardiovascular group = 1585; Diabetes group = 1564; Control group = 1658)All teeth20+Cone-beam computed tomographyCardiovascular diseases and diabetes mellitus
+Overall prevalence: 22.27% (51/229).Prevalence per condition: cardiovascular group 32.87% (24/73), diabetes group 23.68% (18/76), control group 11.25% (9/80).Gender was not significant.Patients >50y had higher prevalence.
+
+Tooth prevalence: 9.75% (469/4807).Prevalence per condition: cardiovascular group (16.65%), diabetes group (9.01%), control group (3.86%).First molars and maxilla showed significantly more pulp stones.
+Tassoker M, Magat G, Sener S38 (2018) - Turkey
+n = 202(F = 127; M = 75)
+n = 5656All teeth (except third molars)18+Cone-beam computed tomography and panoramic radiographsDental carious lesion and teeth restoration
+Overall prevalence: 52% (105/202).Gender was not significant (F=54.3%; M=48%).
+
+Tooth prevalence: 7.7% (434/5656).Restored teeth (73.5%) and carious lesions (62.1%) had significantly higher prevalence.
+Yeluri G, Kumar CA, Raghav N39 (2015) - India
+n = 50(F = 20; M = 30)
+n = 461Pre-molars and molars30-60Panoramic radiographAtherosclerosis and kidney stones
+Overall prevalence: 88.28% (44/50).86% (43/50) had atherosclerosis, renal calcifications, and pulp stones.
+
+Tooth prevalence: 88.28% (407/461)
+Gunen Yilmaz S, et al.40 (2019) - Turkey
+n = 60(Atherosclerotic = 30; Control = 30)(F = 28; M = 32)
+n = 1324Not specified22-78Panoramic radiographAtherosclerosis
+Overall prevalence: 30% (18/60).Gender was not significant (F=28.5%, M=31.2%).No differences between atherosclerotic (33.3%) and control (26.6%) groups.
+
+Tooth prevalence: 17.9% (237/1324).No differences between or maxilla and mandible.
+* Participants excluded from the analysis due to missing information on gender or age.
+
+Nine studies6,20,22,23,30,32,34,36,37 used CBCT as the diagnostic method. One study38 employed both CBCT and panoramic radiographs, while the remaining studies utilized panoramic, interproximal, and/or periapical radiographs. Only one study31 did not specify the diagnostic method used for pulp stone evaluation.
+
+Regarding associated diseases, nine studies5,24,25,29,31,33,37,39,40 investigated possible associations between systemic diseases and pulp stones; nine studies6,20,22,23,32,34-36,38 investigated possible associations between oral alterations and pulp stones; three studies21,26,30 examined both systemic and oral alterations in relation to pulp stones; and three studies19,27,28 did not report evaluating any such associations.
+
+### Risk of Bias
+
+Table 3 presents the results of the risk of bias analysis. Four studies28,31,33,39 were categorized as having a high risk of bias. Fifteen studies5,6,20-25
+29,32,34,35,37,38,40 were assessed as having a moderate risk of bias. Finally, five studies19,26,27,30,36 were classified as having a low risk of bias.
+
+Table 3JBI Critical Appraisal Checklist for Studies Reporting Prevalence Data.Author(s)Q1Q2Q3Q4Q5Q6Q7Q8Q9TotalAlaajam WH, et al.19 (2021)YYYYYNNYY7Alqahtani AS20 (2024)YNNYNYYNY5Alsweed A, et al.5 (2019)YUNYUNYNY4Bains SK, et al.21 (2014)YUNYYYYNY6Calero-Hinostroza GC, et al.22 (2021YUYNYNYYY6Silva EJ, et al.23 (2016)UUNYNYYUY4Tarim Ertas E, et al.24 (2014)YUNNNYYNY4Ezoddini-Ardakani F, et al.25 (2010YUNYUNYUY4Gulsahi A, Cebeci AI, Ozden S26 (2009)YYNYYYYUY7al-Hadi Hamasha A, Darwazeh A27 (1998)YYNYYYYUY7Ivanauskaité D, et al.28 (2021)YNNNNYUUY3Kaabi HH, et al.6 (2023)YUNNUYYUY4Sönmez Kaplan S, Kaplan T, Sezgin GP29 (2021)YUNYYNYUY5Kenawi LM, et al.30 (2024)YYYYYYYYY9Mahajan B, et al.31 (2023)YUNNYUUNY3Mirah MA, et al.32 (2023)YUNYYYYUY6Maranhão de Moura AA, Paiva JG33 (1987)YUNNUYUUN2Patil SR, et al.34 (2018)YUUYYYYUY6Ravanshad S, Khayat S, Freidonpour N35 (2015)YYNYNYNUY5Sezgin GP, Sönmez Kaplan S, Kaplan T36 (2021)YYNYYYYYY8Srivastava KC, et al.37 ( 2020)YUNNYYYUY5Tassoker M, Magat G, Sener S38 (2018)YYNYYNNUY5Yeluri G, Kumar CA, Raghav N39 ( 2015)YUNNNNYUY3Gunen Yilmaz S, et al.40 ( 2019) - TurkeyYUNNYNYUY4
+
+### Meta-analysis
+
+A total of 24 studies with 10,738 individuals were included in the meta-analysis of individual-level prevalence of pulp stones (Figure 2). The pooled prevalence of pulp stones was 46% at the individual level with high heterogeneity observed. At the tooth level (Figure 3), 18 studies comprising 94,416 teeth were included. The pooled prevalence at the tooth level was 20%, also with high heterogeneity. Egger’s test for publication bias at both the individual and tooth levels showed no clear evidence of publication bias (p>0.05).
+
+Figure 2Forest-plot of pulp stone prevalence at the individual level.
+
+Figure 3Forest-plot of pulp stone prevalence at the tooth level.
+
+Sensitivity analysis was performed according to the risk of bias of the included studies (Figure 4A–B). The prevalence estimated from high-risk studies was 63%, whereas that from low-risk studies was 36%. Both estimates showed high heterogeneity, and no statistically significant difference was observed between groups (p=0.15), likely due to the small number of studies in each category (Figure 4A). When high-risk studies were excluded, the pooled prevalence of pulp stones was 43%, with persistent high heterogeneity (Figure 4B), indicating that risk of bias did not explain the observed heterogeneity.
+
+Figure 4Sensitivity analysis according to risk of bias of the included studies. (A) Comparison of pooled prevalence estimates between high-risk and low-risk studies. (B) Pooled prevalence after exclusion of high-risk studies.
+
+### Subgroup meta-analyses
+
+Figures 5–10 show forest plots according to categories of variables explored as potential sources of heterogeneity and possible factors associated with the occurrence of pulp stones. Small, non-significant differences in individual-level pulp stone prevalence were observed across categories of sex (p=0.477; Figure 5), inclusion of older adults in the study sample (p=0.177; Figure 6), tooth type (p=0.784; Figure 7), and diagnostic method (p=0.765; Figure 8).
+
+Figure 5Forest plot of subgroup analysis by sex, showing pooled prevalence of pulp stones at the individual level.
+
+Figure 10Forest plot of subgroup analysis by country, showing pooled prevalence of pulp stones across geographic categories.
+
+Figure 6Forest plot of subgroup analysis by inclusion of older adults in the study sample, showing pooled prevalence of pulp stones at the individual level.
+
+Figure 7Forest plot of subgroup analysis by tooth type, showing pooled prevalence of pulp stones at the individual level.
+
+Figure 8Forest plot of subgroup analysis by diagnostic method (CBCT versus other imaging modalities), showing pooled prevalence of pulp stones at the individual level.
+
+Larger and statistically significant differences were observed for systemic conditions and country. The prevalence of pulp stones was 46% in studies including systemically healthy individuals, compared with 31% in studies including individuals with cardiovascular diseases and 65% in those including individuals with both cardiovascular and renal diseases (p=0.007; Figure 9). Prevalence was also significantly higher in countries other than Turkey and Saudi Arabia (p=0.046; Figure 10).
+
+Figure 9Forest plot of subgroup analysis by systemic conditions, showing pooled prevalence of pulp stones across categories of cardiovascular and renal disease status.
+
+### Meta-regression
+
+Meta-regression models are presented in Table 4. Coefficients represent differences in prevalence relative to the reference category. The final model explained 26% of the observed variance in prevalence (R2 = 26.0) and retained systemic diseases and tooth type as significant variables. Studies including individuals with cardiovascular diseases showed a 34% lower prevalence than studies including systemically healthy individuals. In contrast, studies including individuals with both cardiovascular and renal diseases showed a 31% higher prevalence than those including systemic healthy individuals. Regarding tooth type, studies evaluating premolars and molars showed lower prevalence than studies that did not specify tooth types.
+
+Table 4Meta-regression models of pulp stone prevalence.VariableCoefficient (SE)pCoefficient (SE)p Individual level Individual level Full modelFinal modelAdjusted R2=17.2Adjusted R2=26.0Older adults0.04 (-0.37 – 0.38)0.98  Country    Others than Saudi Arabia/Turkey0.18 (-0.12 – 0.48)0.22Systemic diseases    Cardiovascular diseases-0.21 (-0.61 – 0.19)0.27-0.33 (-0.65 – 0.02)0.04Cardiovascular and renal disease0.31 (-0.08 – 0.70)0.110.31 (0.01 – 0.61)0.04Tooth    All teeth-0.07 (-0.59 – 0.46)0.78-0.29 (-0.67 – 0.10)0.13Premolars and molars-0.30 (-0.78 – 0.18)0.19-0.44 (-0.85 - -0.02)0.03Molars only-0.36 (-0.98 – 0.25)0.23-0.45 (-0.98 – 0.08)0.09Sex    Higher prevalence in males0.24 (-0.11 – 0.59)0.17Higher prevalence in females0.05 (-0.24 – 0.35)0.70Diagnostic method    With tomography-0.05 (-0.48 – 0.37)0.78
+
+### Strength of evidence
+
+The results of the GRADE assessment are summarized in Table 5. The studies were rated as having very serious risk of bias, inconsistency, and imprecision; no serious concerns regarding indirectness; and were not upgraded in the “other considerations” domain. Consequently, the overall certainty of the evidence was very low.
+
+Table 5Certainty of evidence from the included studies according to the GRADE approach for non-randomized studies (cross-sectional studies).Certainty assessmentNumber of studiesRisk of biasInconsistencyIndirectnessImprecisionOther considerationsOverall certainty of evidence24 studiesVery serious aVery seriousbNot seriousVery seriouscNone⨁◯◯◯VERY LOWa. Several studies exhibited a moderate or high risk of bias. b. Variations in population characteristics, interventions, and outcomes were identified. c. A high heterogeneity was observed.
+
+## Discussion
+
+This systematic review synthesized data from 24 studies involving 10,738 participants and 94,416 teeth to evaluate the global prevalence of pulp stones and associated factors. We found an overall prevalence of 46% at the individual level and 20% at the tooth level. The included studies demonstrated substantial variability in prevalence estimates, ranging from 4.6% to 98.3% at the individual level and from 3.3% to 52.1% at the tooth level. Meta-regression was performed to investigate potential variables contributing to this high heterogeneity. Two variables showed statistically significant differences and partially explained the pooled results, suggesting a possible association with a higher pulp stone prevalence.
+
+Meta-regression indicated that studies including individuals with cardiovascular diseases reported a lower prevalence than studies involving systemically healthy participants, whereas studies including individuals with both cardiovascular and renal diseases reported a higher prevalence. Previous systematic reviews have reported a positive association between cardiovascular diseases and pulp stones.8-10 Despite this strong association, our study found a lower prevalence among individuals with cardiovascular diseases than among systemically healthy individuals. This finding likely reflects our inability to retrieve separate participant-level data for individuals with cardiovascular diseases from studies that included participants with both cardiovascular and renal conditions. Clinicians should remain aware of this association, as the prevalence of pulp stones in this population may be higher than our estimates suggest. Future analyses should further clarify this relationship. A plausible explanation for the greater prevalence in individuals with both cardiovascular and renal diseases is that both conditions are associated with systemic calcification processes and metabolic disturbances that may predispose individuals to ectopic mineralization, including within the dental pulp, and may exert a synergistic effect, increasing the likelihood of pulp stones formation beyond that expected from either condition alone. Chronic kidney disease, in particular, has been strongly linked to vascular and soft tissue calcifications due to altered calcium–phosphate metabolism and secondary hyperparathyroidism, which may contribute to a higher tendency for pulp stone formation when combined with vascular changes observed in cardiovascular diseases.41 It is important to emphasize that this analysis estimates prevalence in these populations rather than establishing causal or associative relationships. Nevertheless, this finding suggests a potential relationship between pulp stones and systemic health status, underscoring the need for further investigation into their clinical relevance.
+
+Variation was also observed in tooth-related factors. Meta-regression showed that studies evaluating premolars and molars showed lower prevalence than those including all types of teeth. It is important to note that studies assessing all teeth also included premolars and molars and generally had larger sample sizes than studies restricted to specific tooth groups. These larger samples may have influenced overall prevalence estimates and diluted the specific effect of tooth type. Premolars and molars are known to be more susceptible to functional stresses, such as bruxism and occlusal overload, as well as conditions associated with premature oral aging, all of which may increase pulp stone formation in these teeth.42 Therefore, their inclusion within broader samples may explain why studies evaluating premolars and molars separately did not show a higher prevalence. This finding underscores the need for future studies to stratify results according to tooth type.
+
+Sex and age distributions were assessed across the included studies, but meta-regression did not identify them as significant predictors. Despite this lack of significance, some limitations must be highlighted. Biologically, sex-specific hormonal fluctuations across different life stages may contribute to dynamic alterations in the dental pulp microenvironment43 and could favor dystrophic calcification. However, the exact number of individuals per sex or age group could not be determined from the included studies. Furthermore, age was categorized broadly based on the presence or absence of older adults (≥60 years). Therefore, these findings should be interpreted only as indicating no significant difference in overall prevalence with the inclusion of older populations. Identifying specific age ranges associated with a greater prevalence of pulp stones remains challenging, largely due to substantial heterogeneity and lack of standardization in age-group stratification across the included studies.
+
+Nine studies used CBCT6,20,22,23,30,32,34,36,37, one used both CBCT and panoramic radiographs38, while the remaining studies relied on panoramic, interproximal, or periapical radiographs. Although CBCT is generally considered a more accurate imaging modality for several diagnostic applications,44 our meta-regression did not demonstrate significant differences in prevalence estimates between CBCT and conventional radiographic techniques. This diagnostic equivalence likely stems from the inherent radiological characteristics of pulp stones, which present as distinct radiopaque calcifications that contrast sharply with the radiolucent background of the pulp space, rendering them readily detectable even on 2D images. However, it is important to emphasize that several technical aspects, such as overall CBCT image quality, may have influenced this finding. Specific parameters that determine CBCT accuracy,45 such as field of view, voxel size, and artifacts, were not evaluated in this systematic review.
+
+The included studies represented populations from eight countries, with Saudi Arabia and Turkey accounting for more than half of the available evidence.5,6,19
+20,24,26,29,30
+32,34,36-38,40 Prevalence was higher in countries other than Turkey and Saudi Arabia. The country variable likely reflects methodological and sampling differences across studies rather than a true geographic effect. Turkey and Saudi Arabia accounted for more than half of the included studies, which may have produced more stable pooled estimates, whereas the “other countries” category grouped a smaller number of heterogeneous studies with diverse populations, diagnostic protocols, and sampling strategies. Differences in imaging modality, participant selection, age distribution, systemic health status, and tooth types evaluated may also have contributed to this variation. Therefore, these results do not support a causal relationship between geographic location and pulp stone prevalence but instead highlight the need for more standardized epidemiological studies across diverse populations.
+
+The risk of bias assessment showed that most studies were classified as presenting a moderate risk of bias, while four studies had a high risk4,31,32,39 and five a low risk of bias.19,26
+27,30,36 Mainly due to these limitations and the high heterogeneity, the GRADE assessment demonstrated that the certainty of evidence was very low.
+
+Despite providing a comprehensive synthesis of the global prevalence of pulp stones, this systematic review has limitations that must be acknowledged. First, the included literature exhibited substantial heterogeneity and methodological inconsistencies, which hinder the ability to draw definitive conclusions. Geographic representation was also uneven, with more than half of the analyzed evidence originating from populations in just two countries. In this review, only two systemic conditions (cardiovascular and renal diseases) could be evaluated in depth. However, emerging evidence suggests that other systemic conditions, such as diabetes, may also be associated with pulp stones. Further primary studies are necessary to rigorously investigate these potential associations. Moreover, variability in the inclusion criteria and sample sources across the primary literature was remarkably high. Consequently, we were unable to categorize these variables or quantitatively estimate their impact on prevalence within the meta-regression. While the total number of studies and individuals included in the overall meta-analysis was high, the study-level sample size for meta-regression may have been insufficient to reliably detect statistically significant associations, as reflected by several borderline p-values. Furthermore, Egger’s test applied for publication bias must be interpreted cautiously, given its known limitations. Finally, because the quantitative analysis was strictly limited to cross-sectional prevalence data, it is not possible to establish true causal relationships between pulp stone occurrence and systemic health conditions. This highlights the need for more rigorously designed studies to strengthen the evidence base regarding the prevalence and implications of pulp stones. Therefore, future investigations should prioritize standardized diagnostic criteria, stratification by tooth type and demographic factors, and inclusion of diverse populations to clarify the clinical significance of pulp stones and their potential role as indicators of systemic health.
+
+In conclusion, this systematic review provides the most comprehensive synthesis to date of the global prevalence of pulp stones, showing that nearly half of individuals and approximately one-fifth of teeth included in the analysis present at least one pulp stone. Despite these high rates, substantial heterogeneity was observed across studies, partially influenced by systemic conditions and tooth-related factors. While the findings suggest potential links between pulp stone occurrence and systemic health, particularly in populations with cardiovascular and renal diseases, our analysis was limited to prevalence data and cannot establish causal associations. Nevertheless, clinicians should be aware of the potential implications of pulp stones as potential indicators of systemic conditions and should consider this in treatment planning and in the assessment of patients from high-risk populations.
+
+## Conclusion
+
+Overall prevalence of pulp stones was 46% at the individual-level and 20% at the tooth level. Despite the very low certainty of evidence, prevalence varied substantially across populations, tooth types, and diagnostic methods, and was influenced by systemic conditions such as cardiovascular and renal diseases.
+
+## Supplementary File
