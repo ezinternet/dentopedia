@@ -1384,3 +1384,6 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-11-30 | canullo-2022-hybrid-funnel-technique-a-novel | qmd-unavailable | cloud container, grep fallback for wikilinks |
 | 2026-11-30 | monje-2019-relationship-between-primary-mechanical-and | qmd-unavailable | cloud container, grep fallback for wikilinks |
 | 2026-12-03 | dental-mirror-2026-front-vs-rear-surface-reference-summary | no-doi | user-compiled 3-source summary PDF (Dental Update technique tip + Hahnenkratt/Strauss manufacturer page + Isozaki 2024 IJMD abstract); no DOI for the document itself |
+| 2026-12-05 | batch-2026-12-05-dentin | qmd-unavailable | Cloud container has no qmd; wikilink targets verified via ls of wiki/endodontics/{vpt,anatomy} and overviews instead of qmd query |
+| 2026-12-05 | batch-2026-12-05-dentin | step-skipped | ingest-one.py --finish hardcodes 'git push origin main'; session may only push claude/sharp-hopper-yuduc1 — PHASE 2 done manually (lint, per-file commit, gen-category-landing --only, index.md, push to session branch) |
+| 2026-12-05 | couve-2013-odontoblast-activity-autophagy-aging | abstract-only | PubMed abstract only; no PMC record, paywalled |

@@ -1,0 +1,14 @@
+ABSTRACT-ONLY — full text not retrieved (no PMC record; paywalled).
+Source: PubMed PMID 22889347
+
+Title: Tertiary dentinogenesis with calcium hydroxide: a review of proposed mechanisms.
+Authors: Sangwan P, Sangwan A, Duhan J, Rohilla A
+Journal: International endodontic journal (Int Endod J)
+Date: {'year': '2013', 'month': 'Jan'}
+Citation: vol 46, issue 1, pp 3-19
+DOI: 10.1111/j.1365-2591.2012.02101.x
+Publication types: Journal Article, Review
+MeSH: Calcium Hydroxide, Dental Pulp, Dentin, Secondary, Extracellular Matrix Proteins, Humans, Odontoblasts, Pulp Capping and Pulpectomy Agents
+
+Abstract:
+Calcium hydroxide has been used extensively in dentistry for a century. Despite its widespread use as a pulp-capping agent, its mechanisms of action still remain ambiguous. Understanding its modes of action will lead to a broader understanding of the mechanisms associated with induced dentinogenesis and help in optimizing the currently available agents to target specific regenerative processes to obtain the best possible clinical outcomes. A literature search relating to mechanisms of dentinogenesis of calcium hydroxide up to December 2011 was carried out using pubmed and MEDLINE database searches as well as manual searching of cross-references from identified studies. Resulting suggestions regarding dentinogenic mechanisms of calcium hydroxide range from direct irritating action of the material to induction of release of biologically active molecules. The purpose of this article is to discuss various mechanisms through which calcium hydroxide may induce tertiary dentinogenesis in the light of observations made in included studies.
