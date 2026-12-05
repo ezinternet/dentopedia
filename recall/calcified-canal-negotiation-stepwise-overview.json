@@ -1,0 +1,49 @@
+{
+  "overview": "calcified-canal-negotiation-stepwise-overview",
+  "date": "2026-12-05",
+  "title": "석회화 근관 탐색 단계별 전략 — 리콜",
+  "source_wiki": [
+    "wiki/overviews/calcified-canal-negotiation-stepwise-overview.md"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "q": "외상 후 근관 폐쇄(PCO)가 있고 감각검사에 반응이 없지만 무증상·근단병소가 없는 전치의 처치는?",
+      "opts": [
+        "감각검사 무반응이므로 즉시 근관치료",
+        "근관이 더 막히기 전에 예방적 근관치료",
+        "방사선 경과관찰(변색 시 외부 미백 고려) — 석회화 자체는 적응증이 아니고 감각검사는 PCO에서 신뢰 불가",
+        "발치 후 임플란트"
+      ],
+      "ans": 2,
+      "rat": "석회화만으로는 근관치료 적응증이 아니며 치수·근단 병변 징후가 있을 때만 치료(Connert 2025, Vinagre 2021). PCO 치아 중 근단병소 동반 괴사는 7–27%(McCabe 2012), 전향연구 1–16%; 감각검사는 PCO에서 신뢰 불가. Bastos 2018은 예방적 근관치료를 무용으로 본다.",
+      "cite": "overviews/calcified-canal-negotiation-stepwise-overview"
+    },
+    {
+      "id": "q2",
+      "q": "133치 연구에서 정적 가이드와 전문의 프리핸드 접근의 결과는?",
+      "opts": [
+        "차이 없음",
+        "가이드 59/60 탐색·천공 0 vs 프리핸드 59/73 탐색·미탐색 7·천공 7",
+        "프리핸드가 탐색률·천공 모두 우수",
+        "가이드가 천공이 더 많음"
+      ],
+      "ans": 1,
+      "rat": "Connert 2025가 소개한 단일군 전향연구(matched-pair 대조, 133치): 가이드 59/60·천공 0, 전문의 프리핸드 59/73(7 미탐색, 7 천공). 한계 — 곧은 구간만, 구치부 수직공간, 응급 불가, CBCT 피폭·비용. RCT는 아니다.",
+      "cite": "overviews/calcified-canal-negotiation-stepwise-overview"
+    },
+    {
+      "id": "q3",
+      "q": "프리핸드로 시작할지, 처음부터 가이드를 계획할지 가르는 핵심 변수는?",
+      "opts": [
+        "환자 나이",
+        "석회화 위치 — 치관 1/3은 프리핸드 성공 최대 88%, 근첨 1/3은 49%로 하락 → 근첨부 석회화·곧은 근관이면 가이드 계획",
+        "치아 변색 정도",
+        "사용하는 NiTi 브랜드"
+      ],
+      "ans": 1,
+      "rat": "Connert 2025 인용: 치관 1/3 석회화 성공 최대 88%, 근첨 1/3 49%. 통상법(현미경+초음파+킬레이션)으로 약 90%가 근첨 1/3까지 탐색(Chaniotis 2024 인용) — 치관·중간 1/3은 프리핸드, 근첨 1/3·곧은 전치는 정적 가이드가 합리적. BRAT은 결과 데이터 없는 제안 단계.",
+      "cite": "overviews/calcified-canal-negotiation-stepwise-overview"
+    }
+  ]
+}
