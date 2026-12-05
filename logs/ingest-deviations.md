@@ -1400,3 +1400,4 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-12-05 | batch-2026-12-05-pco | step-skipped | ingest-one.py --finish pushes origin main; PHASE 2 done manually on session branch |
 | 2026-12-05 | bastos-2018-pulp-canal-obliteration-after-trauma-review | abstract-only | no PMC record, paywalled; built from abstract |
 | 2026-12-05 | vera-2023-pulp-canal-obliteration-periapical-pathology-cbct | abstract-only | PubMed abstract only; no PMC record, paywalled |
+| 2026-12-05 | mccabe-2012-pulp-canal-obliteration-diagnosis-treatment-challenge | abstract-only | PubMed abstract only (no PMC, paywalled); built from abstract |
