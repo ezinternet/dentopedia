@@ -2,7 +2,7 @@
 title: "근관치료·해부 — anatomy"
 authors: navigation
 year: 2026
-date: 2026-08-11
+date: 2026-12-05
 doi: N/A
 source: navigation
 category: endodontics/anatomy
@@ -15,20 +15,20 @@ tags: [navigation, category-index, anatomy]
 > [!summary] 한국어 핵심요약
 > - **분야**: 근관치료·해부
 > - **범위**: Canal morphology, access cavity, MB2, CBCT-guided access
-> - **수록 논문**: 44편
+> - **수록 논문**: 50편
 
 ## Three-line Summary
 
 **Scope**: Canal morphology, access cavity, MB2, CBCT-guided access
-**Indexed papers**: 44 papers in `wiki/endodontics/anatomy/`.
+**Indexed papers**: 50 papers in `wiki/endodontics/anatomy/`.
 
 ## 세줄요약
 
 **분야**: 근관치료·해부
-**수록 논문**: 44편
+**수록 논문**: 50편
 **하위 카테고리**: 없음
 
-## Papers in this Category (44)
+## Papers in this Category (50)
 
 | Paper |
 |---|
@@ -37,6 +37,7 @@ tags: [navigation, category-index, anatomy]
 | [[alnowailaty-2022-mb2-prevalence-saudi-cbct|The Prevalence and Location of the Second Mesiobuccal Canals in Maxillary First and Second Molars Assessed by Cone-Beam Computed Tomography]] |
 | [[armenta-2024-cshaped-canal-radix-mandibular-molars-mexican-cbct|Prevalence and Classification of C-Shaped Canal and Radix in Mandibular Molars Using Cone-Beam Computed Tomography on Mexican Population]] |
 | [[aung-2022-three-rooted-mandibular-first-molars-prevalence-ma|Three-Rooted Permanent Mandibular First Molars: A Meta-Analysis of Prevalence]] |
+| [[bai-2026-accessory-canal-distribution-root-end-resection-sr-ma|Accessory Canal Vertical Distribution for Root-End Resection Planning: SR+MA]] |
 | [[ballester-2021-current-strategies-for-conservative-endodontic|Current strategies for conservative endodontic access cavity preparation techniques—systematic review, meta-analysis, and decision-making protocol]] |
 | [[barbosa-2020-the-influence-of-endodontic-access|The influence of endodontic access cavity design on the efficacy of canal instrumentation, microbial reduction, root canal filling and fracture resistance in mandibular molars]] |
 | [[bello-2018-mb2-detection-loupe-microscope-cbct|Diagnostic Efficacy of Four Methods for Locating the Second Mesiobuccal Canal in Maxillary Molars]] |
@@ -48,19 +49,24 @@ tags: [navigation, category-index, anatomy]
 | [[caviedes-bucheli-2008-neuropeptides-dental-pulp-silent|Neuropeptides in Dental Pulp: The Silent Protagonists]] |
 | [[caviedes-bucheli-2026-neuropeptide-y-dental-pulp|The Role of Neuropeptide Y in Dental Pulp: Balancing Neurogenic Inflammation and Pain Modulation]] |
 | [[chen-2016-diagnosis-treatment-odontogenic-cutaneous-sinus|Diagnosis and Treatment of Odontogenic Cutaneous Sinus Tracts in an 11-Year-Old Boy: A Case Report]] |
+| [[couve-2013-odontoblast-activity-autophagy-aging|The amazing odontoblast: activity, autophagy, and aging]] |
 | [[dioguardi-2024-access-cavity-designs-canal-orifice-scoping|Exploring the Impact of Access Cavity Designs on Canal Orifice Localization and Debris Presence: A Scoping Review]] |
 | [[fernandes-2014-cshaped-root-canal-configuration-review|C-shaped root canal configuration: A review of literature]] |
 | [[floratos-2017-intraoperative-cbct-calcified-canals|Intraoperative Use of CBCT for Identification and Localization of Calcified Canals: A Clinical Technique]] |
 | [[giri-2025-calcified-canal-management-sr|Management of calcified canals during root canal treatment. A systematic review of case reports]] |
+| [[goldberg-2011-dentin-structure-composition-mineralization|Dentin: structure, composition and mineralization]] |
 | [[gonzalez-mancilla-2022-dens-invaginatus-cbct-prevalence-sr-ma|Prevalence of Dens Invaginatus assessed by CBCT: Systematic Review and Meta-Analysis]] |
 | [[hasheminia-2025-mb2-prevalence-maxillary-molar-iranian-sr|Prevalence of second mesiobuccal canal in maxillary molars of Iranian population: A systematic review with meta-analysis]] |
 | [[jo-2017-fundamentals-and-clinical-applications|근관 치료의 기초 및 임상 응용: 해부학적 다양성과 임상적 도전]] |
 | [[kapetanaki-2021-access-cavity-designs-endodontic-review|Traditional and minimally invasive access cavities in endodontics: a literature review]] |
+| [[lee-2023-physiologic-dentin-regeneration-review|Physiologic dentin regeneration: its past, present, and future perspectives]] |
 | [[lima-2021-influence-of-ultraconservative-access-cavities|Influence of ultraconservative access cavities on instrumentation efficacy with XP-endo Shaper and Reciproc, filling ability and load capacity of mandibular molars subjected to thermomechanical cycling]] |
 | [[mohammadi-2016-methods-decrease-missed-root-canals|A Clinical Update on the Different Methods to Decrease the Occurrence of Missed Root Canals]] |
 | [[motiwala-2022-effect-of-different-access|Effect of different access cavity designs on fracture toughness of endodontically treated teeth: a systematic review and network meta-analysis]] |
 | [[mrinalini-2024-endodontic-access-cavity-design-and|Endodontic Access Cavity Design and Fracture Resistance: A Systematic Review and Meta-Analysis of Conventional vs. Newer Access Cavity]] |
+| [[nudel-2021-secondary-dentin-formation-attrition-microct|Secondary Dentin Formation Mechanism: The Effect of Attrition]] |
 | [[pertek-hatipoglu-2025-radicular-grooves-cshaped-taurodontism-premolars|Multinational cross-sectional study and meta-analysis on radicular grooves, C-shaped canals, and taurodontism in mandibular first premolars across 20 countries]] |
+| [[poclin-quispe-2026-mb2-prevalence-south-america-cbct-sr-ma|MB2 Canal Prevalence in South America (CBCT): SR+MA]] |
 | [[puri-2024-guided-endodontics-treatment-success-umbrella|Impact of Guided Endodontics on the Success of Endodontic Treatment: An Umbrella Review of Systematic Reviews and Meta-Analyses]] |
 | [[ribeiro-2022-guided-endodontics-static-dynamic-review|Guided Endodontics: Static vs. Dynamic Computer-Aided Techniques—A Literature Review]] |
 | [[rover-2020-influence-minimally-invasive-endodontic-access|Influence of minimally invasive endodontic access cavities on root canal shaping and filling ability, pulp chamber cleaning and fracture resistance of extracted human mandibular incisors]] |

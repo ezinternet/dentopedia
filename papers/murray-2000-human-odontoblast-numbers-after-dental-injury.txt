@@ -1,0 +1,20 @@
+ABSTRACT-ONLY — full text not retrieved (no PMC record; paywalled).
+Source: PubMed PMID 10722902
+
+Title: Human odontoblast cell numbers after dental injury.
+Authors: Murray PE, About I, Lumley PJ, Franquin JC, Remusat M, Smith AJ
+Journal: Journal of dentistry (J Dent)
+Date: {'year': '2000', 'month': 'May'}
+Citation: vol 28, issue 4, pp 277-85
+DOI: 10.1016/s0300-5712(99)00078-0
+Publication types: Journal Article
+MeSH: Adolescent, Age Factors, Analysis of Variance, Cell Count, Child, Dental Cavity Preparation, Dental Pulp, Dentin, Dentin Sensitivity, Dentin, Secondary, Humans, Linear Models, Odontoblasts
+
+Abstract:
+OBJECTIVES: The purpose of this study was to measure the changes in odontoblast cell numbers in response to cavity restoration variables and patient factors, and the effect these factors have on dental repair by tertiary dentinogenesis. The number of vital odontoblasts is a critical factor for pulpal repair following restorative surgery, and yet little information is available on these cell numbers.
+
+METHODS: Class V non-exposed cavities were prepared in the buccal surface of intact first or second premolar teeth of 27 patients, between 9 and 17 years of age. Following tooth extraction (28-163 days) the area of reactionary dentine and the area of the odontoblasts were measured histomorphometrically.
+
+RESULTS: Patient factors, as well as cavity preparation and restoration variables, had little effect on the numbers of odontoblasts per pulpal unit area. However, the age of the patient did appear to have an effect on the reactionary dentine secretory capacity of odontoblasts per unit area, and on the relative number of odontoblasts beneath cut dentinal tubules.
+
+CONCLUSIONS: Odontoblast cell numbers were maintained following the preparation of cavities cut into dentine with a 0.5mm residual dentine thickness. The repair capacity of the pulp-dentine complex would appear to be age dependent, this may explain differences in the success of various restorative treatments between patients.

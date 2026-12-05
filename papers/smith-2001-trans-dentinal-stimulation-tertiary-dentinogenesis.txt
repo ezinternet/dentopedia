@@ -1,0 +1,14 @@
+ABSTRACT-ONLY — full text not retrieved (no PMC record; paywalled).
+Source: PubMed PMID 12640740
+
+Title: Trans-dentinal stimulation of tertiary dentinogenesis.
+Authors: Smith AJ, Murray PE, Sloan AJ, Matthews JB, Zhao S
+Journal: Advances in dental research (Adv Dent Res)
+Date: {'year': '2001', 'month': 'Aug'}
+Citation: vol 15, issue None, pp 51-4
+DOI: 10.1177/08959374010150011301
+Publication types: Journal Article, Review
+MeSH: Animals, Dental Caries, Dental Cavity Lining, Dental Materials, Dental Pulp, Dental Restoration, Permanent, Dentin, Dentin, Secondary, Dentinogenesis, Diffusion, Growth Substances, Humans, Irritants, Odontoblasts, Regeneration, Signal Transduction, Transforming Growth Factor beta
+
+Abstract:
+Trans-dentinal stimulation of tertiary dentinogenesis has long been recognized, and has traditionally been ascribed to diffusion of irritant substances arising during injury and restorative treatment. Identification of bio-active components, especially growth factors including TGF-beta s, sequestered within dentin matrix provides a new explanation for cellular signaling during tertiary dentinogenesis. Both isolated dentin matrix components and pure growth factors (TGF-beta s) have been shown to signal cellular events leading to reactionary and reparative tertiary dentinogenesis. Release of these bio-active components from dentin matrix may arise during carious attack and other injury to the tissue, and also during subsequent surgical intervention and restoration of the tooth. Both cavity-conditioning agents and leaching from restorative materials may contribute to release of these components. Distance of diffusion, as determined by cavity residual dentin thickness, and other restorative parameters may influence the signaling process after release of these components. Careful consideration of the interplay between tissue injury and surgical and restorative material factors is required for optimum exploitation of the exquisite regenerative capacity of dentin-pulp for more biological approaches to clinical treatment of dental disease.
