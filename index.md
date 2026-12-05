@@ -5943,3 +5943,15 @@ tags: []
 - [[sinus-lift/molina-2022-complications-sinus-lifting-classification-management]] — Molina 2022 · narrative-review(Perio 2000) · 측방·경치조 상악동 거상 합병증 분류·관리: 막천공 ~20–25% 최다, 출혈·부비동염·ostium 폐쇄는 드물지만 이식재·임플란트 위협; 신기술 근거 제한, 술전 평가가 핵심 (DOI 10.1111/prd.12414)
 - [[sinus-lift/lateral/stank-2023-alveolar-antral-artery-cone-beam]] — Stank 2023 · cross-sectional(CBCT n=148) · 치조-상악동 동맥(AAA) 골관 57.0% 관찰, 남성에서 관 폭 큼; 발치 후 동저–AAA 거리 증가·경구개 기준 거리는 일정; 골창 이동·피에조·이중창·>3 mm 결찰 권고 (DOI 10.7717/peerj.16439)
 - [[sinus-lift/lateral/yamamoto-2023-application-of-a-titanium-screw]] — Yamamoto 2023 · case-report(technical note) · 측방창 거상 중 PSAA 분지 골관 박동성 출혈이 거즈·지혈제·bone wax·전기소작에 불응 → GP #100 임시 폐쇄 후 티타늄 스크루(1.4×6.0 mm) 삽입으로 즉시 완전지혈 (DOI 10.1155/2023/9910646)
+
+## 2차·3차 상아질 (Secondary / Tertiary Dentin) — PubMed batch (added 2026-12-05)
+### endodontics/anatomy
+- [[endodontics/anatomy/goldberg-2011-dentin-structure-composition-mineralization]] — Goldberg 2011 · narrative-review(전문): 상아질 유형(외투·관간·관주, 1차·2차, 반응성 vs 수복성(골양) 상아질), 상아모세포의 이중 분비, SIBLING(DSPP/DMP-1)과 3가지 광화 경로 정리
+- [[endodontics/anatomy/lee-2023-physiologic-dentin-regeneration-review]] — Lee 2023 · narrative-review(전문): 생리적 상아질 재생(세관 보존 3차 상아질)을 반응성 vs 골양 수복성 상아질로 구분, TGF-β1·BMP·Wnt·CPNE7 등 세관성 상아질 유도 동물연구와 임상 적용 간극 정리
+- [[endodontics/anatomy/nudel-2021-secondary-dentin-formation-attrition-microct]] — Nudel 2021 · in-vitro(micro-CT, 50–60세 남성 하악 소구치 30개, 전문): 2차 상아질은 CEJ 하방 근심·원심에서 가장 두꺼워지고 교합면 교모와만 약한 상관(r=0.577, p=0.003) — 교합 하중 보상 가설
+- [[endodontics/anatomy/couve-2013-odontoblast-activity-autophagy-aging]] — Couve 2013 · narrative-review(초록만): 상아모세포는 평생 생존하며 2차·반응성 상아질 분비능을 유지하나, 자가포식-리소좀계 기능저하·리포푸신 축적으로 노화 시 능력 저하
+### endodontics/vpt
+- [[endodontics/vpt/farges-2015-pulp-defence-repair-dental-caries]] — Farges 2015 · narrative-review(전문): 상아모세포 TLR 1차 감지·선천면역, 반응성(생존 상아모세포) vs 수복성(상아모세포양 세포) 상아질, 1차 ~4 μm/일 vs 2차 ~0.4 μm/일, 염증–수복 균형 가설과 deep caries·VPT 시사점
+- [[endodontics/vpt/smith-2001-trans-dentinal-stimulation-tertiary-dentinogenesis]] — Smith 2001 · narrative-review(초록만): 상아질 기질 격리 TGF-β 등 성장인자가 손상·와동처리·재료 용출 시 방출되어 상아질 경유로 3차 상아질 형성을 신호
+- [[endodontics/vpt/murray-2000-human-odontoblast-numbers-after-dental-injury]] — Murray 2000 · in-vivo(9–17세 27명, 소구치 5급 비노출 와동, RDT 0.5 mm, 초록만): 와동 형성 후 상아모세포 수는 유지, 반응성 상아질 분비능은 연령 의존
+- [[endodontics/vpt/sangwan-2013-tertiary-dentinogenesis-calcium-hydroxide-mechanisms]] — Sangwan 2013 · narrative-review(초록만): 수산화칼슘의 3차 상아질 유도 기전(직접 자극 ~ 상아질 기질 생리활성분자 방출) 정리, 효능 수치 없음
