@@ -1387,3 +1387,9 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-12-05 | batch-2026-12-05-dentin | qmd-unavailable | Cloud container has no qmd; wikilink targets verified via ls of wiki/endodontics/{vpt,anatomy} and overviews instead of qmd query |
 | 2026-12-05 | batch-2026-12-05-dentin | step-skipped | ingest-one.py --finish hardcodes 'git push origin main'; session may only push claude/sharp-hopper-yuduc1 — PHASE 2 done manually (lint, per-file commit, gen-category-landing --only, index.md, push to session branch) |
 | 2026-12-05 | couve-2013-odontoblast-activity-autophagy-aging | abstract-only | PubMed abstract only; no PMC record, paywalled |
+| 2026-12-05 | sangwan-2013-tertiary-dentinogenesis-calcium-hydroxide-mechanisms | abstract-only | no PMC record, paywalled; built from PubMed abstract |
+| 2026-12-05 | sangwan-2013-tertiary-dentinogenesis-calcium-hydroxide-mechanisms | relation-judgment | single relation extends->nowicka-2015 (mechanistic depth for Ca(OH)2 bridge outcomes); abstract does not state link, kept conservative |
+| 2026-12-05 | murray-2000-human-odontoblast-numbers-after-dental-injury | abstract-only | no PMC record, paywalled; built from PubMed structured abstract (full_text: false) |
+| 2026-12-05 | murray-2000-human-odontoblast-numbers-after-dental-injury | evidence-level-judgment | in-vivo: human clinical-experimental (cavities prepared in vivo, teeth extracted, histomorphometry); not cohort/RCT, abstract lacks design detail |
+| 2026-12-05 | smith-2001-trans-dentinal-stimulation-tertiary-dentinogenesis | abstract-only | PMC record absent/paywalled; built from PubMed abstract only |
+| 2026-12-05 | smith-2001-trans-dentinal-stimulation-tertiary-dentinogenesis | relation-judgment | extends to nowicka-2015 and singh-2024: abstract-level mechanism, neither independent confirmation (not reinforces) |
