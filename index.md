@@ -5967,3 +5967,15 @@ tags: []
 - [[endodontics/anatomy/chaniotis-2024-calcified-canal-negotiation-brat]] — Chaniotis 2024 · narrative-review(전문): 석회화 근관 탐색법(CBCT 깊이 측정·현미경·초음파·지속 킬레이션·가이드)과 BRAT 술식 소개, BRAT 자체 결과 데이터 없음
 - [[endodontics/anatomy/connert-2025-guided-endodontics-potential-limitations]] — Connert 2025 · narrative-review(전문): 정적·동적 가이드 근관치료 적응증·한계; 133치 연구에서 가이드 59/60 vs 프리핸드 59/73(천공 0 vs 7), 직선 근관·구치부·응급 불가·비용
 - [[endodontics/anatomy/sanches-2026-pulp-stones-prevalence-factors-sr-ma]] — Sanches 2026 · sr+ma(단면연구 24편, 전문): 치수결석 유병률 개인 46%·치아 20%, CBCT vs 일반 방사선 차이 없음(p=0.765), 전신질환·치아유형이 이질성 일부 설명, GRADE 매우 낮음
+
+## 치수결석 (Pulp Stones) — PubMed batch (added 2026-12-06)
+
+### endodontics/anatomy
+- [[endodontics/anatomy/goga-2008-pulp-stones-review]] — Goga 2008 · narrative-review(초록만): 치수결석은 교익·치근단 사진의 흔한 소견이나 형성 요인은 대부분 미상, 현행 기구·술식에서 임상적 의미는 바뀌기 어렵다
+- [[endodontics/anatomy/almadhoon-2022-pulp-stones-cardiovascular-renal-disease-sr-ma]] — Almadhoon 2022 · sr+ma(19편, 초록만): 치수결석–심혈관질환 연관(OR 3.35, 95% CI 1.91–5.89), 신결석과는 무관; 선별검사 근거 아님
+- [[endodontics/anatomy/gabardo-2019-pulp-stones-kidney-stones-sr-ma]] — Gabardo 2019 · sr+ma(초록만): 치수결석–신장결석 연관 통합 추정치 1.97(95% CI 1.21–3.18), 메타분석엔 7편 중 2편만 사용
+- [[endodontics/anatomy/vieira-2023-pulp-stones-calcified-atherosclerotic-plaques-sr-ma]] — Vieira 2023 · sr+ma(관찰연구 6편, 초록만): 치수결석–경동맥·관상동맥 석회화 죽상경화반 OR 1.70(95% CI 1.21–2.38, I² 0%), GRADE 매우 낮음
+- [[endodontics/anatomy/palatynska-ulatowska-2021-pulp-stones-sem-eds-morphology-chemistry]] — Palatyńska-Ulatowska 2021 · in-vitro(SEM/EDX, 결석 7개, 전문): 치관부 결절형 vs 치근부 미만형, 치근부 결석은 Ca·P가 매우 적음(Ca 2–3%) — 위치 의존적 형성 기전 시사
+- [[endodontics/anatomy/zhang-2024-pulp-stones-distribution-factors-cbct]] — Zhang 2024 · retrospective(CBCT 200명·5066치, 전문): 환자 49.0%·치아 7.4%, 대구치·상악·비온전치·여성·고연령에서 많음
+- [[endodontics/anatomy/kaabi-2024-pulp-stones-unerupted-teeth-cbct]] — Kaabi 2024 · retrospective(미맹출치 975개 CBCT, 전문): 치아 18.6%에서 결석 — 교합·우식 자극 없이도 형성; 연령·전신질환·상용약물과 연관(단변량)
+- [[endodontics/anatomy/chen-2022-pulp-stones-periodontal-disease-panoramic-periapical]] — Chen 2022 · retrospective(치주염 465명, 전문): 치근단 사진이 파노라마보다 결석 검출 많음(환자 74.8% vs 58.0%), 기준표준·비치주염 대조군 없음

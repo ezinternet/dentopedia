@@ -1,0 +1,21 @@
+ABSTRACT-ONLY — full text not retrieved (no PMC record; paywalled).
+
+Title: Association between Pulp Stones and Kidney Stones: A Systematic Review and Meta-analysis.
+Authors: Gabardo MCL, Wambier LM, Rocha JS, Küchler EC, de Lara RM, Leonardi DP, Sousa-Neto MD, Baratto-Filho F, Michel-Crosato E
+Journal: Journal of endodontics (J Endod)
+Date: 2019 Sep
+Citation: 45(9):1099-1105.e2
+PMID: 31351581
+PMCID: 
+DOI: 10.1016/j.joen.2019.06.006
+Publication types: Journal Article, Meta-Analysis, Systematic Review
+MeSH: Dental Pulp Calcification, Humans, Kidney Calculi
+
+Abstract:
+INTRODUCTION: A systematic review and meta-analysis were performed to evaluate the association between pulp stones and kidney stones.
+
+METHODS: A search for observational studies was performed in PubMed, Scopus, Web of Science, Biblioteca Virtual em Saúde, and the gray literature. The Newcastle-Ottawa Scale for Risk of Bias criteria were used to evaluate the internal quality of the included studies. A fixed-effects meta-analysis was performed to evaluate the association between the conditions.
+
+RESULTS: A total of 213 studies were identified after the removal of duplicates. Of these, 9 studies were selected after screening the titles and abstracts. Finally, after full-text reading for qualitative analysis, 7 studies were selected, and of these, 2 were used in the meta-analysis. A significant association was found between pulp stones and kidney stones (1.97 [95% confidence interval, 1.21-3.18]; P < .05).
+
+CONCLUSIONS: This study revealed an association between pulp stones and kidney stones. Further well-designed studies should be conducted in order to confirm whether pulp stones are predictive indicators of undiagnosed kidney stones.

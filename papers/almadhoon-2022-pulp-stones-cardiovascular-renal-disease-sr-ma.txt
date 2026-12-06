@@ -1,0 +1,21 @@
+ABSTRACT-ONLY — full text not retrieved (no PMC record; paywalled).
+
+Title: The Association of Dental Pulp Stones to Cardiovascular and Renal Diseases: A Systematic Review and Meta-Analysis.
+Authors: Almadhoon HW, Al-Kafarna M, Asla MM, Gbreel MI, Abd Allah MAE, Almotairy N
+Journal: Journal of endodontics (J Endod)
+Date: 2022 Jul
+Citation: 48(7):845-854
+PMID: 35447295
+PMCID: 
+DOI: 10.1016/j.joen.2022.02.010
+Publication types: Journal Article, Meta-Analysis, Systematic Review
+MeSH: Calcinosis, Cardiovascular Diseases, Dental Pulp Calcification, Humans, Kidney Calculi, Odds Ratio
+
+Abstract:
+BACKGROUND: Pulp stone (PS) is a dystrophic calcification in the tooth's pulp chamber and was suggested in the literature to be associated with other calcifications in the body. This study aimed to investigate the association of PS to cardiovascular diseases (CVD) and renal stones (RS).
+
+METHODS: Three databases were searched until June 2021 in addition to manual searching of Google Scholar and grey literature. Original studies were only included and critically appraised using an adapted version of the Newcastle-Ottawa scale. The odds ratio (OR) effect measure was calculated using the Mantel-Haenszel statistical test (95% confidence interval [CI]) to investigate the association of PS with CVD and or RS (P value ˂ .05).
+
+RESULTS: The database search identified 4933 studies, and 19 studies were finally included. The risk of bias was low in 13 studies, moderate in 4 studies, and high in 2 studies. The meta-analysis of the moderate and low risk of bias studies revealed a significant association between PS and CVD (OR, 3.35; 95% CI, 1.91-5.89; P < .001, I^2^ = 65%), but no association was found between PS and RS. The results also revealed an association between PS and CVD in patients older than 40 (OR, 8.78; 95% CI, 3.64-21.17; P < .001, I^2^ = 0%).
+
+CONCLUSIONS: The current study results showed an association between PS and CVD, but no association was found between PS and RS. PS in patients older than 40 years, compared with younger patients (<40 years), was associated with CVD.
