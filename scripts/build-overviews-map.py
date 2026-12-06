@@ -67,7 +67,7 @@ DOMAINS = [
     # ── 근관치료: 메가카드(14)를 술식 단계 3장으로 분할 ──
     ("근관 · 해부 · 성형 · 근관장", [
         "c-shaped", "mb2", "canal-shaping", "access-cavity", "eal-working",
-        "endodontics-comprehensive", "rct-protocol", "apical-patency", "root-canal-morphology"]),
+        "endodontics-comprehensive", "rct-protocol", "apical-patency", "root-canal-morphology", "calcified-canal"]),
     ("근관 · 세정 · 소독 · 실러", [
         "irrigation", "cold-plasma", "ceraseal", "bioceramic-sealer", "endotoxin", "gp-cone", "obturation", "primary-tooth-endodontic"]),
     ("근관 · 진단 · 생활치수 · 재생 · 내원", [
