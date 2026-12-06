@@ -1,0 +1,21 @@
+ABSTRACT-ONLY — full text not retrieved (PMC record holds abstract only; body not available).
+
+Title: Association between the prevalence of pulp stones and calcified atherosclerotic plaques: a systematic review and meta-analysis.
+Authors: Vieira WA, Paranhos LR, Meneses-Santos D, Floriano LO, Borges GH, Sponchiado-Junior EC, de-Jesus-Soares A
+Journal: Dento maxillo facial radiology (Dentomaxillofac Radiol)
+Date: 2023 Apr
+Citation: 52(4):20230004
+PMID: 37052394
+PMCID: PMC10170168
+DOI: 10.1259/dmfr.20230004
+Publication types: Meta-Analysis, Systematic Review, Journal Article
+MeSH: Humans, Dental Pulp Calcification, Plaque, Atherosclerotic, Prevalence, Dentition, Permanent
+
+Abstract:
+OBJECTIVE: To evaluate the association between the prevalence of pulp stones (PS) in permanent teeth and calcified atherosclerotic plaques (CAP).
+
+METHODS: An electronic search was performed in 10 databases to locate observational studies that investigated the association between PS in permanent teeth and CAP, published until March 2022. Two reviewers performed the search, selection and extraction of data from eligible studies. The individual risk of bias of eligible studies was assessed using the JBI Critical Appraisal Tools. The meta-analysis was conducted using fixed and random effects and odds ratio (OR) as an effect measure with a 95% confidence interval (CI). The heterogeneity between the studies was quantified using the I² test. The certainty of evidence was evaluated using the GRADE approach.
+
+RESULTS: The electronic search resulted in 2968 records, of which only 7 studies were considered eligible. The total sample consisted of 3770 participants from 5 countries. All studies showed biases of confounding factors and exposure assessment. Based on six studies and with very low certainty of evidence, the meta-analysis showed that patients with PS were more likely to also have CAP in carotid or coronary arteries (OR: 1.70; 95% CI: 1.21; 2.38, I² = 0%).
+
+CONCLUSIONS: Limited evidence suggests that there is a positive association between the prevalence of PS in permanent teeth detected using panoramic radiography and CAP in the coronary or carotid arteries.
