@@ -9,7 +9,7 @@ source_papers:
   - wiki/immediate-implant/thoma-2026-timing-dental-implant-placement-past.md
   - wiki/immediate-implant/bassir-2019-early-implant-placement-protocols-sr-ma.md
   - wiki/immediate-implant/tonetti-2017-immediate-vs-delayed-implant-timing-rct.md
-  - wiki/immediate-implant/meijer-2024-immediate-implant-bony-defect-10year-rct.md
+  - wiki/immediate-implant/gap-grafting/meijer-2024-immediate-implant-bony-defect-10year-rct.md
   - wiki/immediate-implant/yang-2026-immediate-vs-delayed-implants-survival-qol-rct.md
   - wiki/immediate-implant/esthetic-soft-tissue/ickroth-2024-immediate-vs-early-implant-esthetic-zone-sr-ma.md
   - wiki/immediate-implant/esthetic-soft-tissue/hicklin-2024-immediate-vs-early-blt-implants-pink-esthetic-pilot-rct.md
