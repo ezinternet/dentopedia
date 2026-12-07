@@ -19,7 +19,7 @@ relations:
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - 핵심 명제: 하악구치(특히 증상성 비가역 치수염 hot tooth)에서 표준 하치조신경전달마취(Inferior Alveolar Nerve Block, IANB)는 자주 실패 — local-anesthesia 5편을 **①1차 선택 ②실패 시 보강 ③마취제 선택 ④진정 보조** 4단 ladder로 통합.
+> - 핵심 명제: 하악구치(특히 증상성 비가역 치수염 hot tooth)에서 표준 하치조신경전달마취(Inferior Alveolar Nerve Block, IANB)는 자주 실패 — local-anesthesia 12편을 **①1차 선택 ②실패 시 보강 ③마취제 선택 ④진정 보조** 4단 ladder로 통합.
 > - **1차(성인)**: 증상성 비가역 치수염 하악 제1대구치에서 4% articaine 협측침윤(Buccal Infiltration, BI)은 2% lidocaine IANB와 성공률 동등 (RR 1.06, moderate certainty; Saatchi 2025 SR+MA, 5 RCT). 침윤이 더 간단·저침습.
 > - **1차(소아)**: 소아에서도 동일 — articaine BI가 lignocaine IANB의 대안 (OR 1.02, NS; Yu 2021 SR+MA, 7 RCT, I² 높음).
 > - **실패 시 보강**: IANB 단독 실패 시 보충주사(SUPP, RR 2.02)와 1차 병용주사(COMB, RR 1.86) 모두 IANB 단독보다 유의 우월하고 서로 동등 — 술자 숙련·상황으로 선택 (Rujirawan 2025 Network MA, 28 RCT).
@@ -43,7 +43,7 @@ Nitrous-oxide sedation succeeds in 94.9% of cases, significantly higher in adult
 
 ## 세줄요약
 
-하악구치(증상성 비가역 치수염) 마취 4단 ladder — 5편 종합: 1단(1차 선택) 4% articaine 협측침윤은 성인(RR 1.06, Saatchi 2025 SR+MA, 5 RCT)·소아(OR 1.02, NS; Yu 2021 SR+MA, 7 RCT) 모두 lidocaine IANB와 동등.
+하악구치(증상성 비가역 치수염) 마취 4단 ladder — 12편 종합: 1단(1차 선택) 4% articaine 협측침윤은 성인(RR 1.06, Saatchi 2025 SR+MA, 5 RCT)·소아(OR 1.02, NS; Yu 2021 SR+MA, 7 RCT) 모두 lidocaine IANB와 동등.
 
 2단(IANB 실패 시 보강) 보충주사(RR 2.02)·병용주사(RR 1.86)는 IANB 단독보다 유의 우월하고 서로 동등(Rujirawan 2025 Network MA, 28 RCT); 골내마취는 보충주사 없이 성공률 100% vs 협측침윤 70.8%(p<0.001; Park 2024 후향, 단 지속시간 짧음). 3단(마취제 선택) articaine는 mepivacaine 대비 성공률 동등·통증 유의 감소(MD 0.59, p<0.001; Alkandari 2024).
 
