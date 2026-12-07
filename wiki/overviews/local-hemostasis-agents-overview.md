@@ -10,7 +10,7 @@ source_papers:
   - endodontics/he-2026-hemostatic-agents-periapical-surgery-sr-ma
   - drug/anticoagulants/al-suliman-2025-surgicel-gelfoam-post-extraction-bleeding-anticoagulant
   - drug/anticoagulants/guardieiro-2023-chitosan-cellulose-hemostasis-dapt-rct
-  - drug/inchingolo-2024-anticoagulation-therapy-dental-practice-sr
+  - drug/anticoagulants/inchingolo-2024-anticoagulation-therapy-dental-practice-sr
   - drug/anticoagulants/bergo-2026-topical-tranexamic-acid-powder-dentistry
   - drug/anticoagulants/swissdentj-2026-gelatin-sponge-tranexamic-acid-anticoagulated
   - drug/anticoagulants/sitthikornvanich-2026-tranexamic-acid-gauze-hemostatic-oral-surgery
