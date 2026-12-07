@@ -10,7 +10,7 @@ source_wiki:
   - wiki/implants/isq/heimes-2023-macrogeometry-primary-stability-implants-narrative-review.md
   - wiki/implants/hussein-2019-thread-depth-implant-shape-stress-mandible-fea.md
   - wiki/implants/chang-2024-optimization-implant-design-bone-quality-fea.md
-  - wiki/immediate-implant/hernandez-2026-wide-thread-implant-macrogeometry-immediate.md
+  - wiki/immediate-implant/primary-stability/hernandez-2026-wide-thread-implant-macrogeometry-immediate.md
 category: [implants]
 evidence_level: synthesis
 tags: [macrogeometry, tapered, cylindrical, neck-design, primary-stability, ISQ, MBL, immediate-implant, wide-thread]
