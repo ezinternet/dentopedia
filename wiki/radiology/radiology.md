@@ -2,7 +2,7 @@
 title: "방사선학 — radiology"
 authors: navigation
 year: 2026
-date: 2026-11-27
+date: 2026-12-08
 doi: N/A
 source: navigation
 category: radiology
@@ -16,21 +16,21 @@ tags: [navigation, category-index, radiology]
 > - **분야**: 방사선학
 > - **범위**: CBCT diagnostic performance, radiation dose/collimation, panoramic, cephalometric, CBCT-guided endodontics/implant, shielding protocols
 > - **하위 카테고리**: [[mri]]
-> - **수록 논문**: 71편
+> - **수록 논문**: 73편
 
 ## Three-line Summary
 
 **Scope**: CBCT diagnostic performance, radiation dose/collimation, panoramic, cephalometric, CBCT-guided endodontics/implant, shielding protocols
-**Indexed papers**: 71 papers in `wiki/radiology/`.
+**Indexed papers**: 73 papers in `wiki/radiology/`.
 **Sub-categories**: [[mri]]
 
 ## 세줄요약
 
 **분야**: 방사선학
-**수록 논문**: 71편
+**수록 논문**: 73편
 **하위 카테고리**: mri
 
-## Papers in this Category (71)
+## Papers in this Category (73)
 
 | Paper |
 |---|
@@ -62,6 +62,7 @@ tags: [navigation, category-index, radiology]
 | [[hedesiu-2018-dental-radiological-irradiation-pediatric-population|Irradiation provided by dental radiological procedures in a pediatric population]] |
 | [[hidalgo-rivas-2015-low-dose-cbct-anterior-maxilla-children|Development of a low-dose protocol for cone beam CT examinations of the anterior maxilla in children]] |
 | [[horner-2004-european-guidelines-radiation-protection-dental-radiology|European guidelines on radiation protection in dental radiology: The safe use of radiographs in dental practice]] |
+| [[hui-2022-anterior-caudal-loop-mental-nerve-sr-ma|Assessment of the prevalence and length of the anterior and caudal loops of the mental nerve as anatomical variants of exiting the mandible at the mental foramen using cone-beam computed tomography: a systematic review and meta-analysis]] |
 | [[jacobs-2018-cbct-implant-dentistry-recommendations-clinical|Cone beam computed tomography in implant dentistry: recommendations for clinical use]] |
 | [[joh-2024-novel-method-measuring-central-ray-direction|A novel method for measuring the direction and angle of central ray and predicting rotation centre via panorama phantom]] |
 | [[johnson-2020-intraoral-radiograph-dose-collimation-thyroid-shielding|Intraoral radiographs: A comparison of dose and risk reduction with collimation and thyroid shielding]] |
@@ -104,6 +105,7 @@ tags: [navigation, category-index, radiology]
 | [[wamasing-2018-imaging-bifid-mandibular-canal|Imaging the bifid mandibular canal using high resolution MRI]] |
 | [[willershausen-2025-low-field-mri-pediatric-dental|Low-Field MRI for Dental Imaging in Pediatric Patients With Supernumerary and Ectopic Teeth: A Comparative Study of 0.55 T and Ultra-Low-Dose CT]] |
 | [[yadav-2024-nasopalatine-canal-morphology-cbct|Assessment of variations in the nasopalatine canal on CBCT: considerations from an anatomical point of view]] |
+| [[yang-2017-interforaminal-nerve-canals-cbct-safe-zone|Characteristics of intrabony nerve canals in mandibular interforaminal region by using cone-beam computed tomography and a recommendation of safe zone for implant and bone harvesting]] |
 | [[yeh-2018-estimated-radiation-risk-cancer-dental|Estimated radiation risk of cancer from dental cone-beam computed tomography imaging in orthodontics patients]] |
 
 ## Sub-categories
