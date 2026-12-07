@@ -6,22 +6,22 @@ date: 2026-06-12
 evidence_level: synthesis
 source_papers:
   - wiki/oral-medicine/odontogenic-sinusitis/albu-2025-treatment-landscape-odontogenic-sinusitis.md
-  - wiki/oral-medicine/bisla-2022-odontogenic-infections-maxillary-sinus-changes.md
-  - wiki/oral-medicine/craig-2022-odontogenic-sinusitis-state-art.md
+  - wiki/oral-medicine/odontogenic-sinusitis/bisla-2022-odontogenic-infections-maxillary-sinus-changes.md
+  - wiki/oral-medicine/odontogenic-sinusitis/craig-2022-odontogenic-sinusitis-state-art.md
   - wiki/sinus-lift/lateral/craig-2024-ent-oral-surgeon-collaboration-sinus-elevation.md
-  - wiki/oral-medicine/de-corso-2022-sinonasal-complications-dental-disease.md
+  - wiki/oral-medicine/odontogenic-sinusitis/de-corso-2022-sinonasal-complications-dental-disease.md
   - wiki/endodontics/diagnosis/dumitrescu-2021-cbct-periapical-lesions-maxillary-sinus.md
   - wiki/endodontics/diagnosis/karamifar-2020-endodontic-periapical-lesion-an-overview.md
-  - wiki/oral-medicine/kim-2019-definition-management-odontogenic-maxillary.md
+  - wiki/oral-medicine/odontogenic-sinusitis/kim-2019-definition-management-odontogenic-maxillary.md
   - wiki/sinus-lift/lateral/kim-2019-maxillary-implants-otolaryngologist-perspective.md
   - wiki/oral-surgery/kwon-2020-closure-oroantral-fistula-local.md
   - wiki/oral-surgery/lazow-1999-oroantral-fistula-flap-procedures.md
-  - wiki/oral-medicine/lin-2024-odontogenic-maxillary-sinusitis-expert-consensus.md
+  - wiki/oral-medicine/odontogenic-sinusitis/lin-2024-odontogenic-maxillary-sinusitis-expert-consensus.md
   - wiki/drug/antibiotics/lockhart-2019-antibiotic-pulpal-periapical-pain-swelling.md
   - wiki/sinus-lift/lateral/nam-2014-fess-intraoral-implant-related-sinusitis.md
   - wiki/oral-surgery/oliva-2024-oroantral-communication-fistula-treatment-sr-ma.md
   - wiki/sinus-lift/lateral/park-2024-surgical-drainage-simultaneous-sinus-floor.md
-  - wiki/oral-medicine/psillas-2020-odontogenic-maxillary-sinusitis-comprehensive-review.md
+  - wiki/oral-medicine/odontogenic-sinusitis/psillas-2020-odontogenic-maxillary-sinusitis-comprehensive-review.md
   - wiki/drug/antibiotics/teoh-2021-oral-antibiotic-empirical-acute-dentoalveolar-infections.md
   - wiki/oral-medicine/odontogenic-sinusitis/kim-2025-treatment-of-non-chronic-odontogenic.md
   - wiki/oral-medicine/odontogenic-sinusitis/jaiswal-2024-sinus-irrigation-as-an-adjunctive.md
