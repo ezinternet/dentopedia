@@ -6,29 +6,29 @@ date: 2026-05-27
 category: [overviews]
 tags: [systemic-disease, diabetes, GLP-1, GLP-1RA, sjogren, BMS, corticosteroid, drug-drug-interaction, elderly, polypharmacy, local-anesthetic, vasoconstrictor, pregnancy, overview]
 source_papers:
-  - drug/kim-2000-dental-patients-systemic-disease-general-hospital
-  - drug/ghimire-2022-medically-compromised-prosthodontic-patients
-  - drug/ufcd-2019-medically-complex-patients-management-guidelines
-  - drug/al-ansari-2022-diabetes-mellitus-dental-implants-sr-ma
-  - drug/wagner-2022-diabetes-mellitus-dental-implants-sr
-  - drug/shahi-2026-implant-outcomes-diabetes-mellitus-sr
-  - drug/maftei-2021-salivary-markers-hba1c-type2-diabetes-extraction
-  - drug/chen-2022-interpretation-hba1c-analytical-methodology-hematology
-  - drug/nathan-2008-translating-a1c-assay-estimated-average
-  - drug/weykamp-2013-hba1c-review-analytical-clinical-aspects
-  - drug/shiboski-2016-acr-eular-sjogren-classification-criteria
-  - drug/franceschini-2017-sjogren-2016-acr-eular-criteria-commentary
-  - drug/legoff-2017-sjogren-classification-criteria-comparison
-  - drug/lee-2024-burning-mouth-syndrome-clinical-treatment
-  - drug/satpathi-2024-corticosteroids-dentistry-review
-  - drug/colibasanu-2025-drug-drug-interactions-dental-patients-retrospective
-  - drug/pyo-2026-drug-interactions-prescription-safety-elderly
-  - drug/batlle-2021-oral-complaints-aml-stem-cell-transplant
-  - drug/karm-2017-lidocaine-epinephrine-200000-third-molar
-  - drug/uritu-2025-vasoconstrictor-dental-anesthesia-pregnancy-sr
-  - drug/karm-2023-clinical-practice-guidelines-diagnostic-procedural-sedation
-  - drug/hwang-2023-proposal-clinical-guidelines-local-anesthesia-dentistry
-  - drug/khalilurrahman-2026-raas-inhibitor-statin-periodontal-status-sr-ma
+  - drug/anticoagulants/kim-2000-dental-patients-systemic-disease-general-hospital
+  - drug/mronj/ghimire-2022-medically-compromised-prosthodontic-patients
+  - drug/mronj/ufcd-2019-medically-complex-patients-management-guidelines
+  - implants/survival/al-ansari-2022-diabetes-mellitus-dental-implants-sr-ma
+  - implants/survival/wagner-2022-diabetes-mellitus-dental-implants-sr
+  - implants/survival/shahi-2026-implant-outcomes-diabetes-mellitus-sr
+  - drug/systemic-disease/maftei-2021-salivary-markers-hba1c-type2-diabetes-extraction
+  - drug/systemic-disease/chen-2022-interpretation-hba1c-analytical-methodology-hematology
+  - drug/systemic-disease/nathan-2008-translating-a1c-assay-estimated-average
+  - drug/systemic-disease/weykamp-2013-hba1c-review-analytical-clinical-aspects
+  - drug/systemic-disease/shiboski-2016-acr-eular-sjogren-classification-criteria
+  - drug/systemic-disease/franceschini-2017-sjogren-2016-acr-eular-criteria-commentary
+  - drug/systemic-disease/legoff-2017-sjogren-classification-criteria-comparison
+  - oral-medicine/burning-mouth-syndrome/lee-2024-burning-mouth-syndrome-clinical-treatment
+  - drug/analgesics/satpathi-2024-corticosteroids-dentistry-review
+  - drug/systemic-disease/colibasanu-2025-drug-drug-interactions-dental-patients-retrospective
+  - drug/anticoagulants/pyo-2026-drug-interactions-prescription-safety-elderly
+  - drug/systemic-disease/batlle-2021-oral-complaints-aml-stem-cell-transplant
+  - drug/analgesics/karm-2017-lidocaine-epinephrine-200000-third-molar
+  - drug/systemic-disease/uritu-2025-vasoconstrictor-dental-anesthesia-pregnancy-sr
+  - local-anesthesia/karm-2023-clinical-practice-guidelines-diagnostic-procedural-sedation
+  - local-anesthesia/hwang-2023-proposal-clinical-guidelines-local-anesthesia-dentistry
+  - drug/systemic-disease/khalilurrahman-2026-raas-inhibitor-statin-periodontal-status-sr-ma
   - drug/systemic-disease/ahmad-2025-glucagon-like-peptide-1-receptor
   - implants/survival/abichandani-2026-time-varying-glycemic-control-long
   - drug/systemic-disease/chidiac-2026-antihypertensive-antihyperlipidemic-antidepressant-implant-survival
