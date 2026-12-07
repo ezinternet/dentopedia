@@ -15,7 +15,7 @@ source_wiki:
   - wiki/complete-denture/jofre-2010-splinting-mini-implants-marginal-bone-loss-rct.md
   - wiki/complete-denture/khorasani-2024-3d-printed-vs-milled-complete.md
   - wiki/complete-denture/koay-2024-comparative-effectiveness-denture-adhesives.md
-  - wiki/complete-denture/lan-2025-four-implant-overdenture-vs-fixed-sr-ma.md
+  - wiki/implants/full-arch/lan-2025-four-implant-overdenture-vs-fixed-sr-ma.md
   - wiki/complete-denture/leao-2018-splinted-unsplinted-overdenture-attachment-systems.md
   - wiki/complete-denture/matsuda-2014-vertical-dimension-eeg-complete-denture.md
   - wiki/complete-denture/padmanabhan-2020-single-implant-retained-overdenture-treatment.md
