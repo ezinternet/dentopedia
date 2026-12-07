@@ -3867,7 +3867,7 @@ tags: []
 ### Implants — peri-implantitis 역학·보철설계 / platform switching·MBL
 - [[implants/peri-implantitis/diaz-2022-what-is-the-prevalence]] — Diaz 2022 · sr+ma · 57-study SR+MA: peri-implantitis prevalence 19.53% patient-level (95% CI 12.87–26.19), 12.53% implant-level (refines derks-2015)
 - [[implants/peri-implantitis/lin-2025-influence-of-prosthetic-designs]] — Lin 2025 · sr+ma · AO/AAP 93-study SR+MA: platform-switching·conical connection·abutment ≥2 mm·one-abutment-one-time all lower MBL (p<0.0001); screw vs cement neutral (p=0.51)
-- [[implants/peri-implantitis/katafuchi-2018-restoration-contour-is-a-risk]] — Katafuchi 2018 · cross-sectional (초록 전용, n=168 임플란트/83명, 평균 10.9년): 골수준 임플란트에서 출현각 >30° 주위염 31.3% vs ≤30° 15.1%(p=.04), 볼록 윤곽+>30° 37.8%(상호작용 p=.003); 조직수준은 연관 없음 (DOI 10.1111/jcpe.12829)
+- [[implants/peri-implantitis/katafuchi-2018-restoration-contour-is-a-risk]] — Katafuchi 2018 · cross-sectional (전문, n=168 임플란트/83명, 평균 10.9년): 골수준 임플란트에서 출현각 >30° 주위염 31.3% vs ≤30° 15.1%(차이 16.2%, 95% CI 0.5–31.8, p=.04), 볼록 단독 비유의(p=.12)·볼록+>30° 37.8%(상호작용 p=.003); 조직수준은 연관 없음 (DOI 10.1111/jcpe.12829)
 - [[implants/kocak-oztug-2022-analysis-of-biomarkers-and]] — Kocak-Oztug 2022 · rct · Split-mouth RCT (94 implants/27 subjects, 12 mo): platform-switched MBL 0.51 vs 0.75 mm (p<0.001), lower RANKL/OPG·MCP-1
 - [[implants/tajti-2024-less-marginal-bone-loss]] — Tajti 2024 · sr+ma · 8-study SR+MA: long abutments (≥2 mm) lose ~0.26 mm less bone at 1 yr (MD 0.26, 95% CI −0.02–0.53), moderate GRADE
 - [[implants/munoz-2025-1mm-3mm-abutments-7year-rct]] — 7-year RCT: 3-mm abutments show less MBL than 1-mm at subcrestal implants (2025)
