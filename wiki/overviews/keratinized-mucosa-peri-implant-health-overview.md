@@ -13,7 +13,7 @@ source_collection: synthesis
 tags: [implants, keratinized-mucosa, peri-implantitis, soft-tissue-augmentation, free-gingival-graft, overview]
 source_wiki:
   - wiki/periodontics/huynh-2016-saline-rinsing-gingival-fibroblast-wound-healing.md
-  - wiki/implants/kim-2009-blood-vessels-peri-implant-mucosa.md
+  - wiki/implants/soft-tissue/kim-2009-blood-vessels-peri-implant-mucosa.md
 relations:
   - type: refines
     target: mahardawi-2023-lack-keratinized-mucosa-peri-implantitis-sr-ma
