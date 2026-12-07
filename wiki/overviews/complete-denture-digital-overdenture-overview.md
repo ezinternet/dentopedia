@@ -61,7 +61,7 @@ Clinical bottom line: denture adhesive cream/powder significantly improves reten
 
 ## 세줄요약
 
-24편 기반 종합: 전통 총의치 평균 수명 10.1년(Taylor 2021); 밀링 CAD/CAM은 기계적 물성·유지력에서 우월하나 환자 만족도·OHRQoL은 세 제작법 동등; IOD 임플란트 수가 가장 큰 보철 결정 변수 — 1-IOD는 2-IOD 대비 보철 합병증 약 2배(Koyama 2025 SR+MA).
+31편 기반 종합: 전통 총의치 평균 수명 10.1년(Taylor 2021); 밀링 CAD/CAM은 기계적 물성·유지력에서 우월하나 환자 만족도·OHRQoL은 세 제작법 동등; IOD 임플란트 수가 가장 큰 보철 결정 변수 — 1-IOD는 2-IOD 대비 보철 합병증 약 2배(Koyama 2025 SR+MA).
 
 어태치먼트: LOCATOR가 합병증 최소; 마그넷은 7.4배 높아 비권고; 바(splinted) 선택 시 CAD/CAM 밀링 티타늄 bar가 최강 근거; PEEK·BioHPP 바는 임플란트주위염 신호로 회피.
 
