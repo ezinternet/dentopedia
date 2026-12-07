@@ -11,11 +11,11 @@ pdf_path: N/A
 pdf_filename: N/A
 source_collection: synthesis
 source_papers:
-  - wiki/immediate-implant/al-amery-2015-cbct-maxillary-incisive-canal-immediate-implants.md
-  - wiki/immediate-implant/behfarnia-2025-anatomic-immediate-implant-mandibular-posterior.md
-  - wiki/immediate-implant/greenstein-2013-managing-buccal-gap-immediate-implant.md
-  - wiki/immediate-implant/askinekinci-2026-bic-surface-immediate-implant-stability.md
-  - wiki/immediate-implant/pannuti-2026-loading-timing-edentulous-maxilla-pro.md
+  - wiki/immediate-implant/anatomic-assessment/al-amery-2015-cbct-maxillary-incisive-canal-immediate-implants.md
+  - wiki/immediate-implant/anatomic-assessment/behfarnia-2025-anatomic-immediate-implant-mandibular-posterior.md
+  - wiki/immediate-implant/gap-grafting/greenstein-2013-managing-buccal-gap-immediate-implant.md
+  - wiki/immediate-implant/primary-stability/askinekinci-2026-bic-surface-immediate-implant-stability.md
+  - wiki/immediate-implant/loading-protocol/pannuti-2026-loading-timing-edentulous-maxilla-pro.md
 tags: [immediate-implant, cbct, incisive-canal, inferior-alveolar-canal, lingual-plate-perforation, buccal-gap, primary-stability, overview]
 ---
 
