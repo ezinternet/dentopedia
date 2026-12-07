@@ -21,7 +21,7 @@ source_wiki:
   - wiki/immediate-implant/esthetic-soft-tissue/chappuis-2015-soft-tissue-alterations.md
   - wiki/immediate-implant/esthetic-soft-tissue/chappuis-2017-dimensional-bone-soft-tissue-post-extraction.md
   - wiki/immediate-implant/araujo-2005-ridge-alterations-immediate-implant-dog.md
-  - wiki/immediate-implant/hamilton-2023-type1a-immediate-implant-immediate-loading-esthetic-sr-ma.md
+  - wiki/immediate-implant/esthetic-soft-tissue/hamilton-2023-type1a-immediate-implant-immediate-loading-esthetic-sr-ma.md
   - wiki/immediate-implant/loading-protocol/wittneben-2023-immediate-implant-loaded-single-crown-sr.md
   - wiki/immediate-implant/gap-grafting/seyssens-2022-immediate-implant-socket-grafting-sr-ma.md
   - wiki/immediate-implant/gap-grafting/sanz-2017-bone-graft-gap-immediate-implant-rct.md
