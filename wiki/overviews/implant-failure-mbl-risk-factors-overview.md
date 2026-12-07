@@ -26,7 +26,7 @@ source_papers:
   - wiki/implants/short-narrow/barausse-2024-4mm-short-implants-posterior-atrophic-8year.md
   - wiki/implants/short-narrow/lee-2009-marginal-bone-single-short-implant.md
   - wiki/implants/loading-protocol/benic-2014-loading-protocols-single-implant-crowns-sr-ma.md
-  - wiki/immediate-implant/gjelvold-2021-immediate-delayed-loading-single-tooth-5year-rct.md
+  - wiki/immediate-implant/loading-protocol/gjelvold-2021-immediate-delayed-loading-single-tooth-5year-rct.md
   - wiki/implants/full-arch/scocca-2026-zygomatic-implants-head-neck-cancer-sr-ma.md
   - wiki/implants/mbl/kumar-2021-marginal-bone-level-changes-meta-analysis.md
   - wiki/implants/canullo-2026-hybrid-funnel-technique-mbl-3year.md
