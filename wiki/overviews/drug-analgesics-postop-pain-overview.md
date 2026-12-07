@@ -10,25 +10,25 @@ source_papers:
   - drug/analgesics/ada-2024-chairside-guide-adult-extraction
   - drug/analgesics/ada-2024-chairside-guide-adult-pulpitis
   - drug/analgesics/miroshnychenko-2023-analgesics-acute-dental-pain
-  - drug/miroshnychenko-2023-dental-extraction-pain-network-meta
-  - drug/feldman-2024-nonopioid-opioid-third-molar-rct
-  - drug/watson-2022-acetaminophen-codeine-ibuprofen-third-molar-sr-ma
-  - drug/moore-2015-single-dose-oral-analgesics-cochrane-overview
-  - drug/moore-2015-otc-oral-analgesics-cochrane-overview
-  - drug/gaballah-2025-ibuprofen-paracetamol-concurrent-alternate-rct
-  - drug/wells-2011-ibuprofen-acetaminophen-endodontic-necrosis-rct
-  - drug/smith-2017-nsaids-postoperative-endodontic-pain
-  - drug/samani-2025-nsaids-endodontic-postoperative-network
-  - drug/di-spirito-2022-endodontic-pain-management-overview
-  - drug/vatankhah-2023-ibuprofen-diclofenac-endodontic-pain-rct
-  - drug/pak-2011-root-canal-pain-prevalence-severity
-  - drug/costa-2015-preemptive-nsaids-third-molar-pain-meta
-  - drug/gousias-2025-preemptive-analgesia-periodontal-implant-sr-ma
-  - drug/kotowska-rodziewicz-2023-nsaids-role-dentistry-review
-  - drug/rainsford-2009-ibuprofen-pharmacology-efficacy-safety-review
-  - drug/etikala-2019-nsaids-periodontal-implant-therapy-review
-  - drug/gomes-2025-nsaids-kidney-toxicity-icu-retrospective
-  - drug/zingel-2025-nsaids-cardiovascular-risk-inflammatory-arthritis
+  - drug/analgesics/miroshnychenko-2023-dental-extraction-pain-network-meta
+  - drug/analgesics/feldman-2024-nonopioid-opioid-third-molar-rct
+  - drug/analgesics/watson-2022-acetaminophen-codeine-ibuprofen-third-molar-sr-ma
+  - drug/analgesics/moore-2015-single-dose-oral-analgesics-cochrane-overview
+  - drug/analgesics/moore-2015-otc-oral-analgesics-cochrane-overview
+  - drug/analgesics/gaballah-2025-ibuprofen-paracetamol-concurrent-alternate-rct
+  - drug/analgesics/wells-2011-ibuprofen-acetaminophen-endodontic-necrosis-rct
+  - drug/analgesics/smith-2017-nsaids-postoperative-endodontic-pain
+  - drug/analgesics/samani-2025-nsaids-endodontic-postoperative-network
+  - drug/analgesics/di-spirito-2022-endodontic-pain-management-overview
+  - drug/analgesics/vatankhah-2023-ibuprofen-diclofenac-endodontic-pain-rct
+  - endodontics/pak-2011-root-canal-pain-prevalence-severity
+  - drug/analgesics/costa-2015-preemptive-nsaids-third-molar-pain-meta
+  - drug/analgesics/gousias-2025-preemptive-analgesia-periodontal-implant-sr-ma
+  - drug/analgesics/kotowska-rodziewicz-2023-nsaids-role-dentistry-review
+  - drug/analgesics/rainsford-2009-ibuprofen-pharmacology-efficacy-safety-review
+  - drug/analgesics/etikala-2019-nsaids-periodontal-implant-therapy-review
+  - drug/analgesics/gomes-2025-nsaids-kidney-toxicity-icu-retrospective
+  - drug/analgesics/zingel-2025-nsaids-cardiovascular-risk-inflammatory-arthritis
   - drug/analgesics/altuhafy-2026-tenoxicam-postoperative-dental-pain-sr
   - drug/analgesics/kelidari-2026-single-dose-oral-postoperative-endodontic-pain-sr-ma
   - drug/analgesics/magesty-2026-adverse-events-oral-analgesics-third-molar-nma
