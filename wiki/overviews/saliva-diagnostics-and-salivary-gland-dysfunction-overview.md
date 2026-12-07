@@ -7,12 +7,12 @@ tags: [saliva, salivary-gland, salivary-diagnostics, salivaomics, liquid-biopsy,
 source_wiki:
   - wiki/oral-medicine/salivary-chemosensory/nonaka-2023-saliva-diagnostics-salivaomics-exosomics-liquid-biopsy.md
   - wiki/oral-medicine/salivary-chemosensory/li-2024-salivary-diagnostics-opportunities-challenges.md
-  - wiki/oral-medicine/kim-2023-xerostomia-cellular-targets.md
+  - wiki/oral-medicine/salivary-chemosensory/kim-2023-xerostomia-cellular-targets.md
   - wiki/drug/systemic-disease/mawardi-2023-semaglutide-associated-hyposalivation-case-series.md
-  - wiki/oral-medicine/poudel-2026-xerostomia-dental-treatment-outcomes-sr.md
-  - wiki/oral-medicine/ramirez-martinez-acitores-2020-antihypertensive-xerostomia-salivary-flow-sr.md
-  - wiki/oral-medicine/tsuchiya-2023-covid-19-oral-sequelae-gustatory-saliva.md
-  - wiki/oral-medicine/sijan-gobeljic-2020-sjogren-chemosensory-oral-disorders-cross-sectional.md
+  - wiki/oral-medicine/salivary-chemosensory/poudel-2026-xerostomia-dental-treatment-outcomes-sr.md
+  - wiki/oral-medicine/salivary-chemosensory/ramirez-martinez-acitores-2020-antihypertensive-xerostomia-salivary-flow-sr.md
+  - wiki/oral-medicine/salivary-chemosensory/tsuchiya-2023-covid-19-oral-sequelae-gustatory-saliva.md
+  - wiki/oral-medicine/salivary-chemosensory/sijan-gobeljic-2020-sjogren-chemosensory-oral-disorders-cross-sectional.md
   - wiki/drug/systemic-disease/maftei-2021-salivary-markers-hba1c-type2-diabetes-extraction.md
   - wiki/drug/systemic-disease/shiboski-2016-acr-eular-sjogren-classification-criteria.md
 ---
