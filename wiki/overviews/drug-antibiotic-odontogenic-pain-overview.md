@@ -13,7 +13,7 @@ source_papers:
   - drug/antibiotics/teoh-2021-oral-antibiotic-empirical-acute-dentoalveolar-infections
   - drug/antibiotics/goel-2020-antibiotic-prescriptions-in-pediatric-dentistry
   - drug/antibiotics/law-2026-antibiotics-after-non-surgical-root
-  - oral-surgery/schmidt-2021-pericoronitis-management-antibiotic-prescribing-recommendations
+  - oral-surgery/third-molar/schmidt-2021-pericoronitis-management-antibiotic-prescribing-recommendations
   - drug/antibiotics/momand-2024-antibiotic-prophylaxis-early-implant-failure
   - drug/antibiotics/esposito-2026-antibiotics-implant-placement-cochrane-pub5
 evidence_level: synthesis
