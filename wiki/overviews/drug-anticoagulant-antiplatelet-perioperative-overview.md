@@ -6,22 +6,22 @@ date: 2026-09-14
 category: [overviews]
 tags: [anticoagulant, antiplatelet, VKA, DOAC, warfarin, heparin, DAPT, tranexamic-acid, trough-timing, hemophilia, patient-education, oral-surgery, dental-extraction, overview]
 source_papers:
-  - drug/inchingolo-2024-anticoagulation-therapy-dental-practice-sr
-  - drug/moldovan-2023-anticoagulant-oral-surgery-bleeding-sr
-  - drug/lu-2018-warfarin-antiplatelet-dental-extraction-management
+  - drug/anticoagulants/inchingolo-2024-anticoagulation-therapy-dental-practice-sr
+  - drug/anticoagulants/moldovan-2023-anticoagulant-oral-surgery-bleeding-sr
+  - drug/anticoagulants/lu-2018-warfarin-antiplatelet-dental-extraction-management
   - drug/anticoagulants/aframian-2007-management-dental-patients-taking-common
-  - drug/krishnan-2024-bleeding-uninterrupted-single-dual-antiplatelet
-  - drug/guardieiro-2023-chitosan-cellulose-hemostasis-dapt-rct
-  - drug/shah-2022-perioperative-antiplatelet-therapy-sr-ma
-  - drug/lim-2020-antithrombotic-gi-endoscopy-korean-guideline
-  - drug/cho-2014-antithrombotic-secondary-prevention-ischemic-stroke-korean
-  - drug/uspstf-2022-aspirin-cardiovascular-disease-prevention
-  - drug/gupta-2022-dental-management-cardiovascular-disease
-  - drug/catella-lawson-2001-cyclooxygenase-inhibitors-aspirin-nejm
-  - drug/renda-2006-celecoxib-ibuprofen-aspirin-antiplatelet
-  - drug/hohlfeld-2008-pyrazolinone-aspirin-antiplatelet-pharmacology
-  - drug/yokoyama-2013-nsaids-antiplatelet-aspirin-interaction
-  - drug/liu-2024-jak2-clonal-hematopoiesis-arterial-thrombosis-platelet
+  - drug/anticoagulants/krishnan-2024-bleeding-uninterrupted-single-dual-antiplatelet
+  - drug/anticoagulants/guardieiro-2023-chitosan-cellulose-hemostasis-dapt-rct
+  - drug/anticoagulants/shah-2022-perioperative-antiplatelet-therapy-sr-ma
+  - drug/anticoagulants/lim-2020-antithrombotic-gi-endoscopy-korean-guideline
+  - drug/anticoagulants/cho-2014-antithrombotic-secondary-prevention-ischemic-stroke-korean
+  - drug/anticoagulants/uspstf-2022-aspirin-cardiovascular-disease-prevention
+  - drug/anticoagulants/gupta-2022-dental-management-cardiovascular-disease
+  - drug/anticoagulants/catella-lawson-2001-cyclooxygenase-inhibitors-aspirin-nejm
+  - drug/anticoagulants/renda-2006-celecoxib-ibuprofen-aspirin-antiplatelet
+  - drug/anticoagulants/hohlfeld-2008-pyrazolinone-aspirin-antiplatelet-pharmacology
+  - drug/anticoagulants/yokoyama-2013-nsaids-antiplatelet-aspirin-interaction
+  - drug/anticoagulants/liu-2024-jak2-clonal-hematopoiesis-arterial-thrombosis-platelet
   - drug/anticoagulants/dou-2025-bleeding-dentoalveolar-doac-vka-sr-ma
   - drug/anticoagulants/xiang-2026-continuous-interrupted-doac-minimal-bleeding-sr-ma
   - drug/anticoagulants/izzetti-2024-doac-bleeding-management-tooth-extraction-prospective
@@ -77,7 +77,7 @@ agenda: agenda/2026-05-27_drug-overview-split.md
 
 ## Three-line Summary
 
-Synthesis of 34 papers on perioperative management of anticoagulants, antiplatelets, and heparin for dental procedures: do not routinely interrupt these drugs — thromboembolic risk (stroke, MI, stent thrombosis) outweighs dental bleeding risk; bridging therapy only increases bleeding without reducing thrombosis (Moldovan 2023); continue VKA when INR ≤3.5, continue DOACs for simple extractions (Kim 2024 n=293 retrospective + Izzetti 2024 n=49 prospective — suspension confers no bleeding benefit; Dou 2025 SR+MA 29 studies n=29,212 — uninterrupted DOAC vs VKA bleeding RR 0.79; dabigatran most favorable RR 0.40).
+Synthesis of 38 papers on perioperative management of anticoagulants, antiplatelets, and heparin for dental procedures: do not routinely interrupt these drugs — thromboembolic risk (stroke, MI, stent thrombosis) outweighs dental bleeding risk; bridging therapy only increases bleeding without reducing thrombosis (Moldovan 2023); continue VKA when INR ≤3.5, continue DOACs for simple extractions (Kim 2024 n=293 retrospective + Izzetti 2024 n=49 prospective — suspension confers no bleeding benefit; Dou 2025 SR+MA 29 studies n=29,212 — uninterrupted DOAC vs VKA bleeding RR 0.79; dabigatran most favorable RR 0.40).
 
 For DOACs vs minimal-risk procedures, both continuous and brief interruption are acceptable (Xiang 2026 SR+MA 24 studies n=8,663 — high-quality RCTs show no difference; procedural extent — >3 teeth, flap, osteotomy — drives bleeding more than suspension decision); obtain cardiology consult before altering dual antiplatelet therapy (DAPT) though uninterrupted DAPT extraction is safe even within 1 year post-stent (Yari 2023 n=100); use 4.8% tranexamic-acid (TXA) mouthwash as first-line local hemostasis (10 mL × 2 min × 4×/day × 7 days); oxidized cellulose > gelatin sponge as socket dressing in anticoagulated patients (Al-Suliman 2025).
 
@@ -85,7 +85,7 @@ Beyond the interrupt-or-not question, three axes now carry practical weight: app
 
 ## 세줄요약
 
-항응고제(anticoagulant)·항혈소판제(antiplatelet)·헤파린(heparin) 34편 통합: 루틴 치과 처치 시 중단 불필요 — 혈전색전증(뇌졸중·심근경색·스텐트 혈전증) 위험 > 치과 출혈 위험; 브리징 요법(Bridging Therapy)은 출혈만 증가(Moldovan 2023); 비타민K 길항제(Vitamin K Antagonist, VKA) INR ≤3.5 지속, 직접경구항응고제(Direct Oral Anticoagulant, DOAC) 단순 발치 지속(Kim 2024·Izzetti 2024 중단=출혈 감소 없음; Dou 2025 n=29,212 비중단 DOAC vs VKA RR 0.79; 다비가트란 최우수 RR 0.40).
+항응고제(anticoagulant)·항혈소판제(antiplatelet)·헤파린(heparin) 38편 통합: 루틴 치과 처치 시 중단 불필요 — 혈전색전증(뇌졸중·심근경색·스텐트 혈전증) 위험 > 치과 출혈 위험; 브리징 요법(Bridging Therapy)은 출혈만 증가(Moldovan 2023); 비타민K 길항제(Vitamin K Antagonist, VKA) INR ≤3.5 지속, 직접경구항응고제(Direct Oral Anticoagulant, DOAC) 단순 발치 지속(Kim 2024·Izzetti 2024 중단=출혈 감소 없음; Dou 2025 n=29,212 비중단 DOAC vs VKA RR 0.79; 다비가트란 최우수 RR 0.40).
 
 이중 항혈소판요법(Dual Antiplatelet Therapy, DAPT) 변경 전 심장내과 협진 필수, 단 스텐트 1년 내 비중단 발치 안전(Yari 2023 n=100); 1차 국소 지혈제는 트라넥삼산(Tranexamic Acid, TXA) 4.8% 양치액(10mL×2분×4회/일×7일); socket dressing은 산화셀룰로오스(Surgicel) > 젤라틴 스폰지(Gelfoam, Al-Suliman 2025); Xiang 2026 SR+MA(n=8,663) — 침습도 최소 시술에서 지속·단기 중단 모두 허용, 시술 침습도가 중단 여부보다 출혈 결정.
 
