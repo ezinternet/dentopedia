@@ -8,7 +8,7 @@ source: ""
 category: [overviews]
 evidence_level: synthesis
 source_collection: internal
-tags: [ian-injury, lingual-nerve, nerve-injury, paresthesia, hypoesthesia, photobiomodulation, pbm, dexamethasone, vitamin-b12, methylcobalamin, ginkgo-biloba, dental-pulp-stem-cells, dpsc, sensory-stimulation, implant, third-molar, oral-surgery, nerve-regeneration, articaine, nerve-block, fascicle-count, delayed-paresthesia, implant-retrieval, overview]
+tags: [ian-injury, interforaminal, incisive-nerve, anterior-loop, lingual-nerve, nerve-injury, paresthesia, hypoesthesia, photobiomodulation, pbm, dexamethasone, vitamin-b12, methylcobalamin, ginkgo-biloba, dental-pulp-stem-cells, dpsc, sensory-stimulation, implant, third-molar, oral-surgery, nerve-regeneration, articaine, nerve-block, fascicle-count, delayed-paresthesia, implant-retrieval, overview]
 relations:
   - type: extends
     target: keykha-2024-iatrogenic-paresthesia-mandibular-treatment-sr
@@ -30,6 +30,9 @@ relations:
 > - **36시간 규칙의 경계조건(Baskaran 2024, 증례보고 n=1)**: 임플란트 첨단이 하악관에 **접촉만** 한(신경내 침습 없음) 65세 남성에서 **2년 경과 후** 제거했음에도 6주 내 완전 회복(3주 50% → 4주 70% → 6주 100%, 작열감 VAS 6→0). 임플란트주위염(Peri-implantitis, 탐침깊이 5 mm)에 의한 환상 골소실이 골유착된 임플란트의 제거를 용이하게 했다. 즉 결정 변수는 경과 시간만이 아니라 **손상 유형(접촉·압박 vs 신경내 침습·절단)**일 수 있다 — 다만 n=1이며, 36시간 원칙을 미루는 근거로 삼아서는 안 된다(장기 경과 증례를 "치료 불가"로 단정하지 않는 근거일 뿐).
 > - **제3의 원인 경로 — 마취 차단술 관련 지각이상(Ahmad 2018, 서술 리뷰)**: 임플란트·발치 외에 하치조신경 전달마취(Inferior Alveolar Nerve Block) 자체가 독립적 원인 경로다. 설신경(Lingual Nerve, LN) 신경다발 수 7–39개(평균 20) vs IAN 3–14개(평균 7.2) — 신경다발 수 변이가 해부학적 위험인자로 제시됨; 하악 전달마취 후 신경병증의 **89%가 설신경**(모의 주사 관통률 4.5%, 설측 치조정 직접 접촉 62%, 주사 중 "전기충격" 감각 31/134 = 23.1%). 아티카인(Articaine) 4%가 1999–2008년 지각이상 보고의 59%(연구 간 33–71%)를 차지했으나 **동물·세포 연구에서는 신경독성 우위가 확인되지 않음 — 미해결 논쟁(gray zone)이지 정설이 아니다.** 대부분 수일–수개월 내 회복, 6개월 초과 지속은 드묾.
 > - **지연발현형(delayed-onset) 지각이상(Doh 2018, 증례보고 n=1)**: 하악 제3대구치 발치 **2주 후**에 발현한 IAN 지각이상 — 술중·즉시 발현이 아니다(솔방향검사 7/10, 침자극 5/10 vs 대조 10/10, 2점식별 15 mm vs 12 mm; CBCT상 하악관 상방 피질골 불연속, 혈병 부분 소실). 제안 기전은 직접 기계적·열적 손상이 아니라 **혈병 붕괴에 따른 헤모글로빈 유리 + 국소 염증**(건성치조와(Alveolar Osteitis) 유사 과정). 소염제·스테로이드 투여 후 신경실조(Neuropraxia) 경과대로 발현 6주에 완전 회복. 임상 함의: **퇴원 시 정상 신경감각검사가 이후 손상 발현을 배제하지 않는다**; 영상에서 지속적 기계적 원인이 없다면 Axis 3의 긴급 감압 논리가 아니라 수주 단위 신경실조 예후로 다룬다.
+> - **이공 사이(interforaminal) 부위 — 신경이 둘, 결과도 둘(Axis 2B)**: 이공 앞쪽 드릴링은 ① 전방고리(Anterior Loop, AL; 아직 나가지 않은 이신경) → 아랫입술·턱 감각이상, IAN 손상과 동일하게 36시간 원칙 적용, ② 하악 절치관(Mandibular Incisive Canal, MIC; 절치신경) → 앞니 치수·치근단 문제와 국소 감각 변화 — 서로 다른 결과다. AL 유병률은 메타분석 51–53%·평균 2.08 mm(Hui 2022), 단일 CBCT 연구 93.57%(Yang 2017)로 집단·정의에 따라 크게 달라 **"이공에서 몇 mm 앞은 안전" 같은 고정 규칙은 없다 — 환자별 CBCT로 추적**. Yang 2017 제안 안전역: 이공 전방 4 mm·하방 8 mm·하연 위 10 mm.
+> - **절치신경 손상의 결과는 대리지표뿐**: 임플란트 드릴링으로 절치신경만 다친 결과를 본 연구는 위키에 없다. 이부 골채취(절치 신경혈관다발 절단) 장기추적에서 연조직 감각 저하 7.6%, 인접치 418개 중 치근단 병소 1.0%·치조백선 증가 1.7%(Weibull 2008); 소아 구순구개열 30명 중 하악 절치 근관치료 문제 3명 → 치수 괴사 위험 고지 권고(Booij 2005); 임플란트가 절치관을 관통해 불편감을 호소한 증례 1건(Kohavi 1996). 즉 입술 마비보다는 **앞니 치수 문제 + 국소 감각 변화** 쪽이며 빈도는 낮다.
+> - **"전치부 임플란트가 신경손상 위험이 더 크다"는 인용 금지**: Padmanabhan 2020 메타분석(9편·n=2,112, 조율 4.9%)의 전방-후방 위험차 −0.02 (95% CI −0.21~0.16)는 0을 포함하고 2편뿐이며, 초록 P=0.05와 본문 P>0.05가 어긋난다 — 전방-후방 차이는 **미확립**. 이공 사이에서 생명을 위협하는 합병증은 신경이 아니라 설측 피질골 천공에 의한 설하동맥 출혈·기도폐쇄다(Sfondrini 2024).
 > - **약물 관리(Pharmacology)**: ① 덱사메타손(Dexamethasone): 수술 중·수술 직후 국소/전신 투여가 뉴로파직 통증·염증 억제 — **조기 투여만 유효**, 확립된 신경병증에는 효과 없음(Han 2010, 동물). ② 비타민 B12/메틸코발라민(Methylcobalamin): COX 억제·BDNF 증가·수초재생 → 신경병증 통증 감소 및 회복 촉진, keykha SR에서 paresthesia RCT 효과 확인(Buesing 2019, review; Zhang 2020, animal). ③ 은행잎(Ginkgo biloba, EGb): 용량 의존적 말초신경재생 촉진(쥐 모델; 200 > 100 > 50 mg/kg/d), 감각 재생 거리·전도 속도·근육량 모두 개선(Lin 2007, animal) — 인간 임상 검증 필요.
 > - **광생물조절(PBM, Photobiomodulation)**: 808 nm, 9 J/site, 격일 15회 + 메코발라민 병용 → 30일째 이점식별(TPD) −2.6–3.2 mm 개선 vs 위약 −0.8 mm; SWME 1등급 이상 개선 80–85% vs 25%(Ma 2026, RCT, n=60). SR 분석(Keykha 2024, 7 RCT): PBM·비타민 B12·코르티코스테로이드 모두 회복 촉진 — 표준은 없으나 PBM이 가장 일관적.
 > - **전임상 재생 프런티어(Axis 4D, 아직 임상 아님)**: ① 치수줄기세포(Dental Pulp Stem Cell, DPSC) 세포치료 — DPSC 탑재 도관이 원숭이 12개월 모델에서 수초·CMAP 회복을 자가이식에 근접하게 개선; 기전은 터널링 나노튜브(TNT)를 통한 **기능성 미토콘드리아 전달**로 슈반세포 파이롭토시스 구제(mtDNA 결핍 DPSC는 전달해도 구제 실패 → 미토콘드리아가 기능적이어야 함), TNFα 전처리로 효과 증강. 세포원은 **발치한 사랑니**(자가·저면역원성)(Zheng 2025). ② 감각자극 재활 — 삼차신경 감각 입력이 안면 운동회복에 필수이며, 단순 도수 감각자극이 병적 다중신경지배를 절반(53%→22%)으로 줄임(Rink-Notzon 2022, 랫드·안면신경). 둘 다 **동물 근거뿐** — 연구 방향이지 프로토콜 아님.
@@ -39,7 +42,7 @@ relations:
 
 ## Three-line Summary
 
-Synthesis of 18 papers (3 SR, 1 RCT, 5 narrative reviews, 3 case reports/series, 1 retrospective case-control, 5 animal/preclinical studies) on iatrogenic IAN/LN injury from dental implants, third-molar extraction, mandibular block injection, and orthognathic surgery — covering epidemiology, Seddon/Sunderland classification, the three etiologic pathways (implant, extraction, anesthetic block), time-critical management (the 36-hour window and its boundary conditions), pharmacological/physical treatments (dexamethasone, vitamin B12/methylcobalamin, PBM, ginkgo biloba), and the preclinical regeneration frontier (DPSC mitochondrial-transfer cell therapy, sensory-stimulation-driven recovery).
+Synthesis of 25 papers (5 SR/SR+MA, 1 RCT, 6 narrative reviews, 4 case reports/series, 3 retrospective studies, 1 cross-sectional CBCT study, 5 animal/preclinical studies) on iatrogenic IAN/LN injury from dental implants, third-molar extraction, mandibular block injection, and orthognathic surgery — covering epidemiology, Seddon/Sunderland classification, the three etiologic pathways (implant, extraction, anesthetic block), the interforaminal zone (anterior loop vs incisive canal — different nerves, different deficits), time-critical management (the 36-hour window and its boundary conditions), pharmacological/physical treatments (dexamethasone, vitamin B12/methylcobalamin, PBM, ginkgo biloba), and the preclinical regeneration frontier (DPSC mitochondrial-transfer cell therapy, sensory-stimulation-driven recovery).
 
 Implant-related neuropathy occurs in 12% at 1 week resolving to 5% at 3 months (SR, n=503–662); implant removal within 36 hours is the single most critical intervention for direct IAN contact (SR of 6 studies, n=157: 47% diagnosed <36 h, 43% diagnosed >6 months with no recovery, full recovery consistent when treated <48 h); PBM and vitamin B12 each independently accelerate sensory recovery in the established-injury phase (SR: 7 RCTs; RCT: n=60, TPD −2.6 mm vs −0.8 mm sham); dexamethasone is effective only when administered early.
 
@@ -47,7 +50,7 @@ No universal treatment guideline exists; all therapies rest on small RCTs with h
 
 ## 세줄요약
 
-18편 종합(SR 3, RCT 1, 서술 리뷰 5, 증례보고/증례군 3, 후향적 환자-대조 1, 동물/전임상 5): 임플란트·사랑니·하악 전달마취·악교정 수술 후 하치조신경(IAN)/설신경(LN) 손상의 역학·Seddon/Sunderland 분류·3대 원인 경로(임플란트·발치·마취 차단술)·시간 기반 관리(36시간 창과 그 경계조건)·약물(덱사메타손·비타민 B12·메틸코발라민·은행잎)·광생물조절(PBM)·전임상 재생 프런티어(치수줄기세포 미토콘드리아 전달 세포치료·감각자극 유도 회복) 종합.
+25편 종합(SR/SR+MA 5, RCT 1, 서술 리뷰 6, 증례보고/증례군 4, 후향적 3, 단면 CBCT 1, 동물/전임상 5): 임플란트·사랑니·하악 전달마취·악교정 수술 후 하치조신경(IAN)/설신경(LN) 손상의 역학·Seddon/Sunderland 분류·3대 원인 경로(임플란트·발치·마취 차단술)·이공 사이 부위(전방고리 vs 절치관)·시간 기반 관리(36시간 창과 그 경계조건)·약물(덱사메타손·비타민 B12·메틸코발라민·은행잎)·광생물조절(PBM)·전임상 재생 프런티어(치수줄기세포 미토콘드리아 전달 세포치료·감각자극 유도 회복) 종합.
 
 임플란트 후 신경병증: 1주 12% → 3개월 5% (SR, n=503–662); 직접 IAN 접촉 시 36시간 이내 임플란트 제거가 단일 최대 회복 레버(SR 6편·n=157: <36 h 진단 47%, >6개월 진단 43%는 전례 회복 없음, <48 h 치료 시 완전 회복 일관); PBM·비타민 B12 모두 독립적으로 감각 회복 촉진(SR: 7 RCT; RCT: n=60, TPD −2.6 mm vs 위약 −0.8 mm); 덱사메타손은 조기 투여 시만 유효.
 
@@ -143,6 +146,35 @@ Ahmad lists fascicle-count variability as a *potential* anatomical risk factor a
 5. **Neurosensory testing**: test the chin/lip before patient discharge; any new hypoesthesia requires OPG/CT same day
 
 **Kammerer 2024** adds: the IAN canal can loop anteriorly beyond the mental foramen — CBCT is the only way to detect this variant and avoid "safe" anterior placements that actually violate the canal.
+
+### 2B. The anterior (interforaminal) mandible — two different nerves, two different failure modes
+
+The interforaminal region is often treated as the "safe" implant zone because the IAN has already left the bone. That framing is incomplete: drilling mesial to the mental foramen can meet **two distinct structures with different consequences**, and the evidence base for each is very different.
+
+| Structure hit | What it supplies | Expected deficit | Evidence the wiki holds |
+|---|---|---|---|
+| **Anterior loop (AL)** — the mental nerve before it exits | Lower lip, chin skin, labial gingiva | Lip/chin paresthesia — managed exactly as IAN injury (Axes 3–6, 36-h window) | Anatomy SR+MA + CBCT morphometry; outcomes borrowed from IAN literature |
+| **Mandibular incisive canal (MIC)** — the intrabony continuation to canine/incisors | Pulp and periodontium of anterior teeth | Altered tooth sensibility, apical pathology / pulp-necrosis risk, local discomfort — usually not lip numbness | **No study isolates incisive-nerve injury from implant drilling**; only chin-harvest proxies, one case report and one review |
+
+**How far forward the danger extends (anatomy).**
+- [[radiology/hui-2022-anterior-caudal-loop-mental-nerve-sr-ma]] (SR+MA, 21 CBCT studies, abstract-only): AL pooled prevalence 51% (patient level; 31–71%) / 53% (side level), mean AL length **2.08 mm** (1.46–2.70); a caudal loop was present in 100% (mean 4.73 mm). No association with age, sex, side or dentition status.
+- [[radiology/yang-2017-interforaminal-nerve-canals-cbct-safe-zone]] (CBCT, 824 hemimandibles, abstract-only): AL 93.57%, MIC 97.33%; MIC mean length 9.97 ± 5.15 mm, running closer to the buccal cortex and inferior border. Proposed safe zone: **4 mm anterior and 8 mm inferior to the mental foramen, and 10 mm above the inferior border**; chin harvest ≥10 mm below the apices with depth ≤4 mm.
+- The AL prevalence gap (≈50% pooled vs 94% in Yang) reflects loop definition and population, not a contradiction to resolve — both papers say the same thing for planning: **a fixed "x mm mesial to the foramen" rule is not safe; measure the individual patient on CBCT.** This sharpens Kammerer 2024's statement above and is consistent with [[radiology/menditti-2025-real-anatomy-mandibular-canal]], which places the incisive canal in the anterior segment of the mandibular canal.
+- [[oral-surgery/nerve-injury/mraiwa-2003-anterior-mandible-anatomic-challenges-implant]] (narrative review, abstract-only): the MIC carries a **true neurovascular bundle**; neurosensory disturbance *and* haemorrhage after anterior-mandible implant surgery are attributable to the MIC, the lingual foramen and the anterior loop. The haemorrhage side of the same anatomy is [[oral-surgery/sfondrini-2024-floor-of-the-mouth-hemorrhage]] (lingual cortical perforation → sublingual artery → airway compromise) — in this region the life-threatening complication is vascular, not neural.
+
+**What happens when the incisive bundle is injured (consequences — proxy evidence).**
+- [[oral-surgery/nerve-injury/kohavi-1996-atypical-incisive-nerve-implant-case]] (case report, n=1, abstract-only): two anterior mandibular implants passed through a cortically bounded incisive canal visible on cross-sectional CT; the patient complained of **discomfort**. The only direct implant–incisive-nerve observation the wiki holds; management and outcome are not reported in the abstract.
+- [[bone-regeneration/weibull-2008-chin-bone-harvesting-morbidity-long-term]] (retrospective, 46 patients at mean 7.5 y, abstract-only): symphysis harvest — which transects the incisive bundle — left impaired soft-tissue tactility/sensitivity in **7.6%**; of 418 adjacent teeth, **1.0%** developed apical pathology and **1.7%** increased lamina dura. Chin skin was the most frequently affected; lip and teeth less so; subjective symptoms exceeded clinical findings but rarely affected daily life.
+- [[bone-regeneration/booij-2005-chin-bone-harvesting-morbidity-cleft]] (retrospective, n=30 cleft children, abstract-only): transient donor-site sensory disturbance in 3, slight symphyseal sensibility disorder in 2, and an **endodontic problem in a lower incisor in 3** — the authors recommend consenting for sensibility change and **pulp necrosis**. Paediatric population; generalisation to adult implant patients is limited.
+- Reading these together: incisive-bundle injury mostly expresses as **anterior-tooth pulp and periapical consequences plus local sensibility change**, at low rates and with modest functional impact — a different clinical picture from the lip/chin anaesthesia of AL/IAN injury. All three sources are proxies (graft harvest, a single case); the magnitude for an implant osteotomy that clips the canal is not measured anywhere in the wiki.
+
+**Do not cite "anterior implants carry a higher nerve-injury risk."** [[oral-surgery/nerve-injury/padmanabhan-2020-neurosensory-disturbance-mandibular-implant-ma]] (SR+MA, 9 prospective studies, n=2,112) pooled mandibular-implant neurosensory disturbance at 105/2,112 (crude 4.9%; 13.50/100 person-years, I² 99.8%) with recovery 51.30/100 person-years and persistent NSD 18.67/100 person-years. Its headline that anterior implants are riskier rests on a risk difference of **−0.02 (95% CI −0.21 to 0.16)** from only 2 studies — the interval crosses zero, the abstract's P = 0.05 conflicts with the Discussion's P > 0.05, and the event counts disagree between its tables. The defensible reading is: **anterior-vs-posterior risk is not established**, and the paper contains no incisive-nerve data. Its symptom profile (lower-lip paresthesia and numbness dominant, gingival tingling) is consistent with the IAN/mental-nerve picture above.
+
+**Clinical reading for the interforaminal zone.**
+1. CBCT before any implant or harvest mesial to the foramen — trace the AL and the MIC rather than applying a fixed margin.
+2. Planning near the MIC in a **dentate** patient: inform about anterior-tooth sensibility change and pulp-necrosis risk; consider follow-up pulp sensibility testing of adjacent canines/incisors. (Clinical reasoning from Weibull/Booij proxies — not a tested protocol.)
+3. New lip/chin numbness after an anterior implant = treat as AL/mental-nerve injury → Axis 3 (36-h imaging and removal decision).
+4. Perforating the lingual cortex here is primarily a **haemorrhage/airway** risk (Sfondrini 2024), not a nerve one.
 
 ---
 
@@ -300,6 +332,7 @@ Two preclinical papers extend the conduit/Schwann-cell theme of Zhang 2020 beyon
 PREVENTION
 ├── ≥2 mm radiographic safety margin from IAN canal
 ├── CBCT for high-risk cases (short ridge, anterior loop, curved canal)
+├── Interforaminal: trace AL + incisive canal on CBCT; no fixed mesial margin (Axis 2B)
 └── Test neurosensory before patient leaves chair
 
 INTRAOPERATIVE alert (paresthesia/bleeding/resistance change)
@@ -342,11 +375,24 @@ WEEKS 1–12 (established paresthesia)
 | PBM | Ma 2026 RCT (n=60) + Keykha SR | Low (small RCTs, high RoB) |
 | Ginkgo biloba | Lin 2007 (rat) | Preclinical only |
 | Surgical repair | Kammerer 2024 review | Expert consensus |
+| Anterior loop / incisive canal anatomy | Hui 2022 SR+MA (21 studies) + Yang 2017 CBCT (824 hemimandibles) | Moderate for anatomy (abstract-only; high between-population variability) |
+| Incisive-nerve injury consequences | Weibull 2008 + Booij 2005 (chin-harvest proxies) + Kohavi 1996 (n=1) | Very low (indirect; no implant-specific study) |
+| Anterior vs posterior NSD risk | Padmanabhan 2020 SR+MA (2 studies for this comparison) | Not established (CI crosses zero) |
 
-**Key evidence gap**: only 1 RCT addresses management of implant-specific IAN injury (Reus 2024); the rest are generalized paresthesia treatments. Clinical guidelines urgently need prospective, powered RCTs.
+**Key evidence gap**: no study isolates incisive-nerve injury from implant drilling (Axis 2B relies on graft-harvest proxies). Only 1 RCT addresses management of implant-specific IAN injury (Reus 2024); the rest are generalized paresthesia treatments. Clinical guidelines urgently need prospective, powered RCTs.
 
 ## Related Papers
 
+
+### 신규 ingest cluster (2026-12-08) — interforaminal / incisive nerve (Axis 2B)
+
+- [[oral-surgery/nerve-injury/padmanabhan-2020-neurosensory-disturbance-mandibular-implant-ma]] — SR+MA (9 studies, n=2,112): crude NSD 4.9%; anterior-vs-posterior RD −0.02 (95% CI −0.21 to 0.16) — "anterior riskier" not supported
+- [[oral-surgery/nerve-injury/mraiwa-2003-anterior-mandible-anatomic-challenges-implant]] — narrative review: MIC is a true neurovascular bundle; NSD and haemorrhage in the anterior mandible
+- [[oral-surgery/nerve-injury/kohavi-1996-atypical-incisive-nerve-implant-case]] — case report: implants through the incisive canal → discomfort
+- [[bone-regeneration/weibull-2008-chin-bone-harvesting-morbidity-long-term]] — chin-harvest long-term morbidity (proxy): soft-tissue sensibility 7.6%, apical pathology 1.0% of adjacent teeth
+- [[bone-regeneration/booij-2005-chin-bone-harvesting-morbidity-cleft]] — chin-harvest morbidity in cleft children (proxy): lower-incisor endodontic problems 3/30
+- [[radiology/hui-2022-anterior-caudal-loop-mental-nerve-sr-ma]] — SR+MA: AL prevalence 51–53%, mean 2.08 mm; caudal loop 100%
+- [[radiology/yang-2017-interforaminal-nerve-canals-cbct-safe-zone]] — CBCT 824 hemimandibles: AL 93.57%, MIC 97.33%; safe zone 4 mm anterior / 8 mm inferior to the foramen
 
 ### 신규 ingest cluster (2026-08-06)
 
