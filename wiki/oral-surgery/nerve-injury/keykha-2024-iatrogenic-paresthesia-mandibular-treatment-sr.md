@@ -31,7 +31,7 @@ No gold standard treatment exists; all 7 included RCTs had small sample sizes an
 
 ## Summary
 
-Iatrogenic paresthesia of the inferior alveolar nerve (IAN) and lingual nerve (LN) occurs in 0.26–8.4% and 0.1–22% of relevant dental procedures, respectively. Approximately 18.67% of affected patients develop persistent neurosensory disturbance (NSD) annually. This SR addressed a specific gap: treatments for *late* paresthesia (≥1 week post-procedure), deliberately excluding preemptive or adjunctive-during-procedure interventions.
+Iatrogenic paresthesia of the inferior alveolar nerve (IAN) and lingual nerve (LN) occurs in 0.26–8.4% and 0.1–22% of relevant dental procedures, respectively. Keykha cites Padmanabhan's meta-analysis as an "annual incidence of persistent NSD of 18.67%" — but the source figure is a rate of **18.67 per 100 person-years** among patients who already had NSD after mandibular implant surgery (6 studies; crude 34/90 still affected at ≥1 year), not a percentage of all treated patients per year ([[oral-surgery/nerve-injury/padmanabhan-2020-neurosensory-disturbance-mandibular-implant-ma]]). This SR addressed a specific gap: treatments for *late* paresthesia (≥1 week post-procedure), deliberately excluding preemptive or adjunctive-during-procedure interventions.
 
 From 3122 database records, 7 RCTs were included. Treatments studied: PBM (4 studies), electroacupuncture (1), vitamin B12/pyrimidine ribonucleotides (1 arm within a 3-arm RCT), prednisolone (1). Microsurgery/nerve grafting did not appear in any qualifying RCT.
 
@@ -68,7 +68,7 @@ From 3122 database records, 7 RCTs were included. Treatments studied: PBM (4 stu
 | Electroacupuncture | 1 RCT (Oliveira 2017) | Only tactile sense improved; no EPT/2-pt discrimination benefit |
 | PBM acupuncture | 1 arm (Oliveira 2021) | Inferior to standard PBM and vitamin B12 |
 
-**Persistent NSD annual incidence**: 18.67% (95% CI 14.54–22.79) — substantial burden justifying active treatment
+**Persistent NSD (as cited by Keykha)**: "annual incidence 18.67%" — ⚠️ unit misquote. The original is 18.67/100 person-years (95% CI 14.54–22.79) among implant-related NSD patients only, I² 99.6% (crude 34/90 persistent at ≥1 y); Keykha's text also misprints the upper CI as 2.79. Do not cite it as a per-patient annual percentage; the qualitative point (a substantial minority does not recover spontaneously) stands. See [[oral-surgery/nerve-injury/padmanabhan-2020-neurosensory-disturbance-mandibular-implant-ma]].
 
 ## Related Papers
 
