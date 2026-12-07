@@ -51,7 +51,7 @@ source_wiki:
 
 ## Three-line Summary
 
-Synthesis of 5 papers arguing that isolation (dry field), not the retraction cord per se, is the evidence-backed determinant of cervical composite success: the highest-tier evidence (Miao 2021 Cochrane SR+MA) shows rubber dam vs cotton-roll moisture/microbial control raises 6-month NCCL composite survival (OR 2.29, 95% CI 1.05–4.99, low certainty), while the cord is only one of several tools to achieve a dry field when a subgingival margin allows GCF infiltration.
+Synthesis of 18 papers arguing that isolation (dry field), not the retraction cord per se, is the evidence-backed determinant of cervical composite success: the highest-tier evidence (Miao 2021 Cochrane SR+MA) shows rubber dam vs cotton-roll moisture/microbial control raises 6-month NCCL composite survival (OR 2.29, 95% CI 1.05–4.99, low certainty), while the cord is only one of several tools to achieve a dry field when a subgingival margin allows GCF infiltration.
 
 The decision to use a cord is governed by margin geometry — supragingival/equigingival margins need no cord; only subgingival margins warrant retraction — and this must be weighed against the long-term periodontal cost of subgingival restorative margins (higher plaque, GI, and attachment loss at all 7 survey points, Schätzle 2001 26-year prospective), with deep margin elevation/CMR as the alternative when the margin is already subgingival (ElHaddad 2026 SR+MA: PD MD −0.96 mm, BOP MD −0.52).
 
@@ -59,7 +59,7 @@ Clinical takeaway: goal is dry field, not cord placement; (1) supragingival marg
 
 ## 세줄요약
 
-5편 종합: 치경부 레진 성공의 결정 변수는 치은압배코드(retraction cord)가 아닌 오염·수분 차단(dry field) — Cochrane SR+MA(Miao 2021)에서 러버댐 수분통제가 6개월 NCCL 레진 생존율 향상(OR 2.29, 낮은 근거수준); 코드는 치은연하 마진에서 열구액(GCF)을 막는 여러 수단 중 하나이며 접착 원칙이 목적.
+18편 종합: 치경부 레진 성공의 결정 변수는 치은압배코드(retraction cord)가 아닌 오염·수분 차단(dry field) — Cochrane SR+MA(Miao 2021)에서 러버댐 수분통제가 6개월 NCCL 레진 생존율 향상(OR 2.29, 낮은 근거수준); 코드는 치은연하 마진에서 열구액(GCF)을 막는 여러 수단 중 하나이며 접착 원칙이 목적.
 
 마진 위치가 코드 필요성을 결정: 치은연상 마진 → 코드 불필요; 치은연하 마진에서 GCF가 새는 경우에만 기계적 압배가 의미 있음; 치은연하 충전 마진은 플라크·치은지수(GI)·부착소실을 증가시킴(Schätzle 2001, 26년 전향, 7회 조사 전부 p<0.001) — "격리 위해 깊게"와 "치주 위해 얕게"의 상충.
 
