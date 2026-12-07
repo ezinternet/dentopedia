@@ -6,8 +6,8 @@ date: 2026-09-14
 category: [overviews]
 tags: [local-anesthesia, sedation, moderate-sedation, clinical-practice-guideline, korea, JKDA, PICO, overview, scaffold]
 source_papers:
-  - drug/karm-2023-clinical-practice-guidelines-diagnostic-procedural-sedation
-  - drug/hwang-2023-proposal-clinical-guidelines-local-anesthesia-dentistry
+  - local-anesthesia/karm-2023-clinical-practice-guidelines-diagnostic-procedural-sedation
+  - local-anesthesia/hwang-2023-proposal-clinical-guidelines-local-anesthesia-dentistry
 evidence_level: synthesis
 source: synthesis
 ---
