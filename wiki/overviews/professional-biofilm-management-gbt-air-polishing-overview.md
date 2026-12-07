@@ -4,16 +4,16 @@ type: synthesis
 date: 2026-06-21
 status: done
 source_wiki:
-  - wiki/periodontics/yein-2026-guided-biofilm-therapy-periodontal-efficacy-sr.md
-  - wiki/periodontics/donertas-2026-gbt-subgingival-debridement-gcf-biomarkers.md
-  - wiki/periodontics/cyris-2024-guided-biofilm-therapy-versus-conventional.md
+  - wiki/periodontics/non-surgical-instrumentation/yein-2026-guided-biofilm-therapy-periodontal-efficacy-sr.md
+  - wiki/periodontics/non-surgical-instrumentation/donertas-2026-gbt-subgingival-debridement-gcf-biomarkers.md
+  - wiki/periodontics/non-surgical-instrumentation/cyris-2024-guided-biofilm-therapy-versus-conventional.md
   - wiki/periodontics/stahli-2024-clinical-evaluation-novel-protocol-supportive.md
-  - wiki/periodontics/lodigkeit-2026-periodontal-instrumentation-enamel-cementum-review.md
-  - wiki/periodontics/dvorska-2026-mechanical-instrumentation-hard-tissue-sr.md
-  - wiki/periodontics/ifrim-2026-edta-air-polishing-root-surface-sem.md
-  - wiki/periodontics/hussein-2026-subcutaneous-emphysema-subgingival-air-polishing-case.md
-  - wiki/periodontics/farina-2026-pmpr-biofilm-gingivitis-sr-ma.md
-  - wiki/periodontics/lamont-2018-routine-scale-and-polish-periodontal-health.md
+  - wiki/periodontics/non-surgical-instrumentation/lodigkeit-2026-periodontal-instrumentation-enamel-cementum-review.md
+  - wiki/periodontics/non-surgical-instrumentation/dvorska-2026-mechanical-instrumentation-hard-tissue-sr.md
+  - wiki/periodontics/non-surgical-instrumentation/ifrim-2026-edta-air-polishing-root-surface-sem.md
+  - wiki/periodontics/non-surgical-instrumentation/hussein-2026-subcutaneous-emphysema-subgingival-air-polishing-case.md
+  - wiki/periodontics/non-surgical-instrumentation/farina-2026-pmpr-biofilm-gingivitis-sr-ma.md
+  - wiki/periodontics/non-surgical-instrumentation/lamont-2018-routine-scale-and-polish-periodontal-health.md
   - wiki/implants/peri-implantitis/brunello-2026-nonsurgical-peri-implant-mucositis-sr.md
   - wiki/implants/peri-implantitis/eraydin-tufek-2026-nonsurgical-peri-implantitis-multiarm-rct.md
   - wiki/implants/peri-implantitis/pujarern-2024-biofilm-removal-implant-airflow-erythritol.md
