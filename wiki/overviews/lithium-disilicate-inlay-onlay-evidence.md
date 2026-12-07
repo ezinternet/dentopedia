@@ -16,7 +16,7 @@ tags: [inlay, onlay, partial-coverage, lithium-disilicate, e-max, cad-cam, 3d-pr
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - 후방부 부분피개 수복(인레이·온레이·overlay) 14편을 4축(장기 임상성적·재료 비교·와동/디자인·제작방식)으로 종합한 결정 ladder.
+> - 후방부 부분피개 수복(인레이·온레이·overlay) 22편을 4축(장기 임상성적·재료 비교·와동/디자인·제작방식)으로 종합한 결정 ladder.
 > - 결론 한 줄: 리튬디실리케이트(Lithium Disilicate, e.max)가 10년 95% 이상 생존으로 1선, CAD/CAM 간접레진은 5–7년에 격차 벌어지며 장기 열위, 풀크라운보다 부분피개가 치질보존·예후 모두 우위.
 > - 축1 장기 생존[확인]: LiDiSi 인레이/온레이 10년 95.6%(인레이 93.9% < 온레이 98.3%, 대구치 위험↑, Malament 2021 n=551); 간접 RBC(레진)는 7.8년 84.9% vs LiDiSi 96.8%로 연간실패율 5배 차이(Lempel 2023).
 > - 축2 재료 직접 비교: 1–2년 단기 split-mouth RCT에서는 e.max vs 나노세라믹/하이브리드 차이 NS(Hassan 2024, Souza 2021) — 단기 RCT만 보고 "차이 없다" 판단 금지, 후향 7년+에서 격차 벌어짐.
@@ -38,7 +38,7 @@ Short-term RCTs (1–2 years) show no material difference between e.max and nano
 
 ## 세줄요약
 
-후방부 부분피개 수복(인레이·온레이·overlay) 14편 종합.
+후방부 부분피개 수복(인레이·온레이·overlay) 22편 종합.
 
 리튬디실리케이트(Lithium Disilicate, e.max)가 10년 95% 이상 생존으로 1선;
 
