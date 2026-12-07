@@ -10,10 +10,10 @@ category: [overviews]
 evidence_level: synthesis
 source_collection: internal
 source_papers:
-  - wiki/prosthetic-materials/hamed-2020-screw-vs-cement-implant-sr.md
-  - wiki/prosthetic-materials/tomar-2025-cement-vs-screw-zirconia-crown-sr-ma.md
-  - wiki/prosthetic-materials/khurshid-2025-screw-vs-cement-crown-complications.md
-  - wiki/prosthetic-materials/molinero-mourelle-2026-intermediate-abutments-screw-retained.md
+  - wiki/prosthetic-materials/abutment-screw/hamed-2020-screw-vs-cement-implant-sr.md
+  - wiki/prosthetic-materials/abutment-screw/tomar-2025-cement-vs-screw-zirconia-crown-sr-ma.md
+  - wiki/prosthetic-materials/abutment-screw/khurshid-2025-screw-vs-cement-crown-complications.md
+  - wiki/prosthetic-materials/abutment-screw/molinero-mourelle-2026-intermediate-abutments-screw-retained.md
   - wiki/prosthetic-materials/sheykhian-2026-survival-biological-complications-ceramic-veneered.md
   - wiki/prosthetic-materials/pjetursson-2023-implant-fdp-material-design-outcomes-sr-ma.md
   - wiki/prosthetic-materials/pjetursson-2026-metal-ceramic-all-ceramic-crowns-survival-sr-ma.md
@@ -26,7 +26,7 @@ source_papers:
   - wiki/prosthetic-materials/dasilva-2026-maxillary-lateral-incisor-agenesis-zirconia.md
   - wiki/prosthetic-materials/tomar-2026-prosthetic-complications-complete-arch-umbrella.md
   - wiki/prosthetic-materials/laumacher-2025-lithium-disilicate-single-crowns-overview-sr.md
-  - wiki/prosthetic-materials/kim-2023-bsrp-vs-scrp-prospective-multicenter.md
+  - wiki/prosthetic-materials/abutment-screw/kim-2023-bsrp-vs-scrp-prospective-multicenter.md
 agenda: agenda/2026-07-10_implant-fpd-retention-material-survival-matrix.md
 tags: [prosthetic-materials, implants, survival, complications]
 ---
