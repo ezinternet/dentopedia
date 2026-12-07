@@ -8,7 +8,7 @@ tags: [antibiotic, stewardship, prophylaxis, infective-endocarditis, third-molar
 source_papers:
   - drug/antibiotics/wilson-2021-ie-prophylaxis-aha-scientific-statement
   - drug/antibiotics/sperotto-2024-antibiotic-prophylaxis-infective-endocarditis-sr-ma
-  - drug/antibiotics/vidovic-juras-2024-antibiotic-prophylaxis-dental-procedures
+  - drug/mronj/vidovic-juras-2024-antibiotic-prophylaxis-dental-procedures
   - drug/antibiotics/lodi-2021-antibiotics-tooth-extraction-cochrane-sr
   - drug/antibiotics/de-angelis-2025-antibiotic-third-molar-extraction-prevention-sr
   - drug/antibiotics/torof-2023-antibiotic-dental-implant-procedures-sr-ma
@@ -25,8 +25,8 @@ source_papers:
   - drug/antibiotics/mendez-romero-2025-antibiotic-stewardship-dentistry-sr
   - drug/antibiotics/mohammadpour-2025-antibiotic-prophylaxis-oral-surgery-sr
   - drug/antibiotics/rajan-2025-doxycycline-safety-children-dental-sr
-  - periodontics/milinkovic-2025-local-systemic-antibiotics-periodontal-rct
-  - periodontics/aimetti-2025-doxycycline-local-delivery-periodontal-regeneration-rct
+  - periodontics/host-modulation/milinkovic-2025-local-systemic-antibiotics-periodontal-rct
+  - periodontics/host-modulation/aimetti-2025-doxycycline-local-delivery-periodontal-regeneration-rct
   - drug/antibiotics/bwire-2025-postoperative-antibiotic-prophylaxis-discontinuation-umbrella-review
   - drug/antibiotics/esposito-2013-antibiotics-dental-implant-placement-cochrane
   - drug/antibiotics/esposito-2026-antibiotics-implant-placement-cochrane-pub5
