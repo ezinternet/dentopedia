@@ -490,6 +490,8 @@ tags: []
 ## 골재생 (Bone Regeneration / Ridge Preservation)
 - [[bone-regeneration/gapski-2001-incision-design-symphysis-graft-review]] — Gapski 2001 · review · 턱끝 골이식 절개 설계 3종 비교 (초록만)
 - [[bone-regeneration/misch-1995-mandibular-symphysis-graft-severe-ridge-defects]] — Misch 1995 · review · 심한 국소 치조제 결손의 하악 결합부 블록 골이식 (초록만)
+- [[bone-regeneration/weibull-2008-chin-bone-harvesting-morbidity-long-term]] — Weibull 2008 · retrospective (n=60, 장기추적 46명 평균 7.5년, abstract-only) · 이부(symphysis) 채취 공여부 이환율: 연조직 감각저하 7.6%, 인접치 418개 중 치근단병소 1.0%·lamina dura 증가 1.7%, 재광화 93.3%이나 방사선상 함몰 62.2% — 하악 전치부 신경손상 간접 proxy (DOI 10.1111/j.1708-8208.2008.00102.x)
+- [[bone-regeneration/booij-2005-chin-bone-harvesting-morbidity-cleft]] — Booij 2005 · retrospective (n=30, 구순구개열 소아 평균 11.8세, abstract-only) · 치조열 재건용 턱끝 골채취 이환: 일과성 공여부 감각이상 3명·결합부 경미한 감각장애 2명·하악 절치 근관문제 3명; 감각장애·치수괴사 고지 필요 (DOI 10.1597/03-158.1)
 - [[bone-regeneration/misch-1993-bone-grafting-materials-implant-dentistry]] — Misch 1993 · review · 골이식재의 작용 기전 분류 (자가·동종·합성) (초록만)
 - [[bone-regeneration/jepsen-2019-efp-bone-regeneration-consensus]] — Jepsen 2019 · consensus · EFP 15차 워크샵 그룹4: 수평 골증대술(예지성 확립), 수직 골증대술(효과적·합병증↑), 치주염성 골결손 GBR(방사선학적 이득만), 측방접근 상악동 거상(장기 신뢰 가능) — 4개 SR 기반 20인 전문가 합의
 - [[bone-regeneration/haugen-2026-bone-grafts-everything-you-need]] — Haugen 2026 · review · 골 이식재 전 스펙트럼(자가골/동종골/이종골/합성골/복합체/CAD-CAM)을 골형성/골유도/골전도 삼각 구도로 비교; 치조제 보존·상악동 거상·GBR·치주재생·임플란트주위염별 권장 재료 매핑; 복합 전략(자가골 칩+느린흡수 이종골/합성골+막/메시) 윤곽 안정성↑; 미래: 정밀 생체모방(스마트 전달·맞춤형·QC)
@@ -3440,6 +3442,8 @@ tags: []
 - [[radiology/cuozzo-2024-prevalence-anatomical-characteristics-bifid]] — Cuozzo 2024 · retrospective(CT/CBCT, n=123) · BMC/TMC 병합 유병률 53.6%; 후구치관(retromolar canal) 세부 아형·계측 제시(폭 1.44±0.65mm)
 - [[radiology/kuribayashi-2010-bifid-mandibular-canals-cone]] — Kuribayashi 2010 · retrospective(CBCT, n=301측, 초록기반) · BMC 발생률 15.6%(Nortjé 분류), 파노라마 대비 훨씬 높은 검출률 — 최초의 단면영상 기반 BMC 체계 연구
 - [[radiology/menditti-2025-real-anatomy-mandibular-canal]] — Menditti 2025 (narrative review, In Vivo) · 하악관 변이를 BMC/TMC/하악골내 부속관/치성관 4범주+영양관(별도 비연결 범주)로 재분류 제안; 저널 임팩트 낮음(공식 질평가 없음)
+- [[radiology/hui-2022-anterior-caudal-loop-mental-nerve-sr-ma]] — Hui 2022 (SR+MA, 21편 CBCT, abstract-only): 이신경 전방루프(AL) 유병률 환자 51%(31-71)·측 53%(37-69)·평균 2.08mm; 미측루프(CL) 100%·4.73mm; 연령·성별·좌우·치열과 무관 (DOI 10.1007/s00784-022-04656-x)
+- [[radiology/yang-2017-interforaminal-nerve-canals-cbct-safe-zone]] — Yang 2017 · cross-sectional (CBCT 824 hemimandibles, abstract-only) · 이공간 전방고리(AL) 유병률 93.57%·하악 절치관(MIC) 97.33%; 임플란트 안전역 이공 전방 4mm·하방 8mm·하연 위 10mm, 턱 골채취 치근단 아래 ≥10mm·깊이 ≤4mm (DOI 10.1111/cid.12474)
 
 <!-- BATCH INGEST 2026-06-05: dentomaxillofacial radiology 19편 (CBCT/파노라마 선량 최적화·영상 기하·허상·저자장 MRI) -->
 ### radiology (added 2026-06-05, batch g — imaging dose & geometry)
@@ -3901,6 +3905,9 @@ tags: []
 - [[oral-surgery/nerve-injury/thereza-bussolaro-2026-ian-risk-cbct-at-risk-sr-ma]] — Thereza-Bussolaro 2026 · sr+ma · CBCT 11개 코호트: 전체 IAN 손상률 9.52%; 고위험군 14.76%; 피질골 소실 15.65% vs 존재 0.39% (40배 차이) (JOMS)
 - [[oral-surgery/third-molar/al-aroomi-2025-cgf-third-molar-postop-sr]] — Al-Aroomi 2025 · sr · 11개 RCT: 사랑니 발치 후 CGF(농축성장인자) 적용 시 통증 75%·진통제 100% 개선; 방사선 골충전 80%·치주 지표 100% 향상; 부기·치조골염 효과 불명확
 - [[oral-surgery/nerve-injury/baek-2010-literature-review-altered-sensation-mandibular]] — 서사적 문헌 고찰(2010): 하악 구치부 임플란트 식립 후 감각이상(Altered Sensation) 이환율 0–55%로 이질적; 하치조신경·이신경 주로 손상, 일시적 증례는 6개월 이내 회복, NSAIDs·미세신경문합술로 치료
+- [[oral-surgery/nerve-injury/padmanabhan-2020-neurosensory-disturbance-mandibular-implant-ma]] — Padmanabhan 2020 · sr+ma · 전향적 9편(n=2,112): 하악 임플란트 후 신경감각장애 (NSD) 105명(조율 4.9%), 통합 13.50/100 인년·회복 51.30·지속 18.67; 전방-후방 위험차 −0.02 (95% CI −0.21~0.16, 0 포함)로 "전방이 더 위험" 결론은 근거 부족; 절치신경 자료 없음 (DOI 10.4103/jips.jips_373_19)
+- [[oral-surgery/nerve-injury/mraiwa-2003-anterior-mandible-anatomic-challenges-implant]] — Mraiwa 2003 · narrative-review (CIDRR, abstract-only) · 하악 절치관은 진정한 신경혈관 공급을 가지며, 설측 공·이신경 전방 루프와 함께 하악 전치부 임플란트의 감각이상·출혈 위험 해부 (DOI 10.1111/j.1708-8208.2003.tb00204.x)
+- [[oral-surgery/nerve-injury/kohavi-1996-atypical-incisive-nerve-implant-case]] — Kohavi 1996 · case-report (n=1, abstract-only) · 하악 전방 임플란트 2개가 단면 CT상 피질골로 둘러싸인 절치신경 관을 관통, 환자 불편감 호소 — 하악 전방부 신경 변이 고려 필요 (DOI 10.1097/00008505-199600540-00007)
 - [[oral-surgery/nerve-injury/misch-2010-mandibular-nerve-neurosensory-implant-management]] — Misch & Resnik 2010 · narrative-review · 임플란트 식립 후 IAN 신경감각손상 관리·프로토콜: 손상 분류(neuropraxia→neurotmesis), 발생률 0–44%, 즉각적 처치 알고리듬
 - [[oral-surgery/nerve-injury/khawaja-2009-ian-implant-removal-nerve-injury-cases]] — Khawaja & Renton 2009 · case-report · 임플란트 조기 제거(18h–4d)로 IAN 손상 회복 4증례: 18h·36h 제거 → 거의 완전 회복, 2d·4d → 영구 감각장애 (BDJ)
 - [[oral-surgery/nerve-injury/kammerer-2024-ian-lingual-nerve-diagnosis-treatment-review]] — Kämmerer et al. 2024 · narrative-review · IAN·설신경 손상 스코핑 리뷰: 발생률(지혜치 0.4–5.5% 영구, 임플란트 >30% 일시적), Seddon 분류, 신경감각검사, 보존·수술 치료 결정 (Clin Oral Invest)
