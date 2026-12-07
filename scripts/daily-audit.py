@@ -2,7 +2,7 @@
 """
 LLM Wiki — Daily Audit Runner
 
-One entry-point that runs all 28 audits and writes their logs to logs/.
+One entry-point that runs all 29 audits and writes their logs to logs/.
 
 The list below is in AUDITS order — keep them in sync. (2026-07-17: the docstring said
 "14 audits" and omitted five entirely — doi-duplicate-check, overview-coverage-lint,
@@ -74,6 +74,11 @@ Three graph/integrity signals (non-blocking):
                             A page mentioned only inside another entry's prose passes
                             link-integrity and fails here (verified 2026-07-18 against the
                             6-week patient-consultation-communication-protocol case).
+  - overview-source-path-lint.py → frontmatter source lists (source_papers / source_wiki …)
+                            whose path no longer resolves. link-integrity reads only BODY
+                            wikilinks, so a paper moved into a subfolder left 191 stale
+                            list entries in 33 overviews with every audit green
+                            (found 2026-12-08). Suggests the new path when the stem is unique.
 
 One interactive-tool freshness signal (non-blocking):
   - interactive-staleness.py → clinical interactive's source_wiki newer than tool
@@ -154,7 +159,7 @@ One SOP-revision trigger (non-blocking):
 Exit code:
     0 if all classic audits + ingest-rationale pass.
     1 if any of those fail.
-    The 17 signals never fail — they are informational (AUDITS.md: signal, not gate).
+    The 24 signals never fail — they are informational (AUDITS.md: signal, not gate).
 
 Usage:
     python3 scripts/daily-audit.py
@@ -190,6 +195,8 @@ AUDITS = [
     ("relations-audit.py",           [],       False),
     ("link-integrity.py",            [],       False),
     ("overview-catalogue-lint.py",   [],       False),
+    # 본문 위키링크만 보는 link-integrity의 사각지대 — frontmatter 근거 목록 경로.
+    ("overview-source-path-lint.py", [],       False),
     ("interactive-staleness.py",     [],       False),
     ("find-contradiction-candidates.py", [],   False),
     ("content-lint.py",                  [],          False),
@@ -261,7 +268,7 @@ def main() -> int:
     print("─" * 66)
     for script, code, passed in summary:
         status = "PASS" if passed else "FAIL"
-        if script in {"synthesis-backlog.py", "category-overflow.py", "overview-thesis-staleness.py", "overview-coverage-lint.py", "output-coverage-lint.py", "recall-coverage-lint.py", "doi-duplicate-check.py", "supersession-audit.py", "relations-audit.py", "link-integrity.py", "overview-catalogue-lint.py", "interactive-staleness.py", "find-contradiction-candidates.py", "content-lint.py", "retraction-audit.py", "retrieval-health.py", "self-claim-lint.py", "golden-question-check.py"}:
+        if script in {"synthesis-backlog.py", "category-overflow.py", "overview-thesis-staleness.py", "overview-coverage-lint.py", "output-coverage-lint.py", "recall-coverage-lint.py", "doi-duplicate-check.py", "supersession-audit.py", "relations-audit.py", "link-integrity.py", "overview-catalogue-lint.py", "overview-source-path-lint.py", "interactive-staleness.py", "find-contradiction-candidates.py", "content-lint.py", "retraction-audit.py", "retrieval-health.py", "self-claim-lint.py", "golden-question-check.py"}:
             status = "SIGNAL"
         print(f"  {script:<32} {code:>5}  {status:>8}")
     print("─" * 66)
