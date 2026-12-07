@@ -80,7 +80,7 @@ source: synthesis
 
 ## Three-line Summary
 
-Synthesis of 50 papers on transcrestal maxillary sinus augmentation: the transcrestal approach is minimally invasive with very high implant survival (100%, 95% CI 99-100% in RCTs; Kadkhodazadeh 2024 SR+MA), and technique selection is the dominant factor determining complications — conventional osteotome (OSFE) carries 0% perforation rate versus 34% for motor-driven osseodensification (OD) (Huang 2026 SR+MA).
+Synthesis of 54 papers on transcrestal maxillary sinus augmentation: the transcrestal approach is minimally invasive with very high implant survival (100%, 95% CI 99-100% in RCTs; Kadkhodazadeh 2024 SR+MA), and technique selection is the dominant factor determining complications — conventional osteotome (OSFE) carries 0% perforation rate versus 34% for motor-driven osseodensification (OD) (Huang 2026 SR+MA).
 
 OD achieves significantly higher ISQ at implant placement and abutment connection versus osteotome or lateral window (Starch-Jensen 2025 SR+MA); hydraulic pressure (CAS-Kit) achieves the lowest force requirement (47% less than large osteotome at 5mm, Lin 2025 3D FEA) and lowest von Mises stress, mechanistically explaining zero clinical perforations in the Ceruso 2025 series (n=15, RBH ≥2mm, bone gain 9.6mm).
 
@@ -88,7 +88,7 @@ Technique selection matrix: OSFE — conservative, 0% perforation; OD — highes
 
 ## 세줄요약
 
-경치조골(transcrestal) 상악동거상술 (TSFE) 50편 종합: 최소침습 술식이며, RCT에서 임플란트 생존율 매우 높음(100%, 95% CI 99-100%; Kadkhodazadeh 2024 SR+MA); 술식 선택이 합병증의 결정적 요인 — 전통 오스테오톰(Osteotome Sinus Floor Elevation, OSFE) 천공률 0% vs 모터구동 골밀도화(Osseodensification, OD) 34% (Huang 2026 SR+MA).
+경치조골(transcrestal) 상악동거상술 (TSFE) 54편 종합: 최소침습 술식이며, RCT에서 임플란트 생존율 매우 높음(100%, 95% CI 99-100%; Kadkhodazadeh 2024 SR+MA); 술식 선택이 합병증의 결정적 요인 — 전통 오스테오톰(Osteotome Sinus Floor Elevation, OSFE) 천공률 0% vs 모터구동 골밀도화(Osseodensification, OD) 34% (Huang 2026 SR+MA).
 
 OD는 임플란트 안정성 지수(Implant Stability Quotient, ISQ)가 오스테오톰·측방창보다 유의 높음(Starch-Jensen 2025 SR+MA); 수압법(CAS-Kit)은 3D FEA에서 오스테오톰보다 하중 47% 절감·von Mises 응력 30% 감소(Lin 2025) — 낮은 천공률의 역학적 근거이며, 임상 계열 연구(Ceruso 2025: n=15, 골이득 9.6mm, 0 천공)로 확인됨.
 
@@ -98,7 +98,7 @@ OD는 임플란트 안정성 지수(Implant Stability Quotient, ISQ)가 오스�
 
 ## 1. 술식 종류와 분류
 
-[확인] 50편 논문에서 다룬 경치조골 상악동거상술의 주요 기법:
+[확인] 54편 논문에서 다룬 경치조골 상악동거상술의 주요 기법:
 
 | 기법 | 설명 | 특징 |
 |---|---|---|
