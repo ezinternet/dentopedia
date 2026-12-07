@@ -4,16 +4,16 @@ type: synthesis
 date: 2026-06-20
 status: done
 source_wiki:
-  - wiki/periodontics/kim-2026-probiotics-nspt-periodontal-db-rct.md
-  - wiki/periodontics/jeon-2026-probioticcmu-gingivitis-rct.md
-  - wiki/periodontics/gusseva-2026-dual-light-photodynamic-therapy-plaque-rct.md
+  - wiki/periodontics/host-modulation/kim-2026-probiotics-nspt-periodontal-db-rct.md
+  - wiki/periodontics/host-modulation/jeon-2026-probioticcmu-gingivitis-rct.md
+  - wiki/periodontics/oral-hygiene-instruction/gusseva-2026-dual-light-photodynamic-therapy-plaque-rct.md
   - wiki/periodontics/john-2017-network-meta-analysis-studies-included.md
-  - wiki/periodontics/sooampon-2026-dc-red-33-erythrosine-plaque-disclosure-rct.md
-  - wiki/periodontics/zini-2026-electric-vs-manual-toothbrush-children-plaque-rct.md
-  - wiki/periodontics/dasilveira-2026-subgingival-irrigation-chemical-agents-nspt-sr-ma.md
-  - wiki/periodontics/jungbauer-2026-naocl-hyaluronic-acid-subgingival-reinstrumentation-rct.md
-  - wiki/periodontics/mendoca-2024-probiotics-nspt-nma.md
-  - wiki/periodontics/benavides-reyes-2025-probiotics-periodontitis-ma.md
+  - wiki/periodontics/oral-hygiene-instruction/sooampon-2026-dc-red-33-erythrosine-plaque-disclosure-rct.md
+  - wiki/periodontics/oral-hygiene-instruction/zini-2026-electric-vs-manual-toothbrush-children-plaque-rct.md
+  - wiki/periodontics/non-surgical-instrumentation/dasilveira-2026-subgingival-irrigation-chemical-agents-nspt-sr-ma.md
+  - wiki/periodontics/non-surgical-instrumentation/jungbauer-2026-naocl-hyaluronic-acid-subgingival-reinstrumentation-rct.md
+  - wiki/periodontics/host-modulation/mendoca-2024-probiotics-nspt-nma.md
+  - wiki/periodontics/host-modulation/benavides-reyes-2025-probiotics-periodontitis-ma.md
   - wiki/implants/peri-implantitis/srinivasan-2025-pdt-periimplantitis-nonsurgical-sr-ma.md
 category: [periodontics]
 evidence_level: synthesis
