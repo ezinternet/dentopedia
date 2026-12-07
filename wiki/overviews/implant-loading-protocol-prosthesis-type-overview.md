@@ -12,7 +12,7 @@ source_papers:
   - implants/full-arch/abdunabi-2019-immediately-loaded-maxillary-full-arch-sr
   - implants/full-arch/mehta-2021-tilted-axial-implants-edentulous-maxilla-sr-ma
   - implants/full-arch/kern-2018-single-implants-edentulous-mandible-immediate
-  - immediate-implant/donker-2025-immediate-implant-provisionalization-digital-workflow-prospective
+  - immediate-implant/esthetic-soft-tissue/donker-2025-immediate-implant-provisionalization-digital-workflow-prospective
   - implants/loading-protocol/aiquel-2021-timing-placement-loading-multiple-unit-sr-ma
   - implants/loading-protocol/esposito-2013-loading-times-dental-implants-cochrane
   - implants/loading-protocol/ko-2021-immediate-loading-protocols-increase-risk
