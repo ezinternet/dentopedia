@@ -76,7 +76,7 @@ relations:
 
 ## Three-line Summary
 
-Synthesis of 37 papers on early implant failure (EIF — loss of osseointegration before prosthetic loading): incidence is low (≈1–4% implant-level; 4.0%/7.0% patient-level, Yari cohort n=1,323/738; all-on-four 0.4–1.1% at 1 year, Uesugi n=561) but multifactorial; smoking is the most consistent modifiable risk factor (pooled OR 2.59, Fan SR+MA 32 studies, 59,246 implants; dose-dependent, Naseri SR+MA; survives multivariate adjustment Yari OR 1.84, Uesugi OR 2.92) — though not in every cohort (Nyland 2024, Wåhlberg 2025); insertional torque shows a **U-shaped** relationship (low <30 N·cm HR 13.909, Carr 2022; high ≥60 N·cm OR 9.00, Spresser 2025), implying a safe mid-window of 30–59 N·cm.
+Synthesis of 42 papers on early implant failure (EIF — loss of osseointegration before prosthetic loading): incidence is low (≈1–4% implant-level; 4.0%/7.0% patient-level, Yari cohort n=1,323/738; all-on-four 0.4–1.1% at 1 year, Uesugi n=561) but multifactorial; smoking is the most consistent modifiable risk factor (pooled OR 2.59, Fan SR+MA 32 studies, 59,246 implants; dose-dependent, Naseri SR+MA; survives multivariate adjustment Yari OR 1.84, Uesugi OR 2.92) — though not in every cohort (Nyland 2024, Wåhlberg 2025); insertional torque shows a **U-shaped** relationship (low <30 N·cm HR 13.909, Carr 2022; high ≥60 N·cm OR 9.00, Spresser 2025), implying a safe mid-window of 30–59 N·cm.
 
 Site matters — but not uniformly: absolute EIF by quadrant (Fouda 2020 SR+MA, 78,230 implants): anterior maxilla 6.2% (highest) vs anterior mandible 2.5% (lowest, RR 2.44); critically, posterior maxilla vs posterior mandible is NOT significantly different (1.9% vs 1.46%, RR 1.07, p=0.68), and posterior mandible (~4.2%) exceeds posterior maxilla within-jaw — "mandible is safe" oversimplifies; type IV bone OR 2.88 and immediate loading OR 3.42 (Yari) compound site risk; surgical complications dominate procedure-related failure (HR 15.84, Carr 2019; OR 28.35, da Rocha Coelho 2021); genetic susceptibility has an emerging but unpooled basis (MMP-1/8/13 promoter polymorphisms, Ferrer 2021, 10 studies screened → 5 reporting associations).
 
@@ -84,7 +84,7 @@ Routine preoperative antibiotic prophylaxis does NOT meaningfully reduce EIF: RR
 
 ## 세줄요약
 
-조기 임플란트 실패(Early Implant Failure, EIF; 보철 로딩 전 골유착 실패) 37편 통합: 발생률은 낮지만(임플란트 단위 ≈1~4%; Yari 코호트 n=1,323) 다변량 사건 — 흡연이 가장 일관된 가변 위험인자(풀링 교차비(Odds Ratio, OR) 2.59, Fan SR+MA 59,246개; 다변량 보정 후 유의, Yari OR 1.84·Uesugi OR 2.92; 단 Nyland 2024·Wåhlberg 2025에선 비유의); **삽입 토크는 U자형** — 저토크 <30 N·cm 시간당 위험비(Hazard Ratio, HR) 13.909(Carr 2022), 고토크 ≥60 N·cm OR 9.00(Spresser 2025) → **안전창 30–59 N·cm**; 당뇨 상대위험(Relative Risk, RR) 2.75·두경부 방사선 RR 2.73(Moy 21년 코호트).
+조기 임플란트 실패(Early Implant Failure, EIF; 보철 로딩 전 골유착 실패) 42편 통합: 발생률은 낮지만(임플란트 단위 ≈1~4%; Yari 코호트 n=1,323) 다변량 사건 — 흡연이 가장 일관된 가변 위험인자(풀링 교차비(Odds Ratio, OR) 2.59, Fan SR+MA 59,246개; 다변량 보정 후 유의, Yari OR 1.84·Uesugi OR 2.92; 단 Nyland 2024·Wåhlberg 2025에선 비유의); **삽입 토크는 U자형** — 저토크 <30 N·cm 시간당 위험비(Hazard Ratio, HR) 13.909(Carr 2022), 고토크 ≥60 N·cm OR 9.00(Spresser 2025) → **안전창 30–59 N·cm**; 당뇨 상대위험(Relative Risk, RR) 2.75·두경부 방사선 RR 2.73(Moy 21년 코호트).
 
 부위 위험은 사분면으로 봐야 한다 — Fouda 2020 SR+MA(78,230개): 전방 상악 (anterior maxilla) **6.2%** 최고 vs 전방 하악 (anterior mandible) **2.5%** 최저(RR 2.44); 후방 상악 vs 후방 하악은 **유의차 없음**(RR 1.07, p=0.68) — 후방 하악(~4.2%)이 후방 상악(~1.9%)보다 높음; 4형 골 (type IV bone) OR 2.88·즉시 잠정보철/즉시 로딩(Immediate Provisional/Immediate Loading) OR 3.42(Yari)가 중첩되면 고위험; 상악동 증대·치주 발치 부위도 독립 위험.
 
