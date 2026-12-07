@@ -13,11 +13,11 @@ source_collection: synthesis
 tags: [implant-abutment, zirconia-abutment, titanium-abutment, hybrid-abutment, ti-base-abutment, screw-retained-crown, emergence-profile, peri-implant-soft-tissue, marginal-gap, keratinized-mucosa, bibliometric, overview]
 source_wiki:
   - wiki/dental-materials/zirconia/davoudi-2025-zirconia-abutments-biological-mechanical-esthetic.md
-  - wiki/prosthetic-materials/sterzenbach-2025-hybrid-abutment-crowns-zirconia-titanium-implants.md
+  - wiki/prosthetic-materials/abutment-screw/sterzenbach-2025-hybrid-abutment-crowns-zirconia-titanium-implants.md
   - wiki/implants/soft-tissue/barwacz-2024-cadcam-abutment-morphology-implant-outcomes.md
   - wiki/implants/soft-tissue/bressan-2024-iao-consensus-peri-implant-soft-tissues.md
-  - wiki/prosthetic-materials/dudley-2025-determinants-marginal-gap-crowns.md
-  - wiki/prosthetic-materials/zhang-2026-bibliometric-implant-abutment-research-2005-2024.md
+  - wiki/prosthetic-materials/tooth-preparation/dudley-2025-determinants-marginal-gap-crowns.md
+  - wiki/prosthetic-materials/abutment-screw/zhang-2026-bibliometric-implant-abutment-research-2005-2024.md
   - wiki/implants/soft-tissue/kheder-2026-abutment-materials-peri-implant-tissue-health-sr.md
   - wiki/implants/soft-tissue/tiskratok-2026-tooth-colored-abutment-peri-implant-soft-tissue-sr.md
   - wiki/prosthetic-materials/abutment-screw/hjerppe-2026-ti-base-custom-abutment-monolithic-zirconia-rct.md
