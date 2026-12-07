@@ -23,7 +23,7 @@ source_wiki:
   - wiki/implants/mbl/al-amri-2016-crestal-bone-loss-submerged.md
   - wiki/implants/survival/astrand-2002-nonsubmerged-submerged-implants-treatment-partially.md
   - wiki/implants/mbl/gheisari-2017-comparison-marginal-bone-loss-one-stage.md
-  - wiki/implants/esposito-2009-interventions-replacing-missing-teeth.md
+  - wiki/implants/loading-protocol/esposito-2009-interventions-replacing-missing-teeth.md
   - wiki/implants/mbl/verma-2024-comparison-bone-loss-submerged-nonsubmerged.md
   - wiki/implants/survival/troiano-2018-early-late-failure-submerged.md
   - wiki/implants/pirc-2026-one-piece-two-piece-implants-15year-rct.md
