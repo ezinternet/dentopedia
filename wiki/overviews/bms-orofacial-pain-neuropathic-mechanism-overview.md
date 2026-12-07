@@ -15,8 +15,8 @@ source_papers:
   - wiki/orofacial-pain/price-2009-chloride-regulation-pain-pathway.md
   - wiki/orofacial-pain/wilke-2020-chloride-underrated-ion-nociceptors.md
   - wiki/orofacial-pain/pathirathna-2005-t-type-calcium-gaba-neurosteroids.md
-  - wiki/oral-medicine/jaaskelainen-2018-burning-mouth-syndrome-neuropathic-pain.md
-  - wiki/oral-medicine/kouri-2024-small-fiber-neuropathy-burning-mouth-syndrome.md
+  - wiki/oral-medicine/burning-mouth-syndrome/jaaskelainen-2018-burning-mouth-syndrome-neuropathic-pain.md
+  - wiki/oral-medicine/burning-mouth-syndrome/kouri-2024-small-fiber-neuropathy-burning-mouth-syndrome.md
   - wiki/orofacial-pain/kim-2024-trigeminal-sensory-system-orofacial-pain.md
   - wiki/orofacial-pain/korczeniewska-2022-pathophysiology-post-traumatic-trigeminal-neuropathic.md
   - wiki/oral-medicine/burning-mouth-syndrome/canfora-2025-burning-mouth-syndrome-pathogenesis-review.md
