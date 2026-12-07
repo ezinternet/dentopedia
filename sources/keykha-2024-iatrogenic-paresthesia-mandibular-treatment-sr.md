@@ -65,7 +65,7 @@ All included studies had small sample sizes and high methodological risk of bias
 | Seo (Japan) | IAN | Craniomaxillofacial surgery | 3–6 weeks | Prednisolone (tapering) | Prednisolone 3–6 weeks post-op accelerates sensation recovery |
 | Scandinavian studies (×2) | IAN/LN | Various | Various | PBM variants | Significant PBM benefit in some outcomes |
 
-**Incidence data**: IAN NSD 0.26–8.4%; LN NSD 0.1–22%; persistent NSD annual incidence 18.67% (95% CI 14.54–22.79) per Padmanabhan meta-analysis.
+**Incidence data**: IAN NSD 0.26–8.4%; LN NSD 0.1–22%; Keykha states "the annual incidence of persistent NSD was 18.67% (95% CI: 14.54–2.79)" citing Padmanabhan — ⚠️ misquote: the original is 18.67/100 person-years (95% CI 14.54–22.79) among implant-related NSD patients (6 studies, crude 34/90 persistent at ≥1 y), not a per-patient annual %; the printed upper CI 2.79 is a typo for 22.79. See [[oral-surgery/nerve-injury/padmanabhan-2020-neurosensory-disturbance-mandibular-implant-ma]].
 
 **Mechanism rationale for treatments**:
 - PBM: photobiomodulation promotes axonal regeneration and reduces inflammation
@@ -85,7 +85,7 @@ All included studies had small sample sizes and high methodological risk of bias
 ## 6. Related Work
 
 - Seddon classification (1942): neuropraxia / axonotmesis / neurotmesis — severity predicts recovery probability
-- Padmanabhan meta-analysis: 18.67% persistent NSD annual incidence
+- Padmanabhan meta-analysis: persistent NSD 18.67/100 person-years among NSD patients (Keykha misquotes as "annual incidence 18.67%")
 - Leung: NSD severity moderately correlated with OHRQoL in IAN/LN; not in neuralgia patients
 
 ## 7. Glossary
