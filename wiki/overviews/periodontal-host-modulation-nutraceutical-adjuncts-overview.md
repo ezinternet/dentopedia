@@ -4,14 +4,14 @@ type: synthesis
 date: 2026-10-18
 status: done
 source_wiki:
-  - wiki/periodontics/heo-2022-omega-3-fatty-acids-periodontitis-ma.md
-  - wiki/periodontics/fernandez-2025-coenzyme-q10-nonsurgical-periodontal-sr.md
-  - wiki/periodontics/rasoolzadeh-2022-coenzyme-q10-periodontitis-sr-ma.md
+  - wiki/periodontics/host-modulation/heo-2022-omega-3-fatty-acids-periodontitis-ma.md
+  - wiki/periodontics/host-modulation/fernandez-2025-coenzyme-q10-nonsurgical-periodontal-sr.md
+  - wiki/periodontics/host-modulation/rasoolzadeh-2022-coenzyme-q10-periodontitis-sr-ma.md
   - wiki/periodontics/non-surgical-instrumentation/sherif-2025-iprf-vitamin-c-nonsurgical-periodontitis.md
-  - wiki/periodontics/hong-2019-randomized-double-blind-placebo-controlled-multicenter.md
-  - wiki/periodontics/oliveira-2024-periodontal-host-modulation-avocado-soybean.md
+  - wiki/periodontics/host-modulation/hong-2019-randomized-double-blind-placebo-controlled-multicenter.md
+  - wiki/periodontics/host-modulation/oliveira-2024-periodontal-host-modulation-avocado-soybean.md
   - wiki/periodontics/host-modulation/aimetti-2025-doxycycline-local-delivery-periodontal-regeneration-rct.md
-  - wiki/periodontics/angelopoulou-2026-melatonin-adjunct-nspt-t2dm-sr-ma.md
+  - wiki/periodontics/host-modulation/angelopoulou-2026-melatonin-adjunct-nspt-t2dm-sr-ma.md
   - wiki/periodontics/abusamak-2026-melatonin-nspt-adjunct-sr-ma.md
   - wiki/periodontics/oral-hygiene-instruction/berto-2026-propolis-caries-prevention-plaque-sr-ma.md
   - wiki/periodontics/oral-hygiene-instruction/jiang-2026-curcumin-chlorhexidine-periodontal-sr-ma.md
