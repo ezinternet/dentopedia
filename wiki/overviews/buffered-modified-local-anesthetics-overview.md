@@ -6,21 +6,21 @@ date: 2026-06-01
 category: [overviews]
 tags: [local-anesthesia, buffered-lidocaine, sodium-bicarbonate, articaine, lidocaine, onset, injection-pain, anesthetic-success, irreversible-pulpitis, precooling, preheating, intraosseous, pregnancy, pediatric, amide-allergy, needle-free, overview]
 source_papers:
-  - drug/kalra-2024-buffered-lidocaine-articaine-extraction-rct
-  - drug/karunakar-2024-buffered-precooled-lidocaine-ianb-pulpitis
-  - drug/hamad-2025-buffered-lidocaine-infiltration-extraction-rct
-  - drug/gandhi-2022-preheated-buffered-lignocaine-ianb-pulpitis-rct
-  - drug/li-2023-articaine-lidocaine-adverse-effects-pediatric-ma
-  - drug/miroshnychenko-2023-injectable-topical-anesthetics-acute-pain-sr
-  - drug/uzbelger-feldman-2024-buffered-anesthetic-without-epinephrine-invivo
-  - drug/becker-2012-local-anesthetics-pharmacological-considerations
-  - drug/park-2024-articaine-infiltration-lidocaine-intraosseous-molars
-  - drug/zhou-2023-pregnancy-physiology-oral-local-anesthesia-review
-  - drug/bina-2018-true-allergy-amide-local-anesthetics-case
-  - drug/adami-2021-needle-free-mucoadhesive-patch-anesthesia-cohort
-  - drug/karm-2017-lidocaine-epinephrine-200000-third-molar
-  - drug/uritu-2025-vasoconstrictor-dental-anesthesia-pregnancy-sr
-  - drug/miroshnychenko-2023-dental-extraction-pain-network-meta
+  - local-anesthesia/kalra-2024-buffered-lidocaine-articaine-extraction-rct
+  - local-anesthesia/karunakar-2024-buffered-precooled-lidocaine-ianb-pulpitis
+  - local-anesthesia/hamad-2025-buffered-lidocaine-infiltration-extraction-rct
+  - local-anesthesia/gandhi-2022-preheated-buffered-lignocaine-ianb-pulpitis-rct
+  - local-anesthesia/li-2023-articaine-lidocaine-adverse-effects-pediatric-ma
+  - drug/analgesics/miroshnychenko-2023-injectable-topical-anesthetics-acute-pain-sr
+  - local-anesthesia/uzbelger-feldman-2024-buffered-anesthetic-without-epinephrine-invivo
+  - local-anesthesia/becker-2012-local-anesthetics-pharmacological-considerations
+  - local-anesthesia/park-2024-articaine-infiltration-lidocaine-intraosseous-molars
+  - local-anesthesia/zhou-2023-pregnancy-physiology-oral-local-anesthesia-review
+  - local-anesthesia/bina-2018-true-allergy-amide-local-anesthetics-case
+  - local-anesthesia/adami-2021-needle-free-mucoadhesive-patch-anesthesia-cohort
+  - drug/analgesics/karm-2017-lidocaine-epinephrine-200000-third-molar
+  - drug/systemic-disease/uritu-2025-vasoconstrictor-dental-anesthesia-pregnancy-sr
+  - drug/analgesics/miroshnychenko-2023-dental-extraction-pain-network-meta
 evidence_level: synthesis
 source: synthesis
 ---
