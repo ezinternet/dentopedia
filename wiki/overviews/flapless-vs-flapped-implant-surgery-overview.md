@@ -15,7 +15,7 @@ source_papers:
   - wiki/implants/mbl/surendra-2025-flapless-versus-flapped-crestal-bone.md
   - wiki/implants/tarpara-2025-flapless-flapped-clinical-outcomes-cohort.md
   - wiki/immediate-implant/pitman-2023-immediate-implant-flap-flapless-sr-ma.md
-  - wiki/immediate-implant/mansouri-2025-flapless-immediate-implant-bone-grafting-sr-ma.md
+  - wiki/immediate-implant/gap-grafting/mansouri-2025-flapless-immediate-implant-bone-grafting-sr-ma.md
   - wiki/bone-regeneration/ridge-preservation/araujo-2009-ridge-alterations-flap-vs-flapless.md
   - wiki/implants/soft-tissue/bhowmick-2022-flapless-conventional-soft-tissue-esthetics.md
 tags: [flapless, flapped, crestal-bone-loss, marginal-bone-loss, implant-failure, minimally-invasive, postoperative-pain, overview]
