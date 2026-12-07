@@ -15,8 +15,8 @@ source_wiki:
   - wiki/periodontics/arbildo-vega-2024-periodontal-disease-diabetes-mellitus-umbrella.md
   - wiki/periodontics/botelho-2022-umbrella-review-oral-systemic.md
   - wiki/periodontics/host-modulation/bandiaky-2026-resveratrol-periodontal-disease-systematic-review.md
-  - wiki/periodontics/mendonca-2024-effects-probiotic-therapy-periodontal.md
-  - wiki/periodontics/suvan-2025-complex-world-toothpaste-diversity-meeting.md
+  - wiki/periodontics/host-modulation/mendonca-2024-effects-probiotic-therapy-periodontal.md
+  - wiki/periodontics/oral-hygiene-instruction/suvan-2025-complex-world-toothpaste-diversity-meeting.md
 relations:
   - type: extends
     target: periodontal-host-modulation-nutraceutical-adjuncts-overview
