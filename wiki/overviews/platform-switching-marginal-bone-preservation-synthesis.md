@@ -55,7 +55,7 @@ relations:
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - 핵심 명제: 플랫폼 스위칭(Platform Switching, PLS — 임플란트보다 좁은 지대주를 얹는 방식)은 변연골 소실(Marginal Bone Loss, MBL)을 **일관되게, 반복적으로** 줄인다 — 총 33편(SR+MA 4편·동물실험 2편·RCT 6편·합의보고서 1편·후향연구 1편·FEA 2편·OAOT SR+MA 2편·기전·서술리뷰 다수). **방향은 수렴하지만 만장일치는 아니다** — null RCT 1편(Rossi 2015) 존재, 아래 참조.
+> - 핵심 명제: 플랫폼 스위칭(Platform Switching, PLS — 임플란트보다 좁은 지대주를 얹는 방식)은 변연골 소실(Marginal Bone Loss, MBL)을 **일관되게, 반복적으로** 줄인다 — 총 39편(SR+MA 4편·동물실험 2편·RCT 6편·합의보고서 1편·후향연구 1편·FEA 2편·OAOT SR+MA 2편·기전·서술리뷰 다수). **방향은 수렴하지만 만장일치는 아니다** — null RCT 1편(Rossi 2015) 존재, 아래 참조.
 > - **기전은 3층**: ①염증성 미세간극 이격(Desai 2013, Salimi 2011 — 임플란트-지대주 접합부(IAJ)를 내측·치관측으로 이동시켜 생물학적 폭경(biologic width) 재형성 자극 감소) ②생역학적 응력 재분산(유한요소분석(FEA) 원저 Sahabi 2013·Yadav 2025) ③부식·금속이온 방출 감소(Alrabeah 2016). **①은 이 위키가 가진 유일한 직접 측정(Chien 2016)이 오히려 반대 방향** — 확정된 사실로 서술하지 말 것.
 > - **크기(magnitude)는 연구마다 다르나 방향은 대체로 일치**: Strietzel 2015(SR+MA, 22편)는 PS 0.49mm vs PM 1.01mm(가중평균차 약 0.5mm); Di Girolamo 2016(SR+MA, 15 RCT/1,439개)은 "포함연구 중 PS가 더 나쁜 결과를 보인 연구 0편"; Juan-Montesinos 2022(SR+MA, 9편/937개)는 MD 0.255mm(p<0.05); RCT는 Enkling 2013 3년·Rocha 2016 3년(0.28 vs 0.68mm)·Messias 2019 5년(0.23mm 차이)·Bhatt 2025 12개월(0.32 vs 0.81mm, p<0.001)이 유의하게 PS 우위, Rossi 2015 6개월만 유의차 없음.
 > - **생존율은 무차이**: 모든 연구가 PS와 PM 간 임플란트 생존율에 유의차 없음을 일관되게 보고 — PS의 이득은 골 보존이지 생존 자체가 아니다.
@@ -78,7 +78,7 @@ relations:
 
 ## Three-line Summary
 
-Synthesis of 33 papers on platform switching (PLS) and marginal bone loss (MBL), including the 2006 origin paper that coined the term: three SR+MA (Strietzel 2015, 22 studies: PS 0.49mm vs PM 1.01mm weighted mean; Di Girolamo 2016, 15 RCTs/1,439 implants: zero included study favored PM; Juan-Montesinos 2022, 9 studies/937 implants: MD 0.255mm, p<0.05), a 2013 expert consensus report (Schwarz 2013, Camlog Foundation), and five RCTs (Enkling 2013, 3yr; Rocha 2016, 3yr, PS 0.28 vs PM 0.68mm, p=0.002; Messias 2019, 5yr equivalence trial, PS 0.23mm lower, p=0.025; Bhatt 2025, 12mo, PS 0.32 vs PM 0.81mm, p<0.001) converge on direction — PLS reduces MBL with no survival penalty — with one dissent: Rossi 2015, a 6-month pilot RCT (n=39 implants), found no significant difference on any measured parameter.
+Synthesis of 39 papers on platform switching (PLS) and marginal bone loss (MBL), including the 2006 origin paper that coined the term: three SR+MA (Strietzel 2015, 22 studies: PS 0.49mm vs PM 1.01mm weighted mean; Di Girolamo 2016, 15 RCTs/1,439 implants: zero included study favored PM; Juan-Montesinos 2022, 9 studies/937 implants: MD 0.255mm, p<0.05), a 2013 expert consensus report (Schwarz 2013, Camlog Foundation), and five RCTs (Enkling 2013, 3yr; Rocha 2016, 3yr, PS 0.28 vs PM 0.68mm, p=0.002; Messias 2019, 5yr equivalence trial, PS 0.23mm lower, p=0.025; Bhatt 2025, 12mo, PS 0.32 vs PM 0.81mm, p<0.001) converge on direction — PLS reduces MBL with no survival penalty — with one dissent: Rossi 2015, a 6-month pilot RCT (n=39 implants), found no significant difference on any measured parameter.
 
 The mechanism is now three-layered rather than two: a coronal-and-inward shift of the implant-abutment junction's inflammatory microgap away from crestal bone (Desai 2013, Salimi 2011), biomechanical stress redistribution confirmed by two primary FEA studies (Sahabi 2013, Yadav 2025 — bone stress down, but implant/abutment/screw stress up), and roughly twofold lower metal-ion release from the platform-switched interface in accelerated corrosion testing (Alrabeah 2016). The biologic layer is not clean: Chien 2016 found peri-implant crevicular cytokine profiles broadly similar between PS and PM during early healing, with TNF-α paradoxically ~3x *higher* in PS at week 1.
 
@@ -86,7 +86,7 @@ Platform switching was not designed from the outset for bone preservation — it
 
 ## 세줄요약
 
-플랫폼 스위칭(Platform Switching, PLS)과 변연골 소실(MBL) 관련 33편 종합(용어를 최초 명명한 2006년 origin 논문 포함) — SR+MA 3편(Strietzel 2015, 22편: PS 0.49mm vs PM 1.01mm; Di Girolamo 2016, 15 RCT/1,439개: 포함연구 중 PM이 더 나은 연구 0편; Juan-Montesinos 2022, 9편/937개: MD 0.255mm, p<0.05), 전문가 합의보고서 1편(Schwarz 2013, Camlog 재단), RCT 5편(Enkling 2013 3년; Rocha 2016 3년, PS 0.28 vs PM 0.68mm, p=0.002; Messias 2019 5년 동등성시험, PS 0.23mm 적음, p=0.025; Bhatt 2025 12개월, PS 0.32 vs PM 0.81mm, p<0.001)이 방향에서 수렴: PLS는 MBL을 줄이며 생존율 손해는 없음. 단 **반대 1편** — Rossi 2015(6개월 파일럿 RCT, 임플란트 39개)는 측정한 모든 지표에서 유의차를 찾지 못했다.
+플랫폼 스위칭(Platform Switching, PLS)과 변연골 소실(MBL) 관련 39편 종합(용어를 최초 명명한 2006년 origin 논문 포함) — SR+MA 3편(Strietzel 2015, 22편: PS 0.49mm vs PM 1.01mm; Di Girolamo 2016, 15 RCT/1,439개: 포함연구 중 PM이 더 나은 연구 0편; Juan-Montesinos 2022, 9편/937개: MD 0.255mm, p<0.05), 전문가 합의보고서 1편(Schwarz 2013, Camlog 재단), RCT 5편(Enkling 2013 3년; Rocha 2016 3년, PS 0.28 vs PM 0.68mm, p=0.002; Messias 2019 5년 동등성시험, PS 0.23mm 적음, p=0.025; Bhatt 2025 12개월, PS 0.32 vs PM 0.81mm, p<0.001)이 방향에서 수렴: PLS는 MBL을 줄이며 생존율 손해는 없음. 단 **반대 1편** — Rossi 2015(6개월 파일럿 RCT, 임플란트 39개)는 측정한 모든 지표에서 유의차를 찾지 못했다.
 
 기전은 이제 2층이 아니라 3층이다 — ①임플란트-지대주 접합부의 염증성 미세간극을 치조정에서 치관측·내측으로 이동(Desai 2013, Salimi 2011), ②생역학적 응력 재분산(유한요소분석 원저 2편 Sahabi 2013·Yadav 2025로 확인 — 골 응력은 내려가나 임플란트·지대주·나사 응력은 올라감), ③가속부식 시험에서 스위칭 계면의 금속이온 방출이 약 2배 적음(Alrabeah 2016). 생물학적 층은 깔끔하지 않다 — Chien 2016은 초기 치유기 열구액 사이토카인 양상이 두 군에서 대체로 비슷했고 종양괴사인자-α (TNF-α)는 1주차에 PS군이 오히려 약 3배 높았다고 보고.
 
