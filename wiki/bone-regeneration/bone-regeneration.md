@@ -2,7 +2,7 @@
 title: "골재생 (general) — bone-regeneration"
 authors: navigation
 year: 2026
-date: 2026-11-30
+date: 2026-12-08
 doi: N/A
 source: navigation
 category: bone-regeneration
@@ -16,21 +16,21 @@ tags: [navigation, category-index, bone-regeneration]
 > - **분야**: 골재생 (general)
 > - **범위**: Guided bone regeneration (GBR), barrier membranes (collagen/crosslinked/PTFE), bone graft substitutes (DBBM/BCP/β-TCP) & biomaterials, horizontal/vertical augmentation, peri-implantitis GBR, animal/biomechanics models.
 > - **하위 카테고리**: [[ridge-preservation]]
-> - **수록 논문**: 117편
+> - **수록 논문**: 119편
 
 ## Three-line Summary
 
 **Scope**: Guided bone regeneration (GBR), barrier membranes (collagen/crosslinked/PTFE), bone graft substitutes (DBBM/BCP/β-TCP) & biomaterials, horizontal/vertical augmentation, peri-implantitis GBR, animal/biomechanics models.
-**Indexed papers**: 117 papers in `wiki/bone-regeneration/`.
+**Indexed papers**: 119 papers in `wiki/bone-regeneration/`.
 **Sub-categories**: [[ridge-preservation]]
 
 ## 세줄요약
 
 **분야**: 골재생 (general)
-**수록 논문**: 117편
+**수록 논문**: 119편
 **하위 카테고리**: ridge-preservation
 
-## Papers in this Category (117)
+## Papers in this Category (119)
 
 | Paper |
 |---|
@@ -46,6 +46,7 @@ tags: [navigation, category-index, bone-regeneration]
 | [[baggio-2025-ossix-plus-vs-biogide-rat-calvaria-gbr|Comparative in vivo evaluation of cross-linked and non-cross-linked collagen membranes for guided bone regeneration in rat calvarial defects]] |
 | [[benic-2014-horizontal-bone-augmentation-guided-regeneration|Horizontal bone augmentation by means of guided bone regeneration]] |
 | [[bhatavadekar-2022-comparative-assessment-of-bovine-versus|Comparative Assessment of Bovine Versus Porcine Xenograft for Augmentation: A Randomized Prospective Cohort Study.]] |
+| [[booij-2005-chin-bone-harvesting-morbidity-cleft|Morbidity of chin bone transplants used for reconstructing alveolar defects in cleft patients]] |
 | [[brunello-2026-global-consensus-maintenance|1st Global Consensus for Clinical Guidelines for the Rehabilitation of the Edentulous Maxilla: A Single-Round Survey on Sinus Lift and Alveolar Bone Augmentation Techniques]] |
 | [[bubalo-2026-bone-substitutes-alveolar-ridge-augmentation|Bone Substitutes in Alveolar Ridge Augmentation: A Narrative Literature Review]] |
 | [[bujda-2026-carp-collagen-membrane-gbr-rat-femoral|Carp collagen membrane for guided bone regeneration: evaluation in a rat femoral defect model]] |
@@ -140,6 +141,7 @@ tags: [navigation, category-index, bone-regeneration]
 | [[vorovenci-2024-horizontal-ridge-augmentation-od-gbr-ridge-split-sr-ma|Horizontal ridge augmentation through ridge expansion via osseodensification, guided bone regeneration and ridge-split: Systematic review and meta-analysis of clinical trials]] |
 | [[wang-2025-gelatin-polylactic-acid-pla-membrane-gbr-rct|Comparative Analysis of Gelatin/Polylactic Acid and Commercial PLA Membranes for Guided Bone Regeneration: A Randomized Clinical Trial]] |
 | [[wang-2025-porcine-bovine-xenograft-msfa-arp-sr-ma|Comparative evaluation of porcine and bovine bone xenografts in bone grafting: a systematic review and meta-analysis]] |
+| [[weibull-2008-chin-bone-harvesting-morbidity-long-term|Morbidity after chin bone harvesting--a retrospective long-term follow-up study]] |
 | [[wessing-2016-noncrosslinked-collagen-membrane-dehisced-implant-rct|A multicenter randomized controlled clinical trial using a new resorbable non-cross-linked collagen membrane for guided bone regeneration at dehisced single implant sites: interim results of a bone augmentation procedure]] |
 | [[wessing-2018-gbr-collagen-membranes-particulate-graft-sr-ma|Guided Bone Regeneration with Collagen Membranes and Particulate Graft Materials: A Systematic Review and Meta-Analysis]] |
 | [[yang-2025-sticky-bone-advances-and-applications|Sticky Bone: Advances and Applications]] |
