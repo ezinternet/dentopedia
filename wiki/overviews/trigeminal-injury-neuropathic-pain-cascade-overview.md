@@ -12,9 +12,9 @@ pdf_filename: N/A
 source_collection: synthesis
 tags: [orofacial-pain, trigeminal-nerve-injury, ptnp, neuropathic-pain, peripheral-sensitization, central-sensitization, satellite-glial-cell, trpc4, nav1-8, chloride-homeostasis, t-type-calcium, sp5c, ian-injury, implant, prevention-window, overview]
 source_papers:
-  - wiki/oral-surgery/zeytinoglu-2026-comparative-effects-low-level-laser.md
-  - wiki/oral-surgery/pena-cardelles-2025-ian-damage-implant-placement-sr-ma.md
-  - wiki/oral-surgery/reus-2024-neuropathic-injury-dental-implant-prevalence-sr.md
+  - wiki/oral-surgery/nerve-injury/zeytinoglu-2026-comparative-effects-low-level-laser.md
+  - wiki/oral-surgery/nerve-injury/pena-cardelles-2025-ian-damage-implant-placement-sr-ma.md
+  - wiki/oral-surgery/nerve-injury/reus-2024-neuropathic-injury-dental-implant-prevalence-sr.md
   - wiki/orofacial-pain/korczeniewska-2022-pathophysiology-post-traumatic-trigeminal-neuropathic.md
   - wiki/orofacial-pain/kim-2024-trigeminal-sensory-system-orofacial-pain.md
   - wiki/orofacial-pain/ke-2025-trpc4-trigeminal-neuropathic-pain-mice.md
@@ -23,8 +23,8 @@ source_papers:
   - wiki/orofacial-pain/wilke-2020-chloride-underrated-ion-nociceptors.md
   - wiki/orofacial-pain/price-2009-chloride-regulation-pain-pathway.md
   - wiki/orofacial-pain/pathirathna-2005-t-type-calcium-gaba-neurosteroids.md
-  - wiki/oral-medicine/khan-2023-trigeminal-neuralgia-therapeutic-approach-sr.md
-  - wiki/oral-medicine/pan-2025-acupuncture-neuropathic-orofacial-pain-review.md
+  - wiki/oral-medicine/trigeminal-neuralgia/khan-2023-trigeminal-neuralgia-therapeutic-approach-sr.md
+  - wiki/oral-medicine/trigeminal-neuralgia/pan-2025-acupuncture-neuropathic-orofacial-pain-review.md
 relations:
   - type: extends
     target: korczeniewska-2022-pathophysiology-post-traumatic-trigeminal-neuropathic
