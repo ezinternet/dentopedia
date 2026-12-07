@@ -9,6 +9,7 @@ source_papers:
   - drug/inchingolo-2024-anticoagulation-therapy-dental-practice-sr
   - drug/moldovan-2023-anticoagulant-oral-surgery-bleeding-sr
   - drug/lu-2018-warfarin-antiplatelet-dental-extraction-management
+  - drug/anticoagulants/aframian-2007-management-dental-patients-taking-common
   - drug/krishnan-2024-bleeding-uninterrupted-single-dual-antiplatelet
   - drug/guardieiro-2023-chitosan-cellulose-hemostasis-dapt-rct
   - drug/shah-2022-perioperative-antiplatelet-therapy-sr-ma
@@ -136,6 +137,7 @@ Beyond the interrupt-or-not question, three axes now carry practical weight: app
 - 처치 **24–72시간 전** INR 확인
 - 항응고제 처방의에게 **반드시 사전 연락** (중단 여부 결정은 처방의 권한)
 - 브리징(헤파린 교체): 단순 발치에서는 **시행하지 않음**
+- 원 출처: [[drug/anticoagulants/aframian-2007-management-dental-patients-taking-common]] (WWOM IV 2007 consensus, 초록 전용) — INR ≤3.5 단순 발치 무중단·INR >3.5 처방의 의뢰·저용량 아스피린(≤100 mg/일) 무중단 권고의 기준점. 단 TXA 4.8% 양치액은 **술후 2일 요법**으로 권고해 이 overview의 7일 프로토콜(1일 4회×7일)과 기간이 다르고, DOAC 이전 시대라 DOAC에는 적용 범위 밖.
 
 ### 2-2. DOAC (Direct Oral Anticoagulant) — Rivaroxaban·Apixaban·Edoxaban·Dabigatran
 
