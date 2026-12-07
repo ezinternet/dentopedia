@@ -1417,3 +1417,13 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-12-06 | chen-2022-pulp-stones-periodontal-disease-panoramic-periapical | source-data-issue | Paper internal inconsistencies kept as printed and flagged in sources §5: conclusion 'n=645'/8.5% vs 270 pts/8.3% in Results; max first molar DPR 22.1% vs table counts 246/766; sex p-values in Table 1 unlabelled (0.956, 0.024) |
 | 2026-12-06 | chen-2022-pulp-stones-periodontal-disease-panoramic-periapical | relation-judgment | relations: refines sanches-2026 (within-patient DPR vs DPA contrast vs between-study CBCT meta-regression null); not reinforces/contradicts since comparisons differ |
 | 2026-12-07 | aframian-2007-management-dental-patients-taking-common | abstract-only | publisher landing page printout, built from abstract; DOI/PMID resolved via PubMed MCP (PII only in PDF) |
+| 2026-12-08 | booij-2005-chin-bone-harvesting-morbidity-cleft | abstract-only | no PMC full text; built from PubMed abstract |
+| 2026-12-08 | weibull-2008-chin-bone-harvesting-morbidity-long-term | abstract-only | no PMC full text; built from PubMed abstract (pubmed-abstract) |
+| 2026-12-08 | weibull-2008-chin-bone-harvesting-morbidity-long-term | date-fallback | epub 2008-07-24 vs print 2009 Jun: stem year 2008 per year rule; print_year 2009 in frontmatter |
+| 2026-12-08 | mraiwa-2003-anterior-mandible-anatomic-challenges-implant | abstract-only | PubMed abstract only; no PMC full text |
+| 2026-12-08 | hui-2022-anterior-caudal-loop-mental-nerve-sr-ma | abstract-only | no PMC full text; built from PubMed abstract |
+| 2026-12-08 | yang-2017-interforaminal-nerve-canals-cbct-safe-zone | abstract-only | no PMC; built from PubMed abstract (pubmed-abstract) |
+| 2026-12-08 | padmanabhan-2020-neurosensory-disturbance-mandibular-implant-ma | source-data-issue | abstract 'P = 0.05' vs Discussion 'P > 0.05' for anterior-vs-posterior RD -0.02 (95% CI -0.21 to 0.16, CI crosses 0); GRADE table 15 events/177 pts vs Table 3 19/196; symptom tally 89 vs 105; early-recovery CI -10.77 sign; reproduced verbatim and flagged in Limitations |
+| 2026-12-08 | padmanabhan-2020-neurosensory-disturbance-mandibular-implant-ma | date-fallback | No publication date in PMC text; used 2020-01-01 (year only) |
+| 2026-12-08 | padmanabhan-2020-neurosensory-disturbance-mandibular-implant-ma | relation-judgment | Only one typed edge (extends baek-2010); pena-cardelles (distance axis), misch, reus, keykha left in prose Related Papers — no clean content relationship |
+| 2026-12-08 | kohavi-1996-atypical-incisive-nerve-implant-case | abstract-only | no PMC full text; built from PubMed abstract (case report n=1) |
