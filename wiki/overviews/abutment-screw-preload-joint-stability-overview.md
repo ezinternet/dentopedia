@@ -7,24 +7,24 @@ type: overview
 category: [overviews]
 tags: [abutment-screw, preload, torque-loss, screw-loosening, settling, retightening, morse-taper, connection-design, fatigue]
 source_papers:
-  - wiki/prosthetic-materials/bulaqi-2015-dynamic-nature-abutment-screw-retightening.md
-  - wiki/prosthetic-materials/kim-2020-axial-displacements-removal-torque-changes.md
-  - wiki/prosthetic-materials/lee-2025-abutment-screw-design-torque-loss-fatigue.md
-  - wiki/prosthetic-materials/nithyapriya-2018-factors-loss-preload-dental-implants.md
-  - wiki/prosthetic-materials/pardal-pelaez-2017-preload-loss-abutment-screws-dynamic-fatigue.md
-  - wiki/prosthetic-materials/ren-2024-morse-taper-abutment-subsidence-locking-force.md
-  - wiki/prosthetic-materials/velez-2020-implant-connection-abutment-design-screw.md
-  - wiki/prosthetic-materials/vinhas-2022-preload-loss-implant-abutment-connection-designs.md
-  - wiki/prosthetic-materials/aalaei-2017-segmented-nonsegmented-abutment-fea.md
-  - wiki/prosthetic-materials/angermair-2024-microgap-abutment-displacement-implant-connection.md
-  - wiki/prosthetic-materials/coelho-2024-preload-removal-torque-screw-coatings-laboratory.md
-  - wiki/prosthetic-materials/coelho-2025-screw-coating-ptfe-gapseal-cyclic-load.md
-  - wiki/prosthetic-materials/marenzi-2026-torque-limiting-devices-accuracy-manufacturers.md
-  - wiki/prosthetic-materials/sagheb-2023-preload-friction-carbon-coated-abutment-screw.md
-  - wiki/prosthetic-materials/saleh-saber-2017-repeated-torque-tightening-abutment-lengths.md
-  - wiki/prosthetic-materials/selvi-2025-custom-stock-abutment-fatigue-sem.md
-  - wiki/prosthetic-materials/sun-2026-abutment-contamination-internal-hex-preload.md
-  - wiki/prosthetic-materials/varvara-2020-retightening-preload-loss-abutment-screws.md
+  - wiki/prosthetic-materials/abutment-screw/bulaqi-2015-dynamic-nature-abutment-screw-retightening.md
+  - wiki/prosthetic-materials/abutment-screw/kim-2020-axial-displacements-removal-torque-changes.md
+  - wiki/prosthetic-materials/abutment-screw/lee-2025-abutment-screw-design-torque-loss-fatigue.md
+  - wiki/prosthetic-materials/abutment-screw/nithyapriya-2018-factors-loss-preload-dental-implants.md
+  - wiki/prosthetic-materials/abutment-screw/pardal-pelaez-2017-preload-loss-abutment-screws-dynamic-fatigue.md
+  - wiki/prosthetic-materials/abutment-screw/ren-2024-morse-taper-abutment-subsidence-locking-force.md
+  - wiki/prosthetic-materials/abutment-screw/velez-2020-implant-connection-abutment-design-screw.md
+  - wiki/prosthetic-materials/abutment-screw/vinhas-2022-preload-loss-implant-abutment-connection-designs.md
+  - wiki/prosthetic-materials/abutment-screw/aalaei-2017-segmented-nonsegmented-abutment-fea.md
+  - wiki/prosthetic-materials/abutment-screw/angermair-2024-microgap-abutment-displacement-implant-connection.md
+  - wiki/prosthetic-materials/abutment-screw/coelho-2024-preload-removal-torque-screw-coatings-laboratory.md
+  - wiki/prosthetic-materials/abutment-screw/coelho-2025-screw-coating-ptfe-gapseal-cyclic-load.md
+  - wiki/prosthetic-materials/abutment-screw/marenzi-2026-torque-limiting-devices-accuracy-manufacturers.md
+  - wiki/prosthetic-materials/abutment-screw/sagheb-2023-preload-friction-carbon-coated-abutment-screw.md
+  - wiki/prosthetic-materials/abutment-screw/saleh-saber-2017-repeated-torque-tightening-abutment-lengths.md
+  - wiki/prosthetic-materials/abutment-screw/selvi-2025-custom-stock-abutment-fatigue-sem.md
+  - wiki/prosthetic-materials/abutment-screw/sun-2026-abutment-contamination-internal-hex-preload.md
+  - wiki/prosthetic-materials/abutment-screw/varvara-2020-retightening-preload-loss-abutment-screws.md
   - wiki/prosthetic-materials/abutment-screw/krishnan-2013-management-abutment-screw-loosening.md
   - wiki/prosthetic-materials/abutment-screw/ziada-2025-abutment-material-stress-distribution-fea.md
   - wiki/prosthetic-materials/abutment-screw/batista-2026-tightening-protocol-reverse-torque-plastic-deformation.md
