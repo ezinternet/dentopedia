@@ -41,7 +41,7 @@ relations:
 
 ## Three-line Summary
 
-Synthesis of the implant occlusion cluster (~20 papers across clinical, FEA, and animal studies): the absence of a periodontal ligament means occlusal force on osseointegrated implants is neither cushioned nor sensed, so the design goal is to minimize and distribute load — active tactile thresholds of implants (10–100 µm) are consistently higher than natural teeth (<10–50 µm, Singh 2026 SR), and "light occlusion" reduces immediate force but is unstable over time as contacts drift and force increases (Zhang 2022 prospective, n=50, T-Scan III).
+Synthesis of the implant occlusion cluster (32 papers across clinical, FEA, and animal studies): the absence of a periodontal ligament means occlusal force on osseointegrated implants is neither cushioned nor sensed, so the design goal is to minimize and distribute load — active tactile thresholds of implants (10–100 µm) are consistently higher than natural teeth (<10–50 µm, Singh 2026 SR), and "light occlusion" reduces immediate force but is unstable over time as contacts drift and force increases (Zhang 2022 prospective, n=50, T-Scan III).
 
 Clinical evidence converges on four axes: implant contacts drift toward relative infraocclusion within 6–12 months (Mao 2024 SR+MA, Assoratgoon 2025 SR); even a single posterior crown redistributes occlusal force across the entire arch — posterior and anterior forces drop while opposing and total forces rise (Gözen 2025 in-vivo, n=18); occlusal overload is associated with MBL (0.65–3.0 mm) and peri-implantitis (20–50%) through a dual biofilm-×-mechanical pathway rather than as an independent cause (Mojaver 2025 SR); and non-axial implant placement independently predicts MBL (0.22 vs 0.10 mm, p<0.05; Kim 2026 retrospective, n=506).
 
@@ -49,7 +49,7 @@ Clinical ladder: ①light occlusion as a starting point but re-check at 0.5/3/6/
 
 ## 세줄요약
 
-임플란트 교합 클러스터 ~20편 종합(임상·FEA·동물): 치주인대(PDL) 부재로 교합력이 완충·감지되지 않아 임플란트의 능동 촉각 역치(10–100 µm)가 자연치(<10–50 µm)보다 둔하고(Singh 2026 SR), "약교합"은 즉시 힘을 낮추나 시간이 지나며 교합력이 증가해 유지 안 됨(Zhang 2022 전향, n=50).
+임플란트 교합 클러스터 32편 종합(임상·FEA·동물): 치주인대(PDL) 부재로 교합력이 완충·감지되지 않아 임플란트의 능동 촉각 역치(10–100 µm)가 자연치(<10–50 µm)보다 둔하고(Singh 2026 SR), "약교합"은 즉시 힘을 낮추나 시간이 지나며 교합력이 증가해 유지 안 됨(Zhang 2022 전향, n=50).
 
 4축 임상 근거: 임플란트 교합접촉은 6–12개월 내 상대적 저위교합으로 변동(Mao 2024 SR+MA); 단일 구치 임플란트 수복도 전악 교합력을 재분배함(Gözen 2025, n=18); 교합 과부하는 MBL(0.65–3.0mm)·임플란트주위염(20–50%)과 biofilm 염증과의 상승작용으로 연결됨(Mojaver 2025 SR); 비축 식립이 MBL에 독립적 기여(0.22 vs 0.10mm, Kim 2026, n=506).
 
