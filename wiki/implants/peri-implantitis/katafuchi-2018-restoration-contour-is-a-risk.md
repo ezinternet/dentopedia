@@ -7,64 +7,70 @@ doi: 10.1111/jcpe.12829
 source: katafuchi-2018-restoration-contour-is-a-risk.md
 category: [implants/peri-implantitis]
 evidence_level: cross-sectional
-source_collection: pubmed-text
-full_text: false
+source_collection: external
+full_text: true
 pmid: "28985447"
-text_path: /Users/oracleneo/llm-wiki/papers/katafuchi-2018-restoration-contour-is-a-risk.txt
-text_filename: katafuchi-2018-restoration-contour-is-a-risk.txt
+pdf_path: /Users/oracleneo/llm-wiki/papers/katafuchi-2018-restoration-contour-is-a-risk.pdf
+pdf_filename: katafuchi-2018-restoration-contour-is-a-risk.pdf
 tags: [peri-implantitis, emergence-angle, emergence-profile, restoration-contour, bone-level, tissue-level, cross-sectional, radiographic]
 ---
 
-abstract-only — PubMed abstract only; full text not retrieved (PMC record absent).
-
 ## Three-line Summary
 
-Cross-sectional radiographic analysis (University of Washington; 96 patients/225 implants in the source data set, 83 patients/168 implants analysed; mean follow-up 10.9 years) of restoration emergence angle and convex/concave contour as risk indicators for peri-implantitis.
+Cross-sectional radiographic analysis (University of Washington; 96 patients/225 implants placed 1998–2003, 83 patients/168 implants analysed; mean follow-up 10.9 years; blinded examiner) of restoration emergence angle and convex/straight/concave profile as risk indicators for peri-implantitis.
 
-In bone-level implants, peri-implantitis prevalence was 31.3% at emergence angle >30° vs 15.1% at ≤30° (p = .04); convex contour combined with >30° gave 37.8% with a significant angle × profile interaction (p = .003), while tissue-level implants showed no such association.
+In bone-level implants, peri-implantitis was 31.3% (15/48) with EA >30° vs 15.1% (8/53) with ≤30° (difference 16.2%, 95% CI 0.5–31.8%, p = .04); convex profile alone was NS (28.8% vs 16.3%, p = .12), but convex + >30° reached 37.8% (angle × profile interaction p = .003); tissue-level implants showed no association (7.7% vs 7.1%, p = .94).
 
-Supports keeping the restoration emergence angle ≤30° and avoiding convex contours specifically in bone-level implants; observational, abstract-only evidence — an association, not causation.
+Supports a ≤30° emergence angle with straight/concave interproximal contour for bone-level implants; interproximal-only 2D measurement, a wide CI whose lower bound nearly touches zero, and the cross-sectional design make it an association, not proof of causation.
 
 ## 세줄요약
 
-단면 방사선학 분석(워싱턴대; 원자료 96명/225개 임플란트, 분석 83명/168개, 평균 추적 10.9년) — 보철물 출현각(Emergence Angle, EA)과 볼록/오목 윤곽(Profile)이 임플란트주위염(Peri-implantitis) 위험 지표인지 평가.
+단면 방사선학 분석(워싱턴대; 1998–2003 식립 96명/225개, 분석 83명/168개, 평균 추적 10.9년, 맹검 판독) — 보철물 출현각(Emergence Angle, EA)과 볼록/직선/오목 윤곽(Emergence Profile)이 임플란트주위염(Peri-implantitis) 위험 지표인지 평가.
 
-골수준(Bone-level) 임플란트에서 출현각 >30°군 임플란트주위염 유병률 31.3% vs ≤30°군 15.1%(p=.04); 볼록 윤곽 + >30° 조합은 37.8%로 각도×윤곽 상호작용이 유의(p=.003)했으나 조직수준(Tissue-level) 임플란트에서는 연관 없음.
+골수준(Bone-level) 임플란트에서 EA >30°군 31.3%(15/48) vs ≤30°군 15.1%(8/53)(차이 16.2%, 95% 신뢰구간(Confidence Interval, CI) 0.5–31.8%, p=.04); 볼록 단독은 비유의(28.8% vs 16.3%, p=.12)지만 볼록 + >30°는 37.8%로 각도×윤곽 상호작용 유의(p=.003); 조직수준(Tissue-level)은 연관 없음(7.7% vs 7.1%, p=.94).
 
-골수준 임플란트에서 출현각 ≤30° 유지와 볼록 윤곽 회피를 뒷받침 — 단 관찰·초록 전용 근거로 인과는 입증되지 않음.
+골수준 임플란트에서 EA ≤30° + 인접면 직선/오목 윤곽을 뒷받침 — 단 인접면만 본 2D 측정, 하한이 0에 가까운 넓은 CI, 단면 설계로 인과가 아닌 연관 근거.
 
 ## Summary
 
-This cross-sectional radiographic study asked whether the contour of the implant restoration — specifically its emergence angle and whether its transmucosal profile is convex or concave — is associated with peri-implantitis. From a data set of 96 patients and 225 implants (mean follow-up 10.9 years), 83 patients with 168 implants met inclusion criteria; radiographs supplied the angle and profile measurements, and peri-implantitis was defined by probing depth plus radiographic bone loss. In bone-level implants, prevalence was 31.3% above 30° versus 15.1% at or below 30° (p = .04), and a convex contour combined with >30° reached 37.8% with a significant angle-by-profile interaction (p = .003). No such relationship was seen for tissue-level implants. The result is the primary observational anchor for the now-common 30°/convex-contour rule, but it is cross-sectional and, in this abstract-only ingest, verifiable only at abstract level.
+This cross-sectional radiographic study asked whether the contour of an implant restoration — its emergence angle and whether its interproximal profile is convex, straight or concave — is associated with peri-implantitis. From a University of Washington cohort of 96 patients and 225 implants (placed 1998–2003, mean follow-up 10.9 years), 83 patients with 168 implants were analysed after excluding overdentures/fixed-detachable prostheses, failed implants, long-term provisionals and one ill-fitting crown; a blinded examiner measured EA on paralleling periapicals (intra-rater r = 0.95, inter-rater r = 0.82). Peri-implantitis required BOP/suppuration, ≥2 mm bone loss after remodelling and PD ≥4 mm. In bone-level implants, EA >30° on at least one interproximal surface was associated with 31.3% vs 15.1% prevalence (difference 16.2%, 95% CI 0.5–31.8%, p = .04); convex profile alone did not reach significance (p = .12), but it interacted with angle (p = .003) so that convex + >30° gave the highest prevalence (37.8%). Tissue-level implants, whose polished transmucosal collar is preset, showed no association. The paper is the primary observational anchor for the widely cited 30°/convex rule, but the estimate is imprecise, only interproximal surfaces were measured, and the 30° cut-off was derived from this sample's mean EA.
 
 ## Key Contributions
 
-- Restoration contour (emergence angle + profile shape) framed as a measurable risk indicator for peri-implantitis rather than an esthetic-only concern.
-- 30° threshold with approximately doubled peri-implantitis prevalence in bone-level implants (>30°: 31.3% vs ≤30°: 15.1%, p = .04).
-- Significant interaction between angle and profile: convex + >30° → 37.8% prevalence (p = .003).
-- Implant-design boundary: the association did not hold for tissue-level implants.
-- GEE used to account for multiple implants per patient.
+- Restoration contour (emergence angle + profile) framed as a measurable risk indicator for peri-implantitis rather than an esthetic-only concern — the first cross-sectional study of this question per the authors.
+- 30° threshold with roughly doubled peri-implantitis prevalence in bone-level implants; association also present with EA as a continuous variable.
+- Significant angle × profile interaction (p = .003): convex + >30° → 37.8%; convex alone NS.
+- Implant-design boundary: no association for tissue-level implants.
+- Clinical framing: EA depends on implant position, depth and diameter as well as on the restoration, so the finding bears on surgical planning (implant size/position) as much as on crown design.
 
 ## Methodology
 
-- **Design**: cross-sectional radiographic analysis of an existing patient/implant data set.
-- **Source data set**: 96 patients, 225 implants, mean follow-up 10.9 years; analysed sample 83 patients, 168 implants.
-- **Exposure**: restoration emergence angle (threshold 30°) and restoration profile (convex vs concave), measured on radiographs.
-- **Outcome**: peri-implantitis diagnosed from probing depth and radiographic bone loss.
-- **Stratification**: bone-level vs tissue-level implants.
-- **Analysis**: generalized estimating equations (GEE).
-- **Abstract-only limitation**: measurement protocol, examiner calibration, exact case definition and reasons for exclusions are not available in the retrieved text.
+- **Design**: cross-sectional radiographic analysis of the Daubert et al. (2015) UW peri-implant disease cohort; STROBE; IRB-approved.
+- **Population**: 96 patients (mean age 67.6 ± 10.6 y), 225 implants; analysed 83 patients / 168 implants (bone-level 101 implants / 59 patients; tissue-level 67 / 27).
+- **Exclusions**: 35 implants under overdentures or fixed-detachable prostheses, 18 failed implants, 3 implants with orthodontic long-term provisionals, 1 implant with an open-margin restoration.
+- **Case definition**: BOP and/or suppuration + ≥2 mm bone loss after initial remodelling + PD ≥4 mm.
+- **Measurement**: digital paralleling periapicals at follow-up, ImageJ; examiner blinded (marginal bone cropped). EA by the Yotnuengnit (2008) method, mesial and distal, measured twice and averaged. Profile rated concave/straight/convex three times, majority used. Bone-level: abutment counted as restoration, measured from the bone-level platform; tissue-level: measured only above the tissue-level platform.
+- **Exposure coding**: >30° if mesial and/or distal EA >30°; convex if any interproximal surface convex. 30° chosen from the sample mean (25–29°) and canine studies (Kohal 2003/2004).
+- **Reliability**: EA r = 0.95 (intra) / 0.82 (inter); profile agreement 81.6% (intra) / 70% (inter), disagreements only one level apart.
+- **Statistics**: GEE for clustering; ANOVA models for main effects and interaction by implant type; logistic regression (EA continuous; AIC-selected predictive model); sensitivity analyses for implant depth and number of implants per patient.
 
 ## Results
 
-| Implant group | Exposure | Peri-implantitis prevalence | Comparison / p |
-|---|---|---|---|
-| Bone-level | Emergence angle >30° | 31.3% | vs ≤30°, p = .04 |
-| Bone-level | Emergence angle ≤30° | 15.1% | reference |
-| Bone-level | Convex profile + angle >30° | 37.8% | angle × profile interaction p = .003 |
-| Tissue-level | Emergence angle >30° vs ≤30° | not reported in abstract | no correlation found |
+| Implant type | Exposure | Exposed | Unexposed | Difference (95% CI), p |
+|---|---|---|---|---|
+| Bone-level | EA >30° | 15/48 (31.3%) | 8/53 (15.1%) | 16.2% (0.5, 31.8), .04 |
+| Tissue-level | EA >30° | 3/39 (7.7%) | 2/28 (7.1%) | 0.5% (−14.5, 15.6), .94 |
+| Bone-level | Convex profile | 15/52 (28.8%) | 8/49 (16.3%) | 12.5% (−3.4, 28.5), .12 |
+| Tissue-level | Convex profile | 2/34 (5.9%) | 3/33 (9.1%) | −3.2% (−13.0, 6.6), .52 |
+| Bone-level | Convex + EA >30° | 37.8% (interaction plot) | — | angle × profile interaction p = .003 |
 
-Authors' conclusion: >30° is a significant risk indicator and convex profile adds further risk **for bone-level implants, but not for tissue-level implants**.
+- **Overall prevalence**: implant level 16.7% (bone-level 22.8%, tissue-level 7.5%); patient level 25.3% (28.9% / 14.8%).
+- **EA distribution**: means 25.1–28.6° by surface and implant type, no significant differences; ~36–40% of surfaces convex in both groups; convex surfaces had wider EA (37.5° vs 26.7°).
+- **Predictive model**: age, periodontal status, implant type and EA (AUC 0.78).
+- **Implant depth** (bone-level): subcrestal placement gave narrower EA (22.3° vs ~29° supracrestal/crestal), but depth itself was not associated with peri-implantitis; adjusting for depth or implants-per-patient did not change the EA/profile findings.
+- **Balance caveat** (Table 3, our reading): bone-level EA >30° group had more posterior implants (96% vs 75%) and less current periodontal disease (18.8% vs 32.1%) than the ≤30° group; the authors describe characteristics as evenly distributed.
+
+**Limitations**: cross-sectional; interproximal-only 2D radiographic contour (facial/lingual unknown); implant-level outcome rather than site-level bone loss; imprecise bone-level estimate; underpowered tissue-level null; sample-derived 30° cut-off; 1998–2003 implants, mostly cemented restorations.
 
 ## Related Papers
 
@@ -73,3 +79,4 @@ Authors' conclusion: >30° is a significant risk indicator and convex profile ad
 - [[implants/soft-tissue/prpic-2026-emergence-angle-profile-implant-restorations-scoping]] — 17-study scoping review consolidating the <30°/concave-profile signal.
 - [[implants/mbl/wach-2026-emergence-angle-marginal-bone-loss]] — 5-year retrospective study finding no EA–MBL association for single/splinted crowns; different outcome (MBL) and prosthesis strata.
 - [[overviews/abutment-emergence-profile-peri-implant-tissue-overview]] — cross-paper synthesis of the emergence-profile/angle axis for which this 2018 paper is an original observation.
+- [[overviews/emergence-angle-threshold-context-dependence-overview]] — synthesis of when the 30° threshold applies; this paper is its design × contour anchor.
