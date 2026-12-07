@@ -4,15 +4,15 @@ type: synthesis
 date: 2026-07-05
 status: done
 source_wiki:
-  - wiki/immediate-implant/pranckeviciene-2024-immediate-implant-periapical-pathology-sr-ma.md
-  - wiki/immediate-implant/saijeva-2020-immediate-implant-placement-non-infected-sockets.md
-  - wiki/immediate-implant/almugeiren-2024-placement-immediate-dental-implants-extraction.md
-  - wiki/immediate-implant/amato-2025-single-tooth-immediate-implant-esthetic-infected.md
-  - wiki/immediate-implant/blus-2015-immediate-implants-infected-noninfected-ultrasonic.md
-  - wiki/immediate-implant/munoz-camara-2020-immediate-implants-acute-periapical-infected.md
-  - wiki/immediate-implant/prati-2017-immediate-early-delayed-implants-endodontic-infections.md
-  - wiki/immediate-implant/lee-2018-comparison-immediate-implant-placement-infected.md
-  - wiki/immediate-implant/chrcanovic-2015-immediate-placement-implants-infected-sites.md
+  - wiki/immediate-implant/infected-socket/pranckeviciene-2024-immediate-implant-periapical-pathology-sr-ma.md
+  - wiki/immediate-implant/infected-socket/saijeva-2020-immediate-implant-placement-non-infected-sockets.md
+  - wiki/immediate-implant/infected-socket/almugeiren-2024-placement-immediate-dental-implants-extraction.md
+  - wiki/immediate-implant/infected-socket/amato-2025-single-tooth-immediate-implant-esthetic-infected.md
+  - wiki/immediate-implant/infected-socket/blus-2015-immediate-implants-infected-noninfected-ultrasonic.md
+  - wiki/immediate-implant/infected-socket/munoz-camara-2020-immediate-implants-acute-periapical-infected.md
+  - wiki/immediate-implant/infected-socket/prati-2017-immediate-early-delayed-implants-endodontic-infections.md
+  - wiki/immediate-implant/infected-socket/lee-2018-comparison-immediate-implant-placement-infected.md
+  - wiki/immediate-implant/infected-socket/chrcanovic-2015-immediate-placement-implants-infected-sites.md
   - wiki/immediate-implant/infected-socket/tabrizi-2020-dental-implant-survival-postoperative-infection.md
   - wiki/immediate-implant/elaskary-2024-vst-immediate-implant-infected-sockets.md
   - wiki/immediate-implant/infected-socket/de-oliveira-neto-2019-immediate-dental-implants-placed-into.md
