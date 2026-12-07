@@ -5,7 +5,7 @@ category: overviews
 evidence_level: synthesis
 tags: [gingival-crevicular-fluid, gcf, biomarkers, periodontal-diagnostics, il-1beta, mmp-8, rankl-opg, sclerostin, mirna, orthodontic-tooth-movement, bone-turnover, point-of-care, biosensors, saliva-diagnostics]
 source_wiki:
-  - wiki/periodontics/donertas-2026-gbt-subgingival-debridement-gcf-biomarkers.md
+  - wiki/periodontics/non-surgical-instrumentation/donertas-2026-gbt-subgingival-debridement-gcf-biomarkers.md
   - wiki/periodontics/cosin-villanueva-2024-micrornas-gingival-crevicular-fluid-periodontal.md
   - wiki/periodontics/fadli-2024-oral-gingival-crevicular-fluid-jawbone-turnover.md
   - wiki/periodontics/foroughi-2025-bridging-oral-systemic-health-periodontal.md
