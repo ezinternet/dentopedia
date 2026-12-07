@@ -49,7 +49,7 @@ source: synthesis
 
 ## Three-line Summary
 
-Comprehensive synthesis of 21 papers on dental antibiotics across endodontics, periodontics, oral surgery, and implant dentistry: antibiotics are indicated only for confirmed infection with systemic spread, not for inflammatory conditions like irreversible pulpitis (Lockhart 2019 ADA CPG; Tampi 2019 SR+MA showing MD 0.09-0.39 on VAS 0-3).
+Comprehensive synthesis of 24 papers on dental antibiotics across endodontics, periodontics, oral surgery, and implant dentistry: antibiotics are indicated only for confirmed infection with systemic spread, not for inflammatory conditions like irreversible pulpitis (Lockhart 2019 ADA CPG; Tampi 2019 SR+MA showing MD 0.09-0.39 on VAS 0-3).
 
 Periodontal adjunctive systemic antibiotics show modest CAL gain (+0.3-0.4 mm) but overall evidence grade "weak" due to low-quality SRs (Botelho 2025 umbrella review, 44 SRs, 221 MAs); single preoperative amoxicillin 2g suffices for most oral surgery, with >24h extension increasing antimicrobial resistance without reducing infection (Mohammadpour 2025; Bwire 2025 pooled RR 1.07, 95% CI 0.97-1.17).
 
@@ -57,7 +57,7 @@ Drug selection: amoxicillin first-line (adverse-event rate 21.5/million, fatalit
 
 ## 세줄요약
 
-근관치료·치주치료·구강외과·임플란트를 아우르는 21편 종합: 항생제는 전신 증상 동반 감염에만 적응, 염증성 치수염(SIP)에는 금지 (Lockhart 2019 ADA CPG, Tampi 2019 SR+MA).
+근관치료·치주치료·구강외과·임플란트를 아우르는 24편 종합: 항생제는 전신 증상 동반 감염에만 적응, 염증성 치수염(SIP)에는 금지 (Lockhart 2019 ADA CPG, Tampi 2019 SR+MA).
 
 치주치료 보조 전신 항생제는 CAL 0.3-0.4mm 개선이나 근거 질 "약함" (Botelho 2025 우산형 고찰); 술전 단일 Amoxicillin 2g이 구강외과 표준, 24시간 초과 연장은 AMR만 증가.
 
