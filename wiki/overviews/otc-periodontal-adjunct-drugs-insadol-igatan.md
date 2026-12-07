@@ -12,14 +12,14 @@ pdf_filename: N/A
 source_collection: synthesis
 tags: [periodontics, host-modulation, insadol, igatan, unsaponifiable, zea-mays, magnoliae-cortex, asu, lysozyme, vitamin-c, carbazochrome, coenzyme-q10, otc, overview]
 source_papers:
-  - wiki/periodontics/kim-2018-magnoliae-cortex-zea-mays-modulate.md
-  - wiki/periodontics/kim-2024-magnoliae-cortex-zea-mays-extracts.md
-  - wiki/periodontics/oliveira-2024-periodontal-host-modulation-avocado-soybean.md
-  - wiki/periodontics/park-2026-pimpinella-brachycarpa-anti-inflammatory-bone-protective.md
-  - wiki/periodontics/hong-2019-randomized-double-blind-placebo-controlled-multicenter.md
+  - wiki/periodontics/host-modulation/kim-2018-magnoliae-cortex-zea-mays-modulate.md
+  - wiki/periodontics/host-modulation/kim-2024-magnoliae-cortex-zea-mays-extracts.md
+  - wiki/periodontics/host-modulation/oliveira-2024-periodontal-host-modulation-avocado-soybean.md
+  - wiki/periodontics/host-modulation/park-2026-pimpinella-brachycarpa-anti-inflammatory-bone-protective.md
+  - wiki/periodontics/host-modulation/hong-2019-randomized-double-blind-placebo-controlled-multicenter.md
   - wiki/periodontics/non-surgical-instrumentation/sherif-2025-iprf-vitamin-c-nonsurgical-periodontitis.md
-  - wiki/periodontics/hu-2025-enzyme-protein-toothpaste-gingival-condition.md
-  - wiki/periodontics/rasoolzadeh-2022-coenzyme-q10-periodontitis-sr-ma.md
+  - wiki/periodontics/oral-hygiene-instruction/hu-2025-enzyme-protein-toothpaste-gingival-condition.md
+  - wiki/periodontics/host-modulation/rasoolzadeh-2022-coenzyme-q10-periodontitis-sr-ma.md
   - wiki/evidence-appraisal/choi-2015-statistical-validity-insadol-clinical-effectiveness.md
 ---
 
