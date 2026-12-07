@@ -6,18 +6,18 @@ date: 2026-05-27
 category: [overviews]
 tags: [MRONJ, BRONJ, bisphosphonate, denosumab, romosozumab, antiresorptive, osteoporosis, bone-metastasis, dental-extraction, implant, overview]
 source_papers:
-  - drug/ruggiero-2022-aaoms-mronj-position-paper-update
-  - drug/baghalipour-2025-mronj-prevention-management-review
-  - drug/lee-2023-bisphosphonates-dental-procedures-bronj
-  - drug/jung-2022-denosumab-mronj-osteoporosis-5year
-  - drug/yokoo-2025-denosumab-mronj-breast-cancer-bone
-  - drug/li-2024-antiresorptive-implants-mronj-sr
-  - drug/iwata-2025-amoxicillin-duration-mronj-extraction-japan-retrospective
-  - drug/kwon-2023-mronj-position-papers-what-changed
-  - drug/jkda-2021-60-1-004
+  - drug/mronj/ruggiero-2022-aaoms-mronj-position-paper-update
+  - drug/mronj/baghalipour-2025-mronj-prevention-management-review
+  - drug/mronj/lee-2023-bisphosphonates-dental-procedures-bronj
+  - drug/mronj/jung-2022-denosumab-mronj-osteoporosis-5year
+  - drug/mronj/yokoo-2025-denosumab-mronj-breast-cancer-bone
+  - drug/mronj/li-2024-antiresorptive-implants-mronj-sr
+  - drug/mronj/iwata-2025-amoxicillin-duration-mronj-extraction-japan-retrospective
+  - drug/mronj/kwon-2023-mronj-position-papers-what-changed
+  - drug/mronj/jkda-2021-60-1-004
   - implants/survival/kim-2026-dental-implant-osteoporosis-osteosclerosis
-  - drug/moreno-rabie-2023-3d-mronj-risk-oncologic-tooth-extraction
-  - drug/koth-2017-clinical-radiographic-haematological-bisphosphonate-therapy
+  - drug/mronj/moreno-rabie-2023-3d-mronj-risk-oncologic-tooth-extraction
+  - drug/mronj/koth-2017-clinical-radiographic-haematological-bisphosphonate-therapy
   - drug/mronj/kim-2025-medication-related-osteonecrosis-jaw-evidence
   - drug/mronj/cho-2026-clinical-characteristics-osteonecrosis-jaw-related
   - wiki/drug/mronj/iwata-2024-what-is-the-appropriate-antibiotic.md
