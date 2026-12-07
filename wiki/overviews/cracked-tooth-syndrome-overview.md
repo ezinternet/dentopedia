@@ -1,6 +1,6 @@
 ---
 title: "Cracked Tooth Syndrome — 분류·진단·치료 결정의 2026 종합 (Korean Clinical Application)"
-authors: synthesis page (compiled by Claude; last updated 2026-11-24, ~36 papers)
+authors: synthesis page (compiled by Claude; last updated 2026-11-24, 40 papers)
 year: 2026
 date: 2026-11-24
 category: overviews
@@ -16,7 +16,7 @@ relations:
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - 균열치 증후군 (Cracked Tooth Syndrome, CTS) ~36편을 통합한 분류·진단·치료 결정 종합 페이지로, CTS는 단독 진단명이 아니라 종방향 파절 (Longitudinal Fracture) 5-type 중 불완전 파절 (Incomplete Fracture) 에 해당한다.
+> - 균열치 증후군 (Cracked Tooth Syndrome, CTS) 40편을 통합한 분류·진단·치료 결정 종합 페이지로, CTS는 단독 진단명이 아니라 종방향 파절 (Longitudinal Fracture) 5-type 중 불완전 파절 (Incomplete Fracture) 에 해당한다.
 > - 5-type 분류: craze line (관찰) → fractured cusp (보존 수복 ± crown) → cracked tooth/CTS (본 페이지 핵심) → split tooth (부분/전체 발치) → 수직 치근 파절 (Vertical Root Fracture, 보통 발치).
 > - 진단의 핵심 원칙: 단일 도구로 확진 불가 — 시진·투조 (transillumination)·교합검사 (bite test, Tooth Slooth)·콘빔CT (CBCT)·정량광형광 (QLF) 을 종합한 multi-modal framework이 필수. [확인] 이제 정량 근거로 뒷받침: 투조 (transillumination) 는 민감도 68.8%·특이도 53.6% (위양성↑), 고배율 현미경·macrophotography 는 특이도 92.9%·양성예측도 (PPV) ~96% (Kindaro 2025, micro-CT 기준), QLF 형광채널은 crack 위치를 kappa 0.66–0.74로 검출 (Son 2024).
 > - 균열치 종축 균열 5-type 은 유럽근관치료학회 (ESE, Patel 2025) 합의문이 표준 용어로 확정하며 "cracked tooth syndrome (CTS)" 용어 자체의 폐기를 권고 (본 overview는 검색·통용성 위해 라벨 유지).
@@ -52,7 +52,7 @@ relations:
 
 ## Three-line Summary
 
-Synthesis of ~36 papers building a classification, diagnosis, and treatment-decision map for Cracked Tooth Syndrome: CTS is the incomplete-fracture entry within the 5-type longitudinal-fracture spectrum (craze line → fractured cusp → cracked tooth → split tooth → vertical root fracture), now anchored by the ESE consensus statement (Patel 2025) which recommends retiring the "CTS" label; diagnosis requires a multi-modal framework with now-quantified accuracies — transillumination sensitive but specificity only 53.6%, microscope/macrophotography specificity ~93%, QLF kappa 0.66–0.74, AI panoramic CNN AUC 0.82 for VRF screening.
+Synthesis of 40 papers building a classification, diagnosis, and treatment-decision map for Cracked Tooth Syndrome: CTS is the incomplete-fracture entry within the 5-type longitudinal-fracture spectrum (craze line → fractured cusp → cracked tooth → split tooth → vertical root fracture), now anchored by the ESE consensus statement (Patel 2025) which recommends retiring the "CTS" label; diagnosis requires a multi-modal framework with now-quantified accuracies — transillumination sensitive but specificity only 53.6%, microscope/macrophotography specificity ~93%, QLF kappa 0.66–0.74, AI panoramic CNN AUC 0.82 for VRF screening.
 
 The central clinical tension is the endo decision: Kaur 2026 umbrella review + Ferracane 2023 PBRN cohort favor endo + full cuspal coverage for best prognosis; Korean JKDA (Kwak 2024) and Renner 2025 (55% asymptomatic in general practice) favor avoiding unnecessary endo — a split partly explained by patient population (academic/specialist vs primary care); both sides agree cuspal coverage is standard, and newer restoration evidence shifts the design toward conservative onlay/inlay over full crown (Wang 2025 RCT, Gavriil 2025).
 
@@ -60,7 +60,7 @@ Clinical bottom line: apply a Kwak-default with trigger-escalation (spontaneous 
 
 ## 세줄요약
 
-~36편 종합: CTS는 종방향 파절 5-type(craze line → fractured cusp → cracked tooth → split tooth → VRF) 중 incomplete fracture 항목 — ESE Patel 2025 합의문이 표준 용어 확정 및 "CTS" 라벨 폐기 권고; 진단은 multi-modal framework 필수(정량 정확도: 투조 특이도 53.6%, 현미경 특이도 93%, QLF κ 0.66–0.74, AI AUC 0.82).
+40편 종합: CTS는 종방향 파절 5-type(craze line → fractured cusp → cracked tooth → split tooth → VRF) 중 incomplete fracture 항목 — ESE Patel 2025 합의문이 표준 용어 확정 및 "CTS" 라벨 폐기 권고; 진단은 multi-modal framework 필수(정량 정확도: 투조 특이도 53.6%, 현미경 특이도 93%, QLF κ 0.66–0.74, AI AUC 0.82).
 
 핵심 tension: Kaur 2026 umbrella + Ferracane 2023 PBRN 코호트 → "endo + 교두피개 최고 예후" 적극; Kwak 2024 JKDA + Renner 2025(개원가 55% 무증상) → "불필요한 endo 회피" 보수적; 양측 모두 교두피개(crown/onlay)는 표준으로 동의 — 수복 디자인은 최근 full crown → 보존적 onlay/inlay로 이동(Wang 2025 RCT, Gavriil 2025).
 
@@ -394,7 +394,7 @@ Cluster 3의 합의("cuspal coverage는 standard")는 *무엇으로* 덮을지�
 
 ---
 
-## Related Papers (본 overview에 통합된 ~36편)
+## Related Papers (본 overview에 통합된 40편)
 
 ### 2026-11 신규 추가 — 장기 예후 클러스터 (2편, 둘 다 abstract-only)
 
