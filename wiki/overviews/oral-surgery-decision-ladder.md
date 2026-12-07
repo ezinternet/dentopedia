@@ -21,7 +21,7 @@ relations:
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - 구강외과 22편을 5축으로 묶은 결정 ladder — 제3대구치, 발치 후 합병증 감소, 지혈, 심경부 감염, 골 drilling 열·재건.
+> - 구강외과 33편을 5축으로 묶은 결정 ladder — 제3대구치, 발치 후 합병증 감소, 지혈, 심경부 감염, 골 drilling 열·재건.
 > - 축1 제3대구치·IAN: 절대 적응증은 반복 관주위염·낭종·인접치 흡수; IAN(하치조신경, Inferior Alveolar Nerve) 고위험(canal 설측·근접 ≤1mm) 시 관상절제술(coronectomy) — IAN 손상 0.59%로 완전 발치 대비 IAN·dry socket 유의 감소, 재수술 5–12% 수용 가능[확인].
 > - 제3대구치 ladder: 무증상 매복은 NICE 보존/AAOMS risk-management → 적응증 있으면 CBCT로 IAN 영상평가 → 저위험은 완전 발치, 고위험은 coronectomy → 지연 골절 위험군(깊은 매복·수평·얇은 설측판·40–60세 남성)은 6주 soft diet+monitoring.
 > - 축2 발치 후 합병증: 항생제 예방은 dry socket·SSI 위험 감소하나 NNT=25 → 매복·외과적 발치에 한정(amoxicillin 2g 단일 술전, Camps-Font 2024 NMA), 단순 발치엔 불요.
@@ -42,7 +42,7 @@ Deep neck infections are ~43% odontogenic (Gargava 2022), Ludwig's angina 24.66%
 
 ## 세줄요약
 
-구강외과 5축(제3대구치·IAN·관상절제술 / 발치후 PRF·dry socket / 항생제·LLLT 합병증 감소 / 지혈 / 심경부 감염·골 drilling) 22편 종합: 제3대구치는 절대 적응증(반복 치관주위염·낭종·인접치 흡수) 때 발치, IAN 고위험 시 관상절제술(Coronectomy) — IAN 손상률 0.59%(완전 발치 대비 유의 감소; Cervera-Espert 2016 SR+MA), 재수술률 5–12% 수용 가능; 항생제 예방은 dry socket·SSI 감소하나 NNT=25 → 매복·외과적 발치 한정(술전 amoxicillin 2g, Camps-Font 2024 NMA).
+구강외과 5축(제3대구치·IAN·관상절제술 / 발치후 PRF·dry socket / 항생제·LLLT 합병증 감소 / 지혈 / 심경부 감염·골 drilling) 33편 종합: 제3대구치는 절대 적응증(반복 치관주위염·낭종·인접치 흡수) 때 발치, IAN 고위험 시 관상절제술(Coronectomy) — IAN 손상률 0.59%(완전 발치 대비 유의 감소; Cervera-Espert 2016 SR+MA), 재수술률 5–12% 수용 가능; 항생제 예방은 dry socket·SSI 감소하나 NNT=25 → 매복·외과적 발치 한정(술전 amoxicillin 2g, Camps-Font 2024 NMA).
 
 PRF: 초기 2–3개월 통증 −66%·연조직 +75%·골충전 +85%, 6개월 이후 자연치유와 동등(Al-Maawi 2021 SR, 20편); 지혈 ladder: 봉합+거즈 → 산화셀룰로오스/젤라틴 스폰지(85%+) → 트라넥사민산 5% 양치(항응고제·다중 발치) → 피브린 실란트(70–90%).
 
