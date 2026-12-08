@@ -56,7 +56,7 @@ tags: [post-and-core, fiber-post, ferrule, endocrown, endodontically-treated-tee
 
 ## Three-line Summary
 
-Synthesis of 23 post-and-core papers (including Fathi 2022 umbrella review of 14 SR/MA, 118 studies, >10,971 samples — AMSTAR2-graded meta-level validation): what actually weakens an ETT is coronal cavity preparation, not endodontics itself — MOD cavities cost ~63% cuspal stiffness vs ~5% for root canal treatment alone (Reeh 1989) — which is why post placement, ferrule preservation, and coverage extent (crown vs onlay vs direct resin) all outrank post material as decisions.
+Synthesis of 24 post-and-core papers (including Fathi 2022 umbrella review of 14 SR/MA, 118 studies, >10,971 samples — AMSTAR2-graded meta-level validation): what actually weakens an ETT is coronal cavity preparation, not endodontics itself — MOD cavities cost ~63% cuspal stiffness vs ~5% for root canal treatment alone (Reeh 1989) — which is why post placement, ferrule preservation, and coverage extent (crown vs onlay vs direct resin) all outrank post material as decisions.
 
 Post placement improves pooled survival over no-post (Alenezi 2024, 7,330 ETTs, P<0.001) but only conditional on coronal loss, and 7/8 long-term studies found no independent post benefit once ferrule is preserved (Naumann 2017); when coronal loss is minimal-to-moderate, onlays and even direct resin composite match crown survival while conserving structure (Lane 2024; Suksaphar 2017; Phengudom 2021), with real-world 3–5yr failure around 13.9% in general practice (Spielman 2012).
 
@@ -64,7 +64,7 @@ Among post materials, glass-fiber and metal are statistically equivalent overall
 
 ## 세줄요약
 
-근관치료치(Endodontically Treated Tooth, ETT) 수복 23편(Fathi 2022 umbrella review 포함 — SR/MA 14편·원저 118편·10,971+ 표본 AMSTAR2 메타검증) 종합 — 치아를 실제로 약화시키는 것은 근관치료 자체(강성 손실 ~5%)가 아니라 수복을 위한 MOD cavity 삭제(~63%)이며(Reeh 1989), 이 때문에 포스트 여부·ferrule 보존·수복 범위(크라운 vs 온레이 vs 직접레진) 결정이 모두 포스트 재료 선택보다 우선한다.
+근관치료치(Endodontically Treated Tooth, ETT) 수복 24편(Fathi 2022 umbrella review 포함 — SR/MA 14편·원저 118편·10,971+ 표본 AMSTAR2 메타검증) 종합 — 치아를 실제로 약화시키는 것은 근관치료 자체(강성 손실 ~5%)가 아니라 수복을 위한 MOD cavity 삭제(~63%)이며(Reeh 1989), 이 때문에 포스트 여부·ferrule 보존·수복 범위(크라운 vs 온레이 vs 직접레진) 결정이 모두 포스트 재료 선택보다 우선한다.
 
 포스트는 무포스트 대비 생존 향상(Alenezi 2024, P<0.001)이나 치질소실 조건부이며, ferrule이 보존되면 5년 이상 전향연구 8편 중 7편이 포스트 독립효과 없음(Naumann 2017); 치질 소실이 경미~중등도면 온레이·직접레진도 크라운과 생존율 동등하며 치질을 보존(Lane 2024; Suksaphar 2017; Phengudom 2021), 실제 개원가 3~5년 실패율은 약 13.9%(Spielman 2012).
 
