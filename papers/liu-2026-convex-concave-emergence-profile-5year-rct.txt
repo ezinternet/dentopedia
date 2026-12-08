@@ -1,0 +1,18 @@
+TITLE: Five-year outcomes of convex versus concave emergence profiles for single implant crowns: a randomized trial
+AUTHORS: Liu Min, Strauss Franz J, Naenni Nadja, Kheur Mohit, Jung Ronald E, Thoma Daniel S
+JOURNAL: Journal of Dentistry 2026;177:107213
+ID[pmid]: 43110381
+ID[doi]: 10.1016/j.jdent.2026.107213
+NOTE: abstract-only; no PMC full text available (built from PubMed abstract)
+
+## ABSTRACT
+
+BACKGROUND: To compare the 5-year clinical, radiographic and soft tissue outcomes of implant-supported single crowns with convex or concave emergence profiles.
+
+METHODS: Forty-seven patients receiving a single implant in the aesthetic zone were allocated to one of three groups: (1) CONVEX: customised provisional restoration with a convex emergence profile (n = 15); (2) CONCAVE: customised provisional restoration with a concave emergence profile (n = 16) and (3) CONTROL: healing abutment without a provisional restoration (n = 16). Definitive crowns in the CONVEX and CONCAVE groups replicated the emergence profile established by the provisional restorations. Clinical examinations were performed at baseline and after 1, 3, and 5 years. The primary outcome was mid-facial mucosal recession. Secondary outcomes included clinical, radiographic, aesthetic and profilometric parameters. Groups were compared using multivariable logistic regression and linear mixed-effects models or where model assumptions were not met, generalised estimating equations.
+
+RESULTS: Out of the 47 patients originally included, 39 were available for re-examination at 5 years follow-up (CONVEX, n = 11; CONCAVE, n = 13; CONTROL, n = 15). At 5 years, the frequency of mucosal recession amounted to 45.5% in group CONVEX, 15.4% in group CONCAVE, and 20% in group CONTROL. Adjusted logistic regression models revealed that the CONVEX group showed higher odds of developing recessions at 5 years when compared with the CONCAVE group, although this difference was not statistically significant ([OR]: 7.1, 95% CI: 0.8-59.0, P = 0.070).
+
+CONCLUSIONS: At 5 years, mid-facial recession remained more frequent around convex than concave restorations, although the difference was not statistically significant. Patient attrition and the limited sample size may have contributed to the uncertainty surrounding this finding. Adequately powered trials are needed to establish the long-term benefits of a concave emergence profile.
+
+CLINICAL SIGNIFICANCE: For prosthetically well-positioned single implants in the aesthetic zone, a concave emergence profile developed during provisionalisation and transferred to the definitive crown is associated with a lower risk of mid-facial mucosal recession in the short term. In the long term, more adequately powered trials are needed to further confirm the present trends.
