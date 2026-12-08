@@ -16,7 +16,7 @@ tags: [tinnitus, temporomandibular-disorders, somatosensory-tinnitus, dorsal-coc
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - **핵심 명제**: 측두하악장애(Temporomandibular Disorders, TMD)와 이명(Tinnitus)은 실재하는 연관성이 있으나, 그 크기는 근거 수준에 따라 크게 갈린다 — 서술적 리뷰는 대담한 수치(OR 7.3, 8배 유병률)를 제시하지만, 유일한 정량적 메타분석(Bousema 2018)은 전체 근거를 GRADE **낮음(low)**으로 판정한다. 6편(narrative-review 3·sr 1·sr+ma 2)을 기전·연관성·진단·치료 4축으로 통합.
+> - **핵심 명제**: 측두하악장애(Temporomandibular Disorders, TMD)와 이명(Tinnitus)은 실재하는 연관성이 있으나, 그 크기는 근거 수준에 따라 크게 갈린다 — 서술적 리뷰는 대담한 수치(OR 7.3, 8배 유병률)를 제시하지만, 유일한 정량적 메타분석(Bousema 2018)은 전체 근거를 GRADE **낮음(low)**으로 판정한다. 7편(narrative-review 3·sr 1·sr+ma 2·cross-sectional 1)을 기전·연관성·진단·치료 4축으로 통합.
 > - **기전 (Ralli 2017, Saczuk 2024 6-이론 모델)**: 체성감각 이명 (Somatosensory Tinnitus, ST)은 삼차신경(V)·안면신경(VII)·경추(C2-C3) 등 체성감각 구심로가 배측 와우핵(Dorsal Cochlear Nucleus, DCN)에서 청각 구심로와 교차 수렴 — 탈구심 후 신경가소성 (Neuroplasticity)으로 DCN 자발발화가 증가해 이명을 유발/변조. TMJ 조작(악물기·최대개구)이 대규모 코호트(n=310)에서 이명 크기를 **94.3%**까지 변조시켜 TMJ가 가장 강력한 체성 변조 부위임을 확인.
 > - **연관성 — 근거 등급에 따라 수치가 갈림**: Bousema 2018(SR+MA, 22편 독립연구)은 TMD-이명 양방향 OR **2.3–6.7**(subtype별)을 보고하되, **출판편향으로 미분류 TMD의 OR이 6.7→4.5로 하향**되고 전체 근거는 GRADE 낮음(눈가림 2/22, 무작위 3/22)이라 명시. 반면 Dipalma 2025(SR, 12편)는 통증성 TMD-이명 **OR 7.3**, Saczuk 2024(narrative, 77편)는 TMD 환자 이명 유병률 **2–59%**(일반인구 대비 ~8배), 이명 환자 중 TMJ장애 동반율 **19%**(중증 이명군 36%)를 보고 — **방향은 일치하나 크기는 근거 수준이 낮을수록 과장될 위험**.
 > - **진단 — 수렴하는 스크리닝 로직**: Michiels 2023의 4기준 의사결정나무(정확도 82.2%·민감도 82.5%·특이도 79%), Saczuk의 다학제적 진단 알고리즘, Ralli의 19-조작 체성 검사 배터리가 공통적으로 "이비인후과·청력검사 정상 + 체성 조작 시 이명 변조 + 편측 일치"를 ST 후보 기준으로 삼는다.
@@ -29,7 +29,7 @@ tags: [tinnitus, temporomandibular-disorders, somatosensory-tinnitus, dorsal-coc
 
 ## Three-line Summary
 
-Synthesis of 6 papers (3 narrative reviews, 1 systematic review, 2 systematic reviews with meta-analysis) on the association, mechanism, diagnosis, and treatment of TMD-associated (somatosensory) tinnitus — from the foundational mechanistic review (Ralli 2017) through quantitative association evidence (Bousema 2018 SR+MA, Dipalma 2025 SR, Saczuk 2024 narrative) to RCT-level treatment evidence (Dapuzzo 2024 SR+MA) and a validated diagnostic decision tree (Michiels 2023).
+Synthesis of 7 papers (3 narrative reviews, 1 systematic review, 2 systematic reviews with meta-analysis, 1 cross-sectional study) on the association, mechanism, diagnosis, and treatment of TMD-associated (somatosensory) tinnitus — from the foundational mechanistic review (Ralli 2017) through quantitative association evidence (Bousema 2018 SR+MA, Dipalma 2025 SR, Saczuk 2024 narrative) to RCT-level treatment evidence (Dapuzzo 2024 SR+MA) and a validated diagnostic decision tree (Michiels 2023).
 
 TMD and tinnitus are consistently, bidirectionally associated (odds ratios 2.3–7.3 depending on subtype and study design) via cross-modal auditory-somatosensory convergence at the dorsal cochlear nucleus, but the only rigorous quantitative meta-analysis (Bousema 2018) grades the overall evidence "low" and shows publication bias inflates several pooled estimates; the only RCT-restricted meta-analysis (Dapuzzo 2024, 5 RCTs, n=329) confirms that multidisciplinary non-invasive TMD therapy (manual therapy + exercise + education) significantly reduces tinnitus symptoms (OR 0.26), with 43–86% of patients improving but total remission remaining rare.
 
@@ -37,7 +37,7 @@ For practice: screen otologically-unremarkable tinnitus patients for TMD using a
 
 ## 세줄요약
 
-체성감각 이명 (Somatosensory Tinnitus, ST)/측두하악장애 (Temporomandibular Disorders, TMD) 연관성·기전·진단·치료를 다룬 논문 6편(서술적 리뷰 3·SR 1·SR+MA 2) 종합 — 기전 기초(Ralli 2017)부터 정량적 연관성 근거(Bousema 2018 SR+MA·Dipalma 2025 SR·Saczuk 2024 narrative), RCT 수준 치료근거(Dapuzzo 2024 SR+MA), 검증된 진단 의사결정나무(Michiels 2023)까지.
+체성감각 이명 (Somatosensory Tinnitus, ST)/측두하악장애 (Temporomandibular Disorders, TMD) 연관성·기전·진단·치료를 다룬 논문 7편(서술적 리뷰 3·SR 1·SR+MA 2·단면 1) 종합 — 기전 기초(Ralli 2017)부터 정량적 연관성 근거(Bousema 2018 SR+MA·Dipalma 2025 SR·Saczuk 2024 narrative), RCT 수준 치료근거(Dapuzzo 2024 SR+MA), 검증된 진단 의사결정나무(Michiels 2023)까지.
 
 TMD와 이명은 배측 와우핵(Dorsal Cochlear Nucleus)의 청각-체성감각 교차수렴을 통해 일관되게 양방향 연관되나(subtype별 OR 2.3–7.3), 유일한 정량적 메타분석(Bousema 2018)은 전체 근거를 GRADE **낮음**으로 판정하고 출판편향으로 일부 통합추정치가 부풀려졌음을 명시; RCT만 포함한 유일한 메타분석(Dapuzzo 2024, RCT 5편·329명)은 다학제적 비침습 TMD 치료(도수치료+운동+교육)가 이명 증상을 유의하게 개선(OR 0.26)함을 확인, 43–86% 개선하나 완전 소실은 드묾.
 
