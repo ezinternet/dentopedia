@@ -55,7 +55,7 @@ tags: [centric-relation, centric-occlusion, maximum-intercuspation, intercuspal-
 
 ## Three-line Summary
 
-Synthesis of 23 papers on maxillomandibular reference position for occlusal reconstruction: CO and MIP are non-coincident in most dentate patients (Kattadiyil 2021 Best Evidence Consensus), normal centric slide is <2 mm sagittal (Fornai 2022 citing Pullinger), and "centric relation" itself has a contested definition — Zonnenberg/Türp/Greene 2021 call for abandoning the term, Goldstein 2022 defends it as a reproducible restorative reference, Fornai 2022 keeps the concept under a renamed Reference Position, and Yu 2024 declines the whole either/or by restricting CR to situations of "little controversy" via a decision tree.
+Synthesis of 24 papers on maxillomandibular reference position for occlusal reconstruction: CO and MIP are non-coincident in most dentate patients (Kattadiyil 2021 Best Evidence Consensus), normal centric slide is <2 mm sagittal (Fornai 2022 citing Pullinger), and "centric relation" itself has a contested definition — Zonnenberg/Türp/Greene 2021 call for abandoning the term, Goldstein 2022 defends it as a reproducible restorative reference, Fornai 2022 keeps the concept under a renamed Reference Position, and Yu 2024 declines the whole either/or by restricting CR to situations of "little controversy" via a decision tree.
 
 Practical decision: full-mouth/large reconstruction → build to a reproducible CR/CO (Kattadiyil, Goldstein), recorded by Dawson bimanual manipulation rather than chin-point guidance or any retrusion technique (de Moraes Melo Neto 2021 SR; Jász 2024); deformed/unstable condyles or TMD signs → target a muscle-guided premature-contact-free ICP (Fukushima 2016); healthy dentate with slide <2 mm and no symptoms → accept existing MIP (Zonnenberg 2021); hyperdivergent skeletal pattern is the strongest risk factor for posteroinferior condylar displacement on the CR→MIP path (Radej 2023 scoping review). Whatever the slide, it is not by itself an indication to grind: the Cochrane review finds occlusal adjustment ineffective for TMD and recommends strongly against irreversible occlusal modification (Singh 2024).
 
@@ -63,7 +63,7 @@ The measurement problem is load-bearing, not a footnote — but it is now partly
 
 ## 세줄요약
 
-23편 종합: CO와 MIP는 유치악 대다수에서 불일치(Kattadiyil 2021 BECS); 정상 중심활주(CR-MIP slide) <2mm(Fornai 2022); "중심위(CR)"는 용어 자체가 논쟁 중 — 폐기파(Zonnenberg 2021)·유지파(Goldstein 2022)·감시파(Fornai 2022)에 더해, Yu(2024)는 양자택일을 거부하고 "논쟁이 적은 상황"에만 CR을 쓰는 결정트리를 제시.
+24편 종합: CO와 MIP는 유치악 대다수에서 불일치(Kattadiyil 2021 BECS); 정상 중심활주(CR-MIP slide) <2mm(Fornai 2022); "중심위(CR)"는 용어 자체가 논쟁 중 — 폐기파(Zonnenberg 2021)·유지파(Goldstein 2022)·감시파(Fornai 2022)에 더해, Yu(2024)는 양자택일을 거부하고 "논쟁이 적은 상황"에만 CR을 쓰는 결정트리를 제시.
 
 임상 결정: 전악수복 → 재현 가능한 CR/CO로 구축(Kattadiyil, Goldstein)하되 채득은 Dawson 양수조작(Bimanual Manipulation)으로, 턱끝유도·후퇴법은 피한다(de Moraes Melo Neto 2021 SR; Jász 2024); 과두 불안정·TMD 징후 → 근육 유도 ICP(Fukushima 2016); 건강한 유치악·활주<2mm·무증상 → 기존 MIP 수용(Zonnenberg 2021); 과두개산형(hyperdivergent) 골격이 CR→MIP 후하방 과두변위 최강 위험인자(Radej 2023). 다만 활주 자체는 삭제의 적응증이 아니다 — Cochrane은 TMD에 대한 교합조정 무효·비가역 교합처치 강한 반대를 권고(Singh 2024).
 
@@ -193,6 +193,6 @@ Summary of the chain in the table above: only the manipulation link clears the 2
 - [[occlusion/mei-2022-scanning-strategies-virtual-interocclusal-registration]] — virtual articulation: accuracy is regional; BP is the full-arch default; industrial-CT ground truth
 - [[occlusion/biren-2025-virtual-articulator-occlusal-contacts-increased-vertical-dimension]] — verification metric: contact count is insensitive to contacts moving; virtual facebow does not help
 
-**Sibling overviews** (not counted among the 23 papers above):
+**Sibling overviews** (not counted among the 24 papers above):
 
 - [[overviews/gothic-arch-jaw-relation-recording-overview]] — the recording-technique axis in depth; this page uses only its bottom line (technique choice is a bounded error term), so consult it before choosing a tracer or judging a graphic record
