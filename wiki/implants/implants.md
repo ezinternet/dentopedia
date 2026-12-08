@@ -2,7 +2,7 @@
 title: "임플란트 — implants"
 authors: navigation
 year: 2026
-date: 2026-11-23
+date: 2026-12-08
 doi: N/A
 source: navigation
 category: implants
@@ -16,21 +16,21 @@ tags: [navigation, category-index, implants]
 > - **분야**: 임플란트
 > - **범위**: Implant macrogeometry/thread & design, osseointegration biology, abutment & connection, bone quality/density, FEA stress analysis, failure risk factors & systemic-condition effects, flapless vs flapped surgery, zirconia vs titanium implants, prosthesis misfit — topics without their own subcategory.
 > - **하위 카테고리**: [[full-arch]] · [[isq]] · [[loading-protocol]] · [[mbl]] · [[osseodensification]] · [[osteotomy-thermal]] · [[peri-implantitis]] · [[short-narrow]] · [[soft-tissue]] · [[surface]] · [[survival]] · [[vertical-ridge-augmentation]] · [[vitamin-d]]
-> - **수록 논문**: 97편
+> - **수록 논문**: 100편
 
 ## Three-line Summary
 
 **Scope**: Implant macrogeometry/thread & design, osseointegration biology, abutment & connection, bone quality/density, FEA stress analysis, failure risk factors & systemic-condition effects, flapless vs flapped surgery, zirconia vs titanium implants, prosthesis misfit — topics without their own subcategory.
-**Indexed papers**: 97 papers in `wiki/implants/`.
+**Indexed papers**: 100 papers in `wiki/implants/`.
 **Sub-categories**: [[full-arch]], [[isq]], [[loading-protocol]], [[mbl]], [[osseodensification]], [[osteotomy-thermal]], [[peri-implantitis]], [[short-narrow]], [[soft-tissue]], [[surface]], [[survival]], [[vertical-ridge-augmentation]], [[vitamin-d]]
 
 ## 세줄요약
 
 **분야**: 임플란트
-**수록 논문**: 97편
-**하위 카테고리**: full-arch, isq, loading-protocol, mbl, osseodensification, osteotomy-thermal, peri-implantitis, ridge-augmentation, short-narrow, soft-tissue, surface, survival, vertical-ridge-augmentation, vitamin-d
+**수록 논문**: 100편
+**하위 카테고리**: full-arch, isq, loading-protocol, mbl, osseodensification, osteotomy-thermal, peri-implantitis, short-narrow, soft-tissue, surface, survival, vertical-ridge-augmentation, vitamin-d
 
-## Papers in this Category (97)
+## Papers in this Category (100)
 
 | Paper |
 |---|
@@ -43,6 +43,8 @@ tags: [navigation, category-index, implants]
 | [[baldassarri-2012-mechanical-properties-plateau-root-form|Mechanical properties of human bone surrounding plateau root form implants retrieved after 0.3–24 years of function]] |
 | [[bhuva-2025-endodontic-dental-implant-treatment-key|Endodontic and dental implant treatment: key considerations and comparisons]] |
 | [[bidez-1992-force-transfer-implant-dentistry-basic-concepts|Force transfer in implant dentistry: basic concepts and principles]] |
+| [[camacho-alonso-2024-histological-and-immunohistochemical-soft-tissue|Histological and immunohistochemical soft-tissue response to cylindrical and concave abutments: Multicenter randomized clinical trial]] |
+| [[canullo-2022-hybrid-funnel-technique-a-novel|Hybrid Funnel Technique: A Novel Approach for Implant Site Preparation: A Pilot Study]] |
 | [[canullo-2026-hybrid-funnel-technique-mbl-3year|Hybrid Funnel Technique vs Conventional Drilling: 3-Year Marginal Bone Loss Trial]] |
 | [[casalino-2026-influence-immediate-versus-delayed-loading|Influence of Immediate Versus Delayed Loading on Peri-Implant Bone Healing: A Comparative FEA Study of Titanium Threaded and Scaffold Dental Implants]] |
 | [[ceddia-2025-crestal-position-splinted-implant-fea|Effect of Crestal Position on Bone–Implant Stress Interface of Three-Implant Splinted Prostheses: A Finite Element Analysis]] |
@@ -74,6 +76,7 @@ tags: [navigation, category-index, implants]
 | [[katsoulis-2017-misfit-implant-prosthesis-clinical-outcomes-sr|Misfit of implant prostheses and its impact on clinical outcomes. Definition, assessment and a systematic review of the literature]] |
 | [[khaohoen-2023-biomaterials-dental-implants-bone-density-narrative-review|Biomaterials and Clinical Application of Dental Implants in Relation to Bone Density—A Narrative Review]] |
 | [[kim-2023-effectiveness-ultra-wide-implants-mandibular|Effectiveness of ultra-wide implants in the mandibular and maxillary posterior areas: a 5-year retrospective clinical study]] |
+| [[kim-2025-clinical-diagram-guide-optimal-coronoapical|A Clinical Diagram to Guide Optimal Coronoapical Positioning of Bone-Level Implant Relative to Orofacial Placement in the Esthetic Zone]] |
 | [[kim-2026-directional-prosthesis-implant-geometry-eccentric-load-fea|Directional Prosthesis–Implant Geometry as a Correlate of Eccentric Load Sensitivity Across Axial Inclination–Driven Access-Hole Positions: A Finite Element Analysis]] |
 | [[kim-2026-proximal-contact-loss-implants-10years|Proximal contact loss between implants loaded for more than 10 years and adjacent teeth]] |
 | [[kocak-oztug-2022-analysis-of-biomarkers-and|Analysis of Biomarkers and Marginal Bone Loss in Platform-Switched and Nonplatform-Switched Implants: A Randomized Clinical Trial]] |
