@@ -1,0 +1,503 @@
+TITLE: Protective factors and critical mucosal thickness for the stability of the peri‐implant soft tissue margin over 5 years: A longitudinal cohort study
+AUTHORS: Tavelli Lorenzo, Sabri Hamoun, Barootchi Erfan, Stefanini Martina, Zucchelli Giovanni, Wang Hom‐Lay, Urban Istvan A., Barootchi Shayan
+JOURNAL: Journal of Periodontology
+ID[pmcid]: PMC13743502
+ID[pmcid-ver]: PMC13743502.1
+ID[pmcaid]: 13743502
+ID[pmcaiid]: 13743502
+ID[pmid]: 42438281
+ID[doi]: 10.1002/jper.70159
+ID[publisher-id]: JPER70159
+
+## ABSTRACT
+Abstract
+BackgroundPeri‐implant soft tissue dehiscence deficiencies (PSTDs) are common esthetic complications in the anterior maxilla, yet the parameters that protect the peri‐implant soft tissue margin (STM) over time remain unclear. Previous studies have identified several risk indicators, but longitudinal thresholds capable of predicting stable STM have not been established. This study aimed to evaluate 5‐year STM behavior and identify clinically meaningful predictors of long‐term stability.
+MethodsThis prospective longitudinal study included patients with anterior single implants with or without PSTD. Clinical and ultrasonographic examinations were performed at baseline (T
+0) and 5 years (T
+5), and included STM stability (primary outcome), PSTD incidence, mucosal thickness at 1 and 3 mm from the STM (MT1 and MT3), keratinized mucosa (KM) width, buccal bone thickness (BBT), and buccal bone dehiscence (BBD). Logistic regression, receiver operating characteristic curve (ROC) analysis, stratified subgroup analysis, and correlation testing were performed.
+ResultsA total of 133 implants in 124 patients were evaluated. PSTD prevalence increased from 51.1% at T
+0 to 74.4% at T
+5, (incidence 47.7%). MT3 was the dominant predictor of STM stability (AUC = 0.998). The optimal statistical threshold was 2.01 mm, while a clinical stability threshold of 2.23 mm yielded 100% stability in this dataset. Other predictors (MT1, KM, BBT) were significant only in univariate models. In implants without PSTD at T
+0, MT3 alone predicted stability, whereas in implants with PSTD at T
+0, multiple variables influenced STM outcomes.
+ConclusionsMT3 is the critical determinant of 5‐year STM stability at anterior implants. In our cohort, achieving a MT3 ≥ 2.23 mm was found to be associated with a long‐term stable peri‐implant soft tissue.
+
+## INTRODUCTION
+
+Dental implants are now a predictable option for replacing missing teeth,
+1
+, 
+2
+ and with their widespread use, the emphasis has shifted from survival to esthetic excellence, particularly in the anterior maxilla.
+3
+, 
+4
+ Among the most frequent esthetic complications is the apical migration of the peri‐implant soft tissue margin (STM), which can negatively affect patient satisfaction even when implants remain healthy.
+5
+, 
+6
+
+Terminology describing these soft‐tissue deficiencies has historically been inconsistent, with terms such as “recession” and “dehiscence” used interchangeably.
+7
+, 
+8
+, 
+9
+ In 2019, Zucchelli et al. proposed a unified definition for the anterior maxilla: peri‐implant soft tissue dehiscence/deficiency (PSTD), characterized by an apical shift of the STM relative to the ideal position of the gingival margin of the homologous contralateral tooth.
+5
+ A recent systematic review by Tavelli and Barootchi identified 183 studies reporting soft‐tissue changes at implant sites and emphasized the need to differentiate PSTD from mucosal recession.
+7
+ Historically, mucosal recession referred exclusively to the exposure of the implant shoulder, abutment, or implant surface,
+8
+, 
+10
+ whereas PSTD is defined by the position of the STM relative to the contralateral tooth and is the preferred term for implants in the esthetic zone.
+5
+, 
+7
+, 
+11
+, 
+12
+, 
+13
+ This distinction is clinically important because an implant in the anterior maxilla may present with a long crown and an apically displaced STM—without exposing any implant components—yet still be perceived by patients as an esthetic failure.
+6
+, 
+14
+
+Our group previously conducted a cross‐sectional study on healthy anterior implants and found that more than half of the patients and sites presented with PSTDs.
+15
+ Several factors were associated with these deficiencies, including limited mucosal thickness (MT), reduced keratinized mucosa (KM) width, and buccal bone dehiscence (BBD), among others.
+15
+ Although cross‐sectional studies help identify risk indicators, longitudinal data are needed to determine prognostic thresholds and clarify which parameters genuinely protect the peri‐implant STM over time.
+
+For this reason, the present study was designed to evaluate the behavior of the STM over 5 years and to establish clinically meaningful protective factors for maintaining stable soft tissue levels at anterior implant sites.
+
+## MATERIALS AND METHODS
+
+### Study registration and design
+
+The current study was approved by the University of Michigan Medical School Institutional Review Board (IRBMED) (HUM00176741), in accordance with the Helsinki Declaration of 1975, as revised in 2013. An informed consent was obtained from all individuals who had participated in the study. The present manuscript follows the Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement for improving the quality of reports of observational studies.
+16
+
+### Participants and clinical and ultrasonographic measurements
+
+Subjects with one or more clinically healthy dental implants 
+17
+ in the esthetic area (from the right first premolar to the left first premolar) attending the Graduate Periodontics clinic at the Department of Periodontics, University of Michigan, Ann Arbor, were identified and recruited as described in the original publication 
+15
+ and in the Supplementary Appendix.
+
+Based on the presence or absence of PSTD at baseline, subjects were allocated into two groups: implants without PSTD at T
+0 (non‐PSTD group) and implants with PSTD at T
+0 (PSTD group).
+
+At each study visit (baseline [T
+0] and at the 5‐year follow‐up [T
+5]), patient demographics, implant characteristics, and adverse events at the study site during the last 5 years (e.g., changes in implant health status) were recorded. Implants that received any soft tissue augmentation or reconstructive surgical procedure at the study site between T
+0 and T
+5 were excluded from the analysis, in order to preserve the natural history of the peri‐implant STM. In addition, clinical measures of interest, including the presence or absence of PSTD,
+5
+ probing depth, and the KM width at the midfacial aspect were assessed (Supplementary Appendix). The clinical examinations were conducted two calibrated clinicians (S.B. and L.T.), with intra‐ and inter‐examiner reliability confirmed prior to data collection. PSTD change between T
+0 and T
+5 was assessed as the apico‐coronal shift of the peri‐implant STM through superimposing digital impressions.
+18
+, 
+19
+
+The ultrasound equipment setup and the scanning procedures have been previously described in detail.
+20
+, 
+21
+, 
+22
+, 
+23
+, 
+24
+ By orienting the ultrasound probe perpendicular to the occlusal plane and parallel to the long axis of the implant at its midfacial aspect, ultrasound scans were obtained and analyzed to assess MT, that was evaluated at 1 and 3 mm from the STM (MT1 and MT3, respectively), BBD, and peri‐implant buccal bone thickness (BBT). Additional information are reported in the Supplementary Appendix.
+
+In addition, at T
+5, subjects were asked to rate esthetics (EST) at each implant site using a 100 mm visual analogue scale (VAS) and to indicate the willingness to undergo treatment.
+
+Patients were followed under a standardized supportive periodontal and peri‐implant care protocol consisting of professional prophylaxis and clinical re‐evaluation every 3–4 months for patients with history of periodontal disease, and every 6 months for patients without history of periodontal disease.
+
+### Study outcomes
+
+The primary outcome of the study was the behavior of the STM over 5 years, and the identification of baseline predictors associated with long‐term STM stability. In this study, STM stability refers to the absence of apical shift of the STM over the observation period, regardless of whether a PSTD was present at baseline. A PSTD may be present from the moment of crown delivery due to a long crown or suboptimal implant positioning, without any prior tissue migration having occurred; therefore, stability of the STM represents a genuinely positive biological outcome in both groups. Secondary outcomes included the assessment of the incidence of PSTD over this time period, the identification of a critical threshold for the most determinant parameters at T
+0 able to predict long‐term stability, and the evaluation of the impact of PSTD on patient‐reported esthetics and willingness to pursue treatment
+
+### Statistical analyses
+
+The implant was the unit of analysis. Descriptive statistics were calculated for all baseline and 5‐year parameters, with continuous variables reported as mean ± standard deviation and categorical variables as frequencies and percentages.
+
+#### Predictor analysis
+
+To identify baseline (T
+0) parameters associated with the 5‐year stability of the peri‐implant STM, univariate analysis was conducted. Simple logistic regression was used for continuous variables (e.g., MT1, MT3, KM width) to calculate odds ratios (OR) and 95% confidence intervals (CI). Chi‐squared or Fisher's exact tests were employed for categorical variables.
+
+#### Critical threshold identification
+
+Receiver operating characteristic (ROC) curve analysis was performed for the most determinant baseline parameters to assess predictive power and identify optimal clinical thresholds. The area under the curve (AUC) quantified discriminatory ability, and the optimal statistical cutoff was identified using the Youden Index. A clinical stability threshold was determined as the minimum value above which 100% of implants maintained STM stability.
+
+#### Advanced statistical analyses
+
+A multi‐level logistic regression model was planned to determine independent predictor contributions.
+
+Additional analyses included linear regression for tissue change magnitude, interaction analysis for synergistic effects (MT3 × KT, MT3 × BBT, MT3 × BBD), Pearson correlation analysis among baseline anatomical variables, subgroup analysis by initial PSTD status, esthetic outcomes assessment, and longitudinal comparisons using paired and independent non‐parametric tests.
+
+Detailed statistical methods are provided in detail in the Supplementary Appendix.
+
+## RESULTS
+
+### Study population and PSTD outcomes
+
+A total of 133 implants in 124 patients were included in the 5‐year analysis. At baseline, 65 implants were classified as non‐PSTD and 68 as PSTD. At T
+5, the overall prevalence of PSTD increased from 51.1% to 74.4%; the 5‐year incidence of new PSTD cases was 47.7% (31 out of 65 initially non‐PSTD implants), while all 68 PSTD implants at baseline remained affected at 5 years.
+
+The changes in clinical and ultrasonographic outcomes between T
+0 and T
+5 are reported in Table 1. Limited and not significant changes were observed for the majority of the outcomes (PSTD depth, probing depth, KM width, MT1, MT3, and BBT), while a substantial increase in BBD was found within the two groups (on average, BBD increase of 1.20 mm and 0.92 mm in the non‐PSTD group and in the PSTD group, respectively).
+
+[TABLE] Comparison of clinical and ultrasonographic outcomes between non‐PSTD and PSTD implants, as classified at baseline.
+PSTD depth (mm) | T
+0 | 0.00 ± 0.00 | 2.25 ± 3.63 | <0.001*
+T
+5 | 0.44 ± 0.49 | 2.46 ± 1.02 | <0.001*
+Change | 0.44 | 0.21 | 
+Probing depth (mm) | T
+0 | 2.62 ± 0.84 | 2.62 ± 0.61 | 0.528
+T
+5 | 2.66 ± 0.82 | 2.66 ± 0.62 | 0.607
+Change | 0.04 | 0.04 | 
+KM width (mm) | T
+0 | 4.48 ± 1.70 | 2.21 ± 1.70 | <0.001*
+T
+5 | 4.52 ± 1.67 | 2.32 ± 1.69 | <0.001*
+Change | 0.04 | 0.11 | 
+MT1 (mm) | T
+0 | 1.43 ± 0.57 | 0.95 ± 0.38 | <0.001*
+T
+5 | 1.37 ± 0.61 | 0.96 ± 0.38 | <0.001*
+Change | −0.06 | 0.01 | 
+MT3 (mm) | T
+0 | 2.04 ± 0.83 | 1.61 ± 0.54 | 0.001*
+T
+5 | 1.95 ± 0.83 | 1.56 ± 0.53 | 0.002*
+Change | −0.09 | −0.05 | 
+BBD (mm) | T
+0 | 1.83 ± 1.23 | 3.55 ± 2.17 | <0.001*
+T
+5 | 3.03 ± 1.75 | 4.46 ± 2.11 | <0.001*
+Change | 1.20 | 0.92 | 
+BBT (mm) | T
+0 | 1.50 ± 0.71 | 0.93 ± 0.42 | <0.001†††
+T
+5 | 1.71 ± 0.78 | 1.11 ± 0.57 | <0.001†††
+Change | 0.22 | 0.18 | 
+
+### Univariate analysis of baseline predictors for stability
+
+The univariate logistic regression analysis identified several baseline parameters as significant predictors of STM stability over 5 years. The results are summarized in Table 2.
+
+[TABLE] Univariate logistic regression assessing the baseline predictors of STM stability at 5 years.
+MT3 (mm) | Very High
+† | — | 0.006*
+MT1 (mm) | 4.27 | 2.02–9.01 | 0.0001*
+KM width (mm) | 1.29 | 1.08–1.55 | 0.006*
+BBT (mm) | 1.99 | 1.12–3.54 | 0.019*
+BBD (mm) | 0.90 | 0.74–1.10 | 0.308
+PSTD depth (mm) | 0.44 | 0.28–0.69 | 0.0003*
+Years in function of the implant | 0.94 | 0.85–1.03 | 0.193
+Presence of adjacent implant (y/n) 
+‡ | — | — | 0.576
+
+Thicker baseline mucosal tissue (MT3 and MT1), wider KM, and greater BBT were identified as significant positive predictors of STM stability. Conversely, a greater PSTD depth at baseline was a significant negative predictor.
+
+### Critical threshold analysis
+
+Given its significance in the univariate analysis, ROC curve analysis was performed to determine the predictive power of baseline MT3 for 5‐year stability of the STM. The analysis yielded an AUC of 0.998.
+
+Further analysis revealed two important and distinct thresholds:
+The Statistically Optimal Threshold (2.01 mm): The Youden Index identified 2.01 mm as the cutoff that mathematically maximizes the combination of sensitivity (100%) and specificity (96.6%). The clear separation in MT3 values between the stable and not stable STM groups, with the 2.01 mm threshold, is visualized in Figure 1.The Clinical Stability Threshold (2.23 mm): A detailed examination of the data revealed that while some implants with MT3 between 2.01 mm and 2.23 mm showed an apical migration of the STM, 100% of implants (n = 37) with a baseline MT3 of ≥ 2.23 mm showed a stable STM over 5 years. This provides a definitive “safe zone” for clinical decision‐making. This dual‐threshold model allows for a more nuanced clinical interpretation, defining three distinct zones of risk for apical shift of the STM (Table S1). The stark difference in outcomes between these three zones is visualized in Figure 2. The log‐rank tests comparing the outcomes for these groups were all highly significant (p < 0.001), confirming they represent statistically distinct populations. It should be noted that this threshold was derived from the overall cohort. The stratified analysis by baseline PSTD status, presented in Section 3.6, shows that the predictive role of MT3 applies to both groups, although in implants with PSTD at baseline, a multitude of additional factors also contribute to long‐term STM stability.
+
+[FIGURE] Violin plot distribution of baseline MT3 values by 5‐year outcome. MT3, mucosal thickness assessed 3 mm apical to the soft tissue margin.
+
+[FIGURE] Five‐year STM stability rates by baseline MT3 zone, with statistical significance brackets (p < 0.001 for all comparisons). MT3, mucosal thickness assessed 3 mm apical to the soft tissue margin; STM, soft tissue margin.
+
+### Multi‐level analyses
+
+A multi‐level logistic regression model was attempted to evaluate the independent contribution of the significant predictors identified in the univariate analysis, in terms of STM stability. However, the model failed to converge because of quasi‐complete separation. This occurs when one variable (in this case baseline MT3) almost perfectly predicts the primary outcome, preventing the computation of stable coefficients for the remaining variables.
+
+To further quantify the impact of baseline predictors on the magnitude of STM changes, a linear regression analysis was performed using the 5‐year change in PSTD depth as the outcome variable. In the univariate analysis, baseline MT3 was again the most powerful predictor, explaining 65.2% of the variance (R
+2 = 0.652, p < 0.0001) in PSTD depth change. For every 1 mm increase in baseline MT3, the apical shift of the STM was reduced by 0.51 mm. While baseline MT1 was also significant (p = 0.002), no other predictors showed a significant relationship with the magnitude of change (Table S2). In a multivariate model including both MT3 and MT1, MT3 remained the sole significant predictor (p < 0.0001), while MT1 became non‐significant (p = 0.381) (Table S3). This confirms that the protective effect of mucosal thickness is primarily driven by its dimension at the 3 mm level, which single‐handedly accounts for over 65% of the long‐term dimensional changes of the peri‐implant STM (Figure 3A).
+
+[FIGURE] (A) Linear regression plot showing the strong negative correlation between baseline MT3 and the 5‐year change in PSTD depth. MT3 alone explains 65.2% of the variance in the outcome. (B) Ridge plot showing patient age distribution for willing (green) versus not willing (red) to pursue PSTD treatment. Dashed lines indicate mean values. Mann–Whitney U test, p < 0.0001. MT3, mucosal thickness assessed 3 mm apical to the soft tissue margin; PSTD, peri‐implant soft tissue dehiscence/deficiency.
+
+### Inter‐relationship of predictors
+
+To explore the relationships between the key anatomical variables, a Pearson correlation matrix was generated. The analysis revealed only weak to moderate correlations among the variables of interest, indicating that they represent distinct anatomical features rather than being proxies for one another. The strongest association was a moderate positive correlation between KM width and BBT (r = 0.523, p < 0.0001), suggesting a pattern consistent with a generally thicker tissue phenotype. The other significant correlations were weak to weak‐moderate, indicating that the predictors represent distinct anatomical features rather than being proxies for one another. The negative, weak‐moderate correlations with BBD suggest that thinner tissue (MT1, KM width, and BBT) tend to be associated with a greater extent of BBD (Table S4 and Figure S1).
+
+Furthermore, to investigate potential synergistic effects, interaction analyses (MT3 × KT, MT3 × BBT, and MT3 × BBD) were performed. No statistically significant interactions were found. The lack of synergistic or antagonistic effects reinforces the finding that the predictors act independently and that no combination of other factors can compensate for a deficient MT3.
+
+### Subgroup analysis based on the initial PSTD status
+
+To determine if the predictors of stability differed based on the initial condition of the soft tissue, a subgroup analysis was performed on implants that started with PSTD (n = 68) versus those that started without (non‐PSTD, n = 65).
+In the non‐PSTD group, where the outcome was true STM stability versus the incidence of new PSTD, baseline MT3 was the only significant continuous predictor of stability (2.76 mm for stable vs. 1.39 mm for unstable, p < 0.0001).In the PSTD group, where the outcome was the stability of the STM or its apical migration over 5 years, MT3 remained the most powerful predictor (2.39 mm vs. 1.40 mm, p < 0.0001). However, in this subgroup, MT1 (p = 0.005), BBT (p = 0.029), baseline PSTD depth (p = 0.016), and metal exposure (p = 0.0002) were also significant. This indicates that once PSTD is established, while MT is still primary, a multitude of other factors may contribute to the prognosis (Figure 4 and Tables S5).
+
+[FIGURE] Example cases from the non‐PSTD and the PSTD groups. The upper panel shows a canine implant diagnosed without PSTD at T0. The ultrasonographic assessment is shown on the right side of the photograph, with the soft tissue compartment highlighted in blue. “Cr” identifies the implant‐supported crown, “Ab” the abutment, “Impl” the implant fixture, and “CB” the crestal bone. The values of MT1, MT3, BBD, and BBT were 2.78 mm, 2.92 mm, 0.85 mm, and 1.61 mm, respectively. The implant showed stable STM at T5, and remained classified as a non‐PSTD case. The lower panel presents an implant diagnosed with a PSTD at T0, characterized by a long implant‐supported crown and exposure of the abutment. The corresponding ultrasonographic scan is shown on the right of the baseline photograph, with the soft tissue compartment highlighted in green. The values of MT1, MT3, BBD, and BBT were 1.12 mm, 1.07 mm, 5.04 mm, and 0.93 mm, respectively. An apical shift of the STM of 1.5 mm was observed at T5, likely reflecting the suboptimal baseline value of several predictors of STM instability. BBD, buccal bone dehiscence; BBT, buccal bone thickness; MT1, mucosal thickness assessed 1 mm apical to the soft tissue margin; MT3, mucosal thickness assessed 3 mm apical to the soft tissue margin; PSTD, peri‐implant soft tissue dehiscence/deficiency; STM, soft tissue margin.
+
+### Patient‐reported outcome measures (PROMs)
+
+Subjects rated EST significantly higher at sites without PSTD compared to sites exhibiting PSTD (95.2 ± 13.9 vs 56.4 ± 31.5 VAS, p < 0.001, respectively). EST was significantly associated to PSTD depth (p < 0.001) and exposure of metal components (26.5 vs 88.2 VAS, p < 0.001, at sites exposing vs sites not exposing metal components, respectively). Among the patients with PSTD at 5 years, only 39.4% expressed a willingness to pursue surgical treatment. Patient age was the only significant predictor of willingness to treat the condition (p < 0.001), with patients willing to pursue treatment being significantly younger compared to those not willing (mean age 51.4 ± 12.0 vs 73.7 ± 10.3 years, respectively, Figure 3B).
+
+## DISCUSSION
+
+Previous literature has extensively examined how hard and soft tissue phenotype components affect peri‐implant outcomes.
+7
+, 
+8
+, 
+10
+, 
+14
+, 
+25
+, 
+26
+, 
+27
+, 
+28
+, 
+29
+, 
+30
+ Spray and colleagues were among the first to show that residual BBT at implant placement influences vertical bone levels at abutment connection, and suggested that a facial bone thickness of roughly 1.8 to 2.0 mm at placement is desirable to maintain a stable buccal bone crest.
+26
+ In a different context, Chappuis and coworkers identified a critical facial bone wall thickness around 1 mm in extraction sockets, with sites thinner than this threshold exhibiting pronounced vertical bone resorption after tooth loss.
+31
+ Other authors have proposed that at least 1.5 to 2.0 mm of BBT should be present to minimize physiologic and pathologic bone remodeling, especially in the esthetic zone.
+25
+, 
+32
+, 
+33
+ Together, these studies established the concept of a critical BBT as a key determinant of peri‐implant hard tissue stability.
+25
+, 
+32
+, 
+33
+
+The role of peri‐implant KM has been explored more recently than that of BBT. While some early studies questioned the clinical relevance of KM width,
+34
+, 
+35
+ the majority of contemporary evidence indicates that an adequate band of firm and adherent KM is associated with less plaque accumulation, less soft tissue inflammation, less mucosal recession, and improved patient comfort.
+36
+, 
+37
+, 
+38
+, 
+39
+, 
+40
+, 
+41
+ Nonetheless, the exact threshold remains debated.
+27
+, 
+29
+, 
+42
+, 
+43
+ The often cited value of 2 mm may underestimate the true requirement in many clinical scenarios, and recent work on the peri‐implant phenotype has argued for a more nuanced and site specific interpretation rather than a single universal cutoff.
+27
+, 
+29
+, 
+42
+, 
+43
+
+With regard to critical soft tissue thickness at implant sites, a series of investigations by Linkevicius, Puisys, and coworkers focused on the vertical component of the peri‐implant soft tissue, that is the supracrestal tissue height (STH).
+44
+, 
+45
+, 
+46
+ These studies consistently showed that a minimum STH is required to limit marginal bone remodeling.
+44
+, 
+45
+, 
+46
+ Longer term data suggested that a STH of approximately 3 mm around implants is associated with stable crestal bone levels over time, whereas thinner vertical tissues are linked to more pronounced bone level changes.
+47
+ This work introduced the idea that a critical STH can modulate the tolerance of the bone crest to functional loading and biologic remodeling.
+
+The horizontal component of peri‐implant soft tissue thickness (MT) has historically been studied mainly for its impact on color and esthetic integration.
+48
+, 
+49
+, 
+50
+, 
+51
+, 
+52
+ Several clinical and experimental studies suggested that at least 2 mm of MT are needed to mask underlying metallic components and prevent soft tissue discoloration.
+48
+, 
+49
+, 
+50
+, 
+51
+, 
+52
+ More recently, attention has shifted to the possible influence of MT on peri implant health.
+28
+, 
+53
+, 
+54
+, 
+55
+ Multiple investigations have reported that implants with limited MT show greater marginal bone loss than implants with thicker or augmented soft tissues,
+28
+, 
+53
+, 
+54
+, 
+55
+ and one study proposed a cutoff around 2.88 mm of MT to preserve marginal bone levels.
+56
+ However, despite these contributions, no previous study has specifically evaluated the long‐term stability of the STM as the primary outcome, nor has any work identified a critical value of MT associated with stable STM over an extended period.
+
+The present longitudinal study addresses this gap by demonstrating that MT measured at 3 mm apical to the STM (MT3) is the dominant predictor of 5‐year STM stability at anterior implants. Other parameters, including baseline MT1, KM width, BBT, and PSTD depth, still influence the overall behavior of the STM, but their contribution becomes secondary once MT3 is taken into account. Baseline MT3 showed near perfect predictive ability for STM stability, and ROC analysis identified a statistically optimal threshold of 2.01 mm that maximized sensitivity and specificity. A slightly higher clinical stability threshold of 2.23 mm emerged as the value above which all implants in this cohort maintained a stable STM over 5 years, defining a clear safe zone and three clinically distinct risk categories. These findings extend the existing evidence, at least for anterior implants already in function, by shifting the focus from bone‐centered end points to a truly soft tissue‐centered outcome.
+7
+, 
+27
+, 
+57
+, 
+58
+, 
+59
+, 
+60
+ It should be noted that this threshold reflects an empirical observation within this cohort and does not represent an absolute biological rule; implants with MT3 below 2.23 mm are not inevitably destined to develop or experience progression of PSTD but carry a higher risk of STM apical shift and warrant closer monitoring and individualized clinical management.
+
+The quasi‐complete separation observed in the logistic model reinforces the strength of this association. Once MT3 reached the clinical stability threshold, apical migration of the STM became extremely unlikely. In contrast, implants with thinner tissues remained at risk despite similar values of KM width or BBT. This is consistent with a biologic rationale in which a thicker supracrestal soft tissue compartment can accommodate bone remodeling and functional loading without translating subtle changes at the bone crest into visible apical displacement of the STM.
+3
+, 
+27
+, 
+29
+, 
+42
+ It is noteworthy that previous suggestions of a minimum MT of about 2 mm for esthetic reasons 
+50
+, 
+52
+, 
+61
+ are remarkably consistent with the statistically optimal and clinically stable thresholds identified here for long‐term STM stability.
+
+The hierarchical structure of protective factors is a key conceptual point. KM width was a significant predictor in the univariate analysis, but its effect lost statistical significance once MT3 was included in the model. This pattern suggests that the apparent protective effect of KM is largely mediated by the underlying soft tissue volume rather than representing an independent driver of stability. The moderate correlation observed between KM width and BBT supports the idea that a wider band of KM may be a marker of a generally thick tissue phenotype rather than a stand‐alone protective factor. Clinically, this implies that, at anterior implant sites, obtaining an adequate band of KM remains important, but it should not take precedence over ensuring sufficient MT.
+
+A similar hierarchy emerged with respect to the hard tissue phenotype. BBT was a significant predictor in univariate analysis, but its influence became secondary once MT3 was considered. This does not diminish the relevance of adequate bone support for long‐term implant success. Rather, it underscores that the soft tissue serves as the primary protective layer and that bone thickness alone cannot prevent soft tissue recession if the overlying mucosa is deficient. The peri‐implant soft tissue acts as the first line of defense against mechanical and microbial challenges, and its adequacy seems to be a prerequisite for preserving both the hard tissue architecture and the level of the STM.
+27
+, 
+42
+
+By contrast, the position of the buccal bone (BBD) did not emerge as a significant predictor of 5‐year STM stability in this cohort, which differs from some previous reports that linked more apical buccal bone to a higher risk of soft tissue complications.
+10
+, 
+62
+, 
+63
+ One possible interpretation is that adequate MT can compensate for unfavorable BBD in terms of STM stability,
+19
+, 
+58
+, 
+64
+ even if it may not fully protect against future bone loss. Another explanation is that BBD may be more relevant to progressive hard tissue remodeling than to the position of the STM per se.
+65
+, 
+66
+ The weak and non‐significant correlation between BBD and MT indicates that these two variables are largely independent. Buccal bone defects can occur at sites with both thin and thick soft tissues, and vice versa, suggesting that bone position and MT represent distinct anatomical features with different etiologies and different impacts on clinical outcomes.
+
+The subgroup analyses provide further nuance and have direct implications for both primary prevention and the management of existing esthetic complications. In implants without PSTD at T
+0, MT3 was the only significant predictor of future STM stability. This highlights the importance of assessing and, when needed, augmenting MT at or shortly after implant placement as a primary preventive strategy in the esthetic zone.
+9
+, 
+27
+, 
+29
+, 
+67
+ In contrast, in implants that already presented with PSTD at T
+0, the prognostic scenario was more complex. Although MT3 remained the most powerful predictor, other factors such as MT1, BBT, baseline PSTD depth, and metal exposure showed significant associations with the stability of the STM. This indicates that once a PSTD has developed, the biologic equilibrium appears to be disrupted, and the prognosis becomes dependent on a constellation of anatomical and clinical variables rather than on a single dominant factor. This multifactorial behavior mirrors what is observed in gingival recessions around natural teeth,
+68
+ where once the soft tissue defect has been established, the biological balance is disrupted and progression is more likely than spontaneous stabilization.
+69
+, 
+70
+ In the present cohort, the overall prevalence of PSTD increased from 51.1% at T
+0 to 74.4% at T
+5, with a 47.7% of the initially unaffected implants developing new defects during the observation period. Importantly, none of the implants with PSTD at baseline showed complete resolution over 5 years. These findings underscore the progressive and largely irreversible character of PSTDs once established.
+
+From a clinical perspective, the data support two main principles. First, primary prevention through the establishment of adequate MT3 should be prioritized, particularly in high esthetic risk sites. This can be achieved by careful three‐dimensional implant positioning, appropriate prosthetic design, and early soft tissue augmentation when the phenotype is thin.
+27
+, 
+56
+, 
+67
+ Second, once PSTD is present, conservative monitoring is unlikely to lead to spontaneous improvement. Surgical intervention combining flap management with soft tissue grafting to increase MT appears to be the most rational approach to treat the defect, establish a protective soft tissue volume, and prevent further progression.
+19
+, 
+58
+, 
+64
+, 
+71
+
+Several limitations should be considered when interpreting these findings. This was a single center study in a specific patient population with healthy implants in the maxillary esthetic zone, which may limit generalizability to other clinical scenarios, such as posterior sites, different implant systems, or patients with active peri‐implant disease. The observational design does not allow definitive causal inferences, and unmeasured confounders such as precise bucco‐lingual implant positioning, implant angulation, diameter, crown emergence profile, patient level behavioral factors, and history of bone augmentation at the implant site may have influenced the outcomes.
+7
+, 
+8
+, 
+10
+, 
+59
+ In addition, while the sample size was sufficient to detect strong associations and to perform ROC analysis, the quasi‐complete separation produced by MT3 prevented a stable multivariate model from being fitted, which restricts formal assessment of interactions between predictors. Despite these limitations, this study provides robust longitudinal evidence that MT3 is the critical soft tissue parameter governing the 5‐year stability of the peri‐implant STM at anterior implants. By identifying precise statistical and clinical thresholds, these findings expand the current understanding of peri‐implant soft tissue biology and support a shift toward a soft‐tissue‐centered framework for preventing and managing esthetic complications around implants.
+27
+, 
+60
+, 
+72
+ MT emerges as the primary therapeutic target and a decisive determinant of long‐term esthetic success, overshadowing the influence of other phenotype components once adequate MT is achieved. Future multicenter prospective studies should validate the proposed thresholds across broader populations, integrate hard tissue measurements and three‐dimensional implant positioning, and evaluate whether targeted soft tissue augmentation to reach the clinical stability threshold results in predictable long‐term stability of the STM.
+
+## CONCLUSIONS
+
+Within the limitations of this 5‐year longitudinal assessment, baseline MT3 was identified as the dominant predictor of peri‐implant STM stability. A clinical stability threshold of ≥ 2.23 mm ensures 100% stability, and may be considered the critical MT for long‐term STM stability. MT3 overwhelmed all other predictors in a hierarchical model, with no synergistic effects observed. For implants without PSTD, MT3 is the sole determinant of STM stability, whereas the prognosis for implants with established PSTD is influenced by multiple interacting factors beyond MT3 alone.
+
+From a clinical standpoint, these findings support the routine assessment of MT as part of the pre‐prosthetic or treatment planning evaluation of anterior implants. When MT3 falls below the identified safety threshold, soft tissue augmentation should be considered to reduce the risk of apical shift of the STM over the years. Implants presenting with PSTD at baseline and thin soft tissue phenotype should be considered for soft tissue reconstruction, as the deformity persists and may progress over time. Future prospective studies are needed to validate these thresholds and clinical recommendations.
+
+## AUTHOR CONTRIBUTIONS
+
+Lorenzo Tavelli, Shayan Barootchi, Hom‐Lay Wang, Istvan A. Urban, Martina Stefanini, and Giovanni Zucchelli participated in the study design. Lorenzo Tavelli, Hamoun Sabri, and Shayan Barootchi conducted clinical measures. Erfan Barootchi and Shayan Barootchi conducted statistical analyses. Lorenzo Tavelli and Shayan Barootchi led the writing of the manuscript. All authors reviewed the manuscript and approved its final version.
+
+## CONFLICT OF INTEREST STATEMENT
+
+The authors declare no conflicts of interest.
+
+## Supporting information
