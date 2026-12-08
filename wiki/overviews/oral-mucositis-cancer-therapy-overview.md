@@ -39,7 +39,7 @@ relations:
 
 ## Three-line Summary
 
-Synthesis of 6 papers on cancer-therapy-induced oral mucositis (OM): Andriakopoulou 2024 pediatric SR+MA, Braguès 2024 pediatric SR of 39 studies, Hassanein 2025 adult HNC RIOM RCT (n=69), plus 3 new mouthwash studies (Zhang 2025 prevention NMA 36 RCTs, Wang 2023 treatment NMA 13 RCTs, Namuangchan 2023 iodine RCT n=20). OM incidence reaches 91.5% in pediatric chemotherapy; honey is the only meta-analytically supported agent for severe pediatric OM (hospital stay −4.33 d); LLLT no pediatric pooled benefit (RR=0.99).
+Synthesis of 7 papers on cancer-therapy-induced oral mucositis (OM): Andriakopoulou 2024 pediatric SR+MA, Braguès 2024 pediatric SR of 39 studies, Hassanein 2025 adult HNC RIOM RCT (n=69), plus 3 new mouthwash studies (Zhang 2025 prevention NMA 36 RCTs, Wang 2023 treatment NMA 13 RCTs, Namuangchan 2023 iodine RCT n=20), and Petropoulou 2026 teledentistry-monitoring RCT (n=105). OM incidence reaches 91.5% in pediatric chemotherapy; honey is the only meta-analytically supported agent for severe pediatric OM (hospital stay −4.33 d); LLLT no pediatric pooled benefit (RR=0.99).
 
 Agent rankings diverge by study type: for prevention, Zhang 2025 NMA (36 RCTs) ranks aloe vera juice #1 and CHX last (#13 of 13), challenging the Braguès SR finding of CHX first for incidence; for treatment, Wang 2023 NMA (13 RCTs) ranks GM-CSF #1 at 1 week and natural drugs / vitamin E at 3 weeks; iodine mouthwash shows no benefit over saline for CCRT OM (Namuangchan 2023, n=20, NS).
 
@@ -47,7 +47,7 @@ For adult HNC RIOM, L-arginine is non-inferior to L-glutamine (7-week WHO 0/I: 8
 
 ## 세줄요약
 
-항암치료 유발 구강점막염(Oral Mucositis, OM) 6편 종합(소아 SR+MA·SR 각 1편, 성인 두경부암 RCT 1편, 구강세정제 NMA·RCT 3편): 소아 항암 OM 발생률 최대 91.5%; 메타분석으로 지지되는 유일 약제는 국소 꿀(중증 소아 OM 입원 −4.33일, p=0.002; Andriakopoulou 2024), LLLT는 소아 풀링서 무효(RR=0.99); 칼슘인산염은 3편 모두 무효.
+항암치료 유발 구강점막염(Oral Mucositis, OM) 7편 종합(소아 SR+MA·SR 각 1편, 성인 두경부암 RCT 1편, 구강세정제 NMA·RCT 3편, 원격치과 모니터링 RCT 1편): 소아 항암 OM 발생률 최대 91.5%; 메타분석으로 지지되는 유일 약제는 국소 꿀(중증 소아 OM 입원 −4.33일, p=0.002; Andriakopoulou 2024), LLLT는 소아 풀링서 무효(RR=0.99); 칼슘인산염은 3편 모두 무효.
 
 약제는 목표 결과지표별 선택: 발생률→클로르헥시딘, 기간→꿀, 통증→올리브유(Braguès 2024); 팔리퍼민(Palifermin, KGF)은 효과 있으나 안전성 상충 → 무비판적 적용 금지.
 
