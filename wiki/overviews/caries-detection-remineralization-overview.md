@@ -2,7 +2,7 @@
 title: "우식 탐지·백색반점·재광화·근관거리(root caries) 종합"
 authors: Synthesis (Damian Lee)
 year: 2026
-date: 2026-05-26
+date: 2026-12-08
 doi: N/A
 source: N/A
 category: overviews
@@ -67,8 +67,10 @@ Clinical takeaway: radiographs alone miss up to 71–100% of incipient occlusal 
 | [[caries/foros-2021-early-caries-detection-methods-sr-ma]] | sr+ma | DIAGNOdent Pen 민감도 0.81–0.89 최고; 교합면 방사선 0–0.29 |
 | [[caries/ekstrand-2018-icdas-coronal-caries-sr-ma]] | sr (54편) | ICDAS 재현성 pooled >0.65, SROC D1 >0.75; 병소 활성도 system도 중등도 |
 
+**시진의 조명 조건 (2026-12-08 추가)**: 시진은 사다리의 첫 단계인데, 그 정확도는 반사경에 비친 시야가 얼마나 밝은지에도 달려 있다. [[dental-instruments/van-dis-1996-illuminated-vs-conventional-dental-mirror]] (치대생이 환자를 진찰한 비교연구, 초록만): 조명 미러 (Illuminated Dental Mirror)를 쓰면 일반 미러 + 체어 조명보다 **우식 민감도 (Sensitivity)만** 유의하게 높았고(p≤0.05) 특이도 (Specificity)·진찰 시간은 같았다. 학생은 체어 조명을 덜 조정했고 가시성 점수를 더 높게 줬다. 표본 수·효과크기 미기재, 1996년·학생 술자라 약한 근거 — "반사 시야를 밝혀라"는 교육 포인트로만 쓴다. [확인 abstract-only]
+
 **임상 ladder (탐지)**:
-1. **시진** — ICDAS code (0–6) routine 기록. 활성도(active/inactive) 함께 평가.
+1. **시진** — ICDAS code (0–6) routine 기록. 활성도(active/inactive) 함께 평가. 반사 시야를 충분히 밝힌 상태에서(조명 미러가 우식 민감도를 올린 근거 1편, Van Dis 1996).
 2. **방사선** — Bitewing 인접면 우식 표준. 교합면은 단독 한계 명확.
 3. **레이저 형광(DIAGNOdent Pen)** — 의심 부위 추가 평가. 영상화 보조.
 4. **임상 결정** — ICDAS 1–2 = 재광화 영역; 3 이상 = 수복 가능성.
@@ -150,6 +152,10 @@ Clinical takeaway: radiographs alone miss up to 71–100% of incipient occlusal 
 - [[caries/hajishafiee-2023-ssb-taxation-sugars-caries-umbrella]] — Umbrella review (14 SRs): 20% volumetric SSB tax → free sugars ↓4.0–4.4 g/day → 0.03 fewer carious teeth/adult and 2.7–2.9% ↓ caries occurrence in children over 10y (HIC+LMIC); adds population/fiscal policy dimension to축 3 remineralization upstream prevention (umbrella sr, 2023)
 
 **갱신 메모 (2026-06-07)**: 두 논문은 축 3(예방·재광화)을 강화한다. Urquhart 2019 NMA는 기존 한줄요약의 "SDF·sealant+fluoride" 우위 주장에 ADA NMA 근거를 직접 제공하고, Chestnutt 2017 RCT는 **전색 vs 불소바니시가 동등**임을 보여 "고위험·저협조·집단검진 맥락에선 불소바니시가 비용효과적 대안"이라는 임상 분기를 추가한다. [확인] 단 Chestnutt은 제1대구치 한정 — 개별 고위험 소와열구엔 전색이 여전히 1차.
+
+### 신규 추가 (2026-12-08)
+
+- [[dental-instruments/van-dis-1996-illuminated-vs-conventional-dental-mirror]] — 비교 임상연구(치대생, 초록만): 조명 미러가 우식 민감도만 향상(p≤0.05), 특이도·시간 무차이 — 축 1 시진 단계의 조명 조건 근거 (in-vivo, 1996)
 
 ### 신규 추가 (2026-08-16)
 
