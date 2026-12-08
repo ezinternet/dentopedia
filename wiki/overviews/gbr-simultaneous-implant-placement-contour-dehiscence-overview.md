@@ -2,7 +2,7 @@
 title: "GBR at Simultaneous Implant Placement — dehiscence resolution, contour augmentation, and the graft-volume survival chain"
 authors: Synthesis (Damian Lee)
 year: 2026
-date: 2026-07-30
+date: 2026-12-08
 doi: N/A
 source: N/A
 category: overviews
@@ -23,7 +23,7 @@ relations:
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - 임플란트 **동시 골유도재생술 (Simultaneous Guided Bone Regeneration, GBR)** — 식립과 같은 세션에 이개열 (dehiscence) · 천공 (fenestration) 결손을 메우고 협측 윤곽을 증대하는 시나리오 — 12편으로 종합. 기존 GBR 오버뷰(차폐막 분류·막노출·이식재 클래스·치조제보존술)가 다루지 않던 **단일 술식 축**이다.
+> - 임플란트 **동시 골유도재생술 (Simultaneous Guided Bone Regeneration, GBR)** — 식립과 같은 세션에 이개열 (dehiscence) · 천공 (fenestration) 결손을 메우고 협측 윤곽을 증대하는 시나리오 — 15편으로 종합(초기 12편에서 확장). 기존 GBR 오버뷰(차폐막 분류·막노출·이식재 클래스·치조제보존술)가 다루지 않던 **단일 술식 축**이다.
 > - **2차 수술(재진입) 시점은 조기(2개월)로 당겨도 안전하다**: 개 실험(6마리, 12부위 협측 이개열)에서 차폐막 흡수 완료 시점(~2개월) 재진입 vs 통상 4개월 재진입 비교 시 신생골·골-임플란트 접촉률(BIC)·결손 해소율 등 경조직 지표 전부 무유의차(p>0.06); 오히려 조기군에서 점막 부피·교원질 성숙도가 비유의 우세(Yoo 2025). 막이 제 역할(차단)을 다한 시점 이후엔 더 오래 묻어둘 임상적 이득이 없다는 뜻 — 조기 보철 전환이 가능할 수 있다는 신호.
 > - **핵심 명제: 동시 GBR의 율속 단계는 골형성이 아니라 이식재 부피의 생존이다.** 신생골은 결손 측벽에서 구심성 (centripetal) 으로 알아서 자라 들어온다 — 문제는 그때까지 이식재가 남아 있느냐다.
 > - **막은 골형성 촉진자가 아니라 격납 장치 (containment device)**: 개 표준화 5×3 mm 협측 이개열에서 DBBM+콜라겐막 vs DBBM 단독의 신생골·최초 골-임플란트 접촉 (first Bone-to-Implant Contact, fBIC) ·협측 골두께 모두 차이 없음 (NS); 막은 중앙부 이식재 보존 경향만 보였다 (p=0.052). 같은 실험에서 측방 절편이 중앙 절편보다 신생골 유의하게 많음 — 구심성 유입의 직접 증거 (Darby 2024).
@@ -36,11 +36,12 @@ relations:
 > - **살아남은 부피는 10년 간다**: 심미부 조기식립 (Type 2) + 2층 복합이식 (자가골편 + 저치환 이종골) 10년 전향 추적에서 성공률 95%, 협측 골벽 0 → **1.67 mm**, 6~10년 수직 골소실 **0.02 mm**, 심미지수 (Pink Esthetic Score, PES) 중앙값 8, 협측 퇴축 0.17 mm (Chappuis 2018). 즉 초기 1년을 통과한 부피는 이후 사실상 정지 상태다.
 > - **세 개의 손실 수치를 곱하지 마라**: −28~45% (봉합, 돼지 사체) · −49.78% (6개월, 인체 후향) · +1.67 mm 잔존 (10년, 인체 전향) 은 서로 다른 모델·시점·측정법에서 나온 값이라 **누적 곱셈은 불가**하다. 방향만 공유한다 — 손실은 앞쪽(봉합~6개월)에 몰려 있고 뒤쪽은 안정적이다.
 > - **임상 takeaway**: 재료 고민 대신 ① 술전 CBCT로 BCD/BCA 보고 증례 난이도를 판정하고 ② 예상 흡수분만큼 과충전 (overcontour) 하고 ③ 함입 결손이면 4-핀 고정, 미함입 오목이면 골막이완절개로 장력을 먼저 없애고 ④ 무장력 일차봉합으로 막을 묻어라. 이 넷이 막 브랜드보다 10년 협측 윤곽을 더 크게 좌우한다.
+> - **[2026-12-08 추가] 작은 이개열(≤3 mm)이면 GBR 대신 결합조직이식(Subepithelial Connective Tissue Graft, SCTG)도 선택지 — 단 파일럿 근거**: Zuercher 2026 파일럿 RCT(구치부 단일 임플란트, 3년 n=16: SCTG 5·GBR 6·무결손 대조 5) — 1→3년 협측 윤곽 변화 중앙값 1 mm 하방 +0.19 vs +0.11 mm, 3 mm 하방 +0.05 vs −0.05 mm로 **양군 모두 안정**; MBL 0.0 vs 0.3 mm, 탐침깊이·BOP·OHIP-14도 비슷. 그러나 **SCTG는 뼈를 만들지 않는다** — 임플란트 견부 협측 골두께 SCTG 0.05 mm vs GBR 0.55 mm vs 대조 1.34 mm. SCTG군 1명은 임플란트주위염으로 치료·제외. 기술통계만, 군당 5–6명, 심미부 아님. 저자가 인용한 유럽치주학회 (European Federation of Periodontology, EFP) S3 지침: 얇은 조직에서 연조직 증대만으로 임플란트주위질환이 줄어든다는 근거는 없음. → **"작은 결손은 연조직으로 윤곽을 메워도 3년은 버틴다"는 가설 수준**, GBR 생략의 근거로 쓰지 말 것.
 > - **미해결**: 핀 고정 근거는 전부 사체·동물이며 인체 RCT가 없다. Cha 2024는 6개월 재진입·1년 변연골까지만이고, Chappuis 2018은 단일기관 n=20이다. 동시 vs 단계적 (staged) 접근을 장기 윤곽 유지로 비교한 RCT도 아직 없다. 즉시·지연·후기 시점 비교(Nemcovsky 2002)도 현대 프로토콜(핀 고정·CBCT 증례선택)로 재검증된 적이 없다.
 
 ## Three-line Summary
 
-Synthesis of 14 papers (3 human RCTs [2 full + 1 multicenter interim], 2 prospective studies [a 10-year series and an older 3-arm non-randomized comparison], 1 retrospective CBCT study, 5 animal studies, 1 ex vivo pig-mandible study, 1 CBCT facial-wall cross-section, 1 narrative review) on guided bone regeneration performed **simultaneously with implant placement** for peri-implant dehiscence/fenestration defects and buccal contour augmentation — the one GBR axis not covered by the existing membrane-classification, membrane-exposure, graft-material, and ridge-preservation overviews.
+Synthesis of 15 papers (4 human RCTs [2 full + 1 multicenter interim + 1 three-year pilot], 2 prospective studies [a 10-year series and an older 3-arm non-randomized comparison], 1 retrospective CBCT study, 5 animal studies, 1 ex vivo pig-mandible study, 1 CBCT facial-wall cross-section, 1 narrative review) on guided bone regeneration performed **simultaneously with implant placement** for peri-implant dehiscence/fenestration defects and buccal contour augmentation — the one GBR axis not covered by the existing membrane-classification, membrane-exposure, graft-material, and ridge-preservation overviews.
 
 The unifying thesis is that new bone formation is not the rate-limiting step — bone grows centripetally from the lateral defect walls regardless of membrane presence (Darby 2024), and graft materials and membranes have converged on non-inferiority (Cha 2024; Lee 2015; Wessing 2016) — whereas **graft volume survival** is: roughly 28–45% of graft displaces during primary closure (Raabe 2025; Zhou 2025), ~50% resorbs by 6 months (Gan 2023), and non-fixed membranes leave essentially zero bone at the implant shoulder (Lee 2025).
 
@@ -48,7 +49,7 @@ Volume that survives the first year is durable — 1.67 mm of facial bone wall r
 
 ## 세줄요약
 
-임플란트 동시 골유도재생술 (Simultaneous GBR) 14편 종합 (인체 RCT 3[완결 2·다기관 중간결과 1] · 전향 2[10년 1·2002년 3군 비무작위 비교 1] · 후향 CBCT 1 · 동물 5 · 사체(돼지 하악) 1 · CBCT 협측골벽 단면 1 · 서술적 고찰 1) — 기존 GBR 오버뷰 4종이 비워둔 "식립과 동시에 이개열을 메우고 협측 윤곽을 증대하는" 단일 술식 축.
+임플란트 동시 골유도재생술 (Simultaneous GBR) 15편 종합 (인체 RCT 4[완결 2·다기관 중간결과 1·3년 파일럿 1] · 전향 2[10년 1·2002년 3군 비무작위 비교 1] · 후향 CBCT 1 · 동물 5 · 사체(돼지 하악) 1 · CBCT 협측골벽 단면 1 · 서술적 고찰 1) — 기존 GBR 오버뷰 4종이 비워둔 "식립과 동시에 이개열을 메우고 협측 윤곽을 증대하는" 단일 술식 축.
 
 핵심 명제는 율속 단계가 골형성이 아니라 **이식재 부피의 생존**이라는 것 — 신생골은 결손 측벽에서 구심성으로 유입되고 (Darby 2024) 재료·막은 비열등으로 수렴한 반면 (Cha 2024, Lee 2015, Wessing 2016), 부피는 봉합에서 28~45%, 6개월까지 약 50% 사라지며 비고정 막에서는 임플란트 견부 골이 0 mm다 (Raabe 2025, Zhou 2025, Gan 2023, Lee 2025).
 
@@ -85,6 +86,7 @@ So the thesis: **at simultaneous GBR, treat bone formation as a given and graft 
 | [[bone-regeneration/wessing-2016-noncrosslinked-collagen-membrane-dehisced-implant-rct]] | Multicenter RCT, dehisced single implants, interim | — | New non-cross-linked membrane vs reference: both gave bone gain adequate to support the implant; higher gain / lower exposure only a **trend**, not established | rct |
 | [[bone-regeneration/nemcovsky-2002-buccal-dehiscence-immediate-delayed-late-maxillary-implant]] | Controlled clinical trial (not randomized), 3 timing groups | 66 pts / 102 implants | Buccal dehiscence defect reduction **highest with delayed placement** (height 88.8% vs. immediate 77.4% / late 75.2%; area 95.6% vs. 90.2% / 87.6%); membrane exposure and multi-implant simultaneous placement independently worsened healing | prospective (older, non-randomized) |
 | [[bone-regeneration/buser-2023-gbr-implant-35years-basic-principle-review]] | Narrative review by field founders | — | PASS framework (Primary closure, Angiogenesis, Space maintenance, Stability); composite graft (autogenous chips + DBBM) standard for horizontal augmentation; placement timing types 1–4 matched to defect morphology | narrative-review |
+| [[implants/soft-tissue/zuercher-2026-treatment-small-peri-implant-buccal]] | Pilot RCT, 3 y, posterior single implants, dehiscence ≤3 mm, + non-randomized no-dehiscence controls; descriptive statistics only | 16 at 3 y (SCTG 5 / GBR 6 / control 5) | SCTG ≈ GBR on 1→3 y buccal contour (ROI-1 +0.19 vs +0.11 mm; ROI-3 +0.05 vs −0.05 mm), MBL (0.0 vs 0.3 mm), PD, BOP, OHIP-14; **shoulder buccal bone 0.05 mm (SCTG) vs 0.55 mm (GBR) vs 1.34 mm (control)**; 1 SCTG peri-implantitis excluded | Low (pilot, n≈5/arm, no inference) |
 | [[bone-regeneration/yoo-2025-early-reentry-simultaneous-gbr-peri-implant]] | Randomized animal study (split-mouth), standardized 5×5×3 mm buccal dehiscence, EDC-crosslinked membrane + BCP | 6 dogs / 12 sites | Early (2 mo) vs late (4 mo) re-entry: **no significant difference** in new bone, BIC, defect resolution; early group non-significantly greater mucosal volume/collagen maturity; 1 late-group implant failed (fibrin incarceration) | animal |
 
 ## Clinical Decision Points
@@ -132,7 +134,17 @@ A question none of the volume-defense literature above addresses directly: once 
 
 The mechanistic read fits this overview's thesis directly: if the rate-limiting factor is graft volume survival rather than bone formation speed (Darby 2024), then once the membrane has done its job of protecting that volume through the vulnerable early window, prolonging submerged healing further adds time without adding regenerative benefit. Practical implication: **the historical 4-month convention may be longer than biologically necessary** once a crosslinked membrane (which fully resorbs by ~2 months) is used — re-entry at 2 months does not compromise the bone regenerated beneath the implant shoulder and may allow earlier transition to the prosthetic phase. This is single-study animal evidence (n=5 matched pairs after one exclusion) and should not yet be generalized to non-crosslinked membranes, which resorb on a different timeline (Sasaki 2021, [[overviews/gbr-barrier-membrane-overview]] Axis 2), or extrapolated to human healing kinetics without a clinical trial.
 
+### 6. Small (≤3 mm) dehiscence — does it need bone at all?
+
+Every paper above assumes the dehiscence gets a bone graft. [[implants/soft-tissue/zuercher-2026-treatment-small-peri-implant-buccal]] (Zurich pilot RCT, posterior single implants, full text) asks the prior question. Dehiscences ≤3 mm found at placement (median depth ~3 mm) were randomized to a subepithelial connective tissue graft (SCTG) or to GBR. At 3 years both groups held their buccal soft-tissue contour from year 1 onward (all median changes within ±0.3 mm), MBL was 0.0 mm (SCTG) and 0.3 mm (GBR), and probing depth, bleeding and OHIP-14 were similar. SCTG gave wider keratinized mucosa (3.0 vs 2.1 mm).
+
+The bone data show what the soft-tissue route gives up. Buccal bone at the implant shoulder was 0.05 mm after SCTG, 0.55 mm after GBR, and 1.34 mm in sites that never had a dehiscence. The SCTG figure is the same near-zero shoulder bone that Lee 2025 found under non-fixed membranes, reached by a different path: SCTG makes contour out of connective tissue, not bone. GBR's 0.55 mm is better but still well short of intact sites, consistent with the graft-survival thesis of this page. One SCTG patient developed peri-implantitis and was excluded, a single event that cannot be attributed.
+
+How to use it. For a small, contained, posterior dehiscence where the only concern is the buccal contour, SCTG is a plausible alternative to GBR at the 3-year horizon. It is not evidence that the bone deficit is harmless. The trial is a pilot with 5–6 patients per arm and descriptive statistics only, and the authors themselves cite the EFP S3 guideline: there is no evidence that soft-tissue augmentation alone reduces peri-implant disease at thin-tissue sites. Esthetic-zone sites, larger defects and >3-year outcomes are outside what it tested. Soft-tissue dehiscence management after the fact is covered in [[overviews/peri-implant-soft-tissue-dehiscence-prevention]].
+
 ## Gaps & Future Research
+
+- **SCTG vs GBR for small dehiscences has only a pilot.** Zuercher 2026 (n=5–6 per arm, descriptive) shows similar 3-year contour and MBL with very different shoulder bone (0.05 vs 0.55 mm). A powered RCT with peri-implant disease as an outcome, and esthetic-zone sites, are needed before soft tissue can replace bone grafting for small defects.
 
 - **No human RCT on membrane fixation at this indication.** The entire fixation argument (Raabe, Zhou, Lee 2025) rests on ex vivo pig mandibles and dog models with no healing period or postoperative loading. The pin-count × containment interaction inferred above is a hypothesis generated by cross-study comparison, not a tested one.
 - **Short human follow-up on the material question.** Cha 2024 reports 6-month re-entry and 1-year marginal bone; whether the synthetic's higher complete-resolution trend (62.5% vs 44%) is real or an underpowered artifact is unresolved, and the trial was registered retrospectively.
@@ -151,4 +163,5 @@ The mechanistic read fits this overview's thesis directly: if the rate-limiting 
 - [[overviews/gbr-barrier-membrane-exposure-axis]] — extends (exposure as failure mode; complementary — exposure is the soft-tissue failure, graft displacement is the hard-tissue one)
 - [[overviews/bone-graft-material-selection-matrix-overview]] — reinforces (graft material classes; converges on the same conclusion that material rarely separates outcomes)
 - [[overviews/bone-regeneration-protocol-ladder]] — related (ARP at extraction; the upstream decision that determines whether simultaneous GBR is even needed)
+- [[overviews/peri-implant-soft-tissue-dehiscence-prevention]] — related (soft-tissue dehiscence prevention and treatment; Zuercher's SCTG arm sits on the border between the two pages)
 - [[overviews/vertical-ridge-augmentation-overview]] — related (where the simultaneous approach ends and staged vertical protocols begin)
