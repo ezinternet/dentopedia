@@ -32,7 +32,7 @@ Enoxaparin 마지막 투여 21.5시간 후 발생한 복벽 혈종 환자에 대
 
 ## 2. Key Contributions
 
-- Documents protamine efficacy for enoxaparin reversal at 21.5 h after last dose with therapeutic anti-Xa 0.8 IU/mL.
+- Documents protamine administration for enoxaparin-associated bleeding 21.5 h after the last dose (anti-Xa 0.8 IU/mL); no post-dose outcome is reported in the abstract.
 - Demonstrates renal dysfunction-driven enoxaparin accumulation prolonging anti-Xa.
 - Recommends anti-Xa-guided protamine dosing for future enoxaparin reversal protocols.
 
@@ -79,7 +79,7 @@ Case report: hemodynamically unstable patient with enoxaparin-induced abdominal 
 
 ## Key Contributions
 
-- Protamine reversal effective at 21.5 h post-enoxaparin with therapeutic anti-Xa 0.8 IU/mL.
+- Protamine was given at 21.5 h post-enoxaparin (therapeutic anti-Xa 0.8 IU/mL); the abstract reports no post-dose outcome, so efficacy is not established.
 - Renal accumulation prolongs enoxaparin anti-Xa beyond 12 h.
 - Recommends anti-Xa-guided protamine dosing.
 
