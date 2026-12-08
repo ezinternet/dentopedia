@@ -39,7 +39,7 @@ tags: [probiotics, aPDT, NSPT, SRP, adjunctive-therapy, periodontal-treatment, s
 
 ## Three-line Summary
 
-Synthesis of 13 papers (1 NMA, 4 RCTs, 1 SR+MA, 1 RCT) against the 2017 NMA benchmark (John 2017, 61 RCTs, 9 adjuncts): all NSPT adjuncts share a ~0.3 mm CAL ceiling with no adjunct superior to another.
+Synthesis of 14 papers (8 SR+MA incl. 1 NMA, 5 RCTs, 1 in-vitro) against the 2017 NMA benchmark (John 2017, 61 RCTs, 9 adjuncts): all NSPT adjuncts share a ~0.3 mm CAL ceiling with no adjunct superior to another.
 
 2026 probiotic RCTs (Lundtorp-Olsen n=80; Jeon n=80) consistently reduce BoP and PPD ≥5 mm sites but leave CAL unchanged; home-use dual-light aPDT (Gusseva 2026, n=30) reduces plaque by 21.2% vs 6.5% conventional (pilot only).
 
@@ -47,7 +47,7 @@ Chemical subgingival irrigation adds no benefit over water/saline (da Silveira 2
 
 ## 세줄요약
 
-13편 종합(NMA 1·RCT 4·SR+MA 1·RCT 1) — 2017 NMA 벤치마크(John 2017, 61편, 9종 보조요법): 모든 보조요법의 추가 임상부착수준(Clinical Attachment Level, CAL) 이득 ~0.3 mm, 우월한 단일 보조요법 없음.
+14편 종합(SR+MA 8[NMA 1 포함]·RCT 5·in-vitro 1) — 2017 NMA 벤치마크(John 2017, 61편, 9종 보조요법): 모든 보조요법의 추가 임상부착수준(Clinical Attachment Level, CAL) 이득 ~0.3 mm, 우월한 단일 보조요법 없음.
 
 2026 프로바이오틱스 RCT(Lactobacillus+Enterococcus, n=80; OraCMU, n=80)는 탐침시출혈(Bleeding on Probing, BoP)·심부포켓 수를 유의 감소(p=0.03·p=0.01)하나 CAL 미개선; 가정용 이중광 aPDT(Gusseva 2026, n=30 파일럿)는 치태 −21.2% 대 −6.5%.
 
