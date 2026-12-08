@@ -29,7 +29,7 @@ tags: [CBCT, diagnostic-performance, sensitivity, specificity, endodontics, impl
 
 ## Three-line Summary
 
-Synthesis of 25 radiology papers: CBCT changes endodontic treatment plans in 24–56% of cases (Tay 2022 SR, 16 studies) primarily toward additional treatment, achieves 78.1% sensitivity/79.3% specificity for external root resorption (Baena 2022 SR+MA, 17 studies), and effective dose spans 2–200× panoramic equivalents depending on device and protocol.
+Synthesis of 9 radiology papers: CBCT changes endodontic treatment plans in 24–56% of cases (Tay 2022 SR, 16 studies) primarily toward additional treatment, achieves 78.1% sensitivity/79.3% specificity for external root resorption (Baena 2022 SR+MA, 17 studies), and effective dose spans 2–200× panoramic equivalents depending on device and protocol.
 
 Indication-specific FOV/voxel selection is the critical optimization lever — endodontics requires small FOV + 0.076–0.2 mm voxels; implants/prosthetics require large FOV + 0.2–0.4 mm voxels (Fontenele 2025, 87 devices/34 manufacturers/11 countries); healing-rate interpretation is highly threshold-dependent (loose criteria 87% vs strict 36% at follow-up; Brochado-Martins 2025 SR+MA, 19 studies), so routine follow-up CBCT is not justified.
 
@@ -37,7 +37,7 @@ Clinical takeaway: apply ALADAIP justification — use 2D when sufficient; for E
 
 ## 세줄요약
 
-방사선학 25편 종합: 콘빔CT(CBCT)는 근관치료 계획을 24–56%에서 변경(주로 추가 처치 처방 방향; Tay 2022 SR, 16편), 외흡수(External Root Resorption, ERR) 민감도 78.1%·특이도 79.3%(Baena 2022 SR+MA, 17편), 유효선량 파노라마 2–200배(기기·프로토콜 의존).
+방사선학 9편 종합: 콘빔CT(CBCT)는 근관치료 계획을 24–56%에서 변경(주로 추가 처치 처방 방향; Tay 2022 SR, 16편), 외흡수(External Root Resorption, ERR) 민감도 78.1%·특이도 79.3%(Baena 2022 SR+MA, 17편), 유효선량 파노라마 2–200배(기기·프로토콜 의존).
 
 적응증별 촬영범위(Field of View, FOV)·복셀 선택이 핵심 최적화 레버 — 근관은 소FOV·0.076–0.2mm, 임플란트/보철은 대FOV·0.2–0.4mm(Fontenele 2025, 87기기·34제조사); 치유율은 기준에 따라 크게 달라짐(loose 87% vs strict 36%; Brochado-Martins 2025 SR+MA, 19편) — routine follow-up CBCT 불필요.
 
