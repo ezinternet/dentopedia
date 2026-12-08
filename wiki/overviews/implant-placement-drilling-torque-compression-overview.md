@@ -36,7 +36,7 @@ source: synthesis
 
 ## Three-line Summary
 
-Synthesis of 7 papers (1 case report+review, 2 in vitro, 1 in vivo preclinical, 2 narrative reviews, 1 retrospective-based narrative review) on the quality determinants of dental implant placement: the papers converge on the theme that three interrelated variables — bone compression intensity, drilling protocol choice, and torque-delivery accuracy — jointly determine whether the insertion torque prescribed by the treatment plan is actually delivered at the bone interface, and a fourth paper (Srikanth 2025) provides the region-specific planning framework in which these variables are applied; five papers added on 2026-12-01 (Axis 7) test the relief side — whether deliberately decompressing the crestal cortex reduces marginal bone loss.
+Synthesis of 12 papers — 7 core (1 case report+review, 2 in vitro, 1 in vivo preclinical, 2 narrative reviews, 1 retrospective-based narrative review) plus 5 added on 2026-12-01 (Axis 7) — on the quality determinants of dental implant placement: the papers converge on the theme that three interrelated variables — bone compression intensity, drilling protocol choice, and torque-delivery accuracy — jointly determine whether the insertion torque prescribed by the treatment plan is actually delivered at the bone interface, and a fourth paper (Srikanth 2025) provides the region-specific planning framework in which these variables are applied; five papers added on 2026-12-01 (Axis 7) test the relief side — whether deliberately decompressing the crestal cortex reduces marginal bone loss.
 
 The core tension is that insertion torque is simultaneously a goal (sufficient primary stability for osseointegration) and a hazard (overcompression necrosis), and Gehrke 2026 shows the tension can be partially resolved through macrogeometry: a healing-chamber design that seated 29% lower than standard (5.70 vs 8.01 Ncm) still achieved superior bone-to-implant contact (BIC 59.30% vs 40.30% at C2, p=0.0002), while Stoilov 2025 demonstrates that protocol choice shifts torque highly significantly across all four bone densities but is exhausted as a strategy in D4 bone.
 
@@ -44,7 +44,7 @@ Torque-wrench accuracy adds a hidden error at the delivery end: spring-style MTL
 
 ## 세줄요약
 
-7편(증례+문헌고찰 1·in vitro 2·전임상 in vivo 1·내러티브 리뷰 3) 종합 + 2026-12-01 피질골 감압 5편(Axis 7) 추가: 골 압박 괴사는 35-50 Ncm에서도 D2 골+프리태핑 없음+언더사이즈 드릴링 조합에서 발생 가능하며 조직학적으로 확인(Ramesh 2024); 드릴링 프로토콜이 IT를 골밀도별로 고도 유의하게 변화시키나 D4에서는 효과 소진(Stoilov 2025); 치유챔버 거시형태는 IT 29% 낮추면서도 BIC 59.30% vs 40.30% 달성 — IT≠BIC 해리 중요 (Gehrke 2026).
+12편 종합 — 핵심 7편(증례+문헌고찰 1·in vitro 2·전임상 in vivo 1·내러티브 리뷰 3) + 2026-12-01 피질골 감압 5편(Axis 7): 골 압박 괴사는 35-50 Ncm에서도 D2 골+프리태핑 없음+언더사이즈 드릴링 조합에서 발생 가능하며 조직학적으로 확인(Ramesh 2024); 드릴링 프로토콜이 IT를 골밀도별로 고도 유의하게 변화시키나 D4에서는 효과 소진(Stoilov 2025); 치유챔버 거시형태는 IT 29% 낮추면서도 BIC 59.30% vs 40.30% 달성 — IT≠BIC 해리 중요 (Gehrke 2026).
 
 토크 렌치는 제조사·사용횟수에 따라 3.33-25.83% 편차로 체계적 과소전달(Aydin 2026, Fayaz 2014); 단일치 치료계획은 4부위별 골밀도-치수-해부학 기준으로 분기(Srikanth 2025); GLP-1RA 사용 T2DM 환자에서 임플란트 주위 골 소실 유의 감소(Ahmad 2025, 후향 1편 — 가설 수준).
 
