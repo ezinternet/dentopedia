@@ -16,7 +16,7 @@ abstract-only — full text not retrieved (PubMed publisher landing page; DOI 10
 
 ## Why Ingested
 
-Adds a same-research-group counterpoint to the wiki's crestal-bone cluster: whereas [[wiki/implants/mbl/linkevicius-2015-crestal-bone-stability-soft-tissue-thickening-matching]] isolated soft-tissue thickness at a matching connection and found thin mucosa costly, this case-control study combines platform switching, subcrestal placement, and thin tissue in one arm and reports *more* crestal bone loss than matching-connection supracrestal implants in thick tissue. It bears directly on the STH × placement-depth interaction summarized in [[wiki/overviews/platform-switching-marginal-bone-preservation-synthesis]], and is ingested as a confounded clinical signal rather than as an isolated platform-switching comparison.
+Adds a same-research-group data point to the wiki's crestal-bone cluster (same direction as the sibling trial for thin tissue, a counterpoint only to the expected platform-switching benefit): whereas [[wiki/implants/mbl/linkevicius-2015-crestal-bone-stability-soft-tissue-thickening-matching]] isolated soft-tissue thickness at a matching connection and found thin mucosa costly, this case-control study combines platform switching, subcrestal placement, and thin tissue in one arm and reports *more* crestal bone loss than matching-connection supracrestal implants in thick tissue. It bears directly on the STH × placement-depth interaction summarized in [[wiki/overviews/platform-switching-marginal-bone-preservation-synthesis]], and is ingested as a confounded clinical signal rather than as an isolated platform-switching comparison.
 
 ## Three-line Summary
 
