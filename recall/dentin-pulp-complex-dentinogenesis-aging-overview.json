@@ -1,0 +1,49 @@
+{
+  "overview": "dentin-pulp-complex-dentinogenesis-aging-overview",
+  "date": "2026-12-08",
+  "title": "상아질-치수 복합체 — 리콜",
+  "source_wiki": [
+    "wiki/overviews/dentin-pulp-complex-dentinogenesis-aging-overview.md"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "q": "수복성 상아질(Reparative Dentin)을 만드는 세포는?",
+      "opts": [
+        "생존한 원래 상아모세포",
+        "원래 상아모세포가 죽은 뒤 치수 전구세포에서 유래한 상아모세포양 세포",
+        "법랑모세포",
+        "파치세포"
+      ],
+      "ans": 1,
+      "rat": "반응성 상아질은 생존한 상아모세포가, 수복성 상아질은 전구세포 유래 상아모세포양 세포가 만든다 (Farges 2015·Goldberg 2011·Lee 2023).",
+      "cite": "overviews/dentin-pulp-complex-dentinogenesis-aging-overview"
+    },
+    {
+      "id": "q2",
+      "q": "방사선·micro-CT에서 상아교(Dentin Bridge)가 보인다는 것의 올바른 해석은?",
+      "opts": [
+        "정상 세관 상아질이 재생됐다",
+        "치수가 무균이 확정됐다",
+        "경조직이 형성됐다는 것까지이며 정상 상아질 재생을 뜻하지 않는다",
+        "근관치료가 필요 없음이 영구히 확정됐다"
+      ],
+      "ans": 2,
+      "rat": "수복성 상아질은 세관이 없거나 무질서한 골양상아질에 가까울 수 있어 상아교는 '경조직 형성'으로만 읽는다 (Goldberg 2011·Lee 2023).",
+      "cite": "overviews/dentin-pulp-complex-dentinogenesis-aging-overview"
+    },
+    {
+      "id": "q3",
+      "q": "50–60세 남성 하악 소구치 micro-CT에서 2차 상아질이 주로 가장 두꺼운 곳은?",
+      "opts": [
+        "CEJ 하방의 근심·원심벽",
+        "교합면 치수각만",
+        "협·설벽",
+        "근첨부"
+      ],
+      "ans": 0,
+      "rat": "30개 중 24개에서 CEJ 하방 근원심벽이 가장 두꺼웠다 (Nudel 2021, ex vivo, 표본이 제한적).",
+      "cite": "overviews/dentin-pulp-complex-dentinogenesis-aging-overview"
+    }
+  ]
+}
