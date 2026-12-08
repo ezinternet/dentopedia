@@ -43,7 +43,7 @@ relations:
 
 ## Three-line Summary
 
-Synthesis of 8 implant-loading papers across prosthesis types: when primary stability is adequate, the loading protocol label (immediate / early / conventional) is largely NOT a determinant of marginal bone loss or medium-term survival — confirmed for single crowns (Benic 2014 SR+MA), unsplinted mandibular overdentures on multiple implants (Liu 2021 SR+MA), maxillary full-arch fixed prostheses (Abdunabi 2019 SR), tilted vs axial immediately loaded atrophic maxillae (Mehta 2021 SR+MA), and cross-prosthesis (Esposito 2013 Cochrane 26 RCT).
+Synthesis of 14 implant-loading papers (6 SR+MA incl. 1 Cochrane, 1 SR, 4 RCTs, 2 prospective, 1 narrative review) across prosthesis types: when primary stability is adequate, the loading protocol label (immediate / early / conventional) is largely NOT a determinant of marginal bone loss or medium-term survival — confirmed for single crowns (Benic 2014 SR+MA), unsplinted mandibular overdentures on multiple implants (Liu 2021 SR+MA), maxillary full-arch fixed prostheses (Abdunabi 2019 SR), tilted vs axial immediately loaded atrophic maxillae (Mehta 2021 SR+MA), and cross-prosthesis (Esposito 2013 Cochrane 26 RCT).
 
 The failure risk concentrates in two vulnerable configurations: a single unsplinted implant immediately loaded under an overdenture (Kern 2018 RCT — noninferiority NOT shown, 9 early failures <3 months) and immediate placement + immediate provisionalization in fresh esthetic-zone sockets (Donker 2025 prospective, 3/30 early failures); for multi-unit splinted FDPs, delayed-placement–immediate-loading equals delayed-placement–delayed-loading (Aiquel 2021 SR+MA, 97.2% vs 98.1%, p=.227).
 
@@ -51,7 +51,7 @@ Clinical bottom line: prosthesis configuration and primary stability — not loa
 
 ## 세줄요약
 
-8편 종합(SR+MA 5, Cochrane 1, RCT 1, 전향 1): 1차 안정성이 충분하면 로딩 타이밍(즉시/조기/통상)은 변연골소실·중기 생존율의 결정 인자가 아니다 — 단관(Benic 2014), 다수 임플란트 오버덴처(Liu 2021), 상악 full-arch(Abdunabi 2019), 위축 상악 tilted vs axial(Mehta 2021), 교차 보철 Cochrane(Esposito 2013) 모두 동등 확인.
+14편 종합(SR+MA 6[Cochrane 1 포함], SR 1, RCT 4, 전향 2, 서술 리뷰 1): 1차 안정성이 충분하면 로딩 타이밍(즉시/조기/통상)은 변연골소실·중기 생존율의 결정 인자가 아니다 — 단관(Benic 2014), 다수 임플란트 오버덴처(Liu 2021), 상악 full-arch(Abdunabi 2019), 위축 상악 tilted vs axial(Mehta 2021), 교차 보철 Cochrane(Esposito 2013) 모두 동등 확인.
 
 실패 위험은 두 취약 구성에 집중 — 오버덴처를 지지하는 단일·비연결 임플란트 즉시부하(Kern 2018, 비열등성 입증 실패·9건 조기실패)와 신선 발치와 즉시식립+즉시 임시보철(Donker 2025, 3/30 조기실패); 다수 임플란트 지지 FDP는 DPIL≈DPDL(Aiquel 2021, 97.2% vs 98.1%, p=.227).
 
