@@ -2,7 +2,7 @@
 title: "전신질환·약물·항응고·지혈 — anticoagulants"
 authors: navigation
 year: 2026
-date: 2026-11-27
+date: 2026-12-08
 doi: N/A
 source: navigation
 category: drug/anticoagulants
@@ -15,23 +15,24 @@ tags: [navigation, category-index, anticoagulants]
 > [!summary] 한국어 핵심요약
 > - **분야**: 전신질환·약물·항응고·지혈
 > - **범위**: Anticoagulants (warfarin, DOACs: apixaban/rivaroxaban/dabigatran), antiplatelets (aspirin, clopidogrel), perioperative management, hemostasis, DAPT
-> - **수록 논문**: 68편
+> - **수록 논문**: 70편
 
 ## Three-line Summary
 
 **Scope**: Anticoagulants (warfarin, DOACs: apixaban/rivaroxaban/dabigatran), antiplatelets (aspirin, clopidogrel), perioperative management, hemostasis, DAPT
-**Indexed papers**: 68 papers in `wiki/drug/anticoagulants/`.
+**Indexed papers**: 70 papers in `wiki/drug/anticoagulants/`.
 
 ## 세줄요약
 
 **분야**: 전신질환·약물·항응고·지혈
-**수록 논문**: 68편
+**수록 논문**: 70편
 **하위 카테고리**: 없음
 
-## Papers in this Category (68)
+## Papers in this Category (70)
 
 | Paper |
 |---|
+| [[aframian-2007-management-dental-patients-taking-common|Management of dental patients taking common hemostasis-altering medications]] |
 | [[agrawal-2025-efficacy-chitosan-dressing-antiplatelet|Efficacy of chitosan dressing as a local haemostatic agent in the management of dental extractions in patients on antiplatelet therapy]] |
 | [[al-suliman-2025-surgicel-gelfoam-post-extraction-bleeding-anticoagulant|Comparative evaluation of surgicel and gelfoam in controlling post-extraction bleeding in patients on anticoagulant therapy: a clinical study]] |
 | [[alagil-2023-postoperative-bleeding-dental-extraction-antiplatelet|Risk of postoperative bleeding after dental extraction in patients on antiplatelet therapy: systematic review and meta-analysis]] |
@@ -63,6 +64,7 @@ tags: [navigation, category-index, anticoagulants]
 | [[kaya-2025-postoperative-bleeding-pain-doac-extraction|Evaluation of postoperative bleeding and pain following tooth extraction in patients using direct oral anticoagulants: a prospective case-control study with blinded evaluation]] |
 | [[kim-2000-dental-patients-systemic-disease-general-hospital|Review of the Dental Patients with Systemic Disease in General Hospital]] |
 | [[kim-2024-post-extraction-bleeding-direct-oral-anticoagulants|Post-extraction bleeding in patients on direct oral anticoagulants]] |
+| [[kim-2026-dental-complications-antithrombotic-korean-cohort|Dental Complications in Antithrombotic Patients: Evidence From a Nationwide Cohort and a Single-Institution Dataset]] |
 | [[krishnan-2024-bleeding-uninterrupted-single-dual-antiplatelet|Evaluation of Bleeding Time after Dental Extractions during Uninterrupted Single or Dual Antiplatelet Treatment]] |
 | [[kumar-2026-dental-management-hemophilia-sr|Evidence-based dental management strategies for individuals with congenital hemophilia: a systematic review]] |
 | [[kyyak-2023-platelet-rich-fibrin-ensures-hemostasis|Platelet-rich fibrin ensures hemostasis after single-tooth removal under factor Xa inhibitors - a clinical prospective randomized split-mouth study]] |
