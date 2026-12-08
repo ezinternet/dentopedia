@@ -69,7 +69,7 @@ relations:
 
 ## Three-line Summary
 
-Synthesis of 3 sibling SR/MA(NMA) papers from Periodontology 2000 2024 mapping autologous platelet concentrate (APC: PRF/PRP/CGF) evidence across furcation defects (21 RCTs), intrabony defects (55 RCTs), and root coverage (109-RCT NMA).
+Synthesis of 24 papers anchored on 3 sibling SR/MA(NMA) papers from Periodontology 2000 2024 mapping autologous platelet concentrate (APC: PRF/PRP/CGF) evidence across furcation defects (21 RCTs), intrabony defects (55 RCTs), and root coverage (109-RCT NMA).
 
 Consistent finding: adding PRF to a surgical procedure always improves outcomes (furcation OFD+PRF vs OFD: PPD +1.73 mm; intrabony: PPD +1.27 mm, CAL +1.22 mm; root coverage: mean root coverage +6.12%), while PRF vs established regenerative materials is equivalent — making PRF a low-cost autologous substitute, not a superior material.
 
@@ -77,7 +77,7 @@ Root coverage is the one indication where PRF alone (PRP/CGF both NS) shows a un
 
 ## 세줄요약
 
-Periodontology 2000 2024년 자매 SR/MA(NMA) 3편 종합 — 자가혈소판농축물(Autologous Platelet Concentrate, APC: PRF/PRP/CGF)을 치근이개부(21 RCT)·골내결손(55 RCT)·근면피복(NMA, 109 RCT) 3대 치주재생 적응증에 걸쳐 지도화.
+24편 종합 — Periodontology 2000 2024년 자매 SR/MA(NMA) 3편을 축으로 자가혈소판농축물(Autologous Platelet Concentrate, APC: PRF/PRP/CGF)을 치근이개부(21 RCT)·골내결손(55 RCT)·근면피복(NMA, 109 RCT) 3대 치주재생 적응증에 걸쳐 지도화.
 
 공통 패턴: PRF를 술식에 추가하면 항상 유의 개선(치근이개부 PPD +1.73mm·골내결손 PPD +1.27mm·근면피복 +6.12%); 확립된 재료와 head-to-head는 대등 — PRF는 저비용 자가 대체재이지 우월한 재료가 아님.
 
