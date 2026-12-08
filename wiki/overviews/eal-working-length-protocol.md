@@ -14,7 +14,7 @@ source: synthesis
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - 결론: 전자근관장측정기(Electronic Apex Locator, EAL) 프로토콜 6편 종합 — EAL "0"은 근단공(Apical Foramen, AF) 위치이고, 이상적 충전 종지점은 근단협착부(Apical Constriction, AC)이므로 "0"에서 일정 거리를 빼야 AC에 도달한다.
+> - 결론: 전자근관장측정기(Electronic Apex Locator, EAL) 프로토콜 8편 종합 — EAL "0"은 근단공(Apical Foramen, AF) 위치이고, 이상적 충전 종지점은 근단협착부(Apical Constriction, AC)이므로 "0"에서 일정 거리를 빼야 AC에 도달한다.
 > - 해부 기준: AC–AF 거리는 전치 0.847mm, 구치 0.709mm(Mousavi 2018, p=0.035). 따라서 권장 작업장(WL)은 전치 EAL "0" −0.85mm, 구치 −0.70mm.
 > - 기존 −0.5mm 룰은 두 치종 모두 AC에 못 미치는 보수적 안전 마진(funnel 구간 종지) — 특히 전치에서 오차가 큼.
 > - 한국 현황(Ahn 2016 설문, 응답률 90%): EAL 선호 89%, EAL 읽기는 "APEX −0.5mm"가 41%로 1위, EAL과 방사선 충돌 시 EAL 우선 74%. 현장 대세는 여전히 −0.5mm.
@@ -28,7 +28,7 @@ source: synthesis
 
 ## Three-line Summary
 
-Synthesis of 6 papers on electronic apex locator (EAL) working-length protocol: EAL "0" marks the apical foramen (AF — the widest opening) but the ideal obturation endpoint is the apical constriction (AC — the narrowest point near the CDJ), so a fixed distance must be subtracted; AC–AF averages 0.847 mm for anterior and 0.709 mm for posterior teeth (Mousavi 2018, p=0.035), making the widely used −0.5 mm rule an anatomically insufficient under-correction.
+Synthesis of 8 papers on electronic apex locator (EAL) working-length protocol: EAL "0" marks the apical foramen (AF — the widest opening) but the ideal obturation endpoint is the apical constriction (AC — the narrowest point near the CDJ), so a fixed distance must be subtracted; AC–AF averages 0.847 mm for anterior and 0.709 mm for posterior teeth (Mousavi 2018, p=0.035), making the widely used −0.5 mm rule an anatomically insufficient under-correction.
 
 EAL generation (3rd–6th) makes no significant difference in accuracy (Pisano 2024 umbrella review) — upgrade for ergonomics, not precision; RootZX II vs Wirele-X: 81.8% vs 90.9% accuracy (NS, p=0.61; Versiani 2022 micro-CT); Korean practice pattern: 89% prefer EAL, 41% still use "APEX −0.5 mm," 74% prefer EAL over radiograph on conflict (Ahn 2016 survey, n=90%+ response rate); accuracy degrades under 3 conditions: divergent apex (only RootZX II and EPex Pro are unaffected), wide apex ≥0.6 mm (file-size matching essential), NaOCl flooding (measure before or re-measure after).
 
@@ -36,7 +36,7 @@ Clinical protocol: cervical flaring → dry → appropriate K-file → reach "0.
 
 ## 세줄요약
 
-전자근관장측정기(Electronic Apex Locator, EAL) 프로토콜 6편 합성: EAL "0"은 대공(Apical Foramen, AF) 위치; 이상적 충전 종지점은 근단협착부(Apical Constriction, AC)이므로 일정 거리를 빼야 함 — 해부학적으로 전치 −0.85mm·구치 −0.70mm(Mousavi 2018); 흔히 쓰는 −0.5mm 룰은 특히 전치에서 AC에 못 미치는 보수적 안전 마진.
+전자근관장측정기(Electronic Apex Locator, EAL) 프로토콜 8편 합성: EAL "0"은 대공(Apical Foramen, AF) 위치; 이상적 충전 종지점은 근단협착부(Apical Constriction, AC)이므로 일정 거리를 빼야 함 — 해부학적으로 전치 −0.85mm·구치 −0.70mm(Mousavi 2018); 흔히 쓰는 −0.5mm 룰은 특히 전치에서 AC에 못 미치는 보수적 안전 마진.
 
 세대(3~6세대) 간 정확도 차이 없음(Pisano 2024 우산형 리뷰); 한국 현황: EAL 선호 89%·읽기 "APEX −0.5mm" 1위 41%·EAL과 방사선 충돌 시 EAL 우선 74%(Ahn 2016); 정확도 저하 3조건: 발산형 근첨공(Raypex 6·CanalPro 저하, RootZX II·EPex Pro 영향 없음)·광근첨공 ≥0.6mm(파일 크기 매칭 필수)·NaOCl 존재(측정값 단축).
 
