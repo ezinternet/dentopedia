@@ -33,7 +33,7 @@ tags: [workforce, skill-mix, delegation, dental-hygienist, dental-therapist, sco
 
 ## Three-line Summary
 
-Synthesis over 7 papers (econometric DiD Chen 2024, worldwide regulatory survey Bozia 2021, caregiver-acceptance survey Vu 2024, and 4 general-healthcare teamwork/communication reviews cross-applied to dentistry) examining what happens when tasks shift from the dentist to dental hygienists (DH) and dental therapists (DT).
+Synthesis over 8 papers (econometric DiD Chen 2024, worldwide regulatory survey Bozia 2021, caregiver-acceptance survey Vu 2024, Bailey 2025 dentistry patient-safety review, and 4 general-healthcare teamwork/communication reviews cross-applied to dentistry) examining what happens when tasks shift from the dentist to dental hygienists (DH) and dental therapists (DT).
 
 Delegation expands access — most in provider-shortage areas — but DH autonomy is dose-dependent (moderate raises preventive-care visits; highest level reduces treatment utilization), scope is regulated differently across and within jurisdictions (oral-radiography authority varies in 26 countries), and caregiver acceptance of DT procedures is conditional on dentist supervision (p<0.001, Vu 2024).
 
@@ -41,7 +41,7 @@ The access dividend is realized only if the enlarged team communicates: teamwork
 
 ## 세줄요약
 
-7편 종합(이중차분 Chen 2024, 전세계 규제 단면조사 Bozia 2021, 보호자 수용도 Vu 2024, 일반의료 팀워크·소통 4편)으로 본 치과 보조인력(DH·DT) 위임의 3축.
+8편 종합(이중차분 Chen 2024, 전세계 규제 단면조사 Bozia 2021, 보호자 수용도 Vu 2024, 치과 환자안전 리뷰 Bailey 2025, 일반의료 팀워크·소통 4편)으로 본 치과 보조인력(DH·DT) 위임의 3축.
 
 위임은 특히 취약지에서 접근성을 늘리지만 DH 자율성은 용량 의존적(적정=예방 방문↑, 최고=치료 이용↓); 업무범위 규제는 관할권마다 상이(26개국 구강 방사선촬영 허용 78%, 진단 금지 46%)하고, 보호자의 DT 수용은 치과의사 감독 조건부(p<0.001).
 
