@@ -16,7 +16,7 @@ relations:
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - 핵심 명제: ITI 2023 consensus(Hamilton SR+MA) 중심 12편 통합 — 즉시식립+즉시부하(ITI Type 1A) 적응증의 정량화 및 단계 의사결정 알고리즘.
+> - 핵심 명제: ITI 2023 consensus(Hamilton SR+MA) 중심 13편 통합 — 즉시식립+즉시부하(ITI Type 1A) 적응증의 정량화 및 단계 의사결정 알고리즘.
 > - Type 1A 6개 충족 조건: 협측 jump space(facial gap) ≥2mm + 근관 감염 부재 + 두꺼운 생체형(thick biotype) + 협측 골판 두께 (Buccal Bone Thickness, BBT) ≥1mm + 1차 안정성 ≥35 Ncm + ISQ ≥70 + 무외상(atraumatic) 발치.
 > - Hamilton 2023 정량 효과: facial gap ≥2mm는 +3.1pp(p=0.04), 근관 감염 부재는 +2.6pp(p=0.004) — 단 조정 효과만 보고하므로 selection bundle 전체 충족 시에만 "Type 1A가 안전"이라 결론.
 > - 임상 성능: 5년 생존율 ~97.1%, 1년 변연골소실 (Marginal Bone Loss, MBL) −0.32mm, 전치부 분홍심미점수 (Pink Esthetic Score, PES) 평균 7.2/10(Wittneben 2023).
@@ -30,7 +30,7 @@ relations:
 
 ## Three-line Summary
 
-Synthesis of 12 wiki entries centered on the ITI 2023 consensus (Hamilton 2023 SR+MA, n=3,118 screened) into a staged decision algorithm for Type 1A (immediate placement + immediate loading): the quantified selection bundle requires facial gap ≥2 mm (+3.1 PP survival, p=0.04), absence of endodontic infection (+2.6 PP, p=0.004), thick biotype, intact buccal plate BBT ≥1 mm, primary stability ≥35 Ncm / ISQ ≥70, and atraumatic extraction.
+Synthesis of 13 wiki entries centered on the ITI 2023 consensus (Hamilton 2023 SR+MA, n=3,118 screened) into a staged decision algorithm for Type 1A (immediate placement + immediate loading): the quantified selection bundle requires facial gap ≥2 mm (+3.1 PP survival, p=0.04), absence of endodontic infection (+2.6 PP, p=0.004), thick biotype, intact buccal plate BBT ≥1 mm, primary stability ≥35 Ncm / ISQ ≥70, and atraumatic extraction.
 
 When the full bundle is met, Type 1A yields ~97.1% 5-year survival, −0.32 mm 1-year MBL, and PES ~7.2/10 (Wittneben 2023 SR); thin buccal walls (≤1 mm) risk ~7.5 mm vertical bone loss at 8 weeks (Chappuis 2013); buccal shoulder position triples midfacial recession (1.8 vs 0.6 mm; Evans 2008); large defects (≥5 mm) remain feasible with concurrent GBR + deferred provisionalization at 10 years (Meijer 2024 RCT, n=40).
 
@@ -38,14 +38,14 @@ If any criterion is unmet → downgrade to Type 1B (immediate + delayed loading)
 
 ## 세줄요약
 
-ITI 2023 consensus(Hamilton SR+MA) 중심으로 12편 종합 — Type 1A(즉시식립+즉시부하) 적응증 정량화: facial gap ≥2 mm·근관 감염 부재·thick biotype·intact buccal plate(BBT ≥1 mm)·1차 안정성 ≥35 Ncm 충족 시 5년 생존율 ≥97%·midfacial recession 위험 허용 범위.
+ITI 2023 consensus(Hamilton SR+MA) 중심으로 13편 종합 — Type 1A(즉시식립+즉시부하) 적응증 정량화: facial gap ≥2 mm·근관 감염 부재·thick biotype·intact buccal plate(BBT ≥1 mm)·1차 안정성 ≥35 Ncm 충족 시 5년 생존율 ≥97%·midfacial recession 위험 허용 범위.
 
 Hamilton 2023 SR+MA 정량 효과: facial gap ≥2 mm +3.1 pp(p=0.04), 근관 감염 부재 +2.6 pp(p=0.004); 얇은 협측 골판(≤1 mm)은 8주 수직 골소실 7.5 mm vs 두꺼운 골판 1.1 mm(Chappuis 2013); 협측 결손 ≥5 mm도 GBR 동반 시 가능(Meijer 2024 10년 RCT).
 
 한 조건이라도 빠지면 Type 1B(즉시+지연부하) 또는 Type 2A로 downgrade하는 단계 알고리즘; 데이터는 상악 전치부 단일치 위주이며 구치부 및 ≥10년 장기 근거는 아직 얇다.
 
 ## Scope
-이 종합 페이지는 즉시식립 + 즉시부하 (ITI Type 1A) 적응증을 결정하기 위한 wiki 페이지 12편을 묶는다. 이 12편은 (1) ITI consensus·정량 SR+MA 4편, (2) 장기 prospective/RCT 3편, (3) esthetic risk 페이지 5편으로 구성된다.
+이 종합 페이지는 즉시식립 + 즉시부하 (ITI Type 1A) 적응증을 결정하기 위한 wiki 페이지 13편을 묶는다. 이 13편은 (1) ITI consensus·정량 SR+MA 4편, (2) 장기 prospective/RCT 3편, (3) esthetic risk 페이지 5편, (4) 동물 기전 연구 1편(Parvini 2023 minipig)으로 구성된다.
 
 | Stem | Type | Anchor 역할 |
 |---|---|---|
