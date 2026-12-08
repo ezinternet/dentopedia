@@ -16,7 +16,7 @@ tags: [VPT, vital-pulp-therapy, direct-pulp-capping, pulpotomy, MTA, Biodentine,
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - 생활치수요법(Vital Pulp Therapy, VPT) 11편 종합(3 SR+MA/NMA, 2 RCT, 1 consensus, 1 prospective, 1 in-vitro, 1 narrative-review, 1 clinical-lecture).
+> - 생활치수요법(Vital Pulp Therapy, VPT) 13편 종합(6 SR+MA/NMA, 2 RCT, 1 consensus, 1 prospective, 1 in-vitro, 2 narrative-review incl. 1 clinical lecture).
 > - 가장 중요한 임상 takeaway: 진단이 술식보다 결과를 좌우한다 — 가역성 치수염 진단이 핵심 게이트, 올바르게 선별된 증례 안에서만 재료·술식이 결과를 최적화.
 > - 재료 위계: Biodentine·MTA가 1차 재료; 직접치수복조(DPC)서 수산화칼슘 Ca(OH)₂ 대비 교차비 OR 4.41(Biodentine)·3.02(MTA)(Hatipoglu 2025), SUCRA 순위 Biodentine > MTA > TheraCal > Ca(OH)₂.
 > - Ca(OH)₂는 어떤 VPT 술식에서도 1차 재료로 비권장 — MTA 대비 2.3–2.5배 실패율(Komora 2024); Biodentine·Totalfill은 MTA와 동등.
@@ -30,7 +30,7 @@ tags: [VPT, vital-pulp-therapy, direct-pulp-capping, pulpotomy, MTA, Biodentine,
 
 ## Three-line Summary
 
-Synthesis of 11 VPT papers (3 SR+MA/NMA, 2 RCT, 1 consensus, 1 prospective, 1 in-vitro, 1 narrative-review, 1 clinical-lecture): Biodentine and MTA are first-line materials (OR 4.41 and 3.02 vs Ca(OH)₂ for DPC; SUCRA: Biodentine > MTA > TheraCal > Ca(OH)₂); Ca(OH)₂ is not recommended as first-line for any VPT modality (2.3–2.5× failure rate vs MTA; Komora 2024).
+Synthesis of 13 VPT papers (6 SR+MA/NMA, 2 RCT, 1 consensus, 1 prospective, 1 in-vitro, 2 narrative-review incl. 1 clinical lecture): Biodentine and MTA are first-line materials (OR 4.41 and 3.02 vs Ca(OH)₂ for DPC; SUCRA: Biodentine > MTA > TheraCal > Ca(OH)₂); Ca(OH)₂ is not recommended as first-line for any VPT modality (2.3–2.5× failure rate vs MTA; Komora 2024).
 
 Overall VPT success exceeds 93% in a Bayesian NMA with CINeMA grading (Elmsmari 2026, 35 RCTs), with MTA vs Ca(OH)₂ HIGH certainty advantage; within correctly selected reversible-pulpitis cases, material differences diminish — a 3-way RCT (Hu 2026, n=120) found iRoot BP Plus, MTA, and Ca(OH)₂ not significantly different (p=0.6), with proximal lesion the strongest failure predictor (OR 18.18).
 
@@ -38,7 +38,7 @@ Diagnosis of reversible vs irreversible pulpitis is the critical gate: cold/EPT 
 
 ## 세줄요약
 
-11편 종합(3 SR+MA/NMA, 2 RCT, 1 consensus, 1 전향, 1 in-vitro, 1 서술, 1 강의): Biodentine·MTA 1차 재료(DPC에서 Ca(OH)₂ 대비 OR 4.41·3.02; SUCRA: Biodentine > MTA > TheraCal > Ca(OH)₂); Ca(OH)₂는 어떤 VPT 술식에서도 1차 재료 비권장(MTA 대비 2.3–2.5배 실패율; Komora 2024).
+13편 종합(6 SR+MA/NMA, 2 RCT, 1 consensus, 1 전향, 1 in-vitro, 2 서술[강의 1 포함]): Biodentine·MTA 1차 재료(DPC에서 Ca(OH)₂ 대비 OR 4.41·3.02; SUCRA: Biodentine > MTA > TheraCal > Ca(OH)₂); Ca(OH)₂는 어떤 VPT 술식에서도 1차 재료 비권장(MTA 대비 2.3–2.5배 실패율; Komora 2024).
 
 전체 VPT 성공률 >93%(Elmsmari 2026 Bayesian NMA, 35 RCT; MTA vs Ca(OH)₂ HIGH certainty 우월); 단 올바르게 선별된 가역성 치수염 증례에서는 재료 차이 소멸(Hu 2026 3-way RCT n=120, p=0.6), 근심면 우식이 최강 실패 예측인자(OR 18.18) — 재료 선택보다 증례 선택이 결과를 좌우.
 
