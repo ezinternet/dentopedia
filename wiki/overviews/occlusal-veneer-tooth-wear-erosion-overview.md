@@ -16,7 +16,7 @@ tags: [occlusal-veneer, table-top, tooth-wear, dental-erosion, minimally-invasiv
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - 핵심: 초박형 교합면 비니어(Occlusal/Table-top Veneer)로 마모·침식된 구치를 수복하는 7편 종합 — in-vitro 4·SR 1·RCT 1·후향 case series 1. 기존 전치부 라미네이트 overview 2개가 안 다룬 빈 칸.
+> - 핵심: 초박형 교합면 비니어(Occlusal/Table-top Veneer)로 마모·침식된 구치를 수복하는 9편 종합 — in-vitro 4·SR+MA 1·SR 1·RCT 1·후향 case series 1·FDI 정책성명 1. 기존 전치부 라미네이트 overview 2개가 안 다룬 빈 칸.
 > - 적응증: 중증 치아마모·침식(Tooth Wear Evaluation System, TWES 2~4), 흔히 교합고경(Vertical Dimension of Occlusion, VDO) 상실 동반 → semi-additive DSD/Kois로 VDO 회복(schlichting·ferrando-cascales).
 > - 기계적 타당성: 초박형 세라믹이 생리적 구치 교합력을 상회 — 임상 기준 **저작 400~800N·이악물기 ~800N**(essam), **최대교합력 424~630N**(maldonado). al-akhali는 0.5/0.8mm 세라믹이 **120만 회·98N 저작 후 100% 생존**.
 > - 재료 순위 (파절저항 정적): 세라믹(리튬디실리케이트 LD/e.max, ZLS) **>** 폴리머(PICN, PMMA) — al-akhali LD>PICN·PMMA(P≤0.015). 단 **생존율로는 세라믹≈복합레진**(임상적 유의차 없음).
@@ -33,7 +33,7 @@ tags: [occlusal-veneer, table-top, tooth-wear, dental-erosion, minimally-invasiv
 
 ## Three-line Summary
 
-Synthesis of 7 papers (4 in-vitro, 1 SR, 1 RCT, 1 retrospective case series) on ultrathin occlusal (table-top) veneers for posterior tooth wear/erosion rehabilitation: ultrathin ceramic (0.5–0.8 mm) is mechanically viable well beyond physiologic posterior forces (al-Akhali 2017: 100% survival after 1.2 million cycles at 98 N across all CAD/CAM materials), and material type (ceramic vs CAD/CAM composite) has no significant effect on clinical survival — 3-year ceramic 100% vs composite 84.7% (NS, p=.124, Schlichting 2022 RCT) and 5-year ceramic 93.1% vs composite 86.3% (NS, p=0.107, Ferrando-Cascales 2023).
+Synthesis of 9 papers (4 in-vitro, 1 SR+MA, 1 SR, 1 RCT, 1 retrospective case series, 1 FDI policy statement) on ultrathin occlusal (table-top) veneers for posterior tooth wear/erosion rehabilitation: ultrathin ceramic (0.5–0.8 mm) is mechanically viable well beyond physiologic posterior forces (al-Akhali 2017: 100% survival after 1.2 million cycles at 98 N across all CAD/CAM materials), and material type (ceramic vs CAD/CAM composite) has no significant effect on clinical survival — 3-year ceramic 100% vs composite 84.7% (NS, p=.124, Schlichting 2022 RCT) and 5-year ceramic 93.1% vs composite 86.3% (NS, p=0.107, Ferrando-Cascales 2023).
 
 The minimum-thickness threshold is an unresolved field controversy — 0.7/1.0 mm yielded 100% survival vs 12.5% for thin 0.3/0.6 mm enamel-only preparations (Sasse 2015); yet Essam 2023 validated 0.5 mm with fracture loads of 962–1277 N (vs physiologic 400–800 N); the safe range is 0.5–1.0 mm depending on substrate (dentin/composite bonding compensates for thin ceramic), material, and parafunction; surface conditioning ranks Monobond etch & prime ≥ HF ≫ APF (APF causes debonding at 0.5 mm and is contraindicated in parafunction, Essam 2023).
 
@@ -41,7 +41,7 @@ The additive philosophy's decisive practical advantage is that failures are pred
 
 ## 세줄요약
 
-교합면 비니어(Occlusal/Table-top Veneer) 7편 종합(in-vitro 4·SR 1·RCT 1·후향 case series 1): 초박형 세라믹(0.5–0.8 mm)은 생리적 구치 교합력(400–800 N)을 훨씬 상회하고(al-Akhali 2017: 120만 회·98N 저작 100% 생존), 재료 종류(세라믹 vs CAD/CAM 복합레진)는 임상 생존율에 무의미(세라믹 93–100% vs 복합레진 84–87%, 모두 NS).
+교합면 비니어(Occlusal/Table-top Veneer) 9편 종합(in-vitro 4·SR+MA 1·SR 1·RCT 1·후향 case series 1·FDI 정책성명 1): 초박형 세라믹(0.5–0.8 mm)은 생리적 구치 교합력(400–800 N)을 훨씬 상회하고(al-Akhali 2017: 120만 회·98N 저작 100% 생존), 재료 종류(세라믹 vs CAD/CAM 복합레진)는 임상 생존율에 무의미(세라믹 93–100% vs 복합레진 84–87%, 모두 NS).
 
 최소두께 논쟁은 미해결: 0.7/1.0 mm만 안전하다(Sasse 2015, 0.3 mm enamel-only 12.5% 생존)는 주장 vs 0.5 mm도 충분하다(Essam 2023, 파절하중 962–1277 N)는 주장이 충돌 — 기질(상아질/복합레진 접착이 법랑질보다 우수)·재료·이악물기에 따라 0.5–1.0 mm 범위; 표면처리 서열: 모노본드 Etch&Prime ≥ HF ≫ APF(APF는 0.5mm+이악물기 환자에 금기, Essam 2023).
 
