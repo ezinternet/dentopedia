@@ -32,7 +32,7 @@ tags: [veneer, laminate-veneer, preparation-design, minimally-invasive, mock-up,
 
 ## Three-line Summary
 
-Synthesis of 6 papers establishing the mock-up/APT-guided "preparation by design" paradigm: rather than preparing on the existing tooth, the clinician first designs the final restorative contour, then reduces through a patient-approved provisional, referencing the depth to the planned ceramic position; reduction depth is quantified region-by-region as P = LT − EV (ceramic thickness minus added volume), which collapses to 0 when additive wax-up volume equals or exceeds ceramic thickness.
+Synthesis of 8 papers establishing the mock-up/APT-guided "preparation by design" paradigm: rather than preparing on the existing tooth, the clinician first designs the final restorative contour, then reduces through a patient-approved provisional, referencing the depth to the planned ceramic position; reduction depth is quantified region-by-region as P = LT − EV (ceramic thickness minus added volume), which collapses to 0 when additive wax-up volume equals or exceeds ceramic thickness.
 
 This paradigm evolved from Gürel (2007) analog APT through Coachman (2014) color-math to Cattoni (2016) fully digital 3D-DSP (2D facial photo + intraoral STL → CAD-CAM PMMA mock-up as prep guide; 108 PLVs, 2-yr follow-up, marginal complications minimal); survival data (Ali 2023 SR, Reis 2025 12-yr case, Chandode 2026, Albanesi 2016) confirm minimal/no-prep equals or exceeds conventional preparation.
 
@@ -40,7 +40,7 @@ The single non-negotiable constraint across all designs is enamel-confined margi
 
 ## 세줄요약
 
-6편 종합(전향 임상 1·SR 1·SR+MA 1·내러티브 1·증례 2): 최소침습 비니어 삭제는 목업/APT를 통과해 최종 보철 형태 기준으로 시행하며 삭제량은 기질-목표색 차이로 정량화(P = LT − EV); 추가부피 ≥ 도재두께이면 P = 0(진정한 무삭제).
+8편 종합(전향 임상 1·SR 1·SR+MA 1·내러티브 3·증례 2): 최소침습 비니어 삭제는 목업/APT를 통과해 최종 보철 형태 기준으로 시행하며 삭제량은 기질-목표색 차이로 정량화(P = LT − EV); 추가부피 ≥ 도재두께이면 P = 0(진정한 무삭제).
 
 패러다임 진화: 아날로그 APT(Gürel 2007) → 색 수식(Coachman 2014) → 디지털 CAD-CAM 목업(Cattoni 2016, 108 PLV 2년); 생존 근거(Ali SR·Reis 12년·Chandode·Albanesi)는 법랑질 한정 변연을 지키는 한 최소/무삭제가 통상 삭제와 동등 이상임을 확인.
 
