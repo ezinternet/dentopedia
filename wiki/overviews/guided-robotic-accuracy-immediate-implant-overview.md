@@ -22,7 +22,7 @@ relations:
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - 즉시 식립(Immediate Implant Placement, IIP)에서의 가이드·로봇 정확도 종합 — 정적 컴퓨터보조수술 (static CAIS, sCAIS), 동적 컴퓨터보조수술 (dynamic CAIS, dCAIS), 로봇 컴퓨터보조수술 (robotic CAIS, rCAIS)을 freehand와 비교한 7편(NMA 2편 + RCT/prospective/retrospective 5편).
+> - 즉시 식립(Immediate Implant Placement, IIP)에서의 가이드·로봇 정확도 종합 — 정적 컴퓨터보조수술 (static CAIS, sCAIS), 동적 컴퓨터보조수술 (dynamic CAIS, dCAIS), 로봇 컴퓨터보조수술 (robotic CAIS, rCAIS)을 freehand와 비교한 10편(NMA 2편 + RCT/prospective/retrospective 5편 + 임상결과 SR+MA 1편[Shirani 2026] + 정확도 SR 1편[Xing 2024] + 후향 코호트 1편[Ku 2022]).
 > - 한 줄 결론: IIP에서 "guided > freehand"는 **근거강함** — 발치와(socket)의 빈 공간이 드릴을 최소저항 경로(구개측 사면→순측 편위)로 밀어 freehand 편차가 특히 커지므로 IIP일수록 guided 이득이 크다.
 > - 프로토콜 순위(Nava 2026 NMA, 18연구·780 IIP): 각도·첨부 기준 rCAIS > dCAIS > 완전가이드 정적(FG-sCAIS) > 반가이드 정적(HG-sCAIS) > freehand.
 > - 절대 수치(freehand 대비 감소, Nava 2026): rCAIS 각도 −3.36°·apex −1.43 mm, dCAIS 각도 −2.66°·apex −1.32 mm — 즉 로봇·동적이 각도를 약 3° 가까이 줄인다.
@@ -47,7 +47,7 @@ The robot's reproducible advantage reduces to angular control only when the opti
 
 ## 세줄요약
 
-즉시식립 전용 NMA 2편 + 로봇/내비 임상시험 5편 종합: IIP에서 모든 guided(partial/full-static, dynamic, robotic CAIS)가 freehand 대비 각도·플랫폼·첨부 편차를 유의하게 줄이며, 발치와 빈 공간이 freehand 드릴을 사면 방향으로 밀기 때문에 IIP에서 guided 이득이 가장 크다.
+즉시식립 전용 NMA 2편 + 로봇/내비 임상시험 5편 + 임상결과 SR+MA 1편·정확도 SR 1편·후향 코호트 1편, 총 10편 종합: IIP에서 모든 guided(partial/full-static, dynamic, robotic CAIS)가 freehand 대비 각도·플랫폼·첨부 편차를 유의하게 줄이며, 발치와 빈 공간이 freehand 드릴을 사면 방향으로 밀기 때문에 IIP에서 guided 이득이 가장 크다.
 
 Nava 2026 NMA(18편, 780 IIP)에서 rCAIS > dCAIS > FG-sCAIS 순위이나, rCAIS vs dCAIS의 플랫폼·첨부 편차는 비유의이고 RCT-only 분석에서는 guided-vs-guided 차이가 불명확해지며 rCAIS arm은 누락된다(CINeMA LOW); 동일 추적장치로 통제한 RCT에서 로봇의 재현 가능 이점은 각도 안정성에 국한된다(Wei 2025).
 
@@ -75,7 +75,7 @@ Read Shirani's subgroups, though, and the dissociation resolves into agreement w
 | [[digital-workflow/schiavon-2025-computer-assisted-immediate-implant-accuracy-nma]] | SR + NMA (RCT-only) | 7 RCTs / 338 implants / 291 pts | CAIS (dynamic, full-static, partial-static) consistently > freehand on angular/coronal/apical deviation; guided-vs-guided head-to-head limited; no robotic arm. | sr+ma |
 | [[digital-workflow/shirani-2026-computer-assisted-vs-freehand-implant-placement-sr-ma]] | SR+MA (RCT-only, **clinical outcomes not accuracy**) | 12 publications / 9 RCTs / 395 pts / 1,242 implants | **No overall CAIS-vs-freehand difference in MBL or survival** (both >98%). CAIS better in *fresh sockets* (MBL P=.04), patient satisfaction (P=.03), PES (P=.009). Freehand had fewer biologic complications (P=.04) and better MBL than *tissue-supported* CAIS (P=.03). GRADE very low→moderate; 6/9 high RoB. Abstract-only source. | sr+ma |
 | [[immediate-implant/esthetic-soft-tissue/fettouh-2026-safe-angle-guided-iip-anterior-maxilla-deviation]] | prospective single-arm | 26 implants / 26 pts (anterior maxilla) | Safe-Angle plan + plateau-drill 2-guide protocol: angular 4.56 ± 3.14°, platform 0.91 ± 0.61 mm, apex 1.47 ± 0.88 mm; 26/26 within safe angle, 0 angled abutments, PES 11.89. Absolute anchor; no control group. | prospective |
-| [[immediate-implant/xing-2024-accuracy-immediate-implantation-digital-guided]] | (being ingested in parallel) | — | Accuracy of digitally-guided immediate implantation — guided vs freehand deviation in the IIP context (page created in parallel ingest). | — |
+| [[immediate-implant/xing-2024-accuracy-immediate-implantation-digital-guided]] | SR | — | Accuracy of digitally-guided immediate implantation — guided vs freehand deviation in the IIP context (page created in parallel ingest). | — |
 | [[digital-workflow/yu-2025-autonomous-robotic-versus-dynamic-navigation]] | prospective | 135 | rCAIS vs dCAIS (uncontrolled): angular 1.62° vs 3.61°; platform 0.50 vs 1.12 mm; apex 0.58 vs 1.36 mm (all p<0.001) — robot halves all three. | prospective |
 | [[digital-workflow/wei-2025-autonomous-robotic-surgery-dynamic-navigation]] | RCT (same tracker both arms) | 40 | Robot's reproducible benefit is angular only: 1.01° vs 1.78° (p<0.01); coronal & apical deviation NS vs dynamic navigation. | rct |
 | [[digital-workflow/chen-2025-robot-assisted-dynamic-navigation-accuracy]] | retrospective | 57 | Semi-autonomous robot: linear gain (platform 0.91 vs 1.26; apex 1.06 vs 1.51 mm, p<0.001) but angular NS (3.07° vs 3.71°) — operator-in-loop loses angular advantage. | retrospective |
