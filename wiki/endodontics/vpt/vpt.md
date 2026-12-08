@@ -2,7 +2,7 @@
 title: "근관치료·생활치수요법 — vpt"
 authors: navigation
 year: 2026
-date: 2026-12-05
+date: 2026-12-08
 doi: N/A
 source: navigation
 category: endodontics/vpt
@@ -15,20 +15,20 @@ tags: [navigation, category-index, vpt]
 > [!summary] 한국어 핵심요약
 > - **분야**: 근관치료·생활치수요법
 > - **범위**: Vital pulp therapy (VPT) — direct pulp capping, partial/full pulpotomy; MTA/Biodentine agents; success criteria; decision thresholds for mature/immature teeth
-> - **수록 논문**: 30편
+> - **수록 논문**: 32편
 
 ## Three-line Summary
 
 **Scope**: Vital pulp therapy (VPT) — direct pulp capping, partial/full pulpotomy; MTA/Biodentine agents; success criteria; decision thresholds for mature/immature teeth
-**Indexed papers**: 30 papers in `wiki/endodontics/vpt/`.
+**Indexed papers**: 32 papers in `wiki/endodontics/vpt/`.
 
 ## 세줄요약
 
 **분야**: 근관치료·생활치수요법
-**수록 논문**: 30편
+**수록 논문**: 32편
 **하위 카테고리**: 없음
 
-## Papers in this Category (30)
+## Papers in this Category (32)
 
 | Paper |
 |---|
@@ -52,8 +52,10 @@ tags: [navigation, category-index, vpt]
 | [[liu-2025-carnosol-pulpitis-rage-nfkb|Carnosol exerts anti-inflammatory effects in pulpitis by inhibiting the RAGE/NF-κB signalling pathway]] |
 | [[lopes-2021-vital-nonvital-pulp-therapy-primary-dentition-umbrella|Vital and Nonvital Pulp Therapy in Primary Dentition: An Umbrella Review]] |
 | [[mohamed-2026-theracal-lc-pulp-capping-sr-ma|TheraCal LC for Pulp Capping in Permanent Dentition: SR+MA]] |
+| [[moretto-2025-patient-age-vital-pulp-therapy-sr-ma|Association between patient age and vital pulp therapy outcomes: A systematic review and meta-analysis of prognostic studies]] |
 | [[mtalsi-2026-pulpotomy-symptomatic-irreversible-pulpitis-mature-umbrella|Effectiveness of Pulpotomy in the Management of Symptomatic Irreversible Pulpitis in Mature Permanent Teeth: An Umbrella Review]] |
 | [[murray-2000-human-odontoblast-numbers-after-dental-injury|Human odontoblast cell numbers after dental injury]] |
+| [[nassri-2025-full-pulpotomy-human-histology-three-calcium-silicate-cements-rct|Histological evaluation of vital full pulpotomy techniques in permanent mature teeth with symptomatic irreversible pulpitis using three calcium silicate cements: a randomized controlled trial]] |
 | [[nowicka-2015-tomographic-reparative-dentin-pulp-capping|Tomographic Evaluation of Reparative Dentin Formation after Direct Pulp Capping with Ca(OH)₂, MTA, Biodentine, and Dentin Bonding System in Human Teeth]] |
 | [[philip-2026-pulpotomy-irreversible-pulpitis-primary-teeth-call-for-action|Pulpotomy for treating primary teeth with irreversible pulpitis: a call for action]] |
 | [[pusa-2025-clinical-success-vital-pulp-therapy|Clinical success of vital pulp therapy for pulp-exposed permanent teeth: a systematic review and meta-analysis]] |
