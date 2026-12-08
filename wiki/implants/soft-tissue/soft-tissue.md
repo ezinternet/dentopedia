@@ -15,23 +15,24 @@ tags: [navigation, category-index, soft-tissue]
 > [!summary] 한국어 핵심요약
 > - **분야**: 임플란트·연조직
 > - **범위**: Peri-implant soft tissue augmentation — keratinized mucosa (KM) width/thickness, buccal dehiscence (PSTD), soft tissue substitutes (xenogeneic collagen matrix vs autograft FGG/CTG), second-stage surgery, vestibuloplasty
-> - **수록 논문**: 56편
+> - **수록 논문**: 57편
 
 ## Three-line Summary
 
 **Scope**: Peri-implant soft tissue augmentation — keratinized mucosa (KM) width/thickness, buccal dehiscence (PSTD), soft tissue substitutes (xenogeneic collagen matrix vs autograft FGG/CTG), second-stage surgery, vestibuloplasty
-**Indexed papers**: 56 papers in `wiki/implants/soft-tissue/`.
+**Indexed papers**: 57 papers in `wiki/implants/soft-tissue/`.
 
 ## 세줄요약
 
 **분야**: 임플란트·연조직
-**수록 논문**: 56편
+**수록 논문**: 57편
 **하위 카테고리**: 없음
 
-## Papers in this Category (56)
+## Papers in this Category (57)
 
 | Paper |
 |---|
+| [[avila-ortiz-2026-autogenous-graft-vs-substitutes-peri-implant-nma|Autogenous grafts versus substitute scaffolds for soft tissue augmentation in implant therapy: A systematic review]] |
 | [[barwacz-2024-cadcam-abutment-morphology-implant-outcomes|Effect of CAD/CAM Abutment Morphology on the Outcomes of Implant Therapy: A Randomized Controlled Trial]] |
 | [[bassetti-2016-soft-tissue-augmentation-second-stage-sr|Soft tissue augmentation procedures at second-stage surgery: a systematic review]] |
 | [[benli-2026-platform-switching-esthetic-outcomes-sr|Assessing the Esthetic Impact of Platform-Switching Implant Designs: A Systematic Review of Clinical Evidence]] |
