@@ -52,7 +52,7 @@ source_papers:
 
 ## Three-line Summary
 
-Synthesis of 4 clinical (2 prospective cohorts, 2 RCTs) + 12 bench studies, with three class-level additions (84-study obturation meta-analysis, a bioceramic RCT, a fracture-resistance network meta-analysis) on Ceraseal (premixed calcium-silicate bioceramic sealer): at 24–36 months it matches AH Plus epoxy-resin on healing (~91–92%) and survival (~93–98%); Elmsmari 2025 SR+MA (3 RCTs, n=259) found no statistically significant difference at 6/12/18 months (OR 1.12–2.09, all p>0.05), though GRADE evidence is low.
+Synthesis of 19 papers — 4 clinical (2 prospective cohorts, 2 RCTs) + 12 bench studies, plus three class-level additions (84-study obturation meta-analysis, a bioceramic RCT, a fracture-resistance network meta-analysis) on Ceraseal (premixed calcium-silicate bioceramic sealer): at 24–36 months it matches AH Plus epoxy-resin on healing (~91–92%) and survival (~93–98%); Elmsmari 2025 SR+MA (3 RCTs, n=259) found no statistically significant difference at 6/12/18 months (OR 1.12–2.09, all p>0.05), though GRADE evidence is low.
 
 Key advantages over AH Plus: less post-obturation pain (Abada 2025 RCT, p<0.001; class-confirmed by Dahikar 2026 umbrella review of 7 SRs/63 RCTs — SMD −0.15 at 24h, −0.29 at 48h, but gone by 72h with no analgesic/flare-up difference, so the effect is real but small); equal or lower apical extrusion with single-cone (Zamparini 2026 retrospective: carrier-based has significantly more extrusion, 75% vs 48.2%); full retreatability (92.5% removal with WaveOne Gold + XPF; Shim 2025 in vitro, higher than standard AH Plus); biocompatible set state (Kumar 2022: day-7 viability 97.2%); and superior apatite deposition (Maharti 2024).
 
@@ -60,7 +60,7 @@ Clinical takeaway: Ceraseal users need not change protocols, but fresh unset Cer
 
 ## 세줄요약
 
-세라실(Ceraseal, 프리믹스 칼슘실리케이트 생체세라믹 실러) 임상 4편(전향 코호트 2 + RCT 2) + 벤치 12편 종합: 24–36개월 치유 ~91–92%·생존 ~93–98%이 AH Plus gold standard와 동등; Elmsmari 2025 SR+MA(RCT 3편, n=259)에서 6/12/18개월 모두 통계적 유의차 없음(OR 1.12–2.09, p>0.05) — 단 GRADE 근거 낮음.
+세라실(Ceraseal, 프리믹스 칼슘실리케이트 생체세라믹 실러) 19편 종합 — 임상 4편(전향 코호트 2 + RCT 2) + 벤치 12편 + 계열 수준 추가 3편: 24–36개월 치유 ~91–92%·생존 ~93–98%이 AH Plus gold standard와 동등; Elmsmari 2025 SR+MA(RCT 3편, n=259)에서 6/12/18개월 모두 통계적 유의차 없음(OR 1.12–2.09, p>0.05) — 단 GRADE 근거 낮음.
 
 AH Plus 대비 이점: 술후통증 ↓(Abada 2025 RCT, p<0.001; Dahikar 2026 umbrella review로 class-level 확증 — 24h SMD −0.15·48h −0.29이나 72h엔 무차이·진통제/급성발작도 무차이라 효과는 실재하나 소폭); 단일콘에서 압출 ↓(Zamparini 2026: carrier-based는 유의하게 더 많음, 75% vs 48.2%); 재근관치료 제거성 우수(92.5%; Shim 2025 in vitro); 경화 후 생체적합·생체활성(아파타이트 침착 > AH Plus Bioceramic; Maharti 2024).
 
