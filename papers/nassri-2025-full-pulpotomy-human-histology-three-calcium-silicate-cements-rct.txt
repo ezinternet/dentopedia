@@ -1,0 +1,190 @@
+TITLE: Histological evaluation of vital full pulpotomy techniques in permanent mature teeth with symptomatic irreversible pulpitis using three calcium silicate cements: a randomized controlled trial
+AUTHORS: Nassri Sarah, Mardini Abdulghani, Aljabban Osama, Alsayed Tolibah Yasser
+JOURNAL: BMC Oral Health
+ID[pmcid]: PMC12781485
+ID[pmcid-ver]: PMC12781485.1
+ID[pmcaid]: 12781485
+ID[pmcaiid]: 12781485
+ID[pmid]: 41345947
+ID[doi]: 10.1186/s12903-025-07443-8
+ID[publisher-id]: 7443
+
+## ABSTRACT
+AimThis study aimed to evaluate the histological response of mandibular mature premolars with symptomatic irreversible pulpitis (SIP) following cervical pulpotomy using three bioactive materials: Mineral Trioxide Aggregate (MTA), Biodentine, and TotalFill BC RRM.
+Materials and methods40 young, healthy patients with 60 mandibular mature premolars with deep carious lesions, diagnosed with SIP and scheduled for orthodontic extraction, were included. Premolars were randomly assigned to three groups based on the bioactive material used during pulpotomy (MTA, Biodentine, or TotalFill BC RRM). Each group was divided into two subgroups according to the follow-up period: the first subgroup was extracted after 1 week, and the second after 6 months. Histological evaluations assessed pulpal inflammation, the degree of pulp disorganization, and dentinal-like bridge formation. Kruskal-Wallis and Wilcoxon tests were used to analyse the data. The significance level was set at α = 0.05.
+ResultsNo significant differences were observed among the bioactive materials in histological evaluations at the two time points (p > 0.005). Most samples exhibited an inflammatory response and marked histological disruption during the first week. Over the six-month follow-up period, inflammation and histological disruption decreased progressively compared with the one-week follow-up (p < 0.05). Moreover, a noticeable dentinal-like bridge was observed in most samples after six months, compared with the one-week follow-up (p < 0.001).
+ConclusionThe histological response following cervical pulpotomy with bioactive materials (MTA, Biodentine, and TotalFill BC RRM) in permanent mature teeth with SIP is comparable, indicating their similar effectiveness.
+Trial registrationThe trial protocol was registered retrospectively at the Registry of ISRCTN (Trial ID: ISRCTN16268487) on 17/03/2025.
+
+## Introduction
+
+Pulpal inflammation occurs as a response to various irritants, including chemical, thermal, traumatic, and microbial factors, and may threaten pulp vitality if the irritants and inflammatory disturbances persist [1]. The progression of pulpal inflammation typically transitions from reversible pulpitis, in which the pulp retains the ability to heal upon removal of the irritant, to irreversible pulpitis, characterised by severe, irreparable damage to the pulp, necessitating conventional root canal treatment as the standard therapeutic approach [2]. Severe, spontaneous, or prolonged provoked pain, often associated with advanced carious lesions, is a hallmark of irreversible pulpitis, requiring complete pulp tissue removal in fully developed permanent teeth [2]. However, histological studies reveal that inflammatory changes in symptomatic teeth are frequently confined to the coronal pulp beneath the carious lesion, while the adjacent pulp tissue often exhibits typical histological characteristics [3]. These findings have redefined the understanding of irreversible pulpitis and its management, fostering interest in less-invasive, pulp-preserving strategies, such as vital pulp therapy (VPT). VPT aims to preserve pulpal vitality and support its regenerative potential through minimally invasive interventions, including direct pulp capping, partial pulpotomy, and full pulpotomy [4]. Traditionally, VPT was reserved for immature permanent teeth with pulp exposure due to caries or trauma. However, recent clinical studies suggest that partial or complete pulpotomy may serve as a viable, less invasive alternative to conventional root canal treatment, even in mature permanent teeth with advanced carious lesions and symptoms indicative of irreversible pulpitis [5, 6]. These approaches rely on effective management of inflammation and infection through selective debridement of inflamed tissue [7], enabling healing and recovery akin to other non-infected tissue wounds [3].
+
+Comparative analyses by Aguilar and Linsuwanont [8] have demonstrated no significant differences in the success rates of partial and complete pulpotomy between open-apex and closed-apex teeth, emphasising that removal of inflamed pulp tissue is more critical than the apical status. However, success rates for direct pulp capping were higher in open-apex teeth, attributed to procedural differences rather than pulp healing capacity.
+
+After achieving healthy pulp tissue, effective control of bleeding and thorough disinfection of the pulp wound and cavity walls are critical before placing the sealing material. This process can be achieved by using sterile cotton swabs soaked in a sodium hypochlorite solution (0.5%−5%). While saline solution can be used, it lacks the antimicrobial properties necessary for optimal disinfection [5, 9].
+
+Bleeding control is a crucial factor in the success of VPT. Matsuo et al. [10] suggested that excessive bleeding that is difficult to control is a clear sign of advanced pulp inflammation. If bleeding cannot be controlled within a specific time frame, treatment plans may shift from partial to complete pulpectomy or, in some cases, to conventional root canal therapy. Failure to achieve hemostasis within 5–10 min may indicate that inflammation is spreading toward the apex. However, the relationship between bleeding time and the extent of pulp inflammation remains somewhat speculative and warrants further research [8].
+
+Calcium hydroxide, long considered the gold standard for VPT due to its bioactive properties, has been largely supplanted by calcium silicate-based materials, such as mineral trioxide aggregate (MTA) and newer bioceramics. These materials have shown superior clinical and histological outcomes, including biocompatibility, dentin bridge formation, antibacterial properties, and a reliable biological seal [11, 12].
+
+Clinical and histological studies have further validated the efficacy of VPT in managing irreversible pulpitis. For example, Asgary et al. [12] reported a 90% success rate in mature molars treated with partial pulpotomy, while Eghbal et al. [13] observed histologically normal pulp tissue and dentin bridge formation following MTA pulpotomy in teeth with irreversible pulpitis. Furthermore, Ramani et al. [14] reported a high clinical success rate (89.9%) for MTA as a complete pulp-capping material in permanent teeth with closed apices and irreversible pulpitis. These findings highlight the potential of bioactive materials to revolutionise the management of irreversible pulpitis in mature permanent teeth.
+
+Given the limited reliance on case reports and clinical studies, this study seeks to provide a comprehensive histological evaluation of the reliability and reproducibility of VPT in permanent mature teeth with symptomatic irreversible pulpitis (SIP), using advanced bioactive materials such as MTA, Biodentine, and TotalFill BC RRM, to enhance the understanding the immediate (one week) and subsequent (six months) of pulpal defense mechanisms and healing responses. The first null hypothesis posits that there are no differences in histological evaluations between the bioactive materials across the two-time intervals. At the same time, the second null hypothesis asserts that similar results will be found across the two-time intervals within each group.
+
+## Materials and methods
+
+### Study design, settings, and ethical approval
+
+The presented randomised double-blinded histological trial has utilised a three-arm parallel superiority design with a 1:1:1 allocation ratio. This study was conducted from January 2021 to August 2025 at the Endodontic Department, Faculty of Dentistry, Hama University, Hama, Syria. This study was conducted in accordance with the ethical guidelines of the Declaration of Helsinki. The research project was ethically approved by Hama University (approval number: UDDS-94–04012021/SRC-226). This study was registered in the ISTRCN database (Trial ID: ISRCTN16268487) on 17/03/2025. This RCT has been written according to CONSORT 2010 guidelines [15]. Informed consent to participate was obtained from all of the participants and from their parents or legal guardians in the case of minors.
+
+### Sample size calculation
+
+The sample size was calculated using G* Power 3.1.9.4 (Heinrich-Heine-Universität, Düsseldorf, Germany). It was estimated based on a previous study [16], which described the reactions of pulpal tissue in primary teeth following the application of two pulpotomy materials. A minimum total sample size of 60 teeth (20 in each group; 10 were extracted after one week and 10 were extracted after six months) was found to be sufficient for a significance level of 0.05, power of 85%, and 0.45 as effect size f.
+
+### Recruitment and eligibility criteria
+
+During the study period, 300 patients aged 15–20 years, both genders, at the Orthodontics Department were identified as requiring the extraction of mandibular premolars as part of their orthodontic treatment plans. The principal investigator specifically screened for patients with at least one mandibular premolar exhibiting an intense carious lesion without a dentinal bridge between the carious lesion and the pulp, accompanied by symptoms indicative of SIP, such as spontaneous, continuous, prolonged, diffuse, and provoked pain. Eligible teeth had to be restorable without the need for crowns or post-retained restorations. Preoperative periapical radiographs were taken to evaluate pulp chamber anatomy, ensuring that the chambers were of relatively normal size and free from degenerative features such as pulp stones, diffuse calcifications, or severe narrowing. Additionally, the premolars had to be free from periapical radiolucencies and pathological conditions.
+
+From the initial pool, 100 single-rooted mandibular premolars in 80 patients met these criteria. However, 40 patients were excluded due to systemic conditions compromising immune status or clotting ability, hypersensitivity to lidocaine, periodontal disease, open-apex premolars, root canal system with internal or external resorption, premolars with negative cold sensibility test, premolars with previous coronal restorations, uncontrolled bleeding lasting more than 10 min after pulpotomy, insufficient bleeding (scant, dark-red bleeding) observed after pulp exposure or during the procedure, or abnormal pulp tissue appearance under a light microscope (Olympus CX21, New York Microscope Company, New York, USA) with X40 magnification.
+
+Therefore, 60 premolars from 40 patients were included in the current study. All included patients who agreed to participate in this study signed an informed consent form after being informed of all trial details and its therapeutic aspects.
+
+### Randomisation
+
+Premolars were randomly allocated to one of three treatment groups—MTA, Biodentine, or TotalFill BC RRM —using a simple randomisation method with a 1:1:1 allocation ratio. Each primary group was further subdivided by the timing of extraction: 1 week or 6 months post-treatment. A random sequence was generated using the website www.random.org, accessed on January 10, 2021. This resulted in six study groups: Group 1 (MTA pulpotomy, extracted after one week, n = 10); Group 2 (MTA pulpotomy, extracted after six months, n = 10); Group 3 (Biodentine pulpotomy, extracted after one week, n = 10); Group 4 (Biodentine pulpotomy, extracted after six months, n = 10); Group 5 (TotalFill BC RRM pulpotomy, extracted after one week, n = 10); and Group 6 (TotalFill BC RRM pulpotomy, extracted after six months, n = 10).
+
+The randomisation process was conducted by an independent researcher (Y.A.T.) who was not involved in any part of the clinical procedures or histological assessment. Although simple randomisation was used, we acknowledge that the lack of stratification may introduce a risk of group imbalance, particularly given the relatively small sample size. Allocation concealment was implemented by using sequentially numbered, opaque, sealed envelopes that were opened only at the time of intervention.
+
+### Blinding
+
+The present study was conducted as a double-blinded trial. Although the treating clinician could not be blinded to the pulpotomy material used during the intervention, the patients remained blinded. Moreover, treatment outcomes were assessed by two calibrated researchers (PhD candidates), who were thoroughly trained in the evaluation criteria and blinded to the type of pulpotomy material applied.
+
+To maintain assessor blinding during histological evaluation, the radiopacity of the pulpotomy materials was digitally masked using Adobe Photoshop CC 2021. The masking was applied in a standardised geometric manner to the corresponding regions in each image to prevent evaluators from identifying the material type based on radiographic density. This step was taken to minimise bias and ensure that outcome assessors remained fully blinded to the material used in each case.
+
+### Clinical procedures
+
+Patients were assured that their medical care would not be affected should they choose not to participate. The documentation explicitly stated that the treated premolars would be extracted after the agreed-upon observation period, in compliance with ethical standards.
+
+Patients rinsed with a 2% chlorhexidine mouthwash prior to local anaesthesia administration using one carpule “1.8 mL of 2% lidocaine with epinephrine (1:100,000) (Huons Lidocaine HCL, Seoul, Korea), delivered via mandibular block anaesthesia and another carpule “1.8 mL of 2% lidocaine with epinephrine (1:100,000) in buccal infiltration to achieve sufficient anaesthesia [17]. Rubber dam isolation (Sanctuary, Perak, Malaysia) was applied, and the premolar surface was disinfected with a 5.25% sodium hypochlorite-soaked gauze for 5 minutes to ensure complete decontamination of the external dental surfaces and to minimize the risk of bacterial contamination during the operative procedure. Initial cavity preparation was performed using a high-speed handpiece with sterile diamond burs, followed by caries excavation with slow-speed rotary instruments under copious water irrigation to remove dentin debris from the cavity walls without disturbing the pulpal floor and to minimize thermal injury and dehydration of the dentin and the underlying pulp tissue [18].
+
+Cavity refinement was completed by finishing enamel margins and slowly removing carious dentin from the pulpal floor to prevent pushing necrotic debris into the pulp exposure site. Complete caries excavation was verified both visually and tactually. The cavity floor and walls were inspected under magnification and proper illumination to ensure the absence of soft, discolored, or demineralized dentin. From the pulp exposure point, Sterile Endo-Z burs (Dentsply Maillefer, Tulsa, Oklahoma, USA) were used to remove the roof of the pulp chamber, followed by sterile round carbide bur mounted on a slow-speed handpiece under copious water cooling to amputate the coronal pulp up to the canal orifice. The conservative access cavity was irrigated with saline to verify fresh bleeding from exposed pulp tissue and cessation within 10 min, achieved by continuous saline irrigation and the application of a 2.5% sodium hypochlorite (Merck, Darmstadt, Germany) soaked cotton pellet to avoid potential cytotoxic effects on the vital pulp tissue, as higher concentrations may cause irreversible damage to the remaining healthy pulp cells and interfere with subsequent healing and mineralization [19, 20]. If haemostasis was not achieved or if the exposed pulp tissue failed to bleed, the tooth was excluded from the study and extracted directly to complete the orthodontic treatment.
+
+Following haemostasis, the amputation site was covered with one of the study materials: MTA (White ProRoot MTA, Dentsply, Tulsa, OK, USA), Biodentine (Septodont, St Maur-des-Fossés, France), and TotalFill BC RRM (FKG Dentaire, Le Crêt-du-Locle, Switzerland). According to the randomisation process, follow the manufacturer’s instructions, ensuring uniform coverage (3 mm thick) without excessive pressure. A thin layer of glass ionomer cement (Medifil; Promedica Dental Material GmbH, Neumunster, Germany) was applied to prevent interference with the material setting, followed by composite resin restoration (Tetric N Ceram; Ivoclar Vivadent, Schaan, Liechtenstein) in the same session [20].
+
+### Histological sample Preparation
+
+In all groups and subgroups, whether after extraction at one week or six months, the extracted teeth were fixed in 10% formalin. Demineralisation was achieved by immersion in a solution of 15% nitric acid and 10% formalin, monitored regularly until adequate softening was confirmed. Longitudinal sections were obtained through the pulp chamber, rinsed with running water, dehydrated in graded ethanol concentrations, cleared in ascending concentrations of xylene, and embedded in paraffin. Serial longitudinal Sect. (6 μm thick) were then prepared in the mesiodistal plane using a rotary microtome. For each premolar, four representative sections were selected from the central third of the tooth, ensuring that the pulp exposure site and underlying tissue were included. The selection was based on anatomical landmarks to ensure consistency across specimens and minimise sampling bias. All sections were mounted on glass slides, deparaffinised, rehydrated, and stained with hematoxylin-eosin (H&E), where the cytoplasm appeared red and nuclei stained purple.
+
+### Histological examination
+
+Prepared slides were examined under a light microscope (Olympus CX2) equipped with a Nikon camera (magnifications: ×10 and ×40).
+
+Two observers, blinded to the study groups, analysed all samples. The observers were well-trained to interpret histological sections.
+
+### Outcomes measurement
+
+Pulp inflammation was assessed based on inflammatory cell presence and graded as [21]:
+
+No inflammationMild inflammation (few inflammatory cells)Moderate inflammation, and Severe inflammation (dense inflammatory infiltrate).
+
+Pulpal tissue disorganisation was evaluated as [22]:
+
+Normal pulp morphologySlight superficial imbalance with a central intact pulpModerate imbalance extending beyond superficial layersSevere imbalance with diffuse degeneration, and Complete pulp necrosis.
+
+Dentinal-like bridge formation was assessed and classified as [23]:
+
+No evidence of formationInitial formationIncomplete or defective bridge, andComplete bridge without defects.
+
+This comprehensive approach ensured precise evaluation of pulpal responses and the quality of dentinal bridge formation.
+
+### Statistical analysis
+
+The statistical analysis of the current research data has been completed using SPSS (Version 13.0). A one-way ANOVA was used to assess age distributions across groups. Chi-Square test was used to determine the patient gender distribution across groups. The normality of the data distribution was evaluated using the Shapiro-Wilk test; the data were found to be non-normal. Based on the results, a Kruskal-Wallis test was conducted to examine differences in the histopathological criteria. Finally, the Wilcoxon test was used to investigate intra-group comparisons of follow-up times (one week and six months post-pulpotomy).
+
+## Results
+
+### Descriptive demographic characteristics of the study sample
+
+Sixty mandibular mature premolars from forty patients (14 males and 26 females) aged between 15 and 20 years (mean = 17.4) were included in the study. No significant differences were observed between the groups regarding the age (p = 0.922) and gender (p = 0.224) of the treated patients, indicating that the allocation of patients to study groups was randomised.
+
+Notably, no pain or radiographic symptoms requiring retreatment were reported for the included teeth, and no participants withdrew from the study.
+
+### Pulp inflammation results
+
+There were no significant differences in pulp inflammation degree among the three pulpotomy materials used during the one-week follow-up period (p = 0.539). Similarly, at the six-month follow-up, no significant differences were observed among the materials (p = 0.529) (Table 1). However, significant differences were observed between the two-time intervals (one week and six months) in all groups, indicating a reduction in pulp inflammation over time in each group (p = 0.008).Table 1Results of histological evaluations:Histological outcomesScoresExtracted premolars after one week*p-valueExtracted premolars after six months*p-valueMTABiodentineTotalFill BC RRMMTABiodentineTotalFill BC RRMPulp inflammation degree10 (0%)0 (0%)0 (0%)0.5662(20%)4 (40%)2 (20%)0.72824 (40%)2 (20%)2 (20%)4 (40%)4 (40%)6 (60%)32 (20%)2 (20%)3 (30%)4 (40%)2 (20%)2 (20%)44 (40%)6 (60%)5 (50%)0 (0%)0 (0%)0 (0%)Pulpal tissue disorganization degree10 (0%)0 (0%)0 (0%)0.7791 (10%)1 (10%)1 (0%)0.59720 (0%)0 (0%)0 (0%)6 (60%)4 (40%)2 (20%)36 (60%)6 (60%)4 (40%)2 (20%)4 (40%)4 (40%)44 (40%)4 (40%)6 (60%)1 (10%)1 (20%)3 (30%)Dentinal-like bridge formation degree110 (100%)8 (80%)10 (100%)0.378000 (0%)0.75620 (0%)2 (20%)0 (0%)668 (80%)30 (0%)0 (0%)0 (0%)442 (20%)40 (0%)0 (0%)0 (0%)0 (0%)0 (0%)0 (0%)* Kruskal-Walis test
+
+### Pulpal tissue disorganisation results
+
+There were no significant differences in the degree of pulp tissue disorganisation among the three pulpotomy materials during the one-week follow-up period (p = 0.779). Similarly, at the six-month follow-up, no significant differences were observed among the materials (p = 0.497) (Table 1). However, significant differences were observed between the two-time intervals (one week and six months) in all groups, indicating a return of the pulp to its natural morphology over time in each group (p = 0.003).
+
+The improvement in pulp inflammation intensity and pulpal tissue disorganization degree indicate that the pulpal tissue had healed among study groups between the two-time intervals.
+
+### Dentinal-Like Bridge formation results
+
+There were no significant differences in the degree of dentinal bridge formation among the three pulpotomy materials at the one-week follow-up (p = 0.378). Similarly, at the six-month follow-up, no significant differences were observed among the materials (p = 0.756) (Table 1). However, significant differences were observed between the two-time intervals (one week and six months) in all groups, indicating that the the formation of the dentin bridge requires a specific period of time to develop and that its presence is difficult to determine after just one week (p < 0.001).
+
+Figures 1 and 2, and 3 present histological sections observed in the current study.Fig. 1Histological sections of premolars in the MTA group (X40 magnification): A one-week post-extraction, grade 4 pulp inflammation and grade 1 dentinal bridge formation were observed, and B six months post-extraction, grade 3 pulp inflammation and grade 4 dentinal bridge formation were observedFig. 2Histological sections of premolars in the Biodentine group (X40 magnification): A one-week post-extraction, grade 3 pulp inflammation and grade 1 dentinal bridge formation were observed, and B six months post-extraction, grade 2 pulp inflammation and grade 3 dentinal bridge formation were observedFig. 3Histological sections of premolars in the TotalFill BC RRM group: A (X10 magnification) one-week post-extraction, grade 2 pulp inflammation, grade 2 pulp disorganization, and grade 1 dentinal bridge formation were observed, and B (X40 magnification) six months post-extraction, grade 1 pulp inflammation and grade 2 dentinal bridge formation were observed
+
+## Discussion
+
+Pulpotomy for teeth diagnosed with SIP remains a topic of great interest and requires further clinical and histological studies to confirm its effectiveness using different materials [18, 24, 25].
+
+The present study has several notable strengths. First, it is among the few controlled histological randomized investigations that directly compare different calcium silicate–based biomaterials (MTA, Biodentine, and TotalFill BC RRM) in complete pulpotomy of mature permanent teeth with symptomatic irreversible pulpitis. The use of extracted human teeth allowed for direct histological evaluation of the pulpal response, which provides a more accurate and objective assessment of healing outcomes compared to clinical or radiographic criteria alone. Moreover, the standardized clinical protocol, including strict aseptic procedures, consistent operator performance, and the use of validated histological scoring systems, enhanced the study’s internal validity and reproducibility.
+
+From an ethical standpoint, the inclusion of patients aged 15–20 years with SIP who were scheduled to have teeth extracted for orthodontic reasons was carefully considered. The therapeutic intent of the pulpotomy procedures was genuine, aimed at temporarily preserving the teeth to maintain function, esthetics, and arch stability before their planned extraction. This approach was not considered overtreatment, but rather a clinically justified interim solution. Informed consent procedures explicitly clarified to patients and their guardians that the treatment was not intended to alter their orthodontic plan, and participation in the study was entirely voluntary. Furthermore, efforts were made to minimise any therapeutic misconception by clearly distinguishing between clinical care and study participation. The study was conducted in accordance with ethical guidelines and was approved by the institutional review board.
+
+This study has dual significance: first, it is one of the few controlled, histological, randomised studies of cervical pulpotomy in premolars with irreversible pulpitis. Second, it evaluates several bioactive materials (MTA, Biodentine, and TotalFill BC RRM) for use in complete pulpotomy procedures.
+
+ProRoot MTA is derived from Portland cement and contains bismuth oxide as a radiopacifier, while Biodentine is a synthetically manufactured calcium silicate cement that uses calcium chloride as a setting accelerator, resulting in a shorter setting time and improved handling. TotalFill BC RRM, on the other hand, is a premixed, ready-to-use, self-curing bioceramic material that eliminates the variability associated with manual mixing. For this reason, these three materials were specifically selected for the present study, as they represent distinct generations and formulations of calcium silicate–based materials with differing handling characteristics and setting mechanisms [26].
+
+In this study, the materials used for pulp capping (MTA, Biodentine, and TotalFill BC RRM) produced similar tissue responses in SIP cases over the study periods (one week and six months), indicating that the first null hypothesis was accepted. This result can be attributed to the bioactive nature of these materials, which are based on calcium phosphate and calcium silicate compounds. These materials exhibit high biocompatibility, promote odontoblastic differentiation, angiogenesis, and a mild inflammatory response, and possess antimicrobial properties, all of which contribute to pulp healing and dentin bridge formation [27].
+
+All cases demonstrated inflammatory responses ranging from moderate to severe in the first week, likely due to the pulp response to the high pH of these materials during initial setting. However, these inflammatory reactions significantly decreased by the six-month follow-up, reflecting the healing process, likely due to the removal of infected tissue during the procedure. The previous result suggests that the second null hypothesis was rejected.
+
+Regarding tissue disruption, significant changes were noted after one week, particularly in the tissue adjacent to the necrotic zones induced by the capping materials. These changes included detachment of odontoblast-like cells, edema, and formation of vacuoles within the pulp, especially in the inflamed group. This finding may be attributed to the high alkalinity of the materials, which caused localised necrosis at the point of direct contact with the pulp tissue. Additionally, mechanical trauma during preparation or material application may also have contributed to the observed tissue disruption. Over time, these disruptions decreased, and pulp healing was observed, with fewer signs of tissue alteration at the six-month interval, showing that the pulp tissue had largely recovered in all study groups.
+
+The differences between the one-week and six-month intervals highlight the progression toward healing. Tissue disruption is a marker of pulp tissue status and its healing potential. Immune cells and pulp progenitor cells (e.g., monocytes, macrophages, stem cells) play an essential role in repairing the damaged tissue by combating causative factors and limiting the spread of injury [28]. The study found significant tissue disruption at the surface of the capping materials, likely due to cellular and molecular changes during the early inflammatory and repair phases. However, the continued presence of tissue disruption in some samples, despite a lack of statistical significance, suggests that incomplete bacterial eradication could prolong inflammation and delay healing [28].
+
+The observed disruption in the odontoblast-like layer may be due to the onset of cell degeneration following bacterial byproduct accumulation. Vacuoles in the pulp, particularly beneath the wound site or the newly formed dentin bridge, may result from pulp contraction in those regions due to insufficient fixation during preparation, leading to artefacts that complicate the identification of adjacent cells.
+
+In alignment with Cox et al. [29], the tissue response to MTA was similar to that observed in this study. They reported superficial pulp necrosis adjacent to MTA, accompanied by an inflammatory response that subsided over time, followed by subsequent pulp healing and dentin bridge formation. Similarly, Abedi et al. [30] observed the formation of a dentin bridge and initial pulp inflammation, which resolved in the following stages of their study. Furthermore, Bergenholtz et al. [31] discussed how dentin debris inadvertently forced into the pulp could contribute to inflammation and tissue damage, while intact dentin remnants could stimulate calcification and act as a scaffold for tissue repair.
+
+Our results also corroborate those of Reyes et al. [32], who observed an initial inflammatory response, followed by pulp recovery and dentin bridge formation after MTA application. Additionally, Minic et al. [33] noted an inflammatory response and elevated levels of interleukin-6 and CD68 following MTA and Biodentine application, which were followed by mineralised tissue formation. These findings support the hypothesis that inflammation is an essential precursor to pulp repair and regeneration [27].
+
+The ability of bioactive materials to induce dentin bridge formation was evaluated in this study, with no significant differences observed between MTA, ERRM, and Biodentine. Over time, a gradual increase in dentin bridge formation was noted, consistent with the expected timeline for mineralised tissue deposition. The high alkalinity of these materials facilitates sterile necrosis of the pulp, which is followed by dentin bridge formation [34]. The presence of calcium oxide in these materials interacts with carbon dioxide from the pulp tissue, promoting the formation of calcified crystals and triggering the production of fibronectin, which is essential for dentin bridge formation [35].
+
+Similarly, the current findings align with those reported by Chueh et al. [36], who employed sterile clinical protocols and successfully treated a permanent second premolar with an immature apex and irreversible pulpitis using MTA pulp capping procedures. The tooth remained asymptomatic for 10 months, and histological examination revealed no signs of inflammation in the dental pulp, with a thin layer of reparative dentin beneath the MTA.
+
+In summary, the present study reinforces the growing body of evidence supporting vital pulp therapy as an effective treatment for inflamed pulps, emphasizing the importance of appropriate material selection, disinfection protocols, and clinical techniques in achieving favorable outcomes. The histological findings align with recent clinical, radiographic, and systematic review evidence that recognize complete pulpotomy in mature permanent teeth as a reliable and conservative alternative to conventional root canal therapy [25, 37]. Overall, the results highlight that the observed inflammatory response is an essential component of the healing process, culminating in dentin bridge formation and progressive pulp recovery, thereby providing strong histological confirmation and clinical support for this treatment approach.
+
+Some limitations should be acknowledged. The short follow-up period of six months restricts the ability to fully assess the long-term stability of pulp healing and dentin bridge maturation. The sample was limited to adolescent patients, which may not reflect the pulpal responses in older individuals, where vascularity and regenerative capacity are reduced. The absence of bacterial stain analysis or molecular profiling of inflammatory mediators limits the understanding of the underlying biological mechanisms driving tissue repair. Finally, the study did not include a negative control group (e.g., untreated inflamed pulp), which could have provided a baseline for comparing healing dynamics. The current study design did not allow for the inclusion of older age groups to investigate the potential impact of age on treatment success.
+
+Future studies should focus on long-term clinical and histological evaluations to determine the stability of pulpal healing and the maturation of dentinal-like bridges beyond six months. Incorporating molecular and immunohistochemical analyses could provide deeper insights into the biological pathways involved in inflammation resolution, angiogenesis, and odontoblastic differentiation following pulpotomy. Expanding the study population to include different age groups and systemic conditions would help clarify how patient-related factors influence treatment outcomes. Additionally, in vivo imaging and micro-CT assessments could be employed to non-invasively monitor tissue regeneration and calcific barrier formation over time. Comparative studies evaluating new-generation bioceramics and hybrid bioactive materials are also recommended to identify the most predictable and clinically efficient options for vital pulp therapy in mature permanent teeth.
+
+## Conclusion
+
+The histological responses of the dental pulp diagnosed and the rate of dentin-like bridge formation following vital pulp therapy (complete coronal pulpotomy) were comparable when MTA, Biodentine, or TotalFill BC RRM were used in mature permanent premolars with symptomatic irreversible pulpitis. Over time, both the intensity of inflammation and the degree of pulpal tissue disorganization showed progressive improvement, reflecting favorable healing dynamics. Moreover, the formation of dentin-like tissue was a gradual process that required sufficient time to become evident histologically.
+
+## Table 1 (row-preserved re-extraction from the same PMC XML; the flattened copy in Results is unreadable. {rs=4} = cell spans 4 rows)
+
+LABEL Table 1
+Histological outcomes | Scores | Extracted premolars after one week |  |  | *p-value | Extracted premolars after six months |  |  | *p-value
+ |  | MTA | Biodentine | TotalFill BC RRM |  | MTA | Biodentine | TotalFill BC RRM | 
+Pulp inflammation degree{rs=4} | 1 | 0 (0%) | 0 (0%) | 0 (0%) | 0.566{rs=4} | 2(20%) | 4 (40%) | 2 (20%) | 0.728{rs=4}
+2 | 4 (40%) | 2 (20%) | 2 (20%) | 4 (40%) | 4 (40%) | 6 (60%)
+3 | 2 (20%) | 2 (20%) | 3 (30%) | 4 (40%) | 2 (20%) | 2 (20%)
+4 | 4 (40%) | 6 (60%) | 5 (50%) | 0 (0%) | 0 (0%) | 0 (0%)
+Pulpal tissue disorganization degree{rs=4} | 1 | 0 (0%) | 0 (0%) | 0 (0%) | 0.779{rs=4} | 1 (10%) | 1 (10%) | 1 (0%) | 0.597{rs=4}
+2 | 0 (0%) | 0 (0%) | 0 (0%) | 6 (60%) | 4 (40%) | 2 (20%)
+3 | 6 (60%) | 6 (60%) | 4 (40%) | 2 (20%) | 4 (40%) | 4 (40%)
+4 | 4 (40%) | 4 (40%) | 6 (60%) | 1 (10%) | 1 (20%) | 3 (30%)
+Dentinal-like bridge formation degree{rs=4} | 1 | 10 (100%) | 8 (80%) | 10 (100%) | 0.378{rs=4} | 0 | 0 | 0 (0%) | 0.756{rs=4}
+2 | 0 (0%) | 2 (20%) | 0 (0%) | 6 | 6 | 8 (80%)
+3 | 0 (0%) | 0 (0%) | 0 (0%) | 4 | 4 | 2 (20%)
+4 | 0 (0%) | 0 (0%) | 0 (0%) | 0 (0%) | 0 (0%) | 0 (0%)
+FOOT * Kruskal-Walis test
+
+## Declarations (from PMC XML)
+Funding: This research received no external funding.
+Competing interests: The authors declare no competing interests.
