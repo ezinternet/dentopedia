@@ -16,7 +16,7 @@ tags: [overview, canal-shaping, glide-path, niti-file, cyclic-fatigue, canal-tra
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - 근관 성형(canal shaping) 14편 종합 — bench(in-vitro/ex-vivo) 9편을 다섯 축으로 묶고, **2026-11-24 축 6으로 임상 파절률 5편**(SR+메타회귀 1·전향 3·후향 1)을 더해 bench→임상 연결을 처음 확보. 치유율·술후 통증 같은 다른 임상 종점은 여전히 0건.
+> - 근관 성형(canal shaping) 15편 종합 — bench(in-vitro/ex-vivo) 9편을 다섯 축으로 묶고, **2026-11-24 축 6으로 임상 파절률 5편**(SR+메타회귀 1·전향 3·후향 1)을 더해 bench→임상 연결을 처음 확보. 치유율·술후 통증 같은 다른 임상 종점은 여전히 0건.
 > - 결론 한 줄: "곡률이 복잡한 근관에서 어떤 file을, 몇 번까지, 어떤 kinematics로 쓸 것인가"로 수렴.
 > - 축1 글라이드패스(glide path) 기하: 수동 SS K-file이 어떤 rotary pathfinder보다 transportation(이송)이 크고(Aflaki 2020, Aminsobhani 2022, p<0.001), rotary 시스템끼리는 동등 → 선택 기준은 비용·가용성. 곡관에서 수동 K-file은 1차 선택에서 배제.
 > - 축2 생물학적 비용: 수동·연속회전·왕복 세 kinematics 모두 근첨공 너머로 세균을 압출(bacterial extrusion)(Pui-Yii 2021) — transportation을 줄여도 압출은 0이 안 됨.
@@ -30,7 +30,7 @@ tags: [overview, canal-shaping, glide-path, niti-file, cyclic-fatigue, canal-tra
 
 ## Three-line Summary
 
-Synthesis of 14 canal-shaping papers (9 in-vitro/ex-vivo bench studies + 5 clinical fracture-incidence studies added 2026-11-24): manual stainless-steel K-files cause significantly greater glide-path transportation than any rotary pathfinder (rotary systems are mutually equivalent — Aflaki 2020, Aminsobhani 2022), yet no kinematics avoids apical bacterial extrusion (Pui-Yii 2021); for main shaping, low-taper TruNatomy best preserves curved canals (transportation, volume removed, time all minimized; Kim 2021), while ProTaper Gold is the comparator floor for both transportation and cyclic fatigue.
+Synthesis of 15 canal-shaping papers (9 in-vitro/ex-vivo bench studies + 5 clinical fracture-incidence studies added 2026-11-24 + 1 narrative review on irrigant chemistry): manual stainless-steel K-files cause significantly greater glide-path transportation than any rotary pathfinder (rotary systems are mutually equivalent — Aflaki 2020, Aminsobhani 2022), yet no kinematics avoids apical bacterial extrusion (Pui-Yii 2021); for main shaping, low-taper TruNatomy best preserves curved canals (transportation, volume removed, time all minimized; Kim 2021), while ProTaper Gold is the comparator floor for both transportation and cyclic fatigue.
 
 Autoclave sterilization does not weaken heat-treated NiTi and may strengthen it (two independent trials: Özyürek 2017, Almohareb 2023 — attributed to R-phase rearrangement), with the sole caveat that ProTaper Gold showed inconsistent autoclave effects across studies (size/taper/cycle differences); curvature complexity (double/S-curve) is the primary cyclic-fatigue stressor, and EdgeEvolve/EdgeTaper Platinum outperform ProTaper Gold ≈ TruNatomy in fatigue resistance.
 
@@ -38,7 +38,7 @@ Clinical fracture data now corroborate the bench stressor: pooled NiTi fracture 
 
 ## 세줄요약
 
-근관 성형(canal shaping) 14편 종합(bench 9 + 2026-11-24 추가 임상 파절률 5): 글라이드패스(glide path) 단계에서 수동 SS K-file이 어떤 rotary pathfinder보다 transportation이 크고, rotary 시스템끼리는 동등(Aflaki 2020, Aminsobhani 2022) — 단 어떤 kinematics도 apical 세균 압출(bacterial extrusion)을 피하지 못함(Pui-Yii 2021).
+근관 성형(canal shaping) 15편 종합(bench 9 + 2026-11-24 추가 임상 파절률 5 + 세척제 서술 리뷰 1): 글라이드패스(glide path) 단계에서 수동 SS K-file이 어떤 rotary pathfinder보다 transportation이 크고, rotary 시스템끼리는 동등(Aflaki 2020, Aminsobhani 2022) — 단 어떤 kinematics도 apical 세균 압출(bacterial extrusion)을 피하지 못함(Pui-Yii 2021).
 
 본 성형 단계에서 low-taper 트루나토미(TruNatomy)가 곡관 보존·시간·삭제량 모두 최소이고 프로테이퍼 골드(ProTaper Gold, PTG)는 transportation·cyclic fatigue 양쪽에서 비교군 하한(Kim 2021); 오토클레이브(autoclave) 멸균은 heat-treated NiTi의 피로를 약화시키지 않고 일부 강화(Özyürek 2017, Almohareb 2023, R-phase 재배열 추정); 곡률 복잡도(double curve·S-shape)가 file 수명의 1차 stressor.
 
