@@ -2,7 +2,7 @@
 title: "Complete Dentures & Implant-Supported Overdentures — Digital Fabrication, Implant Loading, Attachment Systems, and Maintenance Overview"
 category: [overviews]
 type: overview
-date: 2026-06-18
+date: 2026-12-08
 evidence_level: synthesis
 source_wiki:
   - wiki/complete-denture/abou-ayash-2023-implant-supported-fixed-complete-dentures.md
@@ -36,6 +36,7 @@ source_wiki:
   - wiki/complete-denture/thu-2024-digital-complete-denture-clinical-laboratory.md
   - wiki/implants/full-arch/chappuis-chocano-2023-cadcam-bar-implant-overdenture-sr-ma.md
   - wiki/implants/full-arch/koyama-2025-single-vs-two-implant-mandibular-overdenture-sr-ma.md
+  - wiki/implants/short-narrow/pachiou-2026-survival-rate-and-prosthetic-complications.md
 tags: [complete-denture, overdenture, CAD-CAM, digital-denture, attachment-system, denture-adhesive, overdenture-failure, cad-cam-bar, single-implant-overdenture]
 ---
 
@@ -49,6 +50,7 @@ tags: [complete-denture, overdenture, CAD-CAM, digital-denture, attachment-syste
 > - **의치 접착제**: 크림(Cream)·파우더(Powder) 접착제는 유지력(Kapur 지수), 교합력(Bite Force)을 유의하게 향상(중등도 근거); 스트립·쿠션은 유의한 효과 없음(Koay 2024). 전체적으로 접착제는 유지력 SMD 1.34, 교합력 SMD 0.98, 저작 기능 SMD 0.72 향상(Shu 2021).
 > - **유지관리**: 기계적(칫솔)+화학적(알칼리 과산화물) 병용 세정이 단독 방법보다 생물막 제거에 우수(Schmutzler 2021). 마이크로웨이브 소독은 nystatin 국소 항진균 치료와 동등한 의치성 구내염(Denture Stomatitis, DS) 치료 효과(저확실성 근거)(Sousa 2021).
 > - **수직교합고경(OVD) 결정**: 단일 방법은 없으며 사전·사후 발치 다중 기법 병용이 표준(Alhajj 2017, Fayad 2025). 안면·손가락 인체계측(Anthropometric)이 표준 OVD와 높은 상관(엄지 길이 r≈0.63)이지만 이질성(I²=99%)이 매우 높아 보조 수단에 그침(Goyal 2026). OVD 과다(+5mm)는 부정적 심리 지표 상승, 과소(−3mm)는 교합력 감소(Matsuda 2014).
+> - **[2026-12-08 추가] 짧은 임플란트(<8 mm) 피개의치 — Pachiou 2026 (SR+MA, RCT 3 + 전향 코호트 5, 181명·189개, 초록만)**: 1년 생존 97.2% (95% CI 93.1–98.9%, I²=0%, GRADE 중등도) — 표준길이 2-IOD 범위와 비슷. 변연골 변화 (Marginal Bone Level change, MBL) 0.53 mm이나 CI가 0을 포함하고 I² 95.8%. 환자 45.7%가 1회 이상 유지관리(매트릭스/인서트 교체 24.7%, 리라이닝 14.0%), 의치 파절 3.1%. 합병증·환자보고결과는 낮음~매우 낮음 확실성. → **수직골이 부족한 무치악 하악에서 골이식 대신 짧은 임플란트 IOD는 단기적으로 합리적 선택**, 단 1년 근거뿐이고 유지관리 부담을 미리 설명.
 > - **핵심 임상 결정 원칙**: 안정성 선호 → IFCD; 비용·가역성 선호 → IOD(2임플란트 하악/4임플란트 상악); 최소 비용 → 단일 임플란트 하악 IOD + 지연 부하; 어태치먼트 → LOCATOR 최소 합병증, 마그넷 회피; 디지털 의치 → 보더 몰딩 인상 + 시적 의치 단계 유지.
 
 ## Three-line Summary
@@ -371,12 +373,15 @@ Maxillary dentures consistently outlast mandibular due to less severe residual r
 
 | Design | Implant survival | Prosthesis survival | Time frame |
 |---|---|---|---|
+| Short (<8 mm) implants under IOD (arch/number mixed; Pachiou 2026) | 97.2% (95% CI 93.1–98.9%) | Not reported as survival; 45.7% of patients ≥1 maintenance event, overdenture fracture 3.1% | 1 year |
 | Mandibular 1-implant IOD | 91.93% | ~64–72% (base fracture issue) | 5 years |
 | Mandibular 2-implant IOD (bar) | ~97.5–100% | ~87.3% | Per study range |
 | Maxillary 4-implant IOD | 94.5% | 85.0% | ≥5 years |
 | Maxillary 4-implant IFR | **98.5%** | **99.9%** | ≥5 years |
 
 Implant-supported designs far exceed conventional denture longevity benchmarks, particularly for prosthesis survival in fixed designs. The prosthesis survival deficit of IODs is driven primarily by retention loss (attachment wear) rather than catastrophic failure.
+
+**Short implants under overdentures (Pachiou 2026, added 2026-12-08).** [[implants/short-narrow/pachiou-2026-survival-rate-and-prosthetic-complications]] (SR+MA, PROSPERO-registered; 3 RCTs + 5 prospective cohorts, 181 patients, 189 implants <8 mm; abstract-only) is the only held pooled estimate for implant *length* in overdentures. One-year survival was 97.2% (I² = 0%, moderate certainty), within the range of standard-length 2-implant IODs above. Pooled MBL was 0.53 mm but its CI crossed zero (−0.20 to 1.27) with I² = 95.8%, so it is uninformative. The complication profile repeats the pattern of this section: 45.7% of patients needed at least one maintenance visit, mostly matrix/insert replacement (24.7%) and relining (14.0%), while overdenture fracture was rare (3.1%). Certainty for complications and PROMs was low to very low. What the abstract does not give: arch, implant number, attachment type and any follow-up beyond 1 year. The fixed-prosthesis short-implant literature, with its ≥5-year caveats, is in [[overviews/implant-length-selection-why-not-always-short]].
 
 ---
 
@@ -453,6 +458,9 @@ Arch and implant number:
 │   │   └── 5y ISR 91.93%; implant survival = 2-IOD (Koyama 2025) but ~2× prosthetic
 │   │       complications (fracture/remake/housing) → REINFORCE base with metal framework
 │   │       (FEA: −61.8% housing tensile stress); cost ≈ 75% of 2-IOD; needs frequent maintenance
+│   ├── Limited vertical bone → short (<8 mm) implants are an option instead of grafting
+│   │   └── 1y survival 97.2%, but 1-year data only; expect attachment maintenance in ~half
+│   │       of patients (Pachiou 2026, abstract-only)
 │   ├── Standard of care → 2 implants (delayed loading)
 │   │   └── Significant PRO advantage over 1 implant (ES 0.73, p<.001); fewer prosthetic
 │   │       complications than 1-IOD though implant survival equivalent (Koyama 2025)
