@@ -37,7 +37,7 @@ source_wiki:
 
 ## Three-line Summary
 
-Synthesis of five papers (one landmark healthy-volunteer pharmacodynamic RCT, one patient RCT in OA+IHD, one 9-NSAID in-vitro screen, one pyrazolinone in-vitro study, one state-of-the-art aspirin review) establishing that select NSAIDs abolish aspirin's antiplatelet effect by competitively occupying the platelet COX-1 hydrophobic channel and blocking irreversible Ser-529/530 acetylation.
+Synthesis of six papers (one landmark healthy-volunteer pharmacodynamic RCT, one patient RCT in OA+IHD, one 9-NSAID in-vitro screen, one pyrazolinone in-vitro study, one state-of-the-art aspirin review, one celecoxib-safety umbrella SR+MA) establishing that select NSAIDs abolish aspirin's antiplatelet effect by competitively occupying the platelet COX-1 hydrophobic channel and blocking irreversible Ser-529/530 acetylation.
 
 The interaction is order-dependent: aspirin taken first (≥2 h before the NSAID) fully preserves antiplatelet efficacy, whereas NSAID-first blocks it; ibuprofen is the principal offender (48.1% in-vitro reduction; serum TXB2 rising from 1.65 to 19.13 ng/mL in patients), mefenamic acid and pyrazolinones (dipyrone/metamizole) also interfere, while celecoxib, diclofenac, loxoprofen, indomethacin, meloxicam, rofecoxib, and acetaminophen do not.
 
@@ -45,7 +45,7 @@ For aspirin-dependent dental patients (especially secondary prevention, where as
 
 ## 세줄요약
 
-5편(건강인 약력학 RCT 1편, OA+IHD 환자 RCT 1편, 9종 NSAID 인비트로 스크린 1편, 피라졸리논 인비트로 1편, 아스피린 State-of-the-Art 종설 1편) 종합: 특정 NSAID는 혈소판 COX-1 소수성 통로를 경쟁적으로 점유해 아스피린의 비가역적 Ser-529/530 아세틸화를 차단함으로써 항혈소판 효과를 소실시킨다.
+6편(건강인 약력학 RCT 1편, OA+IHD 환자 RCT 1편, 9종 NSAID 인비트로 스크린 1편, 피라졸리논 인비트로 1편, 아스피린 State-of-the-Art 종설 1편, 셀레콕시브 안전성 umbrella SR+MA 1편) 종합: 특정 NSAID는 혈소판 COX-1 소수성 통로를 경쟁적으로 점유해 아스피린의 비가역적 Ser-529/530 아세틸화를 차단함으로써 항혈소판 효과를 소실시킨다.
 
 이 상호작용은 복용 순서 의존적 — 아스피린 먼저(NSAID 2시간 전)면 완전 보존, NSAID 먼저면 차단; 이부프로펜이 최대 방해자(인비트로 48.1% 감소; 환자 혈청 TXB2 1.65 → 19.13 ng/mL), 메페남산·피라졸리논(디피론/메타미졸)도 간섭하나 셀레콕시브·디클로페낙·록소프로펜·인도메타신·멜록시캄·로페콕시브·아세트아미노펜은 무간섭.
 
