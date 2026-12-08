@@ -31,7 +31,7 @@ Case report: hemodynamically unstable patient with enoxaparin-induced abdominal 
 
 ## Key Contributions
 
-- Protamine reversal effective at 21.5 h post-enoxaparin with therapeutic anti-Xa 0.8 IU/mL.
+- Protamine was given at 21.5 h post-enoxaparin (therapeutic anti-Xa 0.8 IU/mL); the abstract reports no post-dose outcome, so efficacy is not established.
 - Renal accumulation prolongs enoxaparin anti-Xa beyond 12 h.
 - Recommends anti-Xa-guided protamine dosing.
 
