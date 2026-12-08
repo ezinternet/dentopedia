@@ -27,7 +27,7 @@ tags: [implants, prosthesis-misfit, passive-fit, abutment-connection, marginal-b
 
 ## Three-line Summary
 
-Synthesis of 8 papers (Katsoulis 2017 SR, Jokstad 2014 retrospective, Couso-Queiruga 2025 retrospective, Kim 2022 retrospective 5-year, Raabe 2026 retrospective 25-year, Gehrke 2019 in-vitro, Wach 2026 retrospective 5-year, Song 2024 retrospective 10-year): implant-prosthesis misfit reliably raises screw-loosening/fracture risk (concern band >134 µm; Katsoulis 2017), yet 150 µm mean misfit survived ~19 years at 96.7% implant survival (Jokstad 2014) and bone-loss correlation was weak (R²=0.04, p=.29) — misfit's primary clinical consequence is mechanical, not biological.
+Synthesis of 10 papers (Katsoulis 2017 SR, Jokstad 2014 retrospective, Couso-Queiruga 2025 retrospective, Kim 2022 retrospective 5-year, Raabe 2026 retrospective 25-year, Gehrke 2019 in-vitro, Wach 2026 retrospective 5-year, Song 2024 retrospective 10-year, plus connection-type SR+MAs Rodrigues 2023 and Yu 2020): implant-prosthesis misfit reliably raises screw-loosening/fracture risk (concern band >134 µm; Katsoulis 2017), yet 150 µm mean misfit survived ~19 years at 96.7% implant survival (Jokstad 2014) and bone-loss correlation was weak (R²=0.04, p=.29) — misfit's primary clinical consequence is mechanical, not biological.
 
 A ≥0.1 mm radiographic gap is the quantifiable bone-loss threshold (+0.08 mm bone loss per 0.1 mm gap, Couso-Queiruga 2025), but gap dimension loses significance in multivariate models once smoking (+0.36 mm) and periodontitis history (+0.16 mm) are entered — the bone-loss pathway is biological (biofilm reservoir) rather than direct biomechanical overload, a conclusion now extended to 25 years (Raabe 2026: prosthesis type, retention, misfit, AND emergence geometry all non-significant for ΔCBL; only incisor location/probing depth/suppuration mattered).
 
@@ -35,7 +35,7 @@ Abutment-connection type independently affects early MBL (external hex 1.23 vs i
 
 ## 세줄요약
 
-8편 종합(SR 1, 장기·정량 코호트 6, in-vitro 1): 부적합은 나사 합병증을 확실히 유발(우려 밴드 >134 µm; Katsoulis 2017)하지만, 150 µm 평균 부적합은 약 19년 96.7% 생존(Jokstad 2014)하고 변연골소실(MBL) 상관은 약함(R²=0.04) — 부적합의 1차 임상 결과는 역학적(나사)이지, 생물학적이 아님.
+10편 종합(SR 1, 연결부 SR+MA 2, 장기·정량 코호트 6, in-vitro 1): 부적합은 나사 합병증을 확실히 유발(우려 밴드 >134 µm; Katsoulis 2017)하지만, 150 µm 평균 부적합은 약 19년 96.7% 생존(Jokstad 2014)하고 변연골소실(MBL) 상관은 약함(R²=0.04) — 부적합의 1차 임상 결과는 역학적(나사)이지, 생물학적이 아님.
 
 방사선 갭 ≥0.1 mm가 정량 MBL 임계값(0.1mm당 +0.08mm, Couso-Queiruga 2025)이지만 다변량 모델에서 갭은 유의성을 잃고 흡연(+0.36mm)·치주염 이력(+0.16mm)이 더 강한 독립 예측인자 — 이 결론은 Raabe 2026(25년, 보철유형·유지방식·부적합·발출부 형태 전부 비유의)으로 25년까지 확장 확인됨.
 
