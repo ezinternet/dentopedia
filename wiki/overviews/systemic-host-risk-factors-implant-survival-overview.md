@@ -35,7 +35,7 @@ relations:
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - 이 페이지는 "어떤 전신질환·숙주인자가 임플란트 생존을 실제로 낮추는가"를 8편(umbrella review 6 + 전향 코호트 1 + 방법론 risk-of-bias 1)으로 종합해 **위험 계층화(risk stratification)** 로 정리한 cross-cutting 허브다.
+> - 이 페이지는 "어떤 전신질환·숙주인자가 임플란트 생존을 실제로 낮추는가"를 10편(umbrella review 6 + 전향 코호트 2 + 후향 코호트 1 + 방법론 risk-of-bias 1)으로 종합해 **위험 계층화(risk stratification)** 로 정리한 cross-cutting 허브다.
 > - **가장 확고한 위험인자 = 흡연**: 17개 SR 중 15개가 유의한 흡연↔실패/변연골소실(MBL) 연관 보고, 메타분석 RR/OR 대략 **1.9–2.9배** (Banerjee 2024 umbrella). 용량반응: ≥10개비/일에서 유의(p=0.001).
 > - **두 번째로 확고 = 두경부 방사선치료(radiotherapy)**: 성공률 86.2%(조사) vs 95.2%(비조사), 절대 ~9%p 감소 (Zarzar 2023; 더 큰 Pacheco 2025는 81.5% vs 94.6%). 금기는 아니나 명확한 성공률 저하.
 > - **당뇨(diabetes)는 통념보다 약함**: 모든 pooled 메타분석에서 DM vs non-DM 임플란트 실패 **유의차 없음** (Meza-Mauricio 2019; D'Ambrosio 2023). 단 주위염(peri-implantitis) 위험은 증가 경향, 혈당조절 불량(HbA1c 7–9%)은 예외. → 금기 아닌 감시(monitor) 인자.
@@ -48,7 +48,7 @@ relations:
 
 ## Three-line Summary
 
-Cross-cutting risk-stratification synthesis of 8 papers (6 umbrella reviews + 1 prospective cohort + 1 ROBIS methods appraisal) on which systemic/host factors actually lower implant survival: **smoking is the firmest risk factor** (15/17 SRs significant; meta-analytic RR/OR ≈ 1.9–2.9, dose-response threshold ≥10 cig/day; Banerjee 2024), and **head-and-neck radiotherapy is next** (success 86.2% irradiated vs 95.2% non-irradiated; Zarzar 2023) — both are elevate-and-consent factors, not contraindications.
+Cross-cutting risk-stratification synthesis of 10 papers (6 umbrella reviews + 2 prospective cohorts + 1 retrospective cohort + 1 ROBIS methods appraisal) on which systemic/host factors actually lower implant survival: **smoking is the firmest risk factor** (15/17 SRs significant; meta-analytic RR/OR ≈ 1.9–2.9, dose-response threshold ≥10 cig/day; Banerjee 2024), and **head-and-neck radiotherapy is next** (success 86.2% irradiated vs 95.2% non-irradiated; Zarzar 2023) — both are elevate-and-consent factors, not contraindications.
 
 By contrast, factors clinicians often over-weight are weak or null: **diabetes shows no significant failure difference in every pooled meta-analysis** (Meza-Mauricio 2019; D'Ambrosio 2023) though peri-implantitis and poor glycemic control (HbA1c 7–9%) trend worse; **antiresorptives** show no significant pooled failure effect with MRONJ risk concentrated in IV bisphosphonate ≥45–60 months (Dahiya 2024); and **Sjögren syndrome performs well** (≈95% SR success; 100% 5-year survival with MBL/PPD equal to controls — Barros 2021, Hosseini 2024), its burden driven by hyposalivation not implant failure.
 
@@ -56,7 +56,7 @@ The evidence base is methodologically weak almost everywhere — modal AMSTAR-2 
 
 ## 세줄요약
 
-전신질환·숙주인자가 임플란트 생존을 실제 낮추는지 종합한 8편(umbrella 6 + 전향 코호트 1 + 방법론 1): **흡연이 가장 확고한 위험인자**(17개 SR 중 15개 유의, 메타 RR/OR ≈ 1.9–2.9, ≥10개비/일 용량반응; Banerjee 2024), **두경부 방사선치료가 다음**(성공 86.2% vs 95.2%; Zarzar 2023) — 둘 다 금기가 아닌 사전동의·프로토콜 조정 대상.
+전신질환·숙주인자가 임플란트 생존을 실제 낮추는지 종합한 10편(umbrella 6 + 전향 코호트 2 + 후향 코호트 1 + 방법론 1): **흡연이 가장 확고한 위험인자**(17개 SR 중 15개 유의, 메타 RR/OR ≈ 1.9–2.9, ≥10개비/일 용량반응; Banerjee 2024), **두경부 방사선치료가 다음**(성공 86.2% vs 95.2%; Zarzar 2023) — 둘 다 금기가 아닌 사전동의·프로토콜 조정 대상.
 
 반면 통념보다 약하거나 무의: **당뇨는 모든 pooled 메타분석에서 실패 유의차 없음**(주위염·HbA1c 7–9%만 예외), **항흡수제**도 pooled 실패효과 무의(MRONJ 위험은 IV·≥45–60개월에 집중), **쇼그렌은 오히려 양호**(SR 성공 ~95%, 5년 생존 100%, MBL 대조군 무차이) — 부담은 구강건조에서 옴.
 
@@ -99,7 +99,7 @@ Barros (SR pooling, 722 implants / 189 SS patients, 95.22% success) and Hosseini
 
 ## Methodology
 
-Narrative cross-cutting synthesis (no new pooling; the sources are themselves umbrella reviews of heterogeneous primaries). Evidence base: 6 umbrella reviews (Banerjee, Barros, Meza-Mauricio, Zarzar, D'Ambrosio, Dahiya), 1 prospective 5-year cohort (Hosseini), 1 ROBIS methods appraisal (Oliveira-Neto). Four sources are abstract-only (Barros, Meza-Mauricio, Oliveira-Neto, Zarzar) — directionality and headline rates captured, some effect sizes not recoverable. All figures quoted verbatim from source pages; AMSTAR-2/ROBIS grades reported to expose certainty limits.
+Narrative cross-cutting synthesis (no new pooling; the sources are themselves umbrella reviews of heterogeneous primaries). Evidence base: 6 umbrella reviews (Banerjee, Barros, Meza-Mauricio, Zarzar, D'Ambrosio, Dahiya), 2 prospective cohorts (Hosseini 5-year, Sachelarie 2025), 1 retrospective cohort (Abichandani 2026), 1 ROBIS methods appraisal (Oliveira-Neto). Four sources are abstract-only (Barros, Meza-Mauricio, Oliveira-Neto, Zarzar) — directionality and headline rates captured, some effect sizes not recoverable. All figures quoted verbatim from source pages; AMSTAR-2/ROBIS grades reported to expose certainty limits.
 
 ## Results
 
