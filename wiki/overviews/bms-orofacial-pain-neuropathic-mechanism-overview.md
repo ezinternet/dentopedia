@@ -62,7 +62,7 @@ relations:
 
 ## Three-line Summary
 
-Synthesis of 9 papers reframing primary burning mouth syndrome (BMS) and trigeminal neuropathic pain through converging molecular and circuit axes: central/peripheral disinhibition governed by NKCC1/KCC2 chloride homeostasis (same Cl⁻ channels inhibitory in the spinal dorsal horn but excitatory in high-Cl⁻ peripheral nociceptors), quantified peripheral small-fiber neuropathy (30–60% IENFD loss; Kouri 2024 PRISMA SR), anatomical integration at Sp5C "medullary dorsal horn" (Kim 2024), injury-specific peripheral cascade of PTNP (Korczeniewska 2022, ~3% progression rate), and — new in this update — a 2025 multifactorial pathogenesis synthesis proposing an ICD-11 diagnostic algorithm (Canfora 2025) and a current management review establishing topical clonazepam as highest RCT evidence (Canfora 2026).
+Synthesis of 10 papers reframing primary burning mouth syndrome (BMS) and trigeminal neuropathic pain through converging molecular and circuit axes: central/peripheral disinhibition governed by NKCC1/KCC2 chloride homeostasis (same Cl⁻ channels inhibitory in the spinal dorsal horn but excitatory in high-Cl⁻ peripheral nociceptors), quantified peripheral small-fiber neuropathy (30–60% IENFD loss; Kouri 2024 PRISMA SR), anatomical integration at Sp5C "medullary dorsal horn" (Kim 2024), injury-specific peripheral cascade of PTNP (Korczeniewska 2022, ~3% progression rate), and — new in this update — a 2025 multifactorial pathogenesis synthesis proposing an ICD-11 diagnostic algorithm (Canfora 2025) and a current management review establishing topical clonazepam as highest RCT evidence (Canfora 2026).
 
 The endogenous neurosteroid–T-type Ca²⁺ (CaV3.2) axis provides a third convergence layer, now doubly reinforced: allopregnanolone-type neurosteroids act primarily through T-type channel blockade in BMS (Pathirathna 2005), and independently, PTNP's miR-32-5p regulates the same Cav3.2 channel (Korczeniewska 2022) — two unrelated papers landing on the identical peripheral target.
 
@@ -70,7 +70,7 @@ Clinical takeaway: this page is a mechanism substrate map, not a treatment guide
 
 ## 세줄요약
 
-일차성 구강작열감증후군 (Burning Mouth Syndrome, BMS) · 삼차신경 신경병증 **9편** 기전·치료 종합: 중추(등쪽뿔)/말초 두 층의 억제 상실(탈억제) — NKCC1/KCC2 Cl⁻ 항상성 붕괴 — 과 말초 소섬유신경병증(수내상피신경섬유밀도 30–60% 감소; Kouri 2024 SR)에 더해, 두 기전이 수렴하는 해부학적 종착지(삼차신경절→Sp5C "연수 등쪽뿔" 중추감작; Kim 2024), 외상후 삼차신경병증(PTNP)의 말초 캐스케이드(Korczeniewska 2022, 진행률 ~3%), 2025 병인 통합모델과 ICD-11 진단 알고리즘(Canfora 2025), 현행 관리 근거(국소 clonazepam 최고 RCT 근거·CBT·TCA; Canfora 2026)를 추가.
+일차성 구강작열감증후군 (Burning Mouth Syndrome, BMS) · 삼차신경 신경병증 **10편** 기전·치료 종합: 중추(등쪽뿔)/말초 두 층의 억제 상실(탈억제) — NKCC1/KCC2 Cl⁻ 항상성 붕괴 — 과 말초 소섬유신경병증(수내상피신경섬유밀도 30–60% 감소; Kouri 2024 SR)에 더해, 두 기전이 수렴하는 해부학적 종착지(삼차신경절→Sp5C "연수 등쪽뿔" 중추감작; Kim 2024), 외상후 삼차신경병증(PTNP)의 말초 캐스케이드(Korczeniewska 2022, 진행률 ~3%), 2025 병인 통합모델과 ICD-11 진단 알고리즘(Canfora 2025), 현행 관리 근거(국소 clonazepam 최고 RCT 근거·CBT·TCA; Canfora 2026)를 추가.
 
 내인성 신경스테로이드 (neurosteroid) – T-type Ca²⁺ 통로 (CaV3.2) 축이 이중으로 보강됨: BMS에서는 allopregnanolone이 CaV3.2 차단으로 말초진통(Pathirathna 2005), PTNP에서는 miR-32-5p가 동일한 Cav3.2를 조절(Korczeniewska 2022) — 서로 독립된 두 논문이 같은 표적으로 수렴.
 
