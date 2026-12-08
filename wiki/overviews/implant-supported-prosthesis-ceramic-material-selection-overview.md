@@ -31,7 +31,7 @@ tags: [zirconia, lithium-disilicate, implant-fdp, ceramic-selection, fatigue, fe
 
 ## Three-line Summary
 
-Synthesis of 5 papers (Pjetursson 2023 SR+MA, Le 2023 RCT, Talmazov 2020 FEA, Spitznagel 2025 fatigue, Comba 2022 fatigue): implant-supported ceramic superstructure survival is broadly material-agnostic at 3 years (PFM 98.3%, veneered Zr 97.5%, monolithic Zr 98.9%, lithium disilicate 97.0%; Pjetursson 2023, 32 studies), while complication type is strongly material- and design-dependent — veneered zirconia FDPs show significantly more ceramic fracture/chipping than monolithic designs (p<0.01).
+Synthesis of 6 papers (Pjetursson 2023 SR+MA, Le 2023 RCT, Gohil 2026 retrospective, Talmazov 2020 FEA, Spitznagel 2025 fatigue, Comba 2022 fatigue): implant-supported ceramic superstructure survival is broadly material-agnostic at 3 years (PFM 98.3%, veneered Zr 97.5%, monolithic Zr 98.9%, lithium disilicate 97.0%; Pjetursson 2023, 32 studies), while complication type is strongly material- and design-dependent — veneered zirconia FDPs show significantly more ceramic fracture/chipping than monolithic designs (p<0.01).
 
 Ultrathin restorations (0.5 mm) survive far better as partial-coverage restorations (PCR) than as full crowns (2047 vs 695 N, p<0.001); at ≥1.0 mm they are equivalent; crown form requires a minimum 1.0 mm thickness (Spitznagel 2025 fatigue, multilayer 4Y/5Y zirconia, n=72).
 
@@ -39,7 +39,7 @@ Monolithic zirconia (higher elastic modulus ~200 GPa) reduces peri-implant corti
 
 ## 세줄요약
 
-임플란트 상부구조 세라믹 재료 선택 5편 종합(Pjetursson 2023 SR+MA, Le 2023 RCT, Talmazov FEA, Spitznagel 피로, Comba 피로): 3년 생존율은 재료 간 대체로 동등(PFM 98.3%, 베니어 Zr 97.5%, 단일체 Zr 98.9%, LDS 97.0%)이나 합병증 유형은 재료·형태 의존적 — 베니어 지르코니아 FDP가 단일체 대비 파절·칩핑 유의하게 높음(p<0.01).
+임플란트 상부구조 세라믹 재료 선택 6편 종합(Pjetursson 2023 SR+MA, Le 2023 RCT, Gohil 2026 후향, Talmazov FEA, Spitznagel 피로, Comba 피로): 3년 생존율은 재료 간 대체로 동등(PFM 98.3%, 베니어 Zr 97.5%, 단일체 Zr 98.9%, LDS 97.0%)이나 합병증 유형은 재료·형태 의존적 — 베니어 지르코니아 FDP가 단일체 대비 파절·칩핑 유의하게 높음(p<0.01).
 
 초박형(0.5 mm)에서는 부분피개(PCR)가 풀크라운보다 피로강도 압도(2047 vs 695 N, p<0.001); 1.0 mm에서 동등; 크라운 형태는 최소 1.0 mm 확보 필요(Spitznagel 2025, multilayer 4Y/5Y Zr, n=72).
 
