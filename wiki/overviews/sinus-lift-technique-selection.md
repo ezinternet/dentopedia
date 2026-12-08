@@ -36,7 +36,7 @@ source: synthesis
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - 상악동거상술 (Sinus Lift) ~40편 합성(측방창 21 + 경치조골 14; **[2026-09-14 갱신] 2025–2026 신규 16편 통합**) — 잔존골 높이별 술식 선택을 4개 결정 축으로 매트릭스화한 페이지다.
+> - 상악동거상술 (Sinus Lift) 77편 합성(SR+MA 18·SR 5·RCT 13·전향 13·후향 9·증례 9·서술 리뷰 5·단면 3·in vitro 1·동물 1; **[2026-09-14 갱신] 2025–2026 신규 16편 통합** 포함) — 잔존골 높이별 술식 선택을 4개 결정 축으로 매트릭스화한 페이지다.
 > - 핵심 임계값: 잔존골높이 (Residual Bone Height, RBH) ≥5mm = 경치조골 거상 (Transcrestal/TSFE) 1순위, <5mm = 측방창 (Lateral/LSA) 1순위 — 5mm가 critical threshold이며, 골밀도화 (Osseodensification, OD) 도입 시 4mm까지 TSFE 영역 확장. [확인]
 > - 모든 술식의 임플란트 생존율은 97–99%로 동등하다 — 신규(Shah 2022 SR+MA, 17편/1,259개): 직접법(측방창) 96.9% vs 간접법(치조정 등) 97.0%, 최초의 formal head-to-head 검증(유의차 없음). [확인]
 > - **신규(Derbishi 2026 SR+MA)**: 상악동거상술 후 임플란트 장기 생존 >97% 재확인; 경치조골 실패율이 측방창보다 낮은 경향은 **환자선택 편향으로 명시 귀속** — RBH 낮은 케이스가 측방창으로 분류되기 때문이며 기법 우위 근거 아님; 근거 확실성 낮음. [확인]
@@ -68,7 +68,7 @@ source: synthesis
 
 ## Three-line Summary
 
-Synthesis of ~40 sinus-lift papers (21 lateral-window, 14 transcrestal; 16 new 2025–2026 papers integrated 2026-09-14) building a residual bone height (RBH) algorithm and risk-factor matrix across 4 decision axes: RBH-based technique choice, within-transcrestal technique selection, perforation risk/management, and graft/barrier-membrane necessity.
+Synthesis of 77 sinus-lift papers (18 SR+MA, 5 SR, 13 RCTs, 13 prospective, 9 retrospective, 9 case reports, 5 narrative reviews, 3 cross-sectional, 1 in vitro, 1 animal; including 16 new 2025–2026 papers integrated 2026-09-14) building a residual bone height (RBH) algorithm and risk-factor matrix across 4 decision axes: RBH-based technique choice, within-transcrestal technique selection, perforation risk/management, and graft/barrier-membrane necessity.
 
 Implant survival is equivalent across all techniques (97–99%; formally confirmed head-to-head by Shah 2022 SR+MA: direct 96.9% vs indirect 97.0%, NS); the critical RBH threshold is 5 mm (≥5 mm → transcrestal/TSFE, <5 mm → lateral window, extendable to 4 mm with osseodensification); within-transcrestal, osseodensification outperforms osteotome on ISQ (66.17 vs 54.83) and reduces complications (Starch-Jensen 2025 SR+MA, Low GRADE); a competently repaired perforation does not affect survival (97.68% vs 98.88% intact, Diaz-Olivares 2021); graft material is survivorship-neutral; routine barrier membranes are not evidenced.
 
@@ -76,7 +76,7 @@ Key risk predictors: septa (OR >2), lateral-wall thickness >2 mm, and sinus widt
 
 ## 세줄요약
 
-~40편 종합(측방창 21+, 경치조골 14+; 2026-09-14 신규 16편 통합) — 잔존골높이(RBH) 기반 알고리듬과 위험인자 매트릭스; 모든 술식 임플란트 생존율 97–99% 동등(Shah 2022 formal head-to-head SR+MA로 재확인: 직접 96.9% vs 간접 97.0%, 유의차 없음).
+77편 종합(SR+MA 18·SR 5·RCT 13·전향 13·후향 9·증례 9·서술 리뷰 5·단면 3·in vitro 1·동물 1; 2026-09-14 신규 16편 통합 포함) — 잔존골높이(RBH) 기반 알고리듬과 위험인자 매트릭스; 모든 술식 임플란트 생존율 97–99% 동등(Shah 2022 formal head-to-head SR+MA로 재확인: 직접 96.9% vs 간접 97.0%, 유의차 없음).
 
 결정 임계값: RBH ≥5 mm → 경치조골거상(Transcrestal SFE, TSFE) 1순위(골밀도화(OD) 적용 시 4 mm까지 확장), <5 mm → 측방창(Lateral Sinus Approach, LSA) 1순위; TSFE 내부 선택은 OD가 오스테오톰 대비 ISQ 높음(66.17 vs 54.83)·합병증 감소(Starch-Jensen 2025, 낮은 GRADE); 적절히 봉합된 천공은 생존율 영향 없음(97.68% vs 무손상 98.88%); 이식재 종류는 생존율 중립; 차폐막 루틴 사용 근거 없음.
 
@@ -86,7 +86,7 @@ Key risk predictors: septa (OR >2), lateral-wall thickness >2 mm, and sinus widt
 
 ## Summary
 
-LLM-Wiki ~40편(측방창 21+ + 경치조골 14+; 2026-09-14 신규 16편 통합) 횡단 합성. 임상에서 가장 자주 마주치는 4개 결정 축을 매트릭스화:
+LLM-Wiki 77편(2026-09-14 신규 16편 통합 포함) 횡단 합성. 임상에서 가장 자주 마주치는 4개 결정 축을 매트릭스화:
 1. **RBH별 술식 선택** — 측방창 vs 경치조골
 2. **경치조골 내부 선택** — 골밀도화 (Osseodensification, OD) vs 오스테오톰 vs 풍선·수압
 3. **천공 위험과 대응** — CBCT 사전평가, 봉합 후 결과
