@@ -20,7 +20,7 @@ tags: [emergence-profile, critical-contour, subcritical-contour, customized-heal
 > - 개념틀 (gomez-meda 2021, narrative): 심미생물학적 윤곽(Esthetic Biological Contour, EBC) **4-zone** — Zone1 임플란트-지대주 계면, Zone2 준임계윤곽(Sub-critical), Zone3 임계윤곽(Critical), Zone4 치은연상.
 > - 결정적 원칙: **임계윤곽(Zone3) 볼록도↑ → 치은연 근단측 이동(퇴축 위험), 오목도↑ → 치은연 치관측 상승**; **준임계윤곽(Zone2)은 오목~중립이 치조정골 안정**, 볼록하면 골소실·염증↑.
 > - 인용 벤치마크: 골수준(Bone-level) 임플란트 **1~3mm 치조정하(sub-crestal)** 식립, 생물학적 폭(Biologic Width) **~3~4mm**, 협측 연조직 **≥2mm** → 치조정골 안정(Linkevicius), 지대주 높이 **≥3mm** → 골소실 방지(Galindo-Moreno).
-> - 캡처의 물리학 (li 2019, prospective, n=12): 임시보철(Interim Restoration) 제거 **0초 즉시** 출현윤곽 붕괴 시작, 시간의 **로그함수(ln)**로 회복 — 반면 유두·치은연은 20분간 **≤0.27mm** 변화(임상적 무의미) → 인상은 임시보철 유지 상태 또는 윤곽 복제 scan body로 떠야 함.
+> - 캡처의 물리학 (li 2019, prospective, n=12): 임시보철(Interim Restoration) 제거 **0초 즉시** 출현윤곽 붕괴 시작, 시간의 **로그함수(ln)**에 비례해 불일치가 계속 **증가**(회복 아님) — 반면 유두·치은연은 20분간 **≤0.27mm** 변화(임상적 무의미) → 인상은 임시보철 유지 상태 또는 윤곽 복제 scan body로 떠야 함.
 > - 실행 장치 1 (ruales-carrera 2019, case series): 즉시식립 당일 chairside **맞춤 치유지대주(Customized Healing Abutment, CHA)** — PEEK/PMMA+티타늄 인서트로 발치치아 형태 복제, 임계+준임계윤곽 동시 재현 → 임시보철·재개방수술 불필요.
 > - 실행 장치 3 (kim 2026, 증례 2건, 2026-11-24 추가): 발치 직후 **임시 보철 부품으로 전치부 순측 윤곽 유지** — ① 즉시식립 + chairside 유동성 레진 맞춤 치유지대주 (CHA, 3개월 무조정) ② 임플란트 없이 치아지지 고정성 국소의치 (Fixed Dental Prosthesis, FDP)의 PMMA 난형 가공치 (Ovate Pontic, 발치와 내 ~3mm 연장) + 치조제 보존 (ARP). 1개월 Exocad 중첩에서 순측 윤곽 비교적 유지 — 단 육안 평가·1개월 추적·두 증례 모두 골이식 동반이라 윤곽 유지를 부품 효과로만 돌릴 수 없음. **비임플란트 경로(난형 가공치)도 같은 '임시 장치가 1차 성형 도구' 원리를 따른다**는 확장.
 > - 실행 장치 2 (azpiazu-flores 2025, case report): **3D 프린팅 출현윤곽 성형체(EPF)**를 규격 티타늄 치유지대주에 장착 — 연조직 성형 + 구강스캐너(IOS) 등록을 동시 수행(scan body 대체), 임시지대주 나사 불필요, 수평골결손 대구치를 협측 이식 없이 심미 수복.
@@ -38,7 +38,7 @@ tags: [emergence-profile, critical-contour, subcritical-contour, customized-heal
 
 ## Three-line Summary
 
-Synthesis of 13 papers establishing the peri-implant emergence-profile arc: the 4-zone critical/subcritical (EBC) framework (Gomez-Meda 2021) governs gingival-margin position and crestal-bone stability; the provisional/healing abutment — not the definitive crown — is the primary tissue-shaping instrument; the profile collapses the instant the interim restoration is removed (Li 2019, logarithmic recovery).
+Synthesis of 13 papers establishing the peri-implant emergence-profile arc: the 4-zone critical/subcritical (EBC) framework (Gomez-Meda 2021) governs gingival-margin position and crestal-bone stability; the provisional/healing abutment — not the definitive crown — is the primary tissue-shaping instrument; the profile collapses the instant the interim restoration is removed (Li 2019: discrepancy grows with ln[time], no recovery).
 
 Material-choice: SR+MA of 17 RCTs (Ríos-Osorio 2025) shows crosslinked XCM (VCMX) equals CTG for mucosal thickness while non-crosslinked XCM is inferior and FGG retains superiority for keratinized-mucosa width; the "bone drives soft tissue" counter-strategy (Le 2022) and combined hard+soft dehiscence GBR (Lee 2025) extend the arc into complex management.
 
@@ -48,7 +48,7 @@ Clinical capture rule: scan or impress with the interim restoration in place or 
 
 임플란트 출현윤곽(Emergence Profile) 설계·맞춤 연조직 컨디셔닝 13편 종합 — 임계윤곽(Critical Contour, Zone3)이 치은연 위치를, 준임계윤곽(Sub-critical Contour, Zone2)이 치조정골 안정을 결정하며(Gomez-Meda 2021), 임시보철·맞춤 치유지대주(Customized Healing Abutment)가 1차 성형 도구.
 
-임시보철 제거 0초부터 윤곽 붕괴 시작·로그함수 회복(Li 2019) → 임시보철 유지 상태 또는 윤곽 복제 scan body로 캡처 필수(Monaco 2016 선례; Azpiazu-Flores 2025 3D-프린팅 성형체).
+임시보철 제거 0초부터 윤곽 붕괴 시작·ln(시간)에 비례해 증가(Li 2019) → 임시보철 유지 상태 또는 윤곽 복제 scan body로 캡처 필수(Monaco 2016 선례; Azpiazu-Flores 2025 3D-프린팅 성형체).
 
 재료 선택은 SR+MA(Ríos-Osorio 2025, 17 RCT)로 가교형 XCM(VCMX)=결합조직이식(CTG) 동등·비가교 XCM 열위·유리치은이식(FGG)>XCM* 각화폭 확립; 골 우선 전략(Le 2022)·열구결손 GBR(Lee 2025)이 hard+soft 복합관리로 확장.
 
@@ -68,7 +68,7 @@ Five further papers extend this arc along three lines. On the **material-choice 
 
 2. **The provisional/healing abutment — not the definitive crown — is the primary tissue-shaping instrument.** All three core papers (Gomez-Meda 2021, Ruales-Carrera 2019, Azpiazu-Flores 2025) treat contour development as a healing-phase task executed by an interim device, with the final restoration merely copying the matured profile. [확인]
 
-3. **The emergence profile is a labile dimension that collapses within seconds of interim-restoration removal, while papilla and gingival margin are stable.** Li et al. (2019), a prospective study of 12 esthetic-zone sites in 10 patients with serial intraoral scans, found the emergence profile discrepancy was already significant at 0 seconds and recovered as a logarithmic function of time (∝ ln[time]), whereas mesial papilla, distal papilla, and gingival margin all changed ≤0.27 mm over 20 minutes. Practical consequence: **impress/scan with the interim restoration in place or with a customized scan body replicating the profile** — a bare stock scan body records a collapsed contour. [확인 — prospective, 소표본]
+3. **The emergence profile is a labile dimension that collapses within seconds of interim-restoration removal, while papilla and gingival margin are stable.** Li et al. (2019), a prospective study of 12 esthetic-zone sites in 10 patients with serial intraoral scans, found the emergence profile discrepancy was already significant at 0 seconds and kept increasing as a logarithmic function of time (∝ ln[time]) rather than recovering, whereas mesial papilla, distal papilla, and gingival margin all changed ≤0.27 mm over 20 minutes. Practical consequence: **impress/scan with the interim restoration in place or with a customized scan body replicating the profile** — a bare stock scan body records a collapsed contour. [확인 — prospective, 소표본]
 
 4. **A chairside customized healing abutment reproduces both critical and subcritical contours at immediate placement, eliminating provisionals and reopening surgery.** Ruales-Carrera et al. (2019) fabricated CHAs from a PEEK/PMMA block plus a titanium insert, matched to the extracted tooth's emergence geometry, and used the dual-zone (Chu 2012) and critical/subcritical (Su 2010) frameworks to shape papilla-supporting subcritical and margin-defining critical zones. Indicated for Type 1 (immediate) placement when primary stability is insufficient for immediate loading. Evidence is case-series/qualitative — no PES/WES or recession numbers. [사례수준]
 
