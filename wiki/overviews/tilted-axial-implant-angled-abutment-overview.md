@@ -27,7 +27,7 @@ tags: [implants, tilted-implant, angled-abutment, all-on-4, fea]
 
 ## Three-line Summary
 
-Synthesis of 12 papers: intentionally tilted implants (e.g. All-on-4 distal tilt) are clinically equivalent to axial implants in survival and short-term marginal bone (Del Fabbro 2014; Lin 2018), with only a modest long-term MBL penalty emerging in the larger 24-study SR+MA at 3–18 years (Del Fabbro 2022, P<.0001); implant survival 93.91%, prosthesis survival 99.31%.
+Synthesis of 13 papers: intentionally tilted implants (e.g. All-on-4 distal tilt) are clinically equivalent to axial implants in survival and short-term marginal bone (Del Fabbro 2014; Lin 2018), with only a modest long-term MBL penalty emerging in the larger 24-study SR+MA at 3–18 years (Del Fabbro 2022, P<.0001); implant survival 93.91%, prosthesis survival 99.31%.
 
 FEA consistently shows stress rising with angulation and off-axis load — yet the highest recorded value (~266 MPa) sits well below titanium yield strength (550 MPa), resolving the in-vitro/clinical gap: extra stress is real but sub-critical, expressed only as the small long-term MBL penalty.
 
@@ -35,7 +35,7 @@ Angled abutments correct emergence on tilted or inclined teeth but pay a stress/
 
 ## 세줄요약
 
-12편 종합: 의도적 경사식립은 생존율·단기 변연골에서 수직식립과 임상적으로 동등(Del Fabbro 2014; Lin 2018)하며 장기(3–18년)엔 통계적으로 유의하나 작은 MBL 페널티가 존재(Del Fabbro 2022, P<.0001); 임플란트 생존율 93.91%·보철 생존율 99.31%.
+13편 종합: 의도적 경사식립은 생존율·단기 변연골에서 수직식립과 임상적으로 동등(Del Fabbro 2014; Lin 2018)하며 장기(3–18년)엔 통계적으로 유의하나 작은 MBL 페널티가 존재(Del Fabbro 2022, P<.0001); 임플란트 생존율 93.91%·보철 생존율 99.31%.
 
 FEA는 각도·축외 하중 증가 시 응력이 오르지만 최대값(~266 MPa)이 티타늄 항복강도(550 MPa)보다 훨씬 낮아 in-vitro와 임상의 간극이 해소되며, 협설(BL) 하중 방향이 임플란트 각도보다 피질골 응력에 더 큰 영향(29.8% vs 27.0%)을 준다.
 
