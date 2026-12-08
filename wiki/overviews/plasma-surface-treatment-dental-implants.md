@@ -26,7 +26,7 @@ relations:
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - 위키 내 29편 종합(리뷰·SR/MA 5 + 동물 in vivo 8 + 사람 임상 3 + in vitro 11 + 안전성 1 + 관련 위키 1) — 2026-08-07 갱신으로 동물 2편(Cho·Berger) 추가, 2026-11 갱신으로 SR 1편(Shahraki 2026) + in vitro 1편(Choi 2017) 추가.
+> - 위키 내 29편 종합(리뷰·SR/MA 6 + 동물 in vivo 9 + 사람 임상 3 + in vitro 10 + 안전성 1) + 관련 위키 7편 — 2026-08-07 갱신으로 동물 2편(Cho·Berger) 추가, 2026-11 갱신으로 SR 1편(Shahraki 2026) + in vitro 1편(Choi 2017) 추가.
 > - 핵심 명제: 저온/비열 플라즈마(Cold Atmospheric Plasma, CAP)는 새 임플란트 종류가 아니라 체어사이드 표면 재활성화 도구다.
 > - 작동 기전: 티타늄 표면은 생물학적으로 노화(탄화수소 축적·습윤성 저하)하는데, 플라즈마가 이를 역전 — 탄소↓·친수성/표면에너지↑(형태·조성은 불변); 동일한 반응성 산소/질소종이 세균도 죽여 제염이라는 2차 근거 제공.
 > - 두 역할: ① 골유착 촉진 ② 표면 제염(치주염 peri-implantitis).
@@ -44,7 +44,7 @@ relations:
 
 ## Three-line Summary
 
-Synthesis of 29 wiki papers (5 reviews/SR/MA, 8 animal in vivo, 3 human clinical, 11 in vitro, 1 mouse safety, 1 related wiki) on cold/non-thermal atmospheric plasma (CAP) for dental implants: CAP reverses biological aging of titanium surfaces (carbon ↓, wettability/surface energy ↑, morphology/composition unchanged), serving two jobs — osseointegration promotion and surface decontamination.
+Synthesis of 29 wiki papers (6 reviews/SR/MA, 9 animal in vivo, 3 human clinical, 10 in vitro, 1 mouse safety) plus 7 related wiki pages on cold/non-thermal atmospheric plasma (CAP) for dental implants: CAP reverses biological aging of titanium surfaces (carbon ↓, wettability/surface energy ↑, morphology/composition unchanged), serving two jobs — osseointegration promotion and surface decontamination.
 
 Human evidence (2 RCTs + 1 cohort) shows a small, partly significant *early* stability benefit (Stacchi RCT: ISQ significant only at 60/90 days; Kwon RCT: stability NS, marginal bone only); the universal pattern across every evidence tier is early healing acceleration that narrows by 8 weeks as controls catch up — not a higher final endpoint; dose is non-monotonic (60 s optimal, 300–600 s backfires), antimicrobial effect decays by 72 h, prosthetic benefit does not survive thermocycling aging, and no long-term/survival data exist (longest human follow-up 90 days).
 
@@ -52,7 +52,7 @@ Plasma is most rationale as a chairside pre-placement re-activation tool for age
 
 ## 세줄요약
 
-위키 29편(리뷰·SR/MA 5 + 동물 8 + 사람 임상 3 + in vitro 11 + 안전성 1 + 관련 위키 1) 종합: 저온/비열 대기압 플라즈마(Cold Atmospheric Plasma, CAP)는 티타늄 표면 생물학적 노화를 역전(탄소↓·친수성/표면에너지↑·형태/조성 불변)하여 ① 골유착 촉진 ② 제염 두 역할을 수행.
+위키 29편(리뷰·SR/MA 6 + 동물 9 + 사람 임상 3 + in vitro 10 + 안전성 1) + 관련 위키 7편 종합: 저온/비열 대기압 플라즈마(Cold Atmospheric Plasma, CAP)는 티타늄 표면 생물학적 노화를 역전(탄소↓·친수성/표면에너지↑·형태/조성 불변)하여 ① 골유착 촉진 ② 제염 두 역할을 수행.
 
 사람 근거(RCT 2 + 코호트 1)는 작고 부분적으로 유의한 *초기* 안정성 이득(Stacchi RCT: 임플란트 안정성 지수(ISQ) 60/90일에만 유의; Kwon RCT: 안정성 음성); 전 근거계층 공통 패턴은 초기 치유 가속이나 8주 무렵 대조군이 따라잡음 — 최종치 상승 미입증; 용량 비단조성(60초 최적, 300–600초 역효과), 항균효과 72h 내 소실, 보철 이득은 열순환 노화 후 소실, 장기/생존 데이터 전무(최장 추적 90일).
 
@@ -142,9 +142,9 @@ Plasma is a chairside surface re-activation tool, not a new implant class. Titan
 - **(2026-08)** Test the plasma-as-coating-carrier hypothesis (Cho 2025) with other bioactive agents and in human trials — is plasma's main value as a reactivation tool or as a delivery enhancer?
 - **(2026-08)** Sex/host bone-quality stratification in future human plasma RCTs — none of the 3 existing human studies (Stacchi, Kwon, Kim) report sex-stratified results, so Berger's animal-model sex effect is currently untestable in the human evidence tier.
 
-## Papers Synthesized (30)
+## Papers Synthesized (36)
 
-Reviews / SR / MA (5):
+Reviews / SR / MA (6):
 - [[implants/surface/plasma/dai-2025-cold-atmospheric-plasma-prosthodontics]] — 2025 umbrella (bonding/antibacterial/implant; 154 pubs).
 - [[implants/surface/plasma/hui-2020-cold-atmospheric-plasma-implantology-review]] — implantology review (dual rationale, chairside).
 - [[implants/surface/plasma/pesce-2020-photo-plasma-activation-titanium-sr-ma]] — SR+MA (BIC ↑; MA on UV-rabbit; I²>75%).
@@ -157,7 +157,7 @@ Human clinical (3):
 - [[implants/surface/plasma/kwon-2024-actlink-plasma-rct-osseointegration-bone-regeneration]] — RCT (28 pt): stability NS; marginal bone change ↑.
 - [[implants/surface/plasma/kim-2025-plasma-surface-treatment-implant-stability-retrospective]] — cohort (73 implants): ISQ 78.97→83.74 (8 wk), no dip; uncontrolled.
 
-Animal in vivo (8):
+Animal in vivo (9):
 - [[implants/surface/plasma/zheng-2020-non-thermal-atmospheric-plasma-titanium]] — rat; BIC ↑25–40%, osteoclasts ↓~50%.
 - [[implants/surface/plasma/naujokat-2019-cold-argon-plasma-osseointegration-pigs]] — pig; BIC 90.4 vs 86.5% (modest).
 - [[implants/surface/plasma/nevins-2023-gas-plasma-titanium-implant-osseointegration]] — foxhound; BIC sig at 4 wk.
@@ -168,7 +168,7 @@ Animal in vivo (8):
 - [[implants/surface/plasma/cho-2025-rhbmp2-vacuum-plasma-titanium-implants-osseointegration]] — beagle; **2026-08 신규**: 진공플라즈마 단독은 비유의, +rhBMP-2 병용만 BIC 83.91%·ITBD 81.32% 유의 — 플라즈마=코팅 담체 역할.
 - [[implants/surface/plasma/berger-2022-dbd-plasma-vacuum-packaged-implants-sex-dependent]] — rabbit; **2026-08 신규**: DBD 30초, 수컷만 BIC·골량·토크 유의↑, 암컷은 기저 골유착 이미 높아 효과 가려짐 — 성별 의존적 효과.
 
-In vitro (12 incl. devices/material):
+In vitro (10 incl. devices/material):
 - [[implants/surface/plasma/wagner-2022-cold-atmospheric-plasma-implant-materials]] — Ti+zirconia; cells ↑, composition unchanged.
 - [[implants/surface/plasma/zeng-2020-nanostructured-titanium-non-thermal-plasma]] — nanostructure + plasma; decontamination + bone (rat).
 - [[implants/surface/plasma/hadzik-2023-anodized-titanium-transgingival-implant-surface]] — transgingival; oxygen plasma ↑ fibroblasts.
@@ -183,7 +183,7 @@ In vitro (12 incl. devices/material):
 Safety (1):
 - [[implants/surface/plasma/jablonowski-2019-plasma-mucosa-side-effects-mice]] — mouse mucosa safety screen.
 
-Related existing wiki:
+Related existing wiki (7):
 - [[implants/surface/sun-2026-low-temperature-plasma-titanium-implants-review]] — low-temperature plasma review (existing).
 - [[implants/surface/hayashi-2014-hydrocarbon-attenuates-osteoblast-titanium]] / [[implants/surface/iwasa-2011-tio2-micro-nano-hybrid-biological-aging]] — biological aging rationale.
 - [[implants/surface/wagstaffe-2019-rgd-tripeptide-adsorption-titania-surfaces]] — **2026-08 신규**: 부착탄소오염의 화학적 정체(소형 유기산, 카르복실기-양이온 브리징) — 플라즈마/UV 공통 제거 대상 특정.
