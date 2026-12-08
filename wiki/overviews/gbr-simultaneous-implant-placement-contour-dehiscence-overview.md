@@ -40,7 +40,7 @@ relations:
 
 ## Three-line Summary
 
-Synthesis of 12 papers (3 human RCTs [2 full + 1 multicenter interim], 2 prospective studies [a 10-year series and an older 3-arm non-randomized comparison], 1 retrospective CBCT study, 5 animal/ex vivo studies, 1 narrative review) on guided bone regeneration performed **simultaneously with implant placement** for peri-implant dehiscence/fenestration defects and buccal contour augmentation — the one GBR axis not covered by the existing membrane-classification, membrane-exposure, graft-material, and ridge-preservation overviews.
+Synthesis of 14 papers (3 human RCTs [2 full + 1 multicenter interim], 2 prospective studies [a 10-year series and an older 3-arm non-randomized comparison], 1 retrospective CBCT study, 5 animal studies, 1 ex vivo pig-mandible study, 1 CBCT facial-wall cross-section, 1 narrative review) on guided bone regeneration performed **simultaneously with implant placement** for peri-implant dehiscence/fenestration defects and buccal contour augmentation — the one GBR axis not covered by the existing membrane-classification, membrane-exposure, graft-material, and ridge-preservation overviews.
 
 The unifying thesis is that new bone formation is not the rate-limiting step — bone grows centripetally from the lateral defect walls regardless of membrane presence (Darby 2024), and graft materials and membranes have converged on non-inferiority (Cha 2024; Lee 2015; Wessing 2016) — whereas **graft volume survival** is: roughly 28–45% of graft displaces during primary closure (Raabe 2025; Zhou 2025), ~50% resorbs by 6 months (Gan 2023), and non-fixed membranes leave essentially zero bone at the implant shoulder (Lee 2025).
 
@@ -48,7 +48,7 @@ Volume that survives the first year is durable — 1.67 mm of facial bone wall r
 
 ## 세줄요약
 
-임플란트 동시 골유도재생술 (Simultaneous GBR) 12편 종합 (인체 RCT 3[완결 2·다기관 중간결과 1] · 전향 2[10년 1·2002년 3군 비무작위 비교 1] · 후향 CBCT 1 · 동물/사체 5 · 서술적 고찰 1) — 기존 GBR 오버뷰 4종이 비워둔 "식립과 동시에 이개열을 메우고 협측 윤곽을 증대하는" 단일 술식 축.
+임플란트 동시 골유도재생술 (Simultaneous GBR) 14편 종합 (인체 RCT 3[완결 2·다기관 중간결과 1] · 전향 2[10년 1·2002년 3군 비무작위 비교 1] · 후향 CBCT 1 · 동물 5 · 사체(돼지 하악) 1 · CBCT 협측골벽 단면 1 · 서술적 고찰 1) — 기존 GBR 오버뷰 4종이 비워둔 "식립과 동시에 이개열을 메우고 협측 윤곽을 증대하는" 단일 술식 축.
 
 핵심 명제는 율속 단계가 골형성이 아니라 **이식재 부피의 생존**이라는 것 — 신생골은 결손 측벽에서 구심성으로 유입되고 (Darby 2024) 재료·막은 비열등으로 수렴한 반면 (Cha 2024, Lee 2015, Wessing 2016), 부피는 봉합에서 28~45%, 6개월까지 약 50% 사라지며 비고정 막에서는 임플란트 견부 골이 0 mm다 (Raabe 2025, Zhou 2025, Gan 2023, Lee 2025).
 
