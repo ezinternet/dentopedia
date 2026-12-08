@@ -39,7 +39,7 @@ source_papers:
 
 ## Three-line Summary
 
-Synthesis of 17 wiki entries (4 Cosyn-group SR+MA as anchors + 7 newer RCT/NMA + 5 esthetic-soft-tissue extensions; plus one loading-protocol umbrella cross-reference) quantifying independent effect sizes of the 4 surgical variables after Immediate Implant Placement (IIP): flapless ~0.2–0.4 mm buccal bone reduction vs flap, immediate provisionalization (IP) ~0.3–0.5 mm midfacial preservation, CTG ~0.4–0.7 mm (largest in thin biotype), SG ~0.4 mm horizontal (near-mandatory at jump space ≥2 mm; CBCT confirms >2 mm gap with DBBM preserves 90% ridge cross-section vs ~41% loss without graft, Araújo 2026).
+Synthesis of 20 wiki entries (4 Cosyn-group SR+MA as anchors + 8 newer RCT/NMA/SR+MA + 5 esthetic-soft-tissue extensions + 2 customized-abutment/soft-tissue-conditioning RCTs; plus one loading-protocol umbrella cross-reference) quantifying independent effect sizes of the 4 surgical variables after Immediate Implant Placement (IIP): flapless ~0.2–0.4 mm buccal bone reduction vs flap, immediate provisionalization (IP) ~0.3–0.5 mm midfacial preservation, CTG ~0.4–0.7 mm (largest in thin biotype), SG ~0.4 mm horizontal (near-mandatory at jump space ≥2 mm; CBCT confirms >2 mm gap with DBBM preserves 90% ridge cross-section vs ~41% loss without graft, Araújo 2026).
 
 Primary stability floor for IP is ITV ≥20 N·cm and ISQ ≥50 (Wang 2026 n=120): meeting this threshold yields equivalent 12-month success and ISQ, lower MBL (0.48 vs 0.85 mm), and higher PES (11.5 vs 10.1) versus delayed placement; buccal dehiscence makes flapless mandatory (flap cuts buccal bone blood supply), and Cosyn 2026 maps 11 dehiscence morphotypes into three regenerative tiers with Type III and extended defects as absolute contraindications.
 
@@ -47,7 +47,7 @@ Clinical bottom line: anterior single-tooth default is Flapless + IP + optional 
 
 ## 세줄요약
 
-17편 종합(Cosyn 그룹 SR+MA 4편 + 신규 RCT/NMA 7편 + 심미연조직 5편; + 로딩 우산리뷰 교차참조 1편): IIP 결정 후 4개 술식 변수의 독립 effect size — flapless(협측골 흡수 ~0.2–0.4mm 감소), IP(midfacial 보존 ~0.3–0.5mm), CTG(~0.4–0.7mm, thin biotype에서 최대), SG(~0.4mm 수평, jump space ≥2mm에서 표준; DBBM 충전 시 치조제 단면적 90% 보존 vs 무이식 41% 흡수, Araújo 2026).
+20편 종합(Cosyn 그룹 SR+MA 4편 + 신규 RCT/NMA·SR+MA 8편 + 심미연조직 5편 + 맞춤 치유지대주·연조직 컨디셔닝 RCT 2편; + 로딩 우산리뷰 교차참조 1편): IIP 결정 후 4개 술식 변수의 독립 effect size — flapless(협측골 흡수 ~0.2–0.4mm 감소), IP(midfacial 보존 ~0.3–0.5mm), CTG(~0.4–0.7mm, thin biotype에서 최대), SG(~0.4mm 수평, jump space ≥2mm에서 표준; DBBM 충전 시 치조제 단면적 90% 보존 vs 무이식 41% 흡수, Araújo 2026).
 
 IP 1차 안정성 하한: ITV ≥20 N·cm·ISQ ≥50 충족 시 12개월 성공률·최종 ISQ 동등 + MBL 더 적고·PES 높음(Wang 2026, n=120); 협측 dehiscence 시 flapless 필수(flap은 협측골판 혈류 차단); Cosyn 2026이 11개 dehiscence morphotype을 3단계 재생전략으로 매핑, Type III·extended defect는 절대 금기.
 
