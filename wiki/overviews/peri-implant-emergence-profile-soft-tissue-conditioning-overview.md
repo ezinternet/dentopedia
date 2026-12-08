@@ -38,7 +38,7 @@ tags: [emergence-profile, critical-contour, subcritical-contour, customized-heal
 
 ## Three-line Summary
 
-Synthesis of 12 papers establishing the peri-implant emergence-profile arc: the 4-zone critical/subcritical (EBC) framework (Gomez-Meda 2021) governs gingival-margin position and crestal-bone stability; the provisional/healing abutment — not the definitive crown — is the primary tissue-shaping instrument; the profile collapses the instant the interim restoration is removed (Li 2019, logarithmic recovery).
+Synthesis of 13 papers establishing the peri-implant emergence-profile arc: the 4-zone critical/subcritical (EBC) framework (Gomez-Meda 2021) governs gingival-margin position and crestal-bone stability; the provisional/healing abutment — not the definitive crown — is the primary tissue-shaping instrument; the profile collapses the instant the interim restoration is removed (Li 2019, logarithmic recovery).
 
 Material-choice: SR+MA of 17 RCTs (Ríos-Osorio 2025) shows crosslinked XCM (VCMX) equals CTG for mucosal thickness while non-crosslinked XCM is inferior and FGG retains superiority for keratinized-mucosa width; the "bone drives soft tissue" counter-strategy (Le 2022) and combined hard+soft dehiscence GBR (Lee 2025) extend the arc into complex management.
 
@@ -46,7 +46,7 @@ Clinical capture rule: scan or impress with the interim restoration in place or 
 
 ## 세줄요약
 
-임플란트 출현윤곽(Emergence Profile) 설계·맞춤 연조직 컨디셔닝 12편 종합 — 임계윤곽(Critical Contour, Zone3)이 치은연 위치를, 준임계윤곽(Sub-critical Contour, Zone2)이 치조정골 안정을 결정하며(Gomez-Meda 2021), 임시보철·맞춤 치유지대주(Customized Healing Abutment)가 1차 성형 도구.
+임플란트 출현윤곽(Emergence Profile) 설계·맞춤 연조직 컨디셔닝 13편 종합 — 임계윤곽(Critical Contour, Zone3)이 치은연 위치를, 준임계윤곽(Sub-critical Contour, Zone2)이 치조정골 안정을 결정하며(Gomez-Meda 2021), 임시보철·맞춤 치유지대주(Customized Healing Abutment)가 1차 성형 도구.
 
 임시보철 제거 0초부터 윤곽 붕괴 시작·로그함수 회복(Li 2019) → 임시보철 유지 상태 또는 윤곽 복제 scan body로 캡처 필수(Monaco 2016 선례; Azpiazu-Flores 2025 3D-프린팅 성형체).
 
