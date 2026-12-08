@@ -658,6 +658,7 @@ tags: []
 - [[pdrn/jeong-2026-polydeoxyribonucleotide-promotes-longitudinal-bone-growth]] — In vivo·기전 (Molecules 2026, 수컷 ICR 마우스 n=30, 경구 PDRN 5주): **비치과 cross-domain** 성장판 연구 — ZM241385가 A2AR 개입 확인, 간 JAK2-STAT5/IGF-1↑·혈청 IGF-1↑(GH·IGFBP-3 불변)·체장·성장판 두께·micro-CT 개선; 치과 위키에서는 기전 참고용, 전신 종장 성장을 치조골·임플란트 재생으로 외삽 금지.
 
 ## 즉시식립 (Immediate Implant)
+- [[immediate-implant/esthetic-soft-tissue/nerkar-2026-vestibular-socket-therapy-immediate-implant-sr-ma]] — Nerkar 2026 · SR+MA (7편, 통합 RCT 2편 64명): VST vs 비-VST 점막·협측골 유의차 없음(GRADE 매우 낮음), 전부 단일 연구자 네트워크
 - [[immediate-implant/chen-2004-immediate-early-placement-implants-tooth-extraction]] — Chen, Wilson & Hämmerle 2004 · narrative-review · 발치 후 즉시·조기 식립의 생물학적 근거·임상 절차·결과 리뷰 (31편, IJOMI Suppl, PMID 15635942)
 - [[immediate-implant/loading-protocol/misch-2004-rationale-immediate-load-implant-part2]] — Misch 2004 · review · 즉시부하의 생체역학 근거 (임시수복 응력 조절, 2부, 초록만)
 - [[immediate-implant/xing-2024-accuracy-immediate-implantation-digital-guided]] — SR + single-arm MA (7 studies, 215 immediate implants): digital-template-guided IIP accuracy — pooled coronal 0.74 mm, apical 1.01 mm, depth 0.50 mm, angular 2.34°; timing (immediate vs delayed) NS (2024)
@@ -1966,6 +1967,7 @@ tags: []
 - [[resin-bonding/hamdy-2025-application-mode-aging-primary-enamel]] — Hamdy et al. 2025 · in-vitro · 유치 법랑질 μTBS: 선택적 산부식이 μTBS 유의 증가(p<0.001), 15s vs 30s 무차이, 6개월 시효가 SU 감소 (Int J Paediatr Dent 35(4):815-828, DOI 10.1111/ipd.13293, 초록만)
 
 ## 전신질환·약물 (Drug / Systemic Medicine)
+- [[drug/anticoagulants/kim-2026-dental-complications-antithrombotic-korean-cohort]] — Kim 2026 · retrospective · 한국 2개 자료(병원 n=1,878·건보 714,397건): 술후 출혈 2.18%, VKA+헤파린 브리징 OR 9.84, 골이식 동반 임플란트 OR 10.52; 논문 내 불일치 다수 (DOI 10.1016/j.identj.2026.109649)
 - [[drug/systemic-disease/desai-2023-alcohol-withdrawal-syndrome-head-neck-cancer]] — Desai 2023 · narrative-review · 두경부암 수술의 술후 알코올 금단증후군(AWS): 합병증·재원기간·비용 ↑, 위해감소·중독의학 접근이 이환/사망 ↓(단 이 수술군 검증 불충분) — 치과적 의미는 "과량 음주력 = 금단 위험" 술전 선별·의뢰 (DOI 10.1002/ohn.164, 초록만)
 - [[drug/anticoagulants/dou-2025-bleeding-dentoalveolar-doac-vka-sr-ma]] — Dou 2025 · sr+ma · 29편/29,212명: 비중단 DOAC가 VKA보다 발치 후 출혈 21%↓(RR 0.79, dabigatran 주도), 둘 다 무항응고 대비 ~3배
 - [[drug/anticoagulants/yee-2019-emergency-reversal-of-anticoagulation]] — Yee 2019 · narrative-review · 응급실 항응고 역전 총정리: 와파린 비타민 K 정맥 10 mg(작용 1–2h·최대 4–6h)±4F-PCC(10–30분), LMWH 프로타민 1 mg/1 mg(8h 이내, ~60% 역전), 다비가트란 이다루시주맙 5 g, Xa 억제제 안덱사넷
@@ -2375,6 +2377,8 @@ tags: []
 - [[endodontics/fan-2025-perioendo-treatment-sequence-srma]] — Fan 2025 · sr+ma · 치주-근관 복합 병소 치료 순서 SR+MA (16편, 1,468케이스): 근관 우선이 치주 우선 대비 PD(MD -1.07mm)·CAL(+0.99mm)·치아 생존(RR 1.22) 모두 유의 우수; 단 I²=91–98% 높은 이질성
 
 ## 근관치료 — 생활치수치료 (Endodontics: Vital Pulp Therapy)
+- [[endodontics/vpt/moretto-2025-patient-age-vital-pulp-therapy-sr-ma]] — Moretto 2025 · sr+ma (abstract-only) · 환자 나이와 VPT: 직접치수복조는 40세 미만 유리(OR 4.85), 부분·전체 치수절단은 무관(HR 1.02) (DOI 10.1111/iej.14223)
+- [[endodontics/vpt/nassri-2025-full-pulpotomy-human-histology-three-calcium-silicate-cements-rct]] — Nassri 2025 · rct(사람 조직학, 소구치 60개): SIP 전부 치수절단술 MTA·Biodentine·TotalFill 유의차 없음, 6개월 완전 상아교 0/30
 - [[endodontics/vpt/lopes-2021-vital-nonvital-pulp-therapy-primary-dentition-umbrella]] — Lopes 2021 · sr(umbrella, SR 33편, PMC 풀텍스트) · 유치 생활/실활 치수치료 방법론 질 평가 — 3편 critically low·9편 low·17편 moderate·6편 high; 근거 질 중등도, 표준화 임상 프로토콜 위한 고품질 SR 추가 필요 (DOI 10.3390/jcm11010085)
 - [[endodontics/vpt/aapd-2024-vital-pulp-therapy-primary-teeth-guideline]] — AAPD 2024 유치 VPT 가이드라인 — MTA 치수절단 1차 권고, formocresol 대안으로 허용, Ca(OH)₂ IPC·DPC 사용 가능.
 - [[endodontics/vpt/chawla-2026-pulpotomy-vs-pulpectomy-primary-teeth-sr-ma]] — Chawla 2026 · sr+ma (abstract-only) · 유치 비가역성 치수염 펄포토미 vs 펄펙토미: 방사선(RR 1.35, 0.67–2.73; I²=96%)·임상(RR 1.06, 0.95–1.18) 성공 차이 無(12mo) — 단 2편·확실성 매우 낮음, 펄포토미가 minimally invasive 대안 가능성 (DOI 10.1016/j.jdent.2026.106329)
@@ -4437,6 +4441,7 @@ tags: []
 - [[immediate-implant/molar-septum/atieh-2025-pre-extractive-vs-postextractive-immediate-molar]] — SR+MA, 4 RCTs, n=82; pre-extractive inter-radicular site prep for mandibular molar IIP: higher ISQ at placement (MD +3.39, p<.0001), better central positioning (RR 0.05); ISQ advantage lost by 3–6 months; low certainty evidence (Atieh 2025)
 
 ## Batch ingest (added 2026-06-14, batch d) — peri-implant soft-tissue augmentation efficacy SR/MAs
+- [[implants/soft-tissue/avila-ortiz-2026-autogenous-graft-vs-substitutes-peri-implant-nma]] — 40 RCT SR+NMA: 점막두께는 CTG 1위(ADM과 유의차 없음), 각화점막폭은 APF+FMG 우세, 대체재는 술후 불편감 적음; 즉시식립 특화 아님 [sr+ma]
 
 ### implants — soft-tissue augmentation efficacy (KM width / mucosal thickness)
 - [[implants/soft-tissue/valles-2022-soft-tissue-augmentation-tissue-thickening-implants-sr-ma]] — SR+MA (DGI/SEPA/Osteology suppl): CTG gains soft-tissue thickness +0.64 mm vs no graft, +0.51 mm vs substitutes; superior PES; MBL equal [sr+ma]
