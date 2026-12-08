@@ -158,7 +158,7 @@ LDS significantly outperformed PICN on static post-fatigue fracture load (p=0.00
 
 ## Gaps & Future Research
 
-- All five sources cap out at 3 years (clinical: Le, Pjetursson) or are in-vitro/FEA proxies (Talmazov, Spitznagel, Comba) — none report 5–10 year implant-supported ceramic superstructure fracture differentiation, which is precisely where material differences are expected to diverge (per Pjetursson's own stated limitation).
+- All six sources cap out at 3 years (clinical: Le, Pjetursson; Gohil at 12 months) or are in-vitro/FEA proxies (Talmazov, Spitznagel, Comba) — none report 5–10 year implant-supported ceramic superstructure fracture differentiation, which is precisely where material differences are expected to diverge (per Pjetursson's own stated limitation).
 - No study in this set directly fatigue-tests implant-supported (vs tooth-supported) monolithic zirconia crowns/FDPs under the same thickness-gradient protocol as Spitznagel — the thickness×design interaction is established for tooth-borne molar restorations but not confirmed for the implant-abutment-crown assembly specifically, where screw-access channels further reduce effective ceramic bulk in some designs.
 - Talmazov's FEA assumes 100% osseointegration and isotropic bone — no micromotion, no long-term remodeling; cannot be extrapolated to superstructure material choice directly, only to the general stiffness-transduction principle.
 - No head-to-head in this set directly compares lithium disilicate vs zirconia implant-supported multi-unit FDPs under standardized fatigue protocols with implant-specific loading (off-axis, screw-access-channel geometry).
