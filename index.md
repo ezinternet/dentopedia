@@ -12,6 +12,7 @@ tags: []
 ---
 
 ## 임플란트 — 디자인·생존율·실패위험 (Implants: Design / Survival / Risk)
+- [[implants/mbl/alkimavicius-2026-immediate-implant-depth-4mm-vs-6mm-rct]] — Alkimavicius 2026 · rct (70개 즉시식립 대구치·소구치, 1년, J Prosthodont, abstract-only): 협측 치은연 하방 6 mm vs 4 mm 식립 시 MBL 0.12 vs 0.54 mm (p<0.001), PD·PI·BOP 차이 없음 — 후방 즉시식립에서 깊은 식립 우위, 심미영역·타 디자인 일반화 불가 (DOI 10.1111/jopr.70189)
 - [[implants/survival/boroomand-2026-alcohol-consumption-dental-implant-failure-sr-ma]] — Boroomand 2026 · sr+ma (관찰연구 9편, 연구당 54–747명) · 음주-임플란트 실패: 전체 음주 OR 0.87(NS)이지만 **과량 OR 2.78** (2.08–3.91), 저·중등도 OR 0.40은 교란 경고 — "음주 여부"가 아니라 "과량"이 신호 (DOI 10.1007/s10006-026-01531-x, 초록만)
 - [[implants/survival/bhatia-2024-alcohol-consumption-implant-success-retrospective]] — Bhatia 2024 · retrospective (2010–2022, 표본수 미기재) · 주위염 발생률 **과량 46.2% vs 저·중등도 11.5%**; 중등도 −79.1%(P=0.0365)·저용량 −51.3%(P=0.026); 주위염 중앙 발생 31.3±22.2개월 (DOI 10.4103/jpbs.jpbs_430_23)
 - [[implants/survival/de-deco-2015-extended-alcohol-intake-osseointegration-rats]] — de Deco 2015 · animal (래트 35→n=27) · 음주 **기간** 3·4·5·6개월 ↑ → 직접 골-임플란트 접촉률(BIC) ↓, 치근단부 결손 최대; 혈청 Ca 불변·P 상승 (DOI 10.1563/AAID-JOI-D-13-00111, 초록만)
@@ -49,7 +50,7 @@ tags: []
 - [[implants/survival/mosaddad-2023-dental-implants-systemic-sclerosis-sr]] — Mosaddad 2023 · sr · 전신경화증(scleroderma) 임플란트 SR(37명/153임플란트): 생존 89–100%, SSc 자체 영향 없음, 소구증(microstomia) 관리 핵심 (DOI 10.1002/iid3.812)
 - [[implants/ruhstorfer-2024-customized-vs-conventional-healing-abutments-sr]] — Ruhstorfer 2024 · sr · **맞춤형 치유지대주(customized healing abutment)** SR(5편/190임플란트, 생존 100%): 통상형 대비 치주조직·심미 개선 경향·통증↓·단점 없음 (DOI 10.1186/s40729-024-00581-8)
 - [[implants/rios-santos-2020-one-abutment-one-time-rct]] — Ríos-Santos 2020 · rct · 다기관 RCT(147명/231임플란트): one-abutment-one-time(최종지대주 수술 시 장착, 반복 분리 안 함) vs 반복분리 — MBL/ISQ 차이 없음; 지대주 높이 2mm>1mm (DOI 10.3390/ijerph17249453)
-- [[implants/siegenthaler-2022-convex-emergence-profile-mucosal-recession-rct]] — Siegenthaler 2022 · rct · 전치부 임플란트: 볼록(convex) emergence profile이 12개월 점막퇴축 64% vs 오목(concave) 14%(OR 12.69) → 오목/평탄 권장 (DOI 10.1111/jcpe.13696)
+- [[implants/soft-tissue/siegenthaler-2022-convex-emergence-profile-mucosal-recession-rct]] — Siegenthaler 2022 · rct · 전치부 임플란트: 볼록(convex) emergence profile이 12개월 점막퇴축 64% vs 오목(concave) 14%(OR 12.69) → 오목/평탄 권장 (DOI 10.1111/jcpe.13696)
 - [[implants/wang-2022-buccal-emergence-profile-peri-implant-rct]] — Wang 2022 · rct · 협측 emergence profile 설계가 12개월 퇴축 감소(0.13 vs 0.63mm, p=0.006); ~32° 각도가 40°보다 우수 (DOI 10.1111/cid.13088)
 - [[implants/canullo-2020-titanium-abutment-surface-peri-implant-tissue-ma]] — Canullo 2020 · sr+ma · 티타늄 지대주 표면개질 SR+MA(10편/6 pooled): 단기 연조직 지표(PI/BoP/PD) 차이 없음, 장기는 상충 (DOI 10.1007/s00784-020-03210-x)
 - [[implants/mourao-2025-tapered-vs-cylindrical-implants-early-healing-rct]] — Mourão 2025 · rct · EBD critical summary: tapered vs cylindrical 임플란트 초기치유 RCT 평가 — tapered가 삽입토크 높고 cylindrical이 6주 ISQ/IST 높음, 술식 > 매크로지오메트리 (DOI 10.1038/s41432-025-01202-y)
