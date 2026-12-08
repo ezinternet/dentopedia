@@ -3,7 +3,8 @@ title: "Comparison of implant placement and loading protocols for single anterio
 authors: Qian X, Vánkos B, Kelemen K, Gede N, Varga G, Hegyi P, Gerber G, Hermann P, Joób-Fancsaly A, Mikulás K
 year: 2024
 date: 2024-12-01
-doi: 10.1016/j.prosdent.2024.07.001
+doi: 10.1016/j.prosdent.2024.05.033
+pmid: 39054170
 source: qian-2024-anterior-maxillary-implants-placement-loading-nma.md
 category: [immediate-implant]
 evidence_level: sr+ma
