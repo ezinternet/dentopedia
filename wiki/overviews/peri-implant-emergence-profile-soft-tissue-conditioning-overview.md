@@ -16,7 +16,7 @@ tags: [emergence-profile, critical-contour, subcritical-contour, customized-heal
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - 핵심: 임플란트 출현윤곽(Emergence Profile) 설계와 맞춤 연조직 컨디셔닝 6편 종합 — 개념틀(gomez-meda) → 실행 장치(ruales-carrera·azpiazu-flores) → 캡처 근거(li) → 주변 임상(han·lim).
+> - 핵심: 임플란트 출현윤곽(Emergence Profile) 설계와 맞춤 연조직 컨디셔닝 13편 종합 — 개념틀(gomez-meda) → 실행 장치(ruales-carrera·azpiazu-flores·kim 2026·miselli) → 캡처 근거(li·monaco) → 주변 임상(han·lim) → 연조직·골 증대 축(rios-osorio SR+MA·blaskovic·le·lee 2025 동물).
 > - 개념틀 (gomez-meda 2021, narrative): 심미생물학적 윤곽(Esthetic Biological Contour, EBC) **4-zone** — Zone1 임플란트-지대주 계면, Zone2 준임계윤곽(Sub-critical), Zone3 임계윤곽(Critical), Zone4 치은연상.
 > - 결정적 원칙: **임계윤곽(Zone3) 볼록도↑ → 치은연 근단측 이동(퇴축 위험), 오목도↑ → 치은연 치관측 상승**; **준임계윤곽(Zone2)은 오목~중립이 치조정골 안정**, 볼록하면 골소실·염증↑.
 > - 인용 벤치마크: 골수준(Bone-level) 임플란트 **1~3mm 치조정하(sub-crestal)** 식립, 생물학적 폭(Biologic Width) **~3~4mm**, 협측 연조직 **≥2mm** → 치조정골 안정(Linkevicius), 지대주 높이 **≥3mm** → 골소실 방지(Galindo-Moreno).
