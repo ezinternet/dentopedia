@@ -12,6 +12,7 @@ tags: []
 ---
 
 ## 임플란트 — 디자인·생존율·실패위험 (Implants: Design / Survival / Risk)
+- [[implants/soft-tissue/endres-2025-convex-concave-emergence-profile-3year-rct]] — Endres 2025 · rct · 전치부 임플란트 볼록 vs 오목 emergence profile 3년 추적(Siegenthaler 2022 동일 RCT): 퇴축 볼록 46.7% vs 오목 13.3%(OR 7.3, 95% CI 1.02–52.14; ITT OR 4.8, p=0.072), 1→3년 변화 유의하지 않음 → 군간 차이는 첫 1년에 형성 (DOI 10.1111/jcpe.70018)
 - [[implants/soft-tissue/tavelli-2026-critical-mucosal-thickness-soft-tissue-margin-5year]] — Tavelli 2026 · prospective 5년 (133 임플란트/124명, 초음파): PSTD 유병률 51.1→74.4%, 신규 발생 47.7%; 기저 MT3 ≥2.23 mm 37/37 안정 (Youden 2.01 mm, AUC 0.998, CI 없음, 동일 자료 도출 — 가설생성 수준); MT3가 KM·BBT보다 우세(단변량) (DOI 10.1002/jper.70159)
 - [[implants/mbl/alkimavicius-2026-immediate-implant-depth-4mm-vs-6mm-rct]] — Alkimavicius 2026 · rct (70개 즉시식립 대구치·소구치, 1년, J Prosthodont, abstract-only): 협측 치은연 하방 6 mm vs 4 mm 식립 시 MBL 0.12 vs 0.54 mm (p<0.001), PD·PI·BOP 차이 없음 — 후방 즉시식립에서 깊은 식립 우위, 심미영역·타 디자인 일반화 불가 (DOI 10.1111/jopr.70189)
 - [[implants/survival/boroomand-2026-alcohol-consumption-dental-implant-failure-sr-ma]] — Boroomand 2026 · sr+ma (관찰연구 9편, 연구당 54–747명) · 음주-임플란트 실패: 전체 음주 OR 0.87(NS)이지만 **과량 OR 2.78** (2.08–3.91), 저·중등도 OR 0.40은 교란 경고 — "음주 여부"가 아니라 "과량"이 신호 (DOI 10.1007/s10006-026-01531-x, 초록만)
