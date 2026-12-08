@@ -16,7 +16,7 @@ tags: [pdrn, polydeoxyribonucleotide, a2a-receptor, bone-regeneration, soft-tiss
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - PDRN(폴리데옥시리보뉴클레오티드, Polydeoxyribonucleotide) 치과 적용 21편 종합 spine. 연어/송어 정자 유래 50–1500 kDa DNA fragment. 2026-11-21 서베일런스 신규 3편 반영(TMJ 포함 근골격계 SR · 상용 제형 head-to-head · 비치과 성장판 기전).
+> - PDRN(폴리데옥시리보뉴클레오티드, Polydeoxyribonucleotide) 치과 적용 22편 종합 spine. 연어/송어 정자 유래 50–1500 kDa DNA fragment. 2026-11-21 서베일런스 신규 3편 반영(TMJ 포함 근골격계 SR · 상용 제형 head-to-head · 비치과 성장판 기전).
 > - 기전은 인과적으로 입증됨 — A2A 아데노신 수용체(항염·혈관신생) + 뉴클레오티드 구제경로(DNA 합성). Bitto 2013에서 A2A 길항제(DMPX)가 효과를 소실시켜 receptor-mediated 확정(단 rat 치주염 모델). 2026-11 신규 Jeong 2026은 **두 번째 길항제 확인**(ZM241385가 간 JAK2-STAT5/IGF-1 축 차단)을 더했으나 **비치과 전신 성장판 모델** — 치과 재생으로 외삽 금지.
 > - 근거가 둘로 갈림: **진통·항염은 human 근거, 재생은 전부 preclinical(animal·in vitro)**. 재생 claim의 human RCT는 0편. 진통 축에 2026-11 신규 근골격계 SR(13,267건 → 38편)이 GRADE low~very low로 보강 — 그룹 내 개선≠그룹 간 효과, 부위·HA 비교군에 따라 상이.
 > - 재생 효과는 **zone-specific·outcome-specific·시간 전엽**: 신생골 면적/비율은 ↑하나 골-임플란트 접촉률(Bone-to-Implant Contact, BIC)·BAFO는 무차이; 효과가 슈나이더막 근접 apical zone에만 국한(Lee 2023 sinus: BIC apical 76.7% vs 55.6%, p=0.038); 초기(2–4주)에 몰리고 종점에서 격차 축소(Ko 2024 ARP·Lim 2025 endosinus).
@@ -29,7 +29,7 @@ tags: [pdrn, polydeoxyribonucleotide, a2a-receptor, bone-regeneration, soft-tiss
 
 ## Three-line Summary
 
-Synthesis of 21 wiki papers on polydeoxyribonucleotide (PDRN) in dentistry across mechanism (A2A adenosine receptor activation + nucleotide salvage pathway, receptor-mediated causality confirmed by A2A antagonist blockade in rat model and, newly, in a cross-domain hepatic growth axis), analgesic/anti-inflammatory use, and regenerative applications in bone/soft tissue/TMJ.
+Synthesis of 22 wiki papers on polydeoxyribonucleotide (PDRN) in dentistry across mechanism (A2A adenosine receptor activation + nucleotide salvage pathway, receptor-mediated causality confirmed by A2A antagonist blockade in rat model and, newly, in a cross-domain hepatic growth axis), analgesic/anti-inflammatory use, and regenerative applications in bone/soft tissue/TMJ.
 
 The evidence splits sharply by endpoint: analgesic/anti-inflammatory is the strongest human-evidence claim (1 dental RCT for post-extraction pain, 1 TMJ prolotherapy retrospective cohort n=66, 2 non-dental SR/MAs including tendon SMD −1.43, plus a 2026 musculoskeletal SR of 13,267→38 studies where TMJ is one of seven sites and GRADE certainty is low to very low), while all regenerative claims remain entirely animal/in-vitro, are zone-specific and outcome-specific (new bone area ↑ but BIC/BAFO unchanged; KT height ↑ but soft-tissue volume unchanged), and are temporally front-loaded (early acceleration that narrows toward endpoint); Jeon 2026 (MC3T3-E1 + primary BMM osteoclasts, in vitro) dissects the mechanistic selectivity: PDRN promotes osteoblast differentiation (Runx2↑, ALP↑, mineralization↑) without affecting osteoclastogenesis — a **selective anabolic** profile via A2A→Wnt/β-catenin→Runx2, explaining the consistent early new-bone-area gain without BIC improvement; dose is non-linear (RUNX2 peak at 25 µg/mL, COL1A1 at 75 µg/mL), a 2026 rabbit calvarial head-to-head (16 rabbits, four 6-mm defects) gives the first direct comparison of three commercial formulations (PDRN-A highest BV/TV at 2 and 6 weeks) — partially filling the long-flagged formulation-standardization gap, still preclinical — and autograft replacement is not supported.
 
@@ -37,7 +37,7 @@ PDRN is a rationale low-cost, low-risk adjunct — especially for pain/inflammat
 
 ## 세줄요약
 
-폴리데옥시리보뉴클레오티드(PDRN) 치과 적용 21편 종합 — 기전(A2A 아데노신 수용체 + 뉴클레오티드 구제경로, A2A 길항제로 수용체 매개 확인 — rat 치주염 DMPX + 비치과 간 JAK2-STAT5/IGF-1 축 ZM241385)·진통/항염·골/연조직/턱관절(TMJ) 재생 적용 통합.
+폴리데옥시리보뉴클레오티드(PDRN) 치과 적용 22편 종합 — 기전(A2A 아데노신 수용체 + 뉴클레오티드 구제경로, A2A 길항제로 수용체 매개 확인 — rat 치주염 DMPX + 비치과 간 JAK2-STAT5/IGF-1 축 ZM241385)·진통/항염·골/연조직/턱관절(TMJ) 재생 적용 통합.
 
 근거가 결과 지표에 따라 갈린다: 진통·항염은 가장 강한 human 근거(치과 RCT 1 + TMJ 후향코호트 1 + 비치과 SR/MA 2 + 신규 근골격계 SR 1편[13,267→38편, TMJ 7부위 중 하나, GRADE low~very low]), 재생 효과는 전부 동물·in vitro이며 zone·outcome 한정(신생골 면적↑이나 BIC/BAFO 무차이, 각화치은 높이↑이나 연조직 부피 무효), 초기 가속 후 종점에서 격차 축소; 용량 비선형(RUNX2 최적 25 µg/mL·COL1A1 75 µg/mL), 신규 토끼 두개골 head-to-head가 상용 3제형 최초 직접 비교(PDRN-A 최고 BV/TV)로 제형 표준화 공백 일부 해소, 자가이식 대체 미지지.
 
@@ -45,7 +45,7 @@ PDRN is a rationale low-cost, low-risk adjunct — especially for pain/inflammat
 
 ## Summary
 
-본 페이지는 `wiki/pdrn/` 21편(narrative review 2 · scoping review 1 · sr 3 · in vitro 2 · animal in vivo 9 · in-vivo 기전 1 · human RCT 1 · retrospective 1) 전체의 종합 spine이다. 2026-05-31 신규 7편 ingest로 10→17편 확장됐고(골재생 2: lim-2025 endosinus·ko-2024 ARP / TMJ 2: ku-2025 narrative·choi-2026 retrospective / MRONJ 기전 1: pachhapure-2025 / 비치과 cross-domain 2: gwak-2021 tendon·kim-2019 knee), 2026-11-21 서베일런스 신규 3편 ingest로 17→21편으로 재확장됐다(비치과 근골격계 SR 1: lee-2026 Front Pharmacol / 상용 제형 head-to-head animal 1: lee-2026 JPIS / 비치과 전신 성장판 기전 1: jeong-2026 Molecules). 본 페이지가 종합 spine을 유지한다.
+본 페이지는 PDRN 22편(narrative review 3 · sr 2 · sr+ma 2 · in vitro 3 · animal in vivo 9 · in-vivo 기전 1 · human RCT 1 · retrospective 1) 전체의 종합 spine이다. 2026-05-31 신규 7편 ingest로 10→17편 확장됐고(골재생 2: lim-2025 endosinus·ko-2024 ARP / TMJ 2: ku-2025 narrative·choi-2026 retrospective / MRONJ 기전 1: pachhapure-2025 / 비치과 cross-domain 2: gwak-2021 tendon·kim-2019 knee), 2026-11-21 서베일런스 신규 3편 ingest로 17→21편으로 재확장됐고(비치과 근골격계 SR 1: lee-2026 Front Pharmacol / 상용 제형 head-to-head animal 1: lee-2026 JPIS / 비치과 전신 성장판 기전 1: jeong-2026 Molecules), 이후 in vitro 기전 1(jeon-2026)이 더해져 22편이 됐다. NSAID 대안으로 인용한 Moore 2015는 PDRN 논문이 아니므로 집계 제외. 본 페이지가 종합 spine을 유지한다.
 
 PDRN은 salmon/trout sperm 유래 50–1500 kDa DNA fragment로, (1) adenosine 생성 → A2A 수용체 활성화(항염·혈관신생), (2) deoxyribonucleotide salvage pathway → DNA 합성 촉진의 두 축으로 작동한다. 치과에서는 골재생 adjunct, 연조직 보강(각화치은·gingival phenotype), 발치 후 통증·치유, TMJ prolotherapy, MRONJ 보조로 시도된다.
 
