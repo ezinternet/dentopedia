@@ -2,7 +2,7 @@
 title: "임플란트·변연골소실 — mbl"
 authors: navigation
 year: 2026
-date: 2026-11-30
+date: 2026-12-08
 doi: N/A
 source: navigation
 category: implants/mbl
@@ -15,20 +15,20 @@ tags: [navigation, category-index, mbl]
 > [!summary] 한국어 핵심요약
 > - **분야**: 임플란트·변연골소실
 > - **범위**: Marginal bone loss (MBL) / crestal bone loss — platform switching (PS vs PM), bone-level vs tissue-level MBL, implant-tooth proximity bone loss, emergence angle, inter-implant distance, risk-factor umbrella SRs
-> - **수록 논문**: 91편
+> - **수록 논문**: 93편
 
 ## Three-line Summary
 
 **Scope**: Marginal bone loss (MBL) / crestal bone loss — platform switching (PS vs PM), bone-level vs tissue-level MBL, implant-tooth proximity bone loss, emergence angle, inter-implant distance, risk-factor umbrella SRs
-**Indexed papers**: 91 papers in `wiki/implants/mbl/`.
+**Indexed papers**: 93 papers in `wiki/implants/mbl/`.
 
 ## 세줄요약
 
 **분야**: 임플란트·변연골소실
-**수록 논문**: 91편
+**수록 논문**: 93편
 **하위 카테고리**: 없음
 
-## Papers in this Category (91)
+## Papers in this Category (93)
 
 | Paper |
 |---|
@@ -36,6 +36,7 @@ tags: [navigation, category-index, mbl]
 | [[abayov-2026-one-abutment-one-time-versus|One-Abutment-One-Time vs Repeated Abutments Disconnections in Platform-Switched Conical Connection Dental Implants: SR+MA]] |
 | [[al-amri-2016-crestal-bone-loss-submerged|Crestal bone loss around submerged and nonsubmerged dental implants: A systematic review]] |
 | [[al-zahrani-2018-stability-bone-loss-submerged-nonsubmerged-diabetic|Stability and bone loss around submerged and non-submerged implants in diabetic and non-diabetic patients: a 7-year follow-up]] |
+| [[alkimavicius-2026-immediate-implant-depth-4mm-vs-6mm-rct|The influence of implant placement depth on peri-implant tissues in immediate implant placement: A randomized controlled clinical trial with 1-year follow-up]] |
 | [[alrabeah-2016-effect-platform-switching-metal-ion|The effect of platform switching on the levels of metal ion release from different implant-abutment couples]] |
 | [[atieh-2010-platform-switching-marginal-bone-preservation|Platform switching for marginal bone preservation around dental implants: a systematic review and meta-analysis]] |
 | [[atieh-2023-emergence-angle-contour-marginal-bone-loss-sr-ma|Influence of implant restorative emergence angle and contour on peri-implant marginal bone loss: A systematic review and meta-analysis]] |
@@ -65,6 +66,7 @@ tags: [navigation, category-index, mbl]
 | [[hermann-2001-influence-size-microgap-crestal|Influence of the size of the microgap on crestal bone changes around titanium implants. A histometric evaluation of unloaded non-submerged implants in the canine mandible]] |
 | [[hurzeler-2007-peri-implant-bone-level-platform-switched|Peri-implant bone level around implants with platform-switched abutments: Preliminary data from a prospective study]] |
 | [[juan-montesinos-2022-platform-switching-conventional-sr-ma|Comparative Study by Systematic Review and Meta-Analysis of the Peri-Implant Effect of Two Types of Platforms: Platform-Switching versus Conventional Platforms]] |
+| [[kanayama-2024-implant-blades-cortical-pressure-mbl-dogs|Influence on marginal bone levels at implants equipped with blades aiming to control the lateral pressure on the cortical bone. An experimental study in dogs]] |
 | [[kim-2022-abutment-connection-mbl-survival|Long-term effect of implant-abutment connection type on marginal bone loss and survival of dental implants]] |
 | [[kumar-2021-marginal-bone-level-changes-meta-analysis|A meta analysis for evaluation of marginal bone level changes at dental implants]] |
 | [[lazzara-2006-platform-switching-new-concept|Platform Switching: A New Concept in Implant Dentistry for Controlling Postrestorative Crestal Bone Levels]] |
