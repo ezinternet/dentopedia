@@ -6,7 +6,7 @@ date: 2026-08-31
 doi: 10.1136/bmjopen-2026-119635
 source: ron-canelos-2026-immediate-versus-delayed-dental-implant.md
 category: immediate-implant
-evidence_level: sr+ma
+evidence_level: narrative-review
 pmid: "42674793"
 pmcid: "PMC13536054"
 text_path: /Users/oracleneo/llm-wiki/papers/ron-canelos-2026-immediate-versus-delayed-dental-implant.txt
