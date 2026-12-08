@@ -2,7 +2,7 @@
 title: "즉시식립·심미연조직 — esthetic-soft-tissue"
 authors: navigation
 year: 2026
-date: 2026-11-22
+date: 2026-12-08
 doi: N/A
 source: navigation
 category: immediate-implant/esthetic-soft-tissue
@@ -15,20 +15,20 @@ tags: [navigation, category-index, esthetic-soft-tissue]
 > [!summary] 한국어 핵심요약
 > - **분야**: 즉시식립·심미연조직
 > - **범위**: Immediate implant esthetic & soft-tissue outcomes — immediate provisionalization, connective-tissue/soft-tissue grafting (SCTG/CTG), midfacial recession & papilla, pink esthetic score, buccal-dehiscence esthetic, esthetic-zone selection criteria
-> - **수록 논문**: 78편
+> - **수록 논문**: 79편
 
 ## Three-line Summary
 
 **Scope**: Immediate implant esthetic & soft-tissue outcomes — immediate provisionalization, connective-tissue/soft-tissue grafting (SCTG/CTG), midfacial recession & papilla, pink esthetic score, buccal-dehiscence esthetic, esthetic-zone selection criteria
-**Indexed papers**: 78 papers in `wiki/immediate-implant/esthetic-soft-tissue/`.
+**Indexed papers**: 79 papers in `wiki/immediate-implant/esthetic-soft-tissue/`.
 
 ## 세줄요약
 
 **분야**: 즉시식립·심미연조직
-**수록 논문**: 78편
+**수록 논문**: 79편
 **하위 카테고리**: 없음
 
-## Papers in this Category (78)
+## Papers in this Category (79)
 
 | Paper |
 |---|
@@ -81,6 +81,7 @@ tags: [navigation, category-index, esthetic-soft-tissue]
 | [[martins-2024-facial-bone-wall-immediate-implant-esthetic|Is the facial bone wall critical to achieving esthetic outcomes in immediate implant placement with immediate restoration? A systematic review]] |
 | [[nassani-2025-immediate-vs-delayed-implant-bony-defect-commentary|Immediate versus delayed single-tooth implant placement in bony defect sockets in the aesthetic zone: Is an intact buccal wall necessary?]] |
 | [[nechita-2026-guided-provisionalization-emergence-profile-esthetic-zone|Digitally Planned and Guide-Delivered Provisionalization for Emergence Profile Shaping in the Esthetic Zone: Clinical Outcomes and Complications in a Retrospective Single-Arm Cohort Study]] |
+| [[nerkar-2026-vestibular-socket-therapy-immediate-implant-sr-ma|Vestibular socket therapy—an approach to preserve the hard and soft tissues around immediate implants: a systematic review and meta-analysis]] |
 | [[ostman-2020-macro-hybrid-implant-anterior-postextraction|Clinical Outcomes of Maxillary Anterior Postextraction Socket Implants with Immediate Provisional Restorations Using a Novel Macro-Hybrid Implant Design: An 18- to 24-Month Single-Cohort Prospective Study]] |
 | [[parvini-2023-loading-grafting-immediate-implants-minipigs|Influence of loading and grafting on hard- and soft-tissue healing at immediately placed implants: An experimental study in minipigs]] |
 | [[peitsinis-2025-implant-placement-timing-loading-protocols|Optimizing Implant Placement Timing and Loading Protocols for Successful Functional and Esthetic Outcomes: A Narrative Literature Review]] |
