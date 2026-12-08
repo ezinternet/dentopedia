@@ -38,7 +38,7 @@ The Ercoli-vs-Schätzle tension resolves as idealized hygiene vs real-world main
 
 ## 세줄요약
 
-7편 종합 — 수복 변연과 치주의 관계는 ① 생물학적 폭경/SCTA(Hamasni 2017 임상값 1.13 mm, 부위 편차 큼), ② 변연 위치(치은연상 최선, 치은연하는 탁월한 위생 시에만), ③ 변연 적합·외형(부적합·overhang이 biofilm→골소실 cascade 유발), ④ finish line 디자인(수평 vs 수직 BOPT)이라는 4축의 상호작용 결과이다.
+8편 종합 — 수복 변연과 치주의 관계는 ① 생물학적 폭경/SCTA(Hamasni 2017 임상값 1.13 mm, 부위 편차 큼), ② 변연 위치(치은연상 최선, 치은연하는 탁월한 위생 시에만), ③ 변연 적합·외형(부적합·overhang이 biofilm→골소실 cascade 유발), ④ finish line 디자인(수평 vs 수직 BOPT)이라는 4축의 상호작용 결과이다.
 
 Schätzle 2001 26년 코호트는 치은연하 변연이 모든 7회 조사에서 치은지수 악화(p<0.001)를 보였고, Lamichhane 2025 구개분리 설계(n=95)는 지대치가 비지대치보다 PI·GI·PD·CAL 모두 유의하게 나빴으나(p<0.001) 변연 위치 자체는 비유의 — 위생·적합·기간이 위치를 압도한다.
 
