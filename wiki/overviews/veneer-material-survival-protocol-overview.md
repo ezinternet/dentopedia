@@ -16,7 +16,7 @@ tags: [veneer, laminate-veneer, feldspathic, lithium-disilicate, zirconia, survi
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - 핵심: 라미네이트 비니어(Laminate Veneer) 10편 종합(SR+MA 5편 포함) — 재료 선택·생존율·적응증·접착 프로토콜.
+> - 핵심: 라미네이트 비니어(Laminate Veneer) 20편 종합(SR+MA 5편 포함) — 재료 선택·생존율·적응증·접착 프로토콜.
 > - 반직관적 핵심 발견: 모든 세라믹 재료의 장기 생존율은 통계적으로 유사(93~97%)하나, 합병증 부담이 재료를 극명하게 가름.
 > - 생존율(Klein 2025, 29편·7,753 비니어, 최대 20.7년): 장석(Feldspathic) 96.13%, LRGC 93.70%, 리튬디실리케이트(Lithium Disilicate, LDS) 96.81%, 지르코니아 100%(단 2.6년).
 > - LDS 선호 이유는 생존이 아니라 합병증 — 10.4년 기술적 합병증이 장석 41.48% vs LDS 6.1%(약 7배 차이); 생물학적 합병증도 동일 gradient.
