@@ -2,7 +2,7 @@
 title: "생활치수요법(VPT) — 적응증·재료·술식 의사결정 ladder"
 authors: Synthesis (Damian Lee)
 year: 2026
-date: 2026-06-06
+date: 2026-12-08
 doi: N/A
 source: N/A
 category: overviews
@@ -10,13 +10,13 @@ evidence_level: synthesis
 pdf_path: N/A
 pdf_filename: N/A
 source_collection: internal
-tags: [VPT, vital-pulp-therapy, direct-pulp-capping, pulpotomy, MTA, Biodentine, calcium-hydroxide, Endoseem, ESE, decision-ladder]
+tags: [VPT, vital-pulp-therapy, direct-pulp-capping, pulpotomy, MTA, Biodentine, calcium-hydroxide, Endoseem, ESE, decision-ladder, tertiary-dentin, reactionary-dentin, reparative-dentin, dentin-bridge]
 ---
 
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - 생활치수요법(Vital Pulp Therapy, VPT) 13편 종합(6 SR+MA/NMA, 2 RCT, 1 consensus, 1 prospective, 1 in-vitro, 2 narrative-review incl. 1 clinical lecture).
+> - 생활치수요법(Vital Pulp Therapy, VPT) 20편 종합(6 SR+MA/NMA, 3 RCT, 1 consensus, 1 prospective, 1 in-vitro, 1 사람 조직형태계측, 7 narrative-review incl. 1 clinical lecture). 2026-12-08: 3차 상아질 형성 (Tertiary Dentinogenesis) 기전 논문 6편을 "생물학적 근거" 층으로 추가 — 임상 수치는 바꾸지 않고 **왜 진단·소독이 게이트인지, 상아교 (Dentin Bridge) 지표를 어떻게 읽을지**를 보강.
 > - 가장 중요한 임상 takeaway: 진단이 술식보다 결과를 좌우한다 — 가역성 치수염 진단이 핵심 게이트, 올바르게 선별된 증례 안에서만 재료·술식이 결과를 최적화.
 > - 재료 위계: Biodentine·MTA가 1차 재료; 직접치수복조(DPC)서 수산화칼슘 Ca(OH)₂ 대비 교차비 OR 4.41(Biodentine)·3.02(MTA)(Hatipoglu 2025), SUCRA 순위 Biodentine > MTA > TheraCal > Ca(OH)₂.
 > - Ca(OH)₂는 어떤 VPT 술식에서도 1차 재료로 비권장 — MTA 대비 2.3–2.5배 실패율(Komora 2024); Biodentine·Totalfill은 MTA와 동등.
@@ -27,26 +27,31 @@ tags: [VPT, vital-pulp-therapy, direct-pulp-capping, pulpotomy, MTA, Biodentine,
 > - 진단 게이트: 냉/전기치수검사(EPT) 양성, 자발통·30초 이상 지속통이면 비가역성 → 근관치료; 노출부 출혈이 선홍색·5분내 지혈되면 양호.
 > - 미성숙 치근이 VPT에 유리하나, 성숙 치근도 올바른 진단이면 허용(Taha 2017).
 > - 추적 필수: 6·12·24개월(모든 NMA서 시간 경과로 성공률 감소); 실패 징후 — 통증·종창·누공·치근단 병변·내흡수.
+> - **생물학적 근거 ①: 소독이 수복의 전제** — 수복은 감염·염증이 조절된 뒤에만 일어나고(무균 동물 와동에서만 수복), 병소가 치수에 가까우면 염증이 완전히 가라앉지 않고 저등급 만성화할 수 있다(Farges 2015, 서술 리뷰·대부분 체외/동물). "얼마만큼의 염증까지 수복과 양립하는가"의 임상 역치는 어떤 보유 논문에도 없다 → 진단 게이트는 여전히 임상 진단에 의존.
+> - **생물학적 근거 ②: 두 개의 수복 경로** — 반응성 상아질 (Reactionary Dentin)은 생존한 원래 상아모세포 (Odontoblast)가, 수복성 상아질 (Reparative Dentin)은 상아모세포 사멸 후 치수 전구세포 유래 상아모세포양 세포 (Odontoblast-like Cells)가 만든다(Farges 2015·Lee 2023). 간접치수복조 (IPC)는 앞의 단순한 경로에, 직접치수복조 (DPC)·치수절단술은 뒤의 복잡한 경로(모집·분화·분비 상향)에 기댄다 — ESE 침습도 위계의 생물학적 해석(종합 추론).
+> - **상아교 ≠ 정상 상아질**: 수복성 상아질은 흔히 세관 없는 골양 조직이고(Lee 2023), micro-CT 상아교 완성도(Nowicka 2015)나 상아교 RR(Cabrera-Fernández 2026)은 **존재·두께**를 잴 뿐 세관 구조를 구분하지 못한다. 재료 순위의 상아교 지표는 "경조직 형성"으로 읽고 "생리적 재생"으로 읽지 말 것.
+> - **수산화칼슘 Ca(OH)₂ 기전은 100년 사용에도 불분명**(자극설 ↔ 상아질 기질 생리활성분자 방출설; Sangwan 2013, 초록만) — Kundzina 2017(MTA 우월)과 Hu 2026(동등)의 긴장을 기전으로 풀 수는 없다. 상아질 기질의 TGF-β 등은 우식·와동 처리제·재료 용출로 방출되고 잔존 상아질 두께 (Remaining Dentin Thickness, RDT)가 확산 거리를 정한다(Smith 2001, 초록만·수치 없음).
+> - **연령**: 비노출 5급 와동 RDT 0.5 mm에서도 상아모세포 수는 유지되나 반응성 상아질 분비능은 연령 의존(Murray 2000, 9–17세 27명, 초록만); 상아모세포 노화는 자가포식-리소좀계 (Autophagic-Lysosomal System) 쇠퇴·리포푸신 (Lipofuscin) 축적과 연결(Couve 2013, 초록만). 고령자 VPT 적응증을 정하는 **임상 역치 데이터는 없다**. 기전 상세는 [[overviews/dentin-pulp-complex-dentinogenesis-aging-overview]].
 
 ## Three-line Summary
 
-Synthesis of 13 VPT papers (6 SR+MA/NMA, 2 RCT, 1 consensus, 1 prospective, 1 in-vitro, 2 narrative-review incl. 1 clinical lecture): Biodentine and MTA are first-line materials (OR 4.41 and 3.02 vs Ca(OH)₂ for DPC; SUCRA: Biodentine > MTA > TheraCal > Ca(OH)₂); Ca(OH)₂ is not recommended as first-line for any VPT modality (2.3–2.5× failure rate vs MTA; Komora 2024).
+Synthesis of 20 VPT papers (6 SR+MA/NMA, 3 RCT, 1 consensus, 1 prospective, 1 in-vitro, 1 human histomorphometric, 7 narrative-review incl. 1 clinical lecture): Biodentine and MTA are first-line materials (OR 4.41 and 3.02 vs Ca(OH)₂ for DPC; SUCRA: Biodentine > MTA > TheraCal > Ca(OH)₂); Ca(OH)₂ is not recommended as first-line for any VPT modality (2.3–2.5× failure rate vs MTA; Komora 2024).
 
 Overall VPT success exceeds 93% in a Bayesian NMA with CINeMA grading (Elmsmari 2026, 35 RCTs), with MTA vs Ca(OH)₂ HIGH certainty advantage; within correctly selected reversible-pulpitis cases, material differences diminish — a 3-way RCT (Hu 2026, n=120) found iRoot BP Plus, MTA, and Ca(OH)₂ not significantly different (p=0.6), with proximal lesion the strongest failure predictor (OR 18.18).
 
-Diagnosis of reversible vs irreversible pulpitis is the critical gate: cold/EPT positive without spontaneous pain or >30-second lingering → reversible; bright-red bleeding self-limiting in 5 minutes at exposure → favorable; ESE 2019 provides the procedural hierarchy (IPC → DPC → partial pulpotomy → full pulpotomy → vital pulpectomy).
+Diagnosis of reversible vs irreversible pulpitis is the critical gate: cold/EPT positive without spontaneous pain or >30-second lingering → reversible; bright-red bleeding self-limiting in 5 minutes at exposure → favorable; ESE 2019 provides the procedural hierarchy (IPC → DPC → partial pulpotomy → full pulpotomy → vital pulpectomy). Mechanistic papers explain the gate (repair follows infection control; reactionary vs reparative routes) and warn that "dentin bridge" endpoints measure hard-tissue presence, not tubular physiologic dentin.
 
 ## 세줄요약
 
-13편 종합(6 SR+MA/NMA, 2 RCT, 1 consensus, 1 전향, 1 in-vitro, 2 서술[강의 1 포함]): Biodentine·MTA 1차 재료(DPC에서 Ca(OH)₂ 대비 OR 4.41·3.02; SUCRA: Biodentine > MTA > TheraCal > Ca(OH)₂); Ca(OH)₂는 어떤 VPT 술식에서도 1차 재료 비권장(MTA 대비 2.3–2.5배 실패율; Komora 2024).
+20편 종합(6 SR+MA/NMA, 3 RCT, 1 consensus, 1 전향, 1 in-vitro, 1 사람 조직형태계측, 7 서술[강의 1 포함]): Biodentine·MTA 1차 재료(DPC에서 Ca(OH)₂ 대비 OR 4.41·3.02; SUCRA: Biodentine > MTA > TheraCal > Ca(OH)₂); Ca(OH)₂는 어떤 VPT 술식에서도 1차 재료 비권장(MTA 대비 2.3–2.5배 실패율; Komora 2024).
 
 전체 VPT 성공률 >93%(Elmsmari 2026 Bayesian NMA, 35 RCT; MTA vs Ca(OH)₂ HIGH certainty 우월); 단 올바르게 선별된 가역성 치수염 증례에서는 재료 차이 소멸(Hu 2026 3-way RCT n=120, p=0.6), 근심면 우식이 최강 실패 예측인자(OR 18.18) — 재료 선택보다 증례 선택이 결과를 좌우.
 
-가역성 vs 비가역성 치수염 진단이 핵심 게이트: 냉/EPT 양성·자발통·30초 지속통 없음 → 가역성; 선홍색 노출부 출혈 5분 내 지혈 → 양호; ESE 2019 침습도 위계: IPC → DPC → 부분절단 → 전부절단 → 생활치수절단술 순.
+가역성 vs 비가역성 치수염 진단이 핵심 게이트: 냉/EPT 양성·자발통·30초 지속통 없음 → 가역성; 선홍색 노출부 출혈 5분 내 지혈 → 양호; ESE 2019 침습도 위계: IPC → DPC → 부분절단 → 전부절단 → 생활치수절단술 순. 기전 논문들은 이 게이트의 이유(수복은 감염 조절 뒤에만; 반응성 vs 수복성 경로)를 설명하고, "상아교" 지표는 경조직 존재를 잴 뿐 세관성 생리적 상아질을 뜻하지 않는다고 경고한다.
 
 ## Summary
 
-Vital pulp therapy (생활치수요법, VPT) is the collective term for procedures that preserve viable pulp tissue to maintain tooth vitality and stimulate tertiary dentin formation. The evidence base has matured substantially since 2017: three network meta-analyses (Fasoulas 2023, Komora 2024, Hatipoglu 2025) and one Bayesian NMA with CINeMA grading (Elmsmari 2026) converge on the same material hierarchy, the ESE 2019 position statement provides the procedural framework, and clinical data now cover both pediatric (Chailertvanitkul 2014) and adult (Kundzina 2017, Taha 2017) populations.
+Vital pulp therapy (생활치수요법, VPT) is the collective term for procedures that preserve viable pulp tissue to maintain tooth vitality and stimulate tertiary dentin formation. The evidence base has matured substantially since 2017: three network meta-analyses (Fasoulas 2023, Komora 2024, Hatipoglu 2025) and one Bayesian NMA with CINeMA grading (Elmsmari 2026) converge on the same material hierarchy, the ESE 2019 position statement provides the procedural framework, and clinical data now cover both pediatric ([[endodontics/vpt/chailertvanitkul-2014-ch-mta-partial-pulpotomy-rct]]: 84 cariously exposed permanent molars in children aged 7–10, MTA directionally better than Ca(OH)₂ after partial pulpotomy, small sample) and adult (Kundzina 2017, Taha 2017) populations.
 
 The most important clinical takeaway is that diagnosis drives outcome more than technique. Selecting teeth with reversible pulpitis or incidental mechanical/carious exposure in the absence of signs of irreversible inflammation remains the dominant success predictor — materials and technique optimise outcomes only within a correctly selected case.
 
@@ -117,6 +122,10 @@ No significant difference between materials (p=0.6; log-rank p=0.66). The decisi
 - Bridge formation: Biodentine > MTA > Ca(OH)₂ >> Single Bond Universal
 - SBU showed toxic/inflammatory response — DPC 금기 [in-vitro]
 
+**Resin-modified vs non-resin-modified calcium silicate — Cabrera-Fernández 2026 (SR+MA, 9 RCTs):**
+- TheraCal LC (RM-CSM): clinical/radiographic success equivalent to NRM-CSM at 90, 180 and 360 days, but dentin bridge formation significantly lower at 360 days (RR 0.85, 95% CI 0.76–0.95) [확인]
+- Read with the bridge caveat below: a lower bridge rate with equal clinical success is a signal about hard-tissue induction, not proof of worse pulp survival.
+
 ---
 
 ## Clinical Pearl: Vital Pulpectomy (Jang 2026)
@@ -145,6 +154,25 @@ Before selecting VPT modality, confirm:
 
 ---
 
+## Biological Basis — Why the Gate Is Diagnosis and Disinfection
+
+Six mechanistic papers (added 2026-12-08) do not change any clinical number above. They explain why the ladder is ordered the way it is, and they qualify one common endpoint. Full mechanism: [[overviews/dentin-pulp-complex-dentinogenesis-aging-overview]].
+
+| Ladder decision | Biological rationale | Source | Appraisal |
+|---|---|---|---|
+| Disinfect / remove the bacterial source before expecting repair | Repair happens only once infection and inflammation are controlled; classical animal work saw repair only in germ-free cavities; a lesion close to the pulp can leave low-grade chronic inflammation after treatment | [[endodontics/vpt/farges-2015-pulp-defence-repair-dental-caries]] | Narrative review, mostly in-vitro/animal; no clinical threshold for "how much" inflammation is compatible with repair |
+| IPC before DPC/pulpotomy when the case allows | Reactionary dentin = surviving odontoblasts upregulate secretion (simple); reparative dentin = odontoblasts died, progenitors must home, differentiate into odontoblast-like cells and secrete (complex) | [[endodontics/vpt/farges-2015-pulp-defence-repair-dental-caries]], [[endodontics/anatomy/lee-2023-physiologic-dentin-regeneration-review]] | Mapping the ESE hierarchy onto the two routes is this page's inference [미검증] |
+| Residual dentin over the pulp matters even without exposure | Dentin matrix stores growth factors (TGF-βs) released by caries, cavity conditioners and restorative-material leaching; residual dentin thickness sets the diffusion distance | [[endodontics/vpt/smith-2001-trans-dentinal-stimulation-tertiary-dentinogenesis]] | Abstract-only; no thickness threshold given |
+| Odontoblasts usually survive cavity preparation | In 27 patients aged 9–17, non-exposed Class V cavities with 0.5 mm residual dentin did not reduce odontoblast numbers per pulpal area (28–163 days); reactionary-dentin secretory capacity per area varied with age | [[endodontics/vpt/murray-2000-human-odontoblast-numbers-after-dental-injury]] | Abstract-only; adolescents only, no exposure, no effect sizes; do not extrapolate to exposed or adult pulps |
+| Why Ca(OH)₂ outcomes are hard to interpret | Mechanism of Ca(OH)₂-induced tertiary dentin is still ambiguous after a century: proposals range from direct irritation to release of dentin-bound bioactive molecules | [[endodontics/vpt/sangwan-2013-tertiary-dentinogenesis-calcium-hydroxide-mechanisms]] | Abstract-only; offers no explanation for Kundzina (MTA superior) vs Hu (equivalent) |
+| Older pulps: expect less dentin-forming response | Odontoblasts live for the life of the tooth; autophagic-lysosomal decline (partly lipofuscin) lowers fitness and eventually dentin-maintenance capacity | [[endodontics/anatomy/couve-2013-odontoblast-activity-autophagy-aging]] | Abstract-only, no data; no held paper gives an age cut-off for VPT |
+
+**Dentin bridge ≠ physiologic dentin.** Reparative dentin from odontoblast-like cells is often disorganized, atubular and bone-like; only reactionary dentin from re-activated odontoblasts resembles native tubular dentin ([[endodontics/anatomy/lee-2023-physiologic-dentin-regeneration-review]]). The bridge endpoints used in this ladder (Nowicka micro-CT completeness; Cabrera-Fernández bridge RR) measure presence and thickness, not tubularity. Two consequences: (1) bridge rank (Biodentine > MTA > Ca(OH)₂) is evidence of hard-tissue induction, not of regenerated dentin; (2) Farges notes that a mild, short-lived inflammatory phase precedes bridge formation after both Ca(OH)₂ and MTA, so a controlled inflammatory response is compatible with success while persistent inflammation is not. Molecules that produced tubular dentin in animal capping models (TGF-β1, Wnt activators, CPNE7-derived peptide) have no human data and should not change chairside material choice.
+
+**One hypothesis, not a finding:** Hu 2026's strongest failure predictor was proximal lesion location (OR 18.18). Farges' observation that lesions close to the pulp leave unresolved chronic inflammation is one possible biological reading (proximal lesions may be deeper or harder to disinfect at exposure), but no held paper tests this [미검증].
+
+---
+
 ## Follow-up and Failure Recognition
 
 All three NMA confirm success rates decline over time regardless of material (Hatipoglu 2025) — follow-up is mandatory at 6, 12, and 24 months. Failure signs: pain, swelling, sinus tract, periapical pathosis, internal resorption.
@@ -164,6 +192,16 @@ All three NMA confirm success rates decline over time regardless of material (Ha
 - [[endodontics/vpt/hu-2026-direct-pulp-capping-materials-rct-12mo]] — 3-way DPC RCT (iRoot BP Plus/MTA/Ca(OH)₂); materials equivalent at 12 mo, proximal lesion location dominant failure predictor (OR=18.18)
 - [[endodontics/vpt/taha-2017-mta-pulpotomy-mature-permanent-carious]] — adult full pulpotomy prospective
 - [[endodontics/vpt/nowicka-2015-tomographic-reparative-dentin-pulp-capping]] — micro-CT dentin bridge
+- [[endodontics/vpt/chailertvanitkul-2014-ch-mta-partial-pulpotomy-rct]] — pediatric partial pulpotomy RCT, MTA vs Ca(OH)₂
+- [[endodontics/vpt/cabrera-fernandez-2026-clinical-radiographic-vital-pulp]] — RM-CSM vs NRM-CSM SR+MA; equal clinical success, fewer bridges at 360 d
+- [[endodontics/vpt/farges-2015-pulp-defence-repair-dental-caries]] — mechanism: disinfection precedes repair; reactionary vs reparative routes
+- [[endodontics/vpt/smith-2001-trans-dentinal-stimulation-tertiary-dentinogenesis]] — mechanism: dentin-matrix growth factors, residual dentin thickness
+- [[endodontics/vpt/murray-2000-human-odontoblast-numbers-after-dental-injury]] — odontoblast survival at 0.5 mm residual dentin; age-dependent secretion
+- [[endodontics/vpt/sangwan-2013-tertiary-dentinogenesis-calcium-hydroxide-mechanisms]] — Ca(OH)₂ mechanism still ambiguous
+- [[endodontics/anatomy/lee-2023-physiologic-dentin-regeneration-review]] — bridge ≠ tubular physiologic dentin
+- [[endodontics/anatomy/couve-2013-odontoblast-activity-autophagy-aging]] — odontoblast aging
+- [[overviews/dentin-pulp-complex-dentinogenesis-aging-overview]] — full dentin-pulp biology synthesis (secondary/tertiary dentin, defence, aging)
+- [[overviews/pulpal-neurogenic-inflammation-counter-systems-overview]] — neurogenic layer (NPY → BMP-2 tertiary dentin)
 - [[overviews/endodontics-comprehensive-ladder]] — broader endodontics overview
 
 ## Related Papers
