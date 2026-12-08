@@ -3,7 +3,7 @@ title: "Periodontal Regeneration with GTR and EMD — Intrabony Defects, Combina
 type: synthesis
 authors: Synthesis
 year: 2026
-date: 2026-11-22
+date: 2026-12-08
 doi: N/A
 source: N/A
 category: [overviews]
@@ -19,6 +19,8 @@ source_papers:
   - periodontics/kouhi-2024-calcium-phosphate-grafts-combined-with
   - periodontics/host-modulation/stavropoulos-2021-periodontal-regeneration-intrabony-nma
   - periodontics/mahintach-2026-ha-vs-emd-intrabony-defects-sr-ma
+  - periodontics/alrmali-2026-hyaluronic-acid-periodontal-regeneration-sr-ma
+  - periodontics/dommisch-2020-resective-surgery-furcation-involvement-sr
   - periodontics/estrin-2026-prf-vs-emd-nspt-rct
   - periodontics/host-modulation/miron-2024-autogenous-platelet-concentrates-intrabony-defects
   - periodontics/host-modulation/miron-2024-prf-furcation-defects-sr-ma
@@ -45,9 +47,11 @@ relations:
 > - **EMD + 골이식 = 임상 이득 없거나 미미**: Hasuike 2024(12개 연구, 12개월)는 EMD 단독 대비 CAL +0.05 mm, PD +0.27 mm로 모두 비유의, **방사선 결손 충만만** +0.80 mm 유의. Miron 2026 전문(12 RCT)은 CAL +0.33 mm(95% CI 0.02–0.64)로 겨우 유의했으나 PD는 비유의(+0.26 mm)이고 **출판 편향 강하게 의심·GRADE 매우 낮음**. 초록의 "이종골 병용 CAL +0.79 mm"는 본문 결과에 없고, 고찰은 오히려 이종골 병용이 EMD 단독보다 CAL이 **적었다**고 써서 이종골 방향은 논문 안에서도 불일치. [확인] → 기존 Stavropoulos 2021 NMA·치주 치료 ladder의 "병용 > 단독"을 **EMD 축에서는 좁혀야** 한다(이득은 많아야 0.3 mm 수준).
 > - **장기 내구성 (≥5년)**: RCT 17편·501 결손, 평균 추적 9.3년. 조직유도재생술 (Guided Tissue Regeneration, GTR)은 기저 대비 CAL 3.27 mm 획득이 유지되지만, **OFD도 기저 대비 CAL 2.49 mm**를 얻어 GTR의 OFD 대비 우위 1.52 mm(95% CI −0.06~3.10)는 p=0.06으로 비유의, 확실성 낮음 (Wang 2025 전문). 이전에 지적한 CI–p값 불일치는 초록이 부호를 빠뜨린 탓으로, 전문에서 해소됨. 재생술 중 **골이식 단독**군은 생물학제제군보다 CAL이 0.94 mm 적었다. [확인]
 > - **차폐막 vs EMD**: 전체로는 GTR과 EMD 차이가 비유의(PPD +0.51 mm, CAL +0.19 mm; 10 RCT)이고, **비흡수성 차폐막 하위군만** EMD보다 PPD 1.08 mm 더 감소 (Miron 2026). Miron은 다른 SR(Rojas)을 인용해 GTR 결손의 28.8%에서 차폐막 노출을 보고하지만 이는 2차 인용이고 원 SR은 위키에 없다. Wang 2025 메타회귀에서도 비흡수성 차폐막이 장기 CAL·PD 개선과 연관. [확인]
-> - **생물학제제 간 교환 가능성**: 히알루론산 (Hyaluronic Acid, HA)은 CAL에서 EMD에 비열등 (WMD 0.51 mm, 3 RCT, Mahintach 2026). 혈소판 풍부 섬유소 (Platelet-Rich Fibrin, PRF)는 골내결손에서 EMD와 임상적으로 동등 (Miron 2024, 55 RCT). 선택 기준은 우월성이 아니라 비용·취급성. [확인]
+> - **생물학제제 간 교환 가능성**: 히알루론산 (Hyaluronic Acid, HA)은 CAL에서 EMD에 비열등 (WMD 0.51 mm, 3 RCT, Mahintach 2026).
+> - **[2026-12-08 추가] HA 보조 효과 — Alrmali 2026 (SR+MA, 14 RCT, 초록만)**: 재생수술에 HA를 더하면 대조군 대비 PPD 0.7–1.2 mm·CAL 0.7–1.1 mm 추가 개선(12개월에 가장 일관), 방사선 결손 깊이 (Radiographic Defect Depth, RDD) 0.7–1.0 mm 추가 감소(이질성 있음). **HA 단독·HA+차폐막은 이득, HA+골이식재는 추가 이득 없음** — EMD+골이식에서 CAL 이득이 없던 Hasuike 2024와 같은 방향이라 **"생물학제제에 골이식을 얹어도 부착은 늘지 않는다"가 두 번째 제제에서 재현**됨. EMD와의 직접 비교에선 EMD가 동등 또는 약간 우세. 초록에 효과 범위만 있고 점추정·CI·GRADE 미확인. 혈소판 풍부 섬유소 (Platelet-Rich Fibrin, PRF)는 골내결손에서 EMD와 임상적으로 동등 (Miron 2024, 55 RCT). 선택 기준은 우월성이 아니라 비용·취급성. [확인]
 > - **칼슘포스페이트 + GTR vs OFD**: 골내결손 CAL 1.54 mm, 치근이개부 CAL 1.81 mm (Kouhi 2024, 7편). 초록 CI가 0을 포함하는데도 "유의"로 보고되어 **인용 시 주의**. [확인]
 > - **치근이개부 (furcation)**: EMD 근거는 "제한적" (Miron 2026 RCT 4편). 2급 치근이개부는 PRF·골이식 근거가 더 두텁다 (Miron 2024, 21 RCT). 치근이개부 침범 자체는 10–15년 치아 상실 위험 RR 2.21 (Nibali 2016). [확인]
+> - **[2026-12-08 추가] 절제술은 보존적 처치보다 낫다는 근거가 없다 — Dommisch 2020 (SR, 7편·2,021치아, 초록만)**: 2·3도 치근이개부에서 치아 생존율 근절단·분리술 38–94.4%, 터널링 62–67%, OFD 63–85%, 치석제거·치근활택술 (Scaling and Root Planing, SRP) 68–80% — 범위가 겹치고 메타분석 불가. **2도가 모든 처치에서 3도보다 좋다**. → 치근이개부 결정의 1순위 변수는 술식보다 **침범 정도**이고, 2도는 재생술(위 PRF·골이식 근거) 또는 보존적 처치, 절제술은 개별 판단.
 > - **비외과 보조로서의 EMD**: PPD +0.30 mm만 추가되고 CAL +0.21 mm는 비유의 (Miron 2026, 9 RCT) → 비외과 치료에서는 일상 권고 근거가 약하다. [확인]
 > - **술전 부위 준비가 재료만큼 중요할 수 있다**: MIST + EMD + 이종골 전 2주 독시사이클린 국소도포 시 CAL 4.1 vs 3.2 mm, 성공률 83.3% vs 46.7% (NNT 2.73, Aimetti 2025, 비흡연자). [확인]
 > - **임상 takeaway**: 재평가 후 잔존 깊은 치주낭 + 골내결손 ≥3 mm → 재생술 적응. 기본은 **EMD(또는 PRF/HA) 단독 + 판막 설계·부위 준비 최적화**. 골이식 추가는 비지지형 결손의 공간 유지나 방사선 충만이 목표일 때로 한정. 환자에게는 "5년 이상 OFD 대비 우위는 아직 확정되지 않았다"고 설명한다.
@@ -92,6 +96,8 @@ The newly ingested evidence changes three parts of the wiki's earlier picture, w
 | Non-resorbable membrane vs EMD | [[periodontics/miron-2026-30-years-of-enamel-matrix]] | Overall GTR vs EMD ns (PPD +0.51, CAL +0.19 mm; 10 RCTs); non-resorbable subgroup PPD 1.08 mm greater | Membrane exposure 28.8% cited second-hand (Rojas SR, not held); GRADE very low |
 | Calcium phosphate + GTR vs OFD | [[periodontics/kouhi-2024-calcium-phosphate-grafts-combined-with]] | Intrabony CAL 1.54 mm; furcation CAL 1.81 mm (95% CI 0.35–3.27) | 7 studies; **abstract-only**; intrabony CI spans zero despite "significant" |
 | HA vs EMD | [[periodontics/mahintach-2026-ha-vs-emd-intrabony-defects-sr-ma]] | CAL non-inferior (WMD 0.51 mm, −0.08 to 1.11); PPD not established | 3 RCTs only |
+| HA adjunct vs surgery without HA; HA + graft | [[periodontics/alrmali-2026-hyaluronic-acid-periodontal-regeneration-sr-ma]] | PPD +0.7–1.2 mm, CAL +0.7–1.1 mm, RDD +0.7–1.0 mm; benefit with HA alone or + membrane, **none with HA + bone substitute**; EMD comparable or slightly better | 14 RCTs; **abstract-only** (ranges only, no GRADE seen); heterogeneity noted |
+| Resective surgery vs SRP/OFD, class II–III furcation | [[periodontics/dommisch-2020-resective-surgery-furcation-involvement-sr]] | Tooth survival: root resection/separation 38–94.4%, tunnelling 62–67%, OFD 63–85%, SRP 68–80%; class II > class III throughout | 7 studies, 2,021 teeth, 4–30.8 y; no meta-analysis; ranges from mostly non-comparative cohorts; **abstract-only** |
 | PRF vs EMD, intrabony | [[periodontics/host-modulation/miron-2024-autogenous-platelet-concentrates-intrabony-defects]] | Clinically equivalent; PRF + OFD CAL +1.22 mm over OFD | 55 RCTs, I² 80–95% |
 | PRF vs EMD, non-surgical | [[periodontics/estrin-2026-prf-vs-emd-nspt-rct]] | No difference at 6 mo | Split-mouth, 15 patients |
 | EMD as non-surgical adjunct | [[periodontics/miron-2026-30-years-of-enamel-matrix]] | PPD +0.30 mm (0.01–0.59); CAL +0.21 mm (ns) | 9 RCTs |
@@ -104,7 +110,8 @@ The newly ingested evidence changes three parts of the wiki's earlier picture, w
 ## Where the Evidence Agrees
 
 - **Regeneration beats OFD at 6–12 months.** Every held comparison (Miron 2026, Stavropoulos 2021, Kouhi 2024, Miron 2024 for PRF) points the same way, with CAL advantages in the 1–1.5 mm range for single modalities.
-- **Biologics are broadly interchangeable.** EMD, PRF and HA have no shown hierarchy: PRF is clinically equivalent to EMD (Miron 2024; Estrin 2026), and HA is non-inferior for CAL (Mahintach 2026). The choice is a cost, availability and handling decision, not an efficacy one.
+- **Biologics are broadly interchangeable.** EMD, PRF and HA have no shown hierarchy: PRF is clinically equivalent to EMD (Miron 2024; Estrin 2026), and HA is non-inferior for CAL (Mahintach 2026). The choice is a cost, availability and handling decision, not an efficacy one. Alrmali 2026 (14 RCTs, abstract-only) adds that HA beats surgery without HA by 0.7–1.2 mm PPD and 0.7–1.1 mm CAL, about the size of EMD's 1.14 mm CAL over OFD, while EMD was "comparable or slightly superior" where the two were compared head to head. That fits a non-inferior-but-not-better reading of HA.
+- **Adding a bone graft to a biologic does not add attachment — now shown for two biologics.** Hasuike 2024 found no CAL gain from EMD + graft over EMD alone; Alrmali 2026's subgroups found benefit for HA alone and HA + membrane but none for HA + bone substitute. Two independent SRs on two different agents point the same way. Caveat: Alrmali's subgroup result comes from the abstract only, without effect sizes or subgroup sizes.
 - **Radiographic fill and clinical attachment can diverge.** Adding a graft raises radiographic defect fill (Hasuike 2024: +0.80 mm; alloplastic subgroup +0.88 mm) without raising CAL. Radiographic bone fill is therefore not a substitute endpoint for attachment gain.
 
 ## Where the Evidence Disagrees or Is Unresolved
@@ -122,17 +129,19 @@ The newly ingested evidence changes three parts of the wiki's earlier picture, w
 3. **Default material: a biologic alone.** EMD is the most evidenced (human histology, 41 intrabony RCTs). PRF and HA are acceptable equivalents where cost or handling matter.
 4. **Add a graft only with a specific goal.** Valid goals are space maintenance in a non-contained defect, or radiographic fill. Do not expect added attachment gain (Hasuike 2024). If a graft is added to EMD, expect at most ~0.3 mm extra CAL (Miron 2026, very low certainty). No graft type is reliably better: Miron's xenograft signal is internally inconsistent, and in Hasuike 2024 the xenograft benefit did not appear with minimally invasive flaps.
 5. **Choosing membrane-based GTR.** It may give more pocket reduction (Miron 2026). It is the approach with long-term data (Wang 2025; Liu 2019 cites 120-month CAL-V 3.5 mm with absorbable barriers). Weigh it against technique sensitivity, for which the wiki holds no comparative data.
-6. **Furcation.** EMD evidence is thin. For class II furcations, PRF, grafts and membranes have the larger RCT base (Miron 2024). Furcation involvement predicts tooth loss over 10–15 years (Nibali 2016, RR 2.21), so a regenerative attempt is reasonable before extraction.
-7. **Non-surgical use.** EMD as an adjunct to subgingival instrumentation adds only 0.30 mm PPD and a non-significant 0.21 mm CAL (Miron 2026). It is not a routine recommendation.
-8. **Counselling.** Tell patients that the 1-year gain is well supported, that the gain over baseline is maintained beyond 5 years, and that superiority over simple flap surgery at 5+ years is not yet established.
+6. **Furcation.** EMD evidence is thin. For class II furcations, PRF, grafts and membranes have the larger RCT base (Miron 2024). Furcation involvement predicts tooth loss over 10–15 years (Nibali 2016, RR 2.21), so a regenerative attempt is reasonable before extraction. Resective surgery (root amputation/separation, tunnelling) has no survival advantage over SRP or OFD in the one held SR (Dommisch 2020: 38–94.4% vs 68–80% and 63–85%), and class II did better than class III under every approach. The degree of involvement predicts more than the choice of procedure, so treat resection as a case-by-case option (root anatomy, strategic value, hygiene access) rather than the default step after regeneration fails. The ranges come largely from uncontrolled cohorts with different follow-up, so they are not a ranking.
+7. **HA as the biologic.** If HA is used, use it alone or with a membrane; adding a bone substitute gave no extra benefit (Alrmali 2026, abstract-only).
+8. **Non-surgical use.** EMD as an adjunct to subgingival instrumentation adds only 0.30 mm PPD and a non-significant 0.21 mm CAL (Miron 2026). It is not a routine recommendation.
+9. **Counselling.** Tell patients that the 1-year gain is well supported, that the gain over baseline is maintained beyond 5 years, and that superiority over simple flap surgery at 5+ years is not yet established.
 
 ## Gaps (what the wiki does not hold)
 
 - A primary-source comparison of GTR versus EMD complications. Membrane exposure (28.8%) is known here only as Miron 2026's citation of another SR.
 - Newer head-to-head evidence on GTR + graft versus GTR alone.
 - Defect-morphology-stratified results (wall number, defect angle). Hasuike 2024 flags under-reporting. Wang 2025's meta-regression found no significant association with defect wall number; baseline CAL, follow-up time and non-resorbable membranes were the retained CAL predictors.
+- Head-to-head trials of resective surgery versus regeneration or SRP for class II–III furcation. Dommisch 2020 had too few comparable studies to pool; its survival ranges are not randomized contrasts.
 - Smokers. They are nearly absent from the PRF literature (3/55 RCTs; Miron 2024), and Aimetti 2025 enrolled non-smokers only.
-- Full texts. Miron 2026 and Wang 2025 were re-ingested from full text on 2026-11-22. Kouhi 2024 remains abstract-only, so its subgroup and risk-of-bias detail is not verified here.
+- Full texts. Miron 2026 and Wang 2025 were re-ingested from full text on 2026-11-22. Kouhi 2024, Alrmali 2026 and Dommisch 2020 remain abstract-only, so their subgroup and risk-of-bias detail is not verified here.
 
 ## Adjacent Applications
 
@@ -148,6 +157,8 @@ The newly ingested evidence changes three parts of the wiki's earlier picture, w
 - [[periodontics/kouhi-2024-calcium-phosphate-grafts-combined-with]] — CP graft + GTR vs OFD
 - [[periodontics/host-modulation/stavropoulos-2021-periodontal-regeneration-intrabony-nma]] — earlier NMA, narrowed by Hasuike 2024 and Wang 2025
 - [[periodontics/mahintach-2026-ha-vs-emd-intrabony-defects-sr-ma]] — HA non-inferiority to EMD
+- [[periodontics/alrmali-2026-hyaluronic-acid-periodontal-regeneration-sr-ma]] — HA adjunct (14 RCTs): benefit alone or with membrane, none with bone substitute
+- [[periodontics/dommisch-2020-resective-surgery-furcation-involvement-sr]] — resective surgery for class II–III furcation: survival not better than SRP/OFD
 - [[periodontics/estrin-2026-prf-vs-emd-nspt-rct]] — PRF = EMD in non-surgical therapy
 - [[periodontics/host-modulation/miron-2024-autogenous-platelet-concentrates-intrabony-defects]] — PRF ≈ EMD, intrabony
 - [[periodontics/host-modulation/miron-2024-prf-furcation-defects-sr-ma]] — PRF in class II furcation
