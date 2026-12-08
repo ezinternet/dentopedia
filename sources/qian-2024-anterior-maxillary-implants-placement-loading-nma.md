@@ -2,7 +2,8 @@
 title: "Comparison of implant placement and loading protocols for single anterior maxillary implants: A systematic review and network meta-analysis"
 authors: Qian X, Vánkos B, Kelemen K, Gede N, Varga G, Hegyi P, Gerber G, Hermann P, Joób-Fancsaly A, Mikulás K
 year: 2024
-doi: 10.1016/j.prosdent.2024.07.001
+doi: 10.1016/j.prosdent.2024.05.033
+pmid: 39054170
 journal: "J Prosthet Dent 2024 (Sep)"
 category: [immediate-implant]
 pdf_path: /Users/oracleneo/llm-wiki/papers/qian-2024-anterior-maxillary-implants-placement-loading-nma.pdf
@@ -31,7 +32,7 @@ type 1/2/3/4 placement × immediate/early/conventional loading 조합
 - **Authors**: Qian X, Vánkos B, Kelemen K, Gede N, Varga G, Hegyi P, Gerber G, Hermann P, Joób-Fancsaly A, Mikulás K
 - **Year**: 2024
 - **Journal**: J Prosthet Dent 2024 (Sep)
-- **DOI**: 10.1016/j.prosdent.2024.07.001
+- **DOI**: 10.1016/j.prosdent.2024.05.033
 - **Study Type**: sr+ma
 - **Category**: immediate-implant
 
