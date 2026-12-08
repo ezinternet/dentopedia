@@ -1,0 +1,705 @@
+<!--
+---
+title: "심미부 임플란트 깊이 가이드 — 3차원 위치에서 출현윤곽 전달까지"
+type: interactive
+date: 2026-12-08
+status: done
+category: implant-placement
+agenda: agenda/2026-12-08_esthetic-zone-implant-depth-guide-interactive.md
+source_wiki:
+  - wiki/overviews/esthetic-zone-implant-depth-position-to-emergence-transfer-overview.md
+  - wiki/implants/kim-2025-clinical-diagram-guide-optimal-coronoapical.md
+  - wiki/implants/park-2024-horizontal-vertical-positioning-single-implants-healed-sites.md
+  - wiki/immediate-implant/esthetic-soft-tissue/evans-2008-esthetic-outcomes-immediate-implant.md
+  - wiki/immediate-implant/esthetic-soft-tissue/staas-2026-fiipp-palatal-position-cbct-3year.md
+  - wiki/implants/mbl/terzioglu-2024-effect-supracrestal-tissue-height-marginal.md
+  - wiki/implants/mbl/linkevicius-2020-submerged-healing-abutment-subcrestal-soft-tissue.md
+  - wiki/implants/mbl/puisys-2015-influence-mucosal-tissue-thickening-crestal-bone.md
+  - wiki/implants/mbl/alkimavicius-2026-immediate-implant-depth-4mm-vs-6mm-rct.md
+  - wiki/implants/soft-tissue/tavelli-2026-critical-mucosal-thickness-soft-tissue-margin-5year.md
+  - wiki/implants/soft-tissue/siegenthaler-2022-convex-emergence-profile-mucosal-recession-rct.md
+  - wiki/implants/soft-tissue/endres-2025-convex-concave-emergence-profile-3year-rct.md
+  - wiki/implants/soft-tissue/liu-2026-convex-concave-emergence-profile-5year-rct.md
+  - wiki/immediate-implant/esthetic-soft-tissue/li-2019-dynamic-peri-implant-soft-tissue-scan.md
+  - wiki/prosthetic-materials/mikulas-2025-digital-impression-accuracy-peri-implant-emergence-profile-sr.md
+tags: [implant-depth, coronoapical-position, orofacial-position, emergence-angle, emergence-profile, supracrestal-tissue-height, mucosal-thickness, digital-impression, esthetic-zone, guide]
+---
+-->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>심미부 임플란트 깊이 가이드 — 3차원 위치에서 출현윤곽 전달까지</title>
+<style>
+:root{
+  --bg:#F2F3EF; --surface:#FFFFFF; --surface2:#F7F8F5; --line:#DADDD4;
+  --text:#1A2030; --muted:#5C6470; --faint:#8A919B;
+  --plan:#4F6696; --plan-soft:#E6ECF7;
+  --bio:#0E8A82; --bio-soft:#DFF3F0;
+  --pros:#B8742A; --pros-soft:#FBEFDF;
+  --xfer:#7A4FA0; --xfer-soft:#EFE6F7;
+  --warn:#C0492F; --warn-soft:#FBE7E1;
+  --ok:#2E8B57; --ok-soft:#E3F3E9;
+  --gum:#E7A3A0; --gum-dark:#C9726E; --bone:#EDE3C8; --bone-edge:#C9B98A;
+  --metal:#8E98A6; --tooth:#FBFAF4;
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif;
+  line-height:1.6;font-size:15px}
+a{color:var(--plan)}
+.wrap{max-width:1080px;margin:0 auto;padding:24px 18px 64px}
+header.hero{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px 26px 20px}
+.kicker{font-size:12px;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+h1{font-size:26px;line-height:1.3;margin:6px 0 10px}
+h2{font-size:20px;margin:0 0 6px}
+h3{font-size:16px;margin:14px 0 6px}
+.lede{font-size:16px;color:var(--text);margin:0}
+.lede b{background:linear-gradient(transparent 60%,#FFE9A8 60%)}
+.meta{font-size:12.5px;color:var(--muted);margin-top:12px}
+nav.toc{position:sticky;top:0;z-index:5;background:rgba(242,243,239,.94);backdrop-filter:blur(6px);
+  padding:10px 0;margin:14px 0 6px;display:flex;gap:8px;flex-wrap:wrap}
+nav.toc a{text-decoration:none;font-size:13px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);
+  background:var(--surface);color:var(--text)}
+nav.toc a:hover{border-color:var(--plan)}
+section.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin:16px 0}
+.sub{color:var(--muted);font-size:13.5px;margin:0 0 14px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media (max-width:820px){.grid2,.grid3{grid-template-columns:1fr}}
+.pill{display:inline-block;font-size:11.5px;padding:2px 8px;border-radius:999px;border:1px solid var(--line);background:var(--surface2);color:var(--muted);margin-right:4px}
+.badge{display:inline-flex;align-items:center;gap:4px;font-size:12px;padding:2px 8px;border-radius:6px;background:var(--surface2);border:1px solid var(--line)}
+.note{font-size:13px;color:var(--muted);background:var(--surface2);border-left:3px solid var(--line);padding:8px 12px;border-radius:6px;margin-top:10px}
+.warnbox{background:var(--warn-soft);border-left:4px solid var(--warn);padding:10px 14px;border-radius:8px;font-size:14px;margin:10px 0}
+.okbox{background:var(--ok-soft);border-left:4px solid var(--ok);padding:10px 14px;border-radius:8px;font-size:14px;margin:10px 0}
+.key{font-weight:700}
+/* chain */
+.chain{display:flex;gap:10px;align-items:stretch;flex-wrap:wrap;margin-top:16px}
+.chain .node{flex:1;min-width:170px;border-radius:12px;padding:12px 14px;border:1px solid var(--line);cursor:pointer;transition:transform .15s}
+.chain .node:hover{transform:translateY(-2px)}
+.chain .arrow{align-self:center;color:var(--faint);font-size:22px}
+.n-plan{background:var(--plan-soft);border-color:#C3CFE8}
+.n-bio{background:var(--bio-soft);border-color:#B5E0DA}
+.n-pros{background:var(--pros-soft);border-color:#EED5B3}
+.n-xfer{background:var(--xfer-soft);border-color:#D9C6EA}
+.node .t{font-weight:700;font-size:14.5px}
+.node .d{font-size:12.5px;color:var(--muted)}
+/* ladder */
+.ladder{display:grid;grid-template-columns:230px 1fr;gap:16px}
+@media (max-width:820px){.ladder{grid-template-columns:1fr}}
+.steps button{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;background:var(--surface2);border:1px solid var(--line);
+  border-radius:10px;padding:10px 12px;margin-bottom:8px;cursor:pointer;font:inherit;color:inherit}
+.steps button .num{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:12.5px;font-weight:700;color:#fff}
+.steps button.active{border-color:var(--text);background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.steps button .lbl{font-size:13.5px;line-height:1.35}
+.stepview{border:1px solid var(--line);border-radius:12px;padding:16px;background:#fff;min-height:320px}
+.stepview .svgbox{background:var(--surface2);border-radius:10px;padding:8px;margin:10px 0}
+.stepview ul{margin:6px 0 0 0;padding-left:18px}
+.stepview li{margin:3px 0}
+/* sim */
+.ctrl{display:grid;grid-template-columns:150px 1fr 70px;gap:10px;align-items:center;margin:8px 0}
+.ctrl label{font-size:13.5px}
+.ctrl output{font-variant-numeric:tabular-nums;font-weight:700;text-align:right}
+input[type=range]{width:100%;accent-color:var(--plan)}
+.readout{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+.ro{border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--surface2)}
+.ro .v{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums}
+.ro .l{font-size:12px;color:var(--muted)}
+.ro.good{background:var(--ok-soft);border-color:#B9DDC6}
+.ro.bad{background:var(--warn-soft);border-color:#F0C2B5}
+.ro.mid{background:#FFF6DD;border-color:#EBD9A0}
+/* checker */
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:4px 0 8px}
+.seg button{border:0;background:var(--surface2);padding:7px 12px;font:inherit;font-size:13px;cursor:pointer;color:var(--text)}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button.on{background:var(--text);color:#fff}
+.out li{margin:6px 0}
+/* table */
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{border-bottom:1px solid var(--line);padding:7px 6px;text-align:left;vertical-align:top}
+th{font-size:12px;color:var(--muted);font-weight:600;background:var(--surface2)}
+.tl{font-size:12.5px}
+.chart-cap{font-size:12px;color:var(--muted);margin-top:4px}
+.legend{display:flex;gap:14px;font-size:12.5px;color:var(--muted);flex-wrap:wrap;margin:6px 0}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.takeaway{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+@media (max-width:820px){.takeaway{grid-template-columns:1fr 1fr}}
+.tk{border-radius:12px;padding:12px;border:1px solid var(--line);background:var(--surface2)}
+.tk .n{font-size:24px;font-weight:800;color:var(--faint)}
+.tk .t{font-weight:700;font-size:13.5px;margin:2px 0}
+.tk .d{font-size:12.5px;color:var(--muted)}
+footer{font-size:12px;color:var(--muted);text-align:center;margin-top:28px}
+svg text{font-family:inherit}
+.grid2 svg{max-width:480px;display:block;margin:0 auto}
+</style>
+<script>
+/* llm-wiki cache-refresh */
+const PAGE_VERSION = '20261208-v1';
+const _VK = 'esthetic_depth_guide_ver';
+const _HK = 'esthetic_depth_guide_hidden';
+try {
+  const sv = localStorage.getItem(_VK);
+  if (sv && sv !== PAGE_VERSION) { localStorage.setItem(_VK, PAGE_VERSION); location.reload(true); }
+  else localStorage.setItem(_VK, PAGE_VERSION);
+} catch(e) {}
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) {
+    try { localStorage.setItem(_HK, Date.now()); } catch(e) {}
+  } else {
+    try {
+      const ht = parseInt(localStorage.getItem(_HK) || '0');
+      if (ht && (Date.now() - ht) > 30 * 60 * 1000) {
+        localStorage.setItem(_HK, '0');
+        location.reload(true);
+      }
+    } catch(e) {}
+  }
+});
+</script>
+<!-- llm-wiki cache-refresh -->
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="kicker">Chairside Guide · 심미부 골수준 임플란트 · 근거 22편 종합</div>
+  <h1>깊이는 수술 당일 한 번 정하지만,<br>그 대가는 세 단계에서 따로 치른다</h1>
+  <p class="lede">심미부 골수준 임플란트 (Bone-Level implant, BL)의 <b>치관-치근 방향 깊이 (coronoapical depth)</b>는
+  ① 생물학 — 연조직 높이·두께와 변연골, ② 보철 — 출현각과 오목 윤곽을 만들 공간, ③ 전달 — 다듬은 출현윤곽을 최종 인상으로 옮기는 단계에서
+  각각 결과로 나타난다. <b>순설 위치를 먼저 정하고, 깊이는 그 결과를 보상하는 변수</b>로 다룬다.</p>
+  <div class="chain" id="chain">
+    <div class="node n-plan" data-go="ladder" data-step="0"><div class="t">0 · 계획</div><div class="d">순설 위치 → 정점선 기준 깊이 → 구개측 이동량만큼 보상</div></div>
+    <div class="arrow">→</div>
+    <div class="node n-bio" data-go="bio"><div class="t">① 생물학</div><div class="d">연조직 수직높이 (STH) ≥3 mm · 점막 두께 · 변연골</div></div>
+    <div class="arrow">→</div>
+    <div class="node n-pros" data-go="pros"><div class="t">② 보철</div><div class="d">오목 윤곽·좁은 출현각 (EA)을 만들 수직 공간</div></div>
+    <div class="arrow">→</div>
+    <div class="node n-xfer" data-go="xfer"><div class="t">③ 전달</div><div class="d">임시보철 제거 즉시 무너지는 윤곽 → 간접 캡처</div></div>
+  </div>
+  <div class="meta">근거 등급: 🟢 RCT·일관된 대조 자료 · 🟡 관찰·전향 연구 또는 메타분석 없는 SR · 🟠 소규모 단일군·대리지표 · ⚪ 개념·술식·증례.
+  모든 수치는 위키 오버뷰 <a href="https://ezinternet.github.io/dentopedia/overviews/esthetic-zone-implant-depth-position-to-emergence-transfer-overview" target="_blank" rel="noopener">esthetic-zone-implant-depth…overview</a>에서 가져왔다 (2026-12-08 기준).</div>
+</header>
+
+<nav class="toc">
+  <a href="#takeaway">5줄 요약</a>
+  <a href="#ladder">6단계 결정 사다리</a>
+  <a href="#sim">깊이 보상 시뮬레이터</a>
+  <a href="#bio">① 생물학</a>
+  <a href="#pros">② 윤곽</a>
+  <a href="#xfer">③ 전달</a>
+  <a href="#check">케이스 체크</a>
+  <a href="#gaps">근거 공백·주의</a>
+</nav>
+
+<!-- TAKEAWAY -->
+<section class="card" id="takeaway">
+  <h2>먼저 5줄로</h2>
+  <p class="sub">진료실에서 기억할 순서. 각 항목은 아래 섹션에서 그림과 근거로 풀어 쓴다.</p>
+  <div class="takeaway">
+    <div class="tk" style="background:var(--plan-soft)"><div class="n">1</div><div class="t">순설 위치 먼저</div><div class="d">구개측, 즉시식립이면 협측골에서 ≥2 mm</div></div>
+    <div class="tk" style="background:var(--plan-soft)"><div class="n">2</div><div class="t">정점선 기준 3–4 mm</div><div class="d">구개측 0.5 mm당 깊이 ~0.9 mm 보상</div></div>
+    <div class="tk" style="background:var(--bio-soft)"><div class="n">3</div><div class="t">STH &lt;3 mm면</div><div class="d">골하 식립 또는 연조직 증대 (두께도 확인)</div></div>
+    <div class="tk" style="background:var(--pros-soft)"><div class="n">4</div><div class="t">깊이는 오목 윤곽에 쓴다</div><div class="d">지대주 높이·오목 하부 윤곽 확보</div></div>
+    <div class="tk" style="background:var(--xfer-soft)"><div class="n">5</div><div class="t">간접 캡처</div><div class="d">임시보철 빼고 바로 스캔하지 않는다</div></div>
+  </div>
+</section>
+
+<!-- LADDER -->
+<section class="card" id="ladder">
+  <h2>6단계 결정 사다리</h2>
+  <p class="sub">단계를 누르면 그림, 핵심 수치, 근거 등급이 바뀐다.</p>
+  <div class="ladder">
+    <div class="steps" id="steps"></div>
+    <div class="stepview" id="stepview"></div>
+  </div>
+</section>
+
+<!-- SIM -->
+<section class="card" id="sim">
+  <h2>깊이 보상 시뮬레이터 <span class="badge">⚪→🟠 계획 휴리스틱</span></h2>
+  <p class="sub">Kim 2025 기하 규칙의 단순화. 출현각 ≈ arctan(수평거리 ÷ 수직깊이).
+  출현각 (EA) ≤30°를 지키려면 수직깊이 ≥ 수평거리 × tan 60° (≈1.73배)가 필요하다. 그래서 구개측으로 0.5 mm 옮길 때마다 깊이가 ≈0.87 mm 더 필요하다.
+  Park 2024 정점선 창(수평 2–3 mm, 수직 3–4 mm 양호, 수직 ≤1 mm 불량)을 함께 표시했다.</p>
+  <div class="grid2">
+    <div>
+      <div class="ctrl"><label for="h">수평거리<br><span class="tl" style="color:var(--muted)">식립체 순측 경계 → 순측 치은 정점</span></label><input id="h" type="range" min="0.5" max="3.5" step="0.1" value="2.0"><output id="hv">2.0 mm</output></div>
+      <div class="ctrl"><label for="d">수직깊이<br><span class="tl" style="color:var(--muted)">인접치 정점선 → 식립체 상단</span></label><input id="d" type="range" min="0.5" max="7" step="0.1" value="3.0"><output id="dv">3.0 mm</output></div>
+      <div class="ctrl"><label for="s">추가 구개측 이동</label><input id="s" type="range" min="0" max="1.5" step="0.1" value="0"><output id="sv">0.0 mm</output></div>
+      <div class="readout">
+        <div class="ro" id="roEA"><div class="v" id="ea">–</div><div class="l">추정 출현각 (EA)</div></div>
+        <div class="ro" id="roReq"><div class="v" id="req">–</div><div class="l">EA ≤30°에 필요한 최소 깊이</div></div>
+        <div class="ro" id="roPark"><div class="v" id="park">–</div><div class="l">Park 2024 수직 창 판정</div></div>
+      </div>
+      <div id="simMsg"></div>
+      <div class="note">도식은 개념용이다. Kim 2025는 시뮬레이션과 증례 1례로, 결과(퇴축·골·심미) 자료가 없다. 30°도 측정 깊이·기준점·식립 깊이에 따라 달라지는 <b>조건부 역치</b>다. 녹색 구역은 검증된 절단값이 아니라 보수적 설계 목표로 읽는다.</div>
+    </div>
+    <div>
+      <svg id="simSvg" viewBox="0 0 420 380" width="100%" role="img" aria-label="깊이 보상 기하 도식"></svg>
+      <div class="legend"><span><i style="background:var(--gum)"></i>연조직</span><span><i style="background:var(--bone)"></i>치조골</span><span><i style="background:#C3CFE8"></i>Park 수직 창 3–4 mm</span><span><i style="background:var(--pros)"></i>출현 경로</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- BIO -->
+<section class="card" id="bio">
+  <h2>① 생물학 — 깊이가 사 주는 연조직 공간</h2>
+  <p class="sub">연조직 수직높이 (Supracrestal Tissue Height, STH)가 얇으면 변연골이 빠진다. 골하 식립이나 연조직 증대가 이를 보상한다. 다만 깊이는 <b>두께</b>까지 만들어 주지는 않는다.</p>
+  <div class="grid2">
+    <div>
+      <h3>변연골소실 (Marginal Bone Loss, MBL) 비교 · mm</h3>
+      <svg id="mblChart" viewBox="0 0 460 300" width="100%"></svg>
+      <div class="chart-cap">Linkevicius 2020 RCT 🟢(2년, 수직 연조직 ≤2 mm) · Puisys 2015 대조시험 🟡(1년) · Alkimavicius 2026 RCT 🟢(후방부 즉시식립, 1년, 초록만 확보)</div>
+    </div>
+    <div>
+      <h3>높이 축과 두께 축</h3>
+      <svg id="htSvg" viewBox="0 0 420 260" width="100%"></svg>
+      <ul class="out" style="padding-left:18px;font-size:14px">
+        <li><b>높이 (STH)</b>: STH ≤3 mm인데 골정 식립 → MBL 최대. 골하 식립이나 두꺼운 STH가 보상한다 (Terzioglu 2024 🟢).</li>
+        <li><b>두께 (MT3)</b>: 변연에서 3 mm 아래 점막 두께 (MT3) ≥2.23 mm인 37개는 5년간 연조직 변연이 모두 안정했다. 1 mm 두꺼울 때마다 근단 이동이 0.51 mm 적었다 (Tavelli 2026 🟡).</li>
+      </ul>
+      <div class="warnbox">⚠ MT3 역치는 <b>가설 생성 수준</b>이다. AUC 0.998을 같은 자료에서 도출하고 평가했으며, CI도 외부 검증도 없다. 높이(STH)와 두께(MT3)는 서로 환산되지 않는다.</div>
+    </div>
+  </div>
+  <div class="note">깊이 자체를 무작위 배정한 첫 RCT는 <b>후방부</b>다. 협측 치은연 하방 6 mm vs 4 mm: MBL 0.12 vs 0.54 mm (p&lt;0.001), 탐침 깊이 (Probing Depth, PD) 3.49 vs 3.46 mm (p=0.89), 탐침 시 출혈 (Bleeding on Probing, BOP)·치태지수 차이 없음 (Alkimavicius 2026).
+  다만 대구치·소구치이고, 식립체 1종, 1년 추적, 초록만 확보했으며, 기저 점막 두께는 보고되지 않았다. <b>심미부 깊이의 상한 문제를 해결한 연구가 아니다.</b></div>
+</section>
+
+<!-- PROS -->
+<section class="card" id="pros">
+  <h2>② 윤곽 — 깊이는 오목 윤곽을 만들 공간이다</h2>
+  <p class="sub">구개측·근단측 위치가 오목한 하부 윤곽의 공간적 전제 조건이다 (Gomez-Meda 2021 ⚪). 볼록 윤곽은 중안면 퇴축과 연관된다. 다만 그 효과 크기는 추적할수록 줄었다.</p>
+  <div class="grid2">
+    <div>
+      <h3>볼록 vs 오목 하부 윤곽</h3>
+      <svg id="contourSvg" viewBox="0 0 420 260" width="100%"></svg>
+    </div>
+    <div>
+      <h3>같은 47명 RCT의 1·3·5년 중안면 퇴축 빈도 (%)</h3>
+      <svg id="recChart" viewBox="0 0 460 280" width="100%"></svg>
+      <div class="legend"><span><i style="background:var(--warn)"></i>볼록 (CONVEX)</span><span><i style="background:var(--bio)"></i>오목 (CONCAVE)</span></div>
+    </div>
+  </div>
+  <table style="margin-top:10px">
+    <tr><th>시점</th><th>논문</th><th>볼록 vs 오목</th><th>보정 OR (95% CI)</th><th>판정</th></tr>
+    <tr><td>1년</td><td>Siegenthaler 2022 🟢</td><td>64.3% vs 14.3%</td><td>12.69</td><td>유의</td></tr>
+    <tr><td>3년</td><td>Endres 2025 🟡</td><td>46.7% vs 13.3%</td><td>7.3 (1.02–52.14), p=0.048 · ITT 4.8, p=0.072</td><td>경계</td></tr>
+    <tr><td>5년</td><td>Liu 2026 🟡 (초록만)</td><td>45.5% vs 15.4% (대조 20%)</td><td>7.1 (0.8–59.0), P=0.070</td><td>비유의</td></tr>
+  </table>
+  <div class="warnbox">⚠ <b>독립적인 재현 3건이 아니라, 한 시험(47명)을 1·3·5년에 보고한 것</b>이다. 방향은 일관된다. 차이는 1년 안에 생기고 이후로는 벌어지지 않았다. <b>OR 12.69를 견고한 수치로 인용하지 말 것.</b>
+  오목 윤곽은 비용이 낮은 기본값으로 유지한다. 3년 논문은 재검진 인원(42 vs 43명)이 앞뒤로 맞지 않으므로 1년 OR은 Siegenthaler 2022 값을 쓴다.</div>
+  <div class="note">출현각: 골수준에서 EA ≥30°와 볼록 윤곽은 임플란트주위염과 연관됐다 (Yi 2020, 단면연구 🟡). 다만 식립체가 골하에 있으면, 식립체 상단 기준 각도는 점막 관통부의 더 깊은 곳에서 의미가 커진다. Kim 2025가 권하는 깊이 보상 자체가 각도 측정 방식을 바꾼다.</div>
+</section>
+
+<!-- XFER -->
+<section class="card" id="xfer">
+  <h2>③ 전달 — 다듬은 윤곽은 기다려 주지 않는다</h2>
+  <p class="sub">임시보철 (Interim Restoration, IR)을 빼면 0.2분 만에 12개 측정점 <b>전부</b>에서 출현윤곽 불일치 (Emergence Profile Discrepancy, EPD)가 유의해진다. 불일치는 ln(시간)에 비례해 커진다 (Li 2019 🟡, 상악 전치 12개).</p>
+  <div class="grid2">
+    <div>
+      <div class="ctrl"><label for="t">IR 제거 후 경과</label><input id="t" type="range" min="0" max="100" step="1" value="0"><output id="tv">0.2분</output></div>
+      <svg id="collapseSvg" viewBox="0 0 420 300" width="100%"></svg>
+      <div class="chart-cap">교합면에서 본 도식. 붕괴 정도는 ln(시간) 모양만 흉내 냈고, 측정값을 재현한 것이 아니다. 표시한 수치는 20분 시점의 실측값이다.</div>
+    </div>
+    <div>
+      <h3>무엇이 무너지나 (20분)</h3>
+      <ul class="out" style="padding-left:18px;font-size:14px">
+        <li>치은연 높이 −0.15 mm, 근심 유두 −0.27 mm, 원심 유두 −0.20 mm → <b>아래로는 거의 안 내려간다</b></li>
+        <li>순측 연조직 두께 +0.55~+0.80 mm → <b>안쪽으로 무너진다</b></li>
+        <li>그래서 인접면 접촉은 늦게 찍은 스캔으로 설계해도 안전하다. <b>둘레 출현 구간은 그렇지 않다.</b></li>
+      </ul>
+      <h3>캡처 방법별 순측 편차 · mm</h3>
+      <svg id="capChart" viewBox="0 0 420 150" width="100%"></svg>
+      <div class="chart-cap">Mikulas 2025 SR 🟡 안의 Ling RCT. 간접 캡처는 IR을 구강 밖에서 스캔해 겹치는 방법이다 (Monaco 2016). 맞춤 스캔바디·3D 프린팅 성형체·맞춤 치유지대주도 같은 목적의 수단이다.</div>
+      <div class="warnbox">⚠ "깊게 심을수록 스캔할 때 더 무너진다"는 <b>가설</b>이다. Li 2019에서 깊이·두께와 EPD의 상관은 12개 부위 중 3곳에서만 유의했고, 이 두 변수를 넣은 모델은 시간만 넣은 모델보다 적합도가 낮았다.</div>
+    </div>
+  </div>
+</section>
+
+<!-- CHECK -->
+<section class="card" id="check">
+  <h2>케이스 체크 — 이 부위는 어디에 주의할까</h2>
+  <p class="sub">조건을 고르면 사다리에서 해당되는 항목만 모아 보여준다. 처방이 아니라 계획 점검표다.</p>
+  <div class="grid2">
+    <div>
+      <div><b>식립 시기</b><br><div class="seg" data-k="timing"><button data-v="imm">즉시식립</button><button data-v="del" class="on">지연·치유부위</button></div></div>
+      <div><b>순설 위치 계획</b><br><div class="seg" data-k="pos"><button data-v="pal" class="on">구개측 (협측 여유 ≥2 mm)</button><button data-v="buc">협측 치우침</button></div></div>
+      <div><b>연조직 수직높이 (STH)</b><br><div class="seg" data-k="sth"><button data-v="thin">&lt;3 mm</button><button data-v="ok" class="on">≥3 mm</button><button data-v="unk">모름</button></div></div>
+      <div><b>순측 점막 두께 (초음파·탐침 투과 등)</b><br><div class="seg" data-k="mt"><button data-v="thin">얇음 (~2 mm 미만)</button><button data-v="thick">두꺼움</button><button data-v="unk" class="on">모름</button></div></div>
+      <div><b>구개측으로 더 옮겨야 하나</b><br><div class="seg" data-k="shift"><button data-v="no" class="on">아니오</button><button data-v="yes">예 (≈0.5–1 mm)</button></div></div>
+    </div>
+    <div><ul class="out" id="checkOut" style="padding-left:18px;font-size:14px"></ul></div>
+  </div>
+</section>
+
+<!-- GAPS -->
+<section class="card" id="gaps">
+  <h2>근거 공백과 주의 — 과신하지 말 것</h2>
+  <div class="grid2">
+    <div>
+      <h3>아직 모르는 것</h3>
+      <ul style="padding-left:18px;font-size:14px">
+        <li><b>심미부에서 안전한 깊이의 상한</b>: 위생·탐침 깊이가 어디서 무너지는지 자료가 없다. 후방부 6 mm까지 1년 PD 차이가 없다는 것이 유일한 부분 신호다.</li>
+        <li>Kim 도표 같은 깊이 보상 규칙을 퇴축·골·심미 결과와 연결한 연구가 없다.</li>
+        <li>심미부 깊이 RCT가 없다. 6 mm보다 깊거나, 1년보다 길거나, 기저 점막 높이·두께로 층화한 RCT도 없다.</li>
+        <li>MT3 역치는 외부 검증이 없고, 그 두께까지 증대하면 변연이 안정된다는 중재 근거도 없다.</li>
+        <li>볼록 vs 오목의 장기 근거는 검정력이 부족한 47명 시험 하나뿐이다.</li>
+        <li>캡처 방법 정확도를 무작위로 비교한 연구는 Ling RCT 하나뿐이다.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>읽을 때 주의</h3>
+      <ul style="padding-left:18px;font-size:14px">
+        <li><b>깊이의 기준점이 서로 다르다</b>: Park은 인접치 정점선, Alkimavicius는 자기 협측 치은연, Linkevicius는 골정 기준이다. 서로 바꿔 쓰지 않는다.</li>
+        <li><b>30°는 고정값이 아니다</b>: 측정 깊이·기준점(식립체 상단 vs 골정)·식립 깊이·지대주 높이에 따라 달라진다.</li>
+        <li><b>순설 위치가 가장 견고한 신호다</b>: 협측 견부 위치는 중안면 퇴축이 구개측의 약 3배였다 (1.8 vs 0.6 mm, p&lt;0.001; Evans 2008 🟡). 협측골에서 ≥2 mm 구개측으로 심으면 3년간 협측골이 유지됐다 (Staas 2026 🟡).</li>
+        <li>깊이는 높이를 <b>부분적으로만</b> 대신한다. 얇은 점막에서 깊이를 조정해도 흡수는 가장 컸다 (Spinato 2022 🟡, 간접 근거).</li>
+      </ul>
+    </div>
+  </div>
+  <h3>근거 지도</h3>
+  <table id="evTable"></table>
+</section>
+
+<footer>llm-wiki · 치과학 지식베이스 · Rule #1: 위키에 인제스트된 논문만 근거로 함 · 2026-12-08</footer>
+</div>
+
+<script>
+const BASE='https://ezinternet.github.io/dentopedia/';
+const C={plan:'#4F6696',bio:'#0E8A82',pros:'#B8742A',xfer:'#7A4FA0',warn:'#C0492F',ok:'#2E8B57',muted:'#5C6470',line:'#DADDD4',text:'#1A2030',gum:'#E7A3A0',gumD:'#C9726E',bone:'#EDE3C8',boneE:'#C9B98A',metal:'#8E98A6',tooth:'#FBFAF4',faint:'#8A919B'};
+const NS='http://www.w3.org/2000/svg';
+function el(tag,attrs,parent,text){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(text!==undefined)e.textContent=text;if(parent)parent.appendChild(e);return e;}
+
+/* ---------- chain nav ---------- */
+document.querySelectorAll('#chain .node').forEach(n=>n.addEventListener('click',()=>{
+  if(n.dataset.step!==undefined) showStep(+n.dataset.step);
+  document.getElementById(n.dataset.go).scrollIntoView({behavior:'smooth'});
+}));
+
+/* ---------- ladder ---------- */
+const STEPS=[
+ {c:C.plan,t:'순설 위치 먼저 정하기',w:'🟡',
+  pts:['구개측으로 심는다. 즉시식립이면 협측골에서 ≥2 mm 여유를 둔다 (Staas 2026 🟡, 3년 협측골 유지).','협측 견부 위치는 중안면 퇴축이 1.8 vs 0.6 mm로 약 3배였다 (Evans 2008 🟡, p<0.001).','여유가 작으면 가이드 수술을 쓴다. 식립체 상단 오차 0.91 mm (Fettouh 2026 🟠).'],
+  fig:'orofacial'},
+ {c:C.plan,t:'정점선 기준 수직 창 읽기',w:'🟠',
+  pts:['인접치 치은 정점을 잇는 선에서 식립체 상단까지 약 3–4 mm를 목표로 한다 (Park 2024 🟠, 왁스업 58개).','수평 2–3 mm가 양호하다. 수직 ≤1 mm는 치경부 형태가 불량했다.','상한은 이 연구에서 평가되지 않았다 → 공백.'],
+  fig:'window'},
+ {c:C.plan,t:'구개측 이동만큼 깊이 보상',w:'⚪→🟠',
+  pts:['STH ≥3 mm와 EA ≤30°를 동시에 지키려면 구개측 0.5 mm마다 근단측 깊이 ≈0.87 mm를 더한다 (0.5 × tan 60°; Kim 2025).','증례 1례에서는 0.5 mm 구개측 이동 → 깊이 ~4 mm였다.','계획 휴리스틱이며 검증된 절단값이 아니다 → 아래 시뮬레이터에서 직접 움직여 보기.'],
+  fig:'comp'},
+ {c:C.bio,t:'연조직 높이·두께 확인',w:'🟢/🟡',
+  pts:['STH <3 mm → 골하 식립 (Terzioglu 2024 🟢; Linkevicius 2020 🟢 0.18 vs 0.51 mm) 또는 연조직 증대 (Puisys 2015 🟡 1.22 → 0.24 mm).','깊이는 높이를 부분적으로만 대신한다 (Spinato 2022).','순측 점막이 얇으면(MT3 대략 2 mm 미만) 깊이와 상관없이 변연 이동 위험이 있다 → 증대를 고려한다 (Tavelli 2026, 역치 미검증).'],
+  fig:'sth'},
+ {c:C.pros,t:'깊이를 오목 윤곽에 쓰기',w:'🟢→🟡',
+  pts:['수직 공간은 오목한 하부 윤곽과 충분한 지대주 높이에 먼저 쓴다.','볼록 윤곽 퇴축 64.3% vs 오목 14.3% (1년 OR 12.69). 같은 시험 3년 OR 7.3 (p=0.048), 5년 OR 7.1 (P=0.070)으로 약해졌다.','각도는 미세조정이다. 30°는 조건부 역치다.'],
+  fig:'contour'},
+ {c:C.xfer,t:'간접 캡처로 옮기기',w:'🟡',
+  pts:['IR을 뺀 뒤 찍은 스캔에서 최종 출현윤곽을 가져오지 않는다. 0.2분 만에 전 부위가 어긋난다 (Li 2019).','IR 구강외 스캔 중첩 또는 맞춤 스캔바디를 쓴다 (Monaco 2016; Mikulas 2025).','순측 편차: 직접 1.87 mm vs 간접 0.75 mm (Ling RCT).'],
+  fig:'capture'}
+];
+const stepsBox=document.getElementById('steps'), view=document.getElementById('stepview');
+STEPS.forEach((s,i)=>{const b=document.createElement('button');b.innerHTML=`<span class="num" style="background:${s.c}">${i+1}</span><span class="lbl">${s.t}</span>`;b.onclick=()=>showStep(i);stepsBox.appendChild(b);});
+function showStep(i){
+  [...stepsBox.children].forEach((b,j)=>b.classList.toggle('active',i===j));
+  const s=STEPS[i];
+  view.innerHTML=`<div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><h3 style="margin:0;color:${s.c}">${i+1}. ${s.t}</h3><span class="badge">근거 ${s.w}</span></div><div class="svgbox"><svg viewBox="0 0 520 200" width="100%" id="stepFig"></svg></div><ul>${s.pts.map(p=>`<li>${p}</li>`).join('')}</ul>`;
+  drawStepFig(document.getElementById('stepFig'),s.fig);
+}
+/* simple sagittal site drawer: labial at left */
+function site(svg,o){
+  const g=el('g',{},svg);
+  // bone
+  el('path',{d:`M20 200 L20 ${o.crest} Q120 ${o.crest-8} 200 ${o.crest} L500 ${o.crest} L500 200 Z`,fill:C.bone,stroke:C.boneE},g);
+  // mucosa
+  el('path',{d:`M20 ${o.crest} Q120 ${o.crest-8} 200 ${o.crest} L500 ${o.crest} L500 ${o.gm+6} L330 ${o.gm+4} Q260 ${o.gm-6} 200 ${o.gm} L20 ${o.gm+20} Z`,fill:C.gum,stroke:C.gumD,opacity:.9},g);
+  return g;
+}
+function implant(svg,x,top,w,color){
+  const g=el('g',{},svg);
+  el('rect',{x:x-w/2,y:top,width:w,height:200-top,fill:color||C.metal,rx:4},g);
+  for(let y=top+14;y<198;y+=12) el('line',{x1:x-w/2,y1:y,x2:x+w/2,y2:y+5,stroke:'#fff',opacity:.5},g);
+  return g;
+}
+function drawStepFig(svg,kind){
+  svg.innerHTML='';
+  if(kind==='orofacial'){
+    [['협측 견부',150,C.warn,'퇴축 1.8 mm'],['구개측 (≥2 mm 여유)',370,C.ok,'퇴축 0.6 mm']].forEach(([lab,cx,col,res],k)=>{
+      const ox=k*260;
+      el('path',{d:`M${ox+20} 190 L${ox+20} 70 L${ox+60} 60 L${ox+60} 190 Z`,fill:C.bone,stroke:C.boneE},svg);
+      el('path',{d:`M${ox+60} 190 L${ox+60} 60 Q${ox+130} 40 ${ox+220} 70 L${ox+220} 190 Z`,fill:C.bone,stroke:C.boneE,opacity:.6},svg);
+      const ix=k?ox+150:ox+85;
+      el('rect',{x:ix-16,y:80,width:32,height:110,fill:C.metal,rx:4},svg);
+      el('text',{x:ox+120,y:24,'text-anchor':'middle','font-size':14,'font-weight':700,fill:col},svg,lab);
+      el('text',{x:ox+120,y:44,'text-anchor':'middle','font-size':12.5,fill:C.muted},svg,res+' (Evans 2008)');
+      el('text',{x:ox+30,y:200,'font-size':11,fill:C.muted},svg,'협측');
+      el('text',{x:ox+195,y:200,'font-size':11,fill:C.muted},svg,'구개측');
+      if(k){el('line',{x1:ox+60,y1:100,x2:ix-16,y2:100,stroke:C.ok,'stroke-width':2,'marker-end':''},svg);el('text',{x:ox+70,y:95,'font-size':11,fill:C.ok},svg,'≥2 mm');}
+    });
+  } else if(kind==='window'){
+    el('line',{x1:20,y1:50,x2:500,y2:50,stroke:C.plan,'stroke-dasharray':'6 4','stroke-width':2},svg);
+    el('text',{x:24,y:42,'font-size':12,fill:C.plan},svg,'인접치 치은 정점선');
+    const mm=28;
+    el('rect',{x:20,y:50+3*mm,width:480,height:mm,fill:'#C3CFE8',opacity:.7},svg);
+    el('text',{x:300,y:50+3.5*mm+4,'font-size':12.5,fill:C.plan,'font-weight':700},svg,'양호: 수직 3–4 mm');
+    el('rect',{x:20,y:50,width:480,height:mm,fill:'#F7D3C8',opacity:.8},svg);
+    el('text',{x:300,y:50+0.5*mm+4,'font-size':12.5,fill:C.warn,'font-weight':700},svg,'불량: ≤1 mm');
+    el('text',{x:300,y:50+5*mm+4,'font-size':12,fill:C.muted},svg,'>4 mm: 상한 근거 없음');
+    for(let i=0;i<=5;i++){el('line',{x1:60,y1:50+i*mm,x2:70,y2:50+i*mm,stroke:C.muted},svg);el('text',{x:40,y:54+i*mm,'font-size':11,fill:C.muted},svg,i+'');}
+    implant(svg,150,50+3.4*mm,34);
+  } else if(kind==='comp'){
+    const z={x:110,y:40}; el('circle',{cx:z.x,cy:z.y,r:5,fill:C.pros},svg);
+    el('text',{x:z.x-10,y:z.y-10,'font-size':12,fill:C.pros,'text-anchor':'end'},svg,'순측 치은 정점');
+    const mm=26;
+    [[0,3.46,C.faint,'기준'],[0.5,3.46+0.87,C.plan,'+0.5 mm 구개측 → +0.87 mm 깊이']].forEach(([s,d,col,lab],k)=>{
+      const px=z.x+(2+s)*mm, py=z.y+d*mm;
+      el('line',{x1:z.x,y1:z.y,x2:px,y2:py,stroke:col,'stroke-width':2.5,'stroke-dasharray':k?'':'5 4'},svg);
+      el('rect',{x:px,y:py,width:40,height:200-py,fill:col,opacity:k?.85:.35,rx:3},svg);
+      el('text',{x:px+48,y:py+4,'font-size':12,fill:col},svg,lab);
+    });
+    el('text',{x:330,y:40,'font-size':12.5,fill:C.text},svg,'두 경로 모두 EA = 30°');
+    el('text',{x:330,y:58,'font-size':12,fill:C.muted},svg,'깊이 ↑ = tan60° × 이동량');
+  } else if(kind==='sth'){
+    [['얇은 STH (<3 mm) + 골정',0,C.warn,'MBL ↑'],['골하 식립 또는 증대',1,C.ok,'MBL ↓']].forEach(([lab,k,col,res])=>{
+      const ox=k*260, crest=110;
+      el('rect',{x:ox+20,y:crest,width:220,height:80,fill:C.bone,stroke:C.boneE},svg);
+      const th=k?70:40;
+      el('rect',{x:ox+20,y:crest-th,width:220,height:th,fill:C.gum,stroke:C.gumD},svg);
+      const top=k?crest+16:crest;
+      el('rect',{x:ox+110,y:top,width:36,height:190-top,fill:C.metal,rx:3},svg);
+      el('line',{x1:ox+175,y1:crest-th,x2:ox+175,y2:crest,stroke:C.text,'stroke-width':1.5},svg);
+      el('text',{x:ox+182,y:crest-th/2+4,'font-size':11.5,fill:C.text},svg,k?'≥3 mm':'<3 mm');
+      el('text',{x:ox+130,y:22,'text-anchor':'middle','font-size':13,'font-weight':700,fill:col},svg,lab);
+      el('text',{x:ox+130,y:196,'text-anchor':'middle','font-size':12,fill:col},svg,res);
+    });
+  } else if(kind==='contour'){
+    drawContourPair(svg,0,0,0.9);
+  } else if(kind==='capture'){
+    [['직접 스캔 (IR 제거 후)',1.87,C.warn],['간접 캡처 (IR 구강외 스캔 중첩)',0.75,C.ok]].forEach(([lab,v,col],k)=>{
+      const y=50+k*70;
+      el('text',{x:20,y:y-8,'font-size':13,fill:C.text},svg,lab);
+      el('rect',{x:20,y,width:v*220,height:26,fill:col,rx:4},svg);
+      el('text',{x:28+v*220,y:y+18,'font-size':13,'font-weight':700,fill:col},svg,v.toFixed(2)+' mm');
+    });
+    el('text',{x:20,y:190,'font-size':11.5,fill:C.muted},svg,'순측 편차, Ling RCT (Mikulas 2025 SR)');
+  }
+}
+function drawContourPair(svg,ox,oy,sc){
+  const g=el('g',{transform:`translate(${ox},${oy}) scale(${sc})`},svg);
+  [['볼록 (convex)',0,C.warn,'퇴축 ↑'],['오목 (concave)',1,C.bio,'변연 유지']].forEach(([lab,k,col,res])=>{
+    const x0=k*290+30;
+    el('rect',{x:x0,y:150,width:220,height:70,fill:C.bone,stroke:C.boneE},g);
+    el('path',{d:`M${x0} 150 L${x0} 70 Q${x0+40} 60 ${x0+70} 66 L${x0+70} 150 Z`,fill:C.gum,stroke:C.gumD},g);
+    el('rect',{x:x0+95,y:160,width:40,height:60,fill:C.metal,rx:3},g);
+    const p=k? `M${x0+95} 160 Q${x0+92} 110 ${x0+70} 80 L${x0+60} 40 L${x0+170} 40 L${x0+170} 120 L${x0+135} 160 Z`
+             : `M${x0+95} 160 Q${x0+40} 130 ${x0+58} 80 L${x0+60} 40 L${x0+170} 40 L${x0+170} 120 L${x0+135} 160 Z`;
+    el('path',{d:p,fill:C.tooth,stroke:col,'stroke-width':2.5},g);
+    if(!k) el('path',{d:`M${x0} 70 Q${x0+30} 80 ${x0+58} 96`,stroke:col,'stroke-dasharray':'4 3',fill:'none','stroke-width':2},g);
+    el('text',{x:x0+110,y:22,'text-anchor':'middle','font-size':14,'font-weight':700,fill:col},g,lab);
+    el('text',{x:x0+110,y:238,'text-anchor':'middle','font-size':12.5,fill:col},g,res);
+  });
+}
+showStep(0);
+
+/* ---------- simulator ---------- */
+const sim={h:document.getElementById('h'),d:document.getElementById('d'),s:document.getElementById('s')};
+function updSim(){
+  const h0=+sim.h.value, d=+sim.d.value, s=+sim.s.value, h=h0+s;
+  document.getElementById('hv').textContent=h0.toFixed(1)+' mm';
+  document.getElementById('dv').textContent=d.toFixed(1)+' mm';
+  document.getElementById('sv').textContent=s.toFixed(1)+' mm';
+  const ea=Math.atan(h/d)*180/Math.PI, req=h*Math.tan(Math.PI/3);
+  const eaEl=document.getElementById('ea'), roEA=document.getElementById('roEA');
+  eaEl.textContent=ea.toFixed(0)+'°'; roEA.className='ro '+(ea<=30?'good':ea<=35?'mid':'bad');
+  document.getElementById('req').textContent=req.toFixed(1)+' mm';
+  document.getElementById('roReq').className='ro '+(d>=req?'good':'bad');
+  let pk, pc;
+  if(d<=1){pk='불량 (≤1 mm)';pc='bad';} else if(d<3){pk='창보다 얕음';pc='mid';} else if(d<=4){pk='양호 (3–4 mm)';pc='good';} else {pk='창보다 깊음 · 상한 근거 없음';pc='mid';}
+  document.getElementById('park').textContent=pk; document.getElementById('park').style.fontSize='15px';
+  document.getElementById('roPark').className='ro '+pc;
+  let msg='';
+  if(req>4 && d>=req) msg=`<div class="warnbox">EA ≤30°를 지키려면 깊이가 ${req.toFixed(1)} mm 필요해 Park 창(3–4 mm)을 넘는다. 이 구간의 위생·탐침 결과 자료는 없다. 각도를 조금 양보할지, 연조직을 증대할지, 순설 위치를 다시 볼지 저울질해야 한다.</div>`;
+  else if(d<req) msg=`<div class="warnbox">이 깊이에서는 출현각이 ${ea.toFixed(0)}°다. 같은 위치에서 30° 이내로 오목 윤곽을 만들려면 깊이 ${req.toFixed(1)} mm가 필요하다 (지금보다 +${(req-d).toFixed(1)} mm).</div>`;
+  else msg=`<div class="okbox">출현각 ≤30°와 Park 수직 창을 함께 만족한다. 다음 단계는 STH ≥3 mm와 순측 점막 두께 확인이다.</div>`;
+  if(s>0) msg+=`<div class="note">구개측 ${s.toFixed(1)} mm 이동 → 같은 30°를 지키는 데 필요한 깊이가 +${(s*Math.tan(Math.PI/3)).toFixed(2)} mm 늘었다 (0.5 mm당 0.87 mm).</div>`;
+  document.getElementById('simMsg').innerHTML=msg;
+  drawSim(h0,s,d,req);
+}
+function drawSim(h0,s,d,req){
+  const svg=document.getElementById('simSvg'); svg.innerHTML='';
+  const mm=44, zx=90, zy=60; // zenith
+  // bone + mucosa (simplified)
+  const crestY=zy+2.2*mm;
+  el('path',{d:`M10 370 L10 ${crestY+20} Q60 ${crestY} 140 ${crestY} L410 ${crestY} L410 370 Z`,fill:C.bone,stroke:C.boneE},svg);
+  el('path',{d:`M10 ${crestY+20} Q60 ${crestY} 140 ${crestY} L410 ${crestY} L410 ${zy-6} L${zx+10} ${zy-6} Q${zx-30} ${zy} 10 ${zy+30} Z`,fill:C.gum,stroke:C.gumD,opacity:.85},svg);
+  // park window
+  el('rect',{x:zx,y:zy+3*mm,width:320,height:mm,fill:'#C3CFE8',opacity:.55},svg);
+  el('rect',{x:zx,y:zy,width:320,height:1*mm,fill:'#F7D3C8',opacity:.45},svg);
+  // zenith line
+  el('line',{x1:10,y1:zy,x2:410,y2:zy,stroke:C.plan,'stroke-dasharray':'6 4','stroke-width':1.6},svg);
+  el('text',{x:300,y:zy-10,'font-size':11.5,fill:C.plan},svg,'인접치 정점선');
+  for(let i=0;i<=7;i++){el('line',{x1:402,y1:zy+i*mm,x2:410,y2:zy+i*mm,stroke:C.muted},svg);el('text',{x:388,y:zy+i*mm+4,'font-size':10.5,fill:C.muted,'text-anchor':'end'},svg,i+'');}
+  el('text',{x:404,y:zy+7*mm+18,'font-size':10.5,fill:C.muted,'text-anchor':'end'},svg,'mm');
+  // ghost implant at required depth
+  const hx=zx+(h0+s)*mm;
+  if(Math.abs(req-d)>0.05 && req<7.2){
+    el('rect',{x:hx,y:zy+req*mm,width:3.8*mm/2,height:370-(zy+req*mm),fill:'none',stroke:C.ok,'stroke-dasharray':'5 4','stroke-width':1.5,rx:3},svg);
+    el('text',{x:hx+3.8*mm/2+4,y:zy+req*mm+12,'font-size':11,fill:C.ok},svg,'30°에 필요한 위치');
+  }
+  // original position ghost if shifted
+  if(s>0){el('rect',{x:zx+h0*mm,y:zy+d*mm,width:3.8*mm/2,height:370-(zy+d*mm),fill:C.metal,opacity:.25,rx:3},svg);}
+  // implant
+  const top=zy+d*mm;
+  el('rect',{x:hx,y:top,width:3.8*mm/2,height:370-top,fill:C.metal,rx:3},svg);
+  for(let y=top+14;y<368;y+=12) el('line',{x1:hx,y1:y,x2:hx+3.8*mm/2,y2:y+5,stroke:'#fff',opacity:.5},svg);
+  // emergence path
+  el('path',{d:`M${hx} ${top} L${zx} ${zy}`,stroke:C.pros,'stroke-width':3,fill:'none'},svg);
+  // axis ref
+  el('line',{x1:hx,y1:top,x2:hx,y2:zy-10,stroke:C.faint,'stroke-dasharray':'3 3'},svg);
+  const ea=Math.atan((h0+s)/d);
+  const r=34; el('path',{d:`M${hx} ${top-r} A${r} ${r} 0 0 0 ${hx-r*Math.sin(ea)} ${top-r*Math.cos(ea)}`,stroke:C.pros,fill:'none'},svg);
+  el('text',{x:hx-8,y:top-r-6,'font-size':12,'font-weight':700,fill:C.pros,'text-anchor':'end'},svg,(ea*180/Math.PI).toFixed(0)+'°');
+  el('circle',{cx:zx,cy:zy,r:5,fill:C.pros},svg);
+  el('text',{x:zx-8,y:zy+18,'font-size':11,fill:C.pros,'text-anchor':'end'},svg,'순측 정점');
+  // dims
+  el('line',{x1:zx,y1:zy+mm*0.0+ (top-zy)+18,x2:hx,y2:(top)+18,stroke:C.text},svg);
+  el('text',{x:(zx+hx)/2,y:top+32,'font-size':11,fill:C.text,'text-anchor':'middle'},svg,'수평 '+(h0+s).toFixed(1));
+  el('text',{x:14,y:24,'font-size':11.5,fill:C.muted},svg,'← 순측 (labial)');
+  el('text',{x:300,y:24,'font-size':11.5,fill:C.muted},svg,'구개측 (palatal) →');
+}
+Object.values(sim).forEach(i=>i.addEventListener('input',updSim)); updSim();
+
+/* ---------- bar charts ---------- */
+function hbars(svg,rows,max,unit,w){
+  svg.innerHTML=''; const W=w||300, x0=170; let y=16;
+  rows.forEach(r=>{
+    if(r.head){el('text',{x:4,y:y+10,'font-size':12.5,'font-weight':700,fill:C.text},svg,r.head);y+=20;return;}
+    el('text',{x:x0-8,y:y+14,'font-size':12,fill:C.muted,'text-anchor':'end'},svg,r.l);
+    el('rect',{x:x0,y,width:Math.max(2,r.v/max*220),height:20,fill:r.c,rx:3},svg);
+    el('text',{x:x0+r.v/max*220+6,y:y+14,'font-size':12,'font-weight':700,fill:r.c},svg,r.v.toFixed(2)+unit);
+    y+=28;
+  });
+}
+hbars(document.getElementById('mblChart'),[
+  {head:'Linkevicius 2020 · 얇은 연조직 ≤2 mm, 2년'},
+  {l:'1.5 mm 골하',v:0.18,c:C.ok},{l:'골정 + 텐팅',v:0.51,c:C.warn},
+  {head:'Puisys 2015 · 1년'},
+  {l:'얇음 · 미처치',v:1.22,c:C.warn},{l:'얇음 → 막으로 증대',v:0.24,c:C.ok},{l:'원래 두꺼움',v:0.22,c:C.ok},
+  {head:'Alkimavicius 2026 · 후방 즉시식립, 1년'},
+  {l:'치은연 하방 4 mm',v:0.54,c:C.warn},{l:'치은연 하방 6 mm',v:0.12,c:C.ok}
+],1.3,' mm');
+hbars(document.getElementById('capChart'),[{l:'직접 스캔',v:1.87,c:C.warn},{l:'간접 캡처',v:0.75,c:C.ok}],2.6,' mm');
+
+/* height vs thickness figure */
+(function(){const svg=document.getElementById('htSvg');
+  el('rect',{x:20,y:150,width:380,height:100,fill:C.bone,stroke:C.boneE},svg);
+  el('path',{d:'M20 150 L20 40 Q60 30 110 36 L150 150 Z',fill:C.gum,stroke:C.gumD},svg);
+  el('rect',{x:180,y:160,width:44,height:90,fill:C.metal,rx:3},svg);
+  el('path',{d:'M180 160 Q150 110 112 48 L120 20 L300 20 L300 120 L224 160 Z',fill:C.tooth,stroke:C.pros,'stroke-width':2},svg);
+  // STH vertical
+  el('line',{x1:330,y1:40,x2:330,y2:150,stroke:C.bio,'stroke-width':2},svg);
+  el('line',{x1:322,y1:40,x2:338,y2:40,stroke:C.bio,'stroke-width':2},svg);el('line',{x1:322,y1:150,x2:338,y2:150,stroke:C.bio,'stroke-width':2},svg);
+  el('text',{x:342,y:92,'font-size':12,'font-weight':700,fill:C.bio},svg,'높이 STH');
+  el('text',{x:342,y:108,'font-size':11.5,fill:C.bio},svg,'≥3 mm');
+  el('line',{x1:300,y1:40,x2:320,y2:40,stroke:C.bio,'stroke-dasharray':'3 3'},svg);
+  // MT3 horizontal at 3mm below margin
+  el('line',{x1:20,y1:92,x2:84,y2:92,stroke:C.xfer,'stroke-width':2.5},svg);
+  el('line',{x1:20,y1:84,x2:20,y2:100,stroke:C.xfer,'stroke-width':2},svg);el('line',{x1:84,y1:84,x2:84,y2:100,stroke:C.xfer,'stroke-width':2},svg);
+  el('text',{x:22,y:122,'font-size':12,'font-weight':700,fill:C.xfer},svg,'두께 MT3');
+  el('text',{x:22,y:138,'font-size':11,fill:C.xfer},svg,'변연 3 mm 아래, ≥2.23 mm?');
+  el('text',{x:14,y:30,'font-size':11,fill:C.muted},svg,'순측 변연');
+})();
+
+/* contour */
+drawContourPair(document.getElementById('contourSvg'),0,0,0.72);
+
+/* recession chart */
+(function(){const svg=document.getElementById('recChart');
+  const X=[90,240,390], yb=230, sc=2.6;
+  const conv=[64.3,46.7,45.5], conc=[14.3,13.3,15.4], or=['OR 12.69 · 유의','OR 7.3 · p=0.048','OR 7.1 · P=0.070'], lab=['1년','3년','5년'], ncol=[C.ok,'#B88A1E',C.faint];
+  for(let v=0;v<=60;v+=20){el('line',{x1:40,y1:yb-v*sc,x2:450,y2:yb-v*sc,stroke:C.line},svg);el('text',{x:34,y:yb-v*sc+4,'font-size':10.5,fill:C.muted,'text-anchor':'end'},svg,v);}
+  X.forEach((x,i)=>{
+    el('rect',{x:x-34,y:yb-conv[i]*sc,width:30,height:conv[i]*sc,fill:C.warn,rx:3},svg);
+    el('rect',{x:x+4,y:yb-conc[i]*sc,width:30,height:conc[i]*sc,fill:C.bio,rx:3},svg);
+    el('text',{x:x-19,y:yb-conv[i]*sc-5,'font-size':11,'text-anchor':'middle',fill:C.warn,'font-weight':700},svg,conv[i]);
+    el('text',{x:x+19,y:yb-conc[i]*sc-5,'font-size':11,'text-anchor':'middle',fill:C.bio,'font-weight':700},svg,conc[i]);
+    el('text',{x,y:yb+18,'font-size':12.5,'text-anchor':'middle',fill:C.text,'font-weight':700},svg,lab[i]);
+    el('text',{x,y:yb+34,'font-size':11,'text-anchor':'middle',fill:ncol[i]},svg,or[i]);
+  });
+  el('text',{x:450,y:16,'font-size':11,fill:C.muted,'text-anchor':'end'},svg,'같은 47명 RCT · 5년 39/47 재검진');
+})();
+
+/* ---------- collapse animation ---------- */
+const tIn=document.getElementById('t');
+function tOf(v){return 0.2*Math.pow(100,v/100);} // 0.2 → 20 min, log scale
+function drawCollapse(){
+  const t=tOf(+tIn.value); document.getElementById('tv').textContent=(t<1?t.toFixed(1):t.toFixed(0))+'분';
+  const f=Math.log(t/0.2)/Math.log(100); // 0..1 shaped by ln(time)
+  const svg=document.getElementById('collapseSvg'); svg.innerHTML='';
+  const cx=210, cy=150;
+  // conditioned profile (tooth-like, triangle-ish) — labial at bottom
+  const cond=`M${cx-70} ${cy+30} Q${cx} ${cy+95} ${cx+70} ${cy+30} Q${cx+60} ${cy-50} ${cx} ${cy-60} Q${cx-60} ${cy-50} ${cx-70} ${cy+30} Z`;
+  el('rect',{x:20,y:20,width:380,height:260,fill:C.gum,rx:20,opacity:.8},svg);
+  el('path',{d:cond,fill:'#fff',stroke:C.pros,'stroke-width':2,'stroke-dasharray':'6 4'},svg);
+  // collapsed lumen: interpolate toward smaller round shape, more collapse at labial (bottom)
+  const k=0.15+0.25*f, kl=0.15+0.45*f; // generic shrink, labial shrink stronger
+  const P=(x,y,kk)=>[cx+(x-cx)*(1-kk),cy+(y-cy)*(1-kk)];
+  const a=P(cx-70,cy+30,k),b=P(cx,cy+95,kl),c=P(cx+70,cy+30,k),d=P(cx+60,cy-50,k*0.6),e=P(cx,cy-60,k*0.5),g=P(cx-60,cy-50,k*0.6);
+  el('path',{d:`M${a} Q${b} ${c} Q${d} ${e} Q${g} ${a} Z`.replace(/,/g,' '),fill:'#F9EDEC',stroke:C.xfer,'stroke-width':2.5},svg);
+  el('circle',{cx,cy:cy+5,r:22,fill:C.metal},svg);
+  el('text',{x:cx,y:cy+10,'text-anchor':'middle','font-size':11,fill:'#fff'},svg,'식립체');
+  el('text',{x:cx,y:268,'text-anchor':'middle','font-size':12,fill:C.text},svg,'순측 (labial)');
+  el('text',{x:cx,y:40,'text-anchor':'middle','font-size':12,fill:C.text},svg,'구개측');
+  el('text',{x:30,y:40,'font-size':11.5,fill:C.pros},svg,'--- IR로 다듬은 윤곽');
+  el('text',{x:30,y:56,'font-size':11.5,fill:C.xfer},svg,'— 제거 후 터널');
+  if(t>=19.5){el('text',{x:390,y:250,'text-anchor':'end','font-size':12,'font-weight':700,fill:C.xfer},svg,'순측 두께 +0.55~0.80 mm');}
+  el('text',{x:390,y:40,'text-anchor':'end','font-size':12,'font-weight':700,fill:C.warn},svg, t<=0.25?'0.2분: 이미 전 부위 EPD 유의':'EPD ∝ ln(시간)');
+}
+tIn.addEventListener('input',drawCollapse); drawCollapse();
+
+/* ---------- case checker ---------- */
+const st={timing:'del',pos:'pal',sth:'ok',mt:'unk',shift:'no'};
+document.querySelectorAll('.seg').forEach(seg=>seg.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+  seg.querySelectorAll('button').forEach(x=>x.classList.remove('on')); b.classList.add('on'); st[seg.dataset.k]=b.dataset.v; renderCheck();
+})));
+function renderCheck(){
+  const out=[];
+  if(st.pos==='buc') out.push(['warn','<b>순설 위치부터 다시.</b> 협측 견부 위치에서는 중안면 퇴축이 약 3배였다 (Evans 2008). 깊이로는 이를 보상하지 못한다.']);
+  else out.push(['ok','구개측 위치. '+(st.timing==='imm'?'즉시식립이면 협측골에서 ≥2 mm 여유를 확인한다 (Staas 2026).':'정점선 기준 수직 3–4 mm 창을 목표로 한다 (Park 2024).')]);
+  if(st.shift==='yes') out.push(['info','구개측으로 더 옮기면 0.5 mm마다 깊이 ≈0.87 mm를 보상한다 (Kim 2025, 휴리스틱). 합계가 4 mm를 넘으면 상한 근거가 없는 구간이다 → 시뮬레이터에서 확인한다.']);
+  if(st.sth==='thin') out.push(['warn','<b>STH &lt;3 mm</b> → 골하 식립 (Terzioglu 2024; Linkevicius 2020 0.18 vs 0.51 mm) 또는 연조직 증대 (Puisys 2015 1.22 → 0.24 mm). 깊이는 높이를 부분적으로만 대신한다.']);
+  else if(st.sth==='unk') out.push(['info','STH를 먼저 측정한다. Kim 2025 규칙의 전제 조건이 STH ≥3 mm다.']);
+  if(st.mt==='thin') out.push(['warn','<b>순측 점막이 얇다</b> → 깊이와 상관없이 변연 이동 위험이 있다. 증대를 고려한다 (Tavelli 2026: MT3 ≥2.23 mm 37/37 안정, 역치 미검증).']);
+  else if(st.mt==='unk') out.push(['info','가능하면 순측 점막 두께를 평가한다. 깊이는 두께를 만들어 주지 않는다.']);
+  if(st.timing==='imm') out.push(['info','후방 즉시식립 RCT에서 치은연 하방 6 mm가 4 mm보다 1년 MBL이 적었고 PD 차이는 없었다 (Alkimavicius 2026). <b>심미부에 그대로 옮기지 말 것.</b>']);
+  out.push(['ok','보철: 확보한 수직 공간으로 <b>오목한 하부 윤곽</b>과 지대주 높이를 만든다. 비용이 낮은 기본값이다. 효과 크기는 추적할수록 약해졌다.']);
+  out.push(['ok','최종 인상: <b>간접 캡처</b> (IR 구강외 스캔 중첩·맞춤 스캔바디). IR을 빼고 바로 직접 스캔하지 않는다 (Li 2019; Mikulas 2025).']);
+  const ico={ok:'✅',warn:'⚠️',info:'ℹ️'};
+  document.getElementById('checkOut').innerHTML=out.map(([k,t])=>`<li>${ico[k]} ${t}</li>`).join('');
+}
+renderCheck();
+
+/* ---------- evidence table ---------- */
+const EV=[
+ ['계획','immediate-implant/esthetic-soft-tissue/evans-2008-esthetic-outcomes-immediate-implant','Evans 2008','후향 42개','협측 견부 퇴축 1.8 vs 0.6 mm','🟡'],
+ ['계획','immediate-implant/esthetic-soft-tissue/staas-2026-fiipp-palatal-position-cbct-3year','Staas 2026','전향 다기관 CBCT 3년','≥2 mm 구개측 → 협측골 유지','🟡'],
+ ['계획','implants/park-2024-horizontal-vertical-positioning-single-implants-healed-sites','Park 2024','단면 왁스업 58개','수평 2–3·수직 3–4 mm 양호, ≤1 mm 불량','🟠'],
+ ['계획','implants/kim-2025-clinical-diagram-guide-optimal-coronoapical','Kim 2025','술식 + 증례 1례','구개측 0.5 mm → 깊이 +0.87 mm','⚪→🟠'],
+ ['생물학','implants/mbl/terzioglu-2024-effect-supracrestal-tissue-height-marginal','Terzioglu 2024','RCT 60개','STH ≤3 mm + 골정 = MBL 최대','🟢'],
+ ['생물학','implants/mbl/linkevicius-2020-submerged-healing-abutment-subcrestal-soft-tissue','Linkevicius 2020','RCT 40개 2년','골하 0.18 vs 골정 + 텐팅 0.51 mm','🟢'],
+ ['생물학','implants/mbl/puisys-2015-influence-mucosal-tissue-thickening-crestal-bone','Puisys 2015','대조시험 97개','얇음 1.22 → 증대 0.24 mm','🟡'],
+ ['생물학','implants/mbl/alkimavicius-2026-immediate-implant-depth-4mm-vs-6mm-rct','Alkimavicius 2026','RCT 70개 후방 1년 (초록)','6 vs 4 mm: MBL 0.12 vs 0.54, PD 같음','🟢 (간접)'],
+ ['생물학','implants/soft-tissue/tavelli-2026-critical-mucosal-thickness-soft-tissue-margin-5year','Tavelli 2026','코호트 133개 5년','MT3 ≥2.23 mm 37/37 안정','🟡 (가설)'],
+ ['보철','implants/soft-tissue/siegenthaler-2022-convex-emergence-profile-mucosal-recession-rct','Siegenthaler 2022','RCT 47개 1년','볼록 64.3% vs 오목 14.3% (OR 12.69)','🟢'],
+ ['보철','implants/soft-tissue/endres-2025-convex-concave-emergence-profile-3year-rct','Endres 2025','같은 RCT 3년','46.7% vs 13.3% (OR 7.3, p=0.048)','🟡'],
+ ['보철','implants/soft-tissue/liu-2026-convex-concave-emergence-profile-5year-rct','Liu 2026','같은 RCT 5년 (초록)','45.5% vs 15.4% (OR 7.1, P=0.070)','🟡'],
+ ['보철','implants/peri-implantitis/yi-2020-emergence-angle-peri-implantitis-cross-sectional','Yi 2020','단면 349개','골수준: EA ≥30°·볼록 ↔ 임플란트주위염','🟡'],
+ ['전달','immediate-implant/esthetic-soft-tissue/li-2019-dynamic-peri-implant-soft-tissue-scan','Li 2019','전향 12개','0.2분에 전 부위 EPD 유의','🟡'],
+ ['전달','prosthetic-materials/mikulas-2025-digital-impression-accuracy-peri-implant-emergence-profile-sr','Mikulas 2025','SR 24편','직접 1.87 vs 간접 0.75 mm','🟡'],
+ ['전달','digital-workflow/monaco-2016-fully-digital-peri-implant-emergence','Monaco 2016','술식 1례','IR 구강외 스캔 중첩','⚪']
+];
+document.getElementById('evTable').innerHTML='<tr><th>단계</th><th>논문</th><th>설계</th><th>핵심</th><th>등급</th></tr>'+
+  EV.map(r=>`<tr><td>${r[0]}</td><td><a href="${BASE}${r[1]}" target="_blank" rel="noopener">${r[2]}</a></td><td>${r[3]}</td><td>${r[4]}</td><td>${r[5]}</td></tr>`).join('');
+</script>
+</body>
+</html>
