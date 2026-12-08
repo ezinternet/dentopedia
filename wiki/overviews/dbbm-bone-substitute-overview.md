@@ -60,7 +60,7 @@ tags: [dbbm, bone-substitute, bcp, prf, l-prf, a-prf, prp, prgf, growth-factor, 
 
 ## Three-line Summary
 
-Synthesis of 19 papers (animal models, in-vitro studies, prospective series, RCTs, SRs, SR+MAs) on DBBM and bone substitute adjuncts: DBBM's slow resorption preserves volume but can paradoxically suppress early new bone formation (DBBM alone < empty control at 4 weeks, p=0.025, Fujioka-Kobayashi 2022); BCP (60% HA/40% β-TCP) consistently outperforms DBBM on new bone in rabbit models (+70%, Chakar 2014) and in clinical sinus SR+MA (+3.48% new bone, −8.41% residual graft, Alkandari 2025); DBBM particle size (large 1–2 mm vs small 0.25–1 mm) does NOT affect histomorphometry in sinus elevation (all outcomes NS, Li 2023 SR+MA), so it is not a material-selection lever.
+Synthesis of 20 papers (animal models, in-vitro studies, prospective series, RCTs, SRs, SR+MAs) on DBBM and bone substitute adjuncts: DBBM's slow resorption preserves volume but can paradoxically suppress early new bone formation (DBBM alone < empty control at 4 weeks, p=0.025, Fujioka-Kobayashi 2022); BCP (60% HA/40% β-TCP) consistently outperforms DBBM on new bone in rabbit models (+70%, Chakar 2014) and in clinical sinus SR+MA (+3.48% new bone, −8.41% residual graft, Alkandari 2025); DBBM particle size (large 1–2 mm vs small 0.25–1 mm) does NOT affect histomorphometry in sinus elevation (all outcomes NS, Li 2023 SR+MA), so it is not a material-selection lever.
 
 Platelet-concentrate adjuncts are subtype-specific, not a class effect: L-PRF+DBBM yields +7.07% new bone and −7.93% residual graft (I²=0% for residual graft, Almutairi 2025 SR+MA, 5 RCTs), and the broader PRP/PRF/PRGF SR+MA (Zhang 2025, 16 studies, n=372) confirms +5.92% new bone / −1.93 residual graft overall but shows the residual-graft reduction is driven by PRF/PRGF and NOT replicated by PRP; neither L-PRF nor any platelet concentrate improves implant stability (ISQ/RFA) or survival; DBBM is contraindicated as a solo graft in sites undergoing simultaneous orthodontic tooth movement (root resorption 1.87× control, Jiang 2020).
 
@@ -68,7 +68,7 @@ Clinical bottom line: routine sinus augmentation should use DBBM as first line (
 
 ## 세줄요약
 
-19편(동물·in-vitro·전향·RCT·SR·SR+MA) 종합: DBBM의 느린 흡수는 부피를 보존하지만 초기 신생골 형성을 역설적으로 억제할 수 있음(DBBM 단독 < 무이식 대조군 4주, p=0.025, Fujioka-Kobayashi 2022); BCP는 토끼 모델서 신생골 +70%(Chakar 2014), 임상 상악동 SR+MA서 +3.48% 신생골·−8.41% 잔존(Alkandari 2025)으로 일관되게 DBBM 초과; DBBM 입자 크기(대 1–2mm vs 소 0.25–1mm)는 상악동거상 조직학 결과에 유의 영향 없음(모두 NS, Li 2023) — 재료 선택 기준 아님.
+20편(동물·in-vitro·전향·RCT·SR·SR+MA) 종합: DBBM의 느린 흡수는 부피를 보존하지만 초기 신생골 형성을 역설적으로 억제할 수 있음(DBBM 단독 < 무이식 대조군 4주, p=0.025, Fujioka-Kobayashi 2022); BCP는 토끼 모델서 신생골 +70%(Chakar 2014), 임상 상악동 SR+MA서 +3.48% 신생골·−8.41% 잔존(Alkandari 2025)으로 일관되게 DBBM 초과; DBBM 입자 크기(대 1–2mm vs 소 0.25–1mm)는 상악동거상 조직학 결과에 유의 영향 없음(모두 NS, Li 2023) — 재료 선택 기준 아님.
 
 혈소판 농축물 보조제는 계열 효과가 아니라 아형 특이적: L-PRF+DBBM +7.07% 신생골·−7.93% 잔존(잔존 I²=0%, Almutairi 2025), 더 넓은 PRP·PRF·PRGF SR+MA(Zhang 2025, 16편 n=372)는 전체 +5.92% 신생골·−1.93 잔존이나 잔존 감소는 PRF·PRGF에서만 유의하고 PRP는 아님; L-PRF도 전체 혈소판 농축물도 임플란트 안정성(ISQ/RFA)·생존율에는 무효; 동시 교정이동 부위에 DBBM 단독 금기(치근흡수 1.87배, Jiang 2020).
 
