@@ -2,7 +2,7 @@
 title: "Dentin Hypersensitivity (시린이) — 진단·치료·예방의 통합 framework (한국 임상 적용 2026)"
 authors: synthesis page (compiled by Claude from JKDA DH 특집 3편 + NCCL/adhesive 관련 페이지)
 year: 2026
-date: 2026-11-24
+date: 2026-12-08
 category: overviews
 evidence_level: synthesis
 source_collection: internal
@@ -24,7 +24,7 @@ relations:
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - 시린이(Dentin Hypersensitivity, DH) 통합 overview — DH 카테고리 24편(JKDA 2022 특집 3편 + 2026-06 laser·탈감작제 13편 + 2026-07 at-home RCT 3편 + 2026-07 RCT 1편 + **2026-11 SR/NMA/umbrella 4편**) + 인접 NCCL(Noncarious Cervical Lesion) 카테고리 통합.
+> - 시린이(Dentin Hypersensitivity, DH) 통합 overview — DH 카테고리 25편(JKDA 2022 특집 3편 + 2026-06 laser·탈감작제 13편 + 2026-07 at-home RCT 3편 + 2026-07 RCT 1편 + **2026-11 SR/NMA/umbrella 4편** + 2026-12 치주치료 후 RCT 1편) + 인접 NCCL(Noncarious Cervical Lesion) 카테고리 통합.
 > - **[신규 2026-11] 1차 치약 순위의 기준점이 바뀜** — 네트워크 메타분석(Network Meta-Analysis, NMA; Gormley 2026, RCT 93편·9,548명, 초록만 확보): 벤치마크 불소치약 대비 **불화주석(Stannous Fluoride, SnF₂)** Schiff 평균차 −0.85(높은 확실성)·Yeaple +14.87 g(중등도), **아르기닌(Arginine)** −0.78·+9.78 g(낮은 확실성) — 그 외 제형은 소~중등도·대체로 낮은 확실성. 1차 자가관리 = SnF₂ 또는 아르기닌, 선택은 우월성보다 환자 선호·내약성·구입성.
 > - 전세계 유병률 8–57%로 한국 임상에서 흔한 호소이나 single tool 진단 불가·치료 옵션 다양함이 의사결정 challenge.
 > - 메커니즘: 브렌스트룀(Brännström) 수력학설(hydrodynamic theory) — 노출된 상아세관 내 유체 이동이 신경을 자극 → 짧고 날카로운 통증. 모든 치료의 두 축은 관 폐쇄(tubule occlusion) 또는 신경 탈민감화(nerve desensitization).
@@ -38,13 +38,14 @@ relations:
 > - 의인성(iatrogenic) DH 예방: Class II direct composite 수복 시 selective etching·incremental filling·slow-start curing·sectional matrix가 핵심 — bulk fill을 써도 adhesive technique + slow curing 두 축은 유효.
 > - NCCL adhesive 선택 trade-off(Assis 2023 SR+MA 20 RCT): E&R(etch-and-rinse)이 중기 유지율·변연 우월, SE(self-etch)는 술후 sensitivity 낮음 → 환자 sensitivity 경향 시 SE 우선.
 > - Laser 근거: 저출력 레이저 (Low-Level Laser Therapy, LLLT)는 placebo 대비 효과(Shan 2021 SMD 1.09→2.86)이나 fluoride 외 우월성 없음; 고·저출력 동등(Faraoni 2023); RCT에서 laser 단기 우월하나 3–6개월에 chemical agent와 수렴. **레이저 vs 국소 탈감작제 직접비교 MA(Chen 2025, 초록만)**: 장기 공기분사 하위군에서만 레이저 우월, 나머지 차이 없음, GRADE 매우 낮음 → "레이저 우위 미확립" 결론 강화; Corrêa 2025의 LLLT 장기 1위도 이 정도 확실성으로 읽어야 함.
+> - **[신규 2026-12] 치주치료(NSPT) 후 시린이 — 레이저 = Gluma, 병용 이득 없음**: Erdoğan 2026 3군 RCT(3·4기 치주염, 무작위 52명·분석 48명, 초록만)에서 비수술 치주치료 (Non-Surgical Periodontal Therapy, NSPT) 후 DH에 Gluma·Er,Cr:YSGG 레이저·병용 모두 VAS·Schiff 유의 감소(2개월까지 최대), **군간 차이는 전 시점 없음**, 6개월에 약간 재발. 일반 DH 인구에서 레이저가 NaF 바니시를 이긴 Forouzande 2022와 달리 비교 대상이 Gluma면 동등 — "레이저는 단기 우위 후 화학제와 수렴" 패턴과 일치. 군당 16명이라 "차이 없음"은 동등성의 약한 근거.
 > - Gluma(글루타르알데히드) 안전성: 효과는 치수액 의존·농도의존 세포독성 동반 → vital pulp 인접 시 농도·노출 주의.
 > - 한국 임상 workflow: 1회차 history+visual+bite test로 잠정진단, 2회차 4–8주 재평가로 escalate 결정; 환자 동의서·hygienist 체크리스트 포함.
 > - Gap: 치약 간 비교는 NMA(2주 지평, 초록만)로 부분 해소됐으나 **장기(≥6개월) 치약 head-to-head·CPP-ACP/n-HAP의 NMA 내 위치·in-office 옵션 간 비교**는 여전히 부족; Korean cohort 유병률·외래 분포 데이터 없음(JKDA는 narrative review).
 
 ## Three-line Summary
 
-Synthesis integrating 24 dentin-hypersensitivity papers (the JKDA 2022 special-issue trio plus 21 laser/desensitizer/toothpaste RCTs, SRs, an NMA and an umbrella review added in 2026) and the NCCL/adhesive cluster into a Korean clinical decision framework; global DH prevalence 8–57%, mechanism is the Brännström hydrodynamic theory (tubule-fluid movement → nerve activation), with a neuroplasticity/TRP-CGRP layer explaining why tubule occlusion alone sometimes fails.
+Synthesis integrating 25 dentin-hypersensitivity papers (the JKDA 2022 special-issue trio plus 22 laser/desensitizer/toothpaste RCTs, SRs, an NMA and an umbrella review added in 2026) and the NCCL/adhesive cluster into a Korean clinical decision framework; global DH prevalence 8–57%, mechanism is the Brännström hydrodynamic theory (tubule-fluid movement → nerve activation), with a neuroplasticity/TRP-CGRP layer explaining why tubule occlusion alone sometimes fails.
 
 Active tubule-occluding toothpastes beat plain fluoride, and a 93-RCT network meta-analysis now ranks the actives: stannous fluoride (Schiff MD −0.85, high certainty) and arginine (−0.78, low) lead versus benchmark fluoride at 2 weeks (Gormley 2026, abstract-only), so single-trial rankings such as CPP-ACP topping five agents (Ayan 2025) are a qualified, not decisive, signal; CSPS/NovaMin is effective but its nine concordant SRs recycle ~13 placebo-controlled trials (Ziaaddini 2025), and nano-hydroxyapatite acts faster than fluoride early but not on cold air at 8 weeks (Wang 2026); at-home → in-office sealing → restorative remains the consensus escalation path.
 
@@ -52,7 +53,7 @@ Laser (LLLT/Er:YAG) edges chemical agents short-term but converges by 3–6 mont
 
 ## 세줄요약
 
-DH 카테고리 24편(JKDA 2022 특집 3편+2026년 21편: 레이저·탈감작제·치약 RCT·SR·NMA·umbrella)+NCCL/접착 클러스터 통합; 전세계 유병률 8–57%, 기전은 Brännström 수력학설(관내 유체 이동→신경 자극), 탈민감화 필요 이유 설명하는 TRP-CGRP 신경가소성 층 추가.
+DH 카테고리 25편(JKDA 2022 특집 3편+2026년 22편: 레이저·탈감작제·치약 RCT·SR·NMA·umbrella)+NCCL/접착 클러스터 통합; 전세계 유병률 8–57%, 기전은 Brännström 수력학설(관내 유체 이동→신경 자극), 탈민감화 필요 이유 설명하는 TRP-CGRP 신경가소성 층 추가.
 
 활성 관폐쇄 치약 > 표준 불소치약이며, RCT 93편 NMA가 순위를 제공: 불화주석(SnF₂, Schiff −0.85 높은 확실성)·아르기닌(−0.78 낮음)이 2주 상위(Gormley 2026, 초록만) → 단일 RCT의 "CPP-ACP 최고"(Ayan 2025)는 제한적 신호로 하향; CSPS/NovaMin은 유효하나 SR 9편이 같은 RCT ~13편 반복(Ziaaddini 2025), 나노수산화인회석(n-HAP)은 초기엔 불소보다 빠르나 8주 냉공기에선 불소 우세(Wang 2026); at-home→in-office sealing→restorative 사다리 유지.
 
@@ -144,7 +145,7 @@ Three 2026-era RCTs now supply the head-to-head efficacy the at-home rung previo
 
 [[dentin-hypersensitivity/wang-2026-nano-hydroxyapatite-vs-fluoride-toothpaste-dentin-hypersensitivity-sr-ma]] adds a rung the ladder lacked: nano-hydroxyapatite (n-HAP) vs fluoride toothpaste (13 RCTs, 609 adults, n-HAP 5–30%). n-HAP gave faster early relief (VAS favoured at 2 weeks, 4 studies; tactile threshold overall SMD −1.13), but **fluoride was better for cold air at 8 weeks** (SMD 0.35, 95% CI 0.05–0.65, only 2 studies); 15–20% n-HAP pooled SMD −0.77 although the subgroup-difference test was not significant (p=0.41). This is the one pooled result here in which plain fluoride beats an active on a late outcome — it does not overturn the "active > plain fluoride" thesis (2 studies, varied fluoride comparators) but warns that early speed and late cold-stimulus control can diverge. Appraisal caveats: the 2-week VAS SMD of 8.81 is implausible and its p-value does not match the CI (trust direction, not magnitude), RoB 1 "some concerns" in most trials, I² 80–97% on several outcomes despite stated high GRADE, and 1–12-week follow-up. [확인 SR+MA; full text, source-data flaws]
 
-**2차 (in-office sealing) — laser vs chemical.** The laser rung is the most quantified by recent evidence, and the picture is consistent: laser helps but does not clearly beat chemical agents over time. The systematic review by Shan (2021) showed low-level light therapy outperforms placebo (SMD 1.09→2.86) yet offers no advantage over fluoride, and Faraoni (2023) found high- and low-output lasers equivalent with no standardized protocol established. Two RCTs put the time-course on this: Forouzande (2022), a 5-arm single-session trial (55 patients/165 teeth), found Er,Cr:YSGG laser alone or combined with Gluma reduced DH more than 5% NaF varnish across 6 months — yet all five arms produced significant relief from baseline; Naghsh (2024) found a 980-nm diode laser gave the lowest VAS at 1 month but converged with Gluma and combination arms by 3 months. The synthesis: laser earns a short-term edge that erodes as chemical agents catch up, reinforcing the ladder's "escalate only if fails" logic rather than a laser-first stance. [[dentin-hypersensitivity/chen-2025-lasers-vs-topical-desensitizing-agents-dentin-hypersensitivity-sr-ma]], the first held meta-analysis pitting lasers (mostly diode) directly against topical agents (mostly fluoride), stratified by stimulus and follow-up, finds lasers superior **only in the long-term air-blast subgroup**; all other subgroups show no difference, several are not robust to sensitivity analysis, medium-term tactile shows publication bias, and GRADE certainty is very low. It **extends** [[dentin-hypersensitivity/faraoni-2023-laser-therapy-dentin-hypersensitivity-sr-ma]] with a comparator and sits awkwardly beside Shan 2021 (no advantage over fluoride): at best, any laser advantage is a long-term, air-blast-specific, very-low-certainty signal. Caveats: abstract-only (pooled effects, trial and participant counts not stated) and an internally inconsistent flow count ("4,480 of 4,455 studies were excluded"). [확인 SR+MA, abstract-only]
+**2차 (in-office sealing) — laser vs chemical.** The laser rung is the most quantified by recent evidence, and the picture is consistent: laser helps but does not clearly beat chemical agents over time. The systematic review by Shan (2021) showed low-level light therapy outperforms placebo (SMD 1.09→2.86) yet offers no advantage over fluoride, and Faraoni (2023) found high- and low-output lasers equivalent with no standardized protocol established. Two RCTs put the time-course on this: Forouzande (2022), a 5-arm single-session trial (55 patients/165 teeth), found Er,Cr:YSGG laser alone or combined with Gluma reduced DH more than 5% NaF varnish across 6 months — yet all five arms produced significant relief from baseline; Naghsh (2024) found a 980-nm diode laser gave the lowest VAS at 1 month but converged with Gluma and combination arms by 3 months. The synthesis: laser earns a short-term edge that erodes as chemical agents catch up, reinforcing the ladder's "escalate only if fails" logic rather than a laser-first stance. [[dentin-hypersensitivity/erdogan-2026-chemical-laser-desensitization-dentin-hypersensitivity-nspt-rct]] (3-arm RCT, 48 analyzed, abstract-only) tests the same two agents as Forouzande in a different population, DH after non-surgical periodontal therapy in stage III/IV periodontitis: Gluma, Er,Cr:YSGG laser and their combination all lowered VAS and Schiff scores, most by month 2, with slight recurrence at 6 months and **no between-arm difference at any time point**. Where Forouzande's laser arms beat NaF varnish, Erdoğan's laser only matched Gluma, and adding Gluma to laser added nothing. With 16 per arm the null is weak evidence of equivalence, and laser settings and blinding are not in the abstract. [[dentin-hypersensitivity/chen-2025-lasers-vs-topical-desensitizing-agents-dentin-hypersensitivity-sr-ma]], the first held meta-analysis pitting lasers (mostly diode) directly against topical agents (mostly fluoride), stratified by stimulus and follow-up, finds lasers superior **only in the long-term air-blast subgroup**; all other subgroups show no difference, several are not robust to sensitivity analysis, medium-term tactile shows publication bias, and GRADE certainty is very low. It **extends** [[dentin-hypersensitivity/faraoni-2023-laser-therapy-dentin-hypersensitivity-sr-ma]] with a comparator and sits awkwardly beside Shan 2021 (no advantage over fluoride): at best, any laser advantage is a long-term, air-blast-specific, very-low-certainty signal. Caveats: abstract-only (pooled effects, trial and participant counts not stated) and an internally inconsistent flow count ("4,480 of 4,455 studies were excluded"). [확인 SR+MA, abstract-only]
 
 **2차 — tubule-occlusion mechanism and Gluma safety.** SEM and bench work explain *why* the sealing rung works and flag its one safety caveat. Joshi (2013) showed under SEM that both NovaMin (a bioactive-glass mineral layer) and Gluma (intratubular precipitation) increase tubule occlusion after a single application versus untreated control — the morphological basis for the occlusion mechanism. But the glutaraldehyde in Gluma carries a pulpal cost: Jiang (2022) found GLUMA only occludes tubules and cuts permeability in the presence of simulated dentinal fluid (its mechanism is protein precipitation-dependent) yet is cytotoxic to cells beneath the dentin disc, whereas an NaF/fumed-silica gel was biocompatible but rebounded in permeability; Scheffel (2015) confirmed in a transdentinal odontoblast model that glutaraldehyde reduces pulp-side cell viability in a concentration-dependent manner. Clinical signal [미검증]: near vital pulp, mind Gluma concentration and exposure — its efficacy is real but fluid-dependent and concentration-toxic.
 
@@ -184,6 +185,14 @@ DH는 환자의 자연 발생만이 아니라 **수복 후 발생 (postoperative
 3. **Bulk filling without slow curing** → 응력 집중
 4. **Insufficient proximal contact** → 음식 잔류·자극
 5. **Over-etching of dentin** (E&R 선택 시) → 신경 자극
+
+### 치주치료(NSPT) 후 DH (2026-12 추가)
+
+치석제거·치근활택 뒤 노출된 치근면의 시린이도 시술 후 DH다. [[dentin-hypersensitivity/erdogan-2026-chemical-laser-desensitization-dentin-hypersensitivity-nspt-rct]] (RCT, 3·4기 치주염, 분석 48명, 초록만): VAS >4·Schiff 2–3인 환자에서 Gluma, Er,Cr:YSGG 레이저, 병용 모두 6개월까지 기저 대비 개선, 군간 차이 없음. 6개월에 약간 재발했으나 기저보다는 낮았다. [확인 abstract-only]
+
+- 실무: 치주치료 후 DH에는 Gluma와 레이저 중 비용·가용성으로 하나를 고르면 되고, 병용은 이 RCT 기준 이득이 없다.
+- 재발 가능성을 미리 설명하고, 유지치료 방문 때 재평가·재도포를 계획한다.
+- 한계: 군당 16명, 레이저 조사 조건·맹검 미확인. NSPT 후 DH에서 치약(1차 rung)부터 시작하는 전략과 비교한 RCT는 위키에 없다.
 
 **Synthesis [미검증]:** Kim 2022 framework은 표준이지만 bulk fill resin 발달로 incremental 필요성 일부 감소. 핵심은 **adhesive technique과 slow curing** — bulk fill을 쓰더라도 이 두 축은 유효. NCCL 수복 시 SE adhesive가 postop sensitivity 측면에서 안전한 default.
 
@@ -235,7 +244,7 @@ DH는 환자의 자연 발생만이 아니라 **수복 후 발생 (postoperative
 
 ### 약점·gap
 - [확인] 치약 간 정량 비교는 NMA로 부분 해소됐으나 2주 지평·초록만 — **장기(≥6개월) 치약 head-to-head**, NMA 내 CPP-ACP·n-HAP·KNO3 위치는 미확인
-- [확인] in-office 옵션(varnish·oxalate·Gluma·resin) 간 head-to-head와 laser vs 화학제 비교는 여전히 저확실성 (Chen 2025 GRADE 매우 낮음)
+- [확인] in-office 옵션(varnish·oxalate·Gluma·resin) 간 head-to-head와 laser vs 화학제 비교는 여전히 저확실성 (Chen 2025 GRADE 매우 낮음); Gluma vs Er,Cr:YSGG 직접비교는 NSPT 후 소규모 RCT 1편(Erdoğan 2026, 군당 16명)뿐
 - [확인] CSPS 근거는 리뷰 수에 비해 독립 1차 RCT가 적음 (~13편 위약대조, Ziaaddini 2025) — 2021 이후 리뷰 미포함
 - [확인] n-HAP 근거는 추적 1–12주, 8주 냉공기 비교 2편뿐 (Wang 2026)
 - [미검증] Korean cohort DH 유병률·외래 분포 데이터 없음 — JKDA 특집은 narrative review
@@ -316,6 +325,10 @@ DH는 환자의 자연 발생만이 아니라 **수복 후 발생 (postoperative
 [미검증] iatrogenic DH (Class II composite postop, NCCL restoration) 예방은 **adhesive technique + slow curing**이 핵심. NCCL adhesive 선택은 long-term (E&R 우위) vs postop sensitivity (SE 우위) trade-off — 환자 sensitivity 경향 시 SE 우선. Cracked tooth와 동반 case는 [[overviews/cracked-tooth-syndrome-overview]] framework 병행 필수.
 
 ## Related Papers
+
+### 신규 ingest cluster (2026-12-08)
+
+- [[dentin-hypersensitivity/erdogan-2026-chemical-laser-desensitization-dentin-hypersensitivity-nspt-rct]] — 3-arm RCT (48 analyzed, post-NSPT, abstract-only): Gluma = Er,Cr:YSGG = combination at every time point to 6 months; slight 6-month recurrence
 
 ### 신규 ingest cluster (2026-07-15)
 
