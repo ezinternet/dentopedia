@@ -33,7 +33,7 @@ CBCT is the irreducible prerequisite because no 2D method can quantify IAC proxi
 
 ## 세줄요약
 
-6편 종합 (fettouh 2026, najm 2024, behfarnia 2025, alqaood 2026, jia 2025, kim 2026) + 경사·축방향 오버뷰: 임플란트 식립 방향을 제한하는 해부 구조는 부위별로 다르며 각각 정량 임계값이 있다 — 전치부 Safe Angle, 상악 소구치 ILAA 18.3°, 후방 하악 IAC ≥2 mm 마진(2대구치 4.65 mm 최단), CPDU D-I형 LPP 최고위험, 후방 상악 1-mm 상악동 저부 안전 마진.
+12편 종합 — 부위별 해부 제약 6편(fettouh 2026, najm 2024, behfarnia 2025, alqaood 2026, jia 2025, kim 2026) + 출혈 합병증·장기결과 6편(SR 1, 후향 1, 증례 4) + 경사·축방향 오버뷰: 임플란트 식립 방향을 제한하는 해부 구조는 부위별로 다르며 각각 정량 임계값이 있다 — 전치부 Safe Angle, 상악 소구치 ILAA 18.3°, 후방 하악 IAC ≥2 mm 마진(2대구치 4.65 mm 최단), CPDU D-I형 LPP 최고위험, 후방 상악 1-mm 상악동 저부 안전 마진.
 
 해부학은 상악 구치부(TSFE 필수)와 상악 소구치(ILAA 18.3°)에서 거의 항상 비축방향 식립을 강제하며, 비축방향의 생물역학적 대가는 5년 변연골 소실 0.22 vs 0.10 mm(P<.05)로 실재한다 — 교합 설계로 보정 필요.
 
