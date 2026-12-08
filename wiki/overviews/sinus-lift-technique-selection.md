@@ -29,6 +29,61 @@ source_papers:
   - wiki/sinus-lift/lateral/estrin-2025-extended-prf-lateral-window-sinus.md
   - wiki/sinus-lift/lateral/allurkar-2025-implant-stability-residual-bone-macrodesign.md
   - wiki/sinus-lift/transcrestal/kafadar-gurbuz-2026-od-vs-osteotome-tsfe-isq-rct.md
+  - wiki/sinus-lift/lateral/starch-jensen-2017-sinus-floor-augmentation-treatment-modalities.md
+  - wiki/sinus-lift/transcrestal/sirinirund-2025-minimally-invasive-sinus-augmentation-review.md
+  - wiki/sinus-lift/transcrestal/decker-2024-clinical-radiographic-transcrestal-sinus-augmentation.md
+  - wiki/sinus-lift/transcrestal/shalash-2023-crestal-sinus-elevation-densah-oblique.md
+  - wiki/sinus-lift/transcrestal/liu-2018-endoscopically-controlled-flapless-transcrestal-sinus.md
+  - wiki/sinus-lift/lateral/toledano-2022-short-versus-standard-implants-sinus.md
+  - wiki/sinus-lift/lateral/shah-2022-survival-rate-dental-implant-placed.md
+  - wiki/sinus-lift/transcrestal/cho-2024-crestal-sinus-augmentation-limited-bone.md
+  - wiki/sinus-lift/transcrestal/starch-jensen-2025-transcrestal-sinus-osseodensification-meta-analysis.md
+  - wiki/sinus-lift/transcrestal/el-ghobashy-osseodensification-vs-osteotome-transcrestal-sinus.md
+  - wiki/sinus-lift/transcrestal/gaspar-2025-osseodensification-crestal-maxillary-sinus-elevation-narrative-review.md
+  - wiki/sinus-lift/transcrestal/guo-2020-non-grafted-platelet-concentrations-grafted-transcrestal-sinus.md
+  - wiki/sinus-lift/transcrestal/huang-2026-graftless-transcrestal-sinus-membrane-perforation-ma.md
+  - wiki/sinus-lift/transcrestal/song-2020-tenting-effect-implant-sinus-graftless.md
+  - wiki/sinus-lift/transcrestal/manekar-2020-graftless-crestal-sinus-lift-simultaneous.md
+  - wiki/sinus-lift/transcrestal/farina-2018-morbidity-transcrestal-lateral-sinus-floor-elevation.md
+  - wiki/sinus-lift/lateral/diaz-olivares-2021-schneiderian-membrane-perforation-sinus-lift.md
+  - wiki/sinus-lift/lateral/yang-2024-sinus-septa-wall-thickness-perforation-risk.md
+  - wiki/sinus-lift/lateral/lim-2026-reentry-sinus-elevation-membrane-perforation.md
+  - wiki/sinus-lift/lateral/park-2025-maxillary-sinus-hypoplasia-implant-review.md
+  - wiki/sinus-lift/lateral/del-fabbro-2025-sinus-augmentation-materials-lateral-approach.md
+  - wiki/sinus-lift/lateral/jelusic-2014-assessment-implant-stability-sinus-lift.md
+  - wiki/sinus-lift/lateral/ramirez-fernandez-2017-implant-stability-biological-hydroxyapatites-sinus.md
+  - wiki/sinus-lift/lateral/wu-2026-the-influence-of-maxillary-lateral.md
+  - wiki/sinus-lift/lateral/starch-jensen-2019-sinus-augmentation-barrier-membrane-window.md
+  - wiki/sinus-lift/lateral/wallace-2003-effect-maxillary-sinus-augmentation-survival.md
+  - wiki/sinus-lift/lateral/park-2024-comparison-of-three-approaches-for.md
+  - wiki/sinus-lift/lateral/jabbari-2024-does-collagen-membrane-coverage-offer.md
+  - wiki/sinus-lift/lateral/schiavon-2022-bone-lid-technique-lateral-sinus.md
+  - wiki/sinus-lift/lateral/molnar-2022-piezo-bony-wall-vs-rotary-membrane-sinus-rct.md
+  - wiki/sinus-lift/lateral/dima-2026-sinus-plate-augmentation-method-spam.md
+  - wiki/sinus-lift/lateral/ozyalcin-2025-effects-of-different-external-sinus.md
+  - wiki/sinus-lift/lateral/narongchai-2025-patient-reported-healing-of-static.md
+  - wiki/sinus-lift/lateral/mordenfeld-2010-msfa-dpbb-biopsies-11year.md
+  - wiki/sinus-lift/lateral/mordenfeld-2014-msfa-dpbb-autogenous-implants-10year.md
+  - wiki/sinus-lift/lateral/sartori-2003-msfa-bio-oss-10year-case-report.md
+  - wiki/sinus-lift/lateral/scaini-2025-lateral-sinus-floor-elevation-ridge-augmentation.md
+  - wiki/sinus-lift/lateral/zenobio-2019-blood-clot-stability-sinus-immediate.md
+  - wiki/sinus-lift/transcrestal/cobo-vazquez-2025-crestal-sinus-lift-osteotome-vs-osseodensification.md
+  - wiki/sinus-lift/transcrestal/farina-2023-minimal-invasiveness-transcrestal-sinus-elevation.md
+  - wiki/sinus-lift/transcrestal/huwais-2018-transcrestal-sinus-augmentation-compaction-grafting-multicenter.md
+  - wiki/sinus-lift/transcrestal/stuhr-2025-long-term-stability-transcrestal-sinus-augmentation.md
+  - wiki/sinus-lift/transcrestal/wu-2023-dynamic-navigation-transcrestal-sinus-floor.md
+  - wiki/sinus-lift/transcrestal/salgar-2021-osseodensified-crestal-sinus-window-alternative-lateral.md
+  - wiki/sinus-lift/transcrestal/felix-2022-subantral-sinus-augmentation-hydraulic-lift-system.md
+  - wiki/sinus-lift/transcrestal/mudalal-2019-endoscopic-sinus-lifting-immediate-implant.md
+  - wiki/sinus-lift/transcrestal/mccrea-2012-trans-socket-sinus-floor-elevation.md
+  - wiki/sinus-lift/transcrestal/alajami-2024-antral-balloon-vs-densah-crestal-sinus.md
+  - wiki/sinus-lift/transcrestal/lai-2008-rfa-iti-osteotome-sinus-elevation-without-graft.md
+  - wiki/sinus-lift/transcrestal/sansupakorn-2024-osfe-bcp-graft-versus-no-graft-rct.md
+  - wiki/sinus-lift/transcrestal/scarano-2025-fluid-dynamic-crestal-sinus-hyaluronic-acid.md
+  - wiki/sinus-lift/transcrestal/shahood-2024-cgf-bio-oss-osteotome-sinus-elevation.md
+  - wiki/sinus-lift/transcrestal/volpe-2022-osteotome-blood-clot-collagen-sponge-atrophied-maxilla.md
+  - wiki/sinus-lift/transcrestal/zhao-2018-transalveolar-osteotome-sinus-floor-rct-protocol.md
+  - wiki/sinus-lift/transcrestal/ozbay-2024-enamel-matrix-derivative-transcrestal-sinus-rct.md
 evidence_level: synthesis
 source: synthesis
 ---
