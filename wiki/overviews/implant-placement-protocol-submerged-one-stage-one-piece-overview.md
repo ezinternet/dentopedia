@@ -45,7 +45,7 @@ relations:
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - 8편(SR+MA 2, SR 2[1편은 withdrawn], RCT 2, 후향 코호트 1, 컴퓨터 시뮬레이션 1)을 종합: 식립 프로토콜 선택(침습식 vs 비침습식, 1단계 vs 2단계, 원-피스 vs 투-피스)은 **생존율을 바꾼다는 근거가 없다** — 모든 비교에서 실패 차이 비유의.
+> - 17편(SR+MA 3, SR 3[1편은 withdrawn], RCT 8, 전향 코호트 1, 후향 코호트 1, 컴퓨터 시뮬레이션 1)을 종합: 식립 프로토콜 선택(침습식 vs 비침습식, 1단계 vs 2단계, 원-피스 vs 투-피스)은 **생존율을 바꾼다는 근거가 없다** — 모든 비교에서 실패 차이 비유의.
 > - 침습식(Submerged) vs 비침습식(Nonsubmerged): RCT 6편 SR+MA에서 실패·보철 실패 차이 없음, 변연골소실(Marginal Bone Loss, MBL)은 침습식이 MD 0.12 mm 더 큼(95% CI 0.00–0.24, P=.04, I²=0%) — 저자 스스로 임상적 의의 없음으로 판단, 6편 중 4편 high risk of bias (Moustafa Ali 2018).
 > - 신규 RCT(Prati 2026, n=66임플란트/45명, 6개월): 피개나사(Cover Screw, CS) vs 치유지대주(Healing Abutment, HA) — 생존율 양군 100%, 변연골소실(MBL) 6개월 시 동등; HA군에서 보철시 출혈(Bleeding upon Prosthetic Abutment application, BuPA) 75% 없음(p<0.001), 2차 재개방 불필요 — 연조직 건강·시술 단순성에서 비침습식 유리.
 > - 단일 시스템 후향 코호트(XiVE S plus 114개, 즉시식립, 5년): CSR 침습식 94% vs 비침습식 96%, MBL 유의차 없음 — 단 MBL 수치·p값·군별 n 부재, 비무작위 (Wu 2018).
@@ -59,7 +59,7 @@ relations:
 
 ## Three-line Summary
 
-Eight held papers (2 SR+MA, 2 SR, 2 RCTs, 1 retrospective cohort, 1 computational model) converge on a null for survival: submerged vs non-submerged (implant/prosthesis failure no difference; the new Prati 2026 RCT, n=66, confirms null MBL at 6 months and shows less peri-implant bleeding with non-submerged healing abutments), 1- vs 2-stage (one RCT, review withdrawn 2018) and one-piece vs two-piece (RR 0.49, 95% CI 0.16–1.53) show no demonstrated survival advantage, but nearly all nulls are underpowered rather than proof of equivalence.
+Seventeen held papers (3 SR+MA, 3 SR, 8 RCTs, 1 prospective cohort, 1 retrospective cohort, 1 computational model) converge on a null for survival: submerged vs non-submerged (implant/prosthesis failure no difference; the new Prati 2026 RCT, n=66, confirms null MBL at 6 months and shows less peri-implant bleeding with non-submerged healing abutments), 1- vs 2-stage (one RCT, review withdrawn 2018) and one-piece vs two-piece (RR 0.49, 95% CI 0.16–1.53) show no demonstrated survival advantage, but nearly all nulls are underpowered rather than proof of equivalence.
 
 Marginal bone loss is the only repeatedly signalled outcome and its drivers are connection geometry and early micromotion rather than the protocol label: submerged MD 0.12 mm (95% CI 0.00–0.24) with 4/6 high-risk-of-bias RCTs, platform-switching two-piece WMD 0.21 mm less loss (95% CI 0.07–0.36), micromotion 112±176 vs 349±231 µm with no universal threshold.
 
@@ -67,7 +67,7 @@ Clinical use: choose the protocol on soft-tissue, esthetic and handling grounds;
 
 ## 세줄요약
 
-8편(SR+MA 2, SR 2, RCT 2, 후향 코호트 1, 컴퓨터 모델 1) 종합: 생존율에서는 모든 비교(침습식 vs 비침습식, 1단계 vs 2단계, 원-피스 vs 투-피스)가 비유의이며 대부분 검정력 부족이라 동등성의 증거가 아니다; 신규 RCT(Prati 2026, n=66)는 6개월 MBL 동등을 재확인하고 비침습식 치유지대주(HA)에서 보철시 출혈(BuPA)이 적음을 보였다.
+17편(SR+MA 3, SR 3, RCT 8, 전향 코호트 1, 후향 코호트 1, 컴퓨터 모델 1) 종합: 생존율에서는 모든 비교(침습식 vs 비침습식, 1단계 vs 2단계, 원-피스 vs 투-피스)가 비유의이며 대부분 검정력 부족이라 동등성의 증거가 아니다; 신규 RCT(Prati 2026, n=66)는 6개월 MBL 동등을 재확인하고 비침습식 치유지대주(HA)에서 보철시 출혈(BuPA)이 적음을 보였다.
 
 반복 확인되는 신호는 변연골소실(MBL) 하나이며, 그 결정 요인은 프로토콜 라벨이 아니라 연결 구조(플랫폼 스위칭 TPI WMD 0.21 mm)와 초기 micromotion이다; 침습식 MD 0.12 mm는 high-risk RCT 4/6에 기반.
 
