@@ -2,7 +2,7 @@
 title: "임플란트·연조직 — soft-tissue"
 authors: navigation
 year: 2026
-date: 2026-11-27
+date: 2026-12-08
 doi: N/A
 source: navigation
 category: implants/soft-tissue
@@ -15,20 +15,20 @@ tags: [navigation, category-index, soft-tissue]
 > [!summary] 한국어 핵심요약
 > - **분야**: 임플란트·연조직
 > - **범위**: Peri-implant soft tissue augmentation — keratinized mucosa (KM) width/thickness, buccal dehiscence (PSTD), soft tissue substitutes (xenogeneic collagen matrix vs autograft FGG/CTG), second-stage surgery, vestibuloplasty
-> - **수록 논문**: 52편
+> - **수록 논문**: 56편
 
 ## Three-line Summary
 
 **Scope**: Peri-implant soft tissue augmentation — keratinized mucosa (KM) width/thickness, buccal dehiscence (PSTD), soft tissue substitutes (xenogeneic collagen matrix vs autograft FGG/CTG), second-stage surgery, vestibuloplasty
-**Indexed papers**: 52 papers in `wiki/implants/soft-tissue/`.
+**Indexed papers**: 56 papers in `wiki/implants/soft-tissue/`.
 
 ## 세줄요약
 
 **분야**: 임플란트·연조직
-**수록 논문**: 52편
+**수록 논문**: 56편
 **하위 카테고리**: 없음
 
-## Papers in this Category (52)
+## Papers in this Category (56)
 
 | Paper |
 |---|
@@ -46,6 +46,7 @@ tags: [navigation, category-index, soft-tissue]
 | [[chu-2019-restorative-emergence-profile-single-tooth-implants|Restorative Emergence Profile for Single-Tooth Implants in Healthy Periodontal Patients: Clinical Guidelines and Decision-Making Strategies]] |
 | [[dadlani-2024-efficacy-xenogeneic-collagen-matrices-augmenting|Efficacy of Xenogeneic Collagen Matrices in Augmenting Peri-Implant Soft Tissue: A Systematic Review and Meta-Analysis]] |
 | [[de-greef-2023-mesh-fgg-keratinized-mucosa-implant|The expanded mesh free gingival graft: A novel approach to increase the width of keratinized mucosa]] |
+| [[endres-2025-convex-concave-emergence-profile-3year-rct|Convex Versus Concave Emergence Profile of Implant-Supported Crowns in the Aesthetic Zone: 3-Year Results of a Randomized Controlled Trial]] |
 | [[han-2021-apf-keratinized-gingiva-implant-ridge-augmentation|The gain in keratinized gingiva using apically positioned flap during implant placement with and without ridge augmentation: A comparative prospective study]] |
 | [[jensen-2023-iti-consensus-bone-dimensions-soft-tissue|Group 1 ITI Consensus Report: The role of bone dimensions and soft tissue augmentation procedures on the stability of clinical, radiographic, and patient-reported outcomes of implant treatment]] |
 | [[jung-2021-flap-folding-suture-soft-tissue-implant|3D analysis of soft tissue around implant after flap folding suture]] |
@@ -57,7 +58,9 @@ tags: [navigation, category-index, soft-tissue]
 | [[le-2022-aesthetic-contour-graft-peri-implant|The Aesthetic Contour Graft - Enhancing peri-implant soft tissue contours and pontic sites with guided bone regeneration]] |
 | [[lee-2025-emergence-angle-soft-hard-tissue-splinted-implants|The Effect of Restorative Emergence Angle on Soft and Hard Tissue Around Splinted Implants: A Preclinical Study]] |
 | [[linkevicius-2015-effect-zirconia-titanium-abutment-material|The effect of zirconia or titanium as abutment material on soft peri-implant tissues: a systematic review and meta-analysis]] |
+| [[liu-2026-convex-concave-emergence-profile-5year-rct|Five-year outcomes of convex versus concave emergence profiles for single implant crowns: a randomized trial]] |
 | [[misch-2025-abutment-height-emergence-angle-peri-implant-bone-loss|Combined Effect of Abutment Height and Restoration Emergence Angle on Peri-Implant Bone Loss Progression: A Retrospective Analysis]] |
+| [[miselli-2025-implant-supracrestal-complex-conditioning-through|Implant supracrestal complex conditioning through the 'x technique' to achieve an enhanced muco-cervical imprint. Case reports]] |
 | [[montero-2022-soft-tissue-substitutes-vs-autogenous-keratinized-mucosa-sr|Efficacy of soft tissue substitutes, in comparison with autogenous grafts, in surgical procedures aiming to increase the peri-implant keratinized mucosa: A systematic review]] |
 | [[nart-2025-soft-tissue-augmentation-pstd-sr-ma|Impact of soft tissue augmentation procedures on esthetics and patient satisfaction in the treatment of peri-implant buccal soft tissue dehiscences: A systematic review and meta-analysis]] |
 | [[oh-2024-keratinized-mucosa-augmentation-functioning-implants-sr-ma|Therapeutic effectiveness of keratinized mucosa augmentation for functioning dental implants: A systematic review and meta-analysis]] |
@@ -73,6 +76,7 @@ tags: [navigation, category-index, soft-tissue]
 | [[strauss-2024-wide-emergence-angle-marginal-bone-loss-junctional-epithelium|Wide Restorative Emergence Angle Increases Marginal Bone Loss and Impairs Integrity of the Junctional Epithelium of the Implant Supracrestal Complex: A Preclinical Study]] |
 | [[tavelli-2021-soft-tissue-phenotype-modification-peri-implant-nma|Peri-implant soft tissue phenotype modification and its impact on peri-implant health: A systematic review and network meta-analysis]] |
 | [[tavelli-2025-soft-tissue-dehiscences-implant-sites-ao-aap|Prevalence, incidence, risk, and protective factors for soft tissue dehiscences at implant sites in the absence of disease: An AO/AAP systematic review and meta-regression analysis]] |
+| [[tavelli-2026-critical-mucosal-thickness-soft-tissue-margin-5year|Protective factors and critical mucosal thickness for the stability of the peri-implant soft tissue margin over 5 years: A longitudinal cohort study]] |
 | [[thoma-2014-soft-tissue-augmentation-implant-sr|Efficacy of soft tissue augmentation around dental implants and in partially edentulous areas: a systematic review]] |
 | [[thoma-2018-soft-tissue-augmentation-periimplant-health|Effects of Soft Tissue Augmentation Procedures on Peri-implant Health or Disease: A Systematic Review and Meta-analysis]] |
 | [[thoma-2021-soft-tissue-management-implants-eao-consensus|Soft tissue management at implants: Summary and consensus statements of group 2. The 6th EAO Consensus Conference 2021]] |
