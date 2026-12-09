@@ -15,6 +15,9 @@ text_filename: mah-2025-oral-anticoagulant-periprocedural-management-in.txt
 category: [drug/anticoagulants]
 evidence_level: prospective
 tags: [oral-anticoagulants, DOAC, VKA, periprocedural-management, dental-surgery, bleeding, thromboembolism]
+relations:
+  - type: contradicts
+    target: dou-2025-bleeding-dentoalveolar-doac-vka-sr-ma
 ---
 
 ## 한국어 핵심요약
