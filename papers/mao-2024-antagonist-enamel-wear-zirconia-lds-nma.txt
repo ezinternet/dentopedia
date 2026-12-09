@@ -1,0 +1,18 @@
+Title: Antagonist enamel tooth wear produced by different dental ceramic systems: A systematic review and network meta-analysis of controlled clinical trials.
+Authors: Mao Z, Beuer F, Hey J, Schmidt F, Sorensen JA, Prause E
+Journal: J Dent 2024 Mar;142:104832 (e-pub 2024-01-10)
+DOI: 10.1016/j.jdent.2024.104832
+PMID: 38211687
+Note: Abstract only (no PMC full text available).
+
+OBJECTIVES: The aim of this study was to evaluate the amount of enamel tooth wear induced by different antagonistic ceramic crown materials in the posterior area within a follow-up period up to 24 months in function. A network meta-analysis was performed to assess the effect of the materials on the mean vertical loss (MVL) of the antagonist enamel tooth surface.
+
+DATA: Main search terms used in combination: ceramic, dental materials, metal ceramic, tooth wear and dental enamel.
+
+SOURCES: An electronic search was conducted in PubMed/Medline, Embase, and Cochrane CENTRAL plus hand-searching.
+
+STUDY SELECTION: Eligibility criteria included clinical studies reporting on MVL on antagonist's tooth up to 24 months following the permanent crown placement. From a total of 5697 articles, 7 studies reporting on 261 crowns for 177 subjects with 3 ceramic materials (Lithium disilicate, metal-ceramic, monolithic zirconia) were included. Among all, metal-ceramic and zirconia caused significantly higher enamel tooth wear on antagonist teeth, representing 82.5 µm [54.4; 110.6]) and 40.1 µm [22.2; 58.0]) more MVL than natural teeth group. In contrast, lithium disilicate showed only 5.0 µm [-48.2; 58.1]) more MVL than occurs on opposing natural teeth.
+
+CONCLUSIONS: This systematic review demonstrated that prosthodontic ceramic materials produced significantly more antagonist enamel tooth wear than opposing natural enamel tooth wear, and ceramic material type was correlated to the degree of enamel tooth wear. Additional well-conducted, randomized controlled trials with homogeneous specimens are required due to inadequate sample size and number of the clinical studies included in the analyses.
+
+CLINICAL SIGNIFICANCE: The amount of wear caused by different restorative materials has a high influence on the antagonistic natural teeth and should therefore be evaluated intensively by the dentist.
