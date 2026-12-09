@@ -17,23 +17,25 @@ relations:
 ---
 
 ## One-line Summary
-Crossover RCT (n=56): Benex vertical extractor preserved buccal cortical plate in 95% vs 71.8% for conventional forceps (p<0.05), with equivalent extraction success and significantly better 10-day wound healing.
+Parallel two-group RCT (n=56): Benex vertical extractor preserved buccal cortical plate in 95% vs 71.8% for conventional forceps (p<0.05), with equivalent extraction success and significantly better 10-day wound healing.
 
 ## 한줄요약
-교차 RCT (n=56): 벤엑스(Benex) 수직발치기 협측 피질골 보존율 95% vs 전통 발치겸자 71.8% (p<0.05), 발치 성공률 동등, 10일 창상치유 유의하게 우위.
+2군 병행 RCT (n=56): 벤엑스(Benex) 수직발치기 협측 피질골 보존율 95% vs 전통 발치겸자 71.8% (p<0.05), 발치 성공률 동등, 10일 창상치유 유의하게 우위.
 
 ## Three-line Summary
-Crossover RCT (n=56, single-tooth closed extractions, Medical University Plovdiv 2022–23) comparing Benex vertical extraction system vs conventional forceps.
+Parallel two-group RCT (n=56, single-tooth closed extractions, Medical University Plovdiv 2022–23) comparing Benex vertical extraction system vs conventional forceps.
 Benex preserved intact buccal cortical plate in 95% vs 71.8% with forceps (p<0.05); extraction success equivalent (4.61 vs 4.55); Landry wound healing at day 10 significantly favored Benex (100% vs 78.6% Very Good/Excellent).
 Benex reduces buccal plate trauma and improves early healing; failure risk higher in endodontically treated and multi-rooted teeth; follow-up limited to 10 days.
 
 ## 세줄요약
-교차 RCT (n=56, 단일치 폐쇄 발치, 플로브디프 의과대학 2022–23): 벤엑스(Benex) 수직발치기 vs 전통 발치겸자 비교.
+2군 병행 RCT (n=56, 단일치 폐쇄 발치, 플로브디프 의과대학 2022–23): 벤엑스(Benex) 수직발치기 vs 전통 발치겸자 비교.
 벤엑스 협측 피질골 온전 보존율 95% vs 발치겸자 71.8% (p<0.05); 발치 성공 점수 동등(4.61 vs 4.55); Landry 창상치유지수 10일째 벤엑스 유의 우위(100% vs 78.6% 양호/우수).
 협측 피질골 외상 및 초기 치유 벤엑스 우위; 근관치료치·다근치 실패 위험 높음; 추적 기간 10일 한계.
 
+> [!note] Design label: the paper calls itself a crossover RCT, but it describes two separate groups of 28 patients (one technique each, block allocation), i.e. a parallel-group comparison.
+
 ## Summary
-The Benex extraction system extracts teeth by vertical traction via a screw-post anchored in the root canal, avoiding the lateral leverage forces of conventional forceps. In this crossover RCT at Medical University Plovdiv (Jan 2022–Jan 2023), 56 patients were randomized to Benex (n=28) or conventional forceps (n=28) for any closed-extraction-indicated tooth. The primary finding was a statistically significant 23-percentage-point advantage in intact buccal cortical plate preservation for Benex (95% vs 71.8%). Extraction success scores were equivalent (4.61 vs 4.55). Wound healing by Landry's index at day 10 was 100% Very Good/Excellent for Benex vs 78.6% for forceps. VAS pain differences were not significant. Endodontically treated and multi-rooted teeth carried higher Benex failure risk due to root canal weakening and bulk of the device.
+The Benex extraction system extracts teeth by vertical traction via a screw-post anchored in the root canal, avoiding the lateral leverage forces of conventional forceps. In this two-group RCT at Medical University Plovdiv (Jan 2022–Jan 2023), 56 patients were randomized to Benex (n=28) or conventional forceps (n=28) for any closed-extraction-indicated tooth. The primary finding was a statistically significant 23-percentage-point advantage in intact buccal cortical plate preservation for Benex (95% vs 71.8%). Extraction success scores were equivalent (4.61 vs 4.55). Wound healing by Landry's index at day 10 was 100% Very Good/Excellent for Benex vs 78.6% for forceps. VAS pain differences were not significant. Endodontically treated and multi-rooted teeth carried higher Benex failure risk due to root canal weakening and bulk of the device.
 
 ## Key Contributions
 - Benex preserves buccal cortical plate in 95% vs 71.8% for forceps — first RCT-level quantification
@@ -43,7 +45,7 @@ The Benex extraction system extracts teeth by vertical traction via a screw-post
 - Vertical extraction direction eliminates lateral bone compression/expansion forces
 
 ## Methodology
-- Design: Crossover RCT; block randomization; single clinician (operator-blinded design)
+- Design: Parallel two-group RCT (labelled "crossover" by the authors); block randomization; single clinician (operator-blinded design)
 - Population: n=56, mean age 37.2 ± 8.1 yr; any closed-extraction-indicated tooth
 - Benex technique: Diamond bur drill along root axis → screw-post insertion → support disk placement → graduated clockwise screw traction (vertical)
 - Control: Conventional forceps; multi-rooted teeth sectioned in both groups to standardize difficulty
