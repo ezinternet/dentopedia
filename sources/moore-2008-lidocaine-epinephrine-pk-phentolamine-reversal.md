@@ -44,7 +44,7 @@ Four treatments: 1 carpule lidocaine/epi → phentolamine (1L1P); 1 carpule phen
 
 - **Phentolamine effect**: delays lidocaine Tmax (slower initial rise), but slightly increases Cmax by blocking vasoconstriction
 - **Phentolamine Tmax**: 7 min (IV) vs 11–15 min (submucosal)
-- **t½, CL, Vd**: similar across all treatment groups
+- **t½, CL, Vd of phentolamine** (not lidocaine): similar across the phentolamine groups (1L1P, 1Piv, 4L2P)
 - **Clinical implication**: phentolamine reversal of LA increases systemic lidocaine bioavailability — not a LAST risk at therapeutic doses but mechanistically important
 - **Dental dose context**: 1 carpule = 1.8 mL of 2% lidocaine = 36 mg; 4 carpules = 144 mg; typical 70 kg patient max = 7 mg/kg × 70 kg = 490 mg = ~13–14 carpules
 
