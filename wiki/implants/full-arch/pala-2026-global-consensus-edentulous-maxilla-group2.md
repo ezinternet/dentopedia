@@ -24,6 +24,8 @@ relations:
     target: lin-2018-clinical-performance-tilted-versus-axial
 ---
 
+## Three-line Summary
+
 Consensus report of Working Group 2 (28 of 105 experts: 8 prosthodontists, 8 periodontists, 12 oral surgeons) of the 1st GCCG, using the AWMF S2k framework and nominal group technique on two PRO/ClinRO systematic reviews (Park 2026; Thoma 2026) plus an expert survey (199 invited, 118 responded, 59.3%) and patient/cross-disciplinary surveys, voted in plenary in Boston (June 2025).
 
 Six recommendations were adopted, all at the consensus level (75–90% agreement; 89–91 voters): zygomatic implants only as an option when severe atrophy makes grafting infeasible and only by trained surgeons in a suitable setting (87%), no recommendation for short implants alone (77%), three site-specific alternative treatment patterns for atrophic maxillae (76%, 90%, 90%) and immediate loading with a fixed provisional when primary stability and cross-arch stabilization are achieved (75%).
