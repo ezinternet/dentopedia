@@ -15,7 +15,7 @@ text_filename: spinato-2022-influence-of-apico-coronal-positioning.txt
 
 ## Why Ingested
 
-조직수준 임플란트 (Tissue-level implant)에서 수직 점막 두께 (Vertical mucosal thickness)에 맞춰 식립 깊이를 조절하면 보철 전 치조정상방 조직 높이 (Supracrestal Tissue Height, STH) 형성기의 초기 변연골흡수와 처리 표면 노출이 어떻게 달라지는지를 3단계 깊이로 직접 비교한 전향적 연구다. 얇은 점막에서 골흡수가 크다는 → [[implants/mbl/linkevicius-2009-reaction-crestal-bone-around-implants]]의 결과를 조직수준 임플란트·깊이 조절 설계에서 재확인하고, STH와 식립 깊이를 함께 다룬 → [[implants/mbl/terzioglu-2024-effect-supracrestal-tissue-height-marginal]]의 범위를 조직수준 임플란트로 넓힌다.
+조직수준 임플란트 (Tissue-level implant)에서 수직 점막 두께 (Vertical mucosal thickness)에 맞춰 식립 깊이를 조절하면 보철 전 치조정상방 조직 높이 (Supracrestal Tissue Height, STH) 형성기의 초기 변연골흡수와 처리 표면 노출이 어떻게 달라지는지를 3단계 깊이로 직접 비교한 전향적 연구다. 얇은 점막에서 골흡수가 크다는 → [[implants/mbl/linkevicius-2009-reaction-crestal-bone-around-implants]]의 결과를 조직수준 임플란트·깊이 조절 설계에서 재확인하고, STH와 식립 깊이를 함께 다룬 → [[implants/mbl/terzioglu-2024-supracrestal-height-marginal-bone-level-crestal-subcrestal]]의 범위를 조직수준 임플란트로 넓힌다.
 
 ## Three-line Summary
 
@@ -92,7 +92,7 @@ Thin mucosa still showed the most resorption despite deeper placement, but depth
 ## 6. Related Work
 
 - [[implants/mbl/linkevicius-2009-reaction-crestal-bone-around-implants]]: earlier prospective study of the mucosal-thickness effect on crestal bone; same direction (thin mucosa, more resorption).
-- [[implants/mbl/terzioglu-2024-effect-supracrestal-tissue-height-marginal]]: STH × placement depth with platform-switched bone-level implants; this study extends to tissue-level implants.
+- [[implants/mbl/terzioglu-2024-supracrestal-height-marginal-bone-level-crestal-subcrestal]]: STH × placement depth with platform-switched bone-level implants; this study extends to tissue-level implants.
 - [[implants/mbl/pico-2019-abutment-height-implant-depth-thin-mucosa]], [[implants/mbl/zukauskas-2021-implant-placement-depth-soft-tissue-crestal-stability]]: subcrestal placement in thin mucosa (bone-level implants).
 - [[implants/mbl/spinato-2018-minimum-abutment-height-to-eliminate]]: sibling Spinato paper on abutment height.
 
