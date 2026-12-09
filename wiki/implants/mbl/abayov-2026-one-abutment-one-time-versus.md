@@ -71,6 +71,8 @@ This 2026 SR+MA (PROSPERO-registered) is the first meta-analysis restricted to b
 | Calatrava 2024 | 80 | 1yr | −0.53 mm | −0.01 mm | **0.008** |
 | Sanz-Sánchez 2024 | 60 | 5yr | 0.53 mm | 0.97 mm | 0.063 |
 
+> **Note (2026-12-09) — source discrepancy:** the Calatrava row is reproduced as printed in this review, but the primary trial abstract (PMID 39011816) gives the opposite assignment at 12 months: OAOT −0.01 mm, disconnections −0.53 mm. Whether the pooled estimate used the reversed values is not stated.
+
 **Pooled (6 parallel RCTs, 603 implants): MD −0.23 mm (95%CI −0.44 to −0.02; I² = 77%)**
 
 - Probing depth (3 studies, 164 implants): MD +0.07 mm (95%CI −0.12 to +0.26; NS)
@@ -81,6 +83,6 @@ This 2026 SR+MA (PROSPERO-registered) is the first meta-analysis restricted to b
 - [[implants/mbl/juan-montesinos-2022-platform-switching-conventional-sr-ma]] — SR+MA PS vs PM (all connection types), 2022; this paper extends with conical-only focus
 - [[implants/mbl/messias-2019-platform-switching-mbl-5year-rct]] — 5yr PS RCT; consistent PS MBL benefit direction
 - [[implants/rios-santos-2020-one-abutment-one-time-rct]] — one of the 7 included RCTs (Ríos-Santos 2020)
-- [[implants/mbl/calatrava-2024-effect-one-time-placement-definitive-abutment]] — included RCT; strongest single-study signal (p=0.008)
+- [[implants/mbl/calatrava-2024-effect-one-time-placement-definitive-abutment]] — included RCT; this review reports p=0.008 (see the note under the results table)
 - [[implants/mbl/sanz-sanchez-2024-effect-one-time-abutment-placement-5year]] — included RCT; 5yr follow-up
 - [[implants/mbl/tajti-2024-less-marginal-bone-loss]] — abutment height SR+MA; contextualises abutment design variables
