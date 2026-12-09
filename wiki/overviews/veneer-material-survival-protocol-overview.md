@@ -16,7 +16,7 @@ tags: [veneer, laminate-veneer, feldspathic, lithium-disilicate, zirconia, survi
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - 핵심: 라미네이트 비니어(Laminate Veneer) 20편 종합(SR+MA 5편 포함) — 재료 선택·생존율·적응증·접착 프로토콜.
+> - 핵심: 라미네이트 비니어(Laminate Veneer) 22편 종합(SR+MA 6·SR/scoping 3·합의문 1·서술 리뷰 5·in-vitro 3·전향 1·후향 2·증례 1; 2026-12-09 재집계) — 재료 선택·생존율·적응증·접착 프로토콜.
 > - 반직관적 핵심 발견: 모든 세라믹 재료의 장기 생존율은 통계적으로 유사(93~97%)하나, 합병증 부담이 재료를 극명하게 가름.
 > - 생존율(Klein 2025, 29편·7,753 비니어, 최대 20.7년): 장석(Feldspathic) 96.13%, LRGC 93.70%, 리튬디실리케이트(Lithium Disilicate, LDS) 96.81%, 지르코니아 100%(단 2.6년).
 > - LDS 선호 이유는 생존이 아니라 합병증 — 10.4년 기술적 합병증이 장석 41.48% vs LDS 6.1%(약 7배 차이); 생물학적 합병증도 동일 gradient.
@@ -41,7 +41,7 @@ tags: [veneer, laminate-veneer, feldspathic, lithium-disilicate, zirconia, survi
 
 ## Three-line Summary
 
-Synthesis of 20 papers (5 SR+MA, 1 SR, 2 in-vitro, 1 narrative review, 1 SEM pilot): all ceramic veneer materials achieve statistically similar long-term survival (93–97%; feldspathic 96.13%, LDS 96.81%, LRGC 93.70%, zirconia 100% at 2.6 yr — Klein 2025, 29 studies, 7,753 veneers), but LDS is preferred for its dramatically lower complication burden (10-yr technical complications 6.1% vs feldspathic 41.48%).
+Synthesis of 22 papers (6 SR+MA, 3 SR/scoping, 1 consensus, 5 narrative reviews, 3 in-vitro, 1 prospective, 2 retrospective, 1 case report; recounted 2026-12-09): all ceramic veneer materials achieve statistically similar long-term survival (93–97%; feldspathic 96.13%, LDS 96.81%, LRGC 93.70%, zirconia 100% at 2.6 yr — Klein 2025, 29 studies, 7,753 veneers), but LDS is preferred for its dramatically lower complication burden (10-yr technical complications 6.1% vs feldspathic 41.48%).
 
 Dentin margin exposure is the single strongest failure predictor (≈10× vs enamel-confined margins; El-Mowafy 2018), and incisal coverage design does not significantly affect survival (OR 1.25 NS; Albanesi 2016); minimal prep (0.2–0.5 mm) equals or exceeds conventional prep (0.3–1.0 mm) in survival (Ali 2023).
 
@@ -49,7 +49,7 @@ Fabrication technique determines optimal HF etching time (platinum foil 120 s, r
 
 ## 세줄요약
 
-20편 종합(SR+MA 5편 포함): 모든 세라믹 비니어 재료의 장기 생존율은 통계적으로 유사(93–97%; feldspathic 96.13%, LDS 96.81%, LRGC 93.70%)하나 LDS가 합병증 부담 가장 낮음(10년 기술적 합병증 6.1% vs 장석 41.48%; Klein 2025, 29편·7,753 비니어).
+22편 종합(SR+MA 6편 포함): 모든 세라믹 비니어 재료의 장기 생존율은 통계적으로 유사(93–97%; feldspathic 96.13%, LDS 96.81%, LRGC 93.70%)하나 LDS가 합병증 부담 가장 낮음(10년 기술적 합병증 6.1% vs 장석 41.48%; Klein 2025, 29편·7,753 비니어).
 
 상아질 변연 노출이 실패율 ≈10배(El-Mowafy 2018); 절단연 피개 디자인은 생존율에 영향 없음(OR 1.25 NS; Albanesi 2016); 최소삭제(0.2–0.5 mm)가 전통적 삭제(0.3–1.0 mm)와 동등 이상(Ali 2023) — 법랑질 한정 변연이 모든 최소침습 접근의 비협상 전제조건.
 
