@@ -28,6 +28,8 @@ Periotome preferred for efficiency; piezotome for immediate bony socket preserva
 치주인대 분리기 (Periotome) 수술 시간 단축(5.78 vs 12.8분, p<0.01), 7일째 통증 조절 우수; 피에조톰 즉시 변연골 소실 유의하게 작음(0.083 vs 0.54 mm, p=0.007); 6개월 골소실은 두 군 차이 없음.
 효율성은 치주인대 분리기 (Periotome) 우위, 즉시 골 보존은 피에조톰 우위; 장기 결과 동등 — 단근치 한정 연구.
 
+> [!warning] The paper contradicts itself on immediate marginal bone loss: the figures here (piezotome 0.083 vs periotome 0.543 mm) match its full-text table, but the abstract's results sentence states significantly **more** marginal bone loss with the piezotome. Do not base a bone-preservation choice on this outcome.
+
 ## 1. Document Information
 - Journal: National Journal of Maxillofacial Surgery, vol 13, Suppl 1, pp S91–S96, 2022
 - DOI: 10.4103/njms.njms_309_21, PMC9651255
