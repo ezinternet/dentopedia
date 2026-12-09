@@ -22,6 +22,8 @@ relations:
     target: herrera-2023-prevention-treatment-peri-implant-efp
 ---
 
+## Three-line Summary
+
 Consensus report of Working Group 4 (24 of 105 experts: 15 prosthodontists, 7 periodontists, 2 surgeons) of the 1st GCCG, using the AWMF S2k framework and nominal group technique on two PRO/ClinRO systematic reviews (Park 2026; Lin 2026) plus three surveys (121 expert clinicians of 230 invited, 41 patients, 21 cross-disciplinary experts), voted in plenary in Boston (June 2025).
 
 Fourteen recommendations were adopted across patient selection, diagnostics, treatment planning, procedures and maintenance (60–84 votes; agreement 76–98%): shared decision-making based on structured assessment (95%), facially driven set-up (96%), CBCT with radio-opaque set-up (95%), no treatment needed for a satisfied denture wearer (97%), screw-retained fixed prostheses (95%), metal framework with ceramic or milled bar with zirconia (84%) and risk-based recall with supportive peri-implant care (76%).
