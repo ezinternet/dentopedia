@@ -1,70 +1,53 @@
 ---
-title: "Vertical Distribution of Accessory Canals and Optimal Root-End Resection Level: SR+MA"
-authors: "Bai et al."
+title: "Vertical distribution of accessory canals in different tooth types: A systematic review and meta-analysis"
+authors: Bai LA, Zhang M, Liu RZ, Xiang T, Zhan Z, Fan B, Huang X, Fan W
 year: 2026
 doi: "10.1016/j.jdent.2026.106928"
 category: [endodontics/anatomy]
 source_collection: pubmed-abstract
+pmid: "42492648"
 ---
 
+> **Corrected 2026-12-09** against the PubMed abstract (PMID 42492648). The earlier version of this page gave 75.8% for molars within 2 mm and claimed that 3 mm captures more than 95% of accessory canals in anterior teeth; both are wrong.
+
 ## Why Ingested
-엔도 서베일런스 2026-09: 부근관 수직 분포 SR+MA — 근단절제술 절제 수준 결정의 해부학적 근거. 기존 [[endodontics/anatomy]] 근관 해부 콘텐츠 보강.
-
-## One-line Summary
-SR+MA (J Dent 2026): 19 studies, 11 for MA; accessory canal vertical distribution — within apical 2mm: 75.8% for molars; 3mm resection needed for anteriors to capture >95% of accessory canals.
-
-## 한줄요약
-SR+MA (J Dent 2026): 19편, 11편 MA; 부근관 수직 분포 — 근단 2mm 내: 구치 75.8%; 전치는 3mm 절제 시 >95% 포함.
+엔도 서베일런스 2026-09: 부근관 수직 분포 SR+MA — 근단절제술 절제 수준 결정의 해부학적 근거. → [[endodontics/anatomy/bai-2026-accessory-canal-distribution-root-end-resection-sr-ma]]
 
 ## Three-line Summary
 
-SR+MA, 19 studies (11 contributing to meta-analysis), standard systematic search — vertical distribution of accessory canals to determine optimal root-end resection level in apicoectomy.
+SR+MA (J Dent 2026; 19 studies, 11 in meta-analysis) of where accessory canals lie relative to the root apex, by tooth type.
 
-Within the apical 2 mm, 75.8% of molar accessory canals are captured; anteriors require 3 mm resection to capture >95% of accessory canals.
+Molars had more of their accessory canals close to the apex than anterior teeth: within 2 mm 90.0% vs 72.4%, within 3 mm 96.9% vs 87.5%; all included studies had moderate to high risk of bias.
 
-Detection method heterogeneity (microCT, histology, clearing-staining) and limited per-tooth-type sample size limit subgroup conclusions; no clinical outcome data correlating accessory canal capture with periapical healing.
+The authors suggest 2 mm root-end resection may suffice for molars, while 3 mm remains advisable for anterior teeth; this is anatomical evidence, not healing outcome data.
 
 ## 세줄요약
 
-SR+MA, 19편 (11편 메타분석), 표준 체계적 검색 — 근단절제술 최적 절제 수준 결정을 위한 부근관 수직 분포 종합.
+체계적 문헌고찰·메타분석 (J Dent 2026; 19편, 메타분석 11편): 치종별 부근관 (Accessory Canal)의 근단 기준 수직 분포.
 
-근단 2 mm 이내 구치 부근관 75.8% 포함; 전치는 3 mm 절제 시 >95% 포함.
+대구치가 전치보다 근단 가까이에 더 몰려 있다: 2 mm 이내 90.0% vs 72.4%, 3 mm 이내 96.9% vs 87.5%; 포함 연구 전부 비뚤림 위험 중등도~높음.
 
-검출 방법 이질성과 치아 유형별 소표본이 제한 요인; 근단 치유와의 임상 상관 데이터 부재.
+저자들은 대구치는 2 mm 치근단 절제 (Root-End Resection)로 충분할 수 있고 전치는 3 mm가 여전히 권장된다고 제안; 해부학적 근거이며 치유 결과 자료는 아니다.
 
 ## 1. Document Information
-- Journal: Journal of Dentistry, 2026. DOI: 10.1016/j.jdent.2026.106928
+- Journal: Journal of Dentistry 2026;175:106928
+- DOI: 10.1016/j.jdent.2026.106928
 - PMID: 42492648
-- Funding/COI: not specified in abstract
 
-## 2. Key Contributions
-- First SR+MA quantifying accessory canal vertical distribution specifically for root-end resection level planning
-- Tooth-type specific data: molars vs anterior teeth differ substantially
-- 2mm resection adequate for majority of molar accessory canals (75.8%)
-- 3mm resection needed for anteriors to achieve >95% accessory canal capture
-- Provides evidence-based rationale for classic 3mm resection guideline and introduces tooth-type nuance
+## 2. Methodology
+- SR+MA, databases searched to 25 December 2025, PROSPERO CRD420251107855
+- 19 studies (11 pooled), random-effects model, AQUA risk-of-bias tool
 
-## 3. Methodology and Architecture
-- Study design: SR+MA
-- n: 19 studies included (11 for meta-analysis)
-- Outcomes: proportion of accessory canals within apical 2mm, 3mm of root tip; stratified by tooth type (anterior vs posterior/molar)
-- Databases: standard systematic search
+## 3. Key Results
+| Proportion of accessory canals | Value |
+|---|---|
+| 0–1 / 1–2 / 2–3 / 3–4 mm from apex (all teeth) | 41.5% / 34.3% / 9.9% / 4.4% |
+| Within 2 mm — molars vs anteriors | 90.0% vs 72.4% |
+| Within 3 mm — molars vs anteriors | 96.9% vs 87.5% |
+| Apical ramifications within 2 mm | 86.4% |
+| Pooled mean distance of accessory foramen from apex or main foramen | 1.472 mm |
+| Prevalence in cross-sections, 1 mm → 5 mm | 29.3% → 1.3% |
 
-## 4. Key Results and Benchmarks
-- Within apical 2mm: 75.8% of accessory canals for molars
-- 3mm resection needed for anteriors: captures >95% of accessory canals
-- Differential by tooth type: molars can be managed with 2mm; anteriors require 3mm for comprehensive resection
-
-## 5. Limitations and Future Work
-- Heterogeneity in accessory canal detection methods (microCT, histology, clearing-staining) across studies
-- Limited studies per tooth type; subgroup analyses based on small numbers
-- No clinical outcome data correlating accessory canal capture with periapical healing
-
-## 6. Related Work
-- Classic ESE/AAE recommendation: 3mm root-end resection standard
-- This SR provides the anatomical justification but notes tooth-type variation
-
-## 7. Glossary
-- Accessory canals: lateral/secondary canals branching from the main root canal
-- Root-end resection level: mm of root apex removed during apicoectomy
-- MA: meta-analysis subset of the 19 included studies (11 studies had extractable data)
+## 4. Limitations
+- Moderate to high risk of bias in all studies
+- No data linking resection level to periapical healing
