@@ -29,7 +29,7 @@ tags: [VPT, vital-pulp-therapy, direct-pulp-capping, pulpotomy, MTA, Biodentine,
 > - 추적 필수: 6·12·24개월(모든 NMA서 시간 경과로 성공률 감소); 실패 징후 — 통증·종창·누공·치근단 병변·내흡수.
 > - **생물학적 근거 ①: 소독이 수복의 전제** — 수복은 감염·염증이 조절된 뒤에만 일어나고(무균 동물 와동에서만 수복), 병소가 치수에 가까우면 염증이 완전히 가라앉지 않고 저등급 만성화할 수 있다(Farges 2015, 서술 리뷰·대부분 체외/동물). "얼마만큼의 염증까지 수복과 양립하는가"의 임상 역치는 어떤 보유 논문에도 없다 → 진단 게이트는 여전히 임상 진단에 의존.
 > - **생물학적 근거 ②: 두 개의 수복 경로** — 반응성 상아질 (Reactionary Dentin)은 생존한 원래 상아모세포 (Odontoblast)가, 수복성 상아질 (Reparative Dentin)은 상아모세포 사멸 후 치수 전구세포 유래 상아모세포양 세포 (Odontoblast-like Cells)가 만든다(Farges 2015·Lee 2023). 간접치수복조 (IPC)는 앞의 단순한 경로에, 직접치수복조 (DPC)·치수절단술은 뒤의 복잡한 경로(모집·분화·분비 상향)에 기댄다 — ESE 침습도 위계의 생물학적 해석(종합 추론).
-> - **상아교 ≠ 정상 상아질**: 수복성 상아질은 흔히 세관 없는 골양 조직이고(Lee 2023), micro-CT 상아교 완성도(Nowicka 2015)나 상아교 RR(Cabrera-Fernández 2026)은 **존재·두께**를 잴 뿐 세관 구조를 구분하지 못한다. 재료 순위의 상아교 지표는 "경조직 형성"으로 읽고 "생리적 재생"으로 읽지 말 것.
+> - **상아교 ≠ 정상 상아질**: 수복성 상아질은 흔히 세관 없는 골양 조직이고(Lee 2023), CBCT 상아교 평가(Nowicka 2015)나 상아교 RR(Cabrera-Fernández 2026)은 **존재·두께**를 잴 뿐 세관 구조를 구분하지 못한다. 재료 순위의 상아교 지표는 "경조직 형성"으로 읽고 "생리적 재생"으로 읽지 말 것.
 > - **수산화칼슘 Ca(OH)₂ 기전은 100년 사용에도 불분명**(자극설 ↔ 상아질 기질 생리활성분자 방출설; Sangwan 2013, 초록만) — Kundzina 2017(MTA 우월)과 Hu 2026(동등)의 긴장을 기전으로 풀 수는 없다. 상아질 기질의 TGF-β 등은 우식·와동 처리제·재료 용출로 방출되고 잔존 상아질 두께 (Remaining Dentin Thickness, RDT)가 확산 거리를 정한다(Smith 2001, 초록만·수치 없음).
 > - **연령 — 술식에 따라 다르다**: 성숙 영구치 예후연구 SR+MA(Moretto 2025, 34편 정성·23편 메타, 초록만)에서 직접치수복조 (DPC)는 **40세 미만에서 성공 오즈 높음**(이변량 오즈비 (Odds Ratio, OR) 4.85, 95% CI 2.27–10.39; 비보정), 부분·전부 치수절단술 (Partial/Full Pulpotomy)은 다변량 메타분석에서 **연령 무관**(위험비 (Hazard Ratio, HR) 1.02, 0.98–1.05). 비뚤림 위험 중등도–높음, HR의 연령 단위 미기재, 25세 기준점 결과는 초록에 없음.
 > - **연령 신호의 반대 자료**: Hu 2026 DPC RCT(성인 ≥18세, n=120)는 연령을 비유의 예측인자로 보고 — 단 단일 RCT·연령 검정용 설계 아님·Moretto 검색 기간 이후 출판이라 풀링 추정치를 뒤집지 못한다. 치수절단술 쪽은 umbrella review(Mtalsi 2026, 근거 질 낮음)도 "연령 효과 입증 안 됨"으로 일치. 임상 해석(이 페이지의 추론): 40세 이상에서 DPC 선택 시 낮은 성공 오즈를 동의 설명에 포함; 다만 **같은 연령대 안에서 DPC→치수절단술 전환이 결과를 개선한다는 자료는 없다**.
@@ -121,9 +121,9 @@ Direct 3-way comparison of iRoot BP Plus (bioceramic) vs ProRoot MTA vs Calxyl C
 
 No significant difference between materials (p=0.6; log-rank p=0.66). The decisive finding is prognostic, not material: **proximal lesion location was the dominant failure predictor (OR=18.18, p=0.001)** — shifting attention from material selection to case selection. This nuances the silicate-vs-Ca(OH)₂ hierarchy above: in a *correctly selected* reversible-pulpitis case the three materials performed equivalently (the Ca(OH)₂ rate here, 84.6%, is far above its long-term failure signal in Komora/Hatipoglu), and the difference between Calxyl here and Dycal in Kundzina 2017 may explain why this RCT did not reproduce MTA's superiority. iRoot BP Plus matched MTA without MTA's discoloration/handling drawbacks. Age, sex, arch, cold test and bleeding time were not significant predictors here (adults ≥18) — see Patient Age below for why this does not overturn the pooled age signal for DPC. (32.5% dropout, COVID-related, limits power for small between-material differences.) [확인 for case-selection; material equivalence underpowered]
 
-**Reparative dentin bridge — Nowicka 2015 (in vitro, micro-CT, 44 teeth):**
+**Reparative dentin bridge — Nowicka 2015 (in vivo, CBCT, 44 teeth):**
 - Bridge formation: Biodentine > MTA > Ca(OH)₂ >> Single Bond Universal
-- SBU showed toxic/inflammatory response — DPC 금기 [in-vitro]
+- SBU showed toxic/inflammatory response — DPC 금기 [in vivo, 6 weeks]
 
 **Resin-modified vs non-resin-modified calcium silicate — Cabrera-Fernández 2026 (SR+MA, 9 RCTs):**
 - TheraCal LC (RM-CSM): clinical/radiographic success equivalent to NRM-CSM at 90, 180 and 360 days, but dentin bridge formation significantly lower at 360 days (RR 0.85, 95% CI 0.76–0.95) [확인]
@@ -226,7 +226,7 @@ All three NMA confirm success rates decline over time regardless of material (Ha
 - [[endodontics/vpt/kundzina-2017-mta-vs-calcium-hydroxide-dpc-rct]] — adult DPC RCT
 - [[endodontics/vpt/hu-2026-direct-pulp-capping-materials-rct-12mo]] — 3-way DPC RCT (iRoot BP Plus/MTA/Ca(OH)₂); materials equivalent at 12 mo, proximal lesion location dominant failure predictor (OR=18.18)
 - [[endodontics/vpt/taha-2017-mta-pulpotomy-mature-permanent-carious]] — adult full pulpotomy prospective
-- [[endodontics/vpt/nowicka-2015-tomographic-reparative-dentin-pulp-capping]] — micro-CT dentin bridge
+- [[endodontics/vpt/nowicka-2015-tomographic-reparative-dentin-pulp-capping]] — CBCT dentin bridge
 - [[endodontics/vpt/chailertvanitkul-2014-ch-mta-partial-pulpotomy-rct]] — pediatric partial pulpotomy RCT, MTA vs Ca(OH)₂
 - [[endodontics/vpt/cabrera-fernandez-2026-clinical-radiographic-vital-pulp]] — RM-CSM vs NRM-CSM SR+MA; equal clinical success, fewer bridges at 360 d
 - [[endodontics/vpt/moretto-2025-patient-age-vital-pulp-therapy-sr-ma]] — age as prognostic factor: DPC favours <40 (unadjusted OR 4.85), pulpotomy age-independent (HR 1.02); abstract-only
