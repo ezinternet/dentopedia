@@ -15,20 +15,20 @@ tags: [navigation, category-index, zirconia]
 > [!summary] 한국어 핵심요약
 > - **분야**: 치과재료·지르코니아
 > - **범위**: Dental zirconia (Y-TZP/3Y/4Y/5Y, monolithic) — material types/processing, strength/defects, antagonist enamel wear, LTD/aging, survival/clinical, bonding & saliva-contamination cleaning (Ivoclean/primers/MDP), grinding/polishing/glazing
-> - **수록 논문**: 111편
+> - **수록 논문**: 112편
 
 ## Three-line Summary
 
 **Scope**: Dental zirconia (Y-TZP/3Y/4Y/5Y, monolithic) — material types/processing, strength/defects, antagonist enamel wear, LTD/aging, survival/clinical, bonding & saliva-contamination cleaning (Ivoclean/primers/MDP), grinding/polishing/glazing
-**Indexed papers**: 111 papers in `wiki/dental-materials/zirconia/`.
+**Indexed papers**: 112 papers in `wiki/dental-materials/zirconia/`.
 
 ## 세줄요약
 
 **분야**: 치과재료·지르코니아
-**수록 논문**: 111편
+**수록 논문**: 112편
 **하위 카테고리**: 없음
 
-## Papers in this Category (111)
+## Papers in this Category (112)
 
 | Paper |
 |---|
@@ -72,6 +72,7 @@ tags: [navigation, category-index, zirconia]
 | [[kamis-2023-cold-plasma-zirconia-resin-cement-bond|Effect of cold atmospheric plasma versus conventional surface treatments on the bond strength between CAD-CAM zirconia and resin cement]] |
 | [[kengtanyakich-2020-hydrothermal-degradation-cubic-translucent-zirconia|An experimental study on hydrothermal degradation of cubic-containing translucent zirconia]] |
 | [[khabadze-2025-artificial-aging-cubic-tetragonal-phase-zirconia|Analysis of the effect of artificial aging on the phase composition of zirconia dominated by the cubic and tetragonal phases with polished and glazed surfaces]] |
+| [[khan-2026-3y-vs-5y-zirconia-antagonist-enamel-wear-pilot-rct|Comparative evaluation of the wear of polished opaque zirconia crowns, polished translucent zirconia crowns, and opposing natural teeth: a split-mouth clinical trial]] |
 | [[kheur-2022-a-comparative-study-on-simulated|A Comparative Study on Simulated Chairside Grinding and Polishing of Monolithic Zirconia]] |
 | [[kim-2015-cleaning-saliva-zirconia-resin-bonding|Efficacy of various cleaning solutions on saliva-contaminated zirconia for improved resin bonding]] |
 | [[kim-2026-trueness-and-the-amount-of|Trueness and the amount of clinical adjustment for zirconia crowns fabricated by digital light processing at different build angles: a within-patient clinical study]] |
