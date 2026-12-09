@@ -15,7 +15,7 @@ abstract-only — full text not retrieved (paywalled); built from PubMed structu
 
 ## Why Ingested
 
-Wiki의 PS 비교 문헌([[implants/overviews/platform-switching-marginal-bone-preservation-synthesis]])은 연결부 형태(내측/외측)와 PS 여부를 동시에 통제한 연구가 없었다. 이 분할구강 RCT는 **MT+PS / MT+PM / EH+PS / EH+PM 네 군을 동시 비교**한 최신(2025) 원저 — 외측 육각에서 PS를 걸어도 모어스 테이퍼+PS보다 불리하다는 결과가 임상 연결 선택에 직접 관련된다. [[implants/mbl/vigolo-2009-platform-switched-wide-diameter-external-hex-5year]]와 함께 외측 육각 PM/PS 클러스터를 형성한다.
+Wiki의 PS 비교 문헌([[overviews/platform-switching-marginal-bone-preservation-synthesis]])은 연결부 형태(내측/외측)와 PS 여부를 동시에 통제한 연구가 없었다. 이 분할구강 RCT는 **MT+PS / MT+PM / EH+PS / EH+PM 네 군을 동시 비교**한 최신(2025) 원저 — 외측 육각에서 PS를 걸어도 모어스 테이퍼+PS보다 불리하다는 결과가 임상 연결 선택에 직접 관련된다. [[implants/mbl/vigolo-2009-platform-switched-wide-diameter-external-hex-5year]]와 함께 외측 육각 PM/PS 클러스터를 형성한다.
 
 → [[implants/mbl/enkling-2013-platform-switching-bone-level-3year-rct]]
 
@@ -23,17 +23,17 @@ Wiki의 PS 비교 문헌([[implants/overviews/platform-switching-marginal-bone-p
 
 Split-mouth randomized clinical trial (14 participants, 64 implants in posterior mandible) comparing four combinations — Morse taper (MT) or external hexagon (EH) × platform-switched (PS) or platform-matched (PM) — with standardized digital periapical radiographs at baseline, 3 months, and 3 years.
 
-Vertical MBL was significantly higher for EH+PS than MT+PS (p<0.05), and significantly higher for MT+PM than MT+PS (p<0.05); horizontal MBL for MT+PS increased significantly over time (p=0.009); no significant difference was found between EH+PS and EH+PM.
+Vertical MBL was significantly higher for EH+PS than MT+PS (p<0.05), and significantly higher for MT+PM than MT+PS (p<0.05); horizontal MBL for MT+PS increased significantly over time (p=0.009); the abstract reports no EH+PS versus EH+PM comparison.
 
-The MT+PS combination outperformed all others for vertical MBL preservation; PS did not rescue the external hexagon from greater bone loss compared to MT+PS, and PM was ineffective in protecting the Morse taper connection.
+MT+PS lost less vertical bone than EH+PS and MT+PM; PS did not rescue the external hexagon from greater bone loss compared to MT+PS, and PM was ineffective in protecting the Morse taper connection.
 
 ## 세줄요약
 
 분할구강 무작위 대조 시험(14명·64개, 후구치부 하악) — 모어스 테이퍼(Morse Taper, MT) 또는 외측 육각(External Hexagon, EH) × 플랫폼 스위칭(PS) 또는 플랫폼 매칭(PM) 네 군을 기저, 3개월, 3년 시점 표준화 방사선으로 비교.
 
-수직 MBL: EH+PS > MT+PS(유의), MT+PM > MT+PS(유의); MT+PS의 수평 MBL만 시간에 따라 유의하게 증가(p=0.009); EH+PS vs EH+PM은 유의차 없음.
+수직 MBL: EH+PS > MT+PS(유의), MT+PM > MT+PS(유의); MT+PS의 수평 MBL만 시간에 따라 유의하게 증가(p=0.009); EH+PS vs EH+PM 비교는 초록에 보고 없음.
 
-MT+PS 조합이 수직 MBL 보존에서 가장 우수; EH에 PS를 걸어도 MT+PS 수준에 미치지 못하며, PM은 MT 연결의 MBL도 보호하지 못했다.
+MT+PS가 EH+PS·MT+PM보다 수직골 소실이 적었고; EH에 PS를 걸어도 MT+PS 수준에 미치지 못하며, PM은 MT 연결의 MBL도 보호하지 못했다.
 
 ## 1. Document Information
 
@@ -47,8 +47,8 @@ MT+PS 조합이 수직 MBL 보존에서 가장 우수; EH에 PS를 걸어도 MT+
 
 ## 2. Key Contributions
 
-- First split-mouth RCT to compare **four simultaneous combinations**: MT+PS, MT+PM, EH+PS, EH+PM — connection type and PS/PM are crossed as independent factors, not confounded.
-- Shows that PS does not equalize EH to MT+PS: **EH+PS still loses more vertical bone than MT+PS** — the connection geometry is a stronger determinant than PS/PM status alone.
+- Split-mouth RCT comparing **four simultaneous combinations**: MT+PS, MT+PM, EH+PS, EH+PM — connection type and PS/PM are crossed as independent factors, not confounded.
+- Shows that PS does not equalize EH to MT+PS: **EH+PS still loses more vertical bone than MT+PS**.
 - PM fails to protect MT connection: MT+PM > MT+PS in vertical MBL — confirming that MT's advantage depends on combined PS; PM erases the MT benefit.
 - Counterintuitive horizontal MBL signal: MT+PS horizontal MBL increased significantly over time (p=0.009) while vertical MBL was best in this group — this may reflect buccal plate remodeling dynamics not captured by vertical measurement alone.
 
@@ -65,7 +65,7 @@ MT+PS 조합이 수직 MBL 보존에서 가장 우수; EH에 PS를 걸어도 MT+
 |---|---|---|
 | EH+PS vs MT+PS | EH+PS significantly higher | <0.05 |
 | MT+PM vs MT+PS | MT+PM significantly higher | <0.05 |
-| EH+PS vs EH+PM | No significant difference | NS |
+| EH+PS vs EH+PM | Not reported in abstract | — |
 | MT+PS hMBL over time | Significant increase | 0.009 |
 
 Exact MBL means not reported in abstract.
@@ -76,7 +76,7 @@ Exact MBL means not reported in abstract.
 - Both implants on each hemiarch receive the same connection design (PS or PM), not fully independent randomization.
 - Exact MBL millimeter values not in abstract — full text needed for quantitative synthesis.
 - 3-year follow-up; long-term stability of MT+PS advantage beyond this timepoint unknown.
-- Single center, single implant system; generalizability uncertain.
+- Number of centers and implant system not stated in the abstract.
 - Abstract-only ingest.
 
 ## 6. Related Papers
