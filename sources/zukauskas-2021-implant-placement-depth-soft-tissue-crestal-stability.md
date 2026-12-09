@@ -76,7 +76,7 @@ Values, signs, SDs, and ranges above are transcribed verbatim from the PubMed ab
 ## 6. Related Work
 
 - [[wiki/implants/mbl/linkevicius-2015-crestal-bone-stability-soft-tissue-thickening-matching]] — same research group; isolated soft-tissue thickness at a matching connection and found thin mucosa drives crestal loss, whereas thickening restores thick-tissue levels. This study bundles thin tissue with platform switching and subcrestal placement instead.
-- [[wiki/implants/mbl/terzioglu-2024-effect-supracrestal-tissue-height-marginal]] — RCT finding subcrestal placement compensates for thin supracrestal tissue around platform-switched implants; the direction to compare against this paper's combined-arm result.
+- [[wiki/implants/mbl/terzioglu-2024-supracrestal-height-marginal-bone-level-crestal-subcrestal]] — RCT finding subcrestal placement compensates for thin supracrestal tissue around platform-switched implants; the direction to compare against this paper's combined-arm result.
 - [[wiki/overviews/platform-switching-marginal-bone-preservation-synthesis]] — 33-paper synthesis whose bottom line is that platform switching reduces MBL; this case-control study is a boundary-condition signal, not a supersession of that synthesis.
 
 ## 7. Glossary
