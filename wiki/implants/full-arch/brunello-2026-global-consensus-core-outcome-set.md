@@ -20,6 +20,8 @@ relations:
     target: schwarz-2026-global-consensus-edentulous-maxilla-guidelines
 ---
 
+## Three-line Summary
+
 Core outcome set (COS) development study for edentulous-maxilla implant rehabilitation following COMET and COS-STAR (COMET registration 3559): candidate outcomes from eight systematic reviews and six surveys (119 outcomes) were rated by the 105 GCCG delegates in a three-round Delphi (one round before and two during the Boston meeting, June 2025), 9-point GRADE-style scale, critical = 7–9 rated by at least 75%.
 
 Response rates were 87.6%, 95.2% and 92.4% (92, 100 and 97 of 105); round 2 retained 34 of 109 outcomes as critical — 10 PROs, 22 objective ClinROs, 2 subjective ClinROs — and round 3 mapped them to workflow stages: 3 relevant pre-treatment, 3 during treatment, and 21 to maintenance and/or complication management.
