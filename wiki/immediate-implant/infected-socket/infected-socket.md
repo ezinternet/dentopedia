@@ -45,7 +45,7 @@ tags: [navigation, category-index, infected-socket]
 | [[kakar-2020-immediate-implant-placement-infected-sockets|Immediate Implant Placement in Infected Sockets: A Consecutive Cohort Study]] |
 | [[lee-2018-comparison-immediate-implant-placement-infected|Comparison of immediate implant placement in infected and non-infected extraction sockets: a systematic review and meta-analysis]] |
 | [[li-2025-immediate-implant-periodontitis-short-term-retrospective|A short-term clinical evaluation of immediate implant placement in periodontitis patients]] |
-| [[munoz-camara-2020-immediate-implants-acute-periapical-infected|Immediate Implants Placed in Infected and Noninfected Sites After Atraumatic Tooth Extraction with Immediate Prosthetic Provisionalization: A 1-Year Prospective Cohort Study]] |
+| [[munoz-camara-2020-immediate-implants-acute-periapical-infected|Immediate post-extraction implants placed in acute periapical infected sites with immediate prosthetic provisionalization: a 1-year prospective cohort study]] |
 | [[narad-2016-assessment-primary-stability-implant-placed|Assessment of primary stability of the implant placed in prepared infected extraction sockets]] |
 | [[pal-2018-comparison-stability-two-time-use|Comparison of stability with two-time use of platelet-rich growth factor versus one-time use of platelet-rich growth factor in immediate placement of dental implant in infected socket]] |
 | [[pranckeviciene-2024-immediate-implant-periapical-pathology-sr-ma|Comparison of Immediate Implantation into the Socket with and without Periapical Pathology: Systematic Review and Meta-Analysis]] |
