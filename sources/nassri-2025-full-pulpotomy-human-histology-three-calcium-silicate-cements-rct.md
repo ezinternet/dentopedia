@@ -15,7 +15,7 @@ text_filename: nassri-2025-full-pulpotomy-human-histology-three-calcium-silicate
 
 ## Why Ingested
 
-세 가지 칼슘 규산염 시멘트를 증상성 비가역성 치수염의 성숙 영구치에서 사람 조직학으로 직접 비교한 RCT다. 임상 성공률 중심의 [[wiki/endodontics/vpt/komora-2024-comparison-bioactive-material-failure-rates]]에 조직학 층을 더하고, [[wiki/overviews/vital-pulp-therapy-decision-ladder]]의 상아교 (Dentin Bridge) 지표 해석에 "6개월 완전한 교 0/30"이라는 단서를 준다.
+세 가지 칼슘 규산염 시멘트를 증상성 비가역성 치수염의 성숙 영구치에서 사람 조직학으로 직접 비교한 RCT다. 임상 성공률 중심의 [[endodontics/vpt/komora-2024-comparison-bioactive-material-failure-rates]]에 조직학 층을 더하고, [[overviews/vital-pulp-therapy-decision-ladder]]의 상아교 (Dentin Bridge) 지표 해석에 "6개월 완전한 교 0/30"이라는 단서를 준다.
 
 → [[endodontics/vpt/nassri-2025-full-pulpotomy-human-histology-three-calcium-silicate-cements-rct]]
 
