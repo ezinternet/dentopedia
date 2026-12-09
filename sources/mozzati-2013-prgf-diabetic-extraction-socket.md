@@ -15,7 +15,7 @@ source_collection: pubmed-abstract
 
 ## Three-line Summary
 
-Retrospective split-mouth study (34 T1DM patients undergoing bilateral homologous extraction) comparing PRGF-treated vs. naturally-healing sockets at 4 postoperative checkups over 21 days; outcomes: Healing Index, residual socket volume, VAS, complications.
+Split-mouth study (34 T1DM patients undergoing bilateral homologous extraction) comparing PRGF-treated vs. naturally-healing sockets at 4 postoperative checkups over 21 days; outcomes: Healing Index, residual socket volume, VAS, complications.
 
 PRGF resulted in significantly smaller residual socket volumes and better Healing Indices from days 3 to 14 (p not specified per timepoint, but group-level significance reported); patients with glycemia ≥240 mg/dL showed worse Healing Index and smaller socket volume decrease.
 
@@ -23,7 +23,7 @@ Conclusion: PRGF accelerates socket epithelialization and tissue maturation in T
 
 ## 세줄요약
 
-후향적 분할구강 연구 (T1DM 환자 34명, 동측 양쪽 발치) — PRGF 처치 vs. 자연치유 발치와를 21일간 4시점(3·7·14·21일)에 치유지수(Healing Index)·잔류 발치와 용적·VAS·합병증으로 평가.
+분할구강 연구 (T1DM 환자 34명, 동측 양쪽 발치) — PRGF 처치 vs. 자연치유 발치와를 21일간 4시점(3·7·14·21일)에 치유지수(Healing Index)·잔류 발치와 용적·VAS·합병증으로 평가.
 
 PRGF군에서 잔류 발치와 용적 유의하게 감소, 치유지수는 3–14일에 유의하게 우수; 혈당 ≥240 mg/dL 환자 소집단에서는 치유지수 악화 및 발치와 용적 감소 미미.
 
@@ -33,7 +33,7 @@ PRGF군에서 잔류 발치와 용적 유의하게 감소, 치유지수는 3–1
 
 - **Journal**: Journal of Oral and Maxillofacial Surgery 2014;72(3):456–462
 - **DOI**: 10.1016/j.joms.2013.10.010 (published online Oct 30, 2013)
-- **Design**: Retrospective split-mouth study
+- **Design**: Split-mouth study (abstract does not state randomization or prospective/retrospective timing)
 - **Institution**: SIOM Oral Surgery and Implantology Center, Turin; University of Turin
 - **Funding**: Not stated
 - **COI**: Not stated
@@ -64,7 +64,7 @@ PRGF군에서 잔류 발치와 용적 유의하게 감소, 치유지수는 3–1
 
 ## 5. Limitations and Future Work
 
-- Retrospective design — allocation not prospectively randomized (split-mouth but retrospective assignment)
+- The abstract does not report how sides were assigned (no randomization stated)
 - Small sample (n=34); single center, single operator team
 - Only T1DM (insulin-dependent); not generalizable to T2DM directly
 - No data beyond 21 days — bone remodeling outcomes not captured
