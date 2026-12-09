@@ -1,9 +1,9 @@
 ---
-title: "Final prosthetic abutment insertion time and peri-implant bone changes: A systematic review and meta-analysis"
-authors: Nunes de Freitas A, Souza JGS, Bertolini M, Costa RC, Barão VAR
+title: "Final Prosthetic Abutment Insertion Time (One-Time Abutment Insertion Protocol Versus Conventional Protocol) and Related Outcomes: A Systematic Review of Randomized Controlled Trials with Meta-analysis"
+authors: "Nunes M, Leitão B, Pereira M, Fernandes JCH, Fernandes GVO"
 year: 2025
-date: 2025-01-01
-doi: 10.1016/j.jds.2024.09.026
+date: 2025-04-08
+doi: 10.11607/jomi.11221
 source: nunes-2025-final-prosthetic-abutment-insertion-time-oaot.md
 category: [implants/mbl]
 evidence_level: sr+ma
@@ -17,50 +17,47 @@ relations:
 
 ## Three-line Summary
 
-PRISMA SR+MA (11 RCTs, 699 implants) comparing OAOT vs repeated abutment disconnections and their effect on peri-implant bone level change; broader inclusion criteria than Abayov 2026 (all implant connection types included).
+SR+MA of RCTs (11 RCTs, 2010–2024; 505 patients, 821 implants: 397 definitive-abutment vs 424 healing/provisional-abutment; follow-up 4–36 months) comparing the one-abutment one-time (OAOT) protocol with the conventional protocol; the meta-analysis included 10 studies.
 
-OAOT significantly reduced peri-implant bone loss compared to repeated disconnections (pooled MD favoring OAOT; exact values unavailable from abstract); 11 RCTs, 699 implants analyzed.
+OAOT showed less peri-implant vertical bone loss than the conventional protocol at 6 and 12 months; pooled mean differences, confidence intervals and heterogeneity are not given in the abstract.
 
-A second SR+MA confirming the OAOT bone preservation direction across a wider implant range; convergence with Abayov 2026 (MD −0.23 mm, PS+conical-only) from an independent analysis strengthens the OAOT evidence base.
+The authors state that OAOT with platform switching and higher abutments reduced bone loss, but that the reduction may not be clinically significant and might not improve esthetics (abstract-only ingest).
 
 ## 세줄요약
 
-PRISMA SR+MA (11 RCT, 임플란트 699개): 최종 보철 어버트먼트 삽입 시기(OAOT, One-Abutment-One-Time vs 반복 탈착)와 임플란트주위 골변화; Abayov 2026보다 넓은 포함 기준(모든 연결 방식).
+RCT 11편(2010–2024; 환자 505명, 임플란트 821개: 최종 지대주 397개 vs 치유·임시 지대주 424개; 추적 4–36개월)의 체계적 고찰·메타분석: 1지대주-1회 (One-Abutment One-Time, OAOT) vs 통상 프로토콜. 메타분석에는 10편 포함.
 
-OAOT에서 반복 탈착 대비 임플란트주위 골소실 유의하게 적음(풀링 MD OAOT 유리; exact values from abstract unavailable); 11 RCT, 699개 임플란트.
+OAOT는 6개월·12개월에서 임플란트 주위 수직 골소실이 더 적었다. 풀링 평균차·신뢰구간·이질성 수치는 초록에 없다.
 
-Abayov 2026(PS+원뿔만, MD −0.23mm)과 독립적인 분석에서 같은 방향 확인 → OAOT 근거 수준 강화.
+저자 단서: 플랫폼 스위칭 (Platform Switching, PS)과 높은 지대주를 쓴 OAOT가 골소실을 줄였으나, 그 감소는 임상적으로 유의하지 않을 수 있고 심미를 개선하지 않을 수도 있다 (초록만 인제스트).
 
 ## Summary
 
-This PRISMA SR+MA evaluates the effect of definitive abutment timing on peri-implant bone changes by pooling 11 RCTs (699 implants). Unlike the Abayov 2026 SR+MA — which restricted analysis to platform-switched conical-connection implants — Nunes 2025 applies broader inclusion criteria, capturing a wider range of implant designs. The pooled result confirms a statistically significant OAOT benefit on bone preservation. The independent confirmation across two SR+MA with different inclusion criteria strengthens confidence in the overall OAOT bone-preservation finding, while the comparison between their pooled effect sizes (once full text is available) will clarify whether the benefit is amplified by PS+conical design or generalizes across implant types.
+According to PubMed, Nunes et al. 2025 (Int J Oral Maxillofac Implants 2025;40(2):162-170; [DOI](https://doi.org/10.11607/jomi.11221)) searched MEDLINE/PubMed, Scopus and b-on under PRISMA and included 11 RCTs comparing definitive abutments placed once (OAOT) with healing/provisional abutments. Less vertical bone loss was reported for OAOT at 6 and 12 months. The follow-up ceiling is 36 months, so this review does not address 5-year outcomes. The authors explicitly caution that the difference may not be clinically significant.
+
+> [!warning] 2026-12-09 correction
+> The earlier version of this page carried a wrong DOI, wrong co-authors and journal, and a wrong implant count (699), and described the inclusion criteria without support from the abstract. Rewritten from the PubMed abstract.
 
 ## Key Contributions
-- Independent SR+MA of OAOT timing effect on MBL (not derived from Abayov 2026)
-- 11 RCTs, 699 implants — broader and larger than Abayov 2026 (7 RCTs, 645 implants)
-- Confirms OAOT bone preservation finding across wider implant design range
-- Convergence between two independent SR+MA strengthens causal inference
-- Published 2025 (J Dent Sci); distinct journal and author group from Abayov
+- SR+MA of 11 RCTs (505 patients, 821 implants) on definitive abutment insertion timing
+- Direction favors OAOT for vertical bone loss at 6 and 12 months (10 studies pooled)
+- Authors' own caveat: the reduction may not be clinically significant and might not improve esthetics
 
 ## Methodology
-- Design: PRISMA SR+MA
-- Search: standard databases; through 2024
-- Inclusion: adults with dental implants; OAOT vs repeated disconnections; RCTs
-- Implant types: all connection types (not restricted to PS/conical)
-- 11 RCTs included, 699 implants
-- Outcome: peri-implant bone level change (primary)
-- Statistics: random-effects meta-analysis; subgroup analyses
+- Design: PRISMA systematic review of RCTs with meta-analysis
+- Search: MEDLINE/PubMed, Scopus, b-on; 554 records, 32 full texts, 11 RCTs (2010–2024, English; κ = 0.98)
+- Population: 505 patients, mean age 54, ~58% women
+- Implants: 821 (397 definitive abutment; 424 healing/provisional abutment)
+- Implant shoulder: bone level (5 studies), 0.5–2.0 mm subcrestal (4), both (1), not disclosed (1)
+- Follow-up: 4–36 months
+- Risk of bias: modified Cochrane RoB 2; one study high risk
 
 ## Results
-- OAOT significantly reduces peri-implant bone loss vs repeated disconnections
-- 11 RCTs; 699 implants
-- Exact pooled MD, 95% CI, and I²: pending full-text retrieval (abstract-only ingest)
-- Subgroup analyses and heterogeneity statistics reported in full text
-
-> **Note**: This page was built from a structured abstract. Full text should be retrieved when full-text access becomes available to confirm exact effect size and compare with Abayov 2026's MD −0.23 mm.
+- Less peri-implant vertical bone loss with OAOT at 6 and 12 months
+- Pooled effect size, CI and I²: not stated in the abstract
+- Authors' conclusion: benefit seen with platform switching and higher abutments; may not be clinically significant
 
 ## Related Papers
-- [[implants/mbl/abayov-2026-one-abutment-one-time-versus]] — parallel independent SR+MA (7 RCTs; PS+conical-only; MD −0.23 mm); broader vs narrower inclusion comparison
-- [[implants/mbl/calatrava-2024-effect-one-time-placement-definitive-abutment]] — likely included RCT; 12-month bone level favoured OAOT
-- [[implants/mbl/sanz-sanchez-2024-effect-one-time-abutment-placement-5year]] — likely included RCT (5yr; NS)
-- [[implants/rios-santos-2020-one-abutment-one-time-rct]] — likely included RCT (1yr; Ankylos)
+- [[implants/mbl/abayov-2026-one-abutment-one-time-versus]] — separate SR+MA on the same question, same direction
+- [[implants/mbl/calatrava-2024-effect-one-time-placement-definitive-abutment]] — RCT on the same question (whether it is among the 11 is not stated in the abstract)
+- [[implants/mbl/sanz-sanchez-2024-effect-one-time-abutment-placement-5year]] — 5-year RCT; beyond this review's 4–36 month follow-up range
