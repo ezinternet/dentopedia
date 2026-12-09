@@ -84,6 +84,6 @@ This PRISMA-compliant systematic review (PROSPERO CRD42025635460) included 23 st
 ## Related Papers
 
 - [[drug/anticoagulants/bergo-2026-topical-tranexamic-acid-powder-dentistry]] — extends: topical TXA powder for broader anticoagulated/hemophilia populations
-- [[drug/anticoagulants/kaddah-2024-tranexamic-acid-gelfoam-warfarin]] — reinforces: TXA antifibrinolytic mechanism benefits pain/healing (not just hemostasis speed)
+- [[drug/anticoagulants/kaddah-2024-tranexamic-acid-gelfoam-warfarin]] — topical TXA in warfarin patients lowered post-extraction pain (hemostasis not measured)
 - [[drug/anticoagulants/mohamed-rohani-2025-hematological-disorders-bleeding-tendency-dental]] — extends: broader hematological disorders; hemophilia-specific TXA protocols now detailed here
 - [[drug/anticoagulants/swissdentj-2026-gelatin-sponge-tranexamic-acid-anticoagulated]] — reinforces: TXA + absorbable scaffold combination across anticoagulated patients
