@@ -1,7 +1,8 @@
 ---
-title: "Immediate Implants Placed in Infected and Noninfected Sites After Atraumatic Tooth Extraction with Immediate Prosthetic Provisionalization: A 1-Year Prospective Cohort Study"
-authors: Muñoz-Cámara M, Prados-Frutos JC, Fernández-Romero JN, López-Pacheco A, Salmeron-Escobar JI
+title: "Immediate post-extraction implants placed in acute periapical infected sites with immediate prosthetic provisionalization: a 1-year prospective cohort study"
+authors: "Muñoz-Cámara D, Gilbel-Del Águila O, Pardo-Zamora G, Camacho-Alonso F"
 year: 2020
+pmid: "32851987"
 doi: 10.4317/medoral.23708
 category: [immediate-implant]
 pdf_path: N/A
