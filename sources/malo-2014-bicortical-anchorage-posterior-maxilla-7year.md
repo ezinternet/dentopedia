@@ -1,6 +1,6 @@
 ---
 title: "Posterior maxillary implants inserted with bicortical anchorage and placed in immediate function for partial or complete edentulous rehabilitations. A retrospective clinical study with a median follow-up of 7 years."
-authors: "Maló P, de Araújo Nobre MA, Lopes AV, Rodrigues R"
+authors: "Maló P, de Araújo Nobre M, Lopes A, Moss S"
 year: 2014
 doi: 10.1007/s10006-014-0444-7
 pmid: "24577629"
