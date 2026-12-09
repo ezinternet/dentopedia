@@ -15,20 +15,20 @@ tags: [navigation, category-index, zirconia]
 > [!summary] 한국어 핵심요약
 > - **분야**: 치과재료·지르코니아
 > - **범위**: Dental zirconia (Y-TZP/3Y/4Y/5Y, monolithic) — material types/processing, strength/defects, antagonist enamel wear, LTD/aging, survival/clinical, bonding & saliva-contamination cleaning (Ivoclean/primers/MDP), grinding/polishing/glazing
-> - **수록 논문**: 110편
+> - **수록 논문**: 111편
 
 ## Three-line Summary
 
 **Scope**: Dental zirconia (Y-TZP/3Y/4Y/5Y, monolithic) — material types/processing, strength/defects, antagonist enamel wear, LTD/aging, survival/clinical, bonding & saliva-contamination cleaning (Ivoclean/primers/MDP), grinding/polishing/glazing
-**Indexed papers**: 110 papers in `wiki/dental-materials/zirconia/`.
+**Indexed papers**: 111 papers in `wiki/dental-materials/zirconia/`.
 
 ## 세줄요약
 
 **분야**: 치과재료·지르코니아
-**수록 논문**: 110편
+**수록 논문**: 111편
 **하위 카테고리**: 없음
 
-## Papers in this Category (110)
+## Papers in this Category (111)
 
 | Paper |
 |---|
@@ -122,6 +122,7 @@ tags: [navigation, category-index, zirconia]
 | [[sarabi-2024-grinding-ltd-flexural-strength-zirconia|Effect of Hydrothermal, Chemical, and Mechanical Degradation on Flexural Strength and Phase Transformation of Ground, Glazed, and Polished Zirconia]] |
 | [[sayed-2024-influence-of-chairside-simulated-adjustment|Influence of Chairside Simulated Adjustment (Finishing and Polishing) Protocol and Chlorhexidine Mouthwash Immersion on Color Stability and Translucency of 2 and 3 Preshaded Multilayered Monolithic Zirconia]] |
 | [[sayed-2024-the-impact-of-repeated-steam|The Impact of Repeated Steam Sterilization Cycles on the Efficacy of Chairside Adjustment Kits for Polishing Monolithic Multi-Layered Zirconia Dental Restoration Material]] |
+| [[segalla-2025-glazed-vs-polished-zirconia-peri-implant-soft-tissue-rct|Health of peri-implant soft tissues adjacent to glazed or polished monolithic zirconia: a randomized clinical trial]] |
 | [[shah-2024-enamel-wear-zirconia-umbrella-review|An evaluation of antagonist enamel wear opposing full-coverage zirconia crowns versus other ceramics and natural enamel – An umbrella review]] |
 | [[shaikh-2026-influence-of-plasma-treatment|Influence of Plasma Treatment on the Bonding Strength and Hydrophilicity of Zirconia: A Systematic Review and Meta-Analysis]] |
 | [[sharafeddin-2018-mdp-primers-zirconia-bond|Effects of Universal and Conventional MDP Primers on the Shear Bond Strength of Zirconia Ceramic and Nanofilled Composite Resin]] |
