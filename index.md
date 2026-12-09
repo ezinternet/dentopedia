@@ -1477,6 +1477,7 @@ tags: []
 - [[removable-partial-denture/mclister-2018-prosthodontic-interventions-survival-shortened]] — SR (10편, 3 RCT): SDA 환자 보철 개입 증거 불충분 — 어떤 단일 치아 대체 전략도 권고할 수 없음(Cochrane-level uncertainty)
 
 ## 비니어·라미네이트 (Veneers — added 2026-06-15)
+- [[veneers/maroiu-2026-zirconia-vs-lds-veneers-partial-coverage-3year-retrospective]] — 리튬실리케이트 개질 지르코니아 (Biomic LiSi Connect) vs 리튬 디실리케이트 비니어·부분피개 수복물 3년 후향 비교 (retrospective, 2026, 수복물 100개·환자 11명): 교체 없는 생존율 양군 100%, 탈락 지르코니아 6/50 (12%) vs LDS 0/50 (모두 재접착), 과민증 18% vs 6%, 파절·칩핑 없음; 대합치 마모는 평가하지 않음
 - [[overviews/veneers-category-synthesis-overview]] — Category Synthesis (28편, 2026): 3개 클러스터(재료/생존/프로토콜·최소삭제·교합비니어) 허브 — 통합원칙: 에나멜 구속(enamel confinement) — 상아질 마진 노출 시 실패위험 ~10×, 재료·삭제 깊이 무관(El-Mowafy 2018; Klein 2025·Reis 2025 확인)
 - [[veneers/sharma-2026-resin-cement-shade-ceramic-veneers-sr]] — Sharma 2026 · sr · in-vitro SR(10편): 레진시멘트 색조·투명도가 세라믹 비니어 최종색 좌우 — 불투명/고채도 시멘트 ΔE>3.3(임상 허용 초과), 박형·고투명 비니어서 최악; try-in paste 비신뢰 (DOI 10.3389/fdmed.2026.1789416)
 - [[veneers/morimoto-2016-feldspathic-glass-ceramic-veneer-survival-sr-ma]] — Morimoto 2016 SR+MA: feldspathic/glass-ceramic laminate veneer survival 89% at 9yr, fracture/chipping dominant complication, IJP
