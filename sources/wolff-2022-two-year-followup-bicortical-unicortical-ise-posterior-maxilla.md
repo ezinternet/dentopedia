@@ -1,6 +1,6 @@
 ---
 title: "Two-Year Follow-up Comparison of Three Surgical Techniques for Implant Placement in Posterior Maxilla with Limited Alveolar Bone Height"
-authors: "Wolff LD, Seong WJ, Zhang L, Hodges JS, Olin PS, Hinrichs JE"
+authors: "Wolff R, Hsu A, Heo Y, Zhang L, Evans MD, Seong W"
 year: 2022
 doi: 10.11607/jomi.8302
 pmid: "35235636"
@@ -33,14 +33,14 @@ Within limits, BF is a feasible, lower-morbidity alternative to ISE in 7–11 mm
 - **DOI**: [10.11607/jomi.8302](https://doi.org/10.11607/jomi.8302)
 - **Institution**: University of Minnesota, USA
 - **Study type**: 2-year follow-up of a randomized prospective clinical trial (pilot)
-- **n**: 32 patients, 37 implants (5 lost to follow-up from the original 38 patients/45 implants)
+- **n**: 32 patients, 37 implants (evaluated at 2 years, from the original 38 patients/45 implants)
 
 ## Key Contributions
 
 - Longest follow-up RCT-level data directly comparing bicortical, ISE, and unicortical techniques
 - Confirms 2-year stability equivalence: no significant PTV difference across three techniques (p=0.76)
 - Quantifies intrasinus bone gain: ISE > BF at 2 years (horizontal 1.99 vs 1.47 mm, p=0.03)
-- No peri-implantitis or implant loss reported in follow-up period
+- Peri-implantitis and complications were assessed; the abstract reports no counts
 - Supports BF as preferred technique: avoids graft, achieves equivalent long-term stability
 
 ## Methodology
@@ -63,12 +63,12 @@ Within limits, BF is a feasible, lower-morbidity alternative to ISE in 7–11 mm
 - PTV group comparison: p=0.76 (no significant difference)
 - ISE horizontal bone gain > BF: p=0.03
 - ISE vertical bone gain > BF: p=0.13 (NS, trend)
-- No implant failure or peri-implantitis at 2 years
+- Implant failure / peri-implantitis counts: not reported in the abstract
 
 ## Limitations
 
 - Pilot study; underpowered for detecting smaller inter-group differences
-- 5 patients lost to follow-up (12% dropout)
+- 6 of 38 patients (8 of 45 implants) not evaluated at 2 years
 - Short-term (2-year) — no 5-year or 10-year data
 - Intrasinus bone comparison only BF vs ISE (UC excluded from bone gain analysis)
 - Abstract-only extraction; full complication details unavailable
