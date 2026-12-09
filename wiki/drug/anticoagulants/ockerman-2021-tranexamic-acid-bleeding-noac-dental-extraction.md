@@ -20,8 +20,6 @@ relations:
     target: kim-2024-post-extraction-bleeding-direct-oral-anticoagulants
   - type: extends
     target: izzetti-2024-doac-bleeding-management-tooth-extraction-prospective
-  - type: reinforces
-    target: kaddah-2024-tranexamic-acid-gelfoam-warfarin
 ---
 
 Source note: full text retrieved from PMC via PubMed (PLOS Medicine, [DOI](https://doi.org/10.1371/journal.pmed.1003601)).
@@ -76,6 +74,6 @@ Multicenter (4 Belgian hospitals), double-blind, placebo-controlled RCT; block r
 
 - [[kim-2024-post-extraction-bleeding-direct-oral-anticoagulants]] - refines: that cohort lists TXA mouthwash among decisive local measures; this RCT shows no reduction in overall bleeding with it.
 - [[izzetti-2024-doac-bleeding-management-tooth-extraction-prospective]] - extends: adds a controlled test of TXA in a similar DOAC population with overall bleeding around 26-29% in this trial.
-- [[kaddah-2024-tranexamic-acid-gelfoam-warfarin]] - reinforces: topical TXA in warfarin patients also showed no hemostasis-time advantage, only later healing/pain benefits.
+- [[kaddah-2024-tranexamic-acid-gelfoam-warfarin]] - topical TXA in warfarin patients; measured pain only, so it neither supports nor contradicts the hemostasis result here.
 - [[higashi-2025-tooth-extraction-protocol-doac-clinical-trial]] - related: trough-timed uninterrupted DOAC extraction without TXA (different design; prose link only).
 - [[sitthikornvanich-2026-tranexamic-acid-gauze-hemostatic-oral-surgery]], [[bergo-2026-topical-tranexamic-acid-powder-dentistry]], [[swissdentj-2026-gelatin-sponge-tranexamic-acid-anticoagulated]] - other topical TXA evidence in the category.
