@@ -73,7 +73,7 @@ tags: [navigation, category-index, cracked-tooth]
 | [[ruan-2026-long-term-survival-endodontically-treated-cracked-teeth-sr-ma|Long-term Survival of Endodontically Treated Cracked Teeth: A Systematic Review and Meta-analysis]] |
 | [[salihu-2024-review-of-approaches-to-the|Review of Approaches to the Management of Vertical Dental Root Fractures and Tooth Preservation]] |
 | [[scardini-2025-diagnosis-approaches-and-clinical-management|Diagnosis Approaches and Clinical Management of Suspected Vertical Root Fractures: A Questionnaire-Based Study]] |
-| [[shimizu-2026-enamel-crack-orofacial-pain-differential-diagnosis|Enamel Cracks and Orofacial Pain: Differential Diagnosis and 3-Year Follow-Up]] |
+| [[shimizu-2026-enamel-crack-orofacial-pain-differential-diagnosis|Structured Differential Diagnosis of Orofacial Pain Associated with an Enamel Crack Using ICOP and ICHD-3: A Case Report]] |
 | [[shokri-2024-is-cone-beam-computed-tomography|Is cone-beam computed tomography more accurate than periapical radiography for detection of vertical root fractures? A systematic review and meta-analysis]] |
 | [[soares-de-toubes-2025-biodentine-intraorifice-barrier-cracked-tooth|Efficacy of Biodentine as an Intraorifice Barrier in a Cracked Tooth with Endo-periodontal Lesions: A Case Report]] |
 | [[son-2024-qlf-validity-diagnosing-cracked-teeth|Investigation of validity and inter examiner agreement of quantitative light induced fluorescent images in diagnosing cracked teeth]] |
