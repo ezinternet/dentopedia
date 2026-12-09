@@ -1,10 +1,10 @@
 ---
-title: "Comparison of marginal bone loss around external hex and Morse taper implants with platform switching and platform matching: a 3-year randomized clinical trial"
-authors: Pinto NR, Jimbo R, et al.
+title: "Three-year marginal bone loss associated with platform-switched versus platform-matched connections and Morse taper versus external hexagon implants: A split-mouth randomized clinical trial"
+authors: Pinto DG, Filgueiras A, de Resende LM, Sotto-Maior BS
 year: 2025
 date: 2025-01-01
-doi: 10.1016/j.jdent.2025.105490
-pmid: "39956239"
+doi: 10.1016/j.prosdent.2025.07.008
+pmid: "40744852"
 source: pinto-2025-external-hex-morse-taper-ps-pm-3year-rct.md
 category: [implants/mbl]
 evidence_level: rct
@@ -26,62 +26,54 @@ abstract-only — full text not retrieved (paywalled); built from PubMed structu
 
 ## Three-line Summary
 
-Four-arm 3-year RCT (split-mouth design; external hexagon [EH] and Morse taper [MT], each with platform switching [PS] and platform matching [PM]) directly comparing connection type × platform configuration interactions on marginal bone loss (MBL).
+Split-mouth randomized clinical trial (14 participants, 64 implants, posterior mandible) crossing connection type (Morse taper [MT] or external hexagon [EH]) with connection design (platform-switched [PS] or platform-matched [PM]), followed for 3 years.
 
-EH+PS outperformed MT+PS (p<0.05) in vertical MBL; MT+PM outperformed MT+PS (p<0.05); EH+PS vs EH+PM was not significant; MT+PS horizontal MBL increased over time (p=0.009).
+Vertical marginal bone loss (vMBL) was significantly higher for EH+PS than for MT+PS and higher for MT+PM than for MT+PS (both p<0.05); horizontal MBL of MT+PS increased significantly over time (p=0.009).
 
-The key finding is a connection-type × platform-configuration interaction: PS benefit is not universal — it depends on connection geometry, and MT implants may actually do *better* with PM than PS at 3 years.
+MT+PS therefore lost less vertical bone than EH+PS and MT+PM; the abstract reports no EH+PS versus EH+PM comparison and no mean MBL values.
 
 ## 세줄요약
 
-4군 3년 무작위 임상시험 (스플릿 마우스; EH+PS, EH+PM, MT+PS, MT+PM) — 연결 방식 × 플랫폼 구성의 MBL 상호작용을 직접 비교.
+분할구강 무작위 임상시험(14명, 임플란트 64개, 하악 구치부) — 연결 형태(모어스 테이퍼 (Morse Taper, MT) / 외측 육각 (External Hexagon, EH))와 플랫폼 설계(플랫폼 스위칭 (PS) / 플랫폼 매칭 (PM))를 교차해 3년 추적.
 
-수직 MBL: EH+PS > MT+PS(p<0.05), MT+PM > MT+PS(p<0.05), EH+PS vs EH+PM는 유의차 없음; MT+PS 수평 MBL은 시간 경과에 따라 증가(p=0.009).
+수직 변연골 소실 (vertical Marginal Bone Loss, vMBL)은 EH+PS가 MT+PS보다, MT+PM이 MT+PS보다 유의하게 **컸다**(p<0.05); MT+PS의 수평 MBL은 시간에 따라 유의하게 증가(p=0.009).
 
-핵심: PS 효과는 보편적이지 않고 연결부 형태에 따라 다르다 — 모어스 테이퍼에서는 PM이 PS보다 오히려 좋을 수 있음(3년 기준).
+즉 MT+PS가 EH+PS·MT+PM보다 수직골 소실이 적었다; 초록에는 EH+PS vs EH+PM 비교와 평균 MBL 수치가 없다.
+
+> **Correction (2026-12-09):** the earlier version of this page reversed the direction of both vertical-MBL comparisons (it read "higher bone loss" as "better") and carried a wrong PMID, DOI, title and author list. This version was rechecked against the PubMed abstract (PMID 40744852).
 
 ## Summary
 
-Pinto et al. (2025) addressed the gap that most PS vs PM RCTs use a single connection type, leaving the connection type × configuration interaction unmeasured. This 4-arm split-mouth RCT is the first to randomize patients to all four combinations simultaneously, isolating the platform configuration effect within each connection type.
+The trial asked whether the bone-loss advantage of platform switching over platform matching holds across implant connection types in the posterior mandible. The authors conclude that MT+PS outperformed EH+PS for vertical MBL, that a platform-matched design did not protect the Morse taper connection against vertical MBL, and that horizontal MBL around MT+PS increased over time.
 
-**Vertical MBL findings:**
-- EH+PS vs MT+PS: EH+PS was significantly better (p<0.05). This is counterintuitive — the traditional view that MT provides superior bone preservation due to cold-weld sealing of the IAJ microgap is not supported here when PS is used with EH.
-- MT+PM vs MT+PS: MT+PM was significantly better (p<0.05). For Morse taper implants, PM performed better than PS — the opposite of the expected PS benefit.
-- EH+PS vs EH+PM: Not significant. For external hexagon implants, PS and PM produced comparable bone levels at 3 years.
-
-**Horizontal MBL:**
-- MT+PS horizontal MBL increased significantly over time (p=0.009). This progressive change with MT+PS is a potential flag for long-term stability that warrants monitoring.
-
-**Mechanistic interpretation (from abstract):** The authors suggest that the MT cold-weld effect and conical seal may interact unfavorably with platform switching geometry — the inward microgap shift may create a different stress distribution or bacterial niche pattern when combined with the internal conical surface. EH, by contrast, may benefit more from the PS-driven inward shift because the EH microgap is otherwise directly at the crestal bone.
-
-**Limitation:** Abstract-only; sample sizes, exact MBL values, and confidence intervals are not available without full text. Split-mouth design controls for patient-level confounders but requires that the four conditions are anatomically matched within each patient.
+**Limitation:** abstract-only; mean MBL values, confidence intervals and several pairwise comparisons are not available. The sample is small (14 participants).
 
 ## Key Contributions
 
-- First 4-arm RCT directly testing connection × configuration interaction.
-- Demonstrates that PS benefit is not connection-agnostic: MT implants show reversed pattern (PM > PS at 3 years).
-- MT+PS progressive horizontal MBL increase signals potential long-term risk.
-- EH+PS and EH+PM equivalent at 3 years — consistent with Vigolo 2009 (PS better at 1yr but stable thereafter) and Canullo 2012 (EH control 1.6mm vs PS 0.5mm; different magnitude but same direction).
+- Crosses connection type with platform design within the same patients.
+- In Morse taper implants, platform switching lost less vertical bone than platform matching.
+- With platform switching on both, external hexagon lost more vertical bone than Morse taper.
+- Horizontal MBL of MT+PS rose over 3 years; magnitude not reported.
 
 ## Methodology
 
-- Design: 4-arm split-mouth RCT.
-- Groups: EH+PS, EH+PM, MT+PS, MT+PM.
-- Primary outcome: vertical and horizontal marginal bone loss at 3 years.
-- Exact sample sizes, implant dimensions, and randomization method: not available from abstract.
+- Design: split-mouth randomized clinical trial; each side of the mouth received one connection design (PS or PM) and each hemiarch one MT and one EH implant.
+- n = 14 participants, 64 implants (premolar and molar regions of the mandible).
+- Standardized digital periapical radiographs at prosthesis installation, 3 months and 3 years.
+- Three-way repeated-measures ANOVA with Tukey HSD (vertical); Mann-Whitney and Friedman tests (horizontal).
 
 ## Results
 
-| Comparison | Direction | Significance |
+| Comparison | Finding | Significance |
 |---|---|---|
-| EH+PS vs MT+PS (vMBL) | EH+PS better | p<0.05 |
-| MT+PM vs MT+PS (vMBL) | MT+PM better | p<0.05 |
-| EH+PS vs EH+PM (vMBL) | NS | p>0.05 |
-| MT+PS horizontal MBL over time | Increases | p=0.009 |
+| EH+PS vs MT+PS (vMBL) | EH+PS lost more bone | p<0.05 |
+| MT+PM vs MT+PS (vMBL) | MT+PM lost more bone | p<0.05 |
+| EH+PS vs EH+PM (vMBL) | Not reported in abstract | — |
+| MT+PS horizontal MBL over time | Increased | p=0.009 |
 
 ## Related Papers
 
-- [[implants/mbl/vigolo-2009-platform-switched-wide-diameter-external-hex-5year]] — 5yr EH PM 0.9mm vs PS 0.6mm; stable after year 1
+- [[implants/mbl/vigolo-2009-platform-switched-wide-diameter-external-hex-5year]] — 5yr EH PM 0.9mm vs PS 0.6mm at 1yr; stable after year 1
 - [[implants/mbl/canullo-2012-inward-inclined-platform-switching-18month]] — 18mo RCT EH control 1.6±0.3mm vs PS 0.5±0.1mm
 - [[implants/mbl/enkling-2013-platform-switching-bone-level-3year-rct]] — 3yr multicenter RCT PS benefit maintained (internal connection)
 - [[implants/mbl/kim-2022-abutment-connection-mbl-survival]] — EH 1.23mm vs internal conical 0.72mm at 1yr; converges at 5yr
