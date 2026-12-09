@@ -1,6 +1,6 @@
 ---
 title: "Effect of bone quality and quantity on the primary stability of dental implants in a simulated bicortical placement"
-authors: "Rues S, Schwindling FS, Schmitter M, Rammelsberg P, Zenthöfer A"
+authors: "Rues S, Schmitter M, Kappel S, Sonntag R, Kretzer JP, Nadorf J"
 year: 2020
 doi: 10.1007/s00784-020-03432-z
 pmid: "32651646"
