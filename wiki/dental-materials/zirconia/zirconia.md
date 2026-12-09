@@ -15,20 +15,20 @@ tags: [navigation, category-index, zirconia]
 > [!summary] 한국어 핵심요약
 > - **분야**: 치과재료·지르코니아
 > - **범위**: Dental zirconia (Y-TZP/3Y/4Y/5Y, monolithic) — material types/processing, strength/defects, antagonist enamel wear, LTD/aging, survival/clinical, bonding & saliva-contamination cleaning (Ivoclean/primers/MDP), grinding/polishing/glazing
-> - **수록 논문**: 113편
+> - **수록 논문**: 114편
 
 ## Three-line Summary
 
 **Scope**: Dental zirconia (Y-TZP/3Y/4Y/5Y, monolithic) — material types/processing, strength/defects, antagonist enamel wear, LTD/aging, survival/clinical, bonding & saliva-contamination cleaning (Ivoclean/primers/MDP), grinding/polishing/glazing
-**Indexed papers**: 113 papers in `wiki/dental-materials/zirconia/`.
+**Indexed papers**: 114 papers in `wiki/dental-materials/zirconia/`.
 
 ## 세줄요약
 
 **분야**: 치과재료·지르코니아
-**수록 논문**: 113편
+**수록 논문**: 114편
 **하위 카테고리**: 없음
 
-## Papers in this Category (113)
+## Papers in this Category (114)
 
 | Paper |
 |---|
@@ -58,6 +58,7 @@ tags: [navigation, category-index, zirconia]
 | [[elraggal-2022-effect-of-surface-treatments-on|Effect of surface treatments on biaxial flexural strength, fatigue resistance, and fracture toughness of high versus low translucency zirconia]] |
 | [[ergul-2026-optimizing-cad-cam-ceramics-a|Optimizing CAD/CAM ceramics: a comparative study of polishing and glazing effects on surface quality and aesthetic properties following coffee thermocycling]] |
 | [[flinn-2014-hydrothermal-degradation-three-types-zirconia|Effect of hydrothermal degradation on three types of zirconias for dental application]] |
+| [[flores-ferreyra-2025-antagonist-enamel-wear-ceramic-crowns-sr-nma|Dental human enamel wear caused by ceramic antagonists: A systematic review and network meta-analysis]] |
 | [[gaonkar-2020-an-in-vitro-study-to|An in vitro study to compare the surface roughness of glazed and chairside polished dental monolithic zirconia using two polishing systems]] |
 | [[genc-2025-cleaning-protocols-zirconia-bond-strength|Effects of Cleaning Protocols on Resin Bond Strength to Saliva-Contaminated Monolithic Zirconia]] |
 | [[gohil-2026-occlusal-surface-changes-in-single|Occlusal Surface Changes in Single-Unit Versus Three-Unit Implant-Supported Zirconia Restoration: A Retrospective Observational Study]] |
