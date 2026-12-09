@@ -2542,6 +2542,8 @@ tags: []
 - [[overviews/misch-papers-overview]] — **NEW Overview** (Synthesis 2026-10-09, 15편, Misch 1993–2025): 골이식·골질 기반 설계·교합 하중·크라운 높이·생존 정의·신경 관리를 "응력을 어떻게 나눌 것인가" 한 질문으로 묶음 — 정량 근거는 2025 후향 지대주 연구 한 편(짧은 지대주+넓은 출현각 MBL +0.48 mm, OR 4.19), 나머지는 원칙·합의·증례 수준
 - [[overviews/early-bone-loss-loading-foundations-overview]] — **NEW Overview** (Synthesis 2026-10-09, 5편, 1992–2005 Misch 공저 고찰): 힘 전달 어휘·역토크 검사 비판·초기 골소실 여섯 가설·설계 절충·교합 가이드라인을 기초 질문으로 묶음 — 전 5편 서술적·초록만, 공저라 독립 확인 아님; 기준선은 Kumar 2021 1년 pooled MBL 0.56 mm(I² 99.8%)와 구분해서 읽을 것
 - [[overviews/intrasocket-reactive-tissue-preserve-vs-remove-overview]] — **NEW Overview** (Synthesis 2026-11-10, 5편+인접 근거): 발치와 치유 조직 **보존 vs 제거** 단일 축 종합 — 직접 비교 연구 **0편**(제거=관행 ⚪, 보존=대체재 대조 코호트 4편 🟡/🟠). 보존 이득은 조기 연조직 치유(치유지수 6 vs 7, p=0.003)와 중증 대구치의 수직 안정성(+0.34 vs −0.88 mm, p=0.023)·이식재 잔존(92.84 vs 68.04%, p=0.003)에 국한; 수평 폭경·신생골·KMW 이득 없음, GBR은 열개 감소서 우월(57 vs 85%). 보존 코호트는 전부 **손상 소켓** — 청결 소켓 근거 공백 명시
+- [[overviews/calcified-canal-negotiation-stepwise-overview]] — **NEW Overview** (9편, 2026-12-05): 석회화 근관 (Pulp Canal Obliteration, PCO) 단계별 전략 — 적응증 판단 → CBCT 계획 → 현미경·초음파 → 킬레이션 → 근첨 관통 → 가이드 근관치료 → 외과; 프리핸드 vs 가이드 RCT 없음
+- [[overviews/pulp-stones-clinical-overview]] — **NEW Overview** (10편, 2026-12-06): 치수결석 (Pulp Stones, PS) — 개인 46%·치아 20%(확실성 매우 낮음), 대구치 호발; 임상적 의미는 주로 근관 접근 장애물, 전신질환 연관은 매우 낮은 확실성이라 결석만으로 의뢰하지 않음
 
 ## 구강내과 — 구강점막질환 (Oral Medicine: OPMD / OLP / BMS / RAS)
 - [[oral-medicine/trigeminal-neuralgia/khan-2023-trigeminal-neuralgia-therapeutic-approach-sr]] — Khan 2023 · sr · 삼차신경통 약물 사다리, 1차 카르바마제핀·옥스카르바제핀, 2차 라모트리진·바클로펜, 난치성 BoNT-A·MVD (DOI 10.3390/biomedicines11102606)
@@ -5925,7 +5927,7 @@ tags: []
 - [[implants/mbl/moreira-2021-one-abutment-one-time-effect]] — Moreira 2021 · rct(이중맹검 2기관, 후방부 PS 53개, 1년): DA 0.14±0.18 mm vs PA 0.23±0.29 mm(6개월), 0.14±0.21 vs 0.21±0.27 mm(12개월) 모두 비유의, 총 골소실 p=0.330, 생존 100% — OAOT의 '동등성'을 보여준 null RCT [Abayov 포함]
 - [[implants/mbl/wang-2017-one-time-versus-repeated-abutment]] — Wang 2017 · sr+ma(8편: RCT 7 + CCT 1, 197 vs 214개): 1회 연결이 골변화·연조직 변화에서 우위(6개월 SMD 0.41/3.23, 12개월 1.51/14.81, 3년 2.47/2.47) PD·합병증 비유의 — 무작위효과 SMD 과대, 방향성만 신뢰; 2026 SR+MA가 MD −0.23 mm로 수정
 - [[implants/mbl/vigolo-2009-platform-switched-wide-diameter-external-hex-5year]] — Vigolo 2009 · prospective (EH 5mm 광경 임플란트 182개·144명, 비무작위 악궁사분면 할당): 1년 PM 0.9±0.3mm vs PS 0.6±0.2mm(유의); 2–5년 추가 골소실 없음; 생존 100% — EH 외측 육각 PM 5년 MBL의 위키 내 유일한 원저 수치 [abstract-only]
-- [[implants/mbl/pinto-2025-external-hex-morse-taper-ps-pm-3year-rct]] — Pinto 2025 · rct (4군 스플릿마우스 3년): EH+PS > MT+PS(vMBL, p<0.05), MT+PM > MT+PS(p<0.05), EH+PS ≈ EH+PM(NS); MT+PS 수평MBL 시간경과 증가(p=0.009) — 연결방식×플랫폼 구성 상호작용 첫 직접 비교 RCT; MT에서 PS가 PM보다 불리 [abstract-only]
+- [[implants/mbl/pinto-2025-external-hex-morse-taper-ps-pm-3year-rct]] — Pinto 2025 · rct (4군 스플릿마우스 3년, 14명·64개): 수직 MBL은 EH+PS > MT+PS, MT+PM > MT+PS(p<0.05) — MT+PS가 골소실 적음; MT+PS 수평 MBL 시간경과 증가(p=0.009); EH+PS vs EH+PM 초록 보고 없음 [abstract-only]
 - [[implants/mbl/canullo-2012-inward-inclined-platform-switching-18month]] — Canullo 2012 · rct (EH 18개월): PM 1.6±0.3mm + 연조직 소실 2.4mm vs 내향경사 PS 0.5±0.1mm + 0.6mm — 위키 내 EH PM vs PS 최대 차이(골 3×, 연조직 4×); 연조직 동시 측정으로 3층 기전 직접 지지 [abstract-only]
 
 ## Batch ingest (added 2026-11-26) — 치경부(NCCL) 레진 수복물 탈락 PubMed 서베일런스 (7편: 전문 2 + 초록 5)
