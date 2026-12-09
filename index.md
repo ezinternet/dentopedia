@@ -1512,6 +1512,7 @@ tags: []
 - [[veneers/el-sheikh-2024-laser-debonding-ultrathin-occlusal-veneers]] — Er;Cr:YSGG 레이저 탈접(Laser Debonding) in vitro: 탈접 시간 재료 간 동등(~87초, p=0.995), GC Initial LiSi 60% 파절·균열 vs. Emax·지르코니아 손상 0%
 
 ## 치과재료 (Dental Materials)
+- [[dental-materials/zirconia/bakitian-2026-multilayer-zirconia-mechanical-properties-factors-sr]] — 다층 지르코니아 기계적 물성 영향요인 (제조사·기공·임상·노화) 실험실 연구 SR (sr, 2026, 58편, 메타분석 없음): 이트리아↑ → 투명도↑·강도·인성↓; 조성 그라디언트가 셰이드 그라디언트보다 대체로 우세하나 확정적 우월성 없음; QUIN 비뚤림 위험 중간 43·낮음 11·높음 4; 연마·글레이즈 연구 5편은 결과 상충, 대합치 마모 연구 없음; 단독 저자·프로토콜 미등록
 - [[dental-materials/zirconia/flores-ferreyra-2025-antagonist-enamel-wear-ceramic-crowns-sr-nma]] — 세라믹 대합 크라운에 의한 법랑질 마모 SR+네트워크 메타분석 (sr+ma, 2025, RCT 10편·NMA 5편, 초록만): 금속-도재가 가장 많이 마모; 글레이즈·연마 지르코니아도 자연치보다 마모 큼; 비뚤림 위험 중간~높음, 근거 확실성 중간; 초록에 효과크기 수치 없음
 - [[dental-materials/zirconia/woraganjanaboon-2025-5y-tzp-vs-lds-antagonist-enamel-wear-rct]] — 연마한 5Y-TZP (Lava Esthetic)·리튬 디실리케이트 (IPS e.max CAD) 대구치 크라운의 2년 대합 법랑질 마모 RCT (rct, 2025, n=24, 초록만): 반대측 자연치-자연치 대조와 차이 없음 — 부피 손실 0.042 vs 0.046 mm³ (지르코니아), 0.048 vs 0.050 mm³ (LDS), P>.05; 거칠기와 마모 상관 없음; 최대 수직 손실 값은 초록에 없음
 - [[dental-materials/zirconia/khan-2026-3y-vs-5y-zirconia-antagonist-enamel-wear-pilot-rct]] — 파일럿 분할구강 RCT: 연마한 3Y (Lava Plus) vs 5Y (Lava Esthetic) 지르코니아 크라운 대합 법랑질 마모 (rct, 2026, n=11, 1년, 초록만): 두 군 모두 자연치-자연치보다 마모 큼 (P<.001), 3Y vs 5Y 차이 없음 (P=.582); 양군 동일 EVE Diacera 연마; 초록의 신뢰구간이 0을 포함해 P값과 모순
