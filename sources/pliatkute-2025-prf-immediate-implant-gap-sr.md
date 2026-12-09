@@ -1,14 +1,14 @@
 ---
 title: "Platelet-rich fibrin for peri-implant gap filling in immediate implant placement: A systematic review"
-authors: Pliatkute A et al.
+authors: "Pliatkute I, Pliavga V, Jakonyte A, Juodzbalys G"
 year: 2025
-doi: null
+doi: 10.23736/S2724-6329.25.05171-X
 category: [immediate-implant/gap-grafting]
 pdf_path: null
 pdf_filename: null
 source_collection: pubmed-text
 full_text: false
-pmid: pending
+pmid: "41378897"
 source_url: null
 text_path: /Users/oracleneo/llm-wiki/papers/pliatkute-2025-prf-immediate-implant-gap-sr.txt
 text_filename: pliatkute-2025-prf-immediate-implant-gap-sr.txt
@@ -39,8 +39,8 @@ Clinical implication: treat as hypothesis-generating pending full-text retrieval
 - Title: Platelet-rich fibrin for peri-implant gap filling in immediate implant placement: A systematic review
 - Source: PubMed abstract (text in papers/pliatkute-2025-prf-immediate-implant-gap-sr.txt)
 - Year: 2025 (as indexed)
-- DOI: null
-- PMID: pending
+- DOI: 10.23736/S2724-6329.25.05171-X
+- PMID: 41378897 (epub 2025; journal issue 2026)
 - Study type (abstract): systematic review (exact design not fully specified from abstract)
 - full_text: false (abstract-only)
 
@@ -61,7 +61,6 @@ Clinical implication: treat as hypothesis-generating pending full-text retrieval
 ## 5. Limitations and Future Work
 
 - abstract-only — full text not retrieved
-- PMID pending extraction
 - Methods, outcomes (horizontal/vertical gap filling, buccal bone, soft tissue, ISQ/survival), risk of bias, and effect estimates unknown from available text
 - Requires full-text retrieval to update this page with concrete findings
 
