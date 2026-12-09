@@ -13,20 +13,22 @@ source_collection: pubmed-abstract
 Benex 수직발치 시스템의 협측골 보존 효과를 정량화한 RCT — 기존 [[oral-surgery/pujarern-2026-minimally-invasive-extraction-socket]] 서술 리뷰에 임상 수치 근거 보강.
 
 ## One-line Summary
-Crossover RCT (n=56): Benex vertical extractor preserved buccal cortical plate in 95% of cases vs 71.8% for conventional forceps (p<0.05), with similar extraction success rates and better early wound healing.
+Parallel two-group RCT (n=56): Benex vertical extractor preserved buccal cortical plate in 95% of cases vs 71.8% for conventional forceps (p<0.05), with similar extraction success rates and better early wound healing.
 
 ## 한줄요약
-교차 RCT (n=56): Benex 수직발치기 협측 피질골 보존율 95% vs 전통 발치겸자 71.8% (p<0.05), 발치 성공률은 동등, 초기 치유는 Benex 우위.
+2군 병행 RCT (n=56): Benex 수직발치기 협측 피질골 보존율 95% vs 전통 발치겸자 71.8% (p<0.05), 발치 성공률은 동등, 초기 치유는 Benex 우위.
 
 ## Three-line Summary
-Crossover RCT (n=56, single-tooth closed extractions, Medical University Plovdiv 2022–23) comparing Benex vertical extraction system vs conventional forceps.
+Parallel two-group RCT (n=56, single-tooth closed extractions, Medical University Plovdiv 2022–23) comparing Benex vertical extraction system vs conventional forceps.
 Benex preserved intact buccal cortical plate in 95% vs 71.8% with forceps (p<0.05); extraction success scores equivalent (4.61 vs 4.55); Landry wound healing index at day 10 significantly favored Benex (100% vs 78.6% Very Good/Excellent).
 Benex reduces buccal plate trauma and improves early healing, but failure risk is higher for endodontically treated and multi-rooted teeth; follow-up limited to 10 days only.
 
 ## 세줄요약
-교차 RCT (n=56, 단일치 폐쇄 발치, 플로브디프 의과대학 2022–23): 벤엑스 수직발치기 vs 전통 발치겸자 비교.
+2군 병행 RCT (n=56, 단일치 폐쇄 발치, 플로브디프 의과대학 2022–23): 벤엑스 수직발치기 vs 전통 발치겸자 비교.
 벤엑스 협측 피질골 온전 보존율 95% vs 발치겸자 71.8% (p<0.05); 발치 성공 점수 동등(4.61 vs 4.55); Landry 창상치유지수 10일째 벤엑스 유의 우위(100% vs 78.6% 양호/우수).
 협측 피질골 외상과 초기 치유는 벤엑스 우위; 근관치료치·다근치는 실패 위험 높음; 추적 기간 10일 한계.
+
+> [!note] Design label: the paper calls itself a crossover RCT, but it describes two separate groups of 28 patients (one technique each, block allocation), i.e. a parallel-group comparison.
 
 ## 1. Document Information
 - Journal: Dentistry Journal (Basel), vol 12, issue 8, 2024
@@ -42,7 +44,7 @@ Benex reduces buccal plate trauma and improves early healing, but failure risk i
 - Identifies endodontically treated teeth and multi-rooted teeth as Benex failure risk factors
 
 ## 3. Methodology and Architecture
-- Design: Crossover randomized controlled trial
+- Design: Parallel two-group RCT (labelled "crossover" by the authors)
 - Setting: Department of Oral Surgery, Medical University — Plovdiv; 12-month recruitment (Jan 2022–Jan 2023)
 - Population: 56 adult patients (mean age 37.2 ± 8.1 yr); any tooth indicated for closed extraction
 - Intervention (Group II, n=28): Benex extractor — vertical pull via screw-post drilled into root canal, support disk on adjacent teeth, gradual clockwise screw traction
