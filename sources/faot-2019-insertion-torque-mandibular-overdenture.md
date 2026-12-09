@@ -19,7 +19,7 @@ source_collection: pubmed-abstract
 
 Prospective 1-year clinical trial of 62 narrow implants (ø2.9mm) in 31 atrophic edentulous mandibles, grouped by insertion torque into four ranges: <10, 10–30, 30–45, and ≥45 Ncm.
 
-G4 (IT ≥45 Ncm) achieved the highest survival rate (95%) and maintained the most stable ISQ; G3 (IT 30–45 Ncm) had the worst survival (64.3%), producing a paradox contradicting linear torque-stability assumptions.
+G4 (IT ≥45 Ncm) achieved the highest survival rate (95%); G2 and G4 had the higher ISQ values; G3 (IT 30–45 Ncm) had the worst survival (64.3%), producing a paradox contradicting linear torque-stability assumptions.
 
 IT did not significantly influence marginal bone loss at 12 months; instead, bone remodeling and cytokine behavior were primarily driven by loading and patient factors, not torque magnitude alone.
 
@@ -27,7 +27,7 @@ IT did not significantly influence marginal bone loss at 12 months; instead, bon
 
 전향적 1년 임상시험(세경 임플란트 62개, 위축 무치악 하악 31명): 삽입토크(삽입 토크, IT)를 <10, 10–30, 30–45, ≥45 Ncm 4구간으로 분류.
 
-G4(IT ≥45 Ncm) 생존율 95%로 최고, ISQ도 가장 안정적; G3(30–45 Ncm) 생존율 64.3%로 최저 — 선형 토크-안정성 가정에 반하는 역설.
+G4(IT ≥45 Ncm) 생존율 95%로 최고, ISQ는 G2·G4가 높음; G3(30–45 Ncm) 생존율 64.3%로 최저 — 선형 토크-안정성 가정에 반하는 역설.
 
 IT는 12개월 변연골 소실에 유의한 영향 없음; 골개조·사이토카인 반응은 토크 크기보다 하중·환자 요인이 주도.
 
