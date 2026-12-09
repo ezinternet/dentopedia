@@ -2,7 +2,7 @@
 ---
 title: "심미부 임플란트 깊이 가이드 — 3차원 위치에서 출현윤곽 전달까지"
 type: interactive
-date: 2026-12-08
+date: 2026-12-09
 status: done
 category: implant-placement
 agenda: agenda/2026-12-08_esthetic-zone-implant-depth-guide-interactive.md
@@ -12,7 +12,8 @@ source_wiki:
   - wiki/implants/park-2024-horizontal-vertical-positioning-single-implants-healed-sites.md
   - wiki/immediate-implant/esthetic-soft-tissue/evans-2008-esthetic-outcomes-immediate-implant.md
   - wiki/immediate-implant/esthetic-soft-tissue/staas-2026-fiipp-palatal-position-cbct-3year.md
-  - wiki/implants/mbl/terzioglu-2024-effect-supracrestal-tissue-height-marginal.md
+  - wiki/implants/mbl/terzioglu-2024-supracrestal-height-marginal-bone-level-crestal-subcrestal.md
+  - wiki/implants/mbl/sun-2023-clinical-radiographic-results-crestal-subcrestal.md
   - wiki/implants/mbl/linkevicius-2020-submerged-healing-abutment-subcrestal-soft-tissue.md
   - wiki/implants/mbl/puisys-2015-influence-mucosal-tissue-thickening-crestal-bone.md
   - wiki/implants/mbl/alkimavicius-2026-immediate-implant-depth-4mm-vs-6mm-rct.md
@@ -136,7 +137,7 @@ svg text{font-family:inherit}
 </style>
 <script>
 /* llm-wiki cache-refresh */
-const PAGE_VERSION = '20261208-v1';
+const PAGE_VERSION = '20261209-v1';
 const _VK = 'esthetic_depth_guide_ver';
 const _HK = 'esthetic_depth_guide_hidden';
 try {
@@ -164,7 +165,7 @@ document.addEventListener('visibilitychange', () => {
 <div class="wrap">
 
 <header class="hero">
-  <div class="kicker">Chairside Guide · 심미부 골수준 임플란트 · 근거 22편 종합</div>
+  <div class="kicker">Chairside Guide · 심미부 골수준 임플란트 · 근거 23편 종합</div>
   <h1>깊이는 수술 당일 한 번 정하지만,<br>그 대가는 세 단계에서 따로 치른다</h1>
   <p class="lede">심미부 골수준 임플란트 (Bone-Level implant, BL)의 <b>치관-치근 방향 깊이 (coronoapical depth)</b>는
   ① 생물학 — 연조직 높이·두께와 변연골, ② 보철 — 출현각과 오목 윤곽을 만들 공간, ③ 전달 — 다듬은 출현윤곽을 최종 인상으로 옮기는 단계에서
@@ -172,14 +173,14 @@ document.addEventListener('visibilitychange', () => {
   <div class="chain" id="chain">
     <div class="node n-plan" data-go="ladder" data-step="0"><div class="t">0 · 계획</div><div class="d">순설 위치 → 정점선 기준 깊이 → 구개측 이동량만큼 보상</div></div>
     <div class="arrow">→</div>
-    <div class="node n-bio" data-go="bio"><div class="t">① 생물학</div><div class="d">연조직 수직높이 (STH) ≥3 mm · 점막 두께 · 변연골</div></div>
+    <div class="node n-bio" data-go="bio"><div class="t">① 생물학</div><div class="d">연조직 수직높이 (STH) — 시험 근거 ≤2 mm 위험 · 설계 목표 ≥3 mm · 점막 두께 · 변연골</div></div>
     <div class="arrow">→</div>
     <div class="node n-pros" data-go="pros"><div class="t">② 보철</div><div class="d">오목 윤곽·좁은 출현각 (EA)을 만들 수직 공간</div></div>
     <div class="arrow">→</div>
     <div class="node n-xfer" data-go="xfer"><div class="t">③ 전달</div><div class="d">임시보철 제거 즉시 무너지는 윤곽 → 간접 캡처</div></div>
   </div>
   <div class="meta">근거 등급: 🟢 RCT·일관된 대조 자료 · 🟡 관찰·전향 연구 또는 메타분석 없는 SR · 🟠 소규모 단일군·대리지표 · ⚪ 개념·술식·증례.
-  모든 수치는 위키 오버뷰 <a href="https://ezinternet.github.io/dentopedia/overviews/esthetic-zone-implant-depth-position-to-emergence-transfer-overview" target="_blank" rel="noopener">esthetic-zone-implant-depth…overview</a>에서 가져왔다 (2026-12-08 기준).</div>
+  모든 수치는 위키 오버뷰 <a href="https://ezinternet.github.io/dentopedia/overviews/esthetic-zone-implant-depth-position-to-emergence-transfer-overview" target="_blank" rel="noopener">esthetic-zone-implant-depth…overview</a>에서 가져왔다 (2026-12-09 기준; 같은 날 STH 임계값·Sun 2023 정정 반영).</div>
 </header>
 
 <nav class="toc">
@@ -200,7 +201,7 @@ document.addEventListener('visibilitychange', () => {
   <div class="takeaway">
     <div class="tk" style="background:var(--plan-soft)"><div class="n">1</div><div class="t">순설 위치 먼저</div><div class="d">구개측, 즉시식립이면 협측골에서 ≥2 mm</div></div>
     <div class="tk" style="background:var(--plan-soft)"><div class="n">2</div><div class="t">정점선 기준 3–4 mm</div><div class="d">구개측 0.5 mm당 깊이 ~0.9 mm 보상</div></div>
-    <div class="tk" style="background:var(--bio-soft)"><div class="n">3</div><div class="t">STH &lt;3 mm면</div><div class="d">골하 식립 또는 연조직 증대 (두께도 확인)</div></div>
+    <div class="tk" style="background:var(--bio-soft)"><div class="n">3</div><div class="t">STH ≤2 mm면</div><div class="d">골하 식립 또는 연조직 증대 (3 mm는 설계 목표 · 두께도 확인)</div></div>
     <div class="tk" style="background:var(--pros-soft)"><div class="n">4</div><div class="t">깊이는 오목 윤곽에 쓴다</div><div class="d">지대주 높이·오목 하부 윤곽 확보</div></div>
     <div class="tk" style="background:var(--xfer-soft)"><div class="n">5</div><div class="t">간접 캡처</div><div class="d">임시보철 빼고 바로 스캔하지 않는다</div></div>
   </div>
@@ -256,14 +257,14 @@ document.addEventListener('visibilitychange', () => {
       <h3>높이 축과 두께 축</h3>
       <svg id="htSvg" viewBox="0 0 420 260" width="100%"></svg>
       <ul class="out" style="padding-left:18px;font-size:14px">
-        <li><b>높이 (STH)</b>: STH ≤3 mm인데 골정 식립 → MBL 최대. 골하 식립이나 두꺼운 STH가 보상한다 (Terzioglu 2024 🟢).</li>
+        <li><b>높이 (STH)</b>: STH ≤2 mm인데 골정 식립 → 6개월 근심 변연골 변화가 가장 컸다. STH &gt;2 mm에서는 깊이에 따른 차이가 없었다 (Terzioglu 2024 🟡 — 후방부 80개, 초록만, 수치 미확보). Kim 2025의 STH ≥3 mm는 설계 목표이고, 이를 직접 검증한 시험은 없다.</li>
         <li><b>두께 (MT3)</b>: 변연에서 3 mm 아래 점막 두께 (MT3) ≥2.23 mm인 37개는 5년간 연조직 변연이 모두 안정했다. 1 mm 두꺼울 때마다 근단 이동이 0.51 mm 적었다 (Tavelli 2026 🟡).</li>
       </ul>
       <div class="warnbox">⚠ MT3 역치는 <b>가설 생성 수준</b>이다. AUC 0.998을 같은 자료에서 도출하고 평가했으며, CI도 외부 검증도 없다. 높이(STH)와 두께(MT3)는 서로 환산되지 않는다.</div>
     </div>
   </div>
   <div class="note">깊이 자체를 무작위 배정한 첫 RCT는 <b>후방부</b>다. 협측 치은연 하방 6 mm vs 4 mm: MBL 0.12 vs 0.54 mm (p&lt;0.001), 탐침 깊이 (Probing Depth, PD) 3.49 vs 3.46 mm (p=0.89), 탐침 시 출혈 (Bleeding on Probing, BOP)·치태지수 차이 없음 (Alkimavicius 2026).
-  다만 대구치·소구치이고, 식립체 1종, 1년 추적, 초록만 확보했으며, 기저 점막 두께는 보고되지 않았다. <b>심미부 깊이의 상한 문제를 해결한 연구가 아니다.</b></div>
+  다만 대구치·소구치이고, 식립체 1종, 1년 추적, 초록만 확보했으며, 기저 점막 두께는 보고되지 않았다. <b>심미부 깊이의 상한 문제를 해결한 연구가 아니다.</b><br>반대 방향 신호도 있다: 후방부 분할구강 RCT에서 골정 대비 1 mm 골하 식립은 1년 MBL이 0.04 vs 0.17 mm로 조금 적었지만 PD는 2.31 vs 1.92 mm로 더 깊었다 (p=0.002; Sun 2023 🟢 간접, 초록만, 18명 분석).</div>
 </section>
 
 <!-- PROS -->
@@ -325,7 +326,7 @@ document.addEventListener('visibilitychange', () => {
     <div>
       <div><b>식립 시기</b><br><div class="seg" data-k="timing"><button data-v="imm">즉시식립</button><button data-v="del" class="on">지연·치유부위</button></div></div>
       <div><b>순설 위치 계획</b><br><div class="seg" data-k="pos"><button data-v="pal" class="on">구개측 (협측 여유 ≥2 mm)</button><button data-v="buc">협측 치우침</button></div></div>
-      <div><b>연조직 수직높이 (STH)</b><br><div class="seg" data-k="sth"><button data-v="thin">&lt;3 mm</button><button data-v="ok" class="on">≥3 mm</button><button data-v="unk">모름</button></div></div>
+      <div><b>연조직 수직높이 (STH)</b><br><div class="seg" data-k="sth"><button data-v="thin">≤2 mm</button><button data-v="mid">2–3 mm</button><button data-v="ok" class="on">≥3 mm</button><button data-v="unk">모름</button></div></div>
       <div><b>순측 점막 두께 (초음파·탐침 투과 등)</b><br><div class="seg" data-k="mt"><button data-v="thin">얇음 (~2 mm 미만)</button><button data-v="thick">두꺼움</button><button data-v="unk" class="on">모름</button></div></div>
       <div><b>구개측으로 더 옮겨야 하나</b><br><div class="seg" data-k="shift"><button data-v="no" class="on">아니오</button><button data-v="yes">예 (≈0.5–1 mm)</button></div></div>
     </div>
@@ -340,7 +341,8 @@ document.addEventListener('visibilitychange', () => {
     <div>
       <h3>아직 모르는 것</h3>
       <ul style="padding-left:18px;font-size:14px">
-        <li><b>심미부에서 안전한 깊이의 상한</b>: 위생·탐침 깊이가 어디서 무너지는지 자료가 없다. 후방부 6 mm까지 1년 PD 차이가 없다는 것이 유일한 부분 신호다.</li>
+        <li><b>심미부에서 안전한 깊이의 상한</b>: 위생·탐침 깊이가 어디서 무너지는지 자료가 없다. 후방부 자료는 엇갈린다 — 치은연 하방 6 mm vs 4 mm는 1년 PD 차이가 없었고 (Alkimavicius 2026), 골정 대비 1 mm 골하는 PD가 약 0.4 mm 깊었다 (Sun 2023).</li>
+        <li><b>STH 2–3 mm 구간</b>: 시험 근거(≤2 mm)와 Kim의 설계 목표(≥3 mm) 사이로, 골하 식립이 필요한지 직접 답한 연구가 없다.</li>
         <li>Kim 도표 같은 깊이 보상 규칙을 퇴축·골·심미 결과와 연결한 연구가 없다.</li>
         <li>심미부 깊이 RCT가 없다. 6 mm보다 깊거나, 1년보다 길거나, 기저 점막 높이·두께로 층화한 RCT도 없다.</li>
         <li>MT3 역치는 외부 검증이 없고, 그 두께까지 증대하면 변연이 안정된다는 중재 근거도 없다.</li>
@@ -355,6 +357,7 @@ document.addEventListener('visibilitychange', () => {
         <li><b>30°는 고정값이 아니다</b>: 측정 깊이·기준점(식립체 상단 vs 골정)·식립 깊이·지대주 높이에 따라 달라진다.</li>
         <li><b>순설 위치가 가장 견고한 신호다</b>: 협측 견부 위치는 중안면 퇴축이 구개측의 약 3배였다 (1.8 vs 0.6 mm, p&lt;0.001; Evans 2008 🟡). 협측골에서 ≥2 mm 구개측으로 심으면 3년간 협측골이 유지됐다 (Staas 2026 🟡).</li>
         <li>깊이는 높이를 <b>부분적으로만</b> 대신한다. 얇은 점막에서 깊이를 조정해도 흡수는 가장 컸다 (Spinato 2022 🟡, 간접 근거).</li>
+        <li><b>STH 숫자는 두 개다</b>: 시험(Terzioglu 2024, Linkevicius 2020)은 2 mm로 나눴고, 3 mm는 Kim 2025의 설계 목표다. "3 mm 미만이면 골하 식립"을 시험 근거로 인용하지 않는다. (2026-12-09 정정: 이전 판의 "Terzioglu 2024 RCT 60개·STH ≤3 mm"는 같은 시험의 잘못된 중복 페이지였다.)</li>
       </ul>
     </div>
   </div>
@@ -362,7 +365,7 @@ document.addEventListener('visibilitychange', () => {
   <table id="evTable"></table>
 </section>
 
-<footer>llm-wiki · 치과학 지식베이스 · Rule #1: 위키에 인제스트된 논문만 근거로 함 · 2026-12-08</footer>
+<footer>llm-wiki · 치과학 지식베이스 · Rule #1: 위키에 인제스트된 논문만 근거로 함 · 2026-12-09</footer>
 </div>
 
 <script>
@@ -389,7 +392,7 @@ const STEPS=[
   pts:['STH ≥3 mm와 EA ≤30°를 동시에 지키려면 구개측 0.5 mm마다 근단측 깊이 ≈0.87 mm를 더한다 (0.5 × tan 60°; Kim 2025).','증례 1례에서는 0.5 mm 구개측 이동 → 깊이 ~4 mm였다.','계획 휴리스틱이며 검증된 절단값이 아니다 → 아래 시뮬레이터에서 직접 움직여 보기.'],
   fig:'comp'},
  {c:C.bio,t:'연조직 높이·두께 확인',w:'🟢/🟡',
-  pts:['STH <3 mm → 골하 식립 (Terzioglu 2024 🟢; Linkevicius 2020 🟢 0.18 vs 0.51 mm) 또는 연조직 증대 (Puisys 2015 🟡 1.22 → 0.24 mm).','깊이는 높이를 부분적으로만 대신한다 (Spinato 2022).','순측 점막이 얇으면(MT3 대략 2 mm 미만) 깊이와 상관없이 변연 이동 위험이 있다 → 증대를 고려한다 (Tavelli 2026, 역치 미검증).'],
+  pts:['STH ≤2 mm → 골하 식립 (Terzioglu 2024 🟡 후방부·초록만; Linkevicius 2020 🟢 0.18 vs 0.51 mm) 또는 연조직 증대 (Puisys 2015 🟡 1.22 → 0.24 mm). 2–3 mm는 근거 공백, 3 mm는 Kim의 설계 목표.','깊이는 높이를 부분적으로만 대신하고, 골하 식립 후 PD가 다소 깊어질 수 있다 (Spinato 2022; Sun 2023 후방부 PD 2.31 vs 1.92 mm).','순측 점막이 얇으면(MT3 대략 2 mm 미만) 깊이와 상관없이 변연 이동 위험이 있다 → 증대를 고려한다 (Tavelli 2026, 역치 미검증).'],
   fig:'sth'},
  {c:C.pros,t:'깊이를 오목 윤곽에 쓰기',w:'🟢→🟡',
   pts:['수직 공간은 오목한 하부 윤곽과 충분한 지대주 높이에 먼저 쓴다.','볼록 윤곽 퇴축 64.3% vs 오목 14.3% (1년 OR 12.69). 같은 시험 3년 OR 7.3 (p=0.048), 5년 OR 7.1 (P=0.070)으로 약해졌다.','각도는 미세조정이다. 30°는 조건부 역치다.'],
@@ -460,7 +463,7 @@ function drawStepFig(svg,kind){
     el('text',{x:330,y:40,'font-size':12.5,fill:C.text},svg,'두 경로 모두 EA = 30°');
     el('text',{x:330,y:58,'font-size':12,fill:C.muted},svg,'깊이 ↑ = tan60° × 이동량');
   } else if(kind==='sth'){
-    [['얇은 STH (<3 mm) + 골정',0,C.warn,'MBL ↑'],['골하 식립 또는 증대',1,C.ok,'MBL ↓']].forEach(([lab,k,col,res])=>{
+    [['얇은 STH (≤2 mm) + 골정',0,C.warn,'MBL ↑'],['골하 식립 또는 증대',1,C.ok,'MBL ↓']].forEach(([lab,k,col,res])=>{
       const ox=k*260, crest=110;
       el('rect',{x:ox+20,y:crest,width:220,height:80,fill:C.bone,stroke:C.boneE},svg);
       const th=k?70:40;
@@ -468,7 +471,7 @@ function drawStepFig(svg,kind){
       const top=k?crest+16:crest;
       el('rect',{x:ox+110,y:top,width:36,height:190-top,fill:C.metal,rx:3},svg);
       el('line',{x1:ox+175,y1:crest-th,x2:ox+175,y2:crest,stroke:C.text,'stroke-width':1.5},svg);
-      el('text',{x:ox+182,y:crest-th/2+4,'font-size':11.5,fill:C.text},svg,k?'≥3 mm':'<3 mm');
+      el('text',{x:ox+182,y:crest-th/2+4,'font-size':11.5,fill:C.text},svg,k?'>2 mm':'≤2 mm');
       el('text',{x:ox+130,y:22,'text-anchor':'middle','font-size':13,'font-weight':700,fill:col},svg,lab);
       el('text',{x:ox+130,y:196,'text-anchor':'middle','font-size':12,fill:col},svg,res);
     });
@@ -600,7 +603,7 @@ hbars(document.getElementById('capChart'),[{l:'직접 스캔',v:1.87,c:C.warn},{
   el('line',{x1:330,y1:40,x2:330,y2:150,stroke:C.bio,'stroke-width':2},svg);
   el('line',{x1:322,y1:40,x2:338,y2:40,stroke:C.bio,'stroke-width':2},svg);el('line',{x1:322,y1:150,x2:338,y2:150,stroke:C.bio,'stroke-width':2},svg);
   el('text',{x:342,y:92,'font-size':12,'font-weight':700,fill:C.bio},svg,'높이 STH');
-  el('text',{x:342,y:108,'font-size':11.5,fill:C.bio},svg,'≥3 mm');
+  el('text',{x:342,y:108,'font-size':11.5,fill:C.bio},svg,'목표 ≥3 mm');
   el('line',{x1:300,y1:40,x2:320,y2:40,stroke:C.bio,'stroke-dasharray':'3 3'},svg);
   // MT3 horizontal at 3mm below margin
   el('line',{x1:20,y1:92,x2:84,y2:92,stroke:C.xfer,'stroke-width':2.5},svg);
@@ -667,8 +670,9 @@ function renderCheck(){
   if(st.pos==='buc') out.push(['warn','<b>순설 위치부터 다시.</b> 협측 견부 위치에서는 중안면 퇴축이 약 3배였다 (Evans 2008). 깊이로는 이를 보상하지 못한다.']);
   else out.push(['ok','구개측 위치. '+(st.timing==='imm'?'즉시식립이면 협측골에서 ≥2 mm 여유를 확인한다 (Staas 2026).':'정점선 기준 수직 3–4 mm 창을 목표로 한다 (Park 2024).')]);
   if(st.shift==='yes') out.push(['info','구개측으로 더 옮기면 0.5 mm마다 깊이 ≈0.87 mm를 보상한다 (Kim 2025, 휴리스틱). 합계가 4 mm를 넘으면 상한 근거가 없는 구간이다 → 시뮬레이터에서 확인한다.']);
-  if(st.sth==='thin') out.push(['warn','<b>STH &lt;3 mm</b> → 골하 식립 (Terzioglu 2024; Linkevicius 2020 0.18 vs 0.51 mm) 또는 연조직 증대 (Puisys 2015 1.22 → 0.24 mm). 깊이는 높이를 부분적으로만 대신한다.']);
-  else if(st.sth==='unk') out.push(['info','STH를 먼저 측정한다. Kim 2025 규칙의 전제 조건이 STH ≥3 mm다.']);
+  if(st.sth==='thin') out.push(['warn','<b>STH ≤2 mm</b> → 골하 식립 (Terzioglu 2024, 후방부·초록만; Linkevicius 2020 0.18 vs 0.51 mm) 또는 연조직 증대 (Puisys 2015 1.22 → 0.24 mm). 깊이는 높이를 부분적으로만 대신하고, 골하 식립 후 PD가 다소 깊어질 수 있다 (Sun 2023, 후방부).']);
+  else if(st.sth==='mid') out.push(['info','<b>STH 2–3 mm</b> → 근거 공백 구간. Terzioglu 2024에서는 STH &gt;2 mm일 때 골정·골하 식립 간 차이가 없었고, Kim 2025 규칙은 STH ≥3 mm를 설계 목표로 둔다. 골하 식립·증대는 선택 사항이며 시험 근거로 강제되지 않는다.']);
+  else if(st.sth==='unk') out.push(['info','STH를 먼저 측정한다. 시험 근거상 ≤2 mm가 위험 구간이고, Kim 2025 규칙은 STH ≥3 mm를 전제로 한다.']);
   if(st.mt==='thin') out.push(['warn','<b>순측 점막이 얇다</b> → 깊이와 상관없이 변연 이동 위험이 있다. 증대를 고려한다 (Tavelli 2026: MT3 ≥2.23 mm 37/37 안정, 역치 미검증).']);
   else if(st.mt==='unk') out.push(['info','가능하면 순측 점막 두께를 평가한다. 깊이는 두께를 만들어 주지 않는다.']);
   if(st.timing==='imm') out.push(['info','후방 즉시식립 RCT에서 치은연 하방 6 mm가 4 mm보다 1년 MBL이 적었고 PD 차이는 없었다 (Alkimavicius 2026). <b>심미부에 그대로 옮기지 말 것.</b>']);
@@ -685,7 +689,8 @@ const EV=[
  ['계획','immediate-implant/esthetic-soft-tissue/staas-2026-fiipp-palatal-position-cbct-3year','Staas 2026','전향 다기관 CBCT 3년','≥2 mm 구개측 → 협측골 유지','🟡'],
  ['계획','implants/park-2024-horizontal-vertical-positioning-single-implants-healed-sites','Park 2024','단면 왁스업 58개','수평 2–3·수직 3–4 mm 양호, ≤1 mm 불량','🟠'],
  ['계획','implants/kim-2025-clinical-diagram-guide-optimal-coronoapical','Kim 2025','술식 + 증례 1례','구개측 0.5 mm → 깊이 +0.87 mm','⚪→🟠'],
- ['생물학','implants/mbl/terzioglu-2024-effect-supracrestal-tissue-height-marginal','Terzioglu 2024','RCT 60개','STH ≤3 mm + 골정 = MBL 최대','🟢'],
+ ['생물학','implants/mbl/terzioglu-2024-supracrestal-height-marginal-bone-level-crestal-subcrestal','Terzioglu 2024','RCT 80개 후방부 (초록)','STH ≤2 mm + 골정 = 6개월 근심 골변화 최대; >2 mm는 깊이 무관','🟡 (간접)'],
+ ['생물학','implants/mbl/sun-2023-clinical-radiographic-results-crestal-subcrestal','Sun 2023','분할구강 RCT 38개 후방 1년 (초록)','1 mm 골하 vs 골정: MBL 0.04 vs 0.17, PD 2.31 vs 1.92 mm','🟢 (간접)'],
  ['생물학','implants/mbl/linkevicius-2020-submerged-healing-abutment-subcrestal-soft-tissue','Linkevicius 2020','RCT 40개 2년','골하 0.18 vs 골정 + 텐팅 0.51 mm','🟢'],
  ['생물학','implants/mbl/puisys-2015-influence-mucosal-tissue-thickening-crestal-bone','Puisys 2015','대조시험 97개','얇음 1.22 → 증대 0.24 mm','🟡'],
  ['생물학','implants/mbl/alkimavicius-2026-immediate-implant-depth-4mm-vs-6mm-rct','Alkimavicius 2026','RCT 70개 후방 1년 (초록)','6 vs 4 mm: MBL 0.12 vs 0.54, PD 같음','🟢 (간접)'],
