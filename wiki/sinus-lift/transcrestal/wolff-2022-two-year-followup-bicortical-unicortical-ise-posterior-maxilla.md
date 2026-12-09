@@ -1,6 +1,6 @@
 ---
 title: "Two-Year Follow-up Comparison of Three Surgical Techniques for Implant Placement in Posterior Maxilla with Limited Alveolar Bone Height"
-authors: "Wolff LD, Seong WJ, Zhang L, Hodges JS, Olin PS, Hinrichs JE"
+authors: "Wolff R, Hsu A, Heo Y, Zhang L, Evans MD, Seong W"
 year: 2022
 date: 2022-01-01
 doi: 10.11607/jomi.8302
@@ -32,9 +32,9 @@ relations:
 > - Hsu 2016 RCT의 **2년 추적** 결과: 32명, 37개 임플란트, RBH 7–11 mm
 > - 2년 페리오테스트 (Periotest, PTV): 쌍겹질 고정 −1.69 vs 단겹질 −1.76 vs 간접 상악동거상 (ISE) −2.22 → **3군 유의차 없음 (p=0.76)**
 > - 상악동 내 골형성(CBCT): ISE > 쌍겹질 고정 — 수평 1.99 vs 1.47 mm (**p=0.03**); 수직 3.15 vs 2.35 mm (p=0.13 NS)
-> - 2년 추적 기간 중 임플란트 상실·치주염 없음
+> - 임플란트 상실·임플란트 주위염·합병증은 평가 항목이었으나 초록에 결과가 기재되지 않음 (2026-12-09 정정: 이전 판의 "상실·치주염 없음" 철회)
 > - **핵심 메시지**: 2년 안정성 동등 확인, 단 골이식(ISE) 쪽이 더 많은 상악동 내 신생골 생성
-> - 한계: 파일럿 설계(소표본), 5명 탈락(12%), 소구치/대구치 세분 데이터 없음
+> - 한계: 파일럿 설계(소표본), 38명 중 6명 미평가(32명 평가), 소구치/대구치 세분 데이터 없음
 
 ## Three-line Summary
 
@@ -57,7 +57,7 @@ University of Minnesota 2-year follow-up of the Hsu 2016 randomized pilot trial.
 - First 2-year RCT-level comparison of BF vs ISE vs UC for posterior maxilla implants
 - Confirms stability equivalence extends beyond the initial 3–6 months (Hsu 2016) to 2 years
 - Quantifies intrasinus bone gain: ISE generates more, but stability outcome is identical
-- No peri-implantitis or implant failures reported — safety record maintained at 2 years
+- Complications and peri-implantitis were assessed, but the abstract reports no counts for them
 - Adds intrasinus bone formation comparison data to the bicortical evidence base
 
 ## Results
