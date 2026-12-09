@@ -19,7 +19,7 @@ relations:
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - **범위**: 모놀리식 지르코니아 (Monolithic Zirconia) 보철물을 체어사이드에서 교합조정 (occlusal adjustment)·연삭 (grinding)한 뒤 어떻게 마무리할지에 관한 보유 근거 39편 종합(2026-11-22 유리세라믹·바이오필름 3편, 2026-12-09 임상 RCT 1편 추가). 36편이 실험실 연구 (in-vitro), 1편 서술 리뷰, 1편 전향 임상 연구. **임상 결과(파절·생존)를 직접 측정한 연구는 없다.** [확인]
+> - **범위**: 모놀리식 지르코니아 (Monolithic Zirconia) 보철물을 체어사이드에서 교합조정 (occlusal adjustment)·연삭 (grinding)한 뒤 어떻게 마무리할지에 관한 보유 근거 40편 종합(2026-11-22 유리세라믹·바이오필름 3편, 2026-12-09 임상 RCT 1편·다층 지르코니아 SR 1편 추가). 36편이 실험실 연구 (in-vitro), 1편 서술 리뷰, 1편 전향 임상 연구. **임상 결과(파절·생존)를 직접 측정한 연구는 없다.** [확인]
 > - **결론(테제)**: 조정 후 **"연마는 필수, 재글레이징 (reglazing)은 선택 — 단, 강도와 색은 서로 다른 답을 낸다."** 표면조도 (surface roughness, Ra)와 굴곡강도 (flexural strength)는 연마 쪽이, 색안정성 (color stability)은 글레이즈 쪽이 우세하다. [확인 — 아래 축별 근거]
 > - **조도**: 다이아몬드 버 연삭 후 Ra ≈1.1–1.9 µm → 지르코니아 전용 연마키트로 0.2–0.5 µm까지 회복, 다수 연구에서 **글레이즈 수준 이하**(Caglar 0.23–0.28 vs 포셀린 키트 0.78 µm; Gaonkar 0.47 vs 글레이즈 0.53 µm; Pott Ra <0.20 µm). 세균부착 임계 0.2 µm 이하 도달 보고(Kulvarangkun, Phatphutthitham). [확인]
 > - **키트 선택**: **포셀린 (feldspathic) 연마키트는 지르코니아에 부적합** — 지르코니아·리튬디실리케이트 전용 키트가 유의하게 매끈(Caglar, Kulvarangkun). 술자 경력은 결과에 무관(Kozmacs, 학생~기공사 동등). [확인]
@@ -38,13 +38,13 @@ relations:
 
 ## Three-line Summary
 
-This overview synthesizes 39 held papers (36 in-vitro, 1 narrative review, 1 prospective clinical, 1 RCT) on how to finish monolithic zirconia after chairside occlusal adjustment, across five outcome axes: surface roughness, flexural strength, tetragonal-to-monoclinic phase transformation, color/translucency stability, and practical protocol (kit, speed, heat, sterilization).
+This overview synthesizes 40 held papers (36 in-vitro, 1 narrative review, 1 prospective clinical, 1 RCT, 1 SR of in-vitro studies) on how to finish monolithic zirconia after chairside occlusal adjustment, across five outcome axes: surface roughness, flexural strength, tetragonal-to-monoclinic phase transformation, color/translucency stability, and practical protocol (kit, speed, heat, sterilization).
 Polishing with a zirconia-specific kit after diamond-bur grinding consistently restores roughness to glaze level or below (Ra ~0.2–0.5 µm) and yields the highest flexural strength, whereas reglazing after adjustment gives the lowest strength (Elmamooz 529 vs 999 MPa), tungsten-carbide burs collapse strength despite a smooth surface (Kheur 978→196 MPa at 1.0 mm), and porcelain polishing kits are inadequate.
 Glaze remains the most color-stable surface under staining challenge, protocol effects are material-specific (Lava Plus lost ~60% strength where Cercon hT gained ~60%), and no study links any finishing protocol to clinical fracture or survival — the decision rule is therefore "always polish, glaze only for esthetic/stain cases and only after all adjustment is complete."
 
 ## 세줄요약
 
-이 종합 페이지는 모놀리식 지르코니아 (Monolithic Zirconia) 체어사이드 교합조정 후 마무리 방법에 관한 보유 39편(실험실 36·서술 리뷰 1·전향 임상 1·RCT 1)을 표면조도 (Ra)·굴곡강도·상변태 (t→m)·색/투광성·실무 프로토콜(키트·회전속도·발열·멸균) 5축으로 정리한다.
+이 종합 페이지는 모놀리식 지르코니아 (Monolithic Zirconia) 체어사이드 교합조정 후 마무리 방법에 관한 보유 40편(실험실 36·서술 리뷰 1·전향 임상 1·RCT 1·실험실 연구 SR 1)을 표면조도 (Ra)·굴곡강도·상변태 (t→m)·색/투광성·실무 프로토콜(키트·회전속도·발열·멸균) 5축으로 정리한다.
 다이아몬드 버 연삭 후 지르코니아 전용 키트 연마는 조도를 글레이즈 수준 이하(Ra ~0.2–0.5 µm)로 되돌리고 강도도 가장 높은 반면, 조정 후 재글레이징은 강도 최저(529 vs 999 MPa), 텅스텐카바이드 버는 표면은 매끈해도 강도 붕괴(978→196 MPa), 포셀린 연마키트는 부적합하다.
 색안정성은 글레이즈가 가장 우수하고 효과는 재료마다 다르며(Lava Plus −60% vs Cercon hT +60%), 어떤 프로토콜도 임상 파절·생존과 연결된 근거가 없다 — 규칙은 "항상 연마, 글레이즈는 심미·착색 케이스에서 조정 완료 후에만".
 
@@ -224,8 +224,8 @@ Three papers extend the page's question to the glass-ceramics adjusted chairside
 ## Gaps and Future Research
 
 - No clinical study links any finishing protocol to fracture, chipping, or survival; strength differences are specimen-level only. The one clinical finishing RCT (Segalla 2025) covers peri-implant soft tissue only, is small (12 patients) and lasted 6 months.
-- Antagonist enamel wear by finishing protocol is synthesized separately in [[overviews/zirconia-antagonist-enamel-wear-overview]] (polish > glaze in vitro, not confirmed clinically); none of the 39 papers here measured wear and strength together.
-- Material-specific reversals (Monteiro) mean results for one brand cannot be generalized; most studies tested 1–4 products.
+- Antagonist enamel wear by finishing protocol is synthesized separately in [[overviews/zirconia-antagonist-enamel-wear-overview]] (polish > glaze in vitro, not confirmed clinically); none of the 40 papers here measured wear and strength together.
+- Material-specific reversals (Monteiro) mean results for one brand cannot be generalized; most studies tested 1–4 products. The one multi-product synthesis, [[dental-materials/zirconia/bakitian-2026-multilayer-zirconia-mechanical-properties-factors-sr]] (58 in-vitro studies on multilayer zirconia, no meta-analysis), found the 3 polishing and 2 glazing studies it included to conflict. Its discussion claim that polishing and glazing "consistently" improve strength goes beyond those included results. It covers lab-side finishing, not chairside adjustment, so it does not close this gap.
 - Phase-transformation evidence is method-dependent (Wertz); a standardized measurement would resolve the detection conflict.
 - Glaze-vs-polish color trade-off has no clinical-perception study in vivo.
 
