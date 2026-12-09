@@ -71,4 +71,4 @@ This multicenter crossover RCT assigned 51 patients to receive two implants each
 - [[implants/mbl/messias-2019-platform-switching-mbl-5year-rct]] — 5yr RCT confirming PS MBL benefit; consistent direction with findings here
 - [[implants/mbl/sun-2023-clinical-radiographic-results-crestal-subcrestal]] — parallel RCT: crestal vs 1mm subcrestal in PS implants; extends placement depth comparison
 - [[implants/mbl/abayov-2026-one-abutment-one-time-versus]] — OAOT × PS SR+MA (2026); this study's OAOT protocol in both arms is among included trials
-- [[implants/mbl/terzioglu-2024-effect-supracrestal-tissue-height-marginal]] — STH × placement depth interaction in PS implants
+- [[implants/mbl/terzioglu-2024-supracrestal-height-marginal-bone-level-crestal-subcrestal]] — STH × placement depth interaction in PS implants
