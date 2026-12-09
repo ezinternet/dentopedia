@@ -19,7 +19,7 @@ relations:
   - type: extends
     target: siegenthaler-2022-convex-emergence-profile-mucosal-recession-rct
   - type: applies-to
-    target: terzioglu-2024-effect-supracrestal-tissue-height-marginal
+    target: terzioglu-2024-supracrestal-height-marginal-bone-level-crestal-subcrestal
 ---
 
 > [!warning] Evidence flag: two case reports (n=2), no controls, no quantified outcomes, no conflict-of-interest/funding statement in the available full text, and a commercial product (blue®m) is promoted. Treat as technique description only.
@@ -67,5 +67,5 @@ No conflict-of-interest or funding statement in the retrieved full text. Product
 
 - [[implants/soft-tissue/siegenthaler-2022-convex-emergence-profile-mucosal-recession-rct]] — RCT evidence on emergence profile shape and recession (higher-grade comparator)
 - [[implants/soft-tissue/chu-2019-restorative-emergence-profile-single-tooth-implants]] — emergence profile review
-- [[implants/mbl/terzioglu-2024-effect-supracrestal-tissue-height-marginal]] — STH and marginal bone
+- [[implants/mbl/terzioglu-2024-supracrestal-height-marginal-bone-level-crestal-subcrestal]] — STH and marginal bone
 - [[overviews/peri-implant-emergence-profile-soft-tissue-conditioning-overview]]
