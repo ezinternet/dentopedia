@@ -45,7 +45,7 @@ tags: [navigation, category-index, mbl]
 | [[bhatt-2025-effect-platform-switching-peri-implant|Effect of Platform Switching on Peri-implant Bone Preservation: A 12-Month Clinical Trial]] |
 | [[calatrava-2024-effect-one-time-placement-definitive-abutment|Effect of One-Time Placement of Definitive Abutment on Peri-Implant Soft and Hard Tissue: A Randomized Controlled Trial]] |
 | [[canullo-2007-platform-switching-immediate-extraction-sockets|Preservation of Peri-implant Soft and Hard Tissues Using Platform Switching of Implants Placed in Immediate Extraction Sockets: A Proof-of-Concept Study with 12- to 36-Month Follow-Up]] |
-| [[canullo-2012-inward-inclined-platform-switching-18month|Clinical and radiological outcomes of implants placed with inward inclined platform-switching technique]] |
+| [[canullo-2012-inward-inclined-platform-switching-18month|Inward-inclined implant platform for the amplified platform-switching concept: 18-month follow-up report of a prospective randomized matched-pair controlled trial]] |
 | [[chien-2016-effect-platform-switching-periimplant-crevicular|The Effect of Platform Switching on Periimplant Crevicular Fluid Content During Early Wound Healing]] |
 | [[cosola-2020-bone-tissue-level-radiological-sr|Radiological Outcomes of Bone-Level and Tissue-Level Dental Implants: Systematic Review]] |
 | [[couso-queiruga-2025-misfit-implant-prosthesis-bone-loss|Impact of Marginal Misfit in Implant-Supported Fixed Dental Prostheses on Peri-Implant Bone Levels: A Retrospective Quantitative Analysis]] |
@@ -88,7 +88,7 @@ tags: [navigation, category-index, mbl]
 | [[oh-2002-causes-early-implant-bone-loss|The causes of early implant bone loss: myth or science?]] |
 | [[perezsayans-2022-impact-abutment-geometry-early-marginal|Impact of abutment geometry on early implant marginal bone loss. A double-blind, randomized, 6-month clinical trial]] |
 | [[pico-2019-abutment-height-implant-depth-thin-mucosa|Influence of abutment height and implant depth position on interproximal peri-implant bone in sites with thin mucosa: A 1-year randomized clinical trial]] |
-| [[pinto-2025-external-hex-morse-taper-ps-pm-3year-rct|Comparison of marginal bone loss around external hex and Morse taper implants with platform switching and platform matching: a 3-year randomized clinical trial]] |
+| [[pinto-2025-external-hex-morse-taper-ps-pm-3year-rct|Three-year marginal bone loss associated with platform-switched versus platform-matched connections and Morse taper versus external hexagon implants: A split-mouth randomized clinical trial]] |
 | [[prati-2026-cover-screw-vs-healing-abutment-rct|Clinical Parameters of Implants with Cover Screw vs Healing Abutment: 6-Month RCT]] |
 | [[puisys-2015-influence-mucosal-tissue-thickening-crestal-bone|The influence of mucosal tissue thickening on crestal bone stability around bone-level implants. A prospective controlled clinical trial.]] |
 | [[raabe-2026-crestal-bone-loss-peri-implant|Crestal Bone Loss and Peri-Implant Conditions at Tissue-Level Implants: Influence of Prosthesis Type After 25 Years]] |
