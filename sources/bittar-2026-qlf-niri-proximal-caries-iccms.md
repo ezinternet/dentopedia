@@ -1,6 +1,6 @@
 ---
 title: "Comparison of quantitative light-induced fluorescence and near-infrared intraoral scanner imaging for proximal caries across predefined ICCMS radiographic thresholds: a diagnostic accuracy study"
-authors: "Bittar A, Alkan E, Kanar Ö, Korkut B, Taştekin D"
+authors: "Bittar A, Alkan E, Kanar Ö, Korkut B, Tağtekin D"
 year: 2026
 doi: 10.1186/s12903-026-08559-1
 category: caries
@@ -26,7 +26,7 @@ QLF and NIRI were compared against ICCMS bitewing radiography as the reference s
 
 ## Document Information
 
-- **Authors**: Ahmad Bittar, Elif Alkan, Özlem Kanar, Bora Korkut, Dilek Taştekin
+- **Authors**: Ahmad Bittar, Elif Alkan, Özlem Kanar, Bora Korkut, Dilek Tağtekin
 - **Journal**: BMC Oral Health
 - **Published**: 2026 May 21
 - **DOI**: 10.1186/s12903-026-08559-1
