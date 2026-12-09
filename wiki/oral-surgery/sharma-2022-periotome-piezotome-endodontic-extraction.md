@@ -32,6 +32,8 @@ Periotome preferred for routine efficiency; piezotome near neurovascular structu
 치주인대 분리기 (Periotome) 수술 시간 단축(5.78 vs 12.8분, p<0.01), 7일째 통증 조절 우수; 피에조톰 즉시 변연골 소실 유의하게 작음(0.083 vs 0.54 mm, p=0.007); 6개월 골소실은 두 군 차이 없음.
 일상 효율성은 치주인대 분리기 (Periotome) 우위, 신경혈관 인접부는 피에조톰; 장기 치조제 결과 동등 — 단근치 한정 연구.
 
+> [!warning] The paper contradicts itself on immediate marginal bone loss: the figures here (piezotome 0.083 vs periotome 0.543 mm) match its full-text table, but the abstract's results sentence states significantly **more** marginal bone loss with the piezotome. Do not base a bone-preservation choice on this outcome.
+
 ## Summary
 This prospective double-blind RCT enrolled 100 patients requiring extraction of nonrestorable endodontically treated single-rooted teeth, randomized to periotome (n=50) or piezotome (n=50). Primary outcomes were operative time, postoperative pain (VAS 0–7 days), immediate marginal bone loss (Hu-Friedy probe), and 6-month bone loss (CBCT). Periotome was significantly faster (5.78 vs 12.8 min) and achieved better pain control by day 7. Piezotome produced markedly less immediate marginal bone loss (0.083 vs 0.54 mm, p=0.007), likely because it severs PDL without mechanical leverage against alveolar bone. However, at 6 months, both groups showed comparable bone resorption in height and width, suggesting that the immediate mechanical advantage of piezotome does not translate to long-term ridge preservation superiority. Authors recommend periotome as first-line for routine cases (faster, cheaper) and piezotome near neurovascular structures.
 
