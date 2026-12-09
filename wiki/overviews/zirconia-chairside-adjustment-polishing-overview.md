@@ -31,7 +31,7 @@ relations:
 > - **안전·운영**: 20,000 rpm 구내 연마는 치수 손상 임계 5.5 °C 초과(Liu, ≥8 °C/2분) → **≤10,000 rpm 또는 간헐 연마**. 연마키트는 **flash 멸균 10회까지 재사용** 가능(Lunkad, Sayed). [확인]
 > - **임상 순서 제안**: 다이아몬드 버(주수, 미세입자)로 조정 → 지르코니아 전용 2–3단계 연마(단계당 40–60 s, 저속) → 전치부·착색 보철은 조정을 **모두 끝낸 뒤** 글레이즈 고려, 구치부 고하중은 연마로 종료. [미검증 — 이 순서는 위 근거의 종합 추론이며 임상 RCT로 검증된 적 없음]
 > - **[2026-11-22] 유리세라믹은 순서가 반대 (축 6 신설, 실험실 3편)**: 지르코니아 강화 리튬실리케이트 (Zirconia-reinforced Lithium Silicate, ZLS)와 리튬디실리케이트 (Lithium Disilicate, LDS)는 결정화 후 다이아몬드 조정 시 강도가 약 절반으로 떨어졌고(ZLS 232→115 MPa), 연마로 회복되지 않았다 → **결정화 전 조정**(Baroudi 2025). 연마는 지르코니아에서만 뮤탄스균 부착을 줄였고(2.59→0.33–0.74%) LDS에서는 효과가 없었다 → 조정한 LDS는 재글레이즈(Ekpanithanpong 2026). 밀링 버 1세트로 ZLS 32개를 깎아도 변연 간극은 같았다(p=0.117; Avrahami 2026). [확인]
-> - **한계**: 전부 평판 시편 실험실 연구, 제품 1–4종 단위, 임상 파절·대합치 마모 결과 미연결. 대합치 법랑질 마모 (enamel wear) 근거(연마 > 글레이즈)는 [[overviews/zirconia-types-clinical-selection]]에 이미 종합되어 있다.
+> - **한계**: 전부 평판 시편 실험실 연구, 제품 1–4종 단위, 임상 파절·대합치 마모 결과 미연결. 대합치 법랑질 마모 (enamel wear) 근거는 [[overviews/zirconia-antagonist-enamel-wear-overview]]에 따로 종합되어 있다.
 
 ---
 
@@ -221,7 +221,7 @@ Three papers extend the page's question to the glass-ceramics adjusted chairside
 ## Gaps and Future Research
 
 - No clinical study links any finishing protocol to fracture, chipping, or survival; strength differences are specimen-level only.
-- Antagonist enamel wear by finishing protocol is synthesized separately in [[overviews/zirconia-types-clinical-selection]] (polish > glaze); none of the 35 papers here measured wear and strength together.
+- Antagonist enamel wear by finishing protocol is synthesized separately in [[overviews/zirconia-antagonist-enamel-wear-overview]] (polish > glaze in vitro, not confirmed clinically); none of the 35 papers here measured wear and strength together.
 - Material-specific reversals (Monteiro) mean results for one brand cannot be generalized; most studies tested 1–4 products.
 - Phase-transformation evidence is method-dependent (Wertz); a standardized measurement would resolve the detection conflict.
 - Glaze-vs-polish color trade-off has no clinical-perception study in vivo.
