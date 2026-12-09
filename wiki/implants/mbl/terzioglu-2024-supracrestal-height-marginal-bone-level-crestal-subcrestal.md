@@ -10,11 +10,10 @@ evidence_level: rct
 pdf_path: /Users/oracleneo/llm-wiki/papers/terzioglu-2024-supracrestal-height-marginal-bone-level-crestal-subcrestal.pdf
 pdf_filename: terzioglu-2024-supracrestal-height-marginal-bone-level-crestal-subcrestal.pdf
 source_collection: external
+pmid: "38960001"
 full_text: false
 tags: [supracrestal-tissue-height, platform-switching, marginal-bone-level-change, crestal-placement, subcrestal-placement, randomized-clinical-trial]
 relations:
-  - type: reinforces
-    target: terzioglu-2024-effect-supracrestal-tissue-height-marginal
   - type: extends
     target: stacchi-2023-marginal-bone-changes-platform-switched-conical
 ---
@@ -71,6 +70,5 @@ This randomized clinical trial enrolled 34 patients receiving 80 platform-switch
 
 ## Related Papers
 
-- [[implants/mbl/terzioglu-2024-effect-supracrestal-tissue-height-marginal]] — **distinct** paper (Terzioglu H et al., PMID 38960001, DOI 10.1016/j.jdent.2024.105049, n=60, 3 mm STH cut-off, different coauthors); same title theme and same bottom line, independently confirmed here with n=80, a 2 mm cut-off, and mesial/distal separation.
 - [[implants/mbl/stacchi-2023-marginal-bone-changes-platform-switched-conical]] — multicenter crossover RCT (1 vs 2 mm subcrestal in PS conical implants) found no significant mean bone-level difference by depth; this trial extends that question by stratifying on STH.
 - [[overviews/platform-switching-marginal-bone-preservation-synthesis]] — wiki synthesis of platform-switching marginal-bone preservation; this STH-stratified RCT is a candidate data point for it.
