@@ -26,22 +26,23 @@ tags: [overview, zirconia, monolithic-zirconia, antagonist-wear, enamel-wear, po
 > - **부피 손실 ≠ 안전**: Stawarczyk 2013 — 연마 지르코니아가 마모량은 최소 (27 μm)였지만 대합 법랑질 **균열 100%** (글레이즈 50%). 단단하고 매끈한 면은 접촉 응력을 집중시킨다는 경고 신호 (in vitro 1편).
 > - **보철 형태별 임상 데이터**: 단일 크라운 외에 인레이·날개 유지형 접착성 고정성 국소의치 (Resin-Bonded Fixed Partial Denture, RBFPD) 5년 (Bömicke 2025), 엔도크라운 2년 (Badawy 2025), 임플란트 지지 보철 12개월 (Gohil 2026: 단일 15.2 vs 3-unit 19.7 μm) — 모두 "허용 범위"이나 표본이 작다 (n=6–120).
 > - **임상 takeaway**: ①교합면은 연마 마감을 기본으로 ②시적·조정 후 지르코니아 전용 연마 키트로 단계 연마 ③글레이즈는 색조 목적이면 쓰되 마모 대책으로 기대하지 말 것 ④이갈이 (bruxism)·얇은 법랑질 대합치는 정기 리콜에서 대합치 마모·균열 점검.
-> - **등급 (grade) 첫 임상 데이터 (Hussein 2026 RCT, n=26, 12개월)**: 그라디언트 다층 지르코니아 (ZirCAD Prime) vs 3Y 계열 단일체 (Zolid HT), 양군 동일 교합면 연마 → 대합 법랑질 RMS 97.2 vs 68.77 μm (p=0.0046), 6개월은 유의하지 않음. 단 제품 대 제품 비교 (교합층 등급 미표기), RMS는 평균 편차 지표, 크라운 자체 RMS 70–90 μm라 측정 바닥값 의심 — "고투명 등급이 더 마모시킨다"로 일반화하기엔 이르다.
-> - **미해결**: 등급별 마모 차이는 단일 RCT 1편뿐 (재현 필요), 장기 (≥5년) 대규모 RCT 없음, 임상 연구 간 측정 지표 (평균 vs 최대 깊이) 불일치로 절대값 비교 불가.
+> - **등급 (grade) 첫 임상 데이터 (Hussein 2026 RCT, n=26, 12개월)**: 그라디언트 다층 지르코니아 (ZirCAD Prime) vs 3Y 계열 단일체 (Zolid HT), 양군 동일 교합면 연마 → 대합 법랑질 RMS 97.2 vs 68.77 μm (p=0.0046), 6개월은 유의하지 않음. 단 제품 대 제품 비교 (교합층 등급 미표기), RMS는 평균 편차 지표, 크라운 자체 RMS 70–90 μm라 측정 바닥값 의심.
+> - **반대 결과 (Khan 2026 파일럿 분할구강 RCT, n=11, 1년, 초록만)**: 연마한 3Y (Lava Plus) vs 5Y (Lava Esthetic), 양군 동일 EVE Diacera 연마 → **3Y-5Y 대합 법랑질 마모 차이 없음** (P=.582), 둘 다 자연치-자연치보다 큼 (P<.001). 단 초록의 신뢰구간 (−12.17~21.94)이 0을 포함해 P값과 모순되고 평균·단위가 없다. → 등급 효과는 **결론 미정** (Hussein 차이 있음 vs Khan 없음); "고투명 등급이 더 마모시킨다"로 일반화하지 말 것.
+> - **미해결**: 등급별 마모 차이는 상충하는 소규모 RCT 2편뿐 (재현 필요), 장기 (≥5년) 대규모 RCT 없음, 임상 연구 간 측정 지표 (평균 vs 최대 깊이) 불일치로 절대값 비교 불가.
 
 ## Three-line Summary
 
-Synthesis of 16 wiki pages that measured or reviewed antagonist enamel wear against zirconia (3 systematic-review tier, 4 clinical, 7 in vitro, 2 narrative reviews), plus 4 roughness-proxy papers: surface roughness of the contacting zirconia — not its hardness — is the dominant determinant of opposing enamel wear.
+Synthesis of 17 wiki pages that measured or reviewed antagonist enamel wear against zirconia (3 systematic-review tier, 5 clinical, 7 in vitro, 2 narrative reviews), plus 4 roughness-proxy papers: surface roughness of the contacting zirconia — not its hardness — is the dominant determinant of opposing enamel wear.
 
-Polished monolithic zirconia wears enamel far less than feldspathic/veneering porcelain and less than glazed zirconia in 5 of 6 in vitro studies (Park 2014: 1.11 vs 3.07 mm³), but clinically it wears enamel slightly more than enamel-on-enamel (Mao 2024 clinical NMA: +40.1 µm [22.2; 58.0] vs natural teeth; Bömicke 2025: 77 vs 54 μm at 5 years), it is not less abrasive than lithium disilicate (Mao 2024: LDS +5.0 µm, not different from enamel; León Velastegui 2022: 0.2574 vs 0.0189 μm), a first clinical grade comparison found more wear against gradient multilayer than 3Y-type zirconia under identical polishing (Hussein 2026: 97.2 vs 68.77 μm RMS at 12 months), and the polish-vs-glaze gap vanished in the only clinical comparison (Badawy 2025: 0.422 vs 0.491 mm, p=0.108).
+Polished monolithic zirconia wears enamel far less than feldspathic/veneering porcelain and less than glazed zirconia in 5 of 6 in vitro studies (Park 2014: 1.11 vs 3.07 mm³), but clinically it wears enamel slightly more than enamel-on-enamel (Mao 2024 clinical NMA: +40.1 µm [22.2; 58.0] vs natural teeth; Bömicke 2025: 77 vs 54 μm at 5 years), it is not less abrasive than lithium disilicate (Mao 2024: LDS +5.0 µm, not different from enamel; León Velastegui 2022: 0.2574 vs 0.0189 μm), and the two small clinical grade comparisons conflict under identical polishing (Hussein 2026: gradient multilayer > 3Y-type, 97.2 vs 68.77 μm RMS at 12 months; Khan 2026 pilot: 3Y ≈ 5Y, P=.582), and the polish-vs-glaze gap vanished in the only clinical comparison (Badawy 2025: 0.422 vs 0.491 mm, p=0.108).
 
 The robust clinical rule is to re-polish any ground zirconia surface with a zirconia-specific kit — glazing over a rough ground surface does not restore low wear (Steiner 2024) — while treating "low volumetric wear" cautiously given 100% antagonist enamel cracking against polished zirconia in one in vitro study (Stawarczyk 2013).
 
 ## 세줄요약
 
-지르코니아 대합치 법랑질 마모를 측정·검토한 위키 페이지 16편 (SR 3, 임상 4, in vitro 7, 서술적 리뷰 2)과 거칠기 대리지표 4편 종합 — 대합치 마모를 결정하는 것은 지르코니아의 경도가 아니라 접촉 표면의 거칠기다.
+지르코니아 대합치 법랑질 마모를 측정·검토한 위키 페이지 17편 (SR 3, 임상 5, in vitro 7, 서술적 리뷰 2)과 거칠기 대리지표 4편 종합 — 대합치 마모를 결정하는 것은 지르코니아의 경도가 아니라 접촉 표면의 거칠기다.
 
-연마된 단일체 지르코니아는 장석계·전장 도재보다, 그리고 in vitro 6편 중 5편에서 글레이즈 지르코니아보다 대합치를 덜 마모시킨다 (Park 2014: 1.11 vs 3.07 mm³). 그러나 임상적으로는 자연치-자연치보다 약간 더 마모시키고 (Mao 2024 임상 NMA: 자연치 대비 +40.1 µm; Bömicke 2025 5년 77 vs 54 μm), 리튬 디실리케이트보다 덜 마모시키지 않으며 (Mao 2024: LDS +5.0 µm, 자연치와 차이 없음; León Velastegui 2022), 동일 연마 조건의 첫 등급 비교 임상시험에서는 그라디언트 다층 지르코니아가 3Y 계열보다 더 마모시켰고 (Hussein 2026: 12개월 RMS 97.2 vs 68.77 μm), 유일한 임상 비교에서는 연마·글레이즈 차이가 사라졌다 (Badawy 2025: 0.422 vs 0.491 mm, p=0.108).
+연마된 단일체 지르코니아는 장석계·전장 도재보다, 그리고 in vitro 6편 중 5편에서 글레이즈 지르코니아보다 대합치를 덜 마모시킨다 (Park 2014: 1.11 vs 3.07 mm³). 그러나 임상적으로는 자연치-자연치보다 약간 더 마모시키고 (Mao 2024 임상 NMA: 자연치 대비 +40.1 µm; Bömicke 2025 5년 77 vs 54 μm), 리튬 디실리케이트보다 덜 마모시키지 않으며 (Mao 2024: LDS +5.0 µm, 자연치와 차이 없음; León Velastegui 2022), 동일 연마 조건의 등급 비교 소규모 임상시험 2편은 상충하며 (Hussein 2026: 그라디언트 다층 > 3Y 계열, 12개월 RMS 97.2 vs 68.77 μm; Khan 2026 파일럿: 3Y ≈ 5Y, P=.582), 유일한 임상 비교에서는 연마·글레이즈 차이가 사라졌다 (Badawy 2025: 0.422 vs 0.491 mm, p=0.108).
 
 확실한 임상 규칙은 "갈린 지르코니아 면은 전용 키트로 반드시 재연마" — 거친 면 위 글레이즈로는 회복되지 않는다 (Steiner 2024). 또 연마 지르코니아에서 대합 법랑질 균열 100%가 보고된 in vitro 연구 (Stawarczyk 2013)가 있어 "마모량이 적다 = 안전하다"로 읽으면 안 된다.
 
@@ -72,6 +73,7 @@ Three claims need to be kept apart, because the wiki has previously blurred them
 | [[inlay/bomicke-2025-3ytzp-inlay-enamel-wear-5year]] | prospective, n=6, 5 years | Polished 3Y-TZP inlay- or wing-retained RBFPD | Opposing enamel 77 μm vs 54 μm enamel–enamel control; significant from year 2 (p<0.05); both < 100 μm; no fracture or debonding |
 | [[dental-materials/zirconia/badawy-2025-enamel-wear-zirconia-endocrowns-2year]] | prospective, n=20, 2 years | Monolithic zirconia endocrowns, mandibular first molars | Polished 0.422 ± 0.130 mm vs glazed 0.491 ± 0.105 mm, p=0.108; 100% survival |
 | [[dental-materials/zirconia/hussein-2026-gradient-vs-monolithic-zirconia-antagonist-wear-rct]] | rct, n=26, 12 months | Gradient multilayer (ZirCAD Prime) vs 3Y-type monolithic (Zolid HT) molar crowns, identical occlusal polish (DIACERA rubbers + diamond paste) | Enamel RMS 97.2 ± 22.1 vs 68.77 ± 16.9 μm (p=0.0046); 6 months ns (p=0.1081 in table; abstract's 0.0119 is an internal error); crown wear ns. Product-level, not grade-level; RMS is a mean-deviation metric; crown RMS 70–90 μm suggests a measurement floor; no bruxers |
+| [[dental-materials/zirconia/khan-2026-3y-vs-5y-zirconia-antagonist-enamel-wear-pilot-rct]] | rct (pilot, split-mouth), n=11, 1 year — **abstract only** | Polished 3Y (Lava Plus) vs 5Y (Lava Esthetic) molar crowns, same EVE Diacera polish, natural-enamel control | Both > enamel–enamel (P<.001); 3Y ≈ 5Y for antagonist wear (P=.582) and crown wear (P=.64). Abstract CIs (−12.17 to 21.94) span zero despite P<.001 and give no means or units — internally inconsistent; contradicts Hussein 2026 |
 | [[dental-materials/zirconia/gohil-2026-occlusal-surface-changes-in-single]] | retrospective, n=120, 12 months | Posterior implant-supported zirconia (single vs 3-unit) | Antagonist enamel wear 15.2 ± 3.8 vs 19.7 ± 4.5 μm (p<0.001); complications 9.4% vs 25.0% |
 
 ### Tier 3 — In vitro wear simulations (human enamel unless noted)
@@ -107,7 +109,7 @@ Three claims need to be kept apart, because the wiki has previously blurred them
 |---|---|
 | Opposing natural tooth with intact enamel | Polished zirconia acceptable; expect wear slightly above physiological (Bömicke 2025) |
 | Opposing tooth is LDS or porcelain | No wear advantage of zirconia over polished LDS (Mao 2024; Lawson 2014; León Velastegui 2022) |
-| Choosing material to spare opposing enamel | Clinical ranking LDS ≈ enamel < zirconia < metal-ceramic (Mao 2024, abstract-level); among zirconias, one RCT favours 3Y-type over a gradient multilayer product (Hussein 2026) |
+| Choosing material to spare opposing enamel | Clinical ranking LDS ≈ enamel < zirconia < metal-ceramic (Mao 2024, abstract-level); among zirconias, the grade effect is unresolved — Hussein 2026 favours 3Y-type over a gradient multilayer product, Khan 2026 (pilot) finds 3Y ≈ 5Y |
 | Bruxism / heavy occlusal load | No wear-specific clinical data in the wiki; Stawarczyk's 100% enamel cracking makes recall inspection of the antagonist for cracks reasonable — a precaution, not an evidence-based protocol |
 | Inlay / inlay-retained RBFPD | Same surface-driven mechanism; 5-year data acceptable (Bömicke 2025, n=6); see the restoration-type section |
 | Implant-supported multi-unit | More antagonist wear and complications than single units (Gohil 2026) — careful occlusal adjustment and polishing at delivery and recall |
@@ -147,7 +149,7 @@ Badawy's values are reported in mm in the original PDF (verified 2026-12-09). Th
 
 ## Gaps
 
-- Zirconia grade (3Y vs 4Y vs 5Y): only one clinical RCT, product-level (Hussein 2026: gradient multilayer > 3Y-type under identical polish). It conflicts with the in vitro view that grade matters less than surface finish (Aljomard 2022) and needs replication with a stated occlusal-layer grade and a maximum-depth metric.
+- Zirconia grade (3Y vs 4Y vs 5Y): two small clinical RCTs that conflict under identical polishing — Hussein 2026 (n=26, product-level: gradient multilayer > 3Y-type) vs Khan 2026 (n=11 pilot, abstract-only with inconsistent CIs: 3Y ≈ 5Y). Hussein conflicts with the in vitro view that grade matters less than surface finish (Aljomard 2022) and needs replication with a stated occlusal-layer grade and a maximum-depth metric.
 - No adequately powered RCT of polished vs glazed zirconia with at least 5 years of follow-up and a standardized wear metric.
 - No wear data in bruxers. [[dental-materials/zirconia/bomicke-2026-ceramic-crowns-sleep-bruxism-rct]] reports fracture and survival only, not antagonist wear.
 - The clinical significance of antagonist enamel cracking has not been studied in vivo.
