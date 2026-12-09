@@ -1,6 +1,6 @@
 ---
 title: "QLF and NIRI for Proximal Caries Detection Across ICCMS Radiographic Thresholds"
-authors: "Bittar A, Alkan E, Kanar Ö, Korkut B, Taştekin D"
+authors: "Bittar A, Alkan E, Kanar Ö, Korkut B, Tağtekin D"
 year: 2026
 date: 2026-05-21
 doi: 10.1186/s12903-026-08559-1
