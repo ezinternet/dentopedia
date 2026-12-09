@@ -53,12 +53,12 @@ tags: [navigation, category-index, anticoagulants]
 | [[elad-2026-general-dentists-anticoagulant-management-survey|General dentists' approach to dental management of patients taking anticoagulants: a national survey-based assessment: pre- and post-procedure practice]] |
 | [[guardieiro-2023-chitosan-cellulose-hemostasis-dapt-rct|Comparison between two different local hemostatic methods for dental extractions in patients on dual antiplatelet therapy]] |
 | [[gupta-2022-dental-management-cardiovascular-disease|Dental Management Considerations for Patients with Cardiovascular Disease—A Narrative Review]] |
-| [[hamid-2024-green-tea-extracts-hemostatic-molar|Effects of Green Tea Extracts on Bleeding After Molar Tooth Extraction: A Randomized Control Trial]] |
+| [[hamid-2024-green-tea-extracts-hemostatic-molar|Clinical Effectiveness of Green Tea Extracts as a Local Haemostatic Agent Following Mandibular Molar Extraction]] |
 | [[higashi-2025-tooth-extraction-protocol-doac-clinical-trial|Proposal for a tooth extraction protocol for patients taking direct oral anticoagulants: a clinical trial]] |
 | [[hohlfeld-2008-pyrazolinone-aspirin-antiplatelet-pharmacology|Pyrazolinone analgesics prevent the antiplatelet effect of aspirin and preserve human platelet thromboxane synthesis]] |
 | [[inchingolo-2024-anticoagulation-therapy-dental-practice-sr|Management of Patients Receiving Anticoagulation Therapy in Dental Practice: A Systematic Review]] |
 | [[izzetti-2024-doac-bleeding-management-tooth-extraction-prospective|Direct Oral Anticoagulants and Bleeding Management Following Tooth Extractions—A Prospective Cohort Study]] |
-| [[kaddah-2024-tranexamic-acid-gelfoam-warfarin|Tranexamic acid soaked gelatin sponge versus saline soaked gelatin sponge for management of post-extraction bleeding in warfarin-treated patients: a triple-blind randomized controlled study]] |
+| [[kaddah-2024-tranexamic-acid-gelfoam-warfarin|Efficacy of topical tranexamic acid soaked absorbable gelfoam in relieving post-extraction pain in warfarin patients: a randomized, triple-blinded, split-mouth, active-controlled clinical trial]] |
 | [[katz-2024-platelet-rich-fibrin-hemostatic-agent-dental-extractions|Platelet-rich fibrin as a hemostatic agent in dental extractions in patients taking anticoagulants or antiplatelet medication: a systematic review]] |
 | [[katz-2025-bleeding-risk-machine-learning-antithrombotic|Evaluation of postoperative bleeding risk after dental extractions in patients on antithrombotic medication: A comparison of machine learning and clinical experience]] |
 | [[kaya-2025-postoperative-bleeding-pain-doac-extraction|Evaluation of postoperative bleeding and pain following tooth extraction in patients using direct oral anticoagulants: a prospective case-control study with blinded evaluation]] |
