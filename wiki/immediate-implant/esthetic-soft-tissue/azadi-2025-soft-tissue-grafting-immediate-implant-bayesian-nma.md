@@ -36,8 +36,9 @@ CTG만 STT 유의 증가; SUCRA 순위 CTG ≫ MIBL·KTW·STT·PH·MGML, 단층 
 PICO: in patients with non-restorable teeth receiving immediate dental implants, which adjunctive soft-tissue graft (autogenous/allogenous/xenogenous) best achieves desired hard/soft tissue outcomes vs no graft. 21 RCTs analyzed in Bayesian random-effect network meta-analysis. Outcomes: PES, MIBL, BBT, KTW, STT, PH, MGML (12-24 mo for MIBL, 6-12 mo for others).
 
 ## Key Contributions
-- 핵심 데이터는 Results 섹션 참조.
-- 자세한 contribution은 원문 Introduction/Discussion 참고.
+- Compares CTG, L-PRF, allogenic and xenogenic soft-tissue grafts at immediate implant placement in one Bayesian network (21 RCTs; 7 outcomes).
+- No significant difference between graft types on any investigated clinical outcome; only CTG gained significantly more soft-tissue thickness than no graft.
+- Rankings are not evidence of superiority: the authors state no clinical recommendation can be drawn and CTG is only a suggestion (e.g. thin soft tissue).
 
 ## Methodology
 PubMed/Scopus/WoS search; only RCTs; Bayesian random-effect NMA; SUCRA ranking. Risk of bias assessed. Search to identify all immediate implant placement studies comparing different soft tissue grafting materials.
@@ -49,6 +50,11 @@ PubMed/Scopus/WoS search; only RCTs; Bayesian random-effect NMA; SUCRA ranking. 
 - Uni-layer xenogenic collagen matrix ranked best for PES.
 - No significant difference among grafting materials for most outcomes.
 
+## Limitations
+- Certainty of evidence graded low to very low for some comparisons (imprecision, risk of bias).
+- Sparse, unbalanced network: many comparisons have no data.
+- Mostly short follow-up, which limits generalizability.
+
 ## Clinical Relevance
 즉시식립 시 연조직 두께가 얇은 케이스만 CTG 우선 고려; 그 외에는 이종 콜라겐 매트릭스 등 대체재로도 PES 등 심미 결과 충분히 확보 가능. 환자 부담(2차 술부)을 줄이는 의사결정 근거.
 
@@ -57,5 +63,5 @@ PubMed/Scopus/WoS search; only RCTs; Bayesian random-effect NMA; SUCRA ranking. 
 - [[immediate-implant/esthetic-soft-tissue/hamilton-2023-type1a-immediate-implant-immediate-loading-esthetic-sr-ma]] — Type 1A 심미부위 선택기준
 
 ## Sources
-- Source: 
+- Source: `sources/azadi-2025-soft-tissue-grafting-immediate-implant-bayesian-nma.md`
 - PDF: `azadi-2025-soft-tissue-grafting-immediate-implant-bayesian-nma.pdf`
