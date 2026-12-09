@@ -360,7 +360,7 @@ Liu 2025 ([[immediate-implant/liu-2025-iip-iipp-classification-surgical-restorat
 - [[implants/loading-protocol/chidagam-2017-immediate-versus-delayed-loading-implant]] — 하악 제1대구치 부하 시기 RCT(n=20)이나 페이지에 발치와 즉시식립 여부가 명시되지 않아 즉시식립 사다리에 넣지 않음.
 - [[immediate-implant/ron-canelos-2026-immediate-versus-delayed-dental-implant]] — umbrella review **프로토콜**(결과 없음 — 근거로 인용하지 않는다).
 - [[immediate-implant/romito-2026-placement-timing-edentulous-maxilla-pro]] — 무치악 상악 PRO/ClinRO 지도화, 시기 비교 연구 없음.
-- [[immediate-implant/socket-shield/badawy-2026-socket-shield-delayed-ridge-change-rct]] — 즉시식립 없는 SST(지연), 초록에 정량 결과 없음.
+- [[immediate-implant/socket-shield/badawy-2026-socket-shield-delayed-ridge-change-rct]] — 즉시식립 없는 SST(지연), 80명: 협측벽 높이·치조제 폭 흡수가 자연치유보다 적음(p<0.05); 초록에 효과 크기 없음.
 - [[immediate-implant/gap-grafting/pliatkute-2025-prf-immediate-implant-gap-sr]] — 초록에 정량 결과 없음.
 - [[immediate-implant/anatomic-assessment/khalifah-2026-double-expansion-ridge-split-narrow-rct]] — 좁은 치조제 분할, 즉시식립 결정과 무관.
 - 그 밖의 미인용 즉시식립 SR/RCT(~64편: Esposito 2010 Cochrane, Lang 2012, Pommer 2021, Puisys 2022, Gjelvold 2021, Asghar 2023, Francisco 2021, 감염 socket MA 다수, SST RCT 다수 등)는 라우팅 표의 형제 overview가 깊이를 담당한다 — 사다리 rung을 바꾸지 않는 한 여기서 재인용하지 않는다.
