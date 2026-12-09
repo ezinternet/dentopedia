@@ -2,7 +2,7 @@
 title: "라미네이트 비니어 — 재료 선택·생존율·적응증·접착 프로토콜 종합"
 authors: Synthesis (Damian Lee)
 year: 2026
-date: 2026-06-15
+date: 2026-12-09
 doi: N/A
 source: N/A
 category: overviews
@@ -27,6 +27,7 @@ tags: [veneer, laminate-veneer, feldspathic, lithium-disilicate, zirconia, survi
 > - 제작기법이 HF 에칭 시간을 결정 — 백금박 120초, refractory die 90초(9.6% HF); 150초는 추가 이득 없음(Gonzalez-Martin 2024 SEM) → 기공 처방을 술자에게 통보 필요.
 > - 결합강도(Hajeer 2026 in-vitro): LDS 25.4 MPa vs 투명 지르코니아 12.1 MPa(약 2배); 법랑질 21.1 vs 복합레진 코어 11.3 MPa — LDS는 HF 에칭 + 실란화, 지르코니아는 silica network 없어 MDP에 의존.
 > - 복합레진 비니어: 88% 생존(direct 91% > indirect 84%, Lim 2023) — 가역성·수리성 필요 시 옵션이나 유지 부담 큼; 지르코니아는 단기 100%지만 장기(≥5년) 임상 데이터 부재.
+> - **[2026-12-09] 지르코니아 라미네이트 3년 임상 (Maroiu 2026, retrospective, 환자 11명·수복물 100개)**: 리튬실리케이트 개질 지르코니아 (Biomic LiSi Connect; 50 µm 샌드블라스트 → HF 20초 → 실란 → 이중중합 시멘트) vs LDS 비니어·부분피개 수복물 — 교체 없는 생존 양군 100%이나 **탈락 지르코니아 6/50 (12%) vs LDS 0/50** (모두 재접착), 과민 18% vs 6%, 파절·칩핑 0. 기존 "지르코니아 2.6년 합병증 0%"(Klein 2025)를 보정하고, Hajeer 2026의 접착강도 열세 (12.1 vs 25.4 MPa)가 임상 탈락으로 나타날 수 있음을 시사. 단 환자 11명 (탈락 6건이 5명에 몰림)·통계검정 없음·단일 기관.
 > - 무삭제(No-Prep) vs 통상(Conventional) 적응증(Chandode 2026): 둘 다 생존 91~100%(무삭제 평균 ~97% vs 통상 ~92%, 법랑질 접착 시 무삭제 성공률 최대 97.4%); 단 내인성 변색·부정정렬·큰 형태 수정은 무삭제 부적응(overcontour 위험) → 경쟁이 아닌 상호보완, 법랑질 중심 환자별 선택.
 > - 최소삭제 장기 실증(Reis 2025 case report): 법랑질 한정 ~0.2mm 치경부 삭제 + <0.5mm thin 장석 라미네이트가 12년+ 추적에서 파절·우식·과민·재수복 0 — Axis 3 최소침습 원칙(법랑질 confinement·≥50% 법랑질 본딩·≥70% 법랑질 변연)의 single-case 장기 근거.
 > - 제작 방식 축 확장(Basheer 2026 scoping, 30편·대부분 in-vitro): CAD/CAM 절삭과 3D 프린팅 적층 모두 임상 허용 변연적합(<120µm) 달성 — 밀링 LDS가 강도·색안정성 우수(빠름, 45~90분), 3D 프린팅은 적합·맞춤성 우수(특히 비니어, 단 90~150분·경도/색안정성 낮음); 비니어가 3D 프린팅 최대 기회 영역이나 장기 임상시험 부재.
@@ -80,7 +81,7 @@ The evidence converges on a counterintuitive but practically important finding: 
 
 9. **Resin composite laminate veneers show 88% pooled survival but require active maintenance; direct (91%) outperforms indirect (84%).** Lim et al. (2023), in the only SR+MA dedicated to composite veneers (7 studies, 24–97 months), identified surface roughness, color mismatch, and marginal discoloration as the dominant complications — all clinically manageable without replacement but demanding monitoring. [확인]
 
-10. **Zirconia laminate veneers show 100% survival and 0% complication at 2.6 years but have no long-term (≥5 year) clinical data.** Klein et al. (2025) included zirconia in the SR+MA but noted that the available evidence is short-term only, precluding long-term planning decisions. Hajeer et al. (2026) adds an in-vitro bonding caveat (12.1 MPa vs LDS 25.4 MPa). Zirconia remains a promising but unvalidated long-term option as of 2026. [확인]
+10. **Zirconia laminate veneers show 100% survival and 0% complication at 2.6 years but have no long-term (≥5 year) clinical data.** Klein et al. (2025) included zirconia in the SR+MA but noted that the available evidence is short-term only, precluding long-term planning decisions. Hajeer et al. (2026) adds an in-vitro bonding caveat (12.1 MPa vs LDS 25.4 MPa). Zirconia remains a promising but unvalidated long-term option as of 2026. [확인] A 3-year retrospective series ([[veneers/maroiu-2026-zirconia-vs-lds-veneers-partial-coverage-3year-retrospective]]; 11 patients, 50 lithium-silicate-modified zirconia vs 50 LDS veneers and partial-coverage restorations) kept 100% survival without replacement in both arms but recorded **debonding in 6/50 zirconia (12%, 95% CI 5.6–23.8) vs 0/50 LDS**, all recemented, plus hypersensitivity 18% vs 6%. That qualifies the "0% complication" reading. The series is small and descriptive: the six debondings were clustered in 5 of 7 zirconia patients, and there were no between-group tests.
 
 ---
 
@@ -95,7 +96,7 @@ The most comprehensive cross-material comparison is Klein et al. (2025): 29 stud
 | Feldspathic | 96.13% | ~10.4 years | 87% (82–93%) at 9 yr |
 | LRGC (leucite) | 93.70% | ~10.4 years | — (grouped as "glass-ceramic" 94%) |
 | Lithium disilicate (LDS) | 96.81% | ~10.4 years | — |
-| Zirconia | 100% | 2.6 years only | — |
+| Zirconia | 100% | 2.6 years (Klein 2025); 3 years, n=50 (Maroiu 2026) | — |
 | All ceramic (pooled) | — | — | 89% (84–94%) at 9 yr |
 
 Note: Morimoto (2016) survival values appear lower than Klein (2025) partly due to different follow-up periods and how study arms were pooled. No material difference is statistically significant in either SR+MA by metaregression.
@@ -125,7 +126,7 @@ Klein et al. (2025) is uniquely granular, separating technical, esthetic, and bi
 | Feldspathic | 41.48% | 19.64% | 6.51% |
 | LRGC | 29.87% | 17.89% | 4.4% |
 | LDS | 6.1% | 1.9% | 0.45% |
-| Zirconia | 0% | 0% | 0% (2.6 yr) |
+| Zirconia | 0% | 0% | 0% (2.6 yr, Klein 2025); debonding 12% at 3 yr (Maroiu 2026, n=50) |
 
 The technical complication rate differential between feldspathic (41.48%) and LDS (6.1%) — nearly 7-fold — at 10 years is the single most clinically impactful quantitative finding in this body of literature. Even accounting for the modest survival difference, a patient with feldspathic veneers is far more likely to require intervention (repair, re-cementation, re-polishing) than one with LDS over a decade.
 
@@ -221,7 +222,7 @@ Hajeer et al. (2026), in-vitro SR+MA of 6 studies (1,936 screened records; light
 | Composite core substrate | 11.3 MPa |
 | Heterogeneity (I²) | 98.2% |
 
-The mechanistic explanation: LDS surface has a silica network susceptible to HF dissolution → microporous etched surface → silane coupling → high-strength micromechanical bond. Zirconia lacks a silica network; bonding relies on MDP phosphate monomer chemical adhesion without the micromechanical component, capping bond strength at roughly half that of LDS.
+The mechanistic explanation: LDS surface has a silica network susceptible to HF dissolution → microporous etched surface → silane coupling → high-strength micromechanical bond. Zirconia lacks a silica network; bonding relies on MDP phosphate monomer chemical adhesion without the micromechanical component, capping bond strength at roughly half that of LDS. The first clinical signal consistent with this gap is Maroiu 2026: zirconia veneers debonded in 12% vs 0% for LDS over 3 years, even with a lithium-silicate surface modification and HF/silane conditioning (Biomic LiSi Connect, air abrasion 50 µm, HF 20 s, Monobond Plus, dual-cure Variolink DC). It is retrospective, has 11 patients and no statistical comparison, and does not prove causation.
 
 A second cementation axis is optical, not mechanical: Sharma et al. (2026), an in-vitro SR of 10 spectrophotometric studies, reframes the resin luting cement as an active optical component of the cemented veneer — white-opaque/high-chroma cements drive the final color difference above the ΔE ≈ 3.3 acceptability threshold, an effect amplified in thin (0.3–0.5 mm) and high-translucency veneers, while try-in pastes poorly predict the cured cement (ΔE 0.32–11.49). This means thin/high-translucency veneers (the same ones favored by minimally invasive philosophy in Axis 3) carry a heightened shade-control burden, and shade selection should not rely on try-in paste alone.
 
@@ -260,6 +261,7 @@ Alghauli et al. (2025), a SR+MA, found that RMC (polymer-infiltrated ceramic net
 - [[veneers/morimoto-2016-feldspathic-glass-ceramic-veneer-survival-sr-ma]] — first comprehensive SR+MA for ceramic veneer survival (13 studies, 89% at 9 years); backbone of Morimoto-referenced data in El-Mowafy 2018
 - [[veneers/albanesi-2016-incisal-coverage-ceramic-laminate-veneer-sr-ma]] — focused SR+MA on incisal coverage design; OR 1.25 NS; defines the evidence basis for preparation design flexibility
 - [[veneers/lim-2023-resin-composite-laminate-veneer-survival-sr-ma]] — only SR+MA dedicated to composite veneer survival; establishes 88% pooled rate and direct vs indirect gap
+- [[veneers/maroiu-2026-zirconia-vs-lds-veneers-partial-coverage-3year-retrospective]] — 3-year retrospective, 50 zirconia (lithium-silicate-modified) vs 50 LDS veneers/partial-coverage restorations; survival 100% both, debonding 12% vs 0%; clinical counterpart to Hajeer's bond-strength gap
 - [[veneers/hajeer-2026-lithium-disilicate-zirconia-veneer-retention-sr-ma]] — in-vitro SR+MA on LDS vs zirconia bond strength under light-cured cement; quantifies the adhesion advantage (25.4 vs 12.1 MPa) and substrate effect (enamel 21.1 vs composite 11.3 MPa)
 - [[veneers/rojas-rueda-2025-bonding-protocols-lithium-disilicate-veneers]] — narrative review of 8 case reports + 1 two-year case; procedural HF/silane/adhesive/rubber-dam bonding sequence for LDS veneers (HF 20 s for LDS); qualitative only, complements Hajeer's in-vitro bond strengths with the clinical step-by-step
 - [[veneers/ali-2023-conventional-minimally-invasive-veneers-sr]] — SR comparing conventional vs minimally invasive preparation; MPV equal or superior by survival; defines the ultra-thin (0.2–0.3 mm) category
