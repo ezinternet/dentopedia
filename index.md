@@ -1511,6 +1511,8 @@ tags: []
 - [[veneers/el-sheikh-2024-laser-debonding-ultrathin-occlusal-veneers]] — Er;Cr:YSGG 레이저 탈접(Laser Debonding) in vitro: 탈접 시간 재료 간 동등(~87초, p=0.995), GC Initial LiSi 60% 파절·균열 vs. Emax·지르코니아 손상 0%
 
 ## 치과재료 (Dental Materials)
+- [[dental-materials/zirconia/hussein-2026-gradient-vs-monolithic-zirconia-antagonist-wear-rct]] — 그라디언트(다층) 지르코니아 vs 풀스트렝스 단일체 지르코니아 대합 법랑질 마모 RCT (rct, 2026, n=26): 12개월 RMS 97.2 vs 68.77 μm (p=0.0046), 양군 동일 교합면 연마; 6개월은 NS (초록 p=0.0119는 본문 표 p=0.1081과 불일치); 크라운 마모 차이 없음
+- [[dental-materials/zirconia/mao-2024-antagonist-enamel-wear-zirconia-lds-nma]] — 대합 법랑질 마모 임상 네트워크 메타분석 (sr+ma, 2024, 7편·크라운 261개, 초록만): 자연치 대비 평균 수직 손실 금속-도재 +82.5 µm [54.4; 110.6], 지르코니아 +40.1 µm [22.2; 58.0], 리튬 디실리케이트 +5.0 µm [−48.2; 58.1] (유의하지 않음)
 - [[dental-materials/schenkel-2019-dental-cavity-liners-composite-restorations-sr]] — Schenkel 2019 · sr+ma · 라이너를 컴포지트 밑에 깔아도 술후 과민증·수명 개선 근거 없음(low-quality) → 라이너 통상 사용 적응증 약함 (DOI 10.1002/14651858.CD010526.pub3)
 - [[dental-materials/mukaibo-2026-peek-plasma-mma-luting-bond-strength]] — Mukaibo 2026 · in-vitro · PEEK에 MMA계 luting(Super-Bond·Beautylink) 접착 — 샌드블라스팅+플라즈마 표면처리가 결합강도·내구성 향상 (DOI 10.3390/bioengineering13050507)
 - [[dental-materials/lee-2023-alkasite-glass-ionomer-fluoride-antibacterial]] — Seung-Eun Lee 2023 (대한치과의사협회지) · in-vitro · Cention N(alkasite) vs Fuji IX GP·Fuji II LC: 3개월 지속 불소 유리 + 항균성 보유, pH 최고; 단 S. mutans 항균력은 GIC보다 낮고 불소 유리량은 Fuji IX GP가 최다
