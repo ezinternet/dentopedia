@@ -13,7 +13,7 @@ source_collection: external
 tags: [crestal-bone-loss, soft-tissue-thickening, allogenic-membrane, matching-connection, internal-hex, prospective]
 relations:
   - type: reinforces
-    target: terzioglu-2024-effect-supracrestal-tissue-height-marginal
+    target: terzioglu-2024-supracrestal-height-marginal-bone-level-crestal-subcrestal
 ---
 
 ## Three-line Summary
@@ -63,7 +63,7 @@ This prospective controlled clinical trial followed 103 patients receiving 103 i
 
 ## Related Papers
 
-- [[implants/mbl/terzioglu-2024-effect-supracrestal-tissue-height-marginal]] — independent RCT: thin supracrestal tissue (STH ≤ 3 mm) with equicrestal placement maximizes MBL in platform-switched implants; independently confirms the thin-tissue risk direction reported here (typed `reinforces` edge).
+- [[implants/mbl/terzioglu-2024-supracrestal-height-marginal-bone-level-crestal-subcrestal]] — independent RCT: with STH ≤2 mm, crestal placement lost more mesial bone at 6 months than with STH >2 mm (abstract-only); same thin-tissue risk direction as reported here (typed `reinforces` edge).
 - [[overviews/platform-switching-marginal-bone-preservation-synthesis]] — synthesis of the horizontal-offset (platform switching) route to MBL preservation; this trial supplies the matching-connection, soft-tissue-thickening counterpart.
 - [[implants/mbl/schwarz-2013-implant-abutment-connection-platform-switching]] — Camlog consensus on connection type and microgap/collar position as crestal-bone variables; here the connection is held constant and soft tissue is varied instead.
 - [[overviews/peri-implant-emergence-profile-soft-tissue-conditioning-overview]] — soft-tissue conditioning context in which mucosal thickening is evaluated as a crestal-bone modifier.
