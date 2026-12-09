@@ -1,0 +1,17 @@
+Title: Dental human enamel wear caused by ceramic antagonists: A systematic review and network meta-analysis.
+Authors: Flores-Ferreyra BI, Argueta-Figueroa L, Torres-Rosas R, Carrasco-Gutiérrez RG, Casillas-Santana MA, Moyaho-Bernal MA
+Journal: J Prosthodont Res 2025 Apr 14;69(2):153-162 (e-pub 2024-06-26)
+DOI: 10.2186/jpr.JPR_D_23_00263
+PMID: 38925985
+Note: Abstract only (no PMC full text available). Source: PubMed record.
+
+PURPOSE: Fixed restorations and dental enamel have different structures that produce different wear on opposing teeth, resulting in clinical problems. Therefore, it is necessary to determine the type of restoration that causes less wear on naturally opposing teeth to make recommendations. The objective of this study was to systematically analyze the evidence from observational studies and clinical trials on enamel wear in different ceramic restorations.
+
+STUDY SELECTION: The designs of the included studies were randomized clinical trials (RTCs), non-randomized clinical trials (non-RTCs), and observational studies (OS). The studies must answer the research question, be available in full text, be written in English or Spanish, and have had at least six months of follow-up. Protocol number: CRD42023397759.
+
+RESULTS: After screening 499 records, 20 RCTs were subjected to data extraction, 10 were excluded, 10 were included in the systematic review, and only 5 were included in the network meta-analysis. The risk of bias assessment reported moderate to high risk of bias, quality, and certainty of evidence was evaluated and rated as moderate. Network meta-analysis showed higher enamel wear was observed in natural dental enamel against metal-ceramic antagonists.
+
+CONCLUSIONS: Enamel wear occurs in all teeth, even when the antagonist is a natural tooth. The wear is larger on surfaces with the ceramic crown antagonists studied (metal-ceramic, glazed zirconia, and polished zirconia). It is necessary to conduct additional clinical trials with larger follow-up periods and sample sizes.
+
+Keywords: Ceramic crowns; Feldspathic; Lithium disilicate; Metal-ceramic; Zirconia
+MeSH: Humans; Dental Enamel; Ceramics; Tooth Wear
