@@ -15,20 +15,20 @@ tags: [navigation, category-index, zirconia]
 > [!summary] 한국어 핵심요약
 > - **분야**: 치과재료·지르코니아
 > - **범위**: Dental zirconia (Y-TZP/3Y/4Y/5Y, monolithic) — material types/processing, strength/defects, antagonist enamel wear, LTD/aging, survival/clinical, bonding & saliva-contamination cleaning (Ivoclean/primers/MDP), grinding/polishing/glazing
-> - **수록 논문**: 114편
+> - **수록 논문**: 115편
 
 ## Three-line Summary
 
 **Scope**: Dental zirconia (Y-TZP/3Y/4Y/5Y, monolithic) — material types/processing, strength/defects, antagonist enamel wear, LTD/aging, survival/clinical, bonding & saliva-contamination cleaning (Ivoclean/primers/MDP), grinding/polishing/glazing
-**Indexed papers**: 114 papers in `wiki/dental-materials/zirconia/`.
+**Indexed papers**: 115 papers in `wiki/dental-materials/zirconia/`.
 
 ## 세줄요약
 
 **분야**: 치과재료·지르코니아
-**수록 논문**: 114편
+**수록 논문**: 115편
 **하위 카테고리**: 없음
 
-## Papers in this Category (114)
+## Papers in this Category (115)
 
 | Paper |
 |---|
@@ -43,6 +43,7 @@ tags: [navigation, category-index, zirconia]
 | [[atoche-socola-2021-cleaning-zirconia-microshear|Microshear bond strength of dual-cure resin cement in zirconia after different cleaning techniques: an in vitro study]] |
 | [[awad-2022-mdp-cleaner-contaminated-zirconia|10-MDP-Containing Cleaner Improves Bond Strength to Contaminated Monolithic Zirconia]] |
 | [[badawy-2025-enamel-wear-zirconia-endocrowns-2year|Two-Year Clinical Evaluation of Enamel Wear Antagonistic to Polished and Glazed Monolithic Zirconia Endocrowns]] |
+| [[bakitian-2026-multilayer-zirconia-mechanical-properties-factors-sr|Influence of manufacturer, laboratory, clinical, and aging-related factors on the mechanical properties of multilayered zirconia: a systematic review of laboratory studies]] |
 | [[ban-2023-dental-zirconia-types-development-review|Dental Zirconia Types and Development History]] |
 | [[bomicke-2026-ceramic-crowns-sleep-bruxism-rct|Ceramic crowns and sleep bruxism: 3-year results of a randomized controlled trial]] |
 | [[caglar-2018-the-effect-of-various-polishing|The effect of various polishing systems on surface roughness and phase transformation of monolithic zirconia]] |
