@@ -17,7 +17,7 @@ tags: [overview, zirconia, monolithic-zirconia, antagonist-wear, enamel-wear, po
 
 > [!summary] 한국어 핵심요약
 > - **결론**: 단일체 지르코니아 (monolithic zirconia)의 대합치 법랑질 마모 (antagonist enamel wear)는 **재료의 경도가 아니라 접촉 표면의 거칠기가 결정**한다. 잘 연마된 지르코니아는 장석계 도재 (feldspathic porcelain)·전장 도재보다 대합치를 훨씬 덜 마모시키고, 임상적으로 허용 범위 안이다.
-> - **단, "자연치보다 덜 마모시킨다"는 과장이다.** 임상 근거는 자연치-자연치 접촉보다 **약간 더 많음**을 가리킨다 — 임상시험 네트워크 메타분석 (Network Meta-Analysis, NMA) Mao 2024 (7편·크라운 261개, ≤24개월, 초록만): 자연치 대비 평균 수직 손실 **+40.1 µm [22.2; 58.0]**; Bömicke 2025 (5년) 77 vs 54 μm; Solá-Ruíz 2020 SR+MA (AMSTAR-2 high, Shah 2024 경유)도 시간 경과에 따라 마모 증가 (최대 6.13 μm/월). **반대 근거 1편**: Woraganjanaboon 2025 RCT (n=24, 2년, 초록만) — 연마한 5Y-TZP·LDS 크라운의 대합 법랑질 부피 손실이 반대측 자연치-자연치와 차이 없음 (지르코니아 0.042 vs 0.046 mm³, P>.05). 부피 지표·소표본·연마 프로토콜 미기재라 다수 근거를 뒤집지는 못하지만, "잘 연마하면 자연치 수준"의 가능성은 열어 둔다.
+> - **단, "자연치보다 덜 마모시킨다"는 과장이다.** 임상 근거는 자연치-자연치 접촉보다 **약간 더 많음**을 가리킨다 — 임상시험 네트워크 메타분석 (Network Meta-Analysis, NMA) Mao 2024 (7편·크라운 261개, ≤24개월, 초록만): 자연치 대비 평균 수직 손실 **+40.1 µm [22.2; 58.0]**; Flores-Ferreyra 2025 SR+NMA (RCT 10편, 초록만, 수치 없음)도 금속-도재 > 글레이즈·연마 지르코니아 > 자연치 방향; Bömicke 2025 (5년) 77 vs 54 μm; Solá-Ruíz 2020 SR+MA (AMSTAR-2 high, Shah 2024 경유)도 시간 경과에 따라 마모 증가 (최대 6.13 μm/월). **반대 근거 1편**: Woraganjanaboon 2025 RCT (n=24, 2년, 초록만) — 연마한 5Y-TZP·LDS 크라운의 대합 법랑질 부피 손실이 반대측 자연치-자연치와 차이 없음 (지르코니아 0.042 vs 0.046 mm³, P>.05). 부피 지표·소표본·연마 프로토콜 미기재라 다수 근거를 뒤집지는 못하지만, "잘 연마하면 자연치 수준"의 가능성은 열어 둔다.
 > - **리튬 디실리케이트 (Lithium Disilicate, LDS)보다 덜 마모시킨다는 근거는 없다.** Mao 2024 NMA: 자연치 대비 금속-도재 +82.5 > 지르코니아 +40.1 > LDS +5.0 µm (LDS는 자연치와 유의차 없음, [−48.2; 58.1]). León Velastegui 2022 SR+MA 선형 마모도 장석계 8.9149 > 지르코니아 0.2574 > LDS 0.0189 μm. in vitro (Lawson 2014)에서는 연마 시 0.33 vs 0.36 mm³로 대등. 위키의 기존 "Zr < LDS" 서술은 2026-12-09 교정됨.
 > - **연마 (polishing) vs 글레이즈 (glazing)**: in vitro 6편 중 5편이 연마 < 글레이즈 (Janyavula 2013, Park 2014 1.11 vs 3.07 mm³, Lawson 2014, Steiner 2024, Tachibana 2021). 기전: 얇은 글레이즈층은 수개월 내 닳아 그 아래 거친 기질이 노출된다.
 > - **반대 결과 1편**: Alfrisany 2019 — 인공 법랑질 (steatite) 대합에서 연마 0.09 vs 글레이즈 0.02 mm³. 대합재가 실제 법랑질이 아니라는 한계.
@@ -32,7 +32,7 @@ tags: [overview, zirconia, monolithic-zirconia, antagonist-wear, enamel-wear, po
 
 ## Three-line Summary
 
-Synthesis of 18 wiki pages that measured or reviewed antagonist enamel wear against zirconia (3 systematic-review tier, 6 clinical, 7 in vitro, 2 narrative reviews), plus 4 roughness-proxy papers: surface roughness of the contacting zirconia — not its hardness — is the dominant determinant of opposing enamel wear.
+Synthesis of 19 wiki pages that measured or reviewed antagonist enamel wear against zirconia (4 systematic-review tier, 6 clinical, 7 in vitro, 2 narrative reviews), plus 4 roughness-proxy papers: surface roughness of the contacting zirconia — not its hardness — is the dominant determinant of opposing enamel wear.
 
 Polished monolithic zirconia wears enamel far less than feldspathic/veneering porcelain and less than glazed zirconia in 5 of 6 in vitro studies (Park 2014: 1.11 vs 3.07 mm³), but clinically it mostly wears enamel slightly more than enamel-on-enamel (Mao 2024 clinical NMA: +40.1 µm [22.2; 58.0] vs natural teeth; Bömicke 2025: 77 vs 54 μm at 5 years; one 2-year RCT dissents for polished 5Y-TZP, Woraganjanaboon 2025: 0.042 vs 0.046 mm³, P>.05), it is not less abrasive than lithium disilicate (Mao 2024: LDS +5.0 µm, not different from enamel; León Velastegui 2022: 0.2574 vs 0.0189 μm), and the two small clinical grade comparisons conflict under identical polishing (Hussein 2026: gradient multilayer > 3Y-type, 97.2 vs 68.77 μm RMS at 12 months; Khan 2026 pilot: 3Y ≈ 5Y, P=.582), and the polish-vs-glaze gap vanished in the only clinical comparison (Badawy 2025: 0.422 vs 0.491 mm, p=0.108).
 
@@ -40,7 +40,7 @@ The robust clinical rule is to re-polish any ground zirconia surface with a zirc
 
 ## 세줄요약
 
-지르코니아 대합치 법랑질 마모를 측정·검토한 위키 페이지 18편 (SR 3, 임상 6, in vitro 7, 서술적 리뷰 2)과 거칠기 대리지표 4편 종합 — 대합치 마모를 결정하는 것은 지르코니아의 경도가 아니라 접촉 표면의 거칠기다.
+지르코니아 대합치 법랑질 마모를 측정·검토한 위키 페이지 19편 (SR 4, 임상 6, in vitro 7, 서술적 리뷰 2)과 거칠기 대리지표 4편 종합 — 대합치 마모를 결정하는 것은 지르코니아의 경도가 아니라 접촉 표면의 거칠기다.
 
 연마된 단일체 지르코니아는 장석계·전장 도재보다, 그리고 in vitro 6편 중 5편에서 글레이즈 지르코니아보다 대합치를 덜 마모시킨다 (Park 2014: 1.11 vs 3.07 mm³). 그러나 임상적으로는 대체로 자연치-자연치보다 약간 더 마모시키고 (Mao 2024 임상 NMA: 자연치 대비 +40.1 µm; Bömicke 2025 5년 77 vs 54 μm; 반대로 Woraganjanaboon 2025 2년 RCT는 연마 5Y-TZP가 자연치와 차이 없음), 리튬 디실리케이트보다 덜 마모시키지 않으며 (Mao 2024: LDS +5.0 µm, 자연치와 차이 없음; León Velastegui 2022), 동일 연마 조건의 등급 비교 소규모 임상시험 2편은 상충하며 (Hussein 2026: 그라디언트 다층 > 3Y 계열, 12개월 RMS 97.2 vs 68.77 μm; Khan 2026 파일럿: 3Y ≈ 5Y, P=.582), 유일한 임상 비교에서는 연마·글레이즈 차이가 사라졌다 (Badawy 2025: 0.422 vs 0.491 mm, p=0.108).
 
@@ -64,6 +64,7 @@ Three claims need to be kept apart, because the wiki has previously blurred them
 |---|---|---|
 | [[dental-materials/zirconia/shah-2024-enamel-wear-zirconia-umbrella-review]] | sr (umbrella of 4 SRs; no MA possible) | Polished < glazed; zirconia < feldspathic/metal-ceramic; León Velastegui 2022 linear wear feldspathic 8.9149 > zirconia 0.2574 > LDS 0.0189 μm; Solá-Ruíz 2020 SR+MA: zirconia crowns cause greater antagonist wear over time (max enamel 6.13 μm/month); Gou 2018: zirconia wear ≈ or > natural teeth. AMSTAR-2: 2 high, 2 critically low |
 | [[dental-materials/zirconia/mao-2024-antagonist-enamel-wear-zirconia-lds-nma]] | sr+ma (clinical NMA, 7 controlled trials, 261 crowns, ≤24 months) — **abstract only** | Mean vertical loss vs natural teeth: metal-ceramic +82.5 µm [54.4; 110.6], zirconia +40.1 µm [22.2; 58.0], LDS +5.0 µm [−48.2; 58.1] (ns). Surface finish, risk of bias and heterogeneity not reported in the abstract; authors flag small sample and few trials |
+| [[dental-materials/zirconia/flores-ferreyra-2025-antagonist-enamel-wear-ceramic-crowns-sr-nma]] | sr+ma (10 RCTs in SR, 5 in NMA, follow-up ≥6 months) — **abstract only** | Highest enamel wear against metal-ceramic; wear also greater against glazed *and* polished zirconia than enamel–enamel. No effect sizes in the abstract; risk of bias moderate–high, certainty moderate. Trial pool likely overlaps Mao 2024, so not independent confirmation |
 | [[dental-materials/zirconia/aljomard-2022-enamel-wear-monolithic-zirconia-sr-ma]] | sr+ma (25 in vitro studies; 3 pooled at 50 N, 240,000–250,000 cycles) | Enamel wear against monolithic zirconia within accepted levels; polished < glazed; surface texture is the key determinant. In vitro only |
 
 ### Tier 2 — Clinical studies
@@ -130,7 +131,7 @@ The wear mechanism is surface-driven, so the rule "polish, and re-polish after a
 |---|---|
 | In vitro polished < glazed (5 studies) vs clinical polished ≈ glazed (Badawy 2025) | In vivo glaze wears off within months and wear converges; the clinical study is small (n=20) and only 2 years |
 | Alfrisany 2019: polished > glazed | Antagonist was steatite, not enamel; polishing in that study did not fully restore smoothness. Treat as the outlier, not as a reversal |
-| Woraganjanaboon 2025 (polished 5Y-TZP = enamel–enamel at 2 years) vs Mao 2024, Bömicke 2025 and Khan 2026 (zirconia > enamel–enamel) | Different metric (volume vs vertical loss), small arms (n=12), and finish details not reported; the pooled and longer data still favour "slightly above physiological". Its result is consistent with the falling-rate reading if polish quality was high |
+| Woraganjanaboon 2025 (polished 5Y-TZP = enamel–enamel at 2 years) vs Mao 2024, Flores-Ferreyra 2025, Bömicke 2025 and Khan 2026 (zirconia > enamel–enamel) | Different metric (volume vs vertical loss), small arms (n=12), and finish details not reported; the pooled and longer data still favour "slightly above physiological". Its result is consistent with the falling-rate reading if polish quality was high |
 | Shah 2024 headline "polished Zr ≤ natural enamel" vs Solá-Ruíz 2020 and Bömicke 2025 (more wear than enamel) | The headline reflects León Velastegui's falling wear *rate* after break-in; cumulative wear is slightly above enamel-on-enamel |
 | Low volume loss but 100% enamel cracking (Stawarczyk 2013) | Hard, smooth surfaces may concentrate contact stress; volume loss alone underestimates damage. Single in vitro study — a signal, not a finding |
 
