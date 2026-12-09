@@ -84,7 +84,7 @@ tags: [navigation, category-index, mbl]
 | [[mortazavi-2021-bone-loss-tissue-bone-level-implants|Bone Loss in Tissue-Level vs. Bone-Level Implants: Systematic Review]] |
 | [[nam-2025-the-link-between-abutment-configuration|The link between abutment configuration and marginal bone loss in subcrestally placed posterior implant-supported restorations]] |
 | [[ng-2018-implant-tooth-proximity-bone-loss|Peri-implant inflammation and marginal bone level changes around dental implants in relation to proximity with and bone level of adjacent teeth]] |
-| [[nunes-2025-final-prosthetic-abutment-insertion-time-oaot|Final prosthetic abutment insertion time and peri-implant bone changes: A systematic review and meta-analysis]] |
+| [[nunes-2025-final-prosthetic-abutment-insertion-time-oaot|Final Prosthetic Abutment Insertion Time (One-Time Abutment Insertion Protocol Versus Conventional Protocol) and Related Outcomes: A Systematic Review of Randomized Controlled Trials with Meta-analysis]] |
 | [[oh-2002-causes-early-implant-bone-loss|The causes of early implant bone loss: myth or science?]] |
 | [[perezsayans-2022-impact-abutment-geometry-early-marginal|Impact of abutment geometry on early implant marginal bone loss. A double-blind, randomized, 6-month clinical trial]] |
 | [[pico-2019-abutment-height-implant-depth-thin-mucosa|Influence of abutment height and implant depth position on interproximal peri-implant bone in sites with thin mucosa: A 1-year randomized clinical trial]] |
@@ -99,7 +99,7 @@ tags: [navigation, category-index, mbl]
 | [[sahabi-2013-biomechanical-effects-platform-switching-two|Biomechanical effects of platform switching in two different implant systems: a three-dimensional finite element analysis.]] |
 | [[salamanca-2017-dental-implant-marginal-bone-level|Dental Implant Surrounding Marginal Bone Level Evaluation: Platform Switching versus Platform Matching-One-Year Retrospective Study]] |
 | [[salimi-2011-platform-switching-current-results|Platform switching: current results and trends in marginal bone preservation]] |
-| [[sanz-sanchez-2024-effect-one-time-abutment-placement-5year|Effect of One-Time Abutment Placement on Peri-Implant Hard and Soft Tissues: 5-Year Results of a Randomized Clinical Trial]] |
+| [[sanz-sanchez-2024-effect-one-time-abutment-placement-5year|The effect of one-time abutment placement on clinical and radiographic outcomes: A 5-year randomized clinical trial]] |
 | [[schwarz-2013-implant-abutment-connection-platform-switching|Impact of implant-abutment connection, positioning of the machined collar/microgap, and platform switching on crestal bone level changes. Camlog Foundation Consensus Report.]] |
 | [[scognamiglio-2026-influence-implant-type-clinical-radiologic|Influence of Implant Type on Clinical and Radiologic Outcomes: A Cross-Sectional Private Practice-Based Analysis]] |
 | [[solderer-2025-tissue-level-implant-bone-loss-factors|Retrospective assessment of biological and host factors on radiographic bone loss following tissue-level implant placement]] |
