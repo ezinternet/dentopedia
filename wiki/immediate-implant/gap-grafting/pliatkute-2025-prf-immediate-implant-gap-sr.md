@@ -1,9 +1,9 @@
 ---
 title: "Platelet-rich fibrin for peri-implant gap filling in immediate implant placement: A systematic review"
-authors: Pliatkute A et al.
+authors: "Pliatkute I, Pliavga V, Jakonyte A, Juodzbalys G"
 year: 2025
 date: 2025-01-01
-doi: null
+doi: 10.23736/S2724-6329.25.05171-X
 source: pliatkute-2025-prf-immediate-implant-gap-sr.md
 category: [immediate-implant/gap-grafting]
 evidence_level: sr
@@ -11,7 +11,7 @@ pdf_path: null
 pdf_filename: null
 source_collection: pubmed-abstract
 full_text: false
-pmid: pending
+pmid: "41378897"
 tags: [immediate-implant, gap-grafting, prf, systematic-review, abstract-only]
 relations:
   - type: extends
