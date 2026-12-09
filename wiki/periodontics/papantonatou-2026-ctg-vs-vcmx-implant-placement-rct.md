@@ -1,6 +1,6 @@
 ---
-title: "CTG vs VCMX Soft-Tissue Augmentation at Implant Placement: RCT"
-authors: "Papantonatou L et al."
+title: "Soft-Tissue Augmentation During Implant Placement in the Aesthetic Zone: Clinical, Radiographic, Histological and Patient-Reported Outcomes From a Randomised Controlled Trial Using Connective Tissue Graft and a Volume-Stable Collagen Matrix"
+authors: "Papantonatou L, Batas L, Delantoni A, Anagnostou E, Vouros I"
 year: 2026
 date: 2026-01-01
 doi: "10.1111/jcpe.70177"
@@ -12,49 +12,45 @@ tags: [CTG, VCMX, collagen-matrix, soft-tissue-augmentation, implant, aesthetic-
 relations:
   - type: reinforces
     target: elhadidy-2026-fla-vs-prf-vs-ctg-peri-implant-sta-rct
+pmid: "42521470"
 ---
-
 ## Three-line Summary
 
-3-arm RCT (J Clin Periodontol 2026): 25 patients; CTG vs volume-stable collagen matrix (VCMX) vs no augmentation at implant placement in the maxillary aesthetic zone; 6-month outcomes including clinical, CBCT, histological, and PROMs.
+Three-arm RCT (25 patients, 32 implants, anterior maxilla): volume-stable collagen matrix (VCMX), subepithelial connective tissue graft (CTG) or no augmentation at implant placement, assessed at 6 months.
 
-Both CTG and VCMX significantly increased soft-tissue thickness (STT) vs no augmentation; CTG superior to VCMX for thickness gain; histological integration favorable for both; CTG carries higher donor-site morbidity and lower patient willingness to repeat.
+Soft-tissue thickness gain was larger with VCMX (+1.64 mm) than with CTG (+0.93 mm) or control (+0.28 mm); at 6 months VCMX 2.55 mm exceeded CTG 2.06 mm (p=0.026) and control 1.53 mm.
 
-VCMX is a clinically effective, less invasive alternative to CTG for soft-tissue augmentation at implant placement, achieving meaningful thickness gains with reduced patient morbidity — though not reaching CTG's superior volume.
+Buccal bone thickness fell in all groups, so augmentation did not prevent remodelling; the trial is small, short and had baseline bone-thickness imbalance.
 
 ## 세줄요약
 
-3-arm RCT (J Clin Periodontol 2026): 25명; 미적 구역 임플란트 식립 시 CTG vs VCMX vs 무처치; 6개월 임상·CBCT·조직학·PROMs 종합.
+3군 무작위 임상시험(25명, 임플란트 32개, 상악 전치부): 식립 동시 볼륨안정 콜라겐 매트릭스 (Volume-stable Collagen Matrix, VCMX), 상피하 결합조직 이식 (Connective Tissue Graft, CTG), 무처치를 6개월 비교.
 
-CTG·VCMX 모두 무처치 대비 STT 유의 증가; CTG가 두께 획득에서 우월; 조직학적 통합 모두 양호; CTG는 공여부 이환율 높고 환자의 재시술 의향 낮음.
+연조직 두께 증가폭은 VCMX(+1.64 mm)가 CTG(+0.93 mm)·대조(+0.28 mm)보다 **컸고**, 6개월 두께도 VCMX 2.55 mm > CTG 2.06 mm (p=0.026) > 대조 1.53 mm.
 
-VCMX는 CTG의 부피에는 미치지 못하나 임상적으로 효과적인 저이환율 대안 — 미적 구역 임플란트에서 공여부 없는 연조직 보강의 현실적 선택지.
+협측골 두께는 전 군에서 감소해 증강이 골 개조를 막지 못했다; 소표본·단기 추적이며 기저 협측골 두께에 군간 차이가 있다.
+
+> **Correction (2026-12-09):** the earlier version stated that CTG was superior to VCMX for thickness gain. The trial found the opposite. Rechecked against the PMC full text (PMC13581467).
 
 ## Summary
 
-Papantonatou et al. (J Clin Periodontol 2026) conducted a 3-arm RCT at the Aristotle University of Thessaloniki comparing soft-tissue augmentation (STA) at the time of implant placement in the aesthetic zone: subepithelial connective tissue graft (SCTG), volume-stable collagen matrix (VCMX), or no augmentation (control). At 6 months, both CTG and VCMX significantly increased soft-tissue thickness (STT) vs control, with CTG achieving superior thickness. Histological analysis at 3 months showed favorable integration for both materials with adequate vascularization. BBT decreased in all groups. PROMs were comparable for pain between CTG and VCMX, but patient willingness to repeat the procedure was lower in the CTG group (donor-site morbidity). VCMX showed mild inflammation consistent with physiological remodeling.
-
-## Key Contributions
-
-- First 3-arm RCT combining clinical + CBCT + histology + PROMs for STA at implant placement
-- Both CTG and VCMX effective for STT gain vs no augmentation
-- CTG = superior thickness; VCMX = comparable PROMs, lower morbidity
-- Histological evidence of VCMX integration at 3 months — vascularization and remodeling confirmed
-- Clinical implication: VCMX is a valid patient-centered alternative when donor morbidity is to be minimized
+Both grafts increased soft-tissue thickness over no augmentation. The abstract describes the VCMX advantage over CTG as numerical, while the full-text results report a significantly higher 6-month thickness with VCMX (p=0.026). The authors note that this differs from the multicentre RCT of Cosyn et al. 2022, where CTG thickened more. Histology showed favourable integration of both materials; pain was comparable, willingness to repeat was lower after CTG.
 
 ## Methodology
 
-3-arm parallel RCT; Aristotle University Thessaloniki; maxillary anterior implant, ridge ≤6 mm; n=25 (CTG n=8, VCMX n=9, control n=8); STT by ultrasonography, BBT by CBCT; histological biopsy at 3 months; PROMs at 2 weeks; 6-month follow-up.
+Parallel three-arm RCT, Aristotle University of Thessaloniki; control n=8, CTG n=8, VCMX n=9 patients (12/10/10 implants). Soft-tissue thickness by ultrasonography, buccal bone thickness by CBCT, baseline and 6 months; biopsy at 3 months. Geistlich provided the matrix.
 
 ## Results
 
-| Outcome | CTG | VCMX | Control |
+| Outcome (6 months) | VCMX | CTG | Control |
 |---|---|---|---|
-| STT gain (6 months) | Greatest | Significant vs control | Reference |
-| BBT | Reduced | Reduced | Reduced |
-| Histology (3 months) | Well-organized CT | Remodeling, mild inflammation | — |
-| Donor-site morbidity | Yes | None | None |
-| Willingness to repeat | Lower | Comparable to VCMX | — |
+| Soft-tissue thickness (mm) | 2.55 | 2.06 | 1.53 |
+| Thickness gain (mm) | +1.64 | +0.93 | +0.28 (NS) |
+| Willingness to repeat | 87.5% | 66.7% | 88.9% |
+| Median pain at 10 days (/10) | 3 | 5 | 4 |
+| Healing complications | secondary healing 40% | impaired donor-site healing 25% | none |
+
+**Limitations:** small groups, 6-month follow-up, uneven implant distribution, baseline buccal-bone imbalance.
 
 ## Related Papers
 
