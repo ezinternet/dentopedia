@@ -1,0 +1,17 @@
+Comparative evaluation of the wear of polished opaque zirconia crowns, polished translucent zirconia crowns, and opposing natural teeth: A split-mouth clinical trial.
+
+Authors: Sehrish Khan, Veena Jain, Dheeraj Kumar Koli, Aditi Nanda
+Journal: J Prosthet Dent 2026 May;135(5):e116-e121 (epub 2025-11-10)
+DOI: 10.1016/j.prosdent.2025.10.038
+PMID: 41219104
+Source: PubMed abstract only (no PMC full text retrieved)
+
+STATEMENT OF PROBLEM: Wear of a restorative material or of natural teeth is inevitable, which can cause disruption of homeostasis of the stomatognathic system. How zirconias with different yttria contents affect the amount of wear on natural enamel antagonists remains unclear.
+
+PURPOSE: The purpose of this pilot, prospective, split-mouth clinical trial was to evaluate and compare the wear of polished opaque zirconia crowns (OZ), polished translucent zirconia (TZ) crowns and the opposing natural enamel.
+
+MATERIAL AND METHODS: A total of 11 participants requiring crowns on the bilateral mandibular first molars were recruited. Each participant was provided with 1 monolithic opaque zirconia crown (Lava Plus, 3 mol% yttria) and 1 monolithic translucent zirconia crown (Lava Esthetic, 5 mol% yttria) using a randomization table. Each crown was polished by using the same zirconia polishing kit (EVE Diacera; EVE Ernst Vetter) and following standard protocol before cementation. Restored and opposing arch impressions were made immediately after cementation (baseline) and 1 year after cementation. Scanned casts were superimposed over each other using a 3-dimensional (3D) software program to evaluate wear on the OZ crowns, TZ crowns, the natural enamel opposing OZ crowns in the premolar and molar region (NE-OZ-PM and NE-OZ-M), the natural enamel opposing TZ crowns in the premolar and molar region (NE-TZ-PM and NE-TZ-M), and the natural enamel opposing natural enamel in the molar and premolar regions (NE-M and NE-PM). Data were summarized as mean and standard deviation for each region. Approximate normality was tested by using Shapiro-Wilk test. The repeated-measure ANOVA with Bonferroni post hoc adjustments was used to compare differences in the mean between various regions (alpha=.05).
+
+RESULTS: Wear of NE-OZ-M and NE-TZ-M was statistically higher than wear of NE-M (P<.001, CI=-12.17 to 21.94 and P<.001, CI=-12.52 to 22.09 respectively). The mean wear of OZ crowns was statistically similar to that of the TZ crowns (P=.64), and the mean wear of NE-TZ-M was statistically similar to the mean wear of NE-OZ-M (P=.582, CI=-1.2 to 0.74).
+
+CONCLUSIONS: Wear was found with both OZ and TZ crowns over time. OZ and TZ crowns were associated with more wear of the opposing enamel as compared with wear of natural enamel opposing natural enamel.
