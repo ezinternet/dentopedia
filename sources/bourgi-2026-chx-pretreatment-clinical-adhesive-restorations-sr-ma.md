@@ -35,6 +35,8 @@ GRADE: Retention and postoperative sensitivity = moderate certainty (imprecision
 Conclusion: CHX pretreatment (0.2–2%) does not improve clinical performance of adhesive restorations vs control in terms of retention, sensitivity, or secondary caries. MMP inhibitory effect demonstrated in vitro does not translate to measurable clinical advantage with current etch-and-rinse adhesives. CHX may still be considered for antimicrobial purposes or high-caries-risk patients.
 
 
+> [!note] Follow-up range and application time differ within the paper: the abstract says 6 months–4 years and 15–30 s; the full text reports included follow-ups from 1 week to 4 years (pooled as <6 and ≥6 months) and 15–60 s in its discussion. The primary outcomes were assessed at ≥6 months.
+
 ## Why Ingested
 
 This SR+MA directly tests whether in vitro MMP-inhibition by CHX translates to clinical advantage in adhesive restorations — a question left open by earlier mechanistic reviews in the wiki. The null result (no benefit for retention, sensitivity, or secondary caries across 11 RCTs) challenges the rationale for routine CHX pretreatment and complements [[resin-bonding/kiuru-2021-mmp-inhibitors-dentin-bonding-sr-ma]], which established the in vitro MMP-inhibitory evidence base this paper now clinically refutes.
