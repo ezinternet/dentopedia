@@ -62,7 +62,7 @@ FGG는 XCM* 대비 각화점막폭 1.47 mm 우위.
 | Comparison | n RCTs | Pooled MD (mm) | 95% CI | P-value | Interpretation |
 |---|---|---|---|---|---|
 | XCM* vs CTG | 9 | −0.27 | −0.49 to −0.05 | 0.01 | CTG significantly superior |
-| VCMX vs CTG | subset | −0.02 | −0.17 to +0.22 | 0.83 | No significant difference |
+| VCMX vs CTG | subset | 0.02 | −0.17 to +0.22 | 0.83 | No significant difference |
 
 ### Keratinized Mucosa Width (KMW) — XCM* vs FGG
 
