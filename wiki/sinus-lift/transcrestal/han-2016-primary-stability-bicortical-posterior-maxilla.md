@@ -1,6 +1,6 @@
 ---
 title: "Primary implant stability in a bone model simulating clinical situations for the posterior maxilla: an in vitro study"
-authors: "Han HC, Lee JH, Kim MJ, Woo JH, Kim HS, Kim DY"
+authors: "Han HC, Lim HC, Hong JY, Ahn SJ, Han JY, Shin SI, Chung JH, Herr Y, Shin SY"
 year: 2016
 date: 2016-08-30
 doi: 10.5051/jpis.2016.46.4.254
