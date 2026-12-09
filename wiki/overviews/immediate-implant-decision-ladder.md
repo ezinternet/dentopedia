@@ -2,7 +2,7 @@
 title: "Immediate Implant Placement — Decision Ladder (Type 1 vs 2/3/4, IIPP, Socket Shield)"
 authors: Synthesis (Damian Lee)
 year: 2026
-date: 2026-12-08
+date: 2026-12-09
 doi: N/A
 source: N/A
 category: overviews
@@ -24,8 +24,9 @@ tags: [immediate-implant, type-1, iipp, socket-shield, esthetic-zone, loading, d
 > - 오판 패턴 1: "협측 plate 얇으면 Type 1 절대 금기" — Meijer 2024 10년 RCT는 협측 결손 ≥5mm도 IIP+GBR+지연 provisionalization으로 ARP 후 지연식립과 10년 outcome 동등 입증. 단 술자 숙련·정밀 GBR·환자 협조 prerequisite.
 > - Jumping gap ≥2 mm는 grafting 권고 — 협측 골 흡수 유의 감소(Seyssens 2022 SR+MA 15 RCT, Sanz 2017 −0.46 vs −0.84 mm).
 > - 협측에서 ≥2 mm palatal positioning이 buccal crest 보존의 결정인자(Staas 2026). 식립 전 CBCT로 치근 시상위치(Sagittal Root Position, SRP) class 분류, Class I이라도 천공 위험 높으면 palatal trajectory.
-> - 심미부 IIP 표준: CTG(Connective Tissue Graft) 추가 시 midfacial recession 유의 감소, CTG가 단층 collagen matrix 대비 우월(Seyssens 2021, Azadi 2025 Bayesian NMA). Socket Shield(SST)는 합병증 9.5%(Ogawa 2022) — 숙련자 한정·동의서 필수. **신규**: 얇은 협측골(<1.5 mm)에서 SST가 IIP 단독보다 1년 수평·수직·체적 골소실이 적었고(Saez-Alcaide 2026 RCT, n=40), Bayesian NMA에서 단기 PES가 통상 IIP보다 높았다(Li 2026, 21편 — 탐색적). 부가술식(이종골·CTG·SST)은 조직 안정성을 조금 올리지만 **술후 통증을 늘린다**(VAS +19.45 mm; de Rubertis 2025).
-> - 즉시 임시치관이 불가하면 맞춤형 치유지대주(Custom Healing Abutment, CHA)가 기성 지대주보다 PES·중안면 점막퇴축에서 우위(Tamim 2025 SR+MA, 6 RCT, 중등도 GRADE). 협측벽 결손 socket의 전정 접근 술식(Vestibular Socket Therapy, VST)은 조기식립+윤곽증대보다 퇴축이 적었으나(Elaskary 2022 RCT) 7개 RCT가 모두 이집트 한 연구자 네트워크(Soliman 2026 SR+MA) — 재현 전 표준 아님.
+> - 심미부 IIP 표준: 결합조직 이식 (Connective Tissue Graft, CTG) 추가 시 midfacial recession 유의 감소(Seyssens 2021). 즉시식립 재료 비교 NMA에서는 CTG만 연조직 두께를 유의하게 늘렸고 재료 간 차이는 대부분 비유의, PES 순위 1위는 단층 이종 콜라겐 기질이었다(Azadi 2025) — "CTG가 모든 대체재보다 우월"은 과장이므로 이번 판에서 정정. Socket Shield(SST)는 합병증 9.5%(Ogawa 2022) — 숙련자 한정·동의서 필수. **신규**: 얇은 협측골(<1.5 mm)에서 SST가 IIP 단독보다 1년 수평·수직·체적 골소실이 적었고(Saez-Alcaide 2026 RCT, n=40), Bayesian NMA에서 단기 PES가 통상 IIP보다 높았다(Li 2026, 21편 — 탐색적). 부가술식(이종골·CTG·SST)은 조직 안정성을 조금 올리지만 **술후 통증을 늘린다**(VAS +19.45 mm; de Rubertis 2025).
+> - 즉시 임시치관이 불가하면 맞춤형 치유지대주(Custom Healing Abutment, CHA)가 기성 지대주보다 PES·중안면 점막퇴축에서 우위(Tamim 2025 SR+MA, 6 RCT, 중등도 GRADE). 협측벽 결손 socket의 전정접근 소켓 치료 (Vestibular Socket Therapy, VST)는 단일 RCT에서 조기식립+윤곽증대보다 퇴축이 적었지만(Elaskary 2022), **비-VST 대조와 통합하면 우위가 사라진다** — Nerkar 2026 SR+MA(2 RCT·64명): 중안면 점막 변화 MD 0.75 mm(95% CI −0.35~1.86, I²=89%)·협측골 두께 MD 0.19 mm(−0.35~0.74) 모두 비유의, GRADE 매우 낮음. Soliman 2026 SR+MA와 포함 시험이 겹치고 근거 전부가 한 연구자 네트워크 → 우월성도 동등성도 미입증, 선택지일 뿐 표준 아님.
+> - **연조직 대체재 (2026-12-09)**: 식립 시 점막 두께 (Mucosal Thickness, MT)는 CTG ≈ 무세포 진피 기질 (Acellular Dermal Matrix, ADM)(차이 0.09 mm, 비유의)이고, 체적안정형 이종 콜라겐 기질 (volume-stable Xenogeneic Collagen Matrix, VCMX)은 CTG보다 0.89 mm(0.13~1.64) 적어 6개 선택지 중 최하위였다(Avila-Ortiz 2026 NMA, RCT 40편). 각화점막 폭 (Keratinized Mucosa Width, KMW)은 근단변위판막+유리 점막 이식 (APF+FMG)이 APF+XCM보다 1.87 mm 컸다. **단 즉시식립 특이 자료가 아니고, ≤12개월, 근거 확실성 평가 없음.**
 > - Loading 결정은 timing 자체가 아니라 1차 안정성이 핵심: immediate loading(≤72h)은 ≥35 Ncm+단일치+교합 비기능, early(1–8w)는 25–35 Ncm+ISQ ≥70, conventional은 <25 Ncm+GBR 동반. **단 ≥35 Ncm은 절벽이 아님**: 즉시부하 임플란트에서 ≤35 Ncm 생존 96% vs >35 Ncm 92%(IRR 1.05, NS; Darriba 2023 SR+MA, 326개), 단일 임플란트 즉시 vs 통상 부하 1–5년 생존 동등(RR 1.00–1.01; Pachiou 2026, 40 RCT) — 둘 다 **발치와 특이 자료는 아님**. 교합 비기능(nonfunctional) 부하의 이득은 미입증(Chrcanovic 2014, RR 0.87, 초록·고편향).
 > - 구치부 IIP: 생존율 ≥97%, 지연식립과 동등. 치근간 중격(inter-radicular septum) 활용+1차 안정성이 결정 변수. 6주 조기부하 가능(Botros 2025). 중격 골량 부족 시 골밀도화(Osseodensification, OD)로 확장.
 > - 구치부 신규: 즉시 대구치에 7 mm 광경은 5 mm 대비 이점 없이 경미 합병증만 많았다(21.1% vs 0%; Esposito 2026 RCT, n=39). 후방 즉시식립에서 협측 치은연 하방 6 mm 식립이 4 mm보다 1년 MBL이 적었다(0.12 vs 0.54 mm; Alkimavicius 2026 RCT — 초록·단일그룹·후방 한정). 대구치 6범주 해부 분류(Liu 2026 Delphi)는 결정 보조일 뿐 결과 검증 아님.
@@ -65,7 +66,7 @@ Pre-surgical CBCT, ≥2 mm palatal positioning and gap grafting remain the techn
 2. **협측골 결손 ≥5 mm 있는 전치부 발치와도 IIP + GBR + 지연 provisionalization으로 ARP 후 지연식립과 10y outcome 동등** — Meijer 2024 RCT 10y. [확인] (단 술자 숙련도 + GBR 정밀 + 환자 협조 prerequisite)
 3. **Jumping gap ≥ 2 mm는 grafting 권고 — 협측 골 흡수 유의 감소** — Seyssens 2022 SR+MA (15 RCT n=577), Sanz 2017 RCT, Paknejad 2017 RCT. [확인]
 4. **협측에서 ≥2 mm palatal positioning이 buccal crest 두께·높이 보존의 결정인자** — Staas 2026 prospective CBCT 3y. [확인]
-5. **CTG (Connective Tissue Graft) 추가 시 midfacial recession 유의 감소. CTG가 단층 collagen matrix 대비 우월** — Seyssens 2021 SR+MA, Azadi 2025 Bayesian NMA (21 RCT). [확인]
+5. **CTG (Connective Tissue Graft) 추가 시 midfacial recession 유의 감소; 두께는 CTG가 기준이나 대체재와의 차이는 재료·시점에 따라 다르다** — Seyssens 2021 SR+MA (CTG 유무), Azadi 2025 Bayesian NMA (21 RCT, 즉시식립: CTG만 STT 유의 증가, 재료 간 대부분 NS), Avila-Ortiz 2026 NMA (40 RCT, 즉시식립 비특이: 식립 시 CTG ≈ ADM, VCMX 최하위). [확인]
 6. **구치부 IIP 생존율 ≥97%, 지연식립과 동등. inter-radicular septum 활용 + primary stability가 결정 변수** — Ragucci 2020 SR+MA, Moy 2016 SR (후방 즉시 96.9% vs 지연 96.8%), Atieh 2010 SR+MA (발치와 대구치 99.0%), Botros 2025 RCT (6w vs 3mo 부하 동등). [확인]
 7. **생존 동등 ≠ 결과 동등 — 즉시식립의 대가는 합병증·심미 변동성** — Tonetti 2017 RCT (n=124: 창상치유 실패 26.1% vs 5.3%, 부적절 PES 42% vs 19%), Garcia-Sanchez 2022 SR+MA (생존 RR 0.98이나 조기 합병증 ~3배), 반대로 생존 열위 신호 Mello 2017 SR+MA·Findler 2026 레지스트리. 저위험·협측벽 온전 심미부에서는 즉시 vs 조기 동등(Ickroth 2024 SR+MA, 6 RCT, 낮은 확실성). [확인]
 8. **식립 시기와 부하 시기는 한 조합으로 고른다 — Type 1B(즉시식립+조기부하)가 가장 약한 칸** — Gallucci 2026 SR (1A 98.0% · 1C 95.0% 검증됨, 1B 91.6% 70개 '임상 기록'), Rieder 2014 RCT (조기식립+즉시수복 조합 PES 최저 → 회피). [확인]
@@ -80,6 +81,7 @@ Pre-surgical CBCT, ≥2 mm palatal positioning and gap grafting remain the techn
 - ITI classification (Chen 2014 / Buser 2017) — Type 1 (immediate, 발치 직후), Type 2 (early w/ soft tissue healing, 4-8w), Type 3 (early w/ partial bone healing, 12-16w), Type 4 (delayed, ≥6mo).
 - 본 페이지는 spine(사다리 rung과 그 근거 anchor)만 명시. 개별 RCT 깊이·case-specific 변수는 아래 라우팅 표의 형제 overview로 위임.
 - 2026-12-08 갱신: 2026-08-28 이후 인제스트된 즉시식립 관련 SR/SR+MA/RCT를 대조해 결정 rung을 바꾸는 근거만 본문에 엮었다. 접어 넣지 않은 논문과 사유는 `## Related Papers` 끝의 "검토 후 미편입" 목록.
+- 2026-12-09 보정: VST SR+MA 2편째(Nerkar 2026)와 연조직 대체재 NMA(Avila-Ortiz 2026)를 축 4에 엮고, "CTG가 단층 collagen matrix 대비 우월"이라는 Azadi 2025 오귀속과 rung 2의 재료 표기(두층 vs 체적안정형) 불일치를 고쳤다.
 
 ## 허브 라우팅 — 각 결정의 깊이는 어디에
 
@@ -98,6 +100,7 @@ Pre-surgical CBCT, ≥2 mm palatal positioning and gap grafting remain the techn
 | 식립 깊이→출현윤곽 | 축 3·축 4 | [[overviews/esthetic-zone-implant-depth-position-to-emergence-transfer-overview]] |
 | 대구치 구개근 socket | 축 3 | [[overviews/maxillary-molar-palatal-root-socket-iip]] |
 | 심미부 연조직·임시치관 | 축 4 | [[overviews/immediate-implant-esthetic-soft-tissue-overview]], [[overviews/peri-implant-emergence-profile-soft-tissue-conditioning-overview]] |
+| 연조직 이식재 선택 (CTG vs ADM·XCM·VCMX, KMW 술식) | 축 4 | [[overviews/implants-soft-tissue-km-augmentation-techniques]], [[overviews/immediate-implant-esthetic-soft-tissue-overview]] |
 | 소켓실드 | 축 4 | [[overviews/socket-shield-technique-overview]] |
 | Type 1A 적응 알고리즘 | 축 5 | [[overviews/type-1a-immediate-placement-immediate-loading-decision]] |
 | 낮은 1차 안정성·IT–ISQ 괴리 | 축 3·축 5 | [[overviews/low-absent-primary-stability-implant-success-overview]], [[overviews/high-insertion-torque-immediate-loading-isq-decoupling-overview]], [[overviews/implants-isq-stability-ladder]] |
@@ -255,15 +258,17 @@ Pre-surgical CBCT, ≥2 mm palatal positioning and gap grafting remain the techn
 | [[immediate-implant/esthetic-soft-tissue/slagter-2014-immediate-placement-esthetic-zone-sr]] | sr (34편, 회귀; 초록) | 심미부 IIP 1y 생존 97.1%·MBL 0.81 mm; MBL >0.5 mm 위험인자: 지연 임시치관 OR 58.0·피판 OR 19.9·CTG OR 4.6 |
 | [[immediate-implant/socket-shield/saez-alcaide-2026-socket-shield-thin-buccal-bone-rct]] | rct (n=40, BBT <1.5 mm, CBCT 중첩 1y) | SST vs IIP 단독 — 수평·수직·체적 골소실 모두 SST 적음 (p<0.001), 부하 이후 MBL도 SST 우위 (mm 수치는 미보유) |
 | [[immediate-implant/socket-shield/li-2026-short-term-pink-aesthetic-outcomes]] | sr+bayesian nma (21편, 1,013 imp) | 단기 PES: SST·SST-GBR > IIP-GBR > IIP (vs IIP MD 2.30·2.57); 전이성 의문·PES만 분석 → 탐색적 |
-| [[immediate-implant/esthetic-soft-tissue/elaskary-2022-vst-immediate-vs-early-contour-augmentation-compromised-sockets-rct]] | rct (n=40, 1y; 초록) | 협측벽 손상 socket: VST(즉시+전정접근 GBR) vs 조기식립+윤곽증대 — 중안면 퇴축 −0.53 vs −1.87 mm (p<0.001) |
-| [[immediate-implant/esthetic-soft-tissue/soliman-2026-vestibular-socket-therapy-iip-outcomes]] | sr+ma (7 RCT, 186명) | VST 생존 99.5%, 협측골 두께 대안 대비 NS (GRADE 매우 낮음); 7편 모두 이집트 한 연구 네트워크 |
+| [[immediate-implant/esthetic-soft-tissue/elaskary-2022-vst-immediate-vs-early-contour-augmentation-compromised-sockets-rct]] | rct (n=40, 1y; 초록) | 협측벽 손상 socket: VST(즉시+전정접근 GBR) vs 조기식립+윤곽증대 — 중안면 퇴축 −0.53 vs −1.87 mm (p<0.001); 이 우위는 PET 시험과 통합하면 비유의 (Nerkar 2026) |
+| [[immediate-implant/esthetic-soft-tissue/soliman-2026-vestibular-socket-therapy-iip-outcomes]] | sr+ma (7 RCT, 186명; 초록) | VST 생존 99.5%, 협측골 두께 대안 대비 NS (GRADE 매우 낮음); 7편 모두 이집트 한 연구 네트워크 |
+| [[immediate-implant/esthetic-soft-tissue/nerkar-2026-vestibular-socket-therapy-immediate-implant-sr-ma]] | sr+ma (7편: RCT 5·코호트 2; 통합 2 RCT·64명) | VST vs 비-VST(조기식립+윤곽증대, PET): 중안면 점막 MD 0.75 mm (−0.35~1.86, I²=89%)·협측골 MD 0.19 mm (−0.35~0.74) 모두 NS, GRADE 매우 낮음; 단일 연구자 네트워크, Soliman 2026과 시험 중복 — 독립 확인 아님 |
+| [[implants/soft-tissue/avila-ortiz-2026-autogenous-graft-vs-substitutes-peri-implant-nma]] | sr+nma (40 RCT, 1,293명; **즉시식립 비특이**) | 식립 시 MT: CTG vs ADM 0.09 mm (NS), vs 무증대 0.66, vs VCMX 0.89 (0.13~1.64); KMW: APF+FMG vs APF+XCM 1.87 mm; 대체재는 통증 적음(정성) — ≤12개월, GRADE/CINeMA 없음 |
 | [[immediate-implant/esthetic-soft-tissue/wang-2026-immediate-restoration-bone-remodeling-esthetic-rct]] | rct pilot (n=20, 외상 전치) | 환자 자연치관+섬유강화 레진(FRC) 고정 비부하 즉시수복 vs 지연 — 4–5개월 골변화·ISQ 동등 |
 
-**보강 근거 — 연조직 rung의 2026-12 보정.** (1) **CTG**: Torra-Moneny 2024는 CTG의 효과가 치은연을 "올리는" 것보다 "유지하는" 쪽이라고 정리했고, de Rubertis 2025는 부가술식 전체가 조직 안정성을 조금 올리는 대신 단기 통증을 늘린다고 보였다. 흥미롭게도 Slagter 2014 회귀에서는 CTG가 MBL >0.5 mm의 위험인자(OR 4.56)로 나왔다 — CTG를 고위험 증례에 선택적으로 쓴 데서 오는 적응증 교란으로 읽는 것이 자연스럽고, CTG의 연조직 이득(Seyssens 2021·Azadi 2025)을 뒤집지 않는다. 같은 회귀에서 지연 임시치관(OR 58)과 피판(OR 19.9)이 더 강한 신호였다(초록만 보유, 넓은 OR). (2) **임시치관 대안**: 즉시 임시치관이 불가한 rung 4는 이제 CHA를 지지하는 SR+MA(Tamim 2025)가 있다. 외상 전치에서 환자 자연치관을 FRC로 붙이는 비부하 즉시수복은 초기 골 리모델링에 해가 없었으나(Wang 2026) 20명·4–5개월 pilot이다. (3) **소켓실드**: 이전 판은 SST를 "합병증 9.5%, 숙련자 한정"으로만 묶었다. 얇은 협측골(<1.5 mm)에서 SST가 IIP 단독보다 1년 골소실이 적다는 RCT(Saez-Alcaide 2026)와 단기 PES 우위를 보인 Bayesian NMA(Li 2026)가 추가돼, **얇은 협측골 + 숙련자 + 합병증 동의**라는 좁은 조건에서는 SST가 근거 있는 선택지가 됐다. 다만 둘 다 1년 이하·PES 또는 CBCT 대리지표이고, 장기(≥5년) 노출·이동 합병증 자료는 여전히 없다. 또 다른 SST NMA([[immediate-implant/socket-shield/ji-2025-socket-shield-vs-conventional-esthetic-nma]])는 보유본이 초록에 효과 추정치가 없어 인용 근거로 쓰지 않는다. 세부는 [[overviews/socket-shield-technique-overview]]. (4) **VST**: 협측벽이 손상된 socket에서 조기식립+윤곽증대 대신 즉시식립+전정접근 GBR을 택하는 VST는 1개 RCT에서 퇴축이 적었으나, SR+MA(Soliman 2026)의 7개 RCT가 모두 한 네트워크에서 나와 독립 재현 전엔 rung으로 올리지 않는다. [확인]
+**보강 근거 — 연조직 rung의 2026-12 보정.** (1) **CTG**: Torra-Moneny 2024는 CTG의 효과가 치은연을 "올리는" 것보다 "유지하는" 쪽이라고 정리했고, de Rubertis 2025는 부가술식 전체가 조직 안정성을 조금 올리는 대신 단기 통증을 늘린다고 보였다. 흥미롭게도 Slagter 2014 회귀에서는 CTG가 MBL >0.5 mm의 위험인자(OR 4.56)로 나왔다 — CTG를 고위험 증례에 선택적으로 쓴 데서 오는 적응증 교란으로 읽는 것이 자연스럽고, CTG의 연조직 이득(Seyssens 2021·Azadi 2025)을 뒤집지 않는다. 같은 회귀에서 지연 임시치관(OR 58)과 피판(OR 19.9)이 더 강한 신호였다(초록만 보유, 넓은 OR). (2) **임시치관 대안**: 즉시 임시치관이 불가한 rung 4는 이제 CHA를 지지하는 SR+MA(Tamim 2025)가 있다. 외상 전치에서 환자 자연치관을 FRC로 붙이는 비부하 즉시수복은 초기 골 리모델링에 해가 없었으나(Wang 2026) 20명·4–5개월 pilot이다. (3) **소켓실드**: 이전 판은 SST를 "합병증 9.5%, 숙련자 한정"으로만 묶었다. 얇은 협측골(<1.5 mm)에서 SST가 IIP 단독보다 1년 골소실이 적다는 RCT(Saez-Alcaide 2026)와 단기 PES 우위를 보인 Bayesian NMA(Li 2026)가 추가돼, **얇은 협측골 + 숙련자 + 합병증 동의**라는 좁은 조건에서는 SST가 근거 있는 선택지가 됐다. 다만 둘 다 1년 이하·PES 또는 CBCT 대리지표이고, 장기(≥5년) 노출·이동 합병증 자료는 여전히 없다. 또 다른 SST NMA([[immediate-implant/socket-shield/ji-2025-socket-shield-vs-conventional-esthetic-nma]])는 보유본이 초록에 효과 추정치가 없어 인용 근거로 쓰지 않는다. 세부는 [[overviews/socket-shield-technique-overview]]. (4) **VST**: 협측벽이 손상된 socket에서 조기식립+윤곽증대 대신 즉시식립+전정접근 GBR을 택하는 VST는 1개 RCT(Elaskary 2022)에서 퇴축이 적었다. 그러나 두 번째 SR+MA(Nerkar 2026)가 이 시험을 VST vs 부분 발치 치료 (Partial Extraction Therapy, PET) 시험과 통합하자 중안면 점막 변화(MD 0.75 mm, 95% CI −0.35~1.86, I²=89%)와 협측골 두께(MD 0.19 mm)가 모두 비유의였고 GRADE는 매우 낮음이었다. 통합된 2편은 대조 술식(윤곽증대 vs PET)·socket 형태·추적(12 vs 6개월)이 달라 이질성이 크고, 그중 Elaskary 2022는 결측으로 고편향이다. 두 SR(Soliman·Nerkar)은 같은 시험을 공유하고 근거 전부가 한 연구자 네트워크라 서로를 독립 확인하지 않는다. 작은 시험의 비유의는 동등성도 뜻하지 않는다. → "VST가 조기식립+윤곽증대보다 연조직에 낫다"는 문장은 단일 RCT 수준으로 한정한다. VST는 숙련자가 쓸 수 있는 조직보존 선택지이며 rung으로 올리지 않는다. 개방피판 GBR과 비교해 유두·PES가 나았다는 이후 RCT([[immediate-implant/gap-grafting/ebrahim-2026-vestibular-socket-therapy-immediate-implant-rct]], n=20, 6개월)는 두 SR에 포함되지 않았다. (5) **CTG 대체재**: Avila-Ortiz 2026 NMA(40 RCT)는 식립 시 증대에서 ADM이 CTG와 MT 차이가 없고(0.09 mm, NS) 무증대보다 나았던(0.56 mm) 반면, VCMX는 CTG보다 0.89 mm 적고 무증대와도 구분되지 않았다(순위 최하위). 식립 후 증대에서는 VCMX가 CTG와 비유의(0.17 mm)였다. 즉 "VCMX = CTG"(Rios-Osorio 2025 pairwise MA, MD −0.02 mm)는 시점을 섞은 결론일 수 있다. 다만 이 NMA는 **즉시식립 특이 자료가 아니며**(식립 방식 효과는 정량 불가), 네트워크가 희소하고, ≤12개월이며, 근거 확실성 평가가 없다. 논문 내부 불일치(포함 시험 수 28 vs 27 등)도 있다. 즉시식립 특이 재료 비교는 여전히 Azadi 2025(재료 간 대부분 NS)다. 대체재는 술후 불편감이 일관되게 적었다(정성 분석). 재료·KMW 술식의 세부는 [[overviews/implants-soft-tissue-km-augmentation-techniques]]. [확인]
 
 **임상 ladder (soft tissue augmentation 결정)**:
 1. **심미부 IIP 1st choice** — Type 1 + CTG (구개 또는 결절 채취) + immediate provisional.
-2. **CTG 대체** — 환자 거부 또는 chairside 시간 제약 시 → 두층 collagen matrix (Geistlich Fibro-Gide). evidence는 약하지만 STT 일부 효과.
+2. **CTG 대체** — 환자 거부·공여부 부담 시. 두께 목표면 ADM이 식립 시 CTG와 가장 가까웠다(Avila-Ortiz 2026, 즉시식립 비특이). 체적안정형 콜라겐 기질(VCMX)은 식립 시 CTG보다 열위였다(0.89 mm, 같은 NMA). 반면 pairwise MA는 동등으로 보고해 결과가 상충한다(Rios-Osorio 2025). 즉시식립 NMA(Azadi 2025)에서는 재료 간 차이가 대부분 비유의였다. 이전 판의 "두층 collagen matrix (Fibro-Gide)" 표기는 두 재료를 섞은 것이므로 삭제했다(Fibro-Gide는 VCMX로 분류됨, Rios-Osorio 2025 페이지). 대체재의 이득은 통증·이환이 적다는 점이고, 두께 이득은 CTG보다 작거나 불확실하다고 설명한다.
 3. **Immediate provisional 가능 조건** — 1차 안정성 ≥35 Ncm, 협측 plate intact 또는 GBR 완료, 환자 협조 (소프트푸드 6주).
 4. **Immediate provisional 불가** → Customized healing abutment (CHA) 또는 socket sealing abutment (SSA) 로 emergence profile 조형. CHA는 SR+MA 근거 확보(Tamim 2025).
 5. **Socket Shield 적응** — 숙련자에게만. 협측 plate 보존이 critical (특히 협측골 <1.5 mm, Saez-Alcaide 2026) + 다른 옵션 적용 어려운 case. 합병증 9-17% 사전 동의. 장기 자료 없음. [확인]
@@ -334,6 +339,11 @@ Liu 2025 ([[immediate-implant/liu-2025-iip-iipp-classification-surgical-restorat
 - Type 1 IIP — 환자 동의 시 보험 적용 (single-tooth). 다중 IIP·CTG·GBR add-on은 환자 부담.
 
 ## Related Papers
+
+### 신규 추가 (2026-12-09) — 축 4에 엮음
+
+- [[immediate-implant/esthetic-soft-tissue/nerkar-2026-vestibular-socket-therapy-immediate-implant-sr-ma]] — VST SR+MA 2번째: 비-VST 대비 연조직·협측골 모두 NS, GRADE 매우 낮음, Soliman 2026과 시험 중복 → VST 우위 문장 정정
+- [[implants/soft-tissue/avila-ortiz-2026-autogenous-graft-vs-substitutes-peri-implant-nma]] — 연조직 대체재 NMA (40 RCT, 즉시식립 비특이, ≤12개월, 확실성 평가 없음) → rung 2 (CTG 대체) 재작성
 
 ### 신규 추가 (2026-12-08) — 본문 축에 엮음
 
@@ -436,7 +446,7 @@ Liu 2025 ([[immediate-implant/liu-2025-iip-iipp-classification-surgical-restorat
 - 축 1 timing classification = [확인] (Hamilton 2023 ITI + Chen 2014 + Qian 2024 NMA + Gallucci 2026 조합 SR). 생존 동등 vs 열위는 상충(RCT-MA 동등, Mello 2017·Findler 2026 열위).
 - 축 2 site selection = [확인] (Meijer 2024 10y RCT 중심; 부위 위험은 Aung 2024·Yang 2026 후향). 감염 socket은 상충(Pranckeviciene 2024 vs de Oliveira-Neto 2019).
 - 축 3 surgical execution = [확인] (다수 SR+MA). 깊이·대구치 직경은 단일 RCT·초록.
-- 축 4 soft tissue augmentation = [확인] CTG · provisional · CHA, [확인]+합병증 인지 SST (신규 RCT·NMA는 ≤1년).
+- 축 4 soft tissue augmentation = [확인] CTG · provisional · CHA, [확인]+합병증 인지 SST (신규 RCT·NMA는 ≤1년). VST는 우위 미입증(두 SR 모두 GRADE 매우 낮음·단일 네트워크). CTG 대체재 순위는 즉시식립 비특이 NMA(Avila-Ortiz 2026)와 pairwise MA(Rios-Osorio 2025)가 VCMX에서 상충.
 - 축 5 loading = [확인] (Esposito 2015 · Hamilton 2023 · Gallucci 2026). Type 1B는 근거 최약.
 - 한국 가용성·비용 = [미검증]+[미검증].
 
