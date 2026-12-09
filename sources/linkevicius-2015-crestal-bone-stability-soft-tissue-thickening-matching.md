@@ -11,7 +11,7 @@ source_collection: external
 
 ## Why Ingested
 
-[[wiki/implants/mbl/terzioglu-2024-effect-supracrestal-tissue-height-marginal]]와 [[wiki/overviews/platform-switching-marginal-bone-preservation-synthesis]]가 다루는 "얇은 연조직 → 변연골 소실(MBL, Marginal Bone Loss)" 축에, 플랫폼 스위칭(PS, Platform Switching) 대신 수평 일치 연결(horizontally matching connection) 임플란트에서 연조직 자체를 두껍게 만들어 골소실을 줄인 전향적 대조 시험 데이터를 제공한다. 103개 임플란트에서 동일한 기하학적 연결부를 고정한 채 연조직 두께만 달리했다는 점에서, 연결부 설계가 아닌 연조직 교정 경로의 근거로 위키의 MBL 기전 지형을 보완한다.
+[[wiki/implants/mbl/terzioglu-2024-supracrestal-height-marginal-bone-level-crestal-subcrestal]]와 [[wiki/overviews/platform-switching-marginal-bone-preservation-synthesis]]가 다루는 "얇은 연조직 → 변연골 소실(MBL, Marginal Bone Loss)" 축에, 플랫폼 스위칭(PS, Platform Switching) 대신 수평 일치 연결(horizontally matching connection) 임플란트에서 연조직 자체를 두껍게 만들어 골소실을 줄인 전향적 대조 시험 데이터를 제공한다. 103개 임플란트에서 동일한 기하학적 연결부를 고정한 채 연조직 두께만 달리했다는 점에서, 연결부 설계가 아닌 연조직 교정 경로의 근거로 위키의 MBL 기전 지형을 보완한다.
 
 ## Three-line Summary
 
@@ -73,7 +73,7 @@ Thin mucosa drives early crestal bone loss even around matching-connection impla
 ## 6. Related Work
 
 - Linkevicius 2015 (this paper): matching-connection implants; soft-tissue thickening as the modifier of crestal bone loss.
-- Terzioglu 2024: independent RCT showing supracrestal tissue height ≤ 3 mm with equicrestal placement maximizes MBL in platform-switched implants — same thin-tissue risk direction, different connection geometry.
+- Terzioglu 2024: independent RCT in which supracrestal tissue height ≤2 mm with crestal placement showed more early marginal bone change — same thin-tissue risk
 - Schwarz 2013 (Camlog consensus): connection type and microgap/collar position as crestal-bone variables; this paper instead fixes the connection and varies the soft tissue.
 - Platform switching synthesis overview (2026): the horizontal-offset route to MBL preservation, to which this paper contributes the matching-connection counterpart.
 
