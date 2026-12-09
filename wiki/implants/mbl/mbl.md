@@ -43,7 +43,7 @@ tags: [navigation, category-index, mbl]
 | [[attia-2025-influence-platform-switching-marginal-bone|The influence of platform switching and platform matching on marginal bone loss in immediately inserted dental implants: a retrospective clinical study]] |
 | [[bangiev-2025-smoking-ecigarette-peri-implant-outcomes-sr-ma|The Impact of Cigarette Smoking, Waterpipe Smoking, and E-Cigarette Vaping on Peri-Implant Clinical Outcomes and Inflammatory Markers: a Systematic Review and Meta-Analysis]] |
 | [[bhatt-2025-effect-platform-switching-peri-implant|Effect of Platform Switching on Peri-implant Bone Preservation: A 12-Month Clinical Trial]] |
-| [[calatrava-2024-effect-one-time-placement-definitive-abutment|Effect of One-Time Placement of Definitive Abutment on Peri-Implant Soft and Hard Tissue: A Randomized Controlled Trial]] |
+| [[calatrava-2024-effect-one-time-placement-definitive-abutment|Effect of one-time placement of the definitive abutment versus multiple healing abutment disconnections and reconnections during the prosthetic phase on radiographic and clinical outcomes: A 12-month randomized clinical trial]] |
 | [[canullo-2007-platform-switching-immediate-extraction-sockets|Preservation of Peri-implant Soft and Hard Tissues Using Platform Switching of Implants Placed in Immediate Extraction Sockets: A Proof-of-Concept Study with 12- to 36-Month Follow-Up]] |
 | [[canullo-2012-inward-inclined-platform-switching-18month|Inward-inclined implant platform for the amplified platform-switching concept: 18-month follow-up report of a prospective randomized matched-pair controlled trial]] |
 | [[chien-2016-effect-platform-switching-periimplant-crevicular|The Effect of Platform Switching on Periimplant Crevicular Fluid Content During Early Wound Healing]] |
@@ -110,11 +110,10 @@ tags: [navigation, category-index, mbl]
 | [[spinato-2025-marginal-bone-changes-around-tissue|Marginal Bone Changes Around Tissue-Level Implants After Prosthesis Delivery: A Multicenter Prospective Study]] |
 | [[stacchi-2023-marginal-bone-changes-platform-switched-conical|Marginal bone changes around platform-switched conical connection implants placed 1 or 2 mm subcrestally: A multicenter crossover randomized controlled trial]] |
 | [[strietzel-2015-platform-switching-mbl-sr-ma|Impact of platform switching on marginal peri-implant bone-level changes. A systematic review and meta-analysis]] |
-| [[sun-2023-clinical-radiographic-results-crestal-subcrestal|Clinical and Radiographic Results of Platform-Switched Implants Placed at Crestal vs 1 mm Subcrestal Level: A Randomized Split-Mouth Clinical Trial]] |
+| [[sun-2023-clinical-radiographic-results-crestal-subcrestal|Clinical and radiographic results of crestal vs. subcrestal placement of implants in posterior areas: A split-mouth randomized controlled clinical trial]] |
 | [[surendra-2025-flapless-versus-flapped-crestal-bone|Comparative Study of Crestal Bone Loss Around Implants Placed Using Flapless Versus Flapped Technique]] |
 | [[tajti-2024-less-marginal-bone-loss|Less marginal bone loss around bone-level implants restored with long abutments: A systematic review and meta-analysis]] |
 | [[tarnow-2000-inter-implant-distance-crestal-bone-height|The effect of inter-implant distance on the height of inter-implant bone crest]] |
-| [[terzioglu-2024-effect-supracrestal-tissue-height-marginal|Effect of supracrestal tissue height on marginal bone loss around platform-switched bone-level implants: A randomized controlled trial]] |
 | [[terzioglu-2024-supracrestal-height-marginal-bone-level-crestal-subcrestal|Effect of supracrestal tissue height on marginal bone level changes at platform-switching dental implants placed crestally and subcrestally: A randomized clinical-trial]] |
 | [[ting-2017-surgical-patient-factors-affecting-marginal|Surgical and Patient Factors Affecting Marginal Bone Levels Around Dental Implants: A Comprehensive Overview of Systematic Reviews]] |
 | [[vamos-2024-nicotine-containing-products-peri-implant-network-ma|The Effect of Nicotine-Containing Products on Peri-Implant Tissues: A Systematic Review and Network Meta-Analysis]] |
