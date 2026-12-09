@@ -1,16 +1,19 @@
 ---
-title: "Tranexamic acid soaked gelatin sponge versus saline soaked gelatin sponge for management of post-extraction bleeding in warfarin-treated patients: a triple-blind randomized controlled study"
-authors: "Sahar A Kaddah, Sahar F Ghalwash, Mohamed A Bakr"
+title: "Efficacy of topical tranexamic acid soaked absorbable gelfoam in relieving post-extraction pain in warfarin patients: a randomized, triple-blinded, split-mouth, active-controlled clinical trial"
+authors: "Kaddah M, Alkhouri I, Karkoutly M"
 year: 2024
-date: 2024-08-09
+date: 2024-08-07
 doi: "10.1186/s12903-024-04694-9"
 pmid: "39112998"
 pmcid: "PMC11305017"
 source: kaddah-2024-tranexamic-acid-gelfoam-warfarin.md
 category: [drug/anticoagulants]
 evidence_level: rct
-source_collection: pubmed-abstract
-tags: []
+source_collection: pubmed-text
+full_text: true
+text_path: /Users/oracleneo/llm-wiki/papers/kaddah-2024-tranexamic-acid-gelfoam-warfarin.txt
+text_filename: kaddah-2024-tranexamic-acid-gelfoam-warfarin.txt
+tags: [tranexamic-acid, gelfoam, warfarin, post-extraction-pain, split-mouth]
 relations:
   - type: reinforces
     target: drug/anticoagulants/bergo-2026-topical-tranexamic-acid-powder-dentistry
@@ -18,55 +21,55 @@ relations:
 
 ## Three-line Summary
 
-Triple-blind split-mouth RCT (n=30 warfarin patients, INR 2.0–3.5) comparing TXA 4.8%-soaked Gelfoam vs saline-soaked Gelfoam placed in extraction socket without anticoagulant modification.
-TXA-Gelfoam significantly reduced VAS pain from day 3 (p=0.005) through day 14 (p<0.001) and accelerated socket healing (higher Landry index days 7 and 14); hemostasis time was not significantly different.
-Supports TXA socket delivery as a pain-reduction and healing-acceleration strategy in anticoagulated patients; no rebleeding or dry socket in either group.
+Triple-blind split-mouth RCT (Damascus University; 30 warfarin patients, INR 2.0–3.5; 60 mandibular first molars) comparing gelfoam soaked in tranexamic acid (TXA, 500 mg/5 mL) with saline-soaked gelfoam after simple extraction; the only primary outcome was VAS pain on days 0–7.
+Pain did not differ on days 0–2 and was significantly lower with TXA on days 3–7 (p < 0.001; day 7: 0.73 vs 1.80).
+The trial did not report hemostasis time, a healing index or complication counts, so it is evidence for post-extraction pain only, not for faster hemostasis or healing.
 
 ## 세줄요약
 
-와파린 복용 환자(INR 2.0–3.5, n=30) triple-blind split-mouth RCT — 항응고제 유지 하에 TXA 4.8% 적신 Gelfoam vs 생리식염수 Gelfoam 소켓 내 거치 비교.
-TXA 군에서 3일째부터(p=0.005) 14일까지(p<0.001) VAS 통증 유의하게 낮고 7·14일째 Landry 치유지수 유의하게 높음; 지혈 시간은 양 군 차이 없음.
-소켓 내 TXA-Gelfoam 전달은 지혈 이상의 효과(통증 감소·치유 가속) 제공 — 재출혈·건조 소켓 없어 안전; 와파린 중단 불필요.
-
-
-## One-line Summary
-
-Triple-blind split-mouth RCT (n=30 warfarin patients, INR 2.0–3.5) showing TXA-soaked Gelfoam significantly reduces post-extraction pain from day 3 and accelerates socket healing vs saline Gelfoam, with no difference in hemostasis time.
-
-## 한줄요약
-
-와파린 환자(INR 2.0–3.5) triple-blind split-mouth RCT (n=30): TXA 적신 Gelfoam이 3일째부터 통증 유의하게 낮추고(p<0.001) 치유 가속; 지혈 시간은 차이 없음.
+삼중맹검 구강분할 (split-mouth) RCT(다마스쿠스대; 와파린 환자 30명, INR 2.0–3.5; 하악 제1대구치 60개): 단순 발치 후 트라넥삼산 (Tranexamic Acid, TXA; 500 mg/5 mL) 적신 젤폼 vs 식염수 적신 젤폼. 1차 결과는 0–7일 통증 시각아날로그척도 (VAS) 하나다.
+0–2일은 차이 없고, 3–7일은 TXA 쪽 통증이 유의하게 낮았다(p < 0.001; 7일째 0.73 vs 1.80).
+지혈 시간·치유지수·합병증 발생 수는 보고되지 않았다. 따라서 발치 후 통증에 대한 근거이지, 지혈이나 치유가 빨라진다는 근거가 아니다.
 
 ## Summary
 
-This triple-blind split-mouth RCT from Alexandria University enrolled 30 warfarin patients (INR 2.0–3.5, diagnoses: rheumatic heart disease, DVT, AF) requiring bilateral single-rooted extractions. All patients continued warfarin without dose modification. Test sockets received Gelfoam pre-soaked in 4.8% TXA; control sockets received saline-soaked Gelfoam, with suture in both arms. The key finding was a significant reduction in VAS pain beginning at day 3 (p=0.005) and continuing through day 14 (p<0.001), along with significantly better Landry Healing Index scores at days 7 and 14. Hemostasis time was not significantly different between groups — suggesting that the Gelfoam scaffold itself may provide adequate hemostasis in this INR range, and TXA's added value is primarily antifibrinolytic (maintaining the formed clot) rather than hemostatic (accelerating clot formation). No rebleeding, dry socket, or infection occurred in either group.
+According to PubMed (BMC Oral Health 2024;24(1):905; [DOI](https://doi.org/10.1186/s12903-024-04694-9)), this trial asked whether TXA-soaked gelfoam relieves pain after extraction in patients who stay on warfarin. Each patient had bilateral mandibular first molars extracted in one session by the same surgeon, with the sides allocated by coin flip. Pain separated from day 3 onward in favor of TXA. The discussion notes that no uncontrolled bleeding occurred, but bleeding was not a measured outcome.
+
+> [!warning] 2026-12-09 correction
+> The earlier version of this page described a different study in several places: wrong title, authors and university, a 4.8% TXA solution, single-rooted teeth, a day-14 follow-up, a Landry healing index, a hemostasis-time comparison and zero-complication counts. None of these is in the paper. Rewritten from the held full text. Do not cite this trial for hemostasis time or healing.
 
 ## Key Contributions
 
-- Establishes TXA-soaked Gelfoam as superior to saline Gelfoam for pain control and healing in warfarin patients — extends TXA benefit beyond hemostasis
-- Triple-blind design and split-mouth pairing represent highest methodological quality among local hemostatic RCTs in anticoagulated patients in this wiki
-- Finding that hemostasis time is equivalent between groups challenges the assumption that TXA's primary socket benefit is speed of initial hemostasis
-- Demonstrates that warfarin continuation at INR 2.0–3.5 is compatible with safe extraction when a gelatin sponge is used with suture
+- Split-mouth, triple-blind comparison of TXA-soaked vs saline-soaked gelfoam in warfarin patients
+- Lower pain with TXA on days 3–7; no difference on days 0–2
+- Warfarin was continued in the INR 2.0–3.5 range
 
 ## Methodology
 
-**Design**: triple-blind (patient, operator, assessor) split-mouth RCT; Alexandria University; registered PACTR202312726741851. **Population**: 30 warfarin patients, INR 2.0–3.5 (rheumatic heart disease, DVT, AF); bilateral single-rooted extractions; ≥2-week interval between sides. **Intervention**: Gelfoam soaked in TXA 4.8% + 3-0 silk suture. **Control**: Gelfoam soaked in saline + suture. **Outcomes**: VAS pain (10-cm) at days 1/3/7/14; Landry Healing Index at days 7/14; hemostasis time (min). **Statistics**: SPSS v26; Mann-Whitney U, Wilcoxon, Friedman; p<0.05.
+- **Design**: randomized, triple-blind (investigator, participant, assessor), split-mouth, active-controlled; Damascus University, Syria; retrospectively registered (ISRCTN71901901)
+- **Population**: 30 patients (18 M / 12 F; age 59.1 ± 6.97, range 47–70) on warfarin, INR 2.58 ± 0.31 (2.1–3.1); bilateral simple extraction of mandibular molars without periapical lesions; 60 first mandibular molars
+- **Excluded**: smokers, coagulopathy, uncontrolled diabetes, anesthetic allergy, temporomandibular disorders
+- **Intervention**: gelfoam (10×10×10 mm) soaked in TXA 500 mg/5 mL; **control**: saline-soaked gelfoam; figure-of-8 3-0 silk suture on both sides
+- **Outcome**: VAS pain days 0–7; paracetamol allowed if VAS > 6
+- **Statistics**: SPSS 24, Mann-Whitney U; sample size 60 sockets (80% power)
 
 ## Results
 
-| Day | TXA-Gelfoam VAS | Saline-Gelfoam VAS | p |
+| Day | TXA-gelfoam (mean ± SD) | Saline-gelfoam (mean ± SD) | p |
 |---|---|---|---|
-| 1 | 5.53 ± 0.93 | 5.47 ± 0.87 | NS |
-| 3 | 2.67 ± 0.85 | 3.13 ± 0.43 | 0.005 |
+| 0 | 3.47 ± 2.15 | 3.57 ± 1.87 | 0.929 |
+| 1 | 4.17 ± 1.76 | 4.83 ± 2.18 | 0.236 |
+| 2 | 3.53 ± 1.63 | 4.27 ± 2.10 | 0.155 |
+| 3 | 2.47 ± 1.28 | 4.03 ± 1.85 | <0.001 |
+| 4 | 2.13 ± 1.25 | 3.57 ± 1.61 | <0.001 |
+| 5 | 1.67 ± 1.12 | 3.20 ± 1.35 | <0.001 |
+| 6 | 1.07 ± 0.91 | 2.37 ± 1.19 | <0.001 |
 | 7 | 0.73 ± 0.78 | 1.80 ± 1.00 | <0.001 |
-| 14 | 0.13 ± 0.35 | 0.80 ± 0.61 | <0.001 |
 
-- Landry Healing Index: TXA significantly higher at days 7 and 14 (p<0.001)
-- Hemostasis time: no significant difference between groups
-- Complications: 0 rebleeding, 0 dry socket, 0 infection in either group
+- Hemostasis time, healing index, dry socket and infection counts: not reported
 
 ## Related Papers
 
-- [[drug/anticoagulants/singh-jolly-2025-chitosan-dressing-deranged-coagulation]] — INR-overlapping patient population (1.5–4); chitosan vs gauze; contrasts with TXA-Gelfoam approach
-- [[drug/anticoagulants/bergo-2026-topical-tranexamic-acid-powder-dentistry]] — broader TXA anticoagulant literature; TXA mouthwash format vs socket placement format
-- [[drug/anticoagulants/agrawal-2025-efficacy-chitosan-dressing-antiplatelet]] — antiplatelet patients; contrasts pharmacologic basis (antiplatelet vs anticoagulant management)
+- [[drug/anticoagulants/singh-jolly-2025-chitosan-dressing-deranged-coagulation]] — INR-overlapping population; chitosan vs gauze with bleeding outcomes
+- [[drug/anticoagulants/bergo-2026-topical-tranexamic-acid-powder-dentistry]] — broader topical TXA literature
+- [[drug/anticoagulants/agrawal-2025-efficacy-chitosan-dressing-antiplatelet]] — antiplatelet patients
