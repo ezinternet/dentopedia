@@ -72,7 +72,7 @@ According to PubMed ([DOI](https://doi.org/10.1038/s41598-023-39023-7)), this PR
 
 - [[drug/anticoagulants/guardieiro-2023-chitosan-cellulose-hemostasis-dapt-rct]] — refines: that DAPT trial favored chitosan over oxidized cellulose on bleeding time; this NMA shows the chitosan speed advantage coexists with higher later bleeding odds, so speed alone should not justify chitosan. Different outcomes, so no supersession.
 - [[drug/anticoagulants/bergo-2026-topical-tranexamic-acid-powder-dentistry]] — topical TXA review; the NMA independently supports TXA as a first-line local agent.
-- [[drug/anticoagulants/kaddah-2024-tranexamic-acid-gelfoam-warfarin]] — TXA-soaked Gelfoam in warfarin patients (no rebleeding; hemostasis time not different from saline Gelfoam); overlaps on TXA, differs on outcome.
+- [[drug/anticoagulants/kaddah-2024-tranexamic-acid-gelfoam-warfarin]] — TXA-soaked Gelfoam in warfarin patients (pain outcome only; no hemostasis data); overlaps on TXA, differs on outcome.
 - [[drug/anticoagulants/agrawal-2025-efficacy-chitosan-dressing-antiplatelet]] — chitosan fast hemostasis in antiplatelet patients (time outcome, consistent with this NMA's speed result; rebleeding not compared).
 - [[drug/anticoagulants/al-suliman-2025-surgicel-gelfoam-post-extraction-bleeding-anticoagulant]] — Surgicel vs Gelfoam; this NMA's gelatin-sponge signal is relevant context.
 - [[drug/anticoagulants/patil-2025-comparative-evaluation-local-hemostatic]] — healthy-patient 5-arm RCT (time only).
