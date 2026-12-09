@@ -15,19 +15,19 @@ relations:
 ---
 
 ## Three-line Summary
-SR+MA (34 studies): among IOS evaluated for inlay preparations, Primescan achieved the best trueness (12.29 µm) followed by CS3500 (28.90 µm) and TRIOS 3 (38.39 µm). Overall inlay trueness was 27.47 µm vs onlay 64.15 µm, suggesting preparation complexity drives accuracy more than IOS brand. The impression method (IOS vs conventional) did not significantly affect marginal discrepancy of inlay/onlay restorations; however, internal discrepancy was higher with conventional impressions.
+SR+MA (34 studies): among IOS evaluated for inlay preparations, Primescan achieved the best trueness (12.29 µm) followed by CS3500 (28.90 µm) and TRIOS 3 (38.39 µm). Overall inlay trueness was 27.47 µm vs onlay 64.15 µm, and the authors conclude that both the scanner and the restoration type influenced cast accuracy (they do not rank one above the other). The impression method (IOS vs conventional) did not significantly affect marginal discrepancy of inlay/onlay restorations; however, internal discrepancy was higher with conventional impressions.
 
 ## 세줄요약
-SR+MA (34편): 인레이 준비 IOS 진도성은 프라임스캔(12.29 µm) 최우수. 전체 인레이 진도성 27.47 µm < 온레이 64.15 µm — 준비 복잡도가 주요 결정 요인. 디지털·전통 인상 간 변연 불일치 유의차 없음; 내부 불일치는 전통 인상이 더 높음.
+SR+MA (34편): 인레이 준비 IOS 진도성은 프라임스캔(12.29 µm) 최우수. 전체 인레이 진도성 27.47 µm < 온레이 64.15 µm — 저자 결론은 스캐너와 수복물 유형 모두 정확도에 영향(우열은 제시 안 함). 디지털·전통 인상 간 변연 불일치 유의차 없음; 내부 불일치는 전통 인상 쪽이 더 높았으나 유의성 서술이 초록 안에서 상충(결과: 하위군 차이 p<0.001, 결론: 유의하지 않음).
 
 ## Summary
 Revilla-León et al. conducted a PRISMA-compliant SR+MA across five databases, including 34 studies split between virtual cast accuracy (n=17) and restoration fit (n=17). For inlay preparations, Primescan demonstrated the best trueness (12.29 µm, p<0.001), substantially outperforming Omnicam (69.34 µm) and exceeding TRIOS 3 (38.39 µm). Restoration type significantly influenced digital cast accuracy: overall inlay trueness (27.47 µm) was markedly better than onlay trueness (64.15 µm). Despite these virtual cast differences, the impression method (IOS vs conventional) did not significantly affect the marginal discrepancy of fabricated inlay and onlay restorations (p=0.06, though I²=99% limits interpretation). Conversely, internal discrepancy was significantly higher for conventionally fabricated restorations (p<0.001, I²=72%). Insufficient data precluded conclusions for veneer restorations.
 
 ## Key Contributions
 - Primescan demonstrates the best IOS trueness for inlay preparations (12.29 µm) — a ~3× advantage over TRIOS 3 and ~6× over Omnicam
-- Restoration type (inlay > onlay) is a stronger accuracy determinant than IOS brand — consistent with preparation-geometry-dominant finding of sanioglu-2026
+- Both the scanner and the restoration type influenced definitive-cast accuracy (inlay: better trueness, worse precision than onlay)
 - IOS and conventional impressions are equivalent for marginal discrepancy of inlay/onlay restorations — IOS does not compromise marginal fit
-- Conventional impressions show higher internal discrepancy — potential advantage of digital workflow for inlay fit
+- Internal discrepancy was higher with conventional methods, but the abstract is inconsistent about significance (results: subgroup difference p < 0.001; conclusion: not significant)
 - Veneer restoration accuracy with IOS: insufficient evidence — research gap identified
 
 ## Methodology
@@ -50,6 +50,6 @@ SR+MA. Five databases (PubMed, Scopus, Embase, Web of Science, Cochrane) + manua
 - Internal discrepancy: significantly higher with conventional method (p<0.001, I²=72%)
 
 ## Related Papers
-- [[digital-workflow/sanioglu-2026-preparation-design-ios-trueness]] — reinforces (preparation geometry dominant over scanner brand; Primescan advantages most pronounced in simpler/accessible geometries)
+- [[digital-workflow/sanioglu-2026-preparation-design-ios-trueness]] — related (preparation design and scanner trueness)
 - [[overviews/primescan-clinical-performance-overview]] — primary evidence for Primescan inlay indication
 - [[inlay/angeletaki-2016-direct-vs-indirect-inlay-onlay-sr-ma]] — reinforces (indirect inlay/onlay favorable; this study adds IOS digital impression as equivalent route)
