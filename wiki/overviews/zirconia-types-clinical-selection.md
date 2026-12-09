@@ -22,7 +22,7 @@ tags: [dental-materials, zirconia, 3y-tzp, 4y-psz, 5y-psz, uhtz, monolithic, tra
 > - 축② 적응증: 후방부 단관·장경간 FPD → 3Y-TZP(강도), 전치부 단관 → 5Y-PSZ 또는 multilayer M5Y(투명도), 전치부 short-span FPD → 4Y-PSZ. "투명한 UHTZ를 전 부위에"는 오판(후방부 stress에서 파절).
 > - 축③ 두께: 모든 grade 공통 최소 occlusal 1.5mm. 두께 <1mm 시 파절 위험 급증(Ali 2023, CAD/CAM 실패의 파절 55%·탈락 20%), UHTZ일수록 두께 sensitivity↑. "Zr는 강하니 minimal prep OK"는 오판.
 > - FPD 베니어 칩핑이 5년 실데이터 최다 합병증(Lolos 2025) → monolithic으로 회피 가능. Connector 단면: 후방부 4mm², 전치부 9mm²(3Y 기준).
-> - 축④ 대합치 마모: 단일체 Zr 마모는 임상 허용, 연마(polishing) < 유약(glazing)의 역설 — 유약 표면이 첫 layer 마모 후 거친 표면 노출(Steiner 2024). Zr < 금속도재·장석도재·리튬디실리케이트(LDS). Grade 간 차이는 표면처리에 비해 작음.
+> - 축④ 대합치 마모: 단일체 Zr 마모는 임상 허용, 연마(polishing) < 유약(glazing)의 역설 — 유약 표면이 첫 layer 마모 후 거친 표면 노출(Steiner 2024). Zr < 금속도재·장석도재, 단 **LDS보다 적지 않음**(León Velastegui 2022: Zr 0.2574 vs LDS 0.0189 μm; Lawson 2014 연마 시 대등). Grade 간 차이는 표면처리에 비해 작음. 상세·교정 근거는 [[overviews/zirconia-antagonist-enamel-wear-overview]].
 > - 임상: 모든 grade 시적 후 occlusal 조정 → 연마 마감(유약 회피), 인계받은 유약 보철 조정부는 재폴리싱.
 > - 축⑤ 접착: 모든 grade 공통 APC(Air-abrasion 50µm Al₂O₃ 1-2 bar + MDP primer + resin cement). 5Y-PSZ도 cubic이지만 hydroxyl group 노출로 MDP 화학결합 유지(Comba 2021) — "5Y는 cubic이라 MDP 약하다"는 오판. 상세 SOP는 ladder 축 1 위임.
 > - 한국 가용성: Katana(STML/UTML, 전치부 1순위), IPS e.max ZirCAD(Prime 4Y·MT Multi·LT 3Y), BruxZir(수입 monolithic 3Y/4Y), 국산(DDS·HASS 등 3Y-TZP 후방부).
@@ -41,7 +41,7 @@ Clinical error patterns to avoid: placing UHTZ in posterior high-load sites; "zi
 
 치과용 지르코니아 grade 선택 5축 sub-overview: 이트리아 함량 ↑ = 투명도 ↑·강도 ↓(3Y-TZP ~1200 MPa → 5Y-PSZ ~600–800 → UHTZ ~300–500 MPa; Ban 2023); grade × 적응증 매트릭스 — 후방부 FPD/고하중 → 3Y-TZP, 전치부 단관 → 5Y-PSZ/multilayer, 전치부 단교 → 4Y-PSZ.
 
-모든 grade 공통 최소 교합면 두께 1.5 mm 필수, 두께 <1 mm 시 파절 급증(Ali 2023 SR+MA); 대합치 마모는 연마(polishing) < 유약(glazing) 역설 — 유약층 마모 후 거친 면 노출(Steiner 2024); 지르코니아 마모량 < 금속도재·장석도재·LDS(Aljomard 2022 SR+MA, Shah 2024 umbrella).
+모든 grade 공통 최소 교합면 두께 1.5 mm 필수, 두께 <1 mm 시 파절 급증(Ali 2023 SR+MA); 대합치 마모는 연마(polishing) < 유약(glazing) 역설 — 유약층 마모 후 거친 면 노출(Steiner 2024); 지르코니아 마모량 < 금속도재·장석도재(Aljomard 2022 SR+MA, Shah 2024 umbrella), LDS와는 대등하거나 LDS가 더 적음(León Velastegui 2022 via Shah 2024; Lawson 2014).
 
 접착: 모든 grade 공통 APC(air-abrasion + MDP primer + resin cement); 5Y-PSZ는 cubic 우세이지만 MDP 화학결합 유지(Comba 2021 in vitro); UHTZ를 전 부위에 쓰거나 "Zr 강하니 최소삭제 OK"는 오판 — 임상 결정은 적응증 → 두께 → 표면처리 순으로 판단한다.
 
@@ -53,7 +53,7 @@ Clinical error patterns to avoid: placing UHTZ in posterior high-load sites; "zi
 1. **Yttria 함량 ↑ → 투명도 ↑, 강도 ↓ — trade-off 는 결정상 비율 (tetragonal vs cubic) 로 설명** — Ban 2023 narrative-review. [확인]
 2. **3Y-TZP 굴곡강도 ~1200 MPa, 5Y-PSZ ~600-800 MPa, 6Y/UHTZ ~300-500 MPa** — Ban 2023 정량. 후방부 FPD 는 3Y, 전치부 단관 monolithic 은 5Y/UHTZ. [확인]
 3. **5Y-PSZ (cubic phase 우세) 도 MDP 화학결합 유지 — 접착 약점 아님. CoJet + 실란 + MDP primer 가 6mo 안정성 최고** — Comba 2021 in-vitro. [확인]
-4. **단일체 지르코니아 대합치 enamel 마모는 임상 허용 수준. 연마 < 유약 처리 (역설). Zr < 금속도재·장석도재·LDS** — Aljomard 2022 SR+MA + Shah 2024 umbrella. [확인]
+4. **단일체 지르코니아 대합치 enamel 마모는 임상 허용 수준. 연마 < 유약 처리 (역설). Zr < 금속도재·장석도재 (LDS보다 적지는 않음)** — Aljomard 2022 SR+MA + Shah 2024 umbrella; 2026-12-09 교정, [[overviews/zirconia-antagonist-enamel-wear-overview]]. [확인]
 5. **두께 < 1 mm 시 파절 위험 급증. 모든 grade 공통, 최소 occlusal 1.5 mm 확보 필수** — Ali 2023 SR+MA. UHTZ 일수록 두께 sensitivity↑. [확인]
 
 ## Key Contributions
@@ -132,12 +132,12 @@ Clinical error patterns to avoid: placing UHTZ in posterior high-load sites; "zi
 
 ### 축 4 — Antagonist Enamel Wear
 
-**1차 권고**: 단일체 Zr 의 대합치 마모는 임상 허용. **연마 (polishing) 가 유약 (glazing) 보다 우수** (역설). Zr < 금속도재·장석도재·리튬디실리케이트 의 마모량. [확인]
+**1차 권고**: 단일체 Zr 의 대합치 마모는 임상 허용. **연마 (polishing) 가 유약 (glazing) 보다 우수** (역설). Zr < 금속도재·장석도재 의 마모량 — 리튬디실리케이트보다 적지는 않음 (2026-12-09 교정). 전용 종합: [[overviews/zirconia-antagonist-enamel-wear-overview]]. [확인]
 
 | Spine paper | Evidence | Key finding |
 |---|---|---|
 | [[dental-materials/zirconia/aljomard-2022-enamel-wear-monolithic-zirconia-sr-ma]] | sr+ma (25 편, MA 3편) | **단일체 Zr 대합치 enamel 마모 임상 허용**. 연마 < 유약. 표면 거칠기가 dominant determinant. Grade 간 차이는 표면처리에 비해 작음 |
-| [[dental-materials/zirconia/shah-2024-enamel-wear-zirconia-umbrella-review]] | sr (umbrella, 4 SR) | **연마 Zr ≤ 자연 enamel 마모**. 연마 < 유약. Zr < 금속도재 = 장석도재 = LDS. 이질성 큼 (MA 불가) |
+| [[dental-materials/zirconia/shah-2024-enamel-wear-zirconia-umbrella-review]] | sr (umbrella, 4 SR) | 연마 Zr 마모율은 break-in 후 자연 enamel 수준으로 감소(León Velastegui) — 단 Solá-Ruíz 2020 SR+MA는 시간 경과에 따라 마모 증가 보고. 연마 < 유약. 장석도재 8.9149 > Zr 0.2574 > LDS 0.0189 μm. 이질성 큼 (MA 불가) |
 | [[dental-materials/zirconia/steiner-2024-zirconia-conditioning-glazing-enamel-wear]] | in-vitro | **Glazing 이 오히려 wear ↑**. 유약 표면이 매끄러워 보이지만 마모 시 거친 표면 노출. 연마 maintenance 가 우수 |
 | [[dental-materials/zirconia/badawy-2025-enamel-wear-zirconia-endocrowns-2year]] | prospective (2y) | Endocrown wear — 임상 허용 범위 |
 
