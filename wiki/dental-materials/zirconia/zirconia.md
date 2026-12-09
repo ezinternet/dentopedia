@@ -15,20 +15,20 @@ tags: [navigation, category-index, zirconia]
 > [!summary] 한국어 핵심요약
 > - **분야**: 치과재료·지르코니아
 > - **범위**: Dental zirconia (Y-TZP/3Y/4Y/5Y, monolithic) — material types/processing, strength/defects, antagonist enamel wear, LTD/aging, survival/clinical, bonding & saliva-contamination cleaning (Ivoclean/primers/MDP), grinding/polishing/glazing
-> - **수록 논문**: 112편
+> - **수록 논문**: 113편
 
 ## Three-line Summary
 
 **Scope**: Dental zirconia (Y-TZP/3Y/4Y/5Y, monolithic) — material types/processing, strength/defects, antagonist enamel wear, LTD/aging, survival/clinical, bonding & saliva-contamination cleaning (Ivoclean/primers/MDP), grinding/polishing/glazing
-**Indexed papers**: 112 papers in `wiki/dental-materials/zirconia/`.
+**Indexed papers**: 113 papers in `wiki/dental-materials/zirconia/`.
 
 ## 세줄요약
 
 **분야**: 치과재료·지르코니아
-**수록 논문**: 112편
+**수록 논문**: 113편
 **하위 카테고리**: 없음
 
-## Papers in this Category (112)
+## Papers in this Category (113)
 
 | Paper |
 |---|
@@ -140,6 +140,7 @@ tags: [navigation, category-index, zirconia]
 | [[takagaki-2018-saliva-zirconia-cleaning-agent|Effect of saliva contamination and cleaning agent on bond strength of resin cement to Y-PSZ zirconia]] |
 | [[talmazov-2020-fea-one-piece-zirconia-implant-anterior|Finite element analysis of a one-piece zirconia implant in anterior single tooth implant applications]] |
 | [[wertz-2021-the-influence-of-surface-preparation|The Influence of Surface Preparation, Chewing Simulation, and Thermal Cycling on the Phase Composition of Dental Zirconia]] |
+| [[woraganjanaboon-2025-5y-tzp-vs-lds-antagonist-enamel-wear-rct|A two-year clinical trial of enamel wear opposing 5Y-TZP and lithium disilicate crowns]] |
 | [[yahyazadehfar-2021-effect-of-different-surface-treatments|Effect of different surface treatments on surface roughness, phase transformation, and biaxial flexural strength of dental zirconia]] |
 | [[yan-2018-load-bearing-capacity-lithium-disilicate|Load-bearing capacity of lithium disilicate and ultra-translucent zirconias]] |
 | [[yoo-2022-analysis-of-surface-characteristics-of|Analysis of surface characteristics of (Y, Nb)-TZP after finishing and polishing]] |
