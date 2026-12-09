@@ -16,11 +16,11 @@ Landmark SR+MA (117 studies, 13,375 teeth, 19,108 surfaces) providing systematic
 
 ## Three-line Summary
 
-Radiographic caries detection has high specificity (0.87–0.97) but poor sensitivity for initial and enamel lesions (Se ~0.24–0.42), improving only modestly for dentin lesions (Se 0.36–0.56) and reaching acceptable sensitivity (>0.60) for cavitated proximal lesions. Meta-analysis of 117 studies with 13,375 teeth confirms that bitewing/periapical radiography reliably detects caries late — primarily once lesions are cavitated or well into dentin. For high-caries-risk populations, supplementary detection methods beyond radiography are warranted for initial lesions.
+Radiographic caries detection has specificity of 0.70–0.97 for any lesion (0.87–0.95 for dentine lesions) but poor sensitivity for initial and enamel lesions (Se ~0.24–0.42), improving only modestly for dentin lesions (Se 0.36–0.56) and reaching acceptable sensitivity (>0.60) for cavitated proximal lesions. Meta-analysis of 117 studies with 13,375 teeth confirms that bitewing/periapical radiography reliably detects caries late — primarily once lesions are cavitated or well into dentin. For high-caries-risk populations, supplementary detection methods beyond radiography are warranted for initial lesions.
 
 ## 세줄요약
 
-방사선 사진을 이용한 우식 검출은 특이도 (specificity)가 0.87–0.97로 높지만, 초기 우식 (initial caries) 및 법랑질 우식의 민감도 (sensitivity)는 0.24–0.42에 불과하다. 상아질 우식 (dentin caries)은 민감도 0.36–0.56, 와동형성 우식 (cavitated caries)은 인접면 (proximal)에서 >0.60으로 허용 가능한 수준에 이른다. 117개 연구(13,375치아)를 포괄한 이 메타분석은 방사선 검출이 우식이 진행된 이후에야 신뢰할 수 있음을 확인하며, 고위험군에선 추가 검출 수단이 필요함을 지지한다.
+방사선 사진을 이용한 우식 검출은 특이도 (specificity)는 전체 병소 기준 0.70–0.97(상아질 병소 0.87–0.95)이며, 초기 우식 (initial caries) 및 법랑질 우식의 민감도 (sensitivity)는 0.24–0.42에 불과하다. 상아질 우식 (dentin caries)은 민감도 0.36–0.56, 와동형성 우식 (cavitated caries)은 인접면 (proximal)에서 >0.60으로 허용 가능한 수준에 이른다. 117개 연구(13,375치아)를 포괄한 이 메타분석은 방사선 검출이 우식이 진행된 이후에야 신뢰할 수 있음을 확인하며, 고위험군에선 추가 검출 수단이 필요함을 지지한다.
 
 ## Document Information
 
@@ -68,7 +68,7 @@ Radiographic caries detection has high specificity (0.87–0.97) but poor sensit
 - **Enamel/initial lesions**: ~24–42% detected — most enamel caries MISSED radiographically; high false-negative rate
 - **Dentin lesions**: 36–56% detected — improvement over enamel but still suboptimal
 - **Cavitated proximal lesions**: >60% detected — radiography reliable at this stage
-- **Specificity**: Consistently high (0.87–0.97) — a positive radiographic finding strongly suggests true caries; low false-positive rate maintained across all depth categories
+- **Specificity**: 0.70–0.97 for any lesion, 0.87–0.95 for dentine lesions — higher for deeper thresholds
 - **Clinical conclusion**: Bitewing/PA radiography most diagnostically useful once caries has breached the enamel–dentin junction; supplementary non-radiographic methods warranted for initial lesion detection in high-risk patients
 
 ## Limitations
