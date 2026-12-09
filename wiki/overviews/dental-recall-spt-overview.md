@@ -154,7 +154,7 @@ Chair-side biomarker testing (GCF/saliva inflammatory markers) and AI-supported 
 
 | Dimension | Key Study | Evidence Level |
 |---|---|---|
-| Primary care recall intervals (adults) | [[periodontics/fee-2020-recall-intervals-oral-health-primary-care]] | sr+ma (Cochrane, high certainty) |
+| Primary care recall intervals (adults) | [[periodontics/fee-2020-recall-intervals-oral-health-primary-care]] | sr+ma (Cochrane; certainty low–high by comparison) |
 | Routine S&P effectiveness | [[periodontics/non-surgical-instrumentation/lamont-2018-routine-scale-and-polish-periodontal-health]] | sr+ma (Cochrane) |
 | S&P policy + EFP SPT guideline | [[periodontics/non-surgical-instrumentation/matthews-2024-dental-scaling-polishing-adults-rapid-review]] | sr (rapid review) |
 | SPT interval (periodontitis patients) | [[periodontics/farooqi-2015-periodontal-maintenance-recall-interval-sr]] | sr (0 RCTs) |
