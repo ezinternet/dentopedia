@@ -3174,7 +3174,7 @@ tags: []
 - [[cracked-tooth/yang-2024-crack-line-location-prognosis-occlusal-veneer]] — Prospective (n=80): Type I crack (within veneer prep boundary) vs Type II (beyond boundary) — Type II = inferior pulp vitality prognosis; first intraoperative crack classification for veneer risk stratification (2024)
 - [[cracked-tooth/pryles-2025-preventive-endodontics-crack-development-tooth-loss]] — Harvard narrative review: preventive endodontics framework for crack management — early protective restoration + bruxism control + timely endo interrupts crack→tooth-loss cascade (2025)
 - [[cracked-tooth/eraslan-2026-artificial-intelligence-cracked-tooth-diagnosis]] — AI LLM benchmark (50 CTS scenarios): better on classic presentations, weaker on atypical — AI viable as decision-support, not standalone diagnosis (2026)
-- [[cracked-tooth/shimizu-2026-enamel-crack-orofacial-pain-differential-diagnosis]] — Prospective 3yr: enamel crack produces distinct OFP patterns; multimodal criteria required to differentiate from TMD and neuropathic pain (2026)
+- [[cracked-tooth/shimizu-2026-enamel-crack-orofacial-pain-differential-diagnosis]] — Case report (n=1): enamel crack with referred temporal pain; ICOP/ICHD-3 work-up, crack sealing, symptom-free at 3 years (2026)
 - [[cracked-tooth/gao-2021-diagnosis-of-cracked-teeth-using]] — 균열치 AAE 5유형별 콘빔CT(CBCT) 진단 가치 내러티브 리뷰 (초록만; 좁은 VRF 파절선은 CBCT로 안 보일 수 있고 넓은 치관 균열은 보임, 수치 없음)
 - [[cracked-tooth/luo-2026-vertical-root-fracture-in-endodontically]] — 근관치료치 수직치근파절 위험인자 내러티브 리뷰(초록만): 치료 관련(미세균열·상아질 용적·파절저항성) vs 교합 요인 2축, 교합력 측정 연구 부족, 수치 결과 없음
 - [[cracked-tooth/salihu-2024-review-of-approaches-to-the]] — 수직치근파절 보존 중심 관리 내러티브 리뷰: 근관치료치 VRF 4-32%, 80%가 증상 후 2년 내 발견, 접착+의도적 재식립은 증례 수준(통합 성공률 없음) (corbella-2025에 일부 대체)
@@ -5012,7 +5012,7 @@ tags: []
 - [[endodontics/anatomy/barbosa-2020-the-influence-of-endodontic-access]] — 보존적·트러스 접근와동은 기계적 형성·미생물 감소·파절저항 어느 항목에서도 전통 직선 접근 대비 우월성 없음 (n=30 in vitro)
 - [[endodontics/anatomy/rover-2020-influence-minimally-invasive-endodontic-access]] — 최소침습 근관 접근법이 충전 공극을 유의미하게 증가 (P < 0.05), 파절강도 무차; 치질 보존 vs. 충전 질 간 임상적 균형 필요 (생체외, n=40 하악 전치)
 - [[endodontics/anatomy/lima-2021-influence-of-ultraconservative-access-cavities]] — 초보존 접근과 전통 접근·XP-endo Shaper/Reciproc 조합 (n=40): UltraAC에서 미성형부위·충전재료 남음 증가, Reciproc에서만 근관편이 증가; 하중용량은 동등
-- [[endodontics/anatomy/bai-2026-accessory-canal-distribution-root-end-resection-sr-ma]] — Bai 2026 · sr+ma (J Dent, 19편, 11편 MA) · 부근관 수직 분포: 근단 2mm 내 구치 75.8% 포함; 전치는 3mm 절제 시 >95% — 치종별 근단절제 수준 근거
+- [[endodontics/anatomy/bai-2026-accessory-canal-distribution-root-end-resection-sr-ma]] — Bai 2026 · sr+ma (J Dent, 19편, 11편 MA) · 부근관 수직 분포: 2mm 이내 대구치 90.0% vs 전치 72.4%; 3mm 이내 96.9% vs 87.5%
 - [[endodontics/anatomy/poclin-quispe-2026-mb2-prevalence-south-america-cbct-sr-ma]] — Poclin-Quispe 2026 · sr+ma (Front Dent Med, 남미 CBCT 23편) · 합산 MB2 유병률 59%; 상악 제1대구치 66%·제2대구치 41% — 남미 집단 치종별 MB2 빈도
 
 ### drug/antibiotics
@@ -5216,13 +5216,12 @@ tags: []
 - [[implants/mbl/scognamiglio-2026-influence-implant-type-clinical-radiologic]] — Scognamiglio 2026 · retrospective(사설 의원 TL 73 vs BLX 73, 87명, 3년) · TL 생존율 100% vs BLX 98%; TL 3년 근심골 우위 Δ=0.21mm(p=0.041); BLX 원심 골소실 0.15mm(p=0.038); 합병증 전부 BLX 군; KM>2mm BLX 보호 — IAJ 위치 가설의 BLX 특이적 사설의원 근거 (Clin Exp Dent Res 2026)
 - [[implants/mbl/abayov-2026-one-abutment-one-time-versus]] — Abayov 2026 · sr+ma(7 RCT, 645개, 2020–2024) · OAOT vs 반복 탈착: MBL MD −0.23mm(95%CI −0.44~−0.02, I²=77%); PD 차이 없음; PS+원뿔 연결 임플란트 한정 분석 [PMC full text]
 - [[implants/mbl/stacchi-2023-marginal-bone-changes-platform-switched-conical]] — Stacchi 2023 · rct(multicenter crossover, 51명/102개) · 1mm vs 2mm 하방 식립 MBL 차이 없음(0.46 vs 0.49mm, p=0.66); 2mm에서 임플란트면 노출 0% vs 1mm 11.8%; 치주염 과거력 유의 예측인자 [abstract-only]
-- [[implants/mbl/calatrava-2024-effect-one-time-placement-definitive-abutment]] — Calatrava 2024 · rct(80개/40명, Camlog) · OAOT MBL −0.13mm vs 반복탈착 −0.61mm(6mo, p=0.008; Δ=0.48mm); KT폭·PD·BOP도 OAOT 유의 우세 — Abayov 2026 SR+MA 중 최강 단일 신호 [abstract-only]
+- [[implants/mbl/calatrava-2024-effect-one-time-placement-definitive-abutment]] — Calatrava 2024 · rct(80개/40명) · OAOT vs 3회 탈착: 골 수준 변화 6mo -0.13 vs -0.61mm, 12mo -0.01 vs -0.53mm; PD·플라크·출혈·PROMs 유의차 없음 [abstract-only]
 - [[implants/mbl/sanz-sanchez-2024-effect-one-time-abutment-placement-5year]] — Sanz-Sánchez 2024 · rct(5년, 60개/30명, Ankylos C/X) · OAOT DIB 0.53 vs 대조 0.97mm(p=0.063, NS); 연조직 5년 무차이; 생존율 100% — OAOT 문헌 최장 추적, Abayov SR+MA 앵커 [abstract-only]
 - [[implants/mbl/nunes-2025-final-prosthetic-abutment-insertion-time-oaot]] — Nunes 2025 · sr+ma(11 RCT, 699개) · OAOT vs 반복탈착: MBL 유의 감소(exact MD pending); Abayov 2026과 독립적 분석, 넓은 포함 기준에서 방향 재확인 [abstract-only]
 - [[implants/mbl/degidi-2011-one-abutment-at-one-time]] — Degidi 2011 · prospective(24명/48개, 골하(Subcrestal) 테이퍼드(Tapered) 임플란트 즉시 수복) · 수직 골치유는 군 간 유의차 없음, 플랫폼 상방 수평 골소실은 6개월~1년간 지대주 탈착군에서만 작지만 유의 — 비탈착이 수평 골리모델링 감소(수치·p값 미기재) [abstract-only]
 - [[implants/mbl/grandi-2014-one-abutment-one-time-versus]] — Grandi 2014 · rct(다기관, 28명 배정/3명 제외→25명) · 발치 직후 즉시 부하 단일 임플란트에서 원-어버트먼트-원-타임(One-Abutment-One-Time, OAOT) 12개월 변연골소실(Marginal Bone Loss, MBL) 0.11 mm(SD 0.06) vs 임시 지대주 0.58 mm(SD 0.11), 차이 0.48 mm(95% CI 0.40–0.55, P<0.0001), 실패 없음 — 저자는 약 0.5 mm 차이의 임상적 영향 유보 [abstract-only, DOI 없음]
-- [[implants/mbl/terzioglu-2024-effect-supracrestal-tissue-height-marginal]] — Terzioglu 2024 · rct(60개) · STH ≤3mm+치조정 식립=최대 MBL; 두꺼운 STH 또는 하방 식립이 보상; STH가 PS 임플란트 MBL 독립 예측인자 [abstract-only]
-- [[implants/mbl/sun-2023-clinical-radiographic-results-crestal-subcrestal]] — Sun 2023 · rct(split-mouth, 25명/50개, 3년) · 1mm 하방 vs 치조정: MBL 1년 0.24 vs 0.41mm(p<0.001), 3년 0.29 vs 0.48mm(p<0.001); 연조직 차이 없음 [abstract-only]
+- [[implants/mbl/sun-2023-clinical-radiographic-results-crestal-subcrestal]] — Sun 2023 · rct(split-mouth, 18명/38개 분석, 1년) · 1mm 하방 vs 치조정: MBL 0.04 vs 0.17mm(p=0.004), PD는 하방이 더 깊음(2.31 vs 1.92mm) [abstract-only]
 - [[implants/mbl/atieh-2023-emergence-angle-contour-marginal-bone-loss-sr-ma]] — Atieh 2023 · sr+ma(4편, 912개, 최대 10.9년) · 출현각도 >30° vs ≤30°: 전체 MBL 차이 NS(MD 0.80mm); 볼록 윤곽 → 임플란트주위염 RR 2.32(p=0.02) [abstract-only]
 - [[implants/mbl/liu-2025-abutment-shape-marginal-bone-loss-crestal-bone-remodeling]] — Liu 2025 · sr+ma of RCT(7편, 283개) · 볼록 vs 오목 어버트먼트: 전체 MBL 차이 NS; EA>30° 서브그룹 MBL +0.190mm(p<0.001); 볼록→CBR +0.560mm(p=0.001) [abstract-only]
 - [[implants/mbl/vamos-2024-nicotine-containing-products-peri-implant-network-ma]] — Vámos 2024 · network sr+ma(32편) · CS +1.34mm, WP +1.58mm, ST +2.53mm, EC +0.52mm(NS) MBL vs 비흡연; 위험 순서 ST>WP>CS>EC>NS [abstract-only]
@@ -5312,7 +5311,7 @@ tags: []
 - [[periodontics/alrmali-2026-hyaluronic-acid-periodontal-regeneration-sr-ma]] — Alrmali 2026 · sr+ma (14 RCTs) · 치조내결손 치주 재생 수술 HA 보조: PPD +0.7–1.2 mm·CAL +0.7–1.1 mm 추가 개선(12개월), RDD −0.7–1.0 mm; HA 단독·차폐막 병용 유의, 골이식재 병용 무효; EMD 동등 또는 약간 우세 (DOI 10.1111/prd.70063)
 - [[periodontics/abusamak-2026-melatonin-nspt-adjunct-sr-ma]] — Abusamak 2026 · sr+ma (18 RCTs, 828명, HKSJ) · 멜라토닌 NSPT 보조: CAL 2m −1.48mm·3m −0.41mm·6m −0.68mm·PPD 2m −1.80mm·당뇨 HbA1c −1.33%; 예측구간 전부 영 포함 → 효과 불안정 (DOI 10.1016/j.jebdp.2026.102270)
 - [[periodontics/dannewitz-2026-digital-companion-perio-rct]] — Dannewitz 2026 · rct (7개 센터, n=194) · Paro-ComPas 디지털 동반자 앱 다기관 RCT — 1차(GBI)·전 2차지표 유의차 없음; 센터 간 이질성 큼 (DOI 10.1111/jcpe.70181)
-- [[periodontics/papantonatou-2026-ctg-vs-vcmx-implant-placement-rct]] — Papantonatou 2026 · rct (3군, n=25) · 임플란트 식립 시 CTG vs VCMX vs 무처치: CTG·VCMX 모두 STT 유의 증가; CTG가 두께 우위; VCMX 공여부 없음·PROMs 유사 (DOI 10.1111/jcpe.70177)
+- [[periodontics/papantonatou-2026-ctg-vs-vcmx-implant-placement-rct]] — Papantonatou 2026 · rct (3군, n=25) · 임플란트 식립 시 VCMX vs CTG vs 무처치: STT 증가 VCMX +1.64 > CTG +0.93 > 대조 +0.28mm; 협측골 감소는 전 군 (DOI 10.1111/jcpe.70177)
 - [[periodontics/estrin-2026-prf-vs-emd-nspt-rct]] — Estrin 2026 · rct (split-mouth, n=15) · NSPT 보조 PRF vs EMD 직접 비교 첫 RCT — 양군 CAL·PPD·BOP 유의 개선, 군간 차이 없음 (DOI 10.3290/j.ohpd.c_2750)
 - [[periodontics/gould-2026-vaping-perio-peri-implant-treatment-sr]] — Gould 2026 · sr (MA 불가) · 전자담배가 치주·임플란트주위 치료 결과에 미치는 영향 — 비흡연자 대비 열등 경향, 전통 흡연자와 유사; 근거 확실성 매우 낮음 (DOI 10.1002/cre2.70456)
 
