@@ -61,7 +61,7 @@ Umbrella review (PROSPERO CRD42023430885; PRISMA 2020) of 4 systematic reviews (
 ## Key Contributions
 - Polished monolithic Zr ≤ natural enamel wear over time
 - Polished < glazed for antagonist enamel wear
-- Polished Zr < metal ceramics, feldspathic porcelains, lithium disilicate (linear wear 0.2574 vs 8.9149 vs 0.0189 μm, León Velastegui 2022)
+- Zirconia < metal ceramics and feldspathic porcelains, but not < lithium disilicate: linear wear feldspathic 8.9149 > zirconia 0.2574 > lithium disilicate 0.0189 μm (León Velastegui 2022)
 - AMSTAR-2: 2/4 included SRs high quality, 2/4 critically low
 - Meta-analysis not possible due to heterogeneous study designs and outcome variables
 - Clinical guideline: polish monolithic zirconia; do not routinely glaze if enamel preservation is priority
