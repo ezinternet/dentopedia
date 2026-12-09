@@ -34,7 +34,7 @@ relations:
 
 Phase 1 pharmacokinetic trial (n=16, 4 treatments; Anesth Prog 2008) measuring lidocaine/epinephrine PK after intraoral injection with vs without phentolamine mesylate reversal — the only published dental-specific carpule-level pharmacokinetic study.
 
-Phentolamine (alpha-adrenergic antagonist) blocks epinephrine's vasoconstriction, slightly increasing Cmax and delaying Tmax of lidocaine; t½, CL, and Vd are similar across all treatment groups; 4-carpule dose (144 mg lidocaine) yields Cmax well below the 6 μg/mL toxicity threshold.
+Phentolamine (alpha-adrenergic antagonist) blocks epinephrine's vasoconstriction, slightly increasing Cmax and delaying Tmax of lidocaine; phentolamine's own t½, CL and Vd were similar across the groups that received it; 4-carpule dose (144 mg lidocaine) yields Cmax well below the 6 μg/mL toxicity threshold.
 
 Provides empirical validation that standard dental doses (1–4 carpules of 2% lidocaine/epinephrine) produce systemic concentrations with a large safety margin before LAST onset — with the critical caveat that inadvertent intravascular injection bypasses this safety margin entirely.
 
@@ -42,7 +42,7 @@ Provides empirical validation that standard dental doses (1–4 carpules of 2% l
 
 1상 약동학 시험 (n=16, 4 치료군; Anesth Prog 2008) — 구강 내 주사 후 펜톨아민 (Phentolamine) 가역화 유무에 따른 리도케인 약동학; 치과 카폴 수준 PK를 다룬 유일한 공개 연구.
 
-펜톨아민(α차단제)이 에피네프린 혈관수축 제거 → Cmax 소폭 증가·Tmax 지연; t½·CL·Vd는 전 군 유사; 4카폴(144 mg 리도케인) Cmax는 독성역치(6 μg/mL) 훨씬 하회.
+펜톨아민(α차단제)이 에피네프린 혈관수축 제거 → Cmax 소폭 증가·Tmax 지연; 펜톨아민 자체의 t½·CL·Vd는 투여군 간 유사; 4카폴(144 mg 리도케인) Cmax는 독성역치(6 μg/mL) 훨씬 하회.
 
 표준 치과 용량(1–4카폴)은 LAST 발생 전 큰 안전 마진 — **단, 혈관 내 주입(intravascular injection)은 이 안전 마진을 즉각 무력화**.
 
@@ -72,7 +72,7 @@ Provides empirical validation that standard dental doses (1–4 carpules of 2% l
 ### Phentolamine Effect on Lidocaine PK:
 - **Tmax**: Later in 4L2P vs 4L — phentolamine delays peak concentration (blocks epi vasoconstriction → faster initial absorption from mucosal site → lidocaine redistributes)
 - **Cmax**: Slightly higher in 4L2P vs 4L (phentolamine increases systemic absorption by removing vasoconstriction)
-- **t½, CL, Vd**: Similar across 1L1P, 1Piv, 4L2P groups — phentolamine does not affect lidocaine metabolism or distribution
+- **t½, CL, Vd of phentolamine** (not lidocaine): similar across 1L1P, 1Piv, 4L2P groups
 - **Interpretation**: phentolamine accelerates systemic absorption of residual LA from injection site — mechanism is alpha-blockade removing epinephrine-mediated vasoconstriction
 
 ### Dental Dose Context:
