@@ -195,7 +195,7 @@ Alternatives and trade-offs:
 - [[immediate-implant/socket-shield/durrani-2025-socket-shield-conventional-maxillary-rct]] — RCT (n=24, 36mo, maxillary anterior): SST vs conventional IIP — MBL 1.40 vs 1.70 mm (p=0.040), PES 10.50 vs 9.36 (p=0.008); both 100% survival; 2nd fully-ingested RCT for this overview.
 - All 25 linked SST pages — see Evidence Map above.
 - [[immediate-implant/socket-shield/li-2026-short-term-pink-aesthetic-outcomes]] — 신규 2026-11-22: Bayesian NMA by jumping-gap management; SST-GBR ≈ SST for short-term PES (full text).
-- [[immediate-implant/socket-shield/badawy-2026-socket-shield-delayed-ridge-change-rct]] — 신규 2026-10-28: RCT, socket shield for ridge preservation with delayed implant placement (abstract only; no quantitative data).
+- [[immediate-implant/socket-shield/badawy-2026-socket-shield-delayed-ridge-change-rct]] — RCT (80 patients, abstract only): modified socket shield for ridge preservation without immediate implant; less buccal height and ridge width resorption than spontaneous healing (p<0.05); no effect sizes.
 - [[immediate-implant/socket-shield/ji-2025-socket-shield-vs-conventional-esthetic-nma]] — 신규 2026-10-28: network MA, SST vs conventional immediate placement for esthetic outcomes (abstract only; no effect estimates).
 
 ## Evidence Update — Socket Shield vs Conventional IIP: 27-Study SR+MA (Lu 2025)
