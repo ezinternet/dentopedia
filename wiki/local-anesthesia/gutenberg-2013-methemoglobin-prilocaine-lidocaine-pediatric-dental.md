@@ -33,13 +33,13 @@ RCT (Anesth Prog 2013;60(3):99–108) comparing methemoglobin (MetHb) formation 
 
 Prilocaine's methemoglobinemia risk is clinically significant in pediatric patients because (1) children have relatively lower MetHb reductase activity, (2) fetal hemoglobin is more susceptible to oxidation than adult HbA, and (3) the risk compounds with topical EMLA cream co-use (prilocaine + lidocaine combination); MetHb levels remained below the symptomatic threshold (~25%) in healthy children at dental doses, but the risk margin is reduced in infants, anemic patients, or those on oxidizing drugs.
 
-This is the primary direct RCT evidence supporting the preference for lidocaine over prilocaine in pediatric dental anesthesia, particularly in patients <6 months or with hemoglobin disorders.
+This is the primary direct RCT evidence supporting the preference for lidocaine over prilocaine in pediatric dental anesthesia, in the age group studied (3–6 years). The trial did not include infants or patients with hemoglobin disorders.
 
 ## 세줄요약
 
 RCT (Anesth Prog 2013;60(3):99–108) — 소아 치과 환자 프릴로카인 4% vs 리도케인 2%+에피네프린 MetHb 형성 비교; 프릴로카인이 ~2배 높은 MetHb 유발, 대사산물 o-톨루이딘 기전 확인.
 
-소아에서 메트헤모글로빈혈증 (Methemoglobinemia) 위험 증폭 요인: 상대적으로 낮은 MetHb 환원효소 활성, 태아헤모글로빈(HbF)의 산화 취약성, EMLA 크림 병용 시 가중; 건강한 소아의 치과 용량에서는 증상 역치(25%) 미만이나, 6개월 미만·빈혈·산화성 약물 병용 환자에서 안전역 감소.
+소아에서 메트헤모글로빈혈증 (Methemoglobinemia) 위험 증폭 요인: 상대적으로 낮은 MetHb 환원효소 활성, 태아헤모글로빈(HbF)의 산화 취약성, EMLA 크림 병용 시 가중; 건강한 소아의 치과 용량에서는 증상 역치(25%) 미만이나, 6개월 미만·빈혈·산화성 약물 병용 환자에서 안전역 감소(일반 생리에 근거한 설명이며, 3–6세를 대상으로 한 이 시험의 결과가 아님).
 
 소아 치과에서 프릴로카인보다 리도케인 선호를 뒷받침하는 직접 RCT 근거.
 
@@ -95,7 +95,7 @@ If MetHb >25% symptomatic:
 ## Clinical Insights
 
 For dental practice, this RCT provides the following direct guidance:
-1. **Prilocaine should not be the default pediatric agent** — particularly in infants; lidocaine is safer
+1. **Prilocaine should not be the default pediatric agent** — shown here in children aged 3–6; caution in infants rests on physiology, not on this trial
 2. **EMLA + prilocaine = double hit**: topical EMLA before prilocaine injection creates additive methemoglobin load; consider lidocaine-only topical before lidocaine injection
 3. **MetHb vs LAST trade-off**: prilocaine is sometimes chosen for lower vasoconstrictors (reduced epinephrine load); but in pediatrics, the methemoglobin risk outweighs this benefit
 4. **Diagnosis clue**: cyanosis not responding to O₂ in a recently anesthetized child → consider MetHb; SpO₂ falsely reads ~85% regardless of true MetHb level (co-oximetry required for accurate diagnosis)
