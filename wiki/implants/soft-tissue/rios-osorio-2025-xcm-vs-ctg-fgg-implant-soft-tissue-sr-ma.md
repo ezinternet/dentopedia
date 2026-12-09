@@ -75,7 +75,7 @@ Risk of bias was moderate for XCM vs CTG studies and low for XCM* vs FGG studies
 
 - "No significant difference" here is a non-significant pooled difference, not a demonstration of equivalence.
 - [[implants/soft-tissue/avila-ortiz-2026-autogenous-graft-vs-substitutes-peri-implant-nma]] — network meta-analysis: for augmentation at implant placement CTG gained more thickness than VCMX (0.89 mm, 95% CI 0.13 to 1.64); after placement the difference was not significant. Follow-up ≤12 months, no certainty rating.
-- [[periodontics/papantonatou-2026-ctg-vs-vcmx-implant-placement-rct]] — 3-arm RCT at placement (25 patients, 6 months): CTG superior to VCMX for thickness gain.
+- [[periodontics/papantonatou-2026-ctg-vs-vcmx-implant-placement-rct]] — 3-arm RCT at placement (25 patients, 6 months): thickness gain larger with VCMX (+1.64 mm) than CTG (+0.93 mm).
 
 ## Related Papers
 
