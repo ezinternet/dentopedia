@@ -20,17 +20,17 @@ relations:
 
 ## Three-line Summary
 
-Radiographic caries detection has high specificity (0.87–0.97) but poor sensitivity for initial enamel lesions (Se ~0.24–0.42), improving for dentin lesions (Se 0.36–0.56), and only reaching acceptable sensitivity (>0.60) for cavitated proximal lesions. This SR+MA of 117 studies (13,375 teeth, 19,108 surfaces) confirms that bitewing/periapical radiography reliably detects caries only after lesions are cavitated or well into dentin. In high-caries-risk populations, supplementary non-radiographic detection methods are indicated for initial lesion management.
+Radiographic caries detection has specificity of 0.70–0.97 for any lesion (0.87–0.95 for dentine lesions) but poor sensitivity for initial enamel lesions (Se ~0.24–0.42), improving for dentin lesions (Se 0.36–0.56), and only reaching acceptable sensitivity (>0.60) for cavitated proximal lesions. This SR+MA of 117 studies (13,375 teeth, 19,108 surfaces) confirms that bitewing/periapical radiography reliably detects caries only after lesions are cavitated or well into dentin. In high-caries-risk populations, supplementary non-radiographic detection methods are indicated for initial lesion management.
 
 ## 세줄요약
 
-방사선 사진을 이용한 우식 검출은 특이도 (specificity)가 0.87–0.97로 높지만, 초기 우식 (initial caries) 및 법랑질 우식의 민감도 (sensitivity)는 0.24–0.42에 불과하여 대부분을 놓친다. 상아질 우식 (dentin caries)은 민감도 0.36–0.56으로 개선되지만 여전히 불충분하며, 와동형성 인접면 우식 (cavitated proximal caries)에서 비로소 >0.60으로 임상적 신뢰성을 확보한다. 117개 연구를 포괄한 이 메타분석은 "방사선 검출은 우식이 상당히 진행된 후에야 신뢰할 수 있다"는 임상 원칙에 대한 최대 규모의 정량적 근거를 제공한다.
+방사선 사진을 이용한 우식 검출은 특이도 (specificity)는 전체 병소 기준 0.70–0.97(상아질 병소 0.87–0.95)이며, 초기 우식 (initial caries) 및 법랑질 우식의 민감도 (sensitivity)는 0.24–0.42에 불과하여 대부분을 놓친다. 상아질 우식 (dentin caries)은 민감도 0.36–0.56으로 개선되지만 여전히 불충분하며, 와동형성 인접면 우식 (cavitated proximal caries)에서 비로소 >0.60으로 임상적 신뢰성을 확보한다. 117개 연구를 포괄한 이 메타분석은 "방사선 검출은 우식이 상당히 진행된 후에야 신뢰할 수 있다"는 임상 원칙에 대한 최대 규모의 정량적 근거를 제공한다.
 
 ## Summary
 
 Schwendicke et al. (2015) conducted the largest systematic review and meta-analysis of radiographic caries detection accuracy, pooling 117 studies comprising 13,375 teeth and 19,108 surfaces. The study stratified pooled accuracy estimates by both lesion location (occlusal vs. proximal) and lesion depth (initial/enamel, dentin, cavitated) to provide clinically specific guidance.
 
-The core finding: **specificity is consistently high across all categories, but sensitivity scales dramatically with lesion depth.** Enamel/initial lesions are largely invisible to radiography (Se 0.24–0.42); dentin lesions are partially detected (Se 0.36–0.56); cavitated proximal lesions reach clinically acceptable detection (Se >0.60). This quantifies the long-taught clinical principle that radiographs detect caries late.
+The core finding: **specificity is generally high (lower, from 0.70, for any-lesion proximal detection), but sensitivity scales dramatically with lesion depth.** Enamel/initial lesions are largely invisible to radiography (Se 0.24–0.42); dentin lesions are partially detected (Se 0.36–0.56); cavitated proximal lesions reach clinically acceptable detection (Se >0.60). This quantifies the long-taught clinical principle that radiographs detect caries late.
 
 Importantly, risk of bias was high in most included studies (QUADAS-2 assessment), which tempers confidence in the exact point estimates. Nevertheless, the direction and ordering of findings are robust and consistent with the clinical literature.
 
@@ -75,7 +75,7 @@ Importantly, risk of bias was high in most included studies (QUADAS-2 assessment
 | Enamel/initial proximal | ~24% | ~76% of lesions missed — radiograph unreliable for primary detection |
 | Dentin proximal | ~36–49% | Still suboptimal — significant lesion burden missed |
 | Cavitated proximal | >60% | Radiography reliable — cavity already formed |
-| All stages (specificity) | 0.87–0.97 | Positive radiographic finding = very likely true caries; low false-positive rate |
+| Specificity | any lesion 0.70–0.97; dentine 0.87–0.95 | false positives are more frequent for early proximal lesions |
 
 ### Key Quantitative Thresholds
 
