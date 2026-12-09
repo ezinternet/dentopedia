@@ -14,7 +14,7 @@ abstract-only — publisher landing/abstract page (ScienceDirect article preview
 
 ## Why Ingested
 
-제목·주제가 거의 동일한 기존 페이지 [[implants/mbl/terzioglu-2024-effect-supracrestal-tissue-height-marginal]] (Terzioglu H 등, PMID 38960001, DOI 10.1016/j.jdent.2024.105049, n=60)과 **별개의 논문**이다 — 본 논문은 DOI 10.1016/j.jdent.2024.105219, 저자 Busra Terzioglu·Berceste Guler Ayyildiz, n=80이며 저자·표본·분석 단위가 다르다. 근심측·원심측 변연골 수준 변화(ΔMBC)를 분리하고 4개 시점(T0–T3)을 추적한 점에서 [[implants/mbl/stacchi-2023-marginal-bone-changes-platform-switched-conical]]의 식립 깊이 논쟁에 초치조정 조직 높이(STH, Supracrestal Tissue Height) 계층을 더하는 독립 근거로 인제스트하며, [[overviews/platform-switching-marginal-bone-preservation-synthesis]]의 플랫폼 스위칭(PS, Platform Switching) 골보존 종합에 후보 데이터를 제공한다.
+초치조정 조직 높이 (Supracrestal Tissue Height, STH)와 식립 깊이를 교차한 RCT. [[implants/mbl/stacchi-2023-marginal-bone-changes-platform-switched-conical]]의 식립 깊이 질문에 STH 계층을 더한다. 2026-12-09: 같은 논문(PMID 38960001)을 잘못된 서지·수치로 적었던 중복 페이지를 삭제하고 이 페이지로 통합했다. → [[implants/mbl/terzioglu-2024-supracrestal-height-marginal-bone-level-crestal-subcrestal]]
 
 ## Three-line Summary
 
@@ -77,7 +77,6 @@ Abstract-only ingest (publisher preview): STH >2 mm protects marginal bone early
 
 ## 6. Related Work
 
-- [[implants/mbl/terzioglu-2024-effect-supracrestal-tissue-height-marginal]] — DISTINCT paper (Terzioglu H et al., PMID 38960001, DOI 10.1016/j.jdent.2024.105049, n=60, STH cut-off 3 mm, different coauthors); near-identical title/topic and same conclusion but not the same study.
 - [[implants/mbl/stacchi-2023-marginal-bone-changes-platform-switched-conical]] — multicenter crossover RCT of 1 vs 2 mm subcrestal in PS conical implants; no significant mean MBL difference by depth, consistent with this paper's STH >2 mm subgroup.
 - [[overviews/platform-switching-marginal-bone-preservation-synthesis]] — wiki synthesis on PS marginal-bone preservation; this RCT adds an STH-stratified, mesial/distal-separated data point.
 
