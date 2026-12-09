@@ -74,7 +74,7 @@ Evidence is two uncontrolled case reports with no outcome numbers and no stated 
 
 ## 6. Related Work
 
-[[implants/soft-tissue/siegenthaler-2022-convex-emergence-profile-mucosal-recession-rct]], [[implants/soft-tissue/chu-2019-restorative-emergence-profile-single-tooth-implants]], [[implants/mbl/terzioglu-2024-effect-supracrestal-tissue-height-marginal]], [[overviews/peri-implant-emergence-profile-soft-tissue-conditioning-overview]].
+[[implants/soft-tissue/siegenthaler-2022-convex-emergence-profile-mucosal-recession-rct]], [[implants/soft-tissue/chu-2019-restorative-emergence-profile-single-tooth-implants]], [[implants/mbl/terzioglu-2024-supracrestal-height-marginal-bone-level-crestal-subcrestal]], [[overviews/peri-implant-emergence-profile-soft-tissue-conditioning-overview]].
 
 ## 7. Glossary
 
