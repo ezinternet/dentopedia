@@ -25,7 +25,7 @@ relations:
 
 Prospective 1-year clinical trial of 62 narrow implants (ø2.9mm) in 31 atrophic edentulous mandibles, grouped by insertion torque into four ranges: <10, 10–30, 30–45, and ≥45 Ncm.
 
-G4 (IT ≥45 Ncm) achieved the highest survival rate (95%) and maintained the most stable ISQ; G3 (IT 30–45 Ncm) had the worst survival (64.3%), producing a paradox contradicting linear torque-stability assumptions.
+G4 (IT ≥45 Ncm) achieved the highest survival rate (95%); G2 and G4 had the higher ISQ values; G3 (IT 30–45 Ncm) had the worst survival (64.3%), producing a paradox contradicting linear torque-stability assumptions.
 
 IT did not significantly influence marginal bone loss at 12 months; instead, bone remodeling and cytokine behavior were primarily driven by loading and patient factors, not torque magnitude alone.
 
@@ -33,13 +33,13 @@ IT did not significantly influence marginal bone loss at 12 months; instead, bon
 
 위축성 무치악 하악 환자 31명에게 세경 임플란트(ø2.9mm) 62개를 식립, 삽입 토크(삽입 토크, IT)를 4개 구간(<10, 10–30, 30–45, ≥45 Ncm)으로 분류한 전향적 1년 임상시험.
 
-IT ≥45 Ncm(G4) 군에서 생존율 95%·최고 임플란트 안정성 지수(Implant Stability Quotient, ISQ)를 달성했으나, IT 30–45 Ncm(G3) 군은 64.3%로 최저 생존율을 기록해 토크-안정성 선형 관계를 반박하는 G3 역설을 임상 데이터로 처음 확인.
+IT ≥45 Ncm(G4) 군에서 생존율 95%였고(임플란트 안정성 지수(Implant Stability Quotient, ISQ)는 G2·G4가 높음), IT 30–45 Ncm(G3) 군은 64.3%로 최저 생존율을 기록해 토크-안정성 선형 관계를 반박하는 G3 역설을 임상 데이터로 처음 확인.
 
 변연골 소실(Marginal Bone Loss, MBL)은 12개월간 그룹 간 유의차 없었으며, 사이토카인(IL-1β, TNF-α) 거동은 토크보다 보철 하중 시기 및 환자 요인에 더 영향받음.
 
 ## Summary
 
-Faot et al. (2019) conducted a prospective 1-year trial to determine whether insertion torque (IT) range affects peri-implant health, stability, cytokine profiles, and survival of narrow-diameter implants (NDI) retaining mandibular overdentures in atrophic edentulous patients. Sixty-two ø2.9×10mm implants were placed in 31 patients and grouped post-hoc by achieved IT: G1 (<10 Ncm), G2 (10–30 Ncm), G3 (30–45 Ncm), and G4 (≥45 Ncm). All implants received conventional loading at 3 months. The primary finding was a paradoxical survival pattern: G4 (≥45 Ncm) achieved the best outcomes (95% survival, highest ISQ, positive marginal bone remodeling), while G3 (30–45 Ncm) showed the worst outcomes (64.3% survival, 5 failures). IT did not significantly influence MBL, IL-1β, or peri-implant clinical health indices. These results challenge the widely cited "optimal IT of 32 Ncm" recommendation and suggest that in atrophic edentulous mandible patients, higher IT may be beneficial rather than harmful — at least for narrow implants with this specific design and surface.
+Faot et al. (2019) conducted a prospective 1-year trial to determine whether insertion torque (IT) range affects peri-implant health, stability, cytokine profiles, and survival of narrow-diameter implants (NDI) retaining mandibular overdentures in atrophic edentulous patients. Sixty-two ø2.9×10mm implants were placed in 31 patients and grouped post-hoc by achieved IT: G1 (<10 Ncm), G2 (10–30 Ncm), G3 (30–45 Ncm), and G4 (≥45 Ncm). All implants received conventional loading at 3 months. The primary finding was a paradoxical survival pattern: G4 (≥45 Ncm) achieved the best outcomes (95% survival; ISQ higher in G4 and G2; positive marginal bone change), while G3 (30–45 Ncm) showed the worst outcomes (64.3% survival, 5 failures). IT did not significantly influence MBL, IL-1β, or peri-implant clinical health indices. These results challenge the widely cited "optimal IT of 32 Ncm" recommendation and suggest that in atrophic edentulous mandible patients, higher IT may be beneficial rather than harmful — at least for narrow implants with this specific design and surface.
 
 ## Key Contributions
 
