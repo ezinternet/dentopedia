@@ -60,5 +60,5 @@ Retrospective, STROBE-reported analysis of patients treated 1998–2015 at Goeth
 ## Related Papers
 - [[implants/mbl/abayov-2026-one-abutment-one-time-versus]] — SR+MA on the same protocol with MBL outcome; this study extends it with case-defined disease prevalence
 - [[implants/peri-implantitis/lin-2025-influence-of-prosthetic-designs]] — SR+MA linking OAOT/design factors to lower MBL indirectly
-- [[implants/mbl/calatrava-2024-effect-one-time-placement-definitive-abutment]] — RCT with larger 6-month MBL separation but bone-only outcome
+- [[implants/mbl/calatrava-2024-effect-one-time-placement-definitive-abutment]] — 12-month RCT: radiographic bone level favoured OAOT; clinical variables did not differ
 - [[implants/peri-implantitis/lanzetti-2024-full-arch-prostheses-supportive-peri-implant-care]] — full-arch maintenance context
