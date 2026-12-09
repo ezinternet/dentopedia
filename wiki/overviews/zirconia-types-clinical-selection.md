@@ -2,7 +2,7 @@
 title: "Zirconia Types — 3Y vs 4Y vs 5Y vs UHTZ Clinical Selection"
 authors: Synthesis (Damian Lee)
 year: 2026
-date: 2026-10-20
+date: 2026-12-09
 doi: N/A
 source: N/A
 category: overviews
@@ -26,6 +26,7 @@ tags: [dental-materials, zirconia, 3y-tzp, 4y-psz, 5y-psz, uhtz, monolithic, tra
 > - 임상: 모든 grade 시적 후 occlusal 조정 → 연마 마감(유약 회피), 인계받은 유약 보철 조정부는 재폴리싱.
 > - 축⑤ 접착: 모든 grade 공통 APC(Air-abrasion 50µm Al₂O₃ 1-2 bar + MDP primer + resin cement). 5Y-PSZ도 cubic이지만 hydroxyl group 노출로 MDP 화학결합 유지(Comba 2021) — "5Y는 cubic이라 MDP 약하다"는 오판. 상세 SOP는 ladder 축 1 위임.
 > - 한국 가용성: Katana(STML/UTML, 전치부 1순위), IPS e.max ZirCAD(Prime 4Y·MT Multi·LT 3Y), BruxZir(수입 monolithic 3Y/4Y), 국산(DDS·HASS 등 3Y-TZP 후방부).
+> - 다층 지르코니아 (Bakitian 2026 SR, 실험실 58편): 조성 그라디언트가 셰이드 그라디언트보다 대체로 유리하나 확정적 우월성 없음 — multilayer 강도는 제품 설계에 따라 다름.
 > - 확신도: 축①~④ = 근거강함(재료과학·SR+MA·umbrella·5y), 축⑤ 접착 = 합의수준(in vitro 중심, 임상 RCT 부족), 한국 가용성 = 미검증.
 > - 2026 임상 데이터 보강: 지르코니아 단관 생존 92.9–98.7% (≤10년, Ma 2026 SR+MA, GRADE 매우 낮음); 후방 임플란트 FDP에서 monolithic Zr 칩핑 0% vs PFM 13%/Ti-세라믹 11% (Pachiou·Kowar 2026 RCT, 유의성 없음); 후방 임플란트 단관 Zr vs 리튬디실리케이트 (Lithium Disilicate, LS) 3년 비열등 (Yi 2026) — 이들 연구는 grade 비층화이므로 grade 선택 근거가 아니라 monolithic vs veneered 선택 근거. [확인]
 
@@ -88,6 +89,8 @@ Clinical error patterns to avoid: placing UHTZ in posterior high-load sites; "zi
 | M3Y/M5Y multilayer | gradient | gradient | 변동 | 변동 | gradient | 전체 단관 (gradient 색조) |
 
 **임상 함의**: "지르코니아 = 단일 재료" 사고 회피. Grade 가 다르면 적응증·두께·접착 다 다름. [확인]
+
+**Multilayer 보강 (2026-12-09)**: [[dental-materials/zirconia/bakitian-2026-multilayer-zirconia-mechanical-properties-factors-sr]] — 다층 지르코니아 실험실 연구 58편 SR (메타분석 없음, QUIN 중간 43·낮음 11·높음 4). 같은 방향 재확인: 이트리아 ↑ → 투명도 ↑·강도·인성 ↓. **조성 그라디언트** (층마다 이트리아 함량이 다른 제품)가 **셰이드 그라디언트** (색만 다른 제품)보다 대체로 기계적으로 유리하나, 저자 스스로 확정적 우월성은 없다고 결론. 정량 수치·통합 추정치 없음, 단독 저자 (포함 연구 2편의 저자)·프로토콜 미등록. → 위 표의 "M3Y/M5Y multilayer — 변동"은 제품 설계 (조성 vs 셰이드)에 따라 갈린다는 뜻으로 읽을 것. [확인]
 
 ### 축 2 — Grade × Indication Matrix
 
