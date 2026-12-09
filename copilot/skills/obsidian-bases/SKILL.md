@@ -4,7 +4,7 @@ description: Create and edit Obsidian Bases (.base files) with valid YAML filter
 license: MIT
 metadata:
   copilot-enabled-agents: opencode, claude, codex
-  copilot-builtin-version: "3"
+  copilot-builtin-version: "4"
   copilot-upstream-revision: "a1dc48e68138490d522c04cbf5822214c6eb1202"
 ---
 
@@ -31,7 +31,7 @@ formulas:
   days_until_due: 'if(due, (date(due) - today()).days.round(), "")'
 
 properties:
-  status:
+  note.status:
     displayName: Status
   formula.days_until_due:
     displayName: "Days Until Due"
@@ -61,7 +61,9 @@ views:
       formula.days_until_due: Average
 ~~~
 
-Views may be <code>table</code>, <code>cards</code>, or <code>list</code>.
+Views may be <code>table</code>, <code>cards</code>, <code>list</code>, or <code>kanban</code>.
+A kanban view needs <code>groupBy</code> (one column per value); <code>groupOrder</code>
+lists the columns to show, in order (<code>null</code> for no value).
 A <code>map</code> view depends on compatible map support.
 
 <code>order</code> sets which properties a view shows; <code>sort</code> sets
@@ -80,6 +82,9 @@ Filters may be a single expression or recursively nested <code>and</code>,
   <code>file.tags</code>, <code>file.links</code>, and
   <code>file.backlinks</code>
 - formulas: <code>formula.days_until_due</code>
+
+Under top-level <code>properties:</code>, always write <code>note.status</code>; Obsidian
+ignores a bare key there and keeps the raw column name.
 
 Use <code>file.hasTag()</code>, <code>file.hasLink()</code>,
 <code>file.hasProperty()</code>, and <code>file.inFolder()</code> for indexed
