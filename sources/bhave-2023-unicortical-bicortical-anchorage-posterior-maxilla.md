@@ -1,6 +1,6 @@
 ---
 title: "Comparative evaluation of dental implants in posterior maxilla placed using unicortical and bicortical anchorage—A split-mouth prospective study"
-authors: "Bhave SM, Ravindranath V, Tripathi A, Jain V, Mittal A, Kulkarni S"
+authors: "Bhave SM, Chand S, Yadav L, Pal US, Mohammad S, Singh V, Singh G, Maurya H"
 year: 2023
 doi: 10.4103/njms.njms_7_22
 pmid: "37273433"
