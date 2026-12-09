@@ -183,7 +183,7 @@ Beyond the interrupt-or-not question, three axes now carry practical weight: app
 - 원 출처: [[drug/anticoagulants/aframian-2007-management-dental-patients-taking-common]] (WWOM IV 2007 consensus, 초록 전용) — INR ≤3.5 단순 발치 무중단·INR >3.5 처방의 의뢰·저용량 아스피린(≤100 mg/일) 무중단 권고의 기준점. 단 TXA 4.8% 양치액은 **술후 2일 요법**으로 권고해 이 overview의 7일 프로토콜(1일 4회×7일)과 기간이 다르고, DOAC 이전 시대라 DOAC에는 적용 범위 밖.
 - **[2026-12] 더 보수적인 최신 지침**: [[drug/anticoagulants/valenzuela-mencia-2024-clinical-practice-guideline-coagulation-disorders]] (스페인 구강외과학회 SECIB CPG 2024, 15 PICO) — 쿠마린 환자의 발치 후 출혈은 **INR ≤2.2에서 건강인과 유사**, **INR >3 또는 다수 발치는 근거가 없으므로 처방의에게 연락**(Grade C; 나머지 권고는 거의 Grade D). 위 표의 3.5 컷오프는 WWOM 2007 합의(Aframian)와 Inchingolo 2024에 기대고 있어 두 기준이 공존한다. **실무 절충: INR 3.0–3.5이면서 다수 발치·골수술이면 처방의 연락을 기본으로**, 단일 단순 발치는 3.5까지 진행. (이 절충은 두 출처를 합친 판단이지 어느 한 논문의 권고가 아니다.)
 - **2일 중단 신호**: VKA RCT NMA에서 2일 중단이 지속보다 출혈이 적었으나(OR 0.30, Boccatonda 2023) 혈전 위험 미측정·비뚤림 불명확 — §1 표 참조. 결정은 처방의 몫이고 브리징은 여전히 하지 않는다.
-- Warfarin 환자 발치와에 **TXA 적신 젤라틴 스폰지**: 3중맹검 분악 RCT([[drug/anticoagulants/kaddah-2024-tranexamic-acid-gelfoam-warfarin]], n=30, INR 2.0–3.5) — 지혈 시간은 식염수 스폰지와 차이 없고, **통증·치유만 개선**. TXA를 "지혈 속도" 근거로 쓰지 말 것.
+- Warfarin 환자 발치와에 **TXA 적신 젤라틴 스폰지**: 3중맹검 분악 RCT([[drug/anticoagulants/kaddah-2024-tranexamic-acid-gelfoam-warfarin]], n=30, INR 2.0–3.5) — 3–7일 **통증**이 식염수 스폰지보다 낮았다. 지혈 시간·치유는 평가·보고되지 않았으므로 이 시험을 지혈 근거로 쓰지 말 것(2026-12-09 정정).
 
 ### 2-2. DOAC (Direct Oral Anticoagulant) — Rivaroxaban·Apixaban·Edoxaban·Dabigatran
 
@@ -385,7 +385,7 @@ trough 예약은 DOAC 전용 SR([[drug/anticoagulants/yefet-2025-direct-oral-ant
 - 항혈전제 환자 전체: [[drug/anticoagulants/mahardawi-2023-different-hemostatic-agents-dental-extraction]] (NMA, RCT 23편) — 거즈 압박 대비 TXA만 출혈 사건 유의 감소(OR 0.27). 키토산·콜라겐 플러그는 지혈은 가장 빠르나 출혈 사건 순위는 최하위(속도와 재출혈의 해리). 제제 순위 상세는 [[overviews/doac-perioperative-decision-hemostatic-agents-overview]].
 - **DOAC 환자**: [[drug/anticoagulants/ockerman-2021-tranexamic-acid-bleeding-noac-dental-extraction]] (EXTRACT-NOAC, 다기관 이중맹검 위약대조 RCT, 분석 218명, 당일 아침 DOAC 1회 생략, 10% TXA 양치액 술전 1회 + 1일 3회 3일) — 7일 내 출혈 환자 26.4% vs 28.6%(RR 0.92, 0.60–1.42), 조기 출혈도 차이 없음(비율비 0.76, 0.42–1.37). **지연 출혈**(비율비 0.32, 0.12–0.89), **2개 이상 발치**(0.40, 0.20–0.78), 계획 외 의료 접촉(RR 0.41)은 감소 — 단 일차 결과가 null이고 무용성으로 조기 종료돼 하위군은 가설 생성용.
 - **실무 해석**: TXA는 계속 처방하되, DOAC 단순 발치에서 TXA를 "봉합·압박을 대신하는 것"으로 쓰지 않는다. TXA의 값어치는 **다수 발치와 2일째 이후 지연 출혈**에서 가장 크다 — Mahé 2025의 출혈 60%가 2–7일째였다는 사실과 맞물린다(양치액을 며칠 이어 쓰는 근거).
-- 와파린 환자에서도 TXA 적신 스폰지의 **지혈 시간** 이점은 없었다(Kaddah 2024, §2-1).
+- 와파린 환자 TXA 적신 스폰지 RCT(Kaddah 2024, §2-1)는 통증만 평가해 **지혈 시간**에 대한 답이 아니다.
 - 근거 공백: 발치 후 *이미 발생한* 출혈을 치료하는 중재에 대한 RCT는 Cochrane 검색에서 0편이었다([[oral-surgery/kumbargere-2018-interventions-treating-post-extraction-bleeding]]) — 위 근거는 모두 *예방*이다.
 
 **Socket dressing 선택 — oxidized cellulose 우선:** Al-Suliman 2025 split-mouth prospective trial (40 anticoagulated patients, 80 paired sockets) compared the two most common socket fillers head-to-head within the same patient: **Surgicel (oxidized cellulose) outperformed Gelfoam (gelatin sponge)** on hemostasis (VIBe), 24-h delayed bleeding (aspirin 5% vs 10%; warfarin 10% vs 15%), gingival healing, and pain (all p<0.05). Warfarin patients bled more, healed slower, and reported more pain than aspirin patients across both dressings. Practical default in anticoagulated extraction: oxidized cellulose over gelatin sponge. (Caveat: fixed side allocation, no suture-only control, no DOAC patients.) This sits alongside Guardieiro 2023 (chitosan vs cellulose in DAPT) as the dressing head-to-head evidence; Dou 2025 lists sutures, pressure, gelatin sponge, oxidized cellulose, chitosan, and TXA sponges all as effective adjuncts that make uninterrupted anticoagulation viable.
@@ -572,7 +572,7 @@ TXA 제형(양치액·분말·병용·거즈), 제제 간 head-to-head 비교, �
 **국소 지혈 (TXA 한계)**
 - [[drug/anticoagulants/ockerman-2021-tranexamic-acid-bleeding-noac-dental-extraction]] — 위약대조 RCT: DOAC 환자 TXA 양치액 7일 출혈 NS. (rct, 2021) — §3.
 - [[drug/anticoagulants/mahardawi-2023-different-hemostatic-agents-dental-extraction]] — NMA 23편: TXA OR 0.27 유일 유의. (sr+ma, 2023) — §3.
-- [[drug/anticoagulants/kaddah-2024-tranexamic-acid-gelfoam-warfarin]] — 분악 RCT: TXA 스폰지 지혈시간 NS, 통증·치유 개선. (rct, 2024) — §2-1.
+- [[drug/anticoagulants/kaddah-2024-tranexamic-acid-gelfoam-warfarin]] — 분악 RCT: TXA 스폰지 발치 후 통증 감소(지혈·치유 미평가). (rct, 2024) — §2-1.
 - [[oral-surgery/kumbargere-2018-interventions-treating-post-extraction-bleeding]] — Cochrane: 발치 후 출혈 *치료* RCT 0편. (sr, 2018) — §3.
 
 **헤파린·출혈질환**
