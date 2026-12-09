@@ -1511,6 +1511,7 @@ tags: []
 - [[veneers/el-sheikh-2024-laser-debonding-ultrathin-occlusal-veneers]] — Er;Cr:YSGG 레이저 탈접(Laser Debonding) in vitro: 탈접 시간 재료 간 동등(~87초, p=0.995), GC Initial LiSi 60% 파절·균열 vs. Emax·지르코니아 손상 0%
 
 ## 치과재료 (Dental Materials)
+- [[dental-materials/zirconia/khan-2026-3y-vs-5y-zirconia-antagonist-enamel-wear-pilot-rct]] — 파일럿 분할구강 RCT: 연마한 3Y (Lava Plus) vs 5Y (Lava Esthetic) 지르코니아 크라운 대합 법랑질 마모 (rct, 2026, n=11, 1년, 초록만): 두 군 모두 자연치-자연치보다 마모 큼 (P<.001), 3Y vs 5Y 차이 없음 (P=.582); 양군 동일 EVE Diacera 연마; 초록의 신뢰구간이 0을 포함해 P값과 모순
 - [[dental-materials/zirconia/segalla-2025-glazed-vs-polished-zirconia-peri-implant-soft-tissue-rct]] — 구치부 단일체 지르코니아 임플란트 크라운 글레이즈 vs 연마 연조직 건강 환자 내 RCT (rct, 2025, 12명·크라운 20개, 6개월): 바이오필름·탐침 출혈·염증·열화상 차이 없음; 연마 EVE DIACERA 키트, 글레이즈 VITA AKZENT Plus; 표면 Ra 0.12 vs 0.07 µm (시편 1개씩)
 - [[dental-materials/zirconia/hussein-2026-gradient-vs-monolithic-zirconia-antagonist-wear-rct]] — 그라디언트(다층) 지르코니아 vs 풀스트렝스 단일체 지르코니아 대합 법랑질 마모 RCT (rct, 2026, n=26): 12개월 RMS 97.2 vs 68.77 μm (p=0.0046), 양군 동일 교합면 연마; 6개월은 NS (초록 p=0.0119는 본문 표 p=0.1081과 불일치); 크라운 마모 차이 없음
 - [[dental-materials/zirconia/mao-2024-antagonist-enamel-wear-zirconia-lds-nma]] — 대합 법랑질 마모 임상 네트워크 메타분석 (sr+ma, 2024, 7편·크라운 261개, 초록만): 자연치 대비 평균 수직 손실 금속-도재 +82.5 µm [54.4; 110.6], 지르코니아 +40.1 µm [22.2; 58.0], 리튬 디실리케이트 +5.0 µm [−48.2; 58.1] (유의하지 않음)
