@@ -27,7 +27,7 @@ VST(전정접근 소켓 치료)를 이용한 즉시식립에 대한 첫 SR+MA(RC
 
 ## Three-line Summary
 
-Soliman et al. (2026) published the first systematic review and meta-analysis (PROSPERO CRD42026128872) exclusively evaluating vestibular socket therapy (VST) for immediate implant placement (IIP) in compromised sockets, synthesising 7 RCTs involving 186 participants. VST, first described in 2020 by Elaskary, is a minimally invasive technique using vestibular tunnel access and a flexible cortical xenogeneic membrane to reconstruct a deficient buccal plate without crestal incision. The review assessed buccal bone plate thickness (primary outcome), implant survival, marginal mucosal level (MML), and pink esthetic score (PES).
+Soliman et al. (2026) published the first systematic review and meta-analysis (PROSPERO CRD420261288724) exclusively evaluating vestibular socket therapy (VST) for immediate implant placement (IIP) in compromised sockets, synthesising 7 RCTs involving 186 participants. VST, first described in 2020 by Elaskary, is a minimally invasive technique using vestibular tunnel access and a flexible cortical xenogeneic membrane to reconstruct a deficient buccal plate without crestal incision. The review assessed buccal bone plate thickness (primary outcome), implant survival, marginal mucosal level (MML), and pink esthetic score (PES).
 
 Overall implant survival was 99.5% (185/186) across all 7 trials, with no shield exposures, peri-implantitis, or dehiscences reported. Meta-analysis of 3 VST-versus-alternative trials showed no statistically significant difference in buccal bone plate thickness at any level (crestal +0.24 mm, mid-root +0.32 mm, apical +0.19 mm; all NS; I²=45–82%), though GRADE certainty was very low for all bone-thickness outcomes. VST demonstrated minimal mid-facial recession and stable papillae, with 91.6% of patients achieving PES >10 in one trial.
 
@@ -35,7 +35,7 @@ A critical limitation is that all 7 included RCTs originated from one closely re
 
 ## 세줄요약
 
-솔리만 등(2026)은 전정접근 소켓 치료(Vestibular Socket Therapy, VST)를 이용한 즉시식립(Immediate Implant Placement, IIP)을 평가한 첫 SR+MA(PROSPERO CRD42026128872)로 RCT 7편(186명)을 종합했다. VST는 2020년 엘라스카리가 처음 기술한 최소 침습 기법으로, 치조정 절개 없이 전정 터널 접근과 유연성 피질골 이종 차단막을 사용해 협측골판 결손을 재건한다.
+솔리만 등(2026)은 전정접근 소켓 치료(Vestibular Socket Therapy, VST)를 이용한 즉시식립(Immediate Implant Placement, IIP)을 평가한 첫 SR+MA(PROSPERO CRD420261288724)로 RCT 7편(186명)을 종합했다. VST는 2020년 엘라스카리가 처음 기술한 최소 침습 기법으로, 치조정 절개 없이 전정 터널 접근과 유연성 피질골 이종 차단막을 사용해 협측골판 결손을 재건한다.
 
 7개 전체 시험에서 임플란트 생존율 99.5%(185/186), 차단막 노출·임플란트 주위염·열개 없음. 3개 VST-대안군 비교 메타분석에서 협측골판 두께는 모든 수준에서 유의차 없었다(치조정 +0.24mm, 치근 중앙 +0.32mm, 근단 +0.19mm; 모두 비유의; I²=45–82%). GRADE 근거수준 전 골 두께 결과 매우 낮음. 연조직: 최소 협측 퇴축·안정적 치간유두, PES>10 달성률 91.6%(1개 시험).
 
@@ -45,7 +45,7 @@ A critical limitation is that all 7 included RCTs originated from one closely re
 
 - Journal: Dentistry Journal 14(9):538, 2026 (MDPI, open access)
 - DOI: 10.3390/dj14090538; PMID 42782925; PMCID PMC13605699
-- Registration: PROSPERO CRD420261288724 (prospective)
+- Registration: PROSPERO CRD4202612887244 (prospective)
 - Search: PubMed/MEDLINE + EMBASE, up to January 2026
 - Source: PMC full text retrieved (open access)
 
