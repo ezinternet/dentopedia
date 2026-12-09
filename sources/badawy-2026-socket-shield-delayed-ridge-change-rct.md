@@ -1,12 +1,12 @@
 ---
 title: "Randomized controlled trial of socket shield technique for ridge preservation without immediate implant placement"
-authors: Badawy et al.
+authors: "Badawy ST"
 year: 2026
-doi: null
+doi: 10.11607/jomi.11311
 category: [immediate-implant/socket-shield]
 source_collection: pubmed-abstract
 full_text: false
-pmid: null
+pmid: "40245309"
 source_url: null
 ---
 ## Why Ingested
@@ -15,15 +15,15 @@ Abstract-only RCT evaluating socket shield technique for ridge preservation **wi
 
 ## Three-line Summary
 
-Study type: RCT (abstract-only); n/context: socket shield for ridge preservation without immediate implant placement (delayed).  
-Primary result/key finding: Abstract only — quantitative ridge change outcomes not retrievable from available abstract text.  
-Clinical implication/limitation: Abstract-only limits appraisal; evidence is preliminary and cannot be quantitatively compared until full text is obtained.
+Study type: RCT, 80 patients (abstract-only); socket shield for ridge preservation without immediate implant placement.  
+Primary result/key finding: Modified socket shield sites lost significantly less buccal wall height and ridge width than spontaneously healing sockets (p < 0.05) and had higher primary stability (p = 0.001); palatal height did not differ between groups (p = 0.507), although it fell significantly within the test group.  
+Clinical implication/limitation: Favors the modified shield for ridge dimensions; the abstract gives no effect sizes, so magnitude cannot be judged.
 
 ## 세줄요약
 
 연구유형: RCT(초록만); 대상/맥락: 즉시 임플란트 식립 없이 소켓실드 기법을 이용한 치조제 보존.  
-핵심 결과/수치: 초록만으로는 정량적 치조제 변화 수치를 확인할 수 없음.  
-임상적 의미/핵심 한계: 초록 수준 정보만으로는 근거강도 평가에 제한이 있으며, 전문 확보 전까지 정량 비교 불가.
+핵심 결과/수치: 변형 소켓실드 부위는 자연치유 발치와보다 협측벽 높이·치조제 폭 흡수가 유의하게 적었고(p<0.05) 1차 안정성이 높았다(p=0.001). 구개측 높이는 군간 차이가 없었으나(p=0.507) 시험군 내에서는 유의하게 감소했다.  
+임상적 의미/핵심 한계: 치조제 치수 면에서 변형 소켓실드에 유리하나 초록에 효과 크기가 없어 크기는 판단할 수 없음.
 
 ## 1. Document Information
 
@@ -44,13 +44,12 @@ Abstract-only; methodology details (randomization, allocation, blinding, follow-
 
 ## 4. Key Results and Benchmarks
 
-Not available from abstract-only source. Reported here as unknown pending full-text retrieval.
+Modified socket shield sites lost significantly less buccal wall height and ridge width than spontaneously healing sockets (p < 0.05) and had higher primary stability (p = 0.001); palatal height did not differ between groups (p = 0.507), although it fell significantly within the test group. Effect sizes are not given in the abstract.
 
 ## 5. Limitations and Future Work
 
 - Abstract-only — high risk of missing methodological/outcome details.
-- doi null; source_url/pmid not provided.
-- Cannot extract precise effect estimates; treat as unquantified evidence until full text ingested.
+- Direction and p values only; no effect sizes in the abstract.
 - Category placed in immediate-implant/socket-shield per instruction but clinical context is without immediate implant placement (delayed); logged as deviation.
 
 ## 6. Related Work
