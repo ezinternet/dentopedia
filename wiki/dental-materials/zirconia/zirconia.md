@@ -2,7 +2,7 @@
 title: "치과재료·지르코니아 — zirconia"
 authors: navigation
 year: 2026
-date: 2026-11-30
+date: 2026-12-09
 doi: N/A
 source: navigation
 category: dental-materials/zirconia
@@ -15,20 +15,20 @@ tags: [navigation, category-index, zirconia]
 > [!summary] 한국어 핵심요약
 > - **분야**: 치과재료·지르코니아
 > - **범위**: Dental zirconia (Y-TZP/3Y/4Y/5Y, monolithic) — material types/processing, strength/defects, antagonist enamel wear, LTD/aging, survival/clinical, bonding & saliva-contamination cleaning (Ivoclean/primers/MDP), grinding/polishing/glazing
-> - **수록 논문**: 108편
+> - **수록 논문**: 110편
 
 ## Three-line Summary
 
 **Scope**: Dental zirconia (Y-TZP/3Y/4Y/5Y, monolithic) — material types/processing, strength/defects, antagonist enamel wear, LTD/aging, survival/clinical, bonding & saliva-contamination cleaning (Ivoclean/primers/MDP), grinding/polishing/glazing
-**Indexed papers**: 108 papers in `wiki/dental-materials/zirconia/`.
+**Indexed papers**: 110 papers in `wiki/dental-materials/zirconia/`.
 
 ## 세줄요약
 
 **분야**: 치과재료·지르코니아
-**수록 논문**: 108편
+**수록 논문**: 110편
 **하위 카테고리**: 없음
 
-## Papers in this Category (108)
+## Papers in this Category (110)
 
 | Paper |
 |---|
@@ -65,6 +65,7 @@ tags: [navigation, category-index, zirconia]
 | [[hajjaj-2022-cleaning-methods-zirconia-sbs|Effect of Different Cleaning Methods on Shear Bond Strength of Resin Cement to Contaminated Zirconia]] |
 | [[hergeroder-2022-testing-designs-flexural-strength-3ytzp-5ypsz|Comparison of Testing Designs for Flexural Strength of 3Y-TZP and 5Y-PSZ Considering Different Surface Treatment]] |
 | [[hmaidouch-2014-surface-roughness-of-zirconia-for|Surface roughness of zirconia for full-contour crowns after clinically simulated grinding and polishing]] |
+| [[hussein-2026-gradient-vs-monolithic-zirconia-antagonist-wear-rct|Wear of enamel antagonist to gradient zirconia vs full strength monolithic zirconia: a randomized clinical trial]] |
 | [[inokoshi-2023-layer-characteristics-strength-gradient-multilayered|Layer characteristics in strength-gradient multilayered yttria-stabilized zirconia]] |
 | [[janyavula-2013-wear-polished-glazed-zirconia-enamel|The wear of polished and glazed zirconia against enamel]] |
 | [[jo-2018-liners-primers-zirconia-tensile-bond|Effect of liners and primers on tensile bond strength between zirconia and resin-based luting agent]] |
@@ -94,6 +95,7 @@ tags: [navigation, category-index, zirconia]
 | [[lopes-2023-universal-adhesives-zirconia-long-term|Are Universal Adhesives Effective for Bonding to Zirconia in the Long Term?]] |
 | [[lunkad-2025-evaluation-of-surface-roughness-of|Evaluation of Surface Roughness of Multilayered Monolithic Zirconia Following Chairside Adjustment with 3 Different Polishing Systems Sterilized for Multiple Cycles: An In Vitro Study]] |
 | [[malgaj-2026-cantilever-zirconia-rbfdp-alumina-coating|Eight-Year Clinical Performance of Cantilevered Zirconia Resin-Bonded Fixed Dental Prostheses: A Randomized Controlled Trial Evaluating the Effect of Nanostructured Alumina Coating]] |
+| [[mao-2024-antagonist-enamel-wear-zirconia-lds-nma|Antagonist enamel tooth wear produced by different dental ceramic systems: A systematic review and network meta-analysis of controlled clinical trials]] |
 | [[mazzir-2026-color-stability-of-extrinsically-colored|Color Stability of Extrinsically Colored Monolithic Zirconia: A Narrative Review]] |
 | [[mielak-2024-alternative-treatments-for-zirconium-oxide|Alternative Treatments for Zirconium Oxide to Compare Commonly Used Surface Treatments to Determine Which Has the Least Effect on the Phase Transformation]] |
 | [[miyazaki-2013-current-status-zirconia-restoration-review|Current status of zirconia restoration]] |
