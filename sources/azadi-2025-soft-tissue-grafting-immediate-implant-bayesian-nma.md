@@ -56,4 +56,6 @@ PubMed/Scopus/WoS search; only RCTs; Bayesian random-effect NMA; SUCRA ranking. 
 - [[immediate-implant/esthetic-soft-tissue/hamilton-2023-type1a-immediate-implant-immediate-loading-esthetic-sr-ma]] — Type 1A 심미부위 선택기준
 
 ## 7. Limitations and Future Work
-- 자세한 한계·후속 연구 방향은 원문 Discussion/Conclusion 참고.
+- Certainty of evidence graded low to very low for some comparisons (imprecision, risk of bias).
+- Sparse, unbalanced network: many comparisons have no data.
+- Mostly short follow-up, which limits generalizability.
