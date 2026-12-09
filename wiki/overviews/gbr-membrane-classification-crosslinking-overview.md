@@ -151,7 +151,7 @@ Friedmann 2022 was the only ribose study in this overview until now. Six further
 | [[bone-regeneration/cook-2012-ridge-preservation-glymatrix-rct]] | RCT, 44 pts, 21-wk core biopsy | Crosslinked HA-collagen sponge + Ossix Plus vs xenograft + native membrane | Vital bone 47.03% vs 32.83% (P<0.001); residual graft 0% vs 13.44% |
 | [[bone-regeneration/baggio-2025-ossix-plus-vs-biogide-rat-calvaria-gbr]] | Animal, 72 rats, 8-mm CSD | Ossix Plus vs Bio-Gide | Bio-Gide ahead at 30 d; Ossix Plus ahead at 60 d (BV 17.33 vs 8.06 mm³; BV/TV 45.67% vs 23.69%) |
 | [[bone-regeneration/smidt-2019-ossix-volumax-lateral-ridge-augmentation]] | Case report, n=1 | Thick crosslinked scaffold alone, no bone substitute | Buccal volume restored at 6 mo; stable at 2 yr |
-| [[sinus-lift/transcrestal/canullo-2023-ossix-bone-transcrestal-sinus-augmentation]] | Prospective pilot, 24 pts, RBH >4 mm | HA/crosslinked collagen sponge as sole TSFE graft | ISQ 62.19 → 76.91 at 6 mo; graft height 7.24 → 5.46 mm at 12 mo, then stable |
+| [[sinus-lift/transcrestal/canullo-2023-ossix-bone-transcrestal-sinus-augmentation]] | Prospective pilot, 24 pts, RBH >4 mm | HA/crosslinked collagen sponge as sole TSFE graft | ISQ 62.19 → 76.91 at 6 mo; graft height 7.24 → 5.46 mm at 12 mo (no later follow-up) |
 
 What this adds:
 - **The time course matters.** Baggio 2025 shows the native membrane ahead early and the crosslinked one ahead late. This matches the Axis 1 requirement that GBR needs 16–24 weeks of barrier function, and it means short-term comparisons can make crosslinked membranes look worse than they are.
