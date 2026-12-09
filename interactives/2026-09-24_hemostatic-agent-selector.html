@@ -353,7 +353,7 @@ tags: [hemostasis, anticoagulants, antiplatelet, doac, decision-tool, interactiv
     <div class="evidence-note" id="evidenceNote"></div>
   </div>
 
-  <footer>근거 출처: Patil 2025 (PMID 40656255) · Agrawal 2025 (41140885) · Singh Jolly 2025 (40090379) · Kaddah 2024 (39112998) · Guardieiro 2023 · Al-Suliman 2025 · Ockerman 2021 · Kyyak 2023 · Mahardawi 2023 · Boccatonda 2023 · Valenzuela-Mencía 2024 · Alagil 2023 · Calcia 2021 · Katz 2024 · wiki/drug/anticoagulants/ · 2026-10-01 갱신</footer>
+  <footer>근거 출처: Patil 2025 (PMID 40656255) · Agrawal 2025 (41140885) · Singh Jolly 2025 (40090379) · Kaddah 2024 (39112998) · Guardieiro 2023 · Al-Suliman 2025 · Ockerman 2021 · Kyyak 2023 · Mahardawi 2023 · Boccatonda 2023 · Valenzuela-Mencía 2024 · Alagil 2023 · Calcia 2021 · Katz 2024 · wiki/drug/anticoagulants/ · 2026-12-09 정정</footer>
 </div>
 
 <script>
@@ -391,13 +391,13 @@ const DATA = {
   warfarin: {
     chip: '와파린 (VKA)',
     agents: [
-      { rank: 1, name: 'TXA + Gelfoam (소켓 충전)', time: '지혈 시간 유사; 통증·치유 우수', bar: 20, note: 'Kaddah 2024: 지혈 속도는 생리식염수-Gelfoam과 차이 없음. 그러나 3일차부터 통증 유의 감소, 치유 가속(p<0.001). Gelfoam 자체가 INR 2–3.5에서 충분한 스캐폴드.', tags: ['tag-rct'], tagLabels: ['triple-blind RCT n=30'] },
       { rank: 1, name: '키토산 드레싱', time: '15분 (INR 1.5–4)', bar: 22, note: 'Singh Jolly 2025: 와파린 포함 응고이상 환자 10분 내 지혈 83.1% vs 거즈 18.8%. INR 4까지 효과 확인.', tags: ['tag-rct'], tagLabels: ['split-mouth RCT n=102'] },
+      { rank: 2, name: 'TXA + Gelfoam (소켓 충전)', time: '지혈 시간 미보고 (통증만 평가)', bar: 35, note: 'Kaddah 2024: 와파린 환자(INR 2.0–3.5)에서 식염수-Gelfoam 대비 3–7일 통증 감소(p<0.001). 지혈 시간·치유·합병증은 보고되지 않음 — 지혈 효과 근거가 아님.', tags: ['tag-rct'], tagLabels: ['triple-blind RCT n=30'] },
       { rank: 2, name: '산화셀룰로오스 (Surgicel)', time: '참고', bar: 35, note: 'Al-Suliman 2025: 항응고 환자에서 Gelfoam보다 지혈·지연출혈·통증 모두 우수.', tags: ['tag-rct'], tagLabels: ['분악 RCT n=40'] },
       { rank: 2, name: '거즈 + TXA', time: '참고', bar: 30, note: 'Boccatonda 2023 NMA(쿠마린 RCT 8편): 국소 지혈제 중 가장 효과적. 효과 크기는 확보 본문에 없음.', tags: ['tag-rct'], tagLabels: ['NMA 8 RCT'] },
       { rank: 3, name: '거즈 압박만', time: '45분+', bar: 90, note: 'Singh Jolly 기준 평균 45.2분. 고위험 발치에서 단독 사용 위험.', tags: ['tag-warn'], tagLabels: ['불충분'] },
     ],
-    note: '<strong>와파린 (INR 2.0–3.5)</strong>: 가이드라인(Valenzuela-Mencía 2024, 등급 C/D)은 단순 발치·임플란트에서 유지 + 국소 지혈, INR ≤2.2에서 출혈 위험이 정상과 유사, INR &gt;3 또는 다수 발치는 주치의·혈액내과 협진(등급 C). 반면 쿠마린 RCT NMA(Boccatonda 2023)는 2일 중단이 지속보다 출혈 위험이 낮았고(OR 0.30, 0.09–0.97, 혈전색전 0건; 저확신, 저자 결론과 어긋남) — <strong>유지 vs 단기 중단은 아직 열려 있음</strong>. 핵심 통찰 — TXA-Gelfoam의 주된 이점은 지혈 가속이 아니라 항섬유소분해(항섬용)로 인한 통증·치유 향상. Gelfoam 스캐폴드 자체가 이 INR 범위에서 1차 지혈을 담당한다.'
+    note: '<strong>와파린 (INR 2.0–3.5)</strong>: 가이드라인(Valenzuela-Mencía 2024, 등급 C/D)은 단순 발치·임플란트에서 유지 + 국소 지혈, INR ≤2.2에서 출혈 위험이 정상과 유사, INR &gt;3 또는 다수 발치는 주치의·혈액내과 협진(등급 C). 반면 쿠마린 RCT NMA(Boccatonda 2023)는 2일 중단이 지속보다 출혈 위험이 낮았고(OR 0.30, 0.09–0.97, 혈전색전 0건; 저확신, 저자 결론과 어긋남) — <strong>유지 vs 단기 중단은 아직 열려 있음</strong>. TXA-Gelfoam의 RCT(Kaddah 2024)는 통증만 평가했으므로 지혈 속도·치유에 대한 근거로 쓰지 않는다.'
   },
   doac: {
     chip: 'DOAC',
@@ -414,7 +414,7 @@ const DATA = {
     chip: '응고이상 (고위험)',
     agents: [
       { rank: 1, name: '키토산 드레싱', time: '15.1분 (mean)', bar: 18, note: 'Singh Jolly 2025 (n=102): INR 1.5–4 + 간경변 + 혈소판감소 혼합 코호트. 10분 내 83.1% — 거즈 18.8%의 4.4배. 유일한 고위험 전용 RCT. 지혈 <em>속도</em> 근거이며 재출혈은 NMA(Mahardawi 2023)에서 키토산이 불리 — 봉합·추적 병행.', tags: ['tag-rct', 'tag-warn'], tagLabels: ['split-mouth RCT n=102', '재출혈은 NMA 불리'] },
-      { rank: 2, name: 'TXA + Gelfoam 충전 (+ 봉합)', time: '지혈 시간 유사; 통증·치유 우수', bar: 25, note: '고위험 발치에서 Gelfoam 충전 + 봉합 + TXA 조합이 임상적으로 선호. INR 4 이상은 혈액내과 협진 권장.', tags: ['tag-rct'], tagLabels: ['triple-blind RCT n=30'] },
+      { rank: 2, name: 'TXA + Gelfoam 충전 (+ 봉합)', time: '지혈 데이터 없음', bar: 35, note: 'Kaddah 2024는 INR 2.0–3.5 와파린 환자의 발치 후 통증만 평가. 이 고위험군의 지혈 효과를 직접 검증한 자료는 아님. INR 4 이상은 혈액내과 협진 권장.', tags: ['tag-warn'], tagLabels: ['외삽'] },
       { rank: 3, name: '피브린 실란트', time: '고위험 전용', bar: 40, note: '혈전색전 위험 증가 없이 70–90% 출혈 감소(관찰 데이터). 다른 수단 실패 시 또는 수술적 발치에서 검토.', tags: [], tagLabels: [] },
       { rank: 'na', name: '거즈 압박 단독', time: '45.2분 (mean)', bar: 98, note: 'Singh Jolly 2025 대조군: 10분 내 지혈 18.8%에 불과. 응고이상 환자 거즈 단독 금지.', tags: ['tag-na'], tagLabels: ['불충분 — 사용 금지'] },
     ],
