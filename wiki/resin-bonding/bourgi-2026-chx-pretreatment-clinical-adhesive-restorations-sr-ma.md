@@ -52,6 +52,8 @@ SR+MA (11편, 최대 4년): CHX 전처리는 유지율·술후 과민·2차 우�
 
 ---
 
+> [!note] Follow-up range and application time differ within the paper: the abstract says 6 months–4 years and 15–30 s; the full text reports included follow-ups from 1 week to 4 years (pooled as <6 and ≥6 months) and 15–60 s in its discussion. The primary outcomes were assessed at ≥6 months.
+
 ## Background
 
 The hybrid layer (HL) is vulnerable to enzymatic degradation by matrix metalloproteinases (MMPs) and cysteine cathepsins activated during acid etching. CHX digluconate, with its MMP-inhibitory and substantive properties, has been proposed to preserve HL integrity and extend bond durability. Lab studies show CHX maintains bond strength for up to 10 years of accelerated ageing (Breschi et al.). However, clinical evidence has remained inconsistent, motivating this SR+MA.
