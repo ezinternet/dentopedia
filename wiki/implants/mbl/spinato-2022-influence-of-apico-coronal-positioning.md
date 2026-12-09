@@ -19,7 +19,7 @@ relations:
   - type: reinforces
     target: linkevicius-2009-reaction-crestal-bone-around-implants
   - type: extends
-    target: terzioglu-2024-effect-supracrestal-tissue-height-marginal
+    target: terzioglu-2024-supracrestal-height-marginal-bone-level-crestal-subcrestal
 ---
 
 ## Three-line Summary
@@ -75,7 +75,7 @@ This multi-center prospective study followed 49 single tissue-level implants (3-
 ## Related Papers
 
 - [[implants/mbl/linkevicius-2009-reaction-crestal-bone-around-implants]] — prospective 1-year study of the mucosal-thickness effect; the thin-mucosa penalty reappears here in tissue-level implants with depth adaptation.
-- [[implants/mbl/terzioglu-2024-effect-supracrestal-tissue-height-marginal]] — STH × placement depth RCT in platform-switched bone-level implants; this paper extends the question to tissue-level implants and three graded depths.
+- [[implants/mbl/terzioglu-2024-supracrestal-height-marginal-bone-level-crestal-subcrestal]] — STH × placement depth RCT in platform-switched bone-level implants; this paper extends the question to tissue-level implants and three graded depths.
 - [[implants/mbl/puisys-2015-influence-mucosal-tissue-thickening-crestal-bone]] — thickening thin mucosa reduced bone loss at 1 year; a mucosal-thickness lever instead of a depth lever.
 - [[implants/mbl/pico-2019-abutment-height-implant-depth-thin-mucosa]] — thin-mucosa sites with 3-mm abutments placed 2 mm subcrestal (bone-level implants); the same depth strategy in a different implant type.
 - [[implants/mbl/zukauskas-2021-implant-placement-depth-soft-tissue-crestal-stability]] and [[implants/mbl/linkevicius-2020-submerged-healing-abutment-subcrestal-soft-tissue]] — subcrestal placement in thin tissue with bone-level implants.
