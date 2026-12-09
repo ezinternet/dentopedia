@@ -2,7 +2,7 @@
 title: "Peri-Implant KM Augmentation — Surgical Technique Selection Guide"
 authors: Synthesis (Damian Lee)
 year: 2026
-date: 2026-08-04
+date: 2026-12-09
 doi: N/A
 source: N/A
 category: overviews
@@ -18,6 +18,7 @@ source_wiki:
   - wiki/implants/soft-tissue/kim-2015-hard-soft-tissue-esthetic-zone.md
   - wiki/implants/soft-tissue/thoma-2014-soft-tissue-augmentation-implant-sr.md
   - wiki/implants/soft-tissue/wang-2024-mrarf-modified-roll-envelope-apf-implant.md
+  - wiki/implants/soft-tissue/avila-ortiz-2026-autogenous-graft-vs-substitutes-peri-implant-nma.md
 relations:
   - type: extends
     target: overviews/keratinized-mucosa-peri-implant-health-overview
@@ -27,7 +28,7 @@ relations:
 
 > [!summary] 한국어 핵심요약
 > - **이 overview의 위치**: [[overviews/keratinized-mucosa-peri-implant-health-overview]]가 "각화점막(Keratinized Mucosa, KM)이 왜 필요한가(근거·역치)"를 다룬다면, 이 문서는 "**어떤 술식을 언제 쓰는가**"를 다룬다.
-> - **표준술식**: 치조정접근 판막/전정성형술(Apically Positioned Flap/Vestibuloplasty, APF/V) + 유리치은이식(Free Gingival Graft, FGG) 또는 상피하 결합조직이식(Subepithelial Connective Tissue Graft, SCTG)이 최우수 근거(KMW 1.4–3.3 mm 증가, p<0.05 vs 대조군). [확인] Thoma 2014 SR (EAO 합의)
+> - **표준술식**: 근단변위판막/전정성형술(Apically Positioned Flap/Vestibuloplasty, APF/V) + 유리치은이식(Free Gingival Graft, FGG) 또는 상피하 결합조직이식(Subepithelial Connective Tissue Graft, SCTG)이 최우수 근거(KMW 1.4–3.3 mm 증가, p<0.05 vs 대조군). [확인] Thoma 2014 SR (EAO 합의)
 > - **이식재 없는 대안 3종**: ① 부분층 판막 근단변위(Partial Thickness Flap, PTF, Bruschi 2014) ② 변형 롤 봉투 판막(Modified Roll Envelope with APF, MRARF, Wang 2024) ③ 플랩 폴딩 봉합술(Flap Folding Suture, FFS, Jung 2021) — 모두 공여부 이환율(donor morbidity) 제거가 장점, 근거 수준은 전향 또는 증례군 수준.
 > - **이식재 변형 1종**: 메쉬 유리치은이식(Mesh-FGG, De Greef 2023) — 채취면적 대비 수여부 피개를 격자 절개로 확대; n=2 증례보고, 장기 근거 미비.
 > - **수축 계획**: fAPF 적용 시 KG 수축률 평균 42.43%(Han 2021) — 목표 KMW에 1.7× 여유 확보 필요.
@@ -37,20 +38,22 @@ relations:
 > - **콜라겐 매트릭스(Collagen Matrix, CM)**: FGG/SCTG 대비 KMW 열등하지만 수술시간·이환율 유의 낮음(Thoma 2014, 2 RCTs). 두께/심미 목표엔 SCTG 우선.
 > - **결정 기준 요약**: (1) 이식 불가/거부 → PTF 또는 MRARF/FFS (2) 대면적 KM 결핍(하악) → APF+FGG (3) 두께+폭 동시 필요(2차 수술) → MRARF 또는 SCTG (4) 전치부 심미 + 경조직 결핍 → soft-tissue-first staged protocol (5) 이환율 최소화 우선 → CM 또는 MRARF/FFS
 > - **재료 네트워크 메타분석(Tommasato 2024, 16편/573 부위, 2026-10-28 추가)**: 임플란트주위 연조직 두께 증가는 결합조직 이식 (Connective Tissue Graft, CTG)이 180·360일 모두 최고였고, 각화 점막 폭은 전정성형 + 유리치은이식 (Free Gingival Graft, FGG)이 180일 이후 가장 효과적이었다. 무세포 진피 기질 (Acellular Dermal Matrix, ADM)과 콜라겐 기질은 이환이 적은 두께 대안이지만 효과가 초기에 집중된다. 이질성이 높다. [확인]
+> - **[2026-12-09] 재료 선택은 목표 × 증대 시점으로 나눈다 (Avila-Ortiz 2026 NMA, RCT 40편·환자 1,293명)**: 점막 두께 (Mucosal Thickness, MT) — **식립 시** 증대에서는 CTG ≈ 무세포 진피 기질 (ADM)(0.09 mm, 비유의)이고 체적안정형 이종 콜라겐 기질 (Volume-stable Xenogeneic Collagen Matrix, VCMX)은 CTG보다 0.89 mm 적어 6개 중 최하위였다. **식립 후** 증대에서는 CTG vs VCMX 0.17 mm(비유의), CTG vs 이중층 XCM 0.30 mm(유의)였다. 각화점막 폭 (KMW) — APF+유리 점막 이식 (Free Mucosal Graft, FMG)이 APF+XCM보다 1.87 mm, APF 단독보다 3.05 mm 컸다. 대체재는 술후 불편감이 일관되게 적었다(정성).
+> - **상충·주의**: "VCMX = CTG"(Rios-Osorio 2025 pairwise MA, MD −0.02 mm)는 식립 시점 네트워크와 맞지 않는다 — 시점을 섞은 결과일 수 있다. Avila 2026은 12개월 이내 자료이고 근거 확실성 평가 (GRADE/CINeMA)가 없으며, 네트워크가 희소하고 논문 내부 수치 불일치가 있다. 식립 후 CTG vs 이중층 XCM 0.30 mm는 Cairo 2019와 수치가 같아 시험 중복 가능성이 있으므로 독립 재현으로 세지 않는다.
 
 ## Three-line Summary
 
-Surgical technique selection for peri-implant keratinized mucosa (KM) augmentation depends on the clinical goal (width gain vs. volume/aesthetics), timing (implant placement vs. second-stage vs. maintenance), site (mandible posterior vs. maxillary anterior esthetic zone), and patient preference for donor morbidity. APF/vestibuloplasty + FGG or SCTG remains the gold-standard technique (KMW gain 1.4–3.3 mm; Thoma 2014 SR/EAO consensus), while graft-free alternatives — partial thickness flap (PTF; Bruschi 2014), MRARF (Wang 2024), and flap folding suture (FFS; Jung 2021 pilot RCT) — reduce donor morbidity at the cost of less evidence. Anticipated KG shrinkage of ~42% (Han 2021) must factor into flap design; concurrent ridge augmentation does not impair fAPF effectiveness.
+Surgical technique selection for peri-implant keratinized mucosa (KM) augmentation depends on the clinical goal (width gain vs. volume/aesthetics), timing (implant placement vs. second-stage vs. maintenance), site (mandible posterior vs. maxillary anterior esthetic zone), and patient preference for donor morbidity. APF/vestibuloplasty + FGG or SCTG remains the gold-standard technique (KMW gain 1.4–3.3 mm; Thoma 2014 SR/EAO consensus), while graft-free alternatives — partial thickness flap (PTF; Bruschi 2014), MRARF (Wang 2024), and flap folding suture (FFS; Jung 2021 pilot RCT) — reduce donor morbidity at the cost of less evidence. Anticipated KG shrinkage of ~42% (Han 2021) must factor into flap design; concurrent ridge augmentation does not impair fAPF effectiveness. For material choice, the 2026 NMA (Avila-Ortiz, 40 RCTs) keeps CTG as the thickness reference and APF + FMG as the width reference; at implant placement ADM came closest to CTG while the volume-stable collagen matrix ranked last, contradicting earlier pairwise claims of VCMX–CTG equivalence (≤12-month data, no certainty rating).
 
 ## 세줄요약
 
-임플란트주위 각화점막(KM) 증대 술식 선택은 목표(폭 vs. 두께/심미), 타이밍(식립 시·2차 수술·유지관리), 부위(하악 구치 vs. 전치부 심미), 공여부 이환율 수용 여부에 따라 분기된다. APF/전정성형술+FGG 또는 SCTG가 표준(KMW 1.4–3.3 mm 증가, Thoma 2014 SR), 이식재 없는 대안(PTF·MRARF·FFS)은 이환율 없으나 근거 수준 낮음; 이종 콜라겐 매트릭스(CM)는 이환율에서 유리, KMW 효과 열등. fAPF 후 KG 수축률 42.43%(Han 2021) 계획 필요; 골증대술 동시 시행이 KG 증가를 저해하지 않음(Han 2021, GEE).
+임플란트주위 각화점막(KM) 증대 술식 선택은 목표(폭 vs. 두께/심미), 타이밍(식립 시·2차 수술·유지관리), 부위(하악 구치 vs. 전치부 심미), 공여부 이환율 수용 여부에 따라 분기된다. APF/전정성형술+FGG 또는 SCTG가 표준(KMW 1.4–3.3 mm 증가, Thoma 2014 SR), 이식재 없는 대안(PTF·MRARF·FFS)은 이환율 없으나 근거 수준 낮음; 이종 콜라겐 매트릭스(CM)는 이환율에서 유리, KMW 효과 열등. fAPF 후 KG 수축률 42.43%(Han 2021) 계획 필요; 골증대술 동시 시행이 KG 증가를 저해하지 않음(Han 2021, GEE). 재료는 2026 NMA(Avila-Ortiz, RCT 40편)에서 두께=CTG·폭=APF+FMG가 기준이며, 식립 시 증대에서는 ADM이 CTG에 가장 가깝고 체적안정형 콜라겐 기질(VCMX)은 최하위 — 이전 pairwise MA의 VCMX=CTG 동등과 상충(12개월 이내·확실성 평가 없음).
 
 ## Summary
 
 ### Scope and Relationship to Other Overviews
 
-This overview synthesizes the **technique dimension** of peri-implant soft tissue management — specifically which surgical approach to use and when. The rationale for KM augmentation (why ≥2 mm KMW matters, risk factors, outcome evidence) is addressed in [[overviews/keratinized-mucosa-peri-implant-health-overview]]. The evidence base for specific graft materials (FGG vs. SCTG vs. XCM vs. ADM) is most completely covered by [[implants/soft-tissue/tavelli-2021-soft-tissue-phenotype-modification-peri-implant-nma]] and [[implants/soft-tissue/rios-osorio-2025-xcm-vs-ctg-fgg-implant-soft-tissue-sr-ma]].
+This overview synthesizes the **technique dimension** of peri-implant soft tissue management — specifically which surgical approach to use and when. The rationale for KM augmentation (why ≥2 mm KMW matters, risk factors, outcome evidence) is addressed in [[overviews/keratinized-mucosa-peri-implant-health-overview]]. The evidence base for specific graft materials (FGG vs. SCTG vs. XCM vs. ADM) is covered by [[implants/soft-tissue/tavelli-2021-soft-tissue-phenotype-modification-peri-implant-nma]], [[implants/soft-tissue/rios-osorio-2025-xcm-vs-ctg-fgg-implant-soft-tissue-sr-ma]] and, most recently and by augmentation timing, [[implants/soft-tissue/avila-ortiz-2026-autogenous-graft-vs-substitutes-peri-implant-nma]] (Section V-bis).
 
 This synthesis draws on seven previously unsynthesized papers: four technique papers (Bruschi 2014 PTF, Han 2021 fAPF, Jung 2021 FFS pilot RCT, Wang 2024 MRARF) and three broader evidence sources (Thoma 2014 SR, De Greef 2023 mesh-FGG case report, Kim 2015 staged esthetic zone case).
 
@@ -193,6 +196,28 @@ Han 2021 prospectively studied 79 patients (203 implants) receiving full-thickne
 
 ---
 
+### V-bis. Material Choice by Goal and Timing — Avila-Ortiz 2026 NMA (added 2026-12-09)
+
+[[implants/soft-tissue/avila-ortiz-2026-autogenous-graft-vs-substitutes-peri-implant-nma]] (J Periodontol 2026 supplement, PRISMA 2020, PROSPERO; 40 RCTs, 1293 patients; frequentist random-effects NMA on 6–12-month data) is the largest held synthesis of autogenous grafts vs substitute scaffolds around implants. Its new contribution is splitting the thickness networks by **when** augmentation is done.
+
+| Goal / scenario | Ranked first | Key network comparisons, MD mm (95% CI) |
+|---|---|---|
+| MT, augmentation at placement (14 RCTs) | CTG | vs ADM 0.09 (−0.38 to 0.57, NS); vs no augmentation 0.66 (0.35 to 0.97); vs VCMX 0.89 (0.13 to 1.64); ADM vs no augmentation 0.56 (0.08 to 1.05) |
+| MT, augmentation after placement (3 studies) | CTG | vs VCMX 0.17 (−0.18 to 0.52, NS); vs bilayer XCM 0.30 (0.17 to 0.43) |
+| KMW, Model 1 (6 trials) | APF + FMG | vs APF + XCM 1.87 (0.84 to 2.91); vs APF alone 3.05 (1.25 to 4.84); APF + XCM vs APF alone 1.17 (−0.61 to 2.95, NS) |
+| KMW, Model 2 (2 trials) | FMG | vs ADM 0.99 (0.70 to 1.28); vs strip FMG + XCM 0.23 (−0.17 to 0.63, NS) |
+| KMW, Model 3 (2 trials) | CTG | vs bilayer XCM 0.18 (−0.25 to 0.62, NS) |
+
+**How it fits the rest of this page.**
+
+- *Width goal*: it agrees with Thoma 2014 (APF + FGG/SCTG standard, CM less KMW), Tavelli 2021 (APF + FGG the only technique beating APF alone) and Tommasato 2024 (vestibuloplasty + FGG best after 180 days). Note that APF + XCM did **not** significantly beat APF alone in Model 1. The "APF + CM" row in the matrix below is therefore a comfort choice with uncertain width gain, not a smaller version of FGG.
+- *Thickness goal*: CTG stays the reference, as in Tavelli 2021, Valles 2022 and Tommasato 2024. ADM is the substitute with the closest at-placement estimate. VCMX is where the held evidence conflicts. Rios-Osorio 2025 (pairwise, 17 RCTs) found VCMX equal to CTG (MD −0.02 mm). The at-placement network here, and the 3-arm RCT [[periodontics/papantonatou-2026-ctg-vs-vcmx-implant-placement-rct]] (n=25, CTG > VCMX at placement), point the other way. The after-placement network does not separate them. A plausible reading is that timing matters, but the after-placement network has only 3 studies.
+- *Patient experience*: substitutes caused less postoperative discomfort consistently, though without a pooled estimate. Esthetically, CTG was slightly better for volume goals, and bilayer XCM integrated colour and texture better than FGG for width goals.
+
+**Appraisal caveats.** The data are ≤12 months in the networks, and there is no GRADE or CINeMA rating. Several networks have 2–3 trials. Non-significance is not equivalence (no margin was set). The review is not specific to immediate placement; the authors could not quantify a placement-modality effect. Internal inconsistencies were noted at ingest: 28 vs 27 trials in the networks, a risk-of-bias count that does not add up, a non-significant CI printed with "p < 0.05", and swapped MT/KMW labels in the heterogeneity paragraph. The post-placement CTG vs bilayer XCM estimate (0.30, 0.17 to 0.43) is numerically identical to [[implants/soft-tissue/cairo-2019-soft-tissue-augmentation-implant-sites-rct-sr-ma]], so trial overlap is likely. Do not count it as independent confirmation. For graft choice at **immediate** placement specifically, use [[overviews/immediate-implant-esthetic-soft-tissue-overview]].
+
+---
+
 ### VI. Technique Selection Matrix
 
 | Scenario | First-choice | Alternative | Notes |
@@ -203,7 +228,9 @@ Han 2021 prospectively studied 79 patients (203 implants) receiving full-thickne
 | KMW + buccal concavity + thinness, 2nd stage timing | MRARF | APF + CTG | MRARF corrects all 3 simultaneously |
 | Large area, donor morbidity concern, FGG needed | Mesh-FGG + APF | Standard FGG + APF | Mesh-FGG: n=2; expansion ratio unquantified |
 | Anterior esthetic zone, ≥2 deficiencies (hard+soft+scar) | Staged: APF+CTG → GBR → implant | — | Kim 2015; not for routine cases |
-| KMW goal + patient comfort priority, graft not ideal | APF + CM | APF + FGG | CM: less morbidity, less KMW gain (Thoma 2014, 2 RCTs) |
+| KMW goal + patient comfort priority, graft not ideal | APF + CM | APF + FGG | CM: less morbidity, less KMW gain (Thoma 2014, 2 RCTs); APF + FMG > APF + XCM by 1.87 mm, and APF + XCM vs APF alone NS (Avila-Ortiz 2026) |
+| Thickness goal at implant placement, CTG refused | ADM (bilaminar) | VCMX (accept likely smaller gain) | At placement CTG ≈ ADM (0.09 mm NS), CTG > VCMX 0.89 mm (Avila-Ortiz 2026; ≤12 mo, no certainty rating); conflicts with Rios-Osorio 2025 (VCMX = CTG) |
+| Thickness goal after placement (e.g., 2nd stage), CTG refused | VCMX | Bilayer XCM | CTG vs VCMX 0.17 mm NS; CTG vs bilayer XCM 0.30 mm (Avila-Ortiz 2026; 3 studies) |
 | Concurrent RA + KMW deficit | fAPF (at placement) | — | RA does not impair fAPF efficacy (Han 2021, GEE) |
 
 ---
@@ -223,6 +250,7 @@ Han 2021 prospectively studied 79 patients (203 implants) receiving full-thickne
 
 | Paper | Design | n | Evidence Level |
 |---|---|---|---|
+| Avila-Ortiz 2026 | SR + frequentist NMA (materials, timing-split) | 40 RCTs, 1293 pts | SR+NMA; ≤12 mo, no certainty rating |
 | Thoma 2014 | Systematic Review (EAO consensus) | 9+11 studies | SR (no MA possible) |
 | Han 2021 | Prospective comparative study | 79 pts, 203 implants | Prospective |
 | Jung 2021 | Pilot RCT | 15 pts, 18 implants | RCT (underpowered) |
@@ -232,7 +260,7 @@ Han 2021 prospectively studied 79 patients (203 implants) receiving full-thickne
 | De Greef 2023 | Case series | 2 pts | Case series |
 | Kim 2015 | Case report | 1 pt | Case report |
 
-**Evidence hierarchy for technique selection**: SR (Thoma 2014) → Prospective studies (Han 2021, Bruschi 2014) → Pilot RCT (Jung 2021, underpowered) → Case series (Wang 2024, De Greef 2023) → Case report (Kim 2015).
+**Evidence hierarchy for technique selection**: NMAs for material choice (Avila-Ortiz 2026, Tommasato 2024, Tavelli 2021) → SR (Thoma 2014) → Prospective studies (Han 2021, Bruschi 2014) → Pilot RCT (Jung 2021, underpowered) → Case series (Wang 2024, De Greef 2023) → Case report (Kim 2015).
 
 ---
 
@@ -253,5 +281,9 @@ Han 2021 prospectively studied 79 patients (203 implants) receiving full-thickne
 - [[implants/peri-implantitis/elhadidy-2026-fla-vs-prf-vs-ctg-peri-implant-sta-rct]] — RCT: full-thickness flap advancement vs PRF vs CTG for peri-implant soft-tissue augmentation; keratinized mucosa width and tissue thickness outcomes (rct, 2026)
 - [[implants/soft-tissue/thoma-2014-soft-tissue-augmentation-implant-sr]] — EAO 2014 SR evidence foundation
 - [[implants/soft-tissue/kazor-2004-implant-plastic-surgery-review]] — periodontal plastic-surgery review for creating and maintaining peri-implant soft-tissue height in esthetic cases. Case selection and planning are the emphasis; the abstract reports no success rates (narrative review, 2004).
+- [[implants/soft-tissue/avila-ortiz-2026-autogenous-graft-vs-substitutes-peri-implant-nma]] — 신규 2026-12-09: SR + NMA (40 RCTs): MT at placement CTG ≈ ADM, VCMX last; after placement CTG vs VCMX NS; KMW APF+FMG first. Section V-bis.
+- [[implants/soft-tissue/cairo-2019-soft-tissue-augmentation-implant-sites-rct-sr-ma]] — RCT-only SR+MA: CTG > XCM for STT (WMD 0.30 mm); likely trial overlap with Avila-Ortiz 2026.
+- [[implants/soft-tissue/valles-2022-soft-tissue-augmentation-tissue-thickening-implants-sr-ma]] — SR+MA: CTG +0.51 mm STT over substitutes, more analgesic use.
+- [[overviews/immediate-implant-esthetic-soft-tissue-overview]] — graft choice at immediate placement specifically.
 - [[implants/soft-tissue/tommasato-2024-autogenous-graft-versus-collagen-matrices]] — 신규 2026-10-28: SR + network MA (16 studies, 573 sites): CTG best for thickness at 180/360 d; vestibuloplasty + FGG best for KMW after 180 d; ADM/xCM/VCMX acceptable lower-morbidity thickness alternatives.
 
