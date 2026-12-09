@@ -1,8 +1,8 @@
 ---
 title: "Cracked Tooth Syndrome — 분류·진단·치료 결정의 2026 종합 (Korean Clinical Application)"
-authors: synthesis page (compiled by Claude; last updated 2026-11-24, 40 papers)
+authors: synthesis page (compiled by Claude; last updated 2026-12-09, 40 papers)
 year: 2026
-date: 2026-11-24
+date: 2026-12-09
 category: overviews
 evidence_level: synthesis
 source_collection: internal
@@ -38,7 +38,7 @@ relations:
 >   - **임상 코호트 (Zhang 2026, 561치)**: 원심변연융선(Distal Marginal Ridge) 파절 위험 최고(실패율 16.81%), 치수염 진행 집중 구간 0–1개월(48.97%)·3–6개월(27.84%); 전관피개 크라운 OR=5.57, 정상치수 OR=4.52 독립 보호인자.
 >   - **진단 신규 SR (Hernando 2026, 12편)**: 광간섭단층촬영(Optical Coherence Tomography, OCT)이 단일 기기 중 정확도 최고, 다중양식 접근이 단일 도구보다 우월 — Cluster 2 정확도 표에 OCT 추가.
 >   - **AI 진단 벤치마크 (Eraslan 2026, 50 시나리오)**: 전형 증례 AI 성능 양호, 비전형 감소 → 의사결정 지원 도구로 위치 (Mun 2024 VRF screening AUC 0.82와 같은 축).
->   - **구강안면통증 감별 (Shimizu 2026, 3년 추적)**: 법랑질 균열 관련 구강안면통증(Orofacial Pain, OFP) 패턴이 악관절장애(Temporomandibular Disorder, TMD)·신경병증성 통증과 구분 가능 — 다중 임상기준 통합 필수; 진단 sequence에 OFP 감별 단계 추가 근거.
+>   - **구강안면통증 감별 (Shimizu 2026, 증례보고 n=1 — 2026-12-09 정정)**: 하악 제1대구치 설면 법랑질 균열이 측두부로 방사되는 구강안면통증(Orofacial Pain, OFP)을 일으킨 증례 1건; 국제 구강안면통증 분류 (ICOP)·국제 두통질환 분류 (ICHD-3)로 감별하고, 진단적 국소마취로 저작통·연관통이 함께 사라져 원인치를 특정, 레진 균열 봉쇄 후 근관치료 없이 3년간 증상 소실 유지. **이전 판의 "전향적 3년 추적 연구 → 균열 관련 OFP 패턴이 악관절장애(TMD)·신경병증성 통증과 구분 가능"은 철회** — 증례 1건은 패턴·진단 정확도를 확립하지 못하며 진단도 추정 수준이다. 임상 시사점은 "균열치가 연관통(두통 유사)으로 나타날 수 있고 진단적 마취가 원인치 특정에 도움이 된 사례가 있다"는 증례 수준 경고로 낮춘다.
 >   - **교합형태 위험인자 (Deng 2026, n=83+83)**: 균열치는 비균열치 대비 기능교두경사(Cusp Inclination on Crack Side, CIS) 상악 31.87° vs 26.01°, 하악 CIS 교두 높이 OR=8.177 — 균열 예방 교합 설계 근거.
 >   - **균열 위치·예후 (Yang 2024, n=80)**: 균열선이 교합 비니어(Occlusal Veneer) 준비 경계 내 = Type I (예후 양호) vs 경계 밖 = Type II (치수생존 열등) — Cluster 4 수복 디자인 stratification.
 >   - **예방 근관치료 패러다임 (Pryles 2025, Harvard)**: 조기 보호 수복·이갈이 관리·시기 적절한 근관치료 3축 → crack → 치수염 → 치수괴사 → 발치 cascade 차단; Kwak 보수적 입장을 *예방* 관점으로 재프레이밍.
@@ -143,9 +143,11 @@ Clinical bottom line: apply a Kwak-default with trigger-escalation (spontaneous 
 
 ### OFP 감별진단 — 균열치와 비치성 구강안면통증 구분 (Shimizu 2026)
 
-[[cracked-tooth/shimizu-2026-enamel-crack-orofacial-pain-differential-diagnosis]] (전향적 3년 추적, Healthcare MDPI 2026)는 구강안면통증(Orofacial Pain, OFP) 평가에서 빠지기 쉬운 영역 — **균열 관련 통증 vs 악관절장애(Temporomandibular Disorder, TMD)·신경병증성 통증의 감별** — 에 3년 longitudinal 데이터를 제공하는 최초 전향적 연구다.
+[[cracked-tooth/shimizu-2026-enamel-crack-orofacial-pain-differential-diagnosis]] (**증례보고, n=1**, Healthcare MDPI 2026)는 36세 여성의 하악 대구치 간헐통이 측두부로 방사된 증례에서, 제1대구치 설면 법랑질 균열을 국제 구강안면통증 분류 (International Classification of Orofacial Pain, ICOP)·국제 두통질환 분류 (ICHD-3) 기준으로 감별한 보고다. 치수 감각은 정상, CBCT상 수직치근파절·치근단 병소 없음; 진단적 국소마취로 저작통과 연관통이 모두 소실됐고, 메틸메타크릴레이트계 접착 레진으로 균열을 봉쇄한 뒤 근관치료 없이 3년간 증상 소실이 유지됐다. 저자들도 진단은 추정 수준이며 인과는 확정되지 않았다고 밝힌다.
 
-임상 의미: 균열치 의심 케이스에서 "bite 통증이 없는데 orofacial pain이 있다"면 TMD·신경병증성 통증의 overlay를 고려해야 하고, 반대로 TMD 진단 환자에서 균열치가 통증의 진짜 원인일 수 있다. 진단 sequence에 **OFP 감별 step** 추가를 지지한다. 단일 기준으로 감별 불가 — 다중 임상기준(통증 양상·유발 자극·이완 시 통증·TMJ 촉진·신경학적 평가) 통합이 필수. [미검증 — 구체 판별기준·효과 크기 abstract-only]
+> **정정 (2026-12-09)**: 이전 판은 이 논문을 "전향적 3년 추적 연구"로 보고 "균열 관련 OFP가 TMD·신경병증성 통증과 구분 가능함을 보여준 최초 전향적 연구"라고 적었다. 실제로는 증례 1건이며 3년은 한 환자의 추적 기간이다. 이에 기댄 "OFP 패턴 감별 가능"·"진단 sequence에 OFP 감별 step 추가 근거" 결론은 철회하고 증례 수준으로 낮춘다.
+
+임상 의미 (증례 수준): 측두부·두통 양상의 연관통을 호소하는 환자에서 법랑질 균열이 원인일 수 있으며, 이 증례에서는 진단적 국소마취가 원인치 특정에 결정적이었다. 균열 관련 통증과 TMD·신경병증성 통증을 가르는 **일반화 가능한 판별 패턴이나 정확도는 이 논문으로 말할 수 없다** — 진단 sequence에 별도 "OFP 감별 step"을 추가할 근거로 쓰지 말고, 비전형 통증에서 고려할 증례 경고로만 인용한다. 법랑질 균열에 대한 봉쇄 단독 관리가 3년 유지된 것도 n=1 관찰이다.
 
 ### 권장 진단 sequence (한국 임상 적용)
 
@@ -380,7 +382,7 @@ Cluster 3의 합의("cuspal coverage는 standard")는 *무엇으로* 덮을지�
 - [부분보강 2026-11] 교합안정장치(occlusal splint)의 결과 수준 근거 — 이전엔 합의문·서술고찰뿐이었으나 Wongkornchaowalit가 "이상기능 환자 splint 미사용"을 독립 실패 예측인자로 보고 (관찰 연구, 효과크기 미공개)
 - [미검증] Kaur 2026 CCA 17%는 primary study 중복 사용 — true heterogeneity 평가 한계
 - [미검증] QLF의 균열치 specific RCT 부족 — Son 2024 review는 가능성 제시 단계
-- [미검증] OFP 감별 (Shimizu 2026) — abstract-only, 구체 판별 기준·임상 알고리즘 미공개
+- [확인 2026-12-09] OFP 감별 (Shimizu 2026) — **증례보고 n=1**(초록 기반); 판별 기준·진단 정확도를 제공하지 않는다. 균열 관련 OFP 감별에 대한 코호트·진단정확도 연구는 위키에 없다
 - [미검증] 한국 임상 분포 데이터 (외래 CTS 비율·환자 특성) 없음 — 본 overview는 국제 cohort 기반 framework의 한국 적용 시도
 
 ### 향후 보강 필요
@@ -457,7 +459,7 @@ Cluster 3의 합의("cuspal coverage는 standard")는 *무엇으로* 덮을지�
 - [[cracked-tooth/yang-2024-crack-line-location-prognosis-occlusal-veneer]] — 전향 (n=80): Type I (경계 내) vs Type II (경계 밖) 균열선 위치 분류 → 치수 예후 stratification (Cluster 4 수복 디자인)
 - [[cracked-tooth/pryles-2025-preventive-endodontics-crack-development-tooth-loss]] — narrative review (Harvard HSDM): 예방 근관치료 3축(조기 수복·교합 관리·시기 적 endo) — cascade 차단 패러다임 (Cluster 3 예방축)
 - [[cracked-tooth/eraslan-2026-artificial-intelligence-cracked-tooth-diagnosis]] — AI 벤치마크 (50 시나리오): 전형 증례 AI 양호·비전형 열등 → 의사결정 지원 도구 위치 (Cluster 2 AI sub-theme 보강)
-- [[cracked-tooth/shimizu-2026-enamel-crack-orofacial-pain-differential-diagnosis]] — 전향 3년 추적: 균열 관련 OFP가 TMD·신경병증성 통증과 구분 가능, 다중 임상기준 필수 (Cluster 2 OFP 감별 신규)
+- [[cracked-tooth/shimizu-2026-enamel-crack-orofacial-pain-differential-diagnosis]] — 증례보고(n=1, 3년 추적): 법랑질 균열의 측두부 연관통을 ICOP·ICHD-3로 감별, 진단적 마취로 원인치 특정, 레진 봉쇄로 근관치료 없이 증상 소실 (Cluster 2 OFP 감별; 2026-12-09 정정 — 이전엔 전향 코호트로 오기)
 
 ### Korean JKDA cluster (3편, 균열치 특집)
 - [[cracked-tooth/jkda-2024-62-1-003]] — Kim & Shin: 진단의 한계·multi-modal framework
