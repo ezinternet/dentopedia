@@ -98,6 +98,13 @@ Key clinical conclusion: hydrofluoric acid etching for 1 min + Filtek Z350 compo
 
 **Key finding**: Ra ↑ does not = SBS ↑ (non-linear); adhesion governed by roughness + surface energy + wettability + chemical bonding + adhesive properties together.
 
+## Limitations
+
+- **Stated (authors)**: few eligible studies (9); only 3 databases searched (PubMed, Web of Science, Scopus); English-only; grey literature excluded; only lithium disilicate, zirconia, 3D-printed resin and bis-acryl substrates covered.
+- **Evidence type**: all included reports are in vitro, so extrapolation to clinical attachment survival must be cautious; heterogeneity precluded meta-analysis, so synthesis is narrative only.
+- **Risk of bias (QUIN)**: 2 of 9 studies (Alhunayni 2025, Nguyen 2025) were rated medium risk; the rest low risk.
+- **Interpretive caution**: higher surface roughness did not map onto higher bond strength (non-linear), so roughness alone should not be used as a surrogate for bond performance.
+
 ## Related Papers
 
 - [[orthodontics/clear-aligner/jedlinski-2023-attachments-orthodontic-aligner-comprehensive-sr]] — comprehensive SR on composite attachments for aligner therapy (26 studies); covers attachment shape/retention efficacy on natural teeth
