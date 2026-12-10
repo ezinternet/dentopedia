@@ -44,7 +44,7 @@ IIPP는 IIP 대비 협측 중앙 점막 수준·변연골 수준·심미 점수�
 
 ## 3. Methodology and Architecture
 
-- Databases: MEDLINE (PubMed), Scopus, Web of Science, Cochrane CENTRAL; searched "October 1 and 10, 2026" as stated in the abstract (date appears inconsistent with a 2026-11-24 publication of a peer-reviewed review; see Limitations).
+- Databases: MEDLINE (PubMed), Scopus, Web of Science, Cochrane CENTRAL; searched "October 1 and 10, 2026" as stated in the abstract (about 6 weeks before the 2026-11-24 publication; fast but plausible; see Limitations).
 - Eligibility: RCTs from 2015 onward, follow-up at least 12 months, single implants with screw-retained, non-functional provisional restorations.
 - Comparisons: IIPP vs IIP; IIPP +/- CTG; flapless vs flap IIPP.
 - Primary outcome: change in mid-buccal peri-implant mucosal level (MBML).
