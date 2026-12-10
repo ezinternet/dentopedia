@@ -91,6 +91,13 @@ Main downgrade reasons: serious risk of bias, substantial heterogeneity, indirec
 4. Case selection is critical: mild-to-moderate AOB → CAT dentoalveolar camouflage may suffice; severe skeletal AOB → consider TAD/orthognathic surgery
 5. Future studies need: prospective comparative designs, standardized phenotyping, component-level outcomes, blinded cephalometric/3D evaluation, long-term retention endpoints
 
+## Limitations
+
+- **Stated — evidence base**: 10 clinical studies (421 aligner-treated participants), mostly retrospective and nonrandomized; 9 of 10 had serious overall risk of bias (ROBINS-I; main concerns confounding, participant selection, deviations from intended interventions) and the single RCT had some concerns (RoB 2).
+- **Stated — certainty and heterogeneity**: GRADE certainty was very low. Pooled overbite change was heterogeneous (primary 5-cohort synthesis I² = 93%; extended 7-study sensitivity analysis I² = 96%), and the single-arm random-effects pooling was exploratory — the authors present 3.07 mm as a descriptive estimate from selected cohorts, not a prediction for an individual patient.
+- **Stated — mechanism**: most studies were not designed to test mechanisms, so dentoskeletal findings (dentoalveolar compensation vs skeletal change) were interpreted cautiously; the same overbite change can reflect different component combinations.
+- **Stated — needed next**: prospective comparative designs, standardized anterior open-bite phenotyping, component-level outcomes, blinded cephalometric/3D evaluation, long-term retention endpoints.
+
 ## Source Notes
 
 Full text retrieved from PMC13528175 via PubMed MCP. Source collection: pubmed-text. Complete full-text available.
