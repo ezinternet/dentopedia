@@ -2,7 +2,7 @@
 title: "근관치료 (general) — endodontics"
 authors: navigation
 year: 2026
-date: 2026-08-29
+date: 2026-12-11
 doi: N/A
 source: navigation
 category: endodontics
@@ -16,27 +16,28 @@ tags: [navigation, category-index, endodontics]
 > - **분야**: 근관치료 (general)
 > - **범위**: Root canal treatment topics not covered by a subcategory — endodontic outcomes/prognosis, retreatment, pain/flare-up, general reviews. (subtopics route to `endodontics/{anatomy,diagnosis,eal,irrigation,obturation,shaping,vpt,regenerative,cold-plasma,visit-protocol}`)
 > - **하위 카테고리**: [[anatomy]] · [[cold-plasma]] · [[diagnosis]] · [[eal]] · [[irrigation]] · [[obturation]] · [[regenerative]] · [[shaping]] · [[visit-protocol]] · [[vpt]]
-> - **수록 논문**: 17편
+> - **수록 논문**: 18편
 
 ## Three-line Summary
 
 **Scope**: Root canal treatment topics not covered by a subcategory — endodontic outcomes/prognosis, retreatment, pain/flare-up, general reviews.
-**Indexed papers**: 17 papers in `wiki/endodontics/`.
+**Indexed papers**: 18 papers in `wiki/endodontics/`.
 **Sub-categories**: [[anatomy]], [[cold-plasma]], [[diagnosis]], [[eal]], [[irrigation]], [[obturation]], [[regenerative]], [[shaping]], [[visit-protocol]], [[vpt]]
 
 ## 세줄요약
 
 **분야**: 근관치료 (general)
-**수록 논문**: 17편
+**수록 논문**: 18편
 **하위 카테고리**: anatomy, cold-plasma, diagnosis, eal, irrigation, obturation, regenerative, shaping, visit-protocol, vpt
 
-## Papers in this Category (17)
+## Papers in this Category (18)
 
 | Paper |
 |---|
 | [[almufleh-2025-cbct-nonsurgical-rct-outcomes-srma|The outcomes of nonsurgical root canal treatment and retreatment assessed by CBCT: a systematic review and meta-analysis]] |
 | [[asgary-2026-endodontic-surgery-cem-long-term|Long-term outcomes and prognostic factors in endodontic surgery: a retrospective cohort study]] |
 | [[babeer-2024-microrobotics-endodontics-perspective|Microrobotics in Endodontics: A Perspective]] |
+| [[elmsmari-2026-autotransplantation-vs-immediate-implant-posterior-sr-ma|Autotransplantation versus Immediate Implant Placement for Replacement of Nonrestorable Posterior Teeth: A Systematic Review and Meta-analysis]] |
 | [[fahmy-2026-polydopamine-gutta-percha-bioceramic-sealer|Sealing Ability of Polydopamine-Coated Gutta-Percha With Bioceramic Sealer: An In Vitro Study]] |
 | [[falatah-2025-nonsurgical-retreatment-persistent-ap-sr|Clinical Outcomes of Nonsurgical Retreatment in Teeth With Persistent Apical Periodontitis: A Systematic Review]] |
 | [[fan-2025-perioendo-treatment-sequence-srma|Effects of Different Treatment Sequences on the Efficacy of Combined Periodontal-Endodontic Lesions: A Systematic Review and Meta-Analysis]] |
