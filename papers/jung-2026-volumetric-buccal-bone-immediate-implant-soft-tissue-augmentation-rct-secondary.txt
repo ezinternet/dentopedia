@@ -1,0 +1,384 @@
+TITLE: Volumetric buccal bone alterations at immediate implant sites with or without soft tissue augmentation: A 6‐month assessment
+AUTHORS: Jung Mary, Tran Duong, Chang Chi‐Ching, Kim Sung K., Tsukiboshi Yosuke, Min Seiko, Ayilavarapu Srinivas, Lee Chun‐Teh
+JOURNAL: Journal of Periodontology
+ID[pmcid]: PMC13001143
+ID[pmcid-ver]: PMC13001143.1
+ID[pmcaid]: 13001143
+ID[pmcaiid]: 13001143
+ID[pmid]: 40785129
+ID[doi]: 10.1002/jper.11381
+ID[publisher-id]: JPER11381
+
+## ABSTRACT
+Abstract
+BackgroundThis study is part of a randomized controlled trial investigating the impact of soft tissue augmentation (STA) using subepithelial connective tissue graft (SCTG) (immediate implant with subepithelial connective tissue graft [ICT] group) or acellular dermal matrix (ADM) (immediate implant with acellular dermal matrix [IAD] group) versus no STA (control) on the clinical outcomes following immediate implant placement (IIP). This study aimed to investigate volumetric buccal bone dimensional changes at immediate implant sites 6 months after the surgery.
+MethodsForty‐five patients requiring extraction of a maxillary anterior tooth or premolar and randomly assigned to one of the three groups were included. Cone‐beam computed tomography (CBCT) images were obtained prior to tooth extraction and 6 months after IIP and then superimposed to evaluate 3D (volumetric) and 2D (linear) changes in buccal bone dimensions around the implant. Measurements included three regions of interest (coronal, middle, and apical segments). The associations between clinical factors and 3D buccal bone dimensional changes were analyzed using linear regression analysis. The correlations between 3D and 2D measurements were analyzed using Pearson's correlation coefficient. Statistical significance was assessed using an alpha level of 0.05.
+ResultsVolumetric bone dimensional changes were not significantly different between the groups. The greatest amount of bone loss occurred in the coronal segment (ICT: −14.99 ± 4.29 mm3; IAD: −13.60 ± 3.97 mm3; Control: −12.58 ± 4.09 mm3; p = 0.286). The thick bone morphotype was significantly associated with increased absolute volumetric bone loss (p = 0.001, 0.041, and 0.013 for coronal, middle, and apical segments, respectively). Measurements of 3D and 2D bone dimensional changes had low to high correlations (range 0.39–0.95) in different segments.
+ConclusionSTA did not significantly affect bone dimensional loss at 6 months. Linear measurements may not fully represent volumetric bone dimensional changes at immediate implant sites.
+Clinical trial registrationThis study is part of a randomized controlled trial (RCT) registered with ClinicalTrials.gov (ID NCT02864862). The title of the trial is Esthetic
+Outcomes Following Immediate Implant Combined with Soft Tissue Augmentation.
+Plain language summaryThis study investigated how soft tissue augmentation (STA) affected the changes in bone around dental implants placed immediately after tooth extraction. Specifically, it compared the use of a connective tissue graft and an acellular dermal matrix against no STA. Forty‐five patients who needed a maxillary anterior tooth or premolar extraction and a dental implant were included. Before the extraction and 6 months after implant placement, cone‐beam computed tomography (CBCT) scans were taken to measure changes in the bone dimensions around the implants. The analysis included three sections of the bone: the coronal, middle, and apical sections. The results showed no significant differences in bone changes between the different treatment groups. The greatest bone loss was found in the coronal section. Measurements taken in three dimensions (3D) and two dimensions (2D) showed varying degrees of correlation. Overall, the findings suggested that STA did not affect bone loss around dental implants, and 2D measurements may not accurately reflect the 3D changes in bone.
+
+## INTRODUCTION
+
+Immediate implant placement (IIP) was introduced almost 50 years ago.
+1
+ The primary objectives of IIP are to minimize treatment duration, decrease patient discomfort, and preserve the peri‐implant tissues.
+2
+, 
+3
+ Immediate implants have exhibited high success rates and maintained stable bone levels similar to those of delayed implants.
+4
+, 
+5
+, 
+6
+, 
+7
+ However, despite these favorable outcomes, IIP sites still have noticeable soft and hard tissue dimensional changes.
+8
+, 
+9
+, 
+10
+, 
+11
+, 
+12
+, 
+13
+ Midfacial soft tissue recession is commonly observed at IIP sites, and in some cases, advanced midfacial recession (>1 mm) along with vertical bone loss is seen.
+14
+ Factors such as implant position, buccal bone plate thickness (BT), and soft tissue phenotype can contribute to this bone loss and recession. Clinicians have explored soft tissue augmentation (STA) during IIP to prevent tissue alterations and improve esthetic outcomes by intentionally thickening the peri‐implant mucosa.
+15
+, 
+16
+ However, the effectiveness of STA in preventing the hard and soft tissue alterations following IIP remains uncertain.
+
+Cone‐beam computed tomography (CBCT) has become a valuable tool for evaluating anatomic structures in three dimensions, allowing for accurate volumetric assessments. In literature, quantitative analysis using CBCT usually involves 2D (linear) measurements from cross‐sectional slices at the implant, focusing on the midbuccal area known for significant bone resorption and its impact on esthetics. The analysis of a single cross‐section can overlook the remodeling of the entire surgical site. There is limited research on volumetric bone analysis for assessing comprehensive bone remodeling, particularly at immediate implant sites, due to its relatively complicated workflow. Volumetric measurements have been attempted through various methods, such as subtracting established cylindrical volumes from CBCT datasets, superimposing generated 3D models from selected regions of interest,
+17
+, 
+18
+ or utilizing voxel detection techniques.
+19
+, 
+20
+ One study demonstrated that linear measurements did not capture the full extent of bone resorption at immediate implant sites,
+19
+ highlighting the value of volumetric analysis.
+
+This study investigated the impact of STA using subepithelial connective tissue graft (SCTG) or acellular dermal matrix (ADM) compared to no STA on volumetric buccal bone dimensional changes at immediate implant sites based on 6‐month postoperative CBCT images. We hypothesized that STA could reduce volumetric buccal bone alterations at immediate implant sites. Additionally, we evaluated clinical factors associated with 3D buccal bone dimensional changes, the correlations between 3D and 2D buccal bone dimensional changes, and the correlations between 3D buccal bone changes and 3D soft tissue contour changes. Analyzing 3D dimensional changes was not planned in the original randomized controlled trial (RCT).
+21
+ This study performed a secondary analysis of the CBCT images taken 6 months after the surgery and scanned models collected in the original RCT.
+
+## MATERIALS AND METHODS
+
+This study was part of an RCT approved by the Committee for the Protection of Human Subjects at the University of Texas Health Science Center at Houston (UTHealth, HSC‐DB‐16‐0286). All participants consented to treatment. All procedures and materials included are in accordance with the revised Declaration of Helsinki. This trial was registered with ClinicalTrials.gov (ID NCT02864862) and followed the guidelines for CONSORT (Consolidated Standards of Reporting Trials).
+22
+
+Details of patient selection criteria and surgical procedures have been published
+21
+ and are available in the Supplementary Material in the online Journal of Periodontology. Briefly, all recruited patients had a single tooth extraction in the maxillary incisor, canine, or premolar regions for a subsequent single IIP*. Following IIP, participants were randomly assigned to one of three groups: (i) immediate implant with SCTG (immediate implant with subepithelial connective tissue graft [ICT] group); (ii) immediate implant with ADM (immediate implant with acellular dermal matrix [IAD] group)†; and (iii) immediate implant alone (control group). In all three groups, the gap between the implant and alveolar bone was filled with bovine bone material‡ with subsequent placement of a stabilized collagen dressing§. A straight healing abutment was immediately attached to each implant. Clinical measurements were performed at the surgery and at 3‐month, 6‐month, and/or 12‐month visits, and the results were reported.
+21
+ The CBCT scan was taken before the surgery and 6 months after the surgery. These patients were referred for implant restoration after the 6‐month postoperative CBCT. Only one 6‐month follow‐up CBCT scan was scheduled because significant changes in bone dimensions typically occur within the first 6 months.
+23
+, 
+24
+, 
+25
+, 
+26
+ Taking the CBCT scan before restoring the implant also allows for a more accurate assessment of how STA impacts bone dimensional changes as it avoids the potential effects of the prosthesis on bone resorption.
+
+### Image processing and measurements
+
+CBCT scans were performed using the same protocol (90 kVp, 10 mA, 10.8 s, 0.20‐mm voxel, and 206×180‐mm field of view [FOV]) on the same machine,‖ except for two 6‐month follow‐up scans due to a change in the imaging equipment¶ (120 kVp, 80 mA or 63 mA, 0.20‐mm voxel). All CBCT scans were transferred and stored in Digital Imaging and Communications in Medicine (DICOM) format in an encrypted laptop for analysis. Image processing and analyses were performed using image software#. All measurements were performed by a calibrated and blinded examiner (M.J.) not involved in surgical procedures and clinical measurements. For calibration, this examiner conducted 3D and 2D measurements three times on three immediate implant cases. The repeated measurements were performed on different days to minimize biases and were reviewed by an oral radiologist (S.K.) to ensure accuracy. The intraclass correlation coefficient for intraexaminer reliability reached >0.98 before performing any measurements included in the analysis.
+
+#### Volumetric bone dimensional measurements
+
+A new file session was created for each patient. Both preoperative and postoperative CBCT datasets were loaded into the same file session in software‡‡ (Figure S1). Following the protocol developed in a pilot study,
+19
+ the background noise and soft tissue images were greatly reduced by thresholding the gray value using the “Otsu” algorithm.
+27
+ Otsu thresholding is an automated image segmentation method that identifies the optimal threshold value for effectively separating the foreground from the background. It has been widely used in CBCT and other image analyses.
+28
+, 
+29
+, 
+30
+, 
+31
+ The two datasets were superimposed automatically in the software via the mutual information algorithm.
+32
+
+A 3D box was created around the target site to set the boundaries of the region of interest (ROI). This ROI measured 5 mm mesiodistally (2.5 mm mesially/distally from the implant center), extended 9 mm apically from the height of the preoperative alveolar crest, and varied in the buccopalatal dimension to include all buccal bone from the center of the implant (Figure S2). The 9‐mm apical extension was based on the expected implant length. This 3D box was then segmented into three smaller boxes, each measuring 3 mm apicocoronally, representing the implant's coronal, middle, and apical segments, respectively.
+
+Preoperative ROI (ROIpre) and postoperative ROI (ROIpost) were segmented using the Otsu algorithm and the ROI painter tool to select the bone within the ROI box (Figures S3A and S3B). The painter tool enabled manual adjustments and fine‐tuning of the segmentation selected by the Otsu algorithm. A third ROI dataset containing the implant–abutment complex (ROIimp) was created by manually thresholding the gray values, adjusting the threshold until the dimensions of the segmented ROIimp matched those of the placed implant (Figure 3C).
+
+After the three ROIs were defined, ROIimp was subtracted from ROIpre, resulting in a new baseline bone ROI (ROIBB) (Figure 1A). ROIpost was subtracted from ROIpre. Then, ROIimp was subtracted from the dataset (ROIpre − ROIpost), resulting in the bone loss ROI (ROIBL) (Figure 1B). ROIBB and ROIBL were then segmented by the three boxes created previously (coronal, middle, and apical) to represent the specific region. It should be noted that ROIBB encompasses bone and some tooth structures, given that ROIpre was taken before extraction. The captured bone dimensions were buccal to the placed implant.
+
+[FIGURE] (A) Baseline bone region of interest (ROIBB; violet), which was generated by subtracting implant–abutment complex ROI (ROIimp) from preoperative ROI (ROIpre). (B) Bone loss ROI (ROIBL; red), which was generated by first subtracting postoperative ROI (ROIpost) from ROIpre and then subtracting ROIimp from (ROIpre − ROIpost).
+
+The absolute volume (mm3) of each segmented ROI was calculated within the software program. The relative bone loss volume (%) was calculated for each segment by comparing the absolute bone loss volume to the baseline bone volume using the following formula:
+
+Relativeboneloss(%)=Absoluteboneloss(mm3)Baselinebone(mm3)×100%
+
+A “thickness mesh” was created based on ROIBL to provide a 3D rendering of the exact location and the volumetric changes in bone dimensions over time (Figure 2). Both absolute and relative bone loss were analyzed due to their distinct clinical implications. Absolute bone loss indicates the total amount of loss, while relative bone loss represents the proportion of loss at the surgical site.
+
+[FIGURE] 3D thickness mesh representing distribution and extent of volumetric bone reduction. Colors represent amount of bone loss (yellow: the most; purple: the least).
+
+#### Linear measurements
+
+2D measurements were taken from the cross‐sectional slice at the center of the implant. The baseline linear horizontal bone dimension was defined as the width of ROIBB measured along lines drawn perpendicularly to the implant axis. Baseline linear horizontal bone dimension was measured at 1‐mm increments from the preoperative bone crest (0–9 mm). The average baseline linear horizontal bone dimensions for the coronal (0–3 mm), middle (4–6 mm), and apical (7–9 mm) segments were calculated. Following a similar principle, the linear horizontal bone dimensional change was defined as the width of ROIBL measured along lines drawn perpendicularly to the implant axis. The average linear horizontal bone dimensional changes for the coronal (0–3 mm), middle (4–6 mm), and apical (7–9 mm) segments were calculated (Figure S4A).
+
+Relative linear bone loss (%) was calculated using a formula similar to that for relative volumetric bone loss:
+
+Relativelinearboneloss(%)=AbsoluteBoneloss(mm)Baselinebone(mm)×100%
+
+The linear vertical bone dimensional change was defined as the vertical distance between the most coronal point of the preoperative bone crest and the most coronal point of the postoperative bone crest measured along a line drawn parallel to the implant axis (Figure S4B). Baseline BT was defined as the horizontal distance between the most buccal point of the preoperative buccal bone and the first point of contact with tooth structure measured along lines drawn perpendicular to the placed implant axis at 0, 1, 2, and 3 mm from the preoperative crest (Figure S4C).
+
+### Volumetric analysis of soft tissue contour
+
+For each participant, preoperative and 6‐month postoperative impressions** were used to fabricate the corresponding models. The models were scanned by a laboratory digital scanner.†† The baseline and 6‐month models were aligned by overlaying the scans using the “Best Fit Alignment” algorithm available in the reverse engineering software.‡‡ This alignment was based on the surfaces of two neighboring natural teeth.
+21
+ Volumetric analysis of changes in soft tissue contour was performed using an ROI measuring 5×5 mm below the baseline gingival margin extending palatally to the abutment–soft tissue interface, mesially 2.5 mm and distally 2.5 mm from the abutment center and apically to 5 mm below the baseline gingival margin (Figures S5A and S5B). This ROI size was selected based on the edentulous space and the keratinized tissue width to include the clinically relevant area. Both the absolute (mm3) and relative (%) volumetric changes in the soft tissue contour were measured (Figure S5C). All measurements were performed by a calibrated and blinded examiner (Y.T.) not involved in clinical procedures and measurements. This examiner performed repeated measurements for three immediate implant cases on different days to avoid biases. The intraclass correlation coefficient for intraexaminer reliability reached >0.93 before performing any measurements.
+
+Relativevolumetricchange(%)=Six-monthsofttissuecontour−Baselinesofttissuecontour(mm3)Baselinesofttissuecontour(mm3)×100%
+
+### Statistical analysis
+
+A power analysis was performed to determine the sample size of the clinical trial. Eleven participants per group were needed to detect a 1mm difference with a 0.85mm standard deviation in the linear dimensional change of soft tissue contour between groups and reach 80% power. To account for potential dropouts, 15 participants were recruited per group.
+21
+ The required sample size to detect differences in buccal bone dimensional changes analyzed in this study was not calculated.
+
+The mean, standard deviation, minimum, maximum, frequency, and percentage were calculated for descriptive statistics. The Shapiro–Wilk test was used to assess the normality of the continuous data. Between‐group differences in the outcomes of interest were examined using one‐way analysis of variance (ANOVA) for normally distributed outcomes and the Kruskal–Wallis test for non‐normally distributed outcomes. The chi‐square or Fisher's exact test was used for categorical variables. Univariate and multivariable linear regression analyses were performed to assess the association between 3D buccal bone dimensional changes and clinical variables, including the surgical group (ICT, IAD, Control), surgical site (anterior or premolar), bone morphotype (baseline BT > 1 mm or ≤1 mm), gingival phenotype (baseline gingival thickness >1 mm or ≤1 mm), baseline keratinized tissue width, presence of fenestration at the surgical site, horizontal defect dimension (HDD; the horizontal distance between the buccal bone plate and implant platform margin), and vertical defect dimension (VDD; the vertical distance between the implant platform margin and the first buccal bone plate to implant contact).
+33
+ These baseline variables have been considered risk factors for peri‐implant bone loss in the literature.
+33
+, 
+34
+, 
+35
+, 
+36
+, 
+37
+, 
+38
+ In addition to STA, we intended to investigate the impact of these baseline clinical factors on bone dimensional changes. The methods of measuring these variables have been described in previous publications.
+21
+, 
+33
+ Only variables that demonstrated a p value ≤0.25 in the univariate analysis were selected for multivariable analysis. Correlation analyses were conducted to calculate the Pearson correlation coefficients between 3D and 2D bone dimensional changes, as well as between 3D bone dimensional changes and soft tissue contour changes at immediate implant sites. The degree of correlation was interpreted based on general recommendations.
+39
+ Statistical significance was evaluated at an alpha level of 0.05 for all analyses. All analyses were performed using statistical software.§§
+
+## RESULTS
+
+### Characteristics of participants and implants
+
+Forty‐five patients had 6‐month CBCT images included in the final analysis. There were no significant differences in patient or site characteristics, with average BT measuring around 0.6–0.7 mm across all groups (Table 1).
+
+[TABLE] Characteristics of participants and implants.
+Participant number | 15 | 15 | 15 | 
+Age | 61.53 ± 9.81 (41, 80) | 63.53 ± 13.16 (29, 76) | 59.07 ± 11.93 (42, 80) | 0.301
+a
+Sex (female/male) | 7/8 (47/53) | 8/7 (53/47) | 8/7 (53/47) | 0.279
+b
+Smokers | 1 (6.67) | 0 (0) | 4 (27) | 0.108
+c
+Implant sites (anterior/premolar) | 7/8 (47/53) | 6/9 (40/60) | 9/6 (60/40) | 0.537
+b
+Implant diameter (%) |  |  |  | 
+3.5 mm | 6 (40) | 4 (26.67) | 6 (40) | 0.561
+c
+4.3 mm | 8 (53.33) | 11 (73.33) | 9 (60)
+5 mm | 1 (6.67) | 0 (0) | 0 (0)
+Implant length (%) |  |  |  | 
+10 mm | 0 (0) | 3 (20) | 0 (0) | 0.090
+c
+11.5 mm | 4 (26.67) | 7 (46.67) | 4 (27)
+13 mm | 8 (53.33) | 5 (33.33) | 7 (47)
+16 mm | 3 (20) | 0 (0) | 4 (27)
+Mean PD of tooth at baseline (mm) | 2.28 ± 0.47 (1.67, 3.17) | 2.29 ± 0.38 (1.67, 3.17) | 2.21 ± 0.45 (1.50, 2.83) | 0.652
+d
+Mean number of sites on tooth with BOP at baseline | 2.47 ± 1.68 (0, 6) | 2.60 ± 1.72 (0, 6) | 2.47 ± 1.64 (1, 5) | 0.137
+d
+Mean number of sites on tooth with PL at baseline | 4.20 ± 1.66 (0, 6) | 4.13 ± 2.13 (0, 6) | 4.73 ± 1.53 (2, 6) | 0.643
+a
+Average BT (from crestal bone level to 3 mm below) (mm) | 0.64 ± 0.44 (0.11, 1.38) | 0.64 ± 0.44 (0.13, 1.83) | 0.68 ± 0.44 (0.28, 1.83) | 0.978
+a
+Keratinized tissue width at baseline (mm) | 4.70 ± 1.16 (3, 6.5) | 4.83 ± 1.32 (3, 7) | 4.53 ± 1.23 (3, 7) | 0.803
+d
+Buccal soft tissue thickness at baseline (preoperative) (mm) | 1.24 ± 0.25 (0.86, 1.69) | 1.34 ± 0.25 (1.00, 1.80) | 1.16 ± 0.31 (0.62, 1.65) | 0.219
+d
+Buccal soft tissue phenotype (gingival thickness >1 mm/≤1 mm) at baseline (preoperative) | 12/3 | 14/1 | 10/5 | 0.245
+c
+HDD (mm) | 2.43 ± 1.00 (1.00, 5.00) | 2.17 ± 0.59 (1.50, 3.50) | 2.53 ± 0.61 (1.50, 3.50) | 0.283
+a
+VDD (mm) | 8.10 ± 3.12 (3.00, 13.00) | 6.50 ± 2.09 (3.50, 10.00) | 8.43 ± 2.27 (4.00, 11.00) | 0.095
+d
+
+### Volumetric measurements of buccal bone dimensions
+
+Generally, the baseline buccal bone volumes in the coronal and middle segments were similar and greater than in the apical segment, indicating the anatomic features of bone dimensions buccal to the placed implant. There were no significant differences in baseline buccal bone volumes between groups (p = 0.443, 0.640, and 0.291 for the coronal, middle, and apical segments, respectively; Table S1A).
+
+Volumetric buccal bone dimensional changes at immediate implant sites showed no significant differences between the ICT, IAD, and control groups (absolute/relative change p = 0.286/0.396, 0.877/531, and 0.840/581 for the coronal, middle, and apical segments, respectively; Table 2), suggesting that STA did not affect volumetric bone loss. The greatest volumetric buccal bone reduction occurred in the coronal third for both absolute and relative values across all three groups (Figures 3A and B). Approximately 26%–28% of the relative volumetric buccal bone loss occurred in the coronal third, and 10%–12% in the middle and apical third for all groups.
+
+[TABLE] Volumetric buccal bone dimensional changes at immediate implant sites.
+Coronal third (mm3) | Base—6 months | −14.99 ± 4.29 (−25.22, −8.92) | −13.60 ± 3.97 (−22.70, −7.54) | −12.58 ± 4.09 (−20.46, −5.50) | 0.286
+Coronal third (%) | Base—6 months | −28.44 ± 5.99 (−36.49, −18.57) | −26.56 ± 4.80 (−37.10, −18.09) | −26.02 ± 4.23 (−32.96, −18.40) | 0.396
+Middle third (mm3) | Base—6 months | −5.92 ± 1.91 (−8.50, −2.98) | −6.25 ± 1.66 (−10.20, −3.39) | −5.90 ± 2.67 (−11.89, −1.89) | 0.877
+Middle third (%) | Base—6 months | −10.81 ± 2.25 (−15.65, −6.74) | −12.16 ± 2.94 (−16.70, −7.24) | −12.03 ± 5.00 (−22.61, −4.25) | 0.531
+Apical third (mm3) | Base—6 months | −4.49 ± 1.38 (−7.10, −2.32) | −4.49 ± 1.41 (−8.08, −1.82) | −4.19 ± 1.91 (−7.76, −1.04) | 0.840
+Apical third (%) | Base—6 months | −10.48 ± 2.83 (−15.04, −7.08) | −12.04 ± 3.53 (−19.28, −6.65) | −11.41 ± 5.46 (−23.34, −2.69) | 0.581
+Average of total bone loss (%) | Base—6 months | −16.58 ± 2.65 (−21.23, −12.82) | −16.92 ± 3.25 (−24.28, −12.34) | −16.49 ± 3.74 (−25.47, −9.46) | 0.928
+
+[FIGURE] Volumetric buccal bone dimensional changes. (A) Absolute volumetric buccal bone dimensional changes (mm3, mean ± SD) in coronal, middle, and apical thirds by group (ICT, IAD, Control). Negative values indicate bone loss. (B) Relative volumetric buccal bone dimensional changes (%, mean ± SD) in coronal, middle, and apical thirds by group (ICT, IAD, Control). Negative values indicate bone loss. Control, immediate implant alone; IAD, immediate implant with acellular dermal matrix; ICT, immediate implant with subepithelial connective tissue graft.
+
+### Linear measurements of buccal bone dimensions
+
+There were no significant differences in average baseline linear horizontal bone dimensions in the three segments between groups (p = 0.605, 0.396, and 0.310 for the coronal, middle, and apical segments, respectively; Table S1B). Overall, the average horizontal buccal bone resorption was within 1 mm, with the greatest bone resorption occurring at the crestal bone level and 1 mm below the crest. No significant differences in linear bone resorption were observed between groups, except at 1 mm below the crestal level, with clinically minimal differences (p = 0.022; Figure 4, Table S2A). Similar to volumetric bone loss, relative linear bone loss was greatest at the coronal third, while the middle and apical thirds had comparable levels of resorption.
+
+[FIGURE] Absolute linear horizontal buccal bone dimensional changes (mm, mean ± SD) at immediate implant sites by group (ICT, IAD, Control). Negative values indicate bone loss. Control, immediate implant alone; IAD, immediate implant with acellular dermal matrix; ICT, immediate implant with subepithelial connective tissue graft.
+
+All immediate implant sites exhibited some degree of vertical bone loss, which was associated with the greatest linear horizontal bone loss observed at the crestal level among multiple planes. The average linear vertical bone loss was approximately 0.5 mm, with no significant differences between the three groups (p = 0.070; Table S2B).
+
+### Associations between volumetric bone dimensional changes and clinical variables
+
+Univariate regression analysis demonstrated that a thick bone morphotype was positively associated with absolute volumetric buccal bone loss in the coronal, middle, and apical segments (p = 0.001, 0.041, and 0.013, respectively). Additionally, the HDD was positively associated with the absolute volumetric bone loss in the coronal segment (p = 0.015; Table S3A). In the multivariable regression analysis, the thick bone morphotype remained positively associated with volumetric buccal bone loss in the coronal and apical segments (coefficient with 95% CI (β) 5.099 [2.685, 7.514], p < 0.001, β 1.467 [0.187, 2.747], p = 0.026, respectively). While HDD was positively associated with volumetric buccal bone loss in the coronal segment (β 2.136 [0.081, 4.190], p = 0.042), VDD was positively associated with volumetric bone loss in the apical segment (β 0.167 [0.026, 0.309], p = 0.022) (Table S4A).
+
+For relative volumetric buccal bone dimensional changes, univariate regression showed that baseline keratinized tissue width was negatively associated with coronal bone loss (p = 0.023), and VDD was positively associated with apical bone loss (p = 0.036). None of the selected variables were significantly associated with bone loss in the middle segment (Table S3B). In multivariable regression, baseline keratinized tissue width remained negatively associated with coronal bone loss (β −2.403 [−4.189, −0.617], p = 0.010) (Table S4B). These results identified different significant clinical variables in the analyses of absolute and relative volumetric bone dimensional changes, highlighting the distinct clinical relevance of these two types of bone measurements.
+
+Further statistical analyses were conducted to clarify the significant association between BT and absolute volumetric bone loss in the coronal segment, a critical region for tissue changes associated with clinical esthetics and peri‐implant health. The baseline volumetric buccal bone dimension in the coronal segment was positively associated with BT and HDD (p < 0.001, p < 0.001, respectively; Table S5). As previously mentioned, both thicker BT and wider HDD were significantly associated with greater absolute volumetric buccal bone loss. These results indicated that the wider baseline bone ridge associated with a thicker buccal bone plate and a wider HDD could be the main factor leading to increased absolute volumetric bone loss in the coronal segment.
+
+### Correlations between volumetric and linear bone dimensional changes
+
+In general, volumetric and linear measurements of absolute bone dimensional changes were weakly to highly correlated, with correlation coefficients ranging from 0.394 to 0.949. The control group showed high correlations across all three segments, while the correlations in the ICT and IAD groups varied by segment (Table S6).
+
+### Correlations between volumetric bone dimensional changes and soft tissue contour changes
+
+Although the soft tissue contour at the 5×5 mm region showed greater reduction in the control group compared to the other two groups, these differences were not statistically significant (absolute reduction p = 0.163, relative reduction p = 0.190; Table S7). Correlations between volumetric bone dimensional changes in the coronal segment and soft tissue contour changes in the corresponding 5×5 mm region were analyzed, given that these two regions were generally matched. Analysis revealed low to moderate correlations between changes in bone volume and soft tissue contour. Positive correlations were observed in both the ICT and IAD groups for absolute and relative volumetric changes. Conversely, in the control group, volumetric bone changes were negatively correlated with soft tissue contour changes, indicating a different relationship from those in the ICT and IAD groups (Table S8).
+
+## DISCUSSION
+
+This study sought to address the deficiency in the current body of literature regarding the comparative clinical impact of STA using SCTG or ADM versus no tissue graft on the volumetric bone dimensional changes at immediate implant sites. The results indicated no statistically significant differences in volumetric bone dimensional reduction among the three groups.
+
+While some studies suggest STA during IIP may prevent peri‐implant bone loss due to the association of a thicker mucosal phenotype with more stable bone levels,
+36
+, 
+40
+, 
+41
+ other studies have found no significance.
+37
+, 
+42
+, 
+43
+, 
+44
+ This study's findings indicate that STA does not significantly affect bone dimensional loss 6 months following IIP, as assessed by both volumetric and linear imaging analyses. Notably, most bone loss occurred in the coronal third, which experienced a reduction of about 30%. This finding aligns with the expectation that greater bone loss occurs in areas closer to the crest due to physiological remodeling
+12
+, 
+13
+, 
+45
+, 
+46
+ and the constant nearby presence of biofilm at the healing abutment margin, leading to localized inflammation and subsequent bone resorption.
+47
+, 
+48
+, 
+49
+ Linear measurements showed that the average horizontal buccal bone loss was within 1 mm, with greater loss observed in the coronal region, which is consistent with the findings in other studies.
+19
+, 
+50
+, 
+51
+, 
+52
+ The limited effects of STA on reducing peri‐implant bone loss aligned with the insignificant impact of STA on preventing peri‐implant mucosal recession in the same cohort. Nevertheless, STA could maintain soft tissue contours at 3–5 mm below the soft tissue margin following IIP.
+21
+ The benefits of STA in improving esthetics at immediate implant sites might be limited and depend on clinical needs.
+
+While STA did not prevent bone loss, the thicker BT emerged as a significant factor associated with greater absolute volumetric bone loss in this study. Previous research has linked thinner buccal plates to greater bone dimensional reductions at immediate implant sites.
+53
+, 
+54
+ A systematic review further highlighted that implant sites with an initial BT of <1.5 mm are more susceptible to crestal bone loss and mucosal recession.
+55
+ However, some studies have not observed a significant association between thin buccal plates and increased bone loss following IIP.
+56
+, 
+57
+ In this study, thicker buccal plates were generally associated with wider ridges, which experienced more absolute volumetric bone loss but not more relative volumetric bone loss. This indicates that sites with wider ridges at baseline lost more overall bone volume but did not necessarily have a larger proportionate bone loss. These findings align with those of previous studies.
+33
+, 
+58
+ The variability in reported impacts of the BT on bone dimensional changes may stem from different study designs and analytic methods. In this study, bovine bone grafts were placed in the residual defect around the implant, which has been shown to mitigate bone resorption following IIP.
+5
+, 
+10
+, 
+52
+, 
+59
+ This use of bone grafts might compensate for the clinical effects of thin buccal plates.
+
+Additionally, this study found that the HDD was a significant factor positively associated with absolute volumetric bone loss in the coronal segment. Similar to BT, a wider HDD was associated with greater ridge width but did not have a significant impact on relative volumetric bone loss. These results were driven by the anatomical relevance between HDD, BT, and ridge width and did not suggest that a wider HDD directly contributes to increased bone loss. The clinicians should not intentionally place a wide implant or place the implant toward the buccal plate to minimize HDD as this could lead to increased bone loss due to a violation of biological width.
+5
+
+Several studies have reported an association between thin soft tissue thickness and greater peri‐implant bone loss at immediate implant sites.
+41
+, 
+60
+, 
+61
+ However, other studies have not demonstrated such an association,
+62
+, 
+63
+ consistent with the present study's findings. Our results indicate that baseline soft tissue thickness was not associated with bone dimensional changes, and interventional STA did not effectively reduce bone loss at immediate implant sites. To be noted, variations in soft tissue thickness measurement locations and methods may lead to inconsistent results in the literature.
+64
+, 
+65
+ These findings underscore the need for further studies to validate the link between thin soft tissue and increased peri‐implant bone loss.
+
+Interestingly, another peri‐implant phenotype, keratinized tissue width, emerged as a significant factor influencing relative bone dimensional changes in this study. With a linear relationship, the 1mm increase in keratinized tissue width was associated with approximately 2.4% less reduction in the coronal third of the baseline buccal bone dimension. Since the cases in this study had keratinized tissue widths ranging from 3 to 7 mm, these results might not apply to cases with a narrower keratinized tissue width and should be interpreted with caution. While previous studies have highlighted the importance of adequate keratinized tissue width for peri‐implant health,
+38
+ its protective role in bone remodeling following IIP requires further investigation.
+
+The existing literature examining the volumetric bone changes around implants, especially immediate implants, remains limited.
+17
+, 
+18
+, 
+19
+, 
+20
+ Lim et al. (2020) assessed the volumetric bone dimensional changes around implants by comparing two specific cylindrical volumes obtained from computed tomography (CT) imaging: one centered around the implant axis and another for error correction. The change in bone volume was determined by counting the number of bone voxels based on the Hounsfield unit measurement. However, CT imaging exposes the patient to higher radiation doses compared to CBCT. Villarinho et al. (2018) used a stereolithography (STL) modeling approach by overlapping 3D models of peri‐implant bone, while Crespi et al. (2019) and Chang et al. (2022) employed voxel detection techniques for volumetric analysis.
+
+The current volumetric protocol was optimized based on our group's previous method,
+19
+ which employs gray‐value thresholding to differentiate between hard and soft tissues. This approach integrates precise measurements from actual implant dimensions to minimize scattering effects and incorporates a streamlined workflow within a single image analysis software platform. This study revealed significant variations between volumetric and linear CBCT measurements of bone dimensional changes. This suggests that linear measurements may not fully represent volumetric changes, emphasizing the value of volumetric analysis for comprehensive evaluations of bone dimensional changes.
+
+Furthermore, changes in volumetric bone dimensions and soft tissue contours were not strongly correlated in this study. Clinically, this aligns with observations that soft tissue contour does not always reflect underlying bone dimensions. Interestingly, in the control group, an inverse relationship was observed between volumetric bone and soft tissue measurements, contrasting with the correlation relationships in the STA groups. This discrepancy highlights the value of CBCT in accurately evaluating bone conditions. However, differences in measurement methods for bone dimensions and soft tissue contour may have introduced bias, necessitating further research to clarify these relationships at immediate implant sites.
+
+This study has some limitations. Despite the use of a single calibrated clinician and careful selection of ROI to minimize variability, scattering artifacts, and noises in the images still posed challenges for precise measurements in certain cases. Two 6‐month follow‐up scans were taken using a different CBCT machine, which could result in measurement discrepancies. However, the same voxel size and standardized measurement protocol should minimize these effects. Additionally, this study only included CBCT assessments up to 6 months post implant placement due to the original study design. Long‐term radiographic follow‐up and subsequent analysis are needed to provide a more comprehensive understanding of the impact of STA on bone and soft tissue changes at immediate implant sites. Since the power analysis was performed for the primary outcome (soft tissue contour changes), this study could be underpowered for detecting bone dimensional differences between the groups.
+
+## CONCLUSION
+
+This study demonstrated that STA did not significantly affect bone dimensional loss at 6 months. A thicker buccal plate, often associated with a wider bony ridge, was significantly associated with greater absolute bone loss in the coronal segment. Additionally, linear measurements of buccal bone dimensional changes may not adequately capture the entirety of volumetric changes. Changes in soft tissue contour may not necessarily reflect changes in underlying bone dimension at immediate implant sites. These findings highlight the need for further research to better understand the interplay between hard and soft tissue alterations following IIP. Volumetric analysis, offering a more comprehensive approach to assessing tissue remodeling, represents a valuable tool for further investigation.
+
+## AUTHOR CONTRIBUTIONS
+
+Mary Jung, Chi‐Ching Chang, Srinivas Ayilavarapu, and Chun‐Teh Lee have made substantial contributions to the conception and design of the study. Mary Jung, Duong Tran, Chi‐Ching Chang, Sung K. Kim, Yosuke Tsukiboshi, Seiko Min, and Chun‐Teh Lee have been involved in data collection and data analysis. Mary Jung, Duong Tran, Sung K. Kim, Seiko Min, Srinivas Ayilavarapu, and Chun‐Teh Lee have been involved in data interpretation, drafting the manuscript, and revising it critically. All authors have given final approval of the version to be published.
+
+## CONFLICT OF INTEREST STATEMENT
+
+All authors declared no potential conflicts of interest with respect to the research, authorship, and/or publication of this article.
+
+## Supporting information
