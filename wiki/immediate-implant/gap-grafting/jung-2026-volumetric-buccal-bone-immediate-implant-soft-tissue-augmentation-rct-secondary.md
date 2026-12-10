@@ -18,8 +18,6 @@ tags: [immediate-implant, soft-tissue-augmentation, SCTG, acellular-dermal-matri
 relations:
   - type: extends
     target: lambert-2025-soft-tissue-augmentation-immediate-implant-sr
-  - type: refines
-    target: sanz-2017-bone-graft-gap-immediate-implant-rct
 ---
 
 > [!note] Evidence level
