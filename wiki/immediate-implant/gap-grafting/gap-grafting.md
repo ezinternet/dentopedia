@@ -2,7 +2,7 @@
 title: "즉시식립·간극이식·GBR — gap-grafting"
 authors: navigation
 year: 2026
-date: 2026-10-24
+date: 2026-12-10
 doi: N/A
 source: navigation
 category: immediate-implant/gap-grafting
@@ -15,20 +15,20 @@ tags: [navigation, category-index, gap-grafting]
 > [!summary] 한국어 핵심요약
 > - **분야**: 즉시식립·간극이식·GBR
 > - **범위**: Jumping-gap/buccal-gap management & GBR at IIP — bone-substitute (xenograft/alloplast/BSM) & collagen gap grafting, PRF/CGF and barrier-membrane/Ti-mesh GBR, buccal-dehiscence/defect correction (SPAL, BioARP, vestibular socket therapy, tuberosity block/IDR), ≥2 mm jump-space grafting thresholds, mem…
-> - **수록 논문**: 21편
+> - **수록 논문**: 24편
 
 ## Three-line Summary
 
 **Scope**: Jumping-gap/buccal-gap management & GBR at IIP — bone-substitute (xenograft/alloplast/BSM) & collagen gap grafting, PRF/CGF and barrier-membrane/Ti-mesh GBR, buccal-dehiscence/defect correction (SPAL, BioARP, vestibular socket therapy, tuberosity block/IDR), ≥2 mm jump-space grafting thresholds, membrane wound-management
-**Indexed papers**: 21 papers in `wiki/immediate-implant/gap-grafting/`.
+**Indexed papers**: 24 papers in `wiki/immediate-implant/gap-grafting/`.
 
 ## 세줄요약
 
 **분야**: 즉시식립·간극이식·GBR
-**수록 논문**: 21편
+**수록 논문**: 24편
 **하위 카테고리**: 없음
 
-## Papers in this Category (21)
+## Papers in this Category (24)
 
 | Paper |
 |---|
@@ -40,6 +40,9 @@ tags: [navigation, category-index, gap-grafting]
 | [[foad-2026-clinical-and-radiographic-evaluation-of|Clinical and radiographic evaluation of natural bovine bone with hyaluronic acid on osseointegration of immediate implants: a randomized clinical study]] |
 | [[greenstein-2013-managing-buccal-gap-immediate-implant|Managing the Buccal Gap and Plate of Bone: Immediate Dental Implant Placement]] |
 | [[grenzi-2026-spal-peri-implant-bone-dehiscence-iip|Subperiosteal peri-implant augmented layer to correct bone dehiscence at immediate implant placement]] |
+| [[jung-2026-volumetric-buccal-bone-immediate-implant-soft-tissue-augmentation-rct-secondary|Volumetric buccal bone alterations at immediate implant sites with or without soft tissue augmentation: A 6-month assessment]] |
+| [[liu-2019-reactive-soft-tissue-primary-closure-posterior|Prospective Cohort: Immediate Implant in Posterior Compromised Sockets With Reactive Soft Tissue as Primary Wound Closure]] |
+| [[liu-2022-reactive-soft-tissue-primary-closure-2year|Use of Reactive Soft Tissue for Primary Wound Closure During Immediate Implant Placement: A Two-Year Retrospective Study]] |
 | [[liu-2023-collagen-immediate-implant-soft-hard-tissue-sr-ma|Influence of using collagen on the soft and hard tissue outcomes of immediate dental implant placement: A systematic review and meta-analysis]] |
 | [[mansouri-2025-flapless-immediate-implant-bone-grafting-sr-ma|Flapless Immediate Implant Placement With and Without Bone Grafting: A Systematic Review and Meta-Analysis]] |
 | [[meijer-2024-immediate-implant-bony-defect-10year-rct|Immediate single-tooth implant placement in bony defect sites: A 10-year randomized controlled trial]] |
