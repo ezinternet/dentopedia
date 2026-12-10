@@ -658,6 +658,7 @@ tags: []
 - [[pdrn/jeong-2026-polydeoxyribonucleotide-promotes-longitudinal-bone-growth]] — In vivo·기전 (Molecules 2026, 수컷 ICR 마우스 n=30, 경구 PDRN 5주): **비치과 cross-domain** 성장판 연구 — ZM241385가 A2AR 개입 확인, 간 JAK2-STAT5/IGF-1↑·혈청 IGF-1↑(GH·IGFBP-3 불변)·체장·성장판 두께·micro-CT 개선; 치과 위키에서는 기전 참고용, 전신 종장 성장을 치조골·임플란트 재생으로 외삽 금지.
 
 ## 즉시식립 (Immediate Implant)
+- [[immediate-implant/infected-socket/wang-2026-immediate-vs-delayed-implant-periodontitis-ma]] — Wang 2026 · SR+MA (RCT 9편, 중증 치주염·잔존골높이 ≥4mm; 초록만 확보): 즉시 vs 지연 식립 — PD MD 0.32 (0.21~0.43, 즉시군이 더 높음), mSBI MD 0.29, mPLI MD 0.61, 심미점수 MD 1.80/2.42/1.65 (3/6/12개월), 성공률 RR 1.74 (1.30~2.34) — 단, 초록이 결과(유의차)와 결론(차이 없음)에서 모순되고 RR 방향·지수 방향 불명확, 이질성·RoB·GRADE 없음 (DOI 10.1016/j.jormas.2025.102697)
 - [[immediate-implant/esthetic-soft-tissue/qian-2026-individualized-healing-pink-esthetics-immediate-single-implants-sr-ma]] — Qian 2026 · SR+MA (20편 포함·12편 통합; 즉시 단일 임플란트에서 해부학적 힐링 어버트먼트·임시수복물 vs 원통형): 1년 PES MD +2.54 (95% CI 1.12~3.96, 7편·340개), 생존율(>99%)·MBL·만족도 차이 없음; 해부학적 어버트먼트와 임시수복물이 합쳐져 개별 효과 분리 불가, 초록만 확보 (Periodontol 2000)
 - [[immediate-implant/esthetic-soft-tissue/mahramli-2026-immediate-implant-provisionalization-soft-hard-tissue-sr]] — Mahramli 2026 · SR (RCT 7편, 356명, 추적 ≥12개월, GRADE, 초록만 확보): 즉시식립 시 CTG는 협측 중앙 점막퇴축 0.8mm 감소(5년, 중등도); 즉시 임시수복 vs 단독 일관된 차이 없음(낮음~매우 낮음); 무판 이점은 3개월뿐, 12개월 소실 (JoVE)
 - [[immediate-implant/esthetic-soft-tissue/briggs-2026-long-term-aesthetic-outcomes-immediate-early-implants-anterior-maxilla-sr]] — Briggs 2026 · SR (15편, 상악 전치부 Type 1·2 단일 임플란트, 평균 추적 ≥5년): 협측 퇴축 0.15 ±0.27 mm, 진행성 퇴축(>1 mm) 12.17%, 심미 실패 2.83%; Type 1 vs 2 직접 비교 연구 없음, 초록만 확보 (2026)
@@ -2377,6 +2378,7 @@ tags: []
 - [[endodontics/teles-2024-gutta-percha-points-mrsa-mssa-contamination]] — In-vitro: 1.9% of in-use GP points MRSA/MSSA-contaminated, NaOCl clears all
 
 ## 근관치료 — 근관외과·기타 (Endodontics: Periapical Surgery / Protocols)
+- [[endodontics/elmsmari-2026-autotransplantation-vs-immediate-implant-posterior-sr-ma]] — Elmsmari 2026 · sr+ma (코호트 13편: 즉시식립 7편 n=153 vs 성숙치 자가치아이식 6편 n=189, **초록 전용**) · **구치부 복구불가 치아 — 자가치아이식 vs 즉시 임플란트 간접 비교**: 12개월 성공률 97.0% vs 95.9% (P=.880), 36개월 97.0% vs 90.3% (P=.217) 모두 비유의 — 단 RCT 없음·소표본·CI 100%까지 닿아 **비유의≠동등**. 36개월 교두 피개(cuspal coverage)가 유의한 예후인자 (P=.015), 와이어 고정은 경계 수준 부정 연관 (P=.081) (DOI 10.1016/j.joen.2026.09.009)
 - [[endodontics/visit-protocol/vertucci-2026-single-vs-multiple-visit-endodontics-umbrella]] — Umbrella SR (J Dent 2026): single- vs multiple-visit RCT — post-op pain, flare-up rate, periapical healing
 - [[endodontics/he-2026-hemostatic-agents-periapical-surgery-sr-ma]] — SR+MA (J Endod 2026): hemostatic agents (epinephrine/ferric sulfate/AlCl₃/bone wax/TXA) in periapical surgery — bleeding control, healing
 - [[endodontics/zamparini-2026-postop-pain-endodontic-instrumentation-irrigation-obturation-umbrella]] — Zamparini 2026 · sr+ma(umbrella, 25 SR+MA: 세정9·기구조작8·충전8, PMC 풀텍스트) · 저농도 NaOCl·세정활성화·근관냉동요법→단기 POP↓; rotary가 reciprocating/manual보다 대체로(비일관) POP↓; 실러 유형간 POP 차이 없음 — 충전영역 CCA 17.6%(매우 높은 중복) (DOI 10.3390/jcm15124775)
