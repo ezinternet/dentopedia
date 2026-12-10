@@ -3,6 +3,7 @@ title: "Accuracy of Static, Dynamic, and Robotic Guided Surgery in Immediate Imp
 authors: Nava P, Sabri H, Hazrati P, Nava C, Saleh MHA, Wang HL
 year: 2026
 doi: 10.1111/clr.70100
+pmid: "41714848"
 journal: "Clinical Oral Implants Research 37(5):525-542"
 category: [digital-workflow]
 pdf_path: /Users/oracleneo/llm-wiki/papers/nava-2026-guided-surgery-immediate-implant-accuracy-nma.pdf
