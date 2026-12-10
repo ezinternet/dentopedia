@@ -86,7 +86,6 @@ Bayesian NMA of 21 studies (1013 implants) on short-term PES-SO that separates s
 
 - [[immediate-implant/socket-shield/lu-2025-socket-shield-conventional-aesthetic-meta]] — pairwise SR+MA, SST vs conventional IIP (PES +1.25); this NMA reaches the same direction and splits SST by gap protocol
 - [[immediate-implant/socket-shield/ji-2025-socket-shield-conventional-network-ma]] — earlier NMA, SST vs conventional approaches by timing; different node definition
-- [[immediate-implant/socket-shield/ji-2025-socket-shield-vs-conventional-esthetic-nma]] — abstract-only NMA, SST vs conventional IIP
 - [[immediate-implant/socket-shield/gharpure-2022-socket-shield-conventional-implant-sr-ma]] — pairwise SR+MA
 - [[immediate-implant/gap-grafting/seyssens-2022-immediate-implant-socket-grafting-sr-ma]] — jumping-gap grafting in conventional IIP (soft/hard tissue)
 - [[overviews/socket-shield-technique-overview]] — synthesis page
