@@ -55,7 +55,7 @@ Four databases, RCTs from 2015, at least 12 months follow-up, single implants wi
 - CTG: 0.8 mm less mid-buccal recession at 5 years (longest trial); no consistent improvement in soft tissue volume, buccal bone, or esthetic scores.
 - Flapless: less mesial/distal recession at 3 months; no difference at 12 months.
 - Survival 90-100%; peri-implant disease reported by only two trials.
-- Caveats: abstract-only, no CIs, search-date wording ("October 2026") inconsistent with publication date.
+- Caveats: abstract-only, no CIs, searches dated October 1 and 10, 2026, with publication on 2026-11-24 (about 6 weeks later; fast but not impossible, so no error assumed).
 
 ## Related Papers
 

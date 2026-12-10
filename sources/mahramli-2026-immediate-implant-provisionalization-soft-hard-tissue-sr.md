@@ -64,7 +64,7 @@ IIPP는 IIP 대비 협측 중앙 점막 수준·변연골 수준·심미 점수�
 
 - abstract-only — full text not retrieved; JoVE is a video-article journal and methods beyond the abstract are not inferred.
 - The 0.8 mm CTG figure comes from a single trial at 5 years, not a pooled estimate; CI not reported in the abstract.
-- source-data-issue: search dates "October 1 and 10, 2026" vs publication 2026-11-24 (possible typo or very fast publication; not corrected).
+- source-data-issue: search dates "October 1 and 10, 2026" vs publication 2026-11-24 (about 6 weeks before publication; fast but plausible, not corrected).
 - Heterogeneity in trial design (flap/flapless, graft materials, timing) is implied by three separate comparisons; each rests on few trials.
 - Peri-implant health could not be assessed (only two trials reported it). Authors call for well-designed long-term RCTs.
 
