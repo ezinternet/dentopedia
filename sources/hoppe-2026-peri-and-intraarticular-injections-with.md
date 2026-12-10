@@ -81,7 +81,7 @@ No quantitative pooling was performed and the conclusion is explicitly negative:
 
 **Bottom line (Conclusions)**: evidence "remains preliminary and highly heterogeneous"; studies evaluated autologous blood, dextrose and sclerosing agents and generally reported reduced recurrence; "the current evidence does not permit conclusions regarding comparative effectiveness or support broad clinical recommendations."
 
-## 5. Limitations and Future Work
+## Limitations and Future Work
 
 - **Stated**: heterogeneity across design, population, agent, technique, site, follow-up and outcome definitions precluded quantitative synthesis; most primary studies small and non-comparative; inconsistent terminology (recurrent vs habitual dislocation vs subluxation vs hypermobility); the immobilisation exclusion narrowed clinical scope and may have introduced selection bias.
 - **Stated**: no high-quality comparative trials of injectables versus surgery or standardised conservative care; prospective controlled studies with standardised protocols and clearly defined recurrent-dislocation populations are needed.
