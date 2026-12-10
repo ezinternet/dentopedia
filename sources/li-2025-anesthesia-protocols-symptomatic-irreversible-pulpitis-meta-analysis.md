@@ -98,6 +98,14 @@ Egger test P = 0.461 > 0.05 → no significant publication bias; funnel plot sym
 - Articaine mechanism: thiophene ring → higher lipid solubility → better tissue penetration; BUT in acute pulpitis, diffusion advantage partially counteracted by "bone barrier collapse—high clearance—low threshold blockage" triple effect
 - Practical implication: consider articaine BI after IANB for SIP, or supplemental IOI/ILI
 
+## Limitations
+
+- **Stated — certainty**: the articaine estimate (OR 4.18) was downgraded to moderate certainty for imprecision (only 5 studies, wide CI) and the 2% lidocaine estimate (OR 3.94) for minor inconsistency (one trial found no difference); the two agents' CIs overlap, so "articaine highest" is not a statistically established superiority.
+- **Comparator and pooling (editorial observation)**: the denominator "conventional treatment" is IANB with 2% lidocaine alone, while the pooled "modified protocols" arm combines many different interventions (supplemental infiltration, volume changes, adjuvants such as mannitol, bupivacaine, intraligamentary/intrapulpal routes), so OR 3.34 is an average across non-equivalent strategies, not an estimate for any one protocol.
+- **Trial size and geography**: included trials are small (roughly 15–56 per arm, one with 152) and several subgroup estimates are country-based (Iran, US, India); country subgroups are not independent of intervention type.
+- **Two pooled values reported**: random-effects OR 3.34 and fixed-effect OR 3.79 both appear in the held text; the abstract's headline is 3.34.
+- **Outcome**: success is defined clinically (adequate pain control, stable vital signs, no marked stress response) rather than by a uniform objective test.
+
 ## Relation to Existing Wiki
 
 - **Gong 2026** ([[gong-2026-articaine-lidocaine-dental-anesthesia-meta-analysis]]): Larger MA (36 RCTs) showing articaine vs lidocaine success rates equivalent in nerve blocks — consistent with this study's overlapping CIs
