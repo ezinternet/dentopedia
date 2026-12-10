@@ -2,7 +2,7 @@
 title: "즉시식립·소켓실드 — socket-shield"
 authors: navigation
 year: 2026
-date: 2026-11-22
+date: 2026-12-11
 doi: N/A
 source: navigation
 category: immediate-implant/socket-shield
@@ -15,20 +15,20 @@ tags: [navigation, category-index, socket-shield]
 > [!summary] 한국어 핵심요약
 > - **분야**: 즉시식립·소켓실드
 > - **범위**: Socket-shield technique / partial extraction therapy (PET) — root/dentin shield to preserve buccal bone; survival/MBL/PES vs conventional, complications/failure, FEA stress, reviews/SR-MA
-> - **수록 논문**: 25편
+> - **수록 논문**: 26편
 
 ## Three-line Summary
 
 **Scope**: Socket-shield technique / partial extraction therapy (PET) — root/dentin shield to preserve buccal bone; survival/MBL/PES vs conventional, complications/failure, FEA stress, reviews/SR-MA
-**Indexed papers**: 25 papers in `wiki/immediate-implant/socket-shield/`.
+**Indexed papers**: 26 papers in `wiki/immediate-implant/socket-shield/`.
 
 ## 세줄요약
 
 **분야**: 즉시식립·소켓실드
-**수록 논문**: 25편
+**수록 논문**: 26편
 **하위 카테고리**: 없음
 
-## Papers in this Category (25)
+## Papers in this Category (26)
 
 | Paper |
 |---|
@@ -36,6 +36,7 @@ tags: [navigation, category-index, socket-shield]
 | [[atef-2021-socket-shield-xenograft-immediate-implant-rct|Socket shield vs xenograft around immediate implants in esthetic zone: RCT]] |
 | [[badawy-2026-socket-shield-delayed-ridge-change-rct|Randomized controlled trial of socket shield technique for ridge preservation without immediate implant placement]] |
 | [[blaschke-2020-socket-shield-technique-critical-review|The socket-shield technique: a critical literature review]] |
+| [[cosola-2026-socket-shield-vs-conventional-immediate-implant-sr|Clinical, radiographic, and esthetic outcomes of the socket shield technique versus conventional postextraction implant placement: A systematic review]] |
 | [[durrani-2020-socket-shield-esthetic-success-jisp|Socket shield: An esthetic success?]] |
 | [[durrani-2025-socket-shield-conventional-maxillary-rct|Comparative evaluation of conventional and socket-shield techniques on maxillary esthetics following immediate implant placement in fresh extraction sockets: A randomized controlled trial]] |
 | [[fang-2025-socket-shield-ai-bibliometric-analysis|Socket shield technique in implant dentistry: An AI-based bibliometric analysis]] |
