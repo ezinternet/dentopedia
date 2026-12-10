@@ -2,7 +2,7 @@
 title: "Zirconia Types — 3Y vs 4Y vs 5Y vs UHTZ Clinical Selection"
 authors: Synthesis (Damian Lee)
 year: 2026
-date: 2026-12-09
+date: 2026-12-10
 doi: N/A
 source: N/A
 category: overviews
@@ -25,7 +25,7 @@ tags: [dental-materials, zirconia, 3y-tzp, 4y-psz, 5y-psz, uhtz, monolithic, tra
 > - 축④ 대합치 마모: 단일체 Zr 마모는 임상 허용, 연마(polishing) < 유약(glazing)의 역설 — 유약 표면이 첫 layer 마모 후 거친 표면 노출(Steiner 2024). Zr < 금속도재·장석도재, 단 **LDS보다 적지 않음**(León Velastegui 2022: Zr 0.2574 vs LDS 0.0189 μm; Lawson 2014 연마 시 대등). Grade 간 차이는 표면처리에 비해 작음. 상세·교정 근거는 [[overviews/zirconia-antagonist-enamel-wear-overview]].
 > - 임상: 모든 grade 시적 후 occlusal 조정 → 연마 마감(유약 회피), 인계받은 유약 보철 조정부는 재폴리싱.
 > - 축⑤ 접착: 모든 grade 공통 APC(Air-abrasion 50µm Al₂O₃ 1-2 bar + MDP primer + resin cement). 5Y-PSZ도 cubic이지만 hydroxyl group 노출로 MDP 화학결합 유지(Comba 2021) — "5Y는 cubic이라 MDP 약하다"는 오판. 상세 SOP는 ladder 축 1 위임.
-> - 한국 가용성: Katana(STML/UTML, 전치부 1순위), IPS e.max ZirCAD(Prime 4Y·MT Multi·LT 3Y), BruxZir(수입 monolithic 3Y/4Y), 국산(DDS·HASS 등 3Y-TZP 후방부).
+> - 한국 가용성: Katana(STML/UTML, 전치부 1순위), IPS e.max ZirCAD(Prime 3Y/5Y 조성 그라디언트·MT Multi 4Y/5Y·MT 4Y·LT 3Y), BruxZir(수입 monolithic 3Y/4Y), 국산(DDS·HASS 등 3Y-TZP 후방부).
 > - 다층 지르코니아 (Bakitian 2026 SR, 실험실 58편): 조성 그라디언트가 셰이드 그라디언트보다 대체로 유리하나 확정적 우월성 없음 — multilayer 강도는 제품 설계에 따라 다름.
 > - 확신도: 축①~④ = 근거강함(재료과학·SR+MA·umbrella·5y), 축⑤ 접착 = 합의수준(in vitro 중심, 임상 RCT 부족), 한국 가용성 = 미검증.
 > - 2026 임상 데이터 보강: 지르코니아 단관 생존 92.9–98.7% (≤10년, Ma 2026 SR+MA, GRADE 매우 낮음); 후방 임플란트 FDP에서 monolithic Zr 칩핑 0% vs PFM 13%/Ti-세라믹 11% (Pachiou·Kowar 2026 RCT, 유의성 없음); 후방 임플란트 단관 Zr vs 리튬디실리케이트 (Lithium Disilicate, LS) 3년 비열등 (Yi 2026) — 이들 연구는 grade 비층화이므로 grade 선택 근거가 아니라 monolithic vs veneered 선택 근거. [확인]
@@ -193,7 +193,7 @@ grade별 강도 spectrum(축 1)은 in vitro 중심이므로, 최신 임상 데�
 ## 한국 임상 환경 조정 사항
 
 - **Katana (Kuraray)** — STML (Super Translucent Multi-Layered, 4Y/5Y gradient) · UTML (Ultra Translucent ML) 가용. STML 전치부 1순위.
-- **IPS e.max ZirCAD** (Ivoclar) — Prime (4Y), MT Multi (gradient), LT (3Y). Multilayer 매칭 우수.
+- **IPS e.max ZirCAD** (Ivoclar) — Prime (3Y/5Y 조성 그라디언트: 3Y-TZP dentin ~56% · 전이층 ~25% · 5Y enamel ~19%), Prime Esthetic (4Y/5Y), MT Multi (4Y/5Y 조성 그라디언트), MT (4Y 단색), LT (3Y 단색). 출처: [[dental-materials/zirconia/khabadze-2025-artificial-aging-cubic-tetragonal-phase-zirconia]] (층 비율), [[inlay/al-fodeh-2026-monolithic-zirconia-inlays-cement-aging]], [[inlay/spitznagel-2025-multilayer-zirconia-partial-coverage-fatigue]] (Prime Esthetic), [[dental-materials/zirconia/bakitian-2026-multilayer-zirconia-mechanical-properties-factors-sr]] (포함 연구 표의 제품별 조성). 2026-12-10 교정: 이전 "Prime (4Y)" 표기는 오류. Multilayer 매칭 우수 [미검증].
 - **BruxZir** (Glidewell, US) — 한국 수입. monolithic 3Y/4Y. 비용 합리적.
 - **국산 (DDS, HASS 등)** — 3Y-TZP 후방부 합리적 옵션. 5Y 가용성 lab 따라 다름.
 - 두께 1.0-1.5 mm preparation 결정 — preparation 시 ditto / chamfer / shoulder 선택은 lab 과 사전 협의.
