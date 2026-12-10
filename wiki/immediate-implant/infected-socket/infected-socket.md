@@ -2,7 +2,7 @@
 title: "즉시식립·감염치조부 — infected-socket"
 authors: navigation
 year: 2026
-date: 2026-09-29
+date: 2026-12-11
 doi: N/A
 source: navigation
 category: immediate-implant/infected-socket
@@ -15,20 +15,20 @@ tags: [navigation, category-index, infected-socket]
 > [!summary] 한국어 핵심요약
 > - **분야**: 즉시식립·감염치조부
 > - **범위**: IIP into infected/compromised extraction sockets — periapical/endodontic pathology (acute vs chronic) & periodontitis-compromised sites; decontamination + antibiotic protocols, immediate provisionalization in infected zones, survival/MBL/WKG vs non-infected controls; acute-purulent/sinus-perforation…
-> - **수록 논문**: 22편
+> - **수록 논문**: 23편
 
 ## Three-line Summary
 
 **Scope**: IIP into infected/compromised extraction sockets — periapical/endodontic pathology (acute vs chronic) & periodontitis-compromised sites; decontamination + antibiotic protocols, immediate provisionalization in infected zones, survival/MBL/WKG vs non-infected controls; acute-purulent/sinus-perforation contraindication threshold.
-**Indexed papers**: 22 papers in `wiki/immediate-implant/infected-socket/`.
+**Indexed papers**: 23 papers in `wiki/immediate-implant/infected-socket/`.
 
 ## 세줄요약
 
 **분야**: 즉시식립·감염치조부
-**수록 논문**: 22편
+**수록 논문**: 23편
 **하위 카테고리**: 없음
 
-## Papers in this Category (22)
+## Papers in this Category (23)
 
 | Paper |
 |---|
@@ -53,4 +53,5 @@ tags: [navigation, category-index, infected-socket]
 | [[rathi-2025-immediate-implant-placement-chronic-periradicular|Immediate implant placement in a chronic periradicular resorptive lesion: A case report of timely restoration and successful outcomes]] |
 | [[saijeva-2020-immediate-implant-placement-non-infected-sockets|Immediate Implant Placement in Non-Infected Sockets versus Infected Sockets: a Systematic Review and Meta-Analysis]] |
 | [[tabrizi-2020-dental-implant-survival-postoperative-infection|Dental Implant Survival after Postoperative Infection]] |
+| [[wang-2026-immediate-vs-delayed-implant-periodontitis-ma|Meta-analysis comparing the outcomes of immediate versus delayed implant placement under periodontitis conditions]] |
 | [[zhang-2024-immediate-implant-chronic-apical-infected-posterior|Immediate implantation of simple taper retentive implants in chronic apical infected teeth in the posterior region: a 5-year clinical observation]] |
