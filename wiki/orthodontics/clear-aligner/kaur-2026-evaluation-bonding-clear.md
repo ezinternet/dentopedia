@@ -128,6 +128,13 @@ Key: On LD, air abrasion produces the highest Ra but HFA produces the highest SB
 4. **All protocols**: Use packable composite (Z350) over flowable; isolate well when using HFA (rubber dam)
 5. **HFA safety**: Highly corrosive — caution; gingival barrier mandatory
 
+## Limitations
+
+- **Stated (authors)**: few eligible studies (9); only 3 databases searched (PubMed, Web of Science, Scopus); English-only; grey literature excluded; only lithium disilicate, zirconia, 3D-printed resin and bis-acryl substrates covered.
+- **Evidence type**: all included reports are in vitro, so extrapolation to clinical attachment survival must be cautious; heterogeneity precluded meta-analysis, so synthesis is narrative only.
+- **Risk of bias (QUIN)**: 2 of 9 studies (Alhunayni 2025, Nguyen 2025) were rated medium risk; the rest low risk.
+- **Interpretive caution**: higher surface roughness did not map onto higher bond strength (non-linear), so roughness alone should not be used as a surrogate for bond performance.
+
 ## Related Papers
 
 - [[orthodontics/clear-aligner/jedlinski-2023-attachments-orthodontic-aligner-comprehensive-sr]] — comprehensive SR (26 studies) on composite aligner attachments: shape/design efficacy on natural teeth; complementary — covers natural enamel bonding
