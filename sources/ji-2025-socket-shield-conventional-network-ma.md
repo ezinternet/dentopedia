@@ -2,7 +2,8 @@
 title: "Comparative effectiveness of the socket shield technique versus conventional implantation approaches in the esthetic zone: A systematic review and network meta-analysis"
 authors: Shumin Ji, Ying Min, Yixuan Zhang, YanYan Luo, Haiou Sun, Can Cao
 year: 2025
-doi: 10.1016/j.prosdent.2025.xx.xxx
+doi: 10.1016/j.prosdent.2025.08.043
+pmid: "40940267"
 journal: Journal of Prosthetic Dentistry (online ahead of print)
 category: [immediate-implant/socket-shield]
 pdf_path: /Users/oracleneo/llm-wiki/papers/ji-2025-socket-shield-conventional-network-ma.pdf
@@ -63,3 +64,7 @@ esthetic zone — multi-intervention network MA로 효과 비교, 임플란트 �
 - **Network MA**: 다수 intervention 동시 비교 통계 method
 - **Esthetic zone**: 전치부 (특히 상악 anterior)
 - **PES**: Pink Esthetic Score
+
+## Provenance Note (2026-12-11)
+
+DOI placeholder replaced with the real DOI and PMID 40940267 (PubMed). A duplicate abstract-only page with a mis-stated title (`ji-2025-socket-shield-vs-conventional-esthetic-nma`) was merged into this one; its numbers were taken from the held PDF and PubMed abstract, not from the duplicate.
