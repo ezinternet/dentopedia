@@ -11,7 +11,7 @@ source_url: null
 ---
 ## Why Ingested
 
-Abstract-only RCT evaluating socket shield technique for ridge preservation **without** immediate implant placement (delayed context). Added to distinguish from immediate-implant socket-shield literature and to relate to existing syntheses [[immediate-implant/socket-shield/ji-2025-socket-shield-conventional-network-ma]] and [[immediate-implant/socket-shield/ji-2025-socket-shield-vs-conventional-esthetic-nma]].
+Abstract-only RCT evaluating socket shield technique for ridge preservation **without** immediate implant placement (delayed context). Added to distinguish from immediate-implant socket-shield literature and to relate to existing syntheses [[immediate-implant/socket-shield/ji-2025-socket-shield-conventional-network-ma]].
 
 ## Three-line Summary
 
@@ -55,7 +55,6 @@ Modified socket shield sites lost significantly less buccal wall height and ridg
 ## 6. Related Work
 
 - [[immediate-implant/socket-shield/ji-2025-socket-shield-conventional-network-ma]]
-- [[immediate-implant/socket-shield/ji-2025-socket-shield-vs-conventional-esthetic-nma]]
 
 ## 7. Glossary
 
