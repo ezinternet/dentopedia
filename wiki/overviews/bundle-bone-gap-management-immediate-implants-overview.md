@@ -1,6 +1,6 @@
 ---
 title: "Bundle Bone, Gap Management, and Immediate Implants — Periospot Article Overview (2026 Update)"
-date: 2026-11-17
+date: 2026-12-10
 category: [overviews]
 evidence_level: synthesis
 tags: [bundle-bone, immediate-implant, gap-management, buccal-plate, extraction-socket, socket-shield, connective-tissue-graft, ridge-preservation, jumping-gap, esthetic-zone, overview]
@@ -128,6 +128,7 @@ Use these ingested/compiled pages to cross-check and deepen claims from the exte
 - [[overviews/socket-shield-technique-overview]] — SST evidence synthesis in this wiki.
 - [[immediate-implant/gap-grafting/greenstein-2013-managing-buccal-gap-immediate-implant]] — buccal gap management (related downstream reference noted in buccal-plate overview).
 - [[bone-regeneration/ridge-preservation/araujo-2005-dimensional-ridge-alterations-tooth-extraction]] — foundational socket-healing/resorption biology referenced by both the blog and wiki overviews.
+- [[immediate-implant/gap-grafting/jung-2026-volumetric-buccal-bone-immediate-implant-soft-tissue-augmentation-rct-secondary]] — held-evidence cross-check on Facts 6 and 8 and the >1 mm decision point. Post hoc secondary CBCT analysis of an RCT (n=45, 15/arm, 6 mo; implant–buccal-plate gap filled with bovine bone in all arms): SCTG or ADM added to a grafted gap did not reduce buccal bone volume loss vs no soft-tissue graft (coronal third −14.99 / −13.60 / −12.58 mm³, p=0.286; total −16.58 / −16.92 / −16.49%, p=0.928) — so CTG "compensates contour" in soft tissue only and does not preserve bundle/buccal bone. A thick bone morphotype predicted *larger absolute* coronal loss (β 5.099 mm³, 95% CI 2.685–7.514), a nuance to the article's ">1 mm = favorable" framing (thick plates still remodel; relative loss was not tied to thickness). Caveats: not powered for bone, CIs do not exclude ~3–5 mm³ differences, 6 months, valid only for bone-filled gaps.
 
 ## References (As Cited in the Source Article)
 
