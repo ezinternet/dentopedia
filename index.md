@@ -658,6 +658,9 @@ tags: []
 - [[pdrn/jeong-2026-polydeoxyribonucleotide-promotes-longitudinal-bone-growth]] — In vivo·기전 (Molecules 2026, 수컷 ICR 마우스 n=30, 경구 PDRN 5주): **비치과 cross-domain** 성장판 연구 — ZM241385가 A2AR 개입 확인, 간 JAK2-STAT5/IGF-1↑·혈청 IGF-1↑(GH·IGFBP-3 불변)·체장·성장판 두께·micro-CT 개선; 치과 위키에서는 기전 참고용, 전신 종장 성장을 치조골·임플란트 재생으로 외삽 금지.
 
 ## 즉시식립 (Immediate Implant)
+- [[immediate-implant/esthetic-soft-tissue/mahramli-2026-immediate-implant-provisionalization-soft-hard-tissue-sr]] — Mahramli 2026 · SR (RCT 7편, 356명, 추적 ≥12개월, GRADE, 초록만 확보): 즉시식립 시 CTG는 협측 중앙 점막퇴축 0.8mm 감소(5년, 중등도); 즉시 임시수복 vs 단독 일관된 차이 없음(낮음~매우 낮음); 무판 이점은 3개월뿐, 12개월 소실 (JoVE)
+- [[immediate-implant/esthetic-soft-tissue/briggs-2026-long-term-aesthetic-outcomes-immediate-early-implants-anterior-maxilla-sr]] — Briggs 2026 · SR (15편, 상악 전치부 Type 1·2 단일 임플란트, 평균 추적 ≥5년): 협측 퇴축 0.15 ±0.27 mm, 진행성 퇴축(>1 mm) 12.17%, 심미 실패 2.83%; Type 1 vs 2 직접 비교 연구 없음, 초록만 확보 (2026)
+- [[immediate-implant/gap-grafting/jung-2026-volumetric-buccal-bone-immediate-implant-soft-tissue-augmentation-rct-secondary]] — Jung 2026 · rct (3군 RCT NCT02864862의 사후 2차 CBCT 분석, n=45·군당 15, 즉시식립·전 군 소 유래 골이식재 gap 충전): 6개월 협측골 부피 손실 SCTG·ADM·무이식 군 간 차이 없음(치관 1/3 −14.99/−13.60/−12.58 mm³, p=0.286) — 연조직 증대로 협측골 보존 기대 불가; 두꺼운 협측골판이 절대 손실 예측, 추적 6개월·검정력 미산정 (DOI 10.1002/jper.11381)
 - [[immediate-implant/esthetic-soft-tissue/nerkar-2026-vestibular-socket-therapy-immediate-implant-sr-ma]] — Nerkar 2026 · SR+MA (7편, 통합 RCT 2편 64명): VST vs 비-VST 점막·협측골 유의차 없음(GRADE 매우 낮음), 전부 단일 연구자 네트워크
 - [[immediate-implant/chen-2004-immediate-early-placement-implants-tooth-extraction]] — Chen, Wilson & Hämmerle 2004 · narrative-review · 발치 후 즉시·조기 식립의 생물학적 근거·임상 절차·결과 리뷰 (31편, IJOMI Suppl, PMID 15635942)
 - [[immediate-implant/loading-protocol/misch-2004-rationale-immediate-load-implant-part2]] — Misch 2004 · review · 즉시부하의 생체역학 근거 (임시수복 응력 조절, 2부, 초록만)
