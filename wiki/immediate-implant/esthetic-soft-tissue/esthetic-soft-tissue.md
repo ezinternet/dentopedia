@@ -2,7 +2,7 @@
 title: "즉시식립·심미연조직 — esthetic-soft-tissue"
 authors: navigation
 year: 2026
-date: 2026-12-08
+date: 2026-12-10
 doi: N/A
 source: navigation
 category: immediate-implant/esthetic-soft-tissue
@@ -15,20 +15,20 @@ tags: [navigation, category-index, esthetic-soft-tissue]
 > [!summary] 한국어 핵심요약
 > - **분야**: 즉시식립·심미연조직
 > - **범위**: Immediate implant esthetic & soft-tissue outcomes — immediate provisionalization, connective-tissue/soft-tissue grafting (SCTG/CTG), midfacial recession & papilla, pink esthetic score, buccal-dehiscence esthetic, esthetic-zone selection criteria
-> - **수록 논문**: 79편
+> - **수록 논문**: 81편
 
 ## Three-line Summary
 
 **Scope**: Immediate implant esthetic & soft-tissue outcomes — immediate provisionalization, connective-tissue/soft-tissue grafting (SCTG/CTG), midfacial recession & papilla, pink esthetic score, buccal-dehiscence esthetic, esthetic-zone selection criteria
-**Indexed papers**: 79 papers in `wiki/immediate-implant/esthetic-soft-tissue/`.
+**Indexed papers**: 81 papers in `wiki/immediate-implant/esthetic-soft-tissue/`.
 
 ## 세줄요약
 
 **분야**: 즉시식립·심미연조직
-**수록 논문**: 79편
+**수록 논문**: 81편
 **하위 카테고리**: 없음
 
-## Papers in this Category (79)
+## Papers in this Category (81)
 
 | Paper |
 |---|
@@ -40,6 +40,7 @@ tags: [navigation, category-index, esthetic-soft-tissue]
 | [[bajaj-2025-cgf-enriched-bone-graft-iipp-rct|Comparative evaluation of immediate implant placement and provisionalization (IIPP) with and without a concentrated growth factor-enriched bone graft: A randomized controlled trial]] |
 | [[block-2009-prospective-evaluation-immediate-delayed|Prospective Evaluation of Immediate and Delayed Provisional Single Tooth Restorations]] |
 | [[bouffleur-2026-open-vs-closed-healing-immediate-implant-rct|Open vs closed healing in immediate implant placement: a randomized controlled trial]] |
+| [[briggs-2026-long-term-aesthetic-outcomes-immediate-early-implants-anterior-maxilla-sr|Long Term Clinical and Aesthetic Outcomes of Implants Placed With Immediate and Early Protocol in the Anterior Maxilla: A Systematic Review]] |
 | [[buser-2017-implant-placement-timing-post-extraction-esthetic|Implant placement post extraction in esthetic single tooth sites: when immediate, when early, when late?]] |
 | [[chan-2019-randomized-controlled-trial-compare-aesthetic|A randomized controlled trial to compare aesthetic outcomes of immediately placed implants with and without immediate provisionalization]] |
 | [[chappuis-2013-ridge-alterations-post-extraction-esthetic|Ridge Alterations Post-extraction in the Esthetic Zone: A 3D Analysis with CBCT]] |
@@ -78,6 +79,7 @@ tags: [navigation, category-index, esthetic-soft-tissue]
 | [[lambert-2025-soft-tissue-augmentation-immediate-implant-sr|Esthetic and patient-reported outcomes in immediate implants with adjunctive surgical procedures to increase soft tissue thickness/height: A systematic review]] |
 | [[li-2019-dynamic-peri-implant-soft-tissue-scan|Dynamic changes of peri-implant soft tissue after interim restoration removal during a digital intraoral scan]] |
 | [[lim-2022-immediate-implant-gbr-sctg-dog|Immediate implant placement in conjunction with guided bone regeneration and/or connective tissue grafts: an experimental study in canines]] |
+| [[mahramli-2026-immediate-implant-provisionalization-soft-hard-tissue-sr|Effects of Immediate Implant Placement and Provisionalization on Soft and Hard Tissues: A Systematic Review]] |
 | [[martins-2024-facial-bone-wall-immediate-implant-esthetic|Is the facial bone wall critical to achieving esthetic outcomes in immediate implant placement with immediate restoration? A systematic review]] |
 | [[nassani-2025-immediate-vs-delayed-implant-bony-defect-commentary|Immediate versus delayed single-tooth implant placement in bony defect sockets in the aesthetic zone: Is an intact buccal wall necessary?]] |
 | [[nechita-2026-guided-provisionalization-emergence-profile-esthetic-zone|Digitally Planned and Guide-Delivered Provisionalization for Emergence Profile Shaping in the Esthetic Zone: Clinical Outcomes and Complications in a Retrospective Single-Arm Cohort Study]] |
