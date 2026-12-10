@@ -76,7 +76,7 @@ First split-mouth RCT (n=50 adults, 800 attachments, 140 days) comparing convent
 - **Molar vs. premolar failure**: molars consistently higher failure rate in both groups (tooth 17, 27, 37, 47 had n=8–9 failures vs. n=2–3 for premolars)
 - **Notable exception**: mandibular right second molar — SF 8 vs. BF 4 failures (p=n.s., trend only)
 
-## 5. Limitations and Future Work
+## Limitations and Future Work
 - All Class I mild crowding — may not generalize to complex malocclusions (crossbite, deep bite, extraction cases)
 - No objective wear-time monitoring
 - No IPR or intermaxillary elastics in treatment setup — restricted to proclination movements
