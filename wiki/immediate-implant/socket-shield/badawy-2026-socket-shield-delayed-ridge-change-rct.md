@@ -14,8 +14,6 @@ tags: []
 relations:
   - type: extends
     target: ji-2025-socket-shield-conventional-network-ma
-  - type: extends
-    target: ji-2025-socket-shield-vs-conventional-esthetic-nma
 ---
 ## Three-line Summary
 
@@ -48,4 +46,3 @@ Modified socket shield sites lost significantly less buccal wall height and ridg
 ## Related Papers
 
 - [[immediate-implant/socket-shield/ji-2025-socket-shield-conventional-network-ma]] — network meta-analysis placing socket-shield vs conventional in immediate contexts; this RCT extends scope to delayed/no-immediate-implant.
-- [[immediate-implant/socket-shield/ji-2025-socket-shield-vs-conventional-esthetic-nma]] — esthetic network meta-analysis; related context for comparison.
