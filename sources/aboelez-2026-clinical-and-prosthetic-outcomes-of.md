@@ -55,3 +55,10 @@ Both materials can be used effectively for maxillary All-on-Six rehabilitation p
 Ti-Zr군이 6·12개월에 플라크·탐침 깊이·수직골흡수가 유의하게 높았고 베니어 파절·탈리와 나사 풀림도 유의하게 많았다; 만족도는 외관·자연치 유사도에서 Ti-Zr, 세정·저작 편의에서 PEEK 우위.
 
 저자 결론은 두 소재 모두 사용 가능; 초록에 군별 수치·효과 크기·생존율이 없다.
+
+## Limitations
+
+- **Source limit**: only the abstract is held (full text not retrieved), so the authors' own stated limitations are not available here; the points below are read from the design as reported in the abstract and are not the authors' statements.
+- **Sample and follow-up**: 30 patients in two equal groups, with clinical indices to 12 months (T0/T6/T12) and satisfaction/complications at 1 year — small and short for implant-supported prosthesis survival and late complications.
+- **Scope**: a single configuration (six maxillary implants, All-on-Six, opposing mandibular distal-extension removable partial dentures); applicability to other opposing arches or implant numbers is not addressed.
+- **Reporting gaps in the abstract**: no group means, effect sizes, survival figures, blinding or allocation-concealment details, so the size of the G1–G2 differences cannot be judged from the held text.
