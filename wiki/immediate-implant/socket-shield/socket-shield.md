@@ -43,7 +43,6 @@ tags: [navigation, category-index, socket-shield]
 | [[gharpure-2022-socket-shield-conventional-implant-sr-ma|Socket-shield Technique vs Conventional Immediate Implant Placement for Esthetic Rehabilitation: SR+MA]] |
 | [[hurzeler-2010-socket-shield-technique-proof-principle|The socket-shield technique: a proof-of-principle report]] |
 | [[ji-2025-socket-shield-conventional-network-ma|Comparative effectiveness of the socket shield technique versus conventional implantation approaches in the esthetic zone: A systematic review and network meta-analysis]] |
-| [[ji-2025-socket-shield-vs-conventional-esthetic-nma|Socket shield technique versus conventional immediate implant placement for esthetic outcomes: A systematic review and network meta-analysis]] |
 | [[li-2026-short-term-pink-aesthetic-outcomes|Short-term pink aesthetic outcomes of the socket shield techniques with different jumping gap managements and conventional immediate implantation techniques in the aesthetic zone: a systematic review and Bayesian network meta-analysis]] |
 | [[lin-2022-socket-shield-technique-systematic-review-meta|Socket shield technique: A systematic review and meta-analysis]] |
 | [[lu-2025-socket-shield-conventional-aesthetic-meta|Clinical efficacy of socket shield technique compared to conventional immediate implant placement in the aesthetic zone: a meta-analysis]] |
