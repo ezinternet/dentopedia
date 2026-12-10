@@ -2,7 +2,7 @@
 title: "Socket Shield Technique (SST) — Evidence Synthesis & Decision Framework"
 authors: Synthesis (Damian Lee)
 year: 2026
-date: 2026-08-19
+date: 2026-12-11
 doi: N/A
 source: synthesis
 category: overviews
@@ -16,7 +16,7 @@ tags: [overview, socket-shield, sst, immediate-implant, esthetic-zone, buccal-bo
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - 소켓실드 기법(Socket Shield Technique, SST) 전용 위키 페이지 25개 종합. 즉시 식립 시 치근 협측 조각("실드")을 남겨 다발골과 혈류를 보존, 발치 후 거의 보편적인 협측 골판 흡수에 대응(Hürzeler 2010 기원).
+> - 소켓실드 기법(Socket Shield Technique, SST) 전용 위키 페이지 26개 종합. 즉시 식립 시 치근 협측 조각("실드")을 남겨 다발골과 혈류를 보존, 발치 후 거의 보편적인 협측 골판 흡수에 대응(Hürzeler 2010 기원).
 > - 핵심 명제: SR/MA + RCT 2편이 협측 골판·핑크 심미 보존 우월로 수렴하나, 근거 다수가 증례보고이고 장기(≥5년) 데이터 부족.
 > - 정량 anchor(Oliva 2023 SR, 강한 근거): 협측 골판 흡수(BBPR) 0.32 vs 1.05 mm(−70%), 변연골소실(MBL) 0.39 vs 1.00 mm(−61%), 핑크심미점수(PES) +1.31, 임플란트 생존 98.6%.
 > - RCT 확인 1(Atef 2021): 협측 골 변화 −0.28 vs 이종골 −0.94 mm, 점막 퇴축 0.18 vs 0.52 mm.
@@ -34,7 +34,7 @@ tags: [overview, socket-shield, sst, immediate-implant, esthetic-zone, buccal-bo
 
 ## Three-line Summary
 
-Synthesis of 25 dedicated SST wiki pages plus 4 abstract-level 2021–2025 reviews/RCTs (not yet ingested) on the Socket Shield Technique (SST) — leaving a buccal root fragment at immediate implant placement to preserve bundle bone and its PDL blood supply, countering the near-universal post-extraction buccal plate resorption.
+Synthesis of 26 dedicated SST wiki pages plus 4 abstract-level 2021–2025 reviews/RCTs (not yet ingested) on the Socket Shield Technique (SST) — leaving a buccal root fragment at immediate implant placement to preserve bundle bone and its PDL blood supply, countering the near-universal post-extraction buccal plate resorption.
 
 Pooled SR + RCTs converge on superior buccal-bone and pink-esthetic preservation vs conventional immediate placement (Oliva 2023 SR: BBPR 0.32 vs 1.05 mm, MBL 0.39 vs 1.00 mm, PES 12.08 vs 10.77, survival 98.6%; Atef 2021 RCT: buccal bone −0.28 vs −0.94 mm, mucosal recession 0.18 vs 0.52 mm; Durrani 2025 RCT n=24 at 36 months: MBL 1.40 vs 1.70 mm p=0.040, PES 10.50 vs 9.36 p=0.008, both 100% survival); a 2026 Bayesian NMA (Li 2026: 21 studies, 1013 implants) splitting SST by jumping-gap management shows grafting the gap adds no short-term PES once a shield is present (SST-GBR vs SST MD 0.28, ns) while it does help conventional IIP (MD 1.13); however, evidence is dominated by case reports and long-term (≥5-year) data are absent; shield-specific complications (exposure, fracture, migration) occur in 4–17% and restrict SST to experienced operators; an FEA study (Neves 2023) identifies the retained shield as the highest peri-implant stress concentrator.
 
@@ -42,7 +42,7 @@ SST is appropriate for esthetic-zone single immediate implants where buccal-plat
 
 ## 세줄요약
 
-소켓실드 전용 위키 페이지 25개 + 초록 수준 4편(미인제스트) — 소켓실드 기법(Socket Shield Technique, SST): 즉시식립 시 협측 치근 조각("실드")을 남겨 다발골(bundle bone)과 치주인대(PDL) 혈류를 보존함으로써 발치 후 협측골 흡수에 대응.
+소켓실드 전용 위키 페이지 26개 + 초록 수준 4편(미인제스트) — 소켓실드 기법(Socket Shield Technique, SST): 즉시식립 시 협측 치근 조각("실드")을 남겨 다발골(bundle bone)과 치주인대(PDL) 혈류를 보존함으로써 발치 후 협측골 흡수에 대응.
 
 SR+MA+RCT가 통상 즉시식립 대비 협측 골판·핑크 심미 보존 우월로 수렴(Oliva 2023 SR: 협측골 흡수(BBPR) 0.32 vs 1.05 mm, 변연골소실(MBL) 0.39 vs 1.00 mm, 핑크심미점수(PES) 12.08 vs 10.77, 생존 98.6%; Atef 2021 RCT: 협측골 −0.28 vs −0.94 mm; Durrani 2025 RCT n=24, 36mo: MBL 1.40 vs 1.70 mm p=0.040, PES 10.50 vs 9.36 p=0.008, 생존 100%); 점프갭 관리별 베이지안 NMA(Li 2026, 21편·1013개)는 실드가 있으면 갭 이식의 단기 PES 추가 이득이 없고(SST-GBR vs SST MD 0.28, 비유의) 통상 즉시식립에서만 이득(MD 1.13)이 있음을 보임; 그러나 근거 다수가 증례보고·장기(≥5년) 데이터 없음; 실드 특이 합병증(노출·파절·이동) 4–17%로 숙련자 한정; Neves 2023 FEA는 잔존 실드가 주위골 응력 최고 집중원임을 확인.
 
@@ -52,13 +52,13 @@ SST 적응증: 심미부 단일 즉시식립에서 협측골 보존이 핵심이
 
 SST leaves a buccal fragment of the retained root (the "shield") in place at immediate implant placement to preserve the bundle bone and its blood supply, countering the near-universal buccal plate resorption that follows extraction (mean buccal bone width loss <1 mm, ~50% of sites losing >0.5 mm — [[immediate-implant/socket-shield/lin-2022-socket-shield-technique-systematic-review-meta]]). The technique originates from Hürzeler's 2010 proof-of-concept ([[immediate-implant/socket-shield/hurzeler-2010-socket-shield-technique-proof-principle]]): in one beagle dog (4 implants, 4 months) the retained fragment showed no resorption, kept a physiologic PDL to the buccal plate, and formed new cementum — a biologic rationale resting on a single short-term animal model.
 
-The 13 SST pages in this wiki form a clear evidence gradient: from cautious narrative reviews (Blaschke, Durrani, Sharma) → multiple SR/MA quantifying buccal bone, MBL, PES, and failure (Velasco 2021, Lin 2022, Gharpure 2022, Oliva 2023) → a 2025 network meta-analysis (Ji) at the top of the evidence pyramid → and two RCTs (Atef 2021 esthetic zone; Zhang 2026 orthodontic premolar) plus indication-expansion case work (Simuntis 2025 lower molar). The consistent signal across all of them is **esthetic and buccal-bone superiority over conventional immediate placement**, tempered by **low underlying study quality and a non-trivial shield-specific complication burden**.
+The original 13 SST pages (first draft) formed a clear evidence gradient: from cautious narrative reviews (Blaschke, Durrani, Sharma) → multiple SR/MA quantifying buccal bone, MBL, PES, and failure (Velasco 2021, Lin 2022, Gharpure 2022, Oliva 2023) → a 2025 network meta-analysis (Ji) at the top of the evidence pyramid → and two RCTs (Atef 2021 esthetic zone; Zhang 2026 orthodontic premolar) plus indication-expansion case work (Simuntis 2025 lower molar). The consistent signal across all of them is **esthetic and buccal-bone superiority over conventional immediate placement**, tempered by **low underlying study quality and a non-trivial shield-specific complication burden**.
 
 A 2026-06-07 update added four further pages: an FEA biomechanics study (Neves 2023), an AI-based bibliometric map of the field (Fang 2025), a partial-extraction-therapy primer situating SST within the PET family — socket shield, pontic shield, root submergence (Ahamed 2022), and a short esthetic-zone appraisal (Verma 2022). Neves shifts the synthesis: the retained shield, while clinically protective, is the **highest peri-implant stress concentrator** under oblique load — reconciling the favorable bone/esthetic numbers with the shield-specific complication burden as plausibly mechanical in origin.
 
 A 2026-06-28 update folds in four further reviews/RCTs at **abstract level only** (full text not yet retrieved, so no point estimates are imported — direction-of-effect citations only): **Brazyte 2025** (SR+MA, *Stomatologija*, PMID 41628481) as a newer pooled estimate of SST vs conventional; **Gurbuz 2024** (RCT, *Int J Oral Maxillofac Surg*, PMID 39648089) testing the shield in a **non-grafted** socket — relevant to whether the shield alone (without simultaneous bone graft) preserves the buccal contour; **Kotsakis 2022** (SR+MA, *Clin Implant Dent Relat Res*, PMID 36331494) on **buccal-root retention** outcomes; and **Du Toit 2021** (SR, *J Prosthet Dent*, PMID 34750013) on **root submergence / partial extraction therapy**, broadening the PET-family framing already begun by Ahamed 2022. All four reinforce the existing direction of effect (esthetic/buccal superiority with viable survival); none yet overturns the quantitative anchors, which remain Oliva 2023 (SR) and Atef 2021 (RCT). Their numeric findings should be back-filled once full text is ingested as dedicated source pages.
 
-This page now synthesizes 25 dedicated SST pages (originally 17 ingested entries) (plus the 4 abstract-level citations above) into one decision framework. It supersedes the brief socket-shield treatment in [[overviews/immediate-implant-decision-ladder]] (axis 4 cited only 4 SST papers; the topic has grown to 17 dedicated pages warranting its own page).
+This page now synthesizes 26 dedicated SST pages (13 at first draft, 17 after the 2026-06-07 update; count verified against `wiki/immediate-implant/socket-shield/` on 2026-12-11, landing index excluded) plus the 4 abstract-level citations above into one decision framework. It supersedes the brief socket-shield treatment in [[overviews/immediate-implant-decision-ladder]] (axis 4 cited only 4 SST papers; the topic had grown to 17 dedicated pages when it was split out into its own page).
 
 ## Scope
 
@@ -75,6 +75,7 @@ Covers all dedicated SST wiki pages under `wiki/immediate-implant/`. Buccal-plat
 | [[immediate-implant/socket-shield/gharpure-2022-socket-shield-conventional-implant-sr-ma]] | sr+ma | SST vs conventional IIP | Buccal bone MD −0.5 mm favoring SST; shield exposure/fracture 5–17%. |
 | [[immediate-implant/socket-shield/velasco-bohorquez-2021-socket-shield-failure-mbl-pes-sr-ma]] | sr+ma | esthetic zone | Baseline triad: failure rate, MBL, PES all favor SST. |
 | [[immediate-implant/socket-shield/ogawa-2022-socket-shield-technique-systematic-review]] | sr | 20 studies / 288 pts, 3–60 mo | Complication 9.5%, complication-free survival 90.5%; 1 RCT / 2 cohort / 14 case reports / 3 retrospective. |
+| [[immediate-implant/socket-shield/cosola-2026-socket-shield-vs-conventional-immediate-implant-sr]] | sr (qualitative, no MA; **abstract-only**) | 11 comparative studies / 423 implants vs conventional IIP | Low-weight directional confirmation: survival >95% both arms; "significantly" less buccal/crestal bone loss, higher PES, less midfacial recession; complications infrequent. No effect sizes, RoB, GRADE or design mix in the abstract; conclusion outpaces the data; three authors list a Società Italiana Socket-Shield Technique (SISS) affiliation. Reinforces, does not add to, Lu 2025 / Ji 2025 / Lin 2022. |
 | [[immediate-implant/socket-shield/atef-2021-socket-shield-xenograft-immediate-implant-rct]] | rct | esthetic zone, single implants | SST vs xenograft: buccal bone −0.28 vs −0.94 mm; recession 0.18 vs 0.52 mm. |
 | [[immediate-implant/socket-shield/durrani-2025-socket-shield-conventional-maxillary-rct]] | rct | n=24, 36mo, maxillary anterior | SST vs conventional IIP: MBL 1.40 vs 1.70 mm (p=0.040), PES 10.50 vs 9.36 (p=0.008); both groups 100% survival — 36-month direct comparison confirming MBL and esthetic superiority. |
 | [[immediate-implant/socket-shield/venkatraman-2023-comparison-soft-tissue-volumetric]] | rct (**abstract-only**) | n=22, single maxillary incisor, immediate loading, 12 mo | Soft-tissue axis: buccal soft-tissue volumetric change −0.152 ± 0.86 vs −0.643 ± 0.35 mm (P=.001); PES higher at 6 mo (P=.001) and 12 mo (P=.007). |
@@ -129,6 +130,7 @@ The headline trade-off. Reported complication rates diverge by review scope and 
 - **Shield-specific** (exposure / fracture / migration): **5–17%** (Gharpure 2022 sr+ma).
 - **Complication taxonomy** (Lin 2022): shield mobility, infection, internal/external exposure, coronal/apical migration, apical resorption.
 - **Complication-free survival**: 90.5% (Ogawa 2022).
+- **Attribution (qualitative only)**: Cosola 2026 (qualitative SR, abstract-only) reports SST mobility/exposure as infrequent and mostly attributed to surgical error or poor case selection — no rates given; consistent with the operator-dependence noted below, not a new estimate.
 
 [확인] 실드 노출·이동이 SST 특유의 주 합병증이며 술자 숙련도 의존적. 합병증이 발생해도 implant survival 자체는 높게 유지(98.6% Oliva)되나, 미용 실패·재수술 위험이 본질적 비용.
 
@@ -185,6 +187,7 @@ Alternatives and trade-offs:
 - **Ji 2025 NMA** is ahead-of-print; recheck transitivity and final estimates on publication.
 - **Absolute effect sizes** are inflated by case-report dominance; await more RCTs (fully ingested RCTs: Atef 2021, Zhang 2026, Durrani 2025; abstract-only RCTs: Venkatraman 2023, Sáez-Alcaide 2026, Badawy 2026; Gurbuz 2024 not yet ingested).
 - **Back-fill abstract-only evidence** — Brazyte 2025 (SR+MA), Gurbuz 2024 (non-grafted RCT), Kotsakis 2022 (buccal-root retention SR+MA), Du Toit 2021 (root-submergence/PET SR) are currently direction-of-effect citations only. Ingest their full text as dedicated pages and import their numbers; Brazyte 2025 may then supersede part of the Oliva 2023 anchor if it is the more current, larger pooled estimate.
+- **Cosola 2026 full text** — the held page is abstract-only; study-design mix, risk of bias and any effect sizes are needed before it can carry more than directional weight.
 
 ## Related Papers
 
@@ -193,7 +196,7 @@ Alternatives and trade-offs:
 - [[bone-regeneration/ridge-preservation/couso-queiruga-2021-post-extraction-dimensional-changes-systematic]] — buccal-plate resorption biology motivating SST.
 - [[overviews/implant-placement-timing-immediate-early-delayed]] — placement-timing decision (immediate/early/delayed); SST is an immediate-placement variant.
 - [[immediate-implant/socket-shield/durrani-2025-socket-shield-conventional-maxillary-rct]] — RCT (n=24, 36mo, maxillary anterior): SST vs conventional IIP — MBL 1.40 vs 1.70 mm (p=0.040), PES 10.50 vs 9.36 (p=0.008); both 100% survival; 2nd fully-ingested RCT for this overview.
-- All 25 linked SST pages — see Evidence Map above.
+- All 26 linked SST pages — see Evidence Map above and the Evidence Update sections below.
 - [[immediate-implant/socket-shield/li-2026-short-term-pink-aesthetic-outcomes]] — 신규 2026-11-22: Bayesian NMA by jumping-gap management; SST-GBR ≈ SST for short-term PES (full text).
 - [[immediate-implant/socket-shield/badawy-2026-socket-shield-delayed-ridge-change-rct]] — RCT (80 patients, abstract only): modified socket shield for ridge preservation without immediate implant; less buccal height and ridge width resorption than spontaneous healing (p<0.05); no effect sizes.
 - [[immediate-implant/socket-shield/ji-2025-socket-shield-vs-conventional-esthetic-nma]] — 신규 2026-10-28: network MA, SST vs conventional immediate placement for esthetic outcomes (abstract only; no effect estimates).
@@ -215,3 +218,14 @@ Lu 2025 (SR+MA, 27 studies including 13 Chinese-language RCTs previously omitted
 | Survival | 100% | 100% | — |
 
 The SST advantage was sustained — not diminishing — over 3 years (MBL gap 0.34 mm at 8 months, 0.30 mm at 36 months; PES gap ~1.0–1.1 points throughout). This extends the longest single RCT follow-up for SST vs conventional IIP to 36 months in Type I sockets and independently corroborates the Lu 2025 MA direction. Limitations: small n, single center (India), Type I sockets only, short provisional phase (8 months before final crown), blinding not described.
+
+## Evidence Update — Qualitative SR vs Conventional IIP (Cosola 2026)
+
+[[immediate-implant/socket-shield/cosola-2026-socket-shield-vs-conventional-immediate-implant-sr]] — PRISMA systematic review without meta-analysis (*J Prosthet Dent* 2026; abstract-only): 11 comparative clinical studies, 423 implants, ≥3 months follow-up, SST vs conventional immediate placement. Per the abstract, survival exceeded 95% in both groups; SST showed "significantly" less buccal and crestal bone loss, consistently higher PES, better soft-tissue contour and less midfacial recession; complications (mobility, exposure) were infrequent and mostly attributed to surgical error or poor selection.
+
+**Weight: low, directionally consistent.** It covers fewer studies and implants than Lu 2025 (27 studies / 1307 implants, pooled MA) and pools nothing, so it reinforces but does not add to Lu 2025, the Ji 2025 NMA or Lin 2022. It changes no number in the Quantitative Anchors, no threshold, and nothing in the Decision Framework.
+
+Caveats, in line with this page's existing evidence limits:
+- **No quantification** — "significantly" has no stated test or effect size; no RoB tool, GRADE rating or RCT/non-randomized mix is reported, so certainty cannot be judged (same heterogeneity/low-quality concern as Lin 2022 and Ogawa 2022).
+- **Technique sensitivity** — attributing complications to surgical error or poor selection supports the experienced-operator restriction above; it is not evidence that complications are rare in general practice.
+- **Affiliation** — three of seven authors (Natale, Ponzi, Fontana) list a Società Italiana Socket-Shield Technique (SISS) affiliation on the PubMed record. This is an affiliation fact, not an allegation; read it alongside a conclusion ("SST offers better outcomes than CIP") that outpaces the abstract data.
