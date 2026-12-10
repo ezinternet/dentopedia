@@ -2,7 +2,7 @@
 title: "Immediate Implant Grafting — Soft-Tissue & Gap Material Choice (CTG vs Substitute vs Bone-Substitute)"
 authors: Synthesis (Claude)
 year: 2026
-date: 2026-09-14
+date: 2026-12-10
 doi: N/A
 source: synthesis
 category: overviews
@@ -78,6 +78,7 @@ Adjacent overviews treat the *procedural* yes/no of these variables: [[overviews
 | [[immediate-implant/esthetic-soft-tissue/torra-moneny-2024-connective-tissue-grafts-immediate-implant-sr-ma]] | sr+ma | 5 RCT / 245 pt | soft | CTG maintains gingival level (MD 0.09 mm, NS trend) — level-keeping, not volume-adding. |
 | [[immediate-implant/esthetic-soft-tissue/fettouh-2024-soft-tissue-volume-midfacial-gingival-immediate-implant]] | rct | 39 sites | soft | CTG −0.74 vs bone graft −0.98 vs healing abutment −1.54 mm; CTG cuts volume loss 5-fold. |
 | [[immediate-implant/esthetic-soft-tissue/de-angelis-2021-immediate-implant-provisionalization-soft-tissue-retrospective]] | retrospective | 48 sites | soft | Xenogeneic collagen matrix ≈ SCTG for FSTT/marginal level; no-graft worst. |
+| [[immediate-implant/gap-grafting/jung-2026-volumetric-buccal-bone-immediate-implant-soft-tissue-augmentation-rct-secondary]] | rct (secondary, post hoc) | 45 (15/arm), 6 mo | soft → hard endpoint | SCTG vs ADM vs no STA, gap bovine-bone-filled in all arms: CBCT coronal-third buccal bone volume loss −14.99 / −13.60 / −12.58 mm³ (p=0.286); total relative loss −16.58 / −16.92 / −16.49% (p=0.928). STA does not protect the buccal plate. Not powered for bone. |
 | [[implants/soft-tissue/rios-osorio-2025-xcm-vs-ctg-fgg-implant-soft-tissue-sr-ma]] | sr+ma | 17 RCT | soft | XCM subtype matters: crosslinked VCMX = CTG (MD 0.02 mm, NS); non-crosslinked XCM < CTG (MD −0.27 mm, P=0.01); FGG > XCM for KMW +1.47 mm. |
 | [[implants/soft-tissue/thoma-2021-soft-tissue-management-implants-eao-consensus]] | consensus | 6th EAO | soft | STA reduces mid-buccal recession + thickens mucosa at immediate placement; autograft tendency > substitute; timing unclear. |
 | [[immediate-implant/esthetic-soft-tissue/rondone-2024-tissue-grafts-immediate-implant-sr-ma]] | sr+ma | — | soft | Tissue grafts at immediate implants — esthetic benefit. |
@@ -97,6 +98,7 @@ Adjacent overviews treat the *procedural* yes/no of these variables: [[overviews
 2. To avoid a donor site → **specify the XCM subtype** (Rios-Osorio 2025, 17 RCTs): **crosslinked VCMX (Fibro-Gide)** = CTG for mucosal volume (MD 0.02 mm, NS); non-crosslinked XCM < CTG (MD −0.27 mm, P=0.01). For **keratinized mucosa width**, FGG remains gold standard (+1.47 mm vs XCM, P=0.0006). Generic "collagen matrix" is insufficient — product subtype determines outcome. [확인]
 3. CTG **maintains** the gingival level rather than increasing volume (Torra-Moneny 2024) — set expectations accordingly. [근거중간]
 4. A **customized healing abutment alone is insufficient** to hold midfacial contour in thin sites (Fettouh 2024: −1.54 mm recession vs −0.74 with CTG). [근거중간 RCT]
+5. **Do not choose a soft-tissue graft to protect the buccal plate** — keep the two axes separate. When the gap is already bone-filled, neither SCTG nor ADM changed 6-month CBCT buccal bone volume vs no STA (coronal third −14.99 / −13.60 / −12.58 mm³, p=0.286; total −16.58 / −16.92 / −16.49%, p=0.928) — [[immediate-implant/gap-grafting/jung-2026-volumetric-buccal-bone-immediate-implant-soft-tissue-augmentation-rct-secondary]]. Bone loss was concentrated coronally (~26–28% vs 10–12% middle/apical). A thick bone morphotype predicted *larger absolute* coronal loss (β 5.099 mm³, 95% CI 2.685–7.514), and wider keratinized tissue predicted slightly less *relative* coronal loss (β −2.403 %/mm). This is consistent with, not contrary to, the soft-tissue benefit of CTG (mid-facial recession WMD 0.38 mm, no PES/PROM benefit; [[immediate-implant/esthetic-soft-tissue/lambert-2025-soft-tissue-augmentation-immediate-implant-sr]]): the graft's value is soft-tissue level, not buccal bone. The small SCTG marginal-bone-loss effect in pooled analyses (MBL −0.11 to −0.13 mm; Aldhohrah 2022, De Angelis 2021) is a different, radiographic interproximal endpoint. **Caveats**: post hoc secondary analysis of an RCT (NCT02864862) powered for soft-tissue contour, not bone; n=15/arm, so derived CIs (not author-reported) do not exclude a ~3–5 mm³ coronal difference; 6 months only; single centre; applies only when the gap is bone-filled (sites without gap grafting untested). [근거중간→약함, null 결과]
 
 **Timing:** Perform soft-tissue augmentation **simultaneously with immediate placement** in high-esthetic-priority cases; no preferable timepoint is established (Thoma 2021 EAO). [확인]
 
@@ -140,7 +142,7 @@ Adjacent overviews treat the *procedural* yes/no of these variables: [[overviews
 - Head-to-head autograft vs substitute with 2D/3D volumetric endpoints (Thoma 2021 research priority).
 - The BSM complication signal (RR 3.50) is low-certainty — needs confirmation and mechanism.
 - Few RCTs isolate collagen as a variable (Liu 2023, 7 trials); product heterogeneity is high.
-- Combined hard + soft grafting effect sizes are rarely reported together in one trial.
+- Combined hard + soft grafting effect sizes are rarely reported together in one trial. One secondary RCT analysis now gives a buccal-bone volume endpoint for STA on top of a bone-filled gap (null at 6 months; Jung 2026), but no powered trial tests STA on bone, none crosses STA × gap-graft factorially, and long-term (>6 mo) volumetric data are absent.
 
 ## Related Papers
 
