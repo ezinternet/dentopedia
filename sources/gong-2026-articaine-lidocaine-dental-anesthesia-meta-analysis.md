@@ -129,6 +129,15 @@ Why success rates don't differ despite pharmacologic advantages:
 
 5. **Cost-effectiveness logic** — if lidocaine is cheaper and success rates are equivalent, lidocaine is the cost-effective default; articaine justified when duration extension is needed or bone density impedes infiltration.
 
+## Limitations
+
+- **Heterogeneity**: very high for several infiltration endpoints (onset I² = 98%, duration I² = 97%) and nerve-block duration (I² = 96%); certainty was rated low for infiltration onset and for nerve-block success rate.
+- **Confounding of technique with site**: infiltration trials were predominantly maxillary (17/19) and nerve-block trials almost exclusively mandibular (16/17), so technique effects cannot be separated from site/anatomy effects.
+- **Outcome definitions**: success definitions varied across trials, which can dilute detection of small differences; nerve-block pain (VAS) rests on only 4 studies.
+- **Generalizability**: 55.6% of trials were from India; comparator fixed at 4% articaine vs 2% lidocaine, with epinephrine concentrations varying (lidocaine 1:80,000–1:200,000).
+- **Safety**: included RCTs were not powered to detect rare adverse events such as paresthesia; the review does not establish causality either way.
+- **Search scope**: 4 databases, English-language, through July 2025.
+
 ## Relation to Existing Wiki
 
 - **Li 2025** ([[li-2025-anesthesia-protocols-symptomatic-irreversible-pulpitis-meta-analysis]]): SIP-specific MA showing articaine OR 4.18 vs lidocaine OR 3.94 (overlapping) — consistent with success equality finding here
