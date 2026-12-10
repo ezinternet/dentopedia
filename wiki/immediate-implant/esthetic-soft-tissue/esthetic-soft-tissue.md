@@ -15,20 +15,20 @@ tags: [navigation, category-index, esthetic-soft-tissue]
 > [!summary] 한국어 핵심요약
 > - **분야**: 즉시식립·심미연조직
 > - **범위**: Immediate implant esthetic & soft-tissue outcomes — immediate provisionalization, connective-tissue/soft-tissue grafting (SCTG/CTG), midfacial recession & papilla, pink esthetic score, buccal-dehiscence esthetic, esthetic-zone selection criteria
-> - **수록 논문**: 81편
+> - **수록 논문**: 82편
 
 ## Three-line Summary
 
 **Scope**: Immediate implant esthetic & soft-tissue outcomes — immediate provisionalization, connective-tissue/soft-tissue grafting (SCTG/CTG), midfacial recession & papilla, pink esthetic score, buccal-dehiscence esthetic, esthetic-zone selection criteria
-**Indexed papers**: 81 papers in `wiki/immediate-implant/esthetic-soft-tissue/`.
+**Indexed papers**: 82 papers in `wiki/immediate-implant/esthetic-soft-tissue/`.
 
 ## 세줄요약
 
 **분야**: 즉시식립·심미연조직
-**수록 논문**: 81편
+**수록 논문**: 82편
 **하위 카테고리**: 없음
 
-## Papers in this Category (81)
+## Papers in this Category (82)
 
 | Paper |
 |---|
@@ -90,6 +90,7 @@ tags: [navigation, category-index, esthetic-soft-tissue]
 | [[pitman-2022-immediate-implant-provisionalization-sr-ma|Immediate implant placement with or without immediate provisionalization: SR+MA]] |
 | [[pohl-2022-iipp-anterior-maxilla-buccal-dehiscence-pilot|Esthetic Outcomes for Immediate Implant Placement with Immediate Provisionalization in the Anterior Maxilla with Buccal Dehiscence: Results of a Comparative Pilot Study]] |
 | [[qian-2023-iip-buccal-bone-dehiscence-anterior-maxilla|Clinical, radiographic, and esthetic evaluation of immediate implant placement with buccal bone dehiscence in the anterior maxilla: A 1-year prospective case series]] |
+| [[qian-2026-individualized-healing-pink-esthetics-immediate-single-implants-sr-ma|Individualized healing significantly improves pink esthetics around immediate single implants: A systematic review and meta-analysis]] |
 | [[qin-2023-immediate-implant-provisionalization-maxillary-esthetic-sr-ma|Immediate Implant Placement With or Without Immediate Provisionalization in the Maxillary Esthetic Zone: A Systematic Review and Meta-analysis]] |
 | [[rieder-2014-placement-restoration-timing-esthetic-outcome-rct|Impact of placement and restoration timing on single-implant esthetic outcome - a randomized clinical trial]] |
 | [[rondone-2024-tissue-grafts-immediate-implant-sr-ma|The Use of Tissue Grafts Associated with Immediate Implant Placement to Achieve Better Peri-Implant Stability and Efficacy: A Systematic Review and Meta-Analysis]] |
