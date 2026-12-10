@@ -4,6 +4,7 @@ authors: Nava P, Sabri H, Hazrati P, Nava C, Saleh MHA, Wang HL
 year: 2026
 date: 2026-02-19
 doi: 10.1111/clr.70100
+pmid: "41714848"
 journal: "Clinical Oral Implants Research 37(5):525-542"
 source: nava-2026-guided-surgery-immediate-implant-accuracy-nma.md
 category: [digital-workflow]
@@ -39,7 +40,7 @@ Every guided protocol significantly outperformed FH on all three deviation metri
 - By admitting non-RCT designs it could evaluate rCAIS — unlike Schiavon 2025 (RCT-only) — at the cost of lower certainty.
 
 ## Methodology
-PRISMA-NMA, PROSPERO-registered; 4 databases + manual search; 18 studies (6 RCT, 2 PCS, 7 RCS, 3 Retro), 541 patients / 780 immediate implants; outcomes angular (°), platform & apex deviation (mm); frequentist weighted mixed-effects NMA (REML, random intercept per study; covariates jaw, anterior%, design, RoB); RoB2/JBI/NOS; CINeMA certainty.
+PRISMA-NMA, PROSPERO-registered (CRD42024585878); 4 databases + manual search; 18 studies (6 RCT, 2 PCS, 7 RCS, 3 Retro), 541 patients / 780 immediate implants; outcomes angular (°), platform & apex deviation (mm); frequentist weighted mixed-effects NMA (REML, random intercept per study; covariates jaw, anterior%, design, RoB); RoB2/JBI/NOS; CINeMA certainty.
 
 ## Results
 [확인]
