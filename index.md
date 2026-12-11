@@ -5719,7 +5719,7 @@ tags: []
 - [[overviews/periapical-scar-healing-overview]] — 치근단 반흔 치유 (Periapical Scar Healing) 종합 (4편, 2026-11-06): 유병률 9%(수술 계열, Grung 1990) · 1.6–12%(생검·보고 계열); 5-기준 임상진단 (Lee 2021); 위험인자(피질골 소실·대형 병소·CCD); 감시 원칙 — PS는 절대 커지지 않음; CBCT 한계 종합
 - [[overviews/dental-emergency-preparedness-cpr-aed-overview]] — Overview (7편 종합): 치과 전문가 CPR·AED 준비도 — 이론 지식 양호·실기 자신감 낮음; 주기적 훈련·AED 비치 근거 종합
 - [[overviews/dental-medical-emergencies-preparedness-overview]] — Overview (7편, 2025–2026): 치과 의료 응급상황 대비도 — 터키·레바논·말레이시아 등 다국 단면조사 종합; 에피네프린·부목반사 훈련 간극
-- [[overviews/dental-foreign-body-aspiration-ingestion-overview]] — Overview (12편, 2026-12-12): 치과 이물 흡인·삼킴 종합 — 분모 있는 발생률은 Huh 2022 하나(14.6/백만 방문, 80세↑ 100.5), 인용 수치는 합산 불가, 경로는 증상으로 판단 불가(무증상 기관지 흡인), 기도·소화관 분기 관리, 예방 효과 측정 0편; 흉부+복부 영상 기본값
+- [[overviews/dental-foreign-body-aspiration-ingestion-overview]] — Overview (20편, 2026-12-12 갱신): 치과 이물 흡인·삼킴 종합 — 분모 있는 발생률은 Huh 2022 series 하나(14.6/백만 방문, 80세↑ 100.5), 인용 수치는 합산 불가, 성인 기도 이물은 조용함(흡인 기억 32.1%, 단서 없음 46%), 연성 기관지내시경 성공 약 90%(SR+MA 89.6%), ESGE 식도 응급 2~6시간·위 날카로운 물체 24시간, 예방 효과 측정 0편; 흉부+복부 영상 기본값. 인터랙티브: interactives/2026-12-12_foreign-body-airway-esophagus-explorer.html
 - [[overviews/sda-shortened-dental-arch-evidence-overview]] — Overview (SDA 근거 종합): 단축치열(SDA) — 소구치 지지 유지, 대구치 미대체 전략; 15년 RCT 포함 7편 종합; RPD 대비 OHRQoL·치주 비열등
 - [[overviews/zirconia-fracture-mechanisms-overview]] — Overview (지르코니아 파절 기전): 변형강화(t→m 상변태)의 역설적 취약성 — LTD·과부하·R-curve 거동; 조성·소결·노화 연계 종합
 - [[overviews/zirconia-occlusal-efficiency-overview]] — Overview (지르코니아 교합 효율 임상 근거 종합, 2026-11-14): 지르코니아 크라운 교합 접촉 정확도·저작 효율·교합 조정 프로토콜 임상 근거
