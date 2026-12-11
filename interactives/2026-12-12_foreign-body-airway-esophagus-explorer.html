@@ -72,7 +72,10 @@ tags: [foreign-body, aspiration, ingestion, anatomy, airway, esophagus, bronchos
   .hit.sel{filter:drop-shadow(0 0 1.5px #1F5FD1) drop-shadow(0 0 4px rgba(31,95,209,.85));animation:selGlow 1.3s ease-in-out infinite}
   @keyframes selGlow{50%{filter:drop-shadow(0 0 1px #1F5FD1) drop-shadow(0 0 1.5px rgba(31,95,209,.3))}}
   .epiMove{transform-box:fill-box;transform-origin:17% 100%;transition:transform .7s cubic-bezier(.4,.1,.2,1)}
-  svg.swallow .epiMove{transform:rotate(74deg)}
+  body.swallow .epiMove{transform:rotate(74deg)}
+  .epibox{display:flex;gap:12px;align-items:center;margin-top:10px;padding:10px;border:1px solid var(--line);border-radius:10px;background:#FFFBF6}
+  .epibox svg{width:190px;flex:0 0 190px}
+  @media (max-width:520px){.epibox{flex-direction:column;align-items:flex-start}}
   .flow{transition:opacity .5s}.flow.off{opacity:0}
   .flow line,.flow path{animation:flowDash 1s linear infinite}
   @keyframes flowDash{to{stroke-dashoffset:-18}}
@@ -141,7 +144,7 @@ tags: [foreign-body, aspiration, ingestion, anatomy, airway, esophagus, bronchos
   var HK='_cr_h_2026_12_12_foreign_body_airway_esophagus_explorer';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261212-v2';
+  const PAGE_VERSION='20261212-v3';
   var VK='_cr_v_2026_12_12_foreign_body_airway_esophagus_explorer';
   try{
     var sv=localStorage.getItem(VK);
@@ -175,9 +178,6 @@ tags: [foreign-body, aspiration, ingestion, anatomy, airway, esophagus, bronchos
         <button data-route="gi">소화관 (삼킴)</button>
         <span class="grp" style="margin-left:8px">증례</span>
         <button id="pinBtn" class="on">핀 보기</button>
-        <span class="grp" style="margin-left:8px">후두개</span>
-        <button data-epi="breath" class="on">숨쉴 때</button>
-        <button data-epi="swallow">삼킬 때</button>
       </div>
       <svg id="map" viewBox="0 0 560 1338" role="img" aria-label="옆에서 본 머리·목과 앞에서 본 가슴·배의 기도·소화관 해부도">
         <defs>
@@ -249,30 +249,6 @@ tags: [foreign-body, aspiration, ingestion, anatomy, airway, esophagus, bronchos
           <g id="arAir" class="flow fAir"><line x1="317" y1="206" x2="317" y2="292" stroke="#245A86" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#mAir)"/></g>
           <g id="arGi" class="flow fGi off"><path d="M286 214 C320 222 338 236 342 262 L342 304" fill="none" stroke="#7E3F14" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#mGi)"/></g>
         </g>
-        <!-- 후두개 확대 -->
-        <clipPath id="cpZ"><rect x="26" y="252" width="176" height="174" rx="10"/></clipPath>
-        <rect x="26" y="252" width="176" height="174" rx="10" fill="#F6D6CE" stroke="#8A6420" stroke-width="1.5"/>
-        <g clip-path="url(#cpZ)" style="pointer-events:none">
-          <g transform="translate(-494,-144.5) scale(1.9)">
-            <path d="M349 200 L349 320 L370 320 L370 200 Z" fill="#EED4C0"/>
-            <path d="M250 200 C290 205 310 212 313 222 C321 232 320 244 312 254 C306 260 298 262 290 260 L250 280 Z" fill="url(#gTongue)" stroke="#B5615A" stroke-width=".7"/>
-            <path d="M304 264 L330 260 L330 320 L304 320 Z" fill="url(#gAir)" stroke="#6F93B5" stroke-width=".7"/>
-            <path d="M304 279 L315 284 L304 289 Z M330 279 L319 284 L330 289 Z" fill="#E4B2A4" stroke="#B9786A" stroke-width=".5"/>
-            <path d="M292 266 C287 280 289 294 296 302 L304 302 L304 264 Z" fill="url(#gCart)" stroke="#C49A5C" stroke-width=".7"/>
-            <g stroke="#E3C98F" stroke-width="2.4" stroke-linecap="round"><line x1="301" y1="308" x2="306" y2="308"/><line x1="301" y1="316" x2="306" y2="316"/></g>
-            <path d="M334 258 L350 258 L350 320 L334 320 Z" fill="url(#gEsoS)" stroke="#B5735A" stroke-width=".7"/>
-            <ellipse cx="282" cy="262" rx="7" ry="3.5" fill="#F1E8D8" stroke="#CDBFA6" stroke-width=".7"/>
-            <g class="epiMove"><path d="M300 262 C303 246 309 233 320 222 C324 230 321 248 312 264 Z" fill="url(#gCart)" stroke="#A67C3C" stroke-width=".9"/><path d="M304 262 C308 248 312 238 318 228" fill="none" stroke="#C49A5C" stroke-width=".5"/></g>
-            <g class="flow fAir"><line x1="317" y1="212" x2="317" y2="296" stroke="#245A86" stroke-width="1.5" stroke-dasharray="3 3" marker-end="url(#mAir)"/></g>
-            <g class="flow fGi off"><path d="M290 214 C320 222 338 238 342 262 L342 300" fill="none" stroke="#7E3F14" stroke-width="1.5" stroke-dasharray="3 3" marker-end="url(#mGi)"/></g>
-          </g>
-        </g>
-        <text x="34" y="270" class="lbl" fill="#8A6420">후두개 확대</text>
-        <text x="34" y="286" class="lbl sm" fill="#1A2030" id="epiCap2">열림 → 공기가 후두로</text>
-        <text x="34" y="330" class="lbl sm" fill="#8E4A38">혀뿌리</text>
-        <text x="84" y="416" class="lbl sm" fill="var(--air-dark)">후두·기관</text>
-        <text x="150" y="416" class="lbl sm" fill="var(--gi-dark)">식도</text>
-        <text x="162" y="300" class="lbl sm" fill="#8A6420">후두개</text>
         <text x="24" y="34" class="ptitle">① 옆에서 본 머리·목 — 공기와 음식이 갈라지는 곳</text>
         <g stroke="#8A8F99" stroke-width=".8">
           <line x1="130" y1="171" x2="232" y2="171"/><line x1="130" y1="216" x2="238" y2="216"/>
@@ -285,7 +261,6 @@ tags: [foreign-body, aspiration, ingestion, anatomy, airway, esophagus, bronchos
         <text x="464" y="104" class="lbl sm" fill="#7A6A52">경추</text>
         <text x="464" y="154" class="lbl" fill="#8E4A38">인두</text>
         <text x="464" y="218" class="lbl" fill="#8A6420">후두개</text>
-        <text x="24" y="54" class="lbl sm" fill="#5E6573" id="epiCap">숨쉴 때 — 후두개가 서 있어 공기가 후두로 들어갑니다</text>
         <text x="464" y="266" class="lbl sm" fill="var(--air-dark)">후두·성대</text>
         <text x="464" y="302" class="lbl sm" fill="var(--air-dark)">기관 (앞)</text>
         <text x="464" y="326" class="lbl sm" fill="var(--gi-dark)">식도 (뒤)</text>
@@ -403,6 +378,38 @@ tags: [foreign-body, aspiration, ingestion, anatomy, airway, esophagus, bronchos
         <span><i style="background:var(--gi-fill);border:1px solid var(--gi)"></i>소화관 (삼킴)</span>
         <span><i style="background:#1F5FD1"></i>보유 증례 핀 (번호 클릭)</span>
       </div>
+      <div class="epibox">
+        <svg id="epiZoom" viewBox="0 0 176 174" role="img" aria-label="후두개 확대 — 숨쉴 때와 삼킬 때">
+          <clipPath id="cpZ2"><rect x="0" y="0" width="176" height="174" rx="10"/></clipPath>
+          <rect x="0" y="0" width="176" height="174" rx="10" fill="#F6D6CE"/>
+          <g clip-path="url(#cpZ2)">
+            <g transform="translate(-520,-396.5) scale(1.9)">
+            <path d="M349 200 L349 320 L370 320 L370 200 Z" fill="#EED4C0"/>
+            <path d="M250 200 C290 205 310 212 313 222 C321 232 320 244 312 254 C306 260 298 262 290 260 L250 280 Z" fill="url(#gTongue)" stroke="#B5615A" stroke-width=".7"/>
+            <path d="M304 264 L330 260 L330 320 L304 320 Z" fill="url(#gAir)" stroke="#6F93B5" stroke-width=".7"/>
+            <path d="M304 279 L315 284 L304 289 Z M330 279 L319 284 L330 289 Z" fill="#E4B2A4" stroke="#B9786A" stroke-width=".5"/>
+            <path d="M292 266 C287 280 289 294 296 302 L304 302 L304 264 Z" fill="url(#gCart)" stroke="#C49A5C" stroke-width=".7"/>
+            <g stroke="#E3C98F" stroke-width="2.4" stroke-linecap="round"><line x1="301" y1="308" x2="306" y2="308"/><line x1="301" y1="316" x2="306" y2="316"/></g>
+            <path d="M334 258 L350 258 L350 320 L334 320 Z" fill="url(#gEsoS)" stroke="#B5735A" stroke-width=".7"/>
+            <ellipse cx="282" cy="262" rx="7" ry="3.5" fill="#F1E8D8" stroke="#CDBFA6" stroke-width=".7"/>
+            <g class="epiMove"><path d="M300 262 C303 246 309 233 320 222 C324 230 321 248 312 264 Z" fill="url(#gCart)" stroke="#A67C3C" stroke-width=".9"/><path d="M304 262 C308 248 312 238 318 228" fill="none" stroke="#C49A5C" stroke-width=".5"/></g>
+            <g class="flow fAir"><line x1="317" y1="212" x2="317" y2="296" stroke="#245A86" stroke-width="1.5" stroke-dasharray="3 3" marker-end="url(#mAir)"/></g>
+            <g class="flow fGi off"><path d="M290 214 C320 222 338 238 342 262 L342 300" fill="none" stroke="#7E3F14" stroke-width="1.5" stroke-dasharray="3 3" marker-end="url(#mGi)"/></g>
+          </g>
+          </g>
+          <rect x="0.75" y="0.75" width="174.5" height="172.5" rx="10" fill="none" stroke="#8A6420" stroke-width="1.5"/>
+          <text x="8" y="78" class="lbl sm" fill="#8E4A38">혀뿌리</text>
+          <text x="136" y="48" class="lbl sm" fill="#8A6420">후두개</text>
+          <text x="58" y="166" class="lbl sm" fill="var(--air-dark)">후두·기관</text>
+          <text x="124" y="166" class="lbl sm" fill="var(--gi-dark)">식도</text>
+        </svg>
+        <div>
+          <b>후두개 (epiglottis) 확대</b>
+          <div class="bar" style="margin:6px 0"><button data-epi="breath" class="on">숨쉴 때</button><button data-epi="swallow">삼킬 때</button></div>
+          <p id="epiCap" style="margin:0;font-size:14px">숨쉴 때 — 후두개가 서 있어 공기가 후두로 들어갑니다.</p>
+          <p style="margin:6px 0 0;font-size:12.5px;color:var(--muted)">움직임 설명은 일반 해부·생리이며 보유 논문에 직접 서술은 없습니다. 근거가 있는 내용(보호가 약해지는 조건)은 후두개를 눌러 오른쪽 패널에서 보세요.</p>
+        </div>
+      </div>
       <div class="note">핀 위치는 각 증례 논문이 기술한 위치를 도식에 옮긴 것입니다. 위치가 기술되지 않은 사례는 핀 없이 본문에만 적었습니다.</div>
     </div>
 
@@ -519,7 +526,7 @@ const R={
  epi:{n:'후두개',en:'Epiglottis',route:'both',
   what:`<ul>
    <li><b>위치</b>: 혀뿌리 바로 뒤, 후두 입구 위에 서 있는 잎 모양의 연골입니다. 혀뿌리와의 사이 오목한 곳이 후두개곡 (vallecula)입니다. <span class="tag x">일반 해부</span></li>
-   <li><b>작용</b>: 숨쉴 때는 서 있어 후두 입구가 열려 있고, 삼킬 때는 후두가 올라가며 후두개가 뒤로 접혀 입구를 덮어 음식이 식도로 넘어갑니다. 위 그림의 <b>숨쉴 때 / 삼킬 때</b> 버튼으로 움직임을 볼 수 있습니다. <span class="tag x">일반 생리 · 보유 논문에 직접 서술 없음</span></li>
+   <li><b>작용</b>: 숨쉴 때는 서 있어 후두 입구가 열려 있고, 삼킬 때는 후두가 올라가며 후두개가 뒤로 접혀 입구를 덮어 음식이 식도로 넘어갑니다. 해부도 아래 <b>후두개 확대</b> 칸의 <b>숨쉴 때 / 삼킬 때</b> 버튼으로 움직임을 볼 수 있습니다. <span class="tag x">일반 생리 · 보유 논문에 직접 서술 없음</span></li>
    <li>인두를 넘어간 물체 대부분이 소화관으로 가는 이유를 Huh 2022 review는 "인두의 해부와 삼킴 생리" 때문이라고만 씁니다. ${c}</li>
    <li><b>보호가 약해지는 조건</b>: 고령·신경학적 질환·의식 저하에 따른 구역반사 (gag reflex) 저하, 정맥 진정, 국소마취, 누운 자세. ${c} (Huh 2022 review) · 근력 약화·반사 저하·인지 장애로 삼킴이 영향을 받는 환자. ${o} (Huh series 고찰)</li>
    <li>똑바로 누운 자세에서는 인두로 떨어진 물체가 구역반사나 이물감을 일으키지 않을 수 있습니다. ${c} (Huh 2022 review) — 환자가 아무 반응이 없어도 안심할 근거가 아닙니다.</li>
@@ -727,13 +734,12 @@ document.getElementById('pinBtn').addEventListener('click',e=>{
 /* 후두개 숨쉴 때 / 삼킬 때 */
 let epiMode='breath';
 function setEpi(m){epiMode=m;
-  document.getElementById('map').classList.toggle('swallow',m==='swallow');
+  document.body.classList.toggle('swallow',m==='swallow');
   document.querySelectorAll('.fAir').forEach(e=>e.classList.toggle('off',m==='swallow'));
   document.querySelectorAll('.fGi').forEach(e=>e.classList.toggle('off',m!=='swallow'));
-  document.getElementById('epiCap2').textContent= m==='swallow'?'덮임 → 음식은 식도로':'열림 → 공기가 후두로';
   document.getElementById('epiCap').textContent= m==='swallow'
-    ? '삼킬 때 — 후두개가 접혀 후두 입구를 덮고, 음식은 식도로'
-    : '숨쉴 때 — 후두개가 서 있어 공기가 후두로 들어갑니다';
+    ? '삼킬 때 — 후두가 올라가며 후두개가 뒤로 접혀 후두 입구를 덮고, 음식은 식도로 넘어갑니다.'
+    : '숨쉴 때 — 후두개가 서 있어 공기가 후두로 들어갑니다.';
   document.querySelectorAll('[data-epi]').forEach(b=>b.classList.toggle('on',b.dataset.epi===m));}
 document.querySelectorAll('[data-epi]').forEach(b=>b.addEventListener('click',()=>{setEpi(b.dataset.epi);if(cur!=='epi'){tab='what';selectRegion('epi');}}));
 
