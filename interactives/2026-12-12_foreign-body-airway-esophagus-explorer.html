@@ -1,0 +1,591 @@
+<!--
+---
+title: "치과 이물 흡인·삼킴 탐색기 — 기도·식도 해부도"
+type: interactive
+date: 2026-12-12
+status: done
+category: dental-emergency
+agenda: agenda/2026-12-12_foreign-body-airway-esophagus-interactive.md
+source_wiki:
+  - wiki/overviews/dental-foreign-body-aspiration-ingestion-overview.md
+  - wiki/drug/medical-emergencies/huh-2022-foreign-body-aspiration-and-ingestion.md
+  - wiki/drug/medical-emergencies/tiwana-2004-aspiration-and-ingestion-in-dental.md
+  - wiki/drug/medical-emergencies/yadav-2015-accidental-aspiration-ingestion-of-foreign.md
+  - wiki/drug/medical-emergencies/parolia-2009-management-of-foreign-body-aspiration.md
+  - wiki/drug/medical-emergencies/kalenderian-2022-development-of-an-inventory-of.md
+  - wiki/drug/medical-emergencies/lee-2020-design-concept-for-preventing-aspiration.md
+  - wiki/drug/medical-emergencies/ptak-2023-ingestion-and-surgical-retrieval-of.md
+  - wiki/drug/medical-emergencies/tagliaferri-2022-accidental-ingestion-of-an-endodontic.md
+  - wiki/drug/medical-emergencies/dechiara-2025-silent-threat-dental-drill-head-aspiration.md
+  - wiki/drug/medical-emergencies/singh-2025-a-case-of-accidental-ingestion.md
+  - wiki/drug/medical-emergencies/akutagawa-2026-successful-endoscopic-removal-and-closure.md
+  - wiki/drug/medical-emergencies/cotrim-2015-accidental-ingestion-of-dentistry-material.md
+  - wiki/drug/medical-emergencies/birk-2016-removal-of-foreign-bodies-in.md
+  - wiki/drug/medical-emergencies/sehgal-2015-foreign-body-inhalation-in-the.md
+  - wiki/drug/medical-emergencies/toyama-2026-bronchoscopic-removal-of-lower-airway.md
+  - wiki/drug/medical-emergencies/fang-2015-flexible-bronchoscopy-with-multiple-modalities.md
+  - wiki/drug/medical-emergencies/huh-2022-foreign-body-aspirations-in-dental.md
+  - wiki/drug/medical-emergencies/umesan-2012-prevention-and-management-of-accidental.md
+  - wiki/drug/medical-emergencies/tambakis-2023-management-of-foreign-body-ingestion.md
+  - wiki/drug/medical-emergencies/lee-2025-foreign-body-ingestion-radiologic-evaluation.md
+tags: [foreign-body, aspiration, ingestion, anatomy, airway, esophagus, bronchoscopy, endoscopy, interactive]
+---
+-->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>치과 이물 흡인·삼킴 탐색기</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#F2F3EF; --surface:#FFFFFF; --text:#1A2030; --muted:#5E6573; --line:#DFE1DA;
+    --accent:#2F6F8F; --accent-bg:#E6F0F4;
+    --air:#3E7CB1; --air-fill:#D7E7F4; --air-dark:#245A86;
+    --gi:#B5652E; --gi-fill:#F6E1CF; --gi-dark:#7E3F14;
+    --lung:#EEF4F9; --skin:#F7EEE6; --skin-line:#D8C3AF;
+    --warn:#B3541E; --warn-bg:#FBEDE3;
+    --sel:#1F5FD1;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--text);
+    font-family:"Noto Sans KR",system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    font-size:16px;line-height:1.6}
+  .wrap{max-width:1140px;margin:0 auto;padding:20px 16px 48px}
+  h1{font-size:24px;margin:0 0 4px;letter-spacing:-.01em}
+  .sub{color:var(--muted);margin:0 0 16px;font-size:15px}
+  .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:16px;align-items:start}
+  @media (max-width:860px){.grid{grid-template-columns:1fr}}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px}
+  .bar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:10px}
+  .bar .grp{font-size:13px;font-weight:700;margin-right:2px}
+  .bar button,.tabs button,.chips button{font:inherit;font-size:14px;border:1px solid var(--line);
+    background:var(--surface);color:var(--text);border-radius:999px;padding:5px 12px;cursor:pointer}
+  .bar button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  svg{width:100%;height:auto;display:block;border-radius:10px;touch-action:manipulation}
+  .hit{cursor:pointer;transition:opacity .25s, filter .2s}
+  .hit:hover{filter:brightness(1.06)}
+  .hit:focus{outline:none}
+  .dim{opacity:.18}
+  .selected{stroke:var(--sel)!important;stroke-width:4!important;animation:selBlink 1s ease-in-out infinite}
+  @keyframes selBlink{0%,100%{stroke-opacity:1}50%{stroke-opacity:.25}}
+  @media (prefers-reduced-motion: reduce){.selected{animation:none}}
+  .lbl{font-size:13px;font-weight:700;paint-order:stroke;stroke:#FFFFFF;stroke-width:3.4px;stroke-linejoin:round;pointer-events:none}
+  .lbl.sm{font-size:11px;font-weight:600}
+  .pin{cursor:pointer}
+  .pin circle{stroke:#fff;stroke-width:2}
+  .pin text{font-size:11px;font-weight:700;fill:#fff;pointer-events:none}
+  .pin.on circle{stroke:var(--sel);stroke-width:3.5}
+  .legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--muted);margin-top:8px}
+  .legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+  .panel h2{font-size:20px;margin:0}
+  .panel .en{color:var(--muted);font-size:13.5px;margin:0 0 8px}
+  .route{display:inline-block;font-size:12px;font-weight:700;border-radius:9px;padding:0 8px;margin-left:6px;vertical-align:3px}
+  .route.air{background:var(--air-fill);color:var(--air-dark)}
+  .route.gi{background:var(--gi-fill);color:var(--gi-dark)}
+  .route.both{background:#ECECEC;color:#444}
+  .tabs{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 10px}
+  .tabs button.on{background:var(--text);color:#fff;border-color:var(--text)}
+  .tabbody{font-size:15px;min-height:200px}
+  .tabbody ul{margin:0;padding-left:18px}
+  .tabbody li{margin:5px 0}
+  .tabbody p{margin:6px 0}
+  .tag{display:inline-block;font-size:11.5px;font-weight:600;padding:0 7px;border-radius:9px;margin-left:4px;vertical-align:1px;white-space:nowrap}
+  .tag.o{background:#E7F3E6;color:#2E6B2B}      /* 원자료 */
+  .tag.c{background:#F5ECDA;color:#7D5A13}      /* 인용 */
+  .tag.d{background:#ECE7F6;color:#4E3A87}      /* 파생 */
+  .tag.g{background:#E1ECF7;color:#1F4F7E}      /* 지침 */
+  .tag.x{background:#F8E3E0;color:#8E2C22}      /* 주의 */
+  .refs{margin-top:12px;border-top:1px dashed var(--line);padding-top:8px;font-size:13.5px}
+  .refs a,.foot a,.callout a,.tbl a{color:var(--accent);text-decoration:none}
+  .refs a:hover,.foot a:hover{text-decoration:underline}
+  .refs ul{margin:0;padding-left:18px}
+  .note{margin-top:8px;padding:10px 12px;border-radius:8px;background:var(--accent-bg);font-size:14px}
+  .note.alert{background:var(--warn-bg)}
+  section.blk{margin-top:18px}
+  section.blk h3{margin:0 0 10px;font-size:20px;padding-left:10px;border-left:5px solid var(--accent);line-height:1.3}
+  .steps{counter-reset:s;list-style:none;margin:0;padding:0}
+  .steps li{position:relative;padding:10px 12px 10px 52px;margin:8px 0;border:1px solid var(--line);border-radius:10px;background:var(--surface);font-size:15.5px}
+  .steps li::before{counter-increment:s;content:counter(s);position:absolute;left:12px;top:10px;width:28px;height:28px;border-radius:50%;
+    background:var(--accent);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:15px}
+  .steps li b{display:block;font-size:16.5px}
+  .steps li.red{border-color:#E0A890;background:#FDF5F0}
+  .steps li.red::before{background:var(--warn)}
+  .conf{font-size:12px;color:var(--muted)}
+  .bars{display:grid;grid-template-columns:110px 1fr 54px;gap:6px 8px;align-items:center;font-size:14px}
+  .bars .b{height:18px;border-radius:4px;background:var(--accent)}
+  .bars .b.hi{background:var(--warn)}
+  .bars .v{text-align:right;font-variant-numeric:tabular-nums}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media (max-width:760px){.two{grid-template-columns:1fr}}
+  .tbl{width:100%;border-collapse:collapse;font-size:14px}
+  .tbl th,.tbl td{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left;vertical-align:top}
+  .tbl th{font-size:13px;color:var(--muted);font-weight:600}
+  .callout{margin-top:18px;border:3px solid var(--warn);border-radius:14px;background:#FFF8F3;padding:16px 18px}
+  .callout h3{margin:0 0 8px;font-size:21px;border:0;padding:0}
+  .callout ul{margin:0;padding-left:20px}
+  .callout li{margin:8px 0;font-size:17px}
+  .foot{margin-top:18px;font-size:13px;color:var(--muted)}
+</style>
+<script>
+/* llm-wiki cache-refresh */
+(function(){
+  var HK='_cr_h_2026_12_12_foreign_body_airway_esophagus_explorer';
+  var THRESHOLD=30*60*1000;
+  /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
+  const PAGE_VERSION='20261212-v1';
+  var VK='_cr_v_2026_12_12_foreign_body_airway_esophagus_explorer';
+  try{
+    var sv=localStorage.getItem(VK);
+    if(sv&&sv!==PAGE_VERSION){localStorage.setItem(VK,PAGE_VERSION);location.reload(true);}
+    else localStorage.setItem(VK,PAGE_VERSION);
+  }catch(e){}
+  document.addEventListener('visibilitychange',function(){
+    if(document.hidden){
+      try{localStorage.setItem(HK,Date.now());}catch(e){}
+    }else{
+      try{
+        var t=parseInt(localStorage.getItem(HK)||'0');
+        if(t&&(Date.now()-t)>THRESHOLD){localStorage.setItem(HK,'0');location.reload(true);}
+      }catch(e){}
+    }
+  });
+})();
+</script>
+</head>
+<body>
+<div class="wrap">
+  <h1>치과 이물 흡인·삼킴 탐색기</h1>
+  <p class="sub">놓친 물건은 기도 (airway)로 갔을까, 소화관 (gastrointestinal tract)으로 갔을까 — 해부 부위를 누르면 그곳에서 생기는 일, 관리, 근거가 나옵니다. 위키 보유 논문 20편 기준이며, 그림은 위치 관계를 보여 주는 도식이라 축척이 아닙니다.</p>
+
+  <div class="grid">
+    <div class="card">
+      <div class="bar">
+        <span class="grp">경로</span>
+        <button data-route="all" class="on">전체</button>
+        <button data-route="air">기도 (흡인)</button>
+        <button data-route="gi">소화관 (삼킴)</button>
+        <span class="grp" style="margin-left:8px">증례</span>
+        <button id="pinBtn" class="on">핀 보기</button>
+      </div>
+      <svg id="map" viewBox="0 0 520 1000" role="img" aria-label="기도와 소화관 해부 도식">
+        <defs>
+          <linearGradient id="bodyG" x1="0" x2="0" y1="0" y2="1">
+            <stop offset="0" stop-color="#FBF6F1"/><stop offset="1" stop-color="#F6EEE6"/>
+          </linearGradient>
+        </defs>
+        <!-- 몸통 윤곽 -->
+        <path d="M200 20 C150 20 135 70 150 120 C160 150 190 165 205 175 L205 215 C120 235 70 270 62 340 L50 960 C50 985 70 995 95 995 L425 995 C450 995 470 985 470 960 L458 340 C450 270 400 235 315 215 L315 175 C330 165 360 150 370 120 C385 70 370 20 320 20 Z"
+              fill="url(#bodyG)" stroke="#D8C3AF" stroke-width="2"/>
+        <!-- 횡격막 -->
+        <path d="M58 560 C150 520 370 520 462 560" fill="none" stroke="#C9B394" stroke-width="2" stroke-dasharray="7 5"/>
+        <text x="440" y="550" class="lbl sm" fill="#8A7457" text-anchor="end">횡격막</text>
+        <!-- 폐 윤곽 -->
+        <path d="M232 280 C170 280 108 330 100 430 C95 500 105 540 120 548 C160 540 205 530 232 525 Z" fill="var(--lung)" stroke="#BFD3E4" stroke-width="1.5"/>
+        <path d="M288 290 C350 285 410 335 418 430 C423 500 413 540 398 548 C360 540 320 532 288 528 Z" fill="var(--lung)" stroke="#BFD3E4" stroke-width="1.5"/>
+        <text x="122" y="300" class="lbl sm" fill="#5E7E99">환자 오른쪽</text>
+        <text x="398" y="300" class="lbl sm" fill="#5E7E99" text-anchor="end">환자 왼쪽</text>
+
+        <!-- ===== 소화관 (먼저 그려서 기도 뒤에 놓임) ===== -->
+        <!-- 식도: 기관 뒤를 지나 위로 -->
+        <path id="r-eso" class="hit gi" tabindex="0" role="button" aria-label="식도"
+              d="M268 200 L284 200 L292 300 L298 420 L304 560 L314 585 L296 592 L286 566 L280 420 L274 300 Z"
+              fill="var(--gi-fill)" stroke="var(--gi)" stroke-width="2"/>
+        <!-- 위 -->
+        <path id="r-stomach" class="hit gi" tabindex="0" role="button" aria-label="위"
+              d="M300 582 C320 570 360 566 395 578 C432 592 448 630 436 662 C424 690 392 700 362 694 C342 690 330 682 318 690 L306 672 C322 660 346 662 362 662 C392 660 410 640 402 618 C394 600 360 596 330 604 Z"
+              fill="var(--gi-fill)" stroke="var(--gi)" stroke-width="2"/>
+        <!-- 유문·십이지장 C자 -->
+        <path id="r-pylduo" class="hit gi" tabindex="0" role="button" aria-label="유문과 십이지장"
+              d="M318 690 L306 672 C290 676 268 690 252 708 C238 728 240 752 258 764 C276 776 306 772 334 760 L328 746 C306 756 284 758 272 750 C260 742 260 726 270 714 C282 700 300 694 318 690 Z"
+              fill="var(--gi-fill)" stroke="var(--gi)" stroke-width="2"/>
+        <!-- 소장 -->
+        <g id="r-smallb" class="hit gi" tabindex="0" role="button" aria-label="소장">
+          <path d="M334 760 C360 770 372 790 352 806 C330 822 228 812 214 832 C200 852 238 862 300 858 C362 854 384 866 372 884 C360 902 250 894 222 906 C196 918 186 920 172 918"
+                fill="none" stroke="var(--gi)" stroke-width="16" stroke-linecap="round" opacity=".28"/>
+          <path d="M334 760 C360 770 372 790 352 806 C330 822 228 812 214 832 C200 852 238 862 300 858 C362 854 384 866 372 884 C360 902 250 894 222 906 C196 918 186 920 172 918"
+                fill="none" stroke="var(--gi)" stroke-width="2.2"/>
+        </g>
+        <!-- 대장 (상행·횡행·하행·S상) + 회맹판 -->
+        <g id="r-colon" class="hit gi" tabindex="0" role="button" aria-label="회맹판과 대장">
+          <path d="M150 940 L150 792 C150 784 156 780 164 780 L410 780 C418 780 424 786 424 794 L424 930 C424 950 400 958 360 960 C330 962 304 966 300 990"
+                fill="none" stroke="var(--gi)" stroke-width="22" stroke-linecap="round" opacity=".22"/>
+          <path d="M150 940 L150 792 C150 784 156 780 164 780 L410 780 C418 780 424 786 424 794 L424 930 C424 950 400 958 360 960 C330 962 304 966 300 990"
+                fill="none" stroke="var(--gi)" stroke-width="2.2"/>
+          <circle cx="160" cy="918" r="9" fill="#fff" stroke="var(--gi-dark)" stroke-width="2.5"/>
+        </g>
+
+        <!-- ===== 기도 ===== -->
+        <!-- 구강·인두 -->
+        <path id="r-oral" class="hit both" tabindex="0" role="button" aria-label="구강과 인두"
+              d="M190 70 C200 52 320 52 330 70 C340 92 320 112 300 118 L288 120 L288 182 L262 182 L258 132 C230 128 198 112 190 92 Z"
+              fill="#F4DCD4" stroke="#B97A68" stroke-width="2"/>
+        <!-- 후두 -->
+        <path id="r-larynx" class="hit air" tabindex="0" role="button" aria-label="후두"
+              d="M238 182 L262 182 L266 186 L266 218 C266 226 238 226 238 218 Z"
+              fill="var(--air-fill)" stroke="var(--air)" stroke-width="2"/>
+        <path d="M236 180 C244 170 258 168 266 176" fill="none" stroke="var(--air-dark)" stroke-width="2.5"/>
+        <!-- 기관 -->
+        <path id="r-trachea" class="hit air" tabindex="0" role="button" aria-label="기관과 기관분기부"
+              d="M240 222 L264 222 L264 352 L272 366 L232 366 L240 352 Z"
+              fill="var(--air-fill)" stroke="var(--air)" stroke-width="2"/>
+        <g stroke="var(--air)" stroke-width="1" opacity=".55">
+          <line x1="241" y1="240" x2="263" y2="240"/><line x1="241" y1="258" x2="263" y2="258"/><line x1="241" y1="276" x2="263" y2="276"/>
+          <line x1="241" y1="294" x2="263" y2="294"/><line x1="241" y1="312" x2="263" y2="312"/><line x1="241" y1="330" x2="263" y2="330"/>
+        </g>
+        <!-- 우측 기관지: 더 수직 -->
+        <path id="r-rbronch" class="hit air" tabindex="0" role="button" aria-label="우측 기관지"
+              d="M232 366 L248 366 L226 420 L218 470 L206 520 L192 518 L204 468 L210 420 L222 392 Z
+                 M214 430 L180 452 L176 444 L210 420 Z
+                 M220 404 L170 380 L174 372 L224 394 Z"
+              fill="var(--air-fill)" stroke="var(--air)" stroke-width="2"/>
+        <!-- 좌측 기관지: 더 수평 -->
+        <path id="r-lbronch" class="hit air" tabindex="0" role="button" aria-label="좌측 기관지와 말초"
+              d="M256 366 L272 366 L310 398 L330 440 L344 510 L330 512 L318 446 L300 410 Z
+                 M306 404 L352 380 L356 388 L312 414 Z"
+              fill="var(--air-fill)" stroke="var(--air)" stroke-width="2"/>
+
+        <!-- 라벨 -->
+        <text x="342" y="88" class="lbl" fill="#8E4A38">구강·인두</text>
+        <text x="146" y="205" class="lbl" fill="var(--air-dark)">후두</text>
+        <line x1="180" y1="200" x2="236" y2="200" stroke="var(--air-dark)" stroke-width="1"/>
+        <text x="132" y="290" class="lbl" fill="var(--air-dark)" opacity="0">.</text>
+        <text x="150" y="250" class="lbl" fill="var(--air-dark)">기관</text>
+        <line x1="182" y1="246" x2="238" y2="250" stroke="var(--air-dark)" stroke-width="1"/>
+        <text x="104" y="372" class="lbl sm" fill="var(--air-dark)">우측 주기관지</text>
+        <text x="104" y="386" class="lbl sm" fill="var(--air-dark)">(더 수직)</text>
+        <text x="108" y="512" class="lbl sm" fill="var(--air-dark)">우하엽</text>
+        <text x="352" y="410" class="lbl sm" fill="var(--air-dark)">좌측 주기관지</text>
+        <text x="352" y="424" class="lbl sm" fill="var(--air-dark)">(더 수평)</text>
+        <text x="318" y="260" class="lbl" fill="var(--gi-dark)">식도</text>
+        <text x="318" y="276" class="lbl sm" fill="var(--gi-dark)">(기관 뒤)</text>
+        <line x1="316" y1="256" x2="290" y2="262" stroke="var(--gi-dark)" stroke-width="1"/>
+        <text x="448" y="640" class="lbl" fill="var(--gi-dark)" text-anchor="end">위</text>
+        <text x="196" y="700" class="lbl sm" fill="var(--gi-dark)">유문·십이지장</text>
+        <text x="346" y="752" class="lbl sm" fill="var(--gi-dark)">트라이츠 인대</text>
+        <text x="380" y="826" class="lbl" fill="var(--gi-dark)">소장</text>
+        <text x="70" y="940" class="lbl sm" fill="var(--gi-dark)">회맹판</text>
+        <line x1="112" y1="936" x2="150" y2="922" stroke="var(--gi-dark)" stroke-width="1"/>
+        <text x="430" y="770" class="lbl sm" fill="var(--gi-dark)" text-anchor="end">대장</text>
+
+        <!-- 증례 핀 -->
+        <g id="pins"></g>
+      </svg>
+      <div class="legend">
+        <span><i style="background:var(--air-fill);border:1px solid var(--air)"></i>기도 (흡인)</span>
+        <span><i style="background:var(--gi-fill);border:1px solid var(--gi)"></i>소화관 (삼킴)</span>
+        <span><i style="background:#1F5FD1"></i>보유 증례 핀 (번호 클릭)</span>
+      </div>
+      <div class="note">핀 위치는 각 증례 논문이 기술한 위치를 도식에 옮긴 것입니다. 위치가 기술되지 않은 사례는 핀 없이 본문에만 적었습니다.</div>
+    </div>
+
+    <div class="card panel" id="panel" aria-live="polite"></div>
+  </div>
+
+  <div class="callout">
+    <h3>⚠️ 핵심 3가지</h3>
+    <ul>
+      <li>환자가 "삼켰어요"라고 해도 <b>흉부까지 찍습니다.</b> 삼킨 줄 알았던 76세 환자의 드릴 헤드가 기관지에 있었습니다. <span class="tag o">증례 1건</span></li>
+      <li>성인 기도 이물은 <b>조용합니다.</b> 흡인을 기억한 환자 32.1% (Toyama), 병력·영상 단서 없는 환자 46% (Fang). <span class="tag o">원자료</span></li>
+      <li>입안에서 못 찾았으면 <b>안심시키고 보내는 근거는 없습니다.</b> 흉부 + 복부 영상 → 의뢰가 기본값입니다. <span class="tag c">리뷰 권고 + 증례</span></li>
+    </ul>
+  </div>
+
+  <section class="blk">
+    <h3>물건을 놓쳤을 때 — chairside 순서</h3>
+    <ol class="steps">
+      <li><b>입안·인두부터 확인</b>머리를 옆으로 돌려 볼 쪽으로 떨어지게 하고, 밝은 조명 아래 겸자나 고용량 흡인으로 회수합니다. 잘 걸리는 곳은 편도상와 (supra-tonsillar recess) → 후두개곡 (vallecula) → 이상와 (piriform recess). 맹목적 손가락 훑기는 하지 않습니다. <span class="tag c">Umesan 2012 · Huh 2022 review</span></li>
+      <li class="red"><b>숨쉬기 힘들거나 협착음 (stridor)·질식 징후가 있으면</b>기침 유도 → 등 두드리기 (back blows) → 복부 밀어내기 (abdominal thrust, 하임리히 법) → 반응이 없어지면 심폐소생술 (CPR)과 응급 이송. 완전 폐색은 4–6분 안에 청색증·의식 소실·뇌 손상으로 갑니다. <span class="tag c">인용</span> <span class="conf">확신도 낮음 (리뷰 알고리즘)</span></li>
+      <li><b>못 찾았으면 증상과 무관하게 흉부 + 복부 X선</b>환자의 느낌이나 무증상으로 경로를 판단하지 않습니다. <span class="conf">확신도 낮음 (리뷰 + 여러 증례가 일치)</span></li>
+      <li><b>X선이 음성이어도 확실히 잃어버렸다면 끝내지 않습니다</b>작은 금속이 X선에서 안 보이고 위 전정부에 박혀 있던 증례가 있고, 방사선 투과성 물체는 CT가 더 민감합니다. <span class="tag o">Cotrim 증례</span> <span class="tag c">Lee 2025 리뷰</span></li>
+      <li><b>위치별 의뢰</b>기도 → 기관지내시경 (bronchoscopy) · 식도 → 응급(가급적 2시간, 늦어도 6시간)/24시간 내시경 · 위 내 날카롭거나 큰 물체 → 24시간 내 · 위를 지난 물체 → 연속 X선, 멈추면 CT·내시경·수술. 해부도에서 부위를 누르면 세부가 나옵니다. <span class="tag g">ESGE 지침 (근거 수준 낮음)</span></li>
+      <li><b>기록과 설명</b>물건 종류·시각·영상·의뢰·추적 결과를 기록하고 환자에게 알립니다. <span class="conf">권고 (결과 지표 아님)</span></li>
+    </ol>
+  </section>
+
+  <section class="blk two">
+    <div class="card">
+      <h3 style="margin-top:0">얼마나 자주? — 유일한 분모 있는 치과 자료</h3>
+      <p style="margin:0 0 8px;font-size:14px">연세대 치과병원 7년, 방문 100만 건당 (Huh 2022 series) <span class="tag o">원자료</span></p>
+      <div class="bars" id="ageBars"></div>
+      <table class="tbl" style="margin-top:10px">
+        <tr><td>전체 방문</td><td>14.6 / 백만</td></tr>
+        <tr><td>해당 시술 방문</td><td>97.6 / 백만 (약 6.7배 <span class="tag d">파생</span>)</td></tr>
+        <tr><td>남 vs 여</td><td>22.7 vs 8.1</td></tr>
+        <tr><td>학부생 실습 / 보철과</td><td>66.7 / 44.6</td></tr>
+        <tr><td>39건의 경로</td><td>삼킴 37 · 흡인 2</td></tr>
+      </table>
+      <p class="note alert" style="font-size:13.5px">다른 논문이 인용한 0.00012–0.004% (삼킴), 0.004–0.007% (흡인), 근관치료 10만 건당 0.12, 삼킴 89.5% vs 흡인 10.5% 같은 수치는 분모·정의가 서로 달라 하나로 합치면 안 됩니다. <span class="tag c">인용</span></p>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">무엇이 떨어지나 — 물체는 시술이 정한다</h3>
+      <table class="tbl">
+        <tr><th>시술</th><th>보고된 물체</th></tr>
+        <tr><td>고정성 보철</td><td>크라운·브리지 (Huh series 최다 물체군), 시멘트 합착 단일 수복물</td></tr>
+        <tr><td>임플란트</td><td>임플란트 부품 (Huh series 두 번째), 임플란트 드릴, 보철용 헥스 드라이버</td></tr>
+        <tr><td>근관치료</td><td>K-파일, 파일, 브로치</td></tr>
+        <tr><td>수복·연마</td><td>버 (bur), 드릴 헤드</td></tr>
+        <tr><td>치주·위생</td><td>부러진 초음파 스케일러 팁</td></tr>
+        <tr><td>구강외과</td><td>봉합침, 수술용 칼날, 발치 치아·치관</td></tr>
+        <tr><td>교정</td><td>브라켓, 밴드, 아치와이어 조각, 확장 키, 가철성 장치 조각</td></tr>
+        <tr><td>진료 밖</td><td>틀니 (식사 중), 브라켓 (수면 중)</td></tr>
+      </table>
+      <p style="font-size:13.5px;color:var(--muted);margin:8px 0 0">흡인된 치과 물체: 보철물·크라운 58.2%, 인레이 코어 12.7%, 드라이버·나사 10.9% <span class="tag c">Huh 2022 review가 인용</span></p>
+    </div>
+  </section>
+
+  <section class="blk">
+    <h3>예방 — 권고 목록 (효과를 측정한 논문은 0편)</h3>
+    <div class="two">
+      <div class="card">
+        <ul style="margin:0;padding-left:18px">
+          <li>러버댐 (rubber dam) + 클램프 치실 결찰 — 대부분의 리뷰·증례가 권고. 일반치과의의 비수술 근관치료에서 미사용이 실재 <span class="tag c">인용</span></li>
+          <li>러버댐이 어려운 시술(보철·교정·외과): 4×4 거즈 인후 스크린 (throat screen), 거즈 자체도 치실로 묶거나 끝을 길게</li>
+          <li>파일·헥스 드라이버·크라운 치실 결찰; CAD-CAM 크라운 설측 고리는 개념 설계뿐</li>
+          <li>직립·반직립 또는 역트렌델렌부르크 (reverse Trendelenburg) 자세, 구강과 후두인두가 일직선이 되지 않게</li>
+          <li>버 장착 확인, 봉합사 일체형 바늘 (swaged needle), 고용량 흡인, 자석 입술 견인기</li>
+        </ul>
+      </div>
+      <div class="card">
+        <ul style="margin:0;padding-left:18px">
+          <li><b>교정</b>: 밴드 장착 시 몰라 튜브에 치실, 아치와이어 끝 고정 (cinch), 마지막 튜브 뒤 5 mm 이하로 절단, 쿼드헬릭스·TPA 치실 결찰, 방사선 불투과성 아크릴 <span class="tag c">Umesan 2012</span></li>
+          <li><b>고위험 환자 미리 표시</b>: 80세 이상 (100.5/백만), 남성, 학생·수련의 술자, 삼킴·인지 장애나 구강암 절제 후 해부 (삼킴 37명 중 7명) <span class="tag o">Huh series</span></li>
+        </ul>
+        <p class="note" style="font-size:13.5px">이 목록은 기전·증례 논리·법적 방어 가능성에 기댑니다. 러버댐을 포함해 어느 조치도 사고를 몇 % 줄이는지 측정한 보유 논문은 없습니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="foot">
+    근거 종합: <a href="https://ezinternet.github.io/dentopedia/overviews/dental-foreign-body-aspiration-ingestion-overview" target="_blank" rel="noopener">치과 이물 흡인·삼킴 오버뷰</a><br>
+    태그: <span class="tag o">원자료</span> 논문이 직접 수집한 값 · <span class="tag c">인용</span> 논문이 다른 문헌에서 옮긴 값 · <span class="tag d">파생</span> 이 페이지의 산술 · <span class="tag g">지침</span> 학회 권고 · <span class="tag x">주의</span> 적용 제한.<br>
+    이 도구는 교육용 요약이며, 실제 처치는 응급의학·호흡기·소화기 전문의 판단을 따릅니다.
+  </div>
+</div>
+
+<script>
+const BASE='https://ezinternet.github.io/dentopedia/';
+const ME='drug/medical-emergencies/';
+const P={
+  huhS:['Huh 2022 series (치과병원 7년)','huh-2022-foreign-body-aspiration-and-ingestion'],
+  huhR:['Huh 2022 review (호흡기내과)','huh-2022-foreign-body-aspirations-in-dental'],
+  yadav:['Yadav 2015','yadav-2015-accidental-aspiration-ingestion-of-foreign'],
+  umesan:['Umesan 2012 (교정)','umesan-2012-prevention-and-management-of-accidental'],
+  birk:['Birk 2016 (ESGE 지침)','birk-2016-removal-of-foreign-bodies-in'],
+  sehgal:['Sehgal 2015 (SR+MA)','sehgal-2015-foreign-body-inhalation-in-the'],
+  toyama:['Toyama 2026','toyama-2026-bronchoscopic-removal-of-lower-airway'],
+  fang:['Fang 2015','fang-2015-flexible-bronchoscopy-with-multiple-modalities'],
+  dechiara:['De Chiara 2025','dechiara-2025-silent-threat-dental-drill-head-aspiration'],
+  ptak:['Ptak 2023','ptak-2023-ingestion-and-surgical-retrieval-of'],
+  tag:['Tagliaferri 2022','tagliaferri-2022-accidental-ingestion-of-an-endodontic'],
+  cotrim:['Cotrim 2015','cotrim-2015-accidental-ingestion-of-dentistry-material'],
+  singh:['Singh 2025','singh-2025-a-case-of-accidental-ingestion'],
+  akuta:['Akutagawa 2026','akutagawa-2026-successful-endoscopic-removal-and-closure'],
+  tambakis:['Tambakis 2023','tambakis-2023-management-of-foreign-body-ingestion'],
+  lee25:['Lee 2025 (영상의학)','lee-2025-foreign-body-ingestion-radiologic-evaluation'],
+  tiwana:['Tiwana 2004','tiwana-2004-aspiration-and-ingestion-in-dental']
+};
+const o='<span class="tag o">원자료</span>', c='<span class="tag c">인용</span>', d='<span class="tag d">파생</span>', g='<span class="tag g">지침·근거 낮음</span>';
+const x=t=>'<span class="tag x">'+t+'</span>';
+
+const R={
+ oral:{n:'구강·인두',en:'Oral cavity · Pharynx',route:'both',
+  what:`<ul>
+   <li>물건이 인두를 넘어가면 대부분 소화관으로, 일부만 기도로 갑니다. 인두 해부와 삼킴 생리 때문입니다. ${c} (Huh 2022 review)</li>
+   <li>치과병원 7년 39건 중 삼킴 37건, 흡인 2건. ${o} (Huh series) · 10년 치과대학 36건 중 삼킴 25, 흡인 1, 어느 쪽도 아님 10. ${o} (Tiwana, 초록)</li>
+   <li>걸리기 쉬운 곳: 편도상와 → 후두개곡 → 이상와. 여기서 안 보이면 삼켰거나 흡인했다고 간주합니다. ${c} (Umesan)</li>
+   <li>누운 자세는 물체가 인두로 들어갈 위험을 높인다는 서술이 많지만, Umesan은 반대 의견(누운 환자는 덜 삼킨다)도 함께 소개합니다. ${x('상충 의견')}</li></ul>`,
+  mgmt:`<ul>
+   <li>머리를 옆으로 돌려 물체가 볼 쪽으로 떨어지게 합니다. ${c} (Umesan)</li>
+   <li>밝은 조명 아래 겸자 또는 고용량 흡인으로 회수, 맹목적 손가락 훑기 금지. (Umesan, Huh 2022 review)</li>
+   <li>의식 있는 환자는 기침을 유도합니다.</li></ul>`,
+  refs:['huhR','huhS','tiwana','umesan']},
+ larynx:{n:'후두 (성대)',en:'Larynx · Vocal cords',route:'air',
+  what:`<ul>
+   <li>성대 위에서 막히면 급성 호흡곤란, 작은 물체는 성대를 지나 아래로 내려가 상기도 폐색을 일으키지 않을 수 있습니다. ${c} (Umesan)</li>
+   <li>목을 움켜쥐고 말을 못 하며 강하게 기침하는 것이 질식의 첫 신호일 수 있습니다. ${c}</li>
+   <li>완전 폐색이 풀리지 않으면 4–6분 안에 청색증·의식 소실·영구 뇌 손상. ${c} (Umesan)</li></ul>`,
+  mgmt:`<ul>
+   <li>기침 유도 → 등 두드리기 5회 → 복부 밀어내기 5회 반복 → 의식 소실 시 심폐소생술 (CPR). ${c} (Huh 2022 review; Yadav)</li>
+   <li>복부 밀어내기는 복부 장기·혈관 손상 합병증이 보고되어 있습니다. ${c}</li>
+   <li>물체가 성대를 지나 폐색 징후가 없어도 즉시 의료기관으로 보냅니다. 흡인 이물의 자발적 배출은 1–2%뿐이라 기다리지 않습니다. ${c} (Umesan)</li></ul>`,
+  refs:['huhR','umesan','yadav']},
+ trachea:{n:'기관·기관분기부',en:'Trachea · Carina',route:'air',
+  what:`<ul>
+   <li>성인 연성 기관지내시경 중 이물 적응증은 0.24% (95% 신뢰구간 0.18–0.31). ${o} (Sehgal, 6개 연구 통합, 초록) — 드문 적응증입니다.</li>
+   <li>일본 2기관에서는 기관지내시경 환자의 0.36%. ${o} (Toyama)</li>
+   <li>오른쪽이 약간 많습니다: 우 53.3% vs 좌 43.3% (Toyama, 30개), 우폐 55/94 (Fang). ${o} 우측 주기관지가 더 수직이기 때문이라는 설명. ${c}</li>
+   <li>성인은 근위 기도(후두·기관·주기관지)에 걸리는 비율이 43%로 소아 74%보다 낮습니다. ${c} (Huh 2022 review)</li></ul>`,
+  mgmt:`<ul>
+   <li>안정된 환자: 흉부 X선 → 결론이 안 나면 CT (가상 기관지내시경 포함) → 기관지내시경. ${c} (Huh 2022 review)</li>
+   <li>영상이 애매해도 흡인 의심과 위험 인자가 있으면 기관지내시경을 고려합니다. ${c}</li></ul>`,
+  refs:['sehgal','toyama','fang','huhR']},
+ rbronch:{n:'우측 기관지 · 우하엽',en:'Right main / intermediate bronchus · Right lower lobe',route:'air',
+  what:`<ul>
+   <li>가장 흔한 위치는 우하엽 30.0%. ${o} (Toyama) · 우중간기관지 21/94, 우하엽기관지 24/94. ${o} (Fang)</li>
+   <li><b>증례</b>: 드릴 헤드를 "삼킨 것 같다"던 76세 무증상 환자 — CT에서 우중간기관지 → 우하엽기관지. ${o} (De Chiara)</li>
+   <li>고령 성인 하기도 이물 30개 중 치과 보철물 60%, 자연치 10%. ${o} (Toyama) — 단, 치료 중 잃은 것인지는 논문에 없습니다. ${x('치과 기원 미확인')}</li></ul>`,
+  mgmt:`<ul>
+   <li><b>연성 기관지내시경이 1차</b>: 통합 성공률 89.6% (95% 신뢰구간 86.1–93.2) ${o} (Sehgal, 18개 연구, 초록) · 26/28 (92.9%) (Toyama) · 85/94 (90%) (Fang).</li>
+   <li><b>경성 기관지내시경</b>: 크거나 날카로운 물체(Toyama 2건), 연성 실패(Fang 실패 9건 중 8건; 1건은 폐농양으로 폐엽절제). ${o}</li>
+   <li>치과병원 증례: 83세, 발치 중 치관 흡인 → 기관지내시경 실패 → 다음 날 전신마취하 경성 기관지내시경. ${o} (Huh series, 위치 미기술)</li>
+   <li>Toyama의 유일한 이상반응은 일시적 저산소증 64.3% (산소포화도 4% 이상 하강 또는 산소 필요). ${o}</li></ul>`,
+  refs:['dechiara','toyama','fang','sehgal','huhS']},
+ lbronch:{n:'좌측 기관지 · 말초 (조용한 흡인)',en:'Left bronchus · Periphery — silent aspiration',route:'air',
+  what:`<ul>
+   <li><b>증례</b>: 1주 전 잃어버린 근관 브로치가 무증상 환자의 좌하엽에서, 병력 청취 중에야 발견. ${o} (Yadav)</li>
+   <li>흡인 사건을 기억한 환자는 9/28 (32.1%). ${o} (Toyama) · 94명 중 43명 (46%)은 흡인 병력도 영상의 이물도 없이 무기폐·폐렴 지연 해소로 발견. ${o} (Fang)</li>
+   <li>오래 남으면 육아조직 (granulation tissue)이 덮습니다: Fang 43명 (만성 군 37명), 9명은 전자석·냉동요법으로 조직을 걷어낸 뒤 제거. ${o}</li>
+   <li>치과 흡인 20예: 내시경 회수 80%, 폐 절제 15%, 자연 배출 5%. 90세 넘는 환자가 금관 흡인 후 사망한 보고도 있습니다. ${c} (Huh 2022 review)</li></ul>`,
+  mgmt:`<ul>
+   <li>증상이 없어도 놓친 물체는 흉부 영상으로 확인합니다 — 조용한 흡인의 대가는 나중의 폐렴·농양·절제입니다.</li>
+   <li>Fang에서 급성과 만성의 제거 성공률은 같았습니다 (36/40 vs 49/54). ${o}</li></ul>`,
+  refs:['yadav','toyama','fang','huhR']},
+ eso:{n:'식도',en:'Esophagus',route:'gi',
+  what:`<ul>
+   <li>식도 매복은 보통 제4경추 높이, 증상은 연하곤란·연하통이 흔합니다. ${c} (Umesan)</li>
+   <li><b>증례 (진료 밖)</b>: 식사 중 삼킨 브리지형 국소의치 → 다른 병원 제거 실패 → CT 종격동 기종·벽 관통 천공 → 이중 내시경 제거 + OTSC·Mantis 클립 봉합(전신마취), 3개월에 완전 폐쇄. ${o} (Akutagawa) ${x('비시술 사례')}</li></ul>`,
+  mgmt:`<ul>
+   <li><b>응급 내시경 (가급적 2시간, 늦어도 6시간)</b>: 식도 완전 폐색, 식도 내 날카로운 물체나 배터리. ${g} (ESGE)</li>
+   <li><b>24시간 내</b>: 완전 폐색이 아닌 그 밖의 식도 이물. ${g} (ESGE)</li>
+   <li>천공 등 합병증 의심 시 CT, 바륨 조영은 하지 않습니다. ${g} (ESGE)</li>
+   <li>날카로운 물체 제거 때 보호 기구, 흡인 위험이 높으면 기관삽관 고려. ${g} (ESGE)</li></ul>`,
+  refs:['birk','umesan','akuta','yadav']},
+ stomach:{n:'위',en:'Stomach',route:'gi',
+  what:`<ul>
+   <li><b>증례</b>: 임플란트 프레임 시적 중 기침하다 놓친 헥스 드라이버 — 흉부 X선 음성, 복부 X선 양성, 위. ${o} (Singh)</li>
+   <li><b>증례</b>: 수면 중 삼킨 3×4 mm 브라켓 — X선 <b>음성</b>이었으나 내시경에서 위 전정부에 박혀 작은 궤양. ${o} (Cotrim)</li>
+   <li>위·십이지장의 날카로운 물체는 합병증률 35%. ${c} (Lee 2025)</li></ul>`,
+  mgmt:`<ul>
+   <li><b>24시간 내 내시경</b>: 위 내 날카로운 물체, 자석, 배터리, 크거나 긴 물체. ${g} (ESGE)</li>
+   <li><b>72시간 내</b>: 중간 크기 무딘 물체. <b>관찰</b>: 무증상의 작고 무딘 물체(배터리·자석 제외). ${g} (ESGE)</li>
+   <li>치과병원 삼킴 37건: 16건 내시경 제거, 21건 추적 — 크거나 날카로운 것(립 클립, 임플란트 드릴, 다이아몬드 버, 봉합침)은 모두 제거, 경미한 점막 긁힘 1건. ${o} (Huh series) · 제거 비율 약 43% ${d}</li></ul>`,
+  refs:['birk','huhS','singh','cotrim','lee25']},
+ pylduo:{n:'유문·십이지장',en:'Pylorus · Duodenum',route:'gi',
+  what:`<ul>
+   <li>폭 2.5 cm 초과는 유문 통과가 어렵고, 길이 6 cm 이상은 십이지장을 잘 못 지납니다. ${c} (Lee 2025, ESGE·ASGE 인용) · 날카로운 것 >6 cm, 무딘 것 >2.5 cm는 통과 어려움. ${c} (Yadav)</li>
+   <li>유문은 고위험 부위로 꼽힙니다. ${c} (Tagliaferri)</li>
+   <li>(비치과) 금속 숟가락이 십이지장 구부에 박혀 벽을 침식 → 수술. ${o} (Tambakis) ${x('수감·정신과 집단')}</li></ul>`,
+  mgmt:`<ul>
+   <li>위를 벗어나기 전에 꺼낼 수 있을 때 꺼내는 것이 위 내 날카로운·큰 물체의 24시간 권고 취지입니다. ${g}</li>
+   <li>Tambakis 코호트에서는 고위험 삼킴 47건이 내시경 없이 관리되었고(대부분 이미 십이지장을 지남) 천공·폐색·누공이 없었지만, 의도적·반복 삼킴 집단이라 치과의 우발적 삼킴에 그대로 옮기면 안 됩니다. ${x('적용 제한')}</li></ul>`,
+  refs:['lee25','yadav','tag','tambakis','birk']},
+ smallb:{n:'소장',en:'Small bowel (jejunum · ileum)',route:'gi',
+  what:`<ul>
+   <li><b>증례</b>: 러버댐 없이 근관치료 중 25 mm K-파일 — 위 원위부 → 소장에서 정체 → 3일째 CT → 4일째 개복술. ${o} (Ptak)</li>
+   <li><b>증례</b>: 13세, 4 cm 파일이 십이지장 원위부·공장 근위부에서 진행 안 함 → CT → 풍선 소장내시경. ${o} (Cotrim)</li>
+   <li><b>증례</b>: 15세, 1.5 cm 수술용 칼날 — 상부 내시경 음성 → 연속 X선 → 4일째 자연 배출. ${o} (Cotrim)</li>
+   <li>좁은 곳: 유문, 트라이츠 인대, 회맹판. ${c} (Lee 2025)</li></ul>`,
+  mgmt:`<ul>
+   <li>위를 지난 날카로운 물체: 매일 X선, 3일 연속 진행이 없으면 수술 고려. ${c} (Lee 2025) · 연속 X선, 하제 금지. ${c} (Yadav)</li>
+   <li>상부 내시경에서 못 찾은 증례가 3건(Ptak, Tagliaferri, Cotrim 칼날) — 음성 내시경이 끝이 아닙니다. ${o}</li>
+   <li>판단 변수는 "계속 내려가는가": 진행하면 영상 추적·하부 내시경, 멈추면 CT 후 소장내시경 또는 수술. ${d} (증례 비교)</li></ul>`,
+  refs:['ptak','cotrim','lee25','yadav','tag']},
+ colon:{n:'회맹판·대장',en:'Ileocecal valve · Colon',route:'gi',
+  what:`<ul>
+   <li>천공의 약 75%가 회맹판 근처. ${c} (Tagliaferri, Singh) · 천공 호발 부위는 회맹 접합부와 S상결장. ${c} (Umesan)</li>
+   <li><b>증례</b>: 22세, 근관 파일이 위 전정부 → 상행결장 — 소장내시경 음성 → 연속 영상 → 대장내시경 Roth net 회수, 날카로운 끝이 점막에 박혀 있었으나 합병증 없음. ${o} (Tagliaferri)</li></ul>`,
+  mgmt:`<ul>
+   <li>자연 배출 80–90% (Yadav), 75% (Cotrim), 보통 7–10일. ${c} · 장 통과 2–12일. ${c} (Umesan)</li>
+   <li>좁은 부위에 1주 넘게 멈추면 내시경 또는 수술 제거 고려. ${c} (Lee 2025)</li>
+   <li>소화관 이물 중 비수술 제거 10–20%, 수술 1% 이하. ${c} (Yadav, Lee 2025)</li></ul>`,
+  refs:['tag','singh','umesan','yadav','cotrim','lee25']}
+};
+
+const PINS=[
+ {id:1,x:200,y:478,r:'rbronch',col:'#1F5FD1',t:'드릴 헤드 — 76세, 무증상, "삼킨 것 같다"',body:'CT로 우중간기관지 → 우하엽기관지 확인, 진정하 연성 기관지내시경 여러 번 시도 끝에 제거. 48시간 기침·쉰 목소리 후 2주째 폐기능·영상 정상.',ref:'dechiara'},
+ {id:2,x:336,y:496,r:'lbronch',col:'#1F5FD1',t:'근관 브로치 — 1주 뒤 무증상 발견',body:'병력 청취 중 드러나 좌하엽에서 확인, 국소마취하 연성 기관지내시경으로 제거.',ref:'yadav'},
+ {id:3,x:296,y:470,r:'eso',col:'#B5652E',t:'국소의치 — 식사 중 (진료 밖)',body:'다른 병원 제거 실패 후 CT 종격동 기종·식도 천공. 이중 내시경 제거와 OTSC·Mantis 클립 봉합(전신마취), 3개월에 완전 폐쇄. 식도 내 높이는 도식상 위치입니다.',ref:'akuta'},
+ {id:4,x:392,y:630,r:'stomach',col:'#B5652E',t:'헥스 드라이버 — 68세, 임플란트 시적 중',body:'기침하다 놓침. 흉부 X선 음성, 복부 X선 양성, 위. 국소마취하 위내시경으로 날카로운 끝부터 잡아 제거.',ref:'singh'},
+ {id:5,x:322,y:676,r:'stomach',col:'#B5652E',t:'브라켓 3×4 mm — 17세, 수면 중',body:'X선 음성. 내시경에서 위 전정부에 박혀 작은 궤양, 그물로 제거.',ref:'cotrim'},
+ {id:6,x:334,y:770,r:'smallb',col:'#B5652E',t:'파일 4 cm — 13세',body:'십이지장 원위부·공장 근위부에서 진행하지 않음. 상부 내시경 접근 불가 → CT → 풍선 소장내시경으로 제거.',ref:'cotrim'},
+ {id:7,x:228,y:832,r:'smallb',col:'#B5652E',t:'수술용 칼날 1.5 cm — 15세',body:'근위 소장. 상부 내시경 음성 → 연속 X선 → 4일째 자연 배출.',ref:'cotrim'},
+ {id:8,x:300,y:858,r:'smallb',col:'#B5652E',t:'K-파일 25 mm — 30세, 러버댐 없이 근관치료',body:'위 원위부 → 소장 정체. 상부 내시경 음성 → 매일 X선 → 3일째 CT → 4일째 개복술, 7일째 퇴원.',ref:'ptak'},
+ {id:9,x:150,y:850,r:'colon',col:'#B5652E',t:'근관 파일 — 22세',body:'위 전정부 → 상행결장. 소장내시경 음성 → 연속 영상 → 대장내시경 Roth net 회수. 논문은 크기를 "4 mm 선상 음영"으로 기술.',ref:'tag'}
+];
+
+const ID={oral:'r-oral',larynx:'r-larynx',trachea:'r-trachea',rbronch:'r-rbronch',lbronch:'r-lbronch',eso:'r-eso',stomach:'r-stomach',pylduo:'r-pylduo',smallb:'r-smallb',colon:'r-colon'};
+let cur='oral', tab='what';
+
+function link(k){const p=P[k];return '<a href="'+BASE+ME+p[1]+'" target="_blank" rel="noopener">'+p[0]+'</a>';}
+function routeTag(r){return r==='air'?'<span class="route air">기도</span>':r==='gi'?'<span class="route gi">소화관</span>':'<span class="route both">갈림길</span>';}
+
+function render(){
+  const r=R[cur];
+  const pins=PINS.filter(p=>p.r===cur);
+  let body = tab==='what'? r.what : tab==='mgmt'? r.mgmt :
+    '<ul>'+r.refs.map(k=>'<li>'+link(k)+'</li>').join('')+'</ul><p style="font-size:13.5px;color:var(--muted)">링크는 위키 페이지(영문 본문 + 세줄요약)로 열립니다.</p>';
+  const pinHtml = pins.length? '<div class="note"><b>이 부위의 보유 증례</b><ul style="margin:4px 0 0;padding-left:18px">'+pins.map(p=>'<li><a href="#" data-pin="'+p.id+'">#'+p.id+' '+p.t+'</a></li>').join('')+'</ul></div>':'';
+  document.getElementById('panel').innerHTML =
+    '<h2>'+r.n+routeTag(r.route)+'</h2><p class="en">'+r.en+'</p>'+
+    '<div class="tabs">'+[['what','무슨 일이'],['mgmt','관리'],['refs','근거']].map(t=>'<button data-tab="'+t[0]+'"'+(tab===t[0]?' class="on"':'')+'>'+t[1]+'</button>').join('')+'</div>'+
+    '<div class="tabbody">'+body+'</div>'+pinHtml;
+  Object.entries(ID).forEach(([k,id])=>{
+    const el=document.getElementById(id);
+    const shapes=el.tagName==='g'?el.querySelectorAll('path:last-of-type, circle'):[el];
+    shapes.forEach(s=>s.classList.toggle('selected',k===cur));
+  });
+}
+function selectRegion(k){cur=k;render();}
+function showPin(id){
+  const p=PINS.find(q=>q.id===id); if(!p) return;
+  cur=p.r; tab='what'; render();
+  document.querySelectorAll('.pin').forEach(el=>el.classList.toggle('on',+el.dataset.id===id));
+  const box=document.createElement('div'); box.className='note alert';
+  box.innerHTML='<b>#'+p.id+' '+p.t+'</b><br>'+p.body+'<br>근거: '+link(p.ref);
+  const panel=document.getElementById('panel'); panel.insertBefore(box, panel.querySelector('.tabs'));
+}
+
+/* 핀 그리기 */
+const pg=document.getElementById('pins');
+PINS.forEach(p=>{
+  const g=document.createElementNS('http://www.w3.org/2000/svg','g');
+  g.setAttribute('class','pin'); g.dataset.id=p.id; g.setAttribute('tabindex','0'); g.setAttribute('role','button');
+  g.setAttribute('aria-label','증례 '+p.id+': '+p.t);
+  g.innerHTML='<circle cx="'+p.x+'" cy="'+p.y+'" r="10" fill="'+p.col+'"/><text x="'+p.x+'" y="'+(p.y+4)+'" text-anchor="middle">'+p.id+'</text>';
+  g.addEventListener('click',e=>{e.stopPropagation();showPin(p.id);});
+  g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();showPin(p.id);}});
+  pg.appendChild(g);
+});
+
+/* 부위 클릭 */
+Object.entries(ID).forEach(([k,id])=>{
+  const el=document.getElementById(id);
+  el.addEventListener('click',()=>{tab='what';selectRegion(k);document.querySelectorAll('.pin').forEach(e=>e.classList.remove('on'));});
+  el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tab='what';selectRegion(k);}});
+});
+document.getElementById('panel').addEventListener('click',e=>{
+  const b=e.target.closest('button[data-tab]'); if(b){tab=b.dataset.tab;render();return;}
+  const a=e.target.closest('a[data-pin]'); if(a){e.preventDefault();showPin(+a.dataset.pin);}
+});
+
+/* 경로 필터 */
+document.querySelectorAll('[data-route]').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('[data-route]').forEach(x=>x.classList.toggle('on',x===b));
+  const rt=b.dataset.route;
+  Object.entries(ID).forEach(([k,id])=>{
+    const r=R[k].route;
+    document.getElementById(id).classList.toggle('dim', rt!=='all' && r!==rt && r!=='both');
+  });
+  document.querySelectorAll('.pin').forEach(el=>{
+    const r=R[PINS.find(p=>p.id===+el.dataset.id).r].route;
+    el.classList.toggle('dim', rt!=='all' && r!==rt);
+  });
+  if(rt==='air' && R[cur].route==='gi'){selectRegion('trachea');}
+  if(rt==='gi' && R[cur].route==='air'){selectRegion('eso');}
+}));
+document.getElementById('pinBtn').addEventListener('click',e=>{
+  const on=!e.target.classList.contains('on'); e.target.classList.toggle('on',on);
+  pg.style.display=on?'':'none';
+});
+
+/* 연령 막대 (Huh series) */
+const AGE=[['60세 미만','2.7–14.4',14.4],['60–69세','22.2',22.2],['70–79세','32.6',32.6],['80세 이상','100.5',100.5]];
+document.getElementById('ageBars').innerHTML=AGE.map(a=>'<span>'+a[0]+'</span><div class="b'+(a[2]>50?' hi':'')+'" style="width:'+(a[2]/100.5*100)+'%"></div><span class="v">'+a[1]+'</span>').join('');
+
+render();
+</script>
+</body>
+</html>
