@@ -65,13 +65,19 @@ tags: [foreign-body, aspiration, ingestion, anatomy, airway, esophagus, bronchos
     background:var(--surface);color:var(--text);border-radius:999px;padding:5px 12px;cursor:pointer}
   .bar button.on{background:var(--accent);border-color:var(--accent);color:#fff}
   svg{width:100%;height:auto;display:block;border-radius:10px;touch-action:manipulation}
-  .hit{cursor:pointer;transition:opacity .25s, filter .2s}
-  .hit:hover{filter:brightness(1.06)}
+  .hit{cursor:pointer;transition:opacity .25s}
+  .hit:not(.sel):hover{filter:brightness(1.05)}
   .hit:focus{outline:none}
   .dim{opacity:.18}
-  .selected{stroke:var(--sel)!important;stroke-width:4!important;animation:selBlink 1s ease-in-out infinite}
-  @keyframes selBlink{0%,100%{stroke-opacity:1}50%{stroke-opacity:.25}}
-  @media (prefers-reduced-motion: reduce){.selected{animation:none}}
+  .hit.sel{filter:drop-shadow(0 0 1.5px #1F5FD1) drop-shadow(0 0 4px rgba(31,95,209,.85));animation:selGlow 1.3s ease-in-out infinite}
+  @keyframes selGlow{50%{filter:drop-shadow(0 0 1px #1F5FD1) drop-shadow(0 0 1.5px rgba(31,95,209,.3))}}
+  .epiMove{transform-box:fill-box;transform-origin:17% 100%;transition:transform .7s cubic-bezier(.4,.1,.2,1)}
+  svg.swallow .epiMove{transform:rotate(74deg)}
+  .flow{transition:opacity .5s}.flow.off{opacity:0}
+  .flow line,.flow path{animation:flowDash 1s linear infinite}
+  @keyframes flowDash{to{stroke-dashoffset:-18}}
+  .ptitle{font-size:14px;font-weight:700;fill:#1A2030}
+  @media (prefers-reduced-motion: reduce){.hit.sel,.flow line,.flow path{animation:none}.epiMove{transition:none}}
   .lbl{font-size:13px;font-weight:700;paint-order:stroke;stroke:#FFFFFF;stroke-width:3.4px;stroke-linejoin:round;pointer-events:none}
   .lbl.sm{font-size:11px;font-weight:600}
   .pin{cursor:pointer}
@@ -135,7 +141,7 @@ tags: [foreign-body, aspiration, ingestion, anatomy, airway, esophagus, bronchos
   var HK='_cr_h_2026_12_12_foreign_body_airway_esophagus_explorer';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261212-v1';
+  const PAGE_VERSION='20261212-v2';
   var VK='_cr_v_2026_12_12_foreign_body_airway_esophagus_explorer';
   try{
     var sv=localStorage.getItem(VK);
@@ -158,7 +164,7 @@ tags: [foreign-body, aspiration, ingestion, anatomy, airway, esophagus, bronchos
 <body>
 <div class="wrap">
   <h1>치과 이물 흡인·삼킴 탐색기</h1>
-  <p class="sub">놓친 물건은 기도 (airway)로 갔을까, 소화관 (gastrointestinal tract)으로 갔을까 — 해부 부위를 누르면 그곳에서 생기는 일, 관리, 근거가 나옵니다. 위키 보유 논문 20편 기준이며, 그림은 위치 관계를 보여 주는 도식이라 축척이 아닙니다.</p>
+  <p class="sub">놓친 물건은 기도 (airway)로 갔을까, 소화관 (gastrointestinal tract)으로 갔을까 — 해부 부위를 누르면 그곳에서 생기는 일, 관리, 근거가 나옵니다. 위키 보유 논문 20편 기준이며, 그림은 실제 해부를 단순화해 새로 그린 것이라 축척은 정확하지 않습니다. 위쪽은 옆에서 본 머리·목, 아래쪽은 앞에서 본 가슴·배입니다.</p>
 
   <div class="grid">
     <div class="card">
@@ -169,109 +175,228 @@ tags: [foreign-body, aspiration, ingestion, anatomy, airway, esophagus, bronchos
         <button data-route="gi">소화관 (삼킴)</button>
         <span class="grp" style="margin-left:8px">증례</span>
         <button id="pinBtn" class="on">핀 보기</button>
+        <span class="grp" style="margin-left:8px">후두개</span>
+        <button data-epi="breath" class="on">숨쉴 때</button>
+        <button data-epi="swallow">삼킬 때</button>
       </div>
-      <svg id="map" viewBox="0 0 520 1000" role="img" aria-label="기도와 소화관 해부 도식">
+      <svg id="map" viewBox="0 0 560 1338" role="img" aria-label="옆에서 본 머리·목과 앞에서 본 가슴·배의 기도·소화관 해부도">
         <defs>
-          <linearGradient id="bodyG" x1="0" x2="0" y1="0" y2="1">
-            <stop offset="0" stop-color="#FBF6F1"/><stop offset="1" stop-color="#F6EEE6"/>
-          </linearGradient>
+          <linearGradient id="gHead" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F9ECE2"/><stop offset="1" stop-color="#EED4C0"/></linearGradient>
+          <linearGradient id="gBody" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F1DFD0"/><stop offset=".18" stop-color="#FAF1E8"/><stop offset=".82" stop-color="#FAF1E8"/><stop offset="1" stop-color="#F1DFD0"/></linearGradient>
+          <radialGradient id="gLung" cx=".45" cy=".38" r=".75"><stop offset="0" stop-color="#FDEFEF"/><stop offset=".65" stop-color="#F5D3D8"/><stop offset="1" stop-color="#E6AFBA"/></radialGradient>
+          <linearGradient id="gAir" x1="0" x2="1"><stop offset="0" stop-color="#C3D5E6"/><stop offset=".5" stop-color="#F3F7FB"/><stop offset="1" stop-color="#C3D5E6"/></linearGradient>
+          <radialGradient id="gStom" cx=".55" cy=".38" r=".8"><stop offset="0" stop-color="#FAE2D6"/><stop offset=".7" stop-color="#EFBDA8"/><stop offset="1" stop-color="#DC9B83"/></radialGradient>
+          <radialGradient id="gTongue" cx=".35" cy=".25" r=".85"><stop offset="0" stop-color="#F1B0A6"/><stop offset="1" stop-color="#CF7268"/></radialGradient>
+          <linearGradient id="gLumen" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#F6D6CE"/><stop offset="1" stop-color="#E8B0A5"/></linearGradient>
+          <linearGradient id="gEsoS" x1="0" x2="1"><stop offset="0" stop-color="#E2A38C"/><stop offset=".5" stop-color="#F7D8CA"/><stop offset="1" stop-color="#E2A38C"/></linearGradient>
+          <linearGradient id="gCart" x1="0" x2="1"><stop offset="0" stop-color="#F6E6C4"/><stop offset="1" stop-color="#E7CB92"/></linearGradient>
+          <filter id="fSoft" x="-15%" y="-15%" width="130%" height="130%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.8" flood-color="#6B3A28" flood-opacity=".22"/></filter>
+          <marker id="mAir" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#245A86"/></marker>
+          <marker id="mGi" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#7E3F14"/></marker>
+          <clipPath id="cpS"><rect x="8" y="8" width="544" height="426" rx="14"/></clipPath>
         </defs>
-        <!-- 몸통 윤곽 -->
-        <path d="M200 20 C150 20 135 70 150 120 C160 150 190 165 205 175 L205 215 C120 235 70 270 62 340 L50 960 C50 985 70 995 95 995 L425 995 C450 995 470 985 470 960 L458 340 C450 270 400 235 315 215 L315 175 C330 165 360 150 370 120 C385 70 370 20 320 20 Z"
-              fill="url(#bodyG)" stroke="#D8C3AF" stroke-width="2"/>
-        <!-- 횡격막 -->
-        <path d="M58 560 C150 520 370 520 462 560" fill="none" stroke="#C9B394" stroke-width="2" stroke-dasharray="7 5"/>
-        <text x="440" y="550" class="lbl sm" fill="#8A7457" text-anchor="end">횡격막</text>
-        <!-- 폐 윤곽 -->
-        <path d="M232 280 C170 280 108 330 100 430 C95 500 105 540 120 548 C160 540 205 530 232 525 Z" fill="var(--lung)" stroke="#BFD3E4" stroke-width="1.5"/>
-        <path d="M288 290 C350 285 410 335 418 430 C423 500 413 540 398 548 C360 540 320 532 288 528 Z" fill="var(--lung)" stroke="#BFD3E4" stroke-width="1.5"/>
-        <text x="122" y="300" class="lbl sm" fill="#5E7E99">환자 오른쪽</text>
-        <text x="398" y="300" class="lbl sm" fill="#5E7E99" text-anchor="end">환자 왼쪽</text>
 
-        <!-- ===== 소화관 (먼저 그려서 기도 뒤에 놓임) ===== -->
-        <!-- 식도: 기관 뒤를 지나 위로 -->
-        <path id="r-eso" class="hit gi" tabindex="0" role="button" aria-label="식도"
-              d="M268 200 L284 200 L292 300 L298 420 L304 560 L314 585 L296 592 L286 566 L280 420 L274 300 Z"
-              fill="var(--gi-fill)" stroke="var(--gi)" stroke-width="2"/>
-        <!-- 위 -->
-        <path id="r-stomach" class="hit gi" tabindex="0" role="button" aria-label="위"
-              d="M300 582 C320 570 360 566 395 578 C432 592 448 630 436 662 C424 690 392 700 362 694 C342 690 330 682 318 690 L306 672 C322 660 346 662 362 662 C392 660 410 640 402 618 C394 600 360 596 330 604 Z"
-              fill="var(--gi-fill)" stroke="var(--gi)" stroke-width="2"/>
-        <!-- 유문·십이지장 C자 -->
-        <path id="r-pylduo" class="hit gi" tabindex="0" role="button" aria-label="유문과 십이지장"
-              d="M318 690 L306 672 C290 676 268 690 252 708 C238 728 240 752 258 764 C276 776 306 772 334 760 L328 746 C306 756 284 758 272 750 C260 742 260 726 270 714 C282 700 300 694 318 690 Z"
-              fill="var(--gi-fill)" stroke="var(--gi)" stroke-width="2"/>
-        <!-- 소장 -->
-        <g id="r-smallb" class="hit gi" tabindex="0" role="button" aria-label="소장">
-          <path d="M334 760 C360 770 372 790 352 806 C330 822 228 812 214 832 C200 852 238 862 300 858 C362 854 384 866 372 884 C360 902 250 894 222 906 C196 918 186 920 172 918"
-                fill="none" stroke="var(--gi)" stroke-width="16" stroke-linecap="round" opacity=".28"/>
-          <path d="M334 760 C360 770 372 790 352 806 C330 822 228 812 214 832 C200 852 238 862 300 858 C362 854 384 866 372 884 C360 902 250 894 222 906 C196 918 186 920 172 918"
-                fill="none" stroke="var(--gi)" stroke-width="2.2"/>
+        <!-- ===== ① 시상면: 머리·목 ===== -->
+        <rect x="8" y="8" width="544" height="426" rx="14" fill="#FFFFFF" stroke="#E4E1DA"/>
+        <g clip-path="url(#cpS)">
+          <path d="M318 22 C258 20 210 40 196 88 C192 100 190 108 186 116 C176 128 160 140 158 150 C158 157 170 160 182 161 L180 168 C174 172 176 179 183 181 L183 185 C176 189 177 197 185 200 C189 212 188 222 198 230 C212 241 236 244 252 258 C262 268 264 300 266 340 L268 440 L428 440 L424 340 C420 300 420 262 432 240 C462 200 470 130 452 88 C432 42 380 22 318 22 Z"
+                fill="url(#gHead)" stroke="#CFAE94" stroke-width="1.5"/>
+          <!-- 경추 -->
+          <g fill="#F1E8D8" stroke="#CDBFA6" stroke-width="1.2">
+            <rect x="372" y="118" width="34" height="24" rx="6"/><rect x="372" y="146" width="34" height="24" rx="6"/>
+            <rect x="372" y="174" width="34" height="24" rx="6"/><rect x="372" y="202" width="34" height="24" rx="6"/>
+            <rect x="372" y="230" width="34" height="24" rx="6"/><rect x="372" y="258" width="34" height="24" rx="6"/>
+            <rect x="372" y="286" width="34" height="24" rx="6"/><rect x="372" y="314" width="34" height="24" rx="6"/><rect x="372" y="342" width="34" height="24" rx="6"/><rect x="372" y="370" width="34" height="24" rx="6"/><rect x="372" y="398" width="34" height="24" rx="6"/><rect x="372" y="426" width="34" height="24" rx="6"/>
+          </g>
+          <!-- 비강 -->
+          <path d="M188 120 C214 110 272 108 312 118 L316 138 C302 150 262 146 190 152 Z" fill="#F5DED7" stroke="#DDB3A8" stroke-width="1"/>
+          <!-- 하악 -->
+          <path d="M190 198 C194 222 206 238 228 246 L240 248 C244 243 241 236 232 233 C214 226 204 214 200 198 Z" fill="#F1E8D8" stroke="#CDBFA6" stroke-width="1.2"/>
+
+          <g class="hit" data-r="oral" tabindex="0" role="button" aria-label="구강과 인두">
+            <path d="M186 164 C214 158 258 153 286 154 C300 155 310 150 314 138 C318 124 330 114 347 118 L349 260 L300 260 C296 240 290 220 270 205 C250 195 220 192 200 188 C190 184 186 176 186 170 Z"
+                  fill="url(#gLumen)" stroke="#C98E80" stroke-width="1.2"/>
+            <path d="M190 156 C220 151 260 148 286 150 L286 155 C260 153 222 156 190 161 Z" fill="#EFE5D1" stroke="#CDBFA6" stroke-width="1"/>
+            <path d="M286 150 C300 151 312 158 314 170 C315 178 311 185 305 184 C303 174 297 162 286 155 Z" fill="#E7A398" stroke="#BE7B6F" stroke-width="1"/>
+            <path d="M188 178 C194 187 208 191 228 191 C264 191 298 198 313 212 C321 222 320 240 312 252 C306 258 298 258 290 254 C268 250 244 246 222 236 C204 228 194 214 190 198 Z"
+                  fill="url(#gTongue)" stroke="#B5615A" stroke-width="1.2"/>
+            <path d="M210 200 C240 198 280 204 302 222" fill="none" stroke="#C26B62" stroke-width="1" opacity=".6"/>
+            <path d="M186 159 L193 159 L192 171 L187 172 Z" fill="#FFFDF7" stroke="#CFC6B0" stroke-width=".8"/>
+            <path d="M187 186 L193 185 L193 197 L188 197 Z" fill="#FFFDF7" stroke="#CFC6B0" stroke-width=".8"/>
+          </g>
+          <ellipse cx="282" cy="262" rx="7" ry="3.5" fill="#F1E8D8" stroke="#CDBFA6"/>
+
+          <g class="hit" data-r="larynx" tabindex="0" role="button" aria-label="후두">
+            <path d="M304 264 L330 260 L330 300 L304 300 Z" fill="url(#gAir)" stroke="#6F93B5" stroke-width="1.2"/>
+            <path d="M304 279 L315 284 L304 289 Z M330 279 L319 284 L330 289 Z" fill="#E4B2A4" stroke="#B9786A" stroke-width=".8"/>
+            <path d="M292 266 C287 280 289 294 296 302 L304 302 L304 264 Z" fill="url(#gCart)" stroke="#C49A5C" stroke-width="1"/>
+          </g>
+          <g class="hit" data-r="epi" tabindex="0" role="button" aria-label="후두개">
+            <g id="epiShape" class="epiMove">
+              <path d="M300 262 C303 246 309 233 320 222 C324 230 321 248 312 264 Z" fill="url(#gCart)" stroke="#A67C3C" stroke-width="1.4"/>
+              <path d="M304 262 C308 248 312 238 318 228" fill="none" stroke="#C49A5C" stroke-width=".8"/>
+            </g>
+            <circle cx="312" cy="244" r="15" fill="transparent"/>
+          </g>
+          <g class="hit" data-r="trachea" tabindex="0" role="button" aria-label="기관">
+            <path d="M304 300 L330 300 L330 440 L304 440 Z" fill="url(#gAir)" stroke="#6F93B5" stroke-width="1.2"/>
+            <g stroke="#E3C98F" stroke-width="3.5" stroke-linecap="round"><line x1="301" y1="308" x2="306" y2="308"/><line x1="301" y1="318" x2="306" y2="318"/><line x1="301" y1="328" x2="306" y2="328"/><line x1="301" y1="338" x2="306" y2="338"/><line x1="301" y1="348" x2="306" y2="348"/><line x1="301" y1="358" x2="306" y2="358"/><line x1="301" y1="368" x2="306" y2="368"/><line x1="301" y1="378" x2="306" y2="378"/><line x1="301" y1="388" x2="306" y2="388"/><line x1="301" y1="398" x2="306" y2="398"/><line x1="301" y1="408" x2="306" y2="408"/><line x1="301" y1="418" x2="306" y2="418"/></g>
+          </g>
+          <g class="hit" data-r="eso" tabindex="0" role="button" aria-label="식도">
+            <path d="M334 258 L350 258 L350 440 L334 440 Z" fill="url(#gEsoS)" stroke="#B5735A" stroke-width="1.2"/>
+            <line x1="342" y1="264" x2="342" y2="436" stroke="#C98A73" stroke-width="1" stroke-dasharray="3 3"/>
+          </g>
+          <g id="arAir" class="flow fAir"><line x1="317" y1="206" x2="317" y2="292" stroke="#245A86" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#mAir)"/></g>
+          <g id="arGi" class="flow fGi off"><path d="M286 214 C320 222 338 236 342 262 L342 304" fill="none" stroke="#7E3F14" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#mGi)"/></g>
         </g>
-        <!-- 대장 (상행·횡행·하행·S상) + 회맹판 -->
-        <g id="r-colon" class="hit gi" tabindex="0" role="button" aria-label="회맹판과 대장">
-          <path d="M150 940 L150 792 C150 784 156 780 164 780 L410 780 C418 780 424 786 424 794 L424 930 C424 950 400 958 360 960 C330 962 304 966 300 990"
-                fill="none" stroke="var(--gi)" stroke-width="22" stroke-linecap="round" opacity=".22"/>
-          <path d="M150 940 L150 792 C150 784 156 780 164 780 L410 780 C418 780 424 786 424 794 L424 930 C424 950 400 958 360 960 C330 962 304 966 300 990"
-                fill="none" stroke="var(--gi)" stroke-width="2.2"/>
-          <circle cx="160" cy="918" r="9" fill="#fff" stroke="var(--gi-dark)" stroke-width="2.5"/>
+        <!-- 후두개 확대 -->
+        <clipPath id="cpZ"><rect x="26" y="252" width="176" height="174" rx="10"/></clipPath>
+        <rect x="26" y="252" width="176" height="174" rx="10" fill="#F6D6CE" stroke="#8A6420" stroke-width="1.5"/>
+        <g clip-path="url(#cpZ)" style="pointer-events:none">
+          <g transform="translate(-494,-144.5) scale(1.9)">
+            <path d="M349 200 L349 320 L370 320 L370 200 Z" fill="#EED4C0"/>
+            <path d="M250 200 C290 205 310 212 313 222 C321 232 320 244 312 254 C306 260 298 262 290 260 L250 280 Z" fill="url(#gTongue)" stroke="#B5615A" stroke-width=".7"/>
+            <path d="M304 264 L330 260 L330 320 L304 320 Z" fill="url(#gAir)" stroke="#6F93B5" stroke-width=".7"/>
+            <path d="M304 279 L315 284 L304 289 Z M330 279 L319 284 L330 289 Z" fill="#E4B2A4" stroke="#B9786A" stroke-width=".5"/>
+            <path d="M292 266 C287 280 289 294 296 302 L304 302 L304 264 Z" fill="url(#gCart)" stroke="#C49A5C" stroke-width=".7"/>
+            <g stroke="#E3C98F" stroke-width="2.4" stroke-linecap="round"><line x1="301" y1="308" x2="306" y2="308"/><line x1="301" y1="316" x2="306" y2="316"/></g>
+            <path d="M334 258 L350 258 L350 320 L334 320 Z" fill="url(#gEsoS)" stroke="#B5735A" stroke-width=".7"/>
+            <ellipse cx="282" cy="262" rx="7" ry="3.5" fill="#F1E8D8" stroke="#CDBFA6" stroke-width=".7"/>
+            <g class="epiMove"><path d="M300 262 C303 246 309 233 320 222 C324 230 321 248 312 264 Z" fill="url(#gCart)" stroke="#A67C3C" stroke-width=".9"/><path d="M304 262 C308 248 312 238 318 228" fill="none" stroke="#C49A5C" stroke-width=".5"/></g>
+            <g class="flow fAir"><line x1="317" y1="212" x2="317" y2="296" stroke="#245A86" stroke-width="1.5" stroke-dasharray="3 3" marker-end="url(#mAir)"/></g>
+            <g class="flow fGi off"><path d="M290 214 C320 222 338 238 342 262 L342 300" fill="none" stroke="#7E3F14" stroke-width="1.5" stroke-dasharray="3 3" marker-end="url(#mGi)"/></g>
+          </g>
         </g>
-
-        <!-- ===== 기도 ===== -->
-        <!-- 구강·인두 -->
-        <path id="r-oral" class="hit both" tabindex="0" role="button" aria-label="구강과 인두"
-              d="M190 70 C200 52 320 52 330 70 C340 92 320 112 300 118 L288 120 L288 182 L262 182 L258 132 C230 128 198 112 190 92 Z"
-              fill="#F4DCD4" stroke="#B97A68" stroke-width="2"/>
-        <!-- 후두 -->
-        <path id="r-larynx" class="hit air" tabindex="0" role="button" aria-label="후두"
-              d="M238 182 L262 182 L266 186 L266 218 C266 226 238 226 238 218 Z"
-              fill="var(--air-fill)" stroke="var(--air)" stroke-width="2"/>
-        <path d="M236 180 C244 170 258 168 266 176" fill="none" stroke="var(--air-dark)" stroke-width="2.5"/>
-        <!-- 기관 -->
-        <path id="r-trachea" class="hit air" tabindex="0" role="button" aria-label="기관과 기관분기부"
-              d="M240 222 L264 222 L264 352 L272 366 L232 366 L240 352 Z"
-              fill="var(--air-fill)" stroke="var(--air)" stroke-width="2"/>
-        <g stroke="var(--air)" stroke-width="1" opacity=".55">
-          <line x1="241" y1="240" x2="263" y2="240"/><line x1="241" y1="258" x2="263" y2="258"/><line x1="241" y1="276" x2="263" y2="276"/>
-          <line x1="241" y1="294" x2="263" y2="294"/><line x1="241" y1="312" x2="263" y2="312"/><line x1="241" y1="330" x2="263" y2="330"/>
+        <text x="34" y="270" class="lbl" fill="#8A6420">후두개 확대</text>
+        <text x="34" y="286" class="lbl sm" fill="#1A2030" id="epiCap2">열림 → 공기가 후두로</text>
+        <text x="34" y="330" class="lbl sm" fill="#8E4A38">혀뿌리</text>
+        <text x="84" y="416" class="lbl sm" fill="var(--air-dark)">후두·기관</text>
+        <text x="150" y="416" class="lbl sm" fill="var(--gi-dark)">식도</text>
+        <text x="162" y="300" class="lbl sm" fill="#8A6420">후두개</text>
+        <text x="24" y="34" class="ptitle">① 옆에서 본 머리·목 — 공기와 음식이 갈라지는 곳</text>
+        <g stroke="#8A8F99" stroke-width=".8">
+          <line x1="130" y1="171" x2="232" y2="171"/><line x1="130" y1="216" x2="238" y2="216"/>
+          <line x1="460" y1="150" x2="336" y2="150"/><line x1="460" y1="214" x2="319" y2="232"/>
+          <line x1="460" y1="262" x2="322" y2="284"/><line x1="460" y1="298" x2="322" y2="316"/>
+          <line x1="460" y1="322" x2="350" y2="326"/><line x1="460" y1="100" x2="406" y2="130"/>
         </g>
-        <!-- 우측 기관지: 더 수직 -->
-        <path id="r-rbronch" class="hit air" tabindex="0" role="button" aria-label="우측 기관지"
-              d="M232 366 L248 366 L226 420 L218 470 L206 520 L192 518 L204 468 L210 420 L222 392 Z
-                 M214 430 L180 452 L176 444 L210 420 Z
-                 M220 404 L170 380 L174 372 L224 394 Z"
-              fill="var(--air-fill)" stroke="var(--air)" stroke-width="2"/>
-        <!-- 좌측 기관지: 더 수평 -->
-        <path id="r-lbronch" class="hit air" tabindex="0" role="button" aria-label="좌측 기관지와 말초"
-              d="M256 366 L272 366 L310 398 L330 440 L344 510 L330 512 L318 446 L300 410 Z
-                 M306 404 L352 380 L356 388 L312 414 Z"
-              fill="var(--air-fill)" stroke="var(--air)" stroke-width="2"/>
+        <text x="126" y="175" class="lbl" fill="#8E4A38" text-anchor="end">구강</text>
+        <text x="126" y="220" class="lbl" fill="#8E4A38" text-anchor="end">혀</text>
+        <text x="464" y="104" class="lbl sm" fill="#7A6A52">경추</text>
+        <text x="464" y="154" class="lbl" fill="#8E4A38">인두</text>
+        <text x="464" y="218" class="lbl" fill="#8A6420">후두개</text>
+        <text x="24" y="54" class="lbl sm" fill="#5E6573" id="epiCap">숨쉴 때 — 후두개가 서 있어 공기가 후두로 들어갑니다</text>
+        <text x="464" y="266" class="lbl sm" fill="var(--air-dark)">후두·성대</text>
+        <text x="464" y="302" class="lbl sm" fill="var(--air-dark)">기관 (앞)</text>
+        <text x="464" y="326" class="lbl sm" fill="var(--gi-dark)">식도 (뒤)</text>
 
-        <!-- 라벨 -->
-        <text x="342" y="88" class="lbl" fill="#8E4A38">구강·인두</text>
-        <text x="146" y="205" class="lbl" fill="var(--air-dark)">후두</text>
-        <line x1="180" y1="200" x2="236" y2="200" stroke="var(--air-dark)" stroke-width="1"/>
-        <text x="132" y="290" class="lbl" fill="var(--air-dark)" opacity="0">.</text>
-        <text x="150" y="250" class="lbl" fill="var(--air-dark)">기관</text>
-        <line x1="182" y1="246" x2="238" y2="250" stroke="var(--air-dark)" stroke-width="1"/>
-        <text x="104" y="372" class="lbl sm" fill="var(--air-dark)">우측 주기관지</text>
-        <text x="104" y="386" class="lbl sm" fill="var(--air-dark)">(더 수직)</text>
-        <text x="108" y="512" class="lbl sm" fill="var(--air-dark)">우하엽</text>
-        <text x="352" y="410" class="lbl sm" fill="var(--air-dark)">좌측 주기관지</text>
-        <text x="352" y="424" class="lbl sm" fill="var(--air-dark)">(더 수평)</text>
-        <text x="318" y="260" class="lbl" fill="var(--gi-dark)">식도</text>
-        <text x="318" y="276" class="lbl sm" fill="var(--gi-dark)">(기관 뒤)</text>
-        <line x1="316" y1="256" x2="290" y2="262" stroke="var(--gi-dark)" stroke-width="1"/>
-        <text x="448" y="640" class="lbl" fill="var(--gi-dark)" text-anchor="end">위</text>
-        <text x="196" y="700" class="lbl sm" fill="var(--gi-dark)">유문·십이지장</text>
-        <text x="346" y="752" class="lbl sm" fill="var(--gi-dark)">트라이츠 인대</text>
-        <text x="380" y="826" class="lbl" fill="var(--gi-dark)">소장</text>
-        <text x="70" y="940" class="lbl sm" fill="var(--gi-dark)">회맹판</text>
-        <line x1="112" y1="936" x2="150" y2="922" stroke="var(--gi-dark)" stroke-width="1"/>
-        <text x="430" y="770" class="lbl sm" fill="var(--gi-dark)" text-anchor="end">대장</text>
+        <!-- ===== ② 정면: 가슴·배 ===== -->
+        <g transform="translate(0,450)">
+          <rect x="8" y="-6" width="544" height="886" rx="14" fill="#FFFFFF" stroke="#E4E1DA"/>
+          <path d="M246 0 L246 38 C200 48 120 52 82 80 C56 98 48 130 46 170 L54 520 C56 600 70 680 74 760 L76 872 L484 872 L486 760 C490 680 504 600 506 520 L514 170 C512 130 504 98 478 80 C440 52 360 48 314 38 L314 0 Z"
+                fill="url(#gBody)" stroke="#DCC6B2" stroke-width="1.5"/>
+          <path d="M276 46 C240 40 190 56 140 44 M284 46 C320 40 370 56 420 44" fill="none" stroke="#E3D3BE" stroke-width="7" stroke-linecap="round"/>
+          <!-- 간 -->
+          <path d="M60 384 C120 340 230 346 282 376 C300 392 292 420 262 440 C214 470 150 520 96 540 C72 530 62 470 60 384 Z" fill="#D99C86" opacity=".32"/>
+          <!-- 폐 -->
+          <g filter="url(#fSoft)" stroke="#D59AA6" stroke-width="1.3" fill="url(#gLung)">
+            <path d="M255 62 C215 58 160 90 138 150 C118 205 110 290 112 360 C140 352 170 342 200 342 C228 342 248 348 258 352 C252 300 248 240 256 180 C258 140 260 95 255 62 Z"/>
+            <path d="M305 62 C345 58 400 90 422 150 C442 205 450 290 448 368 C420 360 392 352 368 352 C350 352 335 356 326 362 C330 340 336 320 322 300 C312 285 304 270 304 240 C304 200 300 140 305 62 Z"/>
+          </g>
+          <g fill="none" stroke="#D49AA6" stroke-width="1.2" opacity=".8">
+            <path d="M246 120 C210 190 170 270 126 340"/><path d="M146 206 C180 200 214 206 236 216"/>
+            <path d="M314 120 C350 190 395 270 440 345"/>
+          </g>
+          <g fill="none" stroke="#D9C3AE" stroke-width="5" stroke-linecap="round" opacity=".3">
+            <path d="M262 84 C220 72 150 82 118 124"/><path d="M262 122 C220 110 150 120 114 162"/><path d="M262 160 C220 148 150 158 114 200"/>
+            <path d="M262 198 C220 186 150 196 114 238"/><path d="M262 236 C220 224 150 234 116 276"/><path d="M262 274 C220 262 150 272 118 314"/>
+            <path d="M298 84 C340 72 410 82 442 124"/><path d="M298 122 C340 110 410 120 446 162"/><path d="M298 160 C340 148 410 158 446 200"/>
+            <path d="M298 198 C340 186 410 196 446 238"/><path d="M298 236 C340 224 410 234 444 276"/><path d="M298 274 C340 262 410 272 442 314"/>
+          </g>
+          <path d="M268 262 C252 300 262 352 300 382 C336 370 370 340 366 300 C360 266 322 248 292 252 Z" fill="#E9AFA6" opacity=".42"/>
+          <path d="M60 380 C120 330 230 340 280 372 C330 345 440 340 500 392" fill="none" stroke="#C9A68C" stroke-width="2.5"/>
+          <path d="M252 578 C268 562 300 566 334 560 C372 554 404 556 416 566 C404 582 344 590 304 600 C280 606 256 600 252 578 Z" fill="#EFD69C" opacity=".6"/>
 
-        <!-- 증례 핀 -->
-        <g id="pins"></g>
+          <g class="hit" data-r="eso" tabindex="0" role="button" aria-label="식도">
+            <path d="M300 0 C301 100 300 200 302 280 C304 330 308 360 316 385 C320 396 326 401 334 405" fill="none" stroke="#B5735A" stroke-width="18" stroke-linecap="round"/>
+            <path d="M300 0 C301 100 300 200 302 280 C304 330 308 360 316 385 C320 396 326 401 334 405" fill="none" stroke="url(#gEsoS)" stroke-width="14.5" stroke-linecap="round"/>
+            <path d="M300 0 C301 100 300 200 302 280 C304 330 308 360 316 385" fill="none" stroke="#D99C86" stroke-width="1" stroke-dasharray="4 4"/>
+          </g>
+          <g class="hit" data-r="trachea" tabindex="0" role="button" aria-label="기관과 기관분기부">
+            <path d="M270 0 L290 0 L290 168 C290 174 286 178 280 178 C274 178 270 174 270 168 Z" fill="url(#gAir)" stroke="#6F93B5" stroke-width="1.3"/>
+            <g stroke="#E3C98F" stroke-width="3.4" stroke-linecap="round" id="trRings"></g>
+          </g>
+          <g class="hit" data-r="rbronch" tabindex="0" role="button" aria-label="우측 기관지" id="rtree"></g>
+          <g class="hit" data-r="lbronch" tabindex="0" role="button" aria-label="좌측 기관지" id="ltree"></g>
+
+          <g class="hit" data-r="stomach" tabindex="0" role="button" aria-label="위" filter="url(#fSoft)">
+            <path d="M326 402 C322 382 336 368 356 366 C392 362 432 385 446 430 C458 470 448 520 412 545 C380 566 330 566 298 542 L292 520 C312 528 340 526 356 508 C370 492 372 462 364 440 C358 424 350 414 342 410 Z"
+                  fill="url(#gStom)" stroke="#B26E58" stroke-width="1.4"/>
+            <g fill="none" stroke="#D3907A" stroke-width="1.1" opacity=".7">
+              <path d="M388 400 C410 430 420 470 406 510"/><path d="M372 412 C392 440 398 480 384 520"/><path d="M404 410 C426 444 432 490 418 528"/>
+              <path d="M330 546 C356 548 380 540 396 526"/>
+            </g>
+          </g>
+          <g class="hit" data-r="smallb" tabindex="0" role="button" aria-label="소장">
+            <path id="sbPath" d="M330 594 C350 602 358 626 350 650 C344 670 326 684 296 690 C246 700 196 700 192 720 C188 740 220 744 270 742 C330 740 392 734 398 756 C404 778 360 782 300 780 C240 778 196 774 192 794 C190 808 180 812 166 812"
+                  fill="none" stroke="#B26E58" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M330 594 C350 602 358 626 350 650 C344 670 326 684 296 690 C246 700 196 700 192 720 C188 740 220 744 270 742 C330 740 392 734 398 756 C404 778 360 782 300 780 C240 778 196 774 192 794 C190 808 180 812 166 812"
+                  fill="none" stroke="#F4D2C3" stroke-width="12.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M330 594 C350 602 358 626 350 650 C344 670 326 684 296 690 C246 700 196 700 192 720 C188 740 220 744 270 742 C330 740 392 734 398 756 C404 778 360 782 300 780 C240 778 196 774 192 794 C190 808 180 812 166 812"
+                  fill="none" stroke="#E2AC97" stroke-width="12.5" stroke-dasharray="1.2 5"/>
+          </g>
+          <g class="hit" data-r="pylduo" tabindex="0" role="button" aria-label="유문과 십이지장">
+            <path d="M296 531 C276 530 256 534 246 548 C236 564 236 600 246 620 C258 640 304 640 322 628 C332 620 336 606 330 594" fill="none" stroke="#B26E58" stroke-width="20" stroke-linecap="round"/>
+            <path d="M296 531 C276 530 256 534 246 548 C236 564 236 600 246 620 C258 640 304 640 322 628 C332 620 336 606 330 594" fill="none" stroke="#F2CDBC" stroke-width="16" stroke-linecap="round"/>
+            <path d="M296 531 C276 530 256 534 246 548 C236 564 236 600 246 620 C258 640 304 640 322 628 C332 620 336 606 330 594" fill="none" stroke="#DFA690" stroke-width="16" stroke-dasharray="1.2 6"/>
+            <ellipse cx="293" cy="531" rx="5" ry="10.5" fill="#D68C75" stroke="#9E5843" stroke-width="1.2"/>
+          </g>
+          <g class="hit" data-r="colon" tabindex="0" role="button" aria-label="회맹판과 대장">
+            <path d="M146 842 C140 858 148 868 160 872" fill="none" stroke="#B26E58" stroke-width="7" stroke-linecap="round"/>
+            <path d="M146 842 C140 858 148 868 160 872" fill="none" stroke="#F0C9B6" stroke-width="4.5" stroke-linecap="round"/>
+            <path d="M150 826 L150 640 C150 615 158 602 176 602 C210 604 250 660 292 668 C330 674 380 610 410 584 C424 572 432 580 432 600 L432 780 C432 808 410 824 372 822 C340 820 316 828 306 846 C300 856 298 864 298 876"
+                  fill="none" stroke="#A9644E" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M150 826 L150 640 C150 615 158 602 176 602 C210 604 250 660 292 668 C330 674 380 610 410 584 C424 572 432 580 432 600 L432 780 C432 808 410 824 372 822 C340 820 316 828 306 846 C300 856 298 864 298 876"
+                  fill="none" stroke="#EDC2AE" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M150 826 L150 640 C150 615 158 602 176 602 C210 604 250 660 292 668 C330 674 380 610 410 584 C424 572 432 580 432 600 L432 780 C432 808 410 824 372 822 C340 820 316 828 306 846 C300 856 298 864 298 876"
+                  fill="none" stroke="#CE8E77" stroke-width="26" stroke-dasharray="2 12" opacity=".55"/>
+            <path d="M150 640 L150 820 M176 602 C210 604 250 660 292 668 C330 674 380 610 410 584 M432 600 L432 780" fill="none" stroke="#C98670" stroke-width="2" opacity=".7"/>
+            <circle cx="163" cy="811" r="6.5" fill="#FFF7F1" stroke="#7E3F14" stroke-width="2.2"/>
+          </g>
+
+          <text x="24" y="22" class="ptitle">② 앞에서 본 가슴·배</text>
+          <text x="58" y="44" class="lbl sm" fill="#5E7E99">환자 오른쪽</text>
+          <text x="502" y="44" class="lbl sm" fill="#5E7E99" text-anchor="end">환자 왼쪽</text>
+          <g stroke="#8A8F99" stroke-width=".8">
+            <line x1="236" y1="96" x2="270" y2="96"/><line x1="326" y1="96" x2="309" y2="96"/>
+            <line x1="330" y1="146" x2="283" y2="174"/>
+            <line x1="150" y1="226" x2="250" y2="214"/><line x1="410" y1="226" x2="330" y2="204"/>
+            <line x1="272" y1="520" x2="288" y2="528"/><line x1="232" y1="600" x2="240" y2="596"/>
+            <line x1="96" y1="812" x2="156" y2="811"/>
+          </g>
+          <text x="232" y="100" class="lbl" fill="var(--air-dark)" text-anchor="end">기관</text>
+          <text x="330" y="100" class="lbl" fill="var(--gi-dark)">식도</text>
+          <text x="334" y="144" class="lbl sm" fill="var(--air-dark)">기관분기부</text>
+          <text x="64" y="222" class="lbl sm" fill="var(--air-dark)">우주기관지</text>
+          <text x="64" y="236" class="lbl sm" fill="var(--air-dark)">짧고 가파름</text>
+          <text x="496" y="222" class="lbl sm" fill="var(--air-dark)" text-anchor="end">좌주기관지</text>
+          <text x="496" y="236" class="lbl sm" fill="var(--air-dark)" text-anchor="end">길고 완만</text>
+          <g class="lbl sm" fill="#A0727C">
+            <text x="168" y="130">우상엽</text><text x="128" y="262">우중엽</text><text x="150" y="330">우하엽</text>
+            <text x="392" y="118" text-anchor="end">좌상엽</text><text x="430" y="324" text-anchor="end">좌하엽</text>
+          </g>
+          <text x="314" y="318" class="lbl sm" fill="#A0605A">심장</text>
+          <text x="500" y="404" class="lbl sm" fill="#8A7457" text-anchor="end">횡격막</text>
+          <text x="104" y="448" class="lbl sm" fill="#9A6450">간</text>
+          <text x="455" y="452" class="lbl" fill="var(--gi-dark)">위</text>
+          <text x="268" y="516" class="lbl sm" fill="var(--gi-dark)" text-anchor="end">유문</text>
+          <text x="228" y="604" class="lbl sm" fill="var(--gi-dark)" text-anchor="end">십이지장</text>
+          <text x="346" y="592" class="lbl sm" fill="var(--gi-dark)">트라이츠</text>
+          <text x="250" y="765" class="lbl" fill="var(--gi-dark)">소장</text>
+          <text x="452" y="700" class="lbl" fill="var(--gi-dark)">대장</text>
+          <text x="92" y="816" class="lbl sm" fill="var(--gi-dark)" text-anchor="end">회맹판</text>
+          <g id="pins"></g>
+        </g>
       </svg>
       <div class="legend">
         <span><i style="background:var(--air-fill);border:1px solid var(--air)"></i>기도 (흡인)</span>
@@ -391,6 +516,19 @@ const o='<span class="tag o">원자료</span>', c='<span class="tag c">인용</s
 const x=t=>'<span class="tag x">'+t+'</span>';
 
 const R={
+ epi:{n:'후두개',en:'Epiglottis',route:'both',
+  what:`<ul>
+   <li><b>위치</b>: 혀뿌리 바로 뒤, 후두 입구 위에 서 있는 잎 모양의 연골입니다. 혀뿌리와의 사이 오목한 곳이 후두개곡 (vallecula)입니다. <span class="tag x">일반 해부</span></li>
+   <li><b>작용</b>: 숨쉴 때는 서 있어 후두 입구가 열려 있고, 삼킬 때는 후두가 올라가며 후두개가 뒤로 접혀 입구를 덮어 음식이 식도로 넘어갑니다. 위 그림의 <b>숨쉴 때 / 삼킬 때</b> 버튼으로 움직임을 볼 수 있습니다. <span class="tag x">일반 생리 · 보유 논문에 직접 서술 없음</span></li>
+   <li>인두를 넘어간 물체 대부분이 소화관으로 가는 이유를 Huh 2022 review는 "인두의 해부와 삼킴 생리" 때문이라고만 씁니다. ${c}</li>
+   <li><b>보호가 약해지는 조건</b>: 고령·신경학적 질환·의식 저하에 따른 구역반사 (gag reflex) 저하, 정맥 진정, 국소마취, 누운 자세. ${c} (Huh 2022 review) · 근력 약화·반사 저하·인지 장애로 삼킴이 영향을 받는 환자. ${o} (Huh series 고찰)</li>
+   <li>똑바로 누운 자세에서는 인두로 떨어진 물체가 구역반사나 이물감을 일으키지 않을 수 있습니다. ${c} (Huh 2022 review) — 환자가 아무 반응이 없어도 안심할 근거가 아닙니다.</li>
+   <li>반대 의견: 누운 환자는 삼키지 못하므로 오히려 흡인·삼킴이 덜하다는 주장도 소개됩니다. ${x('상충 의견')} (Umesan)</li></ul>`,
+  mgmt:`<ul>
+   <li>진정 중이거나 고령인 환자는 보호 반사에 기대지 말고 러버댐·거즈 스크린·치실 결찰을 씁니다 (아래 예방 목록, 효과 측정 0편).</li>
+   <li>누운 환자가 물체를 놓치면 머리를 옆으로 돌려 볼 쪽으로 떨어지게 합니다. ${c} (Umesan)</li>
+   <li>쉰 목소리는 후두 폐색에서 나타날 수 있습니다. ${c} (Umesan)</li></ul>`,
+  refs:['huhR','huhS','umesan']},
  oral:{n:'구강·인두',en:'Oral cavity · Pharynx',route:'both',
   what:`<ul>
    <li>물건이 인두를 넘어가면 대부분 소화관으로, 일부만 기도로 갑니다. 인두 해부와 삼킴 생리 때문입니다. ${c} (Huh 2022 review)</li>
@@ -495,18 +633,27 @@ const R={
 };
 
 const PINS=[
- {id:1,x:200,y:478,r:'rbronch',col:'#1F5FD1',t:'드릴 헤드 — 76세, 무증상, "삼킨 것 같다"',body:'CT로 우중간기관지 → 우하엽기관지 확인, 진정하 연성 기관지내시경 여러 번 시도 끝에 제거. 48시간 기침·쉰 목소리 후 2주째 폐기능·영상 정상.',ref:'dechiara'},
- {id:2,x:336,y:496,r:'lbronch',col:'#1F5FD1',t:'근관 브로치 — 1주 뒤 무증상 발견',body:'병력 청취 중 드러나 좌하엽에서 확인, 국소마취하 연성 기관지내시경으로 제거.',ref:'yadav'},
- {id:3,x:296,y:470,r:'eso',col:'#B5652E',t:'국소의치 — 식사 중 (진료 밖)',body:'다른 병원 제거 실패 후 CT 종격동 기종·식도 천공. 이중 내시경 제거와 OTSC·Mantis 클립 봉합(전신마취), 3개월에 완전 폐쇄. 식도 내 높이는 도식상 위치입니다.',ref:'akuta'},
- {id:4,x:392,y:630,r:'stomach',col:'#B5652E',t:'헥스 드라이버 — 68세, 임플란트 시적 중',body:'기침하다 놓침. 흉부 X선 음성, 복부 X선 양성, 위. 국소마취하 위내시경으로 날카로운 끝부터 잡아 제거.',ref:'singh'},
- {id:5,x:322,y:676,r:'stomach',col:'#B5652E',t:'브라켓 3×4 mm — 17세, 수면 중',body:'X선 음성. 내시경에서 위 전정부에 박혀 작은 궤양, 그물로 제거.',ref:'cotrim'},
- {id:6,x:334,y:770,r:'smallb',col:'#B5652E',t:'파일 4 cm — 13세',body:'십이지장 원위부·공장 근위부에서 진행하지 않음. 상부 내시경 접근 불가 → CT → 풍선 소장내시경으로 제거.',ref:'cotrim'},
- {id:7,x:228,y:832,r:'smallb',col:'#B5652E',t:'수술용 칼날 1.5 cm — 15세',body:'근위 소장. 상부 내시경 음성 → 연속 X선 → 4일째 자연 배출.',ref:'cotrim'},
- {id:8,x:300,y:858,r:'smallb',col:'#B5652E',t:'K-파일 25 mm — 30세, 러버댐 없이 근관치료',body:'위 원위부 → 소장 정체. 상부 내시경 음성 → 매일 X선 → 3일째 CT → 4일째 개복술, 7일째 퇴원.',ref:'ptak'},
- {id:9,x:150,y:850,r:'colon',col:'#B5652E',t:'근관 파일 — 22세',body:'위 전정부 → 상행결장. 소장내시경 음성 → 연속 영상 → 대장내시경 Roth net 회수. 논문은 크기를 "4 mm 선상 음영"으로 기술.',ref:'tag'}
+ {id:1,x:218,y:317,r:'rbronch',col:'#1F5FD1',t:'드릴 헤드 — 76세, 무증상, "삼킨 것 같다"',body:'CT로 우중간기관지 → 우하엽기관지 확인, 진정하 연성 기관지내시경 여러 번 시도 끝에 제거. 48시간 기침·쉰 목소리 후 2주째 폐기능·영상 정상.',ref:'dechiara'},
+ {id:2,x:362,y:298,r:'lbronch',col:'#1F5FD1',t:'근관 브로치 — 1주 뒤 무증상 발견',body:'병력 청취 중 드러나 좌하엽에서 확인, 국소마취하 연성 기관지내시경으로 제거.',ref:'yadav'},
+ {id:3,x:302,y:250,r:'eso',col:'#B5652E',t:'국소의치 — 식사 중 (진료 밖)',body:'다른 병원 제거 실패 후 CT 종격동 기종·식도 천공. 이중 내시경 제거와 OTSC·Mantis 클립 봉합(전신마취), 3개월에 완전 폐쇄. 식도 내 높이는 도식상 위치입니다.',ref:'akuta'},
+ {id:4,x:414,y:470,r:'stomach',col:'#B5652E',t:'헥스 드라이버 — 68세, 임플란트 시적 중',body:'기침하다 놓침. 흉부 X선 음성, 복부 X선 양성, 위. 국소마취하 위내시경으로 날카로운 끝부터 잡아 제거.',ref:'singh'},
+ {id:5,x:332,y:545,r:'stomach',col:'#B5652E',t:'브라켓 3×4 mm — 17세, 수면 중',body:'X선 음성. 내시경에서 위 전정부에 박혀 작은 궤양, 그물로 제거.',ref:'cotrim'},
+ {id:6,x:340,y:608,r:'smallb',col:'#B5652E',t:'파일 4 cm — 13세',body:'십이지장 원위부·공장 근위부에서 진행하지 않음. 상부 내시경 접근 불가 → CT → 풍선 소장내시경으로 제거.',ref:'cotrim'},
+ {id:7,x:296,y:690,r:'smallb',col:'#B5652E',t:'수술용 칼날 1.5 cm — 15세',body:'근위 소장. 상부 내시경 음성 → 연속 X선 → 4일째 자연 배출.',ref:'cotrim'},
+ {id:8,x:300,y:780,r:'smallb',col:'#B5652E',t:'K-파일 25 mm — 30세, 러버댐 없이 근관치료',body:'위 원위부 → 소장 정체. 상부 내시경 음성 → 매일 X선 → 3일째 CT → 4일째 개복술, 7일째 퇴원.',ref:'ptak'},
+ {id:9,x:150,y:700,r:'colon',col:'#B5652E',t:'근관 파일 — 22세',body:'위 전정부 → 상행결장. 소장내시경 음성 → 연속 영상 → 대장내시경 Roth net 회수. 논문은 크기를 "4 mm 선상 음영"으로 기술.',ref:'tag'}
 ];
 
-const ID={oral:'r-oral',larynx:'r-larynx',trachea:'r-trachea',rbronch:'r-rbronch',lbronch:'r-lbronch',eso:'r-eso',stomach:'r-stomach',pylduo:'r-pylduo',smallb:'r-smallb',colon:'r-colon'};
+const HITS=[...document.querySelectorAll('.hit')];
+/* 기관지 나무: [x1,y1,x2,y2,굵기] */
+const RT=[[276,172,252,220,15],[256,212,222,186,9],[222,186,198,166,6],[222,186,200,204,5],[198,166,178,150,3.5],[198,166,190,140,3.5],[252,220,242,262,12],[244,256,212,282,7],[212,282,190,300,4],[212,282,200,312,4],[242,262,230,305,10],[230,305,206,330,6],[230,305,238,332,5],[230,305,252,326,4.5],[206,330,184,336,3.5],[206,330,166,318,3.5]];
+const LT=[[284,172,340,208,14],[338,206,368,182,9],[368,182,390,160,6],[368,182,394,200,5],[390,160,406,146,3.5],[390,160,384,136,3.5],[352,224,384,252,6],[384,252,404,268,4],[340,208,356,262,10],[356,262,364,310,7],[364,310,388,332,5],[364,310,360,338,5],[364,310,344,330,4]];
+function tree(id,S){const NS='http://www.w3.org/2000/svg',g=document.getElementById(id);
+  [['#6F93B5',3],['#EAF1F7',0],['transparent',16]].forEach(([col,add])=>S.forEach(s=>{const l=document.createElementNS(NS,'line');
+    l.setAttribute('x1',s[0]);l.setAttribute('y1',s[1]);l.setAttribute('x2',s[2]);l.setAttribute('y2',s[3]);
+    l.setAttribute('stroke',col);l.setAttribute('stroke-width',s[4]+add);l.setAttribute('stroke-linecap','round');g.appendChild(l);}));}
+tree('rtree',RT);tree('ltree',LT);
+(function(){const g=document.getElementById('trRings');let s='';for(let y=8;y<164;y+=10)s+='<line x1="271.5" y1="'+y+'" x2="288.5" y2="'+y+'"/>';g.innerHTML=s;})();
 let cur='oral', tab='what';
 
 function link(k){const p=P[k];return '<a href="'+BASE+ME+p[1]+'" target="_blank" rel="noopener">'+p[0]+'</a>';}
@@ -522,11 +669,7 @@ function render(){
     '<h2>'+r.n+routeTag(r.route)+'</h2><p class="en">'+r.en+'</p>'+
     '<div class="tabs">'+[['what','무슨 일이'],['mgmt','관리'],['refs','근거']].map(t=>'<button data-tab="'+t[0]+'"'+(tab===t[0]?' class="on"':'')+'>'+t[1]+'</button>').join('')+'</div>'+
     '<div class="tabbody">'+body+'</div>'+pinHtml;
-  Object.entries(ID).forEach(([k,id])=>{
-    const el=document.getElementById(id);
-    const shapes=el.tagName==='g'?el.querySelectorAll('path:last-of-type, circle'):[el];
-    shapes.forEach(s=>s.classList.toggle('selected',k===cur));
-  });
+  HITS.forEach(el=>el.classList.toggle('sel',el.dataset.r===cur));
 }
 function selectRegion(k){cur=k;render();}
 function showPin(id){
@@ -551,9 +694,9 @@ PINS.forEach(p=>{
 });
 
 /* 부위 클릭 */
-Object.entries(ID).forEach(([k,id])=>{
-  const el=document.getElementById(id);
-  el.addEventListener('click',()=>{tab='what';selectRegion(k);document.querySelectorAll('.pin').forEach(e=>e.classList.remove('on'));});
+HITS.forEach(el=>{
+  const k=el.dataset.r;
+  el.addEventListener('click',()=>{tab='what';selectRegion(k);if(k==='epi')setEpi(epiMode==='breath'?'swallow':'breath');document.querySelectorAll('.pin').forEach(e=>e.classList.remove('on'));});
   el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tab='what';selectRegion(k);}});
 });
 document.getElementById('panel').addEventListener('click',e=>{
@@ -565,9 +708,9 @@ document.getElementById('panel').addEventListener('click',e=>{
 document.querySelectorAll('[data-route]').forEach(b=>b.addEventListener('click',()=>{
   document.querySelectorAll('[data-route]').forEach(x=>x.classList.toggle('on',x===b));
   const rt=b.dataset.route;
-  Object.entries(ID).forEach(([k,id])=>{
-    const r=R[k].route;
-    document.getElementById(id).classList.toggle('dim', rt!=='all' && r!==rt && r!=='both');
+  HITS.forEach(el=>{
+    const r=R[el.dataset.r].route;
+    el.classList.toggle('dim', rt!=='all' && r!==rt && r!=='both');
   });
   document.querySelectorAll('.pin').forEach(el=>{
     const r=R[PINS.find(p=>p.id===+el.dataset.id).r].route;
@@ -580,6 +723,19 @@ document.getElementById('pinBtn').addEventListener('click',e=>{
   const on=!e.target.classList.contains('on'); e.target.classList.toggle('on',on);
   pg.style.display=on?'':'none';
 });
+
+/* 후두개 숨쉴 때 / 삼킬 때 */
+let epiMode='breath';
+function setEpi(m){epiMode=m;
+  document.getElementById('map').classList.toggle('swallow',m==='swallow');
+  document.querySelectorAll('.fAir').forEach(e=>e.classList.toggle('off',m==='swallow'));
+  document.querySelectorAll('.fGi').forEach(e=>e.classList.toggle('off',m!=='swallow'));
+  document.getElementById('epiCap2').textContent= m==='swallow'?'덮임 → 음식은 식도로':'열림 → 공기가 후두로';
+  document.getElementById('epiCap').textContent= m==='swallow'
+    ? '삼킬 때 — 후두개가 접혀 후두 입구를 덮고, 음식은 식도로'
+    : '숨쉴 때 — 후두개가 서 있어 공기가 후두로 들어갑니다';
+  document.querySelectorAll('[data-epi]').forEach(b=>b.classList.toggle('on',b.dataset.epi===m));}
+document.querySelectorAll('[data-epi]').forEach(b=>b.addEventListener('click',()=>{setEpi(b.dataset.epi);if(cur!=='epi'){tab='what';selectRegion('epi');}}));
 
 /* 연령 막대 (Huh series) */
 const AGE=[['60세 미만','2.7–14.4',14.4],['60–69세','22.2',22.2],['70–79세','32.6',32.6],['80세 이상','100.5',100.5]];
