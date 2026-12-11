@@ -2,7 +2,7 @@
 title: "종합 — overviews"
 authors: navigation
 year: 2026
-date: 2026-11-27
+date: 2026-12-12
 doi: N/A
 source: navigation
 category: overviews
@@ -15,20 +15,20 @@ tags: [navigation, category-index, overviews]
 > [!summary] 한국어 핵심요약
 > - **분야**: 종합
 > - **범위**: Synthesis pages spanning multiple categories
-> - **수록 논문**: 393편
+> - **수록 논문**: 404편
 
 ## Three-line Summary
 
 **Scope**: Synthesis pages spanning multiple categories
-**Indexed papers**: 393 papers in `wiki/overviews/`.
+**Indexed papers**: 404 papers in `wiki/overviews/`.
 
 ## 세줄요약
 
 **분야**: 종합
-**수록 논문**: 393편
+**수록 논문**: 404편
 **하위 카테고리**: 없음
 
-## Papers in this Category (393)
+## Papers in this Category (404)
 
 | Paper |
 |---|
@@ -64,6 +64,7 @@ tags: [navigation, category-index, overviews]
 | [[bundle-bone-gap-management-immediate-implants-overview|Bundle Bone, Gap Management, and Immediate Implants — Periospot Article Overview (2026 Update)]] |
 | [[bundle-bone-structural-vulnerability-gap-grafting-evidence-overview|Bundle Bone Structural Vulnerability and Buccal-Gap Grafting at Immediate Implants — Evidence from Ingested Studies]] |
 | [[c-shaped-canal-anatomy-prevalence-overview|C-shaped Root Canal Anatomy: Prevalence, Geography & Clinical Management — 12-paper synthesis]] |
+| [[calcified-canal-negotiation-stepwise-overview|석회화 근관 탐색 단계별 전략 — 적응증 판단부터 가이드·외과까지]] |
 | [[canal-shaping-glidepath-niti-fatigue-overview|Canal Shaping — Glide Path Geometry, Biological Cost, NiTi Fatigue & Sterilization 종합]] |
 | [[caries-biomimetic-remineralization-orthodontic-pediatric-crown-overview|교정 처치 주변 재광화 및 소아 전치부 크라운 선택 — 바이오마임틱 HA·교정장치 부위·지르코니아 크라운 종합]] |
 | [[caries-detection-remineralization-overview|우식 탐지·백색반점·재광화·근관거리(root caries) 종합]] |
@@ -108,6 +109,7 @@ tags: [navigation, category-index, overviews]
 | [[dental-emergency-preparedness-cpr-aed-overview|Overview: Dental Emergency Preparedness — CPR, AED, and Clinical Readiness]] |
 | [[dental-erosion-epidemiology-risk-factors-management-overview|치아침식증 역학·위험인자·예방관리 종합: GERD·섭식장애·산성음료]] |
 | [[dental-erosion-etiology-prevention-synthesis|치아침식(ETW) 병인·산성 챌린지·예방 종합 (Dental Erosion: Etiology / Acid Challenge / Prevention)]] |
+| [[dental-foreign-body-aspiration-ingestion-overview|Dental Foreign-Body Aspiration & Ingestion — Frequency, Objects, Management Branches, Prevention, and Where the Evidence Stops]] |
 | [[dental-handpiece-bur-selection-overview|Overview: Dental Handpieces & Burs — Type Selection, Indications & Cutting-Instrument Alternatives]] |
 | [[dental-health-economics-overview|Overview: Dental Health Economics — Demand, Cost-Sharing & Workforce]] |
 | [[dental-imaging-effective-dose-background-equivalent-overview|Overview: Dental Radiographic Effective Doses as Natural-Background Equivalents]] |
@@ -123,6 +125,7 @@ tags: [navigation, category-index, overviews]
 | [[dental-vasovagal-syncope-overview|Dental Vasovagal Syncope — Mechanism, Differential, Prevention and Chairside Management (Synthesis)]] |
 | [[dental-workforce-delegation-skill-mix-overview|Overview: Dental Workforce Delegation, Skill-Mix & Team Communication]] |
 | [[dentin-hypersensitivity-overview|Dentin Hypersensitivity (시린이) — 진단·치료·예방의 통합 framework (한국 임상 적용 2026)]] |
+| [[dentin-pulp-complex-dentinogenesis-aging-overview|상아질-치수 복합체 생물학 — 2차·3차 상아질 형성, 치수 방어, 상아모세포 노화 (Dentin-Pulp Complex: Secondary/Tertiary Dentinogenesis, Pulp Defence and Odontoblast Aging)]] |
 | [[dentist-burnout-mental-health-overview|치과의사·DCP 번아웃·정신건강 종합]] |
 | [[diabetic-patient-immediate-implant-decision|Diabetic Patient + Immediate Implant: An HbA1c- and Site-Gated Decision Synthesis]] |
 | [[digital-complete-denture-cost-consensus-overview|디지털 총의치 비용·워크플로우 합의 — 디지털 vs 전통 비용 동등성, 전문가 합의 프로토콜]] |
@@ -144,6 +147,7 @@ tags: [navigation, category-index, overviews]
 | [[early-bone-loss-loading-foundations-overview|초기 골소실·하중 역학 기초 고찰 — 1992–2005 다섯 편 종합 (Early Bone Loss & Loading Mechanics: Foundational Reviews)]] |
 | [[early-implant-failure-risk-prevention-overview|Overview: Early Implant Failure (before prosthetic loading) — Risk Factors & Prevention]] |
 | [[early-implant-failure-surveillance-update-2022-2026-overview|Early (Pre-Prosthetic) Implant Failure — 2022–2026 Surveillance Update: Definition Drift, Implant- vs Patient-Level Effects, Drug & Sinus Signals]] |
+| [[edentulous-maxilla-implants-gccg-consensus-overview|상악 무치악 재활 — 1차 GCCG 글로벌 컨센서스 시리즈 종합 (Edentulous Maxilla: 1st Global Consensus for Clinical Guidelines)]] |
 | [[emergence-angle-threshold-context-dependence-overview|Emergence-Angle Thresholds Are Conditional — Depth, Reference Point, Implant Position, Abutment Height and Implant Design (출현각도 역치는 조건부 — 깊이·기준점·식립위치·지대주높이·임플란트 형태)]] |
 | [[endodontic-access-cavity-decision-tree|근관 접근와동 설계 결정 트리 — TEC vs MIA vs 유도 근관치료]] |
 | [[endodontic-endotoxin-lps-lta-overview|Endodontic Endotoxins (LPS) & LTA: Role in Infection and Removal by Treatment — 6-paper synthesis]] |
@@ -152,6 +156,7 @@ tags: [navigation, category-index, overviews]
 | [[endodontic-pulp-periapical-diagnosis-overview|Overview: Endodontic Pulp & Periapical Diagnosis]] |
 | [[endodontic-umbrella-review-evidence-roundup-overview|Endodontic Umbrella-Review Evidence Roundup — Postop Pain · Periapical Diagnosis · Regeneration · Primary/VPT · Guided & Surgical]] |
 | [[endodontics-comprehensive-ladder|Endodontics — VPT·Regenerative·근관치료 의사결정 Comprehensive Ladder]] |
+| [[esthetic-zone-implant-depth-position-to-emergence-transfer-overview|Esthetic-Zone Implant Depth — From 3D Position Planning to Emergence-Profile Transfer (심미부 임플란트 깊이 — 3차원 식립 계획에서 출현윤곽 전달까지)]] |
 | [[evidence-appraisal-toolkit|Evidence Appraisal Toolkit for the Clinical Dentist]] |
 | [[evidence-practice-gap-dentistry-overview|Evidence–Practice Gap in Dentistry Overview]] |
 | [[extraction-socket-biologic-agents-prf-collagen-rhbmp2-healing-overview|Extraction Socket Biologic Agents — PRF, Collagen, and rhBMP-2 for Early Healing and Dimensional Preservation]] |
@@ -228,6 +233,7 @@ tags: [navigation, category-index, overviews]
 | [[isq-loading-threshold|임플란트 안정성 지수 (Implant Stability Quotient, ISQ) 부하 결정 임계값 — Confidence 등급별 매트릭스]] |
 | [[keratinized-mucosa-peri-implant-health-overview|각화점막(KM)과 임플란트주위 건강 — 위험인자·증대술 종합]] |
 | [[korean-dental-practice-management-overview|한국 치과 개원 환경 — 법적 판례·인력 분포 현황 종합]] |
+| [[korean-implant-longevity-early-failure-overview|Dental Implant Longevity and Early (Pre-Prosthetic) Failure in Korea — Korean Institution Cohorts and NHIS Data (2011–2026)]] |
 | [[korean-university-hospital-implant-survival-cohorts-overview|Dental Implant Survival in Korean University-Hospital Cohorts — Long-Term Survival, Failure Modes & Risk Factors (2011–2026)]] |
 | [[last-lipid-emulsion-dental-overview|Local Anesthetic Systemic Toxicity (LAST) and Lipid Emulsion Rescue in Dental Practice]] |
 | [[lateral-window-design-size-position-overview|Lateral Window Design — Size and Position Planning for Sinus Floor Elevation]] |
@@ -323,11 +329,13 @@ tags: [navigation, category-index, overviews]
 | [[primary-molar-caries-pulp-restoration-decision-tree|Carious Primary Molar — Pulp Therapy & Restoration Decision Tree: Evidence Synthesis]] |
 | [[primary-tooth-endodontic-medicament-obturation-equivocal-overview|소아 유치 근관 처치 3축 — 치근단 매복제·충전재·진단 불명확 치수 처치 결정]] |
 | [[primary-vs-secondary-implant-healing-closure-overview|Primary vs Secondary (Open) Healing in Implant Surgery — Is Forcing Tension-Free Primary Closure Worth the Cost?]] |
+| [[primescan-clinical-performance-overview|Overview: Primescan (CEREC) Clinical Performance and Decision Guide]] |
 | [[professional-biofilm-management-gbt-air-polishing-overview|Overview: Professional Dental Biofilm Management — Guided Biofilm Therapy, Air Polishing, and Mechanical Debridement]] |
 | [[progressive-loading-implant-crown-evidence-overview|점진적 부하 (Progressive Loading) — 임플란트 크라운 인체 근거 종합: 방향은 일관되나 규모·설계가 약한 소규모 연구군]] |
 | [[prosthetic-materials-decision-ladder|Prosthetic Materials — Crown·Bridge·Implant Prosthesis Decision Ladder]] |
 | [[provisional-pediatric-crown-material-selection-overview|임시 크라운 재료 선택과 소아 유치 전장 크라운 유지율 비교]] |
 | [[psaa-hemorrhage-management-lateral-sinus-lift-overview|PSAA Hemorrhage Management in Lateral-Window Sinus Floor Elevation — Overview]] |
+| [[pulp-stones-clinical-overview|치수결석 (Pulp Stones) 임상 종합 — 정의·분포·병인·검출·전신질환 연관·근관치료 함의]] |
 | [[pulpal-neurogenic-inflammation-counter-systems-overview|치수 신경성 염증과 내인성 제동장치 — 브레이크는 조용히 고장난다 (Pulpal Neurogenic Inflammation and Its Counter-Systems)]] |
 | [[radiology-category-synthesis-overview|Dental Radiology — Category Synthesis Overview]] |
 | [[rct-protocol-comprehensive|근관치료 정립된 프로토콜 — 충전까지 5단계 종합 (RCT Protocol: Access to Obturation)]] |
@@ -392,6 +400,7 @@ tags: [navigation, category-index, overviews]
 | [[tmj-dislocation-recurrence-prevention-overview|TMJ 탈구 — 재발 예방 근거 종합 (Autologous Blood, Prolotherapy, Botulinum Toxin & Surgery)]] |
 | [[tmj-dislocation-recurrence-risk-diagnosis-iatrogenic-overview|TMJ 탈구 — 재발 위험인자·진단 영상·의인성 비율 종합 (Who Recurs, Diagnosis & Imaging, Iatrogenic Share)]] |
 | [[tmj-dislocation-reduction-recurrence-overview|TMJ Dislocation — Acute Reduction and Recurrence Prevention (10 papers: 1 CPG, 1 international consensus, 3 SR/mapping, 4 cohorts, 1 teaching model)]] |
+| [[tmj-functional-anatomy-structure-role-failure-overview|Overview: TMJ Functional Anatomy — What Each Structure Does, What Normal Looks Like, and How It Fails]] |
 | [[tmj-inflammatory-arthritis-overview|Overview: Inflammatory Arthritis of the TMJ (JIA · RA · PsA) — Silent Disease, Unstable Imaging, Empty Treatment Evidence]] |
 | [[tmj-pharmacological-intraarticular-treatment-overview|TMJ Pharmacological & Intraarticular Treatment — Evidence Synthesis by Subtype]] |
 | [[tmj-retrodiscal-tissue-disc-displacement-overview|Overview: The Retrodiscal Tissue in TMJ Disc Displacement — Not a Brake, but the Compartment That Adapts, Hurts, and Shows Up on MRI]] |
@@ -418,6 +427,7 @@ tags: [navigation, category-index, overviews]
 | [[vitamin-d-osseointegration-implant-overview|Vitamin D & Osseointegration / Implant Failure Overview (비타민 D·골유착·임플란트 실패 종합)]] |
 | [[watanabe-toothpick-method-toothbrushing-synthesis|Watanabe Toothpick Method (이쑤시개법) of Toothbrushing — Evidence Synthesis]] |
 | [[worn-dentition-rehabilitation-direct-indirect-strategy-overview|Worn Dentition Rehabilitation — Direct vs Indirect Minimally Invasive Strategy]] |
+| [[zirconia-antagonist-enamel-wear-overview|Zirconia Restorations and Antagonist Enamel Wear — Evidence Synthesis]] |
 | [[zirconia-block-overview|지르코니아 블록 — 제조·결함·소결·선택 종합 (CAD/CAM Blank)]] |
 | [[zirconia-chairside-adjustment-polishing-overview|Chairside Adjustment and Polishing of Monolithic Zirconia — Roughness, Strength, Phase, Color, and Protocol]] |
 | [[zirconia-fracture-mechanisms-overview|지르코니아 파절 기전 종합 — 왜 가장 강한 치과 세라믹이 부러지는가]] |
@@ -425,3 +435,4 @@ tags: [navigation, category-index, overviews]
 | [[zirconia-material-clinical-overview|치과용 지르코니아 — 재료과학·세대분류·생존율·LTD·파절수리 종합]] |
 | [[zirconia-occlusal-efficiency-overview|Zirconia Crowns and Occlusal Efficiency — Clinical Evidence Overview]] |
 | [[zirconia-types-clinical-selection|Zirconia Types — 3Y vs 4Y vs 5Y vs UHTZ Clinical Selection]] |
+| [[zirconia-yttria-grades-microstructure-explainer|3Y·4Y·5Y 지르코니아 — 미세구조에서 다층 디스크까지 (설명형 종합 + 카드뉴스 수치 대조)]] |
