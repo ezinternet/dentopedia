@@ -1,0 +1,103 @@
+TITLE: Foreign body aspiration and ingestion in dental clinic: a seven-year retrospective study
+AUTHORS: Huh Jisun, Lee Namkwon, Kim Ki-Yeol, Jung Seoyeon, Cha Jungyul, Kim Kee-Deog, Park Wonse
+JOURNAL: Journal of Dental Anesthesia and Pain Medicine
+ID[pmcid]: PMC9171336
+ID[pmcid-ver]: PMC9171336.1
+ID[pmcaid]: 9171336
+ID[pmcaiid]: 9171336
+ID[pmid]: 35693354
+ID[doi]: 10.17245/jdapm.2022.22.3.187
+
+## ABSTRACT
+BackgroundThis retrospective study investigated the incidence rate of accidental foreign body aspiration and ingestion according to patient sex, age, and dental department. This study aimed to verify whether the incidence rate is higher in geriatric than in younger patients and whether it is different among dental departments.
+MethodsAccidental foreign body aspiration and ingestion cases were collected from electronic health records and the safety report system of Yonsei University Dental Hospital from January 2011 to December 2017. The collected data included patients’ age, sex, medical conditions, treatment procedures, and foreign objects that were accidentally aspirated or ingested. The incidence rate was calculated as the number of accidental foreign body aspirations and ingestions relative to the total number of patient visits. Differences depending on the patients’ sex, age, and dental department were statistically identified.
+ResultsThere were 2 aspiration and 37 ingestion cases during the 7-year analysis period. The male to female incidence ratio was 2.8:1. The incidence rate increased with age and increased rapidly among those aged 80 years or older. Seven of the 37 patients with accidental foreign body ingestion had intellectual disability, Lou Gehrig’s disease, dystonia, or oral and maxillofacial cancer. The incidence rate was highest in the Predoctoral Student Clinic and the Department of Prosthodontics. The most frequently swallowed objects were fixed dental prostheses and dental implant components.
+ConclusionThe incidence rate of accidental foreign body aspiration and ingestion differed according to patient sex, age, and dental department. Dental practitioners must identify high-risk patients and apply various methods to prevent accidental foreign body aspiration and ingestion in dental clinics. Inexperienced practitioners should be particularly careful.
+
+## INTRODUCTION
+
+Since the 1990s, there has been growing interest in patient safety, and an increasing number of articles have been published regarding the same. Based on this, we can establish and apply preventive strategies to ensure patient safety [1]. However, because dentistry is perceived to be relatively safe among the medical field, there is a lack of research and literature regarding patient safety in dentistry compared with other medical fields [23].
+
+Patient safety incidence (PSI) in dentistry includes: 1) errors in diagnosis, treatment planning, documentation, and communication at the preoperative stage; 2) procedure errors, equipment failure, infection control, accidental foreign body aspiration and ingestion, etc. at intraoperative stage; and 3) drug prescription errors and lack of follow-ups at postoperative stage [3].
+
+A systematic review lists accidental foreign body ingestion or aspiration as one of the five major PSIs, along with errors in diagnosis and examination, treatment planning, communication, and procedural errors [3]. Accidental foreign body aspiration and ingestion are reported to be rare, with an incidence of less than 1%-12% of PSIs. However, when it does occur, it can become an emergency situation and, in rare cases, life-threatening [456]. For patient safety, dental practitioners should do their best to prevent accidental foreign body aspiration and ingestion in the dental office. Identifying high-risk patients and knowing which objects are frequently swallowed will help in this regard. Many objects can potentially be aspirated or ingested, including endodontic instruments, orthodontic materials, and dental implant components [789]. Ingestion occurs more frequently than aspiration, and the frequency is influenced by patient age, medical conditions, and type of dental procedure [101112].
+
+This retrospective study analyzed accidental foreign body aspiration and ingestion cases that occurred at Yonsei University Dental Hospital over a 7-year period. The incidence rate of accidental foreign body aspiration and ingestion and the affecting factors such as the patients’ age, sex, medical conditions, and dental treatment involved were analyzed. Based on an analysis of the present cases, we identified the information that should be included in predoctoral and continuing education to prevent accidental foreign body aspiration and ingestion.
+
+## METHODS
+
+We collected and analyzed data to determine the incidence of accidental foreign body aspiration and ingestion according to sex, age, and dental department. This retrospective chart review study involving human participants was conducted in accordance with the ethical standards of the institutional and national research committee and the 1964 Helsinki Declaration and its later amendments or comparable ethical standards. This study was approved by the Institutional Review Board of Yonsei University Dental Hospital (approval number: 2-2019-0074). Formal consent was not required due to the nature of the study.
+
+### 1. Data collection and analysis
+
+We searched electronic health records (EHRs) for patients who visited Yonsei University Dental Hospital between January 2011 and December 2017. The following patient inclusion criteria were satisfied:
+
+1) Visited a medical department on the day of the dental visit or the following day.2) The patient underwent neck, chest, or abdominal radiography; laryngoscopy; or endoscopy on that day.3) The presence of a foreign body stated in the EHR.4) The occurrence of accidental foreign body aspiration and ingestion confirmed in the EHR.
+
+We also included accidental foreign body aspiration and ingestion cases reported in the safety report system of Yonsei University Dental Hospital from January 2011 to December 2017. In addition to the cases identified through the EHR search, 12 cases were added through the patient safety report.
+
+The collected data included the patients’ age, sex, medical conditions, dental departments where accidental foreign body aspiration or ingestion occurred, dental treatment applied, aspirated or ingested foreign body medical examination, treatment, and progress.
+
+During the same period, the total number of patient visits by sex, age, clinical department, and treatment procedure in which foreign body aspiration and ingestion were reviewed, and the incidence rate was calculated as the ratio of the number of cases of accidental foreign body aspiration and ingestion relative to the total number of patient visits. The incidence rates were calculated according to the patients’ age, sex, dental departments, and treatment procedures.
+
+### 2. Statistical analysis
+
+The incidence rates according to sex, age, and clinical department were compared using the chi-square test. Data analysis was performed using SPSS ver. 25.0 software (SPSS Inc., Chicago, IL, USA) with a significance criterion of P < 0.05.
+
+## RESULTS
+
+### 1. Incidence
+
+There were 39 cases of foreign body aspiration (n = 2) and ingestion (n = 37) identified during the 7-year study period. During the same period, the total number of patient visit was 2,672,250 and the incidence rate was 14.6/million. The 37 ingestion cases included seven patients with the following conditions that could affect swallowing or cognition: one with intellectual disability, one with Lou Gehrig’s disease, one with oromandibular dystonia, and four with a history of extensive resection due to oral or maxillofacial cancer (three with oral cancer and one with maxillary sinus cancer). Fig. 1 shows some cases of foreign body foreign body ingestion.
+
+### 2. Medical progress
+
+One of the two aspiration cases was that of an 83-year-old woman who aspirated the crown portion of a resected tooth during extraction. She exhibited no major symptoms such as shortness of breath. After a failed attempt to remove the object using bronchoscopy on the same day, it was removed using rigid bronchoscopy under general anesthesia the following day. The other patient was a 77-year-old man who aspirated a fixed dental prosthesis that had been removed for extraction. The aspirated object was removed by bronchoscopy under conscious sedation.
+
+The 37 ingestion cases comprised 16 ingested foreign bodies removed by endoscopy and 21 cases that were followed-up. There were no medical complications such as abdominal pain or gastrointestinal bleeding, with only one case of a minor mucosal scratch that occurred while removing an ingested high-speed bur. All large instruments, such as a lip clip of an electronic apex locator and an implant drill, or sharp instruments, such as a high-speed diamond bur and a suture needle, were removed. The inlays, crowns, and low-speed burs were ingested multiple times, and among these cases, there were cases where the foreign bodies were removed, cases where removal was attempted but failed, and were followed up without attempting removal.
+
+#### 1) Incidence rate by treatment procedure (Table 1)
+
+The total number of patient visit for the treatment procedures in which foreign body aspiration and ingestion occurred was 399,445, and the incidence rate was 97.6/million. The incidence rate was high for implants, inlays, and fixed prostheses.
+
+#### 2) Incidence rate by sex
+
+Overall, 39 cases occurred in 12 women (1 aspiration and 11 ingestion) and 27 men (1 aspiration and 26 ingestion). The incidence rate was 22.7/million in men and 8.1/million in women, with a significant sex difference (P = 0.002).
+
+#### 3) Incidence rate by age (Fig. 2)
+
+The incidence rate ranged from 2.7 to 14.4/million among patients younger than 60 years and increased to 22.2 and 32.6/million among those aged 60–69 and 70–79 years, respectively, and markedly to 100.5/million for those aged 80 years or older. The incidence rate differed significantly between the age groups (P < 0.001).
+
+#### 4) Incidence rate by department (Fig. 3)
+
+The incidence rate was highest in the Predoctoral Student Clinic, at 66.7/million, followed by (in decreasing order) the Department of Prosthodontics (44.6/million), Department of Advanced General Dentistry (20.4/million), Department of Conservative Dentistry (15.0/million), Department of Oral and Maxillofacial Surgery (14.8/million), Department of Pediatric Dentistry (5.9/million) and Department of Periodontics (5.5/million). No cases of accidental foreign body aspiration or ingestion were reported in the Department of Orthodontics and Oral Medicine. The incidence rate differed significantly between the departments (P < 0.001).
+
+#### 5) Aspirated and ingested objects
+
+Crowns and bridges were the objects that were most frequently aspirated or ingested during try-in, cementation, or removal of prostheses for extraction. The second most common object was dental implant components. Three cases of swallowing low-speed contra-angle dental burs during composite polishing were reported in the Predoctoral Student Clinic. The other cases included the lip clip of an electronic apex locator during endodontic treatment, suture needle during suturing after extraction, and fractured fragment of an ultrasonic scaler tip during scaling. In the Department of Pediatric Dentistry there were two cases of foreign body swallowing, and in both cases, the teeth were swallowed during tooth extraction.
+
+## DISCUSSION
+
+This study analyzed foreign body aspiration and ingestion cases that occurred in one institution over 7 years and showed that there were differences in the incidence rate according to patient sex and age, dental department.
+
+The incidence rate relative to the total number of patient visits may have been underestimated because all visits with no possibility of foreign body aspiration and ingestion were included. In this study, we showed the incidence rate of procedures in which foreign body aspiration and ingestion occurred. The former was 14.6/million and the latter was 97.6/million, which is approximately six times higher. These values should alert dental practitioners.
+
+An interesting finding of this study was that the incidence rate was more than twofold higher in men than in women. Another 7-year-long retrospective study analyzing cases of endoscopic removal of dental foreign bodies in a medical and dental hospital in Japan found a male-to-female ratio of 21:8 [13], which is similar to that in the present study. The anatomy of the larynx and pharynx is known to differ between men and women, with the oropharynx volume being larger in men [14]. In addition to anatomical differences, tongue strength and endurance might also affect the incidence rate, although sex-related differences in these parameters are controversial [1516].
+
+The higher incidence of accidental foreign body aspiration and ingestion in older people is consistent with the findings of previous studies, which may be explained by the effects of a decreased gag reflex and increased prevalence of various medical conditions [10]. Foreign body aspiration and ingestion have been reported to occur frequently in children and rarely in adults [1718], which contrasts with the present study that found a low incidence in the Department of Pediatric Dentistry. This might be due to various methods for preventing accidental foreign body aspiration and ingestion being applied more actively in children. In the Department of Pediatric Dentistry of Yonsei University Dental Hospital, rubber dams are strictly used during all possible treatments. There were two cases of foreign body ingestion in the Department of Pediatric Dentistry, both of which occurred during tooth extraction where rubber dam installation was impossible.
+
+It is noteworthy that seven of the 39 patients in this study had impaired cognition or conditions that may have affected swallowing. Patients who undergo excisional surgery for oral and maxillofacial cancer and those with oral and maxillofacial deformities may be at a higher risk of accidental foreign body aspiration and ingestion because their throat is open during dental treatment. Several case reports have described accidental foreign body aspiration and ingestion in patients with Parkinson’s disease, stroke, and psychiatric problems [1920]. The present retrospective study confirmed that these patients were at high risk. Another article describing the predisposing factors for foreign body ingestion and aspiration also reported that it was more likely to occur in the elderly, patients with mental retardation, psychotic patients, people with severe vomiting reflex, and patients with anxiety [21].
+
+The high incidence rate found in the Predoctoral Student Clinic in this study is consistent with other studies finding that accidental foreign body ingestion occurs more frequently when procedures are performed by unskilled practitioners [2223]. This may be because unskilled practitioners are more likely to make various mistakes compared to skilled operators. Patient safety events in the Predoctoral Student Clinic were monitored through a quality assurance program, and student education was provided frequently to prevent recurrence. In case of treatment with a high possibility of foreign body ingestion and aspiration, such as inlay placement, clinical instructors instructed students to apply the method for preventing foreign body aspiration.
+
+If object loss is identified in the oral cavity and the object is not found in the treatment field, the presence of the foreign body within the respiratory or digestive tract can be confirmed using radiography, laryngoscopy, or bronchoscopy because there might be no symptoms even if the foreign body is aspirated [24]. Urgent endoscopic intervention may be required, depending on the type and location of the foreign body in cases of ingestion. Sharp ingested foreign bodies are much more likely to cause complications; therefore, they must be removed [18]. A case report found that a dental implant screwdriver which was swallowed had remained in the intestine for more than 7 days; therefore, colonoscopy under general anesthesia was needed to remove it [25]. Ingested foreign bodies for which the decision is made not to remove them must be followed up until they are excreted.
+
+It is crucial to apply interventions aimed at preventing aspiration and ingestion of foreign bodies. First, dental practitioners should identify high-risk patients. Patients aged ≥ 80 years are considered to be at very high risk. Patients with conditions that cause muscle weakness, decreased reflexes, and cognitive impairment, which can affect swallowing, are also at high risk. All possible preventive measures should be actively implemented in high-risk patients.
+
+A rubber dam is the most obvious preventive measure, and a dam that completely covers the oral cavity should be used whenever possible. Alternatives may be used in situations where a rubber dam is unsuitable. It is advisable to wear tight gloves and not to recline the chair too much (i.e., only in the semi-supine position) when handling small objects within the oral cavity or when extracting deciduous teeth. It might be prudent to use floss to secure objects, such as rubber dam clamps, bridge restorations, dental implant screwdrivers, and endodontic files. Placing a gauze screen in front of the throat is also recommended. However, because such gauze can be swallowed, the use of 4 × 4 gauze with a radiopaque thread that can be seen in the case of swallowing is recommended over a 2 × 2 size.
+
+Checking if dental burs are properly installed is useful for preventing them from dropping into the oral cavity. When a dental bur is mounted on a handpiece, it should be pushed all the way in and then pulled back to ensure that it does not come out. Activating a handpiece before using it in oral cavity will confirm whether the bur is installed properly and does not detach from the handpiece. Most dental burs are sharp and dangerous and can puncture the digestive tract, if ingested.
+
+The case of a fractured scaler tip fragment being swallowed indicates that dental practitioners should be aware that instruments with thin tips may fracture. Care should therefore be taken to ensure that the instrument does not fracture within the oral cavity by ensuring the use of correct instrumentation and avoiding excessive force. Dentists should check the connections of the instruments with detachable parts, such as dental mirrors. The use of a swaged needle is recommended to prevent needle ingestion.
+
+In conclusion, the incidence rate of accidental foreign body aspiration and ingestion was significantly higher in patients aged 80 years or older and in the Predoctoral Student Clinic and the Department of Prosthodontics. Dental practitioners should identify high-risk patients and apply various methods to prevent foreign body aspiration and ingestion. Inexperienced practitioners should understand actual cases and be more careful.
