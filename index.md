@@ -5798,6 +5798,14 @@ tags: []
 - [[drug/medical-emergencies/singh-2025-a-case-of-accidental-ingestion]] — Singh 2025 · case-report · 임플란트 보철 헥스 드라이버 삼킴 68세: 위 내 확인, 국소마취 내시경 회수; 삼킴 87% vs 흡인 13%, 내시경 합병증 천공 1.5% 등(인용)
 - [[drug/medical-emergencies/akutagawa-2026-successful-endoscopic-removal-and-closure]] — Akutagawa 2026 · case-report · 식사 중 브리지형 의치 삼킴 → 흉부 식도 천공: 이중 내시경 제거 + OTSC/Mantis 봉합, 3개월 폐쇄 (시술 중 사고 아님)
 - [[drug/medical-emergencies/cotrim-2015-accidental-ingestion-of-dentistry-material]] — Cotrim 2015 · case-report · 청소년 3례(브라켓·4 cm 파일·수술용 칼날): X선 음성/상충, 내시경·풍선 소장내시경·자연 배출; 3례 모두 예방 가능
+- [[drug/medical-emergencies/birk-2016-removal-of-foreign-bodies-in]] — Birk 2016 · 학회 지침 (ESGE) · 성인 상부 소화관 이물 제거 권고 13개(모두 근거 수준 낮음): 식도 완전폐색·날카로운 물체·배터리는 응급(2~6시간), 그 외 식도·위 날카롭거나 큰 물체 24시간, 중간 크기 무딘 위 이물 72시간, 작고 무딘 무증상은 관찰; 바륨 금지 (초록만)
+- [[drug/medical-emergencies/sehgal-2015-foreign-body-inhalation-in-the]] — Sehgal 2015 · SR+MA · 성인 기도 이물: 기관지내시경 25,998건 중 65명(제거 91.8%), 18개 연구 통합 연성 기관지내시경 성공률 89.6%, 성인 연성 기관지내시경의 0.24% (초록만)
+- [[drug/medical-emergencies/toyama-2026-bronchoscopic-removal-of-lower-airway]] — Toyama 2026 · 후향 코호트(n=28, 일본 2기관) · 고령 성인 하기도 이물 30개 중 보철물 60%·자연치 10%, 연성 기관지내시경 92.9%·성공 92.9%, 흡인 기억 32.1%, 저산소증 64.3%
+- [[drug/medical-emergencies/fang-2015-flexible-bronchoscopy-with-multiple-modalities]] — Fang 2015 · 후향 차트 검토(n=94, 대만) · 성인 하기도 이물, 급성은 치아·만성은 뼈, 연성 기관지내시경 성공 90%(급성 90% vs 만성 91%), 육아조직 43명·전자석/냉동요법 9명
+- [[drug/medical-emergencies/huh-2022-foreign-body-aspirations-in-dental]] — Huh 2022 (호흡기내과) · 서술형 리뷰 · 치과 내 이물 흡인: 인용 수치 — 삼킴 89.5% vs 흡인 10.5%, 흡인 물체 보철물·크라운 58.2%, 20예 중 내시경 회수 80%·폐절제 15%; 러버댐·거즈 스크린·직립 자세 권고(효과 미측정)
+- [[drug/medical-emergencies/umesan-2012-prevention-and-management-of-accidental]] — Umesan 2012 · 서술형 리뷰 · 교정 진료의 이물 삼킴·흡인 예방·관리: 밴드·가철성 장치 치실 결찰, 아치와이어 5 mm 제한, 방사선 불투과성 아크릴, 관리 순서도; 인용 소화관 천공 <1%·장 통과 2~12일
+- [[drug/medical-emergencies/tambakis-2023-management-of-foreign-body-ingestion]] — Tambakis 2023 · 후향 검토(157건/63명, 멜버른) · 성인 이물 삼킴 고위험 66%, 보존 관리 55%·내시경 회수 성공 86%; 수감·정신과 집단이라 치과 우발적 삼킴에 비적용
+- [[drug/medical-emergencies/lee-2025-foreign-body-ingestion-radiologic-evaluation]] — Lee 2025 · 영상의학 서술형 리뷰 · 삼킨 이물 X선 1차·CT 방사선 투과성/합병증, 내시경 시기 2h/24h/72h(인용), 날카로운 물체 합병증 35%, 치과 보철물·임플란트 고정체 소장 천공 언급
 - [[drug/visconti-2026-antibiotic-prophylaxis-dental-implant-augmentation]] — Visconti 2026 · sr · 코크란 프로토콜: 골증대술 동반 임플란트 식립 시 전신 예방적 항생제 효과·위해 평가 예정(비증대술 기존 SR의 보완 리뷰) — 결과 없음 (DOI 10.1002/14651858.CD016385)
 
 ## 소아치과 (Pediatric Dentistry)
