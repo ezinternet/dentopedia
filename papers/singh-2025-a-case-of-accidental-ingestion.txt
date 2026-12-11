@@ -1,0 +1,81 @@
+TITLE: A case of accidental ingestion and medical retrieval of dental implant prosthetic hex driver
+AUTHORS: Singh Ankita, Sarkar Abhishek, Pokarram Suresh Shri
+JOURNAL: National Journal of Maxillofacial Surgery
+ID[pmcid]: PMC12829650
+ID[pmcid-ver]: PMC12829650.1
+ID[pmcaid]: 12829650
+ID[pmcaiid]: 12829650
+ID[pmid]: 41585990
+ID[doi]: 10.4103/njms.njms_113_23
+ID[publisher-id]: NJMS-16-608
+
+## ABSTRACT
+Accidental ingestion and aspiration of dental instrument are an infrequent finding in dental practice settings, although at times inadvertently it can happen. The location of the ingested/aspirated object should be confirmed first, followed by adequate intervention. Radiographic examination will allow the correct diagnosis and treatment to be conducted, according to the situation of the object either in the lungs or in the gastrointestinal tract (GI). This is a case report of accidental ingestion of a dental implant prosthetic hex driver and its subsequent medical retrieval by way of fiberoptic-guided endoscopy.
+
+## INTRODUCTION
+
+In the routine practice of dental procedures, whether in a hospital or clinical setting, aspiration or ingestion of foreign bodies can occur, such as during root canal treatment, surgical extraction, orthodontic procedures, and implant treatment. Saliva and sudden movements from the patients’ side increase the probability of slippage of the instruments from the grasp of the operator. Dental burs, orthodontic brackets, endodontic instruments, provisional or fixed restorations, and irrigation needles are the most frequently aspirated/ingested dental armamentarium.[123] Of these accidents, 87% of the instruments are ingested and 13% are aspirated.[4]
+
+The incidence of ingestion is more prevalent than aspiration in dental settings. Accidental aspiration of the dental instruments is a more serious event than ingestion and should always be treated as a medical emergency. Although most ingested foreign bodies pass through the gastrointestinal tract (GI) successfully after anywhere from several days to several weeks, there are many potential sites for impaction of the said foreign body, including the ileocaecal valve. The literature suggests about 75% of all perforations occur at or near the ileocaecal valve.[56]
+
+## CASE REPORT
+
+A 68-year-old male patient reported to the Department of Dentistry, Institute of Medical Sciences, Banaras Hindu University, for the replacement of a complete complement of teeth, both in the upper arch and lower arch, by an implant-supported fixed prosthesis. It was decided after seeing the patient factors that a hybrid, implant-supported fixed prosthesis will be suitable for the patient. Later in the treatment procedure, a framework trial of the metallic mesostructure was conducted to check for its passivity of fit.
+
+As the distalmost abutment screw was being tightened on the second quadrant, the patient had a sudden urge to cough; compounded with the presence of saliva, there was slippage of the prosthetic hex driver (Noris Medical Ltd., Israel) from the operator grasp. Immediately without delay, the patient stood upright and was encouraged to cough vigorously, and a Heimlich maneuver was also performed by the operator to verify whether the driver was lodged at the inlet of the oropharynx, but to no avail. The patient was asymptomatic but was aware of the incident. There was no sign of wheezing, coughing, choking, or shortness of breath. The patient was informed promptly, and another hex driver was used to unscrew the mesostructure from the patient’s maxillary arch. To rule out whether the patient has aspirated or ingested the hex driver, chest and abdominal X-rays were immediately taken. The chest radiograph did not show the presence of any foreign body.
+
+Subsequent anteroposterior X-ray views of the abdomen were taken which revealed the position of the dental implant prosthetic hex driver in the stomach around the epigastric region (L2–L3 vertebrae) [Figure 1]. It was important to note that the foreign object did not propagate toward the small intestine (patient had food 6–7 hours before the procedure).
+
+[FIGURE] Position of the dental implant prosthetic hex driver within the stomach (epigastric region, around L2–L3 vertebral region)
+
+The patient was taken to the Department of Gastroenterology, Institute of Medical Sciences, Banaras Hindu University, for necessary management and advice. The shape and size of another replica hex driver were assessed by the concerned operator (7 cm in length and 3 cm in greatest width), and sharpness was also taken into account. Endoscopic retrieval was planned of the prosthetic hex driver under local anesthesia. The patient was instructed to lay down in a right lateral position to aid in the retrieval process. On endoscopic examination, dental implant prosthetic hex driver was found in the body of the stomach. The rat tooth grasper [Figure 2] attached to the endoscope tube was used to manage the position of the foreign object. The sharp tip of the hex driver was clamped with the rat tooth grasper attached to the end of the endoscopic apparatus to prevent excoriation of the mucosal lining of the esophagus.[7] After the successful removal of the hex driver [Figure 3], the patient was discharged on the same day, and a follow-up appointment was scheduled after 2 days to assess for any further discomfort, which turned out negative.
+
+[FIGURE] The hex being caught with the Olympus Rat Tooth Alligator Jaw grasping forceps tool
+
+[FIGURE] The retrieved dental implant prosthetic hex driver (Noris Medical Ltd., Israel), dimensions 7*3 cm
+
+## DISCUSSION
+
+Ingestion, or worse, aspiration of dental instruments can occur during any dental procedure. Immediately after the instrument leaves the oropharynx, it is important to determine whether the object is in the GI or in the respiratory system. For this, imaging is of prime importance. It is important to help the clinician to determine definitive methods for the removal of the same. Anteroposterior and lateral chest, lateral neck, and supine abdominal radiographs should be made to complete the evaluation of the foreign body from the nasopharynx to the rectum. For radiolucent materials, diagnostic bronchoscopy, endoscopy, or computed tomography is required for localization.[89]
+
+## ASPIRATION OF FOREIGN BODY AND ITS RELEVANT MANAGEMENT
+
+Aspiration of the dental instruments can result in obstruction, erosion, infection, fever, pneumonia, coughing, hemoptysis, and atelectasis. Sharp instruments also pose the risk of lung perforation. Foreign objects were more often found in the right bronchus because of its shorter and straighter predisposition; also, the right bronchus has a greater diameter than the left.[10]
+
+Delaying the treatment can result in increased inflammation, edema, and granulation tissue which can complicate bronchoscopic examination and subsequent retrieval. In complicated cases, bronchotomy or segmental resection of the lungs may be considered when all other attempts of retrieval have failed.
+
+## OTHER METHODS THAT ARE TO BE KEPT IN MIND
+
+Reduce salivation by glycopyrrolate oral use. (Less salivation will cause less chances of slippage from operators grasp) [Evatt ML. Oral glycopyrrolate for the treatment of chronic severe drooling caused by neurological disorders in children. Neuropsychiatr Dis Treat. 2011;7:543 7. doi: 10.2147/NDT.S14028. Epub 2011 Sep 20. PMID: 22003294; PMCID: PMC3191867][11] .Reduce anxiety by hypnosis and other non-pharmacological means [Wolf TG, Schläppi S, Benz CI, Campus G. Efficacy of Hypnosis on Dental Anxiety and Phobia: A Systematic Review and Meta Analysis. Brain Sciences. 2022; 12 (5):521. https://doi.org/10.3390/ brainsci12050521][12]For upper airway obstruction, above vocal folds, we can use MacGill forceps to aid in removal before going into endoscopic intervention. [Oncel M, Sunam GS, Elsurer C, Yildiran H. Use of Magill Forceps to Remove Foreign Bodies in Children. Surg J (N Y). 2017 Jun 19;3 (2):e91 e95. doi: 10.1055/s 0037 1604102. PMID: 28825029; PMCID: PMC5553505].[13]Foreign bodies that might be lodged in the esophagus should be removed endoscopically, but some small, blunt objects may also be pulled out using a Foley catheter or pushed into the stomach using bougienage (this is an esophageal dilator); the technique for Foley catheter extraction of an esophageal foreign body is fairly simple. Here, the patient is put in a sitting position and a Foley catheter is passed orally. Next, the patient is placed in a prone lateral Trendelenburg position to reduce the risk of tracheal or nasopharyngeal obstruction during foreign body removal. Then, the balloon is filled with a water-soluble contrast medium, and the catheter is withdrawn with steady, slow traction. There should be no hesitation when the hypopharynx is encountered. When the foreign body reaches the pharynx, it may be retrieved with forceps or expelled with a forceful cough. Multiple attempts of this blind procedure, although, are not recommended.
+[Uyemura MC. Foreign body ingestion in children [published correction appears in Am Fam Physician. 2006 Apr 15;73 (8):1332]. Am Fam Physician. 2005;72 (2):287-291].
+
+## INGESTION OF FOREIGN BODY AND ITS MANAGEMENT
+
+Ingested foreign bodies are often expelled in stools without causing any complications, for which a fiber-rich diet and serial radiographs are advised. But if serial radiographs show that the foreign body has not moved from its initial location and there is a sign of abdominal tenderness or hemorrhage, then most likely there is retention, obstruction, or intestinal perforation for which an invasive procedure is indicated and has to be conducted as soon as feasible through gastric endoscopy for its retrieval. Such retrieval can be done using endoscopic grasping tools [Figure 4].
+
+[FIGURE] Olympus Rat Tooth Alligator Jaw grasping forceps (Reprinted from Olympus Medical USA ©1999-2013 Olympus Corporation of the Americas)
+
+It is to be noted that endoscopic retrieval techniques carry risks and may result in complications, such as deep lacerations with minor bleeding (16%), ulcer (5.7%), perforation (1.5%), and abscess formation (0.5%).[14] The risk of perforation is higher in the upper esophagus.[15] Also, prior GI tract surgery or congenital gut malformations, such as polyps, can increase the risk for perforation or obstruction.
+
+## PREVENTIVE MEASURES
+
+1)Protection of the inlet of the oropharynx should be encouraged with the help of a rubber dam for both budding and experienced clinicians.2)In cases where the application of a rubber dam is not possible, throat packs and gauze may be used to seal the oropharyngeal inlet.3)Ligation of the instrument ends with floss ties or the use of lengthy silk sutures is one of the most practical methods of prevention of accidental ingestion/aspiration.[1617]4)Encouraging the patient to sit in a more upright position and asking the patient to rinse with anti-cholinergic mouthwashes are also a good practice.5)Reducing the general anxiety of the patient by anxiety-reduction protocol will ensure the prevention of sudden jerky movements from the patient as well.
+
+## CONCLUSION
+
+Preventive measures during conducting any and all dental treatments, whether in the hospital or dental clinic settings, to avoid the chances of accidental aspiration or ingestion are of utmost importance in carrying out patient treatment procedures safely and effectively.
+
+## ANALYSIS OF REPORTED CASES
+
+Hrushikesh P. Saraf, Pradnya P. Nikhade, Manoj G. Chandak, “Accidental Ingestion of Endodontic File: A Case Report”, Case Reports in Dentistry, vol. 2012, Article ID 278134, 3 pages, 2012. https://doi.org/10.1155/2012/278134 - This accepted article in the conclusion states the uneventful passage of the foreign body with stool without any complications.Naderian, A., Baghaie, H. and Satchithanandha, V. Accidental ingestion of an endodontic file: a case report. J Med Case Reports
+16, 151 (2022). https://doi.org/10.1186/s13256-022-03363-1 - This accepted article also states the same that the ingested foreign body passed with stool uneventfully.Bondarde P, Naik A, Patil S, Shah PH. Accidental Ingestion and Uneventful Retrieval of an Endodontic File in a 4 Year Old Child: A Case Report. J Int Oral Health. 2015;7(Suppl 2):74-6. PMID: 26668487; PMCID: PMC4672839—This study states that the child has uneventful passage of the foreign body after 41 hours, which was confirmed by serial radiographs of the abdomen.Eisen GM, Baron TH, Dominitz JA, Faigel DO, Goldstein JL, Johanson JF, et al. Guideline for the management of ingested foreign bodies. Gastrointest Endosc. 2002;55:802-6—This study states that 90% of foreign bodies that have passed the esophagus will pass spontaneously, but it is recommended that sharp objects should be removed endoscopically before they have passed beyond the duodenal curve; they are more likely to cause complications or require surgical removal. Sharp objects that cannot be removed endoscopically should be followed with daily radiographs, and surgical removal should be considered if the object does not progress in 3 days.[18] Large objects that have not traveled beyond the duodenal curve should be considered for endoscopic removal because of the increased risk of obstruction and complications. Patients with small, blunt objects lodged distal to the esophagus, or with any asymptomatic object beyond the reach of the endoscope should be observed. Most objects will pass within 4 to 6 days of ingestion, but some may take up to 4 weeks. Patients who have swallowed blunt, radiopaque objects should be followed with weekly radiography, and the passage of the object in the stool should be examined. Any foreign body that has not passed the stomach in 3 to 4 weeks should be removed endoscopically. Blunt objects beyond the stomach that remain in the same location for more than 1 week should be considered for surgical removal.[18]
+
+### Male Patient
+
+### Declaration of patient consent
+
+The authors certify that they have obtained all appropriate patient consent forms. In the form, the patient has given his consent for his images and other clinical information to be reported in the journal. The patient understands that his name and initials will not be published and due efforts will be made to conceal identity, but anonymity cannot be guaranteed.
+
+### Conflicts of interest
+
+There are no conflicts of interest.
