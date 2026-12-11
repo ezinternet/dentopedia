@@ -1496,3 +1496,6 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-12-12 | tiwana-2004-aspiration-and-ingestion-in-dental | abstract-only | no PMC full text; built from PubMed abstract (pubmed-abstract) |
 | 2026-12-12 | parolia-2009-management-of-foreign-body-aspiration | abstract-only | no PMC full text; built from PubMed abstract (pubmed-abstract) |
 | 2026-12-12 | lee-2020-design-concept-for-preventing-aspiration | abstract-only | no PMC full text; built from PubMed abstract (pubmed-abstract) |
+| 2026-12-12 | birk-2016-removal-of-foreign-bodies-in | abstract-only | no PMC full text; built from PubMed structured abstract (13 ESGE recommendations) |
+| 2026-12-12 | sehgal-2015-foreign-body-inhalation-in-the | abstract-only | no PMC full text; built from PubMed abstract |
+| 2026-12-12 | lin-2016-chinese-expert-consensus-on-the | other | approved but not ingested: PubMed record has no abstract and no PMC full text; PDF needed |
