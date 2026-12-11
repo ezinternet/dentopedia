@@ -5785,6 +5785,18 @@ tags: []
 - [[drug/medical-emergencies/cangul-2026-knowledge-attitudes-clinical-preparedness-dentists]] — 2026 · cross-sectional · 터키 치과의사 전국조사 (n=300): 지식 중앙값 11/16, 역량감 40%만; 아나필락시스·고혈압 위기에서 결정적 격차
 - [[drug/medical-emergencies/olus-2026-code-blue-awareness-dental-students]] — 2026 · cross-sectional · 치과대학생 코드블루 인지도 (n=186): 70.4% 인지, 혈관미주신경성 실신을 코드블루로 잘못 분류 70.5%
 - [[drug/medical-emergencies/aquino-2026-perceived-confidence-managing-medical-emergencies]] — 2026 · cross-sectional · 치과대학생 응급 처치 자기 확신도 + 감성지능 (n=100): 82% 미준비, EI가 진단 준비도 예측(p=0.04)
+- [[drug/medical-emergencies/tiwana-2004-aspiration-and-ingestion-in-dental]] — Tiwana 2004 · retrospective · 미국 치과대학 10년 후향: 후인두 이물 36건 중 삼킴 25·흡인 1·배제 10; 고정성 보철 최다, 합착 단일 수복물에서 흡인 가능성↑ (abstract-only)
+- [[drug/medical-emergencies/huh-2022-foreign-body-aspiration-and-ingestion]] — Huh 2022 · retrospective · 연세치대병원 7년: 39건(흡인 2·삼킴 37), 전체 14.6/백만 방문·해당 시술 97.6/백만; 80세↑ 100.5/백만, 남성 2.8배, 학부 실습·보철과 최고; 크라운·브리지·임플란트 구성품
+- [[drug/medical-emergencies/yadav-2015-accidental-aspiration-ingestion-of-foreign]] — Yadav 2015 · narrative-review · 근관 브로치 흡인 1례 + 위험요인·증상·관리 알고리즘·예방·법적 책임; 삼킨 이물 소화관 92.5% vs 기관지 7.5%(인용), 식도 이물 24시간 내 제거, 러버댐 핵심
+- [[drug/medical-emergencies/parolia-2009-management-of-foreign-body-aspiration]] — Parolia 2009 · narrative-review · 치과 이물 흡인·삼킴의 합병증·관리·예방 리뷰; 누운 자세에서 소기구 취급 주의 (abstract-only, 수치 없음)
+- [[drug/medical-emergencies/kalenderian-2022-development-of-an-inventory-of]] — Kalenderian 2022 · cross-sectional · 치과 유해사례 목록 12범주(1,086건), 흡인·삼킴 고유 사건 70건(54% 흡인); 사건 유형 분류이지 발생률 아님
+- [[drug/medical-emergencies/lee-2020-design-concept-for-preventing-aspiration]] — Lee 2020 · case-report · CAD-CAM 지르코니아 크라운 설측 고리로 치실 결찰을 가능케 하는 설계 기법; 효과 자료 없음 (abstract-only)
+- [[drug/medical-emergencies/ptak-2023-ingestion-and-surgical-retrieval-of]] — Ptak 2023 · case-report · 러버댐 없이 NSRCT 중 K-file 삼킴 30세: 소장 정체 → 4일째 개복술, 입원 7일; 근관 기구 삼킴 10만 건당 0.12건(인용)
+- [[drug/medical-emergencies/tagliaferri-2022-accidental-ingestion-of-an-endodontic]] — Tagliaferri 2022 · case-report · 근관 파일 삼킴 22세: 위 전정부 → 상행결장, 대장내시경으로 합병증 없이 회수; 5 cm·60×25 mm 기준 인용
+- [[drug/medical-emergencies/dechiara-2025-silent-threat-dental-drill-head-aspiration]] — De Chiara 2025 · case-report · 76세 무증상 드릴 헤드 기관지 흡인(2 cm, 우중간기관지): '삼켰다'고 느꼈으나 기도; 연성 기관지경 제거, 2주 정상
+- [[drug/medical-emergencies/singh-2025-a-case-of-accidental-ingestion]] — Singh 2025 · case-report · 임플란트 보철 헥스 드라이버 삼킴 68세: 위 내 확인, 국소마취 내시경 회수; 삼킴 87% vs 흡인 13%, 내시경 합병증 천공 1.5% 등(인용)
+- [[drug/medical-emergencies/akutagawa-2026-successful-endoscopic-removal-and-closure]] — Akutagawa 2026 · case-report · 식사 중 브리지형 의치 삼킴 → 흉부 식도 천공: 이중 내시경 제거 + OTSC/Mantis 봉합, 3개월 폐쇄 (시술 중 사고 아님)
+- [[drug/medical-emergencies/cotrim-2015-accidental-ingestion-of-dentistry-material]] — Cotrim 2015 · case-report · 청소년 3례(브라켓·4 cm 파일·수술용 칼날): X선 음성/상충, 내시경·풍선 소장내시경·자연 배출; 3례 모두 예방 가능
 - [[drug/visconti-2026-antibiotic-prophylaxis-dental-implant-augmentation]] — Visconti 2026 · sr · 코크란 프로토콜: 골증대술 동반 임플란트 식립 시 전신 예방적 항생제 효과·위해 평가 예정(비증대술 기존 SR의 보완 리뷰) — 결과 없음 (DOI 10.1002/14651858.CD016385)
 
 ## 소아치과 (Pediatric Dentistry)
