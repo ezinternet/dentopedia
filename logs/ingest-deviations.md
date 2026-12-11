@@ -1492,3 +1492,7 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-12-11 | cosola-2026-socket-shield-vs-conventional-immediate-implant-sr | source-data-issue | Abstract gives no effect sizes/test for 'significantly', no RoB/GRADE/design mix; conclusion 'SST offers better outcomes' outpaces data; 3 authors list SISS affiliation (stated as fact only) |
 | 2026-12-11 | cosola-2026-socket-shield-vs-conventional-immediate-implant-sr | supersession-judgment | No supersession: abstract-only qualitative SR, no pooled estimates; lu-2025 (27 studies/1307 implants SR+MA) and ji-2025 NMA remain stronger; direction concordant; no page marked |
 | 2026-12-11 | cosola-2026-socket-shield-vs-conventional-immediate-implant-sr | category-judgment | immediate-implant/socket-shield chosen (siblings lu-2025, ji-2025, lin-2022 held there) over esthetic-soft-tissue/bone-regeneration |
+| 2026-12-12 | dechiara-2025-silent-threat-dental-drill-head-aspiration | other | auto stem de-2025-... renamed to dechiara-2025-... (surname De Chiara) |
+| 2026-12-12 | tiwana-2004-aspiration-and-ingestion-in-dental | abstract-only | no PMC full text; built from PubMed abstract (pubmed-abstract) |
+| 2026-12-12 | parolia-2009-management-of-foreign-body-aspiration | abstract-only | no PMC full text; built from PubMed abstract (pubmed-abstract) |
+| 2026-12-12 | lee-2020-design-concept-for-preventing-aspiration | abstract-only | no PMC full text; built from PubMed abstract (pubmed-abstract) |
