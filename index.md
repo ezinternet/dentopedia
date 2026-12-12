@@ -5806,6 +5806,15 @@ tags: []
 - [[drug/medical-emergencies/umesan-2012-prevention-and-management-of-accidental]] — Umesan 2012 · 서술형 리뷰 · 교정 진료의 이물 삼킴·흡인 예방·관리: 밴드·가철성 장치 치실 결찰, 아치와이어 5 mm 제한, 방사선 불투과성 아크릴, 관리 순서도; 인용 소화관 천공 <1%·장 통과 2~12일
 - [[drug/medical-emergencies/tambakis-2023-management-of-foreign-body-ingestion]] — Tambakis 2023 · 후향 검토(157건/63명, 멜버른) · 성인 이물 삼킴 고위험 66%, 보존 관리 55%·내시경 회수 성공 86%; 수감·정신과 집단이라 치과 우발적 삼킴에 비적용
 - [[drug/medical-emergencies/lee-2025-foreign-body-ingestion-radiologic-evaluation]] — Lee 2025 · 영상의학 서술형 리뷰 · 삼킨 이물 X선 1차·CT 방사선 투과성/합병증, 내시경 시기 2h/24h/72h(인용), 날카로운 물체 합병증 35%, 치과 보철물·임플란트 고정체 소장 천공 언급
+- [[drug/medical-emergencies/couper-2020-removal-foreign-body-airway-obstruction]] — Couper 2020 · sr · 기도 이물 폐쇄(FBAO) 중재 체계적 문헌고찰 69편(단면 3·증례군 8·증례보고 59), 전 중재 근거 확실성 매우 낮음, 목격자 조기 제거 시 신경학적 생존 OR 6.0 (95% CI 1.5–23.4), 등 두드리기·복부 밀어내기 등 위해 보고 (비치과, 초록만)
+- [[drug/medical-emergencies/hou-2016-thorough-documentation-of-the-accidental]] — Hou 2016 · narrative-review · 치과 시술 중 이물 흡인·삼킴 사례 617건 고찰: 흡인 65건(10.5%) vs 삼킴 552건(89.5%) — 단 508건이 프랑스 보험 리뷰 1편; 흡인은 기관지경 제거 15/20, 삼킴은 자연배출 12/29·내시경 15/29; 위험변수 기록 누락 지적
+- [[drug/medical-emergencies/hayashi-2021-endoscopic-removal-of-accidental-aspirated]] — Hayashi 2021 · retrospective · 일본 응급센터 치과 이물 32명 (틀니 12·기타 20, 평균 74.5세), 내시경 제거 가능성 ROC 절단값 틀니 43.3 mm·기타 13.6 mm이나 Fisher 비유의 (p=.545, p=1)·탐색적 수준
+- [[drug/medical-emergencies/elicora-2023-tracheobronchial-tooth-dental-prosthesis-aspirations]] — Eliçora 2023 · retrospective · 이물 흡인 693명 중 치아·치과 보철물 흡인 성인 15명 (2.2%); 경성 기관지내시경 80% (12명)·섬유 기관지내시경 13.3% (2명), 우측 주기관지 60%, 기관 점막 손상 20%·쉰 목소리 13.3%
+- [[drug/medical-emergencies/ma-2020-application-of-flexible-fiberoptic-bronchoscopy]] — Ma 2020 · retrospective · 성인 기도이물 57명, 연성 기관지내시경 성공 42명 (73.7%), 경성 구제 13/15, 개흉술 2명; 의치 14건 중 연성 성공 3건뿐, 뼈 18/18·음식 14/14 성공 (비치과 연구)
+- [[drug/medical-emergencies/yang-2025-accidental-ingestion-or-aspiration-of]] — Yang 2025 · retrospective · 특수요구 환자 치과 삼킴·흡인 0.017% (10/57,714, 전부 삼킴·흡인 0건); 중증장애 70%·치매 40%, 40%는 진료실 밖; 10년 초과 술자 4/6건으로 경력 무관 (P=0.33); 7건 자연배출·3건 내시경·수술 0
+- [[drug/medical-emergencies/venkataraghavan-2011-accidental-ingestion-of-foreign-object]] — Venkataraghavan 2011 · case-report · 5세 소아 근관 K 파일 삼킴, 즉시 내시경 회수 실패 후 48시간 만에 자연 배출 (초록만, 권고사항 전문 미확보)
+- [[drug/medical-emergencies/madarati-2016-why-dentists-don-t-use]] — Madarati 2016 · cross-sectional · 사우디 치과의사 설문: 근관치료 중 러버댐 사용률 37.3% (전문의 84.8% vs 일반의 21.6%), 미사용 1위 사유는 근무처 미구비 40.5%, 사용 증대 방안 1위는 학부 교육 강화 48.1%
+- [[drug/medical-emergencies/niederau-2025-limited-radiographic-detectability-of-novel]] — Niederau 2025 · in-vitro · 3D프린팅 가이드·레진 15종 CT 68.94–130.47 HU로 근육과 유사, CBCT에서 파편(10×1×1 mm) 근육 내 불가시 — 흡인·삼킴 파편 영상 검출 한계 (Struktur3 331.87, Futar D 1031.18, Luxatemp 3243.96 HU만 식별)
 - [[drug/visconti-2026-antibiotic-prophylaxis-dental-implant-augmentation]] — Visconti 2026 · sr · 코크란 프로토콜: 골증대술 동반 임플란트 식립 시 전신 예방적 항생제 효과·위해 평가 예정(비증대술 기존 SR의 보완 리뷰) — 결과 없음 (DOI 10.1002/14651858.CD016385)
 
 ## 소아치과 (Pediatric Dentistry)
