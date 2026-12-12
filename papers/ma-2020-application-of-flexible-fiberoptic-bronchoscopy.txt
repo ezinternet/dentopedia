@@ -1,0 +1,17 @@
+Application of flexible fiberoptic bronchoscopy in the removal of adult airway foreign bodies
+Ma W, Hu J, Yang M, Yang Y, Xu M. BMC Surg 2020;20(1):165. DOI 10.1186/s12893-020-00825-5. PMID 32703179. PMC7376862.
+Source: PubMed Central full text via PubMed MCP get_full_text_article.
+
+ABSTRACT: Fifty-seven adults (40 males, 17 females; average age 40) with airway foreign body aspiration. Cough 37 (65%). Most common foreign body bone, then dental prosthesis, food debris. 42/57 (74%) removed under flexible fiberoptic bronchoscopy; failed in 15; rigid bronchoscopy succeeded in 13 of 15; thoracotomy in 2.
+
+METHODS: Retrospective review 2002-2015, Dept of Otolaryngology-Head & Neck Surgery, Second Affiliated Hospital of Xi'an Jiaotong University. Flexible bronchoscopy first line in all 57 (atropine 0.5 mg + diazepam 10 mg premedication; 2% lidocaine topical, superior laryngeal nerve block; spontaneous ventilation, mild sedation); rigid bronchoscope as backup.
+Patients: 40 male (70.1%), 17 female; age 14-73, mean 39.7. Symptoms: cough 37 (64.9%), hemoptysis 23 (40.3%), wheezing 20 (35.1%), fever 16 (28.1%), vomiting 13 (22.8%), dyspnea 6 (10.5%).
+Foreign bodies: bone 18 (31.6%), dental prosthesis 14 (24.6%), metallic objects 6 (10.5%), food and nut 14 (24.6%), medication tablet 3 (5.3%), pen cap 1, pin 1. Right bronchus 45, left 12 (21.1%).
+Chest radiograph: infiltration 46.1%, atelectasis 10 (17.2%), space occupying lesion 2, lung abscess 2, normal 14 (25.1%). Removed within 24 h in 8; remaining 49 diagnosed 2-30 days later in 43, 1-12 months or longer in 6; longest 3 years.
+Comorbidity: none known 39 (68.4%); neurodegenerative 7 (12.3%), cerebrovascular 5 (8.7%), drug addiction 4 (7.0%), mental illness 2 (3.5%).
+Complications: pneumonia 16 (28.1%), atelectasis 2 (3.5%); granulation tissue and mucosal inflammation in most, only 3 normal mucosa.
+
+RESULTS: Flexible removal 42/57 (73.7%); 15 failed -> rigid, successful in 13/15; 2 thoracotomy. Dental prosthesis: 10 of 14 unsuccessful with flexible (3 of 14 successful); all bone (18/18) and food/nuts (14/14) successful with flexible.
+Table 2 (flexible/rigid/thoracotomy): bone 18/-/-; dental prosthesis 3/10/1; metallic 4/2/-; food or nuts 14/-/-; medication tablet 3/-/-; pen cap -/-/1; pin 1/-/-.
+
+DISCUSSION/CONCLUSION: Literature flexible success 96.5% (Dong, 200), 91.3% (Tang, 1027 children), 90.7% (Mise, 86), 82.5% (Rodrigues, 33), 60% (Limper and Prakash); present 73.7%. Authors recommend rigid bronchoscopy as first choice for dental prosthesis and for respiratory failure; flexible under local anesthesia for bone and food. CT recommended (only chest radiograph used here). Older patients: dental prosthesis and food debris; younger: pen caps and metallic objects. Ill-fitting dentures and inattentiveness during eating may contribute in the elderly.
