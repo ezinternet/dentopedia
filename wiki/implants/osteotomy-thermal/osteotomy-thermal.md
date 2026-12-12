@@ -2,7 +2,7 @@
 title: "임플란트·골절개·발열 — osteotomy-thermal"
 authors: navigation
 year: 2026
-date: 2026-11-06
+date: 2026-12-12
 doi: N/A
 source: navigation
 category: implants/osteotomy-thermal
@@ -15,20 +15,20 @@ tags: [navigation, category-index, osteotomy-thermal]
 > [!summary] 한국어 핵심요약
 > - **분야**: 임플란트·골절개·발열
 > - **범위**: Implant osteotomy preparation & thermal injury — bone-drilling heat generation and thermal-osteonecrosis thresholds, drill design/material/wear, irrigation & cooling (internal/external, CFD modelling), drilling speed and continuous vs intermittent protocols, piezosurgery, undersized preparation & ta…
-> - **수록 논문**: 52편
+> - **수록 논문**: 54편
 
 ## Three-line Summary
 
 **Scope**: Implant osteotomy preparation & thermal injury — bone-drilling heat generation and thermal-osteonecrosis thresholds, drill design/material/wear, irrigation & cooling (internal/external, CFD modelling), drilling speed and continuous vs intermittent protocols, piezosurgery, undersized preparation & tapping, guided-sleeve drilling temperature, histologic/histomorphometric implant-bed studies.
-**Indexed papers**: 52 papers in `wiki/implants/osteotomy-thermal/`.
+**Indexed papers**: 54 papers in `wiki/implants/osteotomy-thermal/`.
 
 ## 세줄요약
 
 **분야**: 임플란트·골절개·발열
-**수록 논문**: 52편
+**수록 논문**: 54편
 **하위 카테고리**: 없음
 
-## Papers in this Category (52)
+## Papers in this Category (54)
 
 | Paper |
 |---|
@@ -72,10 +72,12 @@ tags: [navigation, category-index, osteotomy-thermal]
 | [[rugova-2024-thermal-evaluation-bone-drilling-sequential|Thermal Evaluation of Bone Drilling: Assessing Drill Bits and Sequential Drilling]] |
 | [[sadek-2025-peri-implant-bone-behavior-after-single|Peri-implant bone behavior after single drilling technique versus undersized drilling technique of immediately loaded implant in posterior maxilla: a one-year prospective study]] |
 | [[saxena-2024-guided-implant-drilling-bone-temperature|Effect of Guided Implant Drilling on Bone Temperature Changes During Implant Osteotomy: A Comprehensive Systematic Review]] |
+| [[seleem-2021-evaluation-oversized-drilling-implant-survival|Evaluation of Oversized Drilling on Implant Survival and Stability Versus Traditional Drilling Technique: A Randomized Clinical Trial]] |
 | [[sener-2009-effects-irrigation-temperature-heat-control|Effects of irrigation temperature on heat control in vitro at different drilling depths]] |
 | [[shobair-2026-heat-generation-guided-osteotomy-irrigation-route|Heat Generation in Guided Implant Osteotomy; Influence of Irrigation Route, Bone Structure, and Measurement Method]] |
 | [[slete-2018-histomorphometric-comparison-three-osteotomy-techniques|Histomorphometric Comparison of 3 Osteotomy Techniques]] |
 | [[sorgato-2025-drill-bit-wear-temperature|Impact of drill bit wear on temperature increase in dental implant osteotomy: an in vitro study]] |
+| [[stocchero-2016-undersized-implant-preparation-outcomes-sr|Biomechanical, Biologic, and Clinical Outcomes of Undersized Implant Surgical Preparation: A Systematic Review]] |
 | [[stoilov-2025-influence-drilling-protocol-primary-implant|Influence of Drilling Protocol on Primary Implant Stability Depending on Different Bone Qualities and Implant Macro-Designs, Lengths, and Diameters]] |
 | [[stubinger-2015-piezosurgery-implant-dentistry|Piezosurgery in implant dentistry]] |
 | [[tabassum-2021-undersized-axial-compression-primary-stability|Combined effect of undersized surgical technique and axial compression on the primary implant stability and host bone architecture]] |
