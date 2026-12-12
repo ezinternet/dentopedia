@@ -462,6 +462,7 @@ tags: []
 - [[implants/osteotomy-thermal/kniha-2023-thermal-osteonecrosis-implant-removal-rat]] — 쥐 경골 in vivo: 50°C/60초에서 TEM 비가역 골세포 괴사·EDX 칼슘 유의 증가(p<0.01) → 열폭발적제거(Thermoexplantation) 후보 임계값 확인
 - [[implants/osteotomy-thermal/stoilov-2025-influence-drilling-protocol-primary-implant]] — PU 폼(10/15/25/35 PCF) 벤치 연구(N=2340)에서 드릴링 프로토콜이 삽입토크에 유의한 영향을 미쳤으나(4개 골밀도 모두 p<0.001) 밀도별로 상반 — D1은 과대직경 준비(5.2 mm는 80 Ncm 초과), D2는 소직경에 언더사이즈, D4(10 PCF)는 어떤 프로토콜도 적정범위 25–50 Ncm 도달 실패(0/10)
 - [[implants/gehrke-2026-influence-reduced-cortical-bone-compression]] — 치유챔버 거시형태가 삽입토크를 5.70 vs 8.01 Ncm로 낮췄음에도(p<0.0001) 오히려 21일 토끼 경골 C2·C3에서 골-임플란트 접촉률이 높았음(C2 59.30% vs 40.30%, C3 42.10% vs 17.90%, p=0.0002) — 낮출수록 잘 치유되는 역방향 관계(체외+체내 결합 전임상)
+- [[implants/osteotomy-thermal/seleem-2021-evaluation-oversized-drilling-implant-survival]] — Seleem 2021 · RCT (상악 구치부 임플란트 18개 분석): 임플란트보다 0.2 mm 넓은 치관부 3–5 mm 과대형성 드릴링 → 당일 ISQ 52 vs 70으로 낮지만 안정성 저하 없이 상승, 4주 73 vs 54·12주 78 vs 70; 6개월 치조정 골소실 0.91 vs 1.34 mm, 생존 100% (표본 매우 작음·보고 불일치)
 
 ## 임플란트 — 표면처리·골유착 (Implant Surface / Osseointegration)
 - [[implants/surface/koshy-2015-dental-implant-surfaces-overview]] — Koshy 2015, titanium implant surface modification methods (additive/subtractive) narrative overview
