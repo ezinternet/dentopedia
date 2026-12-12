@@ -1500,3 +1500,5 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-12-12 | sehgal-2015-foreign-body-inhalation-in-the | abstract-only | no PMC full text; built from PubMed abstract |
 | 2026-12-12 | lin-2016-chinese-expert-consensus-on-the | other | approved but not ingested: PubMed record has no abstract and no PMC full text; PDF needed |
 | 2026-12-12 | niederau-2025-limited-radiographic-detectability-of-novel | category-judgment | Primary method is material radiopacity bench study (digital/guide materials); routed to drug/medical-emergencies because framing is detectability of aspirated/ingested/retained fragments, joining the FB cluster |
+| 2026-12-12 | hill-2008-practical-review-prevention-management-ingested | no-doi | PubMed record has no DOI; built from abstract (abstract-only) |
+| 2026-12-12 | zachar-2022-frequency-characteristics-medical-emergencies-australian | abstract-only | no PMCID; built from PubMed abstract |
