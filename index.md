@@ -5720,7 +5720,7 @@ tags: []
 - [[overviews/periapical-scar-healing-overview]] — 치근단 반흔 치유 (Periapical Scar Healing) 종합 (4편, 2026-11-06): 유병률 9%(수술 계열, Grung 1990) · 1.6–12%(생검·보고 계열); 5-기준 임상진단 (Lee 2021); 위험인자(피질골 소실·대형 병소·CCD); 감시 원칙 — PS는 절대 커지지 않음; CBCT 한계 종합
 - [[overviews/dental-emergency-preparedness-cpr-aed-overview]] — Overview (7편 종합): 치과 전문가 CPR·AED 준비도 — 이론 지식 양호·실기 자신감 낮음; 주기적 훈련·AED 비치 근거 종합
 - [[overviews/dental-medical-emergencies-preparedness-overview]] — Overview (7편, 2025–2026): 치과 의료 응급상황 대비도 — 터키·레바논·말레이시아 등 다국 단면조사 종합; 에피네프린·부목반사 훈련 간극
-- [[overviews/dental-foreign-body-aspiration-ingestion-overview]] — Overview (29편, 2026-12-12 갱신): 치과 이물 흡인·삼킴 종합 — 분모 있는 발생률은 Huh 2022 series 하나(14.6/백만 방문, 80세↑ 100.5), 인용 수치는 합산 불가, 성인 기도 이물은 조용함(흡인 기억 32.1%, 단서 없음 46%), 연성 기관지내시경 성공 약 90%(SR+MA 89.6%), ESGE 식도 응급 2~6시간·위 날카로운 물체 24시간, 예방 효과 측정 0편; 흉부+복부 영상 기본값. 인터랙티브: interactives/2026-12-12_foreign-body-airway-esophagus-explorer.html
+- [[overviews/dental-foreign-body-aspiration-ingestion-overview]] — Overview (32편, 2026-12-12 갱신): 치과 이물 흡인·삼킴 종합 — 분모 있는 발생률은 Huh 2022 series 하나(14.6/백만 방문, 80세↑ 100.5), 인용 수치는 합산 불가, 성인 기도 이물은 조용함(흡인 기억 32.1%, 단서 없음 46%), 연성 기관지내시경 성공 약 90%(SR+MA 89.6%), ESGE 식도 응급 2~6시간·위 날카로운 물체 24시간, 예방 효과 측정 0편; 흉부+복부 영상 기본값. 인터랙티브: interactives/2026-12-12_foreign-body-airway-esophagus-explorer.html
 - [[overviews/sda-shortened-dental-arch-evidence-overview]] — Overview (SDA 근거 종합): 단축치열(SDA) — 소구치 지지 유지, 대구치 미대체 전략; 15년 RCT 포함 7편 종합; RPD 대비 OHRQoL·치주 비열등
 - [[overviews/zirconia-fracture-mechanisms-overview]] — Overview (지르코니아 파절 기전): 변형강화(t→m 상변태)의 역설적 취약성 — LTD·과부하·R-curve 거동; 조성·소결·노화 연계 종합
 - [[overviews/zirconia-occlusal-efficiency-overview]] — Overview (지르코니아 교합 효율 임상 근거 종합, 2026-11-14): 지르코니아 크라운 교합 접촉 정확도·저작 효율·교합 조정 프로토콜 임상 근거
@@ -5816,7 +5816,7 @@ tags: []
 - [[drug/medical-emergencies/venkataraghavan-2011-accidental-ingestion-of-foreign-object]] — Venkataraghavan 2011 · case-report · 5세 소아 근관 K 파일 삼킴, 즉시 내시경 회수 실패 후 48시간 만에 자연 배출 (초록만, 권고사항 전문 미확보)
 - [[drug/medical-emergencies/madarati-2016-why-dentists-don-t-use]] — Madarati 2016 · cross-sectional · 사우디 치과의사 설문: 근관치료 중 러버댐 사용률 37.3% (전문의 84.8% vs 일반의 21.6%), 미사용 1위 사유는 근무처 미구비 40.5%, 사용 증대 방안 1위는 학부 교육 강화 48.1%
 - [[drug/medical-emergencies/niederau-2025-limited-radiographic-detectability-of-novel]] — Niederau 2025 · in-vitro · 3D프린팅 가이드·레진 15종 CT 68.94–130.47 HU로 근육과 유사, CBCT에서 파편(10×1×1 mm) 근육 내 불가시 — 흡인·삼킴 파편 영상 검출 한계 (Struktur3 331.87, Futar D 1031.18, Luxatemp 3243.96 HU만 식별)
-- [[drug/medical-emergencies/varho-2015-inhalation-ingestion-orthodontic-objects-finland]] — Varho 2015 · cross-sectional · 핀란드 교정 분과 치과의사 설문 (응답 55.8%): 20.0%가 교정 물체 흡인·삼킴 환자 1명 이상 경험 (위생사 6.9%), 대부분 2–14일 관찰, 생명 위협 사례 없음 (초록만)
+- [[drug/medical-emergencies/varho-2015-inhalation-ingestion-orthodontic-objects-finland]] — Varho 2015 · cross-sectional · 핀란드 교정 분과 치과의사 설문 (응답 55.8%): 교정 물체 흡인·삼킴 환자 1명 20.0%·2명 이상 18.6% (합계 ≈38.6%, 위생사 6.9%), 대부분 2–14일 관찰, 생명 위협 사례 없음 (초록만)
 - [[drug/medical-emergencies/hill-2008-practical-review-prevention-management-ingested]] — Hill 2008 · narrative-review · 치과 물품 삼킴·흡인 예방(러버댐·결찰사·인후 거즈)과 즉시 기도 확인·동반 의뢰·기록; 흡인 물체 전부·삼킨 물체 약 1/3이 입원 필요 (초록만)
 - [[drug/visconti-2026-antibiotic-prophylaxis-dental-implant-augmentation]] — Visconti 2026 · sr · 코크란 프로토콜: 골증대술 동반 임플란트 식립 시 전신 예방적 항생제 효과·위해 평가 예정(비증대술 기존 SR의 보완 리뷰) — 결과 없음 (DOI 10.1002/14651858.CD016385)
 
