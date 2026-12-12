@@ -15,20 +15,20 @@ tags: [navigation, category-index, medical-emergencies]
 > [!summary] 한국어 핵심요약
 > - **분야**: 전신질환·약물·치과응급
 > - **범위**: Medical emergencies occurring **during dental treatment** — incidence/epidemiology of in-office emergencies; management of acute events (anaphylaxis, cardiac arrest, vasovagal syncope, hypoglycemia, bronchospasm, adrenal crisis); BLS/CPR training & competence of dental professionals; AED use in dent…
-> - **수록 논문**: 36편
+> - **수록 논문**: 38편
 
 ## Three-line Summary
 
 **Scope**: Medical emergencies occurring **during dental treatment** — incidence/epidemiology of in-office emergencies; management of acute events (anaphylaxis, cardiac arrest, vasovagal syncope, hypoglycemia, bronchospasm, adrenal crisis); BLS/CPR training & competence of dental professionals; AED use in dental settings; emergency drug kits & oxygen equipment; preparedness surveys of dentists/dental teams.
-**Indexed papers**: 36 papers in `wiki/drug/medical-emergencies/`.
+**Indexed papers**: 38 papers in `wiki/drug/medical-emergencies/`.
 
 ## 세줄요약
 
 **분야**: 전신질환·약물·치과응급
-**수록 논문**: 36편
+**수록 논문**: 38편
 **하위 카테고리**: 없음
 
-## Papers in this Category (36)
+## Papers in this Category (38)
 
 | Paper |
 |---|
@@ -43,6 +43,7 @@ tags: [navigation, category-index, medical-emergencies]
 | [[fang-2015-flexible-bronchoscopy-with-multiple-modalities|Flexible Bronchoscopy with Multiple Modalities for Foreign Body Removal in Adults]] |
 | [[gazal-2026-risk-factors-adverse-events-tooth-extraction|Risk factors and management of adverse events in tooth extraction among medically compromised patients]] |
 | [[hayashi-2021-endoscopic-removal-of-accidental-aspirated|Endoscopic removal of accidental aspirated and ingested dental foreign bodies]] |
+| [[hill-2008-practical-review-prevention-management-ingested|A practical review of prevention and management of ingested/aspirated dental items]] |
 | [[hou-2016-thorough-documentation-of-the-accidental|Thorough documentation of the accidental aspiration and ingestion of foreign objects during dental procedure is necessary: review and analysis of 617 cases]] |
 | [[huh-2022-foreign-body-aspiration-and-ingestion|Foreign body aspiration and ingestion in dental clinic: a seven-year retrospective study]] |
 | [[huh-2022-foreign-body-aspirations-in-dental|Foreign body aspirations in dental clinics: a narrative review]] |
@@ -64,6 +65,7 @@ tags: [navigation, category-index, medical-emergencies]
 | [[tiwana-2004-aspiration-and-ingestion-in-dental|Aspiration and ingestion in dental practice: a 10-year institutional review]] |
 | [[toyama-2026-bronchoscopic-removal-of-lower-airway|Bronchoscopic removal of lower airway foreign body: a two-center retrospective cohort study]] |
 | [[umesan-2012-prevention-and-management-of-accidental|Prevention and management of accidental foreign body ingestion and aspiration in orthodontic practice]] |
+| [[varho-2015-inhalation-ingestion-orthodontic-objects-finland|Inhalation or ingestion of orthodontic objects in Finland]] |
 | [[venkataraghavan-2011-accidental-ingestion-of-foreign-object|Accidental ingestion of foreign object: Systematic review, recommendations and report of a case]] |
 | [[yadav-2015-accidental-aspiration-ingestion-of-foreign|Accidental aspiration/ingestion of foreign bodies in dentistry: A clinical and legal perspective]] |
 | [[yang-2025-accidental-ingestion-or-aspiration-of|Accidental ingestion or aspiration of foreign bodies in the special needs patients during the dental procedures: A retrospective study]] |
