@@ -5702,6 +5702,7 @@ tags: []
 
 ### drug/systemic-disease
 - [[drug/systemic-disease/obata-2021-medical-emergencies-dental-treatment-incidence]] — Obata 2021 · retrospective · 오카야마대학병원 치과 외래 8년: 방문 **1,146,929건 중 응급 42건(0.0037%, 10만 방문당 3.66건)** — VVS 26건(61.9%)·탈수 9.5%·저혈당 9.5%, 발치 45.2%, 술전·술중·술후 17·12·13건, 90.5% 당일 귀가; 치과 VVS 문헌에 없던 **분모**를 제공(응급호출+정맥로 정의라 하한 추정치)
+- [[drug/systemic-disease/zachar-2022-frequency-characteristics-medical-emergencies-australian]] — Zachar 2022 · retrospective · 호주 치과대학 6년 사건보고: 진료 건수 대비 응급 0.037% (n=108), 실신 25.0%·저혈당 16.7%·이물 삼킴 13.9%, 발치 중 26.9%·진료 중 62.0% (초록만)
 - [[drug/systemic-disease/montebugnoli-1999-vasovagal-syncope-heart-transplant-dental]] — Montebugnoli 1999 · case-report · 심장이식(탈신경) 환자 3례의 치주수술 중 실신: SBP 137±5 → 76±3.6 mmHg인데 HR은 96.7±4.5 → 102.6±7.6/분으로 **서맥 없음** — 혈관억제형 실신이 원심성 미주신경 없이도 발생, 기전 논쟁을 제한 (abstract-only)
 - [[drug/systemic-disease/salins-1992-hypoglycemia-vasovagal-syncope]] — Salins 1992 · prospective(n=16) · 국소마취 발치 중 실신 시점 모세혈관 혈당이 회복 1시간 후보다 낮음(절대값 미보고); 저혈당이 미주신경 항진의 **결과**일 수 있다는 역인과 가설 — 저혈당 감별 페이지의 유일한 근거 (abstract-only)
 - [[drug/systemic-disease/sharma-2006-malignant-vasovagal-syncope]] — Sharma 2006 · case-report · 21세 남 치과 진료실 반복 의식소실 → 경사검사에서 장시간 무수축+전신 경련 = 악성 VVS → 디소피라미드 + 이중 chamber 인공심박동기 후 치료 완료; "양성"의 상한선을 보여주는 의뢰 기준 (abstract-only)
@@ -5815,6 +5816,8 @@ tags: []
 - [[drug/medical-emergencies/venkataraghavan-2011-accidental-ingestion-of-foreign-object]] — Venkataraghavan 2011 · case-report · 5세 소아 근관 K 파일 삼킴, 즉시 내시경 회수 실패 후 48시간 만에 자연 배출 (초록만, 권고사항 전문 미확보)
 - [[drug/medical-emergencies/madarati-2016-why-dentists-don-t-use]] — Madarati 2016 · cross-sectional · 사우디 치과의사 설문: 근관치료 중 러버댐 사용률 37.3% (전문의 84.8% vs 일반의 21.6%), 미사용 1위 사유는 근무처 미구비 40.5%, 사용 증대 방안 1위는 학부 교육 강화 48.1%
 - [[drug/medical-emergencies/niederau-2025-limited-radiographic-detectability-of-novel]] — Niederau 2025 · in-vitro · 3D프린팅 가이드·레진 15종 CT 68.94–130.47 HU로 근육과 유사, CBCT에서 파편(10×1×1 mm) 근육 내 불가시 — 흡인·삼킴 파편 영상 검출 한계 (Struktur3 331.87, Futar D 1031.18, Luxatemp 3243.96 HU만 식별)
+- [[drug/medical-emergencies/varho-2015-inhalation-ingestion-orthodontic-objects-finland]] — Varho 2015 · cross-sectional · 핀란드 교정 분과 치과의사 설문 (응답 55.8%): 20.0%가 교정 물체 흡인·삼킴 환자 1명 이상 경험 (위생사 6.9%), 대부분 2–14일 관찰, 생명 위협 사례 없음 (초록만)
+- [[drug/medical-emergencies/hill-2008-practical-review-prevention-management-ingested]] — Hill 2008 · narrative-review · 치과 물품 삼킴·흡인 예방(러버댐·결찰사·인후 거즈)과 즉시 기도 확인·동반 의뢰·기록; 흡인 물체 전부·삼킨 물체 약 1/3이 입원 필요 (초록만)
 - [[drug/visconti-2026-antibiotic-prophylaxis-dental-implant-augmentation]] — Visconti 2026 · sr · 코크란 프로토콜: 골증대술 동반 임플란트 식립 시 전신 예방적 항생제 효과·위해 평가 예정(비증대술 기존 SR의 보완 리뷰) — 결과 없음 (DOI 10.1002/14651858.CD016385)
 
 ## 소아치과 (Pediatric Dentistry)
