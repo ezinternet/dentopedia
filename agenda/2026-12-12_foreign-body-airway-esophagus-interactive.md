@@ -41,3 +41,4 @@ source_wiki:
 # References
 
 - [[overviews/dental-foreign-body-aspiration-ingestion-overview]]
+- 2026-12-12 (v5): Zachar·Varho·Hill 3편(초록만) 반영 → 32편 — 빈도 카드에 응급 비중·교정 설문, chairside에 Hill 의뢰 순서·Varho 관행 간극, 예방에 BLS 훈련·교정 위험 고지, 기관·위 패널에 Hill 입원 인용; Zachar 링크는 systemic-disease 경로
