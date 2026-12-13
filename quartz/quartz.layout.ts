@@ -5,7 +5,7 @@ import * as Component from "./quartz/components"
 export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
   header: [],
-  afterBody: [],
+  afterBody: [Component.WaterGlass()],
   footer: Component.Footer({
     links: {
       "🦷 Interactive Tools": "https://ezinternet.github.io/dentopedia/interactives/",
