@@ -24,6 +24,7 @@ source_wiki:
   - wiki/implants/osseodensification/barbera-millan-2021-primary-stability-low-density-osseodensification.md
   - wiki/implants/osseodensification/mohammadi-2025-osseodensification-conventional-low-density-bone-sr-ma.md
   - wiki/immediate-implant/primary-stability/sierra-rebolledo-2021-undersized-drilling-immediate-tapered-implants-maxilla.md
+  - wiki/implants/osteotomy-thermal/seleem-2021-evaluation-oversized-drilling-implant-survival.md
   - wiki/overviews/high-insertion-torque-primary-stability-crestal-bone-overview.md
 ---
 
@@ -80,6 +81,7 @@ This page synthesizes the clinical side of the "third regime" — the cases wher
 
 - **IT measures rotational friction, ISQ measures axial stiffness** — different constructs, confirmed by the held IT–ISQ decoupling literature (SR+MA r=0.44, I²>90%; [[overviews/high-insertion-torque-primary-stability-crestal-bone-overview]] §6). A low initial reading predicts neither failure nor poor secondary stability: [[implants/norton-2017-low-insertion-torque-primary-stability]] (ISQ 67.2→80.0 by loading, Spearman IT-ISQ NS) is the cleanest demonstration.
 - **Secondary stability rescues what primary did not provide**: the primary→secondary transition is exactly the axis Jang's 100%-survival cohort documents (ISQ 42.2→68.7, 95% CI of gain 17.2–32.9, p<0.01). The clinically meaningful signal is the **rising trajectory**, not the absolute initial value.
+- **A deliberately low start can still out-integrate a high one (small RCT — read as direction, not proof)**: in [[implants/osteotomy-thermal/seleem-2021-evaluation-oversized-drilling-implant-survival]] (healed posterior maxilla, 18 implants analysed across two arms, 6-month follow-up, no insertion torque recorded, reporting inconsistencies) oversized coronal drilling started at ISQ 52.4 — below this page's <55 threshold — yet rose without a dip (73.3 at week 4, 77.6 at week 12) and overtook the press-fit arm (70.3 → 53.6 nadir → 69.5) from week 2; survival was 100% in both arms with conventional loading at ~3 months.
 - **Grade matters more than absence**: Cobo-Vázquez's only losses (3/38, 7.89%) were in grade C (free rotation without resistance); grades B (rotation with resistance) and D lost nothing. A spinner that still meets resistance behaves differently from one that spins freely — the free rotation is the red flag, not the low torque per se.
 
 ### Axis 2 — Surgery: prevent rotation, protect the bed
@@ -137,6 +139,7 @@ Practical read: undersized drilling as bed protection (stop one drill short, kee
 - [[implants/loading-protocol/darriba-2023-low-insertion-torque-immediate-loading-sr-ma]] — the loading floor from the meta side (≤35 N·cm fine; splint below 20)
 - [[immediate-implant/primary-stability/kim-2016-immediately-placed-implant-without-primary]] — the original case-level proof of concept
 - [[immediate-implant/primary-stability/sierra-rebolledo-2021-undersized-drilling-immediate-tapered-implants-maxilla]] — the RCT that bounds undersizing's ISQ benefit
+- [[implants/osteotomy-thermal/seleem-2021-evaluation-oversized-drilling-implant-survival]] — small RCT: a sub-55 day-0 ISQ from cortical relief rose steadily and integrated (trajectory over snapshot)
 - [[implants/osseodensification/mohammadi-2025-osseodensification-conventional-low-density-bone-sr-ma]] — the SR+MA that narrows OD's stability claim in low-density bone
 - [[implants/osseodensification/barbera-millan-2021-primary-stability-low-density-osseodensification]] — the in-vitro counterpoint where OD wins on IT (2.4×) and ISQ
 - [[implants/survival/multicenter-2024-survival-analysis-private-practice-prospective]] — the counter-signal: absent primary stability HR 23.54
