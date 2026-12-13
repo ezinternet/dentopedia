@@ -3647,7 +3647,7 @@ tags: []
 
 ### endodontics/shaping (NEW subcategory, added 2026-05-28, batch f)
 
-- [[overviews/canal-shaping-glidepath-niti-fatigue-overview]] — Synthesis 2026-05-29: shaping 7편 종합 — (1) glide path 수동 K-file > rotary transportation, rotary끼리 동등, 단 모든 kinematics가 세균 압출; (2) 본 성형 low-taper TruNatomy 곡관 보존 우위, PTG는 transportation·fatigue 하한; (3) autoclave는 heat-treated NiTi fatigue 비악화·일부 강화 → 재사용은 사용횟수·곡률 기준. 전 근거 bench-only
+- [[overviews/canal-shaping-glidepath-niti-fatigue-overview]] — Synthesis 2026-05-29 (갱신 2026-12-13): shaping 17편 종합 — (1) glide path 수동 K-file > rotary transportation, rotary끼리 동등, 단 모든 kinematics가 세균 압출; (2) 본 성형 low-taper TruNatomy 곡관 보존 우위, PTG는 transportation·fatigue 하한; (3) autoclave는 heat-treated NiTi fatigue 비악화·일부 강화 → 재사용은 사용횟수·곡률 기준; (4) 임상 파절률 5편: 통합 2.27%, 회전 vs 왕복 무차이, 대구치·근첨 1/3 집중; (5) Plotino 2020 SR: 글라이드패스 이동↓ 메타분석·파절 무영향, 치관부 사전 확대 파절↓, pathfinder는 수동 탐색 뒤의 사전 확대 파일(De-Deus 2026 사설). 치유·통증 종점 없음
 - [[endodontics/shaping/kim-2021-protaper-waveone-trunatomy-canal-transportation]] — HyeWon Kim 2021 · in-vitro · S-shaped resin block (n=60) — TruNatomy < WaveOne GOLD < ProTaper GOLD transportation; TruNatomy shortest shaping time
 - [[endodontics/shaping/singh-2026-rotary-reciprocating-kinematics-postoperative-pain-retreatment-sr]] — Singh 2026 · sr · RCT 5편(n=554): 재근관치료 술후통은 회전 vs 왕복 NiTi 차이 없음, 경미·시간경과로 감소
 - [[endodontics/shaping/pui-yii-2021-glide-path-apical-bacteria-extrusion]] — Ng Lim Pui-Yii 2021 · in-vitro · E. faecalis apical extrusion — manual K vs One G vs WaveOne Gold Glider all extrude measurable bacteria (biological side of glide path)
