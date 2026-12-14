@@ -82,7 +82,7 @@ Parallel RCT (n=46, single-canalled symptomatic apical periodontitis) found low-
 ## 6. Related Work
 
 - Builds on intracanal-medicament/dressing SRs in this wiki (Rossi-Fedele 2023, Shunmugavelu 2025, Ardila 2026).
-- Laser-in-endodontics context overlaps with [[endodontics/irrigation/lazaro-2026-laser-activated-irrigation-endodontics-umbrella]] and [[endodontics/irrigation/fiegler-rudol-2025-eryag-laser-root-canal-disinfection-sr]], though those concern laser-activated irrigation/disinfection rather than photobiomodulation for pain.
+- Laser-in-endodontics context overlaps with [[endodontics/irrigation/duarte-2026-laser-activated-irrigation-endodontics-umbrella]] and [[endodontics/irrigation/fiegler-rudol-2025-eryag-laser-root-canal-disinfection-sr]], though those concern laser-activated irrigation/disinfection rather than photobiomodulation for pain.
 - Single-visit vs multi-visit framing relates to [[endodontics/irrigation/wong-2015-treatment-outcomes-single-visit-versus]].
 
 ## 7. Glossary
