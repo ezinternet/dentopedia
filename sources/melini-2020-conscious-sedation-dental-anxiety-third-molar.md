@@ -15,7 +15,7 @@ text_filename: melini-2020-conscious-sedation-dental-anxiety-third-molar.txt
 
 ## Why Ingested
 
-Adult counterpart to the pediatric/behavioral-management literature already in the wiki — where [[behavioral-dentistry/dental-anxiety/cernega-2022-efficacy-hypnosis-dental-anxiety-phobia]] and the non-pharmacological pediatric pages cover behavioral routes, this SR documents the **pharmacological conscious-sedation** route for adult dental anxiety in a reproducible surgical model (third molar extraction). Its central finding — that the evidence is inconclusive because outcome measures are non-standardized — directly anchors the "standardized-outcome gap" that recurs across the dental-anxiety subcategory (cf. [[behavioral-dentistry/dental-anxiety/pandey-2025-monitoring-patient-anxiety-pain-physiological-rct]] on physiological/objective monitoring).
+Adult counterpart to the pediatric/behavioral-management literature already in the wiki — where [[behavioral-dentistry/dental-anxiety/wolf-2022-efficacy-hypnosis-dental-anxiety-phobia]] and the non-pharmacological pediatric pages cover behavioral routes, this SR documents the **pharmacological conscious-sedation** route for adult dental anxiety in a reproducible surgical model (third molar extraction). Its central finding — that the evidence is inconclusive because outcome measures are non-standardized — directly anchors the "standardized-outcome gap" that recurs across the dental-anxiety subcategory (cf. [[behavioral-dentistry/dental-anxiety/pandey-2025-monitoring-patient-anxiety-pain-physiological-rct]] on physiological/objective monitoring).
 
 ## Three-line Summary
 
@@ -77,7 +77,7 @@ Systematic review (BMC Oral Health, 17 RCTs, n=1788) of conscious sedation for d
 
 ## 6. Related Work
 
-- Behavioral/non-pharmacological route within the wiki: [[behavioral-dentistry/dental-anxiety/cernega-2022-efficacy-hypnosis-dental-anxiety-phobia]].
+- Behavioral/non-pharmacological route within the wiki: [[behavioral-dentistry/dental-anxiety/wolf-2022-efficacy-hypnosis-dental-anxiety-phobia]].
 - Physiological/objective anxiety monitoring (echoes the ANI/stress-hormone recommendation): [[behavioral-dentistry/dental-anxiety/pandey-2025-monitoring-patient-anxiety-pain-physiological-rct]].
 
 ## 7. Glossary
