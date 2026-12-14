@@ -75,7 +75,7 @@ Wide-thread 디자인은 즉시식립 초기안정성을 향상시키는 생체�
 ## 6. Related Work
 
 - General macrogeometry–primary stability narrative synthesis: [[wiki/implants/heimes-2023-macrogeometry-primary-stability-implants-narrative-review]].
-- Related split-mouth RCT on macrogeometry and stability/bone markers: [[wiki/implants/isq/chanquini-2025-macrogeometry-implant-stability-bone-markers-split-mouth-rct]].
+- Related split-mouth RCT on macrogeometry and stability/bone markers: [[wiki/implants/isq/chanquini-2026-macrogeometry-implant-stability-bone-markers-split-mouth-rct]].
 - IIP vs delayed survival SR+MA cited within this review: [[wiki/immediate-implant/patel-2023-immediate-vs-delayed-implant-survival-sr-ma]].
 
 ## 7. Glossary
