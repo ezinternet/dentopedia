@@ -4,8 +4,8 @@ authors: Alireza Etezadinia, Hossein Salehivaziri, Seyed Mohammad Mirmoezzi, Ema
 year: 2025
 doi: 10.31661/gmj.v14iSP1.4114
 category: implants/survival
-pdf_path: /Users/oracleneo/llm-wiki/papers/galen-2025-implants-without-primary-stability-private-practice.pdf
-pdf_filename: galen-2025-implants-without-primary-stability-private-practice.pdf
+pdf_path: /Users/oracleneo/llm-wiki/papers/etezadinia-2025-implants-without-primary-stability-private-practice.pdf
+pdf_filename: etezadinia-2025-implants-without-primary-stability-private-practice.pdf
 source_collection: external
 full_text: true
 pmid: 42500693
@@ -80,7 +80,7 @@ Strict case selection, conservative loading, and modern bioactive surfaces can c
 - PDF unavailable (PMC requires proof-of-work); full text retrieved via web
 
 ## 6. Related Work
-- [[implants/survival/cobo-vazquez-2018-effect-lack-primary-stability-survival]]: 2018 study also investigating survival of implants without primary stability — Galen 2025 reinforces and extends with larger n and multi-system data
+- [[implants/survival/cobo-vazquez-2018-effect-lack-primary-stability-survival]]: 2018 study also investigating survival of implants without primary stability — Etezadinia 2025 reinforces and extends with larger n and multi-system data
 - [[immediate-implant/primary-stability/jang-2025-flapless-immediate-implant-low-primary-stability]]: 2025 study on low primary stability in flapless immediate placements — complementary, different technique focus
 
 ## 7. Glossary
