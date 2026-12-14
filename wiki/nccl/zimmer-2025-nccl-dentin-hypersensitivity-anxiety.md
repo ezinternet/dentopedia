@@ -1,5 +1,5 @@
 ---
-title: "NCCL and Dentin Hypersensitivity: Anxiety as a Risk Factor (Zimmer 2025)"
+title: "Association between non-carious cervical lesions, dentin hypersensitivity and anxiety in young adults: A cross-sectional study."
 authors: "Zimmer R, Barbosa GF, Portella FF, Soares PV, Reston EG"
 year: 2025
 journal: "J Dent"
