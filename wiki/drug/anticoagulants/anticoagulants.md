@@ -91,7 +91,7 @@ tags: [navigation, category-index, anticoagulants]
 | [[shah-2022-perioperative-antiplatelet-therapy-sr-ma|Perioperative Management of Antiplatelet Therapy: A Systematic Review and Meta-analysis]] |
 | [[singh-jolly-2025-chitosan-dressing-deranged-coagulation|Is chitosan-based dressing more effective than gauze pressure in achieving early hemostasis after dental extractions in patients with deranged coagulation profiles?]] |
 | [[sitthikornvanich-2026-tranexamic-acid-gauze-hemostatic-oral-surgery|Development of ready-to-use tranexamic acid gauze as a hemostatic material for oral surgery: fabrication, hemostasis, and shelf-life]] |
-| [[swissdentj-2026-gelatin-sponge-tranexamic-acid-anticoagulated|Combination of gelatin sponge and tranexamic acid for hemostasis after tooth extraction in anticoagulated patients: a scoping review]] |
+| [[octavian-2026-gelatin-sponge-tranexamic-acid-anticoagulated|Combination of gelatin sponge and tranexamic acid for hemostasis after tooth extraction in anticoagulated patients: a scoping review]] |
 | [[tang-2025-chitosan-antibacterial-hemostatic-sponge-extraction|Chitosan-based antibacterial hemostatic sponge for uncontrollable tooth extraction bleeding in anticoagulated patients]] |
 | [[uspstf-2022-aspirin-cardiovascular-disease-prevention|Aspirin Use to Prevent Cardiovascular Disease: USPSTF Recommendation Statement]] |
 | [[valenzuela-mencia-2024-clinical-practice-guideline-coagulation-disorders|Clinical practice guideline of the Spanish Society of Oral Surgery for oral surgery in patients with coagulation disorders]] |
