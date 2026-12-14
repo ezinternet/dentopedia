@@ -1,5 +1,5 @@
 ---
-title: "Comparison of universal adhesives used in different etching modes on dentin bond strength: a systematic review and network meta-analysis"
+title: "Comparison of universal adhesives used in different etching modes on dentin bond strength: a systematic review and network meta-analysis."
 authors: Karaduman M, et al.
 year: 2026
 doi: 10.1186/s12903-026-08982-4
