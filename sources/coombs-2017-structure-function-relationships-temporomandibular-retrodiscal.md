@@ -1,5 +1,5 @@
 ---
-title: "Structure-Function Relationships of Temporomandibular Retrodiscal Tissue"
+title: "Structure-Function Relationships of Temporomandibular Retrodiscal Tissue."
 authors: "Coombs MC, Petersen JM, Wright GJ, Lu SH, Damon BJ, Yao H"
 year: 2017
 doi: 10.1177/0022034517696458
