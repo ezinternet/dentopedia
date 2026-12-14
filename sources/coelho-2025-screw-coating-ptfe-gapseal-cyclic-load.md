@@ -1,5 +1,5 @@
 ---
-title: "Influence of PTFE Tape and GapSeal Screw Coatings on Preload and Removal Torque With and Without Cyclic Loading"
+title: "Screw Coating as a Solution to Solve Screw Loosening Complications: An In Vitro Study."
 authors: Coelho A, Pico A, Sanz JL, Llena C, Forner L, Fernandez-Estevan L
 year: 2025
 doi: 10.3390/ma18122921
