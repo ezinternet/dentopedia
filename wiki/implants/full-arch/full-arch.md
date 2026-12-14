@@ -43,11 +43,11 @@ tags: [navigation, category-index, full-arch]
 | [[bishti-2026-veneering-design-full-arch-sr|Systematic Review Evaluating the Influence of Veneering Design on the Clinical Outcome of All-Ceramic Implant-Supported 3-4 Units and Full Arch Fixed Dental Prostheses]] |
 | [[brunello-2026-global-consensus-core-outcome-set|1st Global Consensus for Clinical Guidelines: Identifying a Core Outcome Set for Implant Dentistry in Edentulous Maxilla Rehabilitation]] |
 | [[cabbarova-2026-all-on-four-six-framework-fea|All-on-Four vs All-on-Six Framework Materials: FEA Biomechanical Comparison]] |
-| [[cappare-2019-conventional-versus-digital-impressions-for|Cappare 2019 — RCT: Conventional vs Digital Impressions for Full-Arch Maxillary Rehabilitation]] |
+| [[cappare-2019-conventional-versus-digital-impressions-for|Conventional versus Digital Impressions for Full Arch Screw-Retained Maxillary Rehabilitations: A Randomized Clinical Trial.]] |
 | [[cattoni-2021-digital-smile-designed-computer-aided|Digital Smile Designed Computer-Aided Surgery versus Traditional Workflow in All-on-4 Rehabilitations: A Randomized Clinical Trial with 4-Years Follow-Up]] |
 | [[chappuis-chocano-2023-cadcam-bar-implant-overdenture-sr-ma|Systematic review and meta-analysis of the clinical performance of implant-supported overdentures retained by CAD-CAM bars]] |
 | [[cosola-2026-customized-3d-printed-titanium-subperiosteal-implants-sr-ma|Clinical Outcomes, Survival, and Complications of Customized Computer-Aided Design and Manufacturing 3-Dimensional–Printed Titanium Subperiosteal Implants]] |
-| [[cuello-de-garcia-2026-zirconia-height-cantilever-fracture-in-vitro|Effect of Zirconia Height on the Fracture Resistance of Cantilever Full-Arch Implant-Supported Prostheses: An In-Vitro Study]] |
+| [[cuello-de-garcia-2026-zirconia-height-cantilever-fracture-in-vitro|Optimizing Strength in Full-Arch Restorations: Height Matters for Cantilevered Zirconia on Titanium Frameworks-An In Vitro Study.]] |
 | [[de-araujo-nobre-2025-mandibular-all-on-four-20-25yr|Immediate full-arch mandibular rehabilitation supported by four implants: A retrospective study with 20 to 25 years of follow-up]] |
 | [[de-araujo-nobre-2026-maxillary-all-on-four-15-20yr|Immediate Full-Arch Maxillary Rehabilitation Supported by Four Implants: A Retrospective Study with 15 to 20 Years of Follow-Up]] |
 | [[del-fabbro-2022-full-arch-tilted-axial-implants-sr-ma|Outcomes of Fixed Full-Arch Rehabilitations Supported by Tilted and Axially Placed Implants: A Systematic Review and Meta-Analysis]] |
@@ -62,7 +62,7 @@ tags: [navigation, category-index, full-arch]
 | [[gaonkar-2021-survival-rates-of-axial-and|Survival Rates of Axial and Tilted Implants in the Rehabilitation of Edentulous Jaws Using the All-on-Four Concept: A Systematic Review]] |
 | [[garza-2026-arch-morphology-marginal-bone-remodeling|Arch- and Morphology-Related Variation in Early Marginal Bone Remodeling of Monolithic Zirconia Full-Arch Prostheses: An Exploratory Prospective Cohort Study]] |
 | [[gianfreda-2025-trans-sinus-full-arch-sr-ma|Indications, techniques and complications associated with full-arch rehabilitation using trans-sinus implants: A systematic review and prevalence meta-analysis]] |
-| [[gracher-2021-full-arch-rehabilitation-in-patients|Gracher 2021 — Systematic Review: Zygomatic Implants for Atrophic Maxilla Full-Arch Rehabilitation]] |
+| [[gracher-2021-full-arch-rehabilitation-in-patients|Full arch rehabilitation in patients with atrophic upper jaws with zygomatic implants: a systematic review.]] |
 | [[grandi-2025-zygomatic-hybrid-full-arch-1yr|Hybrid Full-Arch Rehabilitation Using Conventional And Zygomatic Implants: A Short-Term Retrospective Analysis]] |
 | [[huber-2026-all-on-four-sr-management-complications|All-on-Four Rehabilitation: A Systematic Review of Clinical Management, Workflow and Complications]] |
 | [[jacotti-2026-conometric-vs-screw-operative-time-in-vitro|Comparison Between Screw-Retained and Conometric Technique in Full-Arch Implant Prosthetic Rehabilitation Regarding Operative Time: An In-Vitro Study]] |
@@ -81,12 +81,12 @@ tags: [navigation, category-index, full-arch]
 | [[menchini-fabris-2025-zygomatic-full-arch-3yr|Clinical and radiographic retrospective examination of data from patients who received endosseous zygomatic dental implants to support maxillary full-arch prostheses]] |
 | [[merli-2018-implant-prosthetic-rehabilitation-bone-atrophy|Implant prosthetic rehabilitation in partially edentulous patients with bone atrophy. An umbrella review based on systematic reviews of randomised controlled trials.]] |
 | [[midha-2026-implant-positioning-prosthetic-failure-case-control|Association Between Implant Positioning Parameters and Prosthetic Failure in Full-Arch Fixed Implant-Supported Prostheses: A Retrospective Matched Case-Control Study]] |
-| [[mijiritsky-2026-segmented-full-arch-digital-workflow-mandible|Segmented Full-Arch Digital Workflow for Mandibular Implant-Supported Fixed Complete Dentures: 3-Year Results]] |
+| [[mijiritsky-2026-segmented-full-arch-digital-workflow-mandible|Retrospective preliminary clinical study on mandibular full-arch segmented implant-borne fixed dental prostheses developed via digital workflow: A 3-year follow-up of 14 patients.]] |
 | [[murat-2025-all-on-4-implant-angulation-load-direction-fea|Predictive mathematical modeling of biomechanical behavior in all-on-4 implants design: effects of distal implant and occlusal load angulation using RSM based on FEA]] |
 | [[pala-2026-global-consensus-edentulous-maxilla-group2|Consensus Report of Group 2 of the 1st Global Consensus for Clinical Guidelines for the Rehabilitation of the Edentulous Maxilla: Zygomatic, Standard-Length, and Short Implant-Supported Prostheses]] |
 | [[pandey-2023-comparison-all-on-four-all-on-six|Comparison between All-on-Four and All-on-Six Treatment Concepts on Stress Distribution for Full-Mouth Rehabilitation Using Three-Dimensional Finite Element Analysis: A Biomechanical Study]] |
 | [[papaspyridakos-2026-zirconia-full-arch-140-jaws-8yr|Zirconia full-arch implant-supported prostheses: An up to 8-year retrospective study with 140 jaws from private practice]] |
-| [[pellicer-chover-2013-single-blind-randomized-clinical-trial|Pellicer-Chover 2013 — Single-blind RCT: Immediate vs Delayed Implants for Full-Arch Mandibular Rehabilitation]] |
+| [[pellicer-chover-2013-single-blind-randomized-clinical-trial|Single-blind randomized clinical trial to evaluate clinical and radiological outcomes after one year of immediate versus delayed implant placement supporting full-arch prostheses.]] |
 | [[pelser-2026-ifcd-long-term-complications-17yr|Technical and biological complications of implant-supported fixed complete dentures: a retrospective cohort study with up to 17 years of follow-up]] |
 | [[pera-2021-evaluation-of-internal-and-external|Evaluation of internal and external hexagon connections in immediately loaded full-arch rehabilitations: A within-person randomized split-mouth controlled trial with a 3-year follow-up]] |
 | [[pozzi-2025-photogrammetry-versus-intraoral-scanning-in|Photogrammetry Versus Intraoral Scanning in Complete-Arch Digital Implant Impression: A Systematic Review and Meta-Analysis]] |
@@ -98,13 +98,13 @@ tags: [navigation, category-index, full-arch]
 | [[seok-2023-tilted-implants-implant-supported-fixed-hybrid|Tilted implants for implant-supported fixed hybrid prostheses: retrospective review]] |
 | [[shao-2026-all-on-four-vs-all-on-six-sr-ma|All-on-4 and All-on-6 implant-supported fixed prostheses for the edentulous jaw: a systematic review and meta-analysis]] |
 | [[stilwell-2026-global-consensus-edentulous-maxilla-group4|Consensus Report of Group 4 of the 1st Global Consensus for Clinical Guidelines for the Rehabilitation of the Edentulous Maxilla: Conventional Dentures, Implant Overdentures and Implant-Supported Fixed Dental Prostheses]] |
-| [[storelli-2021-use-of-narrow-diameter-implants|Use of Narrow-Diameter Implants in Completely Edentulous Patients as a Prosthetic Alternative: A Systematic Review]] |
+| [[storelli-2021-use-of-narrow-diameter-implants|Use of Narrow-Diameter Implants in Completely Edentulous Patients as a Prosthetic Option: A Systematic Review of the Literature.]] |
 | [[strauss-2026-global-consensus-survey-short-zygomatic-implants|1st Global Consensus for Clinical Guidelines for the Rehabilitation of the Edentulous Maxilla: A Single-Round Survey on Standard, Short, and Zygomatic Implant-Supported Prostheses]] |
 | [[szabo-2022-all-on-four-tilted-distal-implants-mbl|Distally Tilted Implants in All-on-Four: 3.5-Year Retrospective MBL Study]] |
 | [[thoma-2026-short-standard-zygomatic-edentulous-maxilla-pro|Patient- and Clinician-Reported Outcomes and the Outcome Measures in Studies Reporting on Rehabilitation of the Edentulous Maxilla With Implant-Supported Fixed Prosthesis Using Short, Standard-Length and/or Zygomatic Implants: A Systematic Review of Clinical Studies Published in the Last 10 Years]] |
 | [[tirone-2025-cad-parameters-cantilever-fracture|Relation between CAD dimensional parameters and framework fracture in zirconia full arch implant rehabilitation: An observational cohort study]] |
 | [[topdagi-2026-all-on-4-bone-type-outcomes|Medium-term clinical outcomes of the all-on-4 system in different bone types: a retrospective analysis]] |
-| [[uesugi-2024-risk-factors-early-failure-all-on-four|Associated Risk Factors for Early Failure and the Effect of Photofunctionalisation in Full-Arch Immediate Loading (All-on-Four)]] |
+| [[uesugi-2024-risk-factors-early-failure-all-on-four|A Study of the Associated Risk Factors for Early Failure and the Effect of Photofunctionalisation in Full-Arch Immediate Loading Treatment Based on the All-on-Four Concept.]] |
 | [[uesugi-2026-investigation-of-the-long-term|Investigation of the long-term prognosis (3–13 Years) of full mouth implant prosthetics combining zygomatic implants based on the all-on-four concept]] |
 | [[visconti-2026-zygomatic-implants-severely-atrophic|Cochrane SR: Zygomatic Implants for the Severely Atrophic Edentulous Maxilla]] |
 | [[zhang-2022-all-on-four-vs-six-cohort-3-13yr|Comparison of 4- or 6-implant supported immediate full-arch fixed prostheses: A retrospective cohort study of 217 patients followed up for 3-13 years]] |
