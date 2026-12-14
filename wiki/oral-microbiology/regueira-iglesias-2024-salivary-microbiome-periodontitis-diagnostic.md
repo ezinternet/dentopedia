@@ -1,5 +1,5 @@
 ---
-title: "The salivary microbiome as a diagnostic biomarker of periodontitis: a 16S multi-batch study"
+title: "The salivary microbiome as a diagnostic biomarker of periodontitis: a 16S multi-batch study before and after the removal of batch effects."
 stem: "regueira-iglesias-2024-salivary-microbiome-periodontitis-diagnostic"
 source: regueira-iglesias-2024-salivary-microbiome-periodontitis-diagnostic.md
 source_collection: pubmed-abstract
