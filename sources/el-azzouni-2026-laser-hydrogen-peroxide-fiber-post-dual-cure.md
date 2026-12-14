@@ -1,5 +1,5 @@
 ---
-title: "Nd:YVO4 Laser versus Hydrogen Peroxide for Glass Fiber Post Conditioning: Comparative Analysis of Bond Strength and Surface Roughness with Self-Adhesive and Conventional Dual-Cure Resin Cements"
+title: "Nd: YVO(4) Laser versus Hydrogen Peroxide for Glass Fiber Post Conditioning: Comparative Analysis of Bond Strength and Surface Roughness with Self-Adhesive and Conventional Dual-Cure Resin Cements."
 authors: Dania El Azzouni
 year: 2026
 doi: 10.12669/pjms.42.6.15983
