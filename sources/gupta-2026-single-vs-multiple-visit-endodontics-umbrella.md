@@ -8,8 +8,8 @@ category: ['endodontics/visit-protocol']
 source_collection: pubmed-text
 full_text: false
 source_url: https://pubmed.ncbi.nlm.nih.gov/41856391/
-text_path: /Users/oracleneo/llm-wiki/papers/vertucci-2026-single-vs-multiple-visit-endodontics-umbrella.txt
-text_filename: vertucci-2026-single-vs-multiple-visit-endodontics-umbrella.txt
+text_path: /Users/oracleneo/llm-wiki/papers/gupta-2026-single-vs-multiple-visit-endodontics-umbrella.txt
+text_filename: gupta-2026-single-vs-multiple-visit-endodontics-umbrella.txt
 ---
 
 ## Why Ingested
