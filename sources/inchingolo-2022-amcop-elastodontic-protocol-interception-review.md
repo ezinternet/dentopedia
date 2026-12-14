@@ -1,5 +1,5 @@
 ---
-title: "The Efficacy of a New AMCOP Elastodontic Protocol for Orthodontic Interceptive Treatment: A Case Series and Literature Review"
+title: "The Efficacy of a New AMCOP(®) Elastodontic Protocol for Orthodontic Interceptive Treatment: A Case Series and Literature Overview."
 authors: Inchingolo AD, Patano A, Coloccia G, Ceci S, Inchingolo AM, Marinelli G
 year: 2022
 doi: 10.3390/ijerph19020988
