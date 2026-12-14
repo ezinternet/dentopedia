@@ -1,5 +1,5 @@
 ---
-title: "2-year stability of Invisalign First in mixed dentition without retention (Gazzani 2026)"
+title: "Occlusal Relationships and Dental Changes in Mixed Dentition Patients Treated with Clear Aligners: A 2-Year Follow Up."
 authors: "Gazzani et al."
 year: 2026
 date: 2026-07-21
