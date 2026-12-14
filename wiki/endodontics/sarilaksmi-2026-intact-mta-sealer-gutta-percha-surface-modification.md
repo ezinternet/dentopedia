@@ -16,7 +16,7 @@ text_filename: sarilaksmi-2026-intact-mta-sealer-gutta-percha-surface-modificati
 tags: [intact-mta, gutta-percha-surface-modification, plasma-treatment, cetylpyridinium-chloride, sealing-ability]
 relations:
   - type: applies-to
-    target: kumar-2022-cytotoxicity-bioc-ceraseal-mtafillapex-ahplus
+    target: kumar-2023-cytotoxicity-bioc-ceraseal-mtafillapex-ahplus
 ---
 
 ## Three-line Summary
@@ -69,5 +69,5 @@ This in-vitro materials-science study addresses a longstanding tension in MTA-ba
 ## Related Papers
 
 - [[overviews/ceraseal-bioceramic-sealer-clinical-material-synthesis]] — contrasts; the existing bioceramic/calcium-silicate premixed-sealer synthesis solves the sealer-GP affinity problem by reformulating the sealer, whereas this paper solves it by modifying the GP core material's surface instead, keeping MTA intact.
-- [[endodontics/obturation/kumar-2022-cytotoxicity-bioc-ceraseal-mtafillapex-ahplus]] — applies-to; Kumar's MTT-assay data show MTA-Fillapex (an additive-modified MTA-based sealer) plateaus at only moderate (~60%) recovered viability versus >90% for additive-free calcium-silicate sealers — the exact additive-driven biocompatibility cost this paper's intact-MTA design is built to avoid.
+- [[endodontics/obturation/kumar-2023-cytotoxicity-bioc-ceraseal-mtafillapex-ahplus]] — applies-to; Kumar's MTT-assay data show MTA-Fillapex (an additive-modified MTA-based sealer) plateaus at only moderate (~60%) recovered viability versus >90% for additive-free calcium-silicate sealers — the exact additive-driven biocompatibility cost this paper's intact-MTA design is built to avoid.
 - [[endodontics/obturation/gaafar-2025-inflammatory-response-neosealer-ceraseal-fibroblasts]] — related biocompatibility context for premixed calcium-silicate/bioceramic sealers against which an additive-free intact-MTA approach can eventually be benchmarked.
