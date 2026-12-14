@@ -71,7 +71,7 @@ Key finding: socket type (fresh vs healed) does not significantly influence prim
 ## Related Papers
 
 - [[sinus-lift/transcrestal/duan-2017-graft-free-maxillary-sinus-floor-elevation-sr-ma]] — SR+MA of graft-free transcrestal SFE survival and bone gain
-- [[sinus-lift/transcrestal/fettouh-2025-graftless-lateral-transcrestal-sinus-rct]] — RCT comparing graftless lateral vs transcrestal approaches
+- [[sinus-lift/transcrestal/fettouh-2026-graftless-lateral-transcrestal-sinus-rct]] — RCT comparing graftless lateral vs transcrestal approaches
 - [[sinus-lift/transcrestal/guo-2020-non-grafted-platelet-concentrations-grafted-transcrestal-sinus]] — non-grafted vs platelet concentrate + grafted transcrestal outcomes
 - [[sinus-lift/transcrestal/suk-arj-2019-osfe-without-grafting-bone-cbct]] — CBCT 6-month bone formation in graft-free OSFE
 - [[sinus-lift/transcrestal/yu-2021-implant-protrusion-length-nongrafting-osfe]] — optimal IPL for non-grafting OSFE long-term outcomes
