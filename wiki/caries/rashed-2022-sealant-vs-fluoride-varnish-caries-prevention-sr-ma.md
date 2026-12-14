@@ -1,5 +1,5 @@
 ---
-title: "Pit and Fissure Sealant versus Fluoride Varnish for the Prevention of Dental Caries in School Children"
+title: "Pit and Fissure Sealant versus Fluoride Varnish for the Prevention of Dental Caries in School Children: A Systematic Review and Meta-Analysis."
 authors: Rashed TA, Alsadhan AAA, et al.
 year: 2022
 date: 2022-01-01
