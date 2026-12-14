@@ -478,8 +478,8 @@ SR+MA directly comparing four-implant overdenture (IOD) vs four-implant fixed re
 
 ## Axis 8 — Surgical Timing and Distal Support
 
-### Pellicer-Chover 2013 (single-blind RCT, immediate vs delayed placement, mandible)
-**Source**: [[implants/full-arch/pellicer-chover-2013-single-blind-randomized-clinical-trial]]
+### Pellicer-Chover 2014 (single-blind RCT, immediate vs delayed placement, mandible)
+**Source**: [[implants/full-arch/pellicer-chover-2014-single-blind-randomized-clinical-trial]]
 - 15 patients, 144 implants (68 immediate post-extraction vs 76 placed after 6 months), all immediately loaded with full-arch screw-retained prostheses.
 - 12-month MBL 0.54 ± 0.39 mm (immediate) vs 0.66 ± 0.25 mm (delayed), p=0.201; **100% survival in both groups**; no significant difference in any peri-implant health parameter.
 - Immediate placement is equivalent at 1 yr and shortens treatment time; small sample, short follow-up, mandible only.
@@ -647,7 +647,7 @@ The six dimensions are compatible once framed correctly. **Equivalent survival i
 - [[implants/full-arch/mijiritsky-2026-segmented-full-arch-digital-workflow-mandible]] — prospective 3yr: segmented digital 100% ISR/PSR; 0 biomechanical complications
 
 **Timing and loading** (→ Axis 8):
-- [[implants/full-arch/pellicer-chover-2013-single-blind-randomized-clinical-trial]] — single-blind RCT: immediate vs delayed implants for full-arch mandibular rehabilitation; comparable outcomes
+- [[implants/full-arch/pellicer-chover-2014-single-blind-randomized-clinical-trial]] — single-blind RCT: immediate vs delayed implants for full-arch mandibular rehabilitation; comparable outcomes
 - [[implants/full-arch/rossi-2021-two-year-follow-up-of]] — 2yr RCT: 4mm distal implants vs sinus lift for full-arch FDP distal support; non-inferior
 - [[implants/full-arch/cattoni-2021-digital-smile-designed-computer-aided]] — RCT 4yr: digital smile design all-on-4 vs traditional workflow; less marginal bone loss (0.83 vs 1.12 mm, p<0.0001) and survival 100% vs 96–98% favoring digital
 
