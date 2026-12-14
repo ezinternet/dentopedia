@@ -1,5 +1,5 @@
 ---
-title: "Thermal analysis of a dry cooling method in dental implant drilling: in vitro randomized study"
+title: "Thermal analysis of a dry cooling method in a dental implant drilling procedure: an in vitro randomized study."
 authors: Baris K, Hendek M, Olgun HE
 year: 2025
 date: 2025-07-29
