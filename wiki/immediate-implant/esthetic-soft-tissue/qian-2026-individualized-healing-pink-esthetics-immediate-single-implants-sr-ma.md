@@ -67,6 +67,6 @@ PubMed, Embase, Cochrane, and Web of Science searched 8 September 2025; 20 two-a
 
 - [[implants/ruhstorfer-2024-customized-vs-conventional-healing-abutments-sr]] — extends: qualitative SR of customized healing abutments, now quantified for immediate single implants
 - [[immediate-implant/esthetic-soft-tissue/dutra-2025-customized-healing-abutments-immediate-implants]] — customized healing abutments at immediate implants
-- [[immediate-implant/esthetic-soft-tissue/tamim-2025-custom-healing-abutment-immediate-implant]] — custom healing abutment at immediate implant
+- [[immediate-implant/esthetic-soft-tissue/tamim-2026-custom-healing-abutment-immediate-implant]] — custom healing abutment at immediate implant
 - [[immediate-implant/esthetic-soft-tissue/nerkar-2026-vestibular-socket-therapy-immediate-implant-sr-ma]] — companion 2026 SR+MA on immediate-implant soft tissue
 - [[overviews/immediate-implant-esthetic-soft-tissue-overview]] — topic synthesis
