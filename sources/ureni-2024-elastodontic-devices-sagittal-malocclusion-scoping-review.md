@@ -1,5 +1,5 @@
 ---
-title: "Effectiveness of Elastodontic Devices for Correcting Sagittal Malocclusions: A Scoping Review"
+title: "Effectiveness of Elastodontic Devices for Correcting Sagittal Malocclusions in Mixed Dentition Patients: A Scoping Review."
 authors: Ureni R, Verdecchia A, Suárez-Fernández C, Mereu M, Schirru R, Spinas E
 year: 2024
 doi: 10.3390/dj12080247
