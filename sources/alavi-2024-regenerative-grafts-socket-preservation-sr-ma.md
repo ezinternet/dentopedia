@@ -1,5 +1,5 @@
 ---
-title: "A systematic review and meta-analysis on the use of regenerative graft materials for socket preservation in randomized clinical trials"
+title: "A systematic review and meta-analysis on the use of regenerative graft materials for socket preservation in randomized clinical trials."
 authors: Alavi SA, Imanian M, Alkaabi S, Al-Sabri G, Forouzanfar T, Helder M
 year: 2024
 doi: 10.1016/j.oooo.2024.07.003
