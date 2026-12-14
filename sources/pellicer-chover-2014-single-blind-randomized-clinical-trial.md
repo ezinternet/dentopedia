@@ -1,8 +1,8 @@
 ---
 source_collection: pubmed-text
 full_text: true
-text_path: /Users/oracleneo/llm-wiki/papers/pellicer-chover-2013-single-blind-randomized-clinical-trial.txt
-text_filename: pellicer-chover-2013-single-blind-randomized-clinical-trial.txt
+text_path: /Users/oracleneo/llm-wiki/papers/pellicer-chover-2014-single-blind-randomized-clinical-trial.txt
+text_filename: pellicer-chover-2014-single-blind-randomized-clinical-trial.txt
 pmid: 24316712
 pmcid: PMC4048120
 doi: 10.4317/medoral.19536
