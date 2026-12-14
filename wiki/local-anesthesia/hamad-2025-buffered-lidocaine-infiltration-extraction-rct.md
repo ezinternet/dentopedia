@@ -1,5 +1,5 @@
 ---
-title: "Evaluating Pain, Onset, Duration, and Anesthetic Efficacy of Conventional and Buffered Lidocaine in Infiltration Anesthesia: A Comparative Clinical Study"
+title: "Evaluating Pain, Onset of Action, Duration, and Anesthetic Efficacy of Conventional and Buffered Lidocaine in Infiltration Anesthesia: A Comparative Clinical Study."
 authors: Shehab A. Hamad, Alah Dawood Al-Dawoody, Ahmed Sh. Alraad, Osamah S. Ahmed
 year: 2025
 date: 2025-09-02
