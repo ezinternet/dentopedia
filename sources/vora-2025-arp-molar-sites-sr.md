@@ -1,8 +1,9 @@
 ---
 title: "Is Alveolar Ridge Preservation Necessary in Molar Sites? A Systematic Review."
-authors: "Vora et al."
-year: 2025
+authors: Vora M, Chiou LL, Thacker S
+year: 2026
 doi: 10.11607/jomi.11561
+pmid: "41061194"
 category: [bone-regeneration/ridge-preservation]
 source_collection: pubmed-abstract
 ---
@@ -29,9 +30,9 @@ ARP at molar sites is clinically justified — it limits post-extraction bone re
 
 ## 1. Document Information
 
-- **Journal**: The International Journal of Oral & Maxillofacial Implants (IJOMI)
+- **Journal**: The International Journal of Oral & Maxillofacial Implants (IJOMI) 41(6):705–717
 - **DOI**: [10.11607/jomi.11561](https://doi.org/10.11607/jomi.11561)
-- **Published**: 2025-10-08
+- **Published**: 2026-11-24 (PubMed publication date; stem keeps the earlier "2025" label)
 - **PMID**: 41061194
 - **Source**: PubMed abstract (PMC full text not available)
 
