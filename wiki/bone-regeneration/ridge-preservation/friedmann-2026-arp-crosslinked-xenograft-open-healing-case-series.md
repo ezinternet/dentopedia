@@ -1,5 +1,5 @@
 ---
-title: "Alveolar Ridge Preservation Using Open Healing with a Sugar-Crosslinked Collagen/Hydroxyapatite Sponge: A Case Series"
+title: "ARP with a crosslinked xenograft in an open healing mode: clinical and microscopic characteristics of a case series."
 authors: "Friedmann A et al."
 year: 2026
 date: 2026-06-01
