@@ -43,7 +43,7 @@ tags: [navigation, category-index, host-modulation]
 | [[jeon-2026-probioticcmu-gingivitis-rct|Clinical Efficacy of the Probiotic Weissella cibaria CMU in Adults with Gingivitis: A Randomized, Double-Blind, Placebo-Controlled Clinical Trial.]] |
 | [[kim-2018-magnoliae-cortex-zea-mays-modulate|Magnoliae Cortex and maize modulate Porphyromonas gingivalis-induced inflammatory reactions]] |
 | [[kim-2024-magnoliae-cortex-zea-mays-extracts|The anti-inflammatory effect of a magnoliae cortex and Zea mays L. extract mixture in a canine model of ligature-induced periodontitis]] |
-| [[kim-2026-probiotics-nspt-periodontal-db-rct|Probiotics Augment the Effect of Non-Surgical Periodontal Treatment: A Randomised, Double-Blinded, Placebo-Controlled Trial]] |
+| [[lundtorp-olsen-2026-probiotics-nspt-periodontal-db-rct|Probiotics Augment the Effect of Non-Surgical Periodontal Treatment: A Randomised, Double-Blinded, Placebo-Controlled Trial]] |
 | [[lee-2017-oxysterol-periodontal-regeneration-pdlsc-alveolar-bone|Evaluating the oxysterol combination of 22(S)-hydroxycholesterol and 20(S)-hydroxycholesterol in periodontal regeneration using periodontal ligament stem cells and alveolar bone healing models]] |
 | [[liu-2019-periodontal-bone-ligament-cementum-regeneration|Periodontal Bone-Ligament-Cementum Regeneration via Scaffolds and Stem Cells]] |
 | [[mendoca-2024-probiotics-nspt-nma|Probiotics in the non-surgical treatment of periodontitis: a systematic review and network meta-analysis]] |
