@@ -1,5 +1,5 @@
 ---
-title: "Soft and hard tissue changes after immediate placement, immediate restoration, or immediate loading of single-tooth implants in esthetic zone: a systematic review and meta-analysis"
+title: "Soft and Hard Tissue Changes Following Immediate Placement or Immediate Restoration of Single-Tooth Implants in the Esthetic Zone: A Systematic Review and Meta-Analysis."
 authors: "Yan Q, Xiao LQ, Su MY, Mei Y, Shi B"
 year: 2016
 doi: "10.11607/jomi.4668"
