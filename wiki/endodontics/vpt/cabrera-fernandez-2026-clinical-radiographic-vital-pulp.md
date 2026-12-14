@@ -68,4 +68,4 @@ TheraCal LC vs Biodentine subgroup (360d): RR 0.86 (0.71–1.03) — consistent 
 - [[endodontics/vpt/mohamed-2026-theracal-lc-pulp-capping-sr-ma]] — refines (focuses on TheraCal LC success rates; this paper adds dentin bridge and class-level framing)
 - [[endodontics/vpt/elmsmari-2026-decision-ready-evidence-vital-pulp]] — reinforces (Bayesian NMA confirming CSMs > Ca(OH)₂; consistent with this paper's conclusions)
 - [[endodontics/vpt/hatipoglu-2025-direct-pulp-capping-nmr-rct]] — reinforces (NRM-CSM clinical outcomes)
-- [[endodontics/vpt/hu-2026-direct-pulp-capping-materials-rct-12mo]] — reinforces (bioceramic DPC RCT at 12mo)
+- [[endodontics/vpt/li-2026-direct-pulp-capping-materials-rct-12mo]] — reinforces (bioceramic DPC RCT at 12mo)
