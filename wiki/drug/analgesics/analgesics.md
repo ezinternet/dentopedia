@@ -89,7 +89,7 @@ tags: [navigation, category-index, analgesics]
 | [[pozzi-2011-pain-management-dentists-ibuprofen|Pain Management for Dentists: The Role of Ibuprofen]] |
 | [[prada-2025-acetaminophen-prenatal-neurodevelopmental-disorders-sr|Evaluation of the evidence on acetaminophen use and neurodevelopmental disorders using the Navigation Guide methodology]] |
 | [[rainsford-2009-ibuprofen-pharmacology-efficacy-safety-review|Ibuprofen: pharmacology, efficacy and safety]] |
-| [[rodrigues-2024-preemptive-dexamethasone-diclofenac-endodontic-rct|Preemptive Dexamethasone and Diclofenac for IANB Success in Irreversible Symptomatic Pulpitis (Rodrigues 2024 RCT)]] |
+| [[rodrigues-2024-preemptive-dexamethasone-diclofenac-endodontic-rct|Effect of preemptive use of a nonsteroidal anti-inflammatory drug and a corticosteroid on the efficacy of inferior alveolar nerve blockade and postoperative pain control in endodontic treatment of molars with symptomatic pulpitis: A randomized double-blind placebo-controlled clinical trial.]] |
 | [[romano-2025-nsaid-hypersensitivity-classification-diagnosis-wao|Updating the classification and routine diagnosis of NSAID hypersensitivity reactions: A WAO Statement]] |
 | [[rosa-2026-analgesic-efficacy-and-adverse-effects|Analgesic efficacy and adverse effects of paracetamol-codeine combination in third molar surgery: a meta-analytic systematic review]] |
 | [[samani-2025-nsaids-endodontic-postoperative-network|Updated Meta-analysis on Efficacy and Safety of Medications after Non-Surgical Root Canal Treatment]] |
@@ -100,5 +100,5 @@ tags: [navigation, category-index, analgesics]
 | [[vatankhah-2023-ibuprofen-diclofenac-endodontic-pain-rct|Analgesic Efficacy of Ibuprofen and Diclofenac Potassium on Postoperative Endodontic Pain in Maxillary and Mandibular First Molars with Irreversible Pulpitis: A Randomised Controlled Trial]] |
 | [[watson-2022-acetaminophen-codeine-ibuprofen-third-molar-sr-ma|Pain Relief with Combination Acetaminophen/Codeine or Ibuprofen following Third-Molar Extraction: A Systematic Review and Meta-Analysis]] |
 | [[wells-2011-ibuprofen-acetaminophen-endodontic-necrosis-rct|Efficacy of Ibuprofen and Ibuprofen/Acetaminophen on Postoperative Pain in Symptomatic Patients with a Pulpal Diagnosis of Necrosis]] |
-| [[yavari-2019-submucosal-corticosteroids-postoperative-pain-rct|Submucosal Corticosteroids for Postoperative Pain after Root Canal Treatment (Yavari 2019)]] |
+| [[yavari-2019-submucosal-corticosteroids-postoperative-pain-rct|The Effect of Submucosal Injection of Corticosteroids on Pain Perception and Quality of Life after Root Canal Treatment of Teeth with Irreversible Pulpitis: A Randomized Clinical Trial.]] |
 | [[zingel-2025-nsaids-cardiovascular-risk-inflammatory-arthritis|Is There a Link between Non-Steroidal Anti-Inflammatory Drugs and Cardiovascular Risk in Patients with Inflammatory Arthritis?]] |
