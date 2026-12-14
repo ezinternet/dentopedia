@@ -33,7 +33,7 @@ tags: [navigation, category-index, anticoagulants]
 | Paper |
 |---|
 | [[aframian-2007-management-dental-patients-taking-common|Management of dental patients taking common hemostasis-altering medications]] |
-| [[agrawal-2025-efficacy-chitosan-dressing-antiplatelet|Efficacy of chitosan dressing as a local haemostatic agent in the management of dental extractions in patients on antiplatelet therapy]] |
+| [[agrawal-2025-efficacy-chitosan-dressing-antiplatelet|Efficacy of chitosan dressing as a local haemostatic agent in the management of dental extractions in patients on antiplatelet therapy. A prospective randomized study.]] |
 | [[al-suliman-2025-surgicel-gelfoam-post-extraction-bleeding-anticoagulant|Comparative evaluation of surgicel and gelfoam in controlling post-extraction bleeding in patients on anticoagulant therapy: a clinical study]] |
 | [[alagil-2023-postoperative-bleeding-dental-extraction-antiplatelet|Risk of postoperative bleeding after dental extraction in patients on antiplatelet therapy: systematic review and meta-analysis]] |
 | [[aldhaeefi-2023-practical-guide-for-anticoagulant-and|Practical Guide for Anticoagulant and Antiplatelet Reversal in Clinical Practice.]] |
