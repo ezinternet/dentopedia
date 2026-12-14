@@ -14,7 +14,7 @@ text_filename: mourao-2025-tapered-vs-cylindrical-implants-early-healing-rct.txt
 
 ## Why Ingested
 
-Implant macrogeometry (tapered vs cylindrical) is routinely cited as a primary-stability lever, but whether it actually changes the early-healing stability trajectory — versus surgical technique — is contested. This Evidence-Based Dentistry critical summary (Mourão & Dos Santos Pereira 2025) appraises a parallel-group RCT (Charoenniwassakul et al., J Clin Periodontol 2025) tracking MIT/ISQ/IST over 6 weeks, providing an implant-design early-healing-stability sibling to [[wiki/implants/isq/monje-2025-implant-design-stability-early-healing-rct]]. The appraisal's bottom line — surgical technique outweighs macrogeometry, and osteotomy non-standardization confounds design attribution — is a direct caution for any threshold/loading-decision page.
+Implant macrogeometry (tapered vs cylindrical) is routinely cited as a primary-stability lever, but whether it actually changes the early-healing stability trajectory — versus surgical technique — is contested. This Evidence-Based Dentistry critical summary (Mourão & Dos Santos Pereira 2025) appraises a parallel-group RCT (Charoenniwassakul et al., J Clin Periodontol 2025) tracking MIT/ISQ/IST over 6 weeks, providing an implant-design early-healing-stability sibling to [[wiki/implants/isq/charoenniwassakul-2025-implant-design-stability-early-healing-rct]]. The appraisal's bottom line — surgical technique outweighs macrogeometry, and osteotomy non-standardization confounds design attribution — is a direct caution for any threshold/loading-decision page.
 
 ## Three-line Summary
 
@@ -77,7 +77,7 @@ Appraised RCT design (as summarized in the commentary):
 
 ## 6. Related Work
 
-- [[wiki/implants/isq/monje-2025-implant-design-stability-early-healing-rct]] — implant-design early-healing stability sibling.
+- [[wiki/implants/isq/charoenniwassakul-2025-implant-design-stability-early-healing-rct]] — implant-design early-healing stability sibling.
 - [[wiki/implants/isq/song-2026-tapered-straight-implants-immediate-loading-3year]] — tapered vs straight implants under immediate loading (the scenario this RCT explicitly excludes).
 
 ## 7. Glossary
