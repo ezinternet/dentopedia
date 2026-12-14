@@ -42,7 +42,7 @@ tags: [navigation, category-index, medical-emergencies]
 | [[elicora-2023-tracheobronchial-tooth-dental-prosthesis-aspirations|Tracheobronchial tooth and dental prosthesis aspirations: 15 cases]] |
 | [[fang-2015-flexible-bronchoscopy-with-multiple-modalities|Flexible Bronchoscopy with Multiple Modalities for Foreign Body Removal in Adults]] |
 | [[gazal-2026-risk-factors-adverse-events-tooth-extraction|Risk factors and management of adverse events in tooth extraction among medically compromised patients]] |
-| [[hayashi-2021-endoscopic-removal-of-accidental-aspirated|Endoscopic removal of accidental aspirated and ingested dental foreign bodies]] |
+| [[hayashi-2021-endoscopic-removal-of-accidental-aspirated|Endoscopic removal of accidental aspirated and ingested dental foreign bodies: A cross-sectional study.]] |
 | [[hill-2008-practical-review-prevention-management-ingested|A practical review of prevention and management of ingested/aspirated dental items]] |
 | [[hou-2016-thorough-documentation-of-the-accidental|Thorough documentation of the accidental aspiration and ingestion of foreign objects during dental procedure is necessary: review and analysis of 617 cases]] |
 | [[huh-2022-foreign-body-aspiration-and-ingestion|Foreign body aspiration and ingestion in dental clinic: a seven-year retrospective study]] |
