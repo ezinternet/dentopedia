@@ -1,5 +1,5 @@
 ---
-title: "Metagenomic analysis of black-stained dental plaques in the permanent dentition"
+title: "Metagenomic analysis of black-stained plaques in permanent dentition."
 authors: Çelik ZC, Çakiris A, Yanıkoğlu F, Abacı N, Ekmeçi SS, Ilgın C, Çelik H, Tağtekin D
 year: 2021
 doi: 10.1016/j.archoralbio.2021.105171
