@@ -36,7 +36,7 @@ tags: [navigation, category-index, sinus-lift]
 |---|
 | [[jonas-2026-impact-of-hypertension-and-antihypertensive|Impact of hypertension and antihypertensive medications on early implant failure following sinus augmentation]] |
 | [[molina-2022-complications-sinus-lifting-classification-management|Complications in sinus lifting procedures: Classification and management]] |
-| [[sabri-2026-sinus-floor-elevation-edentulous-maxilla-proms|Patient-Reported Outcome Measures (PROMs) and Clinician-Reported Outcomes (ClinROs) in Sinus Floor Elevation for Implant Rehabilitation in the Edentulous Maxilla: A Systematic Review and COSMIN Analysis]] |
+| [[sabri-2026-sinus-floor-elevation-edentulous-maxilla-proms|Patient-Reported Outcome Measures (PROMs) and Clinician-Reported Outcomes (ClinROs) in Sinus Floor Elevation for Implant Rehab in the Edentulous Maxilla: A Systematic Review and COSMIN Analysis.]] |
 
 ## Sub-categories
 
