@@ -131,7 +131,7 @@ tags: [navigation, category-index, ridge-preservation]
 | [[troiano-2018-bone-graft-membrane-ridge-preservation|Combination of bone graft and resorbable membrane for alveolar ridge preservation: A systematic review, meta-analysis, and trial sequential analysis]] |
 | [[trombelli-2008-modeling-remodeling-human-extraction-sockets|Modeling and remodeling of human extraction sockets]] |
 | [[ucer-2023-extraction-socket-augmentation-platelet-rich-fibrin|Extraction Socket Augmentation with Autologous Platelet-Rich Fibrin (PRF): The Rationale for Socket Augmentation]] |
-| [[ulm-2021-bundle-bone-perforation-socket-healing|Improved access to the bone marrow space by multiple perforations of the alveolar bundle bone after tooth extraction-A case report.]] |
+| [[ulm-2022-bundle-bone-perforation-socket-healing|Improved access to the bone marrow space by multiple perforations of the alveolar bundle bone after tooth extraction-A case report.]] |
 | [[van-orten-2024-species-specific-collagen-dbbm-arp|Alveolar Ridge Preservation Using a Novel Species-Specific Collagen-Enriched Deproteinized Bovine Bone Mineral: Histological Evaluation of a Prospective Case Series]] |
 | [[vanderweijden-2009-alveolar-bone-dimensional-changes|Alveolar bone dimensional changes of post-extraction sockets in humans: a systematic review]] |
 | [[vora-2026-arp-molar-sites-sr|Is Alveolar Ridge Preservation Necessary in Molar Sites? A Systematic Review.]] |
