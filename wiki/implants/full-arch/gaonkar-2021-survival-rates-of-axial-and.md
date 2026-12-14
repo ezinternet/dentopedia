@@ -1,5 +1,5 @@
 ---
-title: "Survival Rates of Axial and Tilted Implants in the Rehabilitation of Edentulous Jaws Using the All-on-Four Concept: A Systematic Review"
+title: "Survival rates of axial and tilted implants in the rehabilitation of edentulous jaws using the All-on-four™ concept: A systematic review."
 authors: "Gaonkar, Sneha Harishchandra; Aras, Meena Ajay; Chitre, Vidya"
 year: 2021
 date: 2021-02-01
