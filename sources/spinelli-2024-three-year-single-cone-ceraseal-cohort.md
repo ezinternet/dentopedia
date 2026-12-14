@@ -81,7 +81,7 @@ Ceraseal + single-cone) reporting 92.7% survival and 92.1% per-protocol healing 
 ## 6. Related Work
 
 - Same Bologna group's 24-month carrier-based premixed CaSi outcome → [[endodontics/zamparini-2023-premixed-calcium-silicate-carrier-based-2year]].
-- Ceraseal in-vitro behaviour: apatite deposition / pH ([[endodontics/maharti-2024-calcium-silicate-apatite-deposition-ph]]), wettability ([[endodontics/kunam-2024-wettability-ahplus-ceraseal-guttaflow]]), cytotoxicity/bioactivity ([[endodontics/kumar-2022-cytotoxicity-bioc-ceraseal-mtafillapex-ahplus]], [[endodontics/de-almeida-junior-2024-cytotoxicity-bioactivity-ceraseal-bioroot]], [[endodontics/gaafar-2025-inflammatory-response-neosealer-ceraseal-fibroblasts]]).
+- Ceraseal in-vitro behaviour: apatite deposition / pH ([[endodontics/maharti-2024-calcium-silicate-apatite-deposition-ph]]), wettability ([[endodontics/kunam-2024-wettability-ahplus-ceraseal-guttaflow]]), cytotoxicity/bioactivity ([[endodontics/kumar-2023-cytotoxicity-bioc-ceraseal-mtafillapex-ahplus]], [[endodontics/de-almeida-junior-2024-cytotoxicity-bioactivity-ceraseal-bioroot]], [[endodontics/gaafar-2025-inflammatory-response-neosealer-ceraseal-fibroblasts]]).
 - Ceraseal retrievability in retreatment → [[endodontics/shim-2025-retrieval-ahplus-bioceramic-ceraseal-retreatment]].
 - Obturation-technique / post-obturation pain context → [[endodontics/abada-2025-obturation-techniques-post-obturation-pain-rct]], [[endodontics/song-2022-sealer-based-obturation-epoxy-calcium-silicate-rct]].
 
