@@ -1,5 +1,5 @@
 ---
-title: "Comparing the Effect of Osseodensification Versus Conventional Drilling Technique on Implant Stability and Bone Width in the Alveolar Ridge Split Procedure: A Retrospective Study"
+title: "Comparing the Effect of Osseodensification Versus Conventional Drilling Technique on Implant Stability and Bone Width in the Alveolar Ridge Split Procedure: A Retrospective Study."
 authors: Yunus Emre Guner, Varol Canakci
 year: 2025
 doi: 10.3390/jcm14207431
