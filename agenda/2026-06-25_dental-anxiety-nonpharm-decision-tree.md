@@ -9,7 +9,7 @@ tags: [behavioral-dentistry, dental-anxiety, interactive]
 source_wiki:
   - wiki/behavioral-dentistry/dental-anxiety/jkda-2021-60-1-003.md
   - wiki/behavioral-dentistry/dental-anxiety/pediatric-2026-dental-anxiety-contemporary-assessment-management.md
-  - wiki/behavioral-dentistry/dental-anxiety/cernega-2022-efficacy-hypnosis-dental-anxiety-phobia.md
+  - wiki/behavioral-dentistry/dental-anxiety/wolf-2022-efficacy-hypnosis-dental-anxiety-phobia.md
   - wiki/behavioral-dentistry/dental-anxiety/barros-padilha-2023-virtual-reality-and-behaviour-management.md
   - wiki/behavioral-dentistry/dental-anxiety/ghobadi-2024-effect-virtual-reality-reducing-patients.md
 output_wiki:
@@ -24,7 +24,7 @@ output_wiki:
 
 - wiki/behavioral-dentistry/dental-anxiety/jkda-2021-60-1-003.md — 유일한 명시적 중증도 ladder(경증→의사소통/환경, 중등도→conscious sedation, 중증→IV sedation/GA, 술후→재발방지)
 - wiki/behavioral-dentistry/dental-anxiety/pediatric-2026-dental-anxiety-contemporary-assessment-management.md — 소아 비약물 카탈로그(TSD·modeling·보호자 소통·AV distraction·VR)
-- wiki/behavioral-dentistry/dental-anxiety/cernega-2022-efficacy-hypnosis-dental-anxiety-phobia.md — 성인 SR+MA: CBT 최강·hypnosis 유망하나 이질적(audiotape 실용적)
+- wiki/behavioral-dentistry/dental-anxiety/wolf-2022-efficacy-hypnosis-dental-anxiety-phobia.md — 성인 SR+MA: CBT 최강·hypnosis 유망하나 이질적(audiotape 실용적)
 - wiki/behavioral-dentistry/dental-anxiety/barros-padilha-2023-virtual-reality-and-behaviour-management.md — 소아 VR SR(22 RCT, n=2,558); 비통증 시술엔 무효, IANB엔 tablet≥VR
 - wiki/behavioral-dentistry/dental-anxiety/ghobadi-2024-effect-virtual-reality-reducing-patients.md — 성인 임플란트수술 VR RCT(MDAS −4.548); discrete-trigger 불안에 최적, 술자 방해 +
 - wiki/behavioral-dentistry/dental-anxiety/alhomoud-2023-behavior-anxiety-levels-pediatric-patient.md — 소아 평가척도(Frankl·Venham); 11–14세 최다
