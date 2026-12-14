@@ -2,7 +2,7 @@
 title: "Platform-switched restorations on wide-diameter implants: a 5-year clinical prospective study"
 authors: Vigolo P, Givani A
 year: 2009
-doi: 10.1016/s0022-3913(09)60084-6
+doi: null
 pmid: "19344032"
 category: [implants/mbl]
 source_collection: pubmed-abstract
@@ -37,9 +37,9 @@ For wide-diameter external-hexagon implants, PS produced statistically less 1-ye
 
 ## 1. Document Information
 
-- **Journal:** The Journal of Prosthetic Dentistry (2009 Jan–Feb; 101(2):103–9)
+- **Journal:** The International Journal of Oral & Maxillofacial Implants (2009 Jan–Feb; 24(1):103–9)
 - **PMID:** 19344032
-- **DOI:** 10.1016/s0022-3913(09)60084-6
+- **DOI:** none in PubMed (an earlier J Prosthet Dent DOI did not match this IJOMI record and was removed)
 - **Study type:** Prospective controlled clinical study (non-randomized — jaw quadrant assigned by site position)
 - **Follow-up:** 5 years post-loading
 - **n:** 182 implants / 144 patients
