@@ -1,8 +1,8 @@
 ---
-title: "Effects of Botulinum Toxin Type A on Sleep Quality in Patients with Awake and Sleep Bruxism"
+title: "Effects of botulinum toxin type A on sleep quality in patients with awake and sleep bruxism: a prospective study."
 authors: "Ergezen E, Öz S"
-year: 2025
-date: 2025-12-04
+year: 2026
+date: 2026-04-01
 doi: 10.1016/j.ijom.2025.11.011
 pmid: "41350165"
 text_path: /Users/oracleneo/llm-wiki/papers/ergezen-2025-botulinum-toxin-sleep-quality-bruxism.txt
