@@ -1,5 +1,5 @@
 ---
-title: "Digital Smile Designed Computer-Aided Surgery versus Traditional Workflow in All-on-4 Rehabilitations: A Randomized Clinical Trial with 4-Years Follow-Up"
+title: "Digital Smile Designed Computer-Aided Surgery versus Traditional Workflow in \"All on Four\" Rehabilitations: A Randomized Clinical Trial with 4-Years Follow-Up."
 authors: "Cattoni, Francesca; Chirico, Luca; Merlone, Alberto"
 year: 2021
 date: 2021-03-01
