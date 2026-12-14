@@ -10,7 +10,7 @@ source_collection: pubmed-abstract
 ---
 
 ## Why Ingested
-근관치료 성공률 향상 서베일런스. 비수술적 치료 실패 후 시행하는 근단 수술(periapical surgery)의 장기 성공률 및 예후 인자를 197개 치아·평균 45개월 추적으로 평가한 후향적 코호트. 전신질환이 근단 수술 성공에 미치는 영향을 처음으로 다변량 분석한 논문이며, 기존 위키 [[endodontics/he-2026-hemostatic-agents-periapical-surgery-sr-ma]]의 수술 관련 지식을 예후 관점으로 보완.
+근관치료 성공률 향상 서베일런스. 비수술적 치료 실패 후 시행하는 근단 수술(periapical surgery)의 장기 성공률 및 예후 인자를 197개 치아·평균 45개월 추적으로 평가한 후향적 코호트. 전신질환이 근단 수술 성공에 미치는 영향을 처음으로 다변량 분석한 논문이며, 기존 위키 [[endodontics/genchi-2026-hemostatic-agents-periapical-surgery-sr-ma]]의 수술 관련 지식을 예후 관점으로 보완.
 
 ## One-line Summary
 Retrospective cohort (n=197 teeth, mean follow-up 45.2 months) of endodontic surgery with CEM cement: 94.9% overall success; systemic disease was the sole significant predictor of failure (HR=5.87), with no significant tooth-related or lesion-related predictors.
@@ -89,7 +89,7 @@ STROBE 준수 후향적 코호트 (Retrospective Cohort): 단일 근관전문의
 - Future need: prospective multicenter study, diabetes/immunocompromise subgroup analysis
 
 ## 6. Related Work
-- He 2026: hemostatic agents in periapical surgery [[endodontics/he-2026-hemostatic-agents-periapical-surgery-sr-ma]]
+- Genchi 2026: hemostatic agents in periapical surgery [[endodontics/genchi-2026-hemostatic-agents-periapical-surgery-sr-ma]]
 - Pinto 2023: AP as chronic systemic disease [[endodontics/pinto-2023-apical-periodontitis-chronic-disease-association-umbrella]]
 - Asgary 2008 (legacy): endodontic treatment of large periradicular lesion [[endodontics/irrigation/asgary-2008-endodontic-treatment-large-periradicular-lesion]]
 
