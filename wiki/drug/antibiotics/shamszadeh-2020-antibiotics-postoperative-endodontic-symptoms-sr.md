@@ -1,14 +1,14 @@
 ---
-title: "Prophylactic Antibiotics for Post-Endodontic Symptoms: SR/MA (Shamszadeh 2020)"
+title: "Effects of antibiotic administration on post-operative endodontic symptoms in patients with pulpal necrosis: A systematic review and meta-analysis."
 authors: "Shamszadeh S, Asgary S, Shirvani A, Eghbal MJ"
-year: 2020
+year: 2021
 doi: "10.1111/joor.13057"
 pmid: "32681652"
 source: shamszadeh-2020-antibiotics-postoperative-endodontic-symptoms-sr.md
 category: drug/antibiotics
 evidence_level: sr+ma
 source_collection: pubmed-abstract
-date: 2026-07-21
+date: 2021-03-01
 tags:
   - antibiotics
   - endodontics
