@@ -35,14 +35,14 @@ tags: [navigation, category-index, oral-hygiene-instruction]
 | [[axe-2023-impact-manual-toothbrush-design|Impact of manual toothbrush design on plaque removal efficacy]] |
 | [[aykol-sahin-2024-toothbrush-types-orthodontic-gingivitis|Effectiveness of different types of toothbrushes on periodontal health in orthodontic patients with gingivitis: A randomized controlled study]] |
 | [[balli-akgol-2026-plaque-disclosing-agents-biofilm-removal|Effect of plaque-disclosing agents on biofilm removal: single-center randomized trial in fourth-year dental students]] |
-| [[basudan-2023-chlorhexidine-salvadora-mouthwash-periodontal|Efficacy of 0.12% Chlorhexidine and Salvadora persica-based Mouthwash in Reducing Oral Candida Carriage and Periodontal Inflammation]] |
+| [[basudan-2023-chlorhexidine-salvadora-mouthwash-periodontal|Efficacy of 0.12% Chlorhexidine and Salvadora persica-based Mouthwash in Reducing Oral Candida Carriage and Periodontal Inflammation in Cigarette Smokers and Non-smokers after Non-surgical Periodontal Therapy.]] |
 | [[baumann-2025-effectiveness-hapa-based-oral-hygiene|Effectiveness of HAPA-based oral hygiene instruction in patients over 65 years of age: a randomized controlled trial]] |
 | [[berto-2026-propolis-caries-prevention-plaque-sr-ma|Propolis-Containing Formulations for Plaque Control and Caries Prevention: SR+MA]] |
 | [[cho-2018-professional-mechanical-tooth-cleaning-preventive-maintenance-interval|Effective Management Interval Focused on Professional Mechanical Tooth Cleaning]] |
 | [[choi-2013-dental-plaque-control-ohi-domestic-literature-sr|치면세균막관리에 관한 국내 문헌고찰 -구강위생교습과 관련된 문헌을 중심으로-]] |
 | [[choi-2017-dental-plaque-control-oral-hygiene-education-korea-sr|Reviews of Literature on Dental Plaque Control and Oral Hygiene Education in Korea]] |
 | [[delia-2023-dental-biofilm-indices-narrative-review|Methods for Evaluating the Effectiveness of Home Oral Hygiene Measures-A Narrative Review of Dental Biofilm Indices]] |
-| [[escribano-2010-low-concentration-chlorhexidine-periodontitis|Efficacy of a low-concentration chlorhexidine mouth rinse in non-compliant periodontitis patients attending a supportive periodontal care programme]] |
+| [[escribano-2010-low-concentration-chlorhexidine-periodontitis|Efficacy of a low-concentration chlorhexidine mouth rinse in non-compliant periodontitis patients attending a supportive periodontal care programme: a randomized clinical trial.]] |
 | [[fasoulas-2019-detection-dental-plaque-disclosing-agents|Detection of dental plaque with disclosing agents in the context of preventive oral hygiene training programs]] |
 | [[figuero-2019-adjunctive-antiplaque-chemical-agents-gingivitis|Efficacy of adjunctive anti-plaque chemical agents in managing gingivitis: A systematic review and network meta-analyses]] |
 | [[giese-kraft-2022-digital-imaging-plaque-monitoring|Detecting and monitoring dental plaque levels with digital 2D and 3D imaging techniques]] |
