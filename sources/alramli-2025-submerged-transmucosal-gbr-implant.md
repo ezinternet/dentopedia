@@ -1,7 +1,7 @@
 ---
-title: "Buccal Bone Dimensional Changes Following Implant Placement and Guided Bone Regeneration With Submerged or Transmucosal Approach: A Cone Beam Computed Tomography Study"
+title: "Buccal Bone Dimensional Changes Following Implant Placement and Guided Bone Regeneration With Submerged or Transmucosal Approach: A Cone Beam Computed Tomography Study."
 authors: "Alramli H, Kelley R, Sofos S, Koutouzis T"
-year: 2025
+year: 2026
 doi: "10.1111/clr.70083"
 pmid: "41454450"
 category: implants
