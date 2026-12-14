@@ -1,5 +1,5 @@
 ---
-title: "Impact of Botulinum Toxin Type A on Mandibular Bone Parameters in Bruxism: Radiographic Evidence from Treated, Untreated, and Healthy Individuals"
+title: "Impact of botulinum toxin type A on mandibular bone parameters in bruxism: radiographic evidence from treated, untreated, and healthy individuals."
 authors: "Hacer Eberliköse, Tugce Akın, Arif Yiğit Güler, Berin Tuğtağ Demir, Hakan Alpay Karasu"
 year: 2026
 doi: 10.1016/j.oooo.2026.01.011
