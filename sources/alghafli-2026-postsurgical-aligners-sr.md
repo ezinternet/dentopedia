@@ -1,5 +1,5 @@
 ---
-title: "Post-surgical Orthodontic Management Using Clear Aligners: A Systematic Review of Stability, Efficiency, and Patient Outcomes"
+title: "Post-surgical Orthodontic Management Using Clear Aligners: A Systematic Review of Stability, Efficiency, and Patient Outcomes."
 authors: "AlGhafli et al."
 year: 2026
 doi: "10.7759/cureus.100967"
