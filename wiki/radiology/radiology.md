@@ -84,7 +84,7 @@ tags: [navigation, category-index, radiology]
 | [[lee-2021-dental-imaging-doses-web-dose-calculator|A Review of Doses for Dental Imaging in 2010-2020 and Development of a Web Dose Calculator]] |
 | [[lee-2024-dental-dose-monitoring-system-establishment|Establishment of dose monitoring system for dentistry]] |
 | [[lingam-2023-common-errors-subjective-quality-panoramic|Assessment of Common Errors and Subjective Quality of Digital Panoramic Radiographs in Dental Institution, Riyadh]] |
-| [[ludlow-2008-patient-risk-dental-radiographic-examinations|Patient risk related to common dental radiographic examinations: the impact of 2007 ICRP recommendations]] |
+| [[ludlow-2008-patient-risk-dental-radiographic-examinations|Patient risk related to common dental radiographic examinations: the impact of 2007 International Commission on Radiological Protection recommendations regarding dose calculation.]] |
 | [[mainprize-2023-ionizing-radiation-pregnancy-fetal-effects|Effects of ionizing radiation exposure during pregnancy]] |
 | [[makdissi-2016-effects-device-position-operators-radiation|The effects of device position on the operator's radiation dose when using a handheld portable X-ray device]] |
 | [[martins-2022-multilayer-panoramic-radiography-device-mapping|Mapping of a multilayer panoramic radiography device]] |
