@@ -1,20 +1,20 @@
 ---
 title: "Combination of gelatin sponge and tranexamic acid for hemostasis after tooth extraction in anticoagulated patients: a scoping review"
-authors: n/a (PubMed record has no author metadata)
+authors: Octavian D, Leman MA
 year: 2026
 date: 2026-06-29
 doi: 10.61872/sdj-2026-02-03
-source: swissdentj-2026-gelatin-sponge-tranexamic-acid-anticoagulated.md
+source: octavian-2026-gelatin-sponge-tranexamic-acid-anticoagulated.md
 category: [drug/anticoagulants]
 evidence_level: sr
 source_collection: pubmed-text
 full_text: false
 pmid: "42366775"
 source_url: https://pubmed.ncbi.nlm.nih.gov/42366775/
-pdf_path: /Users/oracleneo/llm-wiki/papers/swissdentj-2026-gelatin-sponge-tranexamic-acid-anticoagulated.txt
-pdf_filename: swissdentj-2026-gelatin-sponge-tranexamic-acid-anticoagulated.txt
-text_path: /Users/oracleneo/llm-wiki/papers/swissdentj-2026-gelatin-sponge-tranexamic-acid-anticoagulated.txt
-text_filename: swissdentj-2026-gelatin-sponge-tranexamic-acid-anticoagulated.txt
+pdf_path: /Users/oracleneo/llm-wiki/papers/octavian-2026-gelatin-sponge-tranexamic-acid-anticoagulated.txt
+pdf_filename: octavian-2026-gelatin-sponge-tranexamic-acid-anticoagulated.txt
+text_path: /Users/oracleneo/llm-wiki/papers/octavian-2026-gelatin-sponge-tranexamic-acid-anticoagulated.txt
+text_filename: octavian-2026-gelatin-sponge-tranexamic-acid-anticoagulated.txt
 tags: [tranexamic-acid, gelatin-sponge, local-hemostasis, post-extraction-bleeding, anticoagulants, vka, doac, scoping-review, prisma-scr, abstract-only]
 relations:
   - type: extends
