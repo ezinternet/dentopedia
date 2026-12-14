@@ -1,5 +1,5 @@
 ---
-title: "Marginal fit and internal adaptation of zirconia complete coverage fixed dental prostheses fabricated by milling versus 3D printing: A systematic review and meta-analysis of in vitro studies"
+title: "Marginal fit and internal adaptation of zirconia complete coverage fixed dental prostheses fabricated by milling versus 3D printing: A systematic review and meta-analysis of in vitro studies."
 authors: "Sengottaiyan AK, Bennani V, Veerasamy A"
 year: 2026
 doi: 10.1016/j.prosdent.2026.02.051
