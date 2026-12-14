@@ -6,13 +6,13 @@ date: 2026-05-01
 doi: 10.1111/jcpe.70136
 pmid: "42076937"
 pmcid: "PMC13263718"
-source: kim-2026-probiotics-nspt-periodontal-db-rct.md
+source: lundtorp-olsen-2026-probiotics-nspt-periodontal-db-rct.md
 category: periodontics/host-modulation
 evidence_level: rct
 source_collection: pubmed-text
 full_text: true
-text_path: /Users/oracleneo/llm-wiki/papers/kim-2026-probiotics-nspt-periodontal-db-rct.txt
-text_filename: kim-2026-probiotics-nspt-periodontal-db-rct.txt
+text_path: /Users/oracleneo/llm-wiki/papers/lundtorp-olsen-2026-probiotics-nspt-periodontal-db-rct.txt
+text_filename: lundtorp-olsen-2026-probiotics-nspt-periodontal-db-rct.txt
 tags: [probiotics, NSPT, SRP, periodontics, BOP, PPD, CAL, double-blind-RCT, microbiome, 16S-sequencing, metagenomics, Lactobacillus, Enterococcus]
 ---
 
