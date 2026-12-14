@@ -6,7 +6,7 @@ text_filename: cappare-2019-conventional-versus-digital-impressions-for.txt
 pmid: 30866465
 pmcid: PMC6427545
 doi: 10.3390/ijerph16050829
-title: "Conventional versus Digital Impressions for Full Arch Screw-Retained Maxillary Rehabilitations"
+title: "Conventional versus Digital Impressions for Full Arch Screw-Retained Maxillary Rehabilitations: A Randomized Clinical Trial."
 first_author: Cappare, Paolo
 year: 2019
 journal: "Int J Environ Res Public Health"
