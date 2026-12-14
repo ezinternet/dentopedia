@@ -1,5 +1,5 @@
 ---
-title: "Aerosol-generating procedures and associated control/mitigation measures: CDHA/ADHA position paper"
+title: "Aerosol-generating procedures and associated control/mitigation measures: Position paper from the Canadian Dental Hygienists Association and the American Dental Hygienists' Association."
 authors: "Abdulrahman Ghoneim et al."
 year: 2024
 date: 2024-02-01
