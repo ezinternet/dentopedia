@@ -1,5 +1,5 @@
 ---
-title: "A clinical application study of a digitally manufactured simple intraoral Gothic arch-tracing device in determining the centric relation of complete dentures"
+title: "[A clinical application study of digital manufacturing simple intraoral Gothic arch-tracing device in determining the centric relation of complete dentures]."
 authors: Zhou et al.
 year: 2023
 date: 2023-02-18
