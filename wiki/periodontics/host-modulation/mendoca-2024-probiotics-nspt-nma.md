@@ -17,7 +17,7 @@ relations:
   - type: extends
     target: wiki/overviews/periodontal-adjunctive-therapy-probiotics-pdt-overview
   - type: reinforces
-    target: wiki/periodontics/kim-2026-probiotics-nspt-periodontal-db-rct
+    target: wiki/periodontics/lundtorp-olsen-2026-probiotics-nspt-periodontal-db-rct
 ---
 
 ## Three-line Summary
