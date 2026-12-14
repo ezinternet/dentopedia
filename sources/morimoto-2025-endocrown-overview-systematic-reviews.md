@@ -12,7 +12,7 @@ source_collection: pubmed-abstract
 
 An overview of systematic reviews on 엔도크라운 (endocrown, one-piece endodontic crown), synthesizing survival/success data across 9 SRs. Establishes 5-year benchmark evidence for ceramic and indirect resin endocrowns, identifies evidence gaps for zirconia/metal options, and frames limitations of the current SR landscape.
 
-→ [[inlay/morimoto-2024-endocrown-overview-systematic-reviews]]
+→ [[inlay/morimoto-2025-endocrown-overview-systematic-reviews]]
 
 ## Three-line Summary
 
