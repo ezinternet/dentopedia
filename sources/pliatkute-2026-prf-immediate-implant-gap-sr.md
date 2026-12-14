@@ -10,8 +10,8 @@ source_collection: pubmed-text
 full_text: false
 pmid: "41378897"
 source_url: null
-text_path: /Users/oracleneo/llm-wiki/papers/pliatkute-2025-prf-immediate-implant-gap-sr.txt
-text_filename: pliatkute-2025-prf-immediate-implant-gap-sr.txt
+text_path: /Users/oracleneo/llm-wiki/papers/pliatkute-2026-prf-immediate-implant-gap-sr.txt
+text_filename: pliatkute-2026-prf-immediate-implant-gap-sr.txt
 ---
 
 ## Why Ingested
@@ -37,7 +37,7 @@ Clinical implication: treat as hypothesis-generating pending full-text retrieval
 ## 1. Document Information
 
 - Title: Platelet-rich fibrin for peri-implant gap filling in immediate implant placement: A systematic review
-- Source: PubMed abstract (text in papers/pliatkute-2025-prf-immediate-implant-gap-sr.txt)
+- Source: PubMed abstract (text in papers/pliatkute-2026-prf-immediate-implant-gap-sr.txt)
 - Year: 2025 (as indexed)
 - DOI: 10.23736/S2724-6329.25.05171-X
 - PMID: 41378897 (epub 2025; journal issue 2026)
