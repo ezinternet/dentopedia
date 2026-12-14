@@ -6,13 +6,13 @@ date: 2026-03-01
 doi: 10.1016/j.identj.2026.109470
 pmid: "41833582"
 pmcid: "PMC13000699"
-source: lazaro-2026-laser-activated-irrigation-endodontics-umbrella.md
+source: duarte-2026-laser-activated-irrigation-endodontics-umbrella.md
 category: endodontics/irrigation
 evidence_level: sr
 source_collection: pubmed-text
 full_text: true
-text_path: /Users/oracleneo/llm-wiki/papers/lazaro-2026-laser-activated-irrigation-endodontics-umbrella.txt
-text_filename: lazaro-2026-laser-activated-irrigation-endodontics-umbrella.txt
+text_path: /Users/oracleneo/llm-wiki/papers/duarte-2026-laser-activated-irrigation-endodontics-umbrella.txt
+text_filename: duarte-2026-laser-activated-irrigation-endodontics-umbrella.txt
 tags: [laser-activated-irrigation, PIPS, erbium-laser, Er-YAG, Er-Cr-YSGG, Nd-YAG, diode-laser, NaOCl, endodontic-irrigation, umbrella-review, AMSTAR2, apical-periodontitis]
 ---
 
