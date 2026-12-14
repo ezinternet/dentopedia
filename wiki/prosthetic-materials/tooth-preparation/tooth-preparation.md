@@ -37,7 +37,7 @@ tags: [navigation, category-index, tooth-preparation]
 | [[amine-2022-convergence-tooth-preparation-students-typodont|Assessment of Convergence Angle of Tooth Preparations for Complete Crowns Among Dental Students: Typodont vs Simulator]] |
 | [[contrepois-2013-marginal-adaptation-ceramic-crowns-sr|Marginal adaptation of ceramic crowns: A systematic review]] |
 | [[dudley-2025-determinants-marginal-gap-crowns|Determinants of marginal gap of single crowns before cementation: An umbrella review]] |
-| [[gehrke-2019-influence-margin-location-luting|Influence of Margin Location and Luting Material on Undetected Cement Excess on CAD/CAM Implant Abutments]] |
+| [[gehrke-2019-influence-margin-location-luting|Influence of margin location and luting material on the amount of undetected cement excess on CAD/CAM implant abutments and cement-retained zirconia crowns: an in-vitro study.]] |
 | [[goodacre-2001-tooth-preparations-complete-crowns-art-form|Tooth preparations for complete crowns: An art form based on scientific principles]] |
 | [[kharat-2015-convergence-marginal-seating-fpd-pier-abutment|In Vitro Evaluation of the Accuracy of Seating Cast Metal Fixed Partial Denture on the Abutment Teeth with Varying Degree of Convergence Angle]] |
 | [[roudsari-2011-auxiliary-features-resistance-short-molars-invitro|The influence of auxiliary features on the resistance form of short molars prepared for complete cast crowns]] |
