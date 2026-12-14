@@ -1,5 +1,5 @@
 ---
-title: "OD vs Standard Drilling in Cadaveric Mandibles: Significant IT and Bone Density Increase (Mercier 2022)"
+title: "Evaluation of the Osseodensification Technique in Implant Primary Stability: Study on Cadavers."
 authors: Florian Mercier, Michel Bartala, Bruno Ella
 year: 2022
 date: 2022-01-01
