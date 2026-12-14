@@ -1,5 +1,5 @@
 ---
-title: "Use of intravenous lipid emulsions in drug-induced toxicities: a 2025 narrative review"
+title: "Use of intravenous lipid emulsions in drug-induced toxicities: a 2025 narrative review."
 authors: Nendumba M, [et al.]
 year: 2025
 doi: 10.1186/s13613-025-01601-5
