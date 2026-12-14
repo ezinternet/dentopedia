@@ -5,7 +5,7 @@ date: 2026-06-20
 status: done
 source_wiki:
   - wiki/implants/mourao-2025-tapered-vs-cylindrical-implants-early-healing-rct.md
-  - wiki/implants/peri-implantitis/chrcanovic-2025-neck-design-peri-implant-tissues-12mo-rct.md
+  - wiki/implants/peri-implantitis/porta-ferrer-2025-neck-design-peri-implant-tissues-12mo-rct.md
   - wiki/implants/albrektsson-1981-osseointegrated-titanium-implants-requirements.md
   - wiki/implants/isq/heimes-2023-macrogeometry-primary-stability-implants-narrative-review.md
   - wiki/implants/hussein-2019-thread-depth-implant-shape-stress-mandible-fea.md
@@ -19,11 +19,11 @@ tags: [macrogeometry, tapered, cylindrical, neck-design, primary-stability, ISQ,
 > [!summary] 한국어 핵심요약
 > - **거대형태(Macrogeometry)의 역할 재정립**: 테이퍼드(tapered) vs 실린더형(cylindrical) 임플란트 형태는 1차 안정성(Primary Stability)에 영향을 미치지만, 6주 초기 치유기 연구(Mourão 2025)에서 수술 술식(surgical technique)이 임플란트 형태보다 더 강력한 결정 인자임이 확인됨.
 > - **삽입 토크(Maximum Insertion Torque, MIT) vs ISQ 괴리**: 테이퍼드는 더 높은 MIT를 보였지만, 6주째 공명주파수분석(Resonance Frequency Analysis, RFA) ISQ는 실린더형이 더 높았음 — 기계적 안정성과 생물학적 안정성(Secondary Stability)이 반드시 일치하지 않음.
-> - **넥 디자인(Neck Design)의 임상 효과 미입증**: 삼각형 넥(Triangular Neck, TN) vs 원형 넥(Round Neck, RN) 비교 12개월 RCT(n=36, Chrcanovic 2025)에서 변연골소실(Marginal Bone Loss, MBL), 탐침깊이(Probing Depth, PD), 협측골폭(Buccal Bone Width, BBW), 연조직 두께(Soft Tissue Thickness, STT) 모두 유의한 차이 없음.
+> - **넥 디자인(Neck Design)의 임상 효과 미입증**: 삼각형 넥(Triangular Neck, TN) vs 원형 넥(Round Neck, RN) 비교 12개월 RCT(n=36, Porta-Ferrer 2025)에서 변연골소실(Marginal Bone Loss, MBL), 탐침깊이(Probing Depth, PD), 협측골폭(Buccal Bone Width, BBW), 연조직 두께(Soft Tissue Thickness, STT) 모두 유의한 차이 없음.
 > - **골유착 6대 전제조건(Albrektsson 1981)**: 재료·디자인·표면처리·골 상태·수술 술식·하중 조건 — 이 고전적 프레임워크는 현재도 맥락을 유지하며, 거대형태는 '디자인' 요소 하나에 불과함.
 > - **나사 설계(Thread Design)의 이중성**: 테이퍼드 형태와 공격적 나사는 1차 안정성을 높이지만, 유한요소해석(Finite Element Analysis, FEA)상 crestal cortical bone 응력이 실린더형보다 높아 하중 단계에서 골소실 위험이 있음 (Hussein 2019).
 > - **골질(Bone Quality)별 나사 깊이 최적화**: D3·D4 저밀도골에서 thread depth 증가 시 crestal 응력 ~40% 감소, 변위 ≥9% 감소 효과 — D2 고밀도골에서는 효과 미미 (Chang 2024).
-> - **즉시식립(Immediate Implant Placement) 맥락의 한계**: 넥 디자인 RCT(Chrcanovic 2025)는 즉시식립 + 즉시 임시보철 조건에서 수행 — 비즉시식립이나 저밀도골로 결과를 외삽하기 어려움.
+> - **즉시식립(Immediate Implant Placement) 맥락의 한계**: 넥 디자인 RCT(Porta-Ferrer 2025)는 즉시식립 + 즉시 임시보철 조건에서 수행 — 비즉시식립이나 저밀도골로 결과를 외삽하기 어려움.
 > - **동등성 검증 부재**: 두 RCT 모두 우월성(superiority) 설계로, 동등성(equivalence) 또는 비열등성(non-inferiority) 검정은 미수행 — 소규모 차이가 존재할 가능성을 배제할 수 없음.
 > - **즉시식립 전용 wide-thread 근거 추가 (Hernandez 2026 SR)**: 25편(임상·in vitro·FEA·서술고찰; 2007–2025) 합성 — 넓고 공격적인 나사산 + 테이퍼드 바디는 D3-D4 골·발치 즉시식립 소켓에서 IT·ISQ를 일관되게 향상; 즉시식립 wide-thread 임플란트 임상 생존율 93.9–98.6%. 단, 표본 소규모·단기 추적·비표준화된 결과 보고로 메타분석 미시행 — 다기관 RCT 필요.
 > - **임상 결론**: 거대형태 선택은 골질을 먼저 평가하고 수술 술식 표준화가 우선; 저밀도골·즉시식립 소켓에서는 테이퍼드 + 깊은/넓은 나사 설계(wide-thread)가 합리적 조합; 넥 디자인은 현재 증거만으로는 선택 기준이 되기 어려움.
@@ -31,17 +31,17 @@ tags: [macrogeometry, tapered, cylindrical, neck-design, primary-stability, ISQ,
 
 ## Three-line Summary
 
-Synthesis of 10 papers on implant macrogeometry: surgical technique (drilling under-preparation protocol) outweighs implant shape as the dominant determinant of primary stability — tapered implants achieve higher insertion torque but cylindrical implants show higher ISQ/IST at 6 weeks (Mourão 2025 RCT appraisal), and a split-mouth RCT confirms that healing-chamber macrogeometry can seat at lower insertion torque yet reach equivalent ISQ with lower early TNF-α (Bhattacharya 2025).
+Synthesis of 10 papers on implant macrogeometry: surgical technique (drilling under-preparation protocol) outweighs implant shape as the dominant determinant of primary stability — tapered implants achieve higher insertion torque but cylindrical implants show higher ISQ/IST at 6 weeks (Mourão 2025 RCT appraisal), and a split-mouth RCT confirms that healing-chamber macrogeometry can seat at lower insertion torque yet reach equivalent ISQ with lower early TNF-α (Chanquini 2025).
 
-Neither triangular nor round neck cross-section demonstrates superiority at 12 months for MBL, probing depth, buccal bone width, or soft-tissue thickness (Chrcanovic 2025 RCT, n=36, immediate anterior maxilla), leaving neck design evidence-neutral; tapered forms generate higher crestal cortical von Mises stress than cylindrical across all bone types (Hussein 2019 FEA), but thread depth optimization in D3/D4 bone cuts crestal stress ~40% and displacement ≥9% (Chang 2024 FEA).
+Neither triangular nor round neck cross-section demonstrates superiority at 12 months for MBL, probing depth, buccal bone width, or soft-tissue thickness (Porta-Ferrer 2025 RCT, n=36, immediate anterior maxilla), leaving neck design evidence-neutral; tapered forms generate higher crestal cortical von Mises stress than cylindrical across all bone types (Hussein 2019 FEA), but thread depth optimization in D3/D4 bone cuts crestal stress ~40% and displacement ≥9% (Chang 2024 FEA).
 
 Clinical framework: select macrogeometry bone-quality-driven (tapered + deeper threads for D3/D4; either design in D1/D2 healed bone); optimize drilling protocol first since technique eclipses shape; and do not choose neck cross-section on current evidence.
 
 ## 세줄요약
 
-임플란트 거대형태 10편 종합(RCT 2, 기념비적 리뷰 1, 서술고찰 1, FEA 2): 수술 술식(드릴 과소 삭제 프로토콜)이 임플란트 형태보다 초기 안정성의 더 강력한 결정인자 — 테이퍼드가 삽입토크는 높지만 6주 ISQ는 실린더형이 더 높고(Mourão 2025), 치유챔버 거대형태는 낮은 삽입토크에도 동등 ISQ + 낮은 초기 TNF-α를 달성(Bhattacharya 2025 RCT).
+임플란트 거대형태 10편 종합(RCT 2, 기념비적 리뷰 1, 서술고찰 1, FEA 2): 수술 술식(드릴 과소 삭제 프로토콜)이 임플란트 형태보다 초기 안정성의 더 강력한 결정인자 — 테이퍼드가 삽입토크는 높지만 6주 ISQ는 실린더형이 더 높고(Mourão 2025), 치유챔버 거대형태는 낮은 삽입토크에도 동등 ISQ + 낮은 초기 TNF-α를 달성(Chanquini 2025 RCT).
 
-삼각형 vs 원형 넥 디자인은 12개월 MBL·탐침깊이·협측골폭·연조직두께에서 차이 없음(Chrcanovic 2025 RCT, n=36) — 현재 증거 중립; 테이퍼드 형태는 모든 골질에서 치조정 피질골 응력이 실린더보다 높으나(Hussein 2019 FEA), D3/D4 골에서 나사 깊이 증가가 치조정 응력 ~40%·변위 ≥9% 감소(Chang 2024 FEA).
+삼각형 vs 원형 넥 디자인은 12개월 MBL·탐침깊이·협측골폭·연조직두께에서 차이 없음(Porta-Ferrer 2025 RCT, n=36) — 현재 증거 중립; 테이퍼드 형태는 모든 골질에서 치조정 피질골 응력이 실린더보다 높으나(Hussein 2019 FEA), D3/D4 골에서 나사 깊이 증가가 치조정 응력 ~40%·변위 ≥9% 감소(Chang 2024 FEA).
 
 임상 프레임: 거대형태는 골질 기반으로 선택(D3/D4에 테이퍼드+깊은 나사, D1/D2 치유골은 무관), 드릴 프로토콜 최적화가 형태 선택보다 우선, 넥 디자인은 현재 근거로 선택 근거 없음.
 
@@ -59,7 +59,7 @@ Implant macrogeometry — taper, neck form, and thread geometry — modulates pr
 | Heimes et al. 2023 | Narrative review | Contact area, primary stability | Larger diameter + conical/tapered body → greater contact area → higher primary stability; especially valuable in poor bone quality | Tapered + larger diameter is the macrogeometry choice for low bone quality; works alongside drilling modification |
 | Hussein et al. 2019 | 3D FEA, mandible, tapered vs cylindrical | Von Mises stress, crestal cortical bone | Tapered > cylindrical in peak crestal stress across all bone types; stress concentrated at neck | Taper trades stability for crestal stress — a loading-phase risk factor for marginal bone loss |
 | Chang et al. 2024 | Optimization FEA, D2/D3/D4 bone | Crestal cortical stress, implant displacement | Thread depth ↑ → crestal stress ~40% ↓, displacement ≥9% ↓ in D3/D4; negligible effect in D2 | Deepen threads for D3/D4 bone; standard thread sufficient in D2 |
-| Bhattacharya (Chanquini) et al. 2025 | Split-mouth RCT, n=18, 90 days | Insertion torque, ISQ, peri-implant TNF-α | Modified macrogeometry (healing chambers) → significantly lower insertion torque but equivalent ISQ at all timepoints, plus lower early peri-implant TNF-α | Healing-chamber geometry decouples torque from RFA stability — low IT need not predict inferior ISQ |
+| Chanquini et al. 2025 | Split-mouth RCT, n=18, 90 days | Insertion torque, ISQ, peri-implant TNF-α | Modified macrogeometry (healing chambers) → significantly lower insertion torque but equivalent ISQ at all timepoints, plus lower early peri-implant TNF-α | Healing-chamber geometry decouples torque from RFA stability — low IT need not predict inferior ISQ |
 
 ## Tapered vs Cylindrical — What the Evidence Shows
 
@@ -67,7 +67,7 @@ The debate between tapered and cylindrical macrogeometry has sharpened considera
 
 **Primary stability and insertion torque.** The 2025 critical appraisal by Mourão & Dos Santos Pereira, summarizing a parallel-arm RCT (Charoenniwassakul et al., *J Clin Periodontol* 2025), confirms that tapered implants achieve significantly higher maximum insertion torque (MIT) at placement. This is mechanically intuitive: the converging taper compresses trabecular bone laterally as the implant seats, generating a press-fit that acts like a wedge. Heimes et al. (2023) attribute this to the increased contact area that a conical body achieves relative to a cylinder of identical length and apical diameter.
 
-**The stability dissociation: torque ≠ ISQ.** Despite higher MIT, cylindrical implants showed higher ISQ and IST (percussion analysis) at six weeks in the same RCT. This dissociation matters clinically: it means that the mechanical energy stored by taper-compression at insertion does not translate into superior resonance-frequency-assessed secondary stability once early healing begins. The same torque-versus-ISQ decoupling appears with thread/body-feature geometry: Bhattacharya (Chanquini) et al. (2025), a split-mouth RCT (n=18), found that modified-macrogeometry implants with healing chambers seated at significantly *lower* insertion torque yet reached ISQ values statistically indistinguishable from conventional implants at every timepoint to 90 days, with lower early peri-implant TNF-α — reinforcing that insertion torque is a press-fit measure, not a reliable proxy for RFA-assessed stability or biological healing. The transient stability dip — a universal feature of early healing — was present in both groups, and both reached stability adequate for early loading in good-quality healed bone.
+**The stability dissociation: torque ≠ ISQ.** Despite higher MIT, cylindrical implants showed higher ISQ and IST (percussion analysis) at six weeks in the same RCT. This dissociation matters clinically: it means that the mechanical energy stored by taper-compression at insertion does not translate into superior resonance-frequency-assessed secondary stability once early healing begins. The same torque-versus-ISQ decoupling appears with thread/body-feature geometry: Chanquini et al. (2025), a split-mouth RCT (n=18), found that modified-macrogeometry implants with healing chambers seated at significantly *lower* insertion torque yet reached ISQ values statistically indistinguishable from conventional implants at every timepoint to 90 days, with lower early peri-implant TNF-α — reinforcing that insertion torque is a press-fit measure, not a reliable proxy for RFA-assessed stability or biological healing. The transient stability dip — a universal feature of early healing — was present in both groups, and both reached stability adequate for early loading in good-quality healed bone.
 
 **Surgical technique as the dominant variable.** The commentary flags a critical methodological flaw: osteotomy preparation was not standardized between the tapered and cylindrical arms, meaning that the outcome differences cannot be attributed to implant macrogeometry alone. The authors explicitly conclude that surgical technique — specifically drilling under-preparation relative to implant diameter — drives primary stability more than implant shape. This is consistent with Heimes et al. (2023), who frame drilling modification as a parallel stability lever alongside macrogeometry.
 
@@ -111,7 +111,7 @@ Albrektsson et al. (1981) codified the six prerequisites for achieving and maint
 |---|---|---|
 | D1/D2 healed bone, standard placement | Either — technique-driven | Both achieve equivalent early-loading stability; drilling protocol > shape (Mourão 2025) |
 | D3/D4 low-density bone | Tapered + deeper thread pitch | Higher contact area and press-fit advantage (Heimes 2023); thread depth cuts crestal stress ~40% (Chang 2024) |
-| Immediate implant placement, anterior maxilla | Either — no neck-design evidence of superiority | Chrcanovic (2025): triangular vs round neck NS at 12 months |
+| Immediate implant placement, anterior maxilla | Either — no neck-design evidence of superiority | Porta-Ferrer (2025): triangular vs round neck NS at 12 months |
 | Immediate loading protocol | Insufficient evidence to favor either | Mourão (2025) excludes immediate loading from its conclusions |
 | Regenerated/grafted bone | Insufficient evidence to favor either | Mourão (2025) explicitly excludes this context |
 | Concern for MBL / crestal overload | Cylindrical or tapered + deeper thread | Tapered produces higher crestal von Mises stress (Hussein 2019); mitigated by thread optimization (Chang 2024) |
@@ -129,29 +129,29 @@ The Mourão (2025) RCT appraisal establishes that drilling protocol — specific
 
 ## Gaps & Limitations
 
-1. **Abstract-only RCTs**: Both the Mourão (2025) critical summary and the Chrcanovic (2025) RCT are ingested as abstract-only — absolute numeric values (mean MIT, ISQ values, MBL mm) are not available for this synthesis. All findings are directional, not quantitative.
+1. **Abstract-only RCTs**: Both the Mourão (2025) critical summary and the Porta-Ferrer (2025) RCT are ingested as abstract-only — absolute numeric values (mean MIT, ISQ values, MBL mm) are not available for this synthesis. All findings are directional, not quantitative.
 
 2. **Non-standardized osteotomy confounder**: The appraised RCT (Charoenniwassakul et al.) did not standardize drilling between tapered and cylindrical arms. This is the central methodological weakness: observed stability differences cannot be attributed to macrogeometry alone (Mourão 2025).
 
 3. **FEA-to-clinic gap**: Hussein (2019) and Chang (2024) are idealized in silico models. FEA-derived stress values and design recommendations require prospective clinical validation. The ~40% crestal stress reduction from thread-depth optimization (Chang 2024) is a model prediction, not a measured in vivo MBL outcome.
 
-4. **Short follow-up**: The Chrcanovic (2025) RCT and the appraised Mourão (2025) RCT both have ≤12 months follow-up. MBL differences, if any, may emerge later; peri-implantitis, biological width establishment, and long-term soft tissue stability are not captured.
+4. **Short follow-up**: The Porta-Ferrer (2025) RCT and the appraised Mourão (2025) RCT both have ≤12 months follow-up. MBL differences, if any, may emerge later; peri-implantitis, biological width establishment, and long-term soft tissue stability are not captured.
 
 5. **Underpowered equivalence testing**: Neither RCT was designed for equivalence or non-inferiority. The null results on neck design and macrogeometry cannot establish that the designs are interchangeable — only that no superiority was detected at these sample sizes and time points.
 
-6. **Context specificity**: The Chrcanovic (2025) RCT was conducted entirely in anterior maxillary immediate placement with immediate provisionalization — a protocol with high esthetic pressure and specific bone anatomy. Results should not be generalized to posterior healed-bone or delayed placement protocols.
+6. **Context specificity**: The Porta-Ferrer (2025) RCT was conducted entirely in anterior maxillary immediate placement with immediate provisionalization — a protocol with high esthetic pressure and specific bone anatomy. Results should not be generalized to posterior healed-bone or delayed placement protocols.
 
 7. **Albrektsson (1981) era gap**: The 6-prerequisite framework predates tapered implants, surface treatments, and immediate loading protocols. The "cylindrical threaded" specification was a technology constraint, not a comparative conclusion.
 
 ## Related Papers
 
 - [[implants/mourao-2025-tapered-vs-cylindrical-implants-early-healing-rct]] — primary: tapered vs cylindrical RCT appraisal; macrogeometry vs technique as primary stability driver
-- [[implants/peri-implantitis/chrcanovic-2025-neck-design-peri-implant-tissues-12mo-rct]] — primary: triangular vs round neck design RCT; 12-month null result for MBL and soft tissue
+- [[implants/peri-implantitis/porta-ferrer-2025-neck-design-peri-implant-tissues-12mo-rct]] — primary: triangular vs round neck design RCT; 12-month null result for MBL and soft tissue
 - [[implants/albrektsson-1981-osseointegrated-titanium-implants-requirements]] — primary: foundational 6-prerequisite framework for osseointegration
 - [[implants/isq/heimes-2023-macrogeometry-primary-stability-implants-narrative-review]] — supporting: macrogeometry mechanisms and primary stability; tapered + larger diameter for low-density bone
 - [[implants/hussein-2019-thread-depth-implant-shape-stress-mandible-fea]] — supporting: crestal stress penalty of tapered design in FEA
 - [[implants/chang-2024-optimization-implant-design-bone-quality-fea]] — supporting: thread depth optimization by bone quality; D3/D4 crestal stress reduction
-- [[implants/isq/bhattacharya-2025-macrogeometry-implant-stability-bone-markers-split-mouth-rct]] — supporting: split-mouth RCT (n=18) — healing-chamber macrogeometry seats at lower insertion torque but equivalent ISQ + lower early TNF-α; clinical confirmation of torque≠ISQ dissociation
+- [[implants/isq/chanquini-2025-macrogeometry-implant-stability-bone-markers-split-mouth-rct]] — supporting: split-mouth RCT (n=18) — healing-chamber macrogeometry seats at lower insertion torque but equivalent ISQ + lower early TNF-α; clinical confirmation of torque≠ISQ dissociation
 - [[implants/isq/song-2026-tapered-straight-implants-immediate-loading-3year]] — immediate loading context excluded by Mourão (2025); tapered vs straight under immediate loading
-- [[implants/isq/monje-2025-implant-design-stability-early-healing-rct]] — sibling RCT on design and early-healing stability referenced in Mourão (2025) appraisal
+- [[implants/isq/charoenniwassakul-2025-implant-design-stability-early-healing-rct]] — sibling RCT on design and early-healing stability referenced in Mourão (2025) appraisal
 - [[immediate-implant/primary-stability/hernandez-2026-wide-thread-implant-macrogeometry-immediate]] — SR (25 studies, 2007–2025): wide-thread macrogeometry in IIP context; IT/ISQ improvement in D3-D4; survival 93.9–98.6%; no meta-analysis possible
