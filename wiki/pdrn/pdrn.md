@@ -37,7 +37,7 @@ tags: [navigation, category-index, pdrn]
 | [[choi-2026-efficacy-prolotherapy-temporomandibular-joint-disorders|Efficacy of prolotherapy in temporomandibular joint disorders with hypertonic dextrose and Polydeoxyribonucleotide (PDRN)]] |
 | [[choi-2026-role-pdrn-musculoskeletal-biotherapy-review|PDRN as Biotherapy for Musculoskeletal Disorders: Mechanistic Review]] |
 | [[gwak-2021-does-polydeoxyribonucleotide-effect-tendon|Does polydeoxyribonucleotide has an effect on patients with tendon or ligament pain? A PRISMA-compliant meta-analysis]] |
-| [[jeon-2026-pdrn-osteoblast-differentiation-osteoclastogenesis|PDRN Selectively Promotes Osteoblast Differentiation Without Affecting Osteoclastogenesis]] |
+| [[jeon-2026-pdrn-osteoblast-differentiation-osteoclastogenesis|Polydeoxyribonucleotide (PDRN) Selectively Promotes Osteoblast Differentiation Without Affecting Osteoclastogenesis.]] |
 | [[jeong-2026-polydeoxyribonucleotide-promotes-longitudinal-bone-growth|Polydeoxyribonucleotide Promotes Longitudinal Bone Growth Through the Hepatic JAK2-STAT5/IGF-1 Axis Involving A2A Receptor Signaling]] |
 | [[kim-2019-efficacy-safety-polydeoxyribonucleotide-knee|The efficacy and safety of polydeoxyribonucleotide for the treatment of knee osteoarthritis: Systematic review and meta-analysis of randomized controlled trials]] |
 | [[kim-2025-preclinical-investigation-collagen-matrix-polydeoxyribonucleotide|Preclinical Investigation on the Effect of Collagen Matrix With Polydeoxyribonucleotide at Buccally Positioned Implants]] |
