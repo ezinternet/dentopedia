@@ -81,7 +81,7 @@ BoNT-A 치료 브럭시즘 군이 미치료 브럭시즘 군 대비 피질골 �
 ## 6. Related Work
 
 - [[botulinum-toxin/angelo-2026-incobotulinumtoxina-standardized-protocol-myogenous-tmd]] — standardized BoNT-A TMD protocol (soft-tissue outcomes); this paper extends to hard-tissue effects
-- [[botulinum-toxin/yan-2025-masseter-elasticity-botulinum-toxin-ultrasound]] — muscle structural changes post-BoNT-A (soft tissue); bone counterpart
+- [[botulinum-toxin/yan-2026-masseter-elasticity-botulinum-toxin-ultrasound]] — muscle structural changes post-BoNT-A (soft tissue); bone counterpart
 
 ## 7. Glossary
 
