@@ -1,5 +1,5 @@
 ---
-title: "A Comparative In Vitro Study on Heat Generation with Static Guided and Conventional Implant Bed Preparation Using Stainless Steel Twist Drills and a Standardized Bovine Model"
+title: "A Comparative In Vitro Study on Heat Generation with Static Guided and Conventional Implant Bed Preparation Using Stainless Steel Twist Drills and a Standardized Bovine Model."
 authors: "Tur D, Tian Z, Giannis K, Unger E, Mittlboeck M, Rausch-Fan X, Strbac GD"
 year: 2025
 date: 2025-03-13
