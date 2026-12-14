@@ -1,5 +1,5 @@
 ---
-title: "Short Implant and Heavy Smokers as Predictors for Failure of Immediate Implants in Infected Sockets: A Retrospective Study"
+title: "Short Implant and Heavy Smokers as Predictors for Failure of Immediate Implants: a Retrospective Study."
 authors: da Silva AMP, da Silva APMP, Vieira MS, Canabarro A, Gonçalves LS, Ferreira DC
 year: 2023
 doi: 10.4317/jced.60238
