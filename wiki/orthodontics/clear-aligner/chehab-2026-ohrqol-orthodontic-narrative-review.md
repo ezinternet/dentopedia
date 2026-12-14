@@ -1,5 +1,5 @@
 ---
-title: "OHRQoL in orthodontic patients: comprehensive narrative review (Chehab 2026)"
+title: "Quality of Life in Orthodontic Patients Before and After Appliance Therapy: A Narrative Review."
 authors: "Chehab et al."
 year: 2026
 date: 2026-07-21
