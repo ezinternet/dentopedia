@@ -1,5 +1,5 @@
 ---
-title: "An evaluation of antagonist enamel wear opposing full-coverage zirconia crowns versus other ceramics and natural enamel – An umbrella review"
+title: "An evaluation of antagonist enamel wear opposing full-coverage zirconia crowns versus other ceramics full-coverage crowns and natural enamel - An umbrella review."
 authors: Naisargi Shah, Harshada Nerkar, Praveen Badwaik, Bhavna Ahuja, Rahul Malu, Nikhil Bhanushali
 year: 2024
 doi: 10.4103/jips.jips_32_24
