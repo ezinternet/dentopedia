@@ -38,8 +38,8 @@ tags: [navigation, category-index, abutment-screw]
 | [[aydin-2026-torque-accuracy-spring-style-dental-torque|Torque Accuracy of Spring-Style Dental Torque Wrenches After Repeated Mechanical Loading and Sterilization: An In Vitro Study]] |
 | [[batista-2026-tightening-protocol-reverse-torque-plastic-deformation|Effect of Tightening Protocol on Reverse Torque and Plastic Deformation of Dynamic and Conventional Titanium Abutment Screws]] |
 | [[bulaqi-2015-dynamic-nature-abutment-screw-retightening|Dynamic nature of abutment screw retightening: finite element study of the effect of retightening on the settling effect]] |
-| [[coelho-2024-preload-removal-torque-screw-coatings-laboratory|GapSeal vs PTFE Tape Screw Coatings: Effect on Preload and Removal Torque (In Vitro)]] |
-| [[coelho-2025-screw-coating-ptfe-gapseal-cyclic-load|PTFE Tape vs GapSeal Screw Coating Under Cyclic Loading: RTV Reversal Effect]] |
+| [[coelho-2024-preload-removal-torque-screw-coatings-laboratory|Preload and Removal Torque of Two Different Prosthetic Screw Coatings-A Laboratory Study.]] |
+| [[coelho-2025-screw-coating-ptfe-gapseal-cyclic-load|Screw Coating as a Solution to Solve Screw Loosening Complications: An In Vitro Study.]] |
 | [[fayaz-2014-effect-sterilization-number-use-accuracy|The effect of sterilization and number of use on the accuracy of friction-style mechanical torque limiting devices for dental implants]] |
 | [[gulgezen-aydin-2026-connection-fit-proximal-contact-screw-loosening|The effect of implant-abutment connection fit and proximal contact tightness on screw loosening]] |
 | [[hamed-2020-screw-vs-cement-implant-sr|Screw vs Cement-Retained Implant-Supported Reconstructions: A Systematic Review]] |
