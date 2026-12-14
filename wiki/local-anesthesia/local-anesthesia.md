@@ -43,9 +43,9 @@ tags: [navigation, category-index, local-anesthesia]
 | [[gandhi-2022-preheated-buffered-lignocaine-ianb-pulpitis-rct|Evaluation of Pulpal Anesthesia and Injection Pain Using IANB with Pre-heated, Buffered and Conventional 2% Lignocaine in Teeth with Symptomatic Irreversible Pulpitis — a Randomized Clinical Study]] |
 | [[garret-bernardin-2017-pain-experience-behavior-management-pediatric|Pain Experience and Behavior Management in Pediatric Dentistry: A Comparison between Traditional Local Anesthesia and the Wand Computerized Delivery System]] |
 | [[ghafoor-2023-neurological-complications-local-anesthesia-dentistry|Neurological Complications of Local Anesthesia in Dentistry: A Review]] |
-| [[grassi-2017-effectiveness-computer-assisted-anesthetic-implant|Effectiveness of computer-assisted anesthetic delivery system (sta) in dental implant surgery: a prospective study]] |
+| [[grassi-2017-effectiveness-computer-assisted-anesthetic-implant|Effectiveness of computer-assisted anesthetic delivery system (sta(™)) in dental implant surgery: a prospective study.]] |
 | [[haas-2011-alternative-mandibular-nerve-block-techniques|Alternative mandibular nerve block techniques: a review of the Gow-Gates and Akinosi-Vazirani closed-mouth mandibular nerve block techniques]] |
-| [[hamad-2025-buffered-lidocaine-infiltration-extraction-rct|Evaluating Pain, Onset, Duration, and Anesthetic Efficacy of Conventional and Buffered Lidocaine in Infiltration Anesthesia: A Comparative Clinical Study]] |
+| [[hamad-2025-buffered-lidocaine-infiltration-extraction-rct|Evaluating Pain, Onset of Action, Duration, and Anesthetic Efficacy of Conventional and Buffered Lidocaine in Infiltration Anesthesia: A Comparative Clinical Study.]] |
 | [[hwang-2023-proposal-clinical-guidelines-local-anesthesia-dentistry|Proposal for clinical guidelines (guidelines) for local anesthesia in dentistry]] |
 | [[kalra-2024-buffered-lidocaine-articaine-extraction-rct|Comparative Evaluation of the Efficacy and Onset of Local Anesthesia Using Buffered/Non-buffered 2% Lidocaine and 4% Articaine with 1:100,000 Adrenaline in Dental Extraction]] |
 | [[karkoutly-2024-topical-anesthetics-lidocaine-benzocaine-emla-ianb|Efficacy of topical anesthetics of lidocaine, benzocaine, and EMLA in reducing pain during inferior alveolar nerve block in schoolchildren: a randomized controlled trial]] |
