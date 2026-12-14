@@ -45,7 +45,7 @@ tags: [navigation, category-index, salivary-chemosensory]
 | [[nonaka-2023-saliva-diagnostics-salivaomics-exosomics-liquid-biopsy|Saliva diagnostics: Salivaomics, saliva exosomics, and saliva liquid biopsy]] |
 | [[poudel-2026-xerostomia-dental-treatment-outcomes-sr|Impact of Xerostomia on dental treatment outcomes: a systematic review]] |
 | [[prado-mel-2022-anticholinergic-activity-xerostomia-xerophthalmia-elderly|Association between anticholinergic activity and xerostomia and/ or xerophthalmia in the elderly: systematic review]] |
-| [[ramirez-martinez-acitores-2020-antihypertensive-xerostomia-salivary-flow-sr|Xerostomia and Salivary Flow in Patients Taking Antihypertensive Drugs]] |
+| [[ramirez-martinez-acitores-2020-antihypertensive-xerostomia-salivary-flow-sr|Xerostomia and Aalivary Flow in Patients Taking Antihypertensive Drugs.]] |
 | [[sardellitti-2023-xerostomia-pharmacological-traditional-medicine-overview|Xerostomia: From Pharmacological Treatments to Traditional Medicine—An Overview on the Possible Clinical Management and Prevention Using Systemic Approaches]] |
 | [[sijan-gobeljic-2020-sjogren-chemosensory-oral-disorders-cross-sectional|Chemosensory dysfunction, Oral disorders and Oral health-related quality of life in patients with primary Sjögren's syndrome: comparative cross-sectional study]] |
 | [[tsuchiya-2023-covid-19-oral-sequelae-gustatory-saliva|COVID-19 Oral Sequelae: Persistent Gustatory and Saliva Secretory Dysfunctions after Recovery from COVID-19]] |
