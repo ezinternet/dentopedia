@@ -42,7 +42,7 @@ tags: [navigation, category-index, transcrestal]
 | [[bhave-2023-unicortical-bicortical-anchorage-posterior-maxilla|Comparative evaluation of dental implants in posterior maxilla placed using unicortical and bicortical anchorage—A split-mouth prospective study]] |
 | [[canullo-2023-ossix-bone-transcrestal-sinus-augmentation|Sinus floor augmentation using crestal approach in conjunction with hydroxyapatite/cross-linked collagen sponge: A pilot study]] |
 | [[ceruso-2025-crestal-hydraulic-sinus-lift-cas-kit-retrospective|Crestal Hydraulic Sinus Lift with Simultaneous Implant Insertion: A Retrospective Case Series]] |
-| [[changrani-2024-haenaem-zero-bone-loss-indirect-sinus-lift|[RETRACTED] Evaluation of the Efficacy of the HaeNaem Zero Bone Loss Kit in Indirect Sinus Lift Using Osseodensification]] |
+| [[changrani-2024-haenaem-zero-bone-loss-indirect-sinus-lift|Evaluation of the Efficacy of the HaeNaem Zero Bone Loss Kit in Indirect Sinus Lift Using Osseodensification.]] |
 | [[cho-2024-crestal-sinus-augmentation-limited-bone|Crestal approach for maxillary sinus augmentation in individuals with limited alveolar bone height: An observational study]] |
 | [[cobo-vazquez-2025-crestal-sinus-lift-osteotome-vs-osseodensification|Clinical and Radiographic Evaluation for Two Crestal Sinus Lift Techniques: Osteotome versus Osseodensification — A Systematic Review and Meta-Analysis]] |
 | [[damsaz-2023-bppv-incidence-closed-sinus-lift-ridge-split|Assessment of Benign Paroxysmal Positional Vertigo (BPPV) Incidence Following Closed Sinus Lift and Ridge Splitting Surgeries: A Cohort Study]] |
