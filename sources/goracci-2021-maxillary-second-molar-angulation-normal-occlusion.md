@@ -1,7 +1,7 @@
 ---
-title: "Three-dimensional evaluation of maxillary second molar position in untreated patients with normal occlusion: Implications for preadjusted appliance prescriptions"
+title: "Three-dimensional evaluation of maxillary second molar position in untreated patients with normal occlusion : Implications for preadjusted appliance prescriptions."
 authors: "Goracci C, Ruellas AC, Nieri M, Crouch S, McNamara JA, Franchi L"
-year: 2021
+year: 2022
 doi: "10.1007/s00056-021-00290-6"
 pmid: "33783560"
 journal: "Journal of Orofacial Orthopedics"
