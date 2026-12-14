@@ -71,4 +71,4 @@ Prospective clinical study (abstract-level detail only — no patient count, abs
 - [[implants/isq/huang-2020-isq-clinical-significance-literature-review]] — review ranked implant length/diameter among ISQ factors with limited or inconsistent evidence; this large cohort independently weights that assessment (length null, diameter significant, region dominant).
 - [[implants/isq/gomez-polo-2016-length-diameter-bone-quality-stability]] — independent confirmation of the length-null effect, but a mild tension on diameter direction at later timepoints (Gomez-Polo: narrower higher secondary ISQ; Guler: wider higher final ISQ) — likely range-dependent.
 - [[implants/isq/vilchez-2025-sla-slactive-split-mouth-rct]] — split-mouth RCT with no SLA/SLActive ISQ difference at 8 weeks; consistent with Guler's SLActive advantage being transient.
-- [[implants/isq/monje-2025-implant-design-stability-early-healing-rct]] — 8-timepoint early-healing ISQ/IST RCT; complementary serial-measurement methodology.
+- [[implants/isq/charoenniwassakul-2025-implant-design-stability-early-healing-rct]] — 8-timepoint early-healing ISQ/IST RCT; complementary serial-measurement methodology.
