@@ -9,8 +9,8 @@ full_text: true
 pmid: "37892981"
 pmcid: "PMC10604820"
 source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10604820/
-text_path: /Users/oracleneo/llm-wiki/papers/khan-2023-trigeminal-neuralgia-therapeutic-approach-sr.txt
-text_filename: khan-2023-trigeminal-neuralgia-therapeutic-approach-sr.txt
+text_path: /Users/oracleneo/llm-wiki/papers/rana-2023-trigeminal-neuralgia-therapeutic-approach-sr.txt
+text_filename: rana-2023-trigeminal-neuralgia-therapeutic-approach-sr.txt
 ---
 
 ## Why Ingested
