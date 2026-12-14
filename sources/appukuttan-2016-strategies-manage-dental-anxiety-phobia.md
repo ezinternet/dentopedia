@@ -15,7 +15,7 @@ text_filename: appukuttan-2016-strategies-manage-dental-anxiety-phobia.txt
 
 ## Why Ingested
 
-치과불안 관리의 **성인 중심** 의사결정 프레임워크 — 식별(주관적 척도 + 객관적 생리지표) → 심리치료(행동/인지/CBT) → 약물(진정/전신마취)의 단계적 논리를 한 페이지에 정리한 기준 종설. 기존 [[behavioral-dentistry/dental-anxiety/pediatric-2026-dental-anxiety-contemporary-assessment-management]]가 소아 평가·관리에 치우친 것을 성인 결정 프레임워크로 보완하고, 단일 modality 종설인 [[behavioral-dentistry/dental-anxiety/cernega-2022-efficacy-hypnosis-dental-anxiety-phobia]](최면)를 상위 의사결정 맥락 안에 배치한다.
+치과불안 관리의 **성인 중심** 의사결정 프레임워크 — 식별(주관적 척도 + 객관적 생리지표) → 심리치료(행동/인지/CBT) → 약물(진정/전신마취)의 단계적 논리를 한 페이지에 정리한 기준 종설. 기존 [[behavioral-dentistry/dental-anxiety/pediatric-2026-dental-anxiety-contemporary-assessment-management]]가 소아 평가·관리에 치우친 것을 성인 결정 프레임워크로 보완하고, 단일 modality 종설인 [[behavioral-dentistry/dental-anxiety/wolf-2022-efficacy-hypnosis-dental-anxiety-phobia]](최면)를 상위 의사결정 맥락 안에 배치한다.
 
 ## Three-line Summary
 
@@ -94,7 +94,7 @@ Non-systematic narrative review — no search strategy, inclusion criteria, or q
 ## 6. Related Work
 
 - Pediatric assessment/management counterpart: [[behavioral-dentistry/dental-anxiety/pediatric-2026-dental-anxiety-contemporary-assessment-management]].
-- Single-modality deep-dive (hypnosis SR+MA, which also flags CBT as strongest): [[behavioral-dentistry/dental-anxiety/cernega-2022-efficacy-hypnosis-dental-anxiety-phobia]].
+- Single-modality deep-dive (hypnosis SR+MA, which also flags CBT as strongest): [[behavioral-dentistry/dental-anxiety/wolf-2022-efficacy-hypnosis-dental-anxiety-phobia]].
 - Distraction/VR adjuncts: virtual-reality behaviour-management literature (barros-padilha-2023, ghobadi-2024).
 
 ## 7. Glossary
