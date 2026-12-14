@@ -8,8 +8,8 @@ category: implants
 source_collection: pubmed-text
 full_text: false
 source_url: https://pubmed.ncbi.nlm.nih.gov/41275475/
-text_path: /Users/oracleneo/llm-wiki/papers/chrcanovic-2025-neck-design-peri-implant-tissues-12mo-rct.txt
-text_filename: chrcanovic-2025-neck-design-peri-implant-tissues-12mo-rct.txt
+text_path: /Users/oracleneo/llm-wiki/papers/porta-ferrer-2025-neck-design-peri-implant-tissues-12mo-rct.txt
+text_filename: porta-ferrer-2025-neck-design-peri-implant-tissues-12mo-rct.txt
 relations:
   - type: applies-to
     target: de-angelis-2021-immediate-implant-provisionalization-soft-tissue-retrospective
