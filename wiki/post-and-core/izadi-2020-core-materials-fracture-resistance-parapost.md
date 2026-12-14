@@ -1,5 +1,5 @@
 ---
-title: "Core material and post type on ETT fracture resistance: FRC vs ParaPost"
+title: "Effect of photo core, LuxaCore, and core max II core building materials on fracture resistance of endodontically-treated teeth restored with fiber-reinforced composite posts and ParaPosts."
 authors: Izadi A, Heidari B, Fotovat F, Shahbazi A, Allahbakhshi H, Roshanaei G, Farhangian Z, Kiani K
 year: 2020
 date: 2020-08-14
