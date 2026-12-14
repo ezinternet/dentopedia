@@ -15,7 +15,7 @@ text_filename: sitthikornvanich-2026-tranexamic-acid-gauze-hemostatic-oral-surge
 
 ## Why Ingested
 
-기존 트라넥삼산(Tranexamic Acid, TXA) 근거는 임상 형태에 몰려 있다 — [[drug/anticoagulants/bergo-2026-topical-tranexamic-acid-powder-dentistry]]의 정제 분쇄 분말, [[drug/anticoagulants/swissdentj-2026-gelatin-sponge-tranexamic-acid-anticoagulated]]의 젤라틴 스폰지 병용, [[drug/anticoagulants/inchingolo-2024-anticoagulation-therapy-dental-practice-sr]]의 TXA 양치액 1차 요법. 이 논문은 그 문헌들이 반복해서 지적하는 **용량 편차(dosage variability) 문제**를 제조 단계에서 규격화한 ready-to-use 동결건조 거즈로 접근한 벤치 연구로, 전달 형태(delivery format) 축을 위키에 추가한다. 단, 환자 대상 임상 팔은 없다.
+기존 트라넥삼산(Tranexamic Acid, TXA) 근거는 임상 형태에 몰려 있다 — [[drug/anticoagulants/bergo-2026-topical-tranexamic-acid-powder-dentistry]]의 정제 분쇄 분말, [[drug/anticoagulants/octavian-2026-gelatin-sponge-tranexamic-acid-anticoagulated]]의 젤라틴 스폰지 병용, [[drug/anticoagulants/inchingolo-2024-anticoagulation-therapy-dental-practice-sr]]의 TXA 양치액 1차 요법. 이 논문은 그 문헌들이 반복해서 지적하는 **용량 편차(dosage variability) 문제**를 제조 단계에서 규격화한 ready-to-use 동결건조 거즈로 접근한 벤치 연구로, 전달 형태(delivery format) 축을 위키에 추가한다. 단, 환자 대상 임상 팔은 없다.
 
 ## Three-line Summary
 
