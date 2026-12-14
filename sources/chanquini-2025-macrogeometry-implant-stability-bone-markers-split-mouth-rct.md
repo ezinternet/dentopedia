@@ -8,8 +8,8 @@ category: implants/isq
 source_collection: pubmed-text
 full_text: false
 source_url: https://pubmed.ncbi.nlm.nih.gov/41421946/
-text_path: /Users/oracleneo/llm-wiki/papers/bhattacharya-2025-macrogeometry-implant-stability-bone-markers-split-mouth-rct.txt
-text_filename: bhattacharya-2025-macrogeometry-implant-stability-bone-markers-split-mouth-rct.txt
+text_path: /Users/oracleneo/llm-wiki/papers/chanquini-2025-macrogeometry-implant-stability-bone-markers-split-mouth-rct.txt
+text_filename: chanquini-2025-macrogeometry-implant-stability-bone-markers-split-mouth-rct.txt
 ---
 
 ## Why Ingested
