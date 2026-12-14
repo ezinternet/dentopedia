@@ -1,5 +1,5 @@
 ---
-title: "Patient-Reported Outcome Measures (PROMs) and Clinician-Reported Outcomes (ClinROs) in Sinus Floor Elevation for Implant Rehabilitation in the Edentulous Maxilla: A Systematic Review and COSMIN Analysis"
+title: "Patient-Reported Outcome Measures (PROMs) and Clinician-Reported Outcomes (ClinROs) in Sinus Floor Elevation for Implant Rehab in the Edentulous Maxilla: A Systematic Review and COSMIN Analysis."
 authors: Hamoun Sabri, Muhammad H. A. Saleh, Jacob Martin Zimmer, Frank Schwarz, Hom-Lay Wang
 year: 2026
 date: 2026-02-01
