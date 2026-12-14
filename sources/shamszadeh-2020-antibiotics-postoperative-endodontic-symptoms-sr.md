@@ -1,7 +1,7 @@
 ---
-title: "Effects of antibiotic administration on post-operative endodontic symptoms in patients with pulpal necrosis: A systematic review and meta-analysis"
+title: "Effects of antibiotic administration on post-operative endodontic symptoms in patients with pulpal necrosis: A systematic review and meta-analysis."
 authors: "Shamszadeh Sayna, Asgary Saeed, Shirvani Armin, Eghbal Mohammad Jafar"
-year: 2020
+year: 2021
 doi: "10.1111/joor.13057"
 pmid: "32681652"
 category: drug/antibiotics
