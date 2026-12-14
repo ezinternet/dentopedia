@@ -71,5 +71,5 @@ All significant overall; low risk of bias; no publication bias. Effect sizes sma
 - [[periodontics/host-modulation/fernandez-2025-coenzyme-q10-nonsurgical-periodontal-sr]] — sibling antioxidant/host-modulation adjunct (CoQ10): route-stratified, oral 120 mg/day positive, gel null.
 - [[periodontics/host-modulation/rasoolzadeh-2022-coenzyme-q10-periodontitis-sr-ma]] — CoQ10 MA reaching a pro-gel conclusion.
 - [[periodontics/non-surgical-instrumentation/smiley-2015-nonsurgical-periodontitis-srp-guideline]] — mechanical-therapy backbone underneath any adjunct.
-- [[periodontics/host-modulation/kim-2026-probiotics-nspt-periodontal-db-rct]] — probiotics, the most-evidenced periodontal adjunct.
+- [[periodontics/host-modulation/lundtorp-olsen-2026-probiotics-nspt-periodontal-db-rct]] — probiotics, the most-evidenced periodontal adjunct.
 - [[overviews/periodontics-treatment-ladder]] — where host-modulation adjuncts sit in the overall ladder.
