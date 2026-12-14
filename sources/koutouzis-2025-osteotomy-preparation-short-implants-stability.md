@@ -1,5 +1,5 @@
 ---
-title: "The Effect of Osteotomy Preparation Techniques and Implant Diameter on Primary Stability and the Bone-Implant Interface of Short Implants (6 mm)"
+title: "The Effect of Osteotomy Preparation Techniques and Implant Diameter on Primary Stability and the Bone-Implant Interface of Short Implants (6 mm)."
 authors: Theofilos Koutouzis, Kanika Bembey, Stavros Sofos
 year: 2025
 doi: 10.11607/jomi.10909
