@@ -1,5 +1,5 @@
 ---
-title: "Efficacy of a low-concentration chlorhexidine mouth rinse in non-compliant periodontitis patients attending a supportive periodontal care programme: a randomized clinical trial"
+title: "Efficacy of a low-concentration chlorhexidine mouth rinse in non-compliant periodontitis patients attending a supportive periodontal care programme: a randomized clinical trial."
 authors: Escribano M, Herrera D, Morante S, Teughels W, Quirynen M, Sanz M
 year: 2010
 doi: 10.1111/j.1600-051X.2009.01521.x
