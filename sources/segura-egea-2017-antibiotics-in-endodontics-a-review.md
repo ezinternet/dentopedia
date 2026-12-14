@@ -108,7 +108,7 @@ Narrative review of antibiotic indications in endodontic patient management, spa
 
 ## 6. Related Work
 
-- **Shamszadeh et al. 2020** (systematic review, meta-analysis): prophylactic oral antibiotics do NOT reduce post-operative pain/swelling after endodontic treatment in adults with pulpal necrosis (8 RCTs, n=690) — reinforces the "antibiotics ineffective for symptom relief" finding
+- **Shamszadeh et al. 2021** (systematic review, meta-analysis): prophylactic oral antibiotics do NOT reduce post-operative pain/swelling after endodontic treatment in adults with pulpal necrosis (8 RCTs, n=690) — reinforces the "antibiotics ineffective for symptom relief" finding
 - **Agnihotry et al. 2016** (Cochrane review): no evidence to support antibiotics for pain relief in irreversible pulpitis
 - **Cope et al. 2014** (Cochrane review, adults with symptomatic apical periodontitis or acute apical abscess): very low-quality evidence; insufficient to determine effects of systemic antibiotics
 - **Matthews et al. 2003** (systematic review): infection must be systemic or patient febrile/immunocompromised to justify antibiotics
