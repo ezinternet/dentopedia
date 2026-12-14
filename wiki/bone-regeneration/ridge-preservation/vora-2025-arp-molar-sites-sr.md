@@ -1,9 +1,10 @@
 ---
 title: "Is Alveolar Ridge Preservation Necessary in Molar Sites? A Systematic Review."
-authors: "Vora et al."
-year: 2025
-date: 2025-10-08
+authors: Vora M, Chiou LL, Thacker S
+year: 2026
+date: 2026-11-24
 doi: 10.11607/jomi.11561
+pmid: "41061194"
 source: vora-2025-arp-molar-sites-sr.md
 category: [bone-regeneration/ridge-preservation]
 evidence_level: sr
