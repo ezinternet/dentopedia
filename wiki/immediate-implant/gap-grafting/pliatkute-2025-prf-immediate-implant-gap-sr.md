@@ -1,8 +1,8 @@
 ---
-title: "Platelet-rich fibrin for peri-implant gap filling in immediate implant placement: A systematic review"
+title: "The efficacy of platelet-rich fibrin in immediate dental implant placement: a systematic literature review."
 authors: "Pliatkute I, Pliavga V, Jakonyte A, Juodzbalys G"
-year: 2025
-date: 2025-01-01
+year: 2026
+date: 2026-04-01
 doi: 10.23736/S2724-6329.25.05171-X
 source: pliatkute-2025-prf-immediate-implant-gap-sr.md
 category: [immediate-implant/gap-grafting]
