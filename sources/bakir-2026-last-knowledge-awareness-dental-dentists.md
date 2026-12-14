@@ -1,6 +1,6 @@
 ---
 title: "Emergency Preparedness for Local Anesthetic Systemic Toxicity in Dental Practice: Dentists' Knowledge, Awareness, and Institutional Availability of Lipid Emulsion Therapy"
-authors: Bakır B, Kaya İ, [et al.]
+authors: Bakır EP, Salık M, Bakır Ş
 year: 2026
 doi: 10.3390/healthcare14142033
 category: local-anesthesia
