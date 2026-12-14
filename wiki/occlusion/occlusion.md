@@ -99,10 +99,10 @@ tags: [navigation, category-index, occlusion]
 | [[sippy-2021-condylar-incisal-guidance-canine-group-function-schemes|A study to evaluate the influence of condylar and incisal guidance in canine guided and group function occlusal schemes]] |
 | [[smith-1996-extracting-upper-second-molars-lower-molar-position|The Effects of Extracting Upper Second Permanent Molars on Lower Second Permanent Molar Position]] |
 | [[sridhar-2019-the-role-of-bacterial-biofilm|The role of bacterial biofilm and mechanical forces in modulating dental implant failures]] |
-| [[tank-2024-interocclusal-registration-materials-vertical-accuracy-centric-relation|A Clinical Study on Evaluation of Vertical Accuracy of Interocclusal Registration Materials in Centric Relation]] |
+| [[tank-2024-interocclusal-registration-materials-vertical-accuracy-centric-relation|A Clinical Study on Evaluation of Vertical Accuracy of Interocclusal Registration Materials in Centric Relation-An In Vivo Study.]] |
 | [[utz-2026-neuromuscular-position-tmj-condyle-dentate|Neuromuscular Position of the Temporomandibular Joint Condyle in Fully Dentate Volunteers: Characteristics and Potential Indications]] |
 | [[velasquez-2022-occlusal-analysis-natural-dentition-sr|Occlusal Analysis in Natural Dentition: Systematic Review]] |
-| [[wang-2022-unopposed-molar-overeruption-implant-cbct|Three-dimensional position changes of unopposed molars before implant rehabilitation]] |
+| [[wang-2022-unopposed-molar-overeruption-implant-cbct|Three-dimensional position changes of unopposed molars before implant rehabilitation: a short-term retrospective cohort analysis.]] |
 | [[wang-2024-changes-occlusal-contacts-cementation-zirconia|Changes in Occlusal Contacts upon the Cementation of Zirconia Crowns with Different Cement Spacers]] |
 | [[wang-2024-trueness-three-intraoral-scanners-maximal-intercuspal-position|Trueness evaluation of three intraoral scanners for the recording of maximal intercuspal position]] |
 | [[yesilyurt-2021-occlusion-concepts-hybrid-abutment-zirconia-fea|An evaluation of the stress effect of different occlusion concepts on hybrid abutment and implant supported monolithic zirconia fixed prosthesis: A finite element analysis]] |
