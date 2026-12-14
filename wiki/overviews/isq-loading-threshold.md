@@ -25,7 +25,7 @@ source_wiki:
 > - Type IV 보정 수단: 친수성/생체활성 표면이 안정성 딥 (stability dip) 제거 (Canullo 2024), 골밀도화 (Osseodensification, OD)가 Type IV에서 ISQ 상승 최대 (Fontes-Pereira 2023).
 > - 표면처리의 역할: "임계값 자체가 내려간다"가 아니라 "임계값 도달 속도가 빨라진다"가 정확. OD의 ISQ 우위는 일반식립에서 일시적 (3개월에 소멸)이나, 상악동거상 동시식립에서는 확실 (Starch-Jensen 2025 SR+MA).
 > - 안정성 딥: 1차 (기계적) 안정성과 2차 (생물학적) 안정성 사이 2–4주 하락 구간. 즉시부하 Brånemark에서 ISQ 70.4→66.4(30일)→68.8(90일) 딥-회복이 전향적으로 문서화됨 (Balshi 2005, n=344). 연조직·구치부·여성에서 딥 더 크고 회복 더 느림. 전통 SLA·D3/D4 골에서 명확하나 생체활성 나노표면·친수성 표면에서는 거의 없음. 식립시 단일값보다 2–4주 후속 공진주파수분석 (RFA)이 더 신뢰성 높음.
-> - 거시디자인(macro-design) 보강 (2025–2026 RCT 3편): 테이퍼·깊은 thread는 삽입토크(IT)는 올려도 ISQ를 올린다는 보장 없음 — BLX(테이퍼) IT 우세에도 6주 ISQ는 BL(원통형)이 더 높음(Monje 2025), thread depth↑는 종단 ISQ·MBL 동등에 정확도만 악화(Kwon 2026); 단 즉시부하 3년 추적은 테이퍼가 복합 실패 더 적음(Song 2026). 고-IT를 ISQ 대용으로 쓰지 말 것.
+> - 거시디자인(macro-design) 보강 (2025–2026 RCT 3편): 테이퍼·깊은 thread는 삽입토크(IT)는 올려도 ISQ를 올린다는 보장 없음 — BLX(테이퍼) IT 우세에도 6주 ISQ는 BL(원통형)이 더 높음(Charoenniwassakul 2025), thread depth↑는 종단 ISQ·MBL 동등에 정확도만 악화(Kwon 2026); 단 즉시부하 3년 추적은 테이퍼가 복합 실패 더 적음(Song 2026). 고-IT를 ISQ 대용으로 쓰지 말 것.
 > - 표면처리 신근거 (2022·2025): UV-PF 임상 SR+MA(Lang 2022)가 골유착 속도지수(OSI) MD=+2.13으로 "도달 속도 가속"을 정량 확증(절대 ISQ·MBL pooled은 비유의); SLA vs SLActive 직접 비교 RCT(Vílchez 2025)는 ISQ 궤적·12개월 MBL 동등 → 친수성 ISQ 효과는 D3/D4·가속부하 한정.
 > - 신선 발치와: ISQ가 인공적으로 낮음 (~57 vs 치유골 ~72, Bavetta 2019) → IT 값 (ITV) ≥35 Ncm을 1차 기준으로.
 > - ISQ 예측인자 (Huang 2017, 557 임플란트 다변량 회귀): T1 ISQ의 일반 예측인자는 **골이식 필요 여부**(계수 −4~−5), T2 ISQ의 일반 예측인자는 **임플란트 직경**(계수 +3.4~+4.2). 길이·성별·연령·골질·치유 단계는 T2에 유의하지 않음. 직경 ≥5mm가 2차 안정성을 확보하는 설계 근거.
@@ -113,7 +113,7 @@ Oh & Chang (2008, in-vivo, 한국 임상 가이드) 가 동일 구조를 다음�
 | **sr** | [[immediate-implant/loading-protocol/wittneben-2023-immediate-implant-loaded-single-crown-sr]] | **즉시부하 기준: ISQ ≥70 + IT ≥35 Ncm 권장** | 5yr CSR 97.1% |
 | **prospective(n=48)** | [[implants/isq/andreatta-2020-simplified-loading-protocol-neoss-1year]] | **IT >40 Ncm → 6–8주 부하 가능 (ISQ trajectory 무관)** | 96% 달성, 0 실패 |
 | **rct(n=100)** | [[implants/isq/konuklu-2026-five-osteotomy-protocols-isq-rct]] | 모든 군 baseline ISQ>80, IT>30 Ncm; 300rpm 중속 드릴링이 3개월 ISQ 최고 | T4 ISQ p<0.05 |
-| **rct(n=85, BLX vs BL)** | [[implants/isq/monje-2025-implant-design-stability-early-healing-rct]] | 테이퍼(BLX) IT 우세(42.4 vs 30.6 Ncm)지만 **6주 ISQ는 원통형(BL)이 더 높음**(75.2 vs 72.2, p=0.02) — IT↑이 ISQ↑를 보장하지 않음 | 6주 dense RFA |
+| **rct(n=85, BLX vs BL)** | [[implants/isq/charoenniwassakul-2025-implant-design-stability-early-healing-rct]] | 테이퍼(BLX) IT 우세(42.4 vs 30.6 Ncm)지만 **6주 ISQ는 원통형(BL)이 더 높음**(75.2 vs 72.2, p=0.02) — IT↑이 ISQ↑를 보장하지 않음 | 6주 dense RFA |
 | **rct(n=54, thread depth)** | [[implants/isq/kwon-2026-thread-depth-guided-immediate-implant-isq-rct]] | 깊은 thread depth → IT↑(≥40Ncm 비율↑)이나 **종단 ISQ·12개월 MBL 동등**, 오히려 각도편차↑(p=0.029, 하악 대구치 최악) | 즉시식립 가이드 |
 | **rct(n=28, 61임플란트, 3yr)** | [[implants/isq/song-2026-tapered-straight-implants-immediate-loading-3year]] | 테이퍼 self-tapping이 즉시부하 복합 실패 현저히 적음(4 vs 13), 환자단위 생존 95.8 vs 78.3%(NS); MBL <1mm 동등 | 구치부 즉시부하 |
 | **retrospective(n=41)** | [[implants/isq/bavetta-2019-insertion-torque-isq-immediate-loading-extraction-socket]] | **신선 발치와에서 ISQ 단독 부족; ITV ≥35 Ncm 우선** | 발치와 ISQ 57.6 vs 치유골 72.9 |
@@ -319,7 +319,7 @@ T0(식립) 63.8 → T2(3mo) 73.5 → T3(6mo) 74.65 [BBM 이식]
 ### 신규 추가 (2026-06-26)
 
 - [[implants/isq/vilchez-2025-sla-slactive-split-mouth-rct]] — reinforces: SLA vs SLActive 직접 비교 split-mouth RCT (n=68/136임플란트). ISQ 궤적·12개월 MBL(0.04 vs 0.07mm) 동등, 생존 100% — 친수성 표면화학 차이가 ISQ trajectory를 바꾸지 않음을 §2.4에서 확인 (rct, 2025).
-- [[implants/isq/monje-2025-implant-design-stability-early-healing-rct]] — refines: BLX(테이퍼) vs BL(원통) RCT (85임플란트, 6주 dense RFA). 테이퍼 IT 우세(42.4 vs 30.6 Ncm)지만 6주 ISQ는 원통형이 더 높음(75.2 vs 72.2, p=0.02) — IT≠ISQ 임상 재확인 (rct, 2025).
+- [[implants/isq/charoenniwassakul-2025-implant-design-stability-early-healing-rct]] — refines: BLX(테이퍼) vs BL(원통) RCT (85임플란트, 6주 dense RFA). 테이퍼 IT 우세(42.4 vs 30.6 Ncm)지만 6주 ISQ는 원통형이 더 높음(75.2 vs 72.2, p=0.02) — IT≠ISQ 임상 재확인 (rct, 2025).
 - [[implants/isq/kwon-2026-thread-depth-guided-immediate-implant-isq-rct]] — refines: thread depth RCT(54개). 깊은 thread → IT↑이나 종단 ISQ·12개월 MBL 동등, 각도편차 오히려↑(p=0.029) — 거시디자인으로 IT만 올려도 ISQ·정확도 이득은 없음 (rct, 2026).
 - [[implants/isq/song-2026-tapered-straight-implants-immediate-loading-3year]] — extends: 테이퍼 vs 직선 즉시부하 3년 RCT(61임플란트). 테이퍼 복합 실패 현저히 적음(4 vs 13), MBL <1mm 동등 — 즉시부하 시나리오에서 테이퍼 매크로디자인 유리 (rct, 2026).
 - [[implants/isq/al-juboori-2024-cortical-thickness-implant-stability-sr]] — reinforces: 피질골 두께 SR — 두꺼운 피질골이 1차·2차 안정성 모두 향상(IT·ISQ↑); di-Stefano 2021·Nkenke 2003 재확인 (§2.1) (sr, 2024).
