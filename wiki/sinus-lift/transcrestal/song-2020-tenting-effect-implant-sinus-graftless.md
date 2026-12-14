@@ -74,4 +74,4 @@ The three implant failures all occurred in sites where primary stability in resi
 
 - [[sinus-lift/transcrestal/duan-2017-graft-free-maxillary-sinus-floor-elevation-sr-ma]] — SR+MA providing pooled survival and bone-gain data for graft-free sinus floor elevation; Song 2020 independently reinforces the feasibility findings
 - [[sinus-lift/transcrestal/huang-2026-graftless-transcrestal-sinus-membrane-perforation-ma]] — SR+MA (14 studies, 1370 patients) on graftless transcrestal TSFE membrane perforation rates; Song 2020 extends the evidence by documenting bone morphology patterns
-- [[sinus-lift/transcrestal/fettouh-2025-graftless-lateral-transcrestal-sinus-rct]] — RCT comparing graftless lateral vs. transcrestal approaches; higher-level evidence building on the case-series data contributed by Song 2020
+- [[sinus-lift/transcrestal/fettouh-2026-graftless-lateral-transcrestal-sinus-rct]] — RCT comparing graftless lateral vs. transcrestal approaches; higher-level evidence building on the case-series data contributed by Song 2020
