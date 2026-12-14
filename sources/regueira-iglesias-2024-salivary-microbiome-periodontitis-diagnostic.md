@@ -1,5 +1,5 @@
 ---
-title: "The salivary microbiome as a diagnostic biomarker of periodontitis: a 16S multi-batch study before and after the removal of batch effects"
+title: "The salivary microbiome as a diagnostic biomarker of periodontitis: a 16S multi-batch study before and after the removal of batch effects."
 authors: "Regueira-Iglesias A, Suárez-Rodríguez B, Blanco-Pintos T, Relvas M, Alonso-Sampedro M, Balsa-Castro C, Tomás I"
 year: 2024
 doi: "10.3389/fcimb.2024.1405699"
