@@ -1,5 +1,5 @@
 ---
-title: "Efficacy of chitosan dressing as a local haemostatic agent in the management of dental extractions in patients on antiplatelet therapy. A prospective randomized study"
+title: "Efficacy of chitosan dressing as a local haemostatic agent in the management of dental extractions in patients on antiplatelet therapy. A prospective randomized study."
 authors: "Deepak Agrawal, Sabah Zaheer, Vilas Newaskar"
 year: 2025
 doi: "10.1016/j.jobcr.2025.10.012"
