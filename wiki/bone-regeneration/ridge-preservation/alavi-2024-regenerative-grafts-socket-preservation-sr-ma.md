@@ -1,5 +1,5 @@
 ---
-title: "Regenerative graft materials for socket preservation: SR+MA of RCTs (Alavi 2024)"
+title: "A systematic review and meta-analysis on the use of regenerative graft materials for socket preservation in randomized clinical trials."
 authors: Alavi SA, Imanian M, Alkaabi S, Al-Sabri G, Forouzanfar T, Helder M
 year: 2024
 date: 2024-07-18
