@@ -78,4 +78,4 @@ Viscuso et al. ran an anonymous Google Forms epidemiological survey of 634 Itali
 - [[oral-medicine/burning-mouth-syndrome/kouri-2024-small-fiber-neuropathy-burning-mouth-syndrome]] — sibling orofacial neuropathic-pain entity (small-fiber neuropathy in BMS).
 - [[overviews/bms-orofacial-pain-neuropathic-mechanism-overview]] — synthesis page; this survey adds the clinical recognition/awareness-gap dimension.
 
-<!-- Note: requested siblings alkhutari-2023-post-traumatic-trigeminal-neuropathy-endodontic-sr and khan-2023-trigeminal-neuralgia-therapeutic-approach-sr do not currently exist in the wiki; linked verified existing pages instead. -->
+<!-- Note: requested siblings alkhutari-2023-post-traumatic-trigeminal-neuropathy-endodontic-sr and rana-2023-trigeminal-neuralgia-therapeutic-approach-sr do not currently exist in the wiki; linked verified existing pages instead. -->
