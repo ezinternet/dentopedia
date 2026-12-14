@@ -1,5 +1,5 @@
 ---
-title: "Comparison of quantitative light-induced fluorescence and near-infrared intraoral scanner imaging for proximal caries across predefined ICCMS radiographic thresholds: a diagnostic accuracy study"
+title: "Comparison of quantitative light-induced fluorescence and near-infrared intraoral scanner imaging for proximal caries across predefined ICCMS radiographic thresholds: a diagnostic accuracy study."
 authors: "Bittar A, Alkan E, Kanar Ö, Korkut B, Tağtekin D"
 year: 2026
 doi: 10.1186/s12903-026-08559-1
