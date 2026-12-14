@@ -70,7 +70,7 @@ The answer is that none of the three sealers — including CeraSeal — was cyto
 
 ## Related Papers
 
-- [[endodontics/obturation/kumar-2022-cytotoxicity-bioc-ceraseal-mtafillapex-ahplus]] — CeraSeal cytotoxicity vs MTA Fillapex / AH Plus (related bioceramic-sealer cytotoxicity)
+- [[endodontics/obturation/kumar-2023-cytotoxicity-bioc-ceraseal-mtafillapex-ahplus]] — CeraSeal cytotoxicity vs MTA Fillapex / AH Plus (related bioceramic-sealer cytotoxicity)
 - [[endodontics/obturation/gaafar-2025-inflammatory-response-neosealer-ceraseal-fibroblasts]] — CeraSeal inflammatory response in fibroblasts (different cell model)
 - [[endodontics/obturation/maharti-2024-calcium-silicate-apatite-deposition-ph]] — calcium-silicate apatite deposition / pH bioactivity
 - [[endodontics/obturation/spinelli-2024-three-year-single-cone-ceraseal-cohort]] — clinical 3-year CeraSeal single-cone outcomes
