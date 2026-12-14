@@ -41,13 +41,13 @@ tags: [navigation, category-index, gap-grafting]
 | [[greenstein-2013-managing-buccal-gap-immediate-implant|Managing the Buccal Gap and Plate of Bone: Immediate Dental Implant Placement]] |
 | [[grenzi-2026-spal-peri-implant-bone-dehiscence-iip|Subperiosteal peri-implant augmented layer to correct bone dehiscence at immediate implant placement]] |
 | [[jung-2026-volumetric-buccal-bone-immediate-implant-soft-tissue-augmentation-rct-secondary|Volumetric buccal bone alterations at immediate implant sites with or without soft tissue augmentation: A 6-month assessment]] |
-| [[liu-2019-reactive-soft-tissue-primary-closure-posterior|Prospective Cohort: Immediate Implant in Posterior Compromised Sockets With Reactive Soft Tissue as Primary Wound Closure]] |
+| [[liu-2019-reactive-soft-tissue-primary-closure-posterior|A prospective cohort study of immediate implant placement into posterior compromised sockets with or without primary wound closure of reactive soft tissue.]] |
 | [[liu-2022-reactive-soft-tissue-primary-closure-2year|Use of Reactive Soft Tissue for Primary Wound Closure During Immediate Implant Placement: A Two-Year Retrospective Study]] |
 | [[liu-2023-collagen-immediate-implant-soft-hard-tissue-sr-ma|Influence of using collagen on the soft and hard tissue outcomes of immediate dental implant placement: A systematic review and meta-analysis]] |
 | [[mansouri-2025-flapless-immediate-implant-bone-grafting-sr-ma|Flapless Immediate Implant Placement With and Without Bone Grafting: A Systematic Review and Meta-Analysis]] |
 | [[meijer-2024-immediate-implant-bony-defect-10year-rct|Immediate single-tooth implant placement in bony defect sites: A 10-year randomized controlled trial]] |
 | [[paknejad-2017-flapless-immediate-implant-buccal-gap-rct|Effect of flapless immediate implantation and xenograft filling on buccal bone level: RCT]] |
-| [[pliatkute-2025-prf-immediate-implant-gap-sr|Platelet-rich fibrin for peri-implant gap filling in immediate implant placement: A systematic review]] |
+| [[pliatkute-2025-prf-immediate-implant-gap-sr|The efficacy of platelet-rich fibrin in immediate dental implant placement: a systematic literature review.]] |
 | [[sanz-2017-bone-graft-gap-immediate-implant-rct|Effect of placing a bone replacement graft in the gap at immediately placed implants: RCT]] |
 | [[seyssens-2022-immediate-implant-socket-grafting-sr-ma|Immediate implant placement with or without socket grafting: A systematic review and meta-analysis]] |
 | [[sotomayor-julio-2026-immediate-implant-placement-infected-sites|Immediate implant placement in infected sites using the \"Roll BMP\" technique: a 3-year case report with bioinformatic analysis]] |
