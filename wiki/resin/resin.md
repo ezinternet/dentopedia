@@ -40,7 +40,7 @@ tags: [navigation, category-index, resin]
 | [[ceinos-2026-light-curing-units-restorative-dentistry|Light-curing units in restorative dentistry: a clinically oriented narrative review of performance, selection, and emerging optical functions]] |
 | [[chaple-gil-2026-bulk-fill-incremental-class-ii-sr-nma|Clinical Performance of Bulk-Fill Versus Incremental Layering Techniques in Class II Restorations: A Systematic Review and Network Meta-Analysis]] |
 | [[deniz-2025-dual-cure-self-adhesive-cement-cytotoxicity|Effects of photopolymerization and autopolymerization of three different dual-polymerizing self-adhesive resin cements on cell viability]] |
-| [[fdi-2022-intraoral-light-curing-resin-based|Intraoral Light Curing of Resin Based Material: FDI Policy Statement 2022]] |
+| [[fdi-2022-intraoral-light-curing-resin-based|Intraoral Light Curing of Resin Based Material: Adopted by the FDI General Assembly: 27-29 September 2021, Sydney, Australia.]] |
 | [[feng-2024-polyurethane-dimethacrylate-low-shrinkage-composite|Study on the polymerization shrinkage and mechanical-physical properties of dental resin composite modified by polyurethane dimechacrylate and glass flake fillers]] |
 | [[ferracane-2024-historical-perspective-dental-composite-restorative|A Historical Perspective on Dental Composite Restorative Materials]] |
 | [[hashemian-2025-tip-distance-conversion-cytotoxicity|Correlation between gingival fibroblast cell viability and degree of conversion of resin composites at different light-curing tip distances]] |
