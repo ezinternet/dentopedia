@@ -1,7 +1,7 @@
 ---
-title: "A prospective cohort study of immediate implant placement into posterior compromised sockets with or without primary wound closure of reactive soft tissue"
+title: "A prospective cohort study of immediate implant placement into posterior compromised sockets with or without primary wound closure of reactive soft tissue."
 authors: "Liu Y, Chen Y, Chu C, Qu Y, Xiang L, Man Y"
-year: 2019
+year: 2020
 doi: "10.1111/cid.12845"
 pmid: "31755640"
 category: immediate-implant/gap-grafting
