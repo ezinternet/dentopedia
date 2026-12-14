@@ -1,5 +1,5 @@
 ---
-title: "Sealer type and cementation timing on resin-cemented ParaPost microleakage"
+title: "The effect of root canal sealers and timing of cementation on the microlekage of the parapost luted with resin cement."
 authors: Al Kahtani AM
 year: 2010
 date: 2010-01-01
