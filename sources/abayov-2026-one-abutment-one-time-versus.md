@@ -1,5 +1,5 @@
 ---
-title: "One-Abutment-One-Time vs Repeated Abutments Disconnections in Platform-Switched Conical Connection Dental Implants: A Systematic Review and Meta-Analysis"
+title: "One-Abutment-One-Time Versus Repeated Abutments Disconnections in Platform-Switched Conical Connection Dental."
 authors: Abayov P, Bangiev L, Mizrahi LB, Bangiyev N, Gervickas A, Juodžbalys G
 year: 2026
 doi: 10.5037/jomr.2026.17201
