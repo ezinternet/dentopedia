@@ -35,7 +35,7 @@ tags: [navigation, category-index, nccl]
 | [[dioguardi-2023-nccl-etiopathological-mechanisms-review|Introspection of the Etiopathological Mechanisms Underlying Noncarious Cervical Lesions: Analysis of the Different Theories and Their Impact on the Mineralized Structures of the Tooth]] |
 | [[dioguardi-2024-abfraction-theory-controversy-scoping-review|Abfraction Theory: Controversy Analysis, Scoping Review]] |
 | [[duangthip-2017-occlusal-stress-nccl-abfraction-sr|Occlusal stress is involved in the formation of non-carious cervical lesions. A systematic review of abfraction]] |
-| [[giller-2024-occlusal-wear-nccl-ship-cohort|Occlusal Wear and NCCL Progression: 16-Year SHIP-START Cohort]] |
+| [[giller-2024-occlusal-wear-nccl-ship-cohort|Effects of occlusal wear on 16-year progression of non-carious cervical lesions-Results of the study of health in Pomerania (SHIP-START).]] |
 | [[goodacre-2022-nccl-morphology-etiology-restoration-guidelines|Noncarious cervical lesions: Morphology and progression, prevalence, etiology, pathophysiology, and clinical guidelines for restoration]] |
 | [[grippo-2012-abfraction-abrasion-biocorrosion-nccl-20year|Abfraction, Abrasion, Biocorrosion, and the Enigma of Noncarious Cervical Lesions: A 20-Year Perspective]] |
 | [[nascimento-2016-abfraction-etiology-diagnosis-treatment|Abfraction lesions: etiology, diagnosis, and treatment options]] |
@@ -45,4 +45,4 @@ tags: [navigation, category-index, nccl]
 | [[silva-2013-occlusal-factors-nccl-systematic-review|The association between occlusal factors and noncarious cervical lesions: A systematic review]] |
 | [[stanusi-2023-nccl-stereomicroscopic-aspects|Stereomicroscopic Aspects of Non-Carious Cervical Lesions]] |
 | [[worawongvasu-2021-nccl-sem-characterization|Scanning electron microscope characterization of noncarious cervical lesions in human teeth]] |
-| [[zimmer-2025-nccl-dentin-hypersensitivity-anxiety|NCCL and Dentin Hypersensitivity: Anxiety as a Risk Factor (Zimmer 2025)]] |
+| [[zimmer-2025-nccl-dentin-hypersensitivity-anxiety|Association between non-carious cervical lesions, dentin hypersensitivity and anxiety in young adults: A cross-sectional study.]] |
