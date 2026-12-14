@@ -17,7 +17,7 @@ relations:
   - type: refines
     target: lopez-pacheco-2021-socket-seal-surgery-esthetic-zone-sr
   - type: extends
-    target: vora-2025-arp-molar-sites-sr
+    target: vora-2026-arp-molar-sites-sr
   - type: applies-to
     target: shehabeldin-2023-intrasocket-reactive-tissue-state-current
   - type: extends
@@ -86,7 +86,7 @@ Clinically, the interesting claim is that the membrane/sponge stack is buying le
 - [[bone-regeneration/ridge-preservation/lopez-pacheco-2021-socket-seal-surgery-esthetic-zone-sr]] — SR+MA+TSA of SSS techniques in the esthetic zone: no technique proven superior, evidence insufficient. This cohort adds a molar, severe-defect datapoint that narrows the range over which that "no superiority" statement can be read.
 - [[bone-regeneration/ridge-preservation/manlerd-2025-lprf-membrane-socket-sealing-healing]] — L-PRF membrane vs collagen sponge vs spontaneous healing over 21 days; benefit limited to early healing appearance and pain, not wound closure. Same fibrin family, different formulation (membrane vs injectable) and different endpoint (soft tissue vs bone).
 - [[bone-regeneration/ridge-preservation/wang-2024-simplified-gbr-biocollagen-prf-posterior-ridge]] — retrospective n=44, posterior Seibert Class I: simplified GBR (bio-collagen + PRF) vs classical Bio-Oss + Bio-Gide at 6-month CBCT, 1.50 vs 1.83 mm horizontal gain. Same "strip the GBR stack down" logic; that study kept a GBR framework, this one replaces the membrane entirely with tissue.
-- [[bone-regeneration/ridge-preservation/vora-2025-arp-molar-sites-sr]] — molar ARP vs spontaneous healing: halves secondary augmentation need (20.8% vs 47.7%). Establishes the rationale for ARP at molars; this paper operates one level down, comparing two ARP techniques.
+- [[bone-regeneration/ridge-preservation/vora-2026-arp-molar-sites-sr]] — molar ARP vs spontaneous healing: halves secondary augmentation need (20.8% vs 47.7%). Establishes the rationale for ARP at molars; this paper operates one level down, comparing two ARP techniques.
 - [[bone-regeneration/ridge-preservation/shehabeldin-2023-intrasocket-reactive-tissue-state-current]] — narrative review reframing intrasocket reactive tissue as a preserve-or-remove decision; it explicitly labels preservation-as-seal a hypothesis needing test data. This cohort applies that hypothesis with a GBR comparator and numbers.
 - [[bone-regeneration/ridge-preservation/jiang-2024-efficacy-reactive-soft-tissue-alveolar]] — prospective cohort (44 recruited, 40 completed) of RST vs collagen sponge, both over DBBM: horizontal and vertical dimensions comparable, only early soft-tissue healing favoured the sponge (HI 6 vs 7, p=0.003). Pairing the two papers brackets the comparator question — RST vs *sponge* is a tie on bone, RST vs *full GBR* is a vertical win here.
 - [[bone-regeneration/ridge-preservation/ridge-preservation]] — category hub.
