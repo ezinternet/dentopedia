@@ -1,5 +1,5 @@
 ---
-title: "Occlusal Splints vs Botulinum Toxin for Adult Sleep Bruxism: SR+MA"
+title: "Occlusal splints versus botulinum toxin for the management of clinical sequelae associated with adult sleep bruxism: A systematic review and meta-analysis."
 authors: "Aldosari LIN, Chauhan E, Kaur K, Saini RS, Binduhayyim RIH, Asiri KA, Alarcón-Sánchez MA, Flores-Fraile J, Heboyan A"
 year: 2026
 date: 2026-06-11
