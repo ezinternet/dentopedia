@@ -1,5 +1,5 @@
 ---
-title: "Clinical performance of a bulk-fill versus a nanofilled resin composite in non-carious cervical lesions with different extensions: a 6-years randomized, parallel, double-blind clinical trial"
+title: "Clinical performance of a bulk-fill versus a nanofilled resin composite in non-carious cervical lesions with different extensions: a 6-years randomized, parallel, double-blind clinical trial."
 authors: "de Oliveira Correia et al."
 year: 2026
 journal: "Clin Oral Investig"
