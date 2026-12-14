@@ -23,7 +23,7 @@ relations:
   - type: extends
     target: pathirathna-2005-t-type-calcium-gaba-neurosteroids
   - type: applies-to
-    target: khan-2023-trigeminal-neuralgia-therapeutic-approach-sr
+    target: rana-2023-trigeminal-neuralgia-therapeutic-approach-sr
 ---
 
 ## Three-line Summary
@@ -75,4 +75,4 @@ Qualitative synthesis (no primary data). Key points: TG neuron subtypes correlat
 - [[orofacial-pain/price-2009-chloride-regulation-pain-pathway]] — NKCC1/KCC2 chloride regulation operates within the same Sp5 inhibitory circuitry this review describes as central sensitization's disinhibition component
 - [[orofacial-pain/pathirathna-2005-t-type-calcium-gaba-neurosteroids]] — T-type Ca²⁺ channel/neurosteroid modulation is one of the VGCC mechanisms this review implicates in peripheral sensitization and Sp5 LTP
 - [[overviews/bms-orofacial-pain-neuropathic-mechanism-overview]] — this paper's system-wide anatomical/synaptic framework and its four-disease clinical synthesis are directly relevant source material for updating this overview
-- [[oral-medicine/trigeminal-neuralgia/khan-2023-trigeminal-neuralgia-therapeutic-approach-sr]] — this review's TN pathophysiology (vascular compression, demyelination, ephaptic transmission, Sp5 central sensitization) underlies the clinical management approaches surveyed there
+- [[oral-medicine/trigeminal-neuralgia/rana-2023-trigeminal-neuralgia-therapeutic-approach-sr]] — this review's TN pathophysiology (vascular compression, demyelination, ephaptic transmission, Sp5 central sensitization) underlies the clinical management approaches surveyed there
