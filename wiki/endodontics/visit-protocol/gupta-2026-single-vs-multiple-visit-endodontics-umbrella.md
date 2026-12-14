@@ -5,13 +5,13 @@ year: 2026
 date: 2026-03-01
 doi: 10.1016/j.jdent.2026.106637
 pmid: "41856391"
-source: vertucci-2026-single-vs-multiple-visit-endodontics-umbrella.md
+source: gupta-2026-single-vs-multiple-visit-endodontics-umbrella.md
 category: [endodontics/visit-protocol]
 evidence_level: sr
 source_collection: pubmed-text
 full_text: false
-text_path: /Users/oracleneo/llm-wiki/papers/vertucci-2026-single-vs-multiple-visit-endodontics-umbrella.txt
-text_filename: vertucci-2026-single-vs-multiple-visit-endodontics-umbrella.txt
+text_path: /Users/oracleneo/llm-wiki/papers/gupta-2026-single-vs-multiple-visit-endodontics-umbrella.txt
+text_filename: gupta-2026-single-vs-multiple-visit-endodontics-umbrella.txt
 tags: [single-visit-RCT, multiple-visit-RCT, post-operative-pain, flare-up, periapical-healing, umbrella-review]
 ---
 
