@@ -1,7 +1,7 @@
 ---
 title: "Improved access to the bone marrow space by multiple perforations of the alveolar bundle bone after tooth extraction-A case report."
 authors: Ulm C, Strbac GD, Stavropoulos A, Esfandeyari A, Dobsak T, Bertl K
-year: 2021
+year: 2022
 doi: 10.1002/cre2.474
 category: bone-regeneration/ridge-preservation
 source_collection: pubmed-text
@@ -17,7 +17,7 @@ Labial bundle bone 흡수 서베일런스 2026-10-21. The wiki explains *that* b
 
 The paper also introduces a practical intervention (bundle bone perforation) derived from the GBR decortication rationale, with explicit instructions on where to perforate and, crucially, where not to (buccal is off-limits because it is already ≤1 mm cortical with nothing behind it).
 
-→ [[bone-regeneration/ridge-preservation/ulm-2021-bundle-bone-perforation-socket-healing]]
+→ [[bone-regeneration/ridge-preservation/ulm-2022-bundle-bone-perforation-socket-healing]]
 
 ## Three-line Summary
 
@@ -92,8 +92,8 @@ The proposed mechanism for perforation benefit:
 ## 6. Relations to Existing Wiki
 
 - **Araújo 2005** ([[wiki/bone-regeneration/ridge-preservation/araujo-2005-dimensional-ridge-alterations-tooth-extraction]]) described the two resorption phases but attributed differential buccal/lingual loss to bundle bone content, not to structural asymmetry — this paper adds the anatomical mechanism.
-- **Todorovic 2023** ([[wiki/immediate-implant/anatomic-assessment/todorovic-2023-buccal-palatal-alveolar-bone]]) confirmed via micro-CT that buccal bone is almost always <0.5 mm and bundle bone only; Ulm 2021 explains the *why* structurally.
-- **Trombelli 2008** and **Cardaropoli 2003** establish the healing timeline; Ulm 2021 argues perforation accelerates that timeline via RAP.
+- **Todorovic 2023** ([[wiki/immediate-implant/anatomic-assessment/todorovic-2023-buccal-palatal-alveolar-bone]]) confirmed via micro-CT that buccal bone is almost always <0.5 mm and bundle bone only; Ulm 2022 explains the *why* structurally.
+- **Trombelli 2008** and **Cardaropoli 2003** establish the healing timeline; Ulm 2022 argues perforation accelerates that timeline via RAP.
 
 ## 7. Glossary
 
