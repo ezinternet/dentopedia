@@ -15,7 +15,7 @@ text_filename: hatipoglu-2025-irrigation-activation-postoperative-pain-network-m
 
 ## Why Ingested
 
-Direct head-to-head ranking of seven irrigation activation/agitation techniques for the patient-centred outcome of postoperative pain — extends [[endodontics/irrigation/lazaro-2026-laser-activated-irrigation-endodontics-umbrella]] (which found LAI/diode lasers beneficial for postop pain at the umbrella-SR level) with a connected Bayesian network meta-regression that places LAI at the top of the SUCRA ranking and quantifies the LAI-vs-MDI advantage against a 1.0-VAS MCID. Also complements [[endodontics/irrigation/paixao-2022-sonic-ultrasonic-activation-sr-ma]] by situating sonic/ultrasonic activation within the full activation spectrum rather than in isolation.
+Direct head-to-head ranking of seven irrigation activation/agitation techniques for the patient-centred outcome of postoperative pain — extends [[endodontics/irrigation/duarte-2026-laser-activated-irrigation-endodontics-umbrella]] (which found LAI/diode lasers beneficial for postop pain at the umbrella-SR level) with a connected Bayesian network meta-regression that places LAI at the top of the SUCRA ranking and quantifies the LAI-vs-MDI advantage against a 1.0-VAS MCID. Also complements [[endodontics/irrigation/paixao-2022-sonic-ultrasonic-activation-sr-ma]] by situating sonic/ultrasonic activation within the full activation spectrum rather than in isolation.
 
 ## Three-line Summary
 
@@ -77,7 +77,7 @@ CINeMA 신뢰도는 대부분 낮음~매우낮음.
 
 ## 6. Related Work
 
-- [[endodontics/irrigation/lazaro-2026-laser-activated-irrigation-endodontics-umbrella]] — umbrella SR also identifies LAI/diode benefit for postop pain; this NMR ranks LAI #1 across the activation spectrum.
+- [[endodontics/irrigation/duarte-2026-laser-activated-irrigation-endodontics-umbrella]] — umbrella SR also identifies LAI/diode benefit for postop pain; this NMR ranks LAI #1 across the activation spectrum.
 - [[endodontics/irrigation/paixao-2022-sonic-ultrasonic-activation-sr-ma]] — sonic/ultrasonic activation evaluated in isolation; situated here within the 7-technique network.
 - [[endodontics/irrigation/cheung-2021-irrigant-activation-methods-clinical-review]] — clinical review of irrigant activation methods.
 
