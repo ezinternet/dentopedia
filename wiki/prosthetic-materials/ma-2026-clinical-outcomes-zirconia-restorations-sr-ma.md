@@ -1,5 +1,5 @@
 ---
-title: "Clinical outcomes of zirconia dental restorations: SR+MA"
+title: "Clinical outcomes of zirconia dental restorations: A systematic review and meta-analysis."
 authors: Ma Y, Xuan Y, Cheng W, Zhang S, Fu B
 year: 2026
 doi: 10.1016/j.jdent.2026.106974
