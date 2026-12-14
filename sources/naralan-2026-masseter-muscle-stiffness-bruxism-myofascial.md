@@ -14,7 +14,7 @@ full_text: false
 
 ## Why Ingested
 
-Palpation-based diagnosis of myogenous TMD, as described in [[wiki/tmj/chan-2022-myogenous-tmd-diagnosis-treatment-review]], is subjective; this SR/MA adds the first pooled estimate of an objective imaging marker (masseter stiffness by elastography). It also gives a pre-treatment reference frame for [[wiki/botulinum-toxin/yan-2025-masseter-elasticity-botulinum-toxin-ultrasound]], which tracks elasticity after BoNT-A.
+Palpation-based diagnosis of myogenous TMD, as described in [[wiki/tmj/chan-2022-myogenous-tmd-diagnosis-treatment-review]], is subjective; this SR/MA adds the first pooled estimate of an objective imaging marker (masseter stiffness by elastography). It also gives a pre-treatment reference frame for [[wiki/botulinum-toxin/yan-2026-masseter-elasticity-botulinum-toxin-ultrasound]], which tracks elasticity after BoNT-A.
 
 abstract-only — full text not retrieved (source: PubMed, [DOI](https://doi.org/10.1007/s11282-026-00914-w))
 
@@ -71,7 +71,7 @@ GRADE certainty was very low with substantial heterogeneity, so elastography sho
 ## 6. Related Work
 
 - [[wiki/tmj/chan-2022-myogenous-tmd-diagnosis-treatment-review]]
-- [[wiki/botulinum-toxin/yan-2025-masseter-elasticity-botulinum-toxin-ultrasound]]
+- [[wiki/botulinum-toxin/yan-2026-masseter-elasticity-botulinum-toxin-ultrasound]]
 
 ## 7. Glossary
 
