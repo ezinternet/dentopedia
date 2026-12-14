@@ -3,7 +3,7 @@ title: "One-piece endodontic crowns in posterior teeth: An overview of systemati
 authors: "Morimoto S, Arakaki Y, Raggio DP, Özcan M"
 year: 2025
 doi: 10.1016/j.prosdent.2024.09.001
-source: morimoto-2024-endocrown-overview-systematic-reviews.md
+source: morimoto-2025-endocrown-overview-systematic-reviews.md
 category: inlay
 evidence_level: sr
 date: 2025-12-01
