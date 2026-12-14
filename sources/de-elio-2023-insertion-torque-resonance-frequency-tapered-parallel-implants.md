@@ -11,7 +11,7 @@ source_collection: external
 
 ## Why Ingested
 
-[[implants/isq/monje-2025-implant-design-stability-early-healing-rct]]는 테이퍼(BLX) vs 원통형(BL) 임플란트의 IT-ISQ 관계를 다루지만 RFA 기기 1종(Osstell)만 사용한다. 본 논문(de Elío 2023)은 같은 주제(테이퍼 vs 평행 임플란트 IT/ISQ 비교)를 다루면서 **RFA 기기 2종(Osstell·Penguin)을 동시 측정**해 기기 간 유의한 차이(P<.001)를 보고한 점, 그리고 [[implants/mourao-2025-tapered-vs-cylindrical-implants-early-healing-rct]]가 지적한 "osteotomy 준비(드릴 직경) 비표준화가 마크로지오메트리 효과를 교란한다"는 논점을 최종 드릴 직경 차이(3.25mm parallel vs 3.4mm tapered)로 직접 재확인하는 근거로 활용.
+[[implants/isq/charoenniwassakul-2025-implant-design-stability-early-healing-rct]]는 테이퍼(BLX) vs 원통형(BL) 임플란트의 IT-ISQ 관계를 다루지만 RFA 기기 1종(Osstell)만 사용한다. 본 논문(de Elío 2023)은 같은 주제(테이퍼 vs 평행 임플란트 IT/ISQ 비교)를 다루면서 **RFA 기기 2종(Osstell·Penguin)을 동시 측정**해 기기 간 유의한 차이(P<.001)를 보고한 점, 그리고 [[implants/mourao-2025-tapered-vs-cylindrical-implants-early-healing-rct]]가 지적한 "osteotomy 준비(드릴 직경) 비표준화가 마크로지오메트리 효과를 교란한다"는 논점을 최종 드릴 직경 차이(3.25mm parallel vs 3.4mm tapered)로 직접 재확인하는 근거로 활용.
 
 **Abstract-only ingest.** The retrieved PDF is a saved abstract/landing page from the publisher (joi.kglmeridian.com), not the full-text article — the page is paywalled ("You do not currently have access to this content"). Only the structured abstract (2 pages) was available; body sections below are built from the abstract text only.
 
@@ -62,7 +62,7 @@ split-mouth 예비 RCT, 임플란트 60개(테이퍼형 30 / 평행형 30), 환�
 - Authors explicitly flag future need to disentangle drill-bit-size effects from implant-design effects, and to investigate tapered-implant stability limits in thick, low-density bone
 
 ## 6. Related Work
-- [[implants/isq/monje-2025-implant-design-stability-early-healing-rct]]: Direct comparator — tapered (BLX) vs cylindrical/parallel (BL) IT/ISQ RCT with dense time-series, single RFA device (Osstell); de Elío adds a second RFA device and an ARW-stratified analysis
+- [[implants/isq/charoenniwassakul-2025-implant-design-stability-early-healing-rct]]: Direct comparator — tapered (BLX) vs cylindrical/parallel (BL) IT/ISQ RCT with dense time-series, single RFA device (Osstell); de Elío adds a second RFA device and an ARW-stratified analysis
 - [[implants/mourao-2025-tapered-vs-cylindrical-implants-early-healing-rct]]: EBD critical appraisal of the Monje/Charoenniwassakul RCT, flags osteotomy-protocol confounding — echoed here by the differing final drill diameters between arms
 
 ## 7. Glossary
