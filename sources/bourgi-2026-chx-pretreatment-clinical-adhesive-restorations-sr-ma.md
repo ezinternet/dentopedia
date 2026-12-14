@@ -1,5 +1,5 @@
 ---
-title: "Effect of chlorhexidine pretreatment on clinical performance of adhesive restorations: a systematic review and meta-analysis"
+title: "Effect of chlorhexidine pretreatment on clinical performance of adhesive restorations: a systematic review and meta-analysis."
 authors: Bourgi R, et al.
 year: 2026
 doi: 10.3389/fdmed.2026.1746184
