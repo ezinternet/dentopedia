@@ -1,12 +1,12 @@
 ---
-title: "DBBM-C Ridge Preservation: Influence of Healing Time RCT"
+title: "Influence of healing time on the outcomes of alveolar ridge preservation using a collagenated bovine bone xenograft: A randomized clinical trial."
 authors: "Couso-Queiruga E, Weber HA, Garaicoa-Pazmino C, Barwacz C, Kalleme M, Galindo-Moreno P, Avila-Ortiz G"
-year: 2022
+year: 2023
 doi: 10.1111/jcpe.13744
 source: couso-queiruga-2022-alveolar-ridge-preservation-dbbm-healing-time.md
 category: bone-regeneration
 evidence_level: rct
-date: 2022-11-18
+date: 2023-02-01
 tags: [DBBM, xenograft, ridge-preservation, ARP, healing-time, RCT, buccal-bone, implant]
 pmid: "36345818"
 source_collection: pubmed-text
