@@ -1,5 +1,5 @@
 ---
-title: "Occlusal Splints versus Botulinum Toxin for the Management of Clinical Sequelae Associated with Adult Sleep Bruxism: A Systematic Review and Meta-Analysis"
+title: "Occlusal splints versus botulinum toxin for the management of clinical sequelae associated with adult sleep bruxism: A systematic review and meta-analysis."
 authors: "Lujain Ibrahim N Aldosari, Eva Chauhan, Kanwalpreet Kaur, Ravinder S Saini, Rayan Ibrahim H Binduhayyim, Khalid Ahmed Asiri, Mario Alberto Alarcón-Sánchez, Javier Flores-Fraile, Artak Heboyan"
 year: 2026
 doi: 10.1080/08869634.2026.2683509
