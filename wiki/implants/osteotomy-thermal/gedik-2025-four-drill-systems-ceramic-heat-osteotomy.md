@@ -1,5 +1,5 @@
 ---
-title: "Four Drill Systems Heat Comparison: Ceramic Drills Generate Significantly More Heat and Take Longer"
+title: "Comparative evaluation of intraosseous temperature and drilling time using four different drill designs in implant site preparation."
 authors: "Gedik B, Keskin Yalcin B, Etik E, Cankaya AB, Erdem MA"
 year: 2025
 date: 2025-09-26
