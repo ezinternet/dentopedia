@@ -56,7 +56,7 @@ tags: [navigation, category-index, transcrestal]
 | [[farina-2023-effectiveness-morbidity-costs-transcrestal-lateral-rbh|Effectiveness, Morbidity, and Costs of Transcrestal and Lateral Sinus Floor Elevation at Sites with Different Residual Bone Heights: A Re-Analysis of Data from a Parallel-Arm Randomized Trial.]] |
 | [[farina-2023-minimal-invasiveness-transcrestal-sinus-elevation|Minimal invasiveness in the transcrestal elevation of the maxillary sinus floor: A systematic review]] |
 | [[felix-2022-subantral-sinus-augmentation-hydraulic-lift-system|Subantral sinus augmentation using hydraulic lift system and alloplastic phosphosilicate putty followed by simultaneous implant placement for the rehabilitation of an atrophic posterior maxilla: A case report]] |
-| [[fettouh-2025-graftless-lateral-transcrestal-sinus-rct|Graftless Sinus Floor Elevation Using the Lateral or Transcrestal Approach. A Randomized Clinical Trial With One Year Follow-Up.]] |
+| [[fettouh-2026-graftless-lateral-transcrestal-sinus-rct|Graftless Sinus Floor Elevation Using the Lateral or Transcrestal Approach. A Randomized Clinical Trial With One Year Follow-Up.]] |
 | [[gaspar-2025-osseodensification-crestal-maxillary-sinus-elevation-narrative-review|Osseodensification technique in crestal maxillary sinus elevation — A narrative review]] |
 | [[guo-2020-non-grafted-platelet-concentrations-grafted-transcrestal-sinus|Therapeutic outcomes of non-grafted and platelet concentrations-grafted transcrestal maxillary sinus elevation (TSFE): SR+MA]] |
 | [[han-2016-primary-stability-bicortical-posterior-maxilla|Primary implant stability in a bone model simulating clinical situations for the posterior maxilla: an in vitro study]] |
