@@ -78,6 +78,10 @@ EN_CLAIM = re.compile(
 KO_CLAIM = re.compile(r"(\d{1,3})\s*편\s*(?:기반\s*)?종합")
 PARENS = re.compile(r"\([^()]*\)")
 SOURCE_PAPERS = re.compile(r"^source_papers:\s*\n((?:\s*-\s+.*\n)+)", re.M)
+# 일부 overview(2026-12 기준 56편)는 같은 구성 목록을 `source_wiki:`에 둔다.
+# source_papers가 없을 때의 대체 기준 — 안 읽으면 'Related Papers' 링크까지 센
+# 링크 수와만 비교돼 오탐이 난다 (2026-12-14: korean-* overview 2편, 13/29 정확).
+SOURCE_WIKI = re.compile(r"^source_wiki:\s*\n((?:\s*-\s+.*\n)+)", re.M)
 WIKILINK = re.compile(r"\[\[([^\]|#]+)")
 
 
@@ -110,7 +114,7 @@ def extract(text: str, sources: set):
     m2 = KO_CLAIM.search(strip_parens(ko_sec)) if ko_sec else None
     ko = int(m2.group(1)) if m2 else None
 
-    sp = SOURCE_PAPERS.search(text)
+    sp = SOURCE_PAPERS.search(text) or SOURCE_WIKI.search(text)
     spn = len(re.findall(r"^\s*-\s+", sp.group(1), re.M)) if sp else None
     links = {l.strip().split("/")[-1] for l in WIKILINK.findall(text)}
     return en, ko, spn, len(links & sources)
@@ -177,7 +181,7 @@ def main() -> int:
             lines.append(f"  {stem:<58} EN {en:>3} vs KO {ko:>3}")
     if infos:
         lines.append("")
-        lines.append("=== INFO — 주장은 한쪽과 맞으나 두 기준이 서로 어긋남 (source_papers 노후 의심) ===")
+        lines.append("=== INFO — 주장은 한쪽과 맞으나 두 기준이 서로 어긋남 (source_papers·source_wiki 목록 노후 의심) ===")
         for stem, c, sp, lk in infos:
             lines.append(f"  {stem:<58} 주장 {c:>3} | sp {str(sp):>4} | 링크 {lk:>3}")
 
