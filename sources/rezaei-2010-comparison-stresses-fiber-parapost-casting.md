@@ -1,5 +1,5 @@
 ---
-title: "Comparison of Stresses Induced by Fiber Post, Parapost and Casting Post in Root Canals by Photoelasticity Method"
+title: "Comparison of stresses induced by fiber post, parapost and casting post in root canals by photoelasticity method."
 authors: "Rezaei A, Soltani F, Vafaei F, Khoshhal M, Ayatollahi MR, Soltani N, Nejati M"
 year: 2010
 doi: ""
