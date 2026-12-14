@@ -9,8 +9,8 @@ category: endodontics/irrigation
 source_collection: pubmed-text
 full_text: true
 source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13000699/
-text_path: /Users/oracleneo/llm-wiki/papers/lazaro-2026-laser-activated-irrigation-endodontics-umbrella.txt
-text_filename: lazaro-2026-laser-activated-irrigation-endodontics-umbrella.txt
+text_path: /Users/oracleneo/llm-wiki/papers/duarte-2026-laser-activated-irrigation-endodontics-umbrella.txt
+text_filename: duarte-2026-laser-activated-irrigation-endodontics-umbrella.txt
 ---
 
 ## Why Ingested
