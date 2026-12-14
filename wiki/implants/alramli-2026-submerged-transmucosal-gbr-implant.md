@@ -5,7 +5,7 @@ year: 2026
 date: 2026-03-01
 doi: "10.1111/clr.70083"
 pmid: "41454450"
-source: alramli-2025-submerged-transmucosal-gbr-implant.md
+source: alramli-2026-submerged-transmucosal-gbr-implant.md
 category: implants
 evidence_level: rct
 source_collection: pubmed-abstract
@@ -20,7 +20,7 @@ RCT (n=28, CBCT): 동시 유도골재생술 (Guided Bone Regeneration, GBR) 후 
 
 ## Three-line Summary
 
-Alramli et al. (2025) conducted an RCT enrolling 28 patients receiving single implants with simultaneous GBR due to ≥2 mm coronal bony exposure, randomised to submerged healing (cover screw + flap closure) versus transmucosal healing (healing abutment exposed through mucosa), with CBCT measurements at immediate post-surgery (T0) and 4 months (T1). This was the first CBCT RCT to directly compare these healing approaches when GBR is performed simultaneously at implant placement.
+Alramli et al. (2026) conducted an RCT enrolling 28 patients receiving single implants with simultaneous GBR due to ≥2 mm coronal bony exposure, randomised to submerged healing (cover screw + flap closure) versus transmucosal healing (healing abutment exposed through mucosa), with CBCT measurements at immediate post-surgery (T0) and 4 months (T1). This was the first CBCT RCT to directly compare these healing approaches when GBR is performed simultaneously at implant placement.
 
 The primary outcome (vertical bone gain, VGAIN) and all secondary outcomes (defect resolution, radiographic vertical defect height, radiographic bone thickness) showed no statistically significant differences between groups (all p>0.05). Within each group, buccal bone thickness significantly decreased from T0 to T1 regardless of healing modality (p<0.05), suggesting that some bone remodelling occurs independent of the healing approach.
 
