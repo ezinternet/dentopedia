@@ -62,7 +62,7 @@ tags: [navigation, category-index, resin-bonding]
 | [[dimitriadi-2019-silane-reactivity-lithium-disilicate-bond-strength|Silane Reactivity and Resin Bond Strength to Lithium Disilicate Ceramic Surfaces]] |
 | [[doshi-2023-universal-adhesive-nccl-strategy-sr-ma|Effect of adhesive strategy of universal adhesives in noncarious cervical lesions – an updated systematic review and meta-analysis]] |
 | [[el-alaoui-2026-dentin-biomodification-resin-composite-umbrella|Effect of Dentin Biomodification on the Survival of Resin Composite Restorations: An Umbrella Review]] |
-| [[el-azzouni-2026-laser-hydrogen-peroxide-fiber-post-dual-cure|Nd:YVO4 Laser versus Hydrogen Peroxide for Glass Fiber Post Conditioning: Comparative Analysis of Bond Strength and Surface Roughness with Self-Adhesive and Conventional Dual-Cure Resin Cements]] |
+| [[el-azzouni-2026-laser-hydrogen-peroxide-fiber-post-dual-cure|Nd: YVO(4) Laser versus Hydrogen Peroxide for Glass Fiber Post Conditioning: Comparative Analysis of Bond Strength and Surface Roughness with Self-Adhesive and Conventional Dual-Cure Resin Cements.]] |
 | [[elhaddad-2026-cervical-margin-relocation-periodontal-restorative|Periodontal and restorative outcomes of cervical margin relocation: a systematic review and meta-analysis]] |
 | [[emami-arjomand-2024-chx-ipa-fiber-post-bond|In Vitro Effects of Chlorhexidine and Isopropyl Alcohol Conditioning Agents on Immediate and Late Bond Strength of Fiber Posts Dentin]] |
 | [[etiennot-2025-mdp-saliva-contaminated-dentin|Effective 10-MDP Bonding to Saliva-Contaminated Dentin]] |
@@ -111,7 +111,7 @@ tags: [navigation, category-index, resin-bonding]
 | [[neves-2026-ab-type-proanthocyanidin-primers-nano-dma|Long-term nano-dynamic mechanical analysis and micro-permeability of adhesive interface components using four AB-type proanthocyanidin neutral primers]] |
 | [[oliveira-2025-best-adhesive-primary-enamel-nma|Which is the best adhesive system for primary tooth enamel? A systematic review and network meta-analysis of bond strength data]] |
 | [[omoto-2025-nccl-adhesion-strategies-4year-rct|Clinical performance of different adhesion strategies in non-carious cervical lesion restorations: A four-year randomized clinical trial]] |
-| [[omoto-2025-nccl-adhesion-strategies-5year-rct|Randomized Clinical Trial of Four Adhesion Strategies in Non-Carious Cervical Lesions: Five-Year Follow-Up]] |
+| [[omoto-2025-nccl-adhesion-strategies-5year-rct|Randomized Clinical Trial of Four Adhesion Strategies in Non-Carious Cervical Lesion Restorations: Five-Year Follow-Up.]] |
 | [[oza-2022-universal-adhesive-nccl-rct-2year|Clinical Performance of a 'No Wait' Universal Adhesive in Noncarious Cervical Lesions: A Two-year Randomized Controlled Clinical Trial]] |
 | [[parra-2026-pushout-bond-strength-fiberglass-posts|Push-Out Bond Strength of Prefabricated Fiberglass Posts in Endodontically Treated Teeth After Two Intracanal Cleaning Protocols]] |
 | [[patangia-2025-effect-oxygen-inhibited-layer-dental|Effect of Oxygen-Inhibited Layer of Dental Adhesives on Bond Strength: A Systematic Review]] |
