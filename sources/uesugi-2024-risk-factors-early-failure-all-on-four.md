@@ -1,5 +1,5 @@
 ---
-title: "A Study of the Associated Risk Factors for Early Failure and the Effect of Photofunctionalisation in Full-Arch Immediate Loading Treatment Based on the All-on-Four Concept"
+title: "A Study of the Associated Risk Factors for Early Failure and the Effect of Photofunctionalisation in Full-Arch Immediate Loading Treatment Based on the All-on-Four Concept."
 authors: "Takashi Uesugi, Yoshiaki Shimoo, Motohiro Munakata, Yu Kataoka, Daisuke Sato, Kikue Yamaguchi, Minoru Sanda, Michiya Fujimaki, Kazuhisa Nakayama, Tae Watanabe, Paulo Malo"
 year: 2024
 doi: "10.3390/bioengineering11030223"
