@@ -1,5 +1,5 @@
 ---
-title: "48-month comparative evaluation of a novel glass ionomer cement and a resin composite in restoring non-carious cervical lesions of patients with systemic diseases: A randomized clinical trial"
+title: "48-month comperative evaluation of a novel glass ionomer cement and a resin composite in restoring non-carious cervical lesions of patients with systemic diseases: A randomized clinical trial."
 authors: Meral E, Oz FD, Ergin E, Gurgan S
 year: 2025
 journal: J Dent
