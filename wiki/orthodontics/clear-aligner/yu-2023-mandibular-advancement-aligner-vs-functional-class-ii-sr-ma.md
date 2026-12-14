@@ -1,5 +1,5 @@
 ---
-title: "Mandibular advancement with clear aligners and functional appliances in the treatment of skeletal Class II malocclusion: a systematic review and meta-analysis"
+title: "Mandibular advancement with clear aligners and functional appliances in the treatment of skeletal ClassⅡmalocclusion: a systematic review and meta-analysis."
 authors: Yu L, Li Z, Kang F, Wang S, Xie Z, Zhu X
 year: 2023
 date: 2023-06-01
