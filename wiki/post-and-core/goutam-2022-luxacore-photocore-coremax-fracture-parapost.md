@@ -1,5 +1,5 @@
 ---
-title: "FRC vs ParaPost fracture resistance across three core materials (replication)"
+title: "Assessment of LuxaCore, Photo Core, and Core Max II on Fracture Resistance of Endodontically Treated Teeth Restored with ParaPosts and Fiber-Reinforced Composite Posts."
 authors: Goutam M, Manas A, Chhaparwal A, Alsuwaydani ZA, Batra R, Viragi P
 year: 2022
 date: 2022-07-13
