@@ -38,4 +38,4 @@ tags: [navigation, category-index, visit-protocol]
 | [[mergoni-2022-single-versus-multiple-visits-cochrane-sr|Single versus multiple visits for endodontic treatment of permanent teeth]] |
 | [[ohshima-2026-factors-associated-endodontic-flare-ups-sr|Factors Associated With Endodontic Flare-Ups: A Systematic Review and Meta-Analysis]] |
 | [[schwendicke-2017-single-visit-multiple-visit-rct-sr-ma|Single-visit or multiple-visit root canal treatment: systematic review, meta-analysis and trial sequential analysis]] |
-| [[vertucci-2026-single-vs-multiple-visit-endodontics-umbrella|Single-Visit versus Multiple-Visit Root Canal Treatment: An Umbrella Systematic Review]] |
+| [[vertucci-2026-single-vs-multiple-visit-endodontics-umbrella|Single-visit versus multiple-visit root canal therapy: Post-endodontic pain outcomes from an umbrella review.]] |
