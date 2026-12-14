@@ -32,7 +32,7 @@ ARP at molar sites is clinically justified — it limits post-extraction bone re
 
 - **Journal**: The International Journal of Oral & Maxillofacial Implants (IJOMI) 41(6):705–717
 - **DOI**: [10.11607/jomi.11561](https://doi.org/10.11607/jomi.11561)
-- **Published**: 2026-11-24 (PubMed publication date; stem keeps the earlier "2025" label)
+- **Published**: 2026-11-24 (PubMed publication date)
 - **PMID**: 41061194
 - **Source**: PubMed abstract (PMC full text not available)
 
