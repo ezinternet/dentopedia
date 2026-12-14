@@ -1,5 +1,5 @@
 ---
-title: "Distinct mural cells and fibroblasts drive fibrochondrogenesis in retrodiscal tissue following temporomandibular joint disc displacement"
+title: "Distinct mural cells and fibroblasts drive fibrochondrogenesis in retrodiscal tissue following temporomandibular joint disc displacement."
 authors: "Yuan W, Chen Y, Yan R, Liu W, Wang C, Wang Y, Dai Q, Li W, Zhu M, Chen X, Shi J"
 year: 2026
 doi: 10.1172/jci.insight.196343
