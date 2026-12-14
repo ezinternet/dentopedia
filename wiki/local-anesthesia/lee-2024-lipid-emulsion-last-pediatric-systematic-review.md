@@ -1,5 +1,5 @@
 ---
-title: "Intravenous lipid emulsion for treatment of local anesthetic systemic toxicity in pediatric patients: A systematic review"
+title: "Lipid emulsion treatment for local anesthetic systemic toxicity in pediatric patients: A systematic review."
 authors: Lee DH, Kim YJ, Na HS, Kim JH, Cho MH, Kim SH
 year: 2024
 date: 2026-10-23
