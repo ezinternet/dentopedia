@@ -1,5 +1,5 @@
 ---
-title: "Retrodiscal Tissue Tensile Biomechanics (Coombs 2017)"
+title: "Structure-Function Relationships of Temporomandibular Retrodiscal Tissue."
 authors: "Coombs MC, Petersen JM, Wright GJ, Lu SH, Damon BJ, Yao H"
 year: 2017
 date: 2017-03-06
