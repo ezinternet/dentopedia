@@ -78,7 +78,7 @@ Graftless sinus lift relying on the implant tenting effect is feasible, but succ
 
 - [[sinus-lift/transcrestal/duan-2017-graft-free-maxillary-sinus-floor-elevation-sr-ma]] — SR+MA establishing graft-free TSFE survival/bone-gain pooled estimates
 - [[sinus-lift/transcrestal/huang-2026-graftless-transcrestal-sinus-membrane-perforation-ma]] — SR+MA on Schneiderian membrane perforation rates in graftless transcrestal approaches
-- [[sinus-lift/transcrestal/fettouh-2025-graftless-lateral-transcrestal-sinus-rct]] — RCT comparing graftless lateral vs transcrestal approaches
+- [[sinus-lift/transcrestal/fettouh-2026-graftless-lateral-transcrestal-sinus-rct]] — RCT comparing graftless lateral vs transcrestal approaches
 
 ## 7. Glossary
 
