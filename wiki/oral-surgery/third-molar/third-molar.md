@@ -58,7 +58,7 @@ tags: [navigation, category-index, third-molar]
 | [[rico-barroso-2026-coronectomy-alternative-technique-complete-extraction|Coronectomy as an alternative technique to complete extraction of mandibular third molars with risk of nerve injury]] |
 | [[rodriguez-sanchez-2017-chlorhexidine-alveolar-osteitis-third|Does Chlorhexidine Prevent Alveolar Osteitis After Third Molar Extractions? Systematic Review and Meta-Analysis]] |
 | [[rosa-2024-laser-therapy-dry-socket-sr|Investigation of alveolar osteitis and the effectiveness of laser treatment: a unified Meta-analysis and review of the literature]] |
-| [[schmidt-2021-pericoronitis-management-antibiotic-prescribing-recommendations|A Review of Evidence-Based Recommendations for Pericoronitis Management and a Systematic Review of Antibiotic Prescribing for Pericoronitis among Dentists]] |
+| [[schmidt-2021-pericoronitis-management-antibiotic-prescribing-recommendations|A Review of Evidence-Based Recommendations for Pericoronitis Management and a Systematic Review of Antibiotic Prescribing for Pericoronitis among Dentists: Inappropriate Pericoronitis Treatment Is a Critical Factor of Antibiotic Overuse in Dentistry.]] |
 | [[sun-2026-third-molar-health-management-expert-consensus|Expert consensus on the management of third molar health]] |
 | [[toledano-serrabona-2021-xenograft-periodontal-defects-mandibular-third|A systematic review and meta-analysis on the effectiveness of xenograft to prevent periodontal defects after mandibular third molar extraction]] |
 | [[torof-2023-the-role-of-antibiotic-use|The Role of Antibiotic Use in Third Molar Tooth Extractions: A Systematic Review and Meta-Analysis]] |
