@@ -1,5 +1,5 @@
 ---
-title: "Comparison between removable devices in palatal expansion: a randomised clinical trial"
+title: "Comparison between removable devices in palatal expansion: a randomised open label clinical trial."
 authors: Ortu E, Severino M, Di Nicolantonio S, Carrafiello A, Cova S, Gatto R
 year: 2025
 date: 2025-04-01
