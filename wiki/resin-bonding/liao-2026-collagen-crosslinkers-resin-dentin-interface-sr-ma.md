@@ -1,5 +1,5 @@
 ---
-title: "Collagen cross-linkers on resin-dentin interface: SR + MA"
+title: "Effect of collagen cross-linkers on the bonding performance of resin-dentin interfaces: A systematic review and meta-analysis of in vitro studies."
 authors: Liao H, Chen H, Huang T, Zhu S
 year: 2026
 doi: 10.1016/j.prosdent.2026.07.032
