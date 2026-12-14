@@ -1,5 +1,5 @@
 ---
-title: "Effect of Zirconia Height on the Fracture Resistance of Cantilever Full-Arch Implant-Supported Prostheses: An In-Vitro Study"
+title: "Optimizing Strength in Full-Arch Restorations: Height Matters for Cantilevered Zirconia on Titanium Frameworks-An In Vitro Study."
 authors: Cuello de Garcia O, Payer M, Heschl A, Maier C, Kqiku L
 year: 2026
 date: 2026-01-01
