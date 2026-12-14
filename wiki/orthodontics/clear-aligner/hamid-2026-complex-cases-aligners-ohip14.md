@@ -1,5 +1,5 @@
 ---
-title: "Clear aligners in complex malocclusions: PAR outcomes and OHIP-14 comparative study (Hamid 2026)"
+title: "Management of complex orthodontic cases using aligners: A comparative study."
 authors: "Hamid Syed et al."
 year: 2026
 date: 2026-07-21
