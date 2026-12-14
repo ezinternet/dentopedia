@@ -15,7 +15,7 @@ text_filename: kyyak-2023-platelet-rich-fibrin-ensures-hemostasis.txt
 
 ## Why Ingested
 
-기존 [[drug/anticoagulants/izzetti-2024-doac-bleeding-management-tooth-extraction-prospective]] (전향 코호트)의 "DOAC 비중단 + 국소지혈" 결론을 Xa 인자 억제제 전용 무작위 분할구강 설계로 보강하고, 국소 지혈제 비교 근거([[drug/anticoagulants/swissdentj-2026-gelatin-sponge-tranexamic-acid-anticoagulated]])에 자가 혈소판풍부피브린 (Platelet-Rich Fibrin, PRF) 대 젤라틴 스펀지 (Gelatine Sponge, GS)라는 직접 비교 RCT를 더한다. Source: PubMed ([DOI](https://doi.org/10.1007/s00784-023-05317-3)).
+기존 [[drug/anticoagulants/izzetti-2024-doac-bleeding-management-tooth-extraction-prospective]] (전향 코호트)의 "DOAC 비중단 + 국소지혈" 결론을 Xa 인자 억제제 전용 무작위 분할구강 설계로 보강하고, 국소 지혈제 비교 근거([[drug/anticoagulants/octavian-2026-gelatin-sponge-tranexamic-acid-anticoagulated]])에 자가 혈소판풍부피브린 (Platelet-Rich Fibrin, PRF) 대 젤라틴 스펀지 (Gelatine Sponge, GS)라는 직접 비교 RCT를 더한다. Source: PubMed ([DOI](https://doi.org/10.1007/s00784-023-05317-3)).
 
 ## Three-line Summary
 
@@ -72,7 +72,7 @@ PRF와 GS 모두 봉합과 함께 사용할 수 있는 지혈 삽입재이며 �
 ## 6. Related Work
 
 - [[drug/anticoagulants/izzetti-2024-doac-bleeding-management-tooth-extraction-prospective]]
-- [[drug/anticoagulants/swissdentj-2026-gelatin-sponge-tranexamic-acid-anticoagulated]]
+- [[drug/anticoagulants/octavian-2026-gelatin-sponge-tranexamic-acid-anticoagulated]]
 - [[drug/anticoagulants/al-suliman-2025-surgicel-gelfoam-post-extraction-bleeding-anticoagulant]]
 - [[drug/anticoagulants/xiang-2026-continuous-interrupted-doac-minimal-bleeding-sr-ma]]
 
