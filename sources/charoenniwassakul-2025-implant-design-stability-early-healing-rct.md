@@ -8,8 +8,8 @@ category: implants/isq
 source_collection: pubmed-text
 full_text: false
 source_url: https://pubmed.ncbi.nlm.nih.gov/41163412/
-text_path: /Users/oracleneo/llm-wiki/papers/monje-2025-implant-design-stability-early-healing-rct.txt
-text_filename: monje-2025-implant-design-stability-early-healing-rct.txt
+text_path: /Users/oracleneo/llm-wiki/papers/charoenniwassakul-2025-implant-design-stability-early-healing-rct.txt
+text_filename: charoenniwassakul-2025-implant-design-stability-early-healing-rct.txt
 ---
 
 ## Why Ingested
