@@ -1,6 +1,6 @@
 ---
 title: "Clinical Evaluation of Three Direct Pulp Capping Materials in Caries-Induced Pulpitis of Mature Permanent Teeth: A Randomized Controlled Trial."
-authors: Hu et al. (Shanghai Ninth People's Hospital, Shanghai Jiao Tong University School of Medicine)
+authors: Li Y, Zeng K, Chen B, Kang Q, Huang L, Huang H, Li T, Pan Y, Ran S, Xia W
 year: 2026
 doi: 10.1002/cre2.70367
 pmid: "42188992"
@@ -9,8 +9,8 @@ category: endodontics/vpt
 source_collection: pubmed-text
 full_text: true
 source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13239863/
-text_path: /Users/oracleneo/llm-wiki/papers/hu-2026-direct-pulp-capping-materials-rct-12mo.txt
-text_filename: hu-2026-direct-pulp-capping-materials-rct-12mo.txt
+text_path: /Users/oracleneo/llm-wiki/papers/li-2026-direct-pulp-capping-materials-rct-12mo.txt
+text_filename: li-2026-direct-pulp-capping-materials-rct-12mo.txt
 ---
 
 ## Why Ingested
@@ -36,7 +36,7 @@ proximal lesion location was the dominant risk factor for failure (OR=18.18).
 ## 1. Document Information
 
 - **Title:** Clinical Evaluation of Three Direct Pulp Capping Materials in Caries‐Induced Pulpitis of Mature Permanent Teeth: A Randomized Controlled Trial
-- **Authors:** Hu et al. (corresponding institution: Department of Endodontics, Shanghai Ninth People's Hospital, Shanghai Jiao Tong University School of Medicine, China)
+- **Authors:** Li Y, Zeng K, Chen B, Kang Q, Huang L, Huang H, Li T, Pan Y, Ran S, Xia W (study site: Department of Endodontics, Shanghai Ninth People's Hospital, Shanghai Jiao Tong University School of Medicine, China)
 - **Year:** 2026
 - **Journal:** Clinical and Experimental Dental Research (Clin Exp Dent Res)
 - **DOI:** [10.1002/cre2.70367](https://doi.org/10.1002/cre2.70367) — Based on PubMed (PMID: 42188992, PMCID: PMC13239863)
