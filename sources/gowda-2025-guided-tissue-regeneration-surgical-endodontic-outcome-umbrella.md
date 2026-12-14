@@ -15,7 +15,7 @@ text_filename: gowda-2025-guided-tissue-regeneration-surgical-endodontic-outcome
 
 ## Why Ingested
 
-기존 [[wiki/endodontics/he-2026-hemostatic-agents-periapical-surgery-sr-ma]]가 periapical surgery의 지혈제 보조 요소를 다뤘다면, 본 umbrella review + network meta-analysis(NMA)는 같은 수술의 골재생 보조 요소(GTR barrier membrane/graft)를 14개 SR·48개 원 연구 수준까지 파고들어 16개 개입을 직접 서열화했다는 점에서 periapical surgery adjunct 지식을 보강한다. 일반 GBR 기전을 다룬 [[wiki/bone-regeneration/elgali-2017-guided-bone-regeneration-materials-mechanisms]]의 barrier-membrane 원리가 근관 수술 맥락에서 어떻게 실제 순위로 이어지는지 확인하는 근거로 활용.
+기존 [[wiki/endodontics/genchi-2026-hemostatic-agents-periapical-surgery-sr-ma]]가 periapical surgery의 지혈제 보조 요소를 다뤘다면, 본 umbrella review + network meta-analysis(NMA)는 같은 수술의 골재생 보조 요소(GTR barrier membrane/graft)를 14개 SR·48개 원 연구 수준까지 파고들어 16개 개입을 직접 서열화했다는 점에서 periapical surgery adjunct 지식을 보강한다. 일반 GBR 기전을 다룬 [[wiki/bone-regeneration/elgali-2017-guided-bone-regeneration-materials-mechanisms]]의 barrier-membrane 원리가 근관 수술 맥락에서 어떻게 실제 순위로 이어지는지 확인하는 근거로 활용.
 
 ## Three-line Summary
 
@@ -85,7 +85,7 @@ Despite the clear ranking hierarchy, credibility grading of the 27 underlying ef
 
 - Positioned as extending/refining earlier reviews: Zubizarreta-Macho et al. ranked "membrane + graft" highest overall but did not isolate e-PTFE + HA as uniquely superior — this NMA "refines rather than contradicts" that prior finding.
 - Concordant with Muthanna et al. (collagen membrane + bovine HA superior on 2D/3D healing) and Sabeti et al. 2025 (CGF + graft best at ~12 months, albeit short follow-up/small samples).
-- Complements [[wiki/endodontics/he-2026-hemostatic-agents-periapical-surgery-sr-ma]] (same procedural context — periapical/apical surgery — but focused on hemostatic agents rather than regenerative adjuncts) and generalizes principles from [[wiki/bone-regeneration/elgali-2017-guided-bone-regeneration-materials-mechanisms]] (GBR barrier-membrane biology) into the endodontic-surgery-specific comparative hierarchy.
+- Complements [[wiki/endodontics/genchi-2026-hemostatic-agents-periapical-surgery-sr-ma]] (same procedural context — periapical/apical surgery — but focused on hemostatic agents rather than regenerative adjuncts) and generalizes principles from [[wiki/bone-regeneration/elgali-2017-guided-bone-regeneration-materials-mechanisms]] (GBR barrier-membrane biology) into the endodontic-surgery-specific comparative hierarchy.
 
 ## 7. Glossary
 
