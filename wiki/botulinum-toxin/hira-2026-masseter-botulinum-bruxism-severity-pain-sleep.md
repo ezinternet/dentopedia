@@ -1,5 +1,5 @@
 ---
-title: "Effectiveness of Masseter Botulinum Toxin Injection on Bruxism Severity, Pain, and Sleep Quality: A Prospective Study"
+title: "Effectiveness of Masseter Botulinum Toxin Injection on Bruxism Severity, Pain, and Sleep Quality: A Prospective Clinical Study."
 authors: "Hira I"
 year: 2026
 date: 2026-05-18
