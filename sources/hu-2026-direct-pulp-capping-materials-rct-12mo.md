@@ -1,5 +1,5 @@
 ---
-title: "Direct Pulp Capping with iRoot BP Plus vs MTA vs Calcium Hydroxide: A 12-Month RCT"
+title: "Clinical Evaluation of Three Direct Pulp Capping Materials in Caries-Induced Pulpitis of Mature Permanent Teeth: A Randomized Controlled Trial."
 authors: Hu et al. (Shanghai Ninth People's Hospital, Shanghai Jiao Tong University School of Medicine)
 year: 2026
 doi: 10.1002/cre2.70367
