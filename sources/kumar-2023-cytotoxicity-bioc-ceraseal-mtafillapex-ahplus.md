@@ -9,8 +9,8 @@ full_text: true
 pmid: "36908731"
 pmcid: "PMC10003288"
 source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10003288/
-text_path: /Users/oracleneo/llm-wiki/papers/kumar-2022-cytotoxicity-bioc-ceraseal-mtafillapex-ahplus.txt
-text_filename: kumar-2022-cytotoxicity-bioc-ceraseal-mtafillapex-ahplus.txt
+text_path: /Users/oracleneo/llm-wiki/papers/kumar-2023-cytotoxicity-bioc-ceraseal-mtafillapex-ahplus.txt
+text_filename: kumar-2023-cytotoxicity-bioc-ceraseal-mtafillapex-ahplus.txt
 ---
 
 ## Why Ingested
