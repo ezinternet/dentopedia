@@ -1,5 +1,5 @@
 ---
-title: "The Effect of Submucosal Injection of Corticosteroids on Pain Perception and Quality of Life after Root Canal Treatment of Teeth with Irreversible Pulpitis: A Randomized Clinical Trial"
+title: "The Effect of Submucosal Injection of Corticosteroids on Pain Perception and Quality of Life after Root Canal Treatment of Teeth with Irreversible Pulpitis: A Randomized Clinical Trial."
 authors: "Yavari Hamid Reza, Jafari Farnaz, Jamloo Helen, Hallaj-Nezhadi Somayeh, Jafari Sanaz"
 year: 2019
 doi: "10.1016/j.joen.2019.01.005"
