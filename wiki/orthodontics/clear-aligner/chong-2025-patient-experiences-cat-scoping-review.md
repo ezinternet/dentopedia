@@ -1,5 +1,5 @@
 ---
-title: "Patient experiences during clear aligner treatment: scoping review (Chong 2025)"
+title: "Patient experiences with clear aligners: a scoping review."
 authors: "Chong et al."
 year: 2025
 date: 2026-07-21
