@@ -33,7 +33,7 @@ tags: [navigation, category-index, mbl]
 | Paper |
 |---|
 | [[aal-2025-marginal-bone-loss-single|Marginal bone loss in single implant-retained mandibular overdentures using two different healing protocols and two different types of attachments: A 2-year follow-up of a randomized controlled trial]] |
-| [[abayov-2026-one-abutment-one-time-versus|One-Abutment-One-Time vs Repeated Abutments Disconnections in Platform-Switched Conical Connection Dental Implants: SR+MA]] |
+| [[abayov-2026-one-abutment-one-time-versus|One-Abutment-One-Time Versus Repeated Abutments Disconnections in Platform-Switched Conical Connection Dental.]] |
 | [[al-amri-2016-crestal-bone-loss-submerged|Crestal bone loss around submerged and nonsubmerged dental implants: A systematic review]] |
 | [[al-zahrani-2018-stability-bone-loss-submerged-nonsubmerged-diabetic|Stability and bone loss around submerged and non-submerged implants in diabetic and non-diabetic patients: a 7-year follow-up]] |
 | [[alkimavicius-2026-immediate-implant-depth-4mm-vs-6mm-rct|The influence of implant placement depth on peri-implant tissues in immediate implant placement: A randomized controlled clinical trial with 1-year follow-up]] |
