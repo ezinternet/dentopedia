@@ -1,5 +1,5 @@
 ---
-title: "Systematic review evaluating the influence of the prosthetic material and prosthetic design on the clinical outcomes of implant-supported multi-unit fixed dental prosthesis in the posterior area"
+title: "Systematic review evaluating the influence of the prosthetic material and prosthetic design on the clinical outcomes of implant-supported multi-unit fixed dental prosthesis in the posterior area."
 authors: Pjetursson BE, Sailer I, Merino-Higuera E, Spies BC, Burkhardt F, Karasan D
 year: 2023
 doi: 10.1111/clr.14103
