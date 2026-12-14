@@ -4,14 +4,14 @@ authors: Tamim A, Alqutaibi AY, Al-Zawawi A, Zafar MS, Alnazzawi AA, Alharbi AM,
 year: 2026
 date: 2026-03-01
 doi: 10.1016/j.prosdent.2025.09.038
-source: tamim-2025-custom-healing-abutment-immediate-implant.md
+source: tamim-2026-custom-healing-abutment-immediate-implant.md
 category: immediate-implant/esthetic-soft-tissue
 evidence_level: sr+ma
 source_collection: pubmed-text
 full_text: false
 pmid: "41102038"
-text_path: /Users/oracleneo/llm-wiki/papers/tamim-2025-custom-healing-abutment-immediate-implant.txt
-text_filename: tamim-2025-custom-healing-abutment-immediate-implant.txt
+text_path: /Users/oracleneo/llm-wiki/papers/tamim-2026-custom-healing-abutment-immediate-implant.txt
+text_filename: tamim-2026-custom-healing-abutment-immediate-implant.txt
 tags: [immediate-implant, custom-healing-abutment, esthetic-outcome, pink-esthetic-score, midfacial-mucosal-recession, systematic-review, meta-analysis]
 ---
 
