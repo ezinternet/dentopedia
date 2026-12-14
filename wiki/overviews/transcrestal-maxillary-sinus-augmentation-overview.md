@@ -19,7 +19,7 @@ source_papers:
   - sinus-lift/transcrestal/sirinirund-2025-minimally-invasive-sinus-augmentation-review
   - sinus-lift/transcrestal/gaspar-2025-osseodensification-crestal-maxillary-sinus-elevation-narrative-review
   - sinus-lift/transcrestal/stuhr-2025-long-term-stability-transcrestal-sinus-augmentation
-  - sinus-lift/transcrestal/fettouh-2025-graftless-lateral-transcrestal-sinus-rct
+  - sinus-lift/transcrestal/fettouh-2026-graftless-lateral-transcrestal-sinus-rct
   - sinus-lift/transcrestal/al-aroomi-2024-cgf-maxillary-sinus-augmentation-sr
   - sinus-lift/transcrestal/shahood-2024-cgf-bio-oss-osteotome-sinus-elevation
   - sinus-lift/transcrestal/guo-2020-non-grafted-platelet-concentrations-grafted-transcrestal-sinus
@@ -298,7 +298,7 @@ OD는 임플란트 안정성 지수(Implant Stability Quotient, ISQ)가 오스�
 
 ### 골이식·생체재료
 - [[sinus-lift/transcrestal/sansupakorn-2024-osfe-bcp-graft-versus-no-graft-rct]] — BCP 골이식 vs 무이식
-- [[sinus-lift/transcrestal/fettouh-2025-graftless-lateral-transcrestal-sinus-rct]] — 무이식 비교
+- [[sinus-lift/transcrestal/fettouh-2026-graftless-lateral-transcrestal-sinus-rct]] — 무이식 비교
 - [[sinus-lift/transcrestal/al-aroomi-2024-cgf-maxillary-sinus-augmentation-sr]] — CGF SR
 - [[sinus-lift/transcrestal/shahood-2024-cgf-bio-oss-osteotome-sinus-elevation]] — CGF + Bio-Oss
 - [[sinus-lift/transcrestal/guo-2020-non-grafted-platelet-concentrations-grafted-transcrestal-sinus]] — 혈소판 농축 vs 골이식
