@@ -21,7 +21,7 @@ The paper also introduces a practical intervention (bundle bone perforation) der
 
 ## Three-line Summary
 
-Technical note + single case (University of Vienna, 2021; Clin Exp Dent Res 8(1):3-8), first describing the structural asymmetry of the alveolar bundle bone that explains why the buccal loses more after extraction, then proposing a perforation technique analogous to GBR decortication to improve vascularization of the socket.
+Technical note + single case (University of Vienna, 2022; Clin Exp Dent Res 8(1):3-8), first describing the structural asymmetry of the alveolar bundle bone that explains why the buccal loses more after extraction, then proposing a perforation technique analogous to GBR decortication to improve vascularization of the socket.
 
 The key anatomical finding: at the anterior incisors and canines the **labial bundle bone is fused with the external cortical plate of the alveolar process** — there is no trabecular compartment between them ("retroalveolar bone" absent); on the palatal/lingual side, a trabecular compartment always exists between the bundle bone and the cortical plate, giving the palatal wall both bone marrow resources and vascularity that the labial side simply lacks.
 
@@ -29,7 +29,7 @@ The practical intervention — 6-10 perforations of the palatal/lingual bundle b
 
 ## 세줄요약
 
-기술 보고 + 단일 증례 (빈 의대, 2021; Clin Exp Dent Res 8(1):3-8) — 치조 다발골 (bundle bone, 치조골 고유층 / 사상판 / 투명대) 의 구조적 비대칭이 발치 후 협측 소실을 악화하는 해부학적 이유를 기술하고, 이를 바탕으로 소켓 혈관화 개선 천공 술식을 제안.
+기술 보고 + 단일 증례 (빈 의대, 2022; Clin Exp Dent Res 8(1):3-8) — 치조 다발골 (bundle bone, 치조골 고유층 / 사상판 / 투명대) 의 구조적 비대칭이 발치 후 협측 소실을 악화하는 해부학적 이유를 기술하고, 이를 바탕으로 소켓 혈관화 개선 천공 술식을 제안.
 
 핵심 해부: 전치부·견치의 **협측 다발골은 치조돌기 외측 피질판과 융합** — 그 사이에 해면골(교소골) 공간이 없음. 반면 구개측/설측은 다발골과 피질판 사이에 후방 치조 해면골("retroalveolar bone")이 존재하여 골수·혈관 자원이 풍부함. 이 비대칭이 협측의 더 큰 흡수를 설명함.
 
@@ -40,7 +40,7 @@ The practical intervention — 6-10 perforations of the palatal/lingual bundle b
 | Field | Detail |
 |---|---|
 | Study type | Technical note + single case report |
-| Journal | Clinical and Experimental Dental Research 8(1):3-8, 2021 |
+| Journal | Clinical and Experimental Dental Research 8(1):3-8, 2022 |
 | Affiliation | Division of Oral Surgery, Medical University of Vienna |
 | Ethics | EK-Nr. 1709/2020 (Medical University of Vienna) |
 
