@@ -1,5 +1,5 @@
 ---
-title: "Effect of Photo Core, LuxaCore, and Core Max II Core Building Materials on Fracture Resistance of Endodontically-Treated Teeth Restored with Fiber-Reinforced Composite Posts and ParaPosts"
+title: "Effect of photo core, LuxaCore, and core max II core building materials on fracture resistance of endodontically-treated teeth restored with fiber-reinforced composite posts and ParaPosts."
 authors: "Izadi A, Heidari B, Fotovat F, Shahbazi A, Allahbakhshi H, Roshanaei G, Farhangian Z, Kiani K"
 year: 2020
 doi: ""
