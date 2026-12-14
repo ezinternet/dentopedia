@@ -5,15 +5,15 @@ year: 2025
 date: 2025-08-30
 doi: 10.1016/j.identj.2025.103880
 journal: "International dental journal"
-source: ivnyi-2025-fractal-analysis-as-a-predictor.md
+source: ivanyi-2025-fractal-analysis-as-a-predictor.md
 category: [implants/survival]
 evidence_level: retrospective
 pmid: "40886504"
 pmcid: "PMC12414887"
 source_collection: pubmed-text
 source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12414887/
-text_path: /Users/oracleneo/llm-wiki/papers/ivnyi-2025-fractal-analysis-as-a-predictor.txt
-text_filename: ivnyi-2025-fractal-analysis-as-a-predictor.txt
+text_path: /Users/oracleneo/llm-wiki/papers/ivanyi-2025-fractal-analysis-as-a-predictor.txt
+text_filename: ivanyi-2025-fractal-analysis-as-a-predictor.txt
 tags: [early-implant-failure, fractal-dimension, lacunarity, CBCT, panoramic-radiograph, trabecular-bone, case-control, Hungary, negative-result, underpowered]
 ---
 
