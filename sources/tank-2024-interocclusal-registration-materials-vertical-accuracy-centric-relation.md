@@ -1,5 +1,5 @@
 ---
-title: "A Clinical Study on Evaluation of Vertical Accuracy of Interocclusal Registration Materials in Centric Relation"
+title: "A Clinical Study on Evaluation of Vertical Accuracy of Interocclusal Registration Materials in Centric Relation-An In Vivo Study."
 authors: Tank B, Shah RJ, Marwaha G, Chauhan N, Chheda E, Shah O
 year: 2024
 doi: "10.4103/jpbs.jpbs_1125_24"
