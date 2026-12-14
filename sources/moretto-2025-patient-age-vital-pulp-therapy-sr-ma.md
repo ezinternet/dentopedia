@@ -66,7 +66,7 @@ Age over 40 is a caution flag for DPC but not a reason to withhold pulpotomy; th
 - The authors' explanation (difficulty inspecting pulp tissue directly during DPC) is a suggestion, not a tested result.
 
 ## 6. Related Work
-- [[endodontics/vpt/hu-2026-direct-pulp-capping-materials-rct-12mo]] — DPC RCT reporting age as non-significant.
+- [[endodontics/vpt/li-2026-direct-pulp-capping-materials-rct-12mo]] — DPC RCT reporting age as non-significant.
 - [[endodontics/vpt/mtalsi-2026-pulpotomy-symptomatic-irreversible-pulpitis-mature-umbrella]] — umbrella review noting no demonstrated age effect on pulpotomy.
 - [[endodontics/vpt/murray-2000-human-odontoblast-numbers-after-dental-injury]] — age-dependent reactionary dentin secretion (biology, ages 9-17).
 
