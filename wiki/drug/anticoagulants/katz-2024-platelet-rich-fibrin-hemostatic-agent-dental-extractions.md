@@ -90,7 +90,7 @@ For a patient who keeps an anticoagulant or antiplatelet drug through extraction
 
 - [[oral-surgery/dinkova-2025-local-hemostasis-oral-surgery-review]] — extends: that narrative review lumps PRP/L-PRF into a 30-50% bleeding-time reduction; this systematic review is PRF-specific, restricted to anticoagulated/antiplatelet patients, and finds only non-inferiority-type results against active comparators.
 - [[drug/anticoagulants/guardieiro-2023-chitosan-cellulose-hemostasis-dapt-rct]] — extends: chitosan beat oxidized cellulose in DAPT patients; here PRF beat cellulose but was slower than chitosan, placing PRF relative to that agent ladder.
-- [[drug/anticoagulants/swissdentj-2026-gelatin-sponge-tranexamic-acid-anticoagulated]] — complementary evidence map of gelatin sponge plus tranexamic acid, the conventional comparators in this review.
+- [[drug/anticoagulants/octavian-2026-gelatin-sponge-tranexamic-acid-anticoagulated]] — complementary evidence map of gelatin sponge plus tranexamic acid, the conventional comparators in this review.
 - [[drug/anticoagulants/inchingolo-2024-anticoagulation-therapy-dental-practice-sr]] — broader SR where tranexamic acid mouthwash and socket packing are the best-evidenced local measures; PRF is not among them.
 - [[drug/anticoagulants/xiang-2026-continuous-interrupted-doac-minimal-bleeding-sr-ma]] — continue-the-DOAC premise under which local hemostatics such as PRF are used.
 - [[pdrn/chmielewski-2024-aprf-oral-maxillofacial-surgery-sr]] — general A-PRF systematic review in oral surgery.
