@@ -1,5 +1,5 @@
 ---
-title: "Effects of occlusal wear on 16-year progression of non-carious cervical lesions—Results of the Study of Health in Pomerania (SHIP-START)"
+title: "Effects of occlusal wear on 16-year progression of non-carious cervical lesions-Results of the study of health in Pomerania (SHIP-START)."
 authors: Giller M, Holtfreter B, Ruge S, Völzke H, Bernhardt O
 year: 2024
 journal: "Journal of Oral Rehabilitation"
