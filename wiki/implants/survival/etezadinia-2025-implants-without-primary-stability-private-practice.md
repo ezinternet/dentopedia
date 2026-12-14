@@ -4,7 +4,7 @@ authors: Alireza Etezadinia, Hossein Salehivaziri, Seyed Mohammad Mirmoezzi, Ema
 year: 2025
 date: 2025-12-31
 doi: 10.31661/gmj.v14iSP1.4114
-source: galen-2025-implants-without-primary-stability-private-practice.md
+source: etezadinia-2025-implants-without-primary-stability-private-practice.md
 category: implants/survival
 evidence_level: retrospective
 source_collection: external
@@ -12,8 +12,8 @@ full_text: true
 pmid: "42500693"
 pmcid: "PMC13109637"
 source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13109637/
-pdf_path: /Users/oracleneo/llm-wiki/papers/galen-2025-implants-without-primary-stability-private-practice.pdf
-pdf_filename: galen-2025-implants-without-primary-stability-private-practice.pdf
+pdf_path: /Users/oracleneo/llm-wiki/papers/etezadinia-2025-implants-without-primary-stability-private-practice.pdf
+pdf_filename: etezadinia-2025-implants-without-primary-stability-private-practice.pdf
 tags: [primary-stability, implant-survival, insertion-torque, immediate-placement, osseointegration, private-practice]
 relations:
   - target: cobo-vazquez-2018-effect-lack-primary-stability-survival
@@ -67,5 +67,5 @@ Retrospective chart review of 63 patients (34 female, 29 male; mean age 49.2 ± 
 | Late failures | 0 |
 
 ## Related Papers
-- [[implants/survival/cobo-vazquez-2018-effect-lack-primary-stability-survival]] — earlier study on implant survival without primary stability; Galen 2025 reinforces and extends with larger n, multi-system data
+- [[implants/survival/cobo-vazquez-2018-effect-lack-primary-stability-survival]] — earlier study on implant survival without primary stability; Etezadinia 2025 reinforces and extends with larger n, multi-system data
 - [[immediate-implant/primary-stability/jang-2025-flapless-immediate-implant-low-primary-stability]] — 2025 study on low primary stability in flapless immediate placements; complementary evidence on a related but distinct technique
