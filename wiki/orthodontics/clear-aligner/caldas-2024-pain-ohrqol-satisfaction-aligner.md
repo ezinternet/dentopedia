@@ -1,5 +1,5 @@
 ---
-title: "Pain, OHRQoL, and satisfaction in clear aligner patients (Caldas 2024)"
+title: "Influence of pain duration and severity on oral health-related quality of life and patient satisfaction during adult treatment with clear aligners."
 authors: "Caldas et al."
 year: 2024
 date: 2026-07-21
