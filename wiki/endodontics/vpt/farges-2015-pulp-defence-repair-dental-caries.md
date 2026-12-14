@@ -72,7 +72,7 @@ Reasoning from this review only (a mechanistic narrative review, not a trial):
 - [[endodontics/vpt/nowicka-2015-tomographic-reparative-dentin-pulp-capping]] — micro-CT measurement of reparative dentin bridges after DPC; this review explains the cellular origin (odontoblast-like cells) and signalling behind such bridges.
 - [[endodontics/vpt/duncan-2019-ese-deep-caries-exposed-pulp-position]] — ESE position statement on deep caries and exposed pulp; the review supplies the biological rationale for disinfection-first, pulp-preserving management.
 - [[endodontics/vpt/kundzina-2017-mta-vs-calcium-hydroxide-dpc-rct]] — clinical MTA versus calcium hydroxide DPC outcomes; this review offers mechanisms (dentin-bound growth factor release, mild sterile inflammation) for how both materials induce bridges.
-- [[endodontics/vpt/hu-2026-direct-pulp-capping-materials-rct-12mo]] — recent DPC materials RCT; mechanistic background only, no direct comparison.
+- [[endodontics/vpt/li-2026-direct-pulp-capping-materials-rct-12mo]] — recent DPC materials RCT; mechanistic background only, no direct comparison.
 - [[caries/hu-2026-acidic-microenvironment-caries-pulpitis-periapical-review]] — acid-driven caries-to-pulpitis continuum; complements the host-response side described here (abstract-only page).
 - [[endodontics/anatomy/caviedes-bucheli-2026-neuropeptide-y-dental-pulp]] — neuropeptide-based counter-regulation of pulp inflammation, including NPY-linked tertiary dentinogenesis.
 - [[overviews/vital-pulp-therapy-decision-ladder]] — clinical decision ladder for VPT; this review is mechanistic background for why diagnosis and infection control gate success.
