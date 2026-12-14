@@ -110,7 +110,7 @@ source_papers:
   - wiki/orthodontics/clear-aligner/zhuo-2026-the-roller-coaster-effect.md
   - wiki/orthodontics/clear-aligner/arslan-carpar-2026-plaque-removal-powered-manual-toothbrush.md
   - wiki/orthodontics/clear-aligner/de-la-rosa-gay-2026-arch-width-measurements-invisalign-tables.md
-  - wiki/orthodontics/goracci-2021-maxillary-second-molar-angulation-normal-occlusion.md
+  - wiki/orthodontics/goracci-2022-maxillary-second-molar-angulation-normal-occlusion.md
 relations:
   - type: extends
     target: gok-2025-clear-aligner-z-spring-anterior-crossbite-mixed-dentition
@@ -167,7 +167,7 @@ relations:
   - type: extends
     target: yan-2025-mesiodistal-angulation-maxillary-lateral-incisor-clear-aligner
   - type: extends
-    target: goracci-2021-maxillary-second-molar-angulation-normal-occlusion
+    target: goracci-2022-maxillary-second-molar-angulation-normal-occlusion
   - type: extends
     target: ronchi-lemos-2026-adverse-effects-orthodontic-aligners-sr
   - type: extends
@@ -322,7 +322,7 @@ Choose aligners confidently for **mild-to-moderate, non-extraction, predominantl
 | Patient expectations & consent | Nemec 2026 | 82 prospective | near-ceiling predictability/equivalence expectations; near-zero compromise willingness; PAR>17 → more pain/diet concern | prospective |
 | Anterior 3D accuracy (all 4 movement types) | [[orthodontics/clear-aligner/saif-2026-clear-aligner-anterior-3d-accuracy]] | 40 retro (480 teeth) | overall 50.3%; intrusion 23.1% worst; buccolingual tipping most reliable; all 4 movement types p<0.05 vs ClinCheck | retrospective |
 | Molar mesiodistal movement SR | [[orthodontics/clear-aligner/garcia-marin-2025-clear-aligner-molar-mesiodistal-sr]] | 6 studies (PROSPERO) | without auxiliaries: limited and variable predictability; GRADE low | sr (no RCT) |
-| U7 normal angulation vs Andrews' prescription | [[orthodontics/goracci-2021-maxillary-second-molar-angulation-normal-occlusion]] | 41 (3D digital casts) | normal occlusion U7 tip −18.9° (distal) vs Andrews +0.4° (P<0.0001); torque −10.6° vs −8.0° (P=0.0118); Andrews' prescription target may be ~19° off for U7 tip | cross-sectional |
+| U7 normal angulation vs Andrews' prescription | [[orthodontics/goracci-2022-maxillary-second-molar-angulation-normal-occlusion]] | 41 (3D digital casts) | normal occlusion U7 tip −18.9° (distal) vs Andrews +0.4° (P<0.0001); torque −10.6° vs −8.0° (P=0.0118); Andrews' prescription target may be ~19° off for U7 tip | cross-sectional |
 | Extraction space closure SR+MA | [[orthodontics/clear-aligner/vicioni-marques-2025-space-closure-extraction-clear-aligner-sr]] | 14 (n=510) | global underprediction of space closure; GRADE very low–low; confirms multiaxial biomechanical penalties | sr+ma, very low |
 | Post-surgical CAT SR | [[orthodontics/clear-aligner/alghafli-2026-postsurgical-aligners-sr]] | 10 (2 RCT, n=258) | stability = FA (short-term); CA better OHIP-14 (p=0.004), OQLQ-22 (p=0.002), periodontal health; Surgery-First CA 18.05 vs 22.83 mo (p<0.05) | sr (2 RCT) |
 | Mixed-dentition 2-year stability (Invisalign First) | [[orthodontics/clear-aligner/gazzani-2026-mixed-dentition-2year-stability]] | 20 prospective (no retainer) | expansion/derotation/alignment stable; only mandibular 1M torque −1.1° regressed; Little index 0.4 mm maintained | prospective |
