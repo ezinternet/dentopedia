@@ -3,7 +3,7 @@ title: "Long-term clinical outcome of three-unit fixed-fixed posterior zirconia 
 authors: "Chaar MS, Passia N, Becker M, Kern M"
 year: 2024
 doi: 10.1016/j.jdent.2023.104781
-source: chaar-2023-long-term-zirconia-ceramic-inlay-retained-fdps.md
+source: chaar-2024-long-term-zirconia-ceramic-inlay-retained-fdps.md
 category: inlay
 evidence_level: prospective
 date: 2024-01-01
@@ -22,7 +22,7 @@ A prospective 10.6-year follow-up (up to 15.4 years) of 30 three-unit zirconia c
 
 ## Summary
 
-Chaar et al. (2023) report one of the longest prospective follow-up studies for posterior 인레이 유지형 고정성 치과 보철물 (Inlay-Retained Fixed Dental Prosthesis, IRFDP) fabricated from 3몰% 이트리아 안정화 정방정계 지르코니아 (3Y-TZP). Over a mean 10.6 ± 1.5 years (range to 15.4 years), 30 three-unit fixed-fixed IRFDPs placed in 30 patients achieved a 10-year cumulative survival rate of 89% by 카플란-마이어 분석 (Kaplan-Meier Analysis), with 4 total failures.
+Chaar et al. (2024) report one of the longest prospective follow-up studies for posterior 인레이 유지형 고정성 치과 보철물 (Inlay-Retained Fixed Dental Prosthesis, IRFDP) fabricated from 3몰% 이트리아 안정화 정방정계 지르코니아 (3Y-TZP). Over a mean 10.6 ± 1.5 years (range to 15.4 years), 30 three-unit fixed-fixed IRFDPs placed in 30 patients achieved a 10-year cumulative survival rate of 89% by 카플란-마이어 분석 (Kaplan-Meier Analysis), with 4 total failures.
 
 The modified retainer design incorporated a short retainer-wing bevel preparation confined within enamel at both buccal and oral aspects — a refinement intended to improve retention and distribute stress while preserving tooth structure. 프레임워크 (Framework) zirconia was milled from 3Y-TZP and veneered with 장석 세라믹 (Feldspathic Ceramic) on the pontic. Luting followed 공기 연마 (Air-Abrasion) of intaglio surfaces with an 인산염 모노머 레진 시멘트 (Phosphate Monomer Resin Cement).
 
