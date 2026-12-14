@@ -1,5 +1,5 @@
 ---
-title: "Black Stain and Dental Caries: A Review"
+title: "Black stain and dental caries: a review of the literature."
 authors: Żyła T, Kawala B, Antoszewska-Smith J, Kawala M
 year: 2015
 date: 2015-01-01
