@@ -1,5 +1,5 @@
 ---
-title: "Characterization of the Temporomandibular Joint Disc Complex in the Yucatan Minipig"
+title: "Characterization of the Temporomandibular Joint Disc Complex in the Yucatan Minipig."
 authors: "Donahue RP, Kallins EG, Hu JC, Athanasiou KA"
 year: 2023
 doi: 10.1089/ten.TEA.2023.0011
