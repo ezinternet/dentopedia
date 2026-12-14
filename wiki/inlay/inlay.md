@@ -35,7 +35,7 @@ tags: [navigation, category-index, inlay]
 | [[abdulrahman-2021-lithium-disilicate-clinical-success-retrospective|Evaluation of the clinical success of four different types of lithium disilicate ceramic restorations: a retrospective study]] |
 | [[al-fodeh-2026-monolithic-zirconia-inlays-cement-aging|Marginal and internal fit of contemporary monolithic zirconia inlays: Impact of resin cement, and thermomechanical aging]] |
 | [[angeletaki-2016-direct-vs-indirect-inlay-onlay-sr-ma|Direct versus indirect inlay/onlay composite restorations in posterior teeth. A systematic review and meta-analysis]] |
-| [[basheer-2026-cadcam-3dprinted-inlays-onlays-veneers-scoping|Advances in Digital Restorative Dentistry: Evaluation of Clinical Outcome Parameters of CAD/CAM and 3D-Printed Inlays, Onlays, and Veneers - A Scoping Review]] |
+| [[basheer-2026-cadcam-3dprinted-inlays-onlays-veneers-scoping|Advances in Digital Restorative Dentistry: Evaluation of Clinical Outcome Parameters of CAD/CAM and 3D-Printed Inlays, Onlays, and Veneers-Scoping Review.]] |
 | [[behera-2021-lithium-disilicate-vs-zirconia-inlays-1year|The One-Year In Vivo Comparison of Lithium Disilicate and Zirconium Dioxide Inlays]] |
 | [[bomicke-2025-3ytzp-inlay-enamel-wear-5year|Enamel wear of teeth opposing polished 3Y-TZP resin-bonded fixed partial dentures over 5 years]] |
 | [[bresser-2023-intracoronal-restorations-longevity-sr-ma|Clinical longevity of intracoronal restorations made of gold, lithium disilicate, leucite, and indirect resin composite: a systematic review and meta-analysis]] |
