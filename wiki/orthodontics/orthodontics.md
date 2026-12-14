@@ -39,7 +39,7 @@ tags: [navigation, category-index, orthodontics]
 | [[de-la-rosa-gay-2006-spontaneous-third-molar-eruption-second-molar-extraction|Spontaneous third-molar eruption after second-molar extraction in orthodontic patients]] |
 | [[feller-2015-periodontal-cytoskeleton-ecm-orthodontic|Periodontal Biological Events Associated with Orthodontic Tooth Movement: Biomechanics of Cytoskeleton and Extracellular Matrix]] |
 | [[feller-2015-periodontal-ligament-bone-orthodontic-forces|Biological Events in Periodontal Ligament and Alveolar Bone Associated with Application of Orthodontic Forces]] |
-| [[goracci-2021-maxillary-second-molar-angulation-normal-occlusion|3D Evaluation of Maxillary Second Molar Position in Normal Occlusion: Implications for Bracket Tip Prescription]] |
+| [[goracci-2021-maxillary-second-molar-angulation-normal-occlusion|Three-dimensional evaluation of maxillary second molar position in untreated patients with normal occlusion : Implications for preadjusted appliance prescriptions.]] |
 | [[jahanbin-2025-reused-miniscrew-stability-sr-ma|In vitro physical properties and clinical stability of reused orthodontic miniscrews: A systematic review and meta-analysis]] |
 | [[jaramillo-bedoya-2022-scoping-review-characteristics-success-failure|A Scoping Review about the Characteristics and Success-Failure Rates of Temporary Anchorage Devices in Orthodontics]] |
 | [[jeon-2021-orthodontic-tooth-movement-mechanisms-animal|Mechanistic Insight into Orthodontic Tooth Movement Based on Animal Studies: A Critical Review]] |
