@@ -1,5 +1,5 @@
 ---
-title: "Exploring local adjuvant antibiotics as viable alternative to systemic antibiotics in non-surgical periodontal therapy: Clinical, immunological and microbiological insights"
+title: "Exploring local adjuvant antibiotics as viable alternative to systemic antibiotics in non-surgical periodontal therapy: Clinical, immunological and microbiological insights."
 authors: "Milinkovic I, Vojvodic A, Djordjevic-Kozarev A, et al."
 year: 2025
 doi: 10.1371/journal.pone.0333342
