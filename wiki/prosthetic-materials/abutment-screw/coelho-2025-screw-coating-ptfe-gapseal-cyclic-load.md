@@ -1,5 +1,5 @@
 ---
-title: "PTFE Tape vs GapSeal Screw Coating Under Cyclic Loading: RTV Reversal Effect"
+title: "Screw Coating as a Solution to Solve Screw Loosening Complications: An In Vitro Study."
 authors: Coelho A, Pico A, Sanz JL, Llena C, Forner L, Fernandez-Estevan L
 year: 2025
 date: 2025-06-19
