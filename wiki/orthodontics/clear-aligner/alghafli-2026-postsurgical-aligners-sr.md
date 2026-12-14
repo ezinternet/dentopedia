@@ -1,5 +1,5 @@
 ---
-title: "Post-surgical clear aligner management: SR of stability, efficiency, and PRO (AlGhafli 2026)"
+title: "Post-surgical Orthodontic Management Using Clear Aligners: A Systematic Review of Stability, Efficiency, and Patient Outcomes."
 authors: "AlGhafli et al."
 year: 2026
 date: 2026-07-21
