@@ -1,5 +1,5 @@
 ---
-title: "Efficacy of elastodontic devices in overjet and overbite reduction assessed by digital model superimposition"
+title: "Efficacy of elastodontic devices in overjet and overbite reduction assessed by computer-aid evaluation."
 authors: Ortu E, Pietropaoli D, Cova S, Marci MC, Monaco A
 year: 2021
 date: 2021-05-17
