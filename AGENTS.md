@@ -96,5 +96,5 @@ synthesis  regulation  official-qa  manual  patent
 → [[category/stem]]
 ```
 
-예: `→ [[bone-regeneration/ridge-preservation/ulm-2021-bundle-bone-perforation-socket-healing]]`
+예: `→ [[bone-regeneration/ridge-preservation/ulm-2022-bundle-bone-perforation-socket-healing]]`
 `wiki/` 접두사 없음, `.md` 확장자 없음, 하이픈 구분.
