@@ -13,7 +13,7 @@ source_collection: external
 tags: [graftless, simultaneous-implant, sinus-lift, transcrestal, long-term, implant-success]
 relations:
   - type: extends
-    target: fettouh-2025-graftless-lateral-transcrestal-sinus-rct
+    target: fettouh-2026-graftless-lateral-transcrestal-sinus-rct
   - type: reinforces
     target: duan-2017-graft-free-maxillary-sinus-floor-elevation-sr-ma
 ---
@@ -53,7 +53,7 @@ This 8-year prospective cohort evaluated 89 posterior maxilla cases requiring si
 - No significant complications specific to graftless technique reported
 
 ## Related Papers
-- [[sinus-lift/transcrestal/fettouh-2025-graftless-lateral-transcrestal-sinus-rct]] — extends (1-yr RCT graftless lateral vs crestal, ISQ ~80 both)
+- [[sinus-lift/transcrestal/fettouh-2026-graftless-lateral-transcrestal-sinus-rct]] — extends (1-yr RCT graftless lateral vs crestal, ISQ ~80 both)
 - [[sinus-lift/transcrestal/duan-2017-graft-free-maxillary-sinus-floor-elevation-sr-ma]] — reinforces (graft-free MSFE SR/MA)
 - [[sinus-lift/transcrestal/albadani-2024-graftless-sinus-lifting-simultaneous]] — reinforces (graftless simultaneous placement)
 - [[sinus-lift/transcrestal/song-2020-tenting-effect-implant-sinus-graftless]] — reinforces (mechanism: tenting effect)
