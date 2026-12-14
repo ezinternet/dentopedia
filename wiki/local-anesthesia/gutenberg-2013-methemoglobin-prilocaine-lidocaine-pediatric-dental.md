@@ -1,5 +1,5 @@
 ---
-title: "Methemoglobin formation after the use of prilocaine versus lidocaine for dental anesthesia in pediatric patients"
+title: "Methemoglobin levels in generally anesthetized pediatric dental patients receiving prilocaine versus lidocaine."
 authors: Gutenberg LL, Chen JW, Trapp L
 year: 2013
 date: 2026-10-23
