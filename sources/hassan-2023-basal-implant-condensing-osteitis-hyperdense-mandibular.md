@@ -1,5 +1,5 @@
 ---
-title: "Single Tooth Replacement Using Immediately Loaded Basal Implant-Supported Fixed Prosthesis in a Hyperdense Lesion: A Case Report"
+title: "Single Tooth Replacement Using Immediately Loaded Basal Implant-Supported Fixed Prosthesis in a Hyperdense Lesion: A Case Report."
 authors: Hassan S, Dhadse P, Mundada BP, Bajaj P, Subhadarsanee C, Oza RR
 year: 2023
 date: 2023-02-13
