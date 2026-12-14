@@ -103,7 +103,7 @@ tags: [navigation, category-index, esthetic-soft-tissue]
 | [[staas-2026-fiipp-palatal-position-cbct-3year|Flapless immediate implant placement and provisionalisation (FIIPP) using a palatal implant position (≥ 2 mm): A prospective multicentre CBCT study with a 3-year follow-up]] |
 | [[su-2010-implant-abutment-crown-contour-critical-subcritical|Considerations of implant abutment and crown contour: critical contour and subcritical contour]] |
 | [[sutariya-2022-soft-tissue-immediate-provisionalization-sr-ma|The soft tissue esthetic outcome with and without immediate provisionalization in immediate implants: A systematic review and meta-analysis]] |
-| [[tamim-2025-custom-healing-abutment-immediate-implant|Clinical outcome of custom healing abutments in immediate implant placement: A systematic review and meta-analysis.]] |
+| [[tamim-2026-custom-healing-abutment-immediate-implant|Clinical outcome of custom healing abutments in immediate implant placement: A systematic review and meta-analysis.]] |
 | [[torra-moneny-2024-connective-tissue-grafts-immediate-implant-sr-ma|Association of Connective Tissue Grafts in Immediate Implants: Systematic Review and Meta-Analysis]] |
 | [[wang-2020-volumetric-facial-contour-changes-immediately|Volumetric facial contour changes of immediately placed implants with and without immediate provisionalization]] |
 | [[wang-2026-immediate-anterior-implant-primary-stability-aesthetic|The success rate and aesthetic outcomes of immediate anterior implant placement based on primary stability: A retrospective study]] |
