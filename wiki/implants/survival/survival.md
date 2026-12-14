@@ -65,7 +65,7 @@ tags: [navigation, category-index, survival]
 | [[fan-2024-smoking-early-implant-failure-sr-ma|Smoking in relation to early dental implant failure: A systematic review and meta-analysis]] |
 | [[ferrer-2021-genetic-polymorphisms-associated-with|Genetic Polymorphisms Associated with Early Implant Failure: A Systematic Review]] |
 | [[fouda-2020-impact-alveolar-bone-sites|The impact of the alveolar bone sites on early implant failure: a systematic review with meta-analysis]] |
-| [[galen-2025-implants-without-primary-stability-private-practice|Success of Dental Implants Placed Without Primary Stability: A Retrospective Study in a Private Practice]] |
+| [[etezadinia-2025-implants-without-primary-stability-private-practice|Success of Dental Implants Placed Without Primary Stability: A Retrospective Study in a Private Practice]] |
 | [[giok-2026-factors-implant-failure-umbrella-review|Factors leading to implant failure: An umbrella review of meta-analyses of observational studies and trials]] |
 | [[grigoras-2024-early-implant-failure-a-meta|Early Implant Failure: A Meta-Analysis of 7 Years of Experience]] |
 | [[grisar-2017-retrospective-analysis-of-dental-implants|Retrospective Analysis of Dental Implants Placed Between 2012 and 2014: Indications, Risk Factors, and Early Survival]] |
@@ -91,7 +91,7 @@ tags: [navigation, category-index, survival]
 | [[misch-2008-implant-success-survival-failure-icoi-pisa|Implant success, survival, and failure: the International Congress of Oral Implantologists (ICOI) Pisa Consensus Conference]] |
 | [[mosaddad-2023-dental-implants-systemic-sclerosis-sr|Oral rehabilitation with dental implants in patients with systemic sclerosis: A systematic review]] |
 | [[moy-2005-dental-implant-failure-rates-risk|Dental Implant Failure Rates and Associated Risk Factors (Moy 2005)]] |
-| [[multicenter-2024-survival-analysis-private-practice-prospective|Survival analysis of dental implants placed in a private practice: A multicenter prospective cohort study]] |
+| [[li-2024-survival-analysis-private-practice-prospective|Survival analysis of dental implants placed in a private practice: A multicenter prospective cohort study]] |
 | [[mustapha-2022-smoking-dental-implants-sr-ma|Smoking and Dental Implants: A Systematic Review and Meta-Analysis]] |
 | [[naseri-2020-smoking-levels-implant-failure-sr-ma|Levels of smoking and dental implants failure: A systematic review and meta-analysis]] |
 | [[nyland-2024-risk-factors-for-early-dental|Risk Factors for Early Dental Implant Failure]] |
