@@ -1,5 +1,5 @@
 ---
-title: "TRPC4 Mediates Trigeminal Neuropathic Pain via Ca-ERK/P38-ATF2 Pathway in the Trigeminal Ganglion of Mice"
+title: "TRPC4 Mediates Trigeminal Neuropathic Pain via Ca(2+)-ERK/P38-ATF2 Pathway in the Trigeminal Ganglion of Mice."
 authors: Xinlong Ke, Huajing Cai, Fangla Luo, Xing Zheng, Qian Hu, Youfa Zhou, Yongjie Wang, Xiangnan Zhang, Yeru Chen, Gang Chen
 year: 2025
 date: 2025-04-01
