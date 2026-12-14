@@ -1087,7 +1087,7 @@
   - ▸ 출발(`emergence-angle-threshold-context-dependence-overview`) 세줄: "출현각도 30°"가 왜 연구마다 유의·무의미·상반으로 갈리는지를 11편으로 좁혀 본 종합 — 역치는 단일 숫자가 아니라 **측정 깊이·기준점·식립 깊이·지대주 높이·임플란트 형태·보철 유형의 상호작용**이다. 골정·플랫폼 기준에서는 접합부 0–2 mm에서만 각도–골소실 상관이 유의하고(Han 2025: 34°/28°→33°/20°;Nam 2025: 0–1·1–2 mm만), 골하 식립을 플랫폼 기준으로 재면 2–3 mm까지 확장된다. 실제 위험 집합은 **골수준 임플란트 + 짧은 지대주(<2 mm
 
 - `vital-pulp-therapy-decision-ladder` [overviews] (HIGH-no-target, '뒤집' · 뒤집음)
-  - **근거 문장**: > - **연령 신호의 반대 자료**: Hu 2026 DPC RCT(성인 ≥18세, n=120)는 연령을 비유의 예측인자로 보고 — 단 단일 RCT·연령 검정용 설계 아님·Moretto 검색 기간 이후 출판이라 풀링 추정치를 뒤집지 못한다. 치수절단술 쪽은 umbrella review(Mtalsi 2026, 근거 질 낮음)도 "연령 효과 입증 안 됨"으로 일치. 임상 해석(이 페이지의 추론): 40세 이상에서 DPC 선택 시 낮은 성공 오즈를 동의 설명에 포함; 다만 **같은 연령대 안에서 DPC→치수절단술 전환이 결과를 개선한다는 자료는 없다**.
+  - **근거 문장**: > - **연령 신호의 반대 자료**: Li 2026 DPC RCT(성인 ≥18세, n=120)는 연령을 비유의 예측인자로 보고 — 단 단일 RCT·연령 검정용 설계 아님·Moretto 검색 기간 이후 출판이라 풀링 추정치를 뒤집지 못한다. 치수절단술 쪽은 umbrella review(Mtalsi 2026, 근거 질 낮음)도 "연령 효과 입증 안 됨"으로 일치. 임상 해석(이 페이지의 추론): 40세 이상에서 DPC 선택 시 낮은 성공 오즈를 동의 설명에 포함; 다만 **같은 연령대 안에서 DPC→치수절단술 전환이 결과를 개선한다는 자료는 없다**.
   - ▸ 출발(`vital-pulp-therapy-decision-ladder`) 세줄: 22편 종합(7 SR+MA/NMA, 4 RCT, 1 consensus, 1 전향, 1 in-vitro, 1 사람 조직형태계측, 7 서술[강의 1 포함]): Biodentine·MTA 1차 재료(DPC에서 Ca(OH)₂ 대비 OR 4.41·3.02; SUCRA: Biodentine > MTA > TheraCal > Ca(OH)₂); Ca(OH)₂는 어떤 VPT 술식에서도 1차 재료 비권장(MTA 대비 2.3–2.5배 실패율; Komora 2024). 전체 VPT 성공률 >93%(Elmsmari 20
 
 - `implant-placement-drilling-torque-compression-overview` [overviews] (HIGH-no-target, '반박' · 반박)
@@ -1296,13 +1296,13 @@
   - **근거 문장**: 테이퍼 임플란트가 높은 IT를 내는 임상 관찰에 기계적 설명 제공 — 방사형 간섭이 응력장을 확대한다는 기전으로, 임상 문헌의 IT-1차 안정성-골 응력 상충관계와 거시형태를 연결.
   - ▸ 출발(`yang-2024-implant-diameter-tapered-stress-insertion`) 세줄: In vitro 삽입 실험 + 3D 명시적 FEA(Nobel Biocare 병렬벽 2종·테이퍼 2종, Ø3.5·4.3mm, PU 폼): 정규화 삽입 토크는 테이퍼 설계가 지배(β₂=0.93), 원시 삽입 토크는 직경이 더 크게 기여(β₁=0.78). 테이퍼가 유효 접촉압도 지배(β₂=0.97); 테이퍼 임플란트는 병렬벽 대비 나사산에서 더 멀리 압축 응력을 분산; FEA는 2D-DIC로 검증, 전 회귀모델 R²≥0.77. 테이퍼 임플란트가 높은 IT를 내는 임상 관찰에 기계적 설명 제공 — 방사형
 
-- `alramli-2025-submerged-transmucosal-gbr-implant` [implants] (HIGH-no-target, '반박' · 반박)
-  - **근거 문장**: 임상 함의: 동시 GBR 시행 시 서브머지드 치유와 치통점막 치유 중 골 결과 손상 없이 임상 선호에 따라 선택 가능하다. 서브머지드 치유가 최적 골재생에 필수라는 가정을 1수준 근거로 반박한다.
-  - ▸ 출발(`alramli-2025-submerged-transmucosal-gbr-implant`) 세줄: 알람리 등(2025)은 ≥2 mm 치관부 골 노출로 동시 유도골재생술(Guided Bone Regeneration, GBR)이 필요한 단일 임플란트 환자 28명을 서브머지드(덮기 나사+판막 봉합) 대 치통점막(힐링 어버트먼트 점막 관통) 치유로 무작위 배정하고 즉시(T0)·4개월(T1) CBCT로 평가했다. 동시 GBR에서 두 치유 방식을 직접 비교한 최초의 CBCT RCT다. 1차 결과(수직골 획득, VGAIN) 및 모든 2차 결과(결손 해소, 방사선 수직 결손 높이, 방사선 골 두께)에서 양군
-
 - `jo-2026-structure-property-function-tinzr-alloy` [implants] (HIGH-no-target, 'contradict' · 반박·충돌)
   - **근거 문장**: This paper couples a materials characterization arm with a 12-month randomized clinical trial to argue that a β-type Ti-Nb-Zr alloy is a mechanically superior alternative to the cold-worked Grade 4 cpTi that dominates current implant manufacturing. The bench data are internally consistent: Nb 40-41 wt% and Zr 7-7.5 wt% are homogeneously distributed, the β-phase microstructure is finer than MG4T's 
   - ▸ 출발(`jo-2026-structure-property-function-tinzr-alloy`) 세줄: 벤치 + 무작위 단일맹검 대조 임상시험 (J Funct Biomater 2026;17:96, 한림대·분당서울대; 80명 등록·77명 분석): β형 티타늄-니오븀-지르코늄 (Ti-Nb-Zr, TNZ) 임플란트 합금 vs 냉간가공 개량 4등급 상용순티타늄 (Modified Grade 4 Titanium, MG4T). TNZ는 인장강도 1,139 vs 900 MPa, 피로수명 약 106만 vs 25만 사이클로 우수하면서 탄성계수 (Elastic Modulus)는 75 vs 110 GPa로 낮았고, 12
+
+- `alramli-2026-submerged-transmucosal-gbr-implant` [implants] (HIGH-no-target, '반박' · 반박)
+  - **근거 문장**: 임상 함의: 동시 GBR 시행 시 서브머지드 치유와 치통점막 치유 중 골 결과 손상 없이 임상 선호에 따라 선택 가능하다. 서브머지드 치유가 최적 골재생에 필수라는 가정을 1수준 근거로 반박한다.
+  - ▸ 출발(`alramli-2026-submerged-transmucosal-gbr-implant`) 세줄: 알람리 등(2025)은 ≥2 mm 치관부 골 노출로 동시 유도골재생술(Guided Bone Regeneration, GBR)이 필요한 단일 임플란트 환자 28명을 서브머지드(덮기 나사+판막 봉합) 대 치통점막(힐링 어버트먼트 점막 관통) 치유로 무작위 배정하고 즉시(T0)·4개월(T1) CBCT로 평가했다. 동시 GBR에서 두 치유 방식을 직접 비교한 최초의 CBCT RCT다. 1차 결과(수직골 획득, VGAIN) 및 모든 2차 결과(결손 해소, 방사선 수직 결손 높이, 방사선 골 두께)에서 양군
 
 - `gehrke-2026-influence-reduced-cortical-bone-compression` [implants] (HIGH-no-target, '뒤집' · 뒤집음)
   - **근거 문장**: 임상적으로는 이 모델에서 IT가 낮은 디자인이 오히려 더 잘 치유됐으나, 3 mm 비임상 규격·21일 토끼 모델이며 저자가 압축 감소만으로 개선 효과를 단일 인과 귀속하지 못하고 치유챔버 고유의 혈전 안정성·핍토탁시스·접촉유도 효과와 구분하지 못하므로 토크-안정성 관계를 뒤집기보다 정밀화하는 결과임.
@@ -1454,13 +1454,13 @@
   - **근거 문장**: Implants placed January 2013–December 2018, follow-up data to 2020. Failure = fixture loss or conditions contrary to the success criteria (immobility, radiolucency or bone loss >1.5 mm, persistent pain/paresthesia/discomfort/infection). MBL measured on standardized digital periapical radiographs at placement and 1 year after loading at four sites (ICC >0.9). Kaplan-Meier with log-rank, Cox proport
   - ▸ 출발(`kim-2023-clinical-outcome-of-narrow-diameter`) 세줄: 경희대학교치과병원에서 2013–2018년 식립한 좁은직경 임플란트 (Narrow-Diameter Implant, NDI, ≤3.5 mm) 274개의 후향적 코호트; 최종 보철 후 ≥1년 추적, Kaplan-Meier 생존분석, Cox 모델, 변연골 소실 (Marginal Bone Loss, MBL) 평가. 3년 누적 임플란트 생존율 (survival rate) 92.4% (실패 19개: 초기 골유착 실패 12개, 임플란트주위염 7개); 흡연 (OR=4.758)·골다공증 (OR=3.420)이 유의한
 
-- `ivnyi-2025-fractal-analysis-as-a-predictor` [implants/survival] (HIGH-no-target, '상반된' · 상반)
+- `ivanyi-2025-fractal-analysis-as-a-predictor` [implants/survival] (HIGH-no-target, '상반된' · 상반)
   - **근거 문장**: 저자는 FD와 간극도 단독으로는 조기 임플란트 실패의 신뢰할 만한 예측 인자가 아니라고 결론지었으나, 이 음성 결과는 검정력이 낮고 본문 결론에 상반된 기대 표현도 섞여 있으므로 프랙탈 분석은 검증되지 않은 보조 지표로만 취급해야 한다.
-  - ▸ 출발(`ivnyi-2025-fractal-analysis-as-a-predictor`) 세줄: 헝가리 젬멜바이스 대학교(Semmelweis University)에서 2015-2025년 치료한 환자를 대상으로 한 후향적 증례-대조군 연구: 조기 임플란트 실패 (early implant failure, 보철 부하 전 소실) 환자 24명과 연령·성별을 맞춘 5년 이상 생존 대조군 24명의 하악 골소주 구조를 파노라마 방사선(군당 24명, 3개 부위)에서 프랙탈 차원 (fractal dimension, FD)·간극도 (lacunarity)로, CBCT(군당 15명)에서 3차원 FD로 분석했다. 모
+  - ▸ 출발(`ivanyi-2025-fractal-analysis-as-a-predictor`) 세줄: 헝가리 젬멜바이스 대학교(Semmelweis University)에서 2015-2025년 치료한 환자를 대상으로 한 후향적 증례-대조군 연구: 조기 임플란트 실패 (early implant failure, 보철 부하 전 소실) 환자 24명과 연령·성별을 맞춘 5년 이상 생존 대조군 24명의 하악 골소주 구조를 파노라마 방사선(군당 24명, 3개 부위)에서 프랙탈 차원 (fractal dimension, FD)·간극도 (lacunarity)로, CBCT(군당 15명)에서 3차원 FD로 분석했다. 모
 
-- `ivnyi-2025-fractal-analysis-as-a-predictor` [implants/survival] (HIGH-no-target, 'contradict' · 반박·충돌)
+- `ivanyi-2025-fractal-analysis-as-a-predictor` [implants/survival] (HIGH-no-target, 'contradict' · 반박·충돌)
   - **근거 문장**: - Source-text issues: Conclusions contradict themselves (not reliable vs valuable tool); lacunarity group order is reversed relative to FD sentences; tables and exact p-values not in the retrieved text; the title was reconstructed from the file stem.
-  - ▸ 출발(`ivnyi-2025-fractal-analysis-as-a-predictor`) 세줄: 헝가리 젬멜바이스 대학교(Semmelweis University)에서 2015-2025년 치료한 환자를 대상으로 한 후향적 증례-대조군 연구: 조기 임플란트 실패 (early implant failure, 보철 부하 전 소실) 환자 24명과 연령·성별을 맞춘 5년 이상 생존 대조군 24명의 하악 골소주 구조를 파노라마 방사선(군당 24명, 3개 부위)에서 프랙탈 차원 (fractal dimension, FD)·간극도 (lacunarity)로, CBCT(군당 15명)에서 3차원 FD로 분석했다. 모
+  - ▸ 출발(`ivanyi-2025-fractal-analysis-as-a-predictor`) 세줄: 헝가리 젬멜바이스 대학교(Semmelweis University)에서 2015-2025년 치료한 환자를 대상으로 한 후향적 증례-대조군 연구: 조기 임플란트 실패 (early implant failure, 보철 부하 전 소실) 환자 24명과 연령·성별을 맞춘 5년 이상 생존 대조군 24명의 하악 골소주 구조를 파노라마 방사선(군당 24명, 3개 부위)에서 프랙탈 차원 (fractal dimension, FD)·간극도 (lacunarity)로, CBCT(군당 15명)에서 3차원 FD로 분석했다. 모
 
 - `troiano-2018-early-late-failure-submerged` [implants/survival] (HIGH-no-target, 'contradict' · 반박·충돌)
   - **근거 문장**: - **Moustafa Ali et al. 2018** (`moustafa-ali-2018-submerged-vs-nonsubmerged-implant`, *Int J Prosthodont* 2018;31(1):15-22, [10.11607/ijp.5315](https://doi.org/10.11607/ijp.5315)) — **typed edge: `contradicts`** (added in the finalize pass, once both batch siblings had landed). The pair: **bone level converges almost exactly** — Moustafa Ali pools 6 RCTs for MD **0.12 mm** more MBL with submerged
