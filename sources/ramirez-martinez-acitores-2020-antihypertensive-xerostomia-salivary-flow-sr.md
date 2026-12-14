@@ -1,5 +1,5 @@
 ---
-title: "Xerostomia and Salivary Flow in Patients Taking Antihypertensive Drugs"
+title: "Xerostomia and Aalivary Flow in Patients Taking Antihypertensive Drugs."
 authors: "Lucía Ramírez Martínez-Acitores, Fernando Hernández Ruiz de Azcárate, Elisabeth Casañas, Julia Serrano, Gonzalo Hernández, Rosa María López-Pintor"
 year: 2020
 doi: "10.3390/ijerph17072478"
