@@ -43,7 +43,7 @@ tags: [navigation, category-index, endodontics]
 | [[fan-2025-perioendo-treatment-sequence-srma|Effects of Different Treatment Sequences on the Efficacy of Combined Periodontal-Endodontic Lesions: A Systematic Review and Meta-Analysis]] |
 | [[gharechahi-2026-ahplus-jet-obturation-cshaped-canals|Evaluation of various obturation techniques with AH Plus Jet sealer in simulated C-shaped canals]] |
 | [[gomez-gonzalez-2026-calcium-silicate-sealer-dentinal-tubule-irrigation-sr|Influence of Final Irrigation on Calcium Silicate-Based Sealer Dentinal Tubular Penetration: A Systematic Review]] |
-| [[he-2026-hemostatic-agents-periapical-surgery-sr-ma|Hemostatic Agents in Periapical Surgery: Systematic Review and Meta-analysis]] |
+| [[genchi-2026-hemostatic-agents-periapical-surgery-sr-ma|Hemostatic Agents in Periapical Surgery: Systematic Review and Meta-analysis]] |
 | [[kamath-2025-hedp-triton-dislodgement-ahplus-ceraseal|Effect of Novel All-in-One Root Canal Irrigants on Dislodgement Resistance of Epoxy Resin and Hydraulic Calcium Silicate Sealers: An Ex vivo Study]] |
 | [[li-2026-root-canal-timing-autotransplanted-teeth-prognosis-sr-ma|Impact of root canal treatment timing on the prognosis of autotransplanted teeth with complete root formation: a systematic review and meta-analysis]] |
 | [[neelakantan-2018-endodontic-microbiology-editorial|Endodontic Microbiology—A Special Issue of Dentistry Journal]] |
