@@ -1,5 +1,5 @@
 ---
-title: "Management of complex orthodontic cases using aligners: A comparative study"
+title: "Management of complex orthodontic cases using aligners: A comparative study."
 authors: "Hamid Syed et al."
 year: 2026
 doi: "10.6026/973206300221429"
