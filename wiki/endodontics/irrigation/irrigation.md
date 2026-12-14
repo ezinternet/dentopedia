@@ -51,7 +51,7 @@ tags: [navigation, category-index, irrigation]
 | [[hatipoglu-2025-irrigation-activation-postoperative-pain-network-meta|Determining the optimal irrigation activation or agitation techniques for postoperative pain control: A network meta-regression of clinical trials]] |
 | [[khoury-2024-endodontic-irrigants-comprehensive-perspective-review|Endodontic irrigants from a comprehensive perspective]] |
 | [[kumar-2023-irrigant-activation-working-length-sr-meta-analysis|Comparative Efficacy of Different Irrigant Activation Techniques for Irrigant Delivery Up to the Working Length of Mature Permanent Teeth: A Systematic Review and Meta-Analysis]] |
-| [[lazaro-2026-laser-activated-irrigation-endodontics-umbrella|Clinical Efficiency of Lasers in Endodontic Treatment of Primary Endodontic Cases: An Umbrella Review of Systematic Reviews.]] |
+| [[duarte-2026-laser-activated-irrigation-endodontics-umbrella|Clinical Efficiency of Lasers in Endodontic Treatment of Primary Endodontic Cases: An Umbrella Review of Systematic Reviews.]] |
 | [[lim-2020-qmix-antibacterial-e-faecalis-sr|Antibacterial effect of QMix on Enterococcus faecalis: a systematic review]] |
 | [[llena-2020-outcome-root-canal-treatments-provided|Outcome of Root Canal Treatments Provided by Endodontic Postgraduate Students. A Retrospective Study]] |
 | [[marques-2025-irrigation-protocols-coronal-dentin-composition|Advancing Adhesive Strategies for Endodontically Treated Teeth—Part I: Impact of Endodontic Irrigation Protocols on the Chemical Composition and Structural Integrity of Coronal Dentin]] |
