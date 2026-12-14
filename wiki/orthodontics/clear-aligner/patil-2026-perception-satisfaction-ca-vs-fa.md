@@ -1,5 +1,5 @@
 ---
-title: "Perception and satisfaction: clear aligners vs fixed appliances 12-month cohort (Patil 2026)"
+title: "Perception and satisfaction in patients using clear aligners versus fixed orthodontic appliances."
 authors: "Patil et al."
 year: 2026
 date: 2026-07-21
