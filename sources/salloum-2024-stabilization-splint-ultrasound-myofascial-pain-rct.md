@@ -1,5 +1,5 @@
 ---
-title: "Effectiveness of Ultrasound Therapy, Stabilization Splint, TheraBite Device, and Masticatory Muscle Exercises in Reducing Pain and Improving Mandibular Mobility in Myofascial Pain Syndrome: A Randomized Controlled Trial"
+title: "Effectiveness of Ultrasound Therapy, TheraBite Device, Masticatory Muscle Exercises, and Stabilization Splint for the Treatment of Masticatory Myofascial Pain: A Randomized Controlled Trial."
 authors: Salloum et al.
 year: 2024
 doi: 10.1002/cre2.921
