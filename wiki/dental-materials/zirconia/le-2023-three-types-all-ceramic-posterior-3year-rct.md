@@ -1,5 +1,5 @@
 ---
-title: "Clinical Outcome of Three Types of Posterior All-Ceramic Crowns (ZC vs ZC-V vs LDS): 3-Year RCT"
+title: "Clinical Outcome of Three Different Types of Posterior All-Ceramic Crowns. A 3-Year Follow-up of a Multicenter, Randomized, Controlled Clinical Trial."
 authors: Le M, Dirawi W, Papia E, Larsson C
 year: 2023
 date: 2023-11-01
