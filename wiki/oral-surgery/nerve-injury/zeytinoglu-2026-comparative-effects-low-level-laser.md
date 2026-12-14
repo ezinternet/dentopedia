@@ -1,5 +1,5 @@
 ---
-title: "Comparative Effects of Low-Level Laser Therapy and Transcutaneous Electrical Nerve Stimulation on Neurosensory Recovery After Trigeminal Nerve Injury"
+title: "Comparative Effects of Low-Level Laser Therapy and Transcutaneous Electrical Nerve Stimulation on Neurosensory Recovery After Trigeminal Nerve Injury: An Exploratory Non-Randomized Clinical Study."
 authors: "Zeytinoğlu M, Savran A, Uludağ B"
 year: 2026
 date: 2026-01-28
