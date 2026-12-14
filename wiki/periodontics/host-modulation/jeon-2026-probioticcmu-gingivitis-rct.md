@@ -1,5 +1,5 @@
 ---
-title: "Clinical Efficacy of the ProbioticCMU in Adults with Gingivitis: A Randomized, Double-Blind, Placebo-Controlled Clinical Trial"
+title: "Clinical Efficacy of the Probiotic Weissella cibaria CMU in Adults with Gingivitis: A Randomized, Double-Blind, Placebo-Controlled Clinical Trial."
 authors: Jeon HW, Yang KI, Yu SJ, Kang MS, Lee WP
 year: 2026
 date: 2026-03-12
