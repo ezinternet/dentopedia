@@ -1,5 +1,5 @@
 ---
-title: "Cellular Basis of Retrodiscal Tissue Remodeling After Disc Displacement (Yuan 2026)"
+title: "Distinct mural cells and fibroblasts drive fibrochondrogenesis in retrodiscal tissue following temporomandibular joint disc displacement."
 authors: "Yuan W, Chen Y, Yan R, Liu W, Wang C, Wang Y, Dai Q, Li W, Zhu M, Chen X, Shi J"
 year: 2026
 date: 2026-02-10
