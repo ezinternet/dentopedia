@@ -1,5 +1,5 @@
 ---
-title: "Single-Visit versus Multiple-Visit Root Canal Treatment: An Umbrella Systematic Review"
+title: "Single-visit versus multiple-visit root canal therapy: Post-endodontic pain outcomes from an umbrella review."
 authors: Gupta R, Abraham D, Ahmad L, Puri A
 year: 2026
 doi: 10.1016/j.jdent.2026.106637
