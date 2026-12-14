@@ -1,5 +1,5 @@
 ---
-title: "Impact of orthodontic appliances on patients' daily lives: a comparison between clear aligners and fixed appliances"
+title: "Impact of orthodontic appliances on patients' daily lives: a comparison between clear aligners and fixed appliances."
 authors: "Oliveira et al."
 year: 2026
 doi: "10.1590/2177-6709.30.5.e252562.oar"
