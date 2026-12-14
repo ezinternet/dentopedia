@@ -1,5 +1,5 @@
 ---
-title: "Influence of Different Multilayer Zirconia Materials on the In Vitro Load-Bearing Capacity of Resin-Bonded Fixed Partial Dentures in the Posterior Region"
+title: "Influence of Different Multilayer Zirconia Materials on the In Vitro Load-Bearing Capacity of Resin-Bonded Fixed Partial Dentures in the Posterior Region."
 authors: Waldecker M, Heller MS, Rues S, Rammelsberg P, Bömicke W
 year: 2026
 doi: 10.1111/jerd.70191
