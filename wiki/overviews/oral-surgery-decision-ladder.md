@@ -112,7 +112,7 @@ PRF: 초기 2–3개월 통증 −66%·연조직 +75%·골충전 +85%, 6개월 �
 | Spine paper | Evidence | Key finding |
 |---|---|---|
 | [[oral-surgery/dinkova-2025-local-hemostasis-oral-surgery-review]] | narrative-review (51편) | 산화셀룰로오스·젤라틴 스폰지 85%↑. 트라넥사민산 50-60%. 피브린 70-90% |
-| [[endodontics/he-2026-hemostatic-agents-periapical-surgery-sr-ma]] | sr+ma (10편 388치, NMA) | **근관외과(periapical surgery) 지혈** — 평균 효능 63±6.6%, 제제 간 global 유의차 없으나 **NMA상 에피네프린·알루미늄 클로라이드(AlCl₃) > 콜라겐**(P<.05); 지혈 효능↔예후 무관, 흡연만 경향성(P=.074) |
+| [[endodontics/genchi-2026-hemostatic-agents-periapical-surgery-sr-ma]] | sr+ma (10편 388치, NMA) | **근관외과(periapical surgery) 지혈** — 평균 효능 63±6.6%, 제제 간 global 유의차 없으나 **NMA상 에피네프린·알루미늄 클로라이드(AlCl₃) > 콜라겐**(P<.05); 지혈 효능↔예후 무관, 흡연만 경향성(P=.074) |
 
 **임상 ladder (지혈)** — [[overviews/drug-clinical-decision-ladder]] 축 3 항응고제 환자 처치도 참조. 본 페이지는 모든 환자 일반 지혈 옵션.
 
@@ -182,7 +182,7 @@ PRF: 초기 2–3개월 통증 −66%·연조직 +75%·골충전 +85%, 6개월 �
 - [[oral-surgery/third-molar/murphy-2022-cooled-saline-irrigation-third-molar-morbidity]] — Evidence-Based Dentistry summary review of a double-blind, split-mouth RCT (48 patients): irrigating with cooled saline (4°C or 10°C) during mandibula … (narrative-review, 2022)
 - [[oral-surgery/third-molar/daly-2022-local-interventions-management-alveolar-osteitis]] — Cochrane SR+MA (49 RCTs, n=6,771): CHX rinse (OR 0.38) and intrasocket gel (OR 0.44) reduce dry socket with moderate certainty; NNT≈7 at 30% baseline prevalence; Alvogyl > ZOE for pain at day 7 (very low certainty). (sr+ma, 2022)
 - [[oral-surgery/third-molar/garola-2021-clinical-management-alveolar-osteitis-systematic]] — SR (17 trials, 39 treatments, 2010–2020): 53.8% of AO treatments met pain-control benchmark (VAS ≤4 by day 2 or ≥85% pain-free by day 7); successful options = intra-alveolar irrigation, Alveogyl, Neocones, SaliCept Patch, LLLT, PRF; heterogeneity prevents ranking. (sr, 2021)
-- [[endodontics/he-2026-hemostatic-agents-periapical-surgery-sr-ma]] — SR+MA (10 studies, 388 teeth, network MA) of hemostatic agents in periapical (endodontic) surgery: mean efficacy 63±6.6%, epinephrine & aluminum chloride > collagen (P<.05); hemostasis unrelated to prognosis; informs hemostasis axis 3. (sr+ma, 2026)
+- [[endodontics/genchi-2026-hemostatic-agents-periapical-surgery-sr-ma]] — SR+MA (10 studies, 388 teeth, network MA) of hemostatic agents in periapical (endodontic) surgery: mean efficacy 63±6.6%, epinephrine & aluminum chloride > collagen (P<.05); hemostasis unrelated to prognosis; informs hemostasis axis 3. (sr+ma, 2026)
 
 ### 신규 추가 (2026-07)
 
