@@ -9,13 +9,13 @@ volume: 83
 issue: 3
 pages: "172-180"
 date: 2022-05-01
-source: goracci-2021-maxillary-second-molar-angulation-normal-occlusion.md
+source: goracci-2022-maxillary-second-molar-angulation-normal-occlusion.md
 category: [orthodontics]
 evidence_level: cross-sectional
 source_collection: pubmed-text
 full_text: false
-text_path: /Users/oracleneo/llm-wiki/papers/goracci-2021-maxillary-second-molar-angulation-normal-occlusion.txt
-text_filename: goracci-2021-maxillary-second-molar-angulation-normal-occlusion.txt
+text_path: /Users/oracleneo/llm-wiki/papers/goracci-2022-maxillary-second-molar-angulation-normal-occlusion.txt
+text_filename: goracci-2022-maxillary-second-molar-angulation-normal-occlusion.txt
 tags:
   - maxillary-second-molar
   - crown-angulation
