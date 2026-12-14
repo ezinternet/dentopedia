@@ -1,5 +1,5 @@
 ---
-title: "The Impact of Mouthwash on the Oropharyngeal Microbiota: OMEGA Trial Substudy (Plummer 2022)"
+title: "The Impact of Mouthwash on the Oropharyngeal Microbiota of Men Who Have Sex with Men: a Substudy of the OMEGA Trial."
 authors: Plummer EL, Maddaford K, Murray GL, Fairley CK, Pasricha S, Mu A, Bradshaw CS, Williamson DA, Chow EPF
 year: 2022
 date: 2022-01-12
