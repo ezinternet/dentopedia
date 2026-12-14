@@ -76,7 +76,7 @@ tags: [navigation, category-index, immediate-implant]
 | [[tonetti-2017-immediate-vs-delayed-implant-timing-rct|Immediate versus delayed implant placement after anterior single tooth extraction: the timing randomized controlled clinical trial]] |
 | [[xing-2024-accuracy-immediate-implantation-digital-guided|The Accuracy of Immediate Implantation Guided by Digital Templates and Potential Influencing Factors: A Systematic Review]] |
 | [[yang-2026-immediate-dental-implants-insights-into|Immediate dental implants: insights into early and late failures from a large-scale Chinese cohort]] |
-| [[yang-2026-immediate-vs-delayed-implants-survival-qol-rct|Yang 2026 — Immediate vs Delayed Implants: Survival, QoL, Patient Satisfaction RCT]] |
+| [[yang-2026-immediate-vs-delayed-implants-survival-qol-rct|Impact of Immediate vs Delayed Dental Implants on Survival, Patient Satisfaction, and Quality of Life.]] |
 
 ## Sub-categories
 
