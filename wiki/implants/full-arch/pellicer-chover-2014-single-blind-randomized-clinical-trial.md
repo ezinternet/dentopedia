@@ -4,14 +4,14 @@ authors: "Pellicer-Chover, Hilario; Peñarrocha-Oltra, David; Bagán, Leticia"
 year: 2014
 date: 2014-05-01
 doi: "10.4317/medoral.19536"
-source: pellicer-chover-2013-single-blind-randomized-clinical-trial.md
+source: pellicer-chover-2014-single-blind-randomized-clinical-trial.md
 category: [implants/full-arch]
 evidence_level: rct
 source_collection: pubmed-text
 pmid: "24316712"
 pmcid: "PMC4048120"
-text_path: /Users/oracleneo/llm-wiki/papers/pellicer-chover-2013-single-blind-randomized-clinical-trial.txt
-text_filename: pellicer-chover-2013-single-blind-randomized-clinical-trial.txt
+text_path: /Users/oracleneo/llm-wiki/papers/pellicer-chover-2014-single-blind-randomized-clinical-trial.txt
+text_filename: pellicer-chover-2014-single-blind-randomized-clinical-trial.txt
 tags: [immediate-implants, delayed-implants, full-arch, mandibular, immediate-loading, RCT, bone-loss, peri-implant-health]
 relations:
   - target: implants/full-arch/malo-2007-all-on-four-immediate-function
