@@ -1,5 +1,5 @@
 ---
-title: "Oral microbiome and gut microbiome of early black stain and dental caries in preschool children"
+title: "Characterization of the oral microbiome and gut microbiome of dental caries and extrinsic black stain in preschool children."
 authors: Zheng L, Cao T, Xiong P, Ma Y, Wei L, Wang J
 year: 2023
 doi: 10.3389/fmicb.2023.1081629
