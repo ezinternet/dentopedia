@@ -57,10 +57,10 @@ tags: [navigation, category-index, oral-microbiology]
 | [[momeni-2024-intraspecies-interactions-streptococcus-mutans|Intraspecies interactions of Streptococcus mutans impact biofilm architecture and virulence determinants in childhood dental caries]] |
 | [[panariello-2025-ecigarettes-oral-microbiota-biofilm-umbrella-review|An Umbrella Review of E-Cigarettes' Impact on Oral Microbiota and Biofilm Buildup]] |
 | [[pignatelli-2020-periodontal-disease-nitric-oxide-blood-pressure|How Periodontal Disease and Presence of Nitric Oxide Reducing Oral Bacteria Can Affect Blood Pressure]] |
-| [[plummer-2022-listerine-mouthwash-oropharyngeal-microbiota|The Impact of Mouthwash on the Oropharyngeal Microbiota: OMEGA Trial Substudy (Plummer 2022)]] |
+| [[plummer-2022-listerine-mouthwash-oropharyngeal-microbiota|The Impact of Mouthwash on the Oropharyngeal Microbiota of Men Who Have Sex with Men: a Substudy of the OMEGA Trial.]] |
 | [[ponde-2021-candida-albicans-biofilms-polymicrobial|Candida albicans Biofilms and Polymicrobial Interactions]] |
 | [[rajasekaran-2024-oral-microbiome-systemic-health-review|Oral Microbiome: A Review of Its Impact on Oral and Systemic Health]] |
-| [[regueira-iglesias-2024-salivary-microbiome-periodontitis-diagnostic|The salivary microbiome as a diagnostic biomarker of periodontitis: a 16S multi-batch study]] |
+| [[regueira-iglesias-2024-salivary-microbiome-periodontitis-diagnostic|The salivary microbiome as a diagnostic biomarker of periodontitis: a 16S multi-batch study before and after the removal of batch effects.]] |
 | [[salah-2025-microbiota-based-therapies-oral-health|Microbiota-based therapies in oral health and disorders]] |
 | [[sedghi-2021-oral-microbiome-key-organisms-networks|The oral microbiome: Role of key organisms and complex networks in oral health and disease]] |
 | [[socransky-1998-microbial-complexes-subgingival-plaque|Microbial complexes in subgingival plaque]] |
