@@ -1,5 +1,5 @@
 ---
-title: "TMJ Ganglion Cyst with Dynamic EAC Obstruction (Akbar 2026)"
+title: "Temporomandibular Joint Ganglion Cyst Causing Dynamic External Auditory Canal Obstruction and Position-Dependent Hearing Loss: A Case Report and Literature Review."
 authors: "Akbar A, Meerza A, Pearl C"
 year: 2026
 date: 2026-05-19
