@@ -1,8 +1,8 @@
 ---
-title: "Prospective Cohort: Immediate Implant in Posterior Compromised Sockets With Reactive Soft Tissue as Primary Wound Closure"
+title: "A prospective cohort study of immediate implant placement into posterior compromised sockets with or without primary wound closure of reactive soft tissue."
 authors: "Liu Y et al."
-year: 2019
-date: 2019-11-22
+year: 2020
+date: 2020-02-01
 doi: "10.1111/cid.12845"
 pmid: "31755640"
 source: liu-2019-reactive-soft-tissue-primary-closure-posterior.md
