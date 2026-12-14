@@ -89,4 +89,4 @@ For **acute postoperative symptom and inflammatory-mediator control** in symptom
 - [[endodontics/irrigation/shunmugavelu-2025-intracanal-medications-periapical-abscess-sr]] — reinforces; intracanal-medication SR where CH is the reference, here benchmarked against LLLT.
 - [[endodontics/irrigation/ardila-2026-intracanal-medicaments-enterococcus-faecalis-sr]] — CH antimicrobial role (the dimension this trial deliberately did not test).
 - [[endodontics/irrigation/wong-2015-treatment-outcomes-single-visit-versus]] — single-visit vs multi-visit framing relevant to LLLT's single-visit positioning.
-- [[endodontics/irrigation/lazaro-2026-laser-activated-irrigation-endodontics-umbrella]] — laser in endodontics (laser-activated irrigation vs photobiomodulation for pain here).
+- [[endodontics/irrigation/duarte-2026-laser-activated-irrigation-endodontics-umbrella]] — laser in endodontics (laser-activated irrigation vs photobiomodulation for pain here).
