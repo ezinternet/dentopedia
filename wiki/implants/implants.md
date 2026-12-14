@@ -35,7 +35,7 @@ tags: [navigation, category-index, implants]
 | Paper |
 |---|
 | [[albrektsson-1981-osseointegrated-titanium-implants-requirements|Osseointegrated Titanium Implants: Requirements for Ensuring a Long-Lasting, Direct Bone-to-Implant Anchorage in Man]] |
-| [[alramli-2025-submerged-transmucosal-gbr-implant|Buccal Bone Dimensional Changes Following Implant Placement and Guided Bone Regeneration With Submerged or Transmucosal Approach: A Cone Beam Computed Tomography Study.]] |
+| [[alramli-2026-submerged-transmucosal-gbr-implant|Buccal Bone Dimensional Changes Following Implant Placement and Guided Bone Regeneration With Submerged or Transmucosal Approach: A Cone Beam Computed Tomography Study.]] |
 | [[an-2017-treatment-dental-implant-displacement-maxillary-sinus|Treatment of dental implant displacement into the maxillary sinus]] |
 | [[andersen-2023-primary-stability-adhesive-cement-oversized|Determining Primary Stability for Adhesively Stabilized Dental Implants]] |
 | [[ayoub-2024-abutment-bending-guide-one-piece-implant|Innovative Approach in Dental Implantology: A Case Study of Abutment Bending Verification Guide for One-Piece Compressive Implants]] |
