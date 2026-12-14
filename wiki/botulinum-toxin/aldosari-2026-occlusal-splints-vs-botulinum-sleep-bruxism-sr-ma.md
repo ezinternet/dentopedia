@@ -73,4 +73,4 @@ The clinical decision algorithm that emerges: choose OS when tooth wear/mechanic
 
 - [[botulinum-toxin/angelo-2026-incobotulinumtoxina-standardized-protocol-myogenous-tmd]] — standardized BoNT-A TMD cohort; individual study type this SR+MA synthesizes
 - [[botulinum-toxin/hira-2026-masseter-botulinum-bruxism-severity-pain-sleep]] — BoNT-A bruxism outcomes (PSQI, BDI); individual prospective supporting evidence
-- [[botulinum-toxin/ergezen-2025-botulinum-toxin-sleep-quality-bruxism]] — BoNT-A sleep quality; individual supporting evidence
+- [[botulinum-toxin/ergezen-2026-botulinum-toxin-sleep-quality-bruxism]] — BoNT-A sleep quality; individual supporting evidence
