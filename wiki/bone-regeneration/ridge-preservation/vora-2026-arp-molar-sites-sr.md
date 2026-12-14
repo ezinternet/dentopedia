@@ -5,7 +5,7 @@ year: 2026
 date: 2026-11-24
 doi: 10.11607/jomi.11561
 pmid: "41061194"
-source: vora-2025-arp-molar-sites-sr.md
+source: vora-2026-arp-molar-sites-sr.md
 category: [bone-regeneration/ridge-preservation]
 evidence_level: sr
 source_collection: pubmed-abstract
