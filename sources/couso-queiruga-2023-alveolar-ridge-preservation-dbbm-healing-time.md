@@ -7,8 +7,8 @@ pmid: "36345818"
 pmcid: "PMC10100450"
 category: bone-regeneration
 source_collection: pubmed-text
-text_path: /Users/oracleneo/llm-wiki/papers/couso-queiruga-2022-alveolar-ridge-preservation-dbbm-healing-time.txt
-text_filename: couso-queiruga-2022-alveolar-ridge-preservation-dbbm-healing-time.txt
+text_path: /Users/oracleneo/llm-wiki/papers/couso-queiruga-2023-alveolar-ridge-preservation-dbbm-healing-time.txt
+text_filename: couso-queiruga-2023-alveolar-ridge-preservation-dbbm-healing-time.txt
 ---
 
 ## Why Ingested
