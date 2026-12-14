@@ -33,15 +33,15 @@ tags: [navigation, category-index, caries]
 | Paper |
 |---|
 | [[ahovuo-saloranta-2017-pit-fissure-sealants-permanent-teeth|Pit and fissure sealants for preventing dental decay in permanent teeth]] |
-| [[al-shareef-2025-black-stain-bacterial-origin-review|Current perspective on dental black stain of bacterial origin]] |
+| [[al-shareef-2025-black-stain-bacterial-origin-review|Current perspective on dental black stain of bacterial origin: A narrative review.]] |
 | [[ancira-gonzalez-2018-white-spot-remineralisation-primary-sr|White Spot Lesion Remineralisation Agents in Primary Teeth: A Systematic Review]] |
 | [[bani-hani-2026-pediatric-zirconia-crowns-luting-agents-rct|Clinical performance of paediatric zirconia crowns cemented with two luting agents: A 36-month split-mouth randomised controlled trial]] |
 | [[banihani-2021-minimal-intervention-primary-teeth-carious-umbrella-review|Minimal intervention dentistry for managing carious lesions into dentine in primary teeth: an umbrella review]] |
 | [[bhandari-2026-saliva-substitute-fluoride-varnish-radiation-caries-rct|A randomized controlled trial comparing the effect of salivary substitute and fluoride varnish on radiation caries in irradiated head and neck cancer patients]] |
-| [[bittar-2026-qlf-niri-proximal-caries-iccms|QLF and NIRI for Proximal Caries Detection Across ICCMS Radiographic Thresholds]] |
+| [[bittar-2026-qlf-niri-proximal-caries-iccms|Comparison of quantitative light-induced fluorescence and near-infrared intraoral scanner imaging for proximal caries across predefined ICCMS radiographic thresholds: a diagnostic accuracy study.]] |
 | [[bourouni-2021-resin-infiltration-white-spot-sr-ma|Efficacy of resin infiltration to mask post-orthodontic or non-post-orthodontic white spot lesions or fluorosis]] |
 | [[butera-2023-zinc-hydroxyapatite-enamel-dentin-remineralization|Biomimetic Action of Zinc Hydroxyapatite on Remineralization of Enamel and Dentin: A Review]] |
-| [[celik-2021-metagenomic-black-stain-permanent-dentition|Metagenomic analysis of black-stained dental plaques in the permanent dentition]] |
+| [[celik-2021-metagenomic-black-stain-permanent-dentition|Metagenomic analysis of black-stained plaques in permanent dentition.]] |
 | [[chavhan-2026-zirconia-vs-ssc-primary-dentition-sr-ma|Clinical efficiency of prefabricated zirconia crowns in primary dentition: A systematic review and meta-analysis]] |
 | [[chen-2026-root-caries-toothpastes-network-meta-analysis|The use of toothpastes containing different active agents in managing root caries: A systematic review with network meta-analysis]] |
 | [[chen-2026-zirconia-strip-crowns-primary-anterior-teeth-sr-ma|Effectiveness of prefabricated zirconia crowns and resin-bonded composite strip crowns in the restoration of pediatric primary anterior teeth: a systematic review and meta-analysis]] |
@@ -68,10 +68,10 @@ tags: [navigation, category-index, caries]
 | [[meyer-lueckel-2019-intervene-root-caries-process-sr-ma|How to Intervene in the Root Caries Process? Systematic Review and Meta-Analyses]] |
 | [[mohamed-2025-conventional-vs-hall-pmc-primary-molars-rct|Conventional versus Hall technique for preformed metal crown restorations of carious primary molars - a randomised controlled trial comparing treatment duration and child and parental perceptions]] |
 | [[mohamed-2026-preformed-metal-crowns-conventional-vs-hall-rct|Treatment outcomes of preformed metal crowns placed with the conventional versus hall techniques: One-year randomized controlled trial results]] |
-| [[mousa-2022-black-stain-caries-children-sr-ma|Black Stain and Dental Caries in Children: A Systematic Review and Meta-Analysis]] |
+| [[mousa-2022-black-stain-caries-children-sr-ma|The association between black stain and lower risk of dental caries in children: a systematic review and meta-analysis.]] |
 | [[moynihan-2016-sugars-dental-caries-threshold-intake|Sugars and Dental Caries: Evidence for Setting a Recommended Threshold for Intake]] |
 | [[muller-bolla-2025-zirconia-vs-ssc-primary-molars-split-mouth-rct|Zirconia Preformed Paediatric Crown Versus Stainless Steel Crown in Primary Molars: A Randomized Controlled Split-Mouth Trial]] |
-| [[rashed-2022-sealant-vs-fluoride-varnish-caries-prevention-sr-ma|Pit and Fissure Sealant versus Fluoride Varnish for the Prevention of Dental Caries in School Children]] |
+| [[rashed-2022-sealant-vs-fluoride-varnish-caries-prevention-sr-ma|Pit and Fissure Sealant versus Fluoride Varnish for the Prevention of Dental Caries in School Children: A Systematic Review and Meta-Analysis.]] |
 | [[schmidt-2024-root-caries-restorative-adhesive-nma|Systematic review and network meta-analysis of restorative therapy and adhesive strategies in root caries lesions]] |
 | [[schwendicke-2015-radiographic-caries-detection-sr-ma|Radiographic Caries Detection: Systematic Review and Meta-Analysis]] |
 | [[schwendicke-2021-cavitated-dentine-carious-lesions-treatment-nma|Interventions for treating cavitated or dentine carious lesions]] |
@@ -82,6 +82,6 @@ tags: [navigation, category-index, caries]
 | [[xie-2023-white-spot-lesion-therapies-sr-nma|Comparison of therapies of white spot lesions: a systematic review and network meta-analysis]] |
 | [[yahya-2026-smoking-induced-changes-saliva-composition-tongue|Smoking-induced changes in saliva composition and tongue coating]] |
 | [[yin-2025-arginine-dentifrice-childhood-caries-rct|Arginine Dentifrices and Childhood Caries Prevention: A Randomized Clinical Trial]] |
-| [[zheng-2023-oral-gut-microbiome-black-stain-caries|Oral microbiome and gut microbiome of early black stain and dental caries in preschool children]] |
+| [[zheng-2023-oral-gut-microbiome-black-stain-caries|Characterization of the oral microbiome and gut microbiome of dental caries and extrinsic black stain in preschool children.]] |
 | [[zheng-2025-silver-diamine-fluoride-vs-varnish-caries-prevention-rct|Randomized Clinical Trial on Caries Prevention of Silver Diamine Fluoride]] |
-| [[zyla-2015-black-stain-dental-caries-review|Black Stain and Dental Caries: A Review]] |
+| [[zyla-2015-black-stain-dental-caries-review|Black stain and dental caries: a review of the literature.]] |
