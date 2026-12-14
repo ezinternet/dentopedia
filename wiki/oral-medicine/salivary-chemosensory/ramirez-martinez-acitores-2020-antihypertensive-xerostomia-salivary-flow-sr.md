@@ -1,5 +1,5 @@
 ---
-title: "Xerostomia and Salivary Flow in Patients Taking Antihypertensive Drugs"
+title: "Xerostomia and Aalivary Flow in Patients Taking Antihypertensive Drugs."
 authors: "Ramírez Martínez-Acitores L et al."
 year: 2020
 date: 2020-04-05
