@@ -1,5 +1,5 @@
 ---
-title: "The Efficacy and Safety of Oral Irrigator on the Control of Dental Plaque and Gingivitis: A Randomized Controlled Trial"
+title: "The Efficacy and Safety of Oral Irrigator on the Control of Dental Plaque and Gingivitis: A Randomized, Single-Blind, Parallel-Group Clinical Trial."
 authors: Ren X, He J, Cheng R, Chen Y, Xiang Y, Zhang Y, et al.
 year: 2023
 doi: 10.3390/ijerph20043726
