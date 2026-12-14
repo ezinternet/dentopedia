@@ -1,5 +1,5 @@
 ---
-title: "Aerosol-generating procedures and associated control/mitigation measures: Position paper from the Canadian Dental Hygienists Association and the American Dental Hygienists' Association"
+title: "Aerosol-generating procedures and associated control/mitigation measures: Position paper from the Canadian Dental Hygienists Association and the American Dental Hygienists' Association."
 authors: "Abdulrahman Ghoneim, Diego Proaño, Harpinder Kaur, Sonica Singhal"
 year: 2024
 doi: ""
