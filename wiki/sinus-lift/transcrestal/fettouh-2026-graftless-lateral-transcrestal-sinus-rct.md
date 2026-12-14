@@ -5,15 +5,15 @@ year: 2026
 date: 2026-01-01
 doi: 10.1111/clr.70055
 journal: Clinical Oral Implants Research 37(1):87-97
-source: fettouh-2025-graftless-lateral-transcrestal-sinus-rct.md
+source: fettouh-2026-graftless-lateral-transcrestal-sinus-rct.md
 category: [sinus-lift/transcrestal]
 evidence_level: rct
 source_collection: pubmed-text
 full_text: false
 pmid: "41074385"
 source_url: https://doi.org/10.1111/clr.70055
-text_path: /Users/oracleneo/llm-wiki/papers/fettouh-2025-graftless-lateral-transcrestal-sinus-rct.txt
-text_filename: fettouh-2025-graftless-lateral-transcrestal-sinus-rct.txt
+text_path: /Users/oracleneo/llm-wiki/papers/fettouh-2026-graftless-lateral-transcrestal-sinus-rct.txt
+text_filename: fettouh-2026-graftless-lateral-transcrestal-sinus-rct.txt
 tags: [transcrestal, lateral-window, graftless, sinus-floor-elevation, ISQ, vertical-bone-gain, marginal-bone-loss, rct]
 relations:
   - type: extends
