@@ -5,13 +5,13 @@ year: 2025
 date: 2025-10-01
 doi: 10.1111/jcpe.70052
 pmid: "41163412"
-source: monje-2025-implant-design-stability-early-healing-rct.md
+source: charoenniwassakul-2025-implant-design-stability-early-healing-rct.md
 category: implants/isq
 evidence_level: rct
 source_collection: pubmed-text
 full_text: false
-text_path: /Users/oracleneo/llm-wiki/papers/monje-2025-implant-design-stability-early-healing-rct.txt
-text_filename: monje-2025-implant-design-stability-early-healing-rct.txt
+text_path: /Users/oracleneo/llm-wiki/papers/charoenniwassakul-2025-implant-design-stability-early-healing-rct.txt
+text_filename: charoenniwassakul-2025-implant-design-stability-early-healing-rct.txt
 tags: [implant-design, ISQ, RFA, stability-dip, early-healing, osseointegration, RCT, tapered, cylindrical, BLX, BL, insertion-torque, IST]
 ---
 
