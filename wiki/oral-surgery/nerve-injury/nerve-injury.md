@@ -63,6 +63,6 @@ tags: [navigation, category-index, nerve-injury]
 | [[thereza-bussolaro-2026-ian-risk-cbct-at-risk-sr-ma|Risk of Postsurgical Inferior Alveolar Nerve Injury in At-Risk Patients Based on Tomographic Imaging Features: Systematic Review and Meta-Analysis]] |
 | [[tojyo-2019-risk-of-lingual-nerve-injuries|Risk of lingual nerve injuries in removal of mandibular third molars: a retrospective case-control study]] |
 | [[yaniv-klein-2026-orthognathic-surgery-nerve-injuries-treatment|Orthognathic surgery-related nerve injuries: analysis and treatment modalities]] |
-| [[zeytinoglu-2026-comparative-effects-low-level-laser|Comparative Effects of Low-Level Laser Therapy and Transcutaneous Electrical Nerve Stimulation on Neurosensory Recovery After Trigeminal Nerve Injury]] |
+| [[zeytinoglu-2026-comparative-effects-low-level-laser|Comparative Effects of Low-Level Laser Therapy and Transcutaneous Electrical Nerve Stimulation on Neurosensory Recovery After Trigeminal Nerve Injury: An Exploratory Non-Randomized Clinical Study.]] |
 | [[zhang-2020-methylcobalamin-plcl-nerve-regeneration-conduit|Methylcobalamin-Loaded PLCL Conduits Facilitate the Peripheral Nerve Regeneration]] |
 | [[zheng-2025-dental-pulp-stem-cells-alleviate|Dental pulp stem cells alleviate Schwann cell pyroptosis via mitochondrial transfer to enhance facial nerve regeneration]] |
