@@ -10,7 +10,7 @@ source_papers:
   - wiki/sinus-lift/transcrestal/stacchi-2022-transcrestal-sinus-complications-low-rbh.md
   - wiki/sinus-lift/transcrestal/duan-2017-graft-free-maxillary-sinus-floor-elevation-sr-ma.md
   - wiki/sinus-lift/transcrestal/al-aroomi-2024-cgf-maxillary-sinus-augmentation-sr.md
-  - wiki/sinus-lift/transcrestal/fettouh-2025-graftless-lateral-transcrestal-sinus-rct.md
+  - wiki/sinus-lift/transcrestal/fettouh-2026-graftless-lateral-transcrestal-sinus-rct.md
   - wiki/sinus-lift/transcrestal/ragher-2026-infrasinus-residual-ridge-height-cbct-indirect-sinus.md
   - wiki/sinus-lift/transcrestal/jia-2025-accuracy-robotic-cais-tsfe-posterior-maxilla.md
   - wiki/sinus-lift/transcrestal/yousry-2025-ozone-gel-osseodensification-transcrestal-sinus-rct.md
@@ -110,7 +110,7 @@ source: synthesis
 > - 술전 콘빔CT (CBCT) 체크리스트 6항목: RBH·격벽·측벽 두께·협구개 폭·막 상태(부종/낭종)·상악동 저형성 (Hypoplasia, MSH); 합병증은 TSFE가 수술 당일만 불리하고 이후 2주는 LSA가 불리 (Farina 2018) — 환자 설명 시 분리 안내.
 > - 단임플란트 대안: RBH 5–7mm에서 짧은 (≤6mm) 임플란트가 표준+거상과 동등하고 MBL이 더 적어 거상 회피 옵션이 된다 (Toledano 2022). **[2026-09-14 신규] Aleman 2025(SR+MA, 7 RCT, ≥5년 추적)**: 단기(Toledano) 데이터를 ≥5년으로 연장해도 단임플란트 vs 거상 생존율 차이 없음(RR 2.37, 95% CI 0.83–6.78, NS) — 그러나 포함 RCT 5/7편이 높은 비뚤림위험; 5년 이상 장기 선택지로 활용은 신중.
 > - **[2026-09-14 신규] CBCT RBH 과소산정 ~1.86 mm**: Ragher 2026(전향 n=50): CBCT 측정 RBH 평균 4.66 mm vs 수술 중 실측 6.50 mm (p<0.001) — CBCT가 체계적으로 ~1.86 mm 과소산정. CBCT상 "경계선(4–5mm)"인 케이스가 실제로는 TSFE 적용 가능 영역(5–7mm)일 수 있음; CBCT 단독으로 TSFE 제외 결정 금지.
-> - **[2026-09-14 신규] 무이식 TSFE = 무이식 측방창, ISQ 동등 (RBH 4–6 mm)**: Fettouh 2025(RCT n=26, 지연식립, 12개월): 무이식 측방창 vs 무이식 경치조골 — 12개월 ISQ 동등(80.92 vs 80.19); 측방창은 동굴 내 수직골 더 많으나(+1.4 mm, p<0.001) 합병증·불편감 증가. RBH 4–6 mm 구간에서 경치조골이 동등 안정성에 낮은 이환율을 달성.
+> - **[2026-09-14 신규] 무이식 TSFE = 무이식 측방창, ISQ 동등 (RBH 4–6 mm)**: Fettouh 2026(RCT n=26, 지연식립, 12개월): 무이식 측방창 vs 무이식 경치조골 — 12개월 ISQ 동등(80.92 vs 80.19); 측방창은 동굴 내 수직골 더 많으나(+1.4 mm, p<0.001) 합병증·불편감 증가. RBH 4–6 mm 구간에서 경치조골이 동등 안정성에 낮은 이환율을 달성.
 > - **[2026-09-14 신규] 격벽 위치(위치)가 존재 이상으로 중요 — 7등급 CBCT 분류**: Turker 2026(CBCT 후향 n=300): 격벽(Septa) 존재 자체보다 위치가 슈나이더막 (Schneiderian Membrane) 천공의 유의한 예측인자(p<0.001); 7등급 방사선학적 위험 분류 제안. 여성 = 중등도 위험 유의 높음. 기존 "격벽 OR >2" 위험 신호에 위치 세분화 추가 필요.
 > - **[2026-09-14 신규] 대천공(>10 mm) 봉합 구출 옵션**: Tian 2026(테크니컬 노트): 고정핀(Tack)으로 고정한 콜라겐 차폐막이 >10 mm 천공을 즉시 봉합 → 1단계로 술식 완료; 기존 "2단계 전환 권장" 알고리듬에 대천공 구출 옵션 추가(이전에는 없던 선택지). 케이스 수준 근거이나 술식 변화에 직접 영향.
 > - **[2026-09-14 신규] 혈소판 생물학적 보조재(PRF/PRGF) 이식재 전환 개선, ISQ·생존율 무영향**: Zhang 2025(SR+MA 16편): PRF/PRGF+DBBM = 신생골+5.92%, 잔류이식재−1.93%(모두 유의); 그러나 즉시 ISQ(RFA)·생존율 무차이(p=0.252). 하위군 분석: PRP 단독은 잔류이식재 감소 효과 없음(PRF/PRGF에 특이적). Almutairi 2025(L-PRF SR+MA 5편)·Motimath 2026(A-PRF RCT) 동일 방향 재확인. 조직학적 개선이 임플란트 부하 결정 변경으로 직결되지 않음.
@@ -186,7 +186,7 @@ CBCT RBH 측정
 
 **[2026-09-14 신규] CBCT RBH 측정 과소산정 주의** [확인]: Ragher 2026(전향 관찰연구, n=50)이 CBCT 계획 RBH(평균 4.66 mm)와 수술 중 CAS kit 실측(평균 6.50 mm) 간 체계적 차이 1.86 mm를 정량화했다. CBCT상 "4–5 mm 경계선" 케이스는 실제 수술 중 측정이 6–7 mm에 해당할 수 있어 **CBCT 단독으로 TSFE 제외 결정은 지나치게 보수적**이다 — 경계선 케이스에서 CBCT 계획 + 수술 중 확인의 이중 검증을 권장.
 
-**[2026-09-14 신규] 무이식 TSFE vs 무이식 측방창 — RBH 4–6 mm 두 술식 ISQ 동등** [확인]: Fettouh 2025(RCT, n=26, 지연식립, RBH 4–6 mm, 12개월): 무이식 측방창(Graftless LSA) vs 무이식 경치조골거상(Graftless TSFE) 비교 — 12개월 임플란트 안정성 지수(Implant Stability Quotient, ISQ) 동등(측방 80.92 vs 경치조골 80.19); 동굴 내 수직골증대는 측방창이 유의하게 큼(3.82 vs 2.42 mm, p<0.001); 합병증·불편감은 측방창이 더 많음. **RBH 4–6 mm 구간에서 경치조골거상이 동등한 임플란트 안정성에 낮은 이환율을 달성**하며, 추가 수직골의 임상적 필요성은 불명확. 이 결과는 Allurkar 2025(in vitro)의 RBH 6–9 mm에서 테이퍼드 매크로 디자인이 ISQ 우위를 보인다는 결과와 함께 읽을 때: 실제 임상에서는 무이식 상태에서도 TSFE가 안전하게 동등 안정성 달성 가능함을 시사([[sinus-lift/lateral/allurkar-2025-implant-stability-residual-bone-macrodesign]], in vitro).
+**[2026-09-14 신규] 무이식 TSFE vs 무이식 측방창 — RBH 4–6 mm 두 술식 ISQ 동등** [확인]: Fettouh 2026(RCT, n=26, 지연식립, RBH 4–6 mm, 12개월): 무이식 측방창(Graftless LSA) vs 무이식 경치조골거상(Graftless TSFE) 비교 — 12개월 임플란트 안정성 지수(Implant Stability Quotient, ISQ) 동등(측방 80.92 vs 경치조골 80.19); 동굴 내 수직골증대는 측방창이 유의하게 큼(3.82 vs 2.42 mm, p<0.001); 합병증·불편감은 측방창이 더 많음. **RBH 4–6 mm 구간에서 경치조골거상이 동등한 임플란트 안정성에 낮은 이환율을 달성**하며, 추가 수직골의 임상적 필요성은 불명확. 이 결과는 Allurkar 2025(in vitro)의 RBH 6–9 mm에서 테이퍼드 매크로 디자인이 ISQ 우위를 보인다는 결과와 함께 읽을 때: 실제 임상에서는 무이식 상태에서도 TSFE가 안전하게 동등 안정성 달성 가능함을 시사([[sinus-lift/lateral/allurkar-2025-implant-stability-residual-bone-macrodesign]], in vitro).
 
 ---
 
@@ -295,7 +295,7 @@ CBCT에서 반드시 확인할 항목 (기존 6항목 → 8항목으로 확장, 
 
 **[2026-11-21] DBBM 장기 흡수 — 불일치 유지**: Mordenfeld 2010(전향, 11.5년 재진입 생검 11개, DBBM 80%+자가골 20%)은 입자 크기·면적이 6개월 생검·미사용 입자와 같아 **임상적으로 의미 있는 흡수 없음**(잔존 DBBM 17.3%)을 보였고, Sartori 2003(증례 1례, Bio-Oss 단독)은 입자 비율이 ~70%→~30%→~13%(8개월→2년→10년)로 **점진 흡수**를 보였다. 이식재 조성·측정법·개인차가 달라 어느 쪽도 일반화 근거가 아니며, 근거 무게는 Mordenfeld(전향 다수 생검)가 더 크다. 임상 함의: DBBM은 "영구 골전도 지지체"에 가깝게 행동한다고 보되 "전혀 흡수 안 됨"으로 단정하지 말 것 — 생존율 중립 결론(§4.1 상단)과는 독립된 조직학 축이다. [확인]
 
-**[2026-11-22] 무이식 측방창 — 수직은 안전, 수평은 ~2 mm 소실**: [[sinus-lift/lateral/wu-2026-the-influence-of-maxillary-lateral]](후향 CBCT, 35상동, 콜라겐 스펀지만 사용, 동시 식립, 6개월)에서 생존율은 100%였고 합병증은 없었다. 그러나 치조골 폭은 10.97 → 8.85 mm로 줄었다(2.08 ± 1.06 mm). 측벽 두께 (Lateral Wall Thickness, LWT)가 1 mm 미만이면 2.45 mm, 1 mm 초과면 1.54 mm가 줄었다(p=0.01). LWT는 폭 변화와 r=−0.47, RBH는 r=−0.36의 상관을 보였다. 무이식 근거(Duan 2017, Fettouh 2025 등)는 주로 수직 골증대와 ISQ를 보기 때문에 이 수평 소실을 측정하지 않는다. **임상 함의 [미검증]**: 측벽이 얇고 RBH가 낮은 부위에서 무이식 측방창을 쓰면 협측 폭이 줄어든다. 이 폭 손실이 보철 출현 윤곽에 미치는 영향을 미리 고려해야 한다. n=35 후향 연구이고 검정력 계산이 없다.
+**[2026-11-22] 무이식 측방창 — 수직은 안전, 수평은 ~2 mm 소실**: [[sinus-lift/lateral/wu-2026-the-influence-of-maxillary-lateral]](후향 CBCT, 35상동, 콜라겐 스펀지만 사용, 동시 식립, 6개월)에서 생존율은 100%였고 합병증은 없었다. 그러나 치조골 폭은 10.97 → 8.85 mm로 줄었다(2.08 ± 1.06 mm). 측벽 두께 (Lateral Wall Thickness, LWT)가 1 mm 미만이면 2.45 mm, 1 mm 초과면 1.54 mm가 줄었다(p=0.01). LWT는 폭 변화와 r=−0.47, RBH는 r=−0.36의 상관을 보였다. 무이식 근거(Duan 2017, Fettouh 2026 등)는 주로 수직 골증대와 ISQ를 보기 때문에 이 수평 소실을 측정하지 않는다. **임상 함의 [미검증]**: 측벽이 얇고 RBH가 낮은 부위에서 무이식 측방창을 쓰면 협측 폭이 줄어든다. 이 폭 손실이 보철 출현 윤곽에 미치는 영향을 미리 고려해야 한다. n=35 후향 연구이고 검정력 계산이 없다.
 
 ### 4.2 차폐막 사용
 
@@ -385,7 +385,7 @@ Molnar 2022는 골개(bone lid) 계열을 콜라겐 막과 무작위로 직접 �
 
 1. **CBCT 사전 평가 8항목** — RBH(±1.86mm 과소산정 주의), 격벽 위치, 측벽 두께, 협구개폭, 막 상태, 저형성 변형, OMC 배액(UPSA 유형), PSAA 직경·위치
 2. **RBH ≥5mm**: TSFE+OD 1순위 (ISQ·합병증 양면 우위) — 단, CBCT 과소산정으로 실제 RBH가 ~1.86mm 더 클 수 있어 경계선 케이스 재확인 필요
-3. **RBH <5mm**: 측방창 거상 + 2단계 protocol; RBH 4–6mm에서 무이식 TSFE는 무이식 측방창과 ISQ 동등 (Fettouh 2025 RCT)
+3. **RBH <5mm**: 측방창 거상 + 2단계 protocol; RBH 4–6mm에서 무이식 TSFE는 무이식 측방창과 ISQ 동등 (Fettouh 2026 RCT)
 4. **이식재**: 종류는 생존율·최종 ISQ에 영향 없음 — 비용·흡수 프로파일로 선택; PRF/PRGF 병용 시 조직전환 개선되나 ISQ·생존율 무영향
 5. **차폐막**: 루틴 사용 근거 없음, 천공 봉합용·연조직 차단용으로 선택 사용; e-PRF 단독도 임상 선택지
 6. **천공**: 봉합 가능하면 결과 동등 — 격벽 위치·측벽 두께·OMC·PSAA 사전 식별이 핵심; 대천공(>10mm)은 고정핀 구출 시도 후 실패 시 2단계 전환
@@ -461,7 +461,7 @@ Molnar 2022는 골개(bone lid) 계열을 콜라겐 막과 무작위로 직접 �
 - [[sinus-lift/lateral/motimath-2026-xenograft-prf-sinus-histomorphometric]] — Split-mouth RCT (30명, 60동): A-PRF+DBBM = 9mo 신생골 42.8% vs 31.2%(p=0.001); 양군 생존 100%. (rct, 2026)
 - [[sinus-lift/lateral/estrin-2025-extended-prf-lateral-window-sinus]] — 전향 케이스 시리즈 (22례/31 임플란트): e-PRF 단독 측창 차폐막 — 전원 생존, 골증대 8.0mm, 천공 1건 처리. (prospective, 2025)
 - [[sinus-lift/lateral/allurkar-2025-implant-stability-residual-bone-macrodesign]] — In vitro (160 소 늑골): RBH 6–9mm에서 테이퍼드 매크로 디자인(TE) ISQ 유의 우위. (in-vitro, 2025)
-- [[sinus-lift/transcrestal/fettouh-2025-graftless-lateral-transcrestal-sinus-rct]] — RCT (n=26, RBH 4–6mm, 지연식립, 12mo): 무이식 측방창 vs 무이식 경치조골 — 12mo ISQ 동등(80.92 vs 80.19); 측방창 수직골 더 많으나 합병증 더 많음. (rct, 2025)
+- [[sinus-lift/transcrestal/fettouh-2026-graftless-lateral-transcrestal-sinus-rct]] — RCT (n=26, RBH 4–6mm, 지연식립, 12mo): 무이식 측방창 vs 무이식 경치조골 — 12mo ISQ 동등(80.92 vs 80.19); 측방창 수직골 더 많으나 합병증 더 많음. (rct, 2025)
 - [[sinus-lift/transcrestal/ragher-2026-infrasinus-residual-ridge-height-cbct-indirect-sinus]] — 전향 관찰 (n=50): CBCT RBH 4.66 mm vs 수술 중 6.50 mm — 체계적 과소산정 1.86mm(p<0.001). (prospective, 2026)
 - [[sinus-lift/transcrestal/jia-2025-accuracy-robotic-cais-tsfe-posterior-maxilla]] — 후향 (n=40): 로봇 CAIS+오스테오톰 TSFE — 각도 편차 1.25°, 천공 2.5%. (retrospective, 2025)
 - [[sinus-lift/transcrestal/yousry-2025-ozone-gel-osseodensification-transcrestal-sinus-rct]] — RCT: 오존 겔 TSFE 보조 vs 무이식 — 골폭·협측판 두께 모두 유의차 없음(음성 결과). (rct, 2025)
