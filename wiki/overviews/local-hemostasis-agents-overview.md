@@ -7,12 +7,12 @@ category: [overviews]
 tags: [hemostasis, hemostatic-agents, tranexamic-acid, oxidized-cellulose, gelatin-sponge, chitosan, fibrin-sealant, epinephrine, aluminum-chloride, extraction-socket, periapical-surgery, anticoagulant, overview]
 source_papers:
   - oral-surgery/dinkova-2025-local-hemostasis-oral-surgery-review
-  - endodontics/he-2026-hemostatic-agents-periapical-surgery-sr-ma
+  - endodontics/genchi-2026-hemostatic-agents-periapical-surgery-sr-ma
   - drug/anticoagulants/al-suliman-2025-surgicel-gelfoam-post-extraction-bleeding-anticoagulant
   - drug/anticoagulants/guardieiro-2023-chitosan-cellulose-hemostasis-dapt-rct
   - drug/anticoagulants/inchingolo-2024-anticoagulation-therapy-dental-practice-sr
   - drug/anticoagulants/bergo-2026-topical-tranexamic-acid-powder-dentistry
-  - drug/anticoagulants/swissdentj-2026-gelatin-sponge-tranexamic-acid-anticoagulated
+  - drug/anticoagulants/octavian-2026-gelatin-sponge-tranexamic-acid-anticoagulated
   - drug/anticoagulants/sitthikornvanich-2026-tranexamic-acid-gauze-hemostatic-oral-surgery
   - drug/anticoagulants/kaya-2025-postoperative-bleeding-pain-doac-extraction
   - drug/anticoagulants/dudek-2026-biphasic-calcium-sulfate-bleeding-anticoagulants
@@ -32,7 +32,7 @@ source: synthesis
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - **중심 명제**: 지혈제는 *무엇을 쓰느냐*보다 *맥락에 맞는 것을 쓰느냐*, 그리고 *아예 쓰느냐*가 먼저다. 위키가 가진 유일한 지혈제 SR+MA(He 2026, 10편·388치, 네트워크 메타분석)에서 6종 제제의 통합 효능은 **63 ± 6.6%**였고 **글로벌 분석에서 제제 간 유의차가 없었다** — 제제 선택은 2차 결정이라는 뜻이다.
+> - **중심 명제**: 지혈제는 *무엇을 쓰느냐*보다 *맥락에 맞는 것을 쓰느냐*, 그리고 *아예 쓰느냐*가 먼저다. 위키가 가진 유일한 지혈제 SR+MA(Genchi 2026, 10편·388치, 네트워크 메타분석)에서 6종 제제의 통합 효능은 **63 ± 6.6%**였고 **글로벌 분석에서 제제 간 유의차가 없었다** — 제제 선택은 2차 결정이라는 뜻이다.
 > - **맥락이 셋이고 답이 다르다**: ① 정상 지혈 발치와 ② 항응고 환자 발치와 ③ 근관외과 골소와(bone crypt). 이 셋을 한 표로 묶으면 틀린다.
 > - **① 정상 발치와**: 봉합 + 거즈 압박 30분이 기본, 산화셀룰로오스(Oxidized Cellulose, Surgicel)·젤라틴 스폰지(Gelatin Sponge, Gelfoam)가 표준 증례의 **85% 이상**을 잡는다. 여기서 제제를 고민할 실익은 거의 없다.
 > - **② 항응고 환자 발치와 — 지렛대는 트라넥삼산(Tranexamic Acid, TXA)이다**: 4.8% 양치액이 출혈을 **50–60%** 줄이고, 국소 도포는 항응고 환자에서 출혈 사건을 **80%** 낮춘다. 제제(드레싱) 선택보다 TXA를 쓰느냐가 효과 크기가 크다.
@@ -50,17 +50,17 @@ source: synthesis
 
 Synthesis of 19 papers on local hemostatic agents in dentistry, spanning three distinct clinical contexts that the literature routinely conflates: the routine extraction socket, the extraction socket under anticoagulation, and the periapical surgical bone crypt.
 
-Agent choice is a second-order decision — the only meta-analysis in this collection (He 2026, 10 RCTs/CCTs, 388 teeth, network MA) found pooled hemostatic efficacy of 63 ± 6.6% with no significant global between-agent difference, and hemostatic efficacy did not predict periapical surgery prognosis; the largest documented effects come from context-appropriate use rather than product selection — tranexamic acid (TXA) reduces bleeding 50–60% as a 4.8% mouthwash and 80% as a topical application in anticoagulated patients, while any conventional socket dressing controls >85% of routine cases.
+Agent choice is a second-order decision — the only meta-analysis in this collection (Genchi 2026, 10 RCTs/CCTs, 388 teeth, network MA) found pooled hemostatic efficacy of 63 ± 6.6% with no significant global between-agent difference, and hemostatic efficacy did not predict periapical surgery prognosis; the largest documented effects come from context-appropriate use rather than product selection — tranexamic acid (TXA) reduces bleeding 50–60% as a 4.8% mouthwash and 80% as a topical application in anticoagulated patients, while any conventional socket dressing controls >85% of routine cases.
 
-Where head-to-head data exist they are small but consistent (chitosan > oxidized cellulose in dual antiplatelet therapy patients, Guardieiro 2023 within-person RCT; oxidized cellulose > gelatin sponge in anticoagulated patients, Al-Suliman 2025 split-mouth; epinephrine and aluminum chloride > collagen in the periapical bone crypt, He 2026 network MA) — none of them large enough to justify strong product advocacy, so cost, availability, and safety profile are legitimate deciding factors.
+Where head-to-head data exist they are small but consistent (chitosan > oxidized cellulose in dual antiplatelet therapy patients, Guardieiro 2023 within-person RCT; oxidized cellulose > gelatin sponge in anticoagulated patients, Al-Suliman 2025 split-mouth; epinephrine and aluminum chloride > collagen in the periapical bone crypt, Genchi 2026 network MA) — none of them large enough to justify strong product advocacy, so cost, availability, and safety profile are legitimate deciding factors.
 
 ## 세줄요약
 
 치과 국소지혈제 19편 종합 — 문헌이 흔히 뒤섞는 세 임상 맥락을 분리한다: ① 통상 발치와, ② 항응고 환자 발치와, ③ 근관외과 골소와(bone crypt).
 
-제제 선택은 2차 결정이다 — 이 모음의 유일한 메타분석(He 2026, 10편 388치, 네트워크 메타분석)에서 통합 효능은 63 ± 6.6%이고 **글로벌 분석상 제제 간 유의차가 없었으며** 지혈 효능이 근관외과 예후를 예측하지도 못했다; 효과 크기가 큰 것은 제품이 아니라 맥락에 맞는 사용이다 — 트라넥삼산(Tranexamic Acid, TXA)은 4.8% 양치액으로 출혈 50–60%, 항응고 환자 국소 도포로 80%를 줄이는 반면, 통상 증례는 어느 드레싱이든 85% 이상 잡힌다.
+제제 선택은 2차 결정이다 — 이 모음의 유일한 메타분석(Genchi 2026, 10편 388치, 네트워크 메타분석)에서 통합 효능은 63 ± 6.6%이고 **글로벌 분석상 제제 간 유의차가 없었으며** 지혈 효능이 근관외과 예후를 예측하지도 못했다; 효과 크기가 큰 것은 제품이 아니라 맥락에 맞는 사용이다 — 트라넥삼산(Tranexamic Acid, TXA)은 4.8% 양치액으로 출혈 50–60%, 항응고 환자 국소 도포로 80%를 줄이는 반면, 통상 증례는 어느 드레싱이든 85% 이상 잡힌다.
 
-Head-to-head 근거는 작지만 일관된다 — 이중항혈소판요법 환자에서 키토산 > 산화셀룰로오스(Guardieiro 2023 within-person RCT), 항응고 환자에서 산화셀룰로오스 > 젤라틴 스폰지(Al-Suliman 2025 분악시험), 근관외과 골소와에서 에피네프린·알루미늄 클로라이드 > 콜라겐(He 2026 네트워크 메타분석) — 어느 것도 강한 제품 권고를 지지할 규모는 아니므로 비용·수급·안전성이 정당한 결정 인자다.
+Head-to-head 근거는 작지만 일관된다 — 이중항혈소판요법 환자에서 키토산 > 산화셀룰로오스(Guardieiro 2023 within-person RCT), 항응고 환자에서 산화셀룰로오스 > 젤라틴 스폰지(Al-Suliman 2025 분악시험), 근관외과 골소와에서 에피네프린·알루미늄 클로라이드 > 콜라겐(Genchi 2026 네트워크 메타분석) — 어느 것도 강한 제품 권고를 지지할 규모는 아니므로 비용·수급·안전성이 정당한 결정 인자다.
 
 ---
 
@@ -80,7 +80,7 @@ Head-to-head 근거는 작지만 일관된다 — 이중항혈소판요법 환�
 | **1차 선택** | 봉합 + 거즈 압박 30분 | **TXA** (제제보다 먼저) | 에피네프린 또는 AlCl₃ |
 | **결과 지표** | 출혈 통제 자체 | 출혈 통제 + 지연출혈(4–7일) | **시야 확보** (예후와 무관) |
 | **근거 최상위** | 서술적 고찰 51편 | 분악 RCT·within-person RCT (각 40명·소규모) | **SR+MA 10편 388치 + NMA** |
-| **핵심 출처** | [[oral-surgery/dinkova-2025-local-hemostasis-oral-surgery-review]] | [[drug/anticoagulants/al-suliman-2025-surgicel-gelfoam-post-extraction-bleeding-anticoagulant]] | [[endodontics/he-2026-hemostatic-agents-periapical-surgery-sr-ma]] |
+| **핵심 출처** | [[oral-surgery/dinkova-2025-local-hemostasis-oral-surgery-review]] | [[drug/anticoagulants/al-suliman-2025-surgicel-gelfoam-post-extraction-bleeding-anticoagulant]] | [[endodontics/genchi-2026-hemostatic-agents-periapical-surgery-sr-ma]] |
 
 > **왜 이 구분이 중요한가.** He 2026이 "지혈 효능은 예후를 예측하지 못한다"고 보고한 것은 **근관외과 맥락 한정**이다. 발치와, 특히 항응고 환자에서는 지혈 실패가 곧 결과(재내원·응급실·수혈)이므로 같은 결론을 옮겨 적용할 수 없다. 반대로 발치와의 "아무 스폰지나 85%" 역시 골소와에는 해당하지 않는다.
 
@@ -101,7 +101,7 @@ Head-to-head 근거는 작지만 일관된다 — 이중항혈소판요법 환�
 | **에피네프린 / AlCl₃** | 콜라겐 대비 우월 (P<.05) | **SR+MA + NMA** | **근관외과 골소와 한정** |
 | **콜라겐 (골소와)** | NMA에서 열위 | SR+MA | 근관외과 2차 |
 
-수치 출처는 [[oral-surgery/dinkova-2025-local-hemostasis-oral-surgery-review]](51편 서술적 고찰)와 [[endodontics/he-2026-hemostatic-agents-periapical-surgery-sr-ma]](SR+MA)이며, head-to-head는 아래 §4.
+수치 출처는 [[oral-surgery/dinkova-2025-local-hemostasis-oral-surgery-review]](51편 서술적 고찰)와 [[endodontics/genchi-2026-hemostatic-agents-periapical-surgery-sr-ma]](SR+MA)이며, head-to-head는 아래 §4.
 
 ---
 
@@ -113,7 +113,7 @@ Head-to-head 근거는 작지만 일관된다 — 이중항혈소판요법 환�
 |---|---|---|---|
 | **4.8% 양치액** | 10 mL × 2분, 1일 4회, 7일 (삼키지 않도록 지도) | SR, 출혈 50–60%↓ — [[drug/anticoagulants/inchingolo-2024-anticoagulation-therapy-dental-practice-sr]] | 기본 1차 |
 | **분쇄정제 분말/페이스트** | 정제 **250–500 mg** 분쇄 + 생리식염수 페이스트 → 흡수성 스폰지에 적셔 발치와 충전 | scoping review 10편, 전부 항응고 **중단 없이** 지혈 성공 — [[drug/anticoagulants/bergo-2026-topical-tranexamic-acid-powder-dentistry]] | 순응도 낮은 환자, 즉시 지혈, 양치액 미비 |
-| **젤라틴 스폰지 + TXA 병용** | 표준 방식 **없음** (동시/순차/불명) | scoping review 16편, 이질성 과다로 프로토콜 제시 불가 — [[drug/anticoagulants/swissdentj-2026-gelatin-sponge-tranexamic-acid-anticoagulated]] | 관행은 흔하나 근거는 "유망" 수준 |
+| **젤라틴 스폰지 + TXA 병용** | 표준 방식 **없음** (동시/순차/불명) | scoping review 16편, 이질성 과다로 프로토콜 제시 불가 — [[drug/anticoagulants/octavian-2026-gelatin-sponge-tranexamic-acid-anticoagulated]] | 관행은 흔하나 근거는 "유망" 수준 |
 | **즉시사용 TXA 거즈** | 2.5%(w/v) ≡ 5%, 1분 내 87% 방출, 180일 안정 | **전임상만** (시험관·건강 지원자 혈액) — [[drug/anticoagulants/sitthikornvanich-2026-tranexamic-acid-gauze-hemostatic-oral-surgery]] | 아직 임상 적용 근거 없음 |
 
 - **분말이 실질적 추가다.** 양치액은 환자 순응도(1일 4회 × 7일)에 성패가 달렸지만, 분말은 술자가 발치와에서 끝낸다. 다만 scoping review라 TXA 단독 효과는 정량화되지 않았다(대개 스폰지·봉합과 병용).
@@ -159,9 +159,9 @@ Head-to-head 근거는 작지만 일관된다 — 이중항혈소판요법 환�
 
 | 주장 | 수준 | 출처 |
 |---|---|---|
-| 제제 간 지혈 효능 차이는 전반적으로 없음 (통합 63±6.6%) | 중간 (SR+MA 10편 388치) | He 2026 |
-| 근관외과: 에피네프린·AlCl₃ > 콜라겐 | 낮음~중간 (NMA, small base) | He 2026 |
-| 근관외과 지혈 효능은 예후와 무관 | 중간 (SR+MA) | He 2026 |
+| 제제 간 지혈 효능 차이는 전반적으로 없음 (통합 63±6.6%) | 중간 (SR+MA 10편 388치) | Genchi 2026 |
+| 근관외과: 에피네프린·AlCl₃ > 콜라겐 | 낮음~중간 (NMA, small base) | Genchi 2026 |
+| 근관외과 지혈 효능은 예후와 무관 | 중간 (SR+MA) | Genchi 2026 |
 | 통상 발치와: 산화셀룰로오스·젤라틴 스폰지 85%↑ | 낮음 (서술적 고찰 51편) | Dinkova 2025 |
 | TXA 양치액 출혈 50–60%↓ | 중간 (SR) | Inchingolo 2024, Dinkova 2025 |
 | TXA 국소 도포 항응고 환자 80%↓ | 낮음 (서술적 고찰) | Dinkova 2025 |
@@ -169,7 +169,7 @@ Head-to-head 근거는 작지만 일관된다 — 이중항혈소판요법 환�
 | 항응고 발치와: Surgicel > Gelfoam | 낮음 (전향 분악 40명) | Al-Suliman 2025 |
 | DAPT: 키토산 > 산화셀룰로오스 | 낮음 (within-person RCT, 효과크기 미보유) | Guardieiro 2023 |
 | TXA 분말(250–500 mg)로 중단 없이 지혈 | 낮음 (scoping review 10편, 단독효과 미정량) | Bergo 2026 |
-| 젤라틴 스폰지+TXA 병용은 표준화 불가 | 낮음 (scoping review 16편) | Swiss Dent J 2026 |
+| 젤라틴 스폰지+TXA 병용은 표준화 불가 | 낮음 (scoping review 16편) | Octavian 2026 |
 | 발생한 PEB의 치료(rescue) 개입 효과 | **RCT 0편** (Cochrane SR, 포함 연구 없음) | Kumbargere 2018 |
 | 국소 지혈 생략 시 DOAC 등급3 출혈 8.1% | 낮음~중간 (맹검 환자-대조 n=430, 개입 배제 설계) | Kaya 2025 |
 | 이상성 황산칼슘·동물 키토산·TXA 거즈 | **권고 근거 아님** (교란·동물·시험관) | Dudek 2026, Tang 2025, Sitthikornvanich 2026 |
@@ -180,7 +180,7 @@ Head-to-head 근거는 작지만 일관된다 — 이중항혈소판요법 환�
 
 ### 맥락별 핵심 근거
 - [[oral-surgery/dinkova-2025-local-hemostasis-oral-surgery-review]] — 서술적 고찰 51편 (1990–2023): 제제별 정량 효능의 주 출처 — 산화셀룰로오스 85%↑, L-PRF 30–50%, TXA 양치 50–60%, 피브린 70–90%, 국소 TXA 80%. (narrative-review, 2025)
-- [[endodontics/he-2026-hemostatic-agents-periapical-surgery-sr-ma]] — SR+MA 10편 388치 + 네트워크 메타분석: 근관외과 6종 제제, 통합 63±6.6%, 제제 간 global 유의차 없음, NMA상 에피네프린·AlCl₃ > 콜라겐, 지혈 효능↔예후 무관. **이 모음의 최상위 근거.** (sr+ma, 2026)
+- [[endodontics/genchi-2026-hemostatic-agents-periapical-surgery-sr-ma]] — SR+MA 10편 388치 + 네트워크 메타분석: 근관외과 6종 제제, 통합 63±6.6%, 제제 간 global 유의차 없음, NMA상 에피네프린·AlCl₃ > 콜라겐, 지혈 효능↔예후 무관. **이 모음의 최상위 근거.** (sr+ma, 2026)
 
 ### 일반 발치와 (루틴)
 - [[oral-surgery/kumbargere-2018-interventions-treating-post-extraction-bleeding]] — Cochrane SR (2018 업데이트): 발생한 발치 후 출혈의 치료 개입(국소 지혈제·봉합·전신 약제·병용)을 평가한 RCT **0편** — rescue 처치는 근거 공백. (sr, 2018)
@@ -193,7 +193,7 @@ Head-to-head 근거는 작지만 일관된다 — 이중항혈소판요법 환�
 ### TXA 제형
 - [[drug/anticoagulants/inchingolo-2024-anticoagulation-therapy-dental-practice-sr]] — SR 25편: TXA 양치액을 1차 국소 지혈제로 규정. (sr, 2024)
 - [[drug/anticoagulants/bergo-2026-topical-tranexamic-acid-powder-dentistry]] — scoping review 10편: 분쇄정제 분말 250–500 mg 페이스트, 전편 항응고 중단 없이 지혈 성공. (sr, 2026)
-- [[drug/anticoagulants/swissdentj-2026-gelatin-sponge-tranexamic-acid-anticoagulated]] — scoping review 16편: 젤라틴 스폰지+TXA 병용, 이질성 과다로 표준 프로토콜 제시 불가. (sr, 2026)
+- [[drug/anticoagulants/octavian-2026-gelatin-sponge-tranexamic-acid-anticoagulated]] — scoping review 16편: 젤라틴 스폰지+TXA 병용, 이질성 과다로 표준 프로토콜 제시 불가. (sr, 2026)
 - [[drug/anticoagulants/kumar-2026-dental-management-hemophilia-sr]] — SR 23편: 혈우병 치과관리에서 TXA(경구·IV·국소)가 응고인자 추가 주사 필요성 감소; 인자교정 표준 30–50%; 침윤마취 안전·IANB는 인자교정 필수. (sr, 2026)
 
 ### 개입 부재의 대조
