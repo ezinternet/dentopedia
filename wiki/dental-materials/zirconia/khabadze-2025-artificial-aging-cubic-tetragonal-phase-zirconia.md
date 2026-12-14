@@ -1,5 +1,5 @@
 ---
-title: "Analysis of the effect of artificial aging on the phase composition of zirconia dominated by the cubic and tetragonal phases with polished and glazed surfaces"
+title: "Analysis of the effect of artificial aging on the phase composition of zirconia dominated by the cubic and tetragonal phases with polished and glazed surfaces: An in vitro study."
 authors: Khabadze Z, Mordanov O, Mehta V, Aggarwal S
 year: 2025
 date: 2025-07-02
