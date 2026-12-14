@@ -1,5 +1,5 @@
 ---
-title: "Effect of Screw Coatings (GapSeal Silicone vs PTFE Tape) on Preload and Removal Torque of Implant-Abutment Screws: A Laboratory Study"
+title: "Preload and Removal Torque of Two Different Prosthetic Screw Coatings-A Laboratory Study."
 authors: Coelho et al.
 year: 2024
 doi: 10.3390/ma17061414
