@@ -36,7 +36,7 @@ tags: [navigation, category-index, dental-anxiety]
 | [[appukuttan-2016-strategies-manage-dental-anxiety-phobia|Strategies to manage patients with dental anxiety and dental phobia: literature review]] |
 | [[ashley-2018-sedation-children-undergoing-dental-treatment|Sedation of children undergoing dental treatment]] |
 | [[barros-padilha-2023-virtual-reality-and-behaviour-management|Virtual reality and behaviour management in paediatric dentistry: a systematic review]] |
-| [[cernega-2022-efficacy-hypnosis-dental-anxiety-phobia|Efficacy of Hypnosis on Dental Anxiety and Phobia: A Systematic Review and Meta-Analysis]] |
+| [[wolf-2022-efficacy-hypnosis-dental-anxiety-phobia|Efficacy of Hypnosis on Dental Anxiety and Phobia: A Systematic Review and Meta-Analysis]] |
 | [[ghobadi-2024-effect-virtual-reality-reducing-patients|The effect of virtual reality on reducing patients' anxiety and pain during dental implant surgery]] |
 | [[jkda-2021-60-1-003|Dental treatment for patients with dental phobia]] |
 | [[melini-2020-conscious-sedation-dental-anxiety-third-molar|Conscious sedation for the management of dental anxiety in third molar extraction surgery: a systematic review]] |
