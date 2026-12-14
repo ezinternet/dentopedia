@@ -1,5 +1,5 @@
 ---
-title: "Efficacy of subgingival irrigation with chemical agents as adjuvants to non-surgical periodontal therapy: a systematic review and meta-analysis"
+title: "Efficacy of subgingival irrigation with chemical agents as adjuvants to non-surgical periodontal therapy: systematic review and meta-analysis."
 authors: da Silveira MI, Maciel CCM, Grant MM, Chapple ILC, De Marco AC, Rovai EDS
 year: 2026
 doi: 10.1007/s00784-026-06909-5
