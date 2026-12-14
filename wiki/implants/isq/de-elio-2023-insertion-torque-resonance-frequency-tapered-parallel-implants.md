@@ -15,7 +15,7 @@ relations:
   - type: reinforces
     target: mourao-2025-tapered-vs-cylindrical-implants-early-healing-rct
   - type: applies-to
-    target: monje-2025-implant-design-stability-early-healing-rct
+    target: charoenniwassakul-2025-implant-design-stability-early-healing-rct
 ---
 
 ## Three-line Summary
@@ -66,5 +66,5 @@ Contrary to the common assumption that tapered geometry produces higher primary 
 | Osstell vs Penguin ISQ (same implants) | Significantly different, P<.001 |
 
 ## Related Papers
-- [[implants/isq/monje-2025-implant-design-stability-early-healing-rct]] — Same core question (tapered vs parallel/cylindrical IT-ISQ relationship) via 8-time-point RCT with a single RFA device (Osstell); de Elío's finding that IT differences here are drilling-protocol-driven (not macrogeometry-driven) is consistent with Monje's finding that higher tapered MIT does not predict higher final ISQ
+- [[implants/isq/charoenniwassakul-2025-implant-design-stability-early-healing-rct]] — Same core question (tapered vs parallel/cylindrical IT-ISQ relationship) via 8-time-point RCT with a single RFA device (Osstell); de Elío's finding that IT differences here are drilling-protocol-driven (not macrogeometry-driven) is consistent with Monje's finding that higher tapered MIT does not predict higher final ISQ
 - [[implants/mourao-2025-tapered-vs-cylindrical-implants-early-healing-rct]] — EBD critical appraisal flagging non-standardized osteotomy preparation as a confounder in tapered-vs-cylindrical stability RCTs; de Elío's differing final drill diameters (3.25 vs 3.4 mm) between arms is a concrete instance of exactly this confound
