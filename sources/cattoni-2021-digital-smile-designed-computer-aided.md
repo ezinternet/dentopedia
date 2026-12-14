@@ -1,6 +1,6 @@
 ---
 doi: "10.3390/ijerph18073449"
-title: "Digital Smile Designed Computer-Aided Surgery versus Traditional Workflow in “All on Four” Rehabilitations: A Randomized Clinical Trial with 4-Years Follow-Up"
+title: "Digital Smile Designed Computer-Aided Surgery versus Traditional Workflow in \"All on Four\" Rehabilitations: A Randomized Clinical Trial with 4-Years Follow-Up."
 authors: ["Cattoni, Francesca", "Chirico, Luca", "Merlone, Alberto", "Manacorda, Michele", "Vinci, Raffaele", "Gherlone, Enrico Felice", "Lukomska-Szymanska, Monika"]
 year: 2021
 journal: "Int J Environ Res Public Health"
