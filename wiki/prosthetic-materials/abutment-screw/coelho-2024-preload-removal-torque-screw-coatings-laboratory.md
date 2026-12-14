@@ -1,5 +1,5 @@
 ---
-title: "GapSeal vs PTFE Tape Screw Coatings: Effect on Preload and Removal Torque (In Vitro)"
+title: "Preload and Removal Torque of Two Different Prosthetic Screw Coatings-A Laboratory Study."
 authors: Coelho et al.
 year: 2024
 date: 2024-03-20
