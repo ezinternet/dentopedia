@@ -1,5 +1,5 @@
 ---
-title: "Air Abrasion as Dentin Pretreatment in NCCLs: 18-Month Split-Mouth RCT"
+title: "Does air abrasion improve the retention of restorations in non-carious cervical lesions? An 18-month split-mouth randomized controlled trial."
 authors: Forville H, Coppla FM, Naupari-Villasante R, Cochinski GD, Szesz AL, Favoreto MW, Matos TP, Loguercio AD, Reis A
 year: 2026
 journal: J Dent
