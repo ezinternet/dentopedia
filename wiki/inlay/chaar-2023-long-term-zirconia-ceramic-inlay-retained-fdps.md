@@ -1,12 +1,12 @@
 ---
-title: "Long-term Zirconia Ceramic IRFDPs: 10-year Clinical Outcome"
+title: "Long-term clinical outcome of three-unit fixed-fixed posterior zirconia ceramic inlay-retained FDPs with a modified design."
 authors: "Chaar MS, Passia N, Becker M, Kern M"
-year: 2023
+year: 2024
 doi: 10.1016/j.jdent.2023.104781
 source: chaar-2023-long-term-zirconia-ceramic-inlay-retained-fdps.md
 category: inlay
 evidence_level: prospective
-date: 2023-11-19
+date: 2024-01-01
 tags: [zirconia, inlay-retained-FDP, IRFDP, long-term, 3Y-TZP, survival-rate, ceramic]
 pmid: "37981045"
 source_collection: pubmed-abstract
