@@ -1,5 +1,5 @@
 ---
-title: "QLF and NIRI for Proximal Caries Detection Across ICCMS Radiographic Thresholds"
+title: "Comparison of quantitative light-induced fluorescence and near-infrared intraoral scanner imaging for proximal caries across predefined ICCMS radiographic thresholds: a diagnostic accuracy study."
 authors: "Bittar A, Alkan E, Kanar Ö, Korkut B, Tağtekin D"
 year: 2026
 date: 2026-05-21
