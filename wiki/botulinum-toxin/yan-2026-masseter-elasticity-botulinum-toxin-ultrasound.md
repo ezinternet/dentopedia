@@ -5,9 +5,9 @@ year: 2026
 date: 2026-03-01
 doi: 10.1007/s00266-025-05462-y
 pmid: "41326742"
-text_path: /Users/oracleneo/llm-wiki/papers/yan-2025-masseter-elasticity-botulinum-toxin-ultrasound.txt
-text_filename: yan-2025-masseter-elasticity-botulinum-toxin-ultrasound.txt
-source: yan-2025-masseter-elasticity-botulinum-toxin-ultrasound.md
+text_path: /Users/oracleneo/llm-wiki/papers/yan-2026-masseter-elasticity-botulinum-toxin-ultrasound.txt
+text_filename: yan-2026-masseter-elasticity-botulinum-toxin-ultrasound.txt
+source: yan-2026-masseter-elasticity-botulinum-toxin-ultrasound.md
 category: [botulinum-toxin]
 evidence_level: prospective
 source_collection: pubmed-text
