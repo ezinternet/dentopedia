@@ -22,7 +22,7 @@ source_wiki:
   - wiki/implants/survival/golobdeeb-2024-effect-of-implant-maintenance-on.md
   - wiki/implants/survival/gong-2025-impact-of-age-related-bone.md
   - wiki/implants/survival/griffin-2025-insights-into-early-and-late.md
-  - wiki/implants/survival/ivnyi-2025-fractal-analysis-as-a-predictor.md
+  - wiki/implants/survival/ivanyi-2025-fractal-analysis-as-a-predictor.md
   - wiki/implants/survival/kang-2019-early-implant-failure-a-retrospective.md
   - wiki/implants/survival/masri-2023-the-effect-of-proton-pump.md
   - wiki/implants/survival/munakata-2024-risk-factors-for-early-implant.md
@@ -85,7 +85,7 @@ The existing EIF overview ([[overviews/early-implant-failure-risk-prevention-ove
 
 | Paper | Window / definition used | Reported EIF |
 |---|---|---|
-| [[implants/survival/ivnyi-2025-fractal-analysis-as-a-predictor]] | loss before loading (no time window) | 24 cases vs 24 controls |
+| [[implants/survival/ivanyi-2025-fractal-analysis-as-a-predictor]] | loss before loading (no time window) | 24 cases vs 24 controls |
 | [[implants/survival/abrishami-2023-analyzing-the-causes-and-frequency]] | about 3–4 months (text also says 3–5) | 4.3% (42/983 implants) |
 | [[implants/survival/gong-2025-impact-of-age-related-bone]] | within 6 months | 66–80 y 14.56%; 51–65 y 0.64% |
 | [[implants/survival/griffin-2025-insights-into-early-and-late]] | within 6 months (EHR) | abstract-level percentages only |
@@ -122,7 +122,7 @@ EIF after lateral augmentation was 13.2% in Jonas 2024, with a bony septum prote
 
 ### 7. Predictors and tools
 
-Fractal dimension and lacunarity showed no group difference (post-hoc power 5.1–42.2%) in [[implants/survival/ivnyi-2025-fractal-analysis-as-a-predictor]]. [[implants/isq/hong-2025-comparative-analysis-of-novel-damping]] compared damping-capacity devices before loading (37 patients, 58 implants) and found strong agreement with the reference device for one device (r = -0.870) and moderate for the other (r = -0.473); this is device agreement, not validated prediction of early failure. [[implants/survival/munakata-2024-risk-factors-for-early-implant]] reviews graft-related risk with figures cited from other studies, and [[implants/survival/rosen-2024-multiple-dental-implant-failures-a]] describes 371 patients with repeated failure (abstract only).
+Fractal dimension and lacunarity showed no group difference (post-hoc power 5.1–42.2%) in [[implants/survival/ivanyi-2025-fractal-analysis-as-a-predictor]]. [[implants/isq/hong-2025-comparative-analysis-of-novel-damping]] compared damping-capacity devices before loading (37 patients, 58 implants) and found strong agreement with the reference device for one device (r = -0.870) and moderate for the other (r = -0.473); this is device agreement, not validated prediction of early failure. [[implants/survival/munakata-2024-risk-factors-for-early-implant]] reviews graft-related risk with figures cited from other studies, and [[implants/survival/rosen-2024-multiple-dental-implant-failures-a]] describes 371 patients with repeated failure (abstract only).
 
 ## Methodology
 
