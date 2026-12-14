@@ -1,8 +1,8 @@
 ---
-title: "Graftless Sinus Floor Elevation Using the Lateral or Transcrestal Approach: RCT, 1-Year"
+title: "Graftless Sinus Floor Elevation Using the Lateral or Transcrestal Approach. A Randomized Clinical Trial With One Year Follow-Up."
 authors: Fettouh AIA, Ghallab NA, Adel N, Nasser R, Gamal N, Samy M, Shemais N
-year: 2025
-date: 2025-10-10
+year: 2026
+date: 2026-01-01
 doi: 10.1111/clr.70055
 journal: Clinical Oral Implants Research 37(1):87-97
 source: fettouh-2025-graftless-lateral-transcrestal-sinus-rct.md
