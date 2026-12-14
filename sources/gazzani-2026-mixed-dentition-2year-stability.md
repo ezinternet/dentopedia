@@ -1,5 +1,5 @@
 ---
-title: "Occlusal Relationships and Dental Changes in Mixed Dentition Patients Treated with Clear Aligners: A 2-Year Follow Up"
+title: "Occlusal Relationships and Dental Changes in Mixed Dentition Patients Treated with Clear Aligners: A 2-Year Follow Up."
 authors: "Gazzani et al."
 year: 2026
 doi: "10.3390/children13020298"
