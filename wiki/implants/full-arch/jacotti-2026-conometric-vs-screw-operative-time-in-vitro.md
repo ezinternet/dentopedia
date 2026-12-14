@@ -1,5 +1,5 @@
 ---
-title: "Comparison Between Screw-Retained and Conometric Technique in Full-Arch Implant Prosthetic Rehabilitation Regarding Operative Time: An In-Vitro Study"
+title: "Comparison between screw-retained and conometric technique in full-arch implant prosthetic rehabilitation regarding operative time needed: an in-vitro study."
 authors: Jacotti P, Cioffi C, Savoldi F, Visconti L, Scazzero N, Dalessandri D
 year: 2026
 date: 2026-08-03
