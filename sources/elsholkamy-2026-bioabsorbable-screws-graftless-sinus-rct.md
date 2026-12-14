@@ -10,7 +10,7 @@ source_collection: pubmed-abstract
 ---
 
 ## Why Ingested
-Graftless 상악동거상술의 공간 유지 문제를 해결하는 신규 RCT로 인제스트. 기존 [[sinus-lift/lateral/fettouh-2025-graftless-lateral-transcrestal-sinus-rct]]는 implant tenting에 의존했는데, 이 논문은 생분해성 스크류를 공간 유지 장치로 사용해 이식재 없이 골형성을 달성 — 조직학적으로 xenograft군과 동등한 신생골 형성률 달성(37.3% vs 35.2%, p=0.324).
+Graftless 상악동거상술의 공간 유지 문제를 해결하는 신규 RCT로 인제스트. 기존 [[sinus-lift/lateral/fettouh-2026-graftless-lateral-transcrestal-sinus-rct]]는 implant tenting에 의존했는데, 이 논문은 생분해성 스크류를 공간 유지 장치로 사용해 이식재 없이 골형성을 달성 — 조직학적으로 xenograft군과 동등한 신생골 형성률 달성(37.3% vs 35.2%, p=0.324).
 
 ## One-line Summary
 RCT (n=14, RBH ≤4mm): graftless lateral sinus lift with bioabsorbable screws (Inion FreedomScrews™) achieved equivalent histomorphometric NBF (37.3% vs 35.2%, p=0.324) compared to xenograft control, despite significantly lower radiographic bone height gain (8.43 vs 12.07mm, p<0.001).
@@ -76,7 +76,7 @@ RCT(n=14, 잔존골 ≤4mm): 생분해성 스크류 공간유지 graftless 상�
 - Future: larger cohorts; longer follow-up; alternative adjunctive stabilization (e.g., PRF + bioabsorbable screws); comparison with implant-tenting graftless
 
 ## 6. Related Work
-- Fettouh 2025: 1-year graftless lateral vs transcrestal RCT, ISQ 80.92 vs 80.19 [[sinus-lift/lateral/fettouh-2025-graftless-lateral-transcrestal-sinus-rct]]
+- Fettouh 2026: 1-year graftless lateral vs transcrestal RCT, ISQ 80.92 vs 80.19 [[sinus-lift/lateral/fettouh-2026-graftless-lateral-transcrestal-sinus-rct]]
 - Kostakis 2025: 8-year graftless prospective, 97.76% success [[sinus-lift/transcrestal/kostakis-2025-graftless-sinus-lift-simultaneous-8year]]
 - Thomas 2026: SR showing xenograft NBF 24.9% but superior volumetric stability [[sinus-lift/lateral/thomas-2026-alloplastic-biologic-grafts-sinus-sr]]
 - Mordenfeld 2014: DBBM vs autogenous 10-year comparison [[sinus-lift/lateral/mordenfeld-2014-msfa-dpbb-autogenous-implants-10year]]
