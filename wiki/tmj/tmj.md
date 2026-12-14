@@ -143,7 +143,7 @@ tags: [navigation, category-index, tmj]
 | [[tesch-2019-effectiveness-dry-needling-local-pressure|Effectiveness of dry needling on the local pressure pain threshold in patients with masticatory myofascial pain. Systematic review and preliminary clinical trial.]] |
 | [[tummings-2023-an-inexpensive-biomechanical-model-to|An Inexpensive Biomechanical Model to Help Teach and Learn Newer Mandible Reduction Techniques]] |
 | [[ustun-2024-dry-needling-cold-spray-stretching-rct|Comparison of Dry Needling and Cold-Spray-Stretching Treatments by Ultrasonography and Electrophysiology: Prospective, Randomized Controlled Trial]] |
-| [[valenzuela-fuenzalida-2026-arthrocentesis-vs-other-modalities-tmd-sr-ma|Effectiveness of arthrocentesis versus other therapeutic modalities in patients with temporomandibular disorders. A systematic review and meta-analysis]] |
+| [[valenzuela-fuenzalida-2026-arthrocentesis-vs-other-modalities-tmd-sr-ma|Effectiveness of arthrocentesis versus other therapeutic modalities in patients with temporomandibular disorders. Systematic review and meta-analysis.]] |
 | [[valesan-2021-tmd-prevalence-sr-ma|Prevalence of temporomandibular joint disorders: a systematic review and meta-analysis]] |
 | [[vazquez-delgado-2010-myofascial-pain-differential-diagnosis-treatment|Myofascial pain associated to trigger points: a literature review. Part 2: differential diagnosis and treatment]] |
 | [[wang-2024-tmj-ovd-elevation-occlusal-loss-rats|Influence on the temporomandibular joint induced by mandibular malpositioning caused by vertical dimension elevation and occlusal loss in adult rats]] |
