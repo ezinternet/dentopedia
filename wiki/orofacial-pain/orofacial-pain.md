@@ -34,7 +34,7 @@ tags: [navigation, category-index, orofacial-pain]
 |---|
 | [[caviedes-bucheli-2025-opioid-system-orthodontic-neurogenic|The role of the endogenous opioid system in modulating orthodontic-induced neurogenic inflammation of the dental pulp: A comprehensive review of the literature]] |
 | [[guan-2025-cerebellin-2-trigeminal-neuropathic-pain|Promoter demethylation of cerebellin 2 by ten-eleven translocation 3 contributes to peripheral sensitization in trigeminal neuropathic pain of mice]] |
-| [[ke-2025-trpc4-trigeminal-neuropathic-pain-mice|TRPC4 Mediates Trigeminal Neuropathic Pain via Ca-ERK/P38-ATF2 Pathway in the Trigeminal Ganglion of Mice]] |
+| [[ke-2025-trpc4-trigeminal-neuropathic-pain-mice|TRPC4 Mediates Trigeminal Neuropathic Pain via Ca(2+)-ERK/P38-ATF2 Pathway in the Trigeminal Ganglion of Mice.]] |
 | [[kim-2024-trigeminal-sensory-system-orofacial-pain|The Trigeminal Sensory System and Orofacial Pain]] |
 | [[korczeniewska-2022-pathophysiology-post-traumatic-trigeminal-neuropathic|Pathophysiology of Post-Traumatic Trigeminal Neuropathic Pain]] |
 | [[melo-carrillo-2017-fremanezumab-adelta-c-meningeal-nociceptors|Fremanezumab—A Humanized Monoclonal Anti-CGRP Antibody—Inhibits Thinly Myelinated (Aδ) But Not Unmyelinated (C) Meningeal Nociceptors]] |
