@@ -1,5 +1,5 @@
 ---
-title: "Comparative Evaluation of the Marginal Fit of Zirconia and Polyetheretherketone Copings Fabricated Using CAD/CAM Technology: A Systematic Review and Meta-Analysis"
+title: "Comparative Evaluation of the Marginal Fit of Zirconia and Polyetheretherketone Copings Fabricated Using Computer-Aided Design and Computer-Aided Manufacturing (CAD/CAM) Technology: A Systematic Review and Meta-Analysis."
 authors: "Harimkar RL, Jaiswal N, Gangurde AP, Chauhan M, Shaikh S, Bhosale S"
 year: 2025
 doi: 10.7759/cureus.96664
