@@ -74,7 +74,7 @@ Repeated ISQ measurement of a specific implant has some diagnostic benefit — h
 - [[implants/isq/gomez-polo-2016-length-diameter-bone-quality-stability]]: independently reported length-null and diameter-relevant ISQ effects; Guler replicates the length-null but the two differ in diameter direction at later timepoints (Gomez-Polo: narrower higher secondary ISQ; Guler: wider higher final ISQ) — mild tension, likely range-dependent.
 - [[implants/isq/vilchez-2025-sla-slactive-split-mouth-rct]]: split-mouth RCT finding no SLA/SLActive ISQ difference at placement or 8 weeks; Guler's transient mid-healing SLActive advantage that washes out by the final measurement is broadly consistent at full-text level.
 - [[implants/isq/huang-2020-isq-clinical-significance-literature-review]]: review ranked implant length/diameter among ISQ factors with limited/inconsistent evidence; Guler's large cohort weights that assessment (length null, diameter significant).
-- [[implants/isq/monje-2025-implant-design-stability-early-healing-rct]]: 8-timepoint early-healing ISQ monitoring; complementary serial-measurement methodology.
+- [[implants/isq/charoenniwassakul-2025-implant-design-stability-early-healing-rct]]: 8-timepoint early-healing ISQ monitoring; complementary serial-measurement methodology.
 
 ## 7. Glossary
 
