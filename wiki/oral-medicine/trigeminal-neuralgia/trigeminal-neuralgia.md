@@ -33,7 +33,7 @@ tags: [navigation, category-index, trigeminal-neuralgia]
 | Paper |
 |---|
 | [[alkhutari-2023-post-traumatic-trigeminal-neuropathy-endodontic-sr|Post-traumatic Trigeminal Neuropathy Associated With Endodontic Therapy: A Systematic Review]] |
-| [[khan-2023-trigeminal-neuralgia-therapeutic-approach-sr|Therapeutic Approach for Trigeminal Neuralgia: A Systematic Review]] |
+| [[rana-2023-trigeminal-neuralgia-therapeutic-approach-sr|Therapeutic Approach for Trigeminal Neuralgia: A Systematic Review]] |
 | [[pan-2025-acupuncture-neuropathic-orofacial-pain-review|The application of acupuncture in the management of neuropathic orofacial pain: a narrative literature review]] |
 | [[villegas-diaz-2024-trigeminal-neuralgia-therapeutic-strategies-restore|Trigeminal Neuralgia: Therapeutic Strategies to Restore Quality of Life]] |
 | [[viscuso-2025-dentist-awareness-post-traumatic-trigeminal-neuropathic-pain-survey|Are dentists aware of post-traumatic trigeminal neuropathic pain? A web-based epidemiological survey]] |
