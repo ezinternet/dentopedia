@@ -31,7 +31,7 @@ source_papers:
   - drug/antibiotics/esposito-2013-antibiotics-dental-implant-placement-cochrane
   - drug/antibiotics/esposito-2026-antibiotics-implant-placement-cochrane-pub5
   - drug/antibiotics/teoh-2021-oral-antibiotic-empirical-acute-dentoalveolar-infections
-  - drug/antibiotics/shamszadeh-2020-antibiotics-postoperative-endodontic-symptoms-sr
+  - drug/antibiotics/shamszadeh-2021-antibiotics-postoperative-endodontic-symptoms-sr
   - drug/antibiotics/ramsey-2022-penicillin-allergy-perioperative-anaphylaxis
   - drug/antibiotics/salgado-peralvo-2021-penicillin-allergy-risk-factor-early-implant-failure
   - drug/antibiotics/salgado-peralvo-2022-consensus-preventive-antibiotic-therapy-dental-implant
@@ -227,7 +227,7 @@ Audit-and-feedback (A&F) interventions reduce inappropriate prescribing by 70% (
 
 ### 4-4. 치근단치주염 (Apical Periodontitis, AP)
 [확인] Mendez-Millan 2024 SR-MA — 치과의사의 AP 항생제 처방 과잉처방률 정량. 비적응 케이스에 광범위 항생제 흔함. **근관치료가 1차** (ESE/AAE 입장). 전신 증상 없는 AP에 항생제는 부적절.
-Shamszadeh 2020 SR+MA (RCT 8편 n=690 통증, 4편 n=149 부종) — 괴사치수 근관치료 후 예방적 경구 항생제는 술후 통증·부종을 유의하게 줄이지 못함 (6–72시간 전 시점). Teoh 2021 SR (8편) — 급성 치조농양 경험적 치료에서 스펙트럼과 무관하게 거의 모든 요법이 임상 성공, **배농·원인 제거가 성패의 주 결정 요인**; 건강한 성인은 좁은 스펙트럼 우선, 배농 가능 시 무항생제 관리도 정당. [확인]
+Shamszadeh 2021 SR+MA (RCT 8편 n=690 통증, 4편 n=149 부종) — 괴사치수 근관치료 후 예방적 경구 항생제는 술후 통증·부종을 유의하게 줄이지 못함 (6–72시간 전 시점). Teoh 2021 SR (8편) — 급성 치조농양 경험적 치료에서 스펙트럼과 무관하게 거의 모든 요법이 임상 성공, **배농·원인 제거가 성패의 주 결정 요인**; 건강한 성인은 좁은 스펙트럼 우선, 배농 가능 시 무항생제 관리도 정당. [확인]
 
 ### 4-5. 치주치료 (SRP) 전신 항생제 보조요법
 [확인] Botelho 2025 우산형 고찰 (44 SR, 221 메타분석, 2024년 3월까지) — 전신 항생제의 통계적으로 강력한 CAL 개선 추정치가 있음:
@@ -359,7 +359,7 @@ GRADE 확실성: 항생제의 감염 예방 효과는 **낮음**, 임플란트 �
 | 단기 DOX 소아 치아 착색 위험 낮음 | 낮음 (SR+MA, 5편, n=162) | Rajan 2025 |
 | 인공관절 루틴 prophylaxis 권고 안 함 | 합의 (narrative + AAOS·ADA 입장) | Vidovic-Juras 2024 |
 | 임플란트 술전 단일 2g 조기 실패 감소 (Cochrane pub5, NNT 19) | 중간 (SR+MA, RCT 15편) | Esposito 2026 |
-| 근관치료 후 예방 항생제 술후 통증·부종 무효 | 중간 (SR+MA, RCT 8편) | Shamszadeh 2020 |
+| 근관치료 후 예방 항생제 술후 통증·부종 무효 | 중간 (SR+MA, RCT 8편) | Shamszadeh 2021 |
 | 급성 치조농양은 배농이 핵심·좁은 스펙트럼 충분 | 낮음~중간 (SR 8편) | Teoh 2021 |
 | 페니실린 알레르기가 임플란트 실패 위험인자라는 단정 불가 | 낮음 (SR, 관찰연구 5편, 교락) | Salgado-Peralvo 2021 |
 | 알레르기 라벨 대부분 오류·세팔로스포린 교차반응 ~3% 이하 | 낮음 (narrative) | Ramsey 2022 |
@@ -376,7 +376,7 @@ GRADE 확실성: 항생제의 감염 예방 효과는 **낮음**, 임플란트 �
 - [[drug/antibiotics/salgado-peralvo-2021-penicillin-allergy-risk-factor-early-implant-failure]] — SR (관찰 5편): Clindamycin 투여 알레르기군 조기 실패 RR 3.84, 그러나 자가보고·교락 (sr, 2021)
 - [[drug/antibiotics/salgado-peralvo-2022-consensus-preventive-antibiotic-therapy-dental-implant]] — SEI 합의 (GRADE): 술전 Amoxicillin 2–3 g, 알레르기 시 Azithromycin 500 mg (consensus, 2022)
 - [[drug/antibiotics/ceccon-chianca-2026-oral-streptococci-ie-prophylaxis-resistance]] — in silico: 구강 연쇄상구균 Amoxicillin 내성 유전자 0건, Azithromycin 24.88%·Doxycycline 16.59% 내성 예측 (in-vitro, 2026)
-- [[drug/antibiotics/shamszadeh-2020-antibiotics-postoperative-endodontic-symptoms-sr]] — SR+MA (RCT 8편): 근관치료 후 예방 항생제 술후 통증·부종 무효 (sr+ma, 2020)
+- [[drug/antibiotics/shamszadeh-2021-antibiotics-postoperative-endodontic-symptoms-sr]] — SR+MA (RCT 8편): 근관치료 후 예방 항생제 술후 통증·부종 무효 (sr+ma, 2020)
 - [[drug/antibiotics/teoh-2021-oral-antibiotic-empirical-acute-dentoalveolar-infections]] — SR (8편): 급성 치조농양 경험적 항생제, 배농이 핵심 (sr, 2021)
 
 ### 신규 ingest cluster — prophylaxis 중단·임플란트·경험적 선택·안전성 (2026-07-15, 4편)
