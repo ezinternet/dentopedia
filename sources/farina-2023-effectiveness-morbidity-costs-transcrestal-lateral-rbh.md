@@ -1,5 +1,5 @@
 ---
-title: "Effectiveness, Morbidity, and Costs of Transcrestal and Lateral Sinus Floor Elevation at Sites with Different Residual Bone Heights: A Re-Analysis of Data from a Parallel-Arm Randomized Trial"
+title: "Effectiveness, Morbidity, and Costs of Transcrestal and Lateral Sinus Floor Elevation at Sites with Different Residual Bone Heights: A Re-Analysis of Data from a Parallel-Arm Randomized Trial."
 authors: Farina R, Franzini C, Minenna L, Trombelli L, Simonelli A
 year: 2023
 doi: 10.11607/jomi.10354
