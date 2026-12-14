@@ -1,5 +1,5 @@
 ---
-title: "Improved access to the bone marrow space by multiple perforations of the alveolar bundle bone after tooth extraction—A case report"
+title: "Improved access to the bone marrow space by multiple perforations of the alveolar bundle bone after tooth extraction-A case report."
 authors: Ulm C, Strbac GD, Stavropoulos A, Esfandeyari A, Dobsak T, Bertl K
 year: 2021
 doi: 10.1002/cre2.474
