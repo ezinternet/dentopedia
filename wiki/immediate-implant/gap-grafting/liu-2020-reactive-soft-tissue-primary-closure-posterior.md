@@ -5,7 +5,7 @@ year: 2020
 date: 2020-02-01
 doi: "10.1111/cid.12845"
 pmid: "31755640"
-source: liu-2019-reactive-soft-tissue-primary-closure-posterior.md
+source: liu-2020-reactive-soft-tissue-primary-closure-posterior.md
 category: immediate-implant/gap-grafting
 evidence_level: prospective
 source_collection: pubmed-abstract
@@ -20,7 +20,7 @@ Prospective cohort (n=33 posterior immediate implants): reactive soft tissue fro
 
 ## Three-line Summary
 
-Liu et al. (2019) conducted a prospective cohort study investigating whether granulation tissue and long junctional epithelium—collectively termed "reactive soft tissue"—from compromised posterior extraction sockets could be harvested and sutured as primary wound closure material for immediate implant placement (IIP), rather than following the conventional protocol of complete debridement. Thirty-three posterior implants were enrolled, with an experimental group (EG) where reactive tissue was elevated and sutured as primary closure and a control group (CG) where reactive tissue was present but insufficient for coverage.
+Liu et al. (2020) conducted a prospective cohort study investigating whether granulation tissue and long junctional epithelium—collectively termed "reactive soft tissue"—from compromised posterior extraction sockets could be harvested and sutured as primary wound closure material for immediate implant placement (IIP), rather than following the conventional protocol of complete debridement. Thirty-three posterior implants were enrolled, with an experimental group (EG) where reactive tissue was elevated and sutured as primary closure and a control group (CG) where reactive tissue was present but insufficient for coverage.
 
 At 6 months, the EG showed less reduction in buccal bone height and less keratinized mucosa (KM) width reduction compared to CG on CBCT and clinical measurement. Implant survival was 100% at 1-year follow-up. Marginal bone levels and soft tissue changes at 1 year were not significantly different between groups.
 
