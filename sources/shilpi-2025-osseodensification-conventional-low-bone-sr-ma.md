@@ -1,5 +1,5 @@
 ---
-title: "Comparing the Efficacy of Osseodensification Over Conventional Drilling Technique on Implant Stability and Bone Density in Low Bone Density Sites: A Systematic Review and Meta-Analysis"
+title: "COMPARING THE EFFICACY OF OSSEODENSIFICATION OVER CONVENTIONAL DRILLING TECHNIQUE ON IMPLANT STABILITY AND BONE DENSITY IN LOW BONE DENSITY SITES: A SYSTEMATIC REVIEW AND META-ANALYSIS."
 authors: Shraddha Shilpi, Monika Bansal, Mahesh Khairnar, Vani Su Gokila, Zainab Akram, M Rashika, Sakshi Agarwal
 year: 2025
 doi: 10.1016/j.jebdp.2025.102132
