@@ -146,7 +146,7 @@ Epidemiology and risk papers (myofascial prevalence 20.6%, masseter stiffness g 
 - **Objective muscle marker:**
   - Masseter shear-wave stiffness is higher in bruxism and myofascial TMD (g 1.485; +6.16 kPa; Naralan 2026).
   - Certainty is very low, I² is about 84%, and there are no reference values. Shear-wave elastography (SWE) is a research or adjunct tool, not a diagnostic test, and palpation-based DC/TMD diagnosis stays the standard.
-  - It complements post-BoNT-A elastography follow-up (Yan 2025).
+  - It complements post-BoNT-A elastography follow-up (Yan 2026).
 - **Genetics:** polymorphism–TMD OR 2.46 (Alshahrani 2024). This is an association, not a predictor. It supports the biopsychosocial susceptibility model in Kapos 2020 and does not justify testing.
 - **Sport:**
   - Athletes do not carry more TMD symptoms than non-athletes (pooled NS).
