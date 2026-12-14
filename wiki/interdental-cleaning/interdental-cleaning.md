@@ -44,7 +44,7 @@ tags: [navigation, category-index, interdental-cleaning]
 | [[mancinelli-lyle-2024-water-flosser-vs-interdental-brush-rct|Efficacy of a water flosser compared to an interdental brush on gingival bleeding and gingival abrasion: A 4 week randomized controlled trial]] |
 | [[min-2024-brushing-flossing-mouthrinsing-plaque-microbiota|Quantitative analysis of the effects of brushing, flossing, and mouthrinsing on supragingival and subgingival plaque microbiota: 12-week clinical trial]] |
 | [[mohapatra-2024-water-flosser-vs-floss-plaque-sr|Comparing the effectiveness of water flosser and dental floss in plaque reduction among adults: A systematic review]] |
-| [[ren-2023-oral-irrigator-plaque-gingivitis-efficacy-safety-rct|The Efficacy and Safety of Oral Irrigator on the Control of Dental Plaque and Gingivitis: A Randomized Controlled Trial]] |
+| [[ren-2023-oral-irrigator-plaque-gingivitis-efficacy-safety-rct|The Efficacy and Safety of Oral Irrigator on the Control of Dental Plaque and Gingivitis: A Randomized, Single-Blind, Parallel-Group Clinical Trial.]] |
 | [[sarkisova-2024-oral-irrigation-devices-scoping-review|Oral Irrigation Devices: A Scoping Review]] |
 | [[sawan-2022-super-floss-water-flosser-orthodontic-rct|Effectiveness of Super Floss and Water Flosser in Plaque Removal for Patients Undergoing Orthodontic Treatment: A Randomized Controlled Trial]] |
 | [[slekovec-2026-legionella-water-flosser-france-case-report|Case of Legionella pneumophila Serogroup 1 Infection Linked to Water Flosser, France]] |
