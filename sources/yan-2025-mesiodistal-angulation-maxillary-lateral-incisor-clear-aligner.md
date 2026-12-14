@@ -1,5 +1,5 @@
 ---
-title: "Mesiodistal angulation change of the maxillary lateral incisor in the extraction treatment by clear aligner- a retrospective cone-beam computed tomography study"
+title: "Mesiodistal angulation change of the maxillary lateral incisor in the extraction treatment by clear aligner- a retrospective cone-beam computed tomography study."
 authors: Mengdie Yan, Longwen He, Wenzhong Zhang, Yueqiang Xie
 year: 2025
 doi: 10.1186/s12903-025-06354-y
