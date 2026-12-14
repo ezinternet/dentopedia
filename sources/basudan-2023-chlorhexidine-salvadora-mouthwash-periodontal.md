@@ -1,5 +1,5 @@
 ---
-title: "Efficacy of 0.12% Chlorhexidine and Salvadora persica-based Mouthwash in Reducing Oral Candida Carriage and Periodontal Inflammation in Cigarette Smokers and Non-smokers after Non-surgical Periodontal Therapy"
+title: "Efficacy of 0.12% Chlorhexidine and Salvadora persica-based Mouthwash in Reducing Oral Candida Carriage and Periodontal Inflammation in Cigarette Smokers and Non-smokers after Non-surgical Periodontal Therapy."
 authors: Basudan AM, Al-Zawawi AS, Divakar DD, Shaheen MY, Aldulaijan HA
 year: 2023
 doi: 10.3290/j.ohpd.b4169713
