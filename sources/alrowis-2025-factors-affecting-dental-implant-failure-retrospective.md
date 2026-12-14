@@ -76,7 +76,7 @@ Clinical implication: patient-specific risk assessment, meticulous surgical tech
 
 ## 6. Related Work
 - [[implants/survival/cobo-vazquez-2018-effect-lack-primary-stability-survival]] — both center on primary stability and implant failure: Cobo-Vázquez (conventional placement, 92 implants without primary stability, 3.26% loss) shows absence of primary stability did not statistically predict loss; AlRowis ranks it second among recorded removal reasons (22.4%) — the "why were they removed" complement to the "did they survive" question.
-- [[implants/survival/galen-2025-implants-without-primary-stability-private-practice]] — companion primary-stability retrospective (97 implants without primary stability, 95.9% success); the survival-side counterpart to AlRowis's removal-reason distribution.
+- [[implants/survival/etezadinia-2025-implants-without-primary-stability-private-practice]] — companion primary-stability retrospective (97 implants without primary stability, 95.9% success); the survival-side counterpart to AlRowis's removal-reason distribution.
 - [[implants/survival/giok-2026-factors-implant-failure-umbrella-review]] — umbrella-level risk-factor synthesis; AlRowis supplies a single-center factor-distribution dataset.
 - [[implants/survival/yari-2023-risk-factors-early-implant-failure]] — retrospective early-failure predictor study (smoking, type IV bone).
 - [[implants/survival/solderer-2019-removal-failed-dental-implants-revisited]] and [[implants/survival/shenoy-2025-dental-implant-failure-retrieval-techniques-scoping]] — the management side (retrieval technique selection) of the removal events this paper enumerates.
