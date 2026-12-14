@@ -1,5 +1,5 @@
 ---
-title: "Pain, oral health-related quality of life, and satisfaction in patients using clear aligners: a cross-sectional study"
+title: "Influence of pain duration and severity on oral health-related quality of life and patient satisfaction during adult treatment with clear aligners."
 authors: "Caldas et al."
 year: 2024
 doi: "10.1186/s40510-024-00514-6"
