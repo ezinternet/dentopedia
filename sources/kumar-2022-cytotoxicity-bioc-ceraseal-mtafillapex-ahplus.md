@@ -1,7 +1,7 @@
 ---
-title: "Cytotoxicity evaluation of Bio-C, CeraSeal, MTA-Fillapex, and AH Plus root canal sealers by microscopic and MTT assay"
+title: "Cytotoxicity evaluation of Bio-C, CeraSeal, MTA - Fillapex, and AH Plus root canal sealers by microscopic and 3-(4, 5 dimethythiazol-2yl)-2, 5-diphenyltetrazolium bromide (MTT) assay."
 authors: Kumar A, Aggarwal A, et al.
-year: 2022
+year: 2023
 doi: 10.4103/jcd.jcd_320_22
 category: [endodontics]
 source_collection: pubmed-text
