@@ -1,5 +1,5 @@
 ---
-title: "OD vs CD SR+MA in Low Bone Density: Bone Density Immediately Significant, ISQ Not (Shilpi 2025)"
+title: "COMPARING THE EFFICACY OF OSSEODENSIFICATION OVER CONVENTIONAL DRILLING TECHNIQUE ON IMPLANT STABILITY AND BONE DENSITY IN LOW BONE DENSITY SITES: A SYSTEMATIC REVIEW AND META-ANALYSIS."
 authors: Shraddha Shilpi, Monika Bansal, Mahesh Khairnar, Vani Su Gokila, Zainab Akram, M Rashika, Sakshi Agarwal
 year: 2025
 date: 2025-03-04
