@@ -8,14 +8,14 @@ category: immediate-implant/gap-grafting
 source_collection: pubmed-abstract
 relations:
   - type: extends
-    target: liu-2019-reactive-soft-tissue-primary-closure-posterior
+    target: liu-2020-reactive-soft-tissue-primary-closure-posterior
 tags: []
 ---
 
 ## Why Ingested
-Liu 2019 전향 코호트의 2년 추적 후속 연구. 기법을 협측골 결손+연조직 결손 동반 부위(Group B)로 확장하고 2년 경과를 보고한다.
+Liu 2020 전향 코호트의 2년 추적 후속 연구. 기법을 협측골 결손+연조직 결손 동반 부위(Group B)로 확장하고 2년 경과를 보고한다.
 기존 overview [[overviews/primary-vs-secondary-implant-healing-closure-overview]]의 반응성 연조직 기법 근거를 강화하며,
-[[immediate-implant/gap-grafting/liu-2019-reactive-soft-tissue-primary-closure-posterior]]의 장기 추적 쌍 논문이다.
+[[immediate-implant/gap-grafting/liu-2020-reactive-soft-tissue-primary-closure-posterior]]의 장기 추적 쌍 논문이다.
 
 ## One-line Summary
 Retrospective cohort (n=32 posterior immediate implants, 2-year): reactive soft tissue primary closure maintained bone/soft tissue levels; KM reduced 0.56 mm in intact-soft-tissue group A vs gained 0.67 mm in both-defect group B (p=0.009).
@@ -48,7 +48,7 @@ The retrospective design without an untreated comparator group remains a fundame
 - Conflicts of interest: not reported in abstract
 
 ## 2. Key Contributions
-- Extends reactive soft tissue primary closure technique (Liu 2019) to sockets with BOTH buccal bone defect AND mucogingival recession (Group B) — more challenging clinical scenario
+- Extends reactive soft tissue primary closure technique (Liu 2020) to sockets with BOTH buccal bone defect AND mucogingival recession (Group B) — more challenging clinical scenario
 - Demonstrates KM gain (+0.67 mm) in Group B (soft+hard defect) vs KM loss in Group A (bone defect only, intact soft tissue)
 - 2-year bone and soft tissue maintenance in both groups
 - Buccal bone dimensional changes at 6 months comparable between groups
