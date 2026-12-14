@@ -19,7 +19,7 @@ relations:
   - type: extends
     target: farina-2018-morbidity-transcrestal-lateral-sinus-floor-elevation
   - type: refines
-    target: fettouh-2025-graftless-lateral-transcrestal-sinus-rct
+    target: fettouh-2026-graftless-lateral-transcrestal-sinus-rct
 ---
 
 ## Three-line Summary
@@ -62,5 +62,5 @@ Re-analysis of a parallel-arm RCT; ITT 29 tSFE and 28 lSFE patients. Within each
 ## Related Papers
 
 - [[sinus-lift/transcrestal/farina-2018-morbidity-transcrestal-lateral-sinus-floor-elevation]] — extends; same trial program, now resolved by RBH stratum.
-- [[sinus-lift/transcrestal/fettouh-2025-graftless-lateral-transcrestal-sinus-rct]] — refines; Fettouh compares the same two approaches (graftless) at RBH 4–6 mm, this adds the <4 mm decision zone.
+- [[sinus-lift/transcrestal/fettouh-2026-graftless-lateral-transcrestal-sinus-rct]] — refines; Fettouh compares the same two approaches (graftless) at RBH 4–6 mm, this adds the <4 mm decision zone.
 - [[sinus-lift/transcrestal/kadkhodazadeh-2024-transcrestal-maxillary-sinus-elevation-sr-ma]] — the transcrestal survival anchor underlying these morbidity-driven choices.
