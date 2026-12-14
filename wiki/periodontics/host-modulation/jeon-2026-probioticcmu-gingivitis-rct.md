@@ -16,7 +16,7 @@ text_filename: jeon-2026-probioticcmu-gingivitis-rct.txt
 tags: [probiotics, gingivitis, periodontal, oral-health, double-blind-rct]
 relations:
   - type: reinforces
-    target: kim-2026-probiotics-nspt-periodontal-db-rct
+    target: lundtorp-olsen-2026-probiotics-nspt-periodontal-db-rct
 ---
 
 ## Three-line Summary
@@ -69,5 +69,5 @@ According to PubMed ([DOI 10.1177/1096620X261430298](https://doi.org/10.1177/109
 
 ## Related Papers
 
-- [[periodontics/host-modulation/kim-2026-probiotics-nspt-periodontal-db-rct]] — sibling 2026 double-blind probiotic RCT, but as an *adjunct to non-surgical periodontal therapy*; reinforces the probiotic-for-periodontal-inflammation signal, with this Jeon trial adding a standalone-supplement design in milder disease.
+- [[periodontics/host-modulation/lundtorp-olsen-2026-probiotics-nspt-periodontal-db-rct]] — sibling 2026 double-blind probiotic RCT, but as an *adjunct to non-surgical periodontal therapy*; reinforces the probiotic-for-periodontal-inflammation signal, with this Jeon trial adding a standalone-supplement design in milder disease.
 - [[periodontics/tsilingaridis-2026-biofilm-induced-gingivitis-children-adolescents]] — biofilm-induced gingivitis in children/adolescents; same gingival-inflammation outcome focus (GI, BOP, plaque) in a younger, non-probiotic context.
