@@ -15,7 +15,7 @@ relations:
   - type: extends
     target: gehrke-2021-healing-chambers-macrogeometry-low-density-drilling
   - type: refines
-    target: bhattacharya-2025-macrogeometry-implant-stability-bone-markers-split-mouth-rct
+    target: chanquini-2025-macrogeometry-implant-stability-bone-markers-split-mouth-rct
 ---
 
 ## Three-line Summary
@@ -91,7 +91,7 @@ LUT: red = lower density, green = intermediate, blue = higher mineralized densit
 
 ## Related Papers
 - [[implants/osteotomy-thermal/gehrke-2021-healing-chambers-macrogeometry-low-density-drilling]] — same first author and same healing-chamber concept, but in vitro only with drilling technique as a variable; this paper extends it by fixing drilling as a constant and adding 21-day in vivo histology plus RGB radiographic density. Not typed `reinforces` — same-author sequence is not independent confirmation.
-- [[implants/isq/bhattacharya-2025-macrogeometry-implant-stability-bone-markers-split-mouth-rct]] — independent human split-mouth RCT of the same healing-chamber geometry (n = 18): lower insertion torque with statistically equivalent ISQ through 90 days. This paper supplies the histologic counterpart and upgrades the endpoint from equivalence to superiority, so the dissociation is better read as "lower torque with better early bone healing" than "lower torque without cost". This is the page that would be cited for the torque ≠ stability claim being refined.
+- [[implants/isq/chanquini-2025-macrogeometry-implant-stability-bone-markers-split-mouth-rct]] — independent human split-mouth RCT of the same healing-chamber geometry (n = 18): lower insertion torque with statistically equivalent ISQ through 90 days. This paper supplies the histologic counterpart and upgrades the endpoint from equivalence to superiority, so the dissociation is better read as "lower torque with better early bone healing" than "lower torque without cost". This is the page that would be cited for the torque ≠ stability claim being refined.
 - [[implants/osteotomy-thermal/tabassum-2021-undersized-axial-compression-primary-stability]] — opposing tradition: ex vivo goat condyles where undersizing raises insertion torque and immediate BIC. Complementary rather than contradictory, because the present finding is at a 21-day healing timepoint and the authors attribute the gain only partly to compression.
 - [[implants/osteotomy-thermal/di-stefano-2018-undersizing-tapping-bic-primary-stability-bovine-histomorphometric]] — same opposing tradition, quantified: undersizing → higher IT → higher immediate BIC, linear relation. Its immediate-mechanical framing is not contradicted by a 21-day healing result.
 - [[implants/isq/heimes-2023-macrogeometry-primary-stability-implants-narrative-review]] — narrative review on how macrogeometry drives primary stability; the review's "macrogeometry is one lever alongside drilling modification" framing is the literature-level version of this paper's design choice to hold drilling constant.
