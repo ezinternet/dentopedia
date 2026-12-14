@@ -1,5 +1,5 @@
 ---
-title: "Pattern of change in force and moment according to amounts of labial tipping and material types of clear aligner: experiment with a six-axis mechanical sensor apparatus"
+title: "Pattern of change in force and moment according to amounts of labial tipping and material types of clear aligner: In vitro experiment with a six-axis mechanical sensor apparatus."
 authors: "Cho Keun-Chul, Yang Il-Hyung, Lee Michael, Kim Ki Beom, Baek Seung-Hak"
 year: 2025
 doi: "10.4041/kjod25.003"
