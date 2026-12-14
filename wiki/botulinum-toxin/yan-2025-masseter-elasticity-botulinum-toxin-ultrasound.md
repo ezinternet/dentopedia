@@ -1,8 +1,8 @@
 ---
-title: "Masseter Muscle Elasticity Changes After BoNT-A Injection: Longitudinal Ultrasound Elastography Study"
+title: "Longitudinal Assessment of Masseter Muscle Elasticity Changes After BoNT-A Injection Using Ultrasound Elastography: A Prospective Self-Controlled Study."
 authors: "Yan M, Luo Y, Wu Q, Zhao M, Qiu Y, Chai H, Jia Y, Yu P, Lu J"
-year: 2025
-date: 2025-12-01
+year: 2026
+date: 2026-03-01
 doi: 10.1007/s00266-025-05462-y
 pmid: "41326742"
 text_path: /Users/oracleneo/llm-wiki/papers/yan-2025-masseter-elasticity-botulinum-toxin-ultrasound.txt
