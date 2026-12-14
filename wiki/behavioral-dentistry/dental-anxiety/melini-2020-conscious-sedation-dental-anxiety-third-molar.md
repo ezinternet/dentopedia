@@ -16,7 +16,7 @@ text_path: /Users/oracleneo/llm-wiki/papers/melini-2020-conscious-sedation-denta
 text_filename: melini-2020-conscious-sedation-dental-anxiety-third-molar.txt
 relations:
   - type: reinforces
-    target: cernega-2022-efficacy-hypnosis-dental-anxiety-phobia
+    target: wolf-2022-efficacy-hypnosis-dental-anxiety-phobia
 tags: [dental-anxiety, conscious-sedation, third-molar-extraction, midazolam, systematic-review, standardized-outcomes]
 ---
 
@@ -64,7 +64,7 @@ Six studies reported some statistically significant anxiety advantage for sedati
 - **Conclusion**: inconclusive and conflicting; no consistent anxiety benefit demonstrable given the lack of standardized outcomes.
 
 ## Related Papers
-- [[behavioral-dentistry/dental-anxiety/cernega-2022-efficacy-hypnosis-dental-anxiety-phobia]] — reinforces: complementary non-pharmacological (hypnosis/behavioral) route to managing dental anxiety, where this SR covers the pharmacological conscious-sedation route.
+- [[behavioral-dentistry/dental-anxiety/wolf-2022-efficacy-hypnosis-dental-anxiety-phobia]] — reinforces: complementary non-pharmacological (hypnosis/behavioral) route to managing dental anxiety, where this SR covers the pharmacological conscious-sedation route.
 - [[behavioral-dentistry/dental-anxiety/pandey-2025-monitoring-patient-anxiety-pain-physiological-rct]] — related: objective/physiological anxiety monitoring, echoing this review's call for standardized objective outcome measures (stress hormones, ANI).
 - [[behavioral-dentistry/dental-anxiety/ashley-2018-sedation-children-undergoing-dental-treatment]] — reinforces; paediatric conscious-sedation Cochrane SR+MA, the age counterpart to this adult third-molar SR.
 - [[behavioral-dentistry/dental-anxiety/appukuttan-2016-strategies-manage-dental-anxiety-phobia]] — related; situates conscious sedation within the broader adult anxiety-management framework.
