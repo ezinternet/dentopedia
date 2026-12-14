@@ -1,5 +1,5 @@
 ---
-title: "IncobotulinumtoxinA Using a Standardized Protocol for Myogenous TMD: 12-Month Retrospective Observational Study"
+title: "Clinical Effectiveness of IncobotulinumtoxinA Using a Standardized Protocol in the Management of Myogenous Temporomandibular Disorders: A 12-Month Retrospective Study."
 authors: "Angelo et al."
 year: 2026
 date: 2026-01-01
