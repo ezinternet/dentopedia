@@ -11,7 +11,7 @@ source_collection: pubmed-abstract
 tags: [TheraCal-LC, pulp-capping, IPC, DPC, calcium-silicate, MTA, Biodentine, VPT, permanent-teeth, sr-ma]
 relations:
   - type: reinforces
-    target: hu-2026-direct-pulp-capping-materials-rct-12mo
+    target: li-2026-direct-pulp-capping-materials-rct-12mo
   - type: reinforces
     target: hatipoglu-2025-direct-pulp-capping-nmr-rct
 ---
@@ -60,6 +60,6 @@ SR+MA; PRISMA 2020; databases: PubMed, Scopus, WoS, CENTRAL (up to August 2025).
 
 ## Related Papers
 
-- [[endodontics/vpt/hu-2026-direct-pulp-capping-materials-rct-12mo]] — 12-month RCT on DPC materials; reinforces
+- [[endodontics/vpt/li-2026-direct-pulp-capping-materials-rct-12mo]] — 12-month RCT on DPC materials; reinforces
 - [[endodontics/vpt/hatipoglu-2025-direct-pulp-capping-nmr-rct]] — DPC with NMR RCT; reinforces
 - [[endodontics/vpt/fasoulas-2023-pulpotomy-direct-pulp-capping-sr-ma]] — broader VPT SR+MA; contextualizes
