@@ -1,8 +1,8 @@
 ---
-title: "Pellicer-Chover 2013 — Single-blind RCT: Immediate vs Delayed Implants for Full-Arch Mandibular Rehabilitation"
+title: "Single-blind randomized clinical trial to evaluate clinical and radiological outcomes after one year of immediate versus delayed implant placement supporting full-arch prostheses."
 authors: "Pellicer-Chover, Hilario; Peñarrocha-Oltra, David; Bagán, Leticia"
-year: 2013
-date: 2013-05-01
+year: 2014
+date: 2014-05-01
 doi: "10.4317/medoral.19536"
 source: pellicer-chover-2013-single-blind-randomized-clinical-trial.md
 category: [implants/full-arch]
