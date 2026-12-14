@@ -34,7 +34,7 @@ tags: [navigation, category-index, osteotomy-thermal]
 |---|
 | [[almo-2025-bone-density-drill-heat-osteotomy|The interactive effect of bone density and drill type on heat generated during drilling of dental implant osteotomy: a single versus sequential drills in vitro experiment]] |
 | [[aquilanti-2023-heat-generation-initial-osteotomy|Heat Generation During Initial Osteotomy for Implant Site Preparation: An In Vitro Measurement Study]] |
-| [[balkanlioglu-2026-osteotomy-depth-diameter-d1-cadcam-temperature|Effect of Osteotomy Depth on Intraosseous Temperature During Implant Drilling: CAD/CAM-Guided Thermocouple Study]] |
+| [[balkanlioglu-2026-osteotomy-depth-diameter-d1-cadcam-temperature|Effect of Osteotomy Depth on Intraosseous Temperature During Implant Drilling: A Standardized CAD/CAM-Guided Thermocouple Study.]] |
 | [[baris-2025-dry-cooling-peltier-osteotomy-heat|Thermal analysis of a dry cooling method in a dental implant drilling procedure: an in vitro randomized study.]] |
 | [[batz-2019-influence-broach-design-bone-friction|The influence of broach design on bone friction and osseodensification in total hip arthroplasty]] |
 | [[bento-2023-steel-versus-zirconia-drills-heat|Steel drills versus zirconia drills on heat generation at the surgical site of dental implants: A systematic review and meta-analysis]] |
