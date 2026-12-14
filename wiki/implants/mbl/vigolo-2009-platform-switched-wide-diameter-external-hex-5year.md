@@ -3,7 +3,7 @@ title: "Platform-switched restorations on wide-diameter implants: a 5-year clini
 authors: Vigolo P, Givani A
 year: 2009
 date: 2009-01-01
-doi: 10.1016/s0022-3913(09)60084-6
+doi: null
 pmid: "19344032"
 source: vigolo-2009-platform-switched-wide-diameter-external-hex-5year.md
 category: [implants/mbl]
