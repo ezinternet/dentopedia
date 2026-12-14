@@ -38,7 +38,7 @@ tags: [navigation, category-index, non-surgical-instrumentation]
 | [[choi-2021-clinical-and-microbiological-effects-of|Clinical and microbiological effects of adjunctive local delivery of minocycline (Periocline®) in patients receiving supportive periodontal therapy: a pilot study]] |
 | [[cyris-2024-guided-biofilm-therapy-versus-conventional|Guided biofilm therapy versus conventional protocol—clinical outcomes in non-surgical periodontal therapy]] |
 | [[dang-2024-effect-novel-ergonomic-sheath-dental|Effect of a Novel Ergonomic Sheath on Dental Device-Related Muscle Work, Fatigue and Comfort-A Pilot Clinical Study.]] |
-| [[dasilveira-2026-subgingival-irrigation-chemical-agents-nspt-sr-ma|Efficacy of subgingival irrigation with chemical agents as adjuvants to non-surgical periodontal therapy: a systematic review and meta-analysis]] |
+| [[dasilveira-2026-subgingival-irrigation-chemical-agents-nspt-sr-ma|Efficacy of subgingival irrigation with chemical agents as adjuvants to non-surgical periodontal therapy: systematic review and meta-analysis.]] |
 | [[de-alencar-2019-dental-plaque-disclosing-professional-prophylaxis|Dental Plaque Disclosing as an Auxiliary Method for Professional Dental Prophylaxis in Early Childhood]] |
 | [[deepthi-2020-ozone-therapy-periodontics-meta-analysis|Ozone Therapy in Periodontics: A Meta-analysis]] |
 | [[donertas-2026-gbt-subgingival-debridement-gcf-biomarkers|Analysis of the impact of contemporary subgingival debridement techniques on immunological biomarkers in gingival crevicular fluid]] |
