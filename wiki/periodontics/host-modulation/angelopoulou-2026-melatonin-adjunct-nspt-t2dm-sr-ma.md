@@ -1,5 +1,5 @@
 ---
-title: "Effect of Melatonin as an Adjunct to Non-Surgical Periodontal Therapy on Periodontal and Systemic Outcomes in Patients with Type 2 Diabetes Mellitus: A Systematic Review and Meta-Analysis of RCTs"
+title: "Effect of Melatonin as an Adjunct to NSPT on Periodontal and Systemic Outcomes in Patients with Type 2 Diabetes Mellitus: A Systematic Review and Meta-Analysis of RCTs."
 authors: Thaleia Angelopoulou, Yiorgos A. Bobetsis
 year: 2026
 date: 2026-05-25
