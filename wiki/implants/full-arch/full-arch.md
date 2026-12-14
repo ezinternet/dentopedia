@@ -44,8 +44,8 @@ tags: [navigation, category-index, full-arch]
 | [[brunello-2026-global-consensus-core-outcome-set|1st Global Consensus for Clinical Guidelines: Identifying a Core Outcome Set for Implant Dentistry in Edentulous Maxilla Rehabilitation]] |
 | [[cabbarova-2026-all-on-four-six-framework-fea|All-on-Four vs All-on-Six Framework Materials: FEA Biomechanical Comparison]] |
 | [[cappare-2019-conventional-versus-digital-impressions-for|Conventional versus Digital Impressions for Full Arch Screw-Retained Maxillary Rehabilitations: A Randomized Clinical Trial.]] |
-| [[cattoni-2021-digital-smile-designed-computer-aided|Digital Smile Designed Computer-Aided Surgery versus Traditional Workflow in All-on-4 Rehabilitations: A Randomized Clinical Trial with 4-Years Follow-Up]] |
-| [[chappuis-chocano-2023-cadcam-bar-implant-overdenture-sr-ma|Systematic review and meta-analysis of the clinical performance of implant-supported overdentures retained by CAD-CAM bars]] |
+| [[cattoni-2021-digital-smile-designed-computer-aided|Digital Smile Designed Computer-Aided Surgery versus Traditional Workflow in "All on Four" Rehabilitations: A Randomized Clinical Trial with 4-Years Follow-Up.]] |
+| [[chappuis-chocano-2023-cadcam-bar-implant-overdenture-sr-ma|A systematic review and meta-analysis of the clinical performance of implant-supported overdentures retained by CAD-CAM bars.]] |
 | [[cosola-2026-customized-3d-printed-titanium-subperiosteal-implants-sr-ma|Clinical Outcomes, Survival, and Complications of Customized Computer-Aided Design and Manufacturing 3-Dimensional–Printed Titanium Subperiosteal Implants]] |
 | [[cuello-de-garcia-2026-zirconia-height-cantilever-fracture-in-vitro|Optimizing Strength in Full-Arch Restorations: Height Matters for Cantilevered Zirconia on Titanium Frameworks-An In Vitro Study.]] |
 | [[de-araujo-nobre-2025-mandibular-all-on-four-20-25yr|Immediate full-arch mandibular rehabilitation supported by four implants: A retrospective study with 20 to 25 years of follow-up]] |
@@ -59,13 +59,13 @@ tags: [navigation, category-index, full-arch]
 | [[figueiredo-2025-all-on-four-overview-sr|Rehabilitation of edentulous jaws using the 'All-on-Four' treatment concept: an overview of systematic reviews]] |
 | [[fiorellini-2026-global-consensus-edentulous-maxilla-group3|Consensus Report of Group 3 of the 1st Global Consensus for Clinical Guidelines for the Rehabilitation of the Edentulous Maxilla: Advanced Diagnostic Imaging, Augmentation Techniques, and Management of Complications]] |
 | [[francisco-2026-implant-number-full-arch-maxilla-pro|Patient- and Clinician-Reported Outcomes and Outcome Measures Evaluating Maxillary Full Arch Fixed Prostheses Supported by Different Numbers of Implants: A Systematic Review]] |
-| [[gaonkar-2021-survival-rates-of-axial-and|Survival Rates of Axial and Tilted Implants in the Rehabilitation of Edentulous Jaws Using the All-on-Four Concept: A Systematic Review]] |
+| [[gaonkar-2021-survival-rates-of-axial-and|Survival rates of axial and tilted implants in the rehabilitation of edentulous jaws using the All-on-four™ concept: A systematic review.]] |
 | [[garza-2026-arch-morphology-marginal-bone-remodeling|Arch- and Morphology-Related Variation in Early Marginal Bone Remodeling of Monolithic Zirconia Full-Arch Prostheses: An Exploratory Prospective Cohort Study]] |
 | [[gianfreda-2025-trans-sinus-full-arch-sr-ma|Indications, techniques and complications associated with full-arch rehabilitation using trans-sinus implants: A systematic review and prevalence meta-analysis]] |
 | [[gracher-2021-full-arch-rehabilitation-in-patients|Full arch rehabilitation in patients with atrophic upper jaws with zygomatic implants: a systematic review.]] |
 | [[grandi-2025-zygomatic-hybrid-full-arch-1yr|Hybrid Full-Arch Rehabilitation Using Conventional And Zygomatic Implants: A Short-Term Retrospective Analysis]] |
 | [[huber-2026-all-on-four-sr-management-complications|All-on-Four Rehabilitation: A Systematic Review of Clinical Management, Workflow and Complications]] |
-| [[jacotti-2026-conometric-vs-screw-operative-time-in-vitro|Comparison Between Screw-Retained and Conometric Technique in Full-Arch Implant Prosthetic Rehabilitation Regarding Operative Time: An In-Vitro Study]] |
+| [[jacotti-2026-conometric-vs-screw-operative-time-in-vitro|Comparison between screw-retained and conometric technique in full-arch implant prosthetic rehabilitation regarding operative time needed: an in-vitro study.]] |
 | [[kern-2018-single-implants-edentulous-mandible-immediate|Single Mandibular Midline Implants — Immediate vs Delayed Loading: A Randomized Controlled Trial]] |
 | [[kernen-gintaute-2026-digital-workflow-for-implant-supported|Digital workflow for implant-supported restorations in the mandible including reverse scan bodies: a feasibility study]] |
 | [[koyama-2025-single-vs-two-implant-mandibular-overdenture-sr-ma|Single versus two implant-supported mandibular overdentures: a systematic review and meta-analysis of implant survival and prosthetic complications]] |
