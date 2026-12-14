@@ -87,4 +87,4 @@ Failed implants: osseointegration failure at 17 days (hypertension, hyperlipidae
 - [[implants/park-2025-ari-implant-severely-resorbed-ridges]] - ARi case report (2 patients), extended here to a 117-implant cohort.
 - [[implants/survival/hassan-2023-basal-implant-condensing-osteitis-hyperdense-mandibular]] - basal implant in dense mandibular bone.
 - [[implants/mbl/malak-2024-implant-failure-marginal-bone-loss]] - MBL and failure.
-- [[implants/survival/galen-2025-implants-without-primary-stability-private-practice]] - survival cohort and primary stability.
+- [[implants/survival/etezadinia-2025-implants-without-primary-stability-private-practice]] - survival cohort and primary stability.
