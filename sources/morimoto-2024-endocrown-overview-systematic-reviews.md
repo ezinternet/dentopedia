@@ -1,7 +1,7 @@
 ---
-title: "One-piece endodontic crowns in posterior teeth: An overview of systematic reviews"
+title: "One-piece endodontic crowns in posterior teeth: An overview of systematic reviews."
 authors: "Morimoto S, Arakaki Y, Raggio DP, Özcan M"
-year: 2024
+year: 2025
 doi: 10.1016/j.prosdent.2024.09.001
 pmid: "39384464"
 category: inlay
