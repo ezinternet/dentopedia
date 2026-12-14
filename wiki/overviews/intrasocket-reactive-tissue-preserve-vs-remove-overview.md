@@ -23,7 +23,7 @@ tags: [intrasocket-reactive-tissue, reactive-soft-tissue, socket-seal, socket-de
 > - **그러나 "보존하면 골이 더 남는다"는 일반 명제는 지지되지 않는다**: RCT에서 GBR vs 콜라겐 기질 소켓씰은 수평 폭경 소실(약 −2.2 mm)을 **둘 다** 막지 못했고, 임플란트 식립 시 열개 (dehiscence)는 GBR 57% vs 소켓씰 64% vs 대조 85% (p=0.03)로 GBR이 우월했다 (MacBeth 2022, n=42, 전방 상악).
 > - **대체재 쪽 근거도 자가 연조직을 1순위로 둔다**: 밀봉재 NMA(12 RCT, 312 부위)에서 자가 연조직 이식(결합조직이식/유리치은이식)이 수평 보존 SUCRA 1위 — 단 공여부 이환 때문에 후방부에서는 콜라겐막·d-PTFE와 등가로 취급된다 (Del Fabbro 2022).
 > - **심미부 소켓씰 술식 우월성은 아직 없음**: SR+MA+시험순차분석 (Trial Sequential Analysis, TSA)에서 술식 간 우월성 주장은 근거 불충분 (Lopez-Pacheco 2021).
-> - **조직은 "반응성"과 "감염성"을 구분해야 한다**: 보존 근거는 전부 *손상된 소켓*(골결손·제4형·치수/치근단 병소: Liu 2019 n=33, Liu 2022 n=32, Jiang 2024, Li 2026)에서 나왔고, **온전한 청결 소켓만을 대상으로 한 연구는 없다** — 사용자 질문의 핵심 공백.
+> - **조직은 "반응성"과 "감염성"을 구분해야 한다**: 보존 근거는 전부 *손상된 소켓*(골결손·제4형·치수/치근단 병소: Liu 2020 n=33, Liu 2022 n=32, Jiang 2024, Li 2026)에서 나왔고, **온전한 청결 소켓만을 대상으로 한 연구는 없다** — 사용자 질문의 핵심 공백.
 > - **즉시식립 개방창에서는 재료 등가**: RST vs 흡수성 콜라겐 스펀지 (Absorbable Collagen Sponge, ACS) — 총 연조직 치유점수·치은 퇴축·수평 골폭 (Horizontal Bone Width, HBW)·변연골소실 (Marginal Bone Level, MBL) 모두 등가, ACS는 색조 우세(p=0.016)·RST는 섬유성 회복 우세(p=0.043) (Deng 2024, 32명/40임플란트).
 > - **결정 ladder**: ① 건강한 육아조직 + 피개 가능 → 보존(자가 밀봉재) ② 화농·낭벽·잔근·이물 → 제거 ③ 정상 경과를 벗어난 비치유 소켓 → 재료 선택이 아니라 **생검 역치**(Ukwas 2024) ④ 피개 불가 → 대체재/open healing.
 > - **근거등급**: 보존의 실행 가능성 🟡 / 조기 연조직 치유 이득 🟡 / 수직 안정성·이식재 잔존 우위 🟠 / "제거가 필수"라는 명제 ⚪(근거 없음, 관행).
@@ -32,7 +32,7 @@ tags: [intrasocket-reactive-tissue, reactive-soft-tissue, socket-seal, socket-de
 
 ## Three-line Summary
 
-Multi-paper synthesis on one decision — whether the tissue that forms or persists inside an extraction socket should be **preserved as an autologous seal** or **debrided** — built from one narrative review (Shehabeldin 2023, Wang group) plus four cohort studies of reactive soft tissue (RST) as a sealing/closure material (Liu 2019 n=33, Liu 2022 n=32, Deng 2024 n=40 implants, Jiang 2024 n=40 completions, Li 2026 n=40 molar sites), read against held socket-seal and GBR evidence (Del Fabbro 2022 NMA, Lopez-Pacheco 2021 SR+MA+TSA, MacBeth 2022 RCT, Vora 2025 molar ARP SR).
+Multi-paper synthesis on one decision — whether the tissue that forms or persists inside an extraction socket should be **preserved as an autologous seal** or **debrided** — built from one narrative review (Shehabeldin 2023, Wang group) plus four cohort studies of reactive soft tissue (RST) as a sealing/closure material (Liu 2020 n=33, Liu 2022 n=32, Deng 2024 n=40 implants, Jiang 2024 n=40 completions, Li 2026 n=40 molar sites), read against held socket-seal and GBR evidence (Del Fabbro 2022 NMA, Lopez-Pacheco 2021 SR+MA+TSA, MacBeth 2022 RCT, Vora 2026 molar ARP SR).
 
 No study in this corpus compares preservation against removal head-to-head: removal is a mechanism/consensus default, while preservation is supported only by cohorts that substitute a manufactured seal (collagen sponge, collagen matrix, GBR) as the comparator — and those cohorts yield a split verdict, with RST superior for early soft-tissue healing (HI 6 vs 7, p=0.003), and in severe molar sockets superior for crestal vertical stability (+0.34 vs −0.88 mm, p=0.023) and graft retention (92.84% vs 68.04%, p=0.003), but no advantage in horizontal width, new-bone proportion, or keratinized mucosa width, while a direct anterior-maxilla RCT finds GBR superior to socket seal for dehiscence (57% vs 85%, p=0.03).
 
@@ -40,7 +40,7 @@ Clinically the question is therefore not "which wins" but "what is lost by keepi
 
 ## 세줄요약
 
-하나의 결정 — 발치와 내에 형성·잔존하는 조직을 **자가 밀봉재로 보존**할지 **기계적 제거 (Debridement)** 할지 — 를 축으로 한 다편 종합: 서술적 리뷰 1편 (Shehabeldin 2023, Wang 그룹) + 반응성 연조직 (Reactive Soft Tissue, RST) 코호트 4편 (Liu 2019 n=33, Liu 2022 n=32, Deng 2024 임플란트 40개, Jiang 2024 완료 40명, Li 2026 대구치 40부위) + 보유 중인 소켓씰·골유도재생술 (Guided Bone Regeneration, GBR) 근거 (Del Fabbro 2022 NMA, Lopez-Pacheco 2021 SR+MA+TSA, MacBeth 2022 RCT, Vora 2025 대구치 ARP SR).
+하나의 결정 — 발치와 내에 형성·잔존하는 조직을 **자가 밀봉재로 보존**할지 **기계적 제거 (Debridement)** 할지 — 를 축으로 한 다편 종합: 서술적 리뷰 1편 (Shehabeldin 2023, Wang 그룹) + 반응성 연조직 (Reactive Soft Tissue, RST) 코호트 4편 (Liu 2020 n=33, Liu 2022 n=32, Deng 2024 임플란트 40개, Jiang 2024 완료 40명, Li 2026 대구치 40부위) + 보유 중인 소켓씰·골유도재생술 (Guided Bone Regeneration, GBR) 근거 (Del Fabbro 2022 NMA, Lopez-Pacheco 2021 SR+MA+TSA, MacBeth 2022 RCT, Vora 2026 대구치 ARP SR).
 
 보존 vs 제거를 직접 비교한 연구는 이 코퍼스에 없음 — 제거는 기전·합의 수준의 관행이고, 보존은 **제조된 대체재를 대조군으로 둔 코호트**로만 지지되며 그 판정도 갈린다: RST는 조기 연조직 치유 (치유지수 6 vs 7, p=0.003)와 중증 대구치 소켓의 치조정 수직 안정성 (+0.34 vs −0.88 mm, p=0.023)·이식재 잔존율 (92.84% vs 68.04%, p=0.003)에서 우월하나, 수평 폭경·신생골 비율·각화점막폭에서는 이득이 없고, 전방 상악 직접 RCT에서는 GBR이 소켓씰보다 열개 (dehiscence) 감소에서 우월하다 (57% vs 85%, p=0.03).
 
@@ -84,7 +84,7 @@ The review's value is therefore **framing, not proof**: it converts "curette the
 
 | Study | Design / n | Socket class | Comparator | What preservation won | Grade |
 |---|---|---|---|---|---|
-| [[immediate-implant/gap-grafting/liu-2019-reactive-soft-tissue-primary-closure-posterior]] | prospective cohort, n=33 IIP | posterior, compromised (caries/periapical) | internal control: tissue present but insufficient to cover | less buccal bone height loss, less KM width reduction at 6 mo; 100% survival at 1 yr | 🟡 |
+| [[immediate-implant/gap-grafting/liu-2020-reactive-soft-tissue-primary-closure-posterior]] | prospective cohort, n=33 IIP | posterior, compromised (caries/periapical) | internal control: tissue present but insufficient to cover | less buccal bone height loss, less KM width reduction at 6 mo; 100% survival at 1 yr | 🟡 |
 | [[immediate-implant/gap-grafting/liu-2022-reactive-soft-tissue-primary-closure-2year]] | retrospective, n=32 IIP, 2 yr | posterior, dual defect (bone ± soft tissue) | group comparison (defect type) | KM −0.56 mm (bone-only) vs +0.67 mm (bone+soft tissue), p=0.009; levels maintained at 2 yr | 🟠 |
 | [[immediate-implant/esthetic-soft-tissue/deng-2024-posterior-open-wound-healing-immediate-implant]] | retrospective, 32 pts / 40 IIP | posterior IIP, open wound | absorbable collagen sponge | tissue colour (ACS better, p=0.016) vs fibrous repair (RST better, p=0.043); otherwise equivalent | 🟠 |
 | [[bone-regeneration/ridge-preservation/jiang-2024-efficacy-reactive-soft-tissue-alveolar]] | prospective cohort, 44 → 40 | bone-deficient sockets, ARP over DBBM | collagen sponge | early healing index 6 vs 7, p=0.003; dimensions/KMW/new bone NS | 🟡 |
@@ -97,11 +97,11 @@ Two structural observations. First, **the comparator changes the answer**: again
 - **Sealing-material ranking favours autologous tissue, at a price.** NMA (12 RCTs, 312 sites) places autologous soft tissue graft at the top of SUCRA for horizontal preservation; collagen membrane, d-PTFE and ADM are mutually indistinguishable; buccal bone >1 mm predicts better outcome regardless of seal ([[bone-regeneration/ridge-preservation/del-fabbro-2022-sealing-materials-post-extraction]]).
 - **The esthetic-zone technique comparison is unresolved.** SR+MA+TSA of 6 RCTs / 135 sockets: FGG without bone fill best for height, collagen matrix vs FGG no clinical difference, and trial sequential analysis says the data are insufficient for superiority claims ([[bone-regeneration/ridge-preservation/lopez-pacheco-2021-socket-seal-surgery-esthetic-zone-sr]]).
 - **GBR vs socket seal, decided on dehiscence.** RCT n=42 anterior maxilla: BARH preservation with GBR +0.07 mm and socket seal +0.65 mm vs control −0.52 mm; horizontal loss identical (~−2.2 mm) in all arms; implant dehiscence GBR 57% / SS 64% / control 85% (p=0.03); SS collagen matrix breakdown 43% ([[bone-regeneration/ridge-preservation/macbeth-2022-alveolar-ridge-preservation-guided-bone-regeneration-socket-seal]]).
-- **Molar ARP is worth doing at all** — advanced augmentation needed in 20.8% of ARP sites vs 47.7% of spontaneous healing ([[bone-regeneration/ridge-preservation/vora-2025-arp-molar-sites-sr]]) — which is precisely the socket class where Li 2026 then asks *which seal*.
+- **Molar ARP is worth doing at all** — advanced augmentation needed in 20.8% of ARP sites vs 47.7% of spontaneous healing ([[bone-regeneration/ridge-preservation/vora-2026-arp-molar-sites-sr]]) — which is precisely the socket class where Li 2026 then asks *which seal*.
 
 ### Axis 4 — The clean-socket gap (the part that answers the original question)
 
-Every preservation cohort in Axis 2 enrolled **damaged** sockets: caries or periapical pathology (Liu 2019), dual bone/soft-tissue defects (Liu 2022), bone deficiency (Jiang 2024), type IV defects (Li 2026). The instrumental papers in this literature line (2009–2012) were explicitly about infected sites with severe bone loss. The corpus therefore contains **no study of tissue management in an intact, non-infected, clean socket** — not even observational. What exists for the clean socket is inference: the review's judgement that preservation depends on site and tissue, and the sealing NMA's finding that a healthy buccal wall >1 mm already limits loss regardless of what is placed.
+Every preservation cohort in Axis 2 enrolled **damaged** sockets: caries or periapical pathology (Liu 2020), dual bone/soft-tissue defects (Liu 2022), bone deficiency (Jiang 2024), type IV defects (Li 2026). The instrumental papers in this literature line (2009–2012) were explicitly about infected sites with severe bone loss. The corpus therefore contains **no study of tissue management in an intact, non-infected, clean socket** — not even observational. What exists for the clean socket is inference: the review's judgement that preservation depends on site and tissue, and the sealing NMA's finding that a healthy buccal wall >1 mm already limits loss regardless of what is placed.
 
 That inversion is clinically important. The socket where you *least* need a graft is the socket where you have the *least* evidence about whether to keep or remove the tissue — and, by the same token, the socket where keeping it costs nothing but a few minutes of suturing.
 
@@ -142,8 +142,8 @@ That inversion is clinically important. The socket where you *least* need a graf
 - [[bone-regeneration/ridge-preservation/macbeth-2022-alveolar-ridge-preservation-guided-bone-regeneration-socket-seal]] — GBR vs 소켓씰 직접 RCT
 - [[bone-regeneration/ridge-preservation/manlerd-2025-lprf-membrane-socket-sealing-healing]] — L-PRF 막 vs 콜라겐 스펀지 (대체재 계열)
 - [[bone-regeneration/ridge-preservation/wang-2024-simplified-gbr-biocollagen-prf-posterior-ridge]] — 술식 단순화 축
-- [[bone-regeneration/ridge-preservation/vora-2025-arp-molar-sites-sr]] — 대구치 ARP 필요성 근거
-- [[immediate-implant/gap-grafting/liu-2019-reactive-soft-tissue-primary-closure-posterior]] — RST 1차 폐쇄 (전향, n=33)
+- [[bone-regeneration/ridge-preservation/vora-2026-arp-molar-sites-sr]] — 대구치 ARP 필요성 근거
+- [[immediate-implant/gap-grafting/liu-2020-reactive-soft-tissue-primary-closure-posterior]] — RST 1차 폐쇄 (전향, n=33)
 - [[immediate-implant/gap-grafting/liu-2022-reactive-soft-tissue-primary-closure-2year]] — 2년 추적 (후향, n=32)
 - [[immediate-implant/esthetic-soft-tissue/deng-2024-posterior-open-wound-healing-immediate-implant]] — 즉시식립 개방창 RST vs ACS
 - [[oral-surgery/ukwas-2024-non-healing-extraction-socket-diagnostic]] — 비치유 소켓의 감별·생검 역치
