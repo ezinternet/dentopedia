@@ -1,5 +1,5 @@
 ---
-title: "Study on the effects of zirconia restorations in oral prosthodontics on inflammatory factor levels and masticatory function"
+title: "Study on the effects of zirconia restorations in oral prosthodontics on inflammatory factor levels and masticatory function."
 authors: Zhang W, Zou F, Xiong J
 year: 2026
 doi: 10.1097/MD.0000000000046823
