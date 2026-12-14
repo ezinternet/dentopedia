@@ -1,5 +1,5 @@
 ---
-title: "Zirconia RBFPD: inlay-retained vs wing-retained, 3-year pilot RCT"
+title: "Three-year performance of inlay-retained or wing-retained zirconia resin-bonded fixed partial dentures - results from a randomized clinical pilot study."
 authors: Bömicke W, Rathmann F, Rammelsberg P, Zenthöfer A
 year: 2025
 doi: 10.1016/j.jdent.2025.105807
