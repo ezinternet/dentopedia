@@ -1,5 +1,5 @@
 ---
-title: "PDRN Selectively Promotes Osteoblast Differentiation Without Affecting Osteoclastogenesis"
+title: "Polydeoxyribonucleotide (PDRN) Selectively Promotes Osteoblast Differentiation Without Affecting Osteoclastogenesis."
 authors: "Jeon Y, Heo E, Jin X, Lee DK, Che X, Kim HJ, Byun SH, Choi JY, Choi J, Oh J"
 year: 2026
 date: 2026-03-03
