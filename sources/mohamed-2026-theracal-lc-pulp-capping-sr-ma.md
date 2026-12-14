@@ -8,7 +8,7 @@ source_collection: pubmed-abstract
 ---
 
 ## Why Ingested
-엔도 서베일런스 2026-09: TheraCal LC(레진 변형 칼슘 실리케이트) 치수 복조술 SR+MA — 기존 [[endodontics/vpt/hu-2026-direct-pulp-capping-materials-rct-12mo]] 재료 비교와 [[endodontics/vpt/hatipoglu-2025-direct-pulp-capping-nmr-rct]] 보강.
+엔도 서베일런스 2026-09: TheraCal LC(레진 변형 칼슘 실리케이트) 치수 복조술 SR+MA — 기존 [[endodontics/vpt/li-2026-direct-pulp-capping-materials-rct-12mo]] 재료 비교와 [[endodontics/vpt/hatipoglu-2025-direct-pulp-capping-nmr-rct]] 보강.
 
 ## One-line Summary
 SR+MA (BMC Oral Health 2026): 11 RCTs (2015–2025), 6–36 month follow-up; TheraCal LC shows comparable success to MTA, Biodentine, and calcium hydroxide for IPC and DPC in permanent teeth.
