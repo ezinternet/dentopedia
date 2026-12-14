@@ -4,7 +4,7 @@ authors: Muhammad Haseeb Rana, Abdul Ahad Ghaffar Khan, Imran Khalid, Muhammad I
 year: 2023
 date: 2023-10-19
 doi: 10.3390/biomedicines11102606
-source: khan-2023-trigeminal-neuralgia-therapeutic-approach-sr.md
+source: rana-2023-trigeminal-neuralgia-therapeutic-approach-sr.md
 category: oral-medicine/trigeminal-neuralgia
 evidence_level: sr
 source_collection: pubmed-text
@@ -12,8 +12,8 @@ full_text: true
 pmid: "37892981"
 pmcid: "PMC10604820"
 source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10604820/
-text_path: /Users/oracleneo/llm-wiki/papers/khan-2023-trigeminal-neuralgia-therapeutic-approach-sr.txt
-text_filename: khan-2023-trigeminal-neuralgia-therapeutic-approach-sr.txt
+text_path: /Users/oracleneo/llm-wiki/papers/rana-2023-trigeminal-neuralgia-therapeutic-approach-sr.txt
+text_filename: rana-2023-trigeminal-neuralgia-therapeutic-approach-sr.txt
 tags: [trigeminal-neuralgia, carbamazepine, oxcarbazepine, microvascular-decompression, neuropathic-pain, orofacial-pain, ichd-3]
 relations:
   - type: reinforces
