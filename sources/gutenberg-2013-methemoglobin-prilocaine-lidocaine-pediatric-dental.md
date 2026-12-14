@@ -1,5 +1,5 @@
 ---
-title: "Methemoglobin Levels in Generally Anesthetized Pediatric Dental Patients Receiving Prilocaine Versus Lidocaine"
+title: "Methemoglobin levels in generally anesthetized pediatric dental patients receiving prilocaine versus lidocaine."
 authors: Gutenberg LL, Chen JW, Trapp L
 year: 2013
 doi: 10.2344/0003-3006-60.3.99
