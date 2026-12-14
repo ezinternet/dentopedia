@@ -1,5 +1,5 @@
 ---
-title: "Randomized Clinical Trial of Four Adhesion Strategies in Non-Carious Cervical Lesions: Five-Year Follow-Up"
+title: "Randomized Clinical Trial of Four Adhesion Strategies in Non-Carious Cervical Lesion Restorations: Five-Year Follow-Up."
 authors: "Omoto ÉM, Pavani CC, de Andrade Carvalho PRM, Shinohara MS, Perazza B, Fagundes TC"
 year: 2025
 doi: "10.3290/j.jad.c_2318"
