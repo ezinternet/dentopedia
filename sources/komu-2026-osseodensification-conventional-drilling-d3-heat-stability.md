@@ -1,5 +1,5 @@
 ---
-title: "Comparison of osseodensification and conventional drilling in terms of primary stability and thermal changes under non-irrigated conditions: An ex vivo study"
+title: "Comparison of osseodensification and conventional drilling in terms of primary stability and thermal changes under non-irrigated conditions: An ex vivo study."
 authors: Kömü B, Cabbar F, Bakır B
 year: 2026
 date: 2026-04-14
