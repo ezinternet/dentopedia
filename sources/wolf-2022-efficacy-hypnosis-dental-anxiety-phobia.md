@@ -1,6 +1,6 @@
 ---
 title: "Efficacy of Hypnosis on Dental Anxiety and Phobia: A Systematic Review and Meta-Analysis"
-authors: Cernega A, Wolf TG, Sava-Rosianu R, et al.
+authors: Wolf TG, Schläppi S, Benz CI, Campus G
 year: 2022
 doi: 10.3390/brainsci12050521
 category: [behavioral-dentistry/dental-anxiety]
@@ -9,8 +9,8 @@ full_text: true
 pmid: "35624907"
 pmcid: "PMC9138388"
 source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9138388/
-text_path: /Users/oracleneo/llm-wiki/papers/cernega-2022-efficacy-hypnosis-dental-anxiety-phobia.txt
-text_filename: cernega-2022-efficacy-hypnosis-dental-anxiety-phobia.txt
+text_path: /Users/oracleneo/llm-wiki/papers/wolf-2022-efficacy-hypnosis-dental-anxiety-phobia.txt
+text_filename: wolf-2022-efficacy-hypnosis-dental-anxiety-phobia.txt
 ---
 
 ## Why Ingested
