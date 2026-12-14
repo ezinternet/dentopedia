@@ -71,5 +71,5 @@ This differential durability has practical significance: if a patient asks "what
 
 ## Related Papers
 
-- [[botulinum-toxin/ergezen-2025-botulinum-toxin-sleep-quality-bruxism]] — PSQI study on awake + sleep bruxism; complementary pair for "BoNT-A improves sleep quality" evidence axis
+- [[botulinum-toxin/ergezen-2026-botulinum-toxin-sleep-quality-bruxism]] — PSQI study on awake + sleep bruxism; complementary pair for "BoNT-A improves sleep quality" evidence axis
 - [[botulinum-toxin/aldosari-2026-occlusal-splints-vs-botulinum-sleep-bruxism-sr-ma]] — SR+MA on OS vs BTX-A; provides higher-level comparative context
