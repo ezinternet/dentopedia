@@ -99,7 +99,7 @@ Blue channel = higher mineralized density per the LUT (red = low, green = interm
 - Gehrke et al. 2023 (*Medicina* 59:168): randomized clinical trial comparing insertion torque and implant stability of two macrogeometries — the clinical antecedent of this bench/animal sequence.
 - Gehrke et al. 2022 (*Sci Rep* 12:538): insertion torque values and marginal bone loss in sheep mandibles — the source of the "high IT alone does not cause marginal bone loss" position cited in the Discussion.
 - Gehrke et al. 2025 (*J Funct Biomater* 16, 415): the group's RGB-radiograph method (reference 39) applied here.
-- Chanquini/Bhattacharya et al. 2025 (*Prosthet Dent*): human split-mouth RCT of the same healing-chamber concept — lower insertion torque with equivalent ISQ; the clinical counterpart to this animal result.
+- Chanquini et al. 2025 (*Prosthet Dent*): human split-mouth RCT of the same healing-chamber concept — lower insertion torque with equivalent ISQ; the clinical counterpart to this animal result.
 - Tabassum et al. 2021 (*Saudi Dent J*) and Di Stefano et al. 2018 (*J Appl Oral Sci*): the opposing immediate-mechanical tradition — undersizing raises insertion torque and raises immediate BIC; contrast with the 21-day healing-timepoint finding here.
 - Ratiu et al. 2025 (*Medicina* 62:72): early osseous proliferation in spiraled healing chambers in rabbit cortical bone.
 - Ferreira Balan et al. 2024 / Ferri et al. 2024 (*Bioengineering*): blade-equipped implants controlling lateral cortical pressure — an alternative route to the same "reduce cortical compression" goal.
