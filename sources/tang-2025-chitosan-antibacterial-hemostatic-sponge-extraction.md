@@ -94,7 +94,7 @@ All values below are **rat-model values**, not clinical outcomes.
 - Guardieiro et al. 2023 — randomised human trial of a chitosan dressing for hemostasis in patients on dual antiplatelet therapy; the human-level counterpart to this material class.
 - Al-Suliman et al. 2025 — Surgicel (oxidized cellulose) vs Gelfoam for post-extraction bleeding in anticoagulated patients; the comparator contrast this paper does not make.
 - Dinkova et al. 2025 — review of local hemostasis in oral surgery, covering the agent toolkit into which a chitosan sponge would have to fit.
-- Bergo et al. 2026 / Swiss Dent J 2026 — topical tranexamic acid formulations in anticoagulated extraction, the dominant alternative local strategy.
+- Bergo et al. 2026 / Octavian 2026 — topical tranexamic acid formulations in anticoagulated extraction, the dominant alternative local strategy.
 
 ## 7. Glossary
 
