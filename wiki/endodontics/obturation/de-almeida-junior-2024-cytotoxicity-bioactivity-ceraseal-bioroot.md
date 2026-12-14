@@ -1,5 +1,5 @@
 ---
-title: "Analysis of the cytotoxicity and bioactivity of CeraSeal, BioRoot and AH Plus sealers in pre-osteoblast lineage cells"
+title: "Analysis of the cytotoxicity and bioactivity of CeraSeal, BioRoot™ and AH Plus(®) sealers in pre-osteoblast lineage cells."
 authors: Luciano Aparecido de Almeida-Junior, Giuliana de Campos Chaves Lamarque, Henry Herrera, Maya Fernanda Manfrin Arnez, Francine Lorencetti-Silva, Raquel Assed Bezerra Silva, Léa Assed Bezerra Silva, Francisco Wanderley Garcia Paula-Silva
 year: 2024
 date: 2024-02-22
