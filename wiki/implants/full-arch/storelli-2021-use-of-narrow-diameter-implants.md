@@ -1,5 +1,5 @@
 ---
-title: "Use of Narrow-Diameter Implants in Completely Edentulous Patients as a Prosthetic Alternative: A Systematic Review"
+title: "Use of Narrow-Diameter Implants in Completely Edentulous Patients as a Prosthetic Option: A Systematic Review of the Literature."
 authors: "Storelli, S.; Caputo, A.; Palandrani, G."
 year: 2021
 date: 2021-01-01
