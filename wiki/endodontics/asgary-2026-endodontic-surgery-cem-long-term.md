@@ -13,7 +13,7 @@ source_collection: pubmed-abstract
 tags: [endodontic-surgery, apicoectomy, CEM-cement, success-rate, systemic-disease, prognostic-factors, periapical-surgery]
 relations:
   - type: reinforces
-    target: he-2026-hemostatic-agents-periapical-surgery-sr-ma
+    target: genchi-2026-hemostatic-agents-periapical-surgery-sr-ma
 ---
 
 ## One-line Summary
@@ -72,7 +72,7 @@ Retrospective observational cohort (STROBE). Single center (Shahid Beheshti Univ
 Failure rate: 14% (systemic disease) vs 2.6% (healthy).
 
 ## Related Papers
-- [[endodontics/he-2026-hemostatic-agents-periapical-surgery-sr-ma]] — reinforces (periapical surgery evidence)
+- [[endodontics/genchi-2026-hemostatic-agents-periapical-surgery-sr-ma]] — reinforces (periapical surgery evidence)
 - [[endodontics/pinto-2023-apical-periodontitis-chronic-disease-association-umbrella]] — reinforces (systemic-AP links)
 - [[endodontics/falatah-2025-nonsurgical-retreatment-persistent-ap-sr]] — contrasts (NS retreatment as alternative pathway)
 - [[endodontics/irrigation/asgary-2008-endodontic-treatment-large-periradicular-lesion]] — same author, prior work
