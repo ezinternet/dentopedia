@@ -17,7 +17,7 @@ text_filename: hatipoglu-2025-irrigation-activation-postoperative-pain-network-m
 tags: [laser-activated-irrigation, LAI, manual-dynamic-irrigation, sonic-irrigation, ultrasonic-irrigation, multisonic, GentleWave, negative-pressure-irrigation, postoperative-pain, network-meta-analysis, SUCRA, MCID, CINeMA, Bayesian, root-canal-treatment]
 relations:
   - type: extends
-    target: lazaro-2026-laser-activated-irrigation-endodontics-umbrella
+    target: duarte-2026-laser-activated-irrigation-endodontics-umbrella
   - type: reinforces
     target: paixao-2022-sonic-ultrasonic-activation-sr-ma
 ---
@@ -84,7 +84,7 @@ The headline answer: **laser-activated irrigation (LAI) is the best-ranked techn
 
 ## Related Papers
 
-- [[endodontics/irrigation/lazaro-2026-laser-activated-irrigation-endodontics-umbrella]] — umbrella SR finding diode lasers beneficial for postop pain; this NMR independently ranks LAI #1 across the full activation spectrum (extends).
+- [[endodontics/irrigation/duarte-2026-laser-activated-irrigation-endodontics-umbrella]] — umbrella SR finding diode lasers beneficial for postop pain; this NMR independently ranks LAI #1 across the full activation spectrum (extends).
 - [[endodontics/irrigation/paixao-2022-sonic-ultrasonic-activation-sr-ma]] — sonic/ultrasonic activation SR+MA; here SI/UI occupy a mid-ranking position within the 7-technique network (reinforces).
 - [[endodontics/irrigation/cheung-2021-irrigant-activation-methods-clinical-review]] — clinical review of irrigant activation methods.
 - [[endodontics/irrigation/usta-2026-gentlewave-irrigation-disinfection-sr]] — multisonic/GentleWave (MI) disinfection evidence.
