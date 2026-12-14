@@ -22,7 +22,7 @@ Prospective cohort (n=33 posterior immediate implants): using reactive soft tiss
 
 ## Three-line Summary
 
-Liu et al. (2019) conducted a prospective cohort study evaluating a novel technique that repurposes reactive soft tissue (granulation tissue and long junctional epithelium) present in compromised extraction sockets as the primary wound closure material for immediate implant placement in posterior sites. The study challenged the conventional dogma that all reactive tissue must be debrided prior to implant insertion, instead repositioning it as a biological resource for socket management.
+Liu et al. (2020) conducted a prospective cohort study evaluating a novel technique that repurposes reactive soft tissue (granulation tissue and long junctional epithelium) present in compromised extraction sockets as the primary wound closure material for immediate implant placement in posterior sites. The study challenged the conventional dogma that all reactive tissue must be debrided prior to implant insertion, instead repositioning it as a biological resource for socket management.
 
 The experimental group (EG, where primary closure was achieved using reactive tissue) demonstrated less buccal bone height reduction and less decrease in keratinized mucosa (KM) width compared to the control group (CG, where reactive tissue was elevated but insufficient for primary coverage) at 6 months post-surgery. Implant survival was 100% across all 33 implants during the 1-year follow-up period, supporting the safety and efficacy of the approach.
 
