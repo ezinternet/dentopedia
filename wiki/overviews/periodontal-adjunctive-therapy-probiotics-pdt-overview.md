@@ -4,7 +4,7 @@ type: synthesis
 date: 2026-06-20
 status: done
 source_wiki:
-  - wiki/periodontics/host-modulation/kim-2026-probiotics-nspt-periodontal-db-rct.md
+  - wiki/periodontics/host-modulation/lundtorp-olsen-2026-probiotics-nspt-periodontal-db-rct.md
   - wiki/periodontics/host-modulation/jeon-2026-probioticcmu-gingivitis-rct.md
   - wiki/periodontics/oral-hygiene-instruction/gusseva-2026-dual-light-photodynamic-therapy-plaque-rct.md
   - wiki/periodontics/john-2017-network-meta-analysis-studies-included.md
@@ -80,7 +80,7 @@ Two 2024–2025 pooled syntheses now sit above the individual RCTs below, and th
 ### Reconciling them
 
 1. **The disagreement tracks methodology, not biology.** [미검증] Mendonça's 1.48 mm sits roughly five times above the ~0.3 mm adjunct ceiling that John 2017 established across 61 RCTs. That magnitude is implausible for an adjunct on top of adequate SRP, and it arises from a network in which 91% of comparisons are indirect. Benavides-Reyes, pooling direct comparisons only, finds no overall PPD effect. When an indirect star network and a direct pairwise analysis diverge this far on the same question, the direct estimate is the more conservative read.
-2. **Where they agree is the durable finding.** [확인] Both report benefit on the inflammation/plaque axis — Mendonça on BOP, Benavides-Reyes on PI and BOP. Neither demonstrates clinical attachment level (CAL) gain. This reproduces exactly what the individual RCTs below show (Kim 2026: BoP p=0.03, CAL not significant) and exactly what the ceiling predicts.
+2. **Where they agree is the durable finding.** [확인] Both report benefit on the inflammation/plaque axis — Mendonça on BOP, Benavides-Reyes on PI and BOP. Neither demonstrates clinical attachment level (CAL) gain. This reproduces exactly what the individual RCTs below show (Lundtorp-Olsen 2026: BoP p=0.03, CAL not significant) and exactly what the ceiling predicts.
 3. **The benefit is transient.** [확인] Benavides-Reyes found BOP significance confined to ≤12-week follow-up and PPD significance only within that window; Mendonça found long-term persistence for *L. reuteri* alone. Both point to an effect that requires ongoing dosing rather than producing a durable ecological reset.
 4. **Strain matters more than the class.** [확인] *L. reuteri* was the only strain retaining long-term benefit in Mendonça's ranking. Generalizing from one product to "probiotics" is not supported.
 5. **Gingivitis is not periodontitis here.** [확인] Benavides-Reyes found nothing significant in gingivitis with extreme heterogeneity (I²=94–96%) — the periodontitis signal should not be extended to gingivitis management.
@@ -110,7 +110,7 @@ The most methodologically comprehensive probiotic + NSPT RCT to date (double-bli
 
 **Immunological results**: No significant between-group differences in salivary IL-8, IL-1β, MCP-1, or MIF. Chitinase decreased more in the probiotic group (p=0.009). The null cytokine finding is informative: saliva is a diluted matrix; GCF is the recommended matrix for future immunological endpoints.
 
-See [[periodontics/host-modulation/kim-2026-probiotics-nspt-periodontal-db-rct]].
+See [[periodontics/host-modulation/lundtorp-olsen-2026-probiotics-nspt-periodontal-db-rct]].
 
 ### Jeon 2026 — Standalone Probiotic in Gingivitis/Incipient Periodontitis
 
@@ -124,7 +124,7 @@ Double-blind placebo-controlled RCT (n=80, 8 weeks), testing OraCMU/ProbioticCMU
 - Oral microbiota: several taxa significantly modulated (specific identities not recoverable from abstract-only ingest)
 - Safety: no serious adverse events
 
-The strain composition and CFU dose of OraCMU are partially recoverable (2.0 × 10^? CFU/g — exponent not confirmed from abstract). This limits direct comparability with the Lactobacillus PB01 + Enterococcus EB10 formulation in Kim 2026.
+The strain composition and CFU dose of OraCMU are partially recoverable (2.0 × 10^? CFU/g — exponent not confirmed from abstract). This limits direct comparability with the Lactobacillus PB01 + Enterococcus EB10 formulation in Lundtorp-Olsen 2026.
 
 **Synthesis**: Both 2026 RCTs converge on the BoP/BOP signal. Standalone probiotics (Jeon) in gingivitis and probiotics as an NSPT adjunct (Kim) both significantly reduce gingival inflammation markers. Neither shows CAL benefit. This suggests the active mechanism operates at the inflammatory/microbiome level rather than producing structural attachment gain — consistent with the NMA ceiling.
 
@@ -217,7 +217,7 @@ See [[periodontics/non-surgical-instrumentation/jungbauer-2026-naocl-hyaluronic-
 
 ### Reconciling the Two — Delivery Mode Trumps Agent
 
-The contrast is the synthesis point. A passive chemical *irrigation* (da Silveira: many agents, all null) adds nothing, while a structured *gel-based degrade-and-seal* sequence (Jungbauer: AA-NaOCl + xHA, positive) produces a real ~0.5 mm PD and ~0.57 mm CAL increment and doubles pocket closure. The difference is not the chemistry per se but the delivery: contact time, matrix degradation, and clot stabilization. Practically, this means do **not** add a CHX/PVP-I flush during routine SRP (no benefit, stewardship cost), but **do** consider the "clean and seal" gel protocol selectively for deep residual pockets in maintenance, where the gain is largest and justifies the added material cost and chairtime. The biomarker null (IL-1β/MMP-8 unchanged in both Kim 2026 saliva and Jungbauer 2026 GCF) recurs across this overview — clinical/microbiological endpoints move before, or independently of, measurable local cytokine shifts.
+The contrast is the synthesis point. A passive chemical *irrigation* (da Silveira: many agents, all null) adds nothing, while a structured *gel-based degrade-and-seal* sequence (Jungbauer: AA-NaOCl + xHA, positive) produces a real ~0.5 mm PD and ~0.57 mm CAL increment and doubles pocket closure. The difference is not the chemistry per se but the delivery: contact time, matrix degradation, and clot stabilization. Practically, this means do **not** add a CHX/PVP-I flush during routine SRP (no benefit, stewardship cost), but **do** consider the "clean and seal" gel protocol selectively for deep residual pockets in maintenance, where the gain is largest and justifies the added material cost and chairtime. The biomarker null (IL-1β/MMP-8 unchanged in both Lundtorp-Olsen 2026 saliva and Jungbauer 2026 GCF) recurs across this overview — clinical/microbiological endpoints move before, or independently of, measurable local cytokine shifts.
 
 ## Evidence Table
 
@@ -241,9 +241,9 @@ The contrast is the synthesis point. A passive chemical *irrigation* (da Silveir
 - Stage II–III periodontitis undergoing NSPT (Steps 1–2)
 - Residual BoP or high PPD ≥5 mm site count after initial SRP
 - Patient seeking non-antibiotic adjunct (antibiotic-averse, or where antibiotic stewardship is a concern)
-- Smokers: both Kim 2026 smoking-adjusted analyses retained significance, suggesting effect is not abolished by smoking
+- Smokers: both Lundtorp-Olsen 2026 smoking-adjusted analyses retained significance, suggesting effect is not abolished by smoking
 
-**Formulation note**: The evidence base for Kim 2026 specifically supports Lactobacillus PB01 DSM14870 + Enterococcus EB10 DSM32307 (each ≥1 × 10^9 CFU, lozenge, twice daily, 12 weeks). OraCMU in Jeon 2026 supports the broader class signal but strain-specific conclusions require caution with non-identical products.
+**Formulation note**: The evidence base for Lundtorp-Olsen 2026 specifically supports Lactobacillus PB01 DSM14870 + Enterococcus EB10 DSM32307 (each ≥1 × 10^9 CFU, lozenge, twice daily, 12 weeks). OraCMU in Jeon 2026 supports the broader class signal but strain-specific conclusions require caution with non-identical products.
 
 **Realistic outcome expectations**: Probiotics will likely improve BoP resolution and reduce the count of residual deep pockets. They are unlikely to produce clinically meaningful CAL gain beyond what NSPT alone achieves. Set this expectation explicitly with patients.
 
@@ -295,13 +295,13 @@ See [[periodontics/oral-hygiene-instruction/zini-2026-electric-vs-manual-toothbr
 
 A high-throughput in-vitro scratch-assay screen of 39 lactic acid bacteria on gingival epithelial cells (Ca9-22 line) found *Streptococcus salivarius* MS-oral-D6 the strongest stimulator of re-epithelialization (~2.5-fold vs untreated), traced to a secreted >180 kDa serine protease — not the lactic/acetic acid fermentation byproducts usually invoked for probiotic effects. *P. gingivalis* W83 significantly suppressed re-epithelialization in the same assay, serving as a negative-control benchmark.
 
-**Relevance to this overview**: this is a candidate *mechanism* paper, not a clinical trial — it offers a plausible cellular-level explanation for why probiotic adjuncts (§Probiotics as NSPT Adjunct) might accelerate soft-tissue healing after non-surgical instrumentation, but the strain (*S. salivarius* MS-oral-D6) is different from the strains used in Kim 2026 (Lactobacillus PB01 + Enterococcus EB10) and Jeon 2026 (OraCMU) — the mechanism is a hypothesis for the class of intervention, not a confirmed explanation for either clinical RCT's specific result. Entirely in-vitro; no animal or human confirmation of the purified protein's effect exists yet.
+**Relevance to this overview**: this is a candidate *mechanism* paper, not a clinical trial — it offers a plausible cellular-level explanation for why probiotic adjuncts (§Probiotics as NSPT Adjunct) might accelerate soft-tissue healing after non-surgical instrumentation, but the strain (*S. salivarius* MS-oral-D6) is different from the strains used in Lundtorp-Olsen 2026 (Lactobacillus PB01 + Enterococcus EB10) and Jeon 2026 (OraCMU) — the mechanism is a hypothesis for the class of intervention, not a confirmed explanation for either clinical RCT's specific result. Entirely in-vitro; no animal or human confirmation of the purified protein's effect exists yet.
 
 See [[periodontics/host-modulation/fernandez-gutierrez-2017-streptococcus-salivarius-gingival-reepithelialization]].
 
 ## Gaps & Limitations
 
-1. **Short follow-up**: Kim 2026 (12 weeks) and Jeon 2026 (8 weeks) do not address microbiological relapse, recolonization by pathogens, or durability of BoP improvement after probiotic discontinuation.
+1. **Short follow-up**: Lundtorp-Olsen 2026 (12 weeks) and Jeon 2026 (8 weeks) do not address microbiological relapse, recolonization by pathogens, or durability of BoP improvement after probiotic discontinuation.
 
 2. **CAL as primary endpoint**: Both 2026 probiotic RCTs are underpowered for CAL (no significant between-group differences). Given the ~0.3 mm NMA ceiling, future trials need very large samples to detect CAL differences or should pivot to patient-reported and pocket-count outcomes.
 
@@ -315,14 +315,14 @@ See [[periodontics/host-modulation/fernandez-gutierrez-2017-streptococcus-saliva
 
 7. **Publication bias**: John 2017 quantified ~20% effect inflation in the adjunct literature overall. The 2026 RCTs are each single-centre, small-to-moderate scale, and positive — the same inflation risk applies.
 
-8. **Immunological sampling matrix**: Salivary cytokine panels in Kim 2026 were uniformly non-significant. Future studies should use GCF as the immunological matrix to detect local inflammatory changes that systemic saliva dilutes away.
+8. **Immunological sampling matrix**: Salivary cytokine panels in Lundtorp-Olsen 2026 were uniformly non-significant. Future studies should use GCF as the immunological matrix to detect local inflammatory changes that systemic saliva dilutes away.
 
 9. **Head-to-head adjunct comparison**: No trial has directly compared probiotics vs aPDT. The NMA framework provides indirect comparison for earlier adjunct classes but does not yet include the 2026 probiotic or home-use aPDT data.
 
 ## Related Papers
 
 - [[periodontics/john-2017-network-meta-analysis-studies-included]] — benchmark NMA establishing the ~0.3 mm CAL ceiling and no-adjunct-dominance finding; contextualizes all 2026 data
-- [[periodontics/host-modulation/kim-2026-probiotics-nspt-periodontal-db-rct]] — primary probiotic + NSPT RCT; BoP and PPD ≥5 mm outcomes, 16S + metagenomics
+- [[periodontics/host-modulation/lundtorp-olsen-2026-probiotics-nspt-periodontal-db-rct]] — primary probiotic + NSPT RCT; BoP and PPD ≥5 mm outcomes, 16S + metagenomics
 - [[periodontics/host-modulation/jeon-2026-probioticcmu-gingivitis-rct]] — standalone probiotic in gingivitis/incipient periodontitis; GI and BOP outcomes
 - [[periodontics/oral-hygiene-instruction/gusseva-2026-dual-light-photodynamic-therapy-plaque-rct]] — dual-light home-use aPDT pilot; plaque control in healthy adults
 - [[periodontics/oral-hygiene-instruction/sooampon-2026-dc-red-33-erythrosine-plaque-disclosure-rct]] — plaque disclosure dye substitution; peripheral clinical hygiene context
