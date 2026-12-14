@@ -1,5 +1,5 @@
 ---
-title: "Clinical Outcome of Three Different Types of Posterior All-Ceramic Crowns: A 3-Year Follow-up of a Multicenter, Randomized, Controlled Clinical Trial"
+title: "Clinical Outcome of Three Different Types of Posterior All-Ceramic Crowns. A 3-Year Follow-up of a Multicenter, Randomized, Controlled Clinical Trial."
 authors: Le M, Dirawi W, Papia E, Larsson C
 year: 2023
 doi: 10.11607/ijp.8016
