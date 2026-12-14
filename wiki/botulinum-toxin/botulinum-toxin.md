@@ -45,7 +45,7 @@ tags: [navigation, category-index, botulinum-toxin]
 | [[deng-2023-osseointegration-titanium-implants-botox-induced|Osseointegration of Titanium Implants in a Botox-Induced Muscle Paralysis Rat Model Is Sensitive to Surface Topography and Semaphorin 3A Treatment]] |
 | [[desantana-2026-botulinum-toxin-type-myogenous-temporomandibular|Botulinum Toxin Type A for Myogenous Temporomandibular Disorders, Focusing on the Duration of Clinical Effects and Dosage Parameters: A Systematic Review]] |
 | [[eberlikose-2026-botulinum-toxin-mandibular-bone-bruxism|Impact of botulinum toxin type A on mandibular bone parameters in bruxism: radiographic evidence from treated, untreated, and healthy individuals.]] |
-| [[ergezen-2025-botulinum-toxin-sleep-quality-bruxism|Effects of botulinum toxin type A on sleep quality in patients with awake and sleep bruxism: a prospective study.]] |
+| [[ergezen-2026-botulinum-toxin-sleep-quality-bruxism|Effects of botulinum toxin type A on sleep quality in patients with awake and sleep bruxism: a prospective study.]] |
 | [[fatani-2023-approach-gummy-smile-treatment-botulinum|An Approach for Gummy Smile Treatment Using Botulinum Toxin A: A Narrative Review of the Literature]] |
 | [[gonzalez-perez-2023-botulinum-toxin-percutaneous-needle-electrolysis|Botulinum Toxin and Percutaneous Needle Electrolysis for the Treatment of Chronic Masticatory Myalgia]] |
 | [[hira-2026-masseter-botulinum-bruxism-severity-pain-sleep|Effectiveness of Masseter Botulinum Toxin Injection on Bruxism Severity, Pain, and Sleep Quality: A Prospective Study]] |
@@ -60,4 +60,4 @@ tags: [navigation, category-index, botulinum-toxin]
 | [[sahin-2024-comparison-effectiveness-botulinum-toxin-dry|Comparison of the effectiveness of botulinum toxin, dry needling, pharmacological treatment, and manual therapy for bruxism-induced myalgia: a prospective randomized study]] |
 | [[serrera-figallo-2020-botulinum-toxin-orofacial-review|Use of Botulinum Toxin in Orofacial Clinical Practice]] |
 | [[soris-2021-botulinum-toxin-a-treatment-excessive-gingival|Botulinum Toxin-A in the Treatment of Excessive Gingival Display: A Clinical Study]] |
-| [[yan-2025-masseter-elasticity-botulinum-toxin-ultrasound|Longitudinal Assessment of Masseter Muscle Elasticity Changes After BoNT-A Injection Using Ultrasound Elastography: A Prospective Self-Controlled Study.]] |
+| [[yan-2026-masseter-elasticity-botulinum-toxin-ultrasound|Longitudinal Assessment of Masseter Muscle Elasticity Changes After BoNT-A Injection Using Ultrasound Elastography: A Prospective Self-Controlled Study.]] |
