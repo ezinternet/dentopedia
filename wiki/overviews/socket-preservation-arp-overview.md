@@ -35,7 +35,7 @@ tags: [arp, socket-preservation, dbbm, prf, collagen-plug, xenograft, ridge-pres
 > - **리보스 가교 콜라겐(RCLC, OSSIXPlus) open-healing**: 1차 봉합 없이 막을 의도적으로 노출시켜도(Friedmann 2020, 파일럿 n=18/20발치와) 4개월 후 100% 추가 증대 없이 임플란트 식립 가능 + 각화점막(keratinized mucosa)이 원위치 유지(관상변위 봉합 대비 ~4mm 변위 회피) — 차원 보존 수치는 기존 ARP 범위 내이나, 수술 단순화·연조직 보존이라는 별개의 임상 이득 제공.
 > - **PRF막이 발치와 봉합을 넘어 능선증대용 차폐막까지 대체 가능**: Wang 2024(후향적 n=44)에서 후방 Seibert Class I 결손에 Bio-collagen+PRF막(단순화 GBR)이 Bio-Oss+Bio-Gide(고전적 GBR) 대비 수평폭경 증가 1.50 vs 1.83mm로 근소하게 낮았으나 윤곽 형태는 오히려 양호한 경향 — Alrayyes 2022의 PRF-대체 주제를 발치와 폐쇄에서 능선증대 적응증으로 확장(단, 이는 엄밀히는 발치 당일 ARP보다 사전 능선증대에 가까운 인접 적응증).
 > - **PRGF ARP RCT — 심미부 신생골 + 조기 연조직 이득 (Anitua 2026, n=46)**: 전치부 ARP에서 혈소판 풍부 성장인자 (Plasma Rich in Growth Factors, PRGF) vs 자연치유 12주 비교 — 신생골 형성 48.7% vs 36.1%, p=0.024; 3일 통증·3/5/7일 연조직 치유 모두 PRGF 우월(p<0.05). PRGF 클래스(BTI 시스템)는 L-PRF와 제조 프로토콜 달라 직접 교환 불가; Alavi 2024 L-PRF null 결과와 상충되는 것처럼 보이나 **제조방식 차이와 관찰 시점(12주 vs 장기 차원) 차이**로 설명 가능.
-> - **대구치 ARP SR — 수술 부담 절반·상악동 거상 감소 (Vora 2025, 14편, 571 부위)**: 대구치 발치와에서 ARP vs 자연치유 비교 — 수평 폭경 손실 ARP -1.02 to -2.73mm vs SH -2.36 to -4.44mm; **고급 골증대 필요율 20.8% vs 47.7%**(절반 수준); 상악 대구치에서 **측방창 상악동 거상 (Lateral-Window Sinus Lift) 필요 감소** — 단일치 근거가 대구치 소켓으로 확장됨을 확인. 이질성 높아 절대수치 해석 주의.
+> - **대구치 ARP SR — 수술 부담 절반·상악동 거상 감소 (Vora 2026, 14편, 571 부위)**: 대구치 발치와에서 ARP vs 자연치유 비교 — 수평 폭경 손실 ARP -1.02 to -2.73mm vs SH -2.36 to -4.44mm; **고급 골증대 필요율 20.8% vs 47.7%**(절반 수준); 상악 대구치에서 **측방창 상악동 거상 (Lateral-Window Sinus Lift) 필요 감소** — 단일치 근거가 대구치 소켓으로 확장됨을 확인. 이질성 높아 절대수치 해석 주의.
 > - **소켓 치유의 세포·분자 조절인자는 전임상 단계 (Kamath 2026, Mun 2024, Yin 2024)**: 마우스 모델에서 콜라겐 수용체 DDR2 결핍 시 1주 소켓 골부피(BV/TV)가 야생형의 57%로 감소(GLI1+ 골격 전구세포 경유), 대식세포 고갈 시 7일 신생골 면적 41.97% vs 54.03%(M1 유래 TNF-α–MSC 교신) — 소켓 치유를 조절하는 표적을 시사하나 **동물 연구라 임상 효능 근거가 아니다**. Yin 2024 narrative review는 성장인자 전달·면역조절 지지체·항감염 생체재료의 단계별 틀을 제공하지만 비교 임상자료는 없다.
 > - **비치유 소켓은 ARP 판단 이전에 병리 감별 대상 (Ukwas 2024, 50례 종합)**: 치유 지연 발치와의 최종 진단은 악성종양(원발+전이)이 가장 많고 다음이 약물연관 악골괴사(Medication-Related Osteonecrosis of the Jaw, MRONJ) — 정상 치유 경과를 벗어난 소켓은 재료 선택이 아니라 **생검 역치를 낮추는** 쪽으로 접근한다.
 > - **국내 서술적 고찰 추가(2026-11-10, Kim 2020, 분당서울대병원)**: 발치 후 1년 내 치조제 폭이 약 50%(5–7 mm) 줄고 그중 3분의 2가 첫 3개월에 일어난다. 발치와 보존술 (Extraction Socket Preservation, ESP)은 흡수를 줄일 뿐 막지 못하고, 임플란트 성공률·변연골 소실 (Marginal Bone Loss, MBL)은 바꾸지 못한다. 선택적 술식 — 심미부·잔존벽 심한 파괴·지연 식립이 적응증, 협측벽 ≤1 mm가 핵심 기준, 1차 봉합 불필요, 식립은 ESP 후 최소 4개월.
@@ -114,9 +114,9 @@ PRF improves soft-tissue healing, including in smokers, but does not preserve ri
 
 ARP adds only about 1.13 mm of ridge width (Fischer 2022), so most patients still need augmentation at placement; its value lies in reducing defect complexity and placement infeasibility (0.8% vs 4.7%, Lee 2021). rhBMP-2 is the only biologic shown to preserve both dimensions (Alavi 2024). Full synthesis: [[overviews/socket-preservation-prf-biologics-implant-sufficiency-overview]].
 
-### Axis 6 — Molar-Specific ARP: Site Complexity and Sinus Lift Reduction (Vora et al. 2025)
+### Axis 6 — Molar-Specific ARP: Site Complexity and Sinus Lift Reduction (Vora et al. 2026)
 
-At molar sites ARP roughly halves the need for advanced augmentation (20.8% vs 47.7%) and reduces lateral-window sinus lift in the maxilla (Vora 2025). Full synthesis: [[overviews/socket-preservation-prf-biologics-implant-sufficiency-overview]].
+At molar sites ARP roughly halves the need for advanced augmentation (20.8% vs 47.7%) and reduces lateral-window sinus lift in the maxilla (Vora 2026). Full synthesis: [[overviews/socket-preservation-prf-biologics-implant-sufficiency-overview]].
 
 ## Clinical Decision Threads [미검증 — Claude 해석]
 
@@ -204,7 +204,7 @@ A socket with delayed or absent healing is a diagnostic problem before it is a g
 - [[bone-regeneration/ridge-preservation/khehra-2025-arp-xenograft-collagen-membrane-rct]] — 6개월 병행 RCT (n=20, Harvard HSDM, 두꺼운 협측 골 ARP): 콜라겐 이종골 단독 vs 이종골+비교차결합 콜라겐 차단막 비교. KT 폭·수평 골폭·수직 골 변화·조직형태 신생골(25.8% vs 27.9%) 전 항목 통계적 동등. 두꺼운 협측 골 소켓에서는 차단막 추가 이득 없음. (rct, 2025)
 - [[bone-regeneration/caponio-2023-platelet-concentrates-bone-formation-arp]] — SR+MA+TSA (8 RCTs, 255 sockets, 10–24 wk histomorphometry): platelet concentrates (L-PRF/P-PRP) significantly increase new vital bone formation vs spontaneous healing (SMD=1.77, CI 1.47–2.06); no difference between PC types; TSA confirms conclusion definitive. Reinforces the canullo-2021 NMA finding that platelet concentrates rank highest for bone formation in ARP.
 - [[bone-regeneration/ridge-preservation/anitua-2026-prgf-alveolar-ridge-preservation-rct]] — RCT n=46, 12-week biopsy, esthetic zone: PRGF vs spontaneous healing; new bone 48.7% vs 36.1% (p=0.024); early pain + soft-tissue benefit days 3–7; extends PRF adjunct axis (Axis 4) with PRGF-specific evidence
-- [[bone-regeneration/ridge-preservation/vora-2025-arp-molar-sites-sr]] — SR (14 studies, 571 molar sites): molar ARP horizontal loss -1.02 to -2.73 mm vs SH -2.36 to -4.44 mm; advanced augmentation 20.8% vs 47.7%; maxillary molar ARP reduces lateral-window sinus lift need; Axis 6 source
+- [[bone-regeneration/ridge-preservation/vora-2026-arp-molar-sites-sr]] — SR (14 studies, 571 molar sites): molar ARP horizontal loss -1.02 to -2.73 mm vs SH -2.36 to -4.44 mm; advanced augmentation 20.8% vs 47.7%; maxillary molar ARP reduces lateral-window sinus lift need; Axis 6 source
 
 ### 신규 추가 (2026-10)
 
