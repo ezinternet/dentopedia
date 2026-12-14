@@ -1,5 +1,5 @@
 ---
-title: "Intraoral Light Curing of Resin Based Material: FDI Policy Statement 2022"
+title: "Intraoral Light Curing of Resin Based Material: Adopted by the FDI General Assembly: 27-29 September 2021, Sydney, Australia."
 authors: "FDI World Dental Federation"
 year: 2022
 doi: 10.1016/j.identj.2021.11.005
