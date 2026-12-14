@@ -44,7 +44,7 @@ tags: [navigation, category-index, vpt]
 | [[fasoulas-2023-pulpotomy-direct-pulp-capping-sr-ma|Comparative efficacy of materials used in patients undergoing pulpotomy or direct pulp capping in carious teeth]] |
 | [[gurler-2026-full-pulpotomy-cryotherapy-sip-24mo-rct|Full Pulpotomy ± Cryotherapy in SIP: 24-Month RCT]] |
 | [[hatipoglu-2025-direct-pulp-capping-nmr-rct|Comparative clinical success of direct pulp capping materials: A network meta-regression of randomized clinical trials]] |
-| [[hu-2026-direct-pulp-capping-materials-rct-12mo|Direct Pulp Capping with iRoot BP Plus vs MTA vs Calcium Hydroxide: A 12-Month RCT]] |
+| [[hu-2026-direct-pulp-capping-materials-rct-12mo|Clinical Evaluation of Three Direct Pulp Capping Materials in Caries-Induced Pulpitis of Mature Permanent Teeth: A Randomized Controlled Trial.]] |
 | [[jang-2026-vital-pulp-therapy-busan|Vital Pulp Therapy: Vital Pulpotomy and Vital Pulpectomy — Clinical Lecture (Busan 2026)]] |
 | [[jkda-2025-63-2-005|Vital pulp therapy: Consideration for immature teeth]] |
 | [[komora-2024-comparison-bioactive-material-failure-rates|Comparison of bioactive material failure rates in vital pulp treatment of permanent matured teeth – a systematic review and network meta-analysis]] |
