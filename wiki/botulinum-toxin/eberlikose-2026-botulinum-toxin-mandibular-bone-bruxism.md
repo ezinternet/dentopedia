@@ -1,5 +1,5 @@
 ---
-title: "Impact of BoNT-A on Mandibular Bone Parameters in Bruxism: Radiographic Evidence"
+title: "Impact of botulinum toxin type A on mandibular bone parameters in bruxism: radiographic evidence from treated, untreated, and healthy individuals."
 authors: "Eberliköse H, Akın T, Güler AY, Demir BT, Karasu HA"
 year: 2026
 date: 2026-03-03
