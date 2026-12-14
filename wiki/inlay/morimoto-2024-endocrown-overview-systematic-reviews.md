@@ -1,12 +1,12 @@
 ---
-title: "Endocrown Overview: 1-Piece Endodontic Crowns SR of SRs"
+title: "One-piece endodontic crowns in posterior teeth: An overview of systematic reviews."
 authors: "Morimoto S, Arakaki Y, Raggio DP, Özcan M"
-year: 2024
+year: 2025
 doi: 10.1016/j.prosdent.2024.09.001
 source: morimoto-2024-endocrown-overview-systematic-reviews.md
 category: inlay
 evidence_level: sr
-date: 2024-10-09
+date: 2025-12-01
 tags: [endocrown, endodontic-crown, ceramic, inlay, nonvital-tooth, survival-rate, minimally-invasive, systematic-review]
 pmid: "39384464"
 source_collection: pubmed-abstract
