@@ -1,7 +1,7 @@
 ---
-title: "Custom healing abutments for immediate implant placement: A systematic review and meta-analysis"
+title: "Clinical outcome of custom healing abutments in immediate implant placement: A systematic review and meta-analysis."
 authors: Tamim A, Alqutaibi AY, Al-Zawawi A, Zafar MS, Alnazzawi AA, Alharbi AM, Mahmoud II
-year: 2025
+year: 2026
 doi: 10.1016/j.prosdent.2025.09.038
 category: [immediate-implant/esthetic-soft-tissue]
 source_collection: pubmed-text
