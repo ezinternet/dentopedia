@@ -1,5 +1,5 @@
 ---
-title: "Patient risk related to common dental radiographic examinations: the impact of 2007 ICRP recommendations"
+title: "Patient risk related to common dental radiographic examinations: the impact of 2007 International Commission on Radiological Protection recommendations regarding dose calculation."
 authors: "Ludlow JB, Davies-Ludlow LE, White SC"
 year: 2008
 date: 2008-09-01
