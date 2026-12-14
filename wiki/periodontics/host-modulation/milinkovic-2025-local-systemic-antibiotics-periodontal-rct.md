@@ -1,5 +1,5 @@
 ---
-title: "Local vs systemic adjuvant antibiotics in NSPT for stage III periodontitis: RCT (Milinkovic 2025)"
+title: "Exploring local adjuvant antibiotics as viable alternative to systemic antibiotics in non-surgical periodontal therapy: Clinical, immunological and microbiological insights."
 authors: "Milinkovic I, Vojvodic A, Djordjevic-Kozarev A, et al."
 year: 2025
 date: 2025-01-01
