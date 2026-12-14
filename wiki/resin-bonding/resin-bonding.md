@@ -40,7 +40,7 @@ tags: [navigation, category-index, resin-bonding]
 | [[assis-2023-acid-etching-universal-adhesive-nccl-sr-ma|Does Acid Etching Influence the Adhesion of Universal Adhesive Systems in Noncarious Cervical Lesions? A Systematic Review and Meta-analysis]] |
 | [[baratieri-2003-resin-viscosity-enamel-bevel-class-v-3year-rct|Effect of resin viscosity and enamel beveling on the clinical performance of Class V composite restorations: three-year results]] |
 | [[borouziniat-2024-self-adhesive-vs-etch-resin-cement-zirconia-sr-ma|Comparison of bond strength of self-adhesive and self-etch or total-etch resin cement to zirconia: A systematic review and meta-analysis]] |
-| [[bourgi-2026-chx-pretreatment-clinical-adhesive-restorations-sr-ma|CHX dentin pretreatment and clinical performance of adhesive restorations: SR + MA]] |
+| [[bourgi-2026-chx-pretreatment-clinical-adhesive-restorations-sr-ma|Effect of chlorhexidine pretreatment on clinical performance of adhesive restorations: a systematic review and meta-analysis.]] |
 | [[breschi-2018-dentin-bonding-collagen-structure-bond-preservation-review|Dentin bonding systems: From dentin collagen structure to bond preservation and clinical applications]] |
 | [[breschi-2025-adhesive-dentistry-evolution-review|The evolution of adhesive dentistry: From etch-and-rinse to universal bonding systems]] |
 | [[brkanovic-2023-universal-adhesive-systems-dentin-bond|Comparison of Different Universal Adhesive Systems on Dentin Bond Strength]] |
@@ -54,7 +54,7 @@ tags: [navigation, category-index, resin-bonding]
 | [[da-costa-2013-enamel-bevel-nccl-composite-rct|Effect of enamel bevel on the clinical performance of resin composite restorations placed in non-carious cervical lesions]] |
 | [[daneshkazemi-2013-clearfil-se-bond-mechanical-thermal|Effects of mechanical and thermal load cycling on micro tensile bond strength of clearfil SE bond to superficial dentin]] |
 | [[de-oliveira-2021-10-mdp-self-etch-adhesive-dentin-sr|Does Addition of 10-MDP Monomer in Self-etch Adhesive Systems Improve the Clinical Performance of Noncarious Cervical Lesion Restorations? A Systematic Review and Meta-analysis.]] |
-| [[de-oliveira-correia-2026-bulk-fill-nanofill-nccl-6yr|Bulk-Fill vs Nanofill Resin Composite in NCCLs: 6-Year RCT]] |
+| [[de-oliveira-correia-2026-bulk-fill-nanofill-nccl-6yr|Clinical performance of a bulk-fill versus a nanofilled resin composite in non-carious cervical lesions with different extensions: a 6-years randomized, parallel, double-blind clinical trial.]] |
 | [[del-bianco-2025-lithium-disilicate-cleaning-bond-strength|Bond Strength to Lithium-Disilicate Ceramic after Different Surface Cleaning Approaches]] |
 | [[delgado-2025-functional-monomers-dental-adhesive-technology|Physico-Chemical Properties and Performance of Functional Monomers Used in Contemporary Dental Adhesive Technology]] |
 | [[demir-2024-surface-treatments-bonding-dentin-elemental|Effect of surface treatments and bonding type on elemental composition and bond strength of dentin]] |
@@ -69,11 +69,11 @@ tags: [navigation, category-index, resin-bonding]
 | [[favetti-2022-naocl-acid-etching-cervical-retention-3year-rct|NaOCl Application after Acid Etching and Retention of Cervical Restorations: A 3-Year Randomized Clinical Trial]] |
 | [[fehrenbach-2021-10-mdp-bonding-performance-sr-ma|Is the presence of 10-MDP associated to higher bonding performance for self-etching adhesive systems? A meta-analysis of in vitro studies.]] |
 | [[forville-2024-moist-dentin-adhesive-systems-reevaluation|Re-evaluating the role of moist dentin of adhesive systems used in the etch-and-rinse bonding strategy. A systematic review and meta-analysis.]] |
-| [[forville-2026-air-abrasion-nccl-18m-rct|Air Abrasion as Dentin Pretreatment in NCCLs: 18-Month Split-Mouth RCT]] |
+| [[forville-2026-air-abrasion-nccl-18m-rct|Does air abrasion improve the retention of restorations in non-carious cervical lesions? An 18-month split-mouth randomized controlled trial.]] |
 | [[gauthier-2005-oxygen-inhibition-dental-resins|Oxygen inhibition in dental resins]] |
 | [[gostemeyer-2021-glass-hybrid-nanocomposite-sclerotic-nccl-18m-rct|Glass Hybrid Versus Nanocomposite for Restoration of Sclerotic Non-carious Cervical Lesions: 18-Month Results of a Randomized Controlled Trial]] |
 | [[grangeiro-2024-preheated-composite-picn-feldspathic-bond-strength|Preheated Composite as an Alternative for Bonding Feldspathic and Hybrid Ceramics: A Microshear Bond Strength Study]] |
-| [[hamdi-2025-surface-pretreatments-sclerotic-dentin-bond-sr|Surface pretreatments for bond to sclerotic dentin (NCCLs): SR]] |
+| [[hamdi-2025-surface-pretreatments-sclerotic-dentin-bond-sr|Surface pretreatments for enhancing bond strength of resin composite to sclerotic dentin in non-carious cervical lesions: A systematic review.]] |
 | [[hardan-2021-universal-adhesive-dentin-bond-sr-ma|Bond Strength of Universal Adhesives to Dentin: A Systematic Review and Meta-Analysis]] |
 | [[hardan-2022-immediate-dentin-sealing-sr-ma|Immediate Dentin Sealing for Adhesive Cementation of Indirect Restorations: A Systematic Review and Meta-Analysis]] |
 | [[heintze-2010-clinical-performance-cervical-restorations-ma|Clinical performance of cervical restorations--a meta-analysis]] |
@@ -81,18 +81,18 @@ tags: [navigation, category-index, resin-bonding]
 | [[hurtado-2023-universal-adhesives-long-term-dentin|Long-Term In Vitro Adhesive Properties of Two Universal Adhesives to Dentin]] |
 | [[josic-2022-ids-postoperative-sensitivity-sr-ma|Does immediate dentin sealing influence postoperative sensitivity in teeth restored with indirect restorations? A systematic review and meta-analysis]] |
 | [[kagaoan-2024-additively-manufactured-crown-bond-sr|Factors influencing the bond strength of additively manufactured crown materials in dentistry: A systematic review of in vitro studies]] |
-| [[karaduman-2026-universal-adhesives-etching-modes-sr-nma|Universal adhesives in different etching modes on dentin bond: SR + NMA]] |
+| [[karaduman-2026-universal-adhesives-etching-modes-sr-nma|Comparison of universal adhesives used in different etching modes on dentin bond strength: a systematic review and network meta-analysis.]] |
 | [[kheirkhah-2021-universal-adhesive-silane-porcelain-repair-bond|Effect of Different Surface Treatment on the Repair Bond Strength of Feldspathic Porcelain]] |
 | [[kikuta-2025-fillers-4-meta-mma-tbb-resin-root-caries|Influence of Bioactive, Inorganic, and Organic Fillers on Basic Properties of 4-META/MMA-TBB Resin as Restorative Materials for Root Caries]] |
 | [[kiuru-2021-mmp-inhibitors-dentin-bonding-sr-ma|MMP Inhibitors and Dentin Bonding: Systematic Review and Meta-Analysis]] |
-| [[koc-vural-2024-glass-hybrid-composite-bruxist-nccl-60m|Glass Hybrid vs Nano-Ceramic Composite in Bruxist NCCLs — 60-Month RCT]] |
+| [[koc-vural-2024-glass-hybrid-composite-bruxist-nccl-60m|Sixty-month comperative evaluation of a glass hybrid restorative and a composite resin in non-carious cervical lesions of bruxist individuals.]] |
 | [[kodaira-2022-resin-bonding-titanium-adhesive-monomers-review|Bonding of resin luting materials to titanium and titanium alloy]] |
 | [[leyva-del-rio-2021-heated-hf-feldspathic-lithium-disilicate-bond|Influence of Heated Hydrofluoric Acid Surface Treatment on Surface Roughness and Bond Strength to Feldspathic Ceramics and Lithium-Disilicate Glass-Ceramics]] |
 | [[li-2024-zirconia-surface-treatments-monomers-nma|Different surface treatments and adhesive monomers for zirconia-resin bonds: A systematic review and network meta-analysis]] |
 | [[li-2025-crown-root-fracture-super-bond-case-report|Crown-Root Fracture Treated With Super-Bond—A Case Report With 55 Months Clinical Follow-Up]] |
 | [[li-2025-curing-modes-dual-cure-dentin|Curing modes affects micro-tensile bond strength and durability of dual curing resin cements to dentin]] |
 | [[li-2025-laboratory-study-on-reattachment-of|Laboratory study on reattachment of vertical root fractures using 4-META/MMA-TBB resin]] |
-| [[liao-2026-collagen-crosslinkers-resin-dentin-interface-sr-ma|Collagen cross-linkers on resin-dentin interface: SR + MA]] |
+| [[liao-2026-collagen-crosslinkers-resin-dentin-interface-sr-ma|Effect of collagen cross-linkers on the bonding performance of resin-dentin interfaces: A systematic review and meta-analysis of in vitro studies.]] |
 | [[liu-2011-limitations-bonding-dentin-bond-degradation-review|Limitations in Bonding to Dentin and Experimental Strategies to Prevent Bond Degradation]] |
 | [[loguercio-2015-isolation-method-operative-field-gingival|Influence of Isolation Method of the Operative Field on Gingival Damage, Patients' Preference, and Restoration Retention in Noncarious Cervical Lesions]] |
 | [[luhrs-2020-composite-restorations-nccl-cavity-preparation|Composite restorations placed in non-carious cervical lesions—Which cavity preparation is clinically reliable?]] |
@@ -101,7 +101,7 @@ tags: [navigation, category-index, resin-bonding]
 | [[magne-2007-ids-supports-delayed-restoration-placement|Immediate dentin sealing supports delayed restoration placement]] |
 | [[mahn-2015-bonding-parameters-cervical-restorations-ma|Meta-Analysis of the Influence of Bonding Parameters on the Clinical Outcome of Tooth-colored Cervical Restorations]] |
 | [[melo-2026-class-v-bevel-universal-adhesive-bond-strength|Bond strength in class V cavities: an in vitro study on beveling, universal adhesive strategy, and composite type]] |
-| [[meral-2025-gic-resin-composite-systemic-disease-nccl-48m|GIC vs Resin Composite in NCCLs of Systemic Disease Patients: 48-Month RCT]] |
+| [[meral-2025-gic-resin-composite-systemic-disease-nccl-48m|48-month comperative evaluation of a novel glass ionomer cement and a resin composite in restoring non-carious cervical lesions of patients with systemic diseases: A randomized clinical trial.]] |
 | [[miao-2021-rubber-dam-isolation-restorative-treatment|Rubber dam isolation for restorative treatment in dental patients]] |
 | [[mortazavi-2012-ethanol-wet-bonding-clinical-trial|A randomized clinical trial evaluating the success rate of ethanol wet bonding technique and two adhesives]] |
 | [[moura-2020-hf-concentration-phosphoric-acid-feldspathic-bond|Hydrofluoric acid concentration, time and use of phosphoric acid on the bond strength of feldspathic ceramics]] |
@@ -145,5 +145,5 @@ tags: [navigation, category-index, resin-bonding]
 | [[yoshihara-2011-nanolayering-mdp-enamel-dentin|Nanolayering of phosphoric acid ester monomer on enamel and dentin]] |
 | [[yurdaguven-2025-universal-adhesives-nccl-24month-rct|Clinical evaluation of different solvent type and HEMA-content of universal adhesive systems in non-carious cervical lesions: a two-year double-blind split-mouth randomized clinical trial]] |
 | [[zhao-2023-enhancing-dentin-bonding-quality-acetone|Enhancing dentin bonding quality through Acetone wet-bonding technique: a promising approach]] |
-| [[zheng-2024-dentin-conditioners-bond-strength-sr|Effect of dentin conditioners on dentin bond strength: A systematic review]] |
+| [[zheng-2024-dentin-conditioners-bond-strength-sr|Effect of dentin conditioners on dentin bond strength: A systematic review and meta-analysis.]] |
 | [[zhou-2025-collagen-crosslinkers-naocl-dentin-bond-strength-sr-ma|Effect of collagen crosslinkers on sodium hypochlorite treated dentin bond strength: a systematic review and meta-analysis]] |
