@@ -1,5 +1,5 @@
 ---
-title: "Occlusal Wear and NCCL Progression: 16-Year SHIP-START Cohort"
+title: "Effects of occlusal wear on 16-year progression of non-carious cervical lesions-Results of the study of health in Pomerania (SHIP-START)."
 authors: Giller M, Holtfreter B, Ruge S, Völzke H, Bernhardt O
 year: 2024
 journal: "Journal of Oral Rehabilitation"
