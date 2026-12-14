@@ -18,7 +18,7 @@ source_wiki:
   - wiki/immediate-implant/primary-stability/jang-2025-flapless-immediate-implant-low-primary-stability.md
   - wiki/immediate-implant/primary-stability/kim-2016-immediately-placed-implant-without-primary.md
   - wiki/implants/survival/cobo-vazquez-2018-effect-lack-primary-stability-survival.md
-  - wiki/implants/survival/galen-2025-implants-without-primary-stability-private-practice.md
+  - wiki/implants/survival/etezadinia-2025-implants-without-primary-stability-private-practice.md
   - wiki/implants/norton-2017-low-insertion-torque-primary-stability.md
   - wiki/implants/loading-protocol/darriba-2023-low-insertion-torque-immediate-loading-sr-ma.md
   - wiki/implants/osseodensification/barbera-millan-2021-primary-stability-low-density-osseodensification.md
@@ -34,7 +34,7 @@ source_wiki:
 > - **결론**: 초기고정력(삽입토크 <10 N·cm, 초기 ISQ <55, 수술 중 회전 포함) 부재는 성공의 절대 금기가 아니다. 2차 생물학적 안정성이 1차 기계적 고정을 대체하며, 보유 근거상 성공률 95.9~100%.
 > - **핵심 수치 1**: 초기 고정 없이 식립된 임플란트 92개 중 상실 3개(3.26%) — 전부 "저항 없는 회전"(C등급) 군. 저항 있는 회전·측방동요는 0% 상실 (Cobo-Vázquez 2018).
 > - **핵심 수치 2**: IT ≤20 N·cm 코호트(n=30, 스피너 <5 N·cm 3개 포함) 전례 골유착, ISQ 67→80 상승 (Norton 2017) — IT는 회전마찰, ISQ는 축방향 강성.
-> - **핵심 수치 3**: IT <10 N·cm/회전 97개: 성공 95.9%, 즉시식립 100% (23/23), 실패 4건 모두 후방 지연식립 (Galen 2025).
+> - **핵심 수치 3**: IT <10 N·cm/회전 97개: 성공 95.9%, 즉시식립 100% (23/23), 실패 4건 모두 후방 지연식립 (Etezadinia 2025).
 > - **핵심 수치 4**: ITV <10 N·cm + 초기 ISQ <55(6개는 측정 불가) 즉시식립 16개 전례 100% 생존(평균 65.2개월), ISQ 42.2→68.7 (Jang 2025).
 > - **비결 3축**: ① 회전을 허용하지 않는 술식(언더드릴링 1단계·골이식·잠복/2단계 부하), ② 6개월 이상 지연부하(즉시부하 필요시 IT ≥35 N·cm, ≤20 N·cm는 연결형 보철), ③ 절대 초기값이 아닌 **ISQ 상승 궤적** 모니터링.
 > - **토크를 억지로 올리지 말 것**: 언더밀링 증가로 IT 25→63 N·cm여도 ISQ는 불변(비유의, Rosas-Díaz 2024); 과도한 압축은 골세포 사멸 → "과잉 골밀도화 = 골파괴" 동물 근거(Coyac 2019).
@@ -69,7 +69,7 @@ This page synthesizes the clinical side of the "third regime" — the cases wher
 | Study | Design / n | Definition of low/absent stability | Success | Key tactics that made it work |
 |---|---|---|---|---|
 | [[implants/survival/cobo-vazquez-2018-effect-lack-primary-stability-survival]] | retrospective, 92/2400, conventional loading | Rodrigo grades B (rotation w/ resistance), C (free rotation), D (rotation + oscillation) | 96.7% (loss 3/92, all grade C) | standardized protocol, healed sites, delayed loading |
-| [[implants/survival/galen-2025-implants-without-primary-stability-private-practice]] | retrospective, 97 implants, 3 systems | IT <10 N·cm and/or spinning | 95.9% (93/97); immediate 100% (23/23) | strict case selection, under-preparation in low-density bone, socket grafting/sealing, two-stage submerged, ~4-mo loading |
+| [[implants/survival/etezadinia-2025-implants-without-primary-stability-private-practice]] | retrospective, 97 implants, 3 systems | IT <10 N·cm and/or spinning | 95.9% (93/97); immediate 100% (23/23) | strict case selection, under-preparation in low-density bone, socket grafting/sealing, two-stage submerged, ~4-mo loading |
 | [[implants/norton-2017-low-insertion-torque-primary-stability]] | prospective, n=30 | all IT ≤20 N·cm (3 spinners <5 N·cm) | 100% osseointegration (29/29 followed) | ISQ≥55 gate for temporization; delayed loading |
 | [[immediate-implant/primary-stability/jang-2025-flapless-immediate-implant-low-primary-stability]] | retrospective, n=16 flapless immediate | ITV <10 N·cm **AND** mean ISQ <55 (6 unmeasurable) | 100% at mean 65.2 mo | one-step undersized drilling, bone graft 15/16, extended healing 6–14 wk when ISQ lags |
 | [[immediate-implant/primary-stability/kim-2016-immediately-placed-implant-without-primary]] | case report | no primary stability at immediate placement | integrated | delayed loading ≥6 mo, gap management, socket preservation |
@@ -110,7 +110,7 @@ Practical read: undersized drilling as bed protection (stop one drill short, kee
 
 ## ⚠️ Gray zones and the counter-evidence
 
-- **Free rotation (spinner) is the danger zone**: Cobo-Vázquez's only losses (grade C 7.89%); in Galen, all four failures were posterior delayed placements — the sites where a free-spinning implant gets loaded anyway. The multicenter cohort's HR 23.54 for absent primary stability ([[implants/survival/multicenter-2024-survival-analysis-private-practice-prospective]]) and Alrowis's 22.4% of removal reasons ([[implants/survival/alrowis-2025-factors-affecting-dental-implant-failure-retrospective]]) are the counterweight: the same condition that succeeds at 96% in selected hands is the dominant failure axis in unselected practice. Selection is the difference.
+- **Free rotation (spinner) is the danger zone**: Cobo-Vázquez's only losses (grade C 7.89%); in Galen, all four failures were posterior delayed placements — the sites where a free-spinning implant gets loaded anyway. The multicenter cohort's HR 23.54 for absent primary stability ([[implants/survival/li-2024-survival-analysis-private-practice-prospective]]) and Alrowis's 22.4% of removal reasons ([[implants/survival/alrowis-2025-factors-affecting-dental-implant-failure-retrospective]]) are the counterweight: the same condition that succeeds at 96% in selected hands is the dominant failure axis in unselected practice. Selection is the difference.
 - **Eight of the success numbers are retrospective or case-level**: no held RCT has randomized *to low primary stability*; the interventional evidence (Darriba) is a subgroup/meta-level read on torque thresholds, and Bavetta's ≥35 N·cm floor is a retrospective threshold. Grade as moderate at best.
 - **The 3-year horizon is unwritten**: no held study reports 3-year crestal bone in immediately loaded low-IT implants (named gap in [[overviews/high-insertion-torque-primary-stability-crestal-bone-overview]] Gap #4 remains open for the low-IT arm specifically).
 - **OD's claims outrun its ISQ evidence** in low-density bone — expect a marketing vs. evidence gap, and use OD for its tissue-preservation rationale, not for a predicted ISQ gain.
@@ -133,7 +133,7 @@ Practical read: undersized drilling as bed protection (stop one drill short, kee
 ## Related Papers
 
 - [[immediate-implant/primary-stability/jang-2025-flapless-immediate-implant-low-primary-stability]] — the anchor cohort: strict low-stability immediate implants, 100% survival, ISQ trajectory
-- [[implants/survival/galen-2025-implants-without-primary-stability-private-practice]] — largest modern multi-system low-stability cohort (n=97, 95.9%)
+- [[implants/survival/etezadinia-2025-implants-without-primary-stability-private-practice]] — largest modern multi-system low-stability cohort (n=97, 95.9%)
 - [[implants/survival/cobo-vazquez-2018-effect-lack-primary-stability-survival]] — the grade (B/C/D) taxonomy and the first controlled quantification of the loss risk
 - [[implants/norton-2017-low-insertion-torque-primary-stability]] — end of the low-IT spectrum: spinners at <5 N·cm still integrate; IT-ISQ construct split
 - [[implants/loading-protocol/darriba-2023-low-insertion-torque-immediate-loading-sr-ma]] — the loading floor from the meta side (≤35 N·cm fine; splint below 20)
@@ -142,7 +142,7 @@ Practical read: undersized drilling as bed protection (stop one drill short, kee
 - [[implants/osteotomy-thermal/seleem-2021-evaluation-oversized-drilling-implant-survival]] — small RCT: a sub-55 day-0 ISQ from cortical relief rose steadily and integrated (trajectory over snapshot)
 - [[implants/osseodensification/mohammadi-2025-osseodensification-conventional-low-density-bone-sr-ma]] — the SR+MA that narrows OD's stability claim in low-density bone
 - [[implants/osseodensification/barbera-millan-2021-primary-stability-low-density-osseodensification]] — the in-vitro counterpoint where OD wins on IT (2.4×) and ISQ
-- [[implants/survival/multicenter-2024-survival-analysis-private-practice-prospective]] — the counter-signal: absent primary stability HR 23.54
+- [[implants/survival/li-2024-survival-analysis-private-practice-prospective]] — the counter-signal: absent primary stability HR 23.54
 - [[implants/survival/alrowis-2025-factors-affecting-dental-implant-failure-retrospective]] — the failure-side ledger: 22.4% of removals
 
 ## Related Overviews
