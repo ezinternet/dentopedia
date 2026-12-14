@@ -1,7 +1,7 @@
 ---
-title: "Longitudinal Assessment of Masseter Muscle Elasticity Changes After BoNT-A Injection Using Ultrasound Elastography: A Prospective Self-Controlled Study"
+title: "Longitudinal Assessment of Masseter Muscle Elasticity Changes After BoNT-A Injection Using Ultrasound Elastography: A Prospective Self-Controlled Study."
 authors: "Mengyue Yan, Yuna Luo, Qian Wu, Minghao Zhao, Yuzhi Qiu, Hongli Chai, Ying Jia, Panxi Yu, Jianjian Lu"
-year: 2025
+year: 2026
 doi: 10.1007/s00266-025-05462-y
 pmid: "41326742"
 source_collection: pubmed-text
