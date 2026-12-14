@@ -15,7 +15,7 @@ text_filename: ashley-2018-sedation-children-undergoing-dental-treatment.txt
 
 ## Why Ingested
 
-Adds the pharmacological-sedation arm to the wiki's dental-anxiety management coverage: existing pages emphasize non-pharmacological/behavioural approaches (hypnosis in [[behavioral-dentistry/dental-anxiety/cernega-2022-efficacy-hypnosis-dental-anxiety-phobia]], virtual reality, contemporary assessment/management in [[behavioral-dentistry/dental-anxiety/pediatric-2026-dental-anxiety-contemporary-assessment-management]]). This Cochrane SR+MA quantifies what conscious sedation (specifically oral midazolam) achieves for behaviour management in uncooperative paediatric patients, anchoring the evidence ceiling for the drug-based pathway. (Note: PMC returned empty full text — abstract-only.)
+Adds the pharmacological-sedation arm to the wiki's dental-anxiety management coverage: existing pages emphasize non-pharmacological/behavioural approaches (hypnosis in [[behavioral-dentistry/dental-anxiety/wolf-2022-efficacy-hypnosis-dental-anxiety-phobia]], virtual reality, contemporary assessment/management in [[behavioral-dentistry/dental-anxiety/pediatric-2026-dental-anxiety-contemporary-assessment-management]]). This Cochrane SR+MA quantifies what conscious sedation (specifically oral midazolam) achieves for behaviour management in uncooperative paediatric patients, anchoring the evidence ceiling for the drug-based pathway. (Note: PMC returned empty full text — abstract-only.)
 
 ## Three-line Summary
 
@@ -71,7 +71,7 @@ Evidence for the remaining 33 sedatives is too sparse and heterogeneous to pool;
 
 ## 6. Related Work
 
-- [[behavioral-dentistry/dental-anxiety/cernega-2022-efficacy-hypnosis-dental-anxiety-phobia]] — non-pharmacological (hypnosis/CBT) counterpart for anxiety control.
+- [[behavioral-dentistry/dental-anxiety/wolf-2022-efficacy-hypnosis-dental-anxiety-phobia]] — non-pharmacological (hypnosis/CBT) counterpart for anxiety control.
 - [[behavioral-dentistry/dental-anxiety/pediatric-2026-dental-anxiety-contemporary-assessment-management]] — contemporary paediatric anxiety assessment/management framework that sedation supplements.
 
 ## 7. Glossary
