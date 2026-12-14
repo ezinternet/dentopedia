@@ -27,7 +27,7 @@ relations:
 > - 임플란트 충분성(Fischer 2022, RCT 9편): ARP의 평균 폭 증가는 1.13 mm(95% CI 0.28–1.98, I²=68%)에 그친다. 추가 증대 없이 식립할 확률은 직경 3.25 mm 19%, 4.0 mm 14%, 5.0 mm 6%(비유의)다. 약 5명 중 4명은 여전히 증대가 필요하므로, ARP의 가치는 결손 복잡도 감소와 식립 위치 최적화에 있다. [확인]
 > - 생물제제(Alavi 2024, RCT 29편, n=1,068): rhBMP-2만 수평·수직 치수를 모두 유의하게 보존했고, L-PRF는 자연 치유와 차이가 없었다. 29편 중 15편이 비뚤림 위험이 높았다. 따라서 L-PRF는 연조직·비용 보조제로 본다. [확인]
 > - 현실 임상 타당성(Lee 2021, 후향 418 발치와): ARP가 식립 불가능 비율을 0.8%로 낮췄다(대조 4.7%, 약 6배). ARP 부재는 수평·수직·총 증대 필요량의 독립 예측인자였다. [확인]
-> - 대구치 부위(Vora 2025, SR 14편, 571 대구치): 수평 폭 손실이 ARP −1.02~−2.73 mm, 자연 치유 −2.36~−4.44 mm였다. 추가 증대 필요 비율은 20.8% vs 47.7%였고, 상악 대구치에서 측방창 상악동 거상 필요가 줄었다. [확인]
+> - 대구치 부위(Vora 2026, SR 14편, 571 대구치): 수평 폭 손실이 ARP −1.02~−2.73 mm, 자연 치유 −2.36~−4.44 mm였다. 추가 증대 필요 비율은 20.8% vs 47.7%였고, 상악 대구치에서 측방창 상악동 거상 필요가 줄었다. [확인]
 > - 종합 한 줄: PRF는 연조직 치유·비용 측면의 보조제이고 치수 보존은 rhBMP-2만 입증되었다. ARP의 이득은 증대 부담과 식립 불가능성을 줄이는 데 있다. [미검증]
 
 ## Three-line Summary
@@ -143,9 +143,9 @@ A registered RCT in this space — Zhang et al. 2022, a protocol for ARP at seve
 
 ---
 
-### Axis 6 — Molar-Specific ARP: Site Complexity and Sinus Lift Reduction (Vora et al. 2025)
+### Axis 6 — Molar-Specific ARP: Site Complexity and Sinus Lift Reduction (Vora et al. 2026)
 
-Most ARP trials enroll single-rooted anterior/premolar sites. Vora et al. 2025 addresses the large molar socket directly — a SR of 14 studies (8 RCTs, 2 CCTs, 4 observational; 571 molar sites) comparing ARP vs. spontaneous healing (SH) at molar extraction sockets:
+Most ARP trials enroll single-rooted anterior/premolar sites. Vora et al. 2026 addresses the large molar socket directly — a SR of 14 studies (8 RCTs, 2 CCTs, 4 observational; 571 molar sites) comparing ARP vs. spontaneous healing (SH) at molar extraction sockets:
 
 | Outcome | ARP | Spontaneous Healing (SH) | Interpretation |
 |---|---|---|---|
