@@ -1,5 +1,5 @@
 ---
-title: "Histological Outcomes of Alveolar Ridge Preservation vs Spontaneous Healing: A Systematic Review and Meta-Analysis of Randomized Controlled Trials"
+title: "Histological Outcomes of Alveolar Ridge Preservation Versus Spontaneous Healing Following Tooth Extraction: A Systematic Review and Meta-Analysis."
 authors: "Benekou I, Fragkioudakis I, Chatzopoulos GS, Vouros I"
 year: 2025
 doi: "10.3390/dj13120556"
