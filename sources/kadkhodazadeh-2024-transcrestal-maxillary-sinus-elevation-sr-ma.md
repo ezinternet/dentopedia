@@ -1,5 +1,5 @@
 ---
-title: "Clinical outcomes of implants placed with transcrestal maxillary sinus elevation: a systematic review and meta-analysis"
+title: "Clinical outcomes of implants placed with transcrestal maxillary sinus elevation: a systematic review and meta-analysis."
 authors: Kadkhodazadeh M, Alimardani Y, Azadi A, Daneshvar A, Amid R, Khaleghi A
 year: 2024
 doi: 10.1016/j.bjoms.2024.05.006
