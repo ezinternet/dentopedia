@@ -1,5 +1,5 @@
 ---
-title: "Submucosal Corticosteroids for Postoperative Pain after Root Canal Treatment (Yavari 2019)"
+title: "The Effect of Submucosal Injection of Corticosteroids on Pain Perception and Quality of Life after Root Canal Treatment of Teeth with Irreversible Pulpitis: A Randomized Clinical Trial."
 authors: "Yavari HR, Jafari F, Jamloo H, Hallaj-Nezhadi S, Jafari S"
 year: 2019
 doi: "10.1016/j.joen.2019.01.005"
