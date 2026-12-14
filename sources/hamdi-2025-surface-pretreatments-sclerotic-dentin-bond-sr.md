@@ -1,5 +1,5 @@
 ---
-title: "Surface pretreatments for enhancing bond strength of resin composite to sclerotic dentin in non-carious cervical lesions: a systematic review"
+title: "Surface pretreatments for enhancing bond strength of resin composite to sclerotic dentin in non-carious cervical lesions: A systematic review."
 authors: Hamdi K, Zaeneldin A, Samaha AH, Hamama HH
 year: 2025
 doi: 10.1016/j.jdent.2025.106123
