@@ -1,5 +1,5 @@
 ---
-title: "Assessment of LuxaCore, Photo Core, and Core Max II on Fracture Resistance of Endodontically Treated Teeth Restored with ParaPosts and Fiber-Reinforced Composite Posts"
+title: "Assessment of LuxaCore, Photo Core, and Core Max II on Fracture Resistance of Endodontically Treated Teeth Restored with ParaPosts and Fiber-Reinforced Composite Posts."
 authors: "Goutam M, Manas A, Chhaparwal A, Alsuwaydani ZA, Batra R, Viragi P"
 year: 2022
 doi: "10.4103/jpbs.jpbs_789_21"
