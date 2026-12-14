@@ -1,5 +1,5 @@
 ---
-title: "Gracher 2021 — Systematic Review: Zygomatic Implants for Atrophic Maxilla Full-Arch Rehabilitation"
+title: "Full arch rehabilitation in patients with atrophic upper jaws with zygomatic implants: a systematic review."
 authors: "Gracher, Ana Helena Pereira; de Moura, Marcos Boaventura; da Silva Peres, Patrícia"
 year: 2021
 date: 2021-02-01
