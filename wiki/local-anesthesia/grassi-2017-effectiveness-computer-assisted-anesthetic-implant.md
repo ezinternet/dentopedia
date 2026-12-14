@@ -1,5 +1,5 @@
 ---
-title: "Effectiveness of computer-assisted anesthetic delivery system (sta) in dental implant surgery: a prospective study"
+title: "Effectiveness of computer-assisted anesthetic delivery system (sta(™)) in dental implant surgery: a prospective study."
 authors: Grassi FR, Rapone B, Scarano Catanzaro F, Corsalini M, Kalemaj Z
 year: 2017
 date: 2017-01-21
