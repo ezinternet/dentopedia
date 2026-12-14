@@ -5,13 +5,13 @@ year: 2025
 date: 2025-11-01
 doi: 10.1111/clr.70068
 pmid: "41275475"
-source: chrcanovic-2025-neck-design-peri-implant-tissues-12mo-rct.md
+source: porta-ferrer-2025-neck-design-peri-implant-tissues-12mo-rct.md
 category: [implants/peri-implantitis]
 evidence_level: rct
 source_collection: pubmed-text
 full_text: false
-text_path: /Users/oracleneo/llm-wiki/papers/chrcanovic-2025-neck-design-peri-implant-tissues-12mo-rct.txt
-text_filename: chrcanovic-2025-neck-design-peri-implant-tissues-12mo-rct.txt
+text_path: /Users/oracleneo/llm-wiki/papers/porta-ferrer-2025-neck-design-peri-implant-tissues-12mo-rct.txt
+text_filename: porta-ferrer-2025-neck-design-peri-implant-tissues-12mo-rct.txt
 tags: [implant-neck-design, immediate-implant, MBL, peri-implant-tissues, keratinized-mucosa, RCT]
 ---
 
