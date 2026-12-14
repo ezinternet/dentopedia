@@ -90,4 +90,4 @@ tags: [navigation, category-index, complete-denture]
 | [[utz-2023-best-centric-relation-record-condyle|Is There \"A Best\" Centric Relation Record? Centric Relation Records, Condyle Positions, and Their Practical Significance.]] |
 | [[yeung-2023-functional-neuroplasticity-denture-rehabilitation-fmri|Functional Neuroplasticity of Adults with Partial or Complete Denture Rehabilitation with or without Implants: Evidence from fMRI Studies]] |
 | [[yoo-2023-implant-surveyed-crown-rpd-disabled-patients|New oral rehabilitation method in disabled patients using implants - Implant surveyed crown retained RPD]] |
-| [[zhou-2023-digital-intraoral-gothic-arch-device-centric-relation|A clinical application study of a digitally manufactured simple intraoral Gothic arch-tracing device in determining the centric relation of complete dentures]] |
+| [[zhou-2023-digital-intraoral-gothic-arch-device-centric-relation|[A clinical application study of digital manufacturing simple intraoral Gothic arch-tracing device in determining the centric relation of complete dentures].]] |
