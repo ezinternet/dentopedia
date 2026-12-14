@@ -15,7 +15,7 @@ text_filename: farina-2023-effectiveness-morbidity-costs-transcrestal-lateral-rb
 
 ## Why Ingested
 
-PubMed 감시 인제스트(transcrestal sinus lift)로 발굴한 신규 RCT 재분석. 기존 [[sinus-lift/transcrestal/farina-2018-morbidity-transcrestal-lateral-sinus-floor-elevation]]가 전체 코호트의 morbidity를 비교했다면, 본 재분석은 동일 RCT를 **잔존골 높이(RBH) <4 mm vs ≥4 mm로 층화**해 술식 선택을 RBH 기준으로 구체화한다 — RBH≥4 mm에서는 tSFE가 chair time·비용·이환율 모두 우월, RBH<4 mm에서는 tSFE 초기 통증↑·lSFE 멍/비용↑로 trade-off가 역전된다. 방금 추가한 [[sinus-lift/transcrestal/fettouh-2025-graftless-lateral-transcrestal-sinus-rct]](RBH 4–6 mm graftless 비교)의 결정 축을 <4 mm 구간으로 확장한다. PMC 전문 미제공 — abstract-only.
+PubMed 감시 인제스트(transcrestal sinus lift)로 발굴한 신규 RCT 재분석. 기존 [[sinus-lift/transcrestal/farina-2018-morbidity-transcrestal-lateral-sinus-floor-elevation]]가 전체 코호트의 morbidity를 비교했다면, 본 재분석은 동일 RCT를 **잔존골 높이(RBH) <4 mm vs ≥4 mm로 층화**해 술식 선택을 RBH 기준으로 구체화한다 — RBH≥4 mm에서는 tSFE가 chair time·비용·이환율 모두 우월, RBH<4 mm에서는 tSFE 초기 통증↑·lSFE 멍/비용↑로 trade-off가 역전된다. 방금 추가한 [[sinus-lift/transcrestal/fettouh-2026-graftless-lateral-transcrestal-sinus-rct]](RBH 4–6 mm graftless 비교)의 결정 축을 <4 mm 구간으로 확장한다. PMC 전문 미제공 — abstract-only.
 
 ## Three-line Summary
 
@@ -70,7 +70,7 @@ RBH≥4 mm에서는 tSFE가 시술 시간·비용·이환율 모두 우월하지
 ## 6. Related Work
 
 - Farina 2018 — original morbidity comparison of tSFE vs lSFE (already in wiki).
-- Fettouh 2025 RCT — graftless lateral vs transcrestal at RBH 4–6 mm (in wiki).
+- Fettouh 2026 RCT — graftless lateral vs transcrestal at RBH 4–6 mm (in wiki).
 - Kadkhodazadeh 2024 SR+MA — transcrestal survival anchor (in wiki).
 
 ## 7. Glossary
