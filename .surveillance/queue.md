@@ -2,7 +2,7 @@
 
 - [x] PMID 41978331 | RCT | OA:PMC PMC13077180 | implant | edat 2026/04/01 — INGESTED 2026-06-19 → wiki/implants/isq/kwon-2026-thread-depth-guided-immediate-implant-isq-rct
       "Thread Depth Effects on Stability and Positional Accuracy in Guided Immediate Implants: RCT" — Clin Implant Dent Relat Res
-- [x] PMID 41421946 | RCT | OA:none | implant | edat 2025/12/01 — ALREADY INGESTED (dup, checkbox synced 2026-06-20) → chanquini-2025-macrogeometry-implant-stability-bone-markers-split-mouth-rct
+- [x] PMID 41421946 | RCT | OA:none | implant | edat 2025/12/01 — ALREADY INGESTED (dup, checkbox synced 2026-06-20) → chanquini-2026-macrogeometry-implant-stability-bone-markers-split-mouth-rct
       "Impact of macrogeometry on primary stability and bone markers: split-mouth RCT" — J Prosthet Dent
 - [x] PMID 41163412 | RCT | OA:none | implant | edat 2025/10/01 — ALREADY INGESTED (dup, checkbox synced 2026-06-20) → charoenniwassakul-2025-implant-design-stability-early-healing-rct
       "Effect of Dental Implant Design on Stability During Early Healing: RCT" — J Clin Periodontol
