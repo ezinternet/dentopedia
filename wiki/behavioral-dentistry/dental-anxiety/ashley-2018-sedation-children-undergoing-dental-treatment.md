@@ -16,7 +16,7 @@ text_path: /Users/oracleneo/llm-wiki/papers/ashley-2018-sedation-children-underg
 text_filename: ashley-2018-sedation-children-undergoing-dental-treatment.txt
 relations:
   - type: reinforces
-    target: cernega-2022-efficacy-hypnosis-dental-anxiety-phobia
+    target: wolf-2022-efficacy-hypnosis-dental-anxiety-phobia
 tags: []
 ---
 
@@ -69,7 +69,7 @@ Bottom line: oral midazolam is the only conscious-sedation agent with poolable, 
 
 ## Related Papers
 
-- [[behavioral-dentistry/dental-anxiety/cernega-2022-efficacy-hypnosis-dental-anxiety-phobia]] — reinforces; non-pharmacological (hypnosis/CBT) SR+MA for anxiety control, complementing the drug-based pathway quantified here.
+- [[behavioral-dentistry/dental-anxiety/wolf-2022-efficacy-hypnosis-dental-anxiety-phobia]] — reinforces; non-pharmacological (hypnosis/CBT) SR+MA for anxiety control, complementing the drug-based pathway quantified here.
 - [[behavioral-dentistry/dental-anxiety/pediatric-2026-dental-anxiety-contemporary-assessment-management]] — reinforces; contemporary paediatric anxiety assessment/management framework into which conscious sedation fits as a behaviour-management adjunct.
 - [[behavioral-dentistry/dental-anxiety/appukuttan-2016-strategies-manage-dental-anxiety-phobia]] — reinforces; this Cochrane SR+MA quantifies the pharmacological-sedation arm of Appukuttan's adult anxiety-management decision framework.
 - [[behavioral-dentistry/dental-anxiety/melini-2020-conscious-sedation-dental-anxiety-third-molar]] — reinforces; adult conscious-sedation SR counterpart to this paediatric sedation meta-analysis.
