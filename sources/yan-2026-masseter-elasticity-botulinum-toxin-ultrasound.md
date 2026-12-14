@@ -6,8 +6,8 @@ doi: 10.1007/s00266-025-05462-y
 pmid: "41326742"
 source_collection: pubmed-text
 full_text: false
-text_path: /Users/oracleneo/llm-wiki/papers/yan-2025-masseter-elasticity-botulinum-toxin-ultrasound.txt
-text_filename: yan-2025-masseter-elasticity-botulinum-toxin-ultrasound.txt
+text_path: /Users/oracleneo/llm-wiki/papers/yan-2026-masseter-elasticity-botulinum-toxin-ultrasound.txt
+text_filename: yan-2026-masseter-elasticity-botulinum-toxin-ultrasound.txt
 category: [botulinum-toxin]
 ---
 
