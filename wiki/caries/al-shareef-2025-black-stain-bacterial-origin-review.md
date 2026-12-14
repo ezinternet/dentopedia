@@ -1,5 +1,5 @@
 ---
-title: "Current perspective on dental black stain of bacterial origin"
+title: "Current perspective on dental black stain of bacterial origin: A narrative review."
 authors: Al-Shareef A, González-Martínez R, Cortell-Ballester I, Jovani-Sancho M, Sheth CC, Veses V
 year: 2025
 date: 2025-01-01
