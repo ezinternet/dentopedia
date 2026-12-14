@@ -7,8 +7,8 @@ category: [immediate-implant/esthetic-soft-tissue]
 source_collection: pubmed-text
 full_text: false
 pmid: "41102038"
-text_path: /Users/oracleneo/llm-wiki/papers/tamim-2025-custom-healing-abutment-immediate-implant.txt
-text_filename: tamim-2025-custom-healing-abutment-immediate-implant.txt
+text_path: /Users/oracleneo/llm-wiki/papers/tamim-2026-custom-healing-abutment-immediate-implant.txt
+text_filename: tamim-2026-custom-healing-abutment-immediate-implant.txt
 ---
 
 ## Why Ingested
