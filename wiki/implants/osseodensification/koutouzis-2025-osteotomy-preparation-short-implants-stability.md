@@ -1,5 +1,5 @@
 ---
-title: "OD IT Benefit Is Diameter-Dependent in Short Implants: Wide (5.4mm) Yes, Narrow (4.2mm) No (Koutouzis 2025)"
+title: "The Effect of Osteotomy Preparation Techniques and Implant Diameter on Primary Stability and the Bone-Implant Interface of Short Implants (6 mm)."
 authors: Theofilos Koutouzis, Kanika Bembey, Stavros Sofos
 year: 2025
 date: 2025-02-07
