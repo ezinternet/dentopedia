@@ -1,5 +1,5 @@
 ---
-title: "Implant Treatment for a Patient With Large Condensing Osteitis: Case Report"
+title: "Implant Treatment for a Patient With Large Condensing Osteitis: Case Report."
 authors: Alqahtani F
 year: 2020
 date: 2020-06-01
