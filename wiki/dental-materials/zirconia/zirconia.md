@@ -87,7 +87,7 @@ tags: [navigation, category-index, zirconia]
 | [[kwon-2024-strength-limiting-defects-zirconia-cad-cam|Strength-limiting damage and defects of dental CAD/CAM full-contour zirconia ceramics]] |
 | [[kwon-2026-self-adhesive-resin-cement-zirconia|In Vitro Evaluation of the Performance of Self-Adhesive Resin Cements on Zirconia]] |
 | [[lawson-2014-wear-enamel-zirconia-lithium-disilicate|Wear of enamel opposing zirconia and lithium disilicate after adjustment, polishing and glazing]] |
-| [[le-2023-three-types-all-ceramic-posterior-3year-rct|Clinical Outcome of Three Types of Posterior All-Ceramic Crowns (ZC vs ZC-V vs LDS): 3-Year RCT]] |
+| [[le-2023-three-types-all-ceramic-posterior-3year-rct|Clinical Outcome of Three Different Types of Posterior All-Ceramic Crowns. A 3-Year Follow-up of a Multicenter, Randomized, Controlled Clinical Trial.]] |
 | [[lee-2018-zirconia-primers-bracket-bonding|Comparison of shear bond strength of ceramic brackets bonded to zirconia surfaces using different zirconia primers and universal adhesive]] |
 | [[lee-2019-the-effects-of-surface-grinding|The effects of surface grinding and polishing on the phase transformation and flexural strength of zirconia]] |
 | [[leitao-2022-monolithic-zirconia-single-crown-survival-sr|Systematic review and meta-analysis of survival rate, biological and technical complications of monolithic zirconia single crowns with CAD/CAM technology]] |
@@ -126,7 +126,7 @@ tags: [navigation, category-index, zirconia]
 | [[sayed-2024-influence-of-chairside-simulated-adjustment|Influence of Chairside Simulated Adjustment (Finishing and Polishing) Protocol and Chlorhexidine Mouthwash Immersion on Color Stability and Translucency of 2 and 3 Preshaded Multilayered Monolithic Zirconia]] |
 | [[sayed-2024-the-impact-of-repeated-steam|The Impact of Repeated Steam Sterilization Cycles on the Efficacy of Chairside Adjustment Kits for Polishing Monolithic Multi-Layered Zirconia Dental Restoration Material]] |
 | [[segalla-2025-glazed-vs-polished-zirconia-peri-implant-soft-tissue-rct|Health of peri-implant soft tissues adjacent to glazed or polished monolithic zirconia: a randomized clinical trial]] |
-| [[shah-2024-enamel-wear-zirconia-umbrella-review|An evaluation of antagonist enamel wear opposing full-coverage zirconia crowns versus other ceramics and natural enamel – An umbrella review]] |
+| [[shah-2024-enamel-wear-zirconia-umbrella-review|An evaluation of antagonist enamel wear opposing full-coverage zirconia crowns versus other ceramics full-coverage crowns and natural enamel - An umbrella review.]] |
 | [[shaikh-2026-influence-of-plasma-treatment|Influence of Plasma Treatment on the Bonding Strength and Hydrophilicity of Zirconia: A Systematic Review and Meta-Analysis]] |
 | [[sharafeddin-2018-mdp-primers-zirconia-bond|Effects of Universal and Conventional MDP Primers on the Shear Bond Strength of Zirconia Ceramic and Nanofilled Composite Resin]] |
 | [[shely-2024-self-adhesive-cements-zirconia-lithium|Three Self-Adhesive Resin Cements and Their Influence on the Marginal Adaptation of Zirconia-Reinforced Lithium Silicate Single Crowns]] |
