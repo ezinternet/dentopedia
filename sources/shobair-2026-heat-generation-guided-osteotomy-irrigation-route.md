@@ -1,5 +1,5 @@
 ---
-title: "Heat Generation in Guided Implant Osteotomy; Influence of Irrigation Route, Bone Structure, and Measurement Method: A Comparative Thermal Analysis"
+title: "Heat Generation in Guided Implant Osteotomy; Influence of Irrigation Route, Bone Structure, and Measurement Method: A Comparative Thermal Analysis."
 authors: Shobair NI, Hafez Z, Soliman RA, Alian YS
 year: 2026
 date: 2026-06-12
