@@ -10,7 +10,7 @@ source_collection: pubmed-abstract
 ---
 
 ## Why Ingested
-Graftless 상악동거상술 장기 근거로 인제스트. 기존 [[sinus-lift/transcrestal/fettouh-2025-graftless-lateral-transcrestal-sinus-rct]]은 1년 RCT였는데, 이 논문은 8년 추적 전향적 코호트로 graftless의 97.76% 임플란트 성공률을 제시하며 장기 데이터의 공백을 채운다.
+Graftless 상악동거상술 장기 근거로 인제스트. 기존 [[sinus-lift/transcrestal/fettouh-2026-graftless-lateral-transcrestal-sinus-rct]]은 1년 RCT였는데, 이 논문은 8년 추적 전향적 코호트로 graftless의 97.76% 임플란트 성공률을 제시하며 장기 데이터의 공백을 채운다.
 
 ## One-line Summary
 8-year prospective cohort (n=74 graftless + 15 grafted): graftless simultaneous sinus lift achieved 97.76% implant success rate, outperforming the grafted control group (86.6%); residual bone height was the key predictor across both groups.
@@ -56,7 +56,7 @@ Graftless 상악동거상술 장기 근거로 인제스트. 기존 [[sinus-lift/
 - Future: RCT with larger grafted control group; stratified analysis by residual bone height subgroups
 
 ## 6. Related Work
-- Fettouh 2025: 1-year RCT graftless lateral vs crestal, both approaches equivalent ISQ ~80 [[sinus-lift/transcrestal/fettouh-2025-graftless-lateral-transcrestal-sinus-rct]]
+- Fettouh 2026: 1-year RCT graftless lateral vs crestal, both approaches equivalent ISQ ~80 [[sinus-lift/transcrestal/fettouh-2026-graftless-lateral-transcrestal-sinus-rct]]
 - Albadani 2024: graftless sinus lifting simultaneous placement [[sinus-lift/transcrestal/albadani-2024-graftless-sinus-lifting-simultaneous]]
 - Song 2020: tenting effect implant sinus graftless [[sinus-lift/transcrestal/song-2020-tenting-effect-implant-sinus-graftless]]
 - Duan 2017: graft-free MSFE SR/MA [[sinus-lift/transcrestal/duan-2017-graft-free-maxillary-sinus-floor-elevation-sr-ma]]
