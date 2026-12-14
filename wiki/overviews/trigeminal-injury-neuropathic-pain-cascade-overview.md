@@ -23,7 +23,7 @@ source_papers:
   - wiki/orofacial-pain/wilke-2020-chloride-underrated-ion-nociceptors.md
   - wiki/orofacial-pain/price-2009-chloride-regulation-pain-pathway.md
   - wiki/orofacial-pain/pathirathna-2005-t-type-calcium-gaba-neurosteroids.md
-  - wiki/oral-medicine/trigeminal-neuralgia/khan-2023-trigeminal-neuralgia-therapeutic-approach-sr.md
+  - wiki/oral-medicine/trigeminal-neuralgia/rana-2023-trigeminal-neuralgia-therapeutic-approach-sr.md
   - wiki/oral-medicine/trigeminal-neuralgia/pan-2025-acupuncture-neuropathic-orofacial-pain-review.md
 relations:
   - type: extends
@@ -50,7 +50,7 @@ relations:
 > - **이온통로 위에 후성유전 (Epigenetic) 층이 하나 더 있다** (Guan 2025, 마우스 pIONT): 신경손상이 텐-일레븐 전좌효소 3 (Ten-Eleven Translocation 3, TET3) 매개 프로모터 탈메틸화로 세레벨린 2 (Cerebellin 2, CBLN2)를 삼차신경절 Aδ 저역치기계수용체(Aδ-LTMR)에서 지속 상승시키고, CBLN2가 ERK/MAPK를 켜 과흥분성·염증성 케모카인(Cxcl1/9/10, Il-6)을 유도한다. CBLN2 넉다운은 이질통의 **개시·유지 두 단계 모두**를 완화하고 외인성 rCBLN2는 정상 신경절에서 통증을 유발 — TRPC4에 이은 **두 번째 양방향 인과** 증거다. 단 종간 차이(사람 CBLN2는 Aδ에 국한, 마우스는 Aβ/cLTMR까지 확장)로 번역성은 미확정.
 > - **섬유형(fiber-type)에 따라 약물 반응이 갈린다** (Melo-Carrillo 2017, 쥐 삼차신경절 단일유닛): 항CGRP 항체 fremanezumab이 Aδ(가는 유수) 경막 nociceptor는 억제하되 C(무수)섬유는 건드리지 못했다 — 말초에서 섬유형 선택적으로 작용하는 최초의 항편두통 약물. 이는 단일 표적 약물이 왜 일부 환자에서만 듣는지(C섬유/광역동범위 경로가 우세하면 반응 저조)에 대한 기전적 설명이며, 위 "통로 서명이 하나가 아니다"라는 서사와 같은 방향이다. (편두통 모델이라 외상성 PTNP와는 맥락이 다름 — 인접 근거로만 취급)
 > - **염증 프라이밍 = 위험인자 가설**: 세균 지질다당류 (Lipopolysaccharide, LPS)의 TLR4 신호가 혈액-신경장벽을 무너뜨려 이질통을 악화시킨다. 시술 전 치주염·감염 조절이 신경 예후에도 관여할 수 있다는 뜻. **단, 과신 금지** — 같은 리뷰가 국소 *P. gingivalis* 노출이 IL-10 매개로 오히려 항통각적이었던 쥐 실험도 함께 보고한다(비선형 예외).
-> - **치료 접점은 아직 얇다**: 삼차신경통 1차약은 카르바마제핀·옥스카르바제핀 (Khan 2023, SR). 침술 (Acupuncture)이 카르바마제핀 단독을 능가한다는 Pan 2025의 주장은 **narrative review가 NMA 1편을 인용한 수준**이라 근거등급이 비대칭이다 — 이 페이지는 그 충돌을 해소하지 않고 표시만 한다.
+> - **치료 접점은 아직 얇다**: 삼차신경통 1차약은 카르바마제핀·옥스카르바제핀 (Rana 2023, SR). 침술 (Acupuncture)이 카르바마제핀 단독을 능가한다는 Pan 2025의 주장은 **narrative review가 NMA 1편을 인용한 수준**이라 근거등급이 비대칭이다 — 이 페이지는 그 충돌을 해소하지 않고 표시만 한다.
 > - **이 페이지의 경계**: 기전 페이지다. 임상 감별·의료법적 대응은 [[overviews/trigeminal-neuralgia-neuropathy-overview]], 구강작열감증후군 (Burning Mouth Syndrome, BMS) 전용 분자기전은 [[overviews/bms-orofacial-pain-neuropathic-mechanism-overview]], 손상 후 처치 프로토콜은 [[overviews/ian-nerve-injury-management-overview]]로 간다.
 > - **근거 품질 경고**: 캐스케이드의 ②③④단계는 대부분 **설치류 안와하신경 압박손상 모델**과 **척수(DRG) 모델로부터의 외삽**에 의존하며, 두 종합 문헌(Korczeniewska, Kim) 모두 non-systematic narrative review다. 이 페이지는 기전 지도이지 치료 지침이 아니다.
 
@@ -127,7 +127,7 @@ Two clinical hooks emerge that are not obvious from any single page. The four-da
 
 ## 논쟁·불일치 (Contradiction radar)
 
-- **침술 vs 카르바마제핀.** [[oral-medicine/trigeminal-neuralgia/pan-2025-acupuncture-neuropathic-orofacial-pain-review]]는 침술+전침이 TN에서 카르바마제핀 단독을 능가한다고 주장한다(NMA 1편 인용). 이는 [[oral-medicine/trigeminal-neuralgia/khan-2023-trigeminal-neuralgia-therapeutic-approach-sr]]의 SR 기반 1차약 사다리와 정면으로 충돌한다. **근거등급이 대칭이 아니다** — narrative review가 인용한 NMA 1편 vs SR. 현재로서는 카르바마제핀 1차약 지위가 흔들리지 않는다고 읽는 것이 타당하며, 침술은 보조요법 후보로 남는다.
+- **침술 vs 카르바마제핀.** [[oral-medicine/trigeminal-neuralgia/pan-2025-acupuncture-neuropathic-orofacial-pain-review]]는 침술+전침이 TN에서 카르바마제핀 단독을 능가한다고 주장한다(NMA 1편 인용). 이는 [[oral-medicine/trigeminal-neuralgia/rana-2023-trigeminal-neuralgia-therapeutic-approach-sr]]의 SR 기반 1차약 사다리와 정면으로 충돌한다. **근거등급이 대칭이 아니다** — narrative review가 인용한 NMA 1편 vs SR. 현재로서는 카르바마제핀 1차약 지위가 흔들리지 않는다고 읽는 것이 타당하며, 침술은 보조요법 후보로 남는다.
 - **세균 노출의 비선형성.** LPS/TLR4 프라이밍은 혈액-신경장벽을 무너뜨려 이질통을 악화시키지만, 국소 *P. gingivalis* 노출은 IL-10 매개 항통각 효과를 보였다(동일 리뷰, 서로 다른 쥐 모델). "감염을 없애면 신경 예후가 좋아진다"는 단순 명제는 아직 성립하지 않는다.
 - **말초 vs 중추의 우선순위.** Korczeniewska는 말초 사건을, Kim은 중추 가소성을 각각 만성화의 엔진으로 서술한다. 두 리뷰 모두 상대 영역을 다루지 않으므로, 이 페이지의 "연속 캐스케이드" 서사 자체는 **두 문헌의 종합이지 어느 한 논문의 주장이 아니다.**
 
@@ -137,7 +137,7 @@ Two clinical hooks emerge that are not obvious from any single page. The four-da
 |---|---|---|
 | [[pena-cardelles-2025-ian-damage-implant-placement-sr-ma]] | sr+ma | 게이트 ① — 손상 발생의 거리 의존성 |
 | [[reus-2024-neuropathic-injury-dental-implant-prevalence-sr]] | sr | 게이트 ② — 시간에 따른 소실 |
-| [[khan-2023-trigeminal-neuralgia-therapeutic-approach-sr]] | sr | 치료 접점 — 1차약 사다리 |
+| [[rana-2023-trigeminal-neuralgia-therapeutic-approach-sr]] | sr | 치료 접점 — 1차약 사다리 |
 | [[zeytinoglu-2026-comparative-effects-low-level-laser]] | prospective | 손상 후 개입 — LLLT의 **유일한 사람 데이터**, 증상↔전기생리 해리 |
 | [[korczeniewska-2022-pathophysiology-post-traumatic-trigeminal-neuropathic]] | narrative-review | 말초 캐스케이드 (1–4단계) + 게이트 ③·예후 |
 | [[kim-2024-trigeminal-sensory-system-orofacial-pain]] | narrative-review | 중추 절반 (5단계) + 계통 해부 앵커 |
