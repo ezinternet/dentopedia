@@ -1,5 +1,5 @@
 ---
-title: "Segmented full-arch digital workflow for mandibular implant-supported fixed complete dentures: 3-year results"
+title: "Retrospective preliminary clinical study on mandibular full-arch segmented implant-borne fixed dental prostheses developed via digital workflow: A 3-year follow-up of 14 patients."
 authors: Mijiritsky E, Negru D, Yeremenko N, Shpirer I, Mangano FG
 year: 2026
 doi: 10.1016/j.jdent.2026.105595
