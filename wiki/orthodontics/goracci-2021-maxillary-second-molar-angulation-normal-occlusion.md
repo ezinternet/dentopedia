@@ -1,14 +1,14 @@
 ---
-title: "3D Evaluation of Maxillary Second Molar Position in Normal Occlusion: Implications for Bracket Tip Prescription"
+title: "Three-dimensional evaluation of maxillary second molar position in untreated patients with normal occlusion : Implications for preadjusted appliance prescriptions."
 authors: "Goracci C, Ruellas AC, Nieri M, Crouch S, McNamara JA, Franchi L"
-year: 2021
+year: 2022
 doi: "10.1007/s00056-021-00290-6"
 pmid: "33783560"
 journal: "Journal of Orofacial Orthopedics"
 volume: 83
 issue: 3
 pages: "172-180"
-date: 2021-03-30
+date: 2022-05-01
 source: goracci-2021-maxillary-second-molar-angulation-normal-occlusion.md
 category: [orthodontics]
 evidence_level: cross-sectional
