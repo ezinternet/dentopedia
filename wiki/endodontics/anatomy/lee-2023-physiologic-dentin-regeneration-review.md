@@ -76,7 +76,7 @@ Reasoning from this review and not from clinical outcome data: the review refram
 - [[endodontics/vpt/nowicka-2015-tomographic-reparative-dentin-pulp-capping]] — micro-CT bridge formation after DPC; this review refines how such bridges should be judged (tubular vs bone-like).
 - [[endodontics/vpt/duncan-2019-ese-deep-caries-exposed-pulp-position]] — clinical VPT standard of care that regenerative bioactive approaches would need to meet or improve.
 - [[endodontics/vpt/kundzina-2017-mta-vs-calcium-hydroxide-dpc-rct]] — clinical survival comparison of capping materials; outcome is survival, not dentin quality.
-- [[endodontics/vpt/hu-2026-direct-pulp-capping-materials-rct-12mo]] — recent clinical DPC RCT, a contrast with the preclinical status of the molecules in this review.
+- [[endodontics/vpt/li-2026-direct-pulp-capping-materials-rct-12mo]] — recent clinical DPC RCT, a contrast with the preclinical status of the molecules in this review.
 - [[endodontics/anatomy/caviedes-bucheli-2026-neuropeptide-y-dental-pulp]] — NPY-BMP-2 route to tertiary dentinogenesis; neuropeptides are among the dentin matrix proteins listed here.
 - [[glass-ionomer/singh-2024-gic-rmgic-biological-response-sr]] — biological response to GIC/RMGIC including tertiary dentin outcomes.
 - [[caries/hu-2026-acidic-microenvironment-caries-pulpitis-periapical-review]] — caries-related pulpal microenvironment relevant to the inflamed-pulp gap noted here.
