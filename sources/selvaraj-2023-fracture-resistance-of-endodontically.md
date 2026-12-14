@@ -6,9 +6,9 @@ doi: "10.1186/s12903-023-03217-2"
 category: [post-and-core]
 source_collection: pubmed-text
 full_text: true
-pmid: "37502509"
-pmcid: "PMC10373819"
-source_url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10373819/
+pmid: "37574536"
+pmcid: "PMC10423428"
+source_url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10423428/
 text_path: /Users/oracleneo/llm-wiki/papers/selvaraj-2023-fracture-resistance-of-endodontically.txt
 text_filename: selvaraj-2023-fracture-resistance-of-endodontically.txt
 ---
@@ -36,7 +36,7 @@ major risk of bias across included studies.
 ## 1. Document Information
 
 - Journal: BMC Oral Health, 2023
-- PMID 37502509 / PMC10373819; DOI 10.1186/s12903-023-03217-2
+- PMID 37574536 / PMC10423428; DOI 10.1186/s12903-023-03217-2
 - Affiliation: Saveetha Institute of Medical and Technical Sciences (India), Prince Sattam bin Abdulaziz University (Saudi Arabia), Kuwait University (Kuwait)
 - Funding: Not stated. COI: Not stated.
 - PROSPERO registration: CRD42021295212 (registered 30/12/2021)
