@@ -34,7 +34,7 @@ tags: [navigation, category-index, socket-shield]
 |---|
 | [[ahamed-2022-partial-extraction-therapy-implant-placement|Partial Extraction Therapy for Implant Placement: A Newer Approach in Implantology Practice]] |
 | [[atef-2021-socket-shield-xenograft-immediate-implant-rct|Socket shield vs xenograft around immediate implants in esthetic zone: RCT]] |
-| [[badawy-2026-socket-shield-delayed-ridge-change-rct|Randomized controlled trial of socket shield technique for ridge preservation without immediate implant placement]] |
+| [[badawy-2026-socket-shield-delayed-ridge-change-rct|Dimensional Changes of the Alveolar Ridge After Tooth Extraction Using the Socket Shield Technique Without Immediate Implant Placement: A Randomized Controlled Study.]] |
 | [[blaschke-2020-socket-shield-technique-critical-review|The socket-shield technique: a critical literature review]] |
 | [[cosola-2026-socket-shield-vs-conventional-immediate-implant-sr|Clinical, radiographic, and esthetic outcomes of the socket shield technique versus conventional postextraction implant placement: A systematic review]] |
 | [[durrani-2020-socket-shield-esthetic-success-jisp|Socket shield: An esthetic success?]] |
