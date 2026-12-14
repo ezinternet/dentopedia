@@ -1,5 +1,5 @@
 ---
-title: "Effectiveness of arthrocentesis versus other therapeutic modalities in patients with temporomandibular disorders. A systematic review and meta-analysis"
+title: "Effectiveness of arthrocentesis versus other therapeutic modalities in patients with temporomandibular disorders. Systematic review and meta-analysis."
 authors: Valenzuela-Fuenzalida JJ, Araya-Gonzalez F, Katz-Figols U, Ruiz-Jorquera V, Diaz-Barahona J, Loaiza-Giraldo JP, Pino-Henriquez C, Niklander S, Rodriguez-Luengo M, Cariseo-Avila C, Cifuentes-Suazo G, Orellana-Donoso M, Nova-Baeza P, Moya Daza MP, Konschake M, Sanchis-Gimeno J
 year: 2026
 doi: 10.1016/j.jdsr.2026.04.001
