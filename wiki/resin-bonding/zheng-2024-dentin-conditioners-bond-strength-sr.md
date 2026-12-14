@@ -1,5 +1,5 @@
 ---
-title: "Effect of dentin conditioners on dentin bond strength: A systematic review"
+title: "Effect of dentin conditioners on dentin bond strength: A systematic review and meta-analysis."
 authors: Zheng S, Chen H, Lin Q, Zhu S
 year: 2024
 date: 2024-07-08
