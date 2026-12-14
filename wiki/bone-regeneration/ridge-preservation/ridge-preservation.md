@@ -34,7 +34,7 @@ tags: [navigation, category-index, ridge-preservation]
 |---|
 | [[abdulkarim-2021-bone-graft-cbct-bone-density-pilot|Effect of Bone Graft on the Correlation between Clinical Bone Quality and CBCT-determined Bone Density: A Pilot Study]] |
 | [[adams-2022-clinical-evidence-alveolar-ridge-preservation|Is there clinical evidence to support alveolar ridge preservation over extraction alone? A review of recent literature and case reports of late graft failure]] |
-| [[alavi-2024-regenerative-grafts-socket-preservation-sr-ma|Regenerative graft materials for socket preservation: SR+MA of RCTs (Alavi 2024)]] |
+| [[alavi-2024-regenerative-grafts-socket-preservation-sr-ma|A systematic review and meta-analysis on the use of regenerative graft materials for socket preservation in randomized clinical trials.]] |
 | [[alrayyes-2022-prf-socket-preservation-smokers-rct|Soft-Tissue Healing Assessment after Extraction and Socket Preservation Using Platelet-Rich Fibrin (PRF) in Smokers: A Single-Blinded, Randomized, Controlled Clinical Trial]] |
 | [[anitua-2026-prgf-alveolar-ridge-preservation-rct|Plasma rich in growth factors in alveolar ridge preservation: randomized, controlled clinical trial.]] |
 | [[araujo-2005-dimensional-ridge-alterations-tooth-extraction|Dimensional Ridge Alterations Following Tooth Extraction: An Experimental Study in the Dog]] |
@@ -45,7 +45,7 @@ tags: [navigation, category-index, ridge-preservation]
 | [[avila-ortiz-2014-alveolar-ridge-preservation-systematic-review|Effect of Alveolar Ridge Preservation after Tooth Extraction: A Systematic Review and Meta-analysis]] |
 | [[avila-ortiz-2019-alveolar-ridge-preservation-interventions|Effect of alveolar ridge preservation interventions following tooth extraction: A systematic review and meta-analysis]] |
 | [[bassir-2018-alveolar-ridge-preservation-meta-analysis|Systematic Review and Meta-Analysis of Hard Tissue Outcomes of Alveolar Ridge Preservation]] |
-| [[benekou-2025-histological-arp-vs-spontaneous-healing-sr-ma|Histological Outcomes of Alveolar Ridge Preservation vs Spontaneous Healing: A Systematic Review and Meta-Analysis of Randomized Controlled Trials]] |
+| [[benekou-2025-histological-arp-vs-spontaneous-healing-sr-ma|Histological Outcomes of Alveolar Ridge Preservation Versus Spontaneous Healing Following Tooth Extraction: A Systematic Review and Meta-Analysis.]] |
 | [[canullo-2021-arp-biomaterials-dimensional-nma|Dimensional and histomorphometric evaluation of biomaterials used for alveolar ridge preservation: a systematic review and network meta-analysis]] |
 | [[cardaropoli-2003-bone-tissue-formation-extraction|Dynamics of bone tissue formation in tooth extraction sites — an experimental study in dogs]] |
 | [[carranza-2016-alveolar-dimensional-changes-osseous-zenith|Alveolar dimensional changes relevant to implant placement after minimally traumatic tooth extraction with primary closure]] |
@@ -54,7 +54,7 @@ tags: [navigation, category-index, ridge-preservation]
 | [[cho-2017-compressive-force-graft-ridge-preservation|Effects of different compressive forces on bone graft materials during alveolar ridge preservation]] |
 | [[choi-2017-single-double-layer-collagen-membrane-arp|Alveolar ridge preservation with an open-healing approach using single-layer or double-layer coverage with collagen membranes]] |
 | [[couso-queiruga-2021-post-extraction-dimensional-changes-systematic|Post-extraction dimensional changes: A systematic review and meta-analysis]] |
-| [[couso-queiruga-2022-alveolar-ridge-preservation-dbbm-healing-time|DBBM-C Ridge Preservation: Influence of Healing Time RCT]] |
+| [[couso-queiruga-2022-alveolar-ridge-preservation-dbbm-healing-time|Influence of healing time on the outcomes of alveolar ridge preservation using a collagenated bovine bone xenograft: A randomized clinical trial.]] |
 | [[covani-2022-alveolar-bone-remodeling-collagen-socket|Alveolar Bone Remodeling with or without Collagen Filling of the Extraction Socket: A High-Resolution X-ray Tomography Animal Study]] |
 | [[de-angelis-2022-ridge-preservation-spontaneous-healing-volumetric|Hard and soft tissue evaluation of alveolar ridge preservation compared to spontaneous healing: a retrospective clinical and volumetric analysis]] |
 | [[del-fabbro-2022-sealing-materials-post-extraction|Sealing materials for post-extraction site: a systematic review and network meta-analysis]] |
@@ -66,7 +66,7 @@ tags: [navigation, category-index, ridge-preservation]
 | [[fischer-2022-bone-envelope-arp-dbbm-sr-ma|Bone envelope for implant placement after alveolar ridge preservation: a systematic review and meta-analysis]] |
 | [[fok-2024-alveolar-socket-healing-evolving-knowledge|Learn, unlearn, and relearn post-extraction alveolar socket healing: Evolving knowledge and practices]] |
 | [[friedmann-2020-rclc-membrane-open-healing-ridge-preservation|Open healing of contained and non-contained extraction sockets covered with a ribose cross-linked collagen membrane: a pilot study]] |
-| [[friedmann-2026-arp-crosslinked-xenograft-open-healing-case-series|Alveolar Ridge Preservation Using Open Healing with a Sugar-Crosslinked Collagen/Hydroxyapatite Sponge: A Case Series]] |
+| [[friedmann-2026-arp-crosslinked-xenograft-open-healing-case-series|ARP with a crosslinked xenograft in an open healing mode: clinical and microscopic characteristics of a case series.]] |
 | [[hartmann-2026-bio-oss-collagen-ridge-preservation-cbct-cohort|Volumetric Analysis of Ridge Preservation Using Bio-Oss Collagen: A Retrospective Cohort Study Based on CBCT and Panoramic Radiographs]] |
 | [[ionescu-2022-open-healing-flapless-ridge-preservation|Open Healing: A Minimally Invasive Protocol with Flapless Ridge Preservation in Implant Patients]] |
 | [[iorio-siciliano-2019-dimensional-changes-following-alveolar-ridge|Dimensional changes following alveolar ridge preservation in the posterior area using bovine-derived xenografts and collagen membrane compared to spontaneous healing: a 6-month randomized controlled clinical trial]] |
