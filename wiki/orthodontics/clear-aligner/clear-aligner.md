@@ -55,7 +55,7 @@ tags: [navigation, category-index, clear-aligner]
 | [[cao-2025-clear-aligner-biomechanics-finite-element-analysis-sr|A systematic review of biomechanics of clear aligners by finite element analysis]] |
 | [[charoenrat-2025-clear-aligner-anterior-open-bite-molar-intrusion-sr-ma|Incisor extrusion with or without molar intrusion for the correction of anterior open bite with clear aligners and comparison of outcomes with fixed appliances incorporating temporary anchorage devices: A systematic review and meta-analysis]] |
 | [[chehab-2026-ohrqol-orthodontic-narrative-review|Quality of Life in Orthodontic Patients Before and After Appliance Therapy: A Narrative Review.]] |
-| [[cho-2025-clear-aligner-material-force-moment-six-axis-sensor|Pattern of change in force and moment according to amounts of labial tipping and material types of clear aligner: experiment with a six-axis mechanical sensor apparatus]] |
+| [[cho-2025-clear-aligner-material-force-moment-six-axis-sensor|Pattern of change in force and moment according to amounts of labial tipping and material types of clear aligner: In vitro experiment with a six-axis mechanical sensor apparatus.]] |
 | [[chong-2025-patient-experiences-cat-scoping-review|Patient experiences with clear aligners: a scoping review.]] |
 | [[crego-ruiz-2023-periodontal-gingival-recession-aligner-vs-fixed-sr-ma|Assessment of the periodontal health status and gingival recession during orthodontic treatment with clear aligners and fixed appliances: A systematic review and meta-analysis]] |
 | [[cunha-2025-class-iii-surgery-first-aligner-fixed-ohrqol|Impact on Oral Health-Related Quality of Life in Skeletal Class III Patients Treated With Orthognathic Surgery-First Approach Using Orthodontic Aligners or Fixed Appliances: A Controlled Clinical Study]] |
@@ -81,7 +81,7 @@ tags: [navigation, category-index, clear-aligner]
 | [[jedlinski-2023-attachments-orthodontic-aligner-comprehensive-sr|Attachments for the Orthodontic Aligner Treatment—State of the Art—A Comprehensive Systematic Review]] |
 | [[jorge-2026-thermoformed-vs-3dprinted-aligners-sr-ma|Physical, mechanical properties and accuracy of thermoformed vs 3D-printed aligners: systematic review and meta-analysis]] |
 | [[kaur-2026-ca-vs-fa-periodontal-pain-qol-sr-ma|Comparative impact of clear aligners versus fixed orthodontic appliances on periodontal health, pain, and quality of life: a systematic review and meta-analysis]] |
-| [[kaur-2026-evaluation-bonding-clear|Evaluation of bonding of clear aligner attachments on aesthetic crown materials: a systematic review of studies]] |
+| [[kaur-2026-evaluation-bonding-clear|Evaluation of bonding of clear aligner attachments on aesthetic crown materials: a systematic review of in vitro studies.]] |
 | [[kim-2026-efficacy-and-stability-of|Efficacy and stability of maxillary arch expansion with clear aligners versus conventional slow maxillary expanders in growing patients: A multicenter prospective cohort study]] |
 | [[kobkiatkawin-2025-clear-aligner-color-stability-brand|Color stability of clear aligners exposed to various beverages: an in vitro study]] |
 | [[kuguoglu-2024-clear-aligner-attachment-third-molar-distalization-fea|Evaluation of the effects of the third molar on distalization and the effects of attachments on distalization and expansion with clear aligners: Three-dimensional finite element study]] |
@@ -135,7 +135,7 @@ tags: [navigation, category-index, clear-aligner]
 | [[yassir-2022-cat-vs-fat-overview-systematic-reviews|Clinical effectiveness of clear aligner treatment compared to fixed appliance treatment: an overview of systematic reviews]] |
 | [[ye-2025-combined-use-of-miniscrews|Combined use of miniscrews, facemask and clear aligner appliances for the treatment of an 11-year-old girl with unilateral posterior scissor bite and skeletal class III malocclusion: A case report]] |
 | [[yildirim-2026-cbct-earr-clear-aligner-vs-fixed-sr-ma|CBCT-Based Assessment of External Apical Root Resorption in Clear Aligner Versus Fixed Orthodontic Therapy: A Systematic Review and Meta-Analysis]] |
-| [[yu-2023-mandibular-advancement-aligner-vs-functional-class-ii-sr-ma|Mandibular advancement with clear aligners and functional appliances in the treatment of skeletal Class II malocclusion: a systematic review and meta-analysis]] |
+| [[yu-2023-mandibular-advancement-aligner-vs-functional-class-ii-sr-ma|Mandibular advancement with clear aligners and functional appliances in the treatment of skeletal ClassⅡmalocclusion: a systematic review and meta-analysis.]] |
 | [[zhang-2025-clear-aligner-based-multidisciplinary|Clear aligner-based multidisciplinary camouflage treatment for adult skeletal class III malocclusion: A 7-year follow-up]] |
 | [[zhang-2025-clear-aligner-extraction-protocol-alveolar-bone-cbct|Cone-beam computed tomography evaluation of alveolar bone and root changes after clear aligner therapy with different extraction protocols: Balancing tissue loss, tooth control, and treatment alternatives]] |
 | [[zhuo-2026-the-roller-coaster-effect|The 'Roller Coaster Effect' in Clear Aligner Premolar Extraction Cases: Posterior Open Bite and Cephalometric Risk Factors]] |
