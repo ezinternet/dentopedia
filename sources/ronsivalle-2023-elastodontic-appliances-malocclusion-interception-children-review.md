@@ -1,5 +1,5 @@
 ---
-title: "Elastodontic Appliances for the Interception of Malocclusion in Children: A Systematic Review"
+title: "Elastodontic Appliances for the Interception of Malocclusion in Children: A Systematic Narrative Hybrid Review."
 authors: Ronsivalle V, Nucci L, Bua N, Palazzo G, La Rosa S, Conforte C, Lo Giudice A
 year: 2023
 doi: 10.3390/children10111821
