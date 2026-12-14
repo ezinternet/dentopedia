@@ -1,5 +1,5 @@
 ---
-title: "Effectiveness of biomolecule-based bioactive surfaces, on osseointegration of titanium dental implants: A systematic review and meta-analysis of studies"
+title: "Effectiveness of biomolecule-based bioactive surfaces, on os-seointegration of titanium dental implants: A systematic review and meta-analysis of in vivo studies."
 authors: Nansi López-Valverde, Javier Aragoneses, Antonio López-Valverde, Norberto Quispe-López, Cinthia Rodríguez, Juan Manuel Aragoneses
 year: 2022
 doi: 10.3389/fbioe.2022.986112
