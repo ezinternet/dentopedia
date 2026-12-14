@@ -1,5 +1,5 @@
 ---
-title: "Radiographic caries detection: A systematic review and meta-analysis"
+title: "Radiographic caries detection: A systematic review and meta-analysis."
 authors: "Schwendicke F, Tzschoppe M, Paris S"
 year: 2015
 doi: 10.1016/j.jdent.2015.02.009
