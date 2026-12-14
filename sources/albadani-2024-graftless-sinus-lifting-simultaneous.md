@@ -11,7 +11,7 @@ source_collection: external
 
 ## Why Ingested
 
-Prospective study comparing graftless transalveolar SFE in freshly extracted vs healed sockets — adds evidence for graftless approach extension and socket-type effect; extends [[sinus-lift/transcrestal/fettouh-2025-graftless-lateral-transcrestal-sinus-rct]] and graftless transcrestal cluster.
+Prospective study comparing graftless transalveolar SFE in freshly extracted vs healed sockets — adds evidence for graftless approach extension and socket-type effect; extends [[sinus-lift/transcrestal/fettouh-2026-graftless-lateral-transcrestal-sinus-rct]] and graftless transcrestal cluster.
 
 ## Three-line Summary
 
@@ -82,7 +82,7 @@ Prospective RBH ≥5 mm study (n=60, 30 fresh vs 30 healed): graftless transalve
 
 ## 6. Related Work
 
-- Fettouh 2025: RCT graftless lateral vs transcrestal — comprehensive outcome comparison
+- Fettouh 2026: RCT graftless lateral vs transcrestal — comprehensive outcome comparison
 - Duan 2017: SR+MA graft-free SFE — 91.8% survival, bone gain 3.5–5.8 mm
 - Guo 2020: Non-grafted vs platelet concentrates + grafted transcrestal — no significant difference in outcomes
 
