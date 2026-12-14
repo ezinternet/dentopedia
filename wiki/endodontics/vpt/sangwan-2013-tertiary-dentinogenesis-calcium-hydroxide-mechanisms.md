@@ -61,7 +61,7 @@ Abstract-only, so results are limited to what the abstract states: suggested mec
 Reasoning only, from the abstract plus pages already held.
 
 - The two proposed mechanism families have different implications. If the effect is partly an irritant response, the dentin bridge may form as a reaction to local injury; if it partly reflects release of bioactive molecules, the material may be acting more as a signal source. The abstract does not say which is better supported.
-- The wiki's clinical comparisons are about outcomes, not mechanism. [[endodontics/vpt/kundzina-2017-mta-vs-calcium-hydroxide-dpc-rct]] found MTA with better 3-year survival than Dycal Ca(OH)₂ in carious adult pulp exposures, while [[endodontics/vpt/hu-2026-direct-pulp-capping-materials-rct-12mo]] found no significant 12-month difference among iRoot BP Plus, MTA, and Ca(OH)₂ in selected reversible pulpitis cases, with lesion location the dominant failure predictor. This review does not resolve that tension; the abstract offers no data on why Ca(OH)₂ would do relatively worse or equally well.
+- The wiki's clinical comparisons are about outcomes, not mechanism. [[endodontics/vpt/kundzina-2017-mta-vs-calcium-hydroxide-dpc-rct]] found MTA with better 3-year survival than Dycal Ca(OH)₂ in carious adult pulp exposures, while [[endodontics/vpt/li-2026-direct-pulp-capping-materials-rct-12mo]] found no significant 12-month difference among iRoot BP Plus, MTA, and Ca(OH)₂ in selected reversible pulpitis cases, with lesion location the dominant failure predictor. This review does not resolve that tension; the abstract offers no data on why Ca(OH)₂ would do relatively worse or equally well.
 - [[endodontics/vpt/nowicka-2015-tomographic-reparative-dentin-pulp-capping]] described Ca(OH)₂ bridges with frequent tunnel defects relative to MTA and Biodentine. A mechanism built on irritation of the pulp is one hypothesis that could link to bridge quality, but that link is not established by the abstract and should not be treated as a finding.
 - Practical takeaway: use this page for mechanistic framing, not for material choice. For the capping-material ladder see [[overviews/vital-pulp-therapy-decision-ladder]].
 
@@ -69,7 +69,7 @@ Reasoning only, from the abstract plus pages already held.
 
 - [[endodontics/vpt/nowicka-2015-tomographic-reparative-dentin-pulp-capping]] — bridge-formation outcomes with Ca(OH)₂ that this review's mechanisms would need to explain
 - [[endodontics/vpt/kundzina-2017-mta-vs-calcium-hydroxide-dpc-rct]] — clinical MTA vs Ca(OH)₂ capping RCT (outcome side)
-- [[endodontics/vpt/hu-2026-direct-pulp-capping-materials-rct-12mo]] — 12-month three-material capping RCT including Ca(OH)₂
+- [[endodontics/vpt/li-2026-direct-pulp-capping-materials-rct-12mo]] — 12-month three-material capping RCT including Ca(OH)₂
 - [[overviews/vital-pulp-therapy-decision-ladder]] — where Ca(OH)₂ sits in the VPT material hierarchy
 - [[endodontics/vpt/smith-2001-trans-dentinal-stimulation-tertiary-dentinogenesis]] — sibling paper: stimulation of tertiary dentinogenesis
 - [[endodontics/vpt/farges-2015-pulp-defence-repair-dental-caries]] — sibling paper: pulp defence and repair
