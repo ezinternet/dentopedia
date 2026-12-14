@@ -86,7 +86,7 @@ Short-term outcomes were acceptable, but follow-up was only 1 year, GBR was non-
 - [[implants/park-2025-ari-implant-severely-resorbed-ridges]] - two-patient case report of the ARi system in resorbed anterior ridges (same manufacturer-affiliated group).
 - [[implants/survival/hassan-2023-basal-implant-condensing-osteitis-hyperdense-mandibular]] - basal implant in hyperdense mandibular bone.
 - [[implants/mbl/malak-2024-implant-failure-marginal-bone-loss]] - MBL and implant failure.
-- [[implants/survival/galen-2025-implants-without-primary-stability-private-practice]] - survival cohort context for insertion torque.
+- [[implants/survival/etezadinia-2025-implants-without-primary-stability-private-practice]] - survival cohort context for insertion torque.
 
 ## 7. Glossary
 
