@@ -1,5 +1,5 @@
 ---
-title: "Daily life impact of aligners vs fixed appliances: DIDL cross-sectional study (Oliveira 2026)"
+title: "Impact of orthodontic appliances on patients' daily lives: a comparison between clear aligners and fixed appliances."
 authors: "Oliveira et al."
 year: 2026
 date: 2026-07-21
