@@ -5,9 +5,9 @@ year: 2026
 date: 2026-04-01
 doi: 10.1016/j.ijom.2025.11.011
 pmid: "41350165"
-text_path: /Users/oracleneo/llm-wiki/papers/ergezen-2025-botulinum-toxin-sleep-quality-bruxism.txt
-text_filename: ergezen-2025-botulinum-toxin-sleep-quality-bruxism.txt
-source: ergezen-2025-botulinum-toxin-sleep-quality-bruxism.md
+text_path: /Users/oracleneo/llm-wiki/papers/ergezen-2026-botulinum-toxin-sleep-quality-bruxism.txt
+text_filename: ergezen-2026-botulinum-toxin-sleep-quality-bruxism.txt
+source: ergezen-2026-botulinum-toxin-sleep-quality-bruxism.md
 category: [botulinum-toxin]
 evidence_level: prospective
 source_collection: pubmed-text
