@@ -74,7 +74,7 @@ Abstract-only; no quantitative results are reported in the abstract.
 ## 6. Related Work
 
 - [[endodontics/vpt/kundzina-2017-mta-vs-calcium-hydroxide-dpc-rct]] — clinical RCT with a Ca(OH)₂ arm
-- [[endodontics/vpt/hu-2026-direct-pulp-capping-materials-rct-12mo]] — 12-month RCT with a Ca(OH)₂ arm
+- [[endodontics/vpt/li-2026-direct-pulp-capping-materials-rct-12mo]] — 12-month RCT with a Ca(OH)₂ arm
 - [[endodontics/vpt/nowicka-2015-tomographic-reparative-dentin-pulp-capping]] — micro-CT of reparative dentin bridge after Ca(OH)₂, MTA, Biodentine
 - [[endodontics/vpt/smith-2001-trans-dentinal-stimulation-tertiary-dentinogenesis]] and [[endodontics/vpt/farges-2015-pulp-defence-repair-dental-caries]] — sibling papers on tertiary dentinogenesis biology
 
