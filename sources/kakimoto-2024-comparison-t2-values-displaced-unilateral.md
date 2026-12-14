@@ -1,5 +1,5 @@
 ---
-title: "Comparison of T2 values of the displaced unilateral disc and retrodiscal tissue of temporomandibular joints and their implications"
+title: "Comparison of T2 values of the displaced unilateral disc and retrodiscal tissue of temporomandibular joints and their implications."
 authors: "Kakimoto N, Wongratwanich P, Shimamoto H, Kitisubkanchana J, Tsujimoto T, Shimabukuro K, Verdonschot RG, Hasegawa Y, Murakami S"
 year: 2024
 doi: 10.1038/s41598-024-52092-6
