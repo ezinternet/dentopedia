@@ -73,7 +73,7 @@ tags: [navigation, category-index, caries]
 | [[muller-bolla-2025-zirconia-vs-ssc-primary-molars-split-mouth-rct|Zirconia Preformed Paediatric Crown Versus Stainless Steel Crown in Primary Molars: A Randomized Controlled Split-Mouth Trial]] |
 | [[rashed-2022-sealant-vs-fluoride-varnish-caries-prevention-sr-ma|Pit and Fissure Sealant versus Fluoride Varnish for the Prevention of Dental Caries in School Children: A Systematic Review and Meta-Analysis.]] |
 | [[schmidt-2024-root-caries-restorative-adhesive-nma|Systematic review and network meta-analysis of restorative therapy and adhesive strategies in root caries lesions]] |
-| [[schwendicke-2015-radiographic-caries-detection-sr-ma|Radiographic Caries Detection: Systematic Review and Meta-Analysis]] |
+| [[schwendicke-2015-radiographic-caries-detection-sr-ma|Radiographic caries detection: A systematic review and meta-analysis.]] |
 | [[schwendicke-2021-cavitated-dentine-carious-lesions-treatment-nma|Interventions for treating cavitated or dentine carious lesions]] |
 | [[unal-2025-clear-aligner-attachment-remineralization-diagnodent|Comparative effectiveness of remineralization agents on attachment-associated enamel demineralization in clear aligner patients: A 6-Month DIAGNOdent-Based controlled clinical trial]] |
 | [[urquhart-2019-nonrestorative-treatments-caries-network-meta-analysis|Nonrestorative Treatments for Caries: A Systematic Review and Network Meta-Analysis]] |
