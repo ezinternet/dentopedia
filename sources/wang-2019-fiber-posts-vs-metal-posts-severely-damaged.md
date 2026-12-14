@@ -1,5 +1,5 @@
 ---
-title: "Evaluation of fiber posts vs metal posts for restoring severely damaged endodontically treated teeth: a systematic review and meta-analysis"
+title: "Evaluation of fiber posts vs metal posts for restoring severely damaged endodontically treated teeth: a systematic review and meta-analysis."
 authors: Wang X, Shu X, Zhang Y, Yang B, Jian Y, Zhao K
 year: 2019
 doi: 10.3290/j.qi.a41499
