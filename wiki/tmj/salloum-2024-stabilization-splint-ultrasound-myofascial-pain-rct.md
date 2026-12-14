@@ -1,5 +1,5 @@
 ---
-title: "Stabilization Splint vs. Ultrasound vs. TheraBite vs. Exercises for Myofascial Pain: 4-Arm RCT"
+title: "Effectiveness of Ultrasound Therapy, TheraBite Device, Masticatory Muscle Exercises, and Stabilization Splint for the Treatment of Masticatory Myofascial Pain: A Randomized Controlled Trial."
 authors: Salloum et al.
 year: 2024
 date: 2024-06-25
