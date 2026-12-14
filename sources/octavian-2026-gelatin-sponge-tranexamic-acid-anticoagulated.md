@@ -1,6 +1,6 @@
 ---
 title: "Combination of gelatin sponge and tranexamic acid for hemostasis after tooth extraction in anticoagulated patients: a scoping review"
-authors: n/a (PubMed record has no author metadata)
+authors: Octavian D, Leman MA
 year: 2026
 doi: 10.61872/sdj-2026-02-03
 category: [drug/anticoagulants]
@@ -8,8 +8,8 @@ source_collection: pubmed-text
 full_text: false
 pmid: "42366775"
 source_url: https://pubmed.ncbi.nlm.nih.gov/42366775/
-text_path: /Users/oracleneo/llm-wiki/papers/swissdentj-2026-gelatin-sponge-tranexamic-acid-anticoagulated.txt
-text_filename: swissdentj-2026-gelatin-sponge-tranexamic-acid-anticoagulated.txt
+text_path: /Users/oracleneo/llm-wiki/papers/octavian-2026-gelatin-sponge-tranexamic-acid-anticoagulated.txt
+text_filename: octavian-2026-gelatin-sponge-tranexamic-acid-anticoagulated.txt
 ---
 
 abstract-only — full text not retrieved
@@ -37,7 +37,7 @@ Scoping review (Arksey & O'Malley 틀, PRISMA-ScR 보고): 항응고 환자 발�
 ## 1. Document Information
 
 - **Title**: Combination of gelatin sponge and tranexamic acid for hemostasis after tooth extraction in anticoagulated patients: a scoping review
-- **Authors**: n/a — the PubMed record for this article contains no author metadata (`authors: null`); citation lookup also returned no author. Stem is journal-based per the no-author precedent.
+- **Authors**: Octavian D, Leman MA (per PubMed, checked 2026-12-14; an earlier note that the record had no authors was wrong, so the stem was renamed from the journal-based `swissdentj-2026-…`)
 - **Journal**: Swiss Dental Journal (Swiss Dent J) 2026;136(2):26–38
 - **DOI**: 10.61872/sdj-2026-02-03
 - **PMID**: 42366775 / **PMCID**: none
