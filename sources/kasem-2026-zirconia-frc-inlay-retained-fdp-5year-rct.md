@@ -1,5 +1,5 @@
 ---
-title: "Five-year outcomes of zirconia and fiber-reinforced composite cantilever inlay-retained fixed dental prostheses with different retainer designs: A randomized controlled clinical trial"
+title: "Five-year outcomes of zirconia and fiber-reinforced composite cantilever inlay-retained fixed dental prostheses with different retainer designs: A randomized controlled clinical trial."
 authors: Kasem AT, Tribst JPM, Abo-Madina M, Al-Zordk W
 year: 2026
 doi: 10.1016/j.jdent.2026.106877
