@@ -9,8 +9,8 @@ category: [post-and-core]
 evidence_level: sr
 pdf_path: /Users/oracleneo/llm-wiki/papers/selvaraj-2023-fracture-resistance-of-endodontically.pdf
 pdf_filename: selvaraj-2023-fracture-resistance-of-endodontically.pdf
-pmid: "37502509"
-pmcid: "PMC10373819"
+pmid: "37574536"
+pmcid: "PMC10423428"
 tags: [fiber-reinforced-composite, fracture-resistance, endodontically-treated-teeth, systematic-review, EverX-Posterior, Ribbond, posterior-teeth, core-material, in-vitro]
 relations:
   - target: post-and-core/shah-2021-effect-of-fibre-reinforced-composite-as
