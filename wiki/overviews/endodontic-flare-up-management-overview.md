@@ -38,7 +38,7 @@ Endodontic flare-up management follows a three-stage logic: (1) stratify risk be
 
 Endodontic flare-ups — severe postoperative pain and/or swelling requiring unscheduled intervention — occur in roughly **2.83%** of root canal cases (Ohshima 2026, 24,320 cases). The single most powerful lesson across the evidence is that flare-up risk is not randomly distributed: it concentrates in **symptomatic teeth**. Preoperative spontaneous pain (RR 5.83) and percussion pain (RR 3.45) are the strongest independent predictors, followed by non-vital pulp status, periapical lesion, multiple-visit treatment, re-treatment, mandibular location, and female sex. This makes chairside risk stratification — asking whether the tooth already hurts spontaneously or on percussion — the natural starting point for any management protocol, and the justification for a more aggressive preemptive plan.
 
-The most consequential **negative finding** is that prophylactic antibiotics do nothing for the endodontic patient. Shamszadeh 2020 pooled 8 RCTs (n=690) for pain and 4 RCTs (n=149) for swelling and found no significant effect at any time point from 6 to 72 hours. This is a stewardship anchor: a localized pulpal/periapical infection is not addressed by systemic antibiotics, and prescribing them for post-endodontic symptoms is not evidence-based. Antibiotics belong to a different indication — systemic spread — not to routine flare-up prophylaxis or analgesia.
+The most consequential **negative finding** is that prophylactic antibiotics do nothing for the endodontic patient. Shamszadeh 2021 pooled 8 RCTs (n=690) for pain and 4 RCTs (n=149) for swelling and found no significant effect at any time point from 6 to 72 hours. This is a stewardship anchor: a localized pulpal/periapical infection is not addressed by systemic antibiotics, and prescribing them for post-endodontic symptoms is not evidence-based. Antibiotics belong to a different indication — systemic spread — not to routine flare-up prophylaxis or analgesia.
 
 Where antibiotics fail, **corticosteroids succeed**. Yavari 2019 (DB-RCT, n=197) showed submucosal dexamethasone and long-acting betamethasone both beat placebo at every time point, with a clinically useful time-dependent split: dexamethasone gives superior early relief (best at 6–24h), while long-acting betamethasone sustains relief through 72h and 7 days. Both improved quality of life. This lets the clinician match agent to priority — early suppression vs. multi-day coverage — rather than treating "steroid" as a single choice. Notably, pain peaked at 12 hours across all groups, and mandibular teeth consistently hurt more than maxillary, so analgesic cover must be in place *before* the 12-hour peak.
 
@@ -49,7 +49,7 @@ The preemptive axis extends the same logic to anesthesia. Rodrigues 2024 (DB-RCT
 | Axis | Spine paper | Type | Key finding |
 |---|---|---|---|
 | Risk stratification | [[endodontics/visit-protocol/ohshima-2026-factors-associated-endodontic-flare-ups-sr]] | SR+MA (n=24,320) | Flare-up incidence 2.83%; spontaneous pain RR 5.83, percussion pain RR 3.45 are dominant predictors |
-| Antibiotics (negative) | [[drug/antibiotics/shamszadeh-2020-antibiotics-postoperative-endodontic-symptoms-sr]] | SR+MA (8 RCT, n=690) | Prophylactic antibiotics — no effect on pain or swelling at any time point (6–72h, all NS) |
+| Antibiotics (negative) | [[drug/antibiotics/shamszadeh-2021-antibiotics-postoperative-endodontic-symptoms-sr]] | SR+MA (8 RCT, n=690) | Prophylactic antibiotics — no effect on pain or swelling at any time point (6–72h, all NS) |
 | Postoperative corticosteroid | [[drug/analgesics/yavari-2019-submucosal-corticosteroids-postoperative-pain-rct]] | DB-RCT (n=197) | Submucosal dexamethasone best ≤24h; long-acting betamethasone best ≥72h–7d; both > placebo |
 | Preemptive analgesia + anesthesia | [[drug/analgesics/rodrigues-2024-preemptive-dexamethasone-diclofenac-endodontic-rct]] | DB-RCT (n=84) | Preemptive dexamethasone 4mg → IANB success 39.3% vs placebo 3.6%; dex/diclofenac cut 24–72h pain |
 | Irrigation / kinematics (linked, not duplicated) | [[overviews/endodontic-postoperative-pain-overview]] | Synthesis | Procedural determinants of postoperative pain — see that page |
@@ -57,7 +57,7 @@ The preemptive axis extends the same logic to anesthesia. Rodrigues 2024 (DB-RCT
 ## Clinical Decision Points
 
 1. **Stratify every case at the chairside first.** Ask whether the tooth has spontaneous pain (RR 5.83) or percussion pain (RR 3.45). A "yes" flags a high-risk tooth and justifies escalating to a preemptive pharmacological plan; baseline flare-up risk is ~2.83% but concentrates in these teeth.
-2. **Do not prescribe prophylactic antibiotics for pain or swelling.** Evidence shows zero benefit at every time point (Shamszadeh 2020). This is an antibiotic-stewardship default, not a case-by-case judgment.
+2. **Do not prescribe prophylactic antibiotics for pain or swelling.** Evidence shows zero benefit at every time point (Shamszadeh 2021). This is an antibiotic-stewardship default, not a case-by-case judgment.
 3. **Reserve systemic antibiotics for systemic infection only** — fever, trismus (개구장애), dysphagia/odynophagia, or spreading/diffuse cellulitis. A localized periapical process is drained/instrumented, not antibiotic-treated. [미검증 — 일반 임상 원칙; 본 4편은 이 적응증 경계를 직접 시험하지 않았다.]
 4. **Use corticosteroids as the analgesic backbone, matched to the time course.** For early control (≤24h) choose submucosal dexamethasone; for multi-day sustained relief (≥72h) choose long-acting betamethasone (Yavari 2019).
 5. **Cover the 12-hour pain peak preemptively.** Pain peaks around 12h in all groups and mandibular teeth hurt more than maxillary — analgesic cover must be established before the peak, not after the patient calls.
@@ -122,7 +122,7 @@ Flare-up 발생
 | **≥72h** 통증 우선 | **베타메타손 장기형 (Betamethasone)** 점막하 | 72h–7일 최우수 |
 | 3 | 재개통 + 수산화칼슘 (Calcium Hydroxide, CH) 첩약 | [미검증 — 일반 임상 원칙] |
 
-**하지 않는 것 [확인 — Shamszadeh 2020 SR+MA, 8 RCT n=690]**
+**하지 않는 것 [확인 — Shamszadeh 2021 SR+MA, 8 RCT n=690]**
 
 > 예방적 항생제 처방 → 통증·부종 전 시점(6–72h) **무효** — 쓰지 않는다
 
@@ -145,7 +145,7 @@ Flare-up 발생
 ## Related Papers
 
 - [[endodontics/visit-protocol/ohshima-2026-factors-associated-endodontic-flare-ups-sr]] — risk-factor SR/MA; supplies the incidence baseline and the risk hierarchy that opens the whole protocol.
-- [[drug/antibiotics/shamszadeh-2020-antibiotics-postoperative-endodontic-symptoms-sr]] — the negative-evidence anchor against antibiotic prophylaxis.
+- [[drug/antibiotics/shamszadeh-2021-antibiotics-postoperative-endodontic-symptoms-sr]] — the negative-evidence anchor against antibiotic prophylaxis.
 - [[drug/analgesics/yavari-2019-submucosal-corticosteroids-postoperative-pain-rct]] — postoperative corticosteroid axis; time-dependent dexamethasone vs. betamethasone.
 - [[drug/analgesics/rodrigues-2024-preemptive-dexamethasone-diclofenac-endodontic-rct]] — preemptive analgesia/anesthesia axis; the hot-tooth IANB-success evidence.
 - [[overviews/endodontic-postoperative-pain-overview]] — sibling overview covering irrigation and kinematics determinants of postoperative pain; complements this pharmacological/risk-factor axis without overlap.
