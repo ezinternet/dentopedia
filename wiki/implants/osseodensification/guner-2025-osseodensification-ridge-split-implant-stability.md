@@ -1,5 +1,5 @@
 ---
-title: "OD vs Conventional in Ridge Split: ISQ Advantage in Maxilla (Guner 2025)"
+title: "Comparing the Effect of Osseodensification Versus Conventional Drilling Technique on Implant Stability and Bone Width in the Alveolar Ridge Split Procedure: A Retrospective Study."
 authors: Yunus Emre Guner, Varol Canakci
 year: 2025
 date: 2025-10-21
