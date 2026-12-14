@@ -103,7 +103,7 @@ tags: [navigation, category-index, esthetic-soft-tissue]
 | [[staas-2026-fiipp-palatal-position-cbct-3year|Flapless immediate implant placement and provisionalisation (FIIPP) using a palatal implant position (≥ 2 mm): A prospective multicentre CBCT study with a 3-year follow-up]] |
 | [[su-2010-implant-abutment-crown-contour-critical-subcritical|Considerations of implant abutment and crown contour: critical contour and subcritical contour]] |
 | [[sutariya-2022-soft-tissue-immediate-provisionalization-sr-ma|The soft tissue esthetic outcome with and without immediate provisionalization in immediate implants: A systematic review and meta-analysis]] |
-| [[tamim-2025-custom-healing-abutment-immediate-implant|Custom healing abutments for immediate implant placement: A systematic review and meta-analysis]] |
+| [[tamim-2025-custom-healing-abutment-immediate-implant|Clinical outcome of custom healing abutments in immediate implant placement: A systematic review and meta-analysis.]] |
 | [[torra-moneny-2024-connective-tissue-grafts-immediate-implant-sr-ma|Association of Connective Tissue Grafts in Immediate Implants: Systematic Review and Meta-Analysis]] |
 | [[wang-2020-volumetric-facial-contour-changes-immediately|Volumetric facial contour changes of immediately placed implants with and without immediate provisionalization]] |
 | [[wang-2026-immediate-anterior-implant-primary-stability-aesthetic|The success rate and aesthetic outcomes of immediate anterior implant placement based on primary stability: A retrospective study]] |
@@ -111,6 +111,6 @@ tags: [navigation, category-index, esthetic-soft-tissue]
 | [[weigl-2016-impact-immediately-placed-restored|The impact of immediately placed and restored single-tooth implants on hard and soft tissues in the anterior maxilla]] |
 | [[wittneben-2013-dynamic-compression-technique-soft-tissue-conditioning|Peri-implant soft tissue conditioning with provisional restorations in the esthetic zone: the dynamic compression technique]] |
 | [[wu-2026-immediate-provisionalization-natural-crown-frc|Effect of immediate provisionalization using natural crowns with fiber splints on gingival contour and esthetic outcomes after immediate implant placement: a randomized clinical trial]] |
-| [[yan-2016-soft-hard-tissue-immediate-placement-restoration-esthetic|Soft and hard tissue changes after immediate placement, immediate restoration, or immediate loading of single-tooth implants in esthetic zone: a systematic review and meta-analysis]] |
+| [[yan-2016-soft-hard-tissue-immediate-placement-restoration-esthetic|Soft and Hard Tissue Changes Following Immediate Placement or Immediate Restoration of Single-Tooth Implants in the Esthetic Zone: A Systematic Review and Meta-Analysis.]] |
 | [[yang-2019-labial-bone-thickness-esthetics-iipp|The thickness of labial bone affects the esthetics of immediate implant placement and provisionalization in the esthetic zone: A prospective cohort study]] |
 | [[zadikian-2026-open-healing-immediate-implant-mucosa|Impact of an open healing approach on peri-implant mucosa following immediate implant placement with transmucosal provisionalization: a systematic review and meta-analysis]] |
