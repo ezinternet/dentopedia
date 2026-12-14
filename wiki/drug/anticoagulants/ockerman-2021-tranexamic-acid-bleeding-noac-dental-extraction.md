@@ -76,4 +76,4 @@ Multicenter (4 Belgian hospitals), double-blind, placebo-controlled RCT; block r
 - [[izzetti-2024-doac-bleeding-management-tooth-extraction-prospective]] - extends: adds a controlled test of TXA in a similar DOAC population with overall bleeding around 26-29% in this trial.
 - [[kaddah-2024-tranexamic-acid-gelfoam-warfarin]] - topical TXA in warfarin patients; measured pain only, so it neither supports nor contradicts the hemostasis result here.
 - [[higashi-2025-tooth-extraction-protocol-doac-clinical-trial]] - related: trough-timed uninterrupted DOAC extraction without TXA (different design; prose link only).
-- [[sitthikornvanich-2026-tranexamic-acid-gauze-hemostatic-oral-surgery]], [[bergo-2026-topical-tranexamic-acid-powder-dentistry]], [[swissdentj-2026-gelatin-sponge-tranexamic-acid-anticoagulated]] - other topical TXA evidence in the category.
+- [[sitthikornvanich-2026-tranexamic-acid-gauze-hemostatic-oral-surgery]], [[bergo-2026-topical-tranexamic-acid-powder-dentistry]], [[octavian-2026-gelatin-sponge-tranexamic-acid-anticoagulated]] - other topical TXA evidence in the category.
