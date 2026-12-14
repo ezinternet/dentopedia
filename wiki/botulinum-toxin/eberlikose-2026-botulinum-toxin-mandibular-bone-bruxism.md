@@ -66,4 +66,4 @@ The proposed mechanism is indirect: BoNT-A reduces masticatory muscle activity �
 ## Related Papers
 
 - [[botulinum-toxin/angelo-2026-incobotulinumtoxina-standardized-protocol-myogenous-tmd]] — soft-tissue functional outcomes (pain, MMO) at 12 months; this paper extends to bone-level effects
-- [[botulinum-toxin/yan-2025-masseter-elasticity-botulinum-toxin-ultrasound]] — masseter microstructural changes (elastography); soft-tissue counterpart to this bone study
+- [[botulinum-toxin/yan-2026-masseter-elasticity-botulinum-toxin-ultrasound]] — masseter microstructural changes (elastography); soft-tissue counterpart to this bone study
