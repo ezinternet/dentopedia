@@ -1,5 +1,5 @@
 ---
-title: "A Review of Evidence-Based Recommendations for Pericoronitis Management and a Systematic Review of Antibiotic Prescribing for Pericoronitis among Dentists"
+title: "A Review of Evidence-Based Recommendations for Pericoronitis Management and a Systematic Review of Antibiotic Prescribing for Pericoronitis among Dentists: Inappropriate Pericoronitis Treatment Is a Critical Factor of Antibiotic Overuse in Dentistry."
 authors: Schmidt J, Kunderova M, Pilbauerova N, Kapitan M
 year: 2021
 doi: 10.3390/ijerph18136796
