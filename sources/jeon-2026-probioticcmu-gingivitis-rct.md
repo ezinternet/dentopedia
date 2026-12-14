@@ -14,7 +14,7 @@ text_filename: jeon-2026-probioticcmu-gingivitis-rct.txt
 
 ## Why Ingested
 
-Probiotic adjuncts for periodontal/gingival inflammation are an active area where the wiki holds a sibling RCT, [[wiki/periodontics/kim-2026-probiotics-nspt-periodontal-db-rct]] (probiotics adjunct to non-surgical periodontal therapy). This Jeon 2026 double-blind, placebo-controlled RCT tests an oral probiotic (OraCMU / ProbioticCMU) as a *standalone* daily supplement in gingivitis/incipient periodontitis — reinforcing the probiotic-for-gingival-inflammation evidence base with a clean placebo comparator and mechanistic (inflammatory-marker, microbiota) readouts. Ingested to strengthen the periodontics probiotic cluster and provide a non-NSPT (supplement-only) data point alongside the NSPT-adjunct sibling.
+Probiotic adjuncts for periodontal/gingival inflammation are an active area where the wiki holds a sibling RCT, [[wiki/periodontics/lundtorp-olsen-2026-probiotics-nspt-periodontal-db-rct]] (probiotics adjunct to non-surgical periodontal therapy). This Jeon 2026 double-blind, placebo-controlled RCT tests an oral probiotic (OraCMU / ProbioticCMU) as a *standalone* daily supplement in gingivitis/incipient periodontitis — reinforcing the probiotic-for-gingival-inflammation evidence base with a clean placebo comparator and mechanistic (inflammatory-marker, microbiota) readouts. Ingested to strengthen the periodontics probiotic cluster and provide a non-NSPT (supplement-only) data point alongside the NSPT-adjunct sibling.
 
 ## Three-line Summary
 
@@ -80,7 +80,7 @@ At week 8, the probiotic (OraCMU) group vs placebo:
 
 ## 6. Related Work
 
-- [[wiki/periodontics/kim-2026-probiotics-nspt-periodontal-db-rct]] — sibling 2026 double-blind RCT testing probiotics as an adjunct to non-surgical periodontal therapy; this Jeon trial complements it with a standalone-supplement (non-NSPT) design in milder (gingivitis/incipient periodontitis) disease.
+- [[wiki/periodontics/lundtorp-olsen-2026-probiotics-nspt-periodontal-db-rct]] — sibling 2026 double-blind RCT testing probiotics as an adjunct to non-surgical periodontal therapy; this Jeon trial complements it with a standalone-supplement (non-NSPT) design in milder (gingivitis/incipient periodontitis) disease.
 - [[wiki/periodontics/tsilingaridis-2026-biofilm-induced-gingivitis-children-adolescents]] — biofilm-induced gingivitis in children/adolescents; shares the gingival-inflammation outcome focus (GI, BOP, plaque) in a different population.
 
 ## 7. Glossary
