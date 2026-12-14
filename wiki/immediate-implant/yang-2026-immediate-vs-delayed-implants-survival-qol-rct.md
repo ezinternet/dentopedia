@@ -1,5 +1,5 @@
 ---
-title: "Yang 2026 — Immediate vs Delayed Implants: Survival, QoL, Patient Satisfaction RCT"
+title: "Impact of Immediate vs Delayed Dental Implants on Survival, Patient Satisfaction, and Quality of Life."
 category: immediate-implant
 stem: yang-2026-immediate-vs-delayed-implants-survival-qol-rct
 source: yang-2026-immediate-vs-delayed-implants-survival-qol-rct.md
