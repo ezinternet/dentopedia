@@ -1,5 +1,5 @@
 ---
-title: "Impact of Immediate vs Delayed Dental Implants on Survival, Patient Satisfaction, and Quality of Life"
+title: "Impact of Immediate vs Delayed Dental Implants on Survival, Patient Satisfaction, and Quality of Life."
 authors: Yang Y, Zhou S, Ma Y, Wang X, Chen J, Dong Q
 year: 2026
 journal: Oral Health & Preventive Dentistry
