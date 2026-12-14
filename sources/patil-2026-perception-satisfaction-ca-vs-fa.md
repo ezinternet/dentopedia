@@ -1,5 +1,5 @@
 ---
-title: "Perception and satisfaction in patients using clear aligners versus fixed orthodontic appliances"
+title: "Perception and satisfaction in patients using clear aligners versus fixed orthodontic appliances."
 authors: "Patil et al."
 year: 2026
 doi: "10.6026/973206300220770"
