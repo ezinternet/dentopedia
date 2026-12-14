@@ -1,5 +1,5 @@
 ---
-title: "Black Stain and Dental Caries in Children: A Systematic Review and Meta-Analysis"
+title: "The association between black stain and lower risk of dental caries in children: a systematic review and meta-analysis."
 authors: Mousa HRF, Radwan MZ, Wassif GOM, Wassel MO
 year: 2022
 doi: 10.1186/s42506-022-00107-3
