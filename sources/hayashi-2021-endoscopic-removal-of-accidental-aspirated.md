@@ -1,5 +1,5 @@
 ---
-title: "Endoscopic removal of accidental aspirated and ingested dental foreign bodies"
+title: "Endoscopic removal of accidental aspirated and ingested dental foreign bodies: A cross-sectional study."
 authors: "Hayashi H, Taniguchi T, Momokita M, Ishihama T, Furuta H, Ota M, Abe A, Takeuchi K"
 year: 2021
 doi: "10.1097/MD.0000000000027602"
