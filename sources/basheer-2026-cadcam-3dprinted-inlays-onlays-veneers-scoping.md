@@ -1,5 +1,5 @@
 ---
-title: "Advances in Digital Restorative Dentistry: Evaluation of Clinical Outcome Parameters of CAD/CAM and 3D-Printed Inlays, Onlays, and Veneers - A Scoping Review"
+title: "Advances in Digital Restorative Dentistry: Evaluation of Clinical Outcome Parameters of CAD/CAM and 3D-Printed Inlays, Onlays, and Veneers-Scoping Review."
 authors: Syed Nahid Basheer, Syed Wali Peeran
 year: 2026
 doi: 10.1155/ijod/7117281
