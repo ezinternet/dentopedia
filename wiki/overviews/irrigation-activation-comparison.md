@@ -160,7 +160,7 @@ LLM-Wiki 세정·소독 **36편 합성** (2026-07-11 refresh — 34편 버전에
 
 | Confidence | 출처 | 결론 |
 |---|---|---|
-| **sr+ma (umbrella, 9 SR, AMSTAR 2)** | [[endodontics/irrigation/lazaro-2026-laser-activated-irrigation-endodontics-umbrella]] | **레이저 종류별 임상 역할 분화** — erbium(Er:YAG/Er,Cr:YSGG)이 근관 소독·근첨 치유에 가장 일관, diode은 술후 통증(48–72h photobiomodulation), Nd:YAG은 심부 세관 침투 but **미세균열 위험**; erbium도 PUI 대비 일관된 우위는 아님(대안 수준); 9편 중 1편만 high, 4편 critically low |
+| **sr+ma (umbrella, 9 SR, AMSTAR 2)** | [[endodontics/irrigation/duarte-2026-laser-activated-irrigation-endodontics-umbrella]] | **레이저 종류별 임상 역할 분화** — erbium(Er:YAG/Er,Cr:YSGG)이 근관 소독·근첨 치유에 가장 일관, diode은 술후 통증(48–72h photobiomodulation), Nd:YAG은 심부 세관 침투 but **미세균열 위험**; erbium도 PUI 대비 일관된 우위는 아님(대안 수준); 9편 중 1편만 high, 4편 critically low |
 | **sr (15편, 2015–2025)** | [[endodontics/irrigation/fiegler-rudol-2025-eryag-laser-root-canal-disinfection-sr]] | **15편 전원이 Er:YAG(PIPS/SWEEPS) 우위** — 소독·biofilm 파괴·도말층 제거가 기존·초음파보다 일관 향상; **NaOCl 농도 낮춰도 효과 유지**, 술후 불편 감소 보고; 단 파라미터 이질성으로 pooling 불가 |
 | **narrative-review (59편)** | [[endodontics/irrigation/do-2020-eryag-laser-pips-endodontic-irrigation-review]] | Er:YAG LAI/PIPS가 33/59 연구에서 기존 방법 우위 — **그러나 in vivo 연구 0건, 표준 프로토콜 부재** |
 | **narrative-review** | [[endodontics/irrigation/cheung-2021-irrigant-activation-methods-clinical-review]] | 레이저 임상 근거 부족으로 보류 판정 |
