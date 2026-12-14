@@ -1,17 +1,17 @@
 ---
 title: "Impact of macrogeometry on the primary stability and bone markers of dental implants: A prospective, controlled, randomized, split-mouth clinical study."
 authors: Chanquini AM, Vargas-Moreno VF, Corrêa MG, Pimentel SP, Cirano FR, Casati MZ, Marcello-Machado RM
-year: 2025
-date: 2025-12-01
+year: 2026
+date: 2026-06-01
 doi: 10.1016/j.prosdent.2025.11.042
 pmid: "41421946"
-source: chanquini-2025-macrogeometry-implant-stability-bone-markers-split-mouth-rct.md
+source: chanquini-2026-macrogeometry-implant-stability-bone-markers-split-mouth-rct.md
 category: implants/isq
 evidence_level: rct
 source_collection: pubmed-text
 full_text: false
-text_path: /Users/oracleneo/llm-wiki/papers/chanquini-2025-macrogeometry-implant-stability-bone-markers-split-mouth-rct.txt
-text_filename: chanquini-2025-macrogeometry-implant-stability-bone-markers-split-mouth-rct.txt
+text_path: /Users/oracleneo/llm-wiki/papers/chanquini-2026-macrogeometry-implant-stability-bone-markers-split-mouth-rct.txt
+text_filename: chanquini-2026-macrogeometry-implant-stability-bone-markers-split-mouth-rct.txt
 tags: [implant-macrogeometry, tapered-implant, cylindrical-implant, primary-stability, ISQ, ITV, bone-markers, split-mouth-RCT, healing-chamber, TNF-alpha, resonance-frequency-analysis]
 ---
 
