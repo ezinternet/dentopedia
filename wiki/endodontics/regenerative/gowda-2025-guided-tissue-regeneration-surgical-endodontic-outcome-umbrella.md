@@ -73,5 +73,5 @@ The result is a clean hierarchy: membrane+graft (or membrane+biologic) combinati
 
 ## Related Papers
 
-- [[endodontics/he-2026-hemostatic-agents-periapical-surgery-sr-ma]] — same procedural context (periapical/apical surgery); that SR+MA addresses hemostatic-agent choice during surgery, this umbrella review addresses regenerative/GTR adjunct choice — complementary decision points in the same operative workflow.
+- [[endodontics/genchi-2026-hemostatic-agents-periapical-surgery-sr-ma]] — same procedural context (periapical/apical surgery); that SR+MA addresses hemostatic-agent choice during surgery, this umbrella review addresses regenerative/GTR adjunct choice — complementary decision points in the same operative workflow.
 - [[bone-regeneration/elgali-2017-guided-bone-regeneration-materials-mechanisms]] — general GBR barrier-membrane materials/mechanisms narrative review; this umbrella review provides the endodontic-surgery-specific comparative efficacy hierarchy (e-PTFE, collagen, hydroxyapatite, CGF combinations) that operationalizes those general GBR principles in the periapical-defect context.
