@@ -35,7 +35,7 @@ tags: [navigation, category-index, dental-handpiece]
 | [[allison-2024-bioaerosols-airborne-transmission-dental-clinic|Bioaerosols and Airborne Transmission in the Dental Clinic]] |
 | [[ercoli-2009-cutting-efficiency-temperature-rotary-electric|In vitro comparison of the cutting efficiency and temperature production of ten different rotary cutting instruments. Part II: electric handpiece and comparison with turbine.]] |
 | [[esteves-oliveira-2025-laser-assisted-caries-removal-meta-analysis|Efficacy of laser-assisted caries removal and hard tissue preparation: A meta-analysis]] |
-| [[ghoneim-2024-aerosol-generating-procedures-control-mitigation|Aerosol-generating procedures and associated control/mitigation measures: CDHA/ADHA position paper]] |
+| [[ghoneim-2024-aerosol-generating-procedures-control-mitigation|Aerosol-generating procedures and associated control/mitigation measures: Position paper from the Canadian Dental Hygienists Association and the American Dental Hygienists' Association.]] |
 | [[lahdentausta-2022-aerosol-concentrations-size-distributions-clinical|Aerosol concentrations and size distributions during clinical dental procedures]] |
 | [[matys-2020-dental-aerosol-hazard-risk-dental|Dental Aerosol as a Hazard Risk for Dental Workers]] |
 | [[pegg-2019-air-driven-dental-unit-mechanics|The Air-Driven Dental Unit: Form and Function at a Mechanical Level.]] |
