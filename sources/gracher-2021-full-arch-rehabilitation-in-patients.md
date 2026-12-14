@@ -6,7 +6,7 @@ text_filename: gracher-2021-full-arch-rehabilitation-in-patients.txt
 pmid: 33634393
 pmcid: PMC7907402
 doi: 10.1186/s40729-021-00297-z
-title: "Full arch rehabilitation in patients with atrophic upper jaws with zygomatic implants: a systematic review"
+title: "Full arch rehabilitation in patients with atrophic upper jaws with zygomatic implants: a systematic review."
 first_author: Gracher, Ana Helena Pereira
 year: 2021
 journal: "Int J Implant Dent"
