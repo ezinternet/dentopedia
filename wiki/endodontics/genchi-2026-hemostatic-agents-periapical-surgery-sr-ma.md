@@ -5,13 +5,13 @@ year: 2026
 date: 2026-02-01
 doi: 10.1016/j.joen.2026.02.004
 pmid: "41679429"
-source: he-2026-hemostatic-agents-periapical-surgery-sr-ma.md
+source: genchi-2026-hemostatic-agents-periapical-surgery-sr-ma.md
 category: endodontics
 evidence_level: sr+ma
 source_collection: pubmed-text
 full_text: false
-text_path: /Users/oracleneo/llm-wiki/papers/he-2026-hemostatic-agents-periapical-surgery-sr-ma.txt
-text_filename: he-2026-hemostatic-agents-periapical-surgery-sr-ma.txt
+text_path: /Users/oracleneo/llm-wiki/papers/genchi-2026-hemostatic-agents-periapical-surgery-sr-ma.txt
+text_filename: genchi-2026-hemostatic-agents-periapical-surgery-sr-ma.txt
 tags: [periapical-surgery, hemostasis, ferric-sulfate, epinephrine, aluminum-chloride, bone-wax, tranexamic-acid, SR-MA]
 ---
 
