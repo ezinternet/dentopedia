@@ -1,10 +1,10 @@
 ---
 title: "Improved access to the bone marrow space by multiple perforations of the alveolar bundle bone after tooth extraction-A case report."
 authors: Ulm C, Strbac GD, Stavropoulos A, Esfandeyari A, Dobsak T, Bertl K
-year: 2021
-date: 2026-10-21
+year: 2022
+date: 2022-02-01
 doi: 10.1002/cre2.474
-source: ulm-2021-bundle-bone-perforation-socket-healing.md
+source: ulm-2022-bundle-bone-perforation-socket-healing.md
 category: bone-regeneration/ridge-preservation
 evidence_level: case-report
 source_collection: pubmed-text
@@ -12,8 +12,8 @@ full_text: true
 pmid: 34296542
 pmc: PMC8874110
 source_url: https://pubmed.ncbi.nlm.nih.gov/34296542/
-text_path: /Users/oracleneo/llm-wiki/papers/ulm-2021-bundle-bone-perforation-socket-healing.txt
-text_filename: ulm-2021-bundle-bone-perforation-socket-healing.txt
+text_path: /Users/oracleneo/llm-wiki/papers/ulm-2022-bundle-bone-perforation-socket-healing.txt
+text_filename: ulm-2022-bundle-bone-perforation-socket-healing.txt
 tags:
   - bundle-bone
   - labial-bone
@@ -105,8 +105,8 @@ The technique can be applied before unassisted socket healing **or** before any 
 This paper fills the mechanistic gap between:
 
 - **Araújo 2005** ([[araujo-2005-dimensional-ridge-alterations-tooth-extraction]]) — described *what* happens (two-phase resorption; buccal worse than palatal) but explained it only as "buccal wall is mostly bundle bone" without structural anatomy
-- **Todorovic 2023** ([[immediate-implant/anatomic-assessment/todorovic-2023-buccal-palatal-alveolar-bone]]) — confirmed micro-CT that buccal is <0.5 mm and bundle bone only; Ulm 2021 explains *structurally why* there is no trabecular bone behind it
-- **Chappuis 2013 / 2015** — documented clinical buccal volume loss; Ulm 2021 gives the anatomical reason
+- **Todorovic 2023** ([[immediate-implant/anatomic-assessment/todorovic-2023-buccal-palatal-alveolar-bone]]) — confirmed micro-CT that buccal is <0.5 mm and bundle bone only; Ulm 2022 explains *structurally why* there is no trabecular bone behind it
+- **Chappuis 2013 / 2015** — documented clinical buccal volume loss; Ulm 2022 gives the anatomical reason
 
 The perforation concept connects to:
 - **Trombelli 2008** ([[trombelli-2008-modeling-remodeling-human-extraction-sockets]]) — ridge preservation / socket healing timeline
