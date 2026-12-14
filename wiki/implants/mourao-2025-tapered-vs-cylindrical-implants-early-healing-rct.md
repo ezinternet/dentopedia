@@ -16,7 +16,7 @@ text_filename: mourao-2025-tapered-vs-cylindrical-implants-early-healing-rct.txt
 tags: [tapered-implant, cylindrical-implant, implant-macrogeometry, primary-stability, early-healing, evidence-based-dentistry]
 relations:
   - type: applies-to
-    target: monje-2025-implant-design-stability-early-healing-rct
+    target: charoenniwassakul-2025-implant-design-stability-early-healing-rct
 ---
 
 ## Three-line Summary
@@ -68,5 +68,5 @@ Appraised RCT (as summarized in the commentary):
 
 ## Related Papers
 
-- [[implants/isq/monje-2025-implant-design-stability-early-healing-rct]] — implant-design early-healing stability sibling RCT; this commentary's findings on design vs technique apply to interpreting that work (relation: applies-to).
+- [[implants/isq/charoenniwassakul-2025-implant-design-stability-early-healing-rct]] — implant-design early-healing stability sibling RCT; this commentary's findings on design vs technique apply to interpreting that work (relation: applies-to).
 - [[implants/isq/song-2026-tapered-straight-implants-immediate-loading-3year]] — tapered vs straight implants under immediate loading at 3 years; covers the immediate-loading scenario this RCT explicitly excludes.
