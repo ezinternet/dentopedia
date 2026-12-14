@@ -15,7 +15,7 @@ text_filename: pan-2025-acupuncture-neuropathic-orofacial-pain-review.txt
 
 ## Why Ingested
 
-기존 [[wiki/oral-medicine/khan-2023-trigeminal-neuralgia-therapeutic-approach-sr]]는 삼차신경통 (Trigeminal Neuralgia, TN)의 약물 사다리(카르바마제핀 1차)를 정리했지만 침술 (Acupuncture) 같은 비약물 대안은 다루지 않았다. 본 narrative review는 TN·구강작열감증후군 (Burning Mouth Syndrome, BMS)·측두하악장애 (Temporomandibular Disorders, TMD)·대상포진후신경통 (Postherpetic Neuralgia, PHN) 전반에 걸친 침술의 기전·임상근거를 정리해 신경병증성 구강안면통증 (Neuropathic Orofacial Pain, NOP) 관리 옵션을 확장하고, 특히 TN에서 침술이 카르바마제핀보다 우월했다는 NMA 인용은 [[wiki/oral-medicine/khan-2023-trigeminal-neuralgia-therapeutic-approach-sr]]의 약물 우선 사다리에 대한 상충 신호로 검토할 가치가 있다.
+기존 [[wiki/oral-medicine/rana-2023-trigeminal-neuralgia-therapeutic-approach-sr]]는 삼차신경통 (Trigeminal Neuralgia, TN)의 약물 사다리(카르바마제핀 1차)를 정리했지만 침술 (Acupuncture) 같은 비약물 대안은 다루지 않았다. 본 narrative review는 TN·구강작열감증후군 (Burning Mouth Syndrome, BMS)·측두하악장애 (Temporomandibular Disorders, TMD)·대상포진후신경통 (Postherpetic Neuralgia, PHN) 전반에 걸친 침술의 기전·임상근거를 정리해 신경병증성 구강안면통증 (Neuropathic Orofacial Pain, NOP) 관리 옵션을 확장하고, 특히 TN에서 침술이 카르바마제핀보다 우월했다는 NMA 인용은 [[wiki/oral-medicine/rana-2023-trigeminal-neuralgia-therapeutic-approach-sr]]의 약물 우선 사다리에 대한 상충 신호로 검토할 가치가 있다.
 
 ## Three-line Summary
 
@@ -72,7 +72,7 @@ As a narrative (non-systematic, non-meta-analytic) review with no explicit searc
 
 ## 6. Related Work
 
-- Pharmacological TN ladder (carbamazepine/oxcarbazepine first-line, lamotrigine/baclofen second-line, BoNT-A/MVD for refractory cases): [[wiki/oral-medicine/khan-2023-trigeminal-neuralgia-therapeutic-approach-sr]].
+- Pharmacological TN ladder (carbamazepine/oxcarbazepine first-line, lamotrigine/baclofen second-line, BoNT-A/MVD for refractory cases): [[wiki/oral-medicine/rana-2023-trigeminal-neuralgia-therapeutic-approach-sr]].
 - Pharmacological TMD/BMS evidence base (NSAIDs/intra-articular injections for TMD-joint, cyclobenzaprine for TMD-muscle, clonazepam/capsaicin for BMS, all low-moderate GRADE): [[wiki/tmj/haggman-henrikson-2017-pharmacological-orofacial-pain-sr-ma]].
 - Cross-paper TN/PTTN synthesis: [[wiki/overviews/trigeminal-neuralgia-neuropathy-overview]].
 - Post-traumatic trigeminal neuropathy after endodontic treatment (a distinct NOP subtype not covered by this review): [[wiki/oral-medicine/alkhutari-2023-post-traumatic-trigeminal-neuropathy-endodontic-sr]].
