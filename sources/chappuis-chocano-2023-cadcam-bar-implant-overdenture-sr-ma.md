@@ -1,5 +1,5 @@
 ---
-title: "Systematic review and meta-analysis of the clinical performance of implant-supported overdentures retained by CAD-CAM bars"
+title: "A systematic review and meta-analysis of the clinical performance of implant-supported overdentures retained by CAD-CAM bars."
 authors: Chappuis-Chocano AP, Del Pino M, Costa Mendes V, Marin Mendez TO, Sehnem H, Vieira Costa RM, Bezzon OL, dos Santos Junior JF
 year: 2023
 doi: 10.1590/1678-7757-2023-0054
