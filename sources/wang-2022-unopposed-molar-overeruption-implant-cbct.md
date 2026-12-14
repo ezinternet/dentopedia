@@ -1,5 +1,5 @@
 ---
-title: "Three-dimensional position changes of unopposed molars before implant rehabilitation: a short-term retrospective cohort analysis"
+title: "Three-dimensional position changes of unopposed molars before implant rehabilitation: a short-term retrospective cohort analysis."
 authors: Anqi Wang, Jie Cao, Haoyun Zhang, Bo Zhang, Gang Yang, Wenjie Hu, Kwok-Hung Chung
 year: 2022
 doi: 10.1186/s12903-022-02619-y
