@@ -49,7 +49,7 @@ Parallel-arm pilot RCT (randomized via Randomizer Numbers app v1.4.0) at the Uni
 ## Related Papers
 - [[implants/isq/do-vale-souza-2021-relation-insertion-torque-implant-stability]] — same ITV–ISQ correlation question, here extended to the BL-vs-TL design axis (reinforces)
 - [[implants/isq/de-elio-2023-insertion-torque-resonance-frequency-tapered-parallel-implants]] — RCT comparing ITV and RFA across implant designs; consistent measurement science and findings (reinforces)
-- [[implants/isq/monje-2025-implant-design-stability-early-healing-rct]] — RCT showing design-driven stability during early healing, with insertion torque not predicting secondary biological stability (extends; consistent)
+- [[implants/isq/charoenniwassakul-2025-implant-design-stability-early-healing-rct]] — RCT showing design-driven stability during early healing, with insertion torque not predicting secondary biological stability (extends; consistent)
 - [[implants/mourao-2025-tapered-vs-cylindrical-implants-early-healing-rct]] — EBD appraisal noting osteotomy technique may dominate primary stability over macrogeometry (consistent)
 - [[implants/isq/lages-2018-isq-insertion-torque-correlation-sr]] — SR of the ISQ–insertion-torque correlation this trial independently re-tests (reinforces)
 - [[implants/isq/baldi-2018-insertion-torque-isq-tapered-knife-edge]] — ITV–ISQ correlation in tapered knife-edge implants (reinforces)
