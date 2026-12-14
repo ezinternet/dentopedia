@@ -19,7 +19,7 @@ relations:
   - type: reinforces
     target: izzetti-2024-doac-bleeding-management-tooth-extraction-prospective
   - type: extends
-    target: swissdentj-2026-gelatin-sponge-tranexamic-acid-anticoagulated
+    target: octavian-2026-gelatin-sponge-tranexamic-acid-anticoagulated
   - type: reinforces
     target: xiang-2026-continuous-interrupted-doac-minimal-bleeding-sr-ma
 ---
@@ -78,6 +78,6 @@ This split-mouth randomized trial from University Medical Center Mainz (source: 
 ## Related Papers
 
 - [[drug/anticoagulants/izzetti-2024-doac-bleeding-management-tooth-extraction-prospective]] — reinforces: prospective DOAC cohort reaching the same non-interruption plus local hemostasis message; this RCT adds a randomized insert comparison limited to FXa inhibitors.
-- [[drug/anticoagulants/swissdentj-2026-gelatin-sponge-tranexamic-acid-anticoagulated]] — extends: gelatin sponge plus tranexamic acid is the review-level topic; here PRF is tested directly against a plain gelatine sponge in anticoagulated patients.
+- [[drug/anticoagulants/octavian-2026-gelatin-sponge-tranexamic-acid-anticoagulated]] — extends: gelatin sponge plus tranexamic acid is the review-level topic; here PRF is tested directly against a plain gelatine sponge in anticoagulated patients.
 - [[drug/anticoagulants/al-suliman-2025-surgicel-gelfoam-post-extraction-bleeding-anticoagulant]] — other local hemostatic comparison (oxidized cellulose vs gelatin sponge) in anticoagulated extractions.
 - [[drug/anticoagulants/xiang-2026-continuous-interrupted-doac-minimal-bleeding-sr-ma]] — SR+MA on continuing vs interrupting DOACs; consistent with the conclusion here. No supersession or contradiction: this small RCT neither overturns nor conflicts with existing pages.
