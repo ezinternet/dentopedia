@@ -1,5 +1,5 @@
 ---
-title: "Zirconia vs metal-ceramic full crowns: inflammatory markers and masticatory function (propensity-matched cohort)"
+title: "Study on the effects of zirconia restorations in oral prosthodontics on inflammatory factor levels and masticatory function."
 authors: Zhang W, Zou F, Xiong J
 year: 2026
 date: 2026-01-16
