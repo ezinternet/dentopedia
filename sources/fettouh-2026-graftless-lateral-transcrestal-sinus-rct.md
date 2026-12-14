@@ -9,8 +9,8 @@ source_collection: pubmed-text
 full_text: false
 pmid: "41074385"
 source_url: https://doi.org/10.1111/clr.70055
-text_path: /Users/oracleneo/llm-wiki/papers/fettouh-2025-graftless-lateral-transcrestal-sinus-rct.txt
-text_filename: fettouh-2025-graftless-lateral-transcrestal-sinus-rct.txt
+text_path: /Users/oracleneo/llm-wiki/papers/fettouh-2026-graftless-lateral-transcrestal-sinus-rct.txt
+text_filename: fettouh-2026-graftless-lateral-transcrestal-sinus-rct.txt
 ---
 
 ## Why Ingested
