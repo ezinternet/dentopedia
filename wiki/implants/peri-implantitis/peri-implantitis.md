@@ -48,7 +48,7 @@ tags: [navigation, category-index, peri-implantitis]
 | [[cafferata-2025-impaired-treg-mediated-immune-regulation|Impaired Treg-Mediated Immune Regulation in Peri-Implantitis Lesions and Implant Loss: Insights From Histological and Molecular Analyses]] |
 | [[carra-2023-primordial-primary-prevention-peri-implant-sr-ma|Primordial and primary prevention of peri-implant diseases: A systematic review and meta-analysis]] |
 | [[chih-2023-the-impact-of-smoking-on|The impact of smoking on peri-implant microbiota: A systematic review]] |
-| [[chrcanovic-2025-neck-design-peri-implant-tissues-12mo-rct|Influence of Neck Design on Peri-Implant Hard and Soft Tissues: A 12-Month Randomized Clinical Trial of Immediately Placed Implants]] |
+| [[porta-ferrer-2025-neck-design-peri-implant-tissues-12mo-rct|Influence of Neck Design on Peri-Implant Hard and Soft Tissues: A 12-Month Randomized Clinical Trial of Immediately Placed Implants]] |
 | [[chuachamsai-2022-adjunctive-measures-peri-implant-mucositis|The effectiveness of adjunctive measures in managing peri-implant mucositis: an umbrella review]] |
 | [[clementini-2026-evaluation-of-the-adjunctive-use|Evaluation of the Adjunctive Use of Er:YAG Laser or Erythritol Air-Polishing in the Non-Surgical Treatment of Peri-Implantitis: A Pilot RCT]] |
 | [[de-2026-impact-of-oral-hygiene-instructions|Impact of Oral Hygiene Instructions in the Resolution of Peri-Implant Mucositis. A Randomized Controlled Trial]] |
