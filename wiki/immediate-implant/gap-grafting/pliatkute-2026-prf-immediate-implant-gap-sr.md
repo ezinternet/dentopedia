@@ -4,7 +4,7 @@ authors: "Pliatkute I, Pliavga V, Jakonyte A, Juodzbalys G"
 year: 2026
 date: 2026-04-01
 doi: 10.23736/S2724-6329.25.05171-X
-source: pliatkute-2025-prf-immediate-implant-gap-sr.md
+source: pliatkute-2026-prf-immediate-implant-gap-sr.md
 category: [immediate-implant/gap-grafting]
 evidence_level: sr
 pdf_path: null
@@ -25,7 +25,7 @@ relations:
 ---
 
 > [!warning] abstract-only — full text not retrieved
-> Evidence summarized from PubMed abstract only (papers/pliatkute-2025-prf-immediate-implant-gap-sr.txt). Effect estimates, methods, and risk of bias cannot be verified from this source.
+> Evidence summarized from PubMed abstract only (papers/pliatkute-2026-prf-immediate-implant-gap-sr.txt). Effect estimates, methods, and risk of bias cannot be verified from this source.
 
 ## Three-line Summary
 
