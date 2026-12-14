@@ -39,7 +39,7 @@ tags: [navigation, category-index, infected-socket]
 | [[colak-2023-immediate-implant-periapical-pathology-retrospective|Survival rates of immediate implants placed in extraction sockets with chronic periapical pathology]] |
 | [[crippa-2020-laser-therapy-for-infected-sites|Laser Therapy for Infected Sites and Immediate Dental Implants in the Esthetic Zone: A Case Report and Review of Literature]] |
 | [[crippa-2022-immediate-dental-implant-placement-post|Immediate dental implant placement in post-extraction-infected sites decontaminated with Er,Cr:YSGG laser: a retrospective cohort study]] |
-| [[da-silva-2023-short-implant-and-heavy-smokers|Short Implant and Heavy Smokers as Predictors for Failure of Immediate Implants in Infected Sockets: A Retrospective Study]] |
+| [[da-silva-2023-short-implant-and-heavy-smokers|Short Implant and Heavy Smokers as Predictors for Failure of Immediate Implants: a Retrospective Study.]] |
 | [[de-oliveira-neto-2019-immediate-dental-implants-placed-into|Immediate dental implants placed into infected sites present a higher risk of failure than immediate dental implants placed into non-infected sites: Systematic review and meta-analysis]] |
 | [[espada-salgado-2026-immediate-implant-infected-socket-scoping-review|Immediate implant placement in infected extraction sockets: A scoping review of case selection, decontamination protocols, clinical outcomes and complications]] |
 | [[kakar-2020-immediate-implant-placement-infected-sockets|Immediate Implant Placement in Infected Sockets: A Consecutive Cohort Study]] |
