@@ -18,7 +18,7 @@ relations:
   - type: extends
     target: pediatric-2026-dental-anxiety-contemporary-assessment-management
   - type: applies-to
-    target: cernega-2022-efficacy-hypnosis-dental-anxiety-phobia
+    target: wolf-2022-efficacy-hypnosis-dental-anxiety-phobia
 tags: [dental-anxiety, dental-phobia, cbt, sedation, behavior-management]
 ---
 
@@ -106,6 +106,6 @@ Both reduce dental anxiety. Psychological response is **not immediate** (needs s
 ## Related Papers
 
 - [[behavioral-dentistry/dental-anxiety/pediatric-2026-dental-anxiety-contemporary-assessment-management]] — extends to adults: pediatric-focused assessment/management counterpart to this adult framework.
-- [[behavioral-dentistry/dental-anxiety/cernega-2022-efficacy-hypnosis-dental-anxiety-phobia]] — related: SR+MA of one modality (hypnosis) sitting inside this review's decision framework; also independently flags CBT as the strongest-evidence technique.
+- [[behavioral-dentistry/dental-anxiety/wolf-2022-efficacy-hypnosis-dental-anxiety-phobia]] — related: SR+MA of one modality (hypnosis) sitting inside this review's decision framework; also independently flags CBT as the strongest-evidence technique.
 - [[behavioral-dentistry/dental-anxiety/ashley-2018-sedation-children-undergoing-dental-treatment]] — reinforces; Cochrane SR+MA evidence for the pharmacological-sedation pathway in this framework (paediatric).
 - [[behavioral-dentistry/dental-anxiety/melini-2020-conscious-sedation-dental-anxiety-third-molar]] — reinforces; adult conscious-sedation SR for the same pharmacological pathway.
