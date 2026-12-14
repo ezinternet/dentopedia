@@ -1,5 +1,5 @@
 ---
-title: "Impact of Macrogeometry on Primary Stability and Bone Markers of Dental Implants: A Prospective, Controlled, Randomized, Split-Mouth Clinical Study"
+title: "Impact of macrogeometry on the primary stability and bone markers of dental implants: A prospective, controlled, randomized, split-mouth clinical study."
 authors: Chanquini AM, Vargas-Moreno VF, Corrêa MG, Pimentel SP, Cirano FR, Casati MZ, Marcello-Machado RM
 year: 2025
 doi: 10.1016/j.prosdent.2025.11.042
