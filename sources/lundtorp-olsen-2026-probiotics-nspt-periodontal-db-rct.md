@@ -9,8 +9,8 @@ category: periodontics
 source_collection: pubmed-text
 full_text: true
 source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13263718/
-text_path: /Users/oracleneo/llm-wiki/papers/kim-2026-probiotics-nspt-periodontal-db-rct.txt
-text_filename: kim-2026-probiotics-nspt-periodontal-db-rct.txt
+text_path: /Users/oracleneo/llm-wiki/papers/lundtorp-olsen-2026-probiotics-nspt-periodontal-db-rct.txt
+text_filename: lundtorp-olsen-2026-probiotics-nspt-periodontal-db-rct.txt
 ---
 
 ## Why Ingested
