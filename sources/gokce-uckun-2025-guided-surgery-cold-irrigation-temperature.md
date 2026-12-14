@@ -1,5 +1,5 @@
 ---
-title: "Investigation and prevention of intraosseous temperature rise in guided implant surgery: an ex-vivo study"
+title: "Investigation and prevention of intraosseous temperature rise in guided implant surgery: an ex-vivo study."
 authors: "Gökçe Uçkun G, Saygılı S, Kasapoğlu MB, Erdem MA, Çankaya AB"
 year: 2025
 date: 2025-07-26
