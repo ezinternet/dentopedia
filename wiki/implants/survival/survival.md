@@ -36,7 +36,7 @@ tags: [navigation, category-index, survival]
 | [[aghaloo-2019-systemic-diseases-medications-implant-osseointegration-sr|The Effects of Systemic Diseases and Medications on Implant Osseointegration: A Systematic Review]] |
 | [[al-ansari-2022-diabetes-mellitus-dental-implants-sr-ma|Diabetes Mellitus and Dental Implants: A Systematic Review and Meta-Analysis]] |
 | [[almeida-2017-dental-implants-sjogren-syndrome-sr|Dental implants in Sjögren's syndrome patients: A systematic review]] |
-| [[alqahtani-2020-condensing-osteitis-implant-gbr-delayed|Implant Treatment for a Patient With Large Condensing Osteitis: GBR + Delayed Protocol]] |
+| [[alqahtani-2020-condensing-osteitis-implant-gbr-delayed|Implant Treatment for a Patient With Large Condensing Osteitis: Case Report.]] |
 | [[alrowis-2025-factors-affecting-dental-implant-failure-retrospective|Factors Affecting Dental Implant Failure: A Retrospective Analysis]] |
 | [[andrade-2021-survival-rate-peri-implant-evaluation|Survival rate and peri-implant evaluation of immediately loaded dental implants in individuals with type 2 diabetes mellitus: a systematic review and meta-analysis]] |
 | [[antoun-2017-retrospective-study-1592-consecutively-performed|A retrospective study on 1592 consecutively performed operations in one private referral clinic. Part I: Early inflammation and early implant failures]] |
@@ -73,7 +73,7 @@ tags: [navigation, category-index, survival]
 | [[guarnieri-2025-analysis-risk-factors-related-early|Analysis of Risk Factors Related to Early Implant Failures in Patients Attending a Private Practice Setting: A Retrospective Study]] |
 | [[gurbanov-2024-implants-grafted-nongrafted-sites-sr|Dental Implants Placed in Grafted and Non-Grafted Sites: A Systematic Review]] |
 | [[hamade-2024-hypertension-dental-implants-sr-ma|Hypertension and Dental Implants: A Systematic Review and Meta-Analysis]] |
-| [[hassan-2023-basal-implant-condensing-osteitis-hyperdense-mandibular|Immediate Basal Implant in Hyperdense Lesion (Condensing Osteitis): Case Report]] |
+| [[hassan-2023-basal-implant-condensing-osteitis-hyperdense-mandibular|Single Tooth Replacement Using Immediately Loaded Basal Implant-Supported Fixed Prosthesis in a Hyperdense Lesion: A Case Report.]] |
 | [[hosseini-2024-sjogren-implant-prosthesis-5year-prospective|Prognosis of Single Implant-Supported Prosthesis in Patients With Primary Sjögren's Syndrome: A Five-Year Prospective Clinical Study]] |
 | [[james-2024-success-rates-of-dental-implants|Success Rates of Dental Implants in Patients With Diabetes: A Systematic Review]] |
 | [[jung-2021-gbr-22-24-year-maintenance-cohort|Clinical and radiographical performance of implants placed with simultaneous guided bone regeneration using resorbable and nonresorbable membranes after 22–24 years, a prospective, controlled clinical trial]] |
@@ -115,7 +115,7 @@ tags: [navigation, category-index, survival]
 | [[stiller-2024-effects-smoking-dental-implant-failure|The Effects of Smoking on Dental Implant Failure: A Current Literature Update]] |
 | [[stoichkov-2018-analysis-of-the-causes-of|Analysis of the causes of dental implant fracture: A retrospective clinical study]] |
 | [[sun-2023-effects-of-hyperlipidemia-on-osseointegration|Effects of Hyperlipidemia on Osseointegration of Dental Implants and Its Strategies]] |
-| [[taghsimi-2022-implant-hyperdense-jaw-lesions-narrative-review|Efficiency and Safety of Dental Implantation in the Area of Hyperdense Jaw Lesions]] |
+| [[taghsimi-2022-implant-hyperdense-jaw-lesions-narrative-review|Efficiency and Safety of Dental Implantation in the Area of Hyperdense Jaw Lesions: A Narrative Review.]] |
 | [[tattan-2021-surgery-start-time-and-early|Surgery start time and early implant failure: A case-control study]] |
 | [[teles-2026-implant-performance-10yr-crosssectional|Cross-sectional Study on the Performance of Implants After More Than 10 Years in Function]] |
 | [[tonini-2022-successful-osseointegrated-implants-hypertensive|Successful Osseointegrated Implants in Hypertensive Patients: Retrospective Clinical Study]] |
