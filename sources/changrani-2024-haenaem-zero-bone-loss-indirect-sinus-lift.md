@@ -1,5 +1,5 @@
 ---
-title: "[RETRACTED] Evaluation of the Efficacy of the HaeNaem Zero Bone Loss Kit in Indirect Sinus Lift Using Osseodensification"
+title: "Evaluation of the Efficacy of the HaeNaem Zero Bone Loss Kit in Indirect Sinus Lift Using Osseodensification."
 authors: Rachel Changrani, Amod P. Patankar, Swapna A. Patankar, Pranjali Kulkarni, Amisha Sharma
 year: 2024
 doi: 10.7759/cureus.73130
