@@ -1,5 +1,5 @@
 ---
-title: "Oral Health-Related Quality of Life in Orthodontic Patients: A Comprehensive Narrative Review"
+title: "Quality of Life in Orthodontic Patients Before and After Appliance Therapy: A Narrative Review."
 authors: "Chehab et al."
 year: 2026
 doi: "10.3390/jcm15082973"
