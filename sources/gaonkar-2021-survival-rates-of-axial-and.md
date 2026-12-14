@@ -1,6 +1,6 @@
 ---
 doi: "10.4103/jips.jips_100_20"
-title: "Survival rates of axial and tilted implants in the rehabilitation of edentulous jaws using the All-on-four™ concept: A systematic review"
+title: "Survival rates of axial and tilted implants in the rehabilitation of edentulous jaws using the All-on-four™ concept: A systematic review."
 authors: ["Gaonkar, Sneha Harishchandra", "Aras, Meena Ajay", "Chitre, Vidya", "Mascarenhas, Kennedy", "Amin, Bhavya", "Rajagopal, Praveen"]
 year: 2021
 journal: "J Indian Prosthodont Soc"
