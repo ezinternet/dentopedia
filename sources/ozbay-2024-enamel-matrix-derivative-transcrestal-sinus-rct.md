@@ -1,5 +1,5 @@
 ---
-title: "The Evaluation of Enamel Matrix Derivative on the Bone Regenerative Potential of the Dental Implant with the Transcrestal Sinus Floor Elevation Approach: A Randomized, Parallel CBCT Study"
+title: "The Evaluation of Enamel Matrix Derivative on the Bone Regenerative Potential of the Dental Implant with the Transcrestal Sinus Floor Elevation Approach: A Randomized, Parallel CBCT Study."
 authors: Ozbay D, Tunc S, Uraz Corekci A, Guler Ayyildiz B, Cula S
 year: 2024
 doi: 10.11607/jomi.10506
