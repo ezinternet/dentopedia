@@ -1,5 +1,5 @@
 ---
-title: "Cappare 2019 — RCT: Conventional vs Digital Impressions for Full-Arch Maxillary Rehabilitation"
+title: "Conventional versus Digital Impressions for Full Arch Screw-Retained Maxillary Rehabilitations: A Randomized Clinical Trial."
 authors: "Cappare, Paolo; Sannino, Gianpaolo; Minoli, Margherita"
 year: 2019
 date: 2019-03-01
