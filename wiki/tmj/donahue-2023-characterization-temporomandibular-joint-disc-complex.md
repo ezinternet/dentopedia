@@ -1,5 +1,5 @@
 ---
-title: "TMJ Disc Complex — Posterior Attachment Characterization (Donahue 2023)"
+title: "Characterization of the Temporomandibular Joint Disc Complex in the Yucatan Minipig."
 authors: "Donahue RP, Kallins EG, Hu JC, Athanasiou KA"
 year: 2023
 date: 2023-05-29
