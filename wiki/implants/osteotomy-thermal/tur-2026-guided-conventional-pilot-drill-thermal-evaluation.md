@@ -1,5 +1,5 @@
 ---
-title: "Thermal evaluation of pilot- and partially guided implant surgery — in vitro automated robotic drilling study"
+title: "Thermal evaluation of pilot- and partially guided implant surgery - an in vitro study using automated robotic drilling."
 authors: Tur D, Tian Z, Giannis K, Unger E, Mittlboeck M, Rausch-Fan X, Strbac GD
 year: 2026
 date: 2026-07-10
