@@ -8,8 +8,8 @@ category: endodontics
 source_collection: pubmed-text
 full_text: false
 source_url: https://pubmed.ncbi.nlm.nih.gov/41679429/
-text_path: /Users/oracleneo/llm-wiki/papers/he-2026-hemostatic-agents-periapical-surgery-sr-ma.txt
-text_filename: he-2026-hemostatic-agents-periapical-surgery-sr-ma.txt
+text_path: /Users/oracleneo/llm-wiki/papers/genchi-2026-hemostatic-agents-periapical-surgery-sr-ma.txt
+text_filename: genchi-2026-hemostatic-agents-periapical-surgery-sr-ma.txt
 ---
 
 ## Why Ingested
