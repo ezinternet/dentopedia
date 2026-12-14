@@ -15,7 +15,7 @@ text_filename: katz-2024-platelet-rich-fibrin-hemostatic-agent-dental-extraction
 
 ## Why Ingested
 
-[[drug/anticoagulants/guardieiro-2023-chitosan-cellulose-hemostasis-dapt-rct]] and [[drug/anticoagulants/swissdentj-2026-gelatin-sponge-tranexamic-acid-anticoagulated]] cover chitosan, cellulose, gelatin sponge and tranexamic acid as local hemostatics in anticoagulated extraction, but the wiki had no systematic review of autologous PRF in this setting ([[oral-surgery/dinkova-2025-local-hemostasis-oral-surgery-review]] only mentions platelet concentrates narratively). This SR fills that gap and positions PRF against those comparators.
+[[drug/anticoagulants/guardieiro-2023-chitosan-cellulose-hemostasis-dapt-rct]] and [[drug/anticoagulants/octavian-2026-gelatin-sponge-tranexamic-acid-anticoagulated]] cover chitosan, cellulose, gelatin sponge and tranexamic acid as local hemostatics in anticoagulated extraction, but the wiki had no systematic review of autologous PRF in this setting ([[oral-surgery/dinkova-2025-local-hemostasis-oral-surgery-review]] only mentions platelet concentrates narratively). This SR fills that gap and positions PRF against those comparators.
 
 ## Three-line Summary
 
