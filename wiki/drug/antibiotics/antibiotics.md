@@ -70,7 +70,7 @@ tags: [navigation, category-index, antibiotics]
 | [[sandulescu-2024-antibiotic-prescribing-dental-best-practices-review|Antibiotic Prescribing in Dental Medicine—Best Practices for Successful Implementation]] |
 | [[sbricoli-2024-antibiotic-prescribing-habits-dentistry-survey|Antibiotic-Prescribing Habits in Dentistry: A Questionnaire-Based Study]] |
 | [[segura-egea-2017-antibiotics-in-endodontics-a-review|Antibiotics in Endodontics: a review]] |
-| [[shamszadeh-2020-antibiotics-postoperative-endodontic-symptoms-sr|Effects of antibiotic administration on post-operative endodontic symptoms in patients with pulpal necrosis: A systematic review and meta-analysis.]] |
+| [[shamszadeh-2021-antibiotics-postoperative-endodontic-symptoms-sr|Effects of antibiotic administration on post-operative endodontic symptoms in patients with pulpal necrosis: A systematic review and meta-analysis.]] |
 | [[sperotto-2024-antibiotic-prophylaxis-infective-endocarditis-sr-ma|Antibiotic Prophylaxis and Infective Endocarditis Incidence Following Invasive Dental Procedures: A Systematic Review and Meta-Analysis]] |
 | [[sutej-2024-antibiotic-prescribing-trends-dentistry-croatia|Antibiotic Prescribing Trends in Dentistry during Ten Years' Period—Croatian National Study]] |
 | [[tampi-2019-antibiotics-pulpitis-apical-abscess-sr|Antibiotics for the urgent management of symptomatic irreversible pulpitis, symptomatic apical periodontitis, and localized acute apical abscess: Systematic review and meta-analysis]] |
