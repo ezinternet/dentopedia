@@ -13,7 +13,7 @@ category: [botulinum-toxin]
 
 ## Why Ingested
 
-PSQI(피츠버그 수면 질 지수)를 1차 결과 지표로 사용한 드문 브럭시즘 BoNT-A 연구. 기존 보유 논문들이 주로 통증(VAS)·기능을 평가하는 반면, 본 연구는 수면 질 개선이 통증 개선보다 더 지속적임을 6개월 종단 데이터로 보임. [[botulinum-toxin/ergezen-2025-botulinum-toxin-sleep-quality-bruxism]]과 함께 "BoNT-A → 수면 질 개선" 축 구성.
+PSQI(피츠버그 수면 질 지수)를 1차 결과 지표로 사용한 드문 브럭시즘 BoNT-A 연구. 기존 보유 논문들이 주로 통증(VAS)·기능을 평가하는 반면, 본 연구는 수면 질 개선이 통증 개선보다 더 지속적임을 6개월 종단 데이터로 보임. [[botulinum-toxin/ergezen-2026-botulinum-toxin-sleep-quality-bruxism]]과 함께 "BoNT-A → 수면 질 개선" 축 구성.
 
 ## Three-line Summary
 
@@ -82,7 +82,7 @@ Abstract-only.
 
 ## 6. Related Work
 
-- [[botulinum-toxin/ergezen-2025-botulinum-toxin-sleep-quality-bruxism]] — PSQI-based BoNT-A sleep quality study (awake + sleep bruxism cohort); complementary
+- [[botulinum-toxin/ergezen-2026-botulinum-toxin-sleep-quality-bruxism]] — PSQI-based BoNT-A sleep quality study (awake + sleep bruxism cohort); complementary
 - [[botulinum-toxin/aldosari-2026-occlusal-splints-vs-botulinum-sleep-bruxism-sr-ma]] — SR+MA on OS vs BoNT-A including sleep bruxism context
 
 ## 7. Glossary
