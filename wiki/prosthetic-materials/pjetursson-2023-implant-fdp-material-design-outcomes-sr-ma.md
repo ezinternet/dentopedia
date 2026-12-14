@@ -1,5 +1,5 @@
 ---
-title: "Implant-Supported Multi-Unit FDP: Material and Design Influence on Clinical Outcomes — SR+MA"
+title: "Systematic review evaluating the influence of the prosthetic material and prosthetic design on the clinical outcomes of implant-supported multi-unit fixed dental prosthesis in the posterior area."
 authors: Pjetursson BE, Sailer I, Merino-Higuera E, Spies BC, Burkhardt F, Karasan D
 year: 2023
 date: 2023-09-01
