@@ -4,15 +4,15 @@ authors: Kumar A, Aggarwal A, et al.
 year: 2023
 date: 2023-01-01
 doi: 10.4103/jcd.jcd_320_22
-source: kumar-2022-cytotoxicity-bioc-ceraseal-mtafillapex-ahplus.md
+source: kumar-2023-cytotoxicity-bioc-ceraseal-mtafillapex-ahplus.md
 category: [endodontics/obturation]
 evidence_level: in-vitro
 source_collection: pubmed-text
 full_text: true
 pmid: "36908731"
 pmcid: "PMC10003288"
-text_path: /Users/oracleneo/llm-wiki/papers/kumar-2022-cytotoxicity-bioc-ceraseal-mtafillapex-ahplus.txt
-text_filename: kumar-2022-cytotoxicity-bioc-ceraseal-mtafillapex-ahplus.txt
+text_path: /Users/oracleneo/llm-wiki/papers/kumar-2023-cytotoxicity-bioc-ceraseal-mtafillapex-ahplus.txt
+text_filename: kumar-2023-cytotoxicity-bioc-ceraseal-mtafillapex-ahplus.txt
 tags: [ceraseal, bioceramic-sealer, cytotoxicity, mtt-assay, biocompatibility]
 ---
 
