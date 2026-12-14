@@ -85,7 +85,7 @@ In-vitro 마이크로-CT 연구 (하악소구치 36개, 군당 12개): AH Plus B
 
 - Clinical Ceraseal outcome — [[endodontics/spinelli-2024-three-year-single-cone-ceraseal-cohort]], [[endodontics/zamparini-2023-premixed-calcium-silicate-carrier-based-2year]].
 - CSBS physico-chemical basis — [[endodontics/kunam-2024-wettability-ahplus-ceraseal-guttaflow]] (wettability), [[endodontics/maharti-2024-calcium-silicate-apatite-deposition-ph]] (apatite deposition / pH).
-- Biocompatibility cluster — [[endodontics/kumar-2022-cytotoxicity-bioc-ceraseal-mtafillapex-ahplus]], [[endodontics/de-almeida-junior-2024-cytotoxicity-bioactivity-ceraseal-bioroot]], [[endodontics/gaafar-2025-inflammatory-response-neosealer-ceraseal-fibroblasts]].
+- Biocompatibility cluster — [[endodontics/kumar-2023-cytotoxicity-bioc-ceraseal-mtafillapex-ahplus]], [[endodontics/de-almeida-junior-2024-cytotoxicity-bioactivity-ceraseal-bioroot]], [[endodontics/gaafar-2025-inflammatory-response-neosealer-ceraseal-fibroblasts]].
 - Single-cone / CaSi obturation context — [[endodontics/song-2022-sealer-based-obturation-epoxy-calcium-silicate-rct]], [[endodontics/abada-2025-obturation-techniques-post-obturation-pain-rct]].
 
 ## 7. Glossary
