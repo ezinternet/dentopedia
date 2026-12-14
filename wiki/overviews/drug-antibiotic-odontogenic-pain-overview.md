@@ -8,7 +8,7 @@ tags: [antibiotic, endodontics, pulpitis, apical-periodontitis, apical-abscess, 
 source_papers:
   - drug/antibiotics/lockhart-2019-antibiotic-pulpal-periapical-pain-swelling
   - drug/antibiotics/tampi-2019-antibiotics-pulpitis-apical-abscess-sr
-  - drug/antibiotics/shamszadeh-2020-antibiotics-postoperative-endodontic-symptoms-sr
+  - drug/antibiotics/shamszadeh-2021-antibiotics-postoperative-endodontic-symptoms-sr
   - drug/antibiotics/segura-egea-2017-antibiotics-in-endodontics-a-review
   - drug/antibiotics/teoh-2021-oral-antibiotic-empirical-acute-dentoalveolar-infections
   - drug/antibiotics/goel-2020-antibiotic-prescriptions-in-pediatric-dentistry
@@ -25,7 +25,7 @@ source: synthesis
 > [!summary] 한국어 핵심요약
 > - **핵심 원칙 하나: 치통 = 감염이 아니다.** 증상성 비가역적 치수염 (Symptomatic Irreversible Pulpitis, SIP), 치수괴사 + 국소농양 (Localized Acute Apical Abscess, LAAA), 치관주위염 (Pericoronitis) — 모두 항생제가 치료가 아니다. 1차 처치는 항상 **결정적 보존 치과치료 (Definitive Conservative Dental Treatment, DCDT): 발수·근관치료·절개배농.** [확인]
 > - **ADA 2019 CPG (Lockhart + Tampi)**: SIP±근단치주염 (Symptomatic Apical Periodontitis, SAP) → 항생제 **강한 비권고 (낮은 확실성)**. 치수괴사 + 국소농양 → 항생제 **조건부 비권고 (매우 낮은 확실성)**. 즉시 DCDT 불가 시에만 **지연처방 (delayed prescription)** 옵션: amoxicillin 500 mg 1일 3회. [확인]
-> - **근관치료 후 예방 항생제**: Shamszadeh 2020 SR+MA (8 RCT, n=690) — 통증 5개 시점 모두 SMD 유의하지 않음 (전부 p>0.05). 근관치료 후 항생제 예방 투여는 근거 없음. [확인]
+> - **근관치료 후 예방 항생제**: Shamszadeh 2021 SR+MA (8 RCT, n=690) — 통증 5개 시점 모두 SMD 유의하지 않음 (전부 p>0.05). 근관치료 후 항생제 예방 투여는 근거 없음. [확인]
 > - **유럽 근관치료 항생제 지침 (Segura-Egea 2017, ESE 공식)**: SIP·치수괴사·급성 근단치주염·국소 급성 근단농양 → 항생제 **NO**. 발열(≥38°C)·개구장애 (Trismus)·림프절병증·광범위 봉와직염 동반 시에만 **YES**. 유럽 치과의사 40–86%가 금기 상황에서 처방 중. [확인]
 > - **급성 치성감염 경험적 항생제 (Teoh 2021, SR, n=8편)**: 채택된 거의 모든 요법이 임상 성공; **배농 시 무항생제 = 광범위 항생제 동일 결과**. 1차 = 배농·감염원 제거; 항생제는 전신 침범 시에만 보조. 광범위 1차 처방 불필요 — 좁은 스펙트럼 (amoxicillin)으로 충분. [확인]
 > - **치관주위염 (Pericoronitis)**: Schmidt 2021 SR (11편) — 경증·중등도는 국소 세척·변연제거가 1차; 항생제는 심부공간 감염·전신 증상 동반 시만. 그러나 **치과의사의 ~75%, 환자 코호트의 >50%가 항생제 처방** — 치과 항생제 과처방 1–4위 진단. 주 원인: 진단 불확실성 (47.3%)·시간 압박 (30%). [확인]
@@ -38,7 +38,7 @@ source: synthesis
 
 Synthesis of 10 papers (ADA CPG, 4 SR+MA, 2 SR, 3 narrative reviews) on antibiotic use for dental pain, pulpal/periapical conditions, and odontogenic infections: the unifying principle is that pain is not infection — systemic antibiotics are contraindicated for symptomatic irreversible pulpitis, pulp necrosis with localized abscess, and uncomplicated pericoronitis; definitive conservative dental treatment (DCDT: pulpotomy/pulpectomy/RCT/I&D) is invariably first-line, with antibiotics justified only when infection spreads beyond the periodontium with systemic signs (fever ≥38°C, trismus, lymphadenopathy, cellulitis).
 
-Prophylactic antibiotics do not reduce post-endodontic pain or swelling at any time point (Shamszadeh 2020 SR+MA, 8 RCTs, n=690; all SMDs non-significant), and a US PBRN prospective study (Law 2026, n=1,723) found 1-in-5 post-RCT patients received antibiotics anyway — with sociodemographic equity gaps showing minority patients prescribed more, not because of greater clinical need; European surveys document 40–86% inappropriate prescribing for endodontic conditions (Segura-Egea 2017), and pericoronitis drives inappropriate prescribing for ~75% of dentists (Schmidt 2021 SR, 11 studies).
+Prophylactic antibiotics do not reduce post-endodontic pain or swelling at any time point (Shamszadeh 2021 SR+MA, 8 RCTs, n=690; all SMDs non-significant), and a US PBRN prospective study (Law 2026, n=1,723) found 1-in-5 post-RCT patients received antibiotics anyway — with sociodemographic equity gaps showing minority patients prescribed more, not because of greater clinical need; European surveys document 40–86% inappropriate prescribing for endodontic conditions (Segura-Egea 2017), and pericoronitis drives inappropriate prescribing for ~75% of dentists (Schmidt 2021 SR, 11 studies).
 
 When genuine odontogenic infection warrants antibiotics, narrow-spectrum (amoxicillin) is equally effective as broad-spectrum with drainage established (Teoh 2021 SR, no-antibiotic = broad-spectrum in one study), and routine implant prophylaxis is contested — NNT=143 in a blinded-RCT-only analysis (Momand 2024) versus NNT=19 in the broader Cochrane pub5 (Esposito 2026) — so only extended or multi-dose courses are clearly unjustified; drug selection, pediatric dosing principles (Goel 2020 "4 D's"), and the delayed-prescription option for access-limited settings are covered.
 
@@ -46,7 +46,7 @@ When genuine odontogenic infection warrants antibiotics, narrow-spectrum (amoxic
 
 10편 (ADA CPG·SR+MA 4·SR 2·narrative 3) 종합: 통합 원칙은 **통증 ≠ 감염** — 증상성 비가역적 치수염 (SIP)·치수괴사 + 국소농양·비복잡 치관주위염에 전신 항생제 금기; 결정적 보존 치과치료 (DCDT: 발수·근관치료·근관형성·절개배농)가 불변의 1차 처치; 항생제는 감염이 치주를 넘어 전신 징후 (발열 ≥38°C·개구장애·림프절병증·봉와직염)를 동반할 때만 정당화.
 
-예방 항생제는 근관치료 후 통증·부종을 어느 시점에서도 유의미하게 감소시키지 않으며 (Shamszadeh 2020 SR+MA, 8 RCT, n=690; 전 시점 SMD 비유의), 미국 PBRN 전향 연구 (Law 2026, n=1,723)에서 5명 중 1명이 근관치료 후 항생제를 받았고 — 소수 인종·저학력 환자에게 과처방되는 형평성 격차 존재; 유럽 치과의사의 40–86%가 근관 치료 상태에서 부적절 처방 (Segura-Egea 2017), 치관주위염에서 ~75%가 항생제 처방 (Schmidt 2021 SR, 11편).
+예방 항생제는 근관치료 후 통증·부종을 어느 시점에서도 유의미하게 감소시키지 않으며 (Shamszadeh 2021 SR+MA, 8 RCT, n=690; 전 시점 SMD 비유의), 미국 PBRN 전향 연구 (Law 2026, n=1,723)에서 5명 중 1명이 근관치료 후 항생제를 받았고 — 소수 인종·저학력 환자에게 과처방되는 형평성 격차 존재; 유럽 치과의사의 40–86%가 근관 치료 상태에서 부적절 처방 (Segura-Egea 2017), 치관주위염에서 ~75%가 항생제 처방 (Schmidt 2021 SR, 11편).
 
 실제 감염에 항생제가 필요한 경우에도 배농 확립 시 좁은 스펙트럼 = 광범위 항생제 동일 결과 (Teoh 2021 SR); 임플란트 통상 예방 항생제는 이중맹검 RCT만 분석 시 NNT=143 (Momand 2024 SR+MA, 7 RCT, n=1,859)이나 포괄적 Cochrane pub5 (Esposito 2026, 15 RCT)는 NNT=19 — 근거가 갈리며 다회·연장 투여만 명확히 불필요; 소아 처방은 4 D's 원칙으로 최소화.
 
@@ -104,7 +104,7 @@ No RCT evidence exists for amoxicillin (only penicillin tested); all 3 RCTs carr
 
 ## 3. Post-Endodontic Symptoms — No Prophylactic Role
 
-[확인] Shamszadeh 2020 SR+MA (JOR, PMID 32681652); pulpal necrosis adults; 8 RCTs (n=690) for pain, 4 RCTs (n=149) for swelling:
+[확인] Shamszadeh 2021 SR+MA (JOR, PMID 32681652); pulpal necrosis adults; 8 RCTs (n=690) for pain, 4 RCTs (n=149) for swelling:
 
 | Outcome | Time points | Pooled SMD range | All significant? |
 |---|---|---|---|
@@ -296,7 +296,7 @@ Patient presents with dental pain, swelling, or odontogenic infection
 |---|---|---|
 | SIP: antibiotics ineffective, DCDT first-line | Strong (CPG, SR+MA, narrative review consensus) | Lockhart 2019, Tampi 2019, Segura-Egea 2017 |
 | PN-LAAA: antibiotics not routinely recommended | Moderate (conditional CPG + limited RCTs) | Lockhart 2019, Tampi 2019 |
-| Post-endodontic prophylaxis: no benefit | Moderate (SR+MA, 8 RCT, n=690) | Shamszadeh 2020 |
+| Post-endodontic prophylaxis: no benefit | Moderate (SR+MA, 8 RCT, n=690) | Shamszadeh 2021 |
 | Drainage = primary for odontogenic infection | Moderate (SR) | Teoh 2021 |
 | No-antibiotic = broad-spectrum with drainage | Low (single study in SR) | Teoh 2021 |
 | Narrow-spectrum sufficient for odontogenic infection | Moderate (SR + ESE review) | Teoh 2021, Segura-Egea 2017 |
@@ -319,7 +319,7 @@ Patient presents with dental pain, swelling, or odontogenic infection
 - [[drug/antibiotics/tampi-2019-antibiotics-pulpitis-apical-abscess-sr]] — companion SR+MA; GRADE evidence profiles underlying the ADA CPG (sr+ma, 2019)
 
 ### Post-endodontic and prophylaxis evidence
-- [[drug/antibiotics/shamszadeh-2020-antibiotics-postoperative-endodontic-symptoms-sr]] — post-endodontic prophylaxis null effect; 8 RCT, n=690 (sr+ma, 2020)
+- [[drug/antibiotics/shamszadeh-2021-antibiotics-postoperative-endodontic-symptoms-sr]] — post-endodontic prophylaxis null effect; 8 RCT, n=690 (sr+ma, 2020)
 - [[drug/antibiotics/law-2026-antibiotics-after-non-surgical-root]] — PBRN prospective: 19% post-RCT prescribing, equity gap (prospective, 2026)
 
 ### Endodontic antibiotic framework
