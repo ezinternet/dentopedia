@@ -53,10 +53,10 @@ tags: [navigation, category-index, transcrestal]
 | [[duan-2017-graft-free-maxillary-sinus-floor-elevation-sr-ma|Graft-Free Maxillary Sinus Floor Elevation: A Systematic Review and Meta-Analysis]] |
 | [[el-ghobashy-osseodensification-vs-osteotome-transcrestal-sinus|Osseodensification by Densah Burs versus Osteotome for Transcrestal Maxillary Sinus Lifting with Simultaneous Implant Placement]] |
 | [[farina-2018-morbidity-transcrestal-lateral-sinus-floor-elevation|Morbidity following transcrestal and lateral sinus floor elevation: A randomized trial]] |
-| [[farina-2023-effectiveness-morbidity-costs-transcrestal-lateral-rbh|Effectiveness, Morbidity, and Costs of Transcrestal vs Lateral Sinus Floor Elevation by Residual Bone Height: RCT Re-Analysis]] |
+| [[farina-2023-effectiveness-morbidity-costs-transcrestal-lateral-rbh|Effectiveness, Morbidity, and Costs of Transcrestal and Lateral Sinus Floor Elevation at Sites with Different Residual Bone Heights: A Re-Analysis of Data from a Parallel-Arm Randomized Trial.]] |
 | [[farina-2023-minimal-invasiveness-transcrestal-sinus-elevation|Minimal invasiveness in the transcrestal elevation of the maxillary sinus floor: A systematic review]] |
 | [[felix-2022-subantral-sinus-augmentation-hydraulic-lift-system|Subantral sinus augmentation using hydraulic lift system and alloplastic phosphosilicate putty followed by simultaneous implant placement for the rehabilitation of an atrophic posterior maxilla: A case report]] |
-| [[fettouh-2025-graftless-lateral-transcrestal-sinus-rct|Graftless Sinus Floor Elevation Using the Lateral or Transcrestal Approach: RCT, 1-Year]] |
+| [[fettouh-2025-graftless-lateral-transcrestal-sinus-rct|Graftless Sinus Floor Elevation Using the Lateral or Transcrestal Approach. A Randomized Clinical Trial With One Year Follow-Up.]] |
 | [[gaspar-2025-osseodensification-crestal-maxillary-sinus-elevation-narrative-review|Osseodensification technique in crestal maxillary sinus elevation — A narrative review]] |
 | [[guo-2020-non-grafted-platelet-concentrations-grafted-transcrestal-sinus|Therapeutic outcomes of non-grafted and platelet concentrations-grafted transcrestal maxillary sinus elevation (TSFE): SR+MA]] |
 | [[han-2016-primary-stability-bicortical-posterior-maxilla|Primary implant stability in a bone model simulating clinical situations for the posterior maxilla: an in vitro study]] |
@@ -65,7 +65,7 @@ tags: [navigation, category-index, transcrestal]
 | [[huwais-2018-transcrestal-sinus-augmentation-compaction-grafting-multicenter|A Multicenter Retrospective Clinical Study with Up-to-5-Year Follow-up Utilizing a Method that Enhances Bone Density and Allows for Transcrestal Sinus Augmentation Through Compaction Grafting]] |
 | [[imai-2022-primary-stability-implant-macrodesigns|Primary stability of different implant macrodesigns in a sinus floor elevation simulated model: an ex vivo study]] |
 | [[jia-2025-accuracy-robotic-cais-tsfe-posterior-maxilla|Accuracy of Robotic Computer-Assisted Implant Surgery Combined With Transcrestal Sinus Floor Elevation for Single-Tooth Implants: A Retrospective Case Series]] |
-| [[kadkhodazadeh-2024-transcrestal-maxillary-sinus-elevation-sr-ma|Clinical outcomes of implants placed with transcrestal maxillary sinus elevation: SR+MA]] |
+| [[kadkhodazadeh-2024-transcrestal-maxillary-sinus-elevation-sr-ma|Clinical outcomes of implants placed with transcrestal maxillary sinus elevation: a systematic review and meta-analysis.]] |
 | [[kafadar-gurbuz-2026-od-vs-osteotome-tsfe-isq-rct|Osseodensification vs Osteotome for Transcrestal Sinus Elevation: ISQ and PROMs RCT]] |
 | [[kang-2022-modified-osteotome-sinus-floor-elevation|Modified Osteotome Sinus Floor Elevation Technique for Multiple Edentulous Spaces: A Non-Randomized Controlled Trial]] |
 | [[kostakis-2025-graftless-sinus-lift-simultaneous-8year|Graftless sinus lift simultaneously with dental implants placement: a prospective cohort study]] |
@@ -80,7 +80,7 @@ tags: [navigation, category-index, transcrestal]
 | [[moriwaki-2016-implant-length-diameter-bicortical-anchorage-sinus-augmentation-fea|Influence of Implant Length and Diameter, Bicortical Anchorage, and Sinus Augmentation on Bone Stress Distribution: Three-Dimensional Finite Element Analysis]] |
 | [[mudalal-2019-endoscopic-sinus-lifting-immediate-implant|Minimally invasive endoscopic maxillary sinus lifting and immediate implant placement: A case report]] |
 | [[ng-2018-bicortical-engagement-atrophic-posterior-maxillae|Clinical Outcomes of Bicortical Engagement Implants in Atrophic Posterior Maxillae: A Retrospective Study with 1 to 5 Years Follow-up]] |
-| [[ozbay-2024-enamel-matrix-derivative-transcrestal-sinus-rct|Enamel Matrix Derivative in Transcrestal Sinus Floor Elevation: Randomized CBCT Study]] |
+| [[ozbay-2024-enamel-matrix-derivative-transcrestal-sinus-rct|The Evaluation of Enamel Matrix Derivative on the Bone Regenerative Potential of the Dental Implant with the Transcrestal Sinus Floor Elevation Approach: A Randomized, Parallel CBCT Study.]] |
 | [[ragher-2026-infrasinus-residual-ridge-height-cbct-indirect-sinus|Comparative evaluation of infrasinus residual ridge height in cone-beam computed tomography and on-site measurements during indirect sinus lift osteotomy: An observational study]] |
 | [[ragucci-2019-implant-exposure-sinus-cavity-sr|Influence of exposing dental implants into the sinus cavity on survival and complications rate: a systematic review]] |
 | [[rues-2020-bone-quality-primary-stability-bicortical-sinus|Effect of bone quality and quantity on the primary stability of dental implants in a simulated bicortical placement]] |
