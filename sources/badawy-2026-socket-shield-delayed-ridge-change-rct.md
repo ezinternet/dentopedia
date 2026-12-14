@@ -1,5 +1,5 @@
 ---
-title: "Randomized controlled trial of socket shield technique for ridge preservation without immediate implant placement"
+title: "Dimensional Changes of the Alveolar Ridge After Tooth Extraction Using the Socket Shield Technique Without Immediate Implant Placement: A Randomized Controlled Study."
 authors: "Badawy ST"
 year: 2026
 doi: 10.11607/jomi.11311
