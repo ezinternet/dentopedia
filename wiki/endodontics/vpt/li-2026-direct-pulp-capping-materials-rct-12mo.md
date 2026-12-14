@@ -1,18 +1,18 @@
 ---
 title: "Clinical Evaluation of Three Direct Pulp Capping Materials in Caries-Induced Pulpitis of Mature Permanent Teeth: A Randomized Controlled Trial."
-authors: Hu et al. (Shanghai Ninth People's Hospital, Shanghai Jiao Tong University School of Medicine)
+authors: Li Y, Zeng K, Chen B, Kang Q, Huang L, Huang H, Li T, Pan Y, Ran S, Xia W
 year: 2026
 date: 2026-01-01
 doi: 10.1002/cre2.70367
 pmid: "42188992"
 pmcid: "PMC13239863"
-source: hu-2026-direct-pulp-capping-materials-rct-12mo.md
+source: li-2026-direct-pulp-capping-materials-rct-12mo.md
 category: endodontics/vpt
 evidence_level: rct
 source_collection: pubmed-text
 full_text: true
-text_path: /Users/oracleneo/llm-wiki/papers/hu-2026-direct-pulp-capping-materials-rct-12mo.txt
-text_filename: hu-2026-direct-pulp-capping-materials-rct-12mo.txt
+text_path: /Users/oracleneo/llm-wiki/papers/li-2026-direct-pulp-capping-materials-rct-12mo.txt
+text_filename: li-2026-direct-pulp-capping-materials-rct-12mo.txt
 tags: [direct-pulp-capping, bioceramic, MTA, calcium-hydroxide, vital-pulp-therapy, RCT]
 relations:
   - type: extends
