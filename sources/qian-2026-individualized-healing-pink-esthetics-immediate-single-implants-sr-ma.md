@@ -74,7 +74,7 @@ Individualized healing improved PES without a survival or bone-loss penalty, but
 ## 6. Related Work
 
 - [[implants/ruhstorfer-2024-customized-vs-conventional-healing-abutments-sr]]: qualitative SR of customized vs conventional healing abutments (not immediate-specific).
-- [[immediate-implant/esthetic-soft-tissue/dutra-2025-customized-healing-abutments-immediate-implants]] and [[immediate-implant/esthetic-soft-tissue/tamim-2025-custom-healing-abutment-immediate-implant]]: customized healing abutments at immediate implants.
+- [[immediate-implant/esthetic-soft-tissue/dutra-2025-customized-healing-abutments-immediate-implants]] and [[immediate-implant/esthetic-soft-tissue/tamim-2026-custom-healing-abutment-immediate-implant]]: customized healing abutments at immediate implants.
 
 ## 7. Glossary
 
