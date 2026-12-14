@@ -33,7 +33,7 @@ source_papers:
   - drug/anticoagulants/lopez-silva-2025-post-extraction-bleeding-heparin
   - drug/anticoagulants/choudhary-2025-bleeding-thrombosis-noac-dental-management
   - drug/anticoagulants/bergo-2026-topical-tranexamic-acid-powder-dentistry
-  - drug/anticoagulants/swissdentj-2026-gelatin-sponge-tranexamic-acid-anticoagulated
+  - drug/anticoagulants/octavian-2026-gelatin-sponge-tranexamic-acid-anticoagulated
   - drug/anticoagulants/sitthikornvanich-2026-tranexamic-acid-gauze-hemostatic-oral-surgery
   - drug/anticoagulants/katz-2025-bleeding-risk-machine-learning-antithrombotic
   - drug/anticoagulants/elad-2026-general-dentists-anticoagulant-management-survey
@@ -90,7 +90,7 @@ agenda: agenda/2026-05-27_drug-overview-split.md
 > - **예약 시각이라는 새 변수(new)**: Higashi 2025는 "중단할까"가 아니라 "몇 시에 볼까"를 물어, 발치를 최저혈중농도(trough) 시각에 맞췄다 — 리바록사반 최종 복용 **14시간** 후, 다비가트란·아픽사반 **8시간** 후(즉 다음 복용 직전). 58명·84발치에서 출혈 0%/11.1% vs 와파린 10%(P=.324), 대량출혈 0건. DOAC는 하루 안에서 혈중농도가 크게 출렁이므로, **중단하지 않고도 가장 안전한 창을 고를 수 있다**는 것이 실무적 함의. 단 중단군 대조가 없어 타이밍 자체의 기여는 미입증.
 > - **절대 위험은 실제로 높다(new)**: Kaya 2025 맹검 환자-대조(DOAC 211명 vs 건강 219명) — 무출혈 47.9% vs 73.1%, 등급3 출혈 8.1% vs 0%(리바록사반 13.8% 최악, 다비가트란 0%), 통증은 동일. **"중단해도 이득 없다"와 "출혈이 안 는다"는 다른 말이다.** 단 이 연구는 봉합·국소지혈제를 일부러 쓰지 않아 실제 진료보다 출혈을 과대평가하므로, 수치가 아니라 *국소 지혈을 반드시 하라*는 근거로 읽어야 한다.
 > - **헤파린(new)**: 위키가 오래 비워둔 축. Lopez Silva 2025(95명·185발치) — 48시간 내 출혈 6.3%, **전원 거즈 압박만으로 지혈**, 중단·용량변경 불필요. 다만 미분획헤파린(Unfractionated Heparin, UFH)이 저분자량헤파린(Low-Molecular-Weight Heparin, LMWH)보다, 그리고 **마지막 투여 직후 발치일수록** 출혈이 많았다(p≤0.01) → 헤파린에서도 타이밍이 변수.
-> - **TXA 제형 사다리(new)**: 양치액만이 아니다. **분말** — 정제 250–500 mg을 분쇄해 생리식염수와 페이스트로 만들어 흡수성 스폰지에 적셔 발치와 충전(Bergo 2026, 10편 전부 항응고 중단 없이 지혈 성공). **젤라틴 스폰지+TXA 병용** — 유망하나 프로토콜 이질성이 커 표준화 불가(Swiss Dent J 2026, 16편). **즉시사용 거즈** — 2.5%가 5%와 동등하고 180일 안정(Sitthikornvanich 2026, 단 전임상). 양치액을 못 쓰는 상황(협조도 낮은 환자, 즉시 지혈 필요)에서 분말이 현실적 대안.
+> - **TXA 제형 사다리(new)**: 양치액만이 아니다. **분말** — 정제 250–500 mg을 분쇄해 생리식염수와 페이스트로 만들어 흡수성 스폰지에 적셔 발치와 충전(Bergo 2026, 10편 전부 항응고 중단 없이 지혈 성공). **젤라틴 스폰지+TXA 병용** — 유망하나 프로토콜 이질성이 커 표준화 불가(Octavian 2026, 16편). **즉시사용 거즈** — 2.5%가 5%와 동등하고 180일 안정(Sitthikornvanich 2026, 단 전임상). 양치액을 못 쓰는 상황(협조도 낮은 환자, 즉시 지혈 필요)에서 분말이 현실적 대안.
 > - **술자는 출혈 위험을 과대평가한다(new)**: Katz 2025(발치 2000건) — 실제 출혈은 4.35%뿐이고 단변량 유의 인자는 **이중요법 하나뿐**(9.4%). 경력 15년 술자는 97건을 출혈로 예측해 **위양성 92건 대 실제 17건**. 기계학습(균형정확도 58–62%)이 술자(53%)를 앞섰지만 우연(50%) 대비 소폭이라 알고리즘 분류 근거는 아니다 — 이 논문의 값어치는 **과잉경계가 수치로 찍혔다**는 데 있다.
 > - **내인성 출혈질환(new)**: 이 위키의 출혈 근거는 거의 전부 *약물유발*이었다. Mohamed Rohani 2025가 혈우병·폰빌레브란트병(von Willebrand Disease)·백혈병·다발골수종 등 **질환유발** 축을 연다 — 수치 없는 정성 자료라 케이스 구성용이지 인용용은 아니며, 이 환자군은 항응고제 프로토콜을 그대로 적용하지 말고 혈액내과 협진이 원칙.
 > - **근거가 진료로 옮겨지지 않고 있다(new)**: Elad 2026(미국 일반치과의 설문) — DOAC 환자에서 "어떤 검사를 해야 할지 모르겠다"가 최다 응답이고, 검사실 검사 시행이 VKA 27.1% vs DOAC 8.7%. Radia 2026(영국, 26명) — 11명만 출혈 위험을 알았고 **3명은 지시를 거슬러 스스로 복약을 바꿨다**. 위 §1–§8의 결론은 이미 정립됐는데 현장 실행이 못 따라오는 것이 남은 병목이며, 환자 교육이 그 지렛대다.
@@ -497,7 +497,7 @@ TXA 제형(양치액·분말·병용·거즈), 제제 간 head-to-head 비교, �
 | 헤파린 환자 발치: 중단 불필요, 거즈 압박으로 조절 | 낮음 (관찰 n=95·185발치, 초록 기반) | Lopez Silva 2025 |
 | 헤파린: UFH > LMWH 출혈, 최종투여 근접 시 출혈↑ | 매우 낮음 (사건 6건 이변량, 보정 불명) | Lopez Silva 2025 |
 | TXA 분쇄정제 분말(250–500 mg) 국소 적용으로 중단 없이 지혈 | 낮음 (scoping review 10편, 단독효과 미정량) | Bergo 2026 |
-| 젤라틴 스폰지+TXA 병용은 표준 프로토콜 제시 불가 | 낮음 (scoping review 16편, 이질성 과다) | Swiss Dent J 2026 |
+| 젤라틴 스폰지+TXA 병용은 표준 프로토콜 제시 불가 | 낮음 (scoping review 16편, 이질성 과다) | Octavian 2026 |
 | 술자는 출혈위험을 과대평가한다 (위양성 92건 vs 실제 17건) | 중간 (후향 n=2000) | Katz 2025 |
 | 기계학습 출혈예측은 임상 도입 근거 아님 (균형정확도 58–62%) | 낮음 (단일기관, 외부검증 없음) | Katz 2025 |
 | 근거-진료 간극: DOAC 검사법 미숙지·환자 교육 부족 | 낮음 (설문·소규모 service evaluation) | Elad 2026, Radia 2026 |
@@ -598,7 +598,7 @@ TXA 제형(양치액·분말·병용·거즈), 제제 간 head-to-head 비교, �
 
 **TXA 제형**
 - [[drug/anticoagulants/bergo-2026-topical-tranexamic-acid-powder-dentistry]] — scoping review 10편: 분쇄정제 250–500 mg + 생리식염수 페이스트를 스폰지에 적셔 발치와 충전, 전편 중단 없이 지혈 성공. (sr, 2026) — §3-1 분말 행.
-- [[drug/anticoagulants/swissdentj-2026-gelatin-sponge-tranexamic-acid-anticoagulated]] — scoping review 16편: 젤라틴 스폰지+TXA 병용, 이질성 과다로 표준 프로토콜 제시 불가. (sr, 2026) — §3-1 병용 행.
+- [[drug/anticoagulants/octavian-2026-gelatin-sponge-tranexamic-acid-anticoagulated]] — scoping review 16편: 젤라틴 스폰지+TXA 병용, 이질성 과다로 표준 프로토콜 제시 불가. (sr, 2026) — §3-1 병용 행.
 - [[drug/anticoagulants/sitthikornvanich-2026-tranexamic-acid-gauze-hemostatic-oral-surgery]] — 벤치: 즉시사용 TXA 거즈, 2.5%≡5%, 1분 내 87% 방출, 180일 안정. 임상 팔 없음. (in-vitro, 2026) — §3-1 전임상 행.
 
 **위험 예측·과잉경계**
