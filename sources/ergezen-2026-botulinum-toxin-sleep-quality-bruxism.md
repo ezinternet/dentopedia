@@ -6,8 +6,8 @@ doi: 10.1016/j.ijom.2025.11.011
 pmid: "41350165"
 source_collection: pubmed-text
 full_text: false
-text_path: /Users/oracleneo/llm-wiki/papers/ergezen-2025-botulinum-toxin-sleep-quality-bruxism.txt
-text_filename: ergezen-2025-botulinum-toxin-sleep-quality-bruxism.txt
+text_path: /Users/oracleneo/llm-wiki/papers/ergezen-2026-botulinum-toxin-sleep-quality-bruxism.txt
+text_filename: ergezen-2026-botulinum-toxin-sleep-quality-bruxism.txt
 category: [botulinum-toxin]
 ---
 
