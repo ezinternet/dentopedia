@@ -12,7 +12,7 @@ source_collection: pubmed-abstract
 
 Long-term (mean 10.6 years, up to 15.4 years) prospective data on zirconia ceramic 인레이 유지형 고정성 치과 보철물 (Inlay-Retained Fixed Dental Prosthesis, IRFDP) with a modified retainer design — one of the few studies exceeding 10 years for this prosthesis type. Directly informs clinical decision-making for single posterior tooth replacement without full-coverage preparations.
 
-→ [[inlay/chaar-2023-long-term-zirconia-ceramic-inlay-retained-fdps]]
+→ [[inlay/chaar-2024-long-term-zirconia-ceramic-inlay-retained-fdps]]
 
 ## Three-line Summary
 
