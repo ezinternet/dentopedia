@@ -1,5 +1,5 @@
 ---
-title: "Effect of Osteotomy Depth on Intraosseous Temperature During Implant Drilling: A Standardized CAD/CAM-Guided Thermocouple Study"
+title: "Effect of Osteotomy Depth on Intraosseous Temperature During Implant Drilling: A Standardized CAD/CAM-Guided Thermocouple Study."
 authors: Balkanlioğlu AC, Acikan İ
 year: 2026
 date: 2026-05-06
