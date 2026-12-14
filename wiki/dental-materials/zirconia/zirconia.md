@@ -73,7 +73,7 @@ tags: [navigation, category-index, zirconia]
 | [[jo-2018-liners-primers-zirconia-tensile-bond|Effect of liners and primers on tensile bond strength between zirconia and resin-based luting agent]] |
 | [[kamis-2023-cold-plasma-zirconia-resin-cement-bond|Effect of cold atmospheric plasma versus conventional surface treatments on the bond strength between CAD-CAM zirconia and resin cement]] |
 | [[kengtanyakich-2020-hydrothermal-degradation-cubic-translucent-zirconia|An experimental study on hydrothermal degradation of cubic-containing translucent zirconia]] |
-| [[khabadze-2025-artificial-aging-cubic-tetragonal-phase-zirconia|Analysis of the effect of artificial aging on the phase composition of zirconia dominated by the cubic and tetragonal phases with polished and glazed surfaces]] |
+| [[khabadze-2025-artificial-aging-cubic-tetragonal-phase-zirconia|Analysis of the effect of artificial aging on the phase composition of zirconia dominated by the cubic and tetragonal phases with polished and glazed surfaces: An in vitro study.]] |
 | [[khan-2026-3y-vs-5y-zirconia-antagonist-enamel-wear-pilot-rct|Comparative evaluation of the wear of polished opaque zirconia crowns, polished translucent zirconia crowns, and opposing natural teeth: a split-mouth clinical trial]] |
 | [[kheur-2022-a-comparative-study-on-simulated|A Comparative Study on Simulated Chairside Grinding and Polishing of Monolithic Zirconia]] |
 | [[kim-2015-cleaning-saliva-zirconia-resin-bonding|Efficacy of various cleaning solutions on saliva-contaminated zirconia for improved resin bonding]] |
