@@ -6,9 +6,9 @@ text_filename: pellicer-chover-2013-single-blind-randomized-clinical-trial.txt
 pmid: 24316712
 pmcid: PMC4048120
 doi: 10.4317/medoral.19536
-title: "Single-blind randomized clinical trial to evaluate clinical and radiological outcome of immediately loaded implants placed in the edentulous mandible"
+title: "Single-blind randomized clinical trial to evaluate clinical and radiological outcomes after one year of immediate versus delayed implant placement supporting full-arch prostheses."
 first_author: Pellicer-Chover, Hilario
-year: 2013
+year: 2014
 journal: "Medicina Oral, Patología Oral y Cirugía Bucal"
 volume: 19
 issue: 1
