@@ -172,4 +172,4 @@ Zygomatic Implant Platform Selection Priority:
 - [[implants/full-arch/grandi-2025-zygomatic-hybrid-full-arch-1yr]] — Hybrid zygomatic approach; 1-yr data
 - [[implants/full-arch/gianfreda-2025-trans-sinus-full-arch-sr-ma]] — Trans-sinus SR; platform position discussion
 - [[implants/full-arch/de-araujo-nobre-2025-mandibular-all-on-four-20-25yr]] — Mandibular all-on-four 20-25 yr; longest follow-up benchmark
-- [[implants/full-arch/pellicer-chover-2013-single-blind-randomized-clinical-trial]] — RCT all-on-four; randomized evidence baseline
+- [[implants/full-arch/pellicer-chover-2014-single-blind-randomized-clinical-trial]] — RCT all-on-four; randomized evidence baseline
