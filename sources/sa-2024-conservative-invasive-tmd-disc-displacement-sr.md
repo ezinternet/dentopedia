@@ -1,5 +1,5 @@
 ---
-title: "Conservative, Minimally Invasive, and Surgical Treatments for TMD Disc Displacement: A Systematic Review of RCTs"
+title: "Conservative versus Invasive Approaches in Temporomandibular Disc Displacement: A Systematic Review of Randomized Controlled Clinical Trials."
 authors: Sa A, Stona P, Figueiredo Kinaan M, Weissheimer T, Meurer L, Rösing CK, Haas AN
 year: 2024
 doi: 10.3390/dj12080244
