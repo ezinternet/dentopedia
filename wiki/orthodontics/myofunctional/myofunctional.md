@@ -37,10 +37,10 @@ tags: [navigation, category-index, myofunctional]
 | [[inchingolo-2022-amcop-elastodontic-protocol-interception-review|The Efficacy of a New AMCOP Elastodontic Protocol for Orthodontic Interceptive Treatment: A Case Series and Literature Review]] |
 | [[inchingolo-2025-elastodontic-pharyngeal-airway-functional-treatment|Pharyngeal Airway Changes After Functional Orthodontic Treatment in Growing Class II Patients: A Retrospective Cephalometric Comparison of Twin Block, RPE and AMCOP]] |
 | [[lo-giudice-2023-elastodontic-functional-posterior-crossbite-palatal|Palatal changes after treatment of functional posterior cross-bite using elastodontic appliances: a 3D imaging study using deviation analysis and surface-to-surface matching technique]] |
-| [[ortu-2021-elastodontic-overjet-overbite-reduction|Efficacy of elastodontic devices in overjet and overbite reduction assessed by digital model superimposition]] |
+| [[ortu-2021-elastodontic-overjet-overbite-reduction|Efficacy of elastodontic devices in overjet and overbite reduction assessed by computer-aid evaluation.]] |
 | [[ortu-2024-elastodontic-appliances-malocclusion-effectiveness-review|Effectiveness of elastodontic appliances in the treatment of malocclusions: a review of the literature]] |
 | [[ortu-2024-haas-expander-vs-elastodontic-crossbite|Comparison of the Haas Expander and the Elastodontic Device for the Resolution of Transverse Discrepancies in Growing Patients: A Single-Centre Observational Study]] |
 | [[ortu-2025-removable-devices-palatal-expansion-rct|Comparison between removable devices in palatal expansion: a randomised clinical trial]] |
-| [[ronsivalle-2023-elastodontic-appliances-malocclusion-interception-children-review|Elastodontic Appliances for the Interception of Malocclusion in Children: A Systematic Review]] |
+| [[ronsivalle-2023-elastodontic-appliances-malocclusion-interception-children-review|Elastodontic Appliances for the Interception of Malocclusion in Children: A Systematic Narrative Hybrid Review.]] |
 | [[sfondrini-2026-elastodontic-bioactivator-vs-headgear-class-ii|Evaluation of an Elastodontic Bioactivator Versus High-Pull Headgear for the Treatment of Skeletal Class II Hyperdivergent Pediatric Patients: A Retrospective Study]] |
-| [[ureni-2024-elastodontic-devices-sagittal-malocclusion-scoping-review|Effectiveness of Elastodontic Devices for Correcting Sagittal Malocclusions: A Scoping Review]] |
+| [[ureni-2024-elastodontic-devices-sagittal-malocclusion-scoping-review|Effectiveness of Elastodontic Devices for Correcting Sagittal Malocclusions in Mixed Dentition Patients: A Scoping Review.]] |
