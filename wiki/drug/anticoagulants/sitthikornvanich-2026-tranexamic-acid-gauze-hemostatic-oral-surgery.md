@@ -21,7 +21,7 @@ relations:
   - type: extends
     target: bergo-2026-topical-tranexamic-acid-powder-dentistry
   - type: extends
-    target: swissdentj-2026-gelatin-sponge-tranexamic-acid-anticoagulated
+    target: octavian-2026-gelatin-sponge-tranexamic-acid-anticoagulated
   - type: applies-to
     target: dinkova-2025-local-hemostasis-oral-surgery-review
 ---
@@ -88,7 +88,7 @@ The scope limit is absolute and must not be blurred. Blood came from six healthy
 ## Related Papers
 
 - [[drug/anticoagulants/bergo-2026-topical-tranexamic-acid-powder-dentistry]] — extends: that scoping review covers crushed TXA tablet powder applied topically, a format whose central weakness is dose variability from ad-hoc preparation; this bench study offers a factory-standardised delivery format that removes that variability, though without any of the clinical outcome data the review draws on.
-- [[drug/anticoagulants/swissdentj-2026-gelatin-sponge-tranexamic-acid-anticoagulated]] — extends: gelatin sponge plus TXA in anticoagulated patients is the chair-side combination this prefabricated gauze proposes to replace with a single ready-to-use unit; the sponge evidence is clinical, this is bench only.
+- [[drug/anticoagulants/octavian-2026-gelatin-sponge-tranexamic-acid-anticoagulated]] — extends: gelatin sponge plus TXA in anticoagulated patients is the chair-side combination this prefabricated gauze proposes to replace with a single ready-to-use unit; the sponge evidence is clinical, this is bench only.
 - [[drug/anticoagulants/inchingolo-2024-anticoagulation-therapy-dental-practice-sr]] — TXA mouthwash as first-line local hemostasis in anticoagulated dental patients; the delivery limitations that review implies (patient-led preparation, short shelf life) are the explicit motivation for this fabrication work.
 - [[oral-surgery/dinkova-2025-local-hemostasis-oral-surgery-review]] — applies-to: the local hemostasis armamentarium into which a prefabricated TXA gauze would slot, alongside gelatin sponges, oxidized cellulose, and collagen plugs.
 - [[drug/anticoagulants/al-suliman-2025-surgicel-gelfoam-post-extraction-bleeding-anticoagulant]] — oxidized regenerated cellulose and gelatin sponge in anticoagulated extraction; this paper cites the retained-material adverse effects (inflammation, delayed healing, abscess, impaired bone regeneration) that motivate a non-retained gauze format.
