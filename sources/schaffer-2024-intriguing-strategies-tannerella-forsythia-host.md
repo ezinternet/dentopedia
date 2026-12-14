@@ -1,5 +1,5 @@
 ---
-title: "The intriguing strategies of Tannerella forsythia host interaction"
+title: "The intriguing strategies of Tannerella forsythia's host interaction."
 authors: "Schäffer C, Andrukhov O"
 year: 2024
 doi: 10.3389/froh.2024.1434217
