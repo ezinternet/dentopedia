@@ -1,5 +1,5 @@
 ---
-title: "Influence of margin location and luting material on the amount of undetected cement excess on CAD/CAM implant abutments and cement-retained zirconia crowns: an in-vitro study"
+title: "Influence of margin location and luting material on the amount of undetected cement excess on CAD/CAM implant abutments and cement-retained zirconia crowns: an in-vitro study."
 authors: Peter Gehrke, Konstantin Bleuel, Carsten Fischer, Robert Sader
 year: 2019
 doi: 10.1186/s12903-019-0809-2
