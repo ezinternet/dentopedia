@@ -1,5 +1,5 @@
 ---
-title: "Efficiency and Safety of Dental Implantation in the Area of Hyperdense Jaw Lesions"
+title: "Efficiency and Safety of Dental Implantation in the Area of Hyperdense Jaw Lesions: A Narrative Review."
 authors: Taghsimi K, Vasilyev AV, Kuznetsova VS, Galtsova AV, Badalyan VA, Babichenko II
 year: 2022
 date: 2022-06-10
