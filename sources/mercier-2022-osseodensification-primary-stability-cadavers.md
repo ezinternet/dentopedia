@@ -1,5 +1,5 @@
 ---
-title: "Evaluation of the Osseodensification Technique in Implant Primary Stability: Study on Cadavers"
+title: "Evaluation of the Osseodensification Technique in Implant Primary Stability: Study on Cadavers."
 authors: Florian Mercier, Michel Bartala, Bruno Ella
 year: 2022
 doi: 10.11607/jomi.9144
