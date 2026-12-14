@@ -10,8 +10,8 @@ issue: 3
 pages: "172-180"
 source_collection: pubmed-text
 full_text: false
-text_path: /Users/oracleneo/llm-wiki/papers/goracci-2021-maxillary-second-molar-angulation-normal-occlusion.txt
-text_filename: goracci-2021-maxillary-second-molar-angulation-normal-occlusion.txt
+text_path: /Users/oracleneo/llm-wiki/papers/goracci-2022-maxillary-second-molar-angulation-normal-occlusion.txt
+text_filename: goracci-2022-maxillary-second-molar-angulation-normal-occlusion.txt
 ---
 
 > **abstract-only** — full text not retrieved (paywalled journal: J Orofac Orthop).
