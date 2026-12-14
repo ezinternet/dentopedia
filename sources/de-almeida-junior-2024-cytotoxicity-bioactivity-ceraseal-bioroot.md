@@ -78,7 +78,7 @@ In vitro 연구(MC3T3 마우스 전조골세포, ISO 10993-5 추출법, 3반복)
 
 ## 6. Related Work
 
-- CeraSeal vs other bioceramic sealers cytotoxicity: [[endodontics/kumar-2022-cytotoxicity-bioc-ceraseal-mtafillapex-ahplus]], [[endodontics/gaafar-2025-inflammatory-response-neosealer-ceraseal-fibroblasts]]
+- CeraSeal vs other bioceramic sealers cytotoxicity: [[endodontics/kumar-2023-cytotoxicity-bioc-ceraseal-mtafillapex-ahplus]], [[endodontics/gaafar-2025-inflammatory-response-neosealer-ceraseal-fibroblasts]]
 - Calcium-silicate apatite/pH bioactivity: [[endodontics/maharti-2024-calcium-silicate-apatite-deposition-ph]]
 - Clinical CeraSeal cohorts/obturation: [[endodontics/spinelli-2024-three-year-single-cone-ceraseal-cohort]], [[endodontics/zamparini-2023-premixed-calcium-silicate-carrier-based-2year]]
 
