@@ -48,7 +48,7 @@ tags: [navigation, category-index, botulinum-toxin]
 | [[ergezen-2026-botulinum-toxin-sleep-quality-bruxism|Effects of botulinum toxin type A on sleep quality in patients with awake and sleep bruxism: a prospective study.]] |
 | [[fatani-2023-approach-gummy-smile-treatment-botulinum|An Approach for Gummy Smile Treatment Using Botulinum Toxin A: A Narrative Review of the Literature]] |
 | [[gonzalez-perez-2023-botulinum-toxin-percutaneous-needle-electrolysis|Botulinum Toxin and Percutaneous Needle Electrolysis for the Treatment of Chronic Masticatory Myalgia]] |
-| [[hira-2026-masseter-botulinum-bruxism-severity-pain-sleep|Effectiveness of Masseter Botulinum Toxin Injection on Bruxism Severity, Pain, and Sleep Quality: A Prospective Study]] |
+| [[hira-2026-masseter-botulinum-bruxism-severity-pain-sleep|Effectiveness of Masseter Botulinum Toxin Injection on Bruxism Severity, Pain, and Sleep Quality: A Prospective Clinical Study.]] |
 | [[jkda-2025-63-6-002|Clinical application of functional and esthetic botox injections for dental practitioners]] |
 | [[kim-sr-2023-effect-botulinum-toxin-masticatory-muscle|Effect of Botulinum Toxin on Masticatory Muscle Pain in Patients with Temporomandibular Disorders: A Randomized, Double-Blind, Placebo-Controlled Pilot Study]] |
 | [[mate-2021-clinical-electromyographic-evaluation-botulinum-toxin|Clinical and electromyographic evaluation of botulinum toxin type A in the treatment of gummy smile: A prospective clinical study]] |
