@@ -71,7 +71,7 @@ tags: [navigation, category-index, surface]
 | [[krishna-2025-uv-photofunctionalization-diabetic-implant-stability-rct|Effect of Ultraviolet Photofunctionalization of Titanium Dental Implants on the Stability, Osseointegration Speed and Crestal Bone Loss in Controlled Diabetic Patients: A Split Mouth Randomized Clinical Trial]] |
 | [[lahens-2019-osseodensification-implant-surface-treatments-sheep|The Effect of Osseodensification Drilling for Endosteal Implants with Different Surface Treatments: A Study in Sheep]] |
 | [[lang-2022-photofunctionalization-implant-stability-marginal-bone-loss-sr-ma|Clinical Effects of Photofunctionalization on Implant Stability and Marginal Bone Loss: Systematic Review and Meta-Analysis]] |
-| [[lopez-valverde-2022-biomolecule-based-bioactive-surfaces-osseointegration|Effectiveness of biomolecule-based bioactive surfaces, on osseointegration of titanium dental implants: A systematic review and meta-analysis of studies]] |
+| [[lopez-valverde-2022-biomolecule-based-bioactive-surfaces-osseointegration|Effectiveness of biomolecule-based bioactive surfaces, on os-seointegration of titanium dental implants: A systematic review and meta-analysis of in vivo studies.]] |
 | [[matys-2025-osseointegration-zirconia-implants-calcium-phosphate|Enhancing Osseointegration of Zirconia Implants Using Calcium Phosphate Coatings: A Systematic Review]] |
 | [[mehnert-2026-two-piece-zirconia-implant-2year-retrospective|Retrospective: 2-Year Outcomes of Two-Piece ATZ Zirconia Implants (Zeramex XT)]] |
 | [[milleret-2011-alkali-titanium-blood-clot-platelet-complement|Alkali Treatment of Microrough Titanium Surfaces Affects Macrophage/Monocyte Adhesion, Platelet Activation and Architecture of Blood Clot Formation]] |
