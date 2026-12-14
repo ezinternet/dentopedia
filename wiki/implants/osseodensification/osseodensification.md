@@ -44,21 +44,21 @@ tags: [navigation, category-index, osseodensification]
 | [[frizzera-2022-effect-osseodensification-increase-ridge-thickness|Effect of osseodensification on the increase in ridge thickness and the prevention of buccal peri-implant defects: an in vitro randomized split mouth pilot study]] |
 | [[gaikwad-2022-osseodensification-animal-biomechanics-bic-sr-ma|Biomechanical and Histomorphometric Analysis of Endosteal Implants Placed by Using the Osseodensification Technique in Animal Models: A Systematic Review and Meta-Analysis]] |
 | [[gaspar-2022-implant-stability-osseodensification-conventional-sr-ma|Implant Stability of Osseodensification Drilling Versus Conventional Surgical Technique: A Systematic Review]] |
-| [[guner-2025-osseodensification-ridge-split-implant-stability|OD vs Conventional in Ridge Split: ISQ Advantage in Maxilla (Guner 2025)]] |
+| [[guner-2025-osseodensification-ridge-split-implant-stability|Comparing the Effect of Osseodensification Versus Conventional Drilling Technique on Implant Stability and Bone Width in the Alveolar Ridge Split Procedure: A Retrospective Study.]] |
 | [[huwais-2017-autografting-tool-enhanced-flute-profile|Autografting Tool with Enhanced Flute Profile and Methods of Use]] |
 | [[huwais-2017-novel-osseous-densification-osteotomy-primary-stability|A Novel Osseous Densification Approach in Implant Osteotomy Preparation to Increase Biomechanical Primary Stability, Bone Mineral Density, and Bone-to-Implant Contact]] |
 | [[ibrahim-2025-osseodensification-conventional-drilling-dogs-maxilla|The effect of osseodensification versus conventional drilling technique on bone osteotomy with and without implant placement in dog's maxilla]] |
 | [[inchingolo-2021-osseodensification-implant-site-osteotomy-sr-ma|The Effectiveness of Osseodensification Drilling Protocol for Implant Site Osteotomy: A Systematic Review of the Literature and Meta-Analysis]] |
 | [[kalra-2025-implant-stability-crestal-bone-osseodensification-sr-ma|Implant Stability and Crestal Bone Level in Osseodensification and Conventional Drilling Protocols: A Systematic Review and Meta-Analysis]] |
 | [[kanathila-2018-insight-osseodensification-implant-stability-success|An Insight into the Concept of Osseodensification — Enhancing the Implant Stability and Success]] |
-| [[komu-2026-osseodensification-conventional-drilling-d3-heat-stability|Comparison of osseodensification and conventional drilling: primary stability and thermal changes under non-irrigated conditions]] |
+| [[komu-2026-osseodensification-conventional-drilling-d3-heat-stability|Comparison of osseodensification and conventional drilling in terms of primary stability and thermal changes under non-irrigated conditions: An ex vivo study.]] |
 | [[koutouzis-2019-alveolar-ridge-expansion-osseodensification-multicenter-retrospective|Alveolar Ridge Expansion by Osseodensification-Mediated Plastic Deformation and Compaction Autografting: A Multicenter Retrospective Study]] |
-| [[koutouzis-2025-osteotomy-preparation-short-implants-stability|OD IT Benefit Is Diameter-Dependent in Short Implants: Wide (5.4mm) Yes, Narrow (4.2mm) No (Koutouzis 2025)]] |
+| [[koutouzis-2025-osteotomy-preparation-short-implants-stability|The Effect of Osteotomy Preparation Techniques and Implant Diameter on Primary Stability and the Bone-Implant Interface of Short Implants (6 mm).]] |
 | [[lima-monteiro-2024-osseodensification-biomechanics-histomorphometry-sr-ma|Biomechanical and Histomorphometric Analysis of Osseodensification Drilling versus Conventional Technique: A Systematic Review and Meta-Analysis]] |
 | [[lopez-2017-osseodensification-spinal-surgical-hardware-fixation|Osseodensification for Enhancement of Spinal Surgical Hardware Fixation]] |
 | [[marzorati-2026-osseodensification-standard-osteotomy-torque-isq-sr-ma|Osseodensification versus Standard Osteotomy: Systematic Review and Meta-Analysis of Dental Implant Torque and Stability]] |
 | [[mello-machado-2021-osseodensification-low-quality-bone-rct|Clinical Assessment of Dental Implants Placed in Low-Quality Bone Sites Prepared for the Healing Chamber with Osseodensification Concept: A Double-Blind, Randomized Clinical Trial]] |
-| [[mercier-2022-osseodensification-primary-stability-cadavers|OD vs Standard Drilling in Cadaveric Mandibles: Significant IT and Bone Density Increase (Mercier 2022)]] |
+| [[mercier-2022-osseodensification-primary-stability-cadavers|Evaluation of the Osseodensification Technique in Implant Primary Stability: Study on Cadavers.]] |
 | [[moghaddas-2025-osseodensification-standard-drilling-isq-itv|Comparison of osseodensification and standard drilling methods on implant stability quotient and insertion torque values of implants]] |
 | [[mohammadi-2025-osseodensification-conventional-low-density-bone-sr-ma|Primary and secondary stability in implants placed in low-density bone using conventional vs. osseodensification technique: a systematic review and meta-analysis]] |
 | [[munkwitz-2025-osseodensification-versus-subtractive-drilling-in|Osseodensification Versus Subtractive Drilling in Cortical Bone: An Evaluation of Implant Surface Characteristics and Their Effects on Osseointegration]] |
@@ -67,7 +67,7 @@ tags: [navigation, category-index, osseodensification]
 | [[ortiz-2025-osseodensification-implant-dentistry-critical-review|Densifying the Future: A Critical Review of Osseodensification and Implant Dentistry]] |
 | [[padhye-2020-osseodensification-systematic-review-qualitative-analysis|Osseodensification — A Systematic Review and Qualitative Analysis of Published Literature]] |
 | [[rittipakorn-2025-clockwise-osseodensification-primary-stability-cadaveric|Innovation of clockwise osseodensification technique for primary stability in dental implant: a low-density bone cadaveric study]] |
-| [[shilpi-2025-osseodensification-conventional-low-bone-sr-ma|OD vs CD SR+MA in Low Bone Density: Bone Density Immediately Significant, ISQ Not (Shilpi 2025)]] |
+| [[shilpi-2025-osseodensification-conventional-low-bone-sr-ma|COMPARING THE EFFICACY OF OSSEODENSIFICATION OVER CONVENTIONAL DRILLING TECHNIQUE ON IMPLANT STABILITY AND BONE DENSITY IN LOW BONE DENSITY SITES: A SYSTEMATIC REVIEW AND META-ANALYSIS.]] |
 | [[soldatos-2024-temperature-changes-osseodensification-cadaver-tibiae-cw-ccw|Temperature Changes (ΔT) in Correlation with Number of Implant Osteotomy Preparations in Human Cadaver Tibiae, Comparing Osseodensification (OD) Burs in Clockwise (CW) versus Counterclockwise (CCW) Mode]] |
 | [[stauber-2024-trabecular-bone-osseodensification-sheep|Influence of Trabecular Bone Presence on Osseodensification Instrumentation: An In Vivo Study in Sheep]] |
 | [[tao-2025-optimizing-osseodensification-drilling-implant|Optimizing Osseodensification Drilling for Dental Implant Placement: An In Vitro Study]] |
