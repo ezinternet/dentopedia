@@ -75,5 +75,5 @@ The key pharmacological argument for Xeomin: it is the only pure 150 kDa neuroto
 ## Related Papers
 
 - [[botulinum-toxin/aldosari-2026-occlusal-splints-vs-botulinum-sleep-bruxism-sr-ma]] — SR+MA comparing BoNT-A vs OS; provides comparative evidence context
-- [[botulinum-toxin/yan-2025-masseter-elasticity-botulinum-toxin-ultrasound]] — masseter microstructural changes post-BoNT-A (supports safety narrative)
+- [[botulinum-toxin/yan-2026-masseter-elasticity-botulinum-toxin-ultrasound]] — masseter microstructural changes post-BoNT-A (supports safety narrative)
 - [[botulinum-toxin/eberlikose-2026-botulinum-toxin-mandibular-bone-bruxism]] — mandibular bone remodeling post-BoNT-A (bone-level safety/effect)
