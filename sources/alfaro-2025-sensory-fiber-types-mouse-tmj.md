@@ -1,5 +1,5 @@
 ---
-title: "Identification of sensory fiber types in mouse temporomandibular joint tissues"
+title: "Identification of sensory fiber types in mouse temporomandibular joint tissues."
 authors: "Alfaro JJ, Wang E, [et al.], Akopian AN"
 year: 2025
 doi: 10.1038/s41598-025-17508-x
