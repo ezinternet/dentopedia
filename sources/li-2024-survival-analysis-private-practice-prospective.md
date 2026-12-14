@@ -9,8 +9,8 @@ full_text: true
 pmid: "38988756"
 pmcid: "PMC11231890"
 source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11231890/
-text_path: /Users/oracleneo/llm-wiki/papers/multicenter-2024-survival-analysis-private-practice-prospective.txt
-text_filename: multicenter-2024-survival-analysis-private-practice-prospective.txt
+text_path: /Users/oracleneo/llm-wiki/papers/li-2024-survival-analysis-private-practice-prospective.txt
+text_filename: li-2024-survival-analysis-private-practice-prospective.txt
 ---
 
 ## Why Ingested
