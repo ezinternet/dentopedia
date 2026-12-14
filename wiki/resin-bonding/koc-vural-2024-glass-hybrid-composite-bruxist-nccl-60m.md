@@ -1,5 +1,5 @@
 ---
-title: "Glass Hybrid vs Nano-Ceramic Composite in Bruxist NCCLs — 60-Month RCT"
+title: "Sixty-month comperative evaluation of a glass hybrid restorative and a composite resin in non-carious cervical lesions of bruxist individuals."
 authors: "Koc Vural U, et al."
 year: 2024
 journal: "Clin Oral Investig"
