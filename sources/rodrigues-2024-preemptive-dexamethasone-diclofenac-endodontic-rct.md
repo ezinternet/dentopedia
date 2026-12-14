@@ -1,5 +1,5 @@
 ---
-title: "Effect of preemptive use of a nonsteroidal anti-inflammatory drug and a corticosteroid on the efficacy of inferior alveolar nerve blockade and postoperative pain control in endodontic treatment of molars with symptomatic pulpitis: A randomized double-blind placebo-controlled clinical trial"
+title: "Effect of preemptive use of a nonsteroidal anti-inflammatory drug and a corticosteroid on the efficacy of inferior alveolar nerve blockade and postoperative pain control in endodontic treatment of molars with symptomatic pulpitis: A randomized double-blind placebo-controlled clinical trial."
 authors: "Rodrigues Guilherme Araujo, Hizatugu Ruy, Bronzato Juliana Delatorre, de-Jesus-Soares Adriana, Frozoni Marcos"
 year: 2024
 doi: 10.1111/iej.14030
