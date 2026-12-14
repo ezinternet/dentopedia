@@ -54,7 +54,7 @@ tags: [navigation, category-index, ridge-preservation]
 | [[cho-2017-compressive-force-graft-ridge-preservation|Effects of different compressive forces on bone graft materials during alveolar ridge preservation]] |
 | [[choi-2017-single-double-layer-collagen-membrane-arp|Alveolar ridge preservation with an open-healing approach using single-layer or double-layer coverage with collagen membranes]] |
 | [[couso-queiruga-2021-post-extraction-dimensional-changes-systematic|Post-extraction dimensional changes: A systematic review and meta-analysis]] |
-| [[couso-queiruga-2022-alveolar-ridge-preservation-dbbm-healing-time|Influence of healing time on the outcomes of alveolar ridge preservation using a collagenated bovine bone xenograft: A randomized clinical trial.]] |
+| [[couso-queiruga-2023-alveolar-ridge-preservation-dbbm-healing-time|Influence of healing time on the outcomes of alveolar ridge preservation using a collagenated bovine bone xenograft: A randomized clinical trial.]] |
 | [[covani-2022-alveolar-bone-remodeling-collagen-socket|Alveolar Bone Remodeling with or without Collagen Filling of the Extraction Socket: A High-Resolution X-ray Tomography Animal Study]] |
 | [[de-angelis-2022-ridge-preservation-spontaneous-healing-volumetric|Hard and soft tissue evaluation of alveolar ridge preservation compared to spontaneous healing: a retrospective clinical and volumetric analysis]] |
 | [[del-fabbro-2022-sealing-materials-post-extraction|Sealing materials for post-extraction site: a systematic review and network meta-analysis]] |
@@ -134,7 +134,7 @@ tags: [navigation, category-index, ridge-preservation]
 | [[ulm-2021-bundle-bone-perforation-socket-healing|Improved access to the bone marrow space by multiple perforations of the alveolar bundle bone after tooth extraction]] |
 | [[van-orten-2024-species-specific-collagen-dbbm-arp|Alveolar Ridge Preservation Using a Novel Species-Specific Collagen-Enriched Deproteinized Bovine Bone Mineral: Histological Evaluation of a Prospective Case Series]] |
 | [[vanderweijden-2009-alveolar-bone-dimensional-changes|Alveolar bone dimensional changes of post-extraction sockets in humans: a systematic review]] |
-| [[vora-2025-arp-molar-sites-sr|Is Alveolar Ridge Preservation Necessary in Molar Sites? A Systematic Review.]] |
+| [[vora-2026-arp-molar-sites-sr|Is Alveolar Ridge Preservation Necessary in Molar Sites? A Systematic Review.]] |
 | [[wang-2024-simplified-gbr-biocollagen-prf-posterior-ridge|A Simplified GBR Treatment and Evaluation of Posterior Seibert Class I Ridge Defects via Bio-collagen and Platelet-Rich Fibrin: A Retrospective Study]] |
 | [[wei-2025-the-clinical-efficacy-and-safety|The Clinical Efficacy and Safety of ErhBMP-2/BioCaP/β-TCP as a Novel Bone Substitute Using the Tooth-Extraction-Socket-Healing Model: A Proof-of-Concept Randomized Controlled Trial]] |
 | [[xu-2026-demineralized-dentin-matrix-versus-xenograft-arp-rct|Clinical, radiographic, and histological evaluation of autogenous demineralized dentin matrix versus xenograft in alveolar ridge preservation: a randomized controlled trial]] |
