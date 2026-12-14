@@ -1,5 +1,5 @@
 ---
-title: "Sensory Fiber Types in Mouse TMJ Tissues (Alfaro 2025)"
+title: "Identification of sensory fiber types in mouse temporomandibular joint tissues."
 authors: "Alfaro JJ, Wang E, [et al.], Akopian AN"
 year: 2025
 date: 2025-09-01
