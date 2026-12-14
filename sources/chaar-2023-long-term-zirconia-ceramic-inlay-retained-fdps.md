@@ -1,7 +1,7 @@
 ---
-title: "Long-term clinical outcome of three-unit fixed-fixed posterior zirconia ceramic inlay-retained FDPs with a modified design"
+title: "Long-term clinical outcome of three-unit fixed-fixed posterior zirconia ceramic inlay-retained FDPs with a modified design."
 authors: "Chaar MS, Passia N, Becker M, Kern M"
-year: 2023
+year: 2024
 doi: 10.1016/j.jdent.2023.104781
 pmid: "37981045"
 category: inlay
