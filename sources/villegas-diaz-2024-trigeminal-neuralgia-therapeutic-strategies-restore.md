@@ -15,7 +15,7 @@ text_filename: villegas-diaz-2024-trigeminal-neuralgia-therapeutic-strategies-re
 
 ## Why Ingested
 
-기존 [[wiki/oral-medicine/khan-2023-trigeminal-neuralgia-therapeutic-approach-sr]] (2023 umbrella SR, 약물요법 중심)를 서술형 내러티브 리뷰로 보완하기 위해 인제스트. 본 논문(Villegas Díaz 2024)은 진단·병인·약물/수술/보조요법(레이저·침·BTX-A)을 치과의사 관점에서 폭넓게 개괄하며, khan-2023의 카르바마제핀/옥스카르바제핀 1차 약물 사다리를 독립적으로 재확인함. [[wiki/overviews/trigeminal-neuralgia-neuropathy-overview]] synthesis에도 반영 가능한 narrative 보강 자료.
+기존 [[wiki/oral-medicine/rana-2023-trigeminal-neuralgia-therapeutic-approach-sr]] (2023 umbrella SR, 약물요법 중심)를 서술형 내러티브 리뷰로 보완하기 위해 인제스트. 본 논문(Villegas Díaz 2024)은 진단·병인·약물/수술/보조요법(레이저·침·BTX-A)을 치과의사 관점에서 폭넓게 개괄하며, khan-2023의 카르바마제핀/옥스카르바제핀 1차 약물 사다리를 독립적으로 재확인함. [[wiki/overviews/trigeminal-neuralgia-neuropathy-overview]] synthesis에도 반영 가능한 narrative 보강 자료.
 
 ## Three-line Summary
 
