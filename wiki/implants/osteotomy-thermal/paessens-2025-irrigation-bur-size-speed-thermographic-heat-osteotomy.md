@@ -1,5 +1,5 @@
 ---
-title: "Effect of Irrigation, Bur Size and Rotational Speed on Thermographic Heat at Implant Site Osteotomy Interface"
+title: "Effect of Irrigation, Bur Size and Rotational Speed on Thermographic Heat at Implant Site Osteotomy Interface. An In Vitro Study."
 authors: Paeßens K, van Bebber L, Zipprich H, Weigl P
 year: 2025
 date: 2025-06-16
