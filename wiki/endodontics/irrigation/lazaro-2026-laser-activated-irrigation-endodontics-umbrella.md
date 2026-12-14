@@ -1,5 +1,5 @@
 ---
-title: "Laser-Activated Irrigation in Endodontics: An Umbrella Systematic Review"
+title: "Clinical Efficiency of Lasers in Endodontic Treatment of Primary Endodontic Cases: An Umbrella Review of Systematic Reviews."
 authors: M.A.D., J.A.N., J.F.-F., M.C.
 year: 2026
 date: 2026-03-01
