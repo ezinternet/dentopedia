@@ -1,5 +1,5 @@
 ---
-title: "Temporomandibular Joint Ganglion Cyst Causing Dynamic External Auditory Canal Obstruction and Position-Dependent Hearing Loss: A Case Report and Literature Review"
+title: "Temporomandibular Joint Ganglion Cyst Causing Dynamic External Auditory Canal Obstruction and Position-Dependent Hearing Loss: A Case Report and Literature Review."
 authors: "Akbar A, Meerza A, Pearl C"
 year: 2026
 doi: 10.3390/life16050839
