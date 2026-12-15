@@ -1522,3 +1522,6 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-12-15 | carsolio-1989-middle-superior-alveolar-nerve-frequency-origin | no-doi | 1989 Spanish journal, no DOI; title-only dedup |
 | 2026-12-15 | tomaszewska-2014-greater-palatine-foramen-landmarks-meta-analysis | empty-pmc-text | PMC returned empty body; built from abstract, full_text:false |
 | 2026-12-15 | chourasia-2022-amsa-block-conventional-syringe-maxillary | empty-pmc-text | PMC returned empty body; built from abstract, full_text:false |
+| 2026-12-15 | ender-2019-accuracy-of-complete-and-partial | no-doi | IJCD 2019 paper PDF (Dentsply brochure copy) no DOI extracted from text; title/year/journal verified from PDF |
+| 2026-12-15 | papaspyridakos-2014-accuracy-of-implant-impressions | abstract-only | publisher landing page, built from abstract |
+| 2026-12-15 | weng-2000-contribution-of-the-periosteum-to-bone | abstract-only | publisher landing page, built from abstract |

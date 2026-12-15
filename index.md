@@ -502,6 +502,8 @@ tags: []
 - [[bone-regeneration/jepsen-2019-efp-bone-regeneration-consensus]] — Jepsen 2019 · consensus · EFP 15차 워크샵 그룹4: 수평 골증대술(예지성 확립), 수직 골증대술(효과적·합병증↑), 치주염성 골결손 GBR(방사선학적 이득만), 측방접근 상악동 거상(장기 신뢰 가능) — 4개 SR 기반 20인 전문가 합의
 - [[bone-regeneration/haugen-2026-bone-grafts-everything-you-need]] — Haugen 2026 · review · 골 이식재 전 스펙트럼(자가골/동종골/이종골/합성골/복합체/CAD-CAM)을 골형성/골유도/골전도 삼각 구도로 비교; 치조제 보존·상악동 거상·GBR·치주재생·임플란트주위염별 권장 재료 매핑; 복합 전략(자가골 칩+느린흡수 이종골/합성골+막/메시) 윤곽 안정성↑; 미래: 정밀 생체모방(스마트 전달·맞춤형·QC)
 - [[bone-regeneration/yang-2025-sticky-bone-advances-and-applications]] — Yang 2025 · review · 스티키 본(AFG/i-PRF+골 이식재) 종설: 조성·제조법(AFG/i-PRF/셀프폴딩 i-PRF)·생물학적 특성·기전(성장인자 지속 방출·MSC 모집·M2 극성화)·임상 적용(치조제 보존·상악동 거상·주위염 GBR·치주 골내 결손) 정리; 인체 RCT 증거 제한적
+- [[bone-regeneration/hasuike-2019-pedicle-periosteum-as-a-barrier]] — Hasuike 2019 · animal(rabbit, 5mm 전두골 결손) · 유경 골막 vs 폐쇄막 GBR: 12주 거의 완전 폐쇄, 4·12주 폐쇄율 유의차 없음 (2019)
+- [[bone-regeneration/weng-2000-contribution-of-the-periosteum-to-bone]] — Weng 2000 · animal(원숭이 5마리, 하악각 5mm 메시 공간) · 골막 존재 하 ePTFE막 추가가 신생골 77.2% vs 68.6%(P=0.018)로 증가; 공간유지 외 차폐 기여 시사 (abstract-only)
 - [[bone-regeneration/lee-2025-longitudinal-comparative-osteogenic-collagenated-xenografts]] — Lee 2025 · animal(beagle) · OCS-B Collagen®(NIBEC, 한국) vs Bio-Oss® Collagen 비글견 GBR 직접비교: BV·BV/TV·BIC·ISQ 전 지표 동등 → 한국산 DBBM-C 비열등성 확인 [PMC전문]
 - [[bone-regeneration/ridge-preservation/xu-2026-demineralized-dentin-matrix-versus-xenograft-arp-rct]] — Xu 2026 · rct · 탈회상아질기질(DDM) vs 이종골 ARP(n=50): DDM 초기흡수 빠르나 6개월 차원안정성 동등·조직통합 우수
 - [[bone-regeneration/ridge-preservation/yu-2026-bone-particle-size-arp-periodontally-compromised-molars]] — Yu 2026 · retrospective · 중증치주염 대구치 DBBM ARP(96): 대입자(1–2mm) 중심골높이 비유의 증가경향(P=.077), 입자크기보다 소켓무결성 중요
@@ -1658,6 +1660,7 @@ tags: []
 ## 디지털 워크플로우 (Digital Workflow)
 - [[digital-workflow/benavides-2012-cbct-implant-dentistry-icoi-consensus]] — Benavides 2012 · consensus · ICOI CBCT 합의문: 선형계측·3차원 치조제·수술가이드 지지, 개별 필요 기반 정당화·최소 FOV
 - [[digital-workflow/singh-2025-intraoral-scanners-accuracy-umbrella-review]] — Umbrella review (10 SRs, 30+ IOS): TRIOS 3 & Primescan top full-arch accuracy; IOS saves time & improves comfort; limited accuracy in edentulous arches; only 2/10 reviews high AMSTAR-2 quality
+- [[digital-workflow/papaspyridakos-2014-accuracy-of-implant-impressions]] — sr(76편: 임상 4·in vitro 72) · 임플란트 인상 정확도: 스플린트 우위(완전악 15:1:9, 부분악 8:2:3), 완전악 오픈트레이 우위(10:1:10), 부분악 임상은 차이 없음; 인상재 무영향·각도 영향, 디지털 근거 부족 (2014, abstract-only)
 - [[digital-workflow/vankos-2026-digital-conventional-implant-impressions-edentulous]] — sr+ma(MDPI Dentistry 2026, Semmelweis, 34 in-vitro, PROSPERO): 무치악 전악 임플란트 인상 디지털 vs 전통 — RMS 기준 유의차 없음; IOS 전악 무치악 정확도 여전히 논쟁; 전통 인상 유효
 - [[digital-workflow/revilla-leon-2021-artificial-intelligence-implant-dentistry-sr]] — sr(J Prosthet Dent 2023;129:293, 17편): AI 임플란트 3영역 — 종류인식 93.8–98%·성공예측 62.4–80.5%·설계최적화; 전 분야 임상검증 부족; 개발 단계
 - [[digital-workflow/sakai-2023-ai-drilling-protocol-cbct-implants]] — retrospective(J Prosthodont Res 2023;67:360, Osaka): LeNet-5 AI CBCT로 드릴링 프로토콜 예측 — 정확도 93.8%·AUC 98.6–99.4%; 1차 안정성 의사결정 지원 잠재성
@@ -1677,6 +1680,10 @@ tags: []
 - [[digital-workflow/cordaro-2023-full-arch-ios-scan-strategy]] — 임상 파일럿(1환자 상악, 5오퍼레이터, 40스캔): 스캔 전략·IOS 기종·오퍼레이터가 전악 정확도에 영향 없음(RMS 84.7 vs 79.6 µm); 스캔 시간만 유의차 — 전략 유연성 허용 첫 임상 근거 (2023)
 - [[digital-workflow/donmez-2023-multiple-implant-fpd-ios-accuracy]] — in vitro(임플란트 FPD 3모델, Primescan vs TRIOS 3, n=14): 후방 3-unit FPD에서 Primescan 3D 정확도 우위; FPD 경간 위치/길이가 IOS보다 더 큰 영향 (2023)
 - [[digital-workflow/nuytens-2023-reverse-scanbody-workflow-ios-accuracy]] — in vitro(전악 임플란트 역방향 스캔바디, 4 IOS + 데스크탑, n=20): TRIOS 5만 임상 허용 기준 충족(84.6 µm); 프라임스캔 v5.2 미달(106.4 µm); 데스크탑 E4 RED 최우수 (2023)
+- [[digital-workflow/ender-2013-accuracy-of-complete-arch-dental]] — in vitro(강철 기준모형, 완전악): 전통 vs CEREC AC 정확도 — 전통 trueness 20.4 µm/precision 12.5 µm, CEREC AC 58.6/32.4 µm; 3D 평가법 제시 (2013)
+- [[digital-workflow/ender-2016-in-vivo-precision-of-conventional]] — in vivo(5명, 완전악 반복 인상): 전통 vs 디지털 IOS 정밀도 비교 — VSE 17.4 µm 최고, ALG 162.2 µm 최저; IOS 42.9–82.8 µm로 중간, 원심 말단 편차 증가 (2016)
+- [[digital-workflow/ender-2019-accuracy-of-complete-and-partial]] — in vitro(상악 완전악/부분악, Primescan 포함 8 IOS): 전통 trueness 16.3 µm 최고, Omnicam 4.6.1 89.8 µm 최저; 부분악은 Primescan 후방 21.9 µm (2019)
+- [[digital-workflow/ender-2016-in-vivo-precision-of-conventional-quadrant]] — in vivo(5명, quadrant 반복 인상): 전통 vs 디지털 정밀도 — CI 18.8 µm 최고, T-Tray 58.5 µm 최저; 디지털 21.7–49.0 µm, 캡처 방식별 편차 패턴 상이 (2016)
 - [[digital-workflow/ender-2026-complete-arch-accuracy-six-ios]] — 임상연구(10명, 6 IOS): Primescan 전악 trueness 41 µm로 최우수; Primescan 2 동등 성능; Emerald S 최하; 전통 인상 정밀도 여전히 우위 (2026)
 - [[digital-workflow/guo-2026-lighting-conditions-ios-accuracy-clinical]] — 임상연구(10명, 4 조도 조건): Primescan은 2500 lx/4100 K에서 최적, TRIOS 4는 1000 lx/5500 K에서 최적 — 스캐너별 조명 맞춤 필요 (2026)
 - [[digital-workflow/wildhagen-2026-accuracy-ios-post-preparations]] — in vitro µ-CT(소구치 20개): 포스트 준비 공간 스캔 Primescan > TRIOS 4; 깊이 증가 시 정확도 감소; IOS 포스트 디지털 인상 첫 타당성 검증 (2026)
