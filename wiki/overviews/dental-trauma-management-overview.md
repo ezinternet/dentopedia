@@ -76,6 +76,7 @@ Traumatic dental injury (TDI) is not one decision but a sequence, and at each li
 - [[regenerative-endodontics-rep-overview]] — REP technique for immature necrotic teeth
 - [[vital-pulp-therapy-decision-ladder]] — preserving pulp vitality after injury
 - [[occlusal-trauma-periodontitis-overview]] — splinting in the occlusal/periodontal context
+- [[overviews/calcified-canal-negotiation-stepwise-overview]] — 석회화 근관 탐색 단계별 전략 — 적응증 판단부터 가이드·외과까지 (synthesizes 3 newer papers that point to this page)
 
 ## Evidence Update — Avulsion Storage Media PDL Viability: DNS and ORS Equivalent to HBSS (Jain 2025)
 
