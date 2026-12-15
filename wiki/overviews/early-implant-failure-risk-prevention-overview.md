@@ -171,6 +171,11 @@ EIF is mechanistically distinct from late failure: it reflects a **failure to ac
 - Immediate-socket/grafted scenarios are exactly where prophylaxis *might* help but are under-powered in current RCTs.
 - Photofunctionalisation and other surface/host adjuncts (e.g., vitamin D status — see [[overviews/vitamin-d-osseointegration-implant-overview]]) need adequately powered trials with EIF as a primary endpoint.
 
+## Related Overviews
+
+- [[overviews/early-implant-failure-surveillance-update-2022-2026-overview]] — Early (Pre-Prosthetic) Implant Failure — 2022–2026 Surveillance Update: Definition Drift, Implant- vs Patient-Level Effects, Drug & Sinus Signals (synthesizes 25 newer papers that point to this page)
+- [[overviews/korean-implant-longevity-early-failure-overview]] — Dental Implant Longevity and Early (Pre-Prosthetic) Failure in Korea — Korean Institution Cohorts and NHIS Data (2011–2026) (synthesizes 8 newer papers that point to this page)
+
 ## Related Papers
 
 - [[implants/survival/fouda-2020-impact-alveolar-bone-sites]] — site-specific absolute EIF rates SR+MA (78,230 implants; anterior maxilla 6.2% highest, anterior mandible 2.5% lowest; posterior maxilla vs posterior mandible NS)
