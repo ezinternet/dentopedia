@@ -128,7 +128,17 @@ COSMETIC_SUBJECT_RE = re.compile(
     # "docs(<category>): relocate <stem> -> <new-category>" — 2026-07-24 개별 파일
     # relocate 스윕. git이 구경로 삭제+신경로 신규작성으로 기록해 겉보기엔 "new file"
     # diff지만 내용은 100% 동일(실측: yein-2026, +76줄 신규 = 원문 그대로 이동).
-    r"|^docs\([\w/-]+\): relocate )",
+    r"|^docs\([\w/-]+\): relocate "
+    # 2026-12 메타데이터 정리 스윕 4종 — 전부 본문 임상 수치 무변화. 2026-12-15 실측:
+    # 이 4종 271건 중 무작위 40건 diff를 읽어 40건 모두 ① frontmatter title: 1줄(PubMed
+    # 원제 교체), ② [[old-stem]]→[[new-stem]]·relations target: 재작성(제1저자 stem 개명),
+    # ③ "## Related Overviews" + [[overviews/…]] 줄 추가, ④ 자기서술 논문 수(33→39편)만
+    # 바뀐 것을 확인했다. 이 스윕이 STALE 56건 중 지혈·TMJ·EIF·SDA·균열 도구 7개를
+    # 가짜 STALE로 밀었다(진짜 내용 변경은 Gong/Li 2025 Limitations 섹션 추가뿐).
+    r"|title to (exact )?PubMed original"
+    r"|follow first-author stem renames?"
+    r"|link \d+ sibling overview"
+    r"|stale self-reported paper count)",
     re.IGNORECASE,
 )
 
