@@ -2,7 +2,7 @@
 title: "즉시식립 (general) — immediate-implant"
 authors: navigation
 year: 2026
-date: 2026-11-30
+date: 2026-12-15
 doi: N/A
 source: navigation
 category: immediate-implant
@@ -16,21 +16,21 @@ tags: [navigation, category-index, immediate-implant]
 > - **분야**: 즉시식립 (general)
 > - **범위**: Immediate (type 1) implant placement — foundational socket-healing & post-extraction dimensional change (Araujo/Botticelli/Covani), placement-timing immediate-vs-delayed evidence (the category's defining axis) & overall survival/outcome SRs, flap-vs-flapless, full-arch/edentulous, and cross-cutting …
 > - **하위 카테고리**: [[anatomic-assessment]] · [[esthetic-soft-tissue]] · [[gap-grafting]] · [[infected-socket]] · [[loading-protocol]] · [[molar-septum]] · [[primary-stability]] · [[root-analog]] · [[socket-shield]]
-> - **수록 논문**: 43편
+> - **수록 논문**: 45편
 
 ## Three-line Summary
 
 **Scope**: Immediate (type 1) implant placement — foundational socket-healing & post-extraction dimensional change (Araujo/Botticelli/Covani), placement-timing immediate-vs-delayed evidence (the category's defining axis) & overall survival/outcome SRs, flap-vs-flapless, full-arch/edentulous, and cross-cutting modifiers lacking their own subcategory (systemic/diabetic, digital-guided accuracy, immediate+sinus-elevation adjunct, postoperative infection).
-**Indexed papers**: 43 papers in `wiki/immediate-implant/`.
+**Indexed papers**: 45 papers in `wiki/immediate-implant/`.
 **Sub-categories**: [[anatomic-assessment]], [[esthetic-soft-tissue]], [[gap-grafting]], [[infected-socket]], [[loading-protocol]], [[molar-septum]], [[primary-stability]], [[root-analog]], [[socket-shield]]
 
 ## 세줄요약
 
 **분야**: 즉시식립 (general)
-**수록 논문**: 43편
+**수록 논문**: 45편
 **하위 카테고리**: anatomic-assessment, esthetic-soft-tissue, gap-grafting, infected-socket, loading-protocol, molar-septum, primary-stability, root-analog, socket-shield
 
-## Papers in this Category (43)
+## Papers in this Category (45)
 
 | Paper |
 |---|
@@ -53,6 +53,7 @@ tags: [navigation, category-index, immediate-implant]
 | [[esposito-2026-7mm-5mm-immediate-molar-rct|7mm vs 5mm Immediate Post-Extraction Molar Implants: 1-Year Multicenter RCT]] |
 | [[fan-2024-immediate-implant-ridge-preservation-comparative-sr-ma|Comparative efficacy of immediate implant placement and alveolar ridge preservation after tooth extraction: A comprehensive systematic review and meta-analysis of randomized controlled trials]] |
 | [[felice-2016-immediate-immediate-delayed-post-extractive|Immediate, immediate-delayed (6 weeks) and delayed (4 months) post-extractive single implants: 4-month post-loading data from a randomised controlled trial]] |
+| [[ferrus-2010-factors-influencing-ridge-alterations|Factors influencing ridge alterations following immediate implant placement into extraction sockets]] |
 | [[findler-2026-clinical-success-rates-of-dental|Clinical Success Rates of Dental Implants with Bone Grafting in a Large-Scale National Dataset]] |
 | [[garcia-sanchez-2022-immediate-vs-delayed-implant-placement-sr-ma|Comparison of clinical outcomes of immediate versus delayed placement of dental implants: A systematic review and meta-analysis]] |
 | [[gotfredsen-2021-patient-perception-timing-concepts-implant|Patient's perception of timing concepts in implant dentistry: A systematic review]] |
@@ -63,6 +64,7 @@ tags: [navigation, category-index, immediate-implant]
 | [[li-2026-safety-feasibility-immediate-implant-diabetic|Safety and feasibility of immediate implant placement in diabetic patients: A systematic review and meta-analysis]] |
 | [[liu-2019-immediate-implant-transalveolar-sinus-elevation|Immediate implant placement combined with maxillary sinus floor elevation utilizing the transalveolar approach and nonsubmerged healing for failing teeth in the maxillary molar area: An RCT with one-year follow-up]] |
 | [[liu-2025-iip-iipp-classification-surgical-restorative|Classification of immediate implant placement (IIP) and immediate implant placement with provisionalization (IIPP) based on the scores of surgical and restorative difficulties]] |
+| [[matarasso-2009-dimensional-ridge-alterations-following-immediate|Dimensional ridge alterations following immediate implant placement in molar extraction sites: a six-month prospective cohort study with surgical re-entry]] |
 | [[mello-2017-immediate-fresh-extraction-vs-delayed-healed-socket-sr-ma|Immediate implant placement into fresh extraction sockets versus delayed implants into healed sockets: A systematic review and meta-analysis]] |
 | [[moy-2016-single-implants-dorsal-posterior-areas-sr|Single implants in dorsal areas - A systematic review]] |
 | [[patel-2023-immediate-vs-delayed-implant-survival-sr-ma|Differences in Dental Implant Survival between Immediate vs. Delayed Placement: A Systematic Review and Meta-Analysis]] |
