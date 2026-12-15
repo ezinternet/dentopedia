@@ -2,7 +2,7 @@
 title: "치주치료 — periodontics"
 authors: navigation
 year: 2026
-date: 2026-11-27
+date: 2026-12-15
 doi: N/A
 source: navigation
 category: periodontics
@@ -16,21 +16,21 @@ tags: [navigation, category-index, periodontics]
 > - **분야**: 치주치료
 > - **범위**: Periodontal disease, classification, regeneration/root-coverage, SPT, periodontal-systemic links, general periodontics not covered by a subcategory.
 > - **하위 카테고리**: [[host-modulation]] · [[non-surgical-instrumentation]] · [[oral-hygiene-instruction]]
-> - **수록 논문**: 97편
+> - **수록 논문**: 104편
 
 ## Three-line Summary
 
 **Scope**: Periodontal disease, classification, regeneration/root-coverage, SPT, periodontal-systemic links, general periodontics not covered by a subcategory.
-**Indexed papers**: 97 papers in `wiki/periodontics/`.
+**Indexed papers**: 104 papers in `wiki/periodontics/`.
 **Sub-categories**: [[host-modulation]], [[non-surgical-instrumentation]], [[oral-hygiene-instruction]]
 
 ## 세줄요약
 
 **분야**: 치주치료
-**수록 논문**: 97편
+**수록 논문**: 104편
 **하위 카테고리**: host-modulation, non-surgical-instrumentation, oral-hygiene-instruction
 
-## Papers in this Category (97)
+## Papers in this Category (104)
 
 | Paper |
 |---|
@@ -44,12 +44,14 @@ tags: [navigation, category-index, periodontics]
 | [[arbildo-vega-2024-periodontal-disease-diabetes-mellitus-umbrella|An Umbrella Review of the Association Between Periodontal Disease and Diabetes Mellitus]] |
 | [[arbildo-vega-2026-periodontal-restorative-nccl-gr-sr|Efficacy of combined periodontal-restorative treatment versus periodontal treatment alone for gingival recession associated with non-carious cervical lesions: a systematic review and meta-analysis]] |
 | [[avila-2009-tooth-retention-or-extraction-decision-chart|A novel decision-making process for tooth retention or extraction]] |
+| [[avila-ortiz-2026-supracrestal-tissue-height-periodontal-phenotype|The Supracrestal Tissue Height: A Fundamental Component of the Periodontal Phenotype]] |
 | [[baeza-2020-effect-periodontal-treatment-patients-periodontitis|Effect of periodontal treatment in patients with periodontitis and diabetes: systematic review and meta-analysis]] |
 | [[barboza-2014-dptfe-membrane-keratinized-tissue-rct|Evaluation of a Dense Polytetrafluoroethylene Membrane to Increase Keratinized Tissue: A Randomized Controlled Clinical Trial]] |
 | [[barootchi-2024-autologous-platelet-concentrates-root-coverage|Autologous platelet concentrates in root coverage procedures]] |
 | [[blyleven-2024-periodontal-implant-surgery-complications|Factors influencing intraoperative and postoperative complication occurrence: A series of 1135 periodontal and implant-related surgeries]] |
 | [[botelho-2022-umbrella-review-oral-systemic|An umbrella review of the evidence linking oral health and systemic noncommunicable diseases]] |
 | [[cairo-2025-root-coverage-single-grd-sr|Clinician- and patient-reported outcomes following the surgical treatment of single gingival recession defects: A systematic review]] |
+| [[castelo-baz-2021-restoration-margin-supracrestal-attachment-dogs|Periodontal response to a tricalcium silicate material or resin composite placed in close contact to the supracrestal tissue attachment: a histomorphometric comparative study]] |
 | [[caton-2018-classification-scheme-periodontal-periimplant-diseases|A new classification scheme for periodontal and peri-implant diseases and conditions - Introduction and key changes from the 1999 classification (2017 World Workshop)]] |
 | [[chu-2009-gingival-zenith-positions-levels-maxillary-anterior|Gingival zenith positions and levels of the maxillary anterior dentition]] |
 | [[corana-2024-salivary-proteomics-novel-biomarkers-periodontitis-sr|Salivary Proteomics for Detecting Novel Biomarkers of Periodontitis: A Systematic Review]] |
@@ -74,6 +76,7 @@ tags: [navigation, category-index, periodontics]
 | [[gualtieri-2025-mcaf-gingival-recession-sr-ma|Modified Coronally Advanced Flaps: A Systematic Review and Meta-Analysis]] |
 | [[hajaj-2025-marginal-tooth-preparation-periodontal-health|Influence of Marginal Tooth Preparation Designs on Periodontal Health and Long-Term Stability: A Narrative Review]] |
 | [[hamasni-2017-biologic-width-restorative-dentistry|Comparison of the Clinical Biological Width with the Published Standard Histologic Mean Values]] |
+| [[hamasni-2019-supracrestal-tissue-reestablishment-crown-lengthening|Effect of patient- and surgery-related factors on supracrestal tissue reestablishment after crown lengthening procedure]] |
 | [[hasuike-2024-enamel-matrix-derivative-monotherapy-versus|Enamel matrix derivative monotherapy versus combination therapy with bone grafts for periodontal intrabony defects: An updated review]] |
 | [[he-2023-demystifying-connection-between-periodontal|Demystifying the Connection Between Periodontal Disease and Chronic Kidney Disease - An Umbrella Review]] |
 | [[herrera-2014-acute-periodontal-lesions|Acute periodontal lesions]] |
@@ -85,6 +88,7 @@ tags: [navigation, category-index, periodontics]
 | [[jafari-2026-clinical-efficacy-of-bioactive-glass|Clinical efficacy of bioactive glass in periodontal regeneration: a systematic review and meta-analysis]] |
 | [[jasser-2021-effectiveness-beta-tricalcium-phosphate-comparison|Effectiveness of beta-tricalcium phosphate in comparison with other materials in treating periodontal infra-bony defects around natural teeth: a systematic review and meta-analysis]] |
 | [[jepsen-2018-periodontal-manifestations-of-systemic-diseases|Periodontal manifestations of systemic diseases and developmental and acquired conditions: Consensus report of workgroup 3 of the 2017 World Workshop]] |
+| [[jepsen-2018-workgroup3-consensus-supracrestal-tissue-attachment|Periodontal manifestations of systemic diseases and developmental and acquired conditions: Consensus report of workgroup 3 of the 2017 World Workshop on the Classification of Periodontal and Peri-Implant Diseases and Conditions]] |
 | [[jkda-2025-63-11-005|Evidence-based recommendations for periodontal treatment]] |
 | [[john-2017-network-meta-analysis-studies-included|Network Meta-Analysis of Studies Included in the Clinical Practice Guideline on the Nonsurgical Treatment of Chronic Periodontitis]] |
 | [[joseph-2024-systematic-review-meta-analysis-randomized|Systematic review and meta-analysis of randomized controlled trials evaluating the efficacy of non-surgical periodontal treatment in patients with concurrent systemic conditions]] |
@@ -96,6 +100,7 @@ tags: [navigation, category-index, periodontics]
 | [[kouhi-2024-calcium-phosphate-grafts-combined-with|Calcium Phosphate Grafts Combined With Guided Tissue Regeneration in the Treatment of Periodontal Bony Defects: A Systematic Review and Meta-Analysis]] |
 | [[kwon-2021-current-concepts-management-periodontitis|Current Concepts in the Management of Periodontitis]] |
 | [[lamichhane-2025-crown-margins-marginal-adaptation-periodontal|Comparison of periodontal status between abutment and non-abutment teeth in patients with fixed dental prosthesis]] |
+| [[lanning-2003-surgical-crown-lengthening-biological-width|Surgical crown lengthening: evaluation of the biological width]] |
 | [[lee-2025-prevalence-classification-factors-cemental-tears|Prevalence, Classification and Factors Associated With Cemental Tears—A Retrospective Observational Cross-Sectional Study in a Postgraduate Endodontic Clinic]] |
 | [[liang-2025-cemental-tear-diagnosis-treatment-consensus|Expert consensus on the diagnosis and treatment of cemental tear]] |
 | [[mahintach-2026-ha-vs-emd-intrabony-defects-sr-ma|Hyaluronic Acid vs EMD for Intrabony Defects: SR+MA]] |
@@ -109,7 +114,7 @@ tags: [navigation, category-index, periodontics]
 | [[ohshima-2002-egf-saliva-oral-epithelial-migration|Physiologic levels of epidermal growth factor in saliva stimulate cell migration of an oral epithelial cell line, HO-1-N-1]] |
 | [[omalley-2026-behavioural-interventions-oral-hygiene|Cochrane SR: Behavioural Interventions for Improving Oral Hygiene in Adults with Periodontal Diseases]] |
 | [[padilla-avallos-2026-supracrestal-tissue-attachment-biologic-width|Supracrestal Tissue Attachment (Biologic Width) in Clinical Practice: A Narrative Review]] |
-| [[papantonatou-2026-ctg-vs-vcmx-implant-placement-rct|CTG vs VCMX Soft-Tissue Augmentation at Implant Placement: RCT]] |
+| [[papantonatou-2026-ctg-vs-vcmx-implant-placement-rct|Soft-Tissue Augmentation During Implant Placement in the Aesthetic Zone: Clinical, Radiographic, Histological and Patient-Reported Outcomes From a Randomised Controlled Trial Using Connective Tissue Graft and a Volume-Stable Collagen Matrix]] |
 | [[papapanou-2018-periodontitis-classification-consensus-2017|Periodontitis: Consensus report workgroup 2, 2017 World Workshop on Classification]] |
 | [[pawar-2011-gingival-zenith-redefining-esthetics|Gingival zenith and its role in redefining esthetics: A clinical study]] |
 | [[qiao-2020-rheumatoid-arthritis-risk-periodontitis-sr-ma|Rheumatoid arthritis risk in periodontitis patients: A systematic review and meta-analysis]] |
@@ -119,6 +124,7 @@ tags: [navigation, category-index, periodontics]
 | [[sanz-2020-treatment-stage-i-iii-periodontitis-efp|Treatment of stage I–III periodontitis—The EFP S3 level clinical practice guideline]] |
 | [[scannapieco-2021-dysbiosis-oral-microbiome-periodontitis|Dysbiosis revisited: Understanding the role of the oral microbiome in the pathogenesis of gingivitis and periodontitis: A critical assessment]] |
 | [[schatzle-2001-restoration-margins-periodontal-tissues-26year|The influence of margins of restorations on the periodontal tissues over 26 years]] |
+| [[schmidt-2013-biologic-width-dimensions-systematic-review|Biologic width dimensions--a systematic review]] |
 | [[sharma-2014-endodontic-periodontal-microsurgery-for-combined|Endodontic-periodontal microsurgery for combined endodontic-periodontal lesions: An overview]] |
 | [[simpson-2022-treatment-periodontitis-glycaemic-control-people|Treatment of periodontitis for glycaemic control in people with diabetes mellitus]] |
 | [[solderer-2019-chlorhexidine-rinses-periodontal-surgery|Efficacy of chlorhexidine rinses after periodontal or implant surgery: a systematic review]] |
@@ -126,6 +132,7 @@ tags: [navigation, category-index, periodontics]
 | [[srimaneepong-2022-fixed-prosthetic-restorations-periodontal-health|Fixed Prosthetic Restorations and Periodontal Health: A Narrative Review]] |
 | [[stahli-2024-clinical-evaluation-novel-protocol-supportive|Clinical evaluation of a novel protocol for supportive periodontal care: A randomized controlled clinical trial]] |
 | [[tsilingaridis-2026-biofilm-induced-gingivitis-children-adolescents|Dental Biofilm–Induced Gingivitis in Children and Adolescents Without Known Systemic Involvement: A Systematic Review]] |
+| [[vacek-1994-dimensions-human-dentogingival-junction|The dimensions of the human dentogingival junction]] |
 | [[wang-2025-long-term-clinical-outcomes-of|Long-term clinical outcomes of periodontal regeneration of intrabony defects: A systematic review and meta-analysis]] |
 | [[wang-2026-long-term-periodontal-peri-implant-tissue-stability|Long-term periodontal and peri-implant tissue stability under supportive therapy]] |
 | [[watanabe-2025-prgf-vs-prp-gingival-epithelial|A Comparative Analysis of Cell Proliferation and Wound Closure in Cultured Gingival Epithelial Cells Using Plasma Rich in Growth Factors and Platelet-Rich Plasma Containing Leukocytes]] |
