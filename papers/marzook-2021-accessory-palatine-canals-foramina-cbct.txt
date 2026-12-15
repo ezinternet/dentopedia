@@ -1,0 +1,9 @@
+TITLE: New accessory palatine canals and foramina in cone-beam computed tomography.
+AUTHORS: Marzook HAM, Elgendy AA, Darweesh FA
+JOURNAL: Folia Morphologica (Warsz) 2021;80(4):954-962
+ID[pmid]: 32964408
+ID[doi]: 10.5603/FM.a2020.0114
+NOTE: abstract-only — no PMC full text; built from PubMed abstract (retrieved 2026-12-15)
+
+## ABSTRACT
+BACKGROUND: Palatal surgeries are associated with many complications. Accessory foramina may be a cause of concern. The present study was conducted to assess the presence and to evaluate the anatomical characteristics of accessory palatine foramina (APF) and related bony canals in cone beam computed tomography (CBCT) scans. MATERIALS AND METHODS: The incidence, location, and types of foramina on the palate were evaluated in 170 CBCT scans. Readings from coronal, sagittal, and axial planes were recorded using a computer programme and evaluated. RESULTS: Other than nasopalatine, greater and lesser palatine foramina, 278 foramina were seen in the palate in different locations. New APF were found posteriorly in 14.71% of the studied scans with wide anatomical variations. Unusual foraminal canals were seen crossing the antral floor laterally. The anterior APF were seen in 73.53% of scans while bilateral APF were found in 43.53% of cases. CONCLUSIONS: Accessory palatine foramina and related canals are frequently seen in CBCT with many anatomical variations. New unusual connecting canals are found passing through the antral floor from palatine foramina to the lateral antral wall. These anatomical structures should be considered in preoperative planning for local analgesia and surgical interventions in the palate.
