@@ -165,3 +165,7 @@ This mechanistic distinction allows prediction of when to prefer TRIOS: any prep
 - [[digital-workflow/ender-2026-complete-arch-accuracy-six-ios]] — reinforces (primary clinical evidence for this overview's thesis)
 - [[digital-workflow/sanioglu-2026-preparation-design-ios-trueness]] — refines (preparation-geometry boundary conditions for Primescan use)
 - [[digital-workflow/wildhagen-2026-accuracy-ios-post-preparations]] — extends (novel indication: post space digitization)
+
+## Related Overviews
+
+- [[overviews/intraoral-scanner-vs-conventional-impression-accuracy-overview]] — the Ender series 2013–2026 (incl. the 2019 Primescan partial-arch 21.9 µm and 2026 complete-arch 41 µm results) read as a time series against a stable conventional-impression yardstick
