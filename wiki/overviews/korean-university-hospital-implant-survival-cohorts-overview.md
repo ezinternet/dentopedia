@@ -151,3 +151,4 @@ Scope note (2026-11-08): the pooled short-implant overdenture SR+MA (Pachiou 202
 - [[overviews/early-implant-failure-risk-prevention-overview]] — early-failure risk and prevention
 - [[overviews/smoking-tobacco-periodontal-implant-overview]] — smoking-specific synthesis
 - [[overviews/implant-bite-force-stability-short-implant-mbl-overview]] — short-implant and MBL context
+- [[overviews/korean-implant-longevity-early-failure-overview]] — Dental Implant Longevity and Early (Pre-Prosthetic) Failure in Korea — Korean Institution Cohorts and NHIS Data (2011–2026) (synthesizes 11 newer papers that point to this page)
