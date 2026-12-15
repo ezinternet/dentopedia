@@ -26,12 +26,20 @@ relations:
     target: wiki/periodontics/yang-2026-adm-vs-ctg-tunnel-rt2-recession-rct
   - type: synthesizes
     target: wiki/periodontics/tavelli-2025-collagen-matrix-rhpdgf-root-coverage-3yr-rct
+  - type: synthesizes
+    target: wiki/periodontics/chao-2012-pinhole-surgical-technique-root-coverage
+  - type: synthesizes
+    target: wiki/periodontics/chao-2026-pinhole-surgical-technique-long-term-case-series
+  - type: synthesizes
+    target: wiki/periodontics/pradhan-2022-caf-chorion-membrane-vs-ctg-multiple-recession-rct
+  - type: synthesizes
+    target: wiki/periodontics/sayed-2025-conventional-minimally-invasive-recession-case-series
 ---
 
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - 핵심 명제: **구개 공여부를 건너뛰는 대가는 일관되게 각화조직 폭 (Keratinized Tissue Width, KTW)이고, 합산하면 평균 치근피개율 (Mean Root Coverage, MRC)도 약 11%p 잃는다.** 개별 RCT에선 피개 차이가 유의하지 않았지만(Shibly·Yang), 16편 RCT 합산(Koppolu 2026)에선 이종 대체재가 결합조직이식 (Connective Tissue Graft, CTG)보다 12개월 MRC가 약 11%p 낮았다. 대체재·최소침습 술식이 이기는 지표는 일관되게 시술시간·술후 통증이다. 논문 11편(SR+MA 3·RCT 5·후향적 2·증례 1) 종합. [확인]
+> - 핵심 명제: **구개 공여부를 건너뛰는 대가는 일관되게 각화조직 폭 (Keratinized Tissue Width, KTW)이고, 합산하면 평균 치근피개율 (Mean Root Coverage, MRC)도 약 11%p 잃는다.** 개별 RCT에선 피개 차이가 유의하지 않았지만(Shibly·Yang), 16편 RCT 합산(Koppolu 2026)에선 이종 대체재가 결합조직이식 (Connective Tissue Graft, CTG)보다 12개월 MRC가 약 11%p 낮았다. 대체재·최소침습 술식이 이기는 지표는 일관되게 시술시간·술후 통증이다. 논문 15편 종합 — 직접 비교 근거 11편(SR+MA 3·RCT 5·후향적 2·증례 1) + 맥락 인용 4편(Barootchi·Cairo·Corekci·Gualtieri). [확인]
 > - **CTG vs 이종 대체재, 다발 퇴축 합산** (Koppolu 2026, SR+MA, RCT 16편·632명·1878부위): 12개월 MRC는 CTG가 이종 콜라겐 기질 (Xenogeneic Collagen Matrix, XCM) 대비 MD −11.05% (95% CI −12.88~−9.33), 돼지 무세포 진피기질 (porcine Xenogeneic Acellular Dermal Matrix, P-XADM) 대비 −11.63% (−15.92~−7.34) 우세. 완전 치근피개 (Complete Root Coverage, CRC)는 **XCM 6개월에서만 유의**(RR 0.71, 0.62–0.82), 12개월 XCM(RR 0.73, 0.46–1.18)·P-XADM은 비유의 — "같다"가 아니라 "불확실". 12개월 KTW는 XCM −0.68 mm(I²=87%)·P-XADM −0.24 mm, 탐침깊이 (Probing Depth, PD) 차이 없음. [확인]
 > - 주의: Koppolu는 **Pranckevičienė 2025의 시험 4편을 그대로 포함**하므로 독립적 재확인이 아니라 같은 근거의 확장이다. 분할구강·평행군을 보정 없이 합산, GRADE 없음, 환자보고 결과 미합산, 초록·본문·고찰 사이 수치 불일치(MRC −13.4 vs −13.26%, 12개월 CRC를 고찰에선 "유의"라 씀, 치은두께 결과의 군 배정 모호). [확인]
 > - **동종 무세포 진피기질 (Acellular Dermal Matrix, ADM) vs CTG, 변형 터널** (Yang 2026, 평행군 RCT 40명, 다발 RT2, 12개월): MRC 56.57 vs 61.96% (p=0.228), CRC 23.91 vs 27.38% (NS) — 그러나 **KTW 증가(0.92 vs 1.25 mm, p=0.032)와 치은두께 (Gingival Thickness, GT) 증가(0.47 vs 0.63 mm, p<0.001)는 CTG 우세**, **통증은 ADM이 약 절반**(평균 시각통증척도 (Visual Analogue Scale, VAS) 1.01 vs 2.14, 통증 기간 4.16 vs 7.33일, p<0.001). 이환-증대 맞교환을 한 시험 안에서 직접 보여준 첫 보유 RCT. 단 RT2라 양군 CRC 자체가 ~24–27%로 낮고, 퇴축 깊이로 검정력 산정(동등성 입증 아님). [확인]
@@ -54,7 +62,7 @@ relations:
 
 ## Three-line Summary
 
-Synthesis of eleven papers on root coverage that avoids or replaces the palatal connective tissue graft (3 SR+MA, 5 RCTs, 2 retrospective case series from one cohort, 1 seven-technique case series): pinhole surgical technique (PST), VISTA, xenogeneic collagen matrix (XCM), porcine and allogeneic acellular dermal matrix (ADM), volume-stable collagen matrix ± rhPDGF-BB, chorion membrane, and collagen membrane.
+Synthesis of 15 papers on root coverage that avoids or replaces the palatal connective tissue graft: 11 direct-evidence papers (3 SR+MA, 5 RCTs, 2 retrospective case series from one cohort, 1 seven-technique case series) plus 4 context papers (Barootchi 2024, Cairo 2025, Corekci 2025, Gualtieri 2025): pinhole surgical technique (PST), VISTA, xenogeneic collagen matrix (XCM), porcine and allogeneic acellular dermal matrix (ADM), volume-stable collagen matrix ± rhPDGF-BB, chorion membrane, and collagen membrane.
 
 Keratinized tissue width is the one outcome on which every substitute or tunnel comparison loses to CTG (Shibly 2025 p=.002; Pranckevičienė 2025 SMD −0.44; Koppolu 2026 XCM −0.68 mm at 12 months; Yang 2026 0.92 vs 1.25 mm, p=.032); individual RCTs show non-significant coverage differences (PST+CM 63.6% vs 65.4%; ADM 56.6% vs 62.0%), but the 16-RCT pooled analysis finds an ~11-percentage-point mean root coverage deficit for xenogeneic substitutes at 12 months — while substitutes consistently win on operating time and pain (ADM mean VAS 1.01 vs 2.14).
 
@@ -62,7 +70,7 @@ Clinical rule: choose CTG when keratinized tissue is deficient or the phenotype 
 
 ## 세줄요약
 
-구개 결합조직이식 (Connective Tissue Graft, CTG)을 피하거나 대체하는 치근피개 논문 11편 종합(SR+MA 3·RCT 5·동일 코호트 후향적 2·7술식 증례 1) — 핀홀 수술법 (Pinhole Surgical Technique, PST), 전정절개 골막하 터널 접근법 (VISTA), 이종 콜라겐 기질 (XCM), 돼지·동종 무세포 진피기질 (Acellular Dermal Matrix, ADM), 부피안정 콜라겐 기질 ± rhPDGF-BB, 융모막, 콜라겐 차폐막.
+구개 결합조직이식 (Connective Tissue Graft, CTG)을 피하거나 대체하는 치근피개 논문 15편 종합(직접 근거 11편: SR+MA 3·RCT 5·동일 코호트 후향적 2·7술식 증례 1 + 맥락 인용 4편) — 핀홀 수술법 (Pinhole Surgical Technique, PST), 전정절개 골막하 터널 접근법 (VISTA), 이종 콜라겐 기질 (XCM), 돼지·동종 무세포 진피기질 (Acellular Dermal Matrix, ADM), 부피안정 콜라겐 기질 ± rhPDGF-BB, 융모막, 콜라겐 차폐막.
 
 모든 대체재·터널 비교에서 CTG에 지는 단 하나의 지표는 각화조직 폭 (Keratinized Tissue Width, KTW)이다(Shibly p=.002; Pranckevičienė SMD −0.44; Koppolu XCM 12개월 −0.68 mm; Yang 0.92 vs 1.25 mm, p=.032). 개별 RCT의 피개 차이는 비유의(PST+CM 63.6 vs 65.4%; ADM 56.6 vs 62.0%)지만 RCT 16편 합산에선 이종 대체재의 12개월 평균 치근피개율 (MRC)이 약 11%p 낮다 — 대신 시술시간·통증에선 일관되게 이긴다(ADM 평균 VAS 1.01 vs 2.14).
 
