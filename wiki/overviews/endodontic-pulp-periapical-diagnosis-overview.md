@@ -113,6 +113,10 @@ Periapical radiolucencies and their sequelae are not always endodontic in origin
 - **Equipment gap** — vitality tests need probes/devices not universal in general practice; sensibility tests persist for access reasons, not accuracy.
 - **Molecular/biomarker diagnostics** flagged by ESE but not yet clinic-ready.
 
+## Related Overviews
+
+- [[overviews/calcified-canal-negotiation-stepwise-overview]] — 석회화 근관 탐색 단계별 전략 — 적응증 판단부터 가이드·외과까지 (synthesizes 3 newer papers that point to this page)
+
 ## Related Papers
 - [[endodontics/diagnosis/donnermeyer-2023-effectiveness-of-diagnosing-pulpitis-a]] — the reference-standard problem (ESE basis).
 - [[endodontics/diagnosis/patro-2022-diagnostic-accuracy-of-pulp-vitality]] — quantitative test ranking.
