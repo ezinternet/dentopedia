@@ -16,21 +16,21 @@ tags: [navigation, category-index, periodontics]
 > - **분야**: 치주치료
 > - **범위**: Periodontal disease, classification, regeneration/root-coverage, SPT, periodontal-systemic links, general periodontics not covered by a subcategory.
 > - **하위 카테고리**: [[host-modulation]] · [[non-surgical-instrumentation]] · [[oral-hygiene-instruction]]
-> - **수록 논문**: 111편
+> - **수록 논문**: 117편
 
 ## Three-line Summary
 
 **Scope**: Periodontal disease, classification, regeneration/root-coverage, SPT, periodontal-systemic links, general periodontics not covered by a subcategory.
-**Indexed papers**: 111 papers in `wiki/periodontics/`.
+**Indexed papers**: 117 papers in `wiki/periodontics/`.
 **Sub-categories**: [[host-modulation]], [[non-surgical-instrumentation]], [[oral-hygiene-instruction]]
 
 ## 세줄요약
 
 **분야**: 치주치료
-**수록 논문**: 111편
+**수록 논문**: 117편
 **하위 카테고리**: host-modulation, non-surgical-instrumentation, oral-hygiene-instruction
 
-## Papers in this Category (111)
+## Papers in this Category (117)
 
 | Paper |
 |---|
@@ -48,6 +48,7 @@ tags: [navigation, category-index, periodontics]
 | [[baeza-2020-effect-periodontal-treatment-patients-periodontitis|Effect of periodontal treatment in patients with periodontitis and diabetes: systematic review and meta-analysis]] |
 | [[barboza-2014-dptfe-membrane-keratinized-tissue-rct|Evaluation of a Dense Polytetrafluoroethylene Membrane to Increase Keratinized Tissue: A Randomized Controlled Clinical Trial]] |
 | [[barootchi-2024-autologous-platelet-concentrates-root-coverage|Autologous platelet concentrates in root coverage procedures]] |
+| [[benfenati-2026-dgg-vs-sctg-recession-sr-ma|Efficacy of De-Epithelialized vs. Subepithelial Grafts in Periodontal Plastic Surgery for Gingival Recession: A Systematic Review and Meta-Analysis of Root Coverage Techniques]] |
 | [[blyleven-2024-periodontal-implant-surgery-complications|Factors influencing intraoperative and postoperative complication occurrence: A series of 1135 periodontal and implant-related surgeries]] |
 | [[botelho-2022-umbrella-review-oral-systemic|An umbrella review of the evidence linking oral health and systemic noncommunicable diseases]] |
 | [[cairo-2025-root-coverage-single-grd-sr|Clinician- and patient-reported outcomes following the surgical treatment of single gingival recession defects: A systematic review]] |
@@ -99,6 +100,7 @@ tags: [navigation, category-index, periodontics]
 | [[jung-2024-comparing-the-clinical-effects-of|Comparing the clinical effects of local administration of minocycline ointment and doxycycline solution in the treatment of acute periodontal abscesses: a retrospective clinical study]] |
 | [[kaner-2017-early-healing-events-after-periodontal|Early Healing Events after Periodontal Surgery: Observations on Soft Tissue Healing, Microcirculation, and Wound Fluid Cytokine Levels]] |
 | [[kolte-2019-gingival-angle-zenith-angle-thickness|Assessment and correlation of gingival angle, gingival zenith angle, and gingival thickness: a cross-sectional study]] |
+| [[koppolu-2026-ctg-vs-xenogeneic-multiple-recession-sr-ma|Comparative Effectiveness of Autogenous Connective Tissue Grafts and Xenogeneic Soft Tissue Substitutes for Multiple Gingival Recessions: A Systematic Review and Meta-Analysis]] |
 | [[kouhi-2024-calcium-phosphate-grafts-combined-with|Calcium Phosphate Grafts Combined With Guided Tissue Regeneration in the Treatment of Periodontal Bony Defects: A Systematic Review and Meta-Analysis]] |
 | [[kwon-2021-current-concepts-management-periodontitis|Current Concepts in the Management of Periodontitis]] |
 | [[lamichhane-2025-crown-margins-marginal-adaptation-periodontal|Comparison of periodontal status between abutment and non-abutment teeth in patients with fixed dental prosthesis]] |
@@ -137,6 +139,8 @@ tags: [navigation, category-index, periodontics]
 | [[squier-1981-keratinization-sulcular-epithelium|Keratinization of the sulcular epithelium--a pointless pursuit?]] |
 | [[srimaneepong-2022-fixed-prosthetic-restorations-periodontal-health|Fixed Prosthetic Restorations and Periodontal Health: A Narrative Review]] |
 | [[stahli-2024-clinical-evaluation-novel-protocol-supportive|Clinical evaluation of a novel protocol for supportive periodontal care: A randomized controlled clinical trial]] |
+| [[stefanini-2025-multiple-recession-esthetic-prom-sr-ma|Esthetical and patient-reported outcomes after root coverage procedures for multiple gingival recessions: A systematic review and meta-analysis]] |
+| [[tavelli-2025-collagen-matrix-rhpdgf-root-coverage-3yr-rct|Stability of Root Coverage Outcomes After Soft-Tissue Augmentation With a Collagen Matrix With or Without rhPDGF-BB: A 3-Year Triple-Blinded, Randomised, Placebo-Controlled Trial]] |
 | [[tsilingaridis-2026-biofilm-induced-gingivitis-children-adolescents|Dental Biofilm–Induced Gingivitis in Children and Adolescents Without Known Systemic Involvement: A Systematic Review]] |
 | [[tuli-2025-vista-aprf-multiple-adjacent-recession-cbct|Effectiveness of vestibular incision subperiosteal tunnel access (VISTA) technique with or without A-PRF in treatment of multiple adjacent gingival recession defects (MAGRD): A 12 months CBCT study]] |
 | [[vacek-1994-dimensions-human-dentogingival-junction|The dimensions of the human dentogingival junction]] |
@@ -144,7 +148,9 @@ tags: [navigation, category-index, periodontics]
 | [[wang-2026-long-term-periodontal-peri-implant-tissue-stability|Long-term periodontal and peri-implant tissue stability under supportive therapy]] |
 | [[watanabe-2025-prgf-vs-prp-gingival-epithelial|A Comparative Analysis of Cell Proliferation and Wound Closure in Cultured Gingival Epithelial Cells Using Plasma Rich in Growth Factors and Platelet-Rich Plasma Containing Leukocytes]] |
 | [[yang-2020-new-classification-system-periodontal-peri-implant|The New Classification System for Periodontal and Peri-implant Diseases and Conditions: A Review of the 2017 Workshop]] |
+| [[yang-2026-adm-vs-ctg-tunnel-rt2-recession-rct|Allogeneic acellular dermal matrix versus connective tissue graft for multiple RT2 gingival recessions: a randomized controlled trial]] |
 | [[ye-2026-environmental-tobacco-smoke-periodontitis-nonsmokers|Environmental tobacco smoke exposure and periodontitis in non-smokers: a systematic review and meta-analysis]] |
+| [[zhu-2025-vista-gingival-recession-sr-ma|Clinical efficacy of vestibular incision subperiosteal tunnel access (VISTA) for the treatment of gingival recession: a systematic review and meta-analysis]] |
 
 ## Sub-categories
 
