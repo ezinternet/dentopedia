@@ -1,0 +1,9 @@
+TITLE: Patterns of innervation of the maxillary first molar: a dissection study.
+AUTHORS: Loetscher CA, Walton RE
+JOURNAL: Oral Surgery, Oral Medicine, Oral Pathology 1988;65(1):86-90
+ID[pmid]: 3422401
+ID[doi]: 10.1016/0030-4220(88)90198-3
+NOTE: abstract-only — no PMC full text; built from PubMed abstract (retrieved 2026-12-15)
+
+## ABSTRACT
+Human maxillae were dissected with the aim of tracing nerves from maxillary first molar root apices to their parent superior alveolar nerve branches. The contribution of the posterior, middle, and anterior superior alveolar nerves to the innervation of the first molar was assessed. The posterior superior alveolar nerve was found to contribute innervation 100% of the time; the middle superior alveolar nerve, when present, contributed innervation 28% of the time. The anterior superior alveolar nerve did not supply any innervation to the first molar.
