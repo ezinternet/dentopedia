@@ -238,6 +238,7 @@ The four axes above measure *geometric* accuracy (trueness, deviation, angular e
 
 ## Related overviews
 
+- [[overviews/intraoral-scanner-vs-conventional-impression-accuracy-overview]] — 축 1 심화: Ender 그룹 2013–2026 시계열 — 사분악은 2016년에 전통 인상과 동등(18.8 vs 21.7 µm, 3중 트레이 58.5 µm 최하), 전악은 2026년에도 전통 정밀도 21 µm가 모든 IOS보다 우수(p<0.001), 알지네이트 162 µm; 임플란트 인상 연결·개방형 우세(Papaspyridakos 2014)
 - [[overviews/immediate-implant-decision-ladder]] — IIP guided surgery (축 2)
 - [[overviews/implants-clinical-decision-ladder]] — 임플란트 디자인·AI 예측 (축 3)
 - [[overviews/prosthetic-materials-decision-ladder]] — CAD/CAM 보철
