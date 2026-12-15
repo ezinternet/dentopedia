@@ -142,6 +142,10 @@ Two common misjudgments: "veneered ceramic is esthetically superior" (monolithic
 - [ ] `wiki/overviews/abutment-design-fea-comparison.md` — FEA·material·connection 종합.
 - [ ] `wiki/overviews/minimally-invasive-prosthetics.md` — RBFDP·전악 최소침습·인레이/온레이 통합.
 
+## Related Overviews
+
+- [[overviews/rpd-vs-implant-vs-fpd-selection-overview]] — RPD vs Implant vs FPD vs SDA — Partially Dentate Selection Decision (synthesizes 3 newer papers that point to this page)
+
 ## Related Papers
 
 ### 신규 추가 (2026-06)
