@@ -23,7 +23,10 @@ relations:
 > - 축1(CHX·AO): SR+MA (23 RCT, n=2,824). 클로르헥시딘(Chlorhexidine, CHX)은 AO 발생을 약 47% 감소 (RR=0.53, NNT=8). 겔이 가글보다 약간 우수 (RR 0.47 vs 0.58). 이질성 낮음 (I²=9.3%). 이상반응 없음.
 > - 축1 대안 비교 (2026-09-13 통합): 발치와 내 중재 전체 RR 0.39, 네트워크 메타분석 (Network Meta-Analysis, NMA)에서 **혈소판 풍부 피브린 (Platelet-Rich Fibrin, PRF) OR 0.28**이 **CHX 0.2% 겔 OR 0.52**보다 상위 — 둘 다 유의 효과와 대규모 연구량을 갖춘 중등도 근거 (Canellas 2020, 37 RCT). 농축성장인자 (Concentrated Growth Factor, CGF)는 AO 예방 효과가 1/3편에서만 확인돼 불확실 (Al-Aroomi 2025) → 혈소판 농축물 중 AO 예방 근거는 PRF 쪽.
 > - 축1 위험층화 (2026-09-13 통합): 흡연은 발치 합병증 전반과 유의 연관 (P=0.02; 다수 발치 P=0.03) — **유일한 교정 가능 인자**; 하악 제3대구치 (P=0.02, 흡연과 독립)·수술적 외상 (P=0.01)은 AO 독립 예측인자 (Heng 2007, 여성 수감자 n=219). AO 발생률은 코호트마다 크게 달라 일반 발치 5.0% (Heng 2007), 매복 사랑니 외과적 발치 163명 0% (Daware 2021), 하악 사랑니 발치 약 20–30% (Rodríguez Sánchez 2017 페이지)로 보고된다.
-> - 축1 임상 핵심: CHX는 제형·농도에 관계없이 유효 — 처방 유연성 높음. 고위험(하악 사랑니·외과적 발치·흡연)은 CHX 겔 또는 발치와 PRF, 표준 위험은 CHX 가글로 충분; 흡연자는 수술 전 흡연 문제를 다룬다.
+> - **[2026-12-16 갱신] 항생제는 건조치조와를 막지 못한다**: 사랑니 발치 RCT 16편 SR+MA에서 항생제는 술후 감염을 69% 줄였지만 AO·창상 열개·혈종에는 효과가 없었다 (Torof 2023); 2005–2015 연구 24편 SR도 같은 결론 (Taberner-Vallverdú 2017). → AO 예방은 국소 CHX·발치와 내 중재로, 항생제는 감염 예방 목적일 때만.
+> - **[2026-12-16 갱신] 흡연은 '교정 가능한 AO 위험인자'로 단정하기 어렵다**: Heng 2007의 흡연 연관은 *합병증 전반*에 대한 것이고, Taberner-Vallverdú 2017 SR은 흡연·성별·생리주기를 위험인자로 합의되지 않은 항목으로 분류 — 일관된 위험인자는 나이·이전 감염·발치 난이도. 흡연자 발치와 PRF RCT(n = 20명, 40 발치와)에서도 연조직 치유만 좋아졌고 AO 예방은 유의차 없음 (Asmael 2018). → PRF OR 0.28은 NMA 순위이지 흡연 고위험군에서 확인된 효과는 아니다.
+> - **[2026-12-16 갱신] 낫지 않는 발치와는 건조치조와가 아닐 수 있다**: 비치유 발치와 50증례 종합에서 최종 진단 1위는 악성종양(원발·전이), 2위는 약물관련 턱뼈괴사 (Medication-Related Osteonecrosis of the Jaw, MRONJ) (Ukwas 2024) → 통상 경과를 벗어나면 조직검사 문턱을 낮춘다.
+> - 축1 임상 핵심: CHX는 제형·농도에 관계없이 유효 — 처방 유연성 높음. 고위험(하악 사랑니·외과적 발치·고난도 발치·이전 감염)은 CHX 겔 또는 발치와 PRF, 표준 위험은 CHX 가글로 충분; AO 예방 목적의 항생제는 쓰지 않는다. 흡연은 합병증 전반과 연관되므로 수술 전 상담은 유지하되, AO 위험인자로서의 근거는 엇갈린다.
 > - 축2(생리식염수 세정): 전향적 코호트 (n=104, 구강 편평세포암(SCC)). 500–1,500 mL 식염수 세정 후 종양세포 오염률 55% → 7.6% (p<0.001). 추가 화학물질 불필요, 단순 기계적 세정만으로 충분.
 > - 축2 임상 핵심: 신경주위침윤(Perineural Invasion, PNI)이 세정액 양성의 유일한 예측인자 — PNI 양성 환자에서 세정을 더 철저히 시행. T/N 병기는 세정 효과에 영향 없음.
 > - 축3(악교정 신경손상): 후향적 코호트 (n=287, 2010–2024). 신경감각이상 발생률 5.9%, 88.2%가 하치조신경(Inferior Alveolar Nerve, IAN) 영역. 저출력레이저치료(Low-Level Laser Therapy, LLLT) 75% 주관적 호전 vs 무치료 33%.
@@ -35,7 +38,7 @@ relations:
 
 Three oral surgery complication domains synthesized — alveolar osteitis prevention after extraction (CHX SR+MA, 23 RCTs, n=2,824; intrasocket-intervention NMA, 37 RCTs; plus risk-factor and incidence cohorts), saline irrigation during oral cancer surgery (prospective cohort, n=104), and orthognathic surgery nerve injury treatment (retrospective cohort, n=287, benchmarked against a third-molar surgery cohort).
 
-CHX reduced alveolar osteitis by 47% (RR=0.53, NNT=8), intrasocket PRF (OR 0.28) ranked above CHX 0.2% gel (OR 0.52) in network meta-analysis while CGF's AO effect was uncertain, and smoking, mandibular third molars and surgical trauma predicted post-extraction complications; saline irrigation cut tumor-cell wound contamination from 55% to 7.6%; LLLT produced 75% subjective nerve-recovery improvement vs 33% without treatment, against a third-molar surgery baseline of 2.45% transient lingual nerve injury and 0% IAN injury.
+CHX reduced alveolar osteitis by 47% (RR=0.53, NNT=8), intrasocket PRF (OR 0.28) ranked above CHX 0.2% gel (OR 0.52) in network meta-analysis while CGF's AO effect was uncertain, and antibiotics prevented infection (−69%) but not dry socket (Torof 2023); mandibular third molars, surgical trauma, extraction difficulty, age and previous infection predicted AO, while smoking's link was to overall complications and is not a consensus AO risk factor (Taberner-Vallverdú 2017); saline irrigation cut tumor-cell wound contamination from 55% to 7.6%; LLLT produced 75% subjective nerve-recovery improvement vs 33% without treatment, against a third-molar surgery baseline of 2.45% transient lingual nerve injury and 0% IAN injury.
 
 Each axis confirms that low-cost adjuncts (CHX gel or PRF, isotonic saline wash, laser therapy) substantially reduce morbidity — the AO axis now has network-level ranking and a risk-stratification layer, while the other two axes still lack head-to-head comparison and would benefit from prospective standardization.
 
@@ -43,7 +46,7 @@ Each axis confirms that low-cost adjuncts (CHX gel or PRF, isotonic saline wash,
 
 3개 구강외과 합병증 주제 종합: ① 건조치조 예방(CHX SR+MA 23 RCT n=2,824·발치와 내 중재 NMA 37 RCT·위험인자/발생률 코호트), ② 구강암 수술 식염수 세정(전향적 코호트, n=104), ③ 악교정 수술 신경손상 치료(후향적 코호트, n=287, 사랑니 발치 코호트와 비교).
 
-CHX는 건조치조와(Alveolar Osteitis, AO) 발생 47% 감소(RR=0.53, NNT=8), NMA에서 발치와 PRF(OR 0.28)가 CHX 0.2% 겔(OR 0.52)보다 상위·CGF는 AO 효과 불확실, 흡연·하악 사랑니·수술적 외상이 합병증 예측; 생리식염수 세정은 종양세포 오염률 55%→7.6%로 감소; 저출력레이저치료(LLLT)는 주관적 신경 회복률 75%(무치료 33%) 달성, 사랑니 외과적 발치 기준치는 일시적 설신경 손상 2.45%·IAN 0%.
+CHX는 건조치조와(Alveolar Osteitis, AO) 발생 47% 감소(RR=0.53, NNT=8), NMA에서 발치와 PRF(OR 0.28)가 CHX 0.2% 겔(OR 0.52)보다 상위·CGF는 AO 효과 불확실, 항생제는 감염만 69% 줄이고 AO는 못 막음(Torof 2023); 하악 사랑니·수술적 외상·발치 난이도·나이·이전 감염이 AO 예측, 흡연은 합병증 전반과 연관이나 AO 위험인자로는 합의 없음(Taberner-Vallverdú 2017); 생리식염수 세정은 종양세포 오염률 55%→7.6%로 감소; 저출력레이저치료(LLLT)는 주관적 신경 회복률 75%(무치료 33%) 달성, 사랑니 외과적 발치 기준치는 일시적 설신경 손상 2.45%·IAN 0%.
 
 세 축 모두 저비용 보조요법(CHX 겔·PRF, 식염수, 레이저)이 상당한 합병증 감소를 보이며, AO 축은 이제 네트워크 수준 순위와 위험층화를 갖췄으나 나머지 두 축은 표준화된 비교 대조군이 부족하고 전향적 연구가 필요하다.
 
@@ -114,19 +117,33 @@ The 20–30% figure above refers to mandibular third molar extractions; reported
 
 Heng's cohort is all-female and incarcerated and Daware's zero incidence comes from a single cohort, so neither figure should serve as a population benchmark. What transfers is the predictor set: the **mandibular third molar and surgical trauma identify the high-risk socket**, and **smoking is the one predictor in this set the patient can change** before surgery.
 
+### 2026-12-16 Update — Antibiotics, Smoking, and the Non-Healing Socket
+
+**Sources**: [[oral-surgery/third-molar/torof-2023-the-role-of-antibiotic-use]] · [[oral-surgery/taberner-vallverdu-2017-efficacy-of-different-methods-used]] · [[oral-surgery/asmael-2018-novel-application-of-platelet-rich]] · [[oral-surgery/ukwas-2024-non-healing-extraction-socket-diagnostic]]
+
+- **Antibiotics do not prevent dry socket.** In an SR+MA of 16 RCTs of third-molar extraction, antibiotics cut postoperative infection by 69% (p<0.001) but had no effect on dry socket, wound dehiscence or haematoma, with adverse events similar to placebo (Torof 2023). An earlier SR of 24 studies (2005–2015) reached the same conclusion, while associating local chlorhexidine or PRP with fewer dry sockets (Taberner-Vallverdú 2017). Dry-socket prevention is therefore a local-agent decision; an antibiotic is justified only by infection risk.
+- **Smoking is weaker evidence than this page first stated.** Heng 2007's smoking association (P=0.02) was with overall post-extraction complications, not alveolar osteitis specifically. Taberner-Vallverdú 2017 lists smoking, gender and menstrual cycle as factors *without* consensus, and age, previous infection and extraction difficulty as the consistent ones. In a split-mouth RCT in smokers (20 patients, 40 sockets), PRF improved soft-tissue healing (P=0.0035) but did not significantly reduce dry socket or pain (Asmael 2018), so the PRF network ranking (OR 0.28) has not been confirmed in a smoker-only trial.
+- **A socket that will not heal is a diagnostic question.** In 50 published non-healing extraction sockets, malignancy (primary or metastatic) was the most frequent final diagnosis, followed by MRONJ (Ukwas 2024). When pain and an empty socket persist beyond the usual dry-socket course, the threshold for imaging and biopsy should drop.
+
 ### Decision Branch
 
 ```
 Extraction planned
     │
-    ├── Smoker → address smoking before surgery (modifiable; ↑ complications, Heng 2007)
+    ├── Smoker → address smoking before surgery (↑ overall complications, Heng 2007;
+    │          not a consensus AO risk factor, Taberner-Vallverdú 2017)
+    │
+    ├── Antibiotic? → only for infection risk; does NOT prevent AO (Torof 2023)
     │
     ├── High AO risk (mandibular third molar, surgical/traumatic extraction, smoker)
     │       → intrasocket PRF (OR 0.28) or CHX 0.2% gel (OR 0.52; RR 0.47)
     │         consider perioperative CHX rinse also; CGF not established for AO prevention
     │
-    └── Standard/low AO risk
-            → CHX rinse sufficient (RR 0.58); flexible scheduling
+    ├── Standard/low AO risk
+    │       → CHX rinse sufficient (RR 0.58); flexible scheduling
+    │
+    └── Socket not healing beyond the usual dry-socket course
+            → re-image; low biopsy threshold (malignancy, MRONJ — Ukwas 2024)
 ```
 
 ---
@@ -268,6 +285,10 @@ All three interventions share the property of being **additive to standard care*
 - [[oral-surgery/third-molar/canellas-2020-intrasocket-ao-third-molar-sr-nma]] — SR+NMA (37 RCTs): intrasocket interventions RR 0.39; PRF OR 0.28 and CHX 0.2% gel OR 0.52 are the well-supported options
 - [[oral-surgery/third-molar/al-aroomi-2025-cgf-third-molar-postop-sr]] — SR on CGF in third molar surgery: pain, bone fill and periodontal benefits, but AO effect uncertain (1/3 studies)
 - [[oral-surgery/heng-2007-smoking-postextraction-complications-female-inmates]] — Retrospective cohort (n=219 female inmates): smoking associated with overall post-extraction complications (P=0.02) and multiple-extraction complications (P=0.03); mandibular third molars (P=0.02) and surgical trauma (P=0.01) independently raised AO risk; AO incidence 5.0% (retrospective, 2007)
+- [[oral-surgery/third-molar/torof-2023-the-role-of-antibiotic-use]] — SR+MA (16 RCTs): antibiotics reduce M3 infection by 69% but do not prevent dry socket
+- [[oral-surgery/taberner-vallverdu-2017-efficacy-of-different-methods-used]] — SR (24 studies): local CHX/PRP reduce dry socket, antibiotics do not; smoking not a consensus risk factor
+- [[oral-surgery/asmael-2018-novel-application-of-platelet-rich]] — RCT in smokers (n=20, 40 sockets): PRF improves soft-tissue healing, dry socket NS
+- [[oral-surgery/ukwas-2024-non-healing-extraction-socket-diagnostic]] — 50 non-healing sockets: malignancy then MRONJ most frequent final diagnoses
 - [[oral-surgery/nerve-injury/daware-2021-assessment-postoperative-discomfort-nerve-injuries]] — Prospective cohort (n=163 impacted M3): transient lingual nerve injury 2.45% (all resolved by 12 wk), 0% IAN paresthesia/dry socket/infection — incidence benchmark for Axis 1 and Axis 3
 
 **Axis 2 — saline irrigation:**
