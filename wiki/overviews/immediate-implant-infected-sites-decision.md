@@ -33,7 +33,7 @@ relations:
 
 > [!summary] 한국어 핵심요약
 > - **핵심 명제**: 감염 부위 즉시식립(Immediate Implant Placement, IIP)의 안전성은 **감염 유형**에 따라 결정된다 — 만성 치근단 병변(chronic periapical lesion)은 프로토콜 준수 시 IIP 가능; 급성 농양(acute purulent abscess)은 8–12주 조기식립(Early placement)이 더 나은 변연골 소실(Marginal Bone Loss, MBL) 결과; 수술 후 감염(postoperative infection)은 70.6% 실패라는 별개의 고위험 사건.
-> - **증거 구조**: Pranckeviciene 2024 SR+MA (22편, 앵커)·Saijeva 2020 SR+MA (9편, n=2,281)·AlMugeiren 2024 MA (RCT 10편, n=849)·Amato 2025 후향적 (n=143, 2–12년 추적) 포함 초기 10편에, 2026-09-29 갱신에서 Elaskary 2024를 포함해 총 21편이 되도록 10편(상충 MA 1·후향/비교 코호트 4·증례/증례군 5)을 추가.
+> - **증거 구조**: Pranckeviciene 2024 SR+MA (대조연구 6편·환자 271명, 앵커)·Saijeva 2020 SR+MA (9편, n=2,281)·AlMugeiren 2024 MA (RCT 10편, n=849)·Amato 2025 후향적 (n=143, 2–12년 추적) 포함 초기 10편에, 2026-09-29 갱신에서 Elaskary 2024를 포함해 총 21편이 되도록 10편(상충 MA 1·후향/비교 코호트 4·증례/증례군 5)을 추가.
 > - **만성 병변 군**: 생존율 비감염 대비 유의차 없음 (RR=0.99, Saijeva 2020; OR=2.08 유의하나 92–100% 범위, AlMugeiren 2024). 단, 각화치은폭(Keratinized Gingiva Width, KGW)은 감염 군에서 미세하게 감소 — 모니터링 필요.
 > - **급성 농양 분기**: Prati 2017 (n=131)에서 급성 농양 → 8–12주 조기식립 → MBL 24개월 0.48 mm (최선), IIP 군 0.78 mm, 지연식립(Delayed) 군 1.02 mm. 이 결과는 Muñoz-Cámara 2020 (급성 감염 군 100% 생존)와 외관상 충돌하지만 대상 정의가 다름 — 자세한 논의는 '충돌 해석' 섹션 참조.
 > - **수술 후 감염**: 감염 발생 시 70.6% 실패 (Tabrizi 2020, n=34 감염 환자/980명). 항생제 투여 임계일: 비흡연자 9일, 흡연자 6일 초과 시 HR 기하급수 증가. 예방이 핵심.
@@ -73,7 +73,7 @@ Absolute contraindications remain active purulence, fistula, cellulitis, and sin
 
 | Paper | Design | n | Key outcome |
 |---|---|---|---|
-| Pranckeviciene 2024 | SR+MA | 22 studies | Survival equivalent; acute purulence = contraindication |
+| Pranckeviciene 2024 | SR+MA | 6 controlled studies (22 full texts reviewed); 271 pt | Survival equivalent; acute purulence = contraindication |
 | Saijeva 2020 | SR+MA | 9 studies, n=2,281 | RR=0.99; only KGW differs |
 | AlMugeiren 2024 | MA | 10 RCTs, n=849 | OR=2.08 (marginal worse infected but all 92–100%) |
 | Lee 2018 | SR+MA | 5 CCTs | Risk diff NS; WKG differs |
