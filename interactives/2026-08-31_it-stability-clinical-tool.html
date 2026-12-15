@@ -3,7 +3,7 @@
 title: "삽입토크 & 안정성 임상 해석기"
 type: interactive
 date: 2026-10-06
-updated: 2026-12-01  # high-IT overview 2026-12-01 반영 — Monje 2019(IT→MBL 연속 메타회귀 P=.027), Atieh 2021·Roca-Millan 2020(이분법 null), Canullo 2026(HFT 술식→MBL 0.46 vs 1.34mm, 3y), Kanayama 2024(피질골 와 +50μm 최소 MBL U자형), Canullo 2022(파일럿)
+updated: 2026-12-15  # 2026-12-15 Seleem 2021 소규모 RCT(치관부 과대형성 드릴링 → CBL 0.908 vs 1.339 mm) Gap #3 근거에 추가 · 이전: high-IT overview 2026-12-01 반영 — Monje 2019(IT→MBL 연속 메타회귀 P=.027), Atieh 2021·Roca-Millan 2020(이분법 null), Canullo 2026(HFT 술식→MBL 0.46 vs 1.34mm, 3y), Kanayama 2024(피질골 와 +50μm 최소 MBL U자형), Canullo 2022(파일럿)
 status: done
 reviewed: 2026-10-13
 category: implant-stability
@@ -18,6 +18,7 @@ source_wiki:
   - wiki/implants/osteotomy-thermal/milone-2026-heat-dental-implant-thermal-analysis.md
   - wiki/bone-biology/palominozorrilla-2024-jawbone-quality-classification-scoping.md
   - wiki/bone-biology/shemtovyona-2021-jawbone-quality-quantitative-meta-analysis.md
+  - wiki/implants/osteotomy-thermal/seleem-2021-evaluation-oversized-drilling-implant-survival.md
 tags: [insertion-torque, isq, loading-timing, osteotomy-heat, bone-quality, lekholm-zarb, chairside]
 description: "IT 값 입력 → 임상 해석·ISQ 궤적 / 식립 발열 위험 평가 / 골질 분류 참조"
 ---
@@ -28,7 +29,7 @@ description: "IT 값 입력 → 임상 해석·ISQ 궤적 / 식립 발열 위험
   var HK='_cr_h_2026_08_31_it_stability_clinical_tool';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261201-v1';
+  const PAGE_VERSION='20261215-v1';
   var VK='_cr_v_2026_08_31_it_stability_clinical_tool';
   try{
     var sv=localStorage.getItem(VK);
@@ -358,6 +359,7 @@ input[type=range]{flex:1;height:6px;accent-color:var(--accent);cursor:pointer;}
     <p class="src"><b>[신규 2026-12-01]</b> canullo-2026 — 전향 비무작위 대조, 87개/43명, 3년: 선택적 피질골 준비 + 수질골 압밀(Hybrid Funnel Technique, HFT) → MBL 0.46 vs 기존 1.34 mm(p&lt;0.001); 다변량에서 <strong>삭제 술식만 독립 예측인자, IT는 무관</strong> — "토크 숫자가 아니라 피질골에 무엇을 했는가"</p>
     <p class="src"><b>[신규 2026-12-01]</b> kanayama-2024 — 개 하악(초록만): 피질골 와 ±준비 폭 — +50 μm 최소 MBL(협측 0.2 mm) · −175·+200 μm 모두 0.7 mm → <strong>U자형: 감압은 '조금'이지 '많이'가 아님</strong></p>
     <p class="src"><b>[신규 2026-12-01]</b> canullo-2022 — 파일럿 7명, 대조군 없음(전문): 평균 IT 28.8 Ncm에서 HFT 1년 MBL 0.17 mm — 술식 단독 효과와 저토크 분리 불가</p>
+    <p class="src"><b>[신규 2026-12-15]</b> seleem-2021 — 소규모 RCT, 상악 구치부 18개 분석·6개월(IT 미기록): 임플란트보다 0.2 mm 넓은 드릴을 치관부 3–5 mm만 추가(치관부 과대형성 드릴링) → 치조정 골소실 0.908 vs 1.339 mm(p&lt;0.001), 안정성 저하 구간 없이 ISQ 12주 77.57 vs 69.51, 생존 100% 양군 — <strong>피질골 감압의 방향만 지지</strong>(표본 작고 단기, 0.4 mm 차이는 저자도 임상적 의미 작다고 평가)</p>
   </div>
 </div>
 
