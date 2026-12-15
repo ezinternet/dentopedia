@@ -46,6 +46,13 @@ LOGS_DIR = WIKI_ROOT / "logs"
 
 # ---- patterns -----------------------------------------------------------
 
+# `git log --format=%H%x00%aI%x00%s%x00` 헤더 줄 = 40자리 SHA + NUL로 시작.
+# 이전 판정(NUL 3개 + 첫 글자가 diff 접두 '+-␠@din'가 아님)은 SHA가 hex라
+# 'd'로 시작하는 커밋(~1/16)을 헤더로 못 알아보고 앞 커밋 diff에 합쳤다 —
+# 첫 커밋이 그러면 파일이 "uncommitted"로, 중간 커밋이면 thesis 판정이 조용히 틀어졌다
+# (2026-12-15 실측: uncommitted 6편 중 4편의 첫 SHA가 d로 시작).
+COMMIT_HEADER_RE = re.compile(r"^[0-9a-f]{40}\x00")
+
 # 한 line이 "wikilink만" 라인인지 판별. True면 wikilink-only.
 # 매치 대상:
 #   - "[[foo/bar]]"
@@ -118,9 +125,12 @@ def git_log_for_file(path: Path) -> list[tuple[str, datetime, str, str]]:
     """Return list of (sha, author_date, subject, diff_text) for commits touching path."""
     rel = str(path.relative_to(WIKI_ROOT))
     try:
-        # --follow to track renames
+        # --follow to track renames. --reverse 금지: git은 --follow와 --reverse를
+        # 함께 쓰면 rename 추적이 깨져 히스토리가 잘린다 (2026-12-15 실측:
+        # statistical-abbreviations-cheatsheet 커밋 8개 중 1개만 반환).
+        # 최신순으로 받아 아래에서 Python으로 뒤집는다.
         r = subprocess.run(
-            ["git", "log", "--follow", "--reverse",
+            ["git", "log", "--follow",
              "--format=%H%x00%aI%x00%s%x00", "-p", "--", rel],
             cwd=WIKI_ROOT, capture_output=True, text=True, check=True,
         )
@@ -136,8 +146,8 @@ def git_log_for_file(path: Path) -> list[tuple[str, datetime, str, str]]:
     cur_meta = None
     cur_diff_parts: list[str] = []
     for line in lines:
-        if line.count("\x00") == 3 and not line.startswith(("+", "-", " ", "@", "d", "i", "n")):
-            # heuristic: header line of the commit format
+        if COMMIT_HEADER_RE.match(line):
+            # header line of the commit format (40-hex SHA + NUL)
             # flush previous
             if cur_meta is not None:
                 commits.append((cur_meta[0], cur_meta[1], cur_meta[2], "".join(cur_diff_parts)))
@@ -154,6 +164,7 @@ def git_log_for_file(path: Path) -> list[tuple[str, datetime, str, str]]:
             cur_diff_parts.append(line)
     if cur_meta is not None:
         commits.append((cur_meta[0], cur_meta[1], cur_meta[2], "".join(cur_diff_parts)))
+    commits.reverse()   # oldest first (git 출력은 최신순)
     return commits
 
 
