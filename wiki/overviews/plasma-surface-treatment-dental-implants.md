@@ -199,3 +199,7 @@ UV photofunctionalization is the **sibling re-activation technology** to cold pl
 ## Decision-layer overview
 
 - [[overviews/stability-dip-fixture-treatment-decision-overview]] — **NEW** (2026-11-17): this cluster's plasma evidence is assigned to the aged-fixture / low-initial-ISQ / short-fixture cell, with the explicit caveat that controlled data (Stacchi 2025: both arms dipped at 21 d) support early acceleration, not dip elimination — narrowing the "no dip" claim from the uncontrolled Kim 2025 cohort.
+
+## Related Overviews
+
+- [[overviews/implant-surface-comparison]] — 임플란트 표면처리 비교 — SLA·CA·UV 광기능화·골밀도화 매트릭스 (synthesizes 4 newer papers that point to this page)
