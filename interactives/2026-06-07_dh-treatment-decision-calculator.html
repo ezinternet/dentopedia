@@ -4,7 +4,7 @@ title: "상아질 지각과민(DH) 치료 의사결정 계산기"
 type: interactive
 date: 2026-06-07
 status: draft
-updated: 2026-12-01  # DH overview 2026-11-24 반영 — Gormley 2026 NMA(SnF₂·arginine 1차, 높은 확실성) 추가; CPP-ACP 1차→대안 하향; SnF₂/arginine 항목 base 점수 상향.
+updated: 2026-12-15  # DH overview 2026-12-08 반영 — Erdoğan 2026 NSPT 후 RCT(Gluma=레이저=병용) cite 추가 · 이전: DH overview 2026-11-24 반영 — Gormley 2026 NMA(SnF₂·arginine 1차, 높은 확실성) 추가; CPP-ACP 1차→대안 하향; SnF₂/arginine 항목 base 점수 상향.
 category: prevention-maintenance
 agenda: agenda/2026-06-07_dh-irrigation-interactives.md
 source_wiki:
@@ -23,6 +23,7 @@ source_wiki:
   - wiki/dentin-hypersensitivity/martins-2022-desensitizing-toothpastes-formulations-scoping-review.md
   - wiki/dentin-hypersensitivity/ramli-2022-successful-dentin-hypersensitivity-treatment-strategies.md
   - wiki/overviews/dentin-hypersensitivity-overview.md
+  - wiki/dentin-hypersensitivity/erdogan-2026-chemical-laser-desensitization-dentin-hypersensitivity-nspt-rct.md
 tags: [dentin-hypersensitivity, chairside-calculator, treatment-decision, laser, desensitizer]
 notes: |
   단일 HTML, 인라인 CSS/JS, CDN 없음 (오프라인 chairside).
@@ -37,6 +38,7 @@ notes: |
             (a) CPP-ACP(Tooth Mousse) at-home 옵션 신규 추가 — ayan-2025 5종 head-to-head에서 최고(8주 변화 DHEQ-15 56.68·VAS 6.52·SSS 2.32; 순위 CPP-ACP>arginine≈KNO3>NovaMin≈propolis>control), ev를 RCT로 최상위 at-home에 배치.
             (b) NovaMin·KNO3·SnF₂ 치약의 ev를 SR/Scoping→RCT로 상향(qiu-2026 SnF₂·creeth-2026 NovaMin이 표준 불소치약 대비 examiner endpoint 군간 p<0.001; ayan-2025 5종 모두 대조 우월). 8주 지평이므로 durLong 소폭만 반영, 장기 순위 anchor는 correa-2025 유지.
             2026-07-21 verify: Barbosa 2026 double-blind RCT(54/120치, 4군) — 660nm PBM도 arginine도 불소/위생대조 대비 군간 차 없음(strong placebo effect); LLLT 점수 변경 없음(correa-2025 SR+MA로 이미 커버·단일 RCT). 로직 변경 없음.
+            2026-12-15 verify: Erdoğan 2026 3군 RCT(NSPT 후 DH, 분석 48명, 초록만) — Gluma = Er,Cr:YSGG = 병용, 6개월까지 군간 차 없음·6개월 약간 재발. 레이저·Gluma cite에 추가, 레이저 note의 "Gluma 병용"에 "병용 추가 이득 없음" 단서. 점수 변경 없음(기존 "레이저 단기 우위 후 화학제와 수렴"과 일치).
 ---
 -->
 <!DOCTYPE html>
@@ -82,7 +84,7 @@ notes: |
   var HK='_cr_h_2026_06_07_dh_treatment_decision_calcula';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261201-v1';
+  const PAGE_VERSION='20261215-v1';
   var VK='_cr_v_2026_06_07_dh_treatment_decision_calcula';
   try{
     var sv=localStorage.getItem(VK);
@@ -159,8 +161,8 @@ notes: |
 const OPTS = [
   { name:"Er,Cr:YSGG / 고출력 레이저 (LLLT)", env:"office", axis:"both",
     base:72, durLong:24, durShort:10, ev:"SR+MA·RCT",
-    cite:"correa-2025 SR+MA(≥6mo): LLLT가 Gluma와 함께 장기효과 1위 · forouzande-2022 RCT: NaF varnish보다 우월(6mo) · faraoni-2023 SR+MA: 고·저출력 동등 · shan-2021: LLLT placebo 대비 SMD 1.09→2.86",
-    note:"단독 또는 Gluma 병용. 장기효과 최상위(correa-2025)이나 표준 프로토콜 미확립(faraoni)." },
+    cite:"correa-2025 SR+MA(≥6mo): LLLT가 Gluma와 함께 장기효과 1위 · forouzande-2022 RCT: NaF varnish보다 우월(6mo) · faraoni-2023 SR+MA: 고·저출력 동등 · shan-2021: LLLT placebo 대비 SMD 1.09→2.86 · erdogan-2026 RCT(치주치료 NSPT 후, 48명, 초록만): Er,Cr:YSGG = Gluma = 병용, 6개월까지 군간 차 없음",
+    note:"단독 사용. Gluma 병용은 NSPT 후 RCT에서 추가 이득 없음(erdogan-2026). 장기효과 최상위(correa-2025)이나 표준 프로토콜 미확립(faraoni)." },
   { name:"980nm Diode 레이저", env:"office", axis:"both",
     base:64, durLong:14, durShort:20, ev:"RCT",
     cite:"naghsh-2024 RCT: 1개월 VAS 최저(단기 우월), 3개월엔 군간 차 소실(수렴) · correa-2025 SR+MA: LLLT는 장기효과 1위 군에 속함",
@@ -168,7 +170,7 @@ const OPTS = [
   { name:"Gluma (HEMA/글루타르알데히드)", env:"office", axis:"occ",
     base:62, durLong:22, durShort:8, ev:"SR+MA",
     pulpPenalty:32, caution:true,
-    cite:"correa-2025 SR+MA(≥6mo): 글루타르알데히드가 LLLT와 함께 장기효과 1위 · jiang-2022: 세관폐쇄가 치수액(단백)에 의존 + 세포독성 · scheffel-2015: 농도의존 경상아질 세포독성",
+    cite:"correa-2025 SR+MA(≥6mo): 글루타르알데히드가 LLLT와 함께 장기효과 1위 · jiang-2022: 세관폐쇄가 치수액(단백)에 의존 + 세포독성 · scheffel-2015: 농도의존 경상아질 세포독성 · erdogan-2026 RCT(NSPT 후): Gluma = Er,Cr:YSGG, 군간 차 없음",
     note:"장기효과 최상위(correa-2025). 단 효과는 치수액 존재 시 발현하고 치수 인접 시 농도·노출 주의(scheffel-2015)." },
   { name:"NaF varnish 5% (in-office)", env:"office", axis:"occ",
     base:54, durLong:4, durShort:10, ev:"RCT",
