@@ -265,5 +265,9 @@ ClinCheck overestimates achievement in virtually every movement category. The va
 
 ## Related Overviews
 
+- [[overviews/clear-aligner-class-ii-iii-expansion-overview]] — 2026-09 clear-aligner SRs on expansion predictability (Serafin 2026 permanent and mixed dentition) and molar distalization (Badia 2026); this page's ClinCheck-accuracy findings feed those predictability questions
+- [[overviews/clear-aligner-efficacy-accelerated-overview]] — refinement factors (Nogueira-Matos 2026)
+- [[overviews/clear-aligner-patient-consent-pro-overview]] — predictability factors and compliance (Albaqshi 2025)
+
 - [[overviews/clear-aligner-indications-limitations]] — broader clear aligner indication/limitation synthesis (periodontal, TMJ, OHRQoL, complex cases); this overview is its iTero/accuracy-specific companion
 - [[overviews/digital-workflow-decision-ladder]] — when to use IOS vs. conventional impression across all clinical contexts
