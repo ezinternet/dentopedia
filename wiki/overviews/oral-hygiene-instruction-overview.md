@@ -271,6 +271,10 @@ Oral hygiene education is most effective when repeated, personalized, and supple
 
 ---
 
+## Related Overviews
+
+- [[overviews/plaque-disclosing-agents-efficacy-safety-overview]] — 치태착색제(PDA) 종합 — 교육 효능·적용 집단·에리트로신 안전성 (synthesizes 4 newer papers that point to this page)
+
 ## Related Papers
 
 ### 칫솔 기술
