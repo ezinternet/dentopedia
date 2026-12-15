@@ -2,7 +2,7 @@
 title: "종합 — overviews"
 authors: navigation
 year: 2026
-date: 2026-12-12
+date: 2026-12-15
 doi: N/A
 source: navigation
 category: overviews
@@ -15,20 +15,20 @@ tags: [navigation, category-index, overviews]
 > [!summary] 한국어 핵심요약
 > - **분야**: 종합
 > - **범위**: Synthesis pages spanning multiple categories
-> - **수록 논문**: 404편
+> - **수록 논문**: 405편
 
 ## Three-line Summary
 
 **Scope**: Synthesis pages spanning multiple categories
-**Indexed papers**: 404 papers in `wiki/overviews/`.
+**Indexed papers**: 405 papers in `wiki/overviews/`.
 
 ## 세줄요약
 
 **분야**: 종합
-**수록 논문**: 404편
+**수록 논문**: 405편
 **하위 카테고리**: 없음
 
-## Papers in this Category (404)
+## Papers in this Category (405)
 
 | Paper |
 |---|
@@ -385,6 +385,7 @@ tags: [navigation, category-index, overviews]
 | [[statistical-abbreviations-cheatsheet|Statistical Abbreviations Cheatsheet for Dental Literature]] |
 | [[study-design-primer-dental-research|Study Design Primer for Dental Research Readers]] |
 | [[supportive-peri-implant-therapy-maintenance-overview|Supportive Peri-Implant Therapy & Maintenance Overview (지지 임플란트주위 치료·유지관리 종합)]] |
+| [[supracrestal-tissue-attachment-dimensions-crown-lengthening-overview|Supracrestal Tissue Attachment (Biologic Width) on Teeth — Dimensions, Violation Threshold, and Re-establishment after Crown Lengthening (치아 초치조상부 조직부착 — 치수·침범 기준·치관연장 후 재형성)]] |
 | [[suture-wound-closure-decision-ladder|Suture & Wound Closure — Tension-Stratified Decision Ladder (low-tension socket vs high-tension augmentation)]] |
 | [[systemic-disease-ckd-ssc-diabetes-osteoporosis-dental-overview|전신질환 3종의 구강·임플란트 영향 — 소아 신장질환·당뇨-골다공증 임플란트·전신경화증]] |
 | [[systemic-host-risk-factors-implant-survival-overview|Systemic & Host Risk Factors → Dental Implant Survival — Cross-Cutting Risk-Stratification Synthesis]] |
