@@ -157,3 +157,4 @@ Papers came from the PubMed surveillance sweep of 2026-11-08 for early implant f
 - [[overviews/korean-university-hospital-implant-survival-cohorts-overview]] — Korean cohort benchmarks for survival
 - [[overviews/sinus-augmentation-perioperative-pharmacology-overview]] — perioperative drug context for sinus augmentation
 - [[overviews/transcrestal-maxillary-sinus-augmentation-overview]] — transcrestal augmentation
+- [[overviews/korean-implant-longevity-early-failure-overview]] — Dental Implant Longevity and Early (Pre-Prosthetic) Failure in Korea — Korean Institution Cohorts and NHIS Data (2011–2026) (synthesizes 6 newer papers that point to this page)
