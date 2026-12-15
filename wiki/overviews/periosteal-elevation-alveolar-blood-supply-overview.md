@@ -17,6 +17,8 @@ source_wiki:
   - wiki/suture-wound-closure/nobuto-2005-microvascular-response-periosteum-3d-observation.md
   - wiki/suture-wound-closure/nobuto-2005-microvascular-response-periosteum-angiogenesis-bone.md
   - wiki/bone-regeneration/zanettabarbosa-1993-laser-doppler-flowmetry-of-blood.md
+  - wiki/bone-regeneration/weng-2000-contribution-of-the-periosteum-to-bone.md
+  - wiki/bone-regeneration/hasuike-2019-pedicle-periosteum-as-a-barrier.md
   - wiki/suture-wound-closure/plonka-2017-flap-designs-flap-advancement-implant-therapy.md
   - wiki/suture-wound-closure/iwanaga-2019-releasing-incisions-buccal-periosteum-adjacent.md
   - wiki/suture-wound-closure/hur-2025-modified-periosteal-releasing-incision-mpri.md
@@ -48,12 +50,13 @@ relations:
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - 24편(동물 형태계측 5·기법·해부 7·플랩리스 전환 근거 7 + 2026-11-24 추가 5편: 전층/부분층 판막 3·사람 관류 측정 2)을 **혈행 축** 하나로 묶은 spine — [[flapless-vs-flapped-implant-surgery-overview]]가 다룬 임상결과(실패율·치조정골·통증)에 *왜 그 결과가 나오는지*의 혈관 기전을 잇는다. 테제: **골막 (Periosteum) 박리의 혈행 페널티는 실재하고 측정 가능하지만, 자가 제한적이며(3–28일 시간창) 뼈 차원의 이득으로는 환원되지 않는다.**
+> - 26편(동물 형태계측 5·기법·해부 7·플랩리스 전환 근거 7 + 2026-11-24 추가 5편: 전층/부분층 판막 3·사람 관류 측정 2 + 2026-12-16 추가 2편: 골막 차단 기능 동물)을 **혈행 축** 하나로 묶은 spine — [[flapless-vs-flapped-implant-surgery-overview]]가 다룬 임상결과(실패율·치조정골·통증)에 *왜 그 결과가 나오는지*의 혈관 기전을 잇는다. 테제: **골막 (Periosteum) 박리의 혈행 페널티는 실재하고 측정 가능하지만, 자가 제한적이며(3–28일 시간창) 뼈 차원의 이득으로는 환원되지 않는다.**
 > - **혈관 손상의 직접 증거**: 형광혈관조영술 (Fluorescein Angiography) 개 4마리에서 전층 판막 거상 자체만으로 판막 혈류가 기저치 대비 유의 감소 — 최소 3일, 치간부는 7일 지속; 혈관외 확산은 모세관내 순환보다 먼저·더 넓게 회복 (McLean 1995).
 > - **연결 단절**: 점막골막판 (Mucoperiosteal Flap) 거상 시 치은-골막 혈관신과 치주인대 (Periodontal Ligament, PDL) 혈관신이 치조골을 관통하는 순환로와의 연결이 단절됨 (Nobuto 2003).
 > - **재혈관화 타임라인 (Nobuto 시리즈, 비글)**: 3일차 싹돋움 (Sprouting)·가교 (Bridging)·내감식 (Intussusception) 신생혈관 + 혈액섬 (Blood Island) 유사 구조 → 5–7일차 정맥상 (Sinusoid) 형태 성숙·볼크만관 (Volkmann's Canal) 개구부 주변 골흡수 시작 → 7–14일차 신생혈관 주변 파골·조골 활성 병행(혈관신생-골 리모델링 연쇄) → 21–28일차 퇴행 후 성긴 망상 재구성·골표면 평탄화.
 > - **일과성 기능 저하 제안**: PDL 강이 술 후 14일경 최대 확장되며 골흡수가 동반되어 치아 지지 기능이 일시 감소·술 후 동요를 초래할 수 있다는 해부학적 제안 (Nobuto 2003, 동물 — 사람 직접 검증 없음).
 > - **혈행 페널티가 실제 청구되는 곳은 막 피개**: 레이저 도플러 유량측정 (Laser Doppler Flowmetry, LDF) 개 연구에서 막 쪽 판막 관류가 무막 대조측보다 4개 시점 모두 낮았고, 2주 내 막 노출이 생긴 3/4마리 모두 막 쪽 관류가 더 낮았음 (Zanetta-Barbosa 1993) — 막 노출률 6.95–13.1%·노출 시 골형성률 96.6%→46.5% (~6배 붕괴, Plonka 2017)과 연결되는 관류-노출-골형성 사슬.
+> - **[2026-12-16 추가] 골막은 차폐막을 대신할 수 있나 — 동물 2편이 엇갈린다**: 원숭이 5마리 하악각 결손(메쉬로 공간 유지)에서 골막을 덮은 판막 위에 ePTFE 막을 **더하면** 신생골 77.2% vs 68.6% (P = 0.018) — 온전한 골막 아래에서도 막의 차단 기능이 뼈를 더 만든다 (Weng 2000). 반면 토끼 12마리 전두골 결손에선 **유경 골막 (Pedicle Periosteum)** 이 폐쇄형 막과 4·12주 결손 폐쇄율 차이 없음 (Hasuike 2019). → 골막은 '차단 + 골형성 세포' 역할을 일부 하지만, 공간이 유지된 영장류 모델에서는 막을 더하는 쪽이 나았다. 사람 자료 없음.
 > - **사람 관류 측정 (2026-11-24 추가)**: 레이저 도플러 유량측정 (LDF) 사람 분할구강 30명 (Kaner 2017) — 판막 거상 직후 관류 유의 저하 → D1 부분 회복 → D14까지 회복. 열개 (Dehiscence) 부위는 IL-1β 4배·TNF-α 2.5배 높았고, 열개율은 법랑기질유도체/이상인산칼슘 (EMD/BCP) 재생술 72% vs 치관연장술 (Surgical Crown Lengthening, SCL) 25% (p=0.024) → 초기 치유를 가른 변수는 이식재가 아니라 1차 판막 폐쇄. 서술적 리뷰 (Rodriguez 2026)는 미세수술 치유 평가에 레이저 스페클 대조 영상 (Laser Speckle Contrast Imaging, LSCI)·초음파 (Ultrasound, US) 직접 근거가 0건임을 확인 (판막 거상 시 24시간 관류 ~50% 감소는 리뷰의 2차 인용).
 > - **전층 vs 부분층 판막 (2026-11-24 추가)**: 부분층 (Partial-thickness) 판막은 전층 (Full-thickness)보다 치조정 골소실이 적지만 없애지 못하고 변동이 큼 (Fickl 2011, 비글 5마리, 정량값 미보고). 사람에서 전층 판막에 포함된 인접 치아의 1년 골소실은 ≤0.4mm로 임상적 무의미하며 연조직 두께가 아니라 **기저 골두께 (>2mm 보호적)** 가 좌우 (Saleh 2022, 26명·CBCT 중첩). Wood 1972는 원문 미확보 — 인용 이정표일 뿐 수치 없음.
 > - **골막이완절개 (Periosteal Releasing Incision, PRI)의 트레이드오프**: 단일 기법 중 최대 이동량 (+5.5mm, Plonka 2017)이지만 하악 후방부에서 하순동맥 (Inferior Labial Artery, ILA, 평균 직경 2.72±0.26mm)·안면동맥 분지가 골막에 인접 (Iwanaga 2019) — 부종·출혈·이상감각 위험 (Hur 2025). 대안: 이중판절개 (Double Flap Incision, DFI) 9.64 vs 7.13mm 이동·통증·부종 유의 낮음 (Ogata 2013 RCT), 구개측 이완절개로 협측 PRI 완전 회피 (Kim 2017, 상악 한정), 변형 골막이완절개 (Modified PRI, MPRI)·다이오드 레이저 PRI·콜라겐매트릭스 개방치유로 PRI 생략 (Hur 2025 / Moslemi 2016 / Stankovic 2018).
@@ -64,7 +67,7 @@ relations:
 
 ## Three-line Summary
 
-24 held papers (5 animal morphometry, 7 technique/anatomy, 7 flapless-transition evidence, plus 5 added 2026-11-24 on flap thickness and human perfusion) synthesize the vascular axis of mucoperiosteal flap elevation: elevating a full-thickness flap causes a direct, measurable perfusion deficit (significant circulation reduction lasting ≥3 days, 7 days interproximally, McLean 1995) and severs the transcortical gingivo-periosteal–PDL connections (Nobuto 2003), which triggers a potent, stereotyped angiogenic recovery coupled to a transient osteoclastic remodeling wave (sprouting/bridging/intussusception by day 3, sinusoidal vessels with resorption by days 7–14, mesh reorganization and smooth bone surface by days 21–28, Nobuto 2005 ×2). Human split-mouth LDF (Kaner 2017, n=30) now confirms the immediate post-elevation perfusion drop with recovery by day 14, and flap dehiscence — not graft choice — tracked the inflammatory burden.
+26 held papers (5 animal morphometry, 7 technique/anatomy, 7 flapless-transition evidence, 5 added 2026-11-24 on flap thickness and human perfusion, plus 2 animal studies added 2026-12-16 on the periosteum as a barrier) synthesize the vascular axis of mucoperiosteal flap elevation: elevating a full-thickness flap causes a direct, measurable perfusion deficit (significant circulation reduction lasting ≥3 days, 7 days interproximally, McLean 1995) and severs the transcortical gingivo-periosteal–PDL connections (Nobuto 2003), which triggers a potent, stereotyped angiogenic recovery coupled to a transient osteoclastic remodeling wave (sprouting/bridging/intussusception by day 3, sinusoidal vessels with resorption by days 7–14, mesh reorganization and smooth bone surface by days 21–28, Nobuto 2005 ×2). Human split-mouth LDF (Kaner 2017, n=30) now confirms the immediate post-elevation perfusion drop with recovery by day 14, and flap dehiscence — not graft choice — tracked the inflammatory burden.
 
 The penalty is paid clinically where a flap must cover a membrane: flap perfusion over membranes is measurably lower and lower perfusion tracks with membrane exposure (Zanetta-Barbosa 1993), and exposure collapses regeneration ~6-fold (96.6%→46.5%, Plonka 2017) — making PRI (+5.5 mm advancement) a vascular/anatomic trade-off instrument with anatomy-defined risk (facial artery/ILA adjacent to buccal periosteum, Iwanaga 2019) and lower-morbidity alternatives (DFI, palatal release, MPRI, laser PRI, collagen-matrix open healing).
 
@@ -72,7 +75,7 @@ Sparing the periosteum (flapless) does not convert into bone: ARP ridge width/he
 
 ## 세줄요약
 
-24편(동물 형태계측 5·기법·해부 7·플랩리스 전환 7·판막 두께·사람 관류 5)을 혈행 축으로 종합: 점막골막판 (Mucoperiosteal Flap) 거상은 직접 측정 가능한 관류 손상(최소 3일, 치간부 7일 지속)과 치조골 관통 순환로의 단절을 유발하고, 3–28일에 걸친 강력한 혈관신생 (Angiogenesis)-골 리모델링 연쇄(3일 싹돋움·내감식 → 7–14일 정맥상 혈관+파골/조골 병행 → 21–28일 망상 재구성)로 회복된다. 사람 분할구강 레이저 도플러 유량측정 (LDF, Kaner 2017, 30명)도 거상 직후 관류 저하 → 14일 회복을 확인했고, 초기 염증 부담을 가른 것은 이식재가 아니라 판막 열개였다.
+26편(동물 형태계측 5·기법·해부 7·플랩리스 전환 7·판막 두께·사람 관류 5·골막 차단 기능 동물 2)을 혈행 축으로 종합: 점막골막판 (Mucoperiosteal Flap) 거상은 직접 측정 가능한 관류 손상(최소 3일, 치간부 7일 지속)과 치조골 관통 순환로의 단절을 유발하고, 3–28일에 걸친 강력한 혈관신생 (Angiogenesis)-골 리모델링 연쇄(3일 싹돋움·내감식 → 7–14일 정맥상 혈관+파골/조골 병행 → 21–28일 망상 재구성)로 회복된다. 사람 분할구강 레이저 도플러 유량측정 (LDF, Kaner 2017, 30명)도 거상 직후 관류 저하 → 14일 회복을 확인했고, 초기 염증 부담을 가른 것은 이식재가 아니라 판막 열개였다.
 
 혈행 페널티가 실제로 청구되는 지점은 막 피개 판막 — 관류 감소가 막 노출과 연관되고 노출 시 골형성률이 ~6배 붕괴(96.6%→46.5%)되므로, 골막이완절개 (PRI, +5.5mm 이동)는 혈관·해부학적 위험(하순동맥 (ILA) 직경 2.72mm가 골막 인접)과 맞바꾸는 도구이며 이중판절개 (DFI)·구개측 이완절개·MPRI 등 저손상 대안이 존재한다.
 
@@ -127,6 +130,7 @@ Sparing the periosteum (flapless) does not convert into bone: ARP ridge width/he
 
 ## Conflicts and open points
 
+- **Periosteum as a barrier — two animal models disagree** (added 2026-12-16): in 5 cynomolgus monkeys with mesh-maintained mandibular-angle defects, adding an ePTFE membrane over the periosteum-lined flap increased new bone (77.2±7.5% vs 68.6±8.4%, P=0.018), with similar mineralization ([[bone-regeneration/weng-2000-contribution-of-the-periosteum-to-bone]]); in 12 rabbits with 5 mm frontal-bone defects, a pedicle periosteal flap closed defects as well as an occlusive membrane at 4 and 12 weeks ([[bone-regeneration/hasuike-2019-pedicle-periosteum-as-a-barrier]]). Species, defect site and space maintenance differ, and neither has a human counterpart — so the wiki cannot say a periosteal flap replaces a membrane in ridge augmentation. The primate result, with space held constant, favours keeping the membrane.
 - **Animal superiority vs human null** (Llamas-Monteagudo 2017): resolved here as an *endpoint-axis* artifact (mucosal readouts favor flapless in both species; bone readouts null in humans) — but this resolution is cross-paper inference, not a tested hypothesis.
 - **Chrcanovic's RR 1.75** is driven by high-risk-of-bias studies and pre-guided-era protocols (see [[flapless-vs-flapped-implant-surgery-overview]]); no modern guided-flapless failure meta-analysis is held.
 - **Mechanism tier fragility**: the entire morphometric timeline rests on one research group (Nobuto series, 2003–2005) plus McLean 1995 — all dog studies, n=4–12, and 5 of the 6 animal pages are abstract-only. The timeline is a consistent story, not a replicated one.
@@ -137,6 +141,7 @@ Sparing the periosteum (flapless) does not convert into bone: ARP ridge width/he
 
 ## Clinical takeaways for chairside
 
+0. **Do not drop the membrane because the periosteum is intact** (added 2026-12-16). The only primate evidence held shows a membrane over an intact periosteum still added bone (Weng 2000); the rabbit equivalence (Hasuike 2019) is a different species and defect, with no human data on either side.
 1. **Do not justify flapless by bone preservation.** The ARP bone-dimension null spans SR+MA, RCT and animal histology (Lee 2018, Siu 2023, Araujo 2009) and implant MBL is null (Chrcanovic 2014). Justify flapless by soft tissue (KG width, tissue thickness, vascularity) and early comfort — and require CBCT/guided planning to compensate for lost visualization (decision ladder on [[flapless-vs-flapped-implant-surgery-overview]]).
 2. **When a flap must seal a membrane, perfusion is the currency.** Exposure collapses regeneration ~6-fold (Plonka 2017) and hypoperfusion tracks exposure (Zanetta-Barbosa 1993) — advance only as much as coverage requires (PASS), not maximally.
 3. **Choose the release instrument by anatomy and needed millimeters.** Moderate-to-major advancement in the maxilla: consider palatal release (Kim 2017) or DFI (Ogata 2013 — more millimeters, less morbidity). Posterior mandible: the ILA/facial-artery branches sit adjacent to the buccal periosteum around the first/second molar (Iwanaga 2019) — control depth, consider MPRI/laser variants (Hur 2025, Moslemi 2016), or open-healing collagen matrix when the defect allows skipping the release (Stankovic 2018).
@@ -153,6 +158,8 @@ Sparing the periosteum (flapless) does not convert into bone: ARP ridge width/he
 - [[suture-wound-closure/nobuto-2005-microvascular-response-periosteum-angiogenesis-bone]] — angiogenesis–bone resorption/formation coupling (d7–28).
 - [[suture-wound-closure/mclean-1995-vascular-changes-following-mucoperiosteal-flap]] — direct in-vivo quantification of the perfusion insult.
 - [[bone-regeneration/zanettabarbosa-1993-laser-doppler-flowmetry-of-blood]] — flap perfusion over membranes and exposure link.
+- [[bone-regeneration/weng-2000-contribution-of-the-periosteum-to-bone]] — monkey: membrane over intact periosteum still adds bone (77.2% vs 68.6%).
+- [[bone-regeneration/hasuike-2019-pedicle-periosteum-as-a-barrier]] — rabbit: pedicle periosteum ≈ occlusive membrane for defect closure.
 - [[suture-wound-closure/plonka-2017-flap-designs-flap-advancement-implant-therapy]] — advancement strata, PRI +5.5 mm, exposure economics.
 - [[suture-wound-closure/iwanaga-2019-releasing-incisions-buccal-periosteum-adjacent]] — facial artery/ILA anatomy defining PRI risk.
 - [[suture-wound-closure/ogata-2013-comparison-double-flap-incision-periosteal]] · [[suture-wound-closure/kim-2017-palatal-releasing-incision-soft-tissue-closure]] · [[suture-wound-closure/hur-2025-modified-periosteal-releasing-incision-mpri]] · [[suture-wound-closure/moslemi-2016-periosteal-releasing-incision-diode-laser-gbr]] · [[suture-wound-closure/stankovic-2018-use-acellular-collagen-matrix-closure]] — the lower-morbidity release alternatives.
