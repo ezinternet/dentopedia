@@ -101,7 +101,7 @@ DOMAINS = [
     ("구강외과 · 발치 · 봉합 · 외상", [
         "oral-surgery", "third-molar", "suture-wound", "dental-trauma", "ian-nerve", "local-hemostasis"]),
     ("국소마취 · 진정", [
-        "buffered-modified", "mandibular-anesthesia", "topical-anesthetic", "local-anesthetic", "computerized-needle-free", "local-anesthesia-category"]),
+        "buffered-modified", "mandibular-anesthesia", "topical-anesthetic", "local-anesthetic", "computerized-needle-free", "local-anesthesia-category", "maxillary-anesthesia"]),
     ("약물 · 전신질환", ["drug-", "autoimmune", "systemic-disease", "hypertension", "hemodynamic", "antibiotics", "antibiotic", "penicillin", "nsaid", "analgesic", "doac", "perioperative-pharmacology"]),
     # ── 구강내과 메가카드(6)를 점막↔미생물↔노년 3장으로 분할 ──
     ("구강내과 · 점막 · 구강안면통증", [
