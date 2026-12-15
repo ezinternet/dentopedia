@@ -51,6 +51,8 @@ The authors consider OSSIX Bone a valid material for sinus augmentation within p
 
 ## 2. Key Results
 
+*Provenance: every figure below is from the PubMed structured abstract (Results, abstract; PMID 37288709). Full text not held, so no table/figure locations are available.*
+
 | Outcome | Value |
 |---|---|
 | n completed | 22/24 |
@@ -70,7 +72,7 @@ The authors consider OSSIX Bone a valid material for sinus augmentation within p
 
 ## 3. Clinical Interpretation
 
-- **No bone substitute remnants**: OSSIX Bone undergoes complete replacement by new bone — different from deproteinized bovine bone mineral (DBBM), which leaves 14-15% residual (cf. friedmann-2002)
+- **Residual graft not assessed**: the abstract mentions "true bone formation without remnants" only as background about newer materials; this study reports no histology or residual-graft data, so it cannot be contrasted with the 14-15% DBBM residual in friedmann-2002
 - **ISQ gain +14.7 points**: Clinically excellent primary-to-secondary stability transition
 - **Graft height reduced (7.24→5.46 mm)**: the time-series result concerns graft volume, not height
 - **PIL matters**: Implant protrusion into sinus correlates with maintained height — "tenting" effect analogous to non-grafted protocols
