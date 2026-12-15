@@ -133,7 +133,7 @@ tags: [navigation, category-index, overviews]
 | [[direct-resin-restoration-adhesion-placement-overview|Direct Resin Restoration — Adhesion Strategy and Placement Technique Overview]] |
 | [[direct-restorative-materials-history-overview|치과 직접충전재 발달사 — Silicate·Amalgam에서 Composite·Glass Ionomer·Bioactive까지 (Overview)]] |
 | [[doac-perioperative-decision-hemostatic-agents-overview|DOAC·항혈전제 환자 치과 처치: 중단 결정·지혈제 비교 종합]] |
-| [[donor-site-free-minimally-invasive-root-coverage-overview|공여부 없는 최소침습 치근피개 — 구개를 피하는 대가는 각화조직이다 (Donor-Site-Free and Minimally Invasive Root Coverage: Pinhole, VISTA, and Graft Substitutes)]] |
+| [[donor-site-free-minimally-invasive-root-coverage-overview|공여부 없는 최소침습 치근피개 — 구개를 피하는 대가는 각화조직과 약 10%p의 피개율이다 (Donor-Site-Free and Minimally Invasive Root Coverage: Pinhole, VISTA, and Graft Substitutes)]] |
 | [[drug-analgesics-postop-pain-overview|Postoperative Analgesics·Pain Management Overview]] |
 | [[drug-anesthesia-sedation-korean-guidelines-overview|Dental Anesthesia·Sedation — Korean Clinical Guideline Status Overview]] |
 | [[drug-antibiotic-odontogenic-pain-overview|Antibiotics for Dental Pain, Pulpal/Periapical Conditions, and Odontogenic Infections]] |
