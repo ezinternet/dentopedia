@@ -129,6 +129,10 @@ These are working hypotheses from the synthesis, not protocol.
 12. **Consider graftless lateral elevation only when the implant can tent the membrane.** Long implants (>13 mm) were protective in the graftless IPD analysis (HR 0.64; Dongo 2018); at RBH ≤4 mm a graft still adds ~3.6 mm of height (Elsholkamy 2026); at RBH 4–6 mm transcrestal matches stability with less morbidity (Fettouh 2026).
 13. **Maintenance after sinus-lift rehabilitation.** Global consensus supports an annual full-mouth pocket chart (85.4% agreement) and intraoral radiographs (78.5%); routine CBCT did not reach consensus (Brunello 2026) — reserve CBCT for symptoms or radiographic doubt.
 
+## Related Overviews
+
+- [[overviews/sinus-lift-technique-selection]] — 상악동거상술 (Sinus Lift) 술식 선택 — 잔존골 높이별 알고리듬과 위험인자 매트릭스 (synthesizes 4 newer papers that point to this page)
+
 ## Related Papers
 
 **Cluster 0 — Membrane biomechanics (material properties)**
