@@ -396,6 +396,10 @@ Cluster 3의 합의("cuspal coverage는 standard")는 *무엇으로* 덮을지�
 
 ---
 
+## Related Overviews
+
+- [[overviews/vertical-root-fracture-overview]] — 수직치근파절 (Vertical Root Fracture, VRF) 종합 — 정의·역학·위험인자·영상진단 사다리·AI·처치 결정 (synthesizes 5 newer papers that point to this page)
+
 ## Related Papers (본 overview에 통합된 40편)
 
 ### 2026-11 신규 추가 — 장기 예후 클러스터 (2편, 둘 다 abstract-only)
