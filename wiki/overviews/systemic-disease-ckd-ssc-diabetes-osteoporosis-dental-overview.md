@@ -21,7 +21,7 @@ relations:
 > - 소아 만성콩팥병(Chronic Kidney Disease, CKD): 타액 요소 상승·pH 완충으로 우식은 역설적으로 적지만(caries-free 40% vs 대조군 8.5%), 법랑질 형성저하(31–83%)·치은출혈(95.8%)·치주낭(70.3%)·약물성 치은비대가 두드러지며, 이식 후 우식 방어력이 사라진다.
 > - CKD 치과 관리 핵심: 투석 다음날 시술(헤파린 소실, 혈액량 최적), 불소 보충 금기(신 배설 저하), 이식 후 6개월 선택적 치료 보류, NSAIDs·아미노글리코시드·독시사이클린 회피.
 > - 당뇨(Diabetes Mellitus, DM)는 AGE-RAGE·산화스트레스·M1 지속 염증으로 골치유 *대사 경로*를 손상시켜 골은 형성되나 임플란트에 통합되지 못하게 하고, 골다공증(Osteoporosis, OP)은 *구조*를 악화시켜(BV/TV·BIC 감소, 흡수 우세 리모델링) 초기 고정력을 떨어뜨린다.
-> - 두 질환 모두 잘 조절하면 임플란트 생존율 >90% 달성 가능; 나노토포그래피(<25 nm) 티타늄 표면처리가 대식세포 M1→M2 전환·Wnt/BMP/Nrf2 경로를 통해 생체활성 코팅 없이 손상된 골치유를 회복시키는 유망 전략.
+> - **[2026-12-16 보정]** 두 질환 모두 잘 조절하면 임플란트 생존율 >90% 달성 가능 — 단 단일기관 후향 연구에서 골감소·골다공증은 첫 실패·조기(<1년) 실패·재식립 후 두 번째 실패와 모두 연관됐다 (Frumkin 2024, p값만 보고·효과크기 없음, 50세 이상 코호트 생존 89%); 당뇨 환자는 6개월 ISQ가 낮았다가 12개월에 따라붙음 (62.1 vs 67.0 → 65.8 vs 68.9; Sachelarie 2025, n = 50 예비연구) → '생존 >90%'는 가능하다는 뜻이지 위험이 같다는 뜻이 아니고, 당뇨는 부하 시점을 늦출 근거; 나노토포그래피(<25 nm) 티타늄 표면처리가 대식세포 M1→M2 전환·Wnt/BMP/Nrf2 경로를 통해 생체활성 코팅 없이 손상된 골치유를 회복시키는 유망 전략.
 > - 전신경화증(Systemic Sclerosis, SSc): 소구증(microstomia) 52–80%로 접근성 제한이 최대 난관이며, 구강건조증 70%, 심한 치주염(dcSSc 90% III/IV기), 하악과두 흡수(10–50%), 삼차신경통이 뒤따른다.
 > - SSc 임플란트는 혈관병증·골질 사전평가 시 생존율 영향 없이 성공 가능; 구강건조증에 필로카르핀·타액 대용제, 소구증에 입 벌리기 운동·단축 기구 필수, 치은비대 시 사이클로스포린→타클로리무스 전환 우선.
 > - 공통 임상 시사: 전신질환 자체보다 *질환 조절 상태*가 임플란트·치주 예후를 결정; 생물지표(GCF MMP-9, HbA1c, 타액 요소)가 위험 계층화에 활용되며, 전신과 협진·다학제 접근이 모든 축에서 선행 조건이다.
@@ -131,7 +131,7 @@ Both diabetes and osteoporosis compromise peri-implant bone healing, but via non
 | Bone formation | Bone forms but fails to integrate with implant surface | Delayed new bone formation; trabecular deterioration |
 | Preclinical readout | STZ rats / diabetic pigs: reduced BIC, reduced BMD at 4–12 wks; bone volume ↑ but direct BIC ↓ | OVX rats: decreased BIC, BV/TV, removal-torque / push-out strength |
 | Clinical outcome | Higher peri-implantitis, marginal bone loss (MBL) in uncontrolled disease | Lower primary stability; slightly higher MBL; survival often >90% with protocols |
-| Control threshold | Well-controlled → approaches healthy success rates | Good patient selection → survival >90% |
+| Control threshold | Well-controlled → approaches healthy success rates (ISQ lower at 6 mo, catches up by 12 mo — [[implants/isq/sachelarie-2025-osteoporosis-diabetes-dental-implant]]) | Good patient selection → survival >90%, yet osteopenia/osteoporosis linked to first, early and second failures in a retrospective cohort ([[implants/survival/frumkin-2024-effect-of-osteopenia-and-osteoporosis]], p-values only) |
 
 ### Quantifying the Diabetes-Implant Risk (SR/MA Evidence)
 
