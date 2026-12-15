@@ -21,7 +21,8 @@ source_wiki:
   - wiki/periodontics/schatzle-2001-restoration-margins-periodontal-tissues-26year.md
 tags: [biologic-width, supracrestal-tissue-attachment, gargiulo, vacek, crown-lengthening, restoration-margin, deep-margin-elevation]
 notes: |
-  참고 사진(interactives/assets/biological-width-reference.jpg, PerImplant GO 워터마크)은 저작권 확인 전까지 .gitignore — 로컬에선 사진+핫스팟, 배포본에선 SVG 도식으로 자동 대체.
+  참고 사진(interactives/assets/biological-width-reference.jpg, PerImplant GO 워터마크)은 저작권 확인 전까지 .gitignore — 로컬에서만 '참고 사진' 탭이 보임.
+  2026-12-15 v2: 자체 SVG 도식 제거 → Wikimedia Commons 'Biologic width diagram' (Oiguodala, CC BY-SA 4.0)을 기본 뷰로, 출처·라이선스 표기.
   Gargiulo 1961은 PubMed 기록이 없어 인제스트 불가 — 수치(0.69/0.97/1.07)는 hamasni-2017 PDF의 인용으로 확인.
 ---
 -->
@@ -98,7 +99,7 @@ table.check th{font-size:12px;color:var(--muted)}
 .foot{font-size:12px;color:var(--muted);margin-top:8px}
 </style>
 <script>
-const PAGE_VERSION = '20261215-v1';
+const PAGE_VERSION = '20261215-v2';
 const _VK = 'biological_width_sta_ver';
 const _HK = 'biological_width_sta_hidden';
 try {
@@ -130,39 +131,30 @@ document.addEventListener('visibilitychange', () => {
   <div class="grid2">
     <div>
       <div class="tabs" id="viewTabs">
-        <button class="tab on" data-v="photo" id="tabPhoto">참고 사진</button>
-        <button class="tab" data-v="svg">도식</button>
+        <button class="tab on" data-v="cc">도식 (Gargiulo 기준)</button>
+        <button class="tab" data-v="photo" id="tabPhoto">참고 사진</button>
       </div>
-      <div id="photoView">
+      <div id="ccView">
+        <div class="figure" style="background:#fff">
+          <img src="assets/biologic-width-diagram-commons.jpg" alt="생물학적 폭경 도식: 치은열구, 상피부착 0.97 mm, 결합조직부착 1.07 mm, 합 2.04 mm">
+          <button class="hot" style="left:33%;top:29%" data-k="sulcus">1</button>
+          <button class="hot" style="left:32.5%;top:41.5%" data-k="je">2</button>
+          <button class="hot" style="left:34%;top:58%" data-k="ct">3</button>
+          <button class="hot" style="left:41%;top:68.5%" data-k="crest">4</button>
+          <button class="hot" style="left:88%;top:60%" data-k="bw">BW</button>
+        </div>
+        <p class="credit">도식: <a href="https://commons.wikimedia.org/wiki/File:Biologic_width_diagram.jpg" target="_blank" rel="noopener">Oiguodala, "Biologic width diagram"</a> (Wikimedia Commons, 2018) · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> · 원본 그대로 사용, 번호 버튼만 겹쳐 표시</p>
+      </div>
+      <div id="photoView" style="display:none">
         <div class="figure" id="fig">
-          <img id="refImg" src="assets/biological-width-reference.jpg" alt="생물학적 폭경 참고 사진: 치은열구, 접합상피, 결합조직부착, 치조정">
+          <img id="refImg" src="assets/biological-width-reference.jpg" alt="생물학적 폭경 참고 사진">
           <button class="hot" style="left:31%;top:24%" data-k="sulcus">1</button>
           <button class="hot" style="left:27.5%;top:38%" data-k="je">2</button>
           <button class="hot" style="left:28.5%;top:57%" data-k="ct">3</button>
           <button class="hot" style="left:40.5%;top:71.5%" data-k="crest">4</button>
           <button class="hot" style="left:10%;top:48%" data-k="bw">BW</button>
         </div>
-        <p class="credit">참고 사진: 사용자 제공 (PerImplant GO 표기). 로컬 전용 — 사진이 없는 환경에서는 도식으로 자동 전환됩니다.</p>
-      </div>
-      <div id="svgView" style="display:none">
-        <svg class="svgbox" viewBox="0 0 420 420" width="100%" role="img" aria-label="치은-치아 접합부 도식">
-          <rect x="0" y="0" width="420" height="420" fill="#FAF9F6"/>
-          <!-- tooth -->
-          <path d="M40 0 H170 V420 H40 Z" fill="#EFE7D6" stroke="#CFC4AE"/>
-          <text x="105" y="30" text-anchor="middle" style="fill:#8A7F69" font-size="13">치아 (법랑질·치근)</text>
-          <!-- gingiva -->
-          <path d="M170 60 C 230 40, 330 40, 400 70 L 400 420 L 170 420 Z" fill="#F2C4BE"/>
-          <!-- bone -->
-          <path d="M170 300 C 220 270, 300 260, 400 290 L 400 420 L 170 420 Z" fill="#E4CB98" stroke="#C9A46A"/>
-          <text x="320" y="380" text-anchor="middle" style="fill:#8A6A33" font-size="13">치조골</text>
-          <!-- layers on tooth surface -->
-          <g class="layer" data-k="sulcus"><rect x="170" y="60" width="16" height="70" fill="#7FA7C9"/><text x="196" y="100" style="fill:#2B4E6B" font-size="12">① 치은열구</text></g>
-          <g class="layer" data-k="je"><rect x="170" y="130" width="30" height="80" fill="#E7C35A"/><text x="208" y="175" style="fill:#7A5E12" font-size="12">② 접합상피 (JE)</text></g>
-          <g class="layer" data-k="ct"><rect x="170" y="210" width="40" height="85" fill="#D9776B"/><text x="218" y="255" style="fill:#7A2A22" font-size="12">③ 결합조직부착 (CT)</text></g>
-          <g class="layer" data-k="crest"><circle cx="176" cy="300" r="7" fill="#1F4E79"/><text x="190" y="318" style="fill:#1F4E79" font-size="12">④ 치조정</text></g>
-          <!-- bracket -->
-          <g class="layer" data-k="bw"><path d="M160 130 H150 V295 H160" fill="none" stroke="#1C1F26" stroke-width="2"/><text x="146" y="218" text-anchor="end" style="fill:#1C1F26" font-size="12" font-weight="700">BW/STA</text></g>
-        </svg>
+        <p class="credit">참고 사진: 사용자 제공 (PerImplant GO 표기) — 로컬 전용, 배포본에는 없음.</p>
       </div>
     </div>
     <div class="info" id="info"></div>
@@ -273,16 +265,16 @@ function showInfo(k){
   <table class="kv"><tr><th>출처</th><th>값</th></tr>${d.rows.map(r=>`<tr><td>${r[0]}</td><td><b>${r[1]}</b></td></tr>`).join('')}</table>
   <p class="src" style="margin-top:8px">근거: ${d.src.map(s=>`<a href="${W(s[0])}" target="_blank" rel="noopener">${s[1]}</a>`).join(' · ')}</p>`;
 }
-document.querySelectorAll('.hot,.layer').forEach(el=>el.addEventListener('click',()=>showInfo(el.dataset.k)));
+document.querySelectorAll('.hot').forEach(el=>el.addEventListener('click',()=>showInfo(el.dataset.k)));
 showInfo('bw');
 
 function setView(v){
   document.querySelectorAll('#viewTabs .tab').forEach(t=>t.classList.toggle('on',t.dataset.v===v));
   document.getElementById('photoView').style.display=v==='photo'?'':'none';
-  document.getElementById('svgView').style.display=v==='svg'?'':'none';
+  document.getElementById('ccView').style.display=v==='cc'?'':'none';
 }
 document.querySelectorAll('#viewTabs .tab').forEach(t=>t.addEventListener('click',()=>setView(t.dataset.v)));
-document.getElementById('refImg').addEventListener('error',()=>{document.getElementById('tabPhoto').style.display='none';setView('svg');});
+document.getElementById('refImg').addEventListener('error',()=>{document.getElementById('tabPhoto').style.display='none';setView('cc');});
 
 /* ---- bars ---- */
 const MAX=7;
