@@ -17,7 +17,21 @@ source_wiki:
   - wiki/immediate-implant/loading-protocol/esposito-2015-immediate-loading-vs-delayed-anterior-rct.md
   - wiki/immediate-implant/loading-protocol/botros-2025-early-conventional-loading-immediate-molar.md
   - wiki/immediate-implant/socket-shield/ogawa-2022-socket-shield-technique-systematic-review.md
+  - wiki/immediate-implant/loading-protocol/wittneben-2023-immediate-implant-loaded-single-crown-sr.md
+  - wiki/immediate-implant/esthetic-soft-tissue/hamilton-2023-type1a-immediate-implant-immediate-loading-esthetic-sr-ma.md
+  - wiki/implants/gallucci-2026-current-state-of-evidence-for.md
+  - wiki/immediate-implant/tonetti-2017-immediate-vs-delayed-implant-timing-rct.md
+  - wiki/implants/loading-protocol/darriba-2023-low-insertion-torque-immediate-loading-sr-ma.md
+  - wiki/immediate-implant/gap-grafting/zaki-2021-bone-substitute-materials-immediate-implant-sr-ma.md
+  - wiki/immediate-implant/ferrus-2010-factors-influencing-ridge-alterations.md
+  - wiki/immediate-implant/esthetic-soft-tissue/azadi-2025-soft-tissue-grafting-immediate-implant-bayesian-nma.md
+  - wiki/implants/soft-tissue/avila-ortiz-2026-autogenous-graft-vs-substitutes-peri-implant-nma.md
+  - wiki/immediate-implant/esthetic-soft-tissue/tamim-2026-custom-healing-abutment-immediate-implant.md
+  - wiki/immediate-implant/infected-socket/de-oliveira-neto-2019-immediate-dental-implants-placed-into.md
 agenda: agenda/2026-08-26_immediate-implant-decision-tool.md
+updated: 2026-12-15
+notes: |
+  updated 2026-12-15: 오버뷰 2026-12-08~15 갱신 반영. ① 오귀속 정정 — 5년 생존 97.1%는 Hamilton 2023이 아니라 Wittneben 2023 SR(Hamilton은 선택 인자: 협측 gap >2 mm·근관 감염 부재·2012년 이후 술식). ② IT 25–35 Ncm의 '조기부하'는 즉시식립에서 Type 1B = 근거가 가장 얇은 조합(Gallucci 2026: 1B 91.6%·70개 vs 1A 98.0%·1C 95.0%) 경고 추가, 협조 우려 시 하향 대상을 조기→통상부하(1C)로. ③ ≥35 Ncm은 절벽이 아님(Darriba 2023, 발치와 비특이). ④ 생존 동등 ≠ 결과 동등(Tonetti 2017 RCT) 오판 카드 추가. ⑤ 근단 병소: 반대 MA(de Oliveira-Neto 2019 RR 2.99) 병기. ⑥ gap 이식 대가(Zaki 2021 합병증 RR 3.5)·협측벽 두께별 리모델링(Ferrus 2010 21% vs 43%). ⑦ CTG: Azadi 2025는 'CTG만 두께 유의'이나 재료 간 대부분 NS·PES 1위는 단층 이종 콜라겐 기질, Avila-Ortiz 2026 CTG≈ADM — '대체재보다 우월' 뉘앙스 정정. ⑧ CHA 근거(Tamim 2026). 분기 로직(Type 판정·IT 구간 경계)은 변경 없음.
 ---
 -->
 
@@ -90,7 +104,7 @@ footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}
   var HK='_cr_h_2026_08_26_immediate_implant_decision_to';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261121-v1';
+  const PAGE_VERSION='20261215-v1';
   var VK='_cr_v_2026_08_26_immediate_implant_decision_to';
   try{
     var sv=localStorage.getItem(VK);
@@ -176,8 +190,8 @@ footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}
   <div id="a5"></div>
   <details><summary>부하 사다리 기준</summary>
     <table><tr><th>부하</th><th>조건</th><th>근거</th></tr>
-      <tr><td>즉시 (≤72h)</td><td>IT ≥35 Ncm + 단일치 + <b>교합 비기능</b> + 환자 협조</td><td class="cite">Esposito 2015 RCT · Hamilton 2023 ITI SR+MA (5y 생존 97.1%)</td></tr>
-      <tr><td>조기 (1–8주)</td><td>IT 25–35 Ncm + 4–6주 ISQ ≥70 확인</td><td class="cite">Botros 2025 RCT (구치부 6주 vs 3개월, 양군 100%)</td></tr>
+      <tr><td>즉시 (≤72h)</td><td>IT ≥35 Ncm + 단일치 + <b>교합 비기능</b> + 환자 협조</td><td class="cite">Esposito 2015 RCT · Wittneben 2023 SR (5y 생존 97.1%) · ≥35는 절벽 아님: ≤35 Ncm 96% vs &gt;35 Ncm 92%, NS (Darriba 2023, 발치와 비특이)</td></tr>
+      <tr><td>조기 (1–8주)</td><td>IT 25–35 Ncm + 4–6주 ISQ ≥70 확인</td><td class="cite">Botros 2025 RCT (구치부 6주 vs 3개월, 양군 100%) · 단 즉시식립+조기부하(Type 1B)는 91.6%·70개로 가장 근거 얇은 조합 (Gallucci 2026)</td></tr>
       <tr><td>통상 (≥3개월)</td><td>IT &lt;25 Ncm 또는 GBR 동반·큰 협측 결손·협조 우려</td><td class="cite">ladder 축5</td></tr></table>
   </details>
 </div></div>
@@ -188,11 +202,13 @@ footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}
   <div class="myth"><span class="x">✗</span> <b>"협측 plate 얇으면 Type 1 절대 금기"</b><br>
     Qian 2023 전향 + Meijer 2024 10년 RCT가 위험관리형 Type 1 가능성을 보였다. 단 <b>술자 숙련 · 정밀 GBR · 환자 협조</b> 셋을 모두 충족할 때. <span class="cite">[확인]</span></div>
   <div class="myth"><span class="x">✗</span> <b>"치근단 병소 있으면 무조건 ARP"</b><br>
-    Pranckeviciene 2024 SR+MA — 적극 debridement(소파·NaOCl 세척) + 술전 amoxicillin 2g + 1차 봉합 시 <b>비감염 socket과 동등</b>한 결과. <span class="cite">[확인]</span></div>
+    Pranckeviciene 2024 SR+MA(대조 연구 6편, 271명, 생존 99.6% 양군) — 적극 debridement(소파·NaOCl 세척) + 술전 amoxicillin 2g + 1차 봉합 시 <b>비감염 socket과 동등</b>한 결과. 단 반대 MA도 있다 — de Oliveira-Neto 2019(8편, 935개) 감염 socket 실패 RR 2.99(95% CI 1.04–8.56). <b>관리 가능하나 무위험은 아니다.</b> <span class="cite">[확인]</span></div>
   <div class="myth"><span class="x">✗</span> <b>"판막을 들면 협측골 흡수가 더 크다"</b><br>
     Pitman 2023 SR+MA — flap vs flapless 차이는 술자·결손 정도에 의존한다. <b>결손 ≥2mm에서는 오히려 판막이 유리</b>하다. <span class="cite">[확인]</span></div>
   <div class="myth"><span class="x">✗</span> <b>"즉시부하는 위험하다"</b><br>
-    Esposito 2015 · Hamilton 2023 — 적절한 환자 선택 시 동등한 결과. <b>결정인자는 1차 안정성이지 timing 자체가 아니다.</b> <span class="cite">[확인]</span></div>
+    Esposito 2015 · Wittneben 2023 — 적절한 환자 선택 시 동등한 결과. <b>결정인자는 1차 안정성이지 timing 자체가 아니다.</b> <span class="cite">[확인]</span></div>
+  <div class="myth"><span class="x">△</span> <b>"생존율이 같으니 즉시식립도 결과가 같다"</b> — 반만 맞다<br>
+    생존은 식립 시기와 대체로 무관하지만(Patel 2023: 97.4% vs 97.5%), 즉시식립은 골증대 필요 72% vs 43.9%·창상치유 실패 26.1% vs 5.3%·부적절 PES 42% vs 19%였다 <span class="cite">Tonetti 2017 RCT, n=124</span>. 결정의 실제 화폐는 <b>합병증·심미·식립×부하 조합</b>이다. <span class="cite">[확인]</span></div>
   <div class="myth"><span class="x">△</span> <b>"즉시 임시보철이 핑크 심미에 더 좋다"</b> — 과장된 쪽<br>
     Pitman 2022는 <b>생존율 동등, 연조직 안정성 우위</b> 정도로 본다. 모든 환자에 강제할 적응증이 아니며 1차 안정성·환자 협조가 선결 조건이다. <span class="cite">[확인]</span></div>
 </div>
@@ -232,9 +248,9 @@ footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}
 </div>
 <footer>
   근거: <code>wiki/overviews/immediate-implant-decision-ladder</code> 및 그 spine 논문.
-  timing Hamilton 2023·Chen 2014·Qian 2024 · site Meijer 2024·Aung 2024·Najm 2024·Pranckeviciene 2024 ·
-  술식 Staas 2026·Sanz 2017·Pitman 2023·Mustakim 2023 · 연조직 Seyssens 2021·Pitman 2022·Ogawa 2022 ·
-  부하 Esposito 2015·Botros 2025.<br>임상 판단을 대체하지 않는다.
+  timing Hamilton 2023·Wittneben 2023·Tonetti 2017·Gallucci 2026·Chen 2014·Qian 2024 · site Meijer 2024·Aung 2024·Najm 2024·Pranckeviciene 2024 ·
+  술식 Staas 2026·Sanz 2017·Zaki 2021·Ferrus 2010·Pitman 2023·Mustakim 2023 · 연조직 Seyssens 2021·Azadi 2025·Avila-Ortiz 2026·Tamim 2026·Pitman 2022·Ogawa 2022 ·
+  부하 Esposito 2015·Botros 2025·Darriba 2023 · site de Oliveira-Neto 2019.<br>updated 2026-12-15: 97.1% 출처 정정(Wittneben 2023), Type 1B 경고, Tonetti 2017 합병증·심미 대가, CTG 우월 표현 정정.<br>임상 판단을 대체하지 않는다.
 </footer>
 </div>
 
@@ -296,7 +312,7 @@ footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}
           "상악동 상태를 먼저 정리하고, 필요하면 <b>거상/골이식 동반 지연식립</b>으로 간다. <span class='cite'>[확인]</span>";
     }
     H=[box(t1c,t1h,t1b)];
-    if(S.pa==="yes") H.push('<div class="warn"><b>치근단 병소 — 즉시식립의 금기가 아니다.</b> 적극 debridement(소파 + NaOCl 세척) + 술전 amoxicillin 2g + 1차 봉합을 동반하면 비감염 socket과 동등한 결과가 보고된다. <span class="cite">Pranckeviciene 2024 SR+MA [확인] · 장기 데이터는 아직 부족</span></div>');
+    if(S.pa==="yes") H.push('<div class="warn"><b>치근단 병소 — 즉시식립의 금기가 아니다.</b> 적극 debridement(소파 + NaOCl 세척) + 술전 amoxicillin 2g + 1차 봉합을 동반하면 비감염 socket과 동등한 결과가 보고된다. <span class="cite">Pranckeviciene 2024 SR+MA [확인] · 반대 MA: de Oliveira-Neto 2019 RR 2.99 · 급성 감염은 별개 · 장기 데이터는 아직 부족</span></div>');
     document.getElementById("a1").innerHTML=H.join("");
 
     // ── 축2 site ──
@@ -326,8 +342,8 @@ footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}
       A3.push(box(flap?"r-mid":"r-go", flap?"판막 거상 + GBR":"무피판 + 구개측 위치",
         (flap? "결손이 2mm 이상이므로 <b>판막을 든다</b> — Pitman 2023 SR+MA에서 결손 ≥2mm는 판막이 유리하다. GBR + dPTFE 막 + 1차 봉합 또는 open healing."
              : "무피판으로 협측 plate를 보존하고, <b>협측에서 ≥2mm 구개측</b>에 위치시킨다 — Staas 2026 3년 CBCT에서 협측 crest 보존 효과. ")+
-        "<br><b>Jumping gap ≥2mm면 이종골 충전</b> — Sanz 2017 RCT: 협측 흡수 −0.46 vs −0.84mm. Seyssens 2022 SR+MA(15 RCT, n=577)도 경조직 보존 유의."+
-        (P==="thin"?"<br>협측 &lt;1mm이므로 <b>얇은 contour GBR 층</b>을 추가한다.":"")));
+        "<br><b>Jumping gap ≥2mm면 이종골 충전</b> — Sanz 2017 RCT: 협측 흡수 −0.46 vs −0.84mm. Seyssens 2022 SR+MA(15 RCT, n=577)도 경조직 보존 유의. 대가도 있다 — 협측 흡수 −0.52mm 대신 전체 합병증 RR 3.5 <span class='cite'>Zaki 2021 SR+MA</span>. 간극을 채워도 외측 협측벽 흡수는 막지 못한다."+
+        (P==="thin"?"<br>협측 &lt;1mm이므로 <b>얇은 contour GBR 층</b>을 추가한다. 협측벽 ≤1mm는 16주 수평 치조제 감소가 43%로 &gt;1mm(21%)의 두 배였다 <span class='cite'>Ferrus 2010, n=93</span>.":"")));
       if(si.reg==="mol"){
         A3.push('<div class="info"><b>구치부 — 치근간 중격(inter-radicular septum)에 정착</b>시켜 1차 안정성을 얻는다. 중격 골량이 부족하면 골밀도화(Osseodensification)로 중격을 확장·치밀화한다.</div>');
         if(S.site==="mxM")
@@ -349,7 +365,7 @@ footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}
     var A4=[], provOK = (type===1 && it!==null && it>=35 && coop && P!=="d25" && P!=="d5");
     if(type===1 && S.esth==="hi"){
       A4.push(box("r-go","심미부 1차 선택 — CTG + 즉시 임시보철",
-        "결합조직이식(CTG, 구개 또는 결절 채취)이 표준이다 — Seyssens 2021 SR+MA(8편 n=409): 협측 midfacial 치은퇴축 유의 감소. Azadi 2025 Bayesian NMA(21 RCT)에서도 <b>CTG만이</b> 연조직 두께를 유의하게 늘렸다(SUCRA 우위)."));
+        "결합조직이식(CTG, 구개 또는 결절 채취)이 표준이다 — Seyssens 2021 SR+MA(8편 n=409): 협측 midfacial 치은퇴축 유의 감소. Azadi 2025 Bayesian NMA(21 RCT)에서 <b>연조직 두께를 유의하게 늘린 것은 CTG뿐</b>이었으나 재료 간 차이는 대부분 비유의였고 PES 순위 1위는 단층 이종 콜라겐 기질이었다. 식립 시 점막 두께는 CTG ≈ 무세포 진피 기질(ADM)(Avila-Ortiz 2026 NMA, 즉시식립 비특이). <b>CTG가 기준이지만 '모든 대체재보다 우월'은 과장</b>이다."));
     } else if(type===1){
       A4.push(box("r-info","심미 요구가 낮은 부위","CTG는 필수가 아니다. jumping gap 골이식과 emergence profile 조형에 집중한다."));
     }
@@ -359,7 +375,7 @@ footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}
         : '<div class="warn"><b>즉시 임시보철 조건 미충족</b>'+
           (it===null?' (삽입토크 미입력)':(it<35?' (IT '+it+' Ncm &lt; 35)':''))+
           (!coop?' (환자 협조 우려)':'')+((P==="d25"||P==="d5")?' (큰 협측 결손)':'')+
-          ' → <b>맞춤형 치유지대주(CHA)</b> 또는 <b>socket sealing abutment(SSA)</b>로 emergence profile을 조형한다.</div>');
+          ' → <b>맞춤형 치유지대주(CHA)</b> 또는 <b>socket sealing abutment(SSA)</b>로 emergence profile을 조형한다. CHA는 기성 치유지대주보다 PES·중안면 점막퇴축에서 우위였다 <span class="cite">Tamim 2026 SR+MA, 6 RCT, 중등도 GRADE</span>.</div>');
       if(si.reg!=="ant"){
         A4.push('<div class="info"><b>소켓쉴드(SST)는 이 부위의 술식이 아니다.</b> SST 근거는 <b>심미부(전치)</b> 협측 plate 보존에서 나왔다. '+si.n+'에서는 해당하지 않는다.</div>');
       } else A4.push(exp
@@ -377,13 +393,14 @@ footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}
     } else if(it>=35){
       A5.push(box("r-go","즉시부하 (≤72시간) 가능",
         "IT "+it+" Ncm ≥35. 단일치 + <b>교합 접촉 제거(비기능)</b> + 환자 협조가 전제다."+
-        (S.site==="mxA"?" 상악 전치 단일치는 즉시 임시보철이 표준(Type 1A IIPP) — Hamilton 2023 ITI SR+MA 5년 생존 97.1%.":"")+
+        (S.site==="mxA"?" 상악 전치 단일치는 즉시 임시보철이 표준(Type 1A IIPP) — Wittneben 2023 SR 5년 생존 97.1%; 선택 인자는 Hamilton 2023 ITI SR+MA(협측 gap &gt;2mm·근관 감염 부재).":"")+
         (si.reg==="mol"?" 구치부는 <b>조기부하(6주)</b>도 동등한 선택지다 — Botros 2025 RCT 양군 100%.":"")+
-        (!coop?" <b>다만 환자 협조가 우려되므로 조기부하로 낮추는 것을 검토한다.</b>":"")));
+        (!coop?" <b>다만 환자 협조가 우려되면 통상부하(Type 1C, 95.0%)로 낮추는 것을 검토한다</b> — 조기부하(1B)는 근거가 가장 얇다(Gallucci 2026).":"")));
     } else if(it>=25){
       A5.push(box("r-mid","조기부하 (1–8주)",
         "IT "+it+" Ncm은 25–35 구간. <b>4–6주에 ISQ ≥70</b>을 확인하고 부하한다."+
-        (si.reg==="mol"?" 구치부 6주 조기부하는 Botros 2025 RCT에서 3개월 통상부하와 동등(양군 100%, ISQ 차이 NS).":"")));
+        (si.reg==="mol"?" 구치부 6주 조기부하는 Botros 2025 RCT에서 3개월 통상부하와 동등(양군 100%, ISQ 차이 NS).":"")+
+        "<br><b>주의 — 즉시식립 + 조기부하(Type 1B)는 근거가 가장 얇은 조합이다</b>: 가중 생존 91.6%, 임플란트 70개뿐인 '임상 기록' 등급(1A 98.0% · 1C 95.0%) <span class='cite'>Gallucci 2026 SR, 140편</span>. 35 Ncm은 절벽이 아니라는 자료(Darriba 2023 — 발치와 비특이)를 고려해, ISQ로 확인한 즉시부하(1A)와 통상부하(1C)를 함께 비교한다."));
     } else {
       A5.push(box("r-stop","통상부하 (≥3개월)",
         "IT "+it+" Ncm &lt; 25. 통상부하로 가고, ISQ 궤적이 ~70에 도달할 때까지 부하를 보류한다."));
