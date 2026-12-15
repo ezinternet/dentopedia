@@ -63,6 +63,8 @@ Diameter choice does not independently drive bone loss in hyperglycaemic patient
 
 ## Key Results
 
+*Provenance: every figure below is from the PubMed structured abstract (Results, abstract; PMID 42786568). Full text not held, so no table/figure locations are available.* PMC full text exists (PMC13743795) but was not read for this page.
+
 | Outcome | ∅3.3mm | ∅4.1mm | p |
 |---|---|---|---|
 | MBL at 12 months (median, IQR) | 0.27mm (0.07–0.68) | 0.27mm (−0.04 to 0.54) | 0.078 (NS) |
