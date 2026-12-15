@@ -75,7 +75,7 @@ DOMAINS = [
     ("치주 · 교합외상", [
         "periodontics", "occlusal-trauma", "toothpick", "toothbrush", "watanabe",
         "plaque-control", "oral-hygiene", "interdental-cleaning", "interdental",
-        "periodontal", "biofilm-management", "gbt", "air-polishing", "dental-recall-spt", "gingival-crevicular-fluid", "root-coverage"]),
+        "periodontal", "biofilm-management", "gbt", "air-polishing", "dental-recall-spt", "gingival-crevicular-fluid", "root-coverage", "supracrestal"]),
     ("교합 · TMJ · 이갈이", [
         "bruxism", "tmd-", "unilateral-mastication", "overeruption", "unopposed-tooth",
         "cr-co-micp", "centric", "reference-position",
