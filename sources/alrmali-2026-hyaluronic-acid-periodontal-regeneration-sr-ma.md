@@ -66,6 +66,8 @@ HA 보조군은 대조군 대비 PPD 약 0.7–1.2 mm 추가 감소, CAL 0.7–1
 
 ## 4. Key Results
 
+*Provenance: every figure below is from the PubMed structured abstract (Results, abstract; PMID 42334067). Full text not held, so no table/figure locations are available.*
+
 | Outcome | Additional effect (HA vs control) | Consistency |
 |---|---|---|
 | PPD reduction | ~0.7–1.2 mm | More consistent at 12 months |
