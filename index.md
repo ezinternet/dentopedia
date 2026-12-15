@@ -3422,6 +3422,12 @@ tags: []
 - [[local-anesthesia/garret-bernardin-2017-pain-experience-behavior-management-pediatric]] — Garret-Bernardin 2017 (Pain Res Manag, prospective crossover split-mouth, n=67 소아 7-15세): Wand STA 컴퓨터 제어 마취기가 전통 syringe 대비 통증 VAS↓(P=0.0003), 심박수 증가폭↓(P=0.028), 이완행동↑(P=0.019), 만족도↑(P=0.0003)
 - [[local-anesthesia/al-obaida-2019-comparison-perceived-pain-patients-satisfaction]] — Al-Obaida 2019 (World J Clin Cases 7:2986) · rct · STA vs 전통침윤 수복치료(n=80): 주사통·수축기혈압 NS(p=0.59/0.09), 수복치료 중 STA 통증↓(p<0.001)·만족도·향후선호↑(p=0.04), STA 심박수 전구간↑
 - [[local-anesthesia/khademi-2023-premedication-inferior-alveolar-nerve-block-pulpitis-umbrella]] — Khademi 2023 · sr(umbrella, SR 4편 종합, PMC 풀텍스트) · 비가역 치수염에서 IANB 전 이부프로펜 >400mg 전처치가 마취 성공률 유의 개선(de Geus: 위약 대비 +79%p); 4편 SR 결론 모두 일치해 추가 메타분석 없이 질적 종합 (PMID 37483905, DOI 미등재)
+- [[local-anesthesia/heasman-1984-clinical-anatomy-superior-alveolar-nerves]] — Heasman 1984 · in-vitro(사체 19례): 중상치조신경(MSA) 19례 중 7례(약 37%)에서만 존재, ASA 기시·주행 변이 큼 — 상악 소구치 마취에 MSA 독립 표적 전제 금물 (초록)
+- [[local-anesthesia/loetscher-1988-innervation-maxillary-first-molar-dissection]] — Loetscher 1988 · in-vitro(해부): 상악 제1대구치 지배 기여 PSA 100%, MSA(존재 시) 28%, ASA 0% — "MB근=MSA"는 상수 아닌 소수 패턴 (초록)
+- [[local-anesthesia/carsolio-1989-middle-superior-alveolar-nerve-frequency-origin]] — Carsolio Díaz 1989 · in-vitro(100례): 중상치조신경(MSA) 57% 존재, 기시점 안와하관 내 35·결절면 22 — MSA는 불항정 신경 (스페인어 초록)
+- [[local-anesthesia/tomaszewska-2014-greater-palatine-foramen-landmarks-meta-analysis]] — Tomaszewska 2014 · sr+ma (23편, GPF 6,927개 + CT 1,200·두개골 150): 대구개공은 제3대구치 맞은편 63.9%(폴란드 74.7%), 정중봉합 15.9 mm·치조정 3.0 mm — 구개 마취 기준점 (초록)
+- [[local-anesthesia/marzook-2021-accessory-palatine-canals-foramina-cbct]] — Marzook 2021 · cross-sectional(CBCT 170): 부구개공 전방 73.53%·후방 14.71%·양측 43.53%, 구개공→상악동 외측벽 비정형 관 — 구개측 잔여 감각의 해부 후보 (초록)
+- [[local-anesthesia/chourasia-2022-amsa-block-conventional-syringe-maxillary]] — Chourasia 2022 · prospective(n=200, 단일군): 일반주사기 AMSA 차단 성공률 71.5%(제1소구치 82.2%·측절치 67.5%), 발현 6–12분·지속 30–45분, 입술 마비 없음 (초록)
 
 ## 노년치의학 (Geriatric Dentistry)
 - [[overviews/oral-frailty-geriatric-synthesis]] — Synthesis 2026-06-03 (5편): 구강노쇠=측정·가역 증후군; 지표(잔존치아 수)→유병률 24-32%(도구 의존)→결과(영양실조 OR 2.27)→개입(38% SDF 우식정지). 4단 사슬
