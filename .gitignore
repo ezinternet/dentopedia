@@ -78,3 +78,6 @@ copilot/copilot-conversations/
 
 # Ingest queue backup
 .ingest-queue.bak
+
+# Third-party reference photo (PerImplant GO watermark) — local only until rights confirmed (2026-12-15)
+interactives/assets/biological-width-reference.jpg
