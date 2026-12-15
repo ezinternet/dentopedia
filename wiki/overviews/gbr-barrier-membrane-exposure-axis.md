@@ -25,6 +25,7 @@ relations:
 > [!summary] 한국어 핵심요약
 > - 핵심: 골유도재생술 (Guided Bone Regeneration, GBR) 차폐막 17편을 "막노출 (Membrane Exposure)"이라는 공통 실패 모드 중심으로 4축(재료·가교, 막 구성, 판막·절개 설계, 티타늄메쉬 맞춤화)으로 통합.
 > - 통합 명제: GBR 성공은 차폐막을 묻힌 상태로(submerged) 혈류 공급되게 유지하는 데 좌우 — 노출은 막 브랜드보다 연조직·판막 관리가 결정.
+> - **[2026-12-16 보강] 블록 이식에서도 같은 실패 모드**: 상악 동종골 블록 361개 SR+MA에서 실패 9개(2.4%)가 전부 1–2개월 안에, 주로 **조기 막 노출** 때문이었다 (Monje 2014; 수평 증대 4.79 mm, 임플란트 생존 96.9%) — 노출 관리가 입자골 GBR뿐 아니라 블록 증대의 성패도 가른다.
 > - 축1(재료·가교): 화학적 가교 (Cross-linking) 막은 골 증대 이득 없이 노출 ~30% 더 많음(Wessing 2018 SR+MA, 20편) — 비가교 또는 물리적 가교 막 선호.
 > - 가교 "방법"이 문제이지 가교 자체가 문제 아님 — 탈수열 가교 (Dehydrothermal Cross-linking, DHT) 막은 노출 신호 없이 분해만 느림(Lee 2015 RCT).
 > - 합성 젤라틴/폴리락트산 (Polylactic Acid, PLA) 막은 상용 PLA 매트릭스에 비열등(6개월 골흡수·골생성·노출·감염 동등) — 저비용 대안(Wang 2025 RCT, 단일치 결손).
@@ -102,6 +103,8 @@ Across the collagen-membrane, synthetic-membrane, and titanium-mesh literature, 
 **The unifying thesis:** GBR success is gated by keeping the barrier *submerged and perfused*. Membrane chemistry sets a baseline exposure tolerance (non-cross-linked > chemically cross-linked), but the controllable surgical variables — incision location, flap survival length vs keratinized-gingiva width, and tension-free primary closure achieved through a stratified advancement technique (Plonka 2017) — dominate the exposure outcome. Exposure in turn caps the achievable bone gain, and it does so *proportionally to exposed area* rather than as a binary event: 16.3% less new bone per cm² of exposed mesh (Cucchi 2017), ratio-of-means 0.62–0.65 for complicated vs uncomplicated vertical GBR (Tay 2022), and regeneration collapsing from 96.6% to 46.5% for exposed e-PTFE (Plonka 2017). That dose-response is why partial early re-coverage is worth pursuing rather than writing the site off (Park 2007: sites not re-covered by 1 month stay exposed).
 
 ## Related Papers
+
+- [[bone-regeneration/monje-2014-feasibility-utilizing-allogeneic-bone-blocks]] — allogeneic block SR+MA: 2.4% block failure, all early and mainly from membrane exposure
 - [[bone-regeneration/wessing-2018-gbr-collagen-membranes-particulate-graft-sr-ma]] — anchor SR+MA: cross-linked ~30% more exposure
 - [[bone-regeneration/lee-2015-dehydrothermal-crosslinked-collagen-membrane-dehiscence-rct]] — DHT cross-link safe (Axis 1)
 - [[bone-regeneration/wessing-2016-noncrosslinked-collagen-membrane-dehisced-implant-rct]] — non-cross-linked trend (Axis 1)
