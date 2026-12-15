@@ -276,6 +276,7 @@ LLM-Wiki `immediate-implant/` 24편 합성. SR+MA 4편 · SR 2편 · RCT 4편 ·
 - [[overviews/isq-loading-threshold]] — 즉시부하 ISQ·IT 결정 임계값
 - [[overviews/sinus-lift-isq-loading-timing]] — 상악 후방 즉시식립과 거상 동시 결정
 - [[overviews/immediate-implant-infected-sites-decision]] — 감염 부위 IIP 임상결정 프레임워크 (만성 병변 vs 급성 농양 vs 수술 후 감염 3분기)
+- [[overviews/immediate-implant-decision-ladder]] — Immediate Implant Placement — Decision Ladder (Type 1 vs 2/3/4, IIPP, Socket Shield) (synthesizes 5 newer papers that point to this page)
 
 ## Wiki Coverage Caveat
 
