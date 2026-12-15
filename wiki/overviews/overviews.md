@@ -15,20 +15,20 @@ tags: [navigation, category-index, overviews]
 > [!summary] 한국어 핵심요약
 > - **분야**: 종합
 > - **범위**: Synthesis pages spanning multiple categories
-> - **수록 논문**: 406편
+> - **수록 논문**: 407편
 
 ## Three-line Summary
 
 **Scope**: Synthesis pages spanning multiple categories
-**Indexed papers**: 406 papers in `wiki/overviews/`.
+**Indexed papers**: 407 papers in `wiki/overviews/`.
 
 ## 세줄요약
 
 **분야**: 종합
-**수록 논문**: 406편
+**수록 논문**: 407편
 **하위 카테고리**: 없음
 
-## Papers in this Category (406)
+## Papers in this Category (407)
 
 | Paper |
 |---|
@@ -227,6 +227,7 @@ tags: [navigation, category-index, overviews]
 | [[implants-isq-stability-ladder|Implant Stability Quotient (ISQ / RFA) — Measurement·Threshold·Loading Decision Ladder]] |
 | [[implants-soft-tissue-km-augmentation-techniques|Peri-Implant KM Augmentation — Surgical Technique Selection Guide]] |
 | [[interdental-cleaning-devices-synthesis|Interdental Cleaning Devices — Floss vs Interdental Brush vs Water Flosser vs Toothpick Method: Evidence Synthesis]] |
+| [[intraoral-scanner-vs-conventional-impression-accuracy-overview|Intraoral Scanner vs Conventional Impression Accuracy — The Ender Series 2013–2026 and Implant Impression Technique (구강스캐너 vs 전통 인상 정확도 — Ender 연구 13년 시계열과 임플란트 인상 술식)]] |
 | [[intrasocket-reactive-tissue-preserve-vs-remove-overview|발치와내 반응성 조직 — 보존 vs 제거 (Intrasocket Reactive Tissue: Preserve or Remove)]] |
 | [[invisalign-itero-digital-workflow-accuracy-overview|Invisalign + iTero: 디지털 워크플로우와 이동 정확도 종합]] |
 | [[irrigation-activation-comparison|근관세정 (Root Canal Irrigation) 활성화법·세정액·임상결과 종합 — 36편 매트릭스]] |
