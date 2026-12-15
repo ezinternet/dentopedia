@@ -100,3 +100,5 @@ Spray-and-stretch is best framed as a **low-cost, low-risk adjunct**, not a stan
 - [[tmj/gonzalez-sanchez-2023-tmj-physiotherapy-treatment-sr]] — TMD physiotherapy SR (higher evidence)
 - [[tmj/zhu-2024-exercise-therapy-tmj-derangement-sr]] — exercise therapy SR
 - [[tmj/saini-2024-botulinum-toxin-tmd-sr-ma]] — botulinum toxin SR+MA
+- [[overviews/conservative-physical-therapy-myofascial-tmd-ladder]] — Conservative Physical-Therapy Modalities for Myofascial / Myogenous TMD — Comparative Evidence & Decision Tree (2026 Synthesis) (synthesizes 4 newer papers that point to this page)
+- [[overviews/masticatory-muscle-pain-evidence-synthesis-2026]] — Masticatory (Myogenous) Muscle Pain — 2026 Evidence Update Layer over the Existing TMD Ladders (24 SR/MA/NMA) (synthesizes 3 newer papers that point to this page)
