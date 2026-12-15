@@ -2,7 +2,7 @@
 title: "즉시식립·심미연조직 — esthetic-soft-tissue"
 authors: navigation
 year: 2026
-date: 2026-12-10
+date: 2026-12-15
 doi: N/A
 source: navigation
 category: immediate-implant/esthetic-soft-tissue
@@ -15,20 +15,20 @@ tags: [navigation, category-index, esthetic-soft-tissue]
 > [!summary] 한국어 핵심요약
 > - **분야**: 즉시식립·심미연조직
 > - **범위**: Immediate implant esthetic & soft-tissue outcomes — immediate provisionalization, connective-tissue/soft-tissue grafting (SCTG/CTG), midfacial recession & papilla, pink esthetic score, buccal-dehiscence esthetic, esthetic-zone selection criteria
-> - **수록 논문**: 82편
+> - **수록 논문**: 87편
 
 ## Three-line Summary
 
 **Scope**: Immediate implant esthetic & soft-tissue outcomes — immediate provisionalization, connective-tissue/soft-tissue grafting (SCTG/CTG), midfacial recession & papilla, pink esthetic score, buccal-dehiscence esthetic, esthetic-zone selection criteria
-**Indexed papers**: 82 papers in `wiki/immediate-implant/esthetic-soft-tissue/`.
+**Indexed papers**: 87 papers in `wiki/immediate-implant/esthetic-soft-tissue/`.
 
 ## 세줄요약
 
 **분야**: 즉시식립·심미연조직
-**수록 논문**: 82편
+**수록 논문**: 87편
 **하위 카테고리**: 없음
 
-## Papers in this Category (82)
+## Papers in this Category (87)
 
 | Paper |
 |---|
@@ -49,6 +49,7 @@ tags: [navigation, category-index, esthetic-soft-tissue]
 | [[chen-2009-clinical-esthetic-outcomes-implants-postextraction|Clinical and Esthetic Outcomes of Implants Placed in Postextraction Sites]] |
 | [[chen-2014-esthetic-outcomes-immediate-early-implant|Esthetic Outcomes Following Immediate and Early Implant Placement in the Anterior Maxilla — A Systematic Review]] |
 | [[chu-2015-flapless-postextraction-socket-implant-placement-part2|Flapless Postextraction Socket Implant Placement, Part 2: The Effects of Bone Grafting and Provisional Restoration on Peri-implant Soft Tissue Height and Thickness—A Retrospective Study]] |
+| [[chu-2018-flapless-postextraction-socket-implant-placement-part3-color|Flapless Postextraction Socket Implant Placement, Part 3: The Effects of Bone Grafting and Provisional Restoration on Soft Tissue Color Change—A Retrospective Pilot Study]] |
 | [[cosyn-2026-buccal-dehiscence-morphotype-regenerative-strategy-iip|Impact of the Buccal Dehiscence Morphotype on the Regenerative Strategy in Immediate Implant Placement]] |
 | [[de-angelis-2021-immediate-implant-provisionalization-soft-tissue-retrospective|Influence of Immediate Implant Placement and Provisionalization with or without Soft Tissue Augmentation on Hard and Soft Tissues in the Esthetic Zone: A One-Year Retrospective Study]] |
 | [[de-angelis-2021-soft-tissue-augmentation-immediate-implant-sr-ma|The effect of soft tissue augmentation on the clinical and radiographical outcomes following immediate implant placement and provisionalization: a systematic review and meta-analysis]] |
@@ -67,6 +68,7 @@ tags: [navigation, category-index, esthetic-soft-tissue]
 | [[girlanda-2019-deproteinized-bovine-bone-derived-collagen|Deproteinized bovine bone derived with collagen improves soft and bone tissue outcomes in flapless immediate implant approach and immediate provisionalization: a randomized clinical trial]] |
 | [[gomez-meda-2021-esthetic-biological-contour-emergence-profile|The esthetic biological contour concept for implant restoration emergence profile design]] |
 | [[gonzalez-martin-2020-contour-management-implant-restorations-emergence-profiles|Contour Management of Implant Restorations for Optimal Emergence Profiles: Guidelines for Immediate and Delayed Provisional Restorations]] |
+| [[groenendijk-2023-factors-associated-esthetic-outcomes-flapless|Factors Associated with Esthetic Outcomes of Flapless Immediate Placed and Loaded Implants in the Maxillary Incisor Region—Three-Year Results of a Prospective Case Series]] |
 | [[hamilton-2023-type1a-immediate-implant-immediate-loading-esthetic-sr-ma|Selection criteria for immediate implant placement and immediate loading for single tooth replacement in the maxillary esthetic zone: A systematic review and meta-analysis]] |
 | [[han-2025-immediate-implant-maxillary-esthetic-dual-thread|A prospective clinical study of immediate implant placement in the maxillary esthetic zone]] |
 | [[hicklin-2024-immediate-vs-early-blt-implants-pink-esthetic-pilot-rct|Immediately versus early placed bone-level-tapered implants supporting all-ceramic crowns on titanium base abutments: 1-year radiographic and pink esthetic outcomes of a multicenter pilot RCT]] |
@@ -76,6 +78,7 @@ tags: [navigation, category-index, esthetic-soft-tissue]
 | [[kan-2003-immediate-placement-provisionalization-anterior|Immediate placement and provisionalization of maxillary anterior single implants: 1-year prospective study]] |
 | [[kim-2026-immediate-provisional-prosthetic-components-maintaining|Immediate Provisional Prosthetic Components for Maintaining Anterior Soft Tissue Contours Following Tooth Extraction: Two Case Reports]] |
 | [[kinaia-2017-soft-tissue-changes-around|Soft Tissue Changes Around Immediately Placed Implants: A Systematic Review and Meta-Analyses With at Least 12 Months of Follow-Up After Functional Loading]] |
+| [[kolerman-2016-esthetic-assessment-of-implants-placed|Esthetic Assessment of Implants Placed into Fresh Extraction Sockets for Single-Tooth Replacements Using a Flapless Approach]] |
 | [[lambert-2025-soft-tissue-augmentation-immediate-implant-sr|Esthetic and patient-reported outcomes in immediate implants with adjunctive surgical procedures to increase soft tissue thickness/height: A systematic review]] |
 | [[li-2019-dynamic-peri-implant-soft-tissue-scan|Dynamic changes of peri-implant soft tissue after interim restoration removal during a digital intraoral scan]] |
 | [[lim-2022-immediate-implant-gbr-sctg-dog|Immediate implant placement in conjunction with guided bone regeneration and/or connective tissue grafts: an experimental study in canines]] |
@@ -95,6 +98,7 @@ tags: [navigation, category-index, esthetic-soft-tissue]
 | [[rieder-2014-placement-restoration-timing-esthetic-outcome-rct|Impact of placement and restoration timing on single-implant esthetic outcome - a randomized clinical trial]] |
 | [[rondone-2024-tissue-grafts-immediate-implant-sr-ma|The Use of Tissue Grafts Associated with Immediate Implant Placement to Achieve Better Peri-Implant Stability and Efficacy: A Systematic Review and Meta-Analysis]] |
 | [[ruales-carrera-2019-peri-implant-tissue-customized-healing|Peri-implant tissue management after immediate implant placement using a customized healing abutment]] |
+| [[saito-2018-flapless-postextraction-platform-switch-soft-tissue-thickness|Flapless Postextraction Socket Implant Placement: The Effects of a Platform Switch–Designed Implant on Peri-implant Soft Tissue Thickness—A Prospective Study]] |
 | [[samet-2023-immediate-placement-loading-esthetic-zone|Dental Implants: Immediate Placement and Loading in the Esthetic Zone]] |
 | [[seyssens-2021-immediate-implant-connective-tissue-graft-sr-ma|Immediate implant placement with or without connective tissue graft: A systematic review and meta-analysis]] |
 | [[slagter-2014-immediate-placement-esthetic-zone-sr|Immediate placement of dental implants in the esthetic zone: a systematic review and pooled analysis]] |
@@ -104,6 +108,7 @@ tags: [navigation, category-index, esthetic-soft-tissue]
 | [[su-2010-implant-abutment-crown-contour-critical-subcritical|Considerations of implant abutment and crown contour: critical contour and subcritical contour]] |
 | [[sutariya-2022-soft-tissue-immediate-provisionalization-sr-ma|The soft tissue esthetic outcome with and without immediate provisionalization in immediate implants: A systematic review and meta-analysis]] |
 | [[tamim-2026-custom-healing-abutment-immediate-implant|Clinical outcome of custom healing abutments in immediate implant placement: A systematic review and meta-analysis.]] |
+| [[thillaigovindan-2021-assessment-peri-implant-tissue-remodeling|Assessment Of Peri-Implant Tissue Remodeling After Immediate Placement Of Implants Following Extraction In Maxillary Anterior Teeth: A One Year Prospective Pilot Study]] |
 | [[torra-moneny-2024-connective-tissue-grafts-immediate-implant-sr-ma|Association of Connective Tissue Grafts in Immediate Implants: Systematic Review and Meta-Analysis]] |
 | [[wang-2020-volumetric-facial-contour-changes-immediately|Volumetric facial contour changes of immediately placed implants with and without immediate provisionalization]] |
 | [[wang-2026-immediate-anterior-implant-primary-stability-aesthetic|The success rate and aesthetic outcomes of immediate anterior implant placement based on primary stability: A retrospective study]] |
