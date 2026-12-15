@@ -123,7 +123,7 @@ DOMAINS = [
     ("PDRN", ["pdrn"]),
     ("보툴리눔독소 · BTX", ["btx-"]),
     ("근거평가 · 통계", ["evidence-appraisal", "statistical-abbrev", "evidence-practice-gap", "clinical-principles", "dental-research-units"]),
-    ("장비 · 핸드피스 · 절삭기구", ["handpiece", "dental-bur", "bur-selection", "rotary-cutting"]),
+    ("장비 · 핸드피스 · 절삭기구", ["handpiece", "dental-bur", "bur-selection", "rotary-cutting", "dental-mirror"]),
 ]
 FALLBACK_LABEL = "기타 · 미분류"
 
