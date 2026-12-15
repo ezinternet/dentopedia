@@ -259,5 +259,7 @@ TEC 표준        CBCT 처방 (술전 3D 파악)
 - [[endodontics/anatomy/puri-2024-guided-endodontics-treatment-success-umbrella]] — 유도 근관치료 umbrella review (SR 6편): 근관 위치 98.1%·SN≈DN·드릴팁 편차 0.46 mm; 증례 근거 재집계로 근거 수준 상승 없음
 - [[overviews/mb2-detection-strategy]] — MB2 탐지 전략 (본 결정 트리의 Step 2 상세)
 - [[overviews/conservative-access-cavity-biomechanics-overview]] — 보존적 접근와동의 생역학 근거 종합(논문 9편): 파절저항 이득의 조건부성(변연능선)·무조건부 대가·수복 레버. 본 결정 트리의 근거층
+- [[overviews/pulp-stones-clinical-overview]] — 치수결석 (Pulp Stones) 임상 종합 — 정의·분포·병인·검출·전신질환 연관·근관치료 함의 (synthesizes 7 newer papers that point to this page)
+- [[overviews/calcified-canal-negotiation-stepwise-overview]] — 석회화 근관 탐색 단계별 전략 — 적응증 판단부터 가이드·외과까지 (synthesizes 5 newer papers that point to this page)
 
 <!-- thesis-reviewed: 2026-10-30 -->
