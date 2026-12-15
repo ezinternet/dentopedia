@@ -30,12 +30,13 @@ relations:
 > - **삶의 질·고경**: 모든 TMD군 QoL 유의 저하, 근육형·관절통형이 디스크변위형보다 심각(Pigozzi 2021); 수직고경(OVD) 거상은 교합 상실보다 과두 연골 손상 빠르고 심각 → 점진 거상+TMJ 모니터링 (Wang 2024 동물).
 > - **편측저작 축(축 10)**: 습관저작측 = TMD 통증측(Kappa=0.767), 위험비 4.5 (Santana-Mora 2021); 이명 동반 TMD에서 편측저작 선호(CSP) 유병률 90.7% vs 76.0%, 이명측=저작측 동측성 (Ma 2025); 후방 과두 위치 단독은 신뢰할 TMD 지표 아님 (Ma 2022, p=0.054 trend); 하악 편위 환자는 비편위측 단독 저작이 TMJ 응력 최고 → 양측/편위측 저작 권고 (Zheng 2025 FEA, 소규모).
 > - **메타분석 해석 주의(방법론)**: TMD 관절천자 SR+MA들이 기전이 다른 비교군(스플린트·물리치료·PRP/HA·관절경·천자 변형)을 I²=85–98% 극단적 이질성 속에 통합하고, mm 척도에 표준화평균차(SMD)를 쓰며, 이질적 진단명을 섞으면 통합추정치가 임상적으로 해석 불가능 — 큰 유의 효과도 study 간 분산의 산물일 수 있음 (Fuentes-Barría 2026 Letter). 무선효과모형(random-effects)이 극단적 이질성을 정당화하지 못함 → 축 5 풀링 추정치는 신중히 읽을 것.
-> - **비약물 NMA 신규 (Zhang 2026, 축 2 보강)**: 근육성 TMD 10개 비약물요법 NMA(41 RCT) — 통증 목표 = 광생체조절치료 (PBMT) SUCRA 88.9% 1위 (vs 대조군 SMD −1.49); 도수치료 (MT) 2위(79.9%); 교합안정장치·운동은 대조군 대비 통증 유의차 없음. MMO 목표 = MT SUCRA 92.9% 1위. **임상 선택**: 통증 완화 → PBMT 우선; 개구량 개선 → MT 우선.
+> - **비약물 NMA 신규 (Zhang 2026, 축 2 보강)**: 근육성 TMD 10개 비약물요법 NMA(41 RCT) — 통증 목표 = 광생체조절치료 (PBMT) SUCRA 88.9% 1위 (vs 대조군 SMD −1.49); 도수치료 (MT) 2위(79.9%); 교합안정장치·운동은 대조군 대비 통증 유의차 없음. MMO 목표 = MT SUCRA 92.9% 1위. **임상 선택 (2026-12-15 하향 조정)**: 개구량 개선 → MT 우선. 통증에서 PBMT 1위는 2018년 이후 시험에 의존하고, 레이저 전용 SR은 효과가 경계선이거나 일관되지 않음 — GaAlAs 레이저 종료 시 VAS WMD −0.76 (95% CI −1.51 to 0.01), 3–4주 후 소실, MMO 변화 없음 (Wu 2021); 37 RCT 중 18편만 유효·12편 위약/비교군과 동등 (Ahmad 2021). → **PBMT는 '통증 1순위'가 아니라 단기 보조**. 도수치료는 Al-Moraissi 2021 NMA(52 RCT)에서도 단기 1위(83.5%)라 두 NMA 모두에서 상위 2위 안 — 더 견고한 선택.
 > - **관절내 TMD 약물 NMA 신규 (Al-Hamed 2026, 축 3 보강)**: 관절내 TMD(원판변위 DD + 골관절염 OA 아형 분리) 약물 23 RCT NMA — DD: MESNA·HA 관절강세척이 장기(>3개월) 통증 유의; OA: 팔미토일에탄올아미드(PEA)·아보카도-콩 단기, 글루코사민+HA 장기 통증·MMO. 전반 낮음~매우낮음 근거: **어떤 약물도 자신있게 권고 불가 — 임상 판단 + 보존 실패 후 아형별 선택**.
 > - **[2026-09-14 신규] 상담 단독 ≈ 상담+스플린트**(cimino-2025, RCT, n=51, Turin): 경부통 동반 TMD에서 미시간형 교합안정장치 추가가 3개월 경부 VAS·장애지수(NDI)를 상담 단독과 동등하게 감소 — "스플린트 conditional add-on" 메시지의 직접 RCT 근거 보강.
 > - **[2026-09-14 신규] 수면장애 ↔ TMD 양방향 연관**(albadi-2026, SR 7편): TMD 환자의 ~90%가 수면의 질 저하 보고(비-TMD 15%); 수면무호흡(OPPERA 코호트)이 TMD 위험 예측; 이갈이-TMD·OSA-TMD 연관은 연구 간 불일치. 수면장애는 감춰진 TMD 유발·지속 인자로 초진 문진에 포함 필요.
 > - **[2026-09-14 신규] 연골하골(Subchondral Bone Alteration, SBA) 등급이 스플린트 반응 예측**(emshoff-2026, 후향 코호트, n=109, DC/TMD 편측 관절통): 3mm 레질리언트 스플린트 6개월 후 SBA 전 등급에서 JFLS-20 유의 개선(Δ≈9, p<0.001); 단 **중증 SBA는 경증 대비 저작기능 예후 열세**(JFLS-M p=0.027) → SBA 중증도로 환자 기대치 조율.
-> - **확신도**: 역학·비약물 보존·BMJ NMA = 근거강함; 약물·arthrocentesis·이갈이·OA·QoL = 합의수준; 편측저작·과두·이명 = 합의수준-하(단면+동물+FEA, 인과 미확인). 관절천자 풀링 추정치는 극단적 이질성으로 해석 주의(Fuentes-Barría 2026).
+> - **[2026-12-15 갱신] 9월 이후 형제 overview 5개와 정렬**: 근육통 SR/MA 24편 [[overviews/masticatory-muscle-pain-evidence-synthesis-2026]]·교합안정장치 [[overviews/occlusal-splint-tmd-value-adjunct-prediction-overview]]·보존 물리치료 [[overviews/conservative-physical-therapy-myofascial-tmd-ladder]]·탈구 [[overviews/tmj-dislocation-reduction-recurrence-overview]]·기능해부 [[overviews/tmj-functional-anatomy-structure-role-failure-overview]]. 사다리 순서(능동치료 → 장치·전기물리 보조 → 불응 시 BTX)는 그대로, 바뀐 것은 개별 등급: ① PBMT 하향(위 참조) ② **보툴리눔독소 A (Botulinum Toxin Type A, BoNT-A)**: 위약 대비 일관된 우월성 없음, 불응성 근막통 시험에서만 약 50% 통증 감소, 효과 8–24주, 40–100 U 용량-반응 없음 (De Santana 2026, 10 RCT) → 선택된 불응 환자 한정 ③ **건침 (Dry Needling, DN)·침술**: 통증·압통역치가 위약과 차이 없음, DN은 개구량만 ↑ (Al-Moraissi 2022 NMA, 매우 낮음) ④ **교합안정장치 SR 3편**(Honnef 2022·Boulatar 2026·Orzeszek 2023)은 대체로 같은 2010–2022 시험 풀 — 독립 확증 3건이 아님; Orzeszek 13 RCT 전부 고위험 비뚤림, 상담·교육이 자발통에서 장치보다 나았던 RCT 1편 (p=0.034) ⑤ 근막성 구강안면통 유병률 20.60% (5편)·근막+TMJ 11.95% (31편) (Zieliński 2026) ⑥ 신규 축: **악관절 탈구** — 재발이 진짜 부담(헬싱키 260명 코호트에서 탈구의 61.9%가 재발성), 재발 위험은 전신질환 1.57배·신경질환 1.34배, 고령·여성은 비유의 (Tarhio 2023) — 와 **원판 천공·외측익돌근 부착 변이** 해부.
+- **확신도**: 역학·비약물 보존·BMJ NMA = 근거강함; 약물·arthrocentesis·이갈이·OA·QoL = 합의수준; 편측저작·과두·이명 = 합의수준-하(단면+동물+FEA, 인과 미확인). 관절천자 풀링 추정치는 극단적 이질성으로 해석 주의(Fuentes-Barría 2026).
 
 ## Three-line Summary
 
@@ -120,9 +121,9 @@ TMD 36편(SR+MA·가이드라인 27 + 편측저작·과두·이명 5 + TMJ OA �
 **임상 ladder (1차)**:
 1. **자가관리 교육** — 부드러운 식이, 턱 휴식, 스트레스 관리, 카페인 절제. 단, **교육·자기관리(ED/SM) 단독은 충분치 않을 수 있음**: Ferland 2026 SR+MA에서 ED/SM 단독은 타 비수술 치료보다 단기 통증(SMD 0.67)·HRQoL(SMD 0.61)에서 열세 — 능동 치료(PT·운동·스플린트)와 병행이 바람직 (단 모든 근거 very low~low, 저위험 RCT 0편이라 "교육 무효"가 아니라 "ED/SM 대조군이 대부분 비개별화·이론미반영 generic이었던 한계").
 2. **PT + 수기치료 + 운동 first-line** — González-Sánchez/Alowaimer/Mauro 모두 병용 최선 시사. 비용·부작용 낮음.
-3. **근육성 TMD 비약물요법 NMA 선택 (Zhang 2026, 41 RCT)**: 목표별로 나눠 읽기 — **통증 완화**: PBMT(광생체조절치료) SUCRA 88.9%로 1위; 도수치료 2위(79.9%); 교합안정장치·운동은 대조군 대비 유의차 없어 단독으로는 통증 순위 하위. **개구량 개선(MMO)**: 도수치료 SUCRA 92.9%로 1위. → 근육성 TMD에서 PBMT를 일반 물리치료에 더하거나, MMO가 주 목표면 도수치료를 우선 고려. 단, 교합안정장치와 운동치료가 통증 순위 하위라도 자가관리·접근성 가치 있음(장기 관점에서 축 2 전체와 일관).
+3. **근육성 TMD 비약물요법 NMA 선택 (Zhang 2026, 41 RCT)**: 목표별로 나눠 읽기 — **통증 완화**: PBMT(광생체조절치료) SUCRA 88.9%로 1위; 도수치료 2위(79.9%); 교합안정장치·운동은 대조군 대비 유의차 없어 단독으로는 통증 순위 하위. **개구량 개선(MMO)**: 도수치료 SUCRA 92.9%로 1위. → MMO가 주 목표면 도수치료를 우선 고려. PBMT는 단기 통증 보조로만 — 레이저 전용 SR에서 효과가 경계선(Wu 2021: VAS WMD −0.76, 95% CI −1.51 to 0.01, 3–4주 후 소실)이거나 비일관(Ahmad 2021: 37 RCT 중 18 유효, 12 동등)하다 (2026-12-15 하향; 상세 [[overviews/masticatory-muscle-pain-evidence-synthesis-2026]]). 단, 교합안정장치와 운동치료가 통증 순위 하위라도 자가관리·접근성 가치 있음(장기 관점에서 축 2 전체와 일관).
 4. **스플린트 conditional add-on** — 야간 이갈이 동반·운동 비반응 시. 안정화(SS) 우선; 교합조정 미지지. **ADDwR(정복성 전방관절원판변위)에는 전방재위치장치(ARS)** — Liu 2026 RCT에서 일체형 Mono-Block ARS가 트윈블록보다 관절잡음·편안함·안정성 우월(통증·MMO는 동등). 단 어떤 ARS도 관절원판을 *지속적으로* 정복시키지 못하므로(CBCT 위치 무변화) 목표는 disc 재위치가 아니라 증상 완화로 둘 것.
-5. **상담/CBT** — 만성 심리 동반 시 가장 중요한 추가 요소 (Yao 2023 NMA 근거).
+5. **상담/CBT** — 만성 심리 동반 시 가장 중요한 추가 요소 (Yao 2023 NMA 근거). 교합안정장치와 직접 비교한 RCT에서 상담·교육이 자발통 완화에 더 나았던 예가 있다 (Orzeszek 2023 SR 내 1 RCT, p=0.034; 13 RCT 전부 고위험 비뚤림).
 6. **재평가 4–6주** — 비반응 시 약물 추가 또는 침습 단계 고려.
 
 ### 축 3 — 약물 치료 (Pharmacotherapy)
@@ -199,7 +200,7 @@ TMD 36편(SR+MA·가이드라인 27 + 편측저작·과두·이명 5 + TMJ OA �
 | [[tmj/zhu-2020-btx-painful-tmd-sr-ma]] | sr+ma (20 RCT, 6 MA) | BTX > placebo for myofascial pain, MMO NS |
 | [[botulinum-toxin/serrera-figallo-2020-botulinum-toxin-orofacial-review]] | narrative-review | BTX 전반 orofacial 적용 — TMD·bruxism·미용 통합 |
 
-**임상 함의**: BTX는 myofascial pain·bruxism에서 placebo 우위 보고 다수이나 marsseter 위축 등 부작용. 표준 1차 아님. 상세는 [[overviews/btx-orofacial-applications-overview]].
+**임상 함의 (2026-12-15 갱신)**: 이전 SR+MA(Saini 2024·Zhu 2020)는 근막통에서 위약 우위를 보고했으나, RCT만 모은 최신 SR([[botulinum-toxin/desantana-2026-botulinum-toxin-type-myogenous-temporomandibular]], 10 RCT, 2025-12까지)에서는 **위약 대비 일관된 우월성이 없고** 불응성 근막통 시험에서만 약 50% 통증 감소를 보였다; 효과 8–24주(정점 8–16주), 총 40–100 U 범위에서 용량-반응 없음. Al-Moraissi 2021 NMA의 ≥6개월 1위(85.8%)는 매우 낮은 확실성. → **보존치료에 실패한 선택된 불응 환자의 마지막 단계**로만; 교근 위축 등 부작용·재주사 동의 필요. 표준 1차 아님. 상세는 [[overviews/btx-orofacial-applications-overview]].
 
 ### 축 8 — TMJ 골관절염 (TMJ Osteoarthritis, OA — 퇴행성 관절질환)
 
@@ -344,6 +345,11 @@ TMD 36편(SR+MA·가이드라인 27 + 편측저작·과두·이명 5 + TMJ OA �
 
 ## Related overviews
 
+- [[overviews/masticatory-muscle-pain-evidence-synthesis-2026]] — 근육형 TMD SR/MA/NMA 24편 업데이트 층: 사다리 순서 확인, PBMT·DN·BoNT-A 등급 하향, 교합안정장치 SR 3편 중복 경고
+- [[overviews/conservative-physical-therapy-myofascial-tmd-ladder]] — 축 2 물리치료를 모달리티 단위로 심화(운동 → 도수 → DN/분사신장 → BTX)
+- [[overviews/occlusal-splint-tmd-value-adjunct-prediction-overview]] — 교합안정장치의 표적별 부가가치(근육통 = 빠른 완화, 경부통 = 무의미, ADDwoR = 도수치료 병용), CBCT 연골하골 변화로 반응 예측
+- [[overviews/tmj-dislocation-reduction-recurrence-overview]] — 악관절 탈구 복원·재발 방지(손목축법 97%, 환자자가유도복원, 자가혈액 주사 + 악간고정)
+- [[overviews/tmj-functional-anatomy-structure-role-failure-overview]] — 원판·이중판대·외측익돌근 부착 변이, 원판 천공 MRI 진단(AUC 0.79–0.81)
 - [[overviews/tmj-retrodiscal-tissue-disc-displacement-overview]] — 원판 변위의 **조직 축**(후방조직/이중판대): 통증원은 원판이 아니라 후방조직이고, 회복 경로는 원판 재위치가 아니라 후방조직의 섬유연골 적응이라는 기전 근거. 이 사다리의 보존-우선 결론이 왜 조직 수준에서도 맞는지를 설명한다
 - [[overviews/btx-orofacial-applications-overview]] — BTX 깊이 다룸
 - [[overviews/oral-surgery-decision-ladder]] — 외과적 단계
@@ -356,7 +362,7 @@ TMD 36편(SR+MA·가이드라인 27 + 편측저작·과두·이명 5 + TMJ OA �
 - 축 4 만성 통증 NMA = [확인] (BMJ 2023, 233 RCTs)
 - 축 5 arthrocentesis = [확인] — 천자 단독 우월성은 비교군 확장 시 미입증(Valenzuela-Fuenzalida 2026, GRADE very low); i-PRF 부가는 TSA로 결정적(Bader Alzamanan 2026, GRADE moderate); 단 풀링 추정치는 극단적 이질성으로 해석 주의(Fuentes-Barría 2026)
 - 축 6 이갈이 = [확인]
-- 축 7 BTX = [확인] (혼재)
+- 축 7 BTX = [확인] (혼재 → 2026-12-15 De Santana 2026 기준 불응 환자 한정으로 하향)
 - 축 8 TMJ 골관절염 = [확인] (KDA narrative 2편)
 - 축 9 QoL·MAD/VD = [확인] (QoL: SR+MA; VD: 동물 + 소규모 임상)
 - 축 10 편측저작·과두·이명 = [확인-하] (단면연구 + 동물 + FEA; 소규모; 인과 미확인)
