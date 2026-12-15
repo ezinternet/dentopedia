@@ -2,7 +2,7 @@
 title: "즉시식립·소켓실드 — socket-shield"
 authors: navigation
 year: 2026
-date: 2026-12-11
+date: 2026-12-15
 doi: N/A
 source: navigation
 category: immediate-implant/socket-shield
@@ -15,26 +15,28 @@ tags: [navigation, category-index, socket-shield]
 > [!summary] 한국어 핵심요약
 > - **분야**: 즉시식립·소켓실드
 > - **범위**: Socket-shield technique / partial extraction therapy (PET) — root/dentin shield to preserve buccal bone; survival/MBL/PES vs conventional, complications/failure, FEA stress, reviews/SR-MA
-> - **수록 논문**: 26편
+> - **수록 논문**: 27편
 
 ## Three-line Summary
 
 **Scope**: Socket-shield technique / partial extraction therapy (PET) — root/dentin shield to preserve buccal bone; survival/MBL/PES vs conventional, complications/failure, FEA stress, reviews/SR-MA
-**Indexed papers**: 26 papers in `wiki/immediate-implant/socket-shield/`.
+**Indexed papers**: 27 papers in `wiki/immediate-implant/socket-shield/`.
 
 ## 세줄요약
 
 **분야**: 즉시식립·소켓실드
-**수록 논문**: 26편
+**수록 논문**: 27편
 **하위 카테고리**: 없음
 
-## Papers in this Category (26)
+## Papers in this Category (27)
 
 | Paper |
 |---|
 | [[ahamed-2022-partial-extraction-therapy-implant-placement|Partial Extraction Therapy for Implant Placement: A Newer Approach in Implantology Practice]] |
 | [[atef-2021-socket-shield-xenograft-immediate-implant-rct|Socket shield vs xenograft around immediate implants in esthetic zone: RCT]] |
+| [[attia-2020-immediate-implant-placement-esthetic-zone|Immediate Implant Placement in the Esthetic Zone Using the Partial Extraction Therapy Protocol: A Systematic Review]] |
 | [[badawy-2026-socket-shield-delayed-ridge-change-rct|Dimensional Changes of the Alveolar Ridge After Tooth Extraction Using the Socket Shield Technique Without Immediate Implant Placement: A Randomized Controlled Study.]] |
+| [[baumer-2017-socket-shield-technique-immediate-implant|Socket Shield Technique for immediate implant placement – clinical, radiographic and volumetric data after 5 years]] |
 | [[blaschke-2020-socket-shield-technique-critical-review|The socket-shield technique: a critical literature review]] |
 | [[cosola-2026-socket-shield-vs-conventional-immediate-implant-sr|Clinical, radiographic, and esthetic outcomes of the socket shield technique versus conventional postextraction implant placement: A systematic review]] |
 | [[durrani-2020-socket-shield-esthetic-success-jisp|Socket shield: An esthetic success?]] |
