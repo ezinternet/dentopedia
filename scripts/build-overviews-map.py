@@ -112,7 +112,7 @@ DOMAINS = [
     ("교정", ["miniscrew", "orthodontic-tooth", "clear-aligner", "aligner", "myofunctional", "elastodontic"]),
     # ── 방사선↔디지털/AI 분리 ──
     ("방사선 · CBCT · 선량", ["cbct", "dental-imaging", "radiographic", "radiology-category", "handheld-mobile-xray"]),
-    ("디지털 · AI", ["digital-workflow", "ai-dentistry"]),
+    ("디지털 · AI", ["digital-workflow", "ai-dentistry", "intraoral-scanner"]),
     # ── 행동/커뮤니케이션↔경영 분리 ──
     ("행동치의학 · 커뮤니케이션", ["behavioral-dentistry", "patient-consultation", "dental-anxiety"]),
     ("경영 · 운영 · 민원 · 번아웃", [
