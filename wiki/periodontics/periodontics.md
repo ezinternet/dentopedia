@@ -2,7 +2,7 @@
 title: "치주치료 — periodontics"
 authors: navigation
 year: 2026
-date: 2026-12-15
+date: 2026-12-16
 doi: N/A
 source: navigation
 category: periodontics
@@ -16,21 +16,21 @@ tags: [navigation, category-index, periodontics]
 > - **분야**: 치주치료
 > - **범위**: Periodontal disease, classification, regeneration/root-coverage, SPT, periodontal-systemic links, general periodontics not covered by a subcategory.
 > - **하위 카테고리**: [[host-modulation]] · [[non-surgical-instrumentation]] · [[oral-hygiene-instruction]]
-> - **수록 논문**: 104편
+> - **수록 논문**: 111편
 
 ## Three-line Summary
 
 **Scope**: Periodontal disease, classification, regeneration/root-coverage, SPT, periodontal-systemic links, general periodontics not covered by a subcategory.
-**Indexed papers**: 104 papers in `wiki/periodontics/`.
+**Indexed papers**: 111 papers in `wiki/periodontics/`.
 **Sub-categories**: [[host-modulation]], [[non-surgical-instrumentation]], [[oral-hygiene-instruction]]
 
 ## 세줄요약
 
 **분야**: 치주치료
-**수록 논문**: 104편
+**수록 논문**: 111편
 **하위 카테고리**: host-modulation, non-surgical-instrumentation, oral-hygiene-instruction
 
-## Papers in this Category (104)
+## Papers in this Category (111)
 
 | Paper |
 |---|
@@ -53,6 +53,8 @@ tags: [navigation, category-index, periodontics]
 | [[cairo-2025-root-coverage-single-grd-sr|Clinician- and patient-reported outcomes following the surgical treatment of single gingival recession defects: A systematic review]] |
 | [[castelo-baz-2021-restoration-margin-supracrestal-attachment-dogs|Periodontal response to a tricalcium silicate material or resin composite placed in close contact to the supracrestal tissue attachment: a histomorphometric comparative study]] |
 | [[caton-2018-classification-scheme-periodontal-periimplant-diseases|A new classification scheme for periodontal and peri-implant diseases and conditions - Introduction and key changes from the 1999 classification (2017 World Workshop)]] |
+| [[chao-2012-pinhole-surgical-technique-root-coverage|A novel approach to root coverage: the pinhole surgical technique]] |
+| [[chao-2026-pinhole-surgical-technique-long-term-case-series|Long-Term Retrospective Case Series of the Pinhole Surgical Technique]] |
 | [[chu-2009-gingival-zenith-positions-levels-maxillary-anterior|Gingival zenith positions and levels of the maxillary anterior dentition]] |
 | [[corana-2024-salivary-proteomics-novel-biomarkers-periodontitis-sr|Salivary Proteomics for Detecting Novel Biomarkers of Periodontitis: A Systematic Review]] |
 | [[corekci-2025-deepithelialized-gingival-graft-lprf-recession-rct|Root coverage and patient-reported outcomes of de-epithelialized gingival graft with and without leukocyte platelet-rich fibrin in multiple recession defects: a split-mouth randomized trial]] |
@@ -117,21 +119,26 @@ tags: [navigation, category-index, periodontics]
 | [[papantonatou-2026-ctg-vs-vcmx-implant-placement-rct|Soft-Tissue Augmentation During Implant Placement in the Aesthetic Zone: Clinical, Radiographic, Histological and Patient-Reported Outcomes From a Randomised Controlled Trial Using Connective Tissue Graft and a Volume-Stable Collagen Matrix]] |
 | [[papapanou-2018-periodontitis-classification-consensus-2017|Periodontitis: Consensus report workgroup 2, 2017 World Workshop on Classification]] |
 | [[pawar-2011-gingival-zenith-redefining-esthetics|Gingival zenith and its role in redefining esthetics: A clinical study]] |
+| [[pradhan-2022-caf-chorion-membrane-vs-ctg-multiple-recession-rct|Comparison of coronally advanced flap with chorion membrane vs coronally advanced flap with connective tissue graft in the treatment of multiple gingival recessions: a split-mouth randomised controlled study]] |
+| [[pranckeviciene-2025-sctg-vs-xcm-caf-recession-sr-ma|Comparison of a Subepithelial Connective Tissue Graft and a Xenogeneic Collagen Matrix in Combination with a Coronally Advanced Flap for Gingival Recession Coverage with 12-Month Follow-Up: A Systematic Review and Meta-Analysis]] |
 | [[qiao-2020-rheumatoid-arthritis-risk-periodontitis-sr-ma|Rheumatoid arthritis risk in periodontitis patients: A systematic review and meta-analysis]] |
 | [[rodriguez-2026-innovations-in-microsurgery-the-role|Innovations in microsurgery: The role of non-invasive blood perfusion imaging—A review and framework]] |
 | [[saleh-2022-impact-of-the-periodontal-phenotype-in|Impact of the periodontal phenotype in premolar and molar sites on bone loss following full-thickness mucoperiosteal flap: A 1-year prospective clinical trial]] |
 | [[santamaria-2026-gr-nccl-treatment-decision-tree|An updated evidence-based recommendation for the treatment of gingival recession associated with non-carious cervical lesions]] |
 | [[sanz-2020-treatment-stage-i-iii-periodontitis-efp|Treatment of stage I–III periodontitis—The EFP S3 level clinical practice guideline]] |
+| [[sayed-2025-conventional-minimally-invasive-recession-case-series|Conventional and Minimally Invasive Techniques in Gingival Recession Management: A Case Series]] |
 | [[scannapieco-2021-dysbiosis-oral-microbiome-periodontitis|Dysbiosis revisited: Understanding the role of the oral microbiome in the pathogenesis of gingivitis and periodontitis: A critical assessment]] |
 | [[schatzle-2001-restoration-margins-periodontal-tissues-26year|The influence of margins of restorations on the periodontal tissues over 26 years]] |
 | [[schmidt-2013-biologic-width-dimensions-systematic-review|Biologic width dimensions--a systematic review]] |
 | [[sharma-2014-endodontic-periodontal-microsurgery-for-combined|Endodontic-periodontal microsurgery for combined endodontic-periodontal lesions: An overview]] |
+| [[shibly-2025-pinhole-collagen-membrane-vs-caf-ctg-rct|Treatment of Gingival Recession Using the Pinhole Surgical Technique With Collagen Membrane Vs Coronally Advanced Flap Technique With Connective Tissue Graft: A Split-Mouth Randomized Clinical Trial]] |
 | [[simpson-2022-treatment-periodontitis-glycaemic-control-people|Treatment of periodontitis for glycaemic control in people with diabetes mellitus]] |
 | [[solderer-2019-chlorhexidine-rinses-periodontal-surgery|Efficacy of chlorhexidine rinses after periodontal or implant surgery: a systematic review]] |
 | [[squier-1981-keratinization-sulcular-epithelium|Keratinization of the sulcular epithelium--a pointless pursuit?]] |
 | [[srimaneepong-2022-fixed-prosthetic-restorations-periodontal-health|Fixed Prosthetic Restorations and Periodontal Health: A Narrative Review]] |
 | [[stahli-2024-clinical-evaluation-novel-protocol-supportive|Clinical evaluation of a novel protocol for supportive periodontal care: A randomized controlled clinical trial]] |
 | [[tsilingaridis-2026-biofilm-induced-gingivitis-children-adolescents|Dental Biofilm–Induced Gingivitis in Children and Adolescents Without Known Systemic Involvement: A Systematic Review]] |
+| [[tuli-2025-vista-aprf-multiple-adjacent-recession-cbct|Effectiveness of vestibular incision subperiosteal tunnel access (VISTA) technique with or without A-PRF in treatment of multiple adjacent gingival recession defects (MAGRD): A 12 months CBCT study]] |
 | [[vacek-1994-dimensions-human-dentogingival-junction|The dimensions of the human dentogingival junction]] |
 | [[wang-2025-long-term-clinical-outcomes-of|Long-term clinical outcomes of periodontal regeneration of intrabony defects: A systematic review and meta-analysis]] |
 | [[wang-2026-long-term-periodontal-peri-implant-tissue-stability|Long-term periodontal and peri-implant tissue stability under supportive therapy]] |
