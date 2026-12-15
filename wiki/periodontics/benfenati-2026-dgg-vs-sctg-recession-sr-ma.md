@@ -16,7 +16,7 @@ text_filename: benfenati-2026-dgg-vs-sctg-recession-sr-ma.txt
 tags: [periodontics, gingival-recession, root-coverage, de-epithelialized-gingival-graft, subepithelial-connective-tissue-graft, rt1, systematic-review, meta-analysis, grade, complete-root-coverage]
 relations:
   - type: extends
-    target: corekci-2025-deepithelialized-gingival-graft-lprf-recession-rct
+    target: periodontics/corekci-2025-deepithelialized-gingival-graft-lprf-recession-rct
 ---
 
 ## Three-line Summary
