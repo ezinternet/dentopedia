@@ -117,5 +117,6 @@ Modern management (STA terminology, tooth side): physiological vertical STA 2.73
 
 ## Related Overviews
 
+- [[overviews/supracrestal-tissue-attachment-dimensions-crown-lengthening-overview]] — tooth-side STA in depth: dimensions by method, <2 mm violation floor, re-establishment after crown lengthening
 - [[overviews/platform-switching-marginal-bone-preservation-synthesis]] — platform switching as the horizontal-reposition lever for peri-implant biologic width
 - [[overviews/abutment-emergence-profile-peri-implant-tissue-overview]] — emergence profile as the coronal extension of the soft-tissue seal
