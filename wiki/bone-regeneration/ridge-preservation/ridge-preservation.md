@@ -2,7 +2,7 @@
 title: "골재생·치조제보존 — ridge-preservation"
 authors: navigation
 year: 2026
-date: 2026-11-21
+date: 2026-12-15
 doi: N/A
 source: navigation
 category: bone-regeneration/ridge-preservation
@@ -15,20 +15,20 @@ tags: [navigation, category-index, ridge-preservation]
 > [!summary] 한국어 핵심요약
 > - **분야**: 골재생·치조제보존
 > - **범위**: Alveolar ridge preservation (ARP) / socket preservation — post-extraction dimensional changes (Araujo/Tan/Schropp), ARP efficacy SR/MA & Cochrane, grafting materials & sealing/socket-seal, flap vs flapless, biologics/PRF, esthetic-zone ARP, ARP→implant outcomes
-> - **수록 논문**: 110편
+> - **수록 논문**: 112편
 
 ## Three-line Summary
 
 **Scope**: Alveolar ridge preservation (ARP) / socket preservation — post-extraction dimensional changes (Araujo/Tan/Schropp), ARP efficacy SR/MA & Cochrane, grafting materials & sealing/socket-seal, flap vs flapless, biologics/PRF, esthetic-zone ARP, ARP→implant outcomes
-**Indexed papers**: 110 papers in `wiki/bone-regeneration/ridge-preservation/`.
+**Indexed papers**: 112 papers in `wiki/bone-regeneration/ridge-preservation/`.
 
 ## 세줄요약
 
 **분야**: 골재생·치조제보존
-**수록 논문**: 110편
+**수록 논문**: 112편
 **하위 카테고리**: 없음
 
-## Papers in this Category (110)
+## Papers in this Category (112)
 
 | Paper |
 |---|
@@ -50,6 +50,7 @@ tags: [navigation, category-index, ridge-preservation]
 | [[cardaropoli-2003-bone-tissue-formation-extraction|Dynamics of bone tissue formation in tooth extraction sites — an experimental study in dogs]] |
 | [[carranza-2016-alveolar-dimensional-changes-osseous-zenith|Alveolar dimensional changes relevant to implant placement after minimally traumatic tooth extraction with primary closure]] |
 | [[cecchinato-2026-biomaterial-used-to-counteract-ridge|Biomaterial used to counteract ridge reduction following the removal of adjacent teeth: A randomized controlled multicenter study]] |
+| [[chang-2021-effect-different-socket-types-implant|The Effect of Different Socket Types on Implant Therapy While Using Flapless Ridge Preservation]] |
 | [[che-2024-alveolar-ridge-preservation-review|Navigating Alveolar Ridge Preservation: Techniques, Materials, and Clinical Implications]] |
 | [[cho-2017-compressive-force-graft-ridge-preservation|Effects of different compressive forces on bone graft materials during alveolar ridge preservation]] |
 | [[choi-2017-single-double-layer-collagen-membrane-arp|Alveolar ridge preservation with an open-healing approach using single-layer or double-layer coverage with collagen membranes]] |
@@ -70,6 +71,7 @@ tags: [navigation, category-index, ridge-preservation]
 | [[hartmann-2026-bio-oss-collagen-ridge-preservation-cbct-cohort|Volumetric Analysis of Ridge Preservation Using Bio-Oss Collagen: A Retrospective Cohort Study Based on CBCT and Panoramic Radiographs]] |
 | [[ionescu-2022-open-healing-flapless-ridge-preservation|Open Healing: A Minimally Invasive Protocol with Flapless Ridge Preservation in Implant Patients]] |
 | [[iorio-siciliano-2019-dimensional-changes-following-alveolar-ridge|Dimensional changes following alveolar ridge preservation in the posterior area using bovine-derived xenografts and collagen membrane compared to spontaneous healing: a 6-month randomized controlled clinical trial]] |
+| [[irinakis-2007-preserving-socket-dimensions-bone-grafting|Preserving the Socket Dimensions With Bone Grafting in Single Sites: An Esthetic Surgical Approach When Planning Delayed Implant Placement]] |
 | [[ivanova-2020-bone-density-primary-stability-histomorphometric-maxilla|Association between Bone Density Values, Primary Stability and Histomorphometric Analysis of Dental Implant Osteotomy Sites on the Upper Jaw]] |
 | [[jahanbin-2023-immediate-delayed-mini-screw-placement-alveolar|The impact of immediate versus delayed mini-screw placement on alveolar bone preservation and bone density following tooth extraction: evidence from a canine model]] |
 | [[jiang-2024-efficacy-reactive-soft-tissue-alveolar|Efficacy of reactive soft tissue for alveolar ridge preservation: a prospective cohort study]] |
