@@ -16,9 +16,9 @@ text_filename: tavelli-2025-collagen-matrix-rhpdgf-root-coverage-3yr-rct.txt
 tags: [periodontics, gingival-recession, root-coverage, collagen-matrix, vcmx, fibro-gide, rhpdgf-bb, growth-factor, coronally-advanced-flap, long-term-stability, ultrasonography, rct, graft-substitute]
 relations:
   - type: extends
-    target: pranckeviciene-2025-sctg-vs-xcm-caf-recession-sr-ma
+    target: periodontics/pranckeviciene-2025-sctg-vs-xcm-caf-recession-sr-ma
   - type: extends
-    target: gualtieri-2025-mcaf-gingival-recession-sr-ma
+    target: periodontics/gualtieri-2025-mcaf-gingival-recession-sr-ma
 ---
 
 ## Three-line Summary
