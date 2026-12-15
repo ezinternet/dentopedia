@@ -350,6 +350,11 @@ ISQ 기반 loading 결정은 [[overviews/isq-loading-threshold]] · [[overviews/
 
 ---
 
+## Related Overviews
+
+- [[overviews/tilted-axial-implant-angled-abutment-overview]] — Tilted vs Axial Implants & Angled Abutments — Marginal Bone, Survival & Biomechanics (경사식립·각도지대주 종합) (synthesizes 4 newer papers that point to this page)
+- [[overviews/rpd-vs-implant-vs-fpd-selection-overview]] — RPD vs Implant vs FPD vs SDA — Partially Dentate Selection Decision (synthesizes 3 newer papers that point to this page)
+
 ## Related Papers
 
 ### 신규 추가 (2026-06)
