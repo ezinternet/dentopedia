@@ -38,6 +38,7 @@ relations:
 > - 수복을 추가하면 무엇이 달라지나(Arbildo-Vega 2026, SR+MA, RCT 4편): CAF+CTG+수복 vs CAF+CTG 단독에서 GR·임상부착수준 (Clinical Attachment Level, CAL)·각화조직 두께/폭 (KTT/KTW)·완전치근피개 (CRC; 80.4% vs 78.6%, OR 1.09)·심미 **모두 유의차 없음**. 유일한 이득은 **상아질 지각과민 (Dentin Sensitivity, DS)**: OR 9.25 (95% CI 2.39–35.77), 과민 없음 92.1% vs 55.3%. 대가는 탐침깊이 (Probing Depth, PD) +0.47 mm(긴 접합상피, 3 mm 미만 유지). [확인]
 > - 복합결손 임상 규칙: **피개는 CAF+CTG가 하고, 수복은 지각과민 때문에 한다.** B+/V자형은 수복+수술, A-/A+/B-는 수술 단독. 심미가 중요하면 색안정성 좋은 나노필 복합레진 > 레진강화형 글라스아이오노머 (Resin-Modified Glass Ionomer Cement, RMGIC). 이는 위의 "지각과민 완화 = 환자 가치" 명제와 맞물린다. [확인]
 > - 복합결손 근거 한계: Arbildo-Vega의 RCT 4편은 **전부 Santamaria 그룹(브라질)**, 견치·소구치만, 추적 ≤2년, GRADE low~very low — "차이 없음"은 동등성이 아니다. Santamaria 2026 결정 트리는 같은 그룹의 전문가 프레임(초록만 확보)이라 두 근거가 독립적이지 않다. [확인]
+> - **공여부 없는 최소침습 술식(핀홀 수술법 PST·VISTA·XCM·융모막) → [[overviews/donor-site-free-minimally-invasive-root-coverage-overview]] 참조** — 피개 mm는 CTG에 근접하나 각화조직 폭 (KTW)에서 진다는 점에서 이 페이지의 "이식재가 피개를 정한다" 명제를 "이식재가 각화조직을 정한다"로 좁힌다(2026-12-16 추가).
 > - **혈소판 농축물 자체의 재생 축(치주 결손·발치와 등) → [[overviews/periodontal-regenerative-platelet-concentrates-overview]] 참조** — 이 페이지는 치근피개 적응증만 다룬다.
 
 ## Three-line Summary
