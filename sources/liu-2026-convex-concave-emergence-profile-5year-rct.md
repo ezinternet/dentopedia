@@ -53,6 +53,8 @@ The 1-year significant disadvantage of convex profiles (Siegenthaler 2022) persi
 
 ## 4. Key Results and Benchmarks
 
+*Provenance: every figure below is from the PubMed structured abstract (Results, abstract; PMID 43110381). Full text not held, so no table/figure locations are available.*
+
 39/47 at 5 y (11/13/15). Recession 45.5% / 15.4% / 20%. CONVEX vs CONCAVE adjusted OR 7.1 (95% CI 0.8–59.0, P=0.070).
 
 ## 5. Limitations and Future Work
