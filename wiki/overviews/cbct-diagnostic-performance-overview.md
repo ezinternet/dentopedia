@@ -175,5 +175,6 @@ Pediatric, multiple imaging needs, radiation concern → Consider 0.55T MRI (eme
 - [[radiology/willershausen-2025-low-field-mri-pediatric-dental]] — MRI alternative
 - [[radiology/kim-2024-real-ghost-pseudo-ghost-images-panoramic]] — panoramic artifacts
 - [[digital-workflow/benavides-2012-cbct-implant-dentistry-icoi-consensus]] — ICOI consensus on CBCT in implant dentistry (systematic PubMed review, 2000–2011). Supported uses: linear measurement, 3-D ridge topography, proximity to vital structures and surgical-guide fabrication. Under-researched: CBCT bone-density measurement, CBCT-aided navigation and postimplant artifacts. Scan on individual need, use the smallest field of view and interpret the whole volume; no numeric effect sizes (consensus, 2012).
+- [[overviews/vertical-root-fracture-overview]] — 수직치근파절 (Vertical Root Fracture, VRF) 종합 — 정의·역학·위험인자·영상진단 사다리·AI·처치 결정 (synthesizes 9 newer papers that point to this page)
 
 <!-- thesis-reviewed: 2026-10-30 -->
