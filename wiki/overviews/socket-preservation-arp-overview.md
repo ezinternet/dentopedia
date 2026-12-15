@@ -158,6 +158,11 @@ Use Fischer et al. 2022 as the evidence anchor for patient discussion: "ARP will
 A socket with delayed or absent healing is a diagnostic problem before it is a grafting problem. In a 50-case synthesis (Ukwas 2024; mean age 55.2 years, 71 teeth) the most frequent definitive diagnosis was malignancy (primary and metastatic), followed by MRONJ. Practical consequence: if a socket departs from the expected healing course — especially in an older patient or one on antiresorptive therapy — keep a low threshold for biopsy and do not repeat curettage/grafting on an unexplained non-healing site. The source is a narrative synthesis of published cases, so it supports vigilance, not a prevalence estimate.
 ---
 
+## Related Overviews
+
+- [[overviews/bone-regeneration-protocol-ladder]] — Bone Regeneration — ARP & GBR Protocol Ladder (synthesizes 7 newer papers that point to this page)
+- [[overviews/bone-regeneration-socket-biology-and-arp-critique]] — Socket Healing Biology & ARP Critical Appraisal — when not to graft (synthesizes 5 newer papers that point to this page)
+
 ## Related Papers
 
 
