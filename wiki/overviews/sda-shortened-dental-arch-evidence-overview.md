@@ -172,3 +172,4 @@ Conventional RPD ranked *lowest* in within-patient OHRQoL comparison — the "st
 - [[overviews/rpd-vs-implant-vs-fpd-selection-overview]] — broader selection decision (Kennedy classification, abutment survival, OHRQoL time-course, discontinuation, cost hierarchy); SDA is one axis within that decision space
 - [[overviews/implants-clinical-decision-ladder]] — implant timing, bone, and risk factors for the implant arm of the SDA decision (Gao 2025)
 - [[overviews/prosthetic-materials-decision-ladder]] — materials and survival of fixed alternatives (adhesive FDP, ceramic crown) that can substitute RPD in SDA cases
+- [[overviews/masticatory-performance-measurement-overview]] — Masticatory Performance Is Not One Number — why the measurement instrument, not the material, decides what a 'chewing efficiency' claim means (synthesizes 3 newer papers that point to this page)
