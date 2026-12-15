@@ -82,6 +82,7 @@ The seven papers converge on a single clinical object — the line where a resto
 - [[periodontics/hajaj-2025-marginal-tooth-preparation-periodontal-health]] — horizontal chamfer/shoulder vs vertical BOPT finish-line geometry
 - [[periodontics/lamichhane-2025-crown-margins-marginal-adaptation-periodontal]] — split-mouth: FDP abutments worse PI/GI/PD/CAL; margin location NS
 - [[resin-bonding/elhaddad-2026-cervical-margin-relocation-periodontal-restorative]] — SR+MA: cervical margin relocation / deep margin elevation is periodontally compatible (PD MD −0.96 mm, BOP MD −0.52) in healthy/stabilized patients; the technique for managing the subgingival proximal box of Axis 2
+- [[overviews/supracrestal-tissue-attachment-dimensions-crown-lengthening-overview]] — Axis 1 in depth: STA dimensions by measurement method (components diverge, total GM→crest ≈2.7–3.3 mm), the <2 mm violation floor and its evidence strength, and re-establishment to the patient's own dimension after crown lengthening
 - [[overviews/crown-preparation-geometry-convergence-resistance-retention]] — preparation geometry (convergence, resistance/retention) — mechanical companion to this perio-restorative axis
 - [[overviews/periodontics-treatment-ladder]] — where restorative/iatrogenic plaque-retention factors sit in the periodontal management hierarchy
 
