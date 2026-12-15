@@ -1,0 +1,9 @@
+TITLE: Clinical anatomy of the superior alveolar nerves.
+AUTHORS: Heasman PA
+JOURNAL: The British Journal of Oral & Maxillofacial Surgery 1984;22(6):439-47
+ID[pmid]: 6239647
+ID[doi]: 10.1016/0266-4356(84)90051-2
+NOTE: abstract-only — no PMC full text; built from PubMed abstract (retrieved 2026-12-15)
+
+## ABSTRACT
+Unilateral dissections were carried out on 19 human cadaver heads to demonstrate the superior alveolar nerves and vessels. The positions of foramina on the infratemporal surface of the maxilla were noted and, after decalcification of the bone, a transillumination technique was used to display the nerves and vessels in situ. Considerable variation was found in the origin, path and branches of anterior superior alveolar nerves. A middle superior alveolar nerve was found in seven dissections. The clinical importance of these findings is discussed in relation to local analgesia and surgery of the maxillary antrum.
