@@ -18,7 +18,7 @@ This Cochrane systematic review (originally published 2007, last amended 2009, w
 
 Cochrane systematic review (search to January 2009) comparing one-stage (transmucosal/non-submerged) versus two-stage (submerged) implant placement for replacing missing teeth.
 
-Only one eligible RCT (Barber 1996, n=40) was identified and included in the 2009 update — the original 2007 version had zero included studies. The single RCT showed no significant difference in implant failure between one-stage and two-stage placement at 1-year follow-up.
+Five RCTs (239 patients; Barber 1996, Heijdenrijk 2002, Cecchinato 2004, Becktor 2007, Cordaro 2009) were included; patient-level meta-analysis found no significant difference in prosthesis failure (RR 1.87, 95% CI 0.33–10.40) or implant failure (RR 1.39, 95% CI 0.59–3.27), GRADE moderate, though trends — especially in fully edentulous mandibles (Becktor 2007: 17 vs 5 failed implants) — favoured 2-stage (submerged) placement.
 
 The review was **withdrawn in 2018** (Issue 5) by Cochrane Oral Health because it was substantially out-of-date, did not meet current Cochrane methodological standards, and the authors were unable to update it. Conclusions are correct only as of the 2009 publication date.
 
@@ -26,9 +26,12 @@ The review was **withdrawn in 2018** (Issue 5) by Cochrane Oral Health because i
 
 코크란 체계적 문헌고찰(2009년 1월까지 검색): 1단계(비매몰형/transmucosal) vs 2단계(매몰형/submerged) 임플란트 식립 비교.
 
-적격 RCT 1편(Barber 1996, n=40)만 포함 — 2007년 원본은 0편이었으나 2009년 업데이트에서 포함. 1년 추시에서 임플란트 실패율 유의차 없음.
+RCT 5편(239명; Barber 1996, Heijdenrijk 2002, Cecchinato 2004, Becktor 2007, Cordaro 2009) 포함, 환자 단위 메타분석에서 보철 실패 RR 1.87(95% CI 0.33–10.40)·임플란트 실패 RR 1.39(0.59–3.27) 모두 유의차 없음(GRADE moderate) — 단 완전 무치악 하악(Becktor 2007: 실패 17 vs 5개)에서는 2단계(매몰형) 쪽으로 경향.
 
 2018년 제5호로 **철회(withdrawn)** 됨: 내용이 구식이 되었고 현재 코크란 방법론/보고 표준 미충족, 저자 업데이트 불가. 2009년 출판 시점 결론만 유효.
+
+> [!important] Correction — PDF re-read (2026-12-15, Rule #3)
+> Earlier versions of this page stated that the 2009 version included **only one RCT (Barber 1996, n=40)** and that no meta-analysis was possible. That is wrong. The held 2009 full text (`sources/esposito-2009-interventions-replacing-missing-teeth.md`, CD006698.pub2, *Cochrane Database Syst Rev* 2009 Issue 3) states: "Five RCTs were identified and included reporting data on 239 patients in total" (Barber 1996; Heijdenrijk 2002; Cecchinato 2004; Becktor 2007; Cordaro 2009). Meta-analysis was performed: prosthesis failure RR 1.87 (95% CI 0.33–10.40; 3 RCTs, 153 pts) and implant failure RR 1.39 (95% CI 0.59–3.27; 4 RCTs, 210 pts), both GRADE moderate. The `pdf_path` below (`CD006698.pdf`) does not exist in `papers/`; pub3 is the 2018 withdrawal record of the same 2009 content.
 
 ## 1. Document Information
 
@@ -42,7 +45,7 @@ The review was **withdrawn in 2018** (Issue 5) by Cochrane Oral Health because i
 ## 2. Key Contributions
 
 - First (and only) Cochrane-branded systematic review directly comparing one-stage vs two-stage implant placement — the foundational surgical-technique question for submerged vs non-submerged healing.
-- The 2009 update identified and included the Barber 1996 RCT (n=40), which the original 2007 version had excluded — a methodological note on how eligibility criteria shifts affected evidence inclusion.
+- The 2009 update (new search 9 March 2009) included 5 RCTs (239 patients) and pooled prosthesis and implant failure (both NS, GRADE moderate).
 - Explicitly withdrawn in 2018 with a transparent reason: "substantially out-of-date and does not meet current Cochrane methodological and reporting standards" — a rare example of Cochrane formally retracting a review for obsolescence rather than error.
 
 ## 3. Methodology and Architecture
@@ -50,7 +53,7 @@ The review was **withdrawn in 2018** (Issue 5) by Cochrane Oral Health because i
 - **Design**: Cochrane systematic review (intervention review). The 2009 version (pub3) updated searches to January 2009.
 - **Search**: Cochrane Oral Health's Trials Register, CENTRAL, MEDLINE, EMBASE (to January 2009); no language restrictions.
 - **Eligibility**: RCTs comparing one-stage (implant placed with transmucosal healing abutment, no second-stage surgery) vs two-stage (implant submerged, second-stage uncovering surgery) placement in partially or fully edentulous patients.
-- **Included studies**: 1 RCT (Barber 1996, n=40) — originally excluded in 2007 version, included after re-assessment in 2009.
+- **Included studies**: 5 RCTs, 239 patients (Barber 1996; Heijdenrijk 2002; Cecchinato 2004; Becktor 2007; Cordaro 2009).
 - **Outcomes**: Implant failure, prosthesis failure, marginal bone loss, complications, patient satisfaction (as per standard Cochrane Oral Health protocol).
 - **Risk of bias**: Assessed per Cochrane Handbook (random sequence generation, allocation concealment, blinding, incomplete outcome data, selective reporting).
 
@@ -58,21 +61,17 @@ The review was **withdrawn in 2018** (Issue 5) by Cochrane Oral Health because i
 
 | Outcome | Studies (n) | Result | Significance |
 |---|---|---|---|
-| Implant failure (1 year) | 1 RCT (40) | No significant difference between 1-stage vs 2-stage | NS (single small trial, underpowered) |
-| Marginal bone loss | Not reported / insufficient data | — | — |
-| Peri-implant soft tissue outcomes | Not reported / insufficient data | — | — |
-| Prosthesis failure | Not reported / insufficient data | — | — |
-| Complications | Not reported / insufficient data | — | — |
+| Prosthesis failure (6–12 mo after loading) | 3 RCTs (153 pts) | RR 1.87 (95% CI 0.33–10.40) | NS, GRADE moderate |
+| Implant failure (6–12 mo after loading) | 4 RCTs (210 pts) | RR 1.39 (95% CI 0.59–3.27) | NS, GRADE moderate |
+| Fully edentulous mandible (Becktor 2007) | 1 RCT (80 pts) | 17 vs 5 failed implants (1-stage vs 2-stage) | Trend favouring 2-stage |
 
-- **Critical limitation**: Only **one small RCT** (Barber 1996, n=40) met inclusion criteria — the evidence base was (and remains in this withdrawn version) critically insufficient for any meta-analysis or firm conclusion.
-- The review authors' 2009 conclusion: "There is no evidence of a difference in implant failure between one-stage and two-stage surgery... The evidence is insufficient to permit any conclusion."
+- Authors' 2009 conclusion: patient numbers too small for definitive conclusions; 1-stage may suit partially edentulous patients, 2-stage when primary stability is suboptimal, barriers are used, or removable provisionals may overload healing abutments.
 
 ## 5. Limitations and Future Work
 
-- **Critically underpowered evidence base**: Only 1 RCT with 40 participants — far too small to detect clinically meaningful differences in implant failure or MBL.
+- **Underpowered evidence base**: 5 RCTs, 239 patients — wide CIs (prosthesis failure RR CI 0.33–10.40).
 - **Withdrawn status**: The review was formally withdrawn in 2018 (Cochrane Database Issue 5, 2018) because it was "substantially out-of-date and does not meet current Cochrane methodological and reporting standards." Authors were unable to update it.
 - **Superseded by later non-Cochrane SRs**: Subsequent systematic reviews with broader inclusion criteria (more studies, longer follow-up) have addressed this question — see Related Work.
-- **No meta-analysis possible**: With only one included study, no quantitative synthesis was performed.
 - **Outdated search**: Last search January 2009; 15+ years of new RCTs are missing.
 
 ## 6. Related Work
@@ -88,4 +87,4 @@ The review was **withdrawn in 2018** (Issue 5) by Cochrane Oral Health because i
 - **One-stage (non-submerged/transmucosal) placement**: Implant placed with a healing abutment protruding through the mucosa; no second-stage uncovering surgery required.
 - **Two-stage (submerged) placement**: Implant placed with a cover screw, fully submerged under the mucosa; requires a second surgery to uncover and place a healing abutment.
 - **Withdrawn (Cochrane)**: A review formally removed from the Cochrane Library because it is obsolete/methodologically outdated; the last published version remains accessible but is flagged as not meeting current standards.
-- **Barber 1996**: The single RCT included in this review (n=40, mandibular overdenture implants, 1-year follow-up).
+- **Barber 1996**: One of the 5 included RCTs.
