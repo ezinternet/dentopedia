@@ -2,7 +2,7 @@
 title: "즉시식립·감염치조부 — infected-socket"
 authors: navigation
 year: 2026
-date: 2026-12-11
+date: 2026-12-15
 doi: N/A
 source: navigation
 category: immediate-implant/infected-socket
@@ -15,20 +15,20 @@ tags: [navigation, category-index, infected-socket]
 > [!summary] 한국어 핵심요약
 > - **분야**: 즉시식립·감염치조부
 > - **범위**: IIP into infected/compromised extraction sockets — periapical/endodontic pathology (acute vs chronic) & periodontitis-compromised sites; decontamination + antibiotic protocols, immediate provisionalization in infected zones, survival/MBL/WKG vs non-infected controls; acute-purulent/sinus-perforation…
-> - **수록 논문**: 23편
+> - **수록 논문**: 24편
 
 ## Three-line Summary
 
 **Scope**: IIP into infected/compromised extraction sockets — periapical/endodontic pathology (acute vs chronic) & periodontitis-compromised sites; decontamination + antibiotic protocols, immediate provisionalization in infected zones, survival/MBL/WKG vs non-infected controls; acute-purulent/sinus-perforation contraindication threshold.
-**Indexed papers**: 23 papers in `wiki/immediate-implant/infected-socket/`.
+**Indexed papers**: 24 papers in `wiki/immediate-implant/infected-socket/`.
 
 ## 세줄요약
 
 **분야**: 즉시식립·감염치조부
-**수록 논문**: 23편
+**수록 논문**: 24편
 **하위 카테고리**: 없음
 
-## Papers in this Category (23)
+## Papers in this Category (24)
 
 | Paper |
 |---|
@@ -45,6 +45,7 @@ tags: [navigation, category-index, infected-socket]
 | [[kakar-2020-immediate-implant-placement-infected-sockets|Immediate Implant Placement in Infected Sockets: A Consecutive Cohort Study]] |
 | [[lee-2018-comparison-immediate-implant-placement-infected|Comparison of immediate implant placement in infected and non-infected extraction sockets: a systematic review and meta-analysis]] |
 | [[li-2025-immediate-implant-periodontitis-short-term-retrospective|A short-term clinical evaluation of immediate implant placement in periodontitis patients]] |
+| [[mitrea-2022-restoring-immediate-function-by-inserting|Restoring Immediate Function by Inserting Post-Extractional Implants into Maxilla and Mandible]] |
 | [[munoz-camara-2020-immediate-implants-acute-periapical-infected|Immediate post-extraction implants placed in acute periapical infected sites with immediate prosthetic provisionalization: a 1-year prospective cohort study]] |
 | [[narad-2016-assessment-primary-stability-implant-placed|Assessment of primary stability of the implant placed in prepared infected extraction sockets]] |
 | [[pal-2018-comparison-stability-two-time-use|Comparison of stability with two-time use of platelet-rich growth factor versus one-time use of platelet-rich growth factor in immediate placement of dental implant in infected socket]] |
