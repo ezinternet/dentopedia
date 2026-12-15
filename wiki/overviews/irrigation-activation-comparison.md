@@ -408,6 +408,7 @@ GentleWave®(GWS)는 광대역 음향주파수 + 근첨 음압 + 연속 유체�
 ### 신규 추가 (2026-09)
 
 - [[endodontics/irrigation/teja-2025-efficacy-gel-solution-endodontic]] — SR (37편): 용액형 세정제가 항균·스미어층 제거·기구 안전성 모든 측면에서 젤형 우위; 젤-NaOCl 슬러지 → 파일 피로파절 위험 증가; 좁은 만곡근관 윤활에는 젤이 유용하나 사용 후 반드시 용액으로 후속 세정 필수; 임상 RCT에서 세균 부하·통증 감소 이점 없음 (sr, 2025)
+- [[overviews/cold-plasma-endodontic-disinfection-synthesis]] — 냉대기압 플라즈마(CAP) 근관소독 종합 (Cold Atmospheric Plasma / Non-Thermal Plasma for Root Canal Disinfection) (synthesizes 3 newer papers that point to this page)
 
 ## Wiki Coverage Caveat
 
