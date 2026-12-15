@@ -2,7 +2,7 @@
 title: "Bone Regeneration — ARP & GBR Protocol Ladder"
 authors: Synthesis (Damian Lee)
 year: 2026
-date: 2026-05-26
+date: 2026-12-15
 doi: N/A
 source: N/A
 category: overviews
@@ -19,8 +19,11 @@ tags: [bone-regeneration, arp, ridge-preservation, gbr, socket-seal, graft, memb
 > - 발치 후 치조제 보존술 (Alveolar Ridge Preservation, ARP) 의사결정을 4축 — 자연 치유 흡수량 · ARP 효과 크기 · 이식재 (Graft) 비교 · 차폐막/판막/연조직 봉쇄 (Soft Tissue Seal) 조합 — 으로 분해한 ladder다.
 > - 축 1 (자연 치유): 발치 후 6개월에 수평 폭 −3.79 mm (29–63%), 수직 협측 높이 −1.24~1.67 mm 흡수 — 수평 흡수가 수직보다 압도적으로 크다. [확인]
 > - 축 2 (ARP 효과): ARP는 자연 치유 대비 수평 흡수를 1.86~2.19 mm 줄인다 (Bassir 2018, Troiano 2018 SR+MA). 즉시 식립 불가 + 4–6개월 healing 필요 발치 → ARP 수행이 1차 권고. [확인]
-> - 축 3 (이식재): allograft·xenograft·alloplast 간 임상 outcome 차이는 미미하며, 이종골 골이식재 (Bio-Oss, DBBM) = 자가골 (Autogenous bone) 수준 — 재료 선택은 비용·흡수 프로파일 기준. [확인]
-> - 축 4 (차폐막/봉쇄): 콜라겐 차폐막 + DBBM이 표준 조합. 자가 연조직 이식 (특히 유리치은이식 Free Gingival Graft, FGG) 이 심미부위 협/설측 높이 보존에 최우수. [확인]
+> - 축 3 (이식재): allograft·xenograft·alloplast 간 임상 outcome 차이는 미미하며, 이종골 골이식재 (Bio-Oss, DBBM) = 자가골 (Autogenous bone) 수준 — 재료 선택은 비용·흡수 프로파일 기준. [확인] 단 **합성골은 예외 신호**가 있다: 폴리락타이드 코팅 β-TCP는 6개월에 폭이 −77.5% 줄어 자연치유(−43.3%)보다도 나빴다 (Jung 2013 RCT). 성분 네트워크 메타분석에서도 alloplast 효과는 0이었다 (Zhang 2026). [확인]
+> - **2026-12 갱신 — 구성요소 분해 (Zhang 2026, 성분 네트워크 메타분석, cNMA, RCT 31편)**: 수평 폭 보존에 가장 크게 기여한 성분은 **차폐막** (MD −1.31 mm)이었고, 그다음이 동종골 (−0.77 mm)과 혈소판풍부피브린 (Platelet-Rich Fibrin, PRF) 보조 (−0.40 mm)였다. 이종골 (−0.57 mm)과 콜라겐 scaffold는 유의하지 않았다. 확실성은 낮음~매우 낮음이고 비일관성이 있어 **치료 순위가 아니라 성분 틀**로 읽어야 한다. [확인]
+> - 축 4 (차폐막/봉쇄): 콜라겐 차폐막 + DBBM이 표준 조합. 자가 연조직 이식 (특히 유리치은이식 Free Gingival Graft, FGG) 이 심미부위 협/설측 높이 보존에 최우수. [확인] 다만 **협측골이 두꺼운 발치와에서는 막을 더해도 이득이 없었고** (Khehra 2025 RCT, 모든 지표 NS), 콜라겐 matrix 봉쇄는 자가 연조직 봉쇄와 같았다 (Jung 2013). [확인]
+> - **판막 vs 무판막 (Flap vs Flapless)**: RCT에서 치조제 치수 차이는 없었다. 무판막 쪽 교합면 연조직이 더 두꺼웠다 (Siu 2023, n=24). 상악 전방에서는 GBR (Bio-Oss + Bio-Gide)이 socket seal보다 식립 시 열개 (dehiscence)를 줄였다 (57% vs 85%, Macbeth 2022). [확인]
+> - **시나리오 확장**: 인접 2치 발치에서도 DBBM-C + 흡수성 막이 수평 폭 감소를 23.0% vs 57.7%로 줄였다 (Cecchinato 2026 다기관 RCT). 상악 구치부 ARP는 측방 상악동거상이 필요한 부위 비율을 89%에서 약 40–43%로 줄였다 (Lam 2024 pilot RCT). [확인]
 > - 결정 트리: 협측골 온전 (4벽 socket) → flapless + Bio-Col (DBBM + 콜라겐 막), 협측 결손 (1–2벽) → 판막 거상 + DBBM + dPTFE 막 (4–6주 후 제거), 심미부위 결손 → 여기에 FGG/결합조직이식 (CTG) 추가.
 > - 이식재 선택 세부: 일반 케이스 = DBBM (Bio-Oss) + 콜라겐 막, 비용 민감 = β-TCP (합성골, 근거 다소 약함), 자가치아입자 (APDM, Smart Dentin Grinder chairside) = DBBM 대등 (Feng 2024 SR+MA).
 > - 흔한 오판: "막이 노출되면 실패다" — dPTFE는 애초에 노출 디자인이며, 콜라겐은 노출 시 빨리 분해되므로 1차 봉합 또는 punch graft 봉쇄가 필요하다. [확인]
@@ -33,13 +36,15 @@ Synthesis decomposing the post-extraction alveolar ridge preservation (ARP) deci
 
 Graft materials (allograft/xenograft/alloplast) differ minimally in clinical outcomes — DBBM/Bio-Oss ≈ autogenous bone (Majzoub 2019, Pezzella 2026) — so material selection is driven by cost and resorption profile; collagen membrane + DBBM is the standard combination, with autologous soft-tissue grafts (FGG) best for esthetic-zone height preservation (Lopez-Pacheco 2021 SR+MA, Del-Fabbro 2022 NMA).
 
+December 2026 update: a component network meta-analysis of 31 RCTs (Zhang 2026, low/very-low certainty) attributes the largest horizontal-width effect to the barrier membrane (MD −1.31 mm), then allograft and PRF, with alloplast null — while an RCT in thick-buccal-bone sockets found no added benefit from a collagen membrane (Khehra 2025), flap vs flapless ARP did not differ dimensionally (Siu 2023), and ARP extends to adjacent-tooth extractions (Cecchinato 2026: width loss 23.0% vs 57.7%) and the posterior maxilla, where it roughly halved the need for lateral sinus elevation (Lam 2024).
+
 Clinical takeaway: socket-defect-driven decision tree — intact 4-wall socket → flapless Bio-Col (DBBM + collagen membrane); buccal defect (1–2 walls) → flap + DBBM + dPTFE (remove at 4–6 weeks); esthetic-zone defect → add FGG/CTG; dPTFE exposure is by design, not failure; GBR of already-resorbed ridges and immediate-placement decisions are delegated to separate pages.
 
 ## 세줄요약
 
 치조제 보존술 (Alveolar Ridge Preservation, ARP) 4축 결정 ladder 종합 — 자연 치유 흡수(수평 −3.79mm, 수직 −1.24~1.67mm, 6개월; 수평 우세), ARP 효과(수평 1.86–2.19mm 감소), 이식재 비교, 차폐막·연조직봉쇄 조합.
 
-이식재 간 임상 차이는 미미(Bio-Oss ≈ 자가골); 표준 조합 = DBBM + 콜라겐 차폐막, 심미부위 높이 보존 최우수 = 유리치은이식(Free Gingival Graft, FGG); dPTFE 차폐막은 노출이 설계 의도로 실패가 아님.
+이식재 간 임상 차이는 미미(Bio-Oss ≈ 자가골; 단 코팅 β-TCP는 자연치유보다 나빴음, Jung 2013); 2026-12 성분 네트워크 메타분석(Zhang 2026, 확실성 낮음)은 차폐막을 최대 기여 성분(MD −1.31 mm)으로 보았으나 협측골이 두꺼우면 막 추가 이득 없음(Khehra 2025); 표준 조합 = DBBM + 콜라겐 차폐막, 심미부위 높이 보존 최우수 = 유리치은이식(Free Gingival Graft, FGG); dPTFE 차폐막은 노출이 설계 의도로 실패가 아님.
 
 임상 결론: 소켓 결손 기반 결정 트리 — 4벽 온전 → flapless Bio-Col; 협측 결손 → 판막+DBBM+dPTFE; 심미부위 결손 → FGG/CTG 추가; 이미 흡수된 능선 재건(GBR)·즉시식립 결정은 별도 페이지 위임.
 
@@ -53,6 +58,8 @@ Clinical takeaway: socket-defect-driven decision tree — intact 4-wall socket �
 3. **Graft material 간 차이 적음 — allograft·xenograft·alloplast 비교 임상 outcome 유의차 미미. Bio-Oss = 자가골** — Majzoub 2019 SR, Akbarzadeh-Baghban 2009 SR+MA, Pezzella 2026 β-TCP SR. [확인]
 4. **Membrane + graft 조합 (특히 dPTFE 또는 collagen + DBBM) 이 자연치유 대비 width −1.18 mm, height −1.35 mm 감소** — Atieh 2021 Cochrane update (16 RCT). [확인]
 5. **Soft tissue seal (특히 free gingival graft, FGG) — 심미부위 협/설측 높이 보존 최우수** — Lopez-Pacheco 2021 SR+MA (6 RCT), Del-Fabbro 2022 NMA. [확인]
+6. **(2026-12) Component view — the membrane carries the largest horizontal effect, but not in every socket.** Zhang 2026 component NMA (31 RCTs): barrier membrane MD −1.31 mm (95% CI −2.18 to −0.44), allograft −0.77 mm, PRF adjunct −0.40 mm; xenograft −0.57 mm and collagen scaffold −0.42 mm non-significant; alloplast 0.01 mm. Low/very-low certainty with global inconsistency (Q = 19.90, P = 0.006). In sockets with thick buccal bone, adding a non-crosslinked collagen membrane to a collagenated xenograft changed nothing (Khehra 2025 RCT, n=20). [확인]
+7. **(2026-12) ARP generalizes beyond the single anterior socket.** Adjacent two-tooth extractions: DBBM-C + resorbable membrane width loss 23.0% vs 57.7% (Cecchinato 2026, 4-centre RCT, n=42). Posterior maxilla: DBBM ARP cut the share of sites needing lateral sinus floor elevation from 89% to 40.0–42.8% (Lam 2024 pilot RCT, n=28). [확인]
 
 ## Key Contributions
 
@@ -91,10 +98,12 @@ Clinical takeaway: socket-defect-driven decision tree — intact 4-wall socket �
 | [[bone-regeneration/ridge-preservation/troiano-2018-bone-graft-membrane-ridge-preservation]] | sr+ma + TSA (7편) | 동종/이종골 + 흡수성 막 조합 — 수평 폭 2.19 mm 감소 |
 | [[bone-regeneration/ridge-preservation/atieh-2015-alveolar-ridge-preservation-cochrane-review]] | sr+ma (Cochrane, 8 RCT) | 이종골 ARP — 높이 −2.60 mm, 폭 −1.97 mm 소실 감소 (중등도 근거) |
 | [[bone-regeneration/ridge-preservation/atieh-2021-interventions-replacing-missing-teeth]] | sr+ma (Cochrane update 16 RCT) | xenograft ARP — width −1.18 mm, height −1.35 mm 감소. GRADE 낮음 |
+| [[bone-regeneration/ridge-preservation/cecchinato-2026-biomaterial-used-to-counteract-ridge]] | rct (4-centre, n=42, adjacent 2-tooth extractions) | DBBM-C + resorbable membrane vs natural healing at 6 mo: width loss 23.0% vs 57.7% (p<0.001); buccal vertical −1.5 vs −3.0 mm |
+| [[bone-regeneration/ridge-preservation/lam-2024-alveolar-ridge-preservation-in-posterior]] | rct (pilot, n=28, posterior maxilla) | Control height −39.7%; sites needing lateral SFE (RBH <8 mm) 89% → 40.0–42.8% with DBBM granules or DBBM-C block; granules vs block NS |
 
 **임상 ladder (발치 시점 결정)**:
 1. 즉시 식립 가능 + 협측골 intact + 1차 안정성 확보 → 즉시 식립 (별도 페이지).
-2. 즉시 식립 불가 + 4-6mo 후 임플란트 계획 → **ARP 수행**.
+2. 즉시 식립 불가 + 4-6mo 후 임플란트 계획 → **ARP 수행**. Posterior maxilla included: ARP upstream roughly halves later lateral sinus elevation (Lam 2024). Adjacent multi-tooth extraction is not a contraindication (Cecchinato 2026).
 3. 임플란트 계획 없음 + 보철 (FPD·denture) → ARP 선택적. 심미부위는 권장.
 4. 협측골 결손 (≥ 3mm) + 심미부위 → ARP + soft tissue seal (FGG 또는 connective tissue graft).
 
@@ -110,10 +119,14 @@ Clinical takeaway: socket-defect-driven decision tree — intact 4-wall socket �
 | [[bone-regeneration/ridge-preservation/feng-2024-autogenous-particulated-dentin-graft-arp]] | sr+ma (10 RCT, n=182) | 자가치아입자 (APDM) — DBBM 대비 동등. 자가 재료 우위 |
 | [[bone-regeneration/ridge-preservation/lopez-valverde-2024-alveolar-ridge-bone-mineral-graft-collagen]] | sr+ma (12편) | 골광물질 + collagen 막 vs 자연치유 — 보존 경향성 p > 0.05, 이질성 큼 |
 | [[bone-regeneration/ridge-preservation/sanchez-perez-2025-dbbm-alveolar-ridge-preservation-histologic]] | rct (split-mouth) | DBBM (techBiomat) — CBCT 골충전 > 75% 시험군 87% vs 대조 7%. 신생골 ratio↑ |
+| [[bone-regeneration/ridge-preservation/jung-2013-radiographic-evaluation-different-techniques-ridge]] | rct (4-arm, n=40, 6 mo CBCT) | Worst-case width 1 mm subcrestal: DBBM-C/CM −17.4%, DBBM-C/punch graft −18.1%, control −43.3%, **PLA-coated β-TCP −77.5%**; CM seal = autogenous soft-tissue seal |
+| [[bone-regeneration/ridge-preservation/ogui-2023-osteogenic-potential-of-autologous-dentin]] | rct (n=37, esthetic maxilla) | Autologous dentin graft vs bovine xenograft + autologous bone: CBCT and histomorphometry comparable (new bone 72.55% in ADG) — removes the autogenous harvest |
+| [[bone-regeneration/ridge-preservation/wei-2025-the-clinical-efficacy-and-safety]] | rct (proof-of-concept, n=40) | Low-dose E. coli rhBMP-2 on β-TCP vs β-TCP vs natural healing: augmentation needed at implant placement 36% vs 50% vs 89%; 6-week window, hypothesis-generating |
+| [[bone-regeneration/ridge-preservation/anitua-2026-prgf-alveolar-ridge-preservation-rct]] | rct (n=46, esthetic single-tooth) | PRGF vs spontaneous healing at 12 wk: new bone median 48.7% vs 36.1% (p=0.024), less day-3 pain; dimensional mm not reported in abstract |
 
 **임상 ladder (graft 선택)**:
 1. 일반 ARP → DBBM (Bio-Oss) + collagen 막. evidence-rich, 한국 가용성 양호.
-2. 비용 민감 + 일반 케이스 → β-TCP (KoreaBone 등) + collagen 막. evidence 다소 약함.
+2. 비용 민감 + 일반 케이스 → β-TCP (KoreaBone 등) + collagen 막. evidence 다소 약함. Caution: in Jung 2013 a PLA-coated β-TCP lost more width than unassisted healing (−77.5% vs −43.3%), and Zhang 2026 found no alloplast component effect — do not treat "synthetic = cheaper DBBM" as settled.
 3. 자가골 가용 (발치 같은 부위 osteotomy / 다른 부위 chip) → 자가 + 이종골 mix. Intraoral autogenous bone can be collected intra-operatively during osteotomy/drilling with bone-collector drills, and device refinements exist — e.g. a depth-indicating, contact-pressure-softening collector drill claimed to reduce patient pain vs rigid-cup collectors ([[oral-surgery/kim-2019-bone-collector-drill-assembly]], a granted Korean device patent; an instrument-design claim, NOT clinical efficacy evidence).
 4. 자가치아입자 (APDM, Korea Tooth Bank 또는 chairside) → 발치 치아를 즉시 처리 (Smart Dentin Grinder) 가능 시 우수. Feng 2024 SR+MA가 DBBM 대등.
 5. 동종골 (DemBone) → 미국 evidence rich. 한국 가용성·수입 비용·종교적 issue로 선택 제한적.
@@ -129,11 +142,15 @@ Clinical takeaway: socket-defect-driven decision tree — intact 4-wall socket �
 | [[bone-regeneration/ridge-preservation/lopez-pacheco-2021-socket-seal-surgery-esthetic-zone-sr]] | sr+ma (6 RCT, 심미부위) | FGG 협/설측 높이 보존 최우수. CM vs FGG NS |
 | [[bone-regeneration/ridge-preservation/ionescu-2022-open-healing-flapless-ridge-preservation]] | prospective (5y, n=104) | Flapless 개방치유 (DBBM + 노출 collagen 막) — 5y 임플란트 생존율 98.5% |
 | [[bone-regeneration/ridge-preservation/elizalde-mota-2024-bartee-bio-col-ridge-preservation-xenograft]] | prospective (6mo) | Bartee (결손 socket + dPTFE) vs Bio-Col (4벽 intact + collagen). 결손 정도별 선택 |
+| [[bone-regeneration/ridge-preservation/zhang-2026-component-network-meta-analysis-scaffold]] | sr + component NMA (31 RCT, 853 sites) | Horizontal width: membrane −1.31 mm > allograft −0.77 > PRF −0.40 (significant); xenograft −0.57, collagen scaffold −0.42 NS; alloplast 0.01. Low/very-low certainty |
+| [[bone-regeneration/ridge-preservation/khehra-2025-arp-xenograft-collagen-membrane-rct]] | rct (n=20, thick buccal bone) | Collagenated xenograft ± non-crosslinked collagen membrane: KTW, width, vertical change, new bone all NS → membrane adds nothing in thick-walled sockets |
+| [[bone-regeneration/ridge-preservation/siu-2023-flap-versus-flapless-alveolar-ridge]] | rct (n=24, 4-mo re-entry) | Flap vs flapless with allograft + barrier: width loss 1.0 vs 1.3 mm, height 0.9 vs 0.5 mm — no between-group difference; flapless thicker occlusal soft tissue |
+| [[bone-regeneration/ridge-preservation/macbeth-2022-alveolar-ridge-preservation-guided-bone-regeneration-socket-seal]] | rct (n=42, anterior maxilla) | GBR (Bio-Oss + Bio-Gide) and socket seal (Bio-Oss + Mucograft) both beat control on buccal height; GBR fewer implant dehiscences (57% vs 85%, p=0.03); socket-seal matrix breakdown 43% |
 
 **임상 ladder (flap·seal 결정)**:
-1. 1-2개 치아 발치 + 협측골 intact (4벽 socket) → flapless + Bio-Col 프로토콜 (DBBM + collagen 막 위치). 1차 봉합 불요.
+1. 1-2개 치아 발치 + 협측골 intact (4벽 socket) → flapless + Bio-Col 프로토콜 (DBBM + collagen 막 위치). 1차 봉합 불요. If the buccal wall is thick, a collagenated graft alone is defensible — the membrane added nothing in Khehra 2025. Flap elevation itself does not improve dimensions (Siu 2023), so flapless is the default when a flap is not needed for access or closure.
 2. 협측골 결손 (1-2벽 결손) → flap 거상 + DBBM + dPTFE 막 (Cytoplast). 4-6w 후 제거.
-3. 심미부위 + 협측 결손 → flap + DBBM + dPTFE 막 + 추가 FGG / CTG (soft tissue seal).
+3. 심미부위 + 협측 결손 → flap + DBBM + dPTFE 막 + 추가 FGG / CTG (soft tissue seal). Where the goal is avoiding a second augmentation at implant placement, membrane-based GBR outperformed a collagen-matrix socket seal on implant dehiscence (Macbeth 2022: 57% vs 85%).
 4. 다중 발치 + 인접 치아 영향 우려 → flap, GBR principle (4 walls rebuilding) 적용.
 
 **오판 패턴**: "막 노출되면 실패" — dPTFE는 노출 디자인. Collagen은 노출 시 빨리 분해되니 1차 봉합 또는 punch graft seal. [확인]
@@ -152,7 +169,7 @@ Clinical takeaway: socket-defect-driven decision tree — intact 4-wall socket �
 - [ ] `wiki/overviews/sinus-lift-decision-ladder.md` — 상악 후방 잔존골 (RBH)별 lateral vs transcrestal vs osseodensification. (이미 일부 작업: [[overviews/sinus-lift-technique-selection]])
 - [ ] `wiki/overviews/peri-implantitis-bone-regeneration.md` — peri-implantitis defect GBR (resective vs regenerative).
 - [ ] `wiki/overviews/dbbm-vs-synthetic-vs-autogenous-comparison.md` — 재료 head-to-head 깊은 비교.
-- [ ] `wiki/overviews/socket-classification.md` — Elian / Caplanis / Juodzbalys socket classification + 각 type별 protocol.
+- [ ] `wiki/overviews/socket-classification.md` — Elian / Caplanis / Juodzbalys socket classification + 각 type별 protocol. Source now held: [[bone-regeneration/ridge-preservation/juodzbalys-2019-morphological-classification-extraction-sockets-clinical]] (SR of 6 classification systems; none captures all parameters; proposes an esthetic vs non-esthetic decision tree).
 
 ## 한국 임상 환경 조정 사항
 
@@ -163,6 +180,20 @@ Clinical takeaway: socket-defect-driven decision tree — intact 4-wall socket �
 - Cytoplast dPTFE — 한국 정식 수입. 비용 1매 약 8-12만원.
 
 ## Related Papers
+
+### 신규 추가 (2026-12)
+
+- [[bone-regeneration/ridge-preservation/zhang-2026-component-network-meta-analysis-scaffold]] — component NMA: membrane is the largest horizontal-width component (low certainty).
+- [[bone-regeneration/ridge-preservation/khehra-2025-arp-xenograft-collagen-membrane-rct]] — thick buccal bone: membrane adds nothing.
+- [[bone-regeneration/ridge-preservation/siu-2023-flap-versus-flapless-alveolar-ridge]] — flap vs flapless: no dimensional difference.
+- [[bone-regeneration/ridge-preservation/macbeth-2022-alveolar-ridge-preservation-guided-bone-regeneration-socket-seal]] — GBR vs socket seal in the anterior maxilla.
+- [[bone-regeneration/ridge-preservation/jung-2013-radiographic-evaluation-different-techniques-ridge]] — coated β-TCP worse than unassisted healing; CM seal = soft-tissue graft seal.
+- [[bone-regeneration/ridge-preservation/cecchinato-2026-biomaterial-used-to-counteract-ridge]] — ARP at adjacent two-tooth extractions.
+- [[bone-regeneration/ridge-preservation/lam-2024-alveolar-ridge-preservation-in-posterior]] — posterior-maxilla ARP halves later lateral sinus elevation.
+- [[bone-regeneration/ridge-preservation/ogui-2023-osteogenic-potential-of-autologous-dentin]] — autologous dentin = xenograft + autogenous bone.
+- [[bone-regeneration/ridge-preservation/wei-2025-the-clinical-efficacy-and-safety]] — low-dose rhBMP-2 on β-TCP, proof of concept.
+- [[bone-regeneration/ridge-preservation/anitua-2026-prgf-alveolar-ridge-preservation-rct]] — PRGF adjunct in the esthetic zone.
+- [[bone-regeneration/ridge-preservation/juodzbalys-2019-morphological-classification-extraction-sockets-clinical]] — socket classification SR.
 
 ### 신규 추가 (2026-06)
 
