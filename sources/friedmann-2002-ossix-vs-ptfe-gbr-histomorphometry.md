@@ -51,6 +51,8 @@ RCT (베를린 샤리테, COIR 2002) — Ossix (초기 ribose 가교, 현 Ossix 
 
 ## 2. Key Results
 
+*Provenance: every figure below is from the PubMed structured abstract (Results, abstract; PMID 12519332). Full text not held, so no table/figure locations are available.*
+
 | Parameter | Ossix (test) | e-PTFE (control) | p |
 |---|---|---|---|
 | Total mineralized bone | 42% ± 18% | 39% ± 15% | NS |
