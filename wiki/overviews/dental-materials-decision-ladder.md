@@ -24,6 +24,7 @@ relations:
 > - 시적 후 타액 오염: sandblasting+Ivoclean SBS 9.3 MPa vs 이소프로필알코올(IPA) 단독 3.04 MPa(Genc 2025). 인산 부식·물/알코올 단독은 부족 → 전용 세정제 또는 재-sandblasting 필요.
 > - 5년 부분안정화 지르코니아(5Y-PSZ)도 MDP 화학결합 유지 — cubic phase가 접착 약점이 아님(Comba 2021). "산 부식으로 표면 활성화"는 오판.
 > - 축 2 — CAD/CAM 전부도재 단관은 PFM과 생존율 대등, 심미 합병증은 OR 16.88로 우위(Aswal 2023, 13편 1,598 수복물). 장경간 FPD는 지르코니아 우위.
+> - **[2026-12-16 갱신] 다수 유닛 FPD 재료 순위 (Romandini 2026 SR+MA, 5년 생존 2,132개)**: 베니어 지르코니아 92.9% · 도재금속 91.3% · 모놀리식 지르코니아 87.9% · 리튬 디실리케이트 (Lithium Disilicate, LDS) 82.5% — **LDS만 도재금속보다 유의하게 낮음**, LDS 프레임 파절 5년 >10%; 모놀리식 지르코니아는 칩핑 최소. 재료 무관 5년 무합병증률 71.0% → 다수 유닛 FPD는 LDS 금지, 지르코니아(베니어 또는 모놀리식) 또는 도재금속.
 > - 두께 임계값: 두께 < 1mm가 파절 주원인(Ali 2023) → 최소 occlusal 1.5mm 확보. "지르코니아는 강해서 두께 무관"은 오판.
 > - 대합치 법랑질 마모: 잘 폴리싱된 지르코니아 < 글레이즈 처리 < 장석질 도재(역설). 교합 조정 후에는 반드시 재폴리싱(글레이즈 재도포보다 우선).
 > - 축 3 — 아말감 vs 복합레진 후방부: 격차 좁혀짐. SR+MA는 통계적 차이 없음(RR 0.96, Al-Sulimman 2025), big data는 아말감 연 3.5% vs 레진 4.5% 실패(HR 1.32, Tobias 2024). 한국 환경(수은 규제·심미)에서는 복합레진이 1차.
@@ -105,6 +106,8 @@ Clinical bottom line: operator skill, isolation, and adhesive protocol fidelity 
 ### 축 2 — CAD/CAM 단관·FPD vs PFM
 
 **1차 권고**: 단관 — 지르코니아 (3Y-TZP 또는 monolithic 5Y-PSZ)·리튬 디실리케이트 모두 PFM 대등 생존율, 심미성 우위. 장경간 FPD는 지르코니아 우위. [확인]
+
+**[2026-12-16] 다수 유닛 FPD 정량 근거**: [[prosthetic-materials/romandini-2026-allceramic-metalceramic-fdps-multiunit-survival-sr-ma]] (5년 생존, robust Poisson) — 베니어 고밀도 소결 지르코니아 92.9%, 도재금속 91.3%, 유리침투 알루미나 88.4%, 모놀리식 지르코니아 87.9%, LDS 82.5% (LDS만 도재금속 대비 유의하게 낮음, p<0.05); LDS·알루미나는 5년 프레임 파절 >10%; 모놀리식 지르코니아가 칩핑 최소; 전 재료 5년 무합병증률 71.0%. 단관 기준선은 [[prosthetic-materials/sailer-2015-allceramic-metalceramic-fdps-survival-complication-sr]] (도재금속 94.7%, LDS/류사이트 96.6%, 지르코니아 92.1% — 지르코니아 단관은 칩핑·탈락 유의하게 많음). 지르코니아 세부 선택은 [[overviews/zirconia-types-clinical-selection]]·[[overviews/zirconia-material-clinical-overview]].
 
 | Spine paper | Evidence | Key finding |
 |---|---|---|
@@ -207,6 +210,10 @@ Clinical bottom line: operator skill, isolation, and adhesive protocol fidelity 
 - [[dental-materials/zirconia/miyazaki-2013-current-status-zirconia-restoration-review]] — 지르코니아 review
 
 ### Related overviews / interactives
+
+- [[overviews/zirconia-types-clinical-selection]] — 3Y/4Y/5Y·모놀리식 vs 베니어 선택 (2026-09 이후 지르코니아 RCT·SR 종합)
+- [[overviews/zirconia-antagonist-enamel-wear-overview]] — 대합치 법랑질 마모
+- [[overviews/lithium-disilicate-inlay-onlay-evidence]] — 부분피개 수복 재료별 생존 (Prott 2024)
 
 - [[interactives/2026-05-25_zirconia-inlay-bonding]] — chairside 분기형 의사결정 트리 (본 overview의 SOP 변환)
 - [[inlay/behera-2021-lithium-disilicate-vs-zirconia-inlays-1year]] — inlay 1y prospective
