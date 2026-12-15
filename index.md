@@ -6051,3 +6051,7 @@ tags: []
 - [[endodontics/anatomy/zhang-2024-pulp-stones-distribution-factors-cbct]] — Zhang 2024 · retrospective(CBCT 200명·5066치, 전문): 환자 49.0%·치아 7.4%, 대구치·상악·비온전치·여성·고연령에서 많음
 - [[endodontics/anatomy/kaabi-2024-pulp-stones-unerupted-teeth-cbct]] — Kaabi 2024 · retrospective(미맹출치 975개 CBCT, 전문): 치아 18.6%에서 결석 — 교합·우식 자극 없이도 형성; 연령·전신질환·상용약물과 연관(단변량)
 - [[endodontics/anatomy/chen-2022-pulp-stones-periodontal-disease-panoramic-periapical]] — Chen 2022 · retrospective(치주염 465명, 전문): 치근단 사진이 파노라마보다 결석 검출 많음(환자 74.8% vs 58.0%), 기준표준·비치주염 대조군 없음
+
+## 즉시식립·발치와 리모델링 사용자 PDF 배치 (added 2026-12-15) — 13편
+
+- [[bone-regeneration/ridge-preservation/irinakis-2007-preserving-socket-dimensions-bone-grafting]] — 무판막 소켓 보존 기법 설명(2007, 증례 1례): periotome 발치 + 소 유래 이종골 + 흡수성 막 + 유리치은이식편 소켓 실, 지연 식립 전제(대기 4–6개월 이상); 측정 결과 없음, 3개월 시 협측 윤곽·치간유두 유지(정성)
