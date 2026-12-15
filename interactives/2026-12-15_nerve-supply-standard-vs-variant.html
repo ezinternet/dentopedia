@@ -1,0 +1,382 @@
+<!--
+---
+title: "치아 신경지배 — 표준 도식 vs 마취 실패를 만드는 변이 경로"
+type: interactive
+date: 2026-12-15
+status: draft
+category: drug
+agenda: agenda/2026-12-15_nerve-supply-standard-vs-variant-interactive.md
+source_wiki:
+  - wiki/overviews/mandibular-anesthesia-failure-accessory-innervation-overview.md
+  - wiki/local-anesthesia/malamed-2011-mandibular-nerve-block-passe.md
+  - wiki/local-anesthesia/stein-2007-sensory-innervation-mandibular-teeth-nerve.md
+  - wiki/local-anesthesia/kim-2016-systematic-review-cervical-plexus-accessory.md
+  - wiki/local-anesthesia/lin-2013-transverse-cervical-nerve-implications-dental.md
+  - wiki/local-anesthesia/filo-2015-frequency-anatomy-retromolar-canal-implications.md
+  - wiki/local-anesthesia/haas-2011-alternative-mandibular-nerve-block-techniques.md
+  - wiki/local-anesthesia/alsharif-2026-minb-vs-ianb-mandibular-premolar-sip-sr.md
+  - wiki/local-anesthesia/ramanathan-2023-efficacy-reliability-single-tooth-anesthesia.md
+  - wiki/local-anesthesia/jain-2025-psa-buccal-infiltration-maxillary-molar-extraction.md
+  - wiki/local-anesthesia/kucukkurt-2026-comparison-five-anesthetic-delivery.md
+  - wiki/oral-surgery/nerve-injury/kohavi-1996-atypical-incisive-nerve-implant-case.md
+  - wiki/local-anesthesia/heasman-1984-clinical-anatomy-superior-alveolar-nerves.md
+  - wiki/local-anesthesia/loetscher-1988-innervation-maxillary-first-molar-dissection.md
+  - wiki/local-anesthesia/carsolio-1989-middle-superior-alveolar-nerve-frequency-origin.md
+  - wiki/local-anesthesia/tomaszewska-2014-greater-palatine-foramen-landmarks-meta-analysis.md
+  - wiki/local-anesthesia/marzook-2021-accessory-palatine-canals-foramina-cbct.md
+  - wiki/local-anesthesia/chourasia-2022-amsa-block-conventional-syringe-maxillary.md
+---
+-->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>치아 신경지배 — 표준 도식 vs 변이 경로 (시안)</title>
+<style>
+:root {
+  --bg: #F3F4F0;
+  --surface: #FFFFFF;
+  --ink: #18202E;
+  --ink2: #4B5767;
+  --ink3: #8B96A3;
+  --line: #DFE3E6;
+  --std: #2F5FB3;
+  --std-soft: #EAF0FA;
+  --var: #C2571B;
+  --var-soft: #FBEFE7;
+  --gap: #8B96A3;
+  --gap-soft: #EFF1F3;
+  --g-high: #1F8A4C;
+  --g-mid: #C9961C;
+  --g-low: #C2571B;
+  --g-none: #9AA3AD;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.55 -apple-system, "Apple SD Gothic Neo", "Pretendard", system-ui, sans-serif; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 28px 20px 60px; }
+.draft { display: inline-block; font-size: 12px; color: var(--var); border: 1px solid var(--var); border-radius: 4px; padding: 1px 7px; margin-bottom: 10px; }
+h1 { font-size: 24px; margin: 0 0 6px; letter-spacing: -0.01em; }
+.lede { color: var(--ink2); margin: 0 0 22px; max-width: 760px; }
+.tabs { display: flex; gap: 6px; margin-bottom: 18px; flex-wrap: wrap; }
+.tab { border: 1px solid var(--line); background: var(--surface); color: var(--ink2); padding: 8px 14px; border-radius: 6px; cursor: pointer; font: inherit; }
+.tab[aria-selected="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+.panel { display: none; }
+.panel.on { display: block; }
+
+/* map */
+.mapgrid { display: grid; grid-template-columns: 340px 1fr; gap: 20px; align-items: start; }
+@media (max-width: 860px) { .mapgrid { grid-template-columns: 1fr; } }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 18px; }
+.arch-label { font-size: 12px; color: var(--ink3); margin: 4px 0 6px; }
+.arch { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-bottom: 12px; }
+.region { border: 1px solid var(--line); background: #FAFBF9; border-radius: 8px; padding: 12px 6px; text-align: center; cursor: pointer; font: inherit; color: var(--ink); }
+.region small { display: block; color: var(--ink3); font-size: 11px; margin-top: 2px; }
+.region:hover { border-color: var(--std); }
+.region[aria-pressed="true"] { border-color: var(--ink); background: var(--ink); color: #fff; }
+.region[aria-pressed="true"] small { color: #C9D0D8; }
+.region .dots { display: block; margin-top: 6px; height: 8px; }
+.region .dots i { display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin: 0 1px; }
+.legend { font-size: 12px; color: var(--ink2); border-top: 1px solid var(--line); padding-top: 10px; margin-top: 4px; }
+.legend div { margin: 3px 0; }
+.dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; vertical-align: 0; }
+
+.compare { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+@media (max-width: 640px) { .compare { grid-template-columns: 1fr; } }
+.col h3 { font-size: 13px; margin: 0 0 8px; font-weight: 600; }
+.col.std h3 { color: var(--std); }
+.col.var h3 { color: var(--var); }
+.std-box { background: var(--std-soft); border-radius: 8px; padding: 12px 14px; }
+.std-box b { display: block; font-size: 16px; }
+.std-box p { margin: 6px 0 0; color: var(--ink2); font-size: 13px; }
+.route { border-left: 3px solid var(--var); background: var(--var-soft); border-radius: 0 8px 8px 0; padding: 10px 12px; margin-bottom: 8px; }
+.route.gap { border-left-color: var(--gap); background: var(--gap-soft); }
+.route .nm { font-weight: 600; }
+.route .ev { float: right; font-size: 11px; color: var(--ink2); }
+.route p { margin: 4px 0 0; font-size: 13px; color: var(--ink2); }
+.route .cite { font-size: 11.5px; color: var(--ink3); margin-top: 4px; }
+.sign { margin-top: 14px; padding: 12px 14px; border: 1px dashed var(--line); border-radius: 8px; font-size: 13.5px; }
+.sign b { color: var(--ink); }
+.region-title { font-size: 19px; margin: 0 0 12px; }
+
+/* triage */
+.q { font-size: 17px; font-weight: 600; margin: 0 0 12px; }
+.opts { display: flex; gap: 8px; flex-wrap: wrap; }
+.opt { border: 1px solid var(--line); background: var(--surface); padding: 10px 14px; border-radius: 8px; cursor: pointer; font: inherit; color: var(--ink); text-align: left; }
+.opt:hover { border-color: var(--ink); }
+.crumbs { font-size: 12.5px; color: var(--ink3); margin-bottom: 12px; min-height: 18px; }
+.result { border-left: 4px solid var(--var); background: var(--surface); padding: 14px 16px; border-radius: 0 10px 10px 0; }
+.result h4 { margin: 0 0 6px; font-size: 16px; }
+.result p { margin: 4px 0; font-size: 14px; color: var(--ink2); }
+.reset { margin-top: 14px; background: none; border: none; color: var(--std); cursor: pointer; font: inherit; padding: 0; }
+
+/* fix table */
+table { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; font-size: 13.5px; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { background: #F7F8F6; font-weight: 600; color: var(--ink2); font-size: 12.5px; }
+tr:last-child td { border-bottom: none; }
+.note { font-size: 12.5px; color: var(--ink3); margin-top: 18px; max-width: 820px; }
+.fixlist { margin: 0; padding-left: 18px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="draft">시안 · 원장 검토 전</span>
+  <h1>치아 신경지배 — 도식과 실제는 다르다</h1>
+  <p class="lede">교과서 도식은 "이 신경이 이 치아"라는 1:1 대응만 보여 줍니다. 마취가 안 듣는 순간은 대부분 도식 바깥 — 부가 신경지배, 해부 변이, 도식에 빠진 연조직 신경 — 에서 생깁니다. 부위를 눌러 표준 경로와 실패 경로를 나란히 보세요.</p>
+
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" aria-selected="true" data-p="map">① 부위별 비교</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="triage">② 마취 안 들 때 — 증상으로 찾기</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="fix">③ 경로별 대응 요약</button>
+  </div>
+
+  <!-- ① MAP -->
+  <section class="panel on" id="p-map">
+    <div class="mapgrid">
+      <div class="card">
+        <div class="arch-label">상악 (V2)</div>
+        <div class="arch" id="arch-max"></div>
+        <div class="arch-label">하악 (V3)</div>
+        <div class="arch" id="arch-man"></div>
+        <div class="legend">
+          <div><span class="dot" style="background:var(--g-high)"></span>무작위 대조시험(RCT)·체계적 문헌고찰(SR) 근거</div>
+          <div><span class="dot" style="background:var(--g-mid)"></span>영상 연구·사체 연구</div>
+          <div><span class="dot" style="background:var(--g-low)"></span>내러티브 리뷰·증례·대조군 없는 단일군</div>
+          <div><span class="dot" style="background:var(--g-none)"></span>위키에 논문 없음 — 수치 표기 안 함</div>
+        </div>
+      </div>
+      <div class="card" id="detail"></div>
+    </div>
+  </section>
+
+  <!-- ② TRIAGE -->
+  <section class="panel" id="p-triage">
+    <div class="card">
+      <div class="crumbs" id="crumbs"></div>
+      <div id="tri"></div>
+    </div>
+  </section>
+
+  <!-- ③ FIX -->
+  <section class="panel" id="p-fix">
+    <table>
+      <thead><tr><th>실패 경로</th><th>도식에서 빠진 이유</th><th>대응</th><th>근거</th></tr></thead>
+      <tbody id="fixbody"></tbody>
+    </table>
+  </section>
+
+  <p class="note">근거: 위키 local-anesthesia 카테고리 18편 + 하악 마취 실패 overview. 2026-12-15 서베일런스로 상악 신경 해부 6편(MSA 빈도·제1대구치 지배·대구개공 위치·부구개공·AMSA)을 추가했으며 모두 초록 기반입니다. 비구개신경 마취 효과는 아직 위키에 논문이 없어 회색으로 남겼습니다. 이 도구는 교육용 참고 자료이며 개별 환자의 판단을 대신하지 않습니다.</p>
+</div>
+
+<script>
+/* llm-wiki cache-refresh */
+const PAGE_VERSION = '20261215-v2';
+const _VK = 'nerve_supply_variant_ver';
+const _HK = 'nerve_supply_variant_hidden';
+try {
+  const sv = localStorage.getItem(_VK);
+  if (sv && sv !== PAGE_VERSION) { localStorage.setItem(_VK, PAGE_VERSION); location.reload(true); }
+  else localStorage.setItem(_VK, PAGE_VERSION);
+} catch(e) {}
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) { try { localStorage.setItem(_HK, Date.now()); } catch(e) {} }
+  else {
+    try {
+      const ht = parseInt(localStorage.getItem(_HK) || '0');
+      if (ht && (Date.now() - ht) > 30 * 60 * 1000) { localStorage.setItem(_HK, '0'); location.reload(true); }
+    } catch(e) {}
+  }
+});
+
+const G = { high: 'var(--g-high)', mid: 'var(--g-mid)', low: 'var(--g-low)', none: 'var(--g-none)' };
+const GL = { high: 'RCT·SR', mid: '영상·사체', low: '리뷰·증례·단일군', none: '위키 미보유' };
+
+const REGIONS = {
+  'max-ant': {
+    arch: 'max', name: '상악 전치·견치', sub: 'ASA',
+    std: { nerve: '전상치조신경 (Anterior Superior Alveolar nerve, ASA)', note: '상악신경(V2) → 안와하신경의 분지. 도식대로라면 협측 침윤마취로 충분.' },
+    routes: [
+      { nm: '비구개신경 (Nasopalatine nerve)', g: 'none', gap: true,
+        txt: '구개측 잇몸·점막은 도식에 없음. 발치·치은 처치 시 협측 침윤만으로는 구개측 통증이 남을 수 있음.',
+        cite: '비구개신경 마취 효과 논문 위키 미보유' },
+      { nm: '부구개공 (Accessory Palatine Foramina) — 전방', g: 'mid',
+        txt: 'CBCT 170건 중 73.53%에서 이름 붙은 구멍 외 전방 부구개공 관찰. 구개측 신경지배가 비구개공 하나로만 들어오지 않을 수 있음.',
+        cite: 'Marzook 2021 · CBCT 단면 연구' },
+      { nm: '전·중상치조신경 차단 (AMSA) — 측절치가 가장 약함', g: 'low',
+        txt: '구개 단일 주사로 전치~소구치 마취 성공 71.5%. 측절치 67.5%로 최저.',
+        cite: 'Chourasia 2022 · 단일군 200명' }
+    ],
+    sign: '<b>입술·협측은 마비, 구개측만 아픔</b> → 신경 변이가 아니라 구개측 마취 누락부터 확인.'
+  },
+  'max-pm': {
+    arch: 'max', name: '상악 소구치', sub: 'MSA',
+    std: { nerve: '중상치조신경 (Middle Superior Alveolar nerve, MSA)', note: '도식에도 "없을 수 있음(May be absent)"이라고 적혀 있음 — 없으면 ASA·PSA가 대신 지배.' },
+    routes: [
+      { nm: 'MSA는 "있을 수도 있는" 신경 — 절반 가까이 없음', g: 'mid',
+        txt: '사체 19례 중 7례(약 37%)에서만 존재, 해부 100례 중 57례에서 존재. 즉 43~63%는 독립된 MSA가 없음. 있어도 기시점이 안와하관 안(35례)과 상악골 결절면(22례)으로 갈림.',
+        cite: 'Heasman 1984 · 사체 19례 / Carsolio Díaz 1989 · 해부 100례' },
+      { nm: 'ASA 자체도 변이가 큼', g: 'mid',
+        txt: '전상치조신경의 기시·주행·분지에 상당한 변이.',
+        cite: 'Heasman 1984 · 사체' },
+      { nm: '전·중상치조신경 차단 (AMSA) — MSA 유무와 무관하게 구개에서 접근', g: 'low',
+        txt: '제1소구치 성공률 82.2%로 가장 높음, 발현 6~12분, 입술 마비 없음. 대조군 없는 단일군이라 침윤보다 낫다는 근거는 아님.',
+        cite: 'Chourasia 2022 · 단일군 200명' }
+    ],
+    sign: '<b>소구치 협측 침윤이 덜 들음</b> → MSA가 없으면 ASA·PSA 가지가 대신 지배할 수 있음. 침윤 위치를 옮기거나 AMSA 고려 (해부 근거 + 단일군 근거 수준).'
+  },
+  'max-mol': {
+    arch: 'max', name: '상악 대구치', sub: 'PSA (+MSA)',
+    std: { nerve: '후상치조신경 (Posterior Superior Alveolar nerve, PSA)', note: '도식: 대구치 전체, 단 제1대구치 근심협측근(MB root)은 MSA.' },
+    routes: [
+      { nm: 'PSA 블록이 꼭 필요한가 — 협측 침윤과 효과 동등', g: 'high',
+        txt: '제2·3대구치 발치 RCT(n=150): 통증 VAS 2.11 vs 2.02, 보충마취 10.7% vs 12.0%로 차이 없음. 합병증은 PSA 4.0% vs 침윤 0%(혈종·개구제한·양성 흡인).',
+        cite: 'Jain 2025 · RCT' },
+      { nm: '대구개공 (Greater Palatine Foramen, GPF) 위치 — 제2대구치가 아니라 제3대구치', g: 'high',
+        txt: '메타분석(23편, 대구개공 6,927개): 제3대구치 맞은편 63.9%. 정중구개봉합에서 15.9 mm, 치조정에서 3.0 mm. 나머지 약 1/3은 다른 위치 — 구개측 차단을 놓치는 해부학적 이유.',
+        cite: 'Tomaszewska 2014 · SR+MA' },
+      { nm: '부구개공 — 후방', g: 'mid',
+        txt: 'CBCT 170건 중 14.71%에서 후방 신규 부구개공, 양측 43.53%. 구개공에서 상악동 외측벽으로 가는 비정형 관도 관찰.',
+        cite: 'Marzook 2021 · CBCT 단면 연구' },
+      { nm: '제1대구치 MB 뿌리 = MSA? — 도식의 과장', g: 'mid',
+        txt: 'PSA는 100%에서 제1대구치 지배에 기여. MSA는 있을 때도 28%만 기여, ASA는 0%. "MB 뿌리는 MSA"는 항상 그런 게 아니라 일부 환자의 패턴.',
+        cite: 'Loetscher 1988 · 해부' }
+    ],
+    sign: '<b>협측은 마비, 구개측만 아픔</b> → 구개측 침윤 누락 또는 대구개공 위치 착오(제3대구치 맞은편이 가장 흔함). <b>PSA 후 혈종</b> → 익돌정맥총(Pterygoid Venous Plexus) 근접 — 협측 침윤이 대안.'
+  },
+  'man-ant': {
+    arch: 'man', name: '하악 전치·견치', sub: '절치신경',
+    std: { nerve: '하치조신경(IAN) → 절치신경 (Incisive nerve)', note: '도식: IAN이 하악관 안에서 절치신경으로 이어져 전치·견치·소구치 지배.' },
+    routes: [
+      { nm: 'IANB 실패율이 가장 높은 부위', g: 'low',
+        txt: '측절치에서 IANB 실패율 최대 81% 보고. 원인은 다인성(피질골 두께, 바늘 편향, 신경 위치 파악, 부신경지배).',
+        cite: 'Malamed 2011 · 내러티브 리뷰' },
+      { nm: '악설골근신경 (Nerve to the Mylohyoid)', g: 'low',
+        txt: '"순수 운동신경"으로 배우지만 하악 치아에 부가 감각섬유를 보냄. 근막·인대 장벽 때문에 표준 IANB로 잡히지 않음 — 주로 전치·소구치.',
+        cite: 'Stein 2007 · 내러티브 리뷰' },
+      { nm: '비정형 절치신경', g: 'low',
+        txt: 'CT에서 피질골에 둘러싸인 절치신경이 정중선까지 진행한 증례 1건. 보통은 영상에서 안 보임.',
+        cite: 'Kohavi 1996 · 증례 1건' }
+    ],
+    sign: '<b>입술은 마비됐는데 전치가 아픔</b> → IANB 반복 말고 부신경지배를 의심.'
+  },
+  'man-pm': {
+    arch: 'man', name: '하악 소구치', sub: 'IAN · 이공',
+    std: { nerve: '하치조신경 (Inferior Alveolar Nerve, IAN)', note: '도식: 이신경(Mental nerve)은 이공에서 나와 연조직만 지배 — 치아는 아님.' },
+    routes: [
+      { nm: '이신경·절치신경 차단 (MINB)이 대안', g: 'high',
+        txt: '증상성 비가역적 치수염(SIP) 소구치에서 MINB 성공률 최대 93%, IANB와 통계적 차이는 없으나 발현이 빠르고 주사 통증이 적음 (RCT 5편).',
+        cite: 'Alsharif 2026 · SR' },
+      { nm: '악설골근신경 부가지배', g: 'low',
+        txt: '전치·소구치 쪽 잔여 감각의 해부학적 후보.',
+        cite: 'Stein 2007 · 내러티브 리뷰' }
+    ],
+    sign: '<b>IANB 후에도 소구치 통증</b> → 이공 부위 MINB로 보충하는 선택지.'
+  },
+  'man-mol': {
+    arch: 'man', name: '하악 대구치', sub: 'IAN',
+    std: { nerve: '하치조신경 (IAN) — 하치조신경전달마취(IANB)', note: '도식: IAN이 모든 하악 치아 지배. 협측 연조직은 장협신경(Long buccal nerve)이지만 도식에선 "기타 분지"로만 표시.' },
+    routes: [
+      { nm: '후구치관 (Retromolar Canal, RMC)', g: 'mid',
+        txt: 'CBCT 1,340측 중 16.12%에서 관찰. 부가 신경섬유 포함 — 후구치부에만 감각이 남는 실패의 원인.',
+        cite: 'Filo 2015 · 후향적 CBCT' },
+      { nm: '경부신경총 — 횡경부신경 (Transverse Cervical Nerve, C2–C3)', g: 'mid',
+        txt: '삼차신경이 아닌 경추 신경이 후방 하악을 지배. 사체 2례 중 1례에서 확인. SR 44편은 "그럴듯하나 근거 저등급"으로 정리.',
+        cite: 'Lin 2013 · 사체 / Kim 2016 · SR(저등급)' },
+      { nm: '악설골근신경', g: 'low',
+        txt: 'IAN 분지점이 개인마다 달라 IANB 범위를 벗어남.',
+        cite: 'Stein 2007 · 내러티브 리뷰' },
+      { nm: '장협신경 (Long buccal nerve) — 협측 연조직', g: 'high',
+        txt: '하악 제3대구치 수술 RCT에서 IANB 후 장협신경 재차단 23.3%, 치주인대 내 단일치아마취(STA) 후 50%.',
+        cite: 'Ramanathan 2023 · RCT' }
+    ],
+    sign: '<b>입술 마비 + 후구치부만 아픔</b> → RMC 의심, 국소 보충 침윤. <b>입술 마비 + 넓게 아픔</b> → Gow-Gates 등 더 근위부 차단.'
+  }
+};
+
+/* 화면 배치: 대구치 · 소구치 · 전치 */
+const LAYOUT = { max: ['max-mol', 'max-pm', 'max-ant'], man: ['man-mol', 'man-pm', 'man-ant'] };
+
+let cur = 'man-mol';
+function renderArches() {
+  for (const a of ['max', 'man']) {
+    const el = document.getElementById('arch-' + a);
+    el.innerHTML = LAYOUT[a].map(k => {
+      const r = REGIONS[k];
+      const dots = r.routes.map(x => `<i style="background:${G[x.g]}"></i>`).join('');
+      return `<button class="region" data-k="${k}" aria-pressed="${k === cur}">${r.name.replace('상악 ', '').replace('하악 ', '')}<small>${r.sub}</small><span class="dots">${dots}</span></button>`;
+    }).join('');
+  }
+  document.querySelectorAll('.region').forEach(b => b.onclick = () => { cur = b.dataset.k; renderArches(); renderDetail(); });
+}
+function renderDetail() {
+  const r = REGIONS[cur];
+  document.getElementById('detail').innerHTML = `
+    <h2 class="region-title">${r.name}</h2>
+    <div class="compare">
+      <div class="col std"><h3>도식이 말하는 것 — 표준 경로</h3>
+        <div class="std-box"><b>${r.std.nerve}</b><p>${r.std.note}</p></div></div>
+      <div class="col var"><h3>실제로 마취를 놓치는 경로</h3>
+        ${r.routes.map(x => `<div class="route ${x.gap ? 'gap' : ''}">
+          <span class="ev"><span class="dot" style="background:${G[x.g]}"></span>${GL[x.g]}</span>
+          <div class="nm">${x.nm}</div><p>${x.txt}</p><div class="cite">${x.cite}</div></div>`).join('')}
+      </div>
+    </div>
+    <div class="sign">진료실 신호 — ${r.sign}</div>`;
+}
+
+/* ② TRIAGE */
+const TREE = {
+  start: { q: '어느 악궁인가요?', o: [['하악', 'm1'], ['상악', 'x1']] },
+  m1: { q: 'IANB 후 입술(아랫입술)이 마비됐나요?', o: [['마비 없음', 'R_tech'], ['마비됨 — 그런데 치아가 아픔', 'm2'], ['치아는 괜찮은데 협측 잇몸이 아픔', 'R_buccal']] },
+  m2: { q: '아픈 범위는?', o: [['후구치부에 국한', 'R_rmc'], ['대구치~넓은 범위', 'R_wide'], ['전치·소구치', 'R_ant']] },
+  x1: { q: '어디가 아픈가요?', o: [['구개측 잇몸·점막', 'R_palatal'], ['치아 자체 (협측 침윤 후)', 'R_maxtooth']] },
+  R_tech: { t: '술기 실패 — IAN 자체가 안 잡힘', p: ['입술 마비가 없으면 부신경지배를 따지기 전에 주입 위치·바늘 편향부터 점검.', '재주사 또는 Gow-Gates 차단으로 전환.'], c: 'Malamed 2011 · Haas 2011 (내러티브 리뷰)' },
+  R_buccal: { t: '장협신경 (Long buccal nerve) 누락', p: ['IAN은 협측 연조직을 지배하지 않음 — 도식에 "기타 분지"로만 나오는 신경.', '하악 제3대구치 수술에서 IANB 후에도 23.3%가 장협신경 재차단을 받음.'], c: 'Ramanathan 2023 · RCT' },
+  R_rmc: { t: '후구치관 (RMC) 의심', p: ['CBCT에서 16.12% 관찰, 부가 신경섬유 포함.', '반복 IANB보다 후구치부 국소 보충 침윤.'], c: 'Filo 2015 · 후향적 CBCT' },
+  R_wide: { t: '악설골근신경 또는 경부신경총 부가지배', p: ['입술이 마비됐다면 IAN은 잡힌 것 — 반복 IANB로는 해결 안 됨.', 'Gow-Gates(더 근위부 차단) 또는 보충주사. 개구 제한이면 Akinosi-Vazirani 폐구위 차단.', '주의: 각 경로가 실패에 얼마나 기여하는지는 저등급 근거(Kim 2016 SR).'], c: 'Stein 2007 · Lin 2013 · Kim 2016 SR · Haas 2011' },
+  R_ant: { t: '악설골근신경 부가지배 / 전치 고실패 부위', p: ['측절치 IANB 실패율 최대 81% 보고.', '소구치라면 이신경·절치신경 차단(MINB)이 보충·대안 — SR에서 성공률 최대 93%, 발현 빠름.'], c: 'Malamed 2011 · Stein 2007 · Alsharif 2026 SR' },
+  R_palatal: { t: '구개측 마취 누락 — 도식의 빈칸 + 대구개공 위치', p: ['도식은 치아만 그리고 구개측 신경(대구개신경·비구개신경)은 생략 — 우선 구개측 침윤 추가.', '대구개공은 제3대구치 맞은편이 63.9%로 가장 흔함 (정중봉합에서 15.9 mm, 치조정에서 3.0 mm). 제2대구치 기준으로 찾으면 빗나갈 수 있음.', '부구개공이 흔함(전방 73.53%, 후방 14.71%) — 주된 구멍을 잡아도 일부 감각이 남을 수 있음.', '장치 선택은 환자 불안도에 따라 — 통증 차이는 임상적으로 의미 없음(5개 장치 RCT).'], c: 'Tomaszewska 2014 SR+MA · Marzook 2021 CBCT · Küçükkurt 2026 RCT' },
+  R_maxtooth: { t: '침윤 부위 재검토 — MSA는 절반 가까이 없다', p: ['상악은 협측 침윤으로 대구치까지 충분: PSA 블록과 통증·보충마취율 동등(RCT n=150).', 'MSA는 해부 연구에서 37~57%에서만 존재 — 소구치가 덜 들으면 ASA·PSA 가지가 대신 지배하는 경우를 생각하고 침윤 위치를 옮김.', '제1대구치는 PSA가 100% 기여, MSA는 있을 때 28%만 기여 — PSA 후 근심 쪽 잔여 감각은 일부 환자에서만 MSA 몫.', '전치~소구치 구개 단일 주사(AMSA) 성공률 71.5% — 대안이지만 대조군 없는 근거.'], c: 'Jain 2025 RCT · Heasman 1984 · Carsolio Díaz 1989 · Loetscher 1988 · Chourasia 2022' }
+};
+let path = [];
+function renderTri(node = 'start') {
+  const n = TREE[node];
+  const box = document.getElementById('tri');
+  document.getElementById('crumbs').textContent = path.length ? path.join(' → ') : '질문에 답하면 의심 경로를 좁혀 줍니다.';
+  if (n.q) {
+    box.innerHTML = `<p class="q">${n.q}</p><div class="opts">${n.o.map(([l, nx]) => `<button class="opt" data-nx="${nx}" data-l="${l}">${l}</button>`).join('')}</div>`;
+    box.querySelectorAll('.opt').forEach(b => b.onclick = () => { path.push(b.dataset.l); renderTri(b.dataset.nx); });
+  } else {
+    box.innerHTML = `<div class="result"><h4>${n.t}</h4>${n.p.map(x => `<p>· ${x}</p>`).join('')}<p style="font-size:12px;color:var(--ink3);margin-top:8px">${n.c}</p></div><button class="reset">처음부터 다시</button>`;
+    box.querySelector('.reset').onclick = () => { path = []; renderTri(); };
+  }
+}
+
+/* ③ FIX TABLE */
+const FIX = [
+  ['악설골근신경', '"운동신경"으로 분류돼 감각 경로로 안 그림', 'Gow-Gates(근위부) 또는 보충주사', 'low', 'Stein 2007 · Haas 2011'],
+  ['경부신경총 (횡경부신경)', '삼차신경 계통이 아니라 도식 범위 밖', 'Gow-Gates·보충주사 (기여도는 불확실)', 'mid', 'Lin 2013 · Kim 2016 SR'],
+  ['후구치관 (RMC)', '하악관의 변이 분지', '후구치부 국소 보충 침윤', 'mid', 'Filo 2015'],
+  ['장협신경', '치아가 아닌 연조직 신경', '장협신경 차단 추가', 'high', 'Ramanathan 2023'],
+  ['절치신경 영역 (소구치·전치)', 'IANB로 원거리에서 잡으려 함', '이신경·절치신경 차단(MINB)', 'high', 'Alsharif 2026 SR'],
+  ['대구개공 위치', '치아 중심 도식이라 구개측 생략', '제3대구치 맞은편 기준으로 구개 침윤', 'high', 'Tomaszewska 2014 SR+MA'],
+  ['부구개공', '이름 붙은 구멍만 교육', '구개측 잔여 감각 시 국소 보충', 'mid', 'Marzook 2021'],
+  ['비구개신경', '치아 중심 도식이라 생략', '전치 구개측 침윤', 'none', '마취 효과 근거 미보유'],
+  ['MSA 결손 (43~63%)', '도식에 "없을 수 있음"으로만 표기', '침윤 부위 조정 또는 AMSA', 'mid', 'Heasman 1984 · Carsolio Díaz 1989 · Chourasia 2022'],
+  ['제1대구치 MB 뿌리', '"MB 뿌리=MSA"로 단순화', 'PSA/협측 침윤이 기본, 잔여 시 근심 보충', 'mid', 'Loetscher 1988'],
+  ['PSA 블록 부작용', '—', '상악 대구치는 협측 침윤이 동등·더 안전', 'high', 'Jain 2025']
+];
+function renderFix() {
+  document.getElementById('fixbody').innerHTML = FIX.map(([a, b, c, g, d]) =>
+    `<tr><td><b>${a}</b></td><td>${b}</td><td>${c}</td><td><span class="dot" style="background:${G[g]}"></span>${d}</td></tr>`).join('');
+}
+
+document.querySelectorAll('.tab').forEach(t => t.onclick = () => {
+  document.querySelectorAll('.tab').forEach(x => x.setAttribute('aria-selected', x === t));
+  document.querySelectorAll('.panel').forEach(p => p.classList.toggle('on', p.id === 'p-' + t.dataset.p));
+});
+renderArches(); renderDetail(); renderTri(); renderFix();
+</script>
+</body>
+</html>
