@@ -6056,3 +6056,4 @@ tags: []
 
 - [[bone-regeneration/ridge-preservation/irinakis-2007-preserving-socket-dimensions-bone-grafting]] — 무판막 소켓 보존 기법 설명(2007, 증례 1례): periotome 발치 + 소 유래 이종골 + 흡수성 막 + 유리치은이식편 소켓 실, 지연 식립 전제(대기 4–6개월 이상); 측정 결과 없음, 3개월 시 협측 윤곽·치간유두 유지(정성)
 - [[immediate-implant/matarasso-2009-dimensional-ridge-alterations-following-immediate]] — 대구치 발치와 즉시식립+GBR(Bio-Oss+Bio-Gide) 6개월 재진입 전향 코호트(n=12): 생존율 100%, 내측 간극(IC-I) 전부 0 mm 충전(P<0.001)이나 외측 협측벽 감소(EC-I 5.58→3.25 mm), 초기 협측벽 1 mm→잔존 2.50 mm vs 2 mm→4.00 mm (P<0.05)
+- [[immediate-implant/esthetic-soft-tissue/saito-2018-flapless-postextraction-platform-switch-soft-tissue-thickness]] — 즉시식립+즉시임시수복 전향적 4군(56명; Non-PS/BG·Non-PS/PS/BG·PS): 플랫폼스위칭군이 12개월 협설 폭 +0.20~+0.94 mm(비PS −0.07~−0.84 mm), 2 mm 하방 연조직 두께 3.50–3.60 vs 1.96–2.37 mm; 골이식 효과는 비유의, 생존율 전군 100%; 임플란트 브랜드 상이·Dentium 후원·박형 biotype 이식 편향
