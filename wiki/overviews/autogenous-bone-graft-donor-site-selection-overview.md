@@ -129,6 +129,10 @@ Advantages specific to this site: no donor-site restoration is required (non-loa
 
 **Thread 5 — Donor-site morbidity, not survival, is often the deciding factor for the patient.** Across this evidence set, implant survival differences between donor sites are real but modest in absolute terms (a few percentage points at most timepoints, larger at 24 months); the morbidity gap (systemic gait/sensory effects for iliac crest vs near-zero morbidity for tuberosity/retromolar/repurposed-byproduct sources) is often the more clinically meaningful axis for informed consent and patient preference.
 
+## Related Overviews
+
+- [[overviews/bone-regeneration-biologic-cell-hormone-adjuncts-overview]] — 골재생 보조제 — 생물학적 제제·세포·호르몬·물리 자극 종합 (Biologic, Cell, Hormone & Physical Adjuncts in Alveolar Bone Regeneration) (synthesizes 3 newer papers that point to this page)
+
 ## Related Papers
 
 - [[bone-regeneration/mckenna-2022-autogenous-bone-graft-site-implant-survival]] — SR+MA (23 studies): intraoral vs iliac crest graft implant survival across 5 timepoints; establishes the donor-site hierarchy (Axis 1)
