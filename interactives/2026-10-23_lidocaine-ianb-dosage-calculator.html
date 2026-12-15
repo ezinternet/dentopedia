@@ -15,6 +15,10 @@ source_wiki:
   - wiki/local-anesthesia/paladugu-2026-lidocaine-adrenaline-systemic-effects-extraction.md
   - wiki/local-anesthesia/hamad-2025-buffered-lidocaine-infiltration-extraction-rct.md
   - wiki/local-anesthesia/jain-2025-psa-buccal-infiltration-maxillary-molar-extraction.md
+  - wiki/local-anesthesia/becker-2012-local-anesthetics-pharmacological-considerations.md
+updated: 2026-12-15
+notes: |
+  updated 2026-12-15: 감각이상 7.3× 출처를 Gong 2026 → Becker 2012(Garisto 자발보고 248례 인용)로 정정, '인과 미확정·RCT 검출력 없음'(Gong 2026 Limitations) 단서 추가; Gong 신경차단 성공률 RR 1.06에 GRADE Low, 지속시간 +53.63분에 I² 96% 표기; '인트라인트라리거먼트' 오타 정정
 ---
 -->
 <script>
@@ -23,7 +27,7 @@ source_wiki:
   var HK='_cr_h_2026_10_23_lidocaine_ianb_dosage_calcula';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261121-v1';
+  const PAGE_VERSION='20261215-v1';
   var VK='_cr_v_2026_10_23_lidocaine_ianb_dosage_calcula';
   try{
     var sv=localStorage.getItem(VK);
@@ -519,7 +523,7 @@ h1 {
         <tr>
           <td>성공률 (하악신경차단, IANB)</td>
           <td>기준 (78.6%<br><span style="font-size:10px">건강 성인, Panya 2025</span>)</td>
-          <td>동등 상대위험도 (RR) 1.06 유의차 없음 (NS)<br><span style="font-size:10px">(Gong 2026 메타분석, MA)</span></td>
+          <td>동등 상대위험도 (RR) 1.06 유의차 없음 (NS)<br><span style="font-size:10px">(Gong 2026 메타분석, MA · 확실성 낮음, GRADE Low)</span></td>
           <td>91.2% 유의차 없음 (NS)<br><span style="font-size:10px">(Panya 2025, 소규모)</span></td>
         </tr>
         <tr>
@@ -531,13 +535,13 @@ h1 {
         <tr>
           <td>지속 시간</td>
           <td>기준 (~214분)</td>
-          <td>+53.63분 (High 근거)</td>
+          <td>+53.63분 (GRADE High · 이질성 I² 96%)</td>
           <td>~234분 (유의차 없음, NS)</td>
         </tr>
         <tr>
           <td>감각이상 위험</td>
           <td><span class="badge b-safe">낮음</span></td>
-          <td><span class="badge b-danger">7.3× 높음 (하악신경차단, IANB)</span></td>
+          <td><span class="badge b-danger">보고 신호 7.3× (하악신경차단, IANB)</span><br><span style="font-size:10px">Becker 2012 인용 Garisto 자발보고 248례 · 인과 미확정</span></td>
           <td><span class="badge b-info">유사</span></td>
         </tr>
         <tr>
@@ -583,11 +587,11 @@ h1 {
           </tr>
           <tr>
             <td><strong>감각이상 위험</strong></td>
-            <td>아티카인 <span class="badge b-danger">7.3× 높음</span> (4% 고농도)<br><span style="font-size:11px;color:var(--muted)">Gong 2026</span></td>
+            <td>아티카인 <span class="badge b-danger">보고 신호 7.3×</span> (4% 고농도)<br><span style="font-size:11px;color:var(--muted)">Becker 2012 (Garisto 미국 자발보고 248례 인용) — 보고 비율이지 발생률이 아님. RCT는 희귀 부작용 검출력이 없어 인과 미확정 (Gong 2026 한계)</span></td>
           </tr>
           <tr>
             <td><strong>실패 시 프로토콜</strong></td>
-            <td>완충 침윤 보충 · 인트라인트라리거먼트 · 변형 차단<br>약제 전환보다 <strong>프로토콜 수정</strong>이 핵심 (Li 2025 SR+MA)</td>
+            <td>완충 침윤 보충 · 치주인대내 주사 (Intraligamentary Injection) · 변형 차단<br>약제 전환보다 <strong>프로토콜 수정</strong>이 핵심 (Li 2025 SR+MA)</td>
           </tr>
         </tbody>
       </table>
@@ -629,7 +633,7 @@ h1 {
           </tr>
           <tr>
             <td><strong>약제 선택</strong></td>
-            <td><strong>2% 리도케인 선호</strong> — 아티카인과 통증 동등<br>아티카인: 이완절개 (Release Incision) 20.3% vs 12.3% (p&lt;0.05) · 지각이상 위험↑<br><span style="font-size:11px;color:var(--muted)">Gülnahar 2023 · Gong 2026</span></td>
+            <td><strong>2% 리도케인 선호</strong> — 아티카인과 통증 동등<br>아티카인: 이완절개 (Release Incision) 20.3% vs 12.3% (p&lt;0.05) · 지각이상 보고 신호 7.3× (인과 미확정)<br><span style="font-size:11px;color:var(--muted)">Gülnahar 2023 · Becker 2012 · Gong 2026 (통증 동등)</span></td>
           </tr>
           <tr>
             <td><strong>카풀 (carpule) 수 범위</strong></td>
@@ -647,13 +651,13 @@ h1 {
     </div>
 
     <p style="font-size:11px;color:var(--muted);margin-top:12px;padding-top:10px;border-top:1px solid var(--border)">
-      근거: Gülnahar 2023 · Jain 2025 · Hamad 2025 · Paladugu 2026 · Panya 2025 · Gong 2026 · Li 2025 — 모두 LLM-Wiki 인제스트 완료
+      근거: Gülnahar 2023 · Jain 2025 · Hamad 2025 · Paladugu 2026 · Panya 2025 · Gong 2026 · Li 2025 · Becker 2012 — 모두 LLM-Wiki 인제스트 완료
     </p>
   </div>
 </div>
 
 <div class="footnote">
-  <strong>근거 출처:</strong> Panya 2025 (BMC Oral Health, RCT n=62) · Gong 2026 (BMC Anesthesiol, MA 36 RCT) · Li 2025 (Front Dent Med, SR+MA 16 RCT) · Gülnahar 2023 (Med Oral, RCT n=577) · Jain 2025 (Oral Maxillofac Surg, RCT n=150) · Hamad 2025 (J Clin Exp Dent, RCT n=100) · Paladugu 2026 (Ann Afr Med, RCT n=110) · Moore 2008 · Karatassas 1993 · Neal 2018 미국 부위마취학회 (ASRA) · Bakır 2026 — 모두 LLM-Wiki 인제스트 완료. 이 계산기는 임상 보조 도구이며 의사 판단을 대체하지 않습니다.
+  <strong>근거 출처:</strong> Panya 2025 (BMC Oral Health, RCT n=62) · Gong 2026 (BMC Anesthesiol, MA 36 RCT) · Li 2025 (Front Dent Med, SR+MA 16 RCT) · Gülnahar 2023 (Med Oral, RCT n=577) · Jain 2025 (Oral Maxillofac Surg, RCT n=150) · Hamad 2025 (J Clin Exp Dent, RCT n=100) · Paladugu 2026 (Ann Afr Med, RCT n=110) · Becker 2012 (Anesth Prog, 약리 리뷰 — 감각이상 7.3× 출처) · Moore 2008 · Karatassas 1993 · Neal 2018 미국 부위마취학회 (ASRA) · Bakır 2026 — 모두 LLM-Wiki 인제스트 완료. 이 계산기는 임상 보조 도구이며 의사 판단을 대체하지 않습니다.
 </div>
 
 <script>
