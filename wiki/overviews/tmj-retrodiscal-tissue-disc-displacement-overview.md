@@ -143,6 +143,10 @@ Timing compounds it: Yuan's endpoint is **5 weeks** (early, adaptive), while Kak
 - **No outcome link.** Neither retrodiscal T2 nor adaptation status has been related to pain, function, or treatment response in any longitudinal study. Every clinical inference on this page is mechanism-to-practice reasoning, not outcome evidence.
 - **Alfaro's map is murine, 2D, and sex-imbalanced**, and it maps healthy joints only — how the retrodiscal nociceptor population changes *after* displacement (sprouting, sensitization, or neuronal input into the MC4/FB2 programme, which Yuan explicitly leaves open) is unstudied in both papers.
 
+## Related Overviews
+
+- [[overviews/tmj-functional-anatomy-structure-role-failure-overview]] — Overview: TMJ Functional Anatomy — What Each Structure Does, What Normal Looks Like, and How It Fails (synthesizes 5 newer papers that point to this page)
+
 ## Related Papers
 
 **Mechanics — what the tissue can and cannot do**
