@@ -1525,3 +1525,12 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-12-15 | ender-2019-accuracy-of-complete-and-partial | no-doi | IJCD 2019 paper PDF (Dentsply brochure copy) no DOI extracted from text; title/year/journal verified from PDF |
 | 2026-12-15 | papaspyridakos-2014-accuracy-of-implant-impressions | abstract-only | publisher landing page, built from abstract |
 | 2026-12-15 | weng-2000-contribution-of-the-periosteum-to-bone | abstract-only | publisher landing page, built from abstract |
+| 2026-12-15 | vacek-1994-dimensions-human-dentogingival-junction | no-doi | 1994 IJPRD has no DOI; doi: null, PMID 7928131 |
+| 2026-12-15 | vacek-1994-dimensions-human-dentogingival-junction | abstract-only | no PMC full text; built from PubMed abstract (biologic-width surveillance 2026-12-15) |
+| 2026-12-15 | schmidt-2013-biologic-width-dimensions-systematic-review | abstract-only | no PMC full text; built from PubMed abstract (biologic-width surveillance 2026-12-15) |
+| 2026-12-15 | jepsen-2018-workgroup3-consensus-supracrestal-tissue-attachment | abstract-only | no PMC full text; built from PubMed abstract (biologic-width surveillance 2026-12-15) |
+| 2026-12-15 | lanning-2003-surgical-crown-lengthening-biological-width | abstract-only | no PMC full text; built from PubMed abstract (biologic-width surveillance 2026-12-15) |
+| 2026-12-15 | hamasni-2019-supracrestal-tissue-reestablishment-crown-lengthening | abstract-only | no PMC full text; built from PubMed abstract (biologic-width surveillance 2026-12-15) |
+| 2026-12-15 | avila-ortiz-2026-supracrestal-tissue-height-periodontal-phenotype | abstract-only | no PMC full text; built from PubMed abstract (biologic-width surveillance 2026-12-15) |
+| 2026-12-15 | castelo-baz-2021-restoration-margin-supracrestal-attachment-dogs | abstract-only | no PMC full text; built from PubMed abstract (biologic-width surveillance 2026-12-15) |
+| 2026-12-15 | vacek-1994-dimensions-human-dentogingival-junction | source-data-issue | Gargiulo 1961 has no PubMed record — not ingested; its JE 0.97/CT 1.07/SD 0.69 values held only via hamasni-2017 PDF citation |
