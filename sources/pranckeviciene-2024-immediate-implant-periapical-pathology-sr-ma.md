@@ -44,6 +44,13 @@ PRISMA. PubMed/Cochrane/Embase etc. Risk of bias assessed. Random-effects meta-a
 ## 4. Key Results
 (본문 기반: 항생제 + 발치와 철저한 debridement 동반 시 감염치 IIP 생존율과 비감염치 IIP 생존율 차이 없음.)
 
+PDF re-read (2026-12-15, Rule #3):
+- Included: 6 controlled clinical studies (5 prospective RCTs + 1 prospective cohort); 271 patients (age 18–87), ~250 implants; follow-up 12 months to 5 years.
+- Implant survival 99.6% in both test (periapical pathology) and control sockets; one implant lost (poor oral hygiene, 3-year follow-up).
+- Keratinized mucosa width: no significant difference (MD 0.22, 95% CI −0.03 to 0.47, I²=0%).
+- Marginal bone level, plaque, bleeding on probing and gingival recession: no significant test–control difference at final follow-up in nearly all studies.
+- No statistical heterogeneity across studies (Q/df = 2.632/5).
+
 ## 5. Clinical Relevance
 만성 치근단 병변이라도 atraumatic 발치 + curettage + 항생제 prophylaxis 동반 시 즉시식립 적응증 가능. 단, acute 감염·purulent exudate·sinus 천공은 금기. 본 SR이 'periapical pathology = 절대 금기'라는 통념을 완화.
 
