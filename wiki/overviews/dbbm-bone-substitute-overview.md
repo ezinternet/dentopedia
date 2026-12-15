@@ -192,6 +192,10 @@ When choosing between large-granule (1–2 mm) and small-granule (0.25–1 mm) B
 
 Because bovine xenograft does not meaningfully resorb (Axis 1) and can trigger late complications years out (Inchingolo 2025: migration, chronic inflammation, oroantral communication, cyst formation at 2–13 years; GRADE-low but real), long-term safety belongs in the consent conversation and the material-choice logic — not just the short-term survival statistics. Practical stance: (a) for routine sinus/ridge augmentation with implant-survival as the goal, DBBM remains well-supported and the complication risk is low-incidence, so this does not change first-line use; (b) but disclose to the patient that the graft material is expected to persist long-term and that rare late complications are possible, and document this — the review explicitly calls for transparent risk communication and informed consent; (c) where a specific patient factor makes indefinite persistence undesirable (long life horizon, sinus/nasal-floor proximity with migration concern, patient preference for complete host-bone replacement or against animal-derived tissue), weigh a faster-turnover option — allograft (Abushama 2025, Rao 2026: interchangeable efficacy), porcine xenograft, or autogenous bone (the osteoinductive and long-term-safety gold standard, Schmitt 2013). Keep this calibrated: the complication evidence is GRADE-low and likely to look worse than reality only because efficacy is over-published (Proteus Phenomenon) — it is a reason for disclosure and individualized tie-breaking, not a reason to abandon DBBM.
 
+## Related Overviews
+
+- [[overviews/bone-regeneration-protocol-ladder]] — Bone Regeneration — ARP & GBR Protocol Ladder (synthesizes 5 newer papers that point to this page)
+
 ## Related Papers
 
 - [[bone-regeneration/chakar-2014-dbbm-bcp-platelet-lysate-rabbit]] — rabbit 6-week critical-size defect: BCP +70% new bone vs DBBM; APL adds no benefit to either
