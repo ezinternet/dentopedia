@@ -90,6 +90,10 @@ No single paper in this wiki tests the intersection — dense posterior-mandibul
 - The "cluster effect" host-factor hypothesis is descriptive, not tested — no paper in this wiki quantifies which systemic/genetic workup actually changes reimplantation outcomes.
 - Osseodensification's compaction mechanism is well-evidenced for **low-density (D3–D4)** bone primary-stability gain but has no D1-specific evidence in this wiki for thermal-injury reduction — do not extrapolate OD's low-density benefits to the dense-bone thermal problem without direct evidence.
 
+## Related Overviews
+
+- [[overviews/osteotomy-drilling-heat-determinants-irrigation-overview]] — Overview: Osteotomy Drilling Heat — Modifiable Determinants Ranked, and the Osseointegration Consequence (synthesizes 3 newer papers that point to this page)
+
 ## Related Papers
 
 - [[implants/osteotomy-thermal/chauhan-2018-biomechanical-factors-heat-generation-osteotomy]] — foundational multifactor heat-generation framework (anchor)
