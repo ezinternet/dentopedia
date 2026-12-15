@@ -15,20 +15,20 @@ tags: [navigation, category-index, overviews]
 > [!summary] 한국어 핵심요약
 > - **분야**: 종합
 > - **범위**: Synthesis pages spanning multiple categories
-> - **수록 논문**: 405편
+> - **수록 논문**: 406편
 
 ## Three-line Summary
 
 **Scope**: Synthesis pages spanning multiple categories
-**Indexed papers**: 405 papers in `wiki/overviews/`.
+**Indexed papers**: 406 papers in `wiki/overviews/`.
 
 ## 세줄요약
 
 **분야**: 종합
-**수록 논문**: 405편
+**수록 논문**: 406편
 **하위 카테고리**: 없음
 
-## Papers in this Category (405)
+## Papers in this Category (406)
 
 | Paper |
 |---|
@@ -248,6 +248,7 @@ tags: [navigation, category-index, overviews]
 | [[mandibular-third-molar-management-overview|Mandibular Third Molar — Impaction Pathology, Extraction Indication & Management (하악 사랑니 — 매복 병리·발치 적응증·관리 종합)]] |
 | [[masticatory-muscle-pain-evidence-synthesis-2026|Masticatory (Myogenous) Muscle Pain — 2026 Evidence Update Layer over the Existing TMD Ladders (24 SR/MA/NMA)]] |
 | [[masticatory-performance-measurement-overview|Masticatory Performance Is Not One Number — why the measurement instrument, not the material, decides what a 'chewing efficiency' claim means]] |
+| [[maxillary-anesthesia-innervation-variants-overview|Maxillary Anesthesia — Textbook Innervation vs Anatomic Variants, and What the Clinical Trials Say (상악 마취 — 교과서 신경지배 vs 해부학적 변이, 임상시험 근거)]] |
 | [[maxillary-molar-palatal-root-socket-iip|Maxillary Molar Immediate Implant — Palatal Root Socket Anchorage (Decision Synthesis)]] |
 | [[maxillary-sinus-incidental-cbct-pathology-overview|Overview: Incidental Maxillary Sinus Pathology on CBCT — Prevalence Spectrum, Antrolith Deep-Dive, and Implant/Sinus-Lift Triage]] |
 | [[mb2-detection-strategy|상악 대구치 MB2 탐지 전략 지도 — 인구집단별 유병률 × 탐지 기법 매트릭스]] |
