@@ -124,6 +124,10 @@ Chaniotis 2024 asks whether stents are necessary when microscope plus high-resol
 - Hand-file precurving is not discussed in any held paper.
 - McCabe 2012, Bastos 2018 and Vera 2023 pages are abstract-only.
 
+## Related Overviews
+
+- [[overviews/pulp-stones-clinical-overview]] — 치수결석 (Pulp Stones) 임상 종합 — 정의·분포·병인·검출·전신질환 연관·근관치료 함의 (synthesizes 4 newer papers that point to this page)
+
 ## Related Papers
 
 - [[endodontics/anatomy/giri-2025-calcified-canal-management-sr]] — stepwise non-surgical algorithm (CBCT → DOM/ultrasonics + EDTA → small-taper NiTi → guided → surgery)
