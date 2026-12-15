@@ -20,7 +20,7 @@ relations:
 ---
 
 > [!warning] Superseded (full) → [[immediate-implant/infected-socket/pranckeviciene-2024-immediate-implant-periapical-pathology-sr-ma]]
-> Pranckeviciene 2024 SR+MA (22 studies, with meta-analysis) supersedes this 2013-search SR (28 studies, no MA). For current clinical decisions use the 2024 update. (set 2026-07-05)
+> Pranckeviciene 2024 SR+MA (6 controlled studies of 22 full texts reviewed, with meta-analysis) supersedes this 2013-search SR (28 studies, no MA). For current clinical decisions use the 2024 update. (set 2026-07-05)
 
 ## Three-line Summary
 
