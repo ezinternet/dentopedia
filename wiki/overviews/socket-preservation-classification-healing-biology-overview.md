@@ -2,7 +2,7 @@
 title: "발치와 보존술(ARP) — 소켓 분류·해부 예측·치유 생물학 종합 (Socket Classification, Anatomical Predictors & Healing Biology)"
 authors: Synthesis (Damian Lee)
 year: 2026
-date: 2026-11-17
+date: 2026-12-15
 doi: N/A
 source: N/A
 category: overviews
@@ -30,6 +30,7 @@ relations:
 > - 세포·분자 수준(Kamath 2026, Mun 2024, Yin 2024): 두 편은 쥐 연구이고 한 편은 서술 고찰이라 ARP의 임상 효능 근거가 아니다. 특정 이식재나 PRF가 DDR2나 대식세포 TNF-α 경로로 작동한다는 근거로 인용하지 않는다. [확인]
 > - 분류 비교(Juodzbalys 2019 SR, 10편): 소켓 분류 6종 중 형태 변수를 모두 담는 것은 없었고, 심미부/비심미부 두 갈래 결정 나무가 제안되었다. 분류는 결손 형태만이 아니라 연조직과 식립 시기까지 함께 봐야 한다. [확인]
 > - [2026-11-17 신규] 단근 소켓 분류 재평가(Sabri 2022 SR, 13개 분류 + 신규 제안): 반복되는 형태 인자는 협측 골결손·인접면골·치은 퇴축·치은 표현형이나, **전신질환·흡연 등 환자 수준 인자는 거의 누락** — 형태 중심 분류(본 위키의 SRP 계열 포함)의 documented blind spot. 신규 분류는 형태+환자 인자를 결합. 초록전용이라 범주·검증 데이터는 전문 미확보. [[immediate-implant/anatomic-assessment/sabri-2022-single-rooted-extraction-socket-classification]] [확인]
+> - [2026-12-15 신규] 분류가 결과를 가르는가(Chang 2021, 후향 70명·임플란트 92개, 단일 술자): 연조직 퇴축과 골벽 파괴로 나눈 Chang Class I–IV(Elian 분류 변형)는 무판막 ARP 후 임플란트 생존을 가르지 못했다(전체 95.7%). 상악에서는 총 치료기간이 분류별로 달랐지만(Class III 중앙값 19.0 vs Class I 15.1개월, p=0.004), 다변량에서는 분류가 빠지고 식립 부위와 치주염 원인 발치만 남았다. 손상이 큰 분류는 치주염 발치가 많아 두 요인이 겹친다(상악 Class III 82%, Class I 17%). 이 하위 종합이 다루는 분류 논문 중 분류를 임플란트 결과까지 추적한 것은 이 한 편이고, 그 답은 "생존은 아니고 소요기간은 교란을 못 벗어남"이다. [확인]
 > - 순측 벽이 더 흡수되는 구조적 이유(Ulm 2022, 기술 보고 1례): 상악 전치부 순측 다발골은 피질판과 융합되어 뒤에 해면골이 없고, 구개측은 해면골 칸이 있다. 구개·설측에 <1 mm 버로 6–10개 천공해 골수 접근을 여는 방법을 제안했으며, 순측 벽은 뚫을 해면골이 없어 제외한다. 임상 효과는 검증되지 않았다. [확인]
 > - 세포 공급원(Yuan 2018, 생쥐 계보 추적): 발치와 골형성의 주 공급원은 다발골에 붙은 치주인대 잔존부의 Wnt 반응성 전구세포였다. 국소 리포솜 WNT3A 1회가 치유 속도를 2배로 높였다. 다발골 보존이 세포 저장소 보존이기도 하다는 기전 근거다. [확인]
 > - 무부하 미니스크류(Jahanbin 2023, 비글 12마리): 즉시 식립이 대조보다 수직 높이를 조금 더 지켰다(12.1 vs 11.7 mm, p=0.02). 폭은 변화가 없었고 차이는 0.4 mm다. [확인]
@@ -38,13 +39,13 @@ relations:
 ## Three-line Summary
 
 This sub-overview holds the socket-classification and healing-biology axes of the parent ARP synthesis: the ST classification, CBCT concavity predictors, bundle-bone loss, the collagen-plug mechanism, and the preclinical cellular layer.
-ARP yields the most in thin-intact or fenestrated sockets (ST1B and ST2), and graft resorption is predicted by defect geometry rather than demographics.
+ARP yields the most in thin-intact or fenestrated sockets (ST1B and ST2), and graft resorption is predicted by defect geometry rather than demographics; the one classification paper here that tracked implant outcomes (Chang 2021) found no survival difference across classes, and its treatment-time difference was explained by site and periodontitis.
 The collagen plug protects by early clot stabilization rather than by maintaining space, so its value is exhausted within two weeks and the mouse studies add no clinical efficacy evidence.
 
 ## 세줄요약
 
 이 하위 종합은 모체 ARP 종합의 소켓 분류와 치유 생물학 축을 담는다: ST 분류, CBCT 오목 예측 지표, 번들골 소실, 콜라겐 플러그 기전, 전임상 세포 수준 연구.
-ARP는 협측골이 얇지만 온전하거나 열창이 있는 소켓(ST1B, ST2)에서 이득이 가장 크고, 이식재 흡수는 환자 특성이 아니라 결손 기하가 예측한다.
+ARP는 협측골이 얇지만 온전하거나 열창이 있는 소켓(ST1B, ST2)에서 이득이 가장 크고, 이식재 흡수는 환자 특성이 아니라 결손 기하가 예측한다. 여기서 분류를 임플란트 결과까지 추적한 한 편(Chang 2021)에서 생존율은 분류별 차이가 없었고, 치료기간 차이는 식립 부위와 치주염으로 설명됐다.
 콜라겐 플러그는 공간 유지가 아니라 초기 혈병 안정화로 보호하므로 가치가 2주 안에 소진되며, 쥐 연구는 임상 효능 근거를 더하지 않는다.
 
 ## Scope
@@ -82,6 +83,24 @@ In 28 patients undergoing delayed anterior maxillary implant + simultaneous GBR 
 The biologic logic: deeper BCD provides a tent-effect mechanical support that reduces membrane collapse; narrower BCA (more contained defect geometry) limits graft dispersal under soft tissue pressure. Both effects are independent of patient demographics, implant brand, or material — only geometry counts.
 
 These thresholds complement the ST system: ST1B/ST2 sites with favorable BCD and BCA morphology can reasonably be managed with simpler ARP without expecting disproportionate graft loss.
+
+#### Does a Socket Class Predict the Implant Outcome? (Chang et al. 2021)
+
+The classifications above assign a technique to a socket. Among the classification papers synthesized here, Chang 2021 is the only one that follows a classified cohort through to the implant and asks whether the class itself predicts the result. One surgeon treated 70 patients (92 implants) with flapless ARP and graded sockets by a modified Elian system that, unlike ST, also grades the soft tissue: Class I intact; II bone-wall loss with intact soft tissue; III soft-tissue recession ≤5 mm; IV recession >5 mm.
+
+| Outcome | Finding |
+|---|---|
+| Implant survival | 95.7% overall (4 failures); no difference by class |
+| Maxillary total treatment time, median | I 15.1 · II 15.9 · III 19.0 · IV 14.0 months (p=0.004) |
+| Mandibular total treatment time | No significant class difference (p=0.086) |
+| Periodontitis as extraction cause, maxilla | I 16.7% · II 31.3% · III 82.1% · IV 66.7% (p<0.001) |
+| Bone re-grafting at placement, mandible | Class II 92.9% vs Class I 33.3% (p=0.005) |
+| Multivariable predictors of treatment time | Upper molar +4.06 mo, upper non-molar +5.82 mo, periodontitis +2.08 mo; socket class not retained |
+
+What this adds to Axis 1:
+- **A class is a planning label, not yet a prognostic factor.** Survival did not separate by class, and the maxillary time difference disappeared once site and periodontitis were modelled. In this cohort, sockets damaged enough to need a higher class were mostly sockets lost to periodontitis, so the two cannot be pulled apart.
+- **Damaged sockets cost time and a second graft, not the implant.** In the mandible, Class II sites needed re-grafting at placement far more often than intact sockets. This matches the parent overview's consent framing (ARP reduces but does not remove later augmentation; Fischer 2022).
+- **Limits.** Retrospective, one surgeon, Class IV had 3 implants in each jaw, graft materials differed by class, and the paper contradicts itself on which maxillary pairwise comparisons were significant (Results/table say II and III vs IV; Abstract/Discussion say vs I). It does not test the ST system directly.
 
 ---
 
