@@ -127,6 +127,10 @@ Decision logic in prose:
 - **C/I ratio thresholds** are not quantified across these syntheses; Torres-Alemany 2020 shows *no* significant C/I effect on loss/MBL but does not derive an actionable cutoff, so the load-based gate above is still inference, not a pooled threshold.
 - **Isolated short single crowns** carry a distinct long-term survival caveat (Xu 2020, RR 0.94 at long-term) that the sinus-focused SR/MAs do not capture — splinting effects on short-implant durability remain under-pooled.
 
+## Related Overviews
+
+- [[overviews/severe-atrophy-graftless-rehabilitation-ladder]] — Overview: Severe Jaw Atrophy — the Graftless Rehabilitation Ladder (숏·경사·관골·골막하 임플란트) (synthesizes 3 newer papers that point to this page)
+
 ## Related Papers
 - [[implants/short-narrow/ravida-2024-short-compared-dental-implants-different]] — 신규 2026-10-28: scenario-stratified RCT SR+MA with TSA/GRADE; sinus-lift, native-bone and full-arch scenarios moderate–high certainty, 4–5 mm and mandibular VRA insufficient.
 - [[implants/short-narrow/ravida-2019-meta-analysis-randomized-clinical-trials]] — 신규 2026-10-28: earlier RCT meta-analysis, cautious equivalence in selected cases.
