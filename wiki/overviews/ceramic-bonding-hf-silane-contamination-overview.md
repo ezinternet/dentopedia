@@ -237,6 +237,10 @@ All nine studies in this overview address **silica-based ceramics** (feldspathic
 
 ---
 
+## Related Overviews
+
+- [[overviews/zirconia-material-clinical-overview]] — 치과용 지르코니아 — 재료과학·세대분류·생존율·LTD·파절수리 종합 (synthesizes 3 newer papers that point to this page)
+
 ## Related Papers
 
 
