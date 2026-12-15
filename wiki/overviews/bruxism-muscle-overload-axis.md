@@ -180,6 +180,7 @@ Clinical takeaway: for implant patients with bruxism, use splint as first-line p
 - [[overviews/tmd-management-evidence-ladder]] — TMD 치료 위계(이 페이지는 하류 ①의 깊이)
 - [[overviews/implants-clinical-decision-ladder]] — bruxer 임플란트 설계
 - [[overviews/zirconia-types-clinical-selection]] — 하류 ② 보철 재료 선택
+- [[overviews/implant-occlusion-loading-biomechanics-overview]] — 임플란트 교합 — 교합양식·접촉변화·과부하 생역학 종합 (synthesizes 8 newer papers that point to this page)
 
 확신도 등급:
 - 인과축 모형 = [미검증] (병태생리 통합; 개별 link는 근거 등급 상이)
