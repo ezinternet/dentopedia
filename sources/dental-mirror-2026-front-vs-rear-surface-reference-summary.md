@@ -46,6 +46,8 @@ PubMed에는 두 미러를 직접 비교한 임상연구가 없어서, 근거가
 
 **Comparison table (document's own synthesis)**
 
+*Provenance: (Table, PDF p.1) — unnumbered comparison table under Figure 1; reflection-path concept from (Figure 1, PDF p.1).*
+
 | | Rear surface (plain) | Front surface (FS) |
 |---|---|---|
 | Reflections | 2 — ghost image | 1 — single image |
@@ -54,6 +56,8 @@ PubMed에는 두 미러를 직접 비교한 임상연구가 없어서, 근거가
 | Main use | Teaching/practice, low-cost replacement | Diagnosis, restoration, microscope dentistry, intraoral photography |
 
 **Source 1: Dental Update technique tips**
+
+*Provenance: (Results — 자료 1, PDF pp.1–2), sections 분류 / 관리 / 기타.*
 - Sizes: #0 = 14 mm, each number +2 mm; #4 and #5 most used clinically.
 - RS: scratch-resistant but distortion and ghost image; flat RS gives a sharper image than concave; concave magnifies but distorts.
 - FS: single reflection, accurate image; rhodium-plated is typical. Multilayer metal-oxide "crystal (HD)" FS mirrors are said to be brighter than rhodium but more damage-prone.
@@ -62,12 +66,16 @@ PubMed에는 두 미러를 직접 비교한 임상연구가 없어서, 근거가
 - Clinical uses: transillumination for proximal caries and cracks; two mirror handles to check mobility; mirror sticking to mucosa suggests dry mouth; fogging at a sinus perforation site suggests oro-antral communication.
 
 **Source 2: manufacturer (claims, no data)**
+
+*Provenance: (Results — 자료 2, PDF p.2).*
 - Rhodium coating on the glass front → single reflection (contrasted with RS's weak double image).
 - Reflectance about 90% relative to silver.
 - Withstands all common disinfection and sterilisation methods including acidic cleaners (no data given).
 - #4 = 22 mm, #5 = 24 mm, cone-socket (CS) fitting; wide shank aids cheek retraction; no weld seam to trap debris (claimed).
 
 **Source 3: Isozaki 2024 (abstract)**
+
+*Provenance: (Results — 자료 3, PDF p.2); the document itself read the Isozaki paper at abstract level only.*
 - Background: microscope dentistry uses FS mirrors to avoid ghost images, but most commercial FS mirrors use rare-metal coatings (costly, less durable).
 - Compared reflectance of several commercial FS mirrors; developed a mirror without rare metals with mean reflectance 99% over 400–700 nm.
 - Abstract does not name the products, instruments or durability test results, so the durability claim in the title cannot be checked from the abstract.
