@@ -79,7 +79,7 @@ This 2002 study is the **origin of all GLYMATRIX clinical evidence**:
 | 2011 | Friedmann | Ossix Plus | Superiority over non-CL membrane in lateral augmentation |
 | 2012 | Cook & Mealey | Cross-linked sponge + Ossix Plus | Superior socket preservation (47% vs 33% bone) |
 | 2019 | Smidt | Ossix Volumax | 1.5-2mm thick scaffold for lateral ridge, no bone graft |
-| 2023 | Canullo | OSSIX Bone | HA/collagen sponge for sinus lift, complete ossification |
+| 2023 | Canullo | OSSIX Bone | HA/collagen sponge for transcrestal sinus lift; ISQ 62→77, no histology reported |
 | 2025 | Baggio | Ossix Plus | Preclinical superiority vs Bio-Gide at 60 days (BV 17 vs 8 mm³) |
 
 Note: Sandu Pitaru (Datum Dental co-founder, Ossix developer) is co-author of this landmark paper — confirming the laboratory-to-clinic lineage.
