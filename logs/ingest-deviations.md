@@ -1534,3 +1534,6 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-12-15 | avila-ortiz-2026-supracrestal-tissue-height-periodontal-phenotype | abstract-only | no PMC full text; built from PubMed abstract (biologic-width surveillance 2026-12-15) |
 | 2026-12-15 | castelo-baz-2021-restoration-margin-supracrestal-attachment-dogs | abstract-only | no PMC full text; built from PubMed abstract (biologic-width surveillance 2026-12-15) |
 | 2026-12-15 | vacek-1994-dimensions-human-dentogingival-junction | source-data-issue | Gargiulo 1961 has no PubMed record — not ingested; its JE 0.97/CT 1.07/SD 0.69 values held only via hamasni-2017 PDF citation |
+| 2026-12-16 | koppolu-2026-ctg-vs-xenogeneic-multiple-recession-sr-ma | supersession-judgment | Overlaps pranckeviciene-2025 (4 trials contained); no supersession: scope differs (CAF-only XCM 12mo vs 16 RCT XCM+P-XADM), same direction; paper text internally inconsistent (CRC/GT) |
+| 2026-12-16 | tavelli-2025-collagen-matrix-rhpdgf-root-coverage-3yr-rct | source-data-issue | Paper internally inconsistent: abstract/Discussion say 30 original participants, Results say 39 completed 6 months; 26 analysed |
+| 2026-12-16 | zhu-2025-vista-gingival-recession-sr-ma | source-data-issue | Paper internally inconsistent: 226 pts/526 teeth (abstract) vs 266/536 (Results); single-arm pre-post pooling |
