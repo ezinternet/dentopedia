@@ -138,7 +138,17 @@ COSMETIC_SUBJECT_RE = re.compile(
     r"|title to (exact )?PubMed original"
     r"|follow first-author stem renames?"
     r"|link \d+ sibling overview"
-    r"|stale self-reported paper count)",
+    r"|stale self-reported paper count"
+    # 같은 스윕의 표기 변형 4종 (2026-12-15 2차, 221건 중 유형별 15건씩 45건 diff 실측):
+    # ① "fix N stale frontmatter source paths" — sources: 목록의 하위폴더 경로만 교체,
+    # ② "correct self-reported paper count/composition"·"recount self-reported paper total"
+    #    — "N편 종합" 수치와 구성 설명(이미 연결된 논문 이름 나열)만 바뀌고 임상 수치는
+    #    그대로(예: PFM 98.3%·Zr 97.5% 전후 동일), ③ "follow publication-year /
+    #    first-author / ulm/chanquini year renames" — [[stem]]·저자-연도 인용 표기만 교체.
+    # 45건 모두 도구가 인용하는 임상 수치 무변화. 이 4종이 STALE 28건 중 18건을 차지했다.
+    r"|fix \d+ stale frontmatter source paths?"
+    r"|(correct|recount) self-reported paper (count|total)"
+    r"|follow (publication-year|first-author|[\w/]+ year) (stem )?renames?)",
     re.IGNORECASE,
 )
 
