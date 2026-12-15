@@ -95,6 +95,7 @@ Nitrous-oxide sedation succeeds in 94.9% of cases, significantly higher in adult
 
 - [[overviews/drug-anesthesia-sedation-korean-guidelines-overview]] — 한국 마취·진정 가이드라인
 - [[overviews/behavioral-dentistry-decision-ladder]] — 불안·소아 행동조절(진정 적응)
+- [[overviews/mandibular-anesthesia-failure-accessory-innervation-overview]] — 왜 하치조신경전달마취(IANB)는 실패하는가 — 해부학적 실패 원인과 부신경지배 지도 (synthesizes 5 newer papers that point to this page)
 
 확신도 등급:
 - 1차 BI vs IANB(성인) = [확인] / 소아 = [확인]
