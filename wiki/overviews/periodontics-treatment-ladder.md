@@ -301,6 +301,11 @@ SRP 강한 권고; 전신 독시사이클린 추가 PPD 이득 0.2–0.4 mm(소)
 - [ ] `wiki/overviews/endo-perio-lesion-decision.md` — 치수치주복합병변 감별·처치 lookup (축 3b 깊이 확장).
 - [ ] `wiki/overviews/mucogingival-surgery-outcomes.md` — APF·FGG·CTG long-term RCT 메타 분석.
 
+## Related Overviews
+
+- [[overviews/restorative-margin-periodontal-interface-overview]] — Restorative Margin ↔ Periodontal Interface: Biologic Width, Margin Placement & FDP Health — 7-paper synthesis (synthesizes 7 newer papers that point to this page)
+- [[overviews/periodontal-host-modulation-nutraceutical-adjuncts-overview]] — Periodontal Host-Modulation & Nutraceutical Adjuncts — Omega-3, CoQ10, Antioxidant Vitamins, ASU & MMP-Inhibition Synthesis (치주 숙주조절·영양보조제 종합) (synthesizes 3 newer papers that point to this page)
+
 ## Related Papers
 
 ### 신규 추가 (2026-08-16)
