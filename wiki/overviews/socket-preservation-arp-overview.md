@@ -2,7 +2,7 @@
 title: "발치와 보존술(ARP) — 분류·재료 선택·치유기전·임플란트 충분성 종합"
 authors: Synthesis (Damian Lee)
 year: 2026
-date: 2026-06-16
+date: 2026-12-15
 doi: N/A
 source: N/A
 category: overviews
@@ -38,6 +38,8 @@ tags: [arp, socket-preservation, dbbm, prf, collagen-plug, xenograft, ridge-pres
 > - **대구치 ARP SR — 수술 부담 절반·상악동 거상 감소 (Vora 2026, 14편, 571 부위)**: 대구치 발치와에서 ARP vs 자연치유 비교 — 수평 폭경 손실 ARP -1.02 to -2.73mm vs SH -2.36 to -4.44mm; **고급 골증대 필요율 20.8% vs 47.7%**(절반 수준); 상악 대구치에서 **측방창 상악동 거상 (Lateral-Window Sinus Lift) 필요 감소** — 단일치 근거가 대구치 소켓으로 확장됨을 확인. 이질성 높아 절대수치 해석 주의.
 > - **소켓 치유의 세포·분자 조절인자는 전임상 단계 (Kamath 2026, Mun 2024, Yin 2024)**: 마우스 모델에서 콜라겐 수용체 DDR2 결핍 시 1주 소켓 골부피(BV/TV)가 야생형의 57%로 감소(GLI1+ 골격 전구세포 경유), 대식세포 고갈 시 7일 신생골 면적 41.97% vs 54.03%(M1 유래 TNF-α–MSC 교신) — 소켓 치유를 조절하는 표적을 시사하나 **동물 연구라 임상 효능 근거가 아니다**. Yin 2024 narrative review는 성장인자 전달·면역조절 지지체·항감염 생체재료의 단계별 틀을 제공하지만 비교 임상자료는 없다.
 > - **비치유 소켓은 ARP 판단 이전에 병리 감별 대상 (Ukwas 2024, 50례 종합)**: 치유 지연 발치와의 최종 진단은 악성종양(원발+전이)이 가장 많고 다음이 약물연관 악골괴사(Medication-Related Osteonecrosis of the Jaw, MRONJ) — 정상 치유 경과를 벗어난 소켓은 재료 선택이 아니라 **생검 역치를 낮추는** 쪽으로 접근한다.
+> - **[2026-12-15] 분류는 소요기간을 늘리지만 생존은 못 가른다 (Chang 2021, 후향 70명·92개)**: 무판막 ARP 후 연조직·골벽 파괴 기준 발치와 분류(Chang Class I–IV, Elian 분류 변형)별 임플란트 생존은 95.7%로 분류와 무관했다. 상악에서만 총 치료기간이 분류별로 달랐으나(Class III 중앙값 19.0 vs Class I 15.1개월, p=0.004) 다변량에서는 분류가 빠지고 **식립 부위(상악 구치 +4.06·상악 비구치 +5.82개월)·치주염 원인 발치(+2.08개월)**만 남았다 — 분류는 과정의 길이를 예고하는 표지이지 독립 예후인자로 입증되지 않았다(초록과 본문의 쌍대비교 서술 불일치 주의).
+> - **[2026-12-15] 무판막 FGG 소켓 실 술식 기술서 (Irinakis 2007)**: periotome 발치 → 이종골 충전 → 흡수성 막을 협·구개 연조직 아래 삽입 → 구개 유리치은이식(Free Gingival Graft, FGG) 플러그로 봉합. 판막 거상·관상변위로 생기는 유두 소실·각화점막 변위를 피하는 논리이나 증례 1례·정량 결과 없음 — Kim 2024(DBBM-C+FGG)의 술식 배경일 뿐 효능 근거가 아니다.
 > - **국내 서술적 고찰 추가(2026-11-10, Kim 2020, 분당서울대병원)**: 발치 후 1년 내 치조제 폭이 약 50%(5–7 mm) 줄고 그중 3분의 2가 첫 3개월에 일어난다. 발치와 보존술 (Extraction Socket Preservation, ESP)은 흡수를 줄일 뿐 막지 못하고, 임플란트 성공률·변연골 소실 (Marginal Bone Loss, MBL)은 바꾸지 못한다. 선택적 술식 — 심미부·잔존벽 심한 파괴·지연 식립이 적응증, 협측벽 ≤1 mm가 핵심 기준, 1차 봉합 불필요, 식립은 ESP 후 최소 4개월.
  - **GBR vs 소켓씰(SS, 콜라겐 기질) 두 ARP 술식 직접 비교 RCT (MacBeth 2022, n=42, 전방 상악)**: GBR(+0.07 mm BARH)과 SS(+0.65 mm BARH) 모두 대조군(−0.52 mm)에 비해 협측 치조정 높이 (Buccal Alveolar Ridge Height, BARH) 유의하게 보존(p=0.04/0.005). 그러나 **수평폭경(CARW) 감소는 3군 모두 약 −2.2 mm로 차이 없음** — GBR도 SS도 수평손실을 막지 못함. 임플란트 식립 시 dehiscence는 GBR 57%, SS 64%, 대조군 85%로 GBR만 유의 감소(p=0.03). SS는 콜라겐 기질 탈락 43%의 합병증. ARP가 임플란트 식립 가능성은 100%(3군 동등)이나 dehiscence 감소만으로는 추가 골증대 필요를 완전히 제거 못 함 — Fischer 2022 SR+MA 명제(Axis 5)와 수렴.
  - **콜라겐화 이종골 ARP에서 비가교 콜라겐막은 두꺼운 협측골 부위에서 추가 이득 없음**: 6개월 RCT(Harvard, n=20, 소구치·견치·절치, 이차치유) — 콜라겐화 우골 이종골(Collagenated Bovine Xenograft, BG) 단독 vs BG + 비가교 콜라겐막(Non-Crosslinked Collagen Membrane, MEM) 비교; 각화조직폭(p=0.999)·수평골폭(p=0.464)·수직골변화(p=0.244)·신생골 조직형태계측(p=0.803) 전부 유의차 없음. 협측골 두꺼운(~1mm) 발치와에서 이미 콜라겐 성분을 포함하는 이종골 자체가 생물학적 장벽 역할을 하므로 별도 막이 불필요함을 시사 — 프로토콜 단순화·비용 절감 근거(Khehra 2025, J Periodontol).
@@ -96,7 +98,7 @@ The axes below are summarized here and treated in full in three sub-overviews. A
 
 ### Axis 1 — Socket Classification and Anatomical Predictors
 
-Sockets are classified by buccal bone thickness, fenestration, and dehiscence height (ST1A–ST3C; Steigmann 2022), and ARP yields the most in ST1B and ST2 sites. CBCT concavity depth ≥1.03 mm and angle <155.3° predict lower graft resorption (Gan 2023). Full synthesis: [[overviews/socket-preservation-classification-healing-biology-overview]].
+Sockets are classified by buccal bone thickness, fenestration, and dehiscence height (ST1A–ST3C; Steigmann 2022), and ARP yields the most in ST1B and ST2 sites. CBCT concavity depth ≥1.03 mm and angle <155.3° predict lower graft resorption (Gan 2023). A soft-tissue-plus-bone classification (Chang Class I–IV, a modified Elian system) did not separate implant survival after flapless ARP (95.7% overall; 70 patients, 92 implants, retrospective) and its univariable link to longer maxillary treatment time (Class III median 19.0 vs Class I 15.1 months, p=0.004) disappeared once implant site and periodontitis aetiology were modelled (Chang 2021) — so a socket class is a useful planning and consent label, not yet an independent outcome predictor. Full synthesis: [[overviews/socket-preservation-classification-healing-biology-overview]].
 
 ### Axis 2 — Healing Biology: Bundle Bone Loss and Collagen Plug Mechanism
 
@@ -138,7 +140,7 @@ Prioritize soft-tissue healing. A-PRF as socket coverage significantly outperfor
 
 **Thread 5 — Anterior esthetic implant, optimal crestal tissue volume needed**
 
-DBBM-C + FGG socket seal (Kim 2024): the FGG adds a statistically significant reduction in crestal horizontal resorption (p=0.049) at the 1 mm sub-crest level — the dimension most critical for esthetic implant emergence profile. This adds operative time and palatal morbidity but is defensible when the site demands maximum horizontal crest width. ISQ ≥70 is expected regardless of ARP method (Kim 2024). Volumetric CBCT confirmation supports this: ARP roughly halves crestal HW-1 loss (0.86 vs 2.03 mm) and improves the Pink Esthetic Score (11.6 vs 9.9, p=0.007) versus spontaneous healing (De Angelis 2022).
+DBBM-C + FGG socket seal (Kim 2024): the FGG adds a statistically significant reduction in crestal horizontal resorption (p=0.049) at the 1 mm sub-crest level — the dimension most critical for esthetic implant emergence profile. This adds operative time and palatal morbidity but is defensible when the site demands maximum horizontal crest width. The flapless version of the FGG seal is described step by step in Irinakis 2007 (periotome extraction, xenograft to the crest, resorbable membrane tucked under undermined facial/palatal tissue, palatal FGG plug sized with a foil template); its rationale is avoiding the papilla loss and keratinized-tissue displacement of a coronally advanced flap. It is a one-case technique paper with no measured outcome, so it tells you how, not how much. ISQ ≥70 is expected regardless of ARP method (Kim 2024). Volumetric CBCT confirmation supports this: ARP roughly halves crestal HW-1 loss (0.86 vs 2.03 mm) and improves the Pink Esthetic Score (11.6 vs 9.9, p=0.007) versus spontaneous healing (De Angelis 2022).
 
 **Thread 5b — Esthetic zone planned for early (type-2) implant placement**
 
@@ -150,7 +152,7 @@ For the infected socket — mobility, deep probing, or combined endo–perio les
 
 **Thread 6 — Pre-operative ARP consent and expectation setting**
 
-Use Fischer et al. 2022 as the evidence anchor for patient discussion: "ARP will reduce, but probably not eliminate, the chance you need additional bone grafting when the implant is placed. With the best materials, about 1 in 5 patients with a narrow implant can avoid additional grafting. For standard implants, the number is closer to 1 in 7." This frames the goal as defect reduction and risk reduction — not guaranteed augmentation avoidance.
+Use Fischer et al. 2022 as the evidence anchor for patient discussion: "ARP will reduce, but probably not eliminate, the chance you need additional bone grafting when the implant is placed. With the best materials, about 1 in 5 patients with a narrow implant can avoid additional grafting. For standard implants, the number is closer to 1 in 7." This frames the goal as defect reduction and risk reduction — not guaranteed augmentation avoidance. For a damaged socket (soft-tissue recession or lost bone wall), Chang 2021 adds a timeline message rather than a survival one: implants did as well as in intact sockets, but in the maxilla the whole course ran several months longer, driven mainly by site and periodontitis.
 
 
 **Thread 7 — Extraction socket that is not healing on schedule**
@@ -197,6 +199,11 @@ A socket with delayed or absent healing is a diagnostic problem before it is a g
 - [[bone-regeneration/ridge-preservation/kalsi-2019-alveolar-ridge-preservation-why-when]] — CPD narrative review (BDJ 2019) synthesizing 10 SRs: xenograft/allograft preserves ~2 mm more height and width than unassisted healing (Cochrane: +2.6/+1.97 mm xenograft); 15–36% residual graft particles at 5.6 months; complete ridge preservation never achieved — case-selection and "why/when" decision framework
 - [[bone-regeneration/ridge-preservation/kim-2024-advancements-alveolar-bone-grafting-ridge]] — narrative review (Korea) on evolution of ARP materials: allo/xenograft, PRF/platelet concentrates, collagen membranes, bioactive hydrogels; reports 93.7–100% implant survival at 5–7 years post-ARP and positive cost-effectiveness of barrier membranes for ridge maintenance
 - [[bone-regeneration/ridge-preservation/iorio-siciliano-2019-dimensional-changes-following-alveolar-ridge]] — 3-arm RCT (Naples, n=40, posterior intact-wall sockets): collagenated xenograft+membrane vs xenograft particles+membrane vs spontaneous healing; no clinically relevant dimensional advantage of ARP over spontaneous healing in intact-wall posterior sockets — ARP benefit conditional on wall compromise, not a universal posterior default
+
+### 신규 추가 (2026-12-15)
+
+- [[bone-regeneration/ridge-preservation/chang-2021-effect-different-socket-types-implant]] — 후향 (70명·92개, 단일 술자): 무판막 ARP 후 Chang Class I–IV 발치와 분류별 임플란트 생존 95.7% 동일, 상악 총 치료기간만 분류별 차이(Class III 19.0 vs I 15.1개월), 다변량 독립인자는 식립 부위·치주염 원인; Axis 1·Thread 6에 엮음 (`extends` Juodzbalys 2019 분류)
+- [[bone-regeneration/ridge-preservation/irinakis-2007-preserving-socket-dimensions-bone-grafting]] — 기술서 (증례 1례, 2007, J Oral Implantol, DOI 없음): 무판막 이종골+흡수성 막+구개 FGG 소켓 실, 정량 결과 없음; Thread 5에 술식 배경으로만 엮음
 
 ### 신규 추가 (2026-08-16)
 
