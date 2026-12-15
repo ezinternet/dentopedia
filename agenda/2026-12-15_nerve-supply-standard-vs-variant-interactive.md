@@ -2,7 +2,7 @@
 title: "위생사 교육용 인터랙티브 — 치아 신경지배: 표준 도식 vs 마취 실패를 만드는 변이 경로"
 type: agenda
 date: 2026-12-15
-status: review
+status: done
 owner: 원장
 priority: P2
 tags: [local-anesthesia, hygienist-education, interactive, accessory-innervation]
@@ -40,10 +40,10 @@ SNS 인포그래픽(삼차신경 → 치아 신경지배 표준 도식)을 그�
 
 # Output
 
-- interactives/2026-12-15_nerve-supply-standard-vs-variant.html (시안, status: draft)
+- interactives/2026-12-15_nerve-supply-standard-vs-variant.html (v2, status: done)
 
 # Done
 
-- [ ] 시안 원장 검토
+- [x] 시안 원장 검토
 - [x] 위키 공백(MSA·대구개신경) 인제스트 → 패널 근거 교체 (v2)
-- [ ] status: done 전환, commit·push
+- [x] status: done 전환, commit·push
