@@ -268,6 +268,10 @@ This gap means Korean practitioners must integrate:
 | 2% lidocaine + 1:200,000 epinephrine standard for pregnancy | [[local-anesthesia/zhou-2023-pregnancy-physiology-oral-local-anesthesia-review]] |
 | Korean guideline gap: LA has no CPG | [[local-anesthesia/hwang-2023-proposal-clinical-guidelines-local-anesthesia-dentistry]] |
 | LA pharmacology framework | [[local-anesthesia/becker-2012-local-anesthetics-pharmacological-considerations]] |
+| Maxillary M2/M3 extraction: buccal infiltration = PSA block (VAS p=0.71); PSA complications 4.0% vs 0% (p=0.03) | [[local-anesthesia/jain-2025-psa-buccal-infiltration-maxillary-molar-extraction]] |
+| Distinct MSA present in only ≈37–57% of maxillae | [[local-anesthesia/heasman-1984-clinical-anatomy-superior-alveolar-nerves]] · [[local-anesthesia/carsolio-1989-middle-superior-alveolar-nerve-frequency-origin]] |
+| Greater palatine foramen opposite M3 in 63.9% (pooled 6,927 foramina) | [[local-anesthesia/tomaszewska-2014-greater-palatine-foramen-landmarks-meta-analysis]] |
+| Maxillary anatomy vs clinical trials synthesis | [[overviews/maxillary-anesthesia-innervation-variants-overview]] |
 | Articaine vs lidocaine: success rates NS (infiltration RR 1.03; nerve block RR 1.06); onset/duration advantage for articaine | [[local-anesthesia/gong-2026-articaine-lidocaine-dental-anesthesia-meta-analysis]] |
 | SIP modified protocols OR 3.34 vs conventional IANB; articaine (OR 4.18) vs lidocaine (OR 3.94) — overlapping CIs | [[local-anesthesia/li-2025-anesthesia-protocols-symptomatic-irreversible-pulpitis-meta-analysis]] |
 | Healthy adult IANB baseline: lidocaine 78.6%, mepivacaine 91.2% — NS; mepivacaine superiority unconfirmed | [[local-anesthesia/panya-2025-lidocaine-mepivacaine-ianb-comparison-rct]] |
