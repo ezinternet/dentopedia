@@ -25,7 +25,7 @@ tags: [overview, placement-timing, immediate-implant, early-placement, delayed-i
 > - 명제 3 — **조기(Type 2/3) 식립이 위험 균형 hedge**: Bassir 2019 SR+MA(12연구)에서 조기는 즉시·지연과 실패율 동등하면서 즉시보다 변연골소실(Marginal Bone Loss, MBL)이 적음(WMD −0.14mm).
 > - 결정점 ① 심미존 단일치 + 협측골판 온전 + 근단감염 없음 + 두꺼운 phenotype → 즉시(Type 1) 합리, gap graft ± 결합조직이식(Connective Tissue Graft, CTG) 병행.
 > - 결정점 ② 심미존이지만 얇은/손상 골판·연조직 부족·근단병소 → **조기(Type 2/3) 선호**(생존 동등, MBL 적고 창상실패 낮음).
-> - 결정점 ③ 근단병소 >5mm / 활성감염 → 즉시의 지배적 실세계 금기, 소파 후 조기/지연 식립(Bineviciute 2024, Pranckeviciene 2024).
+> - 결정점 ③ 근단병소는 급성도로 나눈다 — **급성 화농성 감염·상악동 천공** → 즉시 금기, 소파 후 조기/지연. **만성 근단병소** → 절대 금기 아님: 소파 후 즉시식립 생존율 99.6%로 비감염 발치와와 동일(Pranckeviciene 2024 SR+MA, 대조연구 6편; 반대 방향 비무작위 MA 1건 — de Oliveira-Neto 2019, RR 2.99, 하한 1.04). 임상의 91.7–96.9%가 >5 mm 병소를 금기로 보는 것(Bineviciute 2024 설문)은 **관행**이지 근거가 아니다 (2026-12-15 교정).
 > - 결정점 ④ 큰 골결손이라도 술자 숙련 + 골유도재생(Guided Bone Regeneration, GBR) 가능하면 즉시+GBR+지연 임시보철로 10년 지연-동등 결과 가능(Meijer 2024) — 단 술자 의존, default 아님.
 > - **Cochrane 신선 발치와 직접 비교(Esposito 2010, SR+MA, 7 RCT)**: 즉시 vs 지연 — 2 RCT(n=126)에서 생존·심미·MBL 유의차 없음; **즉시-지연(Immediate-delayed, 4–8주)** vs 지연 — 2년 심미 우수(RR=1.68) BUT 5년 합병증 4배(RR=4.20); 골대체제(무기 소 골) 자가골 대용 허용; 전 연구 비뚤림 위험 높음·검정력 부족. → 즉시-지연 전략은 단기 심미 이득이 장기 합병증 위험으로 상쇄됨을 시사.
 > - 미해결: 조기 vs 즉시 vs 지연을 표준화된 심미 endpoint로 분리한 head-to-head RCT 드묾; "조기"(Type 2 vs 3) 정의가 연구마다 불일치; 환자보고결과는 시점에 따라 잘 안 갈림(PROM 도구 개선 필요).
@@ -34,7 +34,7 @@ tags: [overview, placement-timing, immediate-implant, early-placement, delayed-i
 
 Synthesis of 15 papers (2 landmark RCTs, 2 SR+MAs, multiple narrative reviews; including the 2026 Yang RCT) plus a 2026 national-cohort addition (Findler 2026) on ITI Type 1–4 placement timing: across the spectrum, implant survival is broadly equivalent in selected cases, but the esthetic/biological cost falls on immediate (Type 1) placement — Tonetti 2017 RCT (n=124) shows immediate needs more augmentation (72% vs 44%), more wound failures (26% vs 5%), and more inadequate pink esthetics (42% vs 19% inadequate) compared to 12-week delayed placement.
 
-Early (Type 2/3) placement is the risk-balanced hedge: Bassir 2019 SR+MA (12 studies) shows early placement matches immediate/delayed for failure rate while losing less marginal bone than immediate (WMD −0.14 mm); periapical lesion >5 mm is the dominant real-world contraindication to immediate (Bineviciute 2024, 186 clinicians survey); and large bony-defect sockets can still reach delayed-equivalent 10-year outcomes with immediate + GBR + deferred provisional (Meijer 2024 RCT), though this is operator-dependent.
+Early (Type 2/3) placement is the risk-balanced hedge: Bassir 2019 SR+MA (12 studies) shows early placement matches immediate/delayed for failure rate while losing less marginal bone than immediate (WMD −0.14 mm); chronic periapical pathology is not supported as an absolute contraindication once the socket is debrided (Pranckeviciene 2024 SR+MA: survival 99.6% with and without pathology) — only acute purulent infection is — although 91.7–96.9% of surveyed clinicians still treat a >5 mm lesion as one (Bineviciute 2024, 186 clinicians); and large bony-defect sockets can still reach delayed-equivalent 10-year outcomes with immediate + GBR + deferred provisional (Meijer 2024 RCT), though this is operator-dependent.
 
 The Cochrane review (Esposito 2010, 7 RCTs) cautions that "immediate-delayed" (4–8 wk soft-tissue healing only) yields better 2-year esthetics (RR=1.68) but 4× more complications at 5 years (RR=4.20) — this intermediate timing is not a safely improved compromise over conventional delayed placement.
 
@@ -42,7 +42,7 @@ The Cochrane review (Esposito 2010, 7 RCTs) cautions that "immediate-delayed" (4
 
 15편 종합(RCT 2, SR+MA 2, 서술고찰 다수; 2026 Yang RCT 포함) + 2026 국가 코호트 추가분(Findler 2026): ITI Type 1–4 시점 전반에서 선택된 증례의 임플란트 생존율은 대체로 동등하나, 심미·생물학적 비용은 즉시(Type 1) 식립에 집중 — Tonetti 2017 RCT(n=124)에서 즉시식립이 12주 지연 대비 골증대 필요(72% vs 44%)·창상실패(26% vs 5%)·부적절 심미(42% vs 19%) 더 많음.
 
-조기(Type 2/3) 식립이 위험 균형 hedge: Bassir 2019 SR+MA(12편)에서 조기는 즉시·지연과 실패율 동등 + 즉시보다 MBL이 적음(WMD −0.14mm); 근단병소 >5mm가 즉시식립의 지배적 실세계 금기(Bineviciute 2024, 설문 186명); 큰 골결손도 즉시+GBR+지연 임시보철로 10년 지연 동등 결과 가능(Meijer 2024 RCT) — 단, 술자 의존적.
+조기(Type 2/3) 식립이 위험 균형 hedge: Bassir 2019 SR+MA(12편)에서 조기는 즉시·지연과 실패율 동등 + 즉시보다 MBL이 적음(WMD −0.14mm); 만성 근단병소는 소파 후 절대 금기로 지지되지 않고(Pranckeviciene 2024, 생존 99.6% 동일; 반대 MA 1건은 경계선) 급성 화농성 감염만 금기인데도 임상의 대다수는 >5mm 병소를 금기로 본다(Bineviciute 2024, 설문 186명); 큰 골결손도 즉시+GBR+지연 임시보철로 10년 지연 동등 결과 가능(Meijer 2024 RCT) — 단, 술자 의존적.
 
 Cochrane(Esposito 2010, 7 RCT): 즉시-지연(4–8주 연조직 치유만) 전략은 2년 심미가 나으나(RR=1.68) 5년 합병증이 4배(RR=4.20) — "짧은 지연"이 지연식립의 안전한 개선판이 아님을 주의.
 
@@ -69,8 +69,8 @@ A fourth comparison — **immediate-delayed (4–8 wk soft-tissue healing only, 
 | [[immediate-implant/esthetic-soft-tissue/buser-2017-implant-placement-timing-post-extraction-esthetic]] | narrative-review | esthetic zone | "When immediate, when early, when late?" — the canonical decision framework. |
 | [[immediate-implant/esthetic-soft-tissue/chen-2014-esthetic-outcomes-immediate-early-implant]] | (esthetic outcomes) | esthetic zone | Esthetic outcomes by timing; early placement favorable risk profile. |
 | [[immediate-implant/thoma-2026-timing-dental-implant-placement-past]] | narrative-review | — | Contemporary perspective on placement timing (past/present/future). |
-| [[immediate-implant/infected-socket/pranckeviciene-2024-immediate-implant-periapical-pathology-sr-ma]] | sr+ma | — | Periapical pathology at the immediate site — a key contraindication modifier. |
-| [[immediate-implant/bineviciute-2024-attitudes-surgeons-immediate-implant-survey]] | cross-sectional | 186 clinicians | Real-world criteria: periapical lesion >5 mm dominant contraindication; low socket-classification uptake. |
+| [[immediate-implant/infected-socket/pranckeviciene-2024-immediate-implant-periapical-pathology-sr-ma]] | sr+ma | 6 controlled studies (5 RCT + 1 cohort), 271 pt, ~250 implants | Immediate into sockets with vs without periapical pathology (after debridement): survival 99.6% in both; no difference in marginal bone level or KM width. Chronic pathology is not a contraindication; acute purulent infection is. |
+| [[immediate-implant/bineviciute-2024-attitudes-surgeons-immediate-implant-survey]] | cross-sectional | 186 clinicians | Clinician *belief*, not outcome: 91.7–96.9% treat a >5 mm periapical lesion as a contraindication — at odds with Pranckeviciene 2024; low socket-classification uptake (33.9–43.1%). |
 | [[immediate-implant/qian-2024-anterior-maxillary-implants-placement-loading-nma]] | sr+ma (NMA) | anterior maxilla | Network ranking of placement × loading combinations. |
 | [[immediate-implant/esthetic-soft-tissue/samet-2023-immediate-placement-loading-esthetic-zone]] | (narrative) | esthetic zone | Combined placement + loading decision context. |
 | [[immediate-implant/esthetic-soft-tissue/peitsinis-2025-implant-placement-timing-loading-protocols]] | (review) | — | Timing × loading protocol interplay. |
@@ -83,7 +83,7 @@ A fourth comparison — **immediate-delayed (4–8 wk soft-tissue healing only, 
 
 1. **Esthetic-zone single tooth, intact buccal plate, no apical infection, thick phenotype** → immediate (Type 1) is reasonable and time-efficient; pair with gap graft ± CTG. [확인, selected cases]
 2. **Esthetic zone but thin/compromised plate, soft-tissue deficiency, or any apical lesion** → favor **early (Type 2/3)**: equivalent survival, less marginal bone loss than immediate, lower wound-failure risk. [확인]
-3. **Periapical lesion > 5 mm / active infection** → dominant real-world contraindication to immediate; debride and place early/delayed (Bineviciute 2024; Pranckeviciene 2024). [확인]
+3. **Periapical pathology** → split by acuity. **Acute purulent infection or sinus perforation** → no immediate placement; debride and place early/delayed. **Chronic periapical lesion** → not an absolute contraindication: after debridement, immediate survival matches non-infected sockets (99.6% in both; Pranckeviciene 2024, 6 controlled studies), though one non-randomized MA reports a borderline failure penalty (de Oliveira-Neto 2019, RR 2.99, lower CI 1.04). The >5 mm rule most clinicians apply (Bineviciute 2024 survey) is practice habit, not outcome data. Protocol detail: [[overviews/immediate-implant-infected-sites-decision]].
 4. **Large bony defect but expertise + GBR available** → immediate + GBR + deferred provisional can still reach delayed-equivalent 10-yr outcomes (Meijer 2024) — but this is operator-dependent, not a default. [확인, conditional]
 5. **When esthetics are paramount and the site is not ideal** → the Tonetti RCT is the cautionary anchor: immediate placement tripled augmentation need and inadequate-PES rate vs delayed. [확인]
 6. **Immediate-delayed (4–8 wk) as a "safer immediate" compromise** → the Cochrane review (Esposito 2010) cautions against this framing: better 2-year esthetics (RR=1.68) are offset by 4× more complications at 5 years (RR=4.20). Bone substitutes are acceptable when autogenous graft is not preferred. All comparisons based on few underpowered high-bias RCTs — treat as signal, not definitive evidence. [확인 — GRADE 매우 낮음]
