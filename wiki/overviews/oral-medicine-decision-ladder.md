@@ -2,7 +2,7 @@
 title: "Oral Medicine — OPMD·OLP·BMS·OMS Decision Ladder"
 authors: Synthesis (Damian Lee)
 year: 2026
-date: 2026-05-26
+date: 2026-12-15
 doi: N/A
 source: N/A
 category: overviews
@@ -37,9 +37,15 @@ relations:
 > - OMS: 단측 상악동 혼탁의 30–72%가 치성 원인(Lin 2024, Psillas 2020). 단측 후방 sinusitis → 치과 origin 우선 의심, 의심 대구치(특히 1·2·3번) 평가 → CT/CBCT로 apex 침범·구강상악동누공(OAF)·잔존 root tip 확인 → 치과 처치+ENT 다학제(FESS).
 > - 축 7(수포·궤양성): 다발 수포+발열 소아 급성 → 1차 헤르페스 치은구내염(PHGS), <72h 아시클로버 고려(Coppola 2023). 재발성 구순포진 → 조기 국소제, 빈번 시 전신 valaciclovir(Mancini 2025). 표적병변+점막침범 → 다형홍반(EM, Kechichian 2024), 광범위 점막탈락이면 SJS/TEN 응급 감별.
 > - 동종 조혈모세포이식 병력+태선양 점막염·구강건조·개구장애 → 구강 만성 GVHD(NIH 2014 기준, 국소→전신 면역억제, 악성전환 monitoring, Dean 2022).
+> - **[2026-12] BMS 근거 확실성 하향**: Cochrane(McMillan 2016, RCT 23편·1,121명)은 국소 clonazepam 포함 **모든 개입이 매우 낮은 확실성(⊕⊝⊝⊝)** — 18/23편 고위험 비뚤림. "1차 = clonazepam"은 상대 순위일 뿐. 서울대 BMS 코호트(Lee 2024, n=248): 첫 방문의 비약물 관리(이갈이·악습관 조절+타액대체제+상담)만으로 통증(NRS) 유의 감소, **19.35%가 혈청 아연 ≤70 μg/dL** → 아연 선별 추가. 말초형(국소 clonazepam·lidocaine 반응) vs 중추형(국소 무반응·우울 동반) 아형이 치료 분기를 정함(Jääskeläinen 2018); 말초형은 혀 신경섬유밀도 30–60% 감소(Kouri 2024 SR).
+> - **[2026-12] OMS 갱신**: 만성 상악동염의 25–40%·단측 CT 혼탁의 45–75%가 치성; 영상의학과 판독이 치과 병소의 60–70%를 놓침 → 단측 혼탁이면 치과 병소가 안 보여도 치과 의뢰(Craig 2022). 원인 중 **의인성(임플란트·발치) 55.34%**가 치성 병변 44.65%를 앞섬, FESS 성공 96.5%(De Corso 2022, n=262). CBCT에서 **치주 골소실(OR 2.2)**이 치근단 병소보다 점막비후의 강한 예측인자(Bisla 2022). 세부는 [[overviews/odontogenic-maxillary-sinusitis-overview]].
+> - **[2026-12] 축 7 감별 보강**: 천포창(PV)은 협점막(30%)·전신 스테로이드 1차, 점막유천포창(MMP)은 치은(64.2%)·국소치료 1차, 둘 다 구강 1차 발현(71.4% / 91%)이고 DIF IgG 100% → 지속 수포·미란은 DIF 생검(Morais 2024 SR). 경구개 궤양·원인불명 타액저하 → 전신홍반루푸스(SLE) 고려(García-Ríos 2022 SR). 베체트병: 치주치료가 6개월 후 궤양 빈도 감소, 단 활동기엔 외상으로 악화 → 관해기에 치과치료(Mumcu 2021).
+> - **[2026-12] 축 8–11 라우팅 신설** (각각 전용 overview로): 8 항암 구강점막염 — 소아는 꿀이 유일한 메타분석 지지(중증 입원 −4.33일), 소아 LLLT는 무효(RR 0.99), 예방 NMA에서 CHX 최하위. 9 미각·타액 — 원인불명 미각장애는 혈청 아연 + ≥3개월 아연 시도, 다약제(≥5종) 구강건조 OR 2.05. 10 신경병성 통증 — 발작성 유발점이면 삼차신경통(카르바마제핀 1차), 시술 후 지속통이면 외상후 삼차신경병증 → 비가역 치료 중단. 11 정상 변이 — 교흔(morsicatio)을 OLP로 오인한 2년 과잉치료 사례, 더모스코피로 Wickham striae 부재 확인.
 > - 근거 등급: 축 2 OLK·축 6 OMS [확인], 축 3 OLP·축 4 BMS·축 5 RAS [확인](narrative 위주). 구강내과는 전반적으로 narrative review 비중이 높다.
 
 ## Three-line Summary
+
+(Updated 2026-12: BMS evidence certainty downgraded per Cochrane; OMS, immune-mediated and Behçet axes refreshed; new routing axes 8–11 for oral mucositis, taste/salivary dysfunction, neuropathic orofacial pain and normal variants, each pointing to its dedicated overview.)
 
 Synthesis of the oral-medicine papers across 7 axes — OPMD general, oral leukoplakia (OLK) malignant-transformation monitoring, oral lichen planus (OLP), burning mouth syndrome (BMS), recurrent aphthous stomatitis (RAS), odontogenic maxillary sinusitis (OMS), and vesiculo-ulcerative/immune-mediated mucosal disease (HSV/EM/GVHD/PFAPA): OLK pooled malignant transformation rate is 6.64% (95% CI 5.21–8.21; Pimenta-Barros 2025 SR+MA, 55 studies, n=41,231), with non-homogeneous type RR 4.23, dysplasia RR 2.75, post-surgical recurrence RR 7.39 (Sapkota 2024 SR+MA) — these drive the biopsy-vs-monitor decision.
 
@@ -48,6 +54,8 @@ OLP true malignant transformation is only 0.5–1.4% (high-quality studies only;
 The evidence spine is WHO 2020 consensus (OPMD nomenclature) + Cochrane SR (OLP management) + Delphi (BMS ICD-11 renaming to BMD), with much of the field resting on narrative reviews — axes 3–5 (OLP/BMS/RAS) are consensus-level, while axes 2 (OLK) and 6 (OMS) are evidence-strong.
 
 ## 세줄요약
+
+(2026-12 갱신: BMS 근거 확실성 하향(Cochrane), OMS·면역매개·베체트 축 보강, 축 8–11(구강점막염·미각/타액·신경병성 통증·정상 변이) 라우팅 신설.)
 
 구강내과 7축(OPMD 일반 · 백반증(OLK) 악성전환 monitoring · 구강편평태선(OLP) · 작열감증후군(BMS) · 재발성 아프타(RAS) · 치성 상악동염(OMS) · 수포·궤양성 면역매개 질환) 종합: OLK pooled 악성전환률 6.64%(Pimenta-Barros 2025 SR+MA, 55편 n=41,231; 비균질형 RR 4.23, 이형성 RR 2.75, 수술 후 재발 RR 7.39) — 이 수치가 biopsy vs monitor 분기를 결정한다.
 
@@ -65,6 +73,8 @@ OLP 진정한 악성변환률은 0.5–1.4%(Gonzalez-Moles 2021; 과거 5%는 �
 3. **OPMD 명칭·분류는 WHO 2020 consensus 표준화** — Warnakulasuriya 2021 WHO consensus. [확인]
 4. **BMS 1차 치료 — clonazepam 국소 도포 + CBT + 저용량 TCA. ICD-11에서 BMD로 재명명 합의** — Canfora 2026 review, Chmieliauskaite 2020 Delphi. [확인]
 5. **단측 상악동 혼탁의 30-72%가 치성 원인 (OMS). 치과+ENT 다학제 + ESS 병행 표준** — Lin 2024 expert consensus, Psillas 2020 review. [확인]
+6. **(2026-12) BMS의 어떤 치료도 확실성이 매우 낮다** — Cochrane 23 RCT 전부 ⊕⊝⊝⊝ (McMillan 2016). 치료 사다리는 유지하되 환자에게 "완치 보장 없음"을 설명하고, 비약물 관리부터 시작한다 (Lee 2024 코호트). [확인]
+7. **(2026-12) 이 페이지는 허브다** — 구강점막염·미각/타액·신경병성 통증·정상 변이·면역매개 질환·OMS·BMS 기전은 각자 전용 overview가 있으며, 여기서는 분기와 핵심 수치만 둔다. [확인]
 
 ## Results
 
@@ -123,10 +133,15 @@ OLP 진정한 악성변환률은 0.5–1.4%(Gonzalez-Moles 2021; 과거 5%는 �
 | [[oral-medicine/burning-mouth-syndrome/canfora-2025-burning-mouth-syndrome-pathogenesis-review]] | narrative-review | 병인 — 신경병증·심리·호르몬 통합 모델. ICD-11 진단 알고리즘 |
 | [[oral-medicine/burning-mouth-syndrome/chmieliauskaite-2020-burning-mouth-syndrome-icd11-rename-delphi]] | consensus (Delphi) | BMS → BMD 재명명. ICD-11 기준 개선 |
 | [[oral-medicine/burning-mouth-syndrome/gupta-2016-burning-mouth-syndrome-review]] | narrative-review | 폐경 후 여성 0.7-4.6% 유병률 |
+| [[oral-medicine/burning-mouth-syndrome/mcmillan-2016-interventions-treating-burning-mouth]] | sr (Cochrane) | 23 RCT, 1,121명 — 모든 개입 ⊕⊝⊝⊝; 단기 신호: 국소 clonazepam(2편 111명)·가바펜틴(1편 100명), 장기 신호: 국소 clonazepam(1편 66명)·심리치료(1편 30명) |
+| [[oral-medicine/burning-mouth-syndrome/lee-2024-burning-mouth-syndrome-clinical-treatment]] | retrospective (n=248) | 서울대 단계적 프로토콜 — 1차 방문 비약물 관리만으로 NRS 감소, 이후 clonazepam·아연 추가 감소; 아연 ≤70 μg/dL 19.35% |
+| [[oral-medicine/burning-mouth-syndrome/jaaskelainen-2018-burning-mouth-syndrome-neuropathic-pain]] | narrative-review | 말초형 vs 중추형 아형 — 국소치료 반응 여부로 구분 |
+| [[oral-medicine/burning-mouth-syndrome/kouri-2024-small-fiber-neuropathy-burning-mouth-syndrome]] | sr | 혀 신경섬유밀도 30–60% 감소·QST 이상 — 말초 소섬유 신경병증의 객관적 근거 |
 
 **임상 ladder (BMS)**:
-1. **진단 — 2차 원인 제거** → 빈혈·당뇨·갑상선·SS·Candida·치과 보철 적합도 + 약물 부작용 검토.
-2. **1차 약물** → Clonazepam 1 mg 국소 (입에 머금기) TID 2-3w.
+1. **진단 — 2차 원인 제거** → 빈혈·당뇨·갑상선·SS·Candida·치과 보철 적합도 + 약물 부작용 검토. **혈청 아연 포함** (Lee 2024: ≤70 μg/dL 19.35%).
+1-b. **(2026-12) 비약물 관리 먼저** → 악습관·이갈이 조절 + 타액대체제 + 상담만으로 첫 방문 후 NRS 유의 감소 (Lee 2024). 완치를 보장하는 치료가 없다는 점을 설명 (McMillan 2016 Cochrane: 전 개입 매우 낮은 확실성).
+2. **1차 약물** → Clonazepam 1 mg 국소 (입에 머금기) TID 2-3w. 국소 반응이 없으면 중추형 가능성 → 저용량 TCA·CBT 쪽으로 (Jääskeläinen 2018 아형 분기).
 3. **CBT** — 심리·정서 요소 큰 환자.
 4. **저용량 TCA** — Amitriptyline 10-25 mg HS 또는 nortriptyline. 만성 신경병증 통증 처치 원칙.
 5. **호르몬 보충** — 폐경 후 여성 + 부인과 협진.
@@ -157,10 +172,13 @@ OLP 진정한 악성변환률은 0.5–1.4%(Gonzalez-Moles 2021; 과거 5%는 �
 |---|---|---|
 | [[oral-medicine/odontogenic-sinusitis/lin-2024-odontogenic-maxillary-sinusitis-expert-consensus]] | consensus | 단측 상악동 혼탁 45-72%가 치성. 치과+ENT 다학제 |
 | [[oral-medicine/odontogenic-sinusitis/psillas-2020-odontogenic-maxillary-sinusitis-comprehensive-review]] | narrative-review | 단측 30% 치성. 발치·치성감염·OAF가 흔한 원인 |
+| [[oral-medicine/odontogenic-sinusitis/craig-2022-odontogenic-sinusitis-state-art]] | narrative-review (ENT) | 만성 상악동염 25–40%·단측 CT 혼탁 45–75% 치성; 영상의학과가 치과 병소 60–70% 놓침; 치과+ESS 병행 90–100% 해소 |
+| [[oral-medicine/odontogenic-sinusitis/de-corso-2022-sinonasal-complications-dental-disease]] | retrospective (n=262) | 의인성 55.34% > 치성 44.65%; FESS 성공 96.5%; 동시 ENT+치과 수술 58% |
+| [[oral-medicine/odontogenic-sinusitis/bisla-2022-odontogenic-infections-maxillary-sinus-changes]] | cross-sectional (CBCT n=213) | 점막 변화 49.5%; 치주 골소실 OR 2.2 > 치근단 병소(NS) |
 
 **임상 ladder (OMS)**:
 1. **단측 상악 후방 sinusitis** → 치과 origin 우선 의심. 의심 치아 (특히 1번·2번·3번 대구치) 평가.
-2. **CT 또는 CBCT** — 단측 혼탁 확인 + 치성 origin 단서 (apex 침범, OAF, 잔존 root tip, 임플란트 등).
+2. **CT 또는 CBCT** — 단측 혼탁 확인 + 치성 origin 단서 (apex 침범, OAF, 잔존 root tip, 임플란트 등). **치주 골소실도 확인** — 치근단 병소보다 강한 점막비후 예측인자 (Bisla 2022). CT 판독에 치과 병소가 없다고 해도 치과 평가는 생략하지 않음 (Craig 2022).
 3. **치과 처치** — 원인 치아 endo·extraction·OAF 폐쇄·임플란트 적합도 평가.
 4. **ENT 협진** — Functional endoscopic sinus surgery (FESS) 필요한 경우.
 5. **항생제** — Amoxicillin-clavulanate 7-10d. 만성·재발 시 culture-guided.
@@ -177,6 +195,9 @@ OLP 진정한 악성변환률은 0.5–1.4%(Gonzalez-Moles 2021; 과거 5%는 �
 | [[oral-medicine/immune-mediated/kechichian-2024-erythema-multiforme-review]] | narrative-review | 다형홍반(EM) — HSV/마이코플라스마 유발. SJS/TEN 감별. 재발형은 억제 항바이러스 1차 |
 | [[oral-medicine/immune-mediated/dean-2022-oral-chronic-gvhd-review]] | narrative-review | 구강 만성 GVHD(동종 HCT 30-50%) — 태선양·건조·경화. NIH 2014 기준. 국소→전신 면역억제 |
 | [[oral-medicine/aphthous-stomatitis/manthiram-2023-pfapa-syndrome-pathogenesis-review]] | narrative-review | PFAPA autoinflammatory 주기열 — 재발성 아프타+발열. 편도절제술 효과 |
+| [[oral-medicine/immune-mediated/morais-2024-pemphigus-vulgaris-mucous-membrane-pemphigoid-oral-sr]] | sr (PV 50 + MMP 123례) | 구강 1차 발현 PV 71.4% / MMP 91%; 협점막 30% (PV) vs 치은 64.2% (MMP); DIF IgG 100%; PV 전신 스테로이드 vs MMP 국소 |
+| [[oral-medicine/immune-mediated/garcia-rios-2022-oral-manifestations-systemic-lupus-erythematosus-sr]] | sr (15편) | SLE 구강 궤양이 최다(경구개 우세), 타액저하 >75% 보고 — OLP·천포창과 감별 |
+| [[oral-medicine/aphthous-stomatitis/mumcu-2021-oral-health-aetiological-behcet]] | narrative-review | 베체트병 — 치주치료 후 6개월 궤양 빈도 감소, 활동기 외상은 악화 유발 |
 
 **임상 ladder (수포·궤양성)**:
 1. **다발 수포·전신증상(발열) 소아 + 급성 발병** → 1차 PHGS 의심. 조기(<72h) 아시클로버 고려 + 수분·진통 지지요법. 탈수 시 입원 (Coppola 2023).
@@ -184,23 +205,46 @@ OLP 진정한 악성변환률은 0.5–1.4%(Gonzalez-Moles 2021; 과거 5%는 �
 3. **표적병변(target lesion) + 점막 침범** → EM 의심. Mycoplasma 우선 배제(항생제 필요), 재발형은 HSV 유발 → 억제 항바이러스 (Kechichian 2024). 광범위 점막탈락이면 SJS/TEN 응급 감별.
 4. **동종 조혈모세포이식 병력 + 태선양 점막염·구강건조·개구장애** → 구강 cGVHD. NIH 2014 staging, 국소 스테로이드 rinse→전신 면역억제. 악성전환 monitoring (Dean 2022).
 5. **항바이러스 내성 의심(면역저하)** → helicase-primase 억제제(pritelivir/amenamevir) 고려 (Lv 2025).
+6. **(2026-12) 지속 수포·미란 (특히 치은 = 탈락성 치은염)** → DIF 생검. 협점막 우세·피부 동반이면 PV(전신 스테로이드, 피부과 협진), 치은 우세·안구 동반 가능이면 MMP(국소치료 1차, 안과 확인) (Morais 2024). 세부는 [[overviews/oral-immune-mediated-mucosal-disease-overview]].
+7. **(2026-12) 경구개 궤양 + 원인불명 타액저하 (젊은 환자)** → SLE 의심, 내과 의뢰 (García-Ríos 2022).
+8. **(2026-12) 베체트병 동반 재발성 궤양** → 관해기에 치주치료·위생 강화(궤양 빈도 감소), 활동기에는 침습적 치과치료 연기 (Mumcu 2021).
+
+### 축 8–11 — 라우팅 축 (2026-12 신설; 세부는 전용 overview)
+
+이 페이지가 구강내과 전 영역의 1차 분기점이 되도록, 2026-07 이후 별도 overview로 자란 영역을 축으로 연결한다. 수치는 각 overview가 종합한 값이다.
+
+| 축 | 언제 이 축으로 | 핵심 분기·수치 | 전용 overview |
+|---|---|---|---|
+| 8 항암 구강점막염 (Oral Mucositis, OM) | 항암·두경부 방사선 중 점막 궤양 | 소아: 꿀만 메타분석 지지(중증 입원 −4.33일), LLLT 소아 풀링 무효(RR 0.99); 예방 구강세정제 NMA에서 CHX 최하위; 성인 두경부 방사선은 L-아르기닌·L-글루타민 RCT | [[overviews/oral-mucositis-cancer-therapy-overview]] |
+| 9 미각·타액 기능장애 | 미각 이상·구강건조 호소 | 원인불명 미각장애 → 혈청 아연 + ≥3개월 아연 시도(효과 지연·누적); 방사선 미각장애는 타액선 선량 매개; 다약제(≥5종) 구강건조 OR 2.05, 아미트립틸린 최강 단일약제 신호 | [[overviews/taste-salivary-dysfunction-chemosensory-etiology-overview]], [[overviews/drug-induced-xerostomia-polypharmacy-oral-consequences-overview]], [[overviews/saliva-diagnostics-and-salivary-gland-dysfunction-overview]] |
+| 10 신경병성 구강안면통증 | 치성 원인이 확인되지 않는 통증 | 발작성·유발점 → 삼차신경통(카르바마제핀·옥스카르바제핀 1차); 시술 후 3개월 이상 지속통 → 외상후 삼차신경병증, 비가역 치료(재근관·발거) 중단 후 의뢰 | [[overviews/trigeminal-neuralgia-neuropathy-overview]], [[overviews/bms-orofacial-pain-neuropathic-mechanism-overview]] |
+| 11 정상 변이 | 백색 병소·융기를 OPMD/OLP로 의심하기 전 | 교흔·마찰성 각화증이 OLP로 오인되기 쉬움 → 더모스코피에서 Wickham striae 부재 확인, 원인 제거 후 경과관찰; 융기는 이갈이 근거 아님 | [[overviews/oral-mucosal-normal-variants-prevalence-diagnosis-overview]] |
+
+대표 논문: [[oral-medicine/mucositis/andriakopoulou-2024-oral-mucositis-pediatric-prevention-sr-ma]], [[oral-medicine/mucositis/zhang-2025-mouthwash-oral-mucositis-nma]], [[oral-medicine/salivary-chemosensory/kodama-2020-zinc-deficiency-guidelines-taste-disorders]], [[oral-medicine/trigeminal-neuralgia/rana-2023-trigeminal-neuralgia-therapeutic-approach-sr]], [[oral-medicine/trigeminal-neuralgia/alkhutari-2023-post-traumatic-trigeminal-neuropathy-endodontic-sr]], [[oral-medicine/normal-variants/baklouti-2023-whitish-patches-buccal-mucosa-dermoscopy]].
 
 ## Phase 2 확장 후보 (Stub)
 
 - [ ] `wiki/overviews/opmd-monitoring-protocol.md` — Risk-stratified follow-up cadence.
-- [ ] `wiki/overviews/bms-pharmacotherapy.md` — Clonazepam·TCA·SSRI 약물 비교.
-- [ ] `wiki/overviews/oms-diagnosis-treatment-protocol.md` — CT 판독·치과 처치·ENT 협진.
-- [ ] `wiki/overviews/oral-mucosal-lesion-differential.md` — OLK·OLP·RAS·candidiasis 감별.
+- [ ] `wiki/overviews/bms-pharmacotherapy.md` — Clonazepam·TCA·SSRI 약물 비교. (기전 쪽은 [[overviews/bms-orofacial-pain-neuropathic-mechanism-overview]]로 존재; 약물 비교는 Cochrane상 모두 매우 낮은 확실성)
+- [x] OMS 진단·치료 프로토콜 → [[overviews/odontogenic-maxillary-sinusitis-overview]] (+ [[overviews/odontogenic-maxillary-sinus-lavage-overview]])로 실현.
+- [ ] `wiki/overviews/oral-mucosal-lesion-differential.md` — OLK·OLP·RAS·candidiasis 감별. (부분 실현: 정상 변이 → [[overviews/oral-mucosal-normal-variants-prevalence-diagnosis-overview]], 면역매개 → [[overviews/oral-immune-mediated-mucosal-disease-overview]])
 
 ## Related overviews
 
 - [[overviews/drug-clinical-decision-ladder]] — 항생제·진통제 (OMS·RAS 보조)
 - [[overviews/sinus-lift-technique-selection]] — OMS와 상악동 거상 (인접)
+- [[overviews/odontogenic-maxillary-sinusitis-overview]] — 축 6 세부
+- [[overviews/oral-immune-mediated-mucosal-disease-overview]] — 축 7 세부 (DG·PV·MMP·EM·GVHD·SLE)
+- [[overviews/bms-orofacial-pain-neuropathic-mechanism-overview]] — 축 4 기전
+- [[overviews/oral-mucositis-cancer-therapy-overview]] — 축 8
+- [[overviews/taste-salivary-dysfunction-chemosensory-etiology-overview]] — 축 9
+- [[overviews/trigeminal-neuralgia-neuropathy-overview]] — 축 10
+- [[overviews/oral-mucosal-normal-variants-prevalence-diagnosis-overview]] — 축 11
 
 확신도 등급:
 - 축 2 OLK 악성전환 = [확인] (Pimenta-Barros 2025 SR+MA n=41,231 + Sapkota 2024 SR+MA n=7,614; Aguirre-Urizar 2021 보완).
 - 축 3 OLP = [확인] (고품질 SR + 비판적 평가).
-- 축 4 BMS = [확인] (narrative + Delphi).
+- 축 4 BMS = [확인] (narrative + Delphi) — 단 치료 효과의 확실성은 Cochrane상 전부 매우 낮음 (McMillan 2016, 2026-12 반영).
 - 축 5 RAS = [확인→근거보강] (치료 알고리즘은 narrative 위주이나, thalidomide 2차약은 Jian 2024 SR+MA 21 RCT n=1668, 비약물치료는 Damario 2025 45 RCT로 보강).
 - 축 6 OMS = [확인] (expert consensus).
 
@@ -226,6 +270,20 @@ OLP 진정한 악성변환률은 0.5–1.4%(Gonzalez-Moles 2021; 과거 5%는 �
 - [[oral-medicine/aphthous-stomatitis/damario-2025-recurrent-aphthous-stomatitis-treatments-review]] — 문헌고찰 (45 RCT, 2013–2023): 비약물치료(LLLT·오메가-3·천연 점막부착젤)가 스테로이드 못지않거나 우월, LLLT가 day-1 통증완화 최속. 축 5 RAS 비약물 옵션 확장. (narrative-review, 2025)
 - [[oral-medicine/jkda-2022-60-4-001]] — Observational study (KUMC Halitosis Clinic, n=246): 생리적 구취 진단 환자의 questionnaire·dietary·타액 검사 분석. 한국 환자 특성·진단·예방 protocol 기반. (cross-sectional, 2022)
 - [[oral-medicine/jkda-2025-63-9-004]] — Case report (단국대 구강악안면방사선과 한원정, JKDA 2025): 미용 필러 시술 후 발생한 악골 골흡수가 cyst로 오인된 사례 — CBCT 진단 framework, 환자 history-taking 중요성. (case-report, 2025)
+
+### 신규 추가 (2026-12)
+
+- [[oral-medicine/burning-mouth-syndrome/mcmillan-2016-interventions-treating-burning-mouth]] — Cochrane SR (23 RCT, 1,121명): BMS 전 개입 매우 낮은 확실성. 축 4 확실성 하향. (sr, 2016)
+- [[oral-medicine/burning-mouth-syndrome/lee-2024-burning-mouth-syndrome-clinical-treatment]] — 서울대 BMS 코호트 (n=248): 비약물 관리 선행, 아연 결핍 19.35%. 축 4 사다리 1-b. (retrospective, 2024)
+- [[oral-medicine/burning-mouth-syndrome/jaaskelainen-2018-burning-mouth-syndrome-neuropathic-pain]] — 말초형/중추형 아형. 축 4. (narrative-review, 2018)
+- [[oral-medicine/burning-mouth-syndrome/kouri-2024-small-fiber-neuropathy-burning-mouth-syndrome]] — 소섬유 신경병증 SR. 축 4. (sr, 2024)
+- [[oral-medicine/odontogenic-sinusitis/craig-2022-odontogenic-sinusitis-state-art]] — ENT 관점 ODS 리뷰. 축 6. (narrative-review, 2022)
+- [[oral-medicine/odontogenic-sinusitis/de-corso-2022-sinonasal-complications-dental-disease]] — FESS 코호트 n=262, 의인성 55%. 축 6. (retrospective, 2022)
+- [[oral-medicine/odontogenic-sinusitis/bisla-2022-odontogenic-infections-maxillary-sinus-changes]] — CBCT 치주 골소실 OR 2.2. 축 6. (cross-sectional, 2022)
+- [[oral-medicine/immune-mediated/morais-2024-pemphigus-vulgaris-mucous-membrane-pemphigoid-oral-sr]] — PV vs MMP 구강 감별 SR. 축 7. (sr, 2024)
+- [[oral-medicine/immune-mediated/garcia-rios-2022-oral-manifestations-systemic-lupus-erythematosus-sr]] — SLE 구강 소견 SR. 축 7. (sr, 2022)
+- [[oral-medicine/aphthous-stomatitis/mumcu-2021-oral-health-aetiological-behcet]] — 베체트병과 구강건강. 축 5·7. (narrative-review, 2021)
+- 축 8–11 대표 논문 6편은 위 라우팅 표 아래에 연결.
 
 ## Evidence Update — Desquamative Gingivitis: Pharmacological Management SR (Bandara 2025)
 
