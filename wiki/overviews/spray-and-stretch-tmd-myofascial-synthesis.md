@@ -22,7 +22,8 @@ source: synthesis
 > - **두 리뷰가 임상 위치를 정의**: Pal 2014(악안면, PMC 전문)는 분사신장을 교합스플린트·물리치료(초음파·TENS·LLLT)·트리거포인트 주사·근이완제·삼환계 항우울제·보툴리눔과 함께 2단계 알고리즘 안에 배치; Vázquez-Delgado 2010(구강안면통증 유닛)은 트리거포인트 치료 중 분사신장+직접주사를 **최선**으로 명시.
 > - **임상 적용**: 분사신장은 ① 통증스러운 수동신장 없이 개구량을 즉시 늘리는 워밍업/보조, ② 다른 침습 처치(건침)의 후통증 완화 보조로 적합. 단독 근치요법이 아니라 운동치료·자가신장·행동/교합 치료와 병용해야 한다.
 > - **예후·환자선택**: 만성 사례는 기분장애·불안 동반이 흔하고 예후가 나빠(Vázquez-Delgado 2010) 조기 진단·치료가 유리하며, 심리적 디스트레스가 처치후 통증 인식과 상관(Martín-Pintado 2014) → 다학제·심리사회 평가 병행.
-> - **근거 한계 정직하게**: 마스티케이션 RCT 0편, 대부분 초록 기반, sham-통제 부재, 효과 단시간. 분사신장은 "저비용·저위험 보조기법"으로 권장 가능하나 고근거 단독요법으로 과대평가 금지. 더 강한 모달리티(운동치료 SR, 보툴리눔 SR+MA)가 위키에 별도 존재.
+> - **[2026-12-15 갱신] 비교 대상의 함정**: Ustun 2024의 "건침에 비열등"은 건침 자체가 효과적일 때만 의미가 크다. 그런데 근육형 TMD 네트워크 메타분석에서 **건침·침술은 통증·압통역치가 위약과 차이 없었고** 건침은 개구량만 늘렸다 (Al-Moraissi 2022, 매우 낮은 확실성). 저작근 건침의 압통역치 +44.6% vs −5.5%(Tesch 2019)는 n=5 예비시험이다. → 분사신장이 건침과 비슷하다는 것은 분사신장의 *특이적* 효과를 입증하지 못한다. 저작근 트리거포인트에 대해 두 NMA 모두 상위권인 쪽은 **도수치료 (Manual Therapy, MT)** 다 (Al-Moraissi 2021 단기 1위 83.5%; Menéndez-Torre 2023 SUCRA 0.932).
+- **근거 한계 정직하게**: 마스티케이션 RCT 0편, 대부분 초록 기반, sham-통제 부재, 효과 단시간. 분사신장은 "저비용·저위험 보조기법"으로 권장 가능하나 고근거 단독요법으로 과대평가 금지. 더 강한 모달리티(운동치료 SR, 보툴리눔 SR+MA)가 위키에 별도 존재.
 
 ## Three-line Summary
 
@@ -58,7 +59,7 @@ The papers split into three tiers by evidence proximity:
 
 1. **An immediate, real effect on range of motion.** Koole 2019 showed vapocoolant spray to both cheeks increased maximal mouth opening in most subjects, with a larger relative gain in orofacial-pain patients than asymptomatic controls (P<.001). The clinical value: achieve the stretch benefit **without the discomfort of passive stretching**.
 
-2. **At least non-inferiority to dry needling.** In the only modern head-to-head RCT (Ustun 2024, trapezius), cold-spray-stretching matched dry needling on within-group improvement and scored *higher* on pressure pain threshold (P<.008) and disability (P<.028) — credible efficacy for the technique, even if the muscle is not masticatory.
+2. **At least non-inferiority to dry needling.** In the only modern head-to-head RCT (Ustun 2024, trapezius), cold-spray-stretching matched dry needling on within-group improvement and scored *higher* on pressure pain threshold (P<.008) and disability (P<.028) — credible efficacy for the technique, even if the muscle is not masticatory. **Caveat (2026-12-15):** non-inferiority to dry needling is a weak anchor, because in masticatory muscle pain neither dry needling nor acupuncture differed from placebo for pain or pressure pain threshold (dry needling improved only mouth opening; [[tmj/al-moraissi-2022-acupuncture-dry-needling-effective-management]], NMA, very low certainty). The masticatory dry-needling PPT gain often cited (+44.6% vs −5.5%; [[tmj/tesch-2019-effectiveness-dry-needling-local-pressure]]) is a 5-patient pilot.
 
 3. **A useful adjunct role.** Martín-Pintado 2014 shows spray-and-stretch can blunt the soreness *caused by* another trigger-point treatment (dry needling) — extending its utility beyond primary trigger-point therapy.
 
@@ -69,6 +70,7 @@ The papers split into three tiers by evidence proximity:
 - **No masticatory RCT exists.** The strongest masticatory evidence (Koole 2019) is non-randomized, sham-free, and measures only the *immediate* effect. All RCTs are in the trapezius.
 - **The effect is short-lived.** Martín-Pintado 2014 found the between-group benefit gone by 6 hours and **no change in pressure pain threshold** — consistent with a transient cutaneous-cooling/reflex mechanism, not durable tissue change.
 - **Reviews are narrative, not graded.** Pal 2014 explicitly flags spray-and-stretch (and ultrasound) as resting on empirical rather than high-grade evidence; the "most effective" claim in Vázquez-Delgado 2010 is expert opinion, not pooled data.
+- **Equivalence to dry needling is not proof of a specific effect.** If the comparator performs like placebo in jaw muscles (Al-Moraissi 2022), matching it shows little. Manual therapy ranks first or second in both masticatory NMAs ([[tmj/al-moraissi-2021-hierarchy-different-treatments-myogenous-temporomandibular]] short-term 83.5%; [[tmj/menendez-torre-2023-dry-needling-vs-manual-therapy-tmd-nma]] SUCRA 0.932) and is the stronger trigger-point arm.
 - **Stronger modalities exist in the wiki.** Exercise/manual-therapy SRs ([[tmj/gonzalez-sanchez-2023-tmj-physiotherapy-treatment-sr]], [[tmj/zhu-2024-exercise-therapy-tmj-derangement-sr]]) and botulinum-toxin SR+MAs ([[tmj/saini-2024-botulinum-toxin-tmd-sr-ma]], [[tmj/zhu-2020-btx-painful-tmd-sr-ma]]) carry higher evidence weight for TMD.
 
 ## Clinical bottom line
@@ -76,7 +78,7 @@ The papers split into three tiers by evidence proximity:
 Spray-and-stretch is best framed as a **low-cost, low-risk adjunct**, not a standalone cure for masticatory myofascial pain:
 
 - **Use it** as (a) a comfortable warm-up to gain mouth opening before/around active stretching, and (b) an adjunct to reduce soreness after invasive trigger-point procedures.
-- **Pair it** with exercise therapy, home self-stretching, and behavioral/occlusal management — the durable arms of TMD care.
+- **Pair it** with exercise therapy, home self-stretching, manual therapy, and behavioral management — the durable arms of TMD care. Where a trigger-point treatment is chosen, manual therapy has stronger comparative support than needling.
 - **Select patients** with attention to chronicity and psychosocial load: chronic cases with mood/anxiety carry poorer prognosis (Vázquez-Delgado 2010) and psychological distress correlates with post-treatment pain (Martín-Pintado 2014), so combine with multidisciplinary/psychosocial assessment.
 - **Set expectations**: the relief is immediate but short-lived; repeat application and a multimodal plan are required for lasting benefit.
 
@@ -96,6 +98,10 @@ Spray-and-stretch is best framed as a **low-cost, low-risk adjunct**, not a stan
 
 ## Related Pages
 
+- [[tmj/al-moraissi-2022-acupuncture-dry-needling-effective-management]] — NMA: dry needling/acupuncture ≈ placebo for pain and PPT in masticatory muscle pain (weakens the dry-needling comparator)
+- [[tmj/al-moraissi-2021-hierarchy-different-treatments-myogenous-temporomandibular]] — NMA (52 RCTs): manual therapy short-term rank 1 (83.5%)
+- [[tmj/tesch-2019-effectiveness-dry-needling-local-pressure]] — masticatory dry-needling PPT pilot (n=5)
+- [[tmj/menendez-torre-2023-dry-needling-vs-manual-therapy-tmd-nma]] — NMA: manual therapy SUCRA 0.932 > deep dry needling
 - [[tmj/chan-2022-myogenous-tmd-diagnosis-treatment-review]] — myogenous TMD diagnosis/treatment (DC/TMD)
 - [[tmj/gonzalez-sanchez-2023-tmj-physiotherapy-treatment-sr]] — TMD physiotherapy SR (higher evidence)
 - [[tmj/zhu-2024-exercise-therapy-tmj-derangement-sr]] — exercise therapy SR
