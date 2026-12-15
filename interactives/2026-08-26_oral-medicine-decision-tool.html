@@ -9,7 +9,19 @@ source_wiki:
   - wiki/overviews/oral-medicine-decision-ladder.md
   - wiki/oral-medicine/opmd/pimenta-barros-2025-leukoplakia-malignant-transformation-sr-ma.md
   - wiki/oral-medicine/opmd/sapkota-2024-oral-leukoplakia-recurrence-malignant.md
+  - wiki/oral-medicine/burning-mouth-syndrome/mcmillan-2016-interventions-treating-burning-mouth.md
+  - wiki/oral-medicine/burning-mouth-syndrome/lee-2024-burning-mouth-syndrome-clinical-treatment.md
+  - wiki/oral-medicine/burning-mouth-syndrome/jaaskelainen-2018-burning-mouth-syndrome-neuropathic-pain.md
+  - wiki/oral-medicine/odontogenic-sinusitis/craig-2022-odontogenic-sinusitis-state-art.md
+  - wiki/oral-medicine/odontogenic-sinusitis/de-corso-2022-sinonasal-complications-dental-disease.md
+  - wiki/oral-medicine/odontogenic-sinusitis/bisla-2022-odontogenic-infections-maxillary-sinus-changes.md
+  - wiki/oral-medicine/immune-mediated/morais-2024-pemphigus-vulgaris-mucous-membrane-pemphigoid-oral-sr.md
+  - wiki/oral-medicine/immune-mediated/garcia-rios-2022-oral-manifestations-systemic-lupus-erythematosus-sr.md
+  - wiki/oral-medicine/aphthous-stomatitis/mumcu-2021-oral-health-aetiological-behcet.md
 agenda: agenda/2026-08-26_oral-medicine-decision-tool.md
+updated: 2026-12-15
+notes: |
+  updated 2026-12-15: 오버뷰 2026-12-15 갱신 반영 — BMS: 혈청 아연 선별(Lee 2024 ≤70 μg/dL 19.35%)·비약물 관리 선행 단계·Cochrane 전 개입 매우 낮은 확실성(McMillan 2016)·국소 무반응 시 중추형 분기(Jääskeläinen 2018). OMS: 치주 골소실 OR 2.2(Bisla 2022)·영상 판독이 치과 병소 60–70% 놓침(Craig 2022)·의인성 55.34%·FESS 96.5%(De Corso 2022). 수포·궤양 축에 '지속 수포·미란' 양상 신설(PV vs MMP, DIF 생검 — Morais 2024)·SLE 경구개 궤양(García-Ríos 2022). RAS 베체트에 관해기 치주치료(Mumcu 2021). 축 8–11 라우팅 안내를 footer에 추가.
 ---
 -->
 
@@ -75,7 +87,7 @@ footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}
   var HK='_cr_h_2026_08_26_oral_medicine_decision_tool';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261121-v1';
+  const PAGE_VERSION='20261215-v1';
   var VK='_cr_v_2026_08_26_oral_medicine_decision_tool';
   try{
     var sv=localStorage.getItem(VK);
@@ -121,7 +133,9 @@ footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}
 <footer>
   근거: <code>wiki/overviews/oral-medicine-decision-ladder</code> 및 그 spine 논문.
   OLK Pimenta-Barros 2025(SR+MA 55편, n=41,231)·Sapkota 2024 · OLP Lodi 2020 Cochrane·Warnakulasuriya 2025·Bandara 2025(desquamative gingivitis SR) ·
-  RAS Jian 2024·Damario 2025·Manthiram 2023 · 수포궤양 Coppola 2023·Kechichian 2024·Dean 2022·Mancini 2025.<br>
+  RAS Jian 2024·Damario 2025·Manthiram 2023·Mumcu 2021 · 수포궤양 Coppola 2023·Kechichian 2024·Dean 2022·Mancini 2025·Morais 2024·García-Ríos 2022 · BMS McMillan 2016 Cochrane·Lee 2024·Jääskeläinen 2018 · OMS Craig 2022·De Corso 2022·Bisla 2022.<br>
+  이 도구 범위 밖(오버뷰 축 8–11, 각 전용 오버뷰): 항암 구강점막염 · 미각·타액 기능장애 · 신경병성 구강안면통증(삼차신경통·외상후 신경병증) · 정상 변이(교흔 등 — OLP 오인 주의).<br>
+  updated 2026-12-15: BMS 확실성·아연·비약물 단계, OMS 판독·원인 비율, PV/MMP·SLE 감별 추가.<br>
   updated 2026-08-30: OLK 전체 pooled MT 6.64% 추가(Pimenta-Barros 2025); OLP Bandara 2025 clobetasol+tacrolimus 병용 1차 확인 반영.<br>
   임상 판단을 대체하지 않는다.
 </footer>
@@ -151,7 +165,7 @@ footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}
     oms:[["ct","CT·CBCT",[["todo","미시행"],["done","시행 — 치성 단서 확인"]]],
          ["cause","원인 치아 처치",[["todo","미시행"],["done","완료"]]]],
     ves:[["kind","양상",[["phgs","소아 다발 수포 + 발열"],["lab","재발성 구순포진"],
-         ["em","표적병변 + 점막 침범"],["gvhd","이식 병력 + 태선양 점막염"],["res","면역저하 + 항바이러스 무반응"]]]]
+         ["em","표적병변 + 점막 침범"],["gvhd","이식 병력 + 태선양 점막염"],["pv","지속 수포·미란 (치은·협점막)"],["res","면역저하 + 항바이러스 무반응"]]]]
   };
   var DEF={olk:{form:"hom",size:"lt2",site:"low",oed:"no",rec:"no",risk:"ctrl"},
            olp:{form:"ret",ref:"na",drug:"no"},bms:{sec:"todo",psy:"low",meno:"no"},
@@ -230,10 +244,14 @@ footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}
     else if(T==="bms"){
       if(S.sec==="todo")
         O.push(box("r-stop","먼저 2차 원인을 배제한다 — 여기서 시작",
-          "BMS는 <b>배제 진단</b>이다. 빈혈 · 당뇨 · 갑상선 · 쇼그렌 · 칸디다 · 보철 적합도 · <b>약물 부작용</b>을 먼저 검토한다. 이걸 건너뛰고 약을 시작하면 치료 가능한 원인을 놓친다."));
+          "BMS는 <b>배제 진단</b>이다. 빈혈 · 당뇨 · 갑상선 · 쇼그렌 · 칸디다 · 보철 적합도 · <b>약물 부작용</b> · <b>혈청 아연</b>을 먼저 검토한다 (서울대 BMS 코호트 n=248에서 19.35%가 아연 ≤70 μg/dL — Lee 2024). 이걸 건너뛰고 약을 시작하면 치료 가능한 원인을 놓친다."));
       else{
-        O.push(box("r-go","1차 — Clonazepam 1mg 국소",
-          "정제를 <b>입에 머금는 방식</b>으로 TID 2–3주. 전신 흡수를 줄이면서 국소 효과를 노린다."));
+        O.push(box("r-go","먼저 — 비약물 관리 + 기대치 설명",
+          "악습관·이갈이 조절 + 타액대체제 + 상담만으로 첫 방문 뒤 통증(NRS)이 유의하게 줄었다 <span class='cite'>Lee 2024, 후향 n=248</span>. "+
+          "<b>완치를 보장하는 치료는 없다</b>고 미리 설명한다 — Cochrane에서 국소 clonazepam을 포함한 <b>모든 개입이 매우 낮은 확실성</b>이었다 <span class='cite'>McMillan 2016, RCT 23편</span>."));
+        O.push(box("r-mid","약물 1차 — Clonazepam 1mg 국소",
+          "정제를 <b>입에 머금는 방식</b>으로 TID 2–3주. 전신 흡수를 줄이면서 국소 효과를 노린다. 1차라는 것은 상대 순위일 뿐이다. "+
+          "<b>국소 반응이 없으면 중추형</b> 가능성 → 아래 저용량 삼환계·CBT 쪽으로 <span class='cite'>Jääskeläinen 2018</span>."));
         if(S.psy==="hi") O.push('<div class="info"><b>인지행동치료(CBT)</b> — 심리·정서 요소가 큰 환자에서 병행한다.</div>');
         O.push('<div class="info"><b>저용량 삼환계</b> — Amitriptyline 10–25mg 취침 전 또는 nortriptyline. 만성 신경병증 통증 처치 원칙을 따른다.</div>');
         if(S.meno==="yes") O.push('<div class="info"><b>폐경 후 여성</b> — 호르몬 보충을 부인과 협진으로 검토한다.</div>');
@@ -262,7 +280,7 @@ footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}
         if(S.preg==="yes")
           O.push('<div class="stop"><b>Thalidomide는 여기서 선택지가 아니다 — 임신·가임기 여성 절대 금기.</b> 중증·빈발이라도 이 게이트는 넘지 않는다. <b>콜히친 0.5–1mg/일</b>과 내과·구강내과 협진으로 간다.</div>');
         else
-          O.push('<div class="warn"><b>중증·빈발(≥6회/년) 또는 국소제 무반응 / 베체트 동반</b> → 콜히친 0.5–1mg/일 또는 thalidomide. 내과·구강내과 협진.<br>'+
+          O.push('<div class="warn"><b>중증·빈발(≥6회/년) 또는 국소제 무반응 / 베체트 동반</b> → 콜히친 0.5–1mg/일 또는 thalidomide. 내과·구강내과 협진. 베체트병이면 <b>관해기에 치주치료</b>(6개월 후 궤양 빈도 감소), 활동기 침습 치료는 연기 <span class="cite">Mumcu 2021</span>.<br>'+
             '<b>Thalidomide 근거와 한계</b> <span class="cite">Jian 2024 SR+MA, 21 RCT n=1,668</span> — 완전반응 RR <b>6.95</b>(위약 대비)·<b>2.18</b>(타약물 대비), 재발간격 <b>+26.9일</b>, 궤양 수·크기·TNF-α 감소. '+
             '<b>단 통증(VAS)은 개선되지 않았다.</b> 부작용 RR 1.87(말초신경병증·혈전색전). <b>25mg/일이 효능–안전 sweet spot</b>이며 신경병증 증상이 나오면 즉시 중단한다.</div>');
       }
@@ -273,13 +291,13 @@ footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}
         "단측이라는 사실 자체가 치성을 가리킨다. 의심 치아(특히 <b>상악 1·2·3대구치</b>)를 평가한다."));
       if(S.ct==="todo")
         O.push(box("r-stop","다음 단계 — CT 또는 CBCT",
-          "단측 혼탁 확인과 <b>치성 단서</b>(근단 침범 · 구강상악동루 · 잔존 치근 · 임플란트)를 함께 본다. 영상 없이 항생제만 반복하는 것이 이 질환의 전형적 지연 경로다."));
+          "단측 혼탁 확인과 <b>치성 단서</b>(근단 침범 · 구강상악동루 · 잔존 치근 · 임플란트)를 함께 본다. 영상 없이 항생제만 반복하는 것이 이 질환의 전형적 지연 경로다. <b>치주 골소실도 확인</b>한다 — 치근단 병소보다 강한 점막비후 예측인자였다(OR 2.2) <span class='cite'>Bisla 2022</span>. 영상의학과 판독은 치과 병소의 60–70%를 놓치므로 <b>판독에 치과 소견이 없어도 치과 평가는 생략하지 않는다</b> <span class='cite'>Craig 2022</span>."));
       else if(S.cause==="todo")
         O.push(box("r-mid","원인 치아 처치가 본치료다",
-          "근관치료 · 발치 · 구강상악동루 폐쇄 · 임플란트 적합도 평가. <b>원인을 남긴 채 항생제만으로는 낫지 않는다.</b>"));
+          "근관치료 · 발치 · 구강상악동루 폐쇄 · 임플란트 적합도 평가. <b>원인을 남긴 채 항생제만으로는 낫지 않는다.</b> 원인은 <b>의인성(임플란트·발치)이 55.34%</b>로 치성 병변(44.65%)보다 많았다 <span class='cite'>De Corso 2022, n=262</span>."));
       else
         O.push(box("r-go","원인 처치 완료 — 잔존 증상이면 ENT 협진",
-          "기능적 내시경 부비동 수술(FESS)이 필요한 경우가 있다."));
+          "기능적 내시경 부비동 수술(FESS)이 필요한 경우가 있다. 치성 상악동염 FESS 성공률 96.5%, 동시 ENT+치과 수술 58% <span class='cite'>De Corso 2022</span>."));
       O.push('<div class="info"><b>항생제</b> — Amoxicillin-clavulanate 7–10일. 만성·재발 시에는 배양 결과에 따른다.</div>');
     }
 
@@ -294,6 +312,10 @@ footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}
         "<b>광범위 점막탈락이면 SJS/TEN을 응급 감별한다</b> — 이건 구강내과 경로가 아니라 응급 경로다."));
       else if(K==="gvhd") O.push(box("r-mid","구강 만성 이식편대숙주병(cGVHD)",
         "동종 조혈모세포이식 병력 + 태선양 점막염 · 구강건조 · 개구장애. <b>NIH 2014 staging</b>으로 등급을 매기고 국소 스테로이드 rinse에서 시작해 필요 시 전신 면역억제로 올린다. <b>악성전환 감시</b>가 따라붙는다. <span class='cite'>Dean 2022</span>"));
+      else if(K==="pv") O.push(box("r-stop","지속 수포·미란 → 직접면역형광(DIF) 생검",
+        "천포창(PV)·점막유천포창(MMP) 모두 <b>구강에서 먼저 나타난다</b>(71.4% / 91%), DIF IgG 양성 100%. "+
+        "<b>협점막 우세·피부 동반 → PV</b>: 전신 스테로이드, 피부과 협진. <b>치은 우세(탈락성 치은염)·안구 동반 가능 → MMP</b>: 국소치료 1차, 안과 확인. <span class='cite'>Morais 2024 SR</span><br>"+
+        "젊은 환자의 <b>경구개 궤양 + 원인불명 타액저하</b>면 전신홍반루푸스(SLE)를 고려해 내과 의뢰한다 <span class='cite'>García-Ríos 2022 SR</span>."));
       else O.push(box("r-stop","항바이러스 내성 의심 (면역저하)",
         "표준 항바이러스에 반응하지 않는 면역저하 환자에서는 <b>헬리케이스-프라이메이스 억제제</b>(pritelivir · amenamevir)를 고려한다. <span class='cite'>Lv 2025</span>"));
       O.push('<div class="info">이 축은 <b>재발성 아프타(RAS)와 임상적으로 감별 대상</b>이며, 다수가 <b>HSV를 공통 유발인자</b>로 공유한다.</div>');
