@@ -384,6 +384,7 @@ LLM-Wiki `implants/surface/` 35편+ (2026-06까지 15편+횡단인용 3편; 2026
 - [[overviews/isq-loading-threshold]] — 표면별 stability dip과 부하 결정
 - [[overviews/sinus-lift-technique-selection]] — OD 술기 (표면처리 보완)
 - [[overviews/immediate-implant-conditions]] — 즉시식립에서 표면 선택
+- [[overviews/implants-clinical-decision-ladder]] — Implants (general) — Risk·Survival·Peri-implantitis Decision Ladder (synthesizes 3 newer papers that point to this page)
 
 ## Wiki Coverage Caveat
 
