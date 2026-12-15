@@ -90,3 +90,4 @@ The relationship between occlusal forces and periodontitis has been a century-lo
 <!-- thesis-reviewed: 2026-11-22 — Campiño 2019 SR (abstract-only) added; reinforces the deflationary modifier thesis, no change to the bottom line -->
 - [[overviews/implant-occlusion-loading-biomechanics-overview]] — the implant counterpart: osseointegrated implants lack a PDL, so occlusal force is neither cushioned nor sensed and design aims at load minimization. Contrast with this page, where the PDL lets occlusion act only as a modifier of inflammation-driven loss.
 - [[overviews/bruxism-muscle-overload-axis]] — bruxism as the shared upstream overload factor discharging into TMJ/muscle, teeth/prostheses, or implants.
+- [[overviews/restorative-margin-periodontal-interface-overview]] — Restorative Margin ↔ Periodontal Interface: Biologic Width, Margin Placement & FDP Health — 7-paper synthesis (synthesizes 4 newer papers that point to this page)
