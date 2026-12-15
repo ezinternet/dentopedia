@@ -146,6 +146,11 @@ This study defines a therapeutic window for post-operative rinsing protocols: 0.
 
 Flapless surgery (Kim 2009) → higher supraperiosteal vascularity → better-perfused wound bed → optimal microenvironment for saline-enhanced fibroblast migration (Huynh 2016) → more efficient wound closure and ECM deposition. While this chain is inferential across two independent studies, it aligns mechanistically with Bhatavadekar 2012's framing of peri-implant soft tissue as a hypovascular-hypocellular zone requiring deliberate management: every measure that increases vascularity or accelerates fibroblast response is additive.
 
+## Related Overviews
+
+- [[overviews/implants-soft-tissue-km-augmentation-techniques]] — Peri-Implant KM Augmentation — Surgical Technique Selection Guide (synthesizes 6 newer papers that point to this page)
+- [[overviews/peri-implantitis-management-overview]] — 임플란트주위염(Peri-implantitis) — 역학·예방·치료 종합 (synthesizes 3 newer papers that point to this page)
+
 ## Related Papers
 
 - [[implants/peri-implantitis/mahardawi-2023-lack-keratinized-mucosa-peri-implantitis-sr-ma]] — SR+MA (22 studies, 13,265 implants): OR 2.78 overall; OR 3.68 adjusted; I²=0% with uniform case definition — primary quantitative anchor for peri-implantitis risk axis
