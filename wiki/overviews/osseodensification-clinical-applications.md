@@ -185,6 +185,11 @@ The spine SR (Fontes Pereira 2023) has low-to-moderate evidence quality, few RCT
 
 ---
 
+## Related Overviews
+
+- [[overviews/implants-clinical-decision-ladder]] — Implants (general) — Risk·Survival·Peri-implantitis Decision Ladder (synthesizes 14 newer papers that point to this page)
+- [[overviews/versah-protocol-selection-map]] — Versah Densah® 제조사 프로토콜 5종 — 술기 선택 의사결정 지도 (protocol-selection map) (synthesizes 8 newer papers that point to this page)
+
 ## Related Papers
 
 ### 신규 ingest cluster (2026-07-15)
