@@ -99,6 +99,7 @@ IANB 해부학적 실패 원인 local-anesthesia 6편 종합: 실패는 다인�
 
 ## Related overviews
 
+- [[overviews/maxillary-anesthesia-innervation-variants-overview]] — 상악 짝 overview: MSA 존재 약 37–57%, 제1대구치 PSA 100%, 대구개공 제3대구치 맞은편 63.9%, 부구개공 73.5%; 상악 대구치 발치는 협측 침윤 = PSA (합병증만 4.0% vs 0%)
 - [[overviews/mandibular-anesthesia-efficacy-ladder]] — 자매 overview: 실패 극복의 약물·기법 효능 사다리(articaine 침윤·보충/병용주사·진정·골내마취)
 - [[overviews/computerized-needle-free-anesthesia-delivery-overview]] — 전달장치 축(CCLAD/STA/골내마취 QuickSleeper) — 대체 전달 경로
 
