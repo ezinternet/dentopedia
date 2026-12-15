@@ -7,7 +7,17 @@ status: done
 category: bone-graft
 source_wiki:
   - wiki/overviews/bone-regeneration-protocol-ladder.md
+  - wiki/bone-regeneration/ridge-preservation/zhang-2026-component-network-meta-analysis-scaffold.md
+  - wiki/bone-regeneration/ridge-preservation/khehra-2025-arp-xenograft-collagen-membrane-rct.md
+  - wiki/bone-regeneration/ridge-preservation/siu-2023-flap-versus-flapless-alveolar-ridge.md
+  - wiki/bone-regeneration/ridge-preservation/macbeth-2022-alveolar-ridge-preservation-guided-bone-regeneration-socket-seal.md
+  - wiki/bone-regeneration/ridge-preservation/jung-2013-radiographic-evaluation-different-techniques-ridge.md
+  - wiki/bone-regeneration/ridge-preservation/cecchinato-2026-biomaterial-used-to-counteract-ridge.md
+  - wiki/bone-regeneration/ridge-preservation/lam-2024-alveolar-ridge-preservation-in-posterior.md
 agenda: agenda/2026-08-26_arp-decision-tool.md
+updated: 2026-12-15
+notes: |
+  updated 2026-12-15: 오버뷰 2026-12-15 갱신(ARP RCT·cNMA 11편) 반영 — ① 상악 구치부 ARP가 측방 상악동거상 필요 89%→40–43%(Lam 2024) 정보 추가, ② β-TCP 상자에 코팅 β-TCP −77.5% vs 자연치유 −43.3%(Jung 2013)·alloplast 성분효과 0(Zhang 2026) 경고, ③ DBBM 상자에 성분 cNMA(차폐막 최대 기여 −1.31 mm, 확실성 낮음), ④ 협측 온전+두께 ≥1mm면 막 생략 가능(Khehra 2025)·판막 여부 치수차 없음(Siu 2023), ⑤ 다수 발치에 인접 2치 ARP 효과(Cecchinato 2026), ⑥ 협측 결손에 GBR이 socket seal보다 식립 시 열개 적음(Macbeth 2022). 손실량 막대 수치·분기 로직은 변경 없음.
 ---
 -->
 
@@ -76,7 +86,7 @@ footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}
   var HK='_cr_h_2026_08_26_arp_decision_tool';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261121-v1';
+  const PAGE_VERSION='20261215-v1';
   var VK='_cr_v_2026_08_26_arp_decision_tool';
   try{
     var sv=localStorage.getItem(VK);
@@ -153,7 +163,7 @@ footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}
   <table>
     <tr><th>재료</th><th>국내 상황</th><th>참고 비용</th></tr>
     <tr><td><b>Bio-Oss</b> (DBBM, Geistlich)</td><td>정식 수입. 근거 가장 풍부</td><td>1.0g 약 25–30만원</td></tr>
-    <tr><td><b>β-TCP</b> (KoreaBone·OsteoOn 등)</td><td>국산, 가용성 좋음. 근거 다소 약함</td><td>Bio-Oss의 약 1/3</td></tr>
+    <tr><td><b>β-TCP</b> (KoreaBone·OsteoOn 등)</td><td>국산, 가용성 좋음. 근거 약함 (코팅 β-TCP가 자연치유보다 나빴던 RCT 1편 — Jung 2013)</td><td>Bio-Oss의 약 1/3</td></tr>
     <tr><td><b>자가치아입자</b> (APDM)</td><td>Smart Dentin Grinder로 chairside 처리. <b>환자 동의 + 발치 치아 즉시 처리</b>가 전제</td><td>처리 장비 의존</td></tr>
     <tr><td><b>동종골</b> (DemBone)</td><td>미국 근거 풍부하나 국내 가용성·수입비용·종교적 이슈로 제한적</td><td>—</td></tr>
     <tr><td><b>Cytoplast dPTFE</b></td><td>정식 수입</td><td>1매 약 8–12만원</td></tr>
@@ -201,7 +211,8 @@ footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}
         ? " 협측 결손 ≥3mm + 심미부위이므로 <b>ARP + 연조직 seal(FGG 또는 CTG)</b>을 함께 계획한다."
         : "";
       V.push(box("r-go","ARP 시행",
-        "즉시식립이 불가하고 4–6개월 뒤 임플란트를 계획한다면 <b>발치와 보존을 한다</b>. 자연 치유만으로는 <b>수평 폭이 가장 흔히 부족해진다</b>."+extra));
+        "즉시식립이 불가하고 4–6개월 뒤 임플란트를 계획한다면 <b>발치와 보존을 한다</b>. 자연 치유만으로는 <b>수평 폭이 가장 흔히 부족해진다</b>."+extra+
+        " <span class='cite'>상악 구치부도 대상 — ARP로 나중에 측방 상악동거상이 필요한 부위가 89% → 40–43%로 줄었다 (Lam 2024 pilot RCT, n=28).</span>"));
     } else if(S.plan==="pros"){
       V.push(box(S.esth==="yes"?"r-mid":"r-info", S.esth==="yes"?"ARP 권장 (심미부위)":"ARP 선택적",
         "임플란트 계획이 없고 고정성 보철·의치로 간다면 ARP는 <b>선택</b>이다."+
@@ -240,10 +251,12 @@ footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}
     }
     if(S.cost==="tight"){
       M.push(box("r-mid","β-TCP + 콜라겐 막 (비용 민감)",
-        "국산 β-TCP(KoreaBone·OsteoOn 등)는 Bio-Oss의 약 1/3 비용이다. 다만 <b>근거는 다소 약하고 흡수가 가변적</b>이다 — 심미부위나 결손이 큰 케이스에서는 DBBM을 권한다."));
+        "국산 β-TCP(KoreaBone·OsteoOn 등)는 Bio-Oss의 약 1/3 비용이다. 다만 <b>근거는 약하고 흡수가 가변적</b>이다 — 심미부위나 결손이 큰 케이스에서는 DBBM을 권한다."+
+        "<br><b>주의:</b> 폴리락타이드 코팅 β-TCP는 6개월 폭 감소가 −77.5%로 <b>자연 치유(−43.3%)보다 나빴다</b> (Jung 2013 RCT, n=40). 성분 네트워크 메타분석에서도 합성골(alloplast) 효과는 0이었다 (Zhang 2026). '합성골 = 싼 DBBM'으로 보지 않는다. <span class='cite'>[확인]</span>"));
     } else {
       M.push(box("r-go","DBBM(Bio-Oss) + 콜라겐 막 — 1차 선택",
-        "이종골 + 콜라겐 막이 <b>근거가 가장 풍부</b>하고 국내 가용성도 좋다. 자가골은 이종골 대비 임상 결과 차이가 미미하다."));
+        "이종골 + 콜라겐 막이 <b>근거가 가장 풍부</b>하고 국내 가용성도 좋다. 자가골은 이종골 대비 임상 결과 차이가 미미하다."+
+        "<br><span class='cite'>성분별로 보면 수평 폭 보존에 가장 크게 기여한 것은 <b>차폐막</b>(MD −1.31 mm)이고 동종골(−0.77)·PRF(−0.40)가 뒤따랐으며, 이종골 단독(−0.57)은 유의하지 않았다 (Zhang 2026 성분 NMA, RCT 31편 — 확실성 낮음~매우 낮음, 순위가 아니라 성분 틀로 읽을 것).</span>"));
     }
     M.push('<div class="info"><b>자가골 mix</b> — 같은 부위 osteotomy나 다른 부위 chip으로 자가골을 얻을 수 있으면 이종골과 섞는다. <b>동종골</b>(DemBone)은 미국 근거는 풍부하나 국내 가용성·비용·종교적 이슈로 선택이 제한된다.</div>');
     document.getElementById("material").innerHTML=M.join("");
@@ -252,13 +265,16 @@ footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}
     var F=[];
     if(S.count==="many"){
       F.push(box("r-mid","판막 거상 + GBR 원칙 (다수 발치)",
-        "인접 치아 영향이 우려되는 다수 발치는 판막을 들고 <b>4벽 재건(GBR principle)</b>으로 접근한다."));
+        "인접 치아 영향이 우려되는 다수 발치는 판막을 들고 <b>4벽 재건(GBR principle)</b>으로 접근한다."+
+        " <span class='cite'>인접 2치 발치도 ARP 대상이다 — DBBM-C + 흡수성 막으로 6개월 폭 감소가 23.0% vs 자연치유 57.7% (Cecchinato 2026 다기관 RCT, n=42).</span>"));
     } else if(S.buccal==="intact"){
       F.push(box("r-go","무피판 + Bio-Col 프로토콜",
-        "1–2개 발치 + 협측골 온전(4벽)이면 판막 없이 <b>DBBM + 콜라겐 막 위치</b>로 충분하다. <b>1차 봉합 불요.</b>"));
+        "1–2개 발치 + 협측골 온전(4벽)이면 판막 없이 <b>DBBM + 콜라겐 막 위치</b>로 충분하다. <b>1차 봉합 불요.</b> 판막을 들어도 치수는 나아지지 않는다 (Siu 2023 RCT, n=24)."+
+        (S.bbt==="ge1" ? "<br><b>협측골이 두꺼우면(약 1mm 이상) 막을 생략해도 된다</b> — 콜라겐 복합 이종골 단독과 막 추가가 모든 지표에서 같았다 (Khehra 2025 RCT, n=20). 얇은 협측골에는 적용하지 않는다." : "")));
     } else if(S.buccal==="d12"){
       F.push(box("r-mid","판막 거상 + DBBM + dPTFE 막",
-        "협측 1–2벽 결손이면 판막을 들고 dPTFE(Cytoplast) 막을 쓴다. <b>4–6주 후 제거가 전제</b>다."));
+        "협측 1–2벽 결손이면 판막을 들고 dPTFE(Cytoplast) 막을 쓴다. <b>4–6주 후 제거가 전제</b>다."+
+        " <span class='cite'>막을 쓰는 GBR(Bio-Oss + Bio-Gide)이 socket seal(Bio-Oss + Mucograft)보다 식립 시 열개가 적었다 — 57% vs 85% (Macbeth 2022 RCT, 상악 전방, n=42).</span>"));
     } else {
       F.push(box("r-stop","판막 + DBBM + dPTFE + 연조직 seal",
         "협측 결손 ≥3mm"+(S.esth==="yes"?" + 심미부위":"")+" — 판막 거상 + dPTFE 막에 더해 <b>FGG 또는 CTG로 연조직 seal</b>을 추가한다."));
