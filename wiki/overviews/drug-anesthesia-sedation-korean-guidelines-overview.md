@@ -111,6 +111,10 @@ JKDA 61권 4호(2023) 짝 논문 2편 기반 스캐폴드 overview: 한국 2022�
 
 ---
 
+## Related Overviews
+
+- [[overviews/mandibular-anesthesia-efficacy-ladder]] — 하악 마취 효율 ladder — IANB·articaine 침윤·보충주사·진정 종합 (synthesizes 3 newer papers that point to this page)
+
 ## Related Papers
 
 ### 한국 가이드라인 현황 (본 overview 1차 근거)
