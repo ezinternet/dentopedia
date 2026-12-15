@@ -333,6 +333,7 @@ Five newly ingested papers move the tissue question from a footnote to a central
 
 - [[overviews/implant-failure-mbl-risk-factors-overview]] — general MBL risk-factor synthesis; explicitly flagged the absence of a dedicated platform-switching page and deferred the connection-geometry question here
 - [[overviews/implants-clinical-decision-ladder]] — general implant decision ladder; platform switching is one design-choice branch within it
+- [[overviews/abutment-seal-crown-mucosa-design-checklist-overview]] — Abutment Designs the Seal, Crown Designs the Mucosa — an 8-Point Evidence Checklist (지대주는 seal을, 크라운은 건강한 점막을 설계한다 — 8개 항목 근거 점검) (synthesizes 4 newer papers that point to this page)
 
 ## Evidence Update — The Mechanistic Foundation: Microgap Position and Micromovement (2026-11-10)
 
