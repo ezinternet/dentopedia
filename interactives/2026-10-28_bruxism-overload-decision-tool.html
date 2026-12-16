@@ -7,7 +7,10 @@ status: done
 category: occlusion
 source_wiki:
   - wiki/overviews/bruxism-muscle-overload-axis.md
-agenda: N/A
+agenda: agenda/2026-12-16_bruxism-overload-tool-merge.md
+notes: |
+  2026-12-16 — 같은 제목의 2026-08-26판을 이 파일로 통합(08-26판 삭제).
+  08-26판에만 있던 Chawki 2026 SR(31,209개) 항목(생존 57.5–100%, 기계적 합병증 최대 60%, 스플린트 시 마모 1.8배↓)을 근거 카드·스플린트 설명에 복원.
 ---
 -->
 
@@ -123,7 +126,7 @@ section { margin-bottom: 14px; }
   var HK='_cr_h_2026_10_28_bruxism_overload_decision_too';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261121-v1';
+  const PAGE_VERSION='20261216-v1';
   var VK='_cr_v_2026_10_28_bruxism_overload_decision_too';
   try{
     var sv=localStorage.getItem(VK);
@@ -146,8 +149,8 @@ section { margin-bottom: 14px; }
 <body>
 
 <h1>이갈이·저작근 과부하 결정 도구</h1>
-<p class="subtitle">인과 사슬(상류 → 하류) 시각화 + 중재 작용 지점 매칭 | 2026-10-28 업데이트<br>
-근거: Song 2021 · Vidal 2025 SR+MA · Shafiee 2025 · Larsson 2023 · Deng 2023 · de-la-torre-canales 2024 · Singh 2024 Cochrane</p>
+<p class="subtitle">인과 사슬(상류 → 하류) 시각화 + 중재 작용 지점 매칭 | 2026-10-28 업데이트 · 2026-12-16 통합판<br>
+근거: Song 2021 · Vidal 2025 SR+MA · Shafiee 2025 · Larsson 2023 · Chawki 2026 SR · Deng 2023 · de-la-torre-canales 2024 · Singh 2024 Cochrane</p>
 
 <!-- INPUTS -->
 <section>
@@ -325,8 +328,8 @@ section { margin-bottom: 14px; }
       <span>Larsson 2023 Cox 회귀 (n=278)<br>이갈이·남성 독립 예측인자</span>
     </div>
     <div class="ev-b amber">
-      <strong>임플란트 파절률 ~0.5%</strong>
-      <span>Song 2021 · Stilwell 2024<br>Late failure; PDL 없어 충격흡수 결여</span>
+      <strong>임플란트 파절률 ~0.5%; 생존율 57.5–100% (비이갈이보다 낮음)</strong>
+      <span>Song 2021 · Stilwell 2024 · Chawki 2026 SR(31,209개)<br>Late failure; PDL 없어 충격흡수 결여; 기계적 합병증 최대 60%; 스플린트 정기 착용 시 보철 마모 1.8배↓ (관찰연구)</span>
     </div>
   </div>
 </section>
@@ -369,7 +372,7 @@ function update() {
 
   const splintSub = document.getElementById('splint-sub');
   if (hasImplant !== 'no') {
-    splintSub.innerHTML = `힘을 분산·완충. <strong style="color:var(--green);">임플란트 이갈이 환자의 1차 필수 보호</strong>. PDL이 없어 충격흡수·고유감각 결여 → 스플린트가 유일한 완충재.<br><br><strong>근거</strong>: Song 2021 (임플란트 스플린트 권고) · Stilwell 2024 (PDL 없어 과부하 취약).<br><strong>신규</strong>: Shafiee 2025 — 스플린트 적용 시 임플란트 응력 <strong>33–73% 감소</strong>.`;
+    splintSub.innerHTML = `힘을 분산·완충. <strong style="color:var(--green);">임플란트 이갈이 환자의 1차 필수 보호</strong>. PDL이 없어 충격흡수·고유감각 결여 → 스플린트가 유일한 완충재.<br><br><strong>근거</strong>: Song 2021 (임플란트 파절률 ~0.5%, 스플린트 권고) · Stilwell 2024 (PDL 없어 과부하 취약) · Chawki 2026 SR(31,209개): 스플린트 정기 착용 시 보철 재료 마모 1.8배↓ (관찰연구).<br><strong>신규</strong>: Shafiee 2025 — 스플린트 적용 시 임플란트 응력 <strong>33–73% 감소</strong>.`;
   } else {
     splintSub.innerHTML = `힘을 분산·완충. 구조물을 보호하되 근육 힘 자체를 줄이진 않음.<br><br><strong>근거</strong>: 운동요법 ≥ 스플린트 동등 (Zhang 2021). 수면이갈이에서 스플린트·biofeedback 우위 (Minakuchi 2022 SR).<br><strong>신규</strong>: Shafiee 2025 — 스플린트 적용 시 임플란트 응력 <strong>33–73% 감소</strong>.`;
   }
