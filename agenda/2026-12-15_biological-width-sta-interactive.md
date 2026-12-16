@@ -40,3 +40,7 @@ tags: [biologic-width, supracrestal-tissue-attachment, crown-lengthening, restor
 - [x] 연구별 수치 비교 (출처 인라인)
 - [x] 변연-골정 거리 시뮬레이터 (Alam <2 mm, Castelo-Baz, Lanning/Hamasni 2019 근거)
 - [x] 사진 속 수치 검증 표
+
+# Notes / Decisions
+
+- 2026-12-17: 인터랙티브 색인 카테고리 perio → anatomy(해부·생리 — 저작근·악관절·구강구조)로 이동. 치은 부착 조직 구조 탐색기라 해부 축이 맞음. 데미안님 요청.
