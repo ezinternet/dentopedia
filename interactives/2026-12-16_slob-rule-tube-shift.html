@@ -21,7 +21,7 @@ notes: |
 <title>SLOB 규칙 시뮬레이터 — 튜브 이동으로 협·설측 구별</title>
 <script>
 /* llm-wiki cache-refresh */
-const PAGE_VERSION = '20261216-v2';
+const PAGE_VERSION = '20261216-v4';
 const _VK = 'slob_rule_tube_shift_ver';
 const _HK = 'slob_rule_tube_shift_hidden';
 try {
@@ -41,87 +41,103 @@ document.addEventListener('visibilitychange', () => {
 </script>
 <style>
 :root {
-  --bg: #F2F3EF;
+  --bg: #EEF1F6;
   --surface: #FFFFFF;
-  --text: #1A2030;
-  --muted: #5B6475;
-  --line: #D9DCD3;
-  --ref: #1F8A70;      /* 기준 구조물 */
-  --obj: #D9480F;      /* 대상물 */
-  --tube: #3B4A6B;
-  --buccal: #2563A8;
-  --lingual: #8A4FBF;
-  --film: #15181D;
+  --text: #141A2E;
+  --muted: #4A5370;
+  --line: #D3D9E6;
+  --ref: #0BA37A;      /* 기준 구조물 */
+  --obj: #F2460C;      /* 대상물 */
+  --tube: #22356E;
+  --buccal: #1463E0;
+  --lingual: #9230DB;
+  --film: #0E1118;
+  --beam: #FFC91F;
 }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--text);
+body { margin: 0; background: var(--bg); color: var(--text); font-size: 17px;
   font-family: -apple-system, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif; }
-.wrap { max-width: 1080px; margin: 0 auto; padding: 20px 18px 48px; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 24px 18px 52px; }
 
-/* ---------- 헤더: SLOB 워드마크 ---------- */
-header { display: flex; align-items: flex-end; gap: 28px; flex-wrap: wrap; margin-bottom: 16px; }
-.mark { display: flex; gap: 14px; }
-.mark .l { display: flex; flex-direction: column; align-items: center; }
-.mark .big { font-size: 54px; font-weight: 900; line-height: 1; letter-spacing: -1px; }
-.mark .small { font-size: 13px; color: var(--muted); margin-top: 4px; }
-.mark .l.s .big, .mark .l.l .big { color: var(--lingual); }
-.mark .l.o .big, .mark .l.b .big { color: var(--buccal); }
-.lede { flex: 1; min-width: 260px; font-size: 15px; line-height: 1.55; margin: 0; }
-.lede .s { color: var(--lingual); font-weight: 700; }
-.lede .b { color: var(--buccal); font-weight: 700; }
+/* ---------- 헤더: SLOB 타이틀 ---------- */
+header { margin-bottom: 20px; }
+.kicker { font-size: 15px; font-weight: 800; letter-spacing: .04em; color: var(--tube); margin-bottom: 6px; }
+.mark { display: flex; gap: 10px; flex-wrap: wrap; }
+.mark .l { display: flex; flex-direction: column; align-items: center; min-width: 100px;
+  padding: 10px 14px 10px; border-radius: 18px; color: #fff; box-shadow: 0 6px 18px rgba(20,26,46,.18); }
+.mark .big { font-size: 104px; font-weight: 900; line-height: .95; letter-spacing: -2px; }
+.mark .small { font-size: 20px; font-weight: 700; margin-top: 2px; opacity: .95; }
+.mark .l.s, .mark .l.l { background: linear-gradient(160deg, #A94BF0, var(--lingual)); }
+.mark .l.o, .mark .l.b { background: linear-gradient(160deg, #3B84F5, var(--buccal)); }
+.lede { font-size: 19px; line-height: 1.6; margin: 16px 0 0; max-width: 900px; }
+.lede .s { color: var(--lingual); font-weight: 800; }
+.lede .b { color: var(--buccal); font-weight: 800; }
+@media (max-width: 640px) {
+  .mark .l { min-width: 70px; padding: 8px 10px; }
+  .mark .big { font-size: 64px; } .mark .small { font-size: 15px; }
+}
 
-.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
-.top { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
-.tabs { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
-.tabs button { border: 0; background: var(--surface); padding: 6px 12px; font-size: 13px; cursor: pointer; color: var(--muted); }
-.tabs button.on { background: var(--text); color: #fff; }
-.cap { font-size: 13px; color: var(--muted); }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px;
+  box-shadow: 0 2px 10px rgba(20,26,46,.05); }
+.top { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
+.tabs { display: inline-flex; border: 1.5px solid var(--tube); border-radius: 10px; overflow: hidden; }
+.tabs button { border: 0; background: var(--surface); padding: 9px 16px; font-size: 16px; font-weight: 700; cursor: pointer; color: var(--tube); }
+.tabs button.on { background: var(--tube); color: #fff; }
+.cap { font-size: 15px; color: var(--muted); font-weight: 600; }
 svg { display: block; width: 100%; height: auto; }
 
 /* ---------- 무대: 장면 + 우측 사진 (항상 나란히) ---------- */
-.stage { display: grid; grid-template-columns: 1.25fr 1fr; gap: 14px; align-items: start; }
+.stage { display: grid; grid-template-columns: 1.25fr 1fr; gap: 16px; align-items: start; }
 .shots { display: flex; flex-direction: column; gap: 8px; }
-.shots .label { font-size: 12px; color: var(--muted); font-weight: 600; }
-.live { border-radius: 12px; overflow: hidden; outline: 3px solid var(--text); outline-offset: -3px; }
-.shot { display: grid; grid-template-columns: 34px 1fr; gap: 8px; align-items: center; padding: 4px; border-radius: 12px; }
-.shot.cur { background: #EEF0EA; }
-.shot .arrow { font-size: 24px; font-weight: 900; color: var(--tube); text-align: center; line-height: 1; }
-.shot .arrow small { display: block; font-size: 10px; font-weight: 600; color: var(--muted); margin-top: 3px; }
+.shots .label { font-size: 15px; color: var(--text); font-weight: 800; }
+.live { border-radius: 12px; overflow: hidden; outline: 4px solid var(--tube); outline-offset: -4px; }
+.shot { display: grid; grid-template-columns: 52px 1fr; gap: 8px; align-items: center; padding: 5px; border-radius: 12px; }
+.shot.cur { background: #FFF1C2; box-shadow: inset 0 0 0 2px var(--beam); }
+.shot .arrow { font-size: 30px; font-weight: 900; color: var(--tube); text-align: center; line-height: 1; }
+.shot .arrow small { display: block; font-size: 13px; font-weight: 700; color: var(--muted); margin-top: 4px; }
 .shot svg { border-radius: 10px; }
 
 /* ---------- 컨트롤 ---------- */
-.ctrl { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 20px; margin-top: 14px; }
-@media (max-width: 640px) { .ctrl { grid-template-columns: 1fr; } .mark .big { font-size: 42px; } }
-.row label { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 4px; }
-.row label span:last-child { font-variant-numeric: tabular-nums; color: var(--muted); }
-input[type=range] { width: 100%; accent-color: var(--tube); }
-.btns { grid-column: 1 / -1; display: flex; gap: 8px; flex-wrap: wrap; }
-.btn { border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 7px 12px;
-  font-size: 13px; cursor: pointer; color: var(--text); }
-.btn:hover { border-color: var(--text); }
-.btn.on { background: var(--text); color: #fff; border-color: var(--text); }
-.ends { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); margin-top: 2px; }
+.ctrl { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 24px; margin-top: 16px; }
+@media (max-width: 640px) { .ctrl { grid-template-columns: 1fr; } }
+.row label { display: flex; justify-content: space-between; font-size: 16px; font-weight: 700; margin-bottom: 6px; }
+.row label span:last-child { font-variant-numeric: tabular-nums; color: var(--tube); }
+input[type=range] { width: 100%; accent-color: var(--tube); height: 22px; }
+.btns { grid-column: 1 / -1; display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.btn { border: 1.5px solid var(--line); background: var(--surface); border-radius: 10px; padding: 10px 16px;
+  font-size: 16px; font-weight: 600; cursor: pointer; color: var(--text); }
+.btn:hover { border-color: var(--tube); }
+.btn.on { background: var(--tube); color: #fff; border-color: var(--tube); }
+#setB { color: var(--buccal); border-color: #A9C8F5; }
+#setL { color: var(--lingual); border-color: #D6B5F2; }
+#quizBtn { color: #B45309; border-color: #F5C97A; background: #FFF7E6; }
+#quizBtn.on { background: #F59E0B; color: #fff; border-color: #F59E0B; }
+.ends { display: flex; justify-content: space-between; font-size: 14px; color: var(--muted); margin-top: 3px; }
+.quiz { display: none; align-items: center; gap: 8px; padding-left: 12px; border-left: 2px solid var(--line); }
+.quiz.show { display: inline-flex; }
+.quiz .qhint { font-size: 16px; color: var(--text); font-weight: 800; }
+.quiz .qa { font-weight: 800; color: #fff; }
+.quiz .qa.b { background: var(--buccal); border-color: var(--buccal); }
+.quiz .qa.l { background: var(--lingual); border-color: var(--lingual); }
 
 /* ---------- 판정 ---------- */
-.verdict { margin-top: 12px; border-radius: 10px; padding: 12px 14px; font-size: 15px; line-height: 1.5;
-  background: #F6F7F4; border: 1px solid var(--line); min-height: 70px; }
-.verdict .big { font-size: 20px; font-weight: 800; display: block; margin-bottom: 2px; }
-.verdict.same { background: #F4EEFA; border-color: #D8C6EC; }
+.verdict { margin-top: 14px; border-radius: 12px; padding: 14px 18px; font-size: 17px; line-height: 1.55;
+  background: #F4F6FA; border: 1.5px solid var(--line); min-height: 80px; }
+.verdict .big { font-size: 26px; font-weight: 900; display: block; margin-bottom: 4px; }
+.verdict.same { background: #F1E4FC; border-color: #C99BF0; }
 .verdict.same .big { color: var(--lingual); }
-.verdict.opp { background: #EAF2FB; border-color: #BFD5EE; }
+.verdict.opp { background: #E1EDFD; border-color: #8DB6F2; }
 .verdict.opp .big { color: var(--buccal); }
-.quiz { display: none; margin-top: 10px; gap: 8px; }
-.quiz.show { display: flex; }
-.quiz .btn { flex: 1; font-weight: 700; }
-.legend { display: flex; gap: 14px; font-size: 12px; color: var(--muted); margin-top: 10px; flex-wrap: wrap; }
-.dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; vertical-align: -1px; }
-footer { margin-top: 18px; font-size: 12px; color: var(--muted); line-height: 1.6; }
+.legend { display: flex; gap: 18px; font-size: 15px; color: var(--muted); margin-top: 12px; flex-wrap: wrap; font-weight: 600; }
+.dot { display: inline-block; width: 13px; height: 13px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+footer { margin-top: 20px; font-size: 14px; color: var(--muted); line-height: 1.65; }
 </style>
 </head>
 <body>
 <div class="wrap">
 
 <header>
+  <div class="kicker">협·설측 위치 판별 · Buccal Object Rule (튜브 이동법)</div>
   <div class="mark" aria-label="SLOB">
     <div class="l s"><div class="big">S</div><div class="small">ame</div></div>
     <div class="l l"><div class="big">L</div><div class="small">ingual</div></div>
@@ -166,10 +182,6 @@ footer { margin-top: 18px; font-size: 12px; color: var(--muted); line-height: 1.
   </div>
 
   <div class="verdict" id="verdict"></div>
-  <div class="quiz" id="quiz">
-    <button class="btn" data-a="B">협측 (Buccal)</button>
-    <button class="btn" data-a="L">설측 (Lingual)</button>
-  </div>
 
   <div class="ctrl">
     <div class="row">
@@ -184,9 +196,10 @@ footer { margin-top: 18px; font-size: 12px; color: var(--muted); line-height: 1.
     </div>
     <div class="btns">
       <button class="btn" id="play">▶ 자동 스윕</button>
+      <button class="btn" id="quizBtn">? 퀴즈 모드</button>
+      <span class="quiz" id="quiz"><span class="qhint">정답은?</span><button class="btn qa b" data-a="B">협측</button><button class="btn qa l" data-a="L">설측</button></span>
       <button class="btn" id="setB">대상물 → 협측</button>
       <button class="btn" id="setL">대상물 → 설측</button>
-      <button class="btn" id="quizBtn">? 퀴즈 모드</button>
     </div>
   </div>
 </section>
@@ -242,12 +255,12 @@ footer { margin-top: 18px; font-size: 12px; color: var(--muted); line-height: 1.
     el('path', { d: 'M0,0 L10,5 L0,10 Z', fill: css('--tube') }, m);
 
     // 바깥 라벨
-    el('text', { x: C.x, y: 30, 'text-anchor': 'middle', 'font-size': 13, fill: css('--lingual'), 'font-weight': 700 }, svg,
+    el('text', { x: C.x, y: 30, 'text-anchor': 'middle', 'font-size': 21, fill: css('--lingual'), 'font-weight': 700 }, svg,
       '설측 · 혀 (Lingual) — 센서');
-    el('text', { x: 12, y: 448, 'font-size': 13, fill: css('--buccal'), 'font-weight': 700 }, svg, '협측 · 볼 (Buccal)');
-    el('text', { x: 12, y: 464, 'font-size': 11, fill: css('--muted') }, svg, '튜브가 바깥에서 위로 쏩니다');
-    el('text', { x: 10, y: C.y + 4, 'font-size': 12, fill: css('--muted') }, svg, H ? '◀ 근심' : '▲ 상방');
-    el('text', { x: 510, y: C.y + 4, 'font-size': 12, fill: css('--muted'), 'text-anchor': 'end' }, svg, H ? '원심 ▶' : '하방 ▼');
+    el('text', { x: 12, y: 440, 'font-size': 21, fill: css('--buccal'), 'font-weight': 700 }, svg, '협측 · 볼 (Buccal)');
+    el('text', { x: 12, y: 462, 'font-size': 18, fill: css('--muted') }, svg, '튜브가 바깥에서 위로 쏩니다');
+    el('text', { x: 10, y: C.y + 4, 'font-size': 19, fill: css('--muted') }, svg, H ? '◀ 근심' : '▲ 상방');
+    el('text', { x: 510, y: C.y + 4, 'font-size': 19, fill: css('--muted'), 'text-anchor': 'end' }, svg, H ? '원심 ▶' : '하방 ▼');
 
     // 센서
     el('rect', { x: 110, y: SENSOR_Y - 13, width: 300, height: 13, rx: 3, fill: '#2B2F36' }, svg);
@@ -259,16 +272,16 @@ footer { margin-top: 18px; font-size: 12px; color: var(--muted); line-height: 1.
 
     // 치아 단면 (위=설측 절반, 아래=협측 절반)
     el('ellipse', { cx: C.x, cy: C.y, rx: 92, ry: 80, fill: '#FBFAF5', stroke: '#C9C3AE', 'stroke-width': 2 }, svg);
-    el('path', { d: `M${C.x - 92},${C.y} A92,80 0 0 1 ${C.x + 92},${C.y} Z`, fill: css('--lingual'), opacity: .07 }, svg);
-    el('path', { d: `M${C.x - 92},${C.y} A92,80 0 0 0 ${C.x + 92},${C.y} Z`, fill: css('--buccal'), opacity: .07 }, svg);
-    el('text', { x: C.x + 96, y: C.y - 44, 'font-size': 11, fill: css('--lingual') }, svg, '설측 절반');
-    el('text', { x: C.x + 96, y: C.y + 54, 'font-size': 11, fill: css('--buccal') }, svg, '협측 절반');
+    el('path', { d: `M${C.x - 92},${C.y} A92,80 0 0 1 ${C.x + 92},${C.y} Z`, fill: css('--lingual'), opacity: .16 }, svg);
+    el('path', { d: `M${C.x - 92},${C.y} A92,80 0 0 0 ${C.x + 92},${C.y} Z`, fill: css('--buccal'), opacity: .16 }, svg);
+    el('text', { x: C.x + 114, y: C.y - 50, 'font-size': 18, fill: css('--lingual') }, svg, '설측 절반');
+    el('text', { x: C.x + 114, y: C.y + 62, 'font-size': 18, fill: css('--buccal') }, svg, '협측 절반');
 
     // 빔 (원뿔) + 투영선
     const pr = proj(s.x, s.y, C.x, C.y), po = proj(s.x, s.y, C.x, oy);
     const hide = state.quiz && !state.answered;
     el('path', { d: `M${s.x - 10},${s.y - 14} L${pr - 34},${SENSOR_Y} L${pr + 34},${SENSOR_Y} L${s.x + 10},${s.y - 14} Z`,
-      fill: '#F6E7A8', opacity: .28 }, svg);
+      fill: css('--beam'), opacity: .32 }, svg);
     el('line', { x1: s.x, y1: s.y - 14, x2: pr, y2: SENSOR_Y, stroke: css('--ref'), 'stroke-width': 1.6, opacity: .6 }, svg);
     el('line', { x1: s.x, y1: s.y - 14, x2: po, y2: SENSOR_Y, stroke: hide ? '#999' : css('--obj'), 'stroke-width': 1.6,
       opacity: hide ? .35 : .6, 'stroke-dasharray': '6 4' }, svg);
@@ -277,24 +290,24 @@ footer { margin-top: 18px; font-size: 12px; color: var(--muted); line-height: 1.
 
     // 기준 구조물
     el('circle', { cx: C.x, cy: C.y, r: 11, fill: css('--ref') }, svg);
-    el('text', { x: C.x - 16, y: C.y + 4, 'text-anchor': 'end', 'font-size': 11, fill: css('--ref'), 'font-weight': 700 }, svg, '기준(치근)');
+    el('text', { x: C.x - 16, y: C.y + 4, 'text-anchor': 'end', 'font-size': 18, fill: css('--ref'), 'font-weight': 700 }, svg, '기준(치근)');
 
     // 대상물
     if (hide) {
-      el('rect', { x: C.x - 70, y: C.y - 70, width: 140, height: 140, rx: 10, fill: '#EDEEE8', opacity: .94 }, svg);
-      el('text', { x: C.x, y: C.y - 16, 'text-anchor': 'middle', 'font-size': 34, fill: '#8B8F98', 'font-weight': 800 }, svg, '?');
-      el('text', { x: C.x, y: C.y + 12, 'text-anchor': 'middle', 'font-size': 12, fill: '#6B7080' }, svg, '대상물 깊이 숨김');
-      el('text', { x: C.x, y: C.y + 30, 'text-anchor': 'middle', 'font-size': 12, fill: '#6B7080' }, svg, '사진만 보고 맞혀보세요');
+      el('rect', { x: C.x - 110, y: C.y - 78, width: 220, height: 156, rx: 10, fill: '#EDEEE8', opacity: .94 }, svg);
+      el('text', { x: C.x, y: C.y - 26, 'text-anchor': 'middle', 'font-size': 34, fill: '#8B8F98', 'font-weight': 800 }, svg, '?');
+      el('text', { x: C.x, y: C.y + 10, 'text-anchor': 'middle', 'font-size': 19, fill: '#6B7080' }, svg, '대상물 깊이 숨김');
+      el('text', { x: C.x, y: C.y + 36, 'text-anchor': 'middle', 'font-size': 19, fill: '#6B7080' }, svg, '사진만 보고 맞혀보세요');
     } else {
       el('circle', { cx: C.x, cy: oy, r: 8, fill: css('--obj'), stroke: '#fff', 'stroke-width': 2 }, svg);
-      el('text', { x: C.x + 14, y: oy + 4, 'font-size': 11, fill: css('--obj'), 'font-weight': 700 }, svg, '대상물');
+      el('text', { x: C.x + 14, y: oy + 4, 'font-size': 18, fill: css('--obj'), 'font-weight': 700 }, svg, '대상물');
     }
 
     // 튜브 — 노즐이 위(치아 쪽)를 향함
     const g = el('g', { transform: `translate(${s.x},${s.y}) rotate(${-a})` }, svg);
-    el('path', { d: 'M-11,-14 L11,-14 L16,6 L-16,6 Z', fill: '#5C6B8E' }, g);
+    el('path', { d: 'M-11,-14 L11,-14 L16,6 L-16,6 Z', fill: '#4A62A8' }, g);
     el('rect', { x: -22, y: 6, width: 44, height: 36, rx: 6, fill: css('--tube') }, g);
-    el('text', { x: 0, y: 29, 'text-anchor': 'middle', 'font-size': 10, fill: '#fff', 'font-weight': 700 }, g, 'X-ray');
+    el('text', { x: 0, y: 29, 'text-anchor': 'middle', 'font-size': 13, fill: '#fff', 'font-weight': 700 }, g, 'X-ray');
 
     // 튜브 이동 화살표
     if (Math.abs(a) >= 2) {
@@ -329,10 +342,10 @@ footer { margin-top: 18px; font-size: 12px; color: var(--muted); line-height: 1.
     el('circle', { cx: cx + dx, cy: cy + dy, r: r * 0.055, fill: css('--obj'), stroke: '#fff', 'stroke-width': 1.5 }, svg);
 
     if (opts.labels) {
-      el('text', { x: 10, y: h - 10, 'font-size': 11, fill: '#9AA3AE' }, svg, state.axis === 'H' ? '◀ 근심' : '▲ 상방');
-      el('text', { x: w - 10, y: h - 10, 'font-size': 11, fill: '#9AA3AE', 'text-anchor': 'end' }, svg, state.axis === 'H' ? '원심 ▶' : '하방 ▼');
+      el('text', { x: 10, y: h - 10, 'font-size': 15, fill: '#9AA3AE' }, svg, state.axis === 'H' ? '◀ 근심' : '▲ 상방');
+      el('text', { x: w - 10, y: h - 10, 'font-size': 15, fill: '#9AA3AE', 'text-anchor': 'end' }, svg, state.axis === 'H' ? '원심 ▶' : '하방 ▼');
       const a = state.axis === 'H' ? aH : aV;
-      el('text', { x: 10, y: 20, 'font-size': 11, fill: '#C8CED6' }, svg,
+      el('text', { x: 10, y: 20, 'font-size': 15, fill: '#C8CED6' }, svg,
         Math.abs(a) < 2 ? '튜브 정방향' : `튜브 ${a > 0 ? '+' : ''}${a}°`);
     }
   }
@@ -343,6 +356,10 @@ footer { margin-top: 18px; font-size: 12px; color: var(--muted); line-height: 1.
     const a = ang();
     const off = relOffset(a, state.dep);
     const tubeWord = state.axis === 'H' ? (a < 0 ? '근심' : '원심') : (a < 0 ? '상방' : '하방');
+    if (Math.abs(a) < 2 && state.quiz && !state.answered) {
+      v.innerHTML = '<span class="big">튜브를 움직여 보세요</span>사진에서 대상물이 어느 쪽으로 가는지 보고, 아래 <b>[? 퀴즈 모드]</b> 옆 <b>협측 / 설측</b> 버튼으로 답하세요.';
+      return;
+    }
     if (Math.abs(a) < 2) {
       v.innerHTML = '<span class="big">튜브를 움직여 보세요</span>정방향에서는 대상물이 기준과 겹쳐 보여 협·설측을 알 수 없습니다.';
       return;
@@ -354,7 +371,7 @@ footer { margin-top: 18px; font-size: 12px; color: var(--muted); line-height: 1.
     const same = Math.sign(off) === Math.sign(a);
     const moveWord = state.axis === 'H' ? (off < 0 ? '근심' : '원심') : (off < 0 ? '상방' : '하방');
     if (state.quiz && !state.answered) {
-      v.innerHTML = `<span class="big">튜브: ${tubeWord} 이동 → 대상물: ${moveWord} 이동</span>대상물은 협측일까요, 설측일까요?`;
+      v.innerHTML = `<span class="big">튜브: ${tubeWord} 이동 → 대상물: ${moveWord} 이동</span>대상물은 협측일까요, 설측일까요? — 아래 <b>[? 퀴즈 모드]</b> 옆 버튼으로 답하세요.`;
       return;
     }
     let pre = '';
@@ -384,8 +401,9 @@ footer { margin-top: 18px; font-size: 12px; color: var(--muted); line-height: 1.
     $('dep').disabled = hidden;
     $('dep').value = hidden ? 0 : state.dep;
     $('depVal').textContent = hidden ? '숨김' : (state.dep < -8 ? '협측' : state.dep > 8 ? '설측' : '기준과 같은 깊이');
-    $('quiz').classList.toggle('show', hidden && Math.abs(ang()) >= 2);
+    $('quiz').classList.toggle('show', hidden);
     $('quizBtn').classList.toggle('on', state.quiz);
+    $('setB').style.display = $('setL').style.display = hidden ? 'none' : '';
     const a = ang();
     $('s0').classList.toggle('cur', a <= -2); $('s1').classList.toggle('cur', Math.abs(a) < 2); $('s2').classList.toggle('cur', a >= 2);
 
