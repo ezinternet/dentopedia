@@ -1,0 +1,363 @@
+<!--
+---
+title: "저작근의 움직임 — 개구·폐구·저작 주기 근육 시뮬레이터"
+type: interactive
+date: 2026-12-16
+status: done
+category: occlusion
+agenda: agenda/2026-12-16_mastication-muscles-movement-interactive.md
+source_wiki: []
+notes: |
+  측면 2D 모식도 — 하악 회전·전방 활주, 9개 저작근·설골상근의 수축/신장·활성 카드.
+  활성도는 교과서적 근전도 순서를 단순화한 값(실측 아님), 화면에 명시.
+  위키에 저작근 해부·기능 전용 페이지 없음(2026-12-16 grep 확인) → source_wiki 비어 있음.
+---
+-->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>저작근의 움직임 — 개구·폐구·저작 주기 근육 시뮬레이터</title>
+<script>
+/* llm-wiki cache-refresh */
+const PAGE_VERSION = '20261216-v1';
+const _VK = 'mastication_muscles_movement_ver';
+const _HK = 'mastication_muscles_movement_hidden';
+try {
+  const sv = localStorage.getItem(_VK);
+  if (sv && sv !== PAGE_VERSION) { localStorage.setItem(_VK, PAGE_VERSION); location.reload(true); }
+  else localStorage.setItem(_VK, PAGE_VERSION);
+} catch(e) {}
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) { try { localStorage.setItem(_HK, Date.now()); } catch(e) {} }
+  else {
+    try {
+      const ht = parseInt(localStorage.getItem(_HK) || '0');
+      if (ht && (Date.now() - ht) > 30 * 60 * 1000) { localStorage.setItem(_HK, '0'); location.reload(true); }
+    } catch(e) {}
+  }
+});
+</script>
+<meta name="claude:search" content="측면에서 본 하악과 저작근 모식도에서 개구, 폐구, 저작 주기 동안 각 근육이 수축하고 늘어나는 모습을 보여주는 인터랙티브 해부 설명 페이지. 슬라이더로 입을 벌리고 버튼으로 저작 반복을 재생하며, 근육을 누르면 기시·정지·작용·신경이 나온다. 측두근, 교근, 내·외측익돌근, 이복근, 악설골근의 활성도 막대와 과두 회전·활주를 함께 보여준다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Gothic+A1:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#ffffff;--ink:#22182a;--mut:#6b5d72;--card:#ffffff;--line:#e8dccf;--acc:#6a2fb5;--bone:#f7c9a1;--bone2:#fbdcc0;--bst:#e0a47a;--tooth:#fffdf8;--sk:#f7e6d2}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Gothic A1",system-ui,sans-serif;overflow-x:clip}
+header{padding:22px 16px 6px;text-align:center}
+.brush{display:inline-block;background:#6a2fb5;color:#fff;padding:14px 44px 16px;clip-path:polygon(2% 8%,10% 0,30% 6%,52% 1%,74% 7%,92% 0,100% 12%,97% 40%,100% 70%,96% 100%,78% 93%,55% 100%,33% 94%,12% 100%,0 88%,3% 55%,0 30%)}
+header div,main,footer{max-width:1240px;margin:0 auto}
+h1{font:44px/1.05 Jua,"Gothic A1",sans-serif;margin:0}
+h1 small{display:block;font-size:22px;opacity:.9;margin-top:4px}
+header p{margin:12px auto 0;color:var(--mut);max-width:70ch}
+main{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px;padding:18px 16px}
+@media(max-width:880px){main{grid-template-columns:minmax(0,1fr)}}
+.stage{background:#fff;border:1px solid var(--line);border-radius:16px;padding:8px;position:relative}
+svg{width:100%;height:auto;display:block}
+.hud{display:flex;flex-wrap:wrap;gap:8px 18px;padding:6px 10px 2px;font-size:14px;color:var(--mut)}
+.hud b{color:var(--ink);font-size:20px;font-weight:800}
+#phase{display:inline-block;padding:4px 12px;border-radius:999px;color:#fff;font-weight:800;font-size:15px}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;padding:10px}
+button{font:600 15px "Gothic A1",sans-serif;min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+button:focus-visible,input:focus-visible{outline:3px solid #f0a020;outline-offset:2px}
+.sl{display:flex;align-items:center;gap:10px;padding:0 10px 10px;font-size:14px;color:var(--mut)}
+.sl input{flex:1;accent-color:var(--acc);height:44px}
+.tg{display:flex;flex-wrap:wrap;gap:14px;padding:0 10px 10px;font-size:14px}
+.tg label{display:flex;align-items:center;gap:6px;min-height:32px;cursor:pointer}
+aside{display:flex;flex-direction:column;gap:14px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+h2{font:22px/1.15 Jua,"Gothic A1",sans-serif;margin:0 0 8px}
+#desc{margin:0;font-size:15px}
+.row{display:grid;grid-template-columns:7.2em minmax(0,1fr) 4.2em;align-items:center;gap:8px;padding:5px 4px;border-radius:8px;cursor:pointer;font-size:14px}
+.row:hover,.row.sel{background:#f3ecf9}
+.row i{display:block;height:12px;border-radius:6px;background:var(--line);overflow:hidden}
+.row i s{display:block;height:100%;border-radius:6px}
+.row em{font-style:normal;text-align:end;font-variant-numeric:tabular-nums;color:var(--mut);font-size:13px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
+dl{margin:0;display:grid;grid-template-columns:4em minmax(0,1fr);gap:4px 10px;font-size:15px}
+dt{color:var(--mut)}dd{margin:0}
+#inf h2 small{font:14px "Gothic A1";color:var(--mut);margin-left:6px}
+.note{font-size:13px;color:var(--mut)}
+.cards h2 span{display:block;font:13px "Gothic A1";color:var(--mut);margin-top:2px}
+.cg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.mc{border:2px solid var(--line);border-radius:12px;padding:8px 10px;background:var(--card);cursor:pointer;transition:background .25s,border-color .25s,box-shadow .25s,transform .25s,opacity .25s;opacity:.55}
+.mc h3{margin:0;font:17px/1.2 Jua,sans-serif;display:flex;align-items:center;gap:6px}
+.mc h3 small{display:none}.mc p{display:none}
+.mc p{margin:6px 0 0;font-size:13.5px;line-height:1.45}
+.mc .st{display:inline-block;margin-top:6px;font:700 12px "Gothic A1";padding:3px 10px;border-radius:999px;background:var(--line);color:var(--mut)}
+.mc .m{display:block;height:6px;border-radius:3px;background:var(--line);margin-top:8px;overflow:hidden}.mc .m s{display:block;height:100%;background:var(--c);width:0}
+.mc.on{opacity:1;border-color:var(--c);background:color-mix(in srgb,var(--c) 16%,var(--card));box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 35%,transparent),0 8px 22px color-mix(in srgb,var(--c) 35%,transparent);transform:scale(1.03)}
+.mc.on .st{background:var(--c);color:#fff}
+.mc.mid{opacity:.85;border-color:color-mix(in srgb,var(--c) 60%,var(--line))}
+.mc.mid .st{background:color-mix(in srgb,var(--c) 30%,var(--card));color:var(--ink)}
+.mc.str .st{background:#eef1f5;color:#40607a}
+.mc.sel{outline:3px solid #f0a020;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.mc{transition:none}.mc.on{transform:none}}
+footer{padding:0 16px 28px}
+.tg1{font:17px Jua,sans-serif;fill:#fff}.tg2{font:600 11px "Gothic A1",sans-serif;fill:#fff;opacity:.92}.lb{cursor:pointer}
+.bl{font:15px Jua,sans-serif;fill:#1d1620;paint-order:stroke;stroke:#fff;stroke-width:3px;pointer-events:none}.ld{stroke:#1d1620;stroke-width:1.6;fill:none}
+.mu{cursor:pointer}
+.nolb .lb,.nolb .bl,.nolb .ld{display:none}
+</style>
+</head>
+<body>
+<header><div>
+<h1 class="brush">저작근의 움직임<small>Muscles of Mastication</small></h1>
+<p>개구 → 폐구 → 교합으로 이어지는 저작 주기에서 어떤 근육이 수축하고(진하게·불룩) 어떤 근육이 늘어나는지 측면에서 봅니다. 근육·이름표·카드를 누르면 기시·정지·작용·신경이 나옵니다.</p>
+</div></header>
+<main>
+<section class="stage">
+<div class="hud">
+<span id="phase">휴지</span>
+<span>절치 개구량 <b id="mm">0</b> mm</span>
+<span>과두 <b id="cd" style="font-size:16px">회전</b></span>
+</div>
+<svg id="jaw" viewBox="206 40 590 610" role="img" aria-label="저작근 측면 모식도">
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#1d1620"/></marker>
+<linearGradient id="gBone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fde0c3"/><stop offset=".55" stop-color="#f7c9a0"/><stop offset="1" stop-color="#ecb185"/></linearGradient>
+<linearGradient id="gTooth" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e9e0d3"/><stop offset=".3" stop-color="#fffdf9"/><stop offset=".65" stop-color="#fffefb"/><stop offset="1" stop-color="#e4d9ca"/></linearGradient>
+<linearGradient id="gMax" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7c9a0" stop-opacity="0"/><stop offset=".45" stop-color="#f7c9a0" stop-opacity=".85"/><stop offset="1" stop-color="#f3bd92"/></linearGradient>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#8a5130" flood-opacity=".2"/></filter>
+<pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r=".7" fill="var(--bst)" opacity=".35"/></pattern>
+</defs>
+<g id="skull">
+<path d="M468 262 L498 268 L506 330 L488 334 Z" fill="var(--bone2)" stroke="var(--bst)" stroke-dasharray="3 3"/>
+<path filter="url(#sh)" d="M246 238 C290 232 340 228 384 230 C398 232 402 248 388 255 C380 258 376 258 372 258 C362 246 350 240 336 237 C322 234 312 240 306 252 C303 266 302 282 300 296 C298 322 278 326 274 302 C266 296 254 292 248 286 C244 272 243 252 246 238 Z" fill="url(#gBone)" stroke="#d9956a" stroke-width="1.6"/>
+<ellipse cx="300" cy="262" rx="10" ry="12" fill="#efb689" stroke="#d9956a" stroke-width="1.4"/><ellipse cx="300" cy="263" rx="5" ry="6" fill="#dc9a6c"/>
+<path d="M318 274 C322 276 326 278 327 281 C320 306 312 334 305 362 C306 334 310 304 318 274 Z" fill="url(#gBone)" stroke="#d9956a" stroke-width="1.2"/>
+<path d="M372 258 C385 262 395 272 410 276" fill="none" stroke="var(--bst)" stroke-dasharray="2 4"/>
+<path class="ld" d="M262 200 L290 236"/><text class="bl" x="226" y="196">측두골</text>
+<path class="ld" d="M254 372 L282 314"/><text class="bl" x="216" y="392">유양돌기</text>
+<path class="ld" d="M336 196 L318 300"/><text class="bl" x="320" y="190">경상돌기</text>
+</g>
+<polyline id="trace" fill="none" stroke="#f0a020" stroke-width="2" stroke-dasharray="1 4" stroke-linecap="round"/>
+<g id="L_sub"></g>
+<g id="hy"><path d="M412 588 C428 604 472 606 492 592 C496 594 497 599 494 602 C474 618 424 616 408 597 C406 593 408 589 412 588 Z" fill="url(#gBone)" stroke="#d9956a" stroke-width="1.6"/><path class="ld" d="M372 626 L420 604"/><text class="bl" x="320" y="632">설골</text></g>
+<g id="mand" filter="url(#sh)">
+<g id="lower"></g>
+<path d="M318 256 C314 290 314 330 318 370 C321 410 326 440 342 456 C356 468 380 470 404 466 C430 462 444 468 470 472 C540 480 610 478 650 470 C676 464 692 446 694 424 C696 404 690 388 682 376 L664 373 C600 377 520 379 478 375 C456 372 446 356 442 336 C436 304 430 268 426 240 C424 233 419 233 417 240 C406 262 392 276 374 278 C358 280 348 270 344 262 Z" fill="url(#gBone)" stroke="#d9956a" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M330 420 C336 446 352 458 380 462 M470 466 C540 474 610 472 650 464" fill="none" stroke="#e0a176" stroke-width="5" stroke-linecap="round" opacity=".45"/>
+<path d="M446 350 C452 372 470 392 500 404" fill="none" stroke="#fff3e6" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+<ellipse cx="331" cy="250" rx="16" ry="11" transform="rotate(-12 331 250)" fill="url(#gBone)" stroke="#d9956a" stroke-width="1.6"/>
+<ellipse cx="604" cy="424" rx="5" ry="3.5" fill="#d48f62"/>
+<text class="bl" x="520" y="436" style="font-size:20px;fill:#fff;stroke:none;opacity:.95">하악체</text>
+</g>
+<g id="upper"></g>
+<path d="M492 270 C560 262 640 262 700 270 L702 326 C690 322 684 330 676 328 C668 322 660 330 652 327 C640 320 628 330 616 327 C604 320 592 330 580 327 C566 320 552 330 538 327 C524 320 512 330 500 326 C496 318 494 296 492 270 Z" fill="url(#gMax)"/>
+<ellipse id="bolus" cx="530" cy="350" rx="14" ry="8" fill="#c98a3c" stroke="#8a5a20" opacity="0"/>
+<g id="L_pt"></g>
+<g id="L_tem"></g>
+<path id="arch" d="M404 244 C450 240 520 242 566 246 C574 248 574 258 566 259 C520 258 450 256 404 256 Z" fill="var(--bone)" stroke="var(--bst)" stroke-width="1.5"/>
+<text class="bl" x="470" y="236" style="font-size:12px">관골궁</text>
+
+<g id="L_mas"></g>
+<g id="arrows"></g>
+<g id="labels"></g>
+</svg>
+<div class="ctrl">
+<button id="bOpen">개구</button>
+<button id="bClose">폐구·교합</button>
+<button id="bChew">저작 반복</button>
+<button id="bStop">정지</button>
+<button id="bSpd">속도 1×</button>
+</div>
+<div class="sl"><span>직접 벌리기</span><input id="sl" type="range" min="0" max="100" value="0" aria-label="개구량"><span id="slv">0%</span></div>
+<div class="tg">
+<label><input type="checkbox" id="cDeep"> 심층근 보기 (교근·측두근 흐리게)</label>
+<label><input type="checkbox" id="cLb" checked> 이름표</label>
+<label><input type="checkbox" id="cAr" checked> 당기는 방향 화살표</label>
+<label><input type="checkbox" id="cTr" checked> 절치점 궤적</label>
+</div>
+</section>
+<aside>
+<div class="box"><h2 id="ph2">휴지</h2><p id="desc"></p></div>
+<div class="box cards"><h2>지금 일하는 근육<span>수축하는 근육은 색이 켜지고, 늘어나는 근육은 파랗게 표시돼요. 누르면 아래에 상세 정보</span></h2><div class="cg" id="cg"></div><div id="bars" hidden></div></div>
+<div class="box" id="inf"></div>
+</aside>
+</main>
+<footer><p class="note">2D 측면 모식도입니다. 익돌근과 설골상근은 하악지 안쪽(심층)에 있지만 보이도록 겹쳐 그렸습니다. 검은 화살표는 수축 중인 근육이 하악(또는 설골)을 당기는 방향입니다. 활성도는 교과서적 근전도 순서를 단순화한 값이며 실측치가 아닙니다. 과두는 처음 약 25%까지 회전(힌지) 위주, 이후 관절융기를 따라 앞아래로 활주합니다.</p></footer>
+<script>
+{
+const C0=[331,250],ANG=22*Math.PI/180,TR=[45,20],NS='http://www.w3.org/2000/svg';
+const $=s=>document.querySelector(s);
+const sm=(a,b,x)=>{x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x)};
+const ease=x=>x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;
+const f=n=>n.toFixed(1);
+let K={r:0,tx:0,ty:0,hy:0};
+const kin=u=>{const s=sm(.25,1,u);return{r:u*ANG,tx:TR[0]*s,ty:TR[1]*s,hy:16*u}};
+const Mt=p=>{const x=p[0]-C0[0],y=p[1]-C0[1],c=Math.cos(K.r),s=Math.sin(K.r);return[C0[0]+K.tx+x*c-y*s,C0[1]+K.ty+x*s+y*c]};
+const Ht=p=>[p[0]-K.hy*.3,p[1]+K.hy];
+const B={S:p=>p,M:Mt,H:Ht};
+
+const MU=[
+{id:'tem',n:'측두근',en:'Temporalis',c:'#e3a3db',tc:'#d97fcf',L:'tem',ob:'S',ib:'M',w:.3,O:[[326,118],[352,111],[378,104],[404,98],[428,94]],cap:[7,-11],tn:.2,I:[[404,256],[412,247],[420,241],[428,239],[438,252]],tag:[560,62,.35],
+ o:'측두와 전체, 측두근막 깊은 면',i:'근돌기 끝·내면, 하악지 전연',a:'하악 거상(폐구). 후방 수평 섬유는 하악을 뒤로 당김(후퇴). 휴지 때도 약하게 긴장해 하악 위치 유지',nv:'심측두신경 (V3)'},
+{id:'mas',n:'교근',en:'Masseter',c:'#7fdc77',tc:'#5cc957',L:'mas',ob:'S',ib:'M',w:.45,O:[[420,255],[440,256],[460,257],[480,258]],I:[[323,392],[326,422],[337,448],[358,462],[386,468],[414,470]],cap:[6,-12],fr:5,tag:[222,458,.6],
+ o:'관골궁 하연·내면 (천층은 관골돌기 쪽)',i:'하악지 외면, 하악각',a:'하악 거상, 교합 시 가장 큰 힘. 천층은 약간 전방 견인 보조',nv:'교근신경 (V3)'},
+{id:'mpt',n:'내측익돌근',en:'Medial pterygoid',c:'#9a63cf',tc:'#8a4fc0',L:'pt',ob:'S',ib:'M',w:1,O:[[492,302],[504,330]],cap:[7,-3],I:[[326,418],[374,456]],tag:[596,236,.3],
+ o:'외측익돌판 내면, 구개골 추체돌기, 상악결절',i:'하악각·하악지 내면',a:'하악 거상(교근과 함께 하악각을 감싸는 근 슬링). 편측 수축 시 반대쪽으로 측방운동',nv:'내측익돌근신경 (V3)'},
+{id:'lpi',n:'외측익돌근 하두',en:'Lateral pterygoid (inferior)',c:'#5fcbe0',tc:'#3fb6d0',L:'pt',ob:'S',ib:'M',w:.8,O:[[488,298],[494,322]],cap:[8,-4],I:[[340,262],[343,276]],tag:[596,180,.2],
+ o:'외측익돌판 외면',i:'하악과두 경부 익돌근와',a:'개구 시 과두를 관절융기 따라 앞으로 당김(전돌). 편측 수축 시 반대쪽 측방운동',nv:'외측익돌근신경 (V3)'},
+{id:'lps',n:'외측익돌근 상두',en:'Lateral pterygoid (superior)',c:'#94dde9',tc:'#55bfd4',L:'pt',ob:'S',ib:'M',w:.6,O:[[476,266],[484,282]],cap:[8,-4],I:[[333,244],[339,254]],tag:[596,124,.2],
+ o:'접형골 대익 측두하면',i:'관절원판·관절낭, 과두 경부',a:'폐구·이 악물기 때 수축해 원판과 과두를 안정화 (하두와 반대 시기에 활성)',nv:'외측익돌근신경 (V3)'},
+{id:'dga',n:'이복근 전복',en:'Digastric (anterior)',c:'#df5d57',tc:'#d9534f',L:'sub',ob:'M',ib:'H',w:.8,O:[[636,468],[656,464]],I:[[452,592],[462,594]],tag:[620,560,.4],
+ o:'하악 이복근와',i:'중간건 → 설골체',a:'설골 고정 시 하악 하강(개구). 하악 고정 시 설골 거상',nv:'악설골근신경 (V3)'},
+{id:'dgp',n:'이복근 후복',en:'Digastric (posterior)',c:'#d9534f',tc:'#c9433f',L:'sub',ob:'S',ib:'H',w:.7,O:[[281,306],[290,311]],I:[[440,590],[448,594]],tag:[222,540,.45],
+ o:'측두골 유양절흔',i:'중간건 → 설골체',a:'설골 거상·후방, 개구 말기 하악 후퇴 보조',nv:'안면신경 이복근지 (VII)'},
+{id:'myl',n:'악설골근',en:'Mylohyoid',c:'#c94a43',tc:'#b8433c',L:'sub',ob:'M',ib:'H',w:.5,O:[[500,458],[566,466],[630,464]],I:[[448,594],[462,596],[476,594]],tag:[620,508,.5],
+ o:'하악 내면 악설골근선',i:'설골체, 정중봉선',a:'구강저 형성·거상(삼킴). 설골 고정 시 개구 보조',nv:'악설골근신경 (V3)'},
+{id:'gen',n:'이설골근',en:'Geniohyoid',c:'#e8907a',tc:'#d9785f',L:'sub',ob:'M',ib:'H',w:.5,O:[[664,452],[672,460]],I:[[468,592],[478,596]],tag:[620,612,.6],
+ o:'하악 하이극(하 정신극)',i:'설골체 앞면',a:'설골 전상방 견인, 설골 고정 시 개구 보조',nv:'C1 (설하신경 경유)'}
+];
+const PH={
+ rest:{t:'휴지',c:'#8a7d90',d:'입을 다물고 쉬는 상태. 측두근(특히 후방 섬유)이 약하게 긴장해 하악을 중력에 맞서 받친다.',a:{tem:.15}},
+ open:{t:'개구',c:'#2f8fc0',d:'외측익돌근 하두가 과두를 앞으로 당기고, 이복근 전복·악설골근·이설골근이 하악을 아래로 끈다. 거상근(교근·측두근·내측익돌근)은 이완되며 늘어난다.',a:{lpi:1,dga:.9,dgp:.5,myl:.7,gen:.7,lps:.1}},
+ hold:{t:'개구 유지',c:'#4a9fb5',d:'벌린 채로 멈춘 상태. 하강근이 중간 정도로 버틴다.',a:{lpi:.5,dga:.45,dgp:.3,myl:.35,gen:.35}},
+ close:{t:'폐구',c:'#5a9e3a',d:'측두근·교근·내측익돌근이 하악을 올리고, 외측익돌근 상두가 원판과 과두를 관절융기에 붙잡아 둔다. 과두는 뒤로 미끄러져 관절와로 돌아온다.',a:{tem:.6,mas:.5,mpt:.55,lps:.45,lpi:.1,dga:.1}},
+ power:{t:'교합 (파워 스트로크)',c:'#c0392b',d:'치아가 음식과 닿는 순간 거상근이 최대로 수축해 분쇄한다. 교근이 가장 큰 힘을 내고, 외측익돌근 상두가 관절을 안정화한다.',a:{tem:1,mas:1,mpt:.9,lps:.7,dgp:.1,myl:.1}}
+};
+const act={},rest={},els={};
+MU.forEach(m=>{act[m.id]=0});
+
+// teeth
+const cr=(P,st)=>{let d=st?`M${f(P[0][0])} ${f(P[0][1])}`:'';for(let i=0;i<P.length-1;i++){const p0=P[i-1]||P[i],p1=P[i],p2=P[i+1],p3=P[i+2]||p2;d+=` C${f(p1[0]+(p2[0]-p0[0])/6)} ${f(p1[1]+(p2[1]-p0[1])/6)} ${f(p2[0]-(p3[0]-p1[0])/6)} ${f(p2[1]-(p3[1]-p1[1])/6)} ${f(p2[0])} ${f(p2[1])}`}return d};
+const TT=[['M',34,352],['M',35,352],['P',25,350],['P',24,349],['C',22,344],['I',17,346],['I',16,346]];
+const shape=(k,x,w,t)=>({M:[[x+4,400],[x+2,t+13],[x+2,t+5],[x+w*.18,t],[x+w*.34,t+4],[x+w*.52,t],[x+w*.7,t+4],[x+w*.86,t],[x+w-2,t+5],[x+w-2,t+13],[x+w-4,400]],
+ P:[[x+4,400],[x+2,t+11],[x+3,t+4],[x+w*.42,t],[x+w*.62,t+4],[x+w-3,t+3],[x+w-2,t+11],[x+w-4,400]],
+ C:[[x+4,400],[x+2,t+13],[x+w*.28,t+5],[x+w*.55,t],[x+w*.8,t+6],[x+w-2,t+14],[x+w-4,400]],
+ I:[[x+4,400],[x+2,t+9],[x+3,t+1],[x+w-3,t],[x+w-2,t+9],[x+w-4,400]]})[k];
+let x=476;const TX=TT.map(([k,w,t])=>{const r={k,x,w,t};x+=w+1;return r});
+const tp=P=>`<path d="${cr(P,true)}Z" fill="url(#gTooth)" stroke="#c9b9a5" stroke-width="1.1"/>`;
+$('#lower').innerHTML=TX.map(o=>tp(shape(o.k,o.x,o.w,o.t))).join('');
+$('#upper').innerHTML=TX.map((o,i)=>{const dx=o.k==='I'?7:o.k==='C'?5:3;return tp(shape(o.k,o.x+dx,o.w,o.k==='I'?344:o.k==='C'?346:350).map(([a,b])=>[a,700-b]))}).join('');
+const last=TX[TX.length-1],INC=[last.x+last.w/2,346],MOL=[TX[1].x+17,350];
+
+// muscle elements
+MU.forEach(m=>{
+ const g=document.createElementNS(NS,'g');g.setAttribute('class','mu');g.dataset.id=m.id;
+ g.innerHTML=`<path class="b" stroke-linejoin="round" stroke-width="1.3"/><path class="fb" fill="none" stroke-width=".9" stroke-linecap="round"/><path class="hl" fill="none" stroke="#fff" stroke-width="1.2" stroke-linecap="round"/><path class="tn" fill="#fff8f0" stroke="none"/><path class="cp" stroke-linejoin="round" stroke-width="1.2"/>`;
+ $('#L_'+m.L).appendChild(g);
+ const t=document.createElementNS(NS,'g');t.setAttribute('class','lb');
+ const [tx,ty]=m.tag;t.innerHTML=`<path class="ld"/><rect x="${tx}" y="${ty}" height="42" rx="8" fill="${m.tc}"/><text class="tg1" x="${tx+10}" y="${ty+19}"></text><text class="tg2" x="${tx+10}" y="${ty+34}"></text>`;
+ t.querySelector('.tg1').textContent=m.n;t.querySelector('.tg2').textContent=m.en;$('#labels').appendChild(t);t.addEventListener('click',()=>select(m.id));
+ const ar=document.createElementNS(NS,'path');ar.setAttribute('stroke','#1d1620');ar.setAttribute('stroke-width','3');ar.setAttribute('marker-end','url(#ah)');$('#arrows').appendChild(ar);
+ els[m.id]={g,b:g.querySelector('.b'),fb:g.querySelector('.fb'),hl:g.querySelector('.hl'),cp:g.querySelector('.cp'),tn:g.querySelector('.tn'),t,ar};
+ g.addEventListener('click',()=>select(m.id));
+});
+const hx=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+const mixc=(a,b,t)=>{const A=hx(a),B=hx(b);return'rgb('+A.map((v,i)=>Math.round(v+(B[i]-v)*t)).join(',')+')'};
+const lerpPL=(P,t)=>{const s=t*(P.length-1),i=Math.min(P.length-2,Math.floor(s)),k=s-i;return[P[i][0]+(P[i+1][0]-P[i][0])*k,P[i][1]+(P[i+1][1]-P[i][1])*k]};
+const cen=P=>[P.reduce((a,p)=>a+p[0],0)/P.length,P.reduce((a,p)=>a+p[1],0)/P.length];
+const len=m=>{const a=cen(m.O.map(B[m.ob])),b=cen(m.I.map(B[m.ib]));return Math.hypot(a[0]-b[0],a[1]-b[1])};
+MU.forEach(m=>rest[m.id]=len(m));
+const fitTags=()=>MU.forEach(m=>{const t=els[m.id].t,w=Math.max(t.querySelector('.tg1').getBBox().width,t.querySelector('.tg2').getBBox().width)+20;t.querySelector('rect').setAttribute('width',f(w));m.tw=w});
+fitTags();document.fonts&&document.fonts.ready.then(fitTags);
+
+function draw(m,a){
+ const O=m.O.map(B[m.ob]);let I=m.I.map(B[m.ib]);
+ if(m.fr){const oc=cen(O),N=23,J=[];for(let k=0;k<N;k++){const p=lerpPL(I,k/(N-1)),dx=p[0]-oc[0],dy=p[1]-oc[1],D=Math.hypot(dx,dy)||1,o=k%2&&k<N-1?m.fr:0;J.push([p[0]+dx/D*o,p[1]+dy/D*o])}I=J}
+ const n=O.length,all=O.concat(I),cc=cen(all);
+ const bul=(p,q)=>{const mx=(p[0]+q[0])/2,my=(p[1]+q[1])/2,dx=q[0]-p[0],dy=q[1]-p[1],L=Math.hypot(dx,dy)||1,k=m.w*(7+14*a);
+  const c1=[mx-dy/L*k,my+dx/L*k],c2=[mx+dy/L*k,my-dx/L*k];
+  return Math.hypot(c1[0]-cc[0],c1[1]-cc[1])>Math.hypot(c2[0]-cc[0],c2[1]-cc[1])?c1:c2};
+ const c1=bul(O[n-1],I[I.length-1]),c0=bul(I[0],O[0]),Ir=I.slice().reverse();
+ let d=cr(O,true)+` Q${f(c1[0])} ${f(c1[1])} ${f(I[I.length-1][0])} ${f(I[I.length-1][1])}`+cr(Ir,false)+` Q${f(c0[0])} ${f(c0[1])} ${f(O[0][0])} ${f(O[0][1])}Z`;
+ const e=els[m.id];e.b.setAttribute('d',d);
+ const mid=(p,q)=>[(p[0]+q[0])/2,(p[1]+q[1])/2],m0=mid(I[0],O[0]),m1=mid(O[n-1],I[I.length-1]),b0=[c0[0]-m0[0],c0[1]-m0[1]],b1=[c1[0]-m1[0],c1[1]-m1[1]];
+ let fd='',hd='';const N=m.id==='tem'?14:m.id==='myl'?12:m.id==='mas'?18:8;
+ for(let j=1;j<N;j++){const t=j/N,p=lerpPL(O,t),q=lerpPL(I,t),mm=mid(p,q),bx=(b0[0]+(b1[0]-b0[0])*t)*.8,by=(b0[1]+(b1[1]-b0[1])*t)*.8;
+  const seg=`M${f(p[0])} ${f(p[1])} Q${f(mm[0]+bx)} ${f(mm[1]+by)} ${f(q[0])} ${f(q[1])}`;if(j%3===1)hd+=seg;else fd+=seg}
+ e.fb.setAttribute('d',fd);e.hl.setAttribute('d',hd);
+ const dim=deep&&(m.id==='tem'||m.id==='mas')?.15:1,col=mixc(m.c,'#ffffff',.38*(1-a)),dk=mixc(m.c,'#000000',.28);
+ e.b.setAttribute('fill',col);e.b.setAttribute('fill-opacity',f(.95*dim));
+ e.b.setAttribute('stroke',dk);e.b.setAttribute('stroke-width',sel===m.id?'2.6':'1.3');e.b.setAttribute('stroke-opacity',f(dim));
+ e.fb.setAttribute('stroke',dk);e.fb.setAttribute('stroke-opacity',f((.35+.25*a)*dim));
+ e.hl.setAttribute('stroke-opacity',f((.35+.2*a)*dim));
+ if(m.tn){const L=I.length,T=I.map((q,k)=>{const p=lerpPL(O,k/(L-1)),u=1-m.tn;return[p[0]+(q[0]-p[0])*u,p[1]+(q[1]-p[1])*u]});e.tn.setAttribute('d',cr(T,true)+cr(I.slice().reverse().concat([T[0]]).slice(0,0),false)+' L'+I.slice().reverse().map(p=>f(p[0])+' '+f(p[1])).join(' L')+'Z');e.tn.setAttribute('opacity',f(.55*dim))}
+ if(m.cap){const v=m.cap,Ov=O.map(p=>[p[0]+v[0],p[1]+v[1]]).reverse();e.cp.setAttribute('d',cr(O,true)+` L${f(Ov[0][0])} ${f(Ov[0][1])}`+cr(Ov,false)+'Z');e.cp.setAttribute('fill',mixc(m.c,'#ffffff',.5));e.cp.setAttribute('stroke',dk);e.cp.setAttribute('opacity',f(dim))}
+ const [tx,ty,fr]=m.tag,p=lerpPL(O,.5),q=lerpPL(I,.5),ax=p[0]+(q[0]-p[0])*(1-fr),ay=p[1]+(q[1]-p[1])*(1-fr);
+ const ex=tx>400?tx:tx+(m.tw||90);e.t.querySelector('.ld').setAttribute('d',`M${f(ex)} ${ty+21} L${f(ax)} ${f(ay)}`);
+ e.t.style.opacity=dim<1?.45:1;
+ const ic=cen(I),oc=cen(O),dx=oc[0]-ic[0],dy=oc[1]-ic[1],D=Math.hypot(dx,dy)||1,sx=ic[0]+dx/D*18,sy=ic[1]+dy/D*18;
+ e.ar.setAttribute('d',`M${f(sx)} ${f(sy)} L${f(sx+dx/D*34)} ${f(sy+dy/D*34)}`);e.ar.setAttribute('opacity',a>.3?f(Math.min(1,(a-.3)*1.6)*dim):'0');
+}
+
+// bars
+$('#bars').innerHTML=MU.map(m=>`<div class="row" data-id="${m.id}"><span><span class="dot" style="background:${m.c}"></span>${m.n}</span><i><s style="background:${m.c};width:0"></s></i><em>0%</em></div>`).join('');
+const rows={};document.querySelectorAll('.row').forEach(r=>{rows[r.dataset.id]={r,s:r.querySelector('s'),e:r.querySelector('em')};r.addEventListener('click',()=>select(r.dataset.id))});
+
+// cards
+$('#cg').innerHTML=MU.map(m=>`<div class="mc" data-id="${m.id}" style="--c:${m.tc}"><h3><span class="dot" style="background:${m.c}"></span><span class="nm"></span><small class="en"></small></h3><p class="ac"></p><span class="st">휴식</span><i class="m"><s></s></i></div>`).join('');
+const cards={};document.querySelectorAll('.mc').forEach(c=>{const m=MU.find(x=>x.id===c.dataset.id);c.querySelector('.nm').textContent=m.n;c.querySelector('.en').textContent=m.en;c.querySelector('.ac').textContent=m.a;cards[m.id]={c,st:c.querySelector('.st'),s:c.querySelector('s'),k:''};c.addEventListener('click',()=>select(m.id))});
+const ROLE={lps:'안정화 (원판 고정)',dgp:'설골 고정·보조'};
+let sel='mas';
+function select(id){sel=id;const m=MU.find(x=>x.id===id);
+ Object.values(rows).forEach(o=>o.r.classList.toggle('sel',o.r.dataset.id===id));
+ Object.entries(cards).forEach(([k,o])=>o.c.classList.toggle('sel',k===id));
+ const box=$('#inf');box.innerHTML='';
+ const h=document.createElement('h2');h.innerHTML=`<span class="dot" style="background:${m.c};width:14px;height:14px"></span>`;h.append(m.n);const sm_=document.createElement('small');sm_.textContent=m.en;h.append(sm_);
+ const dl=document.createElement('dl');[['기시',m.o],['정지',m.i],['작용',m.a],['신경',m.nv]].forEach(([a,b])=>{const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=a;dd.textContent=b;dl.append(dt,dd)});
+ box.append(h,dl);
+}
+
+// state
+let u=0,vs=0,mode='rest',clench=false,ct=0,ctl=0,speed=1,deep=false,trace=[],last_=performance.now(),phase='rest';
+const btn={open:$('#bOpen'),close:$('#bClose'),chew:$('#bChew')};
+const setMode=md=>{mode=md;Object.entries(btn).forEach(([k,b])=>b.classList.toggle('on',k===md));if(md==='chew')ct=0};
+btn.open.onclick=()=>setMode('open');
+btn.close.onclick=()=>setMode('close');
+btn.chew.onclick=()=>setMode('chew');
+$('#bStop').onclick=()=>{setMode('rest');clench=false};
+$('#bSpd').onclick=e=>{speed=speed===1?.5:speed===.5?2:1;e.target.textContent='속도 '+speed+'×'};
+$('#sl').addEventListener('input',e=>{setMode('manual');clench=false;u=e.target.value/100});
+$('#cDeep').onchange=e=>deep=e.target.checked;
+$('#cLb').onchange=e=>$('#jaw').classList.toggle('nolb',!e.target.checked);
+$('#cAr').onchange=e=>{$('#arrows').style.display=e.target.checked?'':'none'};
+$('#cTr').onchange=e=>{$('#trace').style.display=e.target.checked?'':'none'};
+
+function tick(now){
+ const dt=Math.min(.05,(now-last_)/1000);last_=now;const pu=u;
+ if(mode==='open'){u=Math.min(1,u+dt*speed*.8);if(u>=1)setMode('hold')}
+ else if(mode==='close'){if(u>0){u=Math.max(0,u-dt*speed*.8);if(u===0){clench=true;ctl=.7}}else{ctl-=dt*speed;if(ctl<=0){clench=false;setMode('rest')}}}
+ else if(mode==='chew'){ct=(ct+dt*speed/1.4)%1;const A=.42,t=ct;
+  if(t<.38){u=A*ease(t/.38);clench=false}
+  else if(t<.72){u=.02+(A-.02)*(1-ease((t-.38)/.34));clench=false}
+  else if(t<.92){u=.02*(1-(t-.72)/.2);clench=true}
+  else{u=0;clench=false}}
+ const v=(u-pu)/Math.max(dt,1e-3);vs+=(v-vs)*Math.min(1,dt*12);
+ phase=clench?'power':vs>.06?'open':vs<-.06?'close':u>.03?'hold':'rest';
+ K=kin(u);
+ $('#mand').setAttribute('transform',`translate(${f(C0[0]+K.tx)},${f(C0[1]+K.ty)}) rotate(${(K.r*180/Math.PI).toFixed(2)}) translate(${-C0[0]},${-C0[1]})`);
+ $('#hy').setAttribute('transform',`translate(${f(-K.hy*.3)},${f(K.hy)})`);
+ const P=PH[phase];
+ MU.forEach(m=>{const tg=P.a[m.id]??.05;act[m.id]+=(tg-act[m.id])*Math.min(1,dt*9);draw(m,act[m.id]);
+  const r=rows[m.id];r.s.style.width=(act[m.id]*100).toFixed(0)+'%';const ch=(len(m)/rest[m.id]-1)*100;r.e.textContent=(ch>0?'+':'')+ch.toFixed(0)+'%';
+  const a=act[m.id],cd=cards[m.id],k=a>.55?'on':a>.28?'mid':ch>4?'str':'';
+  cd.s.style.width=(a*100).toFixed(0)+'%';
+  const lab=k==='on'?(ROLE[m.id]&&phase!=='open'?ROLE[m.id]:'수축 중')+' '+Math.round(a*100)+'%':k==='mid'?'보조 수축 '+Math.round(a*100)+'%':k==='str'?'이완·늘어남 +'+ch.toFixed(0)+'%':'휴식';
+  if(cd.k!==k){cd.k=k;cd.c.classList.toggle('on',k==='on');cd.c.classList.toggle('mid',k==='mid');cd.c.classList.toggle('str',k==='str')}
+  if(cd.st.textContent!==lab)cd.st.textContent=lab;
+  els[m.id].t.style.opacity=deep&&(m.id==='tem'||m.id==='mas')?.45:a>.28?1:.5;});
+ const tip=Mt(INC);
+ if(Math.abs(u-pu)>1e-4){trace.push(tip);if(trace.length>160)trace.shift();$('#trace').setAttribute('points',trace.map(p=>f(p[0])+','+f(p[1])).join(' '))}
+ $('#mm').textContent=(Math.hypot(tip[0]-INC[0],tip[1]-INC[1])*.28).toFixed(0);
+ const tr=Math.hypot(K.tx,K.ty)*.28;
+ $('#cd').textContent=tr<.5?'회전 (힌지)':'회전 + 전방 활주 '+tr.toFixed(1)+' mm';
+ if(mode!=='manual'){$('#sl').value=Math.round(u*100)}
+ $('#slv').textContent=Math.round(u*100)+'%';
+ const bo=$('#bolus');
+ if(mode==='chew'){const lm=Mt(MOL),gap=Math.max(0,lm[1]-350),ry=Math.max(2.5,Math.min(9,gap/2));bo.setAttribute('cx',f((lm[0]+MOL[0])/2));bo.setAttribute('cy',f(350+Math.min(gap,18)/2));bo.setAttribute('ry',f(ry));bo.setAttribute('rx',f(12+(9-ry)*1.4));bo.setAttribute('opacity','.95')}else bo.setAttribute('opacity','0');
+ if(phase!==tick.ph){tick.ph=phase;const pe=$('#phase');pe.textContent=P.t;pe.style.background=P.c;$('#ph2').textContent=P.t;$('#desc').textContent=P.d}
+ requestAnimationFrame(tick);
+}
+select('mas');
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setMode('chew');
+requestAnimationFrame(tick);
+}
+</script>
+</body>
+</html>
