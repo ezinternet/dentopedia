@@ -1537,3 +1537,5 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-12-16 | koppolu-2026-ctg-vs-xenogeneic-multiple-recession-sr-ma | supersession-judgment | Overlaps pranckeviciene-2025 (4 trials contained); no supersession: scope differs (CAF-only XCM 12mo vs 16 RCT XCM+P-XADM), same direction; paper text internally inconsistent (CRC/GT) |
 | 2026-12-16 | tavelli-2025-collagen-matrix-rhpdgf-root-coverage-3yr-rct | source-data-issue | Paper internally inconsistent: abstract/Discussion say 30 original participants, Results say 39 completed 6 months; 26 analysed |
 | 2026-12-16 | zhu-2025-vista-gingival-recession-sr-ma | source-data-issue | Paper internally inconsistent: 226 pts/526 teeth (abstract) vs 266/536 (Results); single-arm pre-post pooling |
+| 2026-12-16 | lin-2012-smoking-native-bone-height-implants-sinus | no-doi | DOI not found in PubMed/abstract PDF; PMID 22408769 used; doi set to unknown |
+| 2026-12-16 | lin-2012-smoking-native-bone-height-implants-sinus | abstract-only | PubMed landing/abstract PDF only; full text not retrieved |
