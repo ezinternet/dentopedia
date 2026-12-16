@@ -47,6 +47,7 @@ output_wiki:
 
 # Notes / Decisions
 
+- 2026-12-16: 인터랙티브 색인 카테고리 implant-placement → anatomy(해부·생리 — 저작근·악관절·구강구조)로 이동. 저작 부하 기전 설명 도구라 식립 술기 버킷보다 해부·생리 축이 맞음. 데미안님 요청.
 - 2026-06-14: show_widget SVG 다이어그램을 standalone 인터랙티브로 확장. 핵심 메시지 = "같은 스위치가 부하 유무로 반대 작동" + "치조골(load-positive)과 과두는 별개 축". 한계(설치류·전임상, PDL 중심이라 임플란트 직접적용 주의) 명시.
 
 # References
