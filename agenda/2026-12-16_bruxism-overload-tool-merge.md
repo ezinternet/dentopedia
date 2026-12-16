@@ -8,6 +8,8 @@ priority: P3
 tags: [bruxism, masticatory-muscle, overload, implant, splint, botulinum-toxin, interactive, dedup]
 source_wiki:
   - wiki/overviews/bruxism-muscle-overload-axis.md
+  - wiki/implants/survival/chrcanovic-2020-isfpd-2to6-unit-9yr-bruxism.md
+  - wiki/implants/survival/stoichkov-2018-analysis-of-the-causes-of.md
 output_wiki:
   - interactives/2026-10-28_bruxism-overload-decision-tool.html
 ---
@@ -38,4 +40,4 @@ output_wiki:
 # Notes / Decisions
 
 - 2026-12-16: 최신 10-28 파일명을 남김 — 더 많은 근거를 담은 판이고 오래된 판을 지우는 쪽이 자연스러움. 데미안님 요청.
-- 2026-12-16: overview에는 있으나 두 판 모두에 없던 Stoichkov 2018(픽스처 파절 2.3%)·Chrcanovic 2020은 이번 통합 범위 밖 — 추후 도구 갱신 시 반영 후보.
+- 2026-12-16: overview에는 있으나 두 판 모두에 없던 Stoichkov 2018(픽스처 파절 2.3%)·Chrcanovic 2020은 통합 직후 데미안님 요청으로 v2(20261216-v2)에 추가 — 근거 카드 2장 + 임플란트 보유 시 스플린트 카드에 설계 주의(캔틸레버·단관 ImpOC). 수치는 각 paper 페이지와 대조, Stoichkov는 초록만이라 효과크기 미기재.
