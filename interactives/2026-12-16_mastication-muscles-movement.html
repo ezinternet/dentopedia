@@ -21,7 +21,7 @@ notes: |
 <title>저작근의 움직임 — 개구·폐구·저작 주기 근육 시뮬레이터</title>
 <script>
 /* llm-wiki cache-refresh */
-const PAGE_VERSION = '20261217-v3';
+const PAGE_VERSION = '20261217-v4';
 const _VK = 'mastication_muscles_movement_ver';
 const _HK = 'mastication_muscles_movement_hidden';
 try {
@@ -312,7 +312,7 @@ btn.open.onclick=()=>setMode('open');
 btn.close.onclick=()=>setMode('close');
 btn.chew.onclick=()=>setMode('chew');
 $('#bStop').onclick=()=>{setMode('rest');clench=false};
-const SPD=[.2,.5,1,2];$('#bSpd').onclick=e=>{speed=SPD[(SPD.indexOf(speed)+1)%SPD.length];e.target.textContent='속도 '+speed+'×'};
+const SPD=[.1,.5,1,2];$('#bSpd').onclick=e=>{speed=SPD[(SPD.indexOf(speed)+1)%SPD.length];e.target.textContent='속도 '+speed+'×'};
 $('#sl').addEventListener('input',e=>{setMode('manual');clench=false;u=e.target.value/100});
 $('#cDeep').onchange=e=>deep=e.target.checked;
 $('#cLb').onchange=e=>$('#jaw').classList.toggle('nolb',!e.target.checked);
