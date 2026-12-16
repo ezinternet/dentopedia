@@ -265,6 +265,8 @@ tags: []
 - [[implants/full-arch/stilwell-2026-global-consensus-edentulous-maxilla-group4]] — Stilwell 2026 · consensus · 상악 무치악 GCCG 그룹4 합의 — 총의치·IOD·고정성 보철 14개 권고(76–98%, 투표 60–84명): 공유의사결정, 만족하는 총의치는 추가치료 불필요(97%), 스크류 유지 고정성(95%); 초록(합의 6·강한 8)과 본문 라벨(합의 10·강한 4) 불일치 (DOI 10.1111/clr.70069)
 - [[implants/full-arch/brunello-2026-global-consensus-core-outcome-set]] — Brunello 2026 · consensus · 상악 무치악 GCCG 핵심결과집합(COS) 델파이 — 3라운드 응답률 87.6/95.2/92.4%, 109개 중 34개 선정(PRO 10·객관 ClinRO 22·주관 2); 환자는 델파이 미참여 (DOI 10.1111/clr.70075)
 - [[implants/kim-2025-clinical-diagram-guide-optimal-coronoapical]] — Kim 2025 · case-report(기법·시뮬레이션+증례 1례) · 중안면 치은 정점 기준 원형 깊이 도표: 연조직 높이 ≥3 mm·출현각 ≤30° 조건에서 구개측 0.5 mm 이동당 약 0.87 mm 추가 근단 깊이 필요 (J Esthet Restor Dent, DOI 10.1111/jerd.70076)
+- [[implants/survival/chen-2013-smoking-radiotherapy-diabetes-osteoporosis-implant-failure]] — Chen 2013 · sr+ma · 흡연·방사선치료·당뇨·골다공증과 임플란트 실패 위험 메타분석(51편, >40,000 implants): 흡연 RR 1.92(95% CI 1.67–2.21), 방사선치료 RR 2.28(1.49–3.51) 유의, 당뇨 RR 0.90(0.62–1.32)·골다공증 RR 1.09(0.79–1.52) 비유의 (DOI 10.1371/journal.pone.0071955)
+- [[implants/todi-2022-insertion-force-cortical-implants-dried-skulls]] — Todi 2022 · in-vitro · 건조 인간 두개골 ex vivo: 전략 부위 피질골(기저골) 임플란트 식립 시 토크 렌치로 삽입력 측정, 임플란트 직경과 삽입력/토크 유의한 상관(임상 생존율 아님) (DOI 10.4103/jisp.jisp_24_22)
 
 ## 임플란트 — 표면처리·골유착 심화 (Osseointegration Theory)
 - [[implants/albrektsson-1981-osseointegrated-titanium-implants-requirements]] — 랜드마크(1981): 골유착을 직접 골-임플란트 접촉으로 정의(최초 인체 TEM)+6대 전제(재료·디자인·표면·골상태·술식·부하조건)
@@ -987,6 +989,10 @@ tags: []
 - [[sinus-lift/transcrestal/deng-2024-biomechanical-analysis-maxillary-sinus-floor]] — 3D FEA(각도 3모델·박리 0/4mm): 10mm 거상 시 첨두 막 응력 45° 78.32 vs 125° 51.87 MPa; 점막 박리 4mm 시 좁은 상악동 91%↓(7.25 MPa) — 좁은 동에서 천공위험 높은 역학적 근거 + 수정 내부거상술 타당성 (2024)
 - [[sinus-lift/transcrestal/dhore-2025-sinus-lifting-procedure-using-osseodensification]] — SR(J Maxillofac Oral Surg 2025, PROSPERO CRD42023455968, 6편/89명/100임플란트): OD vs 오스테오톰 경치조골 거상 — 모든 연구에서 OD 임플란트 안정성 지수(ISQ) 유의↑(1차 65.1–74.2 vs 52.8–68.5), 변연골소실 유의차 없음; 이질성으로 메타분석 미수행·비뚤림 위험 높음(고위험 4/6)
 - [[sinus-lift/transcrestal/shah-2026-implant-stability-elevation-outcomes-crestal]] — 전향적 비교(n=60, 잔존골높이(RBH) 4–7mm·경사 동저): Densah 골밀도화(OD) 경치조골 거상 무이식 4.22 vs 이식 3.96mm(P=0.042, 무이식↑), 안정성 지수(ISQ)는 이식 74.33 vs 무이식 67.76(P<0.001, 이식↑), 식립토크 무차 — 이식재 병용 여부 판단 근거 (abstract의 'randomized' 주장은 본문에 무작위 방법 서술 부재 → prospective로 분류)
+- [[sinus-lift/transcrestal/kao-2011-controlled-hydrostatic-sinus-elevation-novel]] — Kao 2011 · case-report · 제어형 수압 경치조골 상악동거상술 기법 보고(1예, RBH 6.5 mm): 압력 센서+수동 펌프 폐쇄계로 슈나이더막을 균일 수압 거상 후 이식·동시식립, 비교/장기 성과 없음 (DOI 10.1097/ID.0b013e3182365307)
+- [[sinus-lift/transcrestal/lin-2012-smoking-native-bone-height-implants-sinus]] — Lin 2012 · retrospective · abstract-only · 수압 응축 상악동 이식 동시식립(75명/155 implants): 흡연자 생존율 2차 84% vs 93%, 12개월 79% vs 87%(P<.000); RBH <4 mm에서는 60% vs 82.4%(P<.05) (PMID 22408769)
+- [[sinus-lift/transcrestal/brizuela-2014-osteotome-sinus-floor-elevation-without-grafting]] — Brizuela 2014 · prospective · 무이식 OSFE 2년(36 implants, RBH 4–9 mm): 평균 골획득 1.8±0.3 mm, 24개월 성공률 91.6%, 흡연과 골획득 유의차 없음 (DOI 10.4317/jced.51576)
+- [[sinus-lift/transcrestal/chaushu-2020-sinus-augmentation-simultaneous-non-submerged-hydraulic]] — Chaushu 2020 · retrospective · 최소침습 수압 상악동거상술+동시식립(각 25명): 비잠복/잠복 골획득 8.0 vs 9.3 mm, 변연골소실 1.0 vs 1.2 mm(NS), 막천공 0; RAH >5 mm·토크 >25 N/cm 조건 시 비잠복 치유 유사 (DOI 10.3390/medicina56020075)
 
 ## 상악동거상술 — 점액낭종·위낭종 (Sinus Lift: Pseudocyst / Mucous Retention Cyst)
 - [[sinus-lift/pseudocyst/anitua-2021-mucous-cysts-pseudocysts-implants-sr]] — SR (Anitua 그룹, Med Oral 2021): 상악동 MRC/pseudocyst가 implant·sinus lift outcome 위험인자인가 — 임상적으로 유의한 위험 증가 미입증. 결정 트리 1단계 anchor
