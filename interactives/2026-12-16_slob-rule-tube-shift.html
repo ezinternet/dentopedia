@@ -1,0 +1,432 @@
+<!--
+---
+title: "SLOB 규칙 시뮬레이터 — 튜브 이동으로 협·설측 구별"
+type: interactive
+date: 2026-12-16
+status: done
+category: imaging
+agenda: agenda/2026-12-16_slob-rule-tube-shift-interactive.md
+source_wiki: []
+notes: |
+  v2 — 관구가 아래(협측)에서 위(설측 센서)로 쏘는 구도, 촬영 사진을 장면 우측에 나란히.
+  순수 투영 기하학 데모 — 임상 수치·역치 없음.
+  위키에 SLOB/tube-shift 논문 0편(2026-12-16 qmd·grep 확인) → source_wiki 비어 있음.
+---
+-->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SLOB 규칙 시뮬레이터 — 튜브 이동으로 협·설측 구별</title>
+<script>
+/* llm-wiki cache-refresh */
+const PAGE_VERSION = '20261216-v2';
+const _VK = 'slob_rule_tube_shift_ver';
+const _HK = 'slob_rule_tube_shift_hidden';
+try {
+  const sv = localStorage.getItem(_VK);
+  if (sv && sv !== PAGE_VERSION) { localStorage.setItem(_VK, PAGE_VERSION); location.reload(true); }
+  else localStorage.setItem(_VK, PAGE_VERSION);
+} catch(e) {}
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) { try { localStorage.setItem(_HK, Date.now()); } catch(e) {} }
+  else {
+    try {
+      const ht = parseInt(localStorage.getItem(_HK) || '0');
+      if (ht && (Date.now() - ht) > 30 * 60 * 1000) { localStorage.setItem(_HK, '0'); location.reload(true); }
+    } catch(e) {}
+  }
+});
+</script>
+<style>
+:root {
+  --bg: #F2F3EF;
+  --surface: #FFFFFF;
+  --text: #1A2030;
+  --muted: #5B6475;
+  --line: #D9DCD3;
+  --ref: #1F8A70;      /* 기준 구조물 */
+  --obj: #D9480F;      /* 대상물 */
+  --tube: #3B4A6B;
+  --buccal: #2563A8;
+  --lingual: #8A4FBF;
+  --film: #15181D;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text);
+  font-family: -apple-system, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 20px 18px 48px; }
+
+/* ---------- 헤더: SLOB 워드마크 ---------- */
+header { display: flex; align-items: flex-end; gap: 28px; flex-wrap: wrap; margin-bottom: 16px; }
+.mark { display: flex; gap: 14px; }
+.mark .l { display: flex; flex-direction: column; align-items: center; }
+.mark .big { font-size: 54px; font-weight: 900; line-height: 1; letter-spacing: -1px; }
+.mark .small { font-size: 13px; color: var(--muted); margin-top: 4px; }
+.mark .l.s .big, .mark .l.l .big { color: var(--lingual); }
+.mark .l.o .big, .mark .l.b .big { color: var(--buccal); }
+.lede { flex: 1; min-width: 260px; font-size: 15px; line-height: 1.55; margin: 0; }
+.lede .s { color: var(--lingual); font-weight: 700; }
+.lede .b { color: var(--buccal); font-weight: 700; }
+
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+.top { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
+.tabs { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.tabs button { border: 0; background: var(--surface); padding: 6px 12px; font-size: 13px; cursor: pointer; color: var(--muted); }
+.tabs button.on { background: var(--text); color: #fff; }
+.cap { font-size: 13px; color: var(--muted); }
+svg { display: block; width: 100%; height: auto; }
+
+/* ---------- 무대: 장면 + 우측 사진 (항상 나란히) ---------- */
+.stage { display: grid; grid-template-columns: 1.25fr 1fr; gap: 14px; align-items: start; }
+.shots { display: flex; flex-direction: column; gap: 8px; }
+.shots .label { font-size: 12px; color: var(--muted); font-weight: 600; }
+.live { border-radius: 12px; overflow: hidden; outline: 3px solid var(--text); outline-offset: -3px; }
+.shot { display: grid; grid-template-columns: 34px 1fr; gap: 8px; align-items: center; padding: 4px; border-radius: 12px; }
+.shot.cur { background: #EEF0EA; }
+.shot .arrow { font-size: 24px; font-weight: 900; color: var(--tube); text-align: center; line-height: 1; }
+.shot .arrow small { display: block; font-size: 10px; font-weight: 600; color: var(--muted); margin-top: 3px; }
+.shot svg { border-radius: 10px; }
+
+/* ---------- 컨트롤 ---------- */
+.ctrl { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 20px; margin-top: 14px; }
+@media (max-width: 640px) { .ctrl { grid-template-columns: 1fr; } .mark .big { font-size: 42px; } }
+.row label { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 4px; }
+.row label span:last-child { font-variant-numeric: tabular-nums; color: var(--muted); }
+input[type=range] { width: 100%; accent-color: var(--tube); }
+.btns { grid-column: 1 / -1; display: flex; gap: 8px; flex-wrap: wrap; }
+.btn { border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 7px 12px;
+  font-size: 13px; cursor: pointer; color: var(--text); }
+.btn:hover { border-color: var(--text); }
+.btn.on { background: var(--text); color: #fff; border-color: var(--text); }
+.ends { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); margin-top: 2px; }
+
+/* ---------- 판정 ---------- */
+.verdict { margin-top: 12px; border-radius: 10px; padding: 12px 14px; font-size: 15px; line-height: 1.5;
+  background: #F6F7F4; border: 1px solid var(--line); min-height: 70px; }
+.verdict .big { font-size: 20px; font-weight: 800; display: block; margin-bottom: 2px; }
+.verdict.same { background: #F4EEFA; border-color: #D8C6EC; }
+.verdict.same .big { color: var(--lingual); }
+.verdict.opp { background: #EAF2FB; border-color: #BFD5EE; }
+.verdict.opp .big { color: var(--buccal); }
+.quiz { display: none; margin-top: 10px; gap: 8px; }
+.quiz.show { display: flex; }
+.quiz .btn { flex: 1; font-weight: 700; }
+.legend { display: flex; gap: 14px; font-size: 12px; color: var(--muted); margin-top: 10px; flex-wrap: wrap; }
+.dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; vertical-align: -1px; }
+footer { margin-top: 18px; font-size: 12px; color: var(--muted); line-height: 1.6; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="mark" aria-label="SLOB">
+    <div class="l s"><div class="big">S</div><div class="small">ame</div></div>
+    <div class="l l"><div class="big">L</div><div class="small">ingual</div></div>
+    <div class="l o"><div class="big">O</div><div class="small">pposite</div></div>
+    <div class="l b"><div class="big">B</div><div class="small">uccal</div></div>
+  </div>
+  <p class="lede">
+    튜브를 옮겨 다시 찍었을 때, 대상물이 기준 구조물에 대해 튜브와
+    <span class="s">같은 방향(Same)</span>으로 움직이면 <span class="s">설측(Lingual)</span>,
+    <span class="b">반대 방향(Opposite)</span>으로 움직이면 <span class="b">협측(Buccal)</span>.
+  </p>
+</header>
+
+<section class="card">
+  <div class="top">
+    <div class="tabs" role="tablist">
+      <button id="tabH" class="on" role="tab">수평 이동 (근심↔원심)</button>
+      <button id="tabV" role="tab">수직 이동 (상↔하)</button>
+    </div>
+    <span class="cap" id="sceneTitle">위에서 내려다본 모습 · 교합면 시점</span>
+  </div>
+
+  <div class="stage">
+    <!-- 왼쪽: 촬영 장면 -->
+    <svg id="scene" viewBox="0 0 520 470" aria-label="촬영 장면"></svg>
+
+    <!-- 오른쪽: 촬영 사진 -->
+    <div class="shots">
+      <div class="label">지금 찍힌 사진</div>
+      <div class="live"><svg id="film" viewBox="0 0 320 170" aria-label="현재 방사선 사진"></svg></div>
+      <div class="label" style="margin-top:6px">튜브 위치별 사진</div>
+      <div class="shot" id="s0"><div class="arrow" id="a0">←<small>근심</small></div><svg id="m0" viewBox="0 0 260 80"></svg></div>
+      <div class="shot" id="s1"><div class="arrow">●<small>정방향</small></div><svg id="m1" viewBox="0 0 260 80"></svg></div>
+      <div class="shot" id="s2"><div class="arrow" id="a2">→<small>원심</small></div><svg id="m2" viewBox="0 0 260 80"></svg></div>
+    </div>
+  </div>
+
+  <div class="legend">
+    <span><i class="dot" style="background:var(--ref)"></i>기준 구조물 (치근)</span>
+    <span><i class="dot" style="background:var(--obj)"></i>대상물</span>
+    <span><i class="dot" style="border:1.5px dashed #999"></i>정방향(0°) 때 위치</span>
+  </div>
+
+  <div class="verdict" id="verdict"></div>
+  <div class="quiz" id="quiz">
+    <button class="btn" data-a="B">협측 (Buccal)</button>
+    <button class="btn" data-a="L">설측 (Lingual)</button>
+  </div>
+
+  <div class="ctrl">
+    <div class="row">
+      <label><span id="angLabel">튜브 수평각</span><span id="angVal">0°</span></label>
+      <input id="ang" type="range" min="-30" max="30" step="1" value="0">
+      <div class="ends"><span id="endL">◀ 근심 (Mesial)</span><span id="endR">원심 (Distal) ▶</span></div>
+    </div>
+    <div class="row" id="depthRow">
+      <label><span>대상물 깊이</span><span id="depVal">협측</span></label>
+      <input id="dep" type="range" min="-100" max="100" step="1" value="-70">
+      <div class="ends"><span>협측 (Buccal) · 튜브 쪽</span><span>설측 (Lingual) · 센서 쪽</span></div>
+    </div>
+    <div class="btns">
+      <button class="btn" id="play">▶ 자동 스윕</button>
+      <button class="btn" id="setB">대상물 → 협측</button>
+      <button class="btn" id="setL">대상물 → 설측</button>
+      <button class="btn" id="quizBtn">? 퀴즈 모드</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  ⓘ 투영 기하학만으로 계산한 교육용 데모입니다 (점광원 → 센서 평면 중심투영). 확대율·각도는 보기 쉽게 과장했습니다.
+  기준 구조물과 같은 깊이에 있는 대상물은 튜브를 움직여도 상대 위치가 변하지 않습니다 — 깊이 슬라이더를 가운데로 놓아 확인해 보세요.
+</footer>
+</div>
+
+<script>
+(() => {
+  const NS = 'http://www.w3.org/2000/svg';
+  const $ = id => document.getElementById(id);
+  const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+
+  /* ---------- 기하 설정 (장면 좌표) ----------
+     센서(설측)는 위, 튜브(협측)는 아래에서 위로 쏜다. */
+  const C = { x: 260, y: 215 };   // 기준 구조물(치근) = 튜브 회전 중심
+  const R = 175;                  // 튜브 회전 반경
+  const SENSOR_Y = 92;            // 센서 평면 (위쪽)
+  const DEPTH = 58;               // 깊이 슬라이더 ±100 → ±58px
+  const FILM_GAIN = 2.2;          // 사진 패널 확대
+
+  const state = { axis: 'H', angH: 0, angV: 0, dep: -70, quiz: false, answered: null, playing: false };
+
+  const ang = () => state.axis === 'H' ? state.angH : state.angV;
+  // d<0 협측(아래, 튜브 쪽) / d>0 설측(위, 센서 쪽)
+  const objY = d => C.y - (d / 100) * DEPTH;
+
+  function proj(sx, sy, px, py) { return sx + (px - sx) * (SENSOR_Y - sy) / (py - sy); }
+  function source(a) { const t = a * Math.PI / 180; return { x: C.x + R * Math.sin(t), y: C.y + R * Math.cos(t) }; }
+  function relOffset(a, d) {
+    const s = source(a);
+    return proj(s.x, s.y, C.x, objY(d)) - proj(s.x, s.y, C.x, C.y);
+  }
+
+  function el(tag, attrs, parent, text) {
+    const e = document.createElementNS(NS, tag);
+    for (const k in attrs) e.setAttribute(k, attrs[k]);
+    if (text != null) e.textContent = text;
+    if (parent) parent.appendChild(e);
+    return e;
+  }
+
+  /* ---------- 장면 ---------- */
+  function drawScene() {
+    const svg = $('scene'); svg.innerHTML = '';
+    const H = state.axis === 'H';
+    const a = ang(), s = source(a), oy = objY(state.dep);
+    const defs = el('defs', {}, svg);
+    const m = el('marker', { id: 'arr', viewBox: '0 0 10 10', refX: 6, refY: 5, markerWidth: 4, markerHeight: 4, orient: 'auto' }, defs);
+    el('path', { d: 'M0,0 L10,5 L0,10 Z', fill: css('--tube') }, m);
+
+    // 바깥 라벨
+    el('text', { x: C.x, y: 30, 'text-anchor': 'middle', 'font-size': 13, fill: css('--lingual'), 'font-weight': 700 }, svg,
+      '설측 · 혀 (Lingual) — 센서');
+    el('text', { x: 12, y: 448, 'font-size': 13, fill: css('--buccal'), 'font-weight': 700 }, svg, '협측 · 볼 (Buccal)');
+    el('text', { x: 12, y: 464, 'font-size': 11, fill: css('--muted') }, svg, '튜브가 바깥에서 위로 쏩니다');
+    el('text', { x: 10, y: C.y + 4, 'font-size': 12, fill: css('--muted') }, svg, H ? '◀ 근심' : '▲ 상방');
+    el('text', { x: 510, y: C.y + 4, 'font-size': 12, fill: css('--muted'), 'text-anchor': 'end' }, svg, H ? '원심 ▶' : '하방 ▼');
+
+    // 센서
+    el('rect', { x: 110, y: SENSOR_Y - 13, width: 300, height: 13, rx: 3, fill: '#2B2F36' }, svg);
+
+    // 튜브 이동 궤적 (아래쪽 호)
+    let d = '';
+    for (let t = -30; t <= 30; t += 2) { const p = source(t); d += (t === -30 ? 'M' : 'L') + p.x.toFixed(1) + ',' + p.y.toFixed(1); }
+    el('path', { d, fill: 'none', stroke: css('--line'), 'stroke-width': 2, 'stroke-dasharray': '4 5' }, svg);
+
+    // 치아 단면 (위=설측 절반, 아래=협측 절반)
+    el('ellipse', { cx: C.x, cy: C.y, rx: 92, ry: 80, fill: '#FBFAF5', stroke: '#C9C3AE', 'stroke-width': 2 }, svg);
+    el('path', { d: `M${C.x - 92},${C.y} A92,80 0 0 1 ${C.x + 92},${C.y} Z`, fill: css('--lingual'), opacity: .07 }, svg);
+    el('path', { d: `M${C.x - 92},${C.y} A92,80 0 0 0 ${C.x + 92},${C.y} Z`, fill: css('--buccal'), opacity: .07 }, svg);
+    el('text', { x: C.x + 96, y: C.y - 44, 'font-size': 11, fill: css('--lingual') }, svg, '설측 절반');
+    el('text', { x: C.x + 96, y: C.y + 54, 'font-size': 11, fill: css('--buccal') }, svg, '협측 절반');
+
+    // 빔 (원뿔) + 투영선
+    const pr = proj(s.x, s.y, C.x, C.y), po = proj(s.x, s.y, C.x, oy);
+    const hide = state.quiz && !state.answered;
+    el('path', { d: `M${s.x - 10},${s.y - 14} L${pr - 34},${SENSOR_Y} L${pr + 34},${SENSOR_Y} L${s.x + 10},${s.y - 14} Z`,
+      fill: '#F6E7A8', opacity: .28 }, svg);
+    el('line', { x1: s.x, y1: s.y - 14, x2: pr, y2: SENSOR_Y, stroke: css('--ref'), 'stroke-width': 1.6, opacity: .6 }, svg);
+    el('line', { x1: s.x, y1: s.y - 14, x2: po, y2: SENSOR_Y, stroke: hide ? '#999' : css('--obj'), 'stroke-width': 1.6,
+      opacity: hide ? .35 : .6, 'stroke-dasharray': '6 4' }, svg);
+    el('circle', { cx: pr, cy: SENSOR_Y - 6, r: 6, fill: css('--ref') }, svg);
+    el('circle', { cx: po, cy: SENSOR_Y - 6, r: 4, fill: css('--obj') }, svg);
+
+    // 기준 구조물
+    el('circle', { cx: C.x, cy: C.y, r: 11, fill: css('--ref') }, svg);
+    el('text', { x: C.x - 16, y: C.y + 4, 'text-anchor': 'end', 'font-size': 11, fill: css('--ref'), 'font-weight': 700 }, svg, '기준(치근)');
+
+    // 대상물
+    if (hide) {
+      el('rect', { x: C.x - 70, y: C.y - 70, width: 140, height: 140, rx: 10, fill: '#EDEEE8', opacity: .94 }, svg);
+      el('text', { x: C.x, y: C.y - 16, 'text-anchor': 'middle', 'font-size': 34, fill: '#8B8F98', 'font-weight': 800 }, svg, '?');
+      el('text', { x: C.x, y: C.y + 12, 'text-anchor': 'middle', 'font-size': 12, fill: '#6B7080' }, svg, '대상물 깊이 숨김');
+      el('text', { x: C.x, y: C.y + 30, 'text-anchor': 'middle', 'font-size': 12, fill: '#6B7080' }, svg, '사진만 보고 맞혀보세요');
+    } else {
+      el('circle', { cx: C.x, cy: oy, r: 8, fill: css('--obj'), stroke: '#fff', 'stroke-width': 2 }, svg);
+      el('text', { x: C.x + 14, y: oy + 4, 'font-size': 11, fill: css('--obj'), 'font-weight': 700 }, svg, '대상물');
+    }
+
+    // 튜브 — 노즐이 위(치아 쪽)를 향함
+    const g = el('g', { transform: `translate(${s.x},${s.y}) rotate(${-a})` }, svg);
+    el('path', { d: 'M-11,-14 L11,-14 L16,6 L-16,6 Z', fill: '#5C6B8E' }, g);
+    el('rect', { x: -22, y: 6, width: 44, height: 36, rx: 6, fill: css('--tube') }, g);
+    el('text', { x: 0, y: 29, 'text-anchor': 'middle', 'font-size': 10, fill: '#fff', 'font-weight': 700 }, g, 'X-ray');
+
+    // 튜브 이동 화살표
+    if (Math.abs(a) >= 2) {
+      const dir = Math.sign(a), ay = s.y + 56;
+      el('line', { x1: s.x - dir * 14, y1: ay, x2: s.x + dir * 22, y2: ay, stroke: css('--tube'), 'stroke-width': 3, 'marker-end': 'url(#arr)' }, svg);
+    }
+  }
+
+  /* ---------- 사진 (기준 고정, 대상물만 상대 이동) ---------- */
+  function drawFilm(svg, w, h, aH, aV, opts = {}) {
+    svg.innerHTML = '';
+    const cx = w / 2, cy = h / 2, k = FILM_GAIN * (opts.scale ?? 1);
+    const defs = el('defs', {}, svg);
+    const gr = el('radialGradient', { id: svg.id + 'g', cx: '50%', cy: '50%', r: '70%' }, defs);
+    el('stop', { offset: '0%', 'stop-color': '#3A3F47' }, gr);
+    el('stop', { offset: '100%', 'stop-color': css('--film') }, gr);
+    el('rect', { x: 0, y: 0, width: w, height: h, rx: 10, fill: `url(#${svg.id}g)` }, svg);
+    const mk = el('marker', { id: svg.id + 'a', viewBox: '0 0 10 10', refX: 9, refY: 5, markerWidth: 5, markerHeight: 5, orient: 'auto' }, defs);
+    el('path', { d: 'M0,0 L10,5 L0,10 Z', fill: '#ddd' }, mk);
+
+    const r = Math.min(w, h);
+    const rw = r * 0.13, rh = h * 0.7;
+    el('path', { d: `M${cx - rw},${cy - rh / 2} Q${cx - rw * 1.05},${cy + rh * 0.25} ${cx},${cy + rh / 2} Q${cx + rw * 1.05},${cy + rh * 0.25} ${cx + rw},${cy - rh / 2} Z`,
+      fill: '#C9D2CF', opacity: .5 }, svg);
+    el('circle', { cx, cy, r: r * 0.075, fill: css('--ref') }, svg);
+
+    const dx = relOffset(aH, state.dep) * k;
+    const dy = relOffset(aV, state.dep) * k;
+    el('circle', { cx, cy, r: r * 0.05, fill: 'none', stroke: '#aaa', 'stroke-width': 1.5, 'stroke-dasharray': '3 3' }, svg);
+    if (Math.hypot(dx, dy) > 6)
+      el('line', { x1: cx, y1: cy, x2: cx + dx * 0.82, y2: cy + dy * 0.82, stroke: '#ddd', 'stroke-width': 2, 'marker-end': `url(#${svg.id}a)` }, svg);
+    el('circle', { cx: cx + dx, cy: cy + dy, r: r * 0.055, fill: css('--obj'), stroke: '#fff', 'stroke-width': 1.5 }, svg);
+
+    if (opts.labels) {
+      el('text', { x: 10, y: h - 10, 'font-size': 11, fill: '#9AA3AE' }, svg, state.axis === 'H' ? '◀ 근심' : '▲ 상방');
+      el('text', { x: w - 10, y: h - 10, 'font-size': 11, fill: '#9AA3AE', 'text-anchor': 'end' }, svg, state.axis === 'H' ? '원심 ▶' : '하방 ▼');
+      const a = state.axis === 'H' ? aH : aV;
+      el('text', { x: 10, y: 20, 'font-size': 11, fill: '#C8CED6' }, svg,
+        Math.abs(a) < 2 ? '튜브 정방향' : `튜브 ${a > 0 ? '+' : ''}${a}°`);
+    }
+  }
+
+  /* ---------- 판정 ---------- */
+  function verdict() {
+    const v = $('verdict'); v.className = 'verdict';
+    const a = ang();
+    const off = relOffset(a, state.dep);
+    const tubeWord = state.axis === 'H' ? (a < 0 ? '근심' : '원심') : (a < 0 ? '상방' : '하방');
+    if (Math.abs(a) < 2) {
+      v.innerHTML = '<span class="big">튜브를 움직여 보세요</span>정방향에서는 대상물이 기준과 겹쳐 보여 협·설측을 알 수 없습니다.';
+      return;
+    }
+    if (Math.abs(off) < 0.6) {
+      v.innerHTML = '<span class="big">움직임 없음</span>대상물이 기준 구조물과 같은 깊이에 있어 상대 위치가 변하지 않습니다.';
+      return;
+    }
+    const same = Math.sign(off) === Math.sign(a);
+    const moveWord = state.axis === 'H' ? (off < 0 ? '근심' : '원심') : (off < 0 ? '상방' : '하방');
+    if (state.quiz && !state.answered) {
+      v.innerHTML = `<span class="big">튜브: ${tubeWord} 이동 → 대상물: ${moveWord} 이동</span>대상물은 협측일까요, 설측일까요?`;
+      return;
+    }
+    let pre = '';
+    if (state.quiz && state.answered) {
+      const ok = (state.answered === 'L') === (state.dep > 0);
+      pre = ok ? '✅ 정답! ' : '❌ 아쉽습니다. ';
+    }
+    v.classList.add(same ? 'same' : 'opp');
+    v.innerHTML = `<span class="big">${pre}${same ? 'Same → 설측 (Lingual)' : 'Opposite → 협측 (Buccal)'}</span>` +
+      `튜브를 <b>${tubeWord}</b>으로 옮겼더니 대상물이 기준 대비 <b>${moveWord}</b>으로 이동 — ${same ? '같은' : '반대'} 방향.`;
+  }
+
+  /* ---------- 렌더 ---------- */
+  function render() {
+    const H = state.axis === 'H';
+    $('tabH').classList.toggle('on', H); $('tabV').classList.toggle('on', !H);
+    $('sceneTitle').textContent = H ? '위에서 내려다본 모습 · 교합면 시점' : '옆에서 본 모습 · 수직각 변화';
+    $('angLabel').textContent = H ? '튜브 수평각' : '튜브 수직각';
+    $('endL').textContent = H ? '◀ 근심 (Mesial)' : '▲ 상방으로';
+    $('endR').textContent = H ? '원심 (Distal) ▶' : '하방으로 ▼';
+    $('a0').innerHTML = H ? '←<small>근심 20°</small>' : '↑<small>상방 20°</small>';
+    $('a2').innerHTML = H ? '→<small>원심 20°</small>' : '↓<small>하방 20°</small>';
+    $('ang').value = ang();
+    $('angVal').textContent = `${ang() > 0 ? '+' : ''}${ang()}°`;
+    const hidden = state.quiz && !state.answered;
+    $('depthRow').style.opacity = hidden ? .35 : 1;
+    $('dep').disabled = hidden;
+    $('dep').value = hidden ? 0 : state.dep;
+    $('depVal').textContent = hidden ? '숨김' : (state.dep < -8 ? '협측' : state.dep > 8 ? '설측' : '기준과 같은 깊이');
+    $('quiz').classList.toggle('show', hidden && Math.abs(ang()) >= 2);
+    $('quizBtn').classList.toggle('on', state.quiz);
+    const a = ang();
+    $('s0').classList.toggle('cur', a <= -2); $('s1').classList.toggle('cur', Math.abs(a) < 2); $('s2').classList.toggle('cur', a >= 2);
+
+    drawScene();
+    drawFilm($('film'), 320, 170, H ? state.angH : 0, H ? 0 : state.angV, { labels: true });
+    drawFilm($('m0'), 260, 80, H ? -20 : 0, H ? 0 : -20, { scale: .62 });
+    drawFilm($('m1'), 260, 80, 0, 0, { scale: .62 });
+    drawFilm($('m2'), 260, 80, H ? 20 : 0, H ? 0 : 20, { scale: .62 });
+    verdict();
+  }
+
+  /* ---------- 이벤트 ---------- */
+  $('ang').addEventListener('input', e => { const v = +e.target.value; state.axis === 'H' ? state.angH = v : state.angV = v; stop(); render(); });
+  $('dep').addEventListener('input', e => { state.dep = +e.target.value; render(); });
+  $('tabH').onclick = () => { state.axis = 'H'; render(); };
+  $('tabV').onclick = () => { state.axis = 'V'; render(); };
+  $('setB').onclick = () => { state.dep = -70; state.quiz = false; state.answered = null; render(); };
+  $('setL').onclick = () => { state.dep = 70;  state.quiz = false; state.answered = null; render(); };
+  $('quizBtn').onclick = () => {
+    state.quiz = !state.quiz; state.answered = null;
+    if (state.quiz) { state.dep = (Math.random() < .5 ? -1 : 1) * (45 + Math.round(Math.random() * 50)); state.angH = state.angV = 0; }
+    render();
+  };
+  $('quiz').addEventListener('click', e => { const a = e.target.dataset.a; if (a) { state.answered = a; render(); } });
+
+  let raf = null, t0 = 0;
+  function stop() { state.playing = false; cancelAnimationFrame(raf); $('play').textContent = '▶ 자동 스윕'; $('play').classList.remove('on'); }
+  $('play').onclick = () => {
+    if (state.playing) return stop();
+    state.playing = true; $('play').textContent = '■ 정지'; $('play').classList.add('on'); t0 = performance.now();
+    const step = now => {
+      if (!state.playing) return;
+      const v = Math.round(25 * Math.sin((now - t0) / 1100));
+      state.axis === 'H' ? state.angH = v : state.angV = v;
+      render(); raf = requestAnimationFrame(step);
+    };
+    raf = requestAnimationFrame(step);
+  };
+
+  render();
+})();
+</script>
+</body>
+</html>
