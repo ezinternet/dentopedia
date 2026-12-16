@@ -41,6 +41,7 @@ CATEGORIES = [
     ("endo",                   "근관치료 — 탐색·세정·파절"),
     ("resto",                  "수복·접착"),
     ("prosth",                 "보철 — 재료·적합도·의치"),
+    ("anatomy",                "해부·생리 — 저작근·악관절·구강구조"),
     ("occlusion",              "교합·TMD·이갈이"),
     ("perio",                  "치주 — 진단·치료"),
     ("prevention-maintenance", "예방·유지관리 — 세균막·과민증·구취"),
