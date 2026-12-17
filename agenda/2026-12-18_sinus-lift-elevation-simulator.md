@@ -2,7 +2,7 @@
 title: "상악동 거상 시뮬레이터 (측방창 · 오스테오톰 · 골밀도화 · 수압) 인터랙티브"
 type: agenda
 date: 2026-12-18
-status: review
+status: done
 owner: 원장
 priority: P3
 tags: [sinus-lift, transcrestal, lateral-window, osteotome, osseodensification, hydraulic, schneiderian-membrane, perforation, interactive]
@@ -39,8 +39,8 @@ output_wiki:
 - [x] Lin 2025 FEA 막 하중 막대 그래프(1–5 mm 범위만, 범위 밖 표시)
 - [x] 천공 재현 + 콜라겐막 수복 토글, 위험 신호(격벽·흡연·막 상태) 체크
 - [x] RBH 기반 술식 선택 패널(근거 태그)
-- [ ] 시안 데미안님 확인 → 수정 → 승인
-- [ ] operations-lint 통과, 배포 승인 후 status: done, commit·push
+- [x] 시안 데미안님 확인 → 승인 (2026-12-18 배포 지시)
+- [x] operations-lint 통과, 배포 승인 후 status: done, commit·push (2026-12-18)
 
 # Notes / Decisions
 
