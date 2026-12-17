@@ -1,0 +1,10 @@
+Influence of Surface Treatment on Composite Adhesion in Noncarious Cervical Lesions: Systematic Review and Meta-analysis.
+Rocha AC, Da Rosa WLO, Cocco AR, Da Silva AF, Piva E, Lund RG. Operative Dentistry 2018 Sep/Oct;43(5):508-519. Epub 2018 Mar 23.
+PMID: 29570026  DOI: 10.2341/17-086-L
+
+[Source: PubMed abstract only; no PMC full text available]
+
+ABSTRACT
+The purpose of this study was to analyze the influence of dentin surface treatments on the retention rate of resin composite restorations in non-carious cervical lesions (NCCLs). Seven randomized clinical trials were included in this review. Data regarding retention rate, type of surface treatment, and the main characteristics of studies were analyzed. Two reviewers performed a literature search up to December 2016 in eight databases: PubMed (Medline), Lilacs, Ibecs, Web of Science, BBO, Scopus, Scielo and The Cochrane Library. Only clinical trials evaluating dentin surface treatments in resin composite restoration in NCCLs were included. Noncontrolled clinical trials, reviews, editorial letters, case reports, case series and studies published in a language other than English, Portuguese, or Spanish were not included. The included studies evaluated different surface treatments, such as using an adhesive system with a frictional technique, drying the dentin, and removing sclerotic dentin by using a bur and applying EDTA before primer use. The analysis considering the mechanical removal of dentin surface with a bur and the application of an adhesive system in a frictional mode showed these treatments improved retention rates of the resin composite restorations in NCCLs (p<0.05). There is evidence in the literature suggesting that the mechanical removal of dentin surface with a bur and the application of an adhesive system in a frictional mode could improve the retention rates of resin composite restorations in NCCLs. However, the studies showed high heterogeneity, and additional clinical trials are needed to determine the best dentin treatment option in NCCLs.
+
+MeSH: Composite Resins; Dental Bonding; Dental Cements; Dental Etching; Dental Restoration, Permanent; Humans; Tooth Cervix
