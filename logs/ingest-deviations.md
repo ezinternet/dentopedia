@@ -1539,3 +1539,6 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-12-16 | zhu-2025-vista-gingival-recession-sr-ma | source-data-issue | Paper internally inconsistent: 226 pts/526 teeth (abstract) vs 266/536 (Results); single-arm pre-post pooling |
 | 2026-12-16 | lin-2012-smoking-native-bone-height-implants-sinus | no-doi | DOI not found in PubMed/abstract PDF; PMID 22408769 used; doi set to unknown |
 | 2026-12-16 | lin-2012-smoking-native-bone-height-implants-sinus | abstract-only | PubMed landing/abstract PDF only; full text not retrieved |
+| 2026-12-17 | alencar-2023-edta-diamond-bur-dentin-pretreatment-nccl-rct | no-doi | PubMed record has no DOI; doi: null |
+| 2026-12-17 | alencar-2023-edta-diamond-bur-dentin-pretreatment-nccl-rct | abstract-only | no PMC body; built from PubMed abstract, no numeric results in abstract |
+| 2026-12-17 | alencar-2023-edta-diamond-bur-dentin-pretreatment-nccl-rct | relation-judgment | refines (not contradicts) luhrs-2020: different bur and outcome |
