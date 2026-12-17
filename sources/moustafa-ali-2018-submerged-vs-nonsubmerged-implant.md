@@ -80,7 +80,7 @@ Authors themselves state the review is underpowered and 4 of 6 RCTs were at high
 - **95% CI 하한 0.00** — MBL 효과량의 신뢰구간이 무차이에 닿아 있어 "유의" 판정이 경계에 의존
 - **[추론]** 초록에 포함 연구의 연도·플랫폼·표면·하중 프로토콜·추적기간 등 특성표가 없어, 이 메타분석이 실제로 어떤 유행 시기의 임플란트를 대표하는지 알 수 없음 → 전문 필요
 - **[추론]** MBL 측정 방법(방사선 영상 vs 임상·조직학적 평가)·기준시점(하중 시점 기준 1년? 추적종료 시점?)이 초록 미기재 — 프로토콜 효과 비교에서 이차적인 요소다
-- **후대 근거와의 방향 충돌**: [[implants/survival/giok-2026-factors-implant-failure-umbrella-review]]가 고신뢰도로 등극한 "submerged vs nonsubmerged" 항목이 후대 메타분석(Troiano 2018)에서 "nonsubmerged가 골보존에 유리 + 조기 실패 2% 증가"로 보고된 것으로 알려져 있어, **MBL 방향이 정반대로 읽힌다.** 본 논문은 그 근거 원문 확인 없이 방향을 명시하지 않음 → 후속 과제: 동일 배치에서 평행 인제스트 중인 `troiano-2018-early-late-failure-submerged`·`wu-2018-submerged-nonsubmerged-internal-hexagonal` 페이지가 확정되면 이 축의 방향 논쟁을 수치 대조로 종결할 것(배치 규칙상 형제 논문 간 typed edge는 금지이므로 본 페이지에서는 prose로만 교차 참조)
+- **후대 근거와의 관계 (2026-12-17 정정)**: 변연골소실(MBL)은 [[implants/survival/troiano-2018-early-late-failure-submerged]]와 **같은 방향**이다 — 본 논문 침습식 +0.12 mm, Troiano 0.13 mm 비침습식 유리(검정력 낮음). 두 SR+MA가 갈리는 지점은 **실패율**: 본 논문은 실패 차이 없음, Troiano는 비침습식 조기 실패 절대값 +2%(비무작위 대조연구 포함, 조기·만기 실패 분리). [[implants/survival/giok-2026-factors-implant-failure-umbrella-review]]는 이 축을 고확실성 실패 인자로 등급화했으나 보유 초록에 방향이 없고, 참고문헌에 Troiano 2018은 있고 본 논문은 없어 Troiano를 재평가한 것일 가능성이 높다(추정, Giok 전문 미확인). 종합 해석은 [[overviews/implant-placement-protocol-submerged-one-stage-one-piece-overview]]. (이전 판은 "MBL 방향이 정반대"라 적고 Troiano·Wu 페이지가 "평행 인제스트 중"이라 했으나 둘 다 틀렸다.)
 
 ## 6. Related Work
 
