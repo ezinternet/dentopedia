@@ -75,7 +75,7 @@ The equivalence of both approaches at 5 years supports transmucosal one-stage he
 
 ## 6. Related Work
 - Troiano 2018 SR+MA: pooled early-failure penalty +2% on non-submerged; this RCT shows 100% survival (no failures) — consistent with "no late-failure difference"
-- Moustafa Ali 2018 SR+MA: MBL favors submerged by 0.12 mm; this paper shows 0.19 mm transmucosal-higher gap — directionally consistent, numerically similar
+- Moustafa Ali 2018 SR+MA: MBL favors **non-submerged** (submerged 0.12 mm more MBL); this paper shows the opposite, 0.19 mm more MBL with transmucosal (NS) — directionally opposite, both below clinical relevance (corrected 2026-12-17: an earlier version said Moustafa Ali favoured submerged and called the two consistent)
 - Aal 2025 RCT: non-submerged mandibular SIRMO 0.27 vs submerged 0.43 mm MBL — same direction reversed (S worse in SIRMO context)
 - Verma 2024 RCT: short-term (3-month) MBL favoring non-submerged
 
