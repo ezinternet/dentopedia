@@ -23,7 +23,7 @@ notes: |
 <title>턱관절 움직임 시뮬레이터 — 개구·전방·측방·원판변위</title>
 <script>
 /* llm-wiki cache-refresh */
-const PAGE_VERSION = '20261217-v2';
+const PAGE_VERSION = '20261217-v4';
 const _VK = 'tmj_jaw_movement_ver';
 const _HK = 'tmj_jaw_movement_hidden';
 try {
@@ -85,7 +85,10 @@ h2{font:22px/1.15 Jua,"Gothic A1",sans-serif;margin:0 0 6px}
 #pts li{margin:4px 0}
 .tag{display:inline-block;font:700 11.5px "Gothic A1";padding:1px 7px;border-radius:6px;margin-left:4px;vertical-align:1px}
 .tag.v{background:#e3f1ea;color:#1b6b48}.tag.t{background:#f1ece4;color:#7a6650}
-.plots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.plots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.ftr{border-top:1px solid var(--line);margin-top:auto}
+.ftr svg{max-height:260px}
+.pane.top{display:flex;flex-direction:column}
 .plots figure{margin:0;border:1px solid var(--line);border-radius:10px;padding:4px}
 .plots figcaption{font:14px Jua,sans-serif;text-align:center}
 .legend{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12.5px;color:var(--mut);margin-top:8px}
@@ -134,6 +137,7 @@ footer{padding:0 16px 28px}
 <circle id="incTop" r="4.5" fill="#f0a020" stroke="#fff" stroke-width="1.5"/>
 <g id="topLabels"></g>
 </svg>
+<div class="ftr"><h3>절치점 궤적 <em>환자 정면에서 본 모습 · 환자 우측 = 화면 왼쪽</em></h3><svg id="pF" viewBox="0 0 300 150" role="img" aria-label="절치점 궤적 정면"></svg></div>
 </div>
 <div class="pane"><h3>좌측 과두 <small class="ax">전방 →</small><em id="roleL">회전+활주</em></h3><svg id="sagL" viewBox="0 0 286 262" role="img" aria-label="좌측 과두 시상단면"></svg></div>
 <div class="pane"><h3>우측 과두 <small class="ax">전방 →</small><em id="roleR">회전+활주</em></h3><svg id="sagR" viewBox="0 0 286 262" role="img" aria-label="우측 과두 시상단면"></svg></div>
@@ -156,16 +160,15 @@ footer{padding:0 16px 28px}
 <div class="box"><h2 id="ttl">개구 (정상)</h2><p id="sub"></p><ul id="pts"></ul></div>
 <div class="box"><h2>절치점 궤적</h2>
 <div class="plots">
-<figure><svg id="pF" viewBox="0 0 150 170"></svg><figcaption>정면</figcaption></figure>
 <figure><svg id="pH" viewBox="0 0 150 170"></svg><figcaption>수평면 (고딕아치)</figcaption></figure>
 <figure><svg id="pS" viewBox="0 0 150 170"></svg><figcaption>시상면</figcaption></figure>
 </div>
 <div class="legend" id="leg"></div>
-<p class="note" style="margin:8px 0 0">흐린 선은 다른 운동의 궤적입니다. 우측방·좌측방·전방 궤적이 수평면에서 화살촉 모양(고딕아치)을 만듭니다. 정면 칸은 환자를 마주 본 시점이라 환자 우측이 화면 왼쪽, 수평면 칸은 위에서 본 하악과 같이 환자 우측이 화면 오른쪽입니다.</p>
+<p class="note" style="margin:8px 0 0">흐린 선은 다른 운동의 궤적입니다. 우측방·좌측방·전방 궤적이 수평면에서 화살촉 모양(고딕아치)을 만듭니다. 정면에서 본 궤적은 위에서 본 하악 그림 아래에 있습니다(환자 우측 = 화면 왼쪽). 수평면 칸은 위에서 본 하악과 같이 환자 우측이 화면 오른쪽입니다.</p>
 </div>
 </aside>
 </main>
-<footer><p class="note">2D·3D 모식도이며 치수는 교과서 평균에 가깝게 맞춘 값입니다(과두 간 거리 100 mm, 과두–절치 약 100 mm, 관절융기 경사 약 30°). 회전에서 활주로 넘어가는 비율과 비정복성 원판변위의 개구 제한은 Young 2015, 편위·편향은 Kim 2012를 따랐습니다. Bennett 운동·각, Christensen 현상, 외측익돌근 작용은 교과서 수준으로 단순화했으며 실측치가 아닙니다. 원판변위는 좌측 한쪽만 예시합니다.</p></footer>
+<footer><p class="note">2D·3D 모식도이며 치수는 교과서 평균에 가깝게 맞춘 값입니다(과두 간 거리 100 mm, 과두–절치 약 100 mm, 관절융기 경사 약 30°). 회전에서 활주로 넘어가는 비율과 비정복성 원판변위의 개구 제한은 Young 2015, 편위·편향은 Kim 2012를 따랐습니다. Bennett 운동·각, Christensen 현상, 외측익돌근 작용은 교과서 수준으로 단순화했으며 실측치가 아닙니다. 편측 원판변위는 좌측만 예시하고(우측은 좌우만 바뀜), 양측 비정복성은 두 관절이 똑같이 막힌 대칭 경우로 단순화했습니다.</p></footer>
 <script>
 {
 const $=s=>document.querySelector(s),NS='http://www.w3.org/2000/svg';
@@ -187,12 +190,13 @@ const MODES=[
  {id:'prot',n:'전방운동',full:'전방운동',c:'#3c8d3a',g:'정상 운동'},
  {id:'rlat',n:'우측방운동',full:'우측방운동 (우측 = 작업측)',c:'#e07b1e',g:'정상 운동'},
  {id:'llat',n:'좌측방운동',full:'좌측방운동 (좌측 = 작업측)',c:'#b34f97',g:'정상 운동'},
- {id:'ddr',n:'좌측 원판변위 · 정복성',full:'좌측 원판변위 — 정복성 (클릭 · 편위)',c:'#7d4bb5',g:'원판변위 (좌측)'},
- {id:'ddn',n:'좌측 원판변위 · 비정복성',full:'좌측 원판변위 — 비정복성 (편향 · 개구 제한)',c:'#c0392b',g:'원판변위 (좌측)'}
+ {id:'ddr',n:'좌측 원판변위 · 정복성',full:'좌측 원판변위 — 정복성 (클릭 · 편위)',c:'#7d4bb5',g:'원판변위'},
+ {id:'ddn',n:'좌측 원판변위 · 비정복성',full:'좌측 원판변위 — 비정복성 (편향 · 개구 제한)',c:'#c0392b',g:'원판변위'},
+ {id:'bdn',n:'양측 원판변위 · 비정복성',full:'양측 원판변위 — 비정복성 (곧은 개구 제한)',c:'#8a5a2b',g:'원판변위'}
 ];
 function pose(md,u,back){
  const rot=Math.min(u/.45,1),tr=sm(.45,1,u);
- const P={sL:0,sR:0,mL:0,mR:0,th:0,dL:1,sdL:0,sq:1};
+ const P={sL:0,sR:0,mL:0,mR:0,th:0,dL:1,sdL:0,sq:1,dR:1,sdR:0,sqR:1};
  if(md==='open'){P.sL=P.sR=tr;P.th=15*rot+17*tr}
  else if(md==='prot'){P.sL=P.sR=.5*u;P.th=-1*u}
  else if(md==='rlat'){P.sL=.45*u;P.mL=1.6*u;P.sR=.02*u;P.mR=-.8*sm(0,.35,u)}
@@ -202,6 +206,7 @@ function pose(md,u,back){
   else{P.sL=u>.12?tr:tr*.25;P.dL=u>.12?1:0}
   P.sdL=P.sL+.42}
  else if(md==='ddn'){P.sR=.85*tr;P.sL=Math.min(.85*tr,.14);P.th=15*rot+7*tr;P.dL=0;P.sdL=Math.max(.42,P.sL+.3);P.sq=1-.35*(P.sL/.14)}
+ else if(md==='bdn'){P.sL=P.sR=Math.min(.85*tr,.14);P.th=15*rot+7*tr;P.dL=P.dR=0;P.sdL=P.sdR=Math.max(.42,P.sL+.3);P.sq=P.sqR=1-.35*(P.sL/.14)}
  return P;
 }
 /* rigid mandible frame */
@@ -292,7 +297,7 @@ function drawSag(sd,cy,cz,th,discOn,sd_,sq,role){
 
 /* ---------- trace plots ---------- */
 const PL={
- F:{svg:$('#pF'),m:(d)=>[75-d[0]*2.5,14-d[2]*2.6],grid:()=>{}},
+ F:{svg:$('#pF'),m:(d)=>[150-d[0]*2.6,10-d[2]*2.6]},
  H:{svg:$('#pH'),m:(d)=>[75+d[0]*4.8,100-d[1]*4.8]},
  S:{svg:$('#pS'),m:(d)=>[60+d[1]*3.2,14-d[2]*2.6]}
 };
@@ -303,12 +308,13 @@ const dInc=p=>[p[0]-I0[0],p[1]-I0[1],p[2]-I0[2]];
 MODES.forEach(M=>{const out=[],bk=[];for(let i=0;i<=80;i++){const u=i/80;out.push(dInc(incAt(M.id,u,false)));bk.push(dInc(incAt(M.id,1-u,true)))}TRACE[M.id]={out,bk}});
 Object.entries(PL).forEach(([k,P])=>{const s=P.svg;
  const o=P.m([0,0,0]);
- el('path',{d:`M0 ${f(o[1])} H150 M${f(o[0])} 0 V170`,stroke:'#e8dccf','stroke-width':1},s);
- if(k==='F'){el('text',{x:6,y:12,class:'ax'},s).textContent='R';el('text',{x:144,y:12,class:'ax','text-anchor':'end'},s).textContent='L';el('text',{x:o[0]+3,y:166,class:'ax'},s).textContent='↓ 개구';
+ const W=s.viewBox.baseVal.width,Hh=s.viewBox.baseVal.height;
+ el('path',{d:`M0 ${f(o[1])} H${W} M${f(o[0])} 0 V${Hh}`,stroke:'#e8dccf','stroke-width':1},s);
+ if(k==='F'){el('text',{x:o[0]-60,y:12,class:'ax','text-anchor':'end'},s).textContent='R 환자 우측';el('text',{x:o[0]+60,y:12,class:'ax'},s).textContent='환자 좌측 L';el('text',{x:o[0]+4,y:Hh-4,class:'ax'},s).textContent='↓ 개구 (mm)';
   for(let mm=10;mm<=50;mm+=10){const y=P.m([0,0,-mm])[1];el('path',{d:`M${o[0]-3} ${f(y)} h6`,stroke:'#cbbcae'},s);el('text',{x:o[0]-5,y:y+3,class:'ax','text-anchor':'end'},s).textContent=mm}}
  if(k==='H'){el('text',{x:6,y:12,class:'ax'},s).textContent='L';el('text',{x:144,y:12,class:'ax','text-anchor':'end'},s).textContent='R';el('text',{x:o[0]+3,y:12,class:'ax'},s).textContent='↑ 전방'}
- if(k==='S'){el('text',{x:144,y:o[1]-4,class:'ax','text-anchor':'end'},s).textContent='전방 →';el('text',{x:o[0]+3,y:166,class:'ax'},s).textContent='↓ 개구'}
- P.lines={};MODES.forEach(M=>{const T=TRACE[M.id],pts=T.out.map(P.m);let d=cr(pts,false);if(M.id==='ddr'||M.id==='ddn')d+=' '+cr(T.bk.map(P.m),false).replace('M',' M');
+ if(k==='S'){el('text',{x:144,y:o[1]-4,class:'ax','text-anchor':'end'},s).textContent='전방 →';el('text',{x:o[0]+3,y:Hh-4,class:'ax'},s).textContent='↓ 개구'}
+ P.lines={};MODES.forEach(M=>{const T=TRACE[M.id],pts=T.out.map(P.m);let d=cr(pts,false);if(M.id==='ddr'||M.id==='ddn'||M.id==='bdn')d+=' '+cr(T.bk.map(P.m),false).replace('M',' M');
   P.lines[M.id]=el('path',{d,fill:'none',stroke:M.c,'stroke-width':1.2,opacity:.25,'stroke-linecap':'round','stroke-linejoin':'round'},s)});
  P.dot=el('circle',{r:4,fill:'#f0a020',stroke:'#fff','stroke-width':1.5},s);
 });
@@ -347,12 +353,17 @@ const INFO={
   `하악이 환측(좌측)으로 점점 치우친 채 멈춘다 = <b>편향(종점편향, deflection)</b> ${V}Kim 2012</span>`,
   `개구 제한 — DC/TMD 기준 보조 개구 <40 mm ${V}Young 2015</span>`,
   `반대측(우측) 측방운동도 제한되거나 아프다. 환측 과두가 비작업측으로 활주해야 하기 때문 ${V}Kim 2012</span>`],
-  sub:(u)=>u<.02?'다문 상태 — 원판이 과두 앞':u<.45?'회전 단계 — 여기까지는 거의 정상':'좌측 과두가 원판에 막힘 → 하악이 좌측으로 편향'}
+  sub:(u)=>u<.02?'다문 상태 — 원판이 과두 앞':u<.45?'회전 단계 — 여기까지는 거의 정상':'좌측 과두가 원판에 막힘 → 하악이 좌측으로 편향'},
+ bdn:{pts:[`양쪽 원판이 모두 과두 앞에서 걸려 두 과두 모두 관절융기로 넘어가지 못한다 ${T}`,
+  `양쪽이 똑같이 막히므로 하악이 옆으로 치우치지 않는다 — 절치점은 정중선을 따라 곧게 내려가다 짧게 멈춘다 ${T}`,
+  `편측 비정복성과 달리 정면 궤적에 편향이 없으므로, 곧은 개구라도 개구량이 줄었으면 양측 관절을 의심한다 ${T}`,
+  `개구 제한 기준은 편측과 같다 — DC/TMD 보조 개구 <40 mm ${V}Young 2015</span>`],
+  sub:(u)=>u<.02?'다문 상태 — 양쪽 원판이 과두 앞':u<.45?'회전 단계 — 여기까지는 거의 정상':'양쪽 과두가 원판에 막힘 → 곧게, 짧게 멈춤'}
 };
-const ROLE=(md)=>({open:[['회전+활주',''],['회전+활주','']],prot:[['활주',''],['활주','']],rlat:[['작업측 · 회전','w'],['비작업측 · 활주','n']],llat:[['비작업측 · 활주','n'],['작업측 · 회전','w']],ddr:[['건측',''],['환측 · 정복성','x']],ddn:[['건측',''],['환측 · 비정복성','x']]})[md];
+const ROLE=(md)=>({open:[['회전+활주',''],['회전+활주','']],prot:[['활주',''],['활주','']],rlat:[['작업측 · 회전','w'],['비작업측 · 활주','n']],llat:[['비작업측 · 활주','n'],['작업측 · 회전','w']],ddr:[['건측',''],['환측 · 정복성','x']],ddn:[['건측',''],['환측 · 비정복성','x']],bdn:[['환측 · 비정복성','x'],['환측 · 비정복성','x']]})[md];
 
 /* ---------- controls ---------- */
-let mode='open',seg='out',segT=0,loop=true,playing=true,speed=1,manual=false,u=0,back=false,pu=0,discB=1,clickT=0;
+let mode='open',seg='out',segT=0,loop=true,playing=true,speed=1,manual=false,u=0,back=false,pu=0,discB=1,discBR=1,clickT=0;
 const DUR={out:2.6,hold:.9,back:2.6,rest:1};
 const NEXT={out:'hold',hold:'back',back:'rest',rest:'out'};
 const box=$('#modes');let grp='정상 운동';const mb={};
@@ -363,7 +374,7 @@ function setMode(id){mode=id;seg='out';segT=0;manual=false;playing=true;$('#bPla
  const M=MODES.find(m=>m.id===id);$('#ttl').textContent=M.full;$('#modeTag').textContent=M.n;$('#modeTag').style.background=M.c;
  $('#pts').innerHTML=INFO[id].pts.map(t=>`<li>${t}</li>`).join('');
  Object.values(PL).forEach(P=>Object.entries(P.lines).forEach(([k,l])=>{l.setAttribute('opacity',k===id?1:.22);l.setAttribute('stroke-width',k===id?2.6:1.2);if(k===id)l.parentNode.insertBefore(l,P.dot)}));
- discB=pose(id,0,false).dL;
+ const p0=pose(id,0,false);discB=p0.dL;discBR=p0.dR;
 }
 $('#bPlay').onclick=e=>{playing=!playing;manual=false;e.target.textContent=playing?'⏸ 일시정지':'▶ 재생'};
 $('#bLoop').onclick=e=>{loop=!loop;e.target.classList.toggle('on',loop);e.target.textContent=loop?'반복 켜짐':'반복 꺼짐'};
@@ -384,6 +395,7 @@ function tick(now){
  if(mode==='ddr'&&((!back&&pu<.6&&u>=.6)||(back&&pu>.12&&u<=.12)))clickT=1;
  clickT=Math.max(0,clickT-dt*1.4*Math.max(.35,speed));
  discB+=(P.dL-discB)*Math.min(1,dt*(mode==='ddr'?16:6)*Math.max(.3,speed));
+ discBR+=(P.dR-discBR)*Math.min(1,dt*6*Math.max(.3,speed));
  // top view
  const TPF=p=>TP(F(p));
  $('#mandTop').setAttribute('d',cr(MAND.map(TPF),true));
@@ -394,7 +406,7 @@ function tick(now){
  [['R',COND_R,role[0]],['L',COND_L,role[1]]].forEach(([s,C,r])=>{const e=$('#cond'+s),c=ccol(r);e.setAttribute('d',cr(C.map(TPF),true));e.setAttribute('fill',c[0]);e.setAttribute('stroke',c[1])});
  const cR=F([50,0,0]),cL=F([-50,0,0]),hR=TP(cR),hL=TP(cL);
  $('#hinge').setAttribute('d',`M${f(hR[0])} ${f(hR[1])} L${f(hL[0])} ${f(hL[1])}`);
- const act={open:[1,1],prot:[1,1],rlat:[0,1],llat:[1,0],ddr:[1,1],ddn:[1,1]}[mode];
+ const act={open:[1,1],prot:[1,1],rlat:[0,1],llat:[1,0],ddr:[1,1],ddn:[1,1],bdn:[1,1]}[mode];
  [['R',1,act[0]],['L',-1,act[1]]].forEach(([s,sd,a])=>{const n=TPF([sd*46,3,-4]),o=TP([sd*22,30]),k=back?.25:a*Math.min(1,u*3);
   const x=n[0]+(o[0]-n[0])*.55,y=n[1]+(o[1]-n[1])*.55;const e=$('#lp'+s);e.setAttribute('d',`M${f(n[0])} ${f(n[1])} L${f(x)} ${f(y)}`);e.setAttribute('stroke-width',f(1.5+4*k));e.setAttribute('opacity',f(.25+.75*k))});
  const it=TP(F(INC));$('#incTop').setAttribute('cx',f(it[0]));$('#incTop').setAttribute('cy',f(it[1]));
@@ -409,7 +421,7 @@ function tick(now){
   const w=TP(mode==='rlat'?cR:cL);el('circle',{cx:f(w[0]),cy:f(w[1]),r:20,fill:'none',stroke:'#1f8b6f','stroke-width':1.5,'stroke-dasharray':'4 3'},bg);
   el('text',{x:f(w[0]),y:f(w[1]+36),class:'lbl2','text-anchor':'middle',style:'fill:#1f8b6f'},bg).textContent='회전축(작업측)';}
  // sagittal
- drawSag('R',cR[1],cR[2],P.th,1,0,1,role[0]);
+ drawSag('R',cR[1],cR[2],P.th,discBR,P.sdR,P.sqR,role[0]);
  drawSag('L',cL[1],cL[2],P.th,discB,P.sdL,P.sq,role[1]);
  sag.L.ck.setAttribute('opacity',f(clickT));sag.L.ck.setAttribute('y',f(SY(-15)-8*(1-clickT)));
  // hud + plots
