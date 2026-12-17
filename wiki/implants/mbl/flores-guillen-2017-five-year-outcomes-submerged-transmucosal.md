@@ -23,7 +23,7 @@ relations:
 
 5-year single-blind RCT (University Complutense of Madrid, n=40 enrolled/30 completed; subset of a multicenter trial) comparing single bone-level implants with platform switching and conical IAC placed in non-molar sites under either submerged (cover screw) or transmucosal (healing abutment) healing: 100% survival rate in both groups, no significant differences in any clinical or radiographic outcome.
 
-Mean crestal bone change from placement to 5 years was 0.59 ± 0.92 mm (submerged) vs 0.78 ± 1.03 mm (transmucosal) — a 0.19 mm numerical gap in the same direction as Troiano 2018 (0.13 mm) and Moustafa Ali 2018 (0.12 mm), none reaching clinical significance; one peri-implantitis case total; patient satisfaction high in both groups.
+Mean crestal bone change from placement to 5 years was 0.59 ± 0.92 mm (submerged) vs 0.78 ± 1.03 mm (transmucosal) — a 0.19 mm numerical gap favouring submerged healing — the opposite direction to Troiano 2018 (0.13 mm) and Moustafa Ali 2018 (0.12 mm), which both favour non-submerged; all three gaps are below clinical significance and this one is non-significant; one peri-implantitis case total; patient satisfaction high in both groups.
 
 Provides the longest direct RCT comparison of these two protocols in single-tooth non-molar bone-level implants; its null survival finding is consistent with Troiano 2018's "no late-failure difference" conclusion and contrasts with Troiano's early-failure penalty on the non-submerged arm.
 
@@ -31,7 +31,7 @@ Provides the longest direct RCT comparison of these two protocols in single-toot
 
 5년 단일맹검 무작위 대조시험 (마드리드 컴플루텐세大, n=40 등록/30 완료; 다기관 RCT의 하위분석) — 비구치부 단일 bone-level 임플란트(플랫폼 스위칭, 원추형 임플란트-지대주 연결 [Implant-Abutment Connection, IAC])에서 매몰형(커버스크류) 대 비매몰형(치유지대주) 치유 비교: 양군 임플란트 생존율 (Implant Survival Rate, ISR) 100%, 임상·방사선 지표 모두 유의차 없음.
 
-식립기준선에서 5년까지 변연골 소실 (Marginal Bone Loss, MBL): 매몰형 0.59 ± 0.92 mm vs 비매몰형 0.78 ± 1.03 mm — 0.19 mm 수치 차이(비매몰형 불리); 이 방향은 Troiano 2018(0.13 mm)·Moustafa Ali 2018(0.12 mm)과 일치하며, 어느 쪽도 임상적 유의차 없음; 임플란트 주위염 (Peri-implantitis) 진단 1명만.
+식립기준선에서 5년까지 변연골 소실 (Marginal Bone Loss, MBL): 매몰형 0.59 ± 0.92 mm vs 비매몰형 0.78 ± 1.03 mm — 0.19 mm 수치 차이(비매몰형 불리); 이 방향은 비매몰형이 유리했던 Troiano 2018(0.13 mm)·Moustafa Ali 2018(0.12 mm)과 **반대**이며, 셋 다 임상적 유의차 미만; 임플란트 주위염 (Peri-implantitis) 진단 1명만.
 
 단일치아 비구치부 bone-level 임플란트에서 두 프로토콜을 직접 비교한 최장기 RCT; 생존율 null 결과는 Troiano 2018의 "만기 실패 차이 없음" 결론과 부합하고, Troiano의 비매몰형 조기 실패 페널티와는 대조됨(이 RCT는 실패가 0건으로 페널티 측정 불가).
 
@@ -70,5 +70,5 @@ This 5-year randomized clinical trial from University Complutense of Madrid (Flo
 - [[implants/survival/troiano-2018-early-late-failure-submerged]] — reinforces: SR+MA showing no late-failure difference; this RCT's 100% survival is consistent
 - [[implants/mbl/aal-2025-marginal-bone-loss-single]] — reinforces: both show MBL within physiological limits regardless of protocol
 - [[implants/mbl/verma-2024-comparison-bone-loss-submerged-nonsubmerged]] — reinforces: shorter-term (3-month) MBL also NS between protocols
-- [[implants/moustafa-ali-2018-submerged-vs-nonsubmerged-implant]] — reinforces (bone): MBL gap 0.12 mm vs this paper's 0.19 mm — same direction
+- [[implants/moustafa-ali-2018-submerged-vs-nonsubmerged-implant]] — no typed edge; MBL direction is opposite: Moustafa Ali pools 0.12 mm more MBL with submerged placement, while this RCT shows 0.19 mm less with submerged (NS). Both gaps are below clinical relevance, so the two agree only on "no clinically meaningful protocol effect" (corrected 2026-12-17: an earlier version called the directions the same)
 - [[implants/mbl/prati-2026-cover-screw-vs-healing-abutment-rct]] — reinforces: 6-month RCT also showing equivalence; HA avoids re-entry
