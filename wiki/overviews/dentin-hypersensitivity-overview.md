@@ -2,7 +2,7 @@
 title: "Dentin Hypersensitivity (시린이) — 진단·치료·예방의 통합 framework (한국 임상 적용 2026)"
 authors: synthesis page (compiled by Claude from JKDA DH 특집 3편 + NCCL/adhesive 관련 페이지)
 year: 2026
-date: 2026-12-08
+date: 2026-12-17
 category: overviews
 evidence_level: synthesis
 source_collection: internal
@@ -19,6 +19,8 @@ relations:
     target: creeth-2026-calcium-sodium-phosphosilicate-dentin-hypersensitivity-rct
   - type: reinforces
     target: ayan-2025-home-use-desensitizing-agents-dentin-hypersensitivity-rct
+  - type: extends
+    target: alencar-2023-edta-diamond-bur-dentin-pretreatment-nccl-rct
 ---
 
 ## 한국어 핵심요약
@@ -37,6 +39,7 @@ relations:
 > - 감별진단: DH는 자극(cold·sweet·brushing)에 통증·bite test 음성, 균열치(cracked tooth)는 씹을 때 특히 풀릴 때 sharper·bite test 양성 — 동반 가능하므로 "씹을 때 시리다"면 균열치 framework 병행.
 > - 의인성(iatrogenic) DH 예방: Class II direct composite 수복 시 selective etching·incremental filling·slow-start curing·sectional matrix가 핵심 — bulk fill을 써도 adhesive technique + slow curing 두 축은 유효.
 > - NCCL adhesive 선택 trade-off(Assis 2023 SR+MA 20 RCT): E&R(etch-and-rinse)이 중기 유지율·변연 우월, SE(self-etch)는 술후 sensitivity 낮음 → 환자 sensitivity 경향 시 SE 우선.
+> - **[신규 2026-12-17] NCCL 상아질 전처리도 술후 민감도 변수**: 경화성 NCCL RCT(Alencar 2023, 128개, 초록만)에서 다이아몬드 버 거칠기 부여가 12개월 내 수복 후 민감도(postoperative sensitivity)↑, 이갈이·악습관(parafunction)·불안/우울이 위험인자. 버 거칠기 부여 자체는 유지율을 높이므로(NCCL overview) 생략이 아니라 술전 위험 설명 대상 — 버 종류 직접 비교 근거는 없음.
 > - Laser 근거: 저출력 레이저 (Low-Level Laser Therapy, LLLT)는 placebo 대비 효과(Shan 2021 SMD 1.09→2.86)이나 fluoride 외 우월성 없음; 고·저출력 동등(Faraoni 2023); RCT에서 laser 단기 우월하나 3–6개월에 chemical agent와 수렴. **레이저 vs 국소 탈감작제 직접비교 MA(Chen 2025, 초록만)**: 장기 공기분사 하위군에서만 레이저 우월, 나머지 차이 없음, GRADE 매우 낮음 → "레이저 우위 미확립" 결론 강화; Corrêa 2025의 LLLT 장기 1위도 이 정도 확실성으로 읽어야 함.
 > - **[신규 2026-12] 치주치료(NSPT) 후 시린이 — 레이저 = Gluma, 병용 이득 없음**: Erdoğan 2026 3군 RCT(3·4기 치주염, 무작위 52명·분석 48명, 초록만)에서 비수술 치주치료 (Non-Surgical Periodontal Therapy, NSPT) 후 DH에 Gluma·Er,Cr:YSGG 레이저·병용 모두 VAS·Schiff 유의 감소(2개월까지 최대), **군간 차이는 전 시점 없음**, 6개월에 약간 재발. 일반 DH 인구에서 레이저가 NaF 바니시를 이긴 Forouzande 2022와 달리 비교 대상이 Gluma면 동등 — "레이저는 단기 우위 후 화학제와 수렴" 패턴과 일치. 군당 16명이라 "차이 없음"은 동등성의 약한 근거.
 > - Gluma(글루타르알데히드) 안전성: 효과는 치수액 의존·농도의존 세포독성 동반 → vital pulp 인접 시 농도·노출 주의.
@@ -179,6 +182,8 @@ DH는 환자의 자연 발생만이 아니라 **수복 후 발생 (postoperative
 
 [[resin-bonding/oza-2022-universal-adhesive-nccl-rct-2year]] · [[resin-bonding/doshi-2023-universal-adhesive-nccl-strategy-sr-ma]] 도 같은 framework 보강.
 
+**상아질 전처리 (2026-12-17 추가)**: [[resin-bonding/alencar-2023-edta-diamond-bur-dentin-pretreatment-nccl-rct]] (RCT, 경화성 NCCL 128개, 18개월, 초록만) — 다이아몬드 버로 경화상아질을 거칠게 하면 12개월 내 술후 민감도 증가; 이갈이·악습관·불안/우울이 술후 민감도와 유의 연관. 버 거칠기 부여는 유지율을 높이는 단계이므로([[overviews/nccl-etiology-diagnosis-management-overview]]) 생략보다는 위험 환자 술전 설명이 실무적 함의다. 카바이드 버 7.7년 RCT의 과민 1건과의 대비는 시험 간 비교일 뿐 — 버 종류 직접 비교 연구는 보유하지 않음. [확인 — 초록 의존]
+
 ### iatrogenic DH의 핵심 원인 (요약)
 1. **Polymerization shrinkage** → microleakage → 관내 유체 이동
 2. **Inadequate adhesive** → 변연 누출
@@ -271,6 +276,7 @@ DH는 환자의 자연 발생만이 아니라 **수복 후 발생 (postoperative
 - [[resin-bonding/assis-2023-acid-etching-universal-adhesive-nccl-sr-ma]] — SR+MA 20 RCT, E&R vs SE trade-off (postop sensitivity)
 - [[resin-bonding/doshi-2023-universal-adhesive-nccl-strategy-sr-ma]] — universal adhesive NCCL strategy SR+MA
 - [[resin-bonding/oza-2022-universal-adhesive-nccl-rct-2year]] — 2yr RCT
+- [[resin-bonding/alencar-2023-edta-diamond-bur-dentin-pretreatment-nccl-rct]] — 18mo RCT (abstract-only): diamond-bur roughening ↑ postop sensitivity; parafunction·anxiety/depression risk factors
 
 ### 신규 ingest cluster — laser·desensitizer·toothpaste 정량 근거 (2026-06-07, 11편)
 
