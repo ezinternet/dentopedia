@@ -2,7 +2,7 @@
 title: "Direct Resin Restoration — Adhesion Strategy and Placement Technique Overview"
 authors: synthesis (llm-wiki)
 year: 2026
-date: 2026-05-23
+date: 2026-12-17
 doi: n/a
 category: [overviews]
 evidence_level: synthesis
@@ -231,6 +231,7 @@ This sequence is the wiki's own synthesis, but it can now be checked against a f
 - Margin bevel, isolation choice and cervical-specific bonding parameters are synthesized in [[overviews/cervical-composite-isolation-strategy-overview]].
 - Flowable composite acceptable for thin lesion; sculptable for bulk.
 - Sclerotic dentin is harder to bond — longer etch (or extended adhesive application) reasonable.
+- **Roughen the dentin with a bur rather than cleaning only** (update 2026-12-17): an RCT-only SR+MA ([[resin-bonding/rocha-2018-dentin-surface-treatment-nccl-retention-sr-ma]], 7 RCTs, abstract-only) found bur removal of the dentin surface and frictional adhesive application each improved retention (p<0.05), consistent with the 7.7-year round-carbide-bur RCT ([[resin-bonding/luhrs-2020-composite-restorations-nccl-cavity-preparation]]). A diamond-bur arm increased postoperative sensitivity within 12 months in [[resin-bonding/alencar-2023-edta-diamond-bur-dentin-pretreatment-nccl-rct]] (abstract-only); no held trial compares bur types directly. Detail in [[overviews/nccl-etiology-diagnosis-management-overview]]. [확인]
 
 ### 3.3 Existing restoration with localized defect
 
