@@ -1912,6 +1912,8 @@ tags: []
 - [[endodontics/regenerative/zhan-2026-association-apical-maturity-clinical]] — Zhan 2026 · sr+ma(10편, 508치아, DRMA+TSA) · REP 임상성공 90%·생존 98% 치근첨 직경과 무관, 치근첨 폐쇄 53%·활력회복 21%로 낮음 — DRMA: 직경 클수록 폐쇄율 감소 (DOI 10.1016/j.identj.2026.109660)
 
 ## 레진접착 (Resin Bonding)
+- [[resin-bonding/alencar-2023-edta-diamond-bur-dentin-pretreatment-nccl-rct]] — Alencar 2023 · rct (NCCL 128개·32명, 18개월, abstract-only): 대조 vs 17% EDTA vs 다이아몬드 버 거칠기 vs 버+EDTA — 버 거칠기가 12개월 내 수복 후 민감도 증가, 이갈이·불안/우울이 민감도와 연관 (유지율·수치 초록에 없음; DOI 없음, PMID 37364192)
+- [[resin-bonding/rocha-2018-dentin-surface-treatment-nccl-retention-sr-ma]] — Rocha 2018 · sr+ma (RCT 7편, NCCL, 초록만): 상아질 표면 **버(bur) 기계적 제거**와 접착제 **문지름(frictional) 적용**이 복합레진 유지율을 유의하게 향상(p<0.05); 연구 간 이질성 높음, 효과크기·CI는 초록에 없음 (DOI 10.2341/17-086-L)
 - [[resin-bonding/peumans-2023-hema-free-1step-self-etch-nccl-14year-rct]] — Peumans 2023 · rct (14년, NCCL 267개): HEMA-free 1단계 SE(G-Bond) vs 3단계 E&R(Optibond FL) **무차이**(성공 58.9% vs 57.9%, 유지 80.6% vs 80.4%, 리콜 63%); 9년 ~80%→14년 58%로 후기 실패는 환자 전신쇠퇴·재마모 (DOI 10.3290/j.jad.b4208859)
 - [[resin-bonding/chaple-gil-2026-adhesive-strategies-etching-nccl-sr-nma]] — Chaple Gil 2026 · sr+ma (네트워크 MA, RCT 74편, NCCL): 산부식 방식×접착제×수복재 전략을 RMGI 기준 비교 — 선택적 산부식/E&R + 유니버설 접착제 + 나노복합레진이 변연적합·유지 소실 위험 감소; 대부분 대비 CI가 1 포함, E&R vs SE 직접대비 없음 (DOI 10.3390/jfb17040160)
 - [[resin-bonding/delgado-2025-functional-monomers-dental-adhesive-technology]] — Delgado 2025 · narrative-review · 4-META는 카르복실산계 단량체로 수용액서 4-MET로 가수분해(pKa 2.9), 10-MDP·GPDM보다 결합·가수분해안정성 열세 (DOI 10.3290/j.jad.c_2297)
