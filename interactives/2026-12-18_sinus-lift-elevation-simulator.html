@@ -1,0 +1,413 @@
+<!--
+---
+title: "상악동 거상 시뮬레이터 — 측방창 · 오스테오톰 · 골밀도화 · 수압"
+type: interactive
+date: 2026-12-18
+status: review
+category: bone-graft
+agenda: agenda/2026-12-18_sinus-lift-elevation-simulator.md
+source_wiki:
+  - wiki/overviews/sinus-lift-technique-selection.md
+  - wiki/overviews/transcrestal-maxillary-sinus-augmentation-overview.md
+  - wiki/overviews/schneiderian-membrane-perforation-overview.md
+  - wiki/overviews/lateral-window-design-size-position-overview.md
+  - wiki/overviews/sinus-lift-perforation-risk-anatomy-overview.md
+notes: |
+  후방 상악 관상단면에서 슈나이더막 거상을 4개 술식으로 재생.
+  막 하중 막대 = Lin 2025 3D FEA 표(1·3·5 mm) 선형 보간, 5 mm 초과는 범위 밖 표시.
+  돔 모양·타격 횟수·골창 위치·드릴 깊이·목표 거상 높이는 설명용 단순화(화면에 태그).
+---
+-->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>상악동 거상 시뮬레이터 — 측방창 · 오스테오톰 · 골밀도화 · 수압</title>
+<script>
+/* llm-wiki cache-refresh */
+const PAGE_VERSION = '20261218-v1';
+const _VK = 'sinus_lift_elevation_sim_ver';
+const _HK = 'sinus_lift_elevation_sim_hidden';
+try {
+  const sv = localStorage.getItem(_VK);
+  if (sv && sv !== PAGE_VERSION) { localStorage.setItem(_VK, PAGE_VERSION); location.reload(true); }
+  else localStorage.setItem(_VK, PAGE_VERSION);
+} catch(e) {}
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) { try { localStorage.setItem(_HK, Date.now()); } catch(e) {} }
+  else {
+    try {
+      const ht = parseInt(localStorage.getItem(_HK) || '0');
+      if (ht && (Date.now() - ht) > 30 * 60 * 1000) { localStorage.setItem(_HK, '0'); location.reload(true); }
+    } catch(e) {}
+  }
+});
+</script>
+<meta name="claude:search" content="상악동 거상술에서 슈나이더막이 들리는 과정을 후방 상악 관상단면으로 보여주는 인터랙티브 시뮬레이터. 측방창, 오스테오톰, 골밀도화, 수압 네 술식을 단계별로 재생하고, 잔존골 높이와 임플란트 길이에 따른 술식 선택, 유한요소 분석의 막 하중, 천공과 콜라겐막 수복, 격벽·흡연·막 두께 같은 천공 위험 신호를 근거와 함께 보여준다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Gothic+A1:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#ffffff;--ink:#1d2430;--mut:#5f6875;--card:#ffffff;--line:#dfe5ea;--acc:#2a6f97;--lat:#8e5bb5;--osfe:#2a6f97;--od:#d07a1e;--hyd:#1f9aa8;--warn:#c0392b;--ok:#1b7a4b}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Gothic A1",system-ui,sans-serif;overflow-x:clip}
+header{padding:22px 16px 6px;text-align:center}
+.brush{display:inline-block;background:#2a6f97;color:#fff;padding:14px 44px 16px;clip-path:polygon(2% 8%,10% 0,30% 6%,52% 1%,74% 7%,92% 0,100% 12%,97% 40%,100% 70%,96% 100%,78% 93%,55% 100%,33% 94%,12% 100%,0 88%,3% 55%,0 30%)}
+header div,main,footer{max-width:1280px;margin:0 auto}
+h1{font:42px/1.05 Jua,"Gothic A1",sans-serif;margin:0}
+h1 small{display:block;font-size:21px;opacity:.9;margin-top:4px}
+header p{margin:12px auto 0;color:var(--mut);max-width:76ch}
+main{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:20px;padding:18px 16px}
+@media(max-width:920px){main{grid-template-columns:minmax(0,1fr)}}
+.stage{background:#fff;border:1px solid var(--line);border-radius:16px;padding:8px}
+svg{width:100%;height:auto;display:block}
+.hud{display:flex;flex-wrap:wrap;gap:6px 18px;padding:6px 10px 4px;font-size:14px;color:var(--mut);align-items:center}
+.hud b{color:var(--ink);font-size:19px;font-weight:800;font-variant-numeric:tabular-nums}
+#techTag{display:inline-block;padding:4px 12px;border-radius:999px;color:#fff;font-weight:800;font-size:15px}
+#cap{margin:4px 10px 2px;padding:8px 12px;border-radius:10px;background:#f4f7f9;font-size:15px;min-height:2.6em}
+#cap b{color:var(--acc)}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;padding:10px 4px 6px}
+button{font:600 15px "Gothic A1",sans-serif;min-height:44px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button.on{background:var(--c,var(--acc));color:#fff;border-color:var(--c,var(--acc))}
+button:focus-visible,input:focus-visible{outline:3px solid #f0a020;outline-offset:2px}
+.grp{font-size:13px;color:var(--mut);width:100%;padding:6px 2px 0}
+.sl{display:flex;align-items:center;gap:10px;padding:0 6px 4px;font-size:14px;color:var(--mut)}
+.sl input{flex:1;accent-color:var(--acc);height:40px}
+.sl output{min-width:5.5em;color:var(--ink);font-weight:800;font-variant-numeric:tabular-nums}
+.tg{display:flex;flex-wrap:wrap;gap:6px 16px;padding:0 6px 8px;font-size:14px}
+.tg label{display:flex;align-items:center;gap:6px;min-height:36px;cursor:pointer}
+.phases{display:flex;gap:4px;padding:2px 6px 6px}
+.phases span{flex:1;text-align:center;font-size:12.5px;padding:4px 2px;border-radius:8px;background:#f1f4f6;color:var(--mut)}
+.phases span.on{background:var(--c,var(--acc));color:#fff;font-weight:700}
+aside{display:flex;flex-direction:column;gap:14px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+h2{font:22px/1.15 Jua,"Gothic A1",sans-serif;margin:0 0 6px}
+.box ul{margin:0;padding-left:1.1em;font-size:15px}
+.box li{margin:5px 0}
+.tag{display:inline-block;font:700 11.5px "Gothic A1";padding:1px 7px;border-radius:6px;margin-left:4px;vertical-align:1px}
+.tag.v{background:#e3f1ea;color:#1b6b48}.tag.t{background:#f1ece4;color:#7a6650}
+#dec{border-left:6px solid var(--c,var(--acc))}
+#dec .big{font:20px/1.25 Jua,sans-serif;margin:0 0 6px}
+.warnline{color:var(--warn);font-weight:700}
+.note{font-size:13px;color:var(--mut)}
+footer{padding:0 16px 28px}
+.lbl{font:600 12px "Gothic A1",sans-serif;fill:#3c4652}
+.lbl2{font:14px Jua,sans-serif;fill:#26303a;paint-order:stroke;stroke:#fff;stroke-width:4px}
+.ax{font:600 10.5px "Gothic A1",sans-serif;fill:#7d8792}
+.hit{font:24px Jua,sans-serif;fill:#c0392b;paint-order:stroke;stroke:#fff;stroke-width:4px}
+</style>
+</head>
+<body>
+<header><div>
+<h1 class="brush">상악동 거상<small>Maxillary Sinus Floor Elevation</small></h1>
+<p>후방 상악을 앞에서 자른 단면(관상단면)입니다. 술식을 고르고 재생하면 슈나이더막(Schneiderian membrane)이 어떻게 들리는지 보입니다. 잔존골 높이와 임플란트 길이를 바꾸면 목표 거상 높이와 술식 선택 근거가 따라 바뀝니다.</p>
+</div></header>
+<main>
+<section class="stage">
+<div class="hud">
+<span id="techTag">오스테오톰</span>
+<span>잔존골 높이 <b id="hRbh">6.0</b> mm</span>
+<span>목표 거상 <b id="hTarget">5.0</b> mm</span>
+<span>현재 거상 <b id="hElev">0.0</b> mm</span>
+</div>
+<div class="phases" id="phases"></div>
+<svg id="sv" viewBox="0 0 640 560" role="img" aria-label="후방 상악 관상단면 거상 애니메이션">
+<defs>
+<pattern id="pGraft" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#efe3c8"/><circle cx="3" cy="3" r="2" fill="#c7a970"/><circle cx="8" cy="7" r="1.6" fill="#b89558"/></pattern>
+<pattern id="pClot" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#b24453"/><circle cx="4" cy="5" r="1.6" fill="#93303e"/><circle cx="9" cy="10" r="1.2" fill="#c85a68"/></pattern>
+<pattern id="pBone" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#f3dfc6"/><circle cx="4" cy="4" r="1.3" fill="#e4c6a2"/><circle cx="11" cy="10" r="1.1" fill="#e4c6a2"/></pattern>
+<linearGradient id="gImp" x1="0" x2="1"><stop offset="0" stop-color="#7d8894"/><stop offset=".45" stop-color="#c9d1d9"/><stop offset="1" stop-color="#6e7884"/></linearGradient>
+<linearGradient id="gAir" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dcebf4"/><stop offset="1" stop-color="#eef5f9"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="640" height="560" fill="#fff"/>
+<g id="dyn"></g>
+</svg>
+<div id="cap"></div>
+<div class="ctrl" id="techBtns">
+<div class="grp">술식</div>
+<button data-t="lat" style="--c:var(--lat)">측방창</button>
+<button data-t="osfe" style="--c:var(--osfe)" class="on">오스테오톰</button>
+<button data-t="od" style="--c:var(--od)">골밀도화</button>
+<button data-t="hyd" style="--c:var(--hyd)">수압</button>
+</div>
+<div class="ctrl">
+<div class="grp">재생</div>
+<button id="bPlay">⏸ 일시정지</button>
+<button id="bRe">처음부터</button>
+<button id="bSpd">속도 1×</button>
+<button id="bPerf" style="--c:var(--warn)">천공 보기</button>
+<button id="bRep" style="--c:#b08a3c">콜라겐막 수복</button>
+</div>
+<div class="sl"><span>단계 이동</span><input id="scrub" type="range" min="0" max="1000" value="0" aria-label="애니메이션 위치"></div>
+<div class="sl"><span>잔존골 높이</span><input id="rbh" type="range" min="2" max="10" step="0.5" value="6" aria-label="잔존골 높이 mm"><output id="oRbh">6.0 mm</output></div>
+<div class="sl"><span>임플란트 길이</span><input id="len" type="range" min="6" max="13" step="1" value="10" aria-label="임플란트 길이 mm"><output id="oLen">10 mm</output></div>
+<div class="tg">
+<label><input type="checkbox" id="cbGraft" checked> 이식재 사용 (끄면 혈병만)</label>
+<label><input type="checkbox" id="cbSeptum"> 격벽</label>
+<label><input type="checkbox" id="cbSmoke"> 흡연</label>
+</div>
+<div class="tg" role="radiogroup" aria-label="막 상태">
+<span class="note">막 상태:</span>
+<label><input type="radio" name="mem" value="thin"> 얇음 (&lt;0.5 mm)</label>
+<label><input type="radio" name="mem" value="norm" checked> 보통 (~1 mm)</label>
+<label><input type="radio" name="mem" value="thick"> 두꺼움 (~3 mm)</label>
+<label><input type="radio" name="mem" value="odonto"> 치성 원인 비후</label>
+</div>
+</section>
+<aside>
+<div class="box" id="dec"></div>
+<div class="box"><h2>막에 걸리는 하중 <span class="tag v">Lin 2025 FEA</span></h2>
+<svg id="pc" viewBox="0 0 360 190" aria-label="거상 높이별 막 하중 막대 그래프"></svg>
+<p class="note" id="pcNote"></p></div>
+<div class="box"><h2 id="evTitle">근거</h2><ul id="ev"></ul></div>
+<div class="box"><h2>천공 위험 신호</h2><ul id="risk"></ul>
+<p class="note">위키에 여러 인자를 합친 예측 모델이 없어서 확률로 더하지 않았습니다. 체크한 인자의 근거 수치만 보여 줍니다.</p></div>
+</aside>
+</main>
+<footer><p class="note">모식도입니다. 막 돔의 모양, 오스테오톰 타격 횟수, 드릴 깊이(동저 약 1 mm 앞), 골창 위치(동저 위 2 mm, 높이 6 mm), 목표 거상 높이(임플란트 첨단 위 1 mm 여유)는 설명을 위해 정한 값이며 실측치가 아닙니다(<span class="tag t">교과서 단순화</span>). 돔의 박리 폭 비율만 Lin 2025 유한요소 분석(수압 2.35 mm vs 오스테오톰 1.68 mm)을 반영했습니다. 하중 막대는 Lin 2025 표(1·3·5 mm)를 선형 보간한 in-vitro 값입니다. 근거 출처: 위키 오버뷰 <i>sinus-lift-technique-selection</i>, <i>transcrestal-maxillary-sinus-augmentation</i>, <i>schneiderian-membrane-perforation</i>, <i>lateral-window-design-size-position</i>, <i>sinus-lift-perforation-risk-anatomy</i>.</p></footer>
+<script>
+{
+const $=s=>document.querySelector(s);
+const f=n=>n.toFixed(1);
+const sm=(a,b,x)=>{x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x)};
+const ease=x=>x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;
+const V=s=>`<span class="tag v">${s}</span>`, T='<span class="tag t">교과서 단순화</span>';
+
+/* ---------- geometry (px) ---------- */
+const S=13, CX=320, CREST=505, TOP=46, BO=108, BI=130, PI_=530, PO=552, R=26; // 1 mm = 13 px, implant Ø4 mm
+const SEPX=212, SEPH=5;
+const COL={lat:'#8e5bb5',osfe:'#2a6f97',od:'#d07a1e',hyd:'#1f9aa8'};
+const NAME={lat:'측방창',osfe:'오스테오톰',od:'골밀도화 (OD)',hyd:'수압'};
+const PH={
+ lat:[['골창 형성',2.6],['막 박리·거상',3.6],['이식재 충전',2],['임플란트 식립',2.4],['창 처리',1.8]],
+ osfe:[['골삭제',2.4],['동저 골절·거상',3.8],['이식재 충전',2],['임플란트 식립',2.4],['완료',1.6]],
+ od:[['골밀도화 삭제',2.6],['다진 골로 거상',3.4],['이식재 충전',2],['임플란트 식립',2.4],['완료',1.6]],
+ hyd:[['동저까지 삭제',2.4],['수압 거상',3.4],['액체 배출·충전',2],['임플란트 식립',2.4],['완료',1.6]]
+};
+const FEA={h:[0,1,3,5],m1:[0,24.9,77.1,130],m2:[0,32.5,112.9,200.8],m3:[0,54.5,160.6,273.2]};
+
+let tech='osfe',tt=0,playing=true,speed=1,perf=false,rep=false,manual=false;
+let rbh=6,len=10;
+const total=()=>PH[tech].reduce((a,p)=>a+p[1],0);
+const target=()=>Math.max(.5,len-rbh+1);
+
+function phaseAt(t){const P=PH[tech];let a=0;for(let i=0;i<P.length;i++){if(t<a+P[i][1]||i===P.length-1)return[i,Math.min(1,(t-a)/P[i][1])];a+=P[i][1]}}
+
+/* ---------- state ---------- */
+function state(){
+ const [i,p]=phaseAt(tt),H=target(),st={i,p,H,elev:0,drill:0,graft:0,imp:0,win:0,close:0,tap:false,fluid:0};
+ if(tech==='lat'){st.win=i===0?p:1}else{st.drill=i===0?ease(p):1}
+ if(i===1){
+  if(tech==='osfe'){const k=6,q=p*k,s=Math.floor(Math.min(q,k-1e-6)),fr=q-s;st.elev=H*(s+sm(0,.35,fr))/k;st.tap=fr<.16}
+  else if(tech==='hyd'){st.elev=H*(p<.25?0:ease((p-.25)/.75));st.fluid=p<.25?0:1;st.breach=p<.25?p/.25:1}
+  else st.elev=H*ease(p);
+ }else if(i>1)st.elev=H;
+ if(tech==='hyd'&&i>=1){st.breach=st.breach??1;if(i===2)st.fluid=1-p;}
+ st.graft=i<2?0:i===2?p:1;
+ st.imp=i<3?0:i===3?ease(p):1;
+ st.close=tech==='lat'?(i<4?0:p):0;
+ return st;
+}
+
+/* membrane profile 0..1 */
+function prof(x,H){
+ if(tech==='lat'){const end=CX+R+S*1.5,det=S*(.9*H+2);if(x<=end)return 1;if(x<end+det)return .5+.5*Math.cos(Math.PI*(x-end)/det);return 0}
+ const X=tech==='hyd'?2.35:1.68,rr=R+(tech==='hyd'?S*.35*H:0),det=S*(.9*H+X),dx=Math.abs(x-CX);
+ if(dx<=rr)return 1;if(dx<rr+det)return .5+.5*Math.cos(Math.PI*(dx-rr)/det);return 0;
+}
+const floorY=()=>CREST-rbh*S;
+const septOn=()=>$('#cbSeptum').checked;
+function surf(x){const fy=floorY();if(!septOn())return fy;const k=Math.max(0,1-Math.abs(x-SEPX)/(1.6*S));return fy-SEPH*S*k}
+function memY(x,st){return Math.min(floorY()-st.elev*S*prof(x,st.H),surf(x))}
+function memState(){return document.querySelector('input[name=mem]:checked').value}
+const THK={thin:.45,norm:1,thick:3,odonto:3};
+
+/* ---------- draw ---------- */
+function draw(){
+ const st=state(),fy=floorY(),H=st.H,ms=memState(),tk=THK[ms]*S,o=[];
+ // soft tissue outside + air
+ o.push(`<rect x="${BI}" y="${TOP}" width="${PI_-BI}" height="${fy-TOP+2}" fill="url(#gAir)"/>`);
+ o.push(`<text class="ax" x="${(BI+PI_)/2}" y="${TOP+40}" text-anchor="middle">상악동 (공기)</text>`);
+ o.push(`<text class="ax" x="${BO-6}" y="${TOP+16}" text-anchor="end">협측</text><text class="ax" x="${PO+6}" y="${TOP+16}">구개측</text>`);
+ // bone
+ let bp=`M${BO} ${TOP} L${BI} ${TOP} L${BI} ${fy}`;
+ if(septOn()){for(let x=BI;x<=PI_;x+=4)bp+=` L${x} ${f(surf(x))}`}
+ bp+=` L${PI_} ${fy} L${PI_} ${TOP} L${PO} ${TOP} L${PO} ${fy+6} L${CX+78} ${CREST} L${CX-78} ${CREST} L${BO} ${fy+6} Z`;
+ o.push(`<path d="${bp}" fill="url(#pBone)" stroke="#c9a27a" stroke-width="1.5"/>`);
+ // gingiva
+ o.push(`<path d="M${BO-14} ${fy+2} L${CX-82} ${CREST+2} L${CX+82} ${CREST+2} L${PO+14} ${fy+2} L${PO+14} ${fy+22} L${CX+86} ${CREST+16} L${CX-86} ${CREST+16} L${BO-14} ${fy+22} Z" fill="#f4b3aa" opacity=".9"/>`);
+ o.push(`<text class="ax" x="${CX+92}" y="${CREST+12}">치은</text>`);
+ // PSAA (always visible in buccal wall)
+ const psY=CREST-16*S;
+ if(psY>TOP+8)o.push(`<circle cx="${(BO+BI)/2}" cy="${psY}" r="7" fill="#d23a3a" stroke="#fff" stroke-width="1.5"/><text class="ax" x="${BO-10}" y="${psY+4}" text-anchor="end">PSAA</text>`);
+ // lateral window
+ let wLo=fy-2*S,wHi=wLo-6*S;
+ if(tech==='lat'){
+  if(st.win<.8){const pr=st.win/.8;o.push(`<line x1="${BO-4}" y1="${wLo}" x2="${BO-4+(BI-BO+8)*pr}" y2="${wLo}" stroke="#c0392b" stroke-width="3" stroke-dasharray="4 3"/><line x1="${BO-4}" y1="${wHi}" x2="${BO-4+(BI-BO+8)*pr}" y2="${wHi}" stroke="#c0392b" stroke-width="3" stroke-dasharray="4 3"/>`);
+   const py=wHi+(wLo-wHi)*((st.win*3)%1);o.push(`<rect x="${BO-46}" y="${py-4}" width="44" height="8" rx="3" fill="#9aa5b1"/><text class="ax" x="${BO-48}" y="${py-8}" text-anchor="end">피에조</text>`);}
+  else{const out=sm(.8,1,st.win);
+   o.push(`<rect x="${BO-1}" y="${wHi}" width="${BI-BO+2}" height="${wLo-wHi}" fill="url(#gAir)"/>`);
+   o.push(`<rect x="${BO-1-out*70}" y="${wHi}" width="${BI-BO}" height="${wLo-wHi}" fill="url(#pBone)" stroke="#c9a27a" opacity="${1-st.close*.9}"/>`);
+   if(st.i<=1)o.push(`<text class="ax" x="${BO-60}" y="${wLo+14}" text-anchor="middle">골개</text>`);}
+  const topMm=(CREST-wHi)/S;
+  if(st.win>.05)o.push(`<line x1="${BI}" y1="${wHi}" x2="${BI+16}" y2="${wHi}" stroke="#8e5bb5" stroke-width="1.5"/><text class="ax" x="${BI+20}" y="${wHi+4}" style="fill:${topMm>11?'#c0392b':'#5e3d7a'}">창 상연: 치조정에서 ${f(topMm)} mm${topMm>11?' (>11 mm)':''}</text>`);
+ }
+ // osteotomy channel (crestal)
+ if(tech!=='lat'){
+  const capT=tech==='hyd'?0:S*(tech==='od'?1.4:1);
+  const goal=tech==='hyd'?fy+S:fy+capT;
+  let chTop=CREST-(CREST-goal)*st.drill;
+  if(st.i>=1){chTop=tech==='hyd'?(fy+S-(S)*(st.breach??1)):fy-st.elev*S+capT}
+  o.push(`<rect x="${CX-R+3}" y="${chTop}" width="${2*R-6}" height="${CREST-chTop+2}" fill="#5b3a2e" opacity=".82"/>`);
+  if(tech==='od'&&st.i===0){for(let k=0;k<6;k++){const yy=CREST-(CREST-chTop)*(k+.5)/6;o.push(`<circle cx="${CX-R-2-((tt*30+k*7)%6)}" cy="${yy}" r="2" fill="#e4c6a2"/><circle cx="${CX+R+2+((tt*30+k*5)%6)}" cy="${yy+6}" r="2" fill="#e4c6a2"/>`)}}
+ }
+ // graft / clot / fluid region
+ if(st.elev>.05){
+  let up=[],dn=[];for(let x=BI;x<=PI_;x+=3){if(st.elev*prof(x,H)>.04){up.push([x,memY(x,st)]);dn.push([x,surf(x)])}}
+  if(up.length>2){const d='M'+up.map(p=>f(p[0])+' '+f(p[1])).join(' L')+' L'+dn.reverse().map(p=>f(p[0])+' '+f(p[1])).join(' L')+' Z';
+   o.push(`<path d="${d}" fill="#f6eef0"/>`);
+   if(st.fluid>0)o.push(`<path d="${d}" fill="#6fb3e0" opacity="${.75*st.fluid}"/>`);
+   if(st.graft>0)o.push(`<path d="${d}" fill="${$('#cbGraft').checked?'url(#pGraft)':'url(#pClot)'}" opacity="${st.graft}"/>`);}
+ }
+ // bone cap (osfe/od)
+ if(tech==='osfe'||tech==='od'){const capT=S*(tech==='od'?1.4:1),y0=fy-st.elev*S;
+  if(st.drill>=1)o.push(`<rect x="${CX-R+3}" y="${y0}" width="${2*R-6}" height="${capT}" rx="3" fill="${tech==='od'?'#ead2b0':'url(#pBone)'}" stroke="#c9a27a"/>`);}
+ // instruments
+ if(tech!=='lat'&&st.i===0&&st.drill<1){const tip=CREST-(CREST-(tech==='hyd'?fy+S:fy+S*(tech==='od'?1.4:1)))*st.drill;
+  o.push(`<rect x="${CX-R+6}" y="${tip}" width="${2*R-12}" height="${CREST+70-tip}" fill="#a7b1bb" stroke="#6e7884"/>`);
+  for(let k=0;k<12;k++){const yy=tip+((k*14+tt*(tech==='od'?-60:60))%168+168)%168;if(yy<CREST+70)o.push(`<line x1="${CX-R+6}" y1="${yy}" x2="${CX+R-6}" y2="${yy+8}" stroke="#6e7884" stroke-width="2"/>`)}
+  o.push(`<text class="lbl2" x="${CX+R+10}" y="${CREST-30}">${tech==='od'?'OD 버 · 반시계(압축)':'드릴 · 시계(절삭)'}</text>`);}
+ if(tech==='osfe'&&st.i===1){const capT=S,tip=fy-st.elev*S+capT;
+  o.push(`<rect x="${CX-R+8}" y="${tip}" width="${2*R-16}" height="${CREST+70-tip}" fill="#b6bfc8" stroke="#6e7884"/>`);
+  o.push(`<text class="lbl2" x="${CX+R+10}" y="${CREST-30}">오스테오톰</text>`);
+  if(st.tap)o.push(`<text class="hit" x="${CX+R+16}" y="${CREST+40}">탁!</text>`);}
+ if(tech==='od'&&st.i===1){const tip=fy-st.elev*S+S*1.4;
+  o.push(`<rect x="${CX-R+6}" y="${tip}" width="${2*R-12}" height="${CREST+70-tip}" fill="#a7b1bb" stroke="#6e7884"/>`);
+  o.push(`<text class="lbl2" x="${CX+R+10}" y="${CREST-30}">OD 버가 다진 골을 밀어 올림</text>`);}
+ if(tech==='hyd'&&st.i===1){
+  if((st.breach??1)<1){o.push(`<rect x="${CX-R+8}" y="${fy+S-S*st.breach}" width="${2*R-16}" height="${CREST+70-(fy+S-S*st.breach)}" fill="#b6bfc8" stroke="#6e7884"/>`)}
+  else{o.push(`<rect x="${CX-8}" y="${fy}" width="16" height="${CREST+70-fy}" fill="#6fb3e0" stroke="#3d86b5"/><text class="lbl2" x="${CX+R+10}" y="${CREST-30}">식염수 주입 → 수압</text>`)}}
+ if(tech==='lat'&&st.i===1){const fx=BI+(CX+R+S*1.5-BI)*st.p,my=Math.min(memY(fx,st)+5,fy-3),wm=(wLo+wHi)/2;
+  o.push(`<path d="M${BO-36} ${wm} L${BI+4} ${wm} Q${(BI+fx)/2} ${my+12} ${fx} ${my}" fill="none" stroke="#6e7884" stroke-width="4" stroke-linecap="round"/><text class="lbl2" x="${BO-30}" y="${wm-8}" text-anchor="middle">큐렛</text>`);}
+ // implant
+ if(st.imp>0){const apex=CREST-len*S*st.imp;
+  const top=apex+len*S;o.push(`<g><path d="M${CX-R} ${top} L${CX-R} ${apex+10} Q${CX-R} ${apex} ${CX-R+10} ${apex} L${CX+R-10} ${apex} Q${CX+R} ${apex} ${CX+R} ${apex+10} L${CX+R} ${top} Z" fill="url(#gImp)" stroke="#55606b"/>`);
+  for(let y=apex+14;y<top-6;y+=11)o.push(`<line x1="${CX-R}" y1="${y}" x2="${CX+R}" y2="${y+5}" stroke="#55606b" stroke-width="1.2" opacity=".7"/>`);
+  o.push(`</g>`);}
+ // membrane
+ const off=tk/2,pts=[];
+ pts.push([BI+off,TOP]);pts.push([BI+off,memY(BI+off,st)-off]);
+ for(let x=BI+off;x<=PI_-off;x+=3){let y=memY(x,st)-off;if(ms==='odonto')y+=Math.sin(x/7)*3;pts.push([x,y])}
+ pts.push([PI_-off,memY(PI_-off,st)-off]);pts.push([PI_-off,TOP]);
+ const md='M'+pts.map(p=>f(p[0])+' '+f(p[1])).join(' L');
+ o.push(`<path d="${md}" fill="none" stroke="${ms==='odonto'?'#a8445c':'#e07a8f'}" stroke-width="${Math.max(3,tk)}" stroke-linejoin="round" opacity=".92"/>`);
+ o.push(`<text class="lbl2" x="${PI_-60}" y="${memY(PI_-60,st)-tk-8}" text-anchor="middle">슈나이더막</text>`);
+ // septum tension
+ if(septOn()&&st.elev*prof(SEPX,H)>.3&&!perf){const a=.55+.45*Math.sin(tt*8),ty=memY(SEPX,st)-off;o.push(`<circle cx="${SEPX}" cy="${ty}" r="${12+4*a}" fill="none" stroke="#c0392b" stroke-width="3" opacity="${a}"/><text class="lbl2" x="${SEPX+20}" y="${ty-14}" style="fill:#c0392b">격벽을 넘어가며 긴장 집중</text>`)}
+ // perforation
+ if(perf&&st.elev>.5){const px=tech==='lat'?(septOn()?SEPX:200):CX,py=memY(px,st)-off;
+  o.push(`<circle cx="${px}" cy="${py}" r="${Math.max(9,off+5)}" fill="#e3eff6"/><path d="M${px-14} ${py-6} l6 6 l-5 5 l8 -2 l4 7 l3 -8 l8 2 l-5 -6 l6 -5 l-9 0 l-2 -8 l-4 7 Z" fill="none" stroke="#c0392b" stroke-width="2.4"/>`);
+  if(rep)o.push(`<rect x="${px-34}" y="${py-off-8}" width="68" height="10" rx="5" fill="#e6c27a" stroke="#a8823a"/><text class="lbl2" x="${px}" y="${py-off-16}" text-anchor="middle">콜라겐막 수복</text>`);
+  else o.push(`<text class="lbl2" x="${px}" y="${py-off-14}" text-anchor="middle" style="fill:#c0392b">천공</text>`);}
+ // window closure
+ if(tech==='lat'&&st.close>0)o.push(`<rect x="${BO-9}" y="${wHi-6}" width="8" height="${(wLo-wHi+12)*st.close}" rx="3" fill="#e6c27a" stroke="#a8823a"/><text class="lbl2" x="${BO-14}" y="${wHi-12}" text-anchor="end">창 덮기</text>`);
+ // scale bar & RBH dim
+ o.push(`<line x1="${PO+26}" y1="${fy}" x2="${PO+26}" y2="${CREST}" stroke="#7d8792" stroke-width="1.5"/><line x1="${PO+20}" y1="${fy}" x2="${PO+32}" y2="${fy}" stroke="#7d8792"/><line x1="${PO+20}" y1="${CREST}" x2="${PO+32}" y2="${CREST}" stroke="#7d8792"/><text class="ax" x="${PO+36}" y="${(fy+CREST)/2+4}">RBH</text>`);
+ if(st.elev>.05){const yt=fy-st.elev*S;o.push(`<line x1="${CX+R+30}" y1="${fy}" x2="${CX+R+30}" y2="${yt}" stroke="${COL[tech]}" stroke-width="2"/><line x1="${CX+R+24}" y1="${yt}" x2="${CX+R+36}" y2="${yt}" stroke="${COL[tech]}" stroke-width="2"/><text class="lbl" x="${CX+R+40}" y="${(fy+yt)/2+4}" style="fill:${COL[tech]}">${f(st.elev)} mm</text>`)}
+ o.push(`<line x1="20" y1="540" x2="${20+5*S}" y2="540" stroke="#7d8792" stroke-width="2"/><text class="ax" x="20" y="532">5 mm</text>`);
+ $('#dyn').innerHTML=o.join('');
+ hud(st);pressure(st);
+}
+
+/* ---------- side panels ---------- */
+const CAP={
+ osfe:[`<b>골삭제</b> — 동저 바로 앞(약 1 mm)까지만 드릴링합니다. ${T}`,`<b>오스테오톰 타격</b> — 남은 동저 골판을 두드려 골절시키고, 막째 위로 밀어 올립니다. 하중이 작은 끝에 몰립니다. ${T}`,`<b>충전</b> — 들린 공간을 이식재나 혈병으로 채웁니다.`,`<b>임플란트 식립</b> — 첨단이 막을 텐트처럼 받칩니다.`,`<b>완료</b> — 수직으로 늘어난 높이를 비교해 보세요.`],
+ od:[`<b>골밀도화 삭제</b> — 버를 시계 반대 방향으로 돌려 깎지 않고 골을 벽 쪽으로 다집니다. ${T}`,`<b>다진 골로 거상</b> — 버가 압축한 자가골을 동저 위로 밀어 올려 막을 들어 올립니다. ${T}`,`<b>충전</b> — 추가 이식재 또는 혈병.`,`<b>임플란트 식립</b> — 다져진 골벽 덕분에 일차 안정성이 높게 나옵니다.`,`<b>완료</b>`],
+ hyd:[`<b>삭제</b> — 동저까지 열고 막은 건드리지 않습니다. ${T}`,`<b>수압 거상</b> — 식염수 압력이 막 전체에 고르게 퍼지면서 더 넓게 박리됩니다.`,`<b>액체 배출·충전</b> — 액체를 빼고 이식재로 바꿉니다.`,`<b>임플란트 식립</b>`,`<b>완료</b>`],
+ lat:[`<b>골창 형성</b> — 협측벽에 창을 냅니다. 이 그림은 창 하연을 동저 위 2 mm, 높이 6 mm로 그렸습니다. ${T}`,`<b>막 박리·거상</b> — 큐렛으로 동저에서 구개측으로 막을 떼어 넓게 들어 올립니다. 격벽을 켜면 긴장이 모이는 곳이 보입니다.`,`<b>이식재 충전</b> — 창으로 넓은 공간을 채웁니다.`,`<b>임플란트 식립</b> — 이 그림은 동시 식립으로 표시했습니다(지연 식립도 선택지). ${T}`,`<b>창 처리</b> — 콜라겐막·골개 재위치·무처치가 장기 결과에서 차이가 없었습니다. ${V('Park 2024, 4.3년')}`]
+};
+const EV={
+ osfe:[`무이식 경치조골 메타분석 천공률: 기존 오스테오톰 0% vs 모터 구동 골밀도화 34%. 술식이 이질성의 66.9%를 설명 ${V('Huang 2026 SR+MA · GRADE 매우 낮음')}`,`임플란트 안정성 지수 (ISQ): 골밀도화 66.17 vs 오스테오톰 54.83 ${V('Starch-Jensen 2025 SR+MA · GRADE 낮음')}`,`망치식 수동 기구보다 압력·이동을 제어하는 동력 기구가 이환율이 낮음 ${V('Farina 2023 SR')}; 손 오스테오톰의 천공·현훈 신호 ${V('Better 2026 우산리뷰')}`,`같은 높이를 올릴 때 Ø3 mm 오스테오톰이 수압보다 막 하중이 약 2배 (5 mm: 273 vs 130 kPa) ${V('Lin 2025 FEA · in-vitro')}`],
+ od:[`ISQ: 골밀도화 66.17 vs 오스테오톰 54.83 ${V('Starch-Jensen 2025 SR+MA')}; RCT에서 ISQ 75.09 vs 67.50, 삽입토크 32.95 vs 26.25 Ncm, 변연골·생존은 같음 ${V('Kafadar-Gürbüz 2026 RCT')}`,`평균 수직 골증가 7.0 mm (임플란트 261개) ${V('Huwais 2018')}`,`무이식 경치조골에서 천공률 34% (오스테오톰 0%) ${V('Huang 2026 SR+MA · GRADE 매우 낮음')}`,`골밀도화를 쓰면 경치조골 적용 범위가 잔존골 4 mm까지 넓어짐 ${V('technique-selection 오버뷰')}`],
+ hyd:[`막 하중 5 mm 거상 시 수압 130 kPa vs Ø1.6 mm 오스테오톰 200.8 vs Ø3 mm 273.2 kPa ${V('Lin 2025 FEA · in-vitro')}`,`수평 박리 거리 2.35 vs 1.68 mm (Ø3 mm 오스테오톰) — 이식재 공간이 더 넓음 ${V('Lin 2025 FEA')}`,`잔존골 ≥2 mm에서 골이득 9.6 mm, 합병증 0 — 단 후향 15명 ${V('Ceruso 2025')}`,`모든 경치조골 술식에서 장기 RCT는 아직 부족 ${V('transcrestal 오버뷰')}`],
+ lat:[`잔존골 &lt;5 mm에서 1순위 ${V('technique-selection 오버뷰')}`,`풀링 천공률 19.2%, 잔존 치조능 &lt;4 mm에서 천공 교차비 (OR) 4.68 ${V('Ye 2025 SR+MA')}`,`천공을 수복하면 생존 97.1% vs 무천공 97.7%, 유의차 없음 ${V('Schiavo 2024 SR+MA')}`,`창 크기는 천공 위험인자가 아님 ${V('Alalshaikh 2024 SR+MA')}; 창 상연이 치조정에서 11 mm를 넘으면 골내형 후상치조동맥 (PSAA) 비율 증가 ${V('Urechescu 2026')}; PSAA는 치조정에서 평균 약 16 mm ${V('Gulec 2025')}`,`측벽 두께 ≥1.25 mm면 리머 드릴 접근이 안전, 얇으면 피에조 ${V('Monje 2016')}`,`술후 불편: 경치조골은 수술 당일만 불리, 측방창은 이후 2주 동안 불리 ${V('Farina 2018')}`]
+};
+function decision(){
+ let c,big,lines=[];
+ if(rbh>=5){c='#1f9aa8';big='치조정접근 (TSFE) 1순위 영역';lines.push(`잔존골 높이 (RBH) ≥5 mm에서는 경치조골이 1순위 ${V('technique-selection')}`);
+  if(rbh<=7)lines.push(`RBH 5–7 mm: 짧은 임플란트(≤6 mm)도 거상 대안 ${V('Toledano 2022')}, ≥5년에도 생존 차이 없음(단 비뚤림 위험 높음) ${V('Aleman 2025')}`);}
+ else if(rbh>=4){c='#d07a1e';big='경계 — 골밀도화(OD)를 쓰면 경치조골 가능';lines.push(`OD 도입 시 TSFE 영역이 4 mm까지 확장 ${V('technique-selection')}`);}
+ else{c='#8e5bb5';big='측방창 (LSFE) 1순위 영역';lines.push(`RBH &lt;5 mm는 측방창 1순위 ${V('technique-selection')}; 잔존골 &lt;4 mm는 측방창 천공 OR 4.68 ${V('Ye 2025')}`);
+  if(rbh>=2)lines.push(`수압 경치조골이 RBH ≥2 mm에서 성공한 보고는 있으나 15명 증례군 수준 ${V('Ceruso 2025')}`);}
+ lines.push(`CBCT는 RBH를 평균 약 1.86 mm 적게 잰다 — 경계 증례를 CBCT만으로 배제하지 말 것 ${V('Ragher 2026')}`);
+ const ratio=rbh/len;
+ if(!$('#cbGraft').checked){lines.push(`무이식: 잔존골이 임플란트 길이의 약 50% 이상이면 혈병만으로 생존 97.9%, 수직 골증가 3.8 mm ${V('Duan 2017 SR+MA')} — 지금 ${Math.round(ratio*100)}%${ratio<.5?' <span class="warnline">(50% 미만)</span>':''}`);
+  if(rbh<=5)lines.push(`<span class="warnline">RBH ≤5 mm에서는 이식이 무이식보다 골증대·통증에서 우위였다는 반대 신호</span> ${V('Shahood 2024')}`);}
+ const mismatch=(tech==='osfe'&&rbh<5)||(tech==='od'&&rbh<4)||(tech==='hyd'&&rbh<2);
+ if(mismatch)lines.push(`<span class="warnline">⚠ 지금 고른 ${NAME[tech]}은(는) 근거상 1순위 영역 밖입니다.</span>`);
+ lines.push(`술식 간 임플란트 생존율은 같다: 직접법(측방창) 96.9% vs 간접법 97.0% ${V('Shah 2022 SR+MA')}`);
+ const d=$('#dec');d.style.setProperty('--c',c);
+ d.innerHTML=`<h2>이 잔존골에서는</h2><p class="big" style="color:${c}">${big}</p><ul>${lines.map(l=>`<li>${l}</li>`).join('')}</ul>`;
+}
+function risks(){
+ const L=[],ms=memState();
+ if(septOn())L.push(`<b>격벽</b>: 천공 OR 4.03 ${V('Yang 2024')}. 상악동의 33.2%에 있고 86%가 횡방향 ${V('Henriques 2022 SR+MA')}. 존재보다 <b>위치</b>가 더 중요 ${V('Turker 2026')}`);
+ if($('#cbSmoke').checked)L.push(`<b>흡연</b>: 천공 OR 1.58 ${V('Wang 2023 SR+MA')}; 측방창 코호트에서는 OR 6.84 ${V('Park 2024')}. 가장 큰 교정 가능 위험`);
+ if(ms==='thin'||ms==='thick')L.push(`<b>막 두께</b>: 천공 막이 평균 0.91 mm 얇았지만 선별용 절단값은 없음. 아주 얇거나(&lt;0.5 mm) 아주 두꺼운(&gt;3 mm) 막 모두 위험한 U자형 가설 ${V('Ke 2024 SR+MA')}`);
+ if(ms==='odonto')L.push(`<b>치성 원인 비후</b>: 천공 30.4% vs 정상 9.5% (p = 0.023), 신생골도 적음 ${V('Li 2026 · 초록')}. 두께 수치보다 <b>비후의 원인</b>을 먼저 찾을 것 — 근단병소 등 ${V('Khalil 2024')}`);
+ if(!L.length)L.push('<span class="note">왼쪽에서 격벽·흡연·막 상태를 바꿔 보세요.</span>');
+ L.push(`천공이 생겨도 수복하면 생존 차이가 없고(97.1 vs 97.7%), 원래 식립 시점을 유지해도 됨 ${V('Schiavo 2024 SR+MA')}`);
+ $('#risk').innerHTML=L.map(l=>`<li>${l}</li>`).join('');
+}
+function evidence(){$('#evTitle').textContent=NAME[tech]+' — 근거';$('#ev').innerHTML=EV[tech].map(l=>`<li>${l}</li>`).join('')}
+function interp(arr,h){const H=FEA.h;h=Math.min(5,Math.max(0,h));for(let i=1;i<H.length;i++){if(h<=H[i]){const t=(h-H[i-1])/(H[i]-H[i-1]);return arr[i-1]+(arr[i]-arr[i-1])*t}}return arr[arr.length-1]}
+function pressure(st){
+ const h=st.elev,bars=[['수압','m1','#1f9aa8',tech==='hyd'],['오스테오톰 Ø1.6','m2','#2a6f97',tech==='osfe'],['오스테오톰 Ø3','m3','#1d4f6e',tech==='osfe']],o=[];
+ const X0=110,W=230,maxK=280;
+ o.push(`<line x1="${X0}" y1="12" x2="${X0}" y2="150" stroke="#c5ccd3"/>`);
+ [0,100,200].forEach(k=>{const x=X0+W*k/maxK;o.push(`<line x1="${x}" y1="12" x2="${x}" y2="150" stroke="#eef1f4"/><text class="ax" x="${x}" y="164" text-anchor="middle">${k}</text>`)});
+ o.push(`<text class="ax" x="${X0+W}" y="182" text-anchor="end">kPa (막 하중)</text>`);
+ bars.forEach((b,i)=>{const v=interp(FEA[b[1]],h),y=22+i*44,w=W*v/maxK;
+  o.push(`<text class="lbl" x="${X0-8}" y="${y+18}" text-anchor="end" style="${b[3]?'font-weight:800':''}">${b[0]}</text>`);
+  o.push(`<rect x="${X0}" y="${y}" width="${Math.max(1,w)}" height="26" rx="5" fill="${b[2]}" opacity="${b[3]?1:.35}"/>`);
+  o.push(`<text class="lbl" x="${X0+w+6}" y="${y+18}">${v.toFixed(0)}</text>`);});
+ $('#pc').innerHTML=o.join('');
+ let n=`지금 거상 ${f(h)} mm 기준. `;
+ if(h>5)n+='FEA 표는 5 mm까지라 5 mm 값으로 고정했습니다. ';
+ n+=tech==='od'?'골밀도화는 이 FEA의 비교 대상이 아닙니다.':tech==='lat'?'측방창은 이 FEA의 비교 대상이 아닙니다(경치조골 술식끼리 비교).':'진하게 표시된 막대가 지금 술식입니다. in-vitro 모델값이라 임상 천공률과 같지 않습니다.';
+ $('#pcNote').textContent=n;
+}
+function hud(st){
+ $('#hRbh').textContent=f(rbh);$('#hTarget').textContent=f(st.H);$('#hElev').textContent=f(st.elev);
+ const P=PH[tech];$('#phases').innerHTML=P.map((p,i)=>`<span class="${i===st.i?'on':''}" style="--c:${COL[tech]}">${i+1}. ${p[0]}</span>`).join('');
+ if(capI!==st.i||capT!==tech){$('#cap').innerHTML=CAP[tech][st.i];capI=st.i;capT=tech}
+ if(!manual)$('#scrub').value=Math.round(tt/total()*1000);
+}
+let capI=-1,capT='';
+
+/* ---------- controls ---------- */
+function setTech(t){tech=t;tt=0;perf=false;rep=false;syncBtns();document.querySelectorAll('#techBtns button').forEach(b=>b.classList.toggle('on',b.dataset.t===t));
+ $('#techTag').textContent=NAME[t];$('#techTag').style.background=COL[t];evidence();decision();}
+function syncBtns(){$('#bPerf').classList.toggle('on',perf);$('#bRep').classList.toggle('on',rep);$('#bPlay').textContent=playing?'⏸ 일시정지':'▶ 재생'}
+document.querySelectorAll('#techBtns button').forEach(b=>b.onclick=()=>setTech(b.dataset.t));
+$('#bPlay').onclick=()=>{playing=!playing;if(playing&&tt>=total())tt=0;syncBtns()};
+$('#bRe').onclick=()=>{tt=0;playing=true;syncBtns()};
+const SPD=[.1,.5,1,2];$('#bSpd').onclick=e=>{speed=SPD[(SPD.indexOf(speed)+1)%SPD.length];e.target.textContent='속도 '+speed+'×'};
+$('#bPerf').onclick=()=>{perf=!perf;if(!perf)rep=false;syncBtns()};
+$('#bRep').onclick=()=>{rep=!rep;if(rep)perf=true;syncBtns()};
+const sc=$('#scrub');sc.addEventListener('input',()=>{manual=true;playing=false;tt=sc.value/1000*total();syncBtns()});sc.addEventListener('change',()=>{manual=false});
+$('#rbh').oninput=e=>{rbh=+e.target.value;$('#oRbh').textContent=f(rbh)+' mm';decision()};
+$('#len').oninput=e=>{len=+e.target.value;$('#oLen').textContent=len+' mm';decision()};
+['#cbGraft'].forEach(s=>$(s).onchange=decision);
+['#cbSeptum','#cbSmoke'].forEach(s=>$(s).onchange=risks);
+document.querySelectorAll('input[name=mem]').forEach(r=>r.onchange=risks);
+
+let last=performance.now(),holdT=0;
+function loop(now){const dt=Math.min(.05,(now-last)/1000);last=now;
+ if(playing&&!manual){tt=Math.min(total(),tt+dt*speed);if(tt>=total()){holdT+=dt;if(holdT>1.6){tt=0;holdT=0}}}
+ draw();requestAnimationFrame(loop)}
+setTech('osfe');risks();requestAnimationFrame(loop);
+}
+</script>
+</body>
+</html>
