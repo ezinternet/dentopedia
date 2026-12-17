@@ -2,7 +2,7 @@
 title: "레진접착 — resin-bonding"
 authors: navigation
 year: 2026
-date: 2026-11-26
+date: 2026-12-17
 doi: N/A
 source: navigation
 category: resin-bonding
@@ -15,27 +15,29 @@ tags: [navigation, category-index, resin-bonding]
 > [!summary] 한국어 핵심요약
 > - **분야**: 레진접착
 > - **범위**: Adhesive systems, bonding mechanisms, dentin adhesion
-> - **수록 논문**: 115편
+> - **수록 논문**: 120편
 
 ## Three-line Summary
 
 **Scope**: Adhesive systems, bonding mechanisms, dentin adhesion
-**Indexed papers**: 115 papers in `wiki/resin-bonding/`.
+**Indexed papers**: 120 papers in `wiki/resin-bonding/`.
 
 ## 세줄요약
 
 **분야**: 레진접착
-**수록 논문**: 115편
+**수록 논문**: 120편
 **하위 카테고리**: 없음
 
-## Papers in this Category (115)
+## Papers in this Category (120)
 
 | Paper |
 |---|
 | [[abo-alazm-2022-ids-universal-adhesive-pulp-pressure|Impact of Immediate Dentin Sealing Using Universal Adhesive under Simulated Pulp Pressure on Microtensile Bond Strength of Indirect Resin Composite Restorations and Dentin Permeability]] |
 | [[alam-2023-evaluating-advancements-recently-introduced|Evaluating the advancements in a recently introduced universal adhesive compared to its predecessor]] |
+| [[alencar-2023-edta-diamond-bur-dentin-pretreatment-nccl-rct|Clinical evaluation of surface treatment on clinical performance of non-carious sclerotic cervical lesions: 18-month follow-up]] |
 | [[alghauli-2025-clinical-benefits-immediate-dentin-sealing|Clinical benefits of immediate dentin sealing: A systematic review and meta-analysis]] |
 | [[alvarenga-2024-self-adhesive-vs-conventional-cement-failure-sr-ma|Self-adhesive resin cement versus conventional cements on the failure rate of indirect single-tooth restorations: A systematic review and meta-analysis of randomized clinical trials]] |
+| [[amran-2023-accuracy-selective-enamel-etching|Accuracy of Selective Enamel Etching: A Computer-assisted Imaging Analysis.]] |
 | [[anithakumari-2022-desensitizing-agents-bond-strength-sr|The effect of desensitizing agents on the bond strength of dentin bonding agents: A systematic review]] |
 | [[assis-2023-acid-etching-universal-adhesive-nccl-sr-ma|Does Acid Etching Influence the Adhesion of Universal Adhesive Systems in Noncarious Cervical Lesions? A Systematic Review and Meta-analysis]] |
 | [[baratieri-2003-resin-viscosity-enamel-bevel-class-v-3year-rct|Effect of resin viscosity and enamel beveling on the clinical performance of Class V composite restorations: three-year results]] |
@@ -74,6 +76,7 @@ tags: [navigation, category-index, resin-bonding]
 | [[gostemeyer-2021-glass-hybrid-nanocomposite-sclerotic-nccl-18m-rct|Glass Hybrid Versus Nanocomposite for Restoration of Sclerotic Non-carious Cervical Lesions: 18-Month Results of a Randomized Controlled Trial]] |
 | [[grangeiro-2024-preheated-composite-picn-feldspathic-bond-strength|Preheated Composite as an Alternative for Bonding Feldspathic and Hybrid Ceramics: A Microshear Bond Strength Study]] |
 | [[hamdi-2025-surface-pretreatments-sclerotic-dentin-bond-sr|Surface pretreatments for enhancing bond strength of resin composite to sclerotic dentin in non-carious cervical lesions: A systematic review.]] |
+| [[hamdy-2025-application-mode-aging-primary-enamel|Effect of Application Mode and Aging on Microtensile Bond Strength of Universal Adhesives to Enamel of Primary Teeth.]] |
 | [[hardan-2021-universal-adhesive-dentin-bond-sr-ma|Bond Strength of Universal Adhesives to Dentin: A Systematic Review and Meta-Analysis]] |
 | [[hardan-2022-immediate-dentin-sealing-sr-ma|Immediate Dentin Sealing for Adhesive Cementation of Indirect Restorations: A Systematic Review and Meta-Analysis]] |
 | [[heintze-2010-clinical-performance-cervical-restorations-ma|Clinical performance of cervical restorations--a meta-analysis]] |
@@ -87,6 +90,7 @@ tags: [navigation, category-index, resin-bonding]
 | [[kiuru-2021-mmp-inhibitors-dentin-bonding-sr-ma|MMP Inhibitors and Dentin Bonding: Systematic Review and Meta-Analysis]] |
 | [[koc-vural-2024-glass-hybrid-composite-bruxist-nccl-60m|Sixty-month comperative evaluation of a glass hybrid restorative and a composite resin in non-carious cervical lesions of bruxist individuals.]] |
 | [[kodaira-2022-resin-bonding-titanium-adhesive-monomers-review|Bonding of resin luting materials to titanium and titanium alloy]] |
+| [[koup-2024-selective-enamel-etch-technique|The Selective Enamel Etch Technique.]] |
 | [[leyva-del-rio-2021-heated-hf-feldspathic-lithium-disilicate-bond|Influence of Heated Hydrofluoric Acid Surface Treatment on Surface Roughness and Bond Strength to Feldspathic Ceramics and Lithium-Disilicate Glass-Ceramics]] |
 | [[li-2024-zirconia-surface-treatments-monomers-nma|Different surface treatments and adhesive monomers for zirconia-resin bonds: A systematic review and network meta-analysis]] |
 | [[li-2025-crown-root-fracture-super-bond-case-report|Crown-Root Fracture Treated With Super-Bond—A Case Report With 55 Months Clinical Follow-Up]] |
@@ -117,6 +121,7 @@ tags: [navigation, category-index, resin-bonding]
 | [[patangia-2025-effect-oxygen-inhibited-layer-dental|Effect of Oxygen-Inhibited Layer of Dental Adhesives on Bond Strength: A Systematic Review]] |
 | [[peumans-2023-hema-free-1step-self-etch-nccl-14year-rct|Fourteen-year Clinical Performance of a HEMA-free One-step Self-etch Adhesive in Non-carious Cervical Lesions]] |
 | [[peumans-2023-universal-adhesive-nccl-3year-rct|Three-year Clinical Performance of a Universal Adhesive in Non-Carious Cervical Lesions]] |
+| [[rocha-2018-dentin-surface-treatment-nccl-retention-sr-ma|Influence of Surface Treatment on Composite Adhesion in Noncarious Cervical Lesions: Systematic Review and Meta-analysis]] |
 | [[saengnil-2022-retrospective-factors-failure-nccl-restorations|A Retrospective Clinical Study on Factors Influencing the Failure of NCCL Restorations]] |
 | [[sagen-2025-composite-porcelain-bond-strength-surface-treatment|An in vitro study on the bond strength between composite resin and porcelain using different surface treatment and bonding methods]] |
 | [[salvio-2013-hybridization-quality-bond-strength-adhesive-dentin|Hybridization quality and bond strength of adhesive systems according to interaction with dentin]] |
