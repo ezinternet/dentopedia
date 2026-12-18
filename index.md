@@ -2696,6 +2696,9 @@ tags: []
 - [[orofacial-pain/ye-2021-glia-orofacial-pain-progress-directions]] — 슈반세포·위성신경절세포·미세아교세포·성상교세포가 두통·TMD·치수손상·두경부암 4가지 구강안면 통증에서 말초·중추 신경감작을 매개하는 기전 종설
 
 ## 악관절·구강안면통증 (TMJ)
+- [[tmj/sasa-2022-suprahyoid-masseter-emg-chewing-bolus-formation]] — Sasa 2022 (실험 연구, n=20 건강 성인): 교근·설골상근 (suprahyoid) 표면 근전도 + 3D 하악 운동으로 편측 저작(땅콩·딱딱한/연한 쌀과자) 분석 — 교근은 저작측>비저작측 (F1,19=25.738, p<0.001)이나 설골상근은 좌우 차이 없음, 혀 압력과 함께 증가(최대 개구 대비 0.247→1.112); 초기엔 개구량과 양측 정상관, 연한 과자 후기엔 활성도/개구량 비 상승(p<0.001)·저작측 우세 = 개구가 아니라 식괴 형성 기능 (DOI 10.3389/fphys.2022.881891)
+- [[tmj/murray-2022-lateral-medial-pterygoid-intramuscular-emg-speech-jaw-movement]] — 성인 5명 근내 근전도(CT 전극 확인 4/5): 발화 중 외측익돌근 하두(LPT)는 자음 후반(개구 시작), 내측익돌근(MPT)은 모음 중점 직후(폐구 시작)에 정점, 고모음에서 저모음 대비 MPT ~60%·LPT ~40% — 저작이 아닌 발화 과제
+- [[tmj/kim-2026-kinematics-driven-musculoskeletal-model-jaw-opening-muscle-forces]] — Kim 2026 · 20~30대 여성 5명 운동학 기반 범용 근골격 모델(AnyBody, 역동역학; 상세 결과는 P1 1명만): 우측 TMJ 모델 합력 부분 개구 평균 79.11 N·측방 22.48 N·전후방 5.06 N, 외측익돌근 상두 정규화 근력 비중 최대(50.28%·32.33%·47.74%)이나 저자 스스로 검증 안 된 모델 생성 가설로 규정, 고전 근내 근전도와 불일치 (예비연구)
 - [[tmj/valenzuela-fuenzalida-2026-arthrocentesis-vs-other-modalities-tmd-sr-ma]] — Valenzuela-Fuenzalida 2026 · sr+ma · 32 RCT(1247명): 관절천자가 다른 치료 대비 통증·MMO·MIO 우월성 없음(VAS p=0.55), 근거 매우 낮음
 - [[tmj/ferland-2026-patient-education-self-management-tmd-sr-ma]] — Ferland 2026 · sr+ma · 47 RCT 환자교육·자기관리 vs 비수술치료: 단기 통증·QoL만 타치료 우세(SMD 0.67·0.61), 전반 우열 불명 very low
 - [[tmj/bader-alzamanan-2026-arthrocentesis-iprf-tmd-meta-tsa]] — Bader Alzamanan 2026 · sr+ma · 관절천자+i-PRF가 TMD 통증 유의 감소(VAS -1.62)·개구량 +5.03mm, TSA로 결정적 확인
