@@ -23,13 +23,13 @@ relations:
 > - **기전**: 리도카인은 아미드계 국소마취제로, 비이온형(B, 지질 용해)이 신경막을 통과한 뒤 세포 내에서 이온형(BH⁺)으로 전환되어 Na⁺ 채널을 차단한다.
 > - **pKa 원칙**: 리도카인 pKa 7.9 → 정상 조직 pH 7.4에서 약 76%가 이온형(BH⁺) → 25% 비이온형만 막 투과 가능.
 > - **염증조직의 핵심 문제**: 불가역성 치수염 (Symptomatic Irreversible Pulpitis, SIP) 조직 pH 5.5–6.5로 저하 → 비이온형 비율 더 낮아짐 → 막 투과 불량 → 하악 치조신경 차단 (Inferior Alveolar Nerve Block, IANB) 실패.
-> - **실패율 데이터**: SIP에서 표준 2% 리도카인 IANB 실패율 12–65% (Li 2025 SR+MA); 개별 RCT에서 85% 실패(Ghosh 2025), 67% 실패(Kanaa 2012).
+> - **실패율 데이터**: SIP에서 표준 2% 리도카인 IANB 실패율 12–65% (Li 2025 SR+MA); 개별 RCT에서 85% 실패(Ghosh 2025), 33% 실패(Kanaa 2012; 1차 성공 67%).
 > - **약제 간 차이 없음**: 리도카인 vs 메피바카인 vs 아티카인 — IANB 성공률은 세 약제 모두 비슷하게 낮음 (Habib 2022: ~35–41%); 약제를 바꿔도 실패 메커니즘이 해결되지 않음.
 > - **보조마취 성공 위계**: 아티카인 협측침윤 (Articaine Buccal Infiltration, ABI) 84% > 골내주사 (Intraosseous Injection, IO) 68% > 치주인대주사 (Periodontal Ligament Injection, PDL) 48% > 재차 IANB 32% (Kanaa 2012).
 > - **최선 프로토콜**: 아세클로페낙 (Aceclofenac) 100 mg 전처치 + 4% 아티카인 치주인대주사 → 87.1% 성공 (Ghosh 2025 RCT).
 > - **완충 리도카인**: pH 조정(NaHCO₃)으로 비이온형 비율 증가 → 버퍼드 리도카인 IANB 84% vs 표준 37% (Karunakar 2024).
 > - **임상 의사결정**: SIP에서 처음부터 보조마취 계획 필요 — IANB 단독을 "충분한 시도"로 여기지 말 것.
-> - **해결 불가능한 갭**: 감각이상(accessory innervation), 중심핵 이론(central core theory), 불안(anxiety)에 의한 실패는 약제·기법 변경으로도 완전 극복 불가 — 이 비율이 잔여 15–30% 실패를 설명.
+> - **해결 불가능한 갭**: 부신경지배(accessory innervation), 중심핵 이론(central core theory), 불안(anxiety)에 의한 실패는 약제·기법 변경으로도 완전 극복 불가 — 이 비율이 잔여 15–30% 실패를 설명.
 
 ## Three-line Summary
 
@@ -115,7 +115,7 @@ Inflammatory mediators (prostaglandins, bradykinin) upregulate **tetrodotoxin-re
 
 [확인] Ghosh 2025 txt explicitly lists: *"accessory innervations, improper injection technique, deflection of the needle, cross innervations and central core theories"* as failure contributors. These are non-pH mechanisms:
 
-- **Accessory innervation**: mylohyoid nerve and other mandibular branches bypass the main IANB depot
+- **Accessory innervation**: mylohyoid nerve and other mandibular branches bypass the main IANB depot — the three anatomical routes (mylohyoid, cervical plexus, retromolar canal) and their site-based differential are mapped in [[overviews/mandibular-anesthesia-failure-accessory-innervation-overview]]
 - **Central core theory**: the IANB delivers drug to the outer surface of the nerve bundle; molar pulp fibers in the core are the last to be blocked and may remain unblocked
 - **Injection technique errors**: deflection of the 25–27 gauge needle at bone, incorrect height/angulation
 
@@ -231,3 +231,8 @@ The following questions are **not answered by papers currently held** in this wi
 4. **Long-term aceclofenac safety**: Whether routine NSAID premedication before endodontic treatment introduces meaningful GI/renal risk — no held outcomes paper.
 
 *If these gaps matter clinically, ingest the relevant papers and return to this overview.*
+
+## Related Overviews
+
+- [[overviews/mandibular-anesthesia-failure-accessory-innervation-overview]] — anatomical axis of the same question: three accessory-innervation routes (mylohyoid, cervical plexus via transverse cervical nerve, retromolar canal 16.12% on CBCT) and the alternative blocks (Gow-Gates, Akinosi-Vazirani, premolar MINB). This page is the inflammatory/pharmacological axis
+- [[overviews/mandibular-anesthesia-efficacy-ladder]] — drug and technique efficacy ladder for overcoming IANB failure
