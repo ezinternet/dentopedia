@@ -6,11 +6,27 @@ date: 2026-12-16
 status: done
 category: anatomy
 agenda: agenda/2026-12-16_mastication-muscles-movement-interactive.md
-source_wiki: []
+source_wiki:
+  - wiki/tmj/sasa-2022-suprahyoid-masseter-emg-chewing-bolus-formation.md
+  - wiki/tmj/murray-2022-lateral-medial-pterygoid-intramuscular-emg-speech-jaw-movement.md
+  - wiki/tmj/kim-2026-kinematics-driven-musculoskeletal-model-jaw-opening-muscle-forces.md
+  - wiki/tmj/tuz-2022-suprahyoid-muscles-mouth-opening-inverse-dynamic-model.md
+  - wiki/tmj/mehl-2025-centers-of-rotation-terminal-hinge-axis-jaw-opening.md
+  - wiki/tmj/paddenberg-schubert-2025-bilateral-real-time-mri-rotation-translation.md
+  - wiki/tmj/christo-2005-discal-attachments-human-temporomandibular-joint.md
+  - wiki/tmj/matsunaga-2009-muscles-attaching-tmj-articular-disc.md
+  - wiki/tmj/antonopoulou-2012-superior-lateral-pterygoid-attachment-variations.md
+  - wiki/tmj/ok-2026-lateral-pterygoid-maxillary-artery-classification.md
+  - wiki/botulinum-toxin/de-souza-nobre-2024-temporalis-muscle-changes-following.md
+  - wiki/overviews/masticatory-muscle-functional-activation-overview.md
 notes: |
   측면 2D 모식도 — 하악 회전·전방 활주, 9개 저작근·설골상근의 수축/신장·활성 카드.
-  활성도는 교과서적 근전도 순서를 단순화한 값(실측 아님), 화면에 명시.
-  위키에 저작근 해부·기능 전용 페이지 없음(2026-12-16 grep 확인) → source_wiki 비어 있음.
+  v1(2026-12-16): 활성도는 교과서적 근전도 순서를 단순화한 값(실측 아님).
+  v5(2026-12-18): 근거 보완 — 개구 = 회전·활주 결합(Mehl 2025, 교과서 경첩→활주는 비교 토글),
+  근육별 근거 배지(실측·모델·해부·교과서), 작업측/비작업측 보기(Sasa 2022, 방향만),
+  외측익돌근 하두=개구 시작·내측익돌근=폐구 시작 정점(Murray 2022, 발화),
+  외측익돌근 상두 '안정화'는 교과서 표시로 유지 + 근거 미해결 명시(Christo/Matsunaga/Antonopoulou/Ok, Kim 2026 모델 반론).
+  활성 % 값 자체는 여전히 교과서 단순화 — 논문에 근육별 % 실측 없음.
 ---
 -->
 <!DOCTYPE html>
@@ -21,7 +37,7 @@ notes: |
 <title>저작근의 움직임 — 개구·폐구·저작 주기 근육 시뮬레이터</title>
 <script>
 /* llm-wiki cache-refresh */
-const PAGE_VERSION = '20261217-v4';
+const PAGE_VERSION = '20261218-v5';
 const _VK = 'mastication_muscles_movement_ver';
 const _HK = 'mastication_muscles_movement_hidden';
 try {
@@ -97,6 +113,13 @@ dt{color:var(--mut)}dd{margin:0}
 .mc.sel{outline:3px solid #f0a020;outline-offset:2px}
 @media(prefers-reduced-motion:reduce){.mc{transition:none}.mc.on{transform:none}}
 footer{padding:0 16px 28px}
+.ev{display:inline-block;font:700 11.5px "Gothic A1";padding:2px 8px;border-radius:999px;margin-right:6px;vertical-align:1px;white-space:nowrap}
+.ev.me{background:#dff3e2;color:#1e6b34}.ev.mo{background:#fff0d6;color:#8a5a00}.ev.an{background:#e6eefc;color:#2a4f9a}.ev.tx{background:#efe9f2;color:#6b5d72}
+.evl{margin:0;padding:0;list-style:none;font-size:14px;display:grid;gap:8px}.evl li{line-height:1.45}
+.evl b{font-weight:800}.cite{color:var(--mut);font-size:12.5px}
+.side{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:0 10px 10px;font-size:14px;color:var(--mut)}
+.side button{min-height:36px;font-size:14px;padding:0 12px}
+.warn{background:#fff7e8;border:1px solid #f1d7a6;border-radius:10px;padding:8px 10px;font-size:13.5px;margin-top:8px}
 .tg1{font:17px Jua,sans-serif;fill:#fff}.tg2{font:600 11px "Gothic A1",sans-serif;fill:#fff;opacity:.92}.lb{cursor:pointer}
 .bl{font:15px Jua,sans-serif;fill:#1d1620;paint-order:stroke;stroke:#fff;stroke-width:3px;pointer-events:none}.ld{stroke:#1d1620;stroke-width:1.6;fill:none}
 .mu{cursor:pointer}
@@ -171,15 +194,27 @@ footer{padding:0 16px 28px}
 <label><input type="checkbox" id="cLb" checked> 이름표</label>
 <label><input type="checkbox" id="cAr" checked> 당기는 방향 화살표</label>
 <label><input type="checkbox" id="cTr" checked> 절치점 궤적</label>
+<label><input type="checkbox" id="cTb"> 교과서 모델 비교 (경첩 → 활주)</label>
 </div>
+<div class="side"><span>저작 때 보는 쪽</span><button id="sW" class="on">작업측 (씹는 쪽)</button><button id="sB">비작업측</button><span id="sNote" class="cite"></span></div>
 </section>
 <aside>
 <div class="box"><h2 id="ph2">휴지</h2><p id="desc"></p></div>
 <div class="box cards"><h2>지금 일하는 근육<span>수축하는 근육은 색이 켜지고, 늘어나는 근육은 파랗게 표시돼요. 누르면 아래에 상세 정보</span></h2><div class="cg" id="cg"></div><div id="bars" hidden></div></div>
 <div class="box" id="inf"></div>
+<div class="box"><h2>근거 반영 범위 <span class="cite" style="font:13px 'Gothic A1'">v5 · 2026-12-18</span></h2>
+<ul class="evl">
+<li><span class="ev me">실측</span><b>개구는 처음부터 회전 + 활주</b> — 순수 경첩 단계 없음, 회전 10°마다 과두 약 5.5 mm 전진 <span class="cite">Mehl 2025 (8명), Paddenberg-Schubert 2025 실시간 MRI</span></li>
+<li><span class="ev me">실측</span><b>외측익돌근 하두는 개구 시작, 내측익돌근은 폐구 시작에 정점</b>, 서로 대부분 반대 시기 <span class="cite">Murray 2022 근내 근전도 5명 — 저작이 아니라 발화 과제</span></li>
+<li><span class="ev me">실측</span><b>교근은 작업측 &gt; 비작업측</b>(p&lt;0.001), <b>설골상근은 좌우 차이 없음</b>. 설골상근은 저작 후반 식괴 형성(혀) 때도 일한다 <span class="cite">Sasa 2022 표면 근전도 20명</span></li>
+<li><span class="ev mo">모델</span>모델에서 외측익돌근을 빼도 개구 약 36.8 mm 추정 — 설골상근 기여는 설골 위치에 따라 달라짐 <span class="cite">Tüz 2022 (초록만)</span></li>
+<li><span class="ev an">해부</span><b>외측익돌근 상두의 원판 부착은 미해결</b> — 직접 부착 0/10 · 40/40 · 3유형(과두+원판관절낭 55.5%) · 원판+관절낭 60% <span class="cite">Christo 2005 · Matsunaga 2009 · Antonopoulou 2012 · Ok 2026 사체</span></li>
+<li><span class="ev tx">교과서</span>상두 = 폐구·이 악물기 때 안정화. 사람 상두 근전도는 위키에 없음. 한 모델은 상두가 개구에도 가장 큰 몫이라 예측했지만 저자 스스로 검증 안 된 가설이라 함 <span class="cite">Kim 2026 (1명 상세)</span></li>
+<li><span class="ev tx">교과서</span>막대의 <b>활성 % 숫자</b>와 근육 길이 변화 %는 여전히 단순화 값 — 근육별 % 실측 논문 없음</li>
+</ul></div>
 </aside>
 </main>
-<footer><p class="note">2D 측면 모식도입니다. 익돌근과 설골상근은 하악지 안쪽(심층)에 있지만 보이도록 겹쳐 그렸습니다. 검은 화살표는 수축 중인 근육이 하악(또는 설골)을 당기는 방향입니다. 활성도는 교과서적 근전도 순서를 단순화한 값이며 실측치가 아닙니다. 과두는 처음 약 25%까지 회전(힌지) 위주, 이후 관절융기를 따라 앞아래로 활주합니다.</p></footer>
+<footer><p class="note">2D 측면 모식도입니다. 익돌근과 설골상근은 하악지 안쪽(심층)에 있지만 보이도록 겹쳐 그렸습니다. 검은 화살표는 수축 중인 근육이 하악(또는 설골)을 당기는 방향입니다. 수축 순서·좌우 차이는 오른쪽 「근거 반영 범위」의 논문을 따랐지만, 활성 %와 근육 길이 변화 % 숫자는 교과서적 단순화 값입니다(근육별 실측 없음). 과두는 처음부터 회전과 전방 활주를 함께 합니다(Mehl 2025) — 「교과서 모델 비교」를 켜면 예전 설명(초기 경첩 → 활주)으로 움직입니다. 근거 배지: 실측(사람 측정)·모델(계산)·해부(사체)·교과서(위키 근거 없음).</p></footer>
 <script>
 {
 const C0=[331,250],ANG=22*Math.PI/180,TR=[45,20],NS='http://www.w3.org/2000/svg';
@@ -188,37 +223,38 @@ const sm=(a,b,x)=>{x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x)};
 const ease=x=>x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;
 const f=n=>n.toFixed(1);
 let K={r:0,tx:0,ty:0,hy:0};
-const kin=u=>{const s=sm(.25,1,u);return{r:u*ANG,tx:TR[0]*s,ty:TR[1]*s,hy:16*u}};
+let tb=false,side='W';
+const kin=u=>{const s=tb?sm(.25,1,u):u;return{r:u*ANG,tx:TR[0]*s,ty:TR[1]*s,hy:16*u}};
 const Mt=p=>{const x=p[0]-C0[0],y=p[1]-C0[1],c=Math.cos(K.r),s=Math.sin(K.r);return[C0[0]+K.tx+x*c-y*s,C0[1]+K.ty+x*s+y*c]};
 const Ht=p=>[p[0]-K.hy*.3,p[1]+K.hy];
 const B={S:p=>p,M:Mt,H:Ht};
 
 const MU=[
 {id:'tem',n:'측두근',en:'Temporalis',c:'#e3a3db',tc:'#d97fcf',L:'tem',ob:'S',ib:'M',w:.3,O:[[326,118],[352,111],[378,104],[404,98],[428,94]],cap:[7,-11],tn:.2,I:[[404,256],[412,247],[420,241],[428,239],[438,252]],tag:[560,62,.35],
- o:'측두와 전체, 측두근막 깊은 면',i:'근돌기 끝·내면, 하악지 전연',a:'하악 거상(폐구). 후방 수평 섬유는 하악을 뒤로 당김(후퇴). 휴지 때도 약하게 긴장해 하악 위치 유지',nv:'심측두신경 (V3)'},
+ o:'측두와 전체, 측두근막 깊은 면',i:'근돌기 끝·내면, 하악지 전연',a:'하악 거상(폐구). 후방 수평 섬유는 하악을 뒤로 당김(후퇴). 휴지 때도 약하게 긴장해 하악 위치 유지',nv:'심측두신경 (V3)',ev:'tx',et:'측두근 단계별 근전도 논문 없음. 교근에 보톡스를 반복하면 측두근이 두꺼워지고 근전도가 오른다(보상) — de Souza Nobre 2024 RCT'},
 {id:'mas',n:'교근',en:'Masseter',c:'#7fdc77',tc:'#5cc957',L:'mas',ob:'S',ib:'M',w:.45,O:[[420,255],[440,256],[460,257],[480,258]],I:[[323,392],[326,422],[337,448],[358,462],[386,468],[414,470]],cap:[6,-12],fr:5,tag:[222,458,.6],
- o:'관골궁 하연·내면 (천층은 관골돌기 쪽)',i:'하악지 외면, 하악각',a:'하악 거상, 교합 시 가장 큰 힘. 천층은 약간 전방 견인 보조',nv:'교근신경 (V3)'},
+ o:'관골궁 하연·내면 (천층은 관골돌기 쪽)',i:'하악지 외면, 하악각',a:'하악 거상, 교합 시 가장 큰 힘. 천층은 약간 전방 견인 보조',nv:'교근신경 (V3)',ev:'me',et:'작업측 교근 근전도가 비작업측보다 높다(F=25.7, p<0.001), 딱딱한 음식일수록 높다 — Sasa 2022, 20명'},
 {id:'mpt',n:'내측익돌근',en:'Medial pterygoid',c:'#9a63cf',tc:'#8a4fc0',L:'pt',ob:'S',ib:'M',w:1,O:[[492,302],[504,330]],cap:[7,-3],I:[[326,418],[374,456]],tag:[596,236,.3],
- o:'외측익돌판 내면, 구개골 추체돌기, 상악결절',i:'하악각·하악지 내면',a:'하악 거상(교근과 함께 하악각을 감싸는 근 슬링). 편측 수축 시 반대쪽으로 측방운동',nv:'내측익돌근신경 (V3)'},
+ o:'외측익돌판 내면, 구개골 추체돌기, 상악결절',i:'하악각·하악지 내면',a:'하악 거상(교근과 함께 하악각을 감싸는 근 슬링). 편측 수축 시 반대쪽으로 측방운동',nv:'내측익돌근신경 (V3)',ev:'me',et:'폐구가 시작될 때 활동 정점, 외측익돌근 하두와 대부분 반대 시기 — Murray 2022 근내 근전도(발화 과제, 4명)'},
 {id:'lpi',n:'외측익돌근 하두',en:'Lateral pterygoid (inferior)',c:'#5fcbe0',tc:'#3fb6d0',L:'pt',ob:'S',ib:'M',w:.8,O:[[488,298],[494,322]],cap:[8,-4],I:[[340,262],[343,276]],tag:[596,180,.2],
- o:'외측익돌판 외면',i:'하악과두 경부 익돌근와',a:'개구 시 과두를 관절융기 따라 앞으로 당김(전돌). 편측 수축 시 반대쪽 측방운동',nv:'외측익돌근신경 (V3)'},
+ o:'외측익돌판 외면',i:'하악과두 경부 익돌근와',a:'개구 시 과두를 관절융기 따라 앞으로 당김(전돌). 편측 수축 시 반대쪽 측방운동',nv:'외측익돌근신경 (V3)',ev:'me',et:'개구가 시작될 때(자음 후반) 활동 정점 — Murray 2022 근내 근전도(발화 과제, 3명). 저작 중 기록은 위키에 없음'},
 {id:'lps',n:'외측익돌근 상두',en:'Lateral pterygoid (superior)',c:'#94dde9',tc:'#55bfd4',L:'pt',ob:'S',ib:'M',w:.6,O:[[476,266],[484,282]],cap:[8,-4],I:[[333,244],[339,254]],tag:[596,124,.2],
- o:'접형골 대익 측두하면',i:'관절원판·관절낭, 과두 경부',a:'폐구·이 악물기 때 수축해 원판과 과두를 안정화 (하두와 반대 시기에 활성)',nv:'외측익돌근신경 (V3)'},
+ o:'접형골 대익 측두하면',i:'관절원판·관절낭, 과두 경부',a:'폐구·이 악물기 때 수축해 원판과 과두를 안정화 (하두와 반대 시기에 활성)',nv:'외측익돌근신경 (V3)',ev:'tx',et:'「폐구 때 안정화」는 교과서 표시. 원판 직접 부착 여부부터 사체 연구마다 다름(0/10~40/40). Kim 2026 모델은 개구에도 큰 몫을 예측 — 검증 안 된 가설'},
 {id:'dga',n:'이복근 전복',en:'Digastric (anterior)',c:'#df5d57',tc:'#d9534f',L:'sub',ob:'M',ib:'H',w:.8,O:[[636,468],[656,464]],I:[[452,592],[462,594]],tag:[620,560,.4],
- o:'하악 이복근와',i:'중간건 → 설골체',a:'설골 고정 시 하악 하강(개구). 하악 고정 시 설골 거상',nv:'악설골근신경 (V3)'},
+ o:'하악 이복근와',i:'중간건 → 설골체',a:'설골 고정 시 하악 하강(개구). 하악 고정 시 설골 거상',nv:'악설골근신경 (V3)',ev:'me',et:'설골상근(표면 근전도)은 좌우 차이 없고, 저작 초기엔 개구량과 함께 오른다 — Sasa 2022. 외측익돌근 없이도 개구 36.8 mm 추정 — Tüz 2022 모델'},
 {id:'dgp',n:'이복근 후복',en:'Digastric (posterior)',c:'#d9534f',tc:'#c9433f',L:'sub',ob:'S',ib:'H',w:.7,O:[[281,306],[290,311]],I:[[440,590],[448,594]],tag:[222,540,.45],
- o:'측두골 유양절흔',i:'중간건 → 설골체',a:'설골 거상·후방, 개구 말기 하악 후퇴 보조',nv:'안면신경 이복근지 (VII)'},
+ o:'측두골 유양절흔',i:'중간건 → 설골체',a:'설골 거상·후방, 개구 말기 하악 후퇴 보조',nv:'안면신경 이복근지 (VII)',ev:'tx',et:'후복 단독 기록 논문 없음'},
 {id:'myl',n:'악설골근',en:'Mylohyoid',c:'#c94a43',tc:'#b8433c',L:'sub',ob:'M',ib:'H',w:.5,O:[[500,458],[566,466],[630,464]],I:[[448,594],[462,596],[476,594]],tag:[620,508,.5],
- o:'하악 내면 악설골근선',i:'설골체, 정중봉선',a:'구강저 형성·거상(삼킴). 설골 고정 시 개구 보조',nv:'악설골근신경 (V3)'},
+ o:'하악 내면 악설골근선',i:'설골체, 정중봉선',a:'구강저 형성·거상(삼킴). 설골 고정 시 개구 보조',nv:'악설골근신경 (V3)',ev:'me',et:'설골상근 묶음으로 측정: 혀를 세게 누를수록 활성↑(최대 개구 대비 0.25→1.11), 연한 음식 후반엔 식괴 형성에 쓰임 — Sasa 2022'},
 {id:'gen',n:'이설골근',en:'Geniohyoid',c:'#e8907a',tc:'#d9785f',L:'sub',ob:'M',ib:'H',w:.5,O:[[664,452],[672,460]],I:[[468,592],[478,596]],tag:[620,612,.6],
- o:'하악 하이극(하 정신극)',i:'설골체 앞면',a:'설골 전상방 견인, 설골 고정 시 개구 보조',nv:'C1 (설하신경 경유)'}
+ o:'하악 하이극(하 정신극)',i:'설골체 앞면',a:'설골 전상방 견인, 설골 고정 시 개구 보조',nv:'C1 (설하신경 경유)',ev:'me',et:'설골상근 묶음으로 측정(개별 분리 안 됨) — Sasa 2022'}
 ];
 const PH={
  rest:{t:'휴지',c:'#8a7d90',d:'입을 다물고 쉬는 상태. 측두근(특히 후방 섬유)이 약하게 긴장해 하악을 중력에 맞서 받친다.',a:{tem:.15}},
- open:{t:'개구',c:'#2f8fc0',d:'외측익돌근 하두가 과두를 앞으로 당기고, 이복근 전복·악설골근·이설골근이 하악을 아래로 끈다. 거상근(교근·측두근·내측익돌근)은 이완되며 늘어난다.',a:{lpi:1,dga:.9,dgp:.5,myl:.7,gen:.7,lps:.1}},
+ open:{t:'개구',c:'#2f8fc0',d:'외측익돌근 하두가 개구 시작과 함께 정점에 이르러 과두를 앞으로 당기고(Murray 2022), 이복근 전복·악설골근·이설골근이 하악을 아래로 끈다. 과두는 처음부터 회전과 활주를 함께 한다(Mehl 2025). 거상근(교근·측두근·내측익돌근)은 이완되며 늘어난다.',a:{lpi:1,dga:.9,dgp:.5,myl:.7,gen:.7,lps:.1}},
  hold:{t:'개구 유지',c:'#4a9fb5',d:'벌린 채로 멈춘 상태. 하강근이 중간 정도로 버틴다.',a:{lpi:.5,dga:.45,dgp:.3,myl:.35,gen:.35}},
- close:{t:'폐구',c:'#5a9e3a',d:'측두근·교근·내측익돌근이 하악을 올리고, 외측익돌근 상두가 원판과 과두를 관절융기에 붙잡아 둔다. 과두는 뒤로 미끄러져 관절와로 돌아온다.',a:{tem:.6,mas:.5,mpt:.55,lps:.45,lpi:.1,dga:.1}},
- power:{t:'교합 (파워 스트로크)',c:'#c0392b',d:'치아가 음식과 닿는 순간 거상근이 최대로 수축해 분쇄한다. 교근이 가장 큰 힘을 내고, 외측익돌근 상두가 관절을 안정화한다.',a:{tem:1,mas:1,mpt:.9,lps:.7,dgp:.1,myl:.1}}
+ close:{t:'폐구',c:'#5a9e3a',d:'내측익돌근이 폐구 시작과 함께 정점에 이르고(Murray 2022) 측두근·교근이 하악을 올린다. 외측익돌근 상두가 원판과 과두를 붙잡아 둔다는 건 교과서 설명 — 사람 근전도 근거는 위키에 없다. 과두는 뒤로 미끄러져 관절와로 돌아온다.',a:{tem:.6,mas:.5,mpt:.55,lps:.45,lpi:.1,dga:.1}},
+ power:{t:'교합 (파워 스트로크)',c:'#c0392b',d:'치아가 음식과 닿는 순간 거상근이 최대로 수축해 분쇄한다. 교근은 씹는 쪽(작업측)이 반대쪽보다 확실히 높다(Sasa 2022). 외측익돌근 상두의 관절 안정화는 교과서 설명.',a:{tem:1,mas:1,mpt:.9,lps:.7,dgp:.1,myl:.1}}
 };
 const act={},rest={},els={};
 MU.forEach(m=>{act[m.id]=0});
@@ -293,7 +329,7 @@ const rows={};document.querySelectorAll('.row').forEach(r=>{rows[r.dataset.id]={
 // cards
 $('#cg').innerHTML=MU.map(m=>`<div class="mc" data-id="${m.id}" style="--c:${m.tc}"><h3><span class="dot" style="background:${m.c}"></span><span class="nm"></span><small class="en"></small></h3><p class="ac"></p><span class="st">휴식</span><i class="m"><s></s></i></div>`).join('');
 const cards={};document.querySelectorAll('.mc').forEach(c=>{const m=MU.find(x=>x.id===c.dataset.id);c.querySelector('.nm').textContent=m.n;c.querySelector('.en').textContent=m.en;c.querySelector('.ac').textContent=m.a;cards[m.id]={c,st:c.querySelector('.st'),s:c.querySelector('s'),k:''};c.addEventListener('click',()=>select(m.id))});
-const ROLE={lps:'안정화 (원판 고정)',dgp:'설골 고정·보조'};
+const ROLE={lps:'안정화 (교과서)',dgp:'설골 고정·보조'};
 let sel='mas';
 function select(id){sel=id;const m=MU.find(x=>x.id===id);
  Object.values(rows).forEach(o=>o.r.classList.toggle('sel',o.r.dataset.id===id));
@@ -302,6 +338,7 @@ function select(id){sel=id;const m=MU.find(x=>x.id===id);
  const h=document.createElement('h2');h.innerHTML=`<span class="dot" style="background:${m.c};width:14px;height:14px"></span>`;h.append(m.n);const sm_=document.createElement('small');sm_.textContent=m.en;h.append(sm_);
  const dl=document.createElement('dl');[['기시',m.o],['정지',m.i],['작용',m.a],['신경',m.nv]].forEach(([a,b])=>{const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=a;dd.textContent=b;dl.append(dt,dd)});
  box.append(h,dl);
+ if(m.ev){const LB={me:'실측',mo:'모델',an:'해부',tx:'교과서'};const d=document.createElement('div');d.className='warn';const c=document.createElement('span');c.className='ev '+m.ev;c.textContent=LB[m.ev];d.append(c,document.createTextNode(m.et));box.append(d)}
 }
 
 // state
@@ -318,6 +355,9 @@ $('#cDeep').onchange=e=>deep=e.target.checked;
 $('#cLb').onchange=e=>$('#jaw').classList.toggle('nolb',!e.target.checked);
 $('#cAr').onchange=e=>{$('#arrows').style.display=e.target.checked?'':'none'};
 $('#cTr').onchange=e=>{$('#trace').style.display=e.target.checked?'':'none'};
+$('#cTb').onchange=e=>{tb=e.target.checked;trace=[]};
+const setSide=v=>{side=v;$('#sW').classList.toggle('on',v==='W');$('#sB').classList.toggle('on',v==='B');$('#sNote').textContent=v==='B'?'비작업측: 교근·측두근·내측익돌근을 낮게 표시 (방향만 실측 — 비율 수치는 논문에 없음). 설골상근은 좌우 같음':''};
+$('#sW').onclick=()=>{setSide('W');if(mode!=='chew')setMode('chew')};$('#sB').onclick=()=>{setSide('B');if(mode!=='chew')setMode('chew')};
 
 function tick(now){
  const dt=Math.min(.05,(now-last_)/1000);last_=now;const pu=u;
@@ -334,7 +374,8 @@ function tick(now){
  $('#mand').setAttribute('transform',`translate(${f(C0[0]+K.tx)},${f(C0[1]+K.ty)}) rotate(${(K.r*180/Math.PI).toFixed(2)}) translate(${-C0[0]},${-C0[1]})`);
  $('#hy').setAttribute('transform',`translate(${f(-K.hy*.3)},${f(K.hy)})`);
  const P=PH[phase];
- MU.forEach(m=>{const tg=P.a[m.id]??.05;act[m.id]+=(tg-act[m.id])*Math.min(1,dt*9);draw(m,act[m.id]);
+ const BAL={mas:.6,tem:.75,mpt:.75};
+ MU.forEach(m=>{let tg=P.a[m.id]??.05;if(side==='B'&&mode==='chew'&&BAL[m.id]&&(phase==='power'||phase==='close'))tg*=BAL[m.id];act[m.id]+=(tg-act[m.id])*Math.min(1,dt*9);draw(m,act[m.id]);
   const r=rows[m.id];r.s.style.width=(act[m.id]*100).toFixed(0)+'%';const ch=(len(m)/rest[m.id]-1)*100;r.e.textContent=(ch>0?'+':'')+ch.toFixed(0)+'%';
   const a=act[m.id],cd=cards[m.id],k=a>.55?'on':a>.28?'mid':ch>4?'str':'';
   cd.s.style.width=(a*100).toFixed(0)+'%';
@@ -346,7 +387,7 @@ function tick(now){
  if(Math.abs(u-pu)>1e-4){trace.push(tip);if(trace.length>160)trace.shift();$('#trace').setAttribute('points',trace.map(p=>f(p[0])+','+f(p[1])).join(' '))}
  $('#mm').textContent=(Math.hypot(tip[0]-INC[0],tip[1]-INC[1])*.28).toFixed(0);
  const tr=Math.hypot(K.tx,K.ty)*.28;
- $('#cd').textContent=tr<.5?'회전 (힌지)':'회전 + 전방 활주 '+tr.toFixed(1)+' mm';
+ $('#cd').textContent=u<.01?'다문 상태':tb&&tr<.5?'회전만 (교과서 경첩)':'회전 + 전방 활주 '+tr.toFixed(1)+' mm';
  if(mode!=='manual'){$('#sl').value=Math.round(u*100)}
  $('#slv').textContent=Math.round(u*100)+'%';
  const bo=$('#bolus');
