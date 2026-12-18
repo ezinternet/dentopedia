@@ -2,7 +2,7 @@
 title: "종합 — overviews"
 authors: navigation
 year: 2026
-date: 2026-12-16
+date: 2026-12-18
 doi: N/A
 source: navigation
 category: overviews
@@ -15,20 +15,20 @@ tags: [navigation, category-index, overviews]
 > [!summary] 한국어 핵심요약
 > - **분야**: 종합
 > - **범위**: Synthesis pages spanning multiple categories
-> - **수록 논문**: 409편
+> - **수록 논문**: 410편
 
 ## Three-line Summary
 
 **Scope**: Synthesis pages spanning multiple categories
-**Indexed papers**: 409 papers in `wiki/overviews/`.
+**Indexed papers**: 410 papers in `wiki/overviews/`.
 
 ## 세줄요약
 
 **분야**: 종합
-**수록 논문**: 409편
+**수록 논문**: 410편
 **하위 카테고리**: 없음
 
-## Papers in this Category (409)
+## Papers in this Category (410)
 
 | Paper |
 |---|
@@ -249,6 +249,7 @@ tags: [navigation, category-index, overviews]
 | [[mandibular-anesthesia-failure-accessory-innervation-overview|왜 하치조신경전달마취(IANB)는 실패하는가 — 해부학적 실패 원인과 부신경지배 지도]] |
 | [[mandibular-canal-nutrient-canal-cbct-anatomy-overview|하악관 변이·영양관 방사선 해부 — 이분/삼분하악관·영양관·전신질환 연관 종합]] |
 | [[mandibular-third-molar-management-overview|Mandibular Third Molar — Impaction Pathology, Extraction Indication & Management (하악 사랑니 — 매복 병리·발치 적응증·관리 종합)]] |
+| [[masticatory-muscle-functional-activation-overview|Overview: Masticatory Muscle Functional Activation — Which Muscle Works When in Opening, Closing and the Chewing Cycle, and How Much of the Textbook Sequence Is Actually Measured]] |
 | [[masticatory-muscle-pain-evidence-synthesis-2026|Masticatory (Myogenous) Muscle Pain — 2026 Evidence Update Layer over the Existing TMD Ladders (24 SR/MA/NMA)]] |
 | [[masticatory-performance-measurement-overview|Masticatory Performance Is Not One Number — why the measurement instrument, not the material, decides what a 'chewing efficiency' claim means]] |
 | [[maxillary-anesthesia-innervation-variants-overview|Maxillary Anesthesia — Textbook Innervation vs Anatomic Variants, and What the Clinical Trials Say (상악 마취 — 교과서 신경지배 vs 해부학적 변이, 임상시험 근거)]] |
