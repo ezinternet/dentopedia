@@ -6,7 +6,12 @@ status: done
 owner: 원장
 priority: P3
 tags: [mastication, masticatory-muscles, masseter, temporalis, pterygoid, digastric, tmj, interactive]
-source_wiki: []   # 위키에 저작근 해부·기능 전용 페이지 없음 (2026-12-16 확인)
+source_wiki:   # v1(2026-12-16)엔 비어 있었음 — v5(2026-12-18) 서베일런스·기존 보유분으로 연결
+  - wiki/tmj/sasa-2022-suprahyoid-masseter-emg-chewing-bolus-formation.md
+  - wiki/tmj/murray-2022-lateral-medial-pterygoid-intramuscular-emg-speech-jaw-movement.md
+  - wiki/tmj/kim-2026-kinematics-driven-musculoskeletal-model-jaw-opening-muscle-forces.md
+  - wiki/tmj/mehl-2025-centers-of-rotation-terminal-hinge-axis-jaw-opening.md
+  - wiki/overviews/masticatory-muscle-functional-activation-overview.md
 output_wiki:
   - interactives/2026-12-16_mastication-muscles-movement.html
 ---
@@ -44,3 +49,8 @@ SNS 해부 일러스트("Muscles of Mastication")의 구도·색을 차용해, �
 - 2026-12-17: 속도 버튼을 0.2× → 0.5× → 1× → 2× 4단계 순환으로 확장 (느린 관찰용 0.2× 추가). PAGE_VERSION 20261217-v3. 데미안님 요청.
 - 2026-12-17: 최저 속도 0.2× → 0.1×로 교체 (0.1·0.5·1·2×). PAGE_VERSION 20261217-v4. 데미안님 요청.
 - 향후 저작근 해부·EMG 관련 논문이 인제스트되면 source_wiki에 연결하고 활성도 값을 근거 기반으로 보정 검토.
+- 2026-12-18 (v5, 근거 보완): 저작근 움직임 서베일런스 — PubMed 후보 6편 중 데미안님 승인 3편 인제스트(Sasa 2022 표면 근전도 20명·Murray 2022 근내 근전도 5명·Kim 2026 근골격 모델). Mezey 2022(교근 3층, 초록만)·Guo 2022(모델, 초록만)·Dinsdale 2021(TMD 비교 SR, 축 불일치)는 보류.
+  - 반영: 개구 = 처음부터 회전+활주(Mehl 2025; 교과서 경첩→활주는 비교 토글) · 작업측/비작업측 보기(Sasa 2022 — 방향만 실측, 비작업측 교근 ×0.6·측두근/내측익돌근 ×0.75는 표시용 임의값으로 화면에 명시) · 외측익돌근 하두=개구 시작·내측익돌근=폐구 시작 정점(Murray 2022, 발화 과제) · 근육별 근거 배지(실측·모델·해부·교과서) · '근거 반영 범위' 박스.
+  - 유지: 외측익돌근 상두 '폐구 안정화'는 교과서 표시로 남기고 미해결 명시(사체 0/10~40/40; Kim 2026 반대 예측은 검증 안 된 가설). 활성 %·길이 변화 % 숫자는 여전히 단순화 값 — 근육별 % 실측 논문 없음.
+  - 시안을 scratchpad 사본으로 먼저 보여드리고 승인 후 반영 (feedback-simulator-anatomic-realism). PAGE_VERSION 20261218-v5.
+  - 남은 근거 공백: 사람 상두 근전도, 근육 길이·근절 변화 %, 측두근·내측익돌근 해부, 저작 주기 전체 동시 근전도.
