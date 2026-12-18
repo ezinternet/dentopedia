@@ -9,6 +9,11 @@ tags: [tmj, condyle, mandibular-movement, bennett, disc-displacement, deviation,
 source_wiki:
   - wiki/tmj/young-2015-internal-derangements-tmj-anatomy-diagnosis-management.md
   - wiki/tmj/kim-2012-diagnosis-treatment-temporomandibular-disorder.md
+  - wiki/tmj/mehl-2025-centers-of-rotation-terminal-hinge-axis-jaw-opening.md
+  - wiki/tmj/paddenberg-schubert-2025-bilateral-real-time-mri-rotation-translation.md
+  - wiki/tmj/osama-2025-cbct-tmj-morphology-disc-displacement.md
+  - wiki/tmj/taut-2024-condylar-parameters-and-mandibular-movement.md
+  - wiki/tmj/lesic-2023-bennett-angle-condylar-jaw-movements.md
 output_wiki:
   - interactives/2026-12-17_tmj-jaw-movement-simulator.html
 ---
@@ -36,6 +41,16 @@ output_wiki:
 - [x] 시안 데미안님 확인 → 수정 → 승인
 - [x] operations-lint 통과, 배포 승인 후 status: done, commit·push (2026-12-17)
 
+## v5 — 근거 보완 (2026-12-18)
+
+- [x] 서베일런스 9편 인제스트 (Mehl 2025, Paddenberg-Schubert 2025, Tăut 2024, Lešić 2023, Osama 2025, Krohn 2019, Woodford 2020, Radke 2019, Tüz 2022)
+- [x] 시안(로컬 `.drafts/`, 비커밋) 데미안님 확인 → "둘 다"(형태 보완 + 본 시뮬레이터 반영)
+- [x] 개구 = 회전·활주 결합 (회전 26.3°, 전방 14.3 mm, 하방은 관절융기 접촉으로 계산 ≈5 mm); 교과서 경첩→활주는 비교 토글
+- [x] 과두 단면 재작도: Osama 2025 정상군 관절강·관절융기 경사·하악와 치수, 외이도·후관절돌기·외측익돌근 상/하두, 원판은 과두 밑에서 미끄러짐; CBCT/MRI 보기
+- [x] 회전중심 패널 (Mehl 2025 평균 타원과 비교)
+- [x] Bennett 각 ≈9° (Tăut 2024), 좌우 차 (Lešić 2023)
+- [x] 데미안님 확인 → commit·push·배포 → status: done (2026-12-18)
+
 # Notes / Decisions
 
 - 2026-12-17: 기존 TMJ 해부 탐색기와 별도 도구로 새로 만들기로 결정 (데미안님 선택 "새 시뮬레이터 시안").
@@ -44,3 +59,6 @@ output_wiki:
 - 2026-12-17: 궤적 상자 제목에 "(환자 정면에서 바라볼 때)" 추가했다가 데미안님 요청으로 되돌림. 배포 승인.
 - 2026-12-17: 원판변위에 "양측 원판변위 · 비정복성" 버튼 추가(v3) — 두 과두 모두 원판에 막혀 편향 없이 곧게 개구 제한(약 30 mm). 대칭 단순화, 교과서 수준. 편측 예시는 좌측만 유지(우측은 대칭이라 불필요 — 데미안님 의견).
 - 2026-12-17: 정면 절치점 궤적을 "절치점 궤적" 제목으로 위에서 본 하악 아래로 이동(v4, 데미안님 요청). 오른쪽 궤적 상자에는 수평면·시상면만 남김.
+- 2026-12-18: 실측 논문(Mehl 2025)이 "앞 절반 경첩 회전" 모델과 충돌 → 개구를 결합 운동으로 교체(v5). 해부 사실감 부족 피드백(상악동 시뮬레이터)을 반영해 시안을 먼저 보여드림.
+- 2026-12-18: 시상 과두 경사 실측(Tăut 2024, Modjaw 약 49–51°)과 이 그림의 계산 경로(약 35–40°)가 다름 — 기준점·기준면 차이로 화면에 명시, 억지로 맞추지 않음. 하방 이동도 실측 5.5 mm 대비 약 5 mm.
+
