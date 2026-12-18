@@ -39,7 +39,7 @@ Population-specific prevalence data for SRP and LBT, important because non-Cauca
 Cross-sectional retrospective CBCT review. SRP classified per Kan (Class I/II/III/IV). LBT measured at P1 (crest), P2 (2 mm), P3 (4 mm) perpendicular to tooth long axis.
 
 ## 4. Key Results and Benchmarks
-Class I = 81.7% (n=196), Class III only 0.4%. Mean LBT 0.5–0.9 mm. No significant association between tooth type and SRP class (p=0.510).
+Class I 81.7% (196/240), II 11.3% (27), III 0.4% (1), IV 6.7% (16). Class I by tooth: central 83.8%, lateral 75.0%, canine 86.3%. Mean LBT 0.5–0.9 mm. No significant association between tooth type and SRP class (p=0.510).
 
 ## 5. Limitations and Future Work
 Single-center; younger-skewed sample limits generalizability to elderly bone changes.
