@@ -2,7 +2,7 @@
 title: "턱관절·악관절장애 — tmj"
 authors: navigation
 year: 2026
-date: 2026-12-02
+date: 2026-12-18
 doi: N/A
 source: navigation
 category: tmj
@@ -15,20 +15,20 @@ tags: [navigation, category-index, tmj]
 > [!summary] 한국어 핵심요약
 > - **분야**: 턱관절·악관절장애
 > - **범위**: TMD diagnosis & management — arthrocentesis, splint therapy, pharmacotherapy, chronic pain, TMJ osteoarthritis, sleep bruxism; **관절탈구·탈위 (luxation & dislocation)** — acute anterior TMJ dislocation reduction technique & manual/closed/extraoral approaches, anaesthesia & sedation for reduction, recurre…
-> - **수록 논문**: 131편
+> - **수록 논문**: 139편
 
 ## Three-line Summary
 
 **Scope**: TMD diagnosis & management — arthrocentesis, splint therapy, pharmacotherapy, chronic pain, TMJ osteoarthritis, sleep bruxism; **관절탈구·탈위 (luxation & dislocation)** — acute anterior TMJ dislocation reduction technique & manual/closed/extraoral approaches, anaesthesia & sedation for reduction, recurrence-prevention injections, chronic/long-standing dislocation algorithm & surgical treatment, discipline consensus (e.g.
-**Indexed papers**: 131 papers in `wiki/tmj/`.
+**Indexed papers**: 139 papers in `wiki/tmj/`.
 
 ## 세줄요약
 
 **분야**: 턱관절·악관절장애
-**수록 논문**: 131편
+**수록 논문**: 139편
 **하위 카테고리**: 없음
 
-## Papers in this Category (131)
+## Papers in this Category (139)
 
 | Paper |
 |---|
@@ -93,6 +93,7 @@ tags: [navigation, category-index, tmj]
 | [[kim-2021-deep-learning-mri-tmj-disc-perforation|Using deep learning to predict temporomandibular joint disc perforation based on magnetic resonance imaging]] |
 | [[kim-2023-treatment-tmj-osteoarthritis|Treatment of TMJ Osteoarthritis]] |
 | [[koole-2019-spray-stretch-technique-mouth-opening|Spray and stretch technique and its effects on mouth opening]] |
+| [[lesic-2023-bennett-angle-condylar-jaw-movements|Bennett Angle, Condylar and Jaw Movements in Asymptomatic Athletes with a History of a Blow to One Side of the Mandibula]] |
 | [[lin-2026-rapid-reduction-of-temporomandibular-joint|Rapid reduction of temporomandibular joint dislocation with a modified and optimized patient-guided technique: a retrospective case series]] |
 | [[liu-2026-monoblock-vs-twinblock-splint-addwr-rct|Effectiveness of a Novel Mono-Block Splint Versus a Twin-Block Splint for Anterior Disc Displacement With Reduction: A Randomised Controlled Trial]] |
 | [[ma-2022-condyle-position-chewing-side-preference-cbct|A comparative study of condyle position in temporomandibular disorder patients with chewing side preference using cone-beam computed tomography]] |
@@ -104,6 +105,7 @@ tags: [navigation, category-index, tmj]
 | [[martin-pintado-2014-spray-stretch-postneedling-soreness-rct|Effects of spray and stretch on postneedling soreness and sensitivity after dry needling of a latent myofascial trigger point]] |
 | [[matsunaga-2009-muscles-attaching-tmj-articular-disc|An anatomical study of the muscles that attach to the articular disc of the temporomandibular joint]] |
 | [[mauro-2024-tmj-management-whats-new-scoping|Temporomandibular Disorders Management—What's New? A Scoping Review]] |
+| [[mehl-2025-centers-of-rotation-terminal-hinge-axis-jaw-opening|Location of centers of rotation and existence of terminal hinge axes during jaw movements – a preliminary in vivo clarification]] |
 | [[menendez-torre-2023-dry-needling-vs-manual-therapy-tmd-nma|Effectiveness of deep dry needling versus manual therapy in the treatment of myofascial temporomandibular disorders: a systematic review and network meta-analysis]] |
 | [[michiels-2023-somatosensory-tinnitus-diagnosis-treatment|Somatosensory Tinnitus: Recent Developments in Diagnosis and Treatment]] |
 | [[millon-cruz-2024-mri-reliability-tmj-disc-perforation|Reliability of magnetic resonance for temporomandibular joint disc perforation: A 12 years retrospective study]] |
@@ -115,6 +117,8 @@ tags: [navigation, category-index, tmj]
 | [[ok-2026-lateral-pterygoid-maxillary-artery-classification|Anatomical relationship between the lateral pterygoid muscle and maxillary artery: Morphological classification and clinical implications]] |
 | [[okoje-2017-managing-temporomandibular-joint-dislocation-in|Managing Temporomandibular Joint Dislocation in Ibadan: A Review of 11 Cases]] |
 | [[orzeszek-2023-efficiency-occlusal-splint-therapy-orofacial|Efficiency of occlusal splint therapy on orofacial muscle pain reduction: a systematic review]] |
+| [[osama-2025-cbct-tmj-morphology-disc-displacement|Cone-Beam Computed Tomography as a Diagnostic Tool for TMJ Morphological Alterations in Disc Displacement]] |
+| [[paddenberg-schubert-2025-bilateral-real-time-mri-rotation-translation|Bilateral in vivo assessment of mandibular chewing dynamics using multi-slice real-time MRI: the rotation-translation-ratio in normal and displaced TMJ discs]] |
 | [[pal-2014-trends-management-myofascial-pain|Trends in management of myofacial pain]] |
 | [[park-2024-dextrose-prolotherapy-tmd|Efficacy of Dextrose Prolotherapy on Temporomandibular Disorder: A Retrospective Study]] |
 | [[patil-2026-role-electrolytes-muscle-pain-syndromes|The Role of Electrolytes in Muscle Pain Syndromes: A Systematic Review and Meta-Analysis With Implications for Temporomandibular Disorder]] |
@@ -124,6 +128,7 @@ tags: [navigation, category-index, tmj]
 | [[pigozzi-2021-quality-of-life-tmd-sr-ma|Quality of life in young and middle age adult temporomandibular disorders patients and asymptomatic subjects: a systematic review and meta-analysis]] |
 | [[prechel-2018-the-treatment-of-temporomandibular-joint|The Treatment of Temporomandibular Joint Dislocation]] |
 | [[radej-2023-condylar-displacement-malocclusion-cr-mip-sr|The Role of Maxillofacial Structure and Malocclusion on Condylar Displacement in Maximum Intercuspation and Centric Relation in Patients Seeking Orthodontic Treatment—A Scoping Review]] |
+| [[radke-2019-tmj-symptoms-reduce-chewing-amplitude|TMJ symptoms reduce chewing amplitude and velocity, and increase variability]] |
 | [[ralli-2017-somatosensory-tinnitus-current-evidence-future|Somatosensory tinnitus: Current evidence and future perspectives]] |
 | [[ravelo-2025-tmj-replacement-degenerative-disease-sr|TMJ Replacement in Degenerative Disease: A Systematic Review]] |
 | [[reis-2022-distribution-anxiety-depression-different-subtypes|Distribution of anxiety and depression among different subtypes of temporomandibular disorder: A systematic review and meta-analysis]] |
@@ -139,15 +144,18 @@ tags: [navigation, category-index, tmj]
 | [[stolbizer-2020-anterior-dislocation-of-the-temporomandibular|Anterior dislocation of the temporomandibular joint: a simplified non-traumatic manual technique]] |
 | [[tamimi-2025-radiographic-anatomy-temporomandibular-joint|Radiographic Anatomy of the Temporomandibular Joint]] |
 | [[tarhio-2023-causes-and-treatment-of-temporomandibular|Causes and treatment of temporomandibular luxation—a retrospective analysis of 260 patients]] |
+| [[taut-2024-condylar-parameters-and-mandibular-movement|Condylar Parameters and Mandibular Movement Patterns in Bruxers Using an Optical Jaw Tracking System]] |
 | [[tenorio-2026-ultrasonography-tmj-rheumatoid-arthritis-scoping-review|Mapping the evidence on ultrasonography for temporomandibular joint evaluation in rheumatoid arthritis: a scoping review]] |
 | [[tesch-2019-effectiveness-dry-needling-local-pressure|Effectiveness of dry needling on the local pressure pain threshold in patients with masticatory myofascial pain. Systematic review and preliminary clinical trial.]] |
 | [[tummings-2023-an-inexpensive-biomechanical-model-to|An Inexpensive Biomechanical Model to Help Teach and Learn Newer Mandible Reduction Techniques]] |
+| [[tuz-2022-suprahyoid-muscles-mouth-opening-inverse-dynamic-model|Effect of suprahyoid muscles on mouth opening with and without lateral pterygoid muscle: 3D inverse dynamic model analysis]] |
 | [[ustun-2024-dry-needling-cold-spray-stretching-rct|Comparison of Dry Needling and Cold-Spray-Stretching Treatments by Ultrasonography and Electrophysiology: Prospective, Randomized Controlled Trial]] |
 | [[valenzuela-fuenzalida-2026-arthrocentesis-vs-other-modalities-tmd-sr-ma|Effectiveness of arthrocentesis versus other therapeutic modalities in patients with temporomandibular disorders. Systematic review and meta-analysis.]] |
 | [[valesan-2021-tmd-prevalence-sr-ma|Prevalence of temporomandibular joint disorders: a systematic review and meta-analysis]] |
 | [[vazquez-delgado-2010-myofascial-pain-differential-diagnosis-treatment|Myofascial pain associated to trigger points: a literature review. Part 2: differential diagnosis and treatment]] |
 | [[wang-2024-tmj-ovd-elevation-occlusal-loss-rats|Influence on the temporomandibular joint induced by mandibular malpositioning caused by vertical dimension elevation and occlusal loss in adult rats]] |
 | [[wilkie-2022-temporomandibular-joint-anatomy-function-clinical|Temporomandibular joint anatomy, function and clinical relevance]] |
+| [[woodford-2020-measurement-normal-pathological-mandibular-kinematics|Measurement of normal and pathological mandibular and temporomandibular joint kinematics: A systematic review]] |
 | [[wu-2021-effectiveness-low-level-gallium-aluminium|Effectiveness of low-level gallium aluminium arsenide laser therapy for temporomandibular disorder with myofascial pain: A systemic review and meta-analysis]] |
 | [[yao-2023-chronic-tmd-pain-sr-nma-bmj|Management of chronic pain secondary to temporomandibular disorders: a systematic review and network meta-analysis of randomised trials]] |
 | [[young-2015-internal-derangements-tmj-anatomy-diagnosis-management|Internal derangements of the temporomandibular joint: A review of the anatomy, diagnosis, and management]] |
