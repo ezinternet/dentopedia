@@ -2,7 +2,7 @@
 title: "Apical Patency — Clinical Evidence & Decision Framework"
 authors: Synthesis (Damian Lee)
 year: 2026
-date: 2026-08-27
+date: 2026-12-19
 doi: N/A
 source: synthesis
 category: overviews
@@ -25,6 +25,7 @@ relations:
 > - **술후 통증과의 관계**: "개통성이 통증을 악화시킨다"는 전통적 우려는 최신 메타분석에서 지지되지 않음 — 오히려 통증 완화 가능성이 시사되나 개별 연구 간 상충.
 > - **CBCT의 역할**: 술전 CBCT가 MB2 근관 등 복잡 해부학 확인에 필수 → AP 달성 가능성 예측.
 > - **기구 선택**: NiTi + 왕복형 모터 키네마틱스가 활주로 형성 예측가능성 향상.
+> - **활주로(glide path) 근거 보강 (2026-12)**: Plotino 2020 SR(98편, 거의 전부 ex vivo) 메타분석 — glide path가 근단 변위(transportation) 감소(SMD −0.65), 엔진 구동이 수동보다 변위 적음(SMD −1.01); 단 임상 결과 지표 없는 실험실 근거라 AP 결과 근거가 아니라 기전 근거로 읽을 것. 시판 'glide path 파일' 상당수는 #10 수동 개척이 선행돼야 하는 preflaring 파일.
 > - **임상 bottom line**: AP는 장기 치유율 개선과 연관되므로 유지가 권장되나, 달성 실패가 항상 나쁜 결과를 의미하지는 않음 — 근거 기반의 노력 vs 강압 사이에서 "해부학적 개통성"을 목표로.
 
 ## Three-line Summary
@@ -95,6 +96,8 @@ Two umbrella reviews map the post-operative pain (POP) landscape that AP sits in
 
 Neither study below used patency as an endpoint; both address the glide path that AP confirmation depends on, so they are read here as mechanism-level support, not as AP outcome evidence.
 
+- **The pooled bench evidence agrees (added 2026-12).** [[endodontics/shaping/plotino-2020-influence-negotiation-glide-path-preflaring]] (terminology review + PROSPERO-registered SR, 98 studies, almost all ex vivo) meta-analysed transportation. A glide path reduced apical transportation (3D apical SMD −0.65, 95% CI −1.06 to −0.25), and automated glide paths transported less than hand ones (micro-CT apical SMD −1.01, 95% CI −1.56 to −0.46). Narratively, glide paths also reduced debris extrusion and shaping time, and coronal preflaring improved working-length accuracy. This moves the two single studies below from isolated findings to a pooled direction, but it does not change their evidence class. The base is still bench-only, there was no risk-of-bias assessment, and there were no clinical outcomes. The review also notes that most marketed "glide path files" are really preflaring files that need a manual #10 path first, which matches Decision Point 2: negotiate with a #10 K-file before any engine-driven glide path.
+
 - **Rotary glide path preserves canal geometry better than manual.** [[endodontics/shaping/aflaki-2020-glide-path-pathfile-scoutrace-cbct]] (ex vivo, n=51 mandibular molar mesiobuccal canals, 25–45° curvature, pre/post CBCT in natural dentin) found manual stainless-steel K-files produced significantly greater canal transportation at 3 mm and 9 mm from the apex than either PathFile or Scout RaCe (p<0.05); the two rotary systems were statistically equivalent to each other. Transportation in the apical 3 mm is precisely what converts Anatomical Patency into a transported foramen — which is the geometric argument for a rotary glide path in curved canals *before* AP is confirmed.
 - **Every glide path technique extrudes — apical insult is not unique to patency.** [[endodontics/shaping/pui-yii-2021-glide-path-apical-bacteria-extrusion]] (ex vivo, single-rooted teeth inoculated with *E. faecalis*; manual K-file vs One G continuous rotary vs WaveOne Gold Glider reciprocation) measured apical bacterial extrusion in **all three** kinematics. The biological cost is therefore already incurred at the glide-path stage regardless of technique, which reframes the classical objection to AP: apical extrusion is a property of instrumentation itself, not a penalty unique to keeping the canal patent. Limits: single species, single-rooted teeth, no in vivo flare-up endpoint.
 
@@ -133,5 +136,6 @@ Neither study below used patency as an endpoint; both address the glide path tha
 - [[endodontics/shaping/pui-yii-2021-glide-path-apical-bacteria-extrusion]] — apical extrusion during glide path preparation (AP vs no-AP context)
 - [[endodontics/zamparini-2026-postop-pain-endodontic-instrumentation-irrigation-obturation-umbrella]] — umbrella review (25 SR+MA): POP drivers are irrigation-side, not shaping-side
 - [[endodontics/shaping/abraham-2025-instrumentation-kinematics-postendodontic-pain-umbrella]] — instrumentation kinematics and post-endodontic pain (AP-adjacent)
+- [[endodontics/shaping/plotino-2020-influence-negotiation-glide-path-preflaring]] — SR (98 studies, ex vivo): glide path reduces apical transportation; automated < hand; preflaring improves WL accuracy (sr, 2020)
 - [[endodontics/anatomy/bai-2026-accessory-canal-distribution-root-end-resection-sr-ma]] — SR+MA on accessory canal distribution and its implications for root-end resection adequacy; anatomical patency context (sr+ma, 2026)
 - [[overviews/eal-working-length-protocol]] — working length determination; AP is a companion concept
