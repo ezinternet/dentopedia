@@ -3,6 +3,7 @@ title: "Relationship Between Sagittal Root Position and Alveolar Wall Thickness 
 authors: Daniel Alonso Kim Espinoza-Espinoza, Nelly María García-Madueño, Julissa Amparo Dulanto-Vargas, Fiorella Estefanie Lamas-Castillo, Kilder Maynor Carranza-Samanez, Christian Alexander Loo
 year: 2023
 doi: 10.11607/prd.6854
+pmid: "37819848"
 category: [immediate-implant]
 pdf_path: /Users/oracleneo/llm-wiki/papers/espinoza-espinoza-2023-srp-alveolar-wall-thickness-peruvian.pdf
 pdf_filename: espinoza-espinoza-2023-srp-alveolar-wall-thickness-peruvian.pdf
@@ -39,7 +40,7 @@ Adds another non-Caucasian population dataset to the SRP/AWT literature, useful 
 Retrospective CBCT analysis. SRP classified per Kan. AWT measured facially and palatally at standard apicocoronal levels.
 
 ## 4. Key Results and Benchmarks
-Population-specific distributions of Kan classes and AWT values reported. Class I dominant; facial AWT trends towards thin.
+102 CBCT images (60 F / 42 M). SRP distribution: Class I 76.6%, II 11.3%, III 0.8%, IV 11.3% (per-tooth values not available; abstract only in the wiki copy). AWT order, thickest to thinnest: palatal apical > palatal mid-root > palatal coronal > facial coronal > facial mid-root > facial apical. AWT was thickest in Class II, then Class I and III, and thinnest in Class IV at all sites (P < .05). Higher AWT was associated with Class I in central incisors, Class II in canines and men, and Class IV in central incisors and canines.
 
 ## 5. Limitations and Future Work
 Cross-sectional; single-center; no outcome data.
