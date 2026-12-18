@@ -2829,6 +2829,14 @@ tags: []
 - [[tmj/hoppe-2026-peri-and-intraarticular-injections-with]] — Hoppe 2026 · 매핑 리뷰 · 악관절 탈구 주사 치료 (5편): ABI(관절강내+관절주변)·50%덱스트로스·sodium morrhuate 3가지만 근거, 방법론 질 전반 낮음
 - [[tmj/tummings-2023-an-inexpensive-biomechanical-model-to]] — Tummings 2023 · 기술문 · 수동복원 교육용 저비용 생역학 모델($67): 손목축법·외인법 실습 훈련 가능; 임상 성과 검증 없음
 - [[tmj/neff-2021-the-estmjs-european-society-of]] — Neff 2021 · ESTMJS 국제 합의 권고안 · 수정 델파이법 12개국 전문가 22명, 230편 문헌 기반 24개 권고: 히포크라테스법 우선·외사선 엄지 거치; 재발성은 ABI(LoE Ib)→BTX(허가외 잠재 적응증)→수술; GoR A 단 1개(비수술 먼저). 손목축법은 LoE Ib에도 학회 경험 부족으로 미채택
+- [[tmj/mehl-2025-centers-of-rotation-terminal-hinge-axis-jaw-opening]] — 건강인 8명 광학추적+CBCT: 개구 회전중심 (CoR) 과두 하방 32.4±7.4 mm·후방 0.2 mm, 회전 10°당 과두 이동 5.51 mm, 초기 10 mm 개구에 순수 회전 없음(전례 ≥3 mm 이동) → 종말 접번축 (THA)·"전반 회전" 모델 반박 (예비연구)
+- [[tmj/paddenberg-schubert-2025-bilateral-real-time-mri-rotation-translation]] — 양측 다절편 실시간 MRI(3T, 55.6 ms, n=19): 무부하 개구 시 과두 회전·활주 결합 운동(평균 26.3°, 전후 14.3 mm, 상하 5.5 mm), 음식 경도 영향 거의 없음, 비정복성 전방 원판변위(antDDwoR)는 반대측 저작 시 궤적 일탈 확대 (초록만)
+- [[tmj/taut-2024-condylar-parameters-and-mandibular-movement]] — Tăut 2024 · 이갈이 20 vs 대조 20 광학 하악추적(Modjaw, 과두 5 mm 변위): 시상과두경사(SCI) 대조 우 49°(중앙값)/좌 50.6±5.06°, 베넷각(BA) 대조 우 9.2±4°/좌 9±4.03° — 군간 차이 없음(p≥0.2), 재현성 ICC 0.85–0.93; 모의 편심 이갈이 면적은 이갈이군이 훨씬 큼(p<0.0001)
+- [[tmj/lesic-2023-bennett-angle-condylar-jaw-movements]] — 무증상 운동선수 132명 ARCUSdigma II: 대조군 좌우 베넷각 (Bennett angle) 차이 0.52° vs 편측 하악 타격 병력군 좌우 차이 14.55°(우)·15.61°(좌), 타격 측 각이 작고 반대측은 큼
+- [[tmj/tuz-2022-suprahyoid-muscles-mouth-opening-inverse-dynamic-model]] — Tüz 2022 · 3D 역동역학 악골 모델(초록만): 외측익돌근 (LPM) 없을 때 개구량 추정 36.8 mm; 설골하근 기여는 설골 위치 의존
+- [[tmj/radke-2019-tmj-symptoms-reduce-chewing-amplitude]] — 측두하악관절 내장증(ID) 30명 vs 대조군 껌 저작 추적: ID군 개구량·속도 감소(p<0.05), 평균 저작주기 0.929 s vs 0.751 s·변동성 증가 (초록만)
+- [[tmj/osama-2025-cbct-tmj-morphology-disc-displacement]] — 294관절 CBCT: 정상·DDR·DDWR 관절강·하악와·관절융기 비교 — 관절융기 경사 52.4° / 49.1° / 46.0°(p<.001), DDWR에서 하악와 낮고 평평한 하악과 우세
+- [[tmj/woodford-2020-measurement-normal-pathological-mandibular-kinematics]] — 하악·측두하악관절 6자유도 운동 측정법(축선기록·초음파·자기/광학 추적·4D CT) 109편 체계적 고찰 (초록만)
 
 ## 보툴리눔 톡신 — 약물 (Botulinum Toxin / BTX-A)
 - [[botulinum-toxin/dastoor-2007-botulinum-toxin-facial-macroesthetics-review]] — Dastoor 2007 · review · 안면 거시심미를 위한 보툴리눔 톡신: 근육 과기능 주름에만 반응 (초록만)
@@ -3576,6 +3584,7 @@ tags: []
 - [[radiology/mri/grover-2015-mri-principles-techniques-lessons-clinicians]] — Grover 2015 (narrative-review): 임상 독자용 MRI 물리·기법 — Larmor 공식(ν₀=γB₀), T1/T2 이완(물/CSF T1 3000–5000 ms vs 지방 260 ms), 병렬영상(SENSE), DTI(ADC·FA), MRS 화학이동 — 치과 MRI 판독의 물리 토대
 - [[radiology/mri/vassiliou-2018-mri-physics-basics-cardiologist]] — Vassiliou 2018 (narrative-review): MRI 물리 기초 — 라모르 주파수(γ 42.6 MHz/T, 1.5 T→63.9 MHz), T1(63% 회복)/T2(37% 감쇠)/T2*, 주파수·위상 인코딩, 시퀀스(TSE/GE/SSFP·LGE·T1/T2 mapping) — 치과 MRI 해석의 기반 지식
 - [[radiology/mri/van-der-heide-2019-mri-basics-for-radiation-oncologists]] — Van der Heide 2019 (narrative-review): 경사자계 비선형성 왜곡 최대 ~1 cm, RT 정확 시퀀스 기하왜곡 <2 mm(정위 <1 mm), water-fat shift 3.4 ppm(0.5–2 px), 금속 인공물 3 T에서 큼 — 진단용 영상 검증 전 contouring 금지 원칙
+- [[radiology/mri/krohn-2019-multi-slice-real-time-mri-tmj-dynamics]] — 3T 방사형 FLASH+NLINV 다단면(2/3/4) 실시간 MRI로 측두하악관절 원판·과두 운동 동시 촬영, T1 역상 대비·6 mm 두께가 최적 (초록만)
 
 <!-- BATCH INGEST 2026-09-19: 루트 PDF 일괄 인제스트 — 파노라마 화질·자세오류 6편 + CBCT 기술총론 1편 -->
 ### radiology (added 2026-09-19, batch root — panoramic quality 6편 + CBCT physics)
