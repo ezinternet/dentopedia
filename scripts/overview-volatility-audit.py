@@ -11,7 +11,7 @@ LLM Wiki — Overview Volatility Index (OVI). SIGNAL, 절대 block하지 않는�
 overview 단위로 롤업하고 하나의 축으로 정렬한다. 유일한 신규 신호는 ①(근거 이탈)이다.
 
 성분 (각 0~1 정규화 후 가중합 × 100):
-  ① churn      0.30  마지막 thesis 편집 이후 source_papers에 추가된 논문 수
+  ① churn      0.30  마지막 thesis 편집 이후 추가된 distinct 논문 stem 수 (overview 상호링크 제외)
                      → 종합이 자기 근거 기반보다 뒤처진 정도. 가장 직접적인 신호.
   ② age        0.20  thesis 최종수정 후 경과일 (wikilink-only 커밋 제외)
   ③ contention 0.20  구성 논문 사이의 contradicts(×2)·refines(×1) 엣지 수
@@ -103,10 +103,36 @@ def _load_staleness_module():
 _OTS = _load_staleness_module()
 is_wikilink_only_change_line = _OTS.is_wikilink_only_change_line
 
-# source_papers YAML 리스트 항목 / Related Papers wikilink bullet
+# source_papers YAML 리스트 항목 / Related Papers wikilink bullet.
+# group(1)=wikilink target, group(2)=frontmatter 경로 토큰. 논문 판정·stem 추출은 paper_stem().
 SOURCE_PAPER_LINE_RE = re.compile(
-    r"^\s*-\s+(?:\[\[[^\]]+\]\]|[a-z][\w./-]*)\s*(?:[—:\-]\s*.*)?$"
+    r"^\s*-\s+(?:\[\[([^\]|#]+)[^\]]*\]\]|([a-z][\w./-]*))\s*(?:[—:\-]\s*.*)?$"
 )
+
+
+def paper_stem(line: str) -> str | None:
+    """논문 한 줄이면 그 stem, 아니면 None.
+
+    2026-12-18 수기 점검(4편)에서 churn 결함 2개가 나왔다:
+      - overview 상호링크(`- [[overviews/x]] — ...`)가 논문으로 셌다
+        (invisalign-itero d3d30f250 → 3, mandibular-anesthesia a3a62b6f8 → 1, 실제 논문 0).
+      - 한 커밋이 같은 논문을 frontmatter `source_papers:`와 본문 bullet에 같이 넣으면 2로 셌다
+        (miniscrew-stability 0037ece84 → 2, 실제 marinelli-2025 1편).
+    그래서 overviews/ 대상은 버리고, 호출부는 stem 집합으로 중복을 없앤다.
+    frontmatter 쪽은 경로(`/` 포함)만 인정 — `- type: extends` 같은 relations YAML 키를 거른다.
+    """
+    m = SOURCE_PAPER_LINE_RE.match(line)
+    if not m:
+        return None
+    target = (m.group(1) or "").strip()
+    if not target:
+        target = m.group(2) or ""
+        if "/" not in target:
+            return None
+    target = target.removeprefix("wiki/").removesuffix(".md").strip("/")
+    if not target or target.startswith("overviews/"):
+        return None
+    return target.rsplit("/", 1)[-1]
 
 
 # ---- frontmatter 파싱 (경량 — pyyaml 의존 없이 필요한 필드만) ----------------
@@ -266,14 +292,17 @@ def analyze_history(diffs: list[tuple[datetime, str]]) -> tuple[datetime | None,
     """(마지막 thesis 편집일, 그 이후 순증한 source_paper 수).
 
     커밋은 최신순. 최신부터 훑다가 첫 thesis 커밋을 만나면 거기서 멈춘다.
-    그 전까지 지나온 wikilink-only 커밋들의 논문 순증(added − removed)이 churn.
-    경로 rename은 added ≈ removed → 순증 0 → churn 불변.
+    그 전까지 지나온 wikilink-only 커밋들의 논문 순증(distinct stem 기준 added − removed)이 churn
+    (overviews/ 상호링크 제외, 한 커밋 안 frontmatter·본문 중복은 1편).
+    경로·stem rename은 added ≈ removed → 순증 0 → churn 불변.
     """
     churn = 0
     for dt, diff, is_bulk in diffs:
         if is_bulk:
             continue        # 정비 커밋: thesis 판정에서도, churn 집계에서도 제외
-        added_body, added_papers, removed_papers, nontrivial = 0, 0, 0, 0
+        added_body, nontrivial = 0, 0
+        added_papers: set[str] = set()      # stem 단위 — frontmatter 경로 + 본문 bullet 중복 제거
+        removed_papers: set[str] = set()
         in_hunk = False
         for raw in diff.splitlines():
             if raw.startswith("@@"):
@@ -286,19 +315,21 @@ def analyze_history(diffs: list[tuple[datetime, str]]) -> tuple[datetime | None,
                 added_body += 1
                 if not is_wikilink_only_change_line(body):
                     nontrivial += 1
-                elif SOURCE_PAPER_LINE_RE.match(body):
-                    added_papers += 1
+                elif (stem := paper_stem(body)):
+                    added_papers.add(stem)
             elif raw.startswith("-"):
                 body = raw[1:]
                 if not is_wikilink_only_change_line(body):
                     nontrivial += 1
-                elif SOURCE_PAPER_LINE_RE.match(body):
-                    removed_papers += 1
+                elif (stem := paper_stem(body)):
+                    removed_papers.add(stem)
         if added_body == 0 and nontrivial == 0:
             continue
         if nontrivial > 0:
             return (dt, churn)          # 최초로 만난 thesis 커밋 = 마지막 thesis 편집
-        churn += max(0, added_papers - removed_papers)
+        # 순증 = distinct stem 개수 차. 차집합(added − removed)을 쓰면 stem 자체가 바뀌는
+        # 저자명·연도 rename(예: radiology 858f3b08d, transcrestal ddd2bcc08)이 새 논문으로 잡힌다.
+        churn += max(0, len(added_papers) - len(removed_papers))
     return (None, churn)                # thesis 커밋 없음 (파일 생성 커밋만 등)
 
 
