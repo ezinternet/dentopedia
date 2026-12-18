@@ -4,6 +4,7 @@ authors: Daniel Alonso Kim Espinoza-Espinoza, Nelly María García-Madueño, Jul
 year: 2023
 date: 2023-10-12
 doi: 10.11607/prd.6854
+pmid: "37819848"
 source: espinoza-espinoza-2023-srp-alveolar-wall-thickness-peruvian.md
 category: [immediate-implant/anatomic-assessment]
 evidence_level: cross-sectional
@@ -14,7 +15,7 @@ tags: []
 ---
 
 ## Three-line Summary
-Retrospective cross-sectional CBCT study in a Peruvian population (Pract Periodontics Aesthet Dent 2023) mapping the relationship between Kan-class sagittal root position (SRP) and facial/palatal alveolar wall thickness (AWT) in maxillary anterior teeth.
+Retrospective cross-sectional CBCT study in a Peruvian population (Int J Periodontics Restorative Dent 2025;45(1):96–105; epub 2023) mapping the relationship between Kan-class sagittal root position (SRP) and facial/palatal alveolar wall thickness (AWT) in maxillary anterior teeth.
 
 Kan Class I was dominant; facial AWT trended thin, consistent with other populations, adding a Latin American non-Caucasian reference dataset for pre-implant CBCT planning.
 
@@ -37,7 +38,7 @@ Adds another non-Caucasian population dataset to the SRP/AWT literature, useful 
 Retrospective CBCT analysis. SRP classified per Kan. AWT measured facially and palatally at standard apicocoronal levels.
 
 ## Results
-Population-specific distributions of Kan classes and AWT values reported. Class I dominant; facial AWT trends towards thin.
+102 CBCT images (60 F / 42 M). SRP distribution: Class I 76.6%, II 11.3%, III 0.8%, IV 11.3% (per-tooth values not available; abstract only in the wiki copy). AWT order, thickest to thinnest: palatal apical > palatal mid-root > palatal coronal > facial coronal > facial mid-root > facial apical. AWT was thickest in Class II, then Class I and III, and thinnest in Class IV at all sites (P < .05). Higher AWT was associated with Class I in central incisors, Class II in canines and men, and Class IV in central incisors and canines.
 
 ## Limitations
 Cross-sectional; single-center; no outcome data.
