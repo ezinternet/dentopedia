@@ -39,7 +39,25 @@ One of the few datasets that explicitly applies SRP classification to mandibular
 Retrospective CBCT review. SRP class and root-to-bone angulation measured for maxillary and mandibular anterior teeth.
 
 ## 4. Key Results and Benchmarks
-Prevalence distributions reported for both arches. Mandibular anterior teeth often show distinct patterns vs maxillary, with implications for trajectory planning.
+100 patients (48 M / 52 F, mean age 34.69), 1,200 teeth (600 maxillary, 600 mandibular; 100 per tooth). SRP frequencies by tooth (Table 2–3, %):
+
+| Tooth | 13 | 12 | 11 | 21 | 22 | 23 |
+|---|---|---|---|---|---|---|
+| Class I | 63 | 69 | 90 | 85 | 76 | 84 |
+| Class II | 35 | 29 | 10 | 15 | 22 | 14 |
+| Class III | 0 | 1 | 0 | 0 | 0 | 0 |
+| Class IV | 2 | 1 | 0 | 0 | 2 | 2 |
+
+Maxillary mean of the six teeth (computed): Class I 77.8%, II 20.8%, III 0.2%, IV 1.2%. Buccal-type subtype III (apex angled buccally, not covered by bone along the long axis) dominated in the maxilla (61–87%).
+
+| Tooth | 33 | 32 | 31 | 41 | 42 | 43 |
+|---|---|---|---|---|---|---|
+| Class I | 7 | 5 | 2 | 3 | 1 | 10 |
+| Class II | 10 | 7 | 3 | 8 | 5 | 13 |
+| Class III | 7 | 4 | 1 | 2 | 2 | 3 |
+| Class IV | 76 | 84 | 94 | 87 | 92 | 74 |
+
+Mandibular anterior roots mostly engage both cortical plates (Class IV 74–94%), the reverse of the maxilla. Compared with Kan 2011, maxillary Class II is about 3× higher and Class IV about 10× lower.
 
 ## 5. Limitations and Future Work
 Cross-sectional anatomy-only; single population.
