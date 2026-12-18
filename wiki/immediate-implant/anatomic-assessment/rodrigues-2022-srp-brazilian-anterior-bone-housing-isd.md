@@ -4,6 +4,7 @@ authors: Diogo Moreira Rodrigues, Rodrigo Lima Petersen, Caroline Montez, Eliane
 year: 2022
 date: 2022-06-01
 doi: 10.5624/isd.20210226
+pmid: "35387099"
 source: rodrigues-2022-srp-brazilian-anterior-bone-housing-isd.md
 category: [immediate-implant/anatomic-assessment]
 evidence_level: cross-sectional
@@ -36,10 +37,10 @@ Cross-sectional CBCT study of 420 maxillary anterior teeth in 70 Brazilian patie
 Brazilian-population SRP distribution data complementing Kan 2011 — notably higher Class IV prevalence, indicating need for individualized planning.
 
 ## Methodology
-Retrospective CBCT review of 70 patients. Kan I–IV classification for each maxillary anterior tooth.
+Cross-sectional CBCT study of 70 patients (420 teeth). Kan I–IV classification for each maxillary anterior tooth.
 
 ## Results
-Class I 65.2%, II 9.3%, III 0.7%, IV 24.8%. Sex not associated (p=0.307); age distribution differed across classes (p=0.004).
+Class I 274 (65.2%), II 39 (9.3%), III 3 (0.7%), IV 104 (24.8%) of 420 teeth. Sex not associated (p=0.307); age distribution differed across classes (p=0.004). Sample was young (35 M / 35 F, mean age 25.2 ± 5.9) and is the same cohort analysed for periodontal phenotype in [[immediate-implant/anatomic-assessment/rodrigues-2022-srp-periodontal-phenotype-anterior-maxillary]].
 
 ## Limitations
 Cross-sectional; single-center; younger-skewed cohort.
