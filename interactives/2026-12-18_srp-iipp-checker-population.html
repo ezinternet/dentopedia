@@ -1,0 +1,222 @@
+<!--
+---
+title: "SRP(Kan Class I–IV) 즉시식립 적합성 체커 · 인종별 SRP 분포 비교"
+type: interactive
+date: 2026-12-18
+status: done
+agenda: agenda/2026-12-18_srp-iipp-checker-population.md
+category: immediate-implant/anatomic-assessment
+source_wiki:
+  - wiki/immediate-implant/anatomic-assessment/kan-2011-sagittal-root-position-immediate-implant-anterior.md
+  - wiki/immediate-implant/anatomic-assessment/kong-2020-srp-maxillary-anterior-korean-population.md
+  - wiki/immediate-implant/anatomic-assessment/habib-2024-srp-decision-making-immediate-implant-cbct.md
+  - wiki/immediate-implant/anatomic-assessment/petaibunlue-2019-anterior-arch-root-position-angulation.md
+  - wiki/immediate-implant/anatomic-assessment/abdul-2024-srp-maxillary-mandibular-anterior-cbct.md
+  - wiki/immediate-implant/anatomic-assessment/rodrigues-2022-srp-brazilian-anterior-bone-housing-isd.md
+  - wiki/immediate-implant/anatomic-assessment/espinoza-espinoza-2023-srp-alveolar-wall-thickness-peruvian.md
+note: "분포 수치는 각 논문 PDF 표/초록에서 확인(2026-12-18). Abdul 2024 치종별 값은 좌우 치아 평균. 판정 문구는 Kan 2011 Discussion 기준."
+---
+-->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SRP 즉시식립 체커 · 인종별 분포</title>
+<script>
+const PAGE_VERSION = '20261218-v2';
+const _VK = 'srp_iipp_checker_population_ver';
+const _HK = 'srp_iipp_checker_population_hidden';
+try {
+  const sv = localStorage.getItem(_VK);
+  if (sv && sv !== PAGE_VERSION) { localStorage.setItem(_VK, PAGE_VERSION); location.reload(true); }
+  else localStorage.setItem(_VK, PAGE_VERSION);
+} catch(e) {}
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) {
+    try { localStorage.setItem(_HK, Date.now()); } catch(e) {}
+  } else {
+    try {
+      const ht = parseInt(localStorage.getItem(_HK) || '0');
+      if (ht && (Date.now() - ht) > 30 * 60 * 1000) {
+        localStorage.setItem(_HK, '0');
+        location.reload(true);
+      }
+    } catch(e) {}
+  }
+});
+</script>
+<style>
+  :root{
+    --bg:#f5ecd9; --ink:#1a1a1a; --muted:#6b6b6b; --grid:#c9bfa8; --card:#fbf4e2;
+    --k1:#5f8f5a; --k2:#c89e3a; --k3:#d97d52; --k4:#a8443a;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;padding:28px;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Pretendard","Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;}
+  .card{background:var(--card);border-radius:18px;padding:26px 34px 24px;max-width:1080px;margin:0 auto;}
+  h1{font-size:20px;font-weight:600;margin:0 0 3px;letter-spacing:-.01em;}
+  .subtitle{color:var(--muted);font-size:14px;margin-bottom:16px;}
+  .tabs{display:flex;gap:6px;margin-bottom:18px;flex-wrap:wrap;}
+  .tab,.chip{font-size:15px;padding:7px 14px;border:1px solid var(--grid);background:transparent;border-radius:999px;
+    cursor:pointer;color:var(--muted);font-family:inherit;transition:all .15s;}
+  .tab:not(.active):hover,.chip:not(.active):hover{border-color:var(--ink);color:var(--ink);}
+  .tab.active,.chip.active{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600;}
+  .panel{display:none;} .panel.active{display:block;}
+  .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:12px;}
+  .row .lab{font-size:14px;color:var(--muted);width:72px;}
+  .classbtn{display:flex;flex-direction:column;align-items:flex-start;text-align:left;border-radius:12px;padding:10px 14px;
+    min-width:200px;flex:1;border:1px solid var(--grid);background:transparent;cursor:pointer;font-family:inherit;color:var(--ink);}
+  .classbtn b{font-size:15px;} .classbtn span{font-size:13px;color:var(--muted);margin-top:2px;}
+  .classbtn.active{border-width:2px;background:#fff8e8;}
+  .verdict{margin-top:18px;border-radius:14px;padding:18px 22px;background:#fff8e8;border-left:6px solid var(--k1);}
+  .verdict h2{margin:0 0 6px;font-size:19px;}
+  .verdict .why{font-size:15px;line-height:1.6;margin:0 0 12px;}
+  .verdict ul{margin:0;padding-left:20px;font-size:15px;line-height:1.65;}
+  .prev{margin-top:14px;font-size:14px;color:var(--muted);line-height:1.6;}
+  .prev b{color:var(--ink);font-feature-settings:"tnum";}
+  .legend{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;margin:4px 0 10px;}
+  .legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;}
+  svg{display:block;width:100%;height:auto;overflow:visible;}
+  .ylab{font-size:13.5px;fill:var(--ink);} .ysub{font-size:12px;fill:var(--muted);}
+  .seg{cursor:pointer;transition:opacity .12s;} .seg:hover{opacity:.82;}
+  .seglab{font-size:12.5px;fill:#fff;font-weight:600;pointer-events:none;font-feature-settings:"tnum";}
+  .axis text{font-size:12px;fill:var(--muted);} .axis line{stroke:var(--grid);}
+  #tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:7px 10px;border-radius:8px;
+    opacity:0;transition:opacity .1s;line-height:1.45;z-index:9;max-width:280px;}
+  .foot{font-size:12.5px;color:var(--muted);margin-top:16px;line-height:1.6;border-top:1px solid var(--grid);padding-top:10px;}
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>상악 전치 SRP(Kan Class I–IV)와 즉시식립</h1>
+  <div class="subtitle">Kan 2011 분류 기준 IIPP 적합성 판정 · 인종별 SRP 분포 비교</div>
+  <div class="tabs">
+    <button class="tab active" data-p="p1">① IIPP 적합성 체커</button>
+    <button class="tab" data-p="p2">② 인종별 SRP 분포</button>
+  </div>
+
+  <!-- PANEL 1 -->
+  <div class="panel active" id="p1">
+    <div class="row"><span class="lab">치아</span>
+      <button class="chip active" data-tooth="central">중절치</button>
+      <button class="chip" data-tooth="lateral">측절치</button>
+      <button class="chip" data-tooth="canine">견치</button>
+    </div>
+    <div class="row" id="classRow"></div>
+    <div class="verdict" id="verdict"></div>
+    <div class="prev" id="prev"></div>
+  </div>
+
+  <!-- PANEL 2 -->
+  <div class="panel" id="p2">
+    <div class="row"><span class="lab">보기</span>
+      <button class="chip active" data-view="overall">전체</button>
+      <button class="chip" data-view="central">중절치</button>
+      <button class="chip" data-view="lateral">측절치</button>
+      <button class="chip" data-view="canine">견치</button>
+    </div>
+    <div class="legend" id="legend"></div>
+    <svg id="chart"></svg>
+    <div class="prev" id="note2"></div>
+  </div>
+
+  <div class="foot">
+    판정과 임상 포인트는 Kan et al. 2011(Int J Oral Maxillofac Implants 26:873–876, PMID 21841998) Discussion 기준입니다. 분포 수치는 각 논문 표와 초록에서 확인했습니다.
+    Abdul 2024의 치종별 값은 좌우 평균입니다. Petaibunlue 2019는 제1소구치를 빼고 견치-견치만 다시 계산했고, 측절치 Class I은 표의 오타(160)를 비율에 맞춰 165로 보정했습니다. Rodrigues 2022는 같은 코호트로 두 편이 나와 한 줄만 표시합니다. Espinoza-Espinoza 2023은 초록만 있어 치종별 값이 없습니다. 이 도구는 해부학적 분류만 반영하며, 연조직 표현형·순측골 두께·감염 여부 같은 다른 조건을 대신하지 않습니다.
+  </div>
+</div>
+<div id="tip"></div>
+
+<script>
+const COL={1:'var(--k1)',2:'var(--k2)',3:'var(--k3)',4:'var(--k4)'};
+const CLS={
+  1:{name:'Class I',def:'치근이 순측 피질골에 붙어 있음',verdict:'IIPP 적합',
+     why:'구개측에 골이 충분해 구개측 골에 걸어 초기 고정을 얻을 수 있습니다. 순측 골은 건드리지 않고 남깁니다.',
+     pts:['구개측 벽에 걸고, 근첨 너머 약 4–5 mm 골까지 고정을 확보합니다.','임플란트와 순측 벽 사이 gap에 골이식재를 채워 수직·수평 윤곽을 유지합니다.','Class I이라도 순측 골은 대개 얇습니다(Habib 2024: 평균 0.5–0.9 mm). 연조직 보강 필요성을 함께 평가합니다.']},
+  2:{name:'Class II',def:'치근이 중앙에 있고, 근단 1/3에서 어느 피질골에도 닿지 않음',verdict:'까다로움 · 추가 평가 필요',
+     why:'순측과 구개측 모두 Class I·III보다 골이 적습니다. 천공은 피할 수 있어도 초기 고정이 부족할 수 있습니다.',
+     pts:['고정은 주로 근첨 너머 골에 달려 있으므로, 발치와 근첨 하방 골 높이를 CBCT로 엄밀히 평가합니다.','치근이 길수록 근첨 하방 골이 줄어 쓸 수 있는 임플란트 길이가 제한됩니다.','고정이 불확실하면 즉시 보철을 미루거나 지연 식립으로 전환할 계획을 세워 둡니다.']},
+  3:{name:'Class III',def:'치근이 구개측 피질골에 붙어 있음',verdict:'까다로움 · 드묾',
+     why:'순측 골에 걸어 고정을 얻어야 합니다. 순측 골은 해면골 성분이 많아 리모델링 중 흡수되기 쉽습니다.',
+     pts:['상악 기저부 순측 함몰(concavity)이 있으면 순측으로 걸 때 천공 위험이 있습니다. 단면을 확인합니다.','순측 골 흡수에 대비해 윤곽 보강을 고려합니다.','매우 드뭅니다(Kan 0.7%). 단면 판독을 재확인할 가치가 있습니다.']},
+  4:{name:'Class IV',def:'치근 2/3 이상이 순측·구개측 피질골 양쪽에 닿음',verdict:'IIPP 금기 (저자 판단)',
+     why:'치근이 치조골 대부분을 차지하고 기저부가 좁은(pedunculated) 경우가 많아, 발치 후 고정을 얻을 골이 부족합니다.',
+     pts:['식립 전 경조직·연조직 증대술을 먼저 시행합니다(단계적 접근).','측절치·견치에서 중절치보다 약 2배 흔합니다(Kan: 14%·13% vs 8%). 이 부위는 CBCT를 반드시 확인합니다.','판독 시 Class I과 헷갈리기 쉽습니다(Kan 판독 불일치 8건 중 7건이 I vs IV).']}
+};
+// Kan 2011 Table 1 + Habib 2024 Table 1 + Abdul 2024 (maxillary, L/R mean)
+const BYTOOTH={
+  kan:{central:[86.5,5,0.5,8],lateral:[76,8.5,1.5,14],canine:[81,6,0,13]},
+  habib:{central:[83.8,10,0,6.3],lateral:[75,12.5,1.3,11.3],canine:[86.3,11.3,0,2.5]},
+  abdul:{central:[87.5,12.5,0,0],lateral:[72.5,25.5,0.5,1.5],canine:[73.5,24.5,0,2]},
+  peta:{central:[79.6,20.4,0,0],lateral:[84.2,5.1,0,10.7],canine:[99,0.5,0,0.5]}
+};
+const POPS=[
+  {id:'kan',name:'Kan 2011',sub:'미국 · 600치/100명',overall:[81.1,6.5,0.7,11.7]},
+  {id:'kong',name:'Kong 2020',sub:'한국 · 120명',overall:[81.1,10.3,1.9,6.7]},
+  {id:'habib',name:'Habib 2024',sub:'파키스탄 · 240치/40명',overall:[81.7,11.3,0.4,6.7]},
+  {id:'peta',name:'Petaibunlue 2019',sub:'태국 · 견치-견치 588치/98명',overall:[87.6,8.7,0,3.7]},
+  {id:'abdul',name:'Abdul 2024',sub:'이라크(쿠르드) · 상악 600치/100명',overall:[77.8,20.8,0.2,1.2]},
+  {id:'esp',name:'Espinoza 2023',sub:'페루 · CBCT 102건',overall:[76.6,11.3,0.8,11.3]},
+  {id:'rod',name:'Rodrigues 2022',sub:'브라질 · 420치/70명',overall:[65.2,9.3,0.7,24.8]}
+];
+const TOOTHKO={central:'중절치',lateral:'측절치',canine:'견치'};
+let tooth='central', cls=1, view='overall';
+
+// tabs
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===b));
+  document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('active',p.id===b.dataset.p));
+  if(b.dataset.p==='p2') drawChart();
+});
+// panel 1
+const classRow=document.getElementById('classRow');
+[1,2,3,4].forEach(k=>{
+  const b=document.createElement('button'); b.className='classbtn'; b.dataset.k=k;
+  b.innerHTML=`<b style="color:${COL[k]}">${CLS[k].name}</b><span>${CLS[k].def}</span>`;
+  b.onclick=()=>{cls=k;renderP1();}; classRow.appendChild(b);
+});
+document.querySelectorAll('[data-tooth]').forEach(b=>b.onclick=()=>{tooth=b.dataset.tooth;renderP1();});
+function renderP1(){
+  document.querySelectorAll('[data-tooth]').forEach(b=>b.classList.toggle('active',b.dataset.tooth===tooth));
+  document.querySelectorAll('.classbtn').forEach(b=>{const on=+b.dataset.k===cls;b.classList.toggle('active',on);b.style.borderColor=on?COL[b.dataset.k]:'';});
+  const c=CLS[cls], v=document.getElementById('verdict');
+  v.style.borderLeftColor=COL[cls];
+  v.innerHTML=`<h2 style="color:${COL[cls]}">${c.name} — ${c.verdict}</h2><p class="why">${c.why}</p><ul>${c.pts.map(p=>`<li>${p}</li>`).join('')}</ul>`;
+  const i=cls-1, t=TOOTHKO[tooth];
+  document.getElementById('prev').innerHTML=`<b>${t}</b>에서 ${c.name} 빈도 — Kan 2011 <b>${BYTOOTH.kan[tooth][i]}%</b> · Habib 2024 <b>${BYTOOTH.habib[tooth][i]}%</b> · Petaibunlue 2019 <b>${BYTOOTH.peta[tooth][i]}%</b> · Abdul 2024 <b>${BYTOOTH.abdul[tooth][i]}%</b>`;
+}
+renderP1();
+
+// panel 2
+document.getElementById('legend').innerHTML=[1,2,3,4].map(k=>`<span><i style="background:${COL[k]}"></i>${CLS[k].name}</span>`).join('');
+document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>{view=b.dataset.view;
+  document.querySelectorAll('[data-view]').forEach(x=>x.classList.toggle('active',x===b));drawChart();});
+const tip=document.getElementById('tip');
+function drawChart(){
+  const rows=POPS.map(p=>({...p,vals:view==='overall'?p.overall:(BYTOOTH[p.id]?BYTOOTH[p.id][view]:null)}));
+  const W=1000,L=230,R=20,rowH=44,top=6,H=top+rows.length*rowH+30,bw=W-L-R;
+  const svg=document.getElementById('chart'); svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+  let s='';
+  [0,25,50,75,100].forEach(x=>{const X=L+bw*x/100;s+=`<g class="axis"><line x1="${X}" x2="${X}" y1="${top}" y2="${H-24}" stroke-dasharray="2 3"/><text x="${X}" y="${H-8}" text-anchor="middle">${x}%</text></g>`;});
+  rows.forEach((r,j)=>{
+    const y=top+j*rowH+6, h=rowH-14;
+    s+=`<text class="ylab" x="0" y="${y+h/2-1}">${r.name}</text><text class="ysub" x="0" y="${y+h/2+15}">${r.sub}</text>`;
+    if(!r.vals){s+=`<text class="ysub" x="${L+8}" y="${y+h/2+4}">치종별 수치 없음</text>`;return;}
+    const tot=r.vals.reduce((a,b)=>a+b,0); let x=L;
+    r.vals.forEach((v,i)=>{const w=bw*v/tot;
+      s+=`<rect class="seg" x="${x}" y="${y}" width="${Math.max(w,0)}" height="${h}" fill="${COL[i+1]}" data-t="${r.name} (${r.sub})<br><b>${CLS[i+1].name}: ${v}%</b>"/>`;
+      if(w>34) s+=`<text class="seglab" x="${x+w/2}" y="${y+h/2+4.5}" text-anchor="middle">${v}</text>`;
+      x+=w;});
+  });
+  svg.innerHTML=s;
+  svg.querySelectorAll('.seg').forEach(el=>{
+    el.onmousemove=e=>{tip.innerHTML=el.dataset.t;tip.style.opacity=1;tip.style.left=(e.clientX+14)+'px';tip.style.top=(e.clientY+12)+'px';};
+    el.onmouseleave=()=>tip.style.opacity=0;});
+  document.getElementById('note2').innerHTML=view==='overall'
+    ? '모든 집단에서 Class I이 다수입니다. Class IV는 브라질(24.8%)이 Kan 원본(11.7%)의 2배이고, 이라크 표본(1.2%)은 매우 낮습니다. Class II는 이라크 표본에서 20.8%로 가장 높습니다. 브라질 표본은 평균 25세로 가장 젊습니다. 같은 Kan 분류를 써도 집단과 판독자에 따라 분포가 달라질 수 있습니다.'
+    : `${TOOTHKO[view]} 기준입니다. 치종별 수치를 보고한 연구만 막대를 그렸습니다(Abdul 2024는 좌우 평균). Petaibunlue 2019 견치는 Class I이 99%입니다.`;
+}
+</script>
+</body>
+</html>
