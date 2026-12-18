@@ -1,54 +1,78 @@
 ---
-title: "Sagittal root position of the maxillary anterior teeth: Implications for immediate implant placement"
-authors: Joseph Y.K. Kan, Kitichai Rungcharassaeng, Kazuyoshi Morimoto, Phillip Lozada
+title: "Classification of Sagittal Root Position in Relation to the Anterior Maxillary Osseous Housing for Immediate Implant Placement: A Cone Beam Computed Tomography Study"
+authors: "Kan JYK, Roe P, Rungcharassaeng K, et al."
 year: 2011
 date: 2011-07-01
-doi: 
+doi: ""
+pmid: "21841998"
 source: kan-2011-sagittal-root-position-immediate-implant-anterior.md
 category: [immediate-implant/anatomic-assessment]
+confidence: cross-sectional
 evidence_level: cross-sectional
 pdf_path: /Users/oracleneo/llm-wiki/papers/kan-2011-sagittal-root-position-immediate-implant-anterior.pdf
 pdf_filename: kan-2011-sagittal-root-position-immediate-implant-anterior.pdf
 source_collection: external
-tags: []
+tags: [sagittal-root-position, srp, kan-classification, cbct, iipp, anterior-maxilla, treatment-planning]
 ---
 
-## Three-line Summary
+## One-line Summary
+Retrospective CBCT cross-sectional study of 600 maxillary anterior teeth (100 patients) that introduced the Kan sagittal root position (SRP) Class I–IV classification: 81.1% Class I, 6.5% Class II, 0.7% Class III, 11.7% Class IV.
 
-Landmark CBCT study classifying sagittal root position (SRP) of maxillary anterior teeth into four classes (I–IV) based on engagement with the labial and palatal cortical plates.
-
-Class I (root against the labial cortex) was the most prevalent, quantifying the fenestration and protrusion risk inherent to the typical anterior root position.
-
-This classification became the universal reference taxonomy for planning immediate implant placement trajectory and esthetic-zone risk stratification, cited by virtually every subsequent IIP-planning study.
-
-## 세줄요약
-
-상악 전치의 치근과 피질골판 관계를 기준으로 Kan 분류(Class I–IV)를 제안한 landmark CBCT 연구.
-
-Class I(순측 피질골에 접한 치근)이 가장 흔하며, 즉시 식립 시 협측 천공 및 돌출 위험을 정량화하였다.
-
-이 분류체계는 이후 즉시 식립 궤적 계획과 심미 위험도 평가의 표준 참조 기준으로 자리잡았다.
+## 한줄요약
+환자 100명·상악 전치 600개의 후향적 CBCT 단면 연구로 SRP Class I–IV 분류를 제안했으며, Class I 81.1%·II 6.5%·III 0.7%·IV 11.7%였고 Class IV는 IIPP 금기로 제시됨.
 
 ## Summary
-Landmark CBCT study introducing the Kan classification of sagittal root position (SRP) for maxillary anterior teeth (Class I–IV), with prevalence data and direct implications for immediate implant placement trajectory.
+Kan and colleagues reviewed pretreatment CBCT scans of 100 adults (600 teeth, canine to canine) at Loma Linda University to classify how each maxillary anterior root sits within its osseous housing. They defined four classes on a mid-tooth cross-section parallel to the long axis: Class I (root against the labial plate), Class II (root centered, touching neither plate at the apical third), Class III (root against the palatal plate) and Class IV (at least two-thirds of the root engaging both plates). Class I dominated (81.1%), so most anterior sites offer palatal bone for primary stability in immediate implant placement and provisionalization (IIPP). Class IV (11.7%) was considered a contraindication for IIPP and was about twice as frequent at lateral incisors and canines as at central incisors. This classification is the reference taxonomy for later SRP prevalence and IIP-planning studies.
 
 ## Key Contributions
-Introduces the four-class SRP system that virtually every subsequent IIP-planning paper references. Standardizes how clinicians describe root-to-bone relationships in the esthetic zone.
+- Original four-class SRP taxonomy, now the standard language for esthetic-zone IIP planning.
+- First per-tooth prevalence data (200 centrals, 200 laterals, 200 canines).
+- Class-specific IIPP guidance: Class I favorable; Class II and III technique-sensitive; Class IV contraindicated, augment first.
+- Class IV at laterals (14%) and canines (13%) vs centrals (8%) supports routine CBCT before IIPP, especially at laterals and canines.
 
 ## Methodology
-CBCT analysis. Maxillary anterior teeth classified by root engagement with cortical plates: Class I (labial), Class II (centered), Class III (palatal), Class IV (both labial and palatal).
+- Retrospective CBCT review (Classic i-CAT; i-CAT Vision), patients treated May 2006 – Feb 2010, IRB-approved.
+- n = 100 patients (40 M / 60 F; age 19–84, mean 53.1); 600 teeth.
+- Inclusion: age ≥ 18; all six maxillary anterior teeth present; ≥ 2 occluding posterior teeth per quadrant; no radiographic infection, severe resorption or trauma; no prior GBR/GTR in the anterior maxilla.
+- Cross-section at the tooth midpoint, parallel to the long axis, after centering the arch-form tool in the axial plane.
+- Two examiners calibrated on 60 random images; disagreements resolved by joint re-evaluation.
+- Descriptive statistics only (counts, percentages by tooth type).
 
 ## Results
-Class I most prevalent. Establishes that the typical anterior tooth root sits against the labial cortex, with implications for fenestration/protrusion risk during IIP.
+- Examiner disagreement 8/600 (1.3%), mostly Class I vs IV (n = 7); 1 Class I vs II.
+
+| SRP | Central incisor | Lateral incisor | Canine | Overall |
+|---|---|---|---|---|
+| Class I | 86.5% (173) | 76% (152) | 81% (162) | 81.1% (487) |
+| Class II | 5% (10) | 8.5% (17) | 6% (12) | 6.5% (39) |
+| Class III | 0.5% (1) | 1.5% (3) | 0% (0) | 0.7% (4) |
+| Class IV | 8% (16) | 14% (28) | 13% (26) | 11.7% (70) |
+
+Note: the Results text reports lateral Class I as 76.5%; Table 1 counts give 76%.
+
+Clinical interpretation by class (authors' Discussion):
+- **Class I** — thick palatal bone allows palatal engagement for primary stability; the resulting labial gap is grafted to keep the contour.
+- **Class II** — less bone on both labial and palatal sides than Class I/III; enough to avoid fenestration but possibly not for stability. Bone beyond the apex must be critically evaluated, because stability relies primarily on it.
+- **Class III** — stability depends on labial bone, which is more trabecular and prone to remodeling resorption; labial concavities near the base raise fenestration/perforation risk.
+- **Class IV** — root fills most of the alveolus and the base is often pedunculated; contraindicated for IIPP; staged hard and/or soft tissue augmentation first.
+- Background requirement cited: engage the palatal wall and about 4–5 mm of bone beyond the apex for primary stability.
 
 ## Limitations
-Original cohort population-specific; CBCT voxel precision limits sub-mm interpretation.
+- Single-center US sample; ethnicity not reported. Later studies show population differences (see Related Papers).
+- No clinical outcomes; the class-to-IIPP link is the authors' reasoning, not tested.
+- Qualitative classes from one mid-tooth slice; no bone thickness or apical bone height measured.
+- Sample excluded failing or missing teeth, unlike real IIPP candidates.
 
 ## Related Papers
-- [[immediate-implant/anatomic-assessment/habib-2024-srp-decision-making-immediate-implant-cbct]]
-- [[immediate-implant/anatomic-assessment/kong-2020-srp-maxillary-anterior-korean-population]]
-- [[immediate-implant/anatomic-assessment/espinoza-espinoza-2023-srp-alveolar-wall-thickness-peruvian]]
-- [[immediate-implant/anatomic-assessment/rodrigues-2022-srp-periodontal-phenotype-anterior-maxillary]]
-- [[immediate-implant/anatomic-assessment/rodrigues-2022-srp-brazilian-anterior-bone-housing-isd]]
-- [[immediate-implant/anatomic-assessment/abdul-2024-srp-maxillary-mandibular-anterior-cbct]]
-- [[immediate-implant/anatomic-assessment/petaibunlue-2019-anterior-arch-root-position-angulation]]
+- [[immediate-implant/esthetic-soft-tissue/kan-2003-immediate-placement-provisionalization-anterior]] — same group's IIPP clinical protocol that this classification supports (applies-to)
+- [[immediate-implant/anatomic-assessment/kong-2020-srp-maxillary-anterior-korean-population]] — Korean population SRP prevalence (extends)
+- [[immediate-implant/anatomic-assessment/rodrigues-2022-srp-brazilian-anterior-bone-housing-isd]] — Brazilian SRP and bone housing (extends)
+- [[immediate-implant/anatomic-assessment/espinoza-espinoza-2023-srp-alveolar-wall-thickness-peruvian]] — Peruvian SRP with wall thickness (extends)
+- [[immediate-implant/anatomic-assessment/abdul-2024-srp-maxillary-mandibular-anterior-cbct]] — SRP in maxilla and mandible (extends)
+- [[immediate-implant/anatomic-assessment/habib-2024-srp-decision-making-immediate-implant-cbct]] — SRP-based IIP decision making (applies-to)
+- [[immediate-implant/anatomic-assessment/rodrigues-2022-srp-periodontal-phenotype-anterior-maxillary]] — SRP vs periodontal phenotype (extends)
+- [[immediate-implant/anatomic-assessment/petaibunlue-2019-anterior-arch-root-position-angulation]] — root position and angulation (refines)
+- [[overviews/immediate-implant-decision-ladder]] — overview using SRP as an anatomic gate
+
+## Interactive
+- `interactives/2026-12-18_srp-iipp-checker-population.html` — SRP class × tooth IIPP checker and cross-population SRP distribution chart (Kan, Kong, Habib, Abdul, Espinoza, Rodrigues)
