@@ -3,6 +3,7 @@ title: "Influence of the anterior arch shape and root position on root angulatio
 authors: Suweera Petaibunlue, Pravej Serichetaphongse, Atiphan Pimkhaokham
 year: 2019
 doi: 10.5624/isd.2019.49.2.123
+pmid: "31281789"
 category: [immediate-implant]
 pdf_path: /Users/oracleneo/llm-wiki/papers/petaibunlue-2019-anterior-arch-root-position-angulation.pdf
 pdf_filename: petaibunlue-2019-anterior-arch-root-position-angulation.pdf
@@ -36,10 +37,21 @@ root-to-bone angulation in the maxillary esthetic zone.
 Demonstrates that SRP alone is insufficient — combining arch form gives a more predictive model of root-to-bone angulation, refining IIP planning.
 
 ## 3. Methodology and Architecture
-Retrospective CBCT review of 98 anterior arches. SRP and AA arch classification; mid-sagittal root vs bone angulation measured.
+Retrospective CBCT review of 98 Thai patients (784 teeth: incisors, canines, first premolars). SRP and AA arch classification; mid-sagittal root vs bone angulation measured.
 
 ## 4. Key Results and Benchmarks
 SRP carries a larger effect than arch form alone, but combined model (SRP × arch form) outperforms either variable individually (p<0.05).
+
+Thai sample (Chulalongkorn University; CBCT Jan 2013 – Dec 2016; Class I occlusion, age ≥ 21). 98 CBCT scans, 784 teeth (196 each of central incisor, lateral incisor, canine, first premolar). SRP distribution (Table 3):
+
+| SRP | Central | Lateral | Canine | First premolar | Overall |
+|---|---|---|---|---|---|
+| Class I | 156 (79.6%) | 165 (84.2%)* | 194 (99.0%) | 152 (77.6%) | 667 (85.1%) |
+| Class II | 40 (20.4%) | 10 (5.1%) | 1 (0.5%) | 31 (15.8%) | 82 (10.5%) |
+| Class III | 0 | 0 | 0 | 0 | 0 |
+| Class IV | 0 | 21 (10.7%) | 1 (0.5%) | 13 (6.6%) | 35 (4.5%) |
+
+*Table 3 prints 160 for lateral Class I; 165 is implied by the 84.2% value and the overall total of 667. Canine-to-canine only (computed): Class I 87.6%, II 8.7%, III 0%, IV 3.7%. Mean root-to-bone angulation differed between Classes I, II and IV (P < 0.05); in Class I the central incisor angle was larger than for other teeth.
 
 ## 5. Limitations and Future Work
 Cross-sectional; single population; arch classification still operator-judged.
