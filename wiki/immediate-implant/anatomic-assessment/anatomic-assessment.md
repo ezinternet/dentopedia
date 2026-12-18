@@ -42,7 +42,7 @@ tags: [navigation, category-index, anatomic-assessment]
 | [[habib-2024-srp-decision-making-immediate-implant-cbct|Does the sagittal root position of maxillary anterior teeth affect the decision making on immediate implants in the anterior maxilla? A CBCT-based study]] |
 | [[huynh-ba-2010-analysis-socket-bone-wall|Analysis of the socket bone wall dimensions in the upper maxilla in relation to immediate implant placement]] |
 | [[januario-2011-dimension-facial-bone-wall|Dimension of the facial bone wall in the anterior maxilla: a cone-beam computed tomography study]] |
-| [[kan-2011-sagittal-root-position-immediate-implant-anterior|Sagittal root position of the maxillary anterior teeth: Implications for immediate implant placement]] |
+| [[kan-2011-sagittal-root-position-immediate-implant-anterior|Classification of Sagittal Root Position in Relation to the Anterior Maxillary Osseous Housing for Immediate Implant Placement: A CBCT Study]] |
 | [[khalifah-2026-double-expansion-ridge-split-narrow-rct|Double expansion osteotomy versus ridge splitting for narrow alveolar ridges in implant placement: A randomized controlled trial]] |
 | [[kheur-2024-feasibility-iip-maxillary-first-premolars|Feasibility of Immediate Implant Placement in Maxillary First Premolars: Prediction of Implant Locations Using Restorations—A Radiographic Study]] |
 | [[kong-2020-srp-maxillary-anterior-korean-population|A study on sagittal root position of maxillary anterior teeth in Korean]] |
