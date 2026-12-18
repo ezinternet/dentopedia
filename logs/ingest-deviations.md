@@ -1542,3 +1542,17 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-12-17 | alencar-2023-edta-diamond-bur-dentin-pretreatment-nccl-rct | no-doi | PubMed record has no DOI; doi: null |
 | 2026-12-17 | alencar-2023-edta-diamond-bur-dentin-pretreatment-nccl-rct | abstract-only | no PMC body; built from PubMed abstract, no numeric results in abstract |
 | 2026-12-17 | alencar-2023-edta-diamond-bur-dentin-pretreatment-nccl-rct | relation-judgment | refines (not contradicts) luhrs-2020: different bur and outcome |
+| 2026-12-18 | tuz-2022-suprahyoid-muscles-mouth-opening-inverse-dynamic-model | abstract-only | no PMC full text, built from PubMed abstract; computational model labelled in-vitro |
+| 2026-12-18 | radke-2019-tmj-symptoms-reduce-chewing-amplitude | abstract-only | no PMC; built from PubMed abstract |
+| 2026-12-18 | paddenberg-schubert-2025-bilateral-real-time-mri-rotation-translation | other | PubMed article_type=Review but abstract is primary n=19 imaging study; evidence_level set to cross-sectional by design |
+| 2026-12-18 | krohn-2019-multi-slice-real-time-mri-tmj-dynamics | pmc-empty-fulltext | PMC6398907 body empty; built from structured abstract, full_text: false |
+| 2026-12-18 | lesic-2023-bennett-angle-condylar-jaw-movements | other | tmj vs occlusion: condylar/Bennett-angle kinematics after mandibular trauma; routed to tmj (TMJ function), articulator-programming implication noted |
+| 2026-12-18 | lesic-2023-bennett-angle-condylar-jaw-movements | category-judgment | category-boundary: tmj vs occlusion; routed to tmj (condylar kinematics) |
+| 2026-12-18 | woodford-2020-measurement-normal-pathological-mandibular-kinematics | abstract-only | no PMC; built from PubMed abstract |
+| 2026-12-18 | taut-2024-condylar-parameters-and-mandibular-movement | other | tmj vs occlusion: bruxism + condylar-kinematics pages (santana-mora, pereira, radej, decarli) sit in tmj; occlusion holds guidance-scheme/IOS pages. Chose tmj. |
+| 2026-12-18 | taut-2024-condylar-parameters-and-mandibular-movement | other | saved as tut-2024-...; first author surname is Tăut -> renamed .txt to taut-2024-... (ASCII transliteration) |
+| 2026-12-18 | taut-2024-condylar-parameters-and-mandibular-movement | other | saved .txt lacked table bodies (Tables 1-6); appended from PMC structured tables via PubMed MCP get_full_text_article |
+| 2026-12-18 | osama-2025-cbct-tmj-morphology-disc-displacement | category-judgment | tmj chosen over radiology (CBCT-diagnostic scope) and radiology/mri: paper is TMD disc-displacement morphology; matches ma-2022-condyle-position-cbct and emshoff-2026 CBCT TMD pages in tmj |
+| 2026-12-18 | osama-2025-cbct-tmj-morphology-disc-displacement | source-data-issue | Group sizes inconsistent (Methods 76/106/112 joints; Table 4 n=38/53/56; Table 6 138/75/81); abstract says SS smaller in DDR but Table 4 control-DDR SS n.s.; Discussion says MS no group difference vs Results P<.001; CC undefined; garbled PCI DDWR SD. Reproduced as printed + flagged |
+| 2026-12-18 | osama-2025-cbct-tmj-morphology-disc-displacement | rename-collision | papers txt renamed osama-2025-cone-beam-computed-tomography-as -> osama-2025-cbct-tmj-morphology-disc-displacement; first author surname Osama confirmed via PubMed (last_name Osama, fore_name Almustafa) |
+| 2026-12-18 | osama-2025-cbct-tmj-morphology-disc-displacement | evidence-level-judgment | retrospective (authors' own label; also called retrospective cross-sectional) rather than cross-sectional |
