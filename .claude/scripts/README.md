@@ -19,6 +19,7 @@ plutil -lint .claude/scripts/*.plist
 |---|---|---|
 | `com.llmwiki.ingest-watcher` | [`ingest-watcher.sh`](ingest-watcher.sh) | fswatch on wiki root → auto-ingest each new PDF |
 | `com.llmwiki.weekly-digest` | [`weekly-digest.sh`](weekly-digest.sh) | 매주 월 09:00 주간 근거 다이제스트 생성 |
+| `com.llmwiki.inbox-consult` | [`../../scripts/inbox-consult.sh`](../../scripts/inbox-consult.sh) | 매일 23:00 진료실 질문 인박스(비공개 `ezinternet/dentopedia-inbox`) 답 초안 생성·push — 질문은 이 공개 저장소에 안 씀 |
 | `com.llmwiki.qmd-cleanup` | *(none — `qmd cleanup` directly)* | 매주 월 10:00 고아 벡터 청소 — CLAUDE.md *Searching the Wiki* 참조 |
 | `com.llmwiki.embed-until-done` | [`../../scripts/embed-until-done-launchd.sh`](../../scripts/embed-until-done-launchd.sh) | qmd 임베딩 백로그를 다 소진할 때까지 재실행 |
 | `com.oracleneo.qmd-mcp` | *(none — see below)* | QMD 검색 데몬, HTTP MCP on port 8181 |
