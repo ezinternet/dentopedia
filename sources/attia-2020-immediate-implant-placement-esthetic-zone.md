@@ -2,7 +2,7 @@
 title: "Immediate Implant Placement in the Esthetic Zone Using the Partial Extraction Therapy Protocol: A Systematic Review"
 authors: Ahmed Attia, Mohamed Diaa El-Aabdin, Ahmed Shoman, Moustafa Taha
 year: 2020
-doi: null
+doi: 10.21608/asdj.2020.164453
 category: [immediate-implant/socket-shield]
 pdf_path: /Users/oracleneo/llm-wiki/papers/attia-2020-immediate-implant-placement-esthetic-zone.pdf
 pdf_filename: attia-2020-immediate-implant-placement-esthetic-zone.pdf
@@ -24,7 +24,7 @@ RCT 3편 모두에서 시험군이 대조군 대비 치조정 골소실·순측�
 
 ## 1. Document Information
 - **Journal**: Ain Shams Dental Journal 2020 (June); Vol. XXIII: pp. 57-62
-- **DOI**: not printed in the PDF (doi: null)
+- **DOI**: 10.21608/asdj.2020.164453 (not printed in the PDF; added 2026-12-20 from the Crossref record — title, journal, pp. 57-62 and June 2020 match; Crossref lists vol. 18 issue 2 while the PDF prints Vol. XXIII)
 - **Institution**: Faculty of Dentistry (Oral & Maxillofacial Surgery) and Faculty of Medicine (Community, Environmental and Occupational Medicine), Ain Shams University, Egypt
 
 ## 2. Key Contributions
