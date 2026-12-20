@@ -314,6 +314,11 @@ ISQ와 삽입토크(IT)는 보완 지표(상관 r=0.44, I²>90%, Tisci 2026 SR+M
 **기기 비교의 임상 연장 — Osstell(ISQ/RFA) vs AnyCheck(IST/DCA), 2시점 (RFA-vs-DCA clinical extension)**
 - [[implants/isq/cha-2026-stability-immediately-placed-single-molar]] — 후향적 단일기관 (인제대 상계백병원, 2020–2022; 45명/52개, 즉시 플랩리스 단일 구치): 식립 시 → 인상 시(평균 84.3±29.4일) ISQ 76.0±6.8→81.8±5.2, IST 77.6±6.0→82.5±3.7 (모두 p<.001); ISQ–IST 상관 r 0.379→0.601; 범주 일치도(≥75) 69.2% (κ 0.341)→92.3% (κ 0.469); Bland–Altman 편향 −1.54→−0.65 (NS), 95% LoA 폭 ≈28→≈16 (인상 시 ≈±10); 52개 모두 임상 성공(평균 42.0±17.7개월). **[[implants/isq/lee-2024-primary-implant-stability-isq-devices-invitro]]의 체외 기기 비교를 임상·즉시 구치·두 시점으로 확장** — 골유착 후에도 "임상적으로 비교 가능하나 완전히 상호교환 불가", 개별 임플란트 종단 추적은 동일 기기 사용 권고. 축 1 기기 비교표·도구 선택 ladder 5번에 반영. [retrospective]
 
+## Related Papers (added 2026-12-20)
+
+**축 2 ladder 3번(식립 직후 ISQ <60 → 통상 부하 + 추가 healing)의 생존 근거**
+- [[implants/isq/razaghi-2025-significance-primary-stability-nonimmediately-loaded-implants]] — SR+MA (79편, 개별 자료 1,413개, 메타분석 7편, 비즉시부하·≤1년): ISQ <60 264개 생존 97.7%, IT <35 Ncm 249개 95.2%; 실패 OR ISQ ≥60 대 <60 0.54(95% CI 0.17–1.75), IT ≥35 대 <35 0.82(0.13–5.40) — 차이 확인 안 됨(구간이 넓어 동등은 아님). ladder 3번의 "<60이면 기다린다"를 지지하되, ladder 1번 즉시 임시(ISQ ≥70 + ≥35 Ncm)에는 적용 안 됨. [sr+ma, abstract-only]
+
 ## Related interactives
 
 - [[interactives/2026-06-02_isq-rfa-loading-simulator-v1]] — ISQ·RFA 통합 시뮬레이터 (측정 → 궤적 → 부하결정)
