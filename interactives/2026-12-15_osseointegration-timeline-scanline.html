@@ -222,7 +222,7 @@ footer { text-align: center; font-size: 12px; color: var(--ink3); margin-top: 24
 
 <script>
 /* llm-wiki cache-refresh */
-const PAGE_VERSION = '20261215-v5';
+const PAGE_VERSION = '20261220-v6';
 const _VK = 'osseointegration_timeline_scanline_ver';
 const _HK = 'osseointegration_timeline_scanline_hidden';
 try {
@@ -447,24 +447,46 @@ function buildSchem() {
   const maj = y => lerp(40, 25, tt(y));
   const defs = el('defs', {}, svg);
   const gr = el('linearGradient', { id: 'tiG', x1: 0, x2: 1, y1: 0, y2: 0 }, defs);
-  [['0', '#858F9A'], ['.32', '#DCE1E6'], ['.58', '#B3BBC4'], ['1', '#7A848F']].forEach(([o, c]) => el('stop', { offset: o, 'stop-color': c }, gr));
-  const pat = el('pattern', { id: 'trab', width: 22, height: 22, patternUnits: 'userSpaceOnUse' }, defs);
-  el('rect', { width: 22, height: 22, fill: '#EEE2CA' }, pat);
-  el('ellipse', { cx: 6, cy: 7, rx: 3.6, ry: 2.6, fill: '#F9F3E7' }, pat);
-  el('ellipse', { cx: 16, cy: 16, rx: 2.8, ry: 3.4, fill: '#F9F3E7' }, pat);
-  const rbc = el('pattern', { id: 'rbc', width: 9, height: 9, patternUnits: 'userSpaceOnUse' }, defs);
-  el('circle', { cx: 2.5, cy: 2.5, r: 1.6, fill: '#8E1F2C' }, rbc);
-  el('circle', { cx: 7, cy: 6.5, r: 1.3, fill: '#8E1F2C' }, rbc);
+  [['0', '#5D6772'], ['.16', '#9AA4AE'], ['.32', '#EEF2F5'], ['.44', '#BAC3CC'], ['.68', '#808A94'], ['.85', '#C4CCD3'], ['1', '#5A646F']].forEach(([o, c]) => el('stop', { offset: o, 'stop-color': c }, gr));
+  const gs = el('linearGradient', { id: 'stG', x1: 0, x2: 1, y1: 0, y2: 0 }, defs);
+  [['0', '#7A848E'], ['.35', '#E7ECF0'], ['.6', '#B3BCC5'], ['1', '#6F7983']].forEach(([o, c]) => el('stop', { offset: o, 'stop-color': c }, gs));
+  const gm = el('linearGradient', { id: 'mucG', x1: 0, x2: 0, y1: 0, y2: 1 }, defs);
+  [['0', '#D98580'], ['.18', '#EDABA4'], ['1', '#F4C9C2']].forEach(([o, c]) => el('stop', { offset: o, 'stop-color': c }, gm));
+  let sd = 7; const rn = () => (sd = (sd * 16807) % 2147483647) / 2147483647;
+  const P = (id, W, bg, n, fn) => { const p = el('pattern', { id, width: W, height: W, patternUnits: 'userSpaceOnUse' }, defs); el('rect', { width: W, height: W, fill: bg }, p); for (let k = 0; k < n; k++) fn(p, W); return p; };
+  const pore = (p, W, r0, r1, cols, st, op) => { const x = r1 + rn() * (W - 2 * r1), y = r1 + rn() * (W - 2 * r1), rx = r0 + rn() * (r1 - r0), ry = rx * (.5 + rn() * .5);
+    el('ellipse', { cx: x.toFixed(1), cy: y.toFixed(1), rx: rx.toFixed(2), ry: ry.toFixed(2), transform: `rotate(${(rn() * 180) | 0} ${x.toFixed(1)} ${y.toFixed(1)})`, fill: cols[(rn() * cols.length) | 0], stroke: st, 'stroke-width': .45, opacity: (op + rn() * (1 - op)).toFixed(2) }, p); };
+  // 기존 해면골 — 다공성 소주
+  P('trab', 64, '#EFE4CC', 150, (p, W) => { pore(p, W, 1.2, 4.2, ['#D8C39D', '#CDB58C', '#D2BB93'], '#B69B70', .6); if (rn() < .35) el('circle', { cx: (rn() * W).toFixed(1), cy: (rn() * W).toFixed(1), r: (.5 + rn() * .7).toFixed(2), fill: '#A88D63', opacity: .7 }, p); });
+  // 피질골 — 층판 줄무늬
+  const cort = el('pattern', { id: 'cort', width: 60, height: 22, patternUnits: 'userSpaceOnUse' }, defs);
+  el('rect', { width: 60, height: 22, fill: '#E4D4B2' }, cort);
+  for (let k = 0; k < 7; k++) { const y = 2 + k * 3 + rn(); el('path', { d: `M0 ${y.toFixed(1)} Q15 ${(y + rn() * 2 - 1).toFixed(1)} 30 ${y.toFixed(1)} T60 ${y.toFixed(1)}`, stroke: k % 2 ? '#CDB78F' : '#F2E8D4', 'stroke-width': .8, fill: 'none' }, cort); }
+  for (let k = 0; k < 4; k++) el('ellipse', { cx: (rn() * 60).toFixed(1), cy: (3 + rn() * 16).toFixed(1), rx: 1.4, ry: .7, fill: '#B89E72', opacity: .7 }, cort);
+  // 혈병 — 적혈구 + 피브린
+  P('rbc', 18, 'rgba(0,0,0,0)', 26, (p, W) => { const x = rn() * W, y = rn() * W;
+    if (rn() < .6) el('circle', { cx: x.toFixed(1), cy: y.toFixed(1), r: (.9 + rn() * .8).toFixed(2), fill: rn() < .5 ? '#7A1C28' : '#A8323F' }, p);
+    else el('path', { d: `M${x.toFixed(1)} ${y.toFixed(1)} q${(rn() * 8 - 4).toFixed(1)} ${(rn() * 8 - 4).toFixed(1)} ${(rn() * 10 - 5).toFixed(1)} ${(rn() * 10 - 5).toFixed(1)}`, stroke: '#F0B9BD', 'stroke-width': .45, fill: 'none', opacity: .7 }, p); });
+  // 신생 직조골 — 불규칙 다공, 혈관 풍부
+  P('woven', 16, '#DDB896', 16, (p, W) => pore(p, W, .6, 1.6, ['#B4645A', '#C27E6C', '#A9554D'], '#8E4A40', .7));
+  // 성숙 층판골 — 치밀, 작은 하버스관
+  const lam = P('lamel', 16, '#E2CFA8', 4, (p, W) => pore(p, W, .4, .8, ['#A98C5E', '#B79B6C'], '#8F7650', .8));
+  for (let k = 0; k < 5; k++) { const y = 1.5 + k * 3.2; el('path', { d: `M0 ${y.toFixed(1)} Q8 ${(y + .8).toFixed(1)} 16 ${y.toFixed(1)}`, stroke: k % 2 ? '#C9B184' : '#F5EDDC', 'stroke-width': .7, fill: 'none' }, lam); }
+  // 티타늄 표면 거칠기 (SLA 같은 미세 요철)
+  P('rough', 8, 'rgba(0,0,0,0)', 7, (p, W) => el('circle', { cx: (rn() * W).toFixed(1), cy: (rn() * W).toFixed(1), r: (.3 + rn() * .5).toFixed(2), fill: rn() < .5 ? '#4E5863' : '#F6F8FA', opacity: .45 }, p));
+  // 점막 — 결합조직 점묘
+  P('mucP', 14, 'rgba(0,0,0,0)', 9, (p, W) => el('circle', { cx: (rn() * W).toFixed(1), cy: (rn() * W).toFixed(1), r: (.4 + rn() * .6).toFixed(2), fill: rn() < .5 ? '#D27C78' : '#FBE0DB', opacity: .55 }, p));
   // 골: 해면골 + 피질골
   el('rect', { x: 20, y: TOP, width: 380, height: 272, fill: 'url(#trab)' }, svg);
-  el('rect', { x: 20, y: TOP, width: 380, height: 22, fill: '#D8C398' }, svg);
+  el('rect', { x: 20, y: TOP, width: 380, height: 22, fill: 'url(#cort)' }, svg);
+  el('line', { x1: 20, y1: TOP + 22, x2: 400, y2: TOP + 22, stroke: '#C2AA7E', 'stroke-width': 1, opacity: .7 }, svg);
   // 형성와(osteotomy) — 테이퍼, 나사산 끝을 따라감
   const wall = [[39, TOP], [39, 62]];
   for (let k = 0; k < NT; k++) wall.push([maj(Y0 + k * PITCH), Y0 + k * PITCH]);
   wall.push([core(YL) + 4, YL + 18]);
   let cav = 'M' + wall.map(([w, y]) => `${CX - w} ${y}`).join(' L');
   cav += ` Q${CX} ${YAP + 10} ${CX + core(YL) + 4} ${YL + 18} L` + wall.slice().reverse().map(([w, y]) => `${CX + w} ${y}`).join(' L') + ' Z';
-  el('path', { d: cav, fill: '#FBF7F0', stroke: '#C9B38A', 'stroke-width': 1.3, 'stroke-dasharray': '3 3' }, svg);
+  el('path', { d: cav, fill: '#FBF5EF', stroke: '#B89E72', 'stroke-width': 1.3, 'stroke-dasharray': '3 3' }, svg);
   // 치유 구획 (나사산 사이)
   const ty = k => Y0 + k * PITCH;
   for (let k = 0; k < NT - 1; k++) {
@@ -475,9 +497,10 @@ function buildSchem() {
       const g = el('g', {}, svg);
       const clot = el('polygon', { points: pts, fill: '#C9424F', opacity: 0 }, g);
       const dots = el('polygon', { points: pts, fill: 'url(#rbc)', opacity: 0 }, g);
-      const bone = el('polygon', { points: pts, fill: '#8FD1B2', opacity: 0 }, g);
+      const bone = el('polygon', { points: pts, fill: 'url(#woven)', opacity: 0 }, g);
+      const lamel = el('polygon', { points: pts, fill: 'url(#lamel)', opacity: 0 }, g);
       const edge = el('line', { x1: CX + sd * core(A + 9), y1: A + 9, x2: CX + sd * core(B - 9), y2: B - 9, stroke: '#1F7A5C', 'stroke-width': 4, 'stroke-linecap': 'round', opacity: 0 }, g);
-      POCK.push({ clot, dots, bone, edge });
+      POCK.push({ clot, dots, bone, lamel, edge });
     });
   }
   // 픽스쳐 외곽: 플랫폼 → 마이크로스레드 칼라 → 테이퍼 주나사산 → 둥근 근단
@@ -493,16 +516,19 @@ function buildSchem() {
   };
   const Lp = side(-1), Rp = side(1).reverse();
   const outline = 'M' + Lp.join(' L') + ` Q${CX} ${YAP + 6} ` + Rp[0] + ' L' + Rp.slice(1).join(' L') + ' Z';
-  el('path', { d: outline, fill: 'url(#tiG)', stroke: '#66707B', 'stroke-width': 1.2, 'stroke-linejoin': 'round' }, svg);
+  el('path', { d: outline, fill: 'url(#tiG)', stroke: '#55606B', 'stroke-width': 1.2, 'stroke-linejoin': 'round' }, svg);
+  el('path', { d: outline, fill: 'url(#rough)', stroke: 'none' }, svg);
   // 근단 절삭 홈(cutting flute)
   el('path', { d: `M${CX + 4} ${ty(6)} L${CX + 13} ${ty(6) + 4} L${CX + 10} ${YAP - 6} L${CX + 3} ${YAP - 10} Z`, fill: '#6F7984', opacity: .55 }, svg);
   // 내부 연결부(internal connection) 윤곽
   el('path', { d: `M${CX - 13} ${TOP} L${CX - 13} ${TOP + 26} L${CX - 7} ${TOP + 38} L${CX + 7} ${TOP + 38} L${CX + 13} ${TOP + 26} L${CX + 13} ${TOP}`, fill: 'none', stroke: '#6F7984', 'stroke-width': 1, 'stroke-dasharray': '3 2.5', opacity: .8 }, svg);
   // 점막 — 봉합되어 픽스쳐를 덮음 (잠입형)
-  el('rect', { x: 20, y: 14, width: 380, height: TOP - 14, rx: 4, fill: '#F1C6C1' }, svg);
+  el('rect', { x: 20, y: 14, width: 380, height: TOP - 14, rx: 4, fill: 'url(#mucG)' }, svg);
+  el('rect', { x: 20, y: 14, width: 380, height: TOP - 14, rx: 4, fill: 'url(#mucP)' }, svg);
+  el('path', { d: 'M24 17.5 H396', stroke: '#FCE6E2', 'stroke-width': 1.2, opacity: .8 }, svg);
   el('path', { d: `M${CX - 1} 16 L${CX + 1} ${TOP - 8}`, stroke: '#D9928B', 'stroke-width': 1.2, 'stroke-dasharray': '2 2' }, svg);
   // 커버 스크류
-  el('path', { d: `M${CX - 30} ${TOP} L${CX - 27} ${TOP - 6} L${CX + 27} ${TOP - 6} L${CX + 30} ${TOP} Z`, fill: '#9BA4AE', stroke: '#66707B', 'stroke-width': 1 }, svg);
+  el('path', { d: `M${CX - 30} ${TOP} L${CX - 27} ${TOP - 6} L${CX + 27} ${TOP - 6} L${CX + 30} ${TOP} Z`, fill: 'url(#stG)', stroke: '#55606B', 'stroke-width': 1 }, svg);
   // 나사산 끝 = 초기 고정 골 접촉
   for (let k = 0; k < NT; k++) {
     const y = ty(k), w = maj(y);
@@ -559,7 +585,7 @@ function updateBIC(d) {
     const a = clamp(nf - i, 0, 1);              // 0 = 비어있음, 1 = 신생골로 참
     p.clot.setAttribute('opacity', clotOp * (1 - a)); p.clot.setAttribute('fill', clotCol);
     p.dots.setAttribute('opacity', dotOp * (1 - a));
-    p.bone.setAttribute('opacity', a * .95); p.bone.setAttribute('fill', fillCol);
+    p.bone.setAttribute('opacity', a * (1 - m)); p.lamel.setAttribute('opacity', a * m);
     p.edge.setAttribute('opacity', a); p.edge.setAttribute('stroke', edgeCol);
   });
   const resorbing = d >= 7 && d < 14;
