@@ -2,7 +2,7 @@
 title: "Preserving the Socket Dimensions With Bone Grafting in Single Sites: An Esthetic Surgical Approach When Planning Delayed Implant Placement"
 authors: Tassos Irinakis, Moe Tabesh
 year: 2007
-doi: null
+doi: 10.1563/0.824.1
 category: [bone-regeneration/ridge-preservation]
 pdf_path: /Users/oracleneo/llm-wiki/papers/irinakis-2007-preserving-socket-dimensions-bone-grafting.pdf
 pdf_filename: irinakis-2007-preserving-socket-dimensions-bone-grafting.pdf
@@ -24,7 +24,7 @@ No outcome was measured, no comparator was used, and n = 1; the authors restrict
 
 ## 1. Document Information
 - **Journal**: Journal of Oral Implantology 2007;33(3):156-163 (Clinical section)
-- **DOI**: none printed in the PDF (doi: null)
+- **DOI**: 10.1563/0.824.1 (not printed in the PDF; added 2026-12-20 from the PubMed record PMID 17674682 — title, authors, journal, 33(3):156-163 all match)
 - **Institution**: Faculty of Dentistry, University of British Columbia, Vancouver, Canada (Irinakis); private practice, Ontario, Canada (Tabesh)
 
 ## 2. Key Contributions
