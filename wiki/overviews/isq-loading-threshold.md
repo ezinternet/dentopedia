@@ -340,6 +340,10 @@ T0(식립) 63.8 → T2(3mo) 73.5 → T3(6mo) 74.65 [BBM 이식]
 - [[implants/isq/novellino-2017-rfa-posterior-maxilla-surface-treatment]] — reinforces §2.4: 친수성 SAE 임플란트 RCT (n=64, 상악 구치부, 16주). 친수성 SAE가 표준 SAE 대비 ISQ ≥70 도달 속도 **2.24배** 빠름; 8주 이후 ISQ 유의하게 높음 — "표면처리는 임계값 도달 속도를 가속" 명제를 후기 포인트에서 재확인 (rct, 2017).
 - [[implants/isq/yi-2011-rfa-stability-types-areas]] — extends §2.1: 후향적 연구 (n=206, 131명, 한국). 하악 > 상악 ISQ (p<0.001), 직경 4.8mm > 4.1mm (p<0.001, SLA군), SLA(Straumann) > RBM(Osstem) 3개월 시점 특히 구치부 하악·전구치부 상악에서 유의 (p<0.05) — §2.1 부위·직경·표면 기준선 보강 (retrospective, 2011).
 
+### 신규 추가 (2026-12-20) — ISQ <60 지연부하 분기의 생존 근거
+
+- [[implants/isq/razaghi-2025-significance-primary-stability-nonimmediately-loaded-implants]] — bears on §1 "ISQ <60 → 지연 부하" 분기: 비즉시부하 임플란트 79편 SR+MA(개별 자료 1,413개, 메타분석 7편, ≤1년). ISQ <60로 식립된 264개 생존 97.7%, IT <35 Ncm 249개 95.2%; 실패 OR ISQ ≥60 대 <60 0.54(95% CI 0.17–1.75), IT ≥35 대 <35 0.82(0.13–5.40) — **차이 확인 안 됨(동등 입증 아님)**. 지연부하로 기다리면 <60 출발도 생존한다는 쪽을 지지하나, **즉시부하 임계값(ISQ ≥70 + IT ≥35 Ncm, §2.2)에는 적용 안 됨** (sr+ma, 2025, abstract-only).
+
 ## Related Overviews
 
 - [[overviews/stability-dip-fixture-treatment-decision-overview]] — **NEW** (2026-11-17): 이 페이지의 "임계값 도달 속도 가속" 원칙을 골질×부위별 처치 배정표로 구체화 — dip이 measuring되는 곳에 어떤 레버를 쓸지
