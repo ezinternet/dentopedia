@@ -2,7 +2,7 @@
 title: "레진접착 — resin-bonding"
 authors: navigation
 year: 2026
-date: 2026-12-17
+date: 2026-12-20
 doi: N/A
 source: navigation
 category: resin-bonding
@@ -15,20 +15,20 @@ tags: [navigation, category-index, resin-bonding]
 > [!summary] 한국어 핵심요약
 > - **분야**: 레진접착
 > - **범위**: Adhesive systems, bonding mechanisms, dentin adhesion
-> - **수록 논문**: 120편
+> - **수록 논문**: 121편
 
 ## Three-line Summary
 
 **Scope**: Adhesive systems, bonding mechanisms, dentin adhesion
-**Indexed papers**: 120 papers in `wiki/resin-bonding/`.
+**Indexed papers**: 121 papers in `wiki/resin-bonding/`.
 
 ## 세줄요약
 
 **분야**: 레진접착
-**수록 논문**: 120편
+**수록 논문**: 121편
 **하위 카테고리**: 없음
 
-## Papers in this Category (120)
+## Papers in this Category (121)
 
 | Paper |
 |---|
@@ -36,6 +36,7 @@ tags: [navigation, category-index, resin-bonding]
 | [[alam-2023-evaluating-advancements-recently-introduced|Evaluating the advancements in a recently introduced universal adhesive compared to its predecessor]] |
 | [[alencar-2023-edta-diamond-bur-dentin-pretreatment-nccl-rct|Clinical evaluation of surface treatment on clinical performance of non-carious sclerotic cervical lesions: 18-month follow-up]] |
 | [[alghauli-2025-clinical-benefits-immediate-dentin-sealing|Clinical benefits of immediate dentin sealing: A systematic review and meta-analysis]] |
+| [[alpoz-2005-evaluation-bonding-procedure-clearfil-se|Evaluation of the Bonding Procedure of Clearfil SE Bond in Primary Teeth: A High Resolution SEM Study]] |
 | [[alvarenga-2024-self-adhesive-vs-conventional-cement-failure-sr-ma|Self-adhesive resin cement versus conventional cements on the failure rate of indirect single-tooth restorations: A systematic review and meta-analysis of randomized clinical trials]] |
 | [[amran-2023-accuracy-selective-enamel-etching|Accuracy of Selective Enamel Etching: A Computer-assisted Imaging Analysis.]] |
 | [[anithakumari-2022-desensitizing-agents-bond-strength-sr|The effect of desensitizing agents on the bond strength of dentin bonding agents: A systematic review]] |
