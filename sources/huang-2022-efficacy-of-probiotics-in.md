@@ -4,8 +4,8 @@ authors: Nengwen Huang, Jinjin Li, Xianghe Qiao, Yongzhi Wu, Yunkun Liu, Chenzho
 year: 2022
 doi: 10.1136/bmjopen-2022-060753
 category: [halitosis]
-pdf_path: /Users/oracleneo/llm-wiki/papers/huang-2022-efficacy-of-probiotics-in-the.pdf
-pdf_filename: huang-2022-efficacy-of-probiotics-in-the.pdf
+pdf_path: /Users/oracleneo/llm-wiki/papers/huang-2022-efficacy-of-probiotics-in.pdf
+pdf_filename: huang-2022-efficacy-of-probiotics-in.pdf
 source_collection: external
 ---
 
