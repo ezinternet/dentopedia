@@ -16,6 +16,8 @@ notes: |
   후방 상악 관상단면에서 슈나이더막 거상을 4개 술식으로 재생.
   막 하중 막대 = Lin 2025 3D FEA 표(1·3·5 mm) 선형 보간, 5 mm 초과는 범위 밖 표시.
   돔 모양·타격 횟수·골창 위치·드릴 깊이·목표 거상 높이는 설명용 단순화(화면에 태그).
+  v2(2026-12-20): 시각 개편 — 해면골 다공 질감 + 피질골 띠, 골밀도화 다진 골 별도 무늬, 슈나이더막 3겹(두꺼우면 혈관),
+  티타늄 광택·나사산, 강철 기구, 이식재 과립·혈병 피브린, 치은 그라데이션. 단면 형태·운동·수치·근거는 v1과 동일.
 ---
 -->
 <!DOCTYPE html>
@@ -26,7 +28,7 @@ notes: |
 <title>상악동 거상 시뮬레이터 — 측방창 · 오스테오톰 · 골밀도화 · 수압</title>
 <script>
 /* llm-wiki cache-refresh */
-const PAGE_VERSION = '20261218-v1';
+const PAGE_VERSION = '20261220-v2';
 const _VK = 'sinus_lift_elevation_sim_ver';
 const _HK = 'sinus_lift_elevation_sim_hidden';
 try {
@@ -113,11 +115,14 @@ footer{padding:0 16px 28px}
 <div class="phases" id="phases"></div>
 <svg id="sv" viewBox="0 0 640 560" role="img" aria-label="후방 상악 관상단면 거상 애니메이션">
 <defs>
-<pattern id="pGraft" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#efe3c8"/><circle cx="3" cy="3" r="2" fill="#c7a970"/><circle cx="8" cy="7" r="1.6" fill="#b89558"/></pattern>
-<pattern id="pClot" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#b24453"/><circle cx="4" cy="5" r="1.6" fill="#93303e"/><circle cx="9" cy="10" r="1.2" fill="#c85a68"/></pattern>
-<pattern id="pBone" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#f3dfc6"/><circle cx="4" cy="4" r="1.3" fill="#e4c6a2"/><circle cx="11" cy="10" r="1.1" fill="#e4c6a2"/></pattern>
-<linearGradient id="gImp" x1="0" x2="1"><stop offset="0" stop-color="#7d8894"/><stop offset=".45" stop-color="#c9d1d9"/><stop offset="1" stop-color="#6e7884"/></linearGradient>
-<linearGradient id="gAir" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dcebf4"/><stop offset="1" stop-color="#eef5f9"/></linearGradient>
+<pattern id="pGraft" width="22" height="22" patternUnits="userSpaceOnUse"></pattern>
+<pattern id="pClot" width="24" height="24" patternUnits="userSpaceOnUse"></pattern>
+<pattern id="pBone" width="64" height="64" patternUnits="userSpaceOnUse"></pattern>
+<pattern id="pDense" width="20" height="20" patternUnits="userSpaceOnUse"></pattern>
+<linearGradient id="gImp" x1="0" x2="1"><stop offset="0" stop-color="#5d6772"/><stop offset=".18" stop-color="#9aa4ae"/><stop offset=".34" stop-color="#eef2f5"/><stop offset=".46" stop-color="#b9c2cb"/><stop offset=".7" stop-color="#7f8993"/><stop offset=".86" stop-color="#c3cbd2"/><stop offset="1" stop-color="#5a646f"/></linearGradient>
+<linearGradient id="gSteel" x1="0" x2="1"><stop offset="0" stop-color="#7a848e"/><stop offset=".35" stop-color="#e7ecf0"/><stop offset=".55" stop-color="#b3bcc5"/><stop offset="1" stop-color="#6f7983"/></linearGradient>
+<linearGradient id="gAir" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3edf3"/><stop offset="1" stop-color="#f3f7f9"/></linearGradient>
+<linearGradient id="gGing" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeaaa2"/><stop offset=".6" stop-color="#e0928b"/><stop offset="1" stop-color="#cf7d77"/></linearGradient>
 </defs>
 <rect x="0" y="0" width="640" height="560" fill="#fff"/>
 <g id="dyn"></g>
@@ -173,6 +178,16 @@ const sm=(a,b,x)=>{x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x)};
 const ease=x=>x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;
 const V=s=>`<span class="tag v">${s}</span>`, T='<span class="tag t">교과서 단순화</span>';
 
+/* ---------- textures (generated once) ---------- */
+{let sd=7;const rn=()=>{sd=(sd*16807)%2147483647;return sd/2147483647};const NSs='http://www.w3.org/2000/svg';
+ const fill=(id,bg,n,fn)=>{const p=$('#'+id),W=+p.getAttribute('width');let h=`<rect width="${W}" height="${W}" fill="${bg}"/>`;for(let k=0;k<n;k++)h+=fn(W);p.innerHTML=h};
+ const pore=(W,rmin,rmax,cols,st)=>{const x=rmax+rn()*(W-2*rmax),y=rmax+rn()*(W-2*rmax),rx=rmin+rn()*(rmax-rmin),ry=rx*(.5+rn()*.5);return`<ellipse cx="${f(x)}" cy="${f(y)}" rx="${f(rx)}" ry="${f(ry)}" transform="rotate(${(rn()*180)|0} ${f(x)} ${f(y)})" fill="${cols[(rn()*cols.length)|0]}" stroke="${st}" stroke-width=".5" opacity="${(.6+rn()*.4).toFixed(2)}"/>`};
+ fill('pBone','#efe4cc',150,W=>pore(W,1.2,4.2,['#d8c39d','#cdb58c','#d2bb93'],'#b69b70')+(rn()<.4?`<circle cx="${f(rn()*W)}" cy="${f(rn()*W)}" r="${f(.5+rn()*.7)}" fill="#a88d63" opacity=".7"/>`:''));
+ fill('pDense','#e9dcc0',30,W=>pore(W,.6,1.8,['#d6c29c','#cfb990'],'#bba277'));
+ const poly=(W,cols,st)=>{const cx=3+rn()*(W-6),cy=3+rn()*(W-6),r=1.6+rn()*2.6,n=5+((rn()*3)|0);let d='';for(let i=0;i<n;i++){const a=i/n*6.283+rn()*.6,rr=r*(.6+rn()*.5);d+=(i?'L':'M')+f(cx+rr*Math.cos(a))+' '+f(cy+rr*Math.sin(a))}return`<path d="${d}Z" fill="${cols[(rn()*cols.length)|0]}" stroke="${st}" stroke-width=".5"/>`};
+ fill('pGraft','#d9b9a8',16,W=>poly(W,['#efe7d6','#e2d6bf','#d3c4a6','#f5efe3'],'#a3937a'));
+ fill('pClot','#962c39',22,W=>{const x=rn()*W,y=rn()*W;return rn()<.55?`<circle cx="${f(x)}" cy="${f(y)}" r="${f(.8+rn()*1.6)}" fill="${rn()<.5?'#7a1f2b':'#b8424f'}" opacity=".8"/>`:`<path d="M${f(x)} ${f(y)} q${f(rn()*8-4)} ${f(rn()*8-4)} ${f(rn()*10-5)} ${f(rn()*10-5)}" stroke="#e6a3a8" stroke-width=".5" fill="none" opacity=".6"/>`});
+}
 /* ---------- geometry (px) ---------- */
 const S=13, CX=320, CREST=505, TOP=46, BO=108, BI=130, PI_=530, PO=552, R=26; // 1 mm = 13 px, implant Ø4 mm
 const SEPX=212, SEPH=5;
@@ -233,9 +248,9 @@ function draw(){
  let bp=`M${BO} ${TOP} L${BI} ${TOP} L${BI} ${fy}`;
  if(septOn()){for(let x=BI;x<=PI_;x+=4)bp+=` L${x} ${f(surf(x))}`}
  bp+=` L${PI_} ${fy} L${PI_} ${TOP} L${PO} ${TOP} L${PO} ${fy+6} L${CX+78} ${CREST} L${CX-78} ${CREST} L${BO} ${fy+6} Z`;
- o.push(`<path d="${bp}" fill="url(#pBone)" stroke="#c9a27a" stroke-width="1.5"/>`);
+ o.push(`<clipPath id="cpBone"><path d="${bp}"/></clipPath><path d="${bp}" fill="url(#pBone)"/><path d="${bp}" fill="none" stroke="#f4ecdc" stroke-width="12" stroke-linejoin="round" clip-path="url(#cpBone)"/><path d="${bp}" fill="none" stroke="#9c8662" stroke-width="1.3" stroke-linejoin="round"/>`);
  // gingiva
- o.push(`<path d="M${BO-14} ${fy+2} L${CX-82} ${CREST+2} L${CX+82} ${CREST+2} L${PO+14} ${fy+2} L${PO+14} ${fy+22} L${CX+86} ${CREST+16} L${CX-86} ${CREST+16} L${BO-14} ${fy+22} Z" fill="#f4b3aa" opacity=".9"/>`);
+ o.push(`<path d="M${BO-14} ${fy+2} L${CX-82} ${CREST+2} L${CX+82} ${CREST+2} L${PO+14} ${fy+2} L${PO+14} ${fy+22} L${CX+86} ${CREST+16} L${CX-86} ${CREST+16} L${BO-14} ${fy+22} Z" fill="url(#gGing)" stroke="#c46f6a" stroke-width="1"/>`);
  o.push(`<text class="ax" x="${CX+92}" y="${CREST+12}">치은</text>`);
  // PSAA (always visible in buccal wall)
  const psY=CREST-16*S;
@@ -247,7 +262,7 @@ function draw(){
    const py=wHi+(wLo-wHi)*((st.win*3)%1);o.push(`<rect x="${BO-46}" y="${py-4}" width="44" height="8" rx="3" fill="#9aa5b1"/><text class="ax" x="${BO-48}" y="${py-8}" text-anchor="end">피에조</text>`);}
   else{const out=sm(.8,1,st.win);
    o.push(`<rect x="${BO-1}" y="${wHi}" width="${BI-BO+2}" height="${wLo-wHi}" fill="url(#gAir)"/>`);
-   o.push(`<rect x="${BO-1-out*70}" y="${wHi}" width="${BI-BO}" height="${wLo-wHi}" fill="url(#pBone)" stroke="#c9a27a" opacity="${1-st.close*.9}"/>`);
+   o.push(`<rect x="${BO-1-out*70}" y="${wHi}" width="${BI-BO}" height="${wLo-wHi}" fill="url(#pBone)" stroke="#9c8662" stroke-width="1.3" opacity="${1-st.close*.9}"/>`);
    if(st.i<=1)o.push(`<text class="ax" x="${BO-60}" y="${wLo+14}" text-anchor="middle">골개</text>`);}
   const topMm=(CREST-wHi)/S;
   if(st.win>.05)o.push(`<line x1="${BI}" y1="${wHi}" x2="${BI+16}" y2="${wHi}" stroke="#8e5bb5" stroke-width="1.5"/><text class="ax" x="${BI+20}" y="${wHi+4}" style="fill:${topMm>11?'#c0392b':'#5e3d7a'}">창 상연: 치조정에서 ${f(topMm)} mm${topMm>11?' (>11 mm)':''}</text>`);
@@ -258,7 +273,7 @@ function draw(){
   const goal=tech==='hyd'?fy+S:fy+capT;
   let chTop=CREST-(CREST-goal)*st.drill;
   if(st.i>=1){chTop=tech==='hyd'?(fy+S-(S)*(st.breach??1)):fy-st.elev*S+capT}
-  o.push(`<rect x="${CX-R+3}" y="${chTop}" width="${2*R-6}" height="${CREST-chTop+2}" fill="#5b3a2e" opacity=".82"/>`);
+  o.push(`<rect x="${CX-R+3}" y="${chTop}" width="${2*R-6}" height="${CREST-chTop+2}" fill="#4a2620" opacity=".85"/>`);
   if(tech==='od'&&st.i===0){for(let k=0;k<6;k++){const yy=CREST-(CREST-chTop)*(k+.5)/6;o.push(`<circle cx="${CX-R-2-((tt*30+k*7)%6)}" cy="${yy}" r="2" fill="#e4c6a2"/><circle cx="${CX+R+2+((tt*30+k*5)%6)}" cy="${yy+6}" r="2" fill="#e4c6a2"/>`)}}
  }
  // graft / clot / fluid region
@@ -271,28 +286,28 @@ function draw(){
  }
  // bone cap (osfe/od)
  if(tech==='osfe'||tech==='od'){const capT=S*(tech==='od'?1.4:1),y0=fy-st.elev*S;
-  if(st.drill>=1)o.push(`<rect x="${CX-R+3}" y="${y0}" width="${2*R-6}" height="${capT}" rx="3" fill="${tech==='od'?'#ead2b0':'url(#pBone)'}" stroke="#c9a27a"/>`);}
+  if(st.drill>=1)o.push(`<rect x="${CX-R+3}" y="${y0}" width="${2*R-6}" height="${capT}" rx="3" fill="${tech==='od'?'url(#pDense)':'url(#pBone)'}" stroke="#9c8662" stroke-width="1.2"/>`);}
  // instruments
  if(tech!=='lat'&&st.i===0&&st.drill<1){const tip=CREST-(CREST-(tech==='hyd'?fy+S:fy+S*(tech==='od'?1.4:1)))*st.drill;
-  o.push(`<rect x="${CX-R+6}" y="${tip}" width="${2*R-12}" height="${CREST+70-tip}" fill="#a7b1bb" stroke="#6e7884"/>`);
+  o.push(`<rect x="${CX-R+6}" y="${tip}" width="${2*R-12}" height="${CREST+70-tip}" fill="url(#gSteel)" stroke="#5f6a75"/>`);
   for(let k=0;k<12;k++){const yy=tip+((k*14+tt*(tech==='od'?-60:60))%168+168)%168;if(yy<CREST+70)o.push(`<line x1="${CX-R+6}" y1="${yy}" x2="${CX+R-6}" y2="${yy+8}" stroke="#6e7884" stroke-width="2"/>`)}
   o.push(`<text class="lbl2" x="${CX+R+10}" y="${CREST-30}">${tech==='od'?'OD 버 · 반시계(압축)':'드릴 · 시계(절삭)'}</text>`);}
  if(tech==='osfe'&&st.i===1){const capT=S,tip=fy-st.elev*S+capT;
-  o.push(`<rect x="${CX-R+8}" y="${tip}" width="${2*R-16}" height="${CREST+70-tip}" fill="#b6bfc8" stroke="#6e7884"/>`);
+  o.push(`<rect x="${CX-R+8}" y="${tip}" width="${2*R-16}" height="${CREST+70-tip}" fill="url(#gSteel)" stroke="#5f6a75"/>`);
   o.push(`<text class="lbl2" x="${CX+R+10}" y="${CREST-30}">오스테오톰</text>`);
   if(st.tap)o.push(`<text class="hit" x="${CX+R+16}" y="${CREST+40}">탁!</text>`);}
  if(tech==='od'&&st.i===1){const tip=fy-st.elev*S+S*1.4;
-  o.push(`<rect x="${CX-R+6}" y="${tip}" width="${2*R-12}" height="${CREST+70-tip}" fill="#a7b1bb" stroke="#6e7884"/>`);
+  o.push(`<rect x="${CX-R+6}" y="${tip}" width="${2*R-12}" height="${CREST+70-tip}" fill="url(#gSteel)" stroke="#5f6a75"/>`);
   o.push(`<text class="lbl2" x="${CX+R+10}" y="${CREST-30}">OD 버가 다진 골을 밀어 올림</text>`);}
  if(tech==='hyd'&&st.i===1){
-  if((st.breach??1)<1){o.push(`<rect x="${CX-R+8}" y="${fy+S-S*st.breach}" width="${2*R-16}" height="${CREST+70-(fy+S-S*st.breach)}" fill="#b6bfc8" stroke="#6e7884"/>`)}
+  if((st.breach??1)<1){o.push(`<rect x="${CX-R+8}" y="${fy+S-S*st.breach}" width="${2*R-16}" height="${CREST+70-(fy+S-S*st.breach)}" fill="url(#gSteel)" stroke="#5f6a75"/>`)}
   else{o.push(`<rect x="${CX-8}" y="${fy}" width="16" height="${CREST+70-fy}" fill="#6fb3e0" stroke="#3d86b5"/><text class="lbl2" x="${CX+R+10}" y="${CREST-30}">식염수 주입 → 수압</text>`)}}
  if(tech==='lat'&&st.i===1){const fx=BI+(CX+R+S*1.5-BI)*st.p,my=Math.min(memY(fx,st)+5,fy-3),wm=(wLo+wHi)/2;
   o.push(`<path d="M${BO-36} ${wm} L${BI+4} ${wm} Q${(BI+fx)/2} ${my+12} ${fx} ${my}" fill="none" stroke="#6e7884" stroke-width="4" stroke-linecap="round"/><text class="lbl2" x="${BO-30}" y="${wm-8}" text-anchor="middle">큐렛</text>`);}
  // implant
  if(st.imp>0){const apex=CREST-len*S*st.imp;
   const top=apex+len*S;o.push(`<g><path d="M${CX-R} ${top} L${CX-R} ${apex+10} Q${CX-R} ${apex} ${CX-R+10} ${apex} L${CX+R-10} ${apex} Q${CX+R} ${apex} ${CX+R} ${apex+10} L${CX+R} ${top} Z" fill="url(#gImp)" stroke="#55606b"/>`);
-  for(let y=apex+14;y<top-6;y+=11)o.push(`<line x1="${CX-R}" y1="${y}" x2="${CX+R}" y2="${y+5}" stroke="#55606b" stroke-width="1.2" opacity=".7"/>`);
+  for(let y=apex+14;y<top-6;y+=11){o.push(`<path d="M${CX-R} ${y} L${CX-R-4} ${y+3} L${CX-R} ${y+7} Z M${CX+R} ${y+4} L${CX+R+4} ${y+7} L${CX+R} ${y+11} Z" fill="#8a949e" stroke="#4d5761" stroke-width=".8"/><line x1="${CX-R}" y1="${y}" x2="${CX+R}" y2="${y+5}" stroke="#4d5761" stroke-width="1.1" opacity=".55"/><line x1="${CX-R}" y1="${y+2}" x2="${CX+R}" y2="${y+7}" stroke="#f4f7f9" stroke-width=".8" opacity=".45"/>`)}
   o.push(`</g>`);}
  // membrane
  const off=tk/2,pts=[];
@@ -300,7 +315,9 @@ function draw(){
  for(let x=BI+off;x<=PI_-off;x+=3){let y=memY(x,st)-off;if(ms==='odonto')y+=Math.sin(x/7)*3;pts.push([x,y])}
  pts.push([PI_-off,memY(PI_-off,st)-off]);pts.push([PI_-off,TOP]);
  const md='M'+pts.map(p=>f(p[0])+' '+f(p[1])).join(' L');
- o.push(`<path d="${md}" fill="none" stroke="${ms==='odonto'?'#a8445c':'#e07a8f'}" stroke-width="${Math.max(3,tk)}" stroke-linejoin="round" opacity=".92"/>`);
+ const mw=Math.max(3,tk),od_=ms==='odonto';
+ o.push(`<path d="${md}" fill="none" stroke="${od_?'#7d2c40':'#a95361'}" stroke-width="${mw+2}" stroke-linejoin="round"/><path d="${md}" fill="none" stroke="${od_?'#a8445c':'#d98591'}" stroke-width="${mw}" stroke-linejoin="round"/><path d="${md}" fill="none" stroke="#fbe3e6" stroke-width="${Math.max(1,mw*.28)}" stroke-linejoin="round" opacity=".75" transform="translate(0 ${f(-mw*.22)})"/>`);
+ if(mw>6)o.push(`<path d="${md}" fill="none" stroke="#b03a4c" stroke-width="1" stroke-dasharray="9 14 4 18" stroke-linejoin="round" opacity=".55" transform="translate(0 ${f(mw*.15)})"/>`);
  o.push(`<text class="lbl2" x="${PI_-60}" y="${memY(PI_-60,st)-tk-8}" text-anchor="middle">슈나이더막</text>`);
  // septum tension
  if(septOn()&&st.elev*prof(SEPX,H)>.3&&!perf){const a=.55+.45*Math.sin(tt*8),ty=memY(SEPX,st)-off;o.push(`<circle cx="${SEPX}" cy="${ty}" r="${12+4*a}" fill="none" stroke="#c0392b" stroke-width="3" opacity="${a}"/><text class="lbl2" x="${SEPX+20}" y="${ty-14}" style="fill:#c0392b">격벽을 넘어가며 긴장 집중</text>`)}
