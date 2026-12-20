@@ -3,7 +3,7 @@ title: "Preserving the Socket Dimensions With Bone Grafting in Single Sites: An 
 authors: Tassos Irinakis, Moe Tabesh
 year: 2007
 date: 2007-01-01
-doi: null
+doi: 10.1563/0.824.1
 source: irinakis-2007-preserving-socket-dimensions-bone-grafting.md
 category: [bone-regeneration/ridge-preservation]
 evidence_level: narrative-review
