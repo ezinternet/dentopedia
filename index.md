@@ -6061,6 +6061,7 @@ tags: []
 - [[implants/osteotomy-thermal/stocchero-2016-undersized-implant-preparation-outcomes-sr]] — Stocchero 2016 · sr(초록만): undersized 골삭제는 저밀도골에서 토크↑, 장기 BIC 비슷; MBL 데이터 부재 — 압박의 치조정 안전성 미검증 (DOI 10.11607/jomi.5340)
 - [[implants/soft-tissue/miselli-2025-implant-supracrestal-complex-conditioning-through]] — Miselli 2025 · case-report(n=2): "X technique" ISC 컨디셔닝 + 개별 emergence profile conformer + blue®m; 정량 측정 없음, COI 진술 없음 — "Umbrella concept" 용어는 논문에 없음 (DOI 10.21142/2523-2754-1302-2025-246)
 - [[implants/isq/monje-2019-relationship-between-primary-mechanical-and]] — Monje 2019 · sr+ma(메타회귀 37편, AO 2018): 1차→2차 RFA 강한 양의 관계; ISQ·IT 모두 생존 예측 못함, ISQ는 MBL 무관(P=.970)이나 IT↑ → MBL↑(P=.027, R² 30.8%) — 고토크 1차안정성이 치조정 골에 불리할 수 있음; I² 98.6–99.9% (DOI 10.11607/jomi.19suppl.g1)
+- [[implants/isq/razaghi-2025-significance-primary-stability-nonimmediately-loaded-implants]] — Razaghi 2025 · sr+ma(79편·개별 1,413개·MA 7편, 초록만): 비즉시부하 한정 — ISQ <60 생존 97.7%·IT <35 Ncm 95.2%; 실패 OR ISQ≥60 0.54(0.17–1.75)·IT≥35 0.82(0.13–5.40) 유의차 없음, CI 넓어 '동등' 아님; 즉시부하엔 미적용 (DOI 10.11607/ijp.9115)
 - [[implants/canullo-2022-hybrid-funnel-technique-a-novel]] — Canullo 2022 · case-report(7명·10개, 전문): HFT(피질골 드릴 제거 + 수질골 압밀) 12개월 생존 100%, MBL 0.17±0.21 mm, 평균 IT 28.8 Ncm; 대조군 없음 — 2026 3년 대조시험의 파일럿 (DOI 10.3390/dj10090157)
 
 ## 치과 기본기구·진찰기구 (Dental Instruments) — NEW category (added 2026-12-03)
