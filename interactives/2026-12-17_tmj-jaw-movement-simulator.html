@@ -24,6 +24,8 @@ notes: |
   과두 단면을 Osama 2025 CBCT 정상군 치수로 다시 그림(외이도·후관절돌기·외측익돌근 상/하두), CBCT/MRI 보기.
   Bennett 각 ≈9°(Tăut 2024), 좌우 차 0.5°(Lešić 2023). DDwoR 개구제한은 Young 2015, 편위/편향은 Kim 2012.
   Christensen 현상·즉시 측방이동·원판 상대 회전은 교과서 단순화, 화면에 명시.
+  v6(2026-12-20): 시각 개편 — 해부 그림 보기의 과두 단면을 해면골 다공 질감 + 피질골 띠로(과두 무늬는 과두와 함께 이동),
+  외측익돌근 섬유결·흰 건, 위에서 본 하악 상아색 부조·에나멜 광택, 회전중심 패널 상아색. 원판 색·역할 색·CBCT/MRI 보기·운동학은 v5와 동일.
 ---
 -->
 <!DOCTYPE html>
@@ -34,7 +36,7 @@ notes: |
 <title>턱관절 움직임 시뮬레이터 — 개구·전방·측방·원판변위</title>
 <script>
 /* llm-wiki cache-refresh */
-const PAGE_VERSION = '20261218-v5';
+const PAGE_VERSION = '20261220-v6';
 const _VK = 'tmj_jaw_movement_ver';
 const _HK = 'tmj_jaw_movement_hidden';
 try {
@@ -133,15 +135,15 @@ footer{padding:0 16px 28px}
 <h3>위에서 본 하악 <em>위에서 내려다본 그대로 · 환자 우측 = 화면 오른쪽</em></h3>
 <svg id="top" viewBox="20 58 420 372" role="img" aria-label="위에서 본 하악과 양측 과두">
 <defs>
-<linearGradient id="gB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fde0c3"/><stop offset="1" stop-color="#efb98d"/></linearGradient>
+<linearGradient id="gB" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#f6efe1"/><stop offset=".55" stop-color="#e9dbc0"/><stop offset="1" stop-color="#d6c29e"/></linearGradient><radialGradient id="gT" cx=".42" cy=".38" r=".65"><stop offset="0" stop-color="#fffdf7"/><stop offset=".6" stop-color="#f3ecdd"/><stop offset="1" stop-color="#cfbfa2"/></radialGradient><filter id="bL" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/><feDiffuseLighting in="b" surfaceScale="4" diffuseConstant="1.1" lighting-color="#fff" result="l"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComposite in="SourceGraphic" in2="l" operator="arithmetic" k1="1.1" result="m"/><feSpecularLighting in="b" surfaceScale="4" specularConstant=".25" specularExponent="12" lighting-color="#fffaf0" result="s"><feDistantLight azimuth="225" elevation="50"/></feSpecularLighting><feComposite in="m" in2="SourceAlpha" operator="in" result="m2"/><feComposite in="s" in2="SourceAlpha" operator="in" result="s2"/><feMerge><feMergeNode in="m2"/><feMergeNode in="s2"/></feMerge></filter>
 <marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#3fb6d0"/></marker>
 </defs>
 <g id="fixedTop"></g>
-<path id="mandTop" fill="url(#gB)" stroke="#d9956a" stroke-width="1.6" stroke-linejoin="round"/>
+<path id="mandTop" fill="url(#gB)" stroke="#9c8662" stroke-width="1.4" stroke-linejoin="round" filter="url(#bL)"/>
 <g id="teethTop"></g>
 <g id="upTop"></g>
 <path id="midLow" stroke="#c0392b" stroke-width="2.4" stroke-linecap="round"/>
-<path id="condR" stroke-width="1.6"/><path id="condL" stroke-width="1.6"/>
+<path id="condR" stroke-width="1.6" filter="url(#bL)"/><path id="condL" stroke-width="1.6" filter="url(#bL)"/>
 <path id="hinge" stroke="#1f6f8b" stroke-width="1.6" stroke-dasharray="5 4" fill="none"/>
 <g class="mu"><path id="lpR" stroke="#3fb6d0" stroke-linecap="round" marker-end="url(#ah)"/><path id="lpL" stroke="#3fb6d0" stroke-linecap="round" marker-end="url(#ah)"/></g>
 <g id="bennett"></g>
@@ -244,7 +246,7 @@ const SG=(()=>{
   return{I,O,al}}
  AL0=disc({th:0,y:0,z:0},1).al;
  const PAL={
-  ill:{bg:'#fbf6ef',boneS:'#b9774a',cw:.42,disc:'#5a86c5',discS:'#2f5c99',retro:'#f2c0c3',retroS:'#c97a80',musc:'#c96a62',eam:'#fbf6ef',eamS:'#b9774a',txt:'#3b2f3f',halo:'#fffaf3',soft:true,cc:'#1f6f8b'},
+  ill:{bg:'#fbf6ef',boneS:'#8c7553',cw:.16,disc:'#5a86c5',discS:'#2f5c99',retro:'#ebb3b1',retroS:'#c47b7c',musc:'#ad3e36',eam:'#4a3a2a',eamS:'#8c7553',txt:'#3b2f3f',halo:'#fffaf3',soft:true,cc:'#1f6f8b'},
   cbct:{bg:'#141414',bone:'#c9c9c9',boneS:'#f4f4f4',cw:.6,eam:'#000',eamS:'#9a9a9a',txt:'#e8e8e8',halo:'#141414',soft:false,cc:'#ffb347'},
   mri:{bg:'#6e6e6e',bone:'#e3ddd0',boneS:'#0e0e0e',cw:.6,disc:'#262626',discS:'#141414',retro:'#b4b4b4',retroS:'#8a8a8a',musc:'#4d4d4d',eam:'#060606',eamS:'#060606',txt:'#fafafa',halo:'#4a4a4a',soft:true,cc:'#ffb347'}};
  let rmode='ill';const panes=[];
@@ -252,19 +254,30 @@ const SG=(()=>{
  const pathD=pd(GY.filter(y=>y<=YMAX+.01).map(y=>[y,zAt(y,THMAX*y/YMAX)]),false);
  function pane(svg,id){
   svg.setAttribute('viewBox','-16 -11.5 38 27');
-  const df=el('defs',{},svg),pt=el('pattern',{id:'trab'+id,width:1.6,height:1.6,patternUnits:'userSpaceOnUse'},df);
-  el('rect',{width:1.6,height:1.6,fill:'#f5dcc1'},pt);el('circle',{cx:.4,cy:.5,r:.23,fill:'#e6be98'},pt);el('circle',{cx:1.2,cy:1.2,r:.18,fill:'#ebc7a4'},pt);
-  el('path',{d:'M0 1.1 L.7 .9 M.9 .2 L1.6 .5',stroke:'#e9c29d','stroke-width':.12},pt);
+  const df=el('defs',{},svg);let sd_=id==='L'?5:9;const rn=()=>{sd_=(sd_*16807)%2147483647;return sd_/2147483647};
+  const mkTrab=pid=>{const T=5,pt=el('pattern',{id:pid,width:T,height:T,patternUnits:'userSpaceOnUse'},df);el('rect',{width:T,height:T,fill:'#eee2c8'},pt);
+   for(let k=0;k<48;k++){const x=.35+rn()*(T-.7),y=.35+rn()*(T-.7),rx=.12+rn()*.3,ry=.09+rn()*.2;
+    el('ellipse',{cx:x.toFixed(2),cy:y.toFixed(2),rx:rx.toFixed(2),ry:ry.toFixed(2),transform:`rotate(${(rn()*180).toFixed(0)} ${x.toFixed(2)} ${y.toFixed(2)})`,fill:rn()<.5?'#d4bf98':'#c8b087',stroke:'#b49a70','stroke-width':.04,opacity:(.6+rn()*.4).toFixed(2)},pt)}
+   for(let k=0;k<22;k++){const x=rn()*T,y=rn()*T;el('circle',{cx:x.toFixed(2),cy:y.toFixed(2),r:(.025+rn()*.05).toFixed(3),fill:'#9c8160',opacity:.7},pt)}return pt};
+  mkTrab('trab'+id);const ptC=mkTrab('trabC'+id);
+  const cpB=el('clipPath',{id:'cpB'+id},df),cpBp=el('path',{},cpB),cpC=el('clipPath',{id:'cpC'+id},df),cpCp=el('path',{},cpC);
   const L={};
   L.bg=el('rect',{x:-16,y:-11.5,width:38,height:27},svg);
   L.bone=el('path',{d:pd([...SURFd,[23,11.5],[-17,11.5]],true)+` M${f(EAM.y+EAM.ry)} ${f(-EAM.z)} a${EAM.ry} ${EAM.rz} 0 1 0 ${f(-2*EAM.ry)} 0 a${EAM.ry} ${EAM.rz} 0 1 0 ${f(2*EAM.ry)} 0Z`,'fill-rule':'evenodd','stroke-linejoin':'round'},svg);
+  cpBp.setAttribute('d',L.bone.getAttribute('d'));cpBp.setAttribute('clip-rule','evenodd');
+  L.cortB=el('path',{d:L.bone.getAttribute('d'),fill:'none',stroke:'#f4ecdc','stroke-width':1.5,'clip-path':`url(#cpB${id})`},svg);
+  L.cortB2=el('path',{d:L.bone.getAttribute('d'),fill:'none',stroke:'#e2d3b4','stroke-width':.5,'stroke-dasharray':'.15 .35','clip-path':`url(#cpB${id})`,transform:'translate(0 .55)'},svg);
   L.eam=el('ellipse',{cx:EAM.y,cy:-EAM.z,rx:EAM.ry,ry:EAM.rz,'stroke-width':.15},svg);
   L.path=el('path',{d:pathD,fill:'none','stroke-width':.14,'stroke-dasharray':'.4 .4',opacity:.8},svg);
   L.retro=el('path',{'stroke-width':.12,'stroke-linejoin':'round'},svg);
   L.lamS=el('path',{fill:'none','stroke-width':.1},svg);L.lamI=el('path',{fill:'none','stroke-width':.1},svg);
   L.mSup=el('path',{fill:'none','stroke-linecap':'round','stroke-width':1.5,opacity:.85},svg);
   L.mInf=el('path',{fill:'none','stroke-linecap':'round','stroke-width':2.6,opacity:.85},svg);
+  const fibG=(w,n)=>{const g=el('g',{},svg),A=[];for(let k=0;k<n;k++){const o=(k/(n-1)-.5)*w*.78;A.push(el('path',{fill:'none',stroke:k%3?'#5e1a15':'#f6c9bd','stroke-width':k%3?.06:.05,'stroke-opacity':k%3?.55:.45,transform:`translate(0 ${f(o)})`},g))}
+   const tn=el('path',{fill:'none',stroke:'#f1e9dc','stroke-width':w*.94,'stroke-linecap':'butt','stroke-dasharray':`${w>2?1.0:1.2} 99`,opacity:.8},g);return{g,A,tn}};
+  L.fS=fibG(1.5,7);L.fI=fibG(2.6,11);
   L.cond=el('path',{'stroke-linejoin':'round'},svg);
+  L.cortC=el('path',{fill:'none',stroke:'#f4ecdc','stroke-width':1.3,'clip-path':`url(#cpC${id})`},svg);
   L.disc=el('path',{'stroke-width':.12,'stroke-linejoin':'round'},svg);
   L.cc=el('circle',{r:.34},svg);
   L.lab=el('g',{},svg);
@@ -278,7 +291,10 @@ const SG=(()=>{
    L.bone.setAttribute('fill',bone);L.bone.setAttribute('stroke',p.boneS);L.bone.setAttribute('stroke-width',p.cw);
    L.eam.setAttribute('fill',p.eam);L.eam.setAttribute('stroke',p.eamS);
    L.cond.setAttribute('fill',bone);L.cond.setAttribute('stroke',p.boneS);L.cond.setAttribute('stroke-width',p.cw);
-   L.cond.setAttribute('d',pd(CONDd.map(q=>W(q,st)),true));
+   const cdD=pd(CONDd.map(q=>W(q,st)),true);L.cond.setAttribute('d',cdD);
+   const ill=rmode==='ill';
+   if(ill){L.cond.setAttribute('fill',`url(#trabC${id})`);ptC.setAttribute('patternTransform',`translate(${f(st.y)} ${f(-st.z)}) rotate(${(st.th||0).toFixed(2)})`);cpCp.setAttribute('d',cdD);L.cortC.setAttribute('d',cdD)}
+   [L.cortB,L.cortB2,L.cortC,L.fS.g,L.fI.g].forEach(e=>e.style.display=ill?'':'none');
    L.cc.setAttribute('cx',f(st.y));L.cc.setAttribute('cy',f(-st.z));L.cc.setAttribute('fill',p.cc);L.path.setAttribute('stroke',p.cc);
    [L.disc,L.retro,L.lamS,L.lamI,L.mSup,L.mInf,B.disc,B.retro,B.mS,B.mI].forEach(e=>e.style.display=p.soft?'':'none');
    if(p.soft){
@@ -293,6 +309,7 @@ const SG=(()=>{
     const am=[(g.O[0][0]+g.I[0][0])/2,(g.O[0][1]+g.I[0][1])/2],fov=W([2.7,-3.6],st);
     L.mSup.setAttribute('d',pd([am,[am[0]+2.6,am[1]-2.6],[am[0]+7,am[1]-5.2],[22.5,-6.4]],false));L.mSup.setAttribute('stroke',p.musc);
     L.mInf.setAttribute('d',pd([fov,[fov[0]+4.5,fov[1]-1.6],[22.5,-10.6]],false));L.mInf.setAttribute('stroke',p.musc);
+    if(ill)[[L.fS,L.mSup],[L.fI,L.mInf]].forEach(([F,M])=>{const d=M.getAttribute('d');F.A.forEach(a=>a.setAttribute('d',d));F.tn.setAttribute('d',d)});
     const k=g.O.length-3,dc=[(g.O[k][0]+g.I[k][0])/2,(g.O[k][1]+g.I[k][1])/2];
     B.disc.setAttribute('x',f(dc[0]-.2));B.disc.setAttribute('y',f(-dc[1]+.45));B.disc.setAttribute('style','fill:#fff;stroke:none;font-size:1.2px');
     B.retro.setAttribute('x',f(neckP[0]-2.9));B.retro.setAttribute('y',f(-neckP[1]+2.4));
@@ -365,7 +382,7 @@ const COND_L=mir(COND_R);
  el('text',{x:36,y:80,class:'lbl2'},g).textContent='L 환자 좌측';
  el('text',{x:424,y:80,class:'lbl2','text-anchor':'end'},g).textContent='환자 우측 R';
  el('text',{x:230,y:424,class:'ax','text-anchor':'middle'},g).textContent='↑ 전방';
- const tg=$('#teethTop');TEETH.forEach(()=>el('circle',{fill:'#fffdf8',stroke:'#c9b9a5','stroke-width':1},tg));
+ const tg=$('#teethTop');TEETH.forEach(()=>el('circle',{fill:'url(#gT)',stroke:'#a8977a','stroke-width':1},tg));
 })();
 
 /* ---------- sagittal panes ---------- */
@@ -408,11 +425,12 @@ const COR=(()=>{
  const pd=(pts,closed)=>cr(pts.map(([y,z])=>[y,-z]),closed);
  const LM=[[0,4.6],[2.2,4],[3.6,1.8],[3.4,-1.6],[4.6,-6],[9,-10.6],[15,-12.4],[21,-9.5],[26.5,-3.4],[29.5,-5],[30.8,-13],[32,-23],[35,-30.6],[40,-32.6],[52,-32.8],[64,-32.4],[76,-31.8],[83,-31],[86,-30.5],[87.2,-34],[86.6,-42],[84.6,-52],[84.2,-60],[80,-66.4],[70,-67.4],[50,-64.4],[26,-60.6],[8,-58.6],[-1.5,-56],[-5.2,-47],[-5.4,-30],[-4.8,-15],[-3.6,-6],[-4.4,-0.4],[-3.5,2.4],[-1.9,4.0]];
  el('rect',{x:-36,y:-14,width:142,height:92,fill:'#fbf6ef',rx:3},sv);
- el('path',{d:pd(SG.SURFd,false),fill:'none',stroke:'#b9774a','stroke-width':.7},sv);
+ el('path',{d:pd(SG.SURFd,false),fill:'none',stroke:'#8c7553','stroke-width':.7},sv);
  el('path',{d:pd([[38,-28.6],[52,-28.4],[66,-28.6],[80,-29.4],[88.5,-32.8]],false),fill:'none',stroke:'#8a7a6a','stroke-width':.8,'stroke-dasharray':'2 1.2'},sv);
  el('text',{x:50,y:25.4,style:'font:600 3px "Gothic A1",sans-serif;fill:#8a7a6a'},sv).textContent='상악 치열 (고정)';
  el('path',{d:pd(LM,true),fill:'none',stroke:'#c9bba9','stroke-width':.5,'stroke-dasharray':'1.4 1'},sv);
- const mand=el('path',{fill:'#f6dfc6',stroke:'#b9774a','stroke-width':.6,'stroke-linejoin':'round'},sv);
+ const cg=el('defs',{},sv);cg.innerHTML='<linearGradient id="gCor" x1="0" y1="0" x2=".3" y2="1"><stop offset="0" stop-color="#f6efe1"/><stop offset="1" stop-color="#dccaa8"/></linearGradient>';
+ const mand=el('path',{fill:'url(#gCor)',stroke:'#8c7553','stroke-width':.6,'stroke-linejoin':'round'},sv);
  el('ellipse',{cx:-.2,cy:32.4,rx:10.8,ry:7.4,fill:'rgba(217,130,43,.08)',stroke:'#d9822b','stroke-width':.45,'stroke-dasharray':'1.2 .9'},sv);
  el('text',{x:-.2,y:42.8,'text-anchor':'middle',style:'font:700 2.8px "Gothic A1",sans-serif;fill:#a35d16'},sv).textContent='Mehl 2025 실측 평균';
  const fin=el('path',{fill:'#d9822b',stroke:'#fff','stroke-width':.35},sv);
@@ -527,7 +545,7 @@ function tick(now){
  const tc=$('#teethTop').children;TEETH.forEach(([x,y,r],i)=>{const p=TPF([x,y,-32]);tc[i].setAttribute('cx',f(p[0]));tc[i].setAttribute('cy',f(p[1]));tc[i].setAttribute('r',f(r*1.7))});
  const m1=TPF([0,88,-40]),m2=TPF([0,72,-38]);$('#midLow').setAttribute('d',`M${f(m1[0])} ${f(m1[1])} L${f(m2[0])} ${f(m2[1])}`);
  const role=ROLE(mode);
- const ccol=r=>r[1]==='w'?['#bfe6d9','#1f8b6f']:r[1]==='n'?['#fbd2a8','#e07b1e']:r[1]==='x'?['#f4c0b8','#c0392b']:['#fde0c3','#d9956a'];
+ const ccol=r=>r[1]==='w'?['#bfe6d9','#1f8b6f']:r[1]==='n'?['#fbd2a8','#e07b1e']:r[1]==='x'?['#f4c0b8','#c0392b']:['#ece2cc','#9c8662'];
  [['R',COND_R,role[0]],['L',COND_L,role[1]]].forEach(([s,C,r])=>{const e=$('#cond'+s),c=ccol(r);e.setAttribute('d',cr(C.map(TPF),true));e.setAttribute('fill',c[0]);e.setAttribute('stroke',c[1])});
  const cR=F([50,0,0]),cL=F([-50,0,0]),hR=TP(cR),hL=TP(cL);
  $('#hinge').setAttribute('d',`M${f(hR[0])} ${f(hR[1])} L${f(hL[0])} ${f(hL[1])}`);
