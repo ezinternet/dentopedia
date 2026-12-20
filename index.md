@@ -635,6 +635,7 @@ tags: []
 
 - [[bone-regeneration/ferraz-2023-bone-grafts-dental-medicine-overview-autografts]] — 자가골·동종골·이종골·합성골을 비교한 2023년 narrative review: 자가골은 골형성·골유도·골전도 모두 갖춘 gold standard이나 공여부 이환율·공급 제한, 이종골(Bio-Oss, Ca/P 1.67)은 치과에서 가장 널리 쓰이나 골유도성 논란, 합성재(인산칼슘 시멘트·HA·TCP·생활성유리·폴리머)는 가용성·조작성이 장점이나 임계크기(>5 mm) 결손에서 골유도성 부족; 중간엽세포·성장인자 결합 시 신생골 형성이 가장 좋았고 인체 비교연구 필요.
 - [[bone-regeneration/saleh-2026-ridge-augmentation-edentulous-maxilla-outcome-measures]] — Saleh 2026 · sr(전향 연구 14편=11 코호트, COSMIN): 상악 무치악 치조제 증대술 결과 측정도구 지도화 — PROM 보고 45.5%, 방사선 골수준 63.6%·합병증 45.5%; OHIP-49NL·DSQ 우수, OHIP-19E 구조타당도 의심 (GCCG Group 3 근거 SR, DOI 10.1111/clr.70060)
+- [[bone-regeneration/ridge-preservation/yerke-2017-effect-platelet-rich-fibrin-calcium]] — 건강한 비흡연 성인 23명 파일럿 RCT: PRF-CSH·PRP-CSH는 콜라겐 드레싱·무이식 대비 발치와 연조직 폐쇄 이득 없음 (21일 ANOVA p=0.628, 전 시점 군간 유의차 없음; 군당 5–8개 소켓, 검정력 부족)
 
 ## PDRN — 폴리데옥시리보뉴클레오티드 (Polydeoxyribonucleotide)
 - [[overviews/pdrn-dentistry-evidence-synthesis]] — Synthesis 2026-05-31 (17편 종합): 기전(A2A 수용체+salvage pathway) 탄탄. 근거가 둘로 갈림 — **진통·항염**은 human 근거 강함(발치 RCT 1 + TMJ 후향코호트 1 + 비치과 SR/MA 2), **재생**은 전부 animal·in vitro·zone/outcome 한정·시간 전엽(초기 가속 후 종점 수렴); 1차 골유착(BIC/BAFO)·연조직 volume 무차이; dose 비선형; autograft 대체 미입증; MRONJ 기전 근거 추가; 저위험 adjunct로 합리적.
@@ -1744,6 +1745,7 @@ tags: []
 - [[digital-workflow/sui-2026-influence-of-a-digital-versus]] — 후향 코호트(n=239, 베이징대 제1병원): 후방부 단일 임플란트 모놀리식 지르코니아 크라운 디지털(IOS+보조 교합 장치) vs 기존 워크플로우 — 최대·평균 교합 편차·조정 면적·OTR 모두 디지털 우위(P<0.001), ROF 분포 생리적(임플란트↓·인접치↑), 기공실 시간 단축, 조정 필요 크라운 감소(2026)
 - [[digital-workflow/hashemi-2022-fully-digital-versus-conventional-workflows]] — 하악 후방 3유닛 ISFDP 디지털 vs. 기존 워크플로우 전향적 교차시험: 정확도·수동성·교합·미적 평가 동등, 총 제작시간 디지털 유의하게 단축 (p<0.001)
 - [[digital-workflow/saad-2024-reliability-of-the-digital-functionally]] — 디지털 기능적발생경로(Digital FGP) RCT: PSM 측방 교합 압력 20.62% vs 26.00%(p<0.0001); 밀링 전 편심 간섭 제거로 연삭 조정 최소화
+- [[digital-workflow/abu-arqub-2025-accuracy-full-arch-scans-itero]] — 전향적 임상연구(1명, iTero Element 2, 술자 2명×2시점, 전악 스캔 60회; 초록만): 기준구 6개 선형거리 거의 전부 실측과 유의차이나 술자 간 차이는 AB -0.021 vs -0.06 mm, AC -0.044 vs -0.167 mm로 임상적 무의미, 교정 진단·계획에 허용 가능 (2025)
 
 ## 교정치료 (Orthodontics)
 
@@ -2014,6 +2016,7 @@ tags: []
 - [[resin-bonding/koup-2024-selective-enamel-etch-technique]] — Koup & Blatz 2024 · narrative-review · SEE 기법 종합 리뷰: 자가부식/유니버설 접착제 사용 시 인산을 법랑질에만 선택 적용 권장 (Compend Contin Educ Dent 45(5):243-247, PMID 38900462, 초록만)
 - [[resin-bonding/amran-2023-accuracy-selective-enamel-etching]] — Amran et al. 2023 · in-vitro · SEE 정확도 컴퓨터 보조 영상 분석: 정확도 61.1-87.0%, 와동 유형별 유의차(제5급>제2급>제4급), 적용시간과 무상관 (Oper Dent 48(5):538-545, DOI 10.2341/22-114-L, 초록만)
 - [[resin-bonding/hamdy-2025-application-mode-aging-primary-enamel]] — Hamdy et al. 2025 · in-vitro · 유치 법랑질 μTBS: 선택적 산부식이 μTBS 유의 증가(p<0.001), 15s vs 30s 무차이, 6개월 시효가 SU 감소 (Int J Paediatr Dent 35(4):815-828, DOI 10.1111/ipd.13293, 초록만)
+- [[resin-bonding/alpoz-2005-evaluation-bonding-procedure-clearfil-se]] — 유치 5급 와동 Clearfil SE Bond+콤포머 SEM(in vitro, 10치아): 균질한 혼화층 약 3-4 µm·짧은 레진 탭·도말층 잔존; 10% 폴리아크릴산 15초 추가 시 도말층 완전 제거·세관 개방·레진 탭 증가, 결합강도·통계 없음
 
 ## 전신질환·약물 (Drug / Systemic Medicine)
 - [[drug/anticoagulants/kim-2026-dental-complications-antithrombotic-korean-cohort]] — Kim 2026 · retrospective · 한국 2개 자료(병원 n=1,878·건보 714,397건): 술후 출혈 2.18%, VKA+헤파린 브리징 OR 9.84, 골이식 동반 임플란트 OR 10.52; 논문 내 불일치 다수 (DOI 10.1016/j.identj.2026.109649)
