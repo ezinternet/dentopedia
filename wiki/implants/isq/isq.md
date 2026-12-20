@@ -2,7 +2,7 @@
 title: "임플란트·ISQ — isq"
 authors: navigation
 year: 2026
-date: 2026-11-22
+date: 2026-12-20
 doi: N/A
 source: navigation
 category: implants/isq
@@ -15,20 +15,20 @@ tags: [navigation, category-index, isq]
 > [!summary] 한국어 핵심요약
 > - **분야**: 임플란트·ISQ
 > - **범위**: ISQ/RFA measurement, stability dip, loading decision thresholds
-> - **수록 논문**: 96편
+> - **수록 논문**: 101편
 
 ## Three-line Summary
 
 **Scope**: ISQ/RFA measurement, stability dip, loading decision thresholds
-**Indexed papers**: 96 papers in `wiki/implants/isq/`.
+**Indexed papers**: 101 papers in `wiki/implants/isq/`.
 
 ## 세줄요약
 
 **분야**: 임플란트·ISQ
-**수록 논문**: 96편
+**수록 논문**: 101편
 **하위 카테고리**: 없음
 
-## Papers in this Category (96)
+## Papers in this Category (101)
 
 | Paper |
 |---|
@@ -43,6 +43,7 @@ tags: [navigation, category-index, isq]
 | [[andersson-2019-rfa-factors-5year-neoss-survival|Factors Influencing Resonance Frequency Analysis (RFA) Measurements and 5-Year Survival of Neoss Dental Implants]] |
 | [[andreatta-2020-simplified-loading-protocol-neoss-1year|Simplified Loading Protocol for Single Implants: A One-Year Prospective Study]] |
 | [[arpudaswamy-2025-osseodensification-conventional-implant-stability-rabbit|Comparative Evaluation of Osseodensification vs Conventional Osteotomy Technique on Primary and Secondary Implant Stability in Rabbit Model: Split Body RCT]] |
+| [[atieh-2021-insertion-torque-failure-complication-sr-ma|The influence of insertion torque values on the failure and complication rates of dental implants: A systematic review and meta-analysis]] |
 | [[ayub-2025-implant-macro-geometry-primary-stability-low-density|The Influence of Implant Macro-geometry in Primary Stability in Low-Density Bone: An In Vitro Study]] |
 | [[baldi-2018-insertion-torque-isq-tapered-knife-edge|Correlation Between Insertion Torque and ISQ in Tapered Implants with Knife-Edge Thread Design]] |
 | [[balshi-2005-rfa-immediately-loaded-maxillary-mandibular|A resonance frequency analysis assessment of maxillary and mandibular immediately loaded implants]] |
@@ -51,13 +52,14 @@ tags: [navigation, category-index, isq]
 | [[bavetta-2024-isq-osstell-osseo-device-comparison|Assessment of Implant Stability Using Two Different Devices: A Prospective Clinical Study]] |
 | [[bayarchimeg-2013-evaluation-correlation-insertion-torque-primary|Evaluation of the correlation between insertion torque and primary stability of dental implants using a block bone test]] |
 | [[bhandarkar-2023-rfa-mathematical-modeling-implant-stability|A two-degree of freedom mathematical modelling of a dental implant to estimate frequency and micro-displacement using electromagnetic RFA]] |
-| [[chanquini-2026-macrogeometry-implant-stability-bone-markers-split-mouth-rct|Impact of macrogeometry on the primary stability and bone markers of dental implants: A prospective, controlled, randomized, split-mouth clinical study.]] |
 | [[brizuela-velasco-2015-insertion-torque-isq-micromobility|Relationship Between Insertion Torque and Resonance Frequency Measurements, Performed by Resonance Frequency Analysis, in Micromobility of Dental Implants: An In Vitro Study]] |
 | [[canullo-2024-bioactive-surface-poor-bone-isq-stability|Nano-superhydrophilic and bioactive surface in poor bone environment. Part 1: transition from primary to secondary stability]] |
 | [[cappare-2015-initial-bic-insertion-torque-depth-integral-in-vivo|Correlation between Initial BIC and the Insertion Torque/Depth Integral (Instantaneous Torque-Measuring Motor): In vivo Study]] |
 | [[ceddia-2025-finite-element-analysis-of-implant|Finite Element Analysis of Implant Stability Quotient (ISQ) and Bone Stresses for Implant Inclinations of 0°, 15°, and 20°]] |
 | [[cha-2015-multiscale-analyses-of-the-bone|Multiscale Analyses of the Bone-implant Interface]] |
 | [[cha-2026-stability-immediately-placed-single-molar|Stability of Immediately Placed Single Molar Implants: A Comparison of Damping Capacity and Resonance Frequency Analysis]] |
+| [[chanquini-2026-macrogeometry-implant-stability-bone-markers-split-mouth-rct|Impact of macrogeometry on the primary stability and bone markers of dental implants: A prospective, controlled, randomized, split-mouth clinical study.]] |
+| [[charoenniwassakul-2025-implant-design-stability-early-healing-rct|Effect of Dental Implant Design on Stability During Early Healing: A Randomised Controlled Trial]] |
 | [[chatvaratthana-2017-cortical-bone-crestal-buccolingual-isq|Correlation between the thickness of the crestal and buccolingual cortical bone at varying depths and implant stability quotients]] |
 | [[de-elio-2023-insertion-torque-resonance-frequency-tapered-parallel-implants|Insertion Torque and Resonance Frequency Analysis in Tapered and Parallel Dental Implants]] |
 | [[debruyne-2017-isq-laser-vibrometry-resonance-frequency|ISQ calculation evaluation of in vitro laser scanning vibrometry-captured resonance frequency]] |
@@ -77,6 +79,7 @@ tags: [navigation, category-index, isq]
 | [[huang-2016-influencing-factors-implant-stability-quotient|Mathematical evaluation of the influence of multiple factors on implant stability quotient values in clinical practice: a retrospective study]] |
 | [[huang-2017-multivariate-regression-isq-prediction|Multivariate linear regression analysis to identify general factors for quantitative predictions of implant stability quotient values]] |
 | [[huang-2020-isq-clinical-significance-literature-review|The Clinical Significance of Implant Stability Quotient (ISQ) Measurements: A Literature Review]] |
+| [[ikar-2020-mechanical-stress-implant-surgery-marginal-bone|Mechanical stress during implant surgery and its effects on marginal bone: a literature review]] |
 | [[javed-2013-primary-stability-osseointegration-factors-influence|Role of primary stability for successful osseointegration of dental implants: Factors of influence and evaluation]] |
 | [[kastel-2019-smartpeg-torque-isq-rfa|Influence of the Applied Torque on Resonance Frequency Analysis (RFA)-based Implant Stability Measurements]] |
 | [[khayat-2011-clinical-outcome-dental-implants-high|Clinical outcome of dental implants placed with high insertion torques (up to 176 Ncm)]] |
@@ -95,7 +98,7 @@ tags: [navigation, category-index, isq]
 | [[meredith-1996-quantitative-stability-implant-tissue-rfa|Quantitative determination of the stability of the implant-tissue interface using resonance frequency analysis]] |
 | [[mistry-2014-measuring-implant-stability-review-methods|Measuring implant stability: A review of different methods]] |
 | [[mohammed-2026-bite-force-implant-stability|The impact of bite force on the stability of dental implants]] |
-| [[charoenniwassakul-2025-implant-design-stability-early-healing-rct|Effect of Dental Implant Design on Stability During Early Healing: A Randomised Controlled Trial]] |
+| [[monje-2019-relationship-between-primary-mechanical-and|Relationship Between Primary/Mechanical and Secondary/Biological Implant Stability]] |
 | [[nakashima-2021-laser-rfa-pedicle-screw-stability|Laser resonance frequency analysis of pedicle screw stability: A cadaveric model bone study]] |
 | [[nandini-2022-cylindrical-vs-tapered-implant-isq|Comparative Evaluation of Implant Stability Quotient and Peri-implant Parameters of Cylindrical and Tapered Implants]] |
 | [[nascimento-2024-measurement-bone-deformation-insertion-torque|Measurement of bone deformation and insertion torque during dental implant installation]] |
@@ -108,6 +111,8 @@ tags: [navigation, category-index, isq]
 | [[parmar-2024-dependability-osstell-isq-measuring|Dependability of Osstell ISQ's for measuring implant stability]] |
 | [[quesada-garcia-2012-implant-diameter-localization-prgf-stability|Dental Implant Stability Is Influenced by Implant Diameter and Localization and by the Use of Plasma Rich in Growth Factors]] |
 | [[ragher-2025-iprf-venous-blood-synthetic-graft-isq|Effect of venous blood, injectable platelet-rich fibrin, and synthetic graft on implant stability following indirect sinus augmentation]] |
+| [[razaghi-2025-significance-primary-stability-nonimmediately-loaded-implants|Significance of Primary Stability in Nonimmediately Loaded Dental Implants: A Systematic Review and Meta-analysis]] |
+| [[roca-millan-2020-insertion-torque-marginal-bone-loss-sr-ma|Implant insertion torque and marginal bone loss: A systematic review and meta-analysis]] |
 | [[rosas-diaz-2023-rfa-mapping-nanostructured-hydroxyapatite|Resonance Frequency Analysis Mapping During Implant Healing Using a Nanostructured Hydroxyapatite Surface]] |
 | [[rosasdiaz-2024-insertion-compression-primary-stability|The Influence of the Degree of Dental Implant Insertion Compression on Primary Stability Measured by Resonance Frequency and Progressive Insertion Torque: In Vitro Study]] |
 | [[rosasdiaz-2026-pitv-classification-repeatability-observational|Repeatability and Reproducibility of a PITV-Based Primary Stability Classification]] |
