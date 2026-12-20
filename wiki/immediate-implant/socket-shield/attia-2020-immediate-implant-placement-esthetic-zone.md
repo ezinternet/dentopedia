@@ -3,7 +3,7 @@ title: "Immediate Implant Placement in the Esthetic Zone Using the Partial Extra
 authors: Ahmed Attia, Mohamed Diaa El-Aabdin, Ahmed Shoman, Moustafa Taha
 year: 2020
 date: 2020-06-01
-doi: null
+doi: 10.21608/asdj.2020.164453
 source: attia-2020-immediate-implant-placement-esthetic-zone.md
 category: [immediate-implant/socket-shield]
 evidence_level: sr
