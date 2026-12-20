@@ -2,7 +2,7 @@
 title: "골재생·치조제보존 — ridge-preservation"
 authors: navigation
 year: 2026
-date: 2026-12-15
+date: 2026-12-20
 doi: N/A
 source: navigation
 category: bone-regeneration/ridge-preservation
@@ -15,20 +15,20 @@ tags: [navigation, category-index, ridge-preservation]
 > [!summary] 한국어 핵심요약
 > - **분야**: 골재생·치조제보존
 > - **범위**: Alveolar ridge preservation (ARP) / socket preservation — post-extraction dimensional changes (Araujo/Tan/Schropp), ARP efficacy SR/MA & Cochrane, grafting materials & sealing/socket-seal, flap vs flapless, biologics/PRF, esthetic-zone ARP, ARP→implant outcomes
-> - **수록 논문**: 112편
+> - **수록 논문**: 113편
 
 ## Three-line Summary
 
 **Scope**: Alveolar ridge preservation (ARP) / socket preservation — post-extraction dimensional changes (Araujo/Tan/Schropp), ARP efficacy SR/MA & Cochrane, grafting materials & sealing/socket-seal, flap vs flapless, biologics/PRF, esthetic-zone ARP, ARP→implant outcomes
-**Indexed papers**: 112 papers in `wiki/bone-regeneration/ridge-preservation/`.
+**Indexed papers**: 113 papers in `wiki/bone-regeneration/ridge-preservation/`.
 
 ## 세줄요약
 
 **분야**: 골재생·치조제보존
-**수록 논문**: 112편
+**수록 논문**: 113편
 **하위 카테고리**: 없음
 
-## Papers in this Category (112)
+## Papers in this Category (113)
 
 | Paper |
 |---|
@@ -140,6 +140,7 @@ tags: [navigation, category-index, ridge-preservation]
 | [[wang-2024-simplified-gbr-biocollagen-prf-posterior-ridge|A Simplified GBR Treatment and Evaluation of Posterior Seibert Class I Ridge Defects via Bio-collagen and Platelet-Rich Fibrin: A Retrospective Study]] |
 | [[wei-2025-the-clinical-efficacy-and-safety|The Clinical Efficacy and Safety of ErhBMP-2/BioCaP/β-TCP as a Novel Bone Substitute Using the Tooth-Extraction-Socket-Healing Model: A Proof-of-Concept Randomized Controlled Trial]] |
 | [[xu-2026-demineralized-dentin-matrix-versus-xenograft-arp-rct|Clinical, radiographic, and histological evaluation of autogenous demineralized dentin matrix versus xenograft in alveolar ridge preservation: a randomized controlled trial]] |
+| [[yerke-2017-effect-platelet-rich-fibrin-calcium|The Effect of Platelet-Rich Fibrin, Calcium Sulfate Hemihydrate, Platelet-Rich Plasma and Resorbable Collagen on Soft Tissue Closure of Extraction Sites]] |
 | [[yin-2024-biomaterials-therapeutic-strategies-extraction-socket-healing|Biomaterials and therapeutic strategies designed for tooth extraction socket healing.]] |
 | [[yu-2026-bone-particle-size-arp-periodontally-compromised-molars|Impact of Bone Particle Size on Alveolar Ridge Preservation in Periodontally Compromised Molar Extraction Sites]] |
 | [[zhang-2022-ridge-preservation-molar-extraction-periodontitis|Assessment of Soft and Hard Tissue Characteristics of Ridge Preservation at Molar Extraction Sites with Severe Periodontitis: A Randomized Controlled Trial]] |
