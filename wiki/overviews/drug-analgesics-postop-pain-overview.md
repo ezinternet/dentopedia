@@ -175,7 +175,7 @@ The NSAID safety checks before prescribing are summarized here; the full evidenc
 - **6-1. Renal**: avoid NSAIDs with eGFR below 60, age over 75, dehydration, or diuretic use.
 - **6-2. Cardiovascular and antiplatelet**: aspirin blockade matters more than baseline cardiovascular risk, and celecoxib's GI advantage does not remove its implant caution.
 - **6-3. GI**: risk is very low for courses of 7 days or less; use a PPI or acetaminophen for ulcer history, warfarin, or corticosteroids.
-- **6-4. Implants and osseointegration**: avoid COX-2 inhibitors; after placement use acetaminophen alone or an NSAID for at most 48 hours.
+- **6-4. Implants and osseointegration**: avoid selective COX-2 inhibitors; after placement prefer acetaminophen, or a short low-dose NSAID course. The "≤48 hours" figure used here is a conservative operating value, not a tested threshold: the longest short exposure tested in humans is ibuprofen 600 mg for 7 days (two RCTs, no marginal-bone difference, underpowered), and the risk signal comes from chronic/common NSAID use with unreported duration (Chatzopoulos 2025), not reproduced in a second national EMR study (Basson 2023). Full synthesis: [[overviews/nsaid-osseointegration-impairment-overview]].
 - **6-5. Alcohol**: ask about intake; the acetaminophen maximum falls to 2 g/day in chronic alcoholism.
 - **6-6. Pregnancy**: avoid NSAIDs in the third trimester and use acetaminophen at the lowest effective dose.
 - **6-7. Drug interactions**: aspirin, ACE inhibitors, lithium, methotrexate, warfarin, and clopidogrel.
@@ -186,7 +186,7 @@ The NSAID safety checks before prescribing are summarized here; the full evidenc
 |---|---|---|---|
 | **단순 발치** | — | Ibuprofen 400 / APAP 1000 alternate q4h × 48h | Opioid X (**ADA 2024 반대 권고**) |
 | **매복 third molar(외과 발치)** | **NSAID-preemptive 약함**(Costa 2015) — 권고 안 함; 대신 **술전 Dexamethasone 4mg IM 1회**(Tamgadge 2025, 항염 목적) 권장 | Ibuprofen 400 / APAP 1000 alternate × day 3; 불충분 시에만 APAP + opioid 2선(≤3일, ADA 2024) | Preop은 NSAID가 아닌 항염 목적 corticosteroid |
-| **임플란트** | Ibuprofen 400 술전 30–60min (Gousias 2025) | **APAP 1000 단독 우선** or Ibuprofen 400 ≤48h + APAP; NSAID 7일 초과 자제 | COX-2 selective 회피(Etikala 2019); 비선택적도 조기 실패 연관 신호(Chatzopoulos 2025, 후향, 인과 미확정) |
+| **임플란트** | Ibuprofen 400 술전 30–60min (Gousias 2025) | **APAP 1000 단독 우선** or Ibuprofen 400 단기(운영값 ≤48h — 보수적 기준, 시험된 임계값 아님) + APAP; 인체 근거는 7일까지 무영향(과소검정) → NSAID 7일 초과 자제 | COX-2 selective 회피(Etikala 2019); 비선택적도 조기 실패 연관 신호(Chatzopoulos 2025, 후향, 인과 미확정) |
 | **치주 수술** | Ibuprofen 400 술전 30–60min | 동상; 복합/성형 수술(GBR·연조직)은 SAID(dexamethasone) 고려 | NSAID 초기·SAID 48h 우위 (Abusamak 2025) |
 | **치통 잠정관리** (확정 Tx 즉시 불가) | 내원 중 단시간 국소마취제 + 선택적 benzocaine 10–20% | NSAID ± APAP 1선 → 불충분 시 APAP + opioid 2선 (2–3일 내 의뢰 bridge, ADA 2024 Scenario B) | just-in-case 처방 금지; 12–17세 극도 주의 |
 | **근관치료 (술전 통증)** | Ibuprofen 600 (Smith 2017) | Ibuprofen 600 / APAP 1000 alternate × 2–3일; **6–8h 급성엔 Diclofenac+APAP·Ketorolac, 24h 지속엔 Naproxen·Novafen** (Kelidari·Ping 2026) | Diclofenac K 대안; Ketorolac IN(Sprix) 비침습 옵션 |
