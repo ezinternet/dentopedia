@@ -102,17 +102,18 @@ The clinically decisive division is **cross-reactive vs drug-specific**:
 ### Alternative analgesic agents (dental-relevant)
 | Agent | Challenge positivity in NSAID-hypersensitive patients | Notes |
 |---|---|---|
-| **Selective COX-2 inhibitors (coxibs), overall** | **3.3%** (106 / 3218 blinded placebo-controlled challenges) | 93% of reactions urticaria/angioedema only |
-| Celecoxib | 3.5% (40 / 1140) | |
-| Etoricoxib | 5.4% (32 / 595) | more COX-2 selective than celecoxib; a coxib reactor often tolerates another |
+| **Selective COX-2 inhibitors (coxibs), overall** | **3.3%** (106 / 3218 blinded placebo-controlled challenges; 62 studies before Nov 2018) | 93.1% (67 / 72 analysed reactions) urticaria/angioedema only, 2 with respiratory symptoms |
+| Celecoxib | 3.5% (40 / 1140); 2.9% (3 / 104) N-ERD in a 2013 study outside the review; 4.1% in post-2019 N-ERD trials (49 patients); 0 / 48 NIUAA and 0 / 34 NECD in another study | |
+| Etoricoxib | 5.4% (32 / 595); 4.2% (3 / 72) NIUAA | more COX-2 selective than celecoxib; a coxib reactor often tolerates another |
 | Parecoxib | 0% (0 / 116) | |
-| **Coxibs in respiratory (N-ERD) reactors only** | **0.13%** (1 / 753) | strongest safety signal |
-| **Meloxicam** (preferential COX-2) | **4.7%** (of 847 challenges); up to 14–16% in dedicated N-ERD cohorts | higher than coxibs |
-| Nimesulide / meloxicam (retrospective series) | ~8–10% | |
-| **Paracetamol (acetaminophen), high dose ≥1 g** | **~20% of cross-reactive patients** (22.4%, 11/49 N-ERD; ~9% NIUAA) | low doses generally tolerated — dose matters |
+| **Coxibs in respiratory (N-ERD) reactors only** | **0.13%** (1 / 753: 297 celecoxib, 356 rofecoxib, 88 etoricoxib, 12 parecoxib; the one positive was rofecoxib) | strongest safety signal |
+| **Preferential COX-2 inhibitors (2013 meta-analysis, 14 N-ERD trials)** | ~1 in 13 patients; small but significant respiratory risk vs placebo (coxibs: no difference) | |
+| **Meloxicam** (preferential COX-2) | **4.7%** (of 847 single-blind challenges); 9.8% (6 / 74) in a retrospective series; 14.3% in post-2019 N-ERD trials | higher than coxibs |
+| Nimesulide (preferential COX-2) | 8.1% (11 / 112) in a retrospective series; 16.3% in post-2019 N-ERD trials | |
+| **Paracetamol (acetaminophen), high dose ≥1 g** | **~20% of cross-reactive patients** (22.4%, 11 / 49 N-ERD; 9.4%, 3 / 32 NIUAA) | low doses generally tolerated — dose matters. Children: 15 mg/kg tolerated by 9–14-year-olds with well-demonstrated NIUAA; of 7 children <12 y who reacted to ASA and tolerated a cumulative 80 mg, 2 reacted at 240 mg |
 
 - Reactions to alternative-agent challenges were **milder than the index reaction** and easily controlled.
-- **A verifying drug challenge is still recommended before prescribing an alternative for NECD or NIUAA**; consider it for N-ERD with prior anaphylaxis. Protocol: 1/10–1/4 therapeutic dose → remainder, 1–2 h observation after each step.
+- **A verifying drug challenge is still recommended before prescribing an alternative for NECD or NIUAA**; consider it for N-ERD with prior anaphylaxis. Protocol: 1/10–1/4 therapeutic dose → remainder, 1–2 h observation after each step; alternatively ¼ + ¾ of the therapeutic dose 1 h apart (e.g. paracetamol 125 mg + 375 mg; nimesulide 25 mg + 75 mg). Because most second-step reactions in one two-step study occurred after 60 min, observation up to 120 min after the second dose is recommended. (Li 2019's non-allergist tool uses 1 h after each step.)
 - **SNIUAA / SNIDHR**: avoid the culprit drug **and its chemical group** (cross-reactivity within propionic acids, acetic acids, pyrazolones, oxicams); chemically unrelated NSAIDs remain usable. Ketoprofen photoallergy → also avoid benzophenone drugs and chemical sunscreens.
 - **NEFA/NIFA**: avoid NSAIDs (incl. antiplatelet-dose ASA) for 4 h before/after meals containing the culprit food — this alone lets patients keep using NSAIDs.
 
