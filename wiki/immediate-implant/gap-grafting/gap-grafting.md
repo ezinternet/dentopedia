@@ -2,7 +2,7 @@
 title: "즉시식립·간극이식·GBR — gap-grafting"
 authors: navigation
 year: 2026
-date: 2026-12-10
+date: 2026-12-21
 doi: N/A
 source: navigation
 category: immediate-implant/gap-grafting
@@ -15,24 +15,25 @@ tags: [navigation, category-index, gap-grafting]
 > [!summary] 한국어 핵심요약
 > - **분야**: 즉시식립·간극이식·GBR
 > - **범위**: Jumping-gap/buccal-gap management & GBR at IIP — bone-substitute (xenograft/alloplast/BSM) & collagen gap grafting, PRF/CGF and barrier-membrane/Ti-mesh GBR, buccal-dehiscence/defect correction (SPAL, BioARP, vestibular socket therapy, tuberosity block/IDR), ≥2 mm jump-space grafting thresholds, mem…
-> - **수록 논문**: 24편
+> - **수록 논문**: 25편
 
 ## Three-line Summary
 
 **Scope**: Jumping-gap/buccal-gap management & GBR at IIP — bone-substitute (xenograft/alloplast/BSM) & collagen gap grafting, PRF/CGF and barrier-membrane/Ti-mesh GBR, buccal-dehiscence/defect correction (SPAL, BioARP, vestibular socket therapy, tuberosity block/IDR), ≥2 mm jump-space grafting thresholds, membrane wound-management
-**Indexed papers**: 24 papers in `wiki/immediate-implant/gap-grafting/`.
+**Indexed papers**: 25 papers in `wiki/immediate-implant/gap-grafting/`.
 
 ## 세줄요약
 
 **분야**: 즉시식립·간극이식·GBR
-**수록 논문**: 24편
+**수록 논문**: 25편
 **하위 카테고리**: 없음
 
-## Papers in this Category (24)
+## Papers in this Category (25)
 
 | Paper |
 |---|
 | [[abdelsameaa-2026-dentine-membrane-eprf-gbr-immediate-implant-rct|Dentine-derived barrier membrane versus extended platelet-rich fibrin for guided bone regeneration: a 2-year randomized clinical trial]] |
+| [[araujo-2011-biooss-collagen-buccal-gap-immediate-implant-dog|Bio-Oss Collagen in the buccal gap at immediate implants: a 6-month study in the dog]] |
 | [[darosa-2019-immediate-dentoalveolar-restoration-osseodensification-periodontal|Use of the Immediate Dentoalveolar Restoration Technique Combined with Osseodensification in Periodontally Compromised Extraction Sites]] |
 | [[ebrahim-2026-vestibular-socket-therapy-immediate-implant-rct|Immediate implant placement in Type II socket using vestibular socket therapy with pericardial membrane versus simultaneous guided bone regeneration (randomized controlled clinical trial)]] |
 | [[el-ebiary-2023-guided-immediate-implant-mixture-autogenous|Guided immediate implant with and without using a mixture of autogenous and xeno bone grafts in the dental esthetic zone. A randomized clinical trial]] |
