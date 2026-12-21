@@ -64,14 +64,16 @@ This PRISMA-guided SR+MA (Abusamak et al., JDR Clinical & Translational Research
 
 ### Included RCT characteristics
 
-| Study | Surgery type | Design | Drugs |
-|---|---|---|---|
-| Pilatti et al. 2006 | Open flap debridement | Crossover | Celecoxib vs dexamethasone |
-| Steffens et al. 2010 | Open flap debridement | Crossover | Dexamethasone vs etoricoxib |
-| Steffens et al. 2011 | Various | Parallel | Dexamethasone protocols |
-| Peres et al. 2012 | Crown lengthening | Parallel | Steroidal vs non-steroidal COX-2 |
-| Zardo et al. 2013 | Mucogingival surgery | Parallel | Etoricoxib vs dexamethasone |
-| Vieth et al. 2022 | Periodontal flap | RCT | IV dexamethasone (standardized background analgesic) |
+| Study | Surgery type | Design | n | Drugs (SAID vs NSAID) |
+|---|---|---|---|---|
+| Pilatti et al. 2006 | Open flap debridement | Crossover (+placebo) | 20 | Dexamethasone 8 mg vs celecoxib 200 mg |
+| Steffens et al. 2010 | Open flap debridement | Crossover (+placebo) | 15 | Dexamethasone 8 mg vs etoricoxib 120 mg |
+| Peres et al. 2012 | Crown lengthening | Parallel | 30 | Dexamethasone 4 mg vs lumiracoxib 400 mg |
+| Zardo et al. 2013 | FGG or CTG | Parallel (+placebo) | 60 | Dexamethasone 4 mg vs etoricoxib 90 mg |
+| Bahammam et al. 2017 | **Dental implants** | Parallel (+placebo) | 117 | Dexamethasone 4 mg vs ibuprofen 600 mg (each 1 h preop + 6 h) |
+| Giorgetti et al. 2018 | CTG | Parallel | 20 | Dexamethasone 4 mg vs ibuprofen 400 mg (1 h preop, 8 h, 16 h) |
+
+Total n = 262; publication years 2006–2018; 4 of 6 NSAID arms were COX-2–selective. Source: Table 1 of the paper. (Correction 2026-12-21: earlier versions of this table listed Steffens 2011 and Vieth 2022, which the paper cites only in its discussion, and omitted Bahammam 2017 and Giorgetti 2018.)
 
 ## Results
 
