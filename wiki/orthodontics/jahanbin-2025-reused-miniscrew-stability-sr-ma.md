@@ -17,7 +17,7 @@ tags: [miniscrew, TAD, reuse, sterilization, failure-rate, insertion-torque, fra
 
 SR+MA of 18 studies (13 retrieved-and-sterilized, 5 unused-and-sterilized) comparing reused orthodontic miniscrews against new ones on mechanical and clinical outcomes.
 
-In vitro insertion, removal, and fracture torque showed no significant difference between retrieved and new miniscrews; however, meta-analysis of clinical studies found reused miniscrews had a significantly higher failure rate (RR 0.46, 95% CI 0.24–0.69).
+In vitro insertion, removal, and fracture torque showed no significant difference between retrieved and new miniscrews; however, meta-analysis of clinical studies found reused miniscrews had a significantly higher failure rate (reported RR 0.46, 95% CI 0.24–0.69; the abstract does not state the reference arm).
 
 Mechanical properties are preserved by sterilization alone, but real-world clinical reuse carries higher failure risk — sterilization method, insertion technique, and patient anatomy all modify outcomes.
 
@@ -25,7 +25,7 @@ Mechanical properties are preserved by sterilization alone, but real-world clini
 
 재사용 교정용 미니스크류 대 신품을 기계적·임상적으로 비교한 SR+MA (18편: 회수-멸균 13편, 미사용-멸균 5편).
 
-체외 삽입·제거·파절 토크는 새 것과 유의한 차이 없으나, 임상 연구 메타분석에서 재사용 스크류의 실패 위험비는 0.46 (95% CI 0.24–0.69)으로 유의하게 높음.
+체외 삽입·제거·파절 토크는 새 것과 유의한 차이 없으나, 임상 연구 메타분석에서는 재사용 스크류의 실패율이 유의하게 더 높았다(보고 RR 0.46, 95% CI 0.24–0.69 — 초록에 비교 기준군이 없어 RR 수치 자체는 해석 불가, 저자 결론만 사용).
 
 멸균만으로는 역학적 특성이 보존되지만 실제 임상 재사용 시 실패 위험이 높아짐 — 멸균 방법·삽입 술기·환자 해부학이 결과를 조절.
 
@@ -57,7 +57,7 @@ A systematic review and meta-analysis of 18 studies evaluating whether orthodont
 | Fracture resistance (sterilized unused) | Not affected | — |
 
 **Clinical:**
-- Reused miniscrews: **Risk Ratio = 0.46 (95% CI 0.24–0.69)** — significantly higher failure rate on reuse
+- Reused miniscrews: **Risk Ratio = 0.46 (95% CI 0.24–0.69)** as reported, with the authors concluding a significantly higher failure rate on reuse; the abstract does not state which arm is the reference, so RR 0.46 cannot be converted into a percentage increase; only the authors' qualitative conclusion (higher failure on reuse) is usable (verified against the PDF, abstract page only, 2026-12-21)
 - Modifying factors: sterilization method, insertion technique, patient anatomy
 
 ## Related Papers
