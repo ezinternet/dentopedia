@@ -67,17 +67,19 @@ NSAIDs는 초기 통증(0–6시간) 우위 (0–100 시각아날로그척도 (V
 - **Risk of bias**: RoB 2 tool (revised Cochrane tool for RCTs)
 - **Screening**: 2,354 articles screened → 6 RCTs included
 - **Participants**: 262 total across 6 RCTs
-- **Drug comparisons**: Perioperative NSAIDs (ibuprofen, etoricoxib, celecoxib, diflunisal, nimesulide) vs perioperative SAIDs (dexamethasone, methylprednisolone)
+- **Drug comparisons (included RCTs)**: Perioperative NSAIDs (celecoxib, etoricoxib, lumiracoxib, ibuprofen — 4 of 6 trials used a COX-2–selective agent) vs perioperative SAIDs (dexamethasone 4 or 8 mg in all 6)
 
-### Included RCTs (6 studies, 1988–2022)
+### Included RCTs (6 studies, 2006–2018; Table 1 of the paper)
 
-Key studies meeting direct SAID vs NSAID comparison criteria (6 of 14 identified RCTs):
-- Pilatti et al. 2006 (celecoxib vs dexamethasone — crossover, open flap debridement)
-- Steffens et al. 2010 (dexamethasone vs etoricoxib — crossover, open flap debridement)
-- Steffens et al. 2011 (dexamethasone vs placebo — parallel)
-- Peres et al. 2012 (crown lengthening — complex periodontal surgery)
-- Zardo et al. 2013 (etoricoxib vs dexamethasone, mucogingival surgery)
-- Vieth et al. 2022 (IV dexamethasone, flap surgery — standardized postoperative analgesic regimen)
+Six of 14 identified RCTs met the direct SAID-vs-NSAID criterion (n = 20+15+30+60+117+20 = 262):
+- Pilatti et al. 2006 (Brazil) — open flap debridement, crossover, n=20: dexamethasone 8 mg vs celecoxib 200 mg vs placebo
+- Steffens et al. 2010 (Brazil) — open flap debridement, crossover, n=15: dexamethasone 8 mg vs etoricoxib 120 mg vs placebo
+- Peres et al. 2012 (Brazil) — crown lengthening, parallel, n=30: dexamethasone 4 mg vs lumiracoxib 400 mg (no placebo)
+- Zardo et al. 2013 (Brazil) — FGG or CTG, parallel, n=60: dexamethasone 4 mg vs etoricoxib 90 mg vs placebo
+- Bahammam et al. 2017 (Saudi Arabia) — **dental implants**, parallel, n=117: dexamethasone 4 mg (1 h preop + 6 h) [n=43] vs ibuprofen 600 mg (1 h preop + 6 h) [n=39] vs placebo [n=35]; pain to day 7
+- Giorgetti et al. 2018 (Brazil) — CTG, parallel, n=20: dexamethasone 4 mg vs ibuprofen 400 mg (1 h preop, 8 h, 16 h) (no placebo)
+
+(Correction 2026-12-21: an earlier version listed Steffens 2011 and Vieth 2022 as included; both are cited only in the paper's discussion. Bahammam 2017 and Giorgetti 2018 were missing.)
 
 ## 4. Key Results and Benchmarks
 
@@ -122,7 +124,7 @@ Note: MD values show SAIDs minus NSAIDs; positive values favor NSAIDs for pain r
 - Swelling measured subjectively (VAS) — objective measures (Laskin method) needed in future trials
 - Only 3 studies reported adverse events; safety conclusions remain limited
 - Long-term outcomes (wound healing, clinical attachment level, QoL) not evaluated
-- Standardized postoperative analgesic regimen used in only 1 RCT (Vieth et al. 2022)
+- Authors recommend a standardized background analgesic regimen for all arms, citing Vieth et al. 2022 (not among the 6 included RCTs) as the model
 
 **Recommendations for future trials:**
 1. Use both objective and patient-reported outcomes
