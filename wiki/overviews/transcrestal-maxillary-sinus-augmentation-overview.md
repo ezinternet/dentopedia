@@ -60,6 +60,10 @@ source_papers:
   - sinus-lift/transcrestal/kostakis-2025-graftless-sinus-lift-simultaneous-8year
   - sinus-lift/transcrestal/dhore-2025-sinus-lifting-procedure-using-osseodensification
   - sinus-lift/transcrestal/shah-2026-implant-stability-elevation-outcomes-crestal
+  - sinus-lift/transcrestal/kao-2011-controlled-hydrostatic-sinus-elevation-novel
+  - sinus-lift/transcrestal/chaushu-2020-sinus-augmentation-simultaneous-non-submerged-hydraulic
+  - sinus-lift/transcrestal/lin-2012-smoking-native-bone-height-implants-sinus
+  - sinus-lift/transcrestal/brizuela-2014-osteotome-sinus-floor-elevation-without-grafting
 evidence_level: synthesis
 source: synthesis
 ---
@@ -76,29 +80,31 @@ source: synthesis
 > - **골이식 필요성**: 무이식(graftless) 기법도 안전; 잔존골높이(Residual Bone Height, RBH)에 따라 골이식 여부 결정 (Sansupakorn 2024, Guo 2020). [확인]
 > - **근거 수준**: 모든 결과에서 GRADE 매우 낮음~낮음; 장기 추적 RCT 필요 (Kadkhodazadeh 2024, Starch-Jensen 2025). [확인]
 > - **수압법(CAS-Kit) 역학·임상 3부작 (2025 신규)**: Lin 2025 FEA → 수압이 오스테오톰 대비 하중 47% 절감, von Mises 응력 30% 감소; Ceruso 2025(n=15) → RBH ≥2mm 임상 확인, 골이득 9.6mm, 0 합병증; Di Frischia 2025(케이스) → RBH 2.5mm 성공, 3년 안정. 세 논문이 **역학 → 임상**의 완결 체계를 이룸. [확인]
+> - **수압법 치유 프로토콜**: 수압 거상 + 동시 식립 시 비잠복(non-submerged) 치유도 잠복 치유와 변연골 소실이 유사(1.0 vs 1.2 mm, 평균 17.5개월; Chaushu 2020, 후향 n=50) — 단 잔존 치조골 높이(RAH) >5 mm·식립 토크 >25 N/cm 선택 조건. [확인]
+> - **흡연 × 잔존골높이 상호작용**: 수압 응축 이식 + 즉시 식립에서 흡연자 12개월 생존율 79% vs 비흡연자 87%, RBH <4 mm에서는 60% vs 82.4% (Lin 2012, 후향·초록 기반) — 저 RBH 흡연자는 고위험군. [확인]
 > - **⚠️ 철회 구성논문**: [[sinus-lift/transcrestal/changrani-2024-haenaem-zero-bone-loss-indirect-sinus-lift|Changrani 2024]] (HaeNaem CW-OD kit, n=12) — **RETRACTED/철회됨; 인용 금지.** 이 overview의 핵심 주장(생존율·천공률·ISQ)은 모두 유효한 별개 논문 기반이며, 해당 수치는 변경 없음.
 
 ## Three-line Summary
 
-Synthesis of 54 papers on transcrestal maxillary sinus augmentation: the transcrestal approach is minimally invasive with very high implant survival (100%, 95% CI 99-100% in RCTs; Kadkhodazadeh 2024 SR+MA), and technique selection is the dominant factor determining complications — conventional osteotome (OSFE) carries 0% perforation rate versus 34% for motor-driven osseodensification (OD) (Huang 2026 SR+MA).
+Synthesis of 58 papers on transcrestal maxillary sinus augmentation: the transcrestal approach is minimally invasive with very high implant survival (100%, 95% CI 99-100% in RCTs; Kadkhodazadeh 2024 SR+MA), and technique selection is the dominant factor determining complications — conventional osteotome (OSFE) carries 0% perforation rate versus 34% for motor-driven osseodensification (OD) (Huang 2026 SR+MA).
 
 OD achieves significantly higher ISQ at implant placement and abutment connection versus osteotome or lateral window (Starch-Jensen 2025 SR+MA); hydraulic pressure (CAS-Kit) achieves the lowest force requirement (47% less than large osteotome at 5mm, Lin 2025 3D FEA) and lowest von Mises stress, mechanistically explaining zero clinical perforations in the Ceruso 2025 series (n=15, RBH ≥2mm, bone gain 9.6mm).
 
-Technique selection matrix: OSFE — conservative, 0% perforation; OD — highest ISQ, 34% perforation (motor-speed-dependent); hydraulic CAS-Kit — lowest perforation risk with FEA-confirmed biomechanical advantage, RBH extensible to 2mm in favorable anatomy (Di Frischia 2025); graftless techniques are safe when anatomy is favorable; long-term RCT evidence remains sparse across all modalities.
+Technique selection matrix: OSFE — conservative, 0% perforation; OD — highest ISQ, 34% perforation (motor-speed-dependent); hydraulic CAS-Kit — lowest perforation risk with FEA-confirmed biomechanical advantage, RBH extensible to 2mm in favorable anatomy (Di Frischia 2025); graftless techniques are safe when anatomy is favorable; host risk modifies the RBH threshold — smokers with RBH <4mm showed 60% vs 82.4% survival after hydraulic condensation grafting (Lin 2012, abstract-only retrospective); long-term RCT evidence remains sparse across all modalities.
 
 ## 세줄요약
 
-경치조골(transcrestal) 상악동거상술 (TSFE) 54편 종합: 최소침습 술식이며, RCT에서 임플란트 생존율 매우 높음(100%, 95% CI 99-100%; Kadkhodazadeh 2024 SR+MA); 술식 선택이 합병증의 결정적 요인 — 전통 오스테오톰(Osteotome Sinus Floor Elevation, OSFE) 천공률 0% vs 모터구동 골밀도화(Osseodensification, OD) 34% (Huang 2026 SR+MA).
+경치조골(transcrestal) 상악동거상술 (TSFE) 58편 종합: 최소침습 술식이며, RCT에서 임플란트 생존율 매우 높음(100%, 95% CI 99-100%; Kadkhodazadeh 2024 SR+MA); 술식 선택이 합병증의 결정적 요인 — 전통 오스테오톰(Osteotome Sinus Floor Elevation, OSFE) 천공률 0% vs 모터구동 골밀도화(Osseodensification, OD) 34% (Huang 2026 SR+MA).
 
 OD는 임플란트 안정성 지수(Implant Stability Quotient, ISQ)가 오스테오톰·측방창보다 유의 높음(Starch-Jensen 2025 SR+MA); 수압법(CAS-Kit)은 3D FEA에서 오스테오톰보다 하중 47% 절감·von Mises 응력 30% 감소(Lin 2025) — 낮은 천공률의 역학적 근거이며, 임상 계열 연구(Ceruso 2025: n=15, 골이득 9.6mm, 0 천공)로 확인됨.
 
-술식 선택 요약: OSFE — 보수적·천공률 최저; OD — ISQ 최고·천공률 높음(모터 속도 의존); 수압 CAS-Kit — 역학적으로 천공 위험 최저, 잔존골높이(Residual Bone Height, RBH) 2mm까지 확장 가능(해부학 선택 필수, Di Frischia 2025); 무이식 기법은 해부학 적합 시 안전; 전 술식에서 장기 근거 부족.
+술식 선택 요약: OSFE — 보수적·천공률 최저; OD — ISQ 최고·천공률 높음(모터 속도 의존); 수압 CAS-Kit — 역학적으로 천공 위험 최저, 잔존골높이(Residual Bone Height, RBH) 2mm까지 확장 가능(해부학 선택 필수, Di Frischia 2025); 무이식 기법은 해부학 적합 시 안전; 흡연자 + RBH <4mm는 생존율 60% vs 82.4%로 고위험(Lin 2012, 초록 기반 후향); 전 술식에서 장기 근거 부족.
 
 ---
 
 ## 1. 술식 종류와 분류
 
-[확인] 54편 논문에서 다룬 경치조골 상악동거상술의 주요 기법:
+[확인] 58편 논문에서 다룬 경치조골 상악동거상술의 주요 기법:
 
 | 기법 | 설명 | 특징 |
 |---|---|---|
@@ -244,6 +250,43 @@ OD는 임플란트 안정성 지수(Implant Stability Quotient, ISQ)가 오스�
 
 **임상 의의**: FEA(Lin 2025)의 역학적 예측 → 임상(Ceruso/Di Frischia 2025) 제로 천공 확인. CAS-Kit 수압법은 RBH 2mm까지 안전역 확장 가능성 있으나 케이스 선택(해부학·골밀도) 필수.
 
+### 기원과 치유 프로토콜 (Kao 2011 · Chaushu 2020)
+
+[확인] Kao 2011 (기법 보고 + 단일 증례): 제어형 수압 거상(controlled hydrostatic sinus elevation)의 초기 기술 기술 — 밀폐 캐뉼라 + 수동 펌프 + 압력 센서로 생리식염수 압력을 막 전체에 고르게 분산, **압력 강하(pressure drop)를 막 박리의 모니터링 신호로 사용**. 오스테오톰 타격의 점압(point force)과 비제어 수압 분사의 위험을 줄이려는 개념으로, Lin 2025 FEA가 이후 정량화한 "균등 분산 하중" 기전의 임상적 원형. 증례: RBH 6.5 mm 대구치, 이식 + 4.5×11 mm 동시 식립, 일차안정 확보. 비교·장기 데이터 없음, 천공률 미보고.
+
+[확인] Chaushu 2020 (후향 코호트, 각 25명, 평균 17.5개월): 최소침습 수압 거상 + 동시 식립 후 **비잠복(non-submerged) vs 잠복(submerged) 치유** 비교:
+
+| 지표 | 비잠복 | 잠복 |
+|---|---:|---:|
+| 평균 잔존 치조골 높이(RAH) | 5.4 mm | 4.2 mm |
+| 평균 식립 토크 | 45 N/cm | 20 N/cm |
+| 막 천공 | 0 | 0 |
+| 평균 골획득 | 8.0 mm | 9.3 mm |
+| 골유착 (6–9개월) | 100% | 100% |
+| 변연골 소실 | 1.0 mm | 1.2 mm (NS) |
+
+- 저자 제시 비잠복 선택 조건: **RAH >5 mm + 식립 토크 >25 N/cm**
+- 한계: 군 간 기저 RAH·토크 불균형(치유 방식이 무작위가 아니라 일차안정도로 결정됨) → "비잠복이 동등하다"는 인과 결론이 아니라 "일차안정도가 충분하면 비잠복도 가능"으로 읽어야 함
+- 수압 거상 천공 0%의 독립 코호트 재현 (Ceruso 2025와 일관)
+- 잠복/비잠복 선택의 일반 근거는 [[overviews/implant-placement-protocol-submerged-one-stage-one-piece-overview]] 참조
+
+---
+
+## 8. 숙주 위험인자 — 흡연 × 잔존골높이
+
+[확인] Lin 2012 (후향, 75명 / 155 임플란트, **초록 기반 — 전문 미확보**): 수압 응축(hydraulic condensation) 상악동 이식 + 즉시 식립.
+
+| 지표 | 비흡연자 | 흡연자 |
+|---|---:|---:|
+| 2차 수술 시 생존율 | 93% | 84% |
+| 12개월 부하 후 생존율 | 87% (81/93) | 79% (49/62) |
+| 술전 골높이 <4 mm | 82.4% | **60%** (P < .05) |
+
+- **상호작용 신호**: 흡연의 불이익이 RBH <4 mm에서 크게 증폭 — 앞 절들의 "RBH 2 mm까지 확장 가능"(CAS-Kit) 주장은 비흡연·선택 증례 기반임을 유의
+- Huang 2026 MA에서 RBH가 **천공**에는 유의하지 않았던 것(p=0.760)과 별개로, RBH는 흡연자에서 **생존**의 수정인자로 작용할 수 있음
+- 한계: 초록 정보만으로 교란변수 보정·흡연량 정의·추적 손실 확인 불가; 생존율 수치가 Kadkhodazadeh 2024 RCT 풀링(100%)보다 현저히 낮아 환자군·시대(2012) 차이 고려 필요
+- 흡연의 임플란트 일반 위험은 [[overviews/smoking-tobacco-periodontal-implant-overview]] 참조
+
 ---
 
 ## 9. 무이식(graftless) 기법
@@ -257,6 +300,7 @@ OD는 임플란트 안정성 지수(Implant Stability Quotient, ISQ)가 오스�
 - **임플란트 돌출 길이(Implant Protrusion Length, IPL)와 초기 골높이(Initial Bone Height, IBH)가 동내 골획득량(Intrasinus Bone Gain, IBG)의 핵심 변수**: Yu 2021(105 임플란트, 3~9년)과 Albash 2023(34 임플란트, CBCT 6개월)에서 IPL이 길수록 IBG 증가 경향 — 최적 IPL 범위 존재 (>2mm 권장, 과도한 돌출은 동내 이물반응 위험)
 - **비이식 OSFE 6개월 CBCT**: Suk-Arj 2019(예비연구)에서 RBH와 IPL의 상관관계 확인, 신규 골형성 신뢰할 수 있는 신호
 - **무이식 동시 임플란트 식립**: Albadani 2024에서 임상적으로 실현 가능함을 확인
+- **무이식 OSFE 2년 전향 추적**: Brizuela 2014(36 임플란트, 평균 RBH 7.4±0.4 mm)에서 평균 동내 골획득 1.8±0.3 mm(>3 mm는 4개), 평균 돌출 2.1±0.3 mm, 24개월 성공률 91.6% — 중등도 RBH에서 무이식 OSFE의 골획득은 **소폭이며 평균 돌출 길이(2.1 mm)보다 작음** — IPL을 골획득과 연결하는 위 Yu/Albash 관찰과 방향이 일관. 이식 대조군 부재·소표본 한계
 
 ---
 
@@ -275,6 +319,10 @@ OD는 임플란트 안정성 지수(Implant Stability Quotient, ISQ)가 오스�
 | 수압법 von Mises 응력 30% ↓ | in-vitro FEA | Lin 2025 |
 | CAS-Kit 골이득 9.6mm, 0 합병증 | 낮음 (후향 시리즈) | Ceruso 2025 |
 | CAS-Kit RBH 2.5mm 성공 사례 | 매우 낮음 (케이스) | Di Frischia 2025 |
+| 제어형 수압 거상 기법 (압력 모니터링) | 매우 낮음 (기법 보고) | Kao 2011 |
+| 수압 거상 후 비잠복 치유 ≈ 잠복 (RAH >5mm, 토크 >25 N/cm) | 낮음 (후향 코호트) | Chaushu 2020 |
+| 흡연 × RBH <4mm 생존율 60% vs 82.4% | 낮음 (후향·초록 기반) | Lin 2012 |
+| 무이식 OSFE 골획득 1.8mm, 2년 성공률 91.6% | 낮음 (전향·비대조) | Brizuela 2014 |
 
 ---
 
@@ -324,6 +372,11 @@ OD는 임플란트 안정성 지수(Implant Stability Quotient, ISQ)가 오스�
 - [[sinus-lift/transcrestal/lin-2025-schneiderian-membrane-biomechanical-transcrestal-fea]] — 3D FEA: 수압 47% 힘 절감·30% von Mises 응력 감소·역학적 기전 규명
 - [[sinus-lift/transcrestal/ceruso-2025-crestal-hydraulic-sinus-lift-cas-kit-retrospective]] — 임상 검증: n=15, 골이득 9.6mm, 100% 생존, 0 합병증 (RBH ≥2mm)
 - [[sinus-lift/transcrestal/difrischia-2025-crestal-sinus-elevation-below-3mm-cas-kit-case-report]] — 극한 케이스: RBH 2.5mm, 골이득 11.4mm, 3년 안정
+- [[sinus-lift/transcrestal/kao-2011-controlled-hydrostatic-sinus-elevation-novel]] — 기원: 압력 센서 기반 제어형 수압 거상 기법 보고 + 단일 증례 (2011)
+- [[sinus-lift/transcrestal/chaushu-2020-sinus-augmentation-simultaneous-non-submerged-hydraulic]] — 수압 거상 + 동시 식립: 비잠복 vs 잠복 치유, 천공 0, MBL 1.0 vs 1.2mm (후향 n=50, 2020)
+
+### 숙주 위험인자
+- [[sinus-lift/transcrestal/lin-2012-smoking-native-bone-height-implants-sinus]] — 수압 응축 이식 + 즉시 식립: 흡연 × RBH <4mm 생존율 60% vs 82.4% (후향·초록 기반, 2012)
 
 ### 내비게이션·최소침습
 - [[sinus-lift/transcrestal/wu-2023-dynamic-navigation-transcrestal-sinus-floor]] — 동적 내비게이션
@@ -354,6 +407,7 @@ OD는 임플란트 안정성 지수(Implant Stability Quotient, ISQ)가 오스�
 - [[sinus-lift/transcrestal/yu-2021-implant-protrusion-length-nongrafting-osfe]] — 비이식 OSFE IPL 영향 3~9년 후향 (105 임플란트) (2021)
 - [[sinus-lift/transcrestal/albash-2023-implant-protrusion-initial-bone-tsfe]] — TSFE 비이식: IPL+초기골높이 → 동내 골획득량 상관 CBCT (2023)
 - [[sinus-lift/transcrestal/albadani-2024-graftless-sinus-lifting-simultaneous]] — 비이식 상악동거상 동시 임플란트 BMC 연구 (2024)
+- [[sinus-lift/transcrestal/brizuela-2014-osteotome-sinus-floor-elevation-without-grafting]] — 무이식 OSFE 2년 전향(36 임플란트): 골획득 1.8mm, 성공률 91.6% (2014)
 - [[sinus-lift/transcrestal/kostakis-2025-graftless-sinus-lift-simultaneous-8year]] — 8년 전향 코호트(n=89): 무이식 동시 식립 성공률 97.76% vs 이식군 86.6%; 잔존골높이 유의 예측인자 (2025)
 
 ### 기구 비교 (OD vs 골절기)
@@ -361,4 +415,6 @@ OD는 임플란트 안정성 지수(Implant Stability Quotient, ISQ)가 오스�
 
 ### 인접 overview
 - [[overviews/sinus-lift-technique-selection]] — 상악동거상술 전체 종합
+- [[overviews/implant-placement-protocol-submerged-one-stage-one-piece-overview]] — 잠복/비잠복 치유 프로토콜 일반 근거
+- [[overviews/smoking-tobacco-periodontal-implant-overview]] — 흡연과 임플란트 위험
 - [[overviews/non-surgical-periodontal-therapy-overview]] — 비수술 치주치료
