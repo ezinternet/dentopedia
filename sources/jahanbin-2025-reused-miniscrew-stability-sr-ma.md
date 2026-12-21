@@ -15,15 +15,15 @@ SR+MA of 18 studies finding that reused orthodontic miniscrews have no significa
 
 in insertion/fracture torque compared to new ones in vitro, but show a significantly
 
-higher clinical failure rate (RR 0.46), influenced by sterilization method, insertion technique, and patient anatomy.
+higher clinical failure rate (reported RR 0.46; comparison direction not stated in the abstract), influenced by sterilization method, insertion technique, and patient anatomy.
 
 ## 세줄요약
 
-체계적 고찰 및 메타분석 (SR+MA) of 18 studies finding that reused orthodontic miniscrews have no 유의미한 (Significant) difference
+18편을 종합한 체계적 문헌고찰·메타분석 (SR+MA): 재사용 교정용 미니스크류는 체외(in vitro) 삽입·파절 토크에서 신품과 유의한 차이가 없었다.
 
-in insertion/fracture torque 비교 to new ones 시험관내 (In vitro), but show a 유의미한 (Significant)ly
+그러나 임상 연구 메타분석에서는 재사용 시 실패율이 유의하게 더 높았다(보고 RR 0.46, 95% CI 0.24–0.69 — 초록에 비교 기준군이 명시되지 않아 RR을 백분율 증가로 환산할 수 없음).
 
-더 높음 임상적 (Clinical) failure rate (RR 0.46), influenced by sterilization method, insertion technique, and patient anatomy.
+결과는 멸균 방법·식립 술식·환자 해부 구조의 영향을 받는다.
 
 ## 1. Document Information
 - **Journal**: Journal of the World Federation of Orthodontists (J World Fed Orthod), Volume 14, Issue 2, Pages 97–110, April 2025
@@ -55,7 +55,7 @@ in insertion/fracture torque 비교 to new ones 시험관내 (In vitro), but sho
 
 **Clinical results:**
 - Reused miniscrews: significantly higher failure rate
-- Risk Ratio = 0.46 (95% CI 0.24–0.69) — indicating ~54% higher relative failure likelihood on reuse
+- Risk Ratio = 0.46 (95% CI 0.24–0.69) as reported; the abstract does not state which arm is the reference, so RR 0.46 cannot be converted into a percentage increase; only the authors' qualitative conclusion (higher failure on reuse) is usable. (An earlier version of this page read it as "~54% higher relative failure likelihood" — that conversion is not supported and was removed 2026-12-21 after re-reading the PDF, which holds the abstract page only.)
 - Factors influencing outcome: sterilization method, insertion technique, patient-specific anatomical considerations
 
 ## 5. Limitations and Future Work
