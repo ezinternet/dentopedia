@@ -138,7 +138,7 @@ Drug-specific reactions (SNIUAA/SNIDHR) are the opposite: an immune response to 
 `[확인]` Li 2019's risk-stratification tool for non-allergists:
 
 - **Isolated respiratory reaction history + well-controlled asthma** → celecoxib may be prescribed **without** supervised challenge (respiratory-reactor cross-reaction rate 0.13%).
-- **Urticaria / angioedema / anaphylaxis history** → **supervised administration** or a **2-step graded oral challenge** (1/10–1/4 dose, then full dose, 1 h observation after each).
+- **Urticaria / angioedema / anaphylaxis history** → **supervised administration** or a **2-step graded oral challenge** (1/10–1/4 dose, then full dose, 1 h observation after each). The WAO 2025 Statement is more conservative on timing: 1–2 h after each step and up to 120 min after the second dose, because most second-step reactions in one study appeared after 60 min (Romano 2025).
 - **Severe or poorly controlled asthma** → delay first celecoxib dose / give under supervision (rare bronchospasm case reports, FEV1 drop 21–64%, one requiring epinephrine).
 - **Before meloxicam** in any NSAID-hypersensitive patient → formal allergy evaluation (4.7% cross-reaction).
 
