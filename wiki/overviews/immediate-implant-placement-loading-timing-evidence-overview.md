@@ -23,6 +23,15 @@ source_papers:
   - immediate-implant/thoma-2026-timing-dental-implant-placement-past
   - immediate-implant/socket-shield/ji-2025-socket-shield-conventional-network-ma
   - immediate-implant/ickroth-2025-immediate-implant-intact-nonintact-sockets
+  - immediate-implant/molar-septum/atieh-2010-immediate-placement-loading-molar-implants-sr-ma
+  - immediate-implant/moy-2016-single-implants-dorsal-posterior-areas-sr
+  - immediate-implant/esthetic-soft-tissue/slagter-2014-immediate-placement-esthetic-zone-sr
+  - immediate-implant/esthetic-soft-tissue/yan-2016-soft-hard-tissue-immediate-placement-restoration-esthetic
+  - immediate-implant/esthetic-soft-tissue/briggs-2026-long-term-aesthetic-outcomes-immediate-early-implants-anterior-maxilla-sr
+  - implants/loading-protocol/darriba-2023-low-insertion-torque-immediate-loading-sr-ma
+  - implants/loading-protocol/chrcanovic-2014-immediate-nonfunctional-versus-immediate-functional
+  - immediate-implant/infected-socket/wang-2026-immediate-vs-delayed-implant-periodontitis-ma
+  - immediate-implant/romito-2026-placement-timing-edentulous-maxilla-pro
 ---
 
 > [!summary] 한국어 핵심요약
@@ -31,31 +40,36 @@ source_papers:
 > - **Type 1B (즉시식립+조기부하)**: 생존율 수치(91.6%)가 1B 조합 중 최저 — "임상적으로만 문서화(CD)" 등급, 근거 가장 취약; 1B는 피할 수 있으면 피한다
 > - **즉시식립 vs 지연식립** (Felice 2016, Esposito 2017, 3군 RCT n=210): 실패율 비유의(6% vs 6.2% vs 1.6%), 즉시군이 골수준·핑크심미점수(PES) 유의하게 우월
 > - **즉시부하 vs 통상부하** (Shibly 2010 RCT, 치주질환 이력 n=60): 생존율·골재생 차이 없음; 즉시부하가 점막치은접합부(MGJ) 이동 현저히 적음
-> - **구치부 광폭경 즉시식립** (Checchi 2017 RCT n=100): 즉시군 골소실 多·PES 열등; 능선보존+지연식립이 구치부에서는 유리 — 전치부와 결론 방향이 다름
+> - **구치부 즉시식립 — 생존율은 동등, 골·심미는 불리**: 풀링 SR에서 대구치 즉시식립 생존율 99.0% (Atieh 2010, 1,013개, 지연 대비 비유의), 구치부 단일 96.9% vs 지연 96.8% (Moy 2016) — 단 골소실은 0.85 vs 0.55 mm. 광폭경 RCT (Checchi 2017 n=100)에서 즉시군 골소실 1.06 vs 0.63 mm·PES 열등 → 구치부의 "역전"은 **생존율이 아니라 골·심미 축**의 문제
+> - **광폭경은 해법이 아님**: 7 mm vs 5 mm 대구치 즉시식립 RCT (Esposito 2026, n=39, 초록 기반)에서 이점 없이 경미 합병증만 증가(21.1% vs 0%, p=0.047)
+> - **즉시부하 문턱 — 삽입토크 (Insertion Torque, IT)**: 저토크(≤35 Ncm) 즉시부하 생존율 96% vs 고토크 92% (비유의, Darriba 2023 SR+MA, 326개); ≤20 Ncm은 연결형(splinted) 보철, >20 Ncm은 단일 크라운 즉시부하 가능 — 단 근거 표본 작음. "≥35 Ncm 아니면 즉시부하 금지"는 이 근거로는 지지되지 않음
+> - **즉시 가식 (Immediate Provisionalization)이 골 보호**: 심미구역 즉시식립에서 지연 가식이 골소실 >0.5 mm의 최강 위험인자(OR 58.03, CI 8.05–418.41, Slagter 2014 SR 34편) → 1A가 가능하면 1C보다 유리; 비기능성 vs 기능성 즉시부하는 실패율 차이 없음 (Chrcanovic 2014)
+> - **장기 심미 (≥5년)**: 전치부 Type 1·2 단일 임플란트 15편 SR (Briggs 2026, 초록 기반)에서 평균 협측 퇴축 0.15 mm, 심미 실패 2.83% — 단 **8곳 중 1곳(12.17%)은 >1 mm 퇴축**, Type 1 vs 2 직접 비교 연구 없음
 > - **PROMs 축 구분**: 부하 시기는 환자 만족도에 영향 미미 (Gotfredsen 2021; Huynh-Ba 2018) — 단, **식립 시기**는 다름: Yang 2026 RCT(n=220)에서 즉시식립군 구강건강영향지수 14 (OHIP-14) 3.20 vs 지연군 4.15 (P<0.001), 백색 심미 점수 (WES)·시각 아날로그 척도 (VAS) 만족도도 유의하게 우수 — 부하·식립 축은 혼동하지 말 것
 > - **즉시식립 조기식립 비교** (Puisys 2022 RCT, 전치부 n=50): 1년 PES 동등(12.8 vs 12.5), 즉시군이 내원 횟수 ~50% 절감; 적절한 증례 선택 전제
 > - **간격부 이식재 (Gap Grafting)**: 자가골+이종골 1:1 혼합물이 무이식 대비 PES 유의 개선(13 vs 11.5, El-Ebiary 2023 RCT)
 > - **소켓실드 기법 (Socket Shield)**: 협측 연조직 볼륨 유지 및 PES 개선, 전통적 기법 대비 유리 (Venkatraman 2023 RCT)
-> - **임상 결정 원칙**: 1A·1C·2-3A·4A–C 모두 SCV → 선택 기준은 생존율이 아니라 **연조직·해부학·골벽 온전성**
+> - **임상 결정 원칙**: 1A·1C·2-3A·4A–C 모두 SCV → 선택 기준은 생존율이 아니라 **연조직·해부학·골벽 온전성**; 부위(전치 vs 구치)에 따라 즉시식립의 득실 축이 달라진다
+> - **근거 공백 (2026-12 기준)**: 중증 치주염 즉시 vs 지연 MA (Wang 2026)는 초록이 자기모순(성공률 RR 유의 vs 결론 "차이 없음")이라 임상 적용 불가; 상악 무치악 전악 보철의 식립시기 비교연구는 0편 (Romito 2026 SR)
 > - **소켓실드 (Socket Shield Technique, SST) NMA**: Ji 2025 네트워크 메타분석에서 심미부 내 즉시·조기·지연 모든 기존 방식 대비 SST rankogram 우위 — 분야 최고 근거 수준이나 transitivity 가정 검토 필요
 > - **비온전 소켓**: Ickroth 2025 SR(20개 연구, 525개 임플란트)에서 온전·비온전 소켓 간 협측 골 두께 (Buccal Bone Thickness, BBT)·분홍 심미 점수 (PES)·생존율 유사 가능성 시사; 단 RCT 2개만·모두 비뚤림 위험 높아 일상적 확장 전 고품질 RCT 필요
 > - **미래 방향**: Thoma 2026 — "3–6개월 대기" → AI + CBCT 기반 '환자·소켓·전신 맞춤 안전한 최조기 식립'으로 패러다임 전환
 
 ## Three-line Summary
 
-The 9 implant placement (Type 1–4) × loading (A/B/C) protocol combinations are all clinically viable, with weighted survival rates of 91.6–100% across 10,456 implants in 140 studies (Gallucci 2026 SR); the lowest-performing combination is Type 1B (immediate placement + early loading, 91.6%), while Type 1A (immediate placement + immediate loading) is now fully scientifically and clinically validated (SCV) at 98.0% — upgraded from the 2018 predecessor where it was merely "clinically documented." (Synthesizing 16 wiki papers.)
+The 9 implant placement (Type 1–4) × loading (A/B/C) protocol combinations are all clinically viable, with weighted survival rates of 91.6–100% across 10,456 implants in 140 studies (Gallucci 2026 SR); the lowest-performing combination is Type 1B (immediate placement + early loading, 91.6%), while Type 1A (immediate placement + immediate loading) is now fully scientifically and clinically validated (SCV) at 98.0% — upgraded from the 2018 predecessor where it was merely "clinically documented." (Synthesizing 26 wiki papers; thesis revised 2026-12-20.)
 
-RCT-level evidence shows that immediate placement does not disadvantage survival vs delayed (felice-2016 / esposito-2017: 6% vs 1.6% immediate vs delayed, NS), while immediate placement delivers significantly better bone levels and PES, and immediate loading equivalence in survival/bone-regeneration holds even in periodontally compromised patients (Shibly 2010) — however, molar wide-diameter immediate placement underperforms ridge-preservation + delayed in esthetics and marginal bone loss (Checchi 2017), highlighting a site-specific reversal of the anterior esthetic zone finding.
+Immediate placement matches delayed placement on survival at both anterior (Felice 2016 / Esposito 2017: 6.0% vs 1.6% failure, NS; Yang 2026) and posterior sites (Atieh 2010 molar SR: 99.0%, 1,013 implants; Moy 2016: 96.9% vs 96.8%), so the site-specific difference lies on the bone/esthetic axis, not survival — anterior immediate placement yields equal or better bone levels and PES, whereas posterior immediate placement loses more bone (Moy 2016: 0.85 vs 0.55 mm) and wide-diameter molar implants underperform ridge preservation + delayed placement (Checchi 2017) without any benefit from going wider (Esposito 2026: 7 vs 5 mm, more minor complications).
 
-Placement and loading timing independently have minimal effect on patient-reported outcomes and satisfaction (Gotfredsen 2021, Huynh-Ba 2018); esthetic outcomes are further improvable via gap grafting (El-Ebiary 2023: PES 13 vs 11.5) and socket shield technique (Venkatraman 2023), making soft-tissue management — not timing selection alone — the primary lever for esthetic excellence.
+For loading, a high insertion-torque threshold is not required: low torque (≤35 Ncm) immediate loading survives as well as higher torque (Darriba 2023 SR+MA: 96% vs 92%, NS; splinted ≥20 Ncm, single crowns >20 Ncm), and in the esthetic zone delayed provisionalization is the strongest risk factor for marginal bone loss (Slagter 2014: OR 58.03, wide CI) — favouring Type 1A over 1C where stability allows; loading timing barely moves PROMs (Gotfredsen 2021, Huynh-Ba 2018) while placement timing does (Yang 2026 OHIP-14), and ≥5-year anterior esthetics are stable on average but ~1 in 8 sites recede >1 mm (Briggs 2026), keeping soft-tissue management (gap grafting, socket shield) the main esthetic lever.
 
 ## 세줄요약
 
 식립시기(Type 1–4) × 부하시기(A/B/C) 9가지 조합은 모두 임상적으로 허용 가능한 생존율(91.6–100%, 임플란트 10,456개, Gallucci 2026 SR); 최저 성과 조합은 Type 1B(즉시식립+조기부하, 91.6%), Type 1A(즉시식립+즉시부하)는 98.0%로 완전한 과학적·임상적 검증(SCV) 등급 달성.
 
-RCT 근거에서 즉시식립은 지연 대비 생존율 비열등(Felice 2016/Esposito 2017: 6% vs 1.6%, NS)이나 골수준·PES 유의 우월; 즉시부하는 치주질환 이력 환자에서도 골재생·생존율 동등(Shibly 2010); 단 구치부 광폭경 즉시식립은 능선보존+지연 대비 PES·골소실 모두 열등(Checchi 2017) — 전치부와 방향 다름.
+즉시식립은 전치부(Felice 2016/Esposito 2017, Yang 2026)와 구치부(Atieh 2010 대구치 99.0%, Moy 2016 96.9% vs 96.8%) 모두 생존율이 지연식립과 동등하다. 부위 차이는 생존율이 아니라 골·심미 축에서 나타나, 전치부는 골수준·PES가 같거나 우월하고 구치부는 골소실이 더 크며(0.85 vs 0.55 mm) 광폭경 대구치 즉시식립은 능선보존+지연보다 열등하다(Checchi 2017). 더 넓게 심는 것도 이점이 없다(Esposito 2026).
 
-식립·부하 시기 자체가 환자만족도·불편감에 미치는 영향은 미미(Gotfredsen 2021, Huynh-Ba 2018); 심미 결과 향상의 실질 레버는 간격부 이식재(El-Ebiary 2023: PES 13 vs 11.5)와 소켓실드(Venkatraman 2023) 등 연조직 관리다.
+즉시부하에 높은 삽입토크 문턱은 필요 없다(Darriba 2023: ≤35 Ncm 96% vs 92%, 비유의). 심미구역에서는 지연 가식이 골소실 최강 위험인자라(Slagter 2014, OR 58.03) 가능하면 1A가 1C보다 낫다. 부하 시기는 환자보고결과에 거의 영향이 없지만 식립 시기는 영향이 있고(Yang 2026), 5년 이상 장기 심미는 평균적으로 안정적이나 8곳 중 1곳은 >1 mm 퇴축한다(Briggs 2026) — 연조직 관리가 여전히 심미의 핵심 레버다.
 
 ---
 
@@ -79,6 +93,16 @@ RCT 근거에서 즉시식립은 지연 대비 생존율 비열등(Felice 2016/E
 | [[immediate-implant/thoma-2026-timing-dental-implant-placement-past]] | Narrative review | — | ITI Type 1–4 timing framework, clinical gray zones, future AI-guided personalization |
 | [[immediate-implant/socket-shield/ji-2025-socket-shield-conventional-network-ma]] | SR + NMA | — | SST vs multiple conventional approaches simultaneously (NMA), esthetic zone PES rankogram |
 | [[immediate-implant/ickroth-2025-immediate-implant-intact-nonintact-sockets]] | SR | 525 | Intact vs non-intact socket immediate placement, BBT/PES/survival, 20 studies |
+| [[immediate-implant/esposito-2026-7mm-5mm-immediate-molar-rct]] | RCT (multicentre, abstract-based) | 39 | 7 mm vs 5 mm diameter immediate molar implants, 1-year |
+| [[immediate-implant/molar-septum/atieh-2010-immediate-placement-loading-molar-implants-sr-ma]] | SR+MA | 1,013 + 188 | Immediate molar placement; immediate loading in healed molar sites |
+| [[immediate-implant/moy-2016-single-implants-dorsal-posterior-areas-sr]] | SR (36 studies) | — | Posterior single implants, immediate vs delayed placement |
+| [[immediate-implant/esthetic-soft-tissue/slagter-2014-immediate-placement-esthetic-zone-sr]] | SR + pooled regression (34 studies) | — | Esthetic-zone immediate placement; risk factors for MBL >0.5 mm |
+| [[immediate-implant/esthetic-soft-tissue/yan-2016-soft-hard-tissue-immediate-placement-restoration-esthetic]] | SR+MA (13 RCTs) | — | Immediate placement/restoration/loading vs conventional, esthetic zone tissue outcomes |
+| [[immediate-implant/esthetic-soft-tissue/briggs-2026-long-term-aesthetic-outcomes-immediate-early-implants-anterior-maxilla-sr]] | SR (15 studies, abstract-based) | — | ≥5-year esthetics of Type 1/2 anterior single implants |
+| [[implants/loading-protocol/darriba-2023-low-insertion-torque-immediate-loading-sr-ma]] | SR+MA (7 trials) | 326 | Low (≤35 Ncm) vs higher insertion torque under immediate loading |
+| [[implants/loading-protocol/chrcanovic-2014-immediate-nonfunctional-versus-immediate-functional]] | SR+MA (11 studies) | — | Immediate non-functional vs functional loading |
+| [[immediate-implant/infected-socket/wang-2026-immediate-vs-delayed-implant-periodontitis-ma]] | SR+MA (9 RCTs, abstract-based) | — | Immediate vs delayed placement in severe periodontitis — internally inconsistent abstract |
+| [[immediate-implant/romito-2026-placement-timing-edentulous-maxilla-pro]] | SR (13 studies) | — | Placement timing for edentulous-maxilla full-arch prostheses — outcome mapping, no comparative study |
 
 ---
 
@@ -151,6 +175,24 @@ Wide-diameter (6–8 mm) immediate implants vs ridge preservation + delayed conv
 
 **Site-specific reversal**: unlike anterior esthetic sites, molar immediate placement with wide-diameter implants yields inferior esthetic and bone outcomes. Efficiency gain does not compensate.
 
+### Posterior site — pooled evidence (Atieh 2010 SR+MA; Moy 2016 SR) and diameter (Esposito 2026 RCT)
+
+| Source | Comparison | Survival | Bone |
+|---|---|---|---|
+| Atieh 2010 (9 studies, 1,013 implants) | Immediate molar placement vs delayed | 99.0%, NS vs delayed | — |
+| Atieh 2010 (7 studies, 188 implants) | Immediate loading, healed molar sites vs conventional | 97.9%, NS | MBL −0.31 mm in favour of immediate loading (P=0.005) |
+| Moy 2016 (36 studies) | Immediate vs delayed placement, posterior single implants | 96.9% vs 96.8%, NS | 0.85 vs 0.55 mm |
+| Esposito 2026 RCT (n=39, abstract-based) | 7 mm vs 5 mm immediate molar implants | 0/19 vs 1/20 failures (NS) | 0.83 vs 0.45 mm (NS); minor complications 21.1% vs 0% (p=0.047) |
+
+**Refinement of the posterior reversal**: pooled data show posterior immediate placement does **not** cost survival — the Checchi 2017 disadvantage lives on the bone/esthetic axis (more bone loss, lower PES). Going wider to fill the molar socket brings no measurable benefit and more minor complications (Esposito 2026, underpowered). Immediate *loading* in healed molar sites is, if anything, bone-sparing (Atieh 2010). The posterior decision is therefore "accept more crestal remodelling for fewer visits" vs "ARP + delayed for better bone/esthetics", not a survival trade-off.
+
+### Long-term anterior esthetics and tissue equivalence (Briggs 2026 SR; Yan 2016 SR+MA)
+
+- **Yan 2016** (13 RCTs, esthetic zone): immediate placement, restoration, or loading vs conventional protocols — marginal bone level, papilla height, and mid-buccal mucosa level all non-significant (SMD CIs crossing zero).
+- **Briggs 2026** (15 studies, Type 1 and Type 2 single implants, anterior maxilla, mean follow-up ≥5 years; abstract-based): mean mid-buccal recession 0.15 ± 0.27 mm, mean bone loss 0.68 ± 0.42 mm, esthetic failure 2.83% — but advanced recession >1 mm in **12.17%** of sites, and no included study compared Type 1 with Type 2 directly.
+
+**Reading**: average long-term esthetics after immediate or early placement are stable, but the tail matters — roughly 1 in 8 sites develop clinically visible recession, which is why phenotype/buccal-wall selection (Step 1) and soft-tissue strategies (§6) remain decisive. The long-term data cannot rank Type 1 against Type 2.
+
 ---
 
 ## 4. Loading Timing: Immediate vs Conventional
@@ -166,6 +208,23 @@ All patients received allograft + collagen membrane at immediate placement:
 | MGJ coronal displacement | 15% of sites | 65% of sites | Significant |
 
 **Key finding**: immediate loading achieves equivalent survival and bone regeneration to conventional loading even in periodontally compromised patients — and preserves mucogingival junction position far better.
+
+### Primary-stability threshold for immediate loading (Darriba 2023 SR+MA)
+
+7 trials (4 RCTs), 326 immediately loaded implants, mean 24 months:
+
+| Subgroup | Finding |
+|---|---|
+| Low IT (≤35 Ncm) vs higher IT (>35 Ncm) | Survival 96% vs 92% (IRR 1.05, 95% CI 0.79–1.39, p=.175, I²=0%) — NS |
+| Splinted, >20 vs ≤20 Ncm | 5% higher survival with >20 Ncm (NS) |
+| Single, 20–35 vs >35 Ncm | 8% lower failure risk with 20–35 Ncm (NS, 3 studies) |
+
+**Implication**: a "≥35 Ncm or no immediate loading" rule is not supported by pooled survival data; authors support splinted immediate loading from ~20 Ncm and single crowns above 20 Ncm. The evidence base is small (129 patients) and secondary outcomes (MBL, complications) could not be pooled — so the threshold is a permission, not a recommendation to load low-torque implants routinely.
+
+### Provisionalization timing and occlusal contact
+
+- **Slagter 2014** (34 studies, esthetic-zone immediate placement; 1-year survival 97.1%, MBL 0.81 mm): delayed provisionalization was the strongest independent risk factor for MBL >0.50 mm (OR 58.03, 95% CI 8.05–418.41), ahead of flap use (OR 19.87). The CI is very wide and the data observational, but the direction favours **Type 1A over Type 1C** when stability allows.
+- **Chrcanovic 2014** (11 studies, 7 at high risk of bias): immediate non-functional vs functional loading — failure RR 0.87 (95% CI 0.44–1.75) and MBL MD 0.01 mm, both NS. No proven benefit from keeping the immediate restoration out of occlusion; the null is imprecise.
 
 ---
 
@@ -216,13 +275,16 @@ Step 1 — Site assessment
     → Type 1C (immediate+conventional) if primary stability borderline
     → Type 2-3A/C (early) if soft-tissue augmentation needed first
   Molar site:
-    → ARP + Type 4A/C (delayed) preferred for esthetics
-    → Wide-diameter immediate: only if patient explicitly accepts esthetic compromise
+    → Survival is equivalent either way [Atieh 2010, Moy 2016] — the trade-off is bone/esthetics vs visits
+    → ARP + Type 4A/C (delayed) preferred when crestal bone/esthetics matter [Checchi 2017]
+    → Immediate: acceptable if patient accepts more remodelling; do NOT upsize diameter to fill the socket [Esposito 2026]
 
 Step 2 — Loading window
   Avoid Type 1B (immediate + early loading) — lowest evidence, lowest survival
-  Type 1A: ISQ ≥60 or insertion torque ≥30 N·cm threshold typically required
-  Type 1C: safe fallback when primary stability criteria borderline
+  Type 1A over 1C when stability allows — delayed provisionalization is the top MBL risk factor in the esthetic zone [Slagter 2014]
+  Insertion torque: ≤35 Ncm does not reduce immediate-loading survival; ~20 Ncm splinted / >20 Ncm single crown [Darriba 2023, small evidence base]
+  Occlusal contact on the immediate restoration: no proven difference functional vs non-functional [Chrcanovic 2014]
+  Type 1C: safe fallback when primary stability is below these levels or uncertain
 
 Step 3 — Esthetic augmentation (anterior only)
   Gap ≥2 mm → graft (auto:xeno 1:1 or DBBM) [El-Ebiary 2023]
@@ -243,7 +305,11 @@ Step 5 — Future / AI-personalized timing (Thoma 2026)
 ## 8. Evidence Gaps
 
 - **Type 1B**: highest clinical interest (immediate+early), lowest evidence quality and worst pooled survival — needs well-powered RCTs
-- **Molar immediate placement long-term data**: Checchi 2017 shows 1-year disadvantage; 5-year MBL/failure trajectory unknown
+- **Molar immediate placement long-term data**: Checchi 2017 shows 1-year bone/esthetic disadvantage and pooled SRs (Atieh 2010, Moy 2016) show survival parity, but the 5-year MBL trajectory of immediate molar implants is still unknown
+- **Type 1 vs Type 2 long-term**: Briggs 2026 found no study directly comparing immediate with early placement at ≥5 years — the ranking rests on 1-year RCTs (Puisys 2022)
+- **Severe periodontitis**: the only meta-analysis of immediate vs delayed placement (Wang 2026, 9 RCTs) is abstract-only and internally inconsistent (implant success RR 1.74, p=0.0002 in results vs "no significant difference" in conclusion) — not usable for decisions until the full text is read; Shibly 2010 remains the usable periodontal RCT (loading axis only)
+- **Edentulous maxilla full-arch**: no comparative study of placement timing exists (Romito 2026 SR: 1 split-mouth RCT + 12 case series, heterogeneous outcome sets)
+- **Low-torque immediate loading**: Darriba 2023 pools only 129 patients with no MBL/complication meta-analysis
 - **Socket shield RCT scale**: Venkatraman 2023 n=22 only; finding directionally consistent with histological rationale but underpowered
 - **PROMs at >1 year**: both SR (Gotfredsen, Huynh-Ba) note very limited long-term patient-reported data
 - **Non-intact socket evidence**: SR (Ickroth 2025, 20 studies, 525 implants) finds intact vs non-intact socket immediate placement yields similar BBT (1.10–3.18 vs 1.18–3.00 mm), PES, and survival (>90–100%) — but only 2 RCTs for non-intact sockets, both high risk of bias, meta-analysis not feasible; high-quality RCTs urgently needed before routinely extending immediate placement to compromised socket anatomy
