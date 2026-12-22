@@ -49,7 +49,7 @@ This cross-sectional survey of 3,020 Chinese dental medical staff (1,855 dentist
 
 ## Methodology
 
-Cross-sectional, self-administered questionnaire survey conducted by the Chongqing Stomatological Association, February–March 2021, across 180 institutions in 11 Chinese provinces (n=3,020 valid responses: 1,855 dentists, 1,165 dental nurses). The 5-part questionnaire comprised: demographics; the Chinese GHQ-12 (psychological distress, cutoff ≥4); the Chinese Maslach Burnout Inventory (CMBI, 22 items across three domains); the Consultants' Mental Health Questionnaire (job stress/satisfaction); and career-choice-regret items. Descriptive prevalence and multivariable (odds-ratio) analyses were run separately by role. The exact composite cutoff defining "burnout" prevalence in the CMBI is not detailed in the retained source text and would need the full PMC article to confirm.
+Cross-sectional, self-administered questionnaire survey conducted by the Chongqing Stomatological Association, February–March 2021, across 180 institutions in 11 Chinese provinces (n=3,020 valid responses: 1,855 dentists, 1,165 dental nurses). The 5-part questionnaire comprised: demographics; the Chinese GHQ-12 (psychological distress, cutoff ≥4); the Chinese Maslach Burnout Inventory (CMBI, 22 items across three domains); the Consultants' Mental Health Questionnaire (job stress/satisfaction); and career-choice-regret items. Descriptive prevalence and multivariable (odds-ratio) analyses were run separately by role. High burnout was defined as emotional exhaustion ≥27 **or** depersonalization ≥10 on the 22-item inventory (personal accomplishment ≤33 = low); this "either domain" rule gives higher prevalence than an all-three-domain definition.
 
 ## Results
 
@@ -74,6 +74,6 @@ Cross-sectional, self-administered questionnaire survey conducted by the Chongqi
 
 ## Open Questions
 
-- Whether the CMBI's "burnout" composite (28.9%/23.6%) is defined comparably to the Maslach three-subscale approach used in Moro 2022/Long 2023 is unresolved from the retained text — would need the full PMC article's Methods to confirm.
+- The burnout figures (28.9%/23.6%) use an EE ≥27 or DP ≥10 rule, so they are not comparable with the all-domain pooled estimates in Moro 2022/Long 2023.
 - Whether Chinese "dental nurses" map cleanly onto UK-style hygienists/therapists (Kaki 2022's DCP population) or are closer to a chairside-assistant role is unresolved — the roles' scope-of-practice differences could materially affect any burnout comparison.
 - No OR was reported for "lower income" in the available text despite it being named a shared risk factor — a gap for future re-extraction from the primary source if the magnitude becomes clinically relevant.
