@@ -27,7 +27,7 @@ relations:
 > - **[2026-12-16 갱신] 다수 유닛 FPD 재료 순위 (Romandini 2026 SR+MA, 5년 생존 2,132개)**: 베니어 지르코니아 92.9% · 도재금속 91.3% · 모놀리식 지르코니아 87.9% · 리튬 디실리케이트 (Lithium Disilicate, LDS) 82.5% — **LDS만 도재금속보다 유의하게 낮음**, LDS 프레임 파절 5년 >10%; 모놀리식 지르코니아는 칩핑 최소. 재료 무관 5년 무합병증률 71.0% → 다수 유닛 FPD는 LDS 금지, 지르코니아(베니어 또는 모놀리식) 또는 도재금속.
 > - 두께 임계값: 두께 < 1mm가 파절 주원인(Ali 2023) → 최소 occlusal 1.5mm 확보. "지르코니아는 강해서 두께 무관"은 오판.
 > - 대합치 법랑질 마모: 잘 폴리싱된 지르코니아 < 글레이즈 처리 < 장석질 도재(역설). 교합 조정 후에는 반드시 재폴리싱(글레이즈 재도포보다 우선).
-> - 축 3 — 아말감 vs 복합레진 후방부: 격차 좁혀짐. SR+MA는 통계적 차이 없음(RR 0.96, Al-Sulimman 2025), big data는 아말감 연 3.5% vs 레진 4.5% 실패(HR 1.32, Tobias 2024). 한국 환경(수은 규제·심미)에서는 복합레진이 1차.
+> - 축 3 — 아말감 vs 복합레진 후방부: 근거가 엇갈리며 아말감 우월은 확정되지 않음. SR+MA는 통계적 차이 없음(RR 0.96, Al-Sulimman 2025), big data는 오히려 레진 실패가 적음(11.87% vs 17.38%, Tobias 2024; 비무작위). 한국 환경(수은 규제·심미)에서는 복합레진이 1차.
 > - 술자 기술·격리·접착 충실도가 재료 차이보다 결과에 더 큼 — "복합레진은 어려우니 아말감"은 오판.
 > - 축 4 — 시멘트: 표준 단관(abutment ≥4mm)은 자가접착(TheraCem·RelyX U200) 합리적, 짧은 abutment(<4mm)·인레이/온레이는 adhesive resin(Panavia V5)+primer 필수. Abutment 높이-유지력 r=0.95(Soleimani 2026)가 임계값.
 > - 확신도: 축 1·2·3 = 근거강함(SR+MA·big data 다수), 축 4 = 합의수준(대부분 in vitro, 임상 RCT 부족). 본 세션 zirconia-inlay-bonding 인터랙티브의 학술 backbone.
@@ -36,7 +36,7 @@ relations:
 
 Synthesis/decision-ladder page decomposing dental material decisions into 4 axes: (1) zirconia bonding APC protocol — air-abrasion (50 µm Al₂O₃, 1-2 bar) → Ivoclean after try-in contamination (SBS 9.3 MPa vs IPA alone 3.04 MPa, Genc 2025) → MDP-containing primer → MDP/self-adhesive cement; 5Y-PSZ retains MDP reactivity — cubic phase is not a bonding weakness (Comba 2021); (2) CAD/CAM all-ceramic single crowns are clinically equivalent to PFM for survival and show OR 16.88 advantage for esthetic complications (Aswal 2023 SR+MA, 13 studies / 1,598 restorations).
 
-(3) Posterior amalgam vs composite: the survival gap has narrowed — big-data HR 1.32 annual failure rate 3.5% vs 4.5% (Tobias 2024, n>650,000); SR+MA shows no statistically significant difference (RR 0.96, Al-Sulimman 2025); polished monolithic zirconia causes less enamel wear than glazed zirconia or feldspathic porcelain (Aljomard 2022 SR+MA / Shah 2024 umbrella); (4) cement selection: self-adhesive cement is appropriate for standard abutments (height ≥4 mm); adhesive resin cement + primer is required for short abutments (<4 mm), inlays, and onlays; abutment height–retention correlation r=0.95 (Soleimani 2026 in-vitro).
+(3) Posterior amalgam vs composite: amalgam superiority is not established — a real-world cohort found fewer composite failures (11.87% vs 17.38%, Tobias 2024, 668,952 restorations, non-randomized); SR+MA shows no statistically significant difference (RR 0.96, Al-Sulimman 2025); polished monolithic zirconia causes less enamel wear than glazed zirconia or feldspathic porcelain (Aljomard 2022 SR+MA / Shah 2024 umbrella); (4) cement selection: self-adhesive cement is appropriate for standard abutments (height ≥4 mm); adhesive resin cement + primer is required for short abutments (<4 mm), inlays, and onlays; abutment height–retention correlation r=0.95 (Soleimani 2026 in-vitro).
 
 Clinical bottom line: operator skill, isolation, and adhesive protocol fidelity outweigh material choice as outcome determinants for composites vs amalgam; post-cementation occlusal adjustment of zirconia must be followed by re-polishing (not re-glazing); confidence is high (SR+MA + big data) for axes 1–3, consensus level (mostly in-vitro) for axis 4 cement selection.
 
@@ -44,7 +44,7 @@ Clinical bottom line: operator skill, isolation, and adhesive protocol fidelity 
 
 4축 결정 ladder: (1) 지르코니아 접착 APC — air-abrasion → Ivoclean(시적 오염 시, SBS 9.3 vs IPA 3.04 MPa, Genc 2025) → MDP primer → MDP/자가접착 시멘트; 5Y-PSZ도 MDP 반응성 유지(Comba 2021); (2) CAD/CAM 전부도재 단관은 PFM과 생존율 동등, 심미 합병증 OR 16.88로 우위(Aswal 2023 SR+MA).
 
-(3) 아말감 vs 복합레진: 격차 좁혀짐 — big data 연간 실패율 3.5% vs 4.5%, HR 1.32(Tobias 2024, n>650,000), SR+MA 통계적 차이 없음(RR 0.96); 폴리싱 단일체 지르코니아는 유약 처리·장석질 도재보다 법랑질 마모 적음; (4) 시멘트: 표준 abutment(≥4mm)는 자가접착 합리적, 짧은 abutment(<4mm)·인레이/온레이는 adhesive resin + primer 필수.
+(3) 아말감 vs 복합레진: 아말감 우월 미확정 — big data는 레진 실패가 더 적음(11.87% vs 17.38%, Tobias 2024, 수복 668,952개, 비무작위), SR+MA 통계적 차이 없음(RR 0.96); 폴리싱 단일체 지르코니아는 유약 처리·장석질 도재보다 법랑질 마모 적음; (4) 시멘트: 표준 abutment(≥4mm)는 자가접착 합리적, 짧은 abutment(<4mm)·인레이/온레이는 adhesive resin + primer 필수.
 
 임상 결론: 레진 vs 아말감은 재료보다 술자 기술·격리·접착 충실도가 결과를 더 결정; 지르코니아 교합 조정 후 반드시 재폴리싱; 축 1~3 근거 강함(SR+MA+big data), 축 4 합의수준(주로 in-vitro).
 
@@ -56,7 +56,7 @@ Clinical bottom line: operator skill, isolation, and adhesive protocol fidelity 
 1. **지르코니아 시적 후 타액 오염은 sandblasting + Ivoclean이 최우수 세정** — Silva 2022 SR+MA, Genc 2025 (SBS 9.3 MPa vs IPA 3.04 MPa). [확인]
 2. **5Y-PSZ도 MDP 반응성 유지 — 5Y-PSZ ≠ 접착 약점** — Comba 2021 in vitro. [확인]
 3. **CAD/CAM 전부도재 단관 임상성적 PFM 대등, 심미는 OR 16.88로 우위** — Aswal 2023 SR+MA (13편 1,598 수복물), Lolos 2025 5y retrospective. [확인]
-4. **아말감 vs 복합레진 후방부 수명 격차 좁혀짐 — big data 연간 실패 3.5% vs 4.5%, HR 1.32** — Tobias 2024 (n>650,000), Al-Sulimman 2025 SR+MA. [확인]
+4. **아말감 vs 복합레진 후방부 — 아말감 우월은 확정되지 않음: SR+MA 차이 없음(RR 0.96), big data는 레진 실패가 더 적음(11.87% vs 17.38%)** — Al-Sulimman 2025, Tobias 2024 (비무작위). [확인]
 5. **연마 단일체 지르코니아 대합치 enamel wear는 임상 허용 수준. 유약 처리는 오히려 wear 증가** — Aljomard 2022 SR+MA, Shah 2024 umbrella, Steiner 2024 in vitro. [확인]
 
 ## Key Contributions
@@ -132,12 +132,12 @@ Clinical bottom line: operator skill, isolation, and adhesive protocol fidelity 
 
 ### 축 3 — 아말감 vs 복합레진 후방부 수복
 
-**1차 권고**: 한국 환경 (수은 규제·심미 요구) 고려 시 복합레진이 1차. 격차는 좁혀졌으나 아말감이 수명에서 여전히 유리. 단 환경·정책·심미를 종합 시 복합레진 선택 합리적. [확인]
+**1차 권고**: 한국 환경 (수은 규제·심미 요구) 고려 시 복합레진이 1차. 수명 근거는 엇갈린다: 서술적 SR은 아말감이 길고(Bhagwat), SR+MA는 차이 없으며(Al-Sulimman), 대규모 코호트는 레진 실패가 더 적다(Tobias). [확인]
 
 | Spine paper | Evidence | Key finding |
 |---|---|---|
 | [[dental-materials/al-sulimman-2025-composite-amalgam-failure-risk-sr-ma]] | sr+ma (13편) | RR 0.96, CI 0.68-1.34. **통계적 차이 없음**. 실패 0-50% vs 0-62.7% |
-| [[dental-materials/tobias-2024-amalgam-composite-survival-big-data]] | retrospective (n>650,000) | 아말감 3.5%/y vs 복합레진 4.5%/y. HR 1.32 |
+| [[dental-materials/tobias-2024-amalgam-composite-survival-big-data]] | retrospective (수복 668,952개) | 누적 실패 아말감 17.38% vs 복합레진 11.87% (아말감 OR 1.255); 4–5면은 18.51% vs 17.86%로 거의 같음 |
 | [[dental-materials/bhagwat-2025-amalgam-composite-posterior-longevity-sr]] | sr | 아말감 median >16y vs 레진 ~11y. 최신 연구 격차 축소 |
 
 **임상 ladder**:
