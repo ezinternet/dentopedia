@@ -1,0 +1,23 @@
+TITLE: Differentiating motor phenomena in tilt-induced syncope and convulsive seizures
+AUTHORS: Shmuely Sharon, Bauer Prisca R, van Zwet Erik W, van Dijk J Gert, Thijs Roland D
+JOURNAL: Neurology 2018;90(15):e1339-e1346
+ID[pmid]: 29549227
+ID[doi]: 10.1212/WNL.0000000000005301
+FULL_TEXT: false (abstract-only; PubMed record read 2026-12-22)
+
+## STRUCTURED EXTRACTION FROM THE PUBMED ABSTRACT (paraphrased, not verbatim)
+
+METHODS: Video-EEG recordings, participants 15 years or older. Syncope required video-assessed loss of consciousness, circulatory change and typical EEG slowing or flattening. Arm jerks and tonic postures were scored for timing, laterality, synchrony and rhythmicity.
+
+RESULTS:
+| Feature | Syncope (n=65) | Convulsive seizure (n=50) |
+|---|---|---|
+| Jerks present | 33 (51%) | not stated in abstract |
+| Number of jerks, median (range) | 2 (1-19) | 48 (20-191), p<0.001 |
+| Rhythmicity | less rhythmic | more rhythmic, p<0.001 |
+| Tonic postures | 42 (65%) | not stated in abstract |
+| Loss of tone | all cases | none |
+
+**10/20 rule**: fewer than 10 jerks suggests syncope; more than 20 suggests a convulsive seizure; 10 to 20 is indeterminate.
+
+ABSTRACT AND RECORD: https://pubmed.ncbi.nlm.nih.gov/29549227/
