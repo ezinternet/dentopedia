@@ -55,7 +55,7 @@ BMJ NMA 2023 (Yao, 233 RCT) 근거:
 - 관절천자(Arthrocentesis):
   - 단독 우월성: 미입증 (Valenzuela-Fuenzalida 2026, 32 RCT, VAS p=0.55) — 보조 옵션
   - i-PRF 부가: TSA 결정적, VAS −1.62, MMO +5.03mm (Bader Alzamanan 2026, GRADE moderate)
-  - HA·스테로이드 부가: 근거 있음 (Zhang 2024)
+  - 부가 주사제: 시점별 순위 HA+PRP·i-PRF·BMAC, 서로 유의차 없음 (Zhang 2024 NMA)
 - 극단 이질성 caveat: I²=85–98%, SMD 해석 주의 (Fuentes-Barría 2026)
 
 ### Axis 4 — 특수 상황
