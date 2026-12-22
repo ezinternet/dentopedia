@@ -17,17 +17,17 @@ Earlier (16-study) domestic-literature precursor to [[periodontics/oral-hygiene-
 
 (1) This is a domestic systematic literature review (n=16 studies) examining the effect of oral hygiene instruction (OHI) as an adjunct to professional and self-performed plaque control/removal on periodontal parameters in Korean adults, children, and elderly populations, spanning studies published from 1993 to 2012.
 
-(2) Repeated OHI using disclosing agents significantly reduced plaque indices (O'Leary plaque index, PHP index, OHI-S index) across all age groups; the most substantial reductions were observed with 4 repeated instruction sessions (up to 74% improvement in PHP index, p<0.001) and the effect was maintained with regular reinforcement visits, though scores regressed after cessation of education.
+(2) Repeated OHI using disclosing agents significantly reduced plaque indices (O'Leary plaque index, PHP index, OHI-S index) across all age groups; in the largest study (n=244) the O'Leary plaque-control score rose from 31.55 to 74.07 over 4 instruction sessions versus 27.65 to 27.94 in controls; scores fell back after education ended but stayed above baseline.
 
-(3) Combining professional mechanical plaque removal (scaling, root planing) with OHI is more effective than either intervention alone; routine, repeated OHI with disclosing agents is recommended to enhance oral hygiene and reduce periodontal disease burden, but high-quality domestic studies with standardized methodologies are needed to inform dental health insurance policy.
+(3) The author concludes that plaque control works when repeated regularly and paired with oral health education/OHI, and that disclosing-agent instruction improves self-care; the review found no domestic RCT, calls the evidence level low, and could not pool results.
 
 ## 세줄요약
 
 (1) 본 연구는 국내에서 발표된 16편의 문헌을 체계적으로 고찰하여, 한국 성인·아동·노인을 대상으로 구강위생교습(Oral Hygiene Instruction, OHI)이 치면세균막관리(dental plaque control) 및 치주지수 개선에 미치는 영향을 분석하였다.
 
-(2) 치면착색제(disclosing agent)를 활용한 반복적 OHI는 모든 연령층에서 치면세균막지수(O'Leary index, PHP index, OHI-S index)를 유의하게 감소시켰으며, 4회 반복 교육 시 최대 74%의 개선효과를 보였다(p<0.001). 교육 종료 후 정기 방문 시 점수는 다소 회귀되었으나 교육 전보다는 유의하게 개선된 상태를 유지하였다.
+(2) 치면착색제(disclosing agent)를 활용한 반복적 OHI는 모든 연령층에서 치면세균막지수(O'Leary index, PHP index, OHI-S index)를 유의하게 감소시켰으며, 최대 규모 연구(n=244)에서 4회 반복 교육 시 O'Leary 치면세균막관리 점수가 31.55→74.07점으로 올랐다(대조군 27.65→27.94점). 교육 종료 후 정기 방문 시 점수는 다소 회귀되었으나 교육 전보다는 유의하게 개선된 상태를 유지하였다.
 
-(3) 전문가 치면세마(professional mechanical plaque removal)와 OHI를 병행하는 것이 단독 시행보다 효과적이며, 정기적이고 반복적인 OHI 시행이 구강위생 향상에 필요하다. 향후 국내 치석제거 건강보험 정책 수립을 위한 근거 중심의 고품질 연구가 요구된다.
+(3) 저자는 치면세균막관리를 정기적·반복적으로, 구강보건교육/OHI와 함께 시행할 때 도움이 된다고 결론지었다. 다만 국내 문헌에 무작위대조시험(RCT)이 없어 근거 수준이 낮고, 이질성 때문에 메타분석을 하지 못했다.
 
 ## 1. Document Information
 
@@ -42,8 +42,7 @@ Earlier (16-study) domestic-literature precursor to [[periodontics/oral-hygiene-
 
 - This systematic review synthesized 16 domestic Korean studies on dental plaque control and oral hygiene instruction (OHI) published between 1993 and 2012.
 - Repeated OHI using disclosing agents (e.g., erythrosine dye) significantly improved plaque control indices (O'Leary index, PHP index, OHI-S index) across all age groups (preschoolers, elementary school children, adults, elderly).
-- Combining professional mechanical plaque removal (PMPR: scaling, root planing) with OHI yielded greater reductions in plaque and gingival bleeding indices than PMPR alone.
-- The most effective education protocol involved 4 repeated OHI sessions at 2-week to 4-week intervals; effect sizes ranged from 38% to 74% reduction in plaque indices (p<0.001).
+- The most effective education protocol involved 4 repeated OHI sessions at 2-week to 4-week intervals (e.g. O'Leary plaque-control score 31.55→74.07 vs 27.65→27.94 in controls, n=244).
 - Maintenance of improved oral hygiene required regular reinforcement visits; plaque scores regressed toward baseline after education cessation but remained significantly better than pre-education levels.
 - Disclosing agent-based individual toothbrushing instruction was more effective than instruction using only oral lectures or jaw models.
 
@@ -62,12 +61,12 @@ Earlier (16-study) domestic-literature precursor to [[periodontics/oral-hygiene-
 
 ## 4. Key Results and Benchmarks
 
-- **Plaque index reduction (children, n=39, 12 months) —** S-OHI decreased from 2.28 at baseline to 1.44 at 6 months (1.58-fold reduction) and to 1.14 at 12 months (1.61-fold reduction, p<0.001) in the continuous oral health care group; DMFT index was 1.4-fold lower in the management group vs control (p<0.001) (Son et al., 2012).
-- **Plaque index reduction (elderly, n=105, 3 months) —** O'Leary plaque index decreased from 72.6 to 53.6 (19.0 points, 26.4% reduction) in the caregiver-mediated intervention group vs 1.2% increase in control group (p<0.001); tongue coating decreased 31.5%, denture contamination decreased 30.2% (Kim et al., 2010).
+- **Plaque index reduction (children, n=39, 12 months) —** S-OHI decreased from 2.28 at baseline to 1.44 at 6 months (1.58-fold reduction) and to 1.41 at 12 months (Table 8; 1.61-fold reduction, p<0.001 — the text prints 1.14) in the continuous oral health care group; caries experience was 1.4-fold lower in the management group vs control (Son et al., 2012).
+- **Plaque index reduction (elderly, n=105, 3 months) —** O'Leary plaque index decreased from 72.6 to 53.6 (−19.0 points) in the caregiver-mediated intervention group vs a 1.2-point increase in controls; plaque detection rate fell 84.9%→58.5%; tongue coating decreased 31.5%, denture contamination decreased 30.2% (Kim et al., 2010).
 - **Plaque index reduction (adults, n=54, 4 weeks) —** OHI-S decreased from 2.87 to 1.13 (1.74-point reduction); modified PHP index decreased from 0.50 to 0.34 (0.16 reduction); VSC halitosis decreased from 76.97 to 51.56 ppb (25.41 reduction) (Lee et al., 2009).
 - **Education frequency effect (adults, n=173, 2 years) —** O'Leary plaque index improved from 36→56→69 (3 repeated sessions) and 30→42→52→61 (4 repeated sessions); scores regressed after education cessation but remained significantly better than baseline (Uhm et al., 2009).
-- **Repeated instruction effect (adults, n=30, 6 weeks) —** O'Leary plaque index decreased from 59.3 to 21.2 (38% reduction, p<0.001); gingival bleeding index (BOB) decreased from 3.76 to 1.90 (p<0.001) (Kim, 2011).
-- **Education method comparison (adults, n=150, 1 month) —** PHP index improvement: oral model group +2.8 points (p=0.142); hands-on instruction group +11.6 points (p<0.05); disclosing agent group +24.0 points (p<0.001). Disclosing agent-based individual instruction was most effective (Ahn et al., 2012).
+- **Repeated instruction effect (adults, n=30, 6 weeks) —** O'Leary plaque index decreased from 59.3 to 21.2 (−38.1 points, reported as "38%"); gingival bleeding index (BOB) decreased from 3.76 to 1.90 (Kim, 2011).
+- **Education method comparison (adults, n=150, 1 month) —** PHP index improvement: oral model group +2.8 points; hands-on instruction group +11.6 points; disclosing agent group +24.0 points (no p-values in the review). Disclosing agent-based individual instruction was most effective (Ahn et al., 2012).
 - **Toothbrushing method comparison (adults, n=27, 4 weeks) —** All three toothbrushing groups (modified Bass, Watanabe, self-toothbrushing) showed significant reductions in GI and PI over 4 weeks; no significant difference between methods (Jeong et al., 2011).
 - **Long-term periodontal maintenance (adults, n=46, 3 years) —** O'Leary plaque index decreased 1.5% (Year 1), 4.2% (Year 2), 6.5% (Year 3); pocket depth 4–6mm decreased from 4.5 to 3.14 (Year 1), 4.59 to 3.83 (Year 2), 4.55 to 3.42 (Year 3); bleeding on probing decreased across 3 years (Shin et al., 2001).
 
