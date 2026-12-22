@@ -57,9 +57,8 @@ Phantom-based dosimetry study recalculating effective doses of common dental rad
 
 ## 3. Methodology and Architecture
 
-- Tissue-equivalent head phantom (Alderson-Rando).
-- Measurements: organ-absorbed doses at 28 radiosensitive sites using thermoluminescent dosimeters (TLDs).
-- Effective dose calculated twice: E(1990) and E(2007) — the 2007 tissue-weighting coefficients newly include salivary glands (w=0.01 each), extrathoracic airways (w=0.01), oral mucosa (w=0.01 for residual tissues).
+- Tissue-equivalent head phantom (model not given in the held abstract).
+- Effective dose calculated twice: E(1990) and E(2007) — the 2007 tissue-weighting coefficients newly include salivary glands, extrathoracic airways, oral mucosa.
 - Equipment: standard clinical units (Orthophos XG, ProMax), film and digital receptors.
 
 ## 4. Key Results and Benchmarks
