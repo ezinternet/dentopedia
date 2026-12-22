@@ -186,6 +186,13 @@ The remaining studies below act at the restorative/soft-tissue level.
 
 ---
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[implants/peri-implantitis/yi-2020-emergence-angle-peri-implantitis-cross-sectional]] [cross-sectional, abstract-only] — cross-sectional study of 349 implants: peri-implantitis was more prevalent with an emergence angle ≥30° and a convex profile. It is an independent Korean cohort supporting the prosthetic-contour risk factor.
+- [[prosthetic-materials/vindasiute-2015-clinical-factors-influencing-removal-cement-excess]] [prospective, abstract-only] — clinical study of 65 cemented implant crowns: residual cement was found on tissue and restoration at all sites, more in molars (4% / 7% of the area) than anteriors (3% / 3.4%). It supports the retained-cement pathway without measuring disease.
+
 ## Related Overviews
 
 - [[overviews/peri-implantitis-management-overview]] — parent synthesis
