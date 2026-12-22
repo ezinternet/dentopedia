@@ -59,9 +59,9 @@ Retrospective cohort; initial pool 55 patients treated January 2021–December 2
 | Measurement | T1-T0 (end Tx) | T2-T1 (2-yr follow-up) | T2-T0 (net) |
 |---|---|---|---|
 | U6-6 mesial | +2.1* | -0.1 (NS) | +2.0* |
-| U6-6 distal | +1.8* | -0.1 (NS) | +1.7* |
-| L6-6 mesial | +2.4* | -0.1 (NS) | +1.6* |
-| L6-6 distal | +2.0* | -0.1 (NS) | +1.9* |
+| U6-6 distal | +1.8* | -0.3 (NS) | +1.5* |
+| L6-6 mesial | +2.4* | -0.6 (NS) | +1.6* |
+| L6-6 distal | +2.0* | -0.5 (NS) | +1.5* |
 
 *p<0.05
 
