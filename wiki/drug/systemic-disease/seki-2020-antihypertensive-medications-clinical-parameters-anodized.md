@@ -24,7 +24,7 @@ relations:
 Retrospective cohort (77 anodized implants/35 patients, 7-year follow-up): antihypertensive medication users showed significantly higher peri-implantitis rates (26.5% vs 4.7%, OR 7.38) despite zero implant loss.
 
 ## 한줄요약
-후향코호트(77개 양극산화 임플란트/35환자, 7년): 항고혈압약 복용군에서 치주염 주위염 (Peri-implantitis) 유의하게 증가(26.5% vs 4.7%, OR 7.38); 임플란트 손실은 양군 없음 — 생존 보호 ≠ 조직 건강.
+후향코호트(77개 양극산화 임플란트/35환자, 7년): 항고혈압약 복용군에서 치주염 주위염 (Peri-implantitis) 유의하게 증가(26.5% vs 4.7%, OR 7.38); 임플란트 손실은 양군 없음 — 생존 효과는 판단 불가.
 
 ## Three-line Summary
 
@@ -32,7 +32,7 @@ Retrospective cohort (n=77 TiUnite anodized implants/35 patients, mean 84.8 mont
 
 Peri-implantitis significantly higher in AHT group (26.5% vs 4.7% implant-level, OR 7.38; multivariate OR 12.90); mean PPD higher (3.8 vs 3.0 mm); no implant loss in either group at 7 years.
 
-Antihypertensive medications protect implant survival while simultaneously elevating peri-implantitis risk — likely via CCB-induced gingival hyperplasia or immune modulation; demonstrates that survival and peri-implant tissue health are independent endpoints that cannot be conflated in the evaluation of AHT patients.
+Antihypertensive use was associated with more peri-implantitis at implant level (patient level 30.8% vs 9.1%, not significant); with no implant lost in either group, an effect on survival cannot be judged — likely via CCB-induced gingival hyperplasia or immune modulation; demonstrates that survival and peri-implant tissue health are independent endpoints that cannot be conflated in the evaluation of AHT patients.
 
 ## 세줄요약
 
@@ -40,13 +40,13 @@ Antihypertensive medications protect implant survival while simultaneously eleva
 
 치주임플란트염 임플란트 수준 26.5% vs 4.7%(OR 7.38; 다변량 OR 12.90), 평균 PPD 3.8 vs 3.0 mm; 양군 모두 7년간 임플란트 손실 없음.
 
-항고혈압약이 임플란트 생존은 보호하면서 치주임플란트염 위험은 높이는 역설적 분리 — CCB 유발 치은비대 또는 면역조절 가능성; 고혈압 환자 임플란트 평가에서 생존율과 조직 건강을 구분해야 함.
+항고혈압약 복용은 임플란트 수준의 임플란트 주위염 증가와 연관(환자 수준 30.8% vs 9.1%는 유의차 없음); 양군 모두 손실이 없어 생존 효과는 판단 불가 — CCB 유발 치은비대 또는 면역조절 가능성; 고혈압 환자 임플란트 평가에서 생존율과 조직 건강을 구분해야 함.
 
 ## Summary
 This Japanese retrospective cohort (Nihon University, 2003–2018) examined peri-implant tissue health in 35 patients (77 TiUnite anodized implants) over a mean follow-up of 7 years. Despite zero implant loss in both groups, antihypertensive medication users had significantly higher peri-implantitis rates (26.5% vs 4.7%, OR 7.38) and greater probing pocket depth. Multivariate logistic regression identified antihypertensive medication as the only significant independent predictor of peri-implantitis (OR 12.90). This stands in counterpoint to studies showing improved implant survival with antihypertensives: it distinguishes implant survival from implant success.
 
 ## Key Contributions
-- Demonstrates that antihypertensive medications may worsen peri-implant tissue health despite preserving implant survival
+- Demonstrates that antihypertensive medications are associated with worse peri-implant tissue parameters
 - First report linking antihypertensive use to higher peri-implantitis prevalence in anodized implants
 - Multivariate analysis: AHT medication is independent predictor (OR 12.90) beyond age, sex, site
 - CCB-induced gingival hyperplasia mechanism proposed for peri-implant tissue changes
