@@ -21,7 +21,7 @@ tags: [dental-handpiece, high-speed, low-speed, aerosol, suction, high-volume-ev
 
 Controlled in-vitro manikin study (three-dimensional phantom, optical particle counter 0.3–10 µm, manikin/operator/assistant sites, 6 repeats) comparing aerosol from caries removal, ultrasonic scaling, and polishing across 7 suction modalities.
 
-High-speed handpiece + saliva ejector produced the highest aerosol at all sites; low-speed handpiece significantly less than the high-speed turbine; Er:YAG laser + HVE the least (operator 29.2 ± 0.8); Zirc customized HVE achieved 88% aerosol reduction vs standard HVE during high-speed caries removal.
+High-speed handpiece + saliva ejector produced the highest aerosol at all sites; low-speed handpiece significantly less than the high-speed turbine; Er:YAG laser + HVE the least (operator 29.2 ± 0.8); Zirc customized HVE achieved an 88% reduction of the above-background aerosol vs standard HVE during high-speed caries removal (raw counts 60.5 → 32.1, i.e. 47%).
 
 Suction device choice is the primary controllable exposure determinant — wide HVE removed 2× more than standard HVE and 8× more than a saliva ejector; Er:YAG laser is the lowest-aerosol caries-removal modality.
 
@@ -29,7 +29,7 @@ Suction device choice is the primary controllable exposure determinant — wide 
 
 3D 마네킹 인비트로 실험(광학입자측정기 0.3–10 µm, 마네킹·술자·보조자 3지점, 6반복) — 우식 제거·초음파 스케일링·연마 시 7종 흡인기구별 에어로졸 비교.
 
-하이스피드 핸드피스+타액흡인기가 전 지점 최다; 로우스피드는 하이스피드 터빈보다 유의하게 적음; Er:YAG 레이저+HVE 최소(술자 29.2±0.8); Zirc 맞춤 HVE는 하이스피드 우식 제거 시 표준 HVE 대비 88% 감소.
+하이스피드 핸드피스+타액흡인기가 전 지점 최다; 로우스피드는 하이스피드 터빈보다 유의하게 적음; Er:YAG 레이저+HVE 최소(술자 29.2±0.8); Zirc 맞춤 HVE는 하이스피드 우식 제거 시 표준 HVE 대비 배경 초과분 기준 88% 감소(원수치 60.5→32.1, 47%).
 
 흡인 장치 선택이 노출을 결정하는 1차 통제 변수 — 맞춤 HVE는 표준 HVE의 2배, 타액흡인기의 8배 제거; Er:YAG 레이저가 가장 낮은 에어로졸 우식 제거 수단.
 
@@ -56,7 +56,7 @@ In-vitro manikin (FDI tooth #35) aerosol experiment, no rubber dam. PC200 laser 
 - Er:YAG + HVE: lowest aerosol (manikin 28.6 ± 1.3; operator 29.2 ± 0.8; assistant 29.0 ± 1.1; p<0.001).
 - Silicone-rubber polishing (low-speed): highest particle number overall; RPM 1000→10,000 with HVE reduced manikin aerosol (p<0.001).
 - Ultrasonic scaling: lower aerosol than rotary caries removal/polishing; HVE reduced manikin (p=0.005), operator (p=0.003) vs saliva ejector.
-- Suction efficiency: wide customized HVE removed 2× (vs HVE) / 8× (vs saliva ejector); extraoral added ~33%; Zirc evacuator 88% reduction (32.1 ± 2.0 vs HVE 60.5 ± 3.0).
+- Suction efficiency: wide customized HVE removed 2× (vs HVE) / 8× (vs saliva ejector); extraoral added ~33%; Zirc evacuator 88% reduction of above-background particles (raw 32.1 ± 2.0 vs HVE 60.5 ± 3.0, i.e. 47%).
 
 ## Related Papers
 
