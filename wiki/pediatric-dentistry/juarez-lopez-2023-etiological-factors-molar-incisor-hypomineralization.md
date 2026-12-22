@@ -20,19 +20,19 @@ relations:
 
 ## Three-line Summary
 
-SR+MA of 40 studies (25 for meta-analysis; 44,037 participants; 2004–2022); random-effects model due to high heterogeneity (I²=54–94%); PROSPERO-registered (CRD42022348603).
+SR+MA of 40 studies (25 for meta-analysis; 44,037 participants; 2004–2022); random-effects model due to high heterogeneity (I²=54–96%); PROSPERO-registered (CRD42022348603).
 Maternal illness during last trimester (OR 4.03, 95% CI 1.33–12.16), low birth weight (OR 1.23, 95% CI 1.10–1.38), childhood illness (OR 4.06, 95% CI 2.03–8.11), antibiotic use (OR 1.76, 95% CI 1.31–2.37), and high fever (OR 1.48, 95% CI 1.18–1.84) are significant MIH risk factors; prematurity, cesarean delivery, and respiratory disorders are not.
 MIH is multifactorial — likely requiring ≥2 simultaneous risk factors with genetic susceptibility; early dental surveillance for at-risk children is the key preventive implication.
 
 ## 세줄요약
 
 PRISMA 등록 SR+MA (40편 정성 · 25편 정량; 44,037명) — 산모 임신 중 질환 (OR 4.03), 저체중 출생 (OR 1.23), 영아기 전신질환 (OR 4.06), 항생제 복용 (OR 1.76), 고열 (OR 1.48)이 구치-절치 법랑질 저석회화증 (Molar-Incisor Hypomineralization, MIH)과 유의하게 관련함.
-미숙아 출산·제왕절개·호흡기 질환은 유의한 연관 없음; 고이질성(I²=54–94%)으로 효과 추정의 정밀도 제한.
+미숙아 출산·제왕절개·호흡기 질환은 유의한 연관 없음; 고이질성(I²=54–96%)으로 효과 추정의 정밀도 제한.
 MIH는 다인자성 — 유전적 감수성과 복합 위험 인자 공동 노출이 필요하며, 위험군 아동(저체중아, 잦은 항생제 처방력) 조기 치과 추적이 핵심.
 
 ## Summary
 
-This PROSPERO-registered SR+MA searched six international databases (2004–2022) to identify etiological factors for molar incisor hypomineralization (MIH). Forty studies qualified for qualitative synthesis (28 cross-sectional, 5 cohort, 7 case-control; n=44,037), and 25 contributed quantitative data. Applying the Newcastle-Ottawa Scale, 75% of studies were rated high quality. Using random-effects models in RevMan v5.4 (due to I²=54–94%), three postnatal factors — childhood general illness, antibiotic use, high fever — and two early-life factors — maternal illness during the last trimester and low birth weight — showed statistically significant associations with MIH. Importantly, prematurity, cesarean delivery, and respiratory disorders were not significant after pooling. The authors conclude that MIH is multifactorial: a combination of ≥2 risk factors plus genetic susceptibility is likely required for its expression.
+This PROSPERO-registered SR+MA searched six international databases (2004–2022) to identify etiological factors for molar incisor hypomineralization (MIH). Forty studies qualified for qualitative synthesis (28 cross-sectional, 5 cohort, 7 case-control; n=44,037), and 25 contributed quantitative data. Applying the Newcastle-Ottawa Scale, 75% of studies were rated high quality. Using random-effects models in RevMan v5.4 (due to I²=54–96%), three postnatal factors — childhood general illness, antibiotic use, high fever — and two early-life factors — maternal illness during the last trimester and low birth weight — showed statistically significant associations with MIH. Importantly, prematurity, cesarean delivery, and respiratory disorders were not significant after pooling. The authors conclude that MIH is multifactorial: a combination of ≥2 risk factors plus genetic susceptibility is likely required for its expression.
 
 ## Key Contributions
 
