@@ -23,11 +23,6 @@ tags:
   - no-bone-graft
   - GLYMATRIX
   - Seibert-Class-3
-relations:
-  - type: technique-for
-    target: benic-2014-horizontal-bone-augmentation-guided-regeneration
-  - type: technique-for
-    target: esposito-2009-horizontal-vertical-bone-augmentation-cochrane
 ---
 
 ## Three-line Summary
