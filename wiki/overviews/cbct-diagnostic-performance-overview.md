@@ -163,6 +163,12 @@ Pediatric, multiple imaging needs, radiation concern → Consider 0.55T MRI (eme
 
 ---
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[periodontics/lee-2025-prevalence-classification-factors-cemental-tears]] [cross-sectional] — cross-sectional study of 445 teeth: cemental tear was found in 5.6%, and periapical radiographs detected them with a sensitivity of only 0.60 against CBCT. A specific indication for small-field CBCT when an incisor has a localised defect of unclear origin.
+
 ## Related Pages
 
 - [[overviews/dental-imaging-radiation-dose-optimization-overview]] — radiation dose, ALARA/ALADAIP, panoramic dose, shielding
