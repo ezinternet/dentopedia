@@ -21,15 +21,15 @@ Fills a gap in the TMJ section: no NMA had ranked all major nonpharmacological t
 
 NMA (41 RCTs, 2021 adults, myogenic TMD; MEDLINE/Embase/CENTRAL/WoS/GS through Oct 2025; PROSPERO CRD420261278458) comparing 10 nonpharmacological modalities for pain and maximum mouth opening (MMO) using frequentist random-effects model and SUCRA rankings.
 
-For pain, PBMT ranked highest (SUCRA 88.9%; SMD vs CON −1.49 [−2.07, −0.91]; SMD vs OST −1.43 [−2.29, −0.56]); MT ranked second (SUCRA 79.9%); exercise and occlusal splint both performed below conventional care threshold; for MMO, MT ranked highest (SUCRA 92.9%; SMD vs CON 2.79 [1.33, 4.26]) though funnel plot asymmetry suggests possible publication bias.
+For pain, PBMT ranked highest (SUCRA 88.9%; SMD vs CON −1.49 [−2.07, −0.91]; SMD vs OST −1.43 [−2.29, −0.56]); MT ranked second (SUCRA 79.9%); occlusal splint (−0.07 [−0.85, 0.72]) and exercise (+0.15 [−0.64, 0.93]) did not differ from conventional care; for MMO, MT ranked highest (SUCRA 92.9%; SMD vs CON 2.79 [1.33, 4.26]) though funnel plot asymmetry suggests possible publication bias.
 
-Clinical takeaway: for myogenic TMD, prioritize PBMT when pain relief is the primary goal and MT when mandibular mobility restoration is primary; exercise and occlusal splint are accessible adjuncts but show limited short-term ranking advantage for pain.
+Clinical takeaway: for myogenic TMD, prioritize PBMT when pain relief is the primary goal and MT when mandibular mobility restoration is primary; exercise and occlusal splint are accessible adjuncts but showed essentially no short-term pain difference from conventional care.
 
 ## 세줄요약
 
 NMA (41 RCT, 2021명, 근육성 악관절증; MEDLINE 외 4개 DB, 2025년 10월까지; PROSPERO 등록) — 10가지 비약물 요법을 통증과 최대개구량(MMO)에 대해 빈도주의 랜덤효과 네트워크 메타분석으로 비교.
 
-통증: 광생체조절치료 (Photobiomodulation Therapy, PBMT)가 SUCRA 88.9%로 1위(vs 대조군 SMD −1.49; vs 교합안정장치 SMD −1.43, 95% CI −2.29~−0.56); 도수치료 (Manual Therapy, MT) 2위(79.9%); 운동치료 (Exercise Therapy, EX)·교합안정장치(Occlusal Splint Therapy, OST)는 낮은 순위. MMO: MT 1위(SUCRA 92.9%; vs 대조군 SMD 2.79 [1.33, 4.26]), 단 깔때기 도식 비대칭으로 출판 편향 가능성.
+통증: 광생체조절치료 (Photobiomodulation Therapy, PBMT)가 SUCRA 88.9%로 1위(vs 대조군 SMD −1.49; vs 교합안정장치 SMD −1.43, 95% CI −2.29~−0.56); 도수치료 (Manual Therapy, MT) 2위(79.9%); 교합안정장치(Occlusal Splint Therapy, OST, −0.07)·운동치료 (Exercise Therapy, EX, +0.15)는 대조군과 차이 없음. MMO: MT 1위(SUCRA 92.9%; vs 대조군 SMD 2.79 [1.33, 4.26]), 단 깔때기 도식 비대칭으로 출판 편향 가능성.
 
 임상 결론: 근육성 악관절증에서 통증 완화 주목표면 PBMT, 개구량 개선 주목표면 MT 우선 고려; 운동·안정장치는 접근성이 장점이나 단기 통증 순위에서 제한적.
 
@@ -71,11 +71,13 @@ NMA (41 RCT, 2021명, 근육성 악관절증; MEDLINE 외 4개 DB, 2025년 10월
 | PBMT | 88.9% | −1.49 (−2.07, −0.91) | Yes |
 | MT | 79.9% | −1.23 (−1.92, −0.54) | Yes |
 | COMB | 72.5% | −1.04 (−2.00, −0.09) | Yes |
-| ELEC | ~33% | −0.66 (−1.70, 0.38) | No |
-| ACU | ~48% | −0.81 (−1.70, 0.09) | No |
-| OST | ~37% | −1.06 (−2.96, 0.84) | No |
-| EX | ~32% | −0.99 (−3.05, 1.07) | No |
-| CBT | 6.9% | −1.57 (−3.66, 0.53) | No |
+| ELEC | — | −0.51 (−1.54, 0.52) | No |
+| ACU | — | −0.42 (−1.10, 0.26) | No |
+| ESWT | — | −1.06 (−2.96, 0.84) | No |
+| CNM | — | −0.81 (−2.82, 1.21) | No |
+| OST | — | −0.07 (−0.85, 0.72) | No |
+| EX | — | +0.15 (−0.64, 0.93) | No |
+| CBT | 6.9% | +0.51 (−0.37, 1.38) | No |
 
 PBMT vs OST: SMD −1.43 (−2.29, −0.56) — significant  
 MT vs OST: SMD −1.16 (−2.10, −0.22) — significant
@@ -86,11 +88,13 @@ MT vs OST: SMD −1.16 (−2.10, −0.22) — significant
 |---|---|---|---|
 | MT | 92.9% | 2.79 (1.33, 4.26) | Yes |
 | COMB | 75.2% | 1.91 (−0.10, 3.91) | No |
-| ELEC | 58.7% | 1.42 (−0.85, 3.70) | No |
-| EX | — | 0.96 (−0.76, 2.68) | No |
-| OST | — | 0.56 (−1.00, 2.12) | No |
+| ELEC | 58.7% | 1.37 (−1.20, 3.94) | No |
+| EX | — | 0.95 (−0.85, 2.74) | No |
+| OST | — | 0.74 (−1.10, 2.59) | No |
 
-MT vs EX: SMD 1.85 (0.05, 3.64) — significant (note: possible publication bias)
+MT vs EX: SMD 1.85 (0.05, 3.64); MT vs ACU: 2.01 (0.12, 3.90) — both significant (note: possible publication bias)
+
+Sign convention: negative pain SMD = less pain than CON; positive MMO SMD = wider opening than CON. Values are read from the CON row of the league tables (Tables 1–2); for treatments ranked below CON the sign is inverted. Corrected 2026-12-22: an earlier version of this page had copied several "vs CON" values from neighbouring league-table cells.
 
 ## Limitations
 
