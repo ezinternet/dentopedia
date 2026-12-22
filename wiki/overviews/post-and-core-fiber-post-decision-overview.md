@@ -27,6 +27,7 @@ source_wiki:
   - wiki/post-and-core/izadi-2020-core-materials-fracture-resistance-parapost.md
   - wiki/post-and-core/goutam-2022-luxacore-photocore-coremax-fracture-parapost.md
   - wiki/post-and-core/alkahtani-2010-root-canal-sealers-timing-parapost.md
+  - wiki/post-and-core/oulghazi-2024-factors-influencing-vertical-radicular-fractures.md
 category: [post-and-core]
 evidence_level: synthesis
 tags: [post-and-core, fiber-post, ferrule, endocrown, endodontically-treated-teeth, glass-fiber, failure-mode, parapost, umbrella-review, amstar2]
@@ -92,6 +93,12 @@ Restoring an endodontically treated tooth is repeatedly mis-framed as "which pos
 | 3 | Which post material? | Fiber ≈ metal across the spectrum (NS; Tsintsadze, Van Landuyt), but fiber significantly better in severely damaged ≤2-wall teeth (RR 0.57, P=.04; Wang 2019) → otherwise choose by failure mode |
 | — | Why fiber/endocrown default | Repairable failure vs catastrophic root fracture; modulus matching (Van Landuyt; Lenz; susita FEA). Customized: zirconia ≈ cast, PEEK/PEKK debonds, FRC fails repairably (Yuen 2025) |
 | — | Real-world failure baseline | ~13.9% failure at 3-5yr in general practice (Spielman 2012, n=1,298). Success predictors: full-coverage crown, proximal contacts, periodontal health, specialist endodontics |
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[post-and-core/oulghazi-2024-factors-influencing-vertical-radicular-fractures]] [narrative-review] — scoping review of 18 studies: a 2 mm ferrule and lower-modulus materials reduce fracture risk in mostly finite element and bench work; the only RCT found annual failure of 1.2% for cast metal and 1.7% for fibre posts without a significant difference in root fracture.
 
 ## Related Papers
 
