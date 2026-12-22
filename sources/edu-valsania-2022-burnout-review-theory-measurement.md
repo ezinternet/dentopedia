@@ -21,13 +21,13 @@ Foundational conceptual review covering burnout definition, etiology, antecedent
 
 Narrative review synthesizing burnout definition, six etiological theories, organizational and individual antecedents, individual/organizational consequences, primary/secondary/tertiary prevention strategies, and 10+ validated measurement instruments across all occupational groups.
 Maslach's 3-dimension model (emotional exhaustion → depersonalization → reduced professional efficacy) remains dominant; WHO/ICD-11 classifies burnout as occupational phenomenon (not a disease); prevalence estimates legitimately range from 3.2% to 91.4% depending on instrument and cutoff applied.
-No clinically validated diagnostic threshold exists for any instrument; most interventions target individuals despite burnout being primarily driven by organizational factors.
+Most instruments lack a clinically validated diagnostic threshold; most interventions target individuals despite burnout being primarily driven by organizational factors.
 
 ## 세줄요약
 
 번아웃 정의·6가지 원인이론·조직/개인 선행요인·결과·1차~3차 예방전략·측정도구 10종 이상을 망라한 내러티브 리뷰 (모든 직종 대상).
 마슬라흐 3차원 모델(정서적 소진 → 비인격화 → 직업효능 저하)이 주류; WHO/ICD-11은 번아웃을 직업적 현상(occupational phenomenon)으로 분류; 도구·기준값에 따라 유병률 추정 3.2%~91.4%.
-어떤 도구도 임상적으로 검증된 진단 절단값(cutoff)이 없음 — 개입은 대부분 개인 수준이나 번아웃의 주원인은 조직 요인.
+대부분의 도구에 임상적으로 검증된 진단 절단값(cutoff)이 없음 — 개입은 대부분 개인 수준이나 번아웃의 주원인은 조직 요인.
 
 ## 1. Document Information
 
@@ -72,7 +72,7 @@ WHO classified burnout as occupational phenomenon in ICD-11 (2019) — exclusive
 ### Prevalence Heterogeneity
 
 - US surgery residents: 3.2%–91.4% depending on burnout definition applied
-- Source of variation: different instruments, different dimensions used, no validated diagnostic cutoff for any instrument
+- Source of variation: different instruments, different dimensions used, no validated diagnostic cutoff for most instruments
 
 ### Burnout Subtypes (Montero-Marín)
 
@@ -106,7 +106,7 @@ Progressive deterioration: frenetic → under-challenged → worn-out (more long
 | BAT | 33 | 4 core + 2 secondary | Most comprehensive construct |
 | SMBM | 14 | Physical fatigue, EE, Cognitive weariness | Biomarker-linked |
 
-**Critical gap**: None of the above instruments have clinically validated diagnostic cutoffs → burnout "prevalence" depends entirely on which threshold the researcher chose.
+**Critical gap**: Most instruments lack clinically validated diagnostic cutoffs → burnout "prevalence" depends entirely on which threshold the researcher chose.
 
 ### Antecedents Summary
 
@@ -135,4 +135,4 @@ Individual (moderators): neuroticism (+), extraversion (-), external locus of co
 - **Depersonalization/Cynicism (비인격화, DP)**: distancing from work/clients as EE coping mechanism
 - **MBI-GS**: Maslach Burnout Inventory–General Survey; 16-item, all-occupation version; most widely used
 - **JD-R**: Job Demands-Resources theory; burnout when chronic demands exceed available resources
-- **Diagnostic cutoff (진단 절단값)**: validated clinical threshold for burnout diagnosis — absent in ALL current instruments
+- **Diagnostic cutoff (진단 절단값)**: validated clinical threshold for burnout diagnosis — absent in most current instruments
