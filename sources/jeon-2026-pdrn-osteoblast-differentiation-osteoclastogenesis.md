@@ -18,19 +18,19 @@ category: [pdrn]
 
 ## Three-line Summary
 
-In vitro study (MC3T3-E1 osteoblasts + primary BMM osteoclasts) showing PDRN selectively promotes osteoblast differentiation (Runx2↑, ALP↑, mineralization↑) without affecting osteoclastogenesis, supporting its role as a selective anabolic bone agent.
+In vitro dual-model study using MC3T3-E1 pre-osteoblasts and primary bone marrow-derived macrophage osteoclast precursors tested in parallel at matched PDRN concentrations (10 and 20 mcg/mL).
 
-(incomplete)
+PDRN significantly promoted osteoblast differentiation (Runx2↑, ALP activity↑ at Day 7, mineralization↑ at Day 28) while showing no effect on TRAP-positive osteoclast count, resorption pit area, or BMM metabolic activity.
 
-(incomplete)
+This selective anabolic profile — building bone without suppressing resorption — distinguishes PDRN mechanistically from antiresorptive agents; the A2A → Wnt/β-catenin → Runx2 axis is the authors' hypothesis and was not tested here.
 
 ## 세줄요약
 
-MC3T3-E1 오스테오블라스트와 골수유래 대식세포(BMM) 오스테오클라스트를 이용한 시험관 내 연구로, PDRN이 오스테오블라스트 분화(Runx2↑, ALP↑, 광화↑)를 선택적으로 촉진하고 오스테오클라스트 생성에는 영향을 주지 않음을 증명.
+MC3T3-E1 전구 골모세포와 골수유래 대식세포(BMM, 파골세포 전구)를 병렬로 이용한 in vitro 이중 모델 연구(PDRN 10·20 mcg/mL).
 
-(incomplete)
+PDRN이 골모세포 분화(Runx2↑, ALP↑, Alizarin Red S 광화↑)를 유의하게 촉진하면서 파골세포 형성·흡수(TRAP 양성 수·흡수와·BMM 대사활성)에는 영향을 주지 않음.
 
-(incomplete)
+선택적 동화 작용 프로파일(골 형성 촉진만, 흡수 억제 없음)은 비스포스포네이트류와 구별됨; A2A → Wnt/β-catenin → Runx2 신호축은 저자들의 가설로, 이 연구에서 직접 검증되지 않음.
 
 ## 1. Document Information
 
@@ -43,9 +43,9 @@ MC3T3-E1 오스테오블라스트와 골수유래 대식세포(BMM) 오스테오
 
 ## 2. Key Contributions
 
-- First study to test PDRN simultaneously on matched osteoblast and osteoclast models under identical conditions
+- Tests PDRN simultaneously on matched osteoblast and osteoclast models under identical conditions
 - Demonstrates PDRN is a **selective anabolic** agent: promotes bone formation without directly suppressing bone resorption
-- Provides cellular-level mechanistic data supporting A2A receptor → Wnt/β-catenin → Runx2 signaling hypothesis
+- Provides cellular-level data consistent with, but not testing, the A2A receptor → Wnt/β-catenin → Runx2 signaling hypothesis
 - Refines the "PDRN promotes bone regeneration" claim from prior clinical/preclinical work by specifying *which* cell type is the primary target
 
 ## 3. Methodology and Architecture
@@ -96,7 +96,7 @@ MC3T3-E1 오스테오블라스트와 골수유래 대식세포(BMM) 오스테오
 
 ## 7. Glossary
 
-- **PDRN** (Polydeoxyribonucleotide, 폴리뉴클레오티드): nucleotide polymer derived from salmon sperm DNA with tissue-regenerative properties
+- **PDRN** (Polydeoxyribonucleotide, 폴리데옥시리보뉴클레오티드): nucleotide polymer derived from salmon sperm DNA with tissue-regenerative properties
 - **Runx2** (Runt-related transcription factor 2, 런엑스2): master transcription factor for osteoblast differentiation
 - **ALP** (Alkaline Phosphatase, 알칼리 인산분해효소): early osteoblast differentiation marker
 - **BMM** (Bone Marrow-derived Macrophages, 골수유래대식세포): osteoclast precursors used in this study
