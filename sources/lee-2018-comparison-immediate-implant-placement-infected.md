@@ -21,7 +21,7 @@ text_filename: lee-2018-comparison-immediate-implant-placement-infected.txt
 
 SR+MA (5 CCTs, meta-analysis 3 studies): comparison of immediate implant placement in infected vs non-infected extraction sockets up to March 2017; Seoul National University.
 
-Risk difference for survival = -0.02 (NS); WMDs for MBL (0.32mm), PD (0.12mm), mBI (0.07), MGL (-0.06mm) all non-significant; only WKG change significantly differed between groups.
+Risk difference for survival = -0.02 (NS); WMDs for MBL (0.32mm), PD (0.12mm), mBI (0.20), MGL (-0.06mm) all non-significant; only WKG change significantly differed between groups.
 
 Implants can be placed in infected sockets after thorough debridement; WKG should be assessed and managed especially in aesthetic zones.
 
@@ -63,9 +63,9 @@ SR+MA (CCT 5편, MA 3편): 감염 vs 비감염 소켓 즉시식립 비교 (서�
 | Survival rate (RD) | -0.02 | NS |
 | MBL change | 0.32 mm | NS |
 | PD change | 0.12 mm | NS |
-| mBI change | 0.07 | NS |
+| mBI change | 0.20 (95% CI −0.28 to 0.68; the abstract also prints 0.07) | NS |
 | MGL change | -0.06 mm | NS |
-| WKG change | 0.20 mm (baseline) → 0.51 mm | **Significant** |
+| WKG change | 0.51 mm greater reduction in infected sites (95% CI 0.09–0.93, P=.02) | **Significant** |
 
 Only 3 CCTs included in meta-analysis — evidence base very limited.
 
