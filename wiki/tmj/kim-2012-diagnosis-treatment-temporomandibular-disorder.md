@@ -98,7 +98,7 @@ Where this paper is most useful today: the *bedside exam protocol* (end-feel, op
 - [[tmj/zhang-2020-occlusal-splint-tmd-rct-sr]] — quantifies splint vs no treatment / vs placebo.
 - [[tmj/singh-2024-occlusal-interventions-tmd-cochrane-sr]] — current Cochrane position on occlusal interventions.
 - [[tmj/ijoms-2023-arthrocentesis-conservative-tmd-sr-ma]] — arthrocentesis +1.12 mm MMO; supports the arthrocentesis-as-outpatient-treatment position in this paper.
-- [[tmj/zhang-2024-arthrocentesis-injectable-agent-tmd-sr]] — HA + arthrocentesis most evidence; PRP emerging; aligns with this paper's optional terminal injection.
+- [[tmj/zhang-2024-arthrocentesis-injectable-agent-tmd-sr]] — NMA of arthrocentesis adjuncts (HA+PRP, i-PRF and BMAC ranked best at 1, 3 and ≥6 months); relevant to this paper's optional terminal injection.
 - [[tmj/zhu-2020-btx-painful-tmd-sr-ma]] — BTX-A for myofascial pain; addresses the refractory cases this paper escalates to.
 - [[tmj/bmj-2023-tmd-chronic-pain-management-guideline]] — current chronic TMD pain guideline; conservative first-line aligns.
 - [[tmj/minakuchi-2022-sleep-bruxism-management-sr]] — current bruxism management; supports this paper's "splint protects teeth, doesn't cure bruxism" stance.
