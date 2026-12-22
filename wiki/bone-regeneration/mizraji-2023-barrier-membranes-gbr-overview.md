@@ -15,79 +15,42 @@ full_text: false
 tags: [GBR, membrane, PTFE, d-PTFE, titanium-mesh, collagen, cross-linked-collagen, resorbable, non-resorbable, Periodontology-2000]
 ---
 
+> abstract-only — full text not retrieved. The abstract gives no numbers and no ranking of membranes.
+
 ## Three-line Summary
 
-Narrative review in Periodontology 2000 (2023) synthesizing all major GBR barrier membrane categories — resorbable (native collagen, cross-linked collagen, synthetic PLGA/PLA, pericardium) and non-resorbable (e-PTFE, d-PTFE, titanium mesh, Ti-PTFE) — across characteristics, clinical outcomes, and updated meta-analyses.
+Narrative review in Periodontology 2000 (2023) on the evolution of barrier membranes for guided bone regeneration (GBR), covering the characteristics, advantages and disadvantages of available occlusive membranes.
 
-Space maintenance ranks Ti mesh > Ti-PTFE > d-PTFE > cross-linked collagen > native collagen, while exposure risk is highest for Ti mesh (7–66%) and cross-linked collagen (~30% higher than native); non-resorbable membranes require second surgery while all resorbable types do not.
+The authors describe GBR as a well-documented, predictable approach for lateral and vertical augmentation of atrophic ridges, and state that the membrane material dictates its characteristics and its ability to maintain the biological principles of GBR.
 
-Large vertical defects favor non-resorbable barriers; ridge preservation and socket sealing are adequately managed with resorbable membranes, with cross-linked collagen enabling open-healing protocols.
+The full paper also presents updated meta-analyses of membrane effects on outcome, but the abstract reports none of their results, so this page cannot support exposure rates, resorption times or a membrane hierarchy.
 
 ## 세줄요약
 
-Periodontology 2000 종설(2023): 흡수성(콜라겐·가교화·합성·심막) vs 비흡수성(d-PTFE·e-PTFE·Ti 메쉬·Ti-PTFE) 전 카테고리 GBR 차폐막의 특성·임상결과·최신 메타분석 종합.
+골유도재생술 (Guided Bone Regeneration, GBR) 차폐막의 발전 과정과 현재 사용되는 차폐막의 특성·장단점을 정리한 Periodontology 2000 종설(2023).
 
-공간유지력 위계: Ti 메쉬 > Ti-PTFE > d-PTFE > 가교화 콜라겐 > 비가교화 콜라겐; 막 노출 위험: Ti 메쉬(7–66%) > 가교화 콜라겐(비가교화 대비 ~30%↑) > d-PTFE(~15%, 개방치유 허용).
+저자들은 GBR이 위축된 치조제의 수평·수직 증대에 예측 가능한 방법이며, 막의 재료가 막의 특성과 GBR 생물학적 원칙의 유지 능력을 결정한다고 기술함.
 
-큰 수직 결손은 비흡수성 막, 치조제 보존·소켓 실링은 흡수성 막으로 충분; 가교화 콜라겐은 개방치유 적용 가능.
+전문에는 최신 메타분석이 있으나 초록에는 결과가 없으므로, 이 페이지를 노출률·흡수 기간·막 종류별 순위의 근거로 쓸 수 없음.
 
 ## Summary
 
-The most recent authoritative overview of GBR barrier membranes in the top-tier review journal Periodontology 2000. The review covers all major membrane categories and incorporates updated meta-analyses of clinical outcomes.
-
-**Core principle**: All barrier membranes serve to exclude fast-proliferating epithelial and connective tissue from the regeneration space, allowing slower-growing osteogenic cells to populate the defect. The membrane material determines:
-1. Space maintenance capacity
-2. Resorption profile (resorbable vs non-resorbable)
-3. Biologic/bacteria compatibility and tissue response
-4. Second-surgery requirement
+At sites with insufficient bone, GBR is performed before or together with implant placement to allow a prosthetically driven implant position. This review summarizes how barrier membranes have evolved and compares the available occlusive membranes. Its keywords cover PTFE, collagen, cross-linked collagen, resorbable and non-resorbable membranes.
 
 ## Key Contributions
 
-- Tier-1 journal (Periodontology 2000) synthesis of all membrane categories
-- Includes updated meta-analyses of bone gain and complication rates by membrane type
-- Provides clinical selection framework: defect size × space maintenance need × biologic priority
-- Distinguishes ribose vs glutaraldehyde cross-linking within the cross-linked collagen subcategory
-- Covers emerging alternatives: amnion/chorion, acellular dermal matrix, pericardium membranes
+- Summarizes the characteristics, advantages and disadvantages of available occlusive barrier membranes.
+- Presents updated meta-analyses of membrane effects on the overall outcome (results not in the abstract).
 
 ## Methodology
 
-Narrative review with meta-analysis data incorporated. Coverage:
-
-**Non-resorbable membranes:**
-| Membrane | Key property | Clinical note |
-|---|---|---|
-| e-PTFE | Expanded, microporous (Gore-Tex) | Original GBR membrane; now largely discontinued (pore = bacteria harbor) |
-| d-PTFE | Dense, non-porous, bacteria-resistant | Open healing possible; gold standard non-resorbable; requires removal |
-| Titanium mesh | Maximum space maintenance | Highest VBG potential; highest exposure risk; mandates 2nd surgery |
-| Ti-reinforced PTFE | PTFE + embedded Ti wire | Balance: PTFE bacteria resistance + Ti space maintenance; requires removal |
-
-**Resorbable membranes:**
-| Membrane | Resorption timeline | Key note |
-|---|---|---|
-| Native collagen | 4–6 weeks | Fastest; most common; inadequate for large VRA |
-| Cross-linked collagen (ribose, e.g. OSSIXPlus) | 6–24 weeks | Collagenase-resistant; open healing capable; ~30% higher exposure vs native |
-| Cross-linked collagen (glutaraldehyde, e.g. BioMend Extend) | 6–9 weeks | Cytotoxicity concern with residual glutaraldehyde |
-| PLGA/PLA synthetic | Variable | Limited clinical uptake |
-| Pericardium / amnion / chorion | Variable | Emerging; especially used in socket sealing and soft tissue |
+Narrative review with updated meta-analyses. Search strategy, included studies and statistical methods are not stated in the abstract.
 
 ## Results
 
-Space maintenance hierarchy (from best to least):
-**Ti mesh > Ti-PTFE > d-PTFE > cross-linked collagen > native collagen ≈ synthetic**
+No numerical result is available from the abstract. For figures, use the papers that report them, such as those listed under Related Papers.
 
-Exposure risk hierarchy:
-**Ti mesh (7–66%) > cross-linked collagen (~30% higher than native) > native collagen > d-PTFE (~15%, open-healing tolerable)**
-
-Second surgery required:
-- Non-resorbable (d-PTFE, Ti mesh, Ti-PTFE, e-PTFE): YES
-- Resorbable (all collagen types, PLGA, pericardium): NO
-
-Clinical indication mapping:
-- **Large vertical defects**: non-resorbable preferred (Ti mesh / Ti-PTFE / d-PTFE)
-- **Lateral/combination defects**: both viable
-- **Ridge preservation / socket sealing**: resorbable adequate; XL collagen for open healing
-
-Note: Full meta-analysis numerical data requires full text (paywall).
+> Corrected 2026-12-23: an earlier version credited this review with a space-maintenance ranking, exposure rates (Ti mesh 7–66%, cross-linked collagen ~30% higher than native, d-PTFE ~15%), resorption times and indications by defect type. These came from notes added to the held text file, not from the abstract.
 
 ## Related Papers
 
