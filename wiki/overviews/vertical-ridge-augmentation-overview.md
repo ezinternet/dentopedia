@@ -37,6 +37,7 @@ source_papers:
   - wiki/implants/vertical-ridge-augmentation/chiapasco-2021-customized-cadcam-titanium-meshes-gbr.md
   - wiki/implants/full-arch/merli-2018-implant-prosthetic-rehabilitation-bone-atrophy.md
   - wiki/bone-regeneration/zhou-2025-flap-advancement-bone-graft-displacement.md
+  - wiki/implants/full-arch/cosola-2026-customized-3d-printed-titanium-subperiosteal-implants-sr-ma.md
 tags: [vertical-ridge-augmentation, gbr, titanium-mesh, ptfe, peek-mesh, collagen-membrane, dehiscence, mesh-exposure, peri-implant-bone-loss, umbrella-review, overview]
 ---
 
@@ -138,6 +139,12 @@ The central clinical principle: VRA failure is driven by barrier exposure/dehisc
 4. **collagen membrane 부가** — 비용·근거 대비 효용 불확실. 연조직 침투가 우려되는 큰 결손에서 선택적 적용, 일률 적용은 근거 부족. [미검증] / 대안: CM 생략(Yousefi-Koma SR 지지) vs CM 부가(Urban RCT·Cucchi 2021 수치상 이점) — trade-off는 비용·노출 시 손실.
 5. **열개 예방 (연조직)** — 큰 수직 결손은 사전 STE 또는 장력 없는 폐쇄가 핵심. Wang 2025는 PRI가 오히려 열개·각화치은 손실을 키울 수 있음을 시사(동물). 임상 외삽은 신중. [확인]
 6. **상악동거상 동시 VRA** — 합병증 높음, 동시 식립보다 **지연 식립** 권고. [확인]
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[implants/full-arch/cosola-2026-customized-3d-printed-titanium-subperiosteal-implants-sr-ma]] [sr+ma, abstract-only] — meta-analysis of customised subperiosteal implants (369 implants): 92.4% pooled survival, but 54.1% in the only 6-year study. The graftless alternative for severe atrophy does not yet have dependable long-term results.
 
 ## Gaps & Future Research
 
