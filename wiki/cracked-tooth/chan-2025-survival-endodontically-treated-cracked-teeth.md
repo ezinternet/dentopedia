@@ -12,10 +12,6 @@ tags: [cracked-tooth, survival, endodontic-treatment, probing-depth, long-term-p
 relations:
   - target: cracked-tooth/zhang-2024-cracked-teeth-treatment-outcomes-sr-ma
     type: extends
-  - target: cracked-tooth/dong-2026-nomogram-cracked-tooth-rct-5year-survival
-    type: related
-  - target: cracked-tooth/kaur-2026-cracked-tooth-syndrome-umbrella-review
-    type: related
 ---
 
 ## Three-line Summary
