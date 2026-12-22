@@ -20,11 +20,6 @@ tags:
   - methemoglobin
   - dental-anesthesia
   - EMLA
-relations:
-  - type: companion-to
-    target: gazal-2026-local-anesthetic-medically-compromised-review
-  - type: companion-to
-    target: saraghi-2015-local-anesthetic-calculations-pediatric-last
 ---
 
 ## Three-line Summary
