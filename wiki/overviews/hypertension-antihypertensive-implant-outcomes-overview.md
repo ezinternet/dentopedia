@@ -19,6 +19,7 @@ source_papers:
   - wiki/drug/systemic-disease/asantogrol-2024-antihypertensive-drug-mandibular-bone.md
   - wiki/drug/systemic-disease/solomon-2011-fracture-risk-antihypertensive-medications.md
   - wiki/bone-biology/shimizu-2008-angiotensin-ii-accelerates-osteoporosis-osteoclasts.md
+  - wiki/sinus-lift/jonas-2026-impact-of-hypertension-and-antihypertensive.md
 tags: [hypertension, antihypertensive, dental-implant, implant-failure, osseointegration, RAAS-inhibitor, beta-blocker, bone-metabolism, perioperative, fractal-analysis, fracture-risk, RANKL, angiotensin-II]
 ---
 
@@ -37,6 +38,7 @@ tags: [hypertension, antihypertensive, dental-implant, implant-failure, osseoint
 > - **인간 하악골 방사선학적 증거 (Aşantoğrl 2024)**: n=230+230 증례-대조 — 전 AHT 클래스에서 하악골 프랙탈 차원 (Fractal Dimension, FD) 유의하게 높음(p<0.001); 치아자이드는 피질골만 유의 — 골유착 예후에 유리한 치밀 골 구조 첫 인간 방사선 직접 증거
 > - **대규모 골절 코호트 (Solomon 2011, n=376,061)**: ARB HR 0.76·치아자이드 HR 0.85 — 골절 위험 감소(CCB 대비 유의); BB·ACEi·루프이뇨제 NS — 임플란트 ISQ 결과(Saravi 2021)와 교차 확인
 > - **RAAS 경로 기초 메커니즘 (Shimizu 2008)**: Ang II → 조골세포 RANKL 발현 → 파골세포 활성화; olmesartan(ARB)으로 완전 차단; AT1a 수용체 결핍 마우스는 난소절제 후 골 소실 없음 — "ARB가 왜 뼈를 보호하는가"의 분자 근거
+> - **베타차단제 (beta-blocker) 반대 신호 (2026-12-23 추가)**: 상악동 거상 부위 임플란트 425개 코호트(Jonas 2026)에서 고혈압 자체는 무관했지만 베타차단제는 조기 실패와 연관(교차비 (Odds Ratio, OR) 4.05, 환자 단위). 약 계열을 구분해 기록한다.
 
 ## Three-line Summary
 
@@ -188,6 +190,12 @@ Liu 2024 establishes that 26.77% of patients undergoing implants *with simultane
 Mandatory for complex implant + grafting cases: intraoperative BP monitoring, pre-procedure medication compliance check, and contingency plan (immediate BP management) for high-risk patients.
 
 ---
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[sinus-lift/jonas-2026-impact-of-hypertension-and-antihypertensive]] [retrospective, abstract-only] — retrospective cohort of 425 implants in augmented sinuses: hypertension was not associated with early failure, but beta-blocker use was (OR 4.05 at patient level, OR 3.13 at implant level). This runs against the class-wide protective reading, so the drug class should be recorded.
 
 ## Gaps & Future Research
 
