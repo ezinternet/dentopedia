@@ -20,8 +20,6 @@ relations:
     type: reinforces
   - target: "[[drug/systemic-disease/carlos-2024-marginal-bone-loss-hypertension-hyperlipidemia-diabetes]]"
     type: reinforces
-  - target: "[[drug/systemic-disease/khalilurrahman-2026-raas-inhibitor-statin-periodontal-status-sr-ma]]"
-    type: see-also
 ---
 
 ## Three-line Summary
