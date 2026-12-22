@@ -25,10 +25,6 @@ tags:
   - ceramic-veneer
   - light-transmission
   - indirect-restoration
-relations:
-  - type: related
-    target: "[[resin/yalcinkaya-2026-degree-conversion-luting-hybrid-ceramic]]"
-    note: "Both examine DC of dual-cure resin cement through ceramic substrates of varying thickness"
 ---
 
 ## Three-line Summary
