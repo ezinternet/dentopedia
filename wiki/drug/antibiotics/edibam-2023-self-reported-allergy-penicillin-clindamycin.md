@@ -65,7 +65,7 @@ PRISMA 2020 systematic review registered on PROSPERO (CRD42022343716). Three dat
 
 ## Related Papers
 - [[drug/antibiotics/salgado-peralvo-2021-penicillin-allergy-risk-factor-early-implant-failure]] — extends: the same clindamycin-vs-amoxicillin question previously answered by an SR *without* meta-analysis; this paper adds pooled effect estimates (OR 3.30) and the delabeling protocol on top of it.
-- [[drug/antibiotics/torof-2023-antibiotic-dental-implant-procedures-sr-ma]] — refines: Torof's SR+MA still names clindamycin 600 mg as the penicillin-allergic alternative; these failure data narrow that recommendation (feeds the overview's living clindamycin inconsistency).
+- [[drug/antibiotics/torof-2023-antibiotic-dental-implant-procedures-sr-ma]] — refines: one trial included in Torof's SR+MA gave clindamycin 600 mg to penicillin-allergic participants (Torof itself does not recommend it); these failure data argue against carrying that trial protocol into practice.
 - [[drug/antibiotics/ramsey-2022-penicillin-allergy-perioperative-anaphylaxis]] — applies-to: operationalizes Ramsey's delabeling epidemiology into an implant-dentistry-specific, risk-stratified protocol.
 - [[drug/antibiotics/salgado-peralvo-2022-consensus-preventive-antibiotic-therapy-dental-implant]] — the SEI consensus formally advises against reflex clindamycin substitution; this MA supplies the pooled quantitative backing.
 - [[overviews/penicillin-allergy-dental-antibiotic-overview]] — strengthens the overview's "clindamycin's fall ③ (implant outcomes)" pillar with the first meta-analytic pooling (previously cited at single-SR level).
