@@ -28,7 +28,7 @@ tags: [burnout, mental-health, wellbeing, dentists, dcp, hygienists, mbi, profes
 > - **임상 ladder(개입)**: ①Maslach Burnout Inventory(MBI) 자가 평가(EE/DP/PA 3축) → ②개인 차원(mindfulness·CBT·운동·수면, 부작용 없음) → ③조직 차원(진료시간 통제·동료 분담·행정 자동화) → ④우울·불안 의심 시 정신건강의학과 의뢰 → ⑤만성+회복 무 시 진료 강도 조정/전환.
 > - **ICD-11 정의 [확인]**: WHO ICD-11은 번아웃을 "관리되지 않은 만성 직장 스트레스로 인한 증후군(occupational phenomenon)"으로 정의 — 의학적 질병이 아님. 마슬라흐(Maslach) 3차원 모델(정서적 소진(Emotional Exhaustion, EE) / 비인격화(Depersonalization, DP) / 직업효능 저하(Reduced Professional Accomplishment, PA))이 canonical 框架. (Edú-Valsania 2022, Maluleka 2026 두 독립 리뷰 확인)
 > - **MBI-HSS 임상 절단값 [확인]**: 고위험 번아웃 기준 EE ≥ 27 / DP ≥ 10 / PA ≤ 33 (Maluleka 2026). Jin 2014의 EE 41.2%는 이 EE 절단값 기준의 "고위험 정서적 소진" 해당. 그러나 Moro/Long의 pooled 13%는 3축 전체 full-syndrome 기준 — metric이 달라 직접 비교 여전히 불가.
-> - **유병률 추정 편차 원인 [확인]**: 번아웃 유병률이 연구마다 3.2%~91.4% 산포하는 이유는 도구(MBI-HSS vs CMBI vs CBI)·기준값(cutoff) 차이이며, 어떤 도구도 임상적으로 검증된 진단 절단값이 없음 (Edú-Valsania 2022). → 이것이 이 위키에서 도구별 수치를 직접 비교 불가로 처리하는 근거.
+> - **유병률 추정 편차 원인 [확인]**: 번아웃 유병률이 연구마다 3.2%~91.4% 산포하는 이유는 도구(MBI-HSS vs CMBI vs CBI)·기준값(cutoff) 차이이며, 대부분의 도구에 임상적으로 검증된 진단 절단값이 없음 (Edú-Valsania 2022). → 이것이 이 위키에서 도구별 수치를 직접 비교 불가로 처리하는 근거.
 > - **번아웃 ≠ 우울증 [확인]**: 피로·저에너지·기능장애 등 증상은 중복되나, 번아웃은 직업 특이적(work-specific)이고 우울증은 그렇지 않음. 공존 가능하나 screening·치료 목적상 구분 필요 (Maluleka 2026).
 > - **확신도**: 축 1 유병률 = 근거강함(headline 13%는 두 SR+MA 일치가 앵커; Jin 2014·Zhang 2022는 supplementary 1차 연구로 SR+MA 아님, 상이한 metric); 축 2·3 = 합의수준(개입 효능은 미검증); 축 4 retraction = 근거강함(retraction 사실 자체); **정의/ICD-11 = [확인]** (두 독립 리뷰 일치).
 
