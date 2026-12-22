@@ -74,7 +74,7 @@ First split-mouth RCT (n=50 adults, 800 attachments, 140 days) comparing convent
 - **Survival at 140 days**: BF 80.5% (76.7–84.5%), CF 83.5% (79.9–87.2%)
 - **McNemar test per tooth**: no significant differences for any individual tooth
 - **Molar vs. premolar failure**: molars consistently higher failure rate in both groups (tooth 17, 27, 37, 47 had n=8–9 failures vs. n=2–3 for premolars)
-- **Notable exception**: mandibular right second molar — SF 8 vs. BF 4 failures (p=n.s., trend only)
+- **Notable exception**: mandibular right first molar (tooth 46) — SF 8 vs. BF 4 failures (p=n.s., trend only)
 
 ## Limitations and Future Work
 - All Class I mild crowding — may not generalize to complex malocclusions (crossbite, deep bite, extraction cases)
