@@ -103,7 +103,7 @@ Roca-Millan et al. (Antibiotics 2021) conducted a PRISMA/PROSPERO-registered SR+
 
 ## Related Papers
 
-- [[drug/antibiotics/torof-2023-antibiotic-dental-implant-procedures-sr-ma]] — reinforces: independent later SR+MA reaching the same regimen conclusion (single preoperative amoxicillin 2 g; no postoperative extension).
+- [[drug/antibiotics/torof-2023-antibiotic-dental-implant-procedures-sr-ma]] — reinforces: later SR+MA finding a similar failure reduction (RR 0.31), but it does not compare regimens and advises against routine use.
 - [[drug/antibiotics/esposito-2013-antibiotics-dental-implant-placement-cochrane]] — reinforces: the Cochrane line's benefit direction and single-dose sufficiency (RR ~0.33) independently match this pooling.
 - [[drug/antibiotics/momand-2024-antibiotic-prophylaxis-early-implant-failure]] — contradicts: placebo-controlled, double-blinded, low/moderate-RoB RCTs only → RR 0.66 (NS), NNT 143. The design-filter difference (this page includes 7 "some concerns" RCTs) is the leading explanation for the divergence.
 - [[drug/antibiotics/dubedout-2025-antibiotic-prophylaxis-early-complications]] — contradicts in direction (7 double-blind placebo RCTs, no trial significant), and is the page whose ref 36 already cited this review by paraphrase — this ingest gives that citation a home.
