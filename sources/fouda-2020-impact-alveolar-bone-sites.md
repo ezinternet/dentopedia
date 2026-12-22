@@ -51,10 +51,10 @@ SR+MA (21편, 임플란트 78,230개): 상악 EIF 3.14% vs 하악 1.96% (RR 1.41
 ## 2. Key Contributions
 
 - First pooled estimate of **absolute EIF rates by anatomical quadrant** (n=78,230 implants across 21 studies).
-- Demonstrates that **anterior maxilla (6.2%)** and **posterior maxilla (4.8%)** drive the overall maxilla–mandible gap; posterior maxilla vs posterior mandible (1.9% vs 1.46%) is NOT significantly different.
+- Both **anterior maxilla (6.2%)** and **posterior maxilla (4.8%)** exceed the anterior mandible (2.5%) in their pairwise comparisons; posterior maxilla vs posterior mandible (1.9% vs 1.46%) is NOT significantly different.
 - Anterior mandible is confirmed as the **lowest-risk site** (2.5% — lowest of all four quadrants).
 - Quantifies the **3% absolute risk difference** between anterior maxilla and anterior mandible.
-- Posterior mandible EIF (4.2%) is higher than posterior maxilla (1.9%) in within-mandible comparison — posterior mandible is not "safe".
+- Posterior mandible EIF (4.2%) is higher than anterior mandible (2.5%) — the posterior mandible is not "safe".
 
 ## 3. Methodology and Architecture
 
@@ -95,15 +95,9 @@ SR+MA (21편, 임플란트 78,230개): 상악 EIF 3.14% vs 하악 1.96% (RR 1.41
 **Key surprises:**
 - Posterior maxilla vs posterior mandible: NOT significantly different
 - Anterior maxilla vs posterior maxilla: NOT significantly different  
-- Posterior mandible (4.2%) > posterior maxilla (1.9%) within mandible
+- Posterior mandible (4.2%) > anterior mandible (2.5%) within the mandible
 
-### EIF Rate Ranking (descending risk)
-1. Anterior maxilla: **6.2%** (highest)
-2. Posterior maxilla: **4.8%** (intra-jaw comparison data)
-3. Posterior mandible: **4.2%** (intra-jaw comparison)
-4. Anterior mandible: **2.5%** (lowest)
-
-*(Note: The 4.8% for posterior maxilla and 4.2% for posterior mandible come from different study subsets than the primary subgroup 2 analysis; absolute % from subgroup comparisons 4 and 6)*
+**Reading note**: every row pools a different study subset (the posterior maxilla appears as 1.9%, 2.19% and 4.8%), so rates from different rows must not be ranked against each other. The only consistent ordering is that the anterior mandible is lower than each site it is paired with.
 
 ## 5. Limitations and Future Work
 
