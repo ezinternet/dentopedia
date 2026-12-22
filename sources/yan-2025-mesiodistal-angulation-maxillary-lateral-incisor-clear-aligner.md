@@ -19,19 +19,19 @@ text_filename: yan-2025-mesiodistal-angulation-maxillary-lateral-incisor-clear-a
 
 ## Three-line Summary
 
-Retrospective CBCT study (27 patients, 54 maxillary lateral incisors; Angle class I/II, four-premolar extraction, clear aligner) comparing mesiodistal angulation at T0 (pretreatment) and T1 (refinement stage) under three factors: attachment presence, retraction method, and horizontal movement distance.
+Retrospective CBCT study (27 patients, 54 maxillary lateral incisors; Angle class I/II, four-premolar extraction, clear aligner) measuring mesiodistal angulation change T0 (pretreatment) to T1 (refinement) under three factors: attachment presence, retraction sequence, and horizontal movement distance.
 
-Lateral incisors showed significant distal inclination (p<0.001); attachments reduced distal tipping (p<0.001); en masse retraction caused more distal inclination than canine-first or frog-pattern (p<0.05); greater horizontal movement at >4mm and >7mm thresholds increased distal inclination risk (p<0.001); crown-to-root ratio had no significant effect (p>0.05).
+Lateral incisors showed significant distal inclination (p<0.001); attachments reduced the angulation change (−5.65° vs −8.25°, p<0.001), although movement accuracy was nearly the same (88.4% vs 86.9%; not clinically significant per the authors); canine-first retraction preserved angulation better than en masse (p<0.001) and frog-pattern (p=0.004); horizontal movement >4mm and >7mm were dose-dependent risk thresholds (p<0.001); crown-to-root ratio had no effect (p>0.05).
 
-Clear aligner extraction cases should monitor lateral incisor angulation closely; adding attachments and choosing canine-first retraction are the two actionable clinical design choices to reduce distal inclination of the lateral incisor.
+Clear aligner extraction treatment plans should include attachments and canine-first retraction sequence as the two primary design choices to protect maxillary lateral incisor mesiodistal angulation.
 
 ## 세줄요약
 
-후향적 CBCT 연구(27명, 상악 측절치 54개; Angle I·II급, 소구치 4개 발치, 투명교정) — 전처치(T0)와 재치료 단계(T1) 간 근원심 경사 변화를 첨부장치 유무·후퇴 순서·수평 이동 거리 3요인으로 비교.
+후향적 CBCT 연구(27명, 상악 측절치 54개; Angle I·II급, 소구치 4개 발치, 투명교정) — 전처치(T0)→재치료(T1) 근원심 경사 (Mesiodistal Angulation, MDA) 변화를 첨부장치 유무·후퇴 순서·수평 이동 거리로 비교.
 
-측절치에서 원심 경사가 유의하게 발생(p<0.001); 첨부장치군이 비첨부군보다 원심 경사 적음(p<0.001); 일괄 후퇴 (En Masse Retraction)가 견치 우선 후퇴·개구리 패턴보다 원심 경사 더 크게(p<0.05); 수평 이동 거리 >4mm·>7mm 임계값에서 원심 경사 위험 증가(p<0.001); 치관-치근 비율은 유의한 영향 없음(p>0.05).
+측절치에서 원심 경사가 유의하게 발생(p<0.001); 첨부장치가 각도 변화 감소(−5.65° vs −8.25°, p<0.001), 단 이동 정확도 차이(88.4% vs 86.9%)는 저자도 임상적으로 유의하지 않다고 봄; 견치 우선 후퇴 (Canine-First Retraction)가 일괄 후퇴 (En Masse Retraction)(p<0.001)·개구리 패턴(p=0.004)보다 각도 보존 우수; 수평 이동 >4mm·>7mm가 용량의존적 위험 임계값(p<0.001); 치관-치근 비율 영향 없음(p>0.05).
 
-발치 투명교정 치료 시 측절치 각도 변화를 주시해야 하며, 첨부장치 추가와 견치 우선 후퇴 (Canine-First Retraction) 설계가 원심 경사 감소를 위한 두 핵심 임상 조치.
+발치 투명교정 치료계획 시 첨부장치 추가와 견치 우선 후퇴 순서가 상악 측절치 근원심 경사 보호를 위한 두 핵심 설계 조치.
 
 ## 1. Document Information
 
