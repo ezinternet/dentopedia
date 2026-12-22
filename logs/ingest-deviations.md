@@ -1572,3 +1572,4 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-12-22 | bender-2024-ammonia-inhalants-smelling-salts-review | empty-pmc-text | PMC11346226 returns no body text; built from the abstract |
 | 2026-12-22 | li-2026-syncope-in-dentistry-risk-factors | source-data-issue | 75%/39% syncope figures match Al-Sebaei 2024 all-emergency distribution (n=300); corrected in wiki, sources, overview, index |
 | 2026-12-22 | alsebaei-2024-medical-emergencies-teaching-dental-hospital-saudi | source-data-issue | panic-attack ER transfers 3 (text) vs 1 (table); abstract omits inverse direction of ASA 2-3 OR 0.54 |
+| 2026-12-23 | huang-2024-biomaterial-scaffolds-maxillofacial-bone-te | source-data-issue | original ingest contradicted the PDF (Ossix Volumax result reversed, invented Table 1 rows, wrong institution, >1 cm and regulatory claims absent); wiki+sources rewritten from full text 2026-12-23, smidt-2019 and adjuncts overview corrected |
