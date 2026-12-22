@@ -12,6 +12,8 @@ source_papers:
   - wiki/implants/osseodensification/versah-combined-molar-septum-expansion-sinus-lift-protocol.md
   - wiki/implants/osseodensification/versah-idr-ii-immediate-dentoalveolar-restoration-protocol.md
   - wiki/implants/osseodensification/versah-immediate-implant-placement-protocol.md
+  - wiki/implants/isq/rosasdiaz-2024-insertion-compression-primary-stability.md
+  - wiki/bone-regeneration/zufia-2022-maxillary-tuberosity-block-autograft-applications.md
 evidence_level: synthesis
 source: synthesis
 agenda: agenda/2026-06-01_versah-protocol-selection-map.md
@@ -155,6 +157,13 @@ graph TD
 - spoke 부족 영역: 좁은 ridge·즉시식립 OD 단독 RCT는 아직 wiki에 없음. ingest 우선순위 P1 (evidence overview와 공유)
 
 ---
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[implants/isq/rosasdiaz-2024-insertion-compression-primary-stability]] [in-vitro] — bench study of 120 implants: increasing under-milling from 0.2 to 0.8 mm raised insertion torque from 25.1 to 63.2 Ncm while ISQ did not change (67.6 vs 65.7, p=0.166). Torque gained by compression should not be read as gained stability.
+- [[bone-regeneration/zufia-2022-maxillary-tuberosity-block-autograft-applications]] [case-report] — case series (4 cases) of tuberosity block grafts, alone or with connective tissue, for small to moderate defects including type II/III sockets. It illustrates the tuberosity option for buccal wall loss; outcomes are uncontrolled.
 
 ## Related Papers
 - [[implants/osseodensification/versah-densah-sinus-lift-i-protocol-rbh-6mm-minimum]] — ① Sinus Lift I 카드
