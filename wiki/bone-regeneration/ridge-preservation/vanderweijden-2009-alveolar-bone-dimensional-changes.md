@@ -53,7 +53,7 @@ This 2009 systematic review by Van der Weijden, Dell'Acqua, and Slot establishes
 - **Alveolar width reduction**: 3.87 mm (weighted mean across studies reporting horizontal change).
 - **Mid-buccal clinical height reduction**: 1.67 mm.
 - **Mid-crestal radiographic height reduction**: 1.53 mm.
-- **Socket fill in height (from original socket floor)**: 2.57 mm — i.e., socket fills to within ~2–3 mm of its original floor.
+- **Socket fill in height (from original socket floor)**: 2.57 mm — i.e., on average 2.57 mm of new bone height measured up from the original socket floor.
 - Follow-up window: 3–12 months across studies; majority at 6 months.
 - Authors conclude post-extraction loss is **greater in width than in height** when measured clinically or radiographically.
 - (Per-study CIs and SDs are tabulated in the original paper; the review reports weighted means without pooled CI.)
