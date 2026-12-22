@@ -37,9 +37,9 @@ relations:
 
 Comprehensive narrative review (Ann Intensive Care 2025) of intravenous lipid emulsion (ILE) across multiple drug toxicities, presenting the current mechanistic understanding and evidence base for 20% ILE as a rescue agent; identifies three overlapping mechanisms — lipid sink, lipid shuttle, and direct cardiotonic effects — and evaluates the supporting evidence by drug class.
 
-Animal meta-analysis (22 RCTs, n=242) showed OR 0.26 (95% CI: 0.16–0.44) for mortality reduction with ILE versus control across drug classes; RCT evidence in humans exists for tramadol, clozapine, and organophosphate toxicity; human LAST evidence remains limited to case reports and case series, with no adequately powered RCT.
+Animal meta-analysis showed OR 0.26 (95% CI: 0.16–0.44) for mortality reduction with ILE versus control across drug classes; RCT evidence in humans exists for tramadol, clozapine, and organophosphate toxicity; human LAST evidence remains limited to case reports and case series, with no adequately powered RCT.
 
-ILE efficacy correlates with lipophilicity (log P): bupivacaine (3.41) > ropivacaine (2.9) > lidocaine (2.44) > mepivacaine (1.95); agents with high lipophilicity are sequestered more efficiently; monitoring for ILE complications (hypertriglyceridemia, fat embolism, delayed ILE syndrome with ECMO) is necessary.
+Lipophilicity alone did not predict survival in the ToxIC lipid sub-registry (n=134; log P linear p=0.89, polynomial p=0.10), which questions the lipid-sink model as the sole mechanism; monitor for pancreatitis (triglycerides >900 mg/dL), laboratory interference, fat overload and occlusion of ECMO/CVVH circuits, and keep the total dose to about 10–12 mL/kg.
 
 ## 세줄요약
 
@@ -47,7 +47,7 @@ ILE efficacy correlates with lipophilicity (log P): bupivacaine (3.41) > ropivac
 
 인간 RCT 근거: 트라마돌·클로자핀·유기인계 독성; LAST 인간 근거는 증례보고·증례시리즈에 국한.
 
-ILE 효능↑ ∝ 지질친화성(log P): 뷰피바카인 (Bupivacaine) 3.41 > 로피바카인 (Ropivacaine) 2.9 > 리도케인 (Lidocaine) 2.44 > 메피바카인 (Mepivacaine) 1.95; 합병증(고중성지방혈증·지방색전·지연 ILE 증후군) 모니터링 필수.
+지질친화성(log P)만으로는 생존을 예측하지 못했다(ToxIC 하위 레지스트리 n=134, p=0.89) — 리피드 싱크 단독 기전에 의문; 췌장염(중성지방 >900 mg/dL)·검사 간섭·지방과부하·ECMO 회로 폐색을 감시하고 총량은 약 10–12 mL/kg로 제한.
 
 ## ILE Mechanisms
 
@@ -71,31 +71,16 @@ ILE has positive inotropic effects independent of drug sequestration:
 - Rescue of sodium channel blockade (reversal of Na+-channel inhibition by bupivacaine)
 - GSK-3β phosphorylation: inhibits apoptosis in cardiomyocytes
 
-## Lipophilicity Table
+## Lipophilicity and Outcome
 
-| Agent | log P | ILE efficacy prediction |
-|---|---|---|
-| Levobupivacaine | 3.6 | Highest |
-| Bupivacaine | 3.41 | Very high |
-| Ropivacaine | 2.9 | High |
-| Lidocaine | 2.44 | Moderate |
-| Mepivacaine | 1.95 | Lower |
-
-## Cardiotoxicity Spectrum
-
-**CC/CNS ratio** (cardiac collapse dose / CNS toxicity dose):
-- Bupivacaine: ~7 (cardiac toxicity occurs at doses only ~7× the CNS dose → narrow safety margin)
-- Lidocaine: ~7 (similar ratio, but lower absolute cardiotoxicity due to lower protein binding and lipophilicity)
-- Ropivacaine: similar to bupivacaine but less potent
-
-Bupivacaine's cardiac toxicity is particularly resistant to standard resuscitation (CPR + epinephrine), making ILE the key rescue agent. Lidocaine cardiotoxicity is more reversible with standard ACLS.
+In the Toxicology Investigators Consortium lipid sub-registry (134 cases, May 2012–December 2018; 108 survived, 80.6%), survival was not related to the log P of the intoxicant (linear p=0.89, polynomial p=0.10). The authors do not exclude a role for lipophilicity but question its centrality. This review gives no log P table or CC/CNS ratios for individual local anesthetics; for those values see [[moore-2010-local-anesthetics-pharmacology-toxicity]].
 
 ## ILE Protocol (ASRA 2020)
 
 | Step | Detail |
 |---|---|
 | Preparation | 20% lipid emulsion (Intralipid) readily available |
-| Bolus | 1.5 mL/kg IV over 1 min |
+| Bolus | 1.5 mL/kg IV over 2–3 min |
 | Infusion | 0.25 mL/kg/min for 30–60 min |
 | Re-bolus | If cardiovascular collapse persists: repeat bolus × 1–2 |
 | Maximum total | 10–12 mL/kg |
@@ -106,9 +91,9 @@ Bupivacaine's cardiac toxicity is particularly resistant to standard resuscitati
 | Drug class | Evidence level for ILE |
 |---|---|
 | LAST (bupivacaine) | Case reports/series; animal RCTs strong |
-| Tramadol | Human RCT (n=100): ILE improved outcomes |
+| Tramadol | Two human RCTs (n=80: 0 vs 15 seizures; n=120: higher GCS, shorter stay, fewer seizures) |
 | Clozapine | Human RCT: ILE accelerated recovery |
-| Organophosphates | Human RCT: ILE reduced mortality |
+| Organophosphates | Meta-analysis (mortality in 4 studies, 301 patients: OR 0.31, 95% CI 0.13–0.74); one open-label RCT (n=45) found no added benefit |
 | TCAs (amitriptyline) | Animal studies; case reports |
 | Beta-blockers | Case reports |
 | Calcium channel blockers | Case reports (limited) |
@@ -116,24 +101,20 @@ Bupivacaine's cardiac toxicity is particularly resistant to standard resuscitati
 
 ## ILE Complications
 
-1. **Hypertriglyceridemia**: serum triglycerides >500 mg/dL risk pancreatitis; monitor after large volumes
-2. **Fat embolism**: particularly with rapid large-volume infusion; rare at LAST doses
+1. **Hypertriglyceridemia**: pancreatitis can occur above 900 mg/dL; monitor after large volumes
+2. **Fat overload syndrome**: rare, linked to infusion rate and total dose
 3. **Interference with ECMO**: lipid droplets can occlude ECMO circuit oxygenators (documented); use with caution if ECMO initiated
-4. **Delayed ILE syndrome**: progressive lipemia 12–24h post-administration; rare
-5. **Propofol**: propofol is 10% lipid emulsion — do NOT substitute for 20% ILE; inadequate concentration and cardiotoxic propofol component
+4. **Laboratory interference**: lipemia can make blood tests unusable; brief high-speed centrifugation may help
 
 ## Clinical Insights
 
-The mechanistic framework here directly explains why **bupivacaine LAST is both more dangerous and more ILE-responsive** than lidocaine LAST:
-- Higher log P → larger lipid sink effect
-- Greater protein binding (95% vs 65%) → ILE competition liberates cardiac effects faster
-- More resistant to standard ACLS → ILE is the necessary rescue
+Case reports describe clinical improvement in 96% of LAST (mostly bupivacaine) cases versus 66% for other substances. That is reporting-biased case material, and the registry result above argues against explaining it by log P alone.
 
 For dental practice: lidocaine LAST is less likely to progress to cardiac arrest, but ILE availability matters because progression can occur, particularly with inadvertent intravascular injection of large doses.
 
 ## Relation to Existing Wiki
 
-- **Lee 2024** ([[lee-2024-lipid-emulsion-last-pediatric-systematic-review]]): pediatric LAST SR showing 95% ILE rescue success
+- **Lee 2024** ([[lee-2024-lipid-emulsion-last-pediatric-systematic-review]]): pediatric LAST SR in which 20 of 21 published cases recovered
 - **Ciechanowicz 2012** ([[ciechanowicz-2012-last-lipid-emulsion-dental-review]]): dental-specific LAST + ILE early review
 - **Bakır 2026** ([[bakir-2026-last-knowledge-awareness-dental-dentists]]): 14.1% institutions have ILE available — this review explains why availability matters
 - **Moore 2010** ([[moore-2010-local-anesthetics-pharmacology-toxicity]]): LA pharmacology foundation including lipid solubility values
