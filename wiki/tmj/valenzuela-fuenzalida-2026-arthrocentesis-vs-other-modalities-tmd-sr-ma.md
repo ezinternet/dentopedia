@@ -81,4 +81,4 @@ Arthrocentesis is **not first-line and not demonstrably superior** to other moda
 ## Related Papers
 
 - [[tmj/ijoms-2023-arthrocentesis-conservative-tmd-sr-ma]] — refines: that 7-RCT SR+MA found arthrocentesis gives a modest significant MMO gain (+1.12 mm) vs conservative care; this broader 32-RCT pool (vs all modalities) finds no superiority and MMO/MIO actually favoring comparators, re-contextualizing the earlier modest-benefit conclusion.
-- [[tmj/zhang-2024-arthrocentesis-injectable-agent-tmd-sr]] — reinforces: Zhang's NMA compared arthrocentesis *protocols/adjuncts* (HA, i-PRF) rather than arthrocentesis vs other modalities; cited here as complementary evidence that benefit depends on protocol, not the procedure per se.
+- [[tmj/zhang-2024-arthrocentesis-injectable-agent-tmd-sr]] — reinforces: Zhang's NMA compared arthrocentesis *protocols/adjuncts* (HA+PRP, i-PRF, BMAC and others) rather than arthrocentesis vs other modalities; cited here as complementary evidence that benefit depends on protocol, not the procedure per se.
