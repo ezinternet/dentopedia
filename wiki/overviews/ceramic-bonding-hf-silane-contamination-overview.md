@@ -237,6 +237,12 @@ All nine studies in this overview address **silica-based ceramics** (feldspathic
 
 ---
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[dental-materials/zirconia/kamis-2023-cold-plasma-zirconia-resin-cement-bond]] [in-vitro, abstract-only] — in-vitro study: cold plasma alone did not improve resin bond to zirconia, whereas plasma plus a 10-MDP primer did. The primer remains the active step.
+
 ## Related Overviews
 
 - [[overviews/zirconia-material-clinical-overview]] — 치과용 지르코니아 — 재료과학·세대분류·생존율·LTD·파절수리 종합 (synthesizes 3 newer papers that point to this page)
