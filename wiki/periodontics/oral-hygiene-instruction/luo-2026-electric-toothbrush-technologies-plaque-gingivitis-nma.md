@@ -26,7 +26,7 @@ relations:
 
 Frequentist random-effects NMA (19 RCTs, 1996–2025, n=23–150 per study) ranking five toothbrush technologies (manual, oscillating-rotating, sonic, ultrasonic, other electric) for plaque and gingivitis reduction.
 
-Oscillating-rotating ranks first for both plaque (SUCRA 89.2%; vs manual SMD −1.24, ~18% greater reduction) and gingivitis (SUCRA 86.5%; vs manual MD −0.32 on MGI 0–4 scale), with sonic, ultrasonic, and other electric following; all electric types significantly outperform manual; the ranking is consistent across short-term and longer-term strata.
+Oscillating-rotating ranks first for both plaque (SUCRA 89.2%; vs manual SMD −1.24, a 0.18-point difference on a 0–1 index) and gingivitis (SUCRA 86.5%; vs manual MD −0.32 on MGI 0–4 scale), with sonic, ultrasonic, and other electric following; electric types outperform manual overall, though "other electric" (2 small studies) was non-significant in the home-use stratum; the ranking is consistent across short-term and longer-term strata.
 
 Oscillating-rotating brushes are especially effective in fixed-appliance orthodontic patients and children; benefit was non-significant in the elderly (grip and dexterity limitations), and the ranking rests on limited direct electric-vs-electric head-to-head evidence with predominantly industry-sponsored studies.
 
@@ -34,7 +34,7 @@ Oscillating-rotating brushes are especially effective in fixed-appliance orthodo
 
 빈도주의 무작위 효과 네트워크 메타분석 (19개 RCT, 1996–2025): 칫솔 기술 5종(수동·진동회전·음파·초음파·기타 전동) 치면세균막·치은염 감소 효과 순위화.
 
-진동회전형(oscillating-rotating)이 치면세균막(SUCRA 89.2%; 수동 대비 SMD −1.24, 약 18% 추가 감소)과 치은염(SUCRA 86.5%; 수동 대비 MD −0.32) 모두 1위; 이어 음파 > 초음파 > 기타 전동 > 수동 순; 모든 전동칫솔이 수동 대비 유의하게 우수하며 단기·장기 모두 순위 일관.
+진동회전형(oscillating-rotating)이 치면세균막(SUCRA 89.2%; 수동 대비 SMD −1.24, 0–1 척도에서 0.18점 차이)과 치은염(SUCRA 86.5%; 수동 대비 MD −0.32) 모두 1위; 이어 음파 > 초음파 > 기타 전동 > 수동 순; 전동칫솔이 전반적으로 수동보다 우수하나 기타 전동(소규모 2편)은 가정사용 층에서 유의하지 않음; 순위는 단기·장기 모두 일관.
 
 진동회전형은 고정성 교정 환자·소아에서 효과 가장 크고, 노인에서는 유의하지 않음(악력·손재주 한계); 전동 간 직접 비교 근거가 제한적이며 대부분 산업 지원 연구라 순위는 잠정적.
 
@@ -74,8 +74,8 @@ The network is connected through the manual common comparator, supplemented by t
 | 4 | Other Electric | 45.3% |
 | 5 | Manual | 18.3% |
 
-- O-R vs manual SMD **-1.24** (95% CI -1.56 to -0.92); sonic vs manual SMD -0.87 (-1.15 to -0.59) — all electric significantly > manual.
-- Absolute (RMNPI 0–1 scale): O-R vs manual difference **-0.18** (95% CI -0.24 to -0.12) ≈ **18% greater plaque reduction**.
+- O-R vs manual SMD **-1.24** (95% CI -1.56 to -0.92); sonic vs manual SMD -0.87 (-1.15 to -0.59) — both significant.
+- Absolute (RMNPI 0–1 scale): O-R vs manual difference **-0.18** (95% CI -0.24 to -0.12) (0.18 points on a 0–1 scale).
 
 **Gingivitis reduction — SUCRA ranking:**
 
