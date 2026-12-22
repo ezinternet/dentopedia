@@ -25,7 +25,7 @@ tags: [marginal-bone-loss, hypertension, hyperlipidemia, diabetes, dental-implan
 
 Cross-sectional record-based study (UNLV dental clinics, 2012–2022; 1,310 records screened → 57 patients/165 implants; predominantly elderly ≥65yr = 79%; IRB exempt) evaluating MBL correlation with hypertension (HTN), hyperlipidemia (HL), and diabetes mellitus (DM).
 
-MBL prevalence was highest in HTN (78.95%, p<0.001) and HL (73.68%, p<0.001) patients, lowest in DM (40.35%, NS); combined HTN+HL had highest MBL incidence (29.82%, p=0.036); antihypertensive and statin medications themselves showed MBL association (both p<0.001).
+Among the 57 patients, 78.95% had HTN (p<0.001), 73.68% HL (p<0.001), and 40.35% DM (NS); 29.82% had HTN+HL (comorbidity pattern p=0.036). These are shares of the sample with each diagnosis, not MBL rates within each disease. Antihypertensive and statin use were also associated with MBL (both p<0.001).
 
 The MBL-medication association likely reflects polypharmacy confounding in multimorbid elderly patients rather than direct drug-mediated bone loss — this is a descriptive cross-sectional study with a very small sample (n=57) and cannot establish causation.
 
@@ -33,7 +33,7 @@ The MBL-medication association likely reflects polypharmacy confounding in multi
 
 횡단연구(UNLV 치과클리닉, 2012–2022; 1,310건 스크린→57환자/165임플란트; 65세 이상 79%; IRB 면제) — 고혈압·고지혈증·당뇨와 임플란트 주변 변연골소실(MBL) 상관관계.
 
-MBL 유병률: 고혈압 78.95%(p<0.001), 고지혈증 73.68%(p<0.001) — 최고; 당뇨 40.35%(NS). 고혈압+고지혈증 병존 시 MBL 최고(29.82%, p=0.036); 항고혈압약·스타틴 복용도 MBL과 통계적 연관성(p<0.001).
+표본 57명 중 고혈압 보유 78.95%(p<0.001), 고지혈증 73.68%(p<0.001), 당뇨 40.35%(NS), 고혈압+고지혈증 29.82%(동반질환 양상 p=0.036) — 각 질환 환자의 MBL 발생률이 아니라 표본 내 진단 비율임. 항고혈압약·스타틴 복용도 MBL과 통계적 연관성(p<0.001).
 
 항고혈압약 자체가 MBL을 야기한다는 해석보다, 다중이환 고령 환자에서의 다약제복용(polypharmacy) 혼란 변수로 보는 것이 적절 — 소규모(n=57) 횡단연구로 인과관계 수립 불가.
 
@@ -43,7 +43,7 @@ MBL 유병률: 고혈압 78.95%(p<0.001), 고지혈증 73.68%(p<0.001) — 최�
 
 Cross-sectional, record-based study (UNLV dental clinics, 2012–2022; 1,310 records screened → 57 patients/165 implants meeting criteria; predominantly elderly ≥65yr = 79%; IRB exempt). Evaluated MBL correlation with HTN, hyperlipidemia (HL), and diabetes mellitus (DM).
 
-MBL prevalence: HTN 78.95% (p<0.001), HL 73.68% (p<0.001), DM 40.35% (NS, p=0.145). Combined HTN+HL: highest MBL incidence (29.82%, p=0.036). HTN medications and statins both statistically associated with MBL (p<0.001 each). Polypharmacy strongly correlated: ≥5 medications group had highest MBL burden.
+Diagnoses within the sample: HTN 78.95% (p<0.001), HL 73.68% (p<0.001), DM 40.35% (NS, p=0.145), HTN+HL 29.82% (single test across comorbidity patterns, p=0.036). **How to read the percentages (corrected 2026-12-22)**: 78.95%, 73.68%, 40.35% and 29.82% are the shares of the 57-patient sample that had each diagnosis (45, 42, 23 and 17 patients). They are not the proportion of patients with that disease who developed MBL, so they cannot be compared as MBL prevalence rates. HTN medications and statins both statistically associated with MBL (p<0.001 each). Polypharmacy strongly correlated: ≥5 medications group had highest MBL burden.
 
 **Critical interpretation note**: the MBL association with antihypertensive medications likely reflects polypharmacy confounding in multimorbid elderly patients — not a direct drug-mediated effect on bone loss. DM did not reach significance, which may reflect varying glycemic control in T2DM.
 
