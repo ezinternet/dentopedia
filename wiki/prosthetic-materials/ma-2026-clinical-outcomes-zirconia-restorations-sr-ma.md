@@ -10,9 +10,9 @@ category: prosthetic-materials
 tags: [zirconia, systematic-review, meta-analysis, clinical-outcomes, inlay-retained-fdp, single-crown, survival-rate]
 evidence_level: sr+ma
 relations:
-  - type: synthesizes
+  - type: extends
     target: laumbacher-2021-zirconia-prosthetic-restorations-long-term-sr
-  - type: synthesizes
+  - type: extends
     target: habibzadeh-2024-full-ceramic-rbfdp-sr
   - type: contextualized_by
     target: kasem-2026-zirconia-frc-inlay-retained-fdp-5year-rct
