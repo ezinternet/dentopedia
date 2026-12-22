@@ -10,18 +10,10 @@ evidence_level: synthesis
 source_collection: N/A
 tags: [statin, hyperlipidemia, osseointegration, implant, socket-preservation, bone-healing, drug, overview]
 relations:
-  - target: "[[implants/survival/sun-2023-effects-of-hyperlipidemia-on-osseointegration]]"
-    type: synthesizes
-  - target: "[[implants/survival/rallis-2025-statins-dental-implant-osseointegration]]"
-    type: synthesizes
-  - target: "[[drug/systemic-disease/tahamtan-2020-the-effects-of-statins-on]]"
-    type: synthesizes
-  - target: "[[bone-regeneration/ridge-preservation/kommuri-2025-efficacy-of-statins-in-tissue]]"
-    type: synthesizes
-  - target: "[[oral-surgery/third-molar/degala-2018-evaluation-efficacy-simvastatin-bone-regeneration-third-molars]]"
-    type: synthesizes
-  - target: "[[bone-regeneration/ridge-preservation/katanec-2026-histomorphometric-evaluation-of-socket-preservation]]"
-    type: synthesizes
+  - type: refines
+    target: rallis-2025-statins-dental-implant-osseointegration
+  - type: refines
+    target: degala-2018-evaluation-efficacy-simvastatin-bone-regeneration-third-molars
 ---
 
 > [!summary] 한국어 핵심요약
