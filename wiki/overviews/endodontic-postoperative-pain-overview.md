@@ -84,6 +84,12 @@ The cross-cutting mechanistic thread — **apical extrusion** — explains why i
 5. **LLLT is a legitimate single-visit symptom-control adjunct, not a disinfection substitute.** A 30-s LLLT application matches a 1-week CH dressing for acute pain/inflammation and enables single-visit treatment while avoiding inter-appointment flare-up risk — but CH's antimicrobial disinfection role was not tested, so LLLT does not replace CH where long-term disinfection is the objective (Otaify 2026).
 6. **Do not pick a sealer to reduce post-op pain.** The bioceramic-vs-epoxy-resin difference is ≤0.3 SD and vanishes after 48 h (Dahikar 2026); decide on handling, biocompatibility and retrievability.
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[endodontics/shaping/abraham-2025-instrumentation-kinematics-postendodontic-pain-umbrella]] [sr+ma] — umbrella review of 8 systematic reviews: rotary instrumentation was generally associated with less postoperative pain than reciprocating or manual instrumentation. It covers primary treatment and complements the retreatment-specific null result above.
+
 ## Related Papers
 
 - [[endodontics/eal/usman-sultan-2026-eal-vs-radiographic-working-length-postoperative-pain-sr]] — working-length axis (spine): EAL vs radiographic WL pain-equivalent
