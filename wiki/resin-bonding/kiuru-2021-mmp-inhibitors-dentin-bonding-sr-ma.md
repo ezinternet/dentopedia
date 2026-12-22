@@ -24,7 +24,7 @@ relations:
 
 ## Three-line Summary
 
-SR+MA (J Dent Res 2021; 740 records screened → 43 studies included; meta-analysis subset: 21 chlorhexidine articles pooled by aging time) examining the effect of MMP inhibitors on resin-dentin bond strength durability.
+SR+MA (BioMed Research International 2021; 740 records screened → 43 studies included; meta-analysis subset: 21 chlorhexidine articles pooled by aging time) examining the effect of MMP inhibitors on resin-dentin bond strength durability.
 
 Chlorhexidine (0.2–2%) had no significant effect on immediate bond strength (p=0.308), but significantly preserved bond strength at 6 months, 12 months, and 24 months (all p<0.001; I²=0% at 24 months), with the protective advantage growing with longer aging.
 
@@ -32,7 +32,7 @@ CHX dentin pretreatment is a validated adjunct to slow hybrid-layer collagen deg
 
 ## 세줄요약
 
-SR+MA (J Dent Res 2021; 740편 → 43편; 클로르헥시딘(CHX) 21편 메타분석) — MMP 억제제가 레진-상아질 결합강도 내구성에 미치는 영향 평가.
+SR+MA (BioMed Research International 2021; 740편 → 43편; 클로르헥시딘(CHX) 21편 메타분석) — MMP 억제제가 레진-상아질 결합강도 내구성에 미치는 영향 평가.
 
 CHX(0.2–2%)는 즉시 결합강도에 유의한 영향이 없으나(p=0.308), 6·12·24개월 노화 후 결합강도를 유의하게 보존하며(모두 p<0.001), 24개월에서 I²=0%로 노화 기간이 길수록 이점이 커진다.
 
