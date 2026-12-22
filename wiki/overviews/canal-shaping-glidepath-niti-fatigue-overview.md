@@ -24,7 +24,7 @@ tags: [overview, canal-shaping, glide-path, niti-file, cyclic-fatigue, canal-tra
 > - 축3 본 성형 곡관 보존: low-taper 트루나토미(TruNatomy)가 3·5mm 레벨 이송·삭제량·시간 모두 최소(Kim 2021), 프로테이퍼 골드(ProTaper Gold, PTG)는 apical curve에서 이송 최대.
 > - 축4 순환 피로(cyclic fatigue): 곡률 복잡도(double curve·S-shape)가 file 수명을 결정하는 1차 stressor(p<0.05); EdgeEvolve·EdgeTaper Platinum > PTG ≈ TruNatomy. PTG가 여러 연구에서 비교군 하한.
 > - 축5 멸균: 오토클레이브(autoclave) 멸균은 heat-treated NiTi의 피로를 약화시키지 않고 일부는 강화(Özyürek 2017, Almohareb 2023, 두 독립 trial 수렴) — R-phase 재배열 추정.
-> - **축6 임상 파절률 (2026-11-24 추가)**: 통합 NiTi 파절률 2.27%, 회전 2.43% vs 왕복 1.0% — **운동방식 간 유의차 없음**; 예측인자는 치료 치아 수·술자 미숙·대구치 (Gomes 2021, SR+메타회귀). 실제 코호트에서 치아당 3.6–4.4%, 대구치 6.9–9.6%, 파절의 72–84%가 근첨 1/3 (Machado 2018·Eskibağlar 2023). 폐기된 ProTaper Next 571개 중 결함 13.83%(파절 7.53%), **X1 17/.04는 파절 19.87%**, 파절의 79%가 순환 피로 (Fernández-Pazos 2018) → bench의 "곡률이 1차 stressor"가 임상에서 재현됨. Bueno 2020(WaveOne Gold, 대구치 750개)은 보유 텍스트에 파절률 수치 없음.
+> - **축6 임상 파절률 (2026-11-24 추가)**: 통합 NiTi 파절률 2.27%, 회전 2.43% vs 왕복 1.0% — **운동방식 간 유의차 없음**; 예측인자는 치료 치아 수·술자 미숙·대구치 (Gomes 2021, SR+메타회귀). 실제 코호트에서 치아당 3.6–4.4%, 대구치 6.9–9.6%, 파절의 72–84%가 근첨 1/3 (Machado 2018·Eskibağlar 2023). 폐기된 ProTaper Next 571개 중 결함 13.83%(파절 7.53%), **X1 17/.04는 파절 19.87%**, 파절의 79%가 순환 피로 (Fernández-Pazos 2018) → bench의 "곡률이 1차 stressor"가 임상에서 재현됨. Bueno 2020(WaveOne Gold, 대구치 750개)은 1회 사용 기구 1,104개에서 파절 0건(초록만 보유).
 > - 불일치 플래그: PTG가 Özyürek에서는 autoclave로 NCF↑, Almohareb에서는 중립 — file size/taper·cycle 수·canal 기하 차이 때문에 "PTG는 autoclave로 강화"라 단정 불가.
 > - 임상 결정 ladder: 글라이드패스는 비용 기준 rotary 1종 / 본 성형은 곡관에선 low-taper(TruNatomy) 우선 / file 폐기 기준은 멸균 횟수가 아니라 사용 횟수+곡률 노출 — **소형 파일(ProTaper Next X1급)은 1회용 + 사용 전 ≥10배 확대 검사** / heat-treated NiTi는 표준 autoclave 그대로 / 대구치·근첨 1/3·중등도 이상 곡률·미숙 술자가 겹치면 파절 고위험.
 > - 한계: RCT 0건(Plotino 2020 SR도 대부분 bench이고 임상 치유 종점 없음), bench 축은 resin block 의존·단일 균종(E. faecalis)·단근치; 임상 파절률은 이제 보유하나 술자층이 학생~전문의로 이질적이고, 치유율·flare-up·술후 통증 연결 데이터는 여전히 없음.
@@ -78,7 +78,7 @@ ProTaper Gold는 여러 연구에서 "비교군 하한" 역할을 한다. Khalil
 **불일치 플래그**: ProTaper Gold가 Özyürek 2017에서는 autoclave로 NCF↑, Almohareb 2023에서는 중립. 원인 후보 — file size/taper 차이(Almohareb는 PTG 25/.08), cycle 수(1/5/10 vs 10), 시험 canal 기하 차이. 동일 명칭 file이라도 단면·테이퍼가 다르면 결과가 갈릴 수 있어, "PTG는 autoclave로 강화된다"고 단정 불가. [미검증]
 
 ### 축 6 — 임상 파절률: bench stressor가 임상에서 재현된다 (2026-11-24 추가)
-가장 넓은 근거는 Gomes 2021 SR+메타회귀다: 임상 NiTi 파절 통합 2.27%, 회전 2.43% vs 왕복 1.0%로 **운동방식 간 차이는 통계적으로 유의하지 않았고**, 파절률을 높인 예측인자는 치료 치아 수·술자 미숙·대구치였다 ([[endodontics/shaping/gomes-2021-clinical-fracture-incidence-rotary-reciprocating]]). 개별 코호트가 같은 지형을 보여준다. 대학원생이 ProTaper Universal로 치료한 1,031치아(2,355근관, 5년 후향)에서 치아당 4.4%·근관당 1.9%, 파절의 66.7%가 하악, 84.4%가 근첨 1/3, 하악 대구치 8.8–9.6% ([[endodontics/shaping/machado-2018-incidence-protaper-universal-system]]). 학생 154명이 K-file과 왕복 NiTi(Endoart Expert Gold)로 치료한 2,168치아(전향)에서 전체 3.6%, 왕복 NiTi가 수동 파일의 약 3배(59 vs 20건), 대구치 6.9%, 근첨 1/3 72.1%, 파절의 44.3%가 중등도·38%가 고도 곡률 근관 ([[endodontics/shaping/eskibaglar-2023-fracture-prevalence-instruments-used]]). 전문의 6명이 12개월간 폐기한 ProTaper Next 571개(전향)에서는 결함 13.83%(파절 7.53%)였고 **X1 17/.04가 파절 19.87%(32/161)·결함 31.67%**, 파절의 79.07%가 순환 피로 기전이었다 ([[endodontics/shaping/fernandezpazos-2018-fracture-deformation-protaper-next]]). 숙련 전문의 3명의 WaveOne Gold 대구치 750개(2,691근관, 곡률 <45°, 기구 1,104개) 전향 연구는 설계만 보유하고 있으며 파절률 수치는 보유 텍스트에 없다 ([[endodontics/shaping/bueno-2020-fracture-incidence-waveone-gold-files]]) — 숫자를 인용하지 말 것.
+가장 넓은 근거는 Gomes 2021 SR+메타회귀다: 임상 NiTi 파절 통합 2.27%, 회전 2.43% vs 왕복 1.0%로 **운동방식 간 차이는 통계적으로 유의하지 않았고**, 파절률을 높인 예측인자는 치료 치아 수·술자 미숙·대구치였다 ([[endodontics/shaping/gomes-2021-clinical-fracture-incidence-rotary-reciprocating]]). 개별 코호트가 같은 지형을 보여준다. 대학원생이 ProTaper Universal로 치료한 1,031치아(2,355근관, 5년 후향)에서 치아당 4.4%·근관당 1.9%, 파절의 66.7%가 하악, 84.4%가 근첨 1/3, 하악 대구치 8.8–9.6% ([[endodontics/shaping/machado-2018-incidence-protaper-universal-system]]). 학생 154명이 K-file과 왕복 NiTi(Endoart Expert Gold)로 치료한 2,168치아(전향)에서 전체 3.6%, 왕복 NiTi가 수동 파일의 약 3배(59 vs 20건), 대구치 6.9%, 근첨 1/3 72.1%, 파절의 44.3%가 중등도·38%가 고도 곡률 근관 ([[endodontics/shaping/eskibaglar-2023-fracture-prevalence-instruments-used]]). 전문의 6명이 12개월간 폐기한 ProTaper Next 571개(전향)에서는 결함 13.83%(파절 7.53%)였고 **X1 17/.04가 파절 19.87%(32/161)·결함 31.67%**, 파절의 79.07%가 순환 피로 기전이었다 ([[endodontics/shaping/fernandezpazos-2018-fracture-deformation-protaper-next]]). 숙련 전문의 3명의 WaveOne Gold 대구치 750개(2,691근관, 곡률 <45°, 기구 1,104개) 전향 연구는 각 기구를 1회만 사용했고 파절이 0건이었다 ([[endodontics/shaping/bueno-2020-fracture-incidence-waveone-gold-files]]) — 전문의·1회 사용 조건이라 재사용 상황에는 적용할 수 없음(초록만 보유).
 
 읽는 법: ① 축 4의 bench 결론("곡률 복잡도가 1차 stressor")은 임상에서 대구치·근첨 1/3·중등도 이상 곡률 집중과 순환 피로 79%로 재현된다. ② bench의 왕복 우위는 임상 통합에서 유의하지 않다 — 왕복 1.0% vs 회전 2.43%의 방향은 있으나 결정 근거로 쓰기엔 부족. Eskibağlar의 "왕복 NiTi가 수동 파일의 3배"는 운동방식 비교가 아니라 NiTi vs 수동 비교이고 사용 빈도 보정이 없다. ③ 술자 경험은 Gomes·Machado에서 예측인자지만 Eskibağlar에서는 교육 단계 간 차이가 경계 수준(p=0.051) — 술자 범위가 학생층에 몰려 대비가 좁았던 탓으로 읽는다(추론). ④ 파일 크기도 변수다: 같은 시스템에서 가장 작은 X1이 파절·결함 최고 → "사용 횟수+곡률" 폐기 기준에 **크기**를 더해야 한다. ⑤ (2026-12-13) 파절 예방 수단으로서 **글라이드패스는 근거가 없고 치관부 사전 확대는 있다**: Plotino 2020 SR에서 글라이드패스가 NiTi 파절을 줄였다는 연구는 1편뿐이고 여러 연구가 파절·표면 결함·순환 피로에 영향 없음을 보였다(Kim 2017의 '본 성형 토크 무차이'와 같은 방향). 반면 사전 확대(수동 파일 + Gates Glidden 후 Mtwo)는 전향 임상 1편과 in vitro 2편에서 파절을 줄였다 — 비틀림 기전(tip binding)을 줄이는 쪽이 순환 피로 쪽보다 근거가 있다.
 
@@ -103,7 +103,7 @@ ProTaper Gold는 여러 연구에서 "비교군 하한" 역할을 한다. Khalil
 - resin block 의존(Aminsobhani·Kim·Khalil) — dentin 미세경도 미반영; Aflaki만 천연 dentin.
 - 단일 술자·단일 기하 설계가 대부분.
 - Pui-Yii는 단일 균종(E. faecalis)·단근치 — 다근치 대구치 multi-species biofilm 미모델.
-- 임상 파절 코호트는 술자층(학생·대학원생·전문의)과 파절 정의(파절 vs 변형 포함)가 제각각이라 비율을 직접 비교하기 어렵다; Bueno 2020은 수치 미보유.
+- 임상 파절 코호트는 술자층(학생·대학원생·전문의)과 파절 정의(파절 vs 변형 포함)가 제각각이라 비율을 직접 비교하기 어렵다; Bueno 2020의 0/1,104건은 전문의가 1회만 사용한 조건이다.
 - flare-up·치유 연결 데이터 없음.
 - Plotino 2020 SR은 비뚤림 위험 평가를 하지 않았고 메타분석은 이동 한 종점뿐(그래프 디지타이징 자료 포함) — 'SR'이라는 이름에 비해 근거 무게는 bench 통합 수준. De-Deus 2026은 의견 글.
 
@@ -140,7 +140,7 @@ ProTaper Gold는 여러 연구에서 "비교군 하한" 역할을 한다. Khalil
 - [[endodontics/shaping/gomes-2021-clinical-fracture-incidence-rotary-reciprocating]] — SR+meta-regression: clinical NiTi fracture incidence rotary vs reciprocating; pooled rates and predictor analysis
 - [[endodontics/shaping/machado-2018-incidence-protaper-universal-system]] — retrospective clinical study: ProTaper Universal fracture incidence in clinical use
 - [[endodontics/shaping/fernandezpazos-2018-fracture-deformation-protaper-next]] — clinical study: ProTaper Next fracture and deformation after clinical use
-- [[endodontics/shaping/bueno-2020-fracture-incidence-waveone-gold-files]] — prospective clinical study: WaveOne Gold fracture incidence
+- [[endodontics/shaping/bueno-2020-fracture-incidence-waveone-gold-files]] — prospective clinical study: WaveOne Gold, 0 fractures in 1,104 single-use instruments
 - [[endodontics/shaping/eskibaglar-2023-fracture-prevalence-instruments-used]] — prospective faculty study: fracture prevalence of NiTi instruments used in root canal treatment
 
 ## Related overviews
