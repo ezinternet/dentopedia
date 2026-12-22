@@ -18,13 +18,13 @@ Prospective clinical study (2,168 teeth) quantifying instrument fracture prevale
 
 ## Three-line Summary
 Prospective cohort study at Fırat University (Turkey) evaluating instrument fracture in 2,168 teeth treated by 66 fourth-year, 72 fifth-year, and 16 postgraduate students using K-files and Endoart Expert Gold reciprocating NiTi files.
-NiTi reciprocating files fractured at ~3× the rate of hand files (59 vs 20 fractures); overall fracture rate 3.6% (79/2,168), highest in molars (6.9%) and apical third (72.1%); no significant difference by operator education level (p=0.051).
-Curvature strongly predicts fracture (moderate 44.3%, severe 38% of fractures); apical fractures mostly left in situ (84.2%), coronal fractures mostly retrieved (66.7%); single-institution student operator cohort limits generalizability.
+NiTi reciprocating files accounted for 59 of 79 fractures vs 20 for hand files (counts, not usage-adjusted rates); overall fracture rate 3.6% (79/2,168), highest in molars (6.9%) and apical third (72.1%); no significant difference by operator education level (p=0.051).
+Most fractures were in moderate (44.3%) or severe (38%) curvatures, but unfractured canals were not graded, so risk by curvature is not estimated; apical fractures mostly left in situ (84.2%), coronal fractures mostly retrieved (66.7%); single-institution student operator cohort limits generalizability.
 
 ## 세줄요약
 피라트 대학교(튀르키예) 전향적 코호트 연구로, 4학년·5학년·대학원생이 K-파일과 Endoart Expert Gold 왕복 NiTi 파일을 사용해 2,168개 치아 치료 시 기구 파절 발생률을 조사함.
-NiTi 왕복 파일이 수기 파일 대비 약 3배 더 많이 파절(59 vs 20); 전체 파절률 3.6%(79/2,168), 대구치(6.9%)와 근단 3분의 1(72.1%)에서 최다; 술자 교육 수준 간 유의한 차이 없음(p=0.051).
-만곡도가 파절 강력 예측(중등도 44.3%, 심한 38%); 근단 파절은 주로 방치(84.2%), 치관부는 주로 회수(66.7%); 단일 기관 학생 술자 코호트로 일반화 제한됨.
+파절 79건 중 NiTi 왕복 파일 59건·수기 파일 20건(건수이며 사용량 보정 비율 아님); 전체 파절률 3.6%(79/2,168), 대구치(6.9%)와 근단 3분의 1(72.1%)에서 최다; 술자 교육 수준 간 유의한 차이 없음(p=0.051).
+파절은 중등도(44.3%)·심한(38%) 만곡에 집중되었으나 비파절 근관의 만곡 분포가 없어 위험도는 산출 불가; 근단 파절은 주로 방치(84.2%), 치관부는 주로 회수(66.7%); 단일 기관 학생 술자 코호트로 일반화 제한됨.
 
 ## 1. Document Information
 - **Journal**: Restorative Dentistry & Endodontics 2023;48:e38
@@ -56,7 +56,7 @@ NiTi 왕복 파일이 수기 파일 대비 약 3배 더 많이 파절(59 vs 20);
 | Fracture rate by arch (p=0.922) | Maxilla: 3.6% (39); Mandible: 3.7% (40) |
 | Fracture rate by tooth type (p<0.001) | Incisor: 0.9% (6/654); Premolar: 2.2% (15/677); **Molar: 6.9% (58/837)** |
 | Fracture level | Apical: 72.1%; Middle: 19.0%; Coronal: 8.9% |
-| NiTi vs hand file fracture | NiTi reciprocating ~3× hand file rate |
+| NiTi vs hand file fracture | 59 vs 20 fractures (counts; no usage denominator) |
 | Management by fracture level (p<0.001) | Apical: left 84.2%, bypass 15.8%, retrieval 0%; Middle: left 63.2%, bypass 31.6%, retrieval 5.3%; Coronal: retrieval 66.7%, bypass 33.3%, left 0% |
 | Management by curvature (p=0.028) | Mild: bypass 41.7%, left 50%; Moderate: left 65.7%, bypass 28.6%; Severe: left 96.7%, bypass 3.3%; Ultra-severe: left 100% |
 | Curvature distribution of fractured cases | Moderate 44.3%, Severe 38%, Mild/Ultra-severe remainder |
