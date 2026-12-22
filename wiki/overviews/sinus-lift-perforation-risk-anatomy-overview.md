@@ -88,6 +88,14 @@ CBCT-derived and behavioral risk factors converge on a growing list.
 
 **Synthesis [미검증]:** the single highest-yield preoperative read is "is there a septum and where," followed by lateral wall thickness if a reamer approach is planned, RRH for elevation-arc risk, MRC presence, and PSAA localization for window placement safety. OMC anatomy adds a finer-grained layer. Smoking is the primary modifiable risk; counseling and cessation support before SFE is evidence-backed. SMT >5 mm up to <10 mm is no longer a contraindication — it requires anticipating greater surgical difficulty but not deferral.
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[sinus-lift/lateral/urechescu-2026-psaa-localization-lateral-window-sinus]] [retrospective] — CBCT study of 1152 sinuses: the posterior superior alveolar artery was visible in 68.1%, at a mean 8.30 mm from the sinus floor, and windows taller than 11 mm more often met an intraosseous vessel (p=0.004).
+- [[sinus-lift/lateral/jonas-2024-the-impact-of-sinus-anatomy]] [retrospective] — cohort of 159 lateral sinus lifts: at least one early implant failure occurred in 13.2% of sinuses; membrane perforation was not associated with failure, while smoking was. Perforation is an intra-operative complication to manage, not by itself a predictor of implant loss here.
+- [[sinus-lift/lateral/basma-2021-large-artery-management-maxillary-sinus]] [case-report, abstract-only] — case report of a large artery elevated intact with the membrane using a piezoelectric device after CT identification. One case.
+
 ## Related Overviews
 
 - [[overviews/sinus-lift-lateral-2026-synthesis]] — parent synthesis
