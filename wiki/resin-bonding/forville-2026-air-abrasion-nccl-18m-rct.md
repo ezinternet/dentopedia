@@ -18,11 +18,6 @@ tags:
   - universal-adhesive
   - bulk-fill-composite
   - sclerotic-dentin
-relations:
-  - target: resin-bonding/naupari-villasante-2025-universal-adhesive-7yr-rct
-    type: same_group
-  - target: resin-bonding/omoto-2025-nccl-adhesion-strategies-4year-rct
-    type: related_topic
 ---
 
 ## Three-line Summary
