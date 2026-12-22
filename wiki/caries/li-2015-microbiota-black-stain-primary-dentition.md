@@ -46,7 +46,7 @@ This cross-sectional 16S rRNA amplicon sequencing study characterized the oral m
 
 - **Design**: Cross-sectional
 - **n**: 25 caries-free children (BS+ n=10, BS− n=15); primary dentition
-- **Inclusion**: BS on ≥3 primary teeth (BS+); no stain, no caries (BS−)
+- **Inclusion**: at least six black-stained teeth (BS+); no stain, no caries (BS−)
 - **Samples**: Supragingival plaque and unstimulated saliva
 - **Sequencing**: 16S rRNA V3–V4 amplicons on Illumina MiSeq
 - **Analysis**: OTU clustering (97% identity), Shannon/Simpson alpha diversity, PCA beta diversity, differential abundance testing
