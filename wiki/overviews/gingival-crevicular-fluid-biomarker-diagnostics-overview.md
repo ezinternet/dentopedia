@@ -11,6 +11,7 @@ source_wiki:
   - wiki/periodontics/foroughi-2025-bridging-oral-systemic-health-periodontal.md
   - wiki/orthodontics/bud-2024-gingival-crevicular-fluid-biomarkers-orthodontic.md
   - wiki/periodontics/herrera-2025-consensus-report-periodontal-diagnosis.md
+  - wiki/periodontics/corana-2024-salivary-proteomics-novel-biomarkers-periodontitis-sr.md
 ---
 
 > [!summary] 한국어 핵심요약
@@ -118,6 +119,12 @@ Today, GCF is a **research and monitoring** medium, not a stand-alone diagnostic
 - [[orthodontics/bud-2024-gingival-crevicular-fluid-biomarkers-orthodontic]] — narrative review (19 studies): GCF biomarkers of orthodontic tooth movement by pressure/tension side and timing; MMP-9 early marker; paper-strip sampling.
 - [[oral-microbiology/teles-2024-salivary-biomarkers-periodontitis-progression]] — prospective cohort (302 periodontitis + 113 healthy, bi-monthly ×1 year, then 6 months post-NSPT): salivary IFNγ/IL-6/VEGF/IL-1β/MMP-8/IL-10/OPG elevated in progressors while serum analytes showed no progression association; NSPT lowered both salivary and serum panels. Sets the compartment ranking for activity monitoring.
 - [[oral-microbiology/regueira-iglesias-2024-salivary-microbiome-periodontitis-diagnostic]] — cross-sectional multi-batch 16S (796 participants, 5 datasets): 16-ASV random forest reached AUC 0.944 (sens 90.7%, spec 87.2%) before batch correction; after correction spec rose to 91.5% but required 200 ASVs at AUC 0.935 and sens 81.8%. Establishes the microbial-DNA axis alongside the host-molecule axis in saliva.
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[periodontics/corana-2024-salivary-proteomics-novel-biomarkers-periodontitis-sr]] [sr] — systematic review of 13 salivary proteomics studies: S100A8 was the only poolable marker, with a modest AUC of 0.71 (95% CI 0.66–0.75). Whole saliva offers easier sampling than crevicular fluid but no better single marker.
 
 ## Related Overviews
 
