@@ -27,7 +27,7 @@ Proposes "Reference Position (RP)" — an unstrained retral border position with
 
 ## 세줄요약
 
-Zonnenberg 등 2021에 대한 반박 서신으로, 중심교합(centric relation)의 임상적 의미에 관한 논쟁을 다룬 편집위원 의견.
+Zonnenberg 등 2021에 대한 반박 서신으로, 중심위(centric relation, CR)의 임상적 의미에 관한 논쟁을 다룬 편집위원 의견.
 
 "중심교합" 용어는 전문가 합의 부족(GPT-9 29% 동의율)으로 인해 폐기해야 하나, 교합 변화 시 과두 위치는 임상적으로 의미 있으며 적극 모니터링해야 한다고 주장하며, Pullinger의 약 2 mm 시상 슬라이드를 무증상 범위의 기준으로 제시.
 
