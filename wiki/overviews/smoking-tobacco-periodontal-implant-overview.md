@@ -27,7 +27,7 @@ tags: [smoking, tobacco, cigarette, e-cigarette, vaping, waterpipe, smokeless-to
 > - **탐침출혈(Bleeding on Probing, BOP) 역설**: Bangiev 2025·Guney 2024 모두 흡연·전자담배군에서 BOP가 **감소** — 니코틴 혈관수축으로 염증이 가려지는 것이므로 흡연자에서 "출혈 없음 = 건강"으로 판독하면 안 된다. 사이토카인 IL-1β는 궐련 +239.6, 전자담배 +170pg/mL로 상승. [확인, abstract-only]
 > - **용량-반응**: Naseri 2020 — 비흡연자 대비 <10개비/일 RR 1.53 (1.14–2.04), ≥20개비/일 RR 2.02 (1.63–2.51). 경흡연도 위험 증가. [확인]
 > - **금연 효과**: Caggiano 2022 — 전향적 연구에서 금연 시 임플란트 실패율·MBL이 현흡연자 수준에서 비흡연자 수준으로 감소. "줄이는 것보다 끊는 것"의 근거. [확인]
-> - **수술·발치 합병증 (갱신)**: Wang 2023 — 흡연자는 상악동 거상술 시 Schneiderian 막 천공 위험 증가(OR 1.58, 95% CI 1.13–2.20). **Taberner-Vallverdú 2017 SR**(건성발치와/alveolar osteitis 예방·위험인자, 24편, abstract-only)에서는 포함 연구들에서 흡연이 일관된 유의 위험인자로 합의되지 않았고, 국소 클로르헥시딘(CHX)·혈소판 풍부 혈장(PRP)은 건성발치와 가능성을 낮추는 방향, 항생제 예방 처방은 효과 불명확이었다. **Asmael 2018 RCT**(흡연자 발치와 40개소, PRF, abstract-only)에서는 PRF가 연조직 치유 질/염증을 개선했으나 통증·상피화·건성발치와 빈도는 유의차가 없었다 — 흡연자 발치와 보조요법 이득은 제한적·지표별로 다를 수 있음. [확인, abstract-only]
+> - **수술·발치 합병증 (갱신)**: Wang 2023 — 흡연자는 상악동 거상술 시 Schneiderian 막 천공 위험 증가(OR 1.58, 95% CI 1.10–2.25). **Taberner-Vallverdú 2017 SR**(건성발치와/alveolar osteitis 예방·위험인자, 24편, abstract-only)에서는 포함 연구들에서 흡연이 일관된 유의 위험인자로 합의되지 않았고, 국소 클로르헥시딘(CHX)·혈소판 풍부 혈장(PRP)은 건성발치와 가능성을 낮추는 방향, 항생제 예방 처방은 효과 불명확이었다. **Asmael 2018 RCT**(흡연자 발치와 40개소, PRF, abstract-only)에서는 PRF가 연조직 치유 질/염증을 개선했으나 통증·상피화·건성발치와 빈도는 유의차가 없었다 — 흡연자 발치와 보조요법 이득은 제한적·지표별로 다를 수 있음. [확인, abstract-only]
 > - **간접흡연(ETS)도 위험**: Ye 2026 SR+MA(14편, 비흡연 성인 115,925명) — **ETS 노출 비흡연자의 치주염 OR 1.47 (95% CI 1.22–1.76)**, 코티닌 객관평가 OR 2.05. [확인]
 > - **전자담배·무연담배 — "안전한 대안" 근거 없음 (갱신)**: La Rosa 2026·Majid 2025·Calciolari 2026의 제한적 근거에 더해, **Guney 2024 SR+MA**(7편, abstract-only)는 전자담배 사용에서 치주주머니 깊이(PD)·골소실·IL-1β 증가 및 탐침출혈(BOP) 감소 신호를 보고했으나 이질성 높고 GRADE 낮음. "덜 나쁘다/안전하다" 결론은 불가. **Gould 2026 SR**(메타분석 불가, abstract-only)은 **치료 반응** 축을 더해, 전자담배 사용자의 치주·임플란트주위 치료 결과가 비흡연자보다 나쁘고 궐련 흡연자와 비슷한 경향(확실성 낮음–매우 낮음)이라 보고 → 상담 시 전자담배를 궐련과 같은 수준의 위험인자로 다루라고 권고. [확인, abstract-only]
 
@@ -159,7 +159,7 @@ The overall implant-failure/MBL signal is robust (above), but **early failure (p
 ## Surgical & Extraction Complications
 
 **Wang 2023 (SR+MA, lateral sinus floor elevation)**:
-- Smoking significantly increased **Schneiderian membrane perforation** risk during maxillary sinus augmentation: **OR 1.58** (95% CI 1.13–2.20).
+- Smoking significantly increased **Schneiderian membrane perforation** risk during maxillary sinus augmentation: **OR 1.58** (95% CI 1.10–2.25).
 - Perforation is the dominant intraoperative complication in sinus lift; this adds smoking to the pre-op risk stratification (alongside sinus anatomy, residual bone height, membrane thickness).
 
 **Taberner-Vallverdú 2017 (SR, abstract-only, 24 studies, 2005–2015)** — dry socket (alveolar osteitis, AO) prevention/risk (new 2026-11-19):
