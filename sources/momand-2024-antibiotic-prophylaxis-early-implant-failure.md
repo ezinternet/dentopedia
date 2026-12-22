@@ -15,7 +15,7 @@ text_filename: momand-2024-antibiotic-prophylaxis-early-implant-failure.txt
 
 ## Why Ingested
 
-조기 임플란트 실패 surveillance 배치에서 "예방 가능한가?"라는 개입 측 질문을 담당하는 최신 SR+MA. 위험인자 코호트인 [[implants/yari-2023-risk-factors-early-implant-failure]]·[[implants/uesugi-2024-risk-factors-early-failure-all-on-four]]가 흡연·해부·로딩을 강조하는 반면, 본 연구는 항생제 예방이 조기 실패를 거의 줄이지 못함(NNT 143)을 보여 개입 우선순위를 재정렬한다. 기존 [[drug/antibiotics/torof-2023-antibiotic-dental-implant-procedures-sr-ma]](술전 단일 amoxicillin 권고)와 대비되는 결과 — placebo-RCT만 포함해 효과를 축소 추정.
+조기 임플란트 실패 surveillance 배치에서 "예방 가능한가?"라는 개입 측 질문을 담당하는 최신 SR+MA. 위험인자 코호트인 [[implants/yari-2023-risk-factors-early-implant-failure]]·[[implants/uesugi-2024-risk-factors-early-failure-all-on-four]]가 흡연·해부·로딩을 강조하는 반면, 본 연구는 항생제 예방이 조기 실패를 거의 줄이지 못함(NNT 143)을 보여 개입 우선순위를 재정렬한다. 기존 [[drug/antibiotics/torof-2023-antibiotic-dental-implant-procedures-sr-ma]](항생제군 실패 RR 0.31, 단 일상적 투여는 권하지 않음)와 대비되는 결과 — placebo-RCT만 포함해 효과를 축소 추정.
 
 ## Three-line Summary
 
@@ -73,7 +73,7 @@ NNT 143), GRADE 중간 — 비복잡 임플란트 수술에서 통상적 항생�
 
 ## 6. Related Work
 
-- Earlier implant-prophylaxis SR+MA recommending preoperative single-dose amoxicillin (Torof 2023) — contrasted.
+- Earlier implant-prophylaxis SR+MA with a significant pooled failure reduction but no recommendation for routine use (Torof 2023) — contrasted.
 - Prior positive reviews (Lund 2015 NNT 50 = no benefit; Rodríguez-Sánchez 2018 NNT 67 = effective) and consensus statements (EAO 2015 vs Italian Academy) reconciled.
 - Smoking as an early-failure risk factor (Fan 2024 SR+MA) cited as residual confounder.
 
