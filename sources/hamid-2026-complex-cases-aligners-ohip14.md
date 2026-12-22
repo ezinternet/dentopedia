@@ -18,11 +18,11 @@ Fills the niche of CA in complex malocclusions (severe crowding, extraction case
 
 ## Three-line Summary
 
-Prospective comparative study (n=60; 30 CA, 30 FA) in complex malocclusions showing equivalent PAR reduction between modalities; fixed appliances had shorter treatment duration for extraction cases, but clear aligners showed significantly better OHIP-14 at 1 month (p<0.05) that converged by treatment completion. Complex cases with clear aligners require meticulous staging and high compliance.
+Prospective comparative study (n=60; 30 CA, 30 FA) in complex malocclusions showing equivalent PAR reduction between modalities; fixed appliances had shorter overall treatment duration, but clear aligners showed significantly better OHIP-14 at 1 month (p<0.05) that converged by treatment completion. Complex cases with clear aligners require meticulous staging and high compliance.
 
 ## 세줄요약
 
-n=60(CA 30/FA 30) 복잡 부정교합 전향 비교연구: PAR 감소(교합 개선)는 두 군 동등; FA가 발치 역학에서 치료기간 유의하게 단축. OHIP-14는 1개월 CA 유의하게 우수(p<0.05)→치료 완료 시 수렴. 복잡케이스 얼라이너 성공은 정밀한 스테이징·보조기구·높은 순응도가 전제.
+n=60(CA 30/FA 30) 복잡 부정교합 전향 비교연구: PAR 감소(교합 개선)는 두 군 동등; FA의 전체 치료기간이 유의하게 짧음. OHIP-14는 1개월 CA 유의하게 우수(p<0.05)→치료 완료 시 수렴. 복잡케이스 얼라이너 성공은 정밀한 스테이징·보조기구·높은 순응도가 전제.
 
 ## 1. Document Information
 
@@ -34,7 +34,7 @@ n=60(CA 30/FA 30) 복잡 부정교합 전향 비교연구: PAR 감소(교합 개
 ## 2. Key Findings
 
 - PAR reduction: clinically significant and equivalent between CA and FA (p>0.05)
-- Treatment duration: FA significantly shorter (p<0.05) — especially in extraction-heavy cases
+- Treatment duration: FA significantly shorter overall (p<0.05); not analysed separately by extraction
 - Clinical visits: fewer with CA (remote monitoring potential)
 - Refinement stages: more with CA
 - OHIP-14 at 1 month: CA significantly better (p<0.05)
@@ -51,7 +51,7 @@ Clear aligners are viable for carefully selected complex cases, but clinicians s
 
 ## 5. Limitations
 
-No randomization (allocation method unclear); relatively small n=60; extraction vs non-extraction not stratified in analysis; treatment duration specifics not fully reported; single institution; PAR examiner blinding not specified.
+The abstract says patients were randomly assigned, but the methods describe no randomization procedure, so treat it as a comparative cohort; relatively small n=60; extraction vs non-extraction not stratified in analysis; treatment duration specifics not fully reported; single institution; PAR examiner blinding not specified.
 
 ## 6. Relations to Other Papers
 
