@@ -1,0 +1,25 @@
+TITLE: Immediate Interventions for Presyncope of Vasovagal or Orthostatic Origin: A Systematic Review
+AUTHORS: Jensen Jan L, Ohshimo Shinichiro, Cassan Pascal, Meyran Daniel, Greene Jennifer, Ng Kee Chong, Singletary Eunice, Zideman David; ILCOR First Aid and Pediatric Task Forces
+JOURNAL: Prehospital Emergency Care 2020;24(1):64-76
+ID[pmid]: 30957664
+ID[doi]: 10.1080/10903127.2019.1605431
+FULL_TEXT: false (abstract-only; PubMed record read 2026-12-22)
+
+## STRUCTURED EXTRACTION FROM THE PUBMED ABSTRACT (paraphrased, not verbatim)
+
+METHODS: Medline, Embase and CINAHL; RCTs, non-randomised studies and case series in adults or children with presyncope of suspected vasovagal or orthostatic origin; risk-of-bias assessment and GRADE. Search dates are not given in the abstract.
+
+RESULTS:
+| Outcome | Result (as printed in the abstract) |
+|---|---|
+| Syncope avoided, 1 RCT | RR 1.80 (1.26-1.89), favours manoeuvre |
+| Syncope avoided, observational | RR 1.31 (0.98-1.75), not significant |
+| Symptom improvement, 2 RCTs | RR 6.00 (2.21-8.61) and RR 1.57 (1.06-1.93) |
+| Systolic pressure | +21 mmHg (18.25-23.41) |
+| Diastolic pressure | +11 mmHg (9.39-13.10) |
+| Adverse events | none reported |
+| Other interventions / children | no evidence found |
+
+An RR above 1 means more people avoided syncope.
+
+ABSTRACT AND RECORD: https://pubmed.ncbi.nlm.nih.gov/30957664/
