@@ -18,12 +18,6 @@ relations:
   - target: orthodontics/clear-aligner/charoenrat-2025-clear-aligner-anterior-open-bite-molar-intrusion-sr-ma
     type: extends
     note: "Builds on Charoenrat 2025 efficacy-focused SR (2.76 mm pooled estimate) by adding evidence map and GRADE certainty appraisal"
-  - target: orthodontics/clear-aligner/husain-2025-deep-bite-clear-aligner-sr
-    type: contrasts
-    note: "Opposite vertical malocclusion — open bite vs deep bite; different biomechanical targets for clear aligner therapy"
-  - target: orthodontics/clear-aligner/pham-2026-clear-aligner-deep-bite-rct
-    type: contrasts
-    note: "Deep bite vs open bite — complementary evidence base for vertical control with clear aligners"
 ---
 
 ## Three-line Summary
