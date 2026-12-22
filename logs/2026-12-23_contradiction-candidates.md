@@ -6,19 +6,11 @@
 
 **대상은 키워드에 가장 가까운 링크로 특정한다.** 같은 줄의 나머지 링크는 충돌 표현의 대상이라는 근거가 없어 Tier 2(`AMBIG→`)로 강등된다 — 버리지 않으니 진짜 대상이 강등됐다면 Tier 2에서 찾을 수 있다.
 
-- Tier 1 (대상 지목됨, actionable): **1**
-- Tier 2 (대상 불명/soft, review): **429**
-- (억제됨) 이미 typed 엣지·supersession 포인터가 있어 제외: **409** · 부정문 제외: **260** · 검토·불필요 대장: **445** · 동일 줄 비최근접으로 Tier 2 강등: **38**
+- Tier 1 (대상 지목됨, actionable): **0**
+- Tier 2 (대상 불명/soft, review): **430**
+- (억제됨) 이미 typed 엣지·supersession 포인터가 있어 제외: **410** · 부정문 제외: **261** · 검토·불필요 대장: **445** · 동일 줄 비최근접으로 Tier 2 강등: **38**
 
 ## Tier 1 — 판단 후 엣지 달 후보 (page → 지목된 target)
-
-### overviews
-
-- `tmj-pharmacological-intraarticular-treatment-overview`  —[상충 · 상충]→  **`zhu-2020-btx-painful-tmd-sr-ma`**
-  - **근거 문장**: - [[tmj/zhu-2020-btx-painful-tmd-sr-ma]] — BTX-A SR+MA, 4·24주 통증 감소 (실제 출판 2024; Saini 2024와 상충, 미해결)
-  - ▸ 출발(`tmj-pharmacological-intraarticular-treatment-overview`) 세줄: 근육형 vs 관절내형 분류가 약물 선택의 전제: 근육형엔 BTX-A(근막통, 저~중등 GRADE)·시클로벤자프린(SBU NMA 최고순위, 단기), 관절내형엔 HA±MESNA 관절강세척(원판 변위), 글루코사민+HA(골관절염 장기), i-PRF(TSA 확인, MD −1.62 VAS) — 14편 종합; 2026-12-16 갱신: 관절강세척 단독 우월성 미입증(Valenzuela-Fuenzalida 2026), BoNT-A 불응 환자 한정(De Santana 2026), PBMT 단기 보조로 하향(Wu
-  - ▸ 대상(`zhu-2020-btx-painful-tmd-sr-ma`) 세줄: 턱관절장애 (Temporomandibular Disorders, TMD) 관련 근막통 (Myofascial Pain)에 대한 보툴리눔독소 A형 (Botulinum Toxin Type A, BTX-A) 체계적 고찰·메타분석(PubMed·Embase·Cochrane Library; 정성 20편, 통합 6편); 1차 결과는 VAS 통증, 2차는 최대개구량 (Maximum Mouth Opening, MMO)과 이상반응. 위약 대비 통증은 4주(평균차 −1.78, 95% CI −3.05~−0.52)와 24
-
 
 ## Tier 2 — 대상 식별 필요 / soft signal (review only)
 
@@ -472,6 +464,10 @@
 
 - `tmj-pharmacological-intraarticular-treatment-overview` [overviews] (HIGH-no-target, '상충' · 상충)
   - **근거 문장**: | 통증 (VAS) | **상충**: Zhu 위약보다 우수, Saini 1·3·6개월 비유의 | 근막통증 (Zhu) | 미보고 (Saini) | Saini 통합은 4편뿐 |
+  - ▸ 출발(`tmj-pharmacological-intraarticular-treatment-overview`) 세줄: 근육형 vs 관절내형 분류가 약물 선택의 전제: 근육형엔 BTX-A(근막통, 저~중등 GRADE)·시클로벤자프린(SBU NMA 최고순위, 단기), 관절내형엔 HA±MESNA 관절강세척(원판 변위), 글루코사민+HA(골관절염 장기), i-PRF(TSA 확인, MD −1.62 VAS) — 14편 종합; 2026-12-16 갱신: 관절강세척 단독 우월성 미입증(Valenzuela-Fuenzalida 2026), BoNT-A 불응 환자 한정(De Santana 2026), PBMT 단기 보조로 하향(Wu
+
+- `tmj-pharmacological-intraarticular-treatment-overview` [overviews] (HIGH-no-target, '상충' · 상충)
+  - **근거 문장**: **[2026-12-23] 두 메타분석의 상충은 대부분 해석 차이다**: Saini가 통증에 통합한 4편 중 3편이 Zhu의 6편에도 들어 있고, 1개월 추정치는 −1.71 vs −1.78로 거의 같다. Saini는 0을 포함하지 않는 신뢰구간을 비유의로 서술했다. 실제 차이는 6개월(−1.33 vs −2.07)에 있다. 서로 독립된 찬반 근거가 아니라 작고 이질적인 하나의 근거로 읽는다. [확인]
   - ▸ 출발(`tmj-pharmacological-intraarticular-treatment-overview`) 세줄: 근육형 vs 관절내형 분류가 약물 선택의 전제: 근육형엔 BTX-A(근막통, 저~중등 GRADE)·시클로벤자프린(SBU NMA 최고순위, 단기), 관절내형엔 HA±MESNA 관절강세척(원판 변위), 글루코사민+HA(골관절염 장기), i-PRF(TSA 확인, MD −1.62 VAS) — 14편 종합; 2026-12-16 갱신: 관절강세척 단독 우월성 미입증(Valenzuela-Fuenzalida 2026), BoNT-A 불응 환자 한정(De Santana 2026), PBMT 단기 보조로 하향(Wu
 
 - `tmj-pharmacological-intraarticular-treatment-overview` [overviews] (HIGH-no-target, '상충' · 상충)
@@ -1126,8 +1122,8 @@
   - ▸ 출발(`antibiotics-comprehensive-overview`) 세줄: 근관치료·치주치료·구강외과·임플란트를 아우르는 24편 종합: 항생제는 전신 증상 동반 감염에만 적응, 염증성 치수염(SIP)에는 금지 (Lockhart 2019 ADA CPG, Tampi 2019 SR+MA). 치주치료 보조 전신 항생제는 CAL 0.3-0.4mm 개선이나 근거 질 "약함" (Botelho 2025 우산형 고찰); 술전 단일 Amoxicillin 2g이 구강외과 표준, 24시간 초과 연장은 AMR만 증가. 약물 선택: Amoxicillin 1차(치명 0.1/million), Cli
 
 - `conservative-access-cavity-biomechanics-overview` [overviews] (HIGH-no-target, 'contradict' · 반박·충돌)
-  - **근거 문장**: Synthesis of 12 papers resolving an apparent contradiction in conservative access cavity (CEC) biomechanics: pooled analyses report a significant fracture-resistance advantage for CEC over traditional endodontic cavities (TEC) — SUCRA 51.4% vs 15.3%, ~562 N difference (Motiwala 2022, 10 molar studies, n=456); SMD 2.61, 95% CI 1.47–3.74, p<0.001 (Mrinalini 2024, 14 studies) — while the three best-c
-  - ▸ 출발(`conservative-access-cavity-biomechanics-overview`) 세줄: 논문 12편(네트워크 메타분석 1·쌍대 메타분석 2·체계적 고찰 3·통제 체외연구 3) 종합 — 보존적 접근와동 (Conservative Endodontic Cavity, CEC) 생역학의 겉보기 모순을 해소: 풀링 분석은 CEC가 전통 접근와동 (Traditional Endodontic Cavity, TEC)보다 파절저항이 유의하게 높다고 보고하는 반면(Motiwala 2022 — 누적순위곡선하면적 (Surface Under the Cumulative Ranking, SUCRA) 51.4% vs
+  - **근거 문장**: Synthesis of 11 papers (9 core, 2 in-vitro added 2026-12) resolving an apparent contradiction in conservative access cavity (CEC) biomechanics: pooled analyses report a significant fracture-resistance advantage for CEC over traditional endodontic cavities (TEC) — SUCRA 51.4% vs 15.3%, ~562 N difference (Motiwala 2022, 10 molar studies, n=456); SMD 2.61, 95% CI 1.47–3.74, p<0.001 (Mrinalini 2024, 1
+  - ▸ 출발(`conservative-access-cavity-biomechanics-overview`) 세줄: 논문 11편(네트워크 메타분석 1·쌍대 메타분석 2·체계적 고찰 3·통제 체외연구 3, 2026-12 추가 체외연구 2) 종합 — 보존적 접근와동 (Conservative Endodontic Cavity, CEC) 생역학의 겉보기 모순을 해소: 풀링 분석은 CEC가 전통 접근와동 (Traditional Endodontic Cavity, TEC)보다 파절저항이 유의하게 높다고 보고하는 반면(Motiwala 2022 — 누적순위곡선하면적 (Surface Under the Cumulative Ranki
 
 - `nsaid-hypersensitivity-analgesic-selection-overview` [overviews] (SOFT→nsaid-aspirin-antiplatelet-interaction-overview, 'unlike' · 다름)
   - **근거 문장**: - **Aspirin antiplatelet** — [[overviews/nsaid-aspirin-antiplatelet-interaction-overview]] already flags celecoxib as **not** interfering with low-dose aspirin's cardioprotection (unlike ibuprofen/naproxen). So for a **cardiac patient on low-dose aspirin who is NSAID-hypersensitive**, celecoxib is consistent on both axes — provided the aspirin hypersensitivity itself has been phenotyped (a true as
@@ -1376,8 +1372,8 @@
   - ▸ 출발(`tmj-dislocation-recurrence-prevention-overview`) 세줄: 이 하위 종합은 모체 TMJ 탈구 종합의 Axis 2, 재발 예방을 담는다. 자가혈 주입과 4주 고정의 조합이 가장 강한 결과(재발 0/16)이고, 덱스트로스 프롤로테라피는 비통제 시리즈에서만 양성이며 위약 대비에서는 효과가 없었고, 보툴리눔 독소는 승인 범위가 가장 넓지만 대조 근거가 가장 얇다. 무작위 수술 시험이 없어 수술은 비수술 치료 실패 후에 하며 허약한 환자에서는 예후 점검이 필요하다.
 
 - `vitamin-d-osseointegration-implant-overview` [overviews] (HIGH-no-target, 'contradict' · 반박·충돌)
-  - **근거 문장**: Vitamin D is biologically tied to bone metabolism (calcium homeostasis, osteoblast differentiation, immunomodulation), so a pro-osseointegration role is mechanistically plausible. The wiki holds 9 papers spanning the full evidence ladder, and they do **not** all agree. This page resolves the apparent contradiction.
-  - ▸ 출발(`vitamin-d-osseointegration-implant-overview`) 세줄: 비타민 D[25(OH)D]와 임플란트 골유착(Osseointegration) 9편(우산형 1·SR 3·RCT 1·전향 2·후향 1·서사적 종설 1) 종합 — 기전/동물·SR/MA·사람 임상 근거 사다리 전반; Tallon 2024 우산형 고찰은 메타분석 부재·기준치·용량·결과지표 불일치를 명시. 동물·기전 근거는 일관되게 양성; 사람 근거는 결핍 중증도에 따라 갈림 — 양성 신호가 중증 결핍(<10~20 ng/mL)+동반위험에 몰림(Mohsen 2024: 실패율 <10 ng/mL 46.2% vs 
+  - **근거 문장**: Vitamin D is biologically tied to bone metabolism (calcium homeostasis, osteoblast differentiation, immunomodulation), so a pro-osseointegration role is mechanistically plausible. This page draws on 11 papers spanning the full evidence ladder, and they do **not** all agree. This page resolves the apparent contradiction.
+  - ▸ 출발(`vitamin-d-osseointegration-implant-overview`) 세줄: 비타민 D[25(OH)D]와 임플란트 골유착(Osseointegration) 11편(우산형 1·SR 3·주제범위 고찰 1·RCT 1·전향 2·후향 1·서사적 종설 2) 종합 — 기전/동물·SR/MA·사람 임상 근거 사다리 전반; Tallon 2024 우산형 고찰은 메타분석 부재·기준치·용량·결과지표 불일치를 명시. 동물·기전 근거는 일관되게 양성; 사람 근거는 결핍 중증도에 따라 갈림 — 양성 신호가 중증 결핍(<10~20 ng/mL)+동반위험에 몰림(Mohsen 2024: 실패율 <10 ng/m
 
 - `rct-protocol-comprehensive` [overviews] (HIGH-no-target, '상충' · 상충)
   - **근거 문장**: - **근단 개통성(Apical Patency, AP) 유지**: 형성 중 #10 K-file을 근단 수축부까지 반복 통과시켜 근단 폐쇄를 방지. AP 유지 시 장기 치유율 **약 2배**(Kuzhanchinathan 2024 SR, 5편·4370근관, 5편 중 3편 유의, RCT 1편 → 근거 제한적). 목표는 **해부학적 개통성**(원래 형태 존중)이지 근단 너머 강압 삽입인 시술적 개통성이 아님(Ishizaki 2026). 술후 통증 악화 우려는 최신 메타분석에서 지지되지 않으나 개별 연구는 상충 → 근단 밖 압출을 최소화하는 선에서 "노력하되 강압하지 않는다". 달성 실패가 곧 실패 예후는 아님.
