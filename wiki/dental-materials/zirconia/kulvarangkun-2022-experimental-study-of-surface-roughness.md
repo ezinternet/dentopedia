@@ -12,10 +12,6 @@ source_collection: pubmed-text
 tags: [zirconia, ceramic-polishing, surface-roughness, lithium-disilicate, feldspathic-porcelain, occlusal-adjustment, chairside-polishing, profilometer, SEM, XRD]
 text_path: /Users/oracleneo/llm-wiki/papers/kulvarangkun-2022-experimental-study-of-surface-roughness.txt
 text_filename: kulvarangkun-2022-experimental-study-of-surface-roughness.txt
-relations:
-  - target: dental-materials/zirconia/mohammadi-bassir-2017-grinding-overglazing-polishing-zirconia
-    type: related
-    note: Both study surface roughness after grinding/polishing of zirconia and other ceramics
 ---
 
 ## Three-line Summary
