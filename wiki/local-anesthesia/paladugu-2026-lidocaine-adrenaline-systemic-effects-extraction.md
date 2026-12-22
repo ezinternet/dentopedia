@@ -38,7 +38,7 @@ RCT (n=110; India; Feb–Jun 2025) comparing 2% lignocaine + adrenaline 1:80,000
 
 Multiple regression confirmed adrenaline use as the dominant predictor of all physiological changes (ΔSystolic β=11.45mmHg, Δglucose β=10.20mg/dL, ΔHR β=9.85bpm); age significantly predicted greater BP response; gender and BMI were not significant.
 
-Adrenaline-containing lidocaine is effective for hemostasis and prolonged anesthesia but warrants careful patient selection and monitoring — particularly in elderly, hypertensive, diabetic, or cardiovascular-compromised patients — while plain lidocaine produces minimal systemic impact.
+Adrenaline-containing lidocaine is effective for hemostasis and prolonged anesthesia but warrants careful patient selection and monitoring — particularly in elderly, hypertensive, diabetic, or cardiovascular-compromised patients; note that the trial enrolled only ASA I–II patients, so this is extrapolation — while plain lidocaine produces minimal systemic impact.
 
 ## 세줄요약
 
@@ -46,7 +46,7 @@ Adrenaline-containing lidocaine is effective for hemostasis and prolonged anesth
 
 중회귀분석에서 에피네프린 사용이 모든 생리적 변화의 가장 강력한 예측인자(Δ수축기 β=11.45mmHg, Δ혈당 β=10.20mg/dL, Δ맥박 β=9.85bpm); 연령이 혈압 반응의 유의한 추가 예측인자(노인→반응 큼); 성별·BMI는 무의미.
 
-에피 함유 리도케인은 지혈·마취 연장에 효과적이지만 노인·고혈압·당뇨·심혈관 취약환자는 신중 선택 및 모니터링 필수; 순수 리도케인은 전신적 영향 최소.
+에피 함유 리도케인은 지혈·마취 연장에 효과적이지만 노인·고혈압·당뇨·심혈관 취약환자는 신중 선택 및 모니터링 필수(단, 시험 대상은 ASA I–II만이라 외삽); 순수 리도케인은 전신적 영향 최소.
 
 ## Study Design
 
