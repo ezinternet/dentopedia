@@ -81,7 +81,7 @@ Based on abstract scope: hemorrhage is classified as a specific intraoperative c
 
 ## 7. Related Work
 
-- [[sinus-lift/lateral/radmand-2023-anatomic-evaluation-posterior-superior-alveolar]] — SR+MA of PSAA anatomy: 97% < 2 mm, anatomy supports manageability; "life-threatening hemorrhage not a genuine clinical concern."
+- [[sinus-lift/lateral/radmand-2023-anatomic-evaluation-posterior-superior-alveolar]] — SR+MA of PSAA anatomy: only 2% > 2 mm, anatomy supports manageability; "life-threatening hemorrhage not a genuine clinical concern."
 - [[sinus-lift/lateral/basma-2021-large-artery-management-maxillary-sinus]] — Case report: piezoelectric en-bloc elevation as zero-hemorrhage technique for large PSAA.
 - [[overviews/psaa-hemorrhage-management-lateral-sinus-lift-overview]] — parent overview; this paper extends the §3 management evidence section.
 - [[overviews/antithrombotic-seminar-evidence-check-overview]] — seminar claim C5 (electrocautery for PSAA).
