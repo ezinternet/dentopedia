@@ -96,7 +96,7 @@ Crucially the cohort's exposure was medication-history NSAID use of unreported d
 
 | 연구 | 설계 | 결과 |
 |---|---|---|
-| Kumchai 2025 | 파일럿 RCT n=12 | ISQ 4주 나프록센 +1% vs 위약 +41%; MBL 55%↑(4주)/52%↑(16주); 모두 NS. MBL이 효율적 지표(7–10/군) |
+| Kumchai 2025 | 파일럿 RCT n=12 | ISQ 4주 나프록센 +1% vs 위약 +41%; MBL 55%↑(4주)/52%↑(16주); 모두 NS. MBL이 더 효율적 지표(전체 43–57/군 vs ISQ 163–217/군) |
 | Chatzopoulos 2025 | 후향코호트 12,943명·49,997 임플란트 | ibuprofen OR 2.29(implant)/2.87(patient); naproxen 2.65(implant)/NS(patient); 고령·당뇨·골다공증 보정 |
 | Lupepsa 2021 | rat n=32 | BIC AG-7 62.8% vs CG-7 82.7%(p<0.05) → AG-28 91.9%≈CG-28 89.9%(NS) |
 | D'Ambrosio 2023 | 우산고찰 — SR 8편 | NSAID·갑상선기능저하·신경질환·HIV = 골유착/실패 변화의 일관된 근거 없음; SSRI·PPI만 일관된 음성 신호(PPI 실패 12–6.8% vs 4.5–3.2%) |
