@@ -76,8 +76,8 @@ This PRISMA-2020-compliant systematic review (PROSPERO CRD420261352454) addresse
 |---|---|---|---|
 | All-on-Four (immediate placement) | 94.5–99.6% | 89.7–97.9% | Most studies immediate loading |
 | FDP4+ (delayed) | 89.7–95.1% | — | |
-| FDP4+ (immediate) | 94.4–96.1% | — | |
-| FDP4+ (long-term studies) | — | 98.9–99.0% | 20-year data |
+| FDP4+ (immediate loading) | 98.9–99.0% (time point not stated) | — | |
+| FDP4+ (five or six implants) | — | — | 98.9% at 20 years |
 
 Long-term comparison: All-on-Four 90% at 25yr vs FDP4+ 98.9% at 20yr — numerically higher FDP4+, no formal statistical comparison across studies.
 
