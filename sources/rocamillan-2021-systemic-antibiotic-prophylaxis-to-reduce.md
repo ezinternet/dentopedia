@@ -15,7 +15,7 @@ text_filename: rocamillan-2021-systemic-antibiotic-prophylaxis-to-reduce.txt
 
 ## Why Ingested
 
-This is the earlier positive-direction SR+MA in the implant-prophylaxis family that the wiki currently holds only as a *cited reference* inside [[drug/antibiotics/dubedout-2025-antibiotic-prophylaxis-early-complications]] (ref 36 — "supported a single prophylactic dose, but only 4/11 studies low risk of bias") and never as its own page. Ingesting it closes a real gap: it is the primary source of the widely-quoted **RR 0.30 / single-preop-dose-is-enough** position, and without the page that position lives in the wiki only as paraphrase. It reinforces [[drug/antibiotics/torof-2023-antibiotic-dental-implant-procedures-sr-ma]] and [[drug/antibiotics/esposito-2013-antibiotics-dental-implant-placement-cochrane]] (benefit direction, single preoperative dose) while standing as the *counterweight* the placebo-only reviews [[drug/antibiotics/momand-2024-antibiotic-prophylaxis-early-implant-failure]] and [[drug/antibiotics/dubedout-2025-antibiotic-prophylaxis-early-complications]] deliberately excluded — 7 of its 11 RCTs carried "some concerns" on RoB 2, which is exactly the design-filter difference that explains the discordant conclusions.
+This is the earlier positive-direction SR+MA in the implant-prophylaxis family that the wiki currently holds only as a *cited reference* inside [[drug/antibiotics/dubedout-2025-antibiotic-prophylaxis-early-complications]] (ref 36 — "supported a single prophylactic dose, but only 4/11 studies low risk of bias") and never as its own page. Ingesting it closes a real gap: it is the primary source of the widely-quoted **RR 0.30 / single-preop-dose-is-enough** position, and without the page that position lives in the wiki only as paraphrase. It reinforces [[drug/antibiotics/torof-2023-antibiotic-dental-implant-procedures-sr-ma]] and [[drug/antibiotics/esposito-2013-antibiotics-dental-implant-placement-cochrane]] (benefit direction) while standing as the *counterweight* the placebo-only reviews [[drug/antibiotics/momand-2024-antibiotic-prophylaxis-early-implant-failure]] and [[drug/antibiotics/dubedout-2025-antibiotic-prophylaxis-early-complications]] deliberately excluded — 7 of its 11 RCTs carried "some concerns" on RoB 2, which is exactly the design-filter difference that explains the discordant conclusions.
 
 ## Three-line Summary
 
@@ -119,7 +119,7 @@ PRISMA 체계적 문헌고찰+메타분석 (PROSPERO CRD42021248348; PubMed/MEDL
 
 ## 6. Related Work
 
-- Torof 2023 (Medicina) — SR+MA reaching the same regimen conclusion (single preoperative amoxicillin 2 g; no postoperative extension).
+- Torof 2023 (Medicina) — SR+MA finding a similar failure reduction (RR 0.31); it does not compare regimens and advises against routine use.
 - Esposito 2013/2026 Cochrane — the long-running Cochrane line on antibiotics at implant placement; concordant on benefit direction and on single-dose sufficiency.
 - Momand 2024 (BMC Oral Health) — placebo-controlled, double-blinded, low/moderate-RoB RCTs only, finding **no** significant benefit (RR 0.66, NS; NNT 143); this review's inclusion of 7 "some concerns" RCTs is the leading explanation for the divergence.
 - Dubedout 2025 (Med Buccale Chir Buccale) — the page that already cited this review as ref 36; double-blind placebo-only, also null.
