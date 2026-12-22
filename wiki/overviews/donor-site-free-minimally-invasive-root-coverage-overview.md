@@ -11,29 +11,6 @@ pdf_path: N/A
 pdf_filename: N/A
 source_collection: synthesis
 tags: [gingival-recession, root-coverage, pinhole-surgical-technique, pst, vista, tunnel-technique, xenogeneic-collagen-matrix, chorion-membrane, collagen-membrane, platelet-rich-fibrin, connective-tissue-graft, acellular-dermal-matrix, rhpdgf-bb, long-term-stability, patient-reported-outcomes, minimally-invasive, donor-site-morbidity, keratinized-tissue-width, overview]
-relations:
-  - type: synthesizes
-    target: wiki/periodontics/shibly-2025-pinhole-collagen-membrane-vs-caf-ctg-rct
-  - type: synthesizes
-    target: wiki/periodontics/pranckeviciene-2025-sctg-vs-xcm-caf-recession-sr-ma
-  - type: synthesizes
-    target: wiki/periodontics/tuli-2025-vista-aprf-multiple-adjacent-recession-cbct
-  - type: synthesizes
-    target: wiki/periodontics/koppolu-2026-ctg-vs-xenogeneic-multiple-recession-sr-ma
-  - type: synthesizes
-    target: wiki/periodontics/zhu-2025-vista-gingival-recession-sr-ma
-  - type: synthesizes
-    target: wiki/periodontics/yang-2026-adm-vs-ctg-tunnel-rt2-recession-rct
-  - type: synthesizes
-    target: wiki/periodontics/tavelli-2025-collagen-matrix-rhpdgf-root-coverage-3yr-rct
-  - type: synthesizes
-    target: wiki/periodontics/chao-2012-pinhole-surgical-technique-root-coverage
-  - type: synthesizes
-    target: wiki/periodontics/chao-2026-pinhole-surgical-technique-long-term-case-series
-  - type: synthesizes
-    target: wiki/periodontics/pradhan-2022-caf-chorion-membrane-vs-ctg-multiple-recession-rct
-  - type: synthesizes
-    target: wiki/periodontics/sayed-2025-conventional-minimally-invasive-recession-case-series
 ---
 
 ## 한국어 핵심요약
