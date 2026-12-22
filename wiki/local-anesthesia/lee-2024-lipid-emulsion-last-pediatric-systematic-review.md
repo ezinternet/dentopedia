@@ -35,17 +35,17 @@ relations:
 
 ## Three-line Summary
 
-Systematic review (Medicine 2024; 21 pediatric LAST cases with ILE treatment, 2006–2022) found that 20/21 patients (95.2%) achieved full recovery; the single death involved bupivacaine LAST in an infant with undiagnosed valproic acid-induced carnitine deficiency, which amplified bupivacaine cardiotoxicity — a unique metabolic vulnerability, not a failure of ILE per se.
+Systematic review (Medicine 2024; 21 pediatric LAST cases with ILE treatment; PubMed and Scopus to March 2023) found that 20/21 patients (95.2%) achieved full recovery; the single death was a 6-year-old given epidural bupivacaine (12 mg, 24 kg) with secondary carnitine deficiency from valproic acid, which amplified bupivacaine cardiotoxicity — a unique metabolic vulnerability, not a failure of ILE per se.
 
-Bupivacaine accounted for 14/21 cases (66.7%) and cardiac arrest for 5/21 (23.8%); patients aged <1 year comprised 43% of cases — confirming infants as the highest-risk group due to reduced α1-acid glycoprotein, immature CYP450, and low body weight; all full-recovery cases (20/21) received ILE within the first 30 minutes of LAST onset.
+Bupivacaine accounted for 14/21 cases (66.7%) (11 alone, 3 with lidocaine); patients aged <1 year comprised 43% of cases — infants were the most frequently reported group. ILE was started within 10 min in 11 of the 17 cases with known timing, but 4 recovered or were treated later than 30 min (2 at 30–60 min, 2 after 1 h).
 
 ILE dosing: bolus 1.5 mL/kg + infusion 0.25 mL/kg/min (20% emulsion), consistent with adult ASRA protocol; no pediatric-specific modification required, though weight-based precision is more critical at low body weights.
 
 ## 세줄요약
 
-소아 LAST 증례에서 ILE 치료 체계적 리뷰 (Medicine 2024; 21례, 2006–2022) — 완전회복 20/21 (95.2%); 유일한 사망은 발프로산 유발 카르니틴 결핍으로 뷰피바카인 (Bupivacaine) 심장독성 증폭 — ILE 실패가 아닌 독특한 대사 취약성.
+소아 LAST 증례에서 ILE 치료 체계적 리뷰 (Medicine 2024; 21례, PubMed·Scopus 2023년 3월까지) — 완전회복 20/21 (95.2%); 유일한 사망은 경막외 마취를 받은 6세 환아로, 발프로산 유발 카르니틴 결핍이 뷰피바카인 (Bupivacaine) 심장독성 증폭 — ILE 실패가 아닌 독특한 대사 취약성.
 
-뷰피바카인 14/21 (66.7%), 심정지 5/21 (23.8%), <1세 43% — 영아가 최고위험군 (α1-산성 당단백 감소, 미성숙 CYP450, 저체중); 완전회복 20례 전부 LAST 발현 30분 내 ILE 투여.
+뷰피바카인 14/21 (66.7%), <1세 약 43%로 영아 보고가 가장 많음; ILE 시작 시점이 확인된 17례 중 11례는 10분 미만이었고, 4례는 30분 이후(30–60분 2례, 1시간 초과 2례)에 투여.
 
 투여 프로토콜: 볼루스 1.5 mL/kg + 지속주입 0.25 mL/kg/min (20% 에멀전); 소아 특이적 프로토콜 변경 불필요, 다만 저체중에서 용량 정밀도가 더 중요.
 
@@ -54,38 +54,42 @@ ILE dosing: bolus 1.5 mL/kg + infusion 0.25 mL/kg/min (20% emulsion), consistent
 | Field | Detail |
 |---|---|
 | Study type | Systematic review (no meta-analysis; case-level analysis) |
-| Search period | 2006–2022 |
-| Databases | PubMed, EMBASE, Cochrane Library, Google Scholar |
-| Inclusion | Pediatric LAST cases (<18 years) treated with ILE; English language |
+| Search period | to March 2023 |
+| Databases | PubMed, Scopus |
+| Inclusion | Case reports of ILE for LAST in patients <19 years |
 | Cases included | 21 |
 | Exclusions | Cases without ILE, adults, duplicate publications |
-| Quality assessment | Modified CARE guidelines for case reports |
+| Evidence base | Case reports only (publication bias toward survivors) |
 
 ## Case Distribution
 
 ### By Agent
 | Local anesthetic | n | % |
 |---|---|---|
-| Bupivacaine | 14 | 66.7% |
-| Ropivacaine | 3 | 14.3% |
-| Lidocaine | 2 | 9.5% |
-| Levobupivacaine | 1 | 4.8% |
-| Multiple agents | 1 | 4.8% |
+| Bupivacaine (11 alone, 3 with lidocaine) | 14 | 66.7% |
+| Levobupivacaine | 2 | 9.5% |
+| Ropivacaine + lidocaine | 2 | 9.5% |
+| EMLA cream (lidocaine + prilocaine) | 2 | 9.5% |
+| Mepivacaine | 1 | 4.8% |
 
 ### By Age
 | Age group | n | % |
 |---|---|---|
 | <1 year (infants) | 9 | **42.9%** |
-| 1–5 years | 5 | 23.8% |
-| 6–12 years | 5 | 23.8% |
-| 13–17 years | 2 | 9.5% |
+| ≥1 year | 12 | 57.1% |
 
-### By LAST Severity
-| Presentation | n | % |
-|---|---|---|
-| Cardiac arrest | 5 | 23.8% |
-| Seizures ± arrhythmia | 11 | 52.4% |
-| CNS symptoms only | 5 | 23.8% |
+### By Presentation
+Arrhythmia (n=14), seizures (n=9), and hypoxia, apnea or respiratory depression (n=6); one patient could have several. LAST occurred awake in 52% (mainly seizures) and under general anesthesia in 48% (mainly arrhythmia).
+
+### Time from LAST to ILE
+| Interval | n |
+|---|---|
+| <5 min | 8 |
+| ≥5 to <10 min | 3 |
+| ≥10 to <30 min | 2 |
+| ≥30 min to ≤1 h | 2 |
+| >1 h | 2 |
+| Not reported | 4 |
 
 ### Outcomes
 | Outcome | n | % |
@@ -95,16 +99,16 @@ ILE dosing: bolus 1.5 mL/kg + infusion 0.25 mL/kg/min (20% emulsion), consistent
 
 ## The Single Death — Clinical Analysis
 
-**Patient**: Infant receiving bupivacaine for caudal block  
-**Unusual factor**: Receiving valproic acid for epilepsy → valproate inhibits carnitine reabsorption → **carnitine deficiency**
+**Patient**: 6-year-old (24 kg), epidural bupivacaine 12 mg (0.5 mg/kg, within the recommended dose)  
+**Unusual factor**: Valproic acid treatment → **carnitine deficiency**
 
 **Mechanism of amplified toxicity**:
 - Carnitine is essential for fatty acid transport into mitochondria for beta-oxidation
 - Carnitine deficiency impairs mitochondrial fatty acid metabolism
 - Bupivacaine's myocardial toxicity (mitochondrial Complex I inhibition) was compounded by the already-impaired mitochondrial energy production from carnitine deficiency
-- Standard ACLS + ILE could not rescue the combined mitochondrial failure
+- Resuscitation with ILE could not rescue the combined mitochondrial failure
 
-**Clinical lesson**: Patients receiving valproic acid should be screened for carnitine deficiency before major regional anesthesia with bupivacaine. This is NOT a contraindication to ILE — ILE was appropriate; the pre-existing metabolic vulnerability was the key variable.
+**Clinical lesson** (inference from one case): consider carnitine deficiency in children on valproic acid before bupivacaine regional anesthesia. This is NOT a contraindication to ILE — ILE was appropriate; the pre-existing metabolic vulnerability was the key variable.
 
 ## Pediatric LAST Risk Factors
 
@@ -123,19 +127,19 @@ ILE dosing: bolus 1.5 mL/kg + infusion 0.25 mL/kg/min (20% emulsion), consistent
 | Parameter | Detail |
 |---|---|
 | Emulsion | 20% lipid emulsion (Intralipid or equivalent) |
-| Bolus | **1.5 mL/kg** IV over 1 minute |
+| Bolus | **1.5 mL/kg** IV over 2–3 minutes |
 | Infusion | **0.25 mL/kg/min** for 30–60 minutes |
 | Re-bolus if collapse persists | Repeat bolus × 1–2 |
 | Maximum total | **10–12 mL/kg** (watch for lipid overload in infants) |
 | Key difference from adults | Lower absolute volumes; precision of syringe weight-based dosing critical |
 
-**Note**: No dose modification factor needed by age — the per-kg protocol scales appropriately. The critical issue is accurate weight-based calculation and prompt administration (<30 min from onset).
+**Note**: No dose modification factor needed by age — the per-kg protocol scales appropriately. The critical issue is accurate weight-based calculation and prompt administration.
 
 ## Clinical Insights
 
-1. **Speed matters**: All 20 full recoveries received ILE within 30 minutes of onset. This single data point is the strongest argument for pre-stocking ILE wherever regional anesthesia is performed on children — including dental offices performing IANB.
+1. **Speed matters**: About half of the cases (11/21) received ILE within 10 minutes. Recovery was also reported when it was given after 30 minutes, so the series does not define a time limit; early access is still the reason for pre-stocking ILE wherever regional anesthesia is performed on children — including dental offices performing IANB.
 
-2. **Bupivacaine disproportionate**: 66.7% of pediatric LAST cases involve bupivacaine despite it being far less commonly used in dentistry than lidocaine. This reflects bupivacaine's extreme cardiotoxicity, not frequency of use. Dental LAST cases are more likely to involve lidocaine (common dental agent) — but lidocaine LAST is also more recoverable without ILE.
+2. **Bupivacaine disproportionate**: 66.7% of pediatric LAST cases involve bupivacaine despite it being far less commonly used in dentistry than lidocaine. This may reflect its cardiotoxicity, its frequent use in pediatric regional anesthesia, or selective reporting. Dental LAST cases are more likely to involve lidocaine (common dental agent) — but lidocaine LAST is also more recoverable without ILE.
 
 3. **Infants are disproportionately affected**: 42.9% under 1 year — strongly supports weight-based dosing and conservative approach to regional blocks in infants.
 
