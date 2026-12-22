@@ -23,7 +23,7 @@ relations:
 
 100% overall implant survival; tilted posterior implants showed significantly higher MBL than axial anterior implants at all time points; by 3.5yr maxilla averaged 0.770 mm and mandible 0.713 mm; highest individual losses at 14DA and 24DA (disto-approximal of tilted maxillary implants); smoking/comorbidities amplified bone loss.
 
-Tilted implants carry a measurable MBL premium vs axial in All-on-Four, contradicting some SRs that pool underpowered studies; absolute values remain clinically acceptable with good hygiene, but disto-approximal surface of posterior maxillary implants is the highest-risk site.
+Tilted implants carry a measurable MBL premium vs axial in All-on-Four, in contrast to SRs that found no significant difference; absolute values remain clinically acceptable with good hygiene, but disto-approximal surface of posterior maxillary implants is the highest-risk site.
 
 ## 세줄요약
 
@@ -37,7 +37,7 @@ Tilted implants carry a measurable MBL premium vs axial in All-on-Four, contradi
 
 According to PubMed, this Szeged University retrospective study followed 36 patients (288 Nobel Biocare All-on-Four implants) for up to 42 months post-restoration. All-on-Four protocol was strictly followed: 2 axial anterior + 2 distally tilted posterior per jaw, immediate loading, provisional acrylic then definitive milled titanium framework. Individual implant-level OPT measurements using CLINIVIEW software, calibrated to implant dimensions.
 
-Key finding: **tilted implants had significantly greater MBL than axial implants at every time point** — contradicting the pooled SR literature (e.g., Durkan et al. meta-analysis: 0.34–1.14 mm axial vs 0.43–1.13 mm tilted, no significant difference). This discrepancy is likely because SRs include underpowered studies. In subgroup analyses, smoking and comorbidities produced significantly higher bone loss at specific positions (14MA, 24DA, 44DA), though patient-level pooled analysis was non-significant (insufficient n).
+Key finding: **tilted implants had significantly greater MBL than axial implants at every time point** — contradicting the pooled SR literature (e.g., Durkan et al. meta-analysis: 0.34–1.14 mm axial vs 0.43–1.13 mm tilted, no significant difference). The reason for the discrepancy is not established by this study. In subgroup analyses, smoking and comorbidities produced significantly higher bone loss at specific positions (14MA, 24DA, 44DA), though patient-level pooled analysis was non-significant (insufficient n).
 
 The bone loss kinetics followed a saturation pattern — rapid resorption in year 1, then flattening — consistent with other long-term implant studies.
 
