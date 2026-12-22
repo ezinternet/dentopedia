@@ -99,7 +99,7 @@ Oral hygiene education is most effective when repeated, personalized, and supple
 
 **효과 크기**:
 - O-R vs 수동: SMD −1.24 (치태), MD −0.32 (치은염 MGI 0-4)
-- 절대적 치태 감소: O-R이 수동보다 약 18% 더 많이 감소
+- 절대적 치태 감소: O-R이 수동보다 0–1 척도에서 0.18점 더 감소
 
 **하위 군 분석**:
 - **교정 환자**: 효과 가장 큼 (O-R이 교정기·호선 사이를 효과적으로 세정)
