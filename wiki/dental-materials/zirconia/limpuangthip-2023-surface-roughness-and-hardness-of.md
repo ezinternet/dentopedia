@@ -12,10 +12,6 @@ date: 2026-11-14
 tags: [zirconia, cad-cam, surface-roughness, polishing, multipurpose-polishing-kit, eve-diacera, lithium-disilicate, zls, chairside-polishing, vickers-hardness, sem, surface-morphology, occlusal-adjustment]
 text_path: /Users/oracleneo/llm-wiki/papers/limpuangthip-2023-surface-roughness-and-hardness-of.txt
 text_filename: limpuangthip-2023-surface-roughness-and-hardness-of.txt
-relations:
-  - target: dental-materials/zirconia/kheur-2022-a-comparative-study-on-simulated
-    type: related
-    note: Both study chairside grinding and polishing protocols for zirconia and other ceramics
 ---
 
 ## Three-line Summary
