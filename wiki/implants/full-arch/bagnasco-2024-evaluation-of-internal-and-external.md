@@ -13,13 +13,6 @@ pmcid: "PMC11789837"
 text_path: /Users/oracleneo/llm-wiki/papers/bagnasco-2024-evaluation-of-internal-and-external.txt
 text_filename: bagnasco-2024-evaluation-of-internal-and-external.txt
 tags: [immediate-loading, hexagon-connection, split-mouth, rct]
-relations:
-  - target: implants/full-arch/rapone-2026-italian-consensus-full-arch-grade
-    type: relates_to
-    note: "Italian consensus on full-arch; connection type as clinical decision factor"
-  - target: implants/full-arch/figueiredo-2025-all-on-four-overview-sr
-    type: relates_to
-    note: "All-on-4 overview SR; connection type relevant to prosthetic design"
 ---
 
 ## Three-line Summary
