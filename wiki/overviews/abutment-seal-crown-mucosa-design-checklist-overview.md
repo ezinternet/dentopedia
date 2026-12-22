@@ -51,10 +51,6 @@ relations:
     target: abutment-emergence-profile-peri-implant-tissue-overview
   - type: extends
     target: emergence-angle-threshold-context-dependence-overview
-  - type: reinforces
-    target: tajti-2024-less-marginal-bone-loss
-  - type: reinforces
-    target: abayov-2026-one-abutment-one-time-versus
   - type: refines
     target: puisys-2015-influence-mucosal-tissue-thickening-crestal-bone
 ---
