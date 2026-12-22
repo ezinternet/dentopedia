@@ -27,7 +27,7 @@ source: synthesis
 
 > [!summary] 한국어 핵심요약
 > - 핵심 명제: 좁은 치조제(narrow ridge)의 수평 골증대에서 치조제 분할·확장술(ridge split/expansion)은 협·설측 피질판을 길이방향으로 갈라 벌리는 한 가족의 술식으로, 공여부 없이 약 3.3–3.7 mm 폭 증가와 임플란트 생존율 약 98–99%를 신뢰성 있게 달성한다(치조제 분할술(Alveolar Ridge Split, ARS) SR+MA Lin 2023: 폭 +3.348 mm, 생존 98.1%).
-> - 세 가지 경쟁 술식의 골증대량 서열(Vorovenci 2024 SR+MA, 직접 비교): 골유도재생술(Guided Bone Regeneration, GBR) 4.04 mm > 치조제 분할술(Ridge Split, RS) 3.66 mm > 골밀도화 치조제확장(Osseodensification expansion, OD) 2.15 mm (ANOVA P=0.002), 단 생존율은 세 술식 모두 ~99%로 동등 → **선택 기준은 생존이 아니라 시작 골폭·필요 증대량·합병증·술자 숙련도**.
+> - 세 가지 경쟁 술식의 골증대량 서열(Vorovenci 2024 SR+MA, 단일군 통합 간 간접 비교): 골유도재생술(Guided Bone Regeneration, GBR) 4.04 mm > 치조제 분할술(Ridge Split, RS) 3.66 mm > 골밀도화 치조제확장(Osseodensification expansion, OD) 2.15 mm (ANOVA P=0.002), 단 생존율은 98–99.7%로 유의차 없음 → **선택 기준은 생존이 아니라 시작 골폭·필요 증대량·합병증·술자 숙련도**.
 > - 골폭 기반 결정: GBR 적응 ≥3 mm, RS 적응 2.5–3 mm로 RS가 가장 좁은 치조제(평균 3.43 mm)에 쓰이고, OD는 역설적으로 가장 넓은 치조제(4.37 mm)·저밀도골(D3–D4)에 쓰인다 — OD의 낮은 폭 증대는 진짜 narrow ridge가 아니라 저밀도골이 본 적응증이기 때문(Vorovenci 2024).
 > - 골이식 여부(횡적 치조제 확장술(Transverse Ridge Expansion, TRE) SR Abdallaoui 2025): ≥3 mm 치조제는 확장 단독으로 신뢰 가능, <3 mm 또는 장기 부피 보존이 목표일 때만 선택적 이식 — 이식의 추가 이득은 통계·임상적으로 미미(이식 4.5–6.1 mm vs 비이식 3.2–5.0 mm, 생존 동등).
 > - 단계 결정(Khanum 2024 SR+MA): 1단계(one-stage, 분할+동시식립)가 2단계(two-stage)보다 우수(통합 표준화평균차(Standardized Mean Difference, SMD) ~0.89, one-stage 유리) — 단 11편 전부 중–고 비뚤림위험·이질성 불량·출판편향 가능성으로 근거 강도는 낮음(low-certainty).
@@ -44,13 +44,13 @@ source: synthesis
 
 Hub synthesis of 11 wiki pages (4 SR+MA, 1 qualitative SR, 1 SR+MA on staging, 3 case series [2 classic + 1 modern miniplate-fixation], 1 in-vitro bench, 1 retrospective) on alveolar ridge split/expansion for horizontal augmentation of the narrow crest; ridge split reliably delivers ~3.3–3.7 mm width gain and ~98–99% implant survival without a donor site (Lin 2023 SR+MA).
 
-The bone-gain hierarchy vs alternatives is GBR 4.04 > RS 3.66 > OD 2.15 mm (Vorovenci 2024, P=0.002), but survival is technique-independent (~99%) across all three modalities, so selection hinges on starting crest width (RS for ≤3 mm, OD for low-density D3–D4), staging (one-stage favoured SMD ~0.89 but low-certainty, Khanum 2024; two-stage for dense mandible), grafting threshold (≥3 mm → expansion alone, <3 mm → selective graft, Abdallaoui 2025), and device (piezo/USG larger gain, MRE enables immediate placement, Manekar 2022).
+The bone-gain hierarchy vs alternatives is GBR 4.04 > RS 3.66 > OD 2.15 mm (Vorovenci 2024, P=0.002), but survival did not differ significantly (98–99.7%) across the three modalities, so selection hinges on starting crest width (RS for ≤3 mm, OD for low-density D3–D4), staging (one-stage favoured SMD ~0.89 but low-certainty, Khanum 2024; two-stage for dense mandible), grafting threshold (≥3 mm → expansion alone, <3 mm → selective graft, Abdallaoui 2025), and device (piezo/USG larger gain, MRE enables immediate placement, Manekar 2022).
 
 Buccal plate fracture (4–10%) and dehiscence are the main intraoperative risks, rising sharply when crest width is <3 mm; the primary clinical takeaway is that technique choice should be driven by bone width, density, arch, and operator skill — not by survival rate expectations, which converge at ~98–99% regardless of method.
 
 ## 세줄요약
 
-11개 위키 페이지 종합 — 치조제 분할·확장술(Alveolar Ridge Split, ARS/RS)은 공여부 없이 폭 +3.3–3.7 mm·생존율 ~98–99%를 신뢰성 있게 달성하며(Lin 2023 SR+MA), 대안 대비 골증대량 서열은 골유도재생술(GBR) 4.04 > 치조제 분할술(RS) 3.66 > 골밀도화(OD) 2.15 mm이나(Vorovenci 2024, P=0.002) 생존율은 세 술식 모두 ~99%로 동등하다.
+11개 위키 페이지 종합 — 치조제 분할·확장술(Alveolar Ridge Split, ARS/RS)은 공여부 없이 폭 +3.3–3.7 mm·생존율 ~98–99%를 신뢰성 있게 달성하며(Lin 2023 SR+MA), 대안 대비 골증대량 서열은 골유도재생술(GBR) 4.04 > 치조제 분할술(RS) 3.66 > 골밀도화(OD) 2.15 mm이나(Vorovenci 2024, P=0.002) 생존율은 98–99.7%로 유의차가 없다.
 
 술식 선택 기준: 시작 골폭(가장 좁으면 RS, 저밀도골 D3–D4이면 OD), 단계(1단계 SMD ~0.89로 우세하나 근거 낮음, 하악 치밀골은 2단계·지연식립), 이식 여부(≥3 mm 단독, <3 mm 선택적 이식, Abdallaoui 2025), 기구(피에조 폭 증대 큼, 전동확장기(MRE) 즉시식립 적합, Manekar 2022).
 
@@ -60,7 +60,7 @@ Buccal plate fracture (4–10%) and dehiscence are the main intraoperative risks
 
 ## Summary
 
-This overview maps the decision space for **alveolar ridge split / expansion (RS)** — a family of techniques that longitudinally section a horizontally deficient alveolar crest and separate the buccal and lingual/palatal cortical plates to create width for an implant, without harvesting a donor block. The lineage runs from the classic chisel **split-crest** with deliberate greenstick fracture (Simion 1992) and its de-risked **staged mandibular** variant (Enislidis 2006), through modern **piezoelectric/motorized device** execution (Manekar 2022), to **osseodensification-assisted** expansion (Guner 2025, Chen 2022). Four quantitative syntheses anchor the numbers: a pooled estimate of RS itself (Lin 2023), a head-to-head ranking against GBR and OD (Vorovenci 2024), a narrow-ridge pooling of expansion/compaction/densification (López-Valverde 2025), and a graft-vs-no-graft threshold review (Abdallaoui 2025). One SR+MA addresses the staging question directly (Khanum 2024).
+This overview maps the decision space for **alveolar ridge split / expansion (RS)** — a family of techniques that longitudinally section a horizontally deficient alveolar crest and separate the buccal and lingual/palatal cortical plates to create width for an implant, without harvesting a donor block. The lineage runs from the classic chisel **split-crest** with deliberate greenstick fracture (Simion 1992) and its de-risked **staged mandibular** variant (Enislidis 2006), through modern **piezoelectric/motorized device** execution (Manekar 2022), to **osseodensification-assisted** expansion (Guner 2025, Chen 2022). Four quantitative syntheses anchor the numbers: a pooled estimate of RS itself (Lin 2023), an indirect pooled ranking against GBR and OD (Vorovenci 2024), a narrow-ridge pooling of expansion/compaction/densification (López-Valverde 2025), and a graft-vs-no-graft threshold review (Abdallaoui 2025). One SR+MA addresses the staging question directly (Khanum 2024).
 
 Five clinical questions structure the page:
 
@@ -91,7 +91,7 @@ These numbers establish RS as a legitimate, donor-site-free horizontal augmentat
 
 ## 2. Split vs GBR vs OD — the modality decision
 
-The decisive head-to-head is Vorovenci 2024, the first SR+MA to pool osseodensification ridge expansion alongside GBR and RS (17 meta-analyzed studies → 21 groups; 336 patients / 665 implants). The bone-gain ranking is unambiguous, but its interpretation depends entirely on the *starting ridge width each modality is applied to*.
+The main cross-technique comparison (pooled single arms, so indirect) is Vorovenci 2024, the first SR+MA to pool osseodensification ridge expansion alongside GBR and RS (17 meta-analyzed studies → 21 groups; 336 patients / 665 implants). The bone-gain ranking is unambiguous, but its interpretation depends entirely on the *starting ridge width each modality is applied to*.
 
 | Technique | Mean horizontal gain (95% CI) | Initial ridge width | Survival | Min-width indication |
 |---|---|---|---|---|
@@ -102,8 +102,8 @@ The decisive head-to-head is Vorovenci 2024, the first SR+MA to pool osseodensif
 Key reads (Vorovenci 2024):
 
 - Bone-gain ANOVA **P=0.002**. GBR vs OD P=0.001; RS vs OD P=0.004; but **GBR vs RS P=0.09 (NS, they overlap)**.
-- **Survival is technique-independent (~99% all three)** — so the decision moves onto gain need, width, complications, and skill, *not* survival.
-- OD's lower gain (2.15 mm) is an artifact of indication: OD is applied to the *widest* crests (4.37 mm) because its real indication is **low-density bone**, not the truly narrow ridge. RS is the modality for the **thinnest** crests (3.43 mm).
+- **Survival did not differ significantly (GBR 99.7%, RS 98.7%, OD 98%)** — so the decision moves onto gain need, width, complications, and skill, *not* survival.
+- OD's lower gain (2.15 mm) is at least partly confounded by indication: OD is applied to the *widest* crests (4.37 mm) because its real indication is **low-density bone**, not the truly narrow ridge. RS is the modality for the **thinnest** crests (3.43 mm).
 - Graft moderator (P<0.001): autologous/mix 4.98 mm > synthetic 3.69 > xenogeneic 3.18 > allogeneic 2.73 > no-graft 2.47 mm.
 
 López-Valverde 2025 pools expansion + compaction + densification together for the narrow (≤2.5 mm) crest and finds all three favour the experimental group for **bone density** (SMD −0.71, p=0.002, homogeneous/trustworthy), **crestal expansion** (SMD −1.12, p=0.04, but I²≥75%), and **ISQ** (SMD −8.88, p=0.0005, but I²=96%) — with the honest caveat that the bone-density signal is homogeneous but rests on 2 studies; CE and ISQ are fragile (high heterogeneity + publication bias). It also flags the **clinical-vs-preclinical contradiction**: clinical pooling favours densification, yet animal models show no BIC/osseointegration gain, and Rizk 2024 (cited) attributed 3 implant failures to *over*-densifying a narrow crest (reduced blood supply, heat) and recommended GBR/blocks/crestal split first when feasible; the review authors' own conclusion is favourable pending better studies.
@@ -193,7 +193,7 @@ Piezosurgery is the recurring complication-reducer (Abdallaoui 2025 ranks it as 
 ## Related Papers
 
 - [[bone-regeneration/lin-2023-alveolar-ridge-split-implants-sr-ma]] — RS 단독 pooled estimate (폭 +3.348 mm, 생존 98.1%); 신뢰성·상악>하악 난이도 gradient의 근거
-- [[bone-regeneration/vorovenci-2024-horizontal-ridge-augmentation-od-gbr-ridge-split-sr-ma]] — GBR>RS>OD 골증대 서열(P=0.002), 생존 동등(~99%) — modality 선택의 핵심 표
+- [[bone-regeneration/vorovenci-2024-horizontal-ridge-augmentation-od-gbr-ridge-split-sr-ma]] — GBR>RS>OD 골증대 서열(P=0.002), 생존 유의차 없음(98–99.7%) — modality 선택의 핵심 표
 - [[bone-regeneration/khanum-2024-one-stage-vs-two-stage-ridge-splitting-sr-ma]] — 1단계 vs 2단계 직접 비교(SMD ~0.89 one-stage 우세, low-certainty)
 - [[bone-regeneration/abdallaoui-2025-transverse-ridge-expansion-bone-grafting-sr]] — 이식 여부 width threshold(≥3 mm 단독 / <3 mm 선택적), 합병증율
 - [[bone-regeneration/azadi-2025-bone-expansion-horizontal-ridge-augmentation-sr-ma]] — 이식재 미사용 골확장 단독: 생존 100%, 합병증 0%, 폭 +1.55mm
