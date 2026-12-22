@@ -11,7 +11,7 @@ source_collection: external
 
 ## Why Ingested
 
-The wiki's clindamycin-vs-implant-failure signal currently rests on [[wiki/drug/antibiotics/salgado-peralvo-2021-penicillin-allergy-risk-factor-early-implant-failure]] — a systematic review *without* meta-analysis — and the 2026-09-02 surveillance overview [[wiki/overviews/penicillin-allergy-dental-antibiotic-overview]] explicitly flags a living inconsistency: several held pages still name clindamycin as the first-line penicillin-allergy substitute ([[wiki/drug/antibiotics/torof-2023-antibiotic-dental-implant-procedures-sr-ma]]). This 2023 SR+MA is the first quantitative pooling of that exact comparison (10,853 implants; OR 3.30, 95% CI 2.58–4.22) and pairs the failure signal with an actionable, risk-stratified penicillin-allergy delabeling protocol for implant patients.
+The wiki's clindamycin-vs-implant-failure signal currently rests on [[wiki/drug/antibiotics/salgado-peralvo-2021-penicillin-allergy-risk-factor-early-implant-failure]] — a systematic review *without* meta-analysis — and the 2026-09-02 surveillance overview [[wiki/overviews/penicillin-allergy-dental-antibiotic-overview]] explicitly flags a living inconsistency: several held pages still name clindamycin as the penicillin-allergy substitute ([[wiki/drug/antibiotics/mohammadpour-2025-antibiotic-prophylaxis-oral-surgery-sr]]). This 2023 SR+MA is the first quantitative pooling of that exact comparison (10,853 implants; OR 3.30, 95% CI 2.58–4.22) and pairs the failure signal with an actionable, risk-stratified penicillin-allergy delabeling protocol for implant patients.
 
 ## Three-line Summary
 
