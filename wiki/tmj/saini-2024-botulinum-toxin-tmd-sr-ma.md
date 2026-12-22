@@ -61,7 +61,7 @@ Saini and colleagues pooled placebo-controlled trials of BTX for TMD. Their meta
 
 ## Related Papers
 
-- [[tmj/zhu-2020-btx-painful-tmd-sr-ma]] — SR+MA published the same year (May 2024; 20 RCTs, 6 pooled) that found less pain than placebo at 4 and 24 weeks; opposite conclusion, unresolved
+- [[tmj/zhu-2020-btx-painful-tmd-sr-ma]] — SR+MA published the same year (May 2024; 20 RCTs, 6 pooled) with the opposite written conclusion. Three of the four trials pooled here are also in its six, and the one-month estimates are nearly identical (−1.71 vs −1.78), so the disagreement is mainly in interpretation; see the comparison table on that page
 - [[botulinum-toxin/desantana-2026-botulinum-toxin-type-myogenous-temporomandibular]] — RCT-only SR, no consistent superiority over saline; same direction
 - [[tmj/ma-2026-comparison-ranking-interventions-tmd]] — NMA, BTX interval crosses the null; same direction
 - [[tmj/bmj-2023-tmd-chronic-pain-management-guideline]] — conditional recommendation against botulinum toxin for chronic TMD pain; same direction
