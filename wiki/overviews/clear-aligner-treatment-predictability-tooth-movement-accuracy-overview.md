@@ -12,12 +12,6 @@ pdf_filename: N/A
 source_collection: synthesis
 tags: [clear-aligner, predictability, tooth-movement-accuracy, rotation, intrusion, refinement, compliance, wear-time, invisalign, eon-aligner, over-correction, vertical-movement, overview]
 relations:
-  - type: synthesizes
-    target: nogueira-matos-2026-refinement-factors-clear-aligner-sr
-  - type: synthesizes
-    target: albaqshi-2025-invisalign-predictability-factors-compliance-sr
-  - type: synthesizes
-    target: algarni-2026-treatment-predictability-two-clear-aligner
   - type: extends
     target: clear-aligner-indications-limitations
   - type: complements
