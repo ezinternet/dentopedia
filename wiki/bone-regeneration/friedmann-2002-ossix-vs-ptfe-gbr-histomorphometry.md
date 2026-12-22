@@ -21,13 +21,6 @@ tags:
   - DBBM
   - RCT
   - landmark
-relations:
-  - type: superseded-by
-    target: friedmann-2011-rct-cross-linked-vs-non-crosslinked-lateral-augmentation
-  - type: platform-origin-for
-    target: smidt-2019-ossix-volumax-lateral-ridge-augmentation
-  - type: platform-origin-for
-    target: canullo-2023-ossix-bone-transcrestal-sinus-augmentation
 ---
 
 ## Three-line Summary
@@ -97,3 +90,7 @@ Note: Sandu Pitaru (Datum Dental co-founder, Ossix developer) is co-author of th
 - **Cook 2012** ([[cook-2012-ridge-preservation-glymatrix-rct]]): Protocol 2 (GLYMATRIX sponge + Ossix Plus) eliminates DBBM remnants in socket preservation
 - **Ossix Volumax** ([[smidt-2019-ossix-volumax-lateral-ridge-augmentation]]): thick scaffold descendant of this platform
 - **Baggio 2025** ([[baggio-2025-ossix-plus-vs-biogide-rat-calvaria-gbr]]): preclinical mechanism that explains 2002 histologic results (barrier durability, M2 polarization)
+
+## Related Papers
+
+- [[sinus-lift/transcrestal/canullo-2023-ossix-bone-transcrestal-sinus-augmentation]]
