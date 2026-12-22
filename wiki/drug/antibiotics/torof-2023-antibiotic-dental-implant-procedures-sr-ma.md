@@ -11,45 +11,59 @@ evidence_level: sr+ma
 pdf_path: /Users/oracleneo/llm-wiki/papers/torof-2023-antibiotic-dental-implant-procedures-sr-ma.pdf
 pdf_filename: torof-2023-antibiotic-dental-implant-procedures-sr-ma.pdf
 source_collection: external
-tags: [antibiotic-prophylaxis, dental-implant, DIP, amoxicillin, preoperative, SR-MA, PRISMA]
+tags: [antibiotic-prophylaxis, dental-implant, DIP, amoxicillin, implant-failure, NNT, SR-MA, PRISMA]
 ---
+
+> [!warning] Correction (2026-12-22)
+> Re-read against the full text. Earlier versions presented this paper as the basis for "single preoperative amoxicillin 2 g is standard, postoperative courses add nothing, clindamycin 600 mg if allergic". The pooled analysis covers any antibiotic at any timing, does not compare regimens, and the authors advise against routine use. Clindamycin 600 mg appears only as the allergy substitute inside one included trial (Kashani 2019).
 
 ## Three-line Summary
 
-PRISMA-P/PROSPERO-registered SR+MA (Wolverhampton; Medicina 2023) of RCT-level evidence on antibiotic use for dental implant placement (DIP), evaluating preoperative versus postoperative antibiotic regimens.
+PRISMA-P/PROSPERO-registered SR+MA of 12 RCTs (Univ. Wolverhampton; Medicina 2023; search to January 2022) comparing any antibiotic regimen with placebo or no antibiotic for dental implant placement.
 
-Single preoperative oral amoxicillin 2 g reduces early implant failure; postoperative antibiotic continuation provides no incremental benefit; penicillin-allergic alternative is clindamycin 600 mg single dose.
+Antibiotics reduced implant failure (by implant RR 0.31, 95% CI 0.20–0.48, 23/1,930 vs 68/1,566, NNT 32; by patient RR 0.34, 95% CI 0.22–0.52, NNT 14) but not postoperative complications (RR 1.01, 95% CI 0.61–1.70).
 
-Routine 5–7 day postoperative antibiotic courses after implant placement are not evidence-based; most data derive from simple single-implant cases with limited representation of sinus lift, large GBR, or immediate implant in infected sockets.
+The authors still conclude that routine prophylaxis is not justified, and that amoxicillin 2 g, although the most often suggested drug, has insufficient evidence to be recommended as a specific dose; results apply to healthy patients having straightforward surgery.
 
 ## 세줄요약
 
-PRISMA-P/PROSPERO 등록 SR+MA(Wolverhampton; Medicina 2023): 임플란트 식립(Dental Implant Placement, DIP) 항생제 예방의 술전 vs 술후 요법 RCT 근거 평가.
+임플란트 식립 시 항생제(약제·시기 무관)와 위약·무투여를 비교한 RCT 12편의 체계적 문헌고찰·메타분석 (Systematic Review and Meta-Analysis, SR+MA; PROSPERO 등록, Medicina 2023).
 
-술전 단일 amoxicillin 2g → 초기 임플란트 실패 감소; 술후 항생제 연장은 추가 이득 없음; 페니실린 알레르기 대안은 clindamycin 600mg 단일 투여.
+항생제는 임플란트 실패를 줄였으나 (임플란트 기준 RR 0.31, 95% CI 0.20–0.48, 최소치료환자수 (Number Needed to Treat, NNT) 32; 환자 기준 RR 0.34, NNT 14) 술후 합병증은 줄이지 못했다 (RR 1.01, 95% CI 0.61–1.70).
 
-임플란트 식립 후 통상적 5–7일 항생제 처방은 근거 없음; 대부분의 데이터가 단순 단일 임플란트 사례에서 도출되어 상악동거상술·대규모 GBR·감염 소켓 즉시식립은 근거 부족.
+그럼에도 저자 결론은 일상적 예방 투여를 정당화하기에 효과가 부족하다는 것이고, 가장 많이 제안된 아목시실린 2 g도 특정 용량으로 권고할 근거는 불충분하다고 했다; 대상은 건강한 환자의 단순 식립.
 
 ## Summary
-SR+MA of RCT-level evidence on antibiotic use for dental implant placement (DIP). Supports the now-standard recommendation: a single preoperative oral amoxicillin 2g dose reduces early implant failure. Postoperative antibiotic continuation does not add benefit and increases AMR exposure.
+The review pooled antibiotic versus no antibiotic, regardless of drug, dose or timing. Implant failure was about two-thirds lower with antibiotics, with no heterogeneity, while complications and adverse events did not differ. The authors treated an NNT above 5 as too weak to justify routine use and recommend assessment pathways based on patient risk. Their conclusion is therefore more restrictive than their pooled failure estimate alone might suggest; readers applying a different NNT threshold could reach another view (compare [[drug/antibiotics/esposito-2026-antibiotics-implant-placement-cochrane-pub5]]).
 
 ## Key Contributions
-- Confirms single preoperative dose as the standard implant prophylaxis regimen.
-- Demonstrates that postoperative course offers no incremental benefit — directly contradicts widespread 7-day post-op courses.
+- Reports NNT and NNH alongside the pooled risk ratios
+- Separates implant failure (reduced) from postoperative complications (not reduced)
+- Argues for risk-based rather than routine prophylaxis
 
 ## Methodology
-PRISMA-P-compliant SR+MA; PROSPERO registered; RCTs of antibiotic use in dental implant placement.
+PRISMA-P SR of RCTs, PROSPERO CRD42021269522; PubMed, Science Direct, Cochrane; search completed January 2022; 12 RCTs, most at low risk of bias. Mantel-Haenszel fixed-effect RR.
 
 ## Results
-[확인] Preoperative single-dose amoxicillin 2g → reduced early implant failure. Postoperative continuation NS for incremental benefit. Penicillin allergy alternative: clindamycin 600mg single dose.
+
+| Outcome | Antibiotic vs placebo/none | NNT / NNH |
+|---|---|---|
+| Implant failure, by implant (8 studies) | RR 0.31 (95% CI 0.20–0.48), p<0.001, I² 0% | NNT 32 |
+| Implant failure, by patient (6 studies) | RR 0.34 (95% CI 0.22–0.52), p<0.001 | NNT 14 |
+| Postoperative complications (5 studies) | RR 1.01 (95% CI 0.61–1.70), p=0.96 | NNT 2,523 |
+| Adverse events | NS (p=0.63) | NNH 528 |
+
+- Six of the 12 trials reported a significant benefit and six did not.
+- **Postoperative extension was not pooled.** One included RCT (Durand 2021) found that adding amoxicillin 500 mg three times daily for 7 days to a single 2 g preoperative dose gave no benefit in straightforward cases; Caiazzo 2011 found no significant differences between regimens.
+- **Dose**: amoxicillin 2 g was the most commonly suggested, but the authors state the evidence is insufficient to recommend it specifically.
 
 ## Limitations
-- RCT heterogeneity (dose, duration, class)
-- Most data from simple single-implant cases; sinus lift / large GBR / immediate implant in fresh sockets less represented
-- Long-term (>1y) implant outcome data limited
+- Few well-designed RCTs; publication bias could not be assessed
+- Applies to systemically and periodontally healthy patients having straightforward surgery; complex or medically compromised patients are not covered
+- Section headings describe failure as "not prevented" although the pooled RR is significant — the wording follows the authors' NNT threshold
 
 ## Clinical Implication
-For Korean dental practice — single preoperative amoxicillin 2g 1 hour before implant placement is the well-supported default. Routine postoperative 5-7 day antibiotic courses are not evidence-based and should be reserved for specific indications (complex grafting, immunocompromised, infected site management).
+This paper does not establish a standard regimen. It supports two statements: antibiotics lower implant failure on average, and the authors do not consider that enough for routine use in healthy patients. For the single-dose recommendation cite the Cochrane update ([[drug/antibiotics/esposito-2026-antibiotics-implant-placement-cochrane-pub5]]) or the SEI consensus ([[drug/antibiotics/salgado-peralvo-2022-consensus-preventive-antibiotic-therapy-dental-implant]]) instead.
 
 ## Related Papers
 - [[drug/mronj/vidovic-juras-2024-antibiotic-prophylaxis-dental-procedures]] — prophylaxis review.
