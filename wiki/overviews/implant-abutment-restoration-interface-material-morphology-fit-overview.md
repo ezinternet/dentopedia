@@ -22,6 +22,7 @@ source_wiki:
   - wiki/implants/soft-tissue/tiskratok-2026-tooth-colored-abutment-peri-implant-soft-tissue-sr.md
   - wiki/prosthetic-materials/abutment-screw/hjerppe-2026-ti-base-custom-abutment-monolithic-zirconia-rct.md
   - wiki/implants/soft-tissue/linkevicius-2015-effect-zirconia-titanium-abutment-material.md
+  - wiki/prosthetic-materials/harimkar-2025-zirconia-peek-marginal-fit-cad-cam.md
 relations:
   - type: extends
     target: abutment-emergence-profile-peri-implant-tissue-overview
@@ -106,6 +107,12 @@ Narrative synthesis (no new pooling). Base: 2 umbrella reviews (Davoudi, Dudley)
 3. **Emergence profile** — do not over-invest in concave-vs-straight tuning; avoid convex over-contour; invest instead in KM ≥2 mm and soft-tissue thickness (FGG width / CTG thickness).
 4. **Crown fit** — crown type/material/CAD-CAM-vs-conventional are interchangeable for marginal gap; distrust cross-study fit comparisons that mix impression-replica and microscopy methods.
 5. **Field trends** — zirconia/digital prominence signals open questions and thin long-term data, not settled superiority.
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[prosthetic-materials/harimkar-2025-zirconia-peek-marginal-fit-cad-cam]] [sr+ma] — meta-analysis of in-vitro studies: marginal gaps of milled zirconia (17–60 µm) and PEEK (30–108 µm) copings did not differ significantly when pooled (p=0.12, I²=95%), and both met the <120 µm threshold.
 
 ## Related Papers
 
