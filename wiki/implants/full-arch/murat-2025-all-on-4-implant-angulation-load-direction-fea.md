@@ -25,7 +25,7 @@ FEA combined with Response Surface Methodology (RSM, 15 configurations) on an Al
 
 Frontal (buccolingual) load angle was the dominant cortical stress factor (29.8%, p=0.003); implant angulation was second (27.0%, p=0.005); minimum stress was 95.75 MPa (15° tilt + 45° oblique load) vs maximum 265.72 MPa (45° tilt + 90° BL load); model R²=93.39%.
 
-Occlusal load direction matters more than implant tilt — minimizing lateral (BL) forces via occlusal scheme optimization reduces cortical stress more than reducing tilt alone; 15° distal tilt is biomechanically optimal within the 15–45° range tested.
+Frontal load direction and implant tilt contribute about equally (29.8% vs 27.0%), so both occlusal scheme and tilt matter; 15° distal tilt is biomechanically optimal within the 15–45° range tested.
 
 ## 세줄요약
 
@@ -33,13 +33,13 @@ FEA + 반응표면 방법론 (Response Surface Methodology, RSM, 15 구성) — 
 
 전두면 (협설, Buccolingual) 하중각이 최대 영향 인자 (29.8%, p=0.003); 임플란트 각도 2위 (27.0%, p=0.005); 최소 응력 95.75 MPa (15° 경사 + 45° 사선 하중) vs 최대 265.72 MPa (45° + 90° 전두면 하중); 모델 R²=93.39%.
 
-임플란트 경사보다 교합 하중 방향이 더 중요 — 교합 설계(교두 경사 감소·수평 상호 보호·양측 균형 교합)로 협설 측방력 최소화가 경사각 감소보다 피질골 응력 감소에 더 효과적; 15° 경사가 시험 범위(15–45°) 내 최적.
+협설 하중 방향과 임플란트 경사의 기여도는 비슷(29.8% vs 27.0%) — 교합 설계와 경사각을 함께 관리; 15° 경사가 시험 범위(15–45°) 내 최적.
 
 ## Summary
 
 This study integrates FEA with Response Surface Methodology (RSM) to simultaneously optimize two independent variables — distal implant angulation and occlusal load direction — and predict their combined effect on cortical bone stress in All-on-4 prostheses. It is the first study to quantify the relative contribution of each factor via ANOVA.
 
-**Key discovery**: The occlusal load direction in the frontal (buccolingual) plane is actually MORE influential than the implant angulation itself. This means that even with a tilted implant, optimizing the occlusal scheme (cusp inclination, horizontal stops) may reduce cortical stress more effectively than trying to minimize tilt alone.
+**Key discovery**: The occlusal load direction in the frontal (buccolingual) plane is at least as influential as the implant angulation (29.8% vs 27.0%). This means that even with a tilted implant, optimizing the occlusal scheme (cusp inclination, horizontal stops) may reduce cortical stress; the study did not test occlusal schemes.
 
 ## Key Contributions
 
@@ -76,7 +76,7 @@ This study integrates FEA with Response Surface Methodology (RSM) to simultaneou
 | X2 × X3 interaction | 14.65% | 0.012 |
 | X2 (sagittal AP angle) | Not significant | 0.681 |
 
-- Peak implant neck strain: 3,654–3,940 µɛ (approaches pathological remodeling threshold)
+- Peak implant neck strain: 3,654–3,940 µɛ (approaches or exceeds the pathological remodeling threshold)
 - Cortical bone absorbs most stress; trabecular bone buffers (lower, stable stress)
 - 15° implant tilt consistently lowest cortical stress across multiple load scenarios
 
@@ -84,7 +84,7 @@ This study integrates FEA with Response Surface Methodology (RSM) to simultaneou
 
 1. **Minimize distal implant tilt** toward 15° where bone allows (less tilt = less cortical stress)
 2. **Control occlusal load direction** — BL (lateral) forces are more damaging than AP forces
-   - Reduce cusp steepness, increase horizontal overlap, use bilateral balanced occlusion in All-on-4
+   - Reduce cusp steepness, increase horizontal overlap, consider balanced occlusal contacts in All-on-4 (page inference; the paper suggests only cusp inclination and load direction)
 3. **Combination matters**: a 45° tilt with favorable (45°) load direction can outperform 30° tilt with unfavorable (90°) BL loading
 4. **No single optimal angle** — individualize based on anatomy AND expected occlusal loading pattern
 
