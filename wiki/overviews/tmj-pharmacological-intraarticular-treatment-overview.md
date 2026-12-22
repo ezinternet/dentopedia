@@ -167,6 +167,8 @@ i-PRF는 현재 위계에서 PRP 다음 또는 동급의 유망한 보조 선택
 | 통증 (VAS) | **상충**: Zhu 위약보다 우수, Saini 1·3·6개월 비유의 | 근막통증 (Zhu) | 미보고 (Saini) | Saini 통합은 4편뿐 |
 | MMO | **유의차 없음** | — | — | 관절 역학에 작용 안 함 |
 
+**[2026-12-23] 두 메타분석의 상충은 대부분 해석 차이다**: Saini가 통증에 통합한 4편 중 3편이 Zhu의 6편에도 들어 있고, 1개월 추정치는 −1.71 vs −1.78로 거의 같다. Saini는 0을 포함하지 않는 신뢰구간을 비유의로 서술했다. 실제 차이는 6개월(−1.33 vs −2.07)에 있다. 서로 독립된 찬반 근거가 아니라 작고 이질적인 하나의 근거로 읽는다. [확인]
+
 **임상 적용 원칙**:
 - **[2026-12-16] RCT 전용 SR의 하향**: [[botulinum-toxin/desantana-2026-botulinum-toxin-type-myogenous-temporomandibular]] (10 RCT, 2025-12까지, 통합 부적절 판정) — 위약 대조 시험에서 BoNT-A는 식염수보다 일관되게 낫지 않았고, 불응성 근막통 시험에서만 약 50% 통증 감소·압통역치 상승; 효과 8–24주(정점 8–16주), 총 40–100 U에서 용량-반응 없음, 이상반응은 대체로 경미·일과성. Saini 2024의 비유의 결론과 같은 방향이다.
 - BTX-A는 물리치료 **불응 후 escalation** — 1차가 아님, 그리고 **선택된 불응 환자 한정** (de Melo 2020: BTX = 도수치료 동등, 우월하지 않음; De Santana 2026)
@@ -276,7 +278,7 @@ TMD 진단
 - [[tmj/al-hamed-2026-pharmacological-intraarticular-tmd-nma]] — 관절내형 약물치료 최대 NMA (23 RCT); 이 오버뷰의 §3 핵심 근거
 - [[tmj/haggman-henrikson-2017-pharmacological-orofacial-pain-sr-ma]] — SBU NMA; TMD-근육(시클로벤자프린)·BMS(클로나제팜) 성분 여전히 유효; TMD-관절은 al-hamed-2026으로 superseded
 - [[tmj/saini-2024-botulinum-toxin-tmd-sr-ma]] — BTX-A TMD SR+MA, 위약보다 낫지 않음 (Zhu 2020 (출판 2024)과 상반)
-- [[tmj/zhu-2020-btx-painful-tmd-sr-ma]] — BTX-A SR+MA, 4·24주 통증 감소 (실제 출판 2024; Saini 2024와 상충, 미해결)
+- [[tmj/zhu-2020-btx-painful-tmd-sr-ma]] — BTX-A SR+MA, 4·24주 통증 감소 (실제 출판 2024). Saini 2024와 통합 시험 3편을 공유하고 1개월 추정치도 거의 같다(−1.78 vs −1.71)
 - [[tmj/zhang-2024-arthrocentesis-injectable-agent-tmd-sr]] — 관절강세척 보조 주사제 순위 NMA (§4)
 - [[tmj/bader-alzamanan-2026-arthrocentesis-iprf-tmd-meta-tsa]] — i-PRF TSA 확인 SR+MA (§5)
 - [[tmj/valenzuela-fuenzalida-2026-arthrocentesis-vs-other-modalities-tmd-sr-ma]] — 관절강세척 단독 우월성 미입증 (§5)
