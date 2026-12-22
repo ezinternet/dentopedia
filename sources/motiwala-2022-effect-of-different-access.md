@@ -56,8 +56,8 @@ Clinical bottom line: in vitro evidence supports conservative access cavity desi
 |---|---|---|---|
 | Intact teeth (reference) | 0 [baseline] | 85.4% | Ranked 1st (highest fracture resistance) |
 | Conservative endodontic cavities (CEC) | −365.59 [−759.02, 27.83] | 51.4% | Ranked 2nd; 95% CI crosses zero (not significant) |
-| Truss access cavities | −548.78 [−918.29, −179.27] | 40.2% | Ranked 3rd |
-| Traditional endodontic cavities (TEC) | −927.52 [−1304.80, −550.24] | 15.3% | Ranked 4th (greatest compromise); CI excludes zero (significant) |
+| Truss access cavities | not in held abstract | — | — |
+| Traditional endodontic cavities (TEC) | −927.52 [−1304.80, −550.24] | not in abstract | Least favourable (greatest compromise); CI excludes zero (significant) |
 | Ninja cavities | —not enough data— | — | Insufficient studies for NMA |
 
 **Key Magnitudes**: 
