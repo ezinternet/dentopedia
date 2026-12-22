@@ -19,19 +19,19 @@ text_filename: di-spirito-2023-clear-aligner-periodontal-umbrella-review.txt
 
 ## Three-line Summary
 
-Umbrella review (systematic review of 4 SRs with meta-analyses, 2,042 patients, clear aligners n=978 vs fixed appliances n=1,064) assessing the impact on five periodontal parameters: plaque index (PI), gingival index (GI), BOP/SBI, PPD, and gingival recession.
+Umbrella review of 4 SRs with meta-analyses (2,042 patients; clear aligners n=978 vs fixed appliances n=1,064) assessing five periodontal parameters (PI, GI, BOP/SBI, PPD, gingival recession) across short-, mid-, and long-term follow-up.
 
-Clear aligners showed statistically better PI, GI, SBI, and PPD at short- and mid-term follow-up (MD −0.14 to −1.10 for indices; MD −0.26 to −0.93 for PPD); gingival recession was stable with aligners vs significant increase with fixed at 3 months; long-term differences were non-significant.
+Clear aligners showed statistically better plaque index (MD −0.35 to −1.10), gingival index, sulcus bleeding index, and PPD (MD −0.26 to −0.42) at short/mid-term; gingival recession was stable with aligners vs significant increase with fixed at 3 months; at ≥12 months PI and GI no longer differed, but PPD still favored aligners (MD −0.45 to −0.93).
 
-Authors concluded periodontal effects are "comparable" between the two modalities; short-term statistical advantages for clear aligners are "practically negligible in a clinical setting" (all <1 mm or <1 index point); evidence quality: 1 high, 1 moderate, 2 low quality SRs included.
+Periodontal effects of both modalities are "comparable" — statistical short-term advantages of clear aligners are clinically negligible (<1 mm PPD; <1 index point); 1 of 4 included SRs was high quality, 2 were low quality.
 
 ## 세줄요약
 
-Umbrella review(4편 SR+MA 통합, 2,042명; 투명교정 978명 vs 고정식 1,064명): 치태지수(PI)·치은지수(GI)·출혈지수(BOP/SBI)·치주낭깊이(PPD)·치은퇴축 5개 지표 비교.
+Umbrella review(4편 SR+MA, 2,042명): 투명교정 978명 vs 고정식 1,064명, 치태지수·치은지수·출혈지수·PPD·치은퇴축 5개 지표를 단기·중기·장기로 비교.
 
-단·중기 PI, GI, SBI, PPD에서 투명교정이 통계적으로 우수(MD −0.14~−1.10; PPD MD −0.26~−0.93); 치은퇴축은 3개월 시점 투명교정 안정 vs 고정식 유의미한 증가; 장기에서는 차이 없음.
+단·중기에서 투명교정이 통계적으로 우수(PI MD −0.35~−1.10; PPD MD −0.26~−0.42); 치은퇴축 3개월 시점 투명교정 안정 vs 고정식 증가; 12개월 이상에서 PI·GI 차이는 없으나 PPD는 여전히 투명교정이 유리(MD −0.45~−0.93).
 
-전체 결론: 두 방법의 치주 영향은 "비교 가능(comparable)"; 단기 차이는 "임상적으로 미미(negligible, <1mm / <1점)"; 포함 SR 품질: 상 1편, 중 1편, 하 2편.
+두 치료법의 치주 영향은 "비교 가능"; 단기 통계 차이는 임상적으로 미미(<1mm / <1점); 포함 SR 품질: 상 1편, 하 2편.
 
 ## 1. Document Information
 
@@ -47,7 +47,7 @@ Umbrella review(4편 SR+MA 통합, 2,042명; 투명교정 978명 vs 고정식 1,
 ## 2. Key Contributions
 
 - **Highest synthesis level**: Umbrella review is the highest-level synthesis design; aggregates findings across 4 SRs with 2,042 patients.
-- **Time-stratified analysis**: Separates short-term (2–3 months), mid-term (6–9 months), and long-term (≥12 months) effects — shows the early advantage of aligners fades over time.
+- **Time-stratified analysis**: Separates short-term (2–3 months), mid-term (6–9 months), and long-term (≥12 months) effects — the PI/GI advantage of aligners fades by ≥12 months, the PPD difference does not.
 - **Gingival recession signal**: The only umbrella review to highlight short-term gingival stability advantage for clear aligners vs fixed appliances.
 - **Clinical vs statistical significance gap**: Explicitly distinguishes statistically significant differences from clinically negligible ones (<1 mm PPD, <1 index point).
 
