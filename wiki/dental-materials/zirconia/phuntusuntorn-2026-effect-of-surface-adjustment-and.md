@@ -20,8 +20,6 @@ relations:
     target: sarabi-2024-grinding-ltd-flexural-strength-zirconia
   - type: extends
     target: elmamooz-2025-evaluation-of-the-effect-of
-  - type: related
-    target: gulmez-2025-impact-of-sintering-speed-and
 ---
 
 ## Three-line Summary
