@@ -326,6 +326,13 @@ OD는 임플란트 안정성 지수(Implant Stability Quotient, ISQ)가 오스�
 
 ---
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[sinus-lift/transcrestal/li-2026-impact-of-schneiderian-membrane-pathological]] [prospective, abstract-only] — prospective cohort (89 patients, 123 implants): no early failures whatever the membrane status, but odontogenic membrane thickening had more perforations (30.4% vs 9.5% in normal membranes). Look for and treat the odontogenic source first.
+- [[sinus-lift/transcrestal/zhang-2024-risk-factors-for-implant-failure]] [case-report, abstract-only] — case report with review: an implant loosened 6 weeks after transcrestal elevation, and graft particles trapped between implant and socket wall were suspected. Clean the socket before insertion; no failure rate can be drawn from it.
+
 ## Related Papers
 
 ### SR+MA·종합
