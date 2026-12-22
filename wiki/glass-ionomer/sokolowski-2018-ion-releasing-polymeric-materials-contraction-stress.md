@@ -26,7 +26,7 @@ In-vitro photoelastic + ISO 4049 study of 10 ion-releasing polymeric restorative
 
 Material-dependent polymerization contraction stress was relaxed by water sorption in all materials; four materials reversed to net expansion stress; Ionosit (compomer) had the highest water sorption (~3 wt%) and produced significant radial pressure after 56 days; absolute stress changes ranged 6.2–21.4 MPa.
 
-Higher filler content reduces sorption and may prevent complete contraction-stress relief; low-sorption materials (Beautifil Bulk Fill, Dyract eXtra, Glasiosite, Twinky Star) failed to reach total stress reduction — a key clinical limitation for marginal adaptation.
+Higher filler content reduces sorption and may prevent complete contraction-stress relief; Beautifil Bulk Fill (62%) and Dyract eXtra (79%) did not reach total stress reduction (the abstract also names Glasiosite and Twinky Star, but Table 3 gives them 105% and 100%).
 
 ## 세줄요약
 
@@ -44,7 +44,7 @@ Sokolowski et al. (2018, *Polymers*) tested 10 fluoride/ion-releasing polymeric 
 
 - **Named Ionosit (DMG) bench data**: Ionosit is classified as a **compomer (polyacid-modified composite)**; it had the **highest water sorption of all tested materials** (~3 wt%) and **produced significant radial (expansion) pressure after 56 days** of water storage, with post-polymerization volume increase compensating polymerization contraction.
 - Quantifies the polymerization-contraction → hygroscopic-expansion transition: **absolute stress changes 6.2–21.4 MPa**, with most materials reaching 100% contraction-stress reduction and four reaching net expansion stress.
-- Shows higher filler content lowers sorption/solubility (reduced free volume); low-sorption materials (Beautifil Bulk Fill 13.6 µg/mm³, Dyract eXtra ≤1.6 MPa at 21 d, Glasiosite, Twinky Star) did NOT reach total stress reduction.
+- Shows higher filler content lowers sorption/solubility (reduced free volume); Beautifil Bulk Fill (62%) and Dyract eXtra (79%) did not reach total stress reduction (the abstract also names Glasiosite and Twinky Star, but Table 3 gives them 105% and 100%).
 - Documents the photoelastic method's inadequacy for RMGIC (Fuji II LC, Ionolux) due to persistent contraction isochromes during the acid-base remodeling transition.
 
 ## Methodology
@@ -60,7 +60,7 @@ Sokolowski et al. (2018, *Polymers*) tested 10 fluoride/ion-releasing polymeric 
 - Beautifil Flow F02 (giomer): highest swelling/radial pressure via S-PRG pre-reacted-glass osmotic effect; also ~3 wt% absorption.
 - RMGIC water sorption >115 µg/mm³; lowest sorption = Beautifil Bulk Fill Flow (13.6 µg/mm³).
 - Overall contraction-stress change range **6.2–21.4 MPa**; most materials → 100% contraction-stress reduction, four → net expansion stress.
-- No significant overall difference between giomers and compomers; differences driven by composition/filler load. Low-sorption materials (Beautifil Bulk Fill, Dyract eXtra, Glasiosite, Twinky Star) lacked total stress reduction.
+- No significant overall difference between giomers and compomers; differences driven by composition/filler load. Beautifil Bulk Fill (62%) and Dyract eXtra (79%) did not reach total stress reduction (the abstract also names Glasiosite and Twinky Star, but Table 3 gives them 105% and 100%).
 
 ## Related Papers
 
