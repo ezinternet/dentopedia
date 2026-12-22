@@ -143,6 +143,14 @@ The three sibling papers' estimates sit inside a wider evidence context that rei
 
 - **A sixth indication is emerging — peri-implantitis — but the evidence is still preliminary.** [[implants/peri-implantitis/shetty-2023-platelet-concentrates-peri-implantitis-treatment-sr]] (SR, 12 candidate articles → 4 eligible) found only one study directly compared platelet concentrates against open flap debridement; the rest combined platelet concentrates with graft materials against heterogeneous comparators, blocking meta-analysis. The author's own conclusion — "preliminary, promising, but not conclusive" — means peri-implantitis cannot yet be added to the furcation/intrabony/root-coverage trio as a fourth *established* PRF indication; it is a research direction, not a clinical decision point.
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[periodontics/miron-2026-30-years-of-enamel-matrix]] [sr+ma] — meta-analysis of 67 RCTs of enamel matrix derivative: in intrabony defects it added 1.00 mm probing-depth reduction and 1.14 mm attachment gain over open flap debridement. This is the reference benchmark for PRF in intrabony defects.
+- [[periodontics/non-surgical-instrumentation/estrin-2026-platelet-rich-fibrin-with-minocycline]] [rct] — split-mouth RCT (13 analysed): PRF mixed with minocycline did not differ from minocycline microspheres in 4-6 mm pockets over 6 months (p = 0.609). There was no arm with instrumentation alone, so an adjunct benefit cannot be inferred.
+- [[bone-regeneration/giannotti-2023-autologous-platelet-concentrates-clinical-applications]] [narrative-review] — narrative review comparing PRP, PRF and CGF preparation: platelet concentration and release kinetics differ between generations, which partly explains why trials using different protocols do not pool well.
+
 ## Related Papers
 
 - [[periodontics/host-modulation/miron-2024-prf-furcation-defects-sr-ma]] — PRF in class II furcation defects (21 RCTs); source of the furcation-column data above.
