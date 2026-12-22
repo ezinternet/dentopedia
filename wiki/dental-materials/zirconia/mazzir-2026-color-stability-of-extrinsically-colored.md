@@ -23,13 +23,6 @@ tags:
   - prosthodontics
 text_path: /Users/oracleneo/llm-wiki/papers/mazzir-2026-color-stability-of-extrinsically-colored.txt
 text_filename: mazzir-2026-color-stability-of-extrinsically-colored.txt
-relations:
-  - type: related
-    target: dental-materials/zirconia/cokic-2024-coloring-multilayer-zirconia-pigment-agglomerates-ltd
-  - type: related
-    target: dental-materials/zirconia/aflatoonian-2025-deglazing-hydrothermal-aging-high-translucent-zirconia
-  - type: related
-    target: dental-materials/zirconia/ban-2023-dental-zirconia-types-development-review
 ---
 
 ## Three-line Summary
