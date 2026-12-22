@@ -24,17 +24,17 @@ relations:
 
 Retrospective study (n=40, University of Genoa) comparing CAD/CAM customized Ti mesh vs tenting-screw + resorbable collagen membrane for GBR over 5 years.
 
-Vertical and horizontal bone gain were equivalent between groups at 6 months (all p>0.05); operative time significantly shorter with Ti mesh (62.4 vs 72.7 min, p<0.05); all 60 implants survived at 5 years.
+Vertical and horizontal bone gain did not differ significantly between groups at 6 months (all p>0.05); operative time significantly shorter with Ti mesh (62.4 vs 72.7 min, p<0.05); all 60 implants survived at 5 years.
 
-CAD/CAM Ti mesh achieves equivalent bone augmentation to tenting-screw GBR with a meaningful reduction in operative time, supporting its adoption in complex ridge defects.
+CAD/CAM Ti mesh showed no detectable difference in bone augmentation from tenting-screw GBR (powered only for large effects, d≥0.91) with a 10-min reduction in operative time, supporting its adoption in complex ridge defects.
 
 ## 세줄요약
 
 후향적 연구(n=40, 제노바대): CAD/CAM 맞춤형 Ti 메시 vs 텐팅 스크루+흡수성 콜라겐막 GBR 5년 비교.
 
-6개월 수직·수평 골증대량 동등(p>0.05); Ti 메시군 수술 시간 유의하게 짧음(62.4 vs 72.7분, p<0.05); 임플란트 60개 5년 생존율 100%.
+6개월 수직·수평 골증대량 유의차 없음(p>0.05); Ti 메시군 수술 시간 유의하게 짧음(62.4 vs 72.7분, p<0.05); 임플란트 60개 5년 생존율 100%.
 
-CAD/CAM Ti 메시는 텐팅 스크루와 동등한 골증대를 더 짧은 수술 시간에 달성 — 복잡한 치조제 결손에서 채택 근거 제공.
+CAD/CAM Ti 메시는 텐팅 스크루와 골증대 차이가 검출되지 않았고(큰 효과만 검출 가능한 표본, d≥0.91) 수술 시간은 약 10분 짧음.
 
 ## Summary
 
@@ -47,7 +47,7 @@ Both groups achieved comparable vertical and horizontal bone gain at 6 months (p
 
 ## Key Contributions
 
-1. **Bone gain equivalence confirmed**: Mean height gain ~3.5–4.0 mm, width gain ~2.5–3.3 mm in both groups — no statistically significant intergroup difference
+1. **No significant bone-gain difference**: Mean height gain ~3.5–4.0 mm, width gain ~2.5–3.3 mm in both groups — no statistically significant intergroup difference
 2. **Operative time advantage for Ti mesh**: 62.4 min vs 72.7 min (p<0.05) — passive fit and elimination of intraoperative membrane/screw adaptation
 3. **5-year implant survival 100%**: No failures; marginal bone levels stable from loading to 5 years
 4. **Pseudo-periosteum**: Observed in both groups (tent-pole more frequent, NS); benign tissue
