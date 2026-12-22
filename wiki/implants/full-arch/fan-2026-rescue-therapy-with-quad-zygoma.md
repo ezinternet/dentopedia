@@ -19,12 +19,6 @@ relations:
     target: scocca-2026-zygomatic-implants-head-neck-cancer-sr-ma
   - type: reinforces
     target: menchini-fabris-2025-zygomatic-full-arch-3yr
-  - type: related
-    target: grandi-2025-zygomatic-hybrid-full-arch-1yr
-  - type: related
-    target: gianfreda-2025-trans-sinus-full-arch-sr-ma
-  - type: related
-    target: de-araujo-nobre-2025-mandibular-all-on-four-20-25yr
 ---
 
 > [!summary] 한국어 핵심요약
