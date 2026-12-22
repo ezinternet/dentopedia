@@ -19,6 +19,7 @@ source_papers:
   - wiki/implants/isq/di-stefano-2021-stability-dental-implants-cortical-bone.md
   - wiki/implants/isq/ragher-2025-iprf-venous-blood-synthetic-graft-isq.md
   - wiki/implants/short-narrow/vetromilla-2021-short-standard-implants-sinus-umbrella.md
+  - wiki/implants/survival/bonsmann-2025-risk-factors-early-implant-failure-sinus-nested.md
 evidence_level: synthesis
 source: synthesis
 ---
@@ -228,3 +229,9 @@ RBH 확인
 - [[overviews/isq-loading-threshold]] — ISQ 부하 결정 **임계값의 confidence 등급 매트릭스** (cross-category 27편). "수치 임계값이 얼마나 믿을 만한가"를 볼 때.
 - [[overviews/implants-isq-stability-ladder]] — `implants/isq` 서브카테고리 **측정·임계·영향변수 결정 ladder**. 일반 임플란트의 ISQ 의사결정 흐름을 볼 때.
 - (본 페이지) — **상악동거상술 맥락 전용** ISQ 궤적·부하 시기. 측방/경치조 거상 후 "언제 부하하나"를 볼 때.
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[implants/survival/bonsmann-2025-risk-factors-early-implant-failure-sinus-nested]] [retrospective] — nested case-control study in 8 German centres (129 early failures within 12 months, 273 matched controls) restricted to augmented sinuses. It examined simultaneous versus delayed placement with adjustment; see the linked page before linking loading time to failure risk.
