@@ -12,10 +12,6 @@ full_text: false
 category: [local-anesthesia]
 evidence_level: rct
 tags: [local-anesthesia, IANB, articaine, mepivacaine, irreversible-pulpitis, hot-tooth, anesthesia-failure]
-relations:
-  - target: local-anesthesia/alkandari-2024-articaine-versus-mepivacaine-ianb-irreversible-pulpitis
-    type: is_included_in
-    note: "This RCT (n=330) is one of the constituent studies in the alkandari-2024 SR+MA (5 RCTs, 568 patients) comparing articaine vs mepivacaine IANB for SIP; both reach the same conclusion of no significant difference in IANB success"
 ---
 
 ## Three-line Summary
