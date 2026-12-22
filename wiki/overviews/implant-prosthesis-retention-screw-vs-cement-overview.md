@@ -106,6 +106,12 @@ The split (cement fails biologically, screws fail mechanically) repeats across s
 6. **Adopt the digital CL-SRP workflow where feasible** — Park 2025 RCT demonstrates −57% total chair time and lower early MBL vs conventional CSCRP, with the first clinical confirmation of the FEA stress advantage. Budget for retorque (~18% screw loosening at 12 mo, Khurshid 2025) — build it into recall protocol rather than treating it as failure.
 7. **Consider next-generation cement-/screw-minimizing designs** (cementless SRP, hook HRP, BSRP) for favorable FEA stress profiles (Lee 2021, Lee 2025) and equivalent short-term survival (Kim 2023); long-term RCT data remain pending.
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[prosthetic-materials/vindasiute-2015-clinical-factors-influencing-removal-cement-excess]] [prospective, abstract-only] — clinical study of 65 cemented implant crowns removed after cementation: remnants were found with every location, diameter and undercut tested. Careful cleaning does not make cement retention remnant-free.
+
 ## Related Papers
 
 - [[prosthetic-materials/abutment-screw/park-2022-scrp-vs-crp-upper-premolar]] — Retrospective CBCT (47 pts): defines the *anatomic feasibility ceiling* of SCRP (52% first / 78.8% second maxillary premolar) and RA as the predictor forcing CRP.
