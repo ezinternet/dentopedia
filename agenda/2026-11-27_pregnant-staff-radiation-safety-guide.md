@@ -20,7 +20,7 @@ source_wiki:
 - wiki/radiology/horner-2004-european-guidelines-radiation-protection-dental-radiology.md — 임신 직원: 남은 임신기간 태아 등가선량 <1 mSv, 직업한도 20 mSv/y, 2 m 거리 원칙
 - wiki/radiology/kim-2016-occupational-radiation-procedures-doses-korean-dentists.md — 한국 치과의사 실측 0.18 mSv/y(남), 0.13 mSv/y(여)
 - wiki/radiology/gijbels-2005-dosimetry-digital-panoramic-occupational-exposure.md — 파노라마 1 m 산란 ≤0.10 µSv/회, 500회/년 ≤0.04 mSv
-- wiki/radiology/kabier-2025-xray-radiation-exposure-open-dental-clinics-tld.md — 차폐실 없는 개방형: 조무사 5.3 mSv/y (~30배)
+- wiki/radiology/kabier-2025-xray-radiation-exposure-open-dental-clinics-tld.md — 차폐실 없는 개방형: 조무사 5.3 mSv/y (납복 바깥 측정, 연구 간 배수 비교 불가)
 - wiki/radiology/rottke-2018-operator-safety-during-the-acquisition.md — 핸드헬드: 초점 수직면 뒤 산란 미검출, 관리구역 최대 42 cm
 - wiki/radiology/makdissi-2016-effects-device-position-operators-radiation.md — 핸드헬드: 잡는 자세가 술자선량 유의하게 좌우, 개인선량계·자세 프로토콜 권고
 - wiki/radiology/berkhout-2015-justification-and-good-practice-using.md — EADMFR: 핸드헬드는 예외적·정당화 시에만, 제3자 위험 평가
