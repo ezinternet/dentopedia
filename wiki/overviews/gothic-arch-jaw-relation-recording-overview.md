@@ -97,6 +97,8 @@ Two convergent sub-themes:
 
 Potdukhe 2023 (SR+MA, 20 of 22 studies, n=325 edentulous, PROSPERO CRD42022283974) addresses a *different* use of GAT — programming the **horizontal condylar guidance (HCG)** angle of a semi-adjustable articulator. Versus extraoral GAT as the reference: **cephalogram (+10.2–10.7°) and panoramic OPG (+5.1°)** gave significantly higher HCG angles (p<0.05 bilaterally; cephalogram pool tightest at I²=0%), while **CBCT and protrusive interocclusal wax record showed no significant difference** (but with I²=95–99%, so "no difference" is weakly supported). The authors name **OPG the best practical accurate alternative**. Two caveats anchor the interpretation: "accuracy" is agreement *against GAT itself* (a higher reading is not automatically more anatomically correct), and 19/22 studies were from India (generalizability). Net: a radiograph can substitute for the technique-sensitive extraoral tracer for *articulator programming* specifically.
 
+**The lateral setting has an exception group (added 2026-12-23).** HCG is only the sagittal half of articulator programming; the Bennett angle is the lateral half. In [[tmj/lesic-2023-bennett-angle-condylar-jaw-movements]] (132 asymptomatic athletes, ultrasonic tracking) uninjured controls were nearly symmetric (mean right–left difference 0.52°), but those with an old one-sided mandibular blow differed by 14.55–15.61°, with the smaller angle on the struck side. One symmetric average setting therefore looks reasonable for the first group and wrong for the second. The practical step is a history question about jaw trauma before extensive fixed or full-arch work, and an individual recording if the answer is yes. The athletes were dentate and the study did not test restorations, so a benefit in occlusal adjustment or remakes is inferred, not shown.
+
 ### Axis 6 — Digitization and the function-defined therapeutic position
 
 - **Digitization narrows the cost of GAT** (Zhou 2023, prospective paired n=10, abstract-only): a CAD/CAM **simplified intraoral Gothic arch device** reproduced the conventional intraoral tracer's CR to **<0.5 mm** (midline + molar, vertical + horizontal by STL best-fit) while cutting chair time **57.5 → 41.9 min** (P<0.01). Combined with Bhagat 2025's custom digital tracer, the trajectory is clear: digital intraoral GAT keeps the reproducibility advantage and removes much of the chairside-time penalty.
@@ -171,6 +173,8 @@ Each study judges "accuracy" against a *different* benchmark: split-cast/habitua
 
 ### context (not yet body-cited)
 - [[occlusion/fukushima-2016-controversy-with-respect-occlusion]] — conceptual rationale for the CR→neuromuscular shift this overview documents: CR is unreliable in deformed/unstable condyles, and muscle-induced positions (muscular position, habitual-closing-movement terminal points scattering ~0.38 mm A-P / 0.27 mm lateral) substitute for it; target = a stable ICP where closure terminates **without premature contact** (25-yr case)
+
+- [[tmj/lesic-2023-bennett-angle-condylar-jaw-movements]] — Bennett angle asymmetry after old unilateral mandibular trauma (dentate, asymptomatic); cited in Axis 5 as the exception to average lateral settings
 
 ### Related overviews
 - [[complete-denture-ovd-determination-overview]] — the **vertical** counterpart (OVD); this page is the horizontal (CR) pair
