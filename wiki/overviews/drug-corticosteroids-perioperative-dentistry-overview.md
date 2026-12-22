@@ -19,11 +19,15 @@ source_papers:
   - drug/analgesics/buyukkurt-2006-prednisolone-diclofenac-third-molar-rct
   - drug/analgesics/canellas-2022-corticosteroids-third-molar-nma
   - drug/analgesics/miroshnychenko-2023-corticosteroids-third-molar-acute-pain-sr-ma
+  - drug/analgesics/tamgadge-2025-preoperative-dexamethasone-third-molar-pain-swelling-trismus
+  - drug/analgesics/abusamak-2025-perioperative-anti-inflammatory-periodontal-surgery-sr-ma
+  - drug/analgesics/yavari-2019-submucosal-corticosteroids-postoperative-pain-rct
+  - drug/analgesics/rodrigues-2024-preemptive-dexamethasone-diclofenac-endodontic-rct
 ---
 
 > [!summary] 한국어 핵심요약
 > - 코르티코스테로이드 (Corticosteroid, CS)의 치과 주위수술기 투여 효과는 **결과 지표별로 비대칭**이다: 부종(Edema)·개구제한(Trismus)은 강력한 근거로 감소, 통증(Pain)은 근거 일관성 낮음
-> - 사랑니(Third Molar, M3) SR+MA 3편(Markiewicz 2008, Almeida 2019, Dan 2010) 모두 부종·개구제한 감소 유의(P<.001), 통증은 2편에서 비유의
+> - 사랑니(Third Molar, M3) SR+MA 3편(Markiewicz 2008, Almeida 2019, Dan 2010) 이 측정한 부종·개구제한은 유의하게 감소. 통증은 갈린다 — Markiewicz 2008은 비유의, Almeida 2019·Dan 2010은 유의
 > - **약물 간 위계**: 개구제한 조절에 덱사메타손 (Dexamethasone) > 메틸프레드니솔론 (Methylprednisolone) (Singh 2023 SR+MA, SMD −0.69mm, p<0.0001; Libório 2025 SR+MA 확인)
 > - **투여 타이밍**: 개구제한 조절에는 술전(Preoperative) > 술후(Postoperative) 투여 (Almeida 2019)
 > - **투여 경로**: 경로별 차이 없음 — 단, 점막하(Submucosal) 경로만 예외적으로 삶의 질 (OHRQoL) 우월 (Almeida 2019; Ibikunle 2016 확인)
@@ -32,10 +36,11 @@ source_papers:
 > - **코르티코스테로이드+NSAID 병용**: 코르티코스테로이드 단독 대비 통증·개구제한·부종 모두 추가 이점 (Buyukkurt 2006)
 > - **안전성**: 단회 주위수술기 투여 → 감염 위험 증가 없음 (RR 1.004, Dan 2010); 악교정수술(Orthognathic Surgery) 고용량 반복은 무혈성 골괴사·부신억제 위험 다름
 > - **부신위기 프로토콜**: 장기 스테로이드 복용환자(≥5 mg/일 >2주) 대수술 시 하이드로코르티손 (Hydrocortisone) 25–50 mg IV/IM 보충 (Satpathi 2024)
+> - **[2026-12-23 보강] 저용량 근주와 사랑니 밖의 근거**: 술전 덱사메타손 4 mg 근주(split-mouth RCT, 60명; Tamgadge 2025)는 통증(2일 1.2 vs 2.3)·개구량(3.5 vs 2.7 cm)·부종을 함께 개선. 치주수술(SR+MA 6 RCT, 262명; Abusamak 2025)은 0–6시간 NSAID, 48시간 스테로이드가 앞서나 차이는 임상적 최소 차이 미만. 비가역적 치수염에서는 경구 덱사메타손 4 mg이 하치조신경 마취 성공률을 3.6%→39.3%로 올림(디클로페낙 21.4%, 두 약 간 차이 없음; Rodrigues 2024).
 
 ## Three-line Summary
 
-Perioperative corticosteroids in dentistry reduce edema and trismus after third-molar and oral surgery with strong, consistent meta-analytic evidence (SMD 1.1–1.4 for edema; WMD 2.7–4.1 mm mouth-opening improvement; Markiewicz 2008, Almeida 2019, Dan 2010), but their effect on pain is inconsistent across the evidence base — two SR+MAs report null pooled pain effects while one reports significant reduction.
+Perioperative corticosteroids in dentistry reduce edema and trismus after third-molar and oral surgery with strong, consistent meta-analytic evidence (SMD 1.1–1.4 for edema; WMD 2.7–4.1 mm mouth-opening improvement; Markiewicz 2008, Almeida 2019, Dan 2010), but their effect on pain is inconsistent across the evidence base — Markiewicz 2008 and the methylprednisolone-only Libório 2025 pool to null, Almeida 2019 and Dan 2010 report significant reductions, and Miroshnychenko 2023 (40 RCTs) finds the average benefit below a clinically relevant threshold.
 
 Within corticosteroids, dexamethasone outperforms methylprednisolone specifically for trismus reduction (Singh 2023 SR+MA SMD −0.69 mm, p<0.0001; confirmed Libório 2025), whereas methylprednisolone RCTs (Larsen 2021, Gholami 2021) produce null results for all three outcomes — suggesting that the positive SR+MA signal may be driven by dexamethasone trials.
 
@@ -53,11 +58,11 @@ Clinical prescribing refinements with evidence support: preoperative timing over
 
 ## 1. Evidence Base
 
-This overview synthesizes 13 papers: two network meta-analyses, four SR+MAs, one narrative review, and five RCTs probing specific drug choices, routes, and dosing schedules.
+This overview synthesizes 17 papers. The 13 in the table below are one network meta-analysis, six SR+MAs, one narrative review, and five RCTs probing specific drug choices, routes, and dosing schedules; four more (three RCTs, one SR+MA) were added on 2026-12-23 in section 2-bis.
 
 | Paper | Design | n | Key focus |
 |---|---|---|---|
-| [[drug/analgesics/markiewicz-2008-corticosteroids-reduce-postoperative-morbidity-after-third-molar-surgery]] | SR+MA (12 RCTs) | 730+ | CS vs control, M3 surgery |
+| [[drug/analgesics/markiewicz-2008-corticosteroids-reduce-postoperative-morbidity-after-third-molar-surgery]] | SR+MA (12 RCTs) | NR (abstract only) | CS vs control, M3 surgery |
 | [[drug/analgesics/almeida-2019-efficacy-corticosteroids-versus-placebo-impacted]] | SR+MA (17 RCTs, 10 pooled) | 730 | CS vs placebo, timing/route subgroup |
 | [[drug/analgesics/dan-2010-corticosteroid-administration-oral-orthognathic-surgery]] | SR+MA | NR | Oral surgery + orthognathic, infection safety |
 | [[drug/analgesics/singh-2023-dexamethasone-vs-methylprednisolone-third-molar-sr-ma]] | SR+MA (7 RCTs) | NR | Dexamethasone vs methylprednisolone head-to-head |
@@ -131,6 +136,17 @@ Canellas 2022 NMA — 5종 약물을 직접 비교한 유일한 network analysis
 
 ---
 
+## 2-bis. Added 2026-12-23 — low-dose IM and indications beyond the third molar
+
+| Paper | Design | Setting | Result |
+|---|---|---|---|
+| [[drug/analgesics/tamgadge-2025-preoperative-dexamethasone-third-molar-pain-swelling-trismus]] | split-mouth RCT, single-blind, 60 patients | third molar, preoperative dexamethasone 4 mg IM vs placebo | VAS day 2 1.2 vs 2.3 and day 7 0.4 vs 1.6 (p<0.001); mouth opening 3.5 vs 2.7 cm (p<0.001); day-7 swelling 2.1 vs 2.8 cm (p=0.04) |
+| [[drug/analgesics/abusamak-2025-perioperative-anti-inflammatory-periodontal-surgery-sr-ma]] | SR+MA, 6 RCTs, n=262 | periodontal surgery, steroid vs NSAID | NSAID better at 0–6 h, steroid better at 48 h (MD −0.23); swelling and rescue analgesia comparable; differences likely below the clinically important threshold |
+| [[drug/analgesics/yavari-2019-submucosal-corticosteroids-postoperative-pain-rct]] | RCT, n=197 | single-visit root canal treatment, submucosal dexamethasone or betamethasone vs placebo | both reduce postoperative pain; dexamethasone stronger in the first 24 h, betamethasone lasting to 72 h and 7 days |
+| [[drug/analgesics/rodrigues-2024-preemptive-dexamethasone-diclofenac-endodontic-rct]] | RCT | irreversible pulpitis, oral premedication 60 min before nerve block | block success 39.3% (dexamethasone 4 mg), 21.4% (diclofenac 50 mg), 3.6% (placebo), p<.001; no significant difference between the two drugs |
+
+**How this changes the page.** The pain result for dexamethasone is now positive at a low IM dose as well as at 8 mg submucosally (Canellas 2022), which fits the reading that the null pain trials are mainly methylprednisolone trials. It does not overturn Miroshnychenko 2023: Tamgadge is one single-centre, single-blind trial, and the pooled benefit across all agents remains below the 10-point trivial threshold. In endodontics and periodontal surgery the drug works on a different target (inflamed pulp, delayed 48 h pain), so the third-molar effect sizes should not be carried over.
+
 ## 3. Drug-Level Decision Map
 
 ```
@@ -172,7 +188,7 @@ Orthognathic surgery (extended/high-dose):
 
 | Drug | Route | Dose | Timing | Best for |
 |---|---|---|---|---|
-| Dexamethasone | PO/IM | 4–8 mg | 1h preoperative | Trismus + edema (first choice) |
+| Dexamethasone | PO/IM | 4–8 mg (4 mg IM tested in Tamgadge 2025) | 1h preoperative | Trismus + edema (first choice) |
 | Methylprednisolone | IM | ≥25 mg | Perioperative | Edema (trismus benefit vs placebo); pain null |
 | Prednisolone (oral) | PO | 5 mg taper ×3d | Postoperative | Swelling + trismus; taper > single dose |
 | Prednisolone | Submucosal | 40 mg | Perioperative | QoL/patient comfort (route advantage) |
