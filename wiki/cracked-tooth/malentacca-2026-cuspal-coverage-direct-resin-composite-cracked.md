@@ -22,8 +22,6 @@ relations:
     type: reinforces
   - target: kaur-2026-cracked-tooth-syndrome-umbrella-review
     type: extends
-  - target: wang-2025-crown-vs-porcelain-inlay-cracked-teeth-rct
-    type: related
 ---
 
 ## Three-line Summary
