@@ -58,12 +58,12 @@ Double-blind RCT (block randomization by a blinded nurse, sequentially numbered 
 |---|---|---|---|
 | Connective tissue area | 41.20 ± 12.82 (range 20–68) | 54.20 ± 14.50 (range 33–76) | 0.015 (T=2.59) |
 | Native bone area | 79.33 ± 13.76 (range 58–108) | 100.27 ± 11.45 (range 84–117) | <0.001 (T=4.53) |
-| Newly formed bone area | 100.47 ± 16.37 (range 60–123) | 85.27 ± 12.37 (range 64–104) | <0.001 (T=2.87) |
+| Newly formed bone area | 100.47 ± 16.37 (range 60–123) | 85.27 ± 12.37 (range 64–104) | <0.001 as printed (T=2.87, which with n=15 per arm corresponds to about p=0.008) |
 | Age | 46.07 ± 7.12 | 46.60 ± 7.62 | 0.845 |
 | Sex distribution | 7 M / 8 F | 8 M / 7 F | 0.715 |
 | Sex effect on any histomorphometric variable | — | — | no significant difference |
 
-Correlations (Pearson): **no-membrane arm** — connective tissue vs native bone r=−0.674 (p=0.006), connective tissue vs new bone r=−0.699 (p=0.004), native vs new bone r=0.984 (p<0.001). **Membrane arm** — native vs new bone r=−0.515 (p=0.050) only significant; connective tissue vs native r=−0.098 (p=0.727), connective tissue vs new bone r=−0.346 (p=0.206).
+Correlations (Pearson): **no-membrane arm** — connective tissue vs native bone r=−0.674 (p=0.006), connective tissue vs new bone r=−0.699 (p=0.004), native vs new bone r=0.984 (p<0.001). **Membrane arm** — native vs new bone r=−0.515 (p=0.050) only significant; connective tissue vs native r=0.098 (p=0.727), connective tissue vs new bone r=−0.346 (p=0.206).
 
 Histology: newly formed trabeculae of mature lamellar plus unorganized woven bone in all specimens, larger osteocyte lacunae and higher osteocyte density in new bone; no prominent inflammation (scarce inflammatory cells at most), no necrosis, no foreign-body reaction in either arm.
 
