@@ -23,6 +23,7 @@ notes: |
   r-CAIS 1.25°·막 천공 2.5%(후방 상악), 비축방향 MBL 0.22 vs 0.10mm(P<.05).
   updated 2026-11-20: overview 2026-11-10 추가분 반영 — 생물역학 탭에 인접 치근 손상 10년
   코호트(Yi 2021: 손상 치아 90.6% 기능 유지, 관찰 전략) 블록 신설. 기존 임계값 무변화.
+  updated 2026-12-23: Jia 2025 막 천공 비교는 대조군 없는 연구 간 비교임을 명시, "유의하게 낮춘다" 삭제; D-I형 위험은 저자 추정으로 표기.
   updated 2026-12-01: 하악 전방부 구강저 출혈 탭 추가 (5편: Balaguer-Martí 2015 SR, Law 2017, Sfondrini 2024, Vehmeijer 2016, Mun 2026) — 설측 천공 84% 기도위협, 응급 기도 68%, 안전각 정량값 없음.
 ---
 -->
@@ -660,7 +661,7 @@ button { cursor: pointer; font-family: inherit; }
   var HK='_cr_h_2026_08_29_implant_placement_direction';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261201-v1';
+  const PAGE_VERSION='20261223-v1';
   var VK='implant_placement_direction_ver';
   try{
     var sv=localStorage.getItem(VK);
@@ -1025,9 +1026,9 @@ button { cursor: pointer; font-family: inherit; }
       <div class="stat-note">55–57° 범위</div>
     </div>
     <div class="stat-card danger">
-      <div class="stat-label">D-I 형 LPP 위험</div>
+      <div class="stat-label">D-I 형 LPP 위험 (저자 추정)</div>
       <div class="stat-value">최고<span class="unit"></span></div>
-      <div class="stat-note">좁은 기저부 + 고유 언더컷 + IAC 경로</div>
+      <div class="stat-note">좁은 기저부 + 고유 언더컷 + IAC 경로 — 천공을 실측한 값은 아님</div>
     </div>
   </div>
 
@@ -1129,7 +1130,7 @@ button { cursor: pointer; font-family: inherit; }
     <div class="stat-card safe">
       <div class="stat-label">막 천공률 (r-CAIS)</div>
       <div class="stat-value">2.5<span class="unit">%</span></div>
-      <div class="stat-note">1/40 — vs 오스테오톰 단독 7.2%</div>
+      <div class="stat-note">1/40 — 대조군 없음 (7.2%는 다른 연구의 값)</div>
     </div>
     <div class="stat-card neutral">
       <div class="stat-label">전반적 관상 편차</div>
@@ -1144,7 +1145,7 @@ button { cursor: pointer; font-family: inherit; }
   </div>
 
   <div class="visual-section">
-    <h3>막 천공률 비교 — 로봇 vs 오스테오톰 단독</h3>
+    <h3>막 천공률 — 서로 다른 연구의 값 (직접 비교 아님)</h3>
     <div class="mbl-compare">
       <div class="mbl-row">
         <div class="mbl-row-head">
@@ -1168,7 +1169,7 @@ button { cursor: pointer; font-family: inherit; }
       </div>
     </div>
     <p style="font-size:0.85rem;color:var(--ink3);margin-top:14px;">
-      막대는 7.2%를 100% 기준으로 정규화. LMM 분석: 타이밍(조기 vs 지연)만 편차에 유의 (P&lt;.05); 등록법(CBCT vs IOS), 골질, 임플란트 크기 모두 무의미.
+      막대는 7.2%를 100% 기준으로 정규화. 두 값은 별개 연구에서 나와 우열을 말할 수 없다. 등록법(CBCT vs IOS)·골질·임플란트 크기는 편차에 유의하지 않았고, 식립 시기 신호는 일관되지 않았다.
     </p>
   </div>
 
@@ -1178,7 +1179,7 @@ button { cursor: pointer; font-family: inherit; }
       CBCT에서 RBH를 측정한다. RBH <strong>4–9mm</strong> → TSFE 계획.<br>
       임플란트 축은 <strong>교합면에 수직 (축방향 선호)</strong>; 후방 상악의 III/IV형 골은 비축방향 하중에 더 취약하다.<br>
       드릴링 프로토콜에 <strong>1-mm 안전 마진</strong>을 적용하고 수동 오스테오톰으로 마감한다.<br>
-      로봇 또는 스태틱 가이드가 막 천공 위험을 유의하게 낮춘다 — 프리핸드는 7.2% 위험.
+      로봇은 각도 편차가 작았지만(평균 1.25°, 최대 2.83°), 막 천공을 줄이는지는 대조군이 없어 검증되지 않았다.
     </div>
   </div>
 
@@ -1463,7 +1464,7 @@ button { cursor: pointer; font-family: inherit; }
           <td>상악동 저부 (RBH 4–9mm)</td>
           <td>교합면 수직 축방향 + 1mm 마진</td>
           <td class="mono">RBH · 1-mm 안전 마진</td>
-          <td>슈나이데리안 막 천공 7.2% (vs 2.5%)</td>
+          <td>슈나이데리안 막 천공 (오스테오톰 7.2%, 메타분석)</td>
           <td style="font-size:0.89rem;color:var(--ink3)">jia 2025</td>
         </tr>
         <tr>
