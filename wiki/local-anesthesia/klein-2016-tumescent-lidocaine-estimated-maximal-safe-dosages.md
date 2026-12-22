@@ -31,7 +31,7 @@ Prospective pharmacokinetic study (n=14 subjects, 41 procedures; Anesth Analg 20
 
 Strong linear Cmax-dose relationship (r²=0.85 without liposuction); Tmax ≈13 h (slow absorption from subcutaneous depot + epinephrine-induced vasoconstriction = fundamentally different kinetics from dental carpule injection); liposuction removes ~28% of lidocaine before systemic absorption.
 
-The FDA's 7 mg/kg limit was established for epidural anesthesia in 1948 without PK data; this study provides the first prospective dose-concentration evidence, showing doses up to 28 mg/kg without liposuction remain well below the 6 μg/mL toxicity threshold.
+The FDA's 7 mg/kg limit was established for epidural anesthesia in 1948 without PK data; this study provides prospective dose-concentration data in 14 volunteers, showing doses up to 28 mg/kg without liposuction remain well below the 6 μg/mL toxicity threshold.
 
 ## 세줄요약
 
@@ -39,7 +39,7 @@ The FDA's 7 mg/kg limit was established for epidural anesthesia in 1948 without 
 
 Cmax-용량 선형 관계 r²=0.85 (리포 없음); Tmax ≈13h — 피하 데포에서 지연 흡수 + 에피네프린 혈관수축 → 치과 카폴 주사와 완전히 다른 동역학; 지방흡입은 전신흡수 전 리도케인 28% 제거.
 
-FDA 7 mg/kg 한계는 1948년 경막외마취 기준(PK 근거 없음); 이 연구가 최초의 전향적 용량-혈중농도 증거 — 리포 없이 28 mg/kg까지 역치 하회 확인.
+FDA 7 mg/kg 한계는 1948년 경막외마취 기준(PK 근거 없음); 이 연구는 지원자 14명의 전향적 용량-혈중농도 자료 — 리포 없이 28 mg/kg까지 역치 하회 확인.
 
 ## Toxicity Threshold and Definition
 
@@ -83,7 +83,7 @@ Where k ≈ 0.065–0.070 (estimated from study data; exact slope not published 
 
 | Factor | Tumescent (Klein 2016) | Dental carpule injection |
 |---|---|---|
-| Concentration | Dilute: ≤1 g/L (0.09%) | Concentrated: 2% (20 g/L) |
+| Concentration | Dilute: ≤1 g/L (≤0.1%) | Concentrated: 2% (20 g/L) |
 | Volume | 2–4 L over hours | 1.8 mL bolus |
 | Absorption rate | Very slow (12–13h to peak) | Fast (10–30 min to peak) |
 | Epinephrine | 1:1,000,000 (vasoconstricts for hours) | 1:100,000 (briefer vasoconstriction) |
