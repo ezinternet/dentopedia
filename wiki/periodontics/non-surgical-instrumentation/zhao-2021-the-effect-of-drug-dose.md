@@ -12,11 +12,6 @@ text_filename: zhao-2021-the-effect-of-drug-dose.txt
 source_collection: pubmed-text
 full_text: false
 tags: []
-relations:
-  - type: parallel
-    target: periodontics/non-surgical-instrumentation/sesha-2026-systemic-antibiotics-as-adjuncts-in
-  - type: parallel
-    target: periodontics/non-surgical-instrumentation/kondreddy-2025-the-effect-of-adjunctive-antimicrobial
 ---
 
 ## Three-line Summary
