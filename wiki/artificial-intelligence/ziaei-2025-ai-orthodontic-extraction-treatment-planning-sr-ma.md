@@ -80,6 +80,8 @@ According to PubMed, Ziaei et al. (2025, BMC Oral Health) conducted a PRISMA-gui
 | Publication bias | Funnel plots asymmetric (both metrics); weak signal given k=7 (<10) |
 | Study design | 100% cross-sectional — no prospective validation, no patient outcomes |
 
+**Source-data caveat:** the published Fig. 2 caption describes the forest plot as covering "three included studies", whereas Methods and Results state seven studies were included in the meta-analysis; the caption is reproduced as printed and not reconciled.
+
 ## Related Papers
 
 - [[artificial-intelligence/alabdulkareem-2026-ai-dental-treatment-planning-decision-making-sr-ma]] — sibling SR+MA on AI **detection** (27 studies, 60,857 images; pooled sensitivity 0.85, specificity 0.94, I²>95%). The comparison is the most valuable thing either page can say: AI detects (0.85) considerably better than it decides (0.70) — narrowing where the field's optimism about "AI accuracy" actually applies.
