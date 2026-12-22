@@ -7,8 +7,8 @@ category: [implants/full-arch]
 source_collection: pubmed-text
 full_text: false
 pmid: "41616108"
-text_path: /Users/oracleneo/llm-wiki/papers/cuello-de-garcia-2026-zirconia-height-cantilever-fracture-in-vitro-pubmed.txt
-text_filename: cuello-de-garcia-2026-zirconia-height-cantilever-fracture-in-vitro-pubmed.txt
+text_path: /Users/oracleneo/llm-wiki/papers/cuello-de-garcia-2026-zirconia-height-cantilever-fracture-in-vitro.txt
+text_filename: cuello-de-garcia-2026-zirconia-height-cantilever-fracture-in-vitro.txt
 ---
 
 ## Why Ingested
