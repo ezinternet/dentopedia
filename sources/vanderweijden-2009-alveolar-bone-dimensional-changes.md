@@ -35,7 +35,7 @@ socket fill in height 2.57 mm — width loss exceeds height loss during natural 
 - First systematic, weighted-mean estimate of post-extraction alveolar ridge dimensional change in **humans only** (prior consensus relied heavily on dog data).
 - Establishes that the **horizontal (buccolingual) loss is greater than the vertical loss** — clinically critical for implant-site planning.
 - Differentiates clinical height change (mid-buccal/lingual) from radiographic crestal change, recognising that radiographs underestimate buccal plate resorption.
-- Quantifies that the socket fills approximately to within ~2.6 mm of the original alveolar floor over the healing period (typically 3–12 months).
+- Reports an average bone fill of 2.57 mm in height measured up from the original socket floor.
 
 ## 3. Methodology and Architecture
 - Two independent reviewers screened 1244 PubMed + 106 Cochrane titles/abstracts; 12 publications met inclusion (extraction without preservation, dimensional outcomes reported with measurement method described).
