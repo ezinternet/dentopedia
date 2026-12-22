@@ -20,13 +20,6 @@ tags:
   - bupivacaine
   - cardiac-arrest
   - emergency-management
-relations:
-  - type: companion-to
-    target: nendumba-2025-intravenous-lipid-emulsions-drug-toxicities-review
-  - type: companion-to
-    target: bakir-2026-last-knowledge-awareness-dental-dentists
-  - type: companion-to
-    target: moore-2010-local-anesthetics-pharmacology-toxicity
 ---
 
 ## Three-line Summary
