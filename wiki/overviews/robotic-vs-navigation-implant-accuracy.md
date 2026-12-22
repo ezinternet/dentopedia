@@ -10,6 +10,8 @@ source_papers:
   - wiki/digital-workflow/chen-2025-robot-assisted-dynamic-navigation-accuracy.md
   - wiki/digital-workflow/wu-2024-autonomous-dental-implant-robotic-accuracy.md
   - wiki/digital-workflow/schiavon-2025-computer-assisted-immediate-implant-accuracy-nma.md
+  - wiki/digital-workflow/mehta-2025-accuracy-assessment-robot-assisted-dental.md
+  - wiki/digital-workflow/shirani-2026-computer-assisted-vs-freehand-implant-placement-sr-ma.md
 tags: [robotic-surgery, dynamic-navigation, CAIS, implant-accuracy, synthesis]
 ---
 
@@ -25,6 +27,7 @@ tags: [robotic-surgery, dynamic-navigation, CAIS, implant-accuracy, synthesis]
 > - 해석[미검증]: 로봇은 손떨림·drift(각도)를 제거하나 내비게이션과 동일한 registration·tracking 오차 예산(선형)을 물려받음.
 > - 임상 결정점: ①각도가 critical한 케이스(다수 임플란트 평행성·좁은 치근간·보철 주도 각도)→로봇이 가장 명확·재현 가능한 이점[확인] ②단순 단일 부위→동적 내비가 선형 정확도 동등하면서 더 빠름 ③벤더 정확도 주장은 동일 추적장치 비교를 요구[확인, Wei RCT] ④로봇 자율 수준을 필요한 정확도 성분에 맞출 것.
 > - Gap: 편차 차이를 골유착·MBL·보철 적합·생존 등 hard outcome에 연결한 데이터 없음, RCT n 작음·단일치 중심·학습곡선 미분리·비용효과 분석 없음, 복잡/full-arch·즉시식립 로봇 정확도 미연구.
+> - **정확도와 임상 결과는 별개 (2026-12-23 추가)**: RCT 9편 메타분석(Shirani 2026)에서 컴퓨터 유도 식립과 자유손 식립은 변연골 소실·생존율(둘 다 98% 초과)에 유의차가 없었다.
 
 ## Three-line Summary
 
@@ -75,6 +78,13 @@ The clinical question is not "is the robot more accurate?" but "*which* componen
 - RCT-only 민감도분석에서 guided 간 차이 불명확, rCAIS 제외 → CINeMA LOW certainty
 
 [미검증]: Healed-ridge NMA(Schiavon 2025)와 IIP NMA(Nava 2026)가 같은 결론 — "guided가 FH보다 낫다, robotic이 dynamic보다 낫다는 결론은 잠정적". IIP에서 freehand를 피해야 하는 추가 근거가 Nava 2026으로 생겼다.
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[digital-workflow/mehta-2025-accuracy-assessment-robot-assisted-dental]] [sr+ma] — umbrella review of 8 reviews (5130 implants): robots had lower apical and angular deviation, and the pooled coronal estimate also favoured them (SMD −0.97), though individual reviews were mixed. This partly conflicts with the "angular advantage only" conclusion; comparators and automation levels vary.
+- [[digital-workflow/shirani-2026-computer-assisted-vs-freehand-implant-placement-sr-ma]] [sr+ma, abstract-only] — meta-analysis of 9 RCTs (1,242 implants): computer-assisted and freehand placement did not differ in marginal bone loss or survival (>98% in both). Accuracy gains have not translated into survival gains.
 
 ## Gaps & Future Research
 - No data linking deviation differences to hard outcomes (osseointegration, MBL, prosthetic fit, survival).
