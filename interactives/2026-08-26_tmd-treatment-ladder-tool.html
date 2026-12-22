@@ -8,6 +8,7 @@ category: occlusion
 source_wiki:
   - wiki/overviews/tmd-management-evidence-ladder.md
 agenda: agenda/2026-08-26_tmd-treatment-ladder-tool.md
+updated: 2026-12-22  # 관절내 주사제 문구를 Zhang 2024 원문(NMA 순위)에 맞게 정정
 ---
 -->
 
@@ -401,7 +402,7 @@ function update() {
     let s3body = '';
     if (chief === 'trismus' || type === 'art' || type === 'both') {
       s3body += `<p><strong>관절천자(Arthrocentesis)</strong>: 보존 실패 8주↑ 시 고려. 단독 우월성은 입증 안 됨 — i-PRF 병용 시 TSA 결정적 (VAS −1.62, MMO +5.03mm, GRADE moderate).</p>`;
-      s3body += `<p style="margin-top:6px;"><strong>관절내 주사제</strong>: HA·스테로이드 부가 근거 있음 (Zhang 2024); 아형 분리 필요 (DD vs OA)</p>`;
+      s3body += `<p style="margin-top:6px;"><strong>관절내 주사제</strong>: 순위는 시점별로 다름 — 1개월 HA+PRP, 3개월 i-PRF, 6개월 이상 BMAC, 서로 유의차 없음 (Zhang 2024 NMA); 아형 분리 필요 (DD vs OA)</p>`;
     }
     if (type === 'myo' || type === 'both') {
       s3body += `<p style="margin-top:6px;"><strong>트리거포인트 리도카인 주사</strong>: 근육형 NMA — SUCRA 91.7% (Ma 2026), 단 기본치료 직접비교 RCT 0편으로 근거 매우낮음</p>`;
