@@ -15,23 +15,23 @@ text_filename: jain-2025-avulsed-tooth-storage-media-pdl-viability.txt
 
 ## Why Ingested
 
-탈구치 (Avulsed Tooth) 보관 배지 선택은 응급 임상 결정이며, HBSS가 부재할 때 대안 배지에 대한 근거가 필요하다. 이 체외 연구는 DNS (Dextrose Normal Saline)와 ORS가 HBSS와 동등한 PDL 세포 생존율을 보인다고 보고하여 [[dental-trauma/debrier-2020-storage-avulsed-tooth-prior]]의 기존 보관 배지 권고를 실용적 관점에서 보강한다.
+탈구치 (Avulsed Tooth) 보관 배지 선택은 응급 임상 결정이며, HBSS가 부재할 때 대안 배지에 대한 근거가 필요하다. 이 체외 연구는 DNS (Dextrose Normal Saline)와 ORS가 HBSS와 유의차 없는 PDL 세포 생존율을 보인다고 보고하여 [[dental-trauma/debrier-2020-storage-avulsed-tooth-prior]]의 기존 보관 배지 권고를 실용적 관점에서 보강한다.
 
 ## Three-line Summary
 
-In vitro study (n=62 extracted premolars) demonstrating that DNS (dextrose normal saline) and ORS maintain PDL cell viability equivalent to HBSS for avulsed tooth storage, offering practical alternatives when HBSS is unavailable.
+In vitro study (62 freshly extracted premolars, patients <30 years, 30-min dry period + 45-min storage in 7 groups) comparing HBSS, DNS, ORS, Monster energy drink, Frooti fruit juice, immediate control, and 8-hour dry negative control using trypan blue PDL-cell viability counts.
 
-(incomplete)
+DNS (316.2 cells) and ORS (320.0 cells) did not differ significantly from HBSS (341.8 cells; both P>0.05) in maintaining PDL viability; energy drink was inferior to HBSS but comparable to DNS/ORS; fruit juice (Frooti, 287.5 cells) was the worst performer due to low pH and high osmolality.
 
-(incomplete)
+DNS and ORS are practical pharmacy-accessible HBSS alternatives for avulsed tooth storage when HBSS is unavailable, while fruit juice should be explicitly discouraged in patient first-aid instructions.
 
 ## 세줄요약
 
-발치된 소구치 62개 체외 실험 — 탈구치 (Avulsed Tooth) 보관 배지 비교에서 당포도당생리식염수 (Dextrose Normal Saline, DNS)와 경구수액 (Oral Rehydration Salt, ORS)가 한크평형염용액 (Hanks Balanced Salt Solution, HBSS)과 동등한 치주인대 (Periodontal Ligament, PDL) 세포 생존율을 보임;
+체외 실험 (신선 발거 소구치 62개, 환자 <30세, 30분 건조 후 45분 보관, 7군): HBSS, DNS, ORS, 에너지드링크(Monster), 과일주스(Frooti), 즉시(양성대조), 8시간 건조(음성대조) 비교를 트리판 블루 PDL 세포 생존율로 평가.
 
-과일주스는 가장 저조.
+DNS(316.2개)와 ORS(320.0개)가 HBSS(341.8개)와 유의차 없는 PDL 세포 생존율 유지 (모두 P>0.05); 에너지드링크는 HBSS보다 열등하나 DNS·ORS와 유사; 과일주스(Frooti, 287.5개)는 낮은 pH와 고삼투압으로 최저 성적.
 
-(incomplete)
+DNS와 ORS는 HBSS를 구할 수 없을 때 탈구치 보관을 위한 실용적·약국 접근 가능한 대안이며, 과일주스는 환자 응급처치 지침에서 명시적으로 배제해야 한다.
 
 ## 1. Document Information
 
@@ -42,7 +42,7 @@ In vitro study (n=62 extracted premolars) demonstrating that DNS (dextrose norma
 
 ## 2. Key Contributions
 
-1. Demonstrates that DNS (Dextrose Normal Saline 5%) and ORS are equivalent to HBSS in maintaining PDL cell viability — providing evidence for easily accessible emergency alternatives.
+1. Demonstrates that DNS (Dextrose Normal Saline 5%) and ORS do not differ significantly from HBSS in PDL cell viability — providing evidence for easily accessible emergency alternatives.
 2. Confirms Monster energy drink as acceptable short-term storage (NS difference vs ORS/DNS) but significantly inferior to HBSS.
 3. Documents that fruit juice (Frooti) is the poorest performer due to low pH and hypertonic osmolality.
 4. Validates the 30-min dry time + 45-min storage model with trypan blue dye exclusion and hemocytometric counting.
