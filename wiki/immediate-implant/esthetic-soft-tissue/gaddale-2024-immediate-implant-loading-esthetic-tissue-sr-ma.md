@@ -3,45 +3,61 @@ title: "Soft and hard tissue changes after immediate implant placement and immed
 authors: Reetika Gaddale, Ramesh Chowdhary, Sunil K. Mishra, Kamal Sagar
 year: 2024
 date: 2024-12-02
-doi: 10.11607/jomi.3617
+doi: 10.1038/s41432-024-01091-7
 source: gaddale-2024-immediate-implant-loading-esthetic-tissue-sr-ma.md
 category: [immediate-implant/esthetic-soft-tissue]
 evidence_level: sr+ma
 pdf_path: /Users/oracleneo/llm-wiki/papers/gaddale-2024-immediate-implant-loading-esthetic-tissue-sr-ma.pdf
 pdf_filename: gaddale-2024-immediate-implant-loading-esthetic-tissue-sr-ma.pdf
 source_collection: external
+full_text: false
 tags: []
 ---
 
 ## Three-line Summary
 
-PRISMA-based SR+MA quantifying hard and soft tissue changes after immediate implant placement plus immediate loading in the maxillary esthetic zone across multiple RCT-focused studies.
+Systematic review and meta-analysis (Evidence-Based Dentistry; 16 studies; PubMed and Cochrane searched October 2023; mean follow-up at least 1 year) of hard and soft tissue changes after immediate implant placement with immediate loading in the esthetic zone.
 
-Marginal bone loss at 1 year was −0.30 mm (95% CI −0.42 to −0.18) and implant survival ranged 95.1–98.9%; soft tissue stability was acceptable but facial recession data were limited.
+Crestal bone levels and papillary loss did not differ from delayed placement, and survival was similar, but implant-related complications were more frequent with immediate placement and provisionalization; facial recession was about 1 mm less than in a socket-grafted group.
 
-Immediate placement plus immediate loading is viable in the esthetic zone under careful patient selection (intact socket walls, Type I/II sockets), but soft-tissue esthetic evidence remains thin.
+Only the abstract is held and it reports no pooled estimates, so this page supports direction only, not effect sizes.
 
 ## 세줄요약
 
-상악 심미부 즉시식립+즉시부하 후 경·연조직 변화를 정량화한 PRISMA 기반 SR+MA, 복수 RCT 포함.
+심미구역 즉시식립+즉시부하 후 경·연조직 변화를 다룬 체계적 문헌고찰·메타분석 (Evidence-Based Dentistry; 16편; PubMed·Cochrane 2023년 10월 검색; 평균 추적 1년 이상).
 
-1년 변연골소실 −0.30 mm(95% CI −0.42~−0.18), 임플란트 생존율 95.1~98.9%; 연조직 안정성은 양호했으나 치은퇴축 자료는 제한적.
+치조정 골수준과 유두 소실은 지연식립과 차이가 없었고 생존율도 비슷했으나, 임플란트 관련 합병증은 즉시식립·즉시 임시치관에서 더 많았다. 순측 퇴축은 발치와 이식군보다 약 1 mm 적었다.
 
-발치와 완전 보존(Type I/II) 등 엄격한 환자 선정 하에 즉시식립+즉시부하 가능; 심미적 연조직 근거는 아직 불충분.
+보유한 것은 초록뿐이고 통합 추정치가 실려 있지 않아, 방향만 인용할 수 있고 효과 크기는 인용할 수 없다.
 
 ## Summary
-SR+MA quantifying hard and soft tissue changes following immediate implant placement and loading in the esthetic zone.
+
+Gaddale and colleagues reviewed 16 studies of immediate placement with immediate loading in the esthetic zone. Bone level, papilla and survival were comparable to delayed placement, while complications were more frequent. The authors ask for more long-term studies and particular attention to esthetic outcomes.
 
 ## Key Contributions
-- MBL at 1 year: -0.30mm (95%CI -0.42 to -0.18) across studies
-- Survival rates 95.1–98.9% across included studies
-- Soft tissue stability acceptable; facial recession data limited
+
+- Compares hard and soft tissue change after immediate placement plus loading with delayed placement in one review.
+- Reports higher complication frequency alongside similar survival, so survival alone understates the cost of the immediate protocol.
 
 ## Methodology
-PRISMA-based SR+MA; RCT-focused inclusion.
+
+SR+MA; Medline/PubMed and Cochrane, English language, no year restriction, search October 2023; mean follow-up at least 1 year; weighted means by the inverse-variance method.
 
 ## Results
-Immediate placement + loading in esthetic zone: acceptable MBL and survival. Careful patient selection (intact socket walls, Type I/II) essential.
+
+| Outcome | Finding (abstract) |
+|---|---|
+| Crestal bone level | No difference, immediate vs delayed placement with immediate provisionalization (anterior maxilla) |
+| Papilla | No difference in papillary loss vs delayed; more stable with a flapless approach than a full-thickness flap |
+| Gap grafting | No significant change in bone level among studies that filled the gap |
+| Facial recession | About 1 mm less with immediate placement and provisionalization than in a socket-graft group |
+| Complications | More frequent with immediate placement and provisionalization than with delayed placement |
+| Success and survival | Almost similar to delayed placement |
+
+## Limitations
+
+- Abstract-only: the held PDF is the publisher's preview page. Pooled values, heterogeneity and risk of bias are not available.
+- An earlier version of this page gave a 1-year marginal bone loss of −0.30 mm, survival of 95.1–98.9% and a socket-type selection rule. None of these appears in the held file, and the DOI belonged to a paper in the reference list. All were removed on 2026-12-23.
 
 ## Related Papers
 - [[immediate-implant/loading-protocol/wittneben-2023-immediate-implant-loaded-single-crown-sr]] — related
