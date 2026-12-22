@@ -43,17 +43,17 @@ Cadaver study (21 mandibles, 58 implants) showing OD (Densah burs) significantly
 - **DOI:** 10.11607/jomi.9144
 - **PMID:** 35727254
 - **Journal:** International Journal of Oral & Maxillofacial Implants, Vol. 37(3):593–600
-- **Study type:** in-vitro (cadaver, formalin-fixed human mandibles)
+- **Study type:** in-vitro (cadaver, human mandibles)
 - **Note:** abstract-only — full text not retrieved (paywalled)
 
 ## 2. Key Contributions
 - OD significantly higher IT vs SD in cadaveric mandibular bone (p=0.036): OD 34.9±19.1 Ncm vs SD 23.6±9.8 Ncm
-- Moderate positive IT-ISQ correlation in OD (ρ=0.527) — supports IT as stability predictor with OD
+- Moderate positive IT-ISQ correlation (ρ=0.527)
 - CBCT-confirmed significant peri-implant bone density increase with OD (p=0.026)
 - Notable: OD IT values (34.9 Ncm) very close to Rittipakorn-2025 OD IT (34.0 Ncm) — cross-cadaver replication
 
 ## 3. Methodology and Architecture
-- **Specimens:** 21 formalin-fixed human cadaver mandibles
+- **Specimens:** 21 human cadaver mandibles
 - **Osteotomies:** 29 OD (Densah profile drills, Versah) + 29 SD (Axiom drills, Anthogyr) = 58 total; implants placed in all
 - **Additional:** 16 osteotomies without implant placement for bone tissue analysis
 - **Implants:** Axiom system (Anthogyr)
@@ -62,11 +62,11 @@ Cadaver study (21 mandibles, 58 implants) showing OD (Densah burs) significantly
 
 ## 4. Key Results and Benchmarks
 - IT: OD 34.9±19.1 Ncm vs SD 23.6±9.8 Ncm (p=0.036) — significant
-- IT-ISQ correlation: OD ρ=0.527 (moderate positive); SD not reported as significant
+- IT-ISQ correlation: ρ=0.527 (moderate positive), not split by group
 - Bone density: significant increase with OD vs SD (p=0.026) on CBCT
 
 ## 5. Limitations and Future Work
-- Cadaveric formalin-fixed tissue — no biological healing or bone remodeling
+- Cadaveric tissue — no biological healing or bone remodeling
 - Abstract-only; methodological details (ISQ values, implant geometry) not fully accessible
 - Need: in vivo clinical confirmation of IT and bone density findings
 
