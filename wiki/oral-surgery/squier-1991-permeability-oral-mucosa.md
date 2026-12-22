@@ -12,8 +12,6 @@ pdf_filename: N/A
 source_collection: pubmed-abstract
 tags: [oral-mucosa, permeability, keratinized-mucosa, nonkeratinized-mucosa, lipid-barrier, drug-delivery, buccal-mucosa, hard-palate, gingiva, epithelial-barrier, oral-histology]
 relations:
-  - type: reinforces
-    target: oral-mucosal-epithelial-turnover-overview
   - type: extends
     target: squier-1981-keratinization-sulcular-epithelium
 ---
