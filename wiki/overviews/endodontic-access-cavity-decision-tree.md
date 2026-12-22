@@ -263,3 +263,9 @@ TEC 표준        CBCT 처방 (술전 3D 파악)
 - [[overviews/calcified-canal-negotiation-stepwise-overview]] — 석회화 근관 탐색 단계별 전략 — 적응증 판단부터 가이드·외과까지 (synthesizes 5 newer papers that point to this page)
 
 <!-- thesis-reviewed: 2026-10-30 -->
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[endodontics/irrigation/llena-2020-outcome-root-canal-treatments-provided]] [retrospective] — cohort of 585 primary root canal treatments followed 1–6 years: healing was 97.4% without a lesion, 86.2% with lesions of 1–4 mm and 47.1% above 4 mm. Preoperative infection outweighs access geometry, so a small access must never cost disinfection.
