@@ -26,7 +26,7 @@ relations:
 
 Retrospective cohort (J Dent Sci 2024, Seoul National University), 13 patients / 14 implant displacements into the maxillary sinus retrieved by endoscopic-assisted bony-window surgery.
 
-Displacement AFTER functional loading caused significantly worse sinus opacification (3.6 vs 1.7, p=0.019) and osteitis (wall ≥3 mm in 2/5) than perioperative displacement; timing was the only variable independently predicting both opacification and wall thickness (p=0.013), and all 14 cases had inadequate site preparation despite residual bone <5 mm.
+Displacement AFTER functional loading caused significantly worse sinus opacification (3.6 vs 1.7, p=0.019) and osteitis (wall ≥3 mm in 2/5) than perioperative displacement; timing was the only variable associated with both opacification and wall thickness in univariate regression (both p=0.013), and none of the 14 cases showed site preparation although mean residual bone was 4.7 mm.
 
 Clinical implication: prevent displacement with site-specific bone grafting when residual bone is thin, and remove displaced implants promptly — especially post-loading ones — before osteitis sets in; opacification resolved (0.4) by 6 months after removal.
 
@@ -34,18 +34,18 @@ Clinical implication: prevent displacement with site-specific bone grafting when
 
 후향 코호트 (J Dent Sci 2024, 서울대), 상악동으로 변위된 임플란트 13명/14건을 내시경 보조 골창 수술로 제거.
 
-기능부하 이후 변위가 수술 중 변위보다 상악동 opacification(3.6 vs 1.7, p=0.019)과 osteitis(벽≥3mm 2/5)를 유의하게 악화; 변위 시점만이 opacification·벽두께를 독립적으로 예측(p=0.013), 14건 모두 잔존골<5mm인데 site preparation이 전무.
+기능부하 이후 변위가 수술 중 변위보다 상악동 opacification(3.6 vs 1.7, p=0.019)과 osteitis(벽≥3mm 2/5)를 유의하게 악화; 단변량 회귀에서 opacification·벽두께 모두와 연관된 변수는 변위 시점뿐(각 p=0.013), 평균 잔존골 4.7 mm인데 14건 모두 site preparation 흔적 없음.
 
 임상적 의미: 잔존골이 얇으면 site-specific 골이식으로 변위 예방, 변위 시(특히 기능부하 후) osteitis 진행 전 신속 제거 — 제거 6개월 후 opacification은 0.4로 소실.
 
 ## Summary
 
-A Seoul National University retrospective cohort that shifts the lens on implants displaced into the maxillary sinus from *how to remove them* to *what damage they do*. Across 13 patients (14 displacements), it grades sinus opacification and wall thickness and asks which patient/timing factors drive sinus pathology. The headline: **displacement after functional loading is markedly worse than displacement during surgery** — higher opacification and true osteitis — and **timing** is the only independent predictor of both. It also exposes a preventable pattern: every case had residual bone under 5 mm yet none had received site preparation (grafting or short implants) before the original placement. Removal reversed the opacification (mean 0.4 at 6 months). It is the graded-evidence companion to the technique-focused [[implants/an-2017-treatment-dental-implant-displacement-maxillary-sinus]].
+A Seoul National University retrospective cohort that shifts the lens on implants displaced into the maxillary sinus from *how to remove them* to *what damage they do*. Across 13 patients (14 displacements), it grades sinus opacification and wall thickness and asks which patient/timing factors drive sinus pathology. The headline: **displacement after functional loading is markedly worse than displacement during surgery** — higher opacification and true osteitis — and **timing** is the only factor associated with both (univariate regression). It also exposes a preventable pattern: mean residual bone was only 4.7 mm yet no case had received site preparation (grafting or short implants) before the original placement. Removal reversed the opacification (mean 0.4 at 6 months). It is the graded-evidence companion to the technique-focused [[implants/an-2017-treatment-dental-implant-displacement-maxillary-sinus]].
 
 ## Key Contributions
 
 1. Quantifies the **impact** of a displaced implant (opacification 0–4, wall thickness/osteitis) rather than only the retrieval technique.
-2. Identifies **timing of displacement** (post-loading ≫ perioperative) as the dominant independent predictor of sinus pathology.
+2. Identifies **timing of displacement** (post-loading ≫ perioperative) as the main univariate correlate of sinus pathology.
 3. Flags a modifiable **site-preparation gap** — no grafting/short implants in any case despite residual bone <5 mm.
 
 ## Methodology
