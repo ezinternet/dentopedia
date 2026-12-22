@@ -17,7 +17,7 @@ relations:
     note: supplies the recurrence endpoint that hypertonic dextrose prolotherapy cohort work has been missing — Choi 2026 quantified VAS/MMO after 66 intra-articular dextrose or PDRN sessions but no dislocation-recurrence data, whereas Zhou 2014 (charted here, 41/45 free of dislocation or subluxation for >6 months after 2 mL 50% dextrose) is one of only two prolotherapy studies in the field with recurrence as the outcome
   - type: refines
     target: tmj/zhang-2024-arthrocentesis-injectable-agent-tmd-sr
-    note: bounds the scope of the HA-first / PRP-emerging / corticosteroid-cautious injectable hierarchy to arthrocentesis-adjunct indications — for recurrent dislocation this review finds no isolable evidence at all for HA, corticosteroids, PRP or BoNT intra-articularly, because every candidate report combined injection with surgery, arthroscopy or post-procedural immobilisation
+    note: bounds the scope of the time-dependent injectable ranking (HA+PRP, i-PRF, BMAC) to arthrocentesis-adjunct indications — for recurrent dislocation this review finds no isolable evidence at all for HA, corticosteroids, PRP or BoNT intra-articularly, because every candidate report combined injection with surgery, arthroscopy or post-procedural immobilisation
 ---
 
 ## Three-line Summary
@@ -104,7 +104,7 @@ This mapping review from the Cracow/Warsaw group (Polish National Medical Instit
 - [[tmj/abrahamsson-2020-treatment-of-temporomandibular-joint-luxation]] — SR restricted to recurrence-prevention injections (5 RCTs), re-charted here as a secondary mapping source
 - [[tmj/tarhio-2023-causes-and-treatment-of-temporomandibular]] — 260-patient cohort establishing that 61.9% of luxations recur, i.e. the denominator problem this paper's 5-study evidence base has to answer
 - [[tmj/lin-2026-rapid-reduction-of-temporomandibular-joint]] and [[tmj/stolbizer-2020-anterior-dislocation-of-the-temporomandibular]] — the acute reduction step that precedes everything mapped here; neither page addresses recurrence prevention, which is where this paper sits
-- [[tmj/zhang-2024-arthrocentesis-injectable-agent-tmd-sr]] — SR proposing an HA-first / PRP-emerging / corticosteroid-cautious hierarchy, but only for arthrocentesis-adjunct use; this review shows none of those agents has isolable evidence for recurrent dislocation
+- [[tmj/zhang-2024-arthrocentesis-injectable-agent-tmd-sr]] — NMA ranking HA+PRP (1 month), i-PRF (3 months) and BMAC (≥6 months), but only for arthrocentesis-adjunct use; this review finds no isolable evidence for HA, corticosteroids or PRP in recurrent dislocation
 - [[tmj/al-hamed-2026-pharmacological-intraarticular-tmd-nma]] — NMA ranking intra-articular pharmacological agents in painful iTMD (MESNA, HA, glucosamine + HA) at low-to-very-low certainty; the agents it ranks are essentially absent from the recurrent-dislocation evidence base
 - [[pdrn/choi-2026-efficacy-prolotherapy-temporomandibular-joint-disorders]] — the one human cohort quantifying hypertonic dextrose prolotherapy outcomes in TMD (n=66, VAS 4.34→1.00, MMO 31.0→40.8 mm) but on pain and opening rather than recurrence, which is exactly the endpoint this review's Zhou 2014 entry contributes
 - [[botulinum-toxin/bae-2025-ultrasonographic-assessment-lateral-pterygoid-muscle]] — the ultrasound-guided lateral pterygoid injection anatomy that the BoNT recurrent-luxation studies excluded from this review actually target, so the BoNT gap here is a route-and-effect-attribution gap rather than an absence of literature
