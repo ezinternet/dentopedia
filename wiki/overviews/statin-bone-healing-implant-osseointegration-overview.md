@@ -185,6 +185,12 @@ The OR 5.1 for hypercholesterolemia (P = 0.046, just under threshold) is counter
 - **Delivery**: this is the most likely determinant. The positive preclinical work used controlled-release carriers (PLGA, hydrogel microspheres, HA); Katanec 2026 explicitly calls for hydrogels, polymeric microspheres, or electrospun membranes before clinical adoption. Implant-surface statin coatings remain preclinical, with low loading efficiency (Sun 2023) and one negative coating study (Tahamtan 2020).
 - **Bottom line**: no evidence-based protocol exists (Rallis 2025). Any use today is experimental.
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[bone-regeneration/ahmadpour-2025-local-delivery-of-various-hormonal]] [sr, abstract-only] — systematic review of 22 animal and in-vitro studies of local growth hormone, parathyroid hormone and calcitonin with bone graft: most reported better bone formation, and none was in humans. The same preclinical-only position as local statins.
+
 ## Related Papers
 
 **Synthesized here**
