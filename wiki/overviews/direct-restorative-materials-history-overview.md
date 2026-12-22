@@ -21,7 +21,7 @@ relations:
 > - **수축 문제의 재정의**: 문제는 수축량이 아니라 **중합수축 응력(polymerization shrinkage stress)**. 저수축 monomer(silorane·ormocer)는 "동등할 뿐 우월하지 않았다" (Ferracane, Magno, Kruly). 단 2026 umbrella review에서는 ormocer 실패율이 12.1%(주로 변연 열화)로 더 높아, **모든 신소재가 동등선에 도달한 것은 아니다**(Fernandez 2026, 초록 기반).
 > - **Bulk-fill(2010년대 초)**: 4–5 mm 일괄 광중합. 임상 성적은 적층충전 (Incremental Layering) 과 동등 (Silva, Boaro) — 이후 근거가 뒤집힌 게 아니라 **더 굳어졌다**: Zailai 2025 SR+MA(9 RCT, 632개) 실패율 **RR 0.82 (0.33–2.01), NS**; Chaple Gil 2026 네트워크 메타분석 (Network Meta-Analysis, NMA, 12 RCT, 2급 와동)은 ormocer·overlay·flowable·sculptable **어느 아형도** 6·12·24개월 변연적합·파절·유지에서 차이 없음.
 > - **해소된 각주**: Kruly 2018의 유일한 유의 소견이던 "12개월 변연적합은 conventional 우세"는 저수축 **계열 전체**(silorane 포함)엔 남지만, bulk-fill 한정으론 2026 NMA가 6·12·24개월 모두 차이 없음으로 정리 — 즉 bulk-fill은 "각주 달린 동등"에서 벗어났다.
-> - **아말감의 퇴장**: 임상 성적은 여전히 경쟁력 있음 — 아말감 중앙생존 >16년 vs 레진 ~11년(Bhagwat), 대규모 real-world 연간실패 3.5% vs 4.5%(Tobias, HR 1.29, **단면 수복은 차이 없음**), Cochrane·SR은 5년 생존 유사(Worthington, Al-Sulimman RR 0.96 NS). 퇴장의 주동력은 성능이 아니라 **미나마타 협약(Minamata Convention) 수은 규제**.
+> - **아말감의 퇴장**: 임상 성적은 여전히 경쟁력 있음 — 아말감 중앙생존 >16년 vs 레진 ~11년(Bhagwat), 대규모 real-world에서는 반대로 레진 실패가 더 적음(11.87% vs 아말감 17.38%, Tobias; 비무작위), Cochrane·SR은 5년 생존 유사(Worthington, Al-Sulimman RR 0.96 NS). 퇴장의 주동력은 성능이 아니라 **미나마타 협약(Minamata Convention) 수은 규제**.
 > - **GIC 계보**: 상아질과의 **화학적 접착 + 지속적 불소 유리 + 상아질에 가까운 열팽창계수**가 정체성. CGIC/HVGIC/RMGIC로 분화, HVGIC는 비외과적 수복(ART)의 핵심. **WHO 2021 필수의약품 등재** (Ge 2024).
 > - **접착의 70년**: etch-and-rinse(EAR) → self-etch(SE) → universal adhesive. 단 "universal은 진정 만능이 아니며 술자 의존적"이고, 하이브리드층(hybrid layer)은 가수분해·내인성 MMP로 분해된다 (Breschi 2025).
 > - **현재 프론티어**: bioactive resin(항균 monomer·이온 유리·재광화 (Remineralization))과 alkasite(Cention N). **In-vitro 유망하나 임상적 우월성은 미입증** (Melo, Lee) — 이 판정을 체계적 문헌고찰 (Systematic Review, SR) 수준으로 확인해 주는 것이 Tuygunov 2024(Ca/P 개질 GIC: 포함 5편 전부 in-vitro, 종단 임상자료 0). 게다가 CPP-ACP 개질은 **불소 유리를 오히려 줄일 수 있다** — 생리활성은 공짜로 더해지는 게 아니라 GIC 계보의 정체성이던 불소와 맞바꾸는 것.
@@ -86,16 +86,16 @@ This last point matters for how the history reads. Kruly's one statistically sig
 
 ## 2. The posterior-durability line — amalgam's dominance and phase-out
 
-Amalgam framed the entire composite narrative: it was the **posterior standard composites had to displace**. Crucially, our clinical evidence shows amalgam's retreat is **regulatory, not performance-based**:
+Amalgam framed the entire composite narrative: it was the **posterior standard composites had to displace**. The main driver of amalgam's retreat is **regulatory**; the clinical comparison is mixed:
 
 | Evidence | Finding |
 |---|---|
 | [[resin/worthington-2021-composite-vs-amalgam-cochrane-sr]] (Cochrane SR+MA) | 5-year survival **similar**; composite trends slightly higher for secondary caries (non-inferiority uncertain) |
 | [[dental-materials/al-sulimman-2025-composite-amalgam-failure-risk-sr-ma]] (SR+MA, 13 studies) | Failure risk **RR 0.96 (0.68–1.34), NS** |
-| [[dental-materials/tobias-2024-amalgam-composite-survival-big-data]] (real-world, >650k patients) | Amalgam 3.5% vs composite 4.5% annual failure (**HR 1.29**); driven by multi-surface — **single-surface no difference** |
+| [[dental-materials/tobias-2024-amalgam-composite-survival-big-data]] (real-world, 668,952 restorations) | Composite failed **less**: 11.87% vs amalgam 17.38% (OR for amalgam 1.255); near-equal at 4–5 surfaces (17.86% vs 18.51%); non-randomized |
 | [[dental-materials/bhagwat-2025-amalgam-composite-posterior-longevity-sr]] (SR) | Amalgam median survival **>16 y** vs composite **~11 y**, but gap **narrowing** post-2015 |
 
-The through-line: amalgam still holds or beats composite on raw longevity (especially multi-surface, high-caries-risk), yet is being phased out because of the **Minamata Convention** mercury restrictions — an environmental/health driver, not a clinical-failure one. Secondary caries, not the material's mechanics, is composite's dominant failure mode.
+The through-line: the longevity evidence is mixed (a narrative SR favors amalgam, the meta-analyses show no clear difference, and the largest cohort favors composite), and amalgam is being phased out because of the **Minamata Convention** mercury restrictions — an environmental/health driver, not a clinical-failure one. Secondary caries, not the material's mechanics, is composite's dominant failure mode.
 
 Secondary caries is also where the third lineage was supposed to win, and the 2023 evidence locates exactly where it does. [[caries/ge-2023-glass-ionomer-secondary-caries-sr-ma]] (SR+MA, 64 RCTs; 8,310 GIC vs 5,857 amalgam/composite restorations, 1–10-year follow-up) found GIC restorations developed significantly less secondary caries than **amalgam** (permanent teeth RR 0.20, primary teeth RR 0.55) but were statistically equivalent to **resin composite** in both dentitions. Read historically: the fluoride-release advantage was real against the material it was designed to replace, but in the composite era it no longer shows as a secondary-caries difference.
 
