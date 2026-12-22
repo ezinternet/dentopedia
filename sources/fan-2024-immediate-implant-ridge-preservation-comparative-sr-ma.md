@@ -43,7 +43,7 @@ PROSPERO CRD42024503989. RoB2 for risk-of-bias. Mean differences (MD), odds rati
 
 ## 4. Key Results
 - 11 RCTs included; 353 IIP vs 348 ARP patients.
-- MBL: IIP significantly greater reduction — non-molar MD −0.36 mm (95% CI −0.64 to 0.07), molar MD −0.41 mm (95% CI −0.49 to −0.32).
+- MBL: IIP significantly greater reduction — non-molar MD −0.36 mm (95% CI −0.64 to −0.07, P=.01; the abstract prints the upper bound as 0.07, a sign error against the results text), molar MD −0.41 mm (95% CI −0.49 to −0.32).
 - PES: no difference (MD −0.05, 95% CI −0.52 to 0.43).
 - Implant failure: no difference (OR 2.09, 95% CI 0.98–4.44).
 - HW change, FGM change, patient satisfaction: no difference.
