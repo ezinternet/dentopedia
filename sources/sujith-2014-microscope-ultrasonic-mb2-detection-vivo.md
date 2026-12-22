@@ -3,7 +3,7 @@ title: "Microscope magnification and ultrasonic precision guidance for location 
 authors: Ramachandra Sujith, Kiranmurthy Dhananjaya, Vishwajit Rampratap Chaurasia, Deepa Kasigari, Anusha Channabasappa Veerabhadrappa, Sachin Naik
 year: 2014
 date: 2014-12-01
-doi: 10.4103/2231-0762.144593
+doi: 10.4103/2231-0762.149045
 journal: Journal of International Society of Preventive and Community Dentistry 4(Suppl 3):S209-S213
 category: [endodontics/anatomy]
 pdf_path: /Users/oracleneo/llm-wiki/papers/sujith-2014-microscope-ultrasonic-mb2-detection-vivo.pdf
