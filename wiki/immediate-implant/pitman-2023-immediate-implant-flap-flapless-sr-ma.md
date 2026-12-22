@@ -16,37 +16,46 @@ relations:
     target: surendra-2025-flapless-versus-flapped-crestal-bone
 ---
 
+> [!warning] Correction (2026-12-22)
+> Re-read against the published abstract. Earlier versions gave no numbers and claimed a soft-tissue volume benefit and "operator-dependent" differences. The abstract reports one significant pooled benefit (horizontal buccal bone) and says clinical and aesthetic outcomes were underreported.
+
 ## Three-line Summary
 
-Systematic review and meta-analysis (RCTs only, Cosyn group; PubMed/WoS/Embase/Cochrane to June 2022) comparing mucoperiosteal flap vs flapless surgery for single immediate implant placement, with primary outcome of horizontal buccal change.
+SR+MA of 5 RCTs (140 patients, 140 single immediate implants; flapless 68, flap 72; 6–12 months of follow-up; search to June 2022) comparing flapless with flap surgery; four of the five RCTs involved (nearly) intact alveoli.
 
-Flapless surgery showed a tendency toward better horizontal buccal hard tissue and soft tissue volume preservation; clinical and esthetic differences between approaches were small and largely operator-dependent.
+Flapless surgery preserved more horizontal buccal bone (mean difference 0.48 mm, 95% CI 0.13–0.84, p=0.007); implant survival did not differ (RR 1.00, 95% CI 0.93–1.07).
 
-When socket anatomy permits (intact buccal plate, adequate keratinized tissue), flapless IIP favors buccal tissue preservation; flap elevation combined with GBR remains indicated for cases with buccal defects.
+Clinical relevance is unclear: clinical and aesthetic outcomes were underreported, three of the five RCTs were at high risk of bias, and the result does not address sockets with buccal defects.
 
 ## 세줄요약
 
-SR+MA (Cosyn 그룹, RCT만; PubMed/WoS/Embase/Cochrane, 2022년 6월까지): 단일 즉시식립 시 mucoperiosteal flap vs flapless — 주 결과: 수평 협측 변화량.
+단일 즉시식립 (Immediate Implant Placement, IIP)에서 무피판 (Flapless)과 판막 (Flap) 수술을 비교한 RCT 5편(140명, 임플란트 140개, 추적 6–12개월)의 체계적 문헌고찰·메타분석 (Systematic Review and Meta-Analysis, SR+MA); 5편 중 4편은 (거의) 온전한 발치와가 대상.
 
-Flapless군은 수평 협측 hard tissue 및 연조직 용적 보존에서 약간 우위; 임상·심미 지표 차이는 소폭이며 술자 기술 의존적.
+무피판이 수평 협측 골을 0.48 mm 더 보존했고 (95% CI 0.13–0.84, p=0.007), 임플란트 생존율은 차이가 없었다 (RR 1.00, 95% CI 0.93–1.07).
 
-협측 골판 온전·충분한 각화 점막이 있는 경우 flapless IIP가 협측 조직 보존에 유리; 협측 결손이 있는 경우에는 flap + GBR 병합이 적응증이다.
+임상·심미 결과 보고가 부족해 임상적 의미는 불분명하고, 5편 중 3편은 비뚤림 위험이 높으며, 협측 결손이 있는 발치와에는 적용할 수 없다.
 
 ## Summary
-Aim: impact of mucoperiosteal flap elevation for single IIP on buccal hard/soft tissue changes, clinical, esthetic and patient-reported outcomes. PubMed/WoS/Embase/Cochrane to June 2022. RCTs comparing flapless vs flap IIP included. Primary outcome: horizontal buccal change.
+Pitman et al. (Cosyn group) isolated the effect of raising a mucoperiosteal flap at single immediate implants. On CBCT, flapless surgery left about half a millimetre more horizontal buccal bone. Survival was the same. Vertical buccal bone and pain could not be pooled, although the available studies pointed towards flapless surgery.
 
 ## Key Contributions
-- 핵심 데이터는 Results 섹션 참조.
-- 자세한 contribution은 원문 Introduction/Discussion 참고.
+- RCT-only estimate of the bone cost of flap elevation: 0.48 mm horizontally
+- Shows that aesthetic and clinical benefit is unproven, not merely small
 
 ## Methodology
-PRISMA. Two reviewers. RoB Cochrane. Random-effects meta-analysis.
+PubMed, Web of Science, Embase, Cochrane plus manual search to June 2022; 1,029 records → 5 RCTs; two at low and three at high risk of bias. Primary outcome: horizontal buccal bone change. **Abstract-level extraction**: the held PDF contains the abstract and references only, so per-study data and methods details could not be checked.
 
 ## Results
-(본문 기반: flapless 군이 horizontal buccal change·연조직 양 보존에서 약간 우위 경향; clinical/esthetic 차이는 작음. 술자 술기 의존.)
+
+| Outcome | Flapless vs flap |
+|---|---|
+| Horizontal buccal bone change | MD 0.48 mm favouring flapless (95% CI 0.13–0.84), p=0.007 |
+| Implant survival | RR 1.00 (95% CI 0.93–1.07), p=0.920 |
+| Vertical buccal bone change, pain | Not pooled; available studies consistently favoured flapless |
+| Clinical and aesthetic parameters | Underreported; no conclusion |
 
 ## Clinical Relevance
-단일 IIP에서 flapless가 가능한 case (intact buccal plate, good keratinized tissue)에서는 협측 골·연조직 보존 우위. Flap이 필요한 결손 case에서는 GBR과 함께 시행. Cosyn 시리즈 (4편)의 한 부분.
+Supports flapless placement when the socket is intact. The abstract gives no comparison for sockets with buccal defects, so a "raise a flap when the defect is ≥2 mm" rule cannot be attributed to this paper.
 
 ## Related Papers
 - [[immediate-implant/esthetic-soft-tissue/seyssens-2021-immediate-implant-connective-tissue-graft-sr-ma]] — Cosyn 시리즈 — CTG
@@ -55,5 +64,5 @@ PRISMA. Two reviewers. RoB Cochrane. Random-effects meta-analysis.
 - [[immediate-implant/gap-grafting/mansouri-2025-flapless-immediate-implant-bone-grafting-sr-ma]] — flapless + 골이식 SR+MA
 
 ## Sources
-- Source: 
+- Source: `pitman-2023-immediate-implant-flap-flapless-sr-ma.md`
 - PDF: `pitman-2023-immediate-implant-flap-flapless-sr-ma.pdf`
