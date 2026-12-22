@@ -136,6 +136,12 @@ When the implant (or the tooth being replaced) is inclined, an **angled abutment
 
 **Bottom line**: Tilt when anatomy demands it — the clinical data say it works. Minimize the angle, control the occlusal load direction, use minimum-angle multiunit abutments, and be most conservative in resorbed bone and parafunctional patients.
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[implants/sahoo-2024-finite-element-analysis-influence-implant]] [in-vitro] — bench and finite element study of 8 immediately loaded implants: oblique loading caused 2.6–3.9× the micromotion of vertical loading whatever the angulation, and a 30° tilt did not increase it. Load direction matters more than tilt in this model.
+
 ## Related Papers
 
 - [[implants/full-arch/lin-2018-clinical-performance-tilted-versus-axial]] — SR: tilted ≈ axial in survival, MBL, prosthesis, PROMs (foundational equivalence claim).
