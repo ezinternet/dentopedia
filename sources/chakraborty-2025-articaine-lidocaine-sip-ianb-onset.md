@@ -19,7 +19,7 @@ Double-blind RCT (n=100 adults, India, 2025) comparing 4% articaine (1:100,000 e
 
 Articaine showed significantly faster onset (4.3 vs 7.8 min), longer duration (120.8 vs 64.9 min) and better pain control (SF-MPQ 1.09 vs 1.63) — all p<0.001 — despite the lignocaine arm using higher-concentration vasoconstrictor (1:80,000 epi).
 
-In the SIP context, IANB onset is extended approximately 50% vs healthy tissue (7.8 min vs typical ~5 min for lidocaine), providing clinically critical timing data for endodontic planning.
+Lignocaine onset in SIP was 7.8 min, longer than the ~5 min reported for healthy tissue elsewhere; this trial had no healthy-tissue group, so the comparison is cross-study only.
 
 ## 세줄요약
 
@@ -27,7 +27,7 @@ In the SIP context, IANB onset is extended approximately 50% vs healthy tissue (
 
 아르티카인이 발현 시간(4.3 vs 7.8분)·지속 시간(120.8 vs 64.9분)·통증 강도(SF-MPQ 1.09 vs 1.63) 모두 유의하게 우수했다(p<0.001), 리그노카인 군의 더 높은 혈관수축제 농도(1:80,000)에도 불구하고.
 
-SIP 환경에서 리도카인 IANB 발현은 건강 조직 대비 약 50% 연장(~7.8분 vs ~5분)되어 근관 치료 마취 타이밍 예측에 핵심 데이터다.
+SIP에서 리도카인 IANB 발현은 7.8분으로 다른 연구의 건강 조직 수치(~5분)보다 길지만, 이 연구에는 건강 조직 대조군이 없어 연구 간 비교일 뿐이다.
 
 ## Summary
 
@@ -39,7 +39,7 @@ Diagnosis confirmed by electric pulp test (EPT) reading of 80 = gold standard fo
 
 ## Why Ingested
 
-Provides onset time data for 2% lignocaine IANB in SIP context: 7.8 min (vs ~5 min in healthy tissue). The inflamed pulpal environment extends lidocaine onset approximately 50% compared to healthy adults — clinically critical data for endodontic cases.
+Provides onset time data for 2% lignocaine IANB in SIP context: 7.8 min (vs ~5 min in healthy tissue). The comparison with healthy adults is across studies; this trial had no such group.
 
 → [[local-anesthesia/chakraborty-2025-articaine-lidocaine-sip-ianb-onset]]
 
