@@ -12,8 +12,6 @@ pdf_filename: N/A
 source_collection: pubmed-abstract
 tags: [junctional-epithelium, sulcular-epithelium, keratinization, epithelial-attachment, gingival-sulcus, periodontal-disease, permeability, barrier-function, oral-histology]
 relations:
-  - type: reinforces
-    target: oral-mucosal-epithelial-turnover-overview
   - type: extends
     target: squier-1991-permeability-oral-mucosa
 ---
