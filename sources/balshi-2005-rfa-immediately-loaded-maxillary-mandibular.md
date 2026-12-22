@@ -20,7 +20,7 @@ full_text: false
 
 Prospective study (n=51 patients, 344 Brånemark System implants; 276 with complete RFA data; Teeth-in-a-Day immediate-loading protocol; 4 RFA timepoints: placement, 30d, 60d, 90d) quantifying ISQ stability trajectories after immediate loading.
 
-ISQ dipped from 70.35 at placement to 66.38 at 30 days (osseointegration dip), then recovered to 68.01 at 60 days and 68.82 at 90 days; softer bone, posterior jaw, and female sex were associated with lower ISQ at all timepoints; 98.5% implant survival.
+ISQ dipped from 70.35 at placement to 66.38 at 30 days, then rose to 68.01 at 60 days and 68.82 at 90 days; the maxilla was lower than the mandible and softer bone was lower at every timepoint, while the sex difference was significant only on the day of surgery; 98.5% implant survival.
 
 This "stability dip-and-recovery" trajectory established the canonical ISQ pattern for immediately loaded implants; the minimum 2-month undisturbed healing recommendation derives directly from when the dip resolves.
 
@@ -28,7 +28,7 @@ This "stability dip-and-recovery" trajectory established the canonical ISQ patte
 
 전향적 연구(n=51명, 344 Brånemark System 임플란트; RFA 완전 데이터 276개; Teeth-in-a-Day 즉시부하 프로토콜; 식립·30일·60일·90일 4회 RFA 측정) — 즉시부하 후 ISQ 안정성 궤적 정량화.
 
-ISQ 식립 시 70.35 → 30일 66.38(최저: 골재형성 dip) → 60일 68.01 → 90일 68.82 회복; 연조직·구치부·여성에서 모든 시점에 낮은 ISQ; 임플란트 생존율 98.5%.
+ISQ 식립 시 70.35 → 30일 66.38(최저: 골재형성 dip) → 60일 68.01 → 90일 68.82 회복; 모든 시점에서 상악이 하악보다, 무른 골이 단단한 골보다 낮았고 성별 차이는 수술 당일에만 유의; 임플란트 생존율 98.5%.
 
 이 '안정성 dip-and-recovery' 궤적이 즉시부하 임플란트의 고전적 ISQ 패턴을 정립했으며, dip 해소 시점(약 2개월)에서 최소 무부하 치유 권고가 유래.
 
@@ -46,14 +46,14 @@ ISQ 식립 시 70.35 → 30일 66.38(최저: 골재형성 dip) → 60일 68.01 �
 
 1. **ISQ stability dip trajectory**: Established the now-classic pattern — immediate loading causes an ISQ decrease in the first month (placement 70.35 → 30d 66.38), followed by recovery (60d 68.01 → 90d 68.82). This "osseointegration dip" was attributed to adaptive bone remodeling.
 2. **Predictor stability levels**: Defined clinically relevant "predictor" ISQ values for different bone conditions in immediately loaded splinted implants — soft bone, reduced bone, and long-span lever arms identified as highest risk.
-3. **Bone type / jaw position / sex effects**: Lower ISQ in softer bone types (Lekholm-Zarb classification), posterior vs anterior jaw, and female vs male patients — all consistent with reduced bone density.
+3. **Bone type / jaw position / sex effects**: Lower ISQ in softer bone and in the maxilla at all timepoints; anterior vs posterior differed only in the maxilla at 30 days; female vs male differed only on the day of surgery.
 4. **Clinical protocol implication**: Recommended a minimum 2-month undisturbed healing period to allow the ISQ dip to pass before considering modification of immediate loading protocols.
 5. **High survival in immediate loading**: 98.5% implant survival in 51 patients under Teeth-in-a-Day protocol demonstrated the clinical viability of immediate loading with proper case selection.
 
 ## 3. Methodology and Architecture
 
 - **Protocol**: Teeth-in-a-Day (immediate functional loading) using Brånemark System implants placed in edentulous bone or extraction sites
-- **RFA measurement**: Osstell device (SmartPeg); measured at placement (T0), 30 days (T1), 60 days (T2), 90 days (T3)
+- **RFA measurement**: Osstell device (L-shaped transducers, parallel to the ridge); measured at placement (T0), 30 days (T1), 60 days (T2), 90 days (T3)
 - **ISQ metric**: 임플란트 안정성 지수 (Implant Stability Quotient, ISQ) scale 1–100
 - **Analysis**: Means ± SE reported; comparisons across bone type (I–IV), jaw position (anterior/posterior), and sex
 - **Exclusion from analysis**: 68 implants missing one or more RFA timepoints → 276 analyzed (276/344 = 80.2%)
@@ -69,10 +69,10 @@ ISQ 식립 시 70.35 → 30일 66.38(최저: 골재형성 dip) → 60일 68.01 �
 | 90 days (T3) | 68.82 ± 0.49 |
 
 - **Implant survival**: 98.5% at 90 days (5 failures out of 344)
-- **Bone type**: Type IV (soft) lowest ISQ at placement; ISQ increases from type IV→I (denser)
-- **Jaw position**: Posterior ISQ < Anterior ISQ at all timepoints
-- **Sex**: Female ISQ < Male ISQ; difference most pronounced in soft bone types
-- **Most critical "predictor" ISQ concern**: Soft bone + posterior + female combination → lowest stability profile; longest span between implants creates lever-arm risk
+- **Bone type**: types 2 vs 3 and 3 vs 4 differed at each timepoint (P < .02); change over time was significant only in types 2 and 3
+- **Location**: maxilla < mandible at all timepoints (P < .02); anterior vs posterior differed only in the maxilla at 30 days
+- **Sex**: female < male on the day of surgery only
+- **Most critical "predictor" ISQ concern**: female, posterior maxilla, type 4 bone has the lowest predictor range (64 ± 7); long spans between implants create lever-arm risk
 
 ## 5. Limitations and Future Work
 
