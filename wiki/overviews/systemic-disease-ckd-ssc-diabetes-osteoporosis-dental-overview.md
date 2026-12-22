@@ -248,6 +248,13 @@ Functional impact:
 
 ---
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[implants/survival/dambrosio-2023-systemic-diseases-medications-influence]] [sr] — umbrella review of 8 systematic reviews: bisphosphonates did not significantly affect implant survival (4.70% vs 3.57% failure in osteoporotic vs healthy patients), while SSRIs and PPIs carried a consistent negative signal. It supports treating osteoporosis as a planning factor, not a contraindication.
+- [[periodontics/botelho-2022-umbrella-review-oral-systemic]] [sr+ma] — umbrella review of 293 meta-analyses linking oral disease, mainly periodontitis, with 28 non-communicable diseases including diabetes. Association only.
+
 ## Related Papers
 
 - [[drug/systemic-disease/elhusseiny-2024-oral-health-children-chronic]] — source: pediatric CKD oral manifestations and dental protocol (Axis 1)
