@@ -24,7 +24,7 @@ text_filename: khalil-2024-posterior-maxillary-teeth-sinus-mucosal-thickening.tx
 
 Retrospective cross-sectional CBCT study (n=124 patients, 992 posterior maxillary teeth, Egypt 2023–2024) using multivariable logistic regression to quantify independent predictors of maxillary sinus mucosal thickening (MT).
 
-Periapical lesion was the dominant predictor (AOR=32.7), followed by first molar position (AOR=3.97) and severe periodontal bone loss (AOR=2.75); even extracted teeth carried less MT risk than present teeth without periapical lesions (AOR=19.8 vs reference); MT prevalence was 72.6% of patients.
+Against extracted sites, AOR was 32.7 for teeth with a periapical lesion and 19.8 for teeth without one (about 1.7-fold between them); severe periodontal bone loss had AOR 2.75, and first molars 3.97 (outside its own printed CI); MT prevalence was 72.6% of patients.
 
 Pre-sinus-lift CBCT should specifically assess first molars and second molars for periapical lesions and severe periodontal bone loss, with ENT collaboration for significant thickening before augmentation.
 
@@ -32,7 +32,7 @@ Pre-sinus-lift CBCT should specifically assess first molars and second molars fo
 
 후향적 CBCT 단면연구 (n=124명, 992치, 이집트 2023–2024): 다변량 로지스틱 회귀로 상악동 점막비후 (Mucosal Thickening, MT) 독립 예측인자 정량화; MT 유병률 72.6%.
 
-치근단 병변 (Periapical Lesion) 이 가장 강한 예측인자 (AOR=32.7); 제1대구치 (AOR=3.97), 중증 치주골 소실 (AOR=2.75) 순; 발치 부위 대비 치근단 병변 없는 치아도 AOR=19.8로 유의하게 높음.
+발치 부위 대비 AOR은 치근단 병변 (Periapical Lesion) 있는 치아 32.7, 없는 치아 19.8 — 병변 자체의 추가 효과는 약 1.7배; 중증 치주골 소실 AOR=2.75, 제1대구치 AOR=3.97(원문 CI 1.82–3.10과 불일치).
 
 상악동거상술 전 콘빔 전산화 단층촬영 (CBCT)에서 제1·2대구치의 치근단 병변과 치주골 소실을 집중 평가하고, 유의한 점막비후 시 이비인후과 협진 권고.
 
@@ -67,18 +67,18 @@ This retrospective cross-sectional study quantified the independent contribution
 | RPMT Type 1 (vs Type 0) | 2.24 | 1.54-3.26 | <0.001 |
 | Severe periodontitis | 2.75 | 1.29-5.86 | 0.009 |
 | Mild-moderate periodontitis | 1.68 | 1.19-4.93 | 0.03 |
-| Periapical lesion present | 32.7 | 4.53-83.61 | <0.001 |
+| Periapical lesion (vs extracted) | 32.7 | 4.53-83.61 | <0.001 |
 | No periapical lesion (vs extracted) | 19.8 | 8.18-74.23 | <0.001 |
 | Gender | NS | — | 0.28 |
 
-**Key insight**: Extracted teeth (reference category) showed lowest MT odds — i.e., tooth presence itself (regardless of pathology) is associated with higher MT risk. Even teeth without periapical lesions carry AOR=19.8 vs extracted sites.
+**How to read the tooth-condition ORs**: the reference is *extracted sites*, so 32.7 (periapical lesion) and 19.8 (tooth without lesion) share one baseline; the lesion itself adds only about 1.7-fold (32.7/19.8) over a lesion-free tooth, with very wide CIs. The printed first-molar AOR (3.97 in the table, 3.79 in the abstract) lies outside its own CI (1.82–3.10), so treat it as unreliable. Extracted sites had the lowest odds of mucosal thickening.
 
 **Pathophysiology**: Bacterial toxins and cytokines from periapical/periodontal lesions spread to sinus mucosa via porous bone, blood, and lymphatic routes → mucosal inflammation → thickening.
 
 ## Key Contributions
 
 - Highest resolution AOR analysis for specific tooth positions and types (premolar vs molar)
-- Confirms periapical lesion as the dominant predictor (AOR=32.7 — far exceeding other factors)
+- Teeth with periapical lesions had the highest AOR (32.7 vs extracted sites), but lesion-free teeth were already 19.8 against the same reference
 - Identifies first molar as highest-risk tooth position for sinus involvement
 - RPMT Types 1-2 (root contact/proximity) associated with ~2× MT risk
 - Recommends: pre-treatment CBCT for second molars with periodontal involvement; collaborate with ENT for significant MT
