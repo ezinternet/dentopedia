@@ -19,19 +19,19 @@ PubMed 감시(one-cone technique) — 단일콘+bioceramic의 **임상·방사�
 
 ## Three-line Summary
 
-SR+MA of 3 RCTs (n=259) comparing single-cone bioceramic obturation vs conventional techniques on clinical and radiographic periapical healing at 6–18 months.
+SR+MA restricted to RCTs (3 trials, n=259) comparing single-cone bioceramic obturation versus conventional techniques (warm vertical compaction or single-cone with resin sealer) on clinical and radiographic periapical healing at 6, 12, and 18 months.
 
-Single-cone bioceramic showed numerically higher periapical success at all time points (6 mo: 88.7% vs 76.4%; 12 mo: 87.1% vs 76.4%; 18 mo: 92.0% vs 90.7%) but no statistically significant differences (OR 1.12–2.09, all p>0.05).
+Single-cone bioceramic yielded numerically higher success at every time point (88.7/87.1/92.0% vs 76.4/76.4/90.7%) but no statistically significant difference was detected (OR 1.12–2.09, all p>0.05); GRADE certainty was low and heterogeneity was high at early time points (I²=63.3% at 6 mo, resolving to 0% at 18 mo).
 
-GRADE certainty is low due to only 3 RCTs, risk of bias, and imprecision; gap narrows by 18 months, suggesting potential equivalence with longer follow-up.
+The evidence base is thin (only 3 eligible RCTs, short follow-up, one with high risk of bias), so the clinical message is that no difference has been shown — neither superiority nor equivalence, given the wide confidence intervals — and workflow simplicity remains the main argument for single-cone bioceramic.
 
 ## 세줄요약
 
-RCT 3편(259명) SR+MA — 단일콘 bioceramic 충전법과 전통 충전법의 6–18개월 임상·방사선학적 치근단 치유를 비교.
+단일콘 바이오세라믹 충전 대 전통 기법을 비교한 RCT만을 포함한 SR+MA (RCT 3편, 259명); 6·12·18개월 치근단 치유를 평가했다.
 
-단일콘 bioceramic은 모든 추적 시점에서 수치상 높은 치근단 성공률을 보였으나(6개월: 88.7% vs 76.4%; 12개월: 87.1% vs 76.4%; 18개월: 92.0% vs 90.7%) 통계적으로 유의한 차이 없음(OR 1.12–2.09, 모두 p>0.05).
+수치상으로는 바이오세라믹이 모든 시점에서 높았으나(88.7/87.1/92.0% vs 76.4/76.4/90.7%) 통계적 유의차는 없었고(OR 1.12–2.09, 전부 p>0.05) GRADE 근거수준은 낮음이었다.
 
-GRADE 근거수준은 낮음(RCT 3편만, 비뚤림 위험, 비정밀성); 18개월에 격차 축소로 장기 추적 시 동등성 시사 가능성 있음.
+포함 RCT가 3편에 불과하고 추적 기간이 짧아 결론은 '차이가 입증되지 않음'이고(신뢰구간이 넓어 동등성 증명도 아님), 임상적 강점은 술식 단순성과 수분 내성에 있다.
 
 ## 1. Document Information
 
