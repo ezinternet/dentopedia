@@ -14,6 +14,7 @@ source_papers:
   - wiki/implants/osteotomy-thermal/bento-2023-steel-versus-zirconia-drills-heat.md
   - wiki/implants/survival/solderer-2019-removal-failed-dental-implants-revisited.md
   - wiki/implants/khaohoen-2023-biomaterials-dental-implants-bone-density-narrative-review.md
+  - wiki/implants/coyac-2019-preclinical-model-links-osseo-densification-misfit.md
 tags: [dense-bone, sclerotic-bone, D1-bone, thermal-osteonecrosis, heat-generation, osteotomy, drilling-protocol, posterior-mandible, reimplantation, explantation]
 ---
 
@@ -81,6 +82,12 @@ No single paper in this wiki tests the intersection — dense posterior-mandibul
 7. **Investigate host factors before re-drilling.** A history of repeated failure at the same site — especially if paired with failures elsewhere — matches Solderer's "cluster effect," a signal to screen for systemic or genetic contributors (glycemic control, smoking, bone metabolic disease, parafunction/occlusal overload) before another surgical attempt.
 8. **Confirm bone quality and rule out infection before choosing immediate vs. delayed reimplantation.** The two are equivalent in outcome only when bone is adequate and infection is absent (Solderer); extended buccal-plate defects need GBR staging first.
 9. **Favor larger-diameter, rough-surface implants for the replacement fixture** (Solderer) — but do not compensate for a difficult prior thermal history by over-drilling or over-torquing, which recreates the original risk.
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[implants/coyac-2019-preclinical-model-links-osseo-densification-misfit]] [animal, abstract-only] — rat study: implants placed with high misfit densified the surrounding bone but produced micro-fractures, a wide zone of dying osteocytes and resorption. In dense bone, mechanical compression is a second injury alongside heat.
 
 ## Gaps & Future Research
 
