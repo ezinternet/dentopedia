@@ -11,11 +11,6 @@ source: lima-2018-depth-cure-bulk-fill-resin.md
 source_collection: pubmed-abstract
 full_text: false
 tags: [bulk-fill-composite, depth-of-cure, microhardness, degree-of-conversion, irradiance, light-curing-unit, bottom-top-ratio]
-relations:
-  - target: overviews/resin-light-curing-degree-of-conversion-overview
-    type: contributes_to
-  - target: overviews/direct-resin-restoration-adhesion-placement-overview
-    type: contributes_to
 ---
 
 ## Three-line Summary
