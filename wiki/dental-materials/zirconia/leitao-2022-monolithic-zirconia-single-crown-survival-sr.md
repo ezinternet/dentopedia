@@ -19,7 +19,7 @@ First SR+MA exclusively on monolithic zirconia (MZ) tooth-supported CAD/CAM sing
 
 Data quality was limited by very short mean follow-up (1.07 years), moderate-only NOS quality for all included studies, and high heterogeneity (I²=93.74%) preventing a precise pooled estimate; no chipping was reported (by definition, monolithic design).
 
-Bruxism subgroup showed markedly reduced marginal integrity (31.60%) and no significant correlation between survival rate and cementation type or follow-up duration, highlighting bruxism as the primary identifiable risk factor.
+The one included study that enrolled patients with bruxism (Hansen 2018, 84 crowns) reported a marginal-integrity success rate of 31.60% although its crown survival was 98.81%; survival did not correlate with cementation type or follow-up duration.
 
 ## 세줄요약
 
@@ -27,7 +27,7 @@ Bruxism subgroup showed markedly reduced marginal integrity (31.60%) and no sign
 
 평균 추적기간 1.07년(단기)·전 연구 중등도 NOS·높은 이질성(I²=93.74%)으로 정확한 풀드 추정치 산출 불가; 칩핑 없음(모놀리식 설계 특성).
 
-이갈이(Bruxism) 아군에서 변연 완전성 31.60%로 급격히 저하; 생존율과 합착 방식·추적기간 간 유의한 상관 없음 — 이갈이가 주요 위험인자.
+이갈이 (Bruxism) 환자를 포함한 연구 1편(Hansen 2018, 84개)에서 변연 완전성 성공률이 31.60%였으나 생존율은 98.81%; 생존율과 합착 방식·추적기간 간 유의한 상관 없음.
 
 ## Summary
 
@@ -39,7 +39,7 @@ Leitão et al. (2022) is the first SR+MA specifically focused on monolithic zirc
 - Demonstrates clinical viability of MZ (SR 91–100%) but highlights data scarcity
 - Shows no chipping (by definition — monolithic, no veneer layer)
 - BOP mean 29.12% — acceptable biological response
-- Identifies bruxism as a key risk factor (marginal integrity SR 31.60% in one bruxism cohort)
+- Reports low marginal-integrity success (31.60%) in the single study that included bruxism patients (84 crowns, survival 98.81%); this is one study, not a pooled bruxism effect
 - No significant correlation between SR and cementation type or follow-up duration (p>0.05)
 
 ## Methodology
@@ -61,7 +61,7 @@ Leitão et al. (2022) is the first SR+MA specifically focused on monolithic zirc
 | Survival range | 91% – 100% |
 | BOP mean | 29.12% |
 | Fractures (full replacement) | Reported in 3 studies |
-| Bruxism subgroup marginal integrity | 31.60% |
+| Marginal integrity in the one study with bruxism patients (Hansen 2018, 84 crowns) | 31.60% (survival 98.81%) |
 | Heterogeneity I² | 93.74% |
 | SR vs cementation (p) | 0.730 (NS) |
 | SR vs follow-up (p) | 0.454 (NS) |
