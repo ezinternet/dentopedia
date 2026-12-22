@@ -31,13 +31,18 @@ source_papers:
   - wiki/tmj/sa-2024-conservative-invasive-tmd-disc-displacement-sr.md
   - wiki/botulinum-toxin/bae-2025-ultrasonographic-assessment-lateral-pterygoid-muscle.md
   - wiki/radiology/mri/liedke-2026-tmj-structures-dental-dedicated-mri.md
+  - wiki/tmj/osama-2025-cbct-tmj-morphology-disc-displacement.md
+  - wiki/radiology/mri/krohn-2019-multi-slice-real-time-mri-tmj-dynamics.md
+  - wiki/tmj/woodford-2020-measurement-normal-pathological-mandibular-kinematics.md
+  - wiki/tmj/paddenberg-schubert-2025-bilateral-real-time-mri-rotation-translation.md
+  - wiki/tmj/lesic-2023-bennett-angle-condylar-jaw-movements.md
 tags: [tmj, anatomy, functional-anatomy, articular-disc, bilaminar-zone, retrodiscal-tissue, lateral-pterygoid, condyle, articular-eminence, capsule, internal-derangement, disc-displacement, osteoarthritis, overview]
 ---
 
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - **다루는 것**: 교과서 TMJ 시상단면 그림(하악와·관절융기·원판 A/IZ/P·이중판대·외측익돌근·관절낭·과두·외이도)의 각 구조를 **역할 → 정상 → 이상 소견 → 병리**로 한 줄씩 꿰는 해부 축 종합. 2026-12-02 해부·천공 배치 15편 + 기존 후방조직·OA·영상 페이지 10편, 총 25편.
+> - **다루는 것**: 교과서 TMJ 시상단면 그림(하악와·관절융기·원판 A/IZ/P·이중판대·외측익돌근·관절낭·과두·외이도)의 각 구조를 **역할 → 정상 → 이상 소견 → 병리**로 한 줄씩 꿰는 해부 축 종합. 2026-12-02 해부·천공 배치 15편 + 기존 후방조직·OA·영상 페이지 10편, 2026-12-23 골형태·운동 계측 5편, 총 30편.
 > - **핵심 테제**: 그림은 정적이지만 관절은 **두 단계 운동(회전→활주) 위에 얹힌 부착 체계**다. 병리는 "원판이 빠진다"가 아니라 **어느 부착이 무엇을 붙잡고 있었는지**의 문제로 읽어야 한다.
 > - **원판 (articular disc)**: 양오목, 중간대 (intermediate zone, IZ) 가장 얇고 후방대 (posterior band) > 전방대 (anterior band), 내측 > 외측 두께 — 두꺼운 테두리가 원판을 과두 위에 앉힌다. 정상 위치 과두 **11:30–12:30** (Young 2015). 원판 자체는 **무신경**(쥐, Alfaro 2025) → 변위 자체는 통증원이 아니다.
 > - **이중판대/후방조직 (bilaminar zone / retrodiscal tissue)**: 탄성 상판→고실판, 콜라겐 하판→과두, 사이 정맥총(전방운동 시 충혈) (Young 2015; 사람 사체에서 상판→연골성 외이도·고실부, 하판→과두 후면 확인, Christo 2005). 강성 <1 MPa라 **제동장치가 아니다**(돼지, Coombs 2017). 통증원이자 적응 구획 — 압박 시 위유사원판 (pseudo-disc)으로 섬유화.
@@ -48,12 +53,14 @@ tags: [tmj, anatomy, functional-anatomy, articular-disc, bilaminar-zone, retrodi
 > - **원판 천공 (disc perforation)**: 위치로 원인이 갈린다 — **후방 천공**(후방조직·원판 후단)은 전방 원판탈위·유착, **중앙 천공**은 만성염증·활막증식; 관절경 세척은 중앙형이 더 좋고 12개월 72% 만족 (Machon 2017, 33명).
 > - **천공 영상진단 (MRI)**: 관절경·수술 기준 AUC **0.79–0.81** (Millón Cruz 2024 n=355 민감 88.5%·특이 61.5% / Shen 2014 n=2,524 — 재계산 시 양성판독 민감도 ~49%) — **민감하지만 특이도는 낮은 선별검사**. 독립징후: 원판 변형(무정형 OR 44.9·안경형 11.7)·원판 중앙 신호변화·**골극**·과두 골수 저신호·골-골 접촉 (Kim 2021, Millón Cruz 2024). 지방억제 T2의 원판 중앙 고신호는 관절경과 7/7 일치(Yura 2011, 소표본). 사체에서 골극·편평화가 있으면 천공 면적이 크고 80세 이상 천공 52.9% (Iwanaga 2023) → **영상의 골극·편평화는 천공 의심 신호**.
 > - **과두·하악와 골변화**: 편평화·경화·미란·연골하낭종·골극 5유형; **피질 연속성 소실(미란·낭종)이 진단 가중치가 크고** 편평화·피질내 경화는 노화와 구분 불가. CT κ 0.71 > MRI 0.46 > 파노라마 0.16 (Song 2023). 후방 과두위치는 TMD 지표로 신뢰 불가 (Ma 2022).
+> - **CBCT로 원판변위를 읽을 수 있나 (Osama 2025, 294관절)**: 군 평균은 다르다 — 전방 관절융기 경사 대조 52.4° vs 정복성 49.1° vs 비정복성 46.0°, 내측 관절강 2.6 vs 2.1 vs 2.0 mm. 그러나 관절강 차이(0.2–0.7 mm)가 계측 오차(0.3–0.8 mm)와 겹치고 **민감도·특이도는 보고되지 않았다** → 원판 위치 판정은 여전히 MRI.
+> - **움직이는 관절을 보는 도구**: 실시간 MRI (real-time MRI)는 원판·과두 운동을 직접 보여주고(Krohn 2019), 축선기록·초음파 추적은 간편하나 정밀도가 낮으며, 치아 스플린트형 자기·광학 추적은 정확하나 번거롭다(Woodford 2020). 무증상이어도 과거 하악 타격 병력자는 좌우 베넷각 차이가 약 15°였다(대조 0.52°; Lesic 2023).
 > - **임상 takeaway**: ①무통성 클릭은 설명·관찰 ②통증은 후방조직 압박에서 — 원판 재위치를 성공 정의로 삼지 말 것 ③보존 우선(보존 ≈ 침습, Sa 2024) ④LPM 대상 술식(주사·근절개)은 부착 변이와 상악동맥 주행을 전제로 ⑤골변화 판정은 CT, 연조직은 MRI.
 > - **근거 수준 주의**: 2026-12-02 신규 15편 중 13편이 초록만 확보, 사체 연구는 전부 고령(평균 ~80세) 소표본. 외이도 (external acoustic canal, EAC) 근접성·이명 연관은 해부 근거 미보유.
 
 ## Three-line Summary
 
-Synthesis of 25 wiki pages (15 anatomy and disc-perforation papers ingested 2026-12-02 plus 10 existing retrodiscal, imaging and osteoarthritis pages) that walks the standard sagittal TMJ diagram structure by structure — fossa/eminence, condyle, disc (anterior band / intermediate zone / posterior band), bilaminar zone, lateral pterygoid, capsule and ligaments — stating for each its role, its normal appearance, its abnormal findings, and the pathology that follows.
+Synthesis of 30 wiki pages (15 anatomy and disc-perforation papers ingested 2026-12-02, 10 existing retrodiscal, imaging and osteoarthritis pages, and 5 bone-morphology and motion papers added 2026-12-23) that walks the standard sagittal TMJ diagram structure by structure — fossa/eminence, condyle, disc (anterior band / intermediate zone / posterior band), bilaminar zone, lateral pterygoid, capsule and ligaments — stating for each its role, its normal appearance, its abnormal findings, and the pathology that follows.
 
 The organizing finding is that TMJ pathology is best read as an attachment problem: the disc is aneural and sits at 11:30–12:30 held by its own thick borders and collateral ligaments, the retrodiscal tissue is too compliant to act as a brake (<1 MPa) yet is the pain source and the compartment that fibroses into a pseudo-disc, and whether the superior head of the lateral pterygoid even inserts into the disc is genuinely unresolved (0/10, 40/40, 72.2% disc–capsule, 60% disc + capsule across four cadaver series).
 
@@ -80,6 +87,7 @@ The two TMJs are also paired and coupled through the occlusion and the muscles, 
 - **Role**: The fossa is the resting socket; the eminence is the slope the condyle–disc unit translates down during the second half of opening.
 - **Normal**: Condyle and fossa are lined by fibrous connective tissue rather than hyaline cartilage, which the review describes as showing comparatively less damage over time and better repair ([[tmj/young-2015-internal-derangements-tmj-anatomy-diagnosis-management]]). The disc divides the joint into a superior (disco-temporal) and inferior (disco-condylar) compartment ([[tmj/tamimi-2025-radiographic-anatomy-temporomandibular-joint]]).
 - **Abnormal / pathology**: Degenerative bony change (flattening, sclerosis, erosion, subchondral cyst, osteophyte) on the temporal component as on the condyle ([[tmj/song-2023-understanding-tmj-osteoarthritis-pathophysiology]]). Translation past the eminence crest without return is luxation — covered in [[overviews/tmj-dislocation-reduction-recurrence-overview]], not repeated here.
+- **Shape in disc displacement**: On CBCT of 294 joints grouped by MRI, anterior eminence inclination was flatter with displacement (control 52.4°, DDR 49.1°, DDWR 46.0°) and fossa height lower in DDWR (6.1 vs 6.8 mm) ([[tmj/osama-2025-cbct-tmj-morphology-disc-displacement]]). The design is retrospective and cross-sectional, so a flat eminence may precede the displacement or follow it.
 
 ### 2. Mandibular condyle
 
@@ -170,9 +178,32 @@ The two TMJs are also paired and coupled through the occlusion and the muscles, 
 |---|---|---|
 | Bony change (erosion, cyst, osteophyte) | CT / CBCT (κ 0.71) | [[tmj/song-2023-understanding-tmj-osteoarthritis-pathophysiology]] |
 | Disc position, effusion, retrodisc signal | MRI (T2 mapping for retrodisc) | [[tmj/kakimoto-2024-comparison-t2-values-displaced-unilateral]] |
+| Disc displacement inferred from bone | CBCT shows group differences only; not a substitute for MRI (see below) | [[tmj/osama-2025-cbct-tmj-morphology-disc-displacement]] |
+| Disc and condyle in motion | Real-time MRI at 3 T (2–4 slices, 10 frames/s per slice) | [[radiology/mri/krohn-2019-multi-slice-real-time-mri-tmj-dynamics]] |
 | Disc perforation (suspicion) | MRI: disc deformity, mid-disc signal, osteophyte, marrow change; fat-sat T2 mid-disc high signal — confirm at arthroscopy | [[tmj/millon-cruz-2024-mri-reliability-tmj-disc-perforation]], [[tmj/kim-2021-deep-learning-mri-tmj-disc-perforation]] |
 | Point-of-care soft + hard tissue | Dental-dedicated MRI (feasibility; κ 0.36 vs CBCT 0.50) | [[radiology/mri/liedke-2026-tmj-structures-dental-dedicated-mri]] |
 | Structure checklist | Surfaces, disc, compartments, posterior attachment, muscles | [[tmj/tamimi-2025-radiographic-anatomy-temporomandibular-joint]] |
+
+### Can CBCT stand in for MRI in disc displacement?
+
+Not on the evidence held. Osama 2025 found smaller medial joint space in both displacement groups (2.1 and 2.0 vs 2.6 mm), the largest anterior space in DDR (2.7 vs 2.0 mm) and the smallest superior space in DDWR (2.3 vs 2.8 mm), and concludes that CBCT can detect changes associated with displacement. Three limits stop this from being a diagnostic test:
+
+- No sensitivity, specificity or cut-off is reported; only group means and regression odds ratios.
+- The significant joint-space differences (roughly 0.2–0.7 mm) overlap the study's own linear measurement precision (0.3–0.8 mm) and its 0.4 mm voxel.
+- Degenerative joint disease and facial asymmetry were excluded, and both joints of each patient were counted, so performance in an ordinary clinic is unknown.
+
+A narrow medial space or flat eminence on a CBCT taken for another reason can prompt a disc-focused examination. It does not establish displacement. This is consistent with the earlier caution on condylar position ([[tmj/ma-2022-condyle-position-chewing-side-preference-cbct]]).
+
+### Recording the joint in motion
+
+| Tool | What it gives | Limit | Basis |
+|---|---|---|---|
+| Real-time MRI | Disc and condyle seen directly; two joints in one pass | 3 T research setting | [[radiology/mri/krohn-2019-multi-slice-real-time-mri-tmj-dynamics]] (abstract-only) |
+| Axiography, ultrasonic tracking | Quick and simple in clinic | Low-fidelity data | [[tmj/woodford-2020-measurement-normal-pathological-mandibular-kinematics]] (SR, 109 articles; abstract-only) |
+| Magnetic or optoelectronic tracking on dental splints | Higher accuracy, less skin-motion error | Setup time and cost | same SR |
+| 4D CT | Direct 3D joint motion | Ionizing radiation, low sampling rate, slow processing | same SR |
+
+Using multi-slice real-time MRI, [[tmj/paddenberg-schubert-2025-bilateral-real-time-mri-rotation-translation]] measured mean excursions of 26.3° rotation with 14.3 mm anteroposterior condylar travel in 19 subjects, which is why a pure hinge model of opening misleads. Motion can also be abnormal without symptoms: athletes with an old one-sided mandibular blow had a mean right–left Bennett angle difference of 14.55–15.61°, against 0.52° in controls ([[tmj/lesic-2023-bennett-angle-condylar-jaw-movements]]). That study used ultrasonic tracking, the class Woodford rates as low-fidelity, and it is cross-sectional, so pre-injury angles are unknown.
 
 ## Clinical decision points
 
