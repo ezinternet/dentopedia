@@ -152,7 +152,7 @@ The 2016 Bologna GBR Symposium consensus report represents the first published e
 
 - [[bone-regeneration/buser-2023-gbr-implant-35years-basic-principle-review]] — Definitive 35-year GBR review by field pioneers; PASS principles, horizontal vs vertical membrane selection
 - [[bone-regeneration/sasaki-2021-barrier-membranes-tissue-regeneration-review]] — Component-based membrane taxonomy; GTR 4–6w vs GBR 16–24w barrier function requirement
-- [[bone-regeneration/mizraji-2023-barrier-membranes-gbr-overview]] — Independent Tier-1 reconfirmation of resorbable/non-resorbable taxonomy; quantified exposure-risk hierarchy
+- [[bone-regeneration/mizraji-2023-barrier-membranes-gbr-overview]] — narrative review of resorbable and non-resorbable GBR membranes (abstract only, no figures)
 - [[overviews/gbr-barrier-membrane-overview]] — Comprehensive membrane synthesis (17 papers); crosslinking, space maintenance, PASS, next-gen membranes
 - [[overviews/bone-regeneration-protocol-ladder]] — ARP/GBR decision ladder by socket defect type; membrane/flap/seal combinations
 - [[bone-regeneration/park-2022-collagen-membrane-fixation-ridge-volume]] — Membrane fixation not universally beneficial; membrane-type-dependent coronal effect
