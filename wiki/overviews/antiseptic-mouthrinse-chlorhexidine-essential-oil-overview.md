@@ -29,7 +29,7 @@ relations:
 > - **수술 후 적응증**: 치주·임플란트 수술 후 기계적 위생이 어려운 기간에 CHX 가글이 1주 치태 29–86%·출혈 최대 73% 감소; **0.12% + 항착색시스템(ADS)** 이 효능/부작용 비율 최적 (Solderer 2019, 11편). 단 PD 추가 개선은 없음.
 > - **EO의 강점 = 착색 없음 + 미생물 친화적**: Listerine형 EO는 CHX와 효능 유사하면서 착색 부작용이 없어 **장기 가정 사용 대안**. 12주 매일 사용에도 구인두 마이크로바이오타 유의 변화 없음(안전) (Plummer 2022); 반면 CHX는 7일 사용만으로도 다양성·질산환원균 감소 보고.
 > - **EO의 미생물 "reset" (단, 이해상충 주의)**: spike-in 절대정량 메타게놈 RCT에서 EO 가글이 4주 만에 이상증식(dysbiosis) 치태를 건강 조성으로 전환, 치은염 ≥37% 감소 — 단 Johnson & Johnson 후원 연구로 해석 주의 (Min 2024). 기전은 광범위 살균 후 건강 상재균 우선 재정착.
-> - **비치과적 보조변수**: 흡연자는 NSPT 후 가글의 항진균·치주 효과가 상쇄됨 (Basudan 2023); 허브 가글(miswak)은 항염은 CHX와 동등하나 Candida 억제는 CHX가 우월.
+> - **비치과적 보조변수**: 흡연자는 NSPT 후 가글의 항진균·치주 효과가 상쇄됨 (Basudan 2023); 허브 가글(miswak)은 항염에서 CHX와 유의차 없으나(치주염 환자는 없던 시험) Candida 억제는 CHX가 우월.
 > - **공통 한계 — 구조 개선 없음**: 모든 가글은 치태·염증을 줄일 뿐 PD/CAL을 회복시키지 못한다 (Escribano, Solderer). 가글은 **기계적 위생이 불충분한 환자·기간의 chemo-preventive 보조**일 뿐.
 > - **임상 결정 ladder**: 장기 가정 가글 → EO(효능≈CHX, 무착색, 미생물 친화); 단기·수술후·NSPT 보조·SPC 불순응 → 0.12% CHX(+ADS), 보통 2–4주 한정; 착색 우려·심미 환자 → EO 또는 허브 대안; 흡연자 → 가글 효과 기대치 하향.
 > - **확신도**: 효능·착색(축 1·4) 근거 강함(Cochrane + NMA); 미생물 reset(축 5)은 RCT지만 산업후원·단일연구 → 중간.
@@ -77,7 +77,7 @@ The microbiology axis separates the two agents further. Plummer 2022 (OMEGA subs
 ### Axis 6 — Indication-specific use and modifiers
 
 - **Post-surgery** (Solderer 2019): CHX is a chemo-preventive tool during the window when mechanical hygiene is impaired — 1-week plaque reduction 29–86%, bleeding up to 73%; use **0.12% + ADS**. No additional PD improvement.
-- **NSPT adjunct** (Basudan 2023): 0.12% CHX reduces periodontal inflammation in non-smokers; **smoking abolishes the benefit** (no periodontal or antifungal effect). Herbal *Salvadora persica* (miswak) equals CHX for anti-inflammation but CHX is superior for *Candida* suppression.
+- **NSPT adjunct** (Basudan 2023): 0.12% CHX reduces periodontal inflammation in non-smokers; in smokers no periodontal or antifungal benefit was detected. No participant had periodontitis. Herbal *Salvadora persica* (miswak) did not differ from CHX for anti-inflammation, but CHX is superior for *Candida* suppression.
 - **Non-compliant SPC** (Escribano 2010): low-concentration CHX controls plaque and pathogens when mechanical hygiene alone is insufficient.
 - **Home gingivitis control** (Figuero/James): EO or CHX; EO favored for long-term because of staining.
 - **Local antimicrobial delivery post-SRP** (Annisa 2023, SR+MA, 9 studies; 8 RCTs low bias): CHX chip (subgingival local delivery) reduces gingival index at 3 months vs other local antimicrobials (MD=−0.11, p=0.02), but is less effective for probing depth reduction at 1 and 3 months (MD=0.50–0.58mm in favor of others, p≤0.001); tetracycline/metronidazole/minocycline fibers/gels outperform CHX chip for pocket reduction. → **Choose local antimicrobial by primary endpoint: CHX chip for gingival inflammation, tetracycline/minocycline for pocket reduction.**
@@ -112,7 +112,7 @@ Every rinse in this synthesis controls plaque and inflammation but **does not im
 - [[periodontics/oral-hygiene-instruction/james-2017-chlorhexidine-mouthrinse-adjunctive-gingival]] — Cochrane SR+MA: CHX plaque SMD −1.45, staining SMD +1.07, no concentration superiority
 - [[periodontics/oral-hygiene-instruction/escribano-2010-low-concentration-chlorhexidine-periodontitis]] — RCT: 0.05% CHX+CPC effective on plaque/bleeding/pathogens in non-compliant SPC, no PD gain
 - [[periodontics/solderer-2019-chlorhexidine-rinses-periodontal-surgery]] — SR: post-surgical CHX, 0.12%+ADS best benefit/side-effect ratio, no PD improvement
-- [[periodontics/oral-hygiene-instruction/basudan-2023-chlorhexidine-salvadora-mouthwash-periodontal]] — RCT: 0.12% CHX = miswak for inflammation, CHX superior for Candida, smoking blunts benefit
+- [[periodontics/oral-hygiene-instruction/basudan-2023-chlorhexidine-salvadora-mouthwash-periodontal]] — RCT (periodontal inflammation, no periodontitis): 0.12% CHX and miswak not different for inflammation, CHX superior for Candida, smoking blunts benefit
 - [[oral-microbiology/min-2024-essential-oil-mouthrinses-plaque-microbiome]] — RCT (spike-in metagenomics): EO resets dysbiotic plaque, ≥37% gingivitis reduction (industry-funded)
 - [[oral-microbiology/plummer-2022-listerine-mouthwash-oropharyngeal-microbiota]] — RCT: 12-week Listerine Zero microbiota-neutral (vs CHX's known disruption)
 - [[periodontics/oral-hygiene-instruction/windhorst-2025-cpc-chx-plaque-gingivitis-sr-ma]] — SR+MA (14 RCTs): CPC = CHX for plaque/gingivitis in brushing (WMD 0.04, NS); CHX retains small advantage in non-brushing (WMD 0.55, p=0.003); CPC is the stain-free substitute for brushing patients
