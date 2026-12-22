@@ -37,17 +37,17 @@ relations:
 
 Double-blind RCT (n=62 healthy dental students; BMC Oral Health 2025; Chulalongkorn University, Thailand) comparing 2% lidocaine vs 2% mepivacaine — both with 1:100,000 epinephrine — for IANB, the most commonly used anesthetic in Asian dental practice.
 
-No statistically significant differences in onset (5.17 vs 5.52 min, p=0.435), duration (214 vs 234 min, p=0.073), or 10-minute success rate (78.6% vs 91.2%, p=0.161); both agents produce comparable anesthetic profiles in healthy young adults under conventional IANB technique.
+No statistically significant differences in onset (5.17 vs 5.52 min, p=0.435), duration (214 vs 234 min, p=0.073), or 10-minute success rate (78.6% vs 91.2%, p=0.161); no difference was shown, but the trial was underpowered (62 analyzed of 250 planned).
 
-Provides the empirical baseline for 2% lidocaine 1:100,000 epi IANB success rate in healthy adults (78.6%), establishing the floor against which SIP failure rates must be contextualized; also confirms mepivacaine superiority claims lack evidence in controlled conditions.
+The success rates are not a clean healthy-adult baseline: 18 participants were excluded after allocation for failed or delayed anesthesia, so 78.6%/91.2% overstate true IANB success; neither equivalence nor absence of a mepivacaine advantage can be concluded.
 
 ## 세줄요약
 
 무작위 이중맹검 임상시험 (Randomized Controlled Trial, RCT) (n=62 건강한 치대생; BMC Oral Health 2025; 쭐라롱콘 대학, 태국) — 2% 리도케인 vs 2% 메피바카인 (각 1:100,000 에피네프린) 하악 신경 차단 (Inferior Alveolar Nerve Block, IANB) 직접 비교.
 
-발현 (5.17 vs 5.52분, NS)·지속 (214 vs 234분, NS)·10분 내 성공률 (78.6% vs 91.2%, NS) 모두 유의차 없음; 건강한 젊은 성인 IANB에서 두 약제 동등.
+발현 (5.17 vs 5.52분, NS)·지속 (214 vs 234분, NS)·10분 내 성공률 (78.6% vs 91.2%, NS) 모두 유의차 없음; 단 계획 250명 중 62명만 분석한 과소검정이라 동등성은 입증되지 않음.
 
-2% 리도케인 1:100,000 에피 IANB의 건강 성인 기준선 성공률 78.6% 실측 제공 — 증상성 비가역성 치수염 (Symptomatic Irreversible Pulpitis, SIP) 실패율 맥락화의 기준점; 메피바카인 우월성 주장에 근거 없음 확인.
+배정 후 마취 실패·지연 18명을 제외했으므로 78.6%/91.2%는 실제 성공률보다 부풀려진 값 — 건강 성인 기준선으로 쓸 수 없고, 메피바카인 우월성 여부도 결론 불가.
 
 ## Study Design
 
@@ -74,6 +74,7 @@ Adverse events: 1 transient headache (mepivacaine group); 0 (lidocaine group); b
 ## Limitations
 
 - Underpowered (n=62 from planned 250); cannot claim formal equivalence
+- 18 participants excluded post-allocation for failed or delayed anesthesia (20 more for incomplete questionnaires): success rates are inflated
 - Exclusively healthy young adults; not generalizable to older/systemic patients
 - No painful procedure (not tested under actual clinical pain stimulus)
 - Duration by self-report only — subjective
@@ -81,6 +82,6 @@ Adverse events: 1 transient headache (mepivacaine group); 0 (lidocaine group); b
 
 ## Relation to Existing Wiki
 
-- **Gong 2026** ([[gong-2026-articaine-lidocaine-dental-anesthesia-meta-analysis]]): MA showing nerve block success rate between articaine and lidocaine RR 1.06 (NS) — consistent with this RCT's equivalence finding
-- **Li 2025** ([[li-2025-anesthesia-protocols-symptomatic-irreversible-pulpitis-meta-analysis]]): SIP MA; the 78.6% lidocaine success rate from this RCT is the healthy-adult baseline; SIP drops this substantially
+- **Gong 2026** ([[gong-2026-articaine-lidocaine-dental-anesthesia-meta-analysis]]): MA showing nerve block success rate between articaine and lidocaine RR 1.06 (NS) — same direction as this RCT's non-significant result, for a different drug pair
+- **Li 2025** ([[li-2025-anesthesia-protocols-symptomatic-irreversible-pulpitis-meta-analysis]]): SIP MA; the 78.6% lidocaine success rate from this RCT is a healthy-adult figure but not a clean baseline, because failed/delayed blocks were excluded after allocation
 - **Moore 2008** ([[moore-2008-lidocaine-epinephrine-pk-phentolamine-reversal]]): Dental-specific PK of 2% lidocaine 1:100,000 epi carpule; confirms pharmacokinetic safety of the drug used here
