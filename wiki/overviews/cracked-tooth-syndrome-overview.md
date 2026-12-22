@@ -367,6 +367,12 @@ Cluster 3의 합의("cuspal coverage는 standard")는 *무엇으로* 덮을지�
 
 ---
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[post-and-core/al-dabbagh-2024-circumferential-ferrule-fiber-posts-survival]] [sr+ma, abstract-only] — meta-analysis of 8 clinical studies (407 teeth): a full circumferential ferrule improved success of fibre-post teeth in direct comparison (RR 1.28, 95% CI 1.06–1.54), but not in the indirect analysis. For a cracked tooth needing a post, remaining ferrule is part of the prognosis.
+
 ## Strengths and Gaps
 
 ### 강점
