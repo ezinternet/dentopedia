@@ -22,6 +22,7 @@ source_papers:
   - wiki/oral-medicine/burning-mouth-syndrome/canfora-2025-burning-mouth-syndrome-pathogenesis-review.md
   - wiki/oral-medicine/burning-mouth-syndrome/canfora-2026-burning-mouth-syndrome-management-review.md
   - wiki/oral-medicine/burning-mouth-syndrome/mcmillan-2016-interventions-treating-burning-mouth.md
+  - wiki/orofacial-pain/ke-2025-trpc4-trigeminal-neuropathic-pain-mice.md
 relations:
   - type: extends
     target: price-2009-chloride-regulation-pain-pathway
@@ -136,6 +137,12 @@ Only **~3% of trigeminal nerve injuries progress to PTNP** (3.3% after facial fr
 - **Circuit anatomy & PTNP cascade** (Sections 6–7): two narrative reviews (kim-2024, korczeniewska-2022), no primary data in kim-2024, and korczeniewska-2022 is largely extrapolated from non-trigeminal (spinal/DRG) injury models by the authors' own admission. Treat both as a plausible mechanistic scaffold connecting Sections 1–3 to a concrete circuit and a post-traumatic clinical entity, not as direct clinical evidence.
 - **Translational gap**: subtype assignment needs neurophysiologic testing unavailable in most dental settings; peripheral Cl⁻/T-type analgesics are not clinically available.
 - **For decisions**, defer to [[oral-medicine-decision-ladder]] (BMS) or [[overviews/trigeminal-neuralgia-neuropathy-overview]] (TN/PTTN); this page exists to explain *why* those clinical branches behave as they do.
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[orofacial-pain/ke-2025-trpc4-trigeminal-neuropathic-pain-mice]] [animal] — mouse study: TRPC4 rose in the trigeminal ganglion after infraorbital nerve constriction, and blocking it reduced allodynia. A candidate target next to the chloride and calcium channel pathways above, with no human data.
 
 ## Related Papers
 
