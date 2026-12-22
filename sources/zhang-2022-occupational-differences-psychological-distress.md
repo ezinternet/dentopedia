@@ -61,7 +61,7 @@ Cross-sectional, self-report design precludes causal inference and the sample is
   4. Consultants' Mental Health Questionnaire — job stress/satisfaction
   5. Career-choice-regret items
 - **Analysis**: Descriptive prevalence plus multivariable analysis (odds ratios reported), stratified into separate models for dentists and dental nurses.
-- **Gap in available text**: the exact composite cutoff defining "burnout" prevalence (28.9%/23.6%, e.g., high-EE-only vs. all-three-domain-positive) is not spelled out in the condensed source text retained for this ingest — flagged here rather than assumed; re-check the full PMC article if the precise CMBI cutoff becomes clinically relevant.
+- **Burnout definition**: High burnout was defined as emotional exhaustion ≥27 **or** depersonalization ≥10 on the 22-item inventory (personal accomplishment ≤33 = low); this "either domain" rule gives higher prevalence than an all-three-domain definition.
 
 ## 4. Key Results and Benchmarks
 
