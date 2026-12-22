@@ -32,17 +32,17 @@ relations:
 
 ## Three-line Summary
 
-Largest RCT comparing 4% articaine vs 2% lidocaine for IANB in posterior mandibular implant surgery (n=577 patients, 1185 implants; two university centers, Turkey, 2019–2022): no significant difference in VAS pain during injection (p=0.778) or surgery (p=0.302), and no difference in lip numbness time (3.06 vs 2.96 min, p=0.678).
+RCT comparing 4% articaine vs 2% lidocaine for IANB in posterior mandibular implant surgery (n=577 patients, 1185 implants; two university centers, Turkey, 2019–2022): no significant difference in VAS pain during injection (p=0.778) or surgery (p=0.302), and no difference in lip numbness time (3.06 vs 2.96 min, p=0.678).
 
-Despite articaine group having implants placed anatomically closer to the mandibular canal (2.28 vs 2.45mm, p<0.05) and requiring significantly more release incisions (20.3% vs 12.3%, p<0.05), pain perception was identical — confirming IANB technique quality, not agent choice, is the primary success determinant.
+Despite articaine group having implants placed anatomically closer to the mandibular canal (2.28 vs 2.45mm, p<0.05) and requiring significantly more release incisions (20.3% vs 12.3%, p<0.05), pain scores did not differ. About 9% in each arm needed a second injection and were excluded, so the trial compares pain only among successful blocks; technique quality was not tested.
 
 Both agents provide adequate anesthesia for posterior mandibular implant placement via IANB; agent selection should be based on cost, availability, and risk profile (4% articaine carries higher paresthesia risk at higher concentration than 2% lidocaine).
 
 ## 세줄요약
 
-하악 후방부 임플란트 수술에서 하악신경차단 (Inferior Alveolar Nerve Block, IANB) 시 4% 아티카인 vs 2% 리도케인 최대 규모 무작위 대조시험 (Randomized Controlled Trial, RCT) (n=577, 1185 임플란트; 터키 2개 대학병원, 2019–2022): 주사 시 시각 통증 척도 (Visual Analogue Scale, VAS) (p=0.778)·수술 중 VAS (p=0.302)·입술 무감각 시간 (p=0.678) 모두 유의차 없음.
+하악 후방부 임플란트 수술에서 하악신경차단 (Inferior Alveolar Nerve Block, IANB) 시 4% 아티카인 vs 2% 리도케인 무작위 대조시험 (Randomized Controlled Trial, RCT) (n=577, 1185 임플란트; 터키 2개 대학병원, 2019–2022): 주사 시 시각 통증 척도 (Visual Analogue Scale, VAS) (p=0.778)·수술 중 VAS (p=0.302)·입술 무감각 시간 (p=0.678) 모두 유의차 없음.
 
-아티카인 군이 하치조신경관 (Mandibular Canal, MC)에 더 가까이 임플란트를 식립했고 (2.28 vs 2.45mm, p<0.05) 이완절개 (Release Incision) 더 많이 시행했음에도 (20.3% vs 12.3%, p<0.05) 통증 인식 동일 — IANB 성공의 핵심은 약제 선택이 아니라 술기 정확도임을 확인.
+아티카인 군이 하치조신경관 (Mandibular Canal, MC)에 더 가까이 임플란트를 식립했고 (2.28 vs 2.45mm, p<0.05) 이완절개 (Release Incision) 더 많이 시행했음에도 (20.3% vs 12.3%, p<0.05) 통증 점수는 차이 없음. 양군 약 9%는 2차 주사가 필요해 제외되어 성공한 마취만 비교한 결과이며, 술기 정확도는 검증하지 않음.
 
 하악 후방부 임플란트 IANB에서 두 약제 모두 적절한 마취 제공; 약제 선택은 비용·이용가능성·리스크 프로파일(4% 아티카인: 고농도로 인한 지각이상 위험 더 높음)로 판단.
 
