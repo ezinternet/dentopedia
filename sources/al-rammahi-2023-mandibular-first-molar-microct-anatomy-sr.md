@@ -23,7 +23,7 @@ Systematic review + meta-analysis of 30 micro-CT studies (PRISMA 2020; AQUA risk
 
 Pooled Vertucci Type IV dominates the mesial root (58.7%) and Type I the distal root (83.0%); middle mesial canal (MMC) prevalence reaches up to 46%; mesial-root isthmus varies widely (10–100%); high heterogeneity for all meta-analyses (I²=86–87%); 27/30 studies rated "moderate" risk of bias (AQUA); sample-size calculation missing in 93% of studies.
 
-MMC and mesial isthmus are key missed-canal targets with highly population-dependent prevalence — clinicians should troughing the developmental groove (up to 2 mm) to locate MMC orifices and use ultrasonics to clear isthmus tissue, accepting that pooled estimates cannot define a universal threshold due to high I².
+MMC and mesial isthmus are key missed-canal targets with highly population-dependent prevalence — clinicians should trough the developmental groove (up to 2 mm) to locate MMC orifices and use ultrasonics to clear isthmus tissue, accepting that pooled estimates cannot define a universal threshold due to high I².
 
 ## 세줄요약
 
