@@ -30,8 +30,8 @@ relations:
     type: reinforces
     note: "Initial FA disadvantage and temporal convergence pattern"
   - target: "orthodontics/clear-aligner/chong-2025-patient-experiences-cat-scoping-review"
-    type: refines
-    note: "Self-reported 21.8h/day vs population 36% full compliance"
+    type: extends
+    note: "Patient-reported outcome context (pain, OHRQoL, satisfaction)"
   - target: "orthodontics/clear-aligner/hamid-2026-complex-cases-aligners-ohip14"
     type: reinforces
     note: "OHIP-14 convergence at treatment end in both studies"
@@ -44,7 +44,7 @@ relations:
 > - 구강건강관련 삶의 질 (Oral Health-Related Quality of Life, OHRQoL) / OHIP-14: 3개월 CA 유리→**12개월 수렴**(p=0.156)
 > - 백색반점 (White Spot Lesion, WSL): CA 11.7% vs FA 31.7%(p=0.008) — CA 월등히 낮음
 > - 치태지수: 6개월 CA 1.2±0.5 vs FA 1.8±0.6(p<0.001)
-> - 자가보고 착용시간: 21.8±1.2시간/일 (일반 집단 36% 완전순응보다 높음)
+> - 자가보고 착용시간: 21.8±1.2시간/일 (자가보고라 과대보고 가능)
 > - 23.3% CA 환자가 장치 관리에 불편 호소
 > - 비발치 Class I/II 성인에 최적화된 연구 — 복잡 케이스 외삽 주의
 
@@ -74,7 +74,7 @@ Prospective parallel-group cohort; self-selected treatment with matching (age, s
 | VAS aesthetics "excellent" | — | — | 78.3% | 41.7% | p<0.001 |
 | VAS comfort | — | — | 7.8±1.4 | 5.9±1.6 | p<0.001 |
 | Pain VAS | 3.2±1.1 | 5.8±1.4 | 1.8±0.8 | 2.0±0.9 | p=0.234 (NS) |
-| OHIP-14 | 21.4±5.8 | 26.8±6.2 | 12.4±4.1 | 13.7±4.6 | p=0.156 (NS) |
+| OHIP-14 | 21.4±5.8 | 26.8±6.2 | 12.4±4.1 | 13.7±4.6 | p=0.156 (NS; abstract gives 0.342); group×time p=0.012 |
 | TSQ | — | — | 82.4±8.7 | 71.3±9.8 | p<0.001 |
 
 ### Objective Oral Health
@@ -96,4 +96,4 @@ For adult non-extraction patients where aesthetics and comfort are primary drive
 | Chehab 2026 | Narrative review | 140 studies | 3-phase trajectory; CA 65-75% superior | [[orthodontics/clear-aligner/chehab-2026-ohrqol-orthodontic-narrative-review]] |
 | Oliveira 2026 | Cross-sectional | 112 | Final CA 0% dissatisfied; initial FA 35.7% | [[orthodontics/clear-aligner/oliveira-2026-daily-life-impact-aligners-vs-fixed]] |
 | Hamid 2026 | Cohort | 60 | OHIP-14 converges at complex case completion | [[orthodontics/clear-aligner/hamid-2026-complex-cases-aligners-ohip14]] |
-| Chong 2025 | Scoping review | 37 studies | 36% full compliance in general population | [[orthodontics/clear-aligner/chong-2025-patient-experiences-cat-scoping-review]] |
+| Chong 2025 | Scoping review | 37 studies | OHRQoL/pain most studied | [[orthodontics/clear-aligner/chong-2025-patient-experiences-cat-scoping-review]] |
