@@ -160,6 +160,12 @@ PRF: 초기 2–3개월 통증 −66%·연조직 +75%·골충전 +85%, 6개월 �
 - [ ] `wiki/overviews/dry-socket-prevention-treatment.md` — Dry socket pathogenesis·예방·치료.
 - [ ] `wiki/overviews/deep-neck-infection-emergency-protocol.md` — 응급 protocol + 한국 의료 시스템.
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[pdrn/kim-2026-efficacy-submucosal-polydeoxyribonucleotide-injection-impacted]] [rct] — split-mouth RCT after impacted third-molar removal: submucosal PDRN lowered pain on days 3 and 7 (P < 0.05) without shortening its duration. Optional adjunct, with one trial behind it.
+
 ## Related overviews
 
 - [[overviews/drug-clinical-decision-ladder]] — 항생제·진통제·항응고제 (축 2·3)
