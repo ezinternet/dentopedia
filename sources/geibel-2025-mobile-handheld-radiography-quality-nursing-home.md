@@ -23,7 +23,7 @@ Prospective quality-assessment study (Gerodontology 2025; 127 single-tooth intra
 
 80% (101/127) of radiographs showed no quality limitations; periapical/periradicular bone structure was diagnostically assessable in 86% (109/127); field of view adequately covered the justifying indication in 84%; unexpected clinically important secondary findings (apical osteolysis, root remnants, other lesions) were discovered in 61% of radiographs.
 
-Qualitative defect rate (16%) and diagnostic adequacy metrics matched or exceeded published benchmarks for conventional wall-mounted units, with no significant increase in motion artifacts (4%) despite the challenging bedside-imaging setting; handheld radiography appears diagnostically equivalent to stationary units while enabling diagnostics in immobile patients who cannot attend conventional practice.
+Qualitative defect rate (16%) and diagnostic adequacy metrics matched or exceeded published benchmarks for conventional wall-mounted units, with few motion artifacts (4%) despite the challenging bedside-imaging setting; no side-by-side comparison was made, so equivalence is not shown; handheld units enable diagnostics in immobile patients who cannot attend conventional practice.
 
 ## 세줄요약
 
@@ -31,7 +31,7 @@ Qualitative defect rate (16%) and diagnostic adequacy metrics matched or exceede
 
 화질 제한 없음 80%(101/127); 근단/치주 골 구조 진단가능 86%(109/127); 정당 적응증 시야 포함 84%; 예상치 못한 임상적으로 중요한 부수소견(근단 골용해·근관 잔존 등) 61%에서 발견.
 
-화질 결함률(16%)과 진단 적절성 지표가 벽걸이형 장비 발표 기준과 동등 또는 우수; 침상 영상 어려움에도 운동 부유물 무증가(4%); 이동형이 정지형과 진단학적 동등성 입증하면서 클리닉 내원 불가 운동 제한 환자 진단 가능.
+화질 결함률(16%)과 진단 적절성 지표가 벽걸이형 장비 발표 기준과 동등 또는 우수; 침상 영상 어려움에도 움직임 아티팩트 4%; 직접 비교가 없어 동등성은 입증되지 않았으나, 클리닉 내원 불가 운동 제한 환자 진단 가능.
 
 ## 1. Document Information
 
