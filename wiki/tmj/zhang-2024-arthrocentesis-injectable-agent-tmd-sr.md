@@ -1,59 +1,77 @@
 ---
-title: "Arthrocentesis with injectable agents for temporomandibular disorders"
-authors: "Zhang et al., Chengdu University of Traditional Chinese Medicine (correspondence: Jie Yun)"
+title: "Arthrocentesis for temporomandibular joint disorders: a network meta-analysis of randomised controlled trials"
+authors: Jun-Ming Zhang, Jie Yun, Tian-Qi Zhou, Ying Zhang, Chao Gao
 year: 2024
 date: 2024-01-01
 doi: 10.1186/s12903-024-04858-7
 source: zhang-2024-arthrocentesis-injectable-agent-tmd-sr.md
 category: [tmj]
-evidence_level: sr
+evidence_level: sr+ma
 pdf_path: /Users/oracleneo/llm-wiki/papers/zhang-2024-arthrocentesis-injectable-agent-tmd-sr.pdf
 pdf_filename: zhang-2024-arthrocentesis-injectable-agent-tmd-sr.pdf
 source_collection: external
-tags: [arthrocentesis, hyaluronic-acid, prp, corticosteroid, tmd, injectable]
+tags: [arthrocentesis, hyaluronic-acid, prp, i-prf, bmac, corticosteroid, tmd, injectable, network-meta-analysis]
 ---
+
+> [!warning] Correction (2026-12-22)
+> Re-read against the full text. Earlier versions described this as a narrative review with an "HA first, PRP emerging, corticosteroid cautiously" hierarchy, a 1–3/year steroid limit and BTX data. None of that is in the paper. It is a network meta-analysis whose top-ranked agents are HA+PRP, i-PRF and BMAC, depending on follow-up time. BTX was not studied.
 
 ## Three-line Summary
 
-Systematic review (PubMed, Embase, Cochrane, Scopus, Web of Science; RCTs and controlled trials; narrative synthesis ± meta-analysis; Cochrane RoB 2.0) from Chengdu University (BMC Oral Health, 2024) evaluating injectable agents used as adjuncts to TMJ arthrocentesis for TMD.
+Network meta-analysis (NMA) of 40 RCTs (1,904 TMJs; search to 29 July 2024; PROSPERO CRD42024563975) ranking agents injected with TMJ arthrocentesis for pain (VAS) and unassisted maximum opening (UMO).
 
-Hyaluronic acid (HA) demonstrated the strongest evidence, with significant pain reduction and MMO improvement versus lavage alone; corticosteroids provided short-term relief but risk cartilage damage with repeated use (limit to 1–3/year); PRP showed comparable or superior outcomes to HA in some studies but protocol variability limits conclusions.
+By SUCRA the authors name HA+PRP best at 1 month, i-PRF at 3 months and BMAC at ≥6 months; hyaluronic acid (HA) alone ranked mid-table (51.6% for pain at 1 month, 29.1% at 3 months) and corticosteroid low (18.3% for pain, 0% for opening at ≥6 months).
 
-Intra-articular injection choice should follow an evidence hierarchy (HA first, PRP emerging, corticosteroids cautiously) — saline lavage alone already confers benefit, and no single optimal HA concentration or injection frequency has been defined.
+Read these as rankings, not proof of superiority: at 3 months only i-PRF beat placebo/lavage, the authors found no significant overall difference among the three top agents, and drug types, doses, HA molecular weight and PRP preparation were pooled.
 
 ## 세줄요약
 
-체계적 문헌고찰 (PubMed·Embase·Cochrane·Scopus·Web of Science; RCT 및 대조 연구; 서사 합성 ± 메타분석; Cochrane RoB 2.0) — TMJ 관절천자(Arthrocentesis) 보조 주사제 평가(BMC Oral Health, 2024).
+악관절 관절강세척 (Arthrocentesis) 병용 주사제를 비교한 네트워크 메타분석 (Network Meta-Analysis, NMA) — RCT 40편, 악관절 1,904개, 통증 (VAS)과 무보조 최대개구량 (Unassisted Maximum Opening, UMO) 평가.
 
-히알루론산(HA)이 가장 강한 근거: 생리식염수 세척 단독 대비 통증 및 최대개구량(MMO) 유의 개선; 코르티코스테로이드는 단기 효과 있으나 반복 시 연골 손상 위험(연 1–3회 제한); PRP는 일부 연구에서 HA와 동등·우수하나 프로토콜 이질성 큼.
+누적순위곡선하면적 (Surface Under the Cumulative Ranking Curve, SUCRA) 기준 저자가 꼽은 최상위는 1개월 히알루론산 (Hyaluronic Acid, HA)+혈소판풍부혈장 (Platelet-Rich Plasma, PRP), 3개월 주입형 혈소판농축섬유소 (Injectable Platelet-Rich Fibrin, i-PRF), 6개월 이상 골수흡인농축물 (Bone Marrow Aspirate Concentrate, BMAC); HA 단독은 중위권, 코르티코스테로이드 (Corticosteroid, CS)는 하위권.
 
-주사제 선택은 근거 위계(HA 우선, PRP 신흥, 스테로이드 신중) 따라야 하며 — 식염수 단독 세척만으로도 유의한 효과; 최적 HA 농도·주사 횟수는 미정.
+순위일 뿐 우월성 증명은 아님: 3개월에 위약·세척보다 유의하게 나은 것은 i-PRF뿐이고, 상위 세 약제 사이에 전체적으로 유의한 차이는 없었으며, 약제 종류·용량·제조법을 묶어 분석했다.
 
 ## Summary
-This systematic review from Chengdu University (BMC Oral Health, 2024) evaluates 관절천자 (Arthrocentesis) augmented with various injectable agents for 악관절증 (TMD). Hyaluronic acid (HA) demonstrated the most evidence-supported benefit when added to arthrocentesis lavage, showing significant pain reduction and 하악 최대개구량 (Maximum Mouth Opening, MMO) improvement versus lavage alone. Corticosteroids provided rapid short-term pain relief but risk joint damage with repeated use. Platelet-rich plasma (PRP) is an emerging option with comparable or superior outcomes to HA in some studies, though protocol variability limits conclusions. Saline lavage alone showed significant benefit over no treatment. The review provides a clinical framework for injectable agent selection.
+Zhang et al. (BMC Oral Health 2024;24:1108) compared injectables used with TMJ arthrocentesis across 40 RCTs. The best-ranked option changed with follow-up: HA+PRP at 1 month, i-PRF at 3 months, BMAC at ≥6 months. All three are regenerative (blood- or marrow-derived) approaches. HA alone and PRP alone beat placebo for pain at 1 month and at ≥6 months, but not at 3 months. The rankings rest on few trials per agent (two for BMAC, De Riu and Fayed) and on pooled drug classes, so they support hypotheses about timing more than a fixed treatment hierarchy.
 
 ## Key Contributions
-- Comprehensive synthesis of all injectable agent types used with arthrocentesis for TMD
-- Establishes HA as the most evidence-supported adjunct to arthrocentesis lavage
-- Positions PRP as promising emerging alternative with variable evidence
-- Clarifies risks of repeated corticosteroid injections (cartilage concern)
-- Informs clinical decision-making for agent selection in TMJ arthrocentesis
+- NMA that treats combinations (HA+PRP, HA+CGF, HA+CS) as separate interventions
+- Separates short (1 month), medium (3 months) and longer (≥6 months) follow-up
+- Adds newer agents (BMAC, CGF, microfragmented adipose tissue, tenoxicam) to the HA/PRP/steroid comparison
 
 ## Methodology
-- Databases: PubMed, Embase, Cochrane, Scopus, Web of Science
-- Inclusion: RCTs and controlled trials; arthrocentesis ± injectable agents for TMD
-- Primary: pain (VAS/NRS), MMO (mm)
-- Secondary: clicking/crepitus, jaw function, patient satisfaction
-- Narrative synthesis ± meta-analysis where feasible
-- Cochrane RoB 2.0
+- Embase, PubMed, Cochrane Library, Web of Science to 29 July 2024; RCTs only; patients diagnosed by RDC/TMD or DC/TMD without clear benefit from conservative care
+- Placebo node = lavage alone, saline/Ringer injection, sometimes with a splint
+- Outcomes: VAS pain, UMO; ≥1 month of follow-up; Cochrane RoB 2.0 (overall judged low risk of bias)
+- Frequentist NMA in Stata 17; SUCRA ranking; three inconsistent loops, all for VAS at 3 and ≥6 months
 
 ## Results
-- **Hyaluronic acid (HA)**: Strongest evidence; significant pain and MMO improvement vs. lavage alone
-- **Corticosteroids**: Short-term pain benefit; risk of cartilage damage with repeated injections — limit to 1–3 per year
-- **PRP**: Comparable/superior to HA in some studies; high preparation protocol variability
-- **BTX intra-articular**: Limited data; possible pain benefit in disc displacement with pain
-- **Saline lavage only**: Significant benefit vs. no treatment; HA augmentation adds further benefit
-- Optimal HA concentration, molecular weight, and injection frequency remain undefined
+
+SUCRA (%), higher = better rank (Table 2 of the paper):
+
+| Agent | 1 mo VAS / UMO | 3 mo VAS / UMO | ≥6 mo VAS / UMO |
+|---|---|---|---|
+| HA + PRP | **90.6** / 77.8 | 48.1 / 49.0 | 73.0 / 77.9 |
+| i-PRF | 50.1 / **81.4** | **74.2** / **95.6** | 45.8 / 80.6 |
+| BMAC | 54.0 / 75.1 | 73.9 / – | **99.6** / **95.8** |
+| FAT (microfragmented adipose tissue) | 81.1 / 73.6 | – / – | 71.4 / 79.5 |
+| PRP | 49.4 / 51.0 | 55.4 / 65.1 | 47.2 / 45.0 |
+| HA | 51.6 / 40.7 | 29.1 / 29.0 | 52.2 / 54.1 |
+| Corticosteroid | 48.4 / 32.6 | 30.6 / 34.8 | 18.3 / 0 |
+| Placebo/lavage | 16.9 / 15.0 | 33.5 / 44.9 | 14.8 / 24.1 |
+
+Significant versus placebo/lavage:
+- **1 month**: pain — HA+PRP (MD 2.19), HA (0.76), PRP (0.72); opening — i-PRF (1.20), HA+PRP (1.05), PRP (0.52)
+- **3 months**: only i-PRF, for pain (MD −1.10, 95% CI −2.12 to −0.08) and opening (1.30, 95% CI 0.69–1.91)
+- **≥6 months**: pain — HA+CGF, FAT, HA+PRP, PRP, HA, tenoxicam, HA+CS and CS; opening — i-PRF (1.85) and FAT (1.81). BMAC tops the ranking but is not in the paper's list of significant comparisons.
+
+Morphine tied with i-PRF for pain at 3 months (74.2%). Signs of the VAS differences are printed inconsistently in the paper, so magnitudes are given here without sign where direction is clear from the text.
+
+## Limitations
+- ≥6-month pain differences of about 5–10 VAS points are implausibly large and coincide with an inconsistent network loop; do not use them as effect sizes
+- HA molecular weight, steroid type, PRP preparation, dose and number of injections were pooled
+- No BMAC opening data at 3 months, so the three top agents cannot be fully compared; some funnel plots were asymmetric
 
 ## Related Papers
 - [[tmj/ijoms-2023-arthrocentesis-conservative-tmd-sr-ma]] — compares arthrocentesis to conservative management (without agent differentiation)
