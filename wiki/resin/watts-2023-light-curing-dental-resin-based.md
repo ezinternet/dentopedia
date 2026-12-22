@@ -24,15 +24,6 @@ tags:
   - camphorquinone
   - degree-of-conversion
   - depth-of-cure
-relations:
-  - target: resin/ferracane-2024-historical-perspective-dental-composite-restorative
-    type: contextualizes
-  - target: resin/yang-2022-bulk-fill-shrinkage-kinetics-fracture-toughness
-    type: relates-to
-  - target: resin/boaro-2019-bulk-fill-composites-clinical-properties-sr-ma
-    type: relates-to
-  - target: resin/lehmann-2026-distance-exposure-mode-degree-conversion-rbc
-    type: relates-to
 ---
 
 ## Three-line Summary
