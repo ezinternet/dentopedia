@@ -24,10 +24,6 @@ tags:
   - carbon-emissions
   - sdgs
   - scoping-review
-relations:
-  - target: "orthodontics/clear-aligner/almotairy-2026-ageing-effects-clear-aligner-materials-sr"
-    type: related
-    note: "Both examine aligner material properties; Almotairy focuses on mechanical ageing, Pai on environmental consequences of material degradation"
 ---
 
 ← [sources page](../../../sources/pai-2026-assessing-the-environmental-impact-of.md)
