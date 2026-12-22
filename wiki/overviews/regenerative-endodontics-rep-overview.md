@@ -145,6 +145,14 @@ Both achieve equivalent survival; REP preferred when root elongation is the goal
 
 ---
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[dental-trauma/vitali-2025-preoperative-factors-prognosis-regenerative-endodontic]] [sr+ma, abstract-only] — meta-analysis of 20 studies: healing exceeded 81% whatever the preoperative factor, whereas root development failed more often after trauma-related necrosis than after an anatomic anomaly (3.59×) and with a pre-existing apical lesion (2.55×), at very low certainty. Consent should separate healing from root maturation.
+- [[endodontics/regenerative/asgary-2024-immature-teeth-pulp-necrosis-management-umbrella]] [sr] — umbrella review of 31 reviews: MTA apexification forms a barrier faster than calcium hydroxide with similar success, and regenerative treatment gives better root length and wall thickness.
+- [[endodontics/regenerative/lopes-2021-regenerative-endodontic-procedures-umbrella]] [sr] — umbrella review of 29 systematic reviews: only 2 were rated high quality and 10 critically low, with broadly comparable success of regeneration and apexification. The certainty behind the pooled success rates above is limited.
+
 ## Related Pages
 
 - [[endodontics/regenerative/torabinejad-2017-ret-mta-apical-plug-sr-ma]] — survival/success equivalence SR+MA
