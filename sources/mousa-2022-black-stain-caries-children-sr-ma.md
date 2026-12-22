@@ -56,7 +56,7 @@ SR+MA (14편, 소아): 블랙 스테인 (Black Stain, BS) 아동에서 우식 �
 - Databases searched: PubMed, Scopus, Web of Science, and others (search details in abstract-level data)
 - Inclusion: observational studies comparing caries experience between BS and non-BS children
 - 14 studies included in quantitative synthesis
-- Statistical pooling: random-effects model (DerSimonian-Laird)
+- Statistical pooling: fixed-effect model for caries likelihood; random-effects for teeth and surfaces
 - Heterogeneity assessed via I² statistic
 - Outcomes:
   1. Likelihood of having caries (OR)
