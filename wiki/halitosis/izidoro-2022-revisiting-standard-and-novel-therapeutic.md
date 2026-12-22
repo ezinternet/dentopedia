@@ -17,16 +17,6 @@ tags: [halitosis, VSC, treatment, classification, ISBOR, oral-malodor, chlorhexi
 relations:
   - target: "[[halitosis/silva-2017-estimated-prevalence-halitosis-sr]]"
     type: "extends"
-  - target: "[[halitosis/memon-2022-aetiology-associations-halitosis-systematic]]"
-    type: "complements"
-  - target: "[[halitosis/mortazavi-2020-drug-related-halitosis-systematic]]"
-    type: "complements"
-  - target: "[[halitosis/kumbargere-2019-interventions-managing-halitosis]]"
-    type: "references"
-  - target: "[[halitosis/huang-2022-efficacy-of-probiotics-in]]"
-    type: "complements"
-  - target: "[[halitosis/wang-2022-clinical-efficacy-photodynamic-therapy]]"
-    type: "complements"
 ---
 
 ## 한국어 핵심요약
