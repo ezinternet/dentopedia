@@ -131,7 +131,7 @@ Pre-surgical CBCT, ≥2 mm palatal positioning and gap grafting remain the techn
 | [[immediate-implant/qian-2024-anterior-maxillary-implants-placement-loading-nma]] | sr+nma | 상악 전치부 Type 1-4 × immediate/early/conventional loading — 다각 비교 |
 | [[hamilton-2023-type1a-immediate-implant-immediate-loading-esthetic-sr-ma]] | sr+ma (ITI consensus, 68편) | 심미부 single tooth IIPP — 평균 follow-up 2.8y, 37.2 implants/study |
 | [[immediate-implant/loading-protocol/wittneben-2023-immediate-implant-loaded-single-crown-sr]] | sr | 5y 생존 97.1%, 1y MBL −0.32mm, 전치부 PES 7.2 |
-| [[immediate-implant/fan-2024-immediate-implant-ridge-preservation-comparative-sr-ma]] | sr+ma (11 RCT n=701) | IIP vs ARP+지연식립 — IIP가 MBL 더 큰 감소 (non-molar MD −0.36 mm, molar MD −0.40 mm) |
+| [[immediate-implant/fan-2024-immediate-implant-ridge-preservation-comparative-sr-ma]] | sr+ma (11 RCT n=701) | IIP vs ARP+지연식립 — IIP가 MBL 더 큰 감소 (non-molar MD −0.36 mm, molar MD −0.41 mm) |
 | [[implants/gallucci-2026-current-state-of-evidence-for]] | sr (140편, 10,456 imp; MA 불가) | 식립×부하 9조합 가중생존 — 1A 98.0%·1C 95.0% (검증됨), **1B 91.6% (70 imp, 6 실패, '임상 기록'만)** |
 | [[immediate-implant/patel-2023-immediate-vs-delayed-implant-survival-sr-ma]] | sr+ma (10편, 700 imp) | 즉시 97.4% vs 지연 97.5%, RR 0.99 (I²=0%) |
 | [[immediate-implant/garcia-sanchez-2022-immediate-vs-delayed-implant-placement-sr-ma]] | sr+ma (6 RCT + 53편) | 생존 RR 0.98·MBL/PES는 즉시 우위, 그러나 조기(수술) 합병증 ~3배·후기(심미) ~2배 |
