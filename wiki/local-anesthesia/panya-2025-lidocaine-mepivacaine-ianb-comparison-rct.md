@@ -24,13 +24,6 @@ tags:
   - anesthesia-success
   - dental-anesthesia
   - cost-effectiveness
-relations:
-  - type: companion-to
-    target: local-anesthesia/li-2025-anesthesia-protocols-symptomatic-irreversible-pulpitis-meta-analysis
-  - type: companion-to
-    target: local-anesthesia/gong-2026-articaine-lidocaine-dental-anesthesia-meta-analysis
-  - type: companion-to
-    target: local-anesthesia/moore-2008-lidocaine-epinephrine-pk-phentolamine-reversal
 ---
 
 ## Three-line Summary
