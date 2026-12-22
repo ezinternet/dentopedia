@@ -187,6 +187,13 @@ Hamilton selection criteria의 *근거 근간*이 되는 페이지들이다.
 
 ---
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[immediate-implant/esthetic-soft-tissue/de-angelis-2021-soft-tissue-augmentation-immediate-implant-sr-ma]] [sr+ma] — meta-analysis of 7 studies (n=272): a connective tissue graft at immediate placement and provisionalisation reduced mid-buccal recession by 0.54 mm (95% CI 0.33–0.75) and added 0.79 mm of facial thickness.
+- [[implants/full-arch/donos-2026-global-consensus-edentulous-maxilla-group1]] [consensus] — consensus for the edentulous maxilla: immediate placement with immediate loading on a one-piece screw-retained provisional is supported when primary stability is achieved (86% agreement), but the authors label it as resting mainly on expert opinion.
+
 ## Knowledge Gaps & 한계 [미검증]
 
 1. **구치부 Type 1A evidence 얇음** — Botros 2025 단일 RCT, n=30. ITI consensus도 구치부 Type 1A를 *조건부* 권고.
