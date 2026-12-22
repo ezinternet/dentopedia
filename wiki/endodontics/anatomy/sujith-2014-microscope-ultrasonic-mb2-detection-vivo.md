@@ -3,7 +3,7 @@ title: "Microscope magnification and ultrasonic precision guidance for location 
 authors: Ramachandra Sujith et al.
 year: 2014
 date: 2014-12-01
-doi: 10.4103/2231-0762.144593
+doi: 10.4103/2231-0762.149045
 journal: Journal of International Society of Preventive and Community Dentistry 4(Suppl 3):S209-S213
 source: sujith-2014-microscope-ultrasonic-mb2-detection-vivo.md
 evidence_level: in-vivo
