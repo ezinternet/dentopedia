@@ -123,6 +123,13 @@ These do not degrade the image — they make a **normal structure look carious**
 - [[radiology/martins-2022-multilayer-panoramic-radiography-device-mapping]] — empirical focal-trough/device mapping.
 - [[radiology/farman-2010-panoramic-ccd-storage-phosphor-film]] — receptor comparison (CCD vs PSP vs film) contextualizing receptor-dependent artifacts.
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[radiology/kim-2024-comparative-analysis-clinical-image-evaluation]] [cross-sectional] — comparison of two panoramic quality charts by 10 evaluators on 285 images: the simple chart gave similar scores in 62.93 s instead of 96.67 s. It is a practical way to audit the artifact classes listed above.
+- [[radiology/ameli-2025-automated-quality-evaluation-dental-panoramic]] [retrospective] — deep-learning study of 1,000 panoramic images: accuracy was 97.9% for contrast and density but 77.3% for patient positioning. Positioning errors, the main artifact source here, remain the harder class to automate.
+
 ## Related Overviews
 
 - [[overviews/dental-imaging-radiation-dose-optimization-overview]] — the dose side; artifact-driven retakes are an avoidable dose source.
