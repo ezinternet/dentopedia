@@ -29,6 +29,7 @@ tags: [veneer, laminate-veneer, feldspathic, lithium-disilicate, zirconia, occlu
 > - **[2026-09-14 신규] 레진 시멘트는 수동적 접착제가 아닌 능동적 광학 성분 — 트라이-인 페이스트 불신뢰**(Sharma 2026 SR, in-vitro 10편): 백색-불투명·고채도 시멘트 → ΔE > 3.3(임상 허용역) 빈번; 얇은(0.3–0.5 mm)·고투명도 비니어에서 효과 증폭; 노화 후 VarioLink ΔE = 10.4 vs 세라믹 단독 0.9; 트라이-인 ↔ 경화 시멘트 색 불일치 ΔE 0.32–11.49. → 경화 후 실제 시멘트 색 기준 선택, 얇은 전방부 비니어엔 투명/저채도 시멘트; ETT 색조 차폐 시 고채도 시멘트 + ΔE 사전 계획 필수.
 > - **근거 한계**: 최장 추적 SR+MA도 비교 대상이 heterogeneous(기기·술자·프로토콜), 지르코니아 장기(≥5년) 임상 데이터 없음, 교합면 비니어 RCT는 소표본(n=11).
 > - **근관치료 치아(Endodontically Treated Tooth, ETT) 라미네이트**: 현대 접착 프로토콜(IDS 등)에서는 ETT와 생활치 간 생존율 유의차 없음 — Gresnigt 2019 전향적 11년(88.1% vs 95.6%, NS) · Etienne 2025 후향적 15년(95% vs 96%, p=0.289, OR=1.68). 단, 구세대 장석계(1987–2009)로 진행한 Beier 2012(20년)에서는 ETT 유의한 실패 위험(p=0.0012) — 프로토콜 진보 전·후의 해석 분기점. **가장 그럴듯한 해석은 "ETT 효과"의 실체가 기질(substrate) 효과라는 것** — 같은 Etienne 데이터에서 상아질 노출 >30%의 OR=4.67로 ETT의 OR=1.68보다 약 3배 크며, pre-IDS 시대엔 그 기질을 구제할 수단이 없었다. 또한 **유의하지 않음 ≠ 위험 없음**: 두 현대 연구가 같은 방향(생존율 수치적 열세·OR>1)을 가리키되 ETT 하위군 표본이 작아(n=43·38) 검정력이 부족 — 잔여 위험 신호는 남아 있다. 임상 핵심: ETT 금기가 아니나 ① 내부 표백으로 색조 선제 관리(Gresnigt에서 ETT 색조 불일치는 유의 — 접착 실패가 아닌 차폐 문제) ② 치수 상태가 아니라 **에나멜 잔존량**으로 판단 ③ OR=1.68 감안해 신중한 증례 선택 필수. 상세 종합은 본문 "ETT — An Era-Dependent, Not Absolute, Risk" 절.
+> - **[2026-12-23 보강] Klein 2025와 어긋나 보이는 생존율의 정체**: Morimoto 2016(SR+MA 13편, 중앙 추적 9년)은 통합 생존율 **89%**(유리세라믹 94%·장석 87%)로 Klein의 93–97%보다 낮다. 재료 간 차이는 여기서도 메타회귀에서 유의하지 않다. 무삭제 간접 복합레진은 84개월 91.3%(Kam Hepdeniz 2023, 80개, 이갈이 제외), 장석 비니어는 7년 91.77%로 수직삭제와 무삭제 간 차이 없음(Mihali 2022, 170개). 환자 상담에는 **'7–10년에 약 90%'** 가 '97%'보다 안전한 표현이다.
 
 ## Three-line Summary
 
@@ -89,6 +90,16 @@ Klein 2025 (SR+MA, 29 studies, 7,753 veneers, up to 20.7 yr):
 A veneer "surviving" (still attached) at 10 years is not the same as a veneer without complication events. The compelling reason for LDS over feldspathic is the ~7× reduction in technical complication burden — not the tiny (non-significant) survival difference. Zirconia's 100% survival is at 2.6 years — long-term data absent.
 
 Komine 2024 (55-study narrative review) adds a time axis: 10-yr survival drops to 72.6–95.0% from ≤5 yr levels of 95.1–100%, and annual intervention rate rises from 0.6 at 3 yr to 1.78 at 10 yr — IDS and night-guard use strongly modulate this trajectory (IDS: 11-yr survival 96.4% vs 81.8% without; night guard: 8-yr survival 89.1% vs 63.9%).
+
+### Added 2026-12-23 — a more conservative survival figure for counselling
+
+| Paper | Design | Survival |
+|---|---|---|
+| [[veneers/morimoto-2016-feldspathic-glass-ceramic-veneer-survival-sr-ma]] | SR+MA, 13 studies, median follow-up 9 years | pooled 89% (95% CI 84–94%); glass-ceramic 94% (87–100%), feldspathic 87% (82–93%); material not significant in meta-regression |
+| [[veneers/mihali-2022-feldspathic-ceramic-veneers-retrospective-7year]] | retrospective, 170 feldspathic veneers, 7 years | 91.77%; vertical prep vs no-prep p=0.247 |
+| [[veneers/kam-hepdeniz-2023-no-prep-indirect-composite-laminate]] | prospective case series, 80 no-prep indirect composite veneers, 84 months | 91.3%; bruxism and severe malocclusion excluded |
+
+Klein 2025 pools more veneers (7,753) and reports 93–97%. The two meta-analyses agree on the point that matters for this page (survival does not separate the materials) and differ on the absolute level. Study selection, follow-up and failure definitions differ, and the held papers do not isolate which one explains the gap. For consent, quoting about 90% at 7–10 years covers both estimates. The two cohorts also support Principle 1 from the other direction: no-prep work on intact enamel held up as well as prepared work, including with composite.
 
 ### Principle 3: Failure Mode Is Predominantly Repairable
 
@@ -273,6 +284,9 @@ When in doubt: Beuer 2025 consensus (SSRD/SEPES/PROSEC) recommends a "minimality
 | Full-mouth adhesive 5-yr; posterior veneer HR 0.143 | [[veneers/ferrando-cascales-2023-total-rehabilitation-adhesive-restorations-severe]] |
 | Failure mode hierarchy: fracture > debonding > color | [[veneers/alghazzawi-2024-clinical-survival-rate-laboratory-failure-veneers]] |
 | IDS: 11-yr 96.4% vs 81.8% without | [[veneers/komine-2024-clinical-performance-laminate-veneers-review]] |
+| Pooled survival 89% (glass-ceramic 94%, feldspathic 87%), median 9 yr | [[veneers/morimoto-2016-feldspathic-glass-ceramic-veneer-survival-sr-ma]] |
+| Feldspathic 91.77% at 7 yr; vertical prep = no-prep (p=0.247) | [[veneers/mihali-2022-feldspathic-ceramic-veneers-retrospective-7year]] |
+| No-prep indirect composite 91.3% at 84 months | [[veneers/kam-hepdeniz-2023-no-prep-indirect-composite-laminate]] |
 | No-prep vs conventional survival 91–100% | [[veneers/chandode-2026-no-preparation-conventional-veneers-clinical-considerations]] |
 | APT / "preparation by design" — analog origin | [[veneers/gurel-2007-porcelain-laminate-veneers-minimal-preparation]] |
 | Color math P = LT − EV | [[veneers/coachman-2014-tooth-color-veneer-preparation-design]] |
