@@ -116,6 +116,12 @@ TL and BL implants are clinically interchangeable for survival across virtually 
 
 Two new papers (2025–2026) reinforce the IAJ position mechanism. Muñoz 2025 (7-yr RCT, n=63 implants) provides the strongest long-term mechanistic evidence: subcrestally placed BL implants with 3-mm abutments accumulated significantly less total MBL than 1-mm abutments (mesial: -0.27 vs -0.42 mm, p<0.001), and the peri-implantitis rate was descriptively lower (3.2% vs 18.2%, p=0.158 — underpowered). This directly tests and confirms the biological width / IAJ distance hypothesis. Scognamiglio 2026 adds private-practice real-world data: TL Straumann versus BLX (fully-tapered modern platform) at 3 years showed TL superiority in mesial bone (Δ=0.21 mm, p=0.041) and zero complications versus 7 in the BLX group; baseline confounds (more GBR and immediate placements in BLX) limit causal attribution. KM width ≥2 mm consistently emerges as a modifiable protective factor for BL/BLX implants across both new papers.
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[implants/liu-2021-clinical-radiographic-performance-one-piece]] [sr+ma, abstract-only] — meta-analysis of 10 studies comparing one-piece and two-piece implants: failure (RR 0.49, 95% CI 0.16–1.53) and early peri-implantitis did not differ significantly. One-piece is not the same as tissue-level, but the comparison points the same way.
+
 ## Related Papers
 
 - [[implants/pirc-2026-one-piece-two-piece-implants-15year-rct]] — RCT 15–17-year follow-up (60 pts, 151 implants): 1-piece MBL 0.08 vs 2-piece 1.53 mm; technical complications 35.4% vs 5.8%; survival 95%; longest published RCT for 1-piece vs 2-piece design; note: 2-piece group uses older-generation Brånemark TiUnite (not modern internal connection)
