@@ -286,7 +286,7 @@ ISQ와 삽입토크(IT)는 보완 지표(상관 r=0.44, I²>90%, Tisci 2026 SR+M
 ## Related Papers (added 2026-09-14)
 
 **ISQ·IT 상관 및 부하 결정 지표 타당성 (ISQ–IT correlation · threshold validity)**
-- [[implants/isq/tisci-2026-isq-it-mbl-survival-sr-ma]] — SR+MA (48편, 20편 정량분석): ISQ–IT r=0.44(I²>90%, 낮은 일관성); 생존 임플란트에서 ISQ는 10년 추세 통계적 유의 없음(MD=10.22, 평균 ISQ 69.4); MBL과 ISQ 상관 12편에서 다양 — **ISQ는 생존 예측보다 부하 결정 시점 평가 도구로 사용해야 함을 대규모 SR+MA로 재확인**. Three-line Summary 및 세줄요약 인용.
+- [[implants/isq/tisci-2026-isq-it-mbl-survival-sr-ma]] — SR+MA (48편, 20편 정량분석): ISQ–IT r=0.44(95% CI 0.32–0.55, I²>90%, 낮은 일관성); 생존 vs 실패 임플란트의 초기 ISQ 차이는 유의하지 않음(MD 10.22, 95% CI −2.14–22.58); MBL과의 관계는 연구가 이질적이라 풀링 불가 — **ISQ는 생존 예측보다 부하 결정 시점 평가 도구로 사용해야 함을 대규모 SR+MA로 재확인**.
 
 **골 형성 술식 × ISQ 궤적 (osteotomy protocol comparison)**
 - [[implants/isq/konuklu-2026-five-osteotomy-protocols-isq-rct]] — 5군 병렬 RCT (n=100, 20개/군, 하악 후방부, 터키): conventional drilling·300 rpm·800 rpm·OD·bone condensation 직접 비교; **중등속 300 rpm → T4(3개월) ISQ 최고**(p<0.05); OD는 일시적 이득만; bone condensation 프로토콜은 점진적 ISQ 저하 — 최악의 술식. 축 3 테이블 추가.
