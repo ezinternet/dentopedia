@@ -24,7 +24,7 @@ Retrospective quantitative analysis (n=301 patients, 505 Straumann tissue-level 
 
 Implants with marginal gaps had significantly greater bone loss (DIB 3.43 vs 3.22 mm for no-gap; P=.001), with a dose-response: each 0.1 mm gap increase corresponded to +0.08 mm DIB (P=.03); threshold effect at ≥0.1 mm.
 
-In multivariate mixed-effects models, GapDIM itself lost significance (P=.28) while smoking (+0.36 mm, P=.002) and periodontitis history (+0.16 mm, P=.001) emerged as the strongest independent predictors, suggesting misfit acts via a biological (biofilm retention/inflammation) rather than purely mechanical pathway.
+In multivariate mixed-effects models, GapDIM itself lost significance (P=.28) while smoking (+0.36 mm, P=.002) and periodontitis history (+0.16 mm, P=.001) emerged as the strongest independent predictors, so the crude gap association may be confounded; the study did not test a biological (biofilm) mechanism.
 
 ## 세줄요약
 
@@ -32,18 +32,18 @@ In multivariate mixed-effects models, GapDIM itself lost significance (P=.28) wh
 
 변연 갭 있는 보철에서 유의하게 더 높은 골 소실 (DIB 3.43 vs 3.22 mm, P=.001); 용량-반응: 갭 0.1 mm 증가마다 DIB +0.08 mm (P=.03); 임계값 ≥0.1 mm.
 
-다변량 혼합효과 모델에서 GapDIM 비유의 (P=.28), 흡연 (+0.36 mm, P=.002)·치주염 병력 (+0.16 mm, P=.001) 이 최강 독립 예측인자 — 미스피트는 생물학적 경로 (세균 biofilm 저류 → 염증 → 골 소실) 로 작용하는 것으로 추정.
+다변량 혼합효과 모델에서 GapDIM 비유의 (P=.28), 흡연 (+0.36 mm, P=.002)·치주염 병력 (+0.16 mm, P=.001) 이 최강 독립 예측인자 — 단변량 연관은 교란일 수 있으며, 생물학적 경로(biofilm 저류)는 이 연구가 검증하지 않은 가설.
 
 ## Summary
 
 Katsoulis 2017 SR에서 "미스피트와 골 소실의 연관성 불명확"이라고 결론지었던 것을 처음으로 정량화. 10년 추적 방사선 분석으로 갭 크기와 골 소실 사이 용량-반응 관계 제시.
 
-주목할 점: 다변량 모델에서 GapDIM 자체는 통계적 유의성을 잃음 (P=0.28). 이는 미스피트가 **생물학적 경로** (갭 → 세균 biofilm 저류 → 염증 → 골 소실)를 통해 작용할 가능성 시사. 흡연과 치주염 병력이 독립적으로 더 강한 예측인자였다.
+주목할 점: 다변량 모델에서 GapDIM 자체는 통계적 유의성을 잃음 (P=0.28). 즉 단변량 연관은 교란의 결과일 수 있다. **생물학적 경로** (갭 → 세균 biofilm 저류 → 염증 → 골 소실)는 가설이며 이 연구에서 검증되지 않았다. 흡연과 치주염 병력이 독립적으로 더 강한 예측인자였다.
 
 ## Key Contributions
 - 최초: ≥0.1 mm 갭 임계값과 DIB 증가를 정량적으로 연결
 - 용량-반응: 0.1 mm 갭 증가 → DIB +0.08 mm
-- 미스피트의 생물학적 vs 역학적 경로 구별
+- 보정 후 갭 크기 효과가 사라짐을 제시 (생물학적·역학적 경로 구별은 하지 않음)
 
 ## Methodology
 - 1997–2001년 Bern 대학 식립; 10년 경과 방사선사진 분석
