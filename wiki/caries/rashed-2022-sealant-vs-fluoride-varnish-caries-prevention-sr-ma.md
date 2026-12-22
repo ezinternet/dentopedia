@@ -25,14 +25,14 @@ SR+MA of 4 RCTs (1,249 schoolchildren aged 6–12, all 24-month follow-up, PROSP
 
 No statistically significant difference in caries incidence (RR 0.65, 95% CI 0.31–1.35, p=0.26, I²=89%) or DMFS increment (MD 0.09, 95% CI −0.03 to 0.21) between PFS and FV at 24 months.
 
-Given equivalent efficacy, FV is favored over PFS for school-based programmes on grounds of lower cost and easier application; long-term (>2 yr) comparative data are still absent.
+With no significant difference shown (wide CI, I²=89%, so equivalence is not proven), the authors favor FV over PFS for school-based programmes on grounds of lower cost and easier application; long-term (>2 yr) comparative data are still absent.
 
 ## 세줄요약
 SR+MA (RCT 4편, 6–12세 학령기 아동 1,249명, 전부 24개월 추적, PROSPERO 등록): 제1대구치 우식예방에서 레진 치면열구전색 vs 불소바니시 비교.
 
 24개월 우식발생 RR 0.65 (95% CI 0.31–1.35, p=0.26, I²=89%) — 유의차 없음; DMFS 증가량 MD 0.09 (−0.03~0.21) — 유의차 없음.
 
-효과 동등 시 학교 기반 프로그램에서 더 저렴하고 시술 쉬운 불소바니시 권장; 2년 초과 장기 비교 자료는 아직 없다.
+유의차가 없으나(넓은 CI, I²=89% — 동등성 입증은 아님) 저자들은 학교 기반 프로그램에서 더 저렴하고 시술 쉬운 불소바니시 권장; 2년 초과 장기 비교 자료는 아직 없다.
 
 ## Summary
 
@@ -41,7 +41,7 @@ This systematic review + meta-analysis (PROSPERO CRD42022146807) compares **resi
 ## Key Contributions
 
 - Head-to-head **PFS vs FV** SR+MA restricted to resin sealants and a uniform 24-month follow-up — explicitly built to resolve conflict among earlier MAs that mixed follow-up times, included GIC-vs-FV, or pooled 5-yr with 2-yr trials without subgroups.
-- Quantifies equivalence at 2 years: no significant difference in caries increment or DMFS, despite very high heterogeneity.
+- Finds no significant difference in caries increment or DMFS at 2 years, with very high heterogeneity (not proof of equivalence).
 - Translates the null finding into a pragmatic recommendation favoring FV on cost and ease-of-application.
 
 ## Methodology
