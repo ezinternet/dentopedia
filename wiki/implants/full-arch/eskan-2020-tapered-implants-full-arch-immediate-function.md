@@ -20,7 +20,7 @@ Multicenter retrospective (42 patients, 43 full-arch prostheses, 171 Straumann B
 
 Overall survival 97.7%; 2-year mean interproximal MBL 0.15 mm (maxilla 0.16 mm / mandible 0.14 mm); no significant difference between tilted and axial MBL; MBL between 12–24 months averaged only 0.09 mm; 0 NDI fractures at 55 months.
 
-Apically tapered implants with aggressive threads achieve adequate primary stability (IT ≥30 Ncm) even in soft bone and fresh extraction sockets; among the lowest published MBL values for full-arch; night guard compliance is critical — all provisional fractures occurred in bruxers not using guards.
+Apically tapered implants with aggressive threads achieve adequate primary stability (IT ≥30 Ncm) even in soft bone and fresh extraction sockets; among the lowest published MBL values for full-arch; about 15% of provisional prostheses broke during the 4-month healing period, all in patients identified as bruxers; the authors re-emphasized night guard use.
 
 ## 세줄요약
 
@@ -28,7 +28,7 @@ Apically tapered implants with aggressive threads achieve adequate primary stabi
 
 전체 생존율 97.7%; 2년 평균 MBL 0.15 mm(상악 0.16/하악 0.14); 경사 vs 축방향 MBL 차이 없음; 12–24개월 구간 MBL 0.09 mm로 극히 낮음; NDI 파절 0건(55개월).
 
-테이퍼드 디자인 + 공격적 나사산으로 연조골·발치와에서도 초기 안정성 확보 → 즉시 부하 예측성 우수; 문헌 중 가장 낮은 MBL 수준; 야간 마우스가드 미착용 브럭시즘이 임시 보철 파절의 유일한 원인.
+테이퍼드 디자인 + 공격적 나사산으로 연조골·발치와에서도 초기 안정성 확보 → 즉시 부하 예측성 우수; 문헌 중 가장 낮은 MBL 수준; 임시 보철 파절 약 15%는 모두 브럭시즘으로 확인된 환자에서 발생했고, 저자는 야간 마우스가드 사용을 재강조함.
 
 ## Summary
 
@@ -45,7 +45,7 @@ According to PubMed, this multicenter retrospective from Istanbul and Sakarya ev
 - 4.5-year follow-up for BLT implants in full-arch immediate loading with excellent MBL
 - Documents 0 NDI fractures (Ti-Zr alloy) at 55 months in posterior full-arch positions
 - Provides explicit occlusal design protocol to reduce overloading
-- All provisional fractures linked to bruxism + night guard non-compliance — emphasizes behavioral compliance
+- All provisional fractures occurred in patients identified as bruxers; guard compliance itself was not measured
 
 ## Methodology
 
@@ -68,7 +68,7 @@ According to PubMed, this multicenter retrospective from Istanbul and Sakarya ev
 | Mandible MBL 24m | 0.14 mm |
 | Tilted vs axial MBL | NS at 4, 12, 24m |
 | NDI fractures (55m) | 0/37 |
-| Provisional fracture | ~15% (all bruxers, no guard) |
+| Provisional fracture | ~15% (all in identified bruxers) |
 | Definitive fracture | 0% |
 
 ## Related Papers
