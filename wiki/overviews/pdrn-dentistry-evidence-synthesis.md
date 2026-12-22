@@ -159,7 +159,7 @@ MRONJ 결론: 카탈로그 언급(Ku 2025)에서 분자기전 근거로 격상. 
 
 - 골/연조직 **재생** endpoint의 human RCT 부재 — 모든 재생 claim은 여전히 animal/in vitro extrapolation. (진통 축은 human·SR로 보강됨)
 - 재생 효과의 시간 전엽화(Ko 2024·Lim 2025) — 초기 가속이 최종 골량 증대로 이어지는지, 아니면 단순 가속만인지 장기 추적 미해결.
-- TMJ prolotherapy의 RCT 부재 — Choi 2026은 무대조 후향이고 PDRN과 dextrose를 분리하지 않음.
+- TMJ prolotherapy의 RCT 부재 — Choi 2026은 무대조 후향이고, PDRN(30명) vs dextrose(36명) 비교는 환자 선택 배정·상이한 주사 간격으로 교란돼 동등성 근거가 되지 못함.
 - MRONJ 효과는 단일 세포주 in vitro(Pachhapure 2025)뿐 — 동물·임상 검증 필요.
 - 비치과 SR/MA(Gwak·Kim·Lee 2026 SR) 외삽의 타당성 — 치과 연조직·관절 환경과 MSK 환경 차이; Lee 2026 SR은 GRADE low~very low·AE 보고 불완전으로 외삽 근거 자체가 약함.
 - 연조직 결과 충돌(Lim 2023 comparable vs Lee 2024 volume 무효)의 기전적 해소.
