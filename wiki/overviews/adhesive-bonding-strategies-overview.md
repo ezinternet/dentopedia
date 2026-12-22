@@ -22,6 +22,7 @@ source_wiki:
   - wiki/resin-bonding/koup-2024-selective-enamel-etch-technique.md
   - wiki/resin-bonding/amran-2023-accuracy-selective-enamel-etching.md
   - wiki/resin-bonding/hamdy-2025-application-mode-aging-primary-enamel.md
+  - wiki/resin-bonding/neves-2026-ab-type-proanthocyanidin-primers-nano-dma.md
 ---
 
 ## 한국어 핵심요약
@@ -239,6 +240,12 @@ The functional-monomer rationale underlying steps 2–3 is now spelled out at th
 
 - [ ] `wiki/overviews/silane-treatment-protocol-comparison.md` — 실란 protocol·열처리.
 - [ ] `wiki/overviews/3d-printed-prosthetic-bonding-protocol.md` — 3D 프린팅 prosthetic 표준.
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[resin-bonding/neves-2026-ab-type-proanthocyanidin-primers-nano-dma]] [in-vitro] — in-vitro study of 25 molars: proanthocyanidin primers kept the hybrid layer stiffer than control after 1 year of ageing. A dentine-stabilising step under investigation, not a clinical protocol.
 
 ## Related overviews
 
