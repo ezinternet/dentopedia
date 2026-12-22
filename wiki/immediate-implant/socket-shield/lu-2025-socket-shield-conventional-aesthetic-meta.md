@@ -25,29 +25,29 @@ relations:
 
 ## Three-line Summary
 
-PRISMA SR+MA (27 studies: 22 RCTs + 5 NRSI, 1307 implants in the esthetic zone) comparing socket shield technique (SST) vs conventional immediate implant placement (CIIP) — the largest SST pool to date, incorporating 13 Chinese-language RCTs omitted by prior meta-analyses.
+PRISMA SR+MA (27 studies: 22 RCTs + 5 NRSI, 1307 implants in the esthetic zone) comparing socket shield technique (SST) vs conventional immediate implant placement (CIIP) — the largest SST pool to date, incorporating 13 Chinese-language studies omitted by prior meta-analyses.
 
 SST significantly reduced horizontal buccal bone loss (MD −0.50 mm), vertical bone loss (MD −0.56 mm), improved PES (+1.25) and ISQ (+5.83), with comparable implant success (RR 1.00, I²=0%); advantages persisted across shield-height, shield-thickness, and grafting subgroups.
 
-SST remains a technique-sensitive option with the strongest pooled support to date, but extreme heterogeneity (I²=90–97% on continuous outcomes), lack of high-quality RCTs >5 years, and no standardized protocol limit clinical generalizability.
+SST remains a technique-sensitive option with the strongest pooled support to date, but high heterogeneity (I²=69–97% on continuous outcomes), lack of high-quality RCTs >5 years, and no standardized protocol limit clinical generalizability.
 
 ## 세줄요약
 
-PRISMA SR+MA (27편: RCT 22 + NRSI 5, 심미부위 1307 임플란트): 소켓실드 기법(SST) vs 전통 즉시식립(CIIP) 비교. 기존 영문 전용 메타분석에서 누락된 중국어 RCT 13편 포함, 현존 최대 풀.
+PRISMA SR+MA (27편: RCT 22 + NRSI 5, 심미부위 1307 임플란트): 소켓실드 기법(SST) vs 전통 즉시식립(CIIP) 비교. 기존 영문 전용 메타분석에서 누락된 중국어 연구 13편 포함, 현존 최대 풀.
 
 SST가 수평 협측골 소실(MD −0.50 mm), 수직 골소실(MD −0.56 mm), 핑크심미점수(PES, +1.25), 임플란트 안정성 지수(ISQ, +5.83) 모두 유의하게 우월; 임플란트 성공률 동등(RR 1.00, I²=0%). 실드 높이·두께·골이식 여부 무관하게 SST 우위 일관.
 
-연속 변수 이질성 극심(I²=90–97%), 5년 초과 고질 RCT 부재, 표준화 프로토콜 미확립으로 임상 일반화에 한계. SST는 숙련 술자·선택된 심미부위 증례에 한정되는 기법.
+연속 변수 이질성 큼(I²=69–97%), 5년 초과 고질 RCT 부재, 표준화 프로토콜 미확립으로 임상 일반화에 한계. SST는 숙련 술자·선택된 심미부위 증례에 한정되는 기법.
 
 ## Summary
 
 This 2025 meta-analysis is the **largest pooled comparison of SST vs CIIP in the esthetic zone to date** — 27 studies (22 RCTs, 5 NRSI), 1307 implants — and notably folds in 13 Chinese-language studies that English-only predecessors omitted. It does **not overturn** the existing wiki thesis ([[overviews/socket-shield-technique-overview]]): SST again wins on buccal-bone preservation, PES, and ISQ, with success rate indistinguishable from CIIP. Its added value is **confirmation at scale plus subgroup granularity** — SST's horizontal-bone-loss advantage held whether the shield was above, at, or below the crest; ≤ or >1.5 mm thick; and whether or not the gap was grafted.
 
-The honest caveats are unchanged and material: heterogeneity is extreme (I²=90–97%) on the continuous outcomes, NRSI quality is low (two studies "High risk"), operator blinding is impossible, and there is still **no high-quality RCT beyond 5 years**. The single outlier where SST did not win (Abdullah 2022) is explained by a confounded design (implant in direct shield contact, grafting only in CIIP). Net clinical read: SST remains a technique-sensitive option for experienced operators in selected esthetic-zone cases — the buccal-bone/esthetic upside is now backed by the largest evidence pool, but standardized protocols and long-term data are still missing.
+The honest caveats are unchanged and material: heterogeneity is high (I²=69–97%) on the continuous outcomes, NRSI quality is low (two studies "High risk"), operator blinding is impossible, and there is still **no high-quality RCT beyond 5 years**. The single outlier where SST did not win (Abdullah 2022) is explained by a confounded design (implant in direct shield contact, grafting only in CIIP). Net clinical read: SST remains a technique-sensitive option for experienced operators in selected esthetic-zone cases — the buccal-bone/esthetic upside is now backed by the largest evidence pool, but standardized protocols and long-term data are still missing.
 
 ## Key Contributions
 
-1. **Largest SST-vs-CIIP evidence pool (27 studies / 1307 implants)** — reinforces the established direction with the biggest sample, incorporating Chinese-language RCTs prior MAs missed.
+1. **Largest SST-vs-CIIP evidence pool (27 studies / 1307 implants)** — reinforces the established direction with the biggest sample, incorporating Chinese-language studies prior MAs missed.
 2. **Quantified effects**: horizontal buccal bone loss MD −0.50 mm, vertical −0.56 mm, PES +1.25, ISQ +5.83, success RR 1.00 (I²=0%).
 3. **Subgroup robustness**: SST horizontal-bone advantage persists across shield height (above −0.59 / at −0.46 / below −0.28), thickness (≤1.5 mm −0.55 / >1.5 mm −0.66), and grafting (grafted −0.59 / non-grafted −0.22).
 
