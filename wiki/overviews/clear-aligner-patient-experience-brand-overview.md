@@ -25,9 +25,9 @@ relations:
 
 > [!summary] 한국어 핵심요약
 > - **이 오버뷰가 다루는 것**: 투명교정 (Clear Aligner Therapy, CAT) 환자 경험 (환자보고결과·순응도·만족도·통증·구강건강관련 삶의 질) + 브랜드별 재료·색안정성·바이오필름·가상치료계획 차이 — 13편 종합. 임상 효능·적응증은 [[overviews/clear-aligner-indications-limitations]] 참조.
-> - **순응도 현실 격차**: 일반 CAT 환자의 완전 순응(≥22시간/일) 달성률은 **36%에 불과** (Chong 2025 scoping review, 37편). 대학병원 코호트 자가보고 21.8시간/일(Patil 2026)조차 이 집단 36% 수준을 웃도는 것은 고동기 선택 편향을 반영한다. 외과 후 CAT 환자에서 45–50% (AlGhafli 2026). **임상 함의: 착용 권장은 쉽지만 달성은 드물다**.
-> - **OHRQoL 3단계 궤적** (Chehab 2026, 140편 narrative review): ①초기적응기(통증·불편감 최고, OHRQoL 최저) → ②안정화(점진 개선) → ③종료/유지(기저치 회복). CA는 비교연구 65–75%에서 고정장치 (Fixed Appliance, FA) 보다 OHRQoL 우수. 치료 중 OHRQoL 저하폭은 8–12%에 불과.
-> - **통증 역학 (87% 연구 일치)**: 교정장치 교체 후 24–48시간에 피크, 4–7일 이내 소실 (Chehab 2026). Caldas 2024에서 중간 강도 통증만 OHIP-14 유의 상승(p=0.036) — 경도 통증은 QoL에 유의한 영향 없음. 통증과 무관하게 치료만족도는 높게 유지.
+> - **순응도 현실 격차**: 얼라이너 사용자의 45–50%만 하루 22시간 이상 착용한다는 문헌 인용치(AlGhafli 2026)가 있고, 자가보고 평균은 21.8시간/일(Patil 2026)이다. **정정(2026-12-22)**: 이전 판의 "완전 순응 36% (Chong 2025)"는 그 리뷰의 결과가 아니라 서론에서 인용한 단일 후향 연구 수치였다. **임상 함의: 착용 권장은 쉽지만 달성은 드물다**.
+> - **OHRQoL 3단계 궤적** (Chehab 2026, 140편 narrative review): ①초기적응기(통증·불편감 최고, OHRQoL 최저) → ②안정화(점진 개선) → ③종료/유지(기저치 회복). CA는 연구 65–75%에서 고정장치 (Fixed Appliance, FA) 보다 **초기 편안함**이 우수하나 장기 결과는 82%에서 유의차 없음. CA의 초기 OHRQoL 저하폭은 8–12%.
+> - **통증 역학 (장치 공통)**: 24–48시간에 피크(연구 87%), 4–7일 이내 소실(79%) (Chehab 2026). Caldas 2024에서 중등도 통증군의 OHIP-14가 경도 통증군보다 높음(3.92 vs 2.69, p=0.036), 주로 심리적 불편감 영역. 치료만족도는 전반적으로 높음.
 > - **CA vs FA 만족도 패턴**: CA가 심미·편안함에서 전 기간 우수(PIDAQ 78.3% "우수" vs FA 41.7%, Patil 2026; DIDL 불만족 FA초기 35.7% vs CA후기 0%, Oliveira 2026) — 그러나 **OHIP-14는 치료 완료 시 두 군 수렴** (Patil 12개월 p=0.156, Hamid 복잡케이스 종료 시). 기능적 삶의 질 최종 결과는 동등하다.
 > - **기대-경험 격차 위험** (Nemec 2026, n=82, 빈): 치료 전 기대가 천장 수준 — 예측가능성 8.6/10, 고정식 교정 동등 효과 9.5/10. 결과 질을 위해 비용·기간·보조장치를 양보하려는 의향은 극히 낮음(≤2.6/10). **~54.8%가 치료 후 불만을 경험**한다는 데이터와 함께 읽으면: informed consent에서 기대 calibration이 필수.
 > - **우식 예방 강점 — 백색반점 (White Spot Lesion, WSL)**: CA 11.7% vs FA 31.7%(p=0.008, Patil 2026) — 치태지수도 CA 우위(6개월 1.2 vs 1.8, p<0.001). 우식 고위험 환자에서 CA 선택의 근거.
@@ -38,7 +38,7 @@ relations:
 
 ## Three-line Summary
 
-Synthesis of 13 papers (1 scoping review, 1 narrative review, 2 systematic reviews, 5 observational PRO studies, 3 in vitro/brand studies, 1 bonding evaluation) on patient experience, compliance, and brand comparison for clear aligner therapy: only 36% of patients achieve full compliance (≥22h/day); the OHRQoL trajectory follows a 3-phase model (adaptation → stabilization → recovery) with CA outperforming FA in 65–75% of comparative studies; OHIP-14 converges between modalities at treatment completion.
+Synthesis of 13 papers (1 scoping review, 1 narrative review, 2 systematic reviews, 5 observational PRO studies, 3 in vitro/brand studies, 1 bonding evaluation) on patient experience, compliance, and brand comparison for clear aligner therapy: literature cited in one review puts adherence to ≥22h/day at 45–50% of aligner users; the OHRQoL trajectory follows a 3-phase model (adaptation → stabilization → recovery) with CA favoured over FA for early comfort in 65–75% of studies; OHIP-14 converges between modalities at treatment completion.
 
 Brand-level evidence shows meaningful material-dependent differences in coffee staining (PETG > PU, Invisalign exceeds ΔE*>3.3 at 6h), biofilm formation (120h+ differences; Smartee lowest, Graphy highest), and virtual setup planning quality (canine Class I: ClearCorrect 15% vs 3M Clarity 70%), none of which are captured in efficacy-focused studies.
 
@@ -46,7 +46,7 @@ Patient expectations start near-ceiling (predictability 8.6/10, outcome equivale
 
 ## 세줄요약
 
-13편 종합 — 환자경험·순응도·브랜드 비교: 일반 집단 완전 순응(≥22h) 36%, OHRQoL 3단계 궤적(초기→안정화→회복), CA가 비교연구 65–75%에서 FA 우세, OHIP-14는 치료 완료 시 수렴.
+13편 종합 — 환자경험·순응도·브랜드 비교: 얼라이너 사용자의 ≥22h 준수 45–50%(문헌 인용), OHRQoL 3단계 궤적(초기→안정화→회복), CA가 연구 65–75%에서 초기 편안함 우세, OHIP-14는 치료 완료 시 수렴.
 
 브랜드 차이: 커피 착색 PETG 계열 우수(Invisalign TPU 6h부터 임상 허용치 초과), 바이오필름 120h 이후 Graphy>Invisalign>Smartee, VTS 견치 Class I 달성 계획 ClearCorrect 15% vs Invisalign 65%.
 
@@ -60,20 +60,18 @@ Patient expectations start near-ceiling (predictability 8.6/10, outcome equivale
 
 | 데이터 출처 | 완전 순응 정의 | 달성률 |
 |---|---|---|
-| Chong 2025 scoping review (37편) | ≥22시간/일 | **36%** |
 | Patil 2026 (대학병원 코호트) | 자가보고 평균 | **21.8±1.2시간/일** |
-| AlGhafli 2026 (외과 후 CAT SR) | ≥22시간/일 | 45–50% |
+| AlGhafli 2026 (문헌 인용, 얼라이너 사용자 일반) | ≥22시간/일 | 45–50% |
 
-임상에서 가정하는 "22시간 착용"은 일반 환자의 64%가 달성하지 못한다. 대학병원 코호트 자가보고 21.8시간조차 일반 집단 36% 수준보다 높은 것은 **고동기 선택 편향**을 반영한다.
+임상에서 가정하는 "22시간 착용"은 절반가량이 달성하지 못하는 것으로 보고된다. 대학병원 코호트의 21.8시간은 자가보고라 과대평가일 수 있다.
 
-### §1-2. 순응도 예측인자 (Chong 2025)
+### §1-2. 순응도 예측인자
 
-순응도가 높은 환자 프로파일: 젊은 연령, 고학력, 짧은 치료기간, 높은 초기 동기.
+이전 판은 Chong 2025를 출처로 젊은 연령·고학력·짧은 치료기간·높은 초기 동기를 들었으나 원문에 없는 내용이라 삭제했다(2026-12-22). 보유 근거는 [[orthodontics/clear-aligner/albaqshi-2025-invisalign-predictability-factors-compliance-sr]] 참조.
 
 ### §1-3. 순응도 근거 공백
 
-- 18개월 이상 장기 순응도 데이터: 없음
-- 어태치먼트·탄성체 병용 시 순응도: 미연구
+- 보유 논문 중 장기 순응도, 어태치먼트·탄성체 병용 시 순응도를 다룬 자료 없음
 - 온도감응 착용확인(SmartTrack 시스템 등) 효과 검증: 제한적
 
 ---
@@ -82,17 +80,17 @@ Patient expectations start near-ceiling (predictability 8.6/10, outcome equivale
 
 ### §2-1. 통증 역학
 
-**87% 연구 일치 (Chehab 2026)**: 교정장치 교체 후 24–48시간 최고조, 4–7일 이내 소실.
+**Chehab 2026 (장치 공통)**: 24–48시간 최고조(연구 87%), 4–7일 이내 소실(79%).
 
 | 통증 강도 | OHRQoL 영향 (Caldas 2024, n=94) | 만족도 |
 |---|---|---|
-| 경도 | OHIP-14 유의차 없음 | 높음 유지 |
-| 중간 | **OHIP-14 유의 상승 (p=0.036)** | 높음 유지 |
+| 경도 (n=36) | OHIP-14 2.69 ± 2.83 | 전체적으로 높음 |
+| 중등도 (n=44) | **OHIP-14 3.92 ± 1.93 (p=0.036)** | 전체적으로 높음 |
 
-- OHIP-14에서 **기능적 제한(Functional Limitation)** 하위 척도가 가장 많이 영향받음
-- 통증 수준과 무관하게 치료만족도는 전 그룹에서 높게 유지 — 통증이 만족도를 낮추지 않는다
+- 통증 정도에 따라 가장 크게 달라진 하위 척도는 **심리적 불편감 (Psychological Discomfort)** (p=0.011); 기능적 제한은 유의차 없음(p=0.175)
+- 치료만족도는 전반적으로 높음 — 불만족 1명(1.06%)
 
-**임상 함의**: 중간 강도 통증 예방이 OHRQoL 보호의 핵심 — 교정장치 교체 직후 24–48시간 선제 NSAID 복용 지도가 근거 있는 전략.
+**임상 함의**: 교체 직후 24–48시간 통증을 미리 설명하고 진통제 사용을 안내한다(Chehab 2026 저자 권고). 선제 투여 효과를 시험한 보유 논문은 없다.
 
 ### §2-2. OHRQoL 3단계 궤적 (Chehab 2026)
 
@@ -102,7 +100,7 @@ Patient expectations start near-ceiling (predictability 8.6/10, outcome equivale
 | ② 안정화 | 점진적 개선, 적응 | CA 우위 유지 |
 | ③ 종료/유지 | 기저치 회복 또는 개선 | **수렴 — 양 군 모두 회복** |
 
-CA 치료 중 OHRQoL 저하폭은 8–12%로 미미. 비교연구 65–75%에서 CA가 FA보다 OHRQoL 우수 (편안함·심미·사회적 영역에서 특히 두드러짐).
+CA의 초기 OHRQoL 저하폭은 8–12%(FA 청소년 35%·성인 48%). 연구 65–75%에서 CA의 초기 편안함이 FA보다 우수하나, 장기 결과는 82%에서 유의차 없음 (Chehab 2026).
 
 ---
 
@@ -175,7 +173,7 @@ CA 치료 중 OHRQoL 저하폭은 8–12%로 미미. 비교연구 65–75%에서
 
 90%가 긍정적 기대로 시작하지만 **~54.8%가 치료 후 불만 경험** (심미·불편감·식이제한·언어 영역). 마지막에 기대 대비 결과를 평가할 때 격차가 발생한다.
 
-**임상 함의**: Informed consent에서 세 가지를 명시해야 한다 — ①순응도 기대치(36% 완전 순응 현실), ②3단계 OHRQoL 궤적(초기 불편은 정상), ③복잡 케이스에서 치료 기간이 더 길다는 것.
+**임상 함의**: Informed consent에서 세 가지를 명시해야 한다 — ①순응도 기대치(22시간 착용은 절반가량만 달성), ②3단계 OHRQoL 궤적(초기 불편은 정상), ③복잡 케이스에서 치료 기간이 더 길다는 것.
 
 ---
 
@@ -254,7 +252,7 @@ CA 치료 중 OHRQoL 저하폭은 8–12%로 미미. 비교연구 65–75%에서
 
 ## §7. 언어(Speech) 영향
 
-단기 현상: 수 일~수 주 내 혀 적응으로 해소 (Chong 2025, Chehab 2026 공통). 장기 언어 영향 데이터: 없음.
+단기 현상: 수 일~수 주 내 혀 적응으로 해소 (Chehab 2026: 연구 72%에서 2–3주 내 해소). 단 Chong 2025에 포함된 한 연구는 2개월에도 미회복. 장기 언어 영향 데이터: 없음.
 
 ---
 
@@ -262,8 +260,8 @@ CA 치료 중 OHRQoL 저하폭은 8–12%로 미미. 비교연구 65–75%에서
 
 | 논문 | 설계 | n / 범위 | 주요 결과 |
 |---|---|---|---|
-| Chong 2025 | Scoping review | 37편 | 36% 완전 순응; PRO 근거 지형도 |
-| Chehab 2026 | Narrative review | 140편 | 3단계 궤적; CA 65–75% 우세; 통증 24–48h |
+| Chong 2025 | Scoping review | 37편 | PRO 근거 지형도; OHRQoL·통증 최다 연구 |
+| Chehab 2026 | Narrative review | 140편 | 3단계 궤적; CA 초기 편안함 65–75% 우세; 통증 24–48h |
 | Patil 2026 | 전향 코호트 | n=120, 12개월 | PIDAQ·WSL CA 우수; OHIP 수렴 |
 | Caldas 2024 | 단면 | n=94 | OHIP-14 3.36; 중간 통증 p=0.036 |
 | Oliveira 2026 | 단면 (4그룹) | n=112 | FA 초기 불만족 35.7%; CA 후기 0% |
@@ -279,7 +277,7 @@ CA 치료 중 OHRQoL 저하폭은 8–12%로 미미. 비교연구 65–75%에서
 
 ## Related Papers
 
-- [[orthodontics/clear-aligner/chong-2025-patient-experiences-cat-scoping-review]] — PRO 근거 지형도; 36% 완전 순응 (§1)
+- [[orthodontics/clear-aligner/chong-2025-patient-experiences-cat-scoping-review]] — PRO 근거 지형도 (§2)
 - [[orthodontics/clear-aligner/chehab-2026-ohrqol-orthodontic-narrative-review]] — 140편 narrative; 3단계 궤적; 통증 24–48h (§2)
 - [[orthodontics/clear-aligner/patil-2026-perception-satisfaction-ca-vs-fa]] — 12개월 코호트; PIDAQ·WSL·OHIP-14 (§3)
 - [[orthodontics/clear-aligner/caldas-2024-pain-ohrqol-satisfaction-aligner]] — OHIP-14 3.36; 중간 통증 (§2)
