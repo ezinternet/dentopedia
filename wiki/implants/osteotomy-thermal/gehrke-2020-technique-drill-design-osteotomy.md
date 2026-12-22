@@ -47,7 +47,7 @@ For cylindrical drills, intermittent movement significantly reduced the peak tem
 
 - **Peck interval defined in vivo**: 0→3 mm / 0→5 mm / 0→8 mm — the only in vivo study to specify peck depth increments for dental implant osteotomy.
 - **Technique × geometry interaction**: Peck drilling significantly mitigates heat for cylindrical drills but adds negligible benefit for conical drills — refining blanket "use peck drilling" guidance to be drill-type-conditional.
-- **Histological confirmation**: Intermittent technique improves new bone formation and reduces PMN cells even when temperature differences are modest — suggests mechanical benefits (chip clearance, reduced wall friction) beyond thermal effects.
+- **Histological confirmation**: Intermittent technique improves new bone formation and reduces PMN cells for cylindrical drills (no significant change for conical) — suggests mechanical benefits (chip clearance, reduced wall friction) beyond thermal effects.
 - **Conical drills outperform across all metrics**: Geometry contributes more to thermal management than movement technique in this study.
 
 ## Methodology
@@ -55,7 +55,7 @@ For cylindrical drills, intermittent movement significantly reduced the peak tem
 - **Design**: In vivo, New Zealand rabbits (n=12, bilateral tibiae)
 - **N**: 48 osteotomies (12 per group)
 - **Groups**: G1 cylindrical+continuous / G2 cylindrical+intermittent / G3 conical+continuous / G4 conical+intermittent
-- **Drill sequences**: Cylindrical 2.2/2.8/3.5 mm @ 800/600/500 rpm; Conical same diameters @ 1500 rpm
+- **Drill sequences**: Cylindrical 2.2/2.8/3.5 mm @ 800/600/500 rpm; Conical 2.0/3.5/4.0 mm @ 1500 rpm
 - **Peck protocol (G2, G4)**: Pass 1 → 3 mm, Pass 2 → 5 mm, Pass 3 → 8 mm (drill marked at 3 mm and 5 mm)
 - **Irrigation**: External saline 23 ± 1°C, continuous
 - **Temperature**: Type K thermocouple 1 mm from osteotomy wall, 3 mm depth; max ΔT from baseline (33.5°C)
