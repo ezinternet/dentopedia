@@ -32,6 +32,8 @@ source_papers:
   - wiki/prosthetic-materials/abutment-screw/hara-2026-tightening-protocols-two-piece-zirconia-screw.md
   - wiki/prosthetic-materials/abutment-screw/lorusso-2025-tightening-torques-cone-morse-fatigue.md
   - wiki/prosthetic-materials/abutment-screw/rutkunas-2025-misfit-direction-abutment-type-torque-loss.md
+  - wiki/prosthetic-materials/abutment-screw/fayaz-2014-effect-sterilization-number-use-accuracy.md
+  - wiki/implants/seijas-naya-2025-concave-straight-abutment-bone-rct.md
 evidence_level: synthesis
 source: synthesis
 ---
@@ -221,6 +223,13 @@ The Rutkūnas null should not be read as evidence that framework misfit is harml
 Hara is the first paper on this page to test a zirconia implant body with a titanium-alloy base and screw. It retained less torque than the titanium system under every protocol. The two systems differ in design as well as material, so this is a system comparison, not a material effect, and the screw-joint guidance on this page should not be assumed to transfer to zirconia two-piece implants unchanged.
 
 **Evidence level.** Bench data with small cells; Batista and Rutkūnas were underpowered for some contrasts, and the Lorusso and Rutkūnas pages record internal inconsistencies in the source papers. These findings adjust emphasis in the protocol. They do not supply new thresholds.
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[prosthetic-materials/abutment-screw/fayaz-2014-effect-sterilization-number-use-accuracy]] [in-vitro] — bench study of 15 torque-limiting devices over 100 sterilisation cycles: all started within 10% of target and then drifted, the worst brand by up to 25.83% of its 30 Ncm target. An inaccurate wrench is a hidden preload error, so calibrate by manufacturer.
+- [[implants/seijas-naya-2025-concave-straight-abutment-bone-rct]] [rct] — RCT of 68 implants: concave abutments lost less bone than straight ones before loading (0.18 vs 0.54 mm, p=0.002). This is a biological effect of abutment shape and says nothing about preload.
 
 ## Related Papers
 
