@@ -13,10 +13,6 @@ relations:
     target: drug/systemic-disease/li-2026-syncope-in-dentistry-risk-factors
   - type: extends
     target: drug/systemic-disease/malave-2022-vasovagal-reactions-during-interventional-pain
-  - type: reinforces
-    target: drug/systemic-disease/smereka-2019-preparedness-and-attitudes-towards-medical
-  - type: reinforces
-    target: drug/systemic-disease/choufani-2025-lebanese-dentists-preparedness-to-deal
   - type: applies-to
     target: drug/systemic-disease/jevon-2020-management-anaphylaxis-dental-practice-update
   - type: applies-to
