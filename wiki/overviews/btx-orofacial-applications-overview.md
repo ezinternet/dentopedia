@@ -162,6 +162,12 @@ Clinical takeaway: short-term symptom relief and sleep quality gains are real, b
 - [ ] `wiki/overviews/btx-pre-implant-bruxer-protocol.md` — 임플란트 환자 BTX 사용 결정.
 - [ ] `wiki/overviews/masseter-atrophy-recovery-timeline.md` — 위축 회복 시계열.
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[botulinum-toxin/jkda-2025-63-6-002]] [narrative-review] — Korean clinical review with reference doses (masseter hypertrophy 20–30 U per side, gummy smile 2–5 U per side) and the domestic regulatory context for dentists. Doses are reference values from a narrative review.
+
 ## Related Papers
 
 - [[botulinum-toxin/dastoor-2007-botulinum-toxin-facial-macroesthetics-review]] — botulinum toxin A for dynamic facial wrinkles (perioral, glabellar, forehead). Response is expected only where wrinkles come from hyperfunctional muscles; wrinkles from aging, gravity, photodamage, trauma or scarring are not amenable. Case selection, dosing and complication management are decisive; no numeric outcomes (narrative review, 2007). Facial macroesthetics is outside this page's orofacial scope, so it is held here as a reference rather than a synthesis thread.
