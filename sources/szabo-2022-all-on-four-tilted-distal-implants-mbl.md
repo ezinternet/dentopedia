@@ -43,7 +43,7 @@ Tilted implants carry a measurable MBL premium in All-on-Four — disto-approxim
 ## 2. Key Contributions
 
 - Individual implant-level OPT analysis across all 4 implant positions in the maxilla and mandible
-- Documents that tilted implants have significantly higher MBL than axial — contrasts with SR/MA literature that shows no significant difference (likely because SRs pool underpowered studies)
+- Documents that tilted implants have significantly higher MBL than axial — contrasts with SR/MA literature that shows no significant difference (reason not established)
 - Identifies tooth 14DA and 24DA (distal surface of tilted posterior maxillary implants) as highest-risk positions
 - Shows saturation kinetics: rapid early bone loss then flattening — consistent with Hürzeler and Widmark
 
@@ -63,7 +63,7 @@ Tilted implants carry a measurable MBL premium in All-on-Four — disto-approxim
 | Overall survival | 100% |
 | Maxilla MBL at 3.5yr | 0.770±0.029 mm |
 | Mandible MBL at 3.5yr | 0.713±0.026 mm |
-| Axial vs tilted | Tilted significantly higher (all time points) |
+| Axial vs tilted | Tilted significantly higher (T1 0.637 vs 0.405 mm, p=0.008; T2 0.676 vs 0.592, p=0.048; T3 0.833 vs 0.606, p=0.002) |
 | Maxilla vs mandible | No significant difference |
 | MA vs DA | No significant difference overall |
 | Highest individual position | 24DA: −1.066±0.081 mm at T3 |
