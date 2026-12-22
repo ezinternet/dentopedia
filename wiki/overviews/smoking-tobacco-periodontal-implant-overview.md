@@ -217,6 +217,16 @@ The abstract states that risk rose with the number of cigarettes per day but giv
 
 ---
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[implants/survival/banerjee-2024-success-rate-dental-implants-smokers]] [sr+ma] — umbrella review of 17 systematic reviews: 15 of 17 report significant smoking associations with implant failure or marginal bone loss, but only 1 of 17 was rated high quality on AMSTAR 2. The direction is consistent; the certainty is lower than the number of reviews suggests.
+- [[implants/survival/oliveira-neto-2018-risk-bias-systematic-reviews-smokers]] [sr, abstract-only] — ROBIS appraisal of 6 meta-analyses on implants in smokers: only 1 of 6 (16.7%) had low risk of bias. Read together with Banerjee 2024 as the appraisal caveat for the pooled estimates above.
+- [[implants/survival/stiller-2024-effects-smoking-dental-implant-failure]] [sr] — systematic review of 33 studies without pooling; 25 of 33 found a significant smoking effect on implant failure, for both early and late loss.
+- [[oral-microbiology/panariello-2025-ecigarettes-oral-microbiota-biofilm-umbrella-review]] [sr+ma] — umbrella review of 10 systematic reviews: e-cigarette users have a higher plaque index than non-smokers and a dysbiotic oral microbiota, generally less severe than in conventional smokers. Switching to e-cigarettes is not a return to non-smoker risk.
+- [[implants/peri-implantitis/fathi-2024-electronic-cigarettes-peri-implantitis-umbrella-review]] [sr+ma] — umbrella review of 5 reviews: compared with conventional cigarettes, e-cigarettes reduce or do not change clinical signs of periodontitis and peri-implantitis, with adverse effects remaining against non-smokers. The evidence is qualitative and rests mostly on cross-sectional studies.
+
 ## Related Pages
 
 - [[implants/survival/calciolari-2026-tobacco-smoking-smoke-free-products]]
