@@ -11,7 +11,7 @@ source_wiki:
   - wiki/orthodontics/clear-aligner/jedlinski-2023-attachments-orthodontic-aligner-comprehensive-sr.md
 output_wiki: []
 tags: [clear-aligner, attachment, failure-rate, calculator, interactive, 2026-09]
-updated: 2026-10-06  # jedlinski-2023 재독(2026-09-30) 접착 프로토콜 세부(강성 트레이·충전재 ≥72%·세라믹 처리) 재료 카드에 반영
+updated: 2026-12-23  # 치아별 탈락률을 추정치에서 원문 표 1 관찰값으로 교체 | jedlinski-2023 재독(2026-09-30) 접착 프로토콜 세부(강성 트레이·충전재 ≥72%·세라믹 처리) 재료 카드에 반영
 ---
 -->
 <!DOCTYPE html>
@@ -298,7 +298,7 @@ updated: 2026-10-06  # jedlinski-2023 재독(2026-09-30) 접착 프로토콜 세
   var HK='_cr_h_2026_09_26_aligner_attachment_failure_ca';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261121-v1';
+  const PAGE_VERSION='20261223-v1';
   var VK='_cr_v_2026_09_26_aligner_attachment_failure_ca';
   try{
     var sv=localStorage.getItem(VK);
@@ -336,7 +336,6 @@ updated: 2026-10-06  # jedlinski-2023 재독(2026-09-30) 접착 프로토콜 세
     <div class="card-title">① 어태치먼트 위치 선택</div>
     <div class="legend">
       <div class="legend-item"><div class="legend-dot risk-high"></div> 고위험 (구치)</div>
-      <div class="legend-item"><div class="legend-dot risk-mid"></div> 중위험</div>
       <div class="legend-item"><div class="legend-dot risk-low"></div> 저위험 (소구치)</div>
     </div>
     <div class="arch-label">상악 (Maxilla)</div>
@@ -363,7 +362,7 @@ updated: 2026-10-06  # jedlinski-2023 재독(2026-09-30) 접착 프로토콜 세
         </button>
       </div>
       <div style="font-size:0.9rem; color:var(--text-muted); background:var(--bg); padding:8px 10px; border-radius:6px; line-height:1.55;">
-        두 재료 탈락률 동등 (HR=0.84, p=0.293) — 비용 차이만 고려.<br>
+        두 재료 탈락률 유의차 없음 (HR=0.84, p=0.293) — 비용 차이만 고려.<br>
         <strong style="color:var(--text);">Jedlinski 2023 SR(26편) 접착 권고:</strong>
         ① 강성 트레이 = 이동 정확도↑ (연성 트레이: 이탈↓·정확도↓ trade-off);
         ② 충전재 ≥72% → 전단결합강도 최대 (이상 증분 없음);
@@ -396,10 +395,10 @@ updated: 2026-10-06  # jedlinski-2023 재독(2026-09-30) 접착 프로토콜 세
     <div class="card-title">예측 결과</div>
     <div class="result-grid" id="resultGrid"></div>
     <div class="timeline">
-      <div class="timeline-title">위치별 140일 생존율 비교 (Fialho 2026 기준)</div>
+      <div class="timeline-title">위치별 140일 생존율 비교 (Fialho 2026 표 1, 두 재료 합산)</div>
       <div class="tl-row">
         <div class="tl-label">소구치</div>
-        <div class="tl-bar-wrap"><div class="tl-bar tl-prem" style="width:92%">92%</div></div>
+        <div class="tl-bar-wrap"><div class="tl-bar tl-prem" style="width:93.25%">93.3%</div></div>
       </div>
       <div class="tl-row">
         <div class="tl-label">전체 평균</div>
@@ -407,7 +406,7 @@ updated: 2026-10-06  # jedlinski-2023 재독(2026-09-30) 접착 프로토콜 세
       </div>
       <div class="tl-row">
         <div class="tl-label">구치</div>
-        <div class="tl-bar-wrap"><div class="tl-bar tl-mol" style="width:64%">64%</div></div>
+        <div class="tl-bar-wrap"><div class="tl-bar tl-mol" style="width:69%">69%</div></div>
       </div>
     </div>
     <div class="tooth-breakdown">
@@ -420,28 +419,28 @@ updated: 2026-10-06  # jedlinski-2023 재독(2026-09-30) 접착 프로토콜 세
 </div>
 
 <script>
-// Tooth data with failure rates from Fialho 2026
-// Molar rate at 140 days: ~9/25 = 36% failure; Premolar: ~2-3/25 = 9% failure
+// Fialho 2026 Table 1: 140일 시점 치아별 탈락 수 (재료별 각 25개 중)
 const teeth = [
-  // Upper arch: 14,15,16,17 | 24,25,26,27
-  {id:'14', label:'14', type:'소구치', arch:'upper', risk:'low', failRate14day:0.02, failRate140day:0.08},
-  {id:'15', label:'15', type:'소구치', arch:'upper', risk:'low', failRate14day:0.02, failRate140day:0.09},
-  {id:'16', label:'16', type:'구치', arch:'upper', risk:'high', failRate14day:0.05, failRate140day:0.32},
-  {id:'17', label:'17', type:'구치', arch:'upper', risk:'high', failRate14day:0.06, failRate140day:0.36},
-  {id:'24', label:'24', type:'소구치', arch:'upper', risk:'low', failRate14day:0.02, failRate140day:0.08},
-  {id:'25', label:'25', type:'소구치', arch:'upper', risk:'low', failRate14day:0.02, failRate140day:0.09},
-  {id:'26', label:'26', type:'구치', arch:'upper', risk:'high', failRate14day:0.05, failRate140day:0.33},
-  {id:'27', label:'27', type:'구치', arch:'upper', risk:'high', failRate14day:0.06, failRate140day:0.36},
-  // Lower arch: 34,35,36,37 | 44,45,46,47
-  {id:'34', label:'34', type:'소구치', arch:'lower', risk:'low', failRate14day:0.015, failRate140day:0.07},
-  {id:'35', label:'35', type:'소구치', arch:'lower', risk:'low', failRate14day:0.02, failRate140day:0.09},
-  {id:'36', label:'36', type:'구치', arch:'lower', risk:'high', failRate14day:0.05, failRate140day:0.32},
-  {id:'37', label:'37', type:'구치', arch:'lower', risk:'high', failRate14day:0.06, failRate140day:0.36},
-  {id:'44', label:'44', type:'소구치', arch:'lower', risk:'low', failRate14day:0.01, failRate140day:0.06},
-  {id:'45', label:'45', type:'소구치', arch:'lower', risk:'low', failRate14day:0.02, failRate140day:0.09},
-  {id:'46', label:'46', type:'구치', arch:'lower', risk:'mid', failRate14day:0.06, failRate140day:0.38},
-  {id:'47', label:'47', type:'구치', arch:'lower', risk:'high', failRate14day:0.06, failRate140day:0.36},
+  {id:'14', label:'14', type:'소구치', arch:'upper', risk:'low', fail:{SF:1, BF:2}},
+  {id:'15', label:'15', type:'소구치', arch:'upper', risk:'low', fail:{SF:2, BF:3}},
+  {id:'16', label:'16', type:'구치', arch:'upper', risk:'high', fail:{SF:6, BF:7}},
+  {id:'17', label:'17', type:'구치', arch:'upper', risk:'high', fail:{SF:8, BF:8}},
+  {id:'24', label:'24', type:'소구치', arch:'upper', risk:'low', fail:{SF:2, BF:2}},
+  {id:'25', label:'25', type:'소구치', arch:'upper', risk:'low', fail:{SF:2, BF:2}},
+  {id:'26', label:'26', type:'구치', arch:'upper', risk:'high', fail:{SF:9, BF:8}},
+  {id:'27', label:'27', type:'구치', arch:'upper', risk:'high', fail:{SF:8, BF:9}},
+  {id:'34', label:'34', type:'소구치', arch:'lower', risk:'low', fail:{SF:1, BF:1}},
+  {id:'35', label:'35', type:'소구치', arch:'lower', risk:'low', fail:{SF:1, BF:2}},
+  {id:'36', label:'36', type:'구치', arch:'lower', risk:'high', fail:{SF:7, BF:7}},
+  {id:'37', label:'37', type:'구치', arch:'lower', risk:'high', fail:{SF:8, BF:9}},
+  {id:'44', label:'44', type:'소구치', arch:'lower', risk:'low', fail:{SF:0, BF:1}},
+  {id:'45', label:'45', type:'소구치', arch:'lower', risk:'low', fail:{SF:2, BF:3}},
+  {id:'46', label:'46', type:'구치', arch:'lower', risk:'high', fail:{SF:4, BF:8}},
+  {id:'47', label:'47', type:'구치', arch:'lower', risk:'high', fail:{SF:9, BF:9}},
 ];
+const N_PER_CELL = 25;
+// Fialho 2026 Table 3: 재료별 누적 탈락률(%) — 치아별 시간 경과는 보고되지 않아 전체 곡선 모양을 빌려 씀
+const CURVE = { BF: [[0,0],[30,2.0],[60,7.2],[90,13.0],[120,15.0],[140,19.5]], SF: [[0,0],[30,2.2],[60,6.2],[90,11.5],[120,15.3],[140,16.5]] };
 
 const selected = new Set();
 let material = 'SF';
@@ -497,14 +496,11 @@ function updateSlider() {
 }
 
 function getFailureRate(tooth, days) {
-  // Interpolate between known points (14-day and 140-day rates)
-  // Use a simple exponential decay model: F(t) = 1 - (1 - F_14)^(t/14) * correction
-  // Simplified: linear interpolation up to 140 days, then plateau
-  const t = Math.min(days, 140);
-  const rate14 = tooth.failRate14day;
-  const rate140 = tooth.failRate140day;
-  // Piece-wise: proportional between 0 and 140
-  return rate14 + (rate140 - rate14) * (t / 140);
+  // 140일 관찰값 × 전체 누적 곡선의 진행 비율, 140일 이후는 고정
+  const d = Math.min(days, 140), c = CURVE[material];
+  const i = c.findIndex(p => p[0] >= d);
+  const cum = i === 0 ? 0 : c[i-1][1] + (c[i][1] - c[i-1][1]) * (d - c[i-1][0]) / (c[i][0] - c[i-1][0]);
+  return (tooth.fail[material] / N_PER_CELL) * (cum / c[c.length-1][1]);
 }
 
 function updateResult() {
@@ -571,14 +567,15 @@ function updateResult() {
   document.getElementById('toothBreakdown').innerHTML = breakdownHtml;
 
   // Note
-  const daysText = days <= 140 ? `${days}일` : `140일+ (Fialho 2026 추적 기간 초과 — 외삽치)`;
+  const daysText = days <= 140 ? `${days}일` : `140일+ (Fialho 2026 추적 기간 초과 — 140일 값으로 고정 표시)`;
   const matNote = material === 'SF'
-    ? '일반 플로어블 선택 — 벌크필 대비 탈락률 동등 (HR=0.84, p=0.293). 비용 절감 가능.'
-    : '벌크필 플로어블 선택 — 일반 플로어블 대비 탈락률 동등. 임상 효과 차이 없음.';
+    ? '일반 플로어블 선택 — 벌크필 대비 탈락률 유의차 없음 (HR=0.84, p=0.293). 비용 절감 가능.'
+    : '벌크필 플로어블 선택 — 일반 플로어블 대비 탈락률 유의차 없음 (p=0.293).';
   document.getElementById('noteBox').innerHTML = `
     <strong>📚 근거 노트</strong> (Fialho 2026, Clin Oral Investig)<br>
     추적 기간: ${daysText} | 위험 등급: <strong>${riskLabel}</strong><br>
     ${matNote}<br>
+    치아별 값은 재료당 25개 중 관찰된 탈락 수라 오차가 큼. 시간 경과는 전체 곡선에서 추정.<br>
     구치 탈락률이 소구치보다 일관되게 높음 (재료 무관) — 구치 어태치먼트는 탈락 후 재접착 계획을 미리 안내하세요.
   `;
 }
