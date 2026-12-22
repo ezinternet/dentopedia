@@ -19,19 +19,19 @@ Prior pairwise reviews established only "electric > manual" for plaque control; 
 
 ## Three-line Summary
 
-Frequentist network meta-analysis (19 RCTs, 1996–2025) ranking electric toothbrush technologies: oscillating-rotating ranks first for both plaque (SUCRA 89.2%) and gingivitis (86.5%), followed by sonic > ultrasonic > other electric > manual;
+Frequentist random-effects NMA (19 RCTs, 1996–2025, n=23–150 per study) ranking five toothbrush technologies (manual, oscillating-rotating, sonic, ultrasonic, other electric) for plaque and gingivitis reduction.
 
-all electric types beat manual, with largest benefits in orthodontic patients and children and a non-significant effect in the elderly.
+Oscillating-rotating ranks first for both plaque (SUCRA 89.2%; vs manual SMD −1.24, a 0.18-point difference on a 0–1 index) and gingivitis (SUCRA 86.5%; vs manual MD −0.32 on MGI 0–4 scale), with sonic, ultrasonic, and other electric following; electric types outperform manual overall, though "other electric" (2 small studies) was non-significant in the home-use stratum; the ranking is consistent across short-term and longer-term strata.
 
-(incomplete)
+Oscillating-rotating brushes are especially effective in fixed-appliance orthodontic patients and children; benefit was non-significant in the elderly (grip and dexterity limitations), and the ranking rests on limited direct electric-vs-electric head-to-head evidence with predominantly industry-sponsored studies.
 
 ## 세줄요약
 
-빈도주의 네트워크 메타분석 (19개 RCT, 1996–2025): 전동칫솔 기술 순위 — 진동회전형(oscillating-rotating)이 치면세균막(SUCRA 89.2%)·치은염(86.5%) 모두 1위, 이어 음파(sonic) > 초음파(ultrasonic) > 기타 전동 > 수동 순.
+빈도주의 무작위 효과 네트워크 메타분석 (19개 RCT, 1996–2025): 칫솔 기술 5종(수동·진동회전·음파·초음파·기타 전동) 치면세균막·치은염 감소 효과 순위화.
 
-모든 전동칫솔이 수동보다 우수하며 교정 환자·소아에서 효과 최대, 노인에서는 유의하지 않음.
+진동회전형(oscillating-rotating)이 치면세균막(SUCRA 89.2%; 수동 대비 SMD −1.24, 0–1 척도에서 0.18점 차이)과 치은염(SUCRA 86.5%; 수동 대비 MD −0.32) 모두 1위; 이어 음파 > 초음파 > 기타 전동 > 수동 순; 전동칫솔이 전반적으로 수동보다 우수하나 기타 전동(소규모 2편)은 가정사용 층에서 유의하지 않음; 순위는 단기·장기 모두 일관.
 
-(incomplete)
+진동회전형은 고정성 교정 환자·소아에서 효과 가장 크고, 노인에서는 유의하지 않음(악력·손재주 한계); 전동 간 직접 비교 근거가 제한적이며 대부분 산업 지원 연구라 순위는 잠정적.
 
 ## 1. Document Information
 
@@ -66,7 +66,7 @@ all electric types beat manual, with largest benefits in orthodontic patients an
 - **Included**: 1,852 records → 124 full text → **19 RCTs** (1996–2025); sample sizes 23–150. RoB: 12 low, 5 some concerns, 2 high.
 - **Plaque SUCRA**: O-R **89.2%** > Sonic 72.4% > Ultrasonic 54.1% > Other Electric 45.3% > Manual 18.3%.
   - O-R vs manual SMD **-1.24** (95% CI -1.56 to -0.92); sonic vs manual SMD -0.87 (-1.15 to -0.59).
-  - Absolute (RMNPI 0–1): O-R vs manual difference **-0.18** (95% CI -0.24 to -0.12) ≈ 18% greater plaque reduction.
+  - Absolute (RMNPI 0–1): O-R vs manual difference **-0.18** (95% CI -0.24 to -0.12) (0.18 points on a 0–1 scale).
 - **Gingivitis SUCRA**: O-R **86.5%** > Sonic 70.1% > Ultrasonic 52.8% > Other Electric 43.9% > Manual 16.7%.
   - Absolute (MGI 0–4): O-R vs manual difference **-0.32** (95% CI -0.45 to -0.19).
   - Overall electric vs manual gingivitis: SMD **0.82** (95% CI 0.65 to 0.98, p<0.001).
