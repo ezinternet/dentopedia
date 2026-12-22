@@ -15,7 +15,7 @@ text_filename: bader-alzamanan-2026-arthrocentesis-iprf-tmd-meta-tsa.txt
 
 ## Why Ingested
 
-기존 [[tmj/zhang-2024-arthrocentesis-injectable-agent-tmd-sr]]는 관절천자(Arthrocentesis) 병용 주입제를 HA·PRP·corticosteroid 중심으로 비교하며 i-PRF는 다루지 않는다. 본 2026 SR+MA(9 RCT, n=320)는 i-PRF 단일 주입제로 범위를 좁혀, pain 1차 outcome에 **Trial Sequential Analysis(TSA)**까지 적용해 근거가 conclusive·sufficiently powered임을 확인한다 — zhang의 injectable-agent 프레임워크를 i-PRF로 확장·정량화하는 근거. (PubMed full text; DOI https://doi.org/10.7759/cureus.110871)
+기존 [[tmj/zhang-2024-arthrocentesis-injectable-agent-tmd-sr]]는 관절천자(Arthrocentesis) 병용 주입제 여러 종을 네트워크 메타분석으로 비교해 i-PRF를 3개월 시점 1위로 꼽았다. 본 2026 SR+MA(9 RCT, n=320)는 i-PRF 단일 주입제로 범위를 좁혀, pain 1차 outcome에 **Trial Sequential Analysis(TSA)**까지 적용해 근거가 conclusive·sufficiently powered임을 확인한다 — zhang의 injectable-agent 프레임워크를 i-PRF로 확장·정량화하는 근거. (PubMed full text; DOI https://doi.org/10.7759/cureus.110871)
 
 ## Three-line Summary
 
@@ -83,7 +83,7 @@ Wilkes 단계·원심분리·세척 프로토콜 이질성으로 해석 제한; 
 
 ## 6. Related Work
 
-- Extends [[tmj/zhang-2024-arthrocentesis-injectable-agent-tmd-sr]] (HA/PRP/corticosteroid injectable-agent framework) to i-PRF with TSA quantification.
+- Extends [[tmj/zhang-2024-arthrocentesis-injectable-agent-tmd-sr]] (network meta-analysis that already ranked i-PRF first at 3 months) with an i-PRF-specific pooled estimate and TSA.
 - Complements [[tmj/ijoms-2023-arthrocentesis-conservative-tmd-sr-ma]] (arthrocentesis vs conservative care baseline).
 
 ## 7. Glossary
