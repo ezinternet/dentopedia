@@ -21,11 +21,6 @@ tags:
   - dental-survey
   - emergency-preparedness
   - knowledge-awareness
-relations:
-  - type: companion-to
-    target: ciechanowicz-2012-last-lipid-emulsion-dental-review
-  - type: companion-to
-    target: nendumba-2025-intravenous-lipid-emulsions-drug-toxicities-review
 ---
 
 ## Three-line Summary
