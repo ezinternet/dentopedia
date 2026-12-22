@@ -11,13 +11,6 @@ pdf_path: /Users/oracleneo/llm-wiki/papers/kang-2022-modified-osteotome-sinus-fl
 pdf_filename: kang-2022-modified-osteotome-sinus-floor-elevation.pdf
 source_collection: external
 tags: [sinus-floor-elevation, osteotome, transcrestal, residual-bone-height, schneiderian-membrane, membrane-perforation, simultaneous-implant-placement, multiple-edentulous]
-relations:
-  - type: related
-    target: lin-2025-schneiderian-membrane-biomechanical-transcrestal-fea
-  - type: related
-    target: albash-2023-implant-protrusion-initial-bone-tsfe
-  - type: related
-    target: gaspar-2025-osseodensification-crestal-maxillary-sinus-elevation-narrative-review
 ---
 
 ## Three-line Summary
