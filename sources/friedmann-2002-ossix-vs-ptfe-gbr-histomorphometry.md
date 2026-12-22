@@ -78,7 +78,7 @@ RCT (베를린 샤리테, COIR 2002) — Ossix (초기 ribose 가교, 현 Ossix 
 
 ## 5. Relations to Wiki
 
-- Friedmann 2011 RCT [[friedmann-2011-rct-cross-linked-vs-non-crosslinked-lateral-augmentation]]: same lab, 2011 follow-up showing RCLM > non-CL in lateral augmentation (10-year evolution)
+- Friedmann 2011 RCT [[friedmann-2011-rct-cross-linked-vs-non-crosslinked-lateral-augmentation]]: overlapping group, separate later RCT (not a follow-up of these patients) showing RCLM > non-CL in lateral augmentation
 - Ossix Volumax [[smidt-2019-ossix-volumax-lateral-ridge-augmentation]]: clinical use of platform descendant
 - OSSIX Bone [[canullo-2023-ossix-bone-transcrestal-sinus-augmentation]]: 2023 clinical data on sinus-specific HA/collagen product
 - Baggio 2025 [[baggio-2025-ossix-plus-vs-biogide-rat-calvaria-gbr]]: preclinical mechanism explaining why GLYMATRIX achieves comparable bone quality (barrier durability, M2 polarization)
