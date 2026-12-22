@@ -17,15 +17,6 @@ relations:
   - target: dental-materials/zirconia/chen-2022-effects-of-different-polishing-systems
     type: reinforces
     note: Both find polishing restores acceptable surface on zirconia; Ergül 2026 adds that polishing is superior to glazing specifically for TrZ
-  - target: dental-materials/zirconia/agar-2025-effect-of-finishing-protocol-treatments
-    type: related
-    note: Finishing protocol effects on translucent zirconia surface and optical properties
-  - target: dental-materials/ceramic/avrahami-2026-the-effect-of-diamond-bur
-    type: related
-    note: Diamond bur grinding effects on ceramic surfaces; both use standardized grinding protocols
-  - target: dental-materials/ceramic/baroudi-2025-clinical-adjustment-of-zirconia-reinforced
-    type: related
-    note: Clinical adjustment of ZLC (Celtra Duo type); Ergül 2026 provides in vitro surface data for similar material
 ---
 
 ## Three-line Summary
