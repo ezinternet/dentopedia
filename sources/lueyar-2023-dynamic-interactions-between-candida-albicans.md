@@ -19,19 +19,19 @@ text_filename: lueyar-2023-dynamic-interactions-between-candida-albicans.txt
 
 ## Three-line Summary
 
-In vitro eight-species supragingival biofilm model (3 experiments, triplicate) showing that adding oral streptococci progressively lowers C. albicans CFU — S.
+In-vitro eight-species supragingival biofilm study (Zürich model, 3 experiments × triplicate, CFU on selective agar + FISH/CLSM) examining how individual streptococcal species affect *C. albicans*.
 
-gordonii + S. mutans gave the lowest counts — while S.
+Progressive streptococcal richness lowered *C. albicans* CFU (*S. gordonii* + *S. mutans* yielded the lowest counts among the single-mitis combinations, p<0.0001 vs basic biofilm); *S. mutans* + a single mitis-group species induced hyphal form, while multiple mitis species co-existing reverted *C. albicans* to yeast.
 
-mutans plus a single mitis-group species induces C. albicans hyphae, and multiple mitis species revert it to yeast form.
+Community complexity governs *C. albicans* morphology switching — clinical relevance is that disrupted oral-streptococcal ecology may tip *C. albicans* toward the invasive hyphal form.
 
 ## 세줄요약
 
-In-vitro 8종 상연골상(supragingival) 바이오필름 모델(3회·삼중): 구강 연쇄상구균을 추가할수록 칸디다 알비칸스 (Candida albicans, C.
+Zürich in-vitro 8종 상연골상 (supragingival) 바이오필름 모델 (3회·삼중, CFU + FISH/CLSM) — 개별 연쇄상구균 종이 *C. albicans*에 미치는 영향 분석.
 
-albicans) CFU가 감소하며(S.
+연쇄상구균 종 다양성 증가 → *C. albicans* CFU 감소 (*S. gordonii* + *S. mutans* 최저, 기본 바이오필름 대비 p<0.0001); *S. mutans* + mitis군 단일종 → 균사형 (hypha) 유도, mitis 다종 공존 → 효모형 (yeast) 회귀.
 
-gordonii + S. mutans 조합이 최저), 스트렙토코쿠스 뮤탄스 (S. mutans) + mitis군 단일종은 균사형(hypha)을 유도하나 mitis 다종 공존 시 다시 효모형(yeast)으로 회귀.
+구강 연쇄상구균 군집 복잡도가 칸디다 형태 전환을 조절 — 연쇄상구균 생태 교란이 침습성 균사형으로의 전환을 촉진할 수 있음.
 
 ## 1. Document Information
 
@@ -59,7 +59,7 @@ gordonii + S. mutans 조합이 최저), 스트렙토코쿠스 뮤탄스 (S. muta
 ## 4. Key Results and Benchmarks
 
 - Progressive C. albicans CFU reduction as streptococcal species accumulate vs basic biofilm.
-- S. mutans + S. gordonii: significant C. albicans CFU reduction vs S. mutans alone (p < 0.01); eight-species biofilm: strongest (p < 0.0001). S. gordonii combination = lowest C. albicans CFU.
+- S. mutans + S. gordonii: significant C. albicans CFU reduction (p < 0.0001 vs basic biofilm; p < 0.01 refers to the S. mutans CFU reduction). S. oralis (p < 0.01) and S. oralis subsp. tigurinus (p < 0.0001) added without S. mutans also lowered C. albicans; eight-species biofilm: strongest (p < 0.0001). S. gordonii combination = lowest C. albicans CFU.
 - S. oralis or S. oralis subsp. tigurinus + S. mutans: **no** significant change in C. albicans CFU.
 - C. albicans presence: no significant change in total or MSG CFU.
 - CLSM morphology: yeast (no streptococci) → hyphae (S. mutans + single MSG) → yeast again (S. mutans + multiple MSG).
