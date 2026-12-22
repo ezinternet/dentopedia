@@ -14,17 +14,6 @@ date: 2026-11-14
 tags: [zirconia, 5Y-PSZ, grinding, polishing, surface-roughness, flexural-strength, phase-transformation, XRD, SEM, biaxial-flexural-strength, EVE, Jota, Lava-Esthetic, Cercon-xt, chairside-adjustment, high-translucency, cubic-zirconia, occlusal-adjustment, protocol-comparison]
 text_path: /Users/oracleneo/llm-wiki/papers/phatphutthitham-2025-effect-of-grinding-and-polishing.txt
 text_filename: phatphutthitham-2025-effect-of-grinding-and-polishing.txt
-relations:
-  - target: dental-materials/zirconia/mohammadi-bassir-2017-grinding-overglazing-polishing-zirconia
-    type: related
-  - target: dental-materials/zirconia/candido-2022-effect-of-grinding-and-regenerative
-    type: related
-  - target: dental-materials/zirconia/chen-2022-effects-of-different-polishing-systems
-    type: related
-  - target: dental-materials/zirconia/lunkad-2025-evaluation-of-surface-roughness-of
-    type: related
-  - target: dental-materials/zirconia/limpuangthip-2023-surface-roughness-and-hardness-of
-    type: related
 ---
 
 ## Three-line Summary
