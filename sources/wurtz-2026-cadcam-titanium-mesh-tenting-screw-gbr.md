@@ -19,19 +19,19 @@ GBR 6패널 분류 인터랙티브 도구(GBR 6패널 분류 standalone.html)의
 
 ## Three-line Summary
 
-Retrospective study (n=40, 5-year follow-up) comparing CAD/CAM customized titanium mesh vs tenting screws with resorbable collagen membrane for horizontal/vertical GBR: equivalent bone gain, significantly shorter operative time with Ti mesh (62.4 vs 72.7 min), 100% implant survival.
+Retrospective study (n=40, University of Genoa) comparing CAD/CAM customized Ti mesh vs tenting-screw + resorbable collagen membrane for GBR over 5 years.
 
-(incomplete)
+Vertical and horizontal bone gain did not differ significantly between groups at 6 months (all p>0.05); operative time significantly shorter with Ti mesh (62.4 vs 72.7 min, p<0.05); all 60 implants survived at 5 years.
 
-(incomplete)
+CAD/CAM Ti mesh showed no detectable difference in bone augmentation from tenting-screw GBR (powered only for large effects, d≥0.91) with a 10-min reduction in operative time, supporting its adoption in complex ridge defects.
 
 ## 세줄요약
 
-맞춤형 CAD/CAM 티타늄 메시 vs 텐팅 스크루+흡수성 콜라겐막 후향적 비교(n=40, 5년): 골증대량 동등, Ti 메시군 수술 시간 유의하게 짧음(62.4 vs 72.7분), 임플란트 생존율 100%.
+후향적 연구(n=40, 제노바대): CAD/CAM 맞춤형 Ti 메시 vs 텐팅 스크루+흡수성 콜라겐막 GBR 5년 비교.
 
-(incomplete)
+6개월 수직·수평 골증대량 유의차 없음(p>0.05); Ti 메시군 수술 시간 유의하게 짧음(62.4 vs 72.7분, p<0.05); 임플란트 60개 5년 생존율 100%.
 
-(incomplete)
+CAD/CAM Ti 메시는 텐팅 스크루와 골증대 차이가 검출되지 않았고(큰 효과만 검출 가능한 표본, d≥0.91) 수술 시간은 약 10분 짧음.
 
 ## 1. Document Information
 
@@ -42,7 +42,7 @@ Retrospective study (n=40, 5-year follow-up) comparing CAD/CAM customized titani
 
 ## 2. Key Contributions
 
-1. **Equivalent bone gain**: CAD/CAM Ti mesh and tenting-screw + collagen membrane produced statistically identical vertical and horizontal bone gain at 6 months (p>0.05 all comparisons)
+1. **No significant bone-gain difference**: CAD/CAM Ti mesh and tenting-screw + collagen membrane produced statistically indistinguishable vertical and horizontal bone gain at 6 months (p>0.05 all comparisons)
 2. **Significantly shorter operative time**: Ti mesh group 62.4 min (range 60–65) vs tent-pole 72.7 min (range 60–85), p<0.05 — attributed to passive fit eliminating intraoperative trimming/bending
 3. **100% implant survival** at 5 years: 60 implants in 40 augmented sites, no failures; stable marginal bone levels
 4. **Pseudo-periosteum**: Class 2 in 5 tent-pole vs 2 Ti-mesh sites (NS, p=0.13); benign finding
