@@ -22,19 +22,19 @@ Case report of a 78-year-old Korean female with reduced occlusal vertical dimens
 
 OVD raised 2.5 mm (freeway space 7 mm → phonetics/Willis-confirmed target); 10 implants placed with CBCT-planned, fully guided OneGuide templates; CAD/CAM PMMA provisionals delivered with no chairside occlusal adjustment; final full-arch zirconia restorations replicated provisional occlusal morphology via double-scan merge.
 
-Demonstrates that digital workflow (scan merge + condylar parameter transfer from Arcus Digma) can eliminate intraoral adjustment at final delivery, but evidence is limited to n=1 with unspecified follow-up; long-term OVD stability and implant MBL not reported.
+The digital workflow (scan merge + condylar parameter transfer from Arcus Digma) allowed provisional delivery without occlusal adjustment; the final restorations were occlusally adjusted on the articulator before seating. Evidence is limited to n=1 with unspecified follow-up; long-term OVD stability and implant MBL not reported.
 
 ## 세줄요약
 
 다수의 치아 상실과 전반적 치아 마모로 수직고경 (Occlusal Vertical Dimension, OVD)이 감소된 78세 여성에 대한 증례보고로, 서울대학교 치과보철학교실에서 완전 디지털 워크플로우 기반 전악 보철 수복을 시행하였다 (2019).
 
-자유공극 (Freeway Space) 7 mm·Willis 안면 계측·발음 평가를 통해 수직고경 2.5 mm 거상 결정; CBCT 기반 수술용 가이드 (OneGuide, Osstem)로 임플란트 10개 정밀 식립; 진단 왁스업 스캔+지대치 스캔 합성(double-scan) 워크플로우로 CAD/CAM 지르코니아 (Zirconia) 최종 수복물 장착 시 교합 조정 불필요.
+자유공극 (Freeway Space) 7 mm·Willis 안면 계측·발음 평가를 통해 수직고경 2.5 mm 거상 결정; CBCT 기반 수술용 가이드 (OneGuide, Osstem)로 임플란트 10개 정밀 식립; 진단 왁스업 스캔+지대치 스캔 합성(double-scan) 워크플로우로 CAD/CAM 지르코니아 (Zirconia) 최종 수복물 제작. 임시 수복물은 교합 조정 없이 장착했고, 최종 수복물은 교합기에서 교합 조정한 뒤 장착.
 
-디지털 스캔 합성 기법과 아쿠스 디그마 2 (Arcus Digma 2) 전자 하악운동 측정 파라미터 이전이 임상 내 교합 조정을 제거할 수 있음을 보여주지만, n=1 증례보고·추시 기간 미기술의 한계로 일반화 불가.
+디지털 스캔 합성 기법과 아쿠스 디그마 2 (Arcus Digma 2) 전자 하악운동 측정 파라미터 이전으로 임시 수복물의 교합 조정을 줄일 수 있음을 보여주지만, n=1 증례보고·추시 기간 미기술의 한계로 일반화 불가.
 
 ## Summary
 
-This Seoul National University case report describes the full mouth rehabilitation of a 78-year-old female with significantly reduced OVD caused by multiple posterior tooth loss and severe dentition attrition. The treatment protocol integrated multiple digital technologies: CBCT with radiographic stent for implant planning (Implant Studio, 3Shape), fully guided surgery (OneGuide, Osstem), electronic jaw movement recording (Arcus Digma 2, KaVo) for articulator condylar parameters, and CAD/CAM PMMA provisional restorations fabricated via wax-up double-scan merge. OVD was raised 2.5 mm at the canine zenith reference point, confirmed by freeway space measurement (~7 mm before treatment), Willis anthropometric measurement, and phonetic evaluation. Gothic arch tracing was used to locate centric relation. Final full-arch zirconia restorations replicated the validated provisional morphology through the double-scan technique, achieving the target occlusal scheme — mutual protection on the natural-tooth canine side and group function on the implant-supported canine side — without intraoral adjustment. The case illustrates that careful conventional clinical judgment (OVD assessment, CR recording, provisional monitoring) remains essential even within a fully digital workflow.
+This Seoul National University case report describes the full mouth rehabilitation of a 78-year-old female with significantly reduced OVD caused by multiple posterior tooth loss and severe dentition attrition. The treatment protocol integrated multiple digital technologies: CBCT with radiographic stent for implant planning (Implant Studio, 3Shape), fully guided surgery (OneGuide, Osstem), electronic jaw movement recording (Arcus Digma 2, KaVo) for articulator condylar parameters, and CAD/CAM PMMA provisional restorations fabricated via wax-up double-scan merge. OVD was raised 2.5 mm at the canine zenith reference point, confirmed by freeway space measurement (~7 mm before treatment), Willis anthropometric measurement, and phonetic evaluation. Gothic arch tracing was used to locate centric relation. Final full-arch zirconia restorations replicated the validated provisional morphology through the double-scan technique, achieving the target occlusal scheme — mutual protection on the natural-tooth canine side and group function on the implant-supported canine side after occlusal adjustment on the articulator. The case illustrates that careful conventional clinical judgment (OVD assessment, CR recording, provisional monitoring) remains essential even within a fully digital workflow.
 
 ## Key Contributions
 
