@@ -727,7 +727,7 @@ tags: []
 - [[immediate-implant/heimes-2025-immediate-implant-full-arch-rehabilitation]] — 서술적 고찰(Int J Prosthodont 2025, Mainz/Berlin): 전악 즉시식립·즉시수복 — 임플란트 생존율 >97%·성공률 >95%; MBL 0.29–1.48mm; 보철 >98%; QoL 유의 향상
 - [[immediate-implant/esthetic-soft-tissue/rondone-2024-tissue-grafts-immediate-implant-sr-ma]] — SR+MA(J Clin Med 2024): 골·연조직 이식+즉시식립(Type-1) — ISQ↑·치은후퇴↓·PES↑; 복합이식(경+연) 심미 최고; 이식재 이질성 높음
 - [[immediate-implant/loading-protocol/wittneben-2023-immediate-implant-loaded-single-crown-sr]] — 즉시식립+즉시부하 단일치 임플란트 SR — 5년 생존율 97.1%, MBL -0.32mm(1년), 전치부 PES 7.2.
-- [[immediate-implant/esthetic-soft-tissue/pitman-2022-immediate-implant-provisionalization-sr-ma]] — 즉시식립 임시치관 유무 비교 SR+MA — 생존율 동등, 임시치관군에서 연조직 안정성 유리.
+- [[immediate-implant/esthetic-soft-tissue/pitman-2022-immediate-implant-provisionalization-sr-ma]] — 즉시식립 임시치관 유무 비교 SR+MA (RCT 7편, 323명) — 순측 중앙 퇴축 0.87 mm 적음(95% CI 0.57–1.17); 생존·유두·변연골은 유의차 없음, GRADE 낮음.
 - [[immediate-implant/socket-shield/atef-2021-socket-shield-xenograft-immediate-implant-rct]] — 소켓실드 vs 이종골 이식 심미부 즉시임플란트 RCT — 협측 골 흡수 소켓실드 -0.28 vs 이종골 -0.94mm.
 - [[immediate-implant/socket-shield/gharpure-2022-socket-shield-conventional-implant-sr-ma]] — 소켓실드 vs 기존 즉시임플란트 SR+MA — 협측 골 MD -0.5mm 우위, 합병증(실드 노출) 5–17% 보고.
 - [[immediate-implant/socket-shield/venkatraman-2023-comparison-soft-tissue-volumetric]] — RCT(n=22, 상악 단일절치, 초록전용): SST vs 관습술식 — 12개월 협측 연조직 체적변화 SST -0.152 vs CT -0.643mm(P=.001), PES 6·12개월 모두 SST 유의 우위(P=.001/.007).
@@ -2200,7 +2200,7 @@ tags: []
 - [[drug/antibiotics/loper-2025-prophylactic-antibiotics-infective-endocarditis-dental-sr]] — Loper 2025, sr, 선천성 심장질환(CHD) 소아 대상 예방적 항생제(AP)와 감염성 심내막염(IE) 예방 체계적 문헌고찰 — IE 근거 매우 낮음(OR 3.63, ns), 균혈증 감소 유의(OR 0.24, p<0.05), GRADE ⊕◯◯◯
 - [[drug/antibiotics/sutej-2024-antibiotic-prescribing-trends-dentistry-croatia]] — 크로아티아 국가 처방 데이터 10년 (2014-2023) 분석 (Univ Zagreb): 치과 항생제 처방 추세 — 전체 처방량·광범위 항생제 비율 변동, AMR 정책 baseline 제공; 단일국가 데이터지만 EU 비교가능 framework.
 - [[drug/antibiotics/thompson-2023-dental-antibiotic-stewardship-core-outcome-set]] — 국제 Delphi 합의 (Manchester/FDI/Melbourne/Lorraine): 치과 항생제 스튜어드십 핵심 outcome set 합의 (≥30 dentist+academic+patient contributors, >70% critical) — 향후 stewardship intervention 평가의 표준 outcome 정의.
-- [[drug/antibiotics/torof-2023-antibiotic-dental-implant-procedures-sr-ma]] — SR+MA (Wolverhampton, Medicina 2023): 임플란트 식립 (DIP) 항생제 예방 — 술전 단일 amoxicillin 2g 권고; 술후 연장은 incremental benefit 없음. PRISMA-P/PROSPERO 등록.
+- [[drug/antibiotics/torof-2023-antibiotic-dental-implant-procedures-sr-ma]] — SR+MA (Wolverhampton, Medicina 2023): 임플란트 식립 항생제 vs 위약·무투여 (RCT 12편) — 실패 RR 0.31(NNT 32)로 감소, 합병증은 차이 없음; 저자는 일상적 예방 투여를 권하지 않고 2 g 용량 근거도 불충분하다고 결론.
 - [[drug/anticoagulants/uspstf-2022-aspirin-cardiovascular-disease-prevention]] — USPSTF 2022 권고 (JAMA): 저용량 aspirin 1차예방 — 40-59세 ≥10% 10년 CVD 위험 성인은 C등급 개별 결정; ≥60세 신규 시작 권고 안 함 (D등급) — 2016년 권고에서 후퇴, 출혈 위험 (GI·뇌출혈) > 이득.
 - [[drug/analgesics/vatankhah-2023-ibuprofen-diclofenac-endodontic-pain-rct]] — RCT (Eur Endod J 2023): 비가역적 치수염 1대구치 endodontic treatment 후 — diclofenac potassium 50mg이 ibuprofen 400mg보다 pain-free 비율 + 평균 VAS 점수 유의하게 우수. Ibuprofen 무반응 환자의 대안.
 - [[drug/analgesics/watson-2022-acetaminophen-codeine-ibuprofen-third-molar-sr-ma]] — SR+MA (Pain Med 2022, SIU/WashU/UH): 제3대구치 발치 후 통증 — APAP 600 + codeine 60 병용 vs ibuprofen 400 단독 — ibuprofen 단독이 동등 또는 우수, opioid combination 정당화 부족 → ADA 2022 opioid-sparing 가이드라인 직접 지지.
@@ -2370,7 +2370,7 @@ tags: []
 - [[inlay/bomicke-2025-3ytzp-inlay-enamel-wear-5year]] — 전향적 5년(n=6): 연마 3Y-TZP RBFPD 대합 법랑질 77μm vs 대조 54μm; 임상 허용 범위 내
 - [[inlay/lim-2023-milled-vs-3d-printed-inlays-accuracy]] — 인비트로(n=52): 전통·밀링 하이브리드·밀링 지르코니아·3D프린팅 인레이 변연/내부 적합도 — 모든 CAD/CAM 허용 범위 내
 - [[inlay/krug-2024-ceramic-inlay-cast-gold-partial-crown-longterm]] — 후향 코호트(N=325, 최대 24.8년): 세라믹 인레이/온레이 vs 골드 부분크라운 — 23.5년 생존율 양군 ~91–92%; CIO 연간실패 0.5%, CGPC 0.7%; 주실패: CIO=세라믹파절, CGPC=근관합병증 (Krug 2024)
-- [[inlay/wang-2022-onlays-vs-full-crowns-posterior-sr-ma]] — 구치부 온레이/부분관 vs 완전관 비교 SR+MA — 5년 생존율 93.5% vs 94.2%(동등), 치질 보존 이점.
+- [[inlay/wang-2022-onlays-vs-full-crowns-posterior-sr-ma]] — 구치부 온레이/부분관 vs 완전관 비교 SR+MA (6편) — 3년 생존 OR 0.65(0.20–2.17)·크라운 파절 모두 유의차 없음; 단기·관찰연구 위주, 5년 통합 비교 없음.
 - [[inlay/prott-2024-partial-coverage-restorations-posterior-sr-ma]] — SR+MA(RCT 6편, 472수복물, 1–7년): LDS 3년 93.7%(CI 83.7–97.7) vs RMC 89.3%(CI 76.4–95.3); bulk fracture는 RMC↓; 단기 유의차 없음; GRADE low certainty (Prott 2024)
 - [[inlay/prott-2025-partial-coverage-restorations-posterior-scoping]] — 구치부 부분 피개 수복물(인레이·온레이·엔도크라운) 생존율 스코핑 리뷰 — 세라믹 93–96%, 엔도크라운 92–95%.
 - [[inlay/angeletaki-2016-direct-vs-indirect-inlay-onlay-sr-ma]] — SR+MA(RCT 3편, J Dent 2016): 직접 vs 간접 레진 인레이/온레이 — 5년·11년 모두 실패율 유의차 없음; 온레이 5년 생존 87%
@@ -2737,7 +2737,7 @@ tags: []
 - [[tmj/zhang-2026-nonpharmacological-myogenic-tmd-nma]] — NMA(BMC Oral Health 2026, 41 RCT, 2021명, 근육성 악관절증): PBMT 통증 1위(SUCRA 88.9%; vs OST SMD −1.43), MT 개구량 1위(92.9%); 운동·안정장치 대조군 대비 유의차 없음
 - [[tmj/singh-2024-occlusal-interventions-tmd-cochrane-sr]] — Cochrane SR: 교합 중재 전반 근거 매우 낮음; 비가역적 교합처치 강력 반대 (Cochrane 2024)
 - [[tmj/ijoms-2023-arthrocentesis-conservative-tmd-sr-ma]] — SR+MA(7 RCT, 448명): 관절천자(Arthrocentesis) MMO +1.12mm 유의 개선(p=0.001); 임상적 차이는 제한적 (IJOMS 2023)
-- [[tmj/zhang-2024-arthrocentesis-injectable-agent-tmd-sr]] — SR: 관절천자 + 히알루론산(HA) 가장 근거 충분; PRP 신흥 옵션; 스테로이드 반복 주의 (BMC Oral Health 2024)
+- [[tmj/zhang-2024-arthrocentesis-injectable-agent-tmd-sr]] — NMA (RCT 40편, 1,904관절): 관절천자 병용 주사제 순위 1위는 1개월 HA+PRP·3개월 i-PRF·6개월 이상 BMAC; 세 약제 간 유의차 없음 (BMC Oral Health 2024)
 - [[tmj/zhu-2024-exercise-therapy-tmj-derangement-sr]] — SR: 악관절 내장증(TMJ Internal Derangement) 수술 후 조기 운동치료가 MMO·통증 유의 개선 (J Oral Rehabil 2024)
 - [[tmj/zhu-2020-btx-painful-tmd-sr-ma]] — SR+MA(20 RCT): 보툴리눔독소(BTX-A)가 근막통 위약 대비 유의 통증 감소; MMO 개선 없음
 - [[tmj/saini-2024-botulinum-toxin-tmd-sr-ma]] — SR+MA: RCT 14편(395명), 저자 결론은 BTX가 위약보다 낫지 않음(통증·개구량·교합력); Zhu 2020과 상반 (PLoS ONE 2024)
@@ -4210,7 +4210,7 @@ tags: []
 - [[oral-microbiology/krajewski-2025-nspt-subgingival-microbiota-sr-ma]] — SR+MA (115 studies, 4 methods); NSPT 후 Aa·Td·Pg·Tf·En·Pi·Cr 유의 감소; 16S rRNA diversity 결과 이질적 (2025)
 - [[oral-microbiology/zhu-2018-streptococcus-sanguinis-biofilm-oral-pathogens]] — Narrative review; S. sanguinis의 SpxB H₂O₂로 S. mutans·P. gingivalis 억제 — 구강 유익균 commensalism 메커니즘 정리 (2018)
 - [[oral-microbiology/salah-2025-microbiota-based-therapies-oral-health]] — Narrative review; 적색복합체(Pg·Tf·Td) 병원성 vs 유익균(S. salivarius·Lactobacillus), 프로바이오틱스·박테리오파지·OMT 치료 최신 정리 (2025)
-- [[oral-microbiology/plummer-2022-listerine-mouthwash-oropharyngeal-microbiota]] — RCT substudy (n=153, 12주); 리스테린 제로 매일 사용 → 구인두 마이크로바이오타 구성 변화 없음(PERMANOVA p=0.413); Biotène은 Streptococcus·Rothia 소폭 감소 (OMEGA trial)
+- [[oral-microbiology/plummer-2022-listerine-mouthwash-oropharyngeal-microbiota]] — RCT substudy (n=153, 12주); 리스테린 제로 매일 사용 → 구인두 마이크로바이오타 구성 변화 없음(PERMANOVA p=0.413); Biotène은 Streptococcus·Leptotrichia 소폭 감소 (OMEGA trial)
 - [[oral-microbiology/lueyar-2023-dynamic-interactions-between-candida-albicans]] — Lueyar 2023 · in-vitro (8종 supragingival 바이오필름, 3회·삼중, CFU+FISH/CLSM): 구강 연쇄상구균 추가할수록 칸디다 알비칸스 (C. albicans) CFU 감소, S. gordonii + S. mutans 조합 최저; S. mutans + mitis 단일종은 균사형 유도·mitis 다종은 효모형 회귀 — cross-kingdom 종특이 데이터 (DOI 10.1002/mbo3.1381)
 - [[oral-microbiology/momeni-2024-intraspecies-interactions-streptococcus-mutans]] — Momeni 2024 · in-vitro biofilm + in-vivo Drosophila (임상 분리주 G09·G18, ≥3회·삼중, CLSM+time-lapse): 같은 종 두 유전형 co-culture가 바이오필름 pH↓·세포밀도/두께 약 2배·집락화↑ (상호이익형); G18=산도, G09=구조 분업, 각 균주 비중첩 공간영역; 다수 genotype 조기 획득 ↔ ECC 유의(p=0.019) — intraspecies 축 (PMC11288028) (2024)
 - [[oral-microbiology/kozak-2023-oral-microbiome-development-diseases]] — Kozak 2023 · narrative-review (Int J Mol Sci) — 구강미생물총(>700종) 네트워크 수준 dysbiosis로서의 치주질환과 COPD·COVID-19·알츠하이머·심혈관질환·당뇨·류마티스관절염·췌장/대장암까지 구강-전신 연결 기전 종합 (DOI 10.3390/ijms24065231)
