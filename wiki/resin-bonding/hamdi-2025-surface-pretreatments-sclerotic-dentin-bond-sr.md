@@ -9,10 +9,6 @@ source_collection: pubmed-abstract
 category: resin-bonding
 tags: [sclerotic-dentin, nccl, non-carious-cervical-lesion, surface-pretreatment, phosphoric-acid, dentin-bond-strength, edta, sodium-hypochlorite, sandblasting, systematic-review, in-vitro]
 evidence_level: sr+ma
-relations:
-  - type: complements
-    target: liao-2026-collagen-crosslinkers-resin-dentin-interface-sr-ma
-    note: collagen cross-linker approach for dentin modification — complementary strategy
 ---
 
 ## 한국어 핵심요약
