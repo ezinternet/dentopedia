@@ -6,9 +6,9 @@
 
 **대상은 키워드에 가장 가까운 링크로 특정한다.** 같은 줄의 나머지 링크는 충돌 표현의 대상이라는 근거가 없어 Tier 2(`AMBIG→`)로 강등된다 — 버리지 않으니 진짜 대상이 강등됐다면 Tier 2에서 찾을 수 있다.
 
-- Tier 1 (대상 지목됨, actionable): **10**
+- Tier 1 (대상 지목됨, actionable): **8**
 - Tier 2 (대상 불명/soft, review): **420**
-- (억제됨) 이미 typed 엣지·supersession 포인터가 있어 제외: **418** · 부정문 제외: **259** · 검토·불필요 대장: **434** · 동일 줄 비최근접으로 Tier 2 강등: **46**
+- (억제됨) 이미 typed 엣지·supersession 포인터가 있어 제외: **422** · 부정문 제외: **259** · 검토·불필요 대장: **434** · 동일 줄 비최근접으로 Tier 2 강등: **44**
 
 ## Tier 1 — 판단 후 엣지 달 후보 (page → 지목된 target)
 
@@ -18,19 +18,6 @@
   - **근거 문장**: - [[kaddah-2024-tranexamic-acid-gelfoam-warfarin]] - topical TXA in warfarin patients; measured pain only, so it neither supports nor contradicts the hemostasis result here.
   - ▸ 출발(`ockerman-2021-tranexamic-acid-bleeding-noac-dental-extraction`) 세줄: 벨기에 4개 병원 다기관 이중맹검 위약대조 무작위 임상시험 (Randomized Controlled Trial, RCT): 비타민 K 비의존 경구 항응고제 (Non-vitamin K Oral Anticoagulant, NOAC) 복용 환자의 발치에서, 발치 당일 아침 복용만 생략하고 10% 트라넥삼산 (Tranexamic Acid, TXA) 양치액과 위약 비교 (무작위 배정 222명, 분석 218명). 7일까지 구강 내 출혈 환자 비율은 TXA군 28/106 (26.4%) vs 위약군 32/112
   - ▸ 대상(`kaddah-2024-tranexamic-acid-gelfoam-warfarin`) 세줄: 삼중맹검 구강분할 (split-mouth) RCT(다마스쿠스대; 와파린 환자 30명, INR 2.0–3.5; 하악 제1대구치 60개): 단순 발치 후 트라넥삼산 (Tranexamic Acid, TXA; 500 mg/5 mL) 적신 젤폼 vs 식염수 적신 젤폼. 1차 결과는 0–7일 통증 시각아날로그척도 (VAS) 하나다. 0–2일은 차이 없고, 3–7일은 TXA 쪽 통증이 유의하게 낮았다(p < 0.001; 7일째 0.73 vs 1.80). 지혈 시간·치유지수·합병증 발생 수는 보고되지 않았다. 
-
-
-### immediate-implant
-
-- `cosyn-2019-immediate-vs-delayed-single-implant-sr-ma`  —[conflicting result · 상충 결과]→  **`mello-2017-immediate-fresh-extraction-vs-delayed-healed-socket-sr-ma`**
-  - **근거 문장**: This 2019 systematic review and meta-analysis by Cosyn and colleagues compared immediate implant placement (IIP, within 24 hours post-extraction) with delayed placement (DIP, ≥3 months post-extraction) **strictly for single-tooth replacement**, across implant survival (primary) and surgical, clinical, aesthetic, radiographic and patient-reported secondary outcomes. Two independent reviewers search
-  - ▸ 출발(`cosyn-2019-immediate-vs-delayed-single-implant-sr-ma`) 세줄: 체계적 문헌고찰+메타분석 (PRISMA; 2018년 5월까지 검색, 2,589개 제목): 무작위대조시험 (Randomized Controlled Trial, RCT) 3편과 비무작위대조연구 (Non-Randomized controlled Study, NRS) 5편, 종료 시점 단일 임플란트 473개(즉시식립 233, 지연식립 240; 추적 12~96개월). 한 RCT는 위험도가 불명확, 나머지는 모두 높음. 즉시식립 생존율(94.9%)이 지연식립(98.9%)보다 유의하게 낮음(실패율 5.1% vs
-  - ▸ 대상(`mello-2017-immediate-fresh-extraction-vs-delayed-healed-socket-sr-ma`) 세줄: 체계적 문헌고찰+메타분석 (PROSPERO CRD42016043309; 적격 연구 30편, 2016년 11월까지 검색): 발치와 신선 소켓 3,049개 임플란트(환자 1,435명, 평균 46.68세, 최소 6개월 추적) — 즉시식립 (Immediate Implant Placement, IIP) vs 치유된 소켓 지연식립 비교. 지연식립 생존율(98.38%)이 즉시식립보다 유의하게 높음(95.21%, p=.001); 변연골소실 (Marginal Bone Loss, MBL, p=.32), 임플란트 안
-
-- `cosyn-2019-immediate-vs-delayed-single-implant-sr-ma`  —[상반된 · 상반]→  **`garcia-sanchez-2022-immediate-vs-delayed-implant-placement-sr-ma`**
-  - **근거 문장**: 단일치아 (single-tooth) 즉시식립 (Immediate Implant Placement, IIP) vs 지연식립 (Delayed Implant Placement, DIP) 비교 근거를 보강하기 위해 인제스트. 기존 [[immediate-implant/mello-2017-immediate-fresh-extraction-vs-delayed-healed-socket-sr-ma]](단일·다수 임플란트 혼합, 생존율·변연골소실·탐침깊이만 평가)와 [[immediate-implant/garcia-sanchez-2022-immediate-vs-delayed-implant-placement-sr-ma]](RCT 중심, 생존율 유의차 없음)가 같은 임상 질문에 상반된 결론을 내고 있어, **단일치아만을 대상으로 하
-  - ▸ 출발(`cosyn-2019-immediate-vs-delayed-single-implant-sr-ma`) 세줄: 체계적 문헌고찰+메타분석 (PRISMA; 2018년 5월까지 검색, 2,589개 제목): 무작위대조시험 (Randomized Controlled Trial, RCT) 3편과 비무작위대조연구 (Non-Randomized controlled Study, NRS) 5편, 종료 시점 단일 임플란트 473개(즉시식립 233, 지연식립 240; 추적 12~96개월). 한 RCT는 위험도가 불명확, 나머지는 모두 높음. 즉시식립 생존율(94.9%)이 지연식립(98.9%)보다 유의하게 낮음(실패율 5.1% vs
-  - ▸ 대상(`garcia-sanchez-2022-immediate-vs-delayed-implant-placement-sr-ma`) 세줄: 즉시(Immediate) vs 지연(Delayed) 임플란트 식립 비교 체계적 문헌고찰+메타분석(2019년 11월까지 검색, MEDLINE·EMBASE·CENTRAL·OpenGray+수기검색 6457건→전문 138편): Q1은 즉시-지연 head-to-head RCT 6편(환자 495명, 임플란트 480개), Q2는 즉시식립 단독 53편(RCT 22+CCT 11+증례군 20)을 각각 풀링. Q1 메타분석에서 임플란트 생존율 차이는 유의하지 않았으나(상대위험도 RR 0.98, 95% CI 0.95–
 
 
 ### implants/mbl
@@ -55,7 +42,7 @@
 
 - `immediate-implant-evidence-survival-timing-infected-loading-overview`  —[contradict · 반박·충돌]→  **`wang-2026-immediate-vs-delayed-implant-periodontitis-ma`**
   - **근거 문장**: | [[immediate-implant/infected-socket/wang-2026-immediate-vs-delayed-implant-periodontitis-ma]] | SR+MA, 9 RCTs, severe periodontitis, residual bone ≥4 mm (abstract-only) | **Not interpretable** | ⚠️ Abstract self-contradicts: results report implant success RR 1.74 (95% CI 1.30–2.34, p=0.0002) with direction unstated, conclusion says no significant difference; no I²/RoB/GRADE. **Do not cite as evi
-  - ▸ 출발(`immediate-implant-evidence-survival-timing-infected-loading-overview`) 세줄: 즉시식립(Type 1)의 5개 결정축(생존·타이밍·감염소켓·부하/보철·환자체감)을 42개 근거 페이지로 종합한 허브: 생존율의 새 기준은 Gallucci 2026(PROSPERO 갱신 SR, 140편·10,456임플란트) — 9조합 가중생존율에서 Type 1A(즉시+즉시부하) 98.0%(검증됨) 대비 **Type 1B(즉시+조기부하) 91.6%(미검증)**로 손실률 약 4배 차이. 즉시 vs 지연 생존 갈등은 해소: Mello 2017(관찰포함 30편 ~3%p 열세)은 **García-Sánche
+  - ▸ 출발(`immediate-implant-evidence-survival-timing-infected-loading-overview`) 세줄: 즉시식립(Type 1)의 5개 결정축(생존·타이밍·감염소켓·부하/보철·환자체감)을 43개 근거 페이지로 종합한 허브: 생존율의 새 기준은 Gallucci 2026(PROSPERO 갱신 SR, 140편·10,456임플란트) — 9조합 가중생존율에서 Type 1A(즉시+즉시부하) 98.0%(검증됨) 대비 **Type 1B(즉시+조기부하) 91.6%(미검증)**로 손실률 약 4배 차이. 즉시 vs 지연 생존 차이는 좁혀졌으나 완전히 해소되지는 않음: García-Sánchez 2022(RCT 6편, R
   - ▸ 대상(`wang-2026-immediate-vs-delayed-implant-periodontitis-ma`) 세줄: 체계적 문헌고찰·메타분석 (J Stomatol Oral Maxillofac Surg 2026; PubMed·Embase·Cochrane Library·CNKI 검색; 무작위대조시험 9편): 발치 후 잔존 치조골 높이 4 mm 이상인 중증 치주염 환자에서 즉시 식립과 지연 식립을 비교. 초록만 확보 — 전문 미확보. 즉시 식립군에서 술후 치주낭 깊이 (Probing Depth, PD)가 더 높았고 (MD 0.32, 95% CI 0.21~0.43), 변형 치은열구출혈지수 (modified Sulcus
 
 - `trismus-limited-mouth-opening-overview`  —[반론 · 반론]→  **`miroshnychenko-2023-corticosteroids-third-molar-acute-pain-sr-ma`**
@@ -414,11 +401,7 @@
   - **근거 문장**: 탐침깊이(WMD 0.43 mm, p=0.35)와 분홍심미점수 (Pink Aesthetic Score, PES; 표준화 WMD −0.03, p=0.88)는 유사했으나 변연골소실 (Marginal Bone Loss, MBL)·연조직 후퇴 자료는 상충·고편향 — 즉시식립의 편의성을 조기 실패 위험과 경·연조직 이식 필요성에 비추어 판단해야 함.
   - ▸ 출발(`cosyn-2019-immediate-vs-delayed-single-implant-sr-ma`) 세줄: 체계적 문헌고찰+메타분석 (PRISMA; 2018년 5월까지 검색, 2,589개 제목): 무작위대조시험 (Randomized Controlled Trial, RCT) 3편과 비무작위대조연구 (Non-Randomized controlled Study, NRS) 5편, 종료 시점 단일 임플란트 473개(즉시식립 233, 지연식립 240; 추적 12~96개월). 한 RCT는 위험도가 불명확, 나머지는 모두 높음. 즉시식립 생존율(94.9%)이 지연식립(98.9%)보다 유의하게 낮음(실패율 5.1% vs
 
-- `cosyn-2019-immediate-vs-delayed-single-implant-sr-ma` [immediate-implant] (AMBIG→mello-2017-immediate-fresh-extraction-vs-delayed-healed-socket-sr-ma, '상반된' · 상반)
-  - **근거 문장**: 단일치아 (single-tooth) 즉시식립 (Immediate Implant Placement, IIP) vs 지연식립 (Delayed Implant Placement, DIP) 비교 근거를 보강하기 위해 인제스트. 기존 [[immediate-implant/mello-2017-immediate-fresh-extraction-vs-delayed-healed-socket-sr-ma]](단일·다수 임플란트 혼합, 생존율·변연골소실·탐침깊이만 평가)와 [[immediate-implant/garcia-sanchez-2022-immediate-vs-delayed-implant-placement-sr-ma]](RCT 중심, 생존율 유의차 없음)가 같은 임상 질문에 상반된 결론을 내고 있어, **단일치아만을 대상으로 하
-  - ▸ 출발(`cosyn-2019-immediate-vs-delayed-single-implant-sr-ma`) 세줄: 체계적 문헌고찰+메타분석 (PRISMA; 2018년 5월까지 검색, 2,589개 제목): 무작위대조시험 (Randomized Controlled Trial, RCT) 3편과 비무작위대조연구 (Non-Randomized controlled Study, NRS) 5편, 종료 시점 단일 임플란트 473개(즉시식립 233, 지연식립 240; 추적 12~96개월). 한 RCT는 위험도가 불명확, 나머지는 모두 높음. 즉시식립 생존율(94.9%)이 지연식립(98.9%)보다 유의하게 낮음(실패율 5.1% vs
-
-- `cosyn-2019-immediate-vs-delayed-single-implant-sr-ma` [immediate-implant] (AMBIG→tonetti-2017-immediate-vs-delayed-implant-timing-rct, '상반된' · 상반)
+- `cosyn-2019-immediate-vs-delayed-single-implant-sr-ma` [immediate-implant] (HIGH-far→tonetti-2017-immediate-vs-delayed-implant-timing-rct, '상반된' · 상반)
   - **근거 문장**: 단일치아 (single-tooth) 즉시식립 (Immediate Implant Placement, IIP) vs 지연식립 (Delayed Implant Placement, DIP) 비교 근거를 보강하기 위해 인제스트. 기존 [[immediate-implant/mello-2017-immediate-fresh-extraction-vs-delayed-healed-socket-sr-ma]](단일·다수 임플란트 혼합, 생존율·변연골소실·탐침깊이만 평가)와 [[immediate-implant/garcia-sanchez-2022-immediate-vs-delayed-implant-placement-sr-ma]](RCT 중심, 생존율 유의차 없음)가 같은 임상 질문에 상반된 결론을 내고 있어, **단일치아만을 대상으로 하
   - ▸ 출발(`cosyn-2019-immediate-vs-delayed-single-implant-sr-ma`) 세줄: 체계적 문헌고찰+메타분석 (PRISMA; 2018년 5월까지 검색, 2,589개 제목): 무작위대조시험 (Randomized Controlled Trial, RCT) 3편과 비무작위대조연구 (Non-Randomized controlled Study, NRS) 5편, 종료 시점 단일 임플란트 473개(즉시식립 233, 지연식립 240; 추적 12~96개월). 한 RCT는 위험도가 불명확, 나머지는 모두 높음. 즉시식립 생존율(94.9%)이 지연식립(98.9%)보다 유의하게 낮음(실패율 5.1% vs
 
@@ -725,11 +708,11 @@
 
 - `bundle-bone-structural-vulnerability-gap-grafting-evidence-overview` [overviews] (HIGH-no-target, '상충' · 상충)
   - **근거 문장**: > - **이득-합병증 상충(Zaki 2021, SR+MA, 20 RCT, 848명/916부위)**: 골대체재(bone substitute material, BSM) 이식은 수평 협측골 흡수 감소(MD -0.52 mm)와 심미점수 개선(MD +1.49)에 유리하나 실패율 차이는 없고(RR 0.92), 전체 합병증은 증가 신호(RR 3.50, 확실성 낮음)를 보여 “보존 이득 vs 합병증” 균형 판단이 필요.
-  - ▸ 출발(`bundle-bone-structural-vulnerability-gap-grafting-evidence-overview`) 세줄: 보유 위키 근거를 종합한 다발골(bundle bone) 취약성과 즉시식립(immediate implant placement, IIP) 협측 간극 이식 개요: Araújo & Lindhe의 2단계 흡수(다발골 소실→외표면 파골 흡수)와 IIP 동물 연구는 초기 골결합에도 협측 치조정 이동·접촉 소실이 발생함을 보여주며, Ulm 2021은 협측 다발골-피질판 융합 및 교소골 부재라는 구조적 취약성을 제시한다. Araújo 2019(서술 리뷰)와 Greenstein & Cavallaro 2013(가이드
+  - ▸ 출발(`bundle-bone-structural-vulnerability-gap-grafting-evidence-overview`) 세줄: 보유 위키 근거를 종합한 다발골(bundle bone) 취약성과 즉시식립(immediate implant placement, IIP) 협측 간극 이식 개요: Araújo & Lindhe의 2단계 흡수(다발골 소실→외표면 파골 흡수)와 IIP 동물 연구는 초기 골결합에도 협측 치조정 이동·접촉 소실이 발생함을 보여주며, Ulm 2021은 협측 다발골-피질판 융합 및 교소골 부재라는 구조적 취약성을 제시한다. Araújo 2019(서술 리뷰)는 IIP가 치조제 감소를 막지 못하며 이식이 보완책이 될 
 
 - `bundle-bone-structural-vulnerability-gap-grafting-evidence-overview` [overviews] (SOFT→ulm-2022-bundle-bone-perforation-socket-healing, 'whereas' · 반면(대조))
   - **근거 문장**: [[bone-regeneration/ridge-preservation/ulm-2022-bundle-bone-perforation-socket-healing]] (technical note + single case, `case-report`) proposes a structural explanation for anterior maxillary sites: the labial bundle bone may be fused with the external cortical plate with **no retroalveolar trabecular compartment**, whereas palatal/lingual aspects retain trabecular bone between bundle bone and cor
-  - ▸ 출발(`bundle-bone-structural-vulnerability-gap-grafting-evidence-overview`) 세줄: 보유 위키 근거를 종합한 다발골(bundle bone) 취약성과 즉시식립(immediate implant placement, IIP) 협측 간극 이식 개요: Araújo & Lindhe의 2단계 흡수(다발골 소실→외표면 파골 흡수)와 IIP 동물 연구는 초기 골결합에도 협측 치조정 이동·접촉 소실이 발생함을 보여주며, Ulm 2021은 협측 다발골-피질판 융합 및 교소골 부재라는 구조적 취약성을 제시한다. Araújo 2019(서술 리뷰)와 Greenstein & Cavallaro 2013(가이드
+  - ▸ 출발(`bundle-bone-structural-vulnerability-gap-grafting-evidence-overview`) 세줄: 보유 위키 근거를 종합한 다발골(bundle bone) 취약성과 즉시식립(immediate implant placement, IIP) 협측 간극 이식 개요: Araújo & Lindhe의 2단계 흡수(다발골 소실→외표면 파골 흡수)와 IIP 동물 연구는 초기 골결합에도 협측 치조정 이동·접촉 소실이 발생함을 보여주며, Ulm 2021은 협측 다발골-피질판 융합 및 교소골 부재라는 구조적 취약성을 제시한다. Araújo 2019(서술 리뷰)는 IIP가 치조제 감소를 막지 못하며 이식이 보완책이 될 
   - ▸ 대상(`ulm-2022-bundle-bone-perforation-socket-healing`) 세줄: 빈 의대 기술보고·단일증례(2022) — 전치부 발치 후 협측 치조제가 구개측보다 더 많이 흡수되는 이유를 구조 해부학으로 최초 설명. 핵심: **협측 다발골 (bundle bone, 치조골 고유층)은 치조돌기 외측 피질판과 융합** — 그 사이 교소골 공간 없음. 구개측/설측은 다발골과 피질판 사이에 후방 치조 교소골("retroalveolar bone")이 항상 존재하여 골수 혈관·줄기세포 자원 보유. 임상 술식 제안: 구개측/설측 다발골에 <1 mm 버로 6-10개 천공(간격 2-3 mm, 
 
 - `clear-aligner-safety-periodontal-tmj-overview` [overviews] (HIGH-no-target, '상충' · 상충)
@@ -953,23 +936,28 @@
 
 - `immediate-implant-evidence-survival-timing-infected-loading-overview` [overviews] (HIGH-no-target, '대비되는' · 대비)
   - **근거 문장**: > - **인구 수준 위험인자(Findler 2026, 후향적 국가 코호트, 임플란트 158,824개·환자 53,874명, 이스라엘)**: 동시 골이식 임플란트 45,715개의 임상 성공률 97.83%(실패 2.17%)로 전체 집단과 유사 — 골이식 자체가 실패를 높이지 않는 "안정화 가설" 지지. 그러나 **즉시식립은 독립 실패 위험인자**(실패 3.08% vs 조기/지연 2.07%, 오즈비(Odds Ratio, OR) 1.487, p<0.000), 실패의 70%가 1년 이내 발생; 남성(2.5% vs 1.9%)·상악(특히 상악 대구치 3.36%)·낮은 사회경제적 지위(Socioeconomic Status, SES; 3.07% vs 2.06%)도 위험 차원. RCT·SR의 "생존 무차이"에 대비되는 **실
-  - ▸ 출발(`immediate-implant-evidence-survival-timing-infected-loading-overview`) 세줄: 즉시식립(Type 1)의 5개 결정축(생존·타이밍·감염소켓·부하/보철·환자체감)을 42개 근거 페이지로 종합한 허브: 생존율의 새 기준은 Gallucci 2026(PROSPERO 갱신 SR, 140편·10,456임플란트) — 9조합 가중생존율에서 Type 1A(즉시+즉시부하) 98.0%(검증됨) 대비 **Type 1B(즉시+조기부하) 91.6%(미검증)**로 손실률 약 4배 차이. 즉시 vs 지연 생존 갈등은 해소: Mello 2017(관찰포함 30편 ~3%p 열세)은 **García-Sánche
+  - ▸ 출발(`immediate-implant-evidence-survival-timing-infected-loading-overview`) 세줄: 즉시식립(Type 1)의 5개 결정축(생존·타이밍·감염소켓·부하/보철·환자체감)을 43개 근거 페이지로 종합한 허브: 생존율의 새 기준은 Gallucci 2026(PROSPERO 갱신 SR, 140편·10,456임플란트) — 9조합 가중생존율에서 Type 1A(즉시+즉시부하) 98.0%(검증됨) 대비 **Type 1B(즉시+조기부하) 91.6%(미검증)**로 손실률 약 4배 차이. 즉시 vs 지연 생존 차이는 좁혀졌으나 완전히 해소되지는 않음: García-Sánchez 2022(RCT 6편, R
 
 - `immediate-implant-evidence-survival-timing-infected-loading-overview` [overviews] (HIGH-far→wang-2026-immediate-vs-delayed-implant-periodontitis-ma, 'contradict' · 반박·충돌)
   - **근거 문장**: | [[immediate-implant/infected-socket/wang-2026-immediate-vs-delayed-implant-periodontitis-ma]] | SR+MA, 9 RCTs, severe periodontitis with residual bone ≥4 mm, immediate vs delayed (abstract-only) | PD higher with immediate (MD 0.32, 95% CI 0.21–0.43); mSBI (MD 0.29) and mPLI (MD 0.61) called "superior" with unstated sign convention; esthetic score higher at 3/6/12 mo (MD 1.80/2.42/1.65; 6- and 12
-  - ▸ 출발(`immediate-implant-evidence-survival-timing-infected-loading-overview`) 세줄: 즉시식립(Type 1)의 5개 결정축(생존·타이밍·감염소켓·부하/보철·환자체감)을 42개 근거 페이지로 종합한 허브: 생존율의 새 기준은 Gallucci 2026(PROSPERO 갱신 SR, 140편·10,456임플란트) — 9조합 가중생존율에서 Type 1A(즉시+즉시부하) 98.0%(검증됨) 대비 **Type 1B(즉시+조기부하) 91.6%(미검증)**로 손실률 약 4배 차이. 즉시 vs 지연 생존 갈등은 해소: Mello 2017(관찰포함 30편 ~3%p 열세)은 **García-Sánche
+  - ▸ 출발(`immediate-implant-evidence-survival-timing-infected-loading-overview`) 세줄: 즉시식립(Type 1)의 5개 결정축(생존·타이밍·감염소켓·부하/보철·환자체감)을 43개 근거 페이지로 종합한 허브: 생존율의 새 기준은 Gallucci 2026(PROSPERO 갱신 SR, 140편·10,456임플란트) — 9조합 가중생존율에서 Type 1A(즉시+즉시부하) 98.0%(검증됨) 대비 **Type 1B(즉시+조기부하) 91.6%(미검증)**로 손실률 약 4배 차이. 즉시 vs 지연 생존 차이는 좁혀졌으나 완전히 해소되지는 않음: García-Sánchez 2022(RCT 6편, R
 
 - `immediate-implant-evidence-survival-timing-infected-loading-overview` [overviews] (HIGH-no-target, 'contradict' · 반박·충돌)
   - **근거 문장**: Wang 2026 is the first comparative (immediate vs delayed) pooled synthesis restricted to periodontitis held in this wiki, and on paper it fills exactly the gap Li 2025 leaves (no comparator). In practice it cannot be read: the success-rate finding is internally contradictory and directionless, so it must **not** be used as evidence that immediate placement is better or worse for implant success in
-  - ▸ 출발(`immediate-implant-evidence-survival-timing-infected-loading-overview`) 세줄: 즉시식립(Type 1)의 5개 결정축(생존·타이밍·감염소켓·부하/보철·환자체감)을 42개 근거 페이지로 종합한 허브: 생존율의 새 기준은 Gallucci 2026(PROSPERO 갱신 SR, 140편·10,456임플란트) — 9조합 가중생존율에서 Type 1A(즉시+즉시부하) 98.0%(검증됨) 대비 **Type 1B(즉시+조기부하) 91.6%(미검증)**로 손실률 약 4배 차이. 즉시 vs 지연 생존 갈등은 해소: Mello 2017(관찰포함 30편 ~3%p 열세)은 **García-Sánche
+  - ▸ 출발(`immediate-implant-evidence-survival-timing-infected-loading-overview`) 세줄: 즉시식립(Type 1)의 5개 결정축(생존·타이밍·감염소켓·부하/보철·환자체감)을 43개 근거 페이지로 종합한 허브: 생존율의 새 기준은 Gallucci 2026(PROSPERO 갱신 SR, 140편·10,456임플란트) — 9조합 가중생존율에서 Type 1A(즉시+즉시부하) 98.0%(검증됨) 대비 **Type 1B(즉시+조기부하) 91.6%(미검증)**로 손실률 약 4배 차이. 즉시 vs 지연 생존 차이는 좁혀졌으나 완전히 해소되지는 않음: García-Sánchez 2022(RCT 6편, R
 
 - `immediate-implant-evidence-survival-timing-infected-loading-overview` [overviews] (HIGH-no-target, 'contradict' · 반박·충돌)
-  - **근거 문장**: Narrative synthesis (no new pooling; heterogeneous designs). Base (42 source pages; the breakdown below covers the core set, with later additions described in their sections): 1 NMA (Qian 2024 — anterior maxillary placement × loading), 8 SR/SR+MA/SRs on survival, timing, and infected sockets (García-Sánchez, Patel, Mello [superseded], Pommer, Lang [superseded], Gallucci 2026, Gallucci 2018, Pranck
-  - ▸ 출발(`immediate-implant-evidence-survival-timing-infected-loading-overview`) 세줄: 즉시식립(Type 1)의 5개 결정축(생존·타이밍·감염소켓·부하/보철·환자체감)을 42개 근거 페이지로 종합한 허브: 생존율의 새 기준은 Gallucci 2026(PROSPERO 갱신 SR, 140편·10,456임플란트) — 9조합 가중생존율에서 Type 1A(즉시+즉시부하) 98.0%(검증됨) 대비 **Type 1B(즉시+조기부하) 91.6%(미검증)**로 손실률 약 4배 차이. 즉시 vs 지연 생존 갈등은 해소: Mello 2017(관찰포함 30편 ~3%p 열세)은 **García-Sánche
+  - **근거 문장**: Narrative synthesis (no new pooling; heterogeneous designs). Base (43 source pages; the breakdown below covers the core set, with later additions described in their sections): 1 NMA (Qian 2024 — anterior maxillary placement × loading), 10 SR/SR+MAs on survival, timing, and infected sockets (García-Sánchez, Patel, Cosyn 2019, Mello [superseded], Pommer, Lang [superseded], Gallucci 2026, Gallucci 20
+  - ▸ 출발(`immediate-implant-evidence-survival-timing-infected-loading-overview`) 세줄: 즉시식립(Type 1)의 5개 결정축(생존·타이밍·감염소켓·부하/보철·환자체감)을 43개 근거 페이지로 종합한 허브: 생존율의 새 기준은 Gallucci 2026(PROSPERO 갱신 SR, 140편·10,456임플란트) — 9조합 가중생존율에서 Type 1A(즉시+즉시부하) 98.0%(검증됨) 대비 **Type 1B(즉시+조기부하) 91.6%(미검증)**로 손실률 약 4배 차이. 즉시 vs 지연 생존 차이는 좁혀졌으나 완전히 해소되지는 않음: García-Sánchez 2022(RCT 6편, R
 
 - `immediate-implant-evidence-survival-timing-infected-loading-overview` [overviews] (HIGH-no-target, 'contradict' · 반박·충돌)
   - **근거 문장**: 5. **Infected sockets**: permissible in experienced hands with atraumatic extraction + meticulous debridement + adequate primary stability, but there is **no standardized protocol** — treat as case-by-case, higher-caution. See the infected-sites decision overview. For **severe periodontitis**, there is no interpretable comparative timing evidence yet — Wang 2026's abstract is self-contradictory on
-  - ▸ 출발(`immediate-implant-evidence-survival-timing-infected-loading-overview`) 세줄: 즉시식립(Type 1)의 5개 결정축(생존·타이밍·감염소켓·부하/보철·환자체감)을 42개 근거 페이지로 종합한 허브: 생존율의 새 기준은 Gallucci 2026(PROSPERO 갱신 SR, 140편·10,456임플란트) — 9조합 가중생존율에서 Type 1A(즉시+즉시부하) 98.0%(검증됨) 대비 **Type 1B(즉시+조기부하) 91.6%(미검증)**로 손실률 약 4배 차이. 즉시 vs 지연 생존 갈등은 해소: Mello 2017(관찰포함 30편 ~3%p 열세)은 **García-Sánche
+  - ▸ 출발(`immediate-implant-evidence-survival-timing-infected-loading-overview`) 세줄: 즉시식립(Type 1)의 5개 결정축(생존·타이밍·감염소켓·부하/보철·환자체감)을 43개 근거 페이지로 종합한 허브: 생존율의 새 기준은 Gallucci 2026(PROSPERO 갱신 SR, 140편·10,456임플란트) — 9조합 가중생존율에서 Type 1A(즉시+즉시부하) 98.0%(검증됨) 대비 **Type 1B(즉시+조기부하) 91.6%(미검증)**로 손실률 약 4배 차이. 즉시 vs 지연 생존 차이는 좁혀졌으나 완전히 해소되지는 않음: García-Sánchez 2022(RCT 6편, R
+
+- `immediate-implant-evidence-survival-timing-infected-loading-overview` [overviews] (SOFT→cosyn-2019-immediate-vs-delayed-single-implant-sr-ma, 'disagree' · 불일치)
+  - **근거 문장**: - [[immediate-implant/cosyn-2019-immediate-vs-delayed-single-implant-sr-ma]] — single-implant-only SR+MA: immediate 94.9% vs delayed 98.9% (RR 0.96, 0.93–0.99); RCT-only subgroup gives the same estimate, so the García-Sánchez disagreement is not explained by study design alone
+  - ▸ 출발(`immediate-implant-evidence-survival-timing-infected-loading-overview`) 세줄: 즉시식립(Type 1)의 5개 결정축(생존·타이밍·감염소켓·부하/보철·환자체감)을 43개 근거 페이지로 종합한 허브: 생존율의 새 기준은 Gallucci 2026(PROSPERO 갱신 SR, 140편·10,456임플란트) — 9조합 가중생존율에서 Type 1A(즉시+즉시부하) 98.0%(검증됨) 대비 **Type 1B(즉시+조기부하) 91.6%(미검증)**로 손실률 약 4배 차이. 즉시 vs 지연 생존 차이는 좁혀졌으나 완전히 해소되지는 않음: García-Sánchez 2022(RCT 6편, R
+  - ▸ 대상(`cosyn-2019-immediate-vs-delayed-single-implant-sr-ma`) 세줄: 체계적 문헌고찰+메타분석 (PRISMA; 2018년 5월까지 검색, 2,589개 제목): 무작위대조시험 (Randomized Controlled Trial, RCT) 3편과 비무작위대조연구 (Non-Randomized controlled Study, NRS) 5편, 종료 시점 단일 임플란트 473개(즉시식립 233, 지연식립 240; 추적 12~96개월). 한 RCT는 위험도가 불명확, 나머지는 모두 높음. 즉시식립 생존율(94.9%)이 지연식립(98.9%)보다 유의하게 낮음(실패율 5.1% vs
 
 - `tmj-retrodiscal-tissue-disc-displacement-overview` [overviews] (HIGH-no-target, '뒤집' · 뒤집음)
   - **근거 문장**: 이 논문들은 교과서의 배역을 뒤집는다 — 주인공이던 관절원판 (articular disc)이 오히려 불활성 구획(무신경·무혈관·치밀 콜라겐·최고 글리코사미노글리칸 (GAG)·T2 최저 반응)이고, 후방조직은 변위를 저지하기엔 너무 무르지만(생리적 변형에서 영률 <1 MPa) 변위 후 하중 견디는 섬유연골로 재형성되고(FB2 전구 섬유아세포 + 혈관주위세포 유래 MC4 벽세포의 FGF2·BMP5 신호), 관절에서 유일하게 다양한 통각수용기 집단(비펩타이드성 ~20% + CGRP+ 75%)을 가지며, 환자에서 가장 먼저 정량 영상 변화를 보이는(후방조직 T2 34.4 → 반대측 37.8 → 환측 41.6 ms) 활성 구획이다.
