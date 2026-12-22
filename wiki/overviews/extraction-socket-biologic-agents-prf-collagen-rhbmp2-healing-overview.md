@@ -12,16 +12,6 @@ pdf_filename: N/A
 source_collection: synthesis
 tags: [socket-preservation, platelet-rich-fibrin, prf, collagen-plug, rhbmp-2, bio-oss-collagen, xenograft, alveolar-ridge-preservation, arp, wound-healing, soft-tissue, bone-fill, smokers, overview]
 relations:
-  - type: synthesizes
-    target: alavi-2024-regenerative-grafts-socket-preservation-sr-ma
-  - type: synthesizes
-    target: al-maawi-2021-prf-extraction-socket-healing-sr
-  - type: synthesizes
-    target: alrayyes-2022-prf-socket-preservation-smokers-rct
-  - type: synthesizes
-    target: saliba-2020-collagen-xenograft-bovine-bone-inserted
-  - type: synthesizes
-    target: fan-2021-ridge-preservation-novel-extraction-socket
   - type: extends
     target: bone-regeneration-socket-biology-and-arp-critique
   - type: complements
