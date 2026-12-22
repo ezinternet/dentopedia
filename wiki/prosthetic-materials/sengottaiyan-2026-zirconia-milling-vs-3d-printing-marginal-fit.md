@@ -10,9 +10,6 @@ date: 2026-04-10
 tags: [zirconia, marginal-fit, milling, 3D-printing, CAD/CAM, systematic-review, meta-analysis, digital-dentistry]
 pmid: "41966912"
 source_collection: pubmed-abstract
-relations:
-  - target: digital-workflow/jkda-2025-63-5-003
-    type: related
 ---
 
 ## Three-line Summary
