@@ -16,7 +16,7 @@ tags: [chlorhexidine, alveolar-osteitis, dry-socket, third-molar, extraction]
 
 ## Three-line Summary
 
-SR+MA of 23 RCTs (2,824 third molar extraction sites) examining chlorhexidine (CHX) in any form or concentration for prevention of alveolar osteitis (dry socket).
+SR+MA of 18 RCTs (23 publications) (2,824 third molar extraction sites) examining chlorhexidine (CHX) in any form or concentration for prevention of alveolar osteitis (dry socket).
 
 CHX reduced alveolar osteitis risk by ~47% compared to placebo (RR=0.53, 95% CI 0.45–0.62; NNT=8); CHX gel was slightly superior to rinse (RR 0.47 vs 0.58); heterogeneity was low (I²=9.3%).
 
@@ -24,7 +24,7 @@ Adverse effects were not significantly different from placebo, and no specific c
 
 ## 세줄요약
 
-SR+MA (23 RCT, 2,824 발치): 사랑니 발치 후 제형·농도 무관 클로르헥시딘(Chlorhexidine, CHX) 적용이 건성발치와(Alveolar Osteitis, AO) 위험 약 47% 감소 (RR=0.53, NNT=8).
+SR+MA (RCT 18편(논문 23편), 2,824 발치): 사랑니 발치 후 제형·농도 무관 클로르헥시딘(Chlorhexidine, CHX) 적용이 건성발치와(Alveolar Osteitis, AO) 위험 약 47% 감소 (RR=0.53, NNT=8).
 
 CHX 겔이 가글보다 약간 우수 (RR 0.47 vs 0.58); 이질성 낮음 (I²=9.3%) — 연구 간 일관된 효과.
 
