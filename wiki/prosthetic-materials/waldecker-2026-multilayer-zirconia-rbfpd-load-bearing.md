@@ -10,12 +10,6 @@ pmc: PMC13471761
 category: prosthetic-materials
 tags: [zirconia, multilayer-zirconia, rbfpd, inlay-retained, wing-retained, in-vitro, load-bearing, 3y-tzp, 5y-psz]
 evidence_level: in-vitro
-relations:
-  - type: preceded_by
-    target: boemicke-2025-zirconia-rbfpd-inlay-wing-3year-rct
-    note: clinical counterpart from same Heidelberg group
-  - type: compared_with
-    target: spitznagel-2025-multilayer-zirconia-partial-coverage-fatigue
 ---
 
 ## 한국어 핵심요약
