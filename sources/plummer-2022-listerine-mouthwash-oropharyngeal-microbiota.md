@@ -21,7 +21,7 @@ source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8754113/
 
 RCT substudy (n=153, 12 weeks), Listerine Zero daily use caused no significant change in oropharyngeal microbiota composition;
 
-Biotène caused small but significant decreases in Streptococcus and Rothia.
+Biotène caused small but significant decreases in Streptococcus and Leptotrichia.
 
 (incomplete)
 
@@ -29,7 +29,7 @@ Biotène caused small but significant decreases in Streptococcus and Rothia.
 
 RCT 서브스터디 (n=153, 12주), 리스테린 제로 매일 사용은 구인두 마이크로바이오타 구성에 유의한 변화 없음;
 
-Biotène은 Streptococcus·Rothia 소폭 감소.
+Biotène은 Streptococcus·Leptotrichia 소폭 감소.
 
 (incomplete)
 
@@ -45,7 +45,7 @@ Biotène은 Streptococcus·Rothia 소폭 감소.
 
 1. First 16S rRNA sequencing study of 12-week daily Listerine impact on oropharyngeal microbiota
 2. PERMANOVA showed no global microbiota shift with Listerine (p=0.413) or Biotène (p=0.331)
-3. ALDEx2 + ANCOM: Listerine → zero FDR-significant taxa; Biotène → Streptococcus ↓ (FDR-p=0.004), Rothia ↓ (FDR-p=0.03)
+3. ALDEx2 + ANCOM: Listerine → zero FDR-significant taxa; Biotène → Streptococcus ↓ (FDR-p=0.004), Leptotrichia ↓ (FDR-p=0.03)
 4. Shannon diversity marginally increased in both groups (clinically non-meaningful)
 5. Gonorrhea infection status and smoking had no significant impact on microbiota structure
 
@@ -63,10 +63,10 @@ Biotène은 Streptococcus·Rothia 소폭 감소.
 |---|---|---|
 | PERMANOVA p (beta-div) | 0.413 (NS) | 0.331 (NS) |
 | Shannon diversity change | 3.5→3.6 (p=0.012) | 3.5→3.6 (p=0.002) |
-| FDR-significant taxa | None | Streptococcus ↓, Rothia ↓ |
+| FDR-significant taxa | None | Streptococcus ↓, Leptotrichia ↓ |
 | Clinical implication | Microbiota-safe | Small commensal shift |
 
-Top 5 genera at baseline: Streptococcus (23%), Prevotella (11%), Veillonella (7%), Fusobacterium (6%), Porphyromonas (5%)
+Top 5 genera at baseline: Prevotella (23%), Veillonella (11%), Fusobacterium (7%), Streptococcus (6%), Neisseria (5%)
 
 ## 5. Limitations and Future Work
 
