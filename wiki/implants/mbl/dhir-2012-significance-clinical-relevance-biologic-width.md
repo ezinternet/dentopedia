@@ -11,13 +11,6 @@ pdf_path: /Users/oracleneo/llm-wiki/papers/dhir-2012-significance-clinical-relev
 pdf_filename: dhir-2012-significance-clinical-relevance-biologic-width.pdf
 source_collection: external
 tags: [biologic-width, crestal-bone-loss, microgap, implant-abutment-junction, platform-switching, peri-implant-soft-tissue, one-piece-implant, two-piece-implant]
-relations:
-  - type: related
-    target: salimi-2011-platform-switching-current-results
-  - type: related
-    target: gupta-2019-platform-switching-crestal-bone-loss-sr
-  - type: related
-    target: padilla-avallos-2026-supracrestal-tissue-attachment-biologic-width
 ---
 
 ## Three-line Summary
