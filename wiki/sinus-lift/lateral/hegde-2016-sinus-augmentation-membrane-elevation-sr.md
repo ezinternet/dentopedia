@@ -11,10 +11,6 @@ pdf_path: /Users/oracleneo/llm-wiki/papers/hegde-2016-sinus-augmentation-membran
 pdf_filename: hegde-2016-sinus-augmentation-membrane-elevation-sr.pdf
 source_collection: external
 tags: [graftless, lateral-SFE, systematic-review, bone-gain, survival, India, JIPS]
-relations:
-  - type: superseded_by
-    target: dongo-2018-lateral-sinus-floor-graftless-meta-analysis
-    note: Dongo 2018 provides quantitative individual- and aggregate-data meta-analysis (97.5% pooled survival) of lateral graftless SFE
 ---
 
 ## Three-line Summary
