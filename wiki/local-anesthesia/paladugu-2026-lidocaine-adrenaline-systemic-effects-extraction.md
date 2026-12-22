@@ -25,11 +25,6 @@ tags:
   - tooth-extraction
   - special-patients
   - rct
-relations:
-  - type: companion-to
-    target: local-anesthesia/gulnahar-2023-articaine-lidocaine-ianb-implant-surgery-rct
-  - type: companion-to
-    target: local-anesthesia/gong-2026-articaine-lidocaine-dental-anesthesia-meta-analysis
 ---
 
 ## Three-line Summary
@@ -97,3 +92,8 @@ These effects are transient but clinically important in susceptible patients.
 - 1:80,000 concentration (not standard 1:100,000) — slightly higher epi dose
 - Short follow-up; no return-to-baseline monitoring
 - Did not separate stress-induced vs pharmacological effects
+
+## Related Papers
+
+- [[local-anesthesia/gulnahar-2023-articaine-lidocaine-ianb-implant-surgery-rct]]
+- [[local-anesthesia/gong-2026-articaine-lidocaine-dental-anesthesia-meta-analysis]]
