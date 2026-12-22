@@ -1,27 +1,203 @@
-[FULL TEXT (PMC OA, CC BY) — Source: PubMed/PMC, PMID 41526924, PMCID PMC12903323, DOI 10.1186/s12903-026-07667-2]
+Title: Two-year outcomes of hall technique and modified hall technique in deep carious lesions of primary molars: a randomized clinical trial
+ID[pmid]: 41526924
+ID[pmc]: PMC12903323
+ID[doi]: 10.1186/s12903-026-07667-2
+License: licenses/by-nc-nd/
+Source: PubMed Central full text (JATS body, tables kept; references omitted)
 
-Title: Two-year outcomes of hall technique and modified hall technique in deep carious lesions of primary molars: a randomized clinical trial.
-Journal: BMC Oral Health 2026;26(1):306. Konukman Turker S, Cihan AI. Ankara Yildirim Beyazit University. ClinicalTrials.gov NCT05220865.
+## ABSTRACT
 
-BACKGROUND / RATIONALE
-Hall Technique (HT): minimally invasive — a stainless steel crown (SSC) is cemented over a carious primary molar WITHOUT local anaesthesia, tooth preparation, or carious tissue removal. Rationale = caries control by biological sealing (depriving bacteria of dietary carbohydrate) rather than mechanical caries removal. Sealing reduces microbial number/diversity, dentine converts to less cariogenic microflora, tertiary dentine + tubular sclerosis form. Concern in DEEP lesions of primary teeth (dentine ~half thickness of permanent): residual infected dentine may progress. The study introduces a "modified HT" that removes the necrotic/contaminated OUTERMOST carious layer to soft dentine with an excavator before SSC placement (selective caries removal per ICCC), keeping the technique minimally invasive.
+## Background
+The Hall Technique (HT) is a minimally invasive restorative approach for managing carious primary molars, in which stainless steel crowns (SSCs) are cemented over the tooth without local anaesthesia, tooth preparation, or carious tissue removal. The aim of this study was to compare the success of the HT and the modified HT in primary molars with deep dentine caries over a 24-month follow-up period.
 
-METHODS
-Two-arm parallel RCT. 268 primary molars (189 children, 87 M / 102 F), aged 3–10 y (mean ~6.9 y). Block randomization 1:1: HT (n=134) vs modified HT (n=134). Single operator; blinded outcome assessor. Inclusion: deep dentine caries radiographically into at least inner half of dentine, clear band of normal dentine between lesion and pulp, vital pulp symptom-free or reversible pulpitis, >2/3 root remaining, sufficient structure for SSC. Outcomes (Innes 2007 criteria): successful / minor failure / major failure, at 3,6,12,18,24 months. Secondary: by tooth group, caries-affected surface, preoperative pain, SSC fit (assessed radiographically at 3 mo; insufficient = proximal lesion not fully covered or proximal margin not cervical to contact point). Sample size from Boyd 2018 (HT deep-caries success 67.7%) targeting ≥85% in modified HT.
+## Methods
+This prospective longitudinal randomized controlled study included 268 primary molars with deep carious lesions. The teeth were randomly allocated into 2 study arms: HT (n = 134) and modified HT (n = 134). In the modified HT group, unlike those in the HT group, the necrotic and contaminated outermost layer of the carious lesion was removed with an excavator to soft dentine. Clinical and radiographic follow-ups were performed by a blinded evaluator after 3, 6, 12, 18, and 24 months. In addition, the 24-month treatment outcome was evaluated according to tooth group, surfaces affected by caries, preoperative pain, and SSC fit. Categorical variables were compared using Pearson chi-square, Fisher’s exact, and Fisher-Freeman-Halton tests. Success and failure rates were compared with the two-proportion z test. A p-value < 0.05 was considered statistically significant.
 
-RESULTS
-- 24-month success: HT 86.6% vs modified HT 92.8% — NO statistically significant difference (p=0.121). Null hypothesis accepted.
-- Outcome trajectory (success / minor / major):
-  3-mo HT 97.0/0.8/2.3, modHT 98.5/0.8/0.8
-  6-mo HT 94.7/0.8/4.6, modHT 97.6/0.8/1.6
-  12-mo HT 91.3/2.4/6.3, modHT 94.8/3.4/1.7
-  18-mo HT 87.7/3.3/9.0, modHT 94.0/3.4/2.6
-  24-mo HT 86.6/3.4/10.1, modHT 92.8/3.6/3.6
-  (major failures consistently fewer in modified HT)
-- Preoperative pain present in only 3% (NS between groups). Insufficient SSC fit at 3 mo: HT 8.3%, modHT 7.6%.
-- HT group, SSC fit decisive (p=0.005): insufficient fit → major failure 40.0% and success 50.0%, vs sufficient fit → major failure 7.3%, success 89.9%.
-- Modified HT group by tooth group (p=0.034): first primary molars more minor failures (9.8% vs 0%), second primary molars higher success (95.7% vs 87.8%).
-- 23/115 (HT) and 25/110 (modHT) successful teeth physiologically exfoliated during follow-up.
+## Results
+At the 24-month follow-up, there was no statistically significant difference in treatment success rates between the HT group (86.6%) and the modified HT group (92.8%) (p = 0.121). Within the HT group, teeth with insufficient SSC fit showed a significantly higher rate of major failures and a significantly lower success rate compared to those with sufficient fit (p = 0.005). In the modified HT group, first primary molars exhibited a significantly higher rate of minor failures, whereas second primary molars demonstrated a significantly higher treatment success rate (p = 0.034).
 
-DISCUSSION / CONCLUSION
-Both HT and modified HT gave high 24-mo success with no significant difference (null accepted). Adding selective caries removal (modified HT) numerically reduced major failures and appeared protective even when marginal fit was insufficient (no major failures in modHT insufficient-fit teeth vs 40% in HT). Proper SSC fit is a key determinant of HT success. No pulp exposures occurred during caries removal in modified HT. Both techniques support minimally invasive management of deep carious primary molars. Limitations: single examiner, no immediate postoperative radiograph (ALADAIP), non-standardized amount of caries removed, possible subclinical pulp inflammation in proximal lesions.
+## Conclusions
+Both the HT and the modified HT exhibited high success rates over a 24-month follow-up period, with no statistically significant difference observed between the two methods. In the HT group, proper SSC fit is important for reducing failure rates.
+
+## Trial registration
+Clinical trial registration number NCT05220865, date of registration 22.01.2022.
+
+## Supplementary Information
+The online version contains supplementary material available at 10.1186/s12903-026-07667-2.
+
+## Introduction
+In traditional restorative treatment for dental caries, large amounts of tooth structure are removed to eliminate carious dentine and to ensure the retention of the restoration and its resistance to occlusal forces [1]. A better understanding of caries pathology, advances in dental materials, and evidence from clinical research have contributed to the development of noninvasive and minimally invasive treatment techniques. Instead of conventional restoration, which involves a cycle of treatment and retreatment known as the “restoration cycle,” current minimally invasive dentistry aims to control the caries process while preserving maximum healthy tooth structure, and such approaches have gained increasing acceptance in pediatric dentistry [2–4].
+One of the minimally invasive treatment approaches in children is the Hall Technique (HT), which does not require local anaesthesia or tooth preparation. In HT, carious primary molars are sealed with a stainless steel crown (SSC) without any removal of decayed tissue. The clinical rationale of HT is grounded in the concept of caries control through biological sealing rather than mechanical caries removal, distinguishing it from conventional restorative strategies [3].
+When cavitated caries lesions are sealed, bacteria are inactivated by depriving them of dietary carbohydrates [5]. Sealing the lesion reduces both the number [6] and diversity of microorganisms because, in the absence of nutrients from the external environment, only microorganisms that can degrade glycoproteins in the tissue fluid from the pulp via the dentinal tubules can survive [7, 8]. As the number of organisms decreases, carious dentine converts to a less cariogenic microflora, resulting in a gradual decrease in lesion activity and progression [9]. This process allows time for the formation of tertiary dentine and tubular sclerosis within the dentine-pulp complex. Owing to this tubular blockage, pulpal exudate is also reduced, further limiting the nutrient supply available to microorganisms [10].
+Because primary teeth have a dentine thickness that is approximately half that of permanent teeth, and due to structural features unique to primary teeth, caries progress to the pulp more rapidly than in permanent teeth [11]. In primary teeth with deep caries, bacteria within the infected dentine may progress without being sufficiently inhibited by the biological response of the dentine-pulp complex in the form of sclerotic dentine and tertiary dentine formation, potentially leading to failure of primary teeth treated with HT [12].
+It remains unclear whether residual infected dentine or dental biofilm is the primary driver of lesion progression, particularly in deep cavitated lesions. Conventional invasive treatment strategies are based on the assumption that infected dentine is a primary determinant of lesion activity, in addition to the local activity of the dental biofilm [5, 13]. In contrast, the rationale of HT is based on preventing biofilm formation induced by oral circumstances and arresting the caries process by isolating infected dentine from the oral environment without removing it [5]. Whether partial removal of infected dentine prior to sealing could enhance the biological effectiveness and clinical success of HT has not been investigated in the literature.
+In the management of deep carious lesions using HT, removal of the necrotic and highly contaminated outer dentine layer with hand instruments prior to SSC placement may reduce the residual bacterial load while maintaining the minimally invasive nature of the technique. Therefore, in the present study, HT was modified by incorporating a caries removal step before crown placement in primary molars with deep dentine caries.
+The aim of this study was to compare the success of the HT and the modified HT in primary molars with deep dentine caries over a 24-month follow-up period as a primary outcome. The null hypothesis was that there would be no difference in success rates between the HT and the modified HT. Secondary outcomes included treatment success according to tooth group, caries-affected tooth surface, preoperative pain, and SSC fit.
+
+## Materials and methods
+
+## Ethical considerations
+The study was approved by the Clinical Research Ethics Committee No. 2 of Ankara City Hospital (date and number: 27.10.2021/E2-21-956) and was conducted in accordance with the Declaration of Helsinki. Written informed consent to participate was obtained from the parents or legal guardians of all participating children, and assent was obtained from the children prior to their inclusion in the study. The protocol was registered at ClinicalTrials.gov with the number NCT05220865.
+
+## Study design and participants
+This study was carried out as a two-arm, parallel group, randomized clinical trial. The participants were selected from children who applied to the Ankara Yildirim Beyazit University Faculty of Dentistry, Department of Paediatric Dentistry, between February and September 2022.
+Patient-related eligibility criteria:
+Children aged 3 to 10 yearsClassified as ASA I or IINo urgent dental treatment needed (e.g., no tooth pain)Presence of at least one primary molar with deep dentine caries
+Tooth-related eligibility criteria:
+Presence of active cavitated carious lesions that can be removed by an excavator/are accessible with hand instrumentsVital pulp with symptom-free or reversible pulpitisNo spontaneous/prolonged pain or percussion painNo abnormal mobility or signs of infection (swelling, fistula, abscess)Sufficient tooth structure for SSC retentionDeep caries lesions radiographically extend through at least the inner half of the dentinePresence of a clear band of normal-appearing dentine between the carious lesion and the pulp in a bitewing radiographMore than 2/3 of the roots remainingNo internal/external root resorption or periapical/furcation pathology
+
+## Sample size calculation
+The independent two-sample proportion test in G*Power (v.3.1.9.7) was used to determine the sample size. In the study by Boyd et al. (2018) [14], the success rate of HT for teeth with deep caries was 67.7%. Taking this rate as 70% and expecting a success rate of at least 85% in modified HT, the number of teeth required for each group was calculated as 121, with 0.05 type 1 error and 0.20 type 2 error. Elamin et al. (2019) [15] reported that the dropout rate was 4.6% after one year of follow-up. Taking the dropout rate as 10% in this study, the total number of participants required was determined to be 268.
+
+## Randomization
+Participants who met the inclusion criteria and agreed to participate were randomly allocated to one of the study groups (HT or modified HT). To ensure that the two intervention groups had the same number of participants throughout the study, block randomization with a 1:1 allocation ratio was used. An independent investigator not involved in the study created a randomization sequence consisting of blocks of 4, 6, and 8 using a website (https://www.sealedenvelope.com/simple-randomiser/v1/lists). These sequences were placed in sequentially numbered, opaque sealed envelopes. The participants were assigned to one of the intervention groups written in the envelope according to their enrolment order. One researcher (STK) enrolled participants in the study and separated them for the intervention; all treatments were carried out by the same investigator. Children and their parents were not informed about their assigned intervention group. The study flowchart showing the allocation of eligible teeth to groups is given in Fig. 1.
+Fig. 1Flow chart
+
+## Clinical procedures
+Once the clinical examination, bitewing radiography, and periapical radiography (if necessary) were completed, patients who were assigned to treatment groups underwent the following clinical procedures.
+Treatment protocol for the HT group:Food residues and debris were removed from the carious cavities.The smallest SSC size (Kids Crown, Shinhung CO., Seoul, South Korea) that covers all cusps and approaches the contact points with a slight “springback” feel was selected.If the contact points were tight, orthodontic elastic separators were placed through the contacts, and the SSC was placed at the second appointment 3–5 days later (Fig. 2).The SSC was loaded with glass ionomer luting cement (Meron, Voco GmbH, Cuxhaven, Germany) and placed evenly on the tooth.The child was instructed to bite firmly until the crown was pushed down over the tooth. If the child was unable or unwilling to bite down on the SSC, finger pressure was used to seat the crown.Excess cement was removed, and the satisfactory fit of the crown was assessed visually. If the crown was considered to disrupt the intermaxillary relationship due to crossbite or premature contact, as well as those that were clinically observed to be incompletely seated, it was removed using an excavator before the glass ionomer cement had set.If the crown fit sufficiently, the child continued to bite on a cotton roll. After the cement hardened, dental floss was used to remove any remaining cement from the proximal contact areas.
+Fig. 2HT protocol for the mandibular left first primary molar (a) Preoperative bitewing radiograph (b) Preoperative occlusal view depicting tight contact points (c) After placement of the orthodontic separator (d) Proximal separation achieved 5 days later (e) Postoperative occlusal view
+In this study, the HT was modified for the first time by adding a caries removal step.
+Treatment protocol for the modified HT group:Food residues or debris were removed from the carious cavities. The outermost layer of carious dentine was subsequently excavated to soft dentine via spoon excavator (Fig. 3).The interventions after this step were identical to those used in the HT protocol.
+Fig. 3Mandibular second primary molar in modified HT group (a) Preoperative occlusal view (b) Removal of the outermost layer of carious tissue to soft carious dentine with excavator (c) After removal of the outermost layer of carious lesion
+
+## Outcome assessment
+The primary outcome variable was treatment success, categorized as “successful” (restoration appears satisfactory, no intervention required/no clinical signs or symptoms of pulpal pathology/no pathology visible on radiographs/tooth exfoliated), “minor failure” (crown perforation/new caries (around margins)/restoration loss; tooth restorable/reversible pulpitis treated without requiring pulpotomy or extraction), or “major failure” (irreversible pulpitis or dental abscess requiring pulpotomy or extraction/interradicular radiolucency/restoration loss; tooth unrestorable/internal root resorption) according to the criteria described by Innes et al. (2007) [16].
+An observer, blinded to the interventions, independently conducted clinical and radiographic evaluations for the HT group (Fig. 4) and the modified HT group (Fig. 5) at the 3-, 6-, 12-, 18-, and 24-month follow-up.
+Fig. 4Occlusal and lateral photographs and periapical radiographs of the maxillary left second primary molar in HT group (a) before treatment, (b) immediately after treatment, (c) at 3 months, (d) at 6 months, (e) at 12 months, (f) at 18 months, and (g) at 24 months
+Fig. 5Occlusal and lateral photographs and periapical radiographs of the mandibular right second primary molar in modified HT group (a) before treatment, (b) immediately after treatment, (c) at 3 months, (d) at 6 months, (e) at 12 months, (f) at 18 months, and (g) at 24 months
+Secondary outcome variables included tooth group (first or second primary molar), caries-affected tooth surface, presence of preoperative pain and SSC fit. Tooth group and surfaces affected by caries were recorded at baseline using clinical and radiographic examination findings. For the “caries-affected tooth surface” parameter, teeth were classified as one-surface, two-surface, or multi-surface. “One-surface caries” was defined as carious involvement limited to non-proximal surfaces (occlusal, buccal, or lingual), either alone or in combination, provided that no proximal surface was involved. “Two-surface caries” referred to lesions involving either the mesial or distal surface. “Multi-surface caries” included lesions involving both the mesial and distal surfaces, with or without additional buccal, lingual, or occlusal involvement. Preoperative pain was determined through patient and/or parental reporting. SSC fit was assessed radiographically at the 3-month follow-up and considered insufficient if the proximal carious lesion was not fully covered or if any proximal margin of the crown was not positioned cervical to the contact point [16].
+
+## Statistical analysis
+The distribution of the participants’ age was examined by Shapiro-Wilk test and age was summarized as mean ± standard deviation and range (min-max). All categorical variables were reported as frequency (%). Treatment groups were compared in terms of treatment outcomes, tooth group, surfaces affected by caries, preoperative pain, and SSC fit using Pearson chi-square test, Fisher-Freeman-Halton test, and Fisher’s exact test. The success, minor failure, and major failure rates of the groups were also compared with the two-proportion z test. In addition, the 24-month treatment outcome was analysed by Fisher-Freeman-Halton test according to tooth group, tooth surface, presence of pain, and SSC fit. A p-value < 0.05 was accepted as statistically significant. Graphs were drawn using Microsoft Excel (Microsoft Corporation, Redmond, WA, USA). All statistical analyses were performed using IBM SPSS Statistics 22.0 (IBM Corp., released 2013; IBM SPSS Statistics for Windows, version 22.0; Armonk, NY: IBM Corp.) package program.
+
+## Results
+A total of 268 teeth from 189 children (87 males and 102 females) aged 3 to 10 years were treated in this study. The mean age was 6.98 ± 1.27 years (min-max: 4.39–9.91) in the HT group and 6.93 ± 1.45 years (min-max: 3.09–10.98) in the modified HT group. The age distribution of the whole sample is shown in Table S1. Mandibular second primary molars comprised the majority of the treated teeth (33.6% in the HT group and 34.3% in the modified HT group) (Fig. 6). In both intervention groups, most of the teeth included had two-surface caries (Fig. 7).
+Fig. 6Distribution of teeth in the groups
+Fig. 7Distribution of teeth according to surfaces affected by caries
+A total of 97% of the participants did not experience preoperative pain, and there was no statistically significant difference in the prevalence of provoked pain between the two intervention groups (p > 0.999). Orthodontic separators were used for 3% of the teeth in the HT group and 4.5% of the teeth in the modified HT group (p = 0.519). At the 3-month follow-up, insufficient SSC fit was radiographically documented in 8.3% of the HT group and 7.6% of the modified HT group (Table 1).
+
+[TABLE] Table 1 Distribution of preoperative pain, separator use, and SSC fit in the treatment groups
+ | HT | Modified HT | Test | 
+n (%) | n (%) | Statistics | p value
+Preoperative pain |  |  | < 0.001 | > 0.999
+Present | 4 (3.0) | 4 (3.0) |  | 
+Absent | 130 (97.0) | 130 (97.0) |  | 
+Orthodontic separators |  |  | 0.416 | 0.519
+Used | 4 (3.0) | 6 (4.5) |  | 
+Not used | 130 (97.0) | 128 (95.5) |  | 
+SSC fit |  |  | 0.037 | 0.848
+Insufficient | 11 (8.3) | 10 (7.6) |  | 
+Sufficient | 122 (91.7) | 121 (92.4) |  | 
+
+
+
+Table 2 shows the distribution of treatment outcomes at 3, 6, 12, 18, and 24 months. There was no statistically significant difference between the treatment success rates of the HT group and modified HT group (p = 0.121), which were 86.6% and 92.8%, respectively, at the 24-month follow-up.
+
+[TABLE] Table 2 Distribution of 3-, 6-, 12-, 18-, and 24-month treatment outcomes
+ | Success | Minor failure | Major failure
+HT | Modified HT | HT | Modified HT | HT | Modified HT
+n (%) | n (%) | n (%) | n (%) | n (%) | n (%)
+3-month ‡ | 129 (97.0) | 129 (98.5) | 1 (0.8) | 1 (0.8) | 3 (2.3) | 1 (0.8)
+6-month ‡ | 124 (94.7) | 123 (97.6) | 1 (0.8) | 1 (0.8) | 6 (4.6) | 2 (1.6)
+12-month ‡ | 115 (91.3) | 110 (94.8) | 3 (2.4) | 4 (3.4) | 8 (6.3) | 2 (1.7)
+18-month | 107 (87.7) | 109 (94.0) | 4 (3.3) | 4 (3.4) | 11 (9.0) * | 3 (2.6) *
+24-month ‡ | 103 (86.6) | 103 (92.8) | 4 (3.4) | 4 (3.6) | 12 (10.1) | 4 (3.6)
+[TABLE NOTE] *p < 0.05, HT vs. Modified HT‡The sum of the ratios within groups may not equal 100.0% due to rounding
+
+
+
+Twenty-three out of 115 successful teeth in the HT group and twenty-five out of 110 successful teeth in the modified HT group had undergone physiological exfoliation following a 24-month follow-up period (Table S2).
+The distributions of treatment outcomes after 24 months by tooth group, caries-affected tooth surface, preoperative pain, and SSC fit in the HT group and modified HT group are presented in Tables 3 and 4.
+
+[TABLE] Table 3 Distribution of treatment outcomes after 24 months by tooth group, caries-affected tooth surface, preoperative pain, and SSC fit in HT group
+ | 24-month treatment outcomes
+Successful | Minor failure | Major failure | Test | 
+HT Group | n (%*) | n (%*) | n (%*) | Statistics | p value
+Tooth group |  |  |  | 1.235 | 0.609
+First primary molar ‡ | 38 (82.6) | 2 (4.3) | 6 (13.0) |  | 
+Second primary molar ‡ | 65 (89.0) | 2 (2.7) | 6 (8.2) |  | 
+Caries-affected tooth surface |  |  |  | 2.176 | 0.679
+One-surface | 10 (100.0) | 0 (0.0) | 0 (0.0) |  | 
+Two-surface | 85 (85.9) | 4 (4.0) | 10 (10.1) |  | 
+Multi-surface | 8 (80.0) | 0 (0.0) | 2 (20.0) |  | 
+Preoperative pain |  |  |  | 2.091 | 0.443
+Absent ‡ | 100 (87.0) | 4 (3.5) | 11 (9.6) |  | 
+Present | 3 (75.0) | 0 (0.0) | 1 (25.0) |  | 
+SSC fit |  |  |  | 10.565 | 0.005
+Insufficient | 5 (50.0)a | 1 (10.0) | 4 (40.0) b |  | 
+Sufficient | 98 (89.9)a | 3 (2.8) | 8 (7.3)b |  | 
+[TABLE NOTE] Bold values indicate statistically significant differences (p< 0.05)a, b The ratios that are displayed with the same letter differ statistically significantly*The row percentage is displayed‡The sum of the proportions may not equal 100.0% due to rounding
+
+
+
+
+[TABLE] Table 4 Distribution of treatment outcomes after 24 months by tooth group, caries-affected tooth surface, preoperative pain, and SSC fit in modified HT group
+ | 24-month treatment outcomes
+Successful | Minor failure | Major failure | Test | 
+Modified HT Group | n (%*) | n (%*) | n (%*) | Statistics | p value
+Tooth group |  |  |  | 6.571 | 0.034
+First primary molar | 36 (87.8)a | 4 (9.8)b | 1 (2.4) |  | 
+Second primary molar | 67 (95.7)a | 0 (0.0)b | 3 (4.3) |  | 
+Caries-affected tooth surface |  |  |  | 2.714 | 0.648
+One-surface | 8 (88.9) | 0 (0.0) | 1 (11.1) |  | 
+Two-surface | 76 (91.6) | 4 (4.8) | 3 (3.6) |  | 
+Multi-surface | 19 (100.0) | 0 (0.0) | 0 (0.0) |  | 
+Preoperative pain |  |  |  | 4.618 | 0.262
+Absent | 100 (93.5) | 4 (3.7) | 3 (2.8) |  | 
+Present | 3 (75.0) | 0 (0.0) | 1 (25.0) |  | 
+SSC fit |  |  |  | 2.471 | 0.462
+Insufficient | 7 (87.5) | 1 (12.5) | 0 (0.0) |  | 
+Sufficient | 96 (93.2) | 3 (2.9) | 4 (3.9) |  | 
+[TABLE NOTE] Bold values indicate statistically significant differences (p < 0.05)a, b The ratios that are displayed with the same letter differ statistically significantly *The row percentage is displayed
+
+
+
+In the HT group, there were statistically significant differences in the treatment outcome between the teeth with and without sufficient SSC fit (p = 0.005). Teeth with insufficient SSC fit exhibited a significantly higher rate of major failure (40.0%) compared to those with sufficient fit (7.3%), while their success rate (50.0%) was significantly lower than that of teeth with sufficient fit (89.9%) (Table 3). The 24-month treatment results of the modified HT group were significantly different in terms of tooth group (p = 0.034). First primary molars had a significantly higher rate of minor failure (9.8% vs. 0%), whereas second primary molars had a significantly higher rate of treatment success (95.7% vs. 87.8%) (Table 4).
+Major and minor failures in the HT and modified HT groups are shown in Table S3 and Table S4.
+
+## Discussion
+This study compared the 24-month clinical and radiographic success rates of HT and modified HT in primary molars with deep carious lesions. No statistically significant difference was found between HT and modified HT in terms of 24-month treatment outcomes. Accordingly, the null hypothesis was accepted.
+Sealing a carious lesion, as in the HT, does not completely eradicate bacteria. Indeed, nutrient deprivation beneath a sealed crown may lead to adaptive changes in the microbial ecology, particularly in lesions located closer to the pulp. Cariogenic bacteria can survive on nutrients present in the pulpal fluid within dentinal tubules, and cross-feeding among different bacterial species within the lesion may sustain bacterial viability. Consequently, residual bacterial activity under the crown can lead to further dentine demineralisation and potential pulpal involvement [17].
+To address this concern, several modifications of the HT have been proposed, most commonly involving the adjunctive use of silver diamine fluoride (SDF) or laser therapy. Salem et al. [18] modified the HT using SDF or diode laser and reported higher clinical and radiographic success rates in the modified groups compared with the conventional HT [18]. In contrast, Mittal et al. [19] evaluated a combination of SDF and the HT and compared this approach with conventional SSC restoration, reporting comparable clinical and radiographic success rates between the two methods [19]. In both our study and that of Salem et al. the number of teeth with major failure was higher in the conventional HT group compared with the modified HT groups.
+Previous studies have reported high clinical success rates for the HT in the management of carious primary molars over follow-up periods of approximately two years [14–16, 20, 21]. Despite variability in study design and lesion depth, overall success rates exceeding 85–90% have been commonly observed. Consistent with this evidence, the present study supports the reliability of the HT in the management of primary molars.
+Although some researchers have suggested that HT can be administered to primary teeth with shallow to medium-depth caries lesions [22], the most recent HT user guide does not specify the depth of a caries lesion [23]. In the consensus report on HT published by the International Association of Paediatric Dentistry in 2021 and other papers, it was reported that HT can be applied in teeth with deep carious lesions [24–27]. Innes et al. [16] reported that HT had comparable success rates in teeth with shallow (extending to the outer half of dentine) and deep (extending to the inner half of dentine) carious lesions, with 98.3% and 95.7%, respectively, after two years [16]. In another study, Boyd et al. [14] reported that the success rate of HT in teeth with deep carious lesions was lower (75%) than in teeth with shallow carious lesions (98%) [14]. All teeth included in the present study had deep caries lesions, and treatment success was lower than reported by Innes et al. [16] but greater than reported by Boyd et al. (2018) [14, 16]. The number of deep carious teeth investigated in those studies was lower than in the present investigation.
+In this study, radiographs were not obtained immediately following treatment. This decision was made to minimise radiation exposure in children, in accordance with the ALADAIP (As Low As Diagnostically Acceptable being Indication-oriented and Patient-specific) principle. The HT protocol does not specify a requirement for immediate postoperative radiographic imaging [23]. Postoperative radiographs were not taken in similar studies as well [21, 28, 29]. As a result, marginal discrepancies were identified only at the 3-month follow-up. At this stage, SSCs were not removed to avoid potential complications associated with crown removal using rotary instruments, and the affected teeth were monitored rather than excluded, consistent with previously published criteria [16]. Comparable rates of insufficient SSC fit have been reported in the literature, without exclusion of these teeth from outcome analyses [16, 30].
+As with conventional restorations, marginal sealing is a critical determinant of crown survival [31]. Increased marginal gaps facilitate exposure to oral fluids, accelerate cement dissolution, and allow the passage of bacterial toxins, which may ultimately lead to restoration failure [32, 33]. In the present study, although both the HT and modified HT groups exhibited similar numbers of SSCs with insufficient fit, their clinical outcomes differed. Teeth with insufficient SSC fit in the HT group demonstrated significantly lower success rates, with major failure observed in 40% of cases, whereas no major failures occurred in the modified HT group. These findings suggest that, in the presence of marginal leakage, residual carious tissue left beneath a conventional HT crown may become reactivated and progress, leading to failure. In contrast, caries removal performed in the modified HT group may mitigate this risk, even in the presence of marginal leakage.
+In the present study, a substantial proportion of insufficiently fitting SSCs were observed in first primary molars. This finding is consistent with the observations of Innes et al. [16], who reported that mesial migration of second primary molars following loss of the distal marginal ridge of first primary molars may complicate SSC placement using the HT [16].
+In addition, minor failures in the modified HT group occurred significantly more frequently in first primary molars than in second primary molars, with restoration loss accounting for most cases. The greater anatomical variability in crown dimensions of first primary molars compared with second primary molars may partly explain the higher frequency of insufficient SSC fit in these teeth [34]. Although “sufficient tooth structure for SSC retention” determined through visual inspection during clinical examination, was among the tooth-related eligibility criteria, restoration loss was still observed in both the HT and modified HT groups. This suggests that factors beyond tooth structure—such as masticatory forces inducing stress at the crown–cement and cement–tooth interfaces [35], behavioural management challenges in children, inadequate isolation during cementation, and improper crown positioning—may contribute to cementation failure over time.
+It has been reported that the main disadvantage of HT is an increase in occlusal vertical dimension (OVD) and associated post-operative discomfort. However, a systematic review and meta-analysis showed that this increase in OVD improves over time and tends to be undetectable after 12 months [36]. Although OVD and patient comfort were not assessed in the present study, this limitation is unlikely to have influenced the comparative outcomes between groups. Conversely, the modified HT introduces a theoretical risk of pulp exposure during caries removal in deep lesions. In the present study, caries was removed to soft dentine, and no pulp exposures were encountered.
+Selective caries removal to soft dentine is recommended for deep dentine carious lesions by the International Caries Consensus Collaboration (ICCC) [37]. Since the teeth included in our study consisted of teeth with radiographically deep caries lesions extending at least along the inner half of the dentine, in the modified HT group, the necrotic and contaminated outermost layer of the lesion was removed with an excavator to the soft dentine. A limitation of this approach is the inability to standardise the amount of carious tissue removed across teeth. Some teeth with limited cavity opening may still have a substantial quantity of soft dentine (necrotic-contaminated), whereas in others, caries may have been removed to the firm dentine. However, none of the teeth had pulp exposure.
+Previous histopathological studies have demonstrated that pulp inflammation may be present even at early stages of proximal caries [38]. Given that most teeth in the present study exhibited proximal cavitated lesions, some degree of underlying pulp inflammation cannot be excluded. However, consistent with prior HT studies, the absence of clinical symptoms and signs of pulpal disease was used as a surrogate indicator of pulp health [16, 39]. Another limitation of this study is the use of a single examiner for follow-up assessments, which may introduce observer bias and precludes assessment of inter-examiner reliability.
+Despite these limitations, the present study represents one of the first randomized clinical trials to evaluate a modified HT protocol incorporating caries removal using hand instruments. The large sample size and two-year follow-up period strengthen the clinical relevance of the findings. Further well-designed randomized trials with longer follow-up periods are warranted to determine whether this modification consistently reduces major failures in deep carious primary molars.
+
+## Conclusion
+Both the HT and the modified HT demonstrated high clinical and radiographic success rates over a 24-month follow-up period, with no statistically significant difference between the two methods. The fit of SSCs was found to be an influential factor in treatment success, as insufficient fit was associated with significantly higher failure rates in the HT group. These findings support the use of both techniques as minimally invasive, effective treatment options for managing deep carious lesions in primary molars.
+
+## Supplementary Information
+Supplementary Material 1. Table S1 Age distribution of the study participants. Table S2 Distribution of teeth with successful treatment results according to physiological exfoliation. Table S3 Teeth with major failure in follow-ups. Table S4 Teeth with minor failure in follow-ups.
+Publisher’s Note
+Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+
+## Acknowledgements
+The authors would like to thank Asst. Prof. Dr. Afra Alkan, Faculty of Medicine, Department of Biostatistics and Medical Informatics, Ankara Yildirim Beyazit University, for her valuable assistance regarding statistical analysis. The authors would also like to thank Ms. Elif Sevde Karaevren for performing clinical and radiographic examinations during follow-up.
+
+## Authors’ contributions
+Conceptualization: AIC and STK; Methodology: AIC; Investigation: STK; Writing - original draft preparation: AIC and STK; Writing - review and editing: AIC and STK; Supervision: AIC. All the authors revised and approved the final manuscript as submitted.
+
+## Funding
+This study was funded by the Scientific and Technological Research Council of Turkey (TUBITAK) ARDEB 1002 Grant No 122R011.
+
+## Data availability
+The datasets generated and/or analysed during the current study are not publicly available due to ethical and institutional restrictions. However, de-identified participant-level data are available from the corresponding author upon reasonable request.
+
+## Declarations
+
+## Ethics approval and consent to participate
+The study was approved by the Clinical Research Ethics Committee No. 2 of Ankara City Hospital (date and number: 27.10.2021/E2-21-956) and was conducted in accordance with the Declaration of Helsinki. Written informed consent to participate was obtained from the parents or legal guardians of all participants under the age of 16 prior to their inclusion in the study.
+
+## Consent for publication
+Not applicable.
+
+## Competing interests
+The authors declare no competing interests.
