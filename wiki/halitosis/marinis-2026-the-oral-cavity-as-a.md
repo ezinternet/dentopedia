@@ -16,8 +16,6 @@ relations:
     type: extends
   - target: halitosis/kumbargere-2019-interventions-managing-halitosis
     type: extends
-  - target: halitosis/huang-2022-efficacy-of-probiotics-in
-    type: related
 ---
 
 ## Three-line Summary
