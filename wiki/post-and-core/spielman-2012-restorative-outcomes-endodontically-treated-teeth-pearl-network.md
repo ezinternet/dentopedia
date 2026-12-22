@@ -36,7 +36,7 @@ This retrospective cohort study, conducted within the Practitioners Engaged in A
 ## Key Contributions
 
 - Established a 13.9% restorative failure rate at 3-5 years in general practice.
-- Demonstrated that full-coverage crowns reduce failure risk by 75% compared to intracoronal restorations.
+- Found about 75% lower odds of failure with full-coverage crowns than with intracoronal restorations (OR 4.04 for intracoronal; observational).
 - Showed that teeth without proximal contacts have significantly higher failure risk.
 - Identified specialist-performed endodontics as protective against restorative failure.
 - Found that periodontal attachment loss increases restorative failure risk.
@@ -57,7 +57,7 @@ This was a retrospective cohort study conducted within the PEARL Network, a dent
 | Tooth cracked or fractured | 3.4% (44/1,298) | 2.4-4.4% | — | — |
 | Intracoronal vs full-coverage crown | OR 4.04 | 2.79-5.86 | < .01 | — |
 | Zero vs two proximal contacts | OR 3.70 (calculated) | 1.69-8.33 | < .01 | — |
-| One vs two proximal contacts | OR 2.38 (calculated) | 1.04-5.26 | .04 | — |
+| Zero vs one proximal contact | OR 2.38 (calculated) | 1.04-5.26 | .04 | — |
 | Periodontal attachment loss | OR 2.10 | 1.27-3.49 | < .01 | — |
 | Premolar vs molar | OR 1.69 | 1.10-2.60 | .01 | — |
 | Canine/incisor vs molar | OR 1.50 | 0.93-2.42 | .10 | — |
