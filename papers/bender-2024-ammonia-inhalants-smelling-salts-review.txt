@@ -1,0 +1,22 @@
+TITLE: Ammonia Inhalants: Use, Misuse, and Role in Sports Performance
+AUTHORS: Bender Joshua M, Popkin Charles A
+JOURNAL: Sports Health 2024;16(5):706-710
+ID[pmid]: 38148665
+ID[doi]: 10.1177/19417381231217341
+FULL_TEXT: false (abstract-only; PubMed record read 2026-12-22)
+
+## STRUCTURED EXTRACTION FROM THE PUBMED ABSTRACT (paraphrased, not verbatim)
+
+METHODS: Narrative search of MEDLINE and Google Scholar using terms for smelling salts, ammonia inhalants, strength, performance, head injury and concussion. No systematic appraisal; the authors assign level 4 evidence and strength of recommendation B.
+
+RESULTS:
+| Domain | Finding |
+|---|---|
+| Heart rate | increased |
+| Blood pressure | unchanged |
+| Cerebral vessels | vasodilation |
+| Performance | benefit only in repeated high-intensity bouts |
+| Head injury | no role; may aggravate injury or mask signs |
+| Efficacy for syncope | not reported in the abstract |
+
+ABSTRACT AND RECORD: https://pubmed.ncbi.nlm.nih.gov/38148665/
