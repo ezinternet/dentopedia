@@ -74,5 +74,5 @@ This 2026 Cureus systematic review and meta-analysis (Bader Alzamanan et al., Ku
 - **Caveat**: comparator pooling mixes AC-alone, conservative, and a few i-PRF-only-vs-Ringer's protocols (e.g. Metello Neves 2026 used i-PRF without AC), loosening the strict "AC + i-PRF vs AC alone" reading; small samples, short-intermediate follow-up, and substantial heterogeneity remain limits.
 
 ## Related Papers
-- [[tmj/zhang-2024-arthrocentesis-injectable-agent-tmd-sr]] — extends: zhang's HA/PRP/corticosteroid injectable-agent framework, now quantified for i-PRF with TSA.
+- [[tmj/zhang-2024-arthrocentesis-injectable-agent-tmd-sr]] — extends: Zhang's network meta-analysis ranked i-PRF first at 3 months; this paper adds an i-PRF-specific pooled estimate with TSA.
 - [[tmj/ijoms-2023-arthrocentesis-conservative-tmd-sr-ma]] — reinforces: arthrocentesis-vs-conservative-care baseline that this adjunct builds upon.
