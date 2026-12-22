@@ -1,6 +1,6 @@
 ---
-title: "근관 치료의 기초 및 임상 응용: 해부학적 다양성과 임상적 도전"
-authors: Jo (author name not fully specified in metadata)
+title: "근관 치료 되짚어보기… 과거로부터 현재까지 (조용식 원장의 지상강좌, 6회 연재)"
+authors: Cho Yong-sik (조용식)
 year: 2017
 doi: ""
 date: 2017-01-01
@@ -13,163 +13,71 @@ source_collection: local
 tags: [근관-치료, 근관-치료-난제, 근관-해부학, 해부학적-다양성, 임상적-도전, 기법-수정, 근관-치료-관리]
 ---
 
-
 ## Three-line Summary
 
-Clinical perspective (author: 13+ years specialized training, 16+ years practice): anatomical individuality — not inadequate technique or training — is the fundamental source of endodontic difficulty, since no two teeth share identical internal anatomy and treatment must always accommodate the root rather than standardizing it.
+Six-part clinical column in a Korean dental newspaper (18 May to 22 June 2017) by Cho Yong-sik, an endodontist in private practice, covering working length, access, canal location, irrigation and obturation; the held file ends at obturation part 1.
 
-Extended experience reveals more variation, not less; CBCT, ultrasonics, and microscopy aid management but cannot modify anatomy, so the key skills are early recognition of difficult anatomy and appropriate specialist referral.
+His core idea is that the pulp builds the root around itself, so wherever there is root there is canal, near the root centre. From this he derives a mesiobuccal (MB) pulp-horn access target, insistence on the last 1 mm of working length, and undiluted NaOCl for 30–40 minutes after initial shaping, with periodic exchange and manual activation.
 
-The practical takeaway is anatomy-matched case selection: routine anatomy → proceed with confidence; moderate complexity → modify technique and accept limitation; genuinely difficult anatomy with poor prognosis → candid discussion of alternatives before committing.
+He treats sealer, not gutta-percha, as what seals the canal when an epoxy-resin or silicone sealer is used. The support is selected cases and cited laboratory studies, so the protocol is expert opinion.
 
 ## 세줄요약
 
-임상관점(전문의 훈련 13년↑, 임상 16년↑): 해부학적 개인차 — 술기 부족이 아닌 해부학 자체 — 가 근관치료 난제의 근본; 모든 치아는 내부 해부가 독특하여 진정한 표준화 불가.
+근관치료 전공 개원의 조용식 원장의 치과신문 연재 6편(2017-05-18 ~ 06-22): 근관장, 근관 와동 형성, 근관 찾기, 화학적 세정, 근관 충전을 다룬다. 보유 파일은 근관 충전 (상)편까지다.
 
-경험이 쌓일수록 더 많은 변이를 인식; CBCT·초음파·현미경은 관리 보조도구이지 해부학을 바꾸지 않음 — 핵심 역량은 복잡 해부의 조기 인식과 적절한 의뢰.
+핵심은 "치수가 스스로 치근을 만들었으므로 치근이 있는 곳에는 근관이 있고, 거의 치근 중심에 있다"는 발생학적 관점이다. 여기서 근심협측 (Mesiobuccal, MB) 치수각을 목표로 한 와동 형성, 근관장 마지막 1 mm의 중요성, 초기 성형 후 고농도 차아염소산나트륨 (Sodium Hypochlorite, NaOCl) 총 30–40분 적용과 주기적 교환·수기 활성화를 끌어낸다.
 
-임상 결론: 난이도에 맞는 증례 선택 — 복잡 해부에서는 완벽한 결과보다 안전한 한계 인정·환자 솔직 설명이 전문직 성숙의 표지.
+에폭시 레진계·실리콘계 실러를 쓸 때 밀폐의 주체는 거타퍼차 (Gutta-Percha, GP)가 아니라 실러라고 본다. 근거는 선별된 증례와 인용된 실험 연구이므로 전문가 의견으로 읽어야 한다.
 
-# Root Canal Treatment: Fundamental Challenges from Anatomical Variation
+# Endodontics as a "Mental Image" (Cho Yong-sik, 2017 column)
 
-**Source**: [[endodontics/anatomy/jo-2017-fundamentals-and-clinical-applications]]  
-**Year**: 2017 | **Author Perspective**: 16+ years clinical practice, 13+ years specialized training | **Type**: Clinical perspective
+**Type**: expert opinion, illustrated with the author's own cases. Author: Yonsei-trained in conservative dentistry, 13 years after residency at the time of writing.
 
-## Honest Assessment: Why Endodontics Remains Difficult
+## Part 0 — Why Endodontics Is Hard
 
-### The Core Problem: Anatomical Individuality
-**Every tooth has unique anatomy.** This is the fundamental source of endodontic difficulty, not inadequate technique or insufficient training.
+Canal anatomy differs in every tooth and cannot be changed to suit the operator, the work is done blind, immune defence does not reach the canal space, and the margin of error is about 1 mm.
 
-**Key Insight**: "No two teeth share identical canal anatomy. Teeth cannot be modified to fit practitioner preference. Treatment must accommodate anatomy rather than standardizing anatomy."
+## Part 1-1 — Working Length
 
-**Clinical Consequence**: This means endodontics **cannot be truly standardized**, despite textbook presentations suggesting otherwise.
+- Developmental principle: the pulp forms the root, so "where there is root, there is canal". A file that stops short of the root end has missed canal.
+- Several cases are shown in which symptoms or lesions resolved after the working length was advanced by about 1 mm.
+- Electronic apex locator advice: choose a stable device; measure with the largest file that binds apically; accept only a stable reading; take a radiograph with the file in place when the signal is erratic.
+- If the reading is unstable or the file looks short: push-pull a #15 hand file about 1 mm past the estimated apex, then re-measure with a larger binding file.
 
-## Sources of Difficulty Acknowledged
+## Part 1-2 — Access and Locating Canals (molars)
 
-### 1. Anatomical Variation is Inevitable
-- Root canal system highly variable
-- Coronal anatomy ≠ internal anatomy
-- Apical anatomy unpredictable
-- Anatomical variation occurs **within same tooth type**
-- Population variations exist beyond individual variation
+- The crown misleads because enamel has a different origin from the pulp. Orient the cavity to the root axis, not the crown.
+- Target line: MB cusp tip, MB pulp horn, buccal bulge of the mesial root. The MB pulp horn is the highest and most consistent target; do not cross this line mesially.
+- Start with a small outline just inside the MB cusp and enlarge toward the pulp horn, then use the MB canal as the reference for the others.
+- Three burs: chamfer diamond (flat occlusal reduction), a sharp initial-access diamond, and an Endo-Z bur moved lightly on the chamber floor.
+- He makes the access without rubber dam to see the tooth axis, then keeps the dam on until the visit ends.
+- Calcification progresses from crown to root, so following the root centre along its axis usually reaches a patent canal. Check direction with a radiopaque paste and an angled radiograph or cone-beam CT.
+- MB2 typically runs mesiopalatal to MB1.
 
-### 2. Anatomical Variation Cannot Be Overcome
-- Cannot reshape internal anatomy to fit technique
-- Mesiobuccal/distal variation in mandibular molars
-- C-shaped canal systems
-- Dilacerated roots
-- Calcified canals
-- Apical deltas and complex apical anatomy
+## Part 2 — Chemical Cleaning
 
-### 3. Experience Does Not Eliminate Difficulty
-- 13+ years post-training still finds endodontics challenging
-- Extended clinical experience reveals MORE variation, not less
-- Cumulative cases increase awareness of complexity
-- Specialized training manages difficulty but doesn't eliminate it
+- Separate mechanical flushing (debris removal; saline when a needle goes deep) from chemical dissolution (NaOCl acting on pulp remnants and biofilm).
+- Uses only undiluted, high-concentration NaOCl, citing studies in which low concentrations failed against biofilm.
+- Time: 30 minutes minimum, 40 minutes maximum in total after initial shaping, for vital and necrotic teeth alike. This is his empirical figure, adapted from Buchanan's 45 minutes for vital teeth.
+- Cycle: patency filing once or twice, exchange, manual activation, wait 5–10 minutes, repeat. Manual activation uses a controlled-memory NiTi file one or two sizes smaller than the final file, stirred up and down 4–5 times.
+- Safety: 23G needle no deeper than the middle third for NaOCl; pressurised extrusion is what causes severe pain.
+- Calcium hydroxide is an adjunct in infected canals; he suggests at least 1–2 weeks for necrotic teeth.
 
-## Clinical Implication: Realistic Expectations
+## Part 3 (first half) — Obturation
 
-### For Patient Education
-- Honest disclosure: Endodontic difficulty inherent, not operator failure
-- Anatomical factors impact treatment difficulty independent of skill
-- Best possible outcome ≠ guaranteed cure
-- Some cases may be genuinely difficult despite excellent technique
-- Long-term outcome uncertain despite treatment success
+- He regards the canal in patients as closer to an open than a closed system if patency is kept, so vapor lock is less of a barrier than closed laboratory models suggest.
+- Both the root filling and the coronal seal matter: restoration first line, core second, root filling last.
+- The rule "maximum gutta-percha, minimum sealer" comes from soluble zinc oxide-eugenol sealers. With epoxy-resin or silicone sealers he advises enough sealer, with gutta-percha as the carrier that generates hydraulic pressure.
+- Lateral compaction: match spreader and accessory-cone size, insert the cone exactly into the spreader space, stack from apex to crown, do not crush.
+- He stopped using warm vertical compaction after residency because strong pressure can push sealer into spaces that still contain tissue. He states that no technique has been shown superior.
 
-### For Self-Assessment
-- Frustration with difficulty = realistic response, not personal inadequacy
-- Continuing education in anatomy beneficial but doesn't eliminate challenge
-- Specialist referral appropriate for genuinely difficult cases
-- Accepting anatomical limits improves practice satisfaction
+## Limitations
 
-## Matching Treatment to Anatomical Difficulty
+- Newspaper column without systematic search, outcome counts, controls or failure rates; cases are chosen to illustrate points.
+- The 30–40 minute soak, the preference against activation devices and the open-system view are the author's positions.
+- The second half of the obturation article (the author's "VibraTHO" technique) is not in the held file.
 
-### Case Selection Framework
-**Assess anatomical difficulty before committing to treatment**:
+## Related
 
-1. **Estimate from radiographs**:
-   - Straight vs. curved canals
-   - Predictable vs. unusual anatomy
-   - Apparent canal number and configuration
-   - Root morphology (dilaceration, curvature)
-
-2. **Assess operator skill level**:
-   - General practitioner vs. specialist training
-   - Anatomical knowledge and experience
-   - Equipment available (ultrasonic, microscope, CBCT)
-   - Comfort with variation and modification
-
-3. **Treatment decision**:
-   - Routine case → proceed with confidence
-   - Anatomically complex → specialist referral justified
-   - Moderate difficulty → modify technique, accept limitations
-   - High difficulty with poor prognosis → candid discussion about alternatives
-
-### Treatment Protocol Adaptation
-**When anatomical variation encountered**:
-- **Acknowledge it early**: Radiograph reassessment, CBCT if indicated
-- **Modify technique**: Not all cases require standard shaping
-- **Accept limitation**: Incomplete canal system instrumentation acceptable if safety achieved
-- **Document finding**: Record anatomical variation for future reference
-- **Patient communication**: Explain anatomical challenges affecting treatment
-
-## Professional Perspective: The Reality
-
-### Why Endodontics is Genuinely Difficult
-1. **Hidden anatomy**: Internal anatomy not visible until exploration
-2. **Unpredictable variation**: Cannot predict specific variation beforehand
-3. **Anatomical constraints**: Cannot overcome inherent limitations
-4. **No standardization possible**: Individualized approach always required
-5. **Sustained difficulty**: Experience increases competence but not ease
-
-### This Is Normal and Professional
-- Accepting endodontic difficulty = realistic professional maturity
-- Recognition of anatomical constraints = proper risk assessment
-- Willingness to refer = appropriate case selection
-- Honest patient communication = professional integrity
-
-## Practical Clinical Applications
-
-### Continuing Education Focus
-Rather than searching for technique eliminating anatomical challenge:
-- **Study anatomical variation**: Know what variations exist
-- **Develop recognition skills**: Early identification of unusual anatomy
-- **Modify techniques**: Adapt approach for specific anatomy encountered
-- **Know limitations**: Understand what cannot be overcome
-- **Develop referral network**: Colleagues for genuinely difficult cases
-
-### Practice Efficiency
-- **Case assessment**: Realistic difficulty estimation at outset
-- **Case selection**: Accept appropriate cases, refer difficult ones
-- **Time budgeting**: Complex anatomy requires extended appointment time
-- **Outcome expectation**: Anatomical difficulty may limit perfect result
-- **Professional satisfaction**: Appropriate case selection improves practice satisfaction
-
-## Epistemology: Lessons from Experience
-
-### What Extended Experience Teaches
-Not: "I can now successfully treat any endodontic case"  
-Rather: "I now understand why some cases are genuinely difficult"
-
-**Mature perspective**: Anatomical variation is **constraint**, not **challenge to overcome**.
-
-## Integration with Modern Technology
-
-### How Technology Helps (Within Limits)
-- **CBCT**: Reveals anatomical variation before treatment, enables planning
-- **Ultrasonic**: Helps manage calcification and anatomical challenges
-- **Microscopy**: Improves visibility but doesn't change anatomy
-- **Rotary instruments**: Efficient for accessible anatomy but not for all
-
-### Technology Limitations
-- Cannot modify anatomy
-- Cannot make difficult anatomy simple
-- Cannot eliminate inherent variation
-- Cannot overcome anatomical constraints
-- Better tool does not change fundamental difficulty
-
-## Evidence Grade
-**Clinical Perspective from Experienced Practitioner** — Not research data; represents accumulated clinical wisdom and honest professional assessment
-
----
-**Related**: [[endodontics/anatomy/song-2008-cross-sectional-morphology-and-minimum-canal]] | Root canal anatomy | Specialist referral criteria
+- [[endodontics/anatomy/song-2008-cross-sectional-morphology-and-minimum-canal]]
+- [[endodontics/anatomy/shemesh-2017-cshaped-canals-cbct-mandibular-molars]]
