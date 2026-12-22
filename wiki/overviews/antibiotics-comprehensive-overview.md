@@ -126,7 +126,7 @@ Drug selection: amoxicillin first-line (adverse-event rate 21.5/million, fatalit
 - AFSSAPS 2011·EAO 2015·ITI 권고(건강 환자 루틴 예방 불필요)와 일치
 - **Momand 2024와 독립적으로 동일 결론 → 비예방 권고의 재현성 확인**
 
-[확인] Torof 2023 SR+MA: 단일 술전 Amoxicillin 2g이 조기 실패 유의 감소(Momand과 상충 → 방법론 차이).
+[확인] Torof 2023 SR+MA: 항생제(약제·시기 무관)가 임플란트 실패 유의 감소(RR 0.31, NNT 32), 그러나 저자는 일상적 투여를 권하지 않고 2 g 용량 근거도 불충분하다고 결론(Momand과는 포함 기준 차이로 상충).
 
 **엔드포인트가 다른 두 Cochrane 수준 분석 — 겉으론 모순, 실제론 상보적.** Esposito 2026 Cochrane pub5(15편 RCT, 2,874명; 5번째 개정판)는 예방 항생제(단일 술전 Amoxicillin 2g)가 **전체 임플란트 실패(any-time failure)** + 보철 실패 + 술후 감염을 중등도 확신으로 유의하게 줄인다고 보고(RR 0.34, NNT=19). 반면 Momand 2024(7편, 위약대조 이중맹검 RCT)는 **조기 임플란트 실패(early implant failure; 기능 개시 이전 또는 직후)** 에 대해 NNT 143으로 불필요하다는 결론이다. 두 논문의 엔드포인트가 다르므로 진짜 모순이 아니다:
 
