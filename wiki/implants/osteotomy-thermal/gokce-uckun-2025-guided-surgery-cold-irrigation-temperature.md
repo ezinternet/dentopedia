@@ -14,8 +14,6 @@ tags: [guided-surgery, surgical-guide, cold-irrigation, irrigation-temperature, 
 relations:
   - type: extends
     target: tur-2025-scais-cip-guided-conventional-drill-diameter-heat
-  - type: related
-    target: gokce-uckun-2024-guided-surgery-temperature-review
 ---
 
 ## Three-line Summary
