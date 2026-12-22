@@ -12,6 +12,7 @@ source: synthesis
 source_wiki:
   - wiki/implants/isq/balshi-2005-rfa-immediately-loaded-maxillary-mandibular.md
   - wiki/implants/isq/kim-2013-implant-stability-retrospective-rfa-isq.md
+  - wiki/occlusion/romanos-2003-bone-implant-interface-loading-conditions-monkey.md
 ---
 
 ## 한국어 핵심요약
@@ -310,6 +311,12 @@ T0(식립) 63.8 → T2(3mo) 73.5 → T3(6mo) 74.65 [BBM 이식]
 **ISQ를 절대 단독으로 결정에 사용하지 말 것.** IT, 골질, 표면처리, 시점을 함께 평가.
 
 ---
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[occlusion/romanos-2003-bone-implant-interface-loading-conditions-monkey]] [animal] — monkey study (48 mandibular implants, 3 months): immediately loaded and delayed-loaded implants had higher bone contact than unloaded ones and did not differ from each other. It supports the biology of loading a stable implant and does not set an ISQ value.
 
 ## Related Papers (added 2026-06-18)
 
