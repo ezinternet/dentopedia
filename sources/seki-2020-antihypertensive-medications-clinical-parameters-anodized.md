@@ -27,7 +27,7 @@ Retrospective cohort (n=77 TiUnite anodized implants/35 patients, mean 84.8 mont
 
 Peri-implantitis significantly higher in AHT group (26.5% vs 4.7% implant-level, OR 7.38; multivariate OR 12.90; p significant); mean probing pocket depth (PPD) higher (3.8 vs 3.0 mm); no implant loss in either group at 7 years.
 
-Antihypertensive medications appear to protect implant survival while simultaneously elevating peri-implantitis risk — likely via CCB-induced gingival hyperplasia or immune modulation; demonstrates that survival and success are independent endpoints and cannot be conflated in AHT patients.
+Antihypertensive use was associated with more peri-implantitis at implant level (not significant at patient level); no implant was lost in either group, so survival effects cannot be judged — likely via CCB-induced gingival hyperplasia or immune modulation; demonstrates that survival and success are independent endpoints and cannot be conflated in AHT patients.
 
 ## 세줄요약
 
@@ -35,7 +35,7 @@ Antihypertensive medications appear to protect implant survival while simultaneo
 
 치주임플란트염 임플란트 수준 26.5% vs 4.7% (OR 7.38; 다변량 OR 12.90), 평균 PPD 3.8 vs 3.0 mm; 양군 모두 7년간 임플란트 손실 없음.
 
-항고혈압약이 생존은 보호하면서 치주임플란트염 위험은 높이는 역설적 분리 현상 — CCB 유발 치은비대 또는 면역조절 가능성; 고혈압 환자 임플란트 평가에서 생존율·성공률을 구분해야 함을 시사.
+항고혈압약 복용은 임플란트 수준의 임플란트 주위염 증가와 연관(환자 수준은 유의차 없음); 손실이 없어 생존 효과는 판단 불가 — CCB 유발 치은비대 또는 면역조절 가능성; 고혈압 환자 임플란트 평가에서 생존율·성공률을 구분해야 함을 시사.
 
 ## 1. Document Information
 - Journal: International Journal of Implant Dentistry, 2020
@@ -50,7 +50,7 @@ Antihypertensive medications appear to protect implant survival while simultaneo
 - 7년 장기 추적으로 생존은 100%지만 성공은 저하됨을 논증
 - 다변량 분석에서 항고혈압약 복용력만 유의한 독립 위험인자(OR=12.90)
 - CCB 유발 치은비대 → 임플란트 주위 적용 가능성 제기
-- 항고혈압약 = 생존 보호 + 치주건강 악화라는 역설적 분리 신호
+- 항고혈압약 복용과 임플란트 주위 조직 지표 악화의 연관; 생존 효과는 이 자료로 판단 불가
 
 ## 3. Methodology and Architecture
 - **Study design**: Retrospective cohort, single periodontist (K.S.)
