@@ -13,11 +13,6 @@ date: 2026-11-14
 tags: [zirconia, Y-TZP, polishing, heat-generation, pulp-damage, occlusal-adjustment, chairside, intraoral-finishing, SEM, CAD-CAM]
 text_path: /Users/oracleneo/llm-wiki/papers/liu-2023-the-impact-of-different-polishing.txt
 text_filename: liu-2023-the-impact-of-different-polishing.txt
-relations:
-  - target: dental-materials/zirconia/tachibana-2021-polishing-zirconia-antagonist-wear
-    type: related
-  - target: dental-materials/zirconia/alfrisany-2019-occlusal-adjustments-zirconia-enamel-wear
-    type: related
 ---
 
 ## Three-line Summary
