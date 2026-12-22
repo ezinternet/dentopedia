@@ -10,54 +10,69 @@ evidence_level: retrospective
 pdf_path: /Users/oracleneo/llm-wiki/papers/tobias-2024-amalgam-composite-survival-big-data.pdf
 pdf_filename: tobias-2024-amalgam-composite-survival-big-data.pdf
 source_collection: external
-tags: [amalgam, composite-resin, survival-rate, big-data, real-world, maccabi, multi-surface, single-surface, failure-rate, cox-regression]
+tags: [amalgam, composite-resin, survival-rate, big-data, real-world, maccabi, failure-rate, odds-ratio, number-of-surfaces]
 relations:
   - type: contradicts
     target: al-sulimman-2025-composite-amalgam-failure-risk-sr-ma
 ---
 
+> [!warning] Correction (2026-12-22)
+> Until this date the page stated the opposite direction (amalgam 3.5% vs composite 4.5% per year, HR 1.29, single-surface not different). None of those figures appear in the paper. The page was rewritten from the full text.
+
 ## Three-line Summary
-Retrospective cohort using electronic records from 58 Israeli Maccabi clinics (>650,000 patients, ~260,905 with restorations, 2014–2021), comparing amalgam and composite resin survival by Kaplan-Meier and Cox regression adjusted for age, sex, surface number, tooth type, and operator.
 
-Annual failure rate: amalgam 3.5% vs composite 4.5% (HR 1.29, p<0.001), driven by multi-surface composite restorations; single-surface restorations showed no significant difference between materials.
+Retrospective cohort from 58 Maccabi-Dent clinics in Israel (260,905 patients treated 2014–2021): 668,952 first restorations on premolars and molars, 113,281 amalgam and 555,671 composite; failure = re-restoration, root canal treatment, or extraction on the same tooth.
 
-In the era of Minamata Convention mercury restrictions, multi-surface composite carries measurably higher real-world failure risk than amalgam, while single-surface composites are comparable in longevity.
+Composite failed less often than amalgam (11.87% vs 17.38%; odds ratio for amalgam 1.255, 95% CI 1.231–1.279), and the direction held in every subset: 1 surface (OR 1.50), 2–3 surfaces (OR 1.80), and 4–5 surfaces (OR 1.18).
+
+The authors find no evidence that amalgam is superior; material choice was not randomized and amalgam placements were concentrated in earlier years, so within-year gaps (about 1–2 points) are much smaller than the crude 5.5-point gap.
 
 ## 세줄요약
-이스라엘 Maccabi 58개 클리닉의 전자 건강 기록(환자 65만 명 이상, 약 26만 905명 수복물 보유, 2014–2021)을 이용한 후향적 코호트로, 나이·성별·면 수·치아 유형·술자 보정 Cox 회귀분석 시행.
 
-연간 실패율: 아말감(Amalgam) 3.5% vs 복합레진(Composite Resin) 4.5%(HR 1.29, p<0.001) — 다면(Multi-surface) 복합레진이 주요 원인; 단면(Single-surface) 수복물은 재료 간 유의한 차이 없음.
+이스라엘 Maccabi-Dent 58개 치과의 후향적 코호트(2014–2021년 치료 환자 260,905명): 소구치·대구치 첫 수복 668,952개(아말감 113,281, 복합레진 555,671); 실패 = 같은 치아의 재수복·근관치료·발치.
 
-미나마타 협약(Minamata Convention) 수은 규제 시대에 다면 복합레진은 실세계에서 아말감보다 유의하게 높은 실패 위험을 보이나, 단면 수복물에서는 두 재료의 수명이 동등.
+복합레진 (Composite Resin)의 실패가 아말감 (Amalgam)보다 적었다(11.87% vs 17.38%; 아말감의 오즈비 (Odds Ratio, OR) 1.255, 95% CI 1.231–1.279). 1면(OR 1.50)·2–3면(OR 1.80)·4–5면(OR 1.18) 모두 같은 방향.
+
+저자 결론은 "아말감 우월 근거 없음". 재료 선택이 무작위가 아니고 아말감이 이른 연도에 몰려 있어, 같은 연도끼리의 차이(약 1–2%p)는 전체 차이 5.5%p보다 훨씬 작다.
 
 ## Summary
-Largest real-world dataset comparing amalgam and composite resin restoration survival. Retrospective cohort using electronic health records from 58 dental clinics (440 dental units) in the Maccabi Healthcare Fund (Israel), 2014–2021. Primary outcome: restoration failure defined as replacement, root canal treatment, or extraction within follow-up. Kaplan-Meier survival analysis and Cox proportional hazards regression with adjustment for age, sex, number of surfaces, tooth type, and operator.
 
-Annual failure rate: amalgam 3.5% vs composite 4.5% (HR 1.29, p<0.001). Single-surface restorations showed no significant difference between materials. Multi-surface composite restorations had significantly higher failure rates than amalgam equivalents.
+This real-world cohort compared the survival of first amalgam and composite restorations in posterior teeth using the electronic records of a large Israeli health fund. Composite restorations had a lower failure rate than amalgam overall, in both jaws, in premolars and molars, and at every restoration size. The advantage was smallest for 4–5 surface restorations (17.86% vs 18.51%). The authors conclude that there is no clinical reason to prefer amalgam and support the Minamata recommendations. Because the design is observational, the result shows that composite was not inferior in routine care; it does not prove a material effect.
 
 ## Key Contributions
-- Largest real-world dataset on amalgam vs composite survival (>650,000 patients; ~260,905 restored patients over 2014–2021)
-- Composite HR 1.29 overall (p<0.001), driven by multi-surface restorations
-- Single-surface: no significant material difference — key clinical take-away
-- Provides evidence in the context of Minamata Convention mercury restrictions
+
+- Largest dataset held in this wiki on amalgam vs composite (668,952 first restorations).
+- Lower composite failure at every restoration size, with near-equality at 4–5 surfaces.
+- Failure defined by any further treatment, not by clinical examination.
 
 ## Methodology
-- **Design**: Retrospective cohort; electronic health records
-- **n**: >650,000 patients; ~260,905 with restorations placed 2014–2021
-- **Setting**: 58 clinics, 440 dental units, Maccabi Healthcare Fund, Israel
-- **Failure definition**: Restoration replacement, RCT, or extraction
-- **Analysis**: Kaplan-Meier + Cox regression; confounders: age, sex, surface number, tooth type, operator
+
+- **Design**: retrospective cohort, 58 clinics with 440 dental units, 2014–2021
+- **Failure**: re-restoration, root canal treatment, or extraction of the same tooth
+- **Analysis**: odds ratios with 95% CI, overall and by jaw, tooth type, and number of surfaces
 
 ## Results
 
-| Material | Annual Failure Rate | HR vs Amalgam | p |
+| Subset | Failure, amalgam | Failure, composite | OR for amalgam failure (95% CI) |
 |---|---|---|---|
-| Amalgam | 3.5% | reference | — |
-| Composite | 4.5% | 1.29 | <0.001 |
-| Single-surface | NS | — | — |
-| Multi-surface composite | Significantly higher | — | <0.001 |
+| All years | 17.38% (19,692/113,281) | 11.87% (65,943/555,671) | 1.255 (1.231–1.279) |
+| 1 surface | 14.01% | 10.75% | 1.500 (1.404–1.601) |
+| 2–3 surfaces | 17.54% | 12.07% | 1.804 (1.759–1.850) |
+| 4–5 surfaces | 18.51% | 17.86% | 1.182 (1.071–1.306) |
+| Placed 2014 | 23.25% | 22.50% | — |
+| Placed 2018 | 13.70% | 12.39% | — |
+| Placed 2021 | 2.81% | 1.93% | — |
+
+- Second treatment after amalgam: re-restoration 11.87%, root canal 4.64%, extraction 0.88%. After composite: 9.17%, 2.31%, 0.39%.
+- The abstract prints the crude rates as 17.49% and 11.98%; the Results text and Table 2 give 17.38% and 11.86–11.87%.
+
+## Limitations
+
+- Retrospective administrative data; material choice was not randomized (selection bias acknowledged by the authors).
+- The reason for the second treatment was not examined, so failure modes (caries, fracture) are unknown.
+- Calendar-year mix: 2014 placements had the longest observation and the largest amalgam share, which inflates the crude gap (reading of Table 2, not an author statement).
 
 ## Related Papers
-- [[dental-materials/al-sulimman-2025-composite-amalgam-failure-risk-sr-ma]] — SR+MA; no significant RR difference (RR 0.96); contradicts real-world HR gap
-- [[dental-materials/bhagwat-2025-amalgam-composite-posterior-longevity-sr]] — SR; amalgam 16yr vs composite 11yr median survival
-- [[dental-materials/zirconia/aswal-2023-cadcam-zirconia-lithium-disilicate-crowns-sr-ma]] — CAD/CAM vs conventional SR+MA
+
+- [[dental-materials/al-sulimman-2025-composite-amalgam-failure-risk-sr-ma]] — SR+MA with no significant difference (RR 0.96); this cohort instead favors composite
+- [[dental-materials/bhagwat-2025-amalgam-composite-posterior-longevity-sr]] — qualitative SR reporting longer historical survival for amalgam; opposite direction to this cohort
