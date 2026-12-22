@@ -56,7 +56,7 @@ The signal is narrow but real: OPC was a **statistically significant risk indica
 - **PICO**: adults ≥18 with implant-supported fixed prostheses; intervention = OPC (implant–tooth or two adjacent non-splinted implants); comparison = closed proximal contact (CPC); outcomes = MBL change (primary), PPD change, peri-implant mucositis/peri-implantitis incidence; non-randomized observational; implants in function ≥1 yr.
 - Databases CENTRAL, MEDLINE, EMBASE, ClinicalTrials.gov to 8 July 2025; PRISMA + Cochrane; duplicate screening/extraction.
 - Contact status assessed by **dental floss** (closed = resistance; open = none). RevMan 5.3 random-effects; MD (continuous) / RR (dichotomous); ROBINS-I V2; GRADE; leave-one-out sensitivity. Statistical unit = implant. Publication bias not formally assessed (<10 studies).
-- French et al. contributed the largest sample (~5054 implants); Latimer drove the disease-incidence outcomes.
+- French et al. contributed the largest sample (4,325 implants analysed); Latimer drove the disease-incidence outcomes.
 
 ## Results
 
