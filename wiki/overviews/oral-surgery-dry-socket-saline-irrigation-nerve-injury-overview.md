@@ -176,7 +176,7 @@ After tumour resection and neck dissection for oral cavity squamous cell carcino
 
 ### Key Clinical Points
 
-- **Mechanism is purely mechanical**: isotonic normal saline has no cytotoxic effect — the reduction is achieved through physical dilution and removal of exfoliated cells, confirming that 500–1,500 mL saline is sufficient without adding antiseptics or chemotherapy agents.
+- **Mechanism is purely mechanical**: isotonic normal saline has no cytotoxic effect — the reduction is achieved through physical dilution and removal of exfoliated cells, though no comparison with antiseptic or chemotherapy irrigation was made and recurrence was not measured.
 - **PNI patients warrant more thorough irrigation**: the only predictor of post-wash residual contamination, implying more aggressive local spread. Although no volume threshold by PNI status was tested, clinicians should be attentive to thoroughness of irrigation in PNI-positive cases.
 - **Comparison with published head/neck series**: contamination percentages in other series ranged 7.5–26% malignant and 13–19% suspicious — the present pre-wash 55% combined positivity is consistent with that range, and post-wash 7.6% matches lower-bound benchmarks (chi²=3.35, p=0.764 for equivalence with existing literature).
 - **Study limitation**: single Indian tertiary center; no immunohistochemical staining (cell block cytology ~85–90% accuracy); no follow-up data on implantation metastasis rates as an endpoint.
