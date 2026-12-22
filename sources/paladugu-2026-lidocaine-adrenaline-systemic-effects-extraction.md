@@ -18,7 +18,7 @@ Prospective RCT (n=110, 5 months, India, 2025) comparing 2% lidocaine + 1:80,000
 
 Adrenaline-containing group showed significantly higher systolic BP (+12.69%), diastolic BP (+10.60%), blood glucose (+14.63%) and pulse rate (+15.84%) at post-extraction vs plain lidocaine (all p<0.001); adrenaline was the dominant predictor for all parameters in multiple regression.
 
-These quantified haemodynamic and glycaemic effects provide risk calibration data for lidocaine-adrenaline use in hypertensive or diabetic patients undergoing extraction.
+These quantified haemodynamic and glycaemic effects provide risk calibration data for lidocaine-adrenaline use in hypertensive or diabetic patients undergoing extraction (extrapolated: the trial enrolled ASA I–II patients only).
 
 ## 세줄요약
 
@@ -26,7 +26,7 @@ These quantified haemodynamic and glycaemic effects provide risk calibration dat
 
 아드레날린 함유 군에서 발치 후 수축기 혈압(+12.69%)·이완기 혈압(+10.60%)·혈당(+14.63%)·맥박수(+15.84%)가 모두 유의하게 높았다(p<0.001); 다중 회귀에서 아드레날린이 모든 지표의 지배적 예측인자.
 
-이 정량화된 혈역학적·혈당 효과는 발치 시 고혈압·당뇨 환자에서 리도카인-아드레날린 사용의 위험 보정 데이터를 제공한다.
+이 정량화된 혈역학적·혈당 효과는 발치 시 고혈압·당뇨 환자에서 리도카인-아드레날린 사용의 위험 보정 데이터를 제공한다(단, 대상은 ASA I–II만이라 외삽).
 
 ## Why Ingested
 
@@ -57,7 +57,7 @@ Both groups were comparable at baseline (age, gender, BMI, fasting glucose).
 
 - Adrenaline-containing lidocaine causes significant transient elevations in BP, HR, and blood glucose
 - Plain lidocaine: minimal systemic impact (within 1.85–4.19% change from baseline)
-- Special caution warranted for: hypertensive patients, diabetics, elderly, cardiovascular disease
+- Special caution warranted for: hypertensive patients, diabetics, elderly, cardiovascular disease (extrapolation; only ASA I–II enrolled)
 - Magnitude of change: ~11-12 mmHg SBP, ~7 mmHg DBP, ~14 mg/dL glucose, ~10 bpm HR
 - Changes are transient but require monitoring in medically compromised patients
 - In healthy adults, changes are generally safe; careful monitoring is standard protocol
