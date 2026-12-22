@@ -20,8 +20,6 @@ relations:
     target: implants/survival/hamade-2024-hypertension-dental-implants-sr-ma
   - type: reinforces
     target: drug/systemic-disease/masri-2024-early-implant-failure-antihypertensive-medications
-  - type: counterpoint
-    target: drug/systemic-disease/liu-2024-perioperative-hypertension-implant-bone-augmentation
 ---
 
 ## Three-line Summary
@@ -144,3 +142,7 @@ Omnibus test: oral hygiene and detrimental habits did NOT show statistically sig
 - **SSRI/mixed antidepressant use warrants heightened monitoring** — 12% failure rate vs 5% control
 - **Pre-treatment counseling**: document medication class, not just presence of hypertension; compliance with AHT medications predicts better outcomes (see [[masri-2024-early-implant-failure-antihypertensive-medications]])
 - Consistent with [[hamade-2024-hypertension-dental-implants-sr-ma]] which found no significant overall failure increase from hypertension — the medication effect may be the driving variable
+
+## Related Papers
+
+- [[drug/systemic-disease/liu-2024-perioperative-hypertension-implant-bone-augmentation]]
