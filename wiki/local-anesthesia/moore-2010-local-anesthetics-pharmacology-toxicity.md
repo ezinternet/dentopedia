@@ -23,13 +23,6 @@ tags:
   - lipid-solubility
   - vasoconstrictor
   - maximum-dose
-relations:
-  - type: companion-to
-    target: nendumba-2025-intravenous-lipid-emulsions-drug-toxicities-review
-  - type: companion-to
-    target: saraghi-2015-local-anesthetic-calculations-pediatric-last
-  - type: companion-to
-    target: gazal-2026-local-anesthetic-medically-compromised-review
 ---
 
 ## Three-line Summary
