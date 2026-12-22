@@ -149,7 +149,7 @@ LLM-Wiki `immediate-implant/` 24편 합성. SR+MA 4편 · SR 2편 · RCT 4편 ·
 
 | Confidence | 출처 | 결론 |
 |---|---|---|
-| **sr+ma** | [[immediate-implant/esthetic-soft-tissue/pitman-2022-immediate-implant-provisionalization-sr-ma]] | 임시치관 vs 비장착: **생존 동등, 임시치관군 연조직 안정성 유리** |
+| **sr+ma** | [[immediate-implant/esthetic-soft-tissue/pitman-2022-immediate-implant-provisionalization-sr-ma]] | 임시치관 vs 비장착: **생존 유의차 없음, 순측 중앙 퇴축 0.87 mm 적음(온전한 발치와, GRADE 낮음); 유두 차이 없음** |
 | **prospective(n=35, 1yr)** | [[immediate-implant/esthetic-soft-tissue/kan-2003-immediate-placement-provisionalization-anterior]] | 상악 전치 즉시 임시치관: 100% 생존, MBL −0.26mm, 퇴축 −0.55mm, 환자 만족 100% |
 | **sr** | [[immediate-implant/loading-protocol/wittneben-2023-immediate-implant-loaded-single-crown-sr]] | 5년 생존 97.1%, MBL −0.32mm, PES 7.2 |
 | **sr+ma** | [[immediate-implant/esthetic-soft-tissue/gaddale-2024-immediate-implant-loading-esthetic-tissue-sr-ma]] | 심미부 즉시식립+즉시부하: 생존 95.1–98.9%, 1년 MBL −0.30mm |
@@ -248,7 +248,7 @@ LLM-Wiki `immediate-implant/` 24편 합성. SR+MA 4편 · SR 2편 · RCT 4편 ·
 |---|---|---|---|
 | 적응증 핵심 위험 3대 | 협측벽 ≤1mm·임플란트 협측 위치·얇은 생체형 (Chen 2009 ITI) | CBCT 사전 평가 필수 (Chappuis 2017) | 두꺼운 협측벽 정량 cutoff |
 | 협측 gap 충전 | gap ≥3mm 이식 시 흡수 유의 감소 (Sanz 2017 RCT) | 자가골 vs 이종골 동등 (Stagnaro 2022 RCT) | gap <2mm 결정 |
-| 즉시 임시치관 | 연조직 안정성 유리, 생존 동등 (Pitman 2022 SR+MA) | 환자 만족 100% (Kan 2003) | 비기능부하 기준 정량화 |
+| 즉시 임시치관 | 순측 중앙 퇴축 0.87 mm 적음, 생존 유의차 없음 (Pitman 2022 SR+MA) | 환자 만족 100% (Kan 2003) | 비기능부하 기준 정량화 |
 | 연조직 이식 | 복합 이식 PES 최고 (Rondone 2024 SR+MA) | CTG·콜라겐 매트릭스 동등 미확정 | 재료 비교 RCT |
 | 소켓 실드 | 협측 골 −0.5mm 우위 but 합병증 9.5–17% (Gharpure 2022, Ogawa 2022) | 장기 예측성 불명확 | 임상 표준화 |
 | 부하 결정 | IT ≥35 Ncm + ISQ ≥70 (Wittneben 2023 SR); IT 우선 (Bavetta 2019) | 발치와 ISQ 인공 저하; IL≈NIL 생존·MBL (Rismanchian 2025 umbrella — 식립시기 혼합·narrative) | 발치와 전용 안정성 지표; Type-1 한정 IL vs NIL 심미 비교 |
