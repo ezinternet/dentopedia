@@ -1,0 +1,49 @@
+{
+  "overview": "immediate-implant-esthetic-soft-tissue-overview",
+  "date": "2026-12-23",
+  "title": "즉시식립 심미·연조직 — 리콜",
+  "source_wiki": [
+    "wiki/overviews/immediate-implant-esthetic-soft-tissue-overview.md"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "q": "발치 전 협측골벽 두께가 1 mm 이하일 때 8주 후 예상되는 수직 골소실(중앙값)은?",
+      "opts": [
+        "약 1.1 mm",
+        "약 3 mm",
+        "약 7.5 mm",
+        "거의 없음"
+      ],
+      "ans": 2,
+      "rat": "Chappuis 2013: 얇은 벽 7.5 mm vs 두꺼운 벽 1.1 mm. 발치 후 연조직이 두꺼워져 이 소실을 가리므로, 잇몸 윤곽이 좋아 보여도 골이 있다고 판단하지 않는다.",
+      "cite": "overviews/immediate-implant-esthetic-soft-tissue-overview"
+    },
+    {
+      "id": "q2",
+      "q": "식립 시기(즉시·조기·지연)가 정중협측 퇴축과 PES에 미치는 영향은?",
+      "opts": [
+        "기다릴수록 유의하게 좋아진다",
+        "1·2·10년 모두 유의차 없음",
+        "즉시식립이 유의하게 우수",
+        "조기식립만 나쁘다"
+      ],
+      "ans": 1,
+      "rat": "Francisco 2021(18 RCT SR+MA): 유의차 없음. \"더 기다리면 연조직이 좋아진다\"는 통념은 지지되지 않는다. 결과를 가르는 것은 협측골, 생체형, 임플란트의 협설 위치다.",
+      "cite": "overviews/immediate-implant-esthetic-soft-tissue-overview"
+    },
+    {
+      "id": "q3",
+      "q": "즉시식립에서 결합조직이식(CTG)이 줄이는 정중협측 퇴축의 크기는?",
+      "opts": [
+        "약 0.41 mm",
+        "약 2 mm",
+        "약 3 mm",
+        "줄이지 못한다"
+      ],
+      "ans": 0,
+      "rat": "Seyssens 2021: 0.41 mm 감소(95% CI 0.21–0.61). 협측 숄더 위치는 구개측 대비 퇴축이 약 3배(1.8 vs 0.6 mm, Evans 2008)이므로 이식보다 위치가 먼저다.",
+      "cite": "overviews/immediate-implant-esthetic-soft-tissue-overview"
+    }
+  ]
+}
