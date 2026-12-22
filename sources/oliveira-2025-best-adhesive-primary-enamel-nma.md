@@ -19,19 +19,19 @@ PubMed full-text surveillance (레진접착) — 기존 enamel 접착 근거는 
 
 ## Three-line Summary
 
-Bayesian network meta-analysis (14 in vitro studies, primary tooth enamel bond strength): 3-step etch-and-rinse ranked best (highest SUCRA);
+Systematic review and Bayesian network meta-analysis (14 in vitro studies, 35 adhesive systems, 2001–2024) specifically on primary (deciduous) tooth enamel bond strength — the first NMA for this population; all studies were rated low risk of bias (QUIN tool).
 
-two-bottle universal adhesive WITH phosphoric acid etching was statistically equivalent to it;
+3-step etch-and-rinse ranked highest by SUCRA; a two-bottle universal adhesive with prior phosphoric acid etching did not differ significantly from it; within the same step count, self-etch ≈ etch-and-rinse — 1-step self-etch without phosphoric acid ranked last.
 
-within the same number of steps, self-etch ≈ etch-and-rinse — suggesting clinical steps can be reduced for deciduous enamel.
+Clinical simplification appears feasible for deciduous enamel, but all data are 24 h in vitro bond strength without aging, so this is not a direct clinical recommendation; the aprismatic layer of primary enamel limits generalizability from permanent-tooth evidence.
 
 ## 세줄요약
 
-베이지안 네트워크 메타분석 (in vitro 14편, 유치 법랑질 결합강도): 3단계 etch-and-rinse가 SUCRA 1위였고, 인산 산부식을 동반한 2병형 universal adhesive는 그와 통계적으로 동등했으며, 같은 단계 수에서는 self-etch ≈ etch-and-rinse — 유치 법랑질에서는 임상 단계 축소 여지가 있음을 시사.
+첫 번째 유치 법랑질 특이적 체계적 문헌고찰 + 베이지안 네트워크 메타분석 (in vitro 14편, 35종 접착 시스템, 2001–2024년): 모든 연구가 QUIN 도구로 낮은 비뚤림 위험으로 평가됨.
 
-(incomplete)
+SUCRA 순위: 3단계 etch-and-rinse 1위, 인산 산부식 동반 2병형 universal adhesive가 유의차 없음, 동일 단계수 내에서 self-etch ≈ etch-and-rinse, 1단계 self-etch(산부식 없음)가 최하위.
 
-(incomplete)
+유치 법랑질에서 임상 단계 축소(의자 시간 감소, 소아 순응도 개선)가 가능해 보이나, 모든 근거가 24시간 in vitro 결합강도(노화 없음)이므로 직접적 임상 권고는 불가; 무주상층(aprismatic layer) 등 유치 고유 특성이 성인 근거의 직접 외삽을 제한함.
 
 ## 1. Document Information
 
@@ -58,7 +58,7 @@ within the same number of steps, self-etch ≈ etch-and-rinse — suggesting cli
 
 ## 4. Key Results and Benchmarks
 
-- vs reference (3_Step_ER): **only 2-bottle universal + phosphoric acid etch (2b_Univ_PAE) was statistically equivalent**; all other systems inferior.
+- vs reference (3_Step_ER): **only 2-bottle universal + phosphoric acid etch (2b_Univ_PAE) was not significantly different**; all other systems inferior.
 - All pairwise: 3_Step_ER superior to 2_Step_SE_noPAE, 2_Step_ER, 2b_Univ_noPAE, 1b_Univ_noPAE, 1b_Univ_PAE, 1_Step_SE_noPAE. 2_Step_ER and 2b_Univ_PAE also beat 1_Step_SE_noPAE.
 - **SUCRA**: 3_Step_ER best; **1-step self-etch without PAE worst**.
 - Within the same number of steps, self-etch ≈ etch-and-rinse (no significant difference).
