@@ -21,10 +21,6 @@ tags:
   - retention
   - split-mouth-rct
   - 60-month
-relations:
-  - target: resin-bonding/omoto-2025-nccl-adhesion-strategies-4year-rct
-    type: related_study
-    note: "Both are long-term NCCLs RCTs; Omoto focuses on adhesion strategies, this study on material type under bruxism"
 ---
 
 ## 한국어 핵심요약
@@ -104,3 +100,5 @@ TWI (parafunctional load severity) significantly predicted CR retention failure 
 ## Links
 
 - [[sources/koc-vural-2024-glass-hybrid-composite-bruxist-nccl-60m]]
+- [[resin-bonding/omoto-2025-nccl-adhesion-strategies-4year-rct]] — Both are long-term NCCLs RCTs; Omoto focuses on adhesion strategies, this study on material type under bruxism
+
