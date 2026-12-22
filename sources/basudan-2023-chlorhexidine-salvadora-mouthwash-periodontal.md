@@ -19,19 +19,19 @@ text_filename: basudan-2023-chlorhexidine-salvadora-mouthwash-periodontal.txt
 
 ## Three-line Summary
 
-Single-blind parallel-arm RCT (n=191; smokers with periodontitis, non-smokers with periodontitis, non-smokers with healthy periodontium; 6-week follow-up; India) comparing 0.12% CHX vs Salvadora persica mouthwash (SPM) vs distilled water as NSPT adjuncts.
+Single-blind parallel-arm RCT (n=191; India; 6 weeks twice daily) comparing 0.12% CHX, Salvadora persica (miswak/SPM), and distilled water (control) as NSPT adjuncts across three groups (smokers with periodontal inflammation, non-smokers with periodontal inflammation, non-smokers with a healthy periodontium; the authors state that no participant had periodontitis).
 
-Both CHX and SPM equally reduced PI, GI, and PD vs control in non-smoking periodontitis patients (p<0.01), with no significant intergroup difference; CHX was significantly superior to SPM for reducing oral Candida carriage in non-smokers (p<0.01); smokers showed no significant benefit from either mouthwash on Candida reduction.
+In non-smokers with periodontal inflammation, CHX and SPM both reduced PI, GI, and PD (p<0.01 vs control) with no significant difference between them; CHX was superior for oral Candida reduction (p<0.01 vs SPM); in smokers, neither mouthwash reduced Candida carriage.
 
-CHX and miswak are equivalent anti-inflammatory adjuncts post-NSPT in non-smokers, but CHX retains a meaningful antifungal advantage; smoking abolishes the antifungal benefit of both mouthwashes, warranting targeted cessation counseling.
+For gingival inflammation without periodontitis, miswak is a reasonable alternative to CHX (no difference detected; not an equivalence trial), but CHX remains necessary when antifungal efficacy is required; smokers should not expect antifungal benefit from either rinse.
 
 ## 세줄요약
 
-단일맹검 평행군 RCT(191명; 흡연 치주염·비흡연 치주염·비흡연 건강 치주 각 군; 6주; 인도) — NSPT 보조로 0.12% CHX vs Salvadora persica 가글(SPM) vs 증류수 비교.
+단순맹검 RCT(191명, 인도, 6주) — 0.12% CHX·Salvadora persica(miswak) 가글·대조(증류수) 3군으로 NSPT 보조 효과 및 흡연 상태별 항진균 효과 비교.
 
-비흡연 치주염군에서 CHX·SPM 모두 PI·GI·PD를 대조군 대비 유의하게 감소(p<0.01)했으며 군간 차이 없음; CHX는 비흡연자에서 구강 칸디다 감소에 SPM보다 유의하게 우월(p<0.01); 흡연자는 어떤 가글에서도 칸디다 감소 효과 없음.
+비흡연 치주염증증군(치주염 환자는 없음)에서 CHX와 miswak 가글 모두 PI·GI·PD를 대조군보다 줄였고 둘 사이 유의차 없음; CHX는 구강 Candida 억제에서 miswak보다 우월(p<0.01); 흡연자에서는 어떤 가글도 Candida 감소 없음.
 
-CHX와 miswak는 비흡연자에서 NSPT 후 항염 효과 동등하나 CHX는 항진균 이점이 유의하게 크며, 흡연이 두 가글 모두의 항진균 효과를 상쇄하므로 흡연 환자에게는 금연 상담이 병행되어야 한다.
+치은 염증 조절 목적으로는 허브 가글(miswak)을 CHX 대안으로 고려할 수 있으나(동등성 시험은 아님), 항진균 효과가 필요한 경우 CHX가 선택; 흡연자에게는 가글의 항진균 기대치를 재설정해야 함.
 
 ## 1. Document Information
 
@@ -44,7 +44,7 @@ CHX와 miswak는 비흡연자에서 NSPT 후 항염 효과 동등하나 CHX는 �
 
 ## 2. Key Contributions
 
-1. **0.12% CHX 치주 항염 효과**: NSPT 후 비흡연 치주염군에서 PI, GI, PD 유의하게 감소 (p<0.01) vs 대조군(증류수)
+1. **0.12% CHX 치주 항염 효과**: NSPT 후 비흡연 치주염증군에서 PI, GI, PD 유의하게 감소 (p<0.01) vs 대조군(증류수)
 2. **CHX = SPM (항염 측면)**: 0.12% CHX와 miswak 가글 간 치주 파라미터 차이 없음
 3. **항진균 — CHX 우월**: 비흡연자에서 Candida albicans 감소에 CHX가 SPM보다 유의하게 우수 (p<0.01)
 4. **흡연자 — 효과 없음**: 흡연자는 어떤 가글 처방에도 Candida 감소 없음 — 흡연이 항진균 효과를 상쇄
@@ -63,18 +63,18 @@ CHX와 miswak는 비흡연자에서 NSPT 후 항염 효과 동등하나 CHX는 �
 
 ## 4. Key Results and Benchmarks
 
-**치주 파라미터 (비흡연 치주염군, 6주)**:
+**치주 파라미터 (비흡연 치주염증군, 6주)**:
 - PI, GI, PD: CHX·SPM 모두 ddH₂O 대비 유의하게 감소 (p<0.01)
 - CHX vs SPM: 치주 파라미터 차이 없음
 
 **Candida (6주 follow-up)**:
-- 비흡연자: CHX > SPM > ddH₂O for Candida reduction (p<0.01)
+- 비흡연자: CHX가 SPM·ddH₂O보다 Candida 보유 낮음 (p<0.01); SPM과 ddH₂O 간 차이 없음
 - 흡연자: 군간 OCC 차이 없음
 - 흡연자 기저 Candida 유병률 100% (비흡연 92% vs 비흡연 건강 47%)
 
 ## 5. Limitations and Future Work
 
-- 상대적으로 젊은 참여자 (mid-40s); 중증 치주염 없음 (치은염·경증 치주염 수준)
+- 상대적으로 젊은 참여자 (mid-40s); 저자 명시: 치주염 환자 없음 (치주염증만 있음)
 - 6주 단기 추적
 - 비알코올 SPM 사용 — 알코올 SPM이 더 효과적일 수 있음
 
