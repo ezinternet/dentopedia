@@ -51,7 +51,7 @@ A low response rate (14.87%), single-country sample, and self-reported rather th
 
 ## 3. Methodology and Architecture
 
-- Anonymous electronic questionnaire to 2014 randomly selected dentists nationwide; 228 returned (response rate 14.87%).
+- Anonymous electronic questionnaire to 2014 randomly selected dentists nationwide; 228 returned (response rate printed as 14.87%; 228/2014 = 11.3%).
 - Self-developed instrument: sociodemographic/professional status + opinions on positives/negatives/effectiveness of occlusal indicators.
 - Analysis: SPSS Statistics 25.0; descriptive statistics and nonparametric tests; significance p<0.05.
 
