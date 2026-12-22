@@ -20,7 +20,7 @@ relations:
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - 핵심 명제: 보존적 접근와동 (Conservative Endodontic Cavity, CEC)의 파절저항 이득은 **조건부**이고, 그 대가(미형성 근관면·충전 공극·근관 미발견)는 **무조건부**다. 이 비대칭이 이 페이지의 결론이다. 논문 9편(SR+NMA 1·SR+MA 2·SR 3·in vitro 3) 종합. [확인]
+> - 핵심 명제: 보존적 접근와동 (Conservative Endodontic Cavity, CEC)의 파절저항 이득은 **조건부**이고, 그 대가(미형성 근관면·충전 공극·근관 미발견)는 **무조건부**다. 이 비대칭이 이 페이지의 결론이다. 핵심 논문 9편(SR+NMA 1·SR+MA 2·SR 3·in vitro 3) + 2026-12 추가 in vitro 2편 종합. [확인]
 > - 겉보기 모순: 풀링 메타분석은 이득을 보고하고(Motiwala 2022 NMA — CEC SUCRA 51.4% vs 전통 접근와동 TEC 15.3%, 약 562 N 차이; Mrinalini 2024 MA — 표준화평균차 (Standardized Mean Difference, SMD) 2.61, p<0.001), 가장 잘 통제된 개별 체외연구 3편은 **파절저항 차이 없음**을 보고한다(Barbosa 2020·Lima 2021·Rover 2020, 모두 P>0.05). [확인]
 > - 모순 해소 ①: 변연능선 (Marginal Ridge)이 실제 조절변수다. 능선이 모두 온전할 때만 CEC·트러스가 TEC보다 유의하게 강하고, **능선이 1개라도 소실되면 이득이 소멸한다**(Ballester 2021, 33편 MA). 능선 상태를 모형에 넣지 않고 풀링하면 조절된 효과의 평균이 나온다 — Mrinalini의 I²=92%가 바로 그 서명이다. [확인(1차 소견)/미검증(이질성 귀인)]
 > - 모순 해소 ②: 무효과를 보고한 3편은 모두 **수복 후** 하중을 걸었다(Barbosa는 임시수복 후, Lima는 열기계적 순환 후). 수복만으로 건전치 강도의 약 72%가 회복된다(Saeed 2021) — 수복이 접근구 크기 차이를 덮어버린다. [확인(수치)/미검증(인과 귀인)]
@@ -31,12 +31,13 @@ relations:
 > - 더 큰 레버는 수복이다: 섬유보강 복합레진 (Fiber-Reinforced Composite, FRC) 코어가 재래식 하이브리드/나노하이브리드보다 16편 중 15편에서 우월했고(Selvaraj 2023), 폴리에틸렌·단섬유 FRC가 유리섬유 FRC보다 낫고 유지홈·교합면 1/3 배치가 효과를 더한다(Shah 2021). 접근구를 몇 mm 줄일지보다 **무엇으로 어떻게 수복할지**가 파절저항에 더 크게 작동할 개연성이 높다. [확인(개별 소견)/미검증(효과크기 직접 비교)]
 > - FRC의 부수 이득: 파절 양상이 대부분 **호의적(수복 가능)** 이어서 재앙적 치근 파절 위험을 낮춘다(Shah 2021) — 파절저항 수치(N)만 보면 놓치는 축. 단 FRC도 건전치 수준에는 못 미친다. [확인]
 > - 임상 규칙: ① 변연능선 2개 온전 + DOM·초음파 보유 + 단순 해부 → CEC 고려 가능, ② 능선이 이미 하나라도 깨졌으면 **접근구를 아끼는 생역학적 명분이 사라진다** — TEC로 시야를 확보하는 편이 낫다, ③ CEC를 택했으면 충전 단계에 추가 검증(방사선 2각도·공극 확인)을 붙이고 적응형 기구를 쓴다, ④ 파절저항이 목표라면 접근구보다 FRC 코어·유지홈·교합면 피개 설계에 자원을 쓴다.
-> - 근거 한계 (중요): 9편 중 **임상 연구는 0편**이다. 전부 발치치 체외실험이거나 그 풀링이다 — 치주인대 없음, 정적 하중, 실제 저작 피로 미반영. 따라서 절대 수치(562 N, SMD 2.61)는 임상 예후로 옮길 수 없고, 방향성과 조절변수만 취한다. [확인]
+> - 근거 한계 (중요): 11편 중 **임상 연구는 0편**이다. 전부 발치치 체외실험이거나 그 풀링이다 — 치주인대 없음, 정적 하중, 실제 저작 피로 미반영. 따라서 절대 수치(562 N, SMD 2.61)는 임상 예후로 옮길 수 없고, 방향성과 조절변수만 취한다. [확인]
 > - **접근와동 전략 선택(TEC vs MIA vs 유도 근관치료)·석회화 근관 알고리즘 → [[overviews/endodontic-access-cavity-decision-tree]] 참조** — 이 페이지는 생역학 근거만 다루고 술식 선택 알고리즘은 중복하지 않는다.
+> - **[2026-12-23 보강] 변연능선 명제를 독립적으로 지지하는 고전 근거**: Reeh 1989(상악 제2소구치 42개, 초록만 확인) — 근관치료 단계의 교두 강성 감소는 약 **5%**, 교합면 와동 약 20%, 근심-교합-원심(MOD) 와동 약 **63%**. 강성을 앗아가는 것은 근관치료가 아니라 능선 소실이다. 같은 논리가 근관 성형에도 적용된다 — Rathke 2024(상악 중절치, 군당 18개): 최소 성형(#40/.04)은 ISO #80 확대 대비 수직치근파절·균열을 줄이지 못했다.
 
 ## Three-line Summary
 
-Synthesis of 12 papers resolving an apparent contradiction in conservative access cavity (CEC) biomechanics: pooled analyses report a significant fracture-resistance advantage for CEC over traditional endodontic cavities (TEC) — SUCRA 51.4% vs 15.3%, ~562 N difference (Motiwala 2022, 10 molar studies, n=456); SMD 2.61, 95% CI 1.47–3.74, p<0.001 (Mrinalini 2024, 14 studies) — while the three best-controlled individual in vitro studies find no fracture-resistance difference whatsoever (Barbosa 2020, Lima 2021, Rover 2020, all P>0.05).
+Synthesis of 11 papers (9 core, 2 in-vitro added 2026-12) resolving an apparent contradiction in conservative access cavity (CEC) biomechanics: pooled analyses report a significant fracture-resistance advantage for CEC over traditional endodontic cavities (TEC) — SUCRA 51.4% vs 15.3%, ~562 N difference (Motiwala 2022, 10 molar studies, n=456); SMD 2.61, 95% CI 1.47–3.74, p<0.001 (Mrinalini 2024, 14 studies) — while the three best-controlled individual in vitro studies find no fracture-resistance difference whatsoever (Barbosa 2020, Lima 2021, Rover 2020, all P>0.05).
 
 The contradiction resolves on three moderators that the pooled models did not stratify: (1) marginal ridge status — CEC and truss designs beat TEC only when all marginal ridges are intact, and the advantage vanishes once one or more ridges are lost (Ballester 2021, 33 studies), which is precisely the signature that Mrinalini's I²=92% heterogeneity would produce; (2) restoration state — all three null studies load-tested after restoration, and restoration alone recovers ~72% of intact fracture strength (Saeed 2021), swamping the access-outline difference; (3) tooth position — the CEC advantage appeared in mandibular but not maxillary molars in at least one study (Saeed 2021, only 4/10 studies positive).
 
@@ -44,7 +45,7 @@ The costs, unlike the benefit, are unconditional and reproduce across tooth type
 
 ## 세줄요약
 
-논문 12편(네트워크 메타분석 1·쌍대 메타분석 2·체계적 고찰 3·통제 체외연구 3) 종합 — 보존적 접근와동 (Conservative Endodontic Cavity, CEC) 생역학의 겉보기 모순을 해소: 풀링 분석은 CEC가 전통 접근와동 (Traditional Endodontic Cavity, TEC)보다 파절저항이 유의하게 높다고 보고하는 반면(Motiwala 2022 — 누적순위곡선하면적 (Surface Under the Cumulative Ranking, SUCRA) 51.4% vs 15.3%, 약 562 N 차이, 대구치 10편 n=456; Mrinalini 2024 — 표준화평균차 (Standardized Mean Difference, SMD) 2.61, 95% CI 1.47–3.74, p<0.001, 14편), 가장 잘 통제된 개별 체외연구 3편은 파절저항 차이를 전혀 찾지 못했다(Barbosa 2020·Lima 2021·Rover 2020, 모두 P>0.05).
+논문 11편(네트워크 메타분석 1·쌍대 메타분석 2·체계적 고찰 3·통제 체외연구 3, 2026-12 추가 체외연구 2) 종합 — 보존적 접근와동 (Conservative Endodontic Cavity, CEC) 생역학의 겉보기 모순을 해소: 풀링 분석은 CEC가 전통 접근와동 (Traditional Endodontic Cavity, TEC)보다 파절저항이 유의하게 높다고 보고하는 반면(Motiwala 2022 — 누적순위곡선하면적 (Surface Under the Cumulative Ranking, SUCRA) 51.4% vs 15.3%, 약 562 N 차이, 대구치 10편 n=456; Mrinalini 2024 — 표준화평균차 (Standardized Mean Difference, SMD) 2.61, 95% CI 1.47–3.74, p<0.001, 14편), 가장 잘 통제된 개별 체외연구 3편은 파절저항 차이를 전혀 찾지 못했다(Barbosa 2020·Lima 2021·Rover 2020, 모두 P>0.05).
 
 모순은 풀링 모형이 층화하지 않은 조절변수 3개에서 풀린다: ① 변연능선 (Marginal Ridge) 상태 — CEC·트러스 (Truss)는 **능선이 모두 온전할 때만** TEC보다 유의하게 강하고 1개라도 소실되면 이득이 소멸(Ballester 2021, 33편), Mrinalini의 이질성 (Heterogeneity) I²=92%가 바로 이 미모형화 조절변수의 서명; ② 수복 상태 — 무효과 3편은 모두 수복 후 하중을 걸었고 수복만으로 건전치 강도의 약 72%가 회복되어(Saeed 2021) 접근구 차이를 덮음; ③ 치아 위치 — 하악 대구치에서는 이득이 보이고 상악에서는 안 보임(Saeed 2021, 10편 중 4편만 양성).
 
@@ -86,6 +87,15 @@ The asymmetry is the point. The benefit requires intact marginal ridges, a micro
 | 수복 레버(FRC 코어) | [[post-and-core/selvaraj-2023-fracture-resistance-of-endodontically]] | sr | 18 in vitro studies, posterior ETT: FRC beat conventional hybrid/nanohybrid in 15/16 studies; limited/conflicting vs bulk-fill; moderate vs fiber post and inlay; no endocrown comparison exists; moderate-to-high RoB, meta-analysis precluded |
 | 수복 레버(FRC 설계·파절양상) | [[post-and-core/shah-2021-effect-of-fibre-reinforced-composite-as]] | sr | 25 in vitro studies: FRC cores raise fracture resistance; polyethylene and short-fiber FRC > glass FRC; retention slots and occlusal-third placement amplify effect; failures predominantly favorable and repairable; FRC does not reach intact-tooth resistance |
 
+## Added 2026-12-23 — two in-vitro papers that test the thesis from outside the access-design literature
+
+| Paper | Type | Key finding | Bearing on this page |
+|---|---|---|---|
+| [[post-and-core/reeh-1989-reduction-tooth-stiffness-result-endodontic]] | in-vitro, 42 maxillary second premolars (abstract only) | relative cuspal stiffness loss: endodontic steps ~5%, occlusal cavity ~20%, MOD cavity ~63% | Independent support for proposition 1. Until now the ridge-conditional effect rested on Ballester 2021 alone; Reeh shows the same moderator with a different outcome (stiffness, not fracture load) and no access-design comparison at all |
+| [[endodontics/shaping/rathke-2024-ex-vivo-minimally-invasive-endodontic]] | ex vivo, 6 groups of 18 maxillary central incisors | minimal (#40/.04) vs ISO #80 shaping: no reduction in vertical root fracture or cracks after Bonferroni correction; minimal shaping with cement sealer was weaker than untreated controls (p=0.020) | Extends the "conditional benefit" reading from the access outline to canal shaping: removing less dentin did not by itself make the root stronger |
+
+Neither paper is a direct test of conservative access, so they support the moderator rather than settle the CEC-versus-TEC comparison.
+
 ## Clinical Decision Rules
 
 These follow from the propositions above; each carries the evidence caveat that no clinical study exists in this set.
@@ -99,12 +109,12 @@ These follow from the propositions above; each carries the evidence caveat that 
 
 ## Evidence Limits
 
-- **No clinical studies.** All nine papers are in vitro or syntheses of in vitro work. There is no randomized trial, no cohort, and no survival data on access cavity design. Absolute values (562 N, SMD 2.61) describe extracted teeth under laboratory loading and must not be carried into prognosis.
+- **No clinical studies.** All eleven papers are in vitro or syntheses of in vitro work. There is no randomized trial, no cohort, and no survival data on access cavity design. Absolute values (562 N, SMD 2.61) describe extracted teeth under laboratory loading and must not be carried into prognosis.
 - **No periodontal ligament, mostly static loading.** Extracted-tooth models omit the PDL's load damping. Only Lima 2021 applied thermomechanical cycling; Selvaraj 2023 explicitly names static in vitro loading as its main translation limit.
 - **Extreme heterogeneity where it matters most.** Mrinalini 2024's I²=92% on the primary comparison means the pooled SMD describes no particular study well. Motiwala 2022's CINeMA confidence was low to moderate throughout, with publication bias noted.
 - **Unstandardized cavity definitions.** "Conservative," "contracted," "ultraconservative," "truss," and "ninja" are not dimensionally standardized across studies — Saeed 2021 names this as a leading source of the mixed picture, and it means the exposure variable itself differs between pooled studies.
 - **The restoration-lever comparison is inferred, not measured.** No study in this set factorially crossed access design against core material, so proposition 8 remains [미검증] as a magnitude claim even though each component finding is [확인].
-- **Ridge-status stratification exists in only one paper.** The central resolving moderator rests on Ballester 2021 alone; independent replication of the ridge-conditional effect would materially strengthen this page's thesis.
+- **Ridge-status stratification exists in only one paper.** For the access-design comparison itself, the central resolving moderator still rests on Ballester 2021 alone. Reeh 1989 supports it indirectly (stiffness loss tracks ridge loss, not endodontic steps), but no second study stratifies conservative versus traditional access by ridge status.
 
 ## 관련 페이지
 
@@ -113,3 +123,5 @@ These follow from the propositions above; each carries the evidence caveat that 
 - [[endodontics/anatomy/dioguardi-2024-access-cavity-designs-canal-orifice-scoping]] — ConsAC의 잔류 debris·근관구 탐지 저하 scoping review; 본 페이지 명제 5·6과 같은 방향
 - [[overviews/mb2-detection-strategy]] — 근관 미발견 위험의 구체적 대응 축(명제 6의 실행판)
 - [[post-and-core/izadi-2020-core-materials-fracture-resistance-parapost]] — 코어 재료별 파절저항 비교; 명제 8의 수복 레버 축
+- [[post-and-core/reeh-1989-reduction-tooth-stiffness-result-endodontic]] — 능선 소실이 강성 저하의 주원인(MOD ~63% vs 근관치료 ~5%); 명제 1의 독립 지지
+- [[endodontics/shaping/rathke-2024-ex-vivo-minimally-invasive-endodontic]] — 최소 성형이 치근파절을 줄이지 못함; 조건부 이득 논리의 성형 단계 확장
