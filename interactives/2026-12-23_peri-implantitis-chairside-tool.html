@@ -1,0 +1,211 @@
+<!--
+---
+title: "임플란트주위염 체어사이드 도구 — 진단 · 비외과 · 외과 선택"
+type: interactive
+date: 2026-12-23
+status: done
+category: perio
+source_wiki:
+  - wiki/overviews/peri-implantitis-management-overview.md
+agenda: agenda/2026-12-23_peri-implantitis-chairside-tool.md
+---
+-->
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>임플란트주위염 체어사이드 도구</title>
+<style>
+:root{--bg:#F2F3EF;--surface:#FFFFFF;--text:#1A2030;--muted:#5A6472;--line:#DDE0D8;
+ --accent:#1E6B52;--accent-soft:#E4F0EA;--warn-bg:#FDF3E4;--warn-line:#C77E1E;
+ --stop-bg:#FBEAEA;--stop-line:#B03A3A;--info-bg:#E8F0FA;--info-line:#2F5FA5}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR",sans-serif;
+ background:var(--bg);color:var(--text);line-height:1.65;font-size:17.5px;padding-bottom:60px}
+.wrap{max-width:1000px;margin:0 auto;padding:18px}
+header.hero{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin-bottom:16px}
+header.hero h1{font-size:23px;margin-bottom:6px}
+header.hero .sub{color:var(--muted);font-size:15.5px}
+.pillrow{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.pill{font-size:14px;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:2px 10px;font-weight:600}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:14px}
+.card h2{font-size:20px;margin-bottom:6px}.card h3{font-size:17.5px;margin:14px 0 6px}
+.axis{border-left:5px solid var(--accent);padding-left:14px}
+.lede{color:var(--muted);font-size:16px;margin-bottom:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:12px}
+.field label{display:block;font-weight:700;font-size:16px;margin-bottom:5px}
+.opt{display:flex;gap:6px;flex-wrap:wrap}
+.opt button{border:1px solid var(--line);background:var(--bg);border-radius:9px;padding:7px 11px;
+ cursor:pointer;font-size:15.5px;font-weight:600;color:var(--text);font-family:inherit}
+.opt button.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.res{border-radius:11px;padding:13px 15px;margin:9px 0;border:2px solid}
+.r-go{background:var(--accent-soft);border-color:var(--accent)}
+.r-mid{background:var(--warn-bg);border-color:var(--warn-line)}
+.r-stop{background:var(--stop-bg);border-color:var(--stop-line)}
+.r-info{background:var(--info-bg);border-color:var(--info-line)}
+.res b.hd{display:block;font-size:19px;margin-bottom:4px}
+.bars{margin:14px 0}
+.barrow{margin:12px 0}
+.barlab{display:flex;justify-content:space-between;font-size:16px;font-weight:700;margin-bottom:4px}
+.bartrack{height:30px;background:var(--bg);border:1px solid var(--line);border-radius:7px;position:relative;overflow:hidden}
+.barfill{height:100%;display:flex;align-items:center;justify-content:flex-end;padding-right:9px;
+ font-size:15px;font-weight:800;color:#fff;transition:width .25s}
+.b-nat{background:var(--stop-line)}.b-arp{background:var(--accent)}
+.barscale{display:flex;justify-content:space-between;font-size:13.5px;color:var(--muted);margin-top:3px}
+.delta{background:var(--accent-soft);border:2px solid var(--accent);border-radius:11px;padding:12px 14px;margin:10px 0;font-size:17px}
+.warn{background:var(--warn-bg);border:1px solid var(--warn-line);border-radius:11px;padding:11px 13px;margin:9px 0}
+.info{background:var(--info-bg);border:1px solid var(--info-line);border-radius:11px;padding:11px 13px;margin:9px 0}
+.stop{background:var(--stop-bg);border:1px solid var(--stop-line);border-radius:11px;padding:11px 13px;margin:9px 0}
+table{width:100%;border-collapse:collapse;margin:9px 0;font-size:16px}
+th{background:var(--bg);text-align:left}th,td{border:1px solid var(--line);padding:7px 10px;vertical-align:top}
+ol,ul{padding-left:22px;margin:6px 0}li{margin:4px 0}
+.small{font-size:15px;color:var(--muted)}.cite{font-size:13.5px;color:var(--muted)}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:11px;margin-top:8px}
+.tool{border:1px solid var(--line);border-left:5px solid var(--info-line);border-radius:11px;padding:12px 14px;
+ background:var(--surface);text-decoration:none;color:inherit;display:block}
+.tool:hover{background:var(--bg)}
+.tool b{display:block;font-size:16.5px;margin-bottom:3px}.tool span{font-size:15px;color:var(--muted)}
+.tool.hot{border-left-color:var(--accent);background:var(--accent-soft)}
+footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}
+</style>
+<script>
+/* llm-wiki cache-refresh */
+(function(){
+  var HK='_cr_h_2026_12_23_peri_implantitis_chairside_tool';
+  var THRESHOLD=30*60*1000;
+  /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
+  const PAGE_VERSION='20261223-v1';
+  var VK='_cr_v_2026_12_23_peri_implantitis_chairside_tool';
+  try{
+    var sv=localStorage.getItem(VK);
+    if(sv&&sv!==PAGE_VERSION){localStorage.setItem(VK,PAGE_VERSION);location.reload(true);}
+    else localStorage.setItem(VK,PAGE_VERSION);
+  }catch(e){}
+  document.addEventListener('visibilitychange',function(){
+    if(document.hidden){
+      try{localStorage.setItem(HK,Date.now());}catch(e){}
+    }else{
+      try{
+        var t=parseInt(localStorage.getItem(HK)||'0');
+        if(t&&(Date.now()-t)>THRESHOLD){localStorage.setItem(HK,'0');location.reload(true);}
+      }catch(e){}
+    }
+  });
+})();
+</script>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+  <h1>임플란트주위염 체어사이드 도구</h1>
+  <div class="sub">출혈이 있는 임플란트 앞에서 지금 할 일을 순서대로 정합니다.</div>
+</header>
+
+<div class="card">
+  <h2>환자 상태</h2>
+  <div class="grid">
+    <div class="field"><label>탐침 시 출혈 또는 화농</label><div class="opt" id="oBop">
+      <button data-v="yes" class="on">있음</button><button data-v="no">없음</button></div></div>
+    <div class="field"><label>초기 리모델링 이후의 골소실</label><div class="opt" id="oBone">
+      <button data-v="no" class="on">없음</button><button data-v="yes">있음</button><button data-v="unk">비교할 사진 없음</button></div></div>
+    <div class="field"><label>치료 단계</label><div class="opt" id="oStage">
+      <button data-v="first" class="on">첫 치료</button><button data-v="re">비외과 후 3–6개월 재평가</button></div></div>
+    <div class="field"><label>결손 형태</label><div class="opt" id="oDef">
+      <button data-v="con" class="on">포위형 (3–4벽)</button><button data-v="non">비포위형·수평</button></div></div>
+    <div class="field"><label>각화점막 폭</label><div class="opt" id="oKm">
+      <button data-v="ge2" class="on">2 mm 이상</button><button data-v="lt2">2 mm 미만</button></div></div>
+    <div class="field"><label>흡연</label><div class="opt" id="oSmk">
+      <button data-v="no" class="on">안 함</button><button data-v="yes">함</button></div></div>
+  </div>
+</div>
+
+<div class="card"><h2>진단과 다음 단계</h2><div id="plan" aria-live="polite"></div></div>
+<div class="card"><h2>환자에게 설명하기</h2><div id="talk" aria-live="polite"></div></div>
+
+<div class="card">
+  <h2>전신 항생제는 일상적으로 쓰지 않습니다</h2>
+  <table>
+    <tr><th>근거</th><th>결과</th></tr>
+    <tr><td>Hakkers 2026 RCT (n=59, 외과 병용)</td><td>탐침 시 출혈만 감소. 탐침 깊이·골 수준·해소율은 같음</td></tr>
+    <tr><td>Antonoglou 2025 SR+MA</td><td>1–2년 성공률은 높지만(OR 2.33) 3년 이후 이득 없음. 표면 개질 임플란트에 국한</td></tr>
+    <tr><td>Liu 2026 SR+MA (RCT 22편)</td><td>골 수준 이득 없음 (0.03 mm)</td></tr>
+    <tr><td>Bai 2024 네트워크 메타분석</td><td>골 지표에서 전신 항생제 병용이 1위. Liu 2026과 상충하며 아직 결론이 없음</td></tr>
+  </table>
+</div>
+
+<div class="card">
+  <h2>다음 임플란트에서 바꿀 수 있는 것</h2>
+  <ul>
+    <li><b>3차원 위치</b>가 가장 강한 수술 위험인자입니다 (OR 2.6–48.2, Monje 2025). 브랜드나 표면의 일관된 우열은 없습니다.</li>
+    <li>임플란트 사이 거리는 3 mm 이상, 치조정하 6 mm 이상의 깊은 식립은 피합니다.</li>
+    <li>수복물 변연은 치조정에서 1.5 mm보다 멀리 둡니다 (Basak 2024, Monje 2025).</li>
+    <li>지대주 높이는 2 mm 이상, 출현각은 30° 미만에 오목하거나 곧은 윤곽으로 만듭니다.</li>
+    <li>나사 유지와 시멘트 유지는 골소실에 차이가 없습니다 (Lin 2025). 다시 풀 수 있는지를 보고 고릅니다.</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h2>관련 도구</h2>
+  <div class="tools">
+    <a class="tool" href="2026-08-26_km-augmentation-decision-tool.html"><b>각화점막 증대 결정</b><span>각화점막이 2 mm 미만일 때</span></a>
+    <a class="tool" href="2026-12-02_emergence-angle-threshold-calculator.html"><b>출현각 임계값 계산기</b><span>보철 윤곽을 다시 설계할 때</span></a>
+    <a class="tool" href="2026-10-28_implant-radiolucency-differential.html"><b>임플란트 방사선투과상 감별</b><span>골소실 원인이 분명하지 않을 때</span></a>
+  </div>
+</div>
+
+<footer>근거: <code>wiki/overviews/peri-implantitis-management-overview</code> (2026-12-23 확인). 임상 판단을 대체하지 않습니다.</footer>
+</div>
+<script>
+(function(){
+  var S={bop:"yes",bone:"no",stage:"first",def:"con",km:"ge2",smk:"no"};
+  [["oBop","bop"],["oBone","bone"],["oStage","stage"],["oDef","def"],["oKm","km"],["oSmk","smk"]].forEach(function(p){
+    var el=document.getElementById(p[0]);
+    el.querySelectorAll("button").forEach(function(b){
+      b.setAttribute("aria-pressed",b.classList.contains("on"));
+      b.addEventListener("click",function(){
+        el.querySelectorAll("button").forEach(function(x){x.classList.remove("on");x.setAttribute("aria-pressed","false");});
+        b.classList.add("on");b.setAttribute("aria-pressed","true");S[p[1]]=b.dataset.v;render();});});});
+  function box(c,h,b){return '<div class="res '+c+'"><b class="hd">'+h+'</b>'+b+'</div>';}
+  function render(){
+    var P=[],T="";
+    if(S.bop==="no"){
+      if(S.bone==="yes"){
+        P.push(box("r-mid","출혈은 없지만 골소실이 있습니다","임플란트주위염은 출혈과 골소실이 함께 있을 때 진단합니다. 이전 사진과 비교해 진행 중인지 확인하고, 식립 위치·출현윤곽·교합 같은 다른 원인을 살핍니다."));
+        T="지금 염증 소견은 없지만 뼈가 줄어든 흔적이 있어, 사진을 비교하며 더 줄어드는지 지켜보겠습니다.";
+      } else {
+        P.push(box("r-go",S.bone==="unk"?"염증 소견 없음 — 기준 사진 남기기":"염증 소견 없음 — 유지관리","정기 지지치료를 이어갑니다."+(S.bone==="unk"?" 비교할 사진이 없으므로 오늘 치근단 사진을 기준으로 남깁니다.":"")+" 지지치료가 없으면 진행 위험이 높아집니다."));
+        T="지금은 건강합니다. 임플란트는 충치가 생기지 않지만 잇몸 염증은 생기므로 정기 관리가 필요합니다.";
+      }
+    } else if(S.bone==="unk"){
+      P.push(box("r-mid","먼저 사진부터 — 진단 보류","치근단 사진을 촬영하고, 보철 장착 때 사진을 찾아 비교합니다. 골소실 유무에 따라 점막염과 임플란트주위염이 갈립니다."));
+      P.push(box("r-info","그 사이에 할 일","어느 진단이든 전문가 기계적 치태 제거와 구강위생교육은 필요하므로 오늘 시작해도 됩니다."));
+      T="임플란트 주위에 염증이 있습니다. 뼈까지 영향을 받았는지 사진으로 확인한 뒤 치료를 정하겠습니다.";
+    } else if(S.bone==="no"){
+      P.push(box("r-go","임플란트주위 점막염","전문가 기계적 치태 제거(PMPR)와 구강위생교육을 함께 합니다. 교육만 하면 36–39%, 전문가 기구치료를 더하면 56–67%가 해소됐습니다 (de Tapia 2026)."));
+      P.push(box("r-info","보조제는 선택입니다","클로르헥시딘·국소 항생제·프로바이오틱스는 기계적 제거에 더해도 일관된 추가 이득이 없었습니다 (Mauriello 2026)."));
+      if(S.stage==="re")P.push(box("r-mid","재평가에서도 출혈이 남았다면","보철 윤곽 때문에 칫솔이 닿지 않는지, 잔존 시멘트가 있는지 확인하고 다시 사진을 비교합니다."));
+      T="잇몸에만 염증이 있고 뼈는 괜찮습니다. 이 단계는 되돌릴 수 있어서, 지금 관리하는 것이 뼈가 녹는 것을 막는 가장 확실한 방법입니다.";
+    } else if(S.stage==="first"){
+      P.push(box("r-mid","임플란트주위염 — 비외과 치료부터","기계적 치태 제거와 구강위생교육을 하고 3–6개월 뒤 재평가합니다."));
+      P.push(box("r-info","국소 미노사이클린 연고는 고려할 수 있습니다","12주 성공률이 단독 2.7%에서 연고 병용 20.5%로 올랐습니다 (Park 2021, 초록만 확보). 그래도 대부분은 해소되지 않아 외과 단계를 미리 설명합니다."));
+      T="잇몸 염증이 뼈까지 진행됐습니다. 먼저 수술 없이 깨끗이 하고 3–6개월 뒤 다시 보겠습니다. 그때 좋아지지 않으면 수술이 필요할 수 있습니다.";
+    } else {
+      if(S.def==="con")P.push(box("r-go","포위형 결손 — 재건 수술 고려","재건하면 방사선상 골 수준과 연조직 퇴축은 좋아지지만, 질환 해소율은 열어서 소파만 한 경우와 같았습니다(두 군 모두 약 44%). 수술 후 불편은 재건 쪽이 더 많았습니다 (Hakkers 2026 RCT, n=52)."));
+      else P.push(box("r-mid","비포위형·수평 소실 — 절제형 또는 접근 수술","전장 임플란토플라스티는 골 획득이 더 크지만(2.42 vs 1.62 mm) 퇴축도 큽니다(1.84 vs 1.33 mm) (Monje 2026). 심미 부위에서는 퇴축을 먼저 따집니다."));
+      P.push(box("r-info","표면 제염","단독으로 우월한 방법은 없습니다 (Baima 2022). 기계적 방법과 화학적 방법을 함께 씁니다."));
+      P.push('<div class="warn"><b>티타늄 브러시는 근거가 엇갈립니다.</b> 임플란토플라스티와 비교한 RCT에서는 골 보존이 더 좋았지만(Park 2025), 연마성 브러시가 티타늄 입자 방출을 늘려 염증을 악화시킨다는 보고도 있습니다(Daubert 2023, Kotsakis 2025가 인용).</div>');
+      P.push(box("r-info","수술 뒤 확인할 재발 신호","6 mm 이상 남은 포켓과 2 mm 미만의 각화점막입니다. 정기 지지치료를 예약까지 잡습니다."));
+      T="수술로 염증을 줄일 수 있지만 완치되는 병은 아닙니다. 5년 이상 지켜본 연구에서 약 59%는 해결됐고, 27%는 다시 치료가 필요했습니다. 그래서 수술 후 정기 관리가 치료의 일부입니다.";
+    }
+    if(S.bop==="yes"&&S.km==="lt2")P.push('<div class="warn"><b>각화점막 2 mm 미만</b> — 유리구개이식이 출혈을 줄인 시험이 있습니다 (Aksu 2026, 준무작위, 초록만 확보). 염증을 먼저 조절한 뒤 검토합니다.</div>');
+    if(S.smk==="yes")P.push('<div class="stop"><b>흡연</b> — 전장·부분 임플란토플라스티를 비교한 시험에서 흡연만 독립적인 실패 인자였습니다 (Monje 2026). 금연 상담을 치료 계획에 넣습니다.</div>');
+    document.getElementById("plan").innerHTML=P.join("");
+    document.getElementById("talk").innerHTML='<div class="info">'+T+'</div>';
+  }
+  render();
+})();
+</script>
+</body>
+</html>
