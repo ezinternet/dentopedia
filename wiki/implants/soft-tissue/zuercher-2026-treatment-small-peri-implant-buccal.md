@@ -39,15 +39,15 @@ Small sample limits inferential conclusions; EFP S3 guideline notes no current e
 
 This pilot randomized controlled trial provides the longest published follow-up (3 years) of a randomized comparison between subepithelial connective tissue grafting (SCTG, 연결조직이식) and guided bone regeneration (GBR, 유도골재생) for the management of small buccal bone dehiscences (협측 골결손부, ≤3 mm) at the time of single-implant placement in the posterior maxilla/mandible.
 
-**Key finding**: Both augmentation strategies maintained stable buccal soft-tissue contours and favorable peri-implant health through 3 years, with most tissue remodeling occurring in the first year. Neither approach demonstrated clear superiority in this small sample. SCTG showed a marginally wider keratinized mucosa (각화점막, KM: 3.0 mm vs 2.1 mm), while GBR tended to preserve slightly more buccal bone at the implant shoulder (협측 골두께, BBT-0 median 0.55 mm vs 0.05 mm for SCTG — SCTG does not regenerate bone).
+**Key finding**: Both augmentation strategies maintained stable buccal soft-tissue contours and favorable peri-implant health through 3 years, with most tissue remodeling occurring in the first year. Neither approach demonstrated clear superiority in this small sample. Keratinized mucosa (각화점막, KM) was 3.0 mm vs 2.1 mm, the same gap as at baseline (median 3.0 vs 2.0 mm), so it is not a graft effect, while GBR tended to preserve slightly more buccal bone at the implant shoulder (협측 골두께, BBT-0 median 0.55 mm vs 0.05 mm for SCTG — SCTG does not regenerate bone).
 
-**Important caution from EFP S3 Clinical Practice Guideline**: No current evidence supports that soft tissue augmentation alone reduces the incidence of peri-implant diseases in sites with thin tissues (<2 mm). The biological equivalence observed here should not be interpreted as proof of hard-tissue augmentation being unnecessary.
+**Important caution from EFP S3 Clinical Practice Guideline**: No current evidence supports that soft tissue augmentation alone reduces the incidence of peri-implant diseases in sites with thin tissues (<2 mm). The similar outcomes observed here (n=5 vs 6, descriptive only) should not be interpreted as proof of hard-tissue augmentation being unnecessary.
 
 ## Key Contributions
 
 - 3-year pilot RCT evidence for SCTG vs GBR at small buccal dehiscence sites (≤3 mm): both maintain stable buccal contour beyond year 1
 - Profilometric STL-based quantification confirms minimal contour change between years 1 and 3 (all medians within ±0.3 mm)
-- SCTG achieves greater KM width; GBR preserves more BBT at implant shoulder — different biological mechanisms, similar clinical outcomes
+- KM gap (3.0 vs 2.1 mm) was already present at baseline; GBR had numerically more BBT at implant shoulder — different biological mechanisms, similar clinical outcomes
 - MBL stable in both groups: SCTG median 0.0 mm, GBR 0.3 mm at 3 years; ICC 0.99
 - One peri-implantitis case in SCTG group treated and excluded (n=1/6 original SCTG)
 - Pilot data support hypothesis that soft-tissue augmentation alone can maintain buccal contour stability without mandating bone regeneration for small defects — pending confirmatory RCTs
