@@ -19,13 +19,6 @@ tags:
   - shear-bond-strength
   - thermocycling
   - in-vitro
-relations:
-  - target: resin-bonding/kodaira-2022-resin-bonding-titanium-adhesive-monomers-review
-    type: see_also
-  - target: prosthetic-materials/abutment-screw/sterzenbach-2025-hybrid-abutment-crowns-zirconia-titanium-implants
-    type: see_also
-  - target: prosthetic-materials/alammar-2022-zirconia-bonding-durability-clinical-outcomes-sr
-    type: see_also
 ---
 
 ## 한국어 핵심요약
