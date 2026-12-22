@@ -21,11 +21,11 @@ tags: [zirconia, y-tzp, monolithic-zirconia, ltd, low-temperature-degradation, c
 > - 변태강화(transformation toughening)가 핵심 기계적 자산이자 LTD의 원인: 균열 첨단 응력이 정방→단사정(t→m) 변태(약 3–5% 부피팽창, Kengtanyakich 2020)를 유발해 균열을 닫고 파괴인성을 높인다(KIc 3.5–4.9 MPa·m^0.5; Yan 2018, Chopra 2024). 동일한 상 불안정성이 체온·습기에서 저온분해(Low-Temperature Degradation, LTD) 취약성을 만든다(Chopra 2024).
 > - 임상 파절 기원은 블록 내재 결함이 아니라 CAD/CAM 밀링 결함: as-sintered 시편은 밀링 gouge·edge chip에서 파절(낮은 평균강도·높은 Weibull), 연마 시 내재 기공·결정군집으로 이동(높은 평균·낮은 Weibull). 어느 표면 상태도 신뢰도가 명확히 우월하지 않음(Kwon 2024).
 > - 베니어 지르코니아 5년 생존율은 금속도재관과 동등(97.6% vs 98.3%, NS)하나 재료 파절률은 10배 높음(2.1% vs 0.2%, p=0.001). chipping은 거의 동일(2.8% vs 2.9%)(Pjetursson 2018, SR 35편 n=5,275).
-> - 모놀리식 지르코니아는 chipping을 완전히 제거하나 근거 기반이 짧음: 생존율 91–100%지만 평균 추적 1.07년, 이질성 I²=93.74%. 이갈이(bruxism)가 위험인자로 marginal integrity 31.60%까지 하락(Leitão 2022, 첫 SR+MA n=1,657).
+> - 모놀리식 지르코니아는 chipping을 완전히 제거하나 근거 기반이 짧음: 생존율 91–100%지만 평균 추적 1.07년, 이질성 I²=93.74%. (Leitão 2022, 첫 SR+MA n=1,657). 이갈이(bruxism)와 모놀리식 지르코니아: Leitão 2022에 실린 이갈이 포함 연구 1편(84개 크라운)에서 변연 완전성 '우수' 비율이 31.6%로 낮았지만 같은 연구의 생존율은 98.8%였다. 근전도로 이갈이를 확진한 3년 RCT(Bömicke 2026, n=109, 교합장치 미사용)에서는 기술적 합병증이 0건이고 생존율 차이도 없었다(95.2% vs 95.8%).
 > - 구강 내 LTD는 실재하며 6개월부터 시작, 5년까지 유의하게 진행: 국소적 비균질 단사정 군집으로 나타나나 5년에도 ISO 25% Vm 역치는 미초과, 파절률 4.5%(LTD 기여 여부는 미해결), 유약(glazing)은 어느 시점에도 보호 효과 없음(Koenig 2021, 2024).
 > - 새 우려 — 나노입자 유출: 교합부 tribological grain pull-out이 고전적 핵형성-성장 LTD와 기전적으로 다르며, 서브마이크론 3Y-TZP 나노입자를 체내로 방출할 가능성. 생체적합성 미해결, 전용 독성학 연구 필요(Koenig 2024).
 > - 구강 내 세라믹 수리는 교체의 최소침습 대안: 베니어 코어 노출 시 50 µm Al₂O₃ 분사+잔존 도재 HF 부식(9.6%, 60초)+silane+MDP 함유 접착제+복합레진. 모놀리식은 sandblasting+MDP만(HF·silane 무효). 결합강도가 수리 수명의 결정 인자(Alqarawi 2022).
-> - 임상 의사결정: 비이갈이 환자 고하중 구치부 단일관 → 모놀리식 3Y-TZP(최대 강도, 단 LTD 감시), 심미 전치-구치부 → 4Y-PSZ 또는 다층(3Y base+5Y top)이 현 시장 표준. 이갈이 환자는 베니어·모놀리식 모두 위험 상승 → 교합 보호+추적.
+> - 임상 의사결정: 비이갈이 환자 고하중 구치부 단일관 → 모놀리식 3Y-TZP(최대 강도, 단 LTD 감시), 심미 전치-구치부 → 4Y-PSZ 또는 다층(3Y base+5Y top)이 현 시장 표준. 이갈이 환자의 모놀리식 단일관은 3년까지는 비이갈이와 차이가 없었다(Bömicke 2026). 드문 파절을 판정할 검정력은 부족하고 치근 수직파절 2건이 모두 이갈이 환자였으므로 추적은 유지한다.
 > - chairside 교합 조정 시 grinding mark를 재도입하면 새 응력집중 생성 → 조정 후 반드시 재연마·재유약 후 장착. 단 유약은 LTD 보호가 아니므로 LTD 완화 전략으로 제시 금지.
 > - **RBFPD·IRFPD 군간 비교 (Ma 2026 SR+MA, 66편)**: 레진 결합형 가공의치 (Resin-Bonded FDP, RBFPD) 97.4%(10–15년) > 단관 (Single Crown, SC) 92.9–98.7% ≈ 인레이 유지 가공의치 (Inlay-Retained FDP, IRFPD) 89.0%(10년) ≫ 캔틸레버 가공의치 (Cantilever FDP, CFPD) 50–52%(9–13년); CFPD는 사용 주의.
 > - **접착 표면처리**: 기류 연마 입자 연마 (Airborne-Particle Abrasion, APA) + 인산메타크릴레이트 (10-Methacryloyloxydecyl dihydrogen phosphate, MDP) 프라이머 = SC·IRFPD 생존율 98%+ (Ma 2026).
@@ -41,7 +41,7 @@ Synthesis of dental zirconia across 22 studies: evolution from opaque 3Y-TZP cor
 
 5-year survival is comparable to metal-ceramic (veneered 97.6% vs 98.3%, NS; monolithic 91–100%), but veneered zirconia has 10× higher material fracture (2.1% vs 0.2%, p=0.001; Pjetursson 2018 SR, 35 studies, n=5,275); intraoral LTD confirmed from 6 months, progressing significantly to 5 years as localized monoclinic clusters, glazing offers no protection, and grain pull-out from occlusal tribological stress raises a new nanoparticle-release concern (Koenig 2021, 2024).
 
-CAD/CAM milling defects — not intrinsic blank flaws — dominate fracture initiation in as-sintered restorations; in-mouth repair protocol for veneered fractures is Al₂O₃ abrasion + HF + silane + MDP adhesive + composite (monolithic: abrasion + MDP only); bruxism reduces monolithic marginal integrity to 31.6%; clinical selection: monolithic 3Y-TZP for high-load non-bruxist posterior, 4Y-PSZ or multilayer for esthetic anterior-posterior.
+CAD/CAM milling defects — not intrinsic blank flaws — dominate fracture initiation in as-sintered restorations; in-mouth repair protocol for veneered fractures is Al₂O₃ abrasion + HF + silane + MDP adhesive + composite (monolithic: abrasion + MDP only); bruxism did not raise technical complications of monolithic single crowns at 3 years (Bömicke 2026 RCT); clinical selection: monolithic 3Y-TZP for high-load non-bruxist posterior, 4Y-PSZ or multilayer for esthetic anterior-posterior.
 
 For conservative fixed replacements on intact abutments: zirconia RBFPD reaches 97.4% survival at 10–15yr (lowest complication burden, Ma 2026 SR+MA 66 studies); IRFPD 89.0% at 10yr; CFPD (50–52%) should be avoided; APA+MDP surface treatment gives SC and IRFPD ≥98% short-term survival; WR and IR retainer designs are equivalent at 3yr (Bömicke 2025 pilot RCT), and 5yr cantilever IRFDP achieves 91.7% survival with failure mode (not rate) differing by material — zirconia = catastrophic, FRC = repairable (Kasem 2026).
 
@@ -51,7 +51,7 @@ For conservative fixed replacements on intact abutments: zirconia RBFPD reaches 
 
 5년 생존율은 금속도재관과 유사(베니어 97.6% vs 98.3%, NS)하나 재료 파절은 10배 높고(2.1% vs 0.2%, p=0.001; Pjetursson 2018 SR, 35편), 구강 내 LTD는 6개월부터 확인·5년까지 유의 진행, 유약 보호효과 없음; 5년 교합 tribological 마모에서 나노입자 유출 가능성 신규 우려(Koenig 2024).
 
-CAD/CAM 밀링 결함이 임상 파절의 주된 기원이며, 구강 내 파절 수리는 Al₂O₃ 분사+HF+silane+MDP+복합레진(모놀리식은 분사+MDP만); 이갈이는 모놀리식 마진 완전성을 31.6%로 하락; 비이갈이 후방 고하중 → 모놀리식 3Y-TZP, 심미부 → 4Y-PSZ·다층블록.
+CAD/CAM 밀링 결함이 임상 파절의 주된 기원이며, 구강 내 파절 수리는 Al₂O₃ 분사+HF+silane+MDP+복합레진(모놀리식은 분사+MDP만); 이갈이는 모놀리식 단일관의 3년 기술적 합병증을 늘리지 않음(Bömicke 2026 RCT); 비이갈이 후방 고하중 → 모놀리식 3Y-TZP, 심미부 → 4Y-PSZ·다층블록.
 
 건강한 지대치 결손 → RBFPD 97.4%(10–15년) 생존율, 최저 합병증(Ma 2026 SR+MA 66편); CFPD 50–52% 회피; WR≒IR(3년, Bömicke 2025), 캔틸레버 IRFDP 5년 91.7%(Kasem 2026) — 지르코니아=연결부 파절(비수복성), FRC=수복 가능; APA+MDP 프로토콜 표준.
 
@@ -69,7 +69,7 @@ CAD/CAM 밀링 결함이 임상 파절의 주된 기원이며, 구강 내 파절
 
 5. **Veneered zirconia 5-year survival equals metal-ceramic overall, but material fracture rate is 10× higher**: SR of 35 studies (n=5,275 implant-supported crowns) shows 5-year survival of 97.6% for zirconia-ceramic vs. 98.3% for metal-ceramic (NS), yet material fracture is 2.1% vs. 0.2% (p=0.001). Chipping rates were nearly identical at 2.8% vs. 2.9% (Pjetursson 2018).
 
-6. **Monolithic zirconia eliminates chipping but faces a short evidence base**: The first SR+MA on monolithic zirconia (MZ) CAD/CAM single crowns (9 studies, n=1,657) reports survival of 91–100%, but mean follow-up is only 1.07 years and heterogeneity is very high (I²=93.74%); bruxism is a documented risk factor with marginal integrity dropping to 31.60% in one bruxism cohort (Leitão 2022).
+6. **Monolithic zirconia eliminates chipping but faces a short evidence base**: The first SR+MA on monolithic zirconia (MZ) CAD/CAM single crowns (9 studies, n=1,657) reports survival of 91–100%, but mean follow-up is only 1.07 years and heterogeneity is very high (I²=93.74%); the one included study with bruxism patients (Hansen 2018, 84 crowns) had 31.60% marginal-integrity success but 98.81% survival (Leitão 2022). The later EMG-stratified RCT [[dental-materials/zirconia/bomicke-2026-ceramic-crowns-sleep-bruxism-rct]] (n=109, 3 years, no occlusal guards) found zero technical complications and no survival difference by bruxism status.
 
 7. **Intraoral LTD is real, starts at 6 months, and progresses significantly through 5 years**: The Koenig prospective cohort (n=101 posterior 3Y-TZP monolithic prostheses) confirmed LTD onset at 6 months with localized non-uniform monoclinic clusters; at 5 years, LTD progression was statistically significant but remained at the extreme surface (ISO 25% Vm threshold not exceeded); fracture rate was 4.5% and whether LTD contributed is unresolved; glazing offers no protection at any timepoint (Koenig 2021, Koenig 2024).
 
@@ -165,12 +165,12 @@ The 10× higher material fracture rate in veneered zirconia (2.1% vs. 0.2%, p=0.
 | Mean follow-up | 1.07 years (range 0.3–2.1 yr) |
 | Chipping | None (by definition — monolithic, no veneer) |
 | BOP mean | 29.12% |
-| Bruxism subgroup — marginal integrity | 31.60% |
+| Marginal integrity in the one study with bruxism patients (84 crowns) | 31.60% (survival 98.81%) |
 | Fractures requiring replacement | Reported in 3 of 9 studies |
 | Heterogeneity I² | 93.74% |
 | SR vs. cementation type (p) | 0.730 (NS) |
 
-Monolithic zirconia eliminates the veneer chipping complication entirely and achieves acceptable short-term survival, but the evidence base is constrained by very short follow-up (mean 1.07 years) and high heterogeneity. Bruxism is the standout patient-level risk factor. The key clinical gap this paper opens: long-term survival beyond 2 years, and the role of LTD in explaining fractures — addressed separately by the Koenig cohort (Leitão 2022).
+Monolithic zirconia eliminates the veneer chipping complication entirely and achieves acceptable short-term survival, but the evidence base is constrained by very short follow-up (mean 1.07 years) and high heterogeneity. The bruxism signal rests on a single 84-crown study and was not reproduced by the later RCT (Bömicke 2026). The key clinical gap this paper opens: long-term survival beyond 2 years, and the role of LTD in explaining fractures — addressed separately by the Koenig cohort (Leitão 2022).
 
 **Kowar 2026 — 3-arm FDP RCT: Monolithic Zirconia vs Veneered Zirconia vs Ti-Ceramic (1yr, n=49/63 FDPs, Brånemark Clinic Gothenburg):**
 
@@ -334,7 +334,7 @@ Warreth (2020) and Cesar (2024) jointly support monolithic 3Y-TZP or low-alumina
 
 **Thread 2 — Veneered vs. monolithic construction for implant-supported crowns**
 
-Pjetursson (2018) shows that veneered zirconia-ceramic achieves 5-year survival equivalent to metal-ceramic (97.6% vs. 98.3%), but at the cost of a 10× higher material fracture rate (2.1% vs. 0.2%, p=0.001). Leitão (2022) confirms that monolithic zirconia eliminates the chipping problem entirely and achieves 91–100% short-term survival, but the mean follow-up is only 1.07 years and bruxism dramatically worsens marginal integrity (31.60%). The practical decision rule: for non-bruxers, monolithic zirconia reduces the dominant complication of veneered systems (chipping); for bruxers, both veneered and monolithic carry elevated risk, and the choice should be accompanied by occlusal protection and close surveillance.
+Pjetursson (2018) shows that veneered zirconia-ceramic achieves 5-year survival equivalent to metal-ceramic (97.6% vs. 98.3%), but at the cost of a 10× higher material fracture rate (2.1% vs. 0.2%, p=0.001). Leitão (2022) confirms that monolithic zirconia eliminates the chipping problem entirely and achieves 91–100% short-term survival, but the mean follow-up is only 1.07 years and its low marginal-integrity figure (31.60%) comes from one study with bruxism patients. The practical decision rule: for non-bruxers, monolithic zirconia removes the chipping mode of veneered systems; for bruxers, monolithic zirconia or lithium disilicate single crowns performed like those in non-bruxers over 3 years even without guards (Bömicke 2026), though the trial could not exclude rare fractures and both vertical root fractures occurred in bruxers, so surveillance remains reasonable.
 
 **Thread 3 — Surface finishing decisions at chairside delivery**
 
@@ -358,7 +358,8 @@ When veneered zirconia chips or fractures, intraoral repair is the first-line op
 - [[dental-materials/zirconia/kwon-2024-strength-limiting-defects-zirconia-cad-cam]] — CAD/CAM milling defects vs. intrinsic blank flaws as fracture origins; polishing paradox; Weibull analysis
 - [[dental-materials/zirconia/cesar-2024-dental-zirconia-15years-material-processing]] — definitive generational taxonomy (3Y → 5Y → multilayer); powder technology; sintering; alumina/yttria trade-off
 - [[dental-materials/zirconia/pjetursson-2018-zirconia-metal-ceramic-crown-survival-sr]] — SR, 35 studies, n=5,275: veneered zirconia vs. metal-ceramic implant-supported crowns, 5-year survival and complication rates
-- [[dental-materials/zirconia/leitao-2022-monolithic-zirconia-single-crown-survival-sr]] — SR+MA, 9 studies, n=1,657: first meta-analysis specifically on monolithic zirconia single crowns; bruxism risk; short follow-up caveat
+- [[dental-materials/zirconia/leitao-2022-monolithic-zirconia-single-crown-survival-sr]] — SR+MA, 9 studies, n=1,657: first meta-analysis specifically on monolithic zirconia single crowns; single-study bruxism signal; short follow-up caveat
+- [[dental-materials/zirconia/bomicke-2026-ceramic-crowns-sleep-bruxism-rct]] — RCT, n=109, 3 years: EMG-confirmed sleep bruxism, monolithic lithium disilicate vs zirconia molar crowns, no guards; no technical complications
 - [[dental-materials/zirconia/koenig-2021-ltd-monolithic-zirconia-prospective]] — first prospective clinical LTD documentation, 2-year: onset at 6 months, two LTD mechanisms, glazing non-protective
 - [[dental-materials/zirconia/koenig-2024-ltd-monolithic-zirconia-5year-prospective]] — 5-year prospective LTD follow-up: significant progression, nanoparticle concern, 4.5% fracture rate
 - [[dental-materials/ceramic/alqarawi-2022-intraoral-repair-fractured-ceramics-review]] — intraoral ceramic repair protocol by substrate; two-substrate protocol for veneered zirconia; bond strength as critical determinant
