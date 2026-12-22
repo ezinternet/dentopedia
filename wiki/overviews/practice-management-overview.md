@@ -95,7 +95,7 @@ Five evidence clusters structure this synthesis:
 
 | Study | Type | Core contribution |
 |---|---|---|
-| [[practice-management/yansane-2020-patient-safety-culture-dentistry-assessment]] | cross-sectional | AHRQ MOSPSC adapted for dentistry (n=656, 4 US dental institutions): medical outperformed dental on 9/10 safety dimensions; dental relative strengths = organizational learning (85%) + teamwork (79%); work pressure worst (32%). |
+| [[practice-management/yansane-2020-patient-safety-culture-dentistry-assessment]] | cross-sectional | AHRQ MOSPSC adapted for dentistry (n=656, 4 US dental institutions): medical outperformed dental on 9/10 safety dimensions; dental relative strengths = organizational learning (85%) + teamwork (79%). |
 | [[practice-management/bailey-2021-patient-safety-culture-primary-dental-care]] | narrative-review | 95% of dental care in primary care but safety research from secondary settings; error is systemic not individual; second-victim recognition; over-regulation suppresses open reporting. |
 | [[practice-management/bailey-2025-patient-safety-dentistry-decade]] | narrative-review | Safety I→II transition; HALT/IMSAFE frameworks; CRM for hierarchy; wrong-tooth extraction removed from NHS never-events 2021; PSIRF + NHS primary-care safety strategy 2024. |
 | [[practice-management/padmanabhan-2024-patient-safety-dentistry-narrative]] | narrative-review | 7 barriers (historical focus, low perceived risk, no standardised reporting, professional autonomy, dispersed practice, profit, no culture) + 7-component institutional framework. |
