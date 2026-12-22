@@ -12,13 +12,6 @@ source_collection: pubmed-text
 text_path: /Users/oracleneo/llm-wiki/papers/alqahtani-2020-condensing-osteitis-implant-gbr-delayed.txt
 text_filename: alqahtani-2020-condensing-osteitis-implant-gbr-delayed.txt
 tags: [condensing-osteitis, hyperdense-lesion, GBR, delayed-implant, bone-sclerosis, mandibular-premolar]
-relations:
-  - target: implants/survival/taghsimi-2022-implant-hyperdense-jaw-lesions-narrative-review
-    type: supports
-    note: "Alqahtani 2020 is a case-level instance; GBR-then-delayed approach contrasts with Hassan 2023 immediate approach"
-  - target: implants/survival/hassan-2023-basal-implant-condensing-osteitis-hyperdense-mandibular
-    type: contrasts
-    note: "Alqahtani 2020 uses GBR + 6-month delay vs Hassan 2023 immediate basal implant — two protocols compared"
 ---
 
 ## Three-line Summary
