@@ -14,8 +14,6 @@ tags: [clear-aligner, predictability, tooth-movement-accuracy, rotation, intrusi
 relations:
   - type: extends
     target: clear-aligner-indications-limitations
-  - type: complements
-    target: clear-aligner-attachments-overview
 ---
 
 ## 한국어 핵심요약
