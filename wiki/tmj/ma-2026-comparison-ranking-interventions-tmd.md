@@ -17,7 +17,7 @@ tags: [tmd-mps, myofascial-pain, network-meta-analysis, lidocaine-injection, isc
 relations:
   - type: extends
     target: haggman-henrikson-2017-pharmacological-orofacial-pain-sr-ma
-  - type: refines
+  - type: reinforces
     target: saini-2024-botulinum-toxin-tmd-sr-ma
   - type: applies-to
     target: menendez-torre-2023-dry-needling-vs-manual-therapy-tmd-nma
@@ -71,6 +71,6 @@ This Bayesian network meta-analysis, authored entirely by a team from Gansu Univ
 ## Related Papers
 
 - [[tmj/haggman-henrikson-2017-pharmacological-orofacial-pain-sr-ma]] — extends: that NMA covers oral pharmacotherapy (NSAIDs, cyclobenzaprine, clonazepam) for TMD/BMS broadly; this paper covers injectable/procedural pharmacotherapy specifically for the myofascial-pain subtype, and adds a "muscle relaxant pharmacotherapy" node showing no added benefit over minimal conservative treatment.
-- [[tmj/saini-2024-botulinum-toxin-tmd-sr-ma]] and [[tmj/zhu-2020-btx-painful-tmd-sr-ma]] — refines: those standalone BTX SR+MAs report significant pain benefit; this NMA's BTI-vs-BT comparison crosses the null (very low certainty), a more conservative estimate once compared within a broader intervention network with correct uncertainty propagation.
+- [[tmj/saini-2024-botulinum-toxin-tmd-sr-ma]] and [[tmj/zhu-2020-btx-painful-tmd-sr-ma]] — Zhu reports a significant pain benefit, whereas Saini concludes no benefit over placebo; this NMA agrees with Saini (reinforces). Its BTI-vs-BT comparison crosses the null (very low certainty), a more conservative estimate once compared within a broader intervention network with correct uncertainty propagation.
 - [[tmj/menendez-torre-2023-dry-needling-vs-manual-therapy-tmd-nma]] — applies-to: both are TMD NMAs; this paper's acupuncture/manual-therapy/TENS nodes provide a complementary non-injectable comparison set within the same MPS-focused evidence pool.
 - [[overviews/tmd-management-evidence-ladder]] — axis 3 (pharmacotherapy) and axis 2 (non-pharmacological conservative care): this paper's sparse-network/very-low-certainty top rankings reinforce the overview's general caution that most TMD intervention pooled estimates should be read as hypothesis-generating rather than decisive, echoing the Fuentes-Barría 2026 interpretability caveat already logged there for arthrocentesis meta-analyses.
