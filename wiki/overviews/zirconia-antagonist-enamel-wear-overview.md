@@ -150,6 +150,12 @@ Physiological reference values reported in Shah 2024: about 29 μm/year for mola
 
 Badawy's values are reported in mm in the original PDF (verified 2026-12-09). They are an order of magnitude above the other clinical cohorts. Most likely the measurement metrics differ, for example maximum vertical depth against mean depth, though this is not confirmed. Do not pool or directly compare Badawy's absolute values with the other studies. Its within-study polished-vs-glazed comparison remains valid.
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[veneers/maroiu-2026-zirconia-vs-lds-veneers-partial-coverage-3year-retrospective]] [retrospective] — retrospective comparison of 100 restorations at 3 years: no replacement in either group, but 12% of zirconia restorations debonded and none of lithium disilicate. Antagonist wear was not measured, so it does not inform the wear question.
+
 ## Gaps
 
 - Zirconia grade (3Y vs 4Y vs 5Y): two small clinical RCTs that conflict under identical polishing — Hussein 2026 (n=26, product-level: gradient multilayer > 3Y-type) vs Khan 2026 (n=11 pilot, abstract-only with inconsistent CIs: 3Y ≈ 5Y). Hussein conflicts with the in vitro view that grade matters less than surface finish (Aljomard 2022) and needs replication with a stated occlusal-layer grade and a maximum-depth metric.
