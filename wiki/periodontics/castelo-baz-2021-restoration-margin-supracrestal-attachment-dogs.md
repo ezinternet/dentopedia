@@ -14,8 +14,6 @@ tags: [supracrestal-tissue-attachment, deep-margin-elevation, composite, tricalc
 relations:
   - type: reinforces
     target: alam-2024-supracrestal-tissue-attachment-biologic-width
-  - type: related
-    target: schatzle-2001-restoration-margins-periodontal-tissues-26year
 ---
 
 ## Three-line Summary
