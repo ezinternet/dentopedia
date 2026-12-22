@@ -21,7 +21,7 @@ relations:
 > - **PSAA 분류**: 3유형 — 골내형 (intraosseous, Gulec 2025 기준 ~63%), 점막하형 (submucosal, Urechescu 2026 기준 48.6% 최다), 동외형 (extraosseous). 유형별 출혈 위험·처치 전략이 다르다. [확인]
 > - **코호트 간 유형 분포 차이**: 골내형이 Gulec(터키) 63% vs Urechescu(루마니아) 17.6%로 큰 차이 → 모집단·장비·분류 기준 차이 반영; 어느 단일 수치로 개별 환자를 판단할 수 없다. 술전 개인 CBCT 평가가 필수인 이유. [확인]
 > - **직경과 거리**: 직경 >1 mm 동맥은 동저·치조정 거리가 유의하게 감소 → 직경이 클수록 더 위험하다. 치조정 기준 평균 ~16 mm(Gulec), 동저 기준 평균 8.30 mm(Urechescu). [확인]
-> - **출혈 중증도 — Radmand 2023 SR+MA (37편, 11,402상악동; 2026-11-27 추가)**: 평균 직경 1.06 mm; 55%는 <1 mm, **97%는 <2 mm**, 2%만 >2 mm — "상악동거상술 중 PSAA 중증 출혈은 실질적 임상 문제가 아님(생명위협적 출혈 아님)." 반응성 혈관수축이 출혈량을 제한. 직경 >2 mm인 2%만 과다출혈(비생명위협적) 위험 → 사전 계획 필요. [확인]
+> - **출혈 중증도 — Radmand 2023 SR+MA (37편, 11,402상악동; 2026-11-27 추가)**: 평균 직경 1.06 mm; 55%는 <1 mm, 41%는 1–2 mm, **2%만 >2 mm** — "상악동거상술 중 PSAA 중증 출혈은 실질적 임상 문제가 아님(생명위협적 출혈 아님)." 반응성 혈관수축이 출혈량을 제한. 직경 >2 mm인 2%만 과다출혈(비생명위협적) 위험 → 사전 계획 필요. [확인]
 > - **측방창 높이와 위험 분류**: 창 높이 >11 mm에서 골내형 PSAA 비율 유의하게 증가(χ²=19.11, p=0.004; Urechescu 2026). 창 높이 4분류 체계로 술전 계획 단계에서 위험을 예측할 수 있다. [확인]
 > - **출혈 없이 통과하는 전략 (Basma 2021)**: CT에서 대직경 PSAA 분지가 확인되면 — 절제·전기소작 대신 — 피에조전기 기구 (piezoelectric device) 로 슈나이더막 (Schneiderian membrane) 과 함께 혈관을 en bloc 거상. 1증례, 출혈 없음. [확인]
 > - **치조동맥관(Alveolar Antral Artery, AAA) 골관 — Stank 2023 (CBCT 148명; 2026-12-08 추가)**: 골관 검출 57.0%, 평균 관경 0.9 mm, 동저→AAA 거리 P1 6.4 / P2 7.3 / M1 8.4 / M2 8.8 mm — Gulec·Urechescu의 동저 기준 ~7–8.5 mm와 같은 범위. 치아 상실 시 거리 증가는 p=0.067로 **유의하지 않음**. CBCT는 골내형만 보이므로 점막하·동내형은 영상으로 배제 못 함. [확인]
@@ -36,13 +36,13 @@ relations:
 ## Three-line Summary
 
 This overview synthesizes the available evidence on posterior superior alveolar artery (PSAA) / alveolar antral artery (AAA) anatomy (Gulec 2025, Urechescu 2026, Stank 2023, Radmand 2023 SR+MA) and intraoperative hemorrhage management (Basma 2021, Yamamoto 2023, Stank 2023 discussion, Molina 2022 review) for lateral-window sinus floor elevation.
-PSAA is present in 68–79% of sinuses; the largest pooled analysis (Radmand 2023: 37 studies, 11,402 sinuses) confirms mean diameter 1.06 mm with 97% < 2 mm — "life-threatening hemorrhage from PSAA injury is not a genuine clinical concern"; larger arteries sit closer to key landmarks, and lateral windows > 11 mm are more likely to encounter an intraosseous PSAA.
+PSAA is present in 68–79% of sinuses; the largest pooled analysis (Radmand 2023: 37 studies, 11,402 sinuses) confirms mean diameter 1.06 mm with only 2% > 2 mm — "life-threatening hemorrhage from PSAA injury is not a genuine clinical concern"; larger arteries sit closer to key landmarks, and lateral windows > 11 mm are more likely to encounter an intraosseous PSAA.
 Preoperative CBCT-based individualized assessment drives safe window design; the 2% of PSAAs > 2 mm require pre-planned management (piezoelectric en-bloc elevation per Basma 2021, double-window or preventive ligature per the literature Stank 2023 cites), but piezo does not guarantee a bloodless field — Yamamoto 2023 had a pulsatile bleed from a branch inside the wall despite CT and piezo, controlled only after routine measures failed by occluding the bone channel with a titanium screw (n=1).
 
 ## 세줄요약
 
 이 종합 페이지는 측방창 상악동거상술에서 후상치조동맥 (Posterior Superior Alveolar Artery, PSAA) 출혈 관리에 관한 현재 보유 근거를 통합한다: 해부 특성화(Gulec 2025, Urechescu 2026, Stank 2023, Radmand 2023 SR+MA 37편)와 술중 처치(Basma 2021, Yamamoto 2023, Molina 2022 리뷰).
-가장 큰 메타분석(Radmand 2023: 11,402건)에서 97%의 PSAA는 직경 <2 mm — "PSAA 손상으로 인한 중증 출혈은 실질적 임상 문제가 아님"; 창 높이 >11 mm는 골내형 PSAA와 유의하게 연관(Urechescu 2026).
+가장 큰 메타분석(Radmand 2023: 11,402건)에서 직경 >2 mm인 PSAA는 2%뿐 — "PSAA 손상으로 인한 중증 출혈은 실질적 임상 문제가 아님"; 창 높이 >11 mm는 골내형 PSAA와 유의하게 연관(Urechescu 2026).
 술전 CBCT로 개인화 평가 → 직경 >2 mm(2%)인 경우 사전 계획(피에조 en bloc 거상 Basma 2021, 이중창·예방적 결찰은 Stank 2023의 2차 인용); 피에조를 써도 벽 안쪽 분지 출혈은 생길 수 있고, 통상 지혈이 실패한 골관 출혈은 티타늄 스크류로 관을 막아 멈춘 증례가 있다(Yamamoto 2023, n=1).
 
 ---
