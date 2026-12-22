@@ -150,6 +150,13 @@ Together these two define the page's intellectual coordinate system: Socransky s
 9. **구강세정제는 '군집을 죽이는가, 되돌리는가'로 본다.** 에센셜오일 세정제는 비선택적으로 전 세균을 줄인 뒤 건강 연관 공생균이 먼저 재정착해 dysbiotic 군집을 건강 방향으로 옮겼다(Min 2024 RCT, J&J 후원 — 이해상충 강함). 무알코올 Listerine Zero는 12주간 구인두 군집 구조를 바꾸지 않았다(Plummer 2022). 장기 일상 사용 시 "군집 중립적" 선택지가 있다는 근거이나, 알코올 함유 제품·12주 이후 효과는 미검증.
 6. **미생물총 기반 치료(probiotics 등)는 항생제의 보조/대체 옵션으로 부상하나 표준 진료 편입은 아직 이르다.** S. salivarius K12/M18은 chlorhexidine과 유사한 치은염 개선 효과를 보였고(probiotic mouthwash), postbiotics(사균체)는 생균 대비 안전성·안정성 이점이 있다. 그러나 Bdellovibrio(포식세균)·박테리오파지·OMT(구강 미생물 이식)는 in-vitro/동물 단계가 대부분이며 인체 치주 RCT 부재 — 환자에게 권고하기보다 "연구 중인 대안"으로 소개.
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[periodontics/host-modulation/lundtorp-olsen-2026-probiotics-nspt-periodontal-db-rct]] [rct] — double-blind RCT (n=80): probiotic lozenges with non-surgical therapy depleted red- and orange-complex taxa over 12 weeks, with less bleeding but no attachment gain. An example of ecological modulation with a modest clinical effect.
+- [[implants/surface/kniha-2026-zirconia-titanium-microbial-anterior-rct]] [rct] — split-mouth RCT (n=20, 12 months): zirconia implants had higher alpha diversity than titanium, whereas beta diversity did not differ. Supragingival samples only.
+
 ## Gaps & Future Research
 
 - 매트릭스 표적 치료(Gtf 저해제, matrixome 분해효소)의 임상 전환 미성숙 — 대부분 in-vitro/전임상.
