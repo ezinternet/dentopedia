@@ -10,11 +10,6 @@ category: [implants/full-arch]
 evidence_level: retrospective
 source_collection: pubmed-abstract
 tags: [All-on-4, All-on-6, full-arch, edentulous, immediate-loading, implant-number, survival-rate, MBL, risk-factors, bruxism, smoking, cantilever, Peking-University]
-relations:
-  - type: primary-data
-    target: shao-2026-all-on-four-vs-all-on-six-sr-ma
-  - type: related
-    target: la-monaca-2022-immediate-flapless-full-arch-rehabilitation
 ---
 
 > [!summary] 한국어 핵심요약
