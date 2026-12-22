@@ -25,7 +25,7 @@ Cross-sectional survey (n=369 Turkish dentists, 2026; Healthcare Basel) evaluati
 
 Although 45.8% had basic LAST knowledge and 40.1% calculated LA dose by body weight, only 3.3% had prepared an emergency response plan and 2.2% were prepared to use lipid emulsion — indicating a gap between general awareness and actionable emergency preparedness.
 
-Specialists/academics had significantly higher lipid emulsion knowledge than general dentists (H(2)=13.129; p=0.001), but effect size was small (ε²=0.030), and years of experience showed no significant association with knowledge level.
+Specialists/academics had significantly higher lipid emulsion knowledge than general dentists (H(2)=13.129; p=0.001), but effect size was small (ε²=0.030), and years of experience showed no linear (Spearman) association but was significant in the multinomial model (p=0.036; age p=0.002).
 
 ## 세줄요약
 
@@ -33,4 +33,4 @@ Specialists/academics had significantly higher lipid emulsion knowledge than gen
 
 기본 LAST 지식 45.8%, 체중 기반 용량 계산 40.1%이나 응급대응 계획 수립 3.3%, 리피드 에멀전 사용 준비 2.2% — 인식과 실제 준비 간 격차.
 
-전공의/전문의·학자가 일반 치과의사보다 높은 지식수준 (p=0.001) 이나 효과 크기 작음; 임상경력과 지식수준 간 유의한 연관 없음.
+전공의/전문의·학자가 일반 치과의사보다 높은 지식수준 (p=0.001) 이나 효과 크기 작음; 임상경력은 선형 상관은 없으나 다항 로지스틱 모형에서는 유의(p=0.036; 연령 p=0.002).
