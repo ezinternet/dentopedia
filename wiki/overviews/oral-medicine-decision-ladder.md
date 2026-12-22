@@ -229,6 +229,12 @@ OLP 진정한 악성변환률은 0.5–1.4%(Gonzalez-Moles 2021; 과거 5%는 �
 - [x] OMS 진단·치료 프로토콜 → [[overviews/odontogenic-maxillary-sinusitis-overview]] (+ [[overviews/odontogenic-maxillary-sinus-lavage-overview]])로 실현.
 - [ ] `wiki/overviews/oral-mucosal-lesion-differential.md` — OLK·OLP·RAS·candidiasis 감별. (부분 실현: 정상 변이 → [[overviews/oral-mucosal-normal-variants-prevalence-diagnosis-overview]], 면역매개 → [[overviews/oral-immune-mediated-mucosal-disease-overview]])
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[tmj/vazquez-delgado-2010-myofascial-pain-differential-diagnosis-treatment]] [narrative-review, abstract-only] — expert review of masticatory myofascial pain: spray-and-stretch and trigger-point injection are favoured, and chronic cases do worse because of associated mood and anxiety disorders. It belongs in the differential for burning or diffuse facial pain.
+
 ## Related overviews
 
 - [[overviews/drug-clinical-decision-ladder]] — 항생제·진통제 (OMS·RAS 보조)
