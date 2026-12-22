@@ -11,11 +11,6 @@ pdf_path: /Users/oracleneo/llm-wiki/papers/yang-2020-new-classification-system-p
 pdf_filename: yang-2020-new-classification-system-periodontal-peri-implant.pdf
 source_collection: external
 tags: [classification, 2017-world-workshop, periodontitis-staging, periodontitis-grading, case-definition, peri-implantitis, peri-implant-mucositis, gingival-phenotype, periodontal-health]
-relations:
-  - type: related
-    target: caton-2018-classification-scheme-periodontal-periimplant-diseases
-  - type: related
-    target: papapanou-2018-periodontitis-classification-consensus-2017
 ---
 
 ## Three-line Summary
