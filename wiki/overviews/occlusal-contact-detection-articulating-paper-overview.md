@@ -10,6 +10,7 @@ source_papers:
   - wiki/occlusion/didier-2026-occlusal-contacts-ios-vs-carbon-paper-concordance.md
   - wiki/occlusion/velasquez-2022-occlusal-analysis-natural-dentition-sr.md
   - wiki/occlusion/gozen-2025-occlusal-force-distribution-digital-analysis-implant-in-vivo.md
+  - wiki/occlusion/wang-2024-changes-occlusal-contacts-cementation-zirconia.md
 tags: [occlusal-indicator, articulating-paper, shim-stock, t-scan, occlusense, intraoral-scanner, occlusal-adjustment, accuracy]
 ---
 
@@ -87,6 +88,12 @@ The bridge between layers is **non-interchangeability**: digital occlusal maps d
 **4. Digital ↔ conventional:**
 - Digital maps and carbon paper **disagree** (κ 0.07–0.20) — use them as complements, knowing IOS red+orange overestimates and red-only underestimates.
 - Within digital, **IOS = position, OccluSense = force** — they pair, not compete.
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[occlusion/wang-2024-changes-occlusal-contacts-cementation-zirconia]] [in-vitro] — bench study of 30 zirconia crowns: contact area more than doubled after cementation with both 70 μm and 120 μm cement spaces, despite adjustment before cementation. Recheck occlusion after cementation, whatever indicator was used before.
 
 ## Gaps & Future Research
 
