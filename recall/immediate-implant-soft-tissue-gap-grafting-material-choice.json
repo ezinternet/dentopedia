@@ -1,0 +1,49 @@
+{
+  "overview": "immediate-implant-soft-tissue-gap-grafting-material-choice",
+  "date": "2026-12-23",
+  "title": "즉시식립 이식재 선택 — 리콜",
+  "source_wiki": [
+    "wiki/overviews/immediate-implant-soft-tissue-gap-grafting-material-choice.md"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "q": "간극 골이식(gap ≥2 mm)의 이득과 대가로 옳은 것은?",
+      "opts": [
+        "생존율이 크게 오르고 합병증은 없다",
+        "협측 수평 흡수가 약 0.52 mm 줄지만 전체 합병증은 늘었다(RR 3.50, 낮은 확실성)",
+        "효과가 없다",
+        "합병증만 줄어든다"
+      ],
+      "ans": 1,
+      "rat": "Zaki 2021: 수평 흡수 MD −0.52 mm, PES +1.49, 생존율 영향 없음, 합병증 RR 3.50(낮은 확실성). 심미 목적의 이식이지 생존 목적이 아니다.",
+      "cite": "overviews/immediate-implant-soft-tissue-gap-grafting-material-choice"
+    },
+    {
+      "id": "q2",
+      "q": "결합조직이식(CTG)과 점막두께에서 동등했던 콜라겐 기질은?",
+      "opts": [
+        "교차결합된 부피안정형 VCMX",
+        "비교차결합 XCM",
+        "모든 콜라겐 기질",
+        "콜라겐 스펀지"
+      ],
+      "ans": 0,
+      "rat": "Rios-Osorio 2025(RCT 17편): VCMX는 CTG와 동등(MD 0.02 mm), 비교차결합 XCM은 열등(MD −0.27 mm). 각화점막 폭이 목표면 FGG가 XCM보다 1.47 mm 넓었다.",
+      "cite": "overviews/immediate-implant-soft-tissue-gap-grafting-material-choice"
+    },
+    {
+      "id": "q3",
+      "q": "얇은 부위에서 맞춤형 치유지대주만 쓰면 충분한가?",
+      "opts": [
+        "충분하다 — CTG와 같다",
+        "CTG보다 우수하다",
+        "퇴축이 전혀 없다",
+        "불충분하다 — 퇴축 −1.54 mm vs CTG −0.74 mm"
+      ],
+      "ans": 3,
+      "rat": "Fettouh 2024. CTG는 부피를 늘리기보다 치은 수준을 유지하는 역할이다(Torra-Moneny 2024). 환자 기대치를 여기에 맞춘다.",
+      "cite": "overviews/immediate-implant-soft-tissue-gap-grafting-material-choice"
+    }
+  ]
+}
