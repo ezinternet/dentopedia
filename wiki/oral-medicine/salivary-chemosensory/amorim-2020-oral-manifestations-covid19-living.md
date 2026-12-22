@@ -10,8 +10,13 @@ evidence_level: sr
 source_collection: pubmed-abstract
 full_text: false
 pmid: "32914677"
+superseded_by: amorim-2021-oral-manifestations-covid19-6month
+superseded_scope: partial
 tags: [covid-19, oral-manifestations, taste-disorders, dysgeusia, hypogeusia, ageusia, oral-mucosal-lesions, sars-cov-2, systematic-review, meta-analysis, living-sr, gustatory-impairment]
 ---
+
+> [!note] Partially superseded → [[amorim-2021-oral-manifestations-covid19-6month]]
+> The same group's 6-month update of this living review (183 studies, 64,876 patients vs 40 studies, 10,228) replaces the pooled estimates: taste disorders 38% (was 45%), OR with a positive COVID-19 test 7.54 (was 12.68), and it adds xerostomia (43%). The direction of the findings is unchanged. This page still holds the lesion-timing description (mild vs hospitalized). (set 2026-12-23)
 
 ## Three-line Summary
 
