@@ -10,10 +10,6 @@ source_papers:
   - wiki/implants/osteotomy-thermal/kniha-2020-implant-removal-thermal-necrosis-pilot.md
   - wiki/implants/osteotomy-thermal/timon-2019-thermal-osteonecrosis-bone-drilling-orthopedic.md
 tags: [thermal-osteonecrosis, 47-degree-threshold, eriksson, cortical-bone-thickness, species-translation-gap, bone-necrosis-threshold, thermo-explantation, in-vivo-temperature]
-relations:
-  - type: companion
-    target: overviews/osteotomy-drilling-heat-determinants-irrigation-overview
-    note: Companion overview; this page examines the threshold foundation, that page ranks the heat-generation determinants and mitigations
 ---
 
 > [!summary] 한국어 핵심요약
