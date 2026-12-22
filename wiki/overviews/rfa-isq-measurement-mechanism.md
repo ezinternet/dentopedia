@@ -39,6 +39,7 @@ relations:
 > - **기기 세대 주의**: 구형 유선 Osstell은 Mentor/IDx 대비 ISQ를 약 9–10 과소평가 — 세대 간 ISQ 비교·풀링에는 보정이 필요하다 (Debruyne 2017).
 > - **임상 한 줄**: ISQ가 낮다는 것은 "임플란트가 헐겁다"가 아니라 **"이 시스템이 무르게 운다"** 는 뜻이다. 원인은 골질·계면 미성숙·지지 레벨 하강 셋 중 하나이고, 셋의 처치는 각각 다르다.
 > - 기전 4편(Meredith 1996·Sennerby 2008·Bhandarkar 2023·Debruyne 2017)의 개별 내용은 [확인]. 기전→관찰 연결은 각 논문 위에 얹은 **종합 추론**이며 별도 검증 연구가 있는 것은 아니다.
+> - **[2026-12-23 보강] 강성↑ → 변위↓가 두 번 더 직접 실측됐다**: Pagliani 2013(우골 30부위, 횡력 25 N)은 RFA와 횡방향 변위가 역상관(P≤0.001), Brizuela-Velasco 2015(소 갈비뼈 임플란트 19개, 100 N)는 ISQ와 미세동요의 역상관 r=0.91/0.86. 이 '변위'는 **일정한 힘을 줬을 때의 휨**이므로 임상 동요도 검사와는 다르다. 측정 재현성은 급내상관계수(Intraclass Correlation Coefficient, ICC) 0.96–0.97로 높지만, 반복 측정이 3 ISQ 미만으로 일치한 임플란트는 46–59%뿐(Parmar 2024) — **3 ISQ 안팎의 변화는 해석하지 않는다.**
 
 ## Three-line Summary
 
@@ -126,6 +127,21 @@ The value of stating the mechanism is that several separately-catalogued empiric
 
 The `f = (1/2π)√(k/m)` framing and the beam/fulcrum language are **general vibration and beam mechanics, not claims from a held paper.** Bhandarkar 2023 supplies a mass–spring–damper model of an implant, which is the held-paper anchor for the modelling approach; it does not publish a fulcrum analysis of crestal cortical dominance. The right-hand column of the table above is therefore **synthesis-grade reasoning applied to observations each paper independently reports** — it is how the held findings cohere, not an additional finding with its own evidence. Anyone citing this page should cite the left column's papers for the facts and treat the mechanism as the reading, per Rule #4's boundary between clinical reasoning and citable factual claims.
 
+## Added 2026-12-23 — direct displacement evidence and the size of measurement noise
+
+**Displacement, measured rather than modelled.** Two bench studies test the Bhandarkar prediction (stiffer system, smaller displacement):
+
+| Paper | Set-up | Result |
+|---|---|---|
+| [[implants/isq/pagliani-2013-rfa-lateral-displacement]] | 30 sites in bovine bone, 25 N lateral force (abstract only) | RFA inversely correlated with lateral displacement and with flex constant (μm/N), P≤0.001; both tracked CBCT bone density |
+| [[implants/isq/brizuela-velasco-2015-insertion-torque-isq-micromobility]] | 19 implants in fresh cow rib, 100 N, microscope at 2 μm resolution | ISQ vs micromotion inverse and linear, r=0.91 and 0.86; insertion torque vs micromotion inverse but non-linear (R²=0.78) |
+
+With Sennerby 2015 this makes three independent bench confirmations. It does not soften the "ISQ is not a mobility test" rule. These studies hold the force constant and read the deflection, so they measure stiffness. A clinical mobility check asks whether the interface has failed, which is the question Nedir 2004 found RFA could not answer reliably.
+
+**How much of a change is real?** [[implants/isq/herrero-climent-2013-osstell-isq-reliability-icc]] (85 implants, ICC 0.97) and [[implants/isq/parmar-2024-dependability-osstell-isq-measuring]] (60 implants, ICC 0.96) both conclude that a single reading is dependable. Parmar also reports that repeated readings agreed within 3 ISQ in only 46.3% (Type I) and 58.6% (Type II) of implants. A high ICC says implants are ranked consistently; it does not say one implant's number is stable to the unit. A change of about 3 ISQ between visits is therefore within measurement noise. [미검증: the 3-ISQ reading rule is this page's inference, not a cut-off either paper validated]
+
+**The peg.** [[implants/isq/won-2008-smartpeg-sterilization-rfa-implant-stability]]: ISQ was unchanged over 400 repeated measurements and 400 attach–detach cycles, and the magnet failed only from 150°C (2/8 after 5 min, 8/8 after 10 min), above autoclave temperature. The magnet is the part that couples the pulse to the system, so heat, not reuse, is what breaks the chain.
+
 ## What the Mechanism Does NOT License
 
 - **ISQ is not a mobility test.** Nedir 2004 is the direct evidence; the mechanism explains why this is structural rather than a device defect. A clinically mobile implant may still return a number.
@@ -167,3 +183,9 @@ The `f = (1/2π)√(k/m)` framing and the beam/fulcrum language are **general vi
 - 기전 4편의 개별 내용 = [확인] (본 세션에서 각 wiki 페이지 직접 판독).
 - Chatvaratthana 2017 · Nedir 2004 수치 = [확인] (본 세션에서 wiki 페이지 직접 판독).
 - 기전 → 관찰 연결(위 "What the Mechanism Explains" 표 우측 열) = 종합 추론. 각 좌측 논문은 [확인]이나 연결 자체를 검증한 연구는 보유하고 있지 않다.
+**변위 직접 실측·재현성 (added 2026-12-23)**
+- [[implants/isq/pagliani-2013-rfa-lateral-displacement]] — RFA ↔ lateral displacement inverse, P≤0.001
+- [[implants/isq/brizuela-velasco-2015-insertion-torque-isq-micromobility]] — ISQ ↔ micromotion r=0.91/0.86
+- [[implants/isq/herrero-climent-2013-osstell-isq-reliability-icc]] — ICC 0.97; SmartPeg I ≈ II
+- [[implants/isq/parmar-2024-dependability-osstell-isq-measuring]] — ICC 0.96, but <3 ISQ agreement in only 46–59%
+- [[implants/isq/won-2008-smartpeg-sterilization-rfa-implant-stability]] — reuse and autoclaving do not shift ISQ; magnet fails from 150°C
