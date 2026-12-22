@@ -24,6 +24,7 @@ source_papers:
   - wiki/drug/mronj/masri-2026-therapeutic-window-timing-dentoalveolar.md
   - wiki/drug/mronj/pereira-santos-2026-mronj-risk-related-to-dental.md
   - wiki/drug/mronj/wick-2022-risk-factors-associated-with.md
+  - wiki/implants/survival/kindaro-2026-parathyroid-hormone-implant-osseointegration-osteoporosis-sr.md
 evidence_level: synthesis
 source: synthesis
 agenda: agenda/2026-05-27_drug-overview-split.md
@@ -291,6 +292,12 @@ Implants placed after antiresorptive initiation carry 23% failure (83% MRONJ-rel
 | BP→Dmab 전환은 DRONJ 발생 시점을 앞당기나 중증도·예후에는 영향 없음 | 낮음 (단일 기관 retrospective) | Cho 2026 |
 
 ---
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[implants/survival/kindaro-2026-parathyroid-hormone-implant-osseointegration-osteoporosis-sr]] [sr] — systematic review of 12 animal studies: intermittent parathyroid hormone improved osseointegration in osteoporotic models, and no human study was found. An anabolic alternative worth raising with the physician, without implant outcome data.
 
 ## Related Papers
 
