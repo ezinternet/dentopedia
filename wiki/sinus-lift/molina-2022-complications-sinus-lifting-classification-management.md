@@ -79,7 +79,7 @@ This narrative review by the University Complutense Madrid group (Molina, Sanz-S
 
 ## Related Papers
 
-- [[sinus-lift/lateral/radmand-2023-anatomic-evaluation-posterior-superior-alveolar]] — SR+MA (37 studies, 11,402 sinuses): confirms PSAA injury "not a genuine clinical concern" in 97% of cases; supports anatomy-based manageability of hemorrhage.
+- [[sinus-lift/lateral/radmand-2023-anatomic-evaluation-posterior-superior-alveolar]] — SR+MA (37 studies, 11,402 sinuses): life-threatening hemorrhage "not a genuine clinical concern"; only 2% of PSAAs exceed 2 mm; supports anatomy-based manageability of hemorrhage.
 - [[sinus-lift/lateral/basma-2021-large-artery-management-maxillary-sinus]] — Case report documenting piezoelectric en-bloc elevation as a zero-hemorrhage strategy for large PSAA.
 - [[sinus-lift/lateral/gulec-2025-psaa-cbct-maxillary-sinus-anatomy]] — CBCT anatomy study; provides the PSAA diameter data underlying hemorrhage risk stratification.
 - [[overviews/psaa-hemorrhage-management-lateral-sinus-lift-overview]] — parent synthesis of PSAA anatomy + hemorrhage management evidence.
