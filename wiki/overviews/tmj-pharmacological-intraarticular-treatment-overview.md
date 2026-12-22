@@ -32,7 +32,7 @@ relations:
 > - **관절내형 (iTMD) — 최대 NMA (Al-Hamed 2026, 23 RCT, 1264명)**: 원판 변위 (Disc Displacement, DD)에서 MESNA·히알루론산 (Hyaluronate, HA) 관절강세척이 단기+장기 통증 유의 감소; 악관절 골관절염 (TMJ Osteoarthritis, OA)에서 팔미토일에탄올아미드 (Palmitoylethanolamide, PEA)·아보카도-콩 추출물 단기, 글루코사민 (Glucosamine)+HA 장기 통증·최대개구량 (Maximum Mouth Opening, MMO) 개선 — **전부 낮음~매우 낮음 근거, MCID 미달 추정치 다수**.
 > - **관절강세척 보조 주사제 위계 (Zhang 2024 SR)**: HA > PRP(유망, 이질성 큼) > 코르티코스테로이드(단기만, 연 1–3회 연골 손상 한계) — 식염수 단독 세척도 의미 있는 효과.
 > - **i-PRF 결정적 근거 (Bader Alzamanan 2026, TSA 확인)**: 관절강세척 + 주입형 혈소판농축섬유소 (Injectable Platelet-Rich Fibrin, i-PRF) 통증 MD −1.62 VAS (95% CI −2.28~−0.96), 3·6·9–12개월 유지; MMO +5.03 mm — **TSA가 통증 결과를 결론적·충분 검정력으로 확인** (추가 시험 불필요). 단 높은 이질성(I²=73–85%).
-> - **근육형 (Myogenous) — 보툴리눔독소 (Botulinum Toxin A, BTX-A)**: 근막통증에서 위약 대비 통증 유의 감소 (Saini 2024, 저~중등 GRADE; Zhu 2020 확인) — **MMO는 무효**. **[2026-12-16 하향]** RCT만 모은 최신 SR(De Santana 2026, 10 RCT)에선 위약(식염수) 대비 **일관된 우월성이 없고** 불응성 근막통 시험에서만 약 50% 통증 감소; 효과 8–24주, 40–100 U 범위 용량-반응 없음 → **보존치료 실패한 선택된 불응 환자 한정**.
+> - **근육형 (Myogenous) — 보툴리눔독소 (Botulinum Toxin A, BTX-A)**: 근막통증에서 위약 대비 근거가 엇갈림 (Zhu 2020 유의 감소, Saini 2024 비유의) — **MMO는 무효**. **[2026-12-16 하향]** RCT만 모은 최신 SR(De Santana 2026, 10 RCT)에선 위약(식염수) 대비 **일관된 우월성이 없고** 불응성 근막통 시험에서만 약 50% 통증 감소; 효과 8–24주, 40–100 U 범위 용량-반응 없음 → **보존치료 실패한 선택된 불응 환자 한정**.
 > - **[2026-12-16 추가] 관절강세척 '단독'의 우월성은 입증 안 됨**: 비교군을 보존치료·관절내 주사·관절경까지 넓힌 32 RCT(n = 1,247)에서 통증 차이 없음 (VAS MD −0.25, p = 0.55), 개구량은 오히려 비교군 우세 (Valenzuela-Fuenzalida 2026, 매우 낮음). 또한 관절강세척 메타분석들은 I² 85–98% 이질성·mm 결과에 표준화평균차를 쓰는 문제로 통합치가 해석 불가할 수 있다 (Fuentes-Barría 2026 서신) — 아래 i-PRF 수치(I² 73–85%)도 방향성 위주로 읽을 것.
 > - **근육형 전신약물 — 시클로벤자프린 (Cyclobenzaprine)**: SBU NMA (Häggman-Henrikson 2017) TMD-근육 최고 순위(SUCRA) — 단 진정 부작용, 단기 처방 원칙; 다른 근이완제는 위약과 유의차 없음.
 > - **난치성 만성 TMD — 덱스트로스 증식치료 (Dextrose Prolotherapy)**: 스플린트·BTX·관절강내 스테로이드·관절세정술 모두 실패한 19명 후향적 연구(Park 2024), NRS 5.7→1.7, MMO 34.5→38.8 mm — 연조직형·골관절염형 모두 반응. **소규모 비대조, 대조군 있는 전향적 연구 필요**. [2026-12-16] 악관절 과운동·재발성 탈구에서 위약 대조 RCT 3편 모두 덱스트로스가 위약보다 낫지 않았다 (Abrahamsson 2020 SR) — 적응증은 다르지만, 대조군이 있을 때 효과가 사라진 선례.
@@ -43,7 +43,7 @@ relations:
 
 Synthesis of 13 papers (11 SR/MA + 1 methodological letter + 1 retrospective) covering pharmacological and intraarticular treatments for TMD across muscle and joint subtypes: the central clinical axis is subtype — myogenous (BTX-A, cyclobenzaprine) vs intra-articular (HA, MESNA, glucosamine, PRP/i-PRF, corticosteroids) — with prolotherapy emerging for refractory cases.
 
-Al-Hamed 2026 (23 RCTs, 1,264 patients) is the definitive intra-articular pharmacological NMA: for disc displacement, MESNA + HA arthrocentesis provides short- and long-term pain relief; for TMJ OA, glucosamine + HA shows the only significant long-term effect on both pain and MMO; Bader Alzamanan 2026 TSA-confirms i-PRF arthrocentesis pain benefit (MD −1.62, conclusive) though at I²=73–85%; arthrocentesis alone shows no superiority once comparators are broadened (Valenzuela-Fuenzalida 2026, 32 RCTs, VAS MD −0.25, p=0.55), and high-heterogeneity arthrocentesis pools should be read for direction only (Fuentes-Barría 2026); BTX-A reduces myofascial pain but not MMO (Saini 2024), yet an RCT-only review found no consistent superiority over saline outside refractory myofascial pain (De Santana 2026).
+Al-Hamed 2026 (23 RCTs, 1,264 patients) is the definitive intra-articular pharmacological NMA: for disc displacement, MESNA + HA arthrocentesis provides short- and long-term pain relief; for TMJ OA, glucosamine + HA shows the only significant long-term effect on both pain and MMO; Bader Alzamanan 2026 TSA-confirms i-PRF arthrocentesis pain benefit (MD −1.62, conclusive) though at I²=73–85%; arthrocentesis alone shows no superiority once comparators are broadened (Valenzuela-Fuenzalida 2026, 32 RCTs, VAS MD −0.25, p=0.55), and high-heterogeneity arthrocentesis pools should be read for direction only (Fuentes-Barría 2026); BTX-A evidence versus placebo is split for pain (Zhu 2020 positive, Saini 2024 null) with no MMO gain, and an RCT-only review found no consistent superiority over saline outside refractory myofascial pain (De Santana 2026).
 
 The entirety of this evidence sits at low to very low certainty — no pharmacological agent can be confidently recommended for TMD in 2026; treatment should be guided by clinical judgment, subtype diagnosis, and a non-pharmacological-first hierarchy (manual therapy, top-2 in both myogenous NMAs, is the sturdier non-drug first choice; PBMT's NMA rank is not borne out by laser-only reviews, Wu 2021).
 
@@ -153,16 +153,15 @@ i-PRF는 현재 위계에서 PRP 다음 또는 동급의 유망한 보조 선택
 
 ## §6. 근육형 — 보툴리눔독소 A (BTX-A)
 
-*Saini 2024 SR+MA (PLoS ONE; extends Zhu 2020)*
+*Zhu 2020 SR+MA (유리) vs Saini 2024 SR+MA (비유의) — 2026-12-22 원문 대조로 정정*
 
 | 결과 | 효과 | 아형 | GRADE | 비고 |
 |---|---|---|---|---|
-| 통증 (VAS/NRS) | 위약 대비 **유의 감소** | 근막통증 > 기타 | 낮음~중등 | 3–6개월 유지, 재주사 필요 |
+| 통증 (VAS) | **상충**: Zhu 위약보다 우수, Saini 1·3·6개월 비유의 | 근막통증 (Zhu) | 미보고 (Saini) | Saini 통합은 4편뿐 |
 | MMO | **유의차 없음** | — | — | 관절 역학에 작용 안 함 |
-| QoL | 포함 (일부 개선) | — | 낮음 | |
 
 **임상 적용 원칙**:
-- **[2026-12-16] RCT 전용 SR의 하향**: [[botulinum-toxin/desantana-2026-botulinum-toxin-type-myogenous-temporomandibular]] (10 RCT, 2025-12까지, 통합 부적절 판정) — 위약 대조 시험에서 BoNT-A는 식염수보다 일관되게 낫지 않았고, 불응성 근막통 시험에서만 약 50% 통증 감소·압통역치 상승; 효과 8–24주(정점 8–16주), 총 40–100 U에서 용량-반응 없음, 이상반응은 대체로 경미·일과성. 위 Saini 2024의 '위약 대비 유의 감소'는 이 기준으로 읽는다.
+- **[2026-12-16] RCT 전용 SR의 하향**: [[botulinum-toxin/desantana-2026-botulinum-toxin-type-myogenous-temporomandibular]] (10 RCT, 2025-12까지, 통합 부적절 판정) — 위약 대조 시험에서 BoNT-A는 식염수보다 일관되게 낫지 않았고, 불응성 근막통 시험에서만 약 50% 통증 감소·압통역치 상승; 효과 8–24주(정점 8–16주), 총 40–100 U에서 용량-반응 없음, 이상반응은 대체로 경미·일과성. Saini 2024의 비유의 결론과 같은 방향이다.
 - BTX-A는 물리치료 **불응 후 escalation** — 1차가 아님, 그리고 **선택된 불응 환자 한정** (de Melo 2020: BTX = 도수치료 동등, 우월하지 않음; De Santana 2026)
 - 근막통증 아형에서 효과 가장 일관적 — 관절성·원판 변위 근거 불충분
 - 효과 3–6개월, 반복 주사 계획 필요
@@ -243,7 +242,7 @@ TMD 진단
 |---|---|---|---|---|
 | Al-Hamed 2026 | SR+NMA | 23 RCT, 1264명 | 낮음~매우 낮음 | 관절내형 약물 전반 |
 | Bader Alzamanan 2026 | SR+MA+TSA | 9 RCT, 320명 | 중등 (통증) | i-PRF 관절강세척 |
-| Saini 2024 | SR+MA | 다수 RCT | 낮음~중등 | BTX-A TMD |
+| Saini 2024 | SR+MA | 14 RCT (통증 통합 4편) | GRADE 미보고 | BTX-A TMD |
 | Zhang 2024 | SR (±MA) | RCT+대조 | 낮음 | 관절강세척 보조 주사제 |
 | Häggman-Henrikson 2017 | SR+NMA | 41 RCT, 2033명 | 낮음~중등 | 전체 오로파시알 약물 |
 | Park 2024 | 후향적 | n=19 | 매우 낮음 | 덱스트로스 증식치료 |
@@ -260,7 +259,7 @@ TMD 진단
 
 - [[tmj/al-hamed-2026-pharmacological-intraarticular-tmd-nma]] — 관절내형 약물치료 최대 NMA (23 RCT); 이 오버뷰의 §3 핵심 근거
 - [[tmj/haggman-henrikson-2017-pharmacological-orofacial-pain-sr-ma]] — SBU NMA; TMD-근육(시클로벤자프린)·BMS(클로나제팜) 성분 여전히 유효; TMD-관절은 al-hamed-2026으로 superseded
-- [[tmj/saini-2024-botulinum-toxin-tmd-sr-ma]] — BTX-A TMD 최신 SR+MA (Zhu 2020 확장)
+- [[tmj/saini-2024-botulinum-toxin-tmd-sr-ma]] — BTX-A TMD SR+MA, 위약보다 낫지 않음 (Zhu 2020과 상반)
 - [[tmj/zhu-2020-btx-painful-tmd-sr-ma]] — BTX-A 이전 SR+MA (saini-2024로 partial superseded)
 - [[tmj/zhang-2024-arthrocentesis-injectable-agent-tmd-sr]] — 관절강세척 보조 주사제 위계 (§4)
 - [[tmj/bader-alzamanan-2026-arthrocentesis-iprf-tmd-meta-tsa]] — i-PRF TSA 확인 SR+MA (§5)
