@@ -70,7 +70,7 @@ Multivariate significant predictors:
 - Tissue-level implants only → may underestimate impact at bone-level implants (gap closer to crest)
 - Retrospective design, single center
 - Radiographic misfit assessment (not direct measurement)
-- GapDIM lost significance in multivariate — misfit likely acts via biological (biofilm) rather than pure biomechanical pathway
+- GapDIM lost significance in multivariate — the crude association may be confounded; a biofilm mechanism is a hypothesis, not tested here
 
 ## 6. Related Work
 - [[implants/katsoulis-2017-misfit-implant-prosthesis-clinical-outcomes-sr]] — SR baseline; this paper provides quantitative threshold
