@@ -6,60 +6,11 @@
 
 **대상은 키워드에 가장 가까운 링크로 특정한다.** 같은 줄의 나머지 링크는 충돌 표현의 대상이라는 근거가 없어 Tier 2(`AMBIG→`)로 강등된다 — 버리지 않으니 진짜 대상이 강등됐다면 Tier 2에서 찾을 수 있다.
 
-- Tier 1 (대상 지목됨, actionable): **8**
-- Tier 2 (대상 불명/soft, review): **420**
-- (억제됨) 이미 typed 엣지·supersession 포인터가 있어 제외: **422** · 부정문 제외: **259** · 검토·불필요 대장: **434** · 동일 줄 비최근접으로 Tier 2 강등: **44**
+- Tier 1 (대상 지목됨, actionable): **0**
+- Tier 2 (대상 불명/soft, review): **422**
+- (억제됨) 이미 typed 엣지·supersession 포인터가 있어 제외: **423** · 부정문 제외: **259** · 검토·불필요 대장: **437** · 동일 줄 비최근접으로 Tier 2 강등: **39**
 
 ## Tier 1 — 판단 후 엣지 달 후보 (page → 지목된 target)
-
-### drug/anticoagulants
-
-- `ockerman-2021-tranexamic-acid-bleeding-noac-dental-extraction`  —[contradict · 반박·충돌]→  **`kaddah-2024-tranexamic-acid-gelfoam-warfarin`**
-  - **근거 문장**: - [[kaddah-2024-tranexamic-acid-gelfoam-warfarin]] - topical TXA in warfarin patients; measured pain only, so it neither supports nor contradicts the hemostasis result here.
-  - ▸ 출발(`ockerman-2021-tranexamic-acid-bleeding-noac-dental-extraction`) 세줄: 벨기에 4개 병원 다기관 이중맹검 위약대조 무작위 임상시험 (Randomized Controlled Trial, RCT): 비타민 K 비의존 경구 항응고제 (Non-vitamin K Oral Anticoagulant, NOAC) 복용 환자의 발치에서, 발치 당일 아침 복용만 생략하고 10% 트라넥삼산 (Tranexamic Acid, TXA) 양치액과 위약 비교 (무작위 배정 222명, 분석 218명). 7일까지 구강 내 출혈 환자 비율은 TXA군 28/106 (26.4%) vs 위약군 32/112
-  - ▸ 대상(`kaddah-2024-tranexamic-acid-gelfoam-warfarin`) 세줄: 삼중맹검 구강분할 (split-mouth) RCT(다마스쿠스대; 와파린 환자 30명, INR 2.0–3.5; 하악 제1대구치 60개): 단순 발치 후 트라넥삼산 (Tranexamic Acid, TXA; 500 mg/5 mL) 적신 젤폼 vs 식염수 적신 젤폼. 1차 결과는 0–7일 통증 시각아날로그척도 (VAS) 하나다. 0–2일은 차이 없고, 3–7일은 TXA 쪽 통증이 유의하게 낮았다(p < 0.001; 7일째 0.73 vs 1.80). 지혈 시간·치유지수·합병증 발생 수는 보고되지 않았다. 
-
-
-### implants/mbl
-
-- `zukauskas-2021-implant-placement-depth-soft-tissue-crestal-stability`  —[counterpoint · 반대 논점]→  **`linkevicius-2015-crestal-bone-stability-soft-tissue-thickening-matching`**
-  - **근거 문장**: Adds a same-research-group data point to the wiki's crestal-bone cluster (same direction as the sibling trial for thin tissue, a counterpoint only to the expected platform-switching benefit): whereas [[wiki/implants/mbl/linkevicius-2015-crestal-bone-stability-soft-tissue-thickening-matching]] isolated soft-tissue thickness at a matching connection and found thin mucosa costly, this case-control st
-  - ▸ 출발(`zukauskas-2021-implant-placement-depth-soft-tissue-crestal-stability`) 세줄: 증례대조 임상시험(환자 66명, 2피스 내측 육각 임플란트) — 얇은 연조직에서 하방 식립한 플랫폼 스위칭(Platform Switching, PS) 임플란트와 두꺼운 연조직에서 치조정 상방 식립한 수평 일치 연결 임플란트의 초기 치조정 골 변화 비교. 2개월 평균 골소실은 대조군 0.2 mm(표준편차 0.22 mm, 범위 0.1–1.2 mm) 대 시험군 −0.69 mm(표준편차 0.65 mm, 범위 0–2.6 mm, P<0.05); 1년은 0.28 mm(표준편차 0.36 mm) 대 −0.6 mm
-  - ▸ 대상(`linkevicius-2015-crestal-bone-stability-soft-tissue-thickening-matching`) 세줄: 전향적 대조 임상시험(환자 103명, 직경 4.6 mm 내측 육각·수평 일치 연결 임플란트 103개) — 치료하지 않은 얇은 점막, 동종이식막(Allogenic Membrane)으로 두껍게 한 얇은 점막, 선천적으로 두꺼운 점막에서 1년 변연골 소실(MBL, Marginal Bone Loss)을 비교. 1년 골소실: A군(얇은 점막, n=34) 근심 1.65 ± 0.08 mm·원심 1.81 ± 0.06 mm, B군(막으로 두껍게, n=35) 0.31 ± 0.05·0.34 ± 0.05 mm, C군(
-
-
-### overviews
-
-- `tmj-pharmacological-intraarticular-treatment-overview`  —[반박 · 반박]→  **`abrahamsson-2020-treatment-of-temporomandibular-joint-luxation`**
-  - **근거 문장**: **[2026-12-16] 대조군이 있었던 유일한 악관절 덱스트로스 근거는 음성**: 악관절 과운동·재발성 탈구 대상 위약 대조 RCT 3편 모두에서 덱스트로스는 위약보다 낫지 않았다 ([[tmj/abrahamsson-2020-treatment-of-temporomandibular-joint-luxation]], RCT 8편 SR). 적응증(탈구 vs 만성 통증)이 다르므로 직접 반박은 아니지만, Park 2024의 큰 개선폭을 위약 반응·자연 경과와 분리할 수 없다는 점을 환자 설명에 포함한다. 탈구 쪽 상세는 [[overviews/tmj-dislocation-reduction-recurrence-overview]].
-  - ▸ 출발(`tmj-pharmacological-intraarticular-treatment-overview`) 세줄: 근육형 vs 관절내형 분류가 약물 선택의 전제: 근육형엔 BTX-A(근막통, 저~중등 GRADE)·시클로벤자프린(SBU NMA 최고순위, 단기), 관절내형엔 HA±MESNA 관절강세척(원판 변위), 글루코사민+HA(골관절염 장기), i-PRF(TSA 확인, MD −1.62 VAS) — 13편 종합; 2026-12-16 갱신: 관절강세척 단독 우월성 미입증(Valenzuela-Fuenzalida 2026), BoNT-A 불응 환자 한정(De Santana 2026), PBMT 단기 보조로 하향(Wu
-  - ▸ 대상(`abrahamsson-2020-treatment-of-temporomandibular-joint-luxation`) 세줄: 메타분석 없는 체계적 리뷰 (systematic review without meta-analysis) — 무작위대조시험 (randomized controlled trial, RCT)만 포함하고 PubMed·Cochrane Library·Web of Science를 inception부터 2018년 3월 26일까지 검색, 초록 113건 → 전문 9편 → 최종 **RCT 8편·환자 338명**(급성 수동복원 3편 185명 / 재발성 탈구 주사 5편 153명). **수술 기법을 평가한 RCT는 0편**이
-
-- `immediate-implant-decision-ladder`  —[상충 · 상충]→  **`de-oliveira-neto-2019-immediate-dental-implants-placed-into`**
-  - **근거 문장**: **보강 근거 — periapical pathology socket.** 술전 치근단 병소가 있는 socket의 IIP는 적절한 debridement 동반 시 가능하다는 Pranckeviciene 2024 결론을 후향 코호트가 뒷받침한다([[immediate-implant/infected-socket/colak-2023-immediate-implant-periapical-pathology-retrospective]]), 치주염 병력 socket에서도 단기 생존이 보고된다([[immediate-implant/infected-socket/li-2025-immediate-implant-periodontitis-short-term-retrospective]]). [미검증] 단 장기 데이터는 여전히 부족. **상충 
-  - ▸ 출발(`immediate-implant-decision-ladder`) 세줄: 발치 후 즉시식립(Immediate Implant Placement, IIP) 허브 사다리 — 보유 ~285편 중 ~135편을 직접 인용해 5축(식립 시기·부위 선택·술식·연조직 보강·부하 시기)으로 정리하고, 각 축의 깊이는 형제 overview ~20개로 위임. 생존율은 식립 시기와 대체로 무관하므로(Patel 2023: 97.4% vs 97.5%; 심미부 Type 1A 5년 97.1%, Wittneben 2023) 실제 결정 기준은 합병증·심미·식립×부하 조합이다 — 즉시식립은 골증대·창상치
-  - ▸ 대상(`de-oliveira-neto-2019-immediate-dental-implants-placed-into`) 세줄: SR+MA (PROSPERO CRD42018092156; 2018년 5월까지 7개 DB; 사람 임상연구 8편·임플란트 935개; Cochrane 비뚤림 위험 전반 불명확, 참여자·시술자 눈가림은 전 연구 high risk)로, 항생제 투여·추적 1년 이상·전신질환 없는 환자만 포함해 감염 vs 비감염 발치와 즉시식립을 비교. 감염 부위의 임플란트 실패 위험비 2.99 (95% CI 1.04–8.56, p=0.04, I²=0%), 연구별 생존율 90.8–100%; 변연골 소실(MD −0.03 mm)
-
-- `immediate-implant-evidence-survival-timing-infected-loading-overview`  —[contradict · 반박·충돌]→  **`wang-2026-immediate-vs-delayed-implant-periodontitis-ma`**
-  - **근거 문장**: | [[immediate-implant/infected-socket/wang-2026-immediate-vs-delayed-implant-periodontitis-ma]] | SR+MA, 9 RCTs, severe periodontitis, residual bone ≥4 mm (abstract-only) | **Not interpretable** | ⚠️ Abstract self-contradicts: results report implant success RR 1.74 (95% CI 1.30–2.34, p=0.0002) with direction unstated, conclusion says no significant difference; no I²/RoB/GRADE. **Do not cite as evi
-  - ▸ 출발(`immediate-implant-evidence-survival-timing-infected-loading-overview`) 세줄: 즉시식립(Type 1)의 5개 결정축(생존·타이밍·감염소켓·부하/보철·환자체감)을 43개 근거 페이지로 종합한 허브: 생존율의 새 기준은 Gallucci 2026(PROSPERO 갱신 SR, 140편·10,456임플란트) — 9조합 가중생존율에서 Type 1A(즉시+즉시부하) 98.0%(검증됨) 대비 **Type 1B(즉시+조기부하) 91.6%(미검증)**로 손실률 약 4배 차이. 즉시 vs 지연 생존 차이는 좁혀졌으나 완전히 해소되지는 않음: García-Sánchez 2022(RCT 6편, R
-  - ▸ 대상(`wang-2026-immediate-vs-delayed-implant-periodontitis-ma`) 세줄: 체계적 문헌고찰·메타분석 (J Stomatol Oral Maxillofac Surg 2026; PubMed·Embase·Cochrane Library·CNKI 검색; 무작위대조시험 9편): 발치 후 잔존 치조골 높이 4 mm 이상인 중증 치주염 환자에서 즉시 식립과 지연 식립을 비교. 초록만 확보 — 전문 미확보. 즉시 식립군에서 술후 치주낭 깊이 (Probing Depth, PD)가 더 높았고 (MD 0.32, 95% CI 0.21~0.43), 변형 치은열구출혈지수 (modified Sulcus
-
-- `trismus-limited-mouth-opening-overview`  —[반론 · 반론]→  **`miroshnychenko-2023-corticosteroids-third-molar-acute-pain-sr-ma`**
-  - **근거 문장**: | 진통 축 반론 | [[drug/analgesics/miroshnychenko-2023-corticosteroids-third-molar-acute-pain-sr-ma]] | SR+MA (40 RCTs, GRADE) | Pain 8.79 (6 h) and 8.89 (24 h) lower on 0–100 VAS, both below the 10-point MID; basis of ADA 2024 Rec 1.5 against corticosteroids as an analgesic add-on; trismus and swelling outcomes excluded by design |
-  - ▸ 출발(`trismus-limited-mouth-opening-overview`) 세줄: 논문 9편 종합(진단·분류 2편: 서술적 리뷰 1·증례보고 1 / 예방 6편: SR+MA 5·RCT 1 / 의원성 원인 보강 RCT 1) — 개구장애 (Trismus)를 **진단명이 아니라 감별이 필요한 징후**로 다룬다. 정의는 절치간 거리 (Interincisal Distance) **35 mm 미만**(정상 40–60 mm). Falletti 2026은 **신경학적 vs 비신경학적 × 구조적 vs 비구조적**의 4분면 병인 분류를 제안하며, 그 가치는 **분면마다 치료 방향이 갈린다**는 데
-  - ▸ 대상(`miroshnychenko-2023-corticosteroids-third-molar-acute-pain-sr-ma`) 세줄: 40편 위약대조 무작위대조시험 (Randomized Controlled Trial, RCT)의 체계적 문헌고찰·메타분석 (Epistemonikos/L·OVE 검색, MEDLINE·Embase·CENTRAL·ClinicalTrials.gov, 개시~2023년 4월; 코크란 비뚤림위험도구 2판 (Risk of Bias 2, RoB 2); 근거수준평가체계 (Grading of Recommendations Assessment, Development and Evaluation, GRADE)): 하악 제3대
-
-- `trismus-limited-mouth-opening-overview`  —[반론 · 반론]→  **`canellas-2022-corticosteroids-third-molar-nma`**
-  - **근거 문장**: - [[drug/analgesics/canellas-2022-corticosteroids-third-molar-nma]] — 코르티코스테로이드 5종 NMA(61 RCT); 진통 축 반론의 상대편
-  - ▸ 출발(`trismus-limited-mouth-opening-overview`) 세줄: 논문 9편 종합(진단·분류 2편: 서술적 리뷰 1·증례보고 1 / 예방 6편: SR+MA 5·RCT 1 / 의원성 원인 보강 RCT 1) — 개구장애 (Trismus)를 **진단명이 아니라 감별이 필요한 징후**로 다룬다. 정의는 절치간 거리 (Interincisal Distance) **35 mm 미만**(정상 40–60 mm). Falletti 2026은 **신경학적 vs 비신경학적 × 구조적 vs 비구조적**의 4분면 병인 분류를 제안하며, 그 가치는 **분면마다 치료 방향이 갈린다**는 데
-  - ▸ 대상(`canellas-2022-corticosteroids-third-molar-nma`) 세줄: 빈도주의 네트워크 메타분석 (Network Meta-Analysis, NMA) (61 RCT, 3561명; Embase·PubMed·Cochrane) — 하악 제3대구치 (Mandibular Third Molar) 발치 후 부종·통증·개구제한 감소를 위한 5종 코르티코스테로이드 (Corticosteroid, CS): 덱사메타손 (Dexamethasone)·베타메타손 (Betamethasone)·메틸프레드니솔론 (Methylprednisolone)·프레드니솔론 (Prednisolone)·트리암시놀론
-
-- `dental-foreign-body-aspiration-ingestion-overview`  —[counterpoint · 반대 논점]→  **`tambakis-2023-management-of-foreign-body-ingestion`**
-  - **근거 문장**: **Caution — Tambakis, a non-dental counterpoint.** [[drug/medical-emergencies/tambakis-2023-management-of-foreign-body-ingestion]] reviewed 157 adult ingestions (63 patients) in a Melbourne centre serving the state prison population. 103 of 157 (66%) were high-risk by guideline criteria, 55% of presentations were managed conservatively, and 47 high-risk presentations were not scoped, most often (2
-  - ▸ 출발(`dental-foreign-body-aspiration-ingestion-overview`) 세줄: 치과 이물 흡인 (aspiration)·삼킴 (ingestion) 32편 종합. 분모 있는 치과 집계는 2개이며 합치지 않는다: Huh 2022 series (대학 치과병원 방문 100만 건당 14.6건)와 Yang 2025 (특수장애인 치료 57,714건 중 삼킴 10건, 0.017%). 그동안 재인용하던 617건 집계 (Hou 2016)는 이제 원문으로 보유하는데, 체계적 문헌고찰 (systematic review, SR)이 아닌 서술형 리뷰다. Hou 안에서 흡인 비율은 프랑스 기관 자료 8
-  - ▸ 대상(`tambakis-2023-management-of-foreign-body-ingestion`) 세줄: 멜버른 단일 기관 후향 검토: 성인 이물 삼킴 157건 (환자 63명, 2017–2021); 65%가 수감자, 환자의 56%에 정신과 동반질환, 물체는 배터리·약물 풍선·면도날 등으로 치과 물품이 아님. 157건 중 103건 (66%)이 고위험 (날카로움, 5 cm 초과, 2.5 cm 초과, 배터리·자석, 식도); 55%는 보존적 관리, 내시경 회수 성공 69건 중 59건 (86%), 천공·폐색·누공은 없었으나 십이지장에 낀 금속 숟가락 1건은 수술, 다른 2명 (자석 47개, 동전 500개)은 
-
 
 ## Tier 2 — 대상 식별 필요 / soft signal (review only)
 
@@ -207,6 +158,10 @@
   - **근거 문장**: 임상적 적응증이 있으면 임신부 치과촬영을 제한하지 말아야 하며, 납 앞치마·갑상선 차폐가 필요하다는 근거는 없다. 저체중아 연관(Hujoel)은 비뚤림 위험이 높고 이후 자료로 반박됨.
   - ▸ 출발(`gamba-2024-dental-imaging-pregnancy-fetal-dose-sr`) 세줄: 체계적 문헌고찰(PubMed·Scopus·WoS 2023-05, RoBANS) — 임신부 후향 연구 3편 + 여성 팬텀 선량 연구 4편, 총 7편으로 구내·파노라마·CBCT의 태아 안전성 평가. 디지털 구내촬영 1회 태아 선량 약 6–7 µGy — 배아 사망 역치(~100 mGy)의 약 1/14,000, 지적장애·소두증 역치(300 mGy)의 약 1/42,000. 10 mGy 미만에서 소아암 위험은 확인되지 않음. 임상적 적응증이 있으면 임신부 치과촬영을 제한하지 말아야 하며, 납 앞치마·갑상선 
 
+- `al-sulimman-2025-composite-amalgam-failure-risk-sr-ma` [dental-materials] (HIGH-no-target, '상충' · 상충)
+  - **근거 문장**: 연구 간 실패 정의 이질성이 핵심 제한점 — Tobias 2024(빅데이터, 레진 실패 11.87% vs 아말감 17.38%로 레진 유리)와 결과 상충; 표준화된 실패 기준과 교란 통제가 요구됨.
+  - ▸ 출발(`al-sulimman-2025-composite-amalgam-failure-risk-sr-ma`) 세줄: SR+MA(PRISMA; PubMed·Cochrane·Google Scholar; 13편; 추적 ≥12개월; 1990~): 영구 구치부 복합레진(Composite Resin) vs 아말감(Amalgam) 수복물 실패 위험 비교. 무작위 효과 메타분석: RR 0.96(95% CI 0.68–1.34) — 통계적 유의차 없음; 아말감 실패비율 0–50%, 레진 0–62.7%; 출판 비뚤림 없음(Egger's p>0.05). 연구 간 실패 정의 이질성이 핵심 제한점 — Tobias 2024(빅데이터, 레
+
 - `baroudi-2025-clinical-adjustment-of-zirconia-reinforced` [dental-materials/ceramic] (SOFT→mohammadi-bassir-2017-grinding-overglazing-polishing-zirconia, 'whereas' · 반면(대조))
   - **근거 문장**: - [[dental-materials/zirconia/mohammadi-bassir-2017-grinding-overglazing-polishing-zirconia]] — the mirror-image material: in Y-TZP, polishing after grinding partially restores roughness and strength, whereas here polishing could not; read together they show the repair lever is material-specific.
   - ▸ 출발(`baroudi-2025-clinical-adjustment-of-zirconia-reinforced`) 세줄: 시험관 연구(Materials 2025, 4군 × n = 15, 직경 15 mm × 두께 1.2 mm 디스크): 지르코니아 강화 리튬실리케이트 (Zirconia-reinforced Lithium Silicate, ZLS — Suprinity)와 리튬디실리케이트 (Lithium Disilicate, LDS — IPS e.max CAD)를 초미세 원통형 다이아몬드 버(3099 FF)로 결정화 전(AC) 또는 결정화 후 연마까지 시행(CA)해 이축 굴곡강도 (Biaxial Flexural Strengt
@@ -248,6 +203,14 @@
 - `khan-2026-3y-vs-5y-zirconia-antagonist-enamel-wear-pilot-rct` [dental-materials/zirconia] (HIGH-no-target, '대비되는' · 대비)
   - **근거 문장**: 기존 지르코니아 대합 에나멜 마모 overview는 3Y/5Y 등급별 임상 마모 차이를 거의 임상 데이터 없이 다뤘다. 이 파일럿 분할구강 RCT는 동일 연마 키트 아래 3 mol% 대 5 mol% 이트리아 지르코니아를 같은 환자 내에서 직접 비교하며, 등급 차이가 나타났던 Hussein 2026과 대비되는 결과를 제공한다. (초록만 확보)
   - ▸ 출발(`khan-2026-3y-vs-5y-zirconia-antagonist-enamel-wear-pilot-rct`) 세줄: 파일럿 전향적 무작위 분할구강 임상시험 (J Prosthet Dent 2026; n=11, 각 참가자의 양측 하악 제1대구치에 연마한 불투명 3 mol% 이트리아 지르코니아 크라운 [Lava Plus, OZ] 1개와 반투명 5 mol% 이트리아 지르코니아 크라운 [Lava Esthetic, TZ] 1개, 동일 연마 키트, 1년 추적); 초록만 확보한 기록. 기저 시점과 1년 시점의 스캔 모형을 3차원 중첩해 마모 측정: 대합 에나멜 마모는 OZ·TZ 대구치 부위가 자연 에나멜 대 자연 에나멜 (N
+
+- `lopez-valverde-2025-bone-expansion-compaction-densification-narrow-crests-sr-ma` [bone-regeneration] (HIGH-no-target, '상충' · 상충)
+  - **근거 문장**: 임상과 전임상 간 상충(전임상은 골임플란트접촉률, Bone-to-Implant Contact, BIC·골통합 개선 없음; RCT 1편이 임플란트 실패 3건을 과밀도화 탓으로 보고) — 저자 결론은 유용·신뢰 가능하다는 쪽이나 더 잘 설계된 연구가 필요하다고 함.
+  - ▸ 출발(`lopez-valverde-2025-bone-expansion-compaction-densification-narrow-crests-sr-ma`) 세줄: PROSPERO 등록 SR+MA(10편, n=241, RCT 5+관찰 5): 수평위축 ≤2.5 mm 성인에서 골확장(Ridge Expansion)·압축(Compaction)·골밀도화(Osteodensification, ODT)의 골밀도(Bone Density, BD)·치조정확장(Crestal Expansion, CE)·임플란트안정성지수(Implant Stability Quotient, ISQ) 통합. BD SMD −0.71(p=0.002, I²=0%이나 2편뿐이고 1편은 전후 비교)·CE SMD 
+
+- `lopez-valverde-2025-bone-expansion-compaction-densification-narrow-crests-sr-ma` [bone-regeneration] (HIGH-no-target, 'contradict' · 반박·충돌)
+  - **근거 문장**: - Foregrounds the **clinical-vs-preclinical contradiction**: clinical pooling favors densification, but sheep/porcine/murine models show no BIC or osseointegration gain, and one RCT (Rizk 2024) attributed 3 implant failures to over-densifying the narrow crest (reduced blood supply, heat) and recommends expansion only when GBR, bone blocks, or crestal split are not feasible. That ranking is Rizk 20
+  - ▸ 출발(`lopez-valverde-2025-bone-expansion-compaction-densification-narrow-crests-sr-ma`) 세줄: PROSPERO 등록 SR+MA(10편, n=241, RCT 5+관찰 5): 수평위축 ≤2.5 mm 성인에서 골확장(Ridge Expansion)·압축(Compaction)·골밀도화(Osteodensification, ODT)의 골밀도(Bone Density, BD)·치조정확장(Crestal Expansion, CE)·임플란트안정성지수(Implant Stability Quotient, ISQ) 통합. BD SMD −0.71(p=0.002, I²=0%이나 2편뿐이고 1편은 전후 비교)·CE SMD 
 
 - `brunello-2026-global-consensus-maintenance` [bone-regeneration] (SOFT→supportive-peri-implant-therapy-maintenance-overview, 'disagree' · 불일치)
   - **근거 문장**: 1st Global Consensus for Clinical Guidelines (GCCG) 2025 — single-round survey of 116 experts from 43 countries on edentulous maxilla rehabilitation with sinus lift/bone augmentation. Contains dedicated maintenance section with consensus on annual full-mouth pocket charts (85.4%) and intraoral radiographs (78.5%), against routine CBCT (77.7% disagreement). No consensus on panoramic radiographs. Di
@@ -495,9 +458,9 @@
   - **근거 문장**: Synthesis of 10 held papers answering what alcohol changes about tooth extraction and implant surgery: three meta-analyses / systematic reviews, three retrospective cohorts, two animal experiments, one review-commentary, and one contradicting cohort.
   - ▸ 출발(`alcohol-extraction-implant-surgery-risk-overview`) 세줄: 보유 10편(메타분석·SR 3, 후향 코호트 3, 동물실험 2, 논평 1, 반대 코호트 1)으로 "음주가 발치·임플란트 수술에서 무엇을 바꾸는가"를 종합. 일관된 결론은 **"음주 여부"가 아니라 "용량"**이 신호라는 것 — 과량 음주는 임플란트 실패 (교차비 (Odds Ratio, OR) 2.78, 95% 신뢰구간 (Confidence Interval, CI) 2.08–3.91)와 임플란트 주위염(OR 2.07, 1.49–2.85)을 올리지만 전체 음주군은 중립(OR 0.87)이고, 간경변 출
 
-- `tmj-pharmacological-intraarticular-treatment-overview` [overviews] (AMBIG→tmj-dislocation-reduction-recurrence-overview, '반박' · 반박)
-  - **근거 문장**: **[2026-12-16] 대조군이 있었던 유일한 악관절 덱스트로스 근거는 음성**: 악관절 과운동·재발성 탈구 대상 위약 대조 RCT 3편 모두에서 덱스트로스는 위약보다 낫지 않았다 ([[tmj/abrahamsson-2020-treatment-of-temporomandibular-joint-luxation]], RCT 8편 SR). 적응증(탈구 vs 만성 통증)이 다르므로 직접 반박은 아니지만, Park 2024의 큰 개선폭을 위약 반응·자연 경과와 분리할 수 없다는 점을 환자 설명에 포함한다. 탈구 쪽 상세는 [[overviews/tmj-dislocation-reduction-recurrence-overview]].
-  - ▸ 출발(`tmj-pharmacological-intraarticular-treatment-overview`) 세줄: 근육형 vs 관절내형 분류가 약물 선택의 전제: 근육형엔 BTX-A(근막통, 저~중등 GRADE)·시클로벤자프린(SBU NMA 최고순위, 단기), 관절내형엔 HA±MESNA 관절강세척(원판 변위), 글루코사민+HA(골관절염 장기), i-PRF(TSA 확인, MD −1.62 VAS) — 13편 종합; 2026-12-16 갱신: 관절강세척 단독 우월성 미입증(Valenzuela-Fuenzalida 2026), BoNT-A 불응 환자 한정(De Santana 2026), PBMT 단기 보조로 하향(Wu
+- `tmj-pharmacological-intraarticular-treatment-overview` [overviews] (HIGH-no-target, '상충' · 상충)
+  - **근거 문장**: | 통증 (VAS) | **상충**: Zhu 위약보다 우수, Saini 1·3·6개월 비유의 | 근막통증 (Zhu) | 미보고 (Saini) | Saini 통합은 4편뿐 |
+  - ▸ 출발(`tmj-pharmacological-intraarticular-treatment-overview`) 세줄: 근육형 vs 관절내형 분류가 약물 선택의 전제: 근육형엔 BTX-A(근막통, 저~중등 GRADE)·시클로벤자프린(SBU NMA 최고순위, 단기), 관절내형엔 HA±MESNA 관절강세척(원판 변위), 글루코사민+HA(골관절염 장기), i-PRF(TSA 확인, MD −1.62 VAS) — 14편 종합; 2026-12-16 갱신: 관절강세척 단독 우월성 미입증(Valenzuela-Fuenzalida 2026), BoNT-A 불응 환자 한정(De Santana 2026), PBMT 단기 보조로 하향(Wu
 
 - `peri-implantitis-treatment-modalities-overview` [overviews] (HIGH-no-target, '상충' · 상충)
   - **근거 문장**: > - **국소 미노사이클린 연고 (Minocycline Ointment) 2편 추가(2026-11-25, 미노클린 계열 근거 수집)**: ① **Park 2021** (4기관 3군 RCT, 114명, 12주, 초록만): 변연청결 + 메트로니다졸·미노사이클린 연고 31.6%, 미노사이클린 연고 단독 20.5%, 변연청결 단독 2.7% 치료성공(p=0.011/0.040) — Lee 2026 미노사이클린 RCT와 같은 방향. 병용의 추가 이득은 PPD ≥8 mm 깊은 포켓에서만. 다만 최선의 군에서도 약 2/3가 미해소. Park은 Liu 2026·Grusovin 2022 메타분석에 **이미 포함**된 시험이라 독립 근거로 이중 계산하면 안 된다. ② **Shibli 2026** (네트워크 메타분석 (NMA),
@@ -586,67 +549,55 @@
 
 - `immediate-implant-decision-ladder` [overviews] (HIGH-no-target, '뒤집' · 뒤집음)
   - **근거 문장**: > - **Tonetti 2017과 반대 방향 결과의 해석 (2026-12-15)**: 무판막·최대 구개측·간극 이식·즉시 임시수복(Flapless Immediate Implant Placement and Provisionalization, FIIPP) 다기관 증례군(Groenendijk 2023, 3년 83명)은 PES 부적절 2%로 Tonetti RCT의 42%와 대조된다. 대조군 없는 선택 증례라 RCT를 뒤집지 않고, Tonetti가 스스로 꼽은 원인(일차봉합 시도·임시수복 없음)을 바꾼 프로토콜에서는 결과가 좋다는 **조건부** 신호로 읽는다.
-  - ▸ 출발(`immediate-implant-decision-ladder`) 세줄: 발치 후 즉시식립(Immediate Implant Placement, IIP) 허브 사다리 — 보유 ~285편 중 ~135편을 직접 인용해 5축(식립 시기·부위 선택·술식·연조직 보강·부하 시기)으로 정리하고, 각 축의 깊이는 형제 overview ~20개로 위임. 생존율은 식립 시기와 대체로 무관하므로(Patel 2023: 97.4% vs 97.5%; 심미부 Type 1A 5년 97.1%, Wittneben 2023) 실제 결정 기준은 합병증·심미·식립×부하 조합이다 — 즉시식립은 골증대·창상치
+  - ▸ 출발(`immediate-implant-decision-ladder`) 세줄: 발치 후 즉시식립(Immediate Implant Placement, IIP) 허브 사다리 — 보유 ~285편 중 ~135편을 직접 인용해 5축(식립 시기·부위 선택·술식·연조직 보강·부하 시기)으로 정리하고, 각 축의 깊이는 형제 overview ~20개로 위임. 식립 시기에 따른 생존율 차이는 있더라도 작으므로(풀링 추정치 약 0–4%p; Patel 2023: 97.4% vs 97.5%; 심미부 Type 1A 5년 97.1%, Wittneben 2023) 실제 결정 기준은 합병증·심미·식립×부
 
 - `immediate-implant-decision-ladder` [overviews] (HIGH-no-target, '뒤집' · 뒤집음)
   - **근거 문장**: **보강 근거 — Tonetti 2017과 "반대" 결과의 위치 (2026-12-15).** Groenendijk 2023 다기관 증례군은 즉시식립의 PES 부적절을 2%로 보고해 Tonetti 2017의 42%와 정반대처럼 보인다. 그러나 두 연구는 바로 결과를 가른 변수에서 다르다: Tonetti는 Bio-Oss+Bio-Gide 후 일차봉합을 시도했고(실제 달성 62% vs 지연 82%) 즉시 임시수복 없이 접착 브릿지를 썼으며, 고찰에서 스스로 "임시수복을 하지 않은 선택이 결과에 영향을 주었을 수 있다"고 적었다. Groenendijk는 무판막·최대 구개측 식립·간극 이식·즉시 나사유지 임시수복을 쓰고 치주염·다량 흡연을 제외했으며 구개측 골 ≥5 mm를 요구했다. → 단일군·17% 탈락·제조사 지원
-  - ▸ 출발(`immediate-implant-decision-ladder`) 세줄: 발치 후 즉시식립(Immediate Implant Placement, IIP) 허브 사다리 — 보유 ~285편 중 ~135편을 직접 인용해 5축(식립 시기·부위 선택·술식·연조직 보강·부하 시기)으로 정리하고, 각 축의 깊이는 형제 overview ~20개로 위임. 생존율은 식립 시기와 대체로 무관하므로(Patel 2023: 97.4% vs 97.5%; 심미부 Type 1A 5년 97.1%, Wittneben 2023) 실제 결정 기준은 합병증·심미·식립×부하 조합이다 — 즉시식립은 골증대·창상치
-
-- `immediate-implant-decision-ladder` [overviews] (AMBIG→li-2025-immediate-implant-periodontitis-short-term-retrospective, '상충' · 상충)
-  - **근거 문장**: **보강 근거 — periapical pathology socket.** 술전 치근단 병소가 있는 socket의 IIP는 적절한 debridement 동반 시 가능하다는 Pranckeviciene 2024 결론을 후향 코호트가 뒷받침한다([[immediate-implant/infected-socket/colak-2023-immediate-implant-periapical-pathology-retrospective]]), 치주염 병력 socket에서도 단기 생존이 보고된다([[immediate-implant/infected-socket/li-2025-immediate-implant-periodontitis-short-term-retrospective]]). [미검증] 단 장기 데이터는 여전히 부족. **상충 
-  - ▸ 출발(`immediate-implant-decision-ladder`) 세줄: 발치 후 즉시식립(Immediate Implant Placement, IIP) 허브 사다리 — 보유 ~285편 중 ~135편을 직접 인용해 5축(식립 시기·부위 선택·술식·연조직 보강·부하 시기)으로 정리하고, 각 축의 깊이는 형제 overview ~20개로 위임. 생존율은 식립 시기와 대체로 무관하므로(Patel 2023: 97.4% vs 97.5%; 심미부 Type 1A 5년 97.1%, Wittneben 2023) 실제 결정 기준은 합병증·심미·식립×부하 조합이다 — 즉시식립은 골증대·창상치
-
-- `immediate-implant-decision-ladder` [overviews] (AMBIG→colak-2023-immediate-implant-periapical-pathology-retrospective, '상충' · 상충)
-  - **근거 문장**: **보강 근거 — periapical pathology socket.** 술전 치근단 병소가 있는 socket의 IIP는 적절한 debridement 동반 시 가능하다는 Pranckeviciene 2024 결론을 후향 코호트가 뒷받침한다([[immediate-implant/infected-socket/colak-2023-immediate-implant-periapical-pathology-retrospective]]), 치주염 병력 socket에서도 단기 생존이 보고된다([[immediate-implant/infected-socket/li-2025-immediate-implant-periodontitis-short-term-retrospective]]). [미검증] 단 장기 데이터는 여전히 부족. **상충 
-  - ▸ 출발(`immediate-implant-decision-ladder`) 세줄: 발치 후 즉시식립(Immediate Implant Placement, IIP) 허브 사다리 — 보유 ~285편 중 ~135편을 직접 인용해 5축(식립 시기·부위 선택·술식·연조직 보강·부하 시기)으로 정리하고, 각 축의 깊이는 형제 overview ~20개로 위임. 생존율은 식립 시기와 대체로 무관하므로(Patel 2023: 97.4% vs 97.5%; 심미부 Type 1A 5년 97.1%, Wittneben 2023) 실제 결정 기준은 합병증·심미·식립×부하 조합이다 — 즉시식립은 골증대·창상치
-
-- `immediate-implant-decision-ladder` [overviews] (AMBIG→immediate-implant-infected-sites-decision, '상충' · 상충)
-  - **근거 문장**: **보강 근거 — periapical pathology socket.** 술전 치근단 병소가 있는 socket의 IIP는 적절한 debridement 동반 시 가능하다는 Pranckeviciene 2024 결론을 후향 코호트가 뒷받침한다([[immediate-implant/infected-socket/colak-2023-immediate-implant-periapical-pathology-retrospective]]), 치주염 병력 socket에서도 단기 생존이 보고된다([[immediate-implant/infected-socket/li-2025-immediate-implant-periodontitis-short-term-retrospective]]). [미검증] 단 장기 데이터는 여전히 부족. **상충 
-  - ▸ 출발(`immediate-implant-decision-ladder`) 세줄: 발치 후 즉시식립(Immediate Implant Placement, IIP) 허브 사다리 — 보유 ~285편 중 ~135편을 직접 인용해 5축(식립 시기·부위 선택·술식·연조직 보강·부하 시기)으로 정리하고, 각 축의 깊이는 형제 overview ~20개로 위임. 생존율은 식립 시기와 대체로 무관하므로(Patel 2023: 97.4% vs 97.5%; 심미부 Type 1A 5년 97.1%, Wittneben 2023) 실제 결정 기준은 합병증·심미·식립×부하 조합이다 — 즉시식립은 골증대·창상치
+  - ▸ 출발(`immediate-implant-decision-ladder`) 세줄: 발치 후 즉시식립(Immediate Implant Placement, IIP) 허브 사다리 — 보유 ~285편 중 ~135편을 직접 인용해 5축(식립 시기·부위 선택·술식·연조직 보강·부하 시기)으로 정리하고, 각 축의 깊이는 형제 overview ~20개로 위임. 식립 시기에 따른 생존율 차이는 있더라도 작으므로(풀링 추정치 약 0–4%p; Patel 2023: 97.4% vs 97.5%; 심미부 Type 1A 5년 97.1%, Wittneben 2023) 실제 결정 기준은 합병증·심미·식립×부
 
 - `immediate-implant-decision-ladder` [overviews] (HIGH-far→ji-2025-socket-shield-conventional-network-ma, '뒤집' · 뒤집음)
   - **근거 문장**: **보강 근거 — 연조직 rung의 2026-12 보정.** (1) **CTG**: Torra-Moneny 2024는 CTG의 효과가 치은연을 "올리는" 것보다 "유지하는" 쪽이라고 정리했고, de Rubertis 2025는 부가술식 전체가 조직 안정성을 조금 올리는 대신 단기 통증을 늘린다고 보였다. 흥미롭게도 Slagter 2014 회귀에서는 CTG가 MBL >0.5 mm의 위험인자(OR 4.56)로 나왔다 — CTG를 고위험 증례에 선택적으로 쓴 데서 오는 적응증 교란으로 읽는 것이 자연스럽고, CTG의 연조직 이득(Seyssens 2021·Azadi 2025)을 뒤집지 않는다. 같은 회귀에서 지연 임시치관(OR 58)과 피판(OR 19.9)이 더 강한 신호였다(초록만 보유, 넓은 OR). (2) **
-  - ▸ 출발(`immediate-implant-decision-ladder`) 세줄: 발치 후 즉시식립(Immediate Implant Placement, IIP) 허브 사다리 — 보유 ~285편 중 ~135편을 직접 인용해 5축(식립 시기·부위 선택·술식·연조직 보강·부하 시기)으로 정리하고, 각 축의 깊이는 형제 overview ~20개로 위임. 생존율은 식립 시기와 대체로 무관하므로(Patel 2023: 97.4% vs 97.5%; 심미부 Type 1A 5년 97.1%, Wittneben 2023) 실제 결정 기준은 합병증·심미·식립×부하 조합이다 — 즉시식립은 골증대·창상치
+  - ▸ 출발(`immediate-implant-decision-ladder`) 세줄: 발치 후 즉시식립(Immediate Implant Placement, IIP) 허브 사다리 — 보유 ~285편 중 ~135편을 직접 인용해 5축(식립 시기·부위 선택·술식·연조직 보강·부하 시기)으로 정리하고, 각 축의 깊이는 형제 overview ~20개로 위임. 식립 시기에 따른 생존율 차이는 있더라도 작으므로(풀링 추정치 약 0–4%p; Patel 2023: 97.4% vs 97.5%; 심미부 Type 1A 5년 97.1%, Wittneben 2023) 실제 결정 기준은 합병증·심미·식립×부
 
 - `immediate-implant-decision-ladder` [overviews] (AMBIG→socket-shield-technique-overview, '뒤집' · 뒤집음)
   - **근거 문장**: **보강 근거 — 연조직 rung의 2026-12 보정.** (1) **CTG**: Torra-Moneny 2024는 CTG의 효과가 치은연을 "올리는" 것보다 "유지하는" 쪽이라고 정리했고, de Rubertis 2025는 부가술식 전체가 조직 안정성을 조금 올리는 대신 단기 통증을 늘린다고 보였다. 흥미롭게도 Slagter 2014 회귀에서는 CTG가 MBL >0.5 mm의 위험인자(OR 4.56)로 나왔다 — CTG를 고위험 증례에 선택적으로 쓴 데서 오는 적응증 교란으로 읽는 것이 자연스럽고, CTG의 연조직 이득(Seyssens 2021·Azadi 2025)을 뒤집지 않는다. 같은 회귀에서 지연 임시치관(OR 58)과 피판(OR 19.9)이 더 강한 신호였다(초록만 보유, 넓은 OR). (2) **
-  - ▸ 출발(`immediate-implant-decision-ladder`) 세줄: 발치 후 즉시식립(Immediate Implant Placement, IIP) 허브 사다리 — 보유 ~285편 중 ~135편을 직접 인용해 5축(식립 시기·부위 선택·술식·연조직 보강·부하 시기)으로 정리하고, 각 축의 깊이는 형제 overview ~20개로 위임. 생존율은 식립 시기와 대체로 무관하므로(Patel 2023: 97.4% vs 97.5%; 심미부 Type 1A 5년 97.1%, Wittneben 2023) 실제 결정 기준은 합병증·심미·식립×부하 조합이다 — 즉시식립은 골증대·창상치
+  - ▸ 출발(`immediate-implant-decision-ladder`) 세줄: 발치 후 즉시식립(Immediate Implant Placement, IIP) 허브 사다리 — 보유 ~285편 중 ~135편을 직접 인용해 5축(식립 시기·부위 선택·술식·연조직 보강·부하 시기)으로 정리하고, 각 축의 깊이는 형제 overview ~20개로 위임. 식립 시기에 따른 생존율 차이는 있더라도 작으므로(풀링 추정치 약 0–4%p; Patel 2023: 97.4% vs 97.5%; 심미부 Type 1A 5년 97.1%, Wittneben 2023) 실제 결정 기준은 합병증·심미·식립×부
 
 - `immediate-implant-decision-ladder` [overviews] (AMBIG→ebrahim-2026-vestibular-socket-therapy-immediate-implant-rct, '뒤집' · 뒤집음)
   - **근거 문장**: **보강 근거 — 연조직 rung의 2026-12 보정.** (1) **CTG**: Torra-Moneny 2024는 CTG의 효과가 치은연을 "올리는" 것보다 "유지하는" 쪽이라고 정리했고, de Rubertis 2025는 부가술식 전체가 조직 안정성을 조금 올리는 대신 단기 통증을 늘린다고 보였다. 흥미롭게도 Slagter 2014 회귀에서는 CTG가 MBL >0.5 mm의 위험인자(OR 4.56)로 나왔다 — CTG를 고위험 증례에 선택적으로 쓴 데서 오는 적응증 교란으로 읽는 것이 자연스럽고, CTG의 연조직 이득(Seyssens 2021·Azadi 2025)을 뒤집지 않는다. 같은 회귀에서 지연 임시치관(OR 58)과 피판(OR 19.9)이 더 강한 신호였다(초록만 보유, 넓은 OR). (2) **
-  - ▸ 출발(`immediate-implant-decision-ladder`) 세줄: 발치 후 즉시식립(Immediate Implant Placement, IIP) 허브 사다리 — 보유 ~285편 중 ~135편을 직접 인용해 5축(식립 시기·부위 선택·술식·연조직 보강·부하 시기)으로 정리하고, 각 축의 깊이는 형제 overview ~20개로 위임. 생존율은 식립 시기와 대체로 무관하므로(Patel 2023: 97.4% vs 97.5%; 심미부 Type 1A 5년 97.1%, Wittneben 2023) 실제 결정 기준은 합병증·심미·식립×부하 조합이다 — 즉시식립은 골증대·창상치
+  - ▸ 출발(`immediate-implant-decision-ladder`) 세줄: 발치 후 즉시식립(Immediate Implant Placement, IIP) 허브 사다리 — 보유 ~285편 중 ~135편을 직접 인용해 5축(식립 시기·부위 선택·술식·연조직 보강·부하 시기)으로 정리하고, 각 축의 깊이는 형제 overview ~20개로 위임. 식립 시기에 따른 생존율 차이는 있더라도 작으므로(풀링 추정치 약 0–4%p; Patel 2023: 97.4% vs 97.5%; 심미부 Type 1A 5년 97.1%, Wittneben 2023) 실제 결정 기준은 합병증·심미·식립×부
 
 - `immediate-implant-decision-ladder` [overviews] (AMBIG→implants-soft-tissue-km-augmentation-techniques, '뒤집' · 뒤집음)
   - **근거 문장**: **보강 근거 — 연조직 rung의 2026-12 보정.** (1) **CTG**: Torra-Moneny 2024는 CTG의 효과가 치은연을 "올리는" 것보다 "유지하는" 쪽이라고 정리했고, de Rubertis 2025는 부가술식 전체가 조직 안정성을 조금 올리는 대신 단기 통증을 늘린다고 보였다. 흥미롭게도 Slagter 2014 회귀에서는 CTG가 MBL >0.5 mm의 위험인자(OR 4.56)로 나왔다 — CTG를 고위험 증례에 선택적으로 쓴 데서 오는 적응증 교란으로 읽는 것이 자연스럽고, CTG의 연조직 이득(Seyssens 2021·Azadi 2025)을 뒤집지 않는다. 같은 회귀에서 지연 임시치관(OR 58)과 피판(OR 19.9)이 더 강한 신호였다(초록만 보유, 넓은 OR). (2) **
-  - ▸ 출발(`immediate-implant-decision-ladder`) 세줄: 발치 후 즉시식립(Immediate Implant Placement, IIP) 허브 사다리 — 보유 ~285편 중 ~135편을 직접 인용해 5축(식립 시기·부위 선택·술식·연조직 보강·부하 시기)으로 정리하고, 각 축의 깊이는 형제 overview ~20개로 위임. 생존율은 식립 시기와 대체로 무관하므로(Patel 2023: 97.4% vs 97.5%; 심미부 Type 1A 5년 97.1%, Wittneben 2023) 실제 결정 기준은 합병증·심미·식립×부하 조합이다 — 즉시식립은 골증대·창상치
+  - ▸ 출발(`immediate-implant-decision-ladder`) 세줄: 발치 후 즉시식립(Immediate Implant Placement, IIP) 허브 사다리 — 보유 ~285편 중 ~135편을 직접 인용해 5축(식립 시기·부위 선택·술식·연조직 보강·부하 시기)으로 정리하고, 각 축의 깊이는 형제 overview ~20개로 위임. 식립 시기에 따른 생존율 차이는 있더라도 작으므로(풀링 추정치 약 0–4%p; Patel 2023: 97.4% vs 97.5%; 심미부 Type 1A 5년 97.1%, Wittneben 2023) 실제 결정 기준은 합병증·심미·식립×부
 
 - `immediate-implant-decision-ladder` [overviews] (HIGH-no-target, '상충' · 상충)
   - **근거 문장**: 2. **CTG 대체** — 환자 거부·공여부 부담 시. 두께 목표면 ADM이 식립 시 CTG와 가장 가까웠다(Avila-Ortiz 2026, 즉시식립 비특이). 체적안정형 콜라겐 기질(VCMX)은 식립 시 CTG보다 열위였다(0.89 mm, 같은 NMA). 반면 pairwise MA는 동등으로 보고해 결과가 상충한다(Rios-Osorio 2025). 즉시식립 NMA(Azadi 2025)에서는 재료 간 차이가 대부분 비유의였다. 이전 판의 "두층 collagen matrix (Fibro-Gide)" 표기는 두 재료를 섞은 것이므로 삭제했다(Fibro-Gide는 VCMX로 분류됨, Rios-Osorio 2025 페이지). 대체재의 이득은 통증·이환이 적다는 점이고, 두께 이득은 CTG보다 작거나 불확실하다고 
-  - ▸ 출발(`immediate-implant-decision-ladder`) 세줄: 발치 후 즉시식립(Immediate Implant Placement, IIP) 허브 사다리 — 보유 ~285편 중 ~135편을 직접 인용해 5축(식립 시기·부위 선택·술식·연조직 보강·부하 시기)으로 정리하고, 각 축의 깊이는 형제 overview ~20개로 위임. 생존율은 식립 시기와 대체로 무관하므로(Patel 2023: 97.4% vs 97.5%; 심미부 Type 1A 5년 97.1%, Wittneben 2023) 실제 결정 기준은 합병증·심미·식립×부하 조합이다 — 즉시식립은 골증대·창상치
+  - ▸ 출발(`immediate-implant-decision-ladder`) 세줄: 발치 후 즉시식립(Immediate Implant Placement, IIP) 허브 사다리 — 보유 ~285편 중 ~135편을 직접 인용해 5축(식립 시기·부위 선택·술식·연조직 보강·부하 시기)으로 정리하고, 각 축의 깊이는 형제 overview ~20개로 위임. 식립 시기에 따른 생존율 차이는 있더라도 작으므로(풀링 추정치 약 0–4%p; Patel 2023: 97.4% vs 97.5%; 심미부 Type 1A 5년 97.1%, Wittneben 2023) 실제 결정 기준은 합병증·심미·식립×부
 
 - `immediate-implant-decision-ladder` [overviews] (HIGH-no-target, '상충' · 상충)
-  - **근거 문장**: - 축 1 timing classification = [확인] (Hamilton 2023 ITI + Chen 2014 + Qian 2024 NMA + Gallucci 2026 조합 SR). 생존 동등 vs 열위는 상충(RCT-MA 동등, Mello 2017·Findler 2026 열위).
-  - ▸ 출발(`immediate-implant-decision-ladder`) 세줄: 발치 후 즉시식립(Immediate Implant Placement, IIP) 허브 사다리 — 보유 ~285편 중 ~135편을 직접 인용해 5축(식립 시기·부위 선택·술식·연조직 보강·부하 시기)으로 정리하고, 각 축의 깊이는 형제 overview ~20개로 위임. 생존율은 식립 시기와 대체로 무관하므로(Patel 2023: 97.4% vs 97.5%; 심미부 Type 1A 5년 97.1%, Wittneben 2023) 실제 결정 기준은 합병증·심미·식립×부하 조합이다 — 즉시식립은 골증대·창상치
+  - **근거 문장**: - 축 1 timing classification = [확인] (Hamilton 2023 ITI + Chen 2014 + Qian 2024 NMA + Gallucci 2026 조합 SR). 생존 무차이 vs 열위는 상충(Garcia-Sanchez 2022·Patel 2023 무차이, Cosyn 2019·Mello 2017·Findler 2026 열위); Cosyn의 RCT 하위군도 같은 추정치라 연구설계만으로는 설명되지 않음.
+  - ▸ 출발(`immediate-implant-decision-ladder`) 세줄: 발치 후 즉시식립(Immediate Implant Placement, IIP) 허브 사다리 — 보유 ~285편 중 ~135편을 직접 인용해 5축(식립 시기·부위 선택·술식·연조직 보강·부하 시기)으로 정리하고, 각 축의 깊이는 형제 overview ~20개로 위임. 식립 시기에 따른 생존율 차이는 있더라도 작으므로(풀링 추정치 약 0–4%p; Patel 2023: 97.4% vs 97.5%; 심미부 Type 1A 5년 97.1%, Wittneben 2023) 실제 결정 기준은 합병증·심미·식립×부
 
 - `immediate-implant-decision-ladder` [overviews] (HIGH-no-target, '상충' · 상충)
   - **근거 문장**: - 축 2 site selection = [확인] (Meijer 2024 10y RCT 중심; 부위 위험은 Aung 2024·Yang 2026 후향). 감염 socket은 상충(Pranckeviciene 2024 vs de Oliveira-Neto 2019).
-  - ▸ 출발(`immediate-implant-decision-ladder`) 세줄: 발치 후 즉시식립(Immediate Implant Placement, IIP) 허브 사다리 — 보유 ~285편 중 ~135편을 직접 인용해 5축(식립 시기·부위 선택·술식·연조직 보강·부하 시기)으로 정리하고, 각 축의 깊이는 형제 overview ~20개로 위임. 생존율은 식립 시기와 대체로 무관하므로(Patel 2023: 97.4% vs 97.5%; 심미부 Type 1A 5년 97.1%, Wittneben 2023) 실제 결정 기준은 합병증·심미·식립×부하 조합이다 — 즉시식립은 골증대·창상치
+  - ▸ 출발(`immediate-implant-decision-ladder`) 세줄: 발치 후 즉시식립(Immediate Implant Placement, IIP) 허브 사다리 — 보유 ~285편 중 ~135편을 직접 인용해 5축(식립 시기·부위 선택·술식·연조직 보강·부하 시기)으로 정리하고, 각 축의 깊이는 형제 overview ~20개로 위임. 식립 시기에 따른 생존율 차이는 있더라도 작으므로(풀링 추정치 약 0–4%p; Patel 2023: 97.4% vs 97.5%; 심미부 Type 1A 5년 97.1%, Wittneben 2023) 실제 결정 기준은 합병증·심미·식립×부
 
 - `immediate-implant-decision-ladder` [overviews] (HIGH-no-target, '상충' · 상충)
   - **근거 문장**: - 축 4 soft tissue augmentation = [확인] CTG · provisional · CHA, [확인]+합병증 인지 SST (신규 RCT·NMA는 ≤1년). VST는 우위 미입증(두 SR 모두 GRADE 매우 낮음·단일 네트워크). CTG 대체재 순위는 즉시식립 비특이 NMA(Avila-Ortiz 2026)와 pairwise MA(Rios-Osorio 2025)가 VCMX에서 상충.
-  - ▸ 출발(`immediate-implant-decision-ladder`) 세줄: 발치 후 즉시식립(Immediate Implant Placement, IIP) 허브 사다리 — 보유 ~285편 중 ~135편을 직접 인용해 5축(식립 시기·부위 선택·술식·연조직 보강·부하 시기)으로 정리하고, 각 축의 깊이는 형제 overview ~20개로 위임. 생존율은 식립 시기와 대체로 무관하므로(Patel 2023: 97.4% vs 97.5%; 심미부 Type 1A 5년 97.1%, Wittneben 2023) 실제 결정 기준은 합병증·심미·식립×부하 조합이다 — 즉시식립은 골증대·창상치
+  - ▸ 출발(`immediate-implant-decision-ladder`) 세줄: 발치 후 즉시식립(Immediate Implant Placement, IIP) 허브 사다리 — 보유 ~285편 중 ~135편을 직접 인용해 5축(식립 시기·부위 선택·술식·연조직 보강·부하 시기)으로 정리하고, 각 축의 깊이는 형제 overview ~20개로 위임. 식립 시기에 따른 생존율 차이는 있더라도 작으므로(풀링 추정치 약 0–4%p; Patel 2023: 97.4% vs 97.5%; 심미부 Type 1A 5년 97.1%, Wittneben 2023) 실제 결정 기준은 합병증·심미·식립×부
 
 - `hypertension-antihypertensive-implant-outcomes-overview` [overviews] (HIGH-no-target, 'counterpoint' · 반대 논점)
   - **근거 문장**: A critical counterpoint is that survival does not equal success: antihypertensive users who retain all implants still carry an OR 7.38 for peri-implantitis (Seki 2020), and a perioperative BP surge occurs in 26.77% of implant-plus-bone-augmentation cases (Liu 2024), mandating intraoperative monitoring.
-  - ▸ 출발(`hypertension-antihypertensive-implant-outcomes-overview`) 세줄: 고품질 SR+MA(Hamadé 2024; 21,066개, 24편) 기준 고혈압 자체는 임플란트 실패 위험을 유의하게 높이지 않으나(OR 1.100, p=0.671), 진짜 임상 신호는 항고혈압약 복용 여부 — 복용군은 3개 독립 코호트에서 일관되게 정상혈압 대조군보다 낮은 실패율(Wu 2016 HR 0.12; Masri 2024 2.29% vs 4.33%; Chidiac 2026 HR 0.23). 미복용 고혈압이 최악의 상태(Masri 2024 환자 수준 28.6% vs 14.5%)이며, 보호 메
+  - ▸ 출발(`hypertension-antihypertensive-implant-outcomes-overview`) 세줄: 고품질 SR+MA(Hamadé 2024; 21,066개, 24편) 기준 고혈압 자체는 임플란트 실패 위험을 유의하게 높이지 않으나(OR 1.100, p=0.671), 진짜 임상 신호는 항고혈압약 복용 여부 — 복용군은 3개 독립 코호트에서 일관되게 정상혈압 대조군보다 낮은 실패율(Wu 2016 HR 0.12; Masri 2024 2.29% vs 4.33%, 단 보정 후 p=.059; Chidiac 2026 HR 0.23). 미복용 고혈압이 최악의 상태(Masri 2024 환자 수준 28.6% vs
 
 - `hypertension-antihypertensive-implant-outcomes-overview` [overviews] (HIGH-no-target, 'contradict' · 반박·충돌)
   - **근거 문장**: 1. **RAAS inhibitors (ACEi/ARB)**: Block angiotensin II → RANKL reduction → osteoclast suppression. The foundational animal mechanism (Shimizu 2008, FASEB J): Ang II activates osteoblast AT1 receptors → RANKL upregulation → osteoclastogenesis; olmesartan completely blocks this pathway; AT1a knockout mice show no OVX-induced bone loss. Human confirmation at three levels: ISQ (Saravi 2021: +3.59, p=
-  - ▸ 출발(`hypertension-antihypertensive-implant-outcomes-overview`) 세줄: 고품질 SR+MA(Hamadé 2024; 21,066개, 24편) 기준 고혈압 자체는 임플란트 실패 위험을 유의하게 높이지 않으나(OR 1.100, p=0.671), 진짜 임상 신호는 항고혈압약 복용 여부 — 복용군은 3개 독립 코호트에서 일관되게 정상혈압 대조군보다 낮은 실패율(Wu 2016 HR 0.12; Masri 2024 2.29% vs 4.33%; Chidiac 2026 HR 0.23). 미복용 고혈압이 최악의 상태(Masri 2024 환자 수준 28.6% vs 14.5%)이며, 보호 메
+  - ▸ 출발(`hypertension-antihypertensive-implant-outcomes-overview`) 세줄: 고품질 SR+MA(Hamadé 2024; 21,066개, 24편) 기준 고혈압 자체는 임플란트 실패 위험을 유의하게 높이지 않으나(OR 1.100, p=0.671), 진짜 임상 신호는 항고혈압약 복용 여부 — 복용군은 3개 독립 코호트에서 일관되게 정상혈압 대조군보다 낮은 실패율(Wu 2016 HR 0.12; Masri 2024 2.29% vs 4.33%, 단 보정 후 p=.059; Chidiac 2026 HR 0.23). 미복용 고혈압이 최악의 상태(Masri 2024 환자 수준 28.6% vs
 
 - `hypertension-antihypertensive-implant-outcomes-overview` [overviews] (HIGH-no-target, 'counterpoint' · 반대 논점)
   - **근거 문장**: Seki 2020 is the most important counterpoint in this corpus. In a 7-year TiUnite cohort, antihypertensive users and non-users had **identical implant survival (0 losses in both groups)**, yet the antihypertensive group had dramatically higher **peri-implantitis prevalence**: 26.5% vs 4.7% (OR 7.38, p<0.001). Marginal bone loss was also greater.
-  - ▸ 출발(`hypertension-antihypertensive-implant-outcomes-overview`) 세줄: 고품질 SR+MA(Hamadé 2024; 21,066개, 24편) 기준 고혈압 자체는 임플란트 실패 위험을 유의하게 높이지 않으나(OR 1.100, p=0.671), 진짜 임상 신호는 항고혈압약 복용 여부 — 복용군은 3개 독립 코호트에서 일관되게 정상혈압 대조군보다 낮은 실패율(Wu 2016 HR 0.12; Masri 2024 2.29% vs 4.33%; Chidiac 2026 HR 0.23). 미복용 고혈압이 최악의 상태(Masri 2024 환자 수준 28.6% vs 14.5%)이며, 보호 메
+  - ▸ 출발(`hypertension-antihypertensive-implant-outcomes-overview`) 세줄: 고품질 SR+MA(Hamadé 2024; 21,066개, 24편) 기준 고혈압 자체는 임플란트 실패 위험을 유의하게 높이지 않으나(OR 1.100, p=0.671), 진짜 임상 신호는 항고혈압약 복용 여부 — 복용군은 3개 독립 코호트에서 일관되게 정상혈압 대조군보다 낮은 실패율(Wu 2016 HR 0.12; Masri 2024 2.29% vs 4.33%, 단 보정 후 p=.059; Chidiac 2026 HR 0.23). 미복용 고혈압이 최악의 상태(Masri 2024 환자 수준 28.6% vs
 
 - `vertical-root-fracture-overview` [overviews] (HIGH-no-target, '상충' · 상충)
   - **근거 문장**: 위험은 50세 초과 (aOR 3.20)·대구치/소구치·재근관치료 (1–5년 OR 12.19; 2회 이상 최대 87.9)·대구치의 근단부(치경부 아님) 상아질 과삭제 (aOR 12.9)에 집중되고 포스트 결과는 층화별로 상충; 진단은 다각도 치근단방사선 (민감도 0.518) → 소FOV CBCT (0.708; 불완전 파절 0.522, 금속 포스트 0.560, GRADE very low) → 치주내시경·탐색 수술의 사다리이며, MRI·PCCT·OCT·AI는 아직 ex vivo 또는 소표본.
@@ -1319,6 +1270,10 @@
   - **근거 문장**: ## Contradictions and Qualifications
   - ▸ 출발(`dentin-pulp-complex-dentinogenesis-aging-overview`) 세줄: 14편 종합(핵심 8편: 서술 리뷰 6·사람 조직형태계측 1·ex vivo micro-CT 1, 교차참조 6편): 상아모세포 (Odontoblast)는 치아 일생 동안 살아남아 2차 상아질 (Secondary Dentin)을 평생 쌓고, 침입하는 우식 세균을 감지하며, 손상에는 두 경로의 3차 상아질 (Tertiary Dentin)로 반응한다 — 생존 상아모세포의 반응성 상아질 (Reactionary Dentin)과 전구세포 유래 상아모세포양 세포의 수복성 상아질 (Reparative Dentin
 
+- `btx-orofacial-applications-overview` [overviews] (HIGH-no-target, '상충' · 상충)
+  - **근거 문장**: - 축 2 TMD = [상충] for placebo 비교, [확인] for standard 비교 (대등), [중등도] OS vs BTX-A (Aldosari SR+MA)
+  - ▸ 출발(`btx-orofacial-applications-overview`) 세줄: 보툴리눔독소 A (Botulinum Toxin Type A, BoNT-A) 구강안면 6축 27편 통합: 거미스마일(Gummy Smile) pooled −3.22mm(2주)·−2.70mm(3개월), 6개월 감쇠(Rojo-Sanchis 2023 SR+MA); 근원성 턱관절장애(TMD)·근막통증은 위약 대비 근거가 엇갈리고 스플린트·표준치료와 동등(Aldosari 2026 SR+MA; NS) — BoNT-A는 TMD 2차 치료. 반복 교근 주사 trade-off: 교근 위축·측두근 보상성 비대·골밀도 
+
 - `osteotomy-drilling-heat-determinants-irrigation-overview` [overviews] (HIGH-no-target, '반박' · 반박)
   - **근거 문장**: > - **상황 증폭인자 — 가이드수술(guided surgery)**: 금속 슬리브가 외부 관주를 차단해 **피질골 입구부에서만** 발열↑(Markovic: 입구 p<0.001, 중간·바닥 NS; 가이드온도↔골온도 rho=0.868). SR도 가이드>비가이드 발열 확인, 1500–2000 rpm에서 역치 돌파 사례(Saxena) → full-guided라면 냉각(~10°C) saline + 800–1200 rpm + peck drilling. **[2026-10-02 추가] Gökçe-Uçkun 2025 엑스비보 양 장골능(D3, n=40, 192 와위)이 이를 정량 확인**: 10°C 냉세척이 24°C 세척·저속무세척보다 유의하게 저온(p=0.001); 저속무세척(300–600rpm)은 안전하지 않으며 
   - ▸ 출발(`osteotomy-drilling-heat-determinants-irrigation-overview`) 세줄: 임플란트 골절제 드릴링 발열 36편을 "요인 나열"이 아니라 **무엇을 실제로 통제할지의 근거가중 순위**로 재구성: 47°C/1분 괴사 역치(Timon 2019 교차검증; 정형외과 ~50°C), 다인자 프레이밍(Chauhan 2018 SR 34편; Jung 2021 내부·외부 인자 분류), 생물학적 endpoint(Heuzeroth 2021 in vivo 미니피그 n=36; Kosior 2025 조직학적 골상 점수). 여러 결정인자를 맞대결시킨 연구에서 **관주 온도가 가장 재현성 높은 지렛대*
@@ -1387,6 +1342,10 @@
 - `primary-vs-secondary-implant-healing-closure-overview` [overviews] (HIGH-no-target, 'contradict' · 반박·충돌)
   - **근거 문장**: 1. **No implant RCT demonstrates that open healing reduces infection or major complications.** The implant literature measures esthetic and dimensional outcomes. The morbidity evidence lives entirely in the third-molar cluster, where the largest trial found equivalence (Takadoum 2022) and the smaller ones found advantage (Pachipulusu 2018) — a genuine unresolved conflict, flagged by a `contradicts
   - ▸ 출발(`primary-vs-secondary-implant-healing-closure-overview`) 세줄: "임플란트 봉합에 1차(일차) 힐링이 낫나, 2차(개방) 힐링이 낫나"라는 chairside 질문을, 매복 사랑니 봉합 군과 분리해 임플란트 개방치유 문헌만으로 답한다 — 둘은 다른 질문에 답하고 둘째는 임플란트로 전이되지 않는다. **즉시식립(IIP)·치조제 보존술(ARP)·막 기반 GBR 전체를 관통해, 억지로 만들어낸 무장력 일차봉합이 우위라는 근거는 없다.** RCT 1편(n=46명/48개)에서 개방치유가 12개월 분홍 심미 지수(PES)에서 유의하게 우수(MD 1.49, 95% CI 0.
+
+- `ridge-split-expansion-technique-selection-overview` [overviews] (HIGH-no-target, 'contradict' · 반박·충돌)
+  - **근거 문장**: López-Valverde 2025 pools expansion + compaction + densification together for the narrow (≤2.5 mm) crest and finds all three favour the experimental group for **bone density** (SMD −0.71, p=0.002, homogeneous/trustworthy), **crestal expansion** (SMD −1.12, p=0.04, but I²≥75%), and **ISQ** (SMD −8.88, p=0.0005, but I²=96%) — with the honest caveat that the bone-density signal is homogeneous but res
+  - ▸ 출발(`ridge-split-expansion-technique-selection-overview`) 세줄: 11개 위키 페이지 종합 — 치조제 분할·확장술(Alveolar Ridge Split, ARS/RS)은 공여부 없이 폭 +3.3–3.7 mm·생존율 ~98–99%를 신뢰성 있게 달성하며(Lin 2023 SR+MA), 대안 대비 골증대량 서열은 골유도재생술(GBR) 4.04 > 치조제 분할술(RS) 3.66 > 골밀도화(OD) 2.15 mm이나(Vorovenci 2024, P=0.002) 생존율은 세 술식 모두 ~99%로 동등하다. 술식 선택 기준: 시작 골폭(가장 좁으면 RS, 저밀도골 D3–D4
 
 - `zirconia-chairside-adjustment-polishing-overview` [overviews] (HIGH-no-target, 'Contradict' · 반박·충돌)
   - **근거 문장**: ## Axis 3 — Phase Transformation: Contradictory Detection, Consistent Direction
@@ -1559,10 +1518,6 @@
   - **근거 문장**: - [[implants/mbl/linkevicius-2015-crestal-bone-stability-soft-tissue-thickening-matching]] — same research group; isolated soft-tissue thickness at a matching connection and found thick tissue protective, whereas this trial bundles thin tissue with platform switching and subcrestal placement and its thin-tissue arm likewise lost more bone (same direction for thickness). What runs opposite is the e
   - ▸ 출발(`zukauskas-2021-implant-placement-depth-soft-tissue-crestal-stability`) 세줄: 증례대조 임상시험(환자 66명, 2피스 내측 육각 임플란트) — 얇은 연조직에서 하방 식립한 플랫폼 스위칭(Platform Switching, PS) 임플란트와 두꺼운 연조직에서 치조정 상방 식립한 수평 일치 연결 임플란트의 초기 치조정 골 변화 비교. 2개월 평균 골소실은 대조군 0.2 mm(표준편차 0.22 mm, 범위 0.1–1.2 mm) 대 시험군 −0.69 mm(표준편차 0.65 mm, 범위 0–2.6 mm, P<0.05); 1년은 0.28 mm(표준편차 0.36 mm) 대 −0.6 mm
   - ▸ 대상(`linkevicius-2015-crestal-bone-stability-soft-tissue-thickening-matching`) 세줄: 전향적 대조 임상시험(환자 103명, 직경 4.6 mm 내측 육각·수평 일치 연결 임플란트 103개) — 치료하지 않은 얇은 점막, 동종이식막(Allogenic Membrane)으로 두껍게 한 얇은 점막, 선천적으로 두꺼운 점막에서 1년 변연골 소실(MBL, Marginal Bone Loss)을 비교. 1년 골소실: A군(얇은 점막, n=34) 근심 1.65 ± 0.08 mm·원심 1.81 ± 0.06 mm, B군(막으로 두껍게, n=35) 0.31 ± 0.05·0.34 ± 0.05 mm, C군(
-
-- `zukauskas-2021-implant-placement-depth-soft-tissue-crestal-stability` [implants/mbl] (AMBIG→platform-switching-marginal-bone-preservation-synthesis, 'counterpoint' · 반대 논점)
-  - **근거 문장**: Adds a same-research-group data point to the wiki's crestal-bone cluster (same direction as the sibling trial for thin tissue, a counterpoint only to the expected platform-switching benefit): whereas [[wiki/implants/mbl/linkevicius-2015-crestal-bone-stability-soft-tissue-thickening-matching]] isolated soft-tissue thickness at a matching connection and found thin mucosa costly, this case-control st
-  - ▸ 출발(`zukauskas-2021-implant-placement-depth-soft-tissue-crestal-stability`) 세줄: 증례대조 임상시험(환자 66명, 2피스 내측 육각 임플란트) — 얇은 연조직에서 하방 식립한 플랫폼 스위칭(Platform Switching, PS) 임플란트와 두꺼운 연조직에서 치조정 상방 식립한 수평 일치 연결 임플란트의 초기 치조정 골 변화 비교. 2개월 평균 골소실은 대조군 0.2 mm(표준편차 0.22 mm, 범위 0.1–1.2 mm) 대 시험군 −0.69 mm(표준편차 0.65 mm, 범위 0–2.6 mm, P<0.05); 1년은 0.28 mm(표준편차 0.36 mm) 대 −0.6 mm
 
 - `al-amri-2016-crestal-bone-loss-submerged` [implants/mbl] (HIGH-no-target, 'overturn' · 결론 뒤집음)
   - **근거 문장**: **Supersession check: no.** No page held in this wiki overturns this review's clinical bottom line; the later pooled result reaches the same practical reading. No `superseded_by` is set.
@@ -1771,6 +1726,11 @@
 - `ahmad-2021-low-level-laser-therapy-temporomandibular` [tmj] (HIGH-no-target, 'contradict' · 반박·충돌)
   - **근거 문장**: Trial verdicts were split: 18 studies showed LLLT efficacious for pain, 12 showed similar efficacy to placebo, controls, or other interventions, and 4 showed varied effects. Secondary outcomes responded variably. The authors conclude that LLLT appears efficient in diminishing TMD pain, is non-invasive and reversible with few adverse effects, yet also concede that no conclusive validation exists fo
   - ▸ 출발(`ahmad-2021-low-level-laser-therapy-temporomandibular`) 세줄: 측두하악장애 (Temporomandibular Disorders, TMD) 환자에서 저출력레이저치료 (Low-Level Laser Therapy, LLLT)를 평가한 무작위대조시험 (Randomized Controlled Trial, RCT) 37편(2000~2020년 6월, PubMed·Science Direct 2개 DB)의 메타분석 없는 체계적 문헌고찰 (Systematic Review, SR; J Med Life 2021). 18편은 LLLT가 TMD 통증에 효과적, 12편은 위약·대조군과
+
+- `ma-2026-comparison-ranking-interventions-tmd` [tmj] (SOFT→zhu-2020-btx-painful-tmd-sr-ma, 'whereas' · 반면(대조))
+  - **근거 문장**: - [[tmj/saini-2024-botulinum-toxin-tmd-sr-ma]] and [[tmj/zhu-2020-btx-painful-tmd-sr-ma]] — Zhu reports a significant pain benefit, whereas Saini concludes no benefit over placebo; this NMA agrees with Saini (reinforces). Its BTI-vs-BT comparison crosses the null (very low certainty), a more conservative estimate once compared within a broader intervention network with correct uncertainty propagat
+  - ▸ 출발(`ma-2026-comparison-ranking-interventions-tmd`) 세줄: PROSPERO 등록 베이지안 랜덤효과 네트워크 메타분석 (14 RCT, TMD 근막통증증후군 성인 674명, 14개 중재 노드 vs 기본치료, 간쑤중의약대학 저자팀): 2025년 6월까지 영어 RCT 포함. 리도카인 주사(SUCRA 91.7%)·허혈성압박(88.7%)이 단기 통증 완화 순위 1·2위; PRP·레이저도 기본치료 대비 유의; 경구 근이완제는 추가 효과 없음; 보툴리눔 독소는 신뢰구간이 영점을 포함. 상위 2개 중재의 CINeMA 확실성은 매우낮음 — 네트워크 희박성(단일 시험 노드 
+  - ▸ 대상(`zhu-2020-btx-painful-tmd-sr-ma`) 세줄: SR+MA (PubMed·Embase·Cochrane; 정성 20편, 풀링 6편; 1차 결과: VAS 통증·최대개구량(MMO); 랜덤효과; Cochrane RoB) — 발표 당시 최대 규모 BTX-A TMD 메타분석. BTX-A는 근막통(Myofascial Pain)에서 위약 대비 통증 유의 감소(통합 SMD p<0.05); MMO는 위약 대비 유의 차이 없음(통합 MD NS); 효과 지속 3–6개월, 재주사 필요. BTX-A는 관절-디스크 역학이 아닌 근육 유래 통증에 작용 — 근막통 아형에서 
 
 - `christidis-2024-psychological-treatments-temporomandibular-disorder-pain` [tmj] (HIGH-no-target, 'overturn' · 결론 뒤집음)
   - **근거 문장**: No supersession: no held page's bottom line is overturned. No contradiction identified.
