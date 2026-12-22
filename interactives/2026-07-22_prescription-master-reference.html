@@ -6,7 +6,7 @@ date: 2026-10-31
 status: done
 reviewed: 2026-10-13
 verified: 2026-09-03
-updated: 2026-10-06  # aller탭 Azithromycin 내성 주의(Ceccon-Chianca 2026) + spec탭 SCD/혈액질환 카드 신설(Hong 2023·Kale 2023·Temelci 2023·Oren 2021)
+updated: 2026-12-22  # 임플란트 항생제 출처를 Torof 2023 → Esposito 2026으로 정정(원문 대조); aller탭 Azithromycin 내성 주의(Ceccon-Chianca 2026) + spec탭 SCD/혈액질환 카드 신설(Hong 2023·Kale 2023·Temelci 2023·Oren 2021)
 category: drug
 agenda: agenda/2026-07-22_prescription-master-reference.md
 notes: |
@@ -414,11 +414,11 @@ const CARDS = [
  rows:[
   {l:'항생제', v:'case', vt:'술전 단회, 또는 생략',
    dose:'<em>Amoxicillin 2 g PO 단회 · 수술 1시간 전</em> — 다회 dose·연장 코스는 추가 효과 없음',
-   notes:['표준 권고는 술전 단일 2 g (Torof 2023 SR-MA).',
+   notes:['술전 단회 2 g의 근거: Esposito 2026 Cochrane(RCT 15편) 실패 RR 0.34, NNT 19, 확실성 중간. Torof 2023도 실패 감소(RR 0.31)를 보고했지만 저자는 <b>일상적 투여를 권하지 않는다</b>.',
           '<b>재검토 필요</b> — 위약대조·이중맹검 RCT만 모으면 조기 실패 감소가 유의하지 않다: RR 0.66 (0.30–1.47), <b>NNT=143</b> (CI 29–∞), GRADE 중간. 즉시식립을 빼면 방향이 역전(RR 1.10).',
           '즉 <b>건강 환자의 통상 식립에서는 생략도 근거가 있다</b>. 잔여 이득은 발치 후 즉시식립에 국한될 가능성.',
           '3–5일 코스 처방은 효능 동등하면서 내성·부작용만 늘린다 (스튜어드십 5룰 ②).'],
-   src:['Torof 2023 SR-MA','Momand 2024 SR-MA (7 RCT, n=1,859)','Esposito 2013 Cochrane'], lvl:'m'},
+   src:['Esposito 2026 Cochrane (15 RCT)','Torof 2023 SR-MA (12 RCT)','Momand 2024 SR-MA (7 RCT, n=1,859)'], lvl:'m'},
   {l:'진통제', v:'yes', vt:'술전 preemptive가 유효한 술식',
    dose:'<em>술전 30–60분 Ibuprofen 400 mg</em> → 술후 <em>Ibuprofen 400 / APAP 1000 교대</em> × 48시간',
    notes:['제3대구치와 달리 <b>치주·임플란트 수술에서는 preemptive analgesia가 유효</b> — 1·3·6·8·24·72h 시점에서 유의한 통증 감소.',
@@ -933,7 +933,7 @@ const CARDS = [
  ['증상성 비가역 치수염에 항생제','ADA 2019 강한 비권고. 항생제는 무혈관 치수에 도달하지 못한다. — Lockhart 2019'],
  ['전신징후 없는 치근단치주염에 항생제','근관치료가 1차. 비적응 케이스에 광범위 항생제가 흔하다. — Mendez-Millan 2024'],
  ['경·중등도 치관주위염에 항생제','국소 세척·변연제거가 1차. 그런데 치과의사 ~75%가 처방한다. — Schmidt 2021'],
- ['임플란트 3–5일 항생제 코스','술전 단회 2 g과 효능 동등하면서 내성·부작용만 늘린다. — Torof 2023'],
+ ['임플란트 3–5일 항생제 코스','술전 단회 2 g과 효능 동등하면서 내성·부작용만 늘린다. — Esposito 2026 Cochrane(단회 = 다회, 낮은 확실성)'],
  ['상악동거상술 술후 7–10일 루틴 연장','술후 연장은 근거 낮음 — 고위험군에만. — Díaz 2025'],
  ['술후 24시간 초과 예방 연장','SSI를 줄이지 못한다. >72시간은 오히려 SSI 증가, >7일은 지연 SSI 유의 증가. — Mohammadpour 2025 / Bwire 2025'],
  ['비알레르기 환자에게 Clindamycin 1차','치명률 2.9/백만으로 치과 항생제 중 최고(Amoxicillin의 약 29배), 대부분 C. difficile. — Thornhill 2019'],
@@ -1000,7 +1000,7 @@ const CARDS = [
    ['SIP에 항생제 무효, DCDT 1차','<b>강함</b>','Lockhart 2019, Tampi 2019, Segura-Egea 2017'],
    ['술전 통증 있는 근관치료에 Ibuprofen 600 유효','<b>강함</b>','Smith 2017 SR-MA'],
    ['Alternate &gt; Concurrent 투약','중간','Gaballah 2025 RCT (n=56)'],
-   ['임플란트 술전 단일 2 g','중간','Torof 2023 SR-MA'],
+   ['임플란트 술전 단일 2 g','중간','Esposito 2026 Cochrane'],
    ['임플란트 루틴 예방 NNT=143','중간','Momand 2024 (blinded RCT only)'],
    ['근관치료 후 예방 무효','중간','Shamszadeh 2021 (8 RCT, n=690)'],
    ['술전 Dexamethasone이 제3대구치 통증·부종·개구 개선','중간','Tamgadge 2025 split-mouth RCT'],
