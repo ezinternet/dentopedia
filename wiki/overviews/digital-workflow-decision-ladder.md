@@ -187,6 +187,13 @@ The four axes above measure *geometric* accuracy (trueness, deviation, angular e
 - [ ] `wiki/overviews/ai-caries-detection-deep-dive.md` — 우식 검출 AI 임상 도입 평가.
 - [ ] `wiki/overviews/llm-patient-communication-protocol.md` — 환자 응답 LLM 사용 SOP + 한국 법적 frame.
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[digital-workflow/shirani-2026-computer-assisted-vs-freehand-implant-placement-sr-ma]] [sr+ma, abstract-only] — meta-analysis of 9 RCTs: guided and freehand implant placement did not differ in marginal bone loss or survival; subgroups favoured guidance in fresh sockets, while tissue-supported guides lost more bone than freehand. Choose guidance by case, not by default.
+- [[artificial-intelligence/hendrickx-2024-ai-cephalometric-analysis-manual-tracing]] [sr+ma] — meta-analysis of 34 studies: AI landmarking on 2D cephalograms had a mean error of 1.39 mm (95% CI 0.85–1.92), below the 2 mm threshold; 3D CBCT error ranged 1.0–5.8 mm. 2D is usable with review; 3D is not yet.
+
 ## Related Papers (전체 28편, 위 본문 인용)
 
 ### 신규 추가 (2026-06)
