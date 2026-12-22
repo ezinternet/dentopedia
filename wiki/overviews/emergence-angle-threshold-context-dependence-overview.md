@@ -23,6 +23,7 @@ source_papers:
   - wiki/implants/soft-tissue/strauss-2024-wide-emergence-angle-marginal-bone-loss-junctional-epithelium.md
   - wiki/implants/mbl/wach-2026-emergence-angle-marginal-bone-loss.md
   - wiki/implants/soft-tissue/prpic-2026-emergence-angle-profile-implant-restorations-scoping.md
+  - wiki/implants/kim-2025-clinical-diagram-guide-optimal-coronoapical.md
 relations:
   - type: refines
     target: atieh-2023-emergence-angle-contour-marginal-bone-loss-sr-ma
@@ -141,3 +142,9 @@ The preclinical evidence occupies that extreme range: Strauss 2024 (dog RCT, 48 
 - **Outcome definitions differ**: MBL amount vs any MBL >0 mm vs peri-implantitis vs recession vs crestal bone remodeling. Null and positive results often refer to different endpoints, so a pooled "angle effect" would be misleading.
 - **Wach 2026's angle range clusters near 32°** and lacks buccal/lingual assessment and multivariable adjustment — it cannot adjudicate the 60–80° range where the preclinical seal failure occurs.
 - **No prospective clinical trial randomizes angle with abutment height held constant.** Prpic 2026 calls the <30° rule inconclusive pending RCTs; that remains the limiting gap for turning conditional thresholds into a single design number.
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[implants/kim-2025-clinical-diagram-guide-optimal-coronoapical]] [case-report] — technique article with one case: a planning diagram that fixes the emergence angle at 30 degrees or less and requires at least 3 mm of vertical tissue, so palatal shift is paid for with extra depth. It treats 30 degrees as fixed, which this overview argues against; use the diagram for the trade-off, not for the cut-off.
