@@ -38,7 +38,7 @@ tags:
 > - **치간유두 (Papilla) 근심**: SMD 0.18 mm (95%CI -0.00~0.37, ns — 경계치); **구순 정중 점막 (Midbuccal Mucosa)**: SMD -0.22 mm (95%CI -1.29~0.85, ns)
 > - **임상 의미**: 모든 SMD의 95% 신뢰구간이 0을 포함 → 즉시 프로토콜의 비열등성 지지; 단 치간유두는 경계치로 주의
 > - **한계**: 검색 종료 2014.12 → 2015년 이후 RCT 미포함; 미부쿨 점막 이질성 높음 (넓은 CI); 단기 추적 포함
-> - **위치**: 2016년 기반 SR+MA — 2023~2024년 업데이트 SR([[asghar-2023-immediate-vs-early-implant-esthetic-zone-sr-ma]], [[gaddale-2024-immediate-implant-loading-esthetic-tissue-sr-ma]])에 의해 부분 대체됨
+> - **위치**: 검색이 2014년까지라 오래됐지만 **대체되지 않음** (2026-12-23 검토). [[asghar-2023-immediate-vs-early-implant-esthetic-zone-sr-ma]]은 비교군이 다르고(즉시 vs 조기), [[gaddale-2024-immediate-implant-loading-esthetic-tissue-sr-ma]]은 골수준·유두에서 같은 방향의 결론을 내면서 즉시군의 합병증이 더 많았다고 덧붙인다
 
 ## Three-line Summary
 
@@ -91,12 +91,12 @@ All 95% CIs cross zero. The midbuccal mucosa comparison showed wide heterogeneit
 - Immediate placement, immediate restoration, and immediate loading in the esthetic zone can be performed without significantly compromising marginal bone or soft tissue outcomes compared to conventional protocols — based on RCT evidence through 2014.
 - The borderline papilla mesial result (SMD 0.18, CI just touching 0.00) suggests papilla response may be sensitive to protocol choice; larger trials are needed.
 - The wide midbuccal mucosa CI reflects high study heterogeneity — standardized outcome measurement remains a gap in this literature.
-- This 2016 SR is superseded for decision-making by more recent and larger SR+MAs ([[asghar-2023-immediate-vs-early-implant-esthetic-zone-sr-ma]], [[gaddale-2024-immediate-implant-loading-esthetic-tissue-sr-ma]]), but the directional conclusion (equivalence) is consistent with the updated literature.
+- Reviewed for supersession on 2026-12-23 and left standing. [[asghar-2023-immediate-vs-early-implant-esthetic-zone-sr-ma]] pools 6 RCTs of immediate versus **early** placement, a different comparison. [[gaddale-2024-immediate-implant-loading-esthetic-tissue-sr-ma]] (16 studies, search to October 2023) agrees on crestal bone and papilla and adds more complications in the immediate group than in the delayed group. Read the two together; the 2014 search date is the main reason for caution here.
 
 ## Related Papers
 
-- [[asghar-2023-immediate-vs-early-implant-esthetic-zone-sr-ma]] — 2023 SR+MA, esthetic zone immediate vs early placement, more recent RCTs (supersedes this paper's placement comparison)
-- [[gaddale-2024-immediate-implant-loading-esthetic-tissue-sr-ma]] — 2024 SR+MA on immediate implant loading in esthetic zone (supersedes loading comparison)
+- [[asghar-2023-immediate-vs-early-implant-esthetic-zone-sr-ma]] — 2023 SR+MA, esthetic zone immediate vs early placement, more recent search; different comparator from this review (early, not conventional)
+- [[gaddale-2024-immediate-implant-loading-esthetic-tissue-sr-ma]] — 2024 SR+MA on immediate placement plus loading in the esthetic zone; same direction, with more complications in the immediate group (abstract-only)
 - [[hamilton-2023-type1a-immediate-implant-immediate-loading-esthetic-sr-ma]] — 2023 Type-1a IIP + immediate loading SR+MA, consistent conclusion
 - [[de-angelis-2021-soft-tissue-augmentation-immediate-implant-sr-ma]] — 2021 SR+MA on soft tissue augmentation at IIP, complementary outcome axis
 - [[esthetic-soft-tissue]] — category overview
