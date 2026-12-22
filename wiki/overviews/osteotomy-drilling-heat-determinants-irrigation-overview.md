@@ -188,7 +188,7 @@ Read together: **peck drilling is a compensator for drill geometry that is alrea
 
 ### Drill pre-cooling & geometry interaction (2026-08-27)
 
-- [[implants/osteotomy-thermal/einafshar-2024-importance-precision-cortical-bone-drilling]] — In vitro bovine cortical bone + DEFORM-3D 3D FEA (experimentally validated, ≤2.86% error). **First study to quantify initial drill temperature (IT) as a heat parameter**: IT 25→5°C reduces max bone temperature by **26.14%** — achievable via saline pre-cooling. Point angle 70°→120°: MT +13.1% but MTF −26.9% (opposing thermal/force trade-off). Spindle speed increase: MT +48.3%, MTF −82.8%. Clinical summary: pre-cooling drill bits to ~5°C (saline) + smaller point angle + controlled spindle speed are actionable thermal-necrosis reduction strategies.
+- [[implants/osteotomy-thermal/einafshar-2024-importance-precision-cortical-bone-drilling]] — In vitro bovine cortical bone + DEFORM-3D 3D FEA (experimentally validated; temperature RMSE 4.29 °C). **First study to quantify initial drill temperature (IT) as a heat parameter**: IT 25→5°C reduces max bone temperature by **26.14%** — achievable via saline pre-cooling. Point angle 70°→120°: MT +13.1% but MTF −26.9% (opposing thermal/force trade-off). Spindle speed increase: MT +48.3%, MTF −82.8%. Clinical summary: pre-cooling drill bits to ~5°C (saline) + smaller point angle + controlled spindle speed are actionable thermal-necrosis reduction strategies.
 
 ### Peck drilling — technique × geometry interaction (2026-07-15)
 
