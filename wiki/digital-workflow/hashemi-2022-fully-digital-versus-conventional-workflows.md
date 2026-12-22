@@ -16,7 +16,7 @@ relations:
     type: reinforces
     note: Both compare digital vs. conventional workflow clinical outcomes for posterior implant restorations; this paper adds multi-unit crossover prospective evidence
   - target: digital-workflow/cappare-2019-conventional-versus-digital-impressions-for
-    type: related
+    type: reinforces
     note: Both compare digital and conventional impression workflows for implant-supported prostheses; cappare covers full-arch RCT, this covers three-unit crossover
   - target: digital-workflow/digital-workflow
     type: extends
