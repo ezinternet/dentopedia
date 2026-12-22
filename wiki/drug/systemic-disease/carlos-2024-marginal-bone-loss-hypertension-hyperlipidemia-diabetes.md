@@ -18,8 +18,6 @@ tags: [marginal-bone-loss, hypertension, hyperlipidemia, diabetes, dental-implan
 relations:
   - type: reinforces
     target: drug/systemic-disease/chidiac-2026-antihypertensive-antihyperlipidemic-antidepressant-implant-survival
-  - type: counterpoint
-    target: drug/systemic-disease/masri-2024-early-implant-failure-antihypertensive-medications
 ---
 
 ## Three-line Summary
