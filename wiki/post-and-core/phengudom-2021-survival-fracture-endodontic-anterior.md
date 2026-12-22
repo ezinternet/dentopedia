@@ -42,7 +42,7 @@ This retrospective cohort study from Mahidol University, Thailand, evaluated sur
 
 - Provides the first clinical evidence comparing survival rates of anterior endodontically treated teeth restored with DRC versus FCC, showing significantly better survival with crowns (99.1% vs 90.4%).
 - Identifies four key clinical risk factors for unrestorable fracture in DRC-restored anterior teeth: insufficient cervical tooth structure (<3 walls), inadequate cervical root dentin thickness (ratio <1:1:1), loss of posterior support, and parafunctional habits.
-- Demonstrates that DRC restorations can achieve crown-comparable survival rates (94.3% vs 99.1%) when none of these risk factors are present, offering a conservative treatment option.
+- Shows that DRC teeth lacking a given risk factor did not differ significantly from crowns (99.1%) when each factor was tested singly: 3-4 cervical walls 95.8%, two-sided posterior support 96.4%, dentin ratio ≥1:1:1 94.8%, no parafunction 94.3% (P=0.05); teeth free of all four factors were not analyzed as a group, offering a conservative treatment option.
 - Establishes the clinical importance of palatal cervical tooth structure preservation in maxillary anterior teeth, with palatal wall retention providing similar protection to complete cervical structure.
 - Provides practical clinical guidelines for restoration selection based on objective risk factors rather than restoration type alone.
 - Highlights the need for long-term studies on adhesive degradation in resin composite restorations.
