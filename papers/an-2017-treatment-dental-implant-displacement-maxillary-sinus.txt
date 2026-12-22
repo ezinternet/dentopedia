@@ -1,86 +1,69 @@
-Treatment of dental implant displacement into the maxillary sinus
-An JH, Park SH, Han JJ, Jung S, Kook MS, Park HJ, Oh HK
-Maxillofacial Plastic and Reconstructive Surgery 2017;39(1):35
-DOI: 10.1186/s40902-017-0133-1  PMID: 29204419  PMCID: PMC5701899
-Chonnam National University, School of Dentistry, Gwangju, Korea
-Source: PubMed Central full text (JATS), retrieved via PubMed MCP.
+Title: Treatment of dental implant displacement into the maxillary sinus
+ID[pmid]: 29204419
+ID[pmc]: PMC5701899
+ID[doi]: 10.1186/s40902-017-0133-1
+License: licenses/by/
+Source: PubMed Central full text (JATS body, tables kept; references omitted)
 
-=== ABSTRACT ===
-Background: Displacement of dental implants into the maxillary sinus is rare, but it primarily
-occurs in patients with severe pneumatization of the maxillary sinus and/or deficiency of the
-alveolar process. Complications such as infection of the paranasal sinuses and oroantral fistula can
-follow. The displaced implant has to be removed immediately with surgical intervention and another
-rehabilitation plan considered.
-Main body: The conventional procedure for removal of a displaced implant from the maxillary sinus
-involves sinus bone grafting and new implant placement performed in two or more steps with a
-significant time gap. Simplification of these surgical procedures can decrease treatment duration and
-patient discomfort.
-Conclusions: This review discusses the anatomical characteristics of the maxillary sinus and the
-complications associated with implant displacement into the sinus.
+## ABSTRACT
 
-=== INTRODUCTION / ETIOLOGY ===
-Severe maxillary sinus pneumatization + thin residual alveolar bone can cause displacement of
-implants into the sinus during placement or after prosthetic restoration. Biting forces can also
-displace. Risk higher with simultaneous implant + bone graft after sinus elevation, and with
-residual bone height <4 mm plus simultaneous grafting. Galindo: air-pressure differences between
-sinus and nasal cavity + autoimmune reaction (peri-implantitis bone resorption) also contribute.
-Other factors: lack of primary stability, surgeon inexperience, temporary denture without relief,
-overdrilling, inappropriate force during removal of non-integrated implants.
-Immediate removal of displaced implants is recommended. When delayed, control sinus infection with
-antibiotics + nasal decongestants before removal via Caldwell-Luc approach or endoscopic technique.
-After removal, staged implant placement + bone grafting can follow, but the conventional staged
-approach is long and delays rehabilitation.
+## Background
+Displacement of dental implants into the maxillary sinus is rare, but it primarily occurs in patients with severe pneumatization of the maxillary sinus and/or deficiency of the alveolar process. Some complications such as the infection of the paranasal sinuses and formation of the oroantral fistula can be followed by the displacement of a dental implant. Therefore, the displaced implant has to be removed immediately with surgical intervention show and another plan for rehabilitation should be considered.
 
-=== ANATOMY OF THE MAXILLARY SINUS ===
-Pyramid-shaped cavity lined with ciliated mucoperiosteum (Schneiderian membrane ~1.0 mm thick).
-Connected to nasal cavity via the maxillary ostium (relatively far from the sinus floor). Posterior
-superior alveolar nerve/vessels pass through; average nerve-to-crestal-ridge distance 16.9 mm.
-Adult sinus: 25-35 mm wide, 36-45 mm high, 38-45 mm long. After tooth loss the sinus pneumatizes
-(osteoclastic basal bone loss) → membrane perforation risk. Septa incidence 31.7% in premolar region
-is another perforation contributor.
+## Main body
+The conventional procedure for the removal of a displaced implant from the maxillary sinus involves sinus bone grafting and new implant placement performed in two or more steps with a significant time gap in between. Simplification of these surgical procedures can decrease the treatment duration and patient discomfort.
 
-=== COMPLICATIONS OF DISPLACEMENT ===
-May be intra- or postoperative. Displaced implant disturbs sinus anatomy, inhibits mucociliary
-clearance; mucosal thickening + scattered graft can obstruct the ostium → maxillary sinusitis and
-congestion. Ostium blockage → oroantral fistula. Implants can migrate further (paranasal sinuses,
-orbital floor, cranial fossa) via mucociliary clearance, air-pressure change, foreign-body reaction,
-local tissue necrosis. Some report displaced implants may NOT cause sinusitis (Galindo-Moreno: 2
-antral migration cases, one left in situ on patient request, no complications at 4 yr). Others
-(Regev, Raghoebar) argue displaced implants cause chronic sinusitis via foreign-body reaction and
-must be removed even if asymptomatic.
+## Conclusions
+In this review, we discuss the anatomical characteristics of the maxillary sinus and the complications associated with implant displacement into the sinus.
 
-=== TREATMENT MODALITIES ===
-Basic principle: immediate removal. When delayed, control infection first: amoxicillin-clavulanate +
-NSAID + pseudoephedrine hydrochloride for 1 week before surgery.
-- Historically: Caldwell-Luc procedure; conservative observation if asymptomatic.
-- Now preferred: minimally invasive — functional endoscopic sinus surgery (FESS); conservative
-  intraoral surgery with a bony window in the lateral maxillary wall.
-- Tsodoulos: general anesthesia, small rectangular lateral bony window under direct vision; after
-  removal the bony window repositioned and stabilized with absorbable sutures.
-- Nogami: local anesthesia, four holes + piezoelectric osteotomy; displaced implant identified with
-  rigid endoscope, removed by dental suction; bony fragment repositioned, absorbable sutures.
-- Subsequently, shorter/wider implants (by 1-2 mm) can be placed with/without sinus grafting after
-  CBCT confirmation of residual bone height/width 4-6 months later.
-Most reported studies split removal, grafting, and new placement into 2-3 procedures. Delayed
-placement indicated when primary stability unattainable, extensive membrane perforation, or severe
-infection — but staging delays rehabilitation.
+## Introduction
+Severe maxillary sinus pneumatization and thin residual alveolar bone can lead to the displacement of dental implants into the maxillary sinus during placement or after prosthetic restoration. Biting forces on the implant prosthesis and surrounding structures can also result in displacement of the implant. Displacement can occur more often in patients who undergo simultaneous implant placement and bone grafting after sinus elevation [1]. Another factor is the decreased height of the residual alveolar bone, in particular implant placement in bone with a minimal height of less than 4 mm with simultaneous bone grafting through sinus elevation [2]. Galindo et al. stated that differences in the air pressure between the maxillary sinus and nasal cavity and an autoimmune reaction to dental implants, which causes bone resorption due to peri-implantitis, can also result in implant displacement [3]. Other influencing factors include the lack of the primary stability, the surgeon’s lack of experience, temporary denture usage without relief, overdrilling, and the inappropriate application of force during the removal of nonintegrated implants [4].
+Immediate removal of displaced implants is usually recommended. However, when the removal is delayed, the sinus infection needs to be controlled by antibiotics and nasal decongestants before removal of the implant using Caldwell-Luc approach or an endoscopic technique [5]. After removal of the displaced implant, implant placement with bone grafting can be performed stage by stage. However, this conventional approach is extremely long and delays appropriate rehabilitation of the edentulous area.
+In this review, we discuss the anatomical characteristics of the maxillary sinus, conventional approach for the removal of displaced implants from the maxillary sinus, and complications associated with implant displacement and describe a simplified treatment process for the removal of displaced implants with simultaneous sinus bone grafting and new implant placement.
 
-=== SIMPLIFIED SURGICAL STRATEGY (extended bony window, simultaneous) — case ===
-63-year-old man, left-cheek pain, referred for removal of an implant displaced 3 years earlier.
-Panoramic + CBCT: implant in left maxillary sinus with mucosal thickening (sinusitis). Under local
-anesthesia: full-thickness mucoperiosteal flap; lateral wall exposed; bony window ditched with round
-bur, made VERTICALLY WIDER than a usual sinus-elevation window — UPPER portion for implant removal,
-LOWER portion for sinus membrane lifting. After exposing the membrane and removing the bony window, a
-horizontal incision at the upper portion; implant removed via dental suction through this opening.
-The membrane is then lifted from the lower edge; perforated membrane covered with absorbable collagen
-membrane; a new implant placed simultaneously with sinus bone grafting (maxillary tuberosity autograft
-+ allograft mixture). Postop: avoid nose-blowing 2 weeks, sneeze mouth-open, routine meds 1 week. CBCT
-at 4 months: no haziness. Second-stage surgery at 6 months; prosthetic restoration 2 months later; no
-complications through 14-month follow-up.
+## Review
 
-=== CONCLUSIONS ===
-Displaced implants should be removed immediately. When immediate removal is not possible (patient
-condition or clinician inexperience), control sinusitis first (antibiotics + decongestants), then
-perform implant removal + simultaneous new implant placement with sinus bone grafting through an
-extended bony window. This single-stage approach reduces effort, time, and patient discomfort and
-accelerates rehabilitation.
+## Anatomical characteristics of the maxillary sinus
+The maxillary sinus is a pyramid-shaped cavity lined with mucoperiosteum-containing cilia. The base is at the lateral nasal wall and the apex is toward the zygomatic bone and zygomatic arch. The maxillary sinus is connected to the nasal cavity through the maxillary ostium, which is an opening into the nasal cavity. This opening is relatively far from the floor of the maxillary sinus. The mucoperiosteal lining of the maxillary sinus is known as the Schneiderian membrane, which is approximately 1.0-mm thick. The posterior superior alveolar nerve and vessels usually pass through the maxillary sinus, and the average distance from the nerve to the crestal ridge of the alveolar bone is 16.9 mm [6–8].
+The maxillary sinus in adults measures 25–35 mm in width, 36–45 mm in height, and 38–45 mm in length [8]. As time passes after the loss of maxillary teeth, the maxillary sinus generally expands to fill in the space through resorption of the alveolar bone. This so-called pneumatization caused by basal bone loss due to reinforced osteoclastic activity in the maxillary sinus membrane [9, 10] can lead to perforation of the maxillary sinus membrane. The other most common factor that contributes to perforation of the sinus membrane is the presence of septa, which exhibits an incidence rate of 31.7% for the premolar region [11].
+
+## Complications associated with dental implant displacement into the maxillary sinus
+Dental implant displacement into the maxillary sinus may be an intraoperative or postoperative complication. The displaced implant can disturb the anatomy around the maxillary sinus and inhibit mucociliary clearance by the cilia in the sinus membrane [12]. Furthermore, mucosal thickening may occur, and scattered bone graft material may obstruct maxillary ostium to result in maxillary sinusitis and congestion [13].
+In the event of maxillary sinusitis and blockage of the ostium, an oroantral fistula can develop [11]. Alberto et al. described that accidentally displaced implants can also migrate from the maxillary sinus to the upper structures such as the paranasal sinuses, orbital floor, or cranial fossa through mucociliary clearance against the force of gravity, changes in the air pressure of the nasal cavity, a foreign body reaction, and local tissue necrosis [14].
+Some studies have described that implants displaced into the maxillary sinus may not result in maxillary sinusitis [15, 16]. Galindo-Moreno et al. reported two cases of antral implant migration. The migrated implant that had been left behind on request of the patient showed no signs of clinical complications at 4-year follow-up visit [17]. On the other hand, Regev et al. and Raghoebar et al. suggested that the displaced dental implants in the maxillary sinus result in chronic maxillary sinusitis because of a foreign body reaction and need to be eliminated through surgical intervention, even if the patient is asymptomatic [1, 12, 18].
+
+## Treatment modalities for a compromised maxillary sinus containing displaced dental implants
+As aforementioned, the basic principle is immediate removal of the displaced implant. However, when removal is delayed, the sinus infection should be controlled at the patient’s first visit. To prevent mucosal thickening and maxillary sinusitis, amoxicillin with clavulanate and nonsteroidal anti-inflammatory drugs need to be prescribed with pseudopehpedrine hydrochloride for 1 week before surgery [19].
+Initially, management strategies for displaced dental implants in the maxillary sinus included the Caldwell-Luc procedure and conservative observation in the absence of signs or symptoms [12]. Lately, minimally invasive maxillofacial surgery is preferred, with functional endoscopic sinus surgery (FESS) and conservative intraoral surgery with the formation of a bony window in the lateral wall of the maxillary sinus being representative procedures [20–22]. Tsodoulos et al. reported a case involving a patient who was operated under general anesthesia using a minimally invasive approach. A small rectangular bony window in the lateral wall of the maxillary sinus was created under direct vision. After the removal of the displaced implant from the maxillary sinus, the removed bony window was repositioned at the end of the surgery as it was guided by holes and stabilized by absorbable sutures [23]. Nogami et al. reported a case involving a patient who was operated under local anesthesia. Four holes were created and osteotomy was performed using piezoelectric instruments. Following removal of the bony fragment, the displaced implant was identified with rigid endoscope and removed by dental suction. The bony fragment was repositioned and fixed with absorbable sutures [24]. Subsequently, shorter and wider implants (by 1–2 mm) can be placed with or without sinus bone grafting after confirmation of the residual alveolar bone height and width on cone beam computed tomography images obtained 4–6 months later [25–30].
+In the most of the reported studies mentioned above, removal of the displaced implant, sinus bone grafting, and new implant placement were divided into two or three individual procedures. Delayed implant placement is usually indicated when primary stability cannot be obtained or when extensive perforation of the sinus membrane or severe sinus infection is present [2]. However, these divided procedures delay rehabilitation of the edentulous area.
+
+## Surgical strategy for removal and sinus bone graft with simultaneous implant placement
+A 63-year-old man who complained of pain on the left cheek area was referred from local dental clinic for removal of a displaced dental implant which was placed 3 years ago. Panoramic radiograph, cone beam computed tomography (CBCT) scans disclosed a dental implant in the left maxillary sinus with mucosal thickening maxillary sinusitis (Fig. 1). The operation was done under local anesthesia. The surgical intervention began with elevation of full-thickness mucoperiosteal flap. After exposure of lateral wall of the maxillary sinus, the bony window was marked by ditching with a round bur. The size of bony window was vertically wider than usual bony window in maxillary sinus elevation. The upper portion is for removal of the displaced implant, while the lower portion is for lifting of the maxillary sinus membrane (Fig. 2). Following exposure of the sinus membrane and removal of the bony window, a horizontal incision is placed at the upper portion of the bony window. Through this opening, the implant is removed using dental suction. Then, the sinus membrane is lifted, starting from the lower edge of the bony window. The perforated sinus membrane is covered with absorbable collagen membrane, and the new implant is placed simultaneously with sinus bone grafting using a mixture of graft from the maxillary tuberosity and allograft (Fig. 3).Fig. 1Preoperative a panoramic view and b CBCT view Fig. 2Illustration describing the bony window extended upward. a The upper part is used for removal of displaced implant and the lower part is used for elevation of sinus membrane. b The perforated sinus membrane was covered with absorbable collagen membrane and implants placed with sinus bone graft Fig. 3Intraoperative photographs. a Marking of bony window. b Removal of the displaced implant through the upper part. c Sinus elevation through the lower part. d Implant installation with sinus bone graft using absorbable membrane and fibrin glue
+After the surgery, patients are instructed to avoid blowing their nose for 2 weeks and sneeze with the mouth open. The routine postoperative medications are prescribed for 1 week to prevent sinus infection [31]. No haziness was observed in the CBCT taken 4 months later (Fig. 4). The secondary surgery was done 6 months later after implant placement. Prosthetic restoration of the implants was done in 2 months later. Until now, there have been no complications during postoperative 14 month follow-up period (Fig. 5).Fig. 4Postoperative CBCT view 4 months later Fig. 5Postoperative panoramic view 14 months later
+
+## Conclusions
+Dental implants displaced into the maxillary sinus should be removed immediately. However, immediate removal is occasionally not possible because of the patient’s condition or the dentist’s lack of technical experience. In such cases, maxillary sinusitis should be controlled with proper measures, including antibiotics and nasal decongestants, before surgical intervention. Subsequently, implant removal and simultaneous new implant placement with sinus bone grafting can be performed through an extended bony window. This new approach decreases effort, time, and patient discomfort and accelerates the rehabilitation process.
+
+## Acknowledgements
+None.
+
+## Funding
+No funding was received.
+
+## Availability of data and materials
+The dataset supporting the conclusions of this article is included within the article.
+
+## Authors’ contributions
+AJH wrote the manuscript. PSH helped drafting the manuscript. JJH helped drafting the manuscript. SGJ helped drafting the manuscript. MSK involved in revising the manuscript. HJP involved in revising the manuscript. HKO carefully reviewed and revised the manuscript. All authors read and approved the final manuscript.
+
+## Ethics approval and consent to participate
+Not applicable.
+
+## Consent for publication
+Not applicable.
+
+## Competing interests
+The authors declare that they have no competing interests.
+
+## Publisher’s Note
+Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
