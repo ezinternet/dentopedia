@@ -12,19 +12,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA (Cosyn 그룹, 5 RCT + 3 NRS, n=409
+SR+MA (5 RCTs + 3 non-randomized studies, 409 single immediate implants: 246 with and 163 without a connective tissue graft (CTG); mean follow-up 12–108 months; search to January 2020; only the RCTs were pooled).
 
-임플란트 IIP+CTG 246 vs IIP 163, follow-up 12-?개월): 협측
+CTG gave 0.41 mm less vertical midfacial soft-tissue change (95% CI 0.21–0.61, p<0.001), and the risk of ≥1 mm midfacial asymmetry was about 12 times lower (RR 12.10, 95% CI 2.57–56.91); PES, marginal bone level and probing depth did not differ.
 
-vertical midfacial 연조직 변화 — IIP+CTG 군이 recession 유의하게 적음.
+The authors make a moderate (GRADE) recommendation to consider CTG when recession risk is elevated (thin biotype, buccal bone <0.5 mm); only one RCT was at low risk of bias.
 
 ## 세줄요약
 
-SR+MA (Cosyn 그룹, 5 RCT + 3 NRS, n=409
+단일 즉시식립에서 결합조직이식 (Connective Tissue Graft, CTG) 유무를 비교한 체계적 문헌고찰·메타분석 (Systematic Review and Meta-Analysis, SR+MA): RCT 5편+비무작위 3편, 임플란트 409개(CTG 246, 무이식 163), 평균 추적 12–108개월; 통합은 RCT만 사용.
 
-임플란트 IIP+CTG 246 vs IIP 163, follow-up 12-?개월): 협측
+CTG군의 순측 중앙 수직 연조직 변화가 0.41 mm 적었고 (95% CI 0.21–0.61, p<0.001) 1 mm 이상 비대칭 위험은 약 12배 낮았다 (RR 12.10, 95% CI 2.57–56.91); 핑크 심미 점수 (Pink Esthetic Score, PES)·변연골·탐침깊이는 차이 없음.
 
-vertical midfacial 연조직 변화 — IIP+CTG 군이 recession 유의하게 적음.
+저자는 퇴축 위험이 높을 때(얇은 치은, 협측골 0.5 mm 미만) CTG를 고려하라고 중등도(GRADE)로 권고했으며, 비뚤림 위험이 낮은 RCT는 1편뿐이다.
 
 ## 1. Document Information
 - **Title**: Immediate implant placement with or without connective tissue graft: A systematic review and meta-analysis
@@ -34,20 +34,28 @@ vertical midfacial 연조직 변화 — IIP+CTG 군이 recession 유의하게 �
 - **DOI**: 10.1111/jcpe.13397
 - **Study Type**: sr+ma
 - **Category**: immediate-implant
+- **Correction (2026-12-22)**: Earlier versions gave a pooled benefit of "~0.4–0.7 mm", largest in thin biotype. The abstract reports 0.41 mm (95% CI 0.21–0.61). Thin biotype is the authors' recommendation for use, not a subgroup result reported there.
 
 ## 2. Key Contributions
-To assess effect of CTG (connective tissue graft) on vertical midfacial soft tissue change at buccal aspect following single IIP. PubMed/WoS/EMBASE/Cochrane to Jan 2020. RCTs and NRSs comparing IIP+CTG vs IIP without CTG, mean follow-up ≥12 mo. MAs on RCT data.
+- Pooled RCT estimate of the CTG effect: 0.41 mm
+- Converts a small mean difference into a clinical risk (≥1 mm asymmetry)
+- Shows no PES benefit
 
 ## 3. Methodology
-PRISMA. Two reviewers. RoB Cochrane (RCT) and ROBINS-I (NRS). Random-effects MA.
+PubMed, Web of Science, Embase, Cochrane plus manual search to January 2020; 1,814 records → 8 studies; mean follow-up ≥12 months. **Abstract-level extraction**: the held PDF contains the abstract and references only, so per-study data and methods details could not be checked.
 
 ## 4. Key Results
-- 5 RCTs + 3 NRSs included; 409 implants (IIP+CTG 246, IIP 163).
-- IIP+CTG: vertical midfacial soft tissue change significantly smaller (less recession).
-- Pooled effect favors CTG by ~0.4–0.7 mm in midfacial level preservation.
+
+| Outcome | CTG vs no CTG |
+|---|---|
+| Vertical midfacial soft-tissue change | 0.41 mm less (95% CI 0.21–0.61), p<0.001 |
+| ≥1 mm midfacial asymmetry | RR 12.10 higher without CTG (95% CI 2.57–56.91), p=0.002 |
+| Bleeding on probing | MD −17% (95% CI −35% to 1%), p=0.06 |
+| PES, marginal bone level, probing depth | NS |
+| Horizontal midfacial change, papilla height | Inconclusive |
 
 ## 5. Clinical Relevance
-Thin biotype 또는 협측 골 결손 risk가 있는 IIP에서 CTG 동반이 midfacial recession 예방에 유효. Type 1A esthetic zone에서 standard add-on으로 권장하는 group도 있음. 본 SR+MA가 그 근거 제공.
+Use CTG selectively when recession risk is elevated. It protects the midfacial level; it has not been shown to raise the overall esthetic score.
 
 ## 6. Related Work
 - [[immediate-implant/esthetic-soft-tissue/azadi-2025-soft-tissue-grafting-immediate-implant-bayesian-nma]] — soft tissue graft NMA — CTG vs 대체재
@@ -55,4 +63,4 @@ Thin biotype 또는 협측 골 결손 risk가 있는 IIP에서 CTG 동반이 mid
 - [[immediate-implant/esthetic-soft-tissue/pitman-2022-immediate-implant-provisionalization-sr-ma]] — Cosyn 시리즈 — immediate provisionalization
 
 ## 7. Limitations and Future Work
-- 자세한 한계·후속 연구 방향은 원문 Discussion/Conclusion 참고.
+- See the risk-of-bias and missing-data notes above.
