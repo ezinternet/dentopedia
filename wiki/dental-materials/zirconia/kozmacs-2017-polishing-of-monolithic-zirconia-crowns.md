@@ -11,10 +11,6 @@ date: 2026-11-14
 tags: [zirconia, polishing, monolithic, surface-roughness, chairside, CAD-CAM, Y-TZP, occlusal-adjustment]
 text_path: /Users/oracleneo/llm-wiki/papers/kozmacs-2017-polishing-of-monolithic-zirconia-crowns.txt
 text_filename: kozmacs-2017-polishing-of-monolithic-zirconia-crowns.txt
-relations:
-  - target: dental-materials/zirconia/shah-2024-enamel-wear-zirconia-umbrella-review
-    type: related
-    note: Shah 2024 umbrella review includes polishing vs glazing antagonist wear data, extends findings of this pilot
 ---
 
 ## Three-line Summary
