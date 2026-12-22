@@ -86,7 +86,7 @@ Note: Sandu Pitaru (Datum Dental co-founder, Ossix developer) is co-author of th
 
 ## Relation to Wiki
 
-- **Friedmann 2011** ([[friedmann-2011-rct-cross-linked-vs-non-crosslinked-lateral-augmentation]]): 9-year follow-up from same group — Ossix Plus > non-CL in lateral augmentation
+- **Friedmann 2011** ([[friedmann-2011-rct-cross-linked-vs-non-crosslinked-lateral-augmentation]]): a separate, later RCT from an overlapping group, not a follow-up of these patients — Ossix Plus vs a non-cross-linked membrane at peri-implant dehiscences (crestal gain 1.8 vs 0.7 mm). It has no e-PTFE arm, so it does not replace the equivalence result here
 - **Cook 2012** ([[cook-2012-ridge-preservation-glymatrix-rct]]): Protocol 2 (GLYMATRIX sponge + Ossix Plus) eliminates DBBM remnants in socket preservation
 - **Ossix Volumax** ([[smidt-2019-ossix-volumax-lateral-ridge-augmentation]]): thick scaffold descendant of this platform
 - **Baggio 2025** ([[baggio-2025-ossix-plus-vs-biogide-rat-calvaria-gbr]]): preclinical mechanism that explains 2002 histologic results (barrier durability, M2 polarization)
