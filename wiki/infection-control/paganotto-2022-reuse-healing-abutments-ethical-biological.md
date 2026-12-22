@@ -26,7 +26,7 @@ Cross-sectional survey of 202 implantology specialists in Brazil (randomized fro
 
 98.1% reuse HAs (mainly cost, 71.2%; "countless times" 98.1%), 94.5% do not inform the patient, 100% disinfect + autoclave, yet 95.3% never received manufacturer guidance on reuse, and only 8.9% identified cross-infection as a perceived risk.
 
-Reuse is de facto universal practice in this specialist population, with a profound informed-consent gap and low risk perception — the dominant cleaning methods (enzymatic + ultrasonic) leave residual organic matter in up to ~95% of samples per cited literature.
+Reuse is de facto universal practice in this specialist population, with a profound informed-consent gap and low risk perception — ultrasonic-only (23.3%) and water-and-detergent (21.9%) cleaning leave residual organic matter in ~95% of samples per cited literature.
 
 ## 세줄요약
 
@@ -34,7 +34,7 @@ Reuse is de facto universal practice in this specialist population, with a profo
 
 98.1%가 HA 재사용(주 이유: 비용 71.2%, "무한 재사용" 98.1%), 94.5%는 환자에게 재사용 사실 미고지, 100% 소독+오토클레이브 시행, 그러나 95.3%는 제조사 지침 미수령 — 교차감염(Cross-infection) 위험 인식은 8.9%에 불과.
 
-이 전문의 집단에서 재사용은 사실상 표준(Universal Practice), 고지동의(Informed Consent) 결여가 심각 — 주요 세척법(효소세제+초음파)은 문헌상 ~95%에서 잔류 유기물 제거 불완전.
+이 전문의 집단에서 재사용은 사실상 표준(Universal Practice), 고지동의(Informed Consent) 결여가 심각 — 초음파 단독(23.3%)·물+세제(21.9%) 세척은 문헌상 ~95%에서 잔류 유기물이 남음.
 
 ## Summary
 
@@ -67,7 +67,7 @@ Online 3-section questionnaire (Google Forms) sent Sept–Nov 2021 to a randomiz
 | Manufacturer guidance received | **None: 95.3%** |
 | Perceived limitations | None **53.3%**; ↑roughness/corrosion 20%; residual organic matter 17.8%; cross-infection **8.9%** |
 
-The authors note that the dominant cleaning methods (enzymatic + ultrasonic; water + detergent) achieve limited organic-matter removal, with residual matter reported in up to ~95% of samples in the cited literature, while repeated processing oxidizes the Ti coating and creates porosities that retain a compact, viable biofilm.
+The authors note that two common methods (ultrasonic bath alone; water + detergent) are very ineffective, with residual organic matter in ~95% of samples in the cited literature, while repeated processing oxidizes the Ti coating and creates porosities that retain a compact, viable biofilm.
 
 ## Related Papers
 
