@@ -69,7 +69,7 @@ These findings from private practice settings provide an evidence base to guide 
 - **Multivariate factors associated with restorative failure** (multivariate logistic regression):
   - Intracoronal vs full-coverage crown: OR 4.04 (95% CI, 2.79-5.86; P < .01)
   - Zero vs two proximal contacts: OR 3.70 (95% CI, 1.69-8.33; P < .01) [calculated from OR 0.27 inverse]
-  - One vs two proximal contacts: OR 1.56 (95% CI, 0.75-3.23; P = .04) [calculated from OR 0.42 inverse]
+  - Zero vs one proximal contact: OR 2.38 (95% CI, 1.04-5.26; P = .04) [calculated from OR 0.42 inverse]
   - Periodontal attachment loss: OR 2.10 (95% CI, 1.27-3.49; P < .01)
   - Premolar vs molar: OR 1.69 (95% CI, 1.10-2.60; P = .01)
   - Canine/incisor vs molar: OR 1.50 (95% CI, 0.93-2.42; P = .10)
