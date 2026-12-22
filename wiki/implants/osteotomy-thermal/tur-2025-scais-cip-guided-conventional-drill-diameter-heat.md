@@ -14,8 +14,6 @@ tags: [S-CAIS, guided-surgery, conventional-drilling, CIP, drill-diameter, irrig
 relations:
   - type: related
     target: gokce-uckun-2025-guided-surgery-cold-irrigation-temperature
-  - type: extends
-    target: strbac-2014-guided-conventional-drilling-heat-irrigation
 ---
 
 ## Three-line Summary
