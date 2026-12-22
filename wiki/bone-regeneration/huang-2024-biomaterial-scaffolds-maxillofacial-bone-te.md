@@ -29,8 +29,6 @@ tags:
   - alveolar-bone
   - maxillofacial
 relations:
-  - type: synthesizes
-    target: smidt-2019-ossix-volumax-lateral-ridge-augmentation
   - type: context-for
     target: benic-2014-horizontal-bone-augmentation-guided-regeneration
 ---
