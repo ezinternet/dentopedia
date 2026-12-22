@@ -19,15 +19,15 @@ tags: [tmd, myogenic-tmd, photobiomodulation, manual-therapy, occlusal-splint, e
 
 NMA (41 RCTs, 2021 adults, myogenic TMD; MEDLINE/Embase/CENTRAL/WoS/GS through Oct 2025) comparing 10 nonpharmacological modalities for pain and maximum mouth opening using frequentist random-effects model and SUCRA rankings.
 
-For pain, PBMT ranked highest (SUCRA 88.9%; SMD vs OST −1.43 [−2.29, −0.56]; SMD vs CON −1.49 [−2.07, −0.91]); MT ranked second (SUCRA 79.9%); occlusal splint and exercise both non-significant vs conventional care; for MMO, MT ranked highest (SUCRA 92.9%; SMD vs CON 2.79 [1.33, 4.26]).
+For pain, PBMT ranked highest (SUCRA 88.9%; SMD vs OST −1.43 [−2.29, −0.56]; SMD vs CON −1.49 [−2.07, −0.91]); MT ranked second (SUCRA 79.9%); occlusal splint (−0.07) and exercise (+0.15) did not differ from conventional care; for MMO, MT ranked highest (SUCRA 92.9%; SMD vs CON 2.79 [1.33, 4.26]).
 
-Prioritize PBMT when pain relief is the primary goal and MT when mandibular mobility restoration is primary; exercise and occlusal splints are accessible but show limited short-term pain advantage over conventional care.
+Prioritize PBMT when pain relief is the primary goal and MT when mandibular mobility restoration is primary; exercise and occlusal splints are accessible but showed essentially no short-term pain advantage over conventional care.
 
 ## 세줄요약
 
 NMA (41 RCT, 2021명, 근육성 악관절증; 5개 DB, 2025년 10월까지; PROSPERO 등록) — 10가지 비약물 요법을 통증과 최대개구량(MMO)에 대해 네트워크 메타분석으로 비교.
 
-통증: 광생체조절치료 (Photobiomodulation Therapy, PBMT) SUCRA 88.9%(vs 교합안정장치 SMD −1.43 [−2.29, −0.56]; vs 대조군 −1.49 [−2.07, −0.91]); 도수치료 (Manual Therapy, MT) 2위(79.9%); 교합안정장치(Occlusal Splint Therapy, OST)·운동치료(Exercise Therapy, EX)는 대조군 대비 유의차 없음. MMO: MT 1위(SUCRA 92.9%; vs 대조군 SMD 2.79 [1.33, 4.26]), 단 출판 편향 가능성 있어 해석 주의.
+통증: 광생체조절치료 (Photobiomodulation Therapy, PBMT) SUCRA 88.9%(vs 교합안정장치 SMD −1.43 [−2.29, −0.56]; vs 대조군 −1.49 [−2.07, −0.91]); 도수치료 (Manual Therapy, MT) 2위(79.9%); 교합안정장치(Occlusal Splint Therapy, OST)·운동치료(Exercise Therapy, EX)는 대조군 대비 차이 없음(SMD −0.07, +0.15). MMO: MT 1위(SUCRA 92.9%; vs 대조군 SMD 2.79 [1.33, 4.26]), 단 출판 편향 가능성 있어 해석 주의.
 
 임상 결론: 근육성 악관절증에서 통증 완화 목표 → PBMT 우선; 개구량 개선 목표 → MT 우선; 운동·안정장치는 접근성 장점이나 단기 통증 순위 제한적 — 장기 자가관리 맥락에서 의미 있을 수 있음.
 
@@ -65,9 +65,13 @@ Network meta-analysis (Zhang 2026) comparing 10 nonpharmacological therapies for
 | PBMT | 88.9 | −1.49 (−2.07, −0.91) | Yes |
 | MT | 79.9 | −1.23 (−1.92, −0.54) | Yes |
 | COMB | 72.5 | −1.04 (−2.00, −0.09) | Yes |
-| OST | ~37 | −1.06 (−2.96, 0.84) | No |
-| EX | ~32 | −0.99 (−3.05, 1.07) | No |
-| CBT | 6.9 | −1.57 (−3.66, 0.53) | No |
+| ESWT | — | −1.06 (−2.96, 0.84) | No |
+| CNM | — | −0.81 (−2.82, 1.21) | No |
+| ELEC | — | −0.51 (−1.54, 0.52) | No |
+| ACU | — | −0.42 (−1.10, 0.26) | No |
+| OST | — | −0.07 (−0.85, 0.72) | No |
+| EX | — | +0.15 (−0.64, 0.93) | No |
+| CBT | 6.9 | +0.51 (−0.37, 1.38) | No |
 
 Key contrasts: PBMT vs OST SMD −1.43 (−2.29, −0.56); MT vs OST SMD −1.16 (−2.10, −0.22)
 
@@ -77,9 +81,13 @@ Key contrasts: PBMT vs OST SMD −1.43 (−2.29, −0.56); MT vs OST SMD −1.16
 |---|---|---|---|
 | MT | 92.9 | 2.79 (1.33, 4.26) | Yes |
 | COMB | 75.2 | 1.91 (−0.10, 3.91) | No |
-| ELEC | 58.7 | 1.42 (−0.85, 3.70) | No |
+| ELEC | 58.7 | 1.37 (−1.20, 3.94) | No |
+| EX | — | 0.95 (−0.85, 2.74) | No |
+| OST | — | 0.74 (−1.10, 2.59) | No |
 
-Note: MT vs EX significant (2.01 [0.12, 3.90]); Egger p<0.05 for MMO (publication bias possible).
+Note: MT vs EX (1.85 [0.05, 3.64]) and MT vs ACU (2.01 [0.12, 3.90]) significant; Egger p<0.05 for MMO (publication bias possible).
+
+Sign convention: negative pain SMD = less pain than CON; positive MMO SMD = wider opening than CON. Values are read from the CON row of the league tables (Tables 1–2); for treatments ranked below CON the sign is inverted. Corrected 2026-12-22: an earlier version of this page had copied several "vs CON" values from neighbouring league-table cells.
 
 ## Related Papers
 
