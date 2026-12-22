@@ -26,7 +26,7 @@ relations:
 
 PRISMA systematic review (12 in-vitro/FEA studies, narrative — no meta-analysis, 1307 records screened) specifically comparing endocrowns vs post-core-crown restorations for anterior endodontically treated teeth with severe coronal loss.
 
-Endocrowns delivered comparable-or-greater fracture resistance with more repairable failure patterns; ferrule (1–2 mm) was the dominant fatigue-resistance factor regardless of technique; lithium disilicate yielded the best biomechanics, while zirconia's high modulus drove catastrophic root fractures; recommended intracanal extension is 3–5 mm.
+Endocrowns delivered broadly comparable fracture resistance with more repairable failures (but more debonding without a ferrule), while post-core-crowns with a ferrule resisted higher loads and failed more catastrophically; ferrule (1–2 mm) was the dominant fatigue-resistance factor regardless of technique; lithium disilicate yielded the best biomechanics, while zirconia's high modulus drove catastrophic root fractures; recommended intracanal extension is 3–5 mm.
 
 The post's role is framed as core retention, not tooth reinforcement — but the one available 1-year RCT found no gross-fracture difference and still recommended post-core-crown for anterior ETT, so clinical evidence base remains thin.
 
@@ -34,7 +34,7 @@ The post's role is framed as core retention, not tooth reinforcement — but the
 
 PRISMA 체계적 문헌고찰 (인비트로/FEA 12편, 서술적·메타분석 불가, 1307건 검색): 심한 치관 손상 전치부 근관치료치에서 엔도크라운과 포스트-코어-크라운(PCC)의 생체역학적 성능을 비교.
 
-엔도크라운이 동등하거나 더 높은 파절저항과 더 수리 가능한 파절 양상 제공; 페룰(1–2 mm)이 재료·술식과 무관하게 피로저항의 결정인자; 리튬디실리케이트 최적, 지르코니아의 높은 탄성계수는 치명적 치근파절 유발; 근관 내 연장 3–5 mm 권장.
+엔도크라운은 대체로 비슷한 파절저항과 더 수리 가능한 파절 양상(페룰 없으면 탈락 증가), 페룰 있는 PCC는 더 높은 파절저항이나 치명적 파절이 많음; 페룰(1–2 mm)이 재료·술식과 무관하게 피로저항의 결정인자; 리튬디실리케이트 최적, 지르코니아의 높은 탄성계수는 치명적 치근파절 유발; 근관 내 연장 3–5 mm 권장.
 
 포스트의 역할은 치아 강화가 아닌 코어 유지로 재정의되나 — 유일한 1년 RCT에서 두 군 간 파절 차이 없었고 전치부 ETT에는 여전히 PCC를 권고하여, 임상근거는 아직 부족하다.
 
@@ -42,7 +42,7 @@ PRISMA 체계적 문헌고찰 (인비트로/FEA 12편, 서술적·메타분석 �
 
 This PRISMA systematic review (Mously 2025, *International Dental Journal*; PMC full text) compares the biomechanical performance of endocrowns versus post-core-crown (PCC) restorations specifically for anterior endodontically treated teeth (ETT) with severe coronal loss — a niche under-served by mostly posterior-focused reviews. From 1307 records, 12 studies were included (8 in-vitro fatigue + load-to-failure, plus FEA), all at medium risk of bias (QUIN 50-70%); heterogeneity precluded meta-analysis, so synthesis is narrative.
 
-The review reframes the post's role: its principal benefit is **retention of the core**, not reinforcement of the tooth. Most studies found endocrowns delivered comparable-or-greater fracture resistance than PCC, with more **repairable** failure patterns, whereas PCC (especially with ferrule) reached higher fracture resistance but failed more **catastrophically** (vertical root fracture). The recurring dominant variable was the **ferrule** (1-2 mm), which governed fatigue resistance regardless of technique; absent a ferrule, an endocrown with 3 mm intracanal extension gave the best stress distribution. Material mattered: lithium disilicate (flexural ~400 MPa, toughness 3.3 MPa·m^1/2) gave the best biomechanics; resin nano-ceramic produced ~7% fewer catastrophic failures owing to its lower modulus; rigid zirconia reached the highest fracture resistance but its high modulus (210 GPa vs dentin 18.6 GPa) concentrated root stress and drove catastrophic failures. Recommended intracanal extension is 3-5 mm; deeper extension raises pull-out bond strength but worsens marginal gap, and long (10 mm) posts gave the most non-repairable fractures. The only RCT (1-year, e.max endocrown vs e.max PCC) found no significant gross-fracture difference but the authors still favored PCC for anterior ETT.
+The review reframes the post's role: its principal benefit is **retention of the core**, not reinforcement of the tooth. Most studies found endocrown fracture resistance comparable to PCC, with more **repairable** failure patterns, whereas PCC (especially with ferrule) reached higher fracture resistance but failed more **catastrophically** (vertical root fracture). The recurring dominant variable was the **ferrule** (1-2 mm), which governed fatigue resistance regardless of technique; absent a ferrule, an endocrown with 3 mm intracanal extension gave the best stress distribution. Material mattered: lithium disilicate (flexural ~400 MPa, toughness 3.3 MPa·m^1/2) gave the best biomechanics; resin nano-ceramic produced ~7% fewer catastrophic failures owing to its lower modulus; rigid zirconia reached the highest fracture resistance but its high modulus (210 GPa vs dentin 18.6 GPa) concentrated root stress and drove catastrophic failures. Recommended intracanal extension is 3-5 mm; deeper extension raises pull-out bond strength but worsens marginal gap, and long (10 mm) posts gave the most non-repairable fractures. The only RCT (1-year, e.max endocrown vs e.max PCC) found no significant gross-fracture difference but the authors still favored PCC for anterior ETT.
 
 ## Key Contributions
 
