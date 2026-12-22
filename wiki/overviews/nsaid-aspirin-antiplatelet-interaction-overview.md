@@ -18,6 +18,8 @@ source_wiki:
   - wiki/drug/anticoagulants/hohlfeld-2008-pyrazolinone-aspirin-antiplatelet-pharmacology.md
   - wiki/drug/anticoagulants/patrono-2024-low-dose-aspirin-prevention-atherosclerotic.md
   - wiki/drug/analgesics/beaudart-2025-celecoxib-safety-musculoskeletal-sr-ma.md
+  - wiki/drug/analgesics/dominiczak-2025-nsaid-alcohol-interaction-review.md
+  - wiki/drug/analgesics/romano-2025-nsaid-hypersensitivity-classification-diagnosis-wao.md
 ---
 
 ## 한국어 핵심요약
@@ -93,6 +95,13 @@ For aspirin-dependent dental patients (especially secondary prevention, where as
 2. **셀레콕시브** — 소염·진통 필요 시. 아스피린 보존 + COX-2 억제
 3. **이부프로펜 회피** — 굳이 쓴다면 "아스피린 먼저 복용, 2시간 후 이부프로펜" 명시 안내. 만성/반복 복용에선 신뢰 불가
 4. **2차예방 환자의 아스피린은 중단하지 않음** (Patrono 2024) → 진통제 선택으로 충돌을 회피하는 것이 정공법
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[drug/analgesics/dominiczak-2025-nsaid-alcohol-interaction-review]] [narrative-review] — narrative review: alcohol combined with NSAIDs increases gastrointestinal bleeding and kidney risk. This compounds the bleeding risk of an NSAID-aspirin combination, so ask about alcohol when prescribing.
+- [[drug/analgesics/romano-2025-nsaid-hypersensitivity-classification-diagnosis-wao]] [consensus] — World Allergy Organization statement: cross-reactive reactions follow COX-1 inhibition, whereas drug-specific reactions do not. A different axis from platelet inhibition, but it decides whether a selective COX-2 inhibitor is a safe substitute.
 
 ## Related Papers
 
