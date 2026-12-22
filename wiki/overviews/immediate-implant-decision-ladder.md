@@ -266,7 +266,7 @@ Pre-surgical CBCT, ≥2 mm palatal positioning and gap grafting remain the techn
 | [[immediate-implant/socket-shield/lin-2022-socket-shield-technique-systematic-review-meta]] | sr+ma | SST — 협측 골 보존 시도. 합병증 (mobility/infection/exposure/migration) 보고 |
 | [[immediate-implant/socket-shield/gharpure-2022-socket-shield-conventional-implant-sr-ma]] | sr+ma | SST vs 통상 IIP — 협측 골 MD −0.5mm 우위. 합병증 5-17% |
 | [[immediate-implant/socket-shield/ogawa-2022-socket-shield-technique-systematic-review]] | sr (20편, 288명, 3-60mo) | 합병증 9.5%. 합병증 없는 생존율 90.5%. 근거 낮음 |
-| [[immediate-implant/socket-shield/atef-2021-socket-shield-xenograft-immediate-implant-rct]] | rct | SST vs 이종골 → 협측 골 흡수 −0.28 vs −0.94 mm (SST 우위) |
+| [[immediate-implant/socket-shield/atef-2021-socket-shield-xenograft-immediate-implant-rct]] | rct | SST vs 이종골 → 6개월 수직 협측 골 흡수 0.35 vs 1.71 mm (SST 우위) |
 | [[immediate-implant/esthetic-soft-tissue/bajaj-2025-cgf-enriched-bone-graft-iipp-rct]] | rct (12mo) | CGF 강화 골이식재 IIPP — Testori score·다양한 변수 평가 |
 | [[immediate-implant/esthetic-soft-tissue/torra-moneny-2024-connective-tissue-grafts-immediate-implant-sr-ma]] | sr+ma (5 RCT, 4 풀링) | IIP+CTG 협측 치은 수준 MD 0.09 mm (95% CI −0.54–0.72) — CTG는 치은연을 "올리기"보다 "유지" |
 | [[immediate-implant/esthetic-soft-tissue/de-rubertis-2025-adjunctive-procedures-immediate-implant]] | sr+ma (12 RCT, 484 imp) | 이종골·CTG·SST가 조직 안정성 소폭 개선 (낮음–중등도), 술후 통증 VAS +19.45 mm (중등도, I²=96.9%) |
