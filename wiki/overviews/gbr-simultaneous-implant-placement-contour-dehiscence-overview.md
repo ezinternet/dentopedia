@@ -142,6 +142,12 @@ The bone data show what the soft-tissue route gives up. Buccal bone at the impla
 
 How to use it. For a small, contained, posterior dehiscence where the only concern is the buccal contour, SCTG is a plausible alternative to GBR at the 3-year horizon. It is not evidence that the bone deficit is harmless. The trial is a pilot with 5–6 patients per arm and descriptive statistics only, and the authors themselves cite the EFP S3 guideline: there is no evidence that soft-tissue augmentation alone reduces peri-implant disease at thin-tissue sites. Esthetic-zone sites, larger defects and >3-year outcomes are outside what it tested. Soft-tissue dehiscence management after the fact is covered in [[overviews/peri-implant-soft-tissue-dehiscence-prevention]].
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[bone-regeneration/zuercher-2026-block-versus-particulate-deproteinized-bovine]] [rct] — RCT followed for 5 years (22 patients): a shaped DBBM block kept 1.36 mm of buccal hard tissue at the implant shoulder against 0.07 mm with particulate graft, both under collagen membrane. Graft form affects long-term contour; this is a small sample.
+
 ## Gaps & Future Research
 
 - **SCTG vs GBR for small dehiscences has only a pilot.** Zuercher 2026 (n=5–6 per arm, descriptive) shows similar 3-year contour and MBL with very different shoulder bone (0.05 vs 0.55 mm). A powered RCT with peri-implant disease as an outcome, and esthetic-zone sites, are needed before soft tissue can replace bone grafting for small defects.
