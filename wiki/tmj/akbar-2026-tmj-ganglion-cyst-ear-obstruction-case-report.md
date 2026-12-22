@@ -21,7 +21,7 @@ relations:
 ---
 
 > [!summary] 한국어 핵심요약
-> - **결론**: TMJ 후방 신경절낭종 (Ganglion Cyst)이 하악 교합 시 외이도 (External Auditory Canal, EAC)를 동적으로 압박해 체위성 난청 (position-dependent hearing loss)을 유발한다는 최초 수준의 증례 보고
+> - **결론**: TMJ 후방 신경절낭종 (Ganglion Cyst)이 하악 교합 시 외이도 (External Auditory Canal, EAC)를 동적으로 압박해 체위성 난청 (position-dependent hearing loss)을 유발한 것으로 추정되는 드문 증례 보고
 > - **핵심 수치**: 낭종 크기 약 7 mm AP × 10 mm 두미측; 적출 후 육안 크기 2.4 × 2.1 × 1.0 cm; 최대 개구량 52 mm (정상 범위); 증상 지속 3년 → 2년 추적에서 완치
 > - **병리기전**: 폐구 시 과두 후방 전위 + 후방 관절원판 조직 (Retrodiscal Tissue) 긴장 → 낭종이 전방 EAC 벽으로 이동 → 기능적 외이도 협착
 > - **핵심 감별**: 신경절낭종 (Ganglion Cyst, 활막 내피 없음) vs. 활막낭종 (Synovial Cyst, 활막 내피 있음) — MRI 만으로 불가, 조직병리 (Histopathology) 필수
@@ -46,7 +46,7 @@ Akbar et al. (2026) describe a case that illustrates how a posterior TMJ mass ca
 
 ## Key Contributions
 
-1. **Position-dependent otologic mechanism**: Closed-mouth posterior condylar translation creates retrodiscal tissue tension that anteriorly displaces the cyst against the EAC wall — a functionally novel pathomechanism.
+1. **Position-dependent otologic mechanism**: Closed-mouth posterior condylar translation creates retrodiscal tissue tension that likely displaces the cyst toward the anterior wall of the EAC (authors' proposed mechanism).
 2. **Dynamic EAC examination**: Bedside observation of EAC caliber change with mandibular position is the key diagnostic maneuver; not described in prior case series.
 3. **Histopathologic subtyping**: Ganglion cyst confirmed by absence of synovial lining (fibrous wall only, gelatinous fluid); critical distinction from synovial cyst requires histopathology — MRI insufficient.
 4. **Surgical outcome data**: Complete excision via preauricular approach with facial nerve monitoring; 2-year recurrence-free, full hearing recovery.
@@ -75,7 +75,7 @@ Akbar et al. (2026) describe a case that illustrates how a posterior TMJ mass ca
 
 ### Pathomechanism of EAC Obstruction
 
-The posterior TMJ is anatomically contiguous with the anterior EAC wall. When a cystic mass arises in the retrodiscal/posterior compartment, mandibular closure drives the condyle posteriorly via the bilaminar zone, tensioning retrodiscal attachments. This posterior displacement translates the cyst anteriorly against the EAC wall, producing functional narrowing — and hearing loss — that resolves immediately on mouth opening as the condyle moves anteriorly.
+The posterior TMJ is anatomically contiguous with the anterior EAC wall. When a cystic mass arises in the retrodiscal/posterior compartment, mandibular closure drives the condyle posteriorly via the bilaminar zone, tensioning retrodiscal attachments. This posterior displacement is thought to push the cyst toward the anterior wall of the EAC, producing functional narrowing — and hearing loss — that resolves immediately on mouth opening as the condyle moves anteriorly.
 
 ## Discussion Highlights
 
