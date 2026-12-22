@@ -11,6 +11,11 @@ pdf_path: /Users/oracleneo/llm-wiki/papers/cosyn-2019-immediate-vs-delayed-singl
 pdf_filename: cosyn-2019-immediate-vs-delayed-single-implant-sr-ma.pdf
 source_collection: external
 tags: [immediate-implant, delayed-implant, single-tooth, extraction-socket, survival, early-failure, antibiotics, meta-analysis]
+relations:
+  - type: reinforces
+    target: mello-2017-immediate-fresh-extraction-vs-delayed-healed-socket-sr-ma
+  - type: contradicts
+    target: garcia-sanchez-2022-immediate-vs-delayed-implant-placement-sr-ma
 ---
 
 ## Three-line Summary
@@ -55,7 +60,7 @@ This 2019 systematic review and meta-analysis by Cosyn and colleagues compared i
 
 | Outcome | IIP | DIP | Effect (95% CI) | p | Interpretation |
 |---|---|---|---|---|---|
-| Implant failure | 5.1% (13/233) | 1.1% (3/240) | — | — | All early (12 ≤6 mo, 2 at 1 yr, 2 timing NR) |
+| Implant failure | 5.1% (13/256 installed) | 1.1% (3/261 installed) | — | — | All early (12 ≤6 mo, 2 at 1 yr, 2 timing NR) |
 | Implant survival (primary) | 94.9% | 98.9% | RR 0.96 (0.93–0.99), I²=0% | 0.02 | Significantly lower with IIP |
 | Survival, no postoperative antibiotics | — | — | RR 0.93 (0.86–1.00), I²=0% | 0.07 | Trend toward lower IIP survival |
 | Survival, postoperative antibiotics | — | — | RR 0.98 (0.94–1.02), I²=0% | 0.35 | No significant difference |
@@ -74,7 +79,7 @@ This 2019 systematic review and meta-analysis by Cosyn and colleagues compared i
 ## Related Papers
 
 - [[immediate-implant/mello-2017-immediate-fresh-extraction-vs-delayed-healed-socket-sr-ma]] — earlier SR+MA (30 studies; single **and** multiple implants; 3,049 implants) also found significantly lower survival with IIP (95.21% vs 98.38%, p=.001) but assessed only survival, marginal bone loss and probing depth from an abstract-only record; this single-tooth-only review is narrower in population and wider in outcomes.
-- [[immediate-implant/garcia-sanchez-2022-immediate-vs-delayed-implant-placement-sr-ma]] — later SR+MA reporting no significant survival difference between immediate and delayed placement; the contrast with this paper illustrates how design mix and inclusion criteria drive the timing conclusion.
+- [[immediate-implant/garcia-sanchez-2022-immediate-vs-delayed-implant-placement-sr-ma]] — later SR+MA reporting no significant survival difference between immediate and delayed placement; García-Sánchez explicitly states disagreement with this review and attributes it to the non-randomised studies included here, but this review's RCT-only subgroup gives nearly the same estimate (RR 0.96, 0.93–1.00) as its NRS subgroup (0.95, 0.90–1.01). The two RCT sets share only Tonetti 2017, so trial selection is a further candidate explanation. The confidence intervals overlap (0.93–0.99 vs 0.95–1.01): the conflict is over significance, not direction.
 - [[immediate-implant/patel-2023-immediate-vs-delayed-implant-survival-sr-ma]] — companion SR+MA on immediate-vs-delayed implant survival for triangulating the pooled effect.
 - [[immediate-implant/pommer-2021-maxillary-single-tooth-timing-protocols-sr-ma]] — maxillary single-tooth timing-protocol SR+MA; overlapping population, different outcome focus.
 - [[immediate-implant/tonetti-2017-immediate-vs-delayed-implant-timing-rct]] — one of the three included RCTs and the only study without a high-risk-of-bias rating; source of the wound-healing-complication figures.
