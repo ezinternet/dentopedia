@@ -20,13 +20,6 @@ tags:
   - sinus-lift
   - ISQ
   - graft-stability
-relations:
-  - type: uses-material
-    target: smidt-2019-ossix-volumax-lateral-ridge-augmentation
-  - type: supports
-    target: friedmann-2002-ossix-vs-ptfe-gbr-histomorphometry
-  - type: mechanism-for
-    target: baggio-2025-ossix-plus-vs-biogide-rat-calvaria-gbr
 ---
 
 ## Three-line Summary
