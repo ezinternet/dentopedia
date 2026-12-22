@@ -15,23 +15,23 @@ text_filename: vorovenci-2024-horizontal-ridge-augmentation-od-gbr-ridge-split-s
 
 ## Why Ingested
 
-This is the key HEAD-TO-HEAD synthesis for choosing a horizontal ridge augmentation modality for the narrow ridge — GBR vs ridge-split (RS) vs osseodensification (OD) ridge expansion — ranking them by mean horizontal bone gain in one meta-analysis. It directly ties together the wiki's previously separate technique pages: the ridge-split case literature ([[wiki/bone-regeneration/simion-1992-jawbone-enlargement-split-crest-gtr]], [[wiki/bone-regeneration/ayoub-2018-ridge-splitting-horizontal-augmentation-case]], [[wiki/bone-regeneration/enislidis-2006-staged-ridge-splitting-implant-mandible]]) and the OD-expansion literature ([[wiki/implants/chen-2022-reverse-drilling-technique-alveolar-ridge-expansion]], [[wiki/implants/tian-2019-alveolar-ridge-expansion-osseodensification-osteotome]], [[wiki/implants/koutouzis-2019-alveolar-ridge-expansion-osseodensification-multicenter-retrospective]]). It feeds the [[wiki/overviews/bone-regeneration-protocol-ladder]] with a quantitative gain hierarchy (GBR 4.04 > RS 3.66 > OD 2.15 mm), reinforcing rather than overturning the existing technique pages.
+This is the key pooled (indirect, single-arm) comparison for choosing a horizontal ridge augmentation modality for the narrow ridge — GBR vs ridge-split (RS) vs osseodensification (OD) ridge expansion — ranking them by mean horizontal bone gain in one meta-analysis. It directly ties together the wiki's previously separate technique pages: the ridge-split case literature ([[wiki/bone-regeneration/simion-1992-jawbone-enlargement-split-crest-gtr]], [[wiki/bone-regeneration/ayoub-2018-ridge-splitting-horizontal-augmentation-case]], [[wiki/bone-regeneration/enislidis-2006-staged-ridge-splitting-implant-mandible]]) and the OD-expansion literature ([[wiki/implants/chen-2022-reverse-drilling-technique-alveolar-ridge-expansion]], [[wiki/implants/tian-2019-alveolar-ridge-expansion-osseodensification-osteotome]], [[wiki/implants/koutouzis-2019-alveolar-ridge-expansion-osseodensification-multicenter-retrospective]]). It feeds the [[wiki/overviews/bone-regeneration-protocol-ladder]] with a quantitative gain hierarchy (GBR 4.04 > RS 3.66 > OD 2.15 mm), reinforcing rather than overturning the existing technique pages.
 
 ## Three-line Summary
 
-SR+MA (18 studies, 17 meta-analyzed → 21 groups, 336 patients / 665 implants;
+SR+MA (PRISMA, 18 studies → 17 meta-analyzed as 21 independent groups; 336 patients / 665 implants; Jan 2017–Dec 2022) pooling, for the first time together, single arms of guided bone regeneration (GBR), ridge splitting (RS), and osseodensification (OD) for horizontal ridge augmentation.
 
-Jan 2017–Dec 2022) ranking horizontal ridge augmentation by mean bone gain: GBR 4.04 mm > RS 3.66 mm > OD 2.15 mm (ANOVA P=0.002);
+Mean horizontal bone gain ranked GBR 4.036 mm > RS 3.661 mm > OD 2.151 mm (ANOVA P=0.002); GBR vs RS was not significant (P=0.09), while both significantly exceeded OD; implant survival was ~99% for all three techniques, and OD was applied to the widest ridges (4.37 mm initial width) while RS was applied to the narrowest (3.43 mm).
 
-implant survival ~99% for all; OD applied to widest ridges, RS to narrowest.
+Implant survival is not the discriminating factor (~99% all techniques) — selection should be driven by required bone gain magnitude, starting ridge width, complication profile (GBR: 20% membrane dehiscence; RS: 12.3% site dehiscence; OD: no complication data reported), and autologous/mixed graft significantly augments gain (4.98 vs 2.47 mm no-graft, P<0.001).
 
 ## 세줄요약
 
-수평 치조제 증대술 3종(가이드골재생 GBR·치조제분할 RS·골밀도화 OD)을 직접 비교한 SR+MA(18편, 17편 메타분석, 환자 336명/임플란트 665개): 평균 수평 골증대량 GBR 4.04 mm > RS 3.66 mm > OD 2.15 mm (P=0.002), 임플란트 생존율은 세 방법 모두 ~99%로 동일.
+SR+MA(PRISMA, 17편 메타분석 21군; 환자 336명·임플란트 665개; 2017–2022): 수평 치조제 증대 3종 — 가이드골재생(Guided Bone Regeneration, GBR)·치조제분할(Ridge Split, RS)·골밀도화(Osseodensification, OD) — 최초 통합 비교(단일군 간 간접 비교).
 
-OD는 가장 넓은 치조제에, RS는 가장 좁은 치조제에 적용됨.
+평균 수평 골증대: GBR 4.036 mm > RS 3.661 mm > OD 2.151 mm (P=0.002); GBR vs RS 차이 NS(P=0.09), 둘 다 OD보다 유의하게 큼; 임플란트 생존율 3가지 모두 ~99%; OD는 가장 넓은 치조제(초기 4.37 mm)에, RS는 가장 좁은 치조제(3.43 mm)에 적용.
 
-(incomplete)
+생존율은 변별인자 아님 — 술식 선택은 필요 골증대량·초기 치조제 폭·합병증 프로파일(GBR: 막 열개 20%; RS: 열개 12.3%; OD: 합병증 자료 보고 없음)·자가골/혼합 이식 여부(4.98 mm, 무이식 대비 P<0.001)로 결정해야 함.
 
 ## 1. Document Information
 
@@ -43,10 +43,10 @@ OD는 가장 넓은 치조제에, RS는 가장 좁은 치조제에 적용됨.
 
 ## 2. Key Contributions
 
-- **First meta-analysis to quantify horizontal bone gain by osseodensification (OD) ridge expansion** and place it head-to-head against GBR and ridge-split (RS); no prior MA had pooled OD horizontal gain.
+- **First meta-analysis to quantify horizontal bone gain by osseodensification (OD) ridge expansion** and place it alongside GBR and ridge-split (RS); no prior MA had pooled OD horizontal gain.
 - Provides a single quantitative gain hierarchy for modality selection: **GBR (4.036 mm) > RS (3.661 mm) > OD (2.151 mm)**, statistically significant overall (ANOVA P=0.002).
 - Pairs the gain hierarchy with the **initial ridge width each technique is applied to** (OD widest 4.37 mm, GBR 3.87 mm, RS narrowest 3.43 mm) — i.e. RS handles the thinnest ridges.
-- Confirms **implant survival is technique-independent (~99%)**, shifting the choice to bone-gain need, ridge width, complication profile and operator skill rather than survival.
+- Confirms **implant survival did not differ significantly between techniques (98–99.7%)**, shifting the choice to bone-gain need, ridge width, complication profile and operator skill rather than survival.
 
 ## 3. Methodology and Architecture
 
