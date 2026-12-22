@@ -34,7 +34,7 @@ Cross-sectional survey (n=369 Turkish dentists, June–September 2025; Healthcar
 
 Despite 45.8% reporting basic LAST knowledge and 74.8% obtaining systemic disease histories, only 3.3% had prepared an emergency response plan and 2.2% were prepared to use lipid emulsion — indicating a gap between general awareness and actionable emergency preparedness in dental practice.
 
-Professional status (specialist/academic > general dentist, p=0.001) was associated with lipid emulsion knowledge, but effect size was small (ε²=0.030); years of experience showed no significant linear association with knowledge level.
+Professional status (specialist/academic > general dentist, p=0.001) was associated with lipid emulsion knowledge, but effect size was small (ε²=0.030); years of experience showed no significant linear (Spearman) association, although experience (p=0.036) and age (p=0.002) were significant in the multinomial models.
 
 ## 세줄요약
 
@@ -42,7 +42,7 @@ Professional status (specialist/academic > general dentist, p=0.001) was associa
 
 LAST 기본 지식 45.8%·전신질환 병력청취 74.8%이나 응급대응 계획 3.3%·리피드 에멀전 사용 준비 2.2% — 인식과 실제 대비 간 현저한 격차.
 
-전문의·학자 > 일반 치과의사 (p=0.001) 이나 효과 크기 미미; 임상경력과 지식수준 간 유의한 선형 연관 없음.
+전문의·학자 > 일반 치과의사 (p=0.001) 이나 효과 크기 미미; 임상경력은 선형 상관은 없으나 다항 로지스틱 모형에서는 경력(p=0.036)·연령(p=0.002)이 유의.
 
 ## Study Design
 
@@ -114,11 +114,11 @@ This study quantifies what many suspected: **awareness of LAST does not translat
 1. **Emergency kit gap**: Only 14.1% of institutions had lipid emulsion available — this is the clearest actionable gap in Turkish dental practice, likely mirrored in many other settings.
 2. **Label check behavior**: 47.7% check labels only "occasionally" and 19.0% never — basic medication safety practice failing.
 3. **Dose calculation**: 40.1% calculated dose by weight — reflects a deficit that can be addressed by simple clinical reminders.
-4. **Institutional responsibility**: The focus of improvement should be at the institutional level (emergency protocols, stockpiling lipid emulsion) as individual knowledge growth is slow and shows no correlation with clinical experience years.
+4. **Institutional responsibility**: The focus of improvement should be at the institutional level (emergency protocols, stockpiling lipid emulsion) because knowledge did not rise linearly with clinical experience years.
 
 ## Relation to Existing Wiki
 
 - **Ciechanowicz 2012** ([[ciechanowicz-2012-last-lipid-emulsion-dental-review]]): LAST + ILE review in dental practice — the pharmacology background this survey addresses preparedness for
 - **Nendumba 2025** ([[nendumba-2025-intravenous-lipid-emulsions-drug-toxicities-review]]): 2025 comprehensive ILE mechanism + evidence review
-- **Lee 2024** ([[lee-2024-lipid-emulsion-last-pediatric-systematic-review]]): pediatric LAST SR — shows ILE is 95% effective when available
+- **Lee 2024** ([[lee-2024-lipid-emulsion-last-pediatric-systematic-review]]): pediatric LAST SR — 20 of 21 published ILE-treated cases recovered
 - **Moore 2010** ([[moore-2010-local-anesthetics-pharmacology-toxicity]]): LA pharmacology foundation — provides the clinical pharmacology basis for why LAST occurs
