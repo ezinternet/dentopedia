@@ -103,5 +103,5 @@ Ossix Volumax is positioned between a standard resorbable membrane (thin, space-
 
 ## Relation to Wiki
 
-- Huang 2024 ([[huang-2024-biomaterial-scaffolds-maxillofacial-bone-te]]) cites Ossix Volumax in Table 1 (volume increase study) — provides broader scaffold context
+- Huang 2024 ([[huang-2024-biomaterial-scaffolds-maxillofacial-bone-te]]) tabulates a 30-subject comparative trial (Table 1, ref. 58) in which site volume rose with FDBA but the change with Ossix Volumax was negligible at 9 months — this tempers the single-case result reported here
 - For the GBR evidence base this case fits into: [[benic-2014-horizontal-bone-augmentation-guided-regeneration]], [[esposito-2009-horizontal-vertical-bone-augmentation-cochrane]]
