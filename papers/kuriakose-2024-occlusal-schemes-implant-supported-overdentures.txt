@@ -1,78 +1,81 @@
-Impact of Occlusal Schemes on Implant-Supported Overdentures
-Kuriakose R, Nair A, Bamigdad MS, Pai DR, Rahman NA, Paul L.
-J Pharm Bioallied Sci. 2024 Sep 5;16(Suppl 4):S3257-S3259.
-PMID: 39926779 | PMCID: PMC11805083 | DOI: 10.4103/jpbs.jpbs_795_24
+Title: Impact of Occlusal Schemes on Implant-Supported Overdentures
+ID[pmid]: 39926779
+ID[pmc]: PMC11805083
+ID[doi]: 10.4103/jpbs.jpbs_795_24
+License: licenses/by-nc-sa/
+Source: PubMed Central full text (JATS body, tables kept; references omitted)
 
-ABSTRACT
+## ABSTRACT
 
-Background:
+## ABSTRACT
+
+## Background:
 The occlusal scheme is a crucial factor in the success and patient satisfaction of implant-supported overdentures. Different occlusal schemes, such as balanced, lingualized, and monoplane occlusion, can influence the functional and biomechanical outcomes.
 
-Materials and Methods:
+## Materials and Methods:
 A randomized controlled trial was conducted with 60 edentulous patients who received mandibular implant-supported overdentures. The patients were divided into three groups based on the occlusal scheme: Group A (balanced occlusion), Group B (lingualized occlusion), and Group C (monoplane occlusion), with 20 patients in each group. All patients received two implants in the mandibular canine regions. The overdentures were fabricated and adjusted according to the assigned occlusal scheme. Clinical assessments, including bite force measurement and masticatory efficiency, were performed at baseline, 3 months, and 6 months post-insertion. Patient satisfaction was evaluated using a validated questionnaire.
 
-Results:
-At 6 months, Group A (balanced occlusion) exhibited the highest mean bite force (200 N ± 20), followed by Group B (lingualized occlusion) with 180 N ± 15, and Group C (monoplane occlusion) with 160 N ± 10. Masticatory efficiency was significantly higher in Group A (80% ± 5) compared to Group B (75% ± 4) and Group C (70% ± 3). Patient satisfaction scores were highest in Group A (9.0 ± 0.5), followed by Group B (8.5 ± 0.4) and Group C (8.0 ± 0.3). There were statistically significant differences between the groups in terms of bite force, masticatory efficiency, and patient satisfaction (< 0.05).
+## Results:
+At 6 months, Group A (balanced occlusion) exhibited the highest mean bite force (200 N ± 20), followed by Group B (lingualized occlusion) with 180 N ± 15, and Group C (monoplane occlusion) with 160 N ± 10. Masticatory efficiency was significantly higher in Group A (80% ± 5) compared to Group B (75% ± 4) and Group C (70% ± 3). Patient satisfaction scores were highest in Group A (9.0 ± 0.5), followed by Group B (8.5 ± 0.4) and Group C (8.0 ± 0.3). There were statistically significant differences between the groups in terms of bite force, masticatory efficiency, and patient satisfaction (P < 0.05).
 
-Conclusion:
+## Conclusion:
 Balanced occlusion provided superior functional outcomes and higher patient satisfaction for implant-supported overdentures compared to lingualized and monoplane occlusion schemes.
 
----
+## INTRODUCTION
+The rehabilitation of edentulous patients with implant-supported overdentures has become a widely accepted treatment modality due to its enhanced stability and retention compared to conventional dentures. One of the critical factors influencing the success of implant-supported overdentures is the occlusal scheme, which can significantly affect the functional and biomechanical outcomes of the prosthesis.[1] The choice of occlusal scheme plays a vital role in distributing occlusal forces, which in turn impacts the performance and longevity of the overdentures as well as patient satisfaction.[2]
+Balanced occlusion, lingualized occlusion, and monoplane occlusion are commonly used occlusal schemes in prosthodontics. Balanced occlusion aims to achieve simultaneous bilateral contact during centric and eccentric movements, thereby distributing forces evenly.[3] Lingualized occlusion, on the other hand, focuses on achieving a harmonious relationship between the maxillary palatal cusps and the mandibular fossae, providing a balance between stability and functional efficiency.[4] Monoplane occlusion utilizes flat occlusal surfaces to minimize lateral forces and simplify denture adjustments.[5]
+Previous studies have shown varying results regarding the effectiveness of these occlusal schemes. Some research suggests that balanced occlusion provides better masticatory performance and patient satisfaction compared to monoplane and lingualized occlusion.[67]
 
-INTRODUCTION
+## MATERIALS AND METHODS
+A total of 60 edentulous patients were recruited for the study. The inclusion criteria were:
+Completely edentulous mandible.Good general health with no contraindications for implant surgery.Adequate bone volume in the mandibular canine regions is to accommodate implants.Willingness to participate and comply with study protocols.
+Exclusion criteria include:
+History of systemic conditions that could affect bone healing (e.g., uncontrolled diabetes, osteoporosis).Previous implant treatment in the mandible.Significant maxillofacial deformities.Psychological or neurological disorders affect the ability to follow instructions.
+Participants were randomly assigned to one of three groups (20 patients each) based on the occlusal scheme of their implant-supported overdentures:
+Group A: Balanced occlusion.Group B: Lingualized occlusion.Group C: Monoplane occlusion.
+Clinical assessments were performed at baseline (pre-insertion), 3 months, and 6 months post-insertion. The following parameters were evaluated:
+Bite Force Measurement: Measured using a bite force transducer (Occlusal Force Meter GM10, Nagano Keiki, Japan) at the first molar region bilaterally. The average of three measurements was recorded.Masticatory Efficiency: Assessed using a colorimetric method with a standardized test food (two-color chewing gum) to determine the degree of color mixing after a specified number of chewing strokes.
+Patient satisfaction was evaluated at 6 months post-insertion using a validated questionnaire (OHIP-EDENT) consisting of 19 items covering aspects such as comfort, stability, ease of cleaning, and overall satisfaction. Responses were recorded on a Likert scale from 1 (very dissatisfied) to 10 (very satisfied).
 
-The rehabilitation of edentulous patients with implant-supported overdentures has become a widely accepted treatment modality due to its enhanced stability and retention compared to conventional dentures. One of the critical factors influencing the success of implant-supported overdentures is the occlusal scheme, which can significantly affect the functional and biomechanical outcomes of the prosthesis. The choice of occlusal scheme plays a vital role in distributing occlusal forces, which in turn impacts the performance and longevity of the overdentures as well as patient satisfaction.
+## Statistical analysis
+Data were analyzed using SPSS software (version 25.0, IBM Corp., USA).
 
-Balanced occlusion, lingualized occlusion, and monoplane occlusion are commonly used occlusal schemes in prosthodontics. Balanced occlusion aims to achieve simultaneous bilateral contact during centric and eccentric movements, thereby distributing forces evenly. Lingualized occlusion, on the other hand, focuses on achieving a harmonious relationship between the maxillary palatal cusps and the mandibular fossae, providing a balance between stability and functional efficiency. Monoplane occlusion utilizes flat occlusal surfaces to minimize lateral forces and simplify denture adjustments.
+## RESULTS
 
-Previous studies have shown varying results regarding the effectiveness of these occlusal schemes. Some research suggests that balanced occlusion provides better masticatory performance and patient satisfaction compared to monoplane and lingualized occlusion.
+## Bite force measurement
+The mean bite force values for each group at baseline, 3 months, and 6 months are presented in Table 1. At 6 months, Group A (balanced occlusion) exhibited the highest mean bite force (200 N ± 20), followed by Group B (lingualized occlusion) with 180 N ± 15, and Group C (monoplane occlusion) with 160 N ± 10. The increase in bite force from baseline to 6 months was statistically significant for all groups (P < 0.05).
 
-MATERIALS AND METHODS
+[TABLE] Table 1 Mean Bite Force (N) at Baseline, 3 Months, and 6 Months
+Time Point | Group A (Balanced Occlusion) | Group B (Lingualized Occlusion) | Group C (Monoplane Occlusion)
+Baseline | 100 N±15 | 95 N±10 | 90 N±12
+3 Months | 150 N±18 | 140 N±13 | 130 N±15
+6 Months | 200 N±20 | 180 N±15 | 160 N±10
 
-A total of 60 edentulous patients were recruited for the study.
-Inclusion criteria: Completely edentulous mandible; good general health with no contraindications for implant surgery; adequate bone volume in the mandibular canine regions to accommodate implants; willingness to participate and comply with study protocols.
-Exclusion criteria: History of systemic conditions that could affect bone healing (e.g., uncontrolled diabetes, osteoporosis); previous implant treatment in the mandible; significant maxillofacial deformities; psychological or neurological disorders affecting the ability to follow instructions.
+## Masticatory efficiency
+Masticatory efficiency, as assessed by the colorimetric method, showed significant improvements in all groups from baseline to 6 months (P < 0.05). Group A demonstrated the highest masticatory efficiency at 6 months (80% ± 5), compared to Group B (75% ± 4) and Group C (70% ± 3). The differences between the groups were statistically significant (P < 0.05) [Table 2].
 
-Participants were randomly assigned to one of three groups (20 patients each) based on the occlusal scheme:
-Group A: Balanced occlusion.
-Group B: Lingualized occlusion.
-Group C: Monoplane occlusion.
+[TABLE] Table 2 Masticatory Efficiency (%) at Baseline, 3 Months, and 6 Months
+Time Point | Group A (Balanced Occlusion) | Group B (Lingualized Occlusion) | Group C (Monoplane Occlusion)
+Baseline | 50%±7 | 48%±6 | 45%±5
+3 Months | 65%±6 | 62%±5 | 58%±4
+6 Months | 80%±5 | 75%±4 | 70%±3
 
-All patients received two implants in the mandibular canine regions. Clinical assessments were performed at baseline (pre-insertion), 3 months, and 6 months post-insertion.
+## Patient satisfaction
+Patient satisfaction scores were highest in Group A at 6 months (9.0 ± 0.5), followed by Group B (8.5 ± 0.4) and Group C (8.0 ± 0.3). The differences in patient satisfaction scores between the groups were statistically significant (P < 0.05) [Table 3].
 
-Parameters evaluated:
-- Bite force: Measured using a bite force transducer (Occlusal Force Meter GM10, Nagano Keiki, Japan) at the first molar region bilaterally. The average of three measurements was recorded.
-- Masticatory efficiency: Assessed using a colorimetric method with a standardized test food (two-color chewing gum) to determine the degree of color mixing after a specified number of chewing strokes.
-- Patient satisfaction: Evaluated at 6 months post-insertion using a validated questionnaire (OHIP-EDENT) consisting of 19 items covering aspects such as comfort, stability, ease of cleaning, and overall satisfaction. Responses recorded on a Likert scale from 1 (very dissatisfied) to 10 (very satisfied).
+[TABLE] Table 3 Patient Satisfaction Scores at 6 Months
+Group | Satisfaction score (Mean±SD)
+Group A (Balanced Occlusion) | 9.0±0.5
+Group B (Lingualized Occlusion) | 8.5±0.4
+Group C (Monoplane Occlusion) | 8.0±0.3
 
-Statistical analysis: Data analyzed using SPSS software (version 25.0, IBM Corp., USA).
+## DISCUSSION
+The superior bite force observed in the balanced occlusion group aligns with previous studies that have highlighted the advantages of balanced occlusion in evenly distributing occlusal forces and enhancing masticatory performance.[12] The mean bite force in Group A (200 N ± 20) at 6 months was significantly higher than in Group B (180 N ± 15) and Group C (160 N ± 10). This suggests that the simultaneous bilateral contact achieved in balanced occlusion may contribute to more effective force distribution, reducing the load on individual implants and improving overall bite strength.[3]
+Masticatory efficiency was also highest in the balanced occlusion group (80% ± 5) compared to the lingualized (75% ± 4) and monoplane occlusion groups (70% ± 3). These results are consistent with the findings of Rizzatti-Barbosa CM et al, who reported improved masticatory performance with balanced occlusion due to its ability to maintain stable and efficient contacts during mastication.[4] The enhanced masticatory efficiency in balanced occlusion can be attributed to the comprehensive tooth contacts that facilitate better food breakdown and chewing efficiency.[5]
+Patient satisfaction scores were significantly higher in the balanced occlusion group (9.0 ± 0.5) compared to the lingualized (8.5 ± 0.4) and monoplane occlusion groups (8.0 ± 0.3). This is in line with studies by Kapur[6] and van Kampen FMC et al.,[7] which found that patients with balanced occlusion overdentures reported higher levels of comfort and satisfaction due to the stability and functional efficiency of their prostheses. The balanced occlusal scheme appears to provide a more natural and comfortable biting experience, contributing to greater patient acceptance and satisfaction.
 
-RESULTS
-
-Bite force measurement (Table 1) — Mean Bite Force (N) at Baseline, 3 Months, 6 Months:
-Baseline:  Group A 100±15 | Group B 95±10 | Group C 90±12
-3 Months:  Group A 150±18 | Group B 140±13 | Group C 130±15
-6 Months:  Group A 200±20 | Group B 180±15 | Group C 160±10
-Increase in bite force from baseline to 6 months statistically significant for all groups (p < 0.05).
-
-Masticatory efficiency (Table 2) — Masticatory Efficiency (%) at Baseline, 3 Months, 6 Months:
-Baseline:  Group A 50±7 | Group B 48±6 | Group C 45±5
-3 Months:  Group A 65±6 | Group B 62±5 | Group C 58±4
-6 Months:  Group A 80±5 | Group B 75±4 | Group C 70±3
-Significant improvements in all groups; between-group differences significant (p < 0.05).
-
-Patient satisfaction (Table 3) — Patient Satisfaction Scores at 6 Months:
-Group A (Balanced) 9.0±0.5 | Group B (Lingualized) 8.5±0.4 | Group C (Monoplane) 8.0±0.3
-Between-group differences statistically significant (p < 0.05).
-
-DISCUSSION
-
-The superior bite force in the balanced occlusion group aligns with previous studies highlighting the advantages of balanced occlusion in evenly distributing occlusal forces and enhancing masticatory performance. Simultaneous bilateral contact in balanced occlusion may contribute to more effective force distribution, reducing the load on individual implants and improving overall bite strength. Masticatory efficiency was highest in balanced occlusion (80%) vs lingualized (75%) and monoplane (70%), consistent with Rizzatti-Barbosa CM. Patient satisfaction highest in balanced (9.0) vs lingualized (8.5) and monoplane (8.0), in line with Kapur and van Kampen FMC.
-
-CONCLUSION
-
+## CONCLUSION
 This study highlights the superiority of balanced occlusion in enhancing bite force, masticatory efficiency, and patient satisfaction in implant-supported overdentures. The findings suggest that balanced occlusion should be the preferred occlusal scheme for clinicians aiming to improve the functional and subjective outcomes of implant-supported overdentures.
 
-Conflicts of interest: None.
-
-Source: According to PubMed. DOI: 10.4103/jpbs.jpbs_795_24
+## Conflicts of interest
+There are no conflicts of interest.
