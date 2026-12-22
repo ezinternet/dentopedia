@@ -40,8 +40,8 @@ relations:
 > - 선형 이동 편차: 양 군 모두 ABO 임상 기준치 (0.5 mm) 이내 → 임상적 동등
 > - 각도 편차: 하악 절치 31·41번에서 통계적 유의차(p<0.05) 존재, 그러나 임상 기준치 (2°) 미초과
 > - 핵심 결과: 3일 군에서 재정렬 (Refinement) 횟수 및 내원 횟수 유의하게 증가; 총 치료 기간·최종 교합 결과는 차이 없음
-> - 결론: 교체 주기 단축이 예측도 개선 없이 내원 부담만 증가 → 마모 시간 (Wear Duration)이 투명교정 효율의 핵심 변수
-> - 임상 takeaway: 3일 교체는 트레이 수 절감 목적으로 정당화되기 어려움; 7일 표준 프로토콜 유지 권고
+> - 결론: 교체 주기 단축이 예측도 개선 없이 내원 부담만 증가 → 착용 기간 (Wear Duration)이 투명교정 효율의 핵심 변수
+> - 임상 takeaway: 3일 교체의 효율 이점은 확인되지 않음; 7일 표준 프로토콜 유지 권고
 > - 한계: 단일기관, 하악 전치 및 1급 부정교합에 국한, 완료 n=38 (탈락 7명, non-compliance)
 
 ## Three-line Summary
@@ -50,13 +50,13 @@ A 2-arm single-blinded RCT (n=38 completers from 45 randomized; Oct 2023–Mar 2
 
 ## 세줄요약
 
-하악 전치 이동을 대상으로 투명교정 장치 (Clear Aligner, CAT) 교체 주기 3일(0.11 mm/1°) vs 7일(0.25 mm/2°)을 비교한 RCT (n=38 완료): 선형 이동 편차는 두 군 모두 ABO 임상 기준치(0.5 mm) 이내로 동등했고, 하악 절치 각도 편차는 통계적 유의차(p<0.05)가 있었으나 임상 기준치(2°)는 초과하지 않았다. 3일 군에서 재정렬 (Refinement) 횟수와 내원 횟수가 유의하게 증가했으며 치료 기간·교합 결과는 차이 없어, 마모 시간 (Wear Duration)이 교정력 전달 효율의 핵심임을 시사한다.
+하악 전치 이동을 대상으로 투명교정 장치 (Clear Aligner, CAT) 교체 주기 3일(0.11 mm/1°) vs 7일(0.25 mm/2°)을 비교한 RCT (n=38 완료): 선형 이동 편차는 두 군 모두 ABO 임상 기준치(0.5 mm) 이내로 동등했고, 하악 절치 각도 편차는 통계적 유의차(p<0.05)가 있었으나 임상 기준치(2°)는 초과하지 않았다. 3일 군에서 재정렬 (Refinement) 횟수와 내원 횟수가 유의하게 증가했으며 치료 기간·교합 결과는 차이 없어, 착용 기간 (Wear Duration)이 장치 효과의 핵심임을 시사한다.
 
 ---
 
 ## Background
 
-Clear aligner therapy (투명교정 치료, CAT) typically employs a 7- to 14-day change interval with activation of approximately 0.25 mm and 2° per tray. Reducing the change interval to 3 days (with proportionally reduced activation) has been proposed as a strategy to reduce the total number of trays, potentially decreasing overall treatment cost and laboratory fees. However, the impact of this interval reduction on tooth movement predictability (치아이동 예측도) and treatment efficiency had not been tested in a prospective RCT prior to this study.
+Clear aligner therapy (투명교정 치료, CAT) typically employs a 7- to 14-day change interval with activation of approximately 0.25 mm and 2° per tray. Reducing the change interval to 3 days (with proportionally reduced activation) has been proposed to improve efficiency. However, the impact of this interval reduction on tooth movement predictability (치아이동 예측도) and treatment efficiency had not been tested in a prospective RCT prior to this study.
 
 ## Methods
 
@@ -115,7 +115,7 @@ The 3-day protocol produced per-tray activation of 0.11 mm/1° — approximately
 
 ## Clinical Takeaway
 
-A 3-day clear aligner change interval does not improve tooth movement predictability (치아이동 예측도) and significantly increases refinement burden and clinical visits. The conventional 7-day protocol (or longer) is preferred for efficiency. Wear duration (마모 시간)—not merely tray count—is a critical determinant of aligner effectiveness.
+A 3-day clear aligner change interval does not improve tooth movement predictability (치아이동 예측도) and significantly increases refinement burden and clinical visits. The conventional 7-day protocol (or longer) is preferred for efficiency. Wear duration (착용 기간)—not merely tray count—is a critical determinant of aligner effectiveness.
 
 ## Related Pages
 
