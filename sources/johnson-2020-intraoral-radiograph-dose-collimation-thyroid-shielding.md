@@ -44,7 +44,7 @@ rectangular collimation outperforms thyroid shielding for thyroid dose reduction
 
 - Updated FMS effective dose benchmarks with modern rectangular collimation devices (post-2008).
 - 7 collimation modalities compared: circular, Focus-RC, JadRad-RC, Rinn-RC, Durr-RC, DEXshield-RC, TruAlign-RC.
-- Rectangular collimation reduced FMS dose by 37–56% vs circular (adult); similar trend in children.
+- Rectangular collimation reduced adult FMS dose by 1–37% vs circular depending on the device (child 4–51%).
 - Key recommendation: rectangular collimation (specifically Focus-RC, smallest field) surpasses thyroid shielding as the primary dose-reduction strategy.
 - Aligns with NCRP Report No. 177 (2019) recommendation for rectangular collimation as standard of care.
 
