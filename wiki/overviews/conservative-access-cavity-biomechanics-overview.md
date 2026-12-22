@@ -125,3 +125,10 @@ These follow from the propositions above; each carries the evidence caveat that 
 - [[post-and-core/izadi-2020-core-materials-fracture-resistance-parapost]] — 코어 재료별 파절저항 비교; 명제 8의 수복 레버 축
 - [[post-and-core/reeh-1989-reduction-tooth-stiffness-result-endodontic]] — 능선 소실이 강성 저하의 주원인(MOD ~63% vs 근관치료 ~5%); 명제 1의 독립 지지
 - [[endodontics/shaping/rathke-2024-ex-vivo-minimally-invasive-endodontic]] — 최소 성형이 치근파절을 줄이지 못함; 조건부 이득 논리의 성형 단계 확장
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[cracked-tooth/patel-2022-present-status-future-directions-vertical]] [narrative-review] — narrative review: 86-97% of teeth extracted for vertical root fracture in the cited series were root filled, and CBCT does not reliably show the fracture line. It explains why dentine preservation matters even when bench data on access design are mixed.
+- [[cracked-tooth/luo-2026-vertical-root-fracture-in-endodontically]] [narrative-review, abstract-only] — narrative review of vertical root fracture risk: treatment-related factors have been studied far more than occlusal ones. Access design is only one side of the problem.
