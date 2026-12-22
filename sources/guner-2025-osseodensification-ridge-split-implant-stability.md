@@ -19,19 +19,19 @@ Rittipakorn-2025 clockwise OD cadaveric study의 reference surveillance 인제�
 
 ## Three-line Summary
 
-Retrospective study (n=268 implants, 65 patients) comparing OD vs conventional Esset kit in ridge-split procedures: OD significantly improved stability in maxilla and mandibular posterior, with all OD implants maintaining ISQ ≥65;
+Retrospective study (n=268 Osstem implants, 65 patients) comparing osseodensification (OD, Densah burs) vs conventional ridge-split (Osstem Esset kit) with simultaneous implant placement, measuring ISQ at placement (T0) and 4-month abutment connection (T1) plus CBCT bone width.
 
-bone gain was equivalent.
+OD produced significantly higher ISQ in maxillary anterior, maxillary posterior, and mandibular posterior at T0 and/or T1 (all p<0.01); all OD implants maintained ISQ ≥65 (prosthetic loading threshold) while the conventional minimum was 62 at T0; horizontal bone gain did not differ significantly between techniques.
 
-(incomplete)
+OD's ISQ advantage is region-specific — most meaningful in low-density maxillary bone; in dense mandibular anterior bone (D1–D2), OD adds no ISQ benefit; OD does not compromise augmentation outcomes.
 
 ## 세줄요약
 
-후향적 임상 연구 (268개 임플란트, 65명 환자) — 치조골 분할술 (Alveolar Ridge Split) 동시 임플란트에서 골밀도화 (Osseodensification, OD) 대 표준 드릴링 비교.
+후향적 연구 (268개 임플란트, 65명): 치조제 분리술 (Ridge Split) + 즉시 식립 시 골밀도화 (Osseodensification, OD, Densah bur) vs 기존 Esset 키트 비교 — 식립 시(T0) 및 4개월 지대주 연결(T1) ISQ와 CBCT 골폭 측정.
 
-OD는 상악 및 하악 구치부에서 유의하게 높은 임플란트 안정성 지수 (Implant Stability Quotient, ISQ)를 달성하였고, 모든 OD 임플란트가 조기 로딩 적정 기준 (ISQ ≥65) 상회 (최저값 68), 기존 군은 최저값 62.
+OD가 상악 전·후방부 및 하악 구치부에서 T0/T1 ISQ 유의하게 우수(모두 p<0.01); 모든 OD 임플란트 ISQ ≥65(보철 부하 임계값) 유지, 기존법 최솟값 T0 62; 수평 골폭 획득은 두 기법 간 유의차 없음.
 
-골폭 획득량 (Horizontal Bone Gain) 차이 없음 (NS); OD가 안정성 이점을 제공하면서도 증대 효율성 유지.
+OD의 ISQ 이점은 저밀도 상악골에서 가장 유의미함; 고밀도 하악 전방 골(D1-D2)에서는 OD 이점 없음; OD는 증대 결과를 손상시키지 않는다.
 
 ## 1. Document Information
 - **Title:** Comparing the Effect of Osseodensification Versus Conventional Drilling Technique on Implant Stability and Bone Width in the Alveolar Ridge Split Procedure: A Retrospective Study
