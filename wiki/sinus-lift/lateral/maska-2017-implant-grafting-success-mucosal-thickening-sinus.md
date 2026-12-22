@@ -56,7 +56,7 @@ Mean maximum thickening: 8.34±5.70mm (range 1.55-22.81mm). Distribution: middle
 ## Key Contributions
 
 - Proposed 4-tier "Mucosal Thickening Index" (widely referenced)
-- 100% implant survival with physiologic mucosal thickening up to 1/3 of sinus volume
+- 100% implant survival with physiologic mucosal thickening ("up to 1/3 of sinus volume" was the study hypothesis; volume was not measured as a result)
 - Periodontal disease identified as the single significant predictor of mucosal thickening (p=0.004)
 - Clinical recommendation: consult ENT if sinusitis suspected; otherwise proceed with SFE
 
