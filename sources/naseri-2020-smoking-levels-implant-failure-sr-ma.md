@@ -34,7 +34,7 @@ dose-dependent 증가; non-smoker 대비 heavy smoker 위험 유의하게 높음
 PubMed/Embase/Web of Science/Scopus to Jan 2019; required smoking quantity reporting; fixed/random effects MA; outcome RR with 95% CI.
 
 ## 4. Key Results
-[확인] Smoking → implant failure RR increases with cigarette count per day. Heavy smokers (specific threshold in paper) significantly higher failure risk than non-smokers.
+[확인] Smoking → implant failure RR increases with cigarette count per day. >20 cigarettes/day vs non-smokers: implant-based RR 2.45 (95% CI 1.42–4.22, p=.001), patient-based RR 4.0 (2.72–5.89, p<.001). Held file is the abstract page only.
 
 ## 5. Limitations
 - Observational
