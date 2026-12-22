@@ -13,9 +13,6 @@ source_collection: pubmed-abstract
 full_text: false
 tags: [gic, glass-ionomer, resin-composite, nccl, systemic-disease, rct, fuji-bulk, 48-month, usphs, retention]
 relations:
-  - target: resin-bonding/omoto-2025-nccl-adhesion-strategies-4year-rct
-    type: compares
-    note: Both are 4-year NCCL RCTs; omoto targets occlusal stress / adhesion strategies, meral targets systemic disease patients
   - target: resin-bonding/peumans-2023-universal-adhesive-nccl-3year-rct
     type: extends
     note: Peumans excluded complex medical histories; meral specifically enrolls systemic disease patients
