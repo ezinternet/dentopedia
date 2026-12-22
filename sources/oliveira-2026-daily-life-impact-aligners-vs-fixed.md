@@ -14,7 +14,7 @@ text_filename: oliveira-2026-daily-life-impact-aligners-vs-fixed.txt
 
 ## Why Ingested
 
-Addresses PRO/QoL subtopic with DIDL instrument across treatment phases (initial vs final), capturing temporal dissatisfaction dynamics. Shows 0% dissatisfied at final CA phase — strong endpoint data for CA superiority. → [[orthodontics/clear-aligner/oliveira-2026-daily-life-impact-aligners-vs-fixed]]
+Addresses PRO/QoL subtopic with DIDL instrument across treatment phases (initial vs final), capturing temporal dissatisfaction dynamics. Shows 0% dissatisfied at final CA phase — note that all final-phase CA patients were "partially satisfied" (none fully satisfied). → [[orthodontics/clear-aligner/oliveira-2026-daily-life-impact-aligners-vs-fixed]]
 
 ## Three-line Summary
 
@@ -33,7 +33,7 @@ Cross-sectional study of 112 Brazilian adults (4 groups by appliance × treatmen
 
 ## 2. Key Findings
 
-- Dissatisfaction rates (Fisher p=0.001): initial FA 35.7% > initial CA 14.3% > final FA 10.7% > final CA 0%
+- Dissatisfaction rates (Fisher p=0.001): initial FA 35.7% > initial CA 14.3% > final FA 10.7% > final CA 0%. Every final-CA patient was in the "partially satisfied" category; none was classed as satisfied
 - Total DIDL score: no significant between-group differences (CA vs FA at either phase) — adaptation equalizes overall scores
 - "General performance" domain: significant improvement initial vs final FA (p=0.025); CA already good early
 - Comfort domain (final CA): 0 patients with breathing interference vs 16/28 FA; 2 CA vs 8 FA gingival bleeding
