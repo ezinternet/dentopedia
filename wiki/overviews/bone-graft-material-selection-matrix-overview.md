@@ -154,6 +154,16 @@ Graft-material selection is, for most routine indications, **not an efficacy dec
 
 Adjuncts (simvastatin, hyaluronic acid, platelet concentrates) may be added at low cost but should not be relied on to change the hard-tissue outcome, and none reliably improves implant stability. Final clinical judgment rests with the operator.
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[bone-regeneration/donkiewicz-2021-survival-rates-implants-autogenous-allogeneic]] [sr] — systematic review of 100 studies: implant survival was 96.23% in autogenous and 97.66% in allogeneic blocks (p=0.54). Extraoral donor sites lowered survival for autogenous blocks; fresh-frozen graft and vertical augmentation lowered it for allogeneic blocks.
+- [[bone-regeneration/bhatavadekar-2022-comparative-assessment-of-bovine-versus]] [rct, abstract-only] — randomised comparison (n=40): porcine xenograft lost less width than bovine at 6 months in socket preservation (P = .01) and gained more in horizontal augmentation (P = .03). This gives direct trial data for the within-xenograft choice, in groups of 10.
+- [[implants/vertical-ridge-augmentation/dhondt-2026-vertical-guided-bone-regeneration-leukocyte]] [rct, abstract-only] — split-mouth RCT (6 patients, 12 sites): an L-PRF block and a 50% autogenous / 50% DBBM mix gave similar vertical gain (4.6 vs 5.2 mm at implant placement; 3.0 vs 3.8 mm one year after loading). The trial is too small to prove equivalence.
+- [[bone-regeneration/spanninga-2025-clinical-efficacy-and-safety-of]] [sr] — systematic review of 28 clinical studies of anorganic bone mineral with P-15 peptide, mostly benchmarked in spine surgery; equivalence to autograft should not be transferred to jaw augmentation without jaw-specific trials.
+- [[oral-surgery/third-molar/degala-2018-evaluation-efficacy-simvastatin-bone-regeneration-third-molars]] [rct, abstract-only] — split-mouth RCT (n=30): simvastatin 10 mg on a gelatin sponge raised radiographic density in third-molar sockets at 1–12 weeks. The outcome is grey-level density, not bone volume or implant success.
+
 ## Related Papers
 
 - [[bone-regeneration/haugen-2026-bone-grafts-everything-you-need]] — comprehensive 2026 review of all graft classes (autograft, allograft, xenograft, alloplast: β-TCP/HA/bioglass, composites, CAD-CAM) mapped to clinical indications (socket preservation, sinus lift, GBR, periodontal, peri-implantitis); composite strategy rationale; future: precision biomimetics
