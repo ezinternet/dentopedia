@@ -19,19 +19,19 @@ text_filename: al-suliman-2025-surgicel-gelfoam-post-extraction-bleeding-anticoa
 
 ## Three-line Summary
 
-Prospective single-blinded split-mouth trial (n=40 anticoagulated patients, 80 sockets; 20 aspirin + 20 warfarin) comparing oxidized cellulose (Surgicel) vs gelatin sponge (Gelfoam) socket dressings with anticoagulant therapy continued throughout.
+Prospective single-blinded split-mouth clinical trial (n=40 anticoagulated patients — 20 aspirin, 20 warfarin; 80 matched extraction sockets) comparing Surgicel (oxidized cellulose) vs Gelfoam (gelatin sponge) as socket dressings without anticoagulant interruption.
 
-Surgicel outperformed Gelfoam within the same patient for intraoperative hemostasis (VIBe, p<0.0001), 24-hour delayed bleeding (Chi-square p<0.05), gingival healing at D7 (p<0.05), and pain at all days (p<0.0001); warfarin patients had significantly more bleeding and pain than aspirin patients.
+Surgicel outperformed Gelfoam on all endpoints in the same patient: hemostasis (VIBe, p<0.0001), 24-h delayed bleeding (one event fewer per group), gingival healing at day 7, and pain (all p<0.05); warfarin patients had significantly worse outcomes than aspirin patients across both dressings.
 
-Surgicel is the preferred local hemostatic dressing for post-extraction bleeding control in patients on aspirin or warfarin, used without anticoagulant interruption; DOAC patients were not included and require separate evidence.
+Local hemostatic dressing allows anticoagulation to continue uninterrupted; when choosing between agents, oxidized cellulose (Surgicel) is preferable to gelatin sponge — limited by non-randomized fixed side allocation and absence of DOAC patients.
 
 ## 세줄요약
 
-전향적 단일맹검 분악(split-mouth) 임상시험 (항응고요법 중 환자 40명, 발치와 80곳; 아스피린 20 + 와파린 20) — 항응고제 유지 하에 Surgicel(산화 셀룰로오스) vs Gelfoam(젤라틴 스폰지) 소켓 드레싱 비교.
+전향적 단일맹검 분악 임상시험 (항응고제 유지 환자 40명 — 아스피린 20명·와파린 20명, 발치와 80곳): Surgicel(산화셀룰로오스) vs Gelfoam(젤라틴 스폰지) 비교.
 
-같은 환자 내 비교에서 Surgicel이 술중 지혈(VIBe, p<0.0001), 24시간 지연출혈(p<0.05), 7일 치은치유(p<0.05), 전 일수 통증(p<0.0001) 모두 Gelfoam보다 우수; 와파린군이 아스피린군보다 출혈·통증 현저히 많음.
+같은 환자 내에서 Surgicel이 지혈(VIBe, p<0.0001)·24시간 지연출혈(군당 1건 차이)·7일째 치은 치유·통증 모두 우수(전부 p<0.05); 와파린군이 아스피린군보다 모든 지표에서 유의하게 나쁨.
 
-아스피린 또는 와파린 항응고요법 유지 시 발치 후 지혈을 위해 Surgicel이 선호 드레싱; DOAC 환자는 미포함으로 별도 근거 필요.
+지역 지혈제로 항응고제 중단 불필요; 선택 시 산화셀룰로오스 권장 — 단, 비무작위 고정 분악 배정, DOAC 환자 미포함이 한계.
 
 ## 1. Document Information
 
@@ -59,7 +59,7 @@ Surgicel is the preferred local hemostatic dressing for post-extraction bleeding
 ## 4. Key Results and Benchmarks
 
 - **Hemostasis (VIBe, lower=better)**: Surgicel < Gelfoam in both groups, at T0 and T1 (paired t-test p<0.0001). Aspirin T0 Gelfoam 2.0 vs Surgicel 1.8; Warfarin T1 Gelfoam 2.65 vs Surgicel 2.4. Warfarin > aspirin bleeding at all time points (p<0.0001).
-- **Delayed bleeding (24 h)**: Aspirin Gelfoam 10% (2/20) vs Surgicel 5% (1/20); Warfarin Gelfoam 15% (3/20) vs Surgicel 10% (2/20). Surgicel significantly better (Chi-square p<0.05); warfarin > aspirin (p<0.05).
+- **Delayed bleeding (24 h)**: Aspirin Gelfoam 10% (2/20) vs Surgicel 5% (1/20); Warfarin Gelfoam 15% (3/20) vs Surgicel 10% (2/20). Surgicel numerically lower; the paper reports Chi-square p<0.05, but the counts differ by one patient per group (2 vs 1 and 3 vs 2 of 20), which cannot support a significant difference; warfarin > aspirin (p<0.05).
 - **Gingival Healing Index (higher=better)** at D7: Aspirin Gelfoam 3.6 vs Surgicel 3.85; Warfarin Gelfoam 3.25 vs Surgicel 3.55. Surgicel > Gelfoam within group (p<0.05); warfarin lower than aspirin at D7 (p<0.05).
 - **Pain (VAS)**: Surgicel < Gelfoam at all days (p<0.0001); D1 warfarin Gelfoam 8.25 vs Surgicel 6.9; D7 aspirin Gelfoam 2.65 vs Surgicel 1.65. Warfarin > aspirin (p<0.0001).
 - INR subgroup (2.1–2.5 vs 2.6–3.1): trend to more bleeding at higher INR, NOT significant (p>0.05).
