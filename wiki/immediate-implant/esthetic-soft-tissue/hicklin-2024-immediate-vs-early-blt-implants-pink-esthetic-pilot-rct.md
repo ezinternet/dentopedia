@@ -17,8 +17,6 @@ relations:
     type: extends
   - target: immediate-implant/esthetic-soft-tissue/asghar-2023-immediate-vs-early-implant-esthetic-zone-sr-ma
     type: extends
-  - target: immediate-implant/ickroth-2025-immediate-implant-intact-nonintact-sockets
-    type: related
 ---
 
 ## 한국어 핵심요약
