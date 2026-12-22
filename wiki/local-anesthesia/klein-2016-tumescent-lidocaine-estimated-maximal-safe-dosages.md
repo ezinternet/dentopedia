@@ -23,13 +23,6 @@ tags:
   - Cmax
   - local-anesthesia
   - LAST
-relations:
-  - type: companion-to
-    target: karatassas-1993-lignocaine-safety-hernia-elderly
-  - type: companion-to
-    target: neal-2018-asra-last-practice-advisory-executive-summary
-  - type: companion-to
-    target: moore-2008-lidocaine-epinephrine-pk-phentolamine-reversal
 ---
 
 ## Three-line Summary
