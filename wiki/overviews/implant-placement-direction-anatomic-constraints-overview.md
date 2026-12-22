@@ -147,12 +147,12 @@ When RBH is 4–9 mm in the posterior maxilla (most common delayed placement sce
 - Angular deviation: **1.25° ± 0.61°** (planned vs placed)
 - Global coronal deviation: 0.50 mm; Global apical: 0.54 mm
 - Schneiderian membrane perforation: **2.5%** (1/40) with robotic guidance
-- Benchmark (osteotome alone, Stacchi MA): 7.2% perforation
+- For context (another study, Stacchi): 7.2% perforation with TSFE — cross-study, not a controlled comparison
 - Mix: 80% delayed (32/40), 20% early; 75% molars (#16/17/26/27)
 - Only timing (early vs delayed) significantly affected accuracy in LMM; registration method (CBCT vs IOS) did NOT
 
 **Direction rule — posterior maxilla:**
-> Measure RBH on CBCT. If RBH 4–9 mm → plan TSFE. Program implant axis perpendicular to the occlusal plane (axial preferred; posterior maxilla bone quality III/IV tolerates off-axis less than dense bone). Set a 1-mm safety margin below sinus floor in the drilling protocol. Robotic or static-guided approaches significantly reduce membrane perforation risk vs freehand.
+> Measure RBH on CBCT. If RBH 4–9 mm → plan TSFE. Program implant axis perpendicular to the occlusal plane (axial preferred; posterior maxilla bone quality III/IV tolerates off-axis less than dense bone). Set a 1-mm safety margin below sinus floor in the drilling protocol. Robotic guidance kept mean angular deviation at 1.25° (maximum 2.83°) in this series; whether guidance lowers membrane perforation versus freehand is untested here (no control group).
 
 ---
 
