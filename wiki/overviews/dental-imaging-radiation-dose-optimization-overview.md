@@ -52,7 +52,7 @@ source: synthesis
 > - 패러다임 전환 2 — 비전리 대안: 무피폭 0.55 T 저자장 MRI가 치축·치근·치근흡수·낭종에서 초저선량 CT와 동등 화질(Willershausen 2025). 단 PDL 공간·하악관 등 미세구조엔 미흡, ~9:45분 소요, 반복촬영 잦은 소아 매복치/교정에 미래 선택지.
 > - 진단정확도-피폭 trade-off: CBCT 외흡수 진단(민감도 78%/특이도 79%, 유효선량 34~1073 µSv, Baena 2022) — modality 격상이 정당할 때만 피폭이 정당.
 > - 환자선량 기준선(reference dose table): Ludlow 2008이 ICRP 2007 가중치로 전악구내방사선(Full-Mouth Series, FMS) 선량을 D-speed film+원형조준 388 µSv → PSP+직사각조준 34.9 µSv로 ~91% 저감 가능함을 정량화 — 이후 모든 치과 선량 문헌의 표준 표. Johnson 2020이 최신 직사각조준통(rectangular collimation, RC) 시스템으로 갱신(최저 54 µSv), **직사각조준이 갑상선 차폐(thyroid shield)보다 갑상선선량 저감에 더 효과적**임을 재확인해 차폐 중단 패러다임과 정합.
-> - 술자/직업피폭(occupational dose) 분기: 적절히 차폐된 환경에서 술자 피폭은 무시할 수준 — 한국 치과의사 연평균 0.18 mSv(남)/0.13 mSv(여)로 직업한도(20 mSv/y)의 1% 미만(Kim 2016), 파노라마 1 m 거리 산란선 ≤0.60 µGy/촬영(Gijbels 2005), 휴대형(handheld) 장비도 제조사 지침 준수 시 술자측 산란 미검출(Rottke 2018). 단 **구조적 차폐 부재(open clinic)** 시 ~30배↑(이라크 5.6 mSv/y, Kabier 2025) — 차폐 촬영실이 핵심 변수.
+> - 술자/직업피폭(occupational dose) 분기: 적절히 차폐된 환경에서 술자 피폭은 무시할 수준 — 한국 치과의사 연평균 0.18 mSv(남)/0.13 mSv(여)로 직업한도(20 mSv/y)의 1% 미만(Kim 2016), 파노라마 1 m 거리 산란선 ≤0.60 µGy/촬영(Gijbels 2005), 휴대형(handheld) 장비도 제조사 지침 준수 시 술자측 산란 미검출(Rottke 2018). **개방형 진료실(open clinic)** 측정은 더 높았으나(이라크 5.6 mSv/y, 납복 바깥, Kabier 2025) 나라와 측정 방식이 달라 차폐 효과의 배수로 읽을 수 없다.
 > - 정당화(justification) 우선 원칙: 휴대형 구내 X-ray는 시준·재촬영 위험으로 ALARA 위반 소지 → 문서화된 정당화 하에 예외적으로만 사용(Berkhout 2015 EADMFR 합의). 소아·교정에서 누적선량 관리가 특히 중요 — 교정 전 과정(~7장) = 자연배경 5~10일분(Stervik 2024), 소아 CBCT는 촬영의 11%인데 집단선량의 70%(Hedesiu 2018) — 그러나 정당화 기록은 계획단계 촬영의 5%에 불과(Stervik 2024).
 > - 근거 한계: 선량 최적화 자체에 대한 SR+MA 부재 — 레버 효과 크기는 대부분 phantom/Monte-Carlo 기반. 한국 DRL(Kang 2024) 수치는 변동 가능.
 
@@ -60,7 +60,7 @@ source: synthesis
 
 Synthesis of 27 dental-radiology papers: patient dose follows a fixed modality hierarchy (intraoral ~1.3 ≪ panoramic ~18 ≪ CBCT ~121 µSv; 87-device range 3–500 µSv, Fontenele 2025) onto which four operator-controllable levers act — FOV/collimation (largest single lever: rectangular collimation reduces full-mouth series dose ~91%, Ludlow 2008 phantom reference standard), kVp/mAs (high-kVp ultra-low-dose cuts CBCT dose ~6× while maintaining acceptable image quality, Charuakkra 2023), voxel size (smaller voxel at lower mAs maintains quality; upsizing voxel to reduce dose is counterproductive, Oenning 2019), and panoramic beam height (the single strongest panoramic dose determinant, Lee 2019 MC).
 
-Occupational safety: in structurally shielded rooms, operator effective dose is negligible (Kim 2016 Korean national registry: mean 0.18 mSv/year, <1% of 20 mSv/year occupational limit; Gijbels 2005; Rottke 2018 handheld safe with backscatter shield); absence of structural shielding raises operator dose ~30× (Kabier 2025 Iraq TLD: 5.6 mSv/year — within limit but not trivial); two paradigm shifts: contact shielding (gonad/thyroid) is now recommended against (Benavides 2023 AAOMR/JADA consensus; thyroid doses 0.30–1.46 µSv, Schindler 2025), and 0.55 T low-field MRI is a non-ionizing alternative for selected pediatric indications (Willershausen 2025 prospective n=16).
+Occupational safety: in structurally shielded rooms, operator effective dose is negligible (Kim 2016 Korean national registry: mean 0.18 mSv/year, <1% of 20 mSv/year occupational limit; Gijbels 2005; Rottke 2018 handheld safe with backscatter shield); open clinics in Iraq recorded a higher mean (Kabier 2025 over-apron TLD: 5.6 mSv/year, within the limit), but this is a cross-study contrast with different dosimetry, not a measured shielding effect; two paradigm shifts: contact shielding (gonad/thyroid) is now recommended against (Benavides 2023 AAOMR/JADA consensus; thyroid doses 0.30–1.46 µSv, Schindler 2025), and 0.55 T low-field MRI is a non-ionizing alternative for selected pediatric indications (Willershausen 2025 prospective n=16).
 
 Clinical bottom line: ALARA is a two-step decision — first choose the lowest-sufficient modality (descending the hierarchy saves more dose than any single lever), then tighten the four levers; pediatric CBCT accounts for 70% of collective dental radiation dose (Hedesiu 2018) so justification carries highest impact there; a complete orthodontic radiographic course approximates only 5–10 days of background (Stervik 2024) — contextualizable but not dismissible.
 
@@ -68,7 +68,7 @@ Clinical bottom line: ALARA is a two-step decision — first choose the lowest-s
 
 27편 종합: 환자 선량은 고정된 modality 위계(구내 ~1.3 ≪ 파노라마 ~18 ≪ CBCT ~121 µSv; 87기종 범위 3~500 µSv, Fontenele 2025) + 네 조절 레버 — FOV/collimation(최대 레버: 직사각조준 FMS 선량 ~91% 저감, Ludlow 2008 기준 표), kVp/mAs(고관전압 저선량 CBCT ~6배↓, Charuakkra 2023), 복셀 크기(작은 복셀+저mAs가 화질 유지; 복셀 키워 선량 줄이기는 역효과, Oenning 2019), 파노라마 빔높이(파노라마 선량 최대 결정인자, Lee 2019 MC).
 
-직업 안전: 차폐 촬영실에서 술자 선량 무시 가능(Kim 2016: 평균 0.18 mSv/년, 한도의 <1%); 구조적 차폐 없으면 ~30배↑(Kabier 2025 이라크 TLD: 5.6 mSv/년); 두 패러다임 전환 — 접촉 차폐(생식선·갑상선) 중단 권고(Benavides 2023; 갑상선 등가선량 0.30~1.46 µSv, Schindler 2025), 0.55 T 저자장 MRI가 소아 선택 적응증의 비전리 대안(Willershausen 2025 전향적 n=16).
+직업 안전: 차폐 촬영실에서 술자 선량 무시 가능(Kim 2016: 평균 0.18 mSv/년, 한도의 <1%); 이라크 개방형 진료실은 5.6 mSv/년(Kabier 2025, 납복 바깥 TLD)이었으나 다른 연구 간 비교라 차폐 효과의 크기는 알 수 없음; 두 패러다임 전환 — 접촉 차폐(생식선·갑상선) 중단 권고(Benavides 2023; 갑상선 등가선량 0.30~1.46 µSv, Schindler 2025), 0.55 T 저자장 MRI가 소아 선택 적응증의 비전리 대안(Willershausen 2025 전향적 n=16).
 
 임상 결론: ALARA는 2단 결정 — 먼저 가능한 가장 낮은 modality 선택(가장 큰 선량 절감), 다음 4개 레버 조임; 소아 CBCT가 치과 집단선량의 70%(Hedesiu 2018); 교정 전체 방사선 검사 과정은 배경 5~10일분(Stervik 2024) — 맥락화 가능하나 무시 불가.
 
@@ -139,11 +139,11 @@ willershausen (2025, 전향적 n=16, Invest Radiol): 무피폭 **0.55 T 저자�
 
 - **물리 기준선** — gijbels (2005): 5종 디지털 파노라마 팬텀 실험에서 1 m 거리 산란선량 ≤0.60 µGy/촬영(환자선량 대비 3桁 낮음). 연 500회 고부하 가정 시 술자 갑상선 5~15 µSv, 생식선 5~40 µSv — 공중선량한도(1 mSv/y)에도 못 미친다. 기기간 최대 10배 차이 → 장비 선택도 직업피폭에 영향. [확인 — phantom]
 - **실측 검증(차폐 촬영실)** — kim (2016): 한국 치과의사 658명 국가선량레지스트리 연계, 연평균 유효선량 남 0.18 mSv·여 0.13 mSv = 직업한도(20 mSv/y)의 **<1%**. 파노라마가 가장 빈번한 방사선 시술. gijbels의 phantom 예측을 실제 코호트가 뒷받침. [확인 — cross-sectional + registry]
-- **차폐 부재의 대가** — kabier (2025): 이라크 개방형 클리닉(차폐 촬영실 없음) TLD-200 실측, 납복(lead apron) 위 흉부 치과의사 5.623 mSv/y·조무사 5.279 mSv/y — 한국 대비 **~30배↑**(여전히 20 mSv/y 한도 내). 즉 직업피폭의 단일 최대 결정인자는 PPE가 아니라 **차폐 촬영실의 유무**. 일반병원 치과가 환자 처리량 때문에 단독 클리닉보다 高피폭. [확인 — prospective TLD]
+- **개방형 진료실의 선량** — kabier (2025): 이라크 개방형 클리닉(차폐 촬영실 없음) TLD-200 실측, 납복(lead apron) 위 흉부 치과의사 5.623 mSv/y·조무사 5.279 mSv/y — 평균은 20 mSv/y 한도 아래. 한국 수치(0.18 mSv/y)보다 높지만 차폐 유무를 직접 비교한 연구가 아니고 선량계도 납복 바깥이라, 차폐나 납복의 효과 크기는 알 수 없다. 일반병원 치과가 환자 처리량 때문에 단독 클리닉보다 高피폭. [확인 — prospective TLD]
 - **휴대형(handheld)도 안전** — rottke (2018): 휴대형 구내 X-ray(Aribex NOMAD Pro 2) RANDO 팬텀 실험, 초점 수직면 뒤(술자 위치)에서 산란선 미검출, 관리구역(4000회 모의노출 평균 16.7 cm)이 유럽·국제 기준보다 훨씬 작음 → 제조사 지침 준수 시 술자 위험 증가 없음(내장 backscatter shield 기여). [확인 — phantom]
 
 > [!note] 술자 안전 함의
-> 환자 차폐 중단(benavides 2023)과 직업피폭 데이터는 같은 결론으로 수렴 — 절대선량이 워낙 낮아 추가 차폐의 한계효용이 작다. 단 술자 측에서 흔들리는 변수는 **거리(≥1 m)·차폐 촬영실**이지 납복 그 자체가 아니다(kabier의 5.6 mSv도 납복 위 측정값). 핵심 실무 = 촬영 중 ≥1 m 후퇴 + 차폐 구조 확보.
+> 환자 차폐 중단(benavides 2023)과 직업피폭 데이터는 같은 결론으로 수렴 — 절대선량이 워낙 낮아 추가 차폐의 한계효용이 작다. 단 술자 측에서 흔들리는 변수는 **거리(≥1 m)·차폐 촬영실**이다. kabier의 5.6 mSv는 납복 바깥 값이라 납복의 효과를 판단하는 근거가 되지 않는다. 핵심 실무 = 촬영 중 ≥1 m 후퇴 + 차폐 구조 확보.
 
 ## 분기 — 정당화(Justification) + 누적 위험
 
@@ -163,7 +163,7 @@ willershausen (2025, 전향적 n=16, Invest Radiol): 무피폭 **0.55 T 저자�
 2. **3D가 필요한가?** → 적응증 정당화(jacobs 2018, fontenele 2025 전공별 차트). FOV는 진단과제에 맞춰 최소화(ozaki, khafaji).
 3. **노출 파라미터·조사야:** 직사각조준 표준화(ludlow 2008, johnson 2020 — FMS 34.9~54 µSv), 고관전압 + 저mAs, 복셀은 진단 한도 내 유지(charuakkra, oenning). 소아는 ALADAIP + 짧은 빔높이(oenning, lee 2019, hidalgo-rivas).
 4. **차폐:** 구내·파노라마·CBCT 갑상선 칼라 루틴 미사용(benavides, schindler, johnson 2020 — 직사각조준 > 갑상선 차폐) — 국내 규정 확인 단서.
-5. **술자·조무사 안전:** 촬영 중 ≥1 m 후퇴 + 차폐 촬영실 확보(gijbels 2005, kim 2016 0.18 mSv/y; kabier 2025 차폐 부재 시 30배↑; rottke 2018 휴대형도 지침 준수 시 안전).
+5. **술자·조무사 안전:** 촬영 중 ≥1 m 후퇴 + 차폐 촬영실 확보(gijbels 2005, kim 2016 0.18 mSv/y; kabier 2025 개방형 진료실 5.6 mSv/y; rottke 2018 휴대형도 지침 준수 시 안전).
 6. **반복촬영 소아·교정:** 0.55 T MRI 비전리 대안 검토(willershausen).
 
 ## 미해결·검증 필요
@@ -200,7 +200,7 @@ willershausen (2025, 전향적 n=16, Invest Radiol): 무피폭 **0.55 T 저자�
 직업피폭·술자 안전 군:
 - [[radiology/gijbels-2005-dosimetry-digital-panoramic-occupational-exposure]] — 파노라마 1 m 산란 ≤0.60 µGy/촬영
 - [[radiology/kim-2016-occupational-radiation-procedures-doses-korean-dentists]] — 한국 치과의사 0.18 mSv/y (차폐 촬영실)
-- [[radiology/kabier-2025-xray-radiation-exposure-open-dental-clinics-tld]] — 개방형 클리닉 5.6 mSv/y (차폐 부재 30배↑)
+- [[radiology/kabier-2025-xray-radiation-exposure-open-dental-clinics-tld]] — 개방형 클리닉 5.6 mSv/y (납복 바깥 측정, 연구 간 비교 주의)
 - [[radiology/rottke-2018-operator-safety-during-the-acquisition]] — 휴대형 구내 X-ray 술자측 산란 미검출
 
 정당화·누적 위험 군:
