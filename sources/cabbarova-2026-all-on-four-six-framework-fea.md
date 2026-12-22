@@ -19,19 +19,19 @@ text_filename: cabbarova-2026-all-on-four-six-framework-fea.txt
 
 ## Three-line Summary
 
-FEA study of mandibular All-on-Four vs All-on-Six configurations (12 models = 2 protocols × 6 framework materials: titanium, zirconia, PEEK, PEKK, Trilor, Trinia) with 150 N bilateral vertical occlusal loading on CBCT-based mandible model.
+FEA study comparing All-on-Four vs All-on-Six mandibular full-arch configurations across 6 framework materials (titanium, zirconia, PEEK, PEKK, Trilor, Trinia) with 150 N bilateral vertical loading on a CBCT-based mandible model (12 models total).
 
-All-on-Six produced more homogeneous stress distribution with lower peri-implant bone and screw stress across all materials; PEEK/PEKK frameworks transmitted highest stress to implants and bone (higher deformation = more load transfer); titanium/zirconia (high E) distributed stress most favorably; FRC materials (Trilor/Trinia) showed intermediate biomechanical performance within acceptable clinical limits.
+All-on-Six produced more homogeneous, lower stress in peri-implant bone and screws across all materials vs All-on-Four; PEEK/PEKK frameworks transmitted the highest stress to implants and bone (low elastic modulus = more deformation = more load transfer); titanium/zirconia distributed stress most favorably; FRC composites (Trilor/Trinia) showed intermediate clinically acceptable performance.
 
-All-on-Six + rigid frameworks (Ti/Zr) is the biomechanically optimal combination; PEEK/PEKK are contraindicated for full-arch frameworks due to excessive stress transfer to peri-implant bone; FRC composites (Trilor/Trinia) represent viable alternatives if rigidity constraints exist.
+All-on-Six + rigid frameworks (Ti/Zr) is the biomechanically optimal combination; PEEK/PEKK transmitted the most stress to bone and components in this model (all bone values stayed below resorption thresholds, so FEA alone does not make them contraindicated); FRC materials are viable alternatives if aesthetic or weight constraints exist; All-on-Four's distal cantilever amplifies stress concentration regardless of material.
 
 ## 세줄요약
 
-하악 All-on-4 vs All-on-6, 6가지 프레임워크 소재(Ti·Zr·PEEK·PEKK·Trilor·Trinia) FEA 비교(12모델); 양측 150 N 수직 교합력, 임플란트 직경 3.7 mm × 10 mm.
+하악 All-on-4 vs All-on-6, 6가지 프레임워크 소재 FEA 비교(12모델; 150 N 양측 수직 교합력).
 
-All-on-6가 All-on-4보다 모든 소재에서 하중 분산 우수 — 특히 원심 임플란트·캔틸레버 응력 감소; PEEK·PEKK는 낮은 탄성계수로 임플란트·골에 응력 집중 최대; Ti·Zr는 응력 분산 가장 균등; FRC(Trilor·Trinia)는 중간 — 임상적 허용 범위.
+All-on-6가 전 소재에서 하중 분산 우수 — 원심 임플란트·골·나사 응력 감소; PEEK·PEKK(낮은 탄성계수)는 임플란트·골에 응력 최대 집중; Ti·Zr는 최소 응력; FRC(Trilor·Trinia) 중간값으로 임상 허용 수준.
 
-보철 계획: All-on-6 + Ti/Zr 프레임워크 = 최적 생역학 조합; PEEK/PEKK는 풀아치 프레임워크 금기; FRC는 PEEK보다 유리하나 Ti/Zr 대비 열등; All-on-4 선택 시 강성 프레임워크 필수.
+All-on-6 + Ti/Zr = 최적 생역학 조합; PEEK/PEKK는 골·부품 전달 응력이 가장 큼(단 골 응력은 흡수 임계값 미만이며, FEA만으로 금기라 할 수 없음); FRC는 PEEK보다 우수하나 Ti/Zr 대비 열등; All-on-4 선택 시 강성 프레임워크 필수이며 캔틸레버 최소화 필수.
 
 ## 1. Document Information
 
