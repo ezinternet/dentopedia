@@ -56,7 +56,7 @@ relations:
 > - **치과 용량의 안전 여유 — 약동학 4편 추가(2026-10-28)**: 구강 내 2% lidocaine/epi 4앰플(144 mg)의 최고 혈중농도는 경증 독성 역치 6 µg/mL보다 훨씬 낮았다(Moore 2008, n=16, 유일한 치과 앰플 단위 약동학). 노인 서혜부 탈장에서 7 mg/kg 침윤의 최고 농도는 0.23–0.90 mg/L로 역치 5 mg/L의 1/5 미만이었다(Karatassas 1993, n=14). 피하 팽창 마취에서는 28 mg/kg도 역치를 넘을 위험이 1/2000 미만이었다(Klein 2016). [확인]
 > - **해석 주의**: 안전 여유는 혈관 외 주사일 때만 성립한다. 혈관 내 오주입은 이 여유를 통째로 건너뛴다(Moore 2008). Klein의 피하 저장소 약동학(Tmax 약 13시간)은 치과 주사와 다르므로 치과 최대 용량을 올리는 근거로 쓰지 않는다. [확인]
 > - **ASRA 3차 권고(Neal 2018)**: 지질 유제 기전 3가지(lipid sink, 직접 강심, post-conditioning), 지연 발현 증가, 작은 체구·근감소증이라는 새 위험 인자, 병원 밖·비마취과 발생 증가. [확인]
-> - **에피네프린의 전신 효과(Paladugu 2026, RCT n=110)**: 발치 후 수축기 혈압 +12.69%, 혈당 +14.63%, 맥박 +15.84%로 단순 lidocaine보다 모두 높았다(p<0.001). 나이가 많을수록 혈압 반응이 컸다. 고혈압·당뇨·심혈관 환자에서 모니터링 근거다. [확인]
+> - **에피네프린의 전신 효과(Paladugu 2026, RCT n=110)**: 발치 후 수축기 혈압 +12.69%, 혈당 +14.63%, 맥박 +15.84%로 단순 lidocaine보다 모두 높았다(p<0.001). 나이가 많을수록 혈압 반응이 컸다. 대상은 ASA I–II뿐이라 고혈압·당뇨·심혈관 환자 적용은 외삽이다. [확인]
 > - **핵심 임상 행동**: 체중 기반 용량 계산 필수 + ILE 킷 구비 + 전구증상 조기 인지 교육
 
 ## Three-line Summary
@@ -160,7 +160,7 @@ Standard ACLS with epinephrine fails bupivacaine cardiac arrest because epinephr
 | Population | Evidence | Key finding |
 |---|---|---|
 | Pediatric LAST (Lee 2024) | SR, 21 cases | 95.2% full recovery (case reports); 11 of 17 with known timing had ILE <10 min, 4 later than 30 min |
-| Animal models (Nendumba 2025) | 22 RCTs, n=242 | OR 0.26 (95% CI: 0.16–0.44) mortality vs control |
+| Animal models (Nendumba 2025) | 22 controlled animal comparisons, n=242 | OR 0.26 (95% CI: 0.16–0.44) mortality vs control |
 | Human LAST | Case reports/series | No powered RCT; consistent rescue success |
 | Non-LAST toxicity | Human RCTs (tramadol, clozapine, organophosphate) | RCT-level evidence |
 
