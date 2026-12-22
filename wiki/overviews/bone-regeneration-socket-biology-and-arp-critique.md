@@ -214,6 +214,12 @@ ARP 가 부족한 시나리오 — 이미 흡수된 ridge 재건 (수평 부족)
 - PRF chairside — 원심분리기 (IntraSpin · Mectron 등) + 환자 채혈 동의 필요. 한국 일부 클리닉 운영 중. 보조 효과 claim 신중.
 - Smart Dentin Grinder (자가치아입자) — 발치 동시 chairside 처리. Korea Tooth Bank 가용. ARP graft adjunct 옵션 ([[bone-regeneration-protocol-ladder]] 축 3).
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[bone-regeneration/ridge-preservation/kommuri-2025-efficacy-of-statins-in-tissue]] [sr] — systematic review of 9 animal studies: a single local statin dose raised bone markers and density in sockets, with a very small ridge-height difference. No clinical basis yet.
+
 ## Related Papers
 
 ### spine (본문 인용 — 미합성 흡수)
