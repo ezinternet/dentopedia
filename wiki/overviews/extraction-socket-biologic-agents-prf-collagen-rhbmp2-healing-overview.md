@@ -147,6 +147,14 @@ Key non-overlapping finding: the ARP critique discusses rhBMP-2 timing (immediat
 
 ---
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[bone-regeneration/monje-2026-use-of-cells-and-or]] [sr+ma] — meta-analysis of 23 RCTs: in ridge preservation biologics added 0.48 mm of width and 0.40 mm of height over scaffold alone, with rhBMP-2 the largest width effect (1.08 mm, I² = 84.6%). It confirms the rhBMP-2 signal above and shows that the average benefit is below 1 mm.
+- [[bone-regeneration/ridge-preservation/wei-2025-the-clinical-efficacy-and-safety]] [rct] — RCT (n=40) of low-dose rhBMP-2 coated on β-TCP: at 6 weeks new bone was 7.72% vs 2.96% with β-TCP alone, but natural healing reached 8.37%. Fewer rhBMP-2 patients needed augmentation at implant placement (36% vs 50% vs 89%). The coating offsets the delay caused by the scaffold rather than exceeding natural bone formation.
+- [[bone-regeneration/chou-2026-recombinant-human-bone-morphogenetic-protein]] [sr, abstract-only] — systematic review of 21 studies in paediatric craniofacial repair: rhBMP-2 was comparable with iliac crest graft for alveolar clefts and shortened surgery and hospital stay. A different indication; it does not support routine socket use.
+
 ## 6. Research Gaps
 
 1. **Long-term dimensional data for PRF**: no RCT follows PRF-treated sockets beyond 6 months for ridge dimensions; implant success in PRF sockets unstudied
