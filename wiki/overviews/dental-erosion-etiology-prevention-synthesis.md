@@ -87,6 +87,12 @@ The umbrella review [[dental-erosion/gomez-2026-anti-erosive-dentifrices-umbrell
 4. **내인성(GERD·구토) 의심 시 의과 의뢰.** 구개측(palatal) 마모 패턴은 내인성 시사 — 식이 교정만으로 불충분.
 5. **Restorative management when wear is already established/localized — fixed Dahl restorations.** Prevention (acid-frequency control, neutralization/remineralization, no brushing for 30 min post-acid) is first-line, but once localized tooth wear is established and restorative space is needed, the evidence-based option is a fixed Dahl-type restoration that re-establishes posterior occlusion via relative axial tooth movement (increasing OVD with localized supra-occlusal restorations) without removing sound tooth structure. The first SR+MA on this — Fan (2026), 11 studies, 8 low / 3 moderate RoB — found indirect restorations had significantly lower annual failure rates (0–0.7%) than direct (0–8.7%, P<.05) and that complete posterior occlusal re-establishment occurred in a pooled 86.9% of patients (low–moderate GRADE certainty), so **prefer indirect fixed Dahl restorations** for established localized wear [[occlusion/fan-2026-fixed-dahl-restorations-localized-tooth-wear-sr-ma]].
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[veneers/ferrando-cascales-2023-total-rehabilitation-adhesive-restorations-severe]] [retrospective] — case series of 8 patients (212 adhesive restorations, 60 months): 90.1% overall survival, lowest for occlusal veneers (79.1%). It shows what restoration of severe wear involves once prevention has failed.
+
 ## Gaps & Future Research
 
 - 음료·사탕 침식성의 정량 근거는 여전히 in-vitro(소·인 법랑질, 단순 산 챌린지). 불소 치약은 in situ 근거가 생겼으나(Creeth 2024, 14편) 단일 후원사·단일 프로토콜·1회 노출 대리지표 — 독립 연구비의 임상 종단 ETW 결과 RCT는 여전히 없음. 임상 진행 측정 자체도 검증된 기준값이 없음 ([[dental-erosion/murchie-2026-defining-progression-in-erosive-tooth]] — 주 논의는 epidemiology overview).
