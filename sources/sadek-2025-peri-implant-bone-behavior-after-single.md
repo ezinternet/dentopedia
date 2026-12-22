@@ -44,7 +44,7 @@ Both techniques are clinically equivalent in poor-density posterior maxilla unde
 ## 2. Key Contributions
 - First head-to-head RCT comparing single drilling technique (one drill at implant diameter after a guiding drill — no sequential widening) vs undersized drilling technique for **immediately loaded** implants in the posterior maxilla.
 - Provides a non-retracted clinical outcome dataset for the HaeNaem Co. One Drill System Kit (guiding drill 3.5 mm at 800 rpm, then a single drill at implant diameter, 800 rpm).
-- Both techniques delivered high insertion torque (≥ 35 Ncm) and primary stability (> 70 ISQ) with stable 12-month ISQ trajectories and no between-group differences on any clinical or radiographic measure.
+- Both techniques delivered high insertion torque (≥ 35 Ncm) and primary stability (> 70 ISQ) with ISQ above 70 throughout (small dip at 3 months) and no between-group differences on any clinical or radiographic measure.
 - Claims single drilling merits — avoiding excessive heat generation, mechanical damage, high frictional forces, and shortening operative time / surgical-site exposure — presented as author claims, not as measured study outcomes.
 
 ## 3. Methodology and Architecture
