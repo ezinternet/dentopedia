@@ -14,8 +14,6 @@ tags: [sinus-lift, lateral-window, msfa, autogenous-bone, bovine-bone-mineral, s
 relations:
   - type: extends
     target: del-fabbro-2025-sinus-augmentation-materials-lateral-approach
-  - type: related
-    target: qiu-2026-lt-dbbm-ht-dbbm-lateral-sinus-rct
 ---
 
 ## Three-line Summary
@@ -81,3 +79,7 @@ Multicenter split-mouth RCT (3 Dutch centers + Zurich), 50 patients, bilateral M
 - Industry funding (Straumann Group) — implants were Straumann products.
 - Split-mouth randomization at sinus level within-patient; 47/50 fully edentulous upper jaws — results may not extrapolate to single-tooth situations.
 - Harvest site (ramus vs local) confounds graft type comparison; BBM group's 25% chips came from the surgical window itself.
+
+## Related Papers
+
+- [[sinus-lift/lateral/qiu-2026-lt-dbbm-ht-dbbm-lateral-sinus-rct]]
