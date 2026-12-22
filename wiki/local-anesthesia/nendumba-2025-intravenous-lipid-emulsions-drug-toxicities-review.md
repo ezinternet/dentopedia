@@ -25,12 +25,8 @@ tags:
   - lipid-sink
   - lipid-shuttle
 relations:
-  - type: companion-to
-    target: lee-2024-lipid-emulsion-last-pediatric-systematic-review
-  - type: companion-to
+  - type: extends
     target: ciechanowicz-2012-last-lipid-emulsion-dental-review
-  - type: companion-to
-    target: bakir-2026-last-knowledge-awareness-dental-dentists
 ---
 
 ## Three-line Summary
