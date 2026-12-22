@@ -81,4 +81,4 @@ Rationale:
 ## Relation to Existing Wiki
 
 - **Hamad 2025** ([[hamad-2025-buffered-lidocaine-infiltration-extraction-rct]]): Buffered lidocaine for maxillary infiltration — both confirm maxillary infiltration is the foundational extraction technique
-- **Gülnahar 2023** ([[gulnahar-2023-articaine-lidocaine-ianb-implant-surgery-rct]]): Mandibular IANB equivalence; together these two papers confirm agent choice matters less than technique quality
+- **Gülnahar 2023** ([[gulnahar-2023-articaine-lidocaine-ianb-implant-surgery-rct]]): no pain difference between articaine and lidocaine IANB; neither paper tested technique quality
