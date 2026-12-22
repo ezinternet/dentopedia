@@ -62,6 +62,8 @@ SR+MA, PRISMA/PICOS framework; PubMed, Medline, Embase, Cochrane (1997–2020) +
 | Simple arithmetic mean (unweighted, Tables 7–8) | Direct 95.98% / Indirect 95.79% |
 | RBH decision threshold | <5 mm → lateral (direct); ≥5 mm → crestal (indirect) |
 
+**Overlap between the two arms (checked against the paper's Tables 3–6, 2026-12-22).** Two studies used both techniques: Zitzmann 1998 (20 lateral, 59 osteotome) and Molemans 2019 (7 lateral, 22 osteotome). The forest-plot tables enter each whole cohort (76/79 and 28/29) in *both* arms. The table denominators therefore add up to 418 direct and 950 indirect, not the 337 and 922 stated in the text. The pooled 96.9% and 97.0% are the paper's own figures, but the arms are not fully independent, so this is weaker support for "no difference" than a true head-to-head test.
+
 ## Related Papers
 
 - [[sinus-lift/lateral/wallace-2003-effect-maxillary-sinus-augmentation-survival]] — **extends**: formalizes Wallace's informal lateral-vs-osteotome subgroup stratification into a symmetric, hypothesis-tested two-arm comparison; see `relations:` note above for the numeric detail.
