@@ -188,6 +188,12 @@ Space-creation strategy in the worn dentition is developed separately in [[overv
 - [[occlusion/faggion-2011-evidence-restore-posterior-bounded-edentulous-grade]] — Faggion 2011, GRADE systematic review (J Dent): occlusal change after a posterior bounded edentulous space is limited (avg ≤2 mm) and the evidence is **VERY LOW** quality — tooth replacement is not automatically the mainstay of therapy (the evidence backbone for "risk-stratify, don't reflex-restore").
 - [[occlusion/greenstein-2018-need-replace-missing-second-molar]] — Greenstein et al. 2018, narrative review (Compend CE, PMID 30421938): explicitly answers the replacement question — first-molar occlusion alone provides ~90% masticatory efficiency; ~20% of unopposed teeth extrude ≥2 mm but over-eruption degree is NOT strongly related to occlusal interference; **patient preference is the primary decision driver**, not anatomic tooth loss alone. Monitoring is the default when the patient perceives no deficit.
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[orthodontics/livas-2011-extraction-maxillary-first-molars-molar-inclinations]] [retrospective] — cephalometric study of 37 patients after maxillary first-molar extraction with orthodontic treatment: second molars uprighted from 26.7° to 6.9°. It documents how adjacent molars change inclination when space is created, under active mechanics rather than spontaneous drift.
+
 ## Related Overviews
 
 - [[overviews/implant-occlusion-loading-biomechanics-overview]] — the implant/prosthesis-side occlusion lens; this page is the natural-tooth (antagonist) side of the same occlusal-stability picture.
