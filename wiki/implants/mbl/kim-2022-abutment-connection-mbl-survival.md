@@ -24,7 +24,7 @@ Retrospective 5-year cohort (374 implants, 175 patients, Gangneung-Wonju Nationa
 
 External connections showed significantly greater 1-year MBL (1.23 vs 0.72 mm, p<0.001), though this gap disappeared by year 5 (1.20 vs 1.00 mm, p=0.137); 8-year cumulative survival was not significantly different (93.3% vs 90.7%).
 
-SCRP use was independently associated with reduced MBL (p=0.027), likely via facilitated excess cement removal, providing a clinically actionable finding alongside the connection-type data.
+SCRP use was associated with less 5-year MBL in the internal-connection group only (p=0.027), likely via facilitated excess cement removal, providing a clinically actionable finding alongside the connection-type data.
 
 ## 세줄요약
 
@@ -32,17 +32,17 @@ SCRP use was independently associated with reduced MBL (p=0.027), likely via fac
 
 외부연결에서 1년 변연골흡수 (Marginal Bone Loss, MBL) 유의하게 큼(1.23 vs 0.72 mm, p<0.001)이나 5년 시점에서는 차이 소실(p=0.137); 8년 누적 생존율 93.3% vs 90.7%로 유의차 없음.
 
-나사-시멘트 혼합유지 보철 (SCRP) 사용이 MBL 감소와 독립적으로 유의하게 연관(p=0.027) — 잉여 시멘트 완전 제거의 임상 이점으로 해석.
+나사-시멘트 혼합유지 보철 (SCRP) 사용은 내부연결군에서만 5년 MBL 감소와 유의하게 연관(p=0.027) — 잉여 시멘트 완전 제거의 임상 이점으로 해석.
 
 ## Summary
 
-This single-center retrospective study at Gangneung-Wonju National University Dental Hospital compared two implant types sharing identical design and SLA surface but differing only in abutment connection: external hex (butt joint) vs internal 11° conical hex. After at least 5 years of follow-up, no statistically significant difference in cumulative survival was found (93.3% vs 90.7%). However, at 1 year, external connections showed significantly greater marginal bone loss (1.23 vs 0.72mm, p<0.001), with this difference disappearing by year 5. Multiple regression identified heavy smoking, greater implant length, and bridge prosthesis type as risk factors for MBL, while SCRP use was significantly protective against MBL (p=0.027), likely due to facilitated removal of excess cement.
+This single-center retrospective study at Gangneung-Wonju National University Dental Hospital compared two implant types sharing identical design and SLA surface but differing only in abutment connection: external hex (butt joint) vs internal 11° conical hex. After at least 5 years of follow-up, no statistically significant difference in cumulative survival was found (93.3% vs 90.7%). However, at 1 year, external connections showed significantly greater marginal bone loss (1.23 vs 0.72mm, p<0.001), with this difference disappearing by year 5. Multiple regression was run separately per group: heavy smoking was a risk factor in both; implant length >10 mm and bridge prosthesis were risk factors, and SCRP was protective (p=0.027), only in the internal-connection group, likely due to facilitated removal of excess cement.
 
 ## Key Contributions
 
 - 연결 타입만 다르고 나머지 설계가 동일한 임플란트 쌍으로 confounding 최소화 (Sola vs Luna, Shinhung)
 - 1년 MBL: 외부연결 유의하게 크나 5년에는 차이 소실 — 초기 뼈 적응 후 수렴
-- SCRP → MBL 감소 독립 연관 (p=0.027): 잉여 시멘트 완전 제거 가능의 임상 이점 확인
+- SCRP → MBL 감소 연관, 내부연결군 한정 (p=0.027): 잉여 시멘트 완전 제거 가능의 임상 이점 확인
 - 중증 흡연(≥20개비/일)이 MBL 위험인자로 재확인 (p=0.001)
 
 ## Methodology
@@ -71,7 +71,7 @@ This single-center retrospective study at Gangneung-Wonju National University De
 | 1년 | 1.23 | 0.72 | **<0.001** |
 | 5년 | 1.20 | 1.00 | 0.137 |
 
-**MBL 위험인자 (multiple regression)**
+**MBL 위험인자 (multiple regression, 내부연결군)**
 
 | 인자 | 효과 | p |
 |------|------|---|
