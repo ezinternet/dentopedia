@@ -12,6 +12,7 @@ source_papers:
   - wiki/radiology/dewake-2023-mri-occlusal-trauma-pdl.md
   - wiki/occlusion/nicolae-2025-cross-sectional-study-occlusal.md
   - wiki/occlusion/campino-2019-association-between-traumatic-occlusal-forces.md
+  - wiki/periodontics/liang-2025-cemental-tear-diagnosis-treatment-consensus.md
 tags: [overview, occlusion, periodontitis, occlusal-trauma, mri, digital-occlusal-analysis]
 ---
 
@@ -68,6 +69,12 @@ The relationship between occlusal forces and periodontitis has been a century-lo
 2. **Splinting is for comfort, not prognosis.** No survival benefit for mobile teeth (Dommisch). Set patient expectations accordingly.
 3. **Occlusal adjustment: selective, not routine.** Modest CAL benefit in mobile/premature-contact teeth on weak evidence (Dommisch); minimal PD/CAL effect in an independent SR (Campiño); reserve for the susceptible, inflamed case (Leone).
 4. **PDL widening ≠ occlusal trauma by default.** Localized widening with bone destruction → malignancy workup; generalized symmetric widening → consider systemic disease (Mortazavi). Exclude before attributing to bite.
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[periodontics/liang-2025-cemental-tear-diagnosis-treatment-consensus]] [consensus] — expert consensus on cemental tear: occlusal trauma is listed as a predisposing factor, and healing depends on the site of the fragment (coronal 60%, middle 66.7%, apical 11.1%). Consider it when an isolated deep defect appears on a tooth with occlusal overload.
 
 ## Gaps & Future Research
 - **Causation unresolved by design** — human evidence is associative; the modifier-vs-initiator question can't be settled by the available study types [미검증].
