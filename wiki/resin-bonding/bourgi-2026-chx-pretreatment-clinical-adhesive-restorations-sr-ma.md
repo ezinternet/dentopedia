@@ -12,7 +12,7 @@ tags: [chlorhexidine, chx, mmp-inhibition, hybrid-layer, dentin-bond-durability,
 evidence_level: sr+ma
 relations:
   - type: complements
-    target: breschi-2025
+    target: breschi-2025-adhesive-dentistry-evolution-review
     note: breschi-2025 covers lab/mechanistic MMP inhibition; this paper covers clinical translation
   - type: complements
     target: zhou-2025-collagen-crosslinkers-naocl-dentin-bond-strength-sr-ma
