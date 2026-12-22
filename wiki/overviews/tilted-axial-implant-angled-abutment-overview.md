@@ -16,7 +16,7 @@ tags: [implants, tilted-implant, angled-abutment, all-on-4, fea]
 > - **간극의 해소**: FEA 응력은 모두 티타늄 항복강도 (yield strength, 550 MPa) **한참 아래** (최대 ~266 MPa)에 머문다 — "더 높다"가 "실패한다"를 뜻하지 않음 (Bilgi-Ozyetim 2025).
 > - **장기 페널티(long-term)**: 다만 24편·2,637명·3~18년 SR+MA에서 경사 임플란트의 MBL이 수직보다 **유의하게 높았다 (P<.0001)** — 단기엔 동등(2014, P=.09)하나 장기엔 작은 골 페널티 존재 (Del Fabbro 2022).
 > - **숫자(numbers)**: 임플란트 생존율 93.91%, 보철 생존율 99.31% (Del Fabbro 2022); 상악(97.4%)이 하악(99.6%)보다 생존 낮음 (Del Fabbro 2014).
-> - **하중 방향이 각도보다 중요**: All-on-4 FEA에서 협설(frontal/buccolingual) 하중각이 피질골 응력 1위 기여(29.8%)로 임플란트 각도(27.0%)를 앞섰다 — 경사 줄이기보다 교합 (occlusion) 제어가 더 효과적일 수 있음 (Murat 2025).
+> - **하중 방향이 각도보다 중요**: All-on-4 FEA에서 협설(frontal/buccolingual) 하중각이 피질골 응력 1위 기여(29.8%)로 임플란트 각도(27.0%)를 앞섰다 — 두 요인의 기여가 비슷하므로 교합 (occlusion) 제어도 경사만큼 중요 (Murat 2025).
 > - **최적 각도(optimal tilt)**: 15~45° 범위에서 **15° 경사가 일관되게 최저 피질골 응력** (Murat 2025). 가능하면 최소 경사.
 > - **각도지대주(angled abutment)의 역할**: 경사·경사진 치아 위에 식립 시 보철 emergence를 교정한다. 단 각도↑ → 응력↑·피로수명 (fatigue life)↓ (Erdogdu 2024).
 > - **하중 방향 의존성(load-direction paradox)**: 고각도 맞춤 지대주는 **사선 하중**에선 응력↓(저작력 대부분이 사선이라 유리), **축방향 하중**에선 응력↑(클렌칭·이갈이 시 불리) (Chi 2024).
@@ -109,7 +109,7 @@ When the implant (or the tooth being replaced) is inclined, an **angled abutment
 | Chi 2024 | FEA + strain gauge (in-vitro) | Anterior-maxilla immediate | Customized 20–33° vs standard 15° abutment | Higher angle ↑ stress axial / ↓ stress oblique; load direction decides | load-direction dependent |
 | **Szabo 2022** | retrospective | 36 pts, 288 All-on-4 implants, 3.5 yr | Position-specific MBL: tilted vs axial | Tilted > axial MBL at ALL time points (P significant); maxilla 0.770 / mandible 0.713 mm at 3.5 yr; highest at 14DA/24DA | confirms long-term tilt MBL penalty (clinical) |
 | **Eskan 2020** | retrospective | 42 pts, 171 BLT SLA implants, up to 55 mo | Full-arch immediate loading with tilted ≤30° | Survival 97.7%; MBL 0.15 mm at 24 mo (lowest in lit.); tilted = axial MBL; NDI (3.3 mm) 0 fractures | BLT tapered + aggressive threads → low MBL even with tilt |
-| **Coskunses 2021** | prospective | 28 pts, 179 BLT implants (67 NDI 3.3 mm), 2 yr | NDI vs standard diameter in full-arch, 4 vs 6 implants | CSR 99.4%; NDI 2-yr MBL 1.02 mm > 4.1 mm (0.44 mm, P=.035); 6-implant MBL < 4-implant (P=.006) | NDI viable but higher MBL; 6 > 4 implants for bone preservation |
+| **Coskunses 2021** | prospective | 28 pts, 179 BLT implants (67 NDI 3.3 mm), 2 yr | NDI vs standard diameter in full-arch, 4 vs 6 implants | CSR 99.4%; NDI 2-yr MBL 1.02 mm > 4.1 mm (0.44 mm, P=.035); 6-implant MBL < 4-implant (P=.006) | NDI viable but higher MBL; 6-implant MBL lower than 4-implant, but confounded by jaw |
 | **Cabbarova 2026** | FEA (in-vitro) | 12 mandible models, All-on-4 vs All-on-6, 6 framework materials | Implant number × framework material | All-on-6 > All-on-4 across all materials (80–87% less framework stress); PEEK/PEKK transmit highest implant/bone stress; Ti/Zr optimal | eliminating cantilever (All-on-6) outweighs material choice |
 
 ## Clinical Decision Framework
