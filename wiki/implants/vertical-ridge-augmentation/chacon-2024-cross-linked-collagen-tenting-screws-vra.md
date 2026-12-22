@@ -82,6 +82,6 @@ Comparison reference: Sabri 2024 SR+MA (n=22 studies) Ti mesh pooled vertical ga
 
 - [[implants/vertical-ridge-augmentation/sabri-2024-titanium-mesh-bone-augmentation-sr-ma]] — Ti mesh SR+MA: VBG 3.36 mm pooled (this paper's result is higher, but different defect type)
 - [[implants/vertical-ridge-augmentation/cucchi-2017-dptfe-membrane-vs-titanium-mesh-collagen-rct]] — d-PTFE as alternative to Ti mesh (RCT, 4.2 mm VBG)
-- [[bone-regeneration/mizraji-2023-barrier-membranes-gbr-overview]] — GBR membrane selection framework (space maintenance hierarchy)
+- [[bone-regeneration/mizraji-2023-barrier-membranes-gbr-overview]] — narrative review of GBR membranes (abstract only)
 - [[bone-regeneration/wessing-2018-gbr-collagen-membranes-particulate-graft-sr-ma]] — XL collagen 30% higher exposure than native in lateral GBR
 - [[bone-regeneration/ridge-preservation/friedmann-2020-rclc-membrane-open-healing-ridge-preservation]] — RCLC open healing ridge preservation
