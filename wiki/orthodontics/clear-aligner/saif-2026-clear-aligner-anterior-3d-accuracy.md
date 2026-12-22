@@ -80,7 +80,7 @@ According to PubMed ([DOI 10.1038/s41598-026-40219-w](https://doi.org/10.1038/s4
 | Distal crown tipping | **64.85%** | Best upper |
 | Mesial rotation | 63.32% | 2nd |
 | [Other tipping] | Intermediate | — |
-| Vertical (intrusion of max central incisors) | **23.1%** | Worst overall |
+| Vertical (intrusion, upper anterior average as printed) | **23.1%** | Worst overall |
 
 **Movement-specific accuracy (lower dentition):**
 
@@ -90,7 +90,7 @@ According to PubMed ([DOI 10.1038/s41598-026-40219-w](https://doi.org/10.1038/s4
 | Labial crown tipping | 66.51% | 2nd |
 
 - **All 4 movement types**: significant predicted vs achieved differences (p<0.05)
-- **Upper arch**: maxillary central incisors showed greatest discrepancy (intrusion worst)
+- **Upper arch**: intrusion was worst (central incisor 24.5%, lateral 28.4%, canine 44.7% in Table 4). The printed average of 23.1% is lower than all three values, so it is an inconsistency in the paper
 - **Lower arch**: tipping movements more predictable than upper arch equivalents
 - **Baseline characteristics**: avg overjet 3.81 mm, avg overbite 3.85 mm, upper crowding 3.5 mm, lower crowding 3.6 mm
 
