@@ -159,14 +159,16 @@ Standard ACLS with epinephrine fails bupivacaine cardiac arrest because epinephr
 
 | Population | Evidence | Key finding |
 |---|---|---|
-| Pediatric LAST (Lee 2024) | SR, 21 cases | 95.2% full recovery; all within 30 min of onset |
+| Pediatric LAST (Lee 2024) | SR, 21 cases | 95.2% full recovery (case reports); 11 of 17 with known timing had ILE <10 min, 4 later than 30 min |
 | Animal models (Nendumba 2025) | 22 RCTs, n=242 | OR 0.26 (95% CI: 0.16–0.44) mortality vs control |
 | Human LAST | Case reports/series | No powered RCT; consistent rescue success |
 | Non-LAST toxicity | Human RCTs (tramadol, clozapine, organophosphate) | RCT-level evidence |
 
-### 2.4 ILE Efficacy by Lipophilicity
+### 2.4 Lipophilicity and Expected Lipid-Sink Partition
 
-| Agent | log P | ILE efficacy |
+The ranking below is a theoretical expectation from the lipid-sink model, not observed efficacy. In the ToxIC lipid sub-registry (n=134) log P did not predict survival (linear p=0.89, polynomial p=0.10; Nendumba 2025).
+
+| Agent | log P | Expected partition into lipid |
 |---|---|---|
 | Levobupivacaine | 3.6 | Highest |
 | Bupivacaine | 3.41 | Very high |
@@ -198,7 +200,7 @@ Standard ACLS with epinephrine fails bupivacaine cardiac arrest because epinephr
 ### 3.3 Pediatric LAST Data (Lee 2024 SR)
 
 - 21 cases (2006–2022): 43% aged <1 year; 66.7% bupivacaine
-- 95.2% full recovery with ILE within 30 min
+- 95.2% full recovery with ILE (published case reports; ILE started <10 min in 11, 10–30 min in 2, >30 min in 4, unknown in 4)
 - 1 death: bupivacaine + valproic acid-induced carnitine deficiency → amplified mitochondrial failure
 - **Critical lesson**: patients on valproic acid → screen for carnitine deficiency before bupivacaine regional block
 
@@ -265,7 +267,7 @@ The Bakır 2026 cross-sectional survey (n=369 Turkish dentists, 2025) quantified
 | ILE detailed dosing knowledge | **0.5%** |
 | Emergency response plan prepared | 3.3% |
 
-**The core paradox**: ILE achieves 95.2% recovery when available and used promptly (Lee 2024), yet only 14.1% of institutions have it available and only 0.5% of dentists know how to use it.
+**The core paradox**: 95.2% of published pediatric cases treated with ILE recovered (Lee 2024; case reports, prone to publication bias), yet only 14.1% of institutions have it available and only 0.5% of dentists know how to use it.
 
 **Translating to clinical action**:
 1. Stock 20% lipid emulsion (Intralipid) in the dental emergency kit
