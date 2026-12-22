@@ -11,13 +11,6 @@ pdf_path: /Users/oracleneo/llm-wiki/papers/salamati-2020-functional-tooth-mobili
 pdf_filename: salamati-2020-functional-tooth-mobility-young-pigs.pdf
 source_collection: external
 tags: [tooth-mobility, periodontal-ligament, mastication, alveolar-bending, pdl-pressure, ultrasonic-crystals, micro-ct, pig, in-vivo]
-relations:
-  - type: related
-    target: papadopoulou-2013-biomechanical-time-dependency-periodontal-ligament
-  - type: related
-    target: keilig-2016-in-vivo-measurements-pdl
-  - type: related
-    target: jepsen-2023-biomechanical-properties-periodontal-tissues-non-periodontitis
 ---
 
 ## Three-line Summary
