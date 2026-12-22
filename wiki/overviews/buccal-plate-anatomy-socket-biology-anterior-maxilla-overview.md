@@ -18,6 +18,7 @@ sources:
   - wiki/bone-regeneration/ridge-preservation/trombelli-2008-modeling-remodeling-human-extraction-sockets.md
   - wiki/immediate-implant/esthetic-soft-tissue/chappuis-2013-ridge-alterations-post-extraction-esthetic.md
   - wiki/immediate-implant/esthetic-soft-tissue/chappuis-2015-soft-tissue-alterations.md
+  - wiki/bone-regeneration/ridge-preservation/ulm-2022-bundle-bone-perforation-socket-healing.md
 ---
 
 ## 한국어 핵심요약
@@ -115,6 +116,12 @@ Chappuis 2015 adds a finding that is, if anything, more clinically dangerous: th
 5. **Immediate implant placement does not rescue buccal bone.** Araújo & Lindhe 2005 established this; Chappuis 2013 confirmed it clinically. The buccal bundle bone resorbs on its own biological schedule regardless of what is placed in the socket.
 
 ---
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[bone-regeneration/ridge-preservation/ulm-2022-bundle-bone-perforation-socket-healing]] [case-report] — technical note with one case: in the anterior maxilla the labial bundle bone is fused with the outer cortical plate without trabecular bone behind it, which explains why the labial wall resorbs more than the palatal wall.
 
 ## Evidence Gaps
 
