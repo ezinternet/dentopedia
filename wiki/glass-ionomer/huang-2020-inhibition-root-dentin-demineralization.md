@@ -19,15 +19,6 @@ tags:
   - theracem
   - activa
   - ceramir
-relations:
-  - type: related
-    target: glass-ionomer/glass-ionomer
-  - type: related
-    target: resin/theracem-bisco-product-reference
-  - type: related
-    target: glass-ionomer/tuygunov-2024-modified-gic-calcium-phosphate-remineralization-sr
-  - type: related
-    target: glass-ionomer/sokolowski-2018-ion-releasing-polymeric-materials-contraction-stress
 ---
 
 ## Three-line Summary
