@@ -26,7 +26,7 @@ Umbrella systematic review (11 review articles covering 31 pharmacological inter
 
 Carbamazepine (0.4–1.2 g/day) and oxcarbazepine (0.9–1.8 g/day) are first-line for classical TN; lamotrigine/baclofen are second-line; botulinum toxin A (25–75 U, ~70–100% response) and IV lidocaine fill refractory niches; microvascular decompression (MVD) is first-line surgery.
 
-TN paroxysms triggered by facial touch or chewing are frequently misidentified as odontogenic pain — recognizing the electric-shock character and absence of a dental source should prompt carbamazepine trial and neurology referral rather than irreversible dental intervention.
+TN paroxysms triggered by facial touch or chewing are frequently misidentified as odontogenic pain — recognizing the electric-shock character and absence of a dental source should prompt neurology referral rather than irreversible dental intervention (clinical inference for this wiki, not a finding of the review).
 
 ## 세줄요약
 
@@ -34,7 +34,7 @@ ICHD-3 분류(전형·이차성·특발성)에 따른 삼차신경통(TN) 치료
 
 전형 TN 1차 약물: 카르바마제핀(0.4–1.2 g/일)·옥스카르바제핀(0.9–1.8 g/일); 2차: 라모트리진·바클로펜; 난치성: 보툴리눔독소 A(25–75 U, 반응률 ~70–100%)·정맥 리도카인; 수술 1차: 미세혈관감압술(MVD).
 
-얼굴 접촉·저작 시 발생하는 TN 발작이 치성 통증으로 오인 잦음 — 전기충격성 특성과 치과적 원인 부재 확인 시 카르바마제핀 시험 투여와 신경과 의뢰가 비가역적 치과 처치보다 우선.
+얼굴 접촉·저작 시 발생하는 TN 발작이 치성 통증으로 오인 잦음 — 전기충격성 특성과 치과적 원인 부재 확인 시 비가역적 치과 처치보다 신경과 의뢰가 우선(이 위키의 임상 추론이며 리뷰의 결과는 아님).
 
 ## Summary
 
