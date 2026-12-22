@@ -12,8 +12,6 @@ tags: [DDR2, discoidin-domain-receptor, extraction-socket, bone-healing, molecul
 relations:
   - type: extends
     target: fok-2024-alveolar-socket-healing-evolving-knowledge
-  - type: related
-    target: cardaropoli-2003-bone-tissue-formation-extraction
 ---
 
 ## Three-line Summary
