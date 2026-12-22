@@ -22,7 +22,7 @@ relations:
     target: occlusion/patil-2026-masticatory-efficiency-single-implant-crown
   - type: extends
     target: prosthetic-materials/zhang-2026-zirconia-restorations-inflammatory-masticatory-function
-  - type: reinforces
+  - type: extends
     target: removable-partial-denture/liang-2015-effects-removable-dental-prostheses-masticatory
 ---
 
