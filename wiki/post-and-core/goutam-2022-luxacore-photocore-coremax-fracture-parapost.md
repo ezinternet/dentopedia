@@ -66,7 +66,7 @@ Goutam et al. (2022) evaluated fracture resistance of endodontically treated man
 | VIII ParaPost + Photo Core | 276.4 ± 68.1 |
 | IX ParaPost + Core Max II | 246.5 ± 50.2 |
 
-- Pooled FRC (II–V) 380.1 ± 72.1 vs pooled ParaPost (VI–IX) 262.8 ± 70.6; t=8.2, **P=0.01**.
+- Pooled FRC (II–V) 380.1 ± 72.1 (as printed; the four group means average 397.4 N) vs pooled ParaPost (VI–IX) 262.8 ± 70.6; t=8.2, **P=0.01**.
 - Core material type: no significant effect.
 
 ## Related Papers
