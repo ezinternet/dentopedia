@@ -23,11 +23,6 @@ tags:
   - anesthesia-success
   - SIP
   - buccal-infiltration
-relations:
-  - type: companion-to
-    target: local-anesthesia/gong-2026-articaine-lidocaine-dental-anesthesia-meta-analysis
-  - type: companion-to
-    target: local-anesthesia/panya-2025-lidocaine-mepivacaine-ianb-comparison-rct
 ---
 
 ## Three-line Summary
