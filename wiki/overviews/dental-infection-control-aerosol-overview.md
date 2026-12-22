@@ -182,6 +182,12 @@ Three new papers specifically characterize the three-way (air+water) syringe:
 
 일반 치과 임상과 다른 축이지만 위키에 보유한 근거: Zhao 2020 Cochrane (40 RCT, 5675명) — CHX 구강세척제·젤이 VAP를 예방할 가능성 높음(RR 0.67, moderate certainty); 칫솔질도 감소 가능(낮은 근거); 사망률 이점 없음. 치위생사가 ICU 구강관리 자문 시 CHX 세정이 VAP 예방 근거(moderate)를 가지는 유일한 개입임을 인지할 것.
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[dental-handpiece/senpuku-2021-effects-extraoral-suction-droplets]] [in-vivo] — field study with 3 volunteers during simulated scaling: oral suction reduced surface contamination, and adding extraoral suction reduced it further at some positions. A very small sample supporting layered suction.
+
 ## Related Papers
 
 - [[infection-control/patino-marin-2025-sterilization-disinfection-dental-practices]] — sterilization/disinfection framework, BI verification, sterile storage
