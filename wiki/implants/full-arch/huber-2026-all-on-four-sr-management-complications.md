@@ -21,12 +21,6 @@ relations:
     target: figueiredo-2025-all-on-four-overview-sr
   - type: reinforces
     target: shao-2026-all-on-four-vs-all-on-six-sr-ma
-  - type: cites_data_from
-    target: de-araujo-nobre-2025-mandibular-all-on-four-20-25yr
-  - type: cites_data_from
-    target: de-araujo-nobre-2026-maxillary-all-on-four-15-20yr
-  - type: cites_data_from
-    target: la-monaca-2022-immediate-flapless-full-arch-rehabilitation
 ---
 
 > [!summary] 한국어 핵심요약
@@ -157,3 +151,9 @@ Metal-ceramic produces lower fracture rates than metal-acrylic across comparable
 - Publication bias cannot be excluded
 - High-risk patient groups (radiotherapy, antiresorptives) excluded from most studies — limits generalizability
 - AWMF S3 cited throughout but not directly synthesized (used as contextual reference)
+
+## Related Papers
+
+- [[implants/full-arch/de-araujo-nobre-2025-mandibular-all-on-four-20-25yr]]
+- [[implants/full-arch/de-araujo-nobre-2026-maxillary-all-on-four-15-20yr]]
+- [[implants/full-arch/la-monaca-2022-immediate-flapless-full-arch-rehabilitation]]
