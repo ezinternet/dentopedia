@@ -1,0 +1,49 @@
+{
+  "overview": "abutment-emergence-profile-peri-implant-tissue-overview",
+  "date": "2026-12-23",
+  "title": "지대주 출현윤곽 — 리콜",
+  "source_wiki": [
+    "wiki/overviews/abutment-emergence-profile-peri-implant-tissue-overview.md"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "q": "전치부 임플란트에서 볼록한 출현윤곽이 오목한 윤곽보다 불리한 점은?",
+      "opts": [
+        "12개월 점막퇴축 빈도가 64.3% vs 14.3%로 높았다",
+        "생존율이 절반으로 떨어졌다",
+        "나사 풀림이 늘었다",
+        "차이가 없었다"
+      ],
+      "ans": 0,
+      "rat": "Siegenthaler 2022: 볼록 윤곽 64.3% vs 오목 14.3%, OR 12.69(95% CI 1.89–88.48). 신뢰구간이 매우 넓어 \"13배\"를 정확한 크기로 인용하지 않는다. 점막이 얇을수록 더 불안정하다.",
+      "cite": "overviews/abutment-emergence-profile-peri-implant-tissue-overview"
+    },
+    {
+      "id": "q2",
+      "q": "출현각도 ≥30°가 유의한 골소실로 이어진 조건은?(Misch 2025, 7.4년)",
+      "opts": [
+        "모든 임플란트",
+        "지르코니아 지대주일 때만",
+        "시멘트 유지일 때만",
+        "지대주 높이가 2 mm 미만일 때만"
+      ],
+      "ans": 3,
+      "rat": "짧은 지대주와 넓은 각도가 겹친 군에서 MBL이 0.48 mm 더 컸고 임플란트주위염도 많았다(OR 4.19). 지대주 높이 1 mm 증가마다 MBL 발생 odds가 37% 줄었다(OR 0.63).",
+      "cite": "overviews/abutment-emergence-profile-peri-implant-tissue-overview"
+    },
+    {
+      "id": "q3",
+      "q": "최종 지대주를 한 번에 체결하는 방식(OAOT)의 효과 크기는?",
+      "opts": [
+        "생존율을 크게 높인다",
+        "변연골 소실을 약 0.2 mm 줄이는 작은 효과이며 이질성이 크다",
+        "효과가 없다고 확정됐다",
+        "변연골 소실을 1 mm 이상 줄인다"
+      ],
+      "ans": 1,
+      "rat": "Abayov 2026(RCT 7편, 645개): MD −0.23 mm(95% CI −0.44~−0.02). 단일 RCT인 Ríos-Santos 2020은 비유의였다. 방향은 이득이지만 크기는 작다.",
+      "cite": "overviews/abutment-emergence-profile-peri-implant-tissue-overview"
+    }
+  ]
+}
