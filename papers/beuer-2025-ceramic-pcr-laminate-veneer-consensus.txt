@@ -1,46 +1,195 @@
 Title: Survival and Complication Rates of Ceramic Partial Coverage Restorations (PCRs) and Ceramic Laminate Veneers Made of Different Types of Ceramics. Consensus Statement From SSRD, SEPES, and PROSEC Conference on Minimally Invasive Restorations
-Authors: Beuer F, Pieralli S, Spitznagel F, Knezović Zlatarić D, Bleiel H, Gierthmühlen P, Schnutenhaus S, Strub J, Rutten L, Rutten P, Jäggi M, Yilmaz B, Reuss JM, Mallat-Callis E, Jiménez J, Martinez-de-Fuentes R, Ortiz MA, Gómez-Polo M, Klein P.
-Journal: Journal of Esthetic and Restorative Dentistry 2025;37(3):664-668
-PMID: 40245384
-PMCID: PMC12076099
-DOI: 10.1111/jerd.13418
-Source: PubMed Central full text (get_full_text_article)
+ID[pmid]: 40245384
+ID[pmc]: PMC12076099
+ID[doi]: 10.1111/jerd.13418
+License: licenses/by/
+Source: PubMed Central full text (JATS body, tables kept; references omitted)
 
-ABSTRACT
+## ABSTRACT
 
-Objectives: This consensus paper aims to provide evidence-based insights into the survival and complication rates of ceramic partial coverage restorations (PCRs) and ceramic laminate veneers, focusing on various ceramic materials, including feldspathic ceramics, leucite-reinforced glass ceramics (LRGC), lithium disilicate ceramics (LDS), and resin matrix ceramics (RMC).
+## ABSTRACT
 
-Material and Methods: A systematic screening of the literature identified 35 publications, which were critically reviewed based on PRISMA guidelines, resulting in two systematic reviews. Consensus statements were formulated from the findings of these reviews, addressing key clinical and material-specific considerations. These statements were subsequently refined and finalized through expert discussion, ensuring alignment with the current evidence base and clinical applicability.
+## Objectives
+This consensus paper aims to provide evidence‐based insights into the survival and complication rates of ceramic partial coverage restorations (PCRs) and ceramic laminate veneers, focusing on various ceramic materials, including feldspathic ceramics, leucite‐reinforced glass ceramics (LRGC), lithium disilicate ceramics (LDS), and resin matrix ceramics (RMC).
 
-Results: PCRs demonstrated high short-term survival rates, with 93.7% for LDS and 89.3% for RMC. LDS showed slightly better performance in terms of retention and fracture resistance. Ceramic laminate veneers exhibited excellent long-term survival rates across all materials, with feldspathic veneers at 96.13%, LRGC at 93.7%, and LDS at 96.81%. LDS ceramic veneers showed a significantly lower complication rate compared to feldspathic and LRGC veneers.
+## Material and Methods
+A systematic screening of the literature identified 35 publications, which were critically reviewed based on PRISMA guidelines, resulting in two systematic reviews. Consensus statements were formulated from the findings of these reviews, addressing key clinical and material‐specific considerations. These statements were subsequently refined and finalized through expert discussion, ensuring alignment with the current evidence base and clinical applicability.
 
-Conclusions: Both PCRs and ceramic laminate veneers are reliable treatment options, offering high survival rates and manageable complication profiles. Material selection and minimally invasive techniques are key to optimizing clinical outcomes. Further research is needed to implement standardized protocols for preparation, adhesive techniques, and long-term maintenance.
+## Results
+PCRs demonstrated high short‐term survival rates, with 93.7% for LDS and 89.3% for RMC. LDS showed slightly better performance in terms of retention and fracture resistance. Ceramic laminate veneers exhibited excellent long‐term survival rates across all materials, with feldspathic veneers at 96.13%, LRGC at 93.7%, and LDS at 96.81%. LDS ceramic veneers showed a significantly lower complication rate compared to feldspathic and LRGC veneers.
 
-FULL TEXT
+## Conclusions
+Both PCRs and ceramic laminate veneers are reliable treatment options, offering high survival rates and manageable complication profiles. Material selection and minimally invasive techniques are key to optimizing clinical outcomes. Further research is needed to implement standardized protocols for preparation, adhesive techniques, and long‐term maintenance.
 
-1. Introduction
-Advancements in adhesive dentistry and ceramic materials have redefined restorative dental practices. Ceramic partial coverage restorations (PCRs) and laminate veneers have emerged as key solutions for addressing both esthetic and functional challenges, grounded in minimally invasive principles that prioritize tooth preservation. Group 1 of the Joint SSRD, SEPES, and PROSEC Consensus Conference provided clinical statements and recommendations for PCRs and laminate veneers. Two systematic reviews were prepared and reviewed by Working Group 1: (1) performance of PCRs for posterior teeth (onlays, occlusal veneers, partial crowns; materials LDS and RMC), and (2) survival/complication rates of ceramic laminate veneers (feldspathic, LRGC, LDS, zirconia) for anterior teeth.
+## Introduction
+Advancements in adhesive dentistry and ceramic materials have redefined restorative dental practices, providing clinicians’ innovative approaches to manage complex cases. Ceramic partial coverage restorations (PCRs) and laminate veneers have emerged as key solutions for addressing both esthetic and functional challenges. These restorations, grounded in minimally invasive principles, prioritize tooth preservation while meeting patients' expectations for durability and esthetics. However, their success relies on a comprehensive understanding of the clinical performance of various ceramic materials and the implementation of evidence‐based protocols.
+Recognizing the significance of these considerations, Group 1 of the Joint SSRD, SEPES, and PROSEC Consensus Conference provided clinical statements and recommendations for PCRs and laminate veneers.
+Prior to the Consensus Conference, two systematic reviews were prepared and reviewed by Working Group 1. The first review [1] examined the performance of PCRs for posterior teeth. These restorations, including onlays, occlusal veneers, and partial crowns, offer a minimally invasive alternative to full crowns, preserving as much of the natural tooth structure as possible. Materials such as lithium disilicate (LDS) and resin matrix ceramics (RMC) were analyzed, focusing on their survival rates, mechanical resistance, and susceptibility to technical or biological complications. PCRs play a pivotal role in restorative dentistry, especially for patients with extended posterior defects or compromised occlusal stability.
+The second review [2] investigated the survival and complication rates of ceramic laminate veneers, focusing on materials, including feldspathic ceramics, leucite‐reinforced glass ceramics (LRGC), LDS, and zirconia. These veneers, applied for anterior teeth, combine excellent esthetic outcomes with the benefits of minimally invasive preparation techniques. Despite their advantages, challenges such as debonding, marginal discoloration, and fracture risks highlight the need for a comprehensive understanding of material‐specific behavior and long‐term outcomes.
+Based on the data and meta‐analyses of these systematic reviews and thorough discussions among the participants of Group 1 and the Consensus Conference plenary, clinical recommendations were carefully formulated, providing guidance on material selection, preparation design, and long‐term maintenance strategies. Additionally, the paper identifies areas with limited evidence, emphasizing the need for further research to refine clinical protocols and enhance patient outcomes. Ultimately, this work aims to support clinicians in achieving predictable and durable results while advancing the field of adhesive and restorative dentistry.
 
-2. Systematic Review Paper 1 — Survival and Complications of Partial Coverage Restorations on Posterior Teeth (SR+MA)
-2.2 Major Findings: PCRs of LDS and RMC showed similar (not significantly different) survival rates after 3 years: 93.7% (LDS) and 89.3% (RMC).
-2.3 Answered: LDS and RMC similar in failures per 100 restoration-years (LDS 2.13; RMC 3.69), chipping (LDS 1.89; RMC 2.29), loss of retention (LDS 0.98; RMC 2.76), endodontic complications (LDS 0.53; RMC 0.92), bulk fractures (LDS 1.07; RMC 0.32). Based on 1–3y follow-up, 252 restorations (4 RCTs); loss of retention on 2–3y, 212 restorations (3 RCTs).
-2.4 Unanswered: few original studies except LDS, RMC, LRGC; little long-term data.
-2.5 Clinical Recommendations: PCRs from RMC, LDS, LRGC are a reliable option (short to mid-term, ~7 years). Clinicians must control multiple risk factors that drive variability in survival.
-2.7 Consensus Statements: all materials (LDS, RMC, LRGC) appropriate for posterior PCRs mid-term; prioritize tooth preservation over restoration durability (transfer risk to prosthetic restoration); focus on longevity of the tooth; consider repairability/maintenance before replacement.
+## Systematic Review Paper 1
 
-3. Systematic Review Paper 2 — Survival and Complication Rates of Feldspathic, Leucite-Reinforced, Lithium Disilicate and Zirconia Ceramic Laminate Veneers (SR+MA; = Klein et al. 2024)
-3.2 Major Findings: ceramic laminate veneers high survival across intervals (2.6Y 97.76%; 5.0Y 97.12%; 10.4Y 96.05%). LDS significantly better than feldspathic (p=0.044) and LRGC (p=0.033) for technical + biological complications. No significant difference for esthetic complications between materials at long-term (feldspathic vs LRGC p=0.972; feldspathic vs LDS p=0.117; LRGC vs LDS p=0.087).
-3.3 Answered: feldspathic, LRGC, LDS laminate veneers reliable with favorable long-term results; complications arise over time affecting longevity of the veneer-tooth complex.
-3.4 Unanswered: no clear preferable fabrication method (conventional vs CAD/CAM); no definitive bonding/adhesive cementation protocol; indication, preparation design/extension, prep vs non-prep, amount of tooth removal unknown; mid/long-term zirconia performance uncertain; limited info on thickness and monolithic vs veneered design.
-3.5 Clinical Recommendations:
-- Feldspathic, LRGC, LDS laminate veneers reveal high long-term survival and can be recommended.
-- Veneers should ideally be bonded to enamel; bonding to larger areas of dentin and/or existing restorations is more likely to cause complications over time.
-- Determine in advance whether preparation is required; if needed, flat incisal overlapping (butt-joint) may be preferred — lower failure rates than non-overlapping or palatal chamfer.
-3.6 Future research: evaluate indication criteria; RCTs on workflows (analog/digital), materials, adhesive protocols as restoration-tooth-complex; split-mouth designs, larger samples, longer follow-up; zirconia veneer potential; preparation design/thickness/extension; monolithic vs layered; PROMs and clinician-reported outcomes; FDI-criteria monitoring.
-3.7 Consensus Statements:
-- All included materials (feldspathic porcelain, LRGC, LDS) appropriate for laminate veneers.
-- Indication should be made under strict ethical considerations of preserving sound tooth structure; least-invasive options considered first.
-- A comprehensive understanding — diagnostic to preparation to precise adhesive cementation — is essential for long-term success.
-- Clinicians should recommend protective measures to enhance veneer longevity.
+## Manuscript Title
+Survival and Complications of Partial Coverage Restorations on Posterior Teeth—A Systematic Review and Meta‐Analysis.
 
-Conflicts of Interest: The authors declare no conflicts of interest.
+## Major Findings of the Review
+
+## Major Findings of the Review 1
+PCRs and RMC showed similar (not significantly different) survival rates after 3 years of clinical service time: 93.7% and 89.3%, respectively.
+
+## Major Answered Questions
+
+## Major Answered Question 1
+LDS and RMC showed similar results in terms of failures per 100 restoration‐years (2.13 for LDS; 3.69 for RMC), chipping (1.89 for LDS; 2.29 for RMC), loss of retention (0.98 for LDS; 2.76 for RMC), endodontic complications (0.53 for LDS; 0.92 for RMC), and bulk fractures (1.07 for LDS; 0.32 for RMC). The analysis is based on a follow‐up period of 1 to 3 years, 252 restorations (4 RCTs), except for loss of retention, which is based on 2 to 3 years, 212 restorations (3 RCTs).
+
+## Major Unanswered Questions
+
+## Major Unanswered Question 1
+There are few studies referred to the original research except for: LDS, RMC, and LRGC.
+
+## Major Unanswered Question 2
+There is little long‐term data in the original research on survival rates of LDS, RMC, and LRGC included in the meta‐analysis.
+
+## Clinical Recommendations
+
+## Clinical Recommendation 1
+Based on the RCTs of the meta‐analysis and clinical data from RCTs included in the systematic review, PCRs from RMC, LDS, and LRGC can be considered a reliable option (short to mid‐term [7 years]).
+
+## Clinical Recommendation 2
+Clinicians need to be careful about controlling multiple risk factors, which contribute to the wide variability observed in reported survival rates.
+
+## Recommendations for Future Research
+
+## Recommendations for Future Research 1
+Including the state of the tooth (restorative history of the tooth, the amount and integrity of tooth structure) before new treatment approach.
+
+## Recommendations for Future Research 2
+Monitoring of the integrity of the restoration‐tooth‐complex and the opposing dentition.
+
+## Recommendations for Future Research 3
+Incorporating promising new materials and approaches that have advanced beyond in vitro testing.
+
+## Recommendations for Future Research 4
+Identifying a standardized adhesive approach for each material.
+
+## Recommendations for Future Research 5
+RCTs including the use of split‐mouth designs and larger sample sizes with longer follow‐ups.
+
+## Recommendations for Future Research 6
+Standardized assessment methods across clinical outcomes.
+
+## Consensus Statement
+
+## Consensus Statement 1
+Based on the data, all included materials (LDS, RMC, and LRGC) seemed to be appropriate treatment options for PCRs in the posterior region in the mid‐term.
+
+## Consensus Statement 2
+Emphasizing tooth preservation over restoration durability, minimally invasive techniques should be prioritized, transferring potential risks from the remaining tooth structure to the prosthetic restoration.
+
+## Consensus Statement 3
+Focus should be on the longevity of the tooth.
+
+## Consensus Statement 4
+Repairability and the maintenance of the restoration should be considered prior to replacement.
+
+## Systematic Review Paper 2
+
+## Manuscript Title
+Survival and Complication Rates of Feldspathic, Leucite‐Reinforced, Lithium Disilicate and Zirconia Ceramic Laminate Veneers: A Systematic Review and Meta‐Analysis.
+
+## Major Findings of the Review
+
+## Major Findings of the Review 1
+Ceramic laminate veneers showed high survival rates across all time intervals (2.6Y: 97.76%; 5.0Y: 97.12%, 10.4Y: 96.05%). The long‐term evaluation of different ceramic materials yielded: Feldspathic porcelain: 96.13%.Leucite‐reinforced glass ceramics (LRGC): 93.7%.Lithium disilicate (LDS): 96.81%.
+
+## Major Findings of the Review 2
+LDS showed significantly better results compared to feldspathic (p = 0.044) and LRGC for laminate veneers (p = 0.033) in terms of technical and biological complications.
+
+## Major Findings of the Review 3
+No significant difference was found for pooled esthetic complications between different ceramic materials at long‐term follow‐up (feldspathic vs. LRGC p = 0.972, feldspathic vs. LDS p = 0.117 and LRGC vs. LDS p = 0.087).
+
+## Major Answered Questions
+
+## Major Answered Question 1
+Ceramic laminate veneers fabricated from feldspathic, LRGC, and LDS are a reliable treatment option with favorable long‐term results for the restorations.
+
+## Major Ans26wered Question 2
+Complications arise over time and affect the longevity of ceramic laminate veneer‐tooth complex.
+
+## Major Unanswered Questions
+
+## Major Unanswered Question 1
+No clear statement about the preferable fabrication method of the ceramic laminate veneer can be made (conventional vs. CAD/CAM).
+
+## Major Unanswered Question 2
+There is no definitive guidance on the bonding protocol and adhesive cementation.
+
+## Major Unanswered Question 3
+The indication of ceramic laminate veneers, the preparation design (extension), the necessity (prep vs. non‐prep), and the amount of tooth structure removal are unknown.
+
+## Major Unanswered Question 4
+The mid‐ and long‐term performance of zirconia laminate veneers remains uncertain.
+
+## Major Unanswered Question 5
+Limited information is given about the thickness and design (monolithic vs. veneered) of the ceramic laminate veneers.
+
+## Clinical Recommendations
+
+## Clinical Recommendation 1
+Feldspathic, LRGC, and LDS laminate veneers with different clinical and laboratory protocols reveal high long‐term survival rates and can be recommended.
+
+## Clinical Recommendation 2
+Ceramic laminate veneers should ideally be bonded to enamel, since bonding to larger areas of dentin and/or existing restorations seem to be more likely to cause complications over time.
+
+## Clinical Recommendation 3
+Clinicians should determine in advance whether a preparation is required and if needed, flat incisal overlapping (butt‐joint), might be preferred, as it showed lower failure rates for the restorations compared to non‐overlapping or palatal chamfer.
+
+## Recommendations for Future Research
+
+## Recommendations for Future Research 1
+Encourage a thorough evaluation of the indication criteria for veneers.
+
+## Recommendations for Future Research 2
+Need of RCTs on different workflows (analog and digital), materials, and adhesive protocols (material tooth substrate combination) evaluated as a restoration‐tooth‐complex.
+
+## Recommendations for Future Research 3
+RCTs including the use of split‐mouth designs and larger sample sizes with longer follow‐ups.
+
+## Recommendations for Future Research 4
+Exploration of the potential of different zirconia materials for laminate veneers.
+
+## Recommendations for Future Research 5
+Assessment of preparation design, thickness, and extension of ceramic laminate veneers.
+
+## Recommendations for Future Research 6
+Evaluation of monolithic versus layered laminate veneers.
+
+## Recommendations for Future Research 7
+Analysis of patient‐reported outcome measurements (patient‐reported outcome measures, e.g., dental impact on daily living) and development of clinician‐reported outcome criteria.
+
+## Recommendations for Future Research 8
+Monitoring of the restorations to detect any kind of changes over time and application of existing scores (FDI‐criteria).
+
+## Consensus Statement
+
+## Consensus Statement 1
+Based on the data, all included materials (feldspathic porcelain, LRGC, and LDS) seemed to be appropriate options for laminate veneers.
+
+## Consensus Statement 2
+The indication of veneers should be made under strict ethical considerations of preserving sound tooth structure and least‐invasive treatment options should be considered first.
+
+## Consensus Statement 3
+A comprehensive understanding—from diagnostic to preparation to precise adhesive cementation—is essential for the successful, long‐term outcomes of ceramic laminate veneers.
+
+## Consensus Statement 4
+To enhance the longevity of ceramic laminate veneers, clinicians should recommend the following protective measures: Regular recall appointments.Occlusal splints (in patients with parafunctional habits).
+
+## Conflicts of Interest
+The authors declare no conflicts of interest.
+
+## Acknowledgments
+The authors have nothing to report. Open Access funding enabled and organized by Projekt DEAL.
+
+## Data Availability Statement
+Data sharing not applicable to this article as no datasets were generated or analysed during the current study.
