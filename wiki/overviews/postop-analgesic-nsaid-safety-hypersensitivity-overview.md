@@ -86,7 +86,7 @@ Sections 6 (6-0 to 6-7) and 8 of the parent, moved verbatim from [[overviews/dru
 - 임플란트 안정성 지수 (ISQ) 증가: 4주 +1% vs +41%, 16주 +34% vs +67% (모두 미유의)
 - 변연골소실 (Marginal Bone Loss, MBL): 4주 ~55%, 16주 ~52% 더 많음 (모두 미유의)
 - 진통 효과 확인: 구제 진통제 필요율 14.3% vs 80%
-- 검정력 권고: ISQ 확정 시험엔 군당 ≥64명, MBL 기준엔 7–10명이면 충분
+- 검정력 권고: 전체 기준 ISQ 확정 시험엔 군당 163–217명, MBL 기준엔 43–57명 (7–10명은 1주 MBL 한정)
 
 → 임상 적용: ①COX-2 selective 회피(Etikala 2019), ②비선택적 Ibuprofen·Naproxen도 대규모 코호트에서 조기 실패 위험 연관(Chatzopoulos 2025) — 인과 미확정이나 **임플란트 식립 후 진통은 APAP 단독 또는 APAP + NSAID 최단기(≤48h)로 제한; 7일 초과 NSAID 연장 자제**.
 
