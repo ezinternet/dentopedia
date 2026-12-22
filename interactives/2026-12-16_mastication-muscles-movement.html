@@ -31,6 +31,7 @@ notes: |
   실제 근육색·섬유결·흰 건). 측두근을 측두와 전체 부채꼴로, 교근을 관골궁 앞쪽까지 확장. 정적 뼈는 비트맵으로 구워 성능 확보.
   '근육 색 구분' 토글로 예전 색 덧칠 가능. 운동학·활성값·근거는 v5와 동일.
   v7(2026-12-22): 그림 전면 재작도 — 해부 도감 비율(두개골·안와·턱관절·치아·근육)과 삽화풍 질감. 그림 좌표만 새로 쓰고 개구량·근육 길이 변화 수치는 기존 좌표로 계산(값 동일).
+  v8(2026-12-22): 작업측/비작업측 보기 버튼 제거 — 좌우 감소 비율이 실측이 아닌 임의값이고 혼동을 줌. 좌우 차이 근거(Sasa 2022)는 근거 목록에 유지.
 ---
 -->
 <!DOCTYPE html>
@@ -41,7 +42,7 @@ notes: |
 <title>저작근의 움직임 — 개구·폐구·저작 주기 근육 시뮬레이터</title>
 <script>
 /* llm-wiki cache-refresh */
-const PAGE_VERSION = '20261222-v7';
+const PAGE_VERSION = '20261222-v8';
 const _VK = 'mastication_muscles_movement_ver';
 const _HK = 'mastication_muscles_movement_hidden';
 try {
@@ -121,8 +122,6 @@ footer{padding:0 16px 28px}
 .ev.me{background:#dff3e2;color:#1e6b34}.ev.mo{background:#fff0d6;color:#8a5a00}.ev.an{background:#e6eefc;color:#2a4f9a}.ev.tx{background:#efe9f2;color:#6b5d72}
 .evl{margin:0;padding:0;list-style:none;font-size:14px;display:grid;gap:8px}.evl li{line-height:1.45}
 .evl b{font-weight:800}.cite{color:var(--mut);font-size:12.5px}
-.side{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:0 10px 10px;font-size:14px;color:var(--mut)}
-.side button{min-height:36px;font-size:14px;padding:0 12px}
 .warn{background:#fff7e8;border:1px solid #f1d7a6;border-radius:10px;padding:8px 10px;font-size:13.5px;margin-top:8px}
 .tg1{font:17px Jua,sans-serif;fill:#fff}.tg2{font:600 11px "Gothic A1",sans-serif;fill:#fff;opacity:.92}.lb{cursor:pointer}
 .bl{font:15px Jua,sans-serif;fill:#1d1620;paint-order:stroke;stroke:#fff;stroke-width:3px;pointer-events:none}.ld{stroke:#1d1620;stroke-width:1.6;fill:none}
@@ -193,13 +192,12 @@ footer{padding:0 16px 28px}
 <label><input type="checkbox" id="cTr" checked> 절치점 궤적</label>
 <label><input type="checkbox" id="cTb"> 교과서 모델 비교 (경첩 → 활주)</label>
 </div>
-<div class="side"><span>저작 때 보는 쪽</span><button id="sW" class="on">작업측 (씹는 쪽)</button><button id="sB">비작업측</button><span id="sNote" class="cite"></span></div>
 </section>
 <aside>
 <div class="box"><h2 id="ph2">휴지</h2><p id="desc"></p></div>
 <div class="box cards"><h2>지금 일하는 근육<span>수축하는 근육은 색이 켜지고, 늘어나는 근육은 파랗게 표시돼요. 누르면 아래에 상세 정보</span></h2><div class="cg" id="cg"></div><div id="bars" hidden></div></div>
 <div class="box" id="inf"></div>
-<div class="box"><h2>근거 반영 범위 <span class="cite" style="font:13px 'Gothic A1'">v7 · 2026-12-22</span></h2>
+<div class="box"><h2>근거 반영 범위 <span class="cite" style="font:13px 'Gothic A1'">v8 · 2026-12-22</span></h2>
 <ul class="evl">
 <li><span class="ev me">실측</span><b>개구는 처음부터 회전 + 활주</b> — 순수 경첩 단계 없음, 회전 10°마다 과두 약 5.5 mm 전진 <span class="cite">Mehl 2025 (8명), Paddenberg-Schubert 2025 실시간 MRI</span></li>
 <li><span class="ev me">실측</span><b>외측익돌근 하두는 개구 시작, 내측익돌근은 폐구 시작에 정점</b>, 서로 대부분 반대 시기 <span class="cite">Murray 2022 근내 근전도 5명 — 저작이 아니라 발화 과제</span></li>
@@ -211,7 +209,7 @@ footer{padding:0 16px 28px}
 </ul></div>
 </aside>
 </main>
-<footer><p class="note">2D 측면 모식도입니다. 익돌근과 설골상근은 하악지 안쪽(심층)에 있지만 보이도록 겹쳐 그렸습니다. 검은 화살표는 수축 중인 근육이 하악(또는 설골)을 당기는 방향입니다. 수축 순서·좌우 차이는 오른쪽 「근거 반영 범위」의 논문을 따랐지만, 활성 %와 근육 길이 변화 % 숫자는 교과서적 단순화 값입니다(근육별 실측 없음). 과두는 처음부터 회전과 전방 활주를 함께 합니다(Mehl 2025) — 「교과서 모델 비교」를 켜면 예전 설명(초기 경첩 → 활주)으로 움직입니다. 근거 배지: 실측(사람 측정)·모델(계산)·해부(사체)·교과서(위키 근거 없음).</p></footer>
+<footer><p class="note">2D 측면 모식도입니다. 익돌근과 설골상근은 하악지 안쪽(심층)에 있지만 보이도록 겹쳐 그렸습니다. 검은 화살표는 수축 중인 근육이 하악(또는 설골)을 당기는 방향입니다. 수축 순서는 오른쪽 「근거 반영 범위」의 논문을 따랐지만, 활성 %와 근육 길이 변화 % 숫자는 교과서적 단순화 값입니다(근육별 실측 없음). 과두는 처음부터 회전과 전방 활주를 함께 합니다(Mehl 2025) — 「교과서 모델 비교」를 켜면 예전 설명(초기 경첩 → 활주)으로 움직입니다. 근거 배지: 실측(사람 측정)·모델(계산)·해부(사체)·교과서(위키 근거 없음).</p></footer>
 <script>
 {
 const C0=[331,250],ANG=22*Math.PI/180,TR=[45,20],NS='http://www.w3.org/2000/svg';
@@ -220,7 +218,7 @@ const sm=(a,b,x)=>{x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x)};
 const ease=x=>x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;
 const f=n=>n.toFixed(1);
 let K={r:0,tx:0,ty:0,hy:0};
-let tb=false,side='W',colMode=false;
+let tb=false,colMode=false;
 const kin=u=>{const s=tb?sm(.25,1,u):u;return{r:u*ANG,tx:TR[0]*s,ty:TR[1]*s,hy:16*u}};
 const Mt=p=>{const x=p[0]-C0[0],y=p[1]-C0[1],c=Math.cos(K.r),s=Math.sin(K.r);return[C0[0]+K.tx+x*c-y*s,C0[1]+K.ty+x*s+y*c]};
 const Ht=p=>[p[0]-K.hy*.3,p[1]+K.hy];
@@ -470,8 +468,6 @@ $('#cLb').onchange=e=>$('#jaw').classList.toggle('nolb',!e.target.checked);
 $('#cAr').onchange=e=>{$('#arrows').style.display=e.target.checked?'':'none'};
 $('#cTr').onchange=e=>{$('#trace').style.display=e.target.checked?'':'none'};
 $('#cTb').onchange=e=>{tb=e.target.checked;trace=[]};
-const setSide=v=>{side=v;$('#sW').classList.toggle('on',v==='W');$('#sB').classList.toggle('on',v==='B');$('#sNote').textContent=v==='B'?'비작업측: 교근·측두근·내측익돌근을 낮게 표시 (방향만 실측 — 비율 수치는 논문에 없음). 설골상근은 좌우 같음':''};
-$('#sW').onclick=()=>{setSide('W');if(mode!=='chew')setMode('chew')};$('#sB').onclick=()=>{setSide('B');if(mode!=='chew')setMode('chew')};
 
 function tick(now){
  const dt=Math.min(.05,(now-last_)/1000);last_=now;const pu=u;
@@ -488,8 +484,7 @@ function tick(now){
  $('#mand').setAttribute('transform',`translate(${f(D0[0]+K.tx)},${f(D0[1]+K.ty)}) rotate(${(K.r*180/Math.PI).toFixed(2)}) translate(${-D0[0]},${-D0[1]})`);
  $('#hy').setAttribute('transform',`translate(${f(-K.hy*HX)},${f(K.hy*HY)})`);
  const P=PH[phase];
- const BAL={mas:.6,tem:.75,mpt:.75};
- MU.forEach(m=>{let tg=P.a[m.id]??.05;if(side==='B'&&mode==='chew'&&BAL[m.id]&&(phase==='power'||phase==='close'))tg*=BAL[m.id];act[m.id]+=(tg-act[m.id])*Math.min(1,dt*9);draw(m,act[m.id]);
+ MU.forEach(m=>{const tg=P.a[m.id]??.05;act[m.id]+=(tg-act[m.id])*Math.min(1,dt*9);draw(m,act[m.id]);
   const r=rows[m.id];r.s.style.width=(act[m.id]*100).toFixed(0)+'%';const ch=(len(m)/rest[m.id]-1)*100;r.e.textContent=(ch>0?'+':'')+ch.toFixed(0)+'%';
   const a=act[m.id],cd=cards[m.id],k=a>.55?'on':a>.28?'mid':ch>4?'str':'';
   cd.s.style.width=(a*100).toFixed(0)+'%';
