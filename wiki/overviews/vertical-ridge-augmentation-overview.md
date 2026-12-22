@@ -57,7 +57,7 @@ tags: [vertical-ridge-augmentation, gbr, titanium-mesh, ptfe, peek-mesh, collage
 > - **★'장력 없는 폐쇄'가 정량화됨(Zhou 2025, 돼지 하악 60술식 ex vivo)**: 수평 골증대 비함몰(uncontained) 결손에서 **대폭 판막 전진(9.20 mm)이 오히려 더 낮은 장력(0.02 N)** 을 만들고, 그 결과 치조정 이식골 변위가 유의하게 작았다(−35.66% vs 중등도 전진 −44.99%, p<0.001). 반면 **2-pin 막 고정은 어느 레벨에서도 효과가 없었다(p≥0.19)**. 함의: 이식골을 지키는 수정 가능 인자는 **고정핀을 더 박는 것이 아니라 무장력이 될 만큼 충분히 전진시키는 것**이다 — 위 '장력 없는 폐쇄' 레버에 수치 근거가 붙었다. 단 ex vivo·치유기간 없음·수평 증대 모델. [확인]
 > - **판막 축의 방향성이 세 논문에서 일치**: 사전 연조직 확장으로 열개 0/10(Kaner 2017), 골막이완절개(PRI) 없는 개방치유가 열개 8.3% vs PRI군 41.7–50%(Wang 2025), 그리고 무장력 전진이 이식골 보존(Zhou 2025) — **공격적 PRI로 억지로 덮는 전략에서 멀어지는 방향**. 인체 RCT는 여전히 없다. [미검증(종합 해석)]
 > - **collagen membrane 부가는 여전히 효용 논쟁**: mesh 위 CM은 SR에선 골증대·합병증 차이 없음(Yousefi-Koma 2025), RCT에선 수치상 유리하나 비열등성 입증 실패(Cucchi 2021 CAD/CAM ± CM, 합병증 33→13%·재생 74.3→82.3% 모두 numerically favor membrane이나 inconclusive); Urban 2025은 연조직 침투 차단 기전 이점. 결정적이지 않음. [미검증]
-> - **장기(>5y) 데이터 확보**: Wurtz 2026 5년 추적 — CAD/CAM Ti-mesh ≈ tenting screw+흡수성막, 골획득 동등·수술시간 단축(62.4 vs 72.7분)·임플란트 생존 100% → 기존 "Ti-mesh 장기 데이터 부족" 갭 부분 해소. [확인]
+> - **장기(>5y) 데이터 확보**: Wurtz 2026 5년 추적 — CAD/CAM Ti-mesh ≈ tenting screw+흡수성막, 골획득 유의차 없음·수술시간 단축(62.4 vs 72.7분)·임플란트 생존 100% → 기존 "Ti-mesh 장기 데이터 부족" 갭 부분 해소. [확인]
 > - **PEEK mesh 대안(Alshikh 2026 RCT, 수평 위주)**: Ti 대비 절대 골부피↑(499 vs 371 mm³)지만 이식골 손실도↑, 비례흡수·노출(7.1 vs 14.3%, NS) 유사 — 수직 우위 근거는 아직 부족. [미검증]
 > - **임상 결정 ladder**: ⓪증대 자체가 필요한지 먼저 — 가능하면 짧은 임플란트(Merli 2018) ①동등 적응증이면 PBL 낮은 GBR/SBB 우선, Inlay·골신장술은 한정 ②차폐재는 CAD/CAM Ti-mesh 1차(근거는 핸들링·윤곽·계획이지 노출 감소가 아님), 최대 재생률 필요 시 Ti-PTFE, 단순·핸들링 우선이면 d-PTFE ③collagen membrane은 큰 결손에 선택적 ④큰 수직 결손은 사전 연조직 확장(Soft Tissue Expansion, STE)·장력 없는 폐쇄가 핵심 ⑤상악동 동시 VRA는 지연식립(Kang 2019, 생존 81.8%). [확인]
 > - **환자 설명용 수치**: Ti-mesh 노출은 **대략 4명 중 1명**(24.7%)이고, 노출되면 얻을 골의 **약 1/3을 잃는다**(RoM 0.65) — 다만 노출 부위에도 대개 임플란트 식립은 가능했고 생존 90–100%·성공 85–100%였다(Ng 2025). [확인]
@@ -96,7 +96,7 @@ The central clinical principle: VRA failure is driven by barrier exposure/dehisc
    **저빈도·고손실 구조가 예방을 지배 전략으로 만든다.** 수직 GBR 전체 치유합병증 자체는 부위 11.0%(95% CI 7.0–15.6)·환자 10.8%로 드물고, 동시 vs 지연 식립이나 재생 기기 종류로 유의하게 달라지지 않았다(Tay 2022). 그러나 발생 시 손실이 35%이므로 "드무니 감수한다"가 아니라 "드물지만 비싸니 막는다"가 옳은 추론이다. 또한 Ti-mesh 노출률(16–35%)은 다른 차폐 방식의 수직 증대 합병증(11–17%)보다 높아 **메시는 상대적으로 술기민감한 선택지**다(Ng 2025). 노출 저감 레버는 미세천공·순수 자가골·장력 없는 폐쇄로 추정되나, **SR 수준에서는 아직 확인되지 않았다** — Ragucci·Ng 모두 맞춤화의 노출 저감을 유의하게 잡아내지 못했다. [확인]/[미검증]
 5. **열개 예방의 결정 변수는 연조직 — 사전 연조직 확장(STE) 또는 골막이완절개(PRI) 없는 개방치유가 동물모델에서 열개를 0~8%로 감소** — Kaner 2017, Wang 2025 (animal). [확인]
 
-장기성: Wurtz 2026 후향 5년 추적에서 CAD/CAM Ti-mesh가 tenting screw+흡수성막과 골획득 동등, 수술시간 단축(62.4 vs 72.7분), 임플란트 생존 100% — 기존 "CAD/CAM Ti-mesh >5y 데이터 부족" 갭을 부분 해소. PEEK mesh(Alshikh 2026 RCT, 수평 위주)는 Ti 대비 절대 골부피↑(499 vs 371 mm³)·이식골 손실↑, 노출 유사(7.1 vs 14.3%, NS)로 수직 우위 근거는 미흡.
+장기성: Wurtz 2026 후향 5년 추적에서 CAD/CAM Ti-mesh가 tenting screw+흡수성막과 골획득 유의차 없음, 수술시간 단축(62.4 vs 72.7분), 임플란트 생존 100% — 기존 "CAD/CAM Ti-mesh >5y 데이터 부족" 갭을 부분 해소. PEEK mesh(Alshikh 2026 RCT, 수평 위주)는 Ti 대비 절대 골부피↑(499 vs 371 mm³)·이식골 손실↑, 노출 유사(7.1 vs 14.3%, NS)로 수직 우위 근거는 미흡.
 
 ## Evidence Map
 
@@ -121,7 +121,7 @@ The central clinical principle: VRA failure is driven by barrier exposure/dehisc
 | [[implants/vertical-ridge-augmentation/jung-2014-preformed-titanium-mesh-peri-implant-bone-regeneration]] | prospective | 10pt/12imp | preformed 3D Ti-mesh + 자가골+FDBA: 4개월 ~80% vital bone, 노출 30%, 12개월 변연골 안정 | prospective |
 | [[implants/vertical-ridge-augmentation/keller-2026-3d-printed-titanium-mesh-autologous-bone]] | retrospective | 16 | DMLS micro-perforated Ti-mesh + 순수 자가골 → **노출 0%**; 계획 vs 실제 CBCT 골증대 통계적 동등 | retrospective |
 | [[implants/vertical-ridge-augmentation/soares-2025-3d-printed-titanium-mesh-volumetric-cbct]] | retrospective | 9 | 3D-print Ti-mesh: 수직 4.8±2.4mm·체적 0.49cm³; **노출 77.8%**, 22.2% 완전 조기노출→이식 전손실 | retrospective |
-| [[implants/vertical-ridge-augmentation/wurtz-2026-cadcam-titanium-mesh-tenting-screw-gbr]] | retrospective | 40, 5yr | CAD/CAM Ti-mesh vs tenting screw+흡수성막: 6개월 골획득 동등, 수술시간 단축(62.4 vs 72.7분), 생존 100% | retrospective |
+| [[implants/vertical-ridge-augmentation/wurtz-2026-cadcam-titanium-mesh-tenting-screw-gbr]] | retrospective | 40, 5yr | CAD/CAM Ti-mesh vs tenting screw+흡수성막: 6개월 골획득 유의차 없음, 수술시간 단축(62.4 vs 72.7분), 생존 100% | retrospective |
 | [[implants/vertical-ridge-augmentation/tay-2022-healing-complications-vertical-gbr-sr-ma]] | sr+ma | 31 publication | **노출의 대가를 정량화**: 노출 시 수직 골획득 RoM 0.65(0.47–0.91), 농양 0.62(0.45–0.85) ≈ 35% 손실; 합병증 자체는 드묾(부위 11.0%·환자 10.8%), 동시/지연·기기 종류로 유의차 없음 | 근거강함 |
 | [[implants/vertical-ridge-augmentation/ng-2025-clinical-outcomes-titanium-mesh]] | sr+ma | SR 8편 / 색인 51편 (RCT 20) | 우산형 고찰(AMSTAR 2+GRADE): 가중평균 수직 4.05·수평 3.96 mm(moderate), **노출 24.7%(16–35%, low–moderate)**, 생존 90–100%·성공 85–100%; 맞춤화가 노출을 뚜렷이 낮추지 못함; 기존 SR 대부분 품질 낮고 1차 연구 중복 | 근거강함(단 구성 SR 품질 한계) |
 | [[implants/vertical-ridge-augmentation/ragucci-2025-customized-titanium-mesh-vertical-ridge-augmentation-sr-ma]] | sr+ma | 22 study / 608 pt | CTM vs 기성 TM: **수직 동등(5.14 vs 6.24 mm, p=0.628)**, 수평 CTM 우위(6.38 vs 3.85, p=0.004), 노출 20.3 vs 30.9%(p=0.721 NS) — 맞춤화는 적합·윤곽을 사고 높이를 사지 않음; 후향 12/22로 근거 제한 | 근거강함(후향 편중) |
