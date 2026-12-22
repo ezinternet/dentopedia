@@ -42,10 +42,6 @@ relations:
     target: moustafa-ali-2018-submerged-vs-nonsubmerged-implant
   - type: refines
     target: liu-2021-clinical-radiographic-performance-one-piece
-  - type: partially_conflicts
-    target: verma-2024-comparison-bone-loss-submerged-nonsubmerged
-  - type: partially_conflicts
-    target: pirc-2026-one-piece-two-piece-implants-15year-rct
 ---
 
 ## 한국어 핵심요약
