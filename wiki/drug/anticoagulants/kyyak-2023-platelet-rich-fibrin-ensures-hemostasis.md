@@ -67,10 +67,10 @@ This split-mouth randomized trial from University Medical Center Mainz (source: 
 | Oozing events | 28 of 42 sites (67%): 24 stopped at 30 min, 2 at 1 h, 2 at 1.5 h |
 | Severe or delayed bleeding | none; nothing after 1.5 h or at day 7 |
 | PRF vs GS | no difference (all p>0.05) |
-| By drug (events) | rivaroxaban 18, apixaban 14, edoxaban 10 (p=0.15 t-test; p=0.45 KWT); both 1.5-h cases on apixaban |
+| By drug (sites, not events: the three sum to all 42) | rivaroxaban 18, apixaban 14, edoxaban 10; no difference (p=0.15 t-test; p=0.45 KWT); both 1.5-h cases on apixaban |
 | Mandible vs maxilla | 18 vs 10 events (p=0.0008 t-test; p=0.02 KWT) |
 | Posterior vs anterior | 16 vs 12 events (p=0.03 t-test; p=0.23 KWT) |
-| Time since last dose | no association (p=0.1875) |
+| Time since last dose | no association (R²=0.1875) |
 
 - Max creatinine 1.28 mg/dl; no correlation observed (not statistically tested). Both prolonged cases were >85 y.
 - Caveats: no no-agent control; sutures in both arms; 21 patients; pooled FXa inhibitors; simple extractions only. The title says single-tooth removal, but each patient contributed two extractions.
