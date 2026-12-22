@@ -19,27 +19,27 @@ relations:
 ## Three-line Summary
 
 Prospective split-mouth RCT (n=102 patients with deranged coagulation — INR 1.5–4, liver cirrhosis, thrombocytopenic purpura; 204 sockets) comparing chitosan dressing vs gauze after dental extraction without medication alteration.
-Chitosan achieved hemostasis in 83.1% of sockets within 10 min vs 18.8% for gauze; mean hemostasis times 15.10 min vs 45.20 min (p<0.001); largest chitosan dataset in a mixed coagulopathy population.
+Chitosan achieved hemostasis in 83.1% of sockets within 10 min vs 18.8% for gauze; mean hemostasis times 15.10 min vs 45.20 min; largest chitosan dataset in a mixed coagulopathy population.
 Results extend chitosan evidence to genuinely compromised hemostasis beyond antiplatelet patients; within-subject design eliminates inter-individual coagulation variability; no medication discontinuation required.
 
 ## 세줄요약
 
 응고 이상 환자(INR 1.5–4·간경변·혈소판감소 자반증, n=102, 204 소켓) split-mouth RCT — 약물 유지 하에 키토산 드레싱 vs 거즈 압박 비교.
-10분 내 지혈: 키토산 83.1% vs 거즈 18.8%; 평균 지혈 시간 15.10분 vs 45.20분(p<0.001); 복합 응고병증 군 최대 키토산 데이터셋.
+10분 내 지혈: 키토산 83.1% vs 거즈 18.8%; 평균 지혈 시간 15.10분 vs 45.20분; 복합 응고병증 군 최대 키토산 데이터셋.
 항혈소판제 환자를 넘어 실제 응고 장애 환자에 키토산 근거 확장 — 피험자 내 설계로 개인 간 편차 제거; 약물 중단 불필요.
 
 
 ## One-line Summary
 
-Prospective split-mouth RCT (n=102 with deranged coagulation; 204 sockets) showing chitosan achieves 83.1% hemostasis at 10 min vs 18.8% for gauze, mean time 15.10 vs 45.20 min (p<0.001).
+Prospective split-mouth RCT (n=102 with deranged coagulation; 204 sockets) showing chitosan achieves 83.1% hemostasis at 10 min vs 18.8% for gauze, mean time 15.10 vs 45.20 min.
 
 ## 한줄요약
 
-응고이상 환자(항응고제·간경변·혈소판감소, n=102/204소켓) split-mouth RCT: 10분 내 지혈 83.1% vs 18.8%, 평균 15.10±12.88분 vs 45.20±20.62분(p<0.001); 부종도 키토산군 유의하게 낮음(3.9% vs 15.7%).
+응고이상 환자(항응고제·간경변·혈소판감소, n=102/204소켓) split-mouth RCT: 10분 내 지혈 83.1% vs 18.8%, 평균 15.10±12.88분 vs 45.20±20.62분; 부종도 키토산군 유의하게 낮음(3.9% vs 15.7%).
 
 ## Summary
 
-This prospective split-mouth RCT from PGIMER Chandigarh enrolled 102 patients with genuinely deranged coagulation profiles (86 on anticoagulant therapy with INR 1.5–4, 15 with liver cirrhosis, 1 with thrombocytopenic purpura) requiring bilateral extractions. A chitosan dental dressing (test side) was compared directly against standard gauze pressure (control side) within the same patient. Medications were continued without alteration. The chitosan site achieved hemostasis in a mean 15.10 min vs 45.20 min for gauze (p<0.001); 83.1% of chitosan sockets were hemostatic within 10 min compared to only 18.8% of gauze sockets. An additional significant finding was reduced swelling on chitosan sides (3.9% vs 15.7%, p<0.05). Dry socket was numerically higher with chitosan (5.9% vs 1%) but not statistically significant. This study is the highest-risk hemostatic RCT currently in this wiki, operating at INR levels (up to 4.0) where gauze alone clearly fails.
+This prospective split-mouth RCT from PGIMER Chandigarh enrolled 102 patients with genuinely deranged coagulation profiles (86 on anticoagulant therapy with INR 1.5–4, 15 with liver cirrhosis, 1 with thrombocytopenic purpura) requiring bilateral extractions. A chitosan dental dressing (test side) was compared directly against standard gauze pressure (control side) within the same patient. Medications were continued without alteration. The chitosan site achieved hemostasis in a mean 15.10 min vs 45.20 min for gauze; 83.1% of chitosan sockets were hemostatic within 10 min compared to only 18.8% of gauze sockets. An additional significant finding was reduced swelling on chitosan sides (3.9% vs 15.7%, p<0.05). Dry socket was numerically higher with chitosan (5.9% vs 1%) but not statistically significant. This study is the highest-risk hemostatic RCT currently in this wiki, operating at INR levels (up to 4.0) where gauze alone clearly fails.
 
 ## Key Contributions
 
@@ -57,12 +57,14 @@ This prospective split-mouth RCT from PGIMER Chandigarh enrolled 102 patients wi
 
 | Hemostasis checkpoint | Chitosan (test) | Gauze (control) |
 |---|---|---|
-| 1 min | 58.8% | — |
+| 1 min | 58.8% | 10.8% |
 | 10 min | 83.1% | 18.8% |
 | 30 min | 93.9% | 35.5% |
 | 60 min | 99.8% | 99.5% |
 
-- Mean hemostasis time: **15.10 ± 12.88 min** vs **45.20 ± 20.62 min**; p<0.001
+- The checkpoint table follows the abstract. The Results text gives patient counts that add up to 83.3% vs 19.6% at 10 min, 94.1% vs 36.3% at 30 min and 100% vs 100% at 60 min.
+- **Allocation caveat**: called randomized, but the Methods assign teeth toward the midline to control and lateral teeth to test, so sites were not allocated at random.
+- Mean hemostasis time: **15.10 ± 12.88 min** vs **45.20 ± 20.62 min** (difference reported as significant; no exact p for the mean in the held text)
 - Swelling: 3.9% vs 15.7%; p<0.05
 - Dry socket: 5.9% vs 1.0%; p>0.05 (NS)
 - Infection: 0 in both groups
