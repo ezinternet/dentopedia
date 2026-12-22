@@ -13,9 +13,7 @@ pmid: "34324825"
 tags: [covid-19, oral-manifestations, taste-disorders, dysgeusia, hypogeusia, ageusia, xerostomia, oral-mucosal-lesions, sars-cov-2, systematic-review, meta-analysis, living-sr]
 relations:
   - target: oral-medicine/salivary-chemosensory/amorim-2020-oral-manifestations-covid19-living
-    type: updates
-  - target: oral-medicine/salivary-chemosensory/wang-2023-the-pathogenesis-of-covid-19
-    type: related
+    type: extends
 ---
 
 ## Three-line Summary
