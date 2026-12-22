@@ -43,7 +43,7 @@ This SR+MA updates the 2015 Varela-Centelles review by incorporating 8 years of 
 ## Key Contributions
 
 - Largest CBCT-based SR+MA of PSAA to date (37 studies vs 10 in Varela-Centelles 2015).
-- Quantifies that 97% of PSAAs will produce manageable bleeding if damaged.
+- Quantifies that only 2% (95% CI 1–5%) of PSAAs exceed 2 mm, the size linked to excessive bleeding.
 - Establishes 2 mm as the critical diameter threshold for excessive bleeding risk.
 - Documents significant sex differences: males have both higher detection rate and larger diameter.
 - Derives empiric safe osteotomy boundaries from pooled distance data.
