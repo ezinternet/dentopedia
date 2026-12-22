@@ -10,13 +10,6 @@ category: [removable-partial-denture]
 evidence_level: sr+ma
 source_collection: pubmed-abstract
 tags: [SDA, shortened-dental-arch, RPDP, IFPDP, implant, OHRQoL, OHIP, sr+ma, meta-analysis, partial-denture, systematic-review]
-relations:
-  - type: related
-    target: walter-2021-shortened-dental-arch-15year-rct
-  - type: related
-    target: mckenna-2018-sda-vs-rpd-older-patients-rct
-  - type: related
-    target: nassani-2013-fesrpd-shortened-dental-arch-reappraisal
 ---
 
 ## Three-line Summary
