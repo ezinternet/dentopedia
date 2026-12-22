@@ -19,23 +19,23 @@ This study extends [[caries/li-2015-microbiota-black-stain-primary-dentition]] b
 
 ## Three-line Summary
 
-Cross-sectional study (epidemiologic survey n=2,675 + microbiome n=4 groups) found EBS prevalence of 12.10% in preschool children, with EBS associated with reduced caries (lower dmft), Actinomyces/Rothia enrichment in EBS+ caries-free plaque, and a unique Lactobacillus-enriched gut microbiome signature in EBS+ children.
+Two-phase cross-sectional study: epidemiologic survey (n=2,675 examined, 2,331 analysed; children aged 3–6 years, China) combined with 16S rRNA microbiome profiling of supragingival plaque and fecal samples in four EBS×caries groups (BCP, BP, CP, P; n=38 in total: 7, 10, 11 and 10).
 
-(incomplete)
+EBS prevalence was 12.10%; EBS children had significantly lower caries prevalence and dmft (p<0.01); in plaque, Lautropia and Pseudopropionibacterium were higher in the EBS+/caries-free group, Actinomyces and Cardiobacterium in the EBS+/caries+ group, and Porphyromonas and Fusobacterium in the caries-only group.
 
-(incomplete)
+In stool, Lactobacillus was higher in the EBS+/caries-free group than in the caries-only group; with about 10 children per group, a gut or host component is only a hypothesis.
 
 ## 세줄요약
 
-취학 전 아동 2,675명의 역학 조사에서 EBS(조기 흑색 착색) 유병률은 12.10%이었으며, EBS는 우식 감소와 관련되고 EBS+ 무우식 치태에서 Actinomyces·Rothia가 증가하였으며 EBS+ 아동의 장내 미생물에서 Lactobacillus 고유 신호가 처음 보고되었다.
+역학조사(2,675명 검진·2,331명 분석, 3–6세 취학 전 아동, 중국)와 치은연상 치태 및 분변의 16S rRNA 미생물 군집 분석을 결합한 2단계 단면 연구(EBS×우식 4군: BCP·BP·CP·P, 총 38명: 7·10·11·10).
 
-(incomplete)
+조기 흑색 착색(Early Black Stain, EBS) 유병률 12.10%; EBS 아동은 우식 유병률·dmft 유의하게 낮음(p<0.01); 치태에서 EBS+/무우식군은 Lautropia·Pseudopropionibacterium, EBS+/우식군은 Actinomyces·Cardiobacterium, 우식만 있는 군은 Porphyromonas·Fusobacterium 증가.
 
-(incomplete)
+장내에서는 EBS+/무우식군의 Lactobacillus가 우식만 있는 군보다 많았으나, 군당 약 10명이라 전신·숙주 기전은 가설 수준.
 
 ## 1. Document Information
 
-- **Title**: Oral microbiome and gut microbiome of early black stain and dental caries in preschool children
+- **Title**: Characterization of the oral microbiome and gut microbiome of dental caries and extrinsic black stain in preschool children
 - **Journal**: Frontiers in Microbiology
 - **Year**: 2023
 - **Study type**: Cross-sectional (epidemiologic survey + 16S rRNA microbiome, oral plaque + fecal)
@@ -48,8 +48,8 @@ Cross-sectional study (epidemiologic survey n=2,675 + microbiome n=4 groups) fou
 - First study to simultaneously profile oral and gut microbiomes in EBS children
 - EBS prevalence in Chinese preschool children: 12.10% (significant benchmark)
 - EBS children had significantly lower caries prevalence and lower dmft scores (p<0.01), supporting the caries-protective phenotype hypothesis
-- Actinomyces and Rothia enriched in BP group (EBS+, caries-free) vs other groups — replicating Li 2015 Actinomyces finding
-- Streptococcus mutans enriched in CP group (caries, no EBS) — expected caries-associated signal
+- Lautropia and Pseudopropionibacterium higher in BP (EBS+, caries-free) vs P and CP; Actinomyces and Cardiobacterium higher in BCP (EBS+ with caries)
+- Porphyromonas and Fusobacterium higher in CP group (caries, no EBS); no S. mutans enrichment reported
 - P group (healthy, no EBS, no caries) showed the most complex/diverse plaque microbiome
 - First gut microbiome finding in EBS: BF group (EBS+, caries-free) had Lactobacillus as a distinctive gut biomarker
 - EBS proposed as a potential protective factor against early childhood caries (ECC)
@@ -67,12 +67,13 @@ Cross-sectional study (epidemiologic survey n=2,675 + microbiome n=4 groups) fou
 
 | Outcome | Result |
 |---|---|
-| EBS prevalence (n=2,675) | 12.10% |
+| EBS prevalence (n=2,675) | 12.10% (282/2,331 analysed) |
 | EBS vs caries prevalence | EBS significantly lower caries, lower dmft (p<0.01) |
-| BP plaque biomarkers | Actinomyces ↑, Rothia ↑ |
-| CP plaque biomarker | Streptococcus mutans ↑ |
+| BP plaque biomarkers | Lautropia ↑, Pseudopropionibacterium ↑ |
+| BCP plaque biomarkers | Actinomyces ↑, Cardiobacterium ↑ |
+| CP plaque biomarker | Porphyromonas ↑, Fusobacterium ↑ |
 | P group plaque complexity | Most complex (highest diversity) |
-| BF fecal biomarker | Lactobacillus (unique EBS gut signature) |
+| BF fecal biomarker | Lactobacillus (vs caries-only CF group) |
 
 - EBS appears to select for a plaque microbiome distinct from both caries-active and healthy microbiomes
 - Gut microbiome data suggest a systemic or host-level factor may modulate EBS susceptibility
@@ -81,13 +82,13 @@ Cross-sectional study (epidemiologic survey n=2,675 + microbiome n=4 groups) fou
 
 - Cross-sectional: causality between EBS microbiome, gut microbiome, and caries protection cannot be determined
 - EBS diagnosis likely clinical (visual); inter-examiner reliability not detailed in abstract
-- Microbiome subset size not specified in available abstract text — may be small relative to the 2,675 epidemiologic cohort
+- Microbiome subset is small: 38 children (BCP 7, BP 10, CP 11, P 10); 344 of 2,675 examined children were excluded from the prevalence analysis
 - Mechanism linking gut Lactobacillus to oral EBS formation is unexplained; could be dietary/host immune
 - Longitudinal follow-up needed to determine if EBS microbiome predicts future caries-free status
 
 ## 6. Related Work
 
-- Li 2015 (PMID 26340752): first 16S rRNA characterization of BS microbiota in primary dentition; Actinomyces enrichment replicated by Zheng 2023
+- Li 2015 (PMID 26340752): first 16S rRNA characterization of BS microbiota in primary dentition; Zheng 2023 found Actinomyces enrichment only in EBS+ children with caries
 - Soukos & Goodson 2011: iron sulfide precipitation by Actinomyces as the pigmentation mechanism
 - Slots 1974: culture-based early description of BS microbiota
 
@@ -99,5 +100,4 @@ Cross-sectional study (epidemiologic survey n=2,675 + microbiome n=4 groups) fou
 - **BCF/BF/CF/F**: Four fecal phenotype groups combining EBS and caries status
 - **LEfSe**: Linear discriminant analysis effect size — method for identifying differentially abundant taxa
 - **Actinomyces**: Gram-positive filamentous oral bacteria; iron sulfide precipitation candidate for BS pigmentation
-- **Rothia**: Gram-positive oral commensal; found enriched in EBS+ caries-free plaque
-- **Lactobacillus**: Gram-positive lactic acid bacteria; found as gut biomarker in EBS+ caries-free children
+- **Lactobacillus**: Gram-positive lactic acid bacteria; higher in stool of EBS+ caries-free than caries-only children
