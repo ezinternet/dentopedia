@@ -14,7 +14,7 @@ tags: [orthodontics, clear-aligner, adverse-effects, side-effects, root-resorpti
 relations:
   - type: extends
     target: ronchi-lemos-2026-adverse-effects-orthodontic-aligners-sr
-  - type: reinforces
+  - type: refines
     target: butsabul-2024-clear-aligner-root-resorption-cbct-sr-ma
   - type: refines
     target: bespalez-neto-2026-root-resorption-clear-aligner-ai-cbct
