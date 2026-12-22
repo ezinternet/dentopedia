@@ -1566,3 +1566,9 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-12-20 | yerke-2017-effect-platelet-rich-fibrin-calcium | other | Source text lists soft-tissue follow-up as 10 and 21 days in Results but only 21 days in abstract/methods; group sizes unequal (5/8/5/5); noted in Limitations. No group means in extractable text. |
 | 2026-12-21 | araujo-2011-biooss-collagen-buccal-gap-immediate-implant-dog | abstract-only | Wiley publisher HTML-save PDF: abstract + references only, no full-text body; no numeric histometric values in retrieved text |
 | 2026-12-21 | cosyn-2019-immediate-vs-delayed-single-implant-sr-ma | category-judgment | Placement-timing immediate-vs-delayed SR+MA kept in general immediate-implant (not esthetic-soft-tissue) per categories.md defining-axis rule |
+| 2026-12-22 | jensen-2020-immediate-interventions-presyncope-first-aid | abstract-only | no PMC copy; built from the PubMed abstract |
+| 2026-12-22 | shmuely-2018-motor-phenomena-syncope-versus-convulsive-seizures | abstract-only | no PMC copy; built from the PubMed abstract |
+| 2026-12-22 | geerts-2012-trendelenburg-versus-passive-leg-raising | abstract-only | no PMC copy; built from the PubMed abstract |
+| 2026-12-22 | bender-2024-ammonia-inhalants-smelling-salts-review | empty-pmc-text | PMC11346226 returns no body text; built from the abstract |
+| 2026-12-22 | li-2026-syncope-in-dentistry-risk-factors | source-data-issue | 75%/39% syncope figures match Al-Sebaei 2024 all-emergency distribution (n=300); corrected in wiki, sources, overview, index |
+| 2026-12-22 | alsebaei-2024-medical-emergencies-teaching-dental-hospital-saudi | source-data-issue | panic-attack ER transfers 3 (text) vs 1 (table); abstract omits inverse direction of ASA 2-3 OR 0.54 |
