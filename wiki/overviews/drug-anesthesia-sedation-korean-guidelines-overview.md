@@ -111,6 +111,12 @@ JKDA 61권 4호(2023) 짝 논문 2편 기반 스캐폴드 overview: 한국 2022�
 
 ---
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[drug/systemic-disease/gebhardt-2019-anxiolytic-premedication-vasovagal-reactions]] [retrospective, abstract-only] — retrospective analysis of 2747 outpatients under intrathecal anaesthesia: vasovagal events fell from 15.0% to 7.5% with 1–2 mg intravenous midazolam. A non-dental setting, so it is supporting context only.
+
 ## Related Overviews
 
 - [[overviews/mandibular-anesthesia-efficacy-ladder]] — 하악 마취 효율 ladder — IANB·articaine 침윤·보충주사·진정 종합 (synthesizes 3 newer papers that point to this page)
