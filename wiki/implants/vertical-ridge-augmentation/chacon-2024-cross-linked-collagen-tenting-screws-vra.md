@@ -47,11 +47,10 @@ Wang HL group (University of Michigan) describes a novel VRA technique for the e
 ## Key Contributions
 
 - Proof-of-concept: Ti mesh is replaceable for esthetic-zone VRA using tenting screws + XL collagen
-- 6.2 ± 1.61 mm VBG — highest reported with resorbable barriers alone in VRA
+- 6.2 ± 1.61 mm VBG in 10 patients; one case resolved only 50% of the defect
 - 80% defect resolution — competitive with non-resorbable approaches
 - No second surgery for membrane removal (resorbable)
 - Avoids Ti mesh exposure risk and neurological injury risk during mesh adaptation
-- Wang HL group — high credibility author in GBR/VRA literature
 
 ## Methodology
 
