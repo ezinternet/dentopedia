@@ -20,14 +20,14 @@ relations:
 ---
 
 ## Three-line Summary
-SR+MA of 14 observational studies in children (PRISMA-compliant) quantifying the association between black stain (BS) and caries experience in both primary and permanent dentitions.
+SR+MA of 14 observational studies in children (PRISMA-compliant) quantifying the association between black stain (BS) and caries experience in the primary dentition.
 
 BS children had significantly lower odds of caries (OR 0.67, 95% CI 0.54–0.82, I²=37%), approximately 1 fewer caries-affected tooth (MD −0.98), and ~2.3 fewer caries-affected surfaces (MD −2.34) vs non-BS peers.
 
 Causal mechanism is unresolved — direct iron/sulfur antimicrobial activity, Actinomyces-dominated protective microbiome, or shared host factors (salivary buffering) may all contribute to the association.
 
 ## 세줄요약
-PRISMA SR+MA (관찰 연구 14편, 소아): 흑색 착색(Black Stain, BS)과 우식 경험의 연관성 정량화.
+PRISMA SR+MA (관찰 연구 14편, 소아·유치열): 흑색 착색(Black Stain, BS)과 우식 경험의 연관성 정량화.
 
 BS 아동에서 우식 OR 0.67 (95% CI 0.54–0.82, I²=37%) — 유의하게 낮음; MD: 우식 치아 −0.98, 우식 면 −2.34.
 
@@ -52,7 +52,7 @@ The mechanistic interpretation remains open: BS may directly confer protection v
 - Databases: PubMed, Scopus, Web of Science, and others
 - Inclusion: observational studies in children comparing caries experience (BS vs non-BS)
 - Studies included: 14
-- Pooling: random-effects model
+- Pooling: fixed-effect model for caries likelihood (OR); random-effects for number of teeth and surfaces
 - Outcomes: (1) likelihood of caries (OR), (2) number of affected teeth (MD), (3) number of affected surfaces (MD)
 - Heterogeneity: I² statistic
 
