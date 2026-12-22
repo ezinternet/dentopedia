@@ -16,12 +16,6 @@ relations:
   - target: dental-materials/zirconia/caglar-2018-the-effect-of-various-polishing
     type: reinforces
     note: both study chairside polishing effects on zirconia surface roughness; caglar uses different kit lineup
-  - target: dental-materials/zirconia/chen-2022-effects-of-different-polishing-systems
-    type: related
-    note: chen establishes Ra 0.2 μm as target benchmark; gaonkar achieves 0.47–0.49 μm with commercial kits
-  - target: dental-materials/zirconia/desouza-2020-flexural-strength-and-crystalline-stability
-    type: related
-    note: desouza studies zirconia surface treatment vs mechanical properties; gaonkar focuses on roughness only
 ---
 
 ## Three-line Summary
