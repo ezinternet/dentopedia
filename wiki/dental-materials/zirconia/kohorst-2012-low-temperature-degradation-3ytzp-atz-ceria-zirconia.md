@@ -10,9 +10,6 @@ evidence_level: in-vitro
 source_collection: pubmed-abstract
 pmid: 22138551
 tags: [zirconia, LTD, 3Y-TZP, ATZ, ceria, 12Ce-TZP, flexural-strength, aging, composite]
-relations:
-  - type: contrasts
-    target: kengtanyakich-2020-hydrothermal-degradation-cubic-translucent-zirconia
 ---
 
 ## Three-line Summary
