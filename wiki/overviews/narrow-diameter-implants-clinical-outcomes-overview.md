@@ -16,6 +16,7 @@ source_papers:
   - wiki/implants/isq/diehl-2022-narrow-diameter-implant-stability-hyperglycemic.md
   - wiki/implants/short-narrow/barbosa-2021-narrow-implants-one-two-piece-fea.md
   - wiki/implants/jo-2026-structure-property-function-tinzr-alloy.md
+  - wiki/implants/short-narrow/hwang-2023-clinical-evaluation-of-3-0.md
 relations:
   - type: extends
     target: pachiou-2026-narrow-diameter-implants-immediate-loading-sr-ma
@@ -43,6 +44,7 @@ relations:
 > - FEA 생역학 경계(Barbosa 2021): 2.5 mm 초소경(Extra-Narrow) one-piece 임플란트는 30° 경사하중 시 응력이 2188 MPa → 티타늄 항복강도(1130 MPa) 93.6% 초과. 3.0 mm one-piece 및 3.5 mm Morse taper two-piece는 축·경사 하중 모두 안전. **"3.0 mm가 임상적 안전 하한"** — Pachiou 2025의 생존율 데이터에 생역학적 근거를 제공.
 > - 정직한 한계: 추적기간 대부분 ≤36개월로 짧고, 후방 부하의 10년 horizon 미입증, 임플란트주위염(peri-implantitis) 등 생물학적 합병증 데이터가 pool 불가(Pachiou 2025) — NDI의 가장 큰 근거 공백.
 > - **합금 축 추가(2026-11-10, Jo 2026, 벤치+RCT 80명 등록·77명 분석)**: β형 Ti-Nb-Zr 합금이 냉간가공 4등급 순수 티타늄보다 인장강도(1,139 vs 900 MPa)와 피로 수명(약 4배)이 높고 탄성계수는 낮다(75 vs 110 GPa). 12개월 임상에서 두 군 모두 성공·생존 100%, 변연골 소실 >1 mm 없음. 낮은 탄성계수가 골소주 복잡도를 **높이지 않았다** — 정형외과의 응력차폐 논리는 치과 임플란트에 그대로 옮겨지지 않음. 좁은 직경 임플란트의 파절 여유를 넓히는 재료 후보이나 추적 1년.
+> - **3.0 mm는 따로 상담 (2026-12-23 추가)**: 서울대 코호트(Hwang 2023, 64개)에서 6개가 보철 전에 실패해 생존율 90.6%. 단일 시스템·단일 기관 자료다.
 
 ## Three-line Summary
 
@@ -104,6 +106,12 @@ Decision logic in prose:
 6. **Loading timing is a separate decision from diameter.** A narrow implant supporting a fixed restoration can be immediately loaded without a measurable failure penalty at either horizon (Pachiou 2026: RR 1.41 short-term, RR 1.10 at ≥5 y, both I²=0%). Do not delay loading *because* the implant is narrow — delay it for the reasons you would delay any implant (insufficient primary stability, poor bone quality, parafunction). What the immediate protocol does change is the long-term biological-complication watch: two observational studies at ≥5 y report more biological complications after immediate loading, so tighten the recall interval rather than the loading protocol. [확인 for the failure null; 미검증 for the biological signal]
 
 4. **Biological-complication uncertainty is the live gap.** Because peri-implantitis data for NDIs are unpooled, maintain standard peri-implant surveillance and avoid over-extending NDIs in high biological-risk patients. [미검증] A notable exception on systemic risk: [[implants/isq/diehl-2022-narrow-diameter-implant-stability-hyperglycemic]] (prospective case–control, n=32 patients / 48 NDIs, 3 months) found that 3.3 mm SLActive TiZr NDIs achieved equivalent ISQ at Month 3 in uncontrolled T2DM (HbA1c mean 7.34%) vs. normoglycemic controls (63.84 ± 6.05 vs. 63.84 ± 6.18; no between-group difference at any time point, no HbA1c–ISQ correlation), suggesting that hyperglycemia per se — at least up to ~HbA1c 8.1% — does not preclude NDI use when a hydrophilic SLActive surface is employed. [확인 for HbA1c ≤8.1%; 미검증 for HbA1c >8.1%]
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[implants/short-narrow/hwang-2023-clinical-evaluation-of-3-0]] [retrospective] — Korean cohort of 64 two-piece 3.0-mm implants: 6 failed, all before prosthetic treatment, for 90.6% survival; older age was the only significant factor. One system at one hospital, but it argues for counselling the 3.0-mm category separately from wider narrow implants.
 
 ## Gaps & Future Research
 - **Long-term data.** Most pooled follow-up is ≤36 months; decade-horizon NDI survival and MBL (especially for posterior load-bearing) are largely unproven.
