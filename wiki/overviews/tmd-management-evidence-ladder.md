@@ -196,11 +196,11 @@ TMD 36편(SR+MA·가이드라인 27 + 편측저작·과두·이명 5 + TMJ OA �
 
 | Spine paper | Evidence | Key finding |
 |---|---|---|
-| [[tmj/saini-2024-botulinum-toxin-tmd-sr-ma]] | sr+ma | BTX TMD pain 유의 감소 |
+| [[tmj/saini-2024-botulinum-toxin-tmd-sr-ma]] | sr+ma (14 RCT) | 통증·MMO 모두 위약보다 낫지 않음 (저자 결론) |
 | [[tmj/zhu-2020-btx-painful-tmd-sr-ma]] | sr+ma (20 RCT, 6 MA) | BTX > placebo for myofascial pain, MMO NS |
 | [[botulinum-toxin/serrera-figallo-2020-botulinum-toxin-orofacial-review]] | narrative-review | BTX 전반 orofacial 적용 — TMD·bruxism·미용 통합 |
 
-**임상 함의 (2026-12-15 갱신)**: 이전 SR+MA(Saini 2024·Zhu 2020)는 근막통에서 위약 우위를 보고했으나, RCT만 모은 최신 SR([[botulinum-toxin/desantana-2026-botulinum-toxin-type-myogenous-temporomandibular]], 10 RCT, 2025-12까지)에서는 **위약 대비 일관된 우월성이 없고** 불응성 근막통 시험에서만 약 50% 통증 감소를 보였다; 효과 8–24주(정점 8–16주), 총 40–100 U 범위에서 용량-반응 없음. Al-Moraissi 2021 NMA의 ≥6개월 1위(85.8%)는 매우 낮은 확실성. → **보존치료에 실패한 선택된 불응 환자의 마지막 단계**로만; 교근 위축 등 부작용·재주사 동의 필요. 표준 1차 아님. 상세는 [[overviews/btx-orofacial-applications-overview]].
+**임상 함의 (2026-12-15 갱신)**: 이전 SR+MA는 엇갈렸고(Zhu 2020은 근막통에서 위약 우위, Saini 2024는 위약보다 낫지 않음), RCT만 모은 최신 SR([[botulinum-toxin/desantana-2026-botulinum-toxin-type-myogenous-temporomandibular]], 10 RCT, 2025-12까지)에서는 **위약 대비 일관된 우월성이 없고** 불응성 근막통 시험에서만 약 50% 통증 감소를 보였다; 효과 8–24주(정점 8–16주), 총 40–100 U 범위에서 용량-반응 없음. Al-Moraissi 2021 NMA의 ≥6개월 1위(85.8%)는 매우 낮은 확실성. → **보존치료에 실패한 선택된 불응 환자의 마지막 단계**로만; 교근 위축 등 부작용·재주사 동의 필요. 표준 1차 아님. 상세는 [[overviews/btx-orofacial-applications-overview]].
 
 ### 축 8 — TMJ 골관절염 (TMJ Osteoarthritis, OA — 퇴행성 관절질환)
 
