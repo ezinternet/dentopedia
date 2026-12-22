@@ -10,11 +10,6 @@ category: endodontics/diagnosis
 evidence_level: retrospective
 source_collection: pubmed-abstract
 tags: []
-relations:
-  - type: provides-epidemiology-for
-    target: nair-2006-causes-persistent-apical-periodontitis-review
-  - type: provides-epidemiology-for
-    target: lee-2021-periapical-scar-clinicopathological
 ---
 
 ## Three-line Summary
