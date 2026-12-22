@@ -19,8 +19,6 @@ relations:
     type: extends
   - target: "[[drug/systemic-disease/chidiac-2026-antihypertensive-antihyperlipidemic-antidepressant-implant-survival]]"
     type: extends
-  - target: "[[overviews/drug-systemic-disease-dental-management-overview]]"
-    type: supports
 ---
 
 ## Three-line Summary
