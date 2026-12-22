@@ -11,13 +11,6 @@ pdf_filename: ""
 source_collection: pubmed-abstract
 date: "2026-01-01"
 tags: [suture-free, healing-abutment, wound-closure, keratinized-tissue, soft-tissue, RCT]
-relations:
-  - target: suture-wound-closure/kumar-2022-suture-versus-sutureless-third-molar-impactions
-    type: related
-  - target: suture-wound-closure/sen-2024-sutureless-multiple-suture-third-molar-inflammation
-    type: related
-  - target: implants/soft-tissue/wang-2024-mrarf-modified-roll-envelope-apf-implant
-    type: related
 ---
 
 ## Three-line Summary
