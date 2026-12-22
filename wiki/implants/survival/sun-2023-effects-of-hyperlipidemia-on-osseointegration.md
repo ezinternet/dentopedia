@@ -17,10 +17,6 @@ tags: [hyperlipidemia, osseointegration, statin, implant, bone-metabolism]
 relations:
   - target: "[[implants/survival/aghaloo-2019-systemic-diseases-medications-implant-osseointegration-sr]]"
     type: extends
-  - target: "[[drug/systemic-disease/carlos-2024-marginal-bone-loss-hypertension-hyperlipidemia-diabetes]]"
-    type: related
-  - target: "[[implants/survival/dambrosio-2023-systemic-diseases-medications-influence]]"
-    type: related
 ---
 
 ## Three-line Summary
