@@ -10,10 +10,6 @@ date: 2025-12-01
 tags: [endocrown, endodontic-crown, ceramic, inlay, nonvital-tooth, survival-rate, minimally-invasive, systematic-review]
 pmid: "39384464"
 source_collection: pubmed-abstract
-relations:
-  - target: inlay/prott-2025-partial-coverage-restorations-posterior-scoping
-    type: related
-    note: "Scoping review on posterior partial coverage restorations including endocrowns; complementary material-level survival data"
 ---
 
 ## Three-line Summary
