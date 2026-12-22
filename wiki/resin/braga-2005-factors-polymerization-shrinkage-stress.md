@@ -18,9 +18,6 @@ tags:
   - cavity-design
   - bulk-fill
   - resin-composite
-relations:
-  - type: foundational-for
-    target: overviews/resin-polymerization-shrinkage-stress-overview
 ---
 
 ## 한국어 핵심요약
@@ -101,3 +98,7 @@ The resin transitions through two critical phases during polymerization:
 - Co-authored by Jack Ferracane (Oregon Health & Science University) — landmark authorship in resin materials science.
 - Widely cited as the foundational reference in clinical and materials science literature on PSS through the 2010s and 2020s.
 - Should NOT be marked superseded unless a more recent comprehensive SR with higher evidence weight overturns the three-factor framework itself (not merely adds detail to one axis).
+
+## Related Papers
+
+- [[overviews/resin-polymerization-shrinkage-stress-overview]]
