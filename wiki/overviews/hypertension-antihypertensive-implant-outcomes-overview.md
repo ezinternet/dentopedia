@@ -27,7 +27,7 @@ tags: [hypertension, antihypertensive, dental-implant, implant-failure, osseoint
 > [!summary] 한국어 핵심요약
 >
 > - **고혈압 자체**는 임플란트 실패를 유의하게 높이지 않는다 — Hamadé 2024 SR+MA(21,066개): OR 1.100, p=0.671(비유의)
-> - **역설적 보호효과**: 항고혈압약 복용군은 오히려 정상혈압 대조군보다 실패율이 낮다 — Wu 2016 HR 0.12, Masri 2024 2.29% vs 4.33%, Chidiac 2026 HR 0.23
+> - **역설적 보호효과**: 항고혈압약 복용군은 오히려 정상혈압 대조군보다 실패율이 낮다 — Wu 2016 HR 0.12, Masri 2024 2.29% vs 4.33%(보정 OR 0.618, p=.059 비유의), Chidiac 2026 HR 0.23
 > - **최대 위험 상태는 미복용 고혈압** — Masri 2024: 환자 수준 실패율 28.6%(정상혈압 14.5% vs 복용 9.7%)
 > - **레닌-안지오텐신-알도스테론계 (RAAS) 억제제**가 가장 강한 임상 신호 — Saravi 2021: 이차안정성 임플란트 안정성 지수 (ISQ) +3.59(p=0.025); 베타차단제 (BB)는 동물 메커니즘 확인됐으나 임상 유의성 미확인
 > - **생존 ≠ 성공**: Seki 2020 — 복용군 임플란트 손실 0건이나 임플란트 주위염 (Peri-implantitis) 비율 26.5% vs 4.7%(OR 7.38) — 장기 조직 건강 주의
@@ -40,7 +40,7 @@ tags: [hypertension, antihypertensive, dental-implant, implant-failure, osseoint
 
 ## Three-line Summary
 
-High-quality SR+MA evidence (Hamadé 2024; 21,066 implants, 24 studies) shows hypertension per se does not significantly raise implant failure odds (OR 1.100, p=0.671); the real clinical signal lies in antihypertensive medication status — users consistently outperform normotensive controls across three independent cohorts (Wu 2016 HR 0.12; Masri 2024 2.29% vs 4.33% EIF; Chidiac 2026 HR 0.23).
+High-quality SR+MA evidence (Hamadé 2024; 21,066 implants, 24 studies) shows hypertension per se does not significantly raise implant failure odds (OR 1.100, p=0.671); the real clinical signal lies in antihypertensive medication status — users consistently outperform normotensive controls across three independent cohorts (Wu 2016 HR 0.12; Masri 2024 2.29% vs 4.33% crude EIF, adjusted OR 0.618, p=.059; Chidiac 2026 HR 0.23).
 
 Unmedicated hypertension is the single worst state (Masri 2024: 28.6% patient-level EIF vs 14.5% normotensive), and the protective mechanism is multi-layered: RAAS inhibitors reduce osteoclastogenic RANKL signaling (Saravi 2021 ISQ +3.59, Khalilurrahman 2026), beta-blockers suppress sympathetic-driven bone resorption (Huang 2024, Uchibori 2020), and thiazides enhance osteoblast differentiation.
 
@@ -48,7 +48,7 @@ A critical counterpoint is that survival does not equal success: antihypertensiv
 
 ## 세줄요약
 
-고품질 SR+MA(Hamadé 2024; 21,066개, 24편) 기준 고혈압 자체는 임플란트 실패 위험을 유의하게 높이지 않으나(OR 1.100, p=0.671), 진짜 임상 신호는 항고혈압약 복용 여부 — 복용군은 3개 독립 코호트에서 일관되게 정상혈압 대조군보다 낮은 실패율(Wu 2016 HR 0.12; Masri 2024 2.29% vs 4.33%; Chidiac 2026 HR 0.23).
+고품질 SR+MA(Hamadé 2024; 21,066개, 24편) 기준 고혈압 자체는 임플란트 실패 위험을 유의하게 높이지 않으나(OR 1.100, p=0.671), 진짜 임상 신호는 항고혈압약 복용 여부 — 복용군은 3개 독립 코호트에서 일관되게 정상혈압 대조군보다 낮은 실패율(Wu 2016 HR 0.12; Masri 2024 2.29% vs 4.33%, 단 보정 후 p=.059; Chidiac 2026 HR 0.23).
 
 미복용 고혈압이 최악의 상태(Masri 2024 환자 수준 28.6% vs 14.5%)이며, 보호 메커니즘은 다층적 — RAAS 억제제는 RANKL 매개 파골세포 증가 (RANKL-driven Osteoclastogenesis)를 줄이고(Saravi 2021 ISQ +3.59), 베타차단제 (BB)는 교감신경 경유 골흡수를 억제하며(Huang 2024, Uchibori 2020), 티아지드는 조골세포 분화를 촉진.
 
@@ -82,7 +82,7 @@ A critical counterpoint is that survival does not equal success: antihypertensiv
 | Paper | Design | n | Key finding |
 |---|---|---|---|
 | [[drug/systemic-disease/seki-2020-antihypertensive-medications-clinical-parameters-anodized]] | Retrospective | 83 patients / 272 implants | Peri-implantitis 26.5% vs 4.7% (OR 7.38); survival: 0 implant loss |
-| [[drug/systemic-disease/carlos-2024-marginal-bone-loss-hypertension-hyperlipidemia-diabetes]] | Cross-sectional | 57 patients / 165 implants | MBL in HTN 78.95% (p<0.001); AHT medication associated with MBL (confounded) |
+| [[drug/systemic-disease/carlos-2024-marginal-bone-loss-hypertension-hyperlipidemia-diabetes]] | Cross-sectional | 57 patients / 165 implants | 78.95% of the sample had HTN (p<0.001; not an MBL rate in HTN patients); AHT medication associated with MBL (confounded) |
 
 ### Perioperative Risk
 
@@ -131,7 +131,7 @@ Three independent pathways:
 
 ### Net Effect: A Dual-Action Protective Phenomenon
 
-The drug effect is not merely correcting disease-induced harm — it appears to add an independent osteoanabolic benefit beyond what normotensive patients receive. This is the most likely explanation for why HTN+med patients outperform normotensive controls in Wu 2016 (HR 0.12), Masri 2024 (2.29% vs 4.33%), and Chidiac 2026 (HR 0.23).
+The authors hypothesise that the drugs do more than correct disease-induced harm and add an osteoanabolic benefit. No held clinical study tests this, and confounding (health-care contact, case selection) remains an alternative explanation for why HTN+med patients outperform normotensive controls in Wu 2016 (HR 0.12), Masri 2024 (2.29% vs 4.33%), and Chidiac 2026 (HR 0.23).
 
 ---
 
@@ -175,7 +175,7 @@ Seki 2020 data mandate heightened peri-implant surveillance for antihypertensive
 
 - Assess salivary flow at each recall (antihypertensives → xerostomia risk)
 - Probe peri-implant sulcus every 6 months (not annually)
-- Monitor radiographic marginal bone loss yearly (Carlos 2024: MBL prevalence 78.95% in HTN patients — confounded but a warning)
+- Monitor radiographic marginal bone loss yearly (Carlos 2024: 78.95% of the 57-patient sample had HTN — not an MBL rate, and confounded)
 - Screen for xerostomia and discuss saliva-substitute use where indicated
 
 ### Point 4: Perioperative blood pressure management
@@ -209,7 +209,7 @@ Mandatory for complex implant + grafting cases: intraoperative BP monitoring, pr
 
 - [[implants/survival/hamade-2024-hypertension-dental-implants-sr-ma]] — anchor SR+MA; null for HTN per se (OR 1.100, NS)
 - [[drug/systemic-disease/masri-2024-early-implant-failure-antihypertensive-medications]] — clearest stratification: HTN+med < NT < HTN-med
-- [[drug/systemic-disease/chidiac-2026-antihypertensive-antihyperlipidemic-antidepressant-implant-survival]] — 10yr KM: AHT HR 0.23; statin HR 0.16; SSRI HR 2.17
+- [[drug/systemic-disease/chidiac-2026-antihypertensive-antihyperlipidemic-antidepressant-implant-survival]] — 10yr KM: AHT HR 0.23; statin HR 0.16 (95% CI 0.02–1.15); SSRI HR 2.17
 - [[drug/systemic-disease/wu-2016-antihypertensive-medications-survival-osseointegrated]] — landmark (HR 0.12); 54% RAAS inhibitors
 - [[drug/systemic-disease/saravi-2021-impact-renin-angiotensin-system-inhibitors-beta-blockers]] — drug-class breakdown: RAAS ISQ +3.59; BB null
 - [[drug/systemic-disease/seki-2020-antihypertensive-medications-clinical-parameters-anodized]] — survival≠success: OR 7.38 peri-implantitis despite 0 loss
