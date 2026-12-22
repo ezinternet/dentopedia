@@ -20,10 +20,6 @@ tags:
   - self-adhesive-cement
   - ceramic-bonding
   - in-vitro
-relations:
-  - target: prosthetic-materials/manziuc-2023-zls-ceramic-digital-dentistry-review
-    type: supports
-    note: manziuc-2023 reviews ZLS material properties; this paper adds bonding protocol data
 ---
 
 ## Three-line Summary
