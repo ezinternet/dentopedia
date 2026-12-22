@@ -46,6 +46,7 @@ relations:
 > - **플라크 제거는 칫솔 종류보다 표면 접근성**: 수동/전동 칫솔 간 플라크 제거 유의차 없음 → 원심·치은연 표면은 어느 칫솔이든 잔존 높음 (Arslan Çarpar 2026, RCT)
 > - **동의서(informed consent) 실무**: 환자에게 반드시 안내할 항목 = ① 삽입 직후 1~3일 통증 ② 상악 전치부 미미하지만 불가피한 치근흡수(임상적으로 유의미하지 않은 수준) ③ 발음 일시적 변화·구취 가능성
 > - **측정 방법 차이를 인지**: 치근흡수 "수치"를 인용할 때 반드시 측정 렌즈(절대 vs 비교, CBCT 3D vs 2D 방사선)를 함께 명시 — 2D 방사선은 3D CBCT에 비해 흡수를 과소평가
+> - **[2026-12-23 보강] 치주 이득은 '통계적으로는 있으나 임상적으로는 작다'**: umbrella(4 SR, 2,042명; Di Spirito 2023)는 고정식 대비 탐침깊이 차이 1 mm 미만, 12개월 이후 치태·치은지수 차이 소멸로 결론. 다른 SR+MA(12편; Crego-Ruiz 2023)는 I²>90%로 치은퇴축 우위를 결론낼 수 없다고 했고, RCT만 모은 SR(Alhuwaizi 2026)은 6편 중 5편이 비뚤림 위험 높음. 동의 상담에서 '잇몸에 더 안전하다'고 약속하지 말고 **세척이 쉽다**고 설명한다.
 
 ## Three-line Summary
 
@@ -107,6 +108,17 @@ External apical root resorption (EARR) is where the held numbers look superficia
 
 **Clinical takeaway**: aligners have a built-in oral-hygiene advantage over fixed appliances across plaque (I²=0% in RCTs), gingival inflammation (I²=0%, GRADE high), and probing depth (I²=0%, GRADE high), but the absolute PD/GI reductions are modest. The obligation to target distal/gingival surfaces remains.
 
+### Added 2026-12-23 — how large is the periodontal advantage?
+
+| Paper | Type | Bottom line |
+|---|---|---|
+| [[orthodontics/clear-aligner/di-spirito-2023-clear-aligner-periodontal-umbrella-review]] | umbrella, 4 SRs, 2,042 patients | short- and mid-term advantages in plaque, gingival and bleeding indices and probing depth, all <1 mm or <1 index point; plaque and gingival index no longer differ at ≥12 months |
+| [[orthodontics/clear-aligner/crego-ruiz-2023-periodontal-gingival-recession-aligner-vs-fixed-sr-ma]] | SR+MA, 12 studies, 612 patients | insufficient evidence for better periodontal health or less recession; I²>90% |
+| [[orthodontics/clear-aligner/alhuwaizi-2026-clear-aligner-fixed-oral-hygiene-periodontal-grade-sr]] | SR of 6 RCTs, GRADE (abstract only) | favours aligners, but 5 of 6 trials at high risk of bias; certainty very low (hygiene) and low (periodontal) |
+| [[orthodontics/clear-aligner/hassan-2024-salivary-tnf-alpha-clear-aligner-fixed-appliance]] | prospective, n=40 | salivary TNF-α peaks at 24 h in both groups, higher with fixed appliances (51.51 vs 43.29 pg/mL) and through day 21 |
+
+Kaur 2026 rates the gingival-index and probing-depth differences GRADE high, while these reviews call the overall evidence weak. The two positions fit together: the direction is consistent, the size (0.2–0.4 units or mm in Kaur 2026) is below what a patient would notice, and it depends on cleaning and wear. The TNF-α curve matches the 24 h pain peak in section 2 but was not correlated with pain or resorption.
+
 ## 5. Other Reported Effects (Descriptive)
 
 Beyond pain and root resorption, [[orthodontics/clear-aligner/ronchi-lemos-2026-adverse-effects-orthodontic-aligners-sr]] reports — largely descriptively rather than quantified — speech alterations, halitosis, TMD symptoms, and nocturnal clenching. These should be part of routine anticipatory counseling (temporary lisping, transient halitosis around tray wear), though quantitative evidence is thinner than for pain and EARR.
@@ -141,6 +153,11 @@ Borrowed directly from the held evidence, the consent conversation should cover:
 
 - [[orthodontics/clear-aligner/pai-2026-assessing-the-environmental-impact-of]] — life-cycle assessment of clear aligner therapy environmental footprint; plastic waste, carbon emissions per treatment cycle; sustainability implications for consent and practice decision-making (environmental-study, 2026)
 - [[orthodontics/clear-aligner/brown-2026-reducing-aligners-wear-schedule]] — RCT/clinical study on reduced aligner wear schedules (e.g., 5–7 day vs 10–14 day change intervals); treatment efficiency, patient burden, and adverse-effect profile with accelerated protocols (rct, 2026)
+- [[orthodontics/clear-aligner/di-spirito-2023-clear-aligner-periodontal-umbrella-review]] — periodontal umbrella: advantages statistically real, clinically negligible
+- [[orthodontics/clear-aligner/crego-ruiz-2023-periodontal-gingival-recession-aligner-vs-fixed-sr-ma]] — recession and periodontal health: insufficient evidence, I²>90%
+- [[orthodontics/clear-aligner/alhuwaizi-2026-clear-aligner-fixed-oral-hygiene-periodontal-grade-sr]] — RCT-only SR with GRADE very low to low
+- [[orthodontics/clear-aligner/hassan-2024-salivary-tnf-alpha-clear-aligner-fixed-appliance]] — salivary TNF-α peak at 24 h, higher with fixed appliances
+- [[overviews/clear-aligner-safety-periodontal-tmj-overview]] — companion synthesis of the periodontal and TMJ safety evidence
 
 ## Related Overviews
 
