@@ -75,7 +75,7 @@ Factor contributions (Pareto):
 - X2×X3 interaction (sagittal × frontal): 14.65% (p=0.012)
 - X2 (sagittal AP angle): NOT significant (p=0.681)
 
-Peak implant strain: up to 3,940 µɛ at implant neck (approaches pathological remodeling threshold ~3,000 µɛ)
+Peak implant strain: up to 3,940 µɛ at implant neck (approaches or exceeds the pathological remodeling threshold)
 
 ## 5. Limitations and Future Work
 
