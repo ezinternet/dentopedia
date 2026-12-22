@@ -14,15 +14,6 @@ pmcid: "PMC5944123"
 text_path: /Users/oracleneo/llm-wiki/papers/bicak-2018-a-current-approach-to-halitosis.txt
 text_filename: bicak-2018-a-current-approach-to-halitosis.txt
 tags: [halitosis, classification, VSC, detection, management, tongue-biofilm, periodontal, pseudohalitosis]
-relations:
-  - target: halitosis/silva-2017-estimated-prevalence-halitosis-sr
-    type: related
-  - target: halitosis/memon-2022-aetiology-associations-halitosis-systematic
-    type: related
-  - target: halitosis/kumbargere-2019-interventions-managing-halitosis
-    type: related
-  - target: halitosis/szalai-2023-organoleptic-halitometric-assessments-do-not
-    type: related
 ---
 
 ## Three-line Summary
@@ -93,7 +84,7 @@ Prevalence up to 50% (methodology-dependent). Oral origin confirmed in 85% of ma
 
 ## Related Papers
 
-- [[halitosis/silva-2017-estimated-prevalence-halitosis-sr]] — systematic review of halitosis prevalence (convergent 50% figure)
+- [[halitosis/silva-2017-estimated-prevalence-halitosis-sr]] — SR+MA of halitosis prevalence: pooled 31.8% (95% CI 24.6–39.0%), lower than the "up to 50%" quoted in this narrative review
 - [[halitosis/memon-2022-aetiology-associations-halitosis-systematic]] — systematic review of aetiology and risk associations
 - [[halitosis/kumbargere-2019-interventions-managing-halitosis]] — Cochrane-style review of management interventions
 - [[halitosis/wang-2022-clinical-efficacy-photodynamic-therapy]] — photodynamic therapy as a novel halitosis intervention
