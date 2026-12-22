@@ -43,7 +43,7 @@ SR+MA (CCT 5편, MA 3편): 서울대 치주과 팀의 감염 vs 비감염 소켓
 
 ## Summary
 
-Based on articles retrieved from PubMed, this systematic review ([DOI](https://doi.org/10.1080/00016357.2018.1453084)) from Seoul National University analyzed 5 nonrandomized CCTs (meta-analysis in 3) comparing immediate implant placement in infected vs non-infected sockets. The primary finding was a non-significant risk difference of -0.02 for survival. For secondary parameters (MBL 0.32mm, PD 0.12mm, mBI 0.07, MGL -0.06mm), no statistical differences were found. The exception was WKG, which showed a significant increase in the infected group — suggesting more challenging aesthetic outcomes. The authors concluded that implants can be safely placed in infected sockets after thorough debridement and that WKG should be considered for aesthetic zone cases. This foundational work preceded larger meta-analyses (Saijeva 2020, Pranckeviciene 2024) that confirmed and extended its conclusions.
+Based on articles retrieved from PubMed, this systematic review ([DOI](https://doi.org/10.1080/00016357.2018.1453084)) from Seoul National University analyzed 5 nonrandomized CCTs (meta-analysis in 3) comparing immediate implant placement in infected vs non-infected sockets. The primary finding was a non-significant risk difference of -0.02 for survival. For secondary parameters (MBL 0.32mm, PD 0.12mm, mBI 0.20, MGL -0.06mm), no statistical differences were found. The exception was WKG, which decreased significantly more in the infected group (0.51 mm, 95% CI 0.09–0.93, P=.02) — suggesting more challenging aesthetic outcomes. The authors concluded that implants can be safely placed in infected sockets after thorough debridement and that WKG should be considered for aesthetic zone cases. This foundational work preceded larger meta-analyses (Saijeva 2020, Pranckeviciene 2024) that confirmed and extended its conclusions.
 
 ## Key Contributions
 
@@ -68,9 +68,9 @@ Based on articles retrieved from PubMed, this systematic review ([DOI](https://d
 | Survival (RD) | -0.02 | NS |
 | MBL change | 0.32 mm | NS |
 | PD change | 0.12 mm | NS |
-| mBI | 0.07 | NS |
+| mBI | 0.20 (95% CI −0.28 to 0.68; the abstract also prints 0.07) | NS |
 | MGL change | -0.06 mm | NS |
-| WKG change | 0.20→0.51 mm | **Significant** |
+| WKG change | 0.51 mm greater reduction in infected sites (95% CI 0.09–0.93, P=.02) | **Significant** |
 
 Only 3 CCTs included in quantitative analysis; 0 RCTs available.
 
