@@ -22,9 +22,9 @@ tags: [zirconia, fracture, LTD, transformation-toughening, CAD-CAM, chipping, fa
 > - **LTD 세대 내성 분기점**: 큐빅상 >30%(4Y/5Y-PSZ)는 122 °C/8 h 노화 후 단사정 미검출 — 저자들은 높은 LTD 저항성을 "가정"(Kengtanyakich 2020, 4군·단일 조건). Khabadze 2025(134 °C/12 h)는 3Y-TZP 대조군까지 상전이가 없어 임계값을 판별하지 못함. 단 큐빅상이 많을수록 FS·KIc 하락 — 선택이 아니라 trade-off.
 > - **CAD/CAM 밀링 결함이 파절의 두 번째 주범**: as-sintered 표면의 milling gouge·edge chip에서 파절 개시, 더 낮은 평균 강도·높은 Weibull — 밀링 결함이 블록 내재 결함보다 더 취약점(Kwon 2024).
 > - **표면 처리 패러독스**: 연삭(Grinding)·폴리싱 → FS 증가(Gr=900 MPa, Po=934 MPa vs 무처리 730 MPa; Sarabi 2024). 글레이징의 LTD 보호는 표면 상태에 따라 갈린다 — 연삭 후 글레이징(Sarabi): FS 증가 없음(753 MPa), 노화 후 단사정 41.8%로 보호 없음 / 무손상 표면 글레이징(Aflatoonian 2025): 노화 후 단사정 0%로 상전이 차단, 그러나 FS는 탈글레이징·비글레이징군(1338·1320 MPa)보다 낮음(1093→1141 MPa). chairside 조정 후 재연마 필수.
-> - **베니어 chipping: 임상 최다 파절 유형**: 베니어 지르코니아 5년 재료 파절 2.1% — 금속도재관 (Porcelain-Fused-to-Metal, PFM) 0.2%의 10배. 모놀리식 전환으로 chipping은 사실상 소멸(Pjetursson 2018 SR, Koenig 2021 0% chipping).
+> - **베니어 지르코니아의 두 실패는 따로 읽는다(Pjetursson 2018 SR, 임플란트 단일관 5년)**: 재료 파절로 인한 실패는 2.1%로 금속도재관 (Porcelain-Fused-to-Metal, PFM) 0.2%의 10배지만, 베니어 chipping은 2.8% vs 2.9%로 같다. 모놀리식은 chipping 경로 자체를 없앤다(RCT 2편에서 0%: Kowar 2026, Pachiou 2026).
 > - **피로·과부하**: 같은 3Y-TZP(VITA YZ T)라도 노화 방식에 따라 피로강도가 반대로 움직인다 — 연속 수열노화+피로 516±38 MPa(감소) vs 교번 프로토콜 730±58 MPa(증가); 기전은 논문에서 확정되지 않음(Prado 2022). 그러나 Prettau는 LTD 조건 단독에서 전편 파절(Flinn 2014) — 브랜드간 차이 경고.
-> - **이갈이(Bruxism)**: 모놀리식 마진 완전성 31.6%까지 하락(Leitão 2022). 과하중 반복은 피로 파절 위험 직접 상승.
+> - **이갈이**: 이갈이(bruxism)와 모놀리식 지르코니아: Leitão 2022에 실린 이갈이 포함 연구 1편(84개 크라운)에서 변연 완전성 '우수' 비율이 31.6%로 낮았지만 같은 연구의 생존율은 98.8%였다. 근전도로 이갈이를 확진한 3년 RCT(Bömicke 2026, n=109, 교합장치 미사용)에서는 기술적 합병증이 0건이고 생존율 차이도 없었다(95.2% vs 95.8%). 드문 파절을 판정할 검정력은 부족하다.
 > - **안료 응집체**: 착색 다층 5Y-PSZ(Lava Esthetic A2·Bleach)에서 Er·Hf·Al 함유 안료 응집체(결정립 0.38–0.57 µm vs 주변 0.92 µm, 낮은 Y₂O₃) **내부에서만** 상전이 — 응집체 없는 Katana STML 대비 노화 저항·투명도·굴곡강도 낮음(Cokic 2024).
 > - **임상 의사결정 프레임**: 비이갈이·고하중 구치부 → 모놀리식 3Y-TZP(LTD 감시 필요), 심미 전치부 → 4Y/5Y-PSZ(LTD 안전, FS 충분 여부 두께 확인), 착색 다층 → 안료층 LTD 위험 인식.
 
@@ -32,7 +32,7 @@ tags: [zirconia, fracture, LTD, transformation-toughening, CAD-CAM, chipping, fa
 
 Zirconia's paradoxical fracture susceptibility stems from transformation toughening: the same t→m phase transformation (about 3–5% volume expansion) that provides KIc 3.5–4.9 MPa·m⁰·⁵ becomes a liability when uncontrolled moisture drives LTD — with 3Y-TZP losing up to 33% strength after 128 h at 134°C (Kohorst 2012) and clinical LTD onset confirmed at 6 months, progressing through 5 years (Koenig 2021/2024).
 
-Five fracture pathways converge clinically: (1) LTD surface microcracking (mainly 3Y-TZP; >30% cubic showed no monoclinic after 122 °C/8 h and was assumed highly resistant — Kengtanyakich 2020); (2) CAD/CAM milling gouge initiation (Kwon 2024); (3) veneering porcelain chipping (10× higher than PFM — Pjetursson 2018, eliminated by monolithic design); (4) fatigue under cyclic loading; (5) parafunctional overload (bruxism).
+Five fracture pathways converge clinically: (1) LTD surface microcracking (mainly 3Y-TZP; >30% cubic showed no monoclinic after 122 °C/8 h and was assumed highly resistant — Kengtanyakich 2020); (2) CAD/CAM milling gouge initiation (Kwon 2024); (3) veneer chipping (5-year incidence similar to PFM, 2.8% vs 2.9%, whereas material fracture was 10× higher, 2.1% vs 0.2% — Pjetursson 2018; chipping is eliminated by monolithic design); (4) fatigue under cyclic loading; (5) parafunctional overload (bruxism).
 
 Surface treatment paradox: grinding and polishing increase FS (900–934 vs 730 MPa — Sarabi 2024); glazing over a ground surface neither raised FS nor prevented t→m (41.8% after aging — Sarabi 2024), whereas glazing an intact surface blocked t→m (0% — Aflatoonian 2025) but left FS lower than deglazed/non-glazed discs (1093–1141 vs 1320–1338 MPa); brand-to-brand variability within the same 3Y-TZP class is clinically significant (Prettau failed catastrophically, ZirTough survived — Flinn 2014).
 
@@ -40,7 +40,7 @@ Surface treatment paradox: grinding and polishing increase FS (900–934 vs 730 
 
 지르코니아 파절의 역설: 변태강화(t→m, 약 3–5% 팽창)가 KIc 3.5–4.9 MPa·m⁰·⁵를 제공하지만, 동일한 상불안정성이 구강 내 습기에서 LTD를 유발 — 3Y-TZP는 134°C/128h 후 강도 ↓33%(Kohorst 2012), 임상 6개월부터 검출·5년 유의 진행(Koenig 2021/2024).
 
-임상 파절 5경로: ①LTD 표면 미세균열(주로 3Y-TZP; >30% 큐빅은 122 °C/8 h에서 단사정 미검출, 고저항 "가정" — Kengtanyakich 2020), ②CAD/CAM 밀링 결함 개시(Kwon 2024), ③베니어 chipping(PFM의 10배; 모놀리식으로 소멸 — Pjetursson 2018), ④피로 하중, ⑤이갈이 과부하.
+임상 파절 5경로: ①LTD 표면 미세균열(주로 3Y-TZP; >30% 큐빅은 122 °C/8 h에서 단사정 미검출, 고저항 "가정" — Kengtanyakich 2020), ②CAD/CAM 밀링 결함 개시(Kwon 2024), ③베니어 chipping(PFM과 비슷한 2.8% vs 2.9%, 재료 파절은 2.1% vs 0.2%로 10배 — Pjetursson 2018; chipping은 모놀리식으로 소멸), ④피로 하중, ⑤이갈이 과부하.
 
 표면처리 역설: 연삭·폴리싱 FS 증가(900–934 MPa vs 730 MPa; Sarabi 2024); 연삭 후 글레이징은 FS·LTD 보호 없음(단사정 41.8%; Sarabi), 무손상 표면 글레이징은 상전이 차단(0%)하나 FS는 비글레이징보다 낮음(Aflatoonian 2025); 동일 3Y-TZP 내 브랜드 차이 임상 유의(Prettau 전편 파절, ZirTough 생존 — Flinn 2014).
 
@@ -161,7 +161,7 @@ Pjetursson (2018, SR 35편, n=5,275 임플란트 지지 보철):
 
 ### 4.3 모놀리식의 trade-off
 
-Koenig (2021): 모놀리식 3Y-TZP에서 chipping 0% — 하지만 LTD 감시 필요. 이갈이 환자: 모놀리식도 마진 완전성 31.6%까지 하락(Leitão 2022 SR+MA).
+모놀리식 3Y-TZP는 LTD 감시가 필요하다(Koenig 2021, 2024). 이갈이(bruxism)와 모놀리식 지르코니아: Leitão 2022에 실린 이갈이 포함 연구 1편(84개 크라운)에서 변연 완전성 '우수' 비율이 31.6%로 낮았지만 같은 연구의 생존율은 98.8%였다. 근전도로 이갈이를 확진한 3년 RCT(Bömicke 2026, n=109, 교합장치 미사용)에서는 기술적 합병증이 0건이고 생존율 차이도 없었다(95.2% vs 95.8%).
 
 ---
 
@@ -188,7 +188,7 @@ Y-TZP 3종(Prettau·Zirprime·ZirTough, 0.2 mm 초박형 바): Prettau는 134°C
 |---|---|
 | 과얇은 두께 (< 0.5–1 mm) | 굴곡 중 임계응력 초과, 세대별 최소 두께 다름 |
 | 캔틸레버 (Cantilever) | 5년 생존 50–52%(Kasem 2026) — 연결부 비수복성 파절 |
-| 이갈이·브루시즘 | 반복 고하중, 모놀리식 마진 ↓31.6%(Leitão 2022) |
+| 이갈이·브루시즘 | 기전상 반복 고하중. 임상 자료는 엇갈림 — 변연 완전성 31.6%(1개 연구, Leitão 2022) vs 3년 RCT 기술적 합병증 0건([[dental-materials/zirconia/bomicke-2026-ceramic-crowns-sleep-bruxism-rct]]) |
 | 고속소결 | ~90분 소결 — FS·투명도는 통상소결(~7 h)과 유의차 없음, LTD 단사정 분율은 일부 군에서만 유사, 와이블 신뢰도는 제품별 상이(Liu 2022, Y-PSZ 5종) ⚠️ |
 
 ---
