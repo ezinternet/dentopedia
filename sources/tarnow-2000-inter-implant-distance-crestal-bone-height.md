@@ -16,32 +16,32 @@ source_url: https://doi.org/10.1902/jop.2000.71.4.546
 
 ## Three-line Summary
 
-Retrospective radiographic study (J Periodontol 2000; n=36 patients, each with 2 adjacent external-hex bone-level implants) measuring inter-implant crestal bone loss and lateral bone loss per implant.
+Retrospective radiographic study (J Periodontol 2000; n=36 patients, each with 2 adjacent implants) measuring inter-implant crestal bone loss and lateral bone loss per implant.
 
 Inter-implant crestal bone loss was 1.04 mm when IID ≤3 mm vs 0.45 mm when IID >3 mm; lateral bone loss was ~1.34–1.40 mm per implant shoulder, and the ≥3 mm guideline derives mechanistically from two overlapping ~1.4 mm zones summing to ~2.8 mm.
 
-The foundational "3 mm IID rule" applies to pre-platform-switching external-hex implants — modern internal-conical platform-switched designs may perform differently, and subsequent case series have challenged direct applicability to contemporary implant systems.
+The foundational "3 mm IID rule" comes from a 2000 study whose abstract does not state the implant connection — modern internal-conical platform-switched designs may perform differently, and subsequent case series have challenged direct applicability to contemporary implant systems.
 
 ## 세줄요약
 
-후향적 방사선 연구(J Periodontol 2000; n=36명, 각 인접 외부육각 골수준 임플란트 2개) — 임플란트 간 치조정 골소실 및 임플란트당 측방 골소실 정량.
+후향적 방사선 연구(J Periodontol 2000; n=36명, 각 인접 임플란트 2개) — 임플란트 간 치조정 골소실 및 임플란트당 측방 골소실 정량.
 
 임플란트 간 치조정 골소실: IID ≤3 mm → 1.04 mm, IID >3 mm → 0.45 mm; 측방 골소실 ~1.34–1.40 mm/임플란트; ≥3 mm 가이드라인은 두 측방 골소실 구역(각 ~1.4 mm)이 겹치는 기전에서 도출됨.
 
-"임플란트 간격 3 mm 룰"의 원조 논문이나 플랫폼 교환 이전 외부육각 임플란트 기준 — 현대 내부원추형·플랫폼교환 시스템에 그대로 적용하면 과도하게 보수적일 수 있음.
+"임플란트 간격 3 mm 룰"의 원조 논문이나 초록에 임플란트 연결부 형태가 없음 — 현대 내부원추형·플랫폼교환 시스템에 그대로 적용하면 과도하게 보수적일 수 있음.
 
 ## 1. Document Information
 - **Journal**: Journal of Periodontology 2000;71(4):546-9
 - **Study type**: Radiographic observational (retrospective)
 - **n**: 36 patients with 2 adjacent implants each (72 implants total)
-- **System**: External hex, bone-level implants (pre-platform-switching era)
+- **System**: implant connection not stated in the abstract (full text not held)
 - **Note**: Foundational paper that established the "3 mm IID" guideline
 
 ## 2. Key Contributions
 - Demonstrated lateral component of bone loss (1.34–1.40 mm per implant)
 - Quantified IID threshold: ≤3 mm → significantly more crestal bone loss
 - Explained mechanism: when two lateral bone loss zones overlap (each ~1.4 mm), the interimplant bone is lost
-- Clinical implication: papilla height correlates with bone crest height → IID <3 mm → no papilla
+- Clinical implication: papilla height correlates with bone crest height → a lower crest may determine whether the papilla is present (papilla not measured in this study)
 
 ## 3. Methodology
 - Radiographic measurements at 36 patients with 2 adjacent implants
@@ -59,7 +59,7 @@ The foundational "3 mm IID rule" applies to pre-platform-switching external-hex 
 - **Mechanism**: two lateral loss zones (~1.4 mm each) = total 2.8 mm needed to prevent overlap → guideline of ≥3 mm
 
 ## 5. Limitations
-- External hex implants only (no platform-switching, no internal conical)
+- Implant connection type is not stated in the abstract
 - Single-center, no statistical power calculation reported
 - Modern implant designs may perform differently
 
