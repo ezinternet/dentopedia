@@ -24,12 +24,8 @@ tags:
   - pain-control
   - rct
 relations:
-  - type: companion-to
+  - type: refines
     target: local-anesthesia/gulnahar-2023-articaine-lidocaine-ianb-implant-surgery-rct
-  - type: companion-to
-    target: local-anesthesia/panya-2025-lidocaine-mepivacaine-ianb-comparison-rct
-  - type: companion-to
-    target: local-anesthesia/li-2025-anesthesia-protocols-symptomatic-irreversible-pulpitis-meta-analysis
 ---
 
 ## Three-line Summary
