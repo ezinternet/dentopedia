@@ -18,6 +18,7 @@ source_papers:
   - wiki/immediate-implant/gap-grafting/mansouri-2025-flapless-immediate-implant-bone-grafting-sr-ma.md
   - wiki/bone-regeneration/ridge-preservation/araujo-2009-ridge-alterations-flap-vs-flapless.md
   - wiki/implants/soft-tissue/bhowmick-2022-flapless-conventional-soft-tissue-esthetics.md
+  - wiki/digital-workflow/shirani-2026-computer-assisted-vs-freehand-implant-placement-sr-ma.md
 tags: [flapless, flapped, crestal-bone-loss, marginal-bone-loss, implant-failure, minimally-invasive, postoperative-pain, overview]
 ---
 
@@ -71,6 +72,12 @@ Flapless (transmucosal punch) implant surgery is marketed as less traumatic, les
 2. **Augmentation needed, dehiscence/fenestration anticipated, visualization required, thin or deficient keratinized mucosa to manage** → flapped, for access and graft/membrane control.
 3. **If flapless is chosen** → use CBCT-based planning ± a surgical guide to compensate for the loss of direct visual control (angulation error and cortical perforation are the inherent flapless risks). Do not extrapolate "flapless = ridge preservation" to extraction alone (Araujo 2009).
 4. **Immediate implants** → flapless preserves about 0.5 mm more horizontal buccal bone in mostly intact sockets, with unclear clinical relevance (Pitman 2023); if a ≥2 mm buccal gap is present, gap grafting is the higher-leverage variable (Mansouri 2025).
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[digital-workflow/shirani-2026-computer-assisted-vs-freehand-implant-placement-sr-ma]] [sr+ma, abstract-only] — meta-analysis of 9 RCTs: freehand placement had lower marginal bone loss than tissue-supported guided placement (P=.03) and fewer biologic complications (P=.04), with survival above 98% in both. A tissue-supported flapless guide is not automatically the gentler option.
 
 ## Evidence Conflicts & Gaps
 
