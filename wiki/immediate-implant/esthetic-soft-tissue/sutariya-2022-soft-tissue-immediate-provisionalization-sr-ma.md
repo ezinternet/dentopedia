@@ -13,35 +13,49 @@ source_collection: external
 tags: ['PES', 'immediate provisionalization', 'pink esthetic score', 'IIP', 'mid-facial recession']
 ---
 
+> [!warning] Correction (2026-12-22)
+> Re-read against the full text. Earlier versions claimed equivalent survival (not an outcome of this review) and less midfacial recession (not significant). They also missed that only 2 of the 7 studies in the PES analysis had a comparison group.
+
 ## Three-line Summary
-PRISMA SR+MA with GRADE assessment of soft-tissue esthetic outcomes (primary: PES; secondary: BoP, PD, papillary recession, midfacial mucosal recession) in anterior maxillary immediate implants with vs without immediate provisionalization (IP).
 
-The IP group trended toward better PES and reduced midfacial mucosal recession; survival was equivalent — findings concordant with Pitman 2022 and Qin 2023.
+SR+MA of nine studies (4 RCTs, 4 prospective, 1 retrospective; 404 patients, 435 implants; ≥1 year) on soft-tissue esthetics of anterior maxillary immediate implants with vs without immediate provisionalization (IP).
 
-Immediate provisionalization is recommended when sufficient primary stability exists; the Indian Prosthodontic Society publication gives this guideline regional relevance in South Asian clinical practice.
+IP favored PES (MD 1.54, 95% CI 0.82–2.27, I² 83%) and distal papillary recession (MD −0.32 mm, 95% CI −0.50 to −0.13); midfacial recession (MD −0.47 mm, 95% CI −1.01 to 0.07) and mesial papillary recession were not significant.
+
+The PES result is weak evidence: only two of its seven studies had a group without IP, and the authors attribute the high heterogeneity to this.
 
 ## 세줄요약
-전치부 상악 즉시식립에서 즉시임시치관(IP) 유무에 따른 PES 중심 연조직 심미 결과 PRISMA SR+MA (GRADE 적용); BoP·PD·치유두·midfacial mucosal recession 보조 평가.
 
-IP 군에서 PES 약간 우위·midfacial mucosal recession 감소 경향; 생존율 동등 — Pitman 2022, Qin 2023과 일관된 결론.
+상악 전치부 즉시식립에서 즉시 임시보철 (Immediate Provisionalization, IP) 유무에 따른 연조직 심미를 본 연구 9편(RCT 4, 전향 4, 후향 1; 404명, 임플란트 435개, 1년 이상)의 체계적 문헌고찰·메타분석 (Systematic Review and Meta-Analysis, SR+MA).
 
-1차안정성 충분 시 즉시임시치관 권장; Indian Prosthodontic Society 게재로 남아시아 임상 가이드라인에 영향.
+IP군에서 핑크 심미 점수 (Pink Esthetic Score, PES)가 높고 (MD 1.54, 95% CI 0.82–2.27, I² 83%) 원심 유두 퇴축이 적었으나 (MD −0.32 mm, 95% CI −0.50–−0.13), 순측 중앙 퇴축 (MD −0.47 mm, 95% CI −1.01–0.07)과 근심 유두는 유의차 없음.
+
+PES 결과는 근거가 약하다: 통합한 7편 중 IP를 하지 않은 비교군이 있는 연구는 2편뿐이고, 저자도 높은 이질성의 이유로 이 점을 들었다.
 
 ## Summary
-PRISMA-compliant SR+MA on PES and secondary soft tissue outcomes (BoP, PD, plaque index, mesial/distal papillary recession, midfacial mucosal recession) of immediately placed implants in anterior maxilla with vs without IP. MEDLINE/Cochrane/Science Direct/GS, English-only, no time limit. Evidence Project RoB tool. GRADE for evidence quality.
+Sutariya et al. asked whether an immediate provisional improves pink esthetics. The pooled PES difference is significant, but it draws on seven studies of which only two compared IP with no IP. Every secondary outcome rests on one or two comparative studies. Implant survival was not analyzed.
 
 ## Key Contributions
-- 핵심 데이터는 Results 섹션 참조.
-- 자세한 contribution은 원문 Introduction/Discussion 참고.
+- One of the few reviews to pool PES for this comparison
+- Separates mesial and distal papillae: only the distal difference was significant
 
 ## Methodology
-PRISMA. Two reviewers. Evidence Project RoB tool. GRADE. Random-effects MA.
+MEDLINE, Cochrane CENTRAL, ScienceDirect and Google Scholar, English only; 213 records → 9 studies. Evidence Project risk-of-bias tool (all nine rated low); random-effects model in RevMan 5.4; GRADEpro. Full text checked.
 
 ## Results
-(본문 기반: IP 군이 PES 약간 우위; midfacial mucosal recession 감소 경향; 생존율 동등.)
+
+| Outcome | IP vs no IP | I² | Comparative studies |
+|---|---|---|---|
+| PES | MD 1.54 (95% CI 0.82–2.27), P<0.0001 | 83% | 2 of 7 |
+| Midfacial mucosal recession | MD −0.47 mm (95% CI −1.01 to 0.07), P=0.09 | 89% | 2 |
+| Mesial papillary recession | MD −0.10 mm (95% CI −0.31 to 0.10), P=0.33 | 35% | 2 |
+| Distal papillary recession | MD −0.32 mm (95% CI −0.50 to −0.13), P=0.0007 | 0% | 2 |
+| Probing depth | MD 0.17 mm (95% CI −0.13 to 0.48), P=0.26 | 73% | 2 |
+| Bleeding on probing | MD 4.00 (95% CI −1.15 to 9.15), P=0.13 | – | 1 |
+| Plaque index | MD −1.00 (95% CI −7.56 to 5.56), P=0.77 | – | 1 |
 
 ## Clinical Relevance
-Qin 2023, Pitman 2022와 일관된 결론. 전치부 IIP에서 1차 안정성 충분 시 IP 권장. Indian Prosthodontic Society 발표로 동남아 임상 가이드라인에 영향.
+The authors rate the evidence as moderate quality and favor IP in the esthetic zone. Given the missing comparison groups and non-randomized studies, treat the PES gain as provisional; the midfacial direction matches Pitman 2022 and Qin 2023 but is not significant here.
 
 ## Related Papers
 - [[immediate-implant/esthetic-soft-tissue/pitman-2022-immediate-implant-provisionalization-sr-ma]] — 동일 주제 Cosyn SR+MA
@@ -50,5 +64,5 @@ Qin 2023, Pitman 2022와 일관된 결론. 전치부 IIP에서 1차 안정성 �
 - [[immediate-implant/esthetic-soft-tissue/kinaia-2017-soft-tissue-changes-around]] — together with pitman-2022 and qin-2023, partially supersedes this earlier (2017) SR+MA's provisionalization-vs-not sub-analysis; Kinaia's separate IIP-vs-CIP and gingival-biotype findings are untouched.
 
 ## Sources
-- Source: 
+- Source: `sutariya-2022-soft-tissue-immediate-provisionalization-sr-ma.md`
 - PDF: `sutariya-2022-soft-tissue-immediate-provisionalization-sr-ma.pdf`
