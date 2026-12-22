@@ -171,6 +171,12 @@ Two distinct closes:
 - OHRQoL/PROM instrument validation in dentistry remains insufficient (Doğramacı 2023). [확인]
 - Korean dental-school curriculum alignment with Khalifah's 26-skill taxonomy is unmapped. [미검증]
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[removable-partial-denture/campbell-2017-rpd-clinical-need-for-innovation]] [narrative-review, abstract-only] — narrative review: almost 40% of patients stop using their removable partial denture within five years. Tell patients that a surviving prosthesis is not always a used one before they choose.
+
 ## Related Pages
 
 - [[overviews/behavioral-dentistry-overview]] — master category map (4 parallel axes); this page is its encounter-flow re-cut.
