@@ -10,8 +10,8 @@ category: [implants/full-arch]
 evidence_level: retrospective
 source_collection: pubmed-text
 full_text: false
-text_path: /Users/oracleneo/llm-wiki/papers/mijiritsky-2026-segmented-full-arch-digital-workflow-mandible-pubmed.txt
-text_filename: mijiritsky-2026-segmented-full-arch-digital-workflow-mandible-pubmed.txt
+text_path: /Users/oracleneo/llm-wiki/papers/mijiritsky-2026-segmented-full-arch-digital-workflow-mandible.txt
+text_filename: mijiritsky-2026-segmented-full-arch-digital-workflow-mandible.txt
 tags: [segmented-prosthesis, digital-workflow, mandible, full-arch, ISFCD, peri-implantitis, survival, intraoral-scan]
 relations:
   - type: reinforces
