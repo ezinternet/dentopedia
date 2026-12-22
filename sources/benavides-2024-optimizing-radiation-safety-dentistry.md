@@ -35,7 +35,7 @@ CBCT는 저선량 촬영으로 동등한 진단 정보를 얻을 수 없을 때�
 
 ## Key Contributions
 
-- Comprehensive effective dose table: FMS adult digital/rect collimation = 34.9 μSv; bitewing digital single = 0.3–1.4 μSv; panoramic CCD = 14.2–30.0 μSv; CBCT small FOV adult = 19–652 μSv; CBCT large FOV adult = 68–1,073 μSv
+- Comprehensive effective dose table: FMS adult, PSP or F-speed film with rectangular collimation = 34.9 μSv; bitewing digital single = 0.3–1.4 μSv; panoramic CCD = 14.2–30.0 μSv; CBCT small FOV adult = 19–652 μSv; CBCT large FOV adult = 68–1,073 μSv
 - Priority recommendations explicitly flagged: (1) ALARA compliance, (2) digital sensors, (3) rectangular collimation, (4) CBCT only when necessary, (5) smallest FOV for CBCT
 - Distinguishes regulations (OSHA, FDA, state) from professional recommendations (ADA, NCRP, ICRP)
 - Handheld FDA-cleared devices: must follow specific handling guidance; backscatter shield essential
@@ -61,7 +61,7 @@ CBCT는 저선량 촬영으로 동등한 진단 정보를 얻을 수 없을 때�
 | FMS 18-image adult, digital rect | 34.9 μSv | 4 days |
 | FMS 18-image adult, round | 170.7 μSv | 20 days |
 | Bitewing digital single | 0.3–1.4 μSv | <1 day |
-| 4 BWX, digital rect | 3.4–5.0 μSv | <1 day |
+| 4 BWX, PSP or F-speed film, rectangular | 3.4–5.0 μSv | <1 day |
 | Panoramic CCD | 14.2–30.0 μSv | 2–3.5 days |
 | Cephalometric | 2.0–10.0 μSv | <1–1.3 days |
 | CBCT adult small FOV | 19–652 μSv | 2–77 days |
