@@ -18,10 +18,6 @@ tags:
   - microhardness
   - photoinitiator
   - systematic-review
-relations:
-  - target: resin/parra-gatica-2023-flowable-bulk-fill-composites-sr
-    type: related
-    note: Both SRs evaluate physicochemical properties (DC, hardness, flexural strength) of resin composites
 ---
 
 ## Three-line Summary
