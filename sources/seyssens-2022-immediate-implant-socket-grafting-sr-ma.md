@@ -12,19 +12,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA (Cosyn, 15 RCT, n=577명, 604 임플란트 IIP+SG 298 vs
+SR+MA of 15 RCTs (577 patients, 604 single immediate implants: 298 with and 306 without socket grafting (SG); mean follow-up 4–36 months; search to August 2021).
 
-IIP 306, follow-up 4-36개월): IIP 시 implant-socket gap에 골이식 (SG)
+SG gave 0.59 mm (95% CI 0.41–0.78) or 54% less horizontal buccal bone resorption and 0.58 mm (95% CI 0.28–0.88) less midfacial recession; mesial papillae and vertical buccal bone were not significantly affected.
 
-동반 vs 비동반 — hard tissue·일부 soft tissue 보존 유의.
+The authors make a moderate (GRADE) recommendation for SG as an adjunct; only two RCTs were at low risk of bias, and data were insufficient to pool PES or marginal bone level.
 
 ## 세줄요약
 
-SR+MA (Cosyn, 15 RCT, n=577명, 604 임플란트 IIP+SG 298 vs
+단일 즉시식립에서 임플란트-발치와 간극 골이식 (Socket Grafting, SG) 유무를 비교한 RCT 15편(577명, 임플란트 604개: 이식 298, 무이식 306; 평균 추적 4–36개월)의 체계적 문헌고찰·메타분석 (Systematic Review and Meta-Analysis, SR+MA).
 
-IIP 306, follow-up 4-36개월): IIP 시 implant-socket gap에 골이식 (SG)
+이식군의 수평 협측 골 흡수가 0.59 mm (95% CI 0.41–0.78), 즉 54% 적었고 순측 중앙 퇴축도 0.58 mm (95% CI 0.28–0.88) 적었다; 근심 유두와 수직 협측 골은 유의차 없음.
 
-동반 vs 비동반 — hard tissue·일부 soft tissue 보존 유의.
+저자는 SG를 보조 술식으로 중등도(GRADE) 권고했으며, 비뚤림 위험이 낮은 RCT는 2편뿐이고 핑크 심미 점수 (Pink Esthetic Score, PES)와 변연골은 자료가 부족해 통합하지 못했다.
 
 ## 1. Document Information
 - **Title**: Immediate implant placement with or without socket grafting: A systematic review and meta-analysis
@@ -34,22 +34,27 @@ IIP 306, follow-up 4-36개월): IIP 시 implant-socket gap에 골이식 (SG)
 - **DOI**: 10.1111/cid.13079
 - **Study Type**: sr+ma
 - **Category**: immediate-implant
+- **Correction (2026-12-22)**: Earlier versions gave no effect sizes and cited this paper for equivalent survival and for a ≥2 mm gap threshold. The abstract reports neither; the threshold comes from other sources ([[immediate-implant/gap-grafting/sanz-2017-bone-graft-gap-immediate-implant-rct]] selected gaps ≥3 mm).
 
 ## 2. Key Contributions
-To assess effect of grafting gap between implant surface and alveolar socket on hard/soft tissue changes following single IIP. PubMed/WoS/Embase/Cochrane to Aug 2021. RCTs comparing IIP+SG vs IIP only. 15 RCTs included.
+- RCT-only effect size for gap grafting: 0.59 mm horizontal bone, 0.58 mm midfacial level
+- Shows a soft-tissue as well as a bone benefit
 
 ## 3. Methodology
-PRISMA. Two reviewers. Cochrane RoB. Random-effects MA.
+PubMed, Web of Science, Embase, Cochrane plus manual search to August 2021; 3,627 records → 15 RCTs. **Abstract-level extraction**: the held PDF contains the abstract and references only, so per-study data and methods details could not be checked.
 
 ## 4. Key Results
-- 15 RCTs; 577 patients, 604 implants (IIP+SG 298 in 292 pt, IIP 306 in 285 pt).
-- Follow-up 4-36 mo.
-- Socket grafting: horizontal hard tissue loss 유의하게 감소.
-- Buccal bone thickness 보존, vertical soft tissue change 일부 우위.
-- Implant survival 동등.
+
+| Outcome | SG vs no SG |
+|---|---|
+| Horizontal buccal bone resorption | 0.59 mm less (95% CI 0.41–0.78), 54%, p<0.001 |
+| Midfacial soft-tissue level | 0.58 mm less apical migration (95% CI 0.28–0.88), p<0.001 |
+| Distal papillary recession | MD 0.60 mm (95% CI −0.08 to 1.28), p=0.080, trend |
+| Mesial papilla, vertical buccal bone | NS |
+| Horizontal midfacial change, PES, marginal bone, probing depth, BoP | Insufficient data |
 
 ## 5. Clinical Relevance
-단일 즉시식립에서 jump space ≥2 mm 시 골이식 (xenograft 등) 동반 standard. Cosyn 시리즈 4편 중 핵심. Pitman 2023/2022 + Seyssens 2021과 함께 'immediate placement bundle' 의사결정 근거.
+Supports gap grafting as a routine adjunct at single immediate implants. Choose the gap width at which to graft from papers that tested it, not from this review.
 
 ## 6. Related Work
 - [[immediate-implant/esthetic-soft-tissue/seyssens-2021-immediate-implant-connective-tissue-graft-sr-ma]] — Cosyn 시리즈 — CTG
@@ -58,4 +63,4 @@ PRISMA. Two reviewers. Cochrane RoB. Random-effects MA.
 - [[immediate-implant/gap-grafting/mansouri-2025-flapless-immediate-implant-bone-grafting-sr-ma]] — flapless + 골이식 SR+MA
 
 ## 7. Limitations and Future Work
-- 자세한 한계·후속 연구 방향은 원문 Discussion/Conclusion 참고.
+- See the risk-of-bias and missing-data notes above.
