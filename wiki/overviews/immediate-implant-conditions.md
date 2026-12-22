@@ -24,7 +24,7 @@ source: synthesis
 > - 이 우산리뷰는 심미 (PES·점막 퇴축)를 정량 보고하지 않고 IT/ISQ 임계값도 "논쟁 중"이라며 제시하지 않음 → Type-1의 결정 축(심미)과 IT ≥35 + ISQ ≥70 규칙은 **바뀌지 않음**. 서술적 종합 (narrative synthesis)이며 포함 SR 목록 미공개·본문 인용번호가 참고문헌과 불일치해 개별 수치의 원출처 추적 불가 — 보강 근거로만 사용.
 > - 서베일런스 (2026-11-24): 2021–2026 PubMed 우산리뷰 검색에서 신규 우산리뷰 없음; Cochrane 연조직 증대 overview (PMID 40662426)와 즉시 vs 지연 식립 우산리뷰 (PMID 42674793)는 프로토콜만 존재 → 출판 시 재확인.
 > - 타이밍 비교: 생존은 Type 1~4 모두 95% 이상, 차이는 심미. Type 1은 치료기간 단축 이득 vs 심미 위험 (20–30% 점막 퇴축, Buser 2017)의 trade-off.
-> - 장기 결과: 1년 단일치 즉시부하 생존 95.1–98.9% (MBL −0.30mm), 5년 97.1% (MBL −0.32mm, PES 7.2/14). 점막 퇴축은 1–6개월에 가장 큼.
+> - 장기 결과: 단일치 즉시부하 5년 생존 97.1% (MBL −0.32mm, PES 7.2/14). 점막 퇴축은 1–6개월에 가장 큼.
 > - 소켓실드 (Socket Shield): 협측골 −0.5mm 우위이나 실드 노출 합병증 5–17% — 증례보고 위주로 장기 예측성 불명확. 표준 프로토콜 (gap 충전+임시치관+연조직 이식)이 더 안전. [미검증]
 > - 7대 임상원칙: CBCT 5항목 평가 → 3대 위험인자 확인 → gap ≥2mm 충전 → 즉시 임시치관 적극 → IT ≥35 Ncm 1차 기준 (ISQ 단독 금지) → 소켓실드 보류 → 환자에게 20–30% 퇴축 위험 사전 동의.
 
@@ -152,7 +152,7 @@ LLM-Wiki `immediate-implant/` 24편 합성. SR+MA 4편 · SR 2편 · RCT 4편 ·
 | **sr+ma** | [[immediate-implant/esthetic-soft-tissue/pitman-2022-immediate-implant-provisionalization-sr-ma]] | 임시치관 vs 비장착: **생존 유의차 없음, 순측 중앙 퇴축 0.87 mm 적음(온전한 발치와, GRADE 낮음); 유두 차이 없음** |
 | **prospective(n=35, 1yr)** | [[immediate-implant/esthetic-soft-tissue/kan-2003-immediate-placement-provisionalization-anterior]] | 상악 전치 즉시 임시치관: 100% 생존, MBL −0.26mm, 퇴축 −0.55mm, 환자 만족 100% |
 | **sr** | [[immediate-implant/loading-protocol/wittneben-2023-immediate-implant-loaded-single-crown-sr]] | 5년 생존 97.1%, MBL −0.32mm, PES 7.2 |
-| **sr+ma** | [[immediate-implant/esthetic-soft-tissue/gaddale-2024-immediate-implant-loading-esthetic-tissue-sr-ma]] | 심미부 즉시식립+즉시부하: 생존 95.1–98.9%, 1년 MBL −0.30mm |
+| **sr+ma** | [[immediate-implant/esthetic-soft-tissue/gaddale-2024-immediate-implant-loading-esthetic-tissue-sr-ma]] | 심미부 즉시식립+즉시부하 (16편, 초록): 지연식립 대비 골수준·유두 차이 없음, 생존 비슷, 합병증은 더 많음 |
 
 [확인] **즉시 임시치관은 심미부에서 적극 권장.** 단, 비기능부하 (no occlusal contact) 원칙.
 
@@ -203,7 +203,7 @@ LLM-Wiki `immediate-implant/` 24편 합성. SR+MA 4편 · SR 2편 · RCT 4편 ·
 |---|---|---|
 | **umbrella review (narrative, 24 SR/MA, ~8,063 pts / 18,373 implants)** | [[implants/loading-protocol/rismanchian-2025-immediate-nonimmediate-loading-umbrella-review]] | Single-implant IL (≤48 h) vs NIL (3–6 mo): survival IL 92–97.8% vs NIL 95–99%, MBL IL 0.2–1 vs NIL 0.1–0.8 mm (larger in year 1), prosthetic complications similar — all NS. Placement×loading subgroup: IPIL 99.6% (95% CI 98.5–100) vs IPDL 97.9% (95.6–100), overlapping CIs |
 
-**Applicability limit — read before using this for a Type-1 case.** This umbrella is about loading *timing*, not placement timing. Its inclusion criterion is "IL vs NIL in single-tooth implants"; it does not stratify healed vs fresh-socket sites, so most of the pooled evidence is mixed or healed-site. The only number that speaks directly to Type-1 immediate placement is the IPIL vs IPDL subgroup above, and those CIs overlap. It also (a) does not separate non-occlusal immediate provisionalization from occlusal loading, (b) reports no quantitative esthetic outcomes (PES, midfacial recession), which are the deciding axis for Type-1 (§2.4), and (c) gives no IT/ISQ threshold, calling it "still debated". So it **reinforces** the held single-crown figures (Wittneben 2023 5-yr 97.1%; Gaddale 2024 1-yr 95.1–98.9%) that loading timing on its own does not drive survival when primary stability is adequate. It does **not** refine the IT ≥35 Ncm + ISQ ≥70 rule (§4.1) or the esthetic-risk framing.
+**Applicability limit — read before using this for a Type-1 case.** This umbrella is about loading *timing*, not placement timing. Its inclusion criterion is "IL vs NIL in single-tooth implants"; it does not stratify healed vs fresh-socket sites, so most of the pooled evidence is mixed or healed-site. The only number that speaks directly to Type-1 immediate placement is the IPIL vs IPDL subgroup above, and those CIs overlap. It also (a) does not separate non-occlusal immediate provisionalization from occlusal loading, (b) reports no quantitative esthetic outcomes (PES, midfacial recession), which are the deciding axis for Type-1 (§2.4), and (c) gives no IT/ISQ threshold, calling it "still debated". So it **reinforces** the held single-crown evidence (Wittneben 2023 5-yr 97.1%; Gaddale 2024 survival similar to delayed placement, abstract-only) that loading timing on its own does not drive survival when primary stability is adequate. It does **not** refine the IT ≥35 Ncm + ISQ ≥70 rule (§4.1) or the esthetic-risk framing.
 
 **Appraisal caveats** (PDF re-read 2026-11-25): (1) the synthesis is narrative, with no new pooled effect; (2) the 24 included SRs are not listed (Table 1 is an empty extraction template) and the quality-scoring results are not reported; (3) in-text citation numbers in the Results do not match the reference list. For example, the IPIL/IPDL figures are attributed to ref [21], which is the 2004 ITI loading consensus statement, so the original source of each number cannot be traced and should be treated as re-cited and secondhand; (4) the PRISMA diagram says 48 included studies but the text says 24 SRs. One flagged outlier MA reported higher IL failure (RR 4.76, 95% CI 1.74–13.02) *even with non-occlusal provisional crowns*. Its source is also untraceable, but it is a reason not to treat non-occlusal provisionalization as risk-free when primary stability is marginal.
 
@@ -215,7 +215,7 @@ LLM-Wiki `immediate-implant/` 24편 합성. SR+MA 4편 · SR 2편 · RCT 4편 ·
 
 | 시점 | 생존율 | MBL | 출처 |
 |---|---|---|---|
-| 1년 (단일치 즉시부하) | 95.1–98.9% | −0.30mm | Gaddale 2024 SR+MA |
+| ≥1년 (심미부 즉시식립+즉시부하) | 지연식립과 비슷 | 지연식립과 차이 없음 | Gaddale 2024 SR+MA (초록, 수치 미보고) |
 | 1년 (즉시 임시치관) | 100% | −0.26mm | Kan 2003 prospective |
 | 5년 (즉시부하 단일치) | 97.1% | −0.32mm | Wittneben 2023 SR |
 | 1–5년 (전악 즉시) | >97% | 0.29–1.48mm | Heimes 2025 narrative |
