@@ -23,13 +23,6 @@ tags:
   - restoration-timing
   - meta-analysis
   - immediate-implant
-relations:
-  - type: related
-    target: immediate-implant/loading-protocol/huynh-ba-2018-immediate-loading-vs-early-conventional
-  - type: related
-    target: immediate-implant/loading-protocol/markovic-2024-immediate-vs-early-loading-immediately-placed
-  - type: related
-    target: immediate-implant/loading-protocol/esposito-2015-immediate-loading-vs-delayed-anterior-rct
 ---
 
 > **abstract-only** — full text not retrieved (OA: none; built from PubMed abstract only. DOI: [10.1902/jop.2012.120099](https://doi.org/10.1902/jop.2012.120099))
