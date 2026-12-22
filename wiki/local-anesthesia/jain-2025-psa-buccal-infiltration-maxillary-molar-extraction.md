@@ -19,11 +19,6 @@ tags:
   - technique-comparison
   - complications
   - rct
-relations:
-  - type: companion-to
-    target: local-anesthesia/hamad-2025-buffered-lidocaine-infiltration-extraction-rct
-  - type: companion-to
-    target: local-anesthesia/gulnahar-2023-articaine-lidocaine-ianb-implant-surgery-rct
 ---
 
 ## Three-line Summary
