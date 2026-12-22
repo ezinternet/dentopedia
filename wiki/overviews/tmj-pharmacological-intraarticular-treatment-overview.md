@@ -30,7 +30,7 @@ relations:
 > - **이 오버뷰가 다루는 것**: 악관절증 (Temporomandibular Disorder, TMD) 전 아형에 걸쳐 약물·주사 치료를 근거 계층으로 정리 — 기존 비약물 물리치료 오버뷰 ([[overviews/conservative-physical-therapy-myofascial-tmd-ladder]])와 염증성 관절염 오버뷰 ([[overviews/tmj-inflammatory-arthritis-overview]])의 "약물 공백"을 메운다.
 > - **가장 중요한 전제**: TMD는 단일 질환이 아니다 — **근육형 (Myogenous/Myofascial) vs 관절내형 (Intra-articular)** 두 축이 아예 다른 약물 논리를 요구한다. 같은 "TMD"에 스테로이드·히알루론산을 쓸지, 보툴리눔독소·시클로벤자프린을 쓸지는 이 분류에 달려 있다.
 > - **관절내형 (iTMD) — 최대 NMA (Al-Hamed 2026, 23 RCT, 1264명)**: 원판 변위 (Disc Displacement, DD)에서 MESNA·히알루론산 (Hyaluronate, HA) 관절강세척이 단기+장기 통증 유의 감소; 악관절 골관절염 (TMJ Osteoarthritis, OA)에서 팔미토일에탄올아미드 (Palmitoylethanolamide, PEA)·아보카도-콩 추출물 단기, 글루코사민 (Glucosamine)+HA 장기 통증·최대개구량 (Maximum Mouth Opening, MMO) 개선 — **전부 낮음~매우 낮음 근거, MCID 미달 추정치 다수**.
-> - **관절강세척 보조 주사제 위계 (Zhang 2024 SR)**: HA > PRP(유망, 이질성 큼) > 코르티코스테로이드(단기만, 연 1–3회 연골 손상 한계) — 식염수 단독 세척도 의미 있는 효과.
+> - **관절강세척 보조 주사제 순위 (Zhang 2024 NMA, RCT 40편) [2026-12-22 원문 대조 정정]**: 1개월 HA+PRP, 3개월 i-PRF, 6개월 이상 골수흡인농축물 (Bone Marrow Aspirate Concentrate, BMAC)이 1위 — 단 세 약제 간 유의차는 없고, 3개월에 위약·세척보다 유의하게 나은 것은 i-PRF뿐. HA 단독은 중위권, 코르티코스테로이드는 하위권.
 > - **i-PRF 결정적 근거 (Bader Alzamanan 2026, TSA 확인)**: 관절강세척 + 주입형 혈소판농축섬유소 (Injectable Platelet-Rich Fibrin, i-PRF) 통증 MD −1.62 VAS (95% CI −2.28~−0.96), 3·6·9–12개월 유지; MMO +5.03 mm — **TSA가 통증 결과를 결론적·충분 검정력으로 확인** (추가 시험 불필요). 단 높은 이질성(I²=73–85%).
 > - **근육형 (Myogenous) — 보툴리눔독소 (Botulinum Toxin A, BTX-A)**: 근막통증에서 위약 대비 근거가 엇갈림 (Zhu 2020 유의 감소, Saini 2024 비유의) — **MMO는 무효**. **[2026-12-16 하향]** RCT만 모은 최신 SR(De Santana 2026, 10 RCT)에선 위약(식염수) 대비 **일관된 우월성이 없고** 불응성 근막통 시험에서만 약 50% 통증 감소; 효과 8–24주, 40–100 U 범위 용량-반응 없음 → **보존치료 실패한 선택된 불응 환자 한정**.
 > - **[2026-12-16 추가] 관절강세척 '단독'의 우월성은 입증 안 됨**: 비교군을 보존치료·관절내 주사·관절경까지 넓힌 32 RCT(n = 1,247)에서 통증 차이 없음 (VAS MD −0.25, p = 0.55), 개구량은 오히려 비교군 우세 (Valenzuela-Fuenzalida 2026, 매우 낮음). 또한 관절강세척 메타분석들은 I² 85–98% 이질성·mm 결과에 표준화평균차를 쓰는 문제로 통합치가 해석 불가할 수 있다 (Fuentes-Barría 2026 서신) — 아래 i-PRF 수치(I² 73–85%)도 방향성 위주로 읽을 것.
@@ -51,7 +51,7 @@ The entirety of this evidence sits at low to very low certainty — no pharmacol
 
 근육형 vs 관절내형 분류가 약물 선택의 전제: 근육형엔 BTX-A(근막통, 저~중등 GRADE)·시클로벤자프린(SBU NMA 최고순위, 단기), 관절내형엔 HA±MESNA 관절강세척(원판 변위), 글루코사민+HA(골관절염 장기), i-PRF(TSA 확인, MD −1.62 VAS) — 13편 종합; 2026-12-16 갱신: 관절강세척 단독 우월성 미입증(Valenzuela-Fuenzalida 2026), BoNT-A 불응 환자 한정(De Santana 2026), PBMT 단기 보조로 하향(Wu 2021).
 
-Al-Hamed 2026 (23 RCT, 1264명) 최대 관절내형 NMA: 원판 변위에서 MESNA·HA 장기 유효; 골관절염에서 글루코사민+HA만 장기 통증+MMO 모두 유의; Zhang 2024 SR에서 관절강세척 보조 주사제 위계 HA>PRP>스테로이드(단기); Park 2024 난치성 TMD 증식치료 NRS 5.7→1.7 (후향적, n=19).
+Al-Hamed 2026 (23 RCT, 1264명) 최대 관절내형 NMA: 원판 변위에서 MESNA·HA 장기 유효; 골관절염에서 글루코사민+HA만 장기 통증+MMO 모두 유의; Zhang 2024 NMA에서 관절강세척 보조 주사제 1위는 1개월 HA+PRP·3개월 i-PRF·6개월 이상 BMAC(서로 유의차 없음); Park 2024 난치성 TMD 증식치료 NRS 5.7→1.7 (후향적, n=19).
 
 전체 근거 낮음~매우 낮음; 비약물치료(PBMT SUCRA 88.9%, 도수치료 79.9%)가 단기 통증 순위 상위 — 약물·주사는 escalation 또는 보조이며 표준화 RCT가 시급.
 
@@ -115,18 +115,24 @@ Al-Hamed 2026 (23 RCT, 1264명) 최대 관절내형 NMA: 원판 변위에서 MES
 
 ---
 
-## §4. 관절강세척 보조 주사제 위계
+## §4. 관절강세척 보조 주사제 순위
 
-*Zhang 2024 SR (PubMed·Embase·Cochrane·Scopus·WoS; BMC Oral Health)*
+*Zhang 2024 NMA (RCT 40편, 1,904관절; BMC Oral Health) — 2026-12-22 원문 대조로 표 교체*
 
-식염수 단독 관절강세척도 통증·MMO 유의 개선 — 기저 효과. 보조 주사제는 이 위에 추가 이득을 얹는 구조다.
+이전 판의 "HA 1순위 > PRP > 스테로이드, 연 1–3회 제한, BTX 실험적" 표는 논문에 없는 내용이라 삭제했다. 수치는 누적순위곡선하면적 (Surface Under the Cumulative Ranking Curve, SUCRA, %)이며 효과 크기가 아니다.
 
-| 주사제 | 통증 | MMO | 사용 한계 | 위계 |
-|---|---|---|---|---|
-| **HA (히알루론산)** | 유의 개선 (세척 단독 대비) | 유의 | 최적 농도·횟수 미정 | **1순위** |
-| **PRP (혈소판풍부혈장)** | 일부 HA 동등·우위 | 유의 | 프로토콜 이질성 큼 | **2순위 (신흥)** |
-| **코르티코스테로이드** | 단기 신속 완화 | 단기 | 반복 시 연골 손상; 연 1–3회 제한 | **신중** |
-| BTX 관절강내 | 원판 변위 가능성 | 제한적 | 데이터 부족 | 실험적 |
+| 주사제 | 1개월 통증/개구 | 3개월 통증/개구 | ≥6개월 통증/개구 |
+|---|---|---|---|
+| **HA + PRP** | **90.6** / 77.8 | 48.1 / 49.0 | 73.0 / 77.9 |
+| **i-PRF** | 50.1 / **81.4** | **74.2** / **95.6** | 45.8 / 80.6 |
+| **BMAC** | 54.0 / 75.1 | 73.9 / – | **99.6** / **95.8** |
+| PRP | 49.4 / 51.0 | 55.4 / 65.1 | 47.2 / 45.0 |
+| HA | 51.6 / 40.7 | 29.1 / 29.0 | 52.2 / 54.1 |
+| 코르티코스테로이드 | 48.4 / 32.6 | 30.6 / 34.8 | 18.3 / 0 |
+| 위약·세척 | 16.9 / 15.0 | 33.5 / 44.9 | 14.8 / 24.1 |
+
+- HA 단독·PRP 단독은 1개월과 6개월 이상에서 위약보다 통증이 유의하게 적었으나 3개월엔 유의하지 않았다.
+- 상위 세 약제 간 전체적 유의차 없음; BMAC은 시험 수가 적고 3개월 개구량 자료가 없다. 약제 종류·용량·제조법을 묶어 분석해 순위는 방향 참고용이다.
 
 ---
 
@@ -243,7 +249,7 @@ TMD 진단
 | Al-Hamed 2026 | SR+NMA | 23 RCT, 1264명 | 낮음~매우 낮음 | 관절내형 약물 전반 |
 | Bader Alzamanan 2026 | SR+MA+TSA | 9 RCT, 320명 | 중등 (통증) | i-PRF 관절강세척 |
 | Saini 2024 | SR+MA | 14 RCT (통증 통합 4편) | GRADE 미보고 | BTX-A TMD |
-| Zhang 2024 | SR (±MA) | RCT+대조 | 낮음 | 관절강세척 보조 주사제 |
+| Zhang 2024 | SR+NMA | 40 RCT, 1,904관절 | 낮음 (위키 판단; 논문에 GRADE 표기 확인 안 됨) | 관절강세척 보조 주사제 |
 | Häggman-Henrikson 2017 | SR+NMA | 41 RCT, 2033명 | 낮음~중등 | 전체 오로파시알 약물 |
 | Park 2024 | 후향적 | n=19 | 매우 낮음 | 덱스트로스 증식치료 |
 | Zhu 2020 | SR+MA | 20 RCT | 낮음 | BTX-A (Saini 2024로 superseded) |
@@ -261,7 +267,7 @@ TMD 진단
 - [[tmj/haggman-henrikson-2017-pharmacological-orofacial-pain-sr-ma]] — SBU NMA; TMD-근육(시클로벤자프린)·BMS(클로나제팜) 성분 여전히 유효; TMD-관절은 al-hamed-2026으로 superseded
 - [[tmj/saini-2024-botulinum-toxin-tmd-sr-ma]] — BTX-A TMD SR+MA, 위약보다 낫지 않음 (Zhu 2020과 상반)
 - [[tmj/zhu-2020-btx-painful-tmd-sr-ma]] — BTX-A 이전 SR+MA (saini-2024로 partial superseded)
-- [[tmj/zhang-2024-arthrocentesis-injectable-agent-tmd-sr]] — 관절강세척 보조 주사제 위계 (§4)
+- [[tmj/zhang-2024-arthrocentesis-injectable-agent-tmd-sr]] — 관절강세척 보조 주사제 순위 NMA (§4)
 - [[tmj/bader-alzamanan-2026-arthrocentesis-iprf-tmd-meta-tsa]] — i-PRF TSA 확인 SR+MA (§5)
 - [[tmj/valenzuela-fuenzalida-2026-arthrocentesis-vs-other-modalities-tmd-sr-ma]] — 관절강세척 단독 우월성 미입증 (§5)
 - [[tmj/fuentes-barria-2026-heterogeneity-tmd-meta-analytic-interpretability]] — 관절강세척 메타분석 해석 경고 (§5)
