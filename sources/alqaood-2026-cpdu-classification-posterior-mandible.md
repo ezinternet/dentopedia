@@ -22,7 +22,7 @@ Retrospective CBCT cross-sectional study (195 patients, 195 first-molar sites, D
 
 U-type (undercut) ridge was most prevalent (54.4% L, 52.1% R); CPDU adds a D-type (divergent: narrow base, wide crest, inherent undercut) with influential/non-influential modifier based on IAC proximity, distinguishing cases with lingual perforation risk that prior CPU systems missed.
 
-CBCT is mandatory for posterior mandibular implant planning: D-type and U-I type ridges pose the highest lingual cortical plate perforation risk and require modified implant axis planning.
+The authors recommend CBCT for posterior mandibular implant planning: D-type and U-I type ridges are presumed to carry higher lingual cortical plate perforation risk and may require modified implant axis planning.
 
 ## 세줄요약
 
@@ -30,7 +30,7 @@ CBCT is mandatory for posterior mandibular implant planning: D-type and U-I type
 
 언더컷형(U-type) 능선 가장 흔함(54.4%/52.1%); CPDU의 D형(분기형: 좁은 기저부+넓은 능선정+고유 언더컷)이 기존 CPU 분류의 맹점을 보완하고 하치조 신경관(IAC) 위치에 따라 influential/non-influential로 구분.
 
-후방 하악 임플란트는 CBCT 필수: D형·U-I형 능선에서 설측 피질골 천공 (Lingual Plate Perforation, LPP) 위험 최고, 수정된 식립 방향 계획 필요.
+후방 하악 임플란트는 CBCT 권장(저자 의견): D형·U-I형 능선에서 설측 피질골 천공 (Lingual Plate Perforation, LPP) 위험이 높을 것으로 추정, 수정된 식립 방향 계획 필요.
 
 ## Document Information
 
