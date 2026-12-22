@@ -4,10 +4,13 @@ authors: Jorge Ferrus, Denis Cecchinato, E. Bjarni Pjetursson, Niklaus P. Lang, 
 year: 2010
 doi: 10.1111/j.1600-0501.2009.01825.x
 category: [immediate-implant]
-pdf_path: /Users/oracleneo/llm-wiki/papers/ferrus-2010-factors-influencing-ridge-alterations.pdf
-pdf_filename: ferrus-2010-factors-influencing-ridge-alterations.pdf
-source_collection: external
+source_collection: pubmed-abstract
+full_text: false
+pmid: "19912273"
 ---
+
+> [!warning] Full text unavailable (2026-12-22)
+> The originally ingested PDF is not held in `papers/` and could not be re-obtained from OA/PMC full-text sources. This page remains a provenance-only record of the earlier ingest; numeric claims here and in the linked wiki page cannot be re-verified against the original (Rule #3) until the PDF is supplied.
 
 ## Why Ingested
 This is the outcome-side companion to the baseline socket-wall measurements already held from the same 93-site Sanz/Lindhe multicenter trial: [[immediate-implant/anatomic-assessment/huynh-ba-2010-analysis-socket-bone-wall]] shows how thin the buccal wall is at extraction, and this paper shows what that thinness (and the size of the buccal gap) does to 16-week hard-tissue healing. It also supplies independent human data against the foundational gap-fill findings of [[immediate-implant/botticelli-2004-immediate-implant-hard-tissue]] and [[immediate-implant/araujo-2006-tissue-modeling-implant-extraction-sockets]], and the "when is a gap too big to heal unaided" question that [[immediate-implant/gap-grafting/sanz-2017-bone-graft-gap-immediate-implant-rct]] later tests.

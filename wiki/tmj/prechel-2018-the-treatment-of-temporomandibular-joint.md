@@ -23,7 +23,7 @@ relations:
     note: narrows BTX-for-TMD from a pain indication to a distinct structural one — recurrent-dislocation prevention, explicitly off-label (GoR A, LoE V expert consensus) and resting on case series of ≤21 patients rather than pooled RCT data
   - type: extends
     target: tmj/bmj-2023-tmd-chronic-pain-management-guideline
-    note: parallel CPG for a different TMD entity (chronic pain) that this paper does not displace — its BTX recommendation covers recurrent dislocation, outside the BMJ guideline's myofascial-pain scope
+    note: parallel CPG for a different TMD entity (chronic pain) that this paper does not displace — its BTX recommendation covers recurrent dislocation, outside the BMJ guideline's chronic-pain scope
 ---
 
 ## Three-line Summary

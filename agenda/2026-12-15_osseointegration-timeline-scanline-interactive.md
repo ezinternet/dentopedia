@@ -21,7 +21,7 @@ SNS 인포그래픽("Osseointegration over time")의 **세로 스캔라인 아�
 
 - wiki/immediate-implant/primary-stability/witoonkitvanich-2025-immediate-implant-stability-maxilla-mandible.md — 상악 vs 하악 ISQ 시계열 (0–24주), 상악만 딥
 - wiki/implants/isq/rosas-diaz-2023-rfa-mapping-nanostructured-hydroxyapatite.md — 토크별 딥 깊이·시점 (기술통계)
-- wiki/implants/isq/canullo-2024-bioactive-surface-poor-bone-isq-stability.md — 생체활성 표면 vs SLA, 저밀도골 딥 유무
+- wiki/implants/isq/canullo-2024-bioactive-surface-poor-bone-isq-stability.md — 생체활성 표면 vs 기존 중등도 거친 표면, 저밀도골 딥 유무
 - wiki/implants/surface/bosshardt-2017-osseointegration-titanium-zirconia-review.md — 1차/2차 안정성 개념, 치유 단계, SLActive 조기 BIC
 - wiki/implants/musskopf-2022-minipig-intraoral-implant-model-sr-ma.md — 시간별 BIC (2주/4주/>4주)
 - wiki/bone-biology/franchi-2005-peri-implant-osteogenesis-health-osteoporosis.md — Day 0 → 6–12주 골 유형 순서

@@ -48,7 +48,7 @@ The robust clinical rule is to re-polish any ground zirconia surface with a zirc
 
 ## Summary
 
-Zirconia (~1200 HV) is far harder than enamel, which created an early clinical fear that monolithic zirconia would grind down opposing teeth. The wiki's evidence converges on a different mechanism: **enamel loss tracks the microstructure and roughness of the contacting surface, not the hardness of the bulk material** (Hmaidouch & Weigl 2013, as summarized in [[dental-materials/zirconia/shah-2024-enamel-wear-zirconia-umbrella-review]]). A hard but very smooth polished zirconia surface abrades enamel less than a softer but rough, porous feldspathic or veneering porcelain.
+Zirconia is far harder than enamel, which created an early clinical fear that monolithic zirconia would grind down opposing teeth. The wiki's evidence converges on a different mechanism: **enamel loss tracks the microstructure and roughness of the contacting surface, not the hardness of the bulk material** (Hmaidouch & Weigl 2013, as summarized in [[dental-materials/zirconia/shah-2024-enamel-wear-zirconia-umbrella-review]]). A hard but very smooth polished zirconia surface abrades enamel less than a softer but rough, porous feldspathic or veneering porcelain.
 
 Three claims need to be kept apart, because the wiki has previously blurred them:
 
@@ -93,7 +93,7 @@ Three claims need to be kept apart, because the wiki has previously blurred them
 ### Tier 4 — Narrative reviews and roughness proxies
 
 - [[dental-materials/zirconia/miyazaki-2013-current-status-zirconia-restoration-review]] — narrative review; polished < glazed for antagonist wear.
-- [[dental-materials/zirconia/chopra-2024-mechanical-characteristics-zirconia-dentistry]] — narrative review; hardness ~1200 HV; monolithic zirconia may abrade enamel more than *polished* feldspathic porcelain when left unpolished.
+- [[dental-materials/zirconia/chopra-2024-mechanical-characteristics-zirconia-dentistry]] — narrative review; zirconia wear is generally favourable without excessive wear of opposing teeth, and surface treatments need more study.
 - Roughness-only papers that do not measure wear but supply the surface-finish data the wear literature depends on: [[dental-materials/zirconia/caglar-2018-the-effect-of-various-polishing]] (use a zirconia-specific kit, not a porcelain kit), [[dental-materials/zirconia/sayed-2024-the-impact-of-repeated-steam]] (polishing kits lose efficacy with repeated sterilization), [[dental-materials/zirconia/desouza-2020-flexural-strength-and-crystalline-stability]] (unpolished ground surfaces: wear, biofilm and fatigue risk), [[dental-materials/zirconia/pott-2018-polish-of-interface-areas-between]] (polishing at material interfaces). Full kit-by-kit protocols are synthesized in [[overviews/zirconia-chairside-adjustment-polishing-overview]].
 
 ## Clinical Decision Framework

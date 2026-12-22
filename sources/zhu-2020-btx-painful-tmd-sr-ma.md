@@ -1,8 +1,8 @@
 ---
 title: "Effects of botulinum toxin type A in patients with painful temporomandibular joint disorders: a systematic review and meta-analysis"
 authors: Mengjiao Zhu, Ziwei Huang, Yeye Wang, Jing Qin, Mingyue Fan
-year: 2020
-doi: 10.1016/j.jdsr.2020.01.002
+year: 2024
+doi: 10.1097/MS9.0000000000002183
 category: [tmj]
 pdf_path: /Users/oracleneo/llm-wiki/papers/zhu-2020-btx-painful-tmd-sr-ma.pdf
 pdf_filename: zhu-2020-btx-painful-tmd-sr-ma.pdf
@@ -11,63 +11,61 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA on botulinum toxin type A for painful TMD
+SR+MA (PubMed, Embase, Cochrane Library; 20 RCTs qualitative, 6 pooled) of botulinum toxin type A (BTX-A) for myofascial pain related to temporomandibular disorders (TMD); primary outcome VAS pain, secondary outcomes maximum mouth opening (MMO) and adverse effects.
 
-found BTX-A superior to placebo for myofascial pain reduction but no significant difference in maximum mouth opening
+Versus placebo, pain was lower at 4 weeks (MD −1.78, 95% CI −3.05 to −0.52) and 24 weeks (MD −2.07, −3.59 to −0.55), not at 1 week (−0.33), and borderline at 12 weeks (−1.93, −3.86 to 0.00; I² 89%). MMO did not differ at any time point.
 
-20 RCTs included qualitatively, 6 meta-analyzed.
+The authors put conservative treatment first and suggest low-dose BTX-A only when it does not give complete pain relief. Only 6 trials were pooled, with high heterogeneity; Saini 2024 reached the opposite conclusion.
 
 ## 세줄요약
 
-체계적 고찰 및 메타분석 (SR+MA) on botulinum toxin type A for painful TMD
+턱관절장애 (Temporomandibular Disorders, TMD) 관련 근막통 (Myofascial Pain)에 대한 보툴리눔독소 A형 (Botulinum Toxin Type A, BTX-A) 체계적 고찰·메타분석(PubMed·Embase·Cochrane Library; 정성 20편, 통합 6편); 1차 결과는 VAS 통증, 2차는 최대개구량 (Maximum Mouth Opening, MMO)과 이상반응.
 
-found BTX-A superior to placebo for myofascial pain reduction but no significant difference in maximum mouth opening
+위약 대비 통증은 4주(평균차 −1.78, 95% CI −3.05~−0.52)와 24주(−2.07, −3.59~−0.55)에 유의하게 낮았고, 1주(−0.33)는 비유의, 12주(−1.93, −3.86~0.00; I² 89%)는 경계. MMO는 모든 시점에서 차이 없음.
 
-20 무작위 대조 시험 (RCT)s included qualitatively, 6 meta-analyzed.
+저자는 보존치료를 먼저 하고, 통증이 완전히 줄지 않는 환자에게만 저용량 BTX-A를 제안한다. 통합은 6편뿐이고 이질성이 크며, Saini 2024는 반대 결론이다.
 
 ## 1. Document Information
+- **Journal**: Annals of Medicine & Surgery 2024;86:4112–4122
+- **Published online**: 20 May 2024
+- **DOI**: 10.1097/MS9.0000000000002183
 - **Study type**: Systematic review and meta-analysis
-- **Year**: 2020
-- **Authors**: Mengjiao Zhu, Ziwei Huang, Yeye Wang, Jing Qin, Mingyue Fan
+- **File name**: "2020" is a historical error kept so that links work
 
 ## 2. Key Contributions
-- Largest synthesis at time of publication: 20 RCTs included in qualitative review, 6 in meta-analysis
-- Demonstrates statistically significant pain reduction with BTX-A for myofascial TMD
-- Shows no significant benefit of BTX-A on MMO compared to placebo
-- Clarifies that BTX-A effect is primarily on muscle pain, not joint mechanics
-- Dose and injection site heterogeneity identified as major research gap
+- 20 RCTs in qualitative synthesis, 6 in meta-analysis
+- Time-specific pooled effects for pain and mouth opening
 
 ## 3. Methodology and Architecture
-- Comprehensive database search (PubMed, Embase, Cochrane)
-- Inclusion: RCTs comparing BTX-A injection to placebo/saline in patients with painful TMD
-- Primary outcomes: pain (VAS), MMO (mm)
-- Subgroup analysis by TMD subtype (myofascial vs. arthrogenous)
-- Random-effects meta-analysis for 6 trials with poolable data
-- Cochrane RoB assessment
+- PRISMA 2020; PubMed, Embase, Cochrane Library; RCTs only
+- Comparators: saline or other specific treatments
+- Primary: VAS pain. Secondary: MMO and adverse effects. RoB 2.0
 
 ## 4. Key Results and Benchmarks
-- **Pain (VAS)**: BTX-A significantly superior to placebo (pooled SMD favoring BTX-A, p<0.05)
-- **MMO**: No significant difference between BTX-A and placebo (pooled MD not significant)
-- Myofascial pain subtype showed most consistent benefit
-- Arthrogenous/disc displacement subtypes: insufficient evidence
-- 20 RCTs total included; 6 provided poolable quantitative data
-- Adverse effects: mild (injection site pain, temporary masticatory weakness, asymmetric smile)
+
+| Follow-up | Pain VAS, MD versus placebo (95% CI) | I² / p | MMO, MD in mm (95% CI) |
+|---|---|---|---|
+| 1 week | −0.33 (−1.10 to 0.44) | 6% / 0.4 | −0.66 (−4.15 to 2.83) |
+| 4 weeks | **−1.78 (−3.05 to −0.52)** | 67% / 0.006 | −1.06 (−3.63 to 1.51) |
+| 12 weeks | −1.93 (−3.86 to 0.00) | 89% / 0.05 | 0.26 (−2.98 to 3.49) |
+| 24 weeks | **−2.07 (−3.59 to −0.55)** | 63% / 0.008 | 2.20 (−0.61 to 5.01) |
+
+- Risk of bias (RoB 2.0): 6 low, 13 some concerns, 1 high.
+- Adverse effects of BTX-A were observed in four studies.
+- Total dose 15–150 U per side; most trials used 30–50 U per side. Follow-up 4–24 weeks.
+- Compared with other treatments (for example splints, acupuncture, drugs), BTX-A was described as similar.
 
 ## 5. Limitations and Future Work
-- High heterogeneity in dose protocols, injection sites, and number of injections
-- Most RCTs small sample size (<40/arm)
-- Short-to-medium follow-up (≤6 months)
-- Lack of standardized outcome measures
-- Optimal dosing (masseter: 25–100 U; temporal: 15–50 U) remains unclear
+- Heterogeneity in dose and injection site; few pooled trials
+- Larger RCTs with longer follow-up are needed
 
 ## 6. Related Work
-- Saini et al. (2024) comprehensive BTX SR+MA for TMD
-- Serrera-Figallo et al. (2020) narrative review of BTX in orofacial practice
-- BMJ 2023 guideline — conditional recommendation for BTX in refractory myofascial TMD
+- Saini et al. (2024), SR+MA with the opposite pain conclusion
+- BMJ 2023 guideline, conditional recommendation against botulinum toxin
 
 ## 7. Glossary
-- **Botulinum toxin type A** (보툴리눔독소 A형, BTX-A): Neurotoxin that blocks acetylcholine release at neuromuscular junction, causing temporary muscle paralysis/weakness
-- **Myofascial TMD**: TMD subtype involving masticatory muscle pain (masseter, temporalis, pterygoid)
-- **SMD**: Standardized mean difference — effect size for pooled data with different scales
-- **Masseter**: Primary chewing muscle; main target for BTX-A in bruxism/TMD treatment
-- **Temporalis**: Secondary masticatory muscle; secondary BTX-A injection target
+- **BTX-A**: botulinum toxin type A
+- **MD**: mean difference on the original scale (VAS points or mm)
+- **MMO**: maximum mouth opening
+
+> Corrected 2026-12-22 against the full text: year, journal, DOI, and pooled estimates.

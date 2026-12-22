@@ -83,7 +83,7 @@ lidocaine injection and ischemic compression ranked highest for short-term pain 
 - Positioned as filling a gap left by prior NMAs that "often cover only some interventions" for TMD-MPS — the paper explicitly aims for broader intervention coverage (14 nodes) than earlier network meta-analyses in this space.
 - Cites general TMD stepped-care guideline logic (conservative-first, escalate based on individual response) consistent with the wiki's [[overviews/tmd-management-evidence-ladder]] axis 2–3 framework.
 - Complementary to [[tmj/haggman-henrikson-2017-pharmacological-orofacial-pain-sr-ma]] (oral pharmacotherapy NMA for TMD/BMS broadly) — this paper's "muscle relaxant pharmacotherapy" and BT's "minimal conservative pharmacotherapy" nodes are the oral-drug side, while lidocaine injection/PRP/botulinum toxin injection are the injectable side.
-- Relevant to [[tmj/zhu-2020-btx-painful-tmd-sr-ma]] and [[tmj/saini-2024-botulinum-toxin-tmd-sr-ma]] (botulinum toxin for TMD) — this NMA finds BTI's CrI crosses null vs. BT (very low certainty), in line with Saini 2024 (no benefit over placebo) and more cautious than Zhu 2020.
+- Relevant to [[tmj/zhu-2020-btx-painful-tmd-sr-ma]] and [[tmj/saini-2024-botulinum-toxin-tmd-sr-ma]] (botulinum toxin for TMD) — this NMA finds BTI's CrI crosses null vs. BT (very low certainty), in line with Saini 2024 (no benefit over placebo) and more cautious than Zhu 2020 (published 2024).
 
 ## 7. Glossary
 

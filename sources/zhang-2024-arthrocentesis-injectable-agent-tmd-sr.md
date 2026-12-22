@@ -66,7 +66,7 @@ SUCRA (%):
 
 ## 6. Related Work
 - Ijoms 2023 arthrocentesis vs. conservative management SR+MA
-- BMJ 2023 guideline (conditional against routine arthrocentesis as first-line)
+- BMJ 2023 guideline (conditional against arthrocentesis for chronic TMD pain)
 
 ## 7. Glossary
 - **Arthrocentesis** (관절강세척): needle lavage of the upper TMJ space

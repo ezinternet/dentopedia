@@ -42,7 +42,7 @@ relations:
 > [!summary] 한국어 핵심요약
 > - 핵심: 안정성 딥 (Stability Dip) 대응 픽스쳐 처리 5가지를 골질 (Bone Quality, D1–D4) 축과 부위·상황 축에 배정하는 결정표. 위키 내 근거만 사용.
 > - 골질 밴드: D1/D2는 임플란트 안정성 지수 (Implant Stability Quotient, ISQ) 72–80으로 딥 위험 낮음; D4는 58–65, 실패 위험 1.5~1.9배 [확인].
-> - ① 친수성·생체활성 나노표면 = 가장 넓은 적응증 — D3/D4 + 상악 + 신선 발치와. Canullo 2024에서 저밀도골 dip 제거(T0 74.57→T45 74.97, 전통 SLA 77.12→73.44, p<0.05), 180일 지연부하 0 vs 6건 [확인].
+> - ① 친수성·생체활성 나노표면 = 가장 넓은 적응증 — D3/D4 + 상악 + 신선 발치와. Canullo 2024에서 저밀도골 dip 제거(T0 74.57→T45 74.97, 기존 중등도 거친 표면 77.12→73.44, p<0.05), 180일 지연부하 0 vs 6건 [확인].
 > - ① 의 신선발치와 근거: proactive 친수성 표면이 2주 dip은 얕고 회복이 빨라 12주 ISQ +3.5±4.6 vs 대조 −0.3±5.6(p=0.021), 3년 변연골 소실 동등·생존 95.5% [확인].
 > - ② 자외선 광기능화 (UV Photofunctionalization, UV-PF) = D4·위축골·노화 fixture·복잡증례 1순위. Seol 2017 dip 없이 2주 내 69→81, Hirota 2020 복잡증례 ISQ +21.9·7년 100%, Lang 2022 골유착 속도지수 (Osseointegration Speed Index, OSI) MD=+2.13(p=0.007) [확인].
 > - ③ 저온 대기압 플라즈마 (Cold Atmospheric Plasma, CAP) = 노화 fixture·저초기 ISQ·짧은 fixture. Kim 2025 코호트 ISQ 78.97→83.74(8주)·dip 없음이나 단일군 비대조 [확인].
@@ -76,7 +76,7 @@ Two counterweights prevent over-treatment: the first direct SLA-vs-SLActive RCT 
 | Bone quality | Baseline ISQ band [확인] | Dip risk | First-line treatment | Alternative / additive | Evidence anchor |
 |---|---|---|---|---|---|
 | **D1/D2** (Type I–II) | 72–80 [확인] | Low — SLA rarely shows a dip in dense bone [미검증 — synthesis inference from Rosa 2024 band] | **① SLA/SA standard** — no added treatment needed | — | [[overviews/implant-surface-comparison]] §7; Rosa 2024 SR+MA (49 studies, 29,905 implants) |
-| **D3** (moderate atrophy, posterior maxilla) | Intermediate [확인] | Moderate | **① Hydrophilic / bioactive nano-surface** (CA / SLActive) | ④ OD additive | Canullo 2024: T0 74.57 → T45 74.97 vs SLA 77.12 → 73.44, p<0.05 [확인 — [[implants/isq/canullo-2024-bioactive-surface-poor-bone-isq-stability]]] |
+| **D3** (moderate atrophy, posterior maxilla) | Intermediate [확인] | Moderate | **① Hydrophilic / bioactive nano-surface** (CA / SLActive) | ④ OD additive | Canullo 2024: T0 74.57 → T45 74.97 vs moderately rough control 77.12 → 73.44, p<0.05 [확인 — [[implants/isq/canullo-2024-bioactive-surface-poor-bone-isq-stability]]] |
 | **D4** (severe atrophy, posterior maxilla) | 58–65 [확인] | High — 1.5–1.9× failure risk [확인] | **① Hydrophilic/bioactive + ④ OD** | **② UV-PF** alternative | [[overviews/bone-quality-implant-risk-modification-overview]]; UV-PF complex cases ISQ +21.9, 7-year 100% [확인 — [[overviews/uv-photofunctionalization-dental-implants]]] |
 | **Systemic / pathologic bone** (osteoporosis, irradiation) | — | Variable | No single lever suffices — stack material × design × surgical technique | Cancer resection: UV-PF still insufficient at 22.2% [확인] | [[overviews/bone-quality-implant-risk-modification-overview]] |
 

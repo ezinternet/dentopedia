@@ -18,7 +18,7 @@ source: synthesis
 > - **1차(foundation)**: 환자교육+자가관리+치료적 운동(therapeutic exercise) — 운동치료는 교합안정장치(Occlusal Splint)와 통증 동등·최대개구량(Maximal Mouth Opening, MMO)에서 일부 우월(Zhang 2021), 내장증 시술 후 조기 운동이 MMO·통증 회복(Zhu 2024).
 > - **2차(core)**: 도수치료(Manual Therapy, MT) 추가 — 저작근 근막이완·마사지+하악 가동화가 대조군 대비 통증·MMO·압통역치(Pressure Pain Threshold, PPT) 개선(Calixtre 2015, GRADE 저~고), **MT+운동 병용이 최선**(González-Sánchez 2023 SR 15 RCT); 단 MT가 상담·보툴리눔보다 우월하진 않음(de Melo 2020).
 > - **3차(trigger-point 표적)**: 건침(Dry Needling, DN) ↔ 분사신장(Spray-and-Stretch)은 상호교환적 보조 — DN vs MT 간접비교 유의차 없음(Menéndez-Torre 2023 NMA, MD −0.263)이나 순위는 MT(SUCRA 0.932) > 심부건침(0.775); 분사신장은 DN에 비열등(Ustun 2024)하고 즉시 MMO↑(Koole 2019)·건침후통증 완화 보조(Martín-Pintado 2014, 단 효과 <6h).
-> - **4차(escalation)**: 근육내 주사 — 보툴리눔독소(Botulinum Toxin, BTX-A)는 근막통에서 위약 대비 근거가 엇갈리고(Zhu 2020 유의 감소, Saini 2024 비유의) **MMO 개선은 없음**; 저작근 주사는 교근(masseter) 65%·측두근 27% 집중(Nowak 2021). MT와 BTX 효과 동등(Calixtre·de Melo) → BTX는 1차 아님.
+> - **4차(escalation)**: 근육내 주사 — 보툴리눔독소(Botulinum Toxin, BTX-A)는 근막통에서 위약 대비 근거가 엇갈리고(Zhu 2020 (출판 2024) 유의 감소, Saini 2024 비유의) **MMO 개선은 없음**; 저작근 주사는 교근(masseter) 65%·측두근 27% 집중(Nowak 2021). MT와 BTX 효과 동등(Calixtre·de Melo) → BTX는 1차 아님.
 > - **약한 단독근거(보조로만)**: 경피전기신경자극(TENS)·저출력레이저(Low-Level Laser Therapy, LLLT) 단독은 효과 제한적(Alowaimer 2024); 능동치료·다학제 병용의 부가요법으로만.
 > - **심리행동 overlay(전 단계 관통)**: CBT+바이오피드백이 NMA 공동 1위(Yao 2023); 만성·기분장애/불안 동반 시 예후 악화(Vázquez-Delgado 2010)·심리 디스트레스↔처치후 통증 상관(Martín-Pintado 2014) → 환자선택·동반 평가 필수.
 > - **임상 bottom line**: 근막성 TMD 1차는 *운동+도수치료+행동치료*(능동), trigger-point 표적엔 DN/분사신장(상호교환), 불응 시 BTX(통증엔 효과·개구엔 무효), 수동 전기물리치료는 보조. TMD 80%+ 비수술 관리 가능(Alowaimer 2024).
@@ -86,7 +86,7 @@ This NMA's verdict — active manual + behavioral therapies on top, drugs at the
 - Spray-and-stretch is non-inferior to DN (Ustun 2024 RCT, trapezius), produces an immediate MMO gain (Koole 2019), and reduces post-needling soreness as an adjunct — but the effect is short (<6 h) (Martín-Pintado 2014). See [[overviews/spray-and-stretch-tmd-myofascial-synthesis]].
 
 **Step 4 — Escalation: intramuscular injection / botulinum toxin.**
-- BTX-A vs placebo for TMD pain is contested: Zhu 2020 found a myofascial pain benefit, Saini 2024 did not; it **does not improve MMO** in either.
+- BTX-A vs placebo for TMD pain is contested: Zhu 2020 (published 2024) found a myofascial pain benefit, Saini 2024 did not; it **does not improve MMO** in either.
 - Masticatory injections concentrate in masseter (65%) and temporalis (27%); BTX is the most-studied agent (Nowak 2021).
 - Since MT ≈ BTX for pain (Calixtre 2015, de Melo 2020), BTX is escalation — not first-line — and carries masticatory-atrophy / dose caveats (see [[overviews/bruxism-muscle-overload-axis]]).
 

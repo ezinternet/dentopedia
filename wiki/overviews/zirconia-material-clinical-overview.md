@@ -18,7 +18,7 @@ tags: [zirconia, y-tzp, monolithic-zirconia, ltd, low-temperature-degradation, c
 > [!summary] 한국어 핵심요약
 > - 세라믹 강도 위계: 다결정 지르코니아(Y-TZP, 800–1500 MPa)가 치과 세라믹 강도 사다리 최상단 — 이규산리튬(lithium disilicate, 300–500 MPa)의 2배 이상, 장석질 도재(70–90 MPa)의 약 10배(Warreth 2020).
 > - 세대 분류 — 강도 vs 투명도 trade-off: 이트리아 함량 증가(3Y-TZP→4Y-PSZ→5Y-PSZ)는 투명도를 얻는 대신 굴곡강도(900–1200→700–900→600–700 MPa)와 파괴인성을 잃는다. 입방상(cubic phase)은 변태강화가 불가하기 때문(Cesar 2024).
-> - 변태강화(transformation toughening)가 핵심 기계적 자산이자 LTD의 원인: 균열 첨단 응력이 정방→단사정(t→m) 변태(~4% 부피팽창)를 유발해 균열을 닫고 파괴인성 KIc 5–10 MPa·m^0.5(치과 세라믹 최고). 동일한 상 불안정성이 체온·습기에서 저온분해(Low-Temperature Degradation, LTD) 취약성을 만든다(Chopra 2024).
+> - 변태강화(transformation toughening)가 핵심 기계적 자산이자 LTD의 원인: 균열 첨단 응력이 정방→단사정(t→m) 변태(약 3–5% 부피팽창, Kengtanyakich 2020)를 유발해 균열을 닫고 파괴인성을 높인다(KIc 3.5–4.9 MPa·m^0.5; Yan 2018, Chopra 2024). 동일한 상 불안정성이 체온·습기에서 저온분해(Low-Temperature Degradation, LTD) 취약성을 만든다(Chopra 2024).
 > - 임상 파절 기원은 블록 내재 결함이 아니라 CAD/CAM 밀링 결함: as-sintered 시편은 밀링 gouge·edge chip에서 파절(낮은 평균강도·높은 Weibull), 연마 시 내재 기공·결정군집으로 이동(높은 평균·낮은 Weibull). 어느 표면 상태도 신뢰도가 명확히 우월하지 않음(Kwon 2024).
 > - 베니어 지르코니아 5년 생존율은 금속도재관과 동등(97.6% vs 98.3%, NS)하나 재료 파절률은 10배 높음(2.1% vs 0.2%, p=0.001). chipping은 거의 동일(2.8% vs 2.9%)(Pjetursson 2018, SR 35편 n=5,275).
 > - 모놀리식 지르코니아는 chipping을 완전히 제거하나 근거 기반이 짧음: 생존율 91–100%지만 평균 추적 1.07년, 이질성 I²=93.74%. 이갈이(bruxism)가 위험인자로 marginal integrity 31.60%까지 하락(Leitão 2022, 첫 SR+MA n=1,657).
@@ -63,7 +63,7 @@ CAD/CAM 밀링 결함이 임상 파절의 주된 기원이며, 구강 내 파절
 
 2. **Generational taxonomy — strength vs. translucency trade-off**: Each increase in yttria content from 3Y-TZP through 4Y-PSZ to 5Y-PSZ gains translucency (>50% cubic phase at 5Y) at the direct cost of flexural strength (900–1200 MPa → 700–900 MPa → 600–700 MPa) and fracture toughness, because cubic phase cannot undergo transformation toughening (Cesar 2024).
 
-3. **Transformation toughening is the central mechanical asset — and the LTD liability**: Stress at a crack tip drives tetragonal → monoclinic (t→m) phase transformation (~4% volume expansion) that closes the crack and yields fracture toughness KIc of 5–10 MPa·m^0.5 — the highest among dental ceramics. The same phase susceptibility makes 3Y-TZP vulnerable to moisture-driven LTD at body temperature (Chopra 2024).
+3. **Transformation toughening is the central mechanical asset — and the LTD liability**: Stress at a crack tip drives tetragonal → monoclinic (t→m) phase transformation (about 3–5% volume expansion; Kengtanyakich 2020) that closes the crack and raises fracture toughness (KIc 3.5–4.9 MPa·m^0.5 versus 2–2.8 for lithium disilicate; Yan 2018, Chopra 2024). The same phase susceptibility makes 3Y-TZP vulnerable to moisture-driven LTD at body temperature (Chopra 2024).
 
 4. **CAD/CAM milling defects dominate as-sintered fracture risk**: In a seven-material in vitro study (3Y, 4Y, 5Y), as-sintered specimens fail from extrinsic milling gouges and edge chips (lower mean strength, higher Weibull modulus); polishing shifts failure to intrinsic subsurface pores and grain clusters (higher mean, lower Weibull modulus). Neither surface state is clearly superior in reliability (Kwon 2024).
 
@@ -104,19 +104,18 @@ Warreth (2020) provides the broader ceramic hierarchy context: zirconia at 800�
 
 ### 축 2 — 기계적 특성: Transformation Toughening, LTD, Fatigue
 
-Chopra et al. (2024) synthesized zirconia's mechanical performance across prosthodontic and implant applications:
+Chopra et al. (2024) reviewed zirconia's mechanical performance across prosthodontic and implant applications. Values below come from the held papers named in each row:
 
 **Core property profile (3Y-TZP):**
 
 | Property | Value | Clinical implication |
 |---|---|---|
-| Flexural strength | 900–1200 MPa | Withstands posterior occlusal loads |
-| Fracture toughness (KIc) | 5–10 MPa·m^0.5 | Highest among dental ceramics; resists crack propagation |
-| Hardness | ~1200 HV | High wear resistance; risk of opposing enamel wear on unpolished surfaces |
-| Elastic modulus | ~200 GPa | Stiffer than bone (100–130 GPa); stress shielding risk in implants |
-| LTD susceptibility | Higher with lower yttria | 3Y-TZP most susceptible; 4Y/5Y less so (more cubic phase) |
+| Flexural strength | 800–1200 MPa (Yan 2018); translucent grades 600–900 MPa (Chopra 2024) | Withstands posterior occlusal loads |
+| Fracture toughness (KIc) | 3.5–4.5 MPa·m^0.5 (Yan 2018); 4.9 (Chopra 2024) | Above lithium disilicate (2–2.8); resists crack propagation |
+| Elastic modulus | 200–210 GPa (Yan 2018) | Much stiffer than enamel and dentin; stress shielding is a concern for implants |
+| LTD susceptibility | Higher with lower yttria | Grades with >30% cubic phase showed no monoclinic phase after 122 °C/8 h (Kengtanyakich 2020) |
 
-**Transformation toughening dual nature**: The t→m phase transformation (~4% volume expansion) that gives 3Y-TZP exceptional KIc is driven by the same metastable tetragonal phase susceptibility that makes it vulnerable to LTD. Moisture-driven t→m transformation at 100–400°C (or in body fluids at 37°C over years) progressively converts the surface to monoclinic phase, reduces integrity, and may initiate microcracking. Thus the mechanism that is zirconia's greatest strength at short-to-medium term is its primary long-term liability (Chopra 2024).
+**Transformation toughening dual nature**: The t→m phase transformation (about 3–5% volume expansion; Kengtanyakich 2020) that gives 3Y-TZP exceptional KIc is driven by the same metastable tetragonal phase susceptibility that makes it vulnerable to LTD. Moisture-driven t→m transformation at 100–400°C (or in body fluids at 37°C over years) progressively converts the surface to monoclinic phase, reduces integrity, and may initiate microcracking. Thus the mechanism that is zirconia's greatest strength at short-to-medium term is its primary long-term liability (Chopra 2024).
 
 **Cyclic fatigue**: Under cyclic occlusal loads in a wet environment, subcritical crack growth occurs from existing defects — clinically relevant for long-span bridges and implant-supported prostheses. 4Y/5Y-PSZ shows lower transformation toughening and therefore potentially different fatigue behavior compared to 3Y-TZP.
 

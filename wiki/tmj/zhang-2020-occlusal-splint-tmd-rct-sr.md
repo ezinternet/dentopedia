@@ -53,6 +53,6 @@ This systematic review from Fujian Medical University synthesizes RCT evidence o
 - Most trials had high risk of bias (blinding, allocation concealment)
 
 ## Related Papers
-- [[tmj/singh-2024-occlusal-interventions-tmd-cochrane-sr]] — Cochrane review with broader occlusal intervention scope; consistent conclusions
+- [[tmj/singh-2024-occlusal-interventions-tmd-cochrane-sr]] — Cochrane review of occlusal interventions; inconclusive, very low certainty
 - [[tmj/zhang-2021-exercise-vs-splint-tmd-sr-ma]] — direct head-to-head comparison with exercise therapy
-- [[tmj/bmj-2023-tmd-chronic-pain-management-guideline]] — guideline recommending splints as conditional first-line adjunct
+- [[tmj/bmj-2023-tmd-chronic-pain-management-guideline]] — conditional recommendation against reversible occlusal splints for chronic TMD pain

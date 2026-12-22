@@ -288,8 +288,8 @@ section { margin-bottom: 14px; }
       <span>근육성 TMD 개구량 목표 1위<br>Zhang 2026 NMA</span>
     </div>
     <div class="ev-badge red">
-      <strong>교합조정 미지지</strong>
-      <span>비가역 교합치료는 1차 금기<br>Cochrane 2024 (Singh) — very low~low</span>
+      <strong>교합조정 근거 없음</strong>
+      <span>비가역이므로 1차로 쓰지 않음<br>Cochrane 2024 (Singh) — 매우 낮은 확실성, 결론 유보</span>
     </div>
     <div class="ev-badge purple">
       <strong>RR 4.5 / κ=0.767</strong>
@@ -361,7 +361,7 @@ function update() {
       <li><strong>광생체조절치료 (Photobiomodulation, PBMT)</strong> — 통증 목표 1위 (SUCRA 88.9%, SMD −1.49 vs 대조, Zhang 2026 NMA)</li>
       <li><strong>도수치료 (Manual Therapy, MT)</strong> — 개구량 목표 1위 (SUCRA 92.9%); 수기 트리거포인트 (RD 32%, BMJ NMA 2023)</li>
       <li>CBT+바이오피드백 — 만성통증·재발 예방 최선 (RD 36%, BMJ NMA 2023)${isChronic ? ' <em>← 이 환자: 만성, 강력 적용</em>' : ''}</li>
-      <li>교합안정장치(스플린트): 조건부 추가 — 운동과 동등하거나 운동 우위 (Zhang 2021); 경부통 동반 시 상담+스플린트 vs 상담 단독 군간 차이 없음 (p&gt;0.57, Cimino 2025, RCT n=51)</li>
+      <li>교합안정장치(스플린트): 선택적 추가 — BMJ 2023 지침은 만성 TMD 통증에 조건부 비권고; 운동과 동등하거나 운동 우위 (Zhang 2021); 경부통 동반 시 상담+스플린트 vs 상담 단독 군간 차이 없음 (p&gt;0.57, Cimino 2025, RCT n=51)</li>
       <li style="font-size:13px; color:var(--muted);">수면장애 문진 포함 권고: TMD 환자 ~90% 수면의 질 저하 (vs 비-TMD ~15%), 수면무호흡이 TMD 위험 예측 — 수면장애가 TMD 유발·지속인자 (Albadi 2026, SR 7편)</li>
     </ul>`;
   }
@@ -392,7 +392,7 @@ function update() {
   if (brux) {
     s2body += `<li>수면이갈이 동반: 스플린트·biofeedback 우위 (Minakuchi 2022 SR). 약물: Cyclobenzaprine 보조</li>`;
   }
-  s2body += `<li style="color:var(--red); font-weight:700;">⚠ 교합조정·비가역 교합치료 — 1차 치료로 금기 (Cochrane 2024 Singh, very low~low)</li>`;
+  s2body += `<li style="color:var(--red); font-weight:700;">⚠ 교합조정·비가역 교합치료 — 이롭다는 근거 없음, 되돌릴 수 없으므로 1차로 쓰지 않음 (Cochrane 2024 Singh, 매우 낮은 확실성)</li>`;
   s2body += `<li style="font-size:13px; color:var(--muted);">전반적 GRADE 낮음 — 어떤 약물도 강력 권고 불가. 비약물과 병행, 아형별 선택 (Häggman-Henrikson 2017)</li>`;
   s2body += '</ul>';
   steps.push(step('2', '2', '약물 (비약물 단독 불충분 시 추가)', '2차 보조', s2body, 'Häggman-Henrikson 2017 · Al-Hamed 2026 · Singh 2024 Cochrane'));

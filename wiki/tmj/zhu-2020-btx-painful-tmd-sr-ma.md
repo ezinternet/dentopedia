@@ -1,66 +1,71 @@
 ---
 title: "Effects of botulinum toxin type A in patients with painful temporomandibular joint disorders: a systematic review and meta-analysis"
 authors: Mengjiao Zhu, Ziwei Huang, Yeye Wang, Jing Qin, Mingyue Fan
-year: 2020
-date: 2020-01-01
-doi: 10.1016/j.jdsr.2020.01.002
+year: 2024
+date: 2024-05-20
+doi: 10.1097/MS9.0000000000002183
 source: zhu-2020-btx-painful-tmd-sr-ma.md
 category: [tmj]
 evidence_level: sr+ma
 pdf_path: /Users/oracleneo/llm-wiki/papers/zhu-2020-btx-painful-tmd-sr-ma.pdf
 pdf_filename: zhu-2020-btx-painful-tmd-sr-ma.pdf
 source_collection: external
-superseded_by: tmj/saini-2024-botulinum-toxin-tmd-sr-ma
-superseded_scope: partial
-tags: [botulinum-toxin, btx-a, tmd, myofascial-pain, meta-analysis, superseded]
+tags: [botulinum-toxin, btx-a, tmd, myofascial-pain, meta-analysis]
+relations:
+  - type: contradicts
+    target: saini-2024-botulinum-toxin-tmd-sr-ma
 ---
 
-> [!warning] Superseded (partial) → [[tmj/saini-2024-botulinum-toxin-tmd-sr-ma]]
-> Saini 2024 SR+MA(PLoS ONE, 14 RCT, 통증 통합 4편)가 동일 질문(BTX for painful TMD)에 상반된 결론을 냈다 — zhu-2020(20 RCT)은 근막통증에서 BTX-A가 위약보다 우수, saini-2024는 1·3·6개월 모두 위약보다 낫지 않음. MMO 이득 없음은 공통. 두 결과를 함께 인용할 것. (set 2026-08-11, 2026-12-22 정정)
+> [!warning] Correction (2026-12-22)
+> The paper was published in **2024** (Annals of Medicine & Surgery 86:4112–4122), not 2020; the earlier DOI belonged to another journal. The file name keeps "2020" so existing links work. The "superseded by Saini 2024" flag was removed: the two reviews appeared two months apart and disagree, so this is an **unresolved conflict**, not a replacement. A 3–6 month duration claim and a TMD-subtype analysis were not found in the paper and were removed.
 
 ## Three-line Summary
 
-SR+MA (PubMed, Embase, Cochrane; 20 RCTs qualitative, 6 poolable; primary outcomes: pain VAS and MMO; random-effects; Cochrane RoB) evaluating BTX-A injection to masticatory muscles for painful TMD — largest BTX-A TMD synthesis at publication.
+SR+MA (PubMed, Embase, Cochrane Library; 20 RCTs qualitative, 6 pooled) of botulinum toxin type A (BTX-A) for myofascial pain related to temporomandibular disorders (TMD); primary outcome VAS pain, secondary outcomes maximum mouth opening (MMO) and adverse effects.
 
-BTX-A was significantly superior to placebo for myofascial pain reduction (pooled SMD p<0.05); no significant benefit for MMO was found (pooled MD NS); effect duration was 3–6 months requiring re-injection.
+Versus placebo, pain was lower at 4 weeks (MD −1.78, 95% CI −3.05 to −0.52) and 24 weeks (MD −2.07, −3.59 to −0.55), not at 1 week (−0.33), and borderline at 12 weeks (−1.93, −3.86 to 0.00; I² 89%). MMO did not differ at any time point.
 
-BTX-A acts on muscle-origin pain, not disc-condyle mechanics — best evidence is for the myofascial subtype; arthrogenous/disc-displacement evidence was insufficient; dose and protocol heterogeneity remain the key research gap.
+The authors put conservative treatment first and suggest low-dose BTX-A only when it does not give complete pain relief. Only 6 trials were pooled, with high heterogeneity; Saini 2024 reached the opposite conclusion.
 
 ## 세줄요약
 
-SR+MA (PubMed·Embase·Cochrane; 정성 20편, 풀링 6편; 1차 결과: VAS 통증·최대개구량(MMO); 랜덤효과; Cochrane RoB) — 발표 당시 최대 규모 BTX-A TMD 메타분석.
+턱관절장애 (Temporomandibular Disorders, TMD) 관련 근막통 (Myofascial Pain)에 대한 보툴리눔독소 A형 (Botulinum Toxin Type A, BTX-A) 체계적 고찰·메타분석(PubMed·Embase·Cochrane Library; 정성 20편, 통합 6편); 1차 결과는 VAS 통증, 2차는 최대개구량 (Maximum Mouth Opening, MMO)과 이상반응.
 
-BTX-A는 근막통(Myofascial Pain)에서 위약 대비 통증 유의 감소(통합 SMD p<0.05); MMO는 위약 대비 유의 차이 없음(통합 MD NS); 효과 지속 3–6개월, 재주사 필요.
+위약 대비 통증은 4주(평균차 −1.78, 95% CI −3.05~−0.52)와 24주(−2.07, −3.59~−0.55)에 유의하게 낮았고, 1주(−0.33)는 비유의, 12주(−1.93, −3.86~0.00; I² 89%)는 경계. MMO는 모든 시점에서 차이 없음.
 
-BTX-A는 관절-디스크 역학이 아닌 근육 유래 통증에 작용 — 근막통 아형에서 최선의 근거; 관절성·원판 변위 근거 불충분; 용량·프로토콜 이질성이 주요 연구 공백.
+저자는 보존치료를 먼저 하고, 통증이 완전히 줄지 않는 환자에게만 저용량 BTX-A를 제안한다. 통합은 6편뿐이고 이질성이 크며, Saini 2024는 반대 결론이다.
 
 ## Summary
-This systematic review and meta-analysis evaluated 20 RCTs on 보툴리눔독소 (Botulinum Toxin, BTX-A) for painful 악관절증 (TMD). Qualitative synthesis included all 20 studies; 6 provided poolable data for meta-analysis. BTX-A injection to masticatory muscles (masseter, temporalis) was statistically superior to placebo for myofascial pain reduction. However, no significant benefit was found for 하악 최대개구량 (Maximum Mouth Opening, MMO) compared to placebo, indicating BTX-A acts primarily on muscle-origin pain rather than joint mechanics. This was the largest synthesis of BTX evidence for TMD at the time of publication.
+Twenty RCTs compared BTX-A injections into the masticatory muscles with saline or with other treatments. Six could be pooled against placebo. BTX-A lowered pain at 4 and 24 weeks but did not improve mouth opening. Because injection is invasive and has adverse effects, the authors do not place it first.
 
 ## Key Contributions
-- Largest BTX-A TMD SR+MA at time of publication (20 RCTs)
-- Demonstrates BTX-A superiority over placebo for myofascial pain — significant pooled effect
-- Shows no MMO benefit — BTX-A does not improve jaw opening function
-- Clarifies that BTX-A effect is on muscle activity/pain, not disc-condyle mechanics
-- Highlights dose and injection protocol heterogeneity as critical research gap
+- Pooled mean differences versus placebo at four time points
+- Shows no gain in mouth opening
+- Positions BTX-A after conservative treatment, at low dose
 
 ## Methodology
-- Databases: PubMed, Embase, Cochrane
-- Inclusion: RCTs comparing BTX-A to placebo/saline for painful TMD
-- 20 RCTs qualitative; 6 poolable for meta-analysis
-- Primary: pain (VAS), MMO (mm)
-- Subgroup: myofascial vs. arthrogenous TMD
-- Random-effects model; Cochrane RoB
+- PRISMA 2020; PubMed, Embase, Cochrane Library; RCTs only
+- Comparators: saline, physical therapy, splints, drugs, acupuncture
+- Primary outcome: VAS pain. Secondary: MMO, adverse effects
 
 ## Results
-- **Pain**: BTX-A significantly > placebo for myofascial pain (pooled SMD p<0.05)
-- **MMO**: No significant difference from placebo (pooled MD not significant)
-- Myofascial subtype most consistently benefited
-- Arthrogenous/disc displacement: insufficient evidence
-- Adverse effects: mild, transient (injection site pain, temporary muscle weakness)
-- Duration of effect: 3–6 months requiring re-injection
+
+| Follow-up | Pain VAS, MD versus placebo (95% CI) | I² / p | MMO, MD in mm (95% CI) |
+|---|---|---|---|
+| 1 week | −0.33 (−1.10 to 0.44) | 6% / 0.4 | −0.66 (−4.15 to 2.83) |
+| 4 weeks | **−1.78 (−3.05 to −0.52)** | 67% / 0.006 | −1.06 (−3.63 to 1.51) |
+| 12 weeks | −1.93 (−3.86 to 0.00) | 89% / 0.05 | 0.26 (−2.98 to 3.49) |
+| 24 weeks | **−2.07 (−3.59 to −0.55)** | 63% / 0.008 | 2.20 (−0.61 to 5.01) |
+
+- Risk of bias (RoB 2.0): 6 low, 13 some concerns, 1 high.
+- Adverse effects of BTX-A were observed in four studies.
+- Total dose 15–150 U per side; most trials used 30–50 U per side. Follow-up 4–24 weeks.
+- Compared with other treatments (for example splints, acupuncture, drugs), BTX-A was described as similar.
+
+## How to Read It Beside Saini 2024
+Both reviews show point estimates that favour BTX-A and rest on a handful of pooled trials. Zhu reports significance at 4 and 24 weeks; Saini concludes no advantage over placebo. Cite them together. Later RCT-level evidence is in [[botulinum-toxin/desantana-2026-botulinum-toxin-type-myogenous-temporomandibular]].
 
 ## Related Papers
-- [[tmj/saini-2024-botulinum-toxin-tmd-sr-ma]] — 2024 SR+MA with the opposite pain conclusion (not better than placebo); agrees on no mouth-opening gain
-- [[botulinum-toxin/serrera-figallo-2020-botulinum-toxin-orofacial-review]] — practical injection protocols and dosing reference
-- [[tmj/bmj-2023-tmd-chronic-pain-management-guideline]] — conditional BTX recommendation for refractory myofascial TMD
+- [[tmj/saini-2024-botulinum-toxin-tmd-sr-ma]] — same-year SR+MA with the opposite pain conclusion; agrees on no mouth-opening gain
+- [[botulinum-toxin/serrera-figallo-2020-botulinum-toxin-orofacial-review]] — injection protocols and dosing
+- [[tmj/bmj-2023-tmd-chronic-pain-management-guideline]] — conditional recommendation *against* botulinum toxin for chronic TMD pain

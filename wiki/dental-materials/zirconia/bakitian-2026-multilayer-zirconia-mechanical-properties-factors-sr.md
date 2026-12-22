@@ -62,7 +62,7 @@ PRISMA; PubMed, Scopus, Web of Science (1 Jan 2014 to 11 Sep 2025, English): 615
 
 **Antagonist wear.** Absent: no included study measured opposing enamel wear. Six studies tested material wear by pin-on-block, two-body or scratch tests (glazed composition-gradient crowns wore closer to natural teeth than polished-only, Hoffmann 2024; zirconia wear comparable and below lithium disilicate, Rosentritt 2020).
 
-**Limits.** All bench evidence; single reviewer; inconsistencies between abstract window (2014) and included years (2019+), and between Table 3 and the discussion for Prott 2025; reviewer authored two included studies; the held Inokoshi 2023 study is rated high risk of bias here.
+**Limits.** All bench evidence; single reviewer; inconsistencies between abstract window (2014) and included years (2019+), between Table 3 and the discussion for Prott 2025, and in flexural-strength method counts (19 BFS + 13 TFS + 6 4PB = 38 vs 36 stated); reviewer authored two included studies; the held Inokoshi 2023 study is rated high risk of bias here.
 
 ## Related Papers
 - [[dental-materials/zirconia/inokoshi-2023-layer-characteristics-strength-gradient-multilayered]] — included primary study; layer-wise strength

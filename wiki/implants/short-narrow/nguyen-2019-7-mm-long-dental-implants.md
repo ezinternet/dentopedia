@@ -62,6 +62,7 @@ Retrospective data analysis (IRB S-D20180022). 33 patients, 47 implants, follow-
 - Short follow-up (mean 15 months, range 7 to 36); censoring and number reaching 2-year MBL not described
 - Panoramic radiograph MBL with single analyst; implant systems limited to two designs from one manufacturer
 - Case selection confounding (compromised bone sites); authors request long-term follow-up
+- Source-text inconsistencies (as printed): MBL is described as "installation and 1 month" although Methods specify 3 months, the distal 3-month-to-1-year increase is printed as 0.14 +/- 0.02 mm (implausibly small SD), and diameter survival is reported as p=0.069 alongside ">0.05"
 
 ## Related Papers
 - [[implants/short-narrow/pohl-2017-short-dental-implants-long-dental]] — reinforces (short implants as alternative to longer implants plus augmentation)

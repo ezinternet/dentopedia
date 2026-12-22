@@ -3,7 +3,7 @@
 - total sources: 4564
 - pending flags (WARN ≥30d): 0
 - pending flags (INFO <30d): 0
-- abstract-only: 340 (high-evidence: 26)
+- abstract-only: 351 (high-evidence: 26)
 
 ## Abstract-Only 고근거
 

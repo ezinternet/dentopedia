@@ -67,7 +67,7 @@ Six electronic databases and gray literature; Cochrane Collaboration risk-of-bia
 - [[tmj/singh-2024-occlusal-interventions-tmd-cochrane-sr]]: Cochrane, all occlusal interventions, very low certainty of small benefit vs no treatment. Independently consistent with the very low certainty here. Not superseded: both remain current.
 - [[tmj/salloum-2024-stabilization-splint-ultrasound-myofascial-pain-rct]] and [[tmj/cimino-2025-counselling-vs-splint-tmd-neck-pain-rct]]: single trials in the same direction (splint comparable to ultrasound; no added benefit over counselling). Whether they were among the ten included studies is not known from the abstract.
 
-No supersession: this review does not overturn any held page; it is consistent with the conditional, adjunct-only role in [[tmj/bmj-2023-tmd-chronic-pain-management-guideline]].
+No supersession: this review does not overturn any held page; the BMJ guideline goes further and conditionally recommends against reversible splints for chronic TMD pain ([[tmj/bmj-2023-tmd-chronic-pain-management-guideline]]).
 
 ## Related Papers
 

@@ -4,10 +4,13 @@ authors: "Franchi Marco, Fini Milena, Giavaresi Gianluca, Ottani Vittoria"
 year: 2005
 doi: "10.1016/j.micron.2005.07.008"
 category: [bone-biology]
-pdf_path: /Users/oracleneo/llm-wiki/papers/franchi-2005-peri-implant-osteogenesis-health-osteoporosis.pdf
-pdf_filename: franchi-2005-peri-implant-osteogenesis-health-osteoporosis.pdf
-source_collection: external
+source_collection: pubmed-abstract
+full_text: false
+pmid: "16182543"
 ---
+
+> [!warning] Full text unavailable (2026-12-22)
+> The originally ingested PDF is not held in `papers/` and could not be re-obtained from OA/PMC full-text sources. This page remains a provenance-only record of the earlier ingest; numeric claims here and in the linked wiki page cannot be re-verified against the original (Rule #3) until the PDF is supplied.
 
 ## Three-line Summary
 

@@ -15,7 +15,7 @@ tags: [ISQ, bioactive-surface, D3-bone, D4-bone, stability-dip, loading-protocol
 
 ## Three-line Summary
 
-Prospective controlled clinical trial (36 patients, 60 implants in D3/D4 bone; 30 per group) comparing nano-superhydrophilic bioactive implant surface vs traditional SLA-type surface from placement through 180 days.
+Prospective controlled clinical trial (36 patients, 60 implants in D3/D4 bone; 30 per group) comparing nano-superhydrophilic bioactive implant surface vs traditional moderately rough surface (MultiNeO CS) from placement through 180 days.
 
 Bioactive surface maintained stable ISQ with no stability dip (T0 74.57 → T45 74.97), while traditional surface showed significant ISQ decrease at 30 and 45 days; delayed loading was required in 0 bioactive vs 6 traditional cases at 180 days.
 
@@ -23,14 +23,14 @@ In poor bone quality (D3/D4), bioactive nano surface eliminates the ISQ stabilit
 
 ## 세줄요약
 
-D3/D4 저밀도 골에서 나노초친수성 생체활성 임플란트 표면 대 전통 SLA형 표면을 비교한 전향적 임상시험(36명, 60개 임플란트, 그룹당 30개; 식립~180일).
+D3/D4 저밀도 골에서 나노초친수성 생체활성 임플란트 표면 대 기존 중등도 거친 표면(MultiNeO CS)을 비교한 전향적 임상시험(36명, 60개 임플란트, 그룹당 30개; 식립~180일).
 
 생체활성군은 ISQ 안정 유지(dip 없음: T0 74.57 → T45 74.97); 전통군은 30·45일에 ISQ 유의하게 감소; 180일 지연 부하 필요 건수는 생체활성 0건 대 전통 6건.
 
 저밀도 골(D3/D4)에서 생체활성 나노표면은 안정성 dip을 제거하여 조기 부하 가능성을 높이며, 초기 ISQ 예측인자는 삽입 토크나 기저 ISQ가 아닌 토크 밀도(torque density)였다.
 
 ## Summary
-Controlled clinical trial comparing nano-superhydrophilic bioactive implant surface vs traditional SLA-type surface in 36 patients with D3/D4 bone quality (30 implants/group). The bioactive surface prevents the stability dip phenomenon, maintaining ISQ stability throughout the primary-to-secondary stability transition. Traditional surface implants show significant ISQ decrease at 30 and 45 days, requiring delayed loading in 6 cases.
+Controlled clinical trial comparing nano-superhydrophilic bioactive implant surface vs traditional moderately rough surface (MultiNeO CS) in 36 patients with D3/D4 bone quality (30 implants/group). The bioactive surface prevents the stability dip phenomenon, maintaining ISQ stability throughout the primary-to-secondary stability transition. Traditional surface implants show significant ISQ decrease at 30 and 45 days, requiring delayed loading in 6 cases.
 
 ## Key Contributions
 - Demonstrates that bioactive surface eliminates ISQ stability dip in poor bone quality

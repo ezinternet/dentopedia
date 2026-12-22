@@ -21,17 +21,17 @@ Surveillance ingest on 이가탄(Igatan)-family OTC periodontal drug ingredients
 
 3-arm double-blind RCT (n=45, stage-II grade A periodontitis) showing that injectable platelet-rich fibrin (I-PRF) with or without vitamin C added NO clinical benefit (BOP/PD/CAL/PI/bone) over professional mechanical plaque removal (PMPR) alone at 6 months;
 
-the only adjunct advantage was lower post-operative pain.
+PD and CAL improved in all groups, but BOP rose from 0% at baseline to 33–67% at 3 months and remained 20–47% at 6 months.
 
-(incomplete)
+The only adjunct advantage was lower post-operative pain on days 2 and 3.
 
 ## 세줄요약
 
-3군 이중맹검 RCT (n=45, 2기 grade A 치주염): 비타민C를 넣은 주사형 혈소판농축피브린(I-PRF)이든 그냥 I-PRF든, 기계적 치석제거(PMPR) 단독 대비 6개월 시점에서 BOP·PD·CAL·PI·골 변화에 추가 임상이득이 없었고, 유일한 차이는 술후 통증이 낮았다는 점뿐이었다.
+3군 이중맹검 RCT (n=45, 2기 grade A 치주염): 비타민C를 넣은 주사형 혈소판농축피브린(I-PRF)이든 그냥 I-PRF든, 기계적 치석제거(PMPR) 단독 대비 6개월 시점에서 BOP·PD·CAL·PI·골 변화에 추가 임상이득이 없었다.
 
-(incomplete)
+PD·CAL은 세 군 모두 호전됐으나, BOP는 기저 0%에서 3개월 33–67%로 늘고 6개월에도 20–47%로 남았다.
 
-(incomplete)
+유일한 차이는 I-PRF군의 술후 2–3일 통증이 낮았다는 점이다.
 
 ## 1. Document Information
 
@@ -65,7 +65,7 @@ the only adjunct advantage was lower post-operative pain.
 
 ## 4. Key Results and Benchmarks
 
-**Primary — BOP (% of sites positive):** No intergroup difference at 3 mo (p=0.185) or 6 mo (p=0.301). All groups changed over time (BOP rose at 3 mo, fell by 6 mo). At 6 mo BOP+: VitC 20% (3/15), I-PRF 33.3% (5/15), PMPR 46.7% (7/15) — numerically lowest in test group but NOT significant.
+**Primary — BOP (positive patients; one studied site each, n=15 per arm):** No intergroup difference at 3 mo (p=0.185) or 6 mo (p=0.301). All groups changed over time (p=0.042, 0.002, 0.001): 0% at baseline; 33.3% (5/15), 53.3% (8/15), and 66.7% (10/15) at 3 mo; lower at 6 mo but still above baseline. At 6 mo BOP+: VitC 20% (3/15), I-PRF 33.3% (5/15), PMPR 46.7% (7/15) — numerically lowest in test group but NOT significant.
 
 **PD reduction (mm, vs baseline):** no intergroup difference at any timepoint (3 mo p=0.833; 6 mo p=0.961).
 | Time | I-PRF/VitC | I-PRF | PMPR |

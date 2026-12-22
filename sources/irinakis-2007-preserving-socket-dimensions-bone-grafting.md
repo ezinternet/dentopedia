@@ -4,10 +4,13 @@ authors: Tassos Irinakis, Moe Tabesh
 year: 2007
 doi: 10.1563/0.824.1
 category: [bone-regeneration/ridge-preservation]
-pdf_path: /Users/oracleneo/llm-wiki/papers/irinakis-2007-preserving-socket-dimensions-bone-grafting.pdf
-pdf_filename: irinakis-2007-preserving-socket-dimensions-bone-grafting.pdf
-source_collection: external
+source_collection: pubmed-abstract
+full_text: false
+pmid: "17674682"
 ---
+
+> [!warning] Full text unavailable (2026-12-22)
+> The originally ingested PDF is not held in `papers/` and could not be re-obtained from OA/PMC full-text sources. This page remains a provenance-only record of the earlier ingest; numeric claims here and in the linked wiki page cannot be re-verified against the original (Rule #3) until the PDF is supplied.
 
 ## Why Ingested
 Historical technique article describing a flapless socket preservation protocol (particulate xenograft + resorbable membrane + free gingival graft socket seal) for single-rooted teeth when implant placement will be delayed; it is a clinical-technique precursor to the flap-versus-flapless and socket-seal evidence already held, and a rationale-level counterpart to the socket-seal RCT synthesis. → [[bone-regeneration/ridge-preservation/lopez-pacheco-2021-socket-seal-surgery-esthetic-zone-sr]]; see also → [[bone-regeneration/ridge-preservation/lee-2018-flap-management-alveolar-ridge-preservation]].

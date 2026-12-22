@@ -4,10 +4,13 @@ authors: "Bei Chang, Xiaohua Liu"
 year: 2021
 doi: "10.1089/ten.TEB.2020.0322"
 category: [bone-biology]
-pdf_path: /Users/oracleneo/llm-wiki/papers/chang-2021-osteon-structure-turnover-regeneration.pdf
-pdf_filename: chang-2021-osteon-structure-turnover-regeneration.pdf
-source_collection: external
+source_collection: pubmed-abstract
+full_text: false
+pmid: "33487116"
 ---
+
+> [!warning] Full text unavailable (2026-12-22)
+> The originally ingested PDF is not held in `papers/` and could not be re-obtained from OA/PMC full-text sources. This page remains a provenance-only record of the earlier ingest; numeric claims here and in the linked wiki page cannot be re-verified against the original (Rule #3) until the PDF is supplied.
 
 ## Three-line Summary
 

@@ -77,6 +77,8 @@ Selected study-level estimates illustrate the definition effect: 4.3% for dissat
 
 **Papers that constitute the pooled estimate cluster into four operational definitions**, and the authors report that the pooled 36% holds within each (Appendix B) — i.e. the definitions do not partition the heterogeneity, which is the paper's central negative result.
 
+**Source-data caveats (as printed, not corrected):** the abstract says 7,008 articles were identified while Results/Figure 1 say 8,761; the abstract prints meta-regression p < 0.05 while Results give p > 0.05 for mean age; and Table 1 lists Kida 2007 under Norway with a Pwani/Dar es Salaam (Tanzania) collection site and Srinarupat 2022 under Tokyo with country Thailand — so the geography tally should be rechecked before reuse.
+
 ## Clinical Implications
 
 - **Use 36% as a denominator, not a trigger.** For planning (service load, public-health messaging, sample-size calculations) 1 in 3 is a defensible working figure; for deciding whom to treat it is not, because the estimate moves from 4.3% to 61.7% purely on instrument and threshold choice.

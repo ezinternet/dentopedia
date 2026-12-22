@@ -70,6 +70,7 @@ Dental records and radiographs of patients who had implants placed between March
 - Only 17 events and sparse strata (overdenture 2 implants/1 patient; some CIs span 0 to infinity), so estimates are unstable.
 - Multiple implants per patient are analysed without stated clustering adjustment; confounding by occlusal load or prosthesis design is not controlled. The authors acknowledge the small overdenture sample.
 - Late failures only; early failures before loading are not described.
+- Internal inconsistency in the source: Results and Table 2 give 10 fixture fractures (55.82%), 6 peri-implantitis (35.29%) and 1 screw fracture (5.88%), while the Discussion gives 55.56% and 38.89% for the first two; Table 2 counts are used here.
 
 ## 6. Related Work
 

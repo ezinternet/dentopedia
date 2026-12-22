@@ -4,10 +4,13 @@ authors: Stephen J. Chu, Hanae Saito, Maurice A. Salama, David A. Garber, Henry 
 year: 2018
 doi: 10.11607/prd.3571
 category: [immediate-implant/esthetic-soft-tissue]
-pdf_path: /Users/oracleneo/llm-wiki/papers/chu-2018-flapless-postextraction-socket-implant-placement-part3-color.pdf
-pdf_filename: chu-2018-flapless-postextraction-socket-implant-placement-part3-color.pdf
-source_collection: external
+source_collection: pubmed-abstract
+full_text: false
+pmid: "29889914"
 ---
+
+> [!warning] Full text unavailable (2026-12-22)
+> The originally ingested PDF is not held in `papers/` and could not be re-obtained from OA/PMC full-text sources. This page remains a provenance-only record of the earlier ingest; numeric claims here and in the linked wiki page cannot be re-verified against the original (Rule #3) until the PDF is supplied.
 
 ## Why Ingested
 

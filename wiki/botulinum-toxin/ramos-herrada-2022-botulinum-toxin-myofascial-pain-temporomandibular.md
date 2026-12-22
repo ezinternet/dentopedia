@@ -70,7 +70,7 @@ PRISMA-style search (PubMed, Web of Science, Scopus, Cochrane Library, LILACS; g
 
 ## Related Papers
 
-- [[tmj/zhu-2020-btx-painful-tmd-sr-ma]] — earlier SR+MA, same direction
+- [[tmj/zhu-2020-btx-painful-tmd-sr-ma]] — SR+MA published in 2024 despite its file name; same direction
 - [[tmj/saini-2024-botulinum-toxin-tmd-sr-ma]] — later SR+MA across TMD subtypes
 - [[botulinum-toxin/de-la-torre-canales-2024-botulinum-toxin-a-myogenous]] — umbrella review, last-line framing
 - [[botulinum-toxin/kim-sr-2023-effect-botulinum-toxin-masticatory-muscle]] — pilot RCT

@@ -79,10 +79,12 @@ Surface grinding of 3Y-TZP zirconia with high-speed diamond burs induces tetrago
 - Order: Control > Group 3 ≥ Group 1 ≥ Group 2
 - Control significantly higher than Groups 1 and 2 (P < .001)
 
-**Flexural strength** (ordered highest to lowest): Group 2 ≥ Group 1 ≥ Group 3 ≥ Control
-- Control significantly lower than Groups 1 and 2 (P < .001 implied)
-- Fine-bur groups (2 vs 3): no significant difference from polishing
+**Flexural strength** (Table 4, mean ± SD in MPa, ordered highest to lowest): Group 2 1216.48 ± 101.12 ≥ Group 1 1209.39 ± 41.01 ≥ Group 3 1159.42 ± 84.55 ≥ Control 1076.55 ± 102.77 (p = .003; superscript a vs b)
+- Control significantly lower than Groups 1 and 2 (Groups 1, 2 > Control)
+- Fine-bur groups (2 vs 3): no significant difference from polishing (both ab)
 - **All groups >500 MPa** — clinically acceptable per ISO 6872
+- **Source-data inconsistency (as printed, not corrected):** the abstract and conclusion give only "over 500 MPa" while Table 4 means are 1076.55–1216.48 MPa; Table 4 values are used here.
+- **Other table values (not in the .txt extraction, verified against Europe PMC fullTextXML for PMC6400711):** Ra (Table 2) Control 0.483, Group 1 0.383, Group 2 0.270, Group 3 0.408; Xm % (Table 3, p = .001) Control 7.05 ± 1.77, Group 1 5.01 ± 0.92, Group 2 4.78 ± 0.59, Group 3 5.20 ± 1.41.
 
 **Fracture morphology**: Polished groups (1, 2) showed crack initiation from surface progressing inward; unpolished groups (Control, 3) showed fractures originating from ground surface defects.
 

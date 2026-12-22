@@ -65,7 +65,7 @@ Clinical reading: supports botulinum toxin only as an option for refractory case
 
 ## 6. Related Work
 
-- [[tmj/zhu-2020-btx-painful-tmd-sr-ma]] — earlier SR+MA on BoNT in painful TMD
+- [[tmj/zhu-2020-btx-painful-tmd-sr-ma]] — SR+MA on BoNT in painful TMD (published 2024 despite its file name)
 - [[tmj/saini-2024-botulinum-toxin-tmd-sr-ma]] — later SR+MA, broader TMD scope
 - [[botulinum-toxin/de-la-torre-canales-2024-botulinum-toxin-a-myogenous]] — umbrella review
 

@@ -49,7 +49,7 @@ source: synthesis
 
 ## Three-line Summary
 
-Comprehensive synthesis of 24 papers on dental antibiotics across endodontics, periodontics, oral surgery, and implant dentistry: antibiotics are indicated only for confirmed infection with systemic spread, not for inflammatory conditions like irreversible pulpitis (Lockhart 2019 ADA CPG; Tampi 2019 SR+MA showing MD 0.09-0.39 on VAS 0-3).
+Comprehensive synthesis of 24 papers on dental antibiotics across endodontics, periodontics, oral surgery, and implant dentistry: antibiotics are indicated only for confirmed infection with systemic spread, not for inflammatory conditions like irreversible pulpitis (Lockhart 2019 ADA CPG; Tampi 2019 SR+MA showing no significant pain difference: MD 0.00–0.35 in the single pulpitis trial on a 0–3 scale).
 
 Periodontal adjunctive systemic antibiotics show modest CAL gain (+0.3-0.4 mm) but overall evidence grade "weak" due to low-quality SRs (Botelho 2025 umbrella review, 44 SRs, 221 MAs); single preoperative amoxicillin 2g suffices for most oral surgery, with >24h extension increasing antimicrobial resistance without reducing infection (Mohammadpour 2025; Bwire 2025 pooled RR 1.07, 95% CI 0.97-1.17).
 
@@ -67,7 +67,7 @@ Drug selection: amoxicillin first-line (adverse-event rate 21.5/million, fatalit
 
 ## 1. 기본 원칙 — "감염에만, 염증에는 불필요"
 
-[확인] Lockhart 2019 ADA CPG + Tampi 2019 SR+MA: 치수염(SIP)은 감염이 아닌 염증이므로 항생제가 불필요하다. 3개 RCT 메타분석에서 통증 강도 차이는 VAS 0-3 기준 MD 0.09-0.39로 임상적 의미 없음. 항생제 내성은 연간 23,000명 사망(CDC).
+[확인] Lockhart 2019 ADA CPG + Tampi 2019 SR+MA: 치수염(SIP)은 감염이 아닌 염증이므로 항생제가 불필요하다. 치수염(SIP) 단일 시험(40명)의 24–72시간 통증 차이는 0–3 척도 MD 0.00–0.35로 비유의했고, 괴사 치수 RCT 2편 통합도 MD 0.09–0.39로 비유의였다. 항생제 내성은 연간 23,000명 사망(CDC).
 
 | 상태 | 항생제 | 근거 |
 |---|---|---|

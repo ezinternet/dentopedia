@@ -61,4 +61,4 @@ This systematic review and meta-analysis from Shanghai Ninth People's Hospital d
 ## Related Papers
 - [[tmj/zhang-2020-occlusal-splint-tmd-rct-sr]] — splint-only SR providing context for splint arm outcomes
 - [[tmj/zhu-2024-exercise-therapy-tmj-derangement-sr]] — exercise therapy post-surgery for TMJ internal derangement
-- [[tmj/bmj-2023-tmd-chronic-pain-management-guideline]] — BMJ guideline recommends both splints and exercise conditionally
+- [[tmj/bmj-2023-tmd-chronic-pain-management-guideline]] — strong recommendation for supervised exercise; conditional recommendation against reversible splints

@@ -18,66 +18,54 @@ relations:
     target: ban-2023-dental-zirconia-types-development-review
 ---
 
+> [!warning] Correction (2026-12-22)
+> Fracture toughness was listed as 5–10 MPa·m^0.5; the paper cites 4.9. Values for hardness (~1200 HV), elastic modulus (~200 GPa), volume expansion (~4%), a 4Y/5Y LTD comparison, and "surface modification without loss of bulk strength" were not found in the paper and were removed.
+
 ## Three-line Summary
 
-Narrative review (Dental Materials 2024; Web of Science, Medline, Scopus) of zirconia mechanical performance across dental restorations and implants, systematically covering flexural strength (900–1,200 MPa for 3Y-TZP), fracture toughness (KIc 5–10 MPa·m^0.5), fatigue, wear, and low-temperature degradation (LTD).
+Narrative review (Dental Materials 2024; Web of Science, Medline/PubMed, Scopus) of the mechanical behaviour of zirconia in dental restorations and implants: fracture resistance, flexural strength, elastic modulus, fatigue, wear, and surface modification.
 
-The central mechanical paradox of zirconia is that transformation toughening — the same tetragonal-to-monoclinic phase transformation that makes it uniquely tough — is progressively degraded by LTD (moisture-induced aging at 37°C body fluids over years), reducing surface integrity and initiating microcracking in 3Y-TZP.
+Cited values: fracture toughness 4.9 MPa·m½ versus 2.8 for lithium disilicate and 2.8 for alumina; flexural strength 600–900 MPa for translucent zirconia and about 1200 MPa for less translucent grades. Toughness depends on transformation toughening, which is influenced by grain size, sintering temperature, and yttria content.
 
-Surface modifications (sandblasting, acid etching, laser, anodization, UV photofunctionalization) can improve osseointegration without compromising bulk strength; nano-scale modifications preserve mechanical performance while addressing the "3Is" (Integration, Infection, Inflammation) for implant applications.
+Low-temperature degradation (LTD) was linked to lower strength in Y-TZP implants. Surface treatment effects on strength differ: sandblasting is reported to raise biaxial flexural strength, grinding to lower it. Test methods vary, so values are hard to compare directly.
 
 ## 세줄요약
 
-서술적 고찰(Dental Materials 2024; Web of Science·Medline·Scopus): 치과 보철물 및 임플란트에서 지르코니아(ZrO₂)의 역학적 성능 — 굴곡강도(3Y-TZP 900–1,200 MPa), 파절인성(KIc 5–10 MPa·m^0.5), 피로, 마모, 저온열화(Low-Temperature Degradation, LTD) 체계적 고찰.
+치과 보철물·임플란트용 지르코니아의 기계적 거동(파절저항·굴곡강도·탄성계수·피로·마모·표면개질)을 다룬 서술적 고찰(Dental Materials 2024; Web of Science·Medline/PubMed·Scopus).
 
-지르코니아의 핵심 역학적 역설: 변태강화(Transformation Toughening)가 탁월한 인성의 원천이지만, 동일한 정방정→단사정 상변태가 LTD(체액 37°C에서 수년에 걸친 습윤 노화)에 의해 점진적으로 저하되어 3Y-TZP 표면 손상 및 마이크로균열 유발.
+인용값: 파괴인성 (Fracture Toughness, KIc) 4.9 MPa·m½(이규산리튬 2.8, 알루미나 2.8); 굴곡강도 (Flexural Strength)는 반투명 600–900 MPa, 투광성이 낮은 등급 약 1200 MPa. 인성은 변태강화 (Transformation Toughening)에 좌우되고, 결정립 크기·소결 온도·이트리아 함량의 영향을 받는다.
 
-표면개질(샌드블라스팅·산부식·레이저·양극산화·UV 광기능화)은 벌크 강도를 손상하지 않고 골유착(Osseointegration) 향상 가능; 나노 스케일 개질은 임플란트 '3I'(통합·감염·염증) 문제를 해결하면서 역학적 성능 유지.
+저온열화 (Low-Temperature Degradation, LTD)는 Y-TZP 임플란트의 강도 저하와 연관. 표면처리가 강도에 주는 영향은 처리마다 달라 샌드블라스팅은 이축굴곡강도 증가, 그라인딩은 감소로 보고. 연구마다 시험법이 달라 수치를 직접 비교하기 어렵다.
 
 ## Summary
-
-Chopra et al. (2024) conducted a comprehensive narrative review of the mechanical characteristics of dental zirconia (ZrO₂), addressing the gap between well-documented physical/chemical properties and their relation to in-service mechanical performance. The review covers zirconia's use across orthopaedic and dental applications (implants, crowns, bridges, endodontic posts, scaffolds, bone cement), then systematically details the mechanical property domains critical for clinical success.
-
-**Key mechanical characteristics:**
-
-- **Flexural strength**: 3Y-TZP achieves 900–1200 MPa — surpassing porcelain and most metal alloys, making it reliable for crowns, bridges, and implant prosthetics
-- **Fracture toughness (KIc)**: ~5–10 MPa·m^0.5 — the highest among dental ceramics, driven by transformation toughening
-- **Transformation toughening**: The central mechanism — stress at a crack tip drives the tetragonal → monoclinic (t→m) phase transformation, which involves a ~4% volume expansion that closes the crack and absorbs energy
-- **Hardness**: ~1200 HV — high wear resistance, though may cause wear of opposing enamel on unpolished surfaces
-- **Fatigue resistance**: Under cyclic occlusal loads in a wet environment, subcritical crack growth occurs; clinically relevant for long-span bridges and implants
-- **Low-temperature degradation (LTD/aging)**: Moisture-induced surface t→m transformation at 100–400°C (or in body fluids at 37°C over years) reduces surface integrity and may initiate microcracking — a major long-term reliability concern for 3Y-TZP implants
-
-**Surface modification for implants:**
-- Macro/micro: sandblasting, acid etching, laser irradiation — increase surface roughness and surface area for improved osseointegration
-- Nano: anodization (titania-analogous nanotubes on Zr), nanoparticle deposition — enhance protein adsorption and cell adhesion
-- UV photofunctionalization: increases surface energy (superhydrophilicity) without compromising bulk strength
-- Goal: address the "3Is" — Integration, Infection, Inflammation
+The review connects zirconia's material properties with its performance under load. It concludes that zirconia is among the strongest ceramics for restorations, abutments, and implants, while ageing, surface treatment, and test method all change the measured values.
 
 ## Key Contributions
-
-1. First comprehensive cross-domain review linking ZrO₂ material properties to mechanical performance across both restorations and implants
-2. Clarifies that transformation toughening (the mechanism behind zirconia's exceptional KIc) is degraded by LTD — the same crystallographic behavior that makes zirconia tough also makes it susceptible to aging
-3. Maps surface modification strategies and their documented effects on mechanical behavior — establishing that nano-scale modifications do not compromise bulk strength
-4. Proposes future direction: drug-eluting nanotube systems on zirconia implants integrating antibacterial and immunomodulatory functions
+- Collects mechanical test results for zirconia abutments, crowns, and implants in one place
+- Shows that surface treatments can either raise or lower strength
 
 ## Methodology
-
-- Literature survey: Web of Science, Medline/PubMed, Scopus
-- Narrative (non-systematic) critical comparison of publications on "mechanical stability of zirconia in dentistry"
-- Covers orthopaedic context (hip replacements, bone cement, scaffolds) before dental applications
+- Literature survey of Web of Science, Medline/PubMed, and Scopus; narrative comparison
 
 ## Results
 
-| Property | Value (3Y-TZP) | Clinical Relevance |
-|---|---|---|
-| Flexural strength | 900–1200 MPa | Withstands occlusal loads in crowns/bridges |
-| Fracture toughness (KIc) | 5–10 MPa·m^0.5 | Resists crack propagation under impact |
-| Hardness | ~1200 HV | High wear resistance; risk of opposing enamel wear |
-| Elastic modulus | ~200 GPa | Stiffer than bone (100–130 GPa) — stress shielding in implants |
-| LTD susceptibility | Higher at lower yttria | 3Y-TZP susceptible; 4Y/5Y-PSZ less so (more cubic phase) |
+| Property | Reported value or finding |
+|---|---|
+| Fracture toughness (KIc) | 4.9 MPa·m½; lithium disilicate 2.8; alumina 2.8 (one cited study) |
+| Flexural strength | 600–900 MPa (translucent); about 1200 MPa (lower translucency) |
+| Fatigue | Favourable in the cited studies; limited loss of fracture load after 100,000 cycles in water at 37 °C |
+| LTD | More monoclinic phase, linked to lower strength of Y-TZP implants |
+| Sandblasting | Increased biaxial flexural strength of Y-TZP |
+| Grinding | Reported to reduce strength |
+| Wear | Generally favourable, without excessive wear of opposing natural teeth; more work on surface treatments is needed |
 
-- 4Y/5Y-PSZ (higher yttria): less transformation toughening → lower strength but higher translucency and potentially reduced LTD susceptibility
-- Wear in wet: zirconia shows low wear vs. alumina; however monolithic zirconia may abrade opposing enamel more than polished feldspathic porcelain
+- Acid etching, plasma, anodization, and laser treatment increase roughness and wettability and promote cell adhesion and osteogenesis.
+- UV light appears only once: irradiation of zirconia *coatings* increased bioactivity and apatite formation.
+
+## Limitations
+- Narrative review; selection bias is possible
+- Different test methods limit direct comparison between studies
+- The review does not give a hardness value in HV, a transformation volume change, or an LTD ranking of 3Y, 4Y, and 5Y grades; earlier versions of this page did, without support
 
 ## Related Papers
 

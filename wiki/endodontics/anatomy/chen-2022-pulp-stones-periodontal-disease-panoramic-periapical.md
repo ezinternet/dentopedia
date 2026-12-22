@@ -63,12 +63,12 @@ In 465 patients (mean age 48.2 +/- 17.7 years) the periapical series detected mo
 - **Patients with >= 1 stone**: 270 (58.0%) on DPR, 348 (74.8%) on DPA.
 - **Teeth with stones**: 1031 (8.3%) DPR vs 1326 (10.6%) DPA of 12,407 teeth; Table 2 overall P < 0.001, text and abstract state P < 0.05.
 - **Age**: 90.6% (935/1031) of DPR stone teeth and 89.7% (1192/1326) of DPA stone teeth were in patients >40 years (P < 0.001 DPR; 0.006 DPA); no difference in the <20 and 21-40 groups. The older groups also contributed most of the examined teeth (55.6% aged 41-60, 32.4% over 60).
-- **Sex**: authors report no association; Table 1 prints two P values (0.956 and 0.024) without clear labelling, so this is not fully resolved.
+- **Sex**: authors report no association; Table 1 prints two P values (0.956 and 0.024) in the gender row under the panoramic and periapical columns, so the 0.024 value sits uneasily with that statement and is left as printed.
 - **Arch and side**: DPR maxilla 10.4% vs mandible 6.1% (significant); DPA maxilla 11.1% vs mandible 10.2% (P = 0.107); left and right similar.
-- **Tooth type**: highest in maxillary molars (text: first molar 22.1% DPR / 28.7% DPA; second molar 24.9% DPR / 19.6% DPA); mandibular first molar 15.6% DPR / 17.2% DPA; mandibular incisors lowest (0.3% DPR / 2.4% DPA). Printed table counts do not fully match the 22.1% figure.
+- **Tooth type**: highest in maxillary molars (text: first molar 22.1% DPR / 28.7% DPA; second molar 24.9% DPR / 19.6% DPA); mandibular first molar 15.6% DPR / 17.2% DPA; mandibular incisors lowest (0.3% DPR / 2.4% DPA).
 - **Multiple stones**: most affected patients had more than one stone-bearing tooth (DPR 76.6%, DPA 78.7%); 7 (DPR) and 10 (DPA) patients had more than 10.
 - **Root number of stone teeth**: 3-rooted teeth 65.17% (DPR) and 44.41% (DPA); 1-rooted 11.44% and 22.47%.
-- Reported inconsistencies: conclusion cites "n = 645" and 8.5% tooth-level DPR versus 270 patients and 8.3% in Results.
+- **Source-data inconsistencies (as printed, not corrected):** conclusion cites "n = 645" and 8.5% tooth-level DPR versus 270 patients and 8.3% in Results; Table 2 gives 246 stone-bearing and 520 without for the maxillary first molar on DPR (246/766 = 32.1%), which does not match the 22.1% printed in the text and table; and Table 1 prints the two sex P values (0.956 and 0.024) without explicit modality labels while the text states no sex association.
 
 ## Clinical Relevance
 

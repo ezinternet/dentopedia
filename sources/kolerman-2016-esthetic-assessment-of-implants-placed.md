@@ -4,10 +4,13 @@ authors: Roni Kolerman, Eitan Mijiritsky, Eitan Barnea, Areeje Dabaja, Joseph Ni
 year: 2016
 doi: 10.1111/cid.12458
 category: [immediate-implant/esthetic-soft-tissue]
-pdf_path: /Users/oracleneo/llm-wiki/papers/kolerman-2016-esthetic-assessment-of-implants-placed.pdf
-pdf_filename: kolerman-2016-esthetic-assessment-of-implants-placed.pdf
-source_collection: external
+source_collection: pubmed-abstract
+full_text: false
+pmid: "27807931"
 ---
+
+> [!warning] Full text unavailable (2026-12-22)
+> The originally ingested PDF is not held in `papers/` and could not be re-obtained from OA/PMC full-text sources. This page remains a provenance-only record of the earlier ingest; numeric claims here and in the linked wiki page cannot be re-verified against the original (Rule #3) until the PDF is supplied.
 
 ## Why Ingested
 

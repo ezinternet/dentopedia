@@ -64,7 +64,7 @@ M-TMD에서 BoNT-A는 확립된 비침습 치료 대비 이점이 없고 근골�
 ## 6. Related Work
 - Saini 2024 (PLoS ONE) — concurrent SR+MA reaching consistent placebo-comparable findings.
 - Coelho 2025 (Toxins) — bruxism-specific overview of SRs.
-- Zhu 2020 — prior pain-focused SR+MA on BoNT-A in TMD.
+- Zhu 2020 — pain-focused SR+MA (published 2024) on BoNT-A in TMD.
 - Sidebottom Cochrane review — earlier inconclusive evidence on myofascial pain.
 
 ## 7. Glossary

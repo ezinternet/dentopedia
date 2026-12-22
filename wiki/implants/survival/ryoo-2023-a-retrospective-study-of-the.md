@@ -55,6 +55,7 @@ The cumulative survival rate (Kaplan-Meier) was **92.5%**. Seventeen implants we
 - Only 17 events; sparse strata (overdenture 2 implants/1 patient) give extremely wide CIs.
 - Multiple implants per patient with no stated clustering adjustment; occlusal load and prosthetic design not controlled.
 - Only late failures described; single implant system.
+- Internal inconsistency in the source: failure-cause percentages differ between Results (fixture fracture 55.82%, peri-implantitis 35.29%) and Discussion (55.56%, 38.89%); the Results/Table 2 counts (10/6/1 of 17) are used here.
 
 ## Clinical Implication (Korean Practice)
 

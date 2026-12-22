@@ -19,7 +19,7 @@ SR+MA of 7 RCTs (448 patients; MEDLINE, Embase, Cochrane CENTRAL, WoS; Cochrane 
 
 Arthrocentesis yielded a statistically significant but clinically modest MMO gain of WMD +1.12 mm (95% CI 0.46–1.78, p=0.001); pain reduction was statistically significant but borderline with high heterogeneity (I²>50%); most studies were at moderate risk of bias.
 
-The clinical significance of a 1.12 mm MMO difference is debatable; this modest incremental benefit reinforces a conservative-first approach for most painful TMD patients, consistent with the BMJ 2023 guideline's conditional recommendation against routine first-line arthrocentesis.
+The clinical significance of a 1.12 mm MMO difference is debatable; this modest incremental benefit reinforces a conservative-first approach for most painful TMD patients, consistent with the BMJ 2023 guideline's conditional recommendation against arthrocentesis for chronic TMD pain.
 
 ## 세줄요약
 
@@ -27,7 +27,7 @@ The clinical significance of a 1.12 mm MMO difference is debatable; this modest 
 
 관절천자가 최대개구량(MMO)을 통계적으로 유의하게 개선(WMD +1.12 mm, 95% CI 0.46–1.78, p=0.001); 통증 감소는 통계적으로 유의하나 경계적·고이질성(I²>50%); 대부분 중등도 비뚤림 위험.
 
-1.12 mm MMO 차이의 임상적 의의는 불명확; 이 미미한 추가 이득은 대부분의 TMD에 보존 치료 우선 접근을 지지하며, BMJ 2023 가이드라인의 1차 관절천자 조건부 반대와 일치.
+1.12 mm MMO 차이의 임상적 의의는 불명확; 이 미미한 추가 이득은 대부분의 TMD에 보존 치료 우선 접근을 지지하며, BMJ 2023 가이드라인의 만성 TMD 통증 관절천자 조건부 비권고와 일치.
 
 ## Summary
 This systematic review and meta-analysis in the International Journal of Oral and Maxillofacial Surgery (2023) pooled 7 RCTs (448 patients) comparing 관절천자 (Arthrocentesis) with conservative management (splints, physiotherapy, medications) for painful 악관절증 (TMD). The key finding was a statistically significant but clinically modest improvement in 하악 최대개구량 (Maximum Mouth Opening, MMO): weighted mean difference +1.12 mm (95% CI 0.46–1.78, p=0.001) favoring arthrocentesis. Pain reduction was statistically borderline with moderate-to-high heterogeneity. The clinical significance of a 1.12 mm MMO difference is debatable, suggesting arthrocentesis offers modest incremental benefit over conservative care.
@@ -55,5 +55,5 @@ This systematic review and meta-analysis in the International Journal of Oral an
 
 ## Related Papers
 - [[tmj/zhang-2024-arthrocentesis-injectable-agent-tmd-sr]] — evaluates injectable adjuncts to arthrocentesis
-- [[tmj/bmj-2023-tmd-chronic-pain-management-guideline]] — conditionally recommends against routine first-line arthrocentesis
+- [[tmj/bmj-2023-tmd-chronic-pain-management-guideline]] — conditional recommendation against arthrocentesis for chronic TMD pain
 - [[tmj/zhu-2024-exercise-therapy-tmj-derangement-sr]] — post-procedure rehabilitation

@@ -25,7 +25,7 @@ User-requested surveillance on "criteria/guides for immediate implant placement 
 
 Conceptual development study with a three-round Delphi consensus and exploratory retrospective review of 64 immediately placed molar implants (38 maxillary, 26 mandibular), proposing a six-category anatomy-based case-selection classification.
 
-Type A (complete septal containment) was most predictable — insertion torque (IT) >30 N/cm and survival >90% — while Type P (palatal root socket) showed implant stability quotient (ISQ) ≥60 and early marginal bone loss (MBL) 0.11–0.19 mm at 6–24 months; cohort means were IT 35 ± 12 N/cm, ISQ 72 ± 8 at placement rising to 78 ± 6 at 4 weeks, and ΔMBL −0.4 ± 0.3 mm at 12 months.
+Type A (complete septal containment) was most predictable — insertion torque (IT) >30 N/cm and survival >90% — while Type P (palatal root socket) is described with implant stability quotient (ISQ) ≥60 and early marginal bone loss (MBL) 0.11–0.19 mm at 6–24 months. These type-specific values are cited from earlier literature, not measured in this cohort; the 64-case cohort means were IT 35 ± 12 N/cm, ISQ 72 ± 8 at placement rising to 78 ± 6 at 4 weeks, and ΔMBL −0.4 ± 0.3 mm at 12 months.
 
 The framework extends the Smith–Tarnow septal system with root-socket anchorage and a treatment hierarchy, but is explicitly decision support rather than outcome validation — prospective multicenter validation is required before it can be used as a predictive tool.
 
@@ -33,7 +33,7 @@ The framework extends the Smith–Tarnow septal system with root-socket anchorag
 
 개념 개발 연구 + 3라운드 델파이 합의 + 즉시식립 구치부 임플란트 64건(상악 38, 하악 26) 후향적 탐색 평가로, 해부학 기반 6범주 증례선택 분류를 제안.
 
-Type A(완전 중격 봉입)가 가장 예측 가능했으며(삽입토크, Insertion Torque, IT >30 N/cm, 생존율 >90%), Type P(구개 치근와)는 임플란트 안정성 지수(Implant Stability Quotient, ISQ) ≥60 및 6–24개월 초기 변연골 흡수(Marginal Bone Loss, MBL) 0.11–0.19 mm를 보임; 코호트 평균은 IT 35 ± 12 N/cm, 식립 시 ISQ 72 ± 8 → 4주 78 ± 6, 12개월 ΔMBL −0.4 ± 0.3 mm.
+Type A(완전 중격 봉입)가 가장 예측 가능했으며(삽입토크, Insertion Torque, IT >30 N/cm, 생존율 >90%), Type P(구개 치근와)는 임플란트 안정성 지수(Implant Stability Quotient, ISQ) ≥60 및 6–24개월 초기 변연골 흡수(Marginal Bone Loss, MBL) 0.11–0.19 mm로 기술됨. 유형별 수치는 이 코호트 측정값이 아니라 기존 문헌 인용값이며, 64건 코호트 평균은 IT 35 ± 12 N/cm, 식립 시 ISQ 72 ± 8 → 4주 78 ± 6, 12개월 ΔMBL −0.4 ± 0.3 mm.
 
 본 체계는 Smith–Tarnow 중격 분류에 치근와 고정 옵션과 치료 우선순위를 더해 확장하지만, 예후 검증이 아닌 의사결정 보조로 명시되었으므로 예측 도구로 쓰기 전 전향적 다기관 검증이 필요함.
 
@@ -66,10 +66,10 @@ Type A(완전 중격 봉입)가 가장 예측 가능했으며(삽입토크, Inse
 
 - **Type distribution** (n=64): A 12 (19%), B 15 (23%), C 14 (22%), D 10 (16%), M 8 (12%), P 5 (8%). Types A and P more frequent in the maxilla; B/C/D/M more frequent in mandibular molars.
 - **Overall stability**: mean IT 35 ± 12 N/cm; mean ISQ 72 ± 8 at placement, 78 ± 6 at 4 weeks; mean marginal bone level change −0.4 ± 0.3 mm at 12 months.
-- **Type A**: IT >30 N/cm, survival >90% in well-selected cases; immediate provisionalization feasible when primary stability adequate.
+- **Type A** (literature values cited by the authors): IT >30 N/cm, survival >90% in well-selected cases; immediate provisionalization feasible when primary stability adequate.
 - **Type B**: small gaps <2 mm may heal without augmentation; larger defects require grafting and delayed loading; loss of buccal plate may indicate conversion to delayed protocol.
 - **Type C**: wide-diameter implants (~6–7 mm) and "hourglass" morphology for cortical anchorage; mandibular second molars cited with buccolingual ridge width ~9 mm and cortical thickness ~9 mm.
-- **Type P**: ISQ typically ≥60, early MBL 0.11–0.19 mm at 6–24 months, mean palatal inclination 9.6°, often avoiding sinus augmentation.
+- **Type P** (literature values cited by the authors, not the 5 cohort cases): ISQ typically ≥60, early MBL 0.11–0.19 mm at 6–24 months, mean palatal inclination 9.6°, often avoiding sinus augmentation.
 - **Safety**: no major complications (early failure, sinus perforation, MBL >2 mm at 12 months) across any type; exploratory association between socket class and primary-stability parameters r = 0.67, P < 0.01 (descriptive only).
 
 ## 5. Limitations and Future Work

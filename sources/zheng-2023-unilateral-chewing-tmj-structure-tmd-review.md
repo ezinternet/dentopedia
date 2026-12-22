@@ -84,7 +84,7 @@ Narrative review (not systematic). The authors collate human imaging studies (mo
 
 - Valesan 2021 SR+MA — TMD prevalence (~31% adults) cited as the epidemiological anchor → [[wiki/tmj/valesan-2021-tmd-prevalence-sr-ma]]
 - Song 2023 — TMJOA pathophysiology (overload→HIF-1→VEGF·MMP) parallels the biomechanical-overload mechanism → [[wiki/tmj/song-2023-understanding-tmj-osteoarthritis-pathophysiology]]
-- Singh 2024 Cochrane SR — occlusal interventions for TMD (very low certainty; against irreversible occlusal therapy) provides the contested-occlusion backdrop → [[wiki/tmj/singh-2024-occlusal-interventions-tmd-cochrane-sr]]
+- Singh 2024 Cochrane SR — occlusal interventions for TMD (very low certainty; inconclusive) provides the contested-occlusion backdrop → [[wiki/tmj/singh-2024-occlusal-interventions-tmd-cochrane-sr]]
 - Wang 2024 (rat OVD/occlusal-loss) — animal evidence that altered occlusal loading damages condylar cartilage → [[wiki/tmj/wang-2024-tmj-ovd-elevation-occlusal-loss-rats]]
 - Kapos 2020 — biopsychosocial TMD aetiology framework that contextualizes a single mechanical risk factor → [[wiki/tmj/kapos-2020-temporomandibular-disorders-aetiology-diagnosis-review]]
 

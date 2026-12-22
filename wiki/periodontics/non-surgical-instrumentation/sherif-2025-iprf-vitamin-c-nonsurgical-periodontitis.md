@@ -26,7 +26,7 @@ tags: [iprf, vitamin-c, nspt, pmpr, stage-ii-periodontitis, platelet-concentrate
 
 3-arm double-blind RCT (n=45, 15/arm; stage-II grade A periodontitis) comparing PMPR alone vs PMPR + I-PRF vs PMPR + I-PRF/vitamin C, with 6-month follow-up and zero dropouts.
 
-All three groups improved significantly over time (PD reduction, CAL gain, BOP decline), but no significant intergroup difference in BOP (primary), PD, CAL, PI, or radiographic bone at 6 months; the sole durable adjunct benefit was lower post-operative pain in I-PRF arms on days 2–3.
+PD and CAL improved in all three groups, but BOP (primary) rose from 0% at baseline to 33–67% at 3 months and was still 20–47% at 6 months. No significant intergroup difference in BOP, PD, CAL, PI, or radiographic bone at 6 months; the sole durable adjunct benefit was lower post-operative pain in I-PRF arms on days 2–3.
 
 I-PRF ± vitamin C does not add clinical benefit over PMPR alone in stage-II periodontitis; the floor effect of PMPR in moderate disease leaves little headroom for biologic adjuncts, though post-operative pain reduction is a real patient-centered benefit.
 
@@ -34,7 +34,7 @@ I-PRF ± vitamin C does not add clinical benefit over PMPR alone in stage-II per
 
 3군 이중맹검 RCT (n=45, 각 15명; 2기 grade A 치주염): PMPR 단독 vs PMPR+I-PRF vs PMPR+I-PRF/비타민C, 탈락 없이 6개월 추적.
 
-세 군 모두 시간 경과에 따라 유의하게 호전되었으나 BOP(1차 결과)·PD·CAL·PI·방사선학적 골 변화에서 군간 유의차 없음; 유일한 지속적 보조 효과는 I-PRF군에서의 술후 2–3일 통증 감소(p=0.001).
+PD·CAL은 세 군 모두 호전됐으나 BOP(1차 결과)는 기저 0%에서 3개월 33–67%로 늘고 6개월에도 20–47%로 기저보다 높았음; 6개월 BOP·PD·CAL·PI·방사선학적 골 변화는 군간 유의차 없음; 유일한 지속적 보조 효과는 I-PRF군에서의 술후 2–3일 통증 감소(p=0.001).
 
 중등도(2기) 치주염에서 PMPR 단독의 floor effect로 생물학적 보조제 추가 효과가 없으며, 임상지표 개선이 아닌 술후 통증 감소만이 실질적인 I-PRF의 환자중심 이점이다.
 
@@ -42,7 +42,7 @@ I-PRF ± vitamin C does not add clinical benefit over PMPR alone in stage-II per
 
 This double-blinded, parallel-arm RCT (Cairo University) tested whether vitamin-C-loaded I-PRF, delivered locally into the deepest pocket as an adjunct to non-surgical periodontal therapy (NSPT), improves outcomes in stage-II grade A periodontitis. Forty-five patients were randomized 1:1:1 to **PMPR + I-PRF/VitC**, **PMPR + I-PRF**, or **PMPR alone**, with 6-month follow-up and zero dropouts.
 
-The result is a clean negative: all three groups improved significantly over time (PD reduction, CAL gain, BOP decline), but **there was no significant intergroup difference** in the primary outcome (BOP) or in any secondary clinical/radiographic outcome (PD, CAL, GM, PI, horizontal/vertical/total bone). A transient CAL advantage for the VitC group appeared at 3 months (p=0.029) but vanished by 6 months. The **only** durable adjunct benefit was lower post-operative pain in the two I-PRF arms vs PMPR alone (day-2 p=0.021, day-3 p=0.001). Logistic regression found **gender** (female protective, OR 0.059) the sole significant predictor of 6-month BOP — treatment group was not.
+The result is a clean negative: PD and CAL improved in all three groups, while BOP rose from 0% at baseline and stayed above baseline at 6 months. **There was no significant intergroup difference** in the primary outcome (BOP) or in any secondary clinical/radiographic outcome (PD, CAL, GM, PI, horizontal/vertical/total bone). A transient CAL advantage for the VitC group appeared at 3 months (p=0.029) but vanished by 6 months. The **only** durable adjunct benefit was lower post-operative pain in the two I-PRF arms vs PMPR alone (day-2 p=0.021, day-3 p=0.001). Logistic regression found **gender** (female protective, OR 0.059) the sole significant predictor of 6-month BOP — treatment group was not.
 
 The authors attribute the null to the shallow-to-moderate (stage-II) defects: mechanical debridement alone captures most of the achievable improvement, leaving little headroom for biologic/nutraceutical adjuncts (the same pattern seen with EMD in moderate pockets). This contrasts with the *surgical*, stage-III intraosseous setting where VitC-PRF did improve healing. Conclusion: **apart from reduced post-operative pain, I-PRF ± vitamin C does not add clinical benefit over PMPR alone in stage-II periodontitis.**
 
@@ -63,7 +63,7 @@ The authors attribute the null to the shallow-to-moderate (stage-II) defects: me
 
 ## Results
 
-- **BOP (primary)** — no intergroup difference (3 mo p=0.185; 6 mo p=0.301). 6-mo BOP+ rates: VitC 20%, I-PRF 33.3%, PMPR 46.7% (numerically lowest in VitC, not significant). All groups improved over time.
+- **BOP (primary)** — no intergroup difference (3 mo p=0.185; 6 mo p=0.301). 6-mo BOP+ rates: VitC 20%, I-PRF 33.3%, PMPR 46.7% (numerically lowest in VitC, not significant). Baseline was 0% in all groups; 3-mo rates were 33.3%, 53.3%, and 66.7%. BOP therefore **increased** at 3 months and then fell without returning to baseline (within-group p=0.042, 0.002, 0.001).
 - **PD reduction (mm)** — 3 mo: VitC 1.73, I-PRF 1.60, PMPR 1.67 (p=0.833); 6 mo: 1.73 / 1.67 / 1.73 (p=0.961). Significant within-group reduction; no intergroup difference.
 - **CAL gain (mm)** — 3 mo: 1.33 / 1.07 / 0.93 (intergroup p=0.029, favoring VitC — transient); 6 mo: 1.33 / 1.20 / 0.93 (intergroup p=0.056, NS). Difference disappears by 6 mo.
 - **GM change (mm, recession)** — intergroup NS (3 mo p=0.258; 6 mo p=0.205). 6 mo: 0.4 / 0.33 / 0.73.

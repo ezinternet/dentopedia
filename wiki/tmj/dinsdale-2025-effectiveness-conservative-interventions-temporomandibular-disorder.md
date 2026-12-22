@@ -73,5 +73,5 @@ Adults with diagnosed TMD; interventional studies; non-pharmacological conservat
 - [[tmj/ferland-2026-patient-education-self-management-tmd-sr-ma]] — education/self-management, pain and HRQoL
 - [[tmj/demelo-2020-manual-therapy-myofascial-pain-tmd-sr]] — manual therapy for myofascial TMD pain
 - [[tmj/cimino-2025-counselling-vs-splint-tmd-neck-pain-rct]] — counselling vs splint
-- [[tmj/bmj-2023-tmd-chronic-pain-management-guideline]] — education/self-care first-line guidance
+- [[tmj/bmj-2023-tmd-chronic-pain-management-guideline]] — CBT, jaw mobilisation, supervised exercise strongly recommended; splints/BTX conditionally against
 - [[tmj/chan-2022-myogenous-tmd-diagnosis-treatment-review]] — central sensitization and psychological component in chronic myogenous TMD

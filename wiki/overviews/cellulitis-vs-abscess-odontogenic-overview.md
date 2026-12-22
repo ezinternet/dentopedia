@@ -50,7 +50,7 @@ The question this page answers is the one that precedes every drainage decision 
 
 **Why it is hard to call.** No gold-standard test exists (Rrapi 2021), and mimickers exist that look like cellulitis (Marchionne 2019 describes one in critically ill patients; Cranendonk 2017 lists others). Antibiotic trials of cellulitis show failure rates of 6–37% (pooled 18%), a spread the authors suggest may reflect mimic confusion (Obaitan 2016). In dental infection the direct evidence is two studies: a prospective pediatric cohort of handheld point-of-care ultrasound (Frid 2025) and a 20-patient comparison with MRI (Ghali 2021).
 
-**What decides treatment.** Drainage and source removal are the primary determinants of success in dentoalveolar infection, and one study found no-antibiotic outcomes equal to broad-spectrum when drainage was established (Teoh 2021). Systemic antibiotics are reserved for fever ≥38°C, trismus, lymphadenopathy, spreading cellulitis, or difficulty swallowing or breathing, otherwise definitive dental treatment comes first (see the antibiotic overview linked below).
+**What decides treatment.** Drainage and source removal are the primary determinants of success in dentoalveolar infection, while two trials against no antibiotic conflict: one found no difference, the other symptoms about 2 days shorter with antibiotics (Teoh 2021). Systemic antibiotics are reserved for fever ≥38°C, trismus, lymphadenopathy, spreading cellulitis, or difficulty swallowing or breathing, otherwise definitive dental treatment comes first (see the antibiotic overview linked below).
 
 ## Evidence Map
 

@@ -22,7 +22,7 @@ relations:
 
 5-year prospective RCT (Malmö; n=50 healed maxillary single-tooth sites, anterior/premolar, IL eligibility ≥30 Ncm) comparing immediate loading (IL, n=24) versus delayed loading (DL, n=23) of BioHorizons Tapered Internal implants in the aesthetic zone.
 
-IL and DL were equivalent across all 5-year outcomes: survival 100% vs 95.8%, marginal bone loss −0.50 vs −0.54 mm (p=0.782), papilla index, and PES/WES; the early DL papilla advantage seen at 1 year resolved by 5 years, and PES improved significantly 1→5 yr in both groups.
+IL and DL were equivalent across all 5-year outcomes: survival 100% vs 95.8%, marginal bone loss −0.50 vs −0.54 mm (p=0.782), papilla index, and PES/WES; the DL distal-papilla advantage was significant only at definitive crown placement (1.21 vs 2.09, p=0.002) and was already non-significant at 1 year (p=0.362), and PES improved significantly 1→5 yr in both groups.
 
 Smoking — not loading protocol — was the only significant predictor of marginal bone loss (smokers −1.90 vs non-smokers −0.40 mm, p=0.021); for healed aesthetic-zone single-tooth sites with ≥30 Ncm primary stability, IL is as safe as DL at 5 years.
 
@@ -30,7 +30,7 @@ Smoking — not loading protocol — was the only significant predictor of margi
 
 5년 전향 RCT (말뫼; n=50 치유된 상악 단일치 심미영역, 즉시부하 적격 기준 ≥30 Ncm) — BioHorizons Tapered Internal 임플란트의 즉시부하(IL, n=24) vs 지연부하(DL, n=23) 비교.
 
-5년 전체 지표 동등: 생존율 100% vs 95.8%, 변연골소실(Marginal Bone Loss, MBL) −0.50 vs −0.54 mm (p=0.782), 유두지수·분홍심미점수(PES)/백색심미점수(WES) 모두 비유의; 1년에 유의했던 DL 유두 우위는 5년에 소실, 양군 모두 PES 1→5년 유의하게 향상.
+5년 전체 지표 동등: 생존율 100% vs 95.8%, 변연골소실(Marginal Bone Loss, MBL) −0.50 vs −0.54 mm (p=0.782), 유두지수·분홍심미점수(PES)/백색심미점수(WES) 모두 비유의; DL의 원심 유두 우위는 최종 보철 장착 시점에만 유의(1.21 vs 2.09, p=0.002)했고 1년에 이미 비유의(p=0.362), 양군 모두 PES 1→5년 유의하게 향상.
 
 골소실의 유일한 유의 예측인자는 흡연(흡연자 −1.90 vs 비흡연자 −0.40 mm, p=0.021), 부하 프로토콜 아님; 1차 안정성 충분한 치유 심미영역 단일치에서 IL은 5년 시점 DL만큼 안전.
 
@@ -38,12 +38,12 @@ Smoking — not loading protocol — was the only significant predictor of margi
 
 This 5-year prospective RCT (Malmö, Sweden; NCT02770846) is the long-term extension of a previously published 1-year trial, comparing **immediate loading (IL)** vs **delayed loading (DL)** of single-tooth implants in the maxillary aesthetic zone (teeth 15–25). Fifty patients with **healed** edentulous sites (≥4 months post-extraction, no grafting, gaps flanked by natural roots) were randomized; all IL implants required **≥30 Ncm insertion torque**. At 5 years the two protocols were **clinically and esthetically indistinguishable** across every outcome — survival, success, marginal bone loss, papilla index, PES, and WES.
 
-The clinically important nuance: the original 1-year report had shown a **significant DL advantage in papilla fill** (distal papilla p=0.002 at definitive crown placement). By 5 years that gap had **closed** (complete bilateral papilla fill IL 33.3% vs DL 56.5%, p=0.147, NS), and **PES improved significantly between 1 and 5 years in both groups** (IL p=0.017, DL p=0.046) as soft tissue matured. The only significant predictor of bone loss was **smoking** (total MBL smokers −1.90 vs non-smokers −0.40 mm, p=0.021), and the single failure (DL, 3 months) was in a smoker. Conclusion: in healed aesthetic-zone single-tooth sites with adequate primary stability and adjacent natural roots, **IL is as safe as DL at 5 years**, so loading protocol can be chosen on patient preference for immediate function.
+The clinically important nuance: there was a **significant DL advantage in distal papilla fill at definitive crown placement** (p=0.002). It was no longer significant at 1 year (p=0.362) or at 5 years (complete bilateral papilla fill IL 33.3% vs DL 56.5%, p=0.147, NS), and **PES improved significantly between 1 and 5 years in both groups** (IL p=0.017, DL p=0.046) as soft tissue matured. The only significant predictor of bone loss was **smoking** (total MBL smokers −1.90 vs non-smokers −0.40 mm, p=0.021), and the single failure (DL, 3 months) was in a smoker. Conclusion: in healed aesthetic-zone single-tooth sites with adequate primary stability and adjacent natural roots, **IL is as safe as DL at 5 years**, so loading protocol can be chosen on patient preference for immediate function.
 
 ## Key Contributions
 
 - **5-year equivalence of IL vs DL** for single-tooth maxillary implants on all clinical and aesthetic endpoints — long-term confirmation of short-term safety.
-- **Time resolves the early papilla deficit**: the DL papilla advantage seen at 1 year is no longer significant at 5 years, evidence for progressive papilla regeneration around immediately loaded crowns.
+- **Time resolves the early papilla deficit**: the DL papilla advantage at definitive crown placement was no longer significant at 1 or 5 years, consistent with progressive papilla regeneration around immediately loaded crowns.
 - **Soft-tissue maturation raises PES over years** (significant 1→5 yr gain in both arms) while WES stays flat.
 - **Smoking — not loading protocol — is the bone-loss driver** (p=0.021); reframes the risk conversation away from immediacy and toward patient factors.
 - Very low attrition (4% at 5 years), independent blinded MBL/esthetic assessment.

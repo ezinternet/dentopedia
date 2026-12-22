@@ -65,7 +65,7 @@ relations:
 > - 표면처리의 진짜 기전은 친수성(접촉각)이 아니라 탄화수소(Hydrocarbon) 제거를 통한 양전하(Electropositivity) 회복 = 생물학적 노화(Biological Aging) 역전(Hayashi 2014, Minamikawa 2016 in-vitro).
 > - 탄소/티타늄(C/Ti) 비율↑ → 골아세포 부착·증식·분화 농도 의존적 감소(C/Ti=1.0에서 ALP·칼슘 무기화 >40% 감소).
 > - **근거 갱신(2026-08) — 산화막과 오염막은 다른 층**: 티타늄은 가공 직후 즉시·영구적으로 산화막(TiO₂)이 생기고 이는 사라지지 않는다 — "노화"란 그 산화막 위에 별도로 쌓이는 부착탄소오염 (Adventitious Carbon)층 얘기다. Wagstaffe 2019(XPS/STM)가 그 정체를 처음 특정: 기름·유분이 아니라 폼산·아세트산 같은 소형 유기산이 카르복실기-Ti 결합으로 화학흡착된 것. UV/플라즈마가 벗겨내는 건 산화막이 아니라 이 카르복실기-Ti 결합이며, Houshmand 2023(EDS)은 이게 파장 의존적임을 보임 — UVC는 실제로 벗겨내나 UVB는 접촉각만 개선하고 탄소는 그대로.
-> - 친수성 표면은 ISQ 절대값을 올리는 게 아니라 D3/D4 골에서 stability dip을 제거해 조기 부하 시기를 앞당김(Canullo 2024 prospective: 친수성 T45 74.97 vs SLA 73.44, p<0.05).
+> - 친수성 표면은 ISQ 절대값을 올리는 게 아니라 D3/D4 골에서 stability dip을 제거해 조기 부하 시기를 앞당김(Canullo 2024 prospective: 친수성 T45 74.97 vs 기존 중등도 거친 표면 73.44, p<0.05).
 > - 생물학적 노화는 4주가 아닌 6개월까지 지속 — 포장 후 6개월 이상 보관 임플란트는 골유착 손실 가능, UV-PF로 역전.
 > - 샌드블라스팅(Sandblasting) vs 머신드(Machined) 직접 비교 RCT SR+MA(Czumbel 2019, 7 RCT, 722임플란트): 샌드블라스팅이 실패율을 1년 80%(RR=0.20, I²=0%), 5년 74%(RR=0.26, I²=0%) 감소. 단 변연골소실(MBL)은 두 표면 간 유의차 없음 — **표면 거칠기는 실패율을 낮추지만 변연골 유지에는 영향을 주지 않는다**는 핵심 분리(Dissociation).
 > - 거칠기 최적: 메조+마이크로+나노 계층형(Hierarchical) 표면이 이론적 최적(Hasegawa 2020 in-vivo).
@@ -178,7 +178,7 @@ LLM-Wiki `implants/surface/` 35편+ (2026-06까지 15편+횡단인용 3편; 2026
 | **retrospective(n=258, 5.2yr)** | [[implants/surface/kim-2022-ca-implant-superhydrophilic-surface-long-term]] | **Osstem CA** | 생존 97.3%, 성공 94.2%, MBL 0.074mm | 평균 62개월 |
 | **retrospective(n=96, 8yr)** | [[implants/surface/kim-2020-sa-implant-acid-etched-alumina-long-term]] | **Osstem SA** | 생존 94.8%; 합병증·1년 MBL>1mm = 실패 예측 | ≥8년 |
 | **prospective(early-loading)** | [[implants/surface/cochran-2002-reduced-healing-iti-sla-surface]] | **ITI SLA** | 4.1 mm SLA 솔리드스크류를 ~6주(class IV는 ~12주)에 보철 — abutment 35 Ncm 성공 99.3%, 1·2년 생명표 성공 99.1% | 1–2년, n=110/326 |
-| **prospective (D3/D4)** | [[implants/isq/canullo-2024-bioactive-surface-poor-bone-isq-stability]] | 나노 생체활성 | **Stability dip 제거** (T0=74.57 → T45=74.97 vs SLA T0=77.12 → T45=73.44, p<0.05) | 45일 |
+| **prospective (D3/D4)** | [[implants/isq/canullo-2024-bioactive-surface-poor-bone-isq-stability]] | 나노 생체활성 | **Stability dip 제거** (T0=74.57 → T45=74.97 vs 기존 중등도 거친 표면 T0=77.12 → T45=73.44, p<0.05) | 45일 |
 | **case-report** | [[implants/isq/seol-2017-uv-implant-resonance-frequency-early-loading]] | UV-PF | 1–4주 조기부하 가능 | — |
 | **animal** | [[implants/surface/yamada-2012-nanopolymorphic-hydroxyapatite-titanium-implant]] | 나노 HA 코팅 | BIC·강도 조기·후기 모두 향상; 효과 표면 50 µm 이내 (**단일 쥐 연구 — 아래 damerau-2021 대형동물 메타분석과 contradicts, §2.4 참조**) | 쥐 |
 | **animal** | [[implants/surface/bonfante-2012-calcium-phosphate-coatings-plasma-spray]] | PSHA vs ACP (플라즈마 스프레이) | 결정성(71% HA vs <1%) 및 거칠기(Sa 3.22 vs 5.18 µm) 차이에도 불구하고 BIC·BAFO 6주·12주 동등 (P>0.86 / P>0.75) — 임플란트 매크로 형태(plateau root form)가 CaP 코팅 유형보다 골전도에 우선할 수 있음 | 비글 6마리, 36개, 6+12주 |
@@ -453,7 +453,7 @@ LLM-Wiki `implants/surface/` 35편+ (2026-06까지 15편+횡단인용 3편; 2026
 
 **Q1.** 상악 구치부 D4 골 환자에서 임플란트 표면 처리를 선택해야 합니다. 이 오버뷰의 골질별 알고리듬에 따르면 어떤 표면이 1차 선택이고 왜입니까? *(근거: Canullo 2024 친수성 stability dip + OD)*
 
-> **모범답안**: D4 골에서 이 오버뷰는 **CA/SLActive + OD(골밀도화) 또는 UV-PF** 조합을 1차로 제시한다. 이유는 두 가지다: ① 친수성 표면(CA/SLActive)은 ISQ 절대값을 올리는 것이 아니라 **D3/D4에서 나타나는 안정성 딥(Stability Dip)을 제거**해 조기 부하 시점을 앞당긴다(Canullo 2024 전향연구: T45 친수성 74.97 vs SLA 73.44, p<0.05). ② OD(Densah burs)는 표면처리가 아니라 osteotomy 기법으로 측방 골 압축을 통해 D3/D4 질의 낮은 골밀도를 보완한다 — 표면처리와 **보완 관계**다. UV-PF는 위축골·6개월 이상 보관 노화 임플란트에 추가 옵션으로 제시된다.
+> **모범답안**: D4 골에서 이 오버뷰는 **CA/SLActive + OD(골밀도화) 또는 UV-PF** 조합을 1차로 제시한다. 이유는 두 가지다: ① 친수성 표면(CA/SLActive)은 ISQ 절대값을 올리는 것이 아니라 **D3/D4에서 나타나는 안정성 딥(Stability Dip)을 제거**해 조기 부하 시점을 앞당긴다(Canullo 2024 전향연구: T45 친수성 74.97 vs 기존 중등도 거친 표면 73.44, p<0.05). ② OD(Densah burs)는 표면처리가 아니라 osteotomy 기법으로 측방 골 압축을 통해 D3/D4 질의 낮은 골밀도를 보완한다 — 표면처리와 **보완 관계**다. UV-PF는 위축골·6개월 이상 보관 노화 임플란트에 추가 옵션으로 제시된다.
 
 **Q2.** "HA/TCP 코팅 임플란트는 골전도(Osteoconduction)를 향상시킨다"는 문헌을 환자에게 설명했습니다. 이 오버뷰의 최근 정정 내용으로 이 설명을 수정해야 합니까? *(근거: Damerau 2021 SR+MA — 2026-08 근거 갱신)*
 

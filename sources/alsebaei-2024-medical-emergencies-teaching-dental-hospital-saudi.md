@@ -88,7 +88,7 @@ Eleven of 187 syncope cases (5.9%) were transferred for prolonged syncope or uns
 - Every logistic model compares emergencies with other emergencies. The ORs describe the mix of events, not a patient's risk of fainting.
 - Syncope and presyncope were merged; only 88 of 300 patients had loss of consciousness as the main symptom.
 - 'Before procedure' includes events after the injection but before instrumentation: 39.3% were 'before' while only 23.7% had received no local anaesthetic. The figure therefore does not isolate anticipatory anxiety.
-- Internal inconsistencies: the text says three panic attacks were transferred, the table says one (the table total of 39 fits one); the abstract calls ASA 2-3 'associated with syncope' without saying the association is inverse; the period is called 14 years although January 2008 to December 2022 spans 15 calendar years.
+- Internal inconsistencies: the text says three panic attacks were transferred, the table says one (the table total of 39 fits one); the abstract calls ASA 2-3 'associated with syncope' without saying the association is inverse; the prose swaps the p values for respiratory (7.36) and other (11.36) ER-transfer ORs (p < 0.001 and p = 0.002) relative to Table 5 (0.002 and < 0.001, matching the CIs — Table 5 values used here); the period is called 14 years although January 2008 to December 2022 spans 15 calendar years.
 - Single centre, single author, mostly student operators, young population.
 
 ## 6. Related Work

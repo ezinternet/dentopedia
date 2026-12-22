@@ -121,6 +121,8 @@ The sampling times clustered into 4–9 months and ≥9 months. In the early clu
 
 **Authors' mechanistic reading**: unloaded autogenous grafts resorb (up to 55% within six months, per the literature they cite), whereas Bio-Oss® and β-TCP particles are at least partly resorbed and replaced by bone guided from native bone surfaces — hence rising TBV in the substitute groups and falling TBV in the autogenous group. β-TCP is reported elsewhere to be fully resorbed within 12–18 months.
 
+**Source-data caveat:** in Table 4 the Zerbo 2004 and Zijderveld 2005 rows are numerically identical (autogenous 41.00 ± 10.000, β-TCP 17.00 ± 5.000), suggesting duplicate patient material that would double-count observations in the pooling; the authors do not address this.
+
 ## Related Papers
 
 - [[sinus-lift/lateral/trimmel-2021-relative-performance-various-biomaterials]] — the modern successor to this exact question (Bayesian NMA, 34 RCTs, 5–8 month crestal core biopsies); it puts autologous bone alone twelfth by SUCRA, the sharpest contrast with Handschel's significant early-phase autogenous advantage, which is why this page carries a `contradicts` edge to it.

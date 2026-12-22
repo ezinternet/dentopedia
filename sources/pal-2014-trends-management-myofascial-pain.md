@@ -74,7 +74,7 @@ Most clinically useful content: facial trigger-point referral patterns (teeth/TM
 - Myogenous TMD diagnosis/treatment: Chan 2022.
 - Spray-and-stretch immediate MMO effect: Koole 2019.
 - TMD physiotherapy SRs: González-Sánchez 2023; Zhu 2024; Zhang 2021.
-- Botulinum toxin for TMD: Saini 2024; Zhu 2020.
+- Botulinum toxin for TMD: Saini 2024; Zhu 2020 (published 2024).
 
 ## 7. Glossary
 

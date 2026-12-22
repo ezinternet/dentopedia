@@ -4,10 +4,13 @@ authors: Daniel Bäumer, Otto Zuhr, Stephan Rebele, Markus Hürzeler
 year: 2017
 doi: 10.1111/clr.13012
 category: [immediate-implant/socket-shield]
-pdf_path: /Users/oracleneo/llm-wiki/papers/baumer-2017-socket-shield-technique-immediate-implant.pdf
-pdf_filename: baumer-2017-socket-shield-technique-immediate-implant.pdf
-source_collection: external
+source_collection: pubmed-abstract
+full_text: false
+pmid: "28333394"
 ---
+
+> [!warning] Full text unavailable (2026-12-22)
+> The originally ingested PDF is not held in `papers/` and could not be re-obtained from OA/PMC full-text sources. This page remains a provenance-only record of the earlier ingest; numeric claims here and in the linked wiki page cannot be re-verified against the original (Rule #3) until the PDF is supplied.
 
 ## Why Ingested
 The wiki holds the 2010 canine proof-of-principle ([[immediate-implant/socket-shield/hurzeler-2010-socket-shield-technique-proof-principle]]) and later RCTs/SRs, but not the early human long-term case series from the technique's originators that these later papers benchmark against (e.g. Durrani 2025 cites its 0.17–0.33 mm marginal bone loss). This 5-year series (the clinical translation of the Hürzeler 2010 animal work) fills that gap and also documents the original surgical protocol (2–3 mm bevelled shield, EMD, flapless, no grafting) → [[immediate-implant/socket-shield/baumer-2017-socket-shield-technique-immediate-implant]]

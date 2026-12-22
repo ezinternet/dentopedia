@@ -68,6 +68,7 @@ Retrospective (33 patients, 47 7-mm implants, mean 15 months): 95.74% survival i
 - Panoramic radiograph MBL measurement; single analyst
 - Failed implants placed "adventurously" in compromised bone per the authors, a case-selection confounder
 - Authors call for long-term follow-up
+- Source-text inconsistencies (as printed, not corrected): MBL is described as "installation and 1 month" although Methods specify radiographs at installation, 3 months, 1 and 2 years; the distal 3-month-to-1-year increase is printed as 0.14 +/- 0.02 mm (implausibly tight SD); diameter survival is reported as "=0.069;>0.05" (p=0.069 alongside ">0.05")
 
 ## 6. Related Work
 - Short dental implants are defined as <8 mm; authors cite no distinct linear relation between length and survival

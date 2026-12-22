@@ -11,64 +11,59 @@ source_collection: external
 
 ## Three-line Summary
 
-BMJ Rapid Recommendations multidisciplinary clinical practice guideline (2023) for chronic temporomandibular disorder (TMD)-associated pain, developed using GRADE Evidence-to-Decision framework with patient representatives, covering education, physiotherapy, splints, pharmacotherapy, and interventional approaches.
+BMJ Rapid Recommendations clinical practice guideline (December 2023; multidisciplinary international panel with patient partners; GRADE; linked network meta-analysis) for chronic pain (≥3 months) associated with temporomandibular disorders (TMD).
 
-Strong recommendation for conservative reversible first-line treatments (education, self-care, jaw rest) and strong recommendation against irreversible occlusal modifications; conditional recommendations for stabilization splints, physiotherapy, and botulinum toxin (BTX) in refractory myofascial pain unresponsive to other treatments.
+Strong recommendations in favour: cognitive behavioural therapy (CBT), therapist-assisted jaw mobilisation, manual trigger point therapy, supervised postural exercise, supervised jaw exercise and stretching, and usual care. Conditional in favour: manipulation, acupuncture, and some combinations.
 
-The underlying evidence base is predominantly low GRADE certainty; acute TMD management is not addressed; BTX and arthrocentesis are relegated to adjunctive/refractory roles, not first-line.
+Conditional recommendations against: reversible occlusal splints, arthrocentesis, botulinum toxin, gabapentin, benzodiazepines, and others. Strong recommendations against: irreversible oral splints, discectomy, and NSAIDs combined with opioids.
 
 ## 세줄요약
 
-BMJ Rapid Recommendations 다학제 임상 실무 지침 (2023) — 만성 턱관절장애(TMD) 관련 통증에 대한 GRADE 근거-결정 프레임워크 기반, 교육·물리치료·교합안정장치·약물·시술 전 범위 포괄.
+만성(3개월 이상) 턱관절장애 (Temporomandibular Disorders, TMD) 통증에 대한 BMJ Rapid Recommendations 임상진료지침(2023년 12월; 환자 참여 다학제 국제 패널, GRADE, 연계 네트워크 메타분석).
 
-보존적·가역적 1차 치료(교육·자가관리·하악 휴식)에 강력 권고, 비가역적 교합 수정에 강력 반대; 교합안정장치·물리치료에 조건부 찬성, 난치성 근막통에 한해 보툴리눔 독소(BTX)에 조건부 찬성.
+강한 권고: 인지행동치료 (Cognitive Behavioural Therapy, CBT), 치료사 보조 하악 가동화, 수기 압통점 치료, 지도하 자세 운동, 지도하 턱 운동·스트레칭, 통상 관리. 조건부 권고: 도수 조작, 침, 일부 병용.
 
-기저 근거의 GRADE 수준이 대체로 낮음; 급성 TMD 관리는 미포함; BTX와 관절천자는 1차가 아닌 난치성 보조 역할로 제한.
+조건부 비권고: 가역적 교합안정장치 (Occlusal Splint), 관절천자 (Arthrocentesis), 보툴리눔독소 (Botulinum Toxin, BTX), 가바펜틴, 벤조디아제핀 등. 강한 비권고: 비가역적 구강 스플린트, 관절원판절제술, NSAIDs+오피오이드 병용.
 
 ## 1. Document Information
 - **Journal**: BMJ 2023;383:e076227
 - **Published**: 15 December 2023
 - **DOI**: 10.1136/bmj-2023-076227
-- **Study type**: Clinical practice guideline (consensus/Rapid Recommendations)
+- **Study type**: Clinical practice guideline (BMJ Rapid Recommendations)
+- **Held text**: web summary PDF; the full version is on MAGICapp
 
 ## 2. Key Contributions
-- Evidence-based guideline using GRADE methodology for chronic TMD pain management
-- Covers full spectrum: education/self-care, physiotherapy, occlusal splints, pharmacotherapy, and interventional approaches
-- Integrates patient values and preferences into recommendation strength
-- Provides decision aids for shared decision-making
-- Explicitly addresses irreversible vs. reversible treatment sequencing
+- Four-level ranking of therapies for chronic TMD pain, each versus placebo or sham
+- Explicit patient values and preferences
 
 ## 3. Methodology and Architecture
-- BMJ Rapid Recommendations framework: systematic evidence review + guideline panel
-- Panel: multidisciplinary (TMD specialists, pain medicine, physiotherapy, patient representatives)
-- GRADE Evidence-to-Decision (EtD) framework
-- Each recommendation rated: strong vs. conditional; for vs. against
-- Linked systematic reviews commissioned to support guideline
+- GRADE; panel of patients, clinicians, and methodologists; MAGIC support
+- Informed by a linked systematic review and network meta-analysis
 
 ## 4. Key Results and Benchmarks (Recommendations)
-- **Strong recommendation**: Conservative, reversible treatments as first line (education, self-care, jaw rest)
-- **Conditional for**: Stabilization splints (교합안정장치) as adjunct for myofascial TMD
-- **Conditional for**: Structured physiotherapy and exercise therapy
-- **Conditional for**: BTX (보툴리눔독소) injection for refractory myofascial pain unresponsive to other treatments
-- **Strong against**: Irreversible occlusal modifications (grinding, crowns) for TMD
-- **Conditional against**: Routine arthrocentesis as first-line
-- Pharmacotherapy: short-term NSAIDs, muscle relaxants, or tricyclic antidepressants (amitriptyline) for chronic cases
+
+| Direction and strength | Interventions |
+|---|---|
+| **Strong in favour** | CBT with or without biofeedback or relaxation therapy; therapist-assisted mobilisation; manual trigger point therapy; supervised postural exercise; supervised jaw exercise and stretching with or without manual trigger point therapy; usual care (home exercises, stretching, reassurance, education) |
+| **Conditional in favour** | Manipulation; supervised jaw exercise with mobilisation; CBT with NSAIDs; manipulation with postural exercise; acupuncture |
+| **Conditional against** | Reversible occlusal splints (alone or combined); arthrocentesis (alone or combined); cartilage supplement with or without hyaluronic acid injection; low-level laser therapy (alone or combined); transcutaneous electrical nerve stimulation; gabapentin; botulinum toxin injection; hyaluronic acid injection; relaxation therapy; trigger point injection; acetaminophen with or without muscle relaxants or NSAIDs; topical capsaicin; biofeedback; corticosteroid injection with or without NSAIDs; benzodiazepines; beta-blockers |
+| **Strong against** | Irreversible oral splints; discectomy; NSAIDs with opioids |
+
+- **Occlusal adjustment and crowns are not named.** The strong recommendation against is for *irreversible oral splints*. The guideline also states that invasive or irreversible procedures carry a small risk of serious, potentially catastrophic, harms. Extending this to occlusal grinding or crowns is clinical reasoning, not a quoted recommendation.
+- **"Conditional against" is not a ban.** Most informed people would likely not want the intervention; benefits are uncertain and there is some harm or burden. The order is strong in favour, then conditional in favour, then conditional against, with shared decision making.
 
 ## 5. Limitations and Future Work
-- Underlying evidence base is predominantly low certainty (GRADE)
-- Recommendations rely on extrapolation from chronic pain literature in some areas
-- Limited RCT evidence for many specific interventions
-- Guideline covers chronic pain; acute TMD management not addressed
+- Does not apply to acute TMD pain (<3 months)
+- Low or very low certainty for many interventions; possible subtype differences
+- More evidence is needed on outcomes other than pain, including adverse events
 
 ## 6. Related Work
-- Singh et al. (2024) Cochrane review occlusal interventions
-- Saini et al. (2024) BTX SR+MA
-- Ijoms 2023 arthrocentesis SR+MA
+- Yao et al. (2023), linked network meta-analysis
+- Singh et al. (2024), later Cochrane review of occlusal interventions
 
 ## 7. Glossary
-- **Rapid Recommendations**: BMJ process for producing timely guidelines linked to new high-quality evidence
-- **GRADE EtD**: Evidence-to-Decision framework linking evidence certainty to recommendation strength
-- **Conservative-first approach**: Reversible, non-invasive treatments prioritized before invasive/irreversible options
-- **Stabilization splint** (교합안정장치): Removable full-arch occlusal appliance; first-line reversible occlusal intervention
-- **Amitriptyline**: Tricyclic antidepressant with analgesic properties at low doses; used in chronic myofascial pain
-- **Strong vs. conditional recommendation**: GRADE designation; strong = applies to most patients, conditional = shared decision-making required
+- **Strong recommendation against**: all or nearly all informed people would likely not want the intervention
+- **Conditional recommendation against**: most people would likely not want it; benefits uncertain, some harm or burden
+- **Usual care**: home exercises, stretching, reassurance, and education
+
+> Corrected 2026-12-22 against the held PDF: the earlier version had the direction of the splint and botulinum toxin recommendations reversed.

@@ -27,7 +27,7 @@ source: synthesis
 > - **ADA 2019 CPG (Lockhart + Tampi)**: SIP±근단치주염 (Symptomatic Apical Periodontitis, SAP) → 항생제 **강한 비권고 (낮은 확실성)**. 치수괴사 + 국소농양 → 항생제 **조건부 비권고 (매우 낮은 확실성)**. 즉시 DCDT 불가 시에만 **지연처방 (delayed prescription)** 옵션: amoxicillin 500 mg 1일 3회. [확인]
 > - **근관치료 후 예방 항생제**: Shamszadeh 2021 SR+MA (8 RCT, n=690) — 통증 5개 시점 모두 SMD 유의하지 않음 (전부 p>0.05). 근관치료 후 항생제 예방 투여는 근거 없음. [확인]
 > - **유럽 근관치료 항생제 지침 (Segura-Egea 2017, ESE 공식)**: SIP·치수괴사·급성 근단치주염·국소 급성 근단농양 → 항생제 **NO**. 발열(≥38°C)·개구장애 (Trismus)·림프절병증·광범위 봉와직염 동반 시에만 **YES**. 유럽 치과의사 40–86%가 금기 상황에서 처방 중. [확인]
-> - **급성 치성감염 경험적 항생제 (Teoh 2021, SR, n=8편)**: 채택된 거의 모든 요법이 임상 성공; **배농 시 무항생제 = 광범위 항생제 동일 결과**. 1차 = 배농·감염원 제거; 항생제는 전신 침범 시에만 보조. 광범위 1차 처방 불필요 — 좁은 스펙트럼 (amoxicillin)으로 충분. [확인]
+> - **급성 치성감염 경험적 항생제 (Teoh 2021, SR, n=8편)**: 채택된 거의 모든 요법이 임상 성공; **무항생제와 비교한 무작위 연구 2편은 상반됨**(1편 차이 없음, 1편은 항생제군 증상이 약 2일 짧음; 두 연구 모두 무항생제군 악화 없음). 1차 = 배농·감염원 제거; 항생제는 전신 침범 시에만 보조. 광범위 1차 처방 불필요 — 좁은 스펙트럼 (amoxicillin)으로 충분. [확인]
 > - **치관주위염 (Pericoronitis)**: Schmidt 2021 SR (11편) — 경증·중등도는 국소 세척·변연제거가 1차; 항생제는 심부공간 감염·전신 증상 동반 시만. 그러나 **치과의사의 ~75%, 환자 코호트의 >50%가 항생제 처방** — 치과 항생제 과처방 1–4위 진단. 주 원인: 진단 불확실성 (47.3%)·시간 압박 (30%). [확인]
 > - **소아 치의학 (Goel 2020)**: 전 지구 항생제 소비량 2000–2015년 65% 증가; 치과의사는 전체 처방의 7–11%. 소아 조기 노출 시 장내 미생물 불균형 (Dysbiosis)·비만·아목시실린으로 인한 법랑질 발달 결손·칸디다 중복감염. 소아에서도 적응증은 성인과 동일: 전신 침범 시에만. [확인]
 > - **실제 진료 격차 (Law 2026, PBRN 전향, n=1,723)**: 비수술적 근관치료 후 환자 5명 중 1명(19%)이 항생제 수령 — 가이드라인 적응증을 크게 초과. 소수 인종·저학력 환자가 더 많이 받음 (임상 필요도 차이 아닌 형평성 격차). [확인]
@@ -40,7 +40,7 @@ Synthesis of 10 papers (ADA CPG, 4 SR+MA, 2 SR, 3 narrative reviews) on antibiot
 
 Prophylactic antibiotics do not reduce post-endodontic pain or swelling at any time point (Shamszadeh 2021 SR+MA, 8 RCTs, n=690; all SMDs non-significant), and a US PBRN prospective study (Law 2026, n=1,723) found 1-in-5 post-RCT patients received antibiotics anyway — with sociodemographic equity gaps showing minority patients prescribed more, not because of greater clinical need; European surveys document 40–86% inappropriate prescribing for endodontic conditions (Segura-Egea 2017), and pericoronitis drives inappropriate prescribing for ~75% of dentists (Schmidt 2021 SR, 11 studies).
 
-When genuine odontogenic infection warrants antibiotics, narrow-spectrum (amoxicillin) is equally effective as broad-spectrum with drainage established (Teoh 2021 SR, no-antibiotic = broad-spectrum in one study), and routine implant prophylaxis is contested — NNT=143 in a blinded-RCT-only analysis (Momand 2024) versus NNT=19 in the broader Cochrane pub5 (Esposito 2026) — so only extended or multi-dose courses are clearly unjustified; drug selection, pediatric dosing principles (Goel 2020 "4 D's"), and the delayed-prescription option for access-limited settings are covered.
+When genuine odontogenic infection warrants antibiotics, narrow-spectrum (amoxicillin) is equally effective as broad-spectrum with drainage established (Teoh 2021 SR, two trials against no antibiotic conflict), and routine implant prophylaxis is contested — NNT=143 in a blinded-RCT-only analysis (Momand 2024) versus NNT=19 in the broader Cochrane pub5 (Esposito 2026) — so only extended or multi-dose courses are clearly unjustified; drug selection, pediatric dosing principles (Goel 2020 "4 D's"), and the delayed-prescription option for access-limited settings are covered.
 
 ## 세줄요약
 
@@ -139,7 +139,7 @@ European prescribing reality at time of review: **40–86% of dentists prescribi
 
 [확인] Teoh 2021 SR (8 studies) + Segura-Egea 2017:
 
-- **Primary intervention**: drainage and source removal (pulpectomy/extraction/incision and drainage) — in one study, no-antibiotic with drainage = broad-spectrum antibiotic outcomes.
+- **Primary intervention**: drainage and source removal (pulpectomy/extraction/incision and drainage) — two randomized trials against no antibiotic conflict: one found no difference, the other symptoms about 2 days shorter with antibiotics.
 - **When antibiotics justified**: narrow-spectrum first; **amoxicillin** (or amoxicillin/clavulanate for anaerobic coverage) is the empirical choice; virtually all regimens studied achieved clinical success regardless of spectrum.
 - **Hierarchy**: amoxicillin → amoxicillin-clavulanate (add if anaerobic involvement suspected) → clindamycin (penicillin allergy) — note: clindamycin carries highest fatality risk among dental antibiotics (2.9/million, mostly *C. difficile*; Thornhill 2019 in [[drug-antibiotic-stewardship-overview]]).
 - **Broad-spectrum 1st-line not justified**: all narrow-spectrum regimens performed equivalently; antibiotic-free management is justified when drainage is achievable in healthy patients.
@@ -298,7 +298,7 @@ Patient presents with dental pain, swelling, or odontogenic infection
 | PN-LAAA: antibiotics not routinely recommended | Moderate (conditional CPG + limited RCTs) | Lockhart 2019, Tampi 2019 |
 | Post-endodontic prophylaxis: no benefit | Moderate (SR+MA, 8 RCT, n=690) | Shamszadeh 2021 |
 | Drainage = primary for odontogenic infection | Moderate (SR) | Teoh 2021 |
-| No-antibiotic = broad-spectrum with drainage | Low (single study in SR) | Teoh 2021 |
+| Antibiotic versus none after drainage | Low (two conflicting trials in SR: no difference; about 2 days shorter symptoms) | Teoh 2021 |
 | Narrow-spectrum sufficient for odontogenic infection | Moderate (SR + ESE review) | Teoh 2021, Segura-Egea 2017 |
 | Pericoronitis mild/mod: local treatment only | Moderate (SR, 11 studies) | Schmidt 2021 |
 | 75% of dentists over-prescribe for pericoronitis | Moderate (SR, questionnaire studies) | Schmidt 2021 |

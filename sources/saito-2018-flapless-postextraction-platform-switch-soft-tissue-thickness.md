@@ -4,10 +4,13 @@ authors: Hanae Saito, Stephen J. Chu, Jonathan Zamzok, Marion Brown, Richard Smi
 year: 2018
 doi: 10.11607/prd.3931
 category: [immediate-implant/esthetic-soft-tissue]
-pdf_path: /Users/oracleneo/llm-wiki/papers/saito-2018-flapless-postextraction-platform-switch-soft-tissue-thickness.pdf
-pdf_filename: saito-2018-flapless-postextraction-platform-switch-soft-tissue-thickness.pdf
-source_collection: external
+source_collection: pubmed-abstract
+full_text: false
+pmid: "30118528"
 ---
+
+> [!warning] Full text unavailable (2026-12-22)
+> The originally ingested PDF is not held in `papers/` and could not be re-obtained from OA/PMC full-text sources. This page remains a provenance-only record of the earlier ingest; numeric claims here and in the linked wiki page cannot be re-verified against the original (Rule #3) until the PDF is supplied.
 
 ## Why Ingested
 즉시식립 시 협측 gap 골이식·임시수복의 효과를 다룬 같은 연구 시리즈의 후향적 연조직 결과 [[immediate-implant/esthetic-soft-tissue/chu-2015-flapless-postextraction-socket-implant-placement-part2]]에 "임플란트 디자인(플랫폼스위칭)"이라는 세 번째 변수를 전향적으로 추가한 후속 보고다(같은 연구 시리즈의 Part 1·Part 2 설계를 계승). 위키는 플랫폼스위칭을 주로 변연골 관점(implants/mbl)에서만 갖고 있어, 즉시식립 시 연조직 두께·치조제 폭 관점의 근거를 보강하고 gap 이식 근거 [[immediate-implant/gap-grafting/sanz-2017-bone-graft-gap-immediate-implant-rct]]와 대비하기 위해 인제스트함.

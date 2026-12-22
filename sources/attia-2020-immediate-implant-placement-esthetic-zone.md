@@ -4,10 +4,12 @@ authors: Ahmed Attia, Mohamed Diaa El-Aabdin, Ahmed Shoman, Moustafa Taha
 year: 2020
 doi: 10.21608/asdj.2020.164453
 category: [immediate-implant/socket-shield]
-pdf_path: /Users/oracleneo/llm-wiki/papers/attia-2020-immediate-implant-placement-esthetic-zone.pdf
-pdf_filename: attia-2020-immediate-implant-placement-esthetic-zone.pdf
-source_collection: external
+source_collection: pubmed-abstract
+full_text: false
 ---
+
+> [!warning] Full text unavailable (2026-12-22)
+> The originally ingested PDF is not held in `papers/` and could not be re-obtained from OA/PMC full-text sources. This page remains a provenance-only record of the earlier ingest; numeric claims here and in the linked wiki page cannot be re-verified against the original (Rule #3) until the PDF is supplied.
 
 ## Why Ingested
 Small Egyptian (Ain Shams) systematic review restricted to randomized trials of partial extraction therapy (socket shield) versus conventional immediate implant placement in the esthetic zone; the held SST reviews are mostly case-series based or mixed-design, so this RCT-only (n=3 trials) qualitative synthesis independently supports the same direction as the SR+MA on SST versus conventional placement → [[immediate-implant/socket-shield/gharpure-2022-socket-shield-conventional-implant-sr-ma]], and the 17-study buccal-plate SR → [[immediate-implant/socket-shield/oliva-2023-socket-shield-buccal-bone-preservation-sr]].

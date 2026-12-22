@@ -72,17 +72,17 @@ Narrative clinical review structured as:
 
 - Single-author narrative perspective; no systematic literature review.
 - No outcome data; relies on cited references and clinical experience.
-- 2012 publication — predates the 2014 DC/TMD criteria revision and recent BMJ 2023 chronic TMD guideline; some terminology (e.g., "stabilizing appliance") and treatment positioning has since shifted (Singh 2024 Cochrane: strong evidence against irreversible occlusal interventions; Zhu 2020 BTX-A for myofascial pain).
+- 2012 publication — predates the 2014 DC/TMD criteria revision and recent BMJ 2023 chronic TMD guideline; some terminology (e.g., "stabilizing appliance") and treatment positioning has since shifted (Singh 2024 Cochrane: occlusal interventions inconclusive, very low certainty; Zhu 2020 (published 2024) BTX-A for myofascial pain).
 
 ## 6. Related Work
 
 - Valesan 2021 SR+MA — TMD prevalence ~31%, painful TMD 11–13%.
 - Zhang 2020 RCT-SR — occlusal splint vs no treatment / vs placebo splint.
-- Singh 2024 Cochrane SR — occlusal interventions: low evidence overall, strong against irreversible work.
+- Singh 2024 Cochrane SR — occlusal interventions: very low certainty, inconclusive.
 - IJOMS 2023 SR+MA — arthrocentesis MMO improvement +1.12 mm.
 - Zhang 2024 NMA — arthrocentesis adjuncts ranked by follow-up: HA+PRP (1 month), i-PRF (3 months), BMAC (≥6 months).
-- Zhu 2020 SR+MA — BTX-A in myofascial TMD.
-- BMJ 2023 chronic TMD pain guideline — conservative first; conditional recommendation for BTX in refractory myofascial pain.
+- Zhu 2020 (published 2024) SR+MA — BTX-A in myofascial TMD.
+- BMJ 2023 chronic TMD pain guideline — strong for CBT, mobilisation, and supervised exercise; conditional against BTX and reversible splints.
 
 ## 7. Glossary
 

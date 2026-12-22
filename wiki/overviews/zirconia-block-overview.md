@@ -148,7 +148,7 @@ Clinical translation: choose block grade by indication (posterior high-load → 
 - **적합도와 급속 소결의 상호작용**: "급속 소결이 3Y 적합도는 개선하나 4Y 적합도는 저하"라는 최근 JPD 보도가 있으나 소셜 미디어 요약만 확보 — **원문 확인 전 인용 금지, [미검증]으로만 취급**. [미검증]
 - **HIP(열간등방압)**: 소결 온도보다 100–200°C 낮은 온·압에서 기공·연마 결함을 치유해 신뢰성↑ — 그러나 아직 임상 표준 아님(Cesar 2024). [확인]
 - **3D 프린팅 지르코니아**: 유망하나 아직 임상 사용 불가 수준(Cesar 2024). [확인]
-- **결정립-상 안정성**: 결정립이 커지면 정방상이 불안정해져 LTD 취약↑ — 3Y-TZP가 가장 취약하고 5Y는 cubic 비율이 높아 덜하다([[dental-materials/zirconia/chopra-2024-mechanical-characteristics-zirconia-dentistry]], [[dental-materials/zirconia/koenig-2021-ltd-monolithic-zirconia-prospective]], [[dental-materials/zirconia/koenig-2024-ltd-monolithic-zirconia-5year-prospective]]). [확인]
+- **결정립-상 안정성**: 결정립이 커지면 정방상이 불안정해져 LTD 취약↑ — 3Y-TZP가 가장 취약하고 5Y는 cubic 비율이 높아 덜하다([[dental-materials/zirconia/kengtanyakich-2020-hydrothermal-degradation-cubic-translucent-zirconia]], [[dental-materials/zirconia/koenig-2021-ltd-monolithic-zirconia-prospective]], [[dental-materials/zirconia/koenig-2024-ltd-monolithic-zirconia-5year-prospective]]). [확인]
 
 ### 축 6 — 임상 선택 매트릭스 (블록 관점)
 

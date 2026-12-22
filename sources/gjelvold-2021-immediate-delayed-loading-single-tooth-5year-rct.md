@@ -44,7 +44,7 @@ RCT (n=50, healed maxillary anterior/premolar sites): immediate loading (IL) and
 
 1. **5-year head-to-head RCT of IL vs DL for single-tooth implants** in the maxillary aesthetic zone (teeth 15–25) — extends the same cohort's 1-year results to long-term follow-up with very low attrition (4% unaccounted at 5 years).
 2. **No clinical or aesthetic penalty for immediate loading at 5 years**: survival, success, MBL, papilla index, PES, and WES were all statistically equivalent between groups.
-3. **Papilla-index gap closes over time**: the 1-year study showed a significant DL advantage in papilla fill (distal papilla p=0.002 at definitive crown placement); by 5 years the difference was no longer significant (p=0.147 for complete bilateral papilla fill), supporting progressive papilla regeneration around immediately loaded single crowns.
+3. **Papilla-index gap closes over time**: DL had a significant advantage in distal papilla fill only at definitive crown placement (p=0.002); it was non-significant at 1 year (p=0.362) and 5 years (p=0.147 for complete bilateral papilla fill), consistent with progressive papilla regeneration around immediately loaded single crowns.
 4. **PES improves significantly between 1 and 5 years** in both groups (IL p=0.017, DL p=0.046), while WES stays stable — soft-tissue maturation drives long-term esthetic gains.
 5. **Smoking, not loading protocol, drove bone loss**: the only significant MBL difference was smokers vs non-smokers (total −1.90 vs −0.40 mm, p=0.021); the single implant failure was in a smoker.
 
@@ -111,7 +111,7 @@ RCT (n=50, healed maxillary anterior/premolar sites): immediate loading (IL) and
 
 ## 6. Related Work
 
-- **Same cohort, 1-year**: Gjelvold et al. 2017 (Clin Implant Dent Relat Res 19:549–558, ref [3]) — showed a significant early DL papilla advantage that this 5-year report shows resolves over time.
+- **Same cohort, 1-year**: Gjelvold et al. 2017 (Clin Implant Dent Relat Res 19:549–558, ref [3]) — the papilla difference was significant at definitive crown placement and non-significant from 1 year on.
 - **Mandibular molar IL vs DL RCTs**: Chidagam 2017 (6-yr, ref [18]); Meloni 2018 (5-yr non-occlusal IL, ref [19]) — concordant lack of long-term MBL difference.
 - **Smoking & implant failure**: Chrcanovic 2015 SR+MA (ref [12]), Chrcanovic 2016 early-failure analysis (ref [13]) — context for the smoker failure.
 - **Esthetic scoring methods**: Fürhauser 2005 (PES, ref [8]); Belser 2009 (WES, ref [9]); Cosyn 2012 (failure thresholds, ref [10]); Jemt 1997 (papilla index, ref [7]).

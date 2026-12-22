@@ -39,7 +39,7 @@ BMJ NMA 2023 (Yao, 233 RCT) 근거:
 - 근육형: PBMT(통증 SUCRA 88.9%) + 도수치료(개구 SUCRA 92.9%) 우선 → CBT+바이오피드백(RD 36%)
 - 관절형: 하악 가동화(RD 36%) + 수기 트리거포인트(RD 32%)
 - 교육·자기관리(ED/SM) 단독: 단기 열세 주의 (Ferland 2026, 47 RCT, very low~low)
-- 스플린트: 조건부 추가 (운동과 동등 또는 운동 우위 — Zhang 2021)
+- 스플린트: 선택적 추가, BMJ 2023은 만성 TMD 통증에 조건부 비권고 (운동과 동등 또는 운동 우위 — Zhang 2021)
 
 편측저작 체크: 습관저작측 = TMD 통증측 (κ=0.767, RR 4.5 — Santana-Mora 2021)
 → 저작측 교정을 1차 비약물 항목에 통합
@@ -49,7 +49,7 @@ BMJ NMA 2023 (Yao, 233 RCT) 근거:
 - 근육통: Cyclobenzaprine
 - 이갈이 동반: Cyclobenzaprine (수면이갈이 포함)
 - 관절내 NMA (Al-Hamed 2026): DD → MESNA·HA, OA → PEA·글루코사민+HA (근거 낮음~매우낮음)
-- 경고: 교합조정·비가역 교합치료는 1차 금기 (Cochrane 2024 Singh)
+- 경고: 교합조정·비가역 교합치료는 이롭다는 근거가 없어 1차로 쓰지 않음 (Cochrane 2024 Singh: 매우 낮은 확실성, 결론 유보)
 
 ### Axis 3 — 중재 (보존 실패 8주↑ 시)
 - 관절천자(Arthrocentesis):

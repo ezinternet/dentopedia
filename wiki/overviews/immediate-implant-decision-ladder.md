@@ -21,7 +21,7 @@ tags: [immediate-implant, type-1, iipp, socket-shield, esthetic-zone, loading, d
 > - **식립×부하는 묶어서 계획**: Gallucci 2026 SR(140편·10,456개) — Type 1A(즉시식립+즉시부하) 98.0%·1C(+통상부하) 95.0%는 검증됨, **1B(즉시식립+조기부하)는 91.6%로 최저이며 70개 임플란트뿐인 '임상 기록' 등급**. → 즉시식립 후 "1차 안정성이 애매하니 조기부하"는 근거가 가장 얇은 칸이다.
 > - 상악 심미부 단일 즉시식립+즉시부하(Type 1A IIPP)는 5년 생존 97.1%, 1년 변연골소실(MBL) −0.32 mm, 심미점수(PES) 7.2(Wittneben 2023 SR). Hamilton 2023 ITI 합의 SR+MA(68편)는 생존 개선 인자 3개 — 협측 gap >2 mm(+3.1%p)·근관 감염 부재(+2.6%p)·2012년 이후 술식(+1.9%p) — 를 제시. (이전 판은 위 수치를 Hamilton으로 잘못 귀속했음 — 정정.)
 > - ITI 4-Type: Type 1(발치 직후, 협측 plate intact+4벽+1차 안정성 ≥35 Ncm) / Type 2(4–8주) / Type 3(12–16주, 협측 결손 2–5mm+GBR) / Type 4(≥6개월, 결손 ≥5mm 또는 ARP 후).
-> - 오판 패턴 1: "협측 plate 얇으면 Type 1 절대 금기" — Meijer 2024 10년 RCT는 협측 결손 ≥5mm도 IIP+GBR+지연 provisionalization으로 ARP 후 지연식립과 10년 outcome 동등 입증. 단 술자 숙련·정밀 GBR·환자 협조 prerequisite.
+> - 오판 패턴 1: "협측 plate 얇으면 Type 1 절대 금기" — Meijer 2024 10년 RCT는 협측 결손 ≥5mm도 IIP+GBR+지연 provisionalization으로 ARP 후 지연식립과 10년 결과에 유의한 차이 없음(변연골 변화 −0.71 vs −0.36 mm, p=0.063; 사후 검정력 72%로 동등성 입증은 아님). 단 술자 숙련·정밀 GBR·환자 협조 prerequisite.
 > - Jumping gap ≥2 mm는 grafting 권고 — 이식 시 협측 골 흡수 0.59 mm(54%) 감소(Seyssens 2022 SR+MA 15 RCT; 간극 임계값은 보고하지 않음), Sanz 2017(간극 ≥3 mm −0.46 vs −0.84 mm).
 > - 협측에서 ≥2 mm palatal positioning이 buccal crest 보존의 결정인자(Staas 2026). 식립 전 CBCT로 치근 시상위치(Sagittal Root Position, SRP) class 분류, Class I이라도 천공 위험 높으면 palatal trajectory.
 > - 심미부 IIP 표준: 결합조직 이식 (Connective Tissue Graft, CTG) 추가 시 midfacial recession 0.41 mm 감소, PES는 차이 없음(Seyssens 2021). 즉시식립 재료 비교 NMA에서는 CTG만 연조직 두께를 유의하게 늘렸고 재료 간 차이는 대부분 비유의, PES 순위 1위는 단층 이종 콜라겐 기질이었다(Azadi 2025) — "CTG가 모든 대체재보다 우월"은 과장이므로 이번 판에서 정정. Socket Shield(SST)는 합병증 9.5%(Ogawa 2022) — 숙련자 한정·동의서 필수. **신규**: 얇은 협측골(<1.5 mm)에서 SST가 IIP 단독보다 1년 수평·수직·체적 골소실이 적었고(Saez-Alcaide 2026 RCT, n=40), Bayesian NMA에서 단기 PES가 통상 IIP보다 높았다(Li 2026, 21편 — 탐색적). 부가술식(이종골·CTG·SST)은 조직 안정성을 조금 올리지만 **술후 통증을 늘린다**(VAS +19.45 mm; de Rubertis 2025).
@@ -66,7 +66,7 @@ Pre-surgical CBCT, ≥2 mm palatal positioning and gap grafting remain the techn
 
 핵심 명제 8개:
 1. **상악 심미부 단일 즉시식립+즉시부하 (T1A IIPP)는 5y 생존 97.1%, 1y MBL −0.32 mm, PES 7.2 — 적절한 환자 선택 시 안전** — 수치는 Wittneben 2023 SR; Hamilton 2023 ITI consensus SR+MA (68편)는 선택 기준(협측 gap >2 mm·근관 감염 부재·2012년 이후 술식)을 정량화. [확인]
-2. **협측골 결손 ≥5 mm 있는 전치부 발치와도 IIP + GBR + 지연 provisionalization으로 ARP 후 지연식립과 10y outcome 동등** — Meijer 2024 RCT 10y. [확인] (단 술자 숙련도 + GBR 정밀 + 환자 협조 prerequisite)
+2. **협측골 결손 ≥5 mm 있는 전치부 발치와도 IIP + GBR + 지연 provisionalization으로 ARP 후 지연식립과 10년 결과에 유의한 차이 없음(동등성 입증 아님: −0.71 vs −0.36 mm, p=0.063, 검정력 72%)** — Meijer 2024 RCT 10y. [확인] (단 술자 숙련도 + GBR 정밀 + 환자 협조 prerequisite)
 3. **Jumping gap ≥ 2 mm는 grafting 권고 — 협측 골 흡수 유의 감소** — Seyssens 2022 SR+MA (15 RCT n=577), Sanz 2017 RCT, Paknejad 2017 RCT. [확인]
 4. **협측에서 ≥2 mm palatal positioning이 buccal crest 두께·높이 보존의 결정인자** — Staas 2026 prospective CBCT 3y. [확인]
 5. **CTG (Connective Tissue Graft) 추가 시 midfacial recession 유의 감소; 두께는 CTG가 기준이나 대체재와의 차이는 재료·시점에 따라 다르다** — Seyssens 2021 SR+MA (CTG 유무), Azadi 2025 Bayesian NMA (21 RCT, 즉시식립: CTG만 STT 유의 증가, 재료 간 대부분 NS), Avila-Ortiz 2026 NMA (40 RCT, 즉시식립 비특이: 식립 시 CTG ≈ ADM, VCMX 최하위). [확인]
@@ -165,7 +165,7 @@ Pre-surgical CBCT, ≥2 mm palatal positioning and gap grafting remain the techn
 |---|---|---|
 | [[immediate-implant/anatomic-assessment/shafizadeh-2021-alveolar-bone-thickness-healthy-sr]] | sr+ma | 건강한 협측 plate — 전치부 ≤1 mm 다수. 흡연·성별 NS |
 | [[immediate-implant/esthetic-soft-tissue/martins-2024-facial-bone-wall-immediate-implant-esthetic]] | sr (12편) | 얇은 facial plate → alveolar loss·심미 위험↑ |
-| [[immediate-implant/gap-grafting/meijer-2024-immediate-implant-bony-defect-10year-rct]] | rct (10y, n=40) | 협측 결손 ≥5 mm — IIP + GBR + 지연 provisionalization vs ARP 후 지연식립 10y 동등 |
+| [[immediate-implant/gap-grafting/meijer-2024-immediate-implant-bony-defect-10year-rct]] | rct (10y, n=40) | 협측 결손 ≥5 mm — IIP + GBR + 지연 provisionalization vs ARP 후 지연식립: 10년 변연골 변화 −0.71 vs −0.36 mm(p=0.063), 생존 100% vs 93.8% — 유의차 없음, 검정력 72% |
 | [[immediate-implant/esthetic-soft-tissue/nassani-2025-immediate-vs-delayed-implant-bony-defect-commentary]] | rct commentary | Meijer 2024 EBD commentary — 10y 임상가 적용 시 caveat (술자 숙련) |
 | [[immediate-implant/ickroth-2025-immediate-implant-intact-nonintact-sockets]] | sr (20편 525 implant) | BBT 온전 1.10-3.18mm vs 비온전 1.18-3.00mm. 생존 ≥90% 모두 |
 | [[immediate-implant/liu-2025-iip-iipp-classification-surgical-restorative]] | retrospective (n=53) | 이중축 복잡도 분류 — 수술 4 파라미터 × 보철 4 파라미터 → 9계층; High×High 생존 80% vs Low×Low 100%; 식립 전 복잡도 채점이 outcome 예측인자 |
@@ -549,7 +549,7 @@ Liu 2025 ([[immediate-implant/liu-2025-iip-iipp-classification-surgical-restorat
 
 **Q1.** 상악 전치 발치 후 CBCT에서 협측 결손 6mm를 확인했습니다. 이 오버뷰에 근거해 즉시식립을 포기해야 합니까? *(근거: Meijer 2024 10년 RCT)*
 
-> **모범답안**: **포기할 필요 없다.** 이 오버뷰는 "협측 결손 ≥5mm도 IIP + GBR + 지연 provisionalization으로 ARP 후 지연식립과 10년 outcome 동등"을 명시한다(Meijer 2024 RCT 10년). 협측 결손 크기 단독은 절대 금기가 아니다. 단, 3가지 전제 조건이 필수: ① 술자 숙련도 ② 정밀한 GBR 시행 ③ 환자 협조. 이 조건을 충족할 수 없다면 Type 4(≥6개월 지연, ARP 후 식립)로 계획을 변경한다. 또한 결손 ≥5mm에서 즉시식립 시에는 지연 provisionalization(발치 당일 임시보철 비부착)을 고려한다.
+> **모범답안**: **포기할 필요 없다.** 이 오버뷰는 "협측 결손 ≥5mm도 IIP + GBR + 지연 provisionalization으로 ARP 후 지연식립과 10년 결과에 유의한 차이 없음"을 제시한다. 다만 검정력이 72%라 동등성이 입증된 것은 아니다(Meijer 2024 RCT 10년). 협측 결손 크기 단독은 절대 금기가 아니다. 단, 3가지 전제 조건이 필수: ① 술자 숙련도 ② 정밀한 GBR 시행 ③ 환자 협조. 이 조건을 충족할 수 없다면 Type 4(≥6개월 지연, ARP 후 식립)로 계획을 변경한다. 또한 결손 ≥5mm에서 즉시식립 시에는 지연 provisionalization(발치 당일 임시보철 비부착)을 고려한다.
 
 **Q2.** 즉시식립 시 구개측 ≥2mm 위치와 점핑갭(Jumping Gap) ≥2mm 이식이 이 오버뷰에서 "비협상 기술 원칙"인 이유를 설명하세요. *(근거: Staas 2026 + Seyssens 2022 SR+MA)*
 

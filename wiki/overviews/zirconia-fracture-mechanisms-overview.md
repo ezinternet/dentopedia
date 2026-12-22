@@ -16,8 +16,8 @@ tags: [zirconia, fracture, LTD, transformation-toughening, CAD-CAM, chipping, fa
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - **역설의 핵심**: 지르코니아는 굴곡강도 (Flexural Strength, FS) 900–1200 MPa, 파괴인성 (Fracture Toughness, KIc) 5–10 MPa·m⁰·⁵로 치과 세라믹 최강인데, 그 강도의 원천인 변태강화 (Transformation Toughening)가 동시에 가장 치명적인 파절 경로(저온열화, Low-Temperature Degradation, LTD)의 원인이다.
-> - **변태강화 작동 원리**: 균열 첨단 응력 → 정방정 (Tetragonal, t) → 단사정 (Monoclinic, m) 상전환, ~4% 체적팽창, 균열 주변 압축응력 형성 → 균열 성장 억제. 이 에너지 소산이 KIc를 이규산리튬 (Lithium Disilicate, LS₂)의 2–3배로 올린다(Chopra 2024).
+> - **역설의 핵심**: 지르코니아는 굴곡강도 (Flexural Strength, FS) 900–1200 MPa, 파괴인성 (Fracture Toughness, KIc) 3.5–4.9 MPa·m⁰·⁵(Yan 2018, Chopra 2024)로 이규산리튬보다 높은데, 그 강도의 원천인 변태강화 (Transformation Toughening)가 동시에 가장 치명적인 파절 경로(저온열화, Low-Temperature Degradation, LTD)의 원인이다.
+> - **변태강화 작동 원리**: 균열 첨단 응력 → 정방정 (Tetragonal, t) → 단사정 (Monoclinic, m) 상전환, 약 3–5% 체적팽창(Kengtanyakich 2020), 균열 주변 압축응력 형성 → 균열 성장 억제. KIc는 이규산리튬 (Lithium Disilicate, LS₂)의 약 1.75배(4.9 vs 2.8; Chopra 2024).
 > - **LTD 기전**: 구강 내 습기·체온이 지르코니아 표면에서 동일한 t→m 전환을 천천히 무제한 유발 → 표면 체적팽창 → 미세균열 그물망 → 단면 강도 점진 감소. 3Y-TZP 134°C/128h LTD 후 강도 1740→1169 MPa(↓33%)(Kohorst 2012). 임상적으로는 6개월부터 검출, 5년 유의 진행(Koenig 2021/2024).
 > - **LTD 세대 내성 분기점**: 큐빅상 >30%(4Y/5Y-PSZ)는 122 °C/8 h 노화 후 단사정 미검출 — 저자들은 높은 LTD 저항성을 "가정"(Kengtanyakich 2020, 4군·단일 조건). Khabadze 2025(134 °C/12 h)는 3Y-TZP 대조군까지 상전이가 없어 임계값을 판별하지 못함. 단 큐빅상이 많을수록 FS·KIc 하락 — 선택이 아니라 trade-off.
 > - **CAD/CAM 밀링 결함이 파절의 두 번째 주범**: as-sintered 표면의 milling gouge·edge chip에서 파절 개시, 더 낮은 평균 강도·높은 Weibull — 밀링 결함이 블록 내재 결함보다 더 취약점(Kwon 2024).
@@ -30,7 +30,7 @@ tags: [zirconia, fracture, LTD, transformation-toughening, CAD-CAM, chipping, fa
 
 ## Three-line Summary
 
-Zirconia's paradoxical fracture susceptibility stems from transformation toughening: the same t→m phase transformation (~4% volume expansion) that provides KIc 5–10 MPa·m⁰·⁵ becomes a liability when uncontrolled moisture drives LTD — with 3Y-TZP losing up to 33% strength after 128 h at 134°C (Kohorst 2012) and clinical LTD onset confirmed at 6 months, progressing through 5 years (Koenig 2021/2024).
+Zirconia's paradoxical fracture susceptibility stems from transformation toughening: the same t→m phase transformation (about 3–5% volume expansion) that provides KIc 3.5–4.9 MPa·m⁰·⁵ becomes a liability when uncontrolled moisture drives LTD — with 3Y-TZP losing up to 33% strength after 128 h at 134°C (Kohorst 2012) and clinical LTD onset confirmed at 6 months, progressing through 5 years (Koenig 2021/2024).
 
 Five fracture pathways converge clinically: (1) LTD surface microcracking (mainly 3Y-TZP; >30% cubic showed no monoclinic after 122 °C/8 h and was assumed highly resistant — Kengtanyakich 2020); (2) CAD/CAM milling gouge initiation (Kwon 2024); (3) veneering porcelain chipping (10× higher than PFM — Pjetursson 2018, eliminated by monolithic design); (4) fatigue under cyclic loading; (5) parafunctional overload (bruxism).
 
@@ -38,7 +38,7 @@ Surface treatment paradox: grinding and polishing increase FS (900–934 vs 730 
 
 ## 세줄요약
 
-지르코니아 파절의 역설: 변태강화(t→m, ~4% 팽창)가 KIc 5–10 MPa·m⁰·⁵를 제공하지만, 동일한 상불안정성이 구강 내 습기에서 LTD를 유발 — 3Y-TZP는 134°C/128h 후 강도 ↓33%(Kohorst 2012), 임상 6개월부터 검출·5년 유의 진행(Koenig 2021/2024).
+지르코니아 파절의 역설: 변태강화(t→m, 약 3–5% 팽창)가 KIc 3.5–4.9 MPa·m⁰·⁵를 제공하지만, 동일한 상불안정성이 구강 내 습기에서 LTD를 유발 — 3Y-TZP는 134°C/128h 후 강도 ↓33%(Kohorst 2012), 임상 6개월부터 검출·5년 유의 진행(Koenig 2021/2024).
 
 임상 파절 5경로: ①LTD 표면 미세균열(주로 3Y-TZP; >30% 큐빅은 122 °C/8 h에서 단사정 미검출, 고저항 "가정" — Kengtanyakich 2020), ②CAD/CAM 밀링 결함 개시(Kwon 2024), ③베니어 chipping(PFM의 10배; 모놀리식으로 소멸 — Pjetursson 2018), ④피로 하중, ⑤이갈이 과부하.
 
@@ -52,18 +52,18 @@ Surface treatment paradox: grinding and polishing increase FS (900–934 vs 730 
 
 지르코니아의 비범한 강도는 **변태강화 (Transformation Toughening)** 에서 비롯된다. 순수한 ZrO₂는 소결 온도에서 입방정(cubic), 냉각 중 정방정(tetragonal), 실온에서 단사정(monoclinic)으로 변태한다. Y₂O₃ 첨가(이트리아, Yttria)로 정방정을 메타안정 상태로 실온에 "잡아두면(trap)", 균열 첨단의 국소 응력이 이 변태를 유발하여:
 
-1. t→m 전환 시 ~4% 체적팽창
+1. t→m 전환 시 약 3–5% 체적팽창 (Kengtanyakich 2020)
 2. 균열 주변 압축응력 형성
 3. 균열 성장 억제
 
-이 에너지 소산이 파괴인성 (Fracture Toughness, KIc) 5–10 MPa·m⁰·⁵를 가능하게 한다 — 이규산리튬 (Lithium Disilicate, LS₂)의 2–3배, 장석질 도재의 10배 이상(Chopra 2024).
+이 에너지 소산이 파괴인성 (Fracture Toughness, KIc)을 높인다 — 3Y-TZP 3.5–4.5 (Yan 2018) 또는 4.9 MPa·m⁰·⁵, 이규산리튬 (Lithium Disilicate, LS₂) 2.8 MPa·m⁰·⁵ (Chopra 2024). 수치는 시험법에 따라 다르다.
 
 ```
 3Y-TZP 강도 위계
   Y-TZP monolithic   900–1200 MPa
   Lithium disilicate  300–500 MPa
   Feldspathic         70–90 MPa
-                   (Warreth 2020, Chopra 2024)
+                   (Warreth 2020)
 ```
 
 **핵심 역설**: 변태강화의 필요조건인 메타안정 정방정(metastable tetragonal)이 동시에 LTD의 필요조건이다. 강도를 주는 메커니즘과 파절을 일으키는 메커니즘이 동일한 상전환이다.
@@ -88,7 +88,7 @@ Surface treatment paradox: grinding and polishing increase FS (900–934 vs 730 
 
 1. 습기 흡착 → 표면 Zr-OH 결합 형성
 2. t→m 핵생성 → 주변 결정립으로 전파
-3. 표면 ~4% 체적팽창 → 미세균열 그물망
+3. 표면 약 3–5% 체적팽창 → 미세균열 그물망
 4. 미세균열이 거시 균열 경로의 개시점
 
 **정량 기준선 (Kohorst 2012)**: 3Y-TZP 134°C/3bar/128h → 강도 1740→1169 MPa(↓33%). ATZ(알루미나-지르코니아 복합, Alumina-Toughened Zirconia)는 역설적으로 1093→1378 MPa(↑26%; 기전은 초록에 없음). 12Ce-TZP(세리아 안정화)는 단사정·변태층 없음, ~500 MPa 유지.

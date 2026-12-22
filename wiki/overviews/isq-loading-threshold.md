@@ -151,7 +151,7 @@ Lekholm-Zarb 분류 기반. [[implants/rosa-2024-do-dental-implants-bone-types]]
 | **rct(n=11)** | OD vs 오스테오톰 (TSFE, RBH 5–8mm) | OD 식립시 ISQ 66.17 vs 54.83 (p=0.043) | [[sinus-lift/transcrestal/el-ghobashy-osseodensification-vs-osteotome-transcrestal-sinus]] |
 | **rct(n=30)** | 친수성 테이퍼 임플란트 6주 vs 12주 부하 | 양군 97.56% 성공; 골질만 ISQ 예측 | [[implants/surface/kim-2016-hydrophilic-tapered-implant-6week-12week-loading]] |
 | **rct(n=68, split-mouth)** | 변형 SLActive vs 기존 SLA (BLT Roxolid) | **ISQ 궤적·12개월 MBL 동등** (0.04 vs 0.07mm, p=0.658), 양군 생존 100% — 친수성 표면화학 차이가 ISQ trajectory를 바꾸지 않음 | [[implants/isq/vilchez-2025-sla-slactive-split-mouth-rct]] |
-| **prospective(n=36, D3/D4)** | 생체활성 나노표면 vs 전통 SLA | **생체활성표면이 stability dip 제거**; 4 vs 7 케이스 지연부하 | [[implants/isq/canullo-2024-bioactive-surface-poor-bone-isq-stability]] |
+| **prospective(n=36, D3/D4)** | 생체활성 나노표면 vs 기존 중등도 거친 표면 | **생체활성표면이 stability dip 제거**; 4 vs 7 케이스 지연부하 | [[implants/isq/canullo-2024-bioactive-surface-poor-bone-isq-stability]] |
 | **prospective(7yr)** | UV 광기능화 (Photofunctionalization) | 복잡증례 ISQ +21.9 (식립→2차 수술); 위축골 100% 성공 | [[implants/surface/hirota-2020-uv-photofunctionalization-dental-implant-7year]] |
 | **sr+ma** | UV 광기능화 (임상 SR+MA) | 골유착 속도지수(OSI) **MD=+2.13 (p=0.007)**·2개월 ISQ MD=+3.48 (p=0.04) 유의; 다른 시점·MBL 비유의(I²≤99%, high RoB) — "안정성 도달 속도"는 빨라지나 절대 ISQ pooled 효과는 제한적 | [[implants/surface/lang-2022-photofunctionalization-implant-stability-marginal-bone-loss-sr-ma]] |
 
@@ -178,7 +178,7 @@ ISQ
 |---|---|---|
 | 즉시부하 Brånemark (혼합 골질) | **명확한 딥**: 70.4→66.4(30d)→68.8(90d); ~4 ISQ 하락 | Balshi 2005 prospective n=344 |
 | 즉시부하, 연조직·구치부·여성 | 딥 더 크고 회복 더 느림 — 고위험 프로파일 | Balshi 2005 prospective |
-| 전통 SLA, D3/D4 골 | 명확한 하락 (30일·45일 유의 감소) | Canullo 2024 prospective |
+| 기존 중등도 거친 표면, D3/D4 골 | 명확한 하락 (30일·45일 유의 감소) | Canullo 2024 prospective |
 | 생체활성 나노표면, D3/D4 골 | **Dip 거의 없음** (T0=74.57 → T45=74.97) | Canullo 2024 prospective |
 | Neoss ProActive 테이퍼, IT>40Ncm | Dip 없음 | Andreatta 2020 prospective |
 | 친수성 테이퍼, 상악 구치부 | Dip 미보고, 6주 부하 가능 | Kim 2016 RCT |

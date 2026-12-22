@@ -72,18 +72,19 @@ All groups exceeded 500 MPa, meeting ISO 6872 requirements for posterior dental 
 
 ## Results
 
-| Group | Bur | Polish | Ra (relative) | Xm (relative) | Strength (relative) |
+| Group | Bur | Polish | Ra (Table 2) | Xm %, Mean ± SD (Table 3) | Biaxial flexural strength MPa, Mean ± SD (Table 4) |
 |-------|-----|--------|--------------|--------------|-------------------|
-| Control | Coarse (150 µm) | No | Highest | Highest* | Lowest* |
-| Group 3 | Fine (50 µm) | No | 2nd | 2nd | 3rd |
-| Group 1 | Coarse (150 µm) | Yes | 3rd | 3rd | 2nd |
-| Group 2 | Fine (50 µm) | Yes | Lowest | Lowest | Highest |
+| Control | Coarse (150 µm) | No | 0.483 | 7.05 ± 1.77 a | 1076.55 ± 102.77 a |
+| Group 3 | Fine (50 µm) | No | 0.408 | 5.20 ± 1.41 ab | 1159.42 ± 84.55 ab |
+| Group 1 | Coarse (150 µm) | Yes | 0.383 | 5.01 ± 0.92 b | 1209.39 ± 41.01 b |
+| Group 2 | Fine (50 µm) | Yes | 0.270 | 4.78 ± 0.59 b | 1216.48 ± 101.12 b |
 
-*Control vs. Groups 1 and 2: P < .001 for both Xm and flexural strength
+*Table 3: p = .001, Control > Groups 1 and 2 (superscript a vs b). Table 4: p = .003, Groups 1 and 2 > Control.
 
-- **All groups: flexural strength >500 MPa** (ISO 6872 compliant)
+- **All groups: flexural strength >500 MPa** (ISO 6872 compliant); Table 4 means range 1076.55 to 1216.48 MPa
 - Polishing eliminated surface grinding scratches and reduced Ra in both bur-type conditions
 - Fracture origin: polished groups — surface-initiated, inward; unpolished groups — ground-surface defect initiated
+- **Source-data caveat:** the abstract and conclusion state only "over 500 MPa" for flexural strength, whereas Table 4 reports group means of 1076.55–1216.48 MPa; Table 4 values are used above.
 
 ## Related Papers
 

@@ -4,10 +4,13 @@ authors: S. Matarasso, G. E. Salvi, V. Iorio Siciliano, C. Cafiero, A. Blasi, N.
 year: 2009
 doi: 10.1111/j.1600-0501.2009.01803.x
 category: [immediate-implant]
-pdf_path: /Users/oracleneo/llm-wiki/papers/matarasso-2009-dimensional-ridge-alterations-following-immediate.pdf
-pdf_filename: matarasso-2009-dimensional-ridge-alterations-following-immediate.pdf
-source_collection: external
+source_collection: pubmed-abstract
+full_text: false
+pmid: "19719737"
 ---
+
+> [!warning] Full text unavailable (2026-12-22)
+> The originally ingested PDF is not held in `papers/` and could not be re-obtained from OA/PMC full-text sources. This page remains a provenance-only record of the earlier ingest; numeric claims here and in the linked wiki page cannot be re-verified against the original (Rule #3) until the PDF is supplied.
 
 ## Why Ingested
 Human molar-site counterpart to the foundational socket-remodeling evidence already held: it extends the 4-month, graft-free re-entry study in [[immediate-implant/botticelli-2004-immediate-implant-hard-tissue]] by adding GBR (deproteinized bovine bone mineral + collagen membrane) in molar sockets, and independently confirms in humans the buccal-predominant external wall resorption seen in the dog model of [[immediate-implant/araujo-2006-tissue-modeling-implant-extraction-sockets]]. Ingested to give the wiki a surgical-re-entry measurement of what GBR does and does not prevent around immediate molar implants.

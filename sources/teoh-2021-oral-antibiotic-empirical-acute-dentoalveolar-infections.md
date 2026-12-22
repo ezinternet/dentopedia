@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Systematic review (2,994 screened → 8 included): across many regimens (amoxicillin, amox/clav, cefalexin, clindamycin, metronidazole, etc.) for acute dentoalveolar infections, virtually all showed clinical success, and one study found no antibiotics gave the same outcome as broad-spectrum — concluding broad-spectrum first-line empirical antibiotics are unnecessary, narrow-spectrum is equally effective in healthy patients, and dental treatment (drainage / source removal) is the primary determinant of success.
+Systematic review (2,994 screened → 8 included): across many regimens (amoxicillin, amox/clav, cefalexin, clindamycin, metronidazole, etc.) for acute dentoalveolar infections, virtually all showed clinical success, while two randomized comparisons with no antibiotic disagreed — concluding broad-spectrum first-line empirical antibiotics are unnecessary, narrow-spectrum is equally effective in healthy patients, and dental treatment (drainage / source removal) is the primary determinant of success.
 
-(incomplete)
+Versus no antibiotic, one randomized study found no difference and another found symptoms about 2 days shorter with amoxicillin or cefalexin.
 
-(incomplete)
+No meta-analysis was possible; the need for antibiotics once drainage is established remains unsettled.
 
 ## 세줄요약
 
-체계적 문헌고찰(2,994편 선별 → 8편 포함): 급성 치성감염(농양)에 쓰인 여러 항생제 요법(amoxicillin, amox/clav, cefalexin, clindamycin, metronidazole 등) 거의 모두 임상 성공, 한 연구에서는 **무항생제 = 광범위 항생제와 동일 결과**.
+체계적 문헌고찰(2,994편 선별 → 8편 포함): 급성 치성감염(농양)에 쓰인 여러 항생제 요법(amoxicillin, amox/clav, cefalexin, clindamycin, metronidazole 등) 거의 모두 임상 성공.
+
+무항생제와 비교한 무작위 연구 2편은 상반됨: 1편은 광범위 항생제와 차이 없음, 1편은 아목시실린·세팔렉신군의 증상 기간이 약 2일 짧음.
 
 결론: 광범위 항생제 1차 경험적 처방 불필요, 건강한 환자엔 좁은 스펙트럼도 동등하게 효과적이며, **감염원 제거(배농·근관치료·발치)가 성공의 1차 요인**.
-
-(incomplete)
 
 ## 1. Document Information
 
@@ -39,7 +39,7 @@ Systematic review (2,994 screened → 8 included): across many regimens (amoxici
 ## 2. Key Contributions
 
 - Maps the heterogeneity of empirical oral antibiotic regimens used for acute dentoalveolar infections and shows they nearly all "work" — undermining the case for broad-spectrum first-line.
-- Highlights a study where **no antibiotics matched broad-spectrum** outcomes when drainage was achieved.
+- Presents two randomized comparisons with no antibiotic, with conflicting results.
 - Reframes the primary therapeutic lever as **dental treatment (drainage/source control)**, with antibiotics as adjunct only for spread/systemic involvement.
 
 ## 3. Methodology and Architecture
@@ -51,7 +51,7 @@ Systematic review (2,994 screened → 8 included): across many regimens (amoxici
 ## 4. Key Results and Benchmarks
 
 - Vast majority of regimens → clinical success regardless of spectrum.
-- One study: patients receiving **no antibiotics had the same outcome** as broad-spectrum recipients.
+- The two randomized comparisons with no antibiotic **disagree**. Kumari and colleagues found no difference between amoxicillin/clavulanic acid plus metronidazole and no antibiotic. Matijević and colleagues found shorter symptoms with antibiotics: 4.47 days (amoxicillin) and 4.67 days (cefalexin) versus 6.17 days with surgical treatment alone. Patients without antibiotics did not deteriorate in either study.
 - Ideal choice/regimen/spectrum **unclear** — but broad-spectrum first-line is unnecessary.
 - Narrow-spectrum agents appear as effective in otherwise healthy individuals.
 - Effectiveness of **dental treatment (source control)** is the primary success factor; the role of antibiotics is questioned in primary space odontogenic infections **if drainage can be established**.

@@ -51,5 +51,5 @@ This scoping review (PRISMA-ScR; 10 studies from 2321) examines how maxillofacia
 
 ## Related Papers
 - [[tmj/zhang-2024-tmj-morphology-ipilffdp-cbct]] — condylar position change after full-arch rehabilitation
-- [[tmj/singh-2024-occlusal-interventions-tmd-cochrane-sr]] — Cochrane: no proven benefit of occlusal interventions for TMD
+- [[tmj/singh-2024-occlusal-interventions-tmd-cochrane-sr]] — Cochrane: occlusal interventions for TMD inconclusive, very low certainty
 - [[tmj/bmj-2023-tmd-chronic-pain-management-guideline]] — conservative TMD management guideline
