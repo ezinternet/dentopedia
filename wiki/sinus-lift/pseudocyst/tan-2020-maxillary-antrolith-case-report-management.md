@@ -20,7 +20,7 @@ text_filename: tan-2020-maxillary-antrolith-case-report-management.txt
 
 ## Three-line Summary
 
-Case report + literature review (Singapore, n=1, 67-year-old) of a 3.1×3.6 mm asymptomatic maxillary antrolith discovered incidentally on pre-implant CBCT, confirmed histologically as metaplastic bone and calcification after Caldwell-Luc excision.
+Case report + literature review (Singapore, n=1, 67-year-old) of a 3.1×3.6 mm asymptomatic maxillary antrolith discovered incidentally on a panoramic radiograph during pre-denosumab dental clearance and localised on CBCT, confirmed histologically as metaplastic bone and calcification after Caldwell-Luc excision.
 
 The literature review defines a management algorithm: surveillance for small/asymptomatic antroliths; surgical removal (ESS ± Caldwell-Luc) for symptomatic or complicated cases; no recurrences documented in the literature.
 
@@ -28,7 +28,7 @@ Antroliths arise from mineral deposition around an endogenous (bone fragments, m
 
 ## 세줄요약
 
-증례보고+문헌고찰(싱가포르, n=1, 67세 여성): 임플란트 전 CBCT에서 우연 발견된 3.1×3.6 mm 무증상 상악동석(Antrolith)을 Caldwell-Luc으로 제거, 조직검사로 화생성 골 및 석회화 확인.
+증례보고+문헌고찰(싱가포르, n=1, 67세 여성): 데노수맙 투여 전 치과검진 파노라마에서 우연 발견되어 CBCT로 확인된 3.1×3.6 mm 무증상 상악동석(Antrolith)을 Caldwell-Luc으로 제거, 조직검사로 화생성 골 및 석회화 확인.
 
 관리 알고리즘: 소형·무증상 상악동석은 경과관찰; 증상(통증·부비동염·누공)이 있거나 접근 어려운 대형은 내시경 부비동 수술(ESS) ± Caldwell-Luc 수술 제거; 문헌상 재발 없음.
 
