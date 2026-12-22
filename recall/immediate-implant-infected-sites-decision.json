@@ -1,0 +1,49 @@
+{
+  "overview": "immediate-implant-infected-sites-decision",
+  "date": "2026-12-23",
+  "title": "감염 부위 즉시식립 — 리콜",
+  "source_wiki": [
+    "wiki/overviews/immediate-implant-infected-sites-decision.md"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "q": "만성 치근단 병변이 있는 발치와의 즉시식립에 대한 보유 근거는?",
+      "opts": [
+        "절대 금기",
+        "생존율이 절반",
+        "대체로 비감염과 차이 없으나(RR 0.99, Saijeva 2020), 실패 RR 2.99를 보고한 상충 메타분석도 있다",
+        "비감염보다 우수"
+      ],
+      "ans": 2,
+      "rat": "철저한 소파, 항생제, 초기 안정성(IT ≥35 N·cm)이 전제다. de Oliveira-Neto 2019(RR 2.99, 95% CI 1.04–8.56)는 감염 유형을 나누지 않았다. 위험이 0이라고 설명하지 않는다.",
+      "cite": "overviews/immediate-implant-infected-sites-decision"
+    },
+    {
+      "id": "q2",
+      "q": "급성 화농이 있을 때 이 오버뷰의 보수적 기본값은?",
+      "opts": [
+        "당일 즉시식립",
+        "8–12주 조기식립",
+        "1년 이상 대기",
+        "임플란트 포기"
+      ],
+      "ans": 1,
+      "rat": "Prati 2017에서 급성 농양 후 조기식립의 24개월 MBL이 0.48 mm로 가장 작았다. 단일 전향 연구라 \"입증된 우월\"은 아니다. 활동성 화농·봉와직염·상악동 천공은 즉시식립 금기로 둔다.",
+      "cite": "overviews/immediate-implant-infected-sites-decision"
+    },
+    {
+      "id": "q3",
+      "q": "임플란트 수술 후 감염이 생겼을 때의 실패율은?(Tabrizi 2020)",
+      "opts": [
+        "70.6%",
+        "5%",
+        "20%",
+        "생존율에 영향 없음"
+      ],
+      "ans": 0,
+      "rat": "980명 중 감염 34명에서 70.6%가 실패했다. 발치와의 기존 감염과는 다른 고위험 사건이며, 예방과 빠른 개입이 핵심이다.",
+      "cite": "overviews/immediate-implant-infected-sites-decision"
+    }
+  ]
+}
