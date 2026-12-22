@@ -13,11 +13,6 @@ full_text: false
 text_path: /Users/oracleneo/llm-wiki/papers/cuello-de-garcia-2026-zirconia-height-cantilever-fracture-in-vitro.txt
 text_filename: cuello-de-garcia-2026-zirconia-height-cantilever-fracture-in-vitro.txt
 tags: [zirconia-height, cantilever, fracture-resistance, in-vitro, titanium-framework, screw-fracture, full-arch, CAD-design, veneering]
-relations:
-  - type: complements
-    target: tirone-2025-cad-parameters-cantilever-fracture
-  - type: complements
-    target: bishti-2026-veneering-design-full-arch-sr
 ---
 
 > [!summary] 한국어 핵심요약
