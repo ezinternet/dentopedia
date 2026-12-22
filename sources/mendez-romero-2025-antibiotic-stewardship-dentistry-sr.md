@@ -19,19 +19,19 @@ text_filename: mendez-romero-2025-antibiotic-stewardship-dentistry-sr.txt
 
 ## Three-line Summary
 
-SR+MA of 23 studies (1997–2023) finds that stewardship interventions — particularly audit+feedback and audit+education — reduce inappropriate antibiotic prescribing among dentists by 70% (95% CI 33.3%–86.4%), though evidence quality is low due to predominance of pre-post designs without control groups.
+SR+MA (23 studies 1997–2023, 6 databases; first meta-analysis of dental antibiotic stewardship interventions) covering dentist-level prescribing outcomes; dentists prescribe ~10% of all antibiotics globally with 50–80% inappropriate rates.
 
-(incomplete)
+Stewardship interventions reduced inappropriate antibiotic prescribing by 70% overall (95% CI 33.3%–86.4%); audit+feedback achieved 75.0% reduction and audit+education 73.3%; RCT-only subgroup (2 RCTs, I²=0%) showed 63.9% reduction — a more reliable estimate.
 
-(incomplete)
+Evidence quality is low (20/23 studies were uncontrolled pre-post designs; predominantly UK studies) — active/personalized feedback outperforms passive strategies; higher-quality RCTs and studies from under-researched regions (Latin America, Africa) are urgently needed.
 
 ## 세줄요약
 
-항생제 처방 중재 SR+MA (23개 연구, 1997–2023): 감사·교육·피드백 기반 항생제 청지기 프로그램 (Antibiotic Stewardship Program, ASP)이 치과의사의 부적절 처방을 70% 감소시키나, 대부분 대조군 없는 사전-사후 설계로 근거 수준은 낮음.
+항생제 청지기(Antibiotic Stewardship) SR+MA (23편, 1997–2023, 6개 DB): 치과의사 대상 항생제 중재 효과를 정량화한 최초 메타분석; 전 세계 항생제 처방의 ~10%가 치과 처방이며 부적절 처방률 50–80%.
 
-(incomplete)
+전체 중재군에서 부적절 처방 70% 감소(95% CI 33.3–86.4%); 감사+피드백(Audit and Feedback, A&F) 75.0%, 감사+교육(Audit and Education) 73.3%; RCT만의 추정치는 63.9%(I²=0%)로 더 신뢰할 수 있는 수치.
 
-(incomplete)
+근거 수준 낮음(20/23편이 비교군 없는 사전-사후 설계; 영국 편중) — 개인화 피드백 전략이 수동적 전략보다 효과적; 라틴아메리카·아프리카 등 고-처방률 지역의 RCT가 시급히 필요.
 
 ## 1. Document Information
 
