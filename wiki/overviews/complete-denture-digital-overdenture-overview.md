@@ -37,6 +37,7 @@ source_wiki:
   - wiki/implants/full-arch/chappuis-chocano-2023-cadcam-bar-implant-overdenture-sr-ma.md
   - wiki/implants/full-arch/koyama-2025-single-vs-two-implant-mandibular-overdenture-sr-ma.md
   - wiki/implants/short-narrow/pachiou-2026-survival-rate-and-prosthetic-complications.md
+  - wiki/complete-denture/ng-2026-prosthetic-outcomes-implant-assisted-maxillary-restorations-sr-ma.md
 tags: [complete-denture, overdenture, CAD-CAM, digital-denture, attachment-system, denture-adhesive, overdenture-failure, cad-cam-bar, single-implant-overdenture]
 ---
 
@@ -519,6 +520,12 @@ Patient priority:
 - **Recall interval**: for IOD patients with peri-implant disease history, 3–4 month intervals; long-term maxillary IOD carries 20%–38.5% peri-implantitis rate at 10 years
 
 ---
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[complete-denture/ng-2026-prosthetic-outcomes-implant-assisted-maxillary-restorations-sr-ma]] [sr+ma] — meta-analysis of 20 prospective studies in the edentulous maxilla: prosthesis loss was 4.6%, but only 61.9% of prostheses were free of complications, with fixed and removable similar. Overdenture patients should expect maintenance rather than failure.
 
 ## Related Papers
 
