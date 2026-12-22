@@ -13,9 +13,6 @@ full_text: false
 text_path: /Users/oracleneo/llm-wiki/papers/jacotti-2026-conometric-vs-screw-operative-time-in-vitro.txt
 text_filename: jacotti-2026-conometric-vs-screw-operative-time-in-vitro.txt
 tags: [conometric, screw-retained, operative-time, in-vitro, full-arch, Orbit-Bionica, activation-torque, provisional, permanent, recall-efficiency]
-relations:
-  - type: complements
-    target: biscaro-2026-conometric-vs-screw-full-arch
 ---
 
 > [!summary] 한국어 핵심요약
