@@ -43,6 +43,8 @@ source_papers:
   - wiki/implants/cooper-2021-abutment-interfaces-anterior-single-implants-5year-rct.md
   - wiki/implants/soft-tissue/benli-2026-platform-switching-esthetic-outcomes-sr.md
   - wiki/implants/soft-tissue/calazans-neto-2026-abutment-design-peri-implant-esthetic-sr-ma.md
+  - wiki/prosthetic-materials/abutment-screw/hjerppe-2026-ti-base-custom-abutment-monolithic-zirconia-rct.md
+  - wiki/immediate-implant/esthetic-soft-tissue/azpiazu-flores-2025-peri-implant-tissue-3d-printed.md
 relations:
   - type: extends
     target: ruhstorfer-2024-customized-vs-conventional-healing-abutments-sr
@@ -286,6 +288,13 @@ Sub-axes (c)–(e) describe *how* to shape the transmucosal profile; they never 
 
 **Capturing the profile for the definitive crown.**
 - When transferring a provisional-sculpted emergence profile digitally, **scan the removed provisional (indirect method)** and superimpose it, rather than scanning the soft tissue directly after provisional removal — direct scanning loses the submucosal contour to rapid collapse (~200–500 μm immediately, up to ~1 mm within 20 min) (Mikulás 2025). If a direct scan is unavoidable, capture it within seconds. Conventional elastomeric impression with a customized coping remains the gold-standard comparator.
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[prosthetic-materials/abutment-screw/hjerppe-2026-ti-base-custom-abutment-monolithic-zirconia-rct]] [rct, abstract-only] — RCT (51 patients completing 3 years): stock titanium bases and customised titanium abutments under monolithic zirconia crowns gave comparable marginal bone change, with one minor chipping (3.6%) in the Ti-Base group. Customisation was not needed for bone stability in this trial.
+- [[immediate-implant/esthetic-soft-tissue/azpiazu-flores-2025-peri-implant-tissue-3d-printed]] [case-report] — case report of a 3D-printed sleeve on a stock healing abutment that shapes the emergence profile and serves as a scan registration aid. This is proof of concept only.
 
 ## Related Papers
 - [[periodontics/chu-2009-gingival-zenith-positions-levels-maxillary-anterior]] — zenith axis (f): natural-tooth zenith reference values (1 mm / 0.4 mm / centred / ~1 mm coronal)
