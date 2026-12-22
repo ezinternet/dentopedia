@@ -19,19 +19,19 @@ The interdental-cleaning collection has efficacy and head-to-head device RCTs bu
 
 ## Three-line Summary
 
-Case report (n=1, France 2026): a 48-yo myeloma/auto-HSCT patient developed fatal-risk nosocomial Legionnaires' disease whose Lp1 isolate had an *identical* whole genome (sequence type 42) to Lp1 cultured from his home water flosser (300 CFU/L) while all hospital water sources tested negative — first literature evidence that nonsterile-water water flossers can aerosolize *Legionella* biofilm and infect immunocompromised patients.
+Case report (n=1, Besançon University Hospital, France 2026; 48-yo IgG-Kappa myeloma patient admitted for autologous HSCT): personal water flosser brought from home, used with nonsterile tap water and not captured at admission, cultured positive for Legionella pneumophila serogroup 1 (Lp1) at 300 CFU/L while all hospital water sources were negative.
 
-(incomplete)
+Whole-genome sequencing confirmed the patient's clinical Lp1 isolate and the device isolate were identical (sequence type 42), establishing the water flosser as the Legionnaires' disease source; the patient survived a 62-day hospitalization including 47 days in the MICU after ARDS, dialysis, and cardiorespiratory arrest.
 
-(incomplete)
+This is the first literature case linking an oral irrigator to Legionella infection; the mechanism is tap-water biofilm in an uncleaned reservoir aerosolized by the pressurized jet — clinicians should capture and control patient-owned aerosol-generating devices in immunocompromised inpatient settings.
 
 ## 세줄요약
 
-증례 보고 (n=1, 프랑스 2026): 골수종·자가조혈모세포이식 환자에서 발생한 병원내 레지오넬라병의 Lp1 균주가 환자 집 물치실(water flosser)에서 배양된 Lp1 (300 CFU/L)과 전장유전체가 동일(sequence type 42)했고 병원 수계는 전부 음성 — 비멸균 수돗물을 쓴 물치실이 레지오넬라 생물막을 에어로졸화해 면역저하 환자를 감염시킬 수 있음을 보인 첫 문헌 사례.
+증례 보고(n=1, 프랑스 브장송 대학병원 2026; 48세 IgG-카파 골수종, 자가 조혈모세포이식(autologous Hematopoietic Stem Cell Transplantation, auto-HSCT) 입원): 집에서 가져온 워터플로서를 비멸균 수돗물로 사용했으며 입원 시 재고 파악이 안 됐음; 기기에서 Legionella pneumophila serogroup 1(Lp1) 300 CFU/L 검출, 병원 수원은 모두 음성.
 
-(incomplete)
+전장유전체 분석으로 환자의 임상 분리주와 기기 분리주가 동일(sequence type 42) 확인 — 워터플로서가 병원내 레지오넬라병(Legionnaires' disease)의 원인으로 규명; 환자는 ARDS·투석·심폐정지 후 중환자실 47일 포함 62일 입원 끝에 생존.
 
-(incomplete)
+워터플로서와 레지오넬라 감염을 연결한 첫 문헌 사례; 기전은 미세정 저장조 내 수돗물 바이오필름이 가압 분사로 에어로졸화 — 면역저하 입원 환자의 개인 에어로졸 발생 기기는 입원 시 파악하고 사용을 통제해야 한다.
 
 ## 1. Document Information
 
