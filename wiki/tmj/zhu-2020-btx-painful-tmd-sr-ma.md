@@ -63,7 +63,17 @@ Twenty RCTs compared BTX-A injections into the masticatory muscles with saline o
 - Compared with other treatments (for example splints, acupuncture, drugs), BTX-A was described as similar.
 
 ## How to Read It Beside Saini 2024
-Both reviews show point estimates that favour BTX-A and rest on a handful of pooled trials. Zhu reports significance at 4 and 24 weeks; Saini concludes no advantage over placebo. Cite them together. Later RCT-level evidence is in [[botulinum-toxin/desantana-2026-botulinum-toxin-type-myogenous-temporomandibular]].
+The two reviews are not independent evidence. Three of the four trials Saini pooled for pain are also in Zhu's six: Guarda-Nardini 2008, Patel 2017, and the Jadhao/Sewane bruxism trial (the same title and author group, cited as Jadhao 2017 by Zhu and as Sewane by Saini). Zhu adds De la Torre Canales, Montes-Carmona and Ernberg; Saini adds Kim and excludes Ernberg because it reported change scores.
+
+The pooled estimates are close:
+
+| Time | Zhu (6 trials) | Saini (4 trials) |
+|---|---|---|
+| ~1 month | −1.78 (−3.05 to −0.52) | −1.71 (−2.87 to −0.5) |
+| ~3 months | −1.93 (−3.86 to 0.00) | −1.53 (−2.80 to −0.27) |
+| ~6 months | −2.07 (−3.59 to −0.55) | −1.33 (−2.74 to 0.77) |
+
+So the conflict is mostly about interpretation, not data. At one month the numbers agree and only the authors' wording differs (Saini calls an interval that excludes zero non-significant). The real difference is at six months. Cite them together as one small, heterogeneous evidence base with a possible 1.5–2 point benefit, not as one positive and one negative review. Later RCT-level evidence is in [[botulinum-toxin/desantana-2026-botulinum-toxin-type-myogenous-temporomandibular]].
 
 ## Related Papers
 - [[tmj/saini-2024-botulinum-toxin-tmd-sr-ma]] — same-year SR+MA with the opposite pain conclusion; agrees on no mouth-opening gain
