@@ -474,7 +474,7 @@ tags: []
 - [[implants/surface/kim-2022-ca-implant-superhydrophilic-surface-long-term]] — 후향적(258개 Osstem CA, 62mo): 생존율 97.3%, 성공률 94.2%, MBL 0.074mm — 초친수성 칼슘 표면 장기 우수 예후
 - [[implants/surface/kim-2020-sa-implant-acid-etched-alumina-long-term]] — 후향적(96개 Osstem SA, ≥8yr): 생존율 94.8%; 합병증·MBL>1mm/1yr 모두 유의한 장기 실패 예측인자
 - [[implants/surface/kim-2016-hydrophilic-tapered-implant-6week-12week-loading]] — RCT(30명, 상악 41개): 친수성 테이퍼 6주 부하 vs 12주 동등(97.56%, MBL<1mm); 6주군 골질만 안정성 상관
-- [[implants/surface/ko-2024-hydroxyapatite-nano-coated-sla-immediate-implants]] — 단일맹검 RCT (n=40, 서울대 SNU): 상악 구치부 즉시식립 시 HA 나노코팅 SLA vs 무코팅 SLA — ISQ·volumetric·PROMs; 디지털 가이드 적용; HA 나노코팅이 osseointegration·implant stability dip 완화 잠재성.
+- [[implants/surface/ko-2024-hydroxyapatite-nano-coated-sla-immediate-implants]] — 단일맹검 RCT (37명·48개, 서울대 SNU): 상악 구치부 즉시식립 시 HA 나노코팅 SLA vs 무코팅 SLA — ISQ 2·3·4개월 유의하게 높음(4개월 79.08 vs 73.43), 체적·PROMs·염증은 차이 없음; 4개월 중간 보고.
 - [[implants/surface/lahens-2019-osseodensification-implant-surface-treatments-sheep]] — 양 장골 동물실험(n=12, 72 임플란트, machined/acid-etched): OD CW/CCW가 표준 드릴링 대비 IT(p<0.001)·BIC(CW p=0.024, CCW p=0.006) 유의 향상; CCW OD에선 표면처리 간 BIC/BAFO 차이 소실(저밀도 골에서 OD가 표면 약점 부분 보완)
 - [[implants/surface/abraham-2014-historical-perspective-dental-implant-surfaces-treatments]] — narrative review(Open Dent J 2014): 임플란트 표면 발달사 — ~2500 BC 이집트 금사 결찰 → Brånemark 티타늄 골유착 → 현대 표면(machined/etched/SLA/HA/fluoride/statin). 정량적 근거 없음, 교육·맥락 자료
 - [[implants/surface/witek-2019-osseodensification-trabecular-tantalum-implants-sheep]] — 동물(양 ilium, 3주, n=3마리/18 임플란트): 표준 vs OD-CW vs OD-CCW × 다공성 트라베큘러 탄탈럼 — OD-CCW가 BAFO 유의↑, BIC 등 다른 지표 NS. 3마리·3주 한계
