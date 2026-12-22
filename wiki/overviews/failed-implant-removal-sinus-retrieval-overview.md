@@ -31,7 +31,7 @@ tags: [implant-explantation, thermoexplantation, ian-injury, implant-retrieval, 
 > - **압도적 원인**: 두 근거 모두 **주위염(peri-implantitis)**이 후기 실패·제거의 최다 원인(Solderer 81.9~82.9%, Shenoy ~150편).
 > - **지르코니아**는 파괴인성이 티타늄의 1/4 이하(4–18 vs 77 MPa·m^0.5) → CTRT 사실상 **금기**, trephine/piezo/laser로 대체.
 > - **재식립 생존율**: 71–100% (2차 시도), 큰 직경·거친 표면 임플란트가 유리.
-> - **상악동 변위**는 별도 임상 시나리오 — 원인은 **잔존골 부족·과드릴링(각 ~28%)·폐쇄형 sinus lift(~15%)**가 식립 중 변위의 다수(Mahmood Hashemi 39례: 22/39 식립 중), 술후는 골유착 실패(힐링어버트먼트·보철 단계).
+> - **상악동 변위**는 별도 임상 시나리오 — 원인은 **잔존골 부족·과드릴링(각 ~28%)·폐쇄형 sinus lift(~15%)**가 식립 중 변위의 다수(Mahmood Hashemi 39례: 31/39 식립 중), 술후는 골유착 실패(힐링어버트먼트·보철 단계).
 > - **변위 시점이 예후를 가른다**: 기능부하 *후* 변위는 수술 중 변위보다 상악동 opacification·osteitis가 유의하게 심함(Lee 2024, opacification 3.6 vs 1.7 p=0.019; osteitis 40% vs 0%) — timing이 유일한 독립 예측인자.
 > - **제거 접근**: Caldwell-Luc(전통, 국소마취 가능, 술자 다수 선호) → 내시경(FESS, 전신마취 필요) → 측방 골창(현재 선호, 최소침습). An 2017은 **확장 골창**으로 제거+골이식+재식립을 1회 동시 시행하는 술식을 제안(2–3단계 대비 재활 단축).
 > - **예방이 곧 치료**: 잔존골 **<5 mm**는 식립 전 sinus lift 필수 — 두 시리즈(Mahmood Hashemi, Lee) 모두 site preparation 누락을 반복 확인.
@@ -50,7 +50,7 @@ Synthesis of 5 core papers (+13 added 2026-12 across nerve-injury removal, therm
 
 For general failed-implant removal, the counter-torque ratchet technique (CTRT) is least invasive and the recommended first choice (4 mm remaining osseointegration = CTRT-alone threshold; removal torque >200 Ncm → add trephine), while zirconia's low fracture toughness (4–18 vs titanium's 77 MPa·m^0.5) makes CTRT risky for that material; peri-implantitis drives 82–83% of late failures/removals, and reinsertion in previously failed sites survives 71–100%.
 
-For sinus-displaced implants, timing of displacement is the dominant prognostic variable (post-loading displacement causes significantly worse sinus opacification and osteitis than perioperative displacement, p=0.019/0.013) while inadequate bone height and over-drilling account for most intraoperative displacements (22/39 cases, Mahmood Hashemi) — immediate removal via Caldwell-Luc, FESS, or an extended lateral bony window (allowing simultaneous grafting and reimplantation) is the shared management principle, and residual bone <5 mm should be sinus-lifted before placement to prevent it in the first place.
+For sinus-displaced implants, timing of displacement is the dominant prognostic variable (post-loading displacement causes significantly worse sinus opacification and osteitis than perioperative displacement, p=0.019/0.013) while inadequate bone height and over-drilling account for most intraoperative displacements (31/39 cases, Mahmood Hashemi) — immediate removal via Caldwell-Luc, FESS, or an extended lateral bony window (allowing simultaneous grafting and reimplantation) is the shared management principle, and residual bone <5 mm should be sinus-lifted before placement to prevent it in the first place.
 
 ## 세줄요약
 
@@ -58,7 +58,7 @@ For sinus-displaced implants, timing of displacement is the dominant prognostic 
 
 일반 실패 임플란트 제거에서는 역토크 래칫 기법(Counter-Torque Ratchet Technique, CTRT)이 가장 덜 침습적이라 1차 선택(잔존 골유착 4mm = CTRT-단독 임계값, 제거토크 >200 Ncm면 trephine 병용), 지르코니아는 파괴인성이 낮아(4–18 vs 티타늄 77 MPa·m^0.5) CTRT가 위험; 주위염(peri-implantitis)이 후기 실패·제거의 82–83%를 차지하고, 이전 실패 부위 재식립 생존율은 71–100%.
 
-상악동 변위 임플란트는 변위 시점이 예후를 좌우하는 핵심 변수(기능부하 후 변위가 수술 중보다 상악동 opacification·osteitis 유의하게 악화, p=0.019/0.013), 잔존골 부족·과드릴링이 식립 중 변위 대다수(39례 중 22건, Mahmood Hashemi) — Caldwell-Luc·FESS·확장 측방 골창(동시 골이식+재식립 가능)으로 즉시 제거가 공통 원칙이며, 잔존골<5mm는 식립 전 sinus lift로 예방해야 함.
+상악동 변위 임플란트는 변위 시점이 예후를 좌우하는 핵심 변수(기능부하 후 변위가 수술 중보다 상악동 opacification·osteitis 유의하게 악화, p=0.019/0.013), 잔존골 부족·과드릴링이 식립 중 변위 대다수(39례 중 31건, Mahmood Hashemi) — Caldwell-Luc·FESS·확장 측방 골창(동시 골이식+재식립 가능)으로 즉시 제거가 공통 원칙이며, 잔존골<5mm는 식립 전 sinus lift로 예방해야 함.
 
 ## Thesis
 
@@ -87,7 +87,7 @@ A third retrieval context sits beside the first two: removing an otherwise succe
 | [[implants/survival/solderer-2019-removal-failed-dental-implants-revisited]] | Narrative Q&A review | 34 studies (of 3,997 screened) | CTRT first choice (4 mm threshold, >200 Ncm → trephine); zirconia CTRT risky (fracture toughness 4–18 vs 77 MPa·m^0.5); reinsertion survival 71–100% | narrative-review |
 | [[implants/an-2017-treatment-dental-implant-displacement-maxillary-sinus]] | Review + illustrative case | 1 case | Extended vertical lateral bony window: simultaneous implant removal + sinus graft + new implant placement in one stage; 14-month uneventful follow-up | narrative-review |
 | [[implants/lee-2024-characteristics-impacts-implant-displacement-maxillary-sinus]] | Retrospective cohort | 13 pts / 14 displacements | Post-loading displacement → opacification 3.6 vs 1.7 (p=0.019), osteitis 40% vs 0%; timing is the only independent predictor (p=0.013 both) | retrospective |
-| [[implants/mahmood-hashemi-2024-causes-implant-migration-maxillary-sinus-case-series]] | Retrospective case series (25 y, single surgeon) | 39 patients | Displacement during placement 22/39 (bone height 11, over-drilling 11, closed sinus lift 6, immediate placement 3); postop 8 (healing abutment 5, prosthetic 3); all retrieved via Caldwell-Luc, 0 complications 2–10 y | retrospective |
+| [[implants/mahmood-hashemi-2024-causes-implant-migration-maxillary-sinus-case-series]] | Retrospective case series (25 y, single surgeon) | 39 patients | Displacement during placement 31/39 (bone height 11, over-drilling 11, closed sinus lift 6, immediate placement 3); postop 8 (healing abutment 5, prosthetic 3); all retrieved via Caldwell-Luc, 0 complications 2–10 y | retrospective |
 | [[oral-surgery/nerve-injury/shavit-2014-inferior-alveolar-nerve-injuries-implant-placement-diagnosis-treatment-sr]] | SR | 6 studies, 157 pts | Full recovery when treated <48 h; only 47% diagnosed ≤36 h, 43% diagnosed >6 months | sr |
 | [[oral-surgery/nerve-injury/khawaja-2009-ian-implant-removal-nerve-injury-cases]] | Case series | 4 | Removal at 18–36 h → near-complete recovery; at 2–4 days → permanent numbness | case-report |
 | [[oral-surgery/nerve-injury/misch-2010-mandibular-nerve-neurosensory-implant-management]] | Narrative review + protocol | — | Time-based IAN-injury management (intraop / 1 wk / 12 wk) and referral thresholds | narrative-review |
