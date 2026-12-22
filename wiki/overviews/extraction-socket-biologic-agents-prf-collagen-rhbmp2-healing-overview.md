@@ -26,6 +26,7 @@ relations:
 > - **L-PRF의 한계**: Alavi 2024 — L-PRF vs 자연치유 수평·수직 차이 **모두 NS**; 자가채혈·저비용 대안이지만 차원보존 우월 입증 없음.
 > - **PRF 조기치유 근거**: Al-Maawi 2021 SR (20연구) — 통증 66.6% 연구에서 Day 1–3 유의 감소; 1주 연조직 치유 75% 개선; 골충전(bone fill) 8–15주 85% 향상 — **그러나 6개월에서 우위 없음**. PRF는 조기 2–3개월 특이 효과.
 > - **흡연자에서 PRF**: Alrayyes 2022 RCT (4군, 18명 중증흡연자, 40 소켓) — A-PRF > 콜라겐 플러그 단독 연조직 폐합(p=0.012), 치유지수(p<0.0001); 흡연 유발 치유장애를 PRF가 부분 보완.
+> - **비흡연자에서는 PRF 폐쇄 이득이 재현되지 않음**: Yerke 2017 파일럿 RCT (건강한 비흡연자 23명, 군당 5–8명) — PRF+황산칼슘, PRP+황산칼슘, 콜라겐 드레싱, 무이식의 21일 연조직 폐쇄에 차이 없음(p=0.628). 표본이 작아 "동등"이 아니라 **"큰 이득은 없어 보인다"**로 읽을 것.
 > - **콜라겐 vs Bio-Oss 창상치유**: Saliba 2020 (분할구강, n=13) — 콜라겐 협설 창상 폐합 우위(p=0.045); Bio-Oss 군에서 5일차 통증 더 높음(p=0.004); 콜라겐이 단기 창상치유와 통증관리에 유리.
 > - **Bio-Oss collagen 박벽 소켓**: Fan 2021 (개 실험, 12주) — Bio-Oss collagen이 얇은 협측골 벽 소켓에서도 치조제 폭 보존; 조직학적 이종골 입자 잔류 확인.
 > - **임상 목표별 제제 선택**: ①통증/연조직 조기치유 → 콜라겐·PRF; ②골충전 조기(2–3개월) → PRF; ③수평·수직 차원 장기보존 → rhBMP-2(비용), 콜라겐+이종골 병용; ④박벽 소켓 → Bio-Oss collagen; ⑤흡연자 → PRF > 콜라겐 플러그.
@@ -66,6 +67,7 @@ This overview synthesizes the comparative evidence for PRF, collagen, xenograft 
 | [[alavi-2024-regenerative-grafts-socket-preservation-sr-ma]] | SR+MA (29 RCTs) | 1,068 | 2010–2023 | rhBMP-2, L-PRF, blood-derived preparations | rhBMP-2 sig. horizontal (p=0.01) + vertical (p<0.0008); L-PRF = natural healing (NS); rhBMP-2 > L-PRF horizontal (p<0.0001) |
 | [[al-maawi-2021-prf-extraction-socket-healing-sr]] | SR (20 studies) | — | Up to 6 mo | PRF vs no PRF | Pain: 66.6% studies reduced (days 1–3); soft tissue 1-wk: 75% improved; bone fill 8–15 wk: 85% better; 6-month: NS |
 | [[alrayyes-2022-prf-socket-preservation-smokers-rct]] | 4-arm RCT | 18 smokers (40 sockets) | 28 days | A-PRF, sticky bone+A-PRF, FDBA+CM, collagen plug | A-PRF > collagen plug: mesio-distal closure (p=0.012), healing index (p<0.0001); A-PRF = sticky bone+A-PRF |
+| [[bone-regeneration/ridge-preservation/yerke-2017-effect-platelet-rich-fibrin-calcium]] | 4-arm pilot RCT | 23 non-smokers (5–8 per arm) | 21 days | PRF + calcium sulfate, PRP + calcium sulfate, collagen dressing, no graft | No difference in soft-tissue closure (F=0.591, p=0.628) |
 | [[saliba-2020-collagen-xenograft-bovine-bone-inserted]] | Split-mouth RCT | 13 (≥26 sockets) | 7 days | Collagen plug vs Bio-Oss + Surgicel | Collagen: better buccolingual closure (p=0.045); Bio-Oss: higher pain day 5 (p=0.004) |
 | [[fan-2021-ridge-preservation-novel-extraction-socket]] | Animal (dog) | — | 12 weeks | Bio-Oss collagen vs untreated | BC: better ridge width preservation; histology shows xenograft particle retention |
 
@@ -82,6 +84,7 @@ PRF is an autologous concentrate derived from the patient's own blood. Its biolo
 - **Early bone fill**: 85% of studies show higher socket fill at 8–15 weeks — but this advantage **disappears at 6 months** (no difference vs spontaneous healing)
 - **Dimensional preservation**: L-PRF shows NO significant advantage vs natural healing for horizontal or vertical bone dimensions (Alavi 2024 SR+MA)
 - **Smoker adaptation**: PRF compensates partially for smoking-impaired healing — A-PRF significantly superior to collagen plug alone in heavy smokers (Alrayyes 2022)
+- **Healthy non-smokers**: the closure advantage was not reproduced. In [[bone-regeneration/ridge-preservation/yerke-2017-effect-platelet-rich-fibrin-calcium]], PRF or PRP mixed with calcium sulfate closed sockets no better than a collagen dressing or no graft at 21 days (p=0.628), and most grafted sites were fully epithelialized by then in every group. [[bone-regeneration/ridge-preservation/manlerd-2025-lprf-membrane-socket-sealing-healing]] (3-arm RCT, n=45) also found no wound-closure advantage over collagen sponge or spontaneous healing. One reading that fits both these and Alrayyes is that PRF helps closure where healing is impaired and adds little where it is not; no held trial compares smokers and non-smokers directly. Yerke's arms hold 5–8 sockets and differ in the covering membrane as well as the biologic, so a small effect cannot be excluded
 - **Conclusion**: PRF is a **comfort and early tissue adjunct**, not a dimensional preservation agent. Ideal for: high-pain-risk patients, smokers, early implant placement scheduling, or where quality of life post-extraction is a priority
 
 ### 3.2 rhBMP-2 (Recombinant Human Bone Morphogenetic Protein-2)
