@@ -19,19 +19,19 @@ User asked what abutment-screw tightening torque to use for a Morse-taper ("Astr
 
 ## Three-line Summary
 
-In-vitro study (120 implants, 60 external-hex + 60 11° Morse-taper, screwed at 10/20/30 Ncm, thermo-/cyclic-loaded) showing implant-abutment marginal misfit is lowest with the Morse-taper connection and decreases as insertion torque rises, best at the manufacturer-recommended 30 Ncm (≈0 µm), with no significant gain over 20 Ncm.
+In-vitro study (n=120 implants: 60 external-hex vs 60 with 11° Morse-taper internal-conical connection; abutment screws torqued at 10/20/30 Ncm; thermo- and cyclic-loaded) measuring implant-abutment marginal misfit by SEM.
 
-(incomplete)
+Morse-taper connection produced the lowest misfit (pooled 1.25 vs 1.92 µm for external hex); misfit decreased as torque increased, reaching ~0.6 µm (0.61 straight, 0.67 angulated) at the manufacturer-recommended 30 Ncm, but the 20→30 Ncm gain was not statistically significant (p=0.10).
 
-(incomplete)
+The practical message is to tighten to the manufacturer-specified torque value — not to maximize torque, as over-torquing past yield risks preload loss and screw fracture while providing no measurable fit benefit.
 
 ## 세줄요약
 
-In-vitro 연구(임플란트 120개: 외측육각 60 + 11° Morse taper 60, 10/20/30 Ncm 체결, 열·기계 하중): 임플란트-어버트먼트 변연 부적합은 Morse taper에서 가장 낮고 체결 토크가 높을수록 감소하여 제조사 권장 30 Ncm에서 최소(≈0 µm)였으나 20 Ncm 대비 유의차는 없었음.
+In-vitro 연구(임플란트 120개: 외측육각 60개 vs 11° Morse taper 내측 원추형 60개, 어버트먼트 스크류 10/20/30 Ncm 체결 후 열·기계 하중, SEM으로 변연 부적합 측정).
 
-(incomplete)
+Morse taper 연결이 더 낮은 변연 부적합(전체 평균 1.25 vs 외측육각 1.92 µm); 체결 토크 상승에 따라 부적합 감소 — 제조사 권장값 30 Ncm에서 ~0.6 µm였으나 20→30 Ncm 구간 유의차 없음(p=0.10).
 
-(incomplete)
+제조사 지정 토크까지만 체결하면 충분 — 과조임(yield 초과)은 예압(preload) 손실·스크류 파절 위험 있고 적합도 개선 없음.
 
 ## 1. Document Information
 
@@ -43,7 +43,7 @@ In-vitro 연구(임플란트 120개: 외측육각 60 + 11° Morse taper 60, 10/2
 ## 2. Key Contributions
 
 - Isolates the effect of **abutment-screw insertion torque magnitude** (10/20/30 Ncm) on implant-abutment marginal misfit, holding implant system constant — limited prior data on this axis.
-- Confirms internal **Morse-taper** (11°) connection yields lower marginal misfit (≈0.6 µm) than external hexagon, across abutments and torques.
+- Confirms internal **Morse-taper** (11°) connection yields lower marginal misfit (pooled 1.25 vs 1.92 µm) than external hexagon, across abutments and torques.
 - Adds the angulated- vs straight-abutment comparison: straight fits better overall, but for the Morse taper connection abutment angulation did **not** significantly affect fit.
 - Shows misfit is inversely related to torque, with the floor reached by ~20–30 Ncm (no significant 20→30 gain) for this system.
 
@@ -58,10 +58,10 @@ In-vitro 연구(임플란트 120개: 외측육각 60 + 11° Morse taper 60, 10/2
 
 ## 4. Key Results and Benchmarks
 
-- All groups < 3 µm misfit. Morse-taper (IC) < external (EC), p=0.001; IC-SA lowest; IC SA and AA ≈ 0.6 µm.
+- All groups < 3 µm misfit. Morse-taper (IC) < external (EC), p=0.001; IC-SA lowest; IC SA and AA 0.61 and 0.67 µm at 30 Ncm.
 - Straight vs angulated overall: 1.3 vs 2.1 µm (p=0.004); for IC, no SA-vs-AA difference.
 - Torque (pooled): 30 Ncm best fit; significant 10 vs 20 (p=0.001) and 10 vs 30 (p=0.001); **20 vs 30 Ncm not significant (p=0.10)**.
-- Per-group: ECSA fit torque-insensitive; ICSA and ICAA improved significantly from 10→20 and 10→30 Ncm; lowest misfit at 30 Ncm (manufacturer-recommended) in all groups, ≈0 µm for Morse taper.
+- Per-group: ECSA fit torque-insensitive; ICSA and ICAA improved significantly from 10→20 and 10→30 Ncm; lowest misfit at 30 Ncm (manufacturer-recommended) in all groups, 0.61–0.67 µm for Morse taper.
 
 ## 5. Limitations and Future Work
 
