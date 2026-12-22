@@ -72,7 +72,8 @@ This split-mouth RCT conducted at a private orthodontic practice in Brazil enrol
 | Molar failure rate (14-17, 24-27, 34-37, 44-47) | Higher vs. premolars | Higher vs. premolars | — |
 
 - Overall failure rate: **18.75%** (150/800 attachments lost and rebonded)
-- Only notable trend: mandibular right first molar (tooth 46) SF=8 vs BF=4 failures (p=NS)
+- Only notable trend: mandibular right first molar (tooth 46) BF=8 vs SF=4 failures of 25 each in Table 1 (p=0.125) (the paper's Discussion states the reverse and calls it the second molar; the table is followed here because its totals match the survival summary, in which bulk-fill had more failures)
+- Pooled from Table 1 (own count, both materials): molars 124/400 failed (31%), premolars 27/400 (6.8%)
 
 ## Related Papers
 
