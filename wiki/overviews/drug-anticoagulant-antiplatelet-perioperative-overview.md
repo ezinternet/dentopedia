@@ -549,6 +549,12 @@ TXA 제형(양치액·분말·병용·거즈), 제제 간 head-to-head 비교, �
 
 ---
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[drug/systemic-disease/chen-2022-interpretation-hba1c-analytical-methodology-hematology]] [narrative-review] — narrative review of HbA1c interference: high-dose aspirin can distort some assays. It matters when a diabetic patient on aspirin is cleared for surgery on HbA1c alone.
+
 ## Related Papers
 
 ### 신규 통합 (2026-12-08) — 중단 결정의 단서·TXA 한계·형제 오버뷰 분업
