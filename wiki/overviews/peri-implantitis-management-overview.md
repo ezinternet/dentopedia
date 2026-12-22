@@ -179,6 +179,13 @@ Screw vs cement retention choice: clinically neutral on MBL — decide on retrie
 
 ---
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[implants/peri-implantitis/shetty-2023-platelet-concentrates-peri-implantitis-treatment-sr]] [sr] — systematic review of 4 studies (130 implants): only one compared platelet concentrate directly with open flap debridement, where the PRF membrane improved bleeding, probing depth and attachment at 6 months. The authors call the evidence preliminary; treat it as an adjunct, not an established step.
+- [[implants/surface/kniha-2026-zirconia-titanium-microbial-anterior-rct]] [rct] — split-mouth RCT (n=20, 12 months): zirconia implants showed higher supragingival microbial diversity and fewer red-complex species than titanium, while overall community composition did not differ. No clinical peri-implantitis outcome was measured.
+
 ## Related Pages
 
 - [[implants/peri-implantitis/reis-2025-peri-implant-disease-prevalence-world-workshop-criteria]] — prevalence SR+MA (20 studies, 2017 WW criteria only): mucositis 63%, peri-implantitis 25% patient-level; non-smoker PI 5.2% implant-level; supersedes Derks 2015 for prevalence estimates
