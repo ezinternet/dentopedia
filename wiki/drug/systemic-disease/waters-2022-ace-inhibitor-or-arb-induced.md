@@ -23,10 +23,6 @@ tags:
   - procedure/general-anesthesia
   - complication/refractory-hypotension
   - evidence/case-report
-relations:
-  - target: jevon-2020-management-anaphylaxis-dental-practice-update
-    type: related-management
-    note: Both cover hemodynamic emergencies in dental GA setting
 ---
 
 ## Three-line Summary
