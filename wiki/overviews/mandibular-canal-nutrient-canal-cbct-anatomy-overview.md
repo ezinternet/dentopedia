@@ -19,7 +19,7 @@ relations:
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - 하악 후방부 신경·혈관 해부 방사선 논문 10편을 두 축으로 종합: (A) 이분/삼분하악관 (Bifid/Trifid Mandibular Canal, BMC/TMC) 변이와 영상 검출력, (B) 영양관 (Nutrient Canal, NC) 유병률과 전신질환 연관 논쟁. 목적은 하악 후방 수술·임플란트·하치조신경전달마취 (Inferior Alveolar Nerve Block, IANB) 전 신경손상·출혈·마취실패 위험 예측.
+> - 하악 후방부 신경·혈관 해부 방사선 논문 10편(+2026-12 추가 3편)을 두 축으로 종합: (A) 이분/삼분하악관 (Bifid/Trifid Mandibular Canal, BMC/TMC) 변이와 영상 검출력, (B) 영양관 (Nutrient Canal, NC) 유병률과 전신질환 연관 논쟁. 목적은 하악 후방 수술·임플란트·하치조신경전달마취 (Inferior Alveolar Nerve Block, IANB) 전 신경손상·출혈·마취실패 위험 예측.
 > - **이분하악관 유병률의 앵커 수치**: 40편 CT/CBCT 비례 메타분석 (Aung 2023, SR+MA) — 환자 단위 20.7% (95% CI 15.9–26%), 반악 (hemi-mandible) 단위 14.3%. 즉 CT 촬영 환자 약 5명 중 1명이 BMC 보유. 단 이질성 극심 (I²≈99%) + 깔때기그림 비대칭(출판편향)으로 정밀도는 제한. [확인이나 이질성 큼]
 > - **양측성·성별·측방성**: BMC 양성자 중 22.8%가 양측 대칭; 남성·우측에서 유의하게 많음 (Aung 2023). 부속관 평균 길이 12.14 mm, 평균 직경 1.54 mm.
 > - **영상 modality가 유병률을 좌우**: 파노라마 방사선사진은 BMC를 거의 놓침 — MRI 연구 (Wamasing 2018) 에서 파노라마 검출 0건, CT조차 1건, 반면 MRI는 BMC 6.4%·NC 58.4–97.6% 검출. CBCT는 파노라마 대비 BMC 검출률 현저히 높음 (Kuribayashi 2010: CBCT 15.6%). **결론: 하악 술전 계획의 표준 영상은 파노라마가 아니라 CBCT** (Menditti 2025 서술리뷰도 동일 주장).
@@ -29,10 +29,11 @@ relations:
 > - 양성 근거: Kaur 2019 (n=600) — NC 유병률 당뇨 (DM) 93.5% / 고혈압 (HTN) 88.5% / 대조군 44.5%; Hasan 2022 (n=200) — DM 84%·HTN 66%·치주염 52% vs 대조 20% (모두 p<0.001); Kumar 2014 (n=2989) — HTN 55.2% vs 36.2% (p=0.001, ~2.17배).
 > - 상충 근거 (null): Abdar-Esfahani 2013 (증례-대조 n=64) — NC가 HTN 37.5% vs 정상 53.1%로 오히려 반대 방향, 유의성 없음 (p=0.209); NC는 고혈압이 아니라 **연령·치조골소실**과 상관 (Kumar도 골소실 22.1%→75.8%로 동조). **메시지: NC는 단독 진단 표지자가 아니라, 있으면 미진단 DM/HTN 의심을 높이는 보조 단서**. 대부분 교란보정 없는 단일기관 χ² 비교라 인과 미확립.
 > - **임상 결론**: ① 하악 후방 임플란트·발치·신경블록 전 CBCT로 BMC/TMC·후구치관을 능동 확인 (파노라마 신뢰 금물), ② 영양관 다수 관찰 시 전신질환 스크리닝 단서로 참고하되 진단 근거로 삼지 말 것, ③ BMC는 약 1/5 환자에서 존재하는 흔한 변이 — "정상" 가정이 곧 위험.
+> - **[2026-12-23 보강] 후구치관(Retromolar Canal, RMC)과 신경 손상 위험의 수치**: RMC는 CBCT 680건·1,340측 중 16.12%, 평균 직경 1.03 mm(Filo 2015) — Cuozzo 2024의 10.2%·1.44 mm와는 분류 기준이 다르다. 관의 존재보다 손상을 더 잘 예측하는 것은 **피질골 소실(OR 9.87)·아령형 관(OR 8.25)·설측 위치(OR 3.82)** 다(Thereza-Bussolaro 2026, 18편). 이 페이지의 '변이 확인'에 그 세 항목을 함께 읽는다.
 
 ## Three-line Summary
 
-Synthesis of 10 radiographic-anatomy papers on posterior-mandible neurovascular variants along two axes: bifid/trifid mandibular canal (BMC/TMC) variants + imaging detectability, and nutrient canal (NC) prevalence + its contested systemic-disease association.
+Synthesis of 10 radiographic-anatomy papers (plus 3 added 2026-12 on the retromolar canal and nerve-injury predictors) on posterior-mandible neurovascular variants along two axes: bifid/trifid mandibular canal (BMC/TMC) variants + imaging detectability, and nutrient canal (NC) prevalence + its contested systemic-disease association.
 
 BMC affects ~20.7% of CT-imaged patients (Aung 2023 SR+MA, 40 studies; 14.3% hemi-mandible level, male/right-side predominance) and is largely invisible on panoramic radiography (0 detected vs MRI/CBCT — Wamasing 2018, Kuribayashi 2010), making CBCT the standard for pre-surgical mandibular planning; the NC–systemic-disease link is unsettled — three studies report higher NC prevalence in DM/HTN (Kaur 2019, Hasan 2022, Kumar 2014) while one case-control finds no association (Abdar-Esfahani 2013), with NC tracking age and alveolar bone loss rather than hypertension per se.
 
@@ -78,6 +79,11 @@ Retrospective CT of 123 patients / 246 canals:
 - **53.6% of patients** had ≥1 BMC or TMC; site-level BMC **36.2%**, TMC **4.5%**.
 - Most common subtypes: forward canal (type III, 12.6%) and **retromolar canal (type I, 10.2%)**.
 - Retromolar canals were **significantly wider (1.44 ± 0.65 mm)** than other accessory canals — clinically relevant to hemorrhage/anesthesia in third-molar surgery, ramus grafting, and posterior implants. Assess it explicitly before posterior mandibular surgery.
+
+### Added 2026-12-23 — a second retromolar figure, and what actually predicts nerve injury
+
+- [[local-anesthesia/filo-2015-frequency-anatomy-retromolar-canal-implications]] (680 CBCT scans, 1,340 sides; abstract only): retromolar canal in **16.12% of sides**, mean diameter 1.03 mm, 15.1 mm from the second molar. Cuozzo 2024 reports 10.2% and 1.44 mm. The two use different samples and classifications, so quote a range (about 10–16% of sides) rather than either number alone. Filo adds the anaesthetic consequence: accessory fibres in the canal are an anatomical explanation for posterior block failure.
+- For third-molar surgery the variant is not the main risk signal. [[oral-surgery/nerve-injury/thereza-bussolaro-2026-cbct-ian-predictive-factors-sr-ma]] (18 CBCT studies): absent canal cortex OR 9.87, dumbbell-shaped canal OR 8.25, lingual canal position OR 3.82. The earlier lingual-position estimate, OR 4.96 with I²=65%, is [[oral-surgery/nerve-injury/li-2022-ian-position-nerve-injury-sr-ma]]. The decision protocol is in [[overviews/third-molar-ian-risk-protocol]].
 
 ### A unifying classification (Menditti 2025, narrative review)
 Synthesizing ~50 articles (1931–2023), Menditti proposes four categories of mandibular canal (MC) variant — **bifid MC, trifid MC, intramandibular accessory canals, dental canals** — and argues that extramandibular buccal/lingual "nutrient-function" canals (independent of the IAN; prevalence up to ~95% in some series) form a **distinct, non-connected category** requiring separate consideration. Its clinical thesis matches the imaging data above: **CBCT, not panoramic, is essential** for pre-surgical/implant planning to avoid hemorrhage, IANB failure, and nerve injury. Limitation: narrative (not systematic) review, lower-tier journal, no formal quality appraisal.
@@ -135,3 +141,7 @@ Case-control (n=64: 32 HTN vs 32 normotensive, Iran): NC incidence **37.5% in HT
 **Related overviews:**
 - [[overviews/cbct-diagnostic-performance-overview]] — CBCT diagnostic accuracy context
 - [[overviews/immediate-implant-anatomic-safety-overview]] — anatomic safety in implant placement
+**Added 2026-12-23 — retromolar canal and nerve-injury predictors:**
+- [[local-anesthesia/filo-2015-frequency-anatomy-retromolar-canal-implications]] — retromolar canal 16.12% of sides; block-failure anatomy
+- [[oral-surgery/nerve-injury/thereza-bussolaro-2026-cbct-ian-predictive-factors-sr-ma]] — cortex loss OR 9.87, dumbbell OR 8.25, lingual OR 3.82
+- [[oral-surgery/nerve-injury/li-2022-ian-position-nerve-injury-sr-ma]] — earlier lingual-position estimate OR 4.96
