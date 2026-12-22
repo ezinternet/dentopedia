@@ -20,11 +20,6 @@ tags:
   - RCT
   - dehiscence
   - collagen-membrane
-relations:
-  - type: supported-by
-    target: baggio-2025-ossix-plus-vs-biogide-rat-calvaria-gbr
-  - type: context-for
-    target: smidt-2019-ossix-volumax-lateral-ridge-augmentation
 ---
 
 ## Three-line Summary
