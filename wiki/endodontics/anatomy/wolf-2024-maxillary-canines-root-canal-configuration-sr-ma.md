@@ -26,7 +26,7 @@ First SR+MA dedicated to maxillary canine root canal configuration (22 PRISMA-co
 
 Up to ~25% of maxillary canines carry anatomical variations (Type II–VII), and males show significantly more Type III (OR 2.07, 95% CI 1.01–4.26) and Type V (OR 2.93, 95% CI 1.07–8.07) configurations than females.
 
-Because non-Type-I canals cannot be mechanically instrumented, adequate chemical irrigation and careful obturation are decisive, and sex and ethnic origin should be considered when anticipating anatomical variation.
+Because connecting and accessory canals cannot be prepared mechanically, adequate chemical irrigation and careful obturation are decisive, and sex and ethnic origin should be considered when anticipating anatomical variation.
 
 ## 세줄요약
 
@@ -34,7 +34,7 @@ Because non-Type-I canals cannot be mechanically instrumented, adequate chemical
 
 남성에서 Type III(OR 2.07, 95% CI 1.01–4.26)·Type V(OR 2.93, 95% CI 1.07–8.07)가 유의하게 많으며 CBCT가 가장 많이 활용된 연구 방법.
 
-비 Type I 근관은 기계적 성형이 불가능하므로 화학적 세정과 충전이 결정적이며, 변이 예측 시 성별·민족적 배경을 고려해야 한다.
+연결관·부근관은 기계적 성형이 불가능하므로 화학적 세정과 충전이 중요하며, 변이 예측 시 성별·민족적 배경을 고려해야 한다.
 
 ## Summary
 
