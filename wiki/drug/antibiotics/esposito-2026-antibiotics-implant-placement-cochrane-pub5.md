@@ -63,6 +63,6 @@ Cochrane SR+MA (pub5); databases searched Jan 2013–Nov 2025 (CENTRAL, MEDLINE,
 ## Related Papers
 
 - [[drug/antibiotics/esposito-2013-antibiotics-dental-implant-placement-cochrane]] — superseded (pub4, 2013; this pub5 replaces it)
-- [[drug/antibiotics/torof-2023-antibiotic-dental-implant-procedures-sr-ma]] — reinforces benefit; expands to bone augmentation context
+- [[drug/antibiotics/torof-2023-antibiotic-dental-implant-procedures-sr-ma]] — reinforces the failure reduction (RR 0.31), but its authors advise against routine use
 - [[drug/antibiotics/momand-2024-antibiotic-prophylaxis-early-implant-failure]] — contradicts; double-blind-only subgroup shows no benefit (RR 0.66)
 - [[drug/antibiotics/dubedout-2025-antibiotic-prophylaxis-early-complications]] — extends to post-extraction implant context
