@@ -8,11 +8,6 @@ source: synthesis
 category: overviews
 evidence_level: synthesis
 tags: [evidence-appraisal, critical-appraisal, checklist, rct, cohort, case-control, sr-ma, consort, strobe, prisma, amstar, grade, overview]
-relations:
-  - target: "overviews/study-design-primer-dental-research"
-    type: companion
-  - target: "overviews/evidence-appraisal-toolkit"
-    type: companion
 ---
 
 ## 한국어 핵심요약
