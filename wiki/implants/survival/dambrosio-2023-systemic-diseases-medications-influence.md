@@ -16,9 +16,6 @@ relations:
     target: implants/survival/aghaloo-2019-systemic-diseases-medications-implant-osseointegration-sr
   - type: reinforces
     target: overviews/systemic-disease-ckd-ssc-diabetes-osteoporosis-dental-overview
-  - type: counterpoint
-    target: drug/analgesics/chatzopoulos-2025-nsaid-early-dental-implant-failure-cohort
-    description: "This umbrella review found no clear/consistent evidence for NSAIDs on osseointegration (SRs through July 2022); the subsequent large retrospective cohort (Chatzopoulos 2025, 49,997 implants) found ibuprofen OR 2.29–2.87 — a divergence the overview attributes to unreported exposure duration in the cohort."
 ---
 
 ## Three-line Summary
@@ -72,3 +69,5 @@ PRISMA-compliant umbrella review using a PEO (Population–Exposure–Outcome) f
 - [[implants/vitamin-d/tallon-2024-vitamin-d-osseointegration-umbrella-review]] — a companion umbrella review focused specifically on vitamin D as an anabolic osseointegration modifier, a topic this review mentions only in passing.
 - [[overviews/systemic-disease-ckd-ssc-diabetes-osteoporosis-dental-overview]] — existing wiki overview synthesizing diabetes + osteoporosis implant-risk axes; this umbrella review reinforces and adds SSRI/PPI/cardiovascular/HIV/neurological axes not covered there.
 - [[overviews/early-implant-failure-risk-prevention-overview]] — overview on early implant failure risk factors broadly; this paper's SSRI/PPI/glucocorticoid findings are relevant additions to that risk-factor list.
+- [[drug/analgesics/chatzopoulos-2025-nsaid-early-dental-implant-failure-cohort]] — This umbrella review found no clear/consistent evidence for NSAIDs on osseointegration (SRs through July 2022); the subsequent large retrospective cohort (Chatzopoulos 2025, 49,997 implants) found ibuprofen OR 2.29–2.87 — a divergence the overview attributes to unreported exposure duration in the cohort.
+
