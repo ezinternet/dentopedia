@@ -26,7 +26,7 @@ relations:
 
 In-vitro study (n=120 implants: 60 external-hex vs 60 with 11° Morse-taper internal-conical connection; abutment screws torqued at 10/20/30 Ncm; thermo- and cyclic-loaded) measuring implant-abutment marginal misfit by SEM.
 
-Morse-taper connection produced the lowest misfit (~0.6 µm vs higher for external hex); misfit decreased as torque increased, reaching ≈0 µm at the manufacturer-recommended 30 Ncm, but the 20→30 Ncm gain was not statistically significant (p=0.10).
+Morse-taper connection produced the lowest misfit (pooled 1.25 vs 1.92 µm for external hex); misfit decreased as torque increased, reaching ~0.6 µm (0.61 straight, 0.67 angulated) at the manufacturer-recommended 30 Ncm, but the 20→30 Ncm gain was not statistically significant (p=0.10).
 
 The practical message is to tighten to the manufacturer-specified torque value — not to maximize torque, as over-torquing past yield risks preload loss and screw fracture while providing no measurable fit benefit.
 
@@ -34,20 +34,20 @@ The practical message is to tighten to the manufacturer-specified torque value �
 
 In-vitro 연구(임플란트 120개: 외측육각 60개 vs 11° Morse taper 내측 원추형 60개, 어버트먼트 스크류 10/20/30 Ncm 체결 후 열·기계 하중, SEM으로 변연 부적합 측정).
 
-Morse taper 연결이 최저 변연 부적합(~0.6 µm); 체결 토크 상승에 따라 부적합 감소 — 제조사 권장값 30 Ncm에서 ≈0 µm였으나 20→30 Ncm 구간 유의차 없음(p=0.10).
+Morse taper 연결이 더 낮은 변연 부적합(전체 평균 1.25 vs 외측육각 1.92 µm); 체결 토크 상승에 따라 부적합 감소 — 제조사 권장값 30 Ncm에서 ~0.6 µm였으나 20→30 Ncm 구간 유의차 없음(p=0.10).
 
 제조사 지정 토크까지만 체결하면 충분 — 과조임(yield 초과)은 예압(preload) 손실·스크류 파절 위험 있고 적합도 개선 없음.
 
 ## Summary
 
-This bench study isolated how **abutment-screw tightening (insertion) torque** affects the marginal fit of a screw-retained internal-conical (Morse-taper) joint versus an external-hexagon joint. Across 120 implants (Mozo-Grau, 11° Morse taper vs external hex; straight vs 15° angulated Ti-grade-V abutments) torqued at 10, 20 or 30 Ncm and then aged (1200 thermocycles + 250,000 chewing cycles, 200 N), all misfits stayed below 3 µm, but the Morse-taper connection consistently fit best (~0.6 µm) and **misfit decreased as torque increased**. The lowest misfit occurred at 30 Ncm — the manufacturer-recommended value for this system — yet there was **no statistically significant difference between 20 and 30 Ncm**, so the practical message is to reach the manufacturer-specified torque rather than to maximize it. The authors emphasize that under-torquing risks screw loosening, fracture and bacterial microleakage, while over-torquing past yield strength causes preload loss and screw fracture.
+This bench study isolated how **abutment-screw tightening (insertion) torque** affects the marginal fit of a screw-retained internal-conical (Morse-taper) joint versus an external-hexagon joint. Across 120 implants (Mozo-Grau, 11° Morse taper vs external hex; straight vs 15° angulated Ti-grade-V abutments) torqued at 10, 20 or 30 Ncm and then aged (1200 thermocycles + 250,000 chewing cycles, 200 N), all misfits stayed below 3 µm, but the Morse-taper connection fit best (pooled 1.25 vs 1.92 µm; ~0.6 µm at 30 Ncm) and **misfit decreased as torque increased**. The lowest misfit occurred at 30 Ncm — the manufacturer-recommended value for this system — yet there was **no statistically significant difference between 20 and 30 Ncm**, so the practical message is to reach the manufacturer-specified torque rather than to maximize it. The authors emphasize that under-torquing risks screw loosening, fracture and bacterial microleakage, while over-torquing past yield strength causes preload loss and screw fracture.
 
 > **Clinical caveat for "Astra-type" / Morse-taper systems.** This study used a Mozo-Grau system whose recommended abutment-screw torque is **30 Ncm**. That number is *system-specific* and must not be transferred to other conical-connection brands. For **Astra Tech** specifically, the wiki's clinical-practice guide [[prosthetic-materials/abutment-screw/kim-2019-astra-implant-dissection-solutions]] specifies a **standardized 35 Ncm** abutment-screw protocol (with two-stage seating: tighten, wait ~5 min, re-tighten to final torque, then re-verify at 3–6 month recalls). Internal-conical systems span roughly 20–35 Ncm depending on screw/alloy, so the value is always system- and abutment-specific. The transferable principle from this paper is: **tighten the abutment screw to the implant manufacturer's specified value with a calibrated torque wrench, re-tighten after a short delay, and do not exceed it** — higher-than-recommended torque buys little fit improvement (no significant 20→30 Ncm gain here) and risks preload loss/screw fracture. Confirm the exact figure against the specific Astra abutment/screw catalogue before use.
 
 ## Key Contributions
 
 - Directly quantifies **insertion-torque magnitude (10/20/30 Ncm)** as a determinant of implant-abutment marginal misfit, holding the implant system constant.
-- Shows the **internal Morse-taper (11°) connection fits tighter than external hexagon** (~0.6 vs higher µm) across abutments and torque levels.
+- Shows the **internal Morse-taper (11°) connection fits tighter than external hexagon** (pooled 1.25 vs 1.92 µm) across abutments and torque levels.
 - Demonstrates a **plateau**: misfit improves from 10→20 Ncm but not significantly from 20→30 Ncm — evidence against "torque higher for a better seal."
 - For the Morse-taper joint, **abutment angulation (15°) did not significantly worsen fit** (it did for external hex).
 
@@ -57,10 +57,10 @@ In-vitro, n=120 implants (Mozo-Grau). Factors: connection (external hex EC vs in
 
 ## Results
 
-- **Connection:** Morse-taper (IC) < external (EC), p=0.001, regardless of abutment/torque; IC-SA lowest; IC SA and AA ≈ 0.6 µm. All groups < 3 µm.
+- **Connection:** Morse-taper (IC) < external (EC), p=0.001, regardless of abutment/torque; IC-SA lowest; IC SA and AA 0.61 and 0.67 µm at 30 Ncm. All groups < 3 µm.
 - **Abutment:** straight < angulated overall, 1.3 vs 2.1 µm (p=0.004); for IC, no SA-vs-AA difference (taper masks angulation effect).
 - **Torque (pooled):** 30 Ncm best fit; significant 10 vs 20 (p=0.001) and 10 vs 30 (p=0.001); **20 vs 30 Ncm NOT significant (p=0.10)**.
-- **Per group:** external-hex straight (ECSA) torque-insensitive; both Morse-taper groups (ICSA, ICAA) improved from 10→20 and 10→30 Ncm; lowest misfit at 30 Ncm (≈0 µm for Morse taper).
+- **Per group:** external-hex straight (ECSA) torque-insensitive; both Morse-taper groups (ICSA, ICAA) improved from 10→20 and 10→30 Ncm; lowest misfit at 30 Ncm (0.61–0.67 µm for Morse taper).
 - **Trade-off (from discussion):** under-torque → screw loosening, fracture, microleakage; over-torque past yield → preload loss, screw fracture.
 
 ## Related Papers
