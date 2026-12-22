@@ -32,7 +32,7 @@ relations:
 > - **CCLAD·STA 장치 편익 재조정**: 가장 엄격한 5군 RCT(Küçükkurt 2026, n=200)에서 5개 시스템 간 주사 통증강도 유의차 없음(p=0.380). 장치의 실질 이득은 "덜 아프다"가 아니라 "덜 무섭다(공포 감소)·보충마취 필요율 감소·소아 협조도 개선"에 있다.
 > - **신경학적 합병증**(본 페이지 신규 종합): 복시·안검하수·일과성 실명(중경막동맥→안동맥 우발 혈관내 확산), 4% articaine IANB의 감각이상(Paresthesia) 위험 7.3배(vs 2% lidocaine, Garisto 등), 안면신경마비(Bell's Palsy)가 IANB 후 가장 흔한 신경학적 합병증(Ghafoor 2023 서술적 리뷰). → 실제 발생률 추정은 불가; 기전·인식 수준으로 활용.
 > - **아티카인 vs 리도케인 성공률 동등** (Gong 2026 최대 규모 메타분석 (Meta-Analysis, MA), 36 RCT, 3,088례): 침윤·신경차단 두 술식 모두 성공률 유의차 없음 (RR 1.03 침윤; RR 1.06 신경차단); 아티카인 이점은 발현 빠름 (침윤 −1.34분)·지속 김 (신경차단 +53.63분, High 근거)에 국한 — "아티카인 = 더 높은 성공"이라는 임상 오해를 대규모 MA로 교정. 리도케인이 저렴하고 성공률 동등 → 비용 대비 기본값.
-> - **SIP 변형 프로토콜 정량화** (Li 2025 SR+MA, 16 RCT; Panya 2025 RCT n=62): 표준 하치조신경전달마취 (Inferior Alveolar Nerve Block, IANB) 대비 변형 프로토콜 OR 3.34 (95% CI: 2.49–4.48; I²=0%; 고질 근거); 약제별 — 4% 아티카인 OR 4.18 vs 2% 리도케인 OR 3.94 (CI 겹침; 약제 간 차이 없음); 건강 성인 IANB 기준선 성공률 78.6% (Panya 2025 실측) → SIP 실패율이 우연이 아닌 체계적 한계임을 수치로 확인.
+> - **SIP 변형 프로토콜 정량화** (Li 2025 SR+MA, 16 RCT; Panya 2025 RCT n=62): 표준 하치조신경전달마취 (Inferior Alveolar Nerve Block, IANB) 대비 변형 프로토콜 OR 3.34 (95% CI: 2.49–4.48; I²=0%; 고질 근거); 약제별 — 4% 아티카인 OR 4.18 vs 2% 리도케인 OR 3.94 (CI 겹침; 약제 간 차이 없음); 건강 성인 IANB 성공률 78.6% (Panya 2025)는 배정 후 마취 실패·지연 18명을 제외한 값이라 상한 추정치로만 볼 것.
 > - **임신·특수 환자**: 표준 2% lidocaine + 1:200,000 에피네프린(Epinephrine). 확진된 amide 알레르기는 드물며 diphenhydramine 기반 대체 가능. 진성 amide 알레르기 감별에서 보조제(방부제) 과민이 실제 원인인 경우 많음(Bina 2018).
 > - **한국 현황**: 2023년 기준 한국에는 치과 국소마취 임상진료지침이 공식적으로 부재 — 동일 JKDA 호에서 진정 가이드라인은 있으나 마취 가이드라인은 없음이 지적됨(Hwang 2023 position paper).
 > - **근거 한계**: 대부분 소규모 단일기관 RCT(n=28–200), hot tooth에 특화된 결과가 일반 처치에 적용 안 됨, 표면마취 3군 비교는 underpowered, 신경 합병증 발생률은 미정량.
@@ -107,7 +107,7 @@ Three new surveillance papers establish a clean empirical answer to the "which a
 
 ### Does articaine achieve higher success rates? No.
 
-**Gong 2026** ([[gong-2026-articaine-lidocaine-dental-anesthesia-meta-analysis]]) — the largest available MA (36 RCTs, 3,088 cases, PROSPERO-registered):
+**Gong 2026** ([[gong-2026-articaine-lidocaine-dental-anesthesia-meta-analysis]]) — the largest MA held in this wiki (36 RCTs, 3,088 cases, PROSPERO-registered):
 
 | Technique | Articaine vs Lidocaine — Success (RR) | P | GRADE |
 |---|---|---|---|
@@ -122,15 +122,15 @@ What articaine **does** provide: faster onset (infiltration −1.34 min; nerve b
 
 **Paresthesia note**: some pharmacovigilance datasets report 7.3× paresthesia risk with 4% articaine IANB vs 2% lidocaine. The RCTs in Gong 2026 are not powered for this rare adverse event — the risk signal stands even as success rate equality is confirmed.
 
-### What is the healthy-adult IANB baseline? 78.6%.
+### What is the healthy-adult IANB success rate? At most ~79% in Panya 2025 (inflated estimate).
 
 **Panya 2025** ([[panya-2025-lidocaine-mepivacaine-ianb-comparison-rct]]) — double-blind RCT (n=62, Chulalongkorn University):
 - 2% lidocaine 1:100,000 epi IANB: **78.6%** success within 10 min (22/28; 95% CI: 60.5–89.8%)
 - 2% mepivacaine 1:100,000 epi IANB: 91.2% (31/34) — NS difference (p=0.161)
 - Onset (5.17 vs 5.52 min) and duration (214 vs 234 min) also NS
-- **Bottom line**: mepivacaine's presumed superiority is not supported in controlled conditions; lidocaine is cost-effective default
+- **Bottom line**: no significant difference, but the trial is underpowered (62 analyzed of 250 planned), so neither equivalence nor lack of a mepivacaine advantage is shown
 
-**Why 78.6% matters**: it anchors the SIP failure rates below to a floor. In healthy adults, conventional IANB already fails ~1 in 5. In SIP, failure rates reach 12–65%.
+**How to read 78.6%**: 18 participants were excluded after allocation for failed or delayed anesthesia, so the true healthy-adult success rate in this sample was lower. Conventional IANB therefore fails in at least ~1 in 5 healthy adults here; in SIP, reported failure rates range 12–65%.
 
 ### How much do modified protocols help in SIP?
 
@@ -274,4 +274,4 @@ This gap means Korean practitioners must integrate:
 | Maxillary anatomy vs clinical trials synthesis | [[overviews/maxillary-anesthesia-innervation-variants-overview]] |
 | Articaine vs lidocaine: success rates NS (infiltration RR 1.03; nerve block RR 1.06); onset/duration advantage for articaine | [[local-anesthesia/gong-2026-articaine-lidocaine-dental-anesthesia-meta-analysis]] |
 | SIP modified protocols OR 3.34 vs conventional IANB; articaine (OR 4.18) vs lidocaine (OR 3.94) — overlapping CIs | [[local-anesthesia/li-2025-anesthesia-protocols-symptomatic-irreversible-pulpitis-meta-analysis]] |
-| Healthy adult IANB baseline: lidocaine 78.6%, mepivacaine 91.2% — NS; mepivacaine superiority unconfirmed | [[local-anesthesia/panya-2025-lidocaine-mepivacaine-ianb-comparison-rct]] |
+| Healthy adult IANB (failed/delayed blocks excluded post-allocation): lidocaine 78.6%, mepivacaine 91.2% — NS, underpowered | [[local-anesthesia/panya-2025-lidocaine-mepivacaine-ianb-comparison-rct]] |
