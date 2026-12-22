@@ -1,4 +1,4 @@
-# Parse Gap Flag Audit — 2026-12-22
+# Parse Gap Flag Audit — 2026-12-23
 
 - total sources: 4564
 - pending flags (WARN ≥30d): 0
