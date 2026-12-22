@@ -18,20 +18,18 @@ text_filename: rashed-2022-sealant-vs-fluoride-varnish-caries-prevention-sr-ma.t
 Sealant 감시 인제스트 — 치면열구전색 (Pit-and-Fissure Sealant, PFS) vs 불소바니시 (Fluoride Varnish, FV) 직접비교 SR+MA 근거. 동일한 head-to-head RCT 질문을 다룬 [[caries/chestnutt-2017-fissure-seal-fluoride-varnish-trial]]를 재확인·집계하고(둘 다 "2년 시점 유의차 없음"), 비용·시술 용이성 논거에서 [[caries/kumar-2026-fluoride-varnish-caries-prevention-cost-effectiveness-sr-ma]]와 짝을 이룬다.
 
 ## Three-line Summary
+SR+MA of 4 RCTs (1,249 schoolchildren aged 6–12, all 24-month follow-up, PROSPERO CRD42022146807) comparing resin pit-and-fissure sealant (PFS) vs fluoride varnish (FV) for preventing caries in first permanent molars.
 
-SR+MA (4 RCTs, 1249 children, all 24-month follow-up): pit-and-fissure resin sealant and fluoride varnish show **no significant difference** in caries prevention of first permanent molars (caries-increment RR 0.65, 95% CI 0.31-1.35, p=0.26, I²=89%;
+No statistically significant difference in caries incidence (RR 0.65, 95% CI 0.31–1.35, p=0.26, I²=89%) or DMFS increment (MD 0.09, 95% CI −0.03 to 0.21) between PFS and FV at 24 months.
 
-DMFS MD 0.09, 95% CI -0.03 to 0.21), so FV is favored as cheaper/easier.
-
-(incomplete)
+With no significant difference shown (wide CI, I²=89%, so equivalence is not proven), the authors favor FV over PFS for school-based programmes on grounds of lower cost and easier application; long-term (>2 yr) comparative data are still absent.
 
 ## 세줄요약
+SR+MA (RCT 4편, 6–12세 학령기 아동 1,249명, 전부 24개월 추적, PROSPERO 등록): 제1대구치 우식예방에서 레진 치면열구전색 vs 불소바니시 비교.
 
-SR+MA (RCT 4편, 어린이 1249명, 모두 24개월 추적): 제1대구치 우식예방에서 치면열구전색(레진계)과 불소바니시는 **유의한 차이 없음**(우식증가 RR 0.65, 95% CI 0.31-1.35, p=0.26, I²=89%;
+24개월 우식발생 RR 0.65 (95% CI 0.31–1.35, p=0.26, I²=89%) — 유의차 없음; DMFS 증가량 MD 0.09 (−0.03~0.21) — 유의차 없음.
 
-DMFS MD 0.09, 95% CI -0.03~0.21) → 더 싸고 시술이 쉬운 불소바니시를 권장.
-
-(incomplete)
+유의차가 없으나(넓은 CI, I²=89% — 동등성 입증은 아님) 저자들은 학교 기반 프로그램에서 더 저렴하고 시술 쉬운 불소바니시 권장; 2년 초과 장기 비교 자료는 아직 없다.
 
 ## 1. Document Information
 
