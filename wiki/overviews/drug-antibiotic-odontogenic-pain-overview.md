@@ -195,6 +195,13 @@ aPDT (antimicrobial photodynamic therapy) is a promising adjunct with no resista
 
 ---
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[oral-surgery/frid-2025-diagnostic-accuracy-and-clinical-impact]] [prospective] — prospective cohort (90 children analysed): point-of-care ultrasound by briefly trained residents separated abscess from cellulitis with 72.97% sensitivity and 73.58% specificity. Useful support for the drain-or-prescribe decision, not a replacement for clinical judgement.
+- [[oral-surgery/long-2021-diagnosis-and-management-of-cellulitis]] [narrative-review, abstract-only] — emergency-medicine review: antibiotics treat cellulitis, incision and drainage treat abscess, with adjunctive antibiotics optional. The same split applies to odontogenic infection.
+
 ## 7. Real-World Prescribing Gap — Post-RCT Antibiotics (Law 2026)
 
 [확인] Law 2026 prospective PBRN (PREDICT project); 153 US dentists; 1,723 patients; non-surgical RCT:
