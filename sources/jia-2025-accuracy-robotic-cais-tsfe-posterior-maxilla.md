@@ -20,17 +20,17 @@ Posterior maxilla implant placement direction is constrained above by the Schnei
 
 Retrospective case series (n=40 patients/40 implants, posterior maxilla, 80% delayed placement, RBH 4–9 mm) evaluating robotic computer-assisted implant surgery (r-CAIS, Remebot) combined with manual transcrestal sinus floor elevation (TSFE) using Summers osteotomes at a single Chinese university center.
 
-Angular deviation was 1.25° ± 0.61°, global coronal/apical deviations 0.50/0.54 mm; Schneiderian membrane perforation rate was 2.5% (1/40), substantially lower than the 7.2% reported for osteotome-only TSFE; only timing (early vs delayed) significantly affected positional deviations in LMM.
+Angular deviation was 1.25° ± 0.61°, global coronal/apical deviations 0.50/0.54 mm; Schneiderian membrane perforation rate was 2.5% (1/40), numerically below the 7.2% reported elsewhere for osteotome TSFE (cross-study, no control group); only timing (early vs delayed) significantly affected positional deviations in LMM.
 
-r-CAIS with a 1-mm sinus floor safety margin maintained high directional accuracy in the posterior maxilla; angular deviation under 2° with no other adverse events supports robotic guidance as a safe approach for the anatomically constrained posterior maxillary implant site.
+r-CAIS with a 1-mm sinus floor safety margin maintained high directional accuracy in the posterior maxilla; mean angular deviation 1.25° (maximum 2.83°) with no other adverse events suggests robotic guidance is feasible for the anatomically constrained posterior maxillary implant site.
 
 ## 세줄요약
 
 후향적 케이스시리즈(n=40, 후방 상악, 80% 지연식립, 잔존 치조골 높이 (Residual Bone Height, RBH) 4–9 mm): 로봇 컴퓨터지원 임플란트 수술 (Robotic Computer-Assisted Implant Surgery, r-CAIS, Remebot)과 Summers 오스테오톰 방식의 치조정접근 상악동 거상 (Transcrestal Sinus Floor Elevation, TSFE)을 병용.
 
-각도 편차 1.25°±0.61°, 전반적 관상/첨단 편차 0.50/0.54 mm; 슈나이데리안 막 천공률 2.5%(1/40) — 오스테오톰 단독 TSFE 7.2% 대비 현저히 낮음; 선형혼합모델(LMM)에서 식립 타이밍(조기 vs 지연)만 편차에 유의한 영향.
+각도 편차 1.25°±0.61°, 전반적 관상/첨단 편차 0.50/0.54 mm; 슈나이데리안 막 천공률 2.5%(1/40) — 타 연구의 오스테오톰 TSFE 7.2%보다 수치상 낮음(대조군 없는 연구 간 비교); 선형혼합모델(LMM)에서 식립 타이밍(조기 vs 지연)만 편차에 유의한 영향.
 
-상악동 저부 1-mm 안전 마진 + r-CAIS 조합은 해부학적으로 제한된 후방 상악에서 각도 정확도(≤2°)와 막 안전성을 동시에 달성함.
+상악동 저부 1-mm 안전 마진 + r-CAIS 조합은 해부학적으로 제한된 후방 상악에서 평균 각도 편차 1.25°(최대 2.83°)를 보였으나, 천공 1/40은 대조군이 없어 막 안전성 개선을 입증하지 못함.
 
 ## Document Information
 
@@ -43,7 +43,7 @@ r-CAIS with a 1-mm sinus floor safety margin maintained high directional accurac
 
 - First r-CAIS clinical series (n=40) specifically for TSFE + delayed posterior maxillary implants
 - Angular deviation 1.25° — the most precise reported for r-CAIS + TSFE; compares favorably to d-CAIS (Wu et al.)
-- Sinus membrane perforation 2.5% vs 7.2% (Stacchi meta-analysis, osteotome only) — robotic precision as safety mechanism
+- Sinus membrane perforation 2.5% vs 7.2% (Stacchi meta-analysis, osteotome only) — cross-study comparison only; the study had no control group
 - 1-mm sinus floor safety margin during robotic osteotomy = operationalized safe direction protocol
 - LMM: timing (early vs delayed) the only significant deviation predictor; bone quality, implant size, registration method: NS
 
@@ -84,7 +84,7 @@ r-CAIS with a 1-mm sinus floor safety margin maintained high directional accurac
 ## Limitations
 
 - Single-center case series, no control group; direct comparison (r-CAIS vs freehand/d-CAIS/s-CAIS) not possible
-- n=40 limits statistical power; LMM timing result may be sample-size artifact
+- n=40 limits statistical power; LMM timing result may be sample-size artifact, and the subgroup analysis found no timing difference
 - Bone quality assessed by HU on CBCT (Misch classification) — inaccuracy acknowledged
 - Follow-up 6 months only; no long-term implant survival or peri-implant outcome data
 - Robotic arm restricted to osteotomy and placement only; TSFE performed freehand
