@@ -11,6 +11,8 @@ source_wiki:
   - wiki/implants/survival/fan-2024-smoking-early-implant-failure-sr-ma.md
   - wiki/implants/survival/naseri-2020-smoking-levels-implant-failure-sr-ma.md
   - wiki/implants/survival/caggiano-2022-smoking-cessation-periodontal-peri-implant-sr.md
+  - wiki/implants/survival/wahlberg-2025-multicenter-early-implant-failures-part-2-patient.md
+  - wiki/implants/survival/yari-2023-risk-factors-early-implant-failure.md
   - wiki/implants/peri-implantitis/reis-2023-the-influence-of-smoking-on.md
   - wiki/implants/peri-implantitis/chih-2023-the-impact-of-smoking-on.md
   - wiki/implants/peri-implantitis/guney-2024-the-impact-of-electronic-cigarettes.md
@@ -25,8 +27,9 @@ source_wiki:
   - wiki/periodontics/gould-2026-vaping-perio-peri-implant-treatment-sr.md
 tags: [smoking, tobacco, e-cigarette, vaping, ETS, implant, peri-implantitis, periodontitis, extraction, dry-socket, counseling]
 agenda: agenda/2026-11-19_smoking-tobacco-risk-counselor.md
-updated: 2026-12-01
+updated: 2026-12-23
 notes: |
+  updated 2026-12-23: 용량-반응(Naseri 2020)·코티닌(Ye 2026) 수치를 원문대로 정정, 보유하지 않은 논문(Abtahi 2026, Majid 2025)을 빼고 Wåhlberg 2025·Yari 2023으로 교체.
   updated 2026-12-01: 오버뷰 2026-11-21/22 신규 편입 — Vámos 2024(Bayesian network MA, CS +1.34mm·WP +1.58mm·ST +2.53mm·EC +0.52mm NS), Bangiev 2025(SR+MA, CS +2.16mm·WP +1.90mm·EC +0.83mm), Yahya 2026(흡연자 타액 완충능↓ p=0.002, 혀 피막↑ p=0.008), Gould 2026(SR: EC 치료 결과 CS 수준). 제품별 MBL 비교 표 행 추가, EC 상담 문구 Gould 2026 보강, BOP↓ ≠ 건강 주의 추가. 출처 23→27편.
 ---
 -->
@@ -85,7 +88,7 @@ notes: |
   var HK='_cr_h_2026_11_19_smoking_tobacco_risk_counselo';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261201-v1';
+  const PAGE_VERSION='20261223-v1';
   var VK='_cr_v_2026_11_19_smoking_tobacco_risk_counselo';
   try{
     var sv=localStorage.getItem(VK);
@@ -161,7 +164,7 @@ notes: |
       </div>
 
       <div class="note" id="caveats">
-        <b>해석 주의</b>: 조기 실패 근거는 불일치(Fan 2024 등 위험 증가 vs Abtahi 2026 대규모 레지스트리 HR 1.04, NS). Reis 2023 임플란트 단위 RR 2.04의 95% CI는 초록 보고상 내부 불일치 가능성이 있어 원문 확인 필요(abstract-only). Guney 2024·Asmael 2018·Taberner-Vallverdú 2017·Chih 2023·Reis 2023은 abstract-only 근거로 포함됨.
+        <b>해석 주의</b>: 조기 실패 근거는 완전히 일치하지 않음(Fan 2024 등 위험 증가 vs Wåhlberg 2025 보정 후 OR 1.61, 유의하지 않음). Reis 2023 임플란트 단위 RR 2.04의 95% CI는 초록 보고상 내부 불일치 가능성이 있어 원문 확인 필요(abstract-only). Naseri 2020·Guney 2024·Asmael 2018·Taberner-Vallverdú 2017·Chih 2023·Reis 2023은 abstract-only 근거로 포함됨.
       </div>
     </section>
 
@@ -172,12 +175,12 @@ notes: |
         <tr><th>영역</th><th>근거</th><th>요지</th></tr>
         <tr><td>임플란트 생존/골소실</td><td><span class="tag t-hi">수렴</span></td><td>Calciolari 2026: 생존 OR 0.40(임플란트)/0.43(환자), CBL +0.64mm. Mustapha 2022·Fan 2024와 방향 일치.</td></tr>
         <tr><td>임플란트주위염 발생</td><td><span class="tag t-md">중등도</span></td><td>Reis 2023(abstract-only): 환자 RR 2.79, 임플란트 RR 2.04(CI 주의), GRADE 중등도.</td></tr>
-        <tr><td>조기 실패</td><td><span class="tag t-unc">불일치</span></td><td>Fan 2024 OR 2.59 등 지지 vs Abtahi 2026 HR 1.04(95% CI 0.89–1.22, NS). 단정 금지.</td></tr>
-        <tr><td>용량-반응</td><td><span class="tag t-md">SR+MA</span></td><td>Naseri 2020: &lt;10개비 RR 1.53, ≥20개비 RR 2.02 (vs 비흡연).</td></tr>
+        <tr><td>조기 실패</td><td><span class="tag t-unc">불일치</span></td><td>Fan 2024 OR 2.59, Yari 2023 OR 1.84 등 지지 vs Wåhlberg 2025 OR 1.61(95% CI 0.88–2.94, NS). 조기 합병증은 OR 2.30으로 유의.</td></tr>
+        <tr><td>용량-반응</td><td><span class="tag t-md">SR+MA</span></td><td>Naseri 2020(abstract-only): 20개비/일 초과에서 RR 2.45(임플란트)·4.0(환자), vs 비흡연. 그보다 적은 양의 수치는 없음.</td></tr>
         <tr><td>금연 효과</td><td><span class="tag t-ok">전향 근거</span></td><td>Caggiano 2022: 금연 시 실패율/MBL이 비흡연자 수준에 근접.</td></tr>
         <tr><td>상악동 막 천공</td><td><span class="tag t-md">SR+MA</span></td><td>Wang 2023: OR 1.58 (95% CI 1.10–2.25).</td></tr>
         <tr><td>발치/건성발치와</td><td><span class="tag t-unc">뉘앙스</span></td><td>Taberner-Vallverdú 2017: 흡연 합의된 유의 위험인자 아님(포함 연구 기준), CHX/PRP 유익 가능. Asmael 2018: 흡연자 PRF 연조직 치유 개선, AO/통증/상피화 NS.</td></tr>
-        <tr><td>간접흡연(ETS)</td><td><span class="tag t-md">SR+MA</span></td><td>Ye 2026: 비흡연자 치주염 OR 1.47 (코티닌 OR 2.05).</td></tr>
+        <tr><td>간접흡연(ETS)</td><td><span class="tag t-md">SR+MA</span></td><td>Ye 2026: 비흡연자 치주염 OR 1.47 (코티닌 측정 연구 OR 1.85, 자가보고 1.19).</td></tr>
         <tr><td>전자담배/베이핑</td><td><span class="tag t-unc">낮은 확실성</span></td><td>Guney 2024: PD·골소실·IL-1β↑, BOP↓ 신호(이질성↑, GRADE 낮음). "안전한 대안" 근거 없음.</td></tr>
         <tr><td>제품별 MBL 비교</td><td><span class="tag t-md">Network MA</span></td><td>Vámos 2024(Bayesian, 39연구): CS +1.34mm, WP +1.58mm, ST +2.53mm(최고), EC +0.52mm(NS). Bangiev 2025(SR+MA): CS +2.16mm, WP +1.90mm, EC +0.83mm(유의). ⚠ BOP↓는 흡연(니코틴 혈관수축) 허위신호 — BOP↓ ≠ 건강.</td></tr>
         <tr><td>EC 치료 결과</td><td><span class="tag t-unc">SR</span></td><td>Gould 2026(SR): EC 사용자의 치주·임플란트주위 치료 결과가 궐련 흡연자와 유사 수준으로 불량. "안전한 대안"으로 상담 불가.</td></tr>
@@ -213,11 +216,11 @@ notes: |
     const wantQuit = $('c_quit').checked, wantDose=$('c_dose').checked, wantETS=$('c_ets').checked, wantAlt=$('c_alt').checked;
 
     // exposure summary
-    if(s==='light'){ addPill('현재 흡연 <10/일','p-mod'); addPoint('용량-반응: <10개비/일도 임플란트 실패 상대위험(RR) <b>1.53</b> (95% CI 1.14–2.04, Naseri 2020). “소량 흡연”도 위험 중립이 아닙니다.'); }
-    else if(s==='heavy'){ addPill('현재 흡연 ≥10/일','p-high'); addPoint('용량-반응: ≥20개비/일 실패 RR <b>2.02</b> (95% CI 1.63–2.51, Naseri 2020). 다량 흡연은 생존/골소실·임플란트주위염 위험을 더 높입니다.'); }
+    if(s==='light'){ addPill('현재 흡연 <10/일','p-mod'); addPoint('용량-반응: 임플란트 실패 위험은 하루 개비 수가 늘수록 커집니다(Naseri 2020). 이 구간의 수치는 보유 근거에 없으므로 배수로 말하지 말고, “소량이라 안전하다”고도 하지 마세요.'); }
+    else if(s==='heavy'){ addPill('현재 흡연 ≥10/일','p-high'); addPoint('용량-반응: 20개비/일 초과에서 실패 RR 임플란트 단위 <b>2.45</b> (95% CI 1.42–4.22), 환자 단위 <b>4.0</b> (2.72–5.89) (Naseri 2020, abstract-only). 다량 흡연은 생존/골소실·임플란트주위염 위험을 더 높입니다.'); }
     else if(s==='former'){ addPill('과거 흡연·현재 금연','p-low'); addPoint('금연 효과: 전향 근거에서 금연자의 실패율·변연골 소실(MBL)이 비흡연자 수준에 근접(Caggiano 2022). 금연 유지가 중요합니다.'); }
-    else if(s==='ets'){ addPill('간접흡연(ETS) 노출','p-mod'); addPoint('비흡연자도 환경담배연기(ETS) 노출 시 치주염 위험 증가: OR <b>1.47</b> (95% CI 1.22–1.76), 코티닌 객관평가 OR 2.05 (Ye 2026).'); }
-    else if(s==='ecig'){ addPill('전자담배/베이핑','p-unc'); addPoint('전자담배는 임플란트주위 임상/면역 지표에서 불리 신호(PD·골소실·IL-1β 증가, BOP 감소 보고, Guney 2024, abstract-only·이질성 높음·GRADE 낮음)가 있으나, “안전한 대안”으로 단정할 근거는 없습니다(Calciolari 2026 메타분석 불가, La Rosa 2026·Majid 2025).'); addPoint('⚠ <b>Gould 2026 SR</b>: 전자담배 사용자의 치주·임플란트주위 치료 결과가 궐련 흡연자 수준으로 불량 — 대안 담배 전환을 “더 안전하다”고 상담하지 마세요.'); addPoint('⚠ <b>BOP 역설</b>: 흡연·전자담배의 니코틴은 혈관수축을 유발해 BOP를 감소시킵니다. BOP↓는 건강 신호가 아닌 허위음성일 수 있습니다 — BOP↓ ≠ 건강. 탐침깊이·MBL·방사선 사진으로 종합 판단하세요.'); }
+    else if(s==='ets'){ addPill('간접흡연(ETS) 노출','p-mod'); addPoint('비흡연자도 환경담배연기(ETS) 노출 시 치주염 위험 증가: OR <b>1.47</b> (95% CI 1.22–1.76), 코티닌 측정 연구 OR 1.85 (Ye 2026).'); }
+    else if(s==='ecig'){ addPill('전자담배/베이핑','p-unc'); addPoint('전자담배는 임플란트주위 임상/면역 지표에서 불리 신호(PD·골소실·IL-1β 증가, BOP 감소 보고, Guney 2024, abstract-only·이질성 높음·GRADE 낮음)가 있으나, “안전한 대안”으로 단정할 근거는 없습니다(Calciolari 2026 메타분석 불가, La Rosa 2026).'); addPoint('⚠ <b>Gould 2026 SR</b>: 전자담배 사용자의 치주·임플란트주위 치료 결과가 궐련 흡연자 수준으로 불량 — 대안 담배 전환을 “더 안전하다”고 상담하지 마세요.'); addPoint('⚠ <b>BOP 역설</b>: 흡연·전자담배의 니코틴은 혈관수축을 유발해 BOP를 감소시킵니다. BOP↓는 건강 신호가 아닌 허위음성일 수 있습니다 — BOP↓ ≠ 건강. 탐침깊이·MBL·방사선 사진으로 종합 판단하세요.'); }
     else if(s==='smokeless'){ addPill('무연담배','p-unc'); addPoint('무연담배/전자담배 등 대체 니코틴 제품의 임플란트 생존·골소실에 대한 결론적 근거는 부족합니다(Calciolari 2026: 연구 소수·이질적). “안전한 대안”으로 권고할 수 없습니다.'); }
     else if(s==='never'){ addPill('비흡연','p-low'); addPoint('본인 흡연이 없더라도 가정·직장 간접흡연(ETS) 노출 여부를 문진하세요(Ye 2026: 비흡연자 치주염 OR 1.47).'); }
     else { addPill('노출 평가 필요','p-info'); addPoint('궐련, 전자담배/베이핑, 무연담배, 간접흡연(ETS) 노출을 구체적으로 문진하세요.'); }
@@ -227,7 +230,7 @@ notes: |
       addPill('임플란트 맥락','p-info');
       addPoint('생존/골소실: 흡연은 임플란트 실패·변연골 소실 증가와 연관(Calciolari 2026: 생존 OR 0.40 임플란트/0.43 환자, CBL +0.64mm; Mustapha 2022·Fan 2024와 방향 일치).');
       addPoint('임플란트주위염 발생: Reis 2023 SR+MA(abstract-only)에서 환자 단위 RR <b>2.79</b> (95% CI 1.42–5.50), 임플란트 단위 RR 2.04(초록 보고 CI 내부 불일치 가능성으로 원문 확인 필요).');
-      addPoint('조기 실패(골유착 전): 근거 불일치 — 다수 SR/MA는 위험 증가를 지지(Fan 2024 OR 2.59 등)하나, 대규모 레지스트리 Abtahi 2026은 HR <b>1.04</b> (95% CI 0.89–1.22, NS). 단정 대신 불일치를 설명하세요.');
+      addPoint('조기 실패(골유착 전): 메타분석과 다수 코호트는 위험 증가를 지지(Fan 2024 OR 2.59, Yari 2023 OR 1.84)하나, 스웨덴 다기관 Wåhlberg 2025는 보정 후 OR <b>1.61</b> (95% CI 0.88–2.94)로 유의하지 않았습니다. 조기 합병증은 OR 2.30으로 유의했습니다.');
       addPoint('기전/미생물: 중성구·MMP·창상치유 장애(Apatzidou 2022)와 임플란트주위 dysbiosis 신호(Chih 2023, abstract-only).');
     }
     if(ctx==='sinus'){
