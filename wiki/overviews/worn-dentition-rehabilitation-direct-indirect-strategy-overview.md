@@ -12,16 +12,6 @@ pdf_filename: N/A
 source_collection: synthesis
 tags: [tooth-wear, worn-dentition, direct-composite, indirect-ceramic, minimally-invasive, dahl-concept, lithium-disilicate, vdo, full-mouth-rehabilitation, survival-rate, repairability, overview]
 relations:
-  - type: synthesizes
-    target: chantler-2024-rehabilitation-worn-dentition-direct-indirect
-  - type: synthesizes
-    target: hardan-2022-treatment-tooth-wear-using-direct
-  - type: synthesizes
-    target: fan-2026-fixed-dahl-restorations-localized-tooth-wear-sr-ma
-  - type: synthesizes
-    target: ferrando-cascales-2023-total-rehabilitation-adhesive-restorations-severe
-  - type: synthesizes
-    target: josic-2023-direct-indirect-resin-longevity-sr-ma
   - type: extends
     target: occlusal-veneer-tooth-wear-erosion-overview
   - type: extends
