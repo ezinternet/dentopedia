@@ -10,7 +10,7 @@ Aim: This prospective clinical study evaluated the incidence of instrument fract
 
 Methodology: Three standardized, experienced and calibrated specialists treated 750 maxillary and mandibular molars with curvatures less than 45° (2691 root canals) over a 12-month period. All the treatments were performed in a single session. A total of 1104 WaveOne Gold instruments were used, including 38 small, 750 primary, 228 medium and 88 large instruments.
 
-Results: The fracture incidence data is reported in the full text. This prospective study by experienced specialists using WaveOne Gold single-file system for molar treatment.
+Results (corrected 2026-12-22 from the PubMed abstract, PMID 32573799): none of the 1104 instruments fractured; each was used in a single clinical case and examined at 8x magnification. This prospective study by experienced specialists using WaveOne Gold single-file system for molar treatment.
 
 Keywords: WaveOne Gold, reciprocating, single-file, fracture incidence, prospective clinical study, molar
 
