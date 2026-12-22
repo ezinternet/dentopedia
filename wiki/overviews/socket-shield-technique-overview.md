@@ -19,7 +19,7 @@ tags: [overview, socket-shield, sst, immediate-implant, esthetic-zone, buccal-bo
 > - 소켓실드 기법(Socket Shield Technique, SST) 전용 위키 페이지 27개 종합. 즉시 식립 시 치근 협측 조각("실드")을 남겨 다발골과 혈류를 보존, 발치 후 거의 보편적인 협측 골판 흡수에 대응(Hürzeler 2010 기원).
 > - 핵심 명제: SR/MA + RCT 2편이 협측 골판·핑크 심미 보존 우월로 수렴하나, 근거 다수가 증례보고이고 장기(≥5년) 데이터는 원저자 클리닉 10례 증례군 1편(Bäumer 2017)뿐.
 > - 정량 anchor(Oliva 2023 SR, 강한 근거): 협측 골판 흡수(BBPR) 0.32 vs 1.05 mm(−70%), 변연골소실(MBL) 0.39 vs 1.00 mm(−61%), 핑크심미점수(PES) +1.31, 임플란트 생존 98.6%.
-> - RCT 확인 1(Atef 2021): 협측 골 변화 −0.28 vs 이종골 −0.94 mm, 점막 퇴축 0.18 vs 0.52 mm.
+> - RCT 확인 1(Atef 2021): 6개월 협측 골흡수 수직 0.35 vs 이종골 1.71 mm, 수평 0.29 vs 1.45 mm. 1년 점막은 소켓실드가 0.45 mm 치관 쪽 이동, 이종골은 0.47 mm 퇴축. PES 총점과 만족도는 차이 없음(초록만 보유).
 > - RCT 확인 2(Durrani 2025, n=24, 36mo): SST vs 통상 즉시식립(Conventional Immediate Implant Placement, cIIP) — 변연골소실(Marginal Bone Loss, MBL) 1.40 vs 1.70 mm(p=0.040), 핑크심미점수(Pink Esthetic Score, PES) 10.50 vs 9.36(p=0.008); 양군 생존율 100%.
 > - 합병증 trade-off: 전체 3.81%(Oliva)~9.5%(Ogawa), 실드 특이(노출·파절·이동) 5–17%(Gharpure) — 술자 숙련도 의존; 합병증이 나도 임플란트 생존은 높음.
 > - 생역학 업데이트(FEA 2편): ①Neves 2023 — 실드가 주위골 응력 최고 집중원. ②Ye 2026 신규 — 호각도(Arc angle) 120°–150°가 최적: 교합 하중 시 피질골 응력이 120°에서 최소(47.62 MPa), **180°에서 급등**(64.51 MPa) — 실드가 클수록 무조건 좋지 않음(비선형).
@@ -37,7 +37,7 @@ tags: [overview, socket-shield, sst, immediate-implant, esthetic-zone, buccal-bo
 
 Synthesis of 27 dedicated SST wiki pages plus 4 abstract-level 2021–2025 reviews/RCTs (not yet ingested) on the Socket Shield Technique (SST) — leaving a buccal root fragment at immediate implant placement to preserve bundle bone and its PDL blood supply, countering the near-universal post-extraction buccal plate resorption.
 
-Pooled SR + RCTs converge on superior buccal-bone and pink-esthetic preservation vs conventional immediate placement (Oliva 2023 SR: BBPR 0.32 vs 1.05 mm, MBL 0.39 vs 1.00 mm, PES 12.08 vs 10.77, survival 98.6%; Atef 2021 RCT: buccal bone −0.28 vs −0.94 mm, mucosal recession 0.18 vs 0.52 mm; Durrani 2025 RCT n=24 at 36 months: MBL 1.40 vs 1.70 mm p=0.040, PES 10.50 vs 9.36 p=0.008, both 100% survival); a 2026 Bayesian NMA (Li 2026: 21 studies, 1013 implants) splitting SST by jumping-gap management shows grafting the gap adds no short-term PES once a shield is present (SST-GBR vs SST MD 0.28, ns) while it does help conventional IIP (MD 1.13); however, evidence is dominated by case reports and long-term (≥5-year) data are absent; shield-specific complications (exposure, fracture, migration) occur in 4–17% and restrict SST to experienced operators; an FEA study (Neves 2023) identifies the retained shield as the highest peri-implant stress concentrator.
+Pooled SR + RCTs converge on superior buccal-bone and pink-esthetic preservation vs conventional immediate placement (Oliva 2023 SR: BBPR 0.32 vs 1.05 mm, MBL 0.39 vs 1.00 mm, PES 12.08 vs 10.77, survival 98.6%; Atef 2021 RCT: 6-month vertical buccal bone loss 0.35 vs 1.71 mm, midfacial mucosa 0.45 mm coronal gain vs 0.47 mm recession at 1 year, total PES not different; Durrani 2025 RCT n=24 at 36 months: MBL 1.40 vs 1.70 mm p=0.040, PES 10.50 vs 9.36 p=0.008, both 100% survival); a 2026 Bayesian NMA (Li 2026: 21 studies, 1013 implants) splitting SST by jumping-gap management shows grafting the gap adds no short-term PES once a shield is present (SST-GBR vs SST MD 0.28, ns) while it does help conventional IIP (MD 1.13); however, evidence is dominated by case reports and long-term (≥5-year) data are absent; shield-specific complications (exposure, fracture, migration) occur in 4–17% and restrict SST to experienced operators; an FEA study (Neves 2023) identifies the retained shield as the highest peri-implant stress concentrator.
 
 SST is appropriate for esthetic-zone single immediate implants where buccal-plate preservation is critical and CTG/xenograft alternatives are insufficient: thin but intact buccal plate, no vertical fracture or active infection — not appropriate for operators without SST-specific training or rescue-plan capability; newer abstract-only evidence (Brazyte 2025 SR+MA, Gurbuz 2024 non-grafted RCT, Kotsakis 2022, Du Toit 2021) reinforces the direction of effect without overturning the quantitative anchors.
 
@@ -45,7 +45,7 @@ SST is appropriate for esthetic-zone single immediate implants where buccal-plat
 
 소켓실드 전용 위키 페이지 27개 + 초록 수준 4편(미인제스트) — 소켓실드 기법(Socket Shield Technique, SST): 즉시식립 시 협측 치근 조각("실드")을 남겨 다발골(bundle bone)과 치주인대(PDL) 혈류를 보존함으로써 발치 후 협측골 흡수에 대응.
 
-SR+MA+RCT가 통상 즉시식립 대비 협측 골판·핑크 심미 보존 우월로 수렴(Oliva 2023 SR: 협측골 흡수(BBPR) 0.32 vs 1.05 mm, 변연골소실(MBL) 0.39 vs 1.00 mm, 핑크심미점수(PES) 12.08 vs 10.77, 생존 98.6%; Atef 2021 RCT: 협측골 −0.28 vs −0.94 mm; Durrani 2025 RCT n=24, 36mo: MBL 1.40 vs 1.70 mm p=0.040, PES 10.50 vs 9.36 p=0.008, 생존 100%); 점프갭 관리별 베이지안 NMA(Li 2026, 21편·1013개)는 실드가 있으면 갭 이식의 단기 PES 추가 이득이 없고(SST-GBR vs SST MD 0.28, 비유의) 통상 즉시식립에서만 이득(MD 1.13)이 있음을 보임; 그러나 근거 다수가 증례보고·장기(≥5년) 데이터 없음; 실드 특이 합병증(노출·파절·이동) 4–17%로 숙련자 한정; Neves 2023 FEA는 잔존 실드가 주위골 응력 최고 집중원임을 확인.
+SR+MA+RCT가 통상 즉시식립 대비 협측 골판·핑크 심미 보존 우월로 수렴(Oliva 2023 SR: 협측골 흡수(BBPR) 0.32 vs 1.05 mm, 변연골소실(MBL) 0.39 vs 1.00 mm, 핑크심미점수(PES) 12.08 vs 10.77, 생존 98.6%; Atef 2021 RCT: 6개월 수직 협측 골흡수 0.35 vs 1.71 mm, PES 총점 차이 없음; Durrani 2025 RCT n=24, 36mo: MBL 1.40 vs 1.70 mm p=0.040, PES 10.50 vs 9.36 p=0.008, 생존 100%); 점프갭 관리별 베이지안 NMA(Li 2026, 21편·1013개)는 실드가 있으면 갭 이식의 단기 PES 추가 이득이 없고(SST-GBR vs SST MD 0.28, 비유의) 통상 즉시식립에서만 이득(MD 1.13)이 있음을 보임; 그러나 근거 다수가 증례보고·장기(≥5년) 데이터 없음; 실드 특이 합병증(노출·파절·이동) 4–17%로 숙련자 한정; Neves 2023 FEA는 잔존 실드가 주위골 응력 최고 집중원임을 확인.
 
 SST 적응증: 심미부 단일 즉시식립에서 협측골 보존이 핵심이고 CTG/이종골 대안이 불충분할 때 — 얇지만 온전한 협측판, 수직파절·감염 없음; 비적응증: SST 경험 없는 술자, 구제 수단 없는 환경; 초록 수준 Brazyte 2025 SR+MA·Gurbuz 2024 비이식 RCT·Kotsakis 2022·Du Toit 2021은 효과 방향성 재확인(정량 anchor 미변경).
 
@@ -79,7 +79,7 @@ Covers all dedicated SST wiki pages under `wiki/immediate-implant/`. Buccal-plat
 | [[immediate-implant/socket-shield/cosola-2026-socket-shield-vs-conventional-immediate-implant-sr]] | sr (qualitative, no MA; **abstract-only**) | 11 comparative studies / 423 implants vs conventional IIP | Low-weight directional confirmation: survival >95% both arms; "significantly" less buccal/crestal bone loss, higher PES, less midfacial recession; complications infrequent. No effect sizes, RoB, GRADE or design mix in the abstract; conclusion outpaces the data; three authors list a Società Italiana Socket-Shield Technique (SISS) affiliation. Reinforces, does not add to, Lu 2025 / Ji 2025 / Lin 2022. |
 | [[immediate-implant/socket-shield/lu-2025-socket-shield-conventional-aesthetic-meta]] | sr+ma | 27 studies / 1307 implants, SST vs conventional IIP | Largest SST pool: horizontal bone loss MD −0.50 mm, vertical −0.56 mm, PES +1.25, ISQ +5.83; success RR 1.00. |
 | [[immediate-implant/socket-shield/badawy-2026-socket-shield-delayed-ridge-change-rct]] | rct (**abstract-only**) | 80 patients, ridge preservation without immediate implant | Modified shield: less buccal height and ridge width resorption than spontaneous healing (p<0.05); no effect sizes. |
-| [[immediate-implant/socket-shield/atef-2021-socket-shield-xenograft-immediate-implant-rct]] | rct | esthetic zone, single implants | SST vs xenograft: buccal bone −0.28 vs −0.94 mm; recession 0.18 vs 0.52 mm. |
+| [[immediate-implant/socket-shield/atef-2021-socket-shield-xenograft-immediate-implant-rct]] | rct | esthetic zone, single implants | SST vs xenograft: 6-month buccal bone loss vertical 0.35 vs 1.71 mm, horizontal 0.29 vs 1.45 mm; midfacial mucosa +0.45 vs −0.47 mm at 1 year; total PES and satisfaction NS. |
 | [[immediate-implant/socket-shield/durrani-2025-socket-shield-conventional-maxillary-rct]] | rct | n=24, 36mo, maxillary anterior | SST vs conventional IIP: MBL 1.40 vs 1.70 mm (p=0.040), PES 10.50 vs 9.36 (p=0.008); both groups 100% survival — 36-month direct comparison confirming MBL and esthetic superiority. |
 | [[immediate-implant/socket-shield/baumer-2017-socket-shield-technique-immediate-implant]] | retrospective case series | 10 pts, maxillary premolar–premolar, mean 58 mo (51–63) | **Only ≥5-year SST data held**: no biologic/technical complications; buccal contour −0.37 ± 0.18 mm (abstract says −0.21; text/table say −0.37), implant recession −0.33 mm vs neighbouring teeth −0.38 mm, MBL 0.33 mesial / 0.17 distal mm, PES 12. Originating clinic, uncontrolled; authors advise against routine use before prospective trials. |
 | [[immediate-implant/socket-shield/attia-2020-immediate-implant-placement-esthetic-zone]] | sr (RCT-only, qualitative) | 3 RCTs (Bramanti 2018, Bissar 2017, Ali 2016/2018), search to Jan 2019 | All 3 favour SST for crestal bone loss, labial plate thickness, PES and soft-tissue volume (labial plate height NS in Bissar 2017); **no effect sizes, n, follow-up or survival** — direction-only; RoB figure vs text inconsistent. |
@@ -115,8 +115,8 @@ Patient-consent–ready numbers, strongest source first:
 | Marginal bone loss (MBL) | 0.39 ± 0.28 mm | 1.00 ± 0.55 mm | **−61%** | Oliva 2023 (sr) |
 | Pink Esthetic Score (PES) | 12.08 ± 1.18 | 10.77 ± 0.74 | **+1.31** | Oliva 2023 (sr) |
 | Implant survival | 98.6% (647/656) | — | — | Oliva 2023 (sr) |
-| Buccal bone change (RCT) | −0.28 mm | −0.94 mm (xenograft) | −0.66 mm | Atef 2021 (rct) |
-| Buccal mucosal recession (RCT) | 0.18 mm | 0.52 mm (xenograft) | −0.34 mm | Atef 2021 (rct) |
+| Vertical buccal bone loss, 6 mo (RCT) | 0.35 mm | 1.71 mm (xenograft) | −1.36 mm | Atef 2021 (rct) |
+| Midfacial mucosal change, 1 yr (RCT) | +0.45 mm (coronal) | −0.47 mm (recession) (xenograft) | 0.92 mm | Atef 2021 (rct) |
 | Buccal contour change, ~5 yr (single-arm) | −0.37 ± 0.18 mm | — (no control) | — | Bäumer 2017 (retrospective, n=10) |
 | MBL at 36 mo (RCT) | SST 1.40 mm | Conventional IIP 1.70 mm | p=0.040 | Durrani 2025 (rct) |
 | PES at 36 mo (RCT) | SST 10.50 | Conventional IIP 9.36 | p=0.008 | Durrani 2025 (rct) |
@@ -125,7 +125,7 @@ Patient-consent–ready numbers, strongest source first:
 | Buccal soft-tissue volume change, 12 mo (RCT) | −0.152 ± 0.86 mm | −0.643 ± 0.35 mm | P=.001 | Venkatraman 2023 (rct, abstract-only) |
 | Buccal bone mean diff (MA) | — | — | −0.5 mm favoring SST | Gharpure 2022 (sr+ma) |
 
-[확인] BBPR·MBL·PES 우월 방향은 Oliva 2023·Velasco 2021·Gharpure 2022·Atef 2021에서 일관 — direction of effect is robust.
+[확인] BBPR·MBL·PES 우월 방향은 Oliva 2023·Velasco 2021·Gharpure 2022에서 일관. Atef 2021은 협측 골과 점막에서 같은 방향이지만 PES 총점은 차이가 없었다.
 [미검증] 환자 설명용: "협측 골판 흡수가 약 1 mm에서 0.3 mm로, 3배가량 줄어듭니다." 단, point estimate는 case-series 비중이 커 절대값보다 방향성으로 전달.
 
 ## Complication Profile
@@ -175,7 +175,7 @@ When to prefer alternatives:
 - Novice operator or no salvage plan for shield exposure → conventional immediate placement + CTG ([[overviews/immediate-implant-decision-ladder]] axis 4) carries more predictable evidence.
 
 Alternatives and trade-offs:
-- **Conventional IIP + xenograft**: more graft-dependent buccal loss (−0.94 vs −0.28 mm, Atef 2021) but no shield-exposure risk.
+- **Conventional IIP + xenograft**: more graft-dependent buccal loss (1.71 vs 0.35 mm vertical at 6 months, Atef 2021) but no shield-exposure risk.
 - **CTG + immediate provisional**: standard esthetic-zone soft-tissue play; well-evidenced, no retained root.
 - **SST**: best buccal/PES numbers, worst complication-pattern uncertainty.
 
