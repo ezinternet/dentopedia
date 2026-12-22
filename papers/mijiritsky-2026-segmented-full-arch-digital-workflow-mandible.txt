@@ -1,18 +1,19 @@
 Source: PubMed Abstract PMID 41720288
 PMID: 41720288
-PMCID: ~
-DOI: 10.1016/j.jdent.2026.105595
-Title: Segmented full-arch digital workflow for mandibular implant-supported fixed complete dentures: 3-year results
-Authors: Mijiritsky E, Negru D, Yeremenko N, Shpirer I, Mangano FG
-Journal: J Dent. 2026 Mar;146:105595
-Retrieved: 2026-10-06 via PubMed abstract
+DOI: 10.1016/j.jdent.2026.106584
+Title: Retrospective preliminary clinical study on mandibular full-arch segmented implant-borne fixed dental prostheses developed via digital workflow: A 3-year follow-up of 14 patients.
+Authors: Mijiritsky E, Steinkeller MD, Weiss E, Elad A, Kivovics M
+Journal: J Dent. 2026 May;168:106584. Epub 2026 Feb 18
+Retrieved: 2026-12-23 via PubMed
 
 == ABSTRACT ==
 
-OBJECTIVES: To clinically and radiographically evaluate a digital workflow for manufacturing segmented mandibular implant-supported fixed complete dentures (ISFCDs) after 3 years of follow-up.
+OBJECTIVES: Multiple implants for facilitating the fabrication of shorter-span prostheses can reduce the complications associated with implant-borne fixed dental prostheses. This retrospective clinical study aimed to assess the short-term clinical and radiological outcomes of two- and three-piece mandibular full-arch implant-borne fixed dental prostheses.
 
-METHODS: Fourteen consecutive patients (mean age 62.3±8.4 years) who received segmented mandibular ISFCDs with a fully digital workflow were included. A total of 119 implants and 14 prostheses (segmented ISFCDs) were placed and followed up for an average of 36±6 months (range 24-48 months). All prostheses were fabricated using a fully digital workflow including intraoral scanning, digital design, and milling/printing. The primary outcomes were implant survival rate (ISR), prosthesis survival rate (PSR), and marginal bone loss (MBL). Secondary outcomes included biological and technical complications.
+METHODS: Immediate implant placement was performed in the lower jaw, and patients received an immediate temporary acrylic prosthesis on multiunit abutments. At least six implants supported the segmented full-arch prostheses. Final prostheses were manufactured using a fully digitized workflow. After intraoral scanning, bar mesostructures and monolithic zirconia suprastructures were milled and luted together. Screw-retained segmented prostheses were delivered to the implants. Outcome measures included implant survival, incidence of biological and biomechanical complications, marginal bone loss, and prosthetic success. Marginal bone loss was measured on control panoramic radiographs. Fourteen patients (males: 9, females: 5; age: 65.43 ± 15,34 years) were included in this study. Patients were followed up for 37.71 ± 22.11 months.
 
-RESULTS: No implants or prostheses were lost during the follow-up period, yielding an ISR and PSR of 100%. The mean MBL was 0.71±0.24 mm. Biological complications were rare: peri-implant mucositis was diagnosed in 5 implants (4.20%), and peri-implantitis in 1 implant (0.84%). No biomechanical complications (framework fractures, screw loosening, or chipping) were observed. Patient-reported outcome measures (PROMs) were high, with patients rating their overall satisfaction at 9.2/10 (VAS).
+RESULTS: All 119 implants survived throughout the follow-ups. No biomechanical complications were observed, and all segmented fixed dental prostheses were successful. The prevalence of peri-implantitis and peri-implant mucositis was 0.84 % and 7.56 % at the implant level and 7.14 % and 28.57 % at the patient level, respectively.
 
-CONCLUSIONS: Segmented mandibular ISFCDs fabricated with a fully digital workflow showed favorable outcomes after 3 years, with 100% implant and prosthesis survival, minimal marginal bone loss, low biological complication rates, and no biomechanical complications. The segmented design combined with digital manufacturing appears to be a reliable approach for mandibular full-arch rehabilitation.
+CONCLUSIONS: Delivering a segmented, full-arch, implant-supported monolithic zirconia prosthesis using a fully digital workflow for the edentulous lower jaw is safe and reliable, with a low occurrence of biological and biomechanical complications.
+
+CLINICAL SIGNIFICANCE: Based on this retrospective clinical study, implant-borne segmented fixed dental prostheses may be considered an alternative to splinted full-arch mandibular prostheses.
