@@ -214,6 +214,14 @@ All three NMA confirm success rates decline over time regardless of material (Ha
 
 ---
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[endodontics/diagnosis/donnermeyer-2023-effectiveness-of-diagnosing-pulpitis-a]] [sr] — systematic review of 28 studies for the ESE guideline: no test reliably shows the true inflammatory state of the pulp or predicts vital-pulp-treatment outcome. The choice of depth in this ladder therefore rests on intra-operative findings and follow-up, not on a preoperative test.
+- [[endodontics/visit-protocol/mergoni-2022-single-versus-multiple-visits-cochrane-sr]] [sr+ma] — Cochrane review of 47 RCTs of root canal treatment: single-visit treatment gave more pain within 1 week (RR 1.55), most clearly in vital teeth (RR 2.16), with equivalent radiological success. It is relevant when vital pulp therapy is abandoned for pulpectomy.
+- [[dental-trauma/tewari-2024-pulp-necrosis-lateral-luxation]] [sr+ma, abstract-only] — meta-analysis of 13 studies on lateral luxation: pulp necrosis followed in 58% of teeth with a mature apex and 12% with an immature apex. Immature luxated teeth justify monitoring before intervention.
+
 ## Related Pages
 
 - [[endodontics/vpt/elmsmari-2026-decision-ready-evidence-vital-pulp]] — Bayesian NMA + CINeMA, 35 RCTs, best current summary
