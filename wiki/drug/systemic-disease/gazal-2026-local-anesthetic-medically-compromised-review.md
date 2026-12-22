@@ -29,9 +29,9 @@ tags:
   - methemoglobinemia
   - drug-selection
 relations:
-  - type: companion-to
+  - type: applies-to
     target: moore-2010-local-anesthetics-pharmacology-toxicity
-  - type: companion-to
+  - type: applies-to
     target: gutenberg-2013-methemoglobin-prilocaine-lidocaine-pediatric-dental
 ---
 
