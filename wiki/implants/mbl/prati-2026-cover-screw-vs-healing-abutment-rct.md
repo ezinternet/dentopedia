@@ -15,9 +15,9 @@ relations:
   - target: wiki/overviews/implant-placement-protocol-submerged-one-stage-one-piece-overview.md
     type: reinforces
   - target: wiki/implants/mbl/verma-2024-comparison-bone-loss-submerged-nonsubmerged.md
-    type: related
+    type: contradicts
   - target: wiki/implants/mbl/gheisari-2017-comparison-marginal-bone-loss-one-stage.md
-    type: related
+    type: reinforces
 ---
 
 ## Three-line Summary
