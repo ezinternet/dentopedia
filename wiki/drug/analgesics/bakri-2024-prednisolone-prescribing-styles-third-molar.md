@@ -65,5 +65,5 @@ Background pharmacology cited in the paper's Discussion (literature context, not
 ## Related Papers
 
 - [[drug/analgesics/tamgadge-2025-preoperative-dexamethasone-third-molar-pain-swelling-trismus]] — parallel single-dose corticosteroid RCT for the same procedure (dexamethasone vs placebo); this paper extends the evidence base to a second drug (prednisolone) and a different question (dosing *style* rather than drug-vs-placebo).
-- [[drug/analgesics/satpathi-2024-corticosteroids-dentistry-review]] — narrative review's relative-potency table lists prednisolone at 4× hydrocortisone; this paper's Discussion cites 5–6×. Minor reference-figure discrepancy between two secondary sources (neither is this paper's own measured data) — not a primary-outcome conflict, no `contradicts` edge warranted.
+- [[drug/analgesics/satpathi-2024-corticosteroids-dentistry-review]] — narrative review of dental corticosteroid uses; it gives no potency or dose figures (an earlier note here comparing potency ratios was removed on 2026-12-23).
 - Al-Khateeb et al. (cited in Discussion, not separately ingested in this wiki): RCT found methylprednisolone superior to dexamethasone for pain/trismus after third-molar surgery — a candidate for future ingest if a head-to-head steroid-vs-steroid comparison is needed.
