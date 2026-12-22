@@ -34,7 +34,7 @@ relations:
 > [!summary] 한국어 핵심요약
 > - **핵심 명제**: 감염 부위 즉시식립(Immediate Implant Placement, IIP)의 안전성은 **감염 유형**에 따라 결정된다 — 만성 치근단 병변(chronic periapical lesion)은 프로토콜 준수 시 IIP 가능; 급성 농양(acute purulent abscess)은 8–12주 조기식립(Early placement)이 더 나은 변연골 소실(Marginal Bone Loss, MBL) 결과; 수술 후 감염(postoperative infection)은 70.6% 실패라는 별개의 고위험 사건.
 > - **증거 구조**: Pranckeviciene 2024 SR+MA (대조연구 6편·환자 271명, 앵커)·Saijeva 2020 SR+MA (9편, n=2,281)·AlMugeiren 2024 MA (RCT 10편, n=849)·Amato 2025 후향적 (n=143, 2–12년 추적) 포함 초기 10편에, 2026-09-29 갱신에서 Elaskary 2024를 포함해 총 21편이 되도록 10편(상충 MA 1·후향/비교 코호트 4·증례/증례군 5)을 추가.
-> - **만성 병변 군**: 생존율 비감염 대비 유의차 없음 (RR=0.99, Saijeva 2020; OR=2.08 유의하나 92–100% 범위, AlMugeiren 2024). 단, 각화치은폭(Keratinized Gingiva Width, KGW)은 Lee 2018에서만 유의 감소(−0.51 mm, P=.02)였고 Saijeva 2020 통합값은 비유의(MD 0.25 mm, P=0.38) — 모니터링은 합리적이나 확정 신호는 아님.
+> - **만성 병변 군**: 생존율 비감염 대비 유의차 없음 (RR=0.99, Saijeva 2020; AlMugeiren 2024는 개별 연구 92–100%; 통합 OR 2.08은 CI 1.56–1.79와 모순되어 해석 불가). 단, 각화치은폭(Keratinized Gingiva Width, KGW)은 Lee 2018에서만 유의 감소(−0.51 mm, P=.02)였고 Saijeva 2020 통합값은 비유의(MD 0.25 mm, P=0.38) — 모니터링은 합리적이나 확정 신호는 아님.
 > - **급성 농양 분기**: Prati 2017 (n=131)에서 급성 농양 → 8–12주 조기식립 → MBL 24개월 0.48 mm (최선), IIP 군 0.78 mm, 지연식립(Delayed) 군 1.02 mm. 이 결과는 Muñoz-Cámara 2020 (급성 감염 군 100% 생존)와 외관상 충돌하지만 대상 정의가 다름 — 자세한 논의는 '충돌 해석' 섹션 참조.
 > - **수술 후 감염**: 감염 발생 시 70.6% 실패 (Tabrizi 2020, n=34 감염 환자/980명). 항생제 투여 임계일: 비흡연자 9일, 흡연자 6일 초과 시 HR 기하급수 증가. 예방이 핵심.
 > - **공통 프로토콜 요소**: ① atraumatic 발치, ② 철저한 소파(curettage)·세척(saline·CHX), ③ 예방적 항생제(아목시실린 500 mg tid 5–7일 또는 아목시실린/클라불란산 625 mg bid), ④ 초기 안정성(Initial Stability) 확보 (삽입토크(Insertion Torque, IT) ≥35 N·cm 권장).
@@ -75,7 +75,7 @@ Absolute contraindications remain active purulence, fistula, cellulitis, and sin
 |---|---|---|---|
 | Pranckeviciene 2024 | SR+MA | 6 controlled studies (22 full texts reviewed); 271 pt | Survival equivalent; acute purulence = contraindication |
 | Saijeva 2020 | SR+MA | 9 studies, n=2,281 | RR=0.99; all secondary parameters NS (KGW MD 0.25, P=0.38, despite the paper's wording) |
-| AlMugeiren 2024 | MA | 10 RCTs, n=849 | OR=2.08 (marginal worse infected but all 92–100%) |
+| AlMugeiren 2024 | MA | 10 RCTs, n=849 | Study-level survival 92–100%; pooled OR 2.08 uninterpretable (printed CI 1.56–1.79 excludes it) |
 | Lee 2018 | SR+MA | 5 CCTs | Risk diff NS; WKG reduced 0.51 mm more in infected sites (P=.02) |
 | Chrcanovic 2015 | SR | 28 studies | High survival w/ decontamination; no RCTs (2013 search) |
 | Amato 2025 | Retrospective | n=143, 2–12 yr | 96.5% overall; NS between acute/chronic/non-infected (p=0.8) |
@@ -106,14 +106,14 @@ Evidence anchor: [[immediate-implant/infected-socket/pranckeviciene-2024-immedia
 
 - Pranckeviciene 2024 SR+MA: survival equivalent to non-infected sites when debridement + antibiotics applied
 - Saijeva 2020 SR+MA (n=2,281): RR=0.99 for survival; MBL, PD, mBI, MGL all NS
-- AlMugeiren 2024 MA (10 RCTs, n=849): survival OR=2.08 in favor of non-infected but individual RCT survival 92–100%; plaque index and bleeding index favorable in infected group (RR=0.59, 0.77)
+- AlMugeiren 2024 MA (10 RCTs, n=849): individual-study survival 92–100%; pooled survival OR=2.08 is uninterpretable (printed CI 1.56–1.79 excludes the estimate); plaque index and bleeding index favorable in infected group (RR=0.59, 0.77)
 - Amato 2025 (n=143, 7-yr mean): chronic infection group 95% survival vs non-infected 97.8% (p=0.8 NS)
 - Blus 2015 (n=168, 1-yr): chronic 100% vs non-infected 98.8%
 - da Silva 2023 (retrospective, 423 implants): chronic apical periodontitis 88.8% vs 93.3%, NS (adjusted OR 2.36, 95% CI 0.70–7.97) — but note the lower point estimate; independent failure predictors were smoking >20 cigarettes/day (OR 7.66) and short implants 6.0–8.5 mm (OR 14.06, from 5 failures of 26 short implants)
 - Crippa 2022 (90 laser-decontaminated infected sockets, 1.7-yr mean): 1 failure (1%); antibiotics and chlorhexidine were co-interventions and the control was a healed site, so the laser effect cannot be isolated
 - Kakar 2020 (abstract only): 105/110 (95.45%) with laser decontamination + in-situ hardening alloplast; Pal 2018 (chronic periapical infection, PRGF twice vs once) and Narad 2016 (abstract only, 24/24 stable) add low-grade support — none has a non-infected control adequate for a survival comparison
 
-**Contradicting evidence — de Oliveira-Neto 2019 [확인].** This MA (8 non-randomized two-group studies, 935 implants, all with antibiotics) reports a failure RR of 2.99 (95% CI 1.04–8.56) for infected vs non-infected sites, the only held synthesis with a significant survival penalty; AlMugeiren 2024 (OR=2.08) leans the same way. Saijeva 2020 (9 cohorts, 2,281 sockets, RR=0.99) and Pranckeviciene 2024 do not reproduce it. It does not overturn Tier A: the lower CI bound is 1.04, the risk of bias was unclear-to-high, and infected sites were pooled without an acute/chronic or endodontic/periodontal split — precisely the distinction Tier A and Tier B rest on. Read it as a reminder that Tier A survival is high but not equal in every dataset, not as a finding about any one infection type.
+**Contradicting evidence — de Oliveira-Neto 2019 [확인].** This MA (8 non-randomized two-group studies, 935 implants, all with antibiotics) reports a failure RR of 2.99 (95% CI 1.04–8.56) for infected vs non-infected sites, the only held synthesis with a significant survival penalty; AlMugeiren 2024 cannot be counted either way (its pooled OR of 2.08 contradicts its own CI, 1.56–1.79). Saijeva 2020 (9 cohorts, 2,281 sockets, RR=0.99) and Pranckeviciene 2024 do not reproduce it. It does not overturn Tier A: the lower CI bound is 1.04, the risk of bias was unclear-to-high, and infected sites were pooled without an acute/chronic or endodontic/periodontal split — precisely the distinction Tier A and Tier B rest on. Read it as a reminder that Tier A survival is high but not equal in every dataset, not as a finding about any one infection type.
 
 **Required protocol elements** [확인]:
 1. Atraumatic extraction (piezo or periotome preferred)
@@ -260,7 +260,7 @@ Pre-extraction assessment
 
 ## 7. Evidence Gaps and Cautions
 
-- **RCT evidence is limited**: Most positive data comes from prospective cohorts and SR+MAs of heterogeneous studies. AlMugeiren 2024 (10 RCTs, n=849) is the strongest RCT-level synthesis but still reports OR=2.08 marginal survival difference, just within wide CIs.
+- **RCT evidence is limited**: Most positive data comes from prospective cohorts and SR+MAs of heterogeneous studies. AlMugeiren 2024 (10 RCTs, n=849) is the largest synthesis labelled RCT-level, but its pooled survival OR (2.08, CI 1.56–1.79) is internally impossible and it counts at least one retrospective cohort (Kakar) as an RCT.
 - **No pus-stratified outcome data**: no held paper reports immediate-placement outcomes separately for documented purulence at surgery; the acute/chronic labels in Amato 2025, Blus 2015 and Muñoz-Cámara 2020 are not mapped to that criterion in the wiki. A 2020 retrospective cohort (Peñarrocha-Oltra; 8,110 implants, early apical peri-implantitis higher with immediate vs delayed placement and with an apical lesion) surfaced in surveillance but has no open-access full text and is not held.
 - **Abstract-only sources**: Kakar 2020 and Narad 2016 were ingested from abstracts (empty PMC body); their infection definitions and follow-up lengths are unverified. Elaskary 2024's page cites Kakar with "48.75 months", which the abstract does not contain.
 - **Follow-up**: Most studies ≤2 years. Amato 2025 (2–12 yr mean 7 yr) is the longest, showing durable equivalence.
