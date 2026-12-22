@@ -21,7 +21,7 @@ text_filename: panda-2025-clear-aligner-braces-class-iii-comparison.txt
 
 Retrospective clinical study, n=50 (25 clear aligners vs 25 fixed braces), mild-to-moderate Angle's Class III malocclusion (ANB -4° to 0°), no prior orthodontic treatment or craniofacial syndrome.
 
-Aligners showed shorter treatment duration (18±3 vs 22±4 months, p<0.05) and higher compliance (92% vs 75%, p<0.05); overjet correction was comparable (3.2±0.5 vs 3.8±0.4 mm, p>0.05); but braces achieved greater skeletal (ANB) improvement (1.5±0.5° vs 0.8±0.3°, p<0.05) and lower refinement need (5% vs 10%).
+Aligners showed shorter treatment duration (18±3 vs 22±4 months, p<0.05) and higher compliance (92% vs 75%, p<0.05); overjet correction was comparable (3.2±0.5 vs 3.8±0.4 mm, p>0.05); but braces achieved greater skeletal (ANB) improvement (1.5±0.5° vs 0.8±0.3°, p<0.05); refinement need did not differ significantly (5% vs 10%, p>0.05).
 
 Clear aligners are a viable dental-camouflage option for mild-to-moderate Class III cases favoring esthetics/compliance/speed, but fixed braces remain the preferred choice when skeletal correction is the priority; study is retrospective, single-center, small (n=25/arm), and excludes surgical-severity Class III.
 
@@ -29,7 +29,7 @@ Clear aligners are a viable dental-camouflage option for mild-to-moderate Class 
 
 후향적 임상연구, n=50 (투명교정 25명 vs 고정식 장치 25명), 경중등도 Angle's Class III 부정교합(ANB -4°~0°), 이전 교정치료·두개안면 증후군 없음.
 
-투명교정이 치료기간 단축(18±3 vs 22±4개월, p<0.05)과 순응도 우위(92% vs 75%, p<0.05)를 보였고, 전치돌출(overjet) 개선은 유사(3.2±0.5 vs 3.8±0.4mm, p>0.05)했으나, 고정식 장치가 골격적(ANB) 개선(1.5±0.5° vs 0.8±0.3°, p<0.05)이 더 크고 재조정 필요율도 낮았다(5% vs 10%).
+투명교정이 치료기간 단축(18±3 vs 22±4개월, p<0.05)과 순응도 우위(92% vs 75%, p<0.05)를 보였고, 전치돌출(overjet) 개선은 유사(3.2±0.5 vs 3.8±0.4mm, p>0.05)했으나, 고정식 장치가 골격적(ANB) 개선(1.5±0.5° vs 0.8±0.3°, p<0.05)이 더 컸고, 재조정 필요율은 유의차가 없었다(5% vs 10%, p>0.05).
 
 투명교정은 심미·순응도·속도를 중시하는 경중등도 Class III 치성 보정에 실행 가능한 대안이나, 골격 교정이 우선인 경우 고정식 장치가 여전히 선호되며, 후향적·단일기관·소규모(군당 n=25) 연구로 수술 대상 중증 Class III는 배제됐다는 한계가 있다.
 
@@ -46,7 +46,7 @@ Clear aligners are a viable dental-camouflage option for mild-to-moderate Class 
 ## 2. Key Contributions
 
 - Provides direct head-to-head clinical comparison of clear aligners (CA) vs fixed braces (FA) specifically in Angle's Class III malocclusion — an area where the wiki previously held only single case reports without comparators.
-- Quantifies the trade-off pattern for Class III: CA wins on treatment duration and compliance, ties on dental (overjet) correction, but loses on skeletal (ANB) correction and post-treatment refinement rate.
+- Quantifies the trade-off pattern for Class III: CA wins on treatment duration and compliance, ties on dental (overjet) correction, but loses on skeletal (ANB) correction (refinement rate NS).
 - Reinforces (in a Class III-specific population) the broader CAT literature pattern that aligners excel at dental/tipping-type correction but underperform on skeletal-type change, consistent with mechanistic explanations (continuous force of brackets/wires vs intermittent force of removable aligners).
 
 ## 3. Methodology and Architecture
@@ -65,7 +65,7 @@ Clear aligners are a viable dental-camouflage option for mild-to-moderate Class 
 | Compliance rate (%) | 92% | 75% | <0.05 |
 | Overjet change (mm) | 3.2±0.5 | 3.8±0.4 | >0.05 |
 | ANB angle correction (°) | 0.8±0.3 | 1.5±0.5 | <0.05 |
-| Need for refinements (%) | 10% | 5% | >0.05 (reported, borderline) |
+| Need for refinements (%) | 10% | 5% | >0.05 (NS) |
 
 ## 5. Limitations and Future Work
 
