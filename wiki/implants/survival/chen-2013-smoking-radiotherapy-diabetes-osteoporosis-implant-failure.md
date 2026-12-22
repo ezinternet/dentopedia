@@ -44,6 +44,10 @@ Chen et al. performed a random-effects meta-analysis of observational studies (M
 | Diabetes | 5 | 0.90 (0.62–1.32) | Not significant |
 | Osteoporosis | 4 | 1.09 (0.79–1.52) | Not significant |
 
+- **Smoking by design**: prospective 1.34 (0.90–2.00), retrospective 2.01 (1.75–2.30); the authors report no significant influence of design.
+- **Heterogeneity (I²)**: smoking 35%, radiotherapy 70%, diabetes 58%, osteoporosis 46%. Egger's test was positive for radiotherapy (P=0.02).
+- **Do not quote the discussion's "approximately 35 or 70% higher risk"** for smoking and radiotherapy: those figures match the I² values, not the pooled RRs of 1.92 and 2.28.
+
 ## Related Papers
 - [[overviews/systemic-host-risk-factors-implant-survival-overview]] — places these 2013 estimates against newer host-risk syntheses.
 - [[implants/survival/aghaloo-2019-systemic-diseases-medications-implant-osseointegration-sr]] — broader SR covering systemic diseases/medications and implant outcomes.
