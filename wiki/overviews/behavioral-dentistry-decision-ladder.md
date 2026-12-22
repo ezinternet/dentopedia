@@ -26,13 +26,14 @@ tags: [behavioral-dentistry, motivational-interviewing, mi, patient-communicatio
 > - Currie 2021 미래 설계 4축: 치과의사 커뮤니케이션 · 치과의사-환자 관계 · 인식(perception, 비용→예방·투자로 frame 전환) · 비용(보험·접근성).
 > - 한국 임상 적용: 통증 환자에 "다음 단계" 명시 + 3-6개월 recall (자동 SMS·전화) + 1-2회 진료 후 신뢰 구축 + 건강보험 스케일링 1회/년 등 정책적 trigger + 노인·소아·고위험군 우선의 stratified approach.
 > - 오판 패턴: "성인에게 MI는 효과 없다"는 오해 — Cartes-Velasquez는 치주 7편뿐이고 결론 보류일 뿐, Lundahl 2013은 일반 의료에서 효과를 확정했다.
+> - **[2026-12-23 보강] 성인 치주 MI는 '보류'에서 '표준 교육 대비 이득 미입증'으로 한 단계 내려간다**: Zhan 2024(SR+MA, 7 RCT, n=474)는 MI와 표준 구강위생교육 사이에 치태·탐침 시 출혈·치은염증 **모두 차이 없음** — Cartes-Velasquez 2024의 유일한 양성 신호였던 출혈 감소도 재현되지 않았다(7편 중 5편 비뚤림 위험 높음). 반면 목표설정·계획·자기점검·피드백을 묶은 행동중재는 개선 가능성이 있다(Vilar Doceda 2023, 21편, 메타분석 불가).
 
 > [!note] Part of a larger synthesis → [[behavioral-dentistry-overview]]
-> 이 페이지는 MI·커뮤니케이션·attendance 3축에 집중한 decision ladder다. 2026-06-02 환자 커뮤니케이션·PRO·치과불안 논문 13편이 추가되며 카테고리가 4 하위축으로 확장됐다. 전체 18편 통합은 master overview [[behavioral-dentistry-overview]] 참조.
+> 이 페이지는 MI·커뮤니케이션·attendance 3축에 집중한 decision ladder다. 2026-06-02 환자 커뮤니케이션·PRO·치과불안 논문 13편이 추가되며 카테고리가 4 하위축으로 확장됐다. 전체 통합은 master overview [[behavioral-dentistry-overview]] 참조.
 
 ## Three-line Summary
 
-Synthesis building a 3-axis behavioral-dentistry decision ladder from 5 spine papers: motivational interviewing (MI) shows SR+MA-level efficacy for early childhood caries (ECC) prevention (Jahanshahi 2022, 6 RCTs, n=2,776) and works in general medicine even as brief MI (Lundahl 2013, OR 1.55, 48 RCTs), but adult periodontal MI evidence is inconclusive — only bleeding on probing −6.41 pp was significant (Cartes-Velasquez 2024), meaning "MI doesn't work in adults" is a misread, not a finding.
+Synthesis building a 3-axis behavioral-dentistry decision ladder from 5 spine papers plus 3 added in 2026-12: motivational interviewing (MI) shows SR+MA-level efficacy for early childhood caries (ECC) prevention (Jahanshahi 2022, 6 RCTs, n=2,776) and works in general medicine even as brief MI (Lundahl 2013, OR 1.55, 48 RCTs), but adult periodontal MI evidence is inconclusive — only bleeding on probing −6.41 pp was significant in Cartes-Velasquez 2024, and Zhan 2024 (7 RCTs, n=474) found no advantage over standard instruction on any periodontal index; superiority is unproven, which is not the same as proof that MI fails.
 
 Communication is mapped as 26 skills × 4 categories (Khalifah 2019 SR, 50 papers), with no head-to-head evidence on teaching methods; pain-only attendance (≈1/3 of the UK population) has very thin intervention evidence (Currie 2021, only 3 SRs), and behavior change is driven by 4 axes: dentist communication, dentist–patient relationship, perception re-framing, and cost/access.
 
@@ -40,9 +41,9 @@ Clinical takeaway: stratify by risk and relationship stage — use recall system
 
 ## 세줄요약
 
-행동치의학 3축 — 동기면담 (MI) 효과 · 치과의사-환자 커뮤니케이션 스킬 framework · 통증-only 환자 정기검진 유도 — 5편 spine 종합.
+행동치의학 3축 — 동기면담 (MI) 효과 · 치과의사-환자 커뮤니케이션 스킬 framework · 통증-only 환자 정기검진 유도 — 5편 spine + 2026-12 추가 3편 종합.
 
-MI는 ECC 예방에 SR+MA 수준 효과(Jahanshahi 2022, 6 RCT, n=2,776) + 일반 의료에서도 단기 상담으로 유효(Lundahl 2013, OR 1.55, 48 RCT); 성인 치주에서는 출혈(BoP) −6.41pp만 유의하고 결론 보류(Cartes-Velasquez 2024) — "성인 MI 무효"로 오독 금지.
+MI는 ECC 예방에 SR+MA 수준 효과(Jahanshahi 2022, 6 RCT, n=2,776) + 일반 의료에서도 단기 상담으로 유효(Lundahl 2013, OR 1.55, 48 RCT); 성인 치주에서는 출혈(BoP) −6.41pp만 유의(Cartes-Velasquez 2024)했고 후속 메타분석은 그마저 표준 교육과 차이 없음(Zhan 2024) — 우월성 미입증이며, '무효 입증'과는 다르다.
 
 임상 결론: 위험·관계 단계별 층화 접근 — recall + 신뢰 구축 + 보험 정책 trigger 활용, 고위험군에 확장 MI; 통증-only 내원 전환 개입의 직접 근거는 매우 빈약(Currie 2021, SR 3편)이므로 기대치 낮추고 점진적 전략 채택.
 
@@ -52,7 +53,7 @@ MI는 ECC 예방에 SR+MA 수준 효과(Jahanshahi 2022, 6 RCT, n=2,776) + 일�
 
 핵심 명제 4개:
 1. **MI는 영유아 우식 (ECC) 예방에 SR+MA 수준 효과 — 6 RCT (n=2,776). 세션 횟수보다 quality가 결정, ≥3년 follow-up 필요** — Jahanshahi 2022 SR+MA. [확인]
-2. **성인 MI의 oral outcome — 7 RCT 전부 치주, BoP만 -6.41pp 유의. Plaque·gingival index NS. 성인 효과 결론 보류** — Cartes-Velasquez 2024 SR+MA. [확인]
+2. **성인 MI의 oral outcome — 7 RCT 전부 치주, BoP만 -6.41pp 유의. Plaque·gingival index NS. 표준 교육 대비 우월성은 미입증** — Cartes-Velasquez 2024 SR+MA, Zhan 2024 SR+MA(7 RCT, 세 지표 모두 NS). [확인]
 3. **MI 일반 의료에서 OR 1.55 (1.40-1.71). 짧은 상담에서도 작동. Dental outcome도 효과 영역** — Lundahl 2013 SR+MA (48 RCT n=9,618). [확인]
 4. **치과 커뮤니케이션 스킬 26개 × 4 범주 (generic·case-specific·time-specific·emerging) framework. 교육법 비교 evidence 부재** — Khalifah 2019 SR (50편). [확인]
 
@@ -68,12 +69,22 @@ MI는 ECC 예방에 SR+MA 수준 효과(Jahanshahi 2022, 6 RCT, n=2,776) + 일�
 
 **임상 ladder (MI 적응)**:
 1. **소아·영유아 + 보호자 행동 변화 필요** → MI 강력 권고. Jahanshahi 2022가 SR+MA 효과 입증. 세션 quality 우선, 정기 reinforcement (≥3y) 필요.
-2. **성인 치주염 + 행동 변화 (plaque control·흡연·식이) 필요** → MI 시도 가치 있으나 효과는 BoP 중심 (-6.41pp). Plaque·GI 직접 효과 약함. SRP·SPT와 병용해야.
+2. **성인 치주염 + 행동 변화 (plaque control·흡연·식이) 필요** → MI를 써도 되지만 표준 구강위생교육보다 낫다는 근거는 없음 (Zhan 2024). 목표설정·계획·자기점검·피드백 요소를 넣고 SRP·SPT와 병용.
 3. **의료 일반 적응 (당뇨 조절·금연·식이)** → Lundahl 2013 SR+MA가 효과 입증. 치과 진료 중 만성질환 동기부여 보조로 가능.
 4. **MI 교육** — 치과의사·위생사 모두 1-2일 워크숍으로 기본 skill 습득 가능. Rollnick textbook + 임상 supervision.
 5. **시간 제약 케이스** → "짧은 MI (brief MI)" 5분 형태도 효과 (Lundahl 2013). 모든 환자에 30분 불필요.
 
 **오판 패턴**: "성인에게 MI는 효과 없다" — Cartes-Velasquez 2024는 7편만 있고 모두 치주 outcome. 효과 결론 보류이지 부정 아님. Lundahl 2013은 의료 일반에서 효과 확정. [확인]
+
+### Added 2026-12-23 — adult periodontal MI, re-weighed
+
+| Paper | Evidence | Key finding |
+|---|---|---|
+| [[behavioral-dentistry/motivational-interviewing/zhan-2024-motivational-interviewing-periodontal-treatment-outcomes]] | sr+ma (7 RCTs, n=474, 6 pooled) | MI vs standard oral health instruction: no significant difference in plaque, bleeding on probing or gingival inflammation; 5 of 7 trials at high risk of bias |
+| [[behavioral-dentistry/motivational-interviewing/kay-2016-motivational-interviewing-general-dental-practice]] | sr (8 papers, 5 RCTs) | all 5 RCTs positive for oral health or behaviour; narrative synthesis, no pooling |
+| [[behavioral-dentistry/motivational-interviewing/vilar-doceda-2023-behavioral-interventions-periodontitis-patients-improve]] | sr (21 studies, 16 RCTs) | goal-setting, planning, self-monitoring and feedback may improve hygiene and periodontal outcomes; too heterogeneous to pool |
+
+**Reading.** Cartes-Velasquez 2024 found a bleeding benefit (−6.41 pp) and nothing on plaque or gingival index. Zhan 2024, asking a narrower question (MI alone versus standard instruction), found nothing on any of the three. A bleeding benefit without a plaque benefit was already hard to explain by better cleaning, so the prudent position is that MI has not been shown to beat good standard instruction in adult periodontal care. That is weaker than "MI does not work": the trials are few and biased, and the comparator is itself an active intervention. The practical consequence is to spend chair time on the concrete components (goal, plan, self-monitoring, feedback) whether or not the conversation is formally MI. The early-childhood caries and general-medicine findings are unaffected.
 
 ### 축 2 — Patient-Dentist Communication Skills Framework
 
