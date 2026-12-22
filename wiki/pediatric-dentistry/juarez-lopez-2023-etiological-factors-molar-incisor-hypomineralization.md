@@ -13,9 +13,6 @@ text_filename: juarez-lopez-2023-etiological-factors-molar-incisor-hypomineraliz
 pmid: 37232762
 pmcid: PMC10217283
 tags: [MIH, molar-incisor-hypomineralization, enamel-defect, pediatric-dentistry, etiology, risk-factors, prenatal, postnatal, antibiotics, sr+ma]
-relations:
-  - target: behavioral-dentistry/dental-anxiety/barros-padilha-2023-virtual-reality-and-behaviour-management
-    type: related
 ---
 
 ## Three-line Summary
