@@ -3,19 +3,6 @@ title: "Local Anesthetic Mechanism and IANB Failure in Inflamed Pulp: A Synthesi
 category: overviews
 evidence_level: synthesis
 tags: [local-anesthesia, lidocaine, articaine, IANB, symptomatic-irreversible-pulpitis, anesthetic-failure, supplemental-injection, mechanism, pH, sodium-channel]
-relations:
-  - type: synthesizes
-    target: local-anesthesia/becker-2012-local-anesthetics-pharmacological-considerations
-  - type: synthesizes
-    target: local-anesthesia/li-2025-anesthesia-protocols-symptomatic-irreversible-pulpitis-meta-analysis
-  - type: synthesizes
-    target: local-anesthesia/kanaa-2012-supplementary-techniques-failed-ianb-irreversible-pulpitis
-  - type: synthesizes
-    target: local-anesthesia/ghosh-2025-aceclofenac-intraligamentary-failed-ianb
-  - type: synthesizes
-    target: local-anesthesia/habib-2022-ianb-mepivacaine-articaine-symptomatic-irreversible-pulpitis
-  - type: synthesizes
-    target: local-anesthesia/karunakar-2024-buffered-precooled-lidocaine-ianb-pulpitis
 ---
 
 > [!summary] 한국어 핵심요약
