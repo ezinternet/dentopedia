@@ -28,32 +28,32 @@ relations:
 
 Systematic review and meta-analysis of 22 RCTs (n=816; 505 ARP / 311 spontaneous healing) evaluating biopsy-confirmed histomorphometric outcomes — new bone formation (%), connective tissue (%), and residual graft content (%) — after alveolar ridge preservation versus spontaneous healing; PRISMA 2020, random-effects model, GRADE moderate certainty.
 
-Overall, ARP did not significantly increase new bone formation versus spontaneous healing (MD −5.86%, 95% CI −13.84 to 2.11%, p=0.15, I²=98%); however, PRF/PRP subgroup significantly favored ARP (+16.28%, p<0.0001), xenograft+collagen membrane significantly disfavored ARP (−22.47%, p=0.004), and sensitivity analysis restricted to >3-month biopsies reversed the overall finding in favor of ARP (MD −16.30%, p<0.00001, I²=51%).
+Overall, ARP did not significantly increase new bone formation versus spontaneous healing (MD −5.86%, 95% CI −13.84 to 2.11%, p=0.15, I²=98%); however, PRF/PRP subgroup significantly favored ARP (+16.28%, p<0.0001), xenograft+collagen membrane significantly disfavored ARP (−22.47%, p=0.003–0.04, reported inconsistently), and the >3-month sensitivity estimate was MD −16.30% (p<0.00001, I²=51%), which the text calls favorable to ARP although a negative MD favors spontaneous healing by the paper's own convention, so its direction is unresolved.
 
-Material selection — not ARP per se — determines histological benefit: PRF/PRP improves bone formation, slow-resorbing xenografts leave residual graft burden (pooled 20.49%) and do not improve net bone formation; protocols using xenograft+membrane should account for this trade-off, and longer post-extraction intervals (>3 months) before implant placement may improve bone quality.
+Material selection — not ARP per se — determines histological benefit: PRF/PRP improves bone formation, slow-resorbing xenografts leave residual graft burden (pooled 20.49%) and do not improve net bone formation; protocols using xenograft+membrane should account for this trade-off; the paper does not give a consistent answer on whether waiting >3 months helps.
 
 ## 세줄요약
 
 체계적 고찰 및 메타분석 (Systematic Review + Meta-Analysis, SR+MA) — 22개 무작위대조시험 (Randomized Controlled Trial, RCT) (816명; 치조제 보존술 (Alveolar Ridge Preservation, ARP) 505 / 자연치유 311) — 발치 후 생검으로 확인한 조직형태학적 결과(신생골 형성률·결합조직률·잔존이식재율) 비교; PRISMA 2020, 변량효과 모형, GRADE 중간 확실도.
 
-전체 분석에서 ARP vs 자연치유 신생골 형성 차이는 통계적으로 유의하지 않음(MD −5.86%, p=0.15); 혈소판 농축물 (Platelet-Rich Fibrin, PRF)/PRP 아군은 ARP 유리(+16.28%, p<0.0001), 이종골+교원 차폐막 아군은 ARP 불리(−22.47%, p=0.004), >3개월 추적 민감도 분석에서는 ARP 유의하게 유리(MD −16.30%, p<0.00001).
+전체 분석에서 ARP vs 자연치유 신생골 형성 차이는 통계적으로 유의하지 않음(MD −5.86%, p=0.15); 혈소판 농축물 (Platelet-Rich Fibrin, PRF)/PRP 아군은 ARP 유리(+16.28%, p<0.0001), 이종골+교원 차폐막 아군은 ARP 불리(−22.47%, p=0.003–0.04, reported inconsistently), >3개월 민감도 분석은 MD −16.30%(p<0.00001)인데, 본문은 ARP 유리라고 서술하지만 음수는 이 논문의 기준상 자연치유 유리를 뜻해 방향이 모순됨.
 
-재료 선택이 조직학적 이득을 결정하는 핵심 변수: PRF/PRP는 신생골 형성을 증가시키나, 서서히 흡수되는 이종골은 효과가 없고 잔존이식재(pooled 20.49%)를 남김; 이종골+차폐막 프로토콜은 이 trade-off를 고려해야 하며, 발치 후 >3개월 대기는 골 질 개선에 유리할 수 있음.
+재료 선택이 조직학적 이득을 결정하는 핵심 변수: PRF/PRP는 신생골 형성을 증가시키나, 서서히 흡수되는 이종골은 효과가 없고 잔존이식재(pooled 20.49%)를 남김; 이종골+차폐막 프로토콜은 이 trade-off를 고려해야 하며, >3개월 대기의 이득은 이 논문으로 판단할 수 없음.
 
 ## 한줄요약
-22개 RCT(816명) 조직형태학적 메타분석: ARP vs 자연치유 신생골 전체 유의차 없음(MD −5.86%, p=0.15); PRF/PRP +16.28%(p<0.0001); 이종골+막은 −22.47%(p=0.004); 장기추적 민감도분석 ARP 유리(p<0.00001). GRADE moderate.
+22개 RCT(816명) 조직형태학적 메타분석: ARP vs 자연치유 신생골 전체 유의차 없음(MD −5.86%, p=0.15); PRF/PRP +16.28%(p<0.0001); 이종골+막은 −22.47%(p=0.003–0.04, reported inconsistently); 장기추적 민감도분석은 부호와 서술이 모순되어 방향 불명. GRADE moderate.
 
 ## One-line Summary
-SR+MA of 22 RCTs (n=816) finds no significant overall benefit of ARP on histological new bone formation vs spontaneous healing (MD −5.86%, p=0.15), but PRF/PRP confers +16.28% (p<0.0001), xenograft+membrane yields −22.47% (p=0.004), and long-term sensitivity analysis reverses the trend in favor of ARP.
+SR+MA of 22 RCTs (n=816) finds no significant overall benefit of ARP on histological new bone formation vs spontaneous healing (MD −5.86%, p=0.15), but PRF/PRP confers +16.28% (p<0.0001), xenograft+membrane yields −22.47% (p=0.003–0.04, reported inconsistently), and the long-term sensitivity result is internally contradictory (negative MD described as favoring ARP).
 
 ## Summary
-This 2025 SR+MA from Aristotle University of Thessaloniki synthesizes 22 RCTs (816 patients; 505 ARP / 311 spontaneous healing) on biopsy-confirmed histomorphometric outcomes after socket preservation. The primary analysis found no statistically significant difference in new bone formation between ARP and spontaneous healing (MD −5.86%, 95% CI −13.84 to 2.11%, p=0.15, I²=98%), with extreme heterogeneity limiting interpretation. Subgroup analysis revealed that autologous platelet concentrates (PRF/PRP) significantly improved new bone formation (+16.28%, p<0.0001), while xenograft+collagen membrane reduced it (−22.47%, p=0.004). Mean residual graft content across studies was 20.49%, highlighting the dimensional stability vs bone turnover trade-off inherent to slow-resorbing materials. A sensitivity analysis restricted to studies with >3-month biopsy timing yielded a significant pro-ARP result (MD −16.30%, p<0.00001, I²=51%), suggesting early biopsy timing inflates apparent equivalence. GRADE certainty: moderate (downgraded for risk of bias and inconsistency; no publication bias detected, Egger's p=0.576).
+This 2025 SR+MA from Aristotle University of Thessaloniki synthesizes 22 RCTs (816 patients; 505 ARP / 311 spontaneous healing) on biopsy-confirmed histomorphometric outcomes after socket preservation. The primary analysis found no statistically significant difference in new bone formation between ARP and spontaneous healing (MD −5.86%, 95% CI −13.84 to 2.11%, p=0.15, I²=98%), with extreme heterogeneity limiting interpretation. Subgroup analysis revealed that autologous platelet concentrates (PRF/PRP) significantly improved new bone formation (+16.28%, p<0.0001), while xenograft+collagen membrane reduced it (−22.47%, p=0.003–0.04, reported inconsistently). Mean residual graft content across studies was 20.49%, highlighting the dimensional stability vs bone turnover trade-off inherent to slow-resorbing materials. For studies with >3-month healing, the >3-month sensitivity estimate was MD −16.30% (p<0.00001, I²=51%), which the text calls favorable to ARP although a negative MD favors spontaneous healing by the paper's own convention, so its direction is unresolved. GRADE certainty: moderate (downgraded for risk of bias and inconsistency; no publication bias detected, Egger's p=0.576).
 
 ## Key Contributions
 - Largest histomorphometric RCT-only SR+MA to date: 22 RCTs, 816 patients
 - Resolves paradox: material selection, not ARP per se, determines histological benefit — PRF/PRP superior, xenograft+membrane inferior to spontaneous healing
 - Quantifies residual graft burden: 20.49% mean content occupies socket at biopsy, limiting vital bone fraction
-- Sensitivity analysis on biopsy timing (>3 mo) substantially improves pro-ARP signal, arguing for delayed implant placement protocols
+- The >3-month sensitivity result is internally contradictory and should not be used to argue for or against delayed implant placement
 - GRADE moderate certainty supports cautious clinical guidance — ARP is not universally histologically superior to extraction alone
 
 ## Methodology
@@ -75,10 +75,12 @@ This 2025 SR+MA from Aristotle University of Thessaloniki synthesizes 22 RCTs (8
 |---|---|---|---|---|
 | Overall | −5.86 | −13.84 to 2.11 | 0.15 (NS) | 98% |
 | PRF/PRP subgroup | +16.28 | 7.53–25.03 | <0.0001 | 97% |
-| Xenograft + collagen membrane | −22.47 | −33.59 to −11.34 | 0.004 | 57% |
+| Xenograft + collagen membrane | −22.47 | −33.59 to −11.34 | 0.003 (abstract), 0.04 (text) | 57% |
 | >3 mo sensitivity | −16.30 | −21.61 to −10.98 | <0.00001 | 51% |
 
-Negative MD = spontaneous healing has more new bone; positive = ARP has more.
+Negative MD = spontaneous healing has more new bone; positive = ARP has more. The paper describes two negative results (xenograft + membrane −22.47%, and >3 months −16.30%) as favoring ARP in places; this conflicts with its own convention. Cite the numbers with this caveat.
+
+> Corrected 2026-12-23: an earlier version reported the >3-month result as favoring ARP without noting the contradiction.
 
 **Connective Tissue (secondary)**
 - MD +1.30% (95% CI −3.55 to 6.14%, p=0.61, I²=90%) — not significant
