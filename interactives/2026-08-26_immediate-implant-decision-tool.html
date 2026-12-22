@@ -31,6 +31,7 @@ source_wiki:
 agenda: agenda/2026-08-26_immediate-implant-decision-tool.md
 updated: 2026-12-22
 notes: |
+  updated 2026-12-22: Pitman 2023 원문 대조 — "결손 ≥2mm는 판막 유리"는 원문에 없어 삭제하고 무피판 0.48mm 우위로 정정. Seyssens 2021·2022 수치 명시.
   updated 2026-12-15: 오버뷰 2026-12-08~15 갱신 반영. ① 오귀속 정정 — 5년 생존 97.1%는 Hamilton 2023이 아니라 Wittneben 2023 SR(Hamilton은 선택 인자: 협측 gap >2 mm·근관 감염 부재·2012년 이후 술식). ② IT 25–35 Ncm의 '조기부하'는 즉시식립에서 Type 1B = 근거가 가장 얇은 조합(Gallucci 2026: 1B 91.6%·70개 vs 1A 98.0%·1C 95.0%) 경고 추가, 협조 우려 시 하향 대상을 조기→통상부하(1C)로. ③ ≥35 Ncm은 절벽이 아님(Darriba 2023, 발치와 비특이). ④ 생존 동등 ≠ 결과 동등(Tonetti 2017 RCT) 오판 카드 추가. ⑤ 근단 병소: 반대 MA(de Oliveira-Neto 2019 RR 2.99) 병기. ⑥ gap 이식 대가(Zaki 2021 합병증 RR 3.5)·협측벽 두께별 리모델링(Ferrus 2010 21% vs 43%). ⑦ CTG: Azadi 2025는 'CTG만 두께 유의'이나 재료 간 대부분 NS·PES 1위는 단층 이종 콜라겐 기질, Avila-Ortiz 2026 CTG≈ADM — '대체재보다 우월' 뉘앙스 정정. ⑧ CHA 근거(Tamim 2026). 분기 로직(Type 판정·IT 구간 경계)은 변경 없음.
 ---
 -->
@@ -203,8 +204,8 @@ footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}
     Qian 2023 전향 + Meijer 2024 10년 RCT가 위험관리형 Type 1 가능성을 보였다. 단 <b>술자 숙련 · 정밀 GBR · 환자 협조</b> 셋을 모두 충족할 때. <span class="cite">[확인]</span></div>
   <div class="myth"><span class="x">✗</span> <b>"치근단 병소 있으면 무조건 ARP"</b><br>
     Pranckeviciene 2024 SR+MA(대조 연구 6편, 271명, 생존 99.6% 양군) — 적극 debridement(소파·NaOCl 세척) + 술전 amoxicillin 2g + 1차 봉합 시 <b>비감염 socket과 동등</b>한 결과. 단 반대 MA도 있다 — de Oliveira-Neto 2019(8편, 935개) 감염 socket 실패 RR 2.99(95% CI 1.04–8.56). <b>관리 가능하나 무위험은 아니다.</b> <span class="cite">[확인]</span></div>
-  <div class="myth"><span class="x">✗</span> <b>"판막을 들면 협측골 흡수가 더 크다"</b><br>
-    Pitman 2023 SR+MA — flap vs flapless 차이는 술자·결손 정도에 의존한다. <b>결손 ≥2mm에서는 오히려 판막이 유리</b>하다. <span class="cite">[확인]</span></div>
+  <div class="myth"><span class="x">✗</span> <b>"판막을 들어도 협측골 흡수는 같다"</b><br>
+    Pitman 2023 SR+MA(RCT 5편, 대부분 온전한 발치와) — <b>무피판이 수평 협측 골을 0.48mm 더 보존</b>했고 생존은 같았다. 결손 발치와에서 어느 쪽이 나은지는 비교하지 않았다. <span class="cite">[확인]</span></div>
   <div class="myth"><span class="x">✗</span> <b>"즉시부하는 위험하다"</b><br>
     Esposito 2015 · Wittneben 2023 — 적절한 환자 선택 시 동등한 결과. <b>결정인자는 1차 안정성이지 timing 자체가 아니다.</b> <span class="cite">[확인]</span></div>
   <div class="myth"><span class="x">△</span> <b>"생존율이 같으니 즉시식립도 결과가 같다"</b> — 반만 맞다<br>
@@ -340,9 +341,9 @@ footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}
     if(type===1){
       var flap = (P==="d2"||P==="d25"||P==="d5");
       A3.push(box(flap?"r-mid":"r-go", flap?"판막 거상 + GBR":"무피판 + 구개측 위치",
-        (flap? "결손이 2mm 이상이므로 <b>판막을 든다</b> — Pitman 2023 SR+MA에서 결손 ≥2mm는 판막이 유리하다. GBR + dPTFE 막 + 1차 봉합 또는 open healing."
+        (flap? "협측 결손이 있으므로 GBR 시야와 막 고정을 위해 <b>판막을 든다</b>. 비교 임상시험으로 확인된 우위는 아니며(Pitman 2023은 대부분 온전한 발치와), Cosyn 2026은 협측 열개에서도 무피판을 권한다. GBR + dPTFE 막 + 1차 봉합 또는 open healing."
              : "무피판으로 협측 plate를 보존하고, <b>협측에서 ≥2mm 구개측</b>에 위치시킨다 — Staas 2026 3년 CBCT에서 협측 crest 보존 효과. ")+
-        "<br><b>Jumping gap ≥2mm면 이종골 충전</b> — Sanz 2017 RCT: 협측 흡수 −0.46 vs −0.84mm. Seyssens 2022 SR+MA(15 RCT, n=577)도 경조직 보존 유의. 대가도 있다 — 협측 흡수 −0.52mm 대신 전체 합병증 RR 3.5 <span class='cite'>Zaki 2021 SR+MA</span>. 간극을 채워도 외측 협측벽 흡수는 막지 못한다."+
+        "<br><b>Jumping gap ≥2mm면 이종골 충전</b> — Sanz 2017 RCT: 협측 흡수 −0.46 vs −0.84mm. Seyssens 2022 SR+MA(15 RCT, n=577)는 간극 이식 시 수평 협측 골 흡수 0.59mm(54%) 감소. 대가도 있다 — 협측 흡수 −0.52mm 대신 전체 합병증 RR 3.5 <span class='cite'>Zaki 2021 SR+MA</span>. 간극을 채워도 외측 협측벽 흡수는 막지 못한다."+
         (P==="thin"?"<br>협측 &lt;1mm이므로 <b>얇은 contour GBR 층</b>을 추가한다. 협측벽 ≤1mm는 16주 수평 치조제 감소가 43%로 &gt;1mm(21%)의 두 배였다 <span class='cite'>Ferrus 2010, n=93</span>.":"")));
       if(si.reg==="mol"){
         A3.push('<div class="info"><b>구치부 — 치근간 중격(inter-radicular septum)에 정착</b>시켜 1차 안정성을 얻는다. 중격 골량이 부족하면 골밀도화(Osseodensification)로 중격을 확장·치밀화한다.</div>');
@@ -365,7 +366,7 @@ footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}
     var A4=[], provOK = (type===1 && it!==null && it>=35 && coop && P!=="d25" && P!=="d5");
     if(type===1 && S.esth==="hi"){
       A4.push(box("r-go","심미부 1차 선택 — CTG + 즉시 임시보철",
-        "결합조직이식(CTG, 구개 또는 결절 채취)이 표준이다 — Seyssens 2021 SR+MA(8편 n=409): 협측 midfacial 치은퇴축 유의 감소. Azadi 2025 Bayesian NMA(21 RCT)에서 <b>연조직 두께를 유의하게 늘린 것은 CTG뿐</b>이었으나 재료 간 차이는 대부분 비유의였고 PES 순위 1위는 단층 이종 콜라겐 기질이었다. 식립 시 점막 두께는 CTG ≈ 무세포 진피 기질(ADM)(Avila-Ortiz 2026 NMA, 즉시식립 비특이). <b>CTG가 기준이지만 '모든 대체재보다 우월'은 과장</b>이다."));
+        "결합조직이식(CTG, 구개 또는 결절 채취)이 표준이다 — Seyssens 2021 SR+MA(8편 n=409): 협측 midfacial 치은퇴축 0.41mm 감소, PES는 차이 없음. Azadi 2025 Bayesian NMA(21 RCT)에서 <b>연조직 두께를 유의하게 늘린 것은 CTG뿐</b>이었으나 재료 간 차이는 대부분 비유의였고 PES 순위 1위는 단층 이종 콜라겐 기질이었다. 식립 시 점막 두께는 CTG ≈ 무세포 진피 기질(ADM)(Avila-Ortiz 2026 NMA, 즉시식립 비특이). <b>CTG가 기준이지만 '모든 대체재보다 우월'은 과장</b>이다."));
     } else if(type===1){
       A4.push(box("r-info","심미 요구가 낮은 부위","CTG는 필수가 아니다. jumping gap 골이식과 emergence profile 조형에 집중한다."));
     }
