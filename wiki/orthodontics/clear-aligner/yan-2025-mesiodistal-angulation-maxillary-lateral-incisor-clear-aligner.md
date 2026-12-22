@@ -25,7 +25,7 @@ relations:
 
 Retrospective CBCT study (27 patients, 54 maxillary lateral incisors; Angle class I/II, four-premolar extraction, clear aligner) measuring mesiodistal angulation change T0 (pretreatment) to T1 (refinement) under three factors: attachment presence, retraction sequence, and horizontal movement distance.
 
-Lateral incisors showed significant distal inclination (p<0.001); attachment reduced distal tipping (88.4% vs 86.9% accuracy, p<0.001); canine-first retraction best preserved angulation vs en masse (p<0.001); horizontal movement >4mm and >7mm were dose-dependent risk thresholds (p<0.001); crown-to-root ratio had no effect (p>0.05).
+Lateral incisors showed significant distal inclination (p<0.001); attachments reduced the angulation change (−5.65° vs −8.25°, p<0.001), although movement accuracy was nearly the same (88.4% vs 86.9%; not clinically significant per the authors); canine-first retraction preserved angulation better than en masse (p<0.001) and frog-pattern (p=0.004); horizontal movement >4mm and >7mm were dose-dependent risk thresholds (p<0.001); crown-to-root ratio had no effect (p>0.05).
 
 Clear aligner extraction treatment plans should include attachments and canine-first retraction sequence as the two primary design choices to protect maxillary lateral incisor mesiodistal angulation.
 
@@ -33,7 +33,7 @@ Clear aligner extraction treatment plans should include attachments and canine-f
 
 후향적 CBCT 연구(27명, 상악 측절치 54개; Angle I·II급, 소구치 4개 발치, 투명교정) — 전처치(T0)→재치료(T1) 근원심 경사 (Mesiodistal Angulation, MDA) 변화를 첨부장치 유무·후퇴 순서·수평 이동 거리로 비교.
 
-측절치에서 원심 경사가 유의하게 발생(p<0.001); 첨부장치가 원심 경사 감소(88.4% vs 86.9%, p<0.001); 견치 우선 후퇴 (Canine-First Retraction)가 일괄 후퇴 (En Masse Retraction)보다 각도 보존 우수(p<0.001); 수평 이동 >4mm·>7mm가 용량의존적 위험 임계값(p<0.001); 치관-치근 비율 영향 없음(p>0.05).
+측절치에서 원심 경사가 유의하게 발생(p<0.001); 첨부장치가 각도 변화 감소(−5.65° vs −8.25°, p<0.001), 단 이동 정확도 차이(88.4% vs 86.9%)는 저자도 임상적으로 유의하지 않다고 봄; 견치 우선 후퇴 (Canine-First Retraction)가 일괄 후퇴 (En Masse Retraction)(p<0.001)·개구리 패턴(p=0.004)보다 각도 보존 우수; 수평 이동 >4mm·>7mm가 용량의존적 위험 임계값(p<0.001); 치관-치근 비율 영향 없음(p>0.05).
 
 발치 투명교정 치료계획 시 첨부장치 추가와 견치 우선 후퇴 순서가 상악 측절치 근원심 경사 보호를 위한 두 핵심 설계 조치.
 
@@ -66,7 +66,7 @@ The lateral incisor is biomechanically vulnerable in clear aligner extraction tr
 |---|---|---|
 | Overall T0→T1 angulation | Significant distal inclination | <0.001 |
 | Bilateral symmetry | No significant difference (data merged) | >0.05 |
-| Attachment vs nonattachment | Attachment: less distal tipping (88.4% vs 86.9% accuracy) | <0.001 |
+| Attachment vs nonattachment | Attachment: smaller angulation change (−5.65° vs −8.25°); accuracy 88.4% vs 86.9%, not clinically significant per authors | <0.001 |
 | En masse vs canine-first | En masse: more distal inclination | <0.001 |
 | Canine-first vs frog-pattern | Canine-first: less distal inclination | 0.004 |
 | En masse vs frog-pattern | Not significant | >0.05 |
