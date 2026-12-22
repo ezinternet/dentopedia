@@ -19,7 +19,6 @@ In-vitro study (n=72 molars, 9 groups) of IPS e.max CAD occlusal veneers: only t
 
 minimum thickness of 0.7–1.0 mm recommended.
 
-(incomplete)
 
 ## 세줄요약
 
@@ -27,7 +26,6 @@ In-vitro 연구 (n=72 구치, 9개 군): IPS e.max CAD 교합면 비니어 (리�
 
 최소 두께 0.7–1.0 mm 권고.
 
-(incomplete)
 
 ## 1. Document Information
 
@@ -35,7 +33,7 @@ In-vitro 연구 (n=72 구치, 9개 군): IPS e.max CAD 교합면 비니어 (리�
 - **Publication Date**: August 2015
 - **DOI**: 10.1016/j.dental.2015.04.017
 - **Study Type**: In-vitro laboratory study
-- **Sample Size**: 72 extracted human molars (3 groups × 8 subgroups × 3 thickness levels, N=24 per main group)
+- **Sample Size**: 72 extracted human molars (3 substrate groups of 24, each in 3 thickness subgroups)
 - **Funding/COI**: Materials provided free of charge by Ivoclar Vivadent; restorations manufactured free by Absolute Ceramics/Biodentis GmbH
 
 ## 2. Key Contributions
@@ -43,7 +41,7 @@ In-vitro 연구 (n=72 구치, 9개 군): IPS e.max CAD 교합면 비니어 (리�
 1. Established that 0.7 mm (fissure) / 1.0 mm (cusp) is the minimum viable thickness for full-coverage occlusal LDS veneers under masticatory simulation.
 2. Demonstrated that bonding to dentin or composite resin provides significantly higher fracture resistance than enamel-only bonding when ceramic thickness is reduced.
 3. Showed that only the thickest subgroup achieved 100% survival through 600,000 loading cycles without any macroscopic damage; thinner groups had survival rates of 50–100% (with some damage) and 12.5–75% (without damage).
-4. Median final fracture loads ranged 610–3390 N across groups, with thickness being the most influential variable.
+4. Median final fracture loads ranged 610–3390 N across groups.
 
 ## 3. Methodology and Architecture
 
@@ -53,9 +51,8 @@ In-vitro 연구 (n=72 구치, 9개 군): IPS e.max CAD 교합면 비니어 (리�
 - Group 3 (Enamel + Composite): Preparation into an existing occlusal composite filling
 
 **Thickness Subgroups**:
-- Thin: 0.3 mm fissure / 0.6 mm cusp
-- Medium: 0.5 mm fissure / 0.8 mm cusp
-- Thick: 0.7 mm fissure / 1.0 mm cusp
+- Three levels from 0.3 to 0.7 mm at the fissure and 0.6 to 1.0 mm at the cusp
+- Thickest: 0.7 mm fissure / 1.0 mm cusp
 
 **Restoration Material**: IPS e.max CAD (lithium disilicate glass-ceramic, Ivoclar Vivadent)
 
@@ -74,17 +71,17 @@ In-vitro 연구 (n=72 구치, 9개 군): IPS e.max CAD 교합면 비니어 (리�
 
 ## 4. Key Results and Benchmarks
 
-| Thickness | Bonding Surface | Survival (no damage) | Median Fracture Load |
-|---|---|---|---|
-| 0.7/1.0 mm (thick) | All groups | 100% | 3200–3390 N |
-| 0.5/0.8 mm (medium) | Enamel only | ~50% | ~610 N |
-| 0.5/0.8 mm (medium) | Dentin/composite | ~75–87.5% | ~1800–2200 N |
-| 0.3/0.6 mm (thin) | Enamel only | 12.5% | ~610 N |
-| 0.3/0.6 mm (thin) | Dentin/composite | ~50% | ~1200–1700 N |
+Per-subgroup survival and fracture loads are in the full-text tables, which are not held (publisher preview only). The abstract reports:
 
-- Thickness had a statistically significant influence on fracture resistance (p ≤ 0.05)
-- In thinner groups, dentin or composite bonding was significantly stronger than enamel-only (p ≤ 0.05)
-- No significant differences between dentin and composite bonding surfaces
+| Outcome | Result |
+|---|---|
+| Survival without damage, thickest subgroups (0.7/1.0 mm) | 100% |
+| Survival without damage, other subgroups | 12.5–75% |
+| Survival with some damage, other subgroups | 50–100% |
+| Median fracture resistance, range across subgroups | 610–3390 N |
+
+- Ceramic thickness had a statistically significant influence on fracture resistance (p ≤ 0.05)
+- With thinner ceramic, luting to dentin or composite gave significantly higher fracture resistance than enamel only (p ≤ 0.05)
 
 ## 5. Limitations and Future Work
 
@@ -107,5 +104,5 @@ In-vitro 연구 (n=72 구치, 9개 군): IPS e.max CAD 교합면 비니어 (리�
 - **IPS e.max CAD**: CAD/CAM lithium disilicate glass-ceramic block (Ivoclar Vivadent); high-strength all-ceramic
 - **Self-etching primer**: Adhesive primer that conditions tooth surface without separate acid etching step; combines etchant + primer
 - **Multilink Automix**: Dual-cure composite resin luting cement (Ivoclar Vivadent)
-- **Masticatory simulation (chewing simulator)**: In-vitro device simulating cyclic occlusal loading; 600,000 cycles at 10 kg ≈ roughly 2 years of clinical use
+- **Masticatory simulation (chewing simulator)**: In-vitro device simulating cyclic occlusal loading; 600,000 cycles at 10 kg
 - **Thermal cycling**: Alternating hot/cold water baths to simulate oral thermal stresses and accelerate material aging
