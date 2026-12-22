@@ -63,7 +63,7 @@ PRISMA; PubMed/MEDLINE, Embase, CENTRAL (1995 to 15 Aug 2025); randomized or qua
 | Sodium/multi-electrolyte drinks | 3 studies | Lower experimentally induced cramp susceptibility; less cramp severity in cirrhosis (pickle juice) |
 | Calcium, potassium | 0 | No eligible trials |
 
-Risk of bias was low to moderate overall; older community trials and small crossover studies had some concerns. The direction convention of the pooled RR 1.35 is not stated in the abstract or text (a ratio above 1 would normally mean more events), so the magnitude should be read cautiously.
+Risk of bias was low to moderate overall; older community trials and small crossover studies had some concerns. Per the forest-plot legend, the pooled RR 1.35 is for achieving at least 50% reduction in cramp frequency, so a value above 1 favors magnesium.
 
 **Relation to masticatory-muscle pain care.** The authors cite a recent RCT of local magnesium sulphate injection into the masseter that reduced pain and improved function in TMD myalgia (not part of this review's pooled data). Apart from that, the evidence is extrapolated from non-TMD cramps and does not support adding systemic magnesium to TMD management. Compared with held pages on manual therapy, botulinum toxin, and general myogenous-TMD care, this paper adds only a mechanistic and negative-signal perspective, not a usable treatment estimate.
 
