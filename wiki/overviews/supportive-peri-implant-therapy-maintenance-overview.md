@@ -16,6 +16,8 @@ source_papers:
   - wiki/implants/peri-implantitis/lanzetti-2024-full-arch-prostheses-supportive-peri-implant-care.md
   - wiki/implants/peri-implantitis/mojaver-2025-supportive-peri-implant-therapy-efficacy-sr.md
   - wiki/implants/peri-implantitis/ramseier-2024-diagnostic-measures-monitoring-follow-up.md
+  - wiki/implants/survival/jung-2021-gbr-22-24-year-maintenance-cohort.md
+  - wiki/bone-regeneration/brunello-2026-global-consensus-maintenance.md
 relations:
   - type: extends
     target: mojaver-2025-supportive-peri-implant-therapy-efficacy-sr
@@ -119,6 +121,13 @@ So the **action** (risk-based recall, validated monitoring, full-arch removal ca
 4. **Smokers and diabetics**: shorten intervals and reinforce home care; these groups have the strongest risk amplification and the weakest reporting (Mojaver gap).
 5. **When mechanical debridement fails to quell inflammation**, add **aPDT** as the best-supported adjunct; do not rely on laser or growth-factor gels for additive benefit.
 6. **Treat this as the prevention/maintenance axis** that sits upstream of active disease treatment in [[overviews/peri-implantitis-management-overview]] — measurement and risk-based recall keep mucositis from progressing to peri-implantitis.
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[implants/survival/jung-2021-gbr-22-24-year-maintenance-cohort]] [prospective] — controlled trial followed for 22–24 years: implant survival was 89.3% and 90.2% at GBR sites and 93.8% in pristine bone (p=0.79), with stable bone levels. Regenerated sites under maintenance do not need a separate long-term prognosis, though only 39 of 72 patients remained.
+- [[bone-regeneration/brunello-2026-global-consensus-maintenance]] [consensus] — survey of 116 experts: consensus for annual full-mouth pocket charts (85.4%) and annual intraoral radiographs (78.5%) after maxillary augmentation; routine CBCT was rejected (77.7%). Expert opinion.
 
 ## Related Papers
 - [[implants/peri-implantitis/mojaver-2025-supportive-peri-implant-therapy-efficacy-sr]] — efficacy backbone; 25-study SR quantifying the PD/BoP/bone-loss payoff of risk-based vs fixed/no maintenance
