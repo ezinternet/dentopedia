@@ -17,10 +17,6 @@ tags: [3Y-TZP, zirconia, surface-grinding, polishing, phase-transformation, flex
 relations:
   - target: dental-materials/zirconia/kosmac-1999-grinding-sandblasting-flexural-strength-zirconia
     type: extends
-  - target: dental-materials/zirconia/caglar-2018-the-effect-of-various-polishing
-    type: related
-  - target: dental-materials/zirconia/candido-2022-effect-of-grinding-and-regenerative
-    type: related
 ---
 
 ## Three-line Summary
