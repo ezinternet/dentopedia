@@ -13,16 +13,6 @@ pmcid: "PMC4048120"
 text_path: /Users/oracleneo/llm-wiki/papers/pellicer-chover-2014-single-blind-randomized-clinical-trial.txt
 text_filename: pellicer-chover-2014-single-blind-randomized-clinical-trial.txt
 tags: [immediate-implants, delayed-implants, full-arch, mandibular, immediate-loading, RCT, bone-loss, peri-implant-health]
-relations:
-  - target: implants/full-arch/malo-2007-all-on-four-immediate-function
-    type: complements
-    reason: "Both evaluate immediate loading protocols for full-arch rehabilitation; Malo 2007 is the seminal All-on-4 paper, this RCT provides comparative data on immediate vs delayed placement"
-  - target: implants/full-arch/chen-2019-systematic-review-immediate-loading
-    type: supports
-    reason: "Chen 2019 SR includes this RCT in its analysis of immediate loading outcomes"
-  - target: implants/full-arch/gallucci-2009-immediate-implants-full-arch
-    type: relates_to
-    reason: "Gallucci 2009 also evaluates immediate implants for full-arch but with different protocol"
 ---
 
 ## Three-line Summary
