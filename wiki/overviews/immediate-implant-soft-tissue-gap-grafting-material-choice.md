@@ -70,10 +70,10 @@ Adjacent overviews treat the *procedural* yes/no of these variables: [[overviews
 | [[immediate-implant/gap-grafting/liu-2023-collagen-immediate-implant-soft-hard-tissue-sr-ma]] | sr+ma | 7 RCT / 205 pt | gap (hard) | Collagen + bone graft → better buccal thickness & esthetics vs graft alone; failure/soft-tissue NS. |
 | [[immediate-implant/gap-grafting/elsheikh-2023-prf-xenograft-alloplastic-immediate-implant]] | (gap fillers) | RCT | gap (hard) | Head-to-head PRF vs xenograft vs alloplast as gap fillers. |
 | [[immediate-implant/gap-grafting/sanz-2017-bone-graft-gap-immediate-implant-rct]] | rct | esthetic zone | gap (hard) | Gap grafting preserves buccal contour (anchor RCT). |
-| [[immediate-implant/gap-grafting/seyssens-2022-immediate-implant-socket-grafting-sr-ma]] | sr+ma | 15 RCT / n=577 | gap (hard) | Socket grafting reduces buccal bone loss; gap ≥2 mm threshold. |
+| [[immediate-implant/gap-grafting/seyssens-2022-immediate-implant-socket-grafting-sr-ma]] | sr+ma | 15 RCT / n=577 | gap (hard) | Socket grafting cuts horizontal buccal resorption by 0.59 mm (54%) and midfacial recession by 0.58 mm; no gap threshold in the abstract. |
 | [[immediate-implant/esthetic-soft-tissue/aldhohrah-2022-soft-tissue-augmentation-immediate-delayed-sctg-sr-ma]] | sr+ma | 12 studies | soft | SCTG vs others: BTT +0.74, MGL +0.5, PES +0.79, MBL −0.11 mm — strongest soft-tissue anchor. |
 | [[immediate-implant/esthetic-soft-tissue/de-angelis-2021-soft-tissue-augmentation-immediate-implant-sr-ma]] | sr+ma | 7 studies / 272 pt | soft | SCTG at IIPP: MBML −0.54 mm recession (WMD, p<0.001), FSTT +0.79 mm (WMD, p<0.001), MBL −0.13 mm (WMD, p<0.001) at 12 months; I²=0–16%. |
-| [[immediate-implant/esthetic-soft-tissue/seyssens-2021-immediate-implant-connective-tissue-graft-sr-ma]] | sr+ma | esthetic zone | soft | CTG reduces midfacial recession ~0.4–0.7 mm. |
+| [[immediate-implant/esthetic-soft-tissue/seyssens-2021-immediate-implant-connective-tissue-graft-sr-ma]] | sr+ma | esthetic zone | soft | CTG reduces midfacial recession by 0.41 mm (95% CI 0.21–0.61); PES NS. |
 | [[immediate-implant/esthetic-soft-tissue/azadi-2025-soft-tissue-grafting-immediate-implant-bayesian-nma]] | sr+ma (NMA) | 21 RCT | soft | Bayesian ranking: CTG > PRF/allo/xeno collagen matrices. |
 | [[immediate-implant/esthetic-soft-tissue/torra-moneny-2024-connective-tissue-grafts-immediate-implant-sr-ma]] | sr+ma | 5 RCT / 245 pt | soft | CTG maintains gingival level (MD 0.09 mm, NS trend) — level-keeping, not volume-adding. |
 | [[immediate-implant/esthetic-soft-tissue/fettouh-2024-soft-tissue-volume-midfacial-gingival-immediate-implant]] | rct | 39 sites | soft | CTG −0.74 vs bone graft −0.98 vs healing abutment −1.54 mm; CTG cuts volume loss 5-fold. |
@@ -82,7 +82,7 @@ Adjacent overviews treat the *procedural* yes/no of these variables: [[overviews
 | [[implants/soft-tissue/rios-osorio-2025-xcm-vs-ctg-fgg-implant-soft-tissue-sr-ma]] | sr+ma | 17 RCT | soft | XCM subtype matters: crosslinked VCMX = CTG (MD 0.02 mm, NS); non-crosslinked XCM < CTG (MD −0.27 mm, P=0.01); FGG > XCM for KMW +1.47 mm. |
 | [[implants/soft-tissue/thoma-2021-soft-tissue-management-implants-eao-consensus]] | consensus | 6th EAO | soft | STA reduces mid-buccal recession + thickens mucosa at immediate placement; autograft tendency > substitute; timing unclear. |
 | [[immediate-implant/esthetic-soft-tissue/rondone-2024-tissue-grafts-immediate-implant-sr-ma]] | sr+ma | — | soft | Tissue grafts at immediate implants — esthetic benefit. |
-| [[immediate-implant/esthetic-soft-tissue/sutariya-2022-soft-tissue-immediate-provisionalization-sr-ma]] | sr+ma | — | soft | PES-centered soft-tissue/provisional synthesis. |
+| [[immediate-implant/esthetic-soft-tissue/sutariya-2022-soft-tissue-immediate-provisionalization-sr-ma]] | sr+ma | — | soft | IP: PES +1.54 (only 2 of 7 studies had a comparison group); midfacial recession NS. |
 | [[immediate-implant/esthetic-soft-tissue/dutra-2025-customized-healing-abutments-immediate-implants]] | (CHA) | — | soft | Customized healing abutment — socket sealing, contour support. |
 | [[immediate-implant/esthetic-soft-tissue/elgendi-2025-peri-implant-soft-tissue-conditioning]] | — | — | soft | Soft-tissue conditioning at immediate implants. |
 
