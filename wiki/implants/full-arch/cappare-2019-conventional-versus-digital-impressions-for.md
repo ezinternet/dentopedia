@@ -13,16 +13,6 @@ pmcid: "PMC6427545"
 text_path: /Users/oracleneo/llm-wiki/papers/cappare-2019-conventional-versus-digital-impressions-for.txt
 text_filename: cappare-2019-conventional-versus-digital-impressions-for.txt
 tags: [digital-impressions, intraoral-scanner, conventional-impression, full-arch, maxillary, immediate-loading, all-on-6, RCT, bone-loss, procedural-time, Carestream-CS-3600]
-relations:
-  - target: implants/full-arch/gh erlone-2016-conventional-versus-digital-all-on-four
-    type: complements
-    reason: "Gherlone 2016 also compared conventional vs digital for All-on-4; this RCT extends to All-on-6 maxillary with 2-year follow-up"
-  - target: implants/full-arch/papaspyridakos-2017-digital-workflow-fixed-implant-rehab
-    type: supports
-    reason: "Papaspyridakos 2017 concluded digital more accurate for full-arch; this RCT confirms equivalence in clinical outcomes"
-  - target: implants/full-arch/ferrini-2018-digital-vs-traditional-posterior-maxillary
-    type: relates_to
-    reason: "Ferrini 2018 (same group) compared digital vs traditional for posterior maxillary with 3-year follow-up"
 ---
 
 ## Three-line Summary
@@ -109,7 +99,7 @@ This prospective randomized clinical trial compared conventional versus digital 
 
 | Paper | Relation | Notes |
 |-------|----------|-------|
-| gh erlone-2016-conventional-versus-digital-all-on-four | Complements | Gherlone 2016 compared conventional vs digital for All-on-4; this RCT uses All-on-6 maxillary |
+| gherlone-2016-conventional-versus-digital-all-on-four | Complements | Gherlone 2016 compared conventional vs digital for All-on-4; this RCT uses All-on-6 maxillary |
 | papaspyridakos-2017-digital-workflow-fixed-implant-rehab | Supports | Papaspyridakos 2017 found digital more accurate in vitro; this RCT confirms clinical equivalence |
 | ferrini-2018-digital-vs-traditional-posterior-maxillary | Relates to | Same research group (Ferrini/Cappare); 3-year follow-up for posterior maxillary with 1 straight + 1 tilted implant |
 | ender-2015-in-vitro-accuracy-full-arch | Context | Ender & Mehl 2015 in vitro accuracy comparison of conventional vs digital full-arch |
