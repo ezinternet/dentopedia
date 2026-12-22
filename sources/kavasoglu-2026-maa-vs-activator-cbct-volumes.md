@@ -27,7 +27,7 @@ tags:
 투명교정 서베일런스 2026-09 — Invisalign MAA의 골격 용적 효과를 3D CBCT로 평가한 최초 RCT 중 하나. 기존 [[wiki/orthodontics/clear-aligner/huang-2026-clear-aligner-mandibular-advancement-vs-functional-class-ii-sr-ma]] SR+MA의 2D 세팔로 분석 한계를 3D 용적 분석으로 보완하는 근거.
 
 ## One-line Summary
-RCT (n=55, CVM 2-3, ~8 months): Invisalign MAA and Activator produced equivalent CBCT volumetric changes in mandible and maxilla vs. untreated controls, suggesting short-term Class II correction is predominantly positional, not skeletal.
+RCT (n=55, CVM 2-3, ~8 months): Invisalign MAA and Activator showed no significant CBCT volumetric difference in mandible or maxilla vs. untreated controls, suggesting short-term Class II correction is predominantly positional, not skeletal.
 
 ## 한줄요약
 RCT (n=55, 성장기 Class II, 약 8개월): Invisalign MAA와 Activator 모두 비처치군 대비 하악·상악 골 용적 변화에서 유의한 차이 없음 — 단기 II급 교정은 용적 성장보다 위치 변화(위치적 적응) 주도.
