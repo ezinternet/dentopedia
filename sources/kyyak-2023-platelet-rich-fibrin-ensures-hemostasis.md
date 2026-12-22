@@ -57,9 +57,9 @@ PRF와 GS 모두 봉합과 함께 사용할 수 있는 지혈 삽입재이며 �
 
 - Patients: mean age 71 ± 2.8 y (45-89), 11 F / 10 M, 3 smokers; rivaroxaban 9, apixaban 7, edoxaban 5; indications AF 9, DVT 10, PE 2.
 - Oozing at 28 sites: 24 stopped at 30 min, 2 at 1 h, 2 at 1.5 h; no hemorrhage, no bleeding after 1.5 h or at day 7; PRF vs GS no difference (all p>0.05).
-- By drug: events rivaroxaban 18, apixaban 14, edoxaban 10 (p=0.15 t-test; p=0.45 Kruskal-Wallis); both 1.5-h cases were apixaban.
+- By drug: the text calls these "bleeding events", but rivaroxaban 18, apixaban 14, edoxaban 10 sum to all 42 sites (oozing occurred at 28), so they are sites per drug; no difference (p=0.15 t-test; p=0.45 Kruskal-Wallis); both 1.5-h cases were apixaban.
 - Location: mandible 18 vs maxilla 10 events (p=0.0008 t-test; p=0.02 KWT); posterior 16 vs anterior 12 (p=0.03 t-test; p=0.23 KWT).
-- Time since last FXa dose not associated with bleeding (p=0.1875); no creatinine correlation (max 1.28 mg/dl; not tested statistically).
+- Time since last FXa dose not associated with bleeding (R²=0.1875); no creatinine correlation (max 1.28 mg/dl; not tested statistically).
 
 ## 5. Limitations and Future Work
 
