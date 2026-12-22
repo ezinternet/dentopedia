@@ -71,7 +71,7 @@ The authors advocate routine collagen membrane coverage of the lateral window, b
 - Groups balanced: age 46.07±7.12 (membrane) vs 46.60±7.62 (no membrane), p=0.845; sex 7M/8F vs 8M/7F, p=0.715. No sex difference in any histomorphometric variable (independent t-test).
 - **Histology**: all specimens showed newly formed trabeculae of both mature lamellar and unorganized woven bone, with larger osteocyte lacunae and higher osteocyte density; no prominent inflammation (scarce inflammatory cells at most), no necrosis, no foreign-body reaction in either arm.
 - **Correlations, no-membrane arm**: connective tissue vs native bone r=−0.674 (p=0.006); connective tissue vs new bone r=−0.699 (p=0.004); native vs new bone r=0.984 (p<0.001).
-- **Correlations, membrane arm**: only native vs new bone reached significance, and inversely: r=−0.515 (p=0.050); connective tissue vs native r=−0.098 (p=0.727); connective tissue vs new bone r=−0.346 (p=0.206).
+- **Correlations, membrane arm**: only native vs new bone reached significance, and inversely: r=−0.515 (p=0.050); connective tissue vs native r=0.098 (p=0.727); connective tissue vs new bone r=−0.346 (p=0.206).
 - **Reported comparisons with prior work**: concordant with Wallace et al. (absorbable vs non-absorbable no difference, more connective tissue without membrane), Tarnow et al. (~2× vital bone with membrane), Choi et al. (less connective tissue with absorbable membrane) and Barone et al. (lower connective tissue with membrane, vital-bone difference not significant); discordant with Schulten et al. (membrane not beneficial, lower osteoid density).
 - **Not measured**: implant survival, MBL, graft volume change (CBCT taken but not reported as an outcome), soft-tissue outcomes.
 
