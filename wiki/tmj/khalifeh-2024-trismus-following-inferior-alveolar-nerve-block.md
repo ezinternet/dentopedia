@@ -87,7 +87,7 @@ Management was staged over 50 days. Early conservative measures (warm applicatio
 
 ### Prognosis Framework
 
-- **Acute iatrogenic trismus**: typically resolves in 2–6 weeks (range 4–20 weeks) with appropriate management
+- **Acute iatrogenic trismus**: typically resolves in about 6 weeks (range 4–20 weeks) with appropriate management
 - **Risk of chronicity**: inadequate early management → scar tissue → progressive fibrotic restriction → requires aggressive physiotherapy, pharmacotherapy, or surgical intervention
 
 ## Related Papers
