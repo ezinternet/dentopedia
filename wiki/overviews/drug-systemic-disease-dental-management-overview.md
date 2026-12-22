@@ -366,6 +366,15 @@ NRS (Numeric Rating Scale)를 outcome으로.
 
 ---
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[implants/survival/aghaloo-2019-systemic-diseases-medications-implant-osseointegration-sr]] [sr, abstract-only] — ITI consensus review: well-controlled diabetes, osteoporosis, HIV and cardiovascular disease lack direct evidence of reduced osseointegration; SSRIs and PPIs show preliminary negative effects; antiresorptives raise osteonecrosis risk rather than integration failure.
+- [[periodontics/botelho-2022-umbrella-review-oral-systemic]] [sr+ma] — umbrella review of 293 meta-analyses: oral disease, mainly periodontitis, is strongly associated with 28 non-communicable diseases, but only 10.3% of the reviews were of high or moderate quality. The associations are not evidence that dental treatment changes systemic outcomes.
+- [[implants/survival/kim-2026-dental-implant-osteoporosis-osteosclerosis]] [narrative-review] — narrative review of 30 studies: implant survival in osteoporosis is 97.9–100% short term and 82.6–94.1% at 5–10 years; in osteosclerotic lesions it depends on the lesion (localised COD 100% vs florid COD 66.7%).
+- [[drug/systemic-disease/tahamtan-2020-the-effects-of-statins-on]] [narrative-review] — narrative review of statins: local adjunctive statins improve periodontal clinical parameters, while implant and pulp data are mostly preclinical. It gives no reason to start a systemic statin for dental purposes.
+
 ## Related Papers
 
 ### 신규 추가 (2026-09) — 항고혈압약·임플란트
