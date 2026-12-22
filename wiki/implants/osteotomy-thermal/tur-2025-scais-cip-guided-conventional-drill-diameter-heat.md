@@ -11,9 +11,6 @@ category: [implants/osteotomy-thermal]
 evidence_level: in-vitro
 source_collection: pubmed-abstract
 tags: [S-CAIS, guided-surgery, conventional-drilling, CIP, drill-diameter, irrigation, heat-generation, stainless-steel, BoneSim, automated-apparatus, Medical-University-Vienna]
-relations:
-  - type: related
-    target: gokce-uckun-2025-guided-surgery-cold-irrigation-temperature
 ---
 
 ## Three-line Summary
