@@ -28,7 +28,7 @@ Prospective quality-assessment study of 127 single-tooth radiographs taken with 
 
 80% showed no quality defects; periapical bone was diagnostic in 86%; field of view was adequate in 84%; unexpected clinically important secondary findings appeared in 61% of images.
 
-Handheld mobile radiography achieves image quality comparable to conventional wall-mounted units, supporting its use for domiciliary dental care and the legal justification of surgical procedures in nursing-home patients.
+Handheld mobile radiography met quality criteria at rates similar to published wall-mounted benchmarks (no side-by-side comparison), supporting its use for domiciliary dental care and the legal justification of surgical procedures in nursing-home patients.
 
 ## 세줄요약
 
@@ -36,7 +36,7 @@ Handheld mobile radiography achieves image quality comparable to conventional wa
 
 화질 결함 없음 80%; 치근단 (periapical) 골 구조 진단 가능 86%; 시야각 적합 84%; 예상치 못한 임상적으로 중요한 부수소견 (secondary finding) 61%에서 발견.
 
-핸드헬드 이동형 방사선 장비의 화질이 벽걸이형 장비와 대등 — 요양원 방문진료 및 수술 처치의 법적 정당화를 위한 방사선 촬영에 적합.
+핸드헬드 이동형 방사선 장비의 화질 기준 충족률이 벽걸이형 발표치와 비슷(직접 비교 아님) — 요양원 방문진료 및 수술 처치의 법적 정당화를 위한 방사선 촬영에 적합.
 
 ## Summary
 
@@ -67,7 +67,7 @@ This prospective study evaluated the image quality and clinical benefit of a han
 - **Specific defects (of all 127 images)**: overexposure 9% (n=11), superimposition 3% (n=4), PSP not aligned occlusally 43% (n=54), PSP quality issues 47% (n=60), beam center not centred 28% (n=36), motion artefacts 4% (n=5), foreign-body superimposition 0%, angulation too steep 1% (n=1).
 - **Vs. stationary benchmarks**: 83% (anterior/premolar/molar combined) showed no diagnostically relevant defects; German quality criteria met in >96% (vs. 83% reported in non-mobile environments); field-of-view adequacy 84% (vs. 86% non-mobile); overall qualitative defect rate 16% (vs. 17% stationary-condition rate reported elsewhere).
 - **Motion artefacts**: only 4%, despite anticipated compliance difficulty; no evidence handheld use increases motion artefacts vs. wall-mounted units — shorter exposure time may even lower the risk.
-- Bottom line: handheld mobile radiography achieved image quality comparable to conventional wall-mounted intraoral units, supporting its clinical adequacy for domiciliary dental care and legal justification of surgical procedures in nursing-home patients.
+- Bottom line: handheld mobile radiography met quality criteria at rates similar to published wall-mounted benchmarks (indirect comparison), supporting its clinical adequacy for domiciliary dental care and legal justification of surgical procedures in nursing-home patients.
 
 ## Related Papers
 
