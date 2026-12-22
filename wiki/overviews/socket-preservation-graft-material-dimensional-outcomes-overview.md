@@ -35,6 +35,7 @@ relations:
 > - 대안 재료: 자가 상아질 이식(Ogui 2023, 37명)은 이종골+자가골 혼합과 치수·조직계측이 같았다. 돼지 이종골은 소 이종골보다 6개월 폭 변화가 적었다(Bhatavadekar 2022, 군당 10명). 동종골+I-PRF는 3개월 폭 손실과 잔존 이식재가 적었다(Talebi-Ardakani 2024, 20 소켓). [확인]
 > - 종합 한 줄: ARP는 흡수를 줄이지만 없애지 못하고, 폭 보존은 이식재 채움만으로는 부족하다. 재료와 입자 크기는 대체로 동등한 변수이며, 소켓 완전성과 부위가 상한을 정한다. [미검증]
 > - **RCT 3편 추가(2026-11-10) — 인접 2치 발치·구치부 상악·치유 기간**: ① 인접 두 치아 발치 후 탈단백우골미네랄-콜라겐 (Deproteinized Bovine Bone Mineral with Collagen, DBBM-C)+흡수성 막은 수평 손실을 57.7%→23.0%, 협측 수직 손실을 3.0→1.5 mm로 줄임(Cecchinato 2026, n=42). ② 구치부 상악에서 치조제 보존술 (Alveolar Ridge Preservation, ARP)이 측방 상악동 거상 필요를 89%→42%로 낮춤(Lam 2024 파일럿, n=28). ③ 치유 3·6·9개월의 광화조직 13.53·33.33·37.05% — 6개월 이후 이득이 작아 6개월 재진입 권고, 추가 골유도재생술 (Guided Bone Regeneration, GBR)이 필요했던 16.7% 중 85.7%가 협측골 ≤1 mm(Couso-Queiruga 2023, n=42).
+> - **차폐막 (barrier membrane) 기여 (2026-12-23 추가)**: 성분 네트워크 메타분석(Zhang 2026, RCT 31편)에서 폭 흡수 감소 효과는 막 1.31 mm > 동종골 0.77 mm > PRF 0.40 mm. 확실성은 낮음~매우 낮음.
 
 ## Three-line Summary
 
@@ -208,6 +209,13 @@ What they add:
 - **β-TCP is the weak material in sockets.** In Jung 2013 coated β-TCP lost more width than leaving the socket alone, and in Wei 2025 β-TCP alone formed less bone than natural healing at 6 weeks. Adding rhBMP-2 brought β-TCP back to the level of natural healing, not above it. The gain Wei reports is fewer sites needing augmentation later.
 - **The seal can be a collagen matrix.** Jung 2013 found no difference between a collagen matrix and a palatal soft-tissue graft over DBBM-C, so the extra palatal donor site is not needed for dimensions.
 - **Autograft-free options look equivalent.** Autologous dentin (Ogui 2023) and porcine xenograft (Bhatavadekar 2022) perform like the standard materials in small single-centre trials, which agrees with Xu 2026 above that dentin-derived grafts match DBBM by 6 months.
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[bone-regeneration/ridge-preservation/zhang-2026-component-network-meta-analysis-scaffold]] [sr+ma] — component network meta-analysis of 31 RCTs: for ridge width the barrier membrane contributed most (-1.31 mm), then allograft (-0.77 mm) and PRF (-0.40 mm), while xenograft and collagen scaffold were not significant. Certainty is low or very low with network inconsistency, so it does not displace the material ranking above, but it suggests that covering the graft matters at least as much as the graft.
+- [[bone-regeneration/ridge-preservation/jiang-2024-efficacy-reactive-soft-tissue-alveolar]] [prospective, abstract-only] — prospective cohort (40 completed) of deficient sockets over DBBM: sealing with reactive soft tissue or a collagen sponge gave comparable ridge dimensions, with better early soft-tissue healing for the former (p=0.003).
 
 ## Related Overviews
 
