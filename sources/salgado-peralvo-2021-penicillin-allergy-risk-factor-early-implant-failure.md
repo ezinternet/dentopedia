@@ -81,7 +81,7 @@ Discussion-level figures (supporting studies, not among the 5 included):
 
 ## 6. Related Work
 - Momand et al. (2024) — stricter SR+MA (blinded placebo-controlled RCTs) finds routine amoxicillin prophylaxis does not reduce early failure in healthy patients; this review extends the question to the allergic subgroup and the alternative drug.
-- Torof et al. (2023) — SR+MA recommending preoperative amoxicillin 2 g with clindamycin 600 mg as the penicillin-allergy alternative; this review qualifies that fallback.
+- Torof et al. (2023) — SR+MA of antibiotic vs none; one included trial used clindamycin 600 mg for allergic participants; this paper cautions against that fallback.
 - Thornhill et al. (2019) — NHS/MHRA ADR data showing clindamycin has the highest fatal-reaction rate and warning against the reflex "penicillin allergy → clindamycin" substitution.
 - Salgado-Peralvo et al. (2022) consensus on preventive antibiotic therapy in dental implant surgery — the authors' subsequent consensus statement developing this review's azithromycin recommendation.
 
