@@ -38,6 +38,8 @@ source_papers:
   - wiki/implants/osteotomy-thermal/gedik-2025-four-drill-systems-ceramic-heat-osteotomy.md
   - wiki/implants/osteotomy-thermal/gokce-uckun-2025-guided-surgery-cold-irrigation-temperature.md
   - wiki/implants/osteotomy-thermal/tur-2025-scais-cip-guided-conventional-drill-diameter-heat.md
+  - wiki/implants/osteotomy-thermal/kniha-2020-temperature-threshold-bone-necrosis-sr.md
+  - wiki/implants/osteotomy-thermal/kniha-2020-implant-removal-thermal-necrosis-pilot.md
 tags: [osteotomy, drilling-heat, thermal-osteonecrosis, irrigation, chilled-saline, drill-wear, guided-surgery, drilling-sequence, osseointegration, bic, 47-degree-threshold]
 relations:
   - type: refines
@@ -166,6 +168,13 @@ Read together: **peck drilling is a compensator for drill geometry that is alrea
 5. **Changing instrument does not buy you out of the protocol.** Piezo trades lower postoperative pain for *higher* intraosseous heat (Jain), so reach for it on anatomic grounds (membrane, IAN), not thermal ones. Osseodensification obeys the same wear rule in a non-cutting instrument — **replace Densah burs at ~23 uses and run ~1000 rpm** (Soldatos), or a worn bur will breach 47°C. Across all five preparation families, optimized speed/cooling/load lets plain drilling match the alternatives (Kosior SR) — fix the protocol before switching the method.
 6. **Don't over-invest in low-yield variables** — operatory room temperature (25 vs 30°C), drill diameter/depth within normal ranges, and feed rate are not meaningful heat levers relative to irrigation and wear. Drill *material* belongs here too (Chakraborty: inconclusive; wear dominates) — with zirconia the single pooled exception (Bento), still unproven clinically.
 7. **Remember the payoff is biological, not just a threshold** — heat reduction demonstrably raises early BIC (Heuzeroth) and 4°C irrigation demonstrably raises histologic bone-bed quality (Kosior), so treat thermal management as part of the osseointegration protocol, not an optional safety courtesy.
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[implants/osteotomy-thermal/kniha-2020-temperature-threshold-bone-necrosis-sr]] [sr] — systematic review of 25 animal studies: reported necrosis thresholds span 47–55°C for 1 min depending on species and site, with cancellous bone more susceptible. The familiar 47°C is the lower bound of a range.
+- [[implants/osteotomy-thermal/kniha-2020-implant-removal-thermal-necrosis-pilot]] [in-vitro] — porcine cadaver pilot (140 samples): matrix degeneration began at 51°C for 10 s and at 5°C for 30 s. It concerns deliberate thermal implant removal and shows that short exposures need higher temperatures than the 1-minute rule.
 
 ## Related Overviews & Adjacent Threads
 
