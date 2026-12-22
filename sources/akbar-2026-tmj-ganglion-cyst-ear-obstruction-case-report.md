@@ -15,7 +15,7 @@ evidence_level: case-report
 
 ## Why Ingested
 
-Documents a rare but instructive presentation of TMJ retrodiscal tissue pathology — a posterior ganglion cyst manifesting as position-dependent hearing loss — expanding the differential diagnosis for TMD-adjacent otologic symptoms. The mechanical explanation (closed-mouth posterior translation compressing the external auditory canal via retrodiscal tissue adhesion) is clinically novel. Reinforces [[tmj/kim-2012-diagnosis-treatment-temporomandibular-disorder]] (retrodiscal tissue role in TMJ pathology).
+Documents a rare but instructive presentation of TMJ retrodiscal tissue pathology — a posterior ganglion cyst manifesting as position-dependent hearing loss — expanding the differential diagnosis for TMD-adjacent otologic symptoms. The mechanical explanation (closed-mouth posterior translation compressing the external auditory canal via retrodiscal tissue adhesion) is the authors' proposed explanation. Reinforces [[tmj/kim-2012-diagnosis-treatment-temporomandibular-disorder]] (retrodiscal tissue role in TMJ pathology).
 
 ## Three-line Summary
 
@@ -37,7 +37,7 @@ A 72-year-old woman presented with 3 years of bilateral preauricular pain and ne
 
 ## Key Contributions
 
-1. **Novel mechanical mechanism**: Closed-mouth posterior condylar translation causes retrodiscal cystic mass to shift anteriorly, functionally narrowing the EAC — a previously undescribed pathomechanism linking TMJ position to otologic symptoms.
+1. **Proposed mechanical mechanism**: Closed-mouth posterior condylar translation causes retrodiscal cystic mass to shift toward the anterior EAC wall, functionally narrowing the canal — a proposed mechanism linking TMJ position to otologic symptoms.
 2. **Dynamic EAC examination**: Physical demonstration that EAC caliber changes with mandibular position is the key bedside diagnostic maneuver for this entity.
 3. **Histopathologic distinction**: Confirmed ganglion cyst (no synovial lining; gelatinous fluid; fibrous wall) vs. synovial cyst (synovial lining present; potential joint communication) — distinction requires histopathology, not MRI alone.
 4. **Surgical outcome**: Complete excision via preauricular approach with facial nerve monitoring yielded full recovery at 2 years, supporting open excision as definitive treatment.
@@ -83,7 +83,7 @@ A 72-year-old woman presented with 3 years of bilateral preauricular pain and ne
 **Pathogenesis (from literature review)**:
 - Prevailing theory: myxoid degeneration of periarticular collagenous connective tissue from chronic stress, repetitive microtrauma, or degenerative change
 - Posterior location adjacent to EAC enables otologic manifestation
-- Mechanical mechanism: closed-mouth → posterior condylar translation + retrodiscal tissue tension → cyst shifts anteriorly → EAC functional obstruction
+- Mechanical mechanism: closed-mouth → posterior condylar translation + retrodiscal tissue tension → cyst shifts toward the anterior EAC wall → EAC functional obstruction
 
 **Differential diagnosis for posterior TMJ mass**:
 - Synovial cyst, ganglion cyst, parotid lesion, inflammatory pseudocyst, synovial chondromatosis, neoplasm
