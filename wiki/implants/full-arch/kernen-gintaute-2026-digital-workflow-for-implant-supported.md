@@ -18,8 +18,6 @@ relations:
     target: mijiritsky-2026-segmented-full-arch-digital-workflow-mandible
   - type: compares
     target: pozzi-2025-photogrammetry-versus-intraoral-scanning-in
-  - type: compares
-    target: papaspyridakos-2024-reverse-scan-body-double-full-arch-zirconia
 ---
 
 > [!summary] 한국어 핵심요약
