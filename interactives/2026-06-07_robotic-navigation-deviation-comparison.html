@@ -15,6 +15,7 @@ source_wiki:
 tags: [robotic-surgery, dynamic-navigation, deviation, chairside]
 notes: |
   단일 HTML. Chart.js CDN(cdnjs) 1개 의존. 4편 deviation 막대그래프 + metric 토글.
+# updated 2026-12-23: Shirani 2026(임상 결과 무차이)·Mehta 2025(coronal 통합값) 반영
 ---
 -->
 <!DOCTYPE html>
@@ -56,7 +57,7 @@ notes: |
   var HK='_cr_h_2026_06_07_robotic_navigation_deviation_';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261121-v1';
+  const PAGE_VERSION='20261223-v1';
   var VK='_cr_v_2026_06_07_robotic_navigation_deviation_';
   try{
     var sv=localStorage.getItem(VK);
@@ -106,7 +107,8 @@ notes: |
     <b>해석 주의:</b> Yu 2025는 비무작위(robot 우위 최대), Wei 2025는 동일 optical tracker 통제 RCT(각도만 유의).
     Chen 2025의 semi-autonomous 로봇은 선형만 우위·각도 동등. Wu 2024는 비교군 없는 절대정확도.
     Wei의 coronal·apical은 NS로만 보고되어 수치 미표기. 편차 옆 괄호는 SD.
-    deviation→임상결과(생존·MBL) 연결 근거는 아직 없음.
+    정확도가 임상 결과로 이어진다는 근거는 아직 없음: RCT 9편 메타분석(Shirani 2026)에서 컴퓨터 유도 식립과 자유손 식립은 생존율·변연골 소실에 유의차 없음.
+    Mehta 2025 umbrella review는 coronal도 로봇이 유리하다고 통합했으나(SMD −0.97) 개별 리뷰 결과는 엇갈림.
   </div>
 </div>
 
