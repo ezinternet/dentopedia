@@ -8,13 +8,6 @@ source: synthesis
 category: overviews
 evidence_level: synthesis
 tags: [evidence-appraisal, study-design, rct, cohort, case-control, cross-sectional, sr-ma, evidence-hierarchy, critical-appraisal, overview]
-relations:
-  - target: "overviews/evidence-appraisal-toolkit"
-    type: companion
-  - target: "overviews/statistical-abbreviations-cheatsheet"
-    type: companion
-  - target: "overviews/critical-appraisal-checklists-dental"
-    type: companion
 ---
 
 ## 한국어 핵심요약
