@@ -20,6 +20,7 @@ source_wiki:
   - wiki/drug/analgesics/liborio-2025-methylprednisolone-third-molar-sr-ma.md
   - wiki/drug/analgesics/miroshnychenko-2023-corticosteroids-third-molar-acute-pain-sr-ma.md
   - wiki/local-anesthesia/jain-2025-psa-buccal-infiltration-maxillary-molar-extraction.md
+  - wiki/tmj/prechel-2018-the-treatment-of-temporomandibular-joint.md
 tags: [trismus, limited-mouth-opening, interincisal-distance, oromandibular-dystonia, tetanus, radiation-fibrosis, inferior-alveolar-nerve-block, medial-pterygoid, botulinum-toxin, coronoidectomy, dexamethasone, third-molar, preemptive, overview]
 ---
 
@@ -122,3 +123,9 @@ Key propositions:
 - [[overviews/drug-analgesics-postop-pain-overview]] — 술후 통증·개구장애 예방 개요; 술전 덱사메타손 근거 맥락
 - [[drug/analgesics/tamgadge-2025-preoperative-dexamethasone-third-molar-pain-swelling-trismus]] — 술전 dexamethasone 4 mg IM split-mouth RCT; 개구량 3.5 vs 2.7 cm (p<0.001)
 - [[drug/analgesics/canellas-2022-corticosteroids-third-molar-nma]] — 코르티코스테로이드 5종 NMA(61 RCT); 진통 축 반론의 상대편
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[tmj/prechel-2018-the-treatment-of-temporomandibular-joint]] [sr] — German guideline based on 136 studies: acute non-traumatic jaw dislocation should be reduced manually without delay. Dislocation is a jaw locked open, to be separated from limited opening at triage.
