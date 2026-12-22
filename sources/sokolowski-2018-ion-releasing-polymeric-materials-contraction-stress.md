@@ -62,7 +62,7 @@ Ionosit (compomer) had the highest water sorption (~3 wt%) and produced signific
 - All ion-releasing materials shrank during hardening (contraction stress), then showed significant stress decrease due to hygroscopic expansion. Absolute stress changes ranged **6.2 to 21.4 MPa** across materials.
 - **Ionosit (compomer)**: "showed the highest values of water sorption among all tested materials." Absorption rose up to ~3 wt% (alongside Beautifil Flow F02). Volume increased after polymerization, compensating polymerization contraction. "Ionosit (compomer) produced a significant radial pressure after 56 days of water storage" — consistent with McCabe's compomer (F2000) high displacement/radial pressure.
 - Most materials reached total (100%) contraction-stress reduction on water aging; four materials additionally developed opposite-direction (expansion) stress.
-- **Low-sorption materials (no total stress reduction)**: Beautifil Bulk Fill (lowest sorption, 13.6 µg/mm³), Dyract eXtra (slow reduction, only up to 1.6 MPa after 21 days), Glasiosite, Twinky Star.
+- **Low-sorption materials (no total stress reduction)**: Beautifil Bulk Fill (lowest sorption, 13.6 µg/mm³), Dyract eXtra (residual 1.6 MPa). The abstract also names Glasiosite and Twinky Star, but Table 3 gives them 105% and 100% reduction.
 - RMGIC water sorption >115 µg/mm³. No significant overall difference between giomers and compomers; differences driven by filler content/composition (higher filler → lower sorption). Beautifil Flow F02 (giomer) showed greatest swelling/radial pressure via S-PRG osmotic effect.
 
 ## 5. Limitations and Future Work
