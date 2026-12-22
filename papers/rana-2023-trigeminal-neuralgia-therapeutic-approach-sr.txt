@@ -1,98 +1,211 @@
-Therapeutic Approach for Trigeminal Neuralgia: A Systematic Review
-Khan et al. (2023). Biomedicines 11(10):2606. DOI: 10.3390/biomedicines11102606
-PMID 37892981 | PMCID PMC10604820
-Source: PubMed Central full text (JATS), retrieved via PubMed MCP get_full_text_article.
+Title: Therapeutic Approach for Trigeminal Neuralgia: A Systematic Review
+ID[pmid]: 37892981
+ID[pmc]: PMC10604820
+ID[doi]: 10.3390/biomedicines11102606
+License: licenses/by/
+Source: PubMed Central full text (JATS body, tables kept; references omitted)
 
-1. INTRODUCTION
-Trigeminal neuralgia (TN, tic douloureux) affects the trigeminal nerve; sudden, repetitive waves
-of pain lasting seconds to minutes, triggered by sensory stimulus on face/lips/oral mucosa or during
-functional movements. Debilitating chronic condition following injury/inflammation of peripheral
-trigeminal nerve. Divided into three major types: classical, secondary, or idiopathic.
-- Classical TN: most common; vascular compression of trigeminal nerve at root entry zone.
-  Microvascular decompression (MVD) is first-line surgical treatment for classical TN.
-- Secondary TN: tumors or vascular abnormalities in posterior fossa, or multiple sclerosis.
-- Idiopathic TN: no cause found.
-Some TN patients experience concomitant continuous pain (dull ache) in same area as paroxysmal pain.
-Treatment challenging; therapies focus on symptomatic relief. Modalities: pharmacological,
-interventional, alternative medicine. Antiepileptics are first-line. Carbamazepine used since early 1960s.
->30 pharmacological interventions used. 2019 European Academy of Neurology survey emphasized need for more study.
+## ABSTRACT
+This umbrella review aimed to determine the various drugs used to treat trigeminal neuralgia (TN) and to evaluate their efficacies as well as side effects by surveying previously published reviews. An online search was conducted using PubMed, CRD, EBSCO, Web of Science, Scopus, and the Cochrane Library with no limits on publication date or patients’ gender, age, and ethnicity. Reviews and meta-analyses of randomized controlled trials pertaining to drug therapy for TN, and other relevant review articles added from their reference lists, were evaluated. Rapid reviews, reviews published in languages other than English, and reviews of laboratory studies, case reports, and series were excluded. A total of 588 articles were initially collected; 127 full-text articles were evaluated after removing the duplicates and screening the titles and abstracts, and 11 articles were finally included in this study. Except for carbamazepine, most of the drugs had been inadequately studied. Carbamazepine and oxcarbazepine continue to be the first choice for medication for classical TN. Lamotrigine and baclofen can be regarded as second-line drugs to treat patients not responding to first-line medication or for patients having intolerable side effects from carbamazepine. Drug combinations using carbamazepine, baclofen, gabapentin, ropivacaine, tizanidine, and pimozide can yield satisfactory results and improve the tolerance to the treatment. Intravenous lidocaine can be used to treat acute exaggerations and botulinum toxin-A can be used in refractory cases. Proparacaine, dextromethorphan, and tocainide were reported to be inappropriate for treating TN. Anticonvulsants are successful in managing trigeminal neuralgia; nevertheless, there have been few studies with high levels of proof, making it challenging to compare or even combine their results in a statistically useful way. New research on other drugs, combination therapies, and newer formulations, such as vixotrigine, is awaited. There is conclusive evidence for the efficacy of pharmacological drugs in the treatment of TN.
 
-2. METHODOLOGY
-Umbrella/systematic review per PRISMA 2009. PROSPERO CRD42023408948. PICOS method.
-Inclusion: reviews and meta-analyses of RCTs involving drug therapy for TN.
-Exclusion: rapid reviews, non-English, lab studies, uncontrolled trials, qualitative, case reports/series.
-Databases: PubMed, CRD, EBSCO, Web of Science, Scopus, Cochrane Library. Collection ended 1 Dec 2022.
-Two independent reviewers; third reviewer settled discord.
+## 1. Introduction
+Trigeminal neuralgia (TN), also known as tic douloureux, is a disorder that affects the trigeminal nerve and is characterized by the presence of sudden, repetitive waves of pain that last from a few seconds to a few minutes [1]. The pain might be triggered by a sensory stimulus on the face, lips, or oral mucosa, or during certain functional movements of the face, and it is a debilitating chronic condition that occurs following injury or inflammation of the peripheral trigeminal nerve. As described in a recent review, peripheral and central nociceptive circuits are involved in neuropathic pain conditions that involve the trigeminal nerve (Bista and Imlach) [2]. TN is one of several disorders related to the trigeminal nerve [3] and is divided into three major types: classical, secondary, or idiopathic (Figure 1). The most common cause of TN, classical TN, is vascular compression of the trigeminal nerve at the root entry zone. Microvascular decompression (MVD) is the first-line treatment for classical TN. Secondary TN can be caused by tumors or vascular abnormalities in the posterior fossa, or it might be caused by multiple sclerosis. It is called idiopathic TN when no cause can be found [4,5]. The term paroxysm has been used to describe the sudden, unexpected, and short-lasting nature of the pain. However, some of TN patients experience concomitant continuous pain in the form of a dull ache in the same area as the paroxysmal pain [4]. Although the exact mechanism involved in the development of TN remains poorly understood, the potential mechanisms involve peripheral and central nociceptive circuit dysfunctions, which could lead to cross-excitation of an intact nerve by an injured nerve, neuro-glial interactions, alterations in the wirings within the CNS, loss of inhibitory control, disruptions in the functions of ion channels, and sensitization by inflammatory mediators (Bista and Imlach) [5].
+TN can impact the psychological, emotional, and socioeconomic well-being of a patient. The treatment of this condition is often challenging, and the majority of the therapies focus on symptomatic relief to lessen the intensity and incidence of pain [4]. The therapeutic modalities are based on pharmacological, interventional, and alternative medicine. Pharmaceutical management is minimally invasive, and antiepileptics have mainly been used as first-line treatment [5]. Carbamazepine has been used to treat various types of neuropathic pain since the early 1960s; however, the side effects associated with this drug are a significant cause for concern [6]. Subsequently, several antiepileptic and other types of drugs have been used to treat neuropathic pain, including TN (Table 1).
+Several studies on the efficacies of the various treatment modalities for TN have been published; additionally, systematic reviews of these interventional studies are available in the literature (Table 1). More than 30 pharmacological interventions have been used to treat TN. However, they have not been comprehensively reviewed in most of the systematic reviews, except for a few that included two or more drugs [5,9,56,57,58,59,60,61,62,63,64,65,66,67,68]. In 2019, the European Academy of Neurology published a survey of the developments in the diagnosis and treatment of TN and emphasized the necessity for further studies on the therapeutics for this condition [69]. Recent results indicate that TN behaves significantly differently than previously expected. The first reaction of patients treated with the various medication combinations was rather positive. Side effects were widespread with all the medicines, along with a reduced quality of life, which may lead to therapy discontinuation. However, drug resistance was uncommon, and fewer individuals required neurosurgery. This shows that the immediate response rate is higher than previously anticipated [44,59,66].
+This is the first systematic review to methodically recognize, organize, classify, and summarize information about the efficacy of therapeutics for TN from several international review articles. This review aimed to identify and assess the available review articles, evaluate their quality, compile and compare their conclusions, and assess their merits for drawing the best evidence. The information from this review article can be used as an updated (2022-December) reference for health care providers and can contribute to evidence-based (empirical) decision making.
 
-3. RESULTS
-588 titles initially -> 370 after duplicate removal -> 127 full texts -> 11 review articles finally included.
-A total of 31 pharmacological interventions evaluated.
+## 2. Methodology
+This systematic review was performed and presented in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analysis (PRISMA) 2009 statement. The systematic review protocol was registered in the Prospective Register of Systematic Reviews (PROSPERO), University of York, with the registration number CRD42023408948. The PICOS (participants, interventions, comparators, outcomes, and study design) method was used to determine the inclusion and exclusion criteria (Table 2).
+Inclusion criteria: Reviews and meta-analysis of randomized controlled trials involving drug therapy for TN and other relevant reviews from articles included in their reference lists.
+Exclusion criteria: Rapid reviews, reviews published in languages other than English, reviews of laboratory studies and uncontrolled trials, reviews of qualitative studies, and case reports/series.
+Full-text screening: Full-text screening was conducted starting from the latest articles to the older ones. The drug(s) evaluated and the publication dates of the clinical trials included in each systematic review were noted. Reviews referring to the latest drug trials were included in our systematic review. Older articles were included only if they contained data that were not reported in the newer review articles. One or more systematic reviews were selected for each drug.
+Search strategy and data collection process: Two independent reviewers conducted an online search, which was limited to reviews and meta-analyses published in the English language, regardless of the time of study and the gender, age, and ethnicity of the patients, using multiple databases (Table 3). The collection process ended on 1 December 2022.
+Data screening and retrieval: Two independent reviewers examined the segregated collection of titles and authors and excluded the duplicates. The titles and abstracts were evaluated and review articles were selected based on the aforementioned inclusion and exclusion criteria. The two independent selections of the two reviewers were matched, and discord was settled by a third reviewer. Only full-text articles were analyzed and the data were retrieved using a specially designed template (Figure 2). The elements included in the data retrieval form were as follows: intervention, control, authors, year of publication, reported level of evidence, the efficiency of intervention over control, adverse effects, study conclusions, and our comments.
 
-3.1 DRUG DETAILS
-3.1.1 Carbamazepine and Oxcarbazepine: first line for pain management. Oxcarbazepine fewer adverse effects
-  than carbamazepine. Oxcarbazepine may be first-line for secondary TN; MS patients need monitoring.
-  Daily recommended doses (Discussion): carbamazepine 0.4-1.2 g; oxcarbazepine 0.9-1.8 g.
-  Common side effects: sleepiness, vertigo, nausea, double vision, reduced neuromuscular control,
-  cognition issues (esp. females). Elevated transaminases and hyponatremia at higher doses.
-3.1.2 Eslicarbazepine: third-generation antiepileptic (dibenzazepine family with carbamazepine/oxcarbazepine).
-  Side effects: dizziness, nausea, vomiting, drowsiness. Insufficient evidence. Retrospective/open-label
-  reported effectiveness at dose 200-1200 mg/day. Option for cranial neuralgia non-responders to first line.
-3.1.3 Gabapentin: meta-analysis of RCTs, n=1331 patients, efficacy comparable to carbamazepine with
-  considerably fewer side effects. Second-line drug; refractory therapy. Superior life satisfaction index B
-  over carbamazepine.
-3.1.4 Ropivacaine + Gabapentin: ropivacaine = long-acting amide local anesthetic. Ropivacaine peripheral
-  nerve block in trigger zone + oral gabapentin induced analgesia, improved QoL. Combination with low-dose
-  gabapentin superior to ropivacaine alone. (Only high-grade-evidence combination noted.)
-3.1.5 Ropivacaine + Carbamazepine: reduced side effects/limitations of carbamazepine.
-3.1.6 Lamotrigine: second-level drug. Adverse effects similar to carbamazepine/oxcarbazepine; high incidence
-  of dermatological reactions (reducible by dose regulation). Can treat secondary TN but may aggravate MS.
-  Generally low evidence.
-3.1.7 Levetiracetam: targets high-voltage N-type calcium channels and synaptic vesicle protein 2A.
-  Acceptable efficacy/tolerability; mostly open-label/pilot/short-term, dose ~3-4 g/day. Needs more RCTs.
-3.1.8 Phenytoin: antiepileptic; insufficient evidence for TN.
-3.1.9 Pregabalin: GABA(B) analog, structurally similar to gabapentin. Little evidence in TN; fewer side
-  effects than other antiepileptics. Pregabalin + carbamazepine effective in refractory TN.
-  Beneficial in TN patients after a year of follow-up.
-3.1.10 Topiramate: SR+MA of RCTs indicated efficacy similar to carbamazepine, acceptable tolerability,
-  but low-grade evidence. (Alves: not different from placebo, one study only; Wang 2011: improved after 2 months.)
-3.1.11 Proparacaine: ophthalmic anesthetic drops 0.5% did not significantly improve TN vs placebo. Ruled out.
-3.1.12 Dextromethorphan: cough suppressant compared with lorazepam; ineffective for TN.
-3.1.13 Tizanidine: low-grade evidence (double-blind cross-over, n=11) adequate analgesia vs placebo but
-  efficacy lost after few months. Side effects (dizziness, drowsiness, tiredness) not significant.
-  Lower efficacy than carbamazepine. Max doses in study: tizanidine 18 mg, carbamazepine 900 mg.
-3.1.14 Pimozide: antipsychotic; appeared superior to carbamazepine for noncompliant TN but significant CNS
-  side effects (hand shivers, diminished cognition). Yang F. et al.: pimozide inferior to other 7 drugs and placebo.
-3.1.15 Tocainide: antiarrhythmic; palliative outcome comparable to carbamazepine but side effects
-  (nausea, paresthesia, dermatological) limited use.
-3.1.16 Lidocaine: topical (8%) oral mucosa, nasal spray, local infiltration in trigger zones, IV infusion.
-  Combination with ropivacaine/carbamazepine/gabapentin better than carbamazepine alone.
-3.1.17 Baclofen: effective for TN secondary to MS; relieves spasticity. Side effects: momentary drowsiness,
-  muscular hypotonia; sudden withdrawal can cause convulsions/delirium. Levorotatory baclofen more effective,
-  fewer side effects than racemic. Baclofen alone slightly superior to carbamazepine alone; combination
-  significantly superior (low-grade evidence, 30% dropout).
-3.1.18 Sumatriptan: SC injection (3 mg) + oral (100 mg/day) significant analgesia improvement, sustained a
-  week after termination. Rankogram: superior to intranasal lidocaine, IV lidocaine, botulinum toxin,
-  ophthalmic proparacaine, and placebo.
-3.1.19 Botulinum Toxin A (BTX-A): intradermal or submucosal injection, dose range 25-75 U; effective analgesia.
-  Can affect neuromuscular abilities. Hu et al. SR: response in ~70-100% of patients, mean pain intensity and
-  frequency reduced ~60-80%, no major adverse events.
-3.1.20 Minocycline: second-generation tetracycline; central analgesic action; nanoparticle delivery investigated.
-3.1.21 Novel agents: Basimglurant (mGlu5 negative allosteric modulator); Aimovig/erenumab (anti-CGRP receptor
-  antibody, FDA-approved for migraine prevention, trialed for TN). Vixotrigine awaited.
+## Data Synthesis
+The full text of each article was reviewed and summaries were generated individually by two reviewers. The data were classified and the comments of each reviewer were added after verifying the reference cited in the included systematic review and the involved clinical trial. The synthesized data were discussed among all the reviewers and a consensus was reached.
 
-4. DISCUSSION (key points)
-Conservative pharmacological management is first-line for TN. 11 articles, 31 interventions.
-Carbamazepine and oxcarbazepine remain first-line for classical TN despite side effects.
-Concomitant continuous pain hardest to treat; gabapentin and pregabalin may help.
-Di Stefano 2018 = most comprehensive review to date.
+## 3. Results
+Out of the 588 titles initially selected, 370 were screened following the removal of duplicates. Subsequently, 127 full texts were thoroughly evaluated and 11 review articles were finally included in this study (Figure 2).
+A total of 31 pharmacological interventions were evaluated. The articles were analyzed and the drugs were evaluated, and their efficacy, the level of evidence, the adverse effects, and the conclusions were summarized. Table 4 presents a compilation of the essential drugs used for the medical management of TN.
 
-5. CONCLUSIONS
-- Carbamazepine and oxcarbazepine = first-line for classical TN (doses 0.4-1.2 g / 0.9-1.8 g daily).
-- Lamotrigine and baclofen = second-line for non-responders or intolerable carbamazepine side effects.
-- Carbamazepine can combine with gabapentin, ropivacaine, tizanidine, or pimozide for better/equivalent
-  results and improved tolerance.
-- IV lidocaine for acute exacerbations; botulinum toxin A for refractory cases.
-- Proparacaine, dextromethorphan, tocainide = inappropriate for TN.
-- Except carbamazepine, most drugs inadequately studied; few high-level-evidence studies.
-- New research awaited on combination therapies and newer formulations (vixotrigine).
-- Surgical: microvascular decompression (MVD) is first-line for classical TN (vascular compression at root entry zone).
+## 3.1. Additional Information about the Drugs Included in the Review Articles
+
+## 3.1.1. Carbamazepine and Oxcarbazepine
+Carbamazepine and oxcarbazepine have been considered the first line of treatment for pain management [5,73]. The adverse effects of these two drugs are a cause for concern because they can affect the patient’s willingness to continue with the treatment. Oxcarbazepine has relatively fewer adverse effects than carbamazepine. Oxcarbazepine may be considered as the first-line medication for secondary TNs; however, patients with multiple sclerosis need to be monitored for the primary disease [5]. The significant side effects associated with carbamazepine necessitated a search for more efficacious and safe substitutes.
+
+## 3.1.2. Eslicarbazepine
+Eslicarbazepine acetate is a third-generation antiepileptic drug that belongs to the dibenzazepine family, along with carbamazepine and oxcarbazepine. The most common side effects of this drug include dizziness, nausea, vomiting, and drowsiness. There is insufficient evidence about the benefits of this drug. A retrospective and open-label study reported the effectiveness of eslicarbazepine (dose, 200–1200 mg/day) for TN. However, it can be considered for the treatment of neuropathic pain, headaches, and cranial neuralgia in TN patients who do not respond to or tolerate the first-line treatments.
+
+## 3.1.3. Gabapentin
+A meta-analysis of randomized controlled trials comprising a total of 1331 patients reported a comparable efficacy of gabapentin with carbamazepine, with considerably fewer side effects [8]. Gabapentin might be considered a second-line drug and used as refractory therapy for patients with TN. It presented with a superior life satisfaction index B over carbamazepine and was associated with significantly fewer adverse effects [8]. Nonetheless, the efficacy of gabapentinoids for the treatment of TN has not been sufficiently evaluated.
+
+## 3.1.4. Ropivacaine and Gabapentin
+Ropivacaine is a long-acting amide local anesthetic. A single-blind, low-participant clinical trial evaluated the combined effect of ropivacaine (peripheral nerve block in the trigger zone) and gabapentin (oral administration) and reported that they induced analgesia and improved the quality of life of the patient [5,21,71]. Although ropivacaine alone demonstrated adequate analgesia, combination therapy with a low dose of gabapentin demonstrated superior overall results [71].
+
+## 3.1.5. Ropivacaine and Carbamazepine
+Similarly, the combination of ropivacaine and carbamazepine was found to reduce the side effects and limitations of carbamazepine [4].
+
+## 3.1.6. Lamotrigine
+Lamotrigine might be considered as a second-level drug for TN. The patient-reported adverse effects of lamotrigine (vertigo, nausea, visual impairment, and reduced neuromuscular control) are similar to those seen with carbamazepine and oxcarbazepine. Furthermore, it is associated with a high incidence of dermatological reactions, which can be reduced by regulating the dosage [5]. Lamotrigine can be used to treat secondary TN; however, it can aggravate the symptoms of multiple sclerosis, in some instances. Nonetheless, the levels of evidence with regard to this drug are generally low [5].
+
+## 3.1.7. Levetiracetam
+Levetiracetam is an antiepileptic drug that is thought to act by targeting high-voltage, N-type calcium channels and the synaptic vesicle protein 2A, thereby hindering the conduction of impulses through the synapse. It has shown acceptable efficacy and tolerability in patients with TN [4]. Although reports suggest the efficacy of levetiracetam in TN, most of them were open-label, pilot, or short-term studies with inadequate numbers of participants and a dosage of about 3–4 g/day [4]. Hence, additional randomized and placebo-controlled trials are warranted to confirm its effects.
+
+## 3.1.8. Phenytoin
+Phenytoin is a well-known antiepileptic drug used to manage seizures and reduce anxiety. It has been used to treat TN and other types of neuropathic pain and fibromyalgia in some instances. However, there is insufficient evidence to support its benefits in TN patients, and further qualitative randomized trials are required to confirm its effects.
+
+## 3.1.9. Pregabalin
+Pregabalin is an analog of gamma-aminobutyric acid type B (GABA) and structurally similar to gabapentin. It has been used to treat neuropathic pain in some cases, but there is little evidence of its benefits in patients with TN. The side effects of this drug are less marked than those of other antiepileptic drugs. The combination of pregabalin and carbamazepine was found to be effective in the case of refractory trigeminal neuralgia [4].
+
+## 3.1.10. Topiramate
+Topiramate is an antiepileptic used to treat seizures. A systematic review and meta-analysis [7] of all available randomized controlled trials indicated that the efficacy of topiramate was similar to that of carbamazepine, with acceptable patient tolerability. However, the studies included in the meta-analysis had low-grade evidence.
+
+## 3.1.11. Proparacaine
+A review reported that ophthalmic anesthetic proparacaine drops (0.5%) did not significantly improve the symptoms of TN when compared to the placebo, thus indicating that it might not produce long-lasting effects [70]. Hence, based on current evidence, the use of this drug for TN can be ruled out.
+
+## 3.1.12. Dextromethorphan
+The effect of the cough suppressant dextromethorphan was compared with that of lorazepam in one study [56]. However, it proved to be ineffective for the treatment of TN.
+
+## 3.1.13. Tizanidine
+Low-grade evidence from a double-blinded cross-over study comprising 11 participants indicated adequate analgesia following the use of tizanidine when compared to that using a placebo [59]. However, an insufficient number of participants attained complete analgesia; moreover, the efficacy was lost after a few months. The patient-reported side effects, such as dizziness, drowsiness, and tiredness were not significant [59]. In another study, the side effects associated with tizanidine were less than those observed with carbamazepine; however, the clinical efficacy of this drug was also lower than that of carbamazepine. Moreover, the sample size was small, and the highest doses used in the study were 18 mg for tizanidine and 900 mg for carbamazepine [5]. The inefficiency of tizanidine in providing relief could be attributed to its low influence on the neural reaction of low-threshold mechanoreceptors, which possibly plays an essential role in the pathophysiology of TN [64].
+
+## 3.1.14. Pimozide
+Pimozide is an antipsychotic drug and, in most studies, it appeared to be superior to carbamazepine in providing relief against noncompliant trigeminal neuralgia; however, the side effects, which included central nervous system disorders, hand shivers, and diminished cognition, were found to be significant [5]. Alternatively, Yang, F. et al. [60] reported that the effect of pimozide was inferior to the other seven drugs and placebo used for comparison in their study [60].
+
+## 3.1.15. Tocainide
+The palliative outcome of the antiarrhythmic agent tocainide was comparable to that of carbamazepine [56]. However, the common side effects of this drug, which included nausea, paresthesia, and dermatological reactions, limited its use for the treatment of TN.
+
+## 3.1.16. Lidocaine
+Lidocaine has been used in various forms: topical application (8%) in the oral mucosa; nasal spray; local infiltration in trigger zones; and intravenous infusion. The combination of lidocaine and ropivacaine, carbamazepine, or gabapentin has yielded better results than carbamazepine alone [60].
+
+## 3.1.17. Baclofen
+Baclofen might be effective against TN secondary to multiple sclerosis; it relieves the spasticity observed in patients with multiple sclerosis. However, it can cause momentary drowsiness and muscular hypotonia. Furthermore, a sudden withdrawal of the drug could instigate convulsions and delirium. In one study, levorotatory baclofen was found to be exponentially effective and demonstrated reduced side effects when compared to racemic baclofen [59]; however, the study comprised a limited number of participants for short-term therapy.
+Low-grade evidence from a study on baclofen and carbamazepine reported that baclofen alone was slightly superior to carbamazepine alone; the combination of both these drugs, however, was significantly superior [59]. Although the aforementioned study was double-blinded and randomized, the results can only be considered as low-grade evidence due to the limited sample size and a participant dropout rate of 30% [59].
+
+## 3.1.18. Sumatriptan
+The subcutaneous injection of sumatriptan (3 mg) with oral administration (100 mg/day) yielded a significant improvement in analgesia in patients with TN and was sustained for a week after the termination of the treatment [70]. A random effects rankogram evaluation revealed that the effects of sumatriptan were superior to those of intranasal lidocaine, intravenous lidocaine, botulinum toxin, ophthalmic proparacaine, and a placebo [70].
+
+## 3.1.19. Botulinum Toxin A
+Botulinum toxin type A is an exotoxin released by the Gram-positive bacterium Clostridium botulinum. It (intradermal or submucosal injection; dose range, 25–75U) was found to effectively produce analgesia in patients with TN [70]; however, the drug can affect the neuromuscular abilities of the involved muscles.
+
+## 3.1.20. Minocycline
+Minocycline (MC) is a second-generation semi-synthetic tetracycline broad-spectrum antibiotic. It possesses a high lipophilicity, excellent tissue penetration, and a good anti-interference action. Nagpal Kalpana et al. investigated the central antinociceptive impact of nanoparticles loaded with minocycline hydrochloride and discovered that MC is uniquely central analgesic, suggesting that targeted nanoparticles could be employed to efficiently deliver the central antinociceptive action of TN. The findings imply that MC is an analgesic for TN, and the mechanism may be connected to a reduction in inflammatory factors [71].
+
+## 3.1.21. Novel Agents Used to Treat TN
+Basimglurant is a strong, selective, and safe mGlu5-negative allosteric modulator with excellent oral bioavailability and a long half-life that supports once-daily treatment in humans. mGluR5 is essential for neurotransmitter release and neurotransmitter postsynaptic response in the central and peripheral neural systems. mGlu5 at synaptic and extrasynaptic sites can boost NMDA receptor activation by boosting NMDA currents. Inhibiting the downstream actions of the mGlu5 receptor may reduce NMDA function. Except in cases of prior application for serious depression, basimglurant may have favorable outcomes in the treatment of TN. In NCT05142228, the TN pain-related outcomes after the injection of aimovig (erenumab) under the skin are being evaluated. Aimovig is the first antibody therapy targeting the calcitonin gene-related peptide (CGRP) receptor, and it has FDA approval for migraine prevention, is well tolerated, and has a good safety profile. CGRP plays a pivotal role in the formation and maintenance of NP. This trial is an expanded application of aimovig (erenumab) to TN [72,73,74].
+
+## 4. Discussion
+Conservative pharmacological management is considered the first-line treatment for TN. Despite the considerable number of drugs used, the medical management of this condition remains challenging. The aim of this systematic review was to provide an overview of previously published systematic reviews on the pharmacological management of TN. Eleven articles encompassing 31 pharmacological interventions were evaluated (Table 4).
+Carbamazepine and oxcarbazepine (daily recommended doses, 0.4–1.2 g and 0.9–1.8 g, respectively) have been considered the first line of treatment for pain management [5,75]. However, sleepiness, vertigo, nausea, double vision, and reduced neuromuscular control, as well as cognition issues, are the most frequent patient-reported side effects of these drugs, particularly in females [4]. Elevated levels of transaminases and hyponatremia are frequently observed in patients who receive higher doses of these medications. The presence of these side effects led to the search for other drugs that might prove beneficial for patients with TN.
+One of the 11 articles included in the current systematic review indicated that there is a dearth of studies on the clinical efficacy of gabapentin as monotherapy for TN; only one study with high-grade evidence reported that ropivacaine (block) + gabapentin (oral administration) reduced pain and improved the quality of life of patients with TN [21,76].
+Yang F. et al. recently published an NMA of eight different interventions for TN, but the primary treatment methods were not well defined [60]. They compared the response rates across studies, which might account for the discrepancy in findings with regard to pimozide, as indicated in Table 4. The comparison of response rates among studies might not yield clinically significant results because the treatment outcomes across these studies are not uniform. Another concern with regard to the study by Yang F. et al. was the advocacy of lidocaine as the first-line drug for TN. The studies included in the NMA had low-grade evidence in terms of the sample size and methodology used. Moreover, repeated applications due to the short duration of action of lidocaine could prove inconvenient for the patient. These findings were, subsequently, refuted by Steinberg in 2018 [9].
+The review article by Alves et al. indicated that topiramate was not significantly different from the placebo in providing analgesia for patients with TN [56]; however, the finding was based on the results of one study only. Alternatively, the systematic review by Wang et al. in 2011 [6] reported that the efficacy of topiramate was initially similar to that of carbamazepine, but significantly improved after two months of therapy. However, the evidence levels of the studies included in their review were low. Therefore, further studies are needed to ascertain the clinical significance of the results. Nonetheless, we included the review by Alves et al. in the current study because it is the first and only systematic review to present the inefficacies of both dextromethorphan and proparacaine.
+Gabapentin coupled with ropivacaine injections into trigger sites enhanced pain management and quality of life, while pregabalin was proven to be beneficial in TN patients after a year of follow-up [77,78,79]. Hu et al. recently conducted a systematic review of the therapeutic efficacy and safety of botulinum toxin type A (BTX-A) injections for TN and discovered a response in approximately 70–100% of patients, with mean pain intensity and frequency reduced by approximately 60–80% and no major adverse events reported [80].
+Various combinations of carbamazepine, lamotrigine, gabapentin, and baclofen have been used for secondary TN [5]; however, most of them carry low-grade evidence. Concomitant continuous pain is the most difficult to treat, and although carbamazepine monotherapy might not prove useful, gabapentin and pregabalin might have beneficial effects in reducing this pain [5].
+Sridharan and Sivaramakrishnan [70] published a meta-analysis consisting of botulinum toxin A-related studies with high-grade evidence in 2017. Subsequently, Rubis et al. [77] published a comprehensive review article in 2022 which covered most of the randomized control trials on botulinum toxin A. Nonetheless, further studies on the dosage, number and frequency of injections, and side effects are warranted.
+Sumatriptan, intranasal lidocaine, and intravenous lidocaine were reported to provide adequate analgesia, but most of the studies included in the review articles presented low-grade evidence [70,76]. However, the treatment outcome measures and other reporting items were well defined.
+The article by Di Stefano published in 2018 is the most comprehensive review published to date [6]. In addition to reviewing the published studies, the article provided information about the new interventions that were under trial and illustrated the side effects of the drugs more comprehensively than other articles.
+
+## 5. Conclusions and Future Perspectives
+Among the numerous interventions available for TN, pharmacological management is the most conservative approach and should be the preferred mode of treatment. Taken together, the findings of the 11 review articles included in this study indicate that carbamazepine and oxcarbazepine continue to be the first-line medication for classical TN; however, their side effects limit their use to some extent. Lamotrigine and baclofen can be regarded as second-line drugs in patients who do not respond to the first-line medications or present with intolerable side effects. Carbamazepine can be combined with newer drugs tested within the past few years, such as gabapentin, ropivacaine, tizanidine, or pimozide, to yield better or equivalent results and improve the tolerance to treatment. Intravenous lidocaine can be used to treat acute pain, whereas botulinum toxin A might be used as refractory therapy. Proparacaine, dextromethorphan, and tocainide were generally reported to be inappropriate for treating TN. Except for carbamazepine, most of the drugs reviewed in our article were inadequately studied. Thus, further studies are required to ascertain their clinical significance. Furthermore, new research on combination therapies and newer formulations, such as vixotrigine, is warranted.
+[FIGURE] Figure 1Classification of trigeminal nerve disorders, obtained from the study by Zhange et al., 2016 [3].
+[FIGURE] Figure 2The PRISMA flow chart illustrating the various stages of the systematic review.
+
+[TABLE] Table 1 The medications available for neuropathic pain.
+Category | Drug | Category | Drug
+Antiepileptic | Carbamazepine [6,7,8,9] | Anesthetics | Ketamine *, Methadone * [10]
+ | Clonazepam [11] |  | Lidocaine [12,13,14,15]
+ | Gabapentin [8,16,17,18,19,20,21] |  | 
+ | Lacosamide [22] |  | Amitriptyline [23]
+ | Lamotrigine [17,24] | Antidepressants
+ | Levetiracetam [25] |  | Duloxetine [14,26]
+ | Oxcarbazepine [27] |  | Milnacipran [28]
+ | Phenytoin [29] |  | Nortriptyline [30]
+ | Pregabalin [14,31,32,33] |  | Venlafaxine [34]
+ | Topiramate [7,17,35] |  | Desipramine [36]
+ | Valproic acid [37] | Antipsychotics [38] | 
+ | Zonisamide [39] | Alpha-adrenoceptor stimulants | Clonidine [40]
+ |  | Opioids | Tramadol [41]
+Herbal [42] |  |  | Buprenorphine [43,44]
+NSAIDs [45] | Paracetamol [46] |  | Fentanyl [47]
+Miscellaneous | Cannabis [48] |  | Hydromorphone [33,49]
+ | Capsaicin [50,51] |  | Methadone [52]
+ |  |  | Morphine [53]
+ |  |  | Oxycodone [54,55]
+[TABLE NOTE] * NMDA antagonists.
+
+[TABLE] Table 2 PICOS statement for the study.
+Participants | Intervention | Control | Primary Outcomes | Secondary Outcomes | Study Design
+Patients who are undergoing/underwent treatment for TN, irrespective of age, gender, and ethnicity. | All drugs used for the treatment of TN, irrespective of the route of administration (Table 1). | Pain relief with orthodox analgesics/opioids/placebo/another active drug. | 1. Intensity of pain quantitatively assessed using the visual analog scale, numerical rating scale.2. Incidence of painful episodes. | 1. Therapeutic success based on the subjects’ reporting. 2. Quality of life measure. 3. Adverse effects. | Reviews and meta-analysis.
+
+[TABLE] Table 3 The search strategy.
+Interface | Database | Search Query | Article Output
+National Library of Medicine | PubMed | Search: (trigeminal neuralgia) AND (pharmacological) AND (meta-analysis[Filter) OR review (Filter) OR (trigeminal neuralgia) AND (drug) AND (meta-analysis) Filter OR review (Filter) OR (trigeminal neuralgia) AND (medical) AND meta-analysis (Filter) OR review (Filter) OR (tic douloureux) AND (pharmacological) AND meta-analysis (Filter) OR review (Filter) OR (tic douloureux) AND (drug) AND meta-analysis (Filter) OR review (Filter) OR (tic douloureux) AND (medical) AND meta-analysis (Filter) OR review (Filter) Filters: Meta-Analysis, Review | 85
+CRD databasecenter for reviews and dissemination (available till 2015) | DARE (Database of Abstracts of Reviews of Effects), NHS EED (National Health Services Economic Evaluation Database), and HTA (Health Technology Assessment) | Trigeminal neuralgia (or) tic douloureux AND pharmacological ORTrigeminal neuralgia (or) tic douloureux AND drugORTrigeminal neuralgia (or) tic douloureux AND medical | 25
+EBSCO | Academic Search Ultimate, CINAH, MEDLINE, and Dentistry & Oral Sciences Source | “Trigeminal neuralgia OR tic douloureux AND systematic review AND pharmacological Scholarly (Peer Reviewed0 Journals AND Apply equivalent subjectsLimiters– Scholarly [Peer Reviewed] JournalsExpanders– Apply equivalent subjectsNarrow by Subject Thesaurus: pregabalin,placebos, phenytoin, nonopioid analgesicsnerve block, medical marijuana, local anesthetics, duloxetine, clonidine, baclofen, anticonvulsants, amitriptyline, indomethacin, hyponatremia, gabapentin, drug therapy, combination drug therapy, antidepressants, sodium channel blockers, pain management, lidocaine, lamotrigine, carbamazepine, therapeutics, trigeminal neuralgia. Narrow by Language: EnglishSearch modes– Find all my search terms | 83
+Web of Science | SCI-Expanded, SSCI, A&HCI, CPCI-S, CPCI-SSH, ESCI, and CCR-Expanded | TS = Trigeminal neuralgia OR tic douloureux AND AB = pharmacologicalTS = [Trigeminal neuralgia * OR tic douloureux AND AB = drug TS = Trigeminal neuralgia * OR tic douloureux AND AB = medical LANGUAGE: [English]; DOCUMENT TYPES: [Review] IC Timespan = All years | 235
+Scopus | Scopus | ALL “Trigeminal neuralgia” and TITLE-ABS “pharmacological” and d TITLE-ABS [metanalysis] OR [ALL [“Trigeminal neuralgia”] AND TITLE-ABS [“drug”] AND d TITLE-ABS [metanalysis] OR [ALL [“Trigeminal neuralgia”] AND TITLE-ABS [“medical”] AND d TITLE-ABS [metanalysis] OR ALL [“Trigeminal neuralgia”] and TITLE-ABS [“pharmacological”] AND d TITLE-ABS [systematic AND review] OR ALL [“Trigeminal neuralgia”] AND TITLE-ABS [“drug”] and d TITLE-ABS [systematic AND review] OR ALL [“Trigeminal neuralgia”] and TITLE-ABS [“medical”] AND d TITLE-ABS [systematic AND review]]] | 103
+Cochrane Library | Cochrane Database of Systematic Reviews | Trigeminal neuralgia [or] tic douloureux AND pharmacological OR Trigeminal neuralgia [or] tic douloureux AND drugORTrigeminal neuralgia [or] tic douloureux AND medical | 57
+TOTAL | 588
+
+[TABLE] Table 4 Data collected from the 11 articles included in this review.
+Drug | Control | Authors—Year—Ref | Reported Level of Evidence | Efficacy of the Drug over Control | Adverse Effects | Study Conclusions | Our Comments
+Carbamazepine | Placebo | Yang, F. et al., 2018 [60]; Di Stefano, G. et al., 2018[5] | High | Yes | Headache, reduced neuromuscular coordination, vertigo, sleepiness, nausea and vomiting, nephrosis, arrhythmias, constipation, dermatological reactions [68] | While carbamazepine and oxcarbazepine are successful in most patients, the side effects may discourage the patients from continuing the treatment, especially older adults. | Carbamazepine and oxcarbazepine continue to be the first drug of choice for trigeminal neuralgia. However, the incidence of side effects in the patients needs to be monitored, particularly in elderly patients.
+2.Lamotrigine | Yang, F. et al., 2018 [60] | Based on network meta-analysis (NMA) | Yes
+Oxcarbazepine | Placebo | Yang, F. et al., 2018 [60] | Based on NMA | Yes | Similar to but milder than that of oxcarbazepine [5] | Oxcarbazepine has lesser drug interactions than carbamazepine. | Carbamazepine and oxcarbazepine continue to be the first drug of choice for trigeminal neuralgia. However, the incidence of side effects in the patients needs to be monitored, particularly in elderly patients.
+2.Carbamazepine | Di Stefano, G. et al., 2018[5] | Low | Similar | Safer than carbamazepine | Effective in classical TN. However, the efficacy is diminished in continuous concomitant pain. | The dissimilarity in the conclusions is due to differences in the source of the data. The Di Stefano conclusion was based on one randomized controlled trial, whereas the review by Yang F. et al. included two studies, one double-blind RCT and one retrospective study.
+Yang, F. et al., 2018 [60] | Based on NMA | No | Safer than carbamazepine | Oxcarbazepine can be chosen for fewer drug interactions and better tolerability.
+3.Tizanidine | Yang, F. et al., 2018 [60] | Based on NMA | Yes | Not mentioned | Not mentioned.
+Eslicarbazepine | None | Di Stefano, G. et al., 2018[5] | Low: retrospective, open-label, low participant count | Yes | Hyponatremia | Both the American Academy of Neurology Society and the European Federation of Neurological Society (AAN-EFNS) neither endorse nor refute the use of this drug in secondary TN. | It may be helpful in secondary TN and refractory TN. Needs further studies.
+Gabapentin | Carbamazepine | Di Stefano, G. et al., 2018;Yaun et al., 2016[5,8] | Low: methodological deficiencies | Similar | Sleepiness, vertigo, diminished neuromuscular control, fatigue diplopia, hand tremor;the side effects are lower than those observed with carbamazepine; negligible drug interactions [21] | The superiority of gabapentin over carbamazepine could not be determined. One of the second-line drugs for secondary TN [5]. | The data were deficient in determining the efficacy. Thus, additional studies are necessary.
+2.Oxcarbazepine | Ta, P.C.P. et al., 2019 [21] | Low: methodological deficiencies and small participant size, short duration | No | A comparison of side effects with oxcarbazepine is not included in the study | Though gabapentin was effective, it was not superior to oxcarbazepine [21].Gabapentin could be useful in relieving concomitant continuous pain. Can be used in combination with carbamazepine or oxcarbazepine. | Additional methodologically sound randomized controlled trials are needed.
+Ropivacaine + gabapentin | Gabapentin alone | Ta, P.C.P. et al., 2019 [21]; Di Stefano, G. et al., 2018[5] | Methodologically sound, but low participant count; to date, only one study is available | Yes | Not specified but the side effects were less than gabapentin alone | Effective even after 11 months in many cases. Analgesia, quality of life scores, and oral functions were enhanced. | Though the study was well designed, further studies are needed on a sizable population.
+Ropivacaine (nerve block) + carbamazepine (oral) | Carbamazepine | Di Stefano, G. et al., 2018 [5] | Methodologically sound but low participant count; to date, only one study is available | Yes | Less than carbamazepine | Substantial reduction in the pain intensity and daily incidences despite reducing the daily dose of carbamazepine. | The combination therapy can reduce the side effects and limitations of carbamazepine.
+Lamotrigine | Placebo | Yang, F. et al., 2018 [60] | NMA | Yes | Dermatological reactions, vertigo, headache, constipation, nausea, dysgeusia, mental distress [68] | One of the second-line drugs for secondary TN [5].The EFNS 2010 advocated the use of lamotrigine for intractable trigeminal neuralgia [70]. | The EFNS advocates lamotrigine for intractable cases.
+2.Carbamazepine | Yang, F. et al., 2018 [60];Di Stefano et al., 2017 [5] | NMA | No | Less than carbamazepine [68] | Not discussed.
+3.Tizanidine | Yang, F. et al., 2018 [60] | NMA | No | Not mentioned | Not discussed.
+Lamotrigine + carbamazepine or phenytoin | Placebo | Di Stefano, G. et al., 2018[5] | Low | Yes, slightly more effective | Not mentioned in the study | Not discussed. | 
+Levetiracetam | Low: open-label, unspecified control/observational trial. | Di Stefano, G. et al., 2018[5] | Low | Yes | Not mentioned in the study | Not discussed. | It can be used in classical TN and refractory TN
+Phenytoin | Low: there were no methodologically sound studies to date. | Di Stefano, G. et al., 2018[5] | None | Yes? | Not mentioned in the study | Not discussed. | Phenytoin was the foremost drug used for TN, yielding encouraging results. However, additional methodologically sound, randomized controlled trials are needed.
+Pregabalin | Not mentioned in the study | Di Stefano, G. et al., 2018[5] | Low | Yes | Not mentioned in the study | Pregabalin may be effective in relieving concomitant continuous pain. Combination with carbamazepine or oxcarbazepine is recommended. | Additional methodologically sound, randomized controlled trials are needed.
+2.Lamotrigine | Sridharan and Sivaramakrishnan 2016 [70] | Low | Yes; according to the RCT | Side effects of pregabalin are less than lamotrigine | The reviewers could not perform a meta-analysis on this comparison. | Further studies on larger sample sizes are needed.
+Pregabalin + carbamazepine | Lamotrigine + carbamazepine | Di Stefano, G. et al., 2018[5] | Low: open-label, low participant count | Similar | Pregabalin produced fewer adverse effects than lamotrigine | The combination can be used in refractory TN. | Effective in the case of refractory trigeminal neuralgia.
+Topiramate | Placebo | Alves TCA 2004 [56] |  | No | Nausea, diarrhea, tiredness, drowsiness, and diminished cognition; however, no patient dropped out [56] | One of the second-line drugs for secondary TN [5]. | The findings in the review by Alves et al. are from one study only. The later studies reported positive results.
+2.Carbamazepine | Wang et al., 2011 [7] | From NMA.Low: quality deficient in methods and topography of the study | Yes [after 2 months] | Similar | The initial efficacy and sides effects were similar. | Further studies are needed.
+Proparacaine | Placebo | Yang, F. et al., 2018 [60];Zhang 2013 [59];Alves TCA 2004 [56] | High (low risk of bias) | No | Negligible [68] | Proparacaine might not be producing long-lasting actions. A combination with lidocaine could be investigated [56]. | Based on the evidence, proparacaine could be ruled out for use in TN.
+2.Carbamazepine | Yang, F. et al., 2018 [60] | NMA | No | Not mentioned | Proparacaine produced inferior results to placebo.
+3.Lidocaine | Yang, F. et al., 2018 [60] | NMA | No
+Dextromethorphan | Lorazepam | Alves TCA 2004 [56] |  | No | Diminished cognition, dizziness, and ataxia; no patient dropouts [56] | Many patients under dextromethorphan reported a rise in pain. | The drug was proven to be inefficient.
+Tizanidine | Placebo | Yang, F. et al., 2018 [60] | NMA | Yes | Vertigo and tiredness [68] | Not discussed. | Extensive sample-sized studies are required.
+2.Carbamazepine | Yang, F. et al., 2018 [60];Di Stefano, G. et al., 2018[5];Zhang et al. 2013 [59] | NMA (Yang et al.); small sample size | No/No significant difference | Side effects of tizanidine are fewer than those of carbamazepine [59] | Extensive sample-sized studies are required.
+Pimozide | Placebo | Yang, F. et al., 2018 [60] | NMA | No | Physical and psychological impedance, hand shivers, diminishing cognition [68] | Not discussed. | The finding was based on NMA. The authors, however, did not discuss the disagreement with other studies.
+2.Carbamazepine | Yang, F. et al., 2018 [60] | NMA | No | According to this NMA, the effect of pimozide was inferior to those of the other drugs compared, including the placebo | Not discussed. | Based on NMA, the findings contradict those of Di Stefano, G. et al., 2018 and Zhang et al., 2013. However, the review did not discuss the conflict.
+Alves TCA 2004 [56];Di Stefano, G. et al., 2018[5];Zhang et al., 2013 [59] | Low | Yes | The side effects of pimozide were worse than carbamazepine [68] | One review advocates lamotrigine and pimozide as second-line drugs for refractory cases [56]. | The findings are contradictory to those of Yang F 2018. Lamotrigine and pimozide can be considered as one of the second-line drugs for intractable cases.
+Tocainide | Carbamazepine | Alves TCA 2004 [56];Di Stefano, G. et al., 2018[5];Zhang et al., 2013 [59] | Low | No/Inconclusive | Nausea, paresthesia, and dermatological reactions [68] | Significant side effects limited its use [5,59]. | Based on the evidence, the drug is not beneficial for the treatment of TN.
+Lidocaine 8% topical | Placebo | Yang, F. et al., 2018 [60];Di Stefano, G. et al., 2018[5];Sridharan et al., 2016 [70] | NMA, low participant count | Yes | Transient local irritation [68] | The analgesia lasted for 3–4 h after application. | The studies have several shortcomings; the results need to be verified with further studies.
+2.Carbamazepine | Yang, F. et al., 2018 [60] | NMA | Yes | Not discussed.
+3.Oxcarbazepine | Yang, F. et al., 2018 [60] | NMA | Yes
+4.Tizanidine | Yang, F. et al., 2018 [60] | NMA | Yes
+Lidocaine (i.v. 5 mg/kg over 60 min) | Placebo | Di Stefano, G. et al., 2018 [5];Sridharan and Sivaramakrishnan 2016 [70] | Low participant count | Yes | The side effects were mild and included sleepiness, xerostomia, vertigo, and headache | The analgesia lasted for 24 h. | This technique can be used in acute exacerbations and refractory cases.
+Baclofen | Placebo | Di Stefano, G. et al., 2018 [5] | Low:low participant count and treatment duration | Yes | Diminished neuromuscular control, tiredness, and nausea [68] | The studies have several shortcomings; hence, the findings should be carefully inferred. | It may be beneficial in refractory TN. Further studies are needed to ascertain the findings.
+Baclofen + carbamazepine or phenytoin | Placebo | Di Stefano, G. et al., 2017 [71] | Low | Yes | Remissions may occur |  | It may be beneficial in refractory TN.
+Sumatriptan (subcutaneous inj. 3 mg + oral 50 mg) twice daily | Placebo | Di Stefano, G. et al., 2018[5];Sridharan and Sivaramakrishnan 2016 [70] | Low [70] | Yes | Tiredness and nausea [68]It is not suggested for long-standing prescription due to triptan-related side effects [5]. | Sridharan and Sivaramakrishnan advocated this as the best drug for intractable TN [70]. | Further studies are needed to ascertain the benefits and possibility of lowering the dose.
+2.Botulinum toxin A | Sridharan and Sivaramakrishnan 2016 [70] | Low | Yes
+Botulinum toxin ASubcutaneous/Dose: 10 IU to 75 IU | Placebo | Rubies et al., 2020 [72]; Sridharan and Sivaramakrishnan 2016 [70] | Unclear risk of bias | Yes | Induced facial asymmetry, headaches, hematoma, local irritation, and pain [68] | It may be given intramuscularly for the mandibular nerve. The side effects usually disappear within a week. | It is a favorable option in patients with intractable TN.
+Disclaimer/Publisher’s Note: The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.
+
+## Author Contributions
+Conceptualization, S.S. and G.D.; methodology, M.H.R. and A.A.G.K.; software, I.K.; validation, M.I., M.A.J. and M.S.H.; formal analysis, M.Z.K.; investigation, M.H.R. and S.S.; resources, I.K.; data cu-ration, G.D. and A.A.G.K.; writing—original draft preparation, S.S. and G.D.; writing—review and editing, M.I., M.A.J. and G.D.; visualization, F.A.H.B. and M.A.K.; supervision, S.S.; project administra-tion, F.A.H.B. and M.S.H.; funding acquisition, I.K. and G.D. All authors have read and agreed to the published version of the manuscript.
+
+## Institutional Review Board Statement
+This systematic review was performed and presented in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analysis (PRISMA) 2009 statement. The PICOS (participants, interventions, comparators, outcomes, and study design) method was used to determine the inclusion and exclusion criteria (Table 2). This article does not contain any studies with human participants or animals performed by any of the authors.
+
+## Informed Consent Statement
+Not applicable.
+
+## Data Availability Statement
+The data presented in this study are available on request from the corresponding author.
+
+## Conflicts of Interest
+The authors declare no conflict of interest.
