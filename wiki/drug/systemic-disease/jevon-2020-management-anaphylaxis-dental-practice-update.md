@@ -134,7 +134,7 @@ Narrative clinical update; no systematic search, no pooled analysis. Draws on Re
 
 ## Related Papers
 
-- [[drug/analgesics/satpathi-2024-corticosteroids-dentistry-review]] — its emergency table has one line, "Anaphylaxis → epinephrine 1st line → IV hydrocortisone 200 mg"; this paper expands that into full dose/route/site/technique.
+- [[drug/analgesics/satpathi-2024-corticosteroids-dentistry-review]] — it only mentions corticosteroids for oral allergic reactions and gives no anaphylaxis regimen or dose; use this paper for dose, route, site and technique.
 - [[local-anesthesia/bina-2018-true-allergy-amide-local-anesthetics-case]] — independently confirms that most "LA allergy" is to excipients (metabisulphite/benzoate), epinephrine, or vasovagal syncope, not the amide drug.
 - [[local-anesthesia/ghafoor-2023-neurological-complications-local-anesthesia-dentistry]] — companion "LA adverse events" reference covering the neurological (non-allergic) complication axis.
 - [[drug/systemic-disease/uritu-2025-vasoconstrictor-dental-anesthesia-pregnancy-sr]] — adjacent: systemic epinephrine safety, different clinical question.
