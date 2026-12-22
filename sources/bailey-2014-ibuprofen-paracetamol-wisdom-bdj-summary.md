@@ -17,40 +17,34 @@ Cochrane CD004624의 BDJ Verifiable CPD 요약판으로, 원 리뷰 [[wiki/drug/
 
 ## Three-line Summary
 
-BDJ Verifiable CPD narrative summary of the Cochrane systematic review CD004624 (Bailey et al. 2013), drawing on the same evidence base of 7 double-blind RCTs (n=2,241 participants) comparing single-dose oral analgesics for pain relief after surgical removal of impacted mandibular third molars; published in British Dental Journal 2014, Volume 216, No. 8.
-
-Ibuprofen 400 mg was significantly superior to paracetamol 1000 mg (47% more patients achieved ≥50% pain relief; RR 1.47, 95% CI 1.28–1.69; NNT=4); the single-tablet combination (Nuromol; combination arms of paracetamol/ibuprofen 250/100, 500/200 and 1,000/400 mg) was the most effective single dose (RR 1.77 vs paracetamol 1000 mg; two trials); aspirin 600–900 mg and codeine 60 mg + paracetamol showed no significant advantage over paracetamol alone.
-
-This BDJ summary adds no original data; it serves as a practitioner-facing distillation of the Cochrane review, reinforcing ibuprofen 400 mg as first-line and the combination tablet as highest-efficacy option for post-extraction third molar pain management in a dental clinical context.
+1. This BDJ Verifiable CPD Paper summarizes the Cochrane systematic review (CD004624) comparing single-dose oral analgesics for pain after surgical removal of impacted mandibular third molars.
+2. Ibuprofen 400 mg is superior to paracetamol 1000 mg for at least 50% pain relief at 6 h (RR 1.47, 95% CI 1.28–1.69; high quality). The single-tablet combination (paracetamol 1000 mg/ibuprofen 400 mg) was better than the single drugs (RR 1.77, 95% CI 1.32–2.39), but from one trial (n = 170; moderate quality). The review included 7 RCTs (2241 participants).
+3. This summary article is superseded by the primary Cochrane review and is retained for its practitioner-facing distillation of the evidence.
 
 ## 세줄요약
 
-코크란 체계적 고찰 CD004624 (Bailey 2013)의 영국치과학회지 (British Dental Journal, BDJ) Verifiable CPD 요약판 — 동일 근거 기반 (이중맹검 무작위대조시험 (Randomized Controlled Trial, RCT) 7편, n=2,241명; 하악 제3대구치 외과적 발치 후 단일용량 경구진통제 비교).
-
-이부프로펜 (Ibuprofen) 400 mg이 파라세타몰 (Paracetamol, 아세트아미노펜) 1000 mg 대비 유의하게 우수(≥50% 통증완화 47% 더 많음; 치료필요수 (Number Needed to Treat, NNT)=4); 병용제 (Nuromol; 시험 arm 파라세타몰/이부프로펜 250/100·500/200·1,000/400 mg)는 최고 효능(시험 2편); 아스피린 600–900 mg 및 코데인 60 mg + 파라세타몰은 파라세타몰 단독 대비 유의한 이점 없음.
-
-이 BDJ 요약판은 독자적 신규 데이터 없음; 코크란 리뷰의 임상가 접근용 증류본으로, 발치 후 제3대구치 통증 관리에서 이부프로펜 400 mg 1차 선택·병용제 최고 효능 메시지를 치과 임상 맥락에서 재확인.
+1. 본 논문은 하부 매복 사랑니 (impacted mandibular third molar) 제거 후 경구 진통제 (oral analgesic) 단일 투여 효과를 비교한 코크란 체계적 문헌고찰 (Cochrane systematic review, CD004624)을 British Dental Journal에 요약한_VERIFIABLE CPD 논문이다.
+2. 이부프로펜 (Ibuprofen) 400 mg이 파라세타몰 (Paracetamol) 1000 mg보다 우월하다 (6시간 50% 이상 통증 감소 RR 1.47, 근거 수준 높음). 복합제 (파라세타몰 1000 mg/이부프로펜 400 mg)는 단일 약보다 나았지만 (RR 1.77) 연구 1편, 170명의 결과로 근거 수준은 중간이다. 전체 근거는 RCT 7편 (n = 2241).
+3. 본 요약 논문은 1차 코크란 논문 (primary Cochrane review)에 superseded 처리되며, 임상 현장 실무자를 위한 근거 요약으로서 가치를 유지한다.
 
 ## Summary
 
-This article is a narrative summary of the Cochrane systematic review CD004624 (Bailey et al. 2013), published in the British Dental Journal as a Verifiable CPD Paper. It presents the same evidence base — 7 double-blind RCTs involving 2241 participants — comparing single-dose oral analgesics for pain relief after surgical removal of impacted mandibular third molars. The BDJ summary distills the Cochrane findings for a general dental audience, highlighting ibuprofen 400 mg as superior to paracetamol 1000 mg and the combination product (Nuromol) as providing the greatest pain relief. Evidence quality was rated as high across the primary comparisons.
+BDJ CPD summary of the Cochrane review CD004624: 7 double-blind RCTs, 2,241 participants, single postoperative doses after surgical removal of lower wisdom teeth.
 
 ## Key Findings
 
-- **Ibuprofen 400 mg vs paracetamol 1000 mg**: Ibuprofen was significantly more effective — 47% more patients experienced at least 50% pain relief (RR 1.47, 95% CI 1.28–1.69; NNT = 4).
-- **Single-tablet combination (Nuromol; arms of paracetamol/ibuprofen 250/100, 500/200 and 1,000/400 mg) vs paracetamol**: RR 1.77 (95% CI 1.32–2.39), based on two trials; the combination NNT could not be verified against the PDF (2026-09-13).
-- **Aspirin 600 mg or 900 mg vs paracetamol 1000 mg**: No significant difference (RR 1.15, 95% CI 0.93–1.42).
-- **Codeine 60 mg + paracetamol 600 mg vs paracetamol 600 mg**: Non-significant trend (RR 1.24, 95% CI 0.97–1.60).
-- **Single doses were effective**: For most analgesics, approximately 1 in 4 patients experienced at least 50% pain relief over 6 hours (placebo response was much lower at ~1 in 10).
-- Evidence base: 7 studies, 2241 participants, all double-blind RCTs. High quality evidence.
+- **Ibuprofen 400 mg vs paracetamol 1000 mg**: RR 1.47 (95% CI 1.28–1.69) at 6 h and 1.30 (1.09–1.55) at 2 h; high quality.
+- **Combination 1000/400 mg vs the single drugs**: RR 1.77 (1.32–2.39) at 6 h; 1.29 (0.91–1.85) at 2 h; one trial, n = 170; moderate quality.
+- **Rescue medication at 8 h**: lower with the combination (two trials).
+- No NNT, aspirin, codeine or placebo comparison appears in the article (entries removed 2026-12-23).
 
 ## Clinical Relevance
 
-The BDJ summary emphasizes that ibuprofen 400 mg is the recommended first-line analgesic for post-third-molar extraction pain based on superior efficacy, tolerability, and affordability. The combination tablet offers the highest efficacy but at greater cost. Paracetamol alone is less effective than ibuprofen.
+The authors conclude ibuprofen 400 mg is superior to paracetamol 1000 mg for a single postoperative dose, and that using both drugs, separately or combined, is reasonable in patients who tolerate them.
 
 ## Source Notes
 
-This is a BDJ Verifiable CPD Paper summarizing the Cochrane systematic review (CD004624). The full Cochrane review was published in 2013 (Bailey E, Worthington H, Van der Zaag J, Coulthard P, Esposito M). All numerical results in this summary derive from the Cochrane meta-analysis; the BDJ article does not add original data.
+This is a BDJ Verifiable CPD Paper summarizing the Cochrane systematic review (CD004624). The full Cochrane review was published in 2013 (Bailey E, Worthington HV, van Wijk A, Yates JM, Coulthard P, Afzal Z). All numerical results in this summary derive from the Cochrane meta-analysis; the BDJ article does not add original data.
 
 ## Related Papers
 
