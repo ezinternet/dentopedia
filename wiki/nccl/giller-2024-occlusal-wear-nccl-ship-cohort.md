@@ -23,7 +23,7 @@ tags:
   - epidemiology
   - SHIP
 relations:
-  - type: supports
+  - type: reinforces
     target: "[[nccl/dioguardi-2024-abfraction-theory-controversy-scoping-review]]"
     note: "adds first 16-yr longitudinal data on OW–NCCL; both conclude causal evidence is insufficient"
   - type: extends
@@ -32,9 +32,6 @@ relations:
   - type: extends
     target: "[[nccl/silva-2013-occlusal-factors-nccl-systematic-review]]"
     note: "SR also found limited evidence for occlusal factors in NCCL; this cohort provides prospective follow-up"
-  - type: contextualizes
-    target: "[[nccl/grippo-2012-abfraction-abrasion-biocorrosion-nccl-20year]]"
-    note: "abfraction theory predicts longitudinal OW→NCCL causation; Giller 2024 longitudinal data does not support it"
 ---
 
 ## 한국어 핵심요약
@@ -101,3 +98,7 @@ The abfraction hypothesis proposes that occlusal loading generates stress concen
 ## Relation to Abfraction Debate
 
 This paper directly addresses the central empirical question of the abfraction controversy: *does occlusal wear precede and predict NCCL formation over time?* The 16-year longitudinal null result (OR = 1.14, p NS) is important evidence that the OW–NCCL relationship is not as strongly causal as abfraction theory predicts. Combined with the findings from [[nccl/dioguardi-2024-abfraction-theory-controversy-scoping-review]] (scoping review concluding abfraction is contested) and earlier systematic reviews ([[nccl/senna-2012-nccl-occlusion-systematic-review]], [[nccl/silva-2013-occlusal-factors-nccl-systematic-review]]), the balance of evidence does not support occlusal wear as the primary driver of NCCL progression.
+
+## Related Papers
+
+- [[nccl/grippo-2012-abfraction-abrasion-biocorrosion-nccl-20year]] — abfraction theory predicts longitudinal OW→NCCL causation; Giller 2024 longitudinal data does not support it
