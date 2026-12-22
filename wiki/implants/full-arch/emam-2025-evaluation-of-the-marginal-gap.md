@@ -13,13 +13,6 @@ pmcid: "PMC12703893"
 text_path: /Users/oracleneo/llm-wiki/papers/emam-2025-evaluation-of-the-marginal-gap.txt
 text_filename: emam-2025-evaluation-of-the-marginal-gap.txt
 tags: [marginal-gap, trueness, framework-material, zirconia, peek, rct]
-relations:
-  - target: implants/full-arch/krennmair-2025-metal-resin-zirconia-molars-5yr
-    type: relates_to
-    note: "Material comparison for full-arch; zirconia vs alternatives"
-  - target: implants/full-arch/marinkovic-2026-metal-zirconia-vs-acrylic-full-arch-sr-ma
-    type: relates_to
-    note: "SR/MA on framework materials; zirconia accuracy relevant"
 ---
 
 ## Three-line Summary
