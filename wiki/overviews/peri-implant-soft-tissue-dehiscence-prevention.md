@@ -31,6 +31,7 @@ source: synthesis
 > - 흡연: 금연은 시간 의존 효과 — 식립 ≥6개월 전 금연 권고(Caggiano 2022).
 > - 위험 분류 → 술식: LOW(표준 식립, CTG optional) / MOD(CTG 또는 콜라겐 매트릭스 + SG mandatory + palatal-biased position) / HIGH(식립 전 FGG로 KT 증대 → CTG + SG + GBR).
 > - 기존 PSTD 관리: ≤1mm 관찰+위생, 1~3mm CTG 보강, ≥3mm + 협측 골 결손 → 보철 제거 + GBR + 재수복.
+> - **점막 두께 기준의 전향 근거 (2026-12-23 추가)**: 5년 코호트(Tavelli 2026, 133개)에서 변연 3 mm 하방 점막 두께 2.01 mm가 연조직 변연 안정의 절단값이었다. 단일 기관, 외부 검증 없음.
 
 ## Three-line Summary
 
@@ -245,6 +246,14 @@ Causal chain: Thin facial bone wall → 발치 후 bundle bone 흡수 → 협측
 | 기존 임플란트 PSTD ≥3 mm + 협측 결손 | 보철 제거 → GBR → 6mo healing → 재수복 | (보철 유지 case는) free gingival overlay | Herrera 2023 EFP S3 |
 
 ---
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[implants/soft-tissue/tavelli-2026-critical-mucosal-thickness-soft-tissue-margin-5year]] [prospective] — prospective 5-year cohort of 133 anterior single implants: dehiscence prevalence rose from 51.1% to 74.4%, and mucosal thickness 3 mm apical to the margin predicted margin stability with a cut-off of 2.01 mm (AUC 0.998). This gives the thickness threshold prospective support, from one centre and without external validation.
+- [[implants/peri-implantitis/aksu-2026-soft-tissue-phenotype-modification-as]] [rct, abstract-only] — quasi-randomised trial (43 patients, 55 implants with mucositis and keratinised tissue < 2 mm): a free palatal graft added 2.36 mm of keratinised width and 0.97 mm of thickness and lowered bleeding extent at 6 months, with no difference in dehiscence.
+- [[implants/full-arch/cosola-2026-customized-3d-printed-titanium-subperiosteal-implants-sr-ma]] [sr+ma, abstract-only] — meta-analysis of customised subperiosteal implants (369 implants): survival was 97.8% at ≤3-year follow-up but 54.1% in the single 6-year study, with soft-tissue problems prominent. The population differs from root-form implants, so use it as context only.
 
 ## Knowledge Gaps & 한계 [미검증]
 
