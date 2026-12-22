@@ -66,7 +66,7 @@ CBCT is mandatory for posterior mandibular implant planning: D-type and U-I type
 | C (convergent) | 18.5% | 14.4% |
 
 **Lingual concavity depth by undercut (Left/Right):**
-- With undercut: 1.72 / 1.93 mm
+- With undercut: 1.72 / 2.01 mm
 - Without undercut: 0.61 / 0.71 mm (p<0.001)
 
 **Lingual concavity depth by ridge type (Left/Right):**
