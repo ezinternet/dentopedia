@@ -1,56 +1,54 @@
 ---
 title: "Malignant transformation of oral leukoplakia: Systematic review and meta-analysis of the last 5 years"
-authors: José Manuel Aguirre-Urizar, Pablo Ramos-García, Miguel Ángel González-Moles
+authors: José M. Aguirre-Urizar, Irene Lafuente-Ibáñez de Mendoza, Saman Warnakulasuriya
 year: 2021
 doi: 10.1111/odi.13810
 category: ['oral-medicine/opmd']
 pdf_path: /Users/oracleneo/llm-wiki/papers/aguirre-urizar-2021-leukoplakia-malignant-transformation-sr-ma.pdf
 pdf_filename: aguirre-urizar-2021-leukoplakia-malignant-transformation-sr-ma.pdf
 source_collection: external
+full_text: false
 ---
 
 ## Three-line Summary
 
-SR+MA (32 studies, 2015–2020; PubMed/Embase/Cochrane, GRADE) focused exclusively on recent oral leukoplakia (OLK) malignant transformation data; median follow-up 6 years.
+Systematic review and meta-analysis of 24 studies (16,604 patients) published 2015–2020 on malignant transformation (MT) of oral leukoplakia (OL); only the abstract is held.
 
-Pooled malignant transformation rate was 3.5% (95% CI 2.2–5.1%); non-homogeneous type carried OR 4.1 increased risk, with lesion size >200 mm², female sex, and non-smoker status also showing elevated risk.
+The pooled MT proportion was 9.8% (95% CI 7.9–11.7), with single-study values from 1.1% to 40.8%; female sex, non-homogeneous clinical type and epithelial dysplasia were significantly related to MT, while other suggested factors were not significant.
 
-Laser or surgical excision does not eliminate transformation risk — long-term surveillance remains mandatory; the non-smoker high-risk subgroup is a key clinical implication.
+The authors call for prospective clinicopathological studies using a uniform OL definition; the later and larger Pimenta-Barros 2025 review gives a lower pooled rate (6.64%).
 
 ## 세줄요약
 
-SR+MA(32편, 2015–2020년 연구만 대상; PubMed/Embase/Cochrane, GRADE): 구강백반증(OLK, Oral Leukoplakia) 악성전환율·위험인자·치료 효과 최신 분석; 추적 중앙값 6년.
+2015–2020년에 발표된 24편(환자 16,604명)으로 구강백반증(Oral Leukoplakia, OL)의 악성전환(Malignant Transformation, MT)을 분석한 체계적 문헌고찰·메타분석이다. 보유 자료는 초록뿐이다.
 
-통합 악성전환율(Malignant Transformation Rate, MTR) 3.5%(95% CI 2.2–5.1%); 비균질형(non-homogeneous) OR 4.1, 병소 크기 >200 mm²·여성·비흡연자에서 위험 증가.
+통합 악성전환 비율은 9.8%(95% CI 7.9–11.7)였고 연구별로 1.1%에서 40.8%까지 달랐다. 여성, 비균질형, 상피이형성이 악성전환과 유의하게 관련됐고 다른 위험인자는 유의하지 않았다.
 
-레이저·수술 절제 후에도 전환 가능성이 잔존 — 장기 추적 필수; 비흡연자의 고위험 소견이 주요 임상적 시사점.
+저자는 통일된 정의를 쓰는 전향적 임상병리 연구가 필요하다고 했다. 이후 더 큰 Pimenta-Barros 2025는 더 낮은 통합 비율(6.64%)을 보고했다.
 
 ## Why Ingested
 
-[역소급 작성 2026-07-05 — 원 인제스트(2026-05-18) 당시 동기 기록 없음. [[overviews/oral-medicine-decision-ladder]]에서 확인되는 현재 역할을 백필.] [[overviews/oral-medicine-decision-ladder]]에서 OPMD 악성전환율의 spine paper 3편 중 하나(pooled 3.5%) — pimenta-barros-2025(6.64%, 대규모)·sapkota-2024(재발률 22%)와 함께 OPMD 위험도 판단의 기준선을 형성.
+[역소급 작성 2026-07-05 — 원 인제스트(2026-05-18) 당시 동기 기록 없음. [[overviews/oral-medicine-decision-ladder]]에서 확인되는 현재 역할을 백필.] [[overviews/oral-medicine-decision-ladder]]에서 OPMD 악성전환율의 spine paper 3편 중 하나(pooled 9.8%) — pimenta-barros-2025(6.64%, 대규모)·sapkota-2024(재발률 22%)와 함께 OPMD 위험도 판단의 기준선을 형성.
 
 ## 1. Document Information
-- **Title**: Malignant transformation of oral leukoplakia: Systematic review and meta-analysis of the last 5 years
-- **Authors**: José Manuel Aguirre-Urizar, Pablo Ramos-García, Miguel Ángel González-Moles
-- **Year**: 2021
-- **Journal**: Oral Diseases
+- **Authors**: José M. Aguirre-Urizar, Irene Lafuente-Ibáñez de Mendoza, Saman Warnakulasuriya
+- **Journal**: Oral Diseases 2021;27(8):1881–1895 (first published 19 February 2021)
 - **DOI**: 10.1111/odi.13810
-- **Study Type**: sr+ma
-- **Category**: oral-medicine
+- **Held text**: publisher page with abstract and references only
 
 ## 2. Key Contributions
-- 최신 연구 기반 OLK 전체 악성전환율 meta-analysis: pooled rate ~3.5%
-- 비균질형(non-homogeneous), 병소 크기 >200mm², 여성, 비흡연자에서 위험 증가
-- 레이저·수술 절제 후 재발·전환 가능성 잔존 — 장기 추적 필수
+- Pooled MT of OL in studies from 2015–2020: 9.8% (95% CI 7.9–11.7)
+- Female sex, non-homogeneous type and epithelial dysplasia significantly related to MT
 
 ## 3. Methodology and Architecture
-PubMed/Embase/Cochrane 검색(2015–2020); GRADE 근거 평가.
+PubMed, Scopus, Web of Science, Embase and Cochrane; random-effects meta-analysis.
 
 ## 4. Key Results and Benchmarks
-32개 연구 포함; pooled malignant transformation rate 3.5% (95% CI 2.2–5.1%). 비균질형 OR 4.1. 추적관찰 중앙값 6년.
+24 studies, 16,604 patients; study-level MT 1.1%–40.8%; pooled 9.8%.
 
 ## 5. Limitations and Future Work
-단기 추적 연구 제외 시 풀 자료 감소; 병소 재발과 전환 구분 어려움.
+- Abstract only: no odds ratios, follow-up or treatment data available.
+- Correction 2026-12-23: the earlier version gave 32 studies, pooled 3.5% (95% CI 2.2–5.1), OR 4.1, lesion size and non-smoker effects, and two wrong co-authors. None of these is in the held paper. Pimenta-Barros 2025 independently cites this review as 9.8% and attributes 3.5% to Warnakulasuriya & Ariyawardana 2016.
 
 ## 6. Related Work
 - [[oral-medicine/opmd/gonzalez-moles-2021-lichen-planus-malignant-transformation-sr]] — related
