@@ -50,7 +50,7 @@ Retrospective analysis from the Department of Periodontics, Gangneung-Wonju Nati
 Retrospective cohort from clinical and radiographic records covering patient-, surgical-, implant- and prosthesis-related factors; survival analysis of the 80 qualifying implants. Setting: single Korean university dental hospital (nationality of patients not stated in the abstract; Korean setting implied by the institution). Failure definition, early-versus-late timing and follow-up length are not given in the abstract. Denominator is implants (n = 80).
 
 ## Results
-[확인] 1-year survival of second-time-placed implants 88.1%. Hazard ratios: smoking 5.066 (p = 0.081), implant surface 18.776 (p < 0.01), timing of reimplantation 0.086 (p < 0.01). Overall, 259 of 10,666 implants failed in this period (about 2.4%, calculated from stated counts). Authors state survival of second-time-placed implants was lower than that of first-time-placed implants.
+1-year survival of second-time-placed implants 88.1%. Hazard ratios: smoking 5.066 (p = 0.081), implant surface 18.776 (p < 0.01), timing of reimplantation 0.086 (p < 0.01). Overall, 259 of 10,666 implants failed in this period (about 2.4%, calculated from stated counts). Authors state survival of second-time-placed implants was lower than that of first-time-placed implants.
 
 ## Limitations
 - Abstract-only: reference categories, confidence intervals, follow-up, inclusion criteria and failure definition unavailable.
