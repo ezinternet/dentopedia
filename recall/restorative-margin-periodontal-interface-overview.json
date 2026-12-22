@@ -1,0 +1,49 @@
+{
+  "overview": "restorative-margin-periodontal-interface-overview",
+  "date": "2026-12-23",
+  "title": "수복 변연과 치주 — 리콜",
+  "source_wiki": [
+    "wiki/overviews/restorative-margin-periodontal-interface-overview.md"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "q": "변연 위치를 정할 때 가장 안전한 기본값은?",
+      "opts": [
+        "치은연하 1 mm",
+        "치은연하 2 mm",
+        "위치는 중요하지 않다",
+        "치은연상"
+      ],
+      "ans": 3,
+      "rat": "위생이 쉬운 치은연상이 가장 안전하다(Srimaneepong 2022). 치은연하는 심미상 불가피하고 위생을 보증할 수 있을 때만 얕게 둔다. 26년 추적에서 치은연하 변연은 치은지수와 부착소실을 늘렸다(Schätzle 2001).",
+      "cite": "overviews/restorative-margin-periodontal-interface-overview"
+    },
+    {
+      "id": "q2",
+      "q": "치조상부 조직부착(SCTA) 위반을 의심하는 변연–치조정 거리는?",
+      "opts": [
+        "2 mm 미만",
+        "3 mm 미만",
+        "4 mm 미만",
+        "거리와 무관"
+      ],
+      "ans": 0,
+      "rat": "Alam 2024: bone sounding 2 mm 미만과 치조정 골소실 소견. 실측 평균은 1.13 mm(Hamasni 2017)로 교과서 값 2.04 mm보다 작아, 고정값이 아니라 부위별로 측정한다.",
+      "cite": "overviews/restorative-margin-periodontal-interface-overview"
+    },
+    {
+      "id": "q3",
+      "q": "BOPT(수직 마무리선)가 수평 마무리선보다 우월한가?",
+      "opts": [
+        "메타분석으로 입증됐다",
+        "열등함이 입증됐다",
+        "안정성과 연관되지만 우월성은 입증되지 않았다",
+        "치주에 금기다"
+      ],
+      "ans": 2,
+      "rat": "Hajaj 2025(112편 리뷰): 치은 두께 증가, BOP 10% 미만, 10년 변연 안정성과 연관되지만 우월성은 입증되지 않았다. 마무리선 디자인보다 적합도와 오버행 제거가 먼저다.",
+      "cite": "overviews/restorative-margin-periodontal-interface-overview"
+    }
+  ]
+}
