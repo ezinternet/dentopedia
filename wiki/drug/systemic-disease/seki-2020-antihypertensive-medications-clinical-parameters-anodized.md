@@ -18,8 +18,6 @@ relations:
     target: masri-2024-early-implant-failure-antihypertensive-medications
   - type: contradicts
     target: chidiac-2026-antihypertensive-antihyperlipidemic-antidepressant-implant-survival
-  - type: counterpoint
-    target: hamade-2024-hypertension-dental-implants-sr-ma
 ---
 
 ## One-line Summary
@@ -65,3 +63,5 @@ Peri-implantitis (implant level): AH 26.5% (9/34) vs H 4.7% (2/43), OR 7.38 (95%
 - [[drug/systemic-disease/chidiac-2026-antihypertensive-antihyperlipidemic-antidepressant-implant-survival]] — counterpoint on peri-implantitis outcome
 - [[drug/systemic-disease/saravi-2021-impact-renin-angiotensin-system-inhibitors-beta-blockers]] — reinforces ISQ benefit but different endpoint
 - [[drug/systemic-disease/carlos-2024-marginal-bone-loss-hypertension-hyperlipidemia-diabetes]] — reinforces (HTN → increased marginal bone loss)
+- [[implants/survival/hamade-2024-hypertension-dental-implants-sr-ma]]
+
