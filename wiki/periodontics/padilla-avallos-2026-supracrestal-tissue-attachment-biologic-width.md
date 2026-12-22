@@ -14,10 +14,6 @@ tags: [supracrestal-tissue-attachment, biologic-width, crown-lengthening, laser,
 relations:
   - type: extends
     target: hamasni-2017-biologic-width-restorative-dentistry
-  - type: related
-    target: alam-2024-supracrestal-tissue-attachment-biologic-width
-  - type: related
-    target: abdulkarim-2024-digital-assessment-supracrestal-tissue-attachment
 ---
 
 ## Three-line Summary
