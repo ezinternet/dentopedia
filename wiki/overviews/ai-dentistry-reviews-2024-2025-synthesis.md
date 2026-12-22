@@ -32,6 +32,7 @@ source: synthesis
 > - 교정 발치 여부 AI 예측 SR+MA(Ziaei 2025, 7편·6,261명): 풀링 민감도 70%·특이도 90%, 극도 이질성(I²=97%); CNN(ResNet/VGG) 서브그룹만 이질성 0% + 최고 성능 — 학습 데이터 이질성이 풀링을 무력화하는 교과서 사례.
 > - ISQ 예측 심층학습 proof-of-concept(Cao 2026, n=100 임플란트): 2단계 노이즈 제거+메타데이터 네트워크, 평균절대오차(Mean Absolute Error, MAE) 1.85·R²=0.91·±3 ISQ 허용 정확도 92% — 단일 중국 기관 소규모, 외부 검증 없음; 공명주파수분석(Resonance Frequency Analysis, RFA) 신호 AI 분석의 초기 proof만.
 > - 공통 공백: AI 도입 vs 미도입을 비교한 환자-결과 RCT 부재, 한국어·한국 인구 검증 부재, 5년 이상 장기 추적 데이터 부재.
+> - **[2026-12-23 보강] 수직치근파절(Vertical Root Fracture, VRF) AI는 영상 종류가 성능을 가른다**: Alshahrani 2026(SR, 10편) — CBCT 기반 정확도 91.4–97.8%(GRADE 중등도), 치근단 최대 95.7%이나 체외 한정, 파노라마가 가장 약함(특이도 60.8%까지). 위의 Mun 2024 파노라마 결과(특이도 53–61%)와 같은 방향이다. 단, CBCT 고성능의 근거인 Hu 2022는 정답 자체가 영상의학 판독이라 '판독자와의 일치도'에 가깝다.
 
 ## Three-line Summary
 
@@ -197,6 +198,15 @@ Clinical takeaway: staged adoption — image-assisted diagnosis now (with regula
 
 **임상 함의** — 전자기록(EDR)이 자유기술 위주인 치과 개원가는 unstructured text AI 적용이 어렵고, 디지털 임프레션·CBCT를 갖춘 곳은 영상+3D 점군 AI 진입 장벽이 낮다. 진단 모델링부터 시작해 예후·생성 순으로 도입 복잡도가 증가한다. [미검증]
 
+## Cluster 10 — Vertical root fracture: the modality decides (2026-12-23 addition)
+
+- **Alshahrani 2026 (sr, PRISMA/QUADAS-2/GRADE, 10 studies)** [[artificial-intelligence/alshahrani-2026-use-of-artificial-intelligence-in]] — CBCT-based AI: accuracy 91.4–97.8%, specificity 90.7–100%, moderate certainty. Periapical: up to 95.7%, ex vivo only, low certainty. Panoramic: weakest (recall 0.75 with 20 false positives; specificity 60.8%). No pooling, no workflow study.
+- **Hu 2022 (retrospective, 276 teeth)** [[artificial-intelligence/hu-2022-diagnosis-of-in-vivo-vertical]] — ResNet50 97.8% with manual region selection, 91.4% with automatic cropping; radiologist 95.3%. Reference standard was CBCT reading, not surgical or extraction confirmation.
+- **Yang 2023 (abstract only, 14 patients)** [[artificial-intelligence/yang-2023-detection-of-vertical-root-fractures]] — ResNet-50 AUC 0.929 vs radiologists 0.937 and 0.950: matches experts, does not exceed them.
+- **Eraslan 2026 (50 scenarios)** [[cracked-tooth/eraslan-2026-artificial-intelligence-cracked-tooth-diagnosis]] — language-model diagnosis of cracked tooth: better on typical than on atypical presentations.
+
+**Reading.** This cluster repeats the page's pattern (image tasks mature first, evidence quality lags) and adds a warning specific to fractures. When the label comes from the same CBCT the model reads, fractures invisible on CBCT are absent from both the training set and the test set, so the reported sensitivity applies to fractures an experienced reader can already see. The cases where help is most wanted are the ones not tested. [미검증: inference from the study designs]
+
 ## Cluster-wide gaps
 
 - **임상 결과 RCT 부재** — 9편 어디에도 AI 도입 vs 미도입을 비교한 환자-결과 RCT가 등장하지 않는다. 지금까지의 evidence는 "AI 단독 정확도" 또는 "AI 보조 진단 정확도"에 머문다. 임플란트 영역 리뷰 계보(Revilla-Leon 2021 sr, Altalhi 2023·Srinivasan 2025·Saeed 2023 narrative)도 같은 한계를 공유한다 — 진단·식별 정확도는 축적됐으나 도입 후 임플란트 생존·합병증을 비교한 전향 비교연구는 부재.
@@ -244,6 +254,11 @@ Clinical takeaway: staged adoption — image-assisted diagnosis now (with regula
 - [[artificial-intelligence/demir-2024-artificial-intelligence-dental-lesion-detection]] — cluster 7 병소검출 지도형 SR (29편; 5병소·3양식·14아키텍처, U-Net 27.6%; 한 모델 치근단 병변 49% 놓침 경고) (sr, 2024)
 - [[artificial-intelligence/pornprasertsuk-2025-deep-learning-multistage-caries-panoramic]] — cluster 7 파노라마 다단계 우식 1차연구 (YOLOv5+Attention U-Net; 구치부 F1 0.85·acc 0.93·recall 0.96·κ 0.907–0.981; FP>FN → 결정보조) (retrospective, 2025)
 - [[artificial-intelligence/turosz-2023-artificial-intelligence-panoramic-radiographs-overview]] — cluster 7 파노라마 AI umbrella (12편 SR·ROBIS; 우식 91.5%·치주 93.09%·치아식별 93.67%·치근단 sens 99.95%; abstract-only, AI SR 빠른 노후화 경고) (sr, 2023)
+### 신규 추가 — Cluster 10 (2026-12-23)
+- [[artificial-intelligence/alshahrani-2026-use-of-artificial-intelligence-in]] — VRF 검출 AI SR (10편; CBCT 91.4–97.8%, 파노라마 최약)
+- [[artificial-intelligence/hu-2022-diagnosis-of-in-vivo-vertical]] — CBCT VRF CNN (수동 97.8% / 자동 91.4%)
+- [[artificial-intelligence/yang-2023-detection-of-vertical-root-fractures]] — CBCT VRF, 전문의와 동등 (환자 14명)
+- [[cracked-tooth/eraslan-2026-artificial-intelligence-cracked-tooth-diagnosis]] — 균열치 증후군 언어모델 진단 (비전형 증례 취약)
 
 ## Evidence Update — Deep Learning for Maxillary Sinus Ostium Patency (Talo 2026)
 
