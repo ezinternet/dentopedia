@@ -88,6 +88,12 @@ A fourth comparison — **immediate-delayed (4–8 wk soft-tissue healing only, 
 5. **When esthetics are paramount and the site is not ideal** → the Tonetti RCT is the cautionary anchor: immediate placement tripled augmentation need and inadequate-PES rate vs delayed. [확인]
 6. **Immediate-delayed (4–8 wk) as a "safer immediate" compromise** → the Cochrane review (Esposito 2010) cautions against this framing: better 2-year esthetics (RR=1.68) are offset by 4× more complications at 5 years (RR=4.20). Bone substitutes are acceptable when autogenous graft is not preferred. All comparisons based on few underpowered high-bias RCTs — treat as signal, not definitive evidence. [확인 — GRADE 매우 낮음]
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[immediate-implant/esthetic-soft-tissue/francisco-2021-timing-implant-placement-loading-esthetic]] [sr+ma] — meta-analysis of 18 RCTs on single implants: aesthetic indices did not differ significantly between immediate, early and delayed placement at 1, 2 or 10 years. Aesthetics alone does not decide the timing.
+
 ## Gaps & Future Research
 
 - Few head-to-head RCTs isolate early vs immediate vs delayed with standardized esthetic endpoints.
