@@ -17,7 +17,7 @@ tags: [healing-abutment, titanium-surface, abutment-surface-modification, peri-i
 relations:
   - type: reinforces
     target: ruhstorfer-2024-customized-vs-conventional-healing-abutments-sr
-  - type: counterpoint
+  - type: refines
     target: safaei-2024-surface-topography-soft-tissue-implant
     description: "Narrative review arguing preclinical nanotopography drives soft-tissue integration and antibacterial function; this SR+MA's clinical null result shows those cellular/histologic gains did not translate to PI/BoP/PD improvement short-term."
 ---
@@ -70,3 +70,5 @@ According to PubMed ([DOI 10.1007/s00784-020-03210-x](https://doi.org/10.1007/s0
 
 - [[implants/ruhstorfer-2024-customized-vs-conventional-healing-abutments-sr]] — sibling healing-abutment SR on the *shape/customization* axis; this paper reinforces it by testing the orthogonal *surface* axis and finding no short-term soft-tissue effect.
 - [[implants/rios-santos-2020-one-abutment-one-time-rct]] — one-abutment-one-time protocol (minimizing repeated abutment disconnection); a distinct lever on peri-implant soft-tissue stability complementary to surface choice.
+- [[implants/surface/safaei-2024-surface-topography-soft-tissue-implant]] — Narrative review arguing preclinical nanotopography drives soft-tissue integration and antibacterial function; this SR+MA's clinical null result shows those cellular/histologic gains did not translate to PI/BoP/PD improvement short-term.
+
