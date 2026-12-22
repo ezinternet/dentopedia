@@ -21,13 +21,6 @@ tags:
   - carpule
   - dose-calculation
   - IANB
-relations:
-  - type: companion-to
-    target: klein-2016-tumescent-lidocaine-estimated-maximal-safe-dosages
-  - type: companion-to
-    target: moore-2010-local-anesthetics-pharmacology-toxicity
-  - type: companion-to
-    target: karatassas-1993-lignocaine-safety-hernia-elderly
 ---
 
 ## Three-line Summary
