@@ -122,6 +122,13 @@ Clinical ladder: ①light occlusion as a starting point but re-check at 0.5/3/6/
 - [ ] `wiki/overviews/implant-occlusal-scheme-fea-synthesis.md` — FEA 연구만 모은 정량 비교.
 - [ ] interactive: 임플란트 교합 maintenance 점검 체크리스트(T-Scan 기반).
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[prosthetic-materials/abutment-screw/ren-2024-morse-taper-abutment-subsidence-locking-force]] [in-vitro, abstract-only] — bench study of pure Morse taper abutments: greater locking depth reduced subsidence (r=−0.807) and higher seating load raised locking force (r=0.963). Finalise occlusion after the abutment has settled.
+- [[implants/full-arch/bilgi-ozyetim-2025-biomechanical-comparison-implant-inclinations]] [in-vitro] — finite element study of six All-on-4 models: stress rose with posterior implant angulation but peaked at 108.6 MPa, well under titanium yield strength (550 MPa). Static model; fatigue was not tested.
+
 ## Related overviews
 
 - [[overviews/bruxism-muscle-overload-axis]] — 이갈이→과부하 병태생리(상보 렌즈)
