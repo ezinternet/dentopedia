@@ -24,7 +24,7 @@ tags: [bone-regeneration, biologics, cell-therapy, rhbmp-2, prp, l-prf, stem-cel
 > - L-PRF 블록(Dhondt 2026, 분할구강 RCT 6명): 수직 골증대에서 자가골+DBBM 혼합과 수직 높이 증가가 차이 없었다(부하 1년 3.0 vs 3.8 mm, P=.96). 6명이라 동등성 증명은 아니다. [확인]
 > - 호르몬·멜라토닌(Ahmadpour 2025 SR 2편): 국소 성장호르몬 87.5%, 부갑상선호르몬 (Parathyroid Hormone, PTH) 66.7%, 칼시토닌 60%, 멜라토닌 91.7%의 연구가 대조보다 좋았다고 했지만, 효과 크기 없는 투표 집계이고 호르몬 SR은 전부 전임상이다. [확인]
 > - 물리·재료 자극: 광생물조절 (Photobiomodulation, PBM)은 660–1064 nm, 약 2–6 J/cm²에서 줄기세포 골분화를 일관되게 올렸지만 시험관 연구만 있다(Hakimiha 2025). 주입형 나노섬유 젤은 토끼 5주 BIC 58.7 vs 50.5%였다(Yaylaci 2026). [확인]
-> - 남은 장벽(Huang 2024): 1 cm 이상 결손에서 지지체의 혈관화 실패, 환자 맞춤 3D 프린팅의 규제 경로 미성숙. [확인]
+> - 남은 장벽(Huang 2024): 지지체 분해 속도와 골형성 속도의 일치, 저작 하중을 견디는 재생골 여부가 미해결이고, 임상연구는 소표본·짧은 추적·대조군 부재가 흔함. 임상 이행에는 제조·비용·배치 간 일관성도 과제. [확인]
 > - 임상 takeaway: 보조제는 결손이 어려워서가 아니라 공여부 이환을 피하거나 치환을 앞당기려 할 때 고려한다. 1 mm 미만 이득을 위해 비용·시간을 크게 쓸 이유는 약하고, 상악동 높이를 위해 쓸 근거는 없다. [미검증]
 
 ## Three-line Summary
@@ -107,7 +107,7 @@ Vote counting ignores effect size and study quality, and positive studies are mo
 
 ## 5. Scaffolds and new materials — the engineering ceiling
 
-[[bone-regeneration/huang-2024-biomaterial-scaffolds-maxillofacial-bone-te]] maps scaffold design along two axes: physical design (pores of 200–500 µm, interconnectivity, matching stiffness) and biological loading (BMP-2, VEGF, marrow and fat-derived stem cells). It names two unsolved problems: scaffolds fail in defects larger than about 1 cm without pre-vascularisation, and patient-specific 3D printing has no mature regulatory path.
+[[bone-regeneration/huang-2024-biomaterial-scaffolds-maxillofacial-bone-te]] maps scaffold design along two axes: physical design (pores typically 300–500 µm, 70–90% porosity, interconnectivity, site-matched stiffness) and biological properties (osteogenesis and angiogenesis, infection control, degradation). It leaves two questions open: whether scaffold degradation keeps pace with bone formation, and whether regenerated bone withstands mastication. It also rates the clinical evidence as inconclusive because of small samples, short follow-up and missing controls.
 
 [[implants/surface/yaylaci-2026-injectable-nanofiber-gel-enhances-osseointegration]] is an example of the newest layer: a self-assembling peptide gel injected into the osteotomy raised 5-week BIC (58.7% vs 50.5%), BV/TV (51.8% vs 42.6%) and reverse torque (53.2 vs 41.8 N·cm) over plain SLA in rabbits. Its claimed repair of drilling microdamage was a design goal, not a measured outcome.
 
