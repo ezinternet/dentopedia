@@ -14,10 +14,6 @@ relations:
     target: laumbacher-2021-zirconia-prosthetic-restorations-long-term-sr
   - type: extends
     target: habibzadeh-2024-full-ceramic-rbfdp-sr
-  - type: contextualized_by
-    target: kasem-2026-zirconia-frc-inlay-retained-fdp-5year-rct
-  - type: contextualized_by
-    target: boemicke-2025-zirconia-rbfpd-inlay-wing-3year-rct
 ---
 
 ## 한국어 핵심요약
