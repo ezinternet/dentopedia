@@ -14,8 +14,6 @@ tags: [lateral-window, sinus-lift, graft-resorption, volumetric-analysis, cbct, 
 relations:
   - type: extends
     target: yang-2024-sinus-septa-wall-thickness-perforation-risk
-  - type: related
-    target: qiu-2026-lt-dbbm-ht-dbbm-lateral-sinus-rct
 ---
 
 ## Three-line Summary
@@ -83,3 +81,7 @@ Retrospective monocentric cohort (STROBE), Toulouse University Hospital Oral Sur
 - Semi-automatic segmentation is operator-dependent (mitigated by two calibrated examiners).
 - No implant-level outcomes (survival/MBL); graft types (allogeneic Biobank® vs xenogeneic Bio-Oss®) analyzed as categories without counts in the retrieved text.
 - Perforation management method was clinician-dependent, not standardized by protocol.
+
+## Related Papers
+
+- [[sinus-lift/lateral/qiu-2026-lt-dbbm-ht-dbbm-lateral-sinus-rct]]
