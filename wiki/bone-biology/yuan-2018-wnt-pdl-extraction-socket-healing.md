@@ -23,8 +23,6 @@ tags:
   - ridge-preservation
   - socket-shield
 relations:
-  - type: mechanism-for
-    target: araujo-2005-dimensional-ridge-alterations-tooth-extraction
   - type: extends
     target: omi-2022-roles-osteoclasts-alveolar-bone
 ---
