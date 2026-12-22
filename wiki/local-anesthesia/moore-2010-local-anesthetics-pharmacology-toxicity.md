@@ -77,7 +77,7 @@ abstract-only; Gazal 2026 임상결정·Nendumba 2025 메커니즘·Saraghi 2015
 
 **Lipophilicity** → membrane penetration potency:
 - Higher log P = enters nerve membrane and cardiac membranes more readily
-- Higher log P = more efficient ILE rescue (larger lipid sink partition)
+- Higher log P = theoretically more ILE lipid-sink partitioning (rescue efficacy by log P is not established)
 - Bupivacaine (3.41) is the most toxic per mg; mepivacaine (1.95) the least
 
 **Protein binding** → duration + cardiac binding:
