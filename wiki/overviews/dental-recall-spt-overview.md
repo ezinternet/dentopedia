@@ -24,6 +24,7 @@ tags: [recall-interval, spt, supportive-periodontal-therapy, periodontal-mainten
 > - **임플란트 유지관리(SPIC)**: 동일 위험 기반 원칙(PRA/IDRA 알고리즘) — 정기 관리 미참여 시 치주위임플란트염 발생률 37% vs 정기 관리군 11%.
 > - **RCT 공백**: SPT 간격 비교·SPT vs 모니터링 단독 RCT는 현재까지 전무(Manresa 2018 코크란). 현 3–6개월 권고는 관찰 연구 합의 + 적극 치료기 외삽.
 > - **임상 결론**: 건강 성인은 위험도 기반 간격 연장 가능(장기 시스템 이득 유지 목적 유지); 치주염 환자는 EFP S3 Grade A 프로토콜 준수 + 비순응·잔존포켓 집중 관리.
+> - **임플란트 근거 추가 (2026-12-23)**: 국내 코호트(Lee 2026, 3,555개)에서 유지관리 순응도가 낮으면 임플란트 제거 위험이 2.35배, 치주염으로 치아를 잃은 환자는 3.57배였다.
 
 ## Three-line Summary
 
@@ -164,6 +165,12 @@ Chair-side biomarker testing (GCF/saliva inflammatory markers) and AI-supported 
 | SPT + SPIC + emerging tech | [[periodontics/wang-2026-long-term-periodontal-peri-implant-tissue-stability]] | narrative-review |
 
 ---
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[implants/survival/lee-2026-supportive-periodontal-therapy-improves-implant]] [retrospective] — Korean cohort of 3555 implants: 5-year survival was 98.8%, and poor compliance with supportive therapy raised the risk of removal (aHR 2.35), as did tooth loss from periodontitis (aHR 3.57). Direct support for tying the recall interval to periodontal history.
 
 ## Key Gaps and Future Research
 
