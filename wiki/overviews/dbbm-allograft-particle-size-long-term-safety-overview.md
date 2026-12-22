@@ -96,6 +96,12 @@ The nine axes above operate at the tissue/histomorphometric level (new bone %, r
 
 **Same graft category, different healing dynamics (Sousa 2026, animal, 54 Wistar rats)**: this is the axis's cautionary counterpoint. Two commercially distinct collagen-containing bovine xenografts — Bio-Oss Collagen® (~90% HA/~10% collagen) and Extra Graft XG13® (~75% HA/~25% collagen) — were compared head-to-head in 5-mm rat calvarial critical-size defects at 7/14/28 days. Early inflammatory and angiogenic responses were equivalent between the two materials, but XG13® showed significantly greater new bone formation at 14 and 28 days (histomorphometry, p<0.05), higher BV/TV on micro-CT (14d p<0.0001; 28d p<0.05), lower porosity, and more mature collagen by 28 days (p<0.01). Both products fall under the identical clinical category — "collagenated bovine xenograft" — yet diverge statistically on multiple healing parameters. This is the mirror image of Axis 8's Li 2023 finding: where Li 2023 showed a within-material variable (particle size) does *not* change outcome, Sousa 2026 shows a between-product variable (collagen fraction, and whatever unmeasured manufacturing differences accompany it) *can* change outcome even within the same nominal category. Practical implication: clinicians should not treat "collagenated bovine xenograft" as a single interchangeable material class based on category label alone — as with the xenograft-vs-allograft equivalence caveat in Axis 9, the product-level details matter more than the category-level ones. Caveat: micro-CT cannot distinguish new bone from residual graft in this model, and the 28-day endpoint does not capture long-term remodeling, so this is preclinical signal, not a clinical product ranking.
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[sinus-lift/lateral/krennmair-2024-maxillary-sinus-augmentation-with-anorganic]] [rct, abstract-only] — split-mouth RCT (22 sinuses analysed): small (0.25–1 mm) and large (1–2 mm) DBBM particles gave the same new bone at 6 months (25.5% vs 23.6%, P = .640). Particle size does not need to drive sinus graft choice.
+
 ## Related Overviews
 
 - [[overviews/dbbm-bone-substitute-overview]] — parent synthesis
