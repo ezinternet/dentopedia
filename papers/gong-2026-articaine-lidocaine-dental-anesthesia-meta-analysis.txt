@@ -1,110 +1,276 @@
 Title: Efficacy comparison of articaine versus lidocaine in dental anesthesia: a meta-analysis of randomized controlled trials
-Journal: BMC Anesthesiology
-Year: 2026
-DOI: 10.1186/s12871-026-03831-x
-PMID: 41998511
-PMCID: PMC13220622
-PROSPERO: CRD420251110177
+ID[pmid]: 41998511
+ID[pmc]: PMC13220622
+ID[doi]: 10.1186/s12871-026-03831-x
+License: licenses/by-nc-nd/
+Source: PubMed Central full text (JATS body, tables kept; references omitted)
 
-Abstract
+## ABSTRACT
 
-Background: Despite widespread use of articaine and lidocaine, their comparative efficacy remains debated.
+## Background
+Despite widespread use of articaine and lidocaine, their comparative efficacy remains debated.
 
-Methods: A systematic search of PubMed, Web of Science, Cochrane Library, and Embase was conducted through July 2025. Outcomes were stratified by anesthesia technique: infiltration anesthesia and nerve block anesthesia. Primary outcomes included anesthetic onset time, anesthetic duration, pain intensity (VAS), and anesthetic success rate.
+## Methods
+A systematic search of PubMed, Web of Science, Cochrane Library, and Embase was conducted through July 2025. Outcomes were stratified by anesthesia technique: infiltration anesthesia and nerve block anesthesia. Primary outcomes included anesthetic onset time, anesthetic duration, pain intensity (Visual Analog Scale, VAS), and anesthetic success rate. Continuous variables were expressed as mean differences (MD) with 95% confidence intervals (CI). For dichotomous outcomes, risk ratio (RR) with 95%CI were computed.
 
-Results: 36 RCTs with 3,088 cases were included.
+## Results
+Thirty-six randomized controlled trials (RCTs) with 3,088 cases were included. In infiltration anesthesia, articaine showed shorter onset (MD = − 1.34 min; 95%CI [-2.21, -0.47]; P = 0.002; I²=98%; Low certainty), longer duration (MD = 18.68 min; 95%CI [3.05, 34.30]; P = 0.02; I²=97%; Moderate certainty), and lower pain scores (MD = − 4.41; 95%CI [-7.62, -1.21]; P = 0.007; I²=63%; Moderate certainty) than lidocaine, with no significant difference in anesthetic success rate (RR = 1.03; 95%CI [0.98, 1.08]; P = 0.30; I²=15%; Moderate certainty). In nerve block anesthesia, articaine showed shorter onset (MD = − 0.27 min; 95%CI [-0.40, -0.13]; P < 0.001; I²=69%; Moderate certainty) and longer duration (MD = 53.63 min; 95%CI [29.64, 77.62]; P < 0.001; I²=96%; High certainty) than lidocaine, while the two anesthetics performed similarly in terms of pain intensity (MD = 1.13; 95%CI [− 0.49, 2.75]; P = 0.17; I²=0%; Moderate certainty) and anesthetic success rate (RR = 1.06; 95%CI [0.90, 1.24]; P = 0.49; I²=33%; Low certainty). Subgroup analyses indicated that, for infiltration anesthesia, articaine had shorter onset time (P < 0.001) and longer duration (P = 0.003) in premolars, and lower pain scores in molars (P < 0.001) compared with lidocaine. For nerve block, conventional-dose articaine had shorter onset time (P = 0.02) and longer duration (P < 0.001) than lidocaine, while high-dose articaine showed no difference in duration (P = 0.07), and the direction of key findings was consistent when stratified by study methodological quality (SCI-indexed journals vs. non-SCI-indexed journals).
 
-INFILTRATION ANESTHESIA (vs lidocaine):
-- Onset: MD = −1.34 min (95% CI: −2.21, −0.47; P = 0.002; I² = 98%; Low certainty)
-- Duration: MD = +18.68 min (95% CI: 3.05, 34.30; P = 0.02; I² = 97%; Moderate certainty)
-- Pain (VAS): MD = −4.41 (95% CI: −7.62, −1.21; P = 0.007; I² = 63%; Moderate certainty)
-- Success rate: RR = 1.03 (95% CI: 0.98, 1.08; P = 0.30; I² = 15%; Moderate certainty) — NO significant difference
+## Conclusions
+Compared with lidocaine, articaine was associated with slightly faster onset and longer anesthetic duration in both infiltration and nerve block anesthesia, and with lower pain scores in infiltration anesthesia. However, anesthetic success rates were comparable between the two agents across techniques and subgroups.
 
-NERVE BLOCK ANESTHESIA (vs lidocaine):
-- Onset: MD = −0.27 min (95% CI: −0.40, −0.13; P < 0.001; I² = 69%; Moderate certainty)
-- Duration: MD = +53.63 min (95% CI: 29.64, 77.62; P < 0.001; I² = 96%; High certainty)
-- Pain (VAS): MD = +1.13 (95% CI: −0.49, 2.75; P = 0.17; I² = 0%; Moderate certainty) — NO significant difference
-- Success rate: RR = 1.06 (95% CI: 0.90, 1.24; P = 0.49; I² = 33%; Low certainty) — NO significant difference
+## PROSPERO ID
+CRD420251110177
 
-Conclusions: Articaine is associated with slightly faster onset and longer duration than lidocaine, but success rates are comparable between the two agents across techniques and subgroups.
+## Supplementary Information
+The online version contains supplementary material available at 10.1186/s12871-026-03831-x.
 
----
+## Introduction
+Pain control is fundamental to delivering timely dental care, reducing treatment-related anxiety, and improving patient cooperation. Oral diseases remain among the most prevalent health conditions worldwide [1], making efficient and reliable local anesthesia central to routine dental practice. Lidocaine (lignocaine) has long been the reference local anesthetic because of its extensive safety record and predictable performance across common dental techniques [2, 3]. Articaine, a 4% amide anesthetic with a thiophene ring and higher lipid solubility, is hypothesized to diffuse through bone more readily and may therefore offer advantages in infiltration anesthesia, particularly in regions of dense cortical bone [4]. However, whether articaine provides clinically meaningful benefits over lidocaine—and in which clinical settings—remains debated.
+Several systematic reviews and meta-analyses have compared articaine with lidocaine, yet most quantitative syntheses have primarily focused on anesthetic success as the main endpoint and have provided limited pooled evaluation of other patient-relevant outcomes such as onset time, duration of anesthesia, and pain intensity [5, 6]. In addition, multiple randomized controlled trials (RCTs) have been published in recent years, warranting an updated and broader evidence synthesis. Therefore, we conducted a systematic review and meta-analysis of RCTs from database inception through July 2025, comparing 4% articaine with 2% lidocaine for both infiltration and nerve block anesthesia. We evaluated four clinically meaningful outcomes—onset time, duration, pain intensity, and anesthetic success—and performed prespecified subgroup analyses by anesthetic technique, tooth type, clinical indication, anesthetic regimen, and study design to clarify when any pharmacologic differences translate into practical clinical benefit.
 
-INTRODUCTION
+## Methods
+This study adhered to the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines and was registered in PROSPERO (ID: CRD420251110177) [7].
 
-Lidocaine (lignocaine) has long been the reference local anesthetic because of its extensive safety record and predictable performance. Articaine, a 4% amide anesthetic with a thiophene ring and higher lipid solubility, is hypothesized to diffuse through bone more readily.
+## Search strategy
+Electronic databases including PubMed, Web of Science, Embase, and the Cochrane Library were searched from inception through July 2025 (English language). The search strategy combined controlled vocabulary and free-text terms for lidocaine (lidocaine/lignocaine; xylocaine) and articaine (articaine; ultracaine; Hoe 40045; carticaine). The full database-specific search strategies (including additional synonyms and field tags) are provided in the Supplementary Material (Supplementary Search Strategy). Reference lists of relevant articles were also screened manually. This search strategy was designed to identify RCTs investigating lidocaine and articaine for clinical applications in stomatology. In addition, we manually screened the reference lists of all relevant articles to identify any further eligible trials; no specific grey-literature databases (such as theses, conference proceedings, or trial registries) were systematically searched. Duplicates were subsequently removed using EndNote v21 (Thomson Reuters, Toronto, ON, Canada). Following this, two independent authors comprehensively assessed full texts of potentially relevant studies, with any discrepancies resolved through consensus or third-author arbitration. We did not systematically search grey-literature sources (e.g., theses, conference proceedings, trial registries) because our primary aim was to synthesize peer-reviewed RCT evidence retrievable from major biomedical databases with reproducible full-text data extraction; nevertheless, we acknowledge that this decision, together with English-language restriction, may increase the risk of publication and language bias.
 
-However, whether articaine provides clinically meaningful benefits over lidocaine—and in which clinical settings—remains debated. Most prior meta-analyses focused on success as the main endpoint with limited pooled evaluation of onset time, duration, and pain intensity. This meta-analysis covers 36 RCTs through July 2025 with full subgroup analyses by technique, tooth type, clinical indication, anesthetic regimen, and study design.
+## Inclusion and exclusion criteria
+Inclusion criteria were predefined based on the PICOS framework:P (Population): Adult patients (≥18 years) requiring dental procedures with clinical indications (e.g., tooth extraction, dental caries, pulpitis);I (Intervention): Articaine with epinephrine administered via infiltration or nerve block anesthesia;C (Comparison): Lidocaine with epinephrine administered via infiltration or nerve block anesthesia;O (Outcomes): Anesthetic onset time, anesthetic duration, pain intensity, anesthetic success rate;S (Study design): RCTs.
+Exclusion criteria were defined as follows:Full texts were unobtainable despite exhaustive retrieval efforts;Studies derived from the same cohort, the most recent or comprehensive study was included;Datasets were unavailable for quantitative synthesis;Outcomes of interest were not reported.
 
-METHODS
+## Data extraction and outcomes of interest
+The research team extracted data using a predefined framework, collecting key information including authors, publication year, country of origin, sample sizes of experimental and control groups, anesthetic dosages, anesthesia techniques (infiltration or nerve block anesthesia), demographic characteristics (age and sex), clinical indications, tooth types. Primary outcomes assessed were: anesthetic onset time, anesthetic duration, pain intensity (measured by VAS), anesthetic success rate. Safety outcomes (e.g., adverse events, paresthesia, or systemic toxicity) were not prespecified for quantitative synthesis. Therefore, they were not included in the formal pooled analyses; however, reported adverse events in the included RCTs were reviewed descriptively and are summarized narratively in the Results.
+Anesthetic onset time and duration (definition and measurement). We extracted the operational definition and measurement approach for anesthetic onset and duration from each trial. Onset time was defined as the interval from completion of injection to the first evidence of anesthesia as reported by the trial (e.g., patient-reported numbness/Vincent sign, loss of response to soft-tissue stimulation, or objective pulpal testing such as electric pulp testing). Duration was defined as the interval from establishment of anesthesia to resolution (return of normal sensation or recovery of response to stimulation); when trials reported more than one definition, we prioritized objective/pulpal testing over soft-tissue subjective reporting, and soft-tissue reporting over rescue-analgesic endpoints. All time outcomes were converted to minutes. We categorized studies as using subjective, objective, or combined assessment for onset/duration and explored this as a potential source of heterogeneity in subgroup and sensitivity analyses. When a trial reported more than one eligible comparison for the same outcome, we treated them as separate comparisons only if they were independent; otherwise, we adjusted the shared control group (by splitting the sample size) to avoid double counting.
+Pain intensity was extracted as reported in the original trials and was synthesized as a continuous outcome when measured using the conventional 10-cm Visual Analog Scale (VAS; 0 = no pain, 10 = worst pain). Where applicable, we recorded the pain context (e.g., injection pain, intraoperative pain, or postoperative pain) to facilitate clinical interpretation [8].
+Successful anesthesia was defined using objective, subjective, and procedural criteria. Objective criteria included no pain response to stimulation (e.g., probing or electric pulp testing at ≥ 80µA), adequate tissue relaxation allowing tension-free surgical retraction, and no need for supplemental anesthesia. Subjective criteria included a patient-reported Heft–Parker VAS score≤54 mm and no report of abnormal pain. Procedural success was defined as completion of the procedure without pain-related interruptions and without major complications (e.g., hematoma or nerve injury).
+In some trials, the Heft-Parker VAS (HP-VAS; 170-mm scale) was used as a threshold-based component of the success definition (e.g., no/mild pain) [9]. Subjects mark perceived intensity, categorized into four levels: (1) no pain: 0 mm; (2) mild pain: between 0 and 54 mm; (3) moderate pain: between 54 and 114 mm; (4) severe pain: ≥114 mm.
 
-Database search: PubMed, Web of Science, Embase, Cochrane (inception–July 2025, English language)
-Inclusion: RCTs comparing 4% articaine vs 2% lidocaine for dental anesthesia
-Total included: 36 RCTs (19 infiltration, 17 nerve block)
-Total cases: 3,088 (infiltration: 1,862; nerve block: 1,226)
-Statistical: Random-effects model; MD for continuous, RR for dichotomous; I² for heterogeneity
+## Publication bias and sensitivity analysis
+Risk of bias was assessed independently by two reviewers using the Cochrane Collaboration risk-of-bias tool described in the Cochrane Handbook and implemented in RevMan 5.3 [10]. The following domains were evaluated: sequence generation, allocation concealment, blinding of participants and personnel, blinding of outcome assessment, incomplete outcome data, selective reporting, and other bias. Each domain was judged as low, unclear, or high risk, and any disagreements were resolved by discussion or consultation with a third reviewer. In addition, to assess the robustness of pooled estimates in the presence of heterogeneity, we performed leave-one-out sensitivity analyses for each primary outcome by sequentially excluding individual studies.
 
-STUDY CHARACTERISTICS
+## Statistical analysis
+Statistical analyses were conducted using Review Manager (RevMan, version 5.3.5; The Cochrane Collaboration). For continuous outcomes, pooled effect sizes were calculated as mean differences (MD) with corresponding 95% confidence intervals (CI). For dichotomous outcomes, risk ratio (RR) with 95%CI was computed. Because variability was anticipated across studies—such as differences in patient characteristics, tooth types, anesthetic concentrations, drug dosages, anesthesia techniques, and experimental designs—a random-effects model was applied for all meta-analyses. Both parallel and crossover designs were eligible for quantitative synthesis, and study design was prespecified as a subgroup factor to explore whether pooled effects differed across design types. Statistical heterogeneity among studies was assessed using Cochran’s Q (χ²) test and quantified with the I² statistic, where I²≤50% indicated low heterogeneity and I²>50% indicated substantial heterogeneity [10]. Predefined subgroup analyses were planned to explore potential sources of heterogeneity. Subgroups were stratified by tooth type, clinical indication, epinephrine concentration, anesthetic dosage, and study design. Sensitivity analyses were conducted by comparing the consistency of effect sizes within these subgroups. Publication bias for major outcomes was evaluated visually through funnel plots. A two-tailed P value of < 0.05 was considered statistically significant for meta-analytic estimates.
 
-19 Infiltration RCTs (2004–2025): predominantly maxillary (17/19)
-17 Nerve Block RCTs: almost exclusively mandibular (16/17)
+## Results
 
-Epinephrine concentrations: lidocaine-epi at 1:80,000 (n=6), 1:100,000 (n=29), 1:200,000 (n=3); articaine-epi at 1:100,000 (n=35) or 1:200,000 (n=1)
+## Study selection
+A total of 2,427 records were retrieved from four electronic databases. After excluding 252 duplicate records, titles and abstracts of the remaining 2,175 studies were screened. Sixty-eight studies were deemed potentially eligible for full-text review. Among these, 32 studies were excluded because (1) their study protocols did not meet the predefined inclusion criteria (n = 11); (2) their study designs were not RCTs (n = 6); (3) relevant outcome data were unavailable for extraction (n = 3); or (4) none of the outcomes of interest were reported (n = 12). Consequently, 36 studies qualified for inclusion in the meta-analysis. The selection process was summarized in the PRISMA flow diagram (Fig. 1).
+Fig. 1Flow diagram illustrating the study selection process
 
-Geographic distribution: India 55.6% (n=20), plus Brazil, Thailand, US, Spain, others
+## Study characteristics
+The meta-analysis incorporated 36 RCTs published between 2004 and 2025, comprising 19 studies utilizing infiltration anesthesia [11–29] and 17 employing nerve block anesthesia [30–46]. Infiltration anesthesia included 1,862 cases and nerve block anesthesia included 1,226 cases. Geographically, these trials were predominantly conducted in India (n = 20, 55.6%), with additional contributions from Brazil, Thailand, the United States, Spain, and other nations. Regarding anesthetic formulations, lidocaine–epinephrine combinations were used at three concentration ratios: 1:80,000 (n = 6), 1:100,000 (n = 29), and 1:200,000 (n = 3), whereas articaine–epinephrine was administered at 1:100,000 (n = 35) or 1:200,000 (n = 1). Additional baseline parameters that were documented included operative tooth types, clinical indications, and experimental designs (parallel or crossover), and comprehensive details were provided in Table 1 and Supplementary Table 1.
 
-INFILTRATION ANESTHESIA META-ANALYSIS RESULTS
+[TABLE] Table 1 Characteristics of all the studies included in the meta-analysis
+Author | Year | Country | Intervention Group(n) | Control Group(n) | Anesthesia Tech
+Adigun, O. | 2022 | Nigeria | 16 | 16 | Infiltration
+Al-Mahalawy, H. | 2023 | Egypt | 31 | 31 | Infiltration
+Deshpande, N. | 2020 | India | 60 | 60 | Infiltration
+Hassan, S. | 2011 | India | 20 | 20 | Infiltration
+Hosseini, H. R. | 2016 | Iran | 24 | 23 | Infiltration
+Jaiswal, P. | 2023 | India | 30 | 30 | Infiltration
+Kanaa, M. D. | 2012 | United Kingdom | 50 | 50 | Infiltration
+Kolay, D. | 2025 | Turkey | 40 | 40 | Infiltration
+Krishna, S. | 2023 | India | 50 | 50 | Infiltration
+Kumar, U. | 2024 | India | 39 | 78 | Infiltration
+Majid, O. W. | 2018 | Iraq | 56 | 28 | Infiltration
+Phyo, H. E. | 2020 | Thailand | 30 | 30 | Infiltration
+Sandilya, V. | 2019 | India | 100 | 100 | Infiltration
+Sayphiboun, P. | 2020 | Thailand | 30 | 30 | Infiltration
+Sharma, M., P. Kumar | 2019 | India | 50 | 50 | Infiltration
+Sherman, M. G. | 2008 | United States | 20 | 20 | Infiltration
+Srinivasan, N. | 2009 | India | 20 | 20 | Infiltration
+Srisurang, S. | 2010 | Thailand | 16 | 16 | Infiltration
+Syed, G. A. | 2022 | India | 100 | 100 | Infiltration
+Aggarwal, V. | 2017 | India | 30 | 31 | Nerve Block
+Ahmad, Z. H. | 2014 | Saudi Arabia and India | 30 | 15 | Nerve Block
+Allegretti, C. E. | 2016 | Brazil | 22 | 22 | Nerve Block
+Boonsiriseth, K. | 2017 | Thailand | 22 | 22 | Nerve Block
+Claffey, E. | 2004 | United States | 37 | 35 | Nerve Block
+de Souza Santos, S. | 2024 | Brazil | 60 | 60 | Nerve Block
+Hassan, S. | 2023 | Pakistan | 76 | 76 | Nerve Block
+Poorni, S. | 2011 | India | 52 | 52 | Nerve Block
+Saralaya, S. | 2018 | India | 25 | 25 | Nerve Block
+Selvam, T. V. N. | 2024 | India | 30 | 30 | Nerve Block
+Shruthi, R. | 2013 | India | 25 | 25 | Nerve Block
+Sierra Rebolledo, A. | 2007 | Spain | 30 | 24 | Nerve Block
+Silva, L. C. F. | 2012 | Brazil | 20 | 20 | Nerve Block
+Sood, R. | 2014 | India | 50 | 50 | Nerve Block
+Tortamano, I. P. | 2009 | Brazil | 20 | 20 | Nerve Block
+Tortamano, I. P. | 2013 | Brazil | 60 | 30 | Nerve Block
+Vishal, G. | 2021 | India | 50 | 50 | Nerve Block
+[TABLE NOTE] n number
 
-Onset time (7 studies):
-- Articaine faster: MD = −1.34 min (95% CI: −2.21, −0.47; P = 0.002; I² = 98%)
-- Subgroup premolars: MD = −1.81 min (P < 0.001); molars: MD = −0.57 min (P = 0.006)
-- Objective assessment: MD = −2.20 min (P < 0.001); subjective: NS (P = 0.45)
 
-Duration (7 studies):
-- Articaine longer: MD = +18.68 min (95% CI: 3.05, 34.30; P = 0.02; I² = 97%)
-- Premolars: MD = +27.34 min (P = 0.003); molars: NS (P = 0.22)
 
-Pain intensity VAS (7 studies):
-- Articaine lower: MD = −4.41 (95% CI: −7.62, −1.21; P = 0.007; I² = 63%)
-- Molars: MD = −2.38 (P < 0.001); premolars: NS (P = 0.78)
+Because included RCTs varied in jaw/tooth region, clinical pain models, and outcome definitions, we summarized these contextual characteristics in Table 1 and Supplementary Table 1. Infiltration trials (19 RCTs) were predominantly maxillary (17/19), whereas nerve block trials (17 RCTs) were almost exclusively mandibular (16/17; one mixed-jaw study). At the outcome level, both techniques were mainly evaluated in extraction/surgical models for onset/duration and pain intensity (e.g., infiltration pain intensity: 5/7 extraction; nerve block pain intensity: 4/4 extraction), and pain-intensity assessments primarily focused on intraoperative pain (infiltration: 5/7; nerve block: 3/4). For anesthetic success, we conducted indication-based subgroup analyses for infiltration (pulpitis-model n = 10; extraction-model n = 6; Table 2), whereas nerve block success was predominantly assessed in symptomatic irreversible pulpitis (SIP)/endodontic pain-model trials (8/9). Finally, because success criteria were heterogeneous (pulpal testing thresholds, HP-VAS cutoffs, and/or need for supplemental anesthesia), we explored success using subgroup analyses stratified by the success evaluation method.
 
-Success rate (12 studies):
-- NO difference: RR = 1.03 (95% CI: 0.98, 1.08; P = 0.30; I² = 15%)
-- Subgroup lidocaine with 1:100,000 epi (10 studies): RR = 1.02 (95% CI: 0.98, 1.06; P = 0.37; I² = 6%) — essentially identical
+[TABLE] Table 2 Subgroup analysis of the association between infiltration anesthesia and dental interventions in participants
+Subgroup | No. of studies | MD [95%CI] | P | I2
+Onset of anesthesia
+Premolar | 5 | -1.81 [-2.85, -0.78] | < 0.001 | 99%
+Molar | 2 | -0.57 [-0.99, -0.16] | 0.006 | 0%
+Subjective assessment | 4 | -0.59 [-2.12, 0.95] | 0.45 | 97%
+Objective assessment | 3 | -2.20 [-3.36, -1.03] | < 0.001 | 98%
+Duration of anesthesia
+Premolar | 4 | 27.34 [9.52, 45.16] | 0.003 | 97%
+Molar | 3 | 8.20 [-4.76, 21.16] | 0.22 | 53%
+Subjective assessment | 2 | 10.02 [-3.71, 23.74] | 0.15 | 66%
+Objective assessment | 4 | 27.34 [9.52, 45.16] | 0.003 | 97%
+Pain intensity (VAS)
+Premolar | 3 | -0.95 [-7.73, 5.84] | 0.78 | 56%
+Molar | 3 | -2.38 [-3.43, -1.33] | < 0.001 | 0%
+Parallel experimental design | 3 | -8.72 [-16.04, -1.40] | 0.02 | 72%
+Crossover experimental design | 4 | -2.60 [-5.07, -0.12] | 0.04 | 26%
+SCI-indexed journals | 3 | -5.20 [-8.01, -2.38] | 0.003 | 0%
+Non-SCI-indexed journals | 7 | -3.16 [-6.09, -0.23] | 0.03 | 87%
+Percentage of successful anesthesia
+Premolar | 3 | 1.05 [0.90, 1.23] * | 0.52 | 64%
+Molar | 9 | 1.02 [0.94, 1.11] * | 0.59 | 10%
+Pulpitis | 10 | 1.05 [0.93, 1.18] * | 0.47 | 39%
+Tooth extraction | 6 | 1.04 [0.97, 1.12] * | 0.32 | 35%
+Lidocaine with 1:80,000 epinephrine | 5 | 1.01 [0.88, 1.16] * | 0.90 | 22%
+Lidocaine with 1:100,000 epinephrine | 10 | 1.02 [0.98, 1.06] * | 0.37 | 6%
+Electric pulp tester | 7 | 0.99 [0.90, 1.09] * | 0.80 | 0%
+Heft-Parker visual analog scale | 2 | 1.07 [0.93, 1.23] * | 0.33 | 0%
+Supplemental anesthesia required | 5 | 1.04 [0.95, 1.13] * | 0.13 | 43%
+SCI-indexed journals | 6 | 1.03 [0.93, 1.15] * | 0.57 | 21%
+Non-SCI-indexed journals | 9 | 1.03 [0.96, 1.11] * | 0.39 | 31%
+[TABLE NOTE] VAS Visual Analog Scale, No Number, MD Mean difference* The effect size is risk ratio (95%CI)
 
-NERVE BLOCK ANESTHESIA META-ANALYSIS RESULTS
 
-Onset time (9 studies):
-- Articaine faster: MD = −0.27 min (95% CI: −0.40, −0.13; P < 0.001; I² = 69%)
-- Crossover design: MD = −0.35 min (P = 0.002); conventional dose: MD = −0.97 min (P = 0.02)
 
-Duration (8 studies):
-- Articaine longer: MD = +53.63 min (95% CI: 29.64, 77.62; P < 0.001; I² = 96%)
-- High certainty evidence
-- Parallel design: MD = +74.51 min (P = 0.009); crossover: MD = +38.79 min (P < 0.001)
-- Conventional dose: MD = +41.89 min (P < 0.001)
+Adverse-event reporting was sparse across the included RCTs. In our summary, only four studies reported any adverse events, whereas the remaining studies recorded none. For infiltration anesthesia, one study reported injection-site ecchymosis in the articaine group but not in the lidocaine group. For nerve block anesthesia, three studies reported mainly local complications, including paresthesia in one study and trismus in two studies; one of the latter also mentioned swelling without group-specific data.
 
-Pain intensity VAS (4 studies):
-- NO difference: MD = +1.13 (95% CI: −0.49, 2.75; P = 0.17; I² = 0%)
+## Methodological quality of included studies
+The risk-of-bias assessment of the 36 included RCTs was summarized in Supplementary Figs. 1 and 2. Overall, most trials showed a low risk of selection and performance bias, but several studies had unclear or high risk in allocation concealment, blinding, or other domains, and some were limited by small sample sizes. In the GRADE assessment, these issues resulted in low-to-moderate certainty for anesthetic onset time and anesthetic success rate, whereas the evidence for anesthetic duration and pain intensity—especially the prolonged duration of nerve block anesthesia with articaine—was rated as moderate to high certainty (Supplementary Tables 2 and 3).
 
-Success rate (9 studies, predominantly SIP):
-- NO difference: RR = 1.06 (95% CI: 0.90, 1.24; P = 0.49; I² = 33%)
-- Subgroup lidocaine with 1:100,000 epi (4 studies): RR = 1.03 (95% CI: 0.88, 1.20; P = 0.72; I² = 0%)
-- Double dose: RR = 1.03 (NS); conventional dose: RR = 0.95 (NS)
+## Meta-analysis and subgroup analyses
 
-KEY FINDING ON PARESTHESIA SAFETY:
-Some pharmacovigilance datasets report disproportionate paresthesia reports with 4% formulations (including articaine). However, included RCTs are not powered to detect rare adverse events; available evidence does not confirm causal association; absolute risks appear low. For routine IANB many clinicians prefer lidocaine due to ongoing debate regarding 4% solutions and paresthesia risk.
+## Meta-analysis results for infiltration anesthesia
+Among 7 studies [11, 13–15, 17, 18, 24], the onset-time outcome was mainly derived from tooth-extraction models (n = 6), and articaine group showed a shorter onset than lidocaine group (MD = − 1.34 min; 95%CI: −2.21 to − 0.47; P = 0.002; I²=98%; Fig. 2). Using data from 7 trials [11, 14, 15, 17, 20, 24, 25], duration was evaluated entirely in tooth-extraction models (n = 6), and articaine group provided a longer duration than lidocaine group (MD = 18.68 min; 95%CI: 3.05 to 34.30; P = 0.02; I²=97%; Fig. 3). For pain intensity (VAS), 7 studies [12, 15, 18, 22–24, 27] mainly assessed intraoperative pain in tooth-extraction models (n = 5) and showed lower VAS scores with articaine group than with lidocaine group (MD = − 4.41; 95%CI: −7.62 to − 1.21; P = 0.007; I²=63%; Fig. 4). For anesthetic success rate in 12 studies [14, 16, 18, 19, 21–24, 26–29], anesthetic success was assessed across mixed clinical indications; subgroup analyses by indication included 10 pulpitis-model trials and 6 extraction-model trials, and no significant difference in success was observed between articaine group and lidocaine group (RR = 1.03; 95%CI: 0.98 to 1.08; P = 0.30; I²=15%; Fig. 5).
+Fig. 2Forest plot of anesthetic onset time for infiltration anesthesia: articaine versus lidocaine
+Fig. 3Forest plot of anesthetic duration for infiltration anesthesia: articaine versus lidocaine
+Fig. 4Forest plot of pain intensity (VAS) for infiltration anesthesia: articaine versus lidocaine
+Fig. 5Forest plot of anesthetic success rate for infiltration anesthesia: articaine versus lidocaine
 
-DISCUSSION KEY POINTS
+## Subgroup analyses for infiltration anesthesia
+Subgroup analyses stratified by tooth type, clinical indication, experimental design, epinephrine concentration, success evaluation method, and study methodological quality (SCI-indexed journals vs. non-SCI-indexed journals) showed that, for infiltration anesthesia (Table 2), articaine achieved a significantly shorter onset time than lidocaine in both premolars (MD = − 1.81 min; P < 0.001) and molars (MD = − 0.57 min; P = 0.006). When summarized by assessment method, onset showed no significant difference under subjective assessment (P = 0.45) but remained significantly shorter under objective assessment (MD = − 2.20 min; P < 0.001). For anesthetic duration, articaine provided a significantly longer duration in premolars (MD = 27.34 min; P = 0.003), while no significant difference was observed in molars (P = 0.22). Similarly, duration was not significantly different under subjective assessment (P = 0.15) but was significantly longer under objective assessment (MD = 27.34 min; P = 0.003). For pain intensity (VAS), articaine showed lower pain scores in molars (MD = − 2.38; P < 0.001) but not in premolars (P = 0.78). When stratified by experimental design, articaine was associated with significantly lower pain scores in both parallel-design trials (MD = − 8.72; P = 0.02) and crossover trials (MD = − 2.60; P = 0.04). Importantly, the pain-intensity benefit remained consistent when stratified by study quality (SCI-indexed journals: MD = − 5.20; P = 0.003; non-SCI-indexed journals: MD = − 3.16; P = 0.03). In contrast, anesthetic success rates did not differ significantly between articaine and lidocaine across subgroups, including the quality strata (SCI-indexed journals: RR = 1.03; P = 0.57; non-SCI-indexed journals: RR = 1.03; P = 0.39), nor defined by the success evaluation method.
 
-1. Absolute onset difference infiltration: 1.34 min → clinically trivial in most settings
-2. Duration difference nerve block: 53.63 min → potentially clinically meaningful for lengthy procedures
-3. Success rates: articaine ≠ higher success; this is the most important clinical message
-4. Ceiling effects and operator technique dominate success, not drug choice
-5. Infiltration: articaine has advantage through bone diffusion (thiophene ring → higher lipid solubility)
-6. Nerve block: technique accuracy dominates; articaine's pharmacologic advantage less relevant
+## Meta-analysis results for nerve block anesthesia
+Across 9 nerve block studies [33, 35, 38–42, 45, 46], onset-time assessment was largely based on extraction models (n = 8), and articaine group showed a shorter onset than lidocaine group (MD = − 0.27 min; 95%CI: −0.40 to − 0.13; P < 0.001; I²=69%; Fig. 6). Regarding anesthetic duration, based on 8 studies [33, 35, 38–41, 45, 46], duration was mainly evaluated in extraction models (n = 7), and articaine group provided a longer duration than lidocaine group (MD = 53.63 min; 95%CI: 29.64 to 77.62; P < 0.001; I²=96%; Fig. 7). Across 4 studies [33, 35, 41, 46], pain intensity was entirely extraction-based (n = 4; predominantly intraoperative pain), and no significant difference in VAS pain scores was observed between the two groups (MD = 1.13; 95%CI: −0.49 to 2.75; P = 0.17; I²=0%; Fig. 8). Analysis of anesthetic success rate comprising 9 studies [30–32, 34, 36–38, 43, 44], anesthetic success was predominantly evaluated in symptomatic irreversible pulpitis (SIP)/endodontic pain-model settings (n = 8), and success rates did not differ significantly between the two groups (RR = 1.06; 95%CI: 0.90 to 1.24; P = 0.49; I²=33%; Fig. 9).
+Fig. 6Forest plot of anesthetic onset time for nerve block anesthesia: articaine versus lidocaine
+Fig. 7Forest plot of anesthetic duration for nerve block anesthesia: articaine versus lidocaine
+Fig. 8Forest plot of pain intensity (VAS) for nerve block anesthesia: articaine versus lidocaine
+Fig. 9Forest plot of anesthetic success rate for nerve block anesthesia: articaine versus lidocaine
 
-CONCLUSION
+## Subgroup analyses for nerve block anesthesia
+Subgroup analyses for nerve block anesthesia (Table 3) indicated that articaine showed a significantly shorter onset time in crossover-design trials (MD = − 0.35 min; P = 0.002) and a significantly longer anesthetic duration (MD = 38.79 min; P < 0.001). When further summarized by assessment method, onset remained significantly shorter under both subjective assessment (MD = − 0.25 min; P < 0.001) and objective assessment (MD = − 1.15 min; P = 0.04). In parallel-design trials, onset time did not differ significantly (P = 0.06), whereas anesthetic duration was longer with articaine (MD = 74.51 min; P = 0.009). Similarly, duration was significantly longer under both subjective assessment (MD = 58.84 min; P < 0.001) and objective assessment (MD = 35.53 min; P < 0.001). Dose-stratified analyses showed that with conventional volumes (1.7 or 1.8 ml), articaine had both shorter onset (MD = − 0.97 min; P = 0.02) and longer duration (MD = 41.89 min; P < 0.001), while at higher volumes (> 1.8 ml) onset remained shorter (MD = − 0.12 min; P < 0.001) but duration was not significantly different (P = 0.07). Stratification by study quality showed consistent directions for onset and duration (SCI-indexed journals: onset MD = − 0.24, P = 0.001; duration MD = 75.90, P < 0.001; non-SCI-indexed journals: onset MD = − 0.61, P = 0.02; duration MD = 36.00, P < 0.001), whereas anesthetic success rates remained non-significant in both quality strata (SCI-indexed journals: RR = 1.07, P = 0.48; non-SCI-indexed journals: RR = 1.09, P = 0.56). Overall, no statistically significant differences in anesthetic success were observed across subgroups defined by epinephrine concentration, anesthetic dose, evaluation method, or study quality.
 
-Articaine is associated with slightly faster onset and longer anesthetic duration in both infiltration and nerve block anesthesia, and with lower pain scores in infiltration anesthesia. However, anesthetic success rates were comparable between the two agents across techniques and subgroups.
-Agent selection should be individualized based on procedural requirements, expected duration, and patient-specific factors rather than assuming universal superiority.
+[TABLE] Table 3 Subgroup analysis of the association between nerve block anesthesia and dental interventions in participants
+Subgroup | No. of studies | MD [95%CI] | P | I2
+Onset of anesthesia
+Parallel experimental design | 4 | -0.21 [-0.43, 0.01] | 0.06 | 69%
+Crossover experimental design | 6 | -0.35 [-0.57, -0.12] | 0.002 | 75%
+Conventional dose | 5 | -0.97 [-1.77, -0.18] | 0.02 | 60%
+High dose | 3 | -0.12 [-0.19, -0.05] | < 0.001 | 0%
+Subjective assessment | 8 | -0.25 [-0.39, -0.11] | < 0.001 | 73%
+Objective assessment | 2 | -1.15 [-2.24, -0.07] | 0.04 | 0%
+SCI-indexed journals | 5 | -0.24 [-0.39, -0.10] | 0.001 | 73%
+Non-SCI-indexed journals | 5 | -0.61 [-1.11, -0.10] | 0.02 | 72%
+Duration of anesthesia
+Parallel experimental design | 4 | 74.51 [18.75, 130.27] | 0.009 | 98%
+Crossover experimental design | 5 | 38.79 [24.83, 52.75] | < 0.001 | 77%
+Conventional dose | 5 | 41.89 [29.73, 54.04] | < 0.001 | 74%
+High dose | 2 | 105.44 [-10.44, 221.31] | 0.07 | 99%
+Subjective assessment | 7 | 58.84 [27.68, 89.99] | < 0.001 | 97%
+Objective assessment | 2 | 35.53 [17.30, 53.75] | < 0.001 | 80%
+SCI-indexed journals | 4 | 75.90 [33.57, 118.23] | < 0.001 | 98%
+Non-SCI-indexed journals | 5 | 36.00 [24.75, 47.25] | < 0.001 | 40%
+Percentage of successful anesthesia
+Lidocaine with 1:80,000 epinephrine | 3 | 1.00 [0.69, 1.46] * | 1.00 | 64%
+Lidocaine with 1:100,000 epinephrine | 4 | 1.03 [0.88, 1.20] * | 0.72 | 0%
+Lidocaine with 1:200,000 epinephrine | 3 | 1.37 [0.78, 2.41] * | 0.27 | 60%
+Conventional dose | 4 | 0.95 [0.80, 1.14] * | 0.60 | 28%
+Double the regular dose | 3 | 1.03 [0.78, 1.35] * | 0.85 | 0%
+Electric pulp tester | 3 | 0.85 [0.69, 1.04] * | 0.12 | 0%
+Heft-Parker visual analog scale | 6 | 1.05 [0.91, 1.21] * | 0.50 | 0%
+SCI-indexed journals | 5 | 1.07 [0.88, 1.31] * | 0.48 | 0%
+Non-SCI-indexed journals | 5 | 1.09 [0.82, 1.43] * | 0.56 | 65%
+[TABLE NOTE] Conventional Dose, 1.8 or 1.7 ml, High Dose, > 1.8 ml, Double the regular dose, approximately 3.6 ml, No Number, MD Mean difference* The effect size is risk ratio (95%CI)
+
+
+
+
+## Assessment of publication bias
+For both infiltration anesthesia and nerve block anesthesia, publication bias was assessed for each of the four primary outcomes: anesthetic onset time, anesthetic duration, pain intensity (VAS), and anesthetic success rate. Funnel plots were visually inspected to evaluate potential asymmetry, and the corresponding figures are presented in Supplementary Figs. 3–10. In addition, we performed leave-one-out sensitivity analyses by sequentially excluding each study, and the pooled results remained stable, indicating the robustness of our findings.
+
+## Discussion
+This meta-analysis of 36 RCTs compared the efficacy of 4% articaine and 2% lidocaine for dental anesthesia administered via infiltration and nerve block techniques. Overall, articaine was associated with a faster onset and a longer duration of anesthesia than lidocaine in both techniques. Articaine also showed a significant analgesic advantage over lidocaine for infiltration anesthesia, reflected by lower VAS scores, whereas no such analgesic advantage was observed for nerve block anesthesia. Importantly, anesthetic success rates were comparable between the two agents for both infiltration and nerve block anesthesia, and this finding remained consistent across subgroup analyses (e.g., tooth type, clinical indication, epinephrine concentration, anesthetic dose, and study design). Stratification by methodological quality (SCI-indexed vs. non-SCI-indexed) yielded effects in the same direction for key outcomes, further supporting the robustness of the main results.
+Earlier meta-analyses primarily synthesized anesthetic success and generally favored articaine [5, 6]. Our updated, technique-stratified synthesis evaluates onset, duration, and pain intensity in addition to success, showing more consistent differences for onset/duration (and infiltration pain) than for success. This broader outcome set helps contextualize why pharmacologic differences may not necessarily translate into higher “success” across heterogeneous clinical pain models and variable success definitions.
+From an evidence-certainty perspective, these findings should be interpreted in conjunction with the GRADE assessment. In general, the evidence supporting longer anesthetic duration (and improved analgesia where present) was of higher certainty, whereas the estimates for onset time and anesthetic success were less certain. Accordingly, conclusions regarding onset and success warrant more cautious interpretation, particularly in view of heterogeneity and non-uniform outcome definitions across trials.
+Although pooled estimates favored articaine for onset time, the absolute differences were small—approximately 1.34 min for infiltration anesthesia and 0.27 min for nerve block anesthesia. In routine clinical practice, differences of this magnitude are unlikely to materially alter treatment decisions. However, they may offer modest practical value in high-throughput settings, time-sensitive procedures, or for anxious patients, where a slightly quicker onset can improve comfort and chairside efficiency. Overall, the onset findings are best interpreted as a minor efficiency advantage rather than a major clinical benefit.
+An important consideration in interpreting these results is heterogeneity in clinical pain models and outcome contexts across trials, particularly for pain intensity and anesthetic success. In our dataset, pain-intensity outcomes for nerve block anesthesia were derived predominantly from extraction/surgical models, whereas nerve block success was evaluated mainly in SIP and other endodontic pain-model trials [47]. These models differ substantially in baseline pain severity, inflammatory status, and the clinical threshold for declaring failure (e.g., need for supplemental anesthesia during access or instrumentation). SIP is frequently characterized by severe inflammatory pain and is well recognized as challenging for achieving profound pulpal anesthesia [47, 48]; in such settings, inflammation-related mechanisms and technical variability may outweigh modest pharmacologic differences between anesthetic agents [47]. This context may help explain the absence of a detectable between-agent difference in nerve block success in our analysis.
+For infiltration anesthesia, subgroup analyses by clinical indication (pulpitis vs. extraction) likewise showed no significant difference in anesthetic success between articaine and lidocaine. This suggests that although articaine may confer advantages in onset, duration, and—in some settings—patient-reported pain intensity, these advantages do not necessarily translate into higher “success” rates when procedural contexts and success definitions vary across studies. In clinical practice, success is influenced by multiple factors beyond drug choice, including injection technique, anatomic variability, tooth type, and inter-individual differences in pain perception and inflammatory status [47, 49–52]. Across trials, success was operationalized using heterogeneous criteria (e.g., stimulus-based testing thresholds, pain cutoffs [9], and the need for supplemental injections), many of which are inherently procedure-/pain-model–specific and may not be uniformly applicable across all reported dental procedures; this heterogeneity may further dilute small true differences between agents in pooled analyses and help explain the lack of clear differences in anesthetic success rates. Notably, subgroup analyses stratified by the success evaluation method yielded consistent null results, suggesting that the overall finding of comparable success rates is robust to differences in how success was defined across trials, but should be interpreted in the context of the underlying procedure and pain model when considering generalizability to other clinical scenarios.
+Several pooled analyses—especially for onset time and anesthetic duration—demonstrated substantial heterogeneity. This likely reflects both clinical diversity (jaw/tooth region; procedure/pain model such as extraction/surgical vs. SIP; baseline inflammation; and technique/operator factors) and methodological differences in outcome definitions and measurement (tests/thresholds for onset, and varying definitions of “duration” and VAS contexts/time points). Statistically, high I² indicates that true effects may differ across settings; therefore, random-effects pooled estimates should be considered average effects, and the exact magnitude—particularly for onset—should be interpreted cautiously. For this reason, we emphasize the directionally consistent patterns across subgroup/sensitivity analyses and place greater weight on outcomes supported by higher GRADE certainty. Thus, these findings are more informative for the direction of effect than for the precise magnitude of effect across all clinical settings.
+Several pharmacological features of articaine provide biologic plausibility for its observed profile. Compared with lidocaine, articaine has higher lipid solubility, a pKa closer to physiologic pH, and stronger protein binding, which may enhance tissue diffusion and prolong sodium-channel blockade [4, 53]. In addition, articaine is commonly administered as a 4% solution, delivering a higher concentration of active molecules per unit volume than 2% lidocaine, which may contribute to the shorter onset and longer duration observed [4, 53]. Articaine also contains an ester side chain that enables rapid hydrolysis by plasma esterases, leading to relatively rapid systemic clearance and a short half-life [54, 55]; when dose limits are respected, this pharmacokinetic profile is generally considered favorable for routine dental use [53–55].
+Vasoconstrictor use is another relevant factor. Epinephrine reduces local perfusion and systemic uptake, thereby prolonging anesthetic duration [4]; however, epinephrine concentration varied only modestly across included trials, with most using 1:100,000. Consistent with this limited variability, subgroup analyses stratified by epinephrine concentration did not identify meaningful differences in anesthetic success between articaine and lidocaine. Nevertheless, because relatively few studies used alternative epinephrine concentrations, residual confounding related to vasoconstrictor dosing cannot be fully excluded, particularly for continuous outcomes such as onset and duration.
+From a practical standpoint, the technique-dependent patterns observed in this analysis are clinically intuitive. Infiltration anesthesia relies on diffusion through cortical and cancellous bone, where diffusion-related drug properties may be more consequential [56]. In contrast, nerve block anesthesia depends heavily on accurate deposition near the nerve trunk, and outcomes are strongly influenced by anatomy, needle placement, and operator technique [49]; in this context, longer duration may be more clinically relevant than small differences in onset. Tooth-type subgroup findings were broadly consistent with this interpretation; however, they should be viewed cautiously because some strata included limited numbers of studies and substantial heterogeneity, particularly in molars and in the posterior mandible where cortical bone is thicker and innervation is more complex [50–52].
+Study design and dose also appeared to influence observed effects. Parallel-group trials sometimes showed larger between-agent differences than crossover trials, which may reflect inter-individual variability in pain sensitivity, tissue characteristics, and clinical indications [57]. Dose-stratified analyses suggest that conventional clinical volumes capture most of the achievable benefit, whereas increasing anesthetic volume beyond standard dosing may not yield proportional improvements and should be weighed against safety considerations [4, 58]. These findings underscore the importance of optimizing technique and using standard dosing regimens rather than relying on higher volumes to improve outcomes.
+Despite the pharmacologic differences described above, overall success rates were similar between articaine and lidocaine. This may reflect ceiling effects in routine cases and the dominant role of technical factors, particularly for nerve blocks. Moreover, variability in outcome definitions and measurement approaches across trials—for both pain and success—likely reduces the ability of pooled analyses to detect small differences between agents, even when statistically significant differences are observed for certain continuous outcomes.
+Safety remains central to local anesthetic selection, particularly for inferior alveolar nerve block procedures. In this review, safety outcomes were not prespecified for extraction or meta-analysis; therefore, the following safety discussion is provided for clinical context rather than as pooled comparative results. Persistent neurosensory disturbance (paresthesia) is rare but clinically important [59–61]. Some pharmacovigilance and observational datasets have reported a disproportionate number of paresthesia reports involving 4% local anesthetic formulations (including articaine) [59–61]; however, these data cannot establish causality and are subject to reporting bias, incomplete denominator information, and confounding by technique and case mix. The randomized trials included in this review were not designed or powered to detect such rare adverse events, and adverse-event reporting was inconsistent, limiting comparative safety inference. Overall, available evidence does not confirm a causal association, and absolute risks appear low [59]. In practice, a balanced approach is appropriate: clinicians may consider patient- and procedure-specific factors, employ meticulous technique (avoiding unnecessary reinjection and minimizing intraneural trauma risk), and discuss the small but uncertain risk of persistent sensory disturbance as part of informed consent for nerve blocks [59–61].
+Clinically, these findings suggest that articaine is a reasonable option when faster diffusion and longer duration are desirable—for example, infiltration in dense cortical bone regions or anticipated prolonged procedures where sustained anesthesia and patient comfort are priorities [50–52, 56]—while clinicians should not expect higher overall success rates based on drug choice alone. Conversely, for routine inferior alveolar nerve blocks, many clinicians may continue to prefer lidocaine because of its long-standing safety record and the ongoing debate regarding 4% solutions and paresthesia risk [59–61]. In medically complex patients (e.g., hepatic or renal impairment), agent selection should be individualized and conservative. Although articaine undergoes substantial plasma esterase hydrolysis and has a relatively short systemic exposure profile [53–55], dedicated studies in patients with renal or hepatic impairment are lacking, and product labeling advises caution in severe liver disease. Therefore, clinicians should use the lowest effective dose, consider dose reduction in frail or debilitated patients, and ensure appropriate monitoring for systemic toxicity, particularly when repeated cartridges are required [53–55].
+This review has several limitations. First, heterogeneity across trials—especially for onset time and duration—limits the precision and generalizability of pooled estimates. Second, pain and success outcomes were often assessed in different clinical contexts across techniques (extraction/surgical vs. endodontic pain models), and success definitions were not standardized, which may obscure true between-agent differences. Third, many trials had small sample sizes and incompletely reported clinically relevant variables (e.g., operator experience, detailed technique, and comorbidities), and adverse events were inconsistently reported, limiting synthesis of long-term safety outcomes. Finally, restricting inclusion to English-language, peer-reviewed publications and not systematically searching grey literature (including trial registries) may increase the risk of publication and language bias, which could be more consequential given that a substantial proportion of included trials originated from a limited number of countries. An additional limitation is that anesthetic onset and duration were assessed using different approaches across trials (subjective soft-tissue reporting vs. objective tests such as electric pulp testing/pin-prick), which capture related but not identical constructs and may contribute to heterogeneity despite our stratified analyses by assessment method. Future RCTs should also adopt standardized outcome definitions and measurement protocols for onset, duration, and anesthetic success, apply consistent and clinically relevant pain models, and ensure complete, uniform adverse-event reporting to better evaluate rare neurologic outcomes. In addition, adequately powered trials focused on medically compromised patients are needed to improve the generalizability and clinical applicability of these findings.
+
+## Conclusion
+Our meta-analysis suggests that, compared with lidocaine, articaine is associated with slightly faster onset and longer duration of dental anesthesia, but these advantages do not translate into higher anesthetic success rates. Both anesthetics demonstrate high and comparable overall efficacy, indicating that agent selection should be individualized based on procedural requirements, expected duration, and patient-specific factors rather than assuming universal superiority. Further large, well-designed trials are needed to strengthen the certainty of the evidence.
+
+## Supplementary Information
+Supplementary Material 1.
+Supplementary Material 2.
+Supplementary Material 3.
+Supplementary Material 4.
+Supplementary Material 5.
+Supplementary Material 6.
+Supplementary Material 7.
+Supplementary Material 8.
+Supplementary Material 9.
+Supplementary Material 10.
+Supplementary Material 11.
+Supplementary Material 12.
+Supplementary Material 13.
+Supplementary Material 14.
+Publisher’s Note
+Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+
+## Acknowledgements
+None.
+
+## Authors’ contributions
+**Hongjun Gong: ** Methodology, Project administration, Software, Supervision, Writing - original draft, Writing - review & editing. **Qi Wu: ** Data curation, Formal Analysis, Validation, Writing - original draft. **Qingping Wu: ** Formal Analysis, Software, Validation, Visualization. **Yanan Hu: ** Conceptualization, Investigation, Resources, Visualization. **Bo Men: ** Conceptualization, Investigation, Visualization.
+
+## Funding
+No financial support was received for the conduct of this study.
+
+## Data availability
+The datasets supporting the conclusions of this article are included within the article itself. For further details, please contact the corresponding author.
+
+## Declarations
+
+## Ethics approval and consent to participate
+Not applicable, as this study is a meta-analysis based on previously published data from global databases.
+
+## Consent for publication
+Not applicable.
+
+## Competing interests
+The authors declare no competing interests.
+
+## Abbreviations
+Randomized controlled trials
+Risk ratio
+95% confidence interval
+Visual Analog Scale
+Heft-Parker visual analog scale
+Symptomatic irreversible pulpitis
+Science Citation Index
