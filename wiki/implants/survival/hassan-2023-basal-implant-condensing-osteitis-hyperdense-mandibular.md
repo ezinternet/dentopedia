@@ -15,7 +15,7 @@ text_filename: hassan-2023-basal-implant-condensing-osteitis-hyperdense-mandibul
 tags: [condensing-osteitis, hyperdense-lesion, basal-implant, immediate-implant, mandibular-molar, bone-sclerosis]
 relations:
   - target: implants/survival/taghsimi-2022-implant-hyperdense-jaw-lesions-narrative-review
-    type: supports
+    type: reinforces
     note: "Hassan 2023 is a case-level instance supporting Taghsimi 2022 narrative review finding (immediate implant in CO safe)"
   - target: implants/survival/kim-2026-dental-implant-osteoporosis-osteosclerosis
     type: reinforces
