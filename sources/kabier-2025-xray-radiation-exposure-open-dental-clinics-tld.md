@@ -25,7 +25,7 @@ assistants in general hospitals received higher doses than dental-clinic staff.
 
 ## 세줄요약
 
-이라크 바스라 치과 직원 TLD 측정 (납복 위 흉부): 연평균 유효선량 치과의사 5.623 mSv, 조무사 5.279 mSv — 직업한도(20 mSv/y) 이하이나 납복 없는 오픈 클리닉 환경에서 한국보다 훨씬 높은 수치.
+이라크 바스라 치과 직원 TLD 측정 (납복 위 흉부): 연평균 유효선량 치과의사 5.623 mSv, 조무사 5.279 mSv — 직업한도(20 mSv/y) 보다 평균은 낮았다. 선량계는 납복 위에 착용했다.
 
 (incomplete)
 
@@ -78,7 +78,7 @@ assistants in general hospitals received higher doses than dental-clinic staff.
 
 ## 6. Related Work
 
-- Kim et al. 2016 — Korean dentist dose 0.18 mSv/y (shielded rooms) vs this study's 5.6 mSv/y (open clinics): ~30× difference attributable to structural shielding, not personal protection
+- Kim et al. 2016 — Korean dentist dose 0.18 mSv/y (shielded rooms) vs this study's 5.6 mSv/y (open clinics): about 30× apart, but dosimetry and settings differ, so the gap cannot be attributed to shielding alone
 - Tamam et al. 2021 (PMID 34438276) — dental imaging staff dose in Saudi Arabia: 1.4 mSv/y (intermediate between Korea and Iraq)
 
 ## 7. Glossary
