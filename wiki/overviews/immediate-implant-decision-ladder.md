@@ -259,7 +259,7 @@ Pre-surgical CBCT, ≥2 mm palatal positioning and gap grafting remain the techn
 | [[immediate-implant/esthetic-soft-tissue/seyssens-2021-immediate-implant-connective-tissue-graft-sr-ma]] | sr+ma (8편 n=409) | IIP+CTG — 협측 midfacial recession 유의 감소 |
 | [[immediate-implant/esthetic-soft-tissue/azadi-2025-soft-tissue-grafting-immediate-implant-bayesian-nma]] | sr+nma (21 RCT) | CTG만 STT 유의 증가. SUCRA 순위 — CTG가 MIBL/KTW/STT/PH/MGML 우위 |
 | [[immediate-implant/esthetic-soft-tissue/rondone-2024-tissue-grafts-immediate-implant-sr-ma]] | sr+ma | 경조직+연조직 복합이식 — ISQ·치은후퇴·PES 개선 |
-| [[immediate-implant/esthetic-soft-tissue/pitman-2022-immediate-implant-provisionalization-sr-ma]] | sr+ma | Immediate provisional 유무 — 생존율 동등, 연조직 안정성 provisional 우위 |
+| [[immediate-implant/esthetic-soft-tissue/pitman-2022-immediate-implant-provisionalization-sr-ma]] | sr+ma | Immediate provisional 유무 — 생존율 유의차 없음, 순측 중앙 퇴축 0.87 mm 적음 (GRADE 낮음; 유두 차이 없음) |
 | [[immediate-implant/esthetic-soft-tissue/sutariya-2022-soft-tissue-immediate-provisionalization-sr-ma]] | sr+ma (GRADE) | IIP + immediate provisional → PES·midfacial recession 우위 |
 | [[immediate-implant/esthetic-soft-tissue/qin-2023-immediate-implant-provisionalization-maxillary-esthetic-sr-ma]] | sr+ma (RCT only) | 즉시부하 vs 지연부하 — midfacial mucosal level 중심 비교 |
 | [[immediate-implant/esthetic-soft-tissue/gaddale-2024-immediate-implant-loading-esthetic-tissue-sr-ma]] | sr+ma | IIPP 1y MBL −0.30mm, 생존율 95.1-98.9% |
@@ -295,7 +295,7 @@ Pre-surgical CBCT, ≥2 mm palatal positioning and gap grafting remain the techn
 5. **Socket Shield 적응** — 숙련자에게만. 협측 plate 보존이 critical (특히 협측골 <1.5 mm, Saez-Alcaide 2026) + 다른 옵션 적용 어려운 case. 합병증 9-17% 사전 동의. 5년 자료는 10례 증례군 1편뿐(Bäumer 2017). [확인]
 6. **부가술식 동의 설명** — CTG·이종골·SST를 더할수록 단기 통증이 늘어난다는 점을 함께 설명(de Rubertis 2025).
 
-**오판 패턴**: "Immediate provisional이 핑크 심미에 더 좋다" — Pitman 2022는 생존율 동등, 연조직 안정성 우위 정도. 모든 환자에 강제 적응 아님. 1차 안정성 + 환자 협조 prerequisite. [확인]
+**오판 패턴**: "Immediate provisional이 핑크 심미에 더 좋다" — Pitman 2022의 유의한 이득은 순측 중앙 퇴축 0.87 mm 감소뿐이고(GRADE 낮음) 유두·생존은 차이가 없으며 PES는 통합하지 못함. 모든 환자에 강제 적응 아님. 1차 안정성 + 환자 협조 prerequisite. [확인]
 
 ### 축 5 — Loading Protocol (Immediate vs Early vs Conventional)
 
