@@ -9,13 +9,6 @@ source_collection: pubmed-abstract
 category: resin-bonding
 tags: [collagen-crosslinker, hybrid-layer, dentin-bond-strength, microtensile-bond-strength, aldehyde, riboflavin, proanthocyanidin, polyphenol, carbodiimide, chitosan, systematic-review, meta-analysis, in-vitro]
 evidence_level: sr+ma
-relations:
-  - type: complements
-    target: zhou-2025-collagen-crosslinkers-naocl-dentin-bond-strength-sr-ma
-    note: parallel SR+MA on similar topic; zhou-2025 focuses on NaOCl + crosslinker interactions
-  - type: complements
-    target: bourgi-2026-chx-pretreatment-clinical-adhesive-restorations-sr-ma
-    note: CHX as collagen stabilizer — clinical evidence; this paper covers broader crosslinker lab evidence
 ---
 
 ## 한국어 핵심요약
