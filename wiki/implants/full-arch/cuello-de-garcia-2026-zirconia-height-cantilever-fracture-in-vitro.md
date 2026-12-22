@@ -10,8 +10,8 @@ category: [implants/full-arch]
 evidence_level: in-vitro
 source_collection: pubmed-text
 full_text: false
-text_path: /Users/oracleneo/llm-wiki/papers/cuello-de-garcia-2026-zirconia-height-cantilever-fracture-in-vitro-pubmed.txt
-text_filename: cuello-de-garcia-2026-zirconia-height-cantilever-fracture-in-vitro-pubmed.txt
+text_path: /Users/oracleneo/llm-wiki/papers/cuello-de-garcia-2026-zirconia-height-cantilever-fracture-in-vitro.txt
+text_filename: cuello-de-garcia-2026-zirconia-height-cantilever-fracture-in-vitro.txt
 tags: [zirconia-height, cantilever, fracture-resistance, in-vitro, titanium-framework, screw-fracture, full-arch, CAD-design, veneering]
 ---
 
