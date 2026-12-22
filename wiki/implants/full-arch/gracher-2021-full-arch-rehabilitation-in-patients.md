@@ -13,22 +13,6 @@ pmcid: "PMC7907402"
 text_path: /Users/oracleneo/llm-wiki/papers/gracher-2021-full-arch-rehabilitation-in-patients.txt
 text_filename: gracher-2021-full-arch-rehabilitation-in-patients.txt
 tags: [zygomatic-implants, atrophic-maxilla, full-arch, systematic-review, survival-rate, intrasinusal, extrasinusal, sinus-slot, complications, sinusitis, PRISMA]
-relations:
-  - target: implants/full-arch/malo-2008-extramaxillary-zygomatic-implants
-    type: complements
-    reason: "Malo 2008 pioneered extrasinusal ZI technique; this SR aggregates 11 extrasinusal studies (99.1% survival)"
-  - target: implants/full-arch/aparicio-2014-zygomatic-implants-indications-techniques
-    type: supports
-    reason: "Aparicio 2014 proposed zygomatic success code; this SR includes multiple Aparicio studies (131–197 implants)"
-  - target: implants/full-arch/branemark-2004-zygoma-fixture-long-term
-    type: supports
-    reason: "Brånemark 2004 is the seminal ZI paper; this SR includes it (52 ZIs, 120-month follow-up)"
-  - target: implants/full-arch/duarte-2007-four-zygomatic-implants-immediate-loading
-    type: supports
-    reason: "Duarte 2007 4-ZI immediate loading protocol; included in SR (48 ZIs, 30-month follow-up)"
-  - target: implants/full-arch/esposito-2013-cochrane-zygomatic-implants
-    type: relates_to
-    reason: "Esposito 2013 Cochrane review on ZIs; this SR updates with more recent studies (search to 2019)"
 ---
 
 ## Three-line Summary
@@ -125,7 +109,7 @@ This PRISMA-compliant systematic review (PROSPERO CRD42020144836) synthesized cl
 | branemark-2004-zygoma-fixture-long-term | Supports | Brånemark 2004 seminal ZI paper (52 ZIs, 120-month FU); included in SR |
 | duarte-2007-four-zygomatic-implants-immediate-loading | Supports | Duarte 2007 4-ZI immediate loading protocol (48 ZIs, 30-month); included in SR |
 | esposito-2013-cochrane-zygomatic-implants | Relates to | Esposito 2013 Cochrane review on ZIs; this SR updates with 8 more years of literature |
-| fernandez-ruiz-2021-quality-of-life-zygomatic-vs-all-on-four | Context | Fernandez-Ruiz 2021 RCT compares QoL ZI vs All-on-4; published after this SR's search date |
+| [[implants/full-arch/fernandez-ruiz-2021-evaluation-of-quality-of-life]] | Context | Fernandez-Ruiz 2021 RCT compares QoL ZI vs All-on-4; published after this SR's search date |
 
 ## Clinical Takeaway
 
