@@ -114,6 +114,12 @@ Five further papers extend this arc along three lines. On the **material-choice 
 - **컨디셔닝 압박의 상한 미정**: 지대주·conformer로 연조직을 *약간* 압박해 성형하는 것은 core 기법들의 공통 전제지만, 어느 정도부터 허혈·퇴축·골소실로 넘어가는지 정량한 보유 논문은 없다. Miselli 2025(증례 2건)가 "excessive tissue compression or ischemia"를 경고하나 측정하지 않았다 — 연조직 쪽 압박 역치는 경골 쪽(피질골 감압, [[overviews/implant-placement-drilling-torque-compression-overview]] Axis 7)보다도 근거가 약하다.
 - **골 우선(Le/Blašković) vs 연조직 우선(gomez-meda/rios-osorio) 전략 간 head-to-head 부재**: "골이 연조직을 이끈다" 원리와 core 3편의 "임시보철·치유지대주가 1차 성형 도구" 원리가 상호배타적인지, 상호보완적인지 직접 비교 연구 없음.
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[implants/mbl/linkevicius-2015-crestal-bone-stability-soft-tissue-thickening-matching]] [prospective] — controlled trial of 103 implants: thin mucosa lost 1.65 mm of mesial bone at 1 year, against 0.31 mm after thickening with an allogenic membrane and 0.44 mm in naturally thick mucosa. Conditioning the profile cannot replace adequate vertical thickness.
+
 ## Related Papers
 
 **Tight core — emergence profile design & execution**
