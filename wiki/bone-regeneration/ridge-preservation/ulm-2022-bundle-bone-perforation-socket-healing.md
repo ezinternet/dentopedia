@@ -27,8 +27,6 @@ tags:
 relations:
   - type: extends
     target: araujo-2005-dimensional-ridge-alterations-tooth-extraction
-  - type: mechanism-for
-    target: buccal-plate-anatomy-socket-biology-anterior-maxilla-overview
 ---
 
 ## Three-line Summary
@@ -111,3 +109,7 @@ This paper fills the mechanistic gap between:
 The perforation concept connects to:
 - **Trombelli 2008** ([[trombelli-2008-modeling-remodeling-human-extraction-sockets]]) — ridge preservation / socket healing timeline
 - GBR decortication literature (outside current wiki scope)
+
+## Related Papers
+
+- [[overviews/buccal-plate-anatomy-socket-biology-anterior-maxilla-overview]]
