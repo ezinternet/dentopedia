@@ -15,7 +15,7 @@ source_collection: synthesis
 > [!summary] 한국어 핵심요약
 > - 핵심 명제: 전환율 (Degree of Conversion, DC)을 낮추는 원인은 재료 화학이 아니라 대부분 **광조사 기하학** — 큐어링 팁-표면 거리, 노출모드(exposure mode), 그리고 간접수복물의 광감쇠(light attenuation)다. 4편(직접 레진 2 + 간접수복 luting cement 2)을 하나의 "빛 전달 사슬"로 통합.
 > - **거리 축 1 (Lehmann 2026)**: 복합레진(RBC) 3종 × 노출모드 3종 × 거리 3단계(0/2/4mm), 라만분광법. 상면 DC는 재료·거리가 유의(p<0.001, p=0.049), 하면 DC는 재료·노출모드가 유의(p<0.001, p=0.032). 벌크필(bulk-fill) 하면 DC <45%로 임상 권장 최소치 ~55% 미달.
-> - **거리 축 2 (Hashemian 2025)**: 나노복합레진(Filtek Z350 XT)을 0/2/4/6/8mm에서 광중합, DC%(ATR-FTIR)와 치은섬유아세포 생존율(MTT) 동시 측정. 거리 증가 시 DC%·세포생존율 모두 유의 감소(44.57%→32.99%), **6mm 이상에서 ISO 70% 생체적합성 임계값 미만**. DC%-생존율 양의 상관(상면 R=0.597, 하면 R=0.490) — 광중합 부족→저DC→미반응 단량체 용출→세포독성의 기전 사슬을 정량화.
+> - **거리 축 2 (Hashemian 2025)**: 나노복합레진(Filtek Z350 XT)을 0/2/4/6/8mm에서 광중합, DC%(ATR-FTIR)와 치은섬유아세포 생존율(MTT) 동시 측정. 거리 증가 시 세포생존율 유의 감소, DC%는 상면 44.57%→32.99%(NS)·하면만 0 vs 6·8mm 유의, **6mm 이상에서 ISO 70% 생체적합성 임계값 미만**. DC%-생존율 양의 상관(상면 R=0.597, 하면 R=0.490) — 광중합 부족→저DC→미반응 단량체 용출→세포독성의 기전 사슬을 정량화.
 > - **거리 임상 함의**: 두 논문 모두 팁-표면 거리 증가가 DC 저하의 1차 변수. 근원심 인접면·깊은 와동에서 팁이 표면에 닿지 않으면 기계적 물성뿐 아니라 **생물학적 안전성**까지 저하 — "닿을 수 있으면 반드시 닿게" 원칙.
 > - **간접수복 광감쇠 (Yalçinkaya 2026)**: hybrid ceramic(Cerasmart) 1.5/2.0/2.5mm 하에서 dual-cure resin cement·flowable composite·bulk-fill composite의 DC 비교(FTIR, n=7/군). Material×두께 상호작용 유의(p<0.001) — "최고 시멘트"가 두께에 따라 뒤바뀜: flowable은 ≤2.0mm 최고이나 2.5mm 최저로 급락(11.69%), **dual-cure resin cement는 전 두께 안정적이며 2.5mm에서 유일하게 최고(30.88%)**.
 > - **화학 축 (Aguirre-Gil 2026)**: dual-cure 시멘트 2종(NX3 Nexus vs Variolink N) 물리화학 비교 — Variolink N 방사선불투과도(radiopacity) 유의 우위(2.00 vs 1.59mmAl, ytterbium 함유), NX3 Nexus pH 유의 우위(5.84 vs 5.32, 더 중성). 용해도(solubility)는 차이 없음, 둘 다 ISO 4049 기준 충족.
