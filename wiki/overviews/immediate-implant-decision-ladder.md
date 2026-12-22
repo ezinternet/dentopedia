@@ -262,7 +262,7 @@ Pre-surgical CBCT, ≥2 mm palatal positioning and gap grafting remain the techn
 | [[immediate-implant/esthetic-soft-tissue/pitman-2022-immediate-implant-provisionalization-sr-ma]] | sr+ma | Immediate provisional 유무 — 생존율 유의차 없음, 순측 중앙 퇴축 0.87 mm 적음 (GRADE 낮음; 유두 차이 없음) |
 | [[immediate-implant/esthetic-soft-tissue/sutariya-2022-soft-tissue-immediate-provisionalization-sr-ma]] | sr+ma (GRADE) | IIP + immediate provisional → PES +1.54(비교군 있는 연구 2/7편)·원심 유두 우위; midfacial recession 비유의(P=0.09) |
 | [[immediate-implant/esthetic-soft-tissue/qin-2023-immediate-implant-provisionalization-maxillary-esthetic-sr-ma]] | sr+ma (RCT only) | 즉시부하 → midfacial 변화 0.48 mm 적음; 생존·MBL 유의차 없음; BoP는 약간 많음 |
-| [[immediate-implant/esthetic-soft-tissue/gaddale-2024-immediate-implant-loading-esthetic-tissue-sr-ma]] | sr+ma | IIPP 1y MBL −0.30mm, 생존율 95.1-98.9% |
+| [[immediate-implant/esthetic-soft-tissue/gaddale-2024-immediate-implant-loading-esthetic-tissue-sr-ma]] | sr+ma (16편; 초록) | 지연식립 대비 골수준·유두 차이 없음, 생존 비슷, **합병증은 즉시군이 더 많음** (통합 수치는 초록에 없음) |
 | [[immediate-implant/socket-shield/lin-2022-socket-shield-technique-systematic-review-meta]] | sr+ma | SST — 협측 골 보존 시도. 합병증 (mobility/infection/exposure/migration) 보고 |
 | [[immediate-implant/socket-shield/gharpure-2022-socket-shield-conventional-implant-sr-ma]] | sr+ma | SST vs 통상 IIP — 협측 골 MD −0.5mm 우위. 합병증 5-17% |
 | [[immediate-implant/socket-shield/ogawa-2022-socket-shield-technique-systematic-review]] | sr (20편, 288명, 3-60mo) | 합병증 9.5%. 합병증 없는 생존율 90.5%. 근거 낮음 |
