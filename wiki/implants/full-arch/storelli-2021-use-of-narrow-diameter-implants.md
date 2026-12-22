@@ -13,10 +13,6 @@ pmcid: "PMC8241526"
 text_path: /Users/oracleneo/llm-wiki/papers/storelli-2021-use-of-narrow-diameter-implants.txt
 text_filename: storelli-2021-use-of-narrow-diameter-implants.txt
 tags: [narrow-diameter, edentulous, overdenture, systematic-review]
-relations:
-  - target: implants/full-arch/figueiredo-2025-all-on-four-overview-sr
-    type: relates_to
-    note: "All-on-4 overview SR; both address full-arch rehabilitation alternatives"
 ---
 
 ## Three-line Summary
