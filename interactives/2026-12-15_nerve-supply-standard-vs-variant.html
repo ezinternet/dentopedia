@@ -170,7 +170,7 @@ tr:last-child td { border-bottom: none; }
 
 <script>
 /* llm-wiki cache-refresh */
-const PAGE_VERSION = '20261215-v3';
+const PAGE_VERSION = '20261223-v1';
 const _VK = 'nerve_supply_variant_ver';
 const _HK = 'nerve_supply_variant_hidden';
 try {
@@ -327,10 +327,12 @@ function renderDetail() {
 /* ② TRIAGE */
 const TREE = {
   start: { q: '어느 악궁인가요?', o: [['하악', 'm1'], ['상악', 'x1']] },
-  m1: { q: 'IANB 후 입술(아랫입술)이 마비됐나요?', o: [['마비 없음', 'R_tech'], ['마비됨 — 그런데 치아가 아픔', 'm2'], ['치아는 괜찮은데 협측 잇몸이 아픔', 'R_buccal']] },
+  m1: { q: 'IANB 후 입술(아랫입술)이 마비됐나요?', o: [['마비 없음', 'R_tech'], ['마비됨 — 그런데 치아가 아픔', 'm1b'], ['치아는 괜찮은데 협측 잇몸이 아픔', 'R_buccal']] },
+  m1b: { q: '증상성 비가역성 치수염 (Symptomatic Irreversible Pulpitis, SIP) 치아인가요?', o: [['예', 'R_sip'], ['아니오', 'm2']] },
   m2: { q: '아픈 범위는?', o: [['후구치부에 국한', 'R_rmc'], ['대구치~넓은 범위', 'R_wide'], ['전치·소구치', 'R_ant']] },
   x1: { q: '어디가 아픈가요?', o: [['구개측 잇몸·점막', 'R_palatal'], ['치아 자체 (협측 침윤 후)', 'R_maxtooth']] },
   R_tech: { t: '술기 실패 — IAN 자체가 안 잡힘', p: ['입술 마비가 없으면 부신경지배를 따지기 전에 주입 위치·바늘 편향부터 점검.', '재주사 또는 Gow-Gates 차단으로 전환.'], c: 'Malamed 2011 · Haas 2011 (내러티브 리뷰)' },
+  R_sip: { t: '염증성 마취 실패 — 해부 변이보다 먼저 의심', p: ['치수염에서는 부가 신경지배보다 염증에 의한 실패가 1순위.', '실패한 IANB 뒤 성공률: 아티카인 협측 침윤 84% > 골내마취 68% > 치주인대주사 48% > 재차 IANB 32%.', '재차 IANB는 가장 약한 선택 — 보충마취로 바로 전환.'], c: 'Kanaa 2012 RCT (n=182)' },
   R_buccal: { t: '장협신경 (Long buccal nerve) 누락', p: ['IAN은 협측 연조직을 지배하지 않음 — 도식에 "기타 분지"로만 나오는 신경.', '하악 제3대구치 수술에서 IANB 후에도 23.3%가 장협신경 재차단을 받음.'], c: 'Ramanathan 2023 · RCT' },
   R_rmc: { t: '후구치관 (RMC) 의심', p: ['CBCT에서 16.12% 관찰, 부가 신경섬유 포함.', '반복 IANB보다 후구치부 국소 보충 침윤.'], c: 'Filo 2015 · 후향적 CBCT' },
   R_wide: { t: '악설골근신경 또는 경부신경총 부가지배', p: ['입술이 마비됐다면 IAN은 잡힌 것 — 반복 IANB로는 해결 안 됨.', 'Gow-Gates(더 근위부 차단) 또는 보충주사. 개구 제한이면 Akinosi-Vazirani 폐구위 차단.', '주의: 각 경로가 실패에 얼마나 기여하는지는 저등급 근거(Kim 2016 SR).'], c: 'Stein 2007 · Lin 2013 · Kim 2016 SR · Haas 2011' },
