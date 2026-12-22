@@ -24,7 +24,7 @@ relations:
 
 Pilot RCT (n=28, Sci Rep 2026) comparing immediate implant placement with graft (Group I), without graft (Group II), and in healed sites (Group III) using a CBCT-IOS registration workflow to estimate virtual bone-to-implant contact surface (BIC).
 
-Healed sites achieved significantly greater primary stability (insertion torque P=0.007, intraoperative ISQ P=0.014); grafting the gap conferred no primary-stability advantage over no graft; virtual BIC correlated with early ISQ only in the ungrafted immediate group (intraoperative r=0.62, P=0.03; ISQ-60 r=0.58, P=0.05).
+Healed sites achieved significantly greater primary stability (insertion torque vs grafted sites P=0.007; intraoperative ISQ vs ungrafted sites P=0.014; the other two pairings were not reported as significant); grafted and ungrafted gaps did not differ in this small pilot; virtual BIC correlated with early ISQ only in the ungrafted immediate group (intraoperative r=0.62, P=0.03; ISQ-60 r=0.58, P=0.05).
 
 Clinically, gap grafting is justified for dimensional/esthetic purposes, not for improving primary stability; BIC is a meaningful early-stability predictor only when no filler decouples native bone contact from ISQ measurement.
 
@@ -32,7 +32,7 @@ Clinically, gap grafting is justified for dimensional/esthetic purposes, not for
 
 파일럿 RCT (n=28, Sci Rep 2026): CBCT-IOS 중합 워크플로우로 가상 골-임플란트 접촉면적(virtual BIC)을 측정하며, 즉시식립+이식(그룹I) vs 즉시식립+비이식(그룹II) vs 치유 부위(그룹III) 3군 비교.
 
-치유 부위가 초기 안정성 유의하게 우월(식립토크 P=0.007, 술중 ISQ P=0.014); 간극 이식은 즉시식립군 초기 안정성 개선 없음; virtual BIC는 비이식 즉시식립군에서만 초기 ISQ와 상관(r=0.62).
+치유 부위가 초기 안정성 유의하게 우월(식립토크는 이식군 대비 P=0.007, 술중 ISQ는 비이식군 대비 P=0.014; 나머지 두 비교는 유의하다고 보고되지 않음); 간극 이식 유무 간 차이는 소표본에서 비유의; virtual BIC는 비이식 즉시식립군에서만 초기 ISQ와 상관(r=0.62).
 
 간극 이식의 근거는 치수 보존과 심미 목적이지 초기 안정성 향상이 아님; 이식재가 있으면 native BIC와 ISQ 간 상관이 희석되어 BIC의 안정성 예측력이 사라진다.
 
