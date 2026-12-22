@@ -19,7 +19,7 @@ text_filename: demolon-2026-periodontitis-bone-loss-signaling-pathways.txt
 
 ## Three-line Summary
 
-Comprehensive 2026 narrative review (Bone Research, multi-institutional: UNESP, U. Chile, UCLA) of molecular signaling pathways — NF-κB, JAK/STAT, MAPK, PI3K/Akt — driving osteoclastogenesis and alveolar bone loss in periodontitis (~700 million affected globally, ~11% of global population), with critical evaluation of emerging therapeutic strategies.
+Comprehensive 2026 narrative review (Bone Research, multi-institutional: UNESP, U. Chile, UCLA) of molecular signaling pathways — NF-κB, JAK/STAT, MAPK, PI3K/Akt — driving osteoclastogenesis and alveolar bone loss in periodontitis (severe form: ~700 million affected globally, ~11% of global population), with critical evaluation of emerging therapeutic strategies.
 
 NFATc1 is the master osteoclast transcription factor downstream of RANKL/RANK signaling; canonical NF-κB (IKKβ/p65:p50) mediates acute inflammatory osteoclastogenesis while non-canonical NF-κB (IKKα/RelB:p52) sustains chronic bone loss; JAK/STAT via IL-6/IL-17A→STAT3 amplifies NFATc1 expression; and PI3K/Akt→mTOR activates osteoclastogenesis.
 
@@ -27,7 +27,7 @@ Absence of validated clinical biomarkers for active vs. quiescent disease is the
 
 ## 세줄요약
 
-2026년 Bone Research 종합 종설(UNESP·칠레대·UCLA 다기관): 치주염(전 세계 약 7억 명, 전 인구의 약 11% 이환)에서 파골세포생성 (Osteoclastogenesis)과 치조골 소실을 구동하는 NF-κB·JAK/STAT·MAPK·PI3K/Akt 4대 신호경로와 신흥 치료전략을 망라한 기전 리뷰.
+2026년 Bone Research 종합 종설(UNESP·칠레대·UCLA 다기관): 치주염(중증 기준 전 세계 약 7억 명, 전 인구의 약 11% 이환)에서 파골세포생성 (Osteoclastogenesis)과 치조골 소실을 구동하는 NF-κB·JAK/STAT·MAPK·PI3K/Akt 4대 신호경로와 신흥 치료전략을 망라한 기전 리뷰.
 
 NFATc1이 RANKL/RANK 신호 하류 파골세포 마스터 전사인자이며, 정규 NF-κB는 급성 염증성 파골세포생성을, 비정규 NF-κB는 만성 골소실을 유지함; JAK/STAT (IL-6/IL-17A→STAT3)은 NFATc1 발현을 증폭하고, PI3K/Akt→mTOR은 파골세포를 활성화함.
 
@@ -53,7 +53,7 @@ NFATc1이 RANKL/RANK 신호 하류 파골세포 마스터 전사인자이며, �
 ## 3. Methodology and Architecture
 
 - **Design**: Comprehensive narrative review
-- **Scope**: Molecular and cellular mechanisms of periodontal bone loss + therapeutic strategies; ~700 million affected worldwide (~11% global population)
+- **Scope**: Molecular and cellular mechanisms of periodontal bone loss + therapeutic strategies; severe form ~700 million affected worldwide (~11% global population)
 - **Pathways**: TLR/NF-κB, RANK/RANKL/OPG, JAK/STAT (IL-6/IL-17A/STAT3), MAPK (p38/JNK/ERK), PI3K/Akt/mTOR, Wnt/β-catenin (bone formation side), S1P (osteoclast migration), SPM (resolution failure)
 - **Therapeutics reviewed**: Denosumab, OPG-Fc, anti-TNF-α, anti-IL-1β, JAK inhibitors, p38/JNK inhibitors, Bortezomib, natural compounds, injectable hydrogels/microspheres/mucoadhesive gels
 
