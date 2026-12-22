@@ -205,6 +205,12 @@ This is the one mechanism where the radiograph IS diagnostically informative: ap
 - **Late non-inflammatory crestal loss is unresolved.** For a post-loading bone loss without BOP/suppuration, the wiki holds no validated way to attribute it to compression versus other remodeling causes.
 - **Diagnostic accuracy is untested.** No sensitivity/specificity data exist for any of the discriminators (timing, probing, surgical record) as a mechanism test.
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[implants/survival/ramesh-2024-compression-necrosis-cause-concern-early]] [case-report] — case report with histology: bone loss reached half the implant length at 6 weeks after an undersized osteotomy at 35–50 Ncm, and the specimen showed aseptic necrosis. It is a histology-confirmed example of the overcompression pattern; the radiograph alone could not have separated it from heat.
+
 ## Related Pages
 
 - [[overviews/early-implant-failure-risk-prevention-overview]] — extended here: that overview establishes the early (pre-loading) failure window and its risk factors; this page asks which surgical mechanism operates inside that window and why the radiograph cannot tell.
