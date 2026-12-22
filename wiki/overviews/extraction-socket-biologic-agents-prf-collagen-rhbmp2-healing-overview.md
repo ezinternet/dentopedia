@@ -14,8 +14,6 @@ tags: [socket-preservation, platelet-rich-fibrin, prf, collagen-plug, rhbmp-2, b
 relations:
   - type: extends
     target: bone-regeneration-socket-biology-and-arp-critique
-  - type: complements
-    target: periodontal-regenerative-platelet-concentrates-overview
 ---
 
 ## 한국어 핵심요약
