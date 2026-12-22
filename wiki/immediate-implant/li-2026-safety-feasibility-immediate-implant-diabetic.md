@@ -56,6 +56,7 @@ This systematic review and meta-analysis pooled 10 studies (1,350 patients, 1,62
 - **MBL**: well-controlled DM MD=0.08mm (95% CI 0.03–0.14, P=0.004); poorly-controlled DM MD=0.39mm (95% CI 0.25–0.53, P<0.00001) — both significant, worsening with poorer control.
 - **PD**: well-controlled DM not significant (MD=0.17mm, P=0.09); poorly-controlled DM significant (MD=0.62mm, 95% CI 0.38–0.86, P<0.00001).
 - **BOP**: well-controlled DM MD=0.12 (P<0.00001); poorly-controlled DM MD=0.24 (95% CI 0.23–0.24, P<0.00001).
+- **Source discrepancy**: the values above follow the abstract. The body text gives slightly different pooled values for well-controlled MBL (MD 0.07, 95% CI 0.02–0.12) and poorly-controlled BOP (MD 0.23, 95% CI 0.21–0.26).
 - Notable between-study heterogeneity flagged by the authors as a limitation on the precision of these pooled estimates.
 
 ## Related Papers
