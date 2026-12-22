@@ -26,6 +26,8 @@ notes: |
   Christensen 현상·즉시 측방이동·원판 상대 회전은 교과서 단순화, 화면에 명시.
   v6(2026-12-20): 시각 개편 — 해부 그림 보기의 과두 단면을 해면골 다공 질감 + 피질골 띠로(과두 무늬는 과두와 함께 이동),
   외측익돌근 섬유결·흰 건, 위에서 본 하악 상아색 부조·에나멜 광택, 회전중심 패널 상아색. 원판 색·역할 색·CBCT/MRI 보기·운동학은 v5와 동일.
+  v7(2026-12-22): 그림체 개편 — 해부 도감풍(크림색 뼈·갈색 윤곽, 해면골, 하늘색 원판, 관절강·관절낭), 단면에 하악절흔·근돌기·두개저 추가,
+  위에서 본 하악 치아 형태·근돌기, 회전중심 패널 동일 그림체. 관절와·과두 접촉면 윤곽(Osama 2025)과 운동학·수치는 v6과 동일.
 ---
 -->
 <!DOCTYPE html>
@@ -36,7 +38,7 @@ notes: |
 <title>턱관절 움직임 시뮬레이터 — 개구·전방·측방·원판변위</title>
 <script>
 /* llm-wiki cache-refresh */
-const PAGE_VERSION = '20261220-v6';
+const PAGE_VERSION = '20261222-v7';
 const _VK = 'tmj_jaw_movement_ver';
 const _HK = 'tmj_jaw_movement_hidden';
 try {
@@ -135,15 +137,15 @@ footer{padding:0 16px 28px}
 <h3>위에서 본 하악 <em>위에서 내려다본 그대로 · 환자 우측 = 화면 오른쪽</em></h3>
 <svg id="top" viewBox="20 58 420 372" role="img" aria-label="위에서 본 하악과 양측 과두">
 <defs>
-<linearGradient id="gB" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#f6efe1"/><stop offset=".55" stop-color="#e9dbc0"/><stop offset="1" stop-color="#d6c29e"/></linearGradient><radialGradient id="gT" cx=".42" cy=".38" r=".65"><stop offset="0" stop-color="#fffdf7"/><stop offset=".6" stop-color="#f3ecdd"/><stop offset="1" stop-color="#cfbfa2"/></radialGradient><filter id="bL" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/><feDiffuseLighting in="b" surfaceScale="4" diffuseConstant="1.1" lighting-color="#fff" result="l"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComposite in="SourceGraphic" in2="l" operator="arithmetic" k1="1.1" result="m"/><feSpecularLighting in="b" surfaceScale="4" specularConstant=".25" specularExponent="12" lighting-color="#fffaf0" result="s"><feDistantLight azimuth="225" elevation="50"/></feSpecularLighting><feComposite in="m" in2="SourceAlpha" operator="in" result="m2"/><feComposite in="s" in2="SourceAlpha" operator="in" result="s2"/><feMerge><feMergeNode in="m2"/><feMergeNode in="s2"/></feMerge></filter>
+<linearGradient id="gBn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e6c9"/><stop offset="1" stop-color="#f7ecd3"/></linearGradient><linearGradient id="gCr" x1="0" y1="0" x2=".7" y2="1"><stop offset="0" stop-color="#b9976d"/><stop offset=".5" stop-color="#d8bd93"/><stop offset="1" stop-color="#c7a67a"/></linearGradient><linearGradient id="gRm" x1="0" y1="0" x2="1" y2=".5"><stop offset="0" stop-color="#f7ecd3"/><stop offset=".55" stop-color="#ecd9b3"/><stop offset="1" stop-color="#e2cba0"/></linearGradient><radialGradient id="gSh"><stop offset="0" stop-color="#b48d5e" stop-opacity=".42"/><stop offset="1" stop-color="#b48d5e" stop-opacity="0"/></radialGradient><radialGradient id="gEam" cx=".6" cy=".6" r=".7"><stop offset="0" stop-color="#3d2a1d"/><stop offset=".6" stop-color="#6f543b"/><stop offset="1" stop-color="#a98a66"/></radialGradient><linearGradient id="gDisc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bcd5f0"/><stop offset="1" stop-color="#7fa6d3"/></linearGradient><linearGradient id="gCap" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d3d9e4"/><stop offset="1" stop-color="#aab4c6"/></linearGradient><clipPath id="cM"><path id="cMp"/></clipPath><linearGradient id="gB" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#f6efe1"/><stop offset=".55" stop-color="#e9dbc0"/><stop offset="1" stop-color="#d6c29e"/></linearGradient><radialGradient id="gT" cx=".42" cy=".38" r=".65"><stop offset="0" stop-color="#fffdf7"/><stop offset=".6" stop-color="#f3ecdd"/><stop offset="1" stop-color="#cfbfa2"/></radialGradient><filter id="bL" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/><feDiffuseLighting in="b" surfaceScale="4" diffuseConstant="1.1" lighting-color="#fff" result="l"><feDistantLight azimuth="225" elevation="50"/></feDiffuseLighting><feComposite in="SourceGraphic" in2="l" operator="arithmetic" k1="1.1" result="m"/><feSpecularLighting in="b" surfaceScale="4" specularConstant=".25" specularExponent="12" lighting-color="#fffaf0" result="s"><feDistantLight azimuth="225" elevation="50"/></feSpecularLighting><feComposite in="m" in2="SourceAlpha" operator="in" result="m2"/><feComposite in="s" in2="SourceAlpha" operator="in" result="s2"/><feMerge><feMergeNode in="m2"/><feMergeNode in="s2"/></feMerge></filter>
 <marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#3fb6d0"/></marker>
 </defs>
 <g id="fixedTop"></g>
-<path id="mandTop" fill="url(#gB)" stroke="#9c8662" stroke-width="1.4" stroke-linejoin="round" filter="url(#bL)"/>
+<path id="mandTop" fill="url(#gRm)"/><g clip-path="url(#cM)" fill="none" stroke="#a87f52"><path class="mS" stroke-width="15" opacity=".12"/><path class="mS" stroke-width="10" opacity=".13"/><path class="mS" stroke-width="5" opacity=".16"/><path id="alv" stroke="#fffaf0" stroke-width="13" opacity=".55" stroke-linecap="round"/><path id="obl" stroke="#8d6a47" stroke-width="2.4" opacity=".45" stroke-linecap="round"/></g><path class="mS" fill="none" stroke="#5a3f2b" stroke-width="1.8" stroke-linejoin="round"/><g id="corT" fill="#efdfbd" stroke="#8d6a47" stroke-width="1.2"><path/><path/></g>
 <g id="teethTop"></g>
 <g id="upTop"></g>
 <path id="midLow" stroke="#c0392b" stroke-width="2.4" stroke-linecap="round"/>
-<path id="condR" stroke-width="1.6" filter="url(#bL)"/><path id="condL" stroke-width="1.6" filter="url(#bL)"/>
+<path id="condR" stroke-width="1.8"/><path id="condL" stroke-width="1.8"/><path id="chR" fill="#fff" opacity=".45"/><path id="chL" fill="#fff" opacity=".45"/>
 <path id="hinge" stroke="#1f6f8b" stroke-width="1.6" stroke-dasharray="5 4" fill="none"/>
 <g class="mu"><path id="lpR" stroke="#3fb6d0" stroke-linecap="round" marker-end="url(#ah)"/><path id="lpL" stroke="#3fb6d0" stroke-linecap="round" marker-end="url(#ah)"/></g>
 <g id="bennett"></g>
@@ -152,8 +154,8 @@ footer{padding:0 16px 28px}
 </svg>
 <div class="ftr"><h3>절치점 궤적 <em>환자 정면에서 본 모습 · 환자 우측 = 화면 왼쪽</em></h3><svg id="pF" viewBox="0 0 300 150" role="img" aria-label="절치점 궤적 정면"></svg></div>
 </div>
-<div class="pane"><h3>좌측 과두 <small class="ax">전방 →</small><em id="roleL">회전+활주</em></h3><svg id="sagL" viewBox="0 0 286 262" role="img" aria-label="좌측 과두 시상단면"></svg></div>
-<div class="pane"><h3>우측 과두 <small class="ax">전방 →</small><em id="roleR">회전+활주</em></h3><svg id="sagR" viewBox="0 0 286 262" role="img" aria-label="우측 과두 시상단면"></svg></div>
+<div class="pane"><h3>좌측 과두 <small class="ax">전방 →</small><em id="roleL">회전+활주</em></h3><svg id="sagL" viewBox="-16 -13.5 38 33" role="img" aria-label="좌측 과두 시상단면"></svg></div>
+<div class="pane"><h3>우측 과두 <small class="ax">전방 →</small><em id="roleR">회전+활주</em></h3><svg id="sagR" viewBox="-16 -13.5 38 33" role="img" aria-label="우측 과두 시상단면"></svg></div>
 </div>
 <div class="ctrl" id="modes">
 <div class="grp">정상 운동</div>
@@ -202,7 +204,7 @@ const f=n=>n.toFixed(1),D2R=Math.PI/180;
 const sm=(a,b,x)=>{x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x)};
 const ease=x=>x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;
 const lerp=(a,b,t)=>a+(b-a)*t;
-const cr=(P,closed)=>{const n=P.length,G=i=>closed?P[(i+n)%n]:P[Math.max(0,Math.min(n-1,i))];let d=`M${f(P[0][0])} ${f(P[0][1])}`;const m=closed?n:n-1;
+const cr=(P,closed,dg)=>{const f=v=>v.toFixed(dg||1),n=P.length,G=i=>closed?P[(i+n)%n]:P[Math.max(0,Math.min(n-1,i))];let d=`M${f(P[0][0])} ${f(P[0][1])}`;const m=closed?n:n-1;
  for(let i=0;i<m;i++){const p0=G(i-1),p1=G(i),p2=G(i+1),p3=G(i+2);d+=` C${f(p1[0]+(p2[0]-p0[0])/6)} ${f(p1[1]+(p2[1]-p0[1])/6)} ${f(p2[0]-(p3[0]-p1[0])/6)} ${f(p2[1]-(p3[1]-p1[1])/6)} ${f(p2[0])} ${f(p2[1])}`}return d+(closed?'Z':'')};
 const el=(tag,at,par)=>{const e=document.createElementNS(NS,tag);for(const k in at)e.setAttribute(k,at[k]);if(par)par.appendChild(e);return e};
 
@@ -220,7 +222,7 @@ const SG=(()=>{
  const SURFd=spline(SURF,10,false);
  const HEAD=[[-3.1,-9],[-3.4,-5.6],[-4.1,-2.8],[-4.4,-0.3],[-3.7,2.1],[-2.1,3.9],[0,4.6],[2.0,4.3],[3.5,2.6],[4.1,0.7],[3.5,-1.3],[2.5,-2.6],[2.6,-4.8],[3.0,-9]];
  const HEADd=spline(HEAD,8,false),HEADup=HEADd.filter(p=>p[1]>-2.6),HEADc=HEADup.filter((p,i)=>i%2===0);
- const CONDd=spline([...HEAD,[3.5,-17],[-4.0,-17]],6,true);
+ const CONDd=spline([...HEAD,[3.5,-17],[3.5,-30],[-4.0,-30],[-4.0,-17]],6,true);
  const EAM={y:-12.4,z:1.3,ry:2.7,rz:2.1};
  const Rt=(p,th)=>{const c=Math.cos(th*D2R),s=Math.sin(th*D2R);return[p[0]*c+p[1]*s,-p[0]*s+p[1]*c]};
  const W=(p,st)=>{const r=Rt(p,st.th);return[st.y+r[0],st.z+r[1]]};
@@ -246,14 +248,14 @@ const SG=(()=>{
   return{I,O,al}}
  AL0=disc({th:0,y:0,z:0},1).al;
  const PAL={
-  ill:{bg:'#fbf6ef',boneS:'#8c7553',cw:.16,disc:'#5a86c5',discS:'#2f5c99',retro:'#ebb3b1',retroS:'#c47b7c',musc:'#ad3e36',eam:'#4a3a2a',eamS:'#8c7553',txt:'#3b2f3f',halo:'#fffaf3',soft:true,cc:'#1f6f8b'},
+  ill:{bg:'#fffdf9',boneS:'#8c7553',cw:.16,disc:'url(#gDisc)',discS:'#33485f',retro:'#d9a49d',retroS:'#8a5450',musc:'#d27e6a',eam:'#4a3a2a',eamS:'#8c7553',txt:'#3b2f3f',halo:'#fffaf3',soft:true,cc:'#1f6f8b'},
   cbct:{bg:'#141414',bone:'#c9c9c9',boneS:'#f4f4f4',cw:.6,eam:'#000',eamS:'#9a9a9a',txt:'#e8e8e8',halo:'#141414',soft:false,cc:'#ffb347'},
   mri:{bg:'#6e6e6e',bone:'#e3ddd0',boneS:'#0e0e0e',cw:.6,disc:'#262626',discS:'#141414',retro:'#b4b4b4',retroS:'#8a8a8a',musc:'#4d4d4d',eam:'#060606',eamS:'#060606',txt:'#fafafa',halo:'#4a4a4a',soft:true,cc:'#ffb347'}};
  let rmode='ill';const panes=[];
- const pd=(pts,closed)=>cr(pts.map(([y,z])=>[y,-z]),closed);
+ const pd=(pts,closed)=>cr(pts.map(([y,z])=>[y,-z]),closed,2);
  const pathD=pd(GY.filter(y=>y<=YMAX+.01).map(y=>[y,zAt(y,THMAX*y/YMAX)]),false);
  function pane(svg,id){
-  svg.setAttribute('viewBox','-16 -11.5 38 27');
+  svg.setAttribute('viewBox','-16 -13.5 38 33');
   const df=el('defs',{},svg);let sd_=id==='L'?5:9;const rn=()=>{sd_=(sd_*16807)%2147483647;return sd_/2147483647};
   const mkTrab=pid=>{const T=5,pt=el('pattern',{id:pid,width:T,height:T,patternUnits:'userSpaceOnUse'},df);el('rect',{width:T,height:T,fill:'#eee2c8'},pt);
    for(let k=0;k<48;k++){const x=.35+rn()*(T-.7),y=.35+rn()*(T-.7),rx=.12+rn()*.3,ry=.09+rn()*.2;
@@ -262,24 +264,60 @@ const SG=(()=>{
   mkTrab('trab'+id);const ptC=mkTrab('trabC'+id);
   const cpB=el('clipPath',{id:'cpB'+id},df),cpBp=el('path',{},cpB),cpC=el('clipPath',{id:'cpC'+id},df),cpCp=el('path',{},cpC);
   const L={};
-  L.bg=el('rect',{x:-16,y:-11.5,width:38,height:27},svg);
-  L.bone=el('path',{d:pd([...SURFd,[23,11.5],[-17,11.5]],true)+` M${f(EAM.y+EAM.ry)} ${f(-EAM.z)} a${EAM.ry} ${EAM.rz} 0 1 0 ${f(-2*EAM.ry)} 0 a${EAM.ry} ${EAM.rz} 0 1 0 ${f(2*EAM.ry)} 0Z`,'fill-rule':'evenodd','stroke-linejoin':'round'},svg);
+  L.bg=el('rect',{x:-16,y:-13.5,width:38,height:33},svg);
+  /* v7 illustrated layers (static bone + rigid condyle/ramus group); shown only in 'ill' */
+  const N={};
+  const poly=(P,q)=>{let c=false;for(let i=0,j=P.length-1;i<P.length;j=i++){const a=P[i],b=P[j];if((a[1]>q[1])!==(b[1]>q[1])&&q[0]<(b[0]-a[0])*(q[1]-a[1])/(b[1]-a[1])+a[0])c=!c}return c};
+  const speck=(P,den,g)=>{const xs=P.map(p=>p[0]),ys=P.map(p=>p[1]),x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys),dd=['','',''],n=Math.round((x1-x0)*(y1-y0)*den);
+   for(let k=0;k<n;k++){const q=[x0+rn()*(x1-x0),y0+rn()*(y1-y0)];const r=.07+rn()*.13,h=r*(.6+rn()*.5),i=k%3;if(poly(P,q))dd[i]+=`M${(q[0]-r).toFixed(2)} ${q[1].toFixed(2)}a${r.toFixed(2)} ${h.toFixed(2)} 0 1 0 ${(2*r).toFixed(2)} 0a${r.toFixed(2)} ${h.toFixed(2)} 0 1 0 ${(-2*r).toFixed(2)} 0`}
+   el('path',{d:cr(P,true),fill:'#e6c79c',opacity:.55},g);dd.forEach((d,i)=>el('path',{d,fill:['#b98a5c','#cba074','#a67748'][i],opacity:.85},g))};
+  const shade=(d,cid,g,W0)=>{const c=el('clipPath',{id:cid},df);el('path',{d,'clip-rule':'evenodd'},c);const h=el('g',{'clip-path':`url(#${cid})`},g);
+   W0.forEach(([w,o])=>el('path',{d,fill:'none',stroke:'#a87f52','stroke-width':w,opacity:o},h));return h};
+  N.cav=el('path',{fill:'#9c7f78',stroke:'#9c7f78','stroke-width':1.7,'stroke-linejoin':'round'},svg);
+  N.capA=el('path',{fill:'url(#gCap)',stroke:'#6f7888','stroke-width':.16,'stroke-linejoin':'round'},svg);
+  N.st=el('g',{},svg);
+  {const d=pd([...SURFd,[23,15],[-17,15]],true);el('path',{d,fill:'url(#gBn)'},N.st);const h=shade(d,'nB'+id,N.st,[[3.2,.1],[2.2,.12],[1.3,.14],[.6,.16]]);
+   const fl=[[23,-9.3],[18,-9.2],[14,-9],[10,-9.7],[5,-10.8],[0,-11],[-3,-11.6],[-5.2,-13],[-6.4,-16]],fd=cr(fl,false)+' L24 -16Z';
+   el('path',{d:fd,fill:'url(#gCr)'},h);el('path',{d:cr(fl.map(p=>[p[0],p[1]-.5]),false),fill:'none',stroke:'#8d6a47','stroke-width':1.1,opacity:.28},h);
+   el('path',{d:cr(fl,false),fill:'none',stroke:'#5a3f2b','stroke-width':.24},h);
+   speck([[10.4,-6.6],[13.5,-7.3],[18.5,-7.4],[21.2,-6.2],[21,-4],[17.5,-3.1],[13.5,-2.3],[10.8,-2.6],[9.6,-4.3]],15,h);
+   speck([[9.6,-7.6],[6,-8.8],[1.5,-9.5],[1.5,-9],[6,-8.1],[9.4,-6.8]],13,h);
+   speck([[-16.5,-9.4],[-11,-10.4],[-6.6,-11],[-4.2,-9.8],[-5.8,-7.8],[-7.4,-5.4],[-8.4,-2.6],[-9.2,-3.4],[-11,-5.2],[-16.5,-5.2]],14,h);
+   el('path',{d:pd(SURFd,false),fill:'none',stroke:'#5a3f2b','stroke-width':.26,'stroke-linejoin':'round'},N.st);
+   el('ellipse',{cx:EAM.y,cy:-EAM.z,rx:EAM.ry+.55,ry:EAM.rz+.5,fill:'#f3e6c9'},N.st);
+   el('ellipse',{cx:EAM.y,cy:-EAM.z,rx:EAM.ry,ry:EAM.rz,fill:'url(#gEam)',stroke:'#5a3f2b','stroke-width':.24},N.st)}
+  L.bone=el('path',{d:pd([...SURFd,[23,15],[-17,15]],true)+` M${f(EAM.y+EAM.ry)} ${f(-EAM.z)} a${EAM.ry} ${EAM.rz} 0 1 0 ${f(-2*EAM.ry)} 0 a${EAM.ry} ${EAM.rz} 0 1 0 ${f(2*EAM.ry)} 0Z`,'fill-rule':'evenodd','stroke-linejoin':'round'},svg);
   cpBp.setAttribute('d',L.bone.getAttribute('d'));cpBp.setAttribute('clip-rule','evenodd');
   L.cortB=el('path',{d:L.bone.getAttribute('d'),fill:'none',stroke:'#f4ecdc','stroke-width':1.5,'clip-path':`url(#cpB${id})`},svg);
   L.cortB2=el('path',{d:L.bone.getAttribute('d'),fill:'none',stroke:'#e2d3b4','stroke-width':.5,'stroke-dasharray':'.15 .35','clip-path':`url(#cpB${id})`,transform:'translate(0 .55)'},svg);
   L.eam=el('ellipse',{cx:EAM.y,cy:-EAM.z,rx:EAM.ry,ry:EAM.rz,'stroke-width':.15},svg);
   L.path=el('path',{d:pathD,fill:'none','stroke-width':.14,'stroke-dasharray':'.4 .4',opacity:.8},svg);
+  N.capP=el('path',{fill:'url(#gCap)',stroke:'#6f7888','stroke-width':.16,'stroke-linejoin':'round'},svg);
   L.retro=el('path',{'stroke-width':.12,'stroke-linejoin':'round'},svg);
   L.lamS=el('path',{fill:'none','stroke-width':.1},svg);L.lamI=el('path',{fill:'none','stroke-width':.1},svg);
-  L.mSup=el('path',{fill:'none','stroke-linecap':'round','stroke-width':1.5,opacity:.85},svg);
-  L.mInf=el('path',{fill:'none','stroke-linecap':'round','stroke-width':2.6,opacity:.85},svg);
-  const fibG=(w,n)=>{const g=el('g',{},svg),A=[];for(let k=0;k<n;k++){const o=(k/(n-1)-.5)*w*.78;A.push(el('path',{fill:'none',stroke:k%3?'#5e1a15':'#f6c9bd','stroke-width':k%3?.06:.05,'stroke-opacity':k%3?.55:.45,transform:`translate(0 ${f(o)})`},g))}
+  N.oS=el('path',{fill:'none',stroke:'#6e2d28','stroke-width':1.86},svg);N.oI=el('path',{fill:'none',stroke:'#6e2d28','stroke-width':2.98},svg);
+  L.mSup=el('path',{fill:'none','stroke-linecap':'round','stroke-width':1.5},svg);
+  L.mInf=el('path',{fill:'none','stroke-linecap':'round','stroke-width':2.6},svg);
+  const fibG=(w,n)=>{const g=el('g',{},svg),A=[];for(let k=0;k<n;k++){const o=(k/(n-1)-.5)*w*.78;A.push(el('path',{fill:'none',stroke:k%3?'#8e3128':'#f9d6ca','stroke-width':k%3?.06:.05,'stroke-opacity':k%3?.55:.45,transform:`translate(0 ${f(o)})`},g))}
    const tn=el('path',{fill:'none',stroke:'#f1e9dc','stroke-width':w*.94,'stroke-linecap':'butt','stroke-dasharray':`${w>2?1.0:1.2} 99`,opacity:.8},g);return{g,A,tn}};
   L.fS=fibG(1.5,7);L.fI=fibG(2.6,11);
+  N.cd=el('g',{},svg);
+  {const P=[[-4.1,-2.8],[-4.4,-0.3],[-3.7,2.1],[-2.1,3.9],[0,4.6],[2.0,4.3],[3.5,2.6],[4.1,0.7],[3.5,-1.3],[2.7,-2.8],[2.7,-4.8],[3.7,-7.6],[6,-10],[9.2,-11],[12.4,-10],[14.7,-7],[16.2,-3.4],[17.8,-1.1],[19.6,-.9],[21.1,-3],[21.9,-8],[22.6,-16],[24,-34],[-1,-34],[-1.2,-22],[-1.6,-15],[-2.3,-10],[-3.2,-6]],d=pd(P,true);
+   el('path',{d,fill:'url(#gRm)'},N.cd);const h=shade(d,'nC'+id,N.cd,[[3,.1],[2,.12],[1.2,.14],[.55,.16]]);
+   el('ellipse',{cx:11.5,cy:19,rx:6.5,ry:7,fill:'url(#gSh)'},h);el('ellipse',{cx:19,cy:7,rx:2.2,ry:7,fill:'url(#gSh)'},h);
+   el('path',{d:'M1 6 C2 11 3.4 16 4 26',fill:'none',stroke:'#fffaf0','stroke-width':1.6,opacity:.28,'stroke-linecap':'round'},h);
+   el('path',{d:'M-3.9 4.4 C-2.4 8 -1.4 13 -.2 34 L-3 34 L-5 6Z',fill:'#a47c55',opacity:.5},h);
+   el('path',{d:'M-3.5 4 C-2 8 -1 13 .5 34',fill:'none',stroke:'#c9a67a','stroke-width':.5,opacity:.6},h);
+   speck([[-2.6,-1.8],[-1.2,-3.1],[.6,-3.2],[2.2,-2.1],[2.7,-.4],[2.1,1.6],[1.2,4],[.2,6.2],[-1,5],[-2.3,2.6],[-2.9,.4]],22,h);
+   el('path',{d,fill:'none',stroke:'#5a3f2b','stroke-width':.26,'stroke-linejoin':'round'},N.cd)}
   L.cond=el('path',{'stroke-linejoin':'round'},svg);
   L.cortC=el('path',{fill:'none',stroke:'#f4ecdc','stroke-width':1.3,'clip-path':`url(#cpC${id})`},svg);
   L.disc=el('path',{'stroke-width':.12,'stroke-linejoin':'round'},svg);
+  N.dh=el('path',{fill:'none',stroke:'#fff','stroke-width':.38,'stroke-linecap':'round',opacity:.6},svg);
   L.cc=el('circle',{r:.34},svg);
+  N.ld=el('g',{stroke:'#22182a','stroke-width':.13,fill:'#22182a'},svg);
+  const lead=(x1,y1,x2,y2)=>{const l=el('path',{d:`M${x1} ${y1} L${x2} ${y2}`},N.ld),c=el('circle',{cx:x2,cy:y2,r:.22,stroke:'none'},N.ld);return(a,b,x,y)=>{l.setAttribute('d',`M${f(a)} ${f(b)} L${f(x)} ${f(y)}`);c.setAttribute('cx',f(x));c.setAttribute('cy',f(y))}};
+  lead(1.2,-11.6,.4,-7.6);lead(14.6,-11,11.6,-.7);lead(-9.8,3.9,-8.4,1.1);const ldS=lead(0,0,0,0),ldI=lead(0,0,0,0),ldR=lead(0,0,0,0);
   L.lab=el('g',{},svg);
   const lab=(t,x,y,a)=>{const e=el('text',{x,y,'text-anchor':a||'middle'},L.lab);e.textContent=t;return e};
   const B={fossa:lab('관절와',-0.4,-9.3),emin:lab('관절융기',13.6,-2.4),pg:lab('후관절돌기',-11.0,4.6),eam:lab('외이도',EAM.y,-EAM.z+.5),
@@ -293,8 +331,10 @@ const SG=(()=>{
    L.cond.setAttribute('fill',bone);L.cond.setAttribute('stroke',p.boneS);L.cond.setAttribute('stroke-width',p.cw);
    const cdD=pd(CONDd.map(q=>W(q,st)),true);L.cond.setAttribute('d',cdD);
    const ill=rmode==='ill';
-   if(ill){L.cond.setAttribute('fill',`url(#trabC${id})`);ptC.setAttribute('patternTransform',`translate(${f(st.y)} ${f(-st.z)}) rotate(${(st.th||0).toFixed(2)})`);cpCp.setAttribute('d',cdD);L.cortC.setAttribute('d',cdD)}
-   [L.cortB,L.cortB2,L.cortC,L.fS.g,L.fI.g].forEach(e=>e.style.display=ill?'':'none');
+   Object.values(N).forEach(e=>e.style.display=ill?'':'none');[L.bone,L.eam,L.cond].forEach(e=>e.style.display=ill?'none':'');
+   [[B.fossa,ill?[1.2,-11.9]:[-.4,-9.3]],[B.emin,ill?[15,-11.3]:[13.6,-2.4]],[B.pg,ill?[-12,5]:[-11,4.6]],[B.mS,ill?[21.6,14.6]:[21.6,5.2]],[B.mI,ill?[21.6,17.4]:[21.6,13.2]]].forEach(([e,q])=>{e.setAttribute('x',q[0]);e.setAttribute('y',q[1])});
+   if(ill)N.cd.setAttribute('transform',`translate(${st.y.toFixed(2)} ${(-st.z).toFixed(2)}) rotate(${(st.th||0).toFixed(2)})`);
+   [L.cortB,L.cortB2,L.cortC].forEach(e=>e.style.display='none');[L.fS.g,L.fI.g].forEach(e=>e.style.display=ill?'':'none');
    L.cc.setAttribute('cx',f(st.y));L.cc.setAttribute('cy',f(-st.z));L.cc.setAttribute('fill',p.cc);L.path.setAttribute('stroke',p.cc);
    [L.disc,L.retro,L.lamS,L.lamI,L.mSup,L.mInf,B.disc,B.retro,B.mS,B.mI].forEach(e=>e.style.display=p.soft?'':'none');
    if(p.soft){
@@ -303,16 +343,25 @@ const SG=(()=>{
     L.disc.setAttribute('d',pd([...g.O,...g.I.slice().reverse()],true));L.disc.setAttribute('fill',p.disc);L.disc.setAttribute('stroke',p.discS);
     const po=g.O[g.O.length-1],pi=g.I[g.I.length-1],neckP=W([-3.9,-4.4],st),headP=W([-4.4,-0.8],st),pgT=[-6.9,-0.9],tymp=[-8.6,-2.5],sup=[-6.2,1.6];
     const back=SURFd.filter(q=>q[0]<po[0]-.2&&q[0]>-6.8).reverse().filter((q,i)=>i%3===0);
-    L.retro.setAttribute('d',pd([po,...back,pgT,tymp,neckP,headP,pi],true));L.retro.setAttribute('fill',p.retro);L.retro.setAttribute('stroke',p.retroS);
+    L.retro.setAttribute('d',pd([po,...(ill&&back.length&&back[0][1]-po[1]>1.2?[[lerp(po[0],back[0][0],.35),lerp(po[1],back[0][1],.4)],[lerp(po[0],back[0][0],.75),lerp(po[1],back[0][1],.78)]]:[]),...back,pgT,tymp,neckP,headP,pi],true));L.retro.setAttribute('fill',p.retro);L.retro.setAttribute('stroke',p.retroS);
     L.lamS.setAttribute('d',pd([po,[lerp(po[0],sup[0],.5),lerp(po[1],sup[1],.5)+.25],sup],false));L.lamS.setAttribute('stroke',p.retroS);
     L.lamI.setAttribute('d',pd([pi,[lerp(pi[0],neckP[0],.5)-.3,lerp(pi[1],neckP[1],.5)],neckP],false));L.lamI.setAttribute('stroke',p.retroS);
     const am=[(g.O[0][0]+g.I[0][0])/2,(g.O[0][1]+g.I[0][1])/2],fov=W([2.7,-3.6],st);
-    L.mSup.setAttribute('d',pd([am,[am[0]+2.6,am[1]-2.6],[am[0]+7,am[1]-5.2],[22.5,-6.4]],false));L.mSup.setAttribute('stroke',p.musc);
+    L.mSup.setAttribute('d',pd([am,...(ill?[[lerp(am[0],22.5,.2),lerp(am[1],-6.4,.45)],[lerp(am[0],22.5,.5),lerp(am[1],-6.4,.85)]]:[[am[0]+2.6,am[1]-2.6],[am[0]+7,am[1]-5.2]]),[22.5,-6.4]],false));L.mSup.setAttribute('stroke',p.musc);
     L.mInf.setAttribute('d',pd([fov,[fov[0]+4.5,fov[1]-1.6],[22.5,-10.6]],false));L.mInf.setAttribute('stroke',p.musc);
+    if(ill){const hd=HEADd.filter(q=>q[1]>.9).map(q=>W(q,st));
+     N.cav.setAttribute('d',pd([...g.O,...g.I.slice().reverse()],true)+' '+pd(hd,true)+' '+pd([...g.I,W([3.4,-1.2],st)],true)+' '+pd([...SURFd.filter(q=>q[0]>po[0]-1.2&&q[0]<Math.min(am[0]+1,11.5)).filter((q,i)=>i%2===0),...g.O],true));
+     N.dh.setAttribute('d',pd(g.O.slice(1,-1).map((q,i)=>[lerp(q[0],g.I[i+1][0],.3),lerp(q[1],g.I[i+1][1],.3)]),false));
+     const S=y=>{let r=SURFd[SURFd.length-1];for(const q of SURFd)if(q[0]>=y){r=q;break}return r},nk=W([2.6,-4.6],st),hf=W([3.9,-.2],st),a1=S(Math.max(9.4,am[0]+1.4)),a2=S(Math.max(11.6,am[0]+4));
+     N.capA.setAttribute('d',pd([am,a1,a2,[lerp(a2[0],nk[0],.45),lerp(a2[1],nk[1],.62)],nk,hf],true));
+     const n2=W([-3,-7.2],st),n1=W([-4,-3.4],st),t1=[-9.3,-2.5];
+     N.capP.setAttribute('d',pd([[-8.2,-1.9],[lerp(-8.2,n1[0],.5),lerp(-1.9,n1[1],.5)-.4],n1,n2,[lerp(t1[0],n2[0],.5),lerp(t1[1],n2[1],.5)-.5],t1],true));
+     N.oS.setAttribute('d',L.mSup.getAttribute('d'));N.oI.setAttribute('d',L.mInf.getAttribute('d'));
+     ldS(16.6,13.4,lerp(am[0],22.5,.36),-lerp(am[1],-6.4,.68));ldI(13.4,16.3,Math.min(fov[0]+3.6,20.6),-fov[1]+1.2)}
     if(ill)[[L.fS,L.mSup],[L.fI,L.mInf]].forEach(([F,M])=>{const d=M.getAttribute('d');F.A.forEach(a=>a.setAttribute('d',d));F.tn.setAttribute('d',d)});
     const k=g.O.length-3,dc=[(g.O[k][0]+g.I[k][0])/2,(g.O[k][1]+g.I[k][1])/2];
-    B.disc.setAttribute('x',f(dc[0]-.2));B.disc.setAttribute('y',f(-dc[1]+.45));B.disc.setAttribute('style','fill:#fff;stroke:none;font-size:1.2px');
-    B.retro.setAttribute('x',f(neckP[0]-2.9));B.retro.setAttribute('y',f(-neckP[1]+2.4));
+    B.disc.setAttribute('x',f(dc[0]+(ill?.5:-.2)));B.disc.setAttribute('y',f(-dc[1]+.45));B.disc.setAttribute('style',ill?'fill:#1d3350;stroke:#e4eefa;stroke-width:.25px;font-size:1.2px':'fill:#fff;stroke:none;font-size:1.2px');
+    B.retro.setAttribute('x',f(neckP[0]-2.9));B.retro.setAttribute('y',f(-neckP[1]+(ill?4.6:2.4)));if(ill){const q=[lerp(headP[0],-6.5,.4),lerp(headP[1],-.2,.4)];ldR(neckP[0]-2.6,-neckP[1]+3.4,q[0],-q[1])}
    }
    L.lab.setAttribute('style',`font:600 1.45px "Gothic A1",sans-serif;fill:${p.txt};paint-order:stroke;stroke:${p.halo};stroke-width:.36px`);
   },click(k){L.ck.setAttribute('opacity',f(k));L.ck.setAttribute('y',f(11-1.6*(1-k)))}};
@@ -360,10 +409,11 @@ const INC=[0,86,-32];
 const TP=p=>[230+p[0]*3.2,372-p[1]*3.2];
 const mir=A=>A.map(([x,y,z])=>[-x,y,z]);
 const OUT_R=[[57,-2,-6],[51,-6,-50],[48,8,-50],[46,28,-46],[41,48,-42],[32,65,-40],[19,78,-40],[0,85,-42]];
-const IN_R=[[0,75,-42],[13,69,-40],[24,56,-40],[30,38,-42],[34,18,-46],[38,2,-40],[43,-2,-10]];
+const IN_R=[[0,74,-42],[11.5,68,-40],[20,55,-40],[25,38,-42],[29,21,-46],[35.5,6,-40],[43,-2,-10]];
 const MAND=[...OUT_R,...mir(OUT_R).reverse().slice(1),...mir(IN_R).reverse(),...IN_R.slice(1)];
 const TEETH_R=[[3.5,82,3],[10,79.5,3],[16,74,3.6],[21,66.5,3.6],[25,58.5,3.6],[29,48,5],[32,37,5],[34,26,5]];
 const TEETH=[...TEETH_R,...TEETH_R.map(([x,y,r])=>[-x,y,r])];
+const TSH=[[5.4,4.4,.8],[6,4.8,.8],[7,6.6,.9],[7.2,7.8,.85],[7.6,8.4,.8],[11,10.4,.62],[10.8,10.2,.62],[10.2,9.6,.68]];
 const COND_R=[];for(let i=0;i<24;i++){const a=i/24*2*Math.PI,ca=Math.cos(15*D2R),sa=Math.sin(15*D2R),u=10*Math.cos(a),v=4.5*Math.sin(a);COND_R.push([50+u*ca-v*sa,u*sa+v*ca,0])}
 const COND_L=mir(COND_R);
 // fixed references
@@ -382,7 +432,9 @@ const COND_L=mir(COND_R);
  el('text',{x:36,y:80,class:'lbl2'},g).textContent='L 환자 좌측';
  el('text',{x:424,y:80,class:'lbl2','text-anchor':'end'},g).textContent='환자 우측 R';
  el('text',{x:230,y:424,class:'ax','text-anchor':'middle'},g).textContent='↑ 전방';
- const tg=$('#teethTop');TEETH.forEach(()=>el('circle',{fill:'url(#gT)',stroke:'#a8977a','stroke-width':1},tg));
+ const tg=$('#teethTop');TEETH.forEach((_,i)=>{const k=i%8,[w,h,p]=TSH[k],g=el('g',{},tg);const pt=[];for(let j=0;j<28;j++){const a=j/28*2*Math.PI,c=Math.cos(a),n=Math.sin(a);pt.push([w*1.6*Math.sign(c)*Math.abs(c)**p,h*1.6*Math.sign(n)*Math.abs(n)**p])}
+   el('path',{d:cr(pt,true),fill:'url(#gT)',stroke:'#7d6347','stroke-width':1.1},g);const X=w*1.6,Y=h*1.6,q=(x,y)=>f(x*X)+' '+f(y*Y);
+   el('path',{d:k<3?`M${q(-.7,.05)} Q${q(0,-.25)} ${q(.7,.05)}`:k<5?`M${q(-.5,.1)} Q${q(0,-.15)} ${q(.5,.1)}`:`M${q(-.62,0)} L${q(-.2,.1)} L${q(.2,-.08)} L${q(.62,.02)} M${q(-.2,.1)} L${q(-.25,-.6)} M${q(.2,-.08)} L${q(.12,.6)}`,fill:'none',stroke:'#a98c62','stroke-width':1,'stroke-linecap':'round','stroke-linejoin':'round',opacity:.85},g)});
 })();
 
 /* ---------- sagittal panes ---------- */
@@ -425,12 +477,17 @@ const COR=(()=>{
  const pd=(pts,closed)=>cr(pts.map(([y,z])=>[y,-z]),closed);
  const LM=[[0,4.6],[2.2,4],[3.6,1.8],[3.4,-1.6],[4.6,-6],[9,-10.6],[15,-12.4],[21,-9.5],[26.5,-3.4],[29.5,-5],[30.8,-13],[32,-23],[35,-30.6],[40,-32.6],[52,-32.8],[64,-32.4],[76,-31.8],[83,-31],[86,-30.5],[87.2,-34],[86.6,-42],[84.6,-52],[84.2,-60],[80,-66.4],[70,-67.4],[50,-64.4],[26,-60.6],[8,-58.6],[-1.5,-56],[-5.2,-47],[-5.4,-30],[-4.8,-15],[-3.6,-6],[-4.4,-0.4],[-3.5,2.4],[-1.9,4.0]];
  el('rect',{x:-36,y:-14,width:142,height:92,fill:'#fbf6ef',rx:3},sv);
- el('path',{d:pd(SG.SURFd,false),fill:'none',stroke:'#8c7553','stroke-width':.7},sv);
+ el('path',{d:pd(SG.SURFd,false)+' L23 -14 L-17 -14Z',fill:'#f3e6c9'},sv);el('path',{d:pd(SG.SURFd,false),fill:'none',stroke:'#5a3f2b','stroke-width':.7},sv);
  el('path',{d:pd([[38,-28.6],[52,-28.4],[66,-28.6],[80,-29.4],[88.5,-32.8]],false),fill:'none',stroke:'#8a7a6a','stroke-width':.8,'stroke-dasharray':'2 1.2'},sv);
  el('text',{x:50,y:25.4,style:'font:600 3px "Gothic A1",sans-serif;fill:#8a7a6a'},sv).textContent='상악 치열 (고정)';
  el('path',{d:pd(LM,true),fill:'none',stroke:'#c9bba9','stroke-width':.5,'stroke-dasharray':'1.4 1'},sv);
  const cg=el('defs',{},sv);cg.innerHTML='<linearGradient id="gCor" x1="0" y1="0" x2=".3" y2="1"><stop offset="0" stop-color="#f6efe1"/><stop offset="1" stop-color="#dccaa8"/></linearGradient>';
- const mand=el('path',{fill:'url(#gCor)',stroke:'#8c7553','stroke-width':.6,'stroke-linejoin':'round'},sv);
+ const mand=el('g',{},sv);
+ {const d=pd(LM,true),c=el('clipPath',{id:'cLat'},cg);el('path',{d},c);const tw=[[40.6,9.6],[50.6,9.6],[60.4,6.4],[67,6.2],[73.4,5.6],[79,4],[83,3.4]];
+  tw.forEach(([x,w])=>el('path',{d:`M${x+.7} 34 C${x+.1} 32 ${x-.1} 30.6 ${x+.3} 29.6 Q${x+w/2} ${w>8?30:28.6} ${x+w-.5} 29.6 C${x+w} 30.6 ${x+w-.3} 32 ${x+w-.8} 34Z`,fill:'#fdfaf4',stroke:'#7d6347','stroke-width':.4},mand));
+  el('path',{d,fill:'url(#gRm)'},mand);const h=el('g',{'clip-path':'url(#cLat)'},mand);[[9,.1],[6,.12],[3,.16]].forEach(([w,o])=>el('path',{d,fill:'none',stroke:'#a87f52','stroke-width':w,opacity:o},h));
+  el('ellipse',{cx:18,cy:38,rx:15,ry:16,fill:'url(#gSh)'},h);el('path',{d:'M30 20 C32 32 40 40 54 43',fill:'none',stroke:'#fffaf0','stroke-width':2.4,opacity:.3,'stroke-linecap':'round'},h);
+  el('ellipse',{cx:66,cy:49,rx:1.6,ry:1.1,fill:'#4a3423'},h);el('path',{d,fill:'none',stroke:'#5a3f2b','stroke-width':.7,'stroke-linejoin':'round'},mand)}
  el('ellipse',{cx:-.2,cy:32.4,rx:10.8,ry:7.4,fill:'rgba(217,130,43,.08)',stroke:'#d9822b','stroke-width':.45,'stroke-dasharray':'1.2 .9'},sv);
  el('text',{x:-.2,y:42.8,'text-anchor':'middle',style:'font:700 2.8px "Gothic A1",sans-serif;fill:#a35d16'},sv).textContent='Mehl 2025 실측 평균';
  const fin=el('path',{fill:'#d9822b',stroke:'#fff','stroke-width':.35},sv);
@@ -440,7 +497,7 @@ const COR=(()=>{
  const star=(c,r)=>{let d='';for(let i=0;i<10;i++){const a=(-90+i*36)*D2R,rr=i%2?r*.45:r;d+=(i?'L':'M')+f(c[0]+rr*Math.cos(a))+' '+f(c[1]+rr*Math.sin(a))}return d+'Z'};
  let prev=null,lastIcr=null;
  return{update(st,md){
-  mand.setAttribute('d',pd(LM.map(q=>SG.W(q,st)),true));
+  mand.setAttribute('transform',`translate(${st.y.toFixed(2)} ${(-st.z).toFixed(2)}) rotate(${(st.th||0).toFixed(2)})`);
   cc.setAttribute('cx',f(st.y));cc.setAttribute('cy',f(-st.z));
   const t1=$('#corTxt'),t2=$('#corTxt2');
   if(md==='rlat'||md==='llat'){[fin,ic,icl].forEach(e=>e.style.display='none');t1.textContent='측방운동은 수직축 회전이라 이 옆모습으로는 회전중심이 보이지 않습니다.';t2.textContent='';prev=null;return}
@@ -541,12 +598,15 @@ function tick(now){
  discBR+=(P.dR-discBR)*Math.min(1,dt*6*Math.max(.3,speed));
  // top view
  const TPF=p=>TP(F(p));
- $('#mandTop').setAttribute('d',cr(MAND.map(TPF),true));
- const tc=$('#teethTop').children;TEETH.forEach(([x,y,r],i)=>{const p=TPF([x,y,-32]);tc[i].setAttribute('cx',f(p[0]));tc[i].setAttribute('cy',f(p[1]));tc[i].setAttribute('r',f(r*1.7))});
+ {const d=cr(MAND.map(TPF),true);$('#mandTop').setAttribute('d',d);$('#cMp').setAttribute('d',d);document.querySelectorAll('.mS').forEach(e=>e.setAttribute('d',d));
+  $('#alv').setAttribute('d',cr([...TEETH_R.slice().reverse(),...TEETH_R.map(([x,y])=>[-x,y])].map(([x,y])=>TPF([x,y,-34])),false));
+  $('#obl').setAttribute('d',[1,-1].map(q=>cr([[q*47,20,-10],[q*42,34,-30],[q*38,46,-36]].map(TPF),false)).join(' '));
+  [1,-1].forEach((q,i)=>$('#corT').children[i].setAttribute('d',cr([[42,19,-10],[41,25,-4],[41,29.5,-7],[42.2,30.5,-8],[43.4,26,-4],[43.9,19.5,-10]].map(([x,y,z])=>TPF([q*x,y,z])),true)))}
+ const tc=$('#teethTop').children;TEETH.forEach(([x,y,r],i)=>{const A=j=>i<8?TEETH[Math.max(0,Math.min(7,j))]:TEETH[8+Math.max(0,Math.min(7,j))],k=i%8,p=TPF([x,y,-32]),a=TPF([k?A(k-1)[0]:-x,k?A(k-1)[1]:y,-32]),b=TPF([A(k+1)[0],A(k+1)[1],-32]);tc[i].setAttribute('transform',`translate(${f(p[0])} ${f(p[1])}) rotate(${f(Math.atan2(b[1]-a[1],b[0]-a[0])/D2R)})`)});
  const m1=TPF([0,88,-40]),m2=TPF([0,72,-38]);$('#midLow').setAttribute('d',`M${f(m1[0])} ${f(m1[1])} L${f(m2[0])} ${f(m2[1])}`);
  const role=ROLE(mode);
- const ccol=r=>r[1]==='w'?['#bfe6d9','#1f8b6f']:r[1]==='n'?['#fbd2a8','#e07b1e']:r[1]==='x'?['#f4c0b8','#c0392b']:['#ece2cc','#9c8662'];
- [['R',COND_R,role[0]],['L',COND_L,role[1]]].forEach(([s,C,r])=>{const e=$('#cond'+s),c=ccol(r);e.setAttribute('d',cr(C.map(TPF),true));e.setAttribute('fill',c[0]);e.setAttribute('stroke',c[1])});
+ const ccol=r=>r[1]==='w'?['#bfe6d9','#1f8b6f']:r[1]==='n'?['#fbd2a8','#e07b1e']:r[1]==='x'?['#f4c0b8','#c0392b']:['#f3e6c9','#5a3f2b'];
+ [['R',COND_R,role[0]],['L',COND_L,role[1]]].forEach(([s,C,r])=>{const e=$('#cond'+s),c=ccol(r);e.setAttribute('d',cr(C.map(TPF),true));e.setAttribute('fill',c[0]);e.setAttribute('stroke',c[1]);const m=C.reduce((q,p)=>[q[0]+p[0]/C.length,q[1]+p[1]/C.length],[0,0]);$('#ch'+s).setAttribute('d',cr(C.map(p=>TPF([m[0]+(p[0]-m[0])*.62,m[1]+.8+(p[1]-m[1])*.42,0])),true))});
  const cR=F([50,0,0]),cL=F([-50,0,0]),hR=TP(cR),hL=TP(cL);
  $('#hinge').setAttribute('d',`M${f(hR[0])} ${f(hR[1])} L${f(hL[0])} ${f(hL[1])}`);
  const act={open:[1,1],prot:[1,1],rlat:[0,1],llat:[1,0],ddr:[1,1],ddn:[1,1],bdn:[1,1]}[mode];
