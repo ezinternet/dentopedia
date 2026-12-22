@@ -22,13 +22,6 @@ tags:
   - vital-bone
   - complete-ossification
   - RCT
-relations:
-  - type: supports
-    target: canullo-2023-ossix-bone-transcrestal-sinus-augmentation
-  - type: supports
-    target: baggio-2025-ossix-plus-vs-biogide-rat-calvaria-gbr
-  - type: platform-evidence-for
-    target: friedmann-2002-ossix-vs-ptfe-gbr-histomorphometry
 ---
 
 ## Three-line Summary
