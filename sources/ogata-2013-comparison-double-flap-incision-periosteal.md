@@ -46,7 +46,7 @@ DFI가 PRI 대비 전진량 증가·이환율 감소 효과를 보여 PRI의 대
 
 - Provides **head-to-head RCT-level evidence** comparing two named flap-advancement techniques (DFI vs PRI) on the same outcome set (advancement amount, complication incidence, patient-reported morbidity) — a comparative-trial design that most other flap-advancement papers in this wiki (single-arm case series, SR taxonomy) lack.
 - Quantifies a **~2.5 mm advancement advantage** for DFI over conventional PRI (9.64 mm vs 7.13 mm) in the same Seibert Class III defect population, directly measured with a UNC-15 periodontal probe.
-- Demonstrates a **morbidity trade-off in DFI's favor**: lower pain, swelling, and bleeding VAS scores, and a directionally (though not significantly) lower complication count.
+- Demonstrates a **morbidity trade-off in DFI's favor**: significantly lower pain and swelling VAS scores, a numerically lower bleeding score (P = .061, not significant), and a directionally (though not significantly) lower complication count.
 
 ## 3. Methodology and Architecture
 
@@ -69,7 +69,7 @@ DFI가 PRI 대비 전진량 증가·이환율 감소 효과를 보여 PRI의 대
 
 - Premature membrane exposure: 2 sites (PRI), 1 site (DFI).
 - Paresthesia, infection, and continuous discomfort: 1 site each, all in the PRI group.
-- **Bottom line**: DFI outperformed conventional PRI on advancement magnitude and all three morbidity VAS metrics (bleeding narrowly missed significance), and trended toward fewer complications without reaching significance at this sample size.
+- **Bottom line**: DFI outperformed conventional PRI on advancement magnitude and on pain and swelling VAS scores (bleeding was lower but not significant, P = .061), and trended toward fewer complications without reaching significance at this sample size.
 
 ## 5. Limitations and Future Work
 
