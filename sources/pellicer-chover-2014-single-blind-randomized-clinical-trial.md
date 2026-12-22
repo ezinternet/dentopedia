@@ -23,7 +23,7 @@ notes: "PMC full text available via PMC4048120"
 
 ## Why Ingested
 
-This RCT directly compares immediate vs delayed implant placement for full-arch rehabilitation in edentulous mandibles — a core all-on-x clinical question. It provides 1-year randomized data on marginal bone loss and peri-implant health parameters. Complements existing wiki pages on immediate loading protocols such as [[immediate-implant/heimes-2025-immediate-implant-full-arch-rehabilitation]] and [[implants/full-arch/la-monaca-2022-immediate-flapless-full-arch-rehabilitation]].
+This RCT directly compares immediate vs delayed implant placement for full-arch rehabilitation in both jaws — a core all-on-x clinical question. It provides 1-year randomized data on marginal bone loss and peri-implant health parameters. Complements wiki pages such as [[immediate-implant/heimes-2025-immediate-implant-full-arch-rehabilitation]] and [[implants/full-arch/la-monaca-2022-immediate-flapless-full-arch-rehabilitation]].
 
 ## Abstract
 
@@ -37,21 +37,50 @@ Conclusions: The present study with a short follow-up and a small sample yielded
 
 ## Three-line Summary
 
-- RCT (n=15, 144개 임플란트), 무치악 하악에서 발치즉시식립(즉시부하) vs 6개월 지연식립(즉시부하) 단일맹검 비교.
-- 1년 MBL 즉시군 0.54±0.39mm vs 지연군 0.66±0.25mm (p=0.201), 생존율 양군 100%, 연조직 파라미터 유의차 없음.
-- 발치즉시식립이 지연식립과 동등한 1년 골보존·생존율 보이며 치료기간 단축 가능하나, 소규모·단기 추시가 한계.
+Single-blind randomized pilot trial (University of Valencia; 16 enrolled, 15 patients and 144 implants analysed) of implants placed immediately after extraction (68) versus in sites healed for 6 months (76), supporting full-arch fixed prostheses in the maxilla or mandible.
+
+Prostheses were loaded 12 weeks (maxilla) or 10 weeks (mandible) after placement; at 12 months marginal bone loss was 0.54 ± 0.39 mm vs 0.66 ± 0.25 mm (p = 0.201) with no implant failure in either group.
+
+Immediate implants had more keratinized mucosa at the first visit only and more crevicular fluid in the maxilla at 6 and 12 months; the sample is small and follow-up is one year.
 
 ## 세줄요약
 
-- RCT (n=15, 144개 임플란트), 무치악 하악에서 발치즉시식립(즉시부하) vs 6개월 지연식립(즉시부하) 단일맹검 비교.
-- 1년 MBL 즉시군 0.54±0.39mm vs 지연군 0.66±0.25mm (p=0.201), 생존율 양군 100%, 연조직 파라미터 유의차 없음.
-- 발치즉시식립이 지연식립과 동등한 1년 골보존·생존율 보이며 치료기간 단축 가능하나, 소규모·단기 추시가 한계.
+단일맹검 무작위 예비 시험(발렌시아대; 16명 등록, 15명·임플란트 144개 분석): 상악 또는 하악 전악 고정성 보철에서 발치즉시식립(68개)과 발치 6개월 뒤 치유부 식립(76개)을 비교.
 
-## Key Points
+보철 하중은 식립 후 상악 12주, 하악 10주에 주었다. 12개월 변연골소실 (Marginal Bone Loss, MBL)은 0.54 ± 0.39 mm 대 0.66 ± 0.25 mm(p = 0.201)였고 양군 모두 실패가 없었다.
 
-- Single-blind RCT, 15 patients, 144 implants (68 immediate, 76 delayed)
-- 1-year follow-up with loading at 1 week, 6 months, 12 months
-- Marginal bone loss: immediate 0.54±0.39 mm vs delayed 0.66±0.25 mm (p=0.201)
-- 100% implant survival in both groups at 12 months
-- No significant differences in peri-implant health parameters at 12 months
-- Short follow-up and small sample noted as limitations
+즉시식립군은 첫 방문 때만 각화점막이 더 넓었고, 상악에서는 6·12개월 치은열구액이 유의하게 많았다. 표본이 작고 추적은 1년이다.
+
+## Methodology
+
+| Item | Detail |
+|---|---|
+| Design | Randomized, single-blind (assessing clinician blinded), stratified by arch |
+| Setting | Oral Surgery Unit, University of Valencia, December 2009 – February 2011 |
+| Patients | 15 analysed, mean age 63.7 years; smokers, severe bruxism and grafting needs excluded |
+| Implants | Kohno SP (Sweden & Martina); 8 per maxilla, 6 per mandible; insertion torque >35 Ncm |
+| Group A | Immediate post-extraction placement: 68 implants (6 maxillae, 5 mandibles) |
+| Group B | Healed sites, 6 months after extraction: 76 implants (5 maxillae, 6 mandibles at allocation) |
+| Loading | 12 weeks (maxilla) or 10 weeks (mandible) after placement in both groups |
+| Assessments | 1 week, 6 months and 12 months after loading |
+
+## Results
+
+| Outcome at 12 months | Immediate | Healed sites | p |
+|---|---|---|---|
+| Implant success | 100% | 100% | — |
+| Marginal bone loss | 0.54 ± 0.39 mm | 0.66 ± 0.25 mm | 0.201 |
+
+- Crevicular fluid volume was higher around immediate implants at all visits; significant only in the maxilla at 6 and 12 months.
+- Keratinized mucosa was wider around immediate implants, significant only at the first visit.
+- Plaque, gingival retraction, probing depth and modified gingival index did not differ significantly. (The abstract states that probing depth differed at loading; the Results text says it did not.)
+
+## Clinical Use
+
+Supports immediate placement for full-arch cases with early-to-conventional loading at 10–12 weeks. It does not test immediate loading.
+
+## Limitations
+
+- 15 patients, single centre, 12 months.
+- Healed-site implants placed in Group A patients were excluded from analysis.
+- The Results give 6 women and 9 men; the abstract gives the reverse.
