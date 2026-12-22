@@ -23,7 +23,7 @@ Finite element analysis (3D CT-based edentulous mandible, All-on-4 with 1-piece 
 
 Increasing posterior implant angulation raised bone and implant stress; cement-retained frameworks showed >3.5× lower framework stress than screw-retained; maximum posterior implant VM stress was 108.6 MPa at 45° with vertical load — all values remained below titanium yield strength (550 MPa).
 
-FEA only; single prosthetic material (CoCr); static loading; fixed 14 mm cantilever; findings support clinical safety of angulation up to 45° in bendable implant All-on-4, with cement retention offering biomechanical advantage.
+FEA only; single prosthetic material (CoCr); static loading; fixed 14 mm cantilever; stresses stayed below yield strength up to 45°, and cement retention lowered framework stress, but clinical safety was not tested.
 
 ## 세줄요약
 
@@ -31,7 +31,7 @@ FEA only; single prosthetic material (CoCr); static loading; fixed 14 mm cantile
 
 경사 각도 증가 시 골·임플란트 응력 증가; 시멘트 유지(Cement-retained) 프레임워크가 나사 유지(Screw-retained)보다 3.5배 이상 응력 낮음; 45° 수직 하중 시 최대 후방 임플란트 폰 미세스(Von Mises) 응력 108.6 MPa — 모두 티타늄 항복강도(550 MPa) 이하.
 
-FEA만으로 단일 보철 재료(CoCr); 정적 하중; 고정 14 mm 캔틸레버; 굴곡형 임플란트 All-on-4에서 최대 45° 경사의 임상적 안전성과 시멘트 유지의 생역학적 이점을 지지.
+FEA만으로 단일 보철 재료(CoCr); 정적 하중; 고정 14 mm 캔틸레버; 굴곡형 임플란트 All-on-4에서 45°까지 항복강도 미만이고 시멘트 유지가 프레임워크 응력을 낮췄으나 임상적 안전성은 평가하지 않음.
 
 ## 1. Document Information
 
@@ -62,8 +62,8 @@ FEA만으로 단일 보철 재료(CoCr); 정적 하중; 고정 14 mm 캔틸레�
 |---|---|---|---|---|---|
 | 1 | 17° | Screw | — | — | 75.297 |
 | 2 | 17° | Cement | −32.598 | 72.794 | ~20 |
-| 5 | 45° | Screw | −75.093 | 108.568 | ~72 |
-| 6 | 45° | Cement | −79.256 | — | ~19 |
+| 5 | 45° | Screw | −75.093 (−79.256 vertical) | 108.568 | ~72 |
+| 6 | 45° | Cement | — | — | ~19 |
 
 Key findings:
 - Angulation ↑ → bone stress ↑ (cortical Pmax/Pmin, implant VM)
