@@ -30,6 +30,7 @@ notes: |
   updated 2026-08-30: MRONJ 오버뷰 반영 — 한국구강악안면외과학회 2025 입장문(경구 BP 2mo·IV zole 6–12mo·Dmab 3–4mo 휴약 권장, AAOMS 2022와 상반) + Cho 2026(Xgeva vs Prolia 53.8% vs 85.0%, n=178) 축2 반영. Momand 2024(건강 환자 임플란트 예방적 항생제 불필요) 축3 반영.
   verified 2026-09-21: drug-antibiotic-stewardship-overview 2026-09-21 갱신(baker-2026 perspective·almadhoon-2026 SR+MA) — almadhoon: 임플란트 수술 항생제 처방 유병률 61.3%(가이드라인 준수 1–28%, 감소 추세), 술전 단회 투여로 충분하다는 기존 권고 보강; baker: 국가 AMR 전략 내 치과 역할 perspective. 이 도구 5축 임상 임계값 무변화.
   updated 2026-10-06: (1) 항생제 스튜어드십 오버뷰 2026-09-30 신규 통합(페니실린 알레르기 대체 cluster 6편) 반영 — Ramsey 2022(알레르기 라벨 ~10% 실제 알레르기, 이중 알레르기 0.7%)·Salgado-Peralvo 2021 SR(Clindamycin 대체 시 임플란트 조기 실패 RR 3.84)·Salgado-Peralvo 2022 SEI 합의(알레르기 대체: Azithromycin 500mg 술전)·Ceccon-Chianca 2026(Azithromycin 내성 in silico 24.88%) 근거를 축 3 페니실린 알레르기 분기에 반영. (2) 전신질환 오버뷰 2026-10 신규 추가(혈액질환 4편) 반영 — 카드 3에 혈액질환(SCD·지중해빈혈) 체크박스 신설·축 5에 VOC 예방 권고(Hong 2023·Oren 2021) 추가.
+  updated 2026-12-22: 임플란트 예방 항생제 근거를 원문 대조로 정정 — 단회 2 g 출처는 Esposito 2026 Cochrane, Torof 2023은 실패 감소(RR 0.31)를 보고하되 일상적 투여는 권하지 않음.
   updated 2026-11-20: 항생제 스튜어드십 오버뷰 2026-11-10 예방적 항생제 5편 반영 — Martins 2023(균혈증 발치 62–66%·칫솔질 8–26%)→단순발치, Torof 2023(감염 69%↓, 건성발치와 무효)→매복 third molar, Arteagoitia 2022(Clindamycin RR 0.66 NS, NNT 29)→페니실린 알레르기 문구. Salgado-Peralvo 2023(상악동 근거 불충분)·Visconti 2026(프로토콜)은 해당 분기 없음.
   updated 2026-08-11: 진통제 오버뷰 2026-08-09 추가분 중 Beaudart 2025 celecoxib umbrella
   review(GI 궤양 RR 0.22 moderate, CV·신장 비열등 low certainty) → 축4 진통제 avoidNSAID
@@ -361,7 +362,7 @@ function calculate(e){
       why='전신증상 동반 농양 — 항생제 적응. 근관·배농 병행.';
     } else if (proc === 'implant') {
       lvl='yellow'; rec=`${drug} 2g 술전 단일 dose (단, 생략 가능성도 있음 — 임상 판단)`;
-      why='Torof 2023 SR-MA: 임플란트 단일 술전 Amoxicillin 2g가 표준. 단 Momand 2024: 건강한 환자 임플란트 예방적 항생제가 불필요할 수 있음(SR) — 고위험 전신질환 없으면 생략 고려 가능. 최종 결정은 개별 위험인자(면역저하·MRONJ·DM 비조절) 고려.';
+      why='Esposito 2026 Cochrane: 술전 단회 Amoxicillin 2g가 임플란트 실패를 줄임(RR 0.34, NNT 19). Torof 2023도 실패 감소(RR 0.31)를 보고했으나 일상적 투여는 권하지 않음. Momand 2024: 건강한 환자 임플란트 예방적 항생제가 불필요할 수 있음(SR) — 고위험 전신질환 없으면 생략 고려 가능. 최종 결정은 개별 위험인자(면역저하·MRONJ·DM 비조절) 고려.';
     } else if (proc === 'impacted_third') {
       lvl='yellow'; rec='case-by-case (외과적 발치 침습도 의존)';
       why='De Angelis 2025 SR: 매복·외과적 발치에 한정 적응. Torof 2023 SR-MA(RCT 16편): 항생제가 술후 감염을 69% 줄이지만 건성 발치와 (Dry Socket)·창상 열개·부종에는 효과 없음, 이상반응은 위약과 비슷(RR 0.96) — 기저 위험이 낮은 건강한 환자의 단순 매복 발치에 일상 투여는 지지되지 않음.';
