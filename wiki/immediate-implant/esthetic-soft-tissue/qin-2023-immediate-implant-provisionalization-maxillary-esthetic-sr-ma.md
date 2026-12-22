@@ -13,35 +13,49 @@ source_collection: external
 tags: ['immediate provisionalization', 'midfacial mucosal level', 'esthetic zone', 'RCT only']
 ---
 
+> [!warning] Correction (2026-12-22)
+> Re-read against the published abstract. Earlier versions described only a "favorable trend". The abstract reports a significant 0.48 mm midfacial benefit, a small papillary benefit, and more bleeding on probing with immediate loading. It does not mention PES.
+
 ## Three-line Summary
-RCT-only SR+MA comparing immediate vs delayed loading/provisionalization in maxillary esthetic-zone single immediate implants, with midfacial mucosal level as the primary outcome (PubMed/WoS/Embase/Cochrane to Dec 2021).
 
-Immediate provisionalization showed a favorable trend for midfacial mucosa preservation; PES, MBL, and survival differences were small, consistent with Pitman 2022.
+RCT-only SR+MA of 8 trials (324 immediate implants in the maxillary esthetic zone: 163 immediately loaded, 161 delayed; 12–60 months in function; search to December 2021).
 
-The RCT-only design strengthens internal validity but the small pooled effect underscores that case selection (intact buccal plate, adequate primary stability) is the main determinant.
+Immediate loading/provisionalization gave 0.48 mm less midfacial mucosal change (95% CI 0.12–0.84, P=.01) and slightly less papillary recession (SMD −0.16, 95% CI −0.31 to 0.00, P=.04); implant survival and marginal bone loss did not differ.
+
+Bleeding on probing was slightly higher with immediate loading (SMD 0.22, 95% CI 0.01–0.42, P=.04); the authors advise immediate loading in the esthetic zone if primary stability permits.
 
 ## 세줄요약
-상악 심미부 단일 즉시식립에서 즉시 vs 지연 부하를 비교한 RCT only SR+MA; midfacial mucosal level이 1차 결과(PES·MBL·생존율은 보조 평가).
 
-즉시임시치관 군에서 협측 점막 수준 보존에 유리한 경향; PES·MBL·생존율의 군간 차이는 작았으며 Pitman 2022와 결론 일치.
+상악 심미부 즉시식립에서 즉시부하와 지연부하를 비교한 RCT 8편(임플란트 324개: 즉시 163, 지연 161; 기능 기간 12–60개월)의 체계적 문헌고찰·메타분석 (Systematic Review and Meta-Analysis, SR+MA).
 
-RCT only 설계로 내적 타당도 높으나, 효과 크기가 작아 협측 골판 보존·충분한 1차안정성 등 환자선택이 핵심임을 강조.
+즉시부하군의 순측 중앙 점막 변화가 0.48 mm 적었고 (95% CI 0.12–0.84, P=.01) 유두 퇴축도 약간 적었다 (SMD −0.16, 95% CI −0.31–0.00, P=.04); 생존율과 변연골소실 (Marginal Bone Loss, MBL)은 차이 없음.
+
+탐침 시 출혈 (Bleeding on Probing, BoP)은 즉시부하군에서 약간 많았다 (SMD 0.22, 95% CI 0.01–0.42, P=.04); 저자는 1차 안정성이 허락하면 심미부에서 즉시부하를 고려하라고 결론.
 
 ## Summary
-Determine whether immediate implant placement + immediate loading differs from delayed loading regarding midfacial mucosal level in maxillary esthetic area. PubMed/WoS/Embase/Cochrane pre-Dec 2021. Only RCTs included.
+Qin et al. compared immediate implants with immediate versus delayed loading in the maxillary esthetic zone. The main benefit is a smaller midfacial level change. The papillary effect is small, with a confidence interval that touches zero, and peri-implant bleeding was slightly worse.
 
 ## Key Contributions
-- 핵심 데이터는 Results 섹션 참조.
-- 자세한 contribution은 원문 Introduction/Discussion 참고.
+- RCT-only pooled estimate of the midfacial benefit: 0.48 mm
+- Reports a papillary benefit that [[immediate-implant/esthetic-soft-tissue/pitman-2022-immediate-implant-provisionalization-sr-ma]] did not find
+- Reports more bleeding on probing with immediate loading
 
 ## Methodology
-PRISMA. RCT only inclusion. Random-effects MA on midfacial mucosal level, secondary PES/MBL.
+PubMed, Web of Science, Embase, Cochrane to December 2021; 5,553 records → 8 RCTs; PROSPERO CRD42017078611; Cochrane risk-of-bias tool. **Abstract-level extraction**: the held PDF contains the abstract and references only, so per-study data and methods details could not be checked.
 
 ## Results
-(본문 기반: 즉시 부하 군이 midfacial mucosa level 보존에 약간 우위 경향; PES·MBL·생존율 차이는 작음.)
+
+| Outcome | Immediate vs delayed loading |
+|---|---|
+| Midfacial mucosal level change | 0.48 mm less (95% CI −0.84 to −0.12), P=.01 |
+| Papillary recession | SMD −0.16 (95% CI −0.31 to 0.00), P=.04, less with immediate loading |
+| Facial ridge dimension change | Less with immediate loading, P<.01 (printed as SMD 0.94, 95% CI −1.49 to −0.39; the sign of the estimate does not match its interval) |
+| Bleeding on probing | SMD 0.22 (95% CI 0.01–0.42), P=.04, more with immediate loading |
+| Plaque score / probing depth | SMD 0.03 (P=.79) / SMD −0.09 (P=.21), NS |
+| Implant survival, marginal bone loss | NS |
 
 ## Clinical Relevance
-전치부 immediate placement에서 즉시 임시치관이 협측 점막 emergence profile/level 보존에 유리; thin biotype + intact buccal plate case에서 권장. Pitman 2022와 결론 일치.
+Agrees with Pitman 2022 on direction and significance at the midfacial level, with a smaller estimate (0.48 vs 0.87 mm in intact alveoli). The two reviews searched similar databases over similar periods, so their trials probably overlap; do not count them as independent confirmation.
 
 ## Related Papers
 - [[immediate-implant/esthetic-soft-tissue/pitman-2022-immediate-implant-provisionalization-sr-ma]] — 동일 주제 SR+MA (Cosyn 그룹)
@@ -49,5 +63,5 @@ PRISMA. RCT only inclusion. Random-effects MA on midfacial mucosal level, second
 - [[immediate-implant/esthetic-soft-tissue/kinaia-2017-soft-tissue-changes-around]] — together with pitman-2022 and sutariya-2022, partially supersedes this earlier (2017) SR+MA's provisionalization-vs-not sub-analysis; Kinaia's separate IIP-vs-CIP and gingival-biotype findings are untouched.
 
 ## Sources
-- Source: 
+- Source: `qin-2023-immediate-implant-provisionalization-maxillary-esthetic-sr-ma.md`
 - PDF: `qin-2023-immediate-implant-provisionalization-maxillary-esthetic-sr-ma.pdf`
