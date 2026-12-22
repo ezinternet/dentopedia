@@ -20,7 +20,7 @@ FEA study comparing All-on-Four vs All-on-Six mandibular full-arch configuration
 
 All-on-Six produced more homogeneous, lower stress in peri-implant bone and screws across all materials vs All-on-Four; PEEK/PEKK frameworks transmitted the highest stress to implants and bone (low elastic modulus = more deformation = more load transfer); titanium/zirconia distributed stress most favorably; FRC composites (Trilor/Trinia) showed intermediate clinically acceptable performance.
 
-All-on-Six + rigid frameworks (Ti/Zr) is the biomechanically optimal combination; PEEK/PEKK are contraindicated for full-arch frameworks; FRC materials are viable alternatives if aesthetic or weight constraints exist; All-on-Four's distal cantilever amplifies stress concentration regardless of material.
+All-on-Six + rigid frameworks (Ti/Zr) is the biomechanically optimal combination; PEEK/PEKK transmitted the most stress to bone and components in this model (all bone values stayed below resorption thresholds, so FEA alone does not make them contraindicated); FRC materials are viable alternatives if aesthetic or weight constraints exist; All-on-Four's distal cantilever amplifies stress concentration regardless of material.
 
 ## 세줄요약
 
@@ -28,7 +28,7 @@ All-on-Six + rigid frameworks (Ti/Zr) is the biomechanically optimal combination
 
 All-on-6가 전 소재에서 하중 분산 우수 — 원심 임플란트·골·나사 응력 감소; PEEK·PEKK(낮은 탄성계수)는 임플란트·골에 응력 최대 집중; Ti·Zr는 최소 응력; FRC(Trilor·Trinia) 중간값으로 임상 허용 수준.
 
-All-on-6 + Ti/Zr = 최적 생역학 조합; PEEK/PEKK 풀아치 프레임워크 금기; FRC는 PEEK보다 우수하나 Ti/Zr 대비 열등; All-on-4 선택 시 강성 프레임워크 필수이며 캔틸레버 최소화 필수.
+All-on-6 + Ti/Zr = 최적 생역학 조합; PEEK/PEKK는 골·부품 전달 응력이 가장 큼(단 골 응력은 흡수 임계값 미만이며, FEA만으로 금기라 할 수 없음); FRC는 PEEK보다 우수하나 Ti/Zr 대비 열등; All-on-4 선택 시 강성 프레임워크 필수이며 캔틸레버 최소화 필수.
 
 ## Summary
 
@@ -47,7 +47,7 @@ All values in cortical bone were below the critical thresholds for bone resorpti
 - Quantifies the elastic modulus-to-stress transfer relationship across clinically used materials
 - Demonstrates that All-on-Six's biomechanical superiority holds regardless of framework material
 - First comparative FEA including newer FRC CAD-CAM materials (Trilor, Trinia) alongside traditional options
-- Provides clinical guidance: avoid PEEK/PEKK for full-arch frameworks; prefer Ti/Zr or FRC
+- Provides clinical guidance: Ti/Zr (or FRC) are biomechanically favored over PEEK/PEKK; the authors call for in-vivo validation
 
 ## Methodology
 
