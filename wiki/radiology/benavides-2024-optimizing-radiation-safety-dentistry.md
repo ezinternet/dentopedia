@@ -70,10 +70,10 @@ This 2024 ADA evidence-based clinical guideline synthesizes 95 systematic review
 
 | Modality | Dose (mSv) | Background Equivalent |
 |---|---|---|
-| FMS 18-img adult, digital rect | 0.0349 | 4 days |
+| FMS 18-img adult, PSP or F-speed film, rectangular | 0.0349 | 4 days |
 | FMS 18-img adult, round collimation | 0.1707 | 20 days |
 | Bitewing digital, single | 0.0003–0.0014 | <1 day |
-| 4 BWX, digital rect | 0.0034–0.005 | <1 day |
+| 4 BWX, PSP or F-speed film, rectangular | 0.0034–0.005 | <1 day |
 | Panoramic CCD | 0.0142–0.030 | 2–3.5 days |
 | Cephalometric | 0.002–0.010 | <1–1.3 days |
 | CBCT adult small FOV | 0.019–0.652 | 2–77 days |
