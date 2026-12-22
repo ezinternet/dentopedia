@@ -20,7 +20,7 @@ text_filename: suvan-2025-complex-world-toothpaste-diversity-meeting.txt
 
 Umbrella review of 72 systematic/narrative reviews on toothpaste active ingredients, covering efficacy across six oral conditions (gum health, caries, dentine hypersensitivity, tooth surface loss, oral malodour, tooth whitening).
 
-Nineteen active ingredients identified across six fluoride types; six ingredients showed significant benefit for their targeted condition, with efficacy varying notably among fluoride types.
+Nineteen toothpaste ingredients, including six types of fluoride, were identified for six oral conditions; six ingredients showed significant benefit for their targeted condition, with efficacy varying notably among fluoride types.
 
 Clinical implication: toothpaste selection should be tailored to patient-specific oral conditions rather than assuming all toothpastes are equivalent; abstract-only — full text not retrieved.
 
