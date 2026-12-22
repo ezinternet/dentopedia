@@ -13,12 +13,6 @@ relations:
   - target: fiyaz-ghani-2025-cracked-teeth-external-splinting-pulp-survival
     type: reinforces
     note: Both address pulp survival in conservatively managed CTS; this ML model could complement splinting decision protocols
-  - target: gavriil-2025-single-vs-multiple-stage-cracked-teeth-pulp
-    type: related
-    note: Shares outcome variable (pulp survival / RCT need) in cracked teeth
-  - target: zhang-2024-cracked-teeth-treatment-outcomes-sr-ma
-    type: related
-    note: SR/MA of CTS treatment outcomes; broader context for survival base rates used in model training
 ---
 
 ## Three-line Summary
