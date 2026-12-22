@@ -607,7 +607,7 @@ The six dimensions are compatible once framed correctly. **Equivalent survival i
 
 **Biomechanical axis:**
 - [[implants/full-arch/pandey-2023-comparison-all-on-four-all-on-six]] — FEA mandible; All-on-Six markedly lower cortical/implant stress
-- [[implants/full-arch/cabbarova-2026-all-on-four-six-framework-fea]] — FEA + 6 framework materials; Ti/Zr optimal, PEEK/PEKK contraindicated
+- [[implants/full-arch/cabbarova-2026-all-on-four-six-framework-fea]] — FEA + 6 framework materials; Ti/Zr lowest bone stress, PEEK/PEKK highest (all below resorption thresholds; model only)
 
 **Consensus axis:**
 - [[implants/full-arch/schwarz-2026-global-consensus-edentulous-maxilla-guidelines]] — S2k umbrella guideline (Delphi, 105 experts, 26 countries); its wiki page paraphrases WG1_Rec4 as "five to six preferred" — see the primary reports below
