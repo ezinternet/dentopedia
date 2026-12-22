@@ -83,4 +83,4 @@ Complication rates in vertical augmentation trials: up to 60%, including membran
 - [[bone-regeneration/benic-2014-horizontal-bone-augmentation-guided-regeneration]] — subsequent focused SR on horizontal augmentation GBR extending these findings
 - [[bone-regeneration/vorovenci-2024-horizontal-ridge-augmentation-od-gbr-ridge-split-sr-ma]] — 2024 SR+MA comparing OD, GBR, and ridge-split for horizontal augmentation, with more recent evidence
 - [[implants/vertical-ridge-augmentation/ng-2025-clinical-outcomes-titanium-mesh]] — 2025 umbrella review on titanium mesh GBR for vertical and horizontal bone gain
-- [[implants/vertical-ridge-augmentation/wurtz-2026-cadcam-titanium-mesh-tenting-screw-gbr]] — recent RCT comparing CAD/CAM vs conventional Ti-mesh GBR
+- [[implants/vertical-ridge-augmentation/wurtz-2026-cadcam-titanium-mesh-tenting-screw-gbr]] — retrospective study (n=40) of CAD/CAM Ti mesh vs tenting-screw GBR
