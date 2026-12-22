@@ -26,7 +26,7 @@ relations:
 
 In-vitro eight-species supragingival biofilm study (Zürich model, 3 experiments × triplicate, CFU on selective agar + FISH/CLSM) examining how individual streptococcal species affect *C. albicans*.
 
-Progressive streptococcal richness lowered *C. albicans* CFU (*S. gordonii* + *S. mutans* yielded the lowest counts, p<0.01); *S. mutans* + a single mitis-group species induced hyphal form, while multiple mitis species co-existing reverted *C. albicans* to yeast.
+Progressive streptococcal richness lowered *C. albicans* CFU (*S. gordonii* + *S. mutans* yielded the lowest counts among the single-mitis combinations, p<0.0001 vs basic biofilm); *S. mutans* + a single mitis-group species induced hyphal form, while multiple mitis species co-existing reverted *C. albicans* to yeast.
 
 Community complexity governs *C. albicans* morphology switching — clinical relevance is that disrupted oral-streptococcal ecology may tip *C. albicans* toward the invasive hyphal form.
 
@@ -34,7 +34,7 @@ Community complexity governs *C. albicans* morphology switching — clinical rel
 
 Zürich in-vitro 8종 상연골상 (supragingival) 바이오필름 모델 (3회·삼중, CFU + FISH/CLSM) — 개별 연쇄상구균 종이 *C. albicans*에 미치는 영향 분석.
 
-연쇄상구균 종 다양성 증가 → *C. albicans* CFU 감소 (*S. gordonii* + *S. mutans* 최저, p<0.01); *S. mutans* + mitis군 단일종 → 균사형 (hypha) 유도, mitis 다종 공존 → 효모형 (yeast) 회귀.
+연쇄상구균 종 다양성 증가 → *C. albicans* CFU 감소 (*S. gordonii* + *S. mutans* 최저, 기본 바이오필름 대비 p<0.0001); *S. mutans* + mitis군 단일종 → 균사형 (hypha) 유도, mitis 다종 공존 → 효모형 (yeast) 회귀.
 
 구강 연쇄상구균 군집 복잡도가 칸디다 형태 전환을 조절 — 연쇄상구균 생태 교란이 침습성 균사형으로의 전환을 촉진할 수 있음.
 
@@ -63,8 +63,8 @@ Lueyar et al. used the reproducible Zürich in vitro "supragingival" biofilm mod
 |---|---|---|
 | Basic (4 sp.) | none | Yeast form; reference CFU |
 | + S. mutans + S. oralis | mitis: S. oralis | No significant CFU change |
-| + S. mutans + S. oralis subsp. tigurinus | mitis: S. oralis subsp. tigurinus | No significant CFU change |
-| + S. mutans + S. gordonii | mitis: S. gordonii | **Significant CFU reduction (p < 0.01); lowest of all mitis combos** |
+| + S. mutans + S. oralis subsp. tigurinus | mitis: S. oralis subsp. tigurinus | Not different from the biofilm without *S. mutans* (abstract); one text passage gives p < 0.05 vs basic |
+| + S. mutans + S. gordonii | mitis: S. gordonii | **Significant CFU reduction (p < 0.0001 vs basic); lowest of the single-mitis combos** (p < 0.01 is the accompanying *S. mutans* reduction) |
 | Eight-species | all mitis + S. mutans | **Strongest CFU reduction (p < 0.0001); yeast form** |
 
 - Progressive CFU decline with increasing streptococcal richness.
