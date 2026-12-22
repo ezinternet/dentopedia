@@ -115,6 +115,12 @@ Inlay/onlay 카테고리 wiki 13편을 합쳐 4축으로 정리: ①장기 임�
 - [ ] `wiki/overviews/cad-cam-block-comparison.md` — e.max vs Cerec Tessera vs Vita Suprinity vs hybrid 비교.
 - [ ] `wiki/overviews/posterior-large-cavity-decision-ladder.md` — onlay vs crown vs FPD 통합 결정.
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[post-and-core/mously-2024-anterior-endocrowns-alternative-core-crown]] [sr] — systematic review of 12 in-vitro and finite element studies of anterior endocrowns: fracture resistance was broadly comparable with post-core crowns and failures were more repairable, but debonding was more frequent without a ferrule. No clinical data.
+
 ## Related overviews
 
 - [[overviews/prosthetic-materials-decision-ladder]] — Crown 재료 일반
