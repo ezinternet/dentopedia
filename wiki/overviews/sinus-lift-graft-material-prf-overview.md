@@ -198,6 +198,12 @@ The cross-class NMAs add two important dimensions absent from the pairwise clust
 3. PRF or CGF can improve histology but should not be presented as improving implant survival.
 4. LLLT has no supporting evidence.
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[bone-regeneration/ridge-preservation/lam-2024-alveolar-ridge-preservation-in-posterior]] [rct] — randomised pilot (28 patients) at posterior maxillary extraction sites: DBBM granules or block under a collagen membrane maintained ridge height better than unassisted healing at 4 months. Preserving the socket can reduce the later need for sinus grafting.
+
 ## Related Overviews
 
 - [[overviews/sinus-lift-lateral-2026-synthesis]] — parent synthesis
