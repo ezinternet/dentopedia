@@ -137,6 +137,12 @@ Adjacent overviews treat the *procedural* yes/no of these variables: [[overviews
 - 유두 절개를 피하는 vestibular tunnel이 근·원심 유두 PES를 유의하게 높인다 [근거중간, n=20·6mo].
 - Pericardium 막은 흡수가 빠르므로(4–5주), space maintenance가 중요한 Type II socket에는 느린 흡수성 막이 더 합리적일 수 있음 (저자도 후속 연구 제언).
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[immediate-implant/esthetic-soft-tissue/parvini-2023-loading-grafting-immediate-implants-minipigs]] [animal] — minipig study (56 immediate implants): neither immediate loading nor bovine gap grafting changed bone contact (74–84% in all groups) or soft-tissue dimensions. Gap grafting is done for contour, not for osseointegration.
+
 ## Gaps & Future Research
 
 - Head-to-head autograft vs substitute with 2D/3D volumetric endpoints (Thoma 2021 research priority).
