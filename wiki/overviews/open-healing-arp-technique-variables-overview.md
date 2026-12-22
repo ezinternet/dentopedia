@@ -30,6 +30,7 @@ tags: [overview, alveolar-ridge-preservation, open-healing, flapless, suture-tec
 > - **[2026-09-14 신규] 탈회상아질기질(DDM) 6개월 치수 동등·완전흡수 — Benekou 잔존 20.49% 문제를 자가 재료로 해결**(Xu 2026, 단일맹검 RCT n=50, CBCT+생검 n=10): 3개월 초기 수축 DDM 다소 크나 6개월 동등; 조직학 DDM=파골세포성흡수+성숙신생골 vs DBBM=비흡수 잔류. Friedmann SCLC/HA 패턴과 동방향 — 완전흡수 자가재료 RCT 근거.
 > - 근거 한계: Park 그룹 연작은 모두 소규모(n=11~20) 단일기관 RCT — 검정력 한계, 환자중심결과(PROM) 거의 부재, 장기(>5년) 추적 빈약.
 > - 최종 판단은 원장 몫 — ladder는 임상 근거의 외삽이며 PROM 직접 근거는 빈약함.
+> - **[2026-12-23 보강] 막 없는 개방치유의 무작위 근거**: Kim 2024(단일맹검 3군 RCT, 50명 완료, 180일) — 콜라겐 함유 이종골(DBBM-C)을 막 없이 개방치유해도 84–180일 치조제 부피가 유지(+0.72%)된 반면 자연치유는 감소(−2.10%, p=0.026). 유리치은이식(Free Gingival Graft, FGG) 덮개는 치조정 1 mm 하방의 수평 흡수만 추가로 줄임(p=0.049). Jung 2013(4군 RCT, 40명)에서도 덮개 종류(콜라겐 매트릭스 vs 자가 연조직)는 차이 없음 — '덮개의 종류보다 이식재 유무'라는 축 2의 결론과 일치.
 
 ## Three-line Summary
 
@@ -65,6 +66,15 @@ graft 미세변수는 대체로 등가: 막 단층 vs 이중층 골 보존 차�
 같은 방향에서 Khehra 2025(병렬-군 RCT, n=20, 두꺼운 협측골 전제, Harvard HSDM)는 콜라겐 복합 이종골(BG) 단독 vs BG+비가교 콜라겐막 추가를 비교했을 때 각화조직폭(KTW 4.80 vs 4.80 mm, p=0.999), 수평골폭(p=0.464), 수직골변화(p=0.244), 신생골(25.8 vs 27.9%, p=0.803) 전 지표에서 차이 없음을 확인했다. BG에 이미 내장된 콜라겐 성분 자체가 두꺼운 협측골 부위에서 충분한 생물학적 장벽으로 기능하므로 별도 막 추가가 불필요하다. [확인 — RCT, 소규모 n=20, 두꺼운 협측골 전제]
 
 Graft 압축력은 신호가 갈린다. Cho 2017(RCT, 완료 20)은 더 큰 압축력이 치조제 보존은 동등하게 유지하면서 신생골 형성 비율을 유의하게 높였다(P<0.05). 그러나 같은 그룹의 후속 Lee 2020(RCT, 완료 12)은 대구치에서 DBBM에 5 N vs 30 N을 가했을 때 신생골·ISQ·임플란트 주위 골수준 모두 차이 없었고(P>0.05), 잔존 graft 입자 크기만 달랐다. 두 결과의 충돌은 재료(일반 graft vs 입자형 DBBM)·부위(전방 포함 vs 대구치)·압축력 조작(test/control vs 5/30 N 정량)의 차이로 설명 가능 — "압축력↑ → 신생골↑"은 보편 법칙이 아니라 특정 조건부 신호다. [미검증]
+
+### Added 2026-12-23 — is a cover needed at all?
+
+| Paper | Design | Result |
+|---|---|---|
+| [[bone-regeneration/ridge-preservation/kim-2024-collagenated-xenograft-arp-rct]] | single-blind 3-arm RCT, n=50 completed, 180 days | DBBM-C with open healing (no membrane) or with a free gingival graft seal vs spontaneous healing. Volume at 3 mm below the crest, day 84–180: +0.72% vs −2.10% (p=0.026). The graft seal added a crestal benefit only (horizontal, 1 mm level, p=0.049). ISQ ≥70 in all groups |
+| [[bone-regeneration/ridge-preservation/jung-2013-radiographic-evaluation-different-techniques-ridge]] | 4-arm RCT, n=40, 6 months (abstract only) | width change 1 mm below the crest: DBBM-C with collagen matrix −1.2 mm, with soft-tissue punch −1.4 mm, spontaneous healing −3.3 mm, coated β-TCP −6.1 mm; the two covers did not differ |
+
+Together with Khehra 2025 (membrane adds nothing over collagenated xenograft) this gives three randomized trials pointing the same way: once a collagen-containing xenograft fills the socket, the cover is a secondary variable. The exception is the most coronal millimetre, where a soft-tissue seal helped in Kim 2024. That matters mainly in the esthetic zone. Jung 2013 also shows that the graft itself can be the wrong choice: coated β-TCP lost more width than leaving the socket alone. Kim 2024's volume comparison covers the late phase (day 84–180), so it does not show that open healing prevents the early collapse.
 
 ### 축 3 — 부위·해부가 결과의 상한을 정한다
 Arroteia 2025(후방부 4군 RCT, n=22/군)에서 graft(±티타늄 막)는 수직 보존을 개선했지만 수평 소실은 전 군에서 유의하게 발생했다 — 후방 발치와에서 협측판 흡수는 술기로 완전히 막지 못한다. Avila-Ortiz 2019(SR+MA, 22 RCT, 9 modality)는 대부분 modality가 자연치유 대비 치수 소실을 줄이지만 단일 우월 modality는 없고 PROM 비교는 불가능하다고 결론 — modality 미세 선택보다 "ARP를 하느냐"가 1차 변수임을 시사. [확인](SR+MA)
@@ -123,6 +133,8 @@ Benekou 2025(SR+MA, 22 RCT, n=816; PRISMA 2020, GRADE 중간)는 이 관점에 �
 - [[bone-regeneration/ridge-preservation/khehra-2025-arp-xenograft-collagen-membrane-rct]] — BG 단독 ≈ BG+콜라겐막; KTW·골·신생골 전 지표 NS; 두꺼운 협측골 전제로 막 생략 가능 (RCT n=20, 축 2 연장) — 2026-09-14
 - [[bone-regeneration/ridge-preservation/muller-2025-arp-vs-sh-early-implant-3year-rct]] — 조기 식립(8주) 결합 시 ARP vs SH 3년 동등; 조기 타이밍이 ARP 이익 창 좁힘 (탐색 RCT n=35, 미검정력, 축 4) — 2026-09-14
 - [[bone-regeneration/ridge-preservation/xu-2026-demineralized-dentin-matrix-versus-xenograft-arp-rct]] — DDM vs DBBM 6개월 치수 동등·완전흡수 vs DBBM 잔류; 자가 완전흡수 재료 RCT 근거 (n=50+생검, 축 4 재료) — 2026-09-14
+- [[bone-regeneration/ridge-preservation/kim-2024-collagenated-xenograft-arp-rct]] — 막 없는 DBBM-C 개방치유 vs 자연치유 vs FGG 덮개 (RCT n=50, 축 2) — 2026-12-23
+- [[bone-regeneration/ridge-preservation/jung-2013-radiographic-evaluation-different-techniques-ridge]] — 덮개 종류 무차이, 코팅 β-TCP는 자연치유보다 불리 (RCT n=40, 축 2) — 2026-12-23
 
 ## Related overviews
 - (신설 후보) immediate-implant vs ARP 의사결정 분기
