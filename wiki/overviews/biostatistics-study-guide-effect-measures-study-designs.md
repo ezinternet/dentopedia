@@ -11,10 +11,6 @@ pdf_path: N/A
 pdf_filename: N/A
 source_collection: synthesis
 tags: [evidence-appraisal, biostatistics, odds-ratio, risk-ratio, hazard-ratio, study-design, rct, cohort, systematic-review, meta-analysis, nnt, grade, overview]
-relations:
-  - target: "[[evidence-appraisal-toolkit]]"
-    type: companion
-    note: "toolkit covers appraisal checklist; this page covers foundational concepts & study-type matrix"
 ---
 
 ## 한국어 핵심요약
