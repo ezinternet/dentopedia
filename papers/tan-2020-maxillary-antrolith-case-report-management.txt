@@ -1,56 +1,81 @@
-Case report of a maxillary antrolith
+Title: Case report of a maxillary antrolith
+ID[pmid]: 32836207
+ID[pmc]: PMC7452633
+ID[doi]: 10.1016/j.ijscr.2020.08.011
+License: CC BY-NC-ND 
+Source: PubMed Central full text (JATS body, tables kept; references omitted)
 
-Authors: Tan Yong Leng Thurston, Zhang Yang, Bertrand Chew Shen Hui
-Journal: International Journal of Surgery Case Reports (2020)
-DOI: 10.1016/j.ijscr.2020.08.011
-PMCID: PMC7452633
+## ABSTRACT
 
-Summary:
-Antroliths are rare pathological calcifications (mineral salt depositions around a central nidus) in the maxillary sinus. First described by Bartholin in 1654. Prevalence: 0.15% to 3.2% in maxillary sinuses. Most are asymptomatic incidental findings. Gender: 55-60% female.
+## Highlights
+•The prevalence of antroliths in maxillary sinuses is low.•Most antroliths are asymptomatic incidental findings on routine radiographic examination.•Excision done through endoscopic sinus surgery, Caldwell-Luc or a combination.•We report on a rare case of antrolith in the right maxillary sinus.
 
-Case:
-67-year-old lady referred for dental clearance before Denosumab therapy (breast cancer history). Incidental rounded radiopacity on panoramic radiograph in right maxillary sinus. CBCT: 3.1mm x 3.6mm circumscribed dense radiopacity at sinus floor near buccal roots of #17. No mucosal thickening or opacification.
+## ABSTRACT
 
-Management: Patient chose removal+biopsy (concerned about breast cancer metastasis).
-- CBCT reviewed for surgical access measurements
-- Caldwell-Luc procedure under local anesthesia
-- 5mm round buccal window, 20mm from cuspal edge of #17
-- Antrolith clearly visible and retrieved
-- Histopathology: metaplastic bone and calcification → confirmed antrolith
+## Introduction
+Antroliths, which are pathological calcifications within the maxillary sinus, are a rare occurrence. While some may present with symptoms, most maxillary antroliths are asymptomatic incidental findings.
 
-Etiology of antroliths:
-- Endogenous nidus: tooth fragments, bony chips, blood, mucus, fungi
-- Exogenous nidus: gutta percha, cotton, metal objects, dental burs, silver points
-- Precipitation of calcium salts (calcium phosphate, calcium carbonate) around nidus
-- Predisposing factors: long-standing infection, poor sinus drainage, foreign body presence
+## Presentation of case
+We report a case of a 67-year-old lady with a round radiopacity within her right maxillary sinus as seen on the panoramic radiograph. Subsequent cone beam computed tomography (CBCT) scan detailed a well circumscribed radiopacity at the floor of the maxillary sinus. Surgical excision was done via Caldwell-Luc procedure.
 
-Symptoms (when symptomatic):
-- Epistaxis, facial pain, chronic sinusitis, nasal obstruction
-- Purulent/blood-stained discharge, foul-smelling postnasal drip
-- Otorrhea, anosmia, cacosmia, halitosis
+## Discussion
+A review of literature was carried out with particular reference to the etiology, clinical and radiographic features and management of antroliths. Radiological examination of the sinus by standard Waters, panoramic radiograph and CT scan can aid in identification and diagnosis. While biopsy may be indicated to rule out differential diagnoses with similar presentations, in otherwise small and asymptomatic antroliths, they are generally left alone and periodic check-ups appear to be the primary choice of treatment. Surgical removal is considered the treatment of choice for antroliths with complications.
 
-Imaging:
-- CT appearance: homogeneous, high-density periphery with central lower density (variable)
-- CBCT: circumscribed dense radiopacity (as in this case)
-- CT preferred for identification, localization, and complications
+## Conclusion
+With regular long term follow ups, prophylactic removal of small and asymptomatic antroliths may not be necessary. However, treatment options should be presented to the patient and the ultimate decision lies with the patient with informed consent taken.
 
-Differential diagnosis:
-- Impacted teeth, root fragments, osteomyelitis
-- Calcified mucus retention cysts, calcified polyps
-- Ossifying fibroma, fungal ball calcification
-- Benign/malignant tumours
+## Introduction
+Antroliths are a rare occurrence. This rare entity was first described by Bartholin in 1654 and is defined as pathological calcifications consisting of mineral salt depositions around a central nidus in the maxillary sinus [1].
+Most maxillary antroliths are asymptomatic incidental findings on routine radiographic examinations [2]. Hence in the case of small and asymptomatic antroliths, they are generally left alone and periodic check-ups appear to be the primary choice of treatment [3]. Conversely, surgical removal is recommended as the treatment of choice for antroliths causing irritation and sinus destruction [4]. Surgical removal of maxillary antroliths is performed through either endoscopic sinus surgery (ESS), Caldwell-Luc or a combination of both [1,5].
+Antroliths are generally found in the inferior nasal meatus or between the inferior turbinate and the nasal septum [5,6]. The prevalence of antroliths in maxillary sinuses is low, ranging from 0.15% to 3.2% [1]. In this article, we present a rare case of a maxillary antrolith at the floor of the right maxillary sinus in a 67 year old female patient and its management. This work has been reported in line with the SCARE criteria [7].
 
-Management:
-- Small/asymptomatic: periodic surveillance; prophylactic removal NOT necessary
-- Complicated/symptomatic: surgical removal
-  - Endoscopic sinus surgery (ESS)
-  - Caldwell-Luc procedure
-  - Combination of both
-- Supplement with treatment of concurrent sinus infection
-- Prognosis: generally good; no recurrences documented
+## Presentation of case
+The patient, a 67-year-old lady, was referred to us for management of a well-defined, rounded radiopacity within her right maxillary sinus seen on her dental panoramic radiograph (Fig. 1). This was an incidental finding detected by the referring dentist and the patient did not complain of any symptoms. Her medical records revealed that she was diagnosed with left breast cancer in 2019 and underwent wide local excision thereafter. She completed both chemotherapy and radiotherapy before being referred for dental clearance prior to starting antiresorptive Denosumab treatment. Other relevant medical history also includes hypertension and hyperlipidaemia.Fig. 1Dental panoramic radiograph of the patient.A well-defined, rounded radiopacity was visualised within her right maxillary sinus.Fig. 1
+Her extra-oral examination appeared well with no obvious abnormalities. Intra-oral examination revealed the presence of 2 upper molars remaining (#17 and #27) in her maxillary arch as well as partial edentulism in her mandibular arch. Specific to quadrant 1, the upper right molar (#17) had a radiopaque occlusal amalgam restoration. The tooth was responsive to pulp sensitivity test with no other abnormalities detected. Cone beam computed tomography scan (CBCT) of the maxilla was prescribed for further examination of the radiopacity. The scan showed a circumscribed, dense radiopacity measuring 3.1 mm × 3.6 mm at the floor of the right maxillary sinus, approximating the buccal roots of the upper right molar (Fig. 2, Fig. 3). No opacification and no mucoperiosteal thickening of the sinuses were noted.Fig. 2Transverse view of patient’s CBCT.A well-defined radiopacity was visualised within the right maxillary sinus approximating the roots of the upper right molar.Fig. 2Fig. 3Sagittal view of patient’s CBCT.A well-defined radiopacity was visualised within the right maxillary sinus approximating the roots of the upper right molar.Fig. 3
+Patient was informed of the provisional diagnosis of maxillary antrolith given its clinical and radiographic presentations. Treatment options were presented and the patient asked for removal and biopsy as she was worried that it might be related to her history of breast cancer even after reassurances were given that it was unlikely.
+The CBCT scan was reviewed and measurements taken as references for the surgical access (Fig. 4). Caldwell Luc procedure was done under local anaesthesia with no intraoperative complications. A small round buccal window of about 5 mm in diameter was made 20 mm from the cuspal edge of #17. Upon access, the antrum was inspected with the calculi clearly visible. The calculi (Fig. 5) was retrieved and sent for histopathologic evaluation. Closure of the wound was done with 5/0 Prolene. The patient recovered uneventfully.Fig. 4Sagittal view of patient’s CBCT with measurements.Radiopacity measuring 3.1 mm × 3.6 mm. A vertical reference point of 16.9 mm from the cuspal edge of the upper molar was measured with the CBCT and used as a guide for access.Fig. 4Fig. 5Image of excised calculi.Calculi after removal and sent for histopathology analysis.Fig. 5
+The histopathology diagnosis was that of metaplastic bone and calcification. This confirmed our provisional diagnosis of maxillary sinus antrolith.
 
-Implications for dental/implant planning:
-- Antrolith in sinus floor may be discovered on pre-implant CBCT
-- Should be included in differential diagnosis of sinus floor radiopacity
-- Decision: small/asymptomatic → observe; large/symptomatic → removal before sinus lift
-- Histopathological evaluation justified even in asymptomatic cases (to rule out malignancy)
+## Discussion
+A review of literature on Pubmed with particular reference to the etiology, clinical and radiographic features and management was carried out.
+While the etiology of antroliths are not well understood, they are believed to be formed by the precipitation of calcium salts around a central nidus, which can be endogenous, such as tooth or bony fragments, blood, mucus or fungi, or exogenous such as gutta percha [1]. The surrounding inflammation around the central nidus is thought to encourage mineral deposition and thus the formation of antrolith [8]. However in the presence of inflammation, ciliary clearance and the mucus barrier, which would otherwise play a protective role in preventing salt crystal formation, are affected causing a stasis of secretion allowing for calcium salts to be deposited around a nucleus [6].
+Antroliths can be found in patients of all ages and they appear to be found more commonly in women with studies documenting a 55–60% incidence in female patients [3,9]. In our case, the patient was a 67-year-old lady and this was in line with the gender predisposition.
+As maxillary antroliths are usually asymptomatic, most cases are incidental findings on routine radiographic examinations similar to our documented case. Possible symptoms of includes epistaxis and facial pain, chronic sinusitis, nasal obstruction, purulent discharge, foul smelling post nasal drip, otorrhea, anosmia, cacosmia, hyposmia and halitosis [5,8]. These symptoms are often associated with the diagnosis of allergic rhinitis and sinusitis which may warrant further investigations [10].
+Additional investigations such as radiological examination of the sinus by standard Waters as well as CT scan can aid in identifying the type of pathology [11]. CT scans aids in identification of the origin of the antrolith, localization of the antrolith and is able to demonstrate any associated complications [6]. Hence in our present case, the decision was made to supplement our radiographic findings with a CT scan. Their typical appearance on a CT scan is descriptive of a homogenous, high-density periphery with central area of lower density [12]. However, they may take up a variety of radiographic presentations and in our case, the antrolith presented as a circumscribed, dense radiopacity [5]. Nonetheless, CT scans are still considered the preferred modality as its efficacy in identifying antroliths is well documented [3]. If necessary, rigid endoscopes may also aid to confirm the diagnosis [13]. This was not required in our reported case.
+Based on radiographic findings, differential diagnosis includes impacted teeth, root fragments, osteomyelitis, calcified mucus retention cysts, calcified polyps, ossifying fibroma, fungal ball calcification and benign or malignant tumours [8,14]. Rare examples of benign tumours such as nasal glioma, septal dermoid and enchondroma may also resemble an antrolith [14]. Thus, clinical correlation is critical and it had also been suggested that removal of the mass for histological evaluation to establish the exact nature of the lesion, even in asymptomatic cases, may be justified [15].
+In otherwise small and asymptomatic antroliths, they are generally left alone and periodic check-ups appear to be the primary choice of treatment [3]. Surgical removal is considered the treatment of choice for antroliths with complications [16]. These complications, due to irritation and destruction as a result of the antrolith, includes facial tetanus, septal perforation, destruction of medial wall of maxillary sinus with recurrent sinusitis, palatal perforation, oral fistula and rarely osteomyelitis and epidural abscess [8]. In surgical removal, maxillary rhinoliths are removed under local or general anaesthesia through either endoscopic sinus surgery (ESS), Caldwell-Luc or a combination [1,5]. A Caldwell-Luc procedure under local anaesthesia was carried out in our case as our patient was cooperative and it provided sufficient access and visibility for excision of the calculi. In complex cases where septal or antral perforation has occurred, more extensive surgery may be necessary, with consideration for reconstruction of the sinonasal anatomy in severe cases [6,14]. Studies also advocate that treatment should be supplemented with concomitant treatment of the sinus infection [1]. The prognosis is generally good as surgical outcomes are favourable and recurrences have not been documented [17].
+
+## Conclusion
+In conclusion, antroliths are a rare occurrence. With regular long term follow ups, prophylactic removal may not be necessary. The pros and cons of each treatment option must be explained to the patient and the ultimate decision lies with the patient with informed consent taken.
+
+## Declaration of Competing Interest
+The authors report no declarations of interest.
+
+## Sources of funding
+This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors.
+
+## Ethical approval
+Ethical approval is exempted as this is a case report.
+
+## Consent
+Written informed consent was obtained from the patient for publication of this case report and accompanying images.
+
+## Authors contribution
+Tan Yong Leng Thurston: Contributed to the study design, acquisition of data through literature search, data analysis and interpretation, drafting of the article.
+Zhang Yang: Contributed to the study design, data analysis and interpretation, drafting of the article.
+Bertrand Chew Shen Hui: Contributed to the study concept, data collection – carried out procedure, providing critical revision to the article, approved the submission of manuscript.
+
+## Registration of research studies
+Not Applicable.
+
+## Guarantor
+Bertrand Chew Shen Hui.
+
+## Provenance and peer review
+Not commissioned, externally peer-reviewed.
+
+## CRediT authorship contribution statement
+Tan Yong Leng Thurston: Methodology, Writing - original draft, Visualization. Yang Zhang: Methodology, Writing - original draft, Visualization. Bertrand Chew Shen Hui: Conceptualization, Investigation, Writing - review & editing, Supervision.
+
+## Acknowledgements
+None.
