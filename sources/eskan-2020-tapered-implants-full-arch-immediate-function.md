@@ -23,7 +23,7 @@ Multicenter retrospective (42 patients, 43 fixed full-arch prostheses, 171 Strau
 
 Overall implant survival 97.7% (3 maxilla + 1 mandible failures); mean interproximal MBL at 24 months 0.15 mm (0.16 mm maxilla / 0.14 mm mandible); no significant difference in MBL between tilted and axial implants; bone loss between 12–24 months averaged 0.09 mm.
 
-The apically tapered design with aggressive threading enables primary stability in soft bone and fresh sockets, making immediate loading predictable; NDI fractures (0/37) were absent at 55 months with Ti-Zr alloy; bruxer night guards critical for provisional screw loosening prevention.
+The apically tapered design with aggressive threading enables primary stability in soft bone and fresh sockets, making immediate loading predictable; NDI fractures (0/37) were absent at 55 months with Ti-Zr alloy; the authors re-emphasized night guards after provisional screw loosening in bruxers.
 
 ## 세줄요약
 
@@ -31,7 +31,7 @@ The apically tapered design with aggressive threading enables primary stability 
 
 전체 생존율 97.7%; 2년 평균 근원심 MBL 0.15 mm(상악 0.16 / 하악 0.14); 경사 vs 축방향 임플란트 MBL 차이 없음; 12–24개월 구간 골소실 0.09 mm로 안정.
 
-테이퍼드 디자인은 연조골·발치와에서 초기 안정성 확보 → 즉시 부하 예측성 향상; Ti-Zr NDI는 55개월 추적에서 파절 0건; 브럭시즘 환자 야간 마우스가드 준수가 임시 보철 나사 풀림 예방에 결정적.
+테이퍼드 디자인은 연조골·발치와에서 초기 안정성 확보 → 즉시 부하 예측성 향상; Ti-Zr NDI는 55개월 추적에서 파절 0건; 브럭시즘 환자의 임시 보철 나사 풀림 후 저자는 야간 마우스가드 사용을 재강조함.
 
 ## 1. Document Information
 
@@ -45,7 +45,7 @@ The apically tapered design with aggressive threading enables primary stability 
 - Validates BLT tapered implants for full-arch immediate loading up to 4.5 years with excellent MBL
 - NDI (3.3 mm Ti-Zr) in posterior positions: 0 fractures at 55 months — confirms fatigue safety
 - Occlusal precautions described: tilted implants ≤30°, flat fossa/shallow occlusal anatomy, canine-protected occlusion, night guard for all patients
-- Provisional fracture rate ~15% concentrated in unidentified bruxers not wearing night guards
+- Provisional fracture rate ~15% all in patients identified as bruxers (guard compliance not measured)
 
 ## 3. Methodology
 
@@ -68,7 +68,7 @@ The apically tapered design with aggressive threading enables primary stability 
 | Mandible MBL 24m | 0.14 mm |
 | Tilted vs axial MBL | No significant difference |
 | NDI fractures (55m) | 0/37 |
-| Provisional prosthesis fracture | ~15% (all in unidentified bruxers not using night guard) |
+| Provisional prosthesis fracture | ~15% (all in identified bruxers) |
 | Definitive prosthesis fracture | 0% |
 
 ## 5. Limitations
