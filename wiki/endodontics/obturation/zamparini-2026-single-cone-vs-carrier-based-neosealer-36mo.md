@@ -25,7 +25,7 @@ relations:
 
 Retrospective cohort (53 root canal treatments, 48 patients, Bologna postgraduate operators) directly comparing cold single-cone vs warm carrier-based (Thermafil) obturation, both using the premixed calcium-silicate sealer NeoSealer Flo, at 36 months.
 
-Healing was equivalent (single-cone 93% vs carrier-based 87.5%, absolute difference 5.6%, 95% CI −10.5 to 21.7, NS); carrier-based produced significantly more apical extrusion (75% vs 48.2%, mean 1.49 mm), driven by the technique and preoperative PAI >3, but extrusion did not affect healing.
+Healing did not differ significantly (single-cone 93% vs carrier-based 87.5%, absolute difference 5.6%, 95% CI −10.5 to 21.7, NS); carrier-based produced significantly more apical extrusion (75% vs 48.2%, mean 1.49 mm), driven by the technique and preoperative PAI >3, but extrusion did not affect healing.
 
 Both techniques are clinically acceptable with NeoSealer Flo, and first clinical data for this sealer in carrier-based workflows; retrospective design, small n, and operator-preference allocation limit inference strength.
 
@@ -33,20 +33,20 @@ Both techniques are clinically acceptable with NeoSealer Flo, and first clinical
 
 후향 코호트(볼로냐 대학원생 술자, 53건, 48명) — NeoSealer Flo 프리믹스 칼슘실리케이트 실러를 cold single-cone vs warm carrier-based(Thermafil) 두 술식으로 적용, 36개월 비교.
 
-치유율 동등(단일콘 93% vs carrier-based 87.5%, 차이 5.6%, 95% CI −10.5~21.7, 무의차); carrier-based에서 근단 압출 유의하게 많음(75% vs 48.2%); 압출은 치유에 영향 없음.
+치유율 유의차 없음(단일콘 93% vs carrier-based 87.5%, 차이 5.6%, 95% CI −10.5~21.7, 무의차); carrier-based에서 근단 압출 유의하게 많음(75% vs 48.2%); 압출은 치유에 영향 없음.
 
 NeoSealer Flo는 두 술식 모두에서 임상적으로 허용 가능하며 NeoSealer Flo의 첫 carrier-based 임상 데이터; 후향적 설계·소표본·술자 선호 배정이 한계.
 
 ## Summary
 
-The Bologna group (Prati/Zamparini/Spinelli) extends its single-cone Ceraseal work to a different premixed calcium-silicate sealer, **NeoSealer Flo**, and directly compares the **cold single-cone** technique against a **warm carrier-based (Thermafil)** technique at **36 months** — the first clinical data on NeoSealer Flo in a carrier-based workflow. The clinical headline is **technique-independence of healing**: 93% (single-cone) vs 88% (carrier-based), not significantly different, in line with the 85–91% benchmarks for premixed bioceramic single-cone fills.
+The Bologna group (Prati/Zamparini/Spinelli) extends its single-cone Ceraseal work to a different premixed calcium-silicate sealer, **NeoSealer Flo**, and directly compares the **cold single-cone** technique against a **warm carrier-based (Thermafil)** technique at **36 months** — the first clinical data on NeoSealer Flo in a carrier-based workflow. The clinical headline is **no detectable healing difference by technique**: 93% (single-cone) vs 88% (carrier-based), not significantly different, in line with the 85–91% benchmarks for premixed bioceramic single-cone fills.
 
 The discriminating finding is **apical extrusion**: carrier-based extruded sealer in 75% of teeth vs 48.2% for single-cone, with significantly larger extrusion in carrier-based fills **and** in teeth with preoperative periapical lesions (PAI ≥3). Crucially, extrusion did **not** translate into worse healing — extruded calcium-silicate sealer was mostly radiographically stable and clinically silent, consistent with its bioactive, low-inflammatory behavior. Practical takeaway: both techniques are clinically acceptable with NeoSealer Flo; the warm carrier-based route buys denser fill at the cost of more (apparently benign) extrusion, and pre-existing apical lesions are the main extrusion driver regardless of technique.
 
 ## Key Contributions
 
 - First clinical evaluation of **NeoSealer Flo with a carrier-based technique** (manufacturer indicates warm + cold single-cone only).
-- **Same-sealer** head-to-head: healing equivalent, extrusion frequency/extent differs by technique.
+- **Same-sealer** head-to-head: no significant healing difference, extrusion frequency/extent differs by technique.
 - Longest NeoSealer Flo cohort (36 mo) with a **digital extrusion-measurement** methodology; postgraduate operators → no intraoperative complications (rapid-learning-curve techniques validated for teaching settings).
 
 ## Methodology
