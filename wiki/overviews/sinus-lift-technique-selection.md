@@ -398,7 +398,7 @@ Molnar 2022는 골개(bone lid) 계열을 콜라겐 막과 무작위로 직접 �
 ## Additional Spokes (2026-05-26 추가)
 
 **Lateral (DPBB·장기 데이터 + recent narrative)**:
-- [[sinus-lift/lateral/mordenfeld-2010-msfa-dpbb-biopsies-11year]] — 11y human biopsy, DPBB 17.3% 잔존 + 골 86.7%
+- [[sinus-lift/lateral/mordenfeld-2010-msfa-dpbb-biopsies-11year]] — 11y human biopsy, DPBB 17.3% 잔존, 층판골 44.7%, 골수강 38%; DPBB–골 접촉 61.5%
 - [[sinus-lift/lateral/mordenfeld-2014-msfa-dpbb-autogenous-implants-10year]] — 10y DPBB + 자가골 임플란트 cohort
 - [[sinus-lift/lateral/sartori-2003-msfa-bio-oss-10year-case-report]] — Bio-Oss 10y case report (역사적)
 - [[sinus-lift/lateral/scaini-2025-lateral-sinus-floor-elevation-ridge-augmentation]] — Recent narrative (전신상태·디지털·피에조)
