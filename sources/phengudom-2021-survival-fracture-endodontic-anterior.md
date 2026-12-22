@@ -42,7 +42,7 @@ For anterior teeth without these risk factors, direct resin composite restoratio
 
 - First clinical study directly comparing survival rates of anterior endodontically treated teeth restored with direct resin composite versus full-coverage crowns, with separate analysis for anterior teeth.
 - Identified four significant predisposing factors for unrestorable fracture in resin composite-restored anterior teeth: remaining cervical tooth structure <3 walls, root dentin thickness-to-canal width ratio <1:1:1, loss of posterior teeth support, and parafunctional habits.
-- Demonstrated that resin composite restorations can achieve survival rates comparable to crowns (94.3% vs 99.1%) when none of the identified risk factors are present.
+- Showed that resin composite teeth lacking a given risk factor did not differ significantly from crowns (99.1%) when each factor was tested singly (Table 3): 3-4 walls 95.8%, two-sided posterior support 96.4%, dentin ratio ≥1:1:1 94.8%, no parafunction 94.3% (P=0.05). Teeth free of all four factors were not analyzed as a group.
 - Showed that maxillary anterior teeth with palatal cervical tooth structure have survival rates (95.8%) similar to those with complete cervical structure (94.5%), while those without palatal wall had significantly lower survival (78.6%).
 - Provided clinical guidelines for restoration selection based on identified risk factors rather than restoration type alone.
 - Demonstrated 5-year cumulative survival of resin composite restorations still exceeded 80%, even in a cohort with mixed risk profiles.
