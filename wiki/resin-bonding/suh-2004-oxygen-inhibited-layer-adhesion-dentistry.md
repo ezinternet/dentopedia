@@ -22,10 +22,6 @@ tags:
   - dual-cure
   - self-cure
   - compatibility
-relations:
-  - target: resin-bonding/patangia-2025-effect-oxygen-inhibited-layer-dental
-    type: preceded_by
-    note: "Patangia 2025 SR cites OIL bonding mechanism literature this paper contributed"
 ---
 
 ## Three-line Summary
