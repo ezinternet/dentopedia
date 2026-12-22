@@ -11,13 +11,6 @@ source_collection: pubmed-abstract
 full_text: false
 pmid: "33545253"
 tags: [radiotherapy, taste-dysfunction, dysgeusia, head-neck-cancer, dose-constraint, proton-therapy, quality-of-life, systematic-review]
-relations:
-  - target: oral-medicine/salivary-chemosensory/morelli-2023-radiation-dose-taste-alteration-hnscc
-    type: related
-  - target: oral-medicine/salivary-chemosensory/kodama-2020-zinc-deficiency-guidelines-taste-disorders
-    type: related
-  - target: oral-medicine/salivary-chemosensory/tsuchiya-2023-covid-19-oral-sequelae-gustatory-saliva
-    type: related
 ---
 
 ## Three-line Summary
