@@ -26,9 +26,9 @@ relations:
     target: early-implant-failure-risk-prevention-overview
   - type: reinforces
     target: implant-failure-mechanism-xray-differential-overview
-  - type: counterpoint
+  - type: contradicts
     target: trisi-2011-high-low-implant-torque-histology-sheep
-  - type: counterpoint
+  - type: contradicts
     target: khayat-2011-clinical-outcome-dental-implants-high
 ---
 
