@@ -35,7 +35,7 @@ Evidence quality is low to moderate; the canine is the single highest-risk tooth
 
 전체 회전 정확도 평균 약 65%(범위 36–85%); 대구치 74–85% 가장 높고, 소구치 54–83%, 절치 35.1–90%, 견치 36–58%(잔여 오차 약 4.5°) 최저; 부착물·IPR 효과는 연구 간 불일치.
 
-근거 수준 낮음–보통; 견치가 회전 과교정 실패의 최고위험 치아; staging 간격 1.5° 미만으로 줄이면 정확도 향상 가능성.
+근거 수준 낮음–보통; 견치가 회전 저교정(undercorrection)의 최고위험 치아; staging 간격 1.5° 미만으로 줄이면 정확도 향상 가능성.
 
 ## Summary
 
@@ -43,12 +43,12 @@ This systematic review evaluated the rotational accuracy of clear aligner therap
 
 Accuracy varies markedly by tooth type. Canines demonstrate the worst performance (~36–58%), with maxillary canines particularly challenging (~50%) and a typical residual error of ~4.5°. Molars are most reliable (74–85%), with first molars outperforming second molars. Premolars show intermediate accuracy (54–83%), and incisors show the widest range (35.1–90%), with maxillary central incisors being more predictable than laterals.
 
-Attachments were used in 11 of 12 studies, yet controlled comparisons did not confirm consistent superiority of optimized over conventional designs for rotational movements. IPR showed a trend toward improvement (43% accuracy with IPR in the one study isolating it), but the effect was not statistically significant. Most studies used 2°/aligner staging; the literature suggests reducing this to <1.5° may improve accuracy.
+Attachments were used in 11 of 12 studies, yet their benefit for rotation was inconsistent. Castroflorio 2023 and Kravitz 2008 included no-attachment control groups; Castroflorio found an advantage for optimized attachments, but results across studies are inconsistent. IPR showed a trend toward improvement (43% accuracy with IPR in the one study isolating it), but the effect was not statistically significant. Most studies used 2°/aligner staging; the literature suggests reducing this to <1.5° may improve accuracy.
 
 ## Key Contributions
 
 - **Tooth-type accuracy hierarchy**: Canines < Incisors(variable) < Premolars < Molars — a clinically actionable ranking.
-- **65% accuracy benchmark**: The first SR to report a consolidated average across all studies and tooth types, useful for patient counseling about expected undercorrection.
+- **65% accuracy benchmark**: A consolidated average across all studies and tooth types, useful for patient counseling about expected undercorrection.
 - **Attachment controversy reframed**: Most clinical practice assumes optimized attachments enhance rotation — this SR finds the evidence is insufficient to confirm this claim.
 - **Staging implication**: Reducing rotation increment per aligner below 1.5° is an underexplored optimization target.
 
@@ -71,15 +71,15 @@ Attachments were used in 11 of 12 studies, yet controlled comparisons did not co
 | Premolars | 54–83% | ~2.2–4.6° |
 | Incisors (central) | up to 90% | — |
 | Incisors (lateral) | 35.1–75% | — |
-| Canines | 36–58% | ~4.5° |
+| Canines | 36–58% | ~4.5° (maxillary), ~2.5° (mandibular) |
 
 Overall: 36–85%, mean ~65%
 
-**Attachments**: used in 11/12 studies; effectiveness "inconsistent"; no controlled comparison confirms benefit for rotation
+**Attachments**: used in 11/12 studies; effectiveness "inconsistent"; two studies had no-attachment control groups (Castroflorio 2023, Kravitz 2008), with inconsistent results
 
 **IPR**: Kravitz study — 43% accuracy with IPR vs lower without (not statistically significant)
 
-**Staging**: predominantly 2°/aligner, 14-day wear; literature suggests <1.5°/aligner may improve accuracy
+**Staging**: predominantly 2°/aligner, 7–14-day wear; literature suggests <1.5°/aligner may improve accuracy
 
 ## Related Papers
 
