@@ -133,7 +133,7 @@ Audit-and-feedback (A&F) interventions reduce inappropriate prescribing by 70% (
 | **방사선 두경부** (Osteoradionecrosis 예방) | 발치 전 prophylaxis | 합의수준 |
 | **단순 발치 (intact dentition)** | **권고 안 함** | 근거강함 — Lodi 2021 Cochrane |
 | **매복 third molar 외과적 발치** | 선택적 (case-by-case) | 합의수준 — De Angelis 2025 |
-| **임플란트 식립** | 단일 술전 Amoxicillin 2g | 합의수준 — Torof 2023 SR-MA |
+| **임플란트 식립** | 단일 술전 Amoxicillin 2g | 합의수준 — Salgado-Peralvo 2022 SEI, Esposito 2026 Cochrane (Torof 2023은 일상적 투여에 반대) |
 | **치근단치주염 (전신 증상 없음)** | **권고 안 함** | 근거강함 — Mendez-Millan 2024 |
 | **치근단농양 + 전신 증상** | 적응 | 합의수준 |
 
@@ -223,7 +223,7 @@ Audit-and-feedback (A&F) interventions reduce inappropriate prescribing by 70% (
 [확인] De Angelis 2025 SR — 단순 발치에는 효과 미미. **매복·외과적 발치**에 한정 적응. 일관된 prophylaxis 권고는 없음 (수술 침습도·환자 risk factor 통합 판단).
 
 ### 4-3. 임플란트
-[확인] Torof 2023 SR-MA — preoperative **단일 Amoxicillin 2g**가 술후 감염 예방의 표준 권고. 다회 dose·연장 코스는 추가 효과 없음. Esposito 2026 Cochrane pub5 (RCT 15편, 2,874명) — 술전 단일 2g이 임플란트 실패 RR 0.34 (NNT 19, moderate 확실성)로 감소, 단일 = 다회 (low 확실성); 이중맹검 한정 Momand 2024 (RR 0.66, 비유의)와 방향이 갈리므로 예방 효과의 크기는 포함 기준에 민감. Salgado-Peralvo 2022 SEI 합의 — 통상 식립 Amoxicillin 2–3 g 술전 1시간 (GRADE A), 술후·연장 투여 불필요, 단순 증례에서 비처방도 허용 (GRADE B); 보철 단계는 불필요 (GRADE D). Mohammadpour 2025 스코핑 리뷰: 복잡/골이식 임플란트는 perioperative ≤24h 허용; 이후 연장은 불필요.
+[확인] Torof 2023 SR-MA (RCT 12편, 약제·시기 무관) — 임플란트 실패 RR 0.31 (NNT 32)로 감소, 술후 합병증은 차이 없음 (RR 1.01). 저자 결론은 **일상적 예방 투여를 정당화하기 부족**하고 2 g 용량도 근거 불충분. 술후 7일 연장의 무익은 포함 시험 1편 (Durand 2021)의 결과. Esposito 2026 Cochrane pub5 (RCT 15편, 2,874명) — 술전 단일 2g이 임플란트 실패 RR 0.34 (NNT 19, moderate 확실성)로 감소, 단일 = 다회 (low 확실성); 이중맹검 한정 Momand 2024 (RR 0.66, 비유의)와 방향이 갈리므로 예방 효과의 크기는 포함 기준에 민감. Salgado-Peralvo 2022 SEI 합의 — 통상 식립 Amoxicillin 2–3 g 술전 1시간 (GRADE A), 술후·연장 투여 불필요, 단순 증례에서 비처방도 허용 (GRADE B); 보철 단계는 불필요 (GRADE D). Mohammadpour 2025 스코핑 리뷰: 복잡/골이식 임플란트는 perioperative ≤24h 허용; 이후 연장은 불필요.
 
 ### 4-4. 치근단치주염 (Apical Periodontitis, AP)
 [확인] Mendez-Millan 2024 SR-MA — 치과의사의 AP 항생제 처방 과잉처방률 정량. 비적응 케이스에 광범위 항생제 흔함. **근관치료가 1차** (ESE/AAE 입장). 전신 증상 없는 AP에 항생제는 부적절.
@@ -347,7 +347,7 @@ GRADE 확실성: 항생제의 감염 예방 효과는 **낮음**, 임플란트 �
 | 소아 CHD에서 AP의 IE 예방 직접 근거 불충분 | 매우 낮음 (GRADE, 3편 case-control) | Loper 2025 |
 | 단순 발치 prophylaxis 무효 | 강함 (Cochrane SR) | Lodi 2021 |
 | 매복 third molar는 case-by-case | 중간 (SR) | De Angelis 2025 |
-| 임플란트 단일 Amoxicillin 2g 술전 | 중간 (SR-MA) | Torof 2023 |
+| 임플란트 단일 Amoxicillin 2g 술전 | 중간 (SR-MA) | Esposito 2026 Cochrane |
 | 구강외과 perioperative ≤24h 충분 | 중간 (scoping SR) | Mohammadpour 2025 |
 | AP 항생제 과잉처방 | 강함 (SR-MA) | Mendez-Millan 2024 |
 | 치주 SRP 보조 전신 항생제 CAL 개선 | 약함 (umbrella review) | Botelho 2025 |
