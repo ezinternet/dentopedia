@@ -55,7 +55,7 @@ OPC는 점막염의 위험 지표이나 주위염·골 소실에 대한 인과�
 - Databases CENTRAL, MEDLINE, EMBASE, ClinicalTrials.gov up to 8 July 2025; PRISMA + Cochrane; duplicate screening/extraction.
 - Proximal contact assessed with **dental floss** (closed/"tight" = resistance felt; open = no resistance).
 - Risk of bias: Cochrane **ROBINS-I V2** (7 domains). Certainty: **GRADE**. Statistical unit = implant. RevMan 5.3, random-effects; MD for continuous, RR for dichotomous; leave-one-out sensitivity. Publication bias not formally assessed (<10 studies).
-- 276 retrieved → 5 included: Alhakeem (Iran, retrospective cohort), Byun (Korea, cross-sectional), French (Canada, cross-sectional, n=5054 implants — largest), Ko (Taiwan, case-control), Latimer (USA, cross-sectional). Follow-up 24–84 months.
+- 276 retrieved → 5 included: Alhakeem (Iran, retrospective cohort), Byun (Korea, cross-sectional), French (Canada, cross-sectional, 4,325 implants analysed — largest), Ko (Taiwan, case-control), Latimer (USA, cross-sectional). Follow-up 24–84 months.
 
 ## 4. Key Results and Benchmarks
 
