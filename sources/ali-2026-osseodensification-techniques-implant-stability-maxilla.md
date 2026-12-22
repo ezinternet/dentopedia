@@ -23,7 +23,7 @@ Split-mouth RCT (n=7 patients, 14 sites, maxillary anterior esthetic zone, Alexa
 
 Densah bur yielded significantly higher primary ISQ (70.1 vs 49.0, p<0.001), better early wound healing, and greater labial plate thickness at 6 months (1.68 vs 0.98 mm, p=0.002); two MM complications occurred (1 labial plate fracture leading to implant failure, 1 palatal crack); bone density and crestal width were equivalent at 6 months.
 
-Densah bur OD exceeds the ISQ ≥70 threshold in the anterior esthetic zone and preserves the labial plate better, but the very small sample (n=7, 14 sites) and retrospective trial registration make this exploratory — larger multicenter RCTs are required before firm protocol preference.
+Mean ISQ with the Densah bur was 70.14 ± 14.99 (some sites were below 70) and preserves the labial plate better, but the very small sample (n=7, 14 sites) and retrospective trial registration make this exploratory — larger multicenter RCTs are required before firm protocol preference.
 
 ## 세줄요약
 
@@ -31,7 +31,7 @@ Densah bur OD exceeds the ISQ ≥70 threshold in the anterior esthetic zone and 
 
 Densah bur가 1차 ISQ(70.1 vs 49.0, p<0.001), 조기 창상치유, 6개월 순측 골판 두께(1.68 vs 0.98mm, p=0.002)에서 유의 우수; MM은 순측 골판 파절(→임플란트 실패 1례)·구개측 균열(1례) 발생; 골밀도·치조정 폭경은 6개월에 동등.
 
-Densah bur OD가 전치부 심미 구역에서 ISQ ≥70 기준 달성 및 순측 골판 보존에서 우수하나, 초소형 표본(7명, 14부위)·후향 임상시험 등록으로 탐색적 연구에 불과 — 확정 프로토콜 권고까지 대규모 다기관 RCT 필요.
+Densah bur OD는 평균 ISQ 70.14 ± 14.99(일부 부위는 70 미만)였고 순측 골판 보존에서 우수하나, 초소형 표본(7명, 14부위)·후향 임상시험 등록으로 탐색적 연구에 불과 — 확정 프로토콜 권고까지 대규모 다기관 RCT 필요.
 
 ## 1. Document Information
 
@@ -48,7 +48,7 @@ Densah bur OD가 전치부 심미 구역에서 ISQ ≥70 기준 달성 및 순�
 ## 2. Key Contributions
 
 1. First split-mouth RCT directly comparing rotary Densah bur OD vs pulse-based Magnetic Mallet OD in the maxillary anterior esthetic zone
-2. Demonstrates Densah bur superiority in primary ISQ (>70 threshold achieved) and labial plate preservation
+2. Demonstrates Densah bur superiority in primary ISQ (mean 70.14 ± 14.99) and labial plate preservation
 3. Reports two Magnetic Mallet complications (1 labial plate fracture → implant failure; 1 palatal crack) pointing to steep learning curve and thin-plate risk
 4. Both OD techniques showed equivalent peri-implant bone density and crestal width outcomes at 6 months
 5. LMM analysis with clustering adjustment validates the split-mouth design rigorously
@@ -81,7 +81,8 @@ Densah bur OD가 전치부 심미 구역에서 ISQ ≥70 기준 달성 및 순�
 | Labial plate 6 mo (mm) | 1.68 ± 0.54 | 0.98 ± 0.32 | 0.002 |
 | EWH day 14 | 9.14 ± 1.46 | 6.83 ± 2.23 | 0.009 |
 
-- DB exceeded 70 ISQ threshold at both time points (both primary and secondary)
+- DB mean ISQ was above 70 at both time points; the SD (14.99) means not every site reached 70
+- Crestal width was narrower in the DB group immediately after placement (5.42 vs 5.95 mm, p=0.034), with no significant group effect in the mixed model (p=0.064). Both MM complications occurred in early cases, which the authors attribute to the learning curve.
 - MM showed significant ISQ improvement over time (p=0.024), suggesting adequate late osseointegration
 - Both groups: significant bone density reduction at 6 months (remodeling woven→lamellar)
 - MM group crestal width reduced significantly at 6 months (p=0.040); DB stable
