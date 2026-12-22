@@ -8,21 +8,23 @@ source_collection: "pubmed-text"
 text_path: /Users/oracleneo/llm-wiki/papers/bueno-2020-fracture-incidence-waveone-gold-files.txt
 text_filename: bueno-2020-fracture-incidence-waveone-gold-files.txt
 pmid: "32573799"
-full_text: true
+full_text: false
 ---
 
 ## Why Ingested
 Prospective clinical study evaluating fracture incidence of WaveOne Gold reciprocating single-file system in molar root canals — fills a gap in clinical fracture data for heat-treated NiTi instruments. Reinforces [[endodontics/shaping/almohareb-2023-cyclic-fatigue-niti-autoclave]] on cyclic fatigue resistance of heat-treated NiTi.
 
+abstract-only — full text not retrieved
+
 ## Three-line Summary
 Prospective clinical study by 3 calibrated specialists treating 750 maxillary and mandibular molars (2691 root canals) with WaveOne Gold single-file reciprocating system over 12 months.
-Fracture incidence data reported for 1104 WaveOne Gold instruments used (38 small, 750 primary, 228 medium, 88 large) in canals with curvature <45°.
-WaveOne Gold heat-treated reciprocating system shows low fracture incidence in experienced hands for single-session molar treatments with moderate curvature.
+No fracture occurred in any of the 1104 WaveOne Gold instruments (38 small, 750 primary, 228 medium, 88 large), each used in a single clinical case, in canals with curvature <45°.
+WaveOne Gold heat-treated reciprocating system had zero observed fractures when used once, by experienced specialists, per manufacturer instructions; this does not cover reuse or severe curvature.
 
 ## 세줄요약
 3명의 숙련된 전문의가 750개의 상하악 대구치(2691개 근관)를 WaveOne Gold 단일파일 시스템으로 12개월간 전향적으로 치료함.
-1104개의 WaveOne Gold 기구(스몰 38, 프라이머리 750, 미디엄 228, 라지 88) 사용 시 45° 미만 만곡에서 파절 발생률 보고됨.
-숙련된 술자의 단일세션 대구치 치료에서 열처리된 왕복운동 시스템의 낮은 파절 발생률을 시사함.
+1104개의 WaveOne Gold 기구(스몰 38, 프라이머리 750, 미디엄 228, 라지 88) 를 각각 1회만 사용했을 때 45° 미만 만곡에서 파절 0건.
+숙련된 술자의 단일세션 대구치 치료에서 제조사 지침대로 1회 사용한 조건의 결과이며, 재사용이나 심한 만곡에는 적용할 수 없음.
 
 ## 1. Document Information
 - **Journal**: International Endodontic Journal 2020
@@ -52,6 +54,7 @@ WaveOne Gold heat-treated reciprocating system shows low fracture incidence in e
 | Medium | 228 |
 | Large | 88 |
 | **Total** | **1104** |
+| **Fractured** | **0** |
 
 - Teeth: 750 molars (maxillary and mandibular)
 - Canals: 2691
