@@ -7,23 +7,24 @@ category: immediate-implant
 pdf_path: /Users/oracleneo/llm-wiki/papers/araujo-2019-socket-healing-immediate-implant-review.pdf
 pdf_filename: araujo-2019-socket-healing-immediate-implant-review.pdf
 source_collection: external
+full_text: false
 ---
 
 ## Three-line Summary
 
-Narrative review (Periodontology 2000, 2019) synthesizing Latin-American clinical and animal evidence on socket healing with vs without immediate implant placement, using the Araújo–Lindhe dog model as the biological anchor.
+Narrative review (Periodontology 2000, 2019) of Latin-American clinical and animal studies on socket healing with and without immediate implant placement (IIP), searched in MEDLINE, Scopus, SciELO, Lilacs and Embase; **abstract-only page (the held PDF contains the abstract and reference list, not the body text)**.
 
-Immediate implant survival >95% in Latin-American case series; animal models confirm 1.5–2 mm vertical buccal bone loss by 12 weeks regardless of implant presence; DBBM gap grafting reduces but does not abolish horizontal collapse; adding CTG improves mid-facial mucosal stability.
+Immediate implants gave predictable osseointegration and high survival, but failed to prevent bone modeling and dimensional reduction of the alveolar ridge; the abstract reports no pooled or numeric effect sizes.
 
-Immediate implant placement does not prevent ridge resorption; hard- and soft-tissue grafting are required to partially compensate — the clinical translation of the foundational Araújo dog studies, limited to Latin-American literature and without quantitative pooling.
+Hard- and soft-tissue grafting at immediate placement may help compensate for ridge reduction, and regenerative procedures right after extraction may decrease it — so IIP alone should not be relied on to preserve the ridge.
 
 ## 세줄요약
 
-서술적 고찰(Periodontology 2000, 2019) — 라틴아메리카 임상·동물 연구를 Araújo–Lindhe 개 모델에 기반해 즉시식립 유무에 따른 발치와 치유를 종합.
+서사적 문헌고찰 (Periodontology 2000, 2019): 즉시식립 (Immediate Implant Placement, IIP) 유무에 따른 발치와 치유를 다룬 라틴아메리카 임상·동물 연구를 5개 데이터베이스에서 검색해 정리 — **초록 기반 페이지(보유 PDF에는 초록과 참고문헌만 있고 본문이 없음)**.
 
-즉시식립 생존율 >95%; 동물 모델에서 12주까지 순측골 1.5–2 mm 수직 소실(임플란트 유무 무관); DBBM gap 이식 시 수평 허탈 감소(완전 예방 불가); CTG 추가 시 중안면 점막 안정성 향상.
+즉시식립은 예측 가능한 골유착과 높은 생존율을 보였으나 치조제의 골 모델링과 크기 감소는 막지 못했다. 초록에는 구체적 효과 수치가 없다.
 
-즉시식립은 치조제 흡수를 예방하지 못함 — 경·연조직 이식이 필수; 라틴아메리카 문헌에 한정되고 정량 통합 없는 한계.
+식립과 동시에 하는 경·연조직 이식은 치조제 감소를 보완하는 데 도움이 될 수 있고, 발치 직후 재생술식은 감소량을 줄일 수 있다 — 즉시식립만으로 치조제 보존을 기대해서는 안 된다.
 
 ## 1. Document Information
 - **Journal**: Periodontology 2000, Vol. 79, Issue 1, pp. 168–177
@@ -33,29 +34,25 @@ Immediate implant placement does not prevent ridge resorption; hard- and soft-ti
 - **Corresponding author institution**: State University of Maringá (UEM), Maringá-PR, Brazil
 
 ## 2. Key Contributions
-- Synthesises clinical and experimental (canine/animal) socket-healing evidence produced by Latin-American researchers, anchored by the Araújo–Lindhe dog model line.
-- Reaffirms that **immediate implant placement does NOT prevent post-extraction ridge resorption** — the buccal bundle bone resorbs regardless of implant presence.
-- Argues that biologic ridge modelling/remodelling is independent of implant placement and is driven by the loss of the bundle bone–periodontal ligament unit after extraction.
-- Reviews adjunctive measures (connective tissue graft, buccal gap grafting with xenograft, soft-tissue seal) shown to mitigate buccal contour collapse at immediate sites.
+- IIP gave predictable osseointegration and survival but did not prevent ridge reduction.
+- Grafting at placement may compensate for that reduction.
+
+**Correction (2026-12-22):** earlier versions listed a survival figure, a vertical bone-loss range, a percentage reduction with xenograft gap fill and multi-year CTG results. None of these appear in the held file, so they were removed; restore them only after checking the full text.
 
 ## 3. Methodology and Architecture
-- Literature search across MEDLINE (PubMed), Scopus, Scielo, Lilacs, and Embase.
-- **Inclusion criteria**: (i) clinical and/or histological data on socket healing with or without immediate implant; (ii) approval by a Latin-American ethics committee; (iii) at least one Latin-American author or institution.
-- Study designs included: case reports, case series, prospective and retrospective clinical studies, animal (dog) histology studies.
-- Narrative synthesis without quantitative meta-analysis.
+- Electronic search of MEDLINE (PubMed), Scopus, SciELO, Lilacs and Embase.
+- Inclusion: clinical and/or histological data on socket healing with or without immediate implant; approval by a Latin-American ethics committee or comparable; at least one author from, or study conducted in, a Latin-American institution.
+- Clinical and experimental (animal) studies; no meta-analysis reported in the abstract.
 
 ## 4. Key Results and Benchmarks
-- Immediate implant survival in Latin-American case series: consistently >95% at 1–3 years.
-- Animal model (dog premolar/molar): buccal bone wall resorbs 1.5–2 mm vertically by 12 weeks whether or not an implant is placed.
-- Buccal bundle bone is the dominant determinant of vertical buccal ridge loss.
-- Grafting the implant–socket gap with deproteinized bovine bone mineral (DBBM) reduces but does not abolish horizontal buccal collapse.
-- Adding a connective tissue graft (CTG) at the time of immediate implant placement improves mid-facial mucosal level and ridge contour stability.
+- Immediate implant installation: predictable osseointegration and high survival rates (no figure given in the abstract).
+- It failed to prevent bone modeling and dimensional reduction of the alveolar ridge.
+- Hard- and soft-tissue grafts at the time of placement may be beneficial to compensate for the ridge reduction.
+- Regenerative approaches immediately after extraction may decrease the amount of ridge reduction.
 
 ## 5. Limitations and Future Work
-- Geographic restriction (Latin-American studies only) limits generalisability.
-- Narrative methodology — no formal risk-of-bias appraisal or quantitative pooling.
-- Heterogeneous protocols (flap vs flapless, grafted vs ungrafted, immediate vs delayed loading) confound between-study comparison.
-- Long-term (>5 y) esthetic outcome data scarce in the included corpus.
+- Only the abstract and reference list are held; body-text figures cannot be verified here.
+- Restricted to Latin-American studies; narrative synthesis without effect sizes in the abstract.
 
 ## 6. Related Work
 - Araújo & Lindhe 2005 — foundational dog ridge-alteration study.
