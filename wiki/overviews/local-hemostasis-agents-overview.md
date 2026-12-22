@@ -187,7 +187,7 @@ Head-to-head 근거는 작지만 일관된다 — 이중항혈소판요법 환�
 - [[oral-surgery/mahmoudi-2023-gelatin-hemostatic-sponge-extraction-rct]] — 분구강 이중맹검 RCT(n=26): 신규 가교 젤라틴 스폰지 vs Gelfoam, 하악 대구치; 출혈(흡혈 가제 중량 3.97 vs 6.32 g)·통증·dry socket 모두 신규 스폰지 우위. 루틴 발치와에서 젤라틴 스폰지 간 head-to-head 희귀 데이터. (rct, 2023)
 
 ### Head-to-head 비교 (항응고)
-- [[drug/anticoagulants/al-suliman-2025-surgicel-gelfoam-post-extraction-bleeding-anticoagulant]] — 분악 전향시험 40명/80소켓: 항응고 환자 발치와에서 Surgicel > Gelfoam (지혈·지연출혈·치유·통증). (prospective, 2025)
+- [[drug/anticoagulants/al-suliman-2025-surgicel-gelfoam-post-extraction-bleeding-anticoagulant]] — 분악 전향시험 40명/80소켓: 항응고 환자 발치와에서 Surgicel > Gelfoam (지혈·치유·통증; 지연출혈은 군당 1건 차이). (prospective, 2025)
 - [[drug/anticoagulants/guardieiro-2023-chitosan-cellulose-hemostasis-dapt-rct]] — within-person 단일맹검 RCT: 이중항혈소판 환자에서 키토산 > 산화셀룰로오스 (출혈시간·치유). (rct, 2023)
 
 ### TXA 제형
