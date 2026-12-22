@@ -14,10 +14,6 @@ tags: [drug-induced, tongue-disorders, black-hairy-tongue, dysgeusia, adverse-dr
 relations:
   - target: oral-medicine/salivary-chemosensory/kohli-2023-medication-induced-xerostomia-orofacial-pain
     type: extends
-  - target: oral-medicine/salivary-chemosensory/kodama-2020-zinc-deficiency-guidelines-taste-disorders
-    type: related
-  - target: oral-medicine/salivary-chemosensory/tsuchiya-2023-covid-19-oral-sequelae-gustatory-saliva
-    type: related
 ---
 
 ## Three-line Summary
