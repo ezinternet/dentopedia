@@ -173,7 +173,7 @@ LLM-Wiki `implants/surface/` 35편+ (2026-06까지 15편+횡단인용 3편; 2026
 | **rct (split-mouth, 당뇨)** | [[implants/surface/krishna-2025-uv-photofunctionalization-diabetic-implant-stability-rct]] | **UV-PF** | 조절 당뇨 환자에서 3개월 ISQ 상승폭 4.40 vs 2.60, OSI 1.42 vs 0.84, 9개월 원심 골소실 0.35 vs 0.64mm (모두 유의) — UV-PF 효과를 **대사적 손상 host로 확장** | split-mouth |
 | **rct (split-mouth, 프랙탈)** | [[implants/surface/farsiani-2025-photofunctionalized-implants-fractal-bone-analysis-rct]] | **UV-PF** | 임플란트 주위 해면골 프랙탈 차원(FD) 식립 전→후 유의 상승(1.075→1.103, p=0.044), 대조군 무변화; 양군 조기 생존 100% (ISQ 미측정) | 21명·42임플란트, 12–16주 |
 | **rct (n=68, split-mouth)** | [[implants/isq/vilchez-2025-sla-slactive-split-mouth-rct]] | **SLA vs SLActive 직접비교** | **첫 직접 비교 RCT** — 변형 SLActive vs 기존 SLA(BLT Roxolid): ISQ 궤적·1차결과(부하→12개월 MBL 0.04 vs 0.07mm, p=0.658) **동등**, 양군 생존 100% | 136임플란트, 12개월 |
-| **rct (n=40, 즉시식립)** | [[implants/surface/ko-2024-hydroxyapatite-nano-coated-sla-immediate-implants]] | **HA 나노코팅 SLA vs SLA** | 상악 구치부 즉시식립(가이드): HA 나노코팅이 ISQ 회복·volumetric 안정성 우위 경향(abstract 수준) | SNU, 다시점 ISQ |
+| **rct (37명·48개, 즉시식립)** | [[implants/surface/ko-2024-hydroxyapatite-nano-coated-sla-immediate-implants]] | **HA 나노코팅 SLA vs SLA** | 상악 구치부 즉시식립(가이드): ISQ 2·3·4개월 모두 HA 나노코팅군이 유의하게 높음(4개월 79.08 vs 73.43, p<0.0001); 체적·PROMs·염증은 차이 없음; 두 군 모두 ISQ >70 | 4개월 중간 보고, 제조사 연구비 |
 | **rct (n=30)** | [[implants/surface/kim-2016-hydrophilic-tapered-implant-6week-12week-loading]] | 친수성 테이퍼 | 6주/12주 부하 모두 97.56% 성공 | 1년 |
 | **retrospective(n=258, 5.2yr)** | [[implants/surface/kim-2022-ca-implant-superhydrophilic-surface-long-term]] | **Osstem CA** | 생존 97.3%, 성공 94.2%, MBL 0.074mm | 평균 62개월 |
 | **retrospective(n=96, 8yr)** | [[implants/surface/kim-2020-sa-implant-acid-etched-alumina-long-term]] | **Osstem SA** | 생존 94.8%; 합병증·1년 MBL>1mm = 실패 예측 | ≥8년 |
@@ -419,7 +419,7 @@ LLM-Wiki `implants/surface/` 35편+ (2026-06까지 15편+횡단인용 3편; 2026
 - [[implants/surface/komatsu-2026-uv-photofunctionalization-surface-agnostic-biofilm-soft-tissue-sr]] — extends: 최신·최광 UV-PF SR(34편). UV-PF = 표면형태 보존 "surface-agnostic positive-sum" 재활성화 — biofilm 억제 + 연조직 봉쇄(Ti 일관, Zr 신흥). zone별 토포그래피 선택 후 UV-PF로 각 구역 생물학 극대화 개념 (sr, 2026)
 - [[implants/surface/krishna-2025-uv-photofunctionalization-diabetic-implant-stability-rct]] — extends: UV-PF 효과를 **조절 당뇨(대사적 손상 host)**로 확장한 split-mouth RCT — 3개월 ISQ·OSI·9개월 골소실 모두 유의 우위 (rct, 2025)
 - [[implants/surface/farsiani-2025-photofunctionalized-implants-fractal-bone-analysis-rct]] — reinforces: UV-PF 처리부 임플란트 주위 해면골 프랙탈 차원 유의 상승(대조군 무변화) — 프랙탈 분석으로 PF 골 효과를 본 최초 인체 RCT (rct, 2025)
-- [[implants/surface/ko-2024-hydroxyapatite-nano-coated-sla-immediate-implants]] — reinforces: 상악 구치부 즉시식립에서 HA 나노코팅 SLA가 무코팅 SLA 대비 ISQ 회복·volumetric 안정성 우위 경향 (rct, 2024)
+- [[implants/surface/ko-2024-hydroxyapatite-nano-coated-sla-immediate-implants]] — reinforces: 상악 구치부 즉시식립에서 HA 나노코팅 SLA가 무코팅 SLA 대비 2–4개월 ISQ 유의하게 높음, 체적 변화는 차이 없음 (rct, 2024)
 
 ### 신규 추가 (2026-06-28)
 
