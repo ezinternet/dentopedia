@@ -19,12 +19,6 @@ relations:
   - type: extends
     target: "[[dental-materials/zirconia/chen-2022-effects-of-different-polishing-systems]]"
     note: "both compare multiple commercial polishing systems on zirconia Ra"
-  - type: related
-    target: "[[dental-materials/zirconia/mohammadi-bassir-2017-grinding-overglazing-polishing-zirconia]]"
-    note: "grinding vs polishing vs overglazing effects on zirconia surface"
-  - type: related
-    target: "[[dental-materials/zirconia/tachibana-2021-polishing-zirconia-antagonist-wear]]"
-    note: "polished zirconia surface characteristics and antagonist wear"
 text_path: /Users/oracleneo/llm-wiki/papers/lunkad-2025-evaluation-of-surface-roughness-of.txt
 text_filename: lunkad-2025-evaluation-of-surface-roughness-of.txt
 ---
