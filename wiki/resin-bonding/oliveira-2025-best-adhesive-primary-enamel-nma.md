@@ -25,7 +25,7 @@ relations:
 
 Systematic review and Bayesian network meta-analysis (14 in vitro studies, 35 adhesive systems, 2001–2024) specifically on primary (deciduous) tooth enamel bond strength — the first NMA for this population; all studies were rated low risk of bias (QUIN tool).
 
-3-step etch-and-rinse ranked highest by SUCRA; a two-bottle universal adhesive with prior phosphoric acid etching was statistically equivalent to it; within the same step count, self-etch ≈ etch-and-rinse — 1-step self-etch without phosphoric acid ranked last.
+3-step etch-and-rinse ranked highest by SUCRA; a two-bottle universal adhesive with prior phosphoric acid etching did not differ significantly from it; within the same step count, self-etch ≈ etch-and-rinse — 1-step self-etch without phosphoric acid ranked last.
 
 Clinical simplification appears feasible for deciduous enamel, but all data are 24 h in vitro bond strength without aging, so this is not a direct clinical recommendation; the aprismatic layer of primary enamel limits generalizability from permanent-tooth evidence.
 
@@ -33,7 +33,7 @@ Clinical simplification appears feasible for deciduous enamel, but all data are 
 
 첫 번째 유치 법랑질 특이적 체계적 문헌고찰 + 베이지안 네트워크 메타분석 (in vitro 14편, 35종 접착 시스템, 2001–2024년): 모든 연구가 QUIN 도구로 낮은 비뚤림 위험으로 평가됨.
 
-SUCRA 순위: 3단계 etch-and-rinse 1위, 인산 산부식 동반 2병형 universal adhesive가 통계적 동등, 동일 단계수 내에서 self-etch ≈ etch-and-rinse, 1단계 self-etch(산부식 없음)가 최하위.
+SUCRA 순위: 3단계 etch-and-rinse 1위, 인산 산부식 동반 2병형 universal adhesive가 유의차 없음, 동일 단계수 내에서 self-etch ≈ etch-and-rinse, 1단계 self-etch(산부식 없음)가 최하위.
 
 유치 법랑질에서 임상 단계 축소(의자 시간 감소, 소아 순응도 개선)가 가능해 보이나, 모든 근거가 24시간 in vitro 결합강도(노화 없음)이므로 직접적 임상 권고는 불가; 무주상층(aprismatic layer) 등 유치 고유 특성이 성인 근거의 직접 외삽을 제한함.
 
@@ -41,7 +41,7 @@ SUCRA 순위: 3단계 etch-and-rinse 1위, 인산 산부식 동반 2병형 unive
 
 According to PubMed, this is the first systematic review and Bayesian **network meta-analysis** ranking dental adhesive systems specifically on **primary (deciduous) tooth enamel** bond strength ([DOI](https://doi.org/10.1016/j.jdsr.2025.11.005)). Primary enamel differs from permanent enamel — it is thinner, less mineralized, and carries a ~30 μm **aprismatic surface layer** that resists acid etching — so permanent-tooth bonding evidence does not transfer directly. From 331 records, 14 in vitro studies (2001–2024, 35 adhesive systems) were included; all were rated **low risk of bias** (QUIN tool).
 
-The clinical question is whether step-count can be reduced in pediatric restorative and preventive (pit-and-fissure sealant) procedures without losing enamel bond strength. The answer is nuanced: the **3-step etch-and-rinse** remains the top-ranked (gold-standard) approach, but a **two-bottle universal adhesive used with prior phosphoric acid etching** reaches statistically equivalent enamel bond strength, and **within a given step-count self-etch and etch-and-rinse perform similarly** — opening the door to simplification.
+The clinical question is whether step-count can be reduced in pediatric restorative and preventive (pit-and-fissure sealant) procedures without losing enamel bond strength. The answer is nuanced: the **3-step etch-and-rinse** remains the top-ranked (gold-standard) approach, but a **two-bottle universal adhesive used with prior phosphoric acid etching** reaches enamel bond strength not significantly different from it, and **within a given step-count self-etch and etch-and-rinse perform similarly** — opening the door to simplification.
 
 ## Key Contributions
 
@@ -60,7 +60,7 @@ The clinical question is whether step-count can be reduced in pediatric restorat
 
 | Comparison vs 3-step etch-and-rinse (reference) | Outcome |
 |---|---|
-| 2-bottle universal + phosphoric acid etch (2b_Univ_PAE) | **Statistically equivalent** |
+| 2-bottle universal + phosphoric acid etch (2b_Univ_PAE) | **Not significantly different** |
 | 2-step etch-and-rinse | Inferior |
 | 2-step self-etch, 1-step self-etch (no PAE) | Inferior (1-step SE worst by SUCRA) |
 | 1- & 2-bottle universal (no PAE), 1-bottle universal + PAE | Inferior |
