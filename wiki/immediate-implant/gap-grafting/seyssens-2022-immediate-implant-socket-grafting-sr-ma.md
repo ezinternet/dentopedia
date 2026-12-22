@@ -16,41 +16,47 @@ relations:
     target: sanz-2017-bone-graft-gap-immediate-implant-rct
 ---
 
+> [!warning] Correction (2026-12-22)
+> Re-read against the published abstract. Earlier versions gave no effect sizes and cited this paper for equivalent survival and for a ≥2 mm gap threshold. The abstract reports neither; the threshold comes from other sources ([[immediate-implant/gap-grafting/sanz-2017-bone-graft-gap-immediate-implant-rct]] selected gaps ≥3 mm).
+
 ## Three-line Summary
 
-Systematic review and meta-analysis (Cosyn group; 15 RCTs; 577 patients, 604 implants; IIP+socket grafting n=298 vs IIP-only n=306; follow-up 4–36 months) comparing the effect of grafting the implant-to-socket gap during single immediate implant placement on hard and soft tissue outcomes.
+SR+MA of 15 RCTs (577 patients, 604 single immediate implants: 298 with and 306 without socket grafting (SG); mean follow-up 4–36 months; search to August 2021).
 
-Socket grafting significantly reduced horizontal hard tissue loss and improved buccal bone thickness preservation, with some soft tissue advantages; implant survival was equivalent between groups.
+SG gave 0.59 mm (95% CI 0.41–0.78) or 54% less horizontal buccal bone resorption and 0.58 mm (95% CI 0.28–0.88) less midfacial recession; mesial papillae and vertical buccal bone were not significantly affected.
 
-When the jump space is ≥2 mm at single immediate implant placement, socket grafting (e.g., xenograft) should be considered standard practice based on this SR+MA evidence; this paper is a core part of Cosyn's four-series immediate placement bundle.
+The authors make a moderate (GRADE) recommendation for SG as an adjunct; only two RCTs were at low risk of bias, and data were insufficient to pool PES or marginal bone level.
 
 ## 세줄요약
 
-SR+MA (Cosyn 그룹; RCT 15편, 577명, 604 임플란트; IIP+소켓이식 298 vs IIP 단독 306, 추적 4–36개월): 단일 즉시식립 시 임플란트-소켓 간극 이식 동반 여부에 따른 경·연조직 결과 비교.
+단일 즉시식립에서 임플란트-발치와 간극 골이식 (Socket Grafting, SG) 유무를 비교한 RCT 15편(577명, 임플란트 604개: 이식 298, 무이식 306; 평균 추적 4–36개월)의 체계적 문헌고찰·메타분석 (Systematic Review and Meta-Analysis, SR+MA).
 
-소켓이식 동반군에서 수평 경조직 소실이 유의하게 감소하고 협측 골 두께가 보존되었으며, 일부 연조직 이점도 확인; 임플란트 생존율은 양군 동등.
+이식군의 수평 협측 골 흡수가 0.59 mm (95% CI 0.41–0.78), 즉 54% 적었고 순측 중앙 퇴축도 0.58 mm (95% CI 0.28–0.88) 적었다; 근심 유두와 수직 협측 골은 유의차 없음.
 
-단일 즉시식립 시 점프 공간 ≥2 mm인 경우 이종골 등을 이용한 소켓이식이 표준 처치로 권고; 본 SR+MA는 Cosyn 4편 직식립 번들의 핵심 근거이다.
+저자는 SG를 보조 술식으로 중등도(GRADE) 권고했으며, 비뚤림 위험이 낮은 RCT는 2편뿐이고 핑크 심미 점수 (Pink Esthetic Score, PES)와 변연골은 자료가 부족해 통합하지 못했다.
 
 ## Summary
-To assess effect of grafting gap between implant surface and alveolar socket on hard/soft tissue changes following single IIP. PubMed/WoS/Embase/Cochrane to Aug 2021. RCTs comparing IIP+SG vs IIP only. 15 RCTs included.
+Seyssens et al. (Cosyn group) isolated the effect of filling the gap around a single immediate implant. Grafting roughly halved horizontal buccal resorption and also reduced midfacial recession. The benefit is dimensional; the abstract reports no survival comparison and no gap-width threshold.
 
 ## Key Contributions
-- 핵심 데이터는 Results 섹션 참조.
-- 자세한 contribution은 원문 Introduction/Discussion 참고.
+- RCT-only effect size for gap grafting: 0.59 mm horizontal bone, 0.58 mm midfacial level
+- Shows a soft-tissue as well as a bone benefit
 
 ## Methodology
-PRISMA. Two reviewers. Cochrane RoB. Random-effects MA.
+PubMed, Web of Science, Embase, Cochrane plus manual search to August 2021; 3,627 records → 15 RCTs. **Abstract-level extraction**: the held PDF contains the abstract and references only, so per-study data and methods details could not be checked.
 
 ## Results
-- 15 RCTs; 577 patients, 604 implants (IIP+SG 298 in 292 pt, IIP 306 in 285 pt).
-- Follow-up 4-36 mo.
-- Socket grafting: horizontal hard tissue loss 유의하게 감소.
-- Buccal bone thickness 보존, vertical soft tissue change 일부 우위.
-- Implant survival 동등.
+
+| Outcome | SG vs no SG |
+|---|---|
+| Horizontal buccal bone resorption | 0.59 mm less (95% CI 0.41–0.78), 54%, p<0.001 |
+| Midfacial soft-tissue level | 0.58 mm less apical migration (95% CI 0.28–0.88), p<0.001 |
+| Distal papillary recession | MD 0.60 mm (95% CI −0.08 to 1.28), p=0.080, trend |
+| Mesial papilla, vertical buccal bone | NS |
+| Horizontal midfacial change, PES, marginal bone, probing depth, BoP | Insufficient data |
 
 ## Clinical Relevance
-단일 즉시식립에서 jump space ≥2 mm 시 골이식 (xenograft 등) 동반 standard. Cosyn 시리즈 4편 중 핵심. Pitman 2023/2022 + Seyssens 2021과 함께 'immediate placement bundle' 의사결정 근거.
+Supports gap grafting as a routine adjunct at single immediate implants. Choose the gap width at which to graft from papers that tested it, not from this review.
 
 ## Related Papers
 - [[immediate-implant/esthetic-soft-tissue/seyssens-2021-immediate-implant-connective-tissue-graft-sr-ma]] — Cosyn 시리즈 — CTG
@@ -59,5 +65,5 @@ PRISMA. Two reviewers. Cochrane RoB. Random-effects MA.
 - [[immediate-implant/gap-grafting/mansouri-2025-flapless-immediate-implant-bone-grafting-sr-ma]] — flapless + 골이식 SR+MA
 
 ## Sources
-- Source: 
+- Source: `seyssens-2022-immediate-implant-socket-grafting-sr-ma.md`
 - PDF: `seyssens-2022-immediate-implant-socket-grafting-sr-ma.pdf`
