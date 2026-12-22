@@ -16,19 +16,19 @@ tags: [systematic-review, ridge-resorption, post-extraction, dimensional-change,
 ---
 
 > [!warning] Superseded (partial) → [[bone-regeneration/ridge-preservation/couso-queiruga-2021-post-extraction-dimensional-changes-systematic]]
-> Couso-Queiruga 2021 SR+MA(28편, 20편 풀링; PROSPERO CRD42020178857)가 발치 후 비보존(unassisted) 치유의 치조제 위축을 정량화 — 비구치: 수평 −2.73 mm, 구치: 수평 −3.03 mm. tan-2012는 EAO 합의 SR(20편 가중평균)로 개념적 기준 데이터 역할은 유지하지만, 현행 풀링 수치는 couso-queiruga-2021을 인용할 것. (set 2026-08-11)
+> Couso-Queiruga 2021 SR+MA(28편, 20편 풀링; PROSPERO CRD42020178857)가 발치 후 비보존(unassisted) 치유의 치조제 위축을 정량화 — 비구치: 수평 −2.73 mm, 구치(방사선): 수평 −3.61 mm. tan-2012는 EAO 합의 SR(20편 가중평균)로 개념적 기준 데이터 역할은 유지하지만, 현행 풀링 수치는 couso-queiruga-2021을 인용할 것. (set 2026-08-11)
 
 ## Three-line Summary
 
 Systematic review (EAO 5th Consensus Workshop, 20 human RCTs/prospective cohorts) using weighted means to quantify time-dependent post-extraction alveolar hard and soft tissue dimensional changes without preservation intervention.
 
-At 6 months, horizontal width loss was −3.79 mm (29–63% of baseline), while vertical buccal loss was −1.24 mm (11–22%) — horizontal resorption exceeds vertical approximately 3-fold, with the buccal plate carrying the largest share; soft-tissue contour gained 0.4–0.5 mm thickness by 6 months.
+At 6 months, horizontal width loss was −3.79 mm (29–63% of baseline at 6–7 months), while vertical buccal loss was −1.24 mm (11–22%) — horizontal resorption exceeds vertical approximately 3-fold, with the buccal plate carrying the largest share; soft-tissue contour gained 0.4–0.5 mm thickness by 6 months.
 
 This is the companion EAO reference to Van der Weijden 2009, widely cited as the no-intervention baseline for ARP, immediate implant, and implant timing decision-making; site-specific magnitudes were later refined by tooth type in Couso-Queiruga 2021.
 
 ## 세줄요약
 
-체계적 문헌고찰 (유럽치주학회 (European Association for Osseointegration, EAO) 5차 합의 워크숍, 인체 RCT/전향 코호트 20편): 가중평균으로 보존 처치 없는 발치 후 경·연조직 치수 변화를 시점별로 정량화.
+체계적 문헌고찰 (유럽골유착학회 (European Association for Osseointegration, EAO) 5차 합의 워크숍, 인체 RCT/전향 코호트 20편): 가중평균으로 보존 처치 없는 발치 후 경·연조직 치수 변화를 시점별로 정량화.
 
 6개월 시점 수평 폭 −3.79 mm (29–63%), 수직 협측 −1.24 mm (11–22%) — 수평 흡수가 수직 흡수의 약 3배; 협측골이 흡수 주도; 연조직 두께는 6개월에 0.4–0.5 mm 증가.
 
