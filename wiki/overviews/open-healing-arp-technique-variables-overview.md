@@ -116,6 +116,12 @@ Benekou 2025(SR+MA, 22 RCT, n=816; PRISMA 2020, GRADE 중간)는 이 관점에 �
 - SCLC/HA open-healing(Friedmann 2026)은 증례시리즈 — 대조군 비교 RCT가 나오면 축 1·축 4 재통합.
 - 즉시 식립([[overviews/immediate-implant-decision-ladder]] 카테고리)과 ARP의 의사결정 분기 overview로 확장.
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[bone-regeneration/ridge-preservation/jiang-2024-efficacy-reactive-soft-tissue-alveolar]] [prospective, abstract-only] — prospective cohort (40 completed): sealing deficient sockets with reactive soft tissue instead of a collagen sponge improved healing at 14 days (p=0.003) with comparable ridge dimensions at 6 months. The sealant affects soft-tissue healing more than bone.
+
 ## Related Papers
 - [[oral-surgery/walton-2026-beyond-re-epithelialization-prolonged-remodeling]] — 구강 점막 재상피화(Re-Epithelialization) 14일 완료 그러나 Wnt 줄기세포·분화 마커 항상성은 5–6개월 소요 — 소켓 개방치유 상피 시간축의 세포 수준 근거
 - [[bone-regeneration/ridge-preservation/park-2016-hidden-x-suture-ridge-preservation]] — 봉합법(hidden X) → 협측 KT 보존 (축 1)
