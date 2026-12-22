@@ -21,7 +21,7 @@ text_filename: gehrke-2020-technique-drill-design-osteotomy.txt
 
 In vivo animal study (New Zealand rabbit, n=48 osteotomies, 4 groups) comparing cylindrical vs conical drills × continuous vs intermittent (peck) movement on bone temperature and 30-day histological healing outcomes.
 
-Intermittent movement (0→3 mm, 0→5 mm, 0→8 mm passes) significantly reduced temperature for cylindrical drills only (ΔT 6.91→4.30°C, −37%, p=0.001); conical drills showed equivalent thermal performance regardless of technique (ΔT 2.78 vs 2.77°C, p=0.977); conical drills outperformed cylindrical drills on temperature, new bone formation, and PMN cell count in all group comparisons.
+Intermittent movement (0→3 mm, 0→5 mm, 0→8 mm passes) significantly reduced temperature for cylindrical drills only (ΔT 6.91→4.30°C, −37%, p=0.001); conical drills showed no thermal difference by technique (ΔT 2.78 vs 2.77°C, p=0.977); conical drills outperformed cylindrical drills on temperature, new bone formation, and PMN cell count in all group comparisons.
 
 The drill geometry–technique interaction reframes the peck drilling recommendation: for conical drills, technique choice matters far less than the drill itself; for cylindrical drills, intermittent movement is a meaningful mitigation strategy.
 
@@ -29,7 +29,7 @@ The drill geometry–technique interaction reframes the peck drilling recommenda
 
 In vivo 동물실험(뉴질랜드 토끼, n=48 골절제, 4군): 원통형 vs 원추형 드릴 × 연속 vs 간헐(peck) 동작이 골 온도와 30일 조직학적 치유에 미치는 영향 비교.
 
-간헐 동작(0→3mm / 0→5mm / 0→8mm 3단계 삽입)은 원통형 드릴에서만 유의미한 온도 감소(ΔT 6.91→4.30°C, −37%, p=0.001); 원추형은 기법 무관 동등(ΔT 2.78 vs 2.77°C, p=0.977); 원추형은 온도·신생골 형성·PMN 세포수 모든 지표에서 원통형보다 우수.
+간헐 동작(0→3mm / 0→5mm / 0→8mm 3단계 삽입)은 원통형 드릴에서만 유의미한 온도 감소(ΔT 6.91→4.30°C, −37%, p=0.001); 원추형은 기법 간 차이 없음(ΔT 2.78 vs 2.77°C, p=0.977); 원추형은 온도·신생골 형성·PMN 세포수 모든 지표에서 원통형보다 우수.
 
 Peck drilling 권고를 드릴 형태 맥락으로 재구성: 원추형 드릴 사용 시 기법보다 드릴 자체가 결정인자이며, 원통형 드릴 시에는 간헐 동작이 의미 있는 발열 완화책임.
 
@@ -47,7 +47,7 @@ Peck drilling 권고를 드릴 형태 맥락으로 재구성: 원추형 드릴 �
 
 - **Peck interval quantification**: Defines intermittent movement as three staged passes (0→3 mm, 0→5 mm, 0→8 mm) with drill markings at 3 mm and 5 mm — the first in vivo study to specify these increments for dental implant osteotomy.
 - **Drill-geometry × technique interaction**: Intermittent movement significantly helps cylindrical drills (p=0.001, −2.6°C) but provides no additional benefit for conical drills (p=0.977, −0.008°C).
-- **Histological endpoint**: Intermittent technique improves 30-day new bone formation area (cylindrical: 1.00→1.48 mm², p=0.003) and reduces PMN cell count regardless of drill type — suggesting biological benefit beyond temperature alone.
+- **Histological endpoint**: Intermittent technique improves 30-day new bone formation area (cylindrical: 1.00→1.48 mm², p=0.003) and reduces PMN cell count (62.4→50.7, p<0.0001) for cylindrical drills only (conical 44.4 vs 42.4, p=0.17) — suggesting biological benefit beyond temperature alone.
 - **Conical superiority**: Conical drills at 1500 rpm outperform cylindrical drills at lower staged RPMs across all metrics, raising the question of whether drill geometry contributes more to heat control than drilling technique.
 
 ## 3. Methodology and Architecture
@@ -58,7 +58,7 @@ Peck drilling 권고를 드릴 형태 맥락으로 재구성: 원추형 드릴 �
 - **Groups**:
   - G1: Cylindrical drills (2.2/2.8/3.5 mm) at 800/600/500 rpm — continuous
   - G2: Cylindrical drills (same) — intermittent (0→3→5→8 mm)
-  - G3: Conical drills (same diameters) at 1500 rpm — continuous
+  - G3: Conical drills (2.0/3.5/4.0 mm) at 1500 rpm — continuous
   - G4: Conical drills — intermittent (same passes)
 - **Osteotomy depth**: 8 mm
 - **Irrigation**: External saline at room temperature (23 ± 1°C), continuous
