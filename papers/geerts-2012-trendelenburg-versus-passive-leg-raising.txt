@@ -1,0 +1,21 @@
+TITLE: Comprehensive review: is it better to use the Trendelenburg position or passive leg raising for the initial treatment of hypovolemia?
+AUTHORS: Geerts Bart F, van den Bergh Lara, Stijnen Theo, Aarts Leon P H J, Jansen Jos R C
+JOURNAL: Journal of Clinical Anesthesia 2012;24(8):668-674
+ID[pmid]: 23228872
+ID[doi]: 10.1016/j.jclinane.2012.06.003
+FULL_TEXT: false (abstract-only; PubMed record read 2026-12-22)
+
+## STRUCTURED EXTRACTION FROM THE PUBMED ABSTRACT (paraphrased, not verbatim)
+
+METHODS: Prospective studies published 1960-2010 in normovolaemic or hypovolaemic humans, with haemodynamic measurement within 10 minutes of a postural change from supine. Databases and risk-of-bias methods are not named in the abstract.
+
+RESULTS:
+| Time | Trendelenburg (13 studies, n=246) | Leg raising (21 studies, n=431) |
+|---|---|---|
+| 1 minute, cardiac output | +9% (0.35 L/min) | +6% (0.19 L/min) |
+| 2-10 minutes, cardiac output | +4% (0.14 L/min) | +6% (0.17 L/min) |
+| Mean arterial pressure | increased | no change stated in abstract |
+
+Confidence intervals and heterogeneity are not reported in the abstract.
+
+ABSTRACT AND RECORD: https://pubmed.ncbi.nlm.nih.gov/23228872/
