@@ -44,9 +44,9 @@ Evidence quality is low to moderate (1 RCT: moderate; 11 non-randomized: low); w
 
 ## 2. Key Contributions
 
-- **Tooth-type breakdown**: First SR to stratify rotational accuracy by all four tooth types with quantified ranges — canines are the problem tooth (36–58%), molars are the most reliable (74–85%).
+- **Tooth-type breakdown**: Rotational accuracy reported for all four tooth types with quantified ranges — canines are the problem tooth (36–58%), molars are the most reliable (74–85%).
 - **Overall accuracy benchmark**: Average ~65%, range 36–85% — a clinically important number for patient counseling.
-- **Attachment controversy**: 11/12 studies used attachments, yet evidence for their benefit remains inconsistent; controlled comparisons do not confirm superiority of optimized over conventional designs for rotation.
+- **Attachment controversy**: 11/12 studies used attachments, yet evidence for their benefit remains inconsistent; Castroflorio 2023 and Kravitz 2008 included no-attachment control groups; Castroflorio found an advantage for optimized attachments, but results across studies are inconsistent.
 - **IPR effect size**: The only study isolating IPR (Kravitz) found 43% accuracy with IPR vs lower without, but not statistically significant — IPR may help but is unproven.
 - **Staging implication**: Most studies used 2°/aligner; reducing to <1.5°/aligner is suggested by literature to improve accuracy.
 
@@ -72,7 +72,7 @@ Evidence quality is low to moderate (1 RCT: moderate; 11 non-randomized: low); w
 | Molars (1st) | 74–85% | ~0.4–2.3° |
 | Premolars | 54–83% | ~2.2–4.6° |
 | Incisors (central) | up to 90% | — |
-| Canines | 36–58% | ~4.5° |
+| Canines | 36–58% | ~4.5° (maxillary), ~2.5° (mandibular) |
 
 - Maxillary canines especially unpredictable (~50%)
 - Incisor range wide (35.1–90%): maxillary centrals outperform laterals
@@ -82,7 +82,7 @@ Evidence quality is low to moderate (1 RCT: moderate; 11 non-randomized: low); w
 - Attachments: used in 11/12 studies; effectiveness "inconsistent"
 - IPR: highest accuracy 43% (Kravitz, with IPR) but not statistically significant
 - Staging: 2°/aligner predominant; <1.5° suggested for improvement
-- Wear time: predominantly 14 days per aligner
+- Wear time: 7–14 days per aligner in most studies
 
 ## 5. Limitations and Future Work
 
