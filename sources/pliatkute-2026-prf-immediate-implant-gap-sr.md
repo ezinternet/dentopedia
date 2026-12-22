@@ -20,59 +20,35 @@ abstract-only — full text not retrieved. Indexed to cover PRF use for peri-imp
 
 ## Three-line Summary
 
-Systematic review (abstract-only) evaluating platelet-rich fibrin for peri-implant gap filling in immediate implant placement.
+PRISMA systematic review of 7 human studies (searches to 19 November 2024) on platelet-rich fibrin (PRF) for the peri-implant gap in single-unit immediate implants: 2 studies vs blood clot, 2 vs collagen plus bone substitute, 3 vs bone substitute alone.
 
-PRF may be considered as an adjunct for peri-implant gap management at immediate placement, but effect estimates and certainty cannot be quantified from abstract alone.
+Implant stability slightly favoured PRF over blood clot and over collagen plus bone substitute but was lower than with bone substitute alone; one study found better crestal bone with PRF, another found more buccal resorption than with deproteinized bovine bone or beta-tricalcium phosphate, and pocket depths did not differ significantly.
 
-Clinical implication: treat as hypothesis-generating pending full-text retrieval; avoid definitive effect-size claims.
+The authors call PRF effective, yet report no significant differences between materials across studies and follow-up; the abstract gives no pooled estimate or risk-of-bias result.
 
 ## 세줄요약
 
-즉시식립 시 peri-implant gap 충전에 PRF를 사용하는지 평가한 체계적 문헌고찰(초록만 확인).
+단일 치아 즉시식립의 임플란트 주위 간극 (Peri-implant Gap)에 혈소판 풍부 피브린 (Platelet-Rich Fibrin, PRF)을 쓴 사람 연구 7편의 체계적 문헌고찰(2024-11-19까지 검색): 혈병 대비 2편, 콜라겐+골대체재 대비 2편, 골대체재 단독 대비 3편.
 
-초록 수준에서는 PRF가 gap 관리에 보조적으로 사용될 수 있음을 시사하나, 효과 크기와 확실성은 알 수 없음.
+임플란트 안정성 지수 (Implant Stability Quotient, ISQ)는 혈병 및 콜라겐+골대체재보다 PRF가 약간 높았지만 골대체재 단독보다는 낮았다. 변연골이 더 좋았다는 연구 1편과 협측 흡수가 더 컸다는 연구 1편이 엇갈리고, 탐침 깊이는 유의차가 없었다.
 
-임상적 의의: 전문 확보 전까지는 가설 수준으로 취급하고, 확정적 수치 인용은 지양할 것.
+저자는 PRF가 효과적이라고 결론지었으나 재료 간 유의차는 없었다고 함께 보고했다. 초록에는 통합 추정치나 비뚤림 평가 결과가 없다.
 
-## 1. Document Information
+## Document Information
 
-- Title: Platelet-rich fibrin for peri-implant gap filling in immediate implant placement: A systematic review
-- Source: PubMed abstract (text in papers/pliatkute-2026-prf-immediate-implant-gap-sr.txt)
-- Year: 2025 (as indexed)
-- DOI: 10.23736/S2724-6329.25.05171-X
-- PMID: 41378897 (epub 2025; journal issue 2026)
-- Study type (abstract): systematic review (exact design not fully specified from abstract)
-- full_text: false (abstract-only)
+- PMID 41378897; DOI 10.23736/S2724-6329.25.05171-X; Minerva Dent Oral Sci 2026;75:110-126
+- Abstract only
 
-## 2. Key Contributions
+## Results (abstract)
 
-- Addresses PRF for peri-implant gap filling at immediate implant placement.
-- Identified via PubMed sweep (2026-06-28); full text unavailable at ingest time.
+| Comparison | Finding |
+|---|---|
+| PRF vs blood clot (2 studies) | ISQ slightly higher with PRF |
+| PRF vs collagen + bone substitute (2) | ISQ slightly higher with PRF; one study reported significantly better crestal bone |
+| PRF vs bone substitute alone (3) | ISQ lower with PRF; one study reported more buccal resorption than DBB or β-TCP |
+| Peri-implant pocket depth | Generally lower in controls, not significant |
 
-## 3. Methodology and Architecture
+## Limitations
 
-- Design: Systematic review (abstract only). Details (databases/search/PICOS/inclusion) not extractable from available text.
-- Interventions/comparators: PRF vs other approaches or no graft for peri-implant gap filling during immediate implant placement (inferred from title).
-
-## 4. Key Results and Benchmarks
-
-- Not quantifiable from abstract. Reported as relevant to gap management in immediate placement context.
-
-## 5. Limitations and Future Work
-
-- abstract-only — full text not retrieved
-- Methods, outcomes (horizontal/vertical gap filling, buccal bone, soft tissue, ISQ/survival), risk of bias, and effect estimates unknown from available text
-- Requires full-text retrieval to update this page with concrete findings
-
-## 6. Related Work
-
-- [[immediate-implant/araujo-2019-socket-healing-immediate-implant-review]] — socket biology/context for immediate placement
-- [[immediate-implant/gap-grafting/sanz-2017-bone-graft-gap-immediate-implant-rct]] — gap grafting evidence in immediate implants
-- [[immediate-implant/gap-grafting/seyssens-2022-immediate-implant-socket-grafting-sr-ma]] — broader socket/gap grafting SR
-- [[immediate-implant/gap-grafting/zaki-2021-bone-substitute-materials-immediate-implant-sr-ma]] — bone substitute materials for gap filling
-
-## 7. Glossary
-
-- PRF (Platelet-rich fibrin): autologous platelet concentrate used as adjunct in socket/gap management
-- peri-implant gap (jumping gap): space between implant surface and socket wall at immediate placement
-- immediate implant placement (Type 1): implant placed at time of tooth extraction
+- Abstract-only record: no effect sizes, follow-up lengths or risk-of-bias ratings.
+- Seven small, heterogeneous comparisons.
