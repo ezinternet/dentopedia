@@ -31,8 +31,8 @@ relations:
     type: reinforces
     note: "CA OHIP-14 superiority in de Leyva RCT mirrors non-surgical CA advantage"
   - target: "orthodontics/clear-aligner/chong-2025-patient-experiences-cat-scoping-review"
-    type: refines
-    note: "Compliance 45-50% in surgical CA patients vs 36% general"
+    type: extends
+    note: "Patient-experience context for post-surgical aligner patients"
 ---
 
 > [!summary] 한국어 핵심요약
@@ -41,7 +41,7 @@ relations:
 > - 효율성: Meazzini 2024 — 수술 전 진료 횟수 CA 5.1 vs FA 10.2(p<0.05); 인상채득 횟수 감소
 > - 환자중심결과(RCT 근거): de Leyva 2023(n=28, SFA) — OHIP-14 CA 유의하게 우수(p=0.004), OQLQ-22 CA 우수(p=0.002), 치주건강 모든 지표 CA 우수(p<0.05)
 > - 수술 전후 합병증: CA vs FA 차이 없음(마취시간·입원기간·식이·마약성 진통제·부종)
-> - 착용 순응도: 일반 집단 36%, 수술 환자군 45-50%(문헌 기반)
+> - 착용 순응도: 얼라이너 사용자 일반의 45–50%가 ≥22시간/일 준수(문헌 인용; 수술 환자 수치 아님)
 > - 한계: 대부분 소규모 후향적; 이질적 프로토콜; 6-12개월 추적만; 장기 데이터 없음
 
 ## Three-line Summary
@@ -107,4 +107,4 @@ Post-surgical clear aligner management is a validated, evidence-based option. RC
 | Cunha 2025 | RCT | — | Class III SFA OHRQoL outcomes | [[orthodontics/clear-aligner/cunha-2025-class-iii-surgery-first-aligner-fixed-ohrqol]] |
 | Patil 2026 | Cohort | 120 | CA OHIP-14 early advantage; periodontal health better | [[orthodontics/clear-aligner/patil-2026-perception-satisfaction-ca-vs-fa]] |
 | Hamid 2026 | Cohort | 60 | OHIP-14 converges at complex case completion | [[orthodontics/clear-aligner/hamid-2026-complex-cases-aligners-ohip14]] |
-| Chong 2025 | Scoping review | 37 studies | 36% full compliance in general population | [[orthodontics/clear-aligner/chong-2025-patient-experiences-cat-scoping-review]] |
+| Chong 2025 | Scoping review | 37 studies | OHRQoL/pain most studied | [[orthodontics/clear-aligner/chong-2025-patient-experiences-cat-scoping-review]] |
