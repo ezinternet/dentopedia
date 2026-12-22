@@ -194,6 +194,12 @@ Drug selection: amoxicillin first-line (adverse-event rate 21.5/million, fatalit
 
 ---
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[drug/antibiotics/salgado-peralvo-2022-consensus-preventive-antibiotic-therapy-dental-implant]] [consensus] — Spanish consensus guideline: 2–3 g amoxicillin 1 h before routine implant placement without postoperative extension, while not prescribing is also acceptable in simple cases. It is more permissive than the trial-based reading that routine prophylaxis adds little.
+
 ## Related Papers
 
 ### 근관치료
