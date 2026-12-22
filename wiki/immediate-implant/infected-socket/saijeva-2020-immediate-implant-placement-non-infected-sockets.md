@@ -29,27 +29,27 @@ relations:
 
 SR+MA (9 cohort studies, n=2281 sockets): infected vs non-infected extraction sockets in immediate implant placement, up to 5-year follow-up.
 
-No significant difference in implant survival (RR=0.99; 97.64% vs 98.57%); MBL, MGL, PD, mBI all comparable; only WKG showed slight but significant reduction in infected sockets.
+No significant difference in implant survival (RR=0.99; 97.64% vs 98.57%); MBL, MGL, PD, mBI all comparable; the authors call a keratinized-width difference "slight but significant", but their own pooled estimate is not (MD 0.25 mm, 95% CI −0.3 to 0.8, P=0.38).
 
-Infected sockets are not a contraindication to immediate implantation after thorough debridement and antibiotic prophylaxis; keratinized tissue width should be monitored.
+Infected sockets are not a contraindication to immediate implantation after thorough debridement and antibiotic prophylaxis; the keratinized-width signal is unproven in this dataset.
 
 ## 세줄요약
 
 SR+MA (코호트 9편, n=2281 소켓): 감염 vs 비감염 발치와 즉시식립 비교, 최대 5년 추적.
 
-임플란트 생존율 유의차 없음 (RR=0.99; 97.64% vs 98.57%); 변연골 소실·치은연·탐침 깊이·수정출혈지수 동등; 각화치은폭(Keratinized Gingiva Width, WKG)만 감염 군에서 미세하게 감소.
+임플란트 생존율 유의차 없음 (RR=0.99; 97.64% vs 98.57%); 변연골 소실·치은연·탐침 깊이·수정출혈지수 동등; 각화치은폭(Keratinized Gingiva Width, WKG)은 저자가 "약간 유의"하다고 썼지만 실제 통합값은 비유의 (MD 0.25 mm, 95% CI −0.3–0.8, P=0.38).
 
-철저한 소파+항생제 사용 시 감염 소켓 즉시식립 금기 아님; WKG 관리 요.
+철저한 소파+항생제 사용 시 감염 소켓 즉시식립 금기 아님; WKG 감소는 이 자료로는 입증되지 않음.
 
 ## Summary
 
-Based on articles retrieved from PubMed, this SR+MA ([DOI](https://doi.org/10.5037/jomr.2020.11201)) analyzed 9 cohort studies (2281 sockets: 933 infected, 1348 non-infected) to assess whether immediate implant placement (IIP) in infected extraction sockets is comparable to non-infected sockets. Survival rates were statistically equivalent (RR=0.99, P=0.08). All secondary parameters (MBL, MGL, PD, mBI) showed no significant between-group differences across 1-, 2-, and 3+-year follow-up intervals. The single exception was the width of keratinized gingiva (WKG), which was slightly but significantly lower in infected-socket groups at all time points. All included studies performed granulation tissue removal and most used antibiotic prophylaxis. No RCTs were available — all evidence derived from retrospective or prospective cohort studies, limiting the strength of conclusions.
+Based on articles retrieved from PubMed, this SR+MA ([DOI](https://doi.org/10.5037/jomr.2020.11201)) analyzed 9 cohort studies (2281 sockets: 933 infected, 1348 non-infected) to assess whether immediate implant placement (IIP) in infected extraction sockets is comparable to non-infected sockets. Survival did not differ significantly (RR=0.99, 95% CI 0.98–1.00, P=0.08), although failures trended higher in infected sockets (RR 1.8, 95% CI 0.98–3.31, P=0.06). All secondary parameters (MBL, MGL, PD, mBI) showed no significant between-group differences across 1-, 2-, and 3+-year follow-up intervals. The paper describes the width of keratinized gingiva (WKG) as slightly but significantly lower in infected sockets, yet reports MD 0.25 mm with 95% CI −0.3 to 0.8 and P=0.38, which is not significant; the numbers take precedence over the wording. All included studies performed granulation tissue removal and most used antibiotic prophylaxis. No RCTs were available — all evidence derived from retrospective or prospective cohort studies, limiting the strength of conclusions.
 
 ## Key Contributions
 
-- Confirmed survival equivalence (RR=0.99) across 2281 sockets from 9 studies
+- Found no significant survival difference (RR=0.99; not an equivalence test) across 2281 sockets from 9 studies
 - First SR+MA to perform time-stratified meta-analysis (1yr/2yr/3+yr) for MBL, MGL, PD, mBI, WKG
-- Identified WKG as the clinically significant differentiating parameter — important for aesthetic zone planning
+- Raises WKG as a possible soft-tissue difference, but the pooled estimate is non-significant (P=0.38)
 - Established that all included protocols shared: granulation tissue removal + antibiotic prophylaxis (pre- and/or post-op)
 
 ## Methodology
@@ -70,7 +70,7 @@ Based on articles retrieved from PubMed, this SR+MA ([DOI](https://doi.org/10.50
 | MGL (2yr) | — | — | MD=-0.07 | 0.23 NS |
 | PD (2yr) | — | — | MD=0.06 | 0.70 NS |
 | mBI (3yr+) | — | — | MD=-0.002 | 0.97 NS |
-| WKG (3yr+) | ↓ | Reference | MD=0.25 | Slight sig |
+| WKG (3yr+) | ↓ | Reference | MD=0.25 (95% CI −0.3 to 0.8) | 0.38 NS |
 
 **Clinical protocols common to all studies**: granulation tissue curettage, xenograft material most common, pre- and/or post-op antibiotics.
 
