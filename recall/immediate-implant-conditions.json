@@ -1,0 +1,49 @@
+{
+  "overview": "immediate-implant-conditions",
+  "date": "2026-12-23",
+  "title": "즉시식립 조건 — 리콜",
+  "source_wiki": [
+    "wiki/overviews/immediate-implant-conditions.md"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "q": "발치와에서 즉시부하를 판단할 때 ISQ만 보면 안 되는 이유는?",
+      "opts": [
+        "ISQ는 발치와에서 측정할 수 없다",
+        "ISQ는 토크와 같은 값이다",
+        "발치와에서는 ISQ가 항상 80을 넘는다",
+        "발치와에서는 ISQ가 낮게 나온다(57.6 vs 치유골 72.9)"
+      ],
+      "ans": 3,
+      "rat": "발치와의 ISQ는 치유골보다 낮게 읽히므로 삽입토크 ≥35 Ncm를 1차 기준으로 삼고, 즉시부하는 IT ≥35 Ncm와 ISQ ≥70을 함께 본다(Wittneben 2023).",
+      "cite": "overviews/immediate-implant-conditions"
+    },
+    {
+      "id": "q2",
+      "q": "즉시식립이 협측 다발골(bundle bone) 흡수를 막는가?",
+      "opts": [
+        "막지 못한다",
+        "완전히 막는다",
+        "플랫폼 스위칭을 쓰면 막는다",
+        "ISQ가 높으면 막는다"
+      ],
+      "ans": 0,
+      "rat": "Araujo 2005(동물): 즉시식립으로 다발골 소실을 막을 수 없었다. 그래서 간극 이식, 구개측 위치, 연조직 관리로 보상한다. 간극 ≥2 mm는 골이식으로 채운다.",
+      "cite": "overviews/immediate-implant-conditions"
+    },
+    {
+      "id": "q3",
+      "q": "ITI 합의(Chen 2009)의 심미 위험인자 세 가지에 들지 않는 것은?",
+      "opts": [
+        "얇은 협측벽(≤1 mm)",
+        "협측으로 치우친 임플란트 위치",
+        "임플란트 길이 10 mm 이상",
+        "얇은 생체형"
+      ],
+      "ans": 2,
+      "rat": "세 인자는 얇은 협측벽, 협측·근심 위치, 얇은 생체형이다. 겹치면 4–8주 지연(type 2)으로 전환한다. 생존율은 어느 시기든 95% 이상이라 차이는 심미에서 난다.",
+      "cite": "overviews/immediate-implant-conditions"
+    }
+  ]
+}
