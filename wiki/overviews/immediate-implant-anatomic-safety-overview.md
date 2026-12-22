@@ -89,7 +89,7 @@ Three anatomic datasets quantify how often a 2 mm buccal wall actually exists: J
 - [[immediate-implant/anatomic-assessment/huynh-ba-2010-analysis-socket-bone-wall]] — intraoperative extraction measurement (n=93): 87% of anterior buccal walls ≤1 mm; mean 0.8 mm; only 3% ≥2 mm.
 - [[immediate-implant/anatomic-assessment/todorovic-2023-buccal-palatal-alveolar-bone]] — micro-CT (n=72 skulls): buccal rarely >0.5 mm at all 0–9 mm levels; bundle bone only; fenestrations in ≤1/3; palatal rises to 3.77–5.43 mm at 9 mm.
 - [[immediate-implant/gap-grafting/greenstein-2013-managing-buccal-gap-immediate-implant]] — buccal gap <2 vs ≥2 mm grafting threshold; buccal plate thickness rules.
-- [[immediate-implant/primary-stability/askinekinci-2026-bic-surface-immediate-implant-stability]] — pilot RCT: grafting does not improve primary stability; native BIC drives early ISQ only ungrafted.
+- [[immediate-implant/primary-stability/askinekinci-2026-bic-surface-immediate-implant-stability]] — pilot RCT (n=28): no primary-stability difference between grafted and ungrafted gaps; virtual BIC correlated with early ISQ only when ungrafted.
 - [[immediate-implant/loading-protocol/pannuti-2026-loading-timing-edentulous-maxilla-pro]] — SR: non-standardized PROM/CROM limits maxillary loading-timing outcome comparison.
 - [[overviews/immediate-implant-conditions]] — companion: immediate-implant feasibility conditions, failure risk, esthetic outcome matrix.
 - [[overviews/maxillary-molar-palatal-root-socket-iip]] — related anatomic anchorage synthesis (maxillary molar palatal root socket).
