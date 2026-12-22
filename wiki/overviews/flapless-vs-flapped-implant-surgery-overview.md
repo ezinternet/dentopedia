@@ -30,7 +30,7 @@ tags: [flapless, flapped, crestal-bone-loss, marginal-bone-loss, implant-failure
 > - **치조정골은 RCT와 코호트가 정면충돌**: Surendra 2025 RCT(n=40, 하악 구치, 치유된 치조제)는 flapless가 6개월 골소실 0.48 vs 0.82 mm로 **유의하게 적게**(p<0.001) 보존; Tarpara 2025 코호트(n=20, 부하 후 12개월)는 **치조정 골높이 차이 전혀 없음**. [확인]
 > - 충돌 해석: RCT는 단기(6개월)·무작위, 코호트는 12개월·비무작위(선택비뚤림)·부하 후 측정. flapless의 골보존 이점은 **존재하더라도 단기·소규모**이며 장기에 수렴할 가능성. [미검증]
 > - **술후 통증·연조직은 flapless 일관 우위**: Tarpara에서 VAS day3 3.1 vs 5.7, day7 0.5 vs 2.4(둘 다 p=0.001)로 통증 약 절반, 6개월 탐침깊이도 낮음(단 12개월엔 소실). 골막혈류 보존·외상 감소가 기전. [확인]
-> - **즉시식립 맥락(별도 setting)**: Pitman 2023 SR+MA(RCT only)는 flapless가 협측 경/연조직 보존에 유리한 경향이나 임상·심미 차이는 작고 술자 의존적; Mansouri 2025는 flapless 즉시식립에서 갭 골이식이 경조직 보존에 유리한 경향. [확인]
+> - **즉시식립 맥락(별도 setting)**: Pitman 2023 SR+MA(RCT only)는 flapless가 수평 협측 골을 0.48 mm 더 보존(95% CI 0.13–0.84)하고 생존은 동등하며, 임상·심미 결과는 보고가 부족하다고 결론; Mansouri 2025는 flapless 즉시식립에서 갭 골이식이 경조직 보존에 유리한 경향. [확인]
 > - **발치 단독 차원에서는 flapless가 능사 아님**: Araujo 2009(개 5마리 split-mouth)는 flapless 발치도 피판 발치와 동등한 치조제 흡수 — "flapless = 치조제 보존"이라는 통념 반박. [확인]
 > - **임상 결정 ladder**: ① 치유된 치조제·단순 단일치·증대 불필요·직접 시야 불필요 → flapless가 통증/연조직 이점으로 합리적 ② 골증대·열개·시야 확보·각화점막 재배치 필요 → 피판 ③ flapless 선택 시 CBCT 기반 가이드로 천공·각도오류 보정 필수(blind drilling 위험). [미검증]
 > - **갭**: flapless 장기(>1y) 변연골 RCT 부족, 현대 가이드 flapless의 실패율 재평가 메타분석 부재(Chrcanovic는 2014 데이터), 통증 이점의 비용효과·환자선호 정량화 미흡.
@@ -61,7 +61,7 @@ Flapless (transmucosal punch) implant surgery is marketed as less traumatic, les
 
 **Axis 3 — Postoperative pain and soft tissue (flapless's clearest win).** Tarpara 2025 showed flapless roughly halved early pain (VAS day 3: 3.1 vs 5.7; day 7: 0.5 vs 2.4; both p=0.001) and produced shallower 6-month probing depths, though the probing-depth difference disappeared by 12 months and stayed within physiological range. This early-comfort, soft-tissue benefit without a long-term hard-tissue penalty is the most consistent and clinically tangible flapless advantage. Bhowmick 2022 (prospective split-mouth, n=10 patients/20 titanium-collar implants, within-patient control — the strongest design in this axis) directly corroborates: flapless sites had significantly lower probing depth at 3 months (p<0.05) and a higher patient-rated esthetic VAS score (7.62 vs 6.85, p=0.05), with equivalent plaque/gingival/bleeding indices between sides — the split-mouth design rules out the inter-patient confounding that limits Tarpara's cohort comparison.
 
-**Immediate-implant context (a distinct setting).** The above is healed-ridge data. In fresh sockets, Pitman 2023 (SR+MA, RCTs only, Cosyn group) found flapless tends to favor buccal hard/soft tissue preservation with small, operator-dependent clinical/esthetic differences, and Mansouri 2025 (SR+MA, RCTs only) found flapless immediate placement with peri-implant gap grafting trends toward better hard-tissue preservation (notably jump space ≥2 mm). Both are limited by few RCTs.
+**Immediate-implant context (a distinct setting).** The above is healed-ridge data. In fresh sockets, Pitman 2023 (SR+MA, RCTs only, Cosyn group) found flapless preserves 0.48 mm more horizontal buccal bone (95% CI 0.13–0.84) with equal survival, while clinical and esthetic outcomes were underreported, and Mansouri 2025 (SR+MA, RCTs only) found flapless immediate placement with peri-implant gap grafting trends toward better hard-tissue preservation (notably jump space ≥2 mm). Both are limited by few RCTs.
 
 **A foundational caution.** Araujo 2009 (5-dog split-mouth histology) showed flapless extraction produced ridge resorption equivalent to flapped extraction, refuting the notion that avoiding a flap by itself preserves the ridge. Flapless preserves *periosteal vascularity around an implant*, not the post-extraction ridge dimension per se.
 
@@ -70,7 +70,7 @@ Flapless (transmucosal punch) implant surgery is marketed as less traumatic, les
 1. **Healed ridge, single simple implant, adequate bone width/height, no augmentation, no need for direct visualization or keratinized-tissue repositioning** → flapless is reasonable; expect less postoperative pain and comparable-to-better short-term crestal bone, with equivalent survival.
 2. **Augmentation needed, dehiscence/fenestration anticipated, visualization required, thin or deficient keratinized mucosa to manage** → flapped, for access and graft/membrane control.
 3. **If flapless is chosen** → use CBCT-based planning ± a surgical guide to compensate for the loss of direct visual control (angulation error and cortical perforation are the inherent flapless risks). Do not extrapolate "flapless = ridge preservation" to extraction alone (Araujo 2009).
-4. **Immediate implants** → flapless can aid buccal tissue preservation but the effect is small and operator-dependent (Pitman 2023); if a ≥2 mm buccal gap is present, gap grafting is the higher-leverage variable (Mansouri 2025).
+4. **Immediate implants** → flapless preserves about 0.5 mm more horizontal buccal bone in mostly intact sockets, with unclear clinical relevance (Pitman 2023); if a ≥2 mm buccal gap is present, gap grafting is the higher-leverage variable (Mansouri 2025).
 
 ## Evidence Conflicts & Gaps
 
@@ -84,6 +84,6 @@ Flapless (transmucosal punch) implant surgery is marketed as less traumatic, les
 - [[implants/mbl/surendra-2025-flapless-versus-flapped-crestal-bone]] — RCT: flapless preserves significantly more crestal bone at 3/6 months (healed posterior mandible).
 - [[implants/tarpara-2025-flapless-flapped-clinical-outcomes-cohort]] — cohort: no crestal-bone difference at 12 months; flapless less pain, lower 6-month PD.
 - [[implants/soft-tissue/bhowmick-2022-flapless-conventional-soft-tissue-esthetics]] — split-mouth RCT-grade prospective (n=10/20 implants): flapless lower 3-month PD (p<0.05), higher esthetic VAS (p=0.05), equivalent plaque/gingival/bleeding indices — within-patient corroboration of Axis 3.
-- [[immediate-implant/pitman-2023-immediate-implant-flap-flapless-sr-ma]] — SR+MA (immediate setting): flapless favors buccal tissue, small operator-dependent differences.
+- [[immediate-implant/pitman-2023-immediate-implant-flap-flapless-sr-ma]] — SR+MA (immediate setting): flapless preserves 0.48 mm more horizontal buccal bone; survival equal.
 - [[immediate-implant/gap-grafting/mansouri-2025-flapless-immediate-implant-bone-grafting-sr-ma]] — SR+MA: flapless immediate + gap grafting trends to better hard-tissue preservation.
 - [[bone-regeneration/ridge-preservation/araujo-2009-ridge-alterations-flap-vs-flapless]] — animal histology: flapless extraction does not by itself preserve the ridge.
