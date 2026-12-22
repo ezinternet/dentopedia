@@ -22,17 +22,17 @@ relations:
 
 First RCT (n=30 patients, maxilla and mandible, mostly posterior vertical defects) comparing CAD/CAM Ti mesh alone (Mesh−, n=15) vs CAD/CAM Ti mesh + cross-linked collagen membrane (Mesh+, n=15) for GBR; primary outcome was healing complications at 6-month re-entry.
 
-Healing complications were 33.3% (Mesh−) vs 13.3% (Mesh+), p=0.39; exposure rate 26.7% vs 6.7%; regeneration rate 74.3% vs 82.3%, p=0.44; VBG 4.7 vs 6.4 mm, p=0.08 — all trends favor membrane addition but no outcome reached statistical significance.
+Healing complications were 33.3% (Mesh−) vs 13.3% (Mesh+), p=0.39; exposure rate 26.7% vs 6.7%; regeneration rate 74.3% vs 82.3%, p=0.44; VBG 4.7 vs 6.4 mm, p=0.08 — these trends favor the membrane, but surgical/technical complications ran the other way (13.3% vs 26.7%, p=0.65) and no outcome reached statistical significance.
 
-The study was underpowered (n=15/group) and both noninferiority and superiority testing were inconclusive; the numerical signals — particularly halved complications and nearly doubled VBG trend — support treating membrane addition as the clinical default pending a larger trial.
+The study was underpowered (n=15/group) and both noninferiority and superiority testing were inconclusive; the numerical signals (fewer healing complications, VBG 6.4 vs 4.7 mm) are hypotheses for a larger trial, not evidence for a clinical default.
 
 ## 세줄요약
 
 첫 RCT(n=30명, 상·하악 주로 구치부 수직 결손): CAD/CAM Ti 메시 단독(Mesh−, n=15) vs Ti 메시+가교화 콜라겐막(Mesh+, n=15) 비교; 6개월 재진입 시 치유 합병증이 1차 결과.
 
-치유 합병증 33.3%(Mesh−) vs 13.3%(Mesh+), p=0.39; 노출률 26.7% vs 6.7%; 재생률 74.3% vs 82.3%, p=0.44; 수직 골증대(VBG) 4.7 vs 6.4 mm, p=0.08 — 모든 지표가 막 추가군에 유리하나 통계적 유의성 없음.
+치유 합병증 33.3%(Mesh−) vs 13.3%(Mesh+), p=0.39; 노출률 26.7% vs 6.7%; 재생률 74.3% vs 82.3%, p=0.44; 수직 골증대(VBG) 4.7 vs 6.4 mm, p=0.08 — 막 추가군이 수치상 유리하나 수술 중 합병증은 반대 방향(13.3% vs 26.7%, p=0.65)이고 모두 유의성 없음.
 
-연구는 표본 수 부족(그룹당 n=15)으로 비열등성·우월성 모두 inconclusive — 합병증 절반 감소와 VBG 경향을 고려해 막 추가를 임상 기본값으로 적용하는 것이 타당.
+연구는 표본 수 부족(그룹당 n=15)으로 비열등성·우월성 모두 inconclusive — 막 추가를 임상 기본값으로 삼을 근거로는 부족하며 더 큰 시험이 필요.
 
 ## Summary
 
@@ -44,7 +44,7 @@ This RCT is the **first study comparing CAD/CAM customized Ti mesh with vs witho
 
 Both groups used the same 50:50 autologous bone + xenograft (Zcore).
 
-**Answer**: Membrane addition is **not proven necessary** (noninferiority inconclusive), but **numerically superior** across all outcomes — roughly halving complications (33% → 13%), reducing severe pseudo-periosteum (Type 3: 26.7% → 6.7%), improving regeneration rate (74.3% → 82.3%), and increasing VBG (4.7 → 6.4 mm). The study was **underpowered** (n=15/group) — these trends are real but the trial cannot confirm them statistically. Clinical interpretation: adding a membrane is probably beneficial and should be considered the default.
+**Answer**: Membrane addition is **not proven necessary** (noninferiority inconclusive), but **numerically better** for most healing and bone outcomes (but not for surgical/technical complications, 13.3% → 26.7%) — roughly halving complications (33% → 13%), reducing severe pseudo-periosteum (Type 3: 26.7% → 6.7%), improving regeneration rate (74.3% → 82.3%), and increasing VBG (4.7 → 6.4 mm). The study was **underpowered** (n=15/group) — so these trends may be chance. Clinical interpretation: the choice remains open.
 
 ## Key Contributions
 
@@ -74,7 +74,7 @@ Both groups used the same 50:50 autologous bone + xenograft (Zcore).
 | Implant survival | 94.0% | 97.0% | NS |
 
 **Noninferiority**: inconclusive for healing complications (CI: −0.44 to 0.17) and RR (CI includes Δ and 0).  
-**Superiority**: no significant differences, but all trends favor Mesh+.
+**Superiority**: no significant differences, and trends were mixed (healing favors Mesh+, surgical/technical complications favor Mesh−).
 
 ## Related Papers
 
