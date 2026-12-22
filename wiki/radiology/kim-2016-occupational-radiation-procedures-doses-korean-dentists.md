@@ -69,5 +69,5 @@ Lead apron usage was higher among male dentists. Female dentists in provincial a
 ## Related Papers
 
 - [[radiology/gijbels-2005-dosimetry-digital-panoramic-occupational-exposure]] — physics basis: 1 m scatter dose from panoramic units predicts low annual operator dose
-- [[radiology/kabier-2025-xray-radiation-exposure-open-dental-clinics-tld]] — Iraq open-clinic TLD study: 5.6 mSv/y vs Korea 0.18 mSv/y — difference attributable to structural shielding
+- [[radiology/kabier-2025-xray-radiation-exposure-open-dental-clinics-tld]] — Iraq open-clinic TLD study: 5.6 mSv/y vs Korea 0.18 mSv/y — cross-study contrast; country, dosimeter position and shielding all differ
 - [[radiology/benavides-2023-patient-shielding-dentomaxillofacial-radiography]] — AAOMR: lead aprons/thyroid shields not needed; consistent with the very low doses seen here
