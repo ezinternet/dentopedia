@@ -25,42 +25,37 @@ relations:
 ---
 
 > [!warning] abstract-only — full text not retrieved
-> Evidence summarized from PubMed abstract only (papers/pliatkute-2026-prf-immediate-implant-gap-sr.txt). Effect estimates, methods, and risk of bias cannot be verified from this source.
+> Content below comes from the PubMed abstract (PMID 41378897).
 
 ## Three-line Summary
 
-Systematic review (abstract-only) evaluating platelet-rich fibrin for peri-implant gap filling in immediate implant placement.
+PRISMA systematic review of 7 human studies (searches to 19 November 2024) on platelet-rich fibrin (PRF) for the peri-implant gap in single-unit immediate implants: 2 studies vs blood clot, 2 vs collagen plus bone substitute, 3 vs bone substitute alone.
 
-From abstract alone, PRF is proposed as a potential adjunct for peri-implant gap management, but quantitative effects and certainty of evidence remain unknown.
+Implant stability slightly favoured PRF over blood clot and over collagen plus bone substitute but was lower than with bone substitute alone; one study found better crestal bone with PRF, another found more buccal resorption than with deproteinized bovine bone or beta-tricalcium phosphate, and pocket depths did not differ significantly.
 
-Clinical implication: consider as hypothesis-generating pending full-text retrieval; do not rely on it for definitive recommendations.
+The authors call PRF effective, yet report no significant differences between materials across studies and follow-up; the abstract gives no pooled estimate or risk-of-bias result.
 
 ## 세줄요약
 
-즉시식립 시 peri-implant gap 충전에 PRF 사용을 평가한 체계적 문헌고찰(초록만 확인).
+단일 치아 즉시식립의 임플란트 주위 간극 (Peri-implant Gap)에 혈소판 풍부 피브린 (Platelet-Rich Fibrin, PRF)을 쓴 사람 연구 7편의 체계적 문헌고찰(2024-11-19까지 검색): 혈병 대비 2편, 콜라겐+골대체재 대비 2편, 골대체재 단독 대비 3편.
 
-초록상으로는 PRF가 gap 관리의 보조 수단이 될 가능성이 있으나, 효과 크기 및 근거 확실성은 확인 불가.
+임플란트 안정성 지수 (Implant Stability Quotient, ISQ)는 혈병 및 콜라겐+골대체재보다 PRF가 약간 높았지만 골대체재 단독보다는 낮았다. 변연골이 더 좋았다는 연구 1편과 협측 흡수가 더 컸다는 연구 1편이 엇갈리고, 탐침 깊이는 유의차가 없었다.
 
-임상적 의의: 전문 확보 전까지 가설적 근거로만 취급하며, 확정적 권고에는 사용하지 말 것.
+저자는 PRF가 효과적이라고 결론지었으나 재료 간 유의차는 없었다고 함께 보고했다. 초록에는 통합 추정치나 비뚤림 평가 결과가 없다.
 
-## Summary
+## Results (abstract)
 
-abstract-only systematic review addressing PRF for peri-implant gap filling at immediate implant placement. No extractable quantitative outcomes or risk-of-bias details from the available text.
+| Comparison | Finding |
+|---|---|
+| PRF vs blood clot (2 studies) | ISQ slightly higher with PRF |
+| PRF vs collagen + bone substitute (2) | ISQ slightly higher with PRF; one study reported significantly better crestal bone |
+| PRF vs bone substitute alone (3) | ISQ lower with PRF; one study reported more buccal resorption than DBB or β-TCP |
+| Peri-implant pocket depth | Generally lower in controls, not significant |
 
-## Key Contributions
+## Limitations
 
-- Focuses specifically on PRF for peri-implant gap filling in immediate implant placement.
-- Adds to the gap-grafting literature base pending full-text appraisal.
-
-## Methodology
-
-- Design inferred as systematic review from title/abstract context.
-- Full methods (search strategy, inclusion/exclusion, PICOS, synthesis) not available (abstract-only).
-
-## Results
-
-- No specific numeric outcomes extractable from abstract-only text.
-- Conclusion direction not determinable with confidence from available material.
+- Abstract-only record: no effect sizes, follow-up lengths or risk-of-bias ratings.
+- Seven small, heterogeneous comparisons.
 
 ## Related Papers
 
