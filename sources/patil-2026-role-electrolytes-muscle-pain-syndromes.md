@@ -66,7 +66,7 @@ The adult null result is a negative signal for systemic magnesium in TMD myalgia
 
 - Heterogeneity in population, magnesium salt (citrate, oxide, bisglycinate, sulphate), and duration; small samples; some older trials with incomplete reporting.
 - Extrapolation from systemic cramps to TMD is inferential; evidence for sodium, calcium, potassium is sparse.
-- Source inconsistency: the abstract reports the pregnancy pooled estimate as RR 1.35 for a reduction in cramp frequency without stating the direction convention (an RR above 1 would usually indicate more events); the text does not clarify. Treat the magnitude with caution. Nocturnal N is given as about 396 (abstract) and nearly 400 (text).
+- Direction of the pregnancy estimate: per the forest-plot legend, RR 1.35 is the ratio for achieving at least 50% reduction in cramp frequency, so a value above 1 favors magnesium (the abstract does not say this). Nocturnal N is given as about 396 (abstract) and nearly 400 (text).
 - Future: well-powered placebo-controlled magnesium trials in TMD myofascial pain, systemic and local routes.
 
 ## 6. Related Work
