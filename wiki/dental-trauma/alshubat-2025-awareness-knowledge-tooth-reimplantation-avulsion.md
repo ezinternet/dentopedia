@@ -16,8 +16,6 @@ tags: [avulsion, tooth-reimplantation, awareness, knowledge, first-aid, dental-t
 relations:
   - target: dental-trauma/jain-2025-avulsed-tooth-storage-media-pdl-viability
     type: extends
-  - target: dental-trauma/kumari-2025-effect-splinting-outcomes-replantation-avulsed
-    type: related
 ---
 
 ## Three-line Summary
