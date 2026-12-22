@@ -255,6 +255,12 @@ Alghauli et al. (2025), a SR+MA, found that RMC (polymer-infiltrated ceramic net
 
 ---
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[veneers/al-akhali-2017-fracture-resistance-ceramic-polymer-occlusal]] [in-vitro] — in-vitro study of 64 premolars with ultra-thin occlusal veneers: lithium disilicate and reinforced lithium silicate resisted higher loads than polymer-based materials, and all survived 1.2 million cycles. Relevant to minimal-thickness designs bonded to enamel.
+
 ## Related Papers
 
 - [[veneers/klein-2025-ceramic-laminate-veneer-survival-complications-sr-ma]] — primary source for survival and complication data across all four ceramic materials; 29 studies, 7,753 veneers; extends and supersedes Morimoto 2016 in scope
