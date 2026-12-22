@@ -95,6 +95,15 @@ Clinical bottom line: prosthesis configuration and primary stability — not loa
 
 5. **신선 발치와 즉시식립 + 즉시 임시보철 (심미부)** — 디지털 워크플로(IOS+CBCT, static CAIS, 기성 임시치아)로 1년 생존 90%, 심미 양호(Donker 2025). 단 조기실패 3/30이 발생하므로 **1차 안정성·발치와 형태·연조직 두께로 증례 선별 필수**, 모든 즉시식립에 일반화 금지. [미검증] → [[overviews/immediate-implant-decision-ladder]]·[[overviews/type-1a-immediate-placement-immediate-loading-decision]] 연계.
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[implants/short-narrow/pachiou-2026-narrow-diameter-implants-immediate-loading-sr-ma]] [sr+ma] — meta-analysis: immediate vs early/delayed loading of narrow implants (≤3.5 mm) under fixed restorations did not differ in failure (RR 1.41, 95% CI 0.66–3.00 under 5 years; RR 1.10, 95% CI 0.49–2.47 at 5 years or more). Certainty is low to very low and the intervals still allow a meaningful increase.
+- [[immediate-implant/loading-protocol/huynh-ba-2018-immediate-loading-vs-early-conventional]] [sr] — systematic review of 9 studies on patient-reported outcomes of immediately placed single implants: satisfaction was uniformly high with little difference between loading protocols, but only 3 of 9 studies were comparative.
+- [[complete-denture/ng-2026-prosthetic-outcomes-implant-assisted-maxillary-restorations-sr-ma]] [sr+ma] — meta-analysis of full-arch maxillary restorations: prosthesis loss 4.6% but complication-free prosthesis survival only 61.9%, similar for fixed and removable. Loading-protocol discussions should include maintenance burden, not survival alone.
+- [[implants/short-narrow/park-2023-narrow-regular-diameter-mandibular-overdentures]] [sr+ma] — meta-analysis of 8 studies: narrow and regular-diameter implants under mandibular overdentures did not differ in survival or marginal bone loss, and patients rated the narrow implants better.
+
 ## Gaps & Future Research
 
 - **단일 임플란트 오버덴처 즉시부하 RCT** — Kern 2018 단일 다기관 RCT 외 근거 희소. 정중 단일 임플란트의 즉시부하 안전역 미확정.
