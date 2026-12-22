@@ -13,37 +13,48 @@ source_collection: external
 tags: ['connective tissue graft', 'CTG', 'midfacial soft tissue', 'IIP', 'Cosyn']
 ---
 
+> [!warning] Correction (2026-12-22)
+> Re-read against the published abstract. Earlier versions gave a pooled benefit of "~0.4–0.7 mm", largest in thin biotype. The abstract reports 0.41 mm (95% CI 0.21–0.61). Thin biotype is the authors' recommendation for use, not a subgroup result reported there.
+
 ## Three-line Summary
-SR+MA by the Cosyn group (5 RCTs + 3 NRSs, 409 implants: IIP+CTG 246 vs IIP-only 163, mean follow-up ≥12 months) assessing the effect of connective tissue grafting on vertical midfacial soft tissue change at single immediate implant placement.
 
-IIP+CTG significantly reduced midfacial recession compared with IIP alone; the pooled benefit was ~0.4–0.7 mm in midfacial soft tissue level preservation.
+SR+MA (5 RCTs + 3 non-randomized studies, 409 single immediate implants: 246 with and 163 without a connective tissue graft (CTG); mean follow-up 12–108 months; search to January 2020; only the RCTs were pooled).
 
-CTG is indicated particularly in thin-biotype cases or when buccal bone loss risk is present, and this SR+MA provides the core evidence base for that recommendation in Type 1A esthetic-zone protocols.
+CTG gave 0.41 mm less vertical midfacial soft-tissue change (95% CI 0.21–0.61, p<0.001), and the risk of ≥1 mm midfacial asymmetry was about 12 times lower (RR 12.10, 95% CI 2.57–56.91); PES, marginal bone level and probing depth did not differ.
+
+The authors make a moderate (GRADE) recommendation to consider CTG when recession risk is elevated (thin biotype, buccal bone <0.5 mm); only one RCT was at low risk of bias.
 
 ## 세줄요약
-Cosyn 그룹 SR+MA (5 RCT + 3 NRS, n=409 임플란트 IIP+CTG 246 vs IIP-only 163, 추적 ≥12개월); 단일 즉시식립 시 결합조직이식이 협측 수직 연조직 변화에 미치는 효과를 평가.
 
-IIP+CTG 군이 IIP 단독 대비 midfacial recession을 유의하게 감소; 풀링된 이득은 연조직 수준 보존 약 0.4–0.7 mm.
+단일 즉시식립에서 결합조직이식 (Connective Tissue Graft, CTG) 유무를 비교한 체계적 문헌고찰·메타분석 (Systematic Review and Meta-Analysis, SR+MA): RCT 5편+비무작위 3편, 임플란트 409개(CTG 246, 무이식 163), 평균 추적 12–108개월; 통합은 RCT만 사용.
 
-thin biotype 또는 협측 골결손 위험 증례에서 CTG 추가 권장; Type 1A 심미부 프로토콜의 핵심 근거.
+CTG군의 순측 중앙 수직 연조직 변화가 0.41 mm 적었고 (95% CI 0.21–0.61, p<0.001) 1 mm 이상 비대칭 위험은 약 12배 낮았다 (RR 12.10, 95% CI 2.57–56.91); 핑크 심미 점수 (Pink Esthetic Score, PES)·변연골·탐침깊이는 차이 없음.
+
+저자는 퇴축 위험이 높을 때(얇은 치은, 협측골 0.5 mm 미만) CTG를 고려하라고 중등도(GRADE)로 권고했으며, 비뚤림 위험이 낮은 RCT는 1편뿐이다.
 
 ## Summary
-To assess effect of CTG (connective tissue graft) on vertical midfacial soft tissue change at buccal aspect following single IIP. PubMed/WoS/EMBASE/Cochrane to Jan 2020. RCTs and NRSs comparing IIP+CTG vs IIP without CTG, mean follow-up ≥12 mo. MAs on RCT data.
+Seyssens et al. (Cosyn group) quantified what a CTG adds to a single immediate implant. The mean midfacial gain is modest, but clinically visible asymmetry became much rarer, with a wide confidence interval. The composite esthetic score did not improve.
 
 ## Key Contributions
-- 핵심 데이터는 Results 섹션 참조.
-- 자세한 contribution은 원문 Introduction/Discussion 참고.
+- Pooled RCT estimate of the CTG effect: 0.41 mm
+- Converts a small mean difference into a clinical risk (≥1 mm asymmetry)
+- Shows no PES benefit
 
 ## Methodology
-PRISMA. Two reviewers. RoB Cochrane (RCT) and ROBINS-I (NRS). Random-effects MA.
+PubMed, Web of Science, Embase, Cochrane plus manual search to January 2020; 1,814 records → 8 studies; mean follow-up ≥12 months. **Abstract-level extraction**: the held PDF contains the abstract and references only, so per-study data and methods details could not be checked.
 
 ## Results
-- 5 RCTs + 3 NRSs included; 409 implants (IIP+CTG 246, IIP 163).
-- IIP+CTG: vertical midfacial soft tissue change significantly smaller (less recession).
-- Pooled effect favors CTG by ~0.4–0.7 mm in midfacial level preservation.
+
+| Outcome | CTG vs no CTG |
+|---|---|
+| Vertical midfacial soft-tissue change | 0.41 mm less (95% CI 0.21–0.61), p<0.001 |
+| ≥1 mm midfacial asymmetry | RR 12.10 higher without CTG (95% CI 2.57–56.91), p=0.002 |
+| Bleeding on probing | MD −17% (95% CI −35% to 1%), p=0.06 |
+| PES, marginal bone level, probing depth | NS |
+| Horizontal midfacial change, papilla height | Inconclusive |
 
 ## Clinical Relevance
-Thin biotype 또는 협측 골 결손 risk가 있는 IIP에서 CTG 동반이 midfacial recession 예방에 유효. Type 1A esthetic zone에서 standard add-on으로 권장하는 group도 있음. 본 SR+MA가 그 근거 제공.
+Use CTG selectively when recession risk is elevated. It protects the midfacial level; it has not been shown to raise the overall esthetic score.
 
 ## Related Papers
 - [[immediate-implant/esthetic-soft-tissue/azadi-2025-soft-tissue-grafting-immediate-implant-bayesian-nma]] — soft tissue graft NMA — CTG vs 대체재
@@ -51,5 +62,5 @@ Thin biotype 또는 협측 골 결손 risk가 있는 IIP에서 CTG 동반이 mid
 - [[immediate-implant/esthetic-soft-tissue/pitman-2022-immediate-implant-provisionalization-sr-ma]] — Cosyn 시리즈 — immediate provisionalization
 
 ## Sources
-- Source: 
+- Source: `seyssens-2021-immediate-implant-connective-tissue-graft-sr-ma.md`
 - PDF: `seyssens-2021-immediate-implant-connective-tissue-graft-sr-ma.pdf`
