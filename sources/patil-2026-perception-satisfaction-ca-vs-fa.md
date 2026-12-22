@@ -37,11 +37,11 @@ n=120(그룹당 60명) 12개월 전향 코호트(4 시점): CA가 심미 만족(
 - Aesthetics "excellent" (VAS ≥80) at 12mo: CA 78.3% vs FA 41.7% (p<0.001)
 - Comfort VAS at 12mo: CA 7.8±1.4 vs FA 5.9±1.6 (p<0.001)
 - Pain VAS at T1 (3mo): CA 3.2±1.1 vs FA 5.8±1.4 (p<0.001); converges by T3 (12mo)
-- OHIP-14 at 3mo: CA 21.4±5.8 vs FA 26.8±6.2 (p<0.001); at 12mo: NS (p=0.156) — converged
+- OHIP-14 at 3mo: CA 21.4±5.8 vs FA 26.8±6.2 (p<0.001); at 12mo: NS (p=0.156 in Results; the abstract gives p=0.342) — converged; group×time p=0.012
 - White spot lesions: CA 11.7% vs FA 31.7% (p=0.008)
 - Plaque index at 6mo: CA 1.2±0.5 vs FA 1.8±0.6 (p<0.001)
 - TSQ at 12mo: CA 82.4±8.7 vs FA 71.3±9.8 (p<0.001)
-- Self-reported wear: 21.8±1.2 h/day (above population 36% compliance rate)
+- Self-reported wear: 21.8±1.2 h/day (self-report; may be overestimated)
 
 ## 3. Methodology
 
