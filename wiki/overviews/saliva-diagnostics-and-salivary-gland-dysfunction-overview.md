@@ -28,10 +28,11 @@ source_wiki:
 > - **감별의 축**: 구강건조 호소 시 약물성(항우울·항고혈압·GLP-1) vs 쇼그렌(Sjögren) vs 방사선 vs 노화를 나눠야 함 — 쇼그렌은 항-SSA/Ro 등 자가항체 패널로 배제([[shiboski-2016-acr-eular-sjogren-classification-criteria]]), 항고혈압제는 유량 감소 근거([[ramirez-martinez-acitores-2020-antihypertensive-xerostomia-salivary-flow-sr]]).
 > - **두 축의 연결점**: 침샘 기능(유량)이 무너지면 진단 매체(내용)의 질도 떨어진다 — hyposalivation은 시료 표준화를 방해. 표준화(수집·보존·기준치 부재)가 침 진단 임상화의 최대 장벽.
 > - **임상 takeaway**: (1) 구강건조 = 약물력부터 확인(특히 다약제·GLP-1), (2) 필요 시 쇼그렌 패널로 감별, (3) 관리는 원인약 조정·sialagogue·타액대체제(항균성 미흡, ≤4h)로 대증, (4) 침 진단은 유망하나 표준화 전까지 보조적.
+> - **[2026-12-23 보강] 유량 감소의 임상적 의미는 결과마다 다르다**: 일차성 쇼그렌 증후군 환자의 임플란트는 5년간 **전부 생존**, 변연골·탐침깊이도 대조군과 차이 없음(Hosseini 2024, 23명 vs 24명) — 구강건조는 임플란트 금기 사유가 아니다. 반대로 약물관련 악골괴사(Medication-Related Osteonecrosis of the Jaw, MRONJ)에서는 타액 유량 감소가 유량을 잰 4편 중 3편에서 유의하게 연관(Suryani 2023) — 원인인지 동반 현상인지는 모른다.
 
 ## Three-line Summary
 
-Cross-paper synthesis of 13 papers framing saliva along two clinical axes — (A) content: saliva as a non-invasive diagnostic medium (salivaomics, exosomics, EFIRM liquid biopsy, OSCC/PSA/diabetes biomarkers, wearable sensors) and (B) flow: salivary-gland secretory function and its failure in xerostomia/hyposalivation via the GPCR→IP3R→SOCE→AQP5 calcium-signaling cascade.
+Cross-paper synthesis of 15 papers framing saliva along two clinical axes — (A) content: saliva as a non-invasive diagnostic medium (salivaomics, exosomics, EFIRM liquid biopsy, OSCC/PSA/diabetes biomarkers, wearable sensors) and (B) flow: salivary-gland secretory function and its failure in xerostomia/hyposalivation via the GPCR→IP3R→SOCE→AQP5 calcium-signaling cascade.
 
 Salivary MMP-9 drops 588→132 ng/mL after OSCC surgery; EFIRM electrochemistry detects EGFR ctDNA and SARS-CoV-2 in ~30 min on 40–50 µL; persistent xerostomia affects 10–50% of the population with no FDA-approved permanent cure; semaglutide (GLP-1 agonist) is a newly reported hyposalivation cause (3 cases, reversible); and 20–30% salivary–plasma proteome overlap positions saliva as a systemic health mirror.
 
@@ -39,7 +40,7 @@ The axes are coupled: reduced flow degrades the diagnostic medium — hyposaliva
 
 ## 세줄요약
 
-13편 종합 — 침을 두 임상 축으로 정리: ① 내용물 축(살리바오믹스·엑소좀·EFIRM 액체생검, OSCC/PSA/당뇨 바이오마커, 웨어러블 구강센서), ② 유량 축(GPCR→IP3R→SOCE→아쿠아포린5(AQP5) Ca²⁺ 신호축과 그 고장인 구강건조증/타액저하).
+15편 종합 — 침을 두 임상 축으로 정리: ① 내용물 축(살리바오믹스·엑소좀·EFIRM 액체생검, OSCC/PSA/당뇨 바이오마커, 웨어러블 구강센서), ② 유량 축(GPCR→IP3R→SOCE→아쿠아포린5(AQP5) Ca²⁺ 신호축과 그 고장인 구강건조증/타액저하).
 
 침 MMP-9는 구강편평세포암(OSCC) 수술 후 588→132 ng/mL 감소; EFIRM 전기화학 센서는 40–50 µL에서 ~30분 내 EGFR ctDNA 검출; 지속성 구강건조 유병률 10–50%이며 완치약 없음; 세마글루타이드(Semaglutide, GLP-1 작용제)가 타액저하 신규 원인으로 보고됨(3례, 중단 시 가역).
 
@@ -66,6 +67,15 @@ Saliva occupies two distinct but coupled clinical roles. As a **diagnostic mediu
 - **Epidemiology & causes**: persistent xerostomia 10–50% (women ≤30%, elderly ≤50%); leading cause is drugs (>400 xerogenic agents), then Sjögren's, radiation, aging; no permanent FDA-approved cure — sialagogues (pilocarpine, cevimeline) are palliative with systemic side effects.
 - **New drug entrant**: semaglutide (GLP-1 receptor agonist) — first reported hyposalivation (3 cases, mean modified Schirmer 9 mL/3 min, reversible on discontinuation or managed with pilocarpine) ([[mawardi-2023-semaglutide-associated-hyposalivation-case-series]]).
 - **Clinical outcomes & modifiers in wiki**: xerostomia dental-treatment outcomes ([[poudel-2026-xerostomia-dental-treatment-outcomes-sr]]); antihypertensive drugs reduce salivary flow ([[ramirez-martinez-acitores-2020-antihypertensive-xerostomia-salivary-flow-sr]]); Sjögren chemosensory/oral disorders ([[sijan-gobeljic-2020-sjogren-chemosensory-oral-disorders-cross-sectional]]).
+
+### Added 2026-12-23 — what does low flow actually predict?
+
+| Paper | Design | Finding |
+|---|---|---|
+| [[implants/survival/hosseini-2024-sjogren-implant-prosthesis-5year-prospective]] | prospective, 5 years, 23 primary Sjögren's patients vs 24 controls | all implants survived in both groups; bone loss, probing depth and prosthetic complications did not differ, despite lower salivary flow (p<0.001), more caries experience (DMFT p=0.008) and worse quality of life (OHIP p<0.001) |
+| [[drug/mronj/suryani-2023-are-medication-induced-salivary-changes]] | SR, 10 observational studies, 272 MRONJ cases | reduced flow associated with MRONJ in 3 of the 4 studies that measured it; single-study salivary markers (IL-6, MMP9) unvalidated |
+
+Low flow damages teeth more clearly than it damages implants, which makes implants a reasonable option once teeth are lost to hyposalivation. With 47 participants the Hosseini study cannot exclude a modest increase in peri-implant disease. The MRONJ association is hypothesis-generating: the same drugs and illnesses can lower flow and cause necrosis.
 
 ## Clinical Decision Path — the patient complaining of dry mouth
 
@@ -108,4 +118,7 @@ Saliva occupies two distinct but coupled clinical roles. As a **diagnostic mediu
 
 - [[oral-medicine/salivary-chemosensory/alhejoury-2021-artificial-saliva-xerostomia-narrative-review]] — Narrative review: sialogogue/substitute catalogue (pilocarpine 5–10mg 3–4×/day, cevimeline 30mg/day, electrostimulation 3–4× flow) — practical options list, not graded evidence
 - [[oral-medicine/salivary-chemosensory/sardellitti-2023-xerostomia-pharmacological-traditional-medicine-overview]] — Narrative overview (2012–2021): no drug class or traditional medicine has robust xerostomia efficacy; ~30% incidence at ≥65y (61% with polypharmacy) — persistent guideline void
+### 신규 추가 (2026-12-23)
+- [[implants/survival/hosseini-2024-sjogren-implant-prosthesis-5year-prospective]] — 일차성 쇼그렌 환자 임플란트 5년 전부 생존
+- [[drug/mronj/suryani-2023-are-medication-induced-salivary-changes]] — 타액 유량 감소와 MRONJ 연관 (4편 중 3편)
 
