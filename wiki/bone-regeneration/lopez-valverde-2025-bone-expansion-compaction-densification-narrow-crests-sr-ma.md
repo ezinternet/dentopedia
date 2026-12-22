@@ -30,17 +30,17 @@ relations:
 
 PROSPERO-registered SR+MA (10 studies, n=241; 5 RCTs + 5 observational) pooling bone density (BD), crestal expansion (CE), and implant stability quotient (ISQ) for ridge expansion, compaction, and osteodensification in adults with horizontal atrophy ≤2.5 mm.
 
-All three outcomes significantly favored the experimental techniques: BD SMD −0.71 (p=0.002, I²=0%, trustworthy), CE SMD −1.12 after sensitivity test (p=0.04, I²≥75%), ISQ SMD −8.88 (p=0.0005, I²=96%); CE and ISQ results carry high heterogeneity and funnel-plot asymmetry.
+All three outcomes significantly favored the experimental techniques: BD SMD −0.71 (p=0.002, I²=0%, but only 2 studies, one of them a pre–post comparison), CE SMD −1.12 after sensitivity test (p=0.04, I²≥75%), ISQ SMD −8.88 (p=0.0005, I²=96%); CE and ISQ results carry high heterogeneity and funnel-plot asymmetry.
 
-Clinical and preclinical evidence conflict — preclinical models show no BIC/osseointegration gain and one RCT reported implant failures from over-densification; these techniques should be used cautiously and reserved when staged augmentation is not feasible.
+Clinical and preclinical evidence conflict — preclinical models show no BIC/osseointegration gain and one RCT attributed 3 implant failures to over-densification; the authors conclude the techniques "could be useful and reliable" but call for better-designed studies.
 
 ## 세줄요약
 
 PROSPERO 등록 SR+MA(10편, n=241, RCT 5+관찰 5): 수평위축 ≤2.5 mm 성인에서 골확장(Ridge Expansion)·압축(Compaction)·골밀도화(Osteodensification, ODT)의 골밀도(Bone Density, BD)·치조정확장(Crestal Expansion, CE)·임플란트안정성지수(Implant Stability Quotient, ISQ) 통합.
 
-BD SMD −0.71(p=0.002, I²=0%·신뢰도 높음)·CE SMD −1.12(민감도 분석 후 p=0.04, I²≥75%)·ISQ SMD −8.88(p=0.0005, I²=96%); CE·ISQ는 이질성·출판편향 고위험.
+BD SMD −0.71(p=0.002, I²=0%이나 2편뿐이고 1편은 전후 비교)·CE SMD −1.12(민감도 분석 후 p=0.04, I²≥75%)·ISQ SMD −8.88(p=0.0005, I²=96%); CE·ISQ는 이질성·출판편향 고위험.
 
-임상과 전임상 간 상충(전임상은 골임플란트접촉률, Bone-to-Implant Contact, BIC·골통합 개선 없음; 과밀도화로 임플란트 실패 1건 RCT 보고) — 기법 경험 충분 시에만 사용, 단계적 골증대가 가능한 경우 우선.
+임상과 전임상 간 상충(전임상은 골임플란트접촉률, Bone-to-Implant Contact, BIC·골통합 개선 없음; RCT 1편이 임플란트 실패 3건을 과밀도화 탓으로 보고) — 저자 결론은 유용·신뢰 가능하다는 쪽이나 더 잘 설계된 연구가 필요하다고 함.
 
 ## Summary
 
@@ -49,8 +49,8 @@ This systematic review with meta-analysis (Frontiers in Bioeng. Biotechnol., 202
 ## Key Contributions
 
 - Consolidates expansion + compaction + osseodensification under one **"narrow ridge"** indication and quantifies BD, CE, and ISQ in a single analysis — a one-stop effect-size reference for the no-staged-graft pathway.
-- Cleanly stratifies trust by outcome: BD I²=0% (homogeneous, fixed-effect) vs CE I²≥75% and ISQ I²=96% (random-effects, plus publication bias).
-- Foregrounds the **clinical-vs-preclinical contradiction**: clinical pooling favors densification, but sheep/porcine/murine models show no BIC or osseointegration gain, and one RCT (Rizk 2024) attributed 3 implant failures to over-densifying the narrow crest (reduced blood supply, heat) — leading the authors to position these techniques behind GBR / bone blocks / crestal split when those are feasible.
+- Cleanly stratifies trust by outcome: BD I²=0% (homogeneous, fixed-effect, only 2 studies) vs CE I²≥75% and ISQ I²=96% (random-effects, plus publication bias).
+- Foregrounds the **clinical-vs-preclinical contradiction**: clinical pooling favors densification, but sheep/porcine/murine models show no BIC or osseointegration gain, and one RCT (Rizk 2024) attributed 3 implant failures to over-densifying the narrow crest (reduced blood supply, heat) and recommends expansion only when GBR, bone blocks, or crestal split are not feasible. That ranking is Rizk 2024's, as cited in the discussion; López-Valverde's own conclusion is favourable ("could be useful and reliable"), pending better studies.
 
 ## Methodology
 
