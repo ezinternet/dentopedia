@@ -61,7 +61,7 @@ The three-way syringe is a real aerosol generator, but the aerosol is instrument
 - 6 aerosol-producing procedures (% of procedure time aerosol detected): ultrasonic scaling 12.7%, **3-in-1 air only 24.8%, 3-in-1 air+water 75.3%**, high-speed drilling 40.1%, slow-speed drilling 49.9%, surgical drilling 55.6%. (Abstract cites 42.9% as the overall 3-in-1 air+water figure.)
 - High-speed drilling produced the most aerosol (median 118.38 /cm³).
 - Size distributions for ultrasonic scaling, 3-in-1 air/air+water, and surgical drilling **matched** phantom controls → instrument-derived, non-salivary.
-- High and slow speed drilling **differed** from phantom controls (e.g., slow-speed Mode1 mean diff log σ 0.17, P=5.54×10⁻⁴) → unexplained salivary aerosol.
+- High and slow speed drilling **differed** from phantom controls (e.g., slow-speed Mode1 mean diff log σ 0.17, P=5.54×10⁻⁸) → unexplained salivary aerosol.
 
 ## 5. Limitations and Future Work
 
