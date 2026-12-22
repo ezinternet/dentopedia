@@ -1,0 +1,49 @@
+{
+  "overview": "high-insertion-torque-primary-stability-crestal-bone-overview",
+  "date": "2026-12-23",
+  "title": "고토크와 치조정골 — 리콜",
+  "source_wiki": [
+    "wiki/overviews/high-insertion-torque-primary-stability-crestal-bone-overview.md"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "q": "같은 고토크(≥45–50 Ncm)가 한 연구에서는 해롭고 다른 연구에서는 좋게 나온 이유는?",
+      "opts": [
+        "토크 측정기의 오차 때문",
+        "토크는 골이 저항한 값을 읽은 것이라, 치밀한 하악 치조정과 위축·연질골에서 의미가 다르기 때문",
+        "임플란트 직경이 달랐기 때문",
+        "추적 기간과 무관하게 고토크는 항상 해롭기 때문"
+      ],
+      "ans": 1,
+      "rat": "삽입 토크(IT)는 술자가 주는 용량이 아니라 저항한 골을 읽은 값이다. 치밀한 하악에서는 고토크군 누적 성공률 91.3% vs 98.2%(Marconcini 2018, 3년)로 불리했고, 위축 무치악 하악에서는 ≥45 Ncm 군 생존율이 95%로 가장 높았다(Faot 2019). 평균내면 안 된다.",
+      "cite": "overviews/high-insertion-torque-primary-stability-crestal-bone-overview"
+    },
+    {
+      "id": "q2",
+      "q": "고토크에 의한 변연골 소실이 집중되는 부위는?",
+      "opts": [
+        "상악 구치부 해면골",
+        "임플란트 근단부",
+        "임플란트 계면 전체에 고르게",
+        "하악의 치밀한 치조정 피질골"
+      ],
+      "ans": 3,
+      "rat": "Aldahlawi 2018(>55 Ncm): 하악 2.12±1.99 mm vs 상악 0.25±0.65 mm, 약 8배. 해악은 임플란트 전체가 아니라 치조정 피질골에서 나타난다. 치밀한 하악에서는 ≥50 Ncm를 목표로 삼지 말고 피질 감압을 고려한다.",
+      "cite": "overviews/high-insertion-torque-primary-stability-crestal-bone-overview"
+    },
+    {
+      "id": "q3",
+      "q": "Lemos 2020 메타분석에서 고토크와 일반 토크의 생존율 차이가 비유의(RR 0.51, 95% CI 0.06–4.06)였다. 옳은 해석은?",
+      "opts": [
+        "고토크는 안전하다고 입증됐다",
+        "고토크는 생존율을 절반으로 줄인다",
+        "신뢰구간이 너무 넓어 효과가 없다고도 있다고도 말할 수 없다",
+        "연구 수가 많아 결론이 확정됐다"
+      ],
+      "ans": 2,
+      "rat": "신뢰구간이 0.06에서 4.06까지 걸쳐 있어 \"효과 없음\"이 아니라 \"정보 없음\"이다. 게다가 부호가 뒤집히는 집단을 함께 합쳤다. MBL 차이의 상한 0.44 mm도 임상적으로 사소하지 않다.",
+      "cite": "overviews/high-insertion-torque-primary-stability-crestal-bone-overview"
+    }
+  ]
+}
