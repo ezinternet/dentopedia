@@ -12,6 +12,9 @@ source_papers:
   - wiki/implants/surface/mehnert-2026-two-piece-zirconia-implant-2year-retrospective.md
   - wiki/implants/surface/balmer-2026-zirconia-titanium-implants-prosthetic-outcome-rct.md
   - wiki/implants/full-arch/alshahrani-2026-zirconia-full-arch-3300-5yr.md
+  - wiki/implants/peri-implantitis/moraschini-2026-prevalence-of-peri-implantitis-around.md
+  - wiki/radiology/mri/geibel-2019-artifact-properties-ceramic-titanium-mri.md
+  - wiki/prosthetic-materials/dasilva-2026-maxillary-lateral-incisor-agenesis-zirconia.md
 tags: [zirconia-implant, survival, marginal-bone-loss, PROM, synthesis]
 relations:
   - type: applies-to
@@ -38,6 +41,7 @@ relations:
 > - **2-piece ATZ 지르코니아 임플란트 2년 생존 100%(Mehnert 2026, 후향적, n=44, Zeramex XT)**: 2-piece ATZ 지르코니아도 올바른 시스템 선택 시 2년 생존 100%, MBL 0.20 mm, BOP 9.1%→1.1%(p=0.002); PEEK 나사 파절 0건. Mohseni 2024의 2-piece 불이익이 일부 시스템에서는 나타나지 않을 수 있음(제조사 재정지원·비교군 없음 한계).
 > - **보철 결과축 신규 RCT(Balmer 2026, 다기관, n=117, 1년)**: 2-piece ZrO₂ vs Ti 임플란트 나사유지형 단관 — 보철 생존율 양군 100%; 기술적 합병증 군간 유의차 없음. **임플란트 재료보다 크라운 디자인(베니어 vs 단일체)이 합병증 예측 인자로 더 강력.** 1년 MBL(1차 종료점)은 별도 보고.
 > - **전악 단일체 ZrO₂ CAFIP 5년 생존율 91.67%(Alshahrani 2026, 기공소 후향적, n=3300)**: 프레임워크 파절 38건(주 원인: 수직 공간 부족), 도재 칩핑 4건(하악 과잉 베니어), Ti 실린더 파절·탈락 0건; 연도별 실패 증가(1→5년 2→14건) — 장기 추적 필요. 수직 공간 확보가 가장 중요한 수정 가능 위험인자.
+> - **임플란트주위염 유병률 (2026-12-23 추가)**: 메타분석(Moraschini 2026, 지르코니아 891개)에서 3년 이하 2%, 3–5년 2%, 5년 초과 8%(95% CI 0–23%). 장기 구간은 신뢰구간이 넓어 티타늄보다 안전하다고 말할 수 없다.
 
 ## Three-line Summary
 
@@ -127,6 +131,14 @@ The first split-mouth RCT comparing peri-implant microbiome evolution on zirconi
 [[implants/full-arch/alshahrani-2026-zirconia-full-arch-3300-5yr]]: Retrospective cross-sectional analysis of 3300 screw-retained 3Y-TZP monolithic ZrO₂ CAFIPs from a Dubai commercial laboratory (2019–2024; maxillary 1900, mandibular 1400). 5-year cumulative survival 91.67% (life-table). Primary failure: framework fractures n=38 (insufficient vertical space); ceramic chipping n=4 (mandibular over-layering); Ti cylinder failures = **0**. Annual failure trend escalating (Year 1: 2 events → Year 5: 14 events).
 
 **Clinical implications**: Adequate vertical prosthetic space is the single most modifiable risk factor for full-arch ZrO₂ CAFIP longevity. Limiting porcelain veneering to the gingival zone eliminates chipping. The screw-retained Ti cylinder interface is mechanically reliable. The escalating failure trend flags need for 10-year follow-up data.
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[implants/peri-implantitis/moraschini-2026-prevalence-of-peri-implantitis-around]] [sr+ma] — meta-analysis of 19 studies (891 zirconia and 104 titanium implants): implant-level peri-implantitis around zirconia implants was 2% at ≤3 years, 2% at >3 to 5 years and 8% (95% CI 0%-23%) beyond that. This fills the missing disease endpoint above, but the long-term interval is too wide to claim protection.
+- [[radiology/mri/geibel-2019-artifact-properties-ceramic-titanium-mri]] [in-vitro] — in-vitro 3 T MRI study: ceramic implants were artifact-free with volume errors of about 5–6%, against 1314–2157% for titanium. It is a practical argument for zirconia when later head-and-neck MRI is likely.
+- [[prosthetic-materials/dasilva-2026-maxillary-lateral-incisor-agenesis-zirconia]] [in-vitro] — finite element study plus systematic review of 25 clinical studies on lateral-incisor agenesis: all configurations stayed under the mechanical failure threshold, and no clinical study used zirconia implants for this indication. Narrow zirconia implants at this site remain untested clinically.
 
 ## Gaps & Future Research
 - Few studies beyond 60 months; long-term fracture/abutment-screw data sparse.
