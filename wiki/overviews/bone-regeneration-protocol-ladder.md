@@ -179,6 +179,15 @@ Clinical takeaway: socket-defect-driven decision tree — intact 4-wall socket �
 - 동종골 (DemBone) — 미국 evidence rich이나 한국 가용성·종교적 issue로 제한.
 - Cytoplast dPTFE — 한국 정식 수입. 비용 1매 약 8-12만원.
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[bone-regeneration/vorovenci-2024-horizontal-ridge-augmentation-od-gbr-ridge-split-sr-ma]] [sr+ma] — meta-analysis of single arms: horizontal gain was 4.036 mm for GBR, 3.661 mm for ridge split and 2.151 mm for osseodensification, with implant survival around 99% for all. Osseodensification was used on wider ridges, so the ranking reflects indication as well as technique.
+- [[bone-regeneration/cucchi-2019-iti-gbr-consensus]] [consensus] — consensus of 14 clinicians: allow more than 6 months of healing for GBR and 9 months for severe defects, with flap passivation and soft-tissue management as the main safeguards. This is expert opinion.
+- [[bone-regeneration/brunello-2026-global-consensus-maintenance]] [consensus] — survey of 116 experts on the augmented edentulous maxilla: 44 of 94 statements reached consensus, including annual pocket charting and intraoral radiographs; experts disagreed on routine CBCT follow-up.
+- [[bone-regeneration/ridge-preservation/katanec-2026-histomorphometric-evaluation-of-socket-preservation]] [rct] — split-mouth RCT (n=9): simvastatin added to bovine xenograft did not change new bone at 3 months (31.0% vs 26.2%, p=0.45). There is no basis yet for adding a statin to socket grafts.
+
 ## Related Papers
 
 ### 신규 추가 (2026-12)
