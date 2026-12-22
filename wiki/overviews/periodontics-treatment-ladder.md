@@ -301,6 +301,14 @@ SRP 강한 권고; 전신 독시사이클린 추가 PPD 이득 0.2–0.4 mm(소)
 - [ ] `wiki/overviews/endo-perio-lesion-decision.md` — 치수치주복합병변 감별·처치 lookup (축 3b 깊이 확장).
 - [ ] `wiki/overviews/mucogingival-surgery-outcomes.md` — APF·FGG·CTG long-term RCT 메타 분석.
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[removable-partial-denture/gotfredsen-2021-removable-partial-prosthesis-periodontitis-sr]] [sr, abstract-only] — EFP workshop review: removable partial dentures raise plaque accumulation, but there is no strong evidence that they cause periodontal destruction by themselves. The deciding factor is supportive periodontal therapy, not avoidance of the denture.
+- [[periodontics/host-modulation/lundtorp-olsen-2026-probiotics-nspt-periodontal-db-rct]] [rct] — double-blind RCT (n=80; 61 completers, 12 weeks): probiotic lozenges with non-surgical therapy lowered bleeding (p=0.03) and the number of sites ≥5 mm (p=0.01), without attachment gain. Optional adjunct at most.
+- [[halitosis/silva-2017-periodontitis-associated-with-halitosis]] [sr+ma] — meta-analysis of 5 cross-sectional studies: periodontitis was associated with halitosis (OR 3.16, 95% CI 1.12–8.95). A halitosis complaint is a reason to probe, not proof of periodontitis.
+
 ## Related Overviews
 
 - [[overviews/restorative-margin-periodontal-interface-overview]] — Restorative Margin ↔ Periodontal Interface: Biologic Width, Margin Placement & FDP Health — 7-paper synthesis (synthesizes 7 newer papers that point to this page)
