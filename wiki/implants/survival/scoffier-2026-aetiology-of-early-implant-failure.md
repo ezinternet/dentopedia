@@ -17,8 +17,6 @@ tags: [early-implant-failure, scoping-review, aetiology, primary-stability, micr
 relations:
   - type: contradicts
     target: grigoras-2024-early-implant-failure-a-meta
-  - type: contrasts
-    target: yari-2023-risk-factors-early-implant-failure
   - type: contradicts
     target: chrcanovic-2016-factors-influencing-early-dental-implant
 ---
