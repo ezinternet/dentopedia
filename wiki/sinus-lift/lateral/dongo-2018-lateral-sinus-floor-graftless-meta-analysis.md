@@ -12,10 +12,10 @@ pdf_filename: dongo-2018-lateral-sinus-floor-graftless-meta-analysis.pdf
 source_collection: external
 tags: [graftless, lateral-SFE, meta-analysis, IPD, survival, bone-gain, MBL, ISQ, membrane-perforation]
 relations:
-  - type: supersedes
+  - type: extends
     target: riben-2012-maxillary-sinus-membrane-elevation-graftless
     note: provides quantitative pooled evidence (97.5% survival, 11 studies) vs Riben's qualitative synthesis
-  - type: supersedes
+  - type: extends
     target: hegde-2016-sinus-augmentation-membrane-elevation-sr
     note: provides formal meta-analysis with 97.5% pooled survival vs Hegde's heterogeneous 79.9–100% range
 ---
