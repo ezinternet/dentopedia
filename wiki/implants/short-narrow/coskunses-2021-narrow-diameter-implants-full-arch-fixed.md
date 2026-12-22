@@ -16,15 +16,15 @@ tags: [narrow-diameter-implants, full-arch, immediate-loading, Ti-Zr, NDI, margi
 
 ## Three-line Summary
 
-2-year prospective clinical study (28 patients, 37 jaws, 179 Straumann Roxolid BLT implants: 67×3.3 mm NDI + 97×4.1 mm + 15×4.8 mm; 78% immediately loaded; axial and tilted mixed, 17–30°).
+2-year prospective clinical study (28 patients, 37 jaws, 179 Straumann Roxolid BLT implants: 67×3.3 mm NDI + 97×4.1 mm + 15×4.8 mm; 130 of 179 immediately loaded; axial and tilted mixed, 17–30°).
 
 Overall implant CSR 99.4%, NDI CSR 98.5%; mean MBL 0.51 mm at 1yr and 0.73 mm at 2yr; 6-implant prostheses showed significantly lower MBL than 4-implant (0.35 vs 0.63 mm, P=0.006 at 1yr); NDI MBL at 2yr was significantly higher than 4.1 mm implants (1.02 vs 0.44 mm, P=0.035).
 
-NDIs are viable for full-arch rehabilitation in atrophic ridges as an alternative to bone grafting, but carry higher 2yr MBL; 6 implants distribute load better than 4; immediate loading equivalence confirmed.
+NDIs are viable for full-arch rehabilitation in atrophic ridges as an alternative to bone grafting, but carry higher 2yr MBL; 6-implant arches lost less bone than 4-implant arches, but most 6-implant arches were maxillary and most 4-implant arches mandibular; no significant immediate-vs-late loading difference.
 
 ## 세줄요약
 
-2년 전향 임상 연구(28명, 37악궁, Straumann Roxolid BLT 179개: NDI 3.3 mm 67개; 즉시 부하 78%).
+2년 전향 임상 연구(28명, 37악궁, Straumann Roxolid BLT 179개: NDI 3.3 mm 67개; 즉시 부하 130/179개).
 
 전체 CSR 99.4%, NDI 98.5%; 1년 MBL 0.51 mm, 2년 0.73 mm; 6개 임플란트 지지 시 4개보다 MBL 유의하게 낮음(0.35 vs 0.63 mm, P=0.006); 2년째 NDI MBL(1.02 mm)이 표준직경(0.44 mm)보다 유의하게 높음(P=0.035).
 
@@ -36,15 +36,15 @@ According to PubMed, Coskunses and Tunc (Kocaeli University) retrospectively ana
 
 **Critical finding on implant number**: 6-implant-supported prostheses had significantly lower 1-year MBL than 4-implant prostheses (0.35 vs 0.63 mm, P=0.006). This aligns with Brånemark (1995) who reported more complications with 4 implants. Clinically this supports adding a 5th or 6th implant in the maxilla when bone allows.
 
-**NDI MBL caveat**: while NDI survival was equivalent to standard diameter, 2-year MBL was significantly higher (1.02 mm NDI vs 0.44 mm 4.1 mm). This is within published acceptable thresholds but warrants close monitoring, especially in the posterior where biting forces are higher.
+**NDI MBL caveat**: while NDI survival did not differ significantly from standard diameter, 2-year MBL was significantly higher (1.02 mm NDI, n=17, vs 0.44 mm 4.1 mm, n=16). This is within published acceptable thresholds but warrants close monitoring, especially in the posterior where biting forces are higher.
 
 Immediate vs late loading: no significant MBL difference (consistent with broader literature).
 
 ## Key Contributions
 
 - First report of 3.3 mm Ti-Zr NDIs specifically in fixed full-arch rehabilitation
-- Demonstrates 6-implant biomechanical advantage over 4-implant for MBL
-- Confirms immediate loading equivalence to delayed loading at 2 years
+- Lower 1-yr MBL with 6 than 4 implants, confounded by jaw (6-implant: 42 of 54 maxillary; 4-implant: 56 of 80 mandibular)
+- No significant MBL difference between immediate and late loading (1 yr 0.53 vs 0.46 mm, p=0.522)
 - Night guard for all patients: provisional fractures (16%) occurred only in undetected bruxers not using guards
 
 ## Methodology
