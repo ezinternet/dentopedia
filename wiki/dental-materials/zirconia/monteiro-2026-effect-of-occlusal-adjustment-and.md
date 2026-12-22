@@ -14,13 +14,6 @@ date: 2026-11-14
 tags: [zirconia, occlusal-adjustment, polishing, glazing, translucency, contact-angle, flexural-strength, 3Y-TZP, 5Y-PSZ, monolithic-zirconia]
 text_path: /Users/oracleneo/llm-wiki/papers/monteiro-2026-effect-of-occlusal-adjustment-and.txt
 text_filename: monteiro-2026-effect-of-occlusal-adjustment-and.txt
-relations:
-  - target: dental-materials/zirconia/mohammadi-bassir-2017-grinding-overglazing-polishing-zirconia
-    type: related
-  - target: dental-materials/zirconia/phatphutthitham-2025-effect-of-grinding-and-polishing
-    type: related
-  - target: dental-materials/zirconia/ozkan-2025-effects-of-surface-treatments-ltd
-    type: related
 ---
 
 ## 한국어 핵심요약
