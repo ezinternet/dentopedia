@@ -26,7 +26,7 @@ source: synthesis
 > - 증대술 적응증: FGG가 KMW 증대·출혈지수 1차 선택, 결합조직이식(CTG)은 두께, 이종 콜라겐 기질(Xenogeneic Collagen Matrix, XCM)은 심미·저이환 대안(Fathi 2025) — 단 증대가 PSTD를 예방한다는 장기 중재 근거는 없음(연관 근거 + 단기 증대 효과 근거만).
 > - 한계: Sabri는 초록만 보유(AMSTAR-2·GRADE 등급 미확인), Fathi는 10편 전부 "low ROB"로 판정(비표준 점수화), 7,139명·132편은 SR 간 합산치(중복 포함). KM 세부(술식 결정트리·20년 코호트)는 [[overviews/keratinized-mucosa-peri-implant-health-overview]] 참조.
 > - 서베일런스(2026-11-24): 2021–2026 PubMed 우산리뷰 검색 — 신규 umbrella 없음; Cochrane 연조직 증대 overview(PMID 40662426)는 프로토콜 단계 → 추후 재확인.
-> - 즉시식립 CTG: midfacial 보존 ~0.4~0.7mm로 thin biotype에서 effect 최대(Seyssens 2021); 단 CTG vs 이종 콜라겐 매트릭스 우위는 통계적으로 marginal(Azadi 2025 NMA) → thin biotype 아니면 콜라겐 매트릭스 대체 가능.
+> - 즉시식립 CTG: midfacial 퇴축 0.41 mm 감소(95% CI 0.21–0.61); 저자는 thin biotype 등 고위험에서 고려하라고 권고(Seyssens 2021); 단 CTG vs 이종 콜라겐 매트릭스 우위는 통계적으로 marginal(Azadi 2025 NMA) → thin biotype 아니면 콜라겐 매트릭스 대체 가능.
 > - 해부학적 근간: 협측 골판(Facial Bone Wall) <1mm → 발치 후 흡수 → 협측 점막 지지 상실 → 퇴축 → PSTD(Martins 2024); 따라서 연조직 술식 + 골 보존 술식 결합 필요.
 > - 흡연: 금연은 시간 의존 효과 — 식립 ≥6개월 전 금연 권고(Caggiano 2022).
 > - 위험 분류 → 술식: LOW(표준 식립, CTG optional) / MOD(CTG 또는 콜라겐 매트릭스 + SG mandatory + palatal-biased position) / HIGH(식립 전 FGG로 KT 증대 → CTG + SG + GBR).
@@ -54,7 +54,7 @@ Clinical algorithm: LOW risk → standard placement ± CTG; MOD → CTG or xenog
 |---|---|---|
 | implants/tavelli-2025-soft-tissue-dehiscences-implant-sites-ao-aap | sr+ma | **AO/AAP 2025 — PSTD prevalence·incidence·위험·보호인자 정량 anchor** |
 | implants/thoma-2018-soft-tissue-augmentation-periimplant-health | sr+ma | FGG/CTG로 KT 3–4 mm 증가; KT <2 mm 시 plaque/BoP/MBL 증가 |
-| immediate-implant/seyssens-2021-immediate-implant-connective-tissue-graft-sr-ma | sr+ma | IIP+CTG midfacial 보존 ~0.4–0.7 mm |
+| immediate-implant/seyssens-2021-immediate-implant-connective-tissue-graft-sr-ma | sr+ma | IIP+CTG midfacial 퇴축 0.41 mm 감소 |
 | immediate-implant/azadi-2025-soft-tissue-grafting-immediate-implant-bayesian-nma | sr+ma (NMA) | CTG vs PRF·이종·동종 collagen matrix |
 | implants/peri-implantitis/derks-2015-peri-implant-health-disease-epidemiology | sr+ma | 점막염 43%·임플란트 주위염 22% prevalence |
 | implants/peri-implantitis/galarraga-vinueza-2025-peri-implant-disease-risk-factors | sr+ma | 점막염 46%·임플란트 주위염 21%; 위험지표 (치주염·흡연·당뇨·비만) |
@@ -147,7 +147,7 @@ Follow-up time was not a significant moderator — the KM-related risk is persis
 
 ## Cluster 3 — 즉시식립에서의 CTG 효과
 
-**Seyssens 2021 (sr+ma, Cosyn 그룹)** — IIP+CTG vs IIP — midfacial 보존 **~0.4–0.7 mm**. Thin biotype·협측 골 결손 risk에서 CTG의 effect size가 가장 큼.
+**Seyssens 2021 (sr+ma, Cosyn 그룹)** — IIP+CTG vs IIP — midfacial 퇴축 **0.41 mm** 감소(95% CI 0.21–0.61), 1 mm 이상 비대칭 위험 약 12배 감소. 저자는 thin biotype·협측골 <0.5 mm에서 CTG를 고려하라고 권고한다(하위군 효과 크기를 비교한 것은 아님).
 
 **Azadi 2025 (sr+ma, Bayesian NMA, 21 RCT)** — CTG vs PRF vs 이종 collagen matrix vs 동종 — *통계적으로 CTG의 우위 marginal*. SUCRA 순위에서 CTG가 MIBL/KTW/STT/PH/MGML 1위, *단층 이종 collagen matrix가 PES 1위*. 
 
@@ -307,7 +307,7 @@ Causal chain: Thin facial bone wall → 발치 후 bundle bone 흡수 → 협측
 
 **Q1.** 즉시식립(Immediate Implant Placement, IIP)을 계획하는 상악 전치부 thin biotype(협측 두께 ≤1mm) 환자입니다. 이 오버뷰에 근거해 연조직 보호 전략을 설명하세요. *(근거: Seyssens 2021 + Martins 2024 + 위험 티어 MOD)*
 
-> **모범답안**: Thin biotype + 즉시식립 = **Moderate risk tier** → 이 오버뷰는 **CTG(결합조직이식) 또는 이종 콜라겐 매트릭스 필수 + 소켓 이식 + 구개측 위치**를 권고한다. Seyssens 2021(SR+MA)에서 IIP+CTG는 midfacial 퇴축을 ~0.4–0.7mm 보존하며 thin biotype에서 효과가 최대였다. 해부학적 근거: Martins 2024에서 협측 골판(Facial Bone Wall) <1mm는 발치 후 흡수로 직접 연결돼 협측 점막 지지를 잃는다 — 연조직 술식만으로는 불충분하며 소켓 이식으로 골 보존을 병행해야 한다. CTG vs 이종 콜라겐 매트릭스의 우위는 통계적으로 marginal(Azadi 2025 NMA)이므로 thin biotype이 아닌 경우 콜라겐 매트릭스 대체도 가능하다.
+> **모범답안**: Thin biotype + 즉시식립 = **Moderate risk tier** → 이 오버뷰는 **CTG(결합조직이식) 또는 이종 콜라겐 매트릭스 필수 + 소켓 이식 + 구개측 위치**를 권고한다. Seyssens 2021(SR+MA)에서 IIP+CTG는 midfacial 퇴축을 평균 0.41mm 줄였고, 저자는 thin biotype 같은 고위험 증례에서 CTG를 고려하라고 권고했다. 해부학적 근거: Martins 2024에서 협측 골판(Facial Bone Wall) <1mm는 발치 후 흡수로 직접 연결돼 협측 점막 지지를 잃는다 — 연조직 술식만으로는 불충분하며 소켓 이식으로 골 보존을 병행해야 한다. CTG vs 이종 콜라겐 매트릭스의 우위는 통계적으로 marginal(Azadi 2025 NMA)이므로 thin biotype이 아닌 경우 콜라겐 매트릭스 대체도 가능하다.
 
 **Q2.** 유지관리 중인 임플란트 환자에서 임플란트 주위 연조직 열개(PSTD)가 46.2% 발생률이라는 사실은 환자 설명과 recall 계획에 어떤 의미입니까? *(근거: Tavelli 2025 AO/AAP SR+MA)*
 
