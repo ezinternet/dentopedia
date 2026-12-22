@@ -12,11 +12,6 @@ source_collection: pubmed-abstract
 pdf_path: ""
 pdf_filename: ""
 tags: [EFP, bone-augmentation, GBR, lateral-bone-augmentation, vertical-ridge-augmentation, sinus-floor-augmentation, peri-implantitis, consensus, European-Workshop-Periodontology, alveolar-ridge-defects]
-relations:
-  - target: bone-regeneration/cucchi-2019-iti-gbr-consensus
-    type: related
-  - target: bone-regeneration/brunello-2026-global-consensus-maintenance
-    type: related
 ---
 
 ## Three-line Summary
