@@ -18,20 +18,18 @@ text_filename: hashemian-2025-tip-distance-conversion-cytotoxicity.txt
 기존 [[resin-bonding/li-2025-curing-modes-dual-cure-dentin]]는 광중합 여부(light- vs self-curing)가 dentin 접착 강도·내구성에 미치는 영향을 다루지만, 큐어링 팁-표면 거리라는 별개의 device-parameter가 세포 생존율이라는 생체적합성 종말점에 직접 연결되는지는 다루지 않는다. 본 논문(Hashemian 2025)은 큐어링 팁 거리(0/2/4/6/8mm)를 DC%와 치은섬유아세포 생존율에 동시에 매핑하여, "불충분 광조사 → 낮은 DC% → 잔류 단량체 방출 → 세포독성"이라는 임상 안전성 경로를 정량화한다 — 근관/치은 인접 근원심면 와동에서 실제로 발생하는 임상 시나리오(팁이 와동 바닥에 닿지 않는 상황)에 대한 직접적 근거.
 
 ## Three-line Summary
+In-vitro study (J Oral Biol Craniofac Res 2025) curing Filtek Z350 XT nanocomposite at five light-curing tip distances (0–8 mm; n=4/group) and measuring both degree of conversion (DC%, ATR-FTIR) and human gingival fibroblast viability (MTT assay).
 
-In-vitro study (J Oral Biol Craniofac Res 2025) curing a nanocomposite (Filtek Z350 XT) at 0/2/4/6/8 mm light-curing tip distances (n=4/group) and measuring degree of conversion (ATR-FTIR) and human gingival fibroblast viability (MTT): DC% and cell viability both declined significantly with increasing distance, cell viability fell below the ISO 70% biocompatibility threshold at ≥6 mm, and DC% correlated positively with cell viability (top surface R=0.597, bottom R=0.490).
+Cell viability declined significantly with increasing tip distance; top-surface DC% fell numerically (44.57% → 32.99%, NS), with significant pairwise drops only at the bottom surface (0 vs 6 and 8 mm); cell viability fell below the ISO 10993 70% biocompatibility threshold at ≥6 mm; DC% and cell viability correlated positively (top surface R=0.597, bottom R=0.490, both p<0.05).
 
-(incomplete)
-
-(incomplete)
+Clinically, curing-tip distance should be minimized (preferably ≤4 mm) in deep or interproximal restorations near gingival tissue; the DC–viability link is a correlation (n=4/group), and residual monomer was not measured.
 
 ## 세줄요약
+나노복합레진(Filtek Z350 XT)을 광중합 팁 거리 0–8 mm(군당 n=4)에서 광중합 후 전환도(DC%, ATR-FTIR)와 치은섬유아세포 생존율(MTT)을 동시 측정한 in-vitro 연구(J Oral Biol Craniofac Res 2025).
 
-in-vitro 연구(J Oral Biol Craniofac Res 2025): 나노복합레진(Filtek Z350 XT)을 큐어링 팁 거리 0/2/4/6/8mm(군당 n=4)에서 광중합 후 전환도(DC, ATR-FTIR)와 치은섬유아세포 생존율(MTT)을 측정 — 거리가 늘수록 DC%와 세포생존율 모두 유의하게 감소, 6mm 이상에서 ISO 70% 생체적합성 임계값 미만으로 하락, DC%와 세포생존율은 양의 상관관계(상면 R=0.597, 하면 R=0.490).
+거리 증가에 따라 세포생존율은 유의하게 감소; 상면 DC%는 44.57%→32.99%로 낮아졌으나 유의하지 않고 하면의 0 vs 6·8 mm만 유의; 6 mm 이상에서 생존율이 ISO 10993 기준 70% 아래로 하락; DC%와 생존율 양의 상관관계(상면 R=0.597, 하면 R=0.490, p<0.05).
 
-(incomplete)
-
-(incomplete)
+심부·인접면 수복 시 팁 거리를 ≤4 mm로 최소화할 것을 임상적으로 권고 — DC–생존율은 상관관계(군당 n=4)이며 잔류 단량체는 측정하지 않음.
 
 ## 1. Document Information
 - Journal: Journal of Oral Biology and Craniofacial Research, 2025, Volume 15, Issue 6, pp. 1793–1798
