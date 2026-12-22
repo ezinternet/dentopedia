@@ -97,6 +97,13 @@ Modern management (STA terminology, tooth side): physiological vertical STA 2.73
 - **D4 (tooth)**: thin biotype + STA violation + esthetic zone → digital guide (CBCT+IOS) over freehand for margin symmetry; laser only if osseous recontouring is not needed (Level 3/C).
 - **D5 (measurement)**: don't compare implant bone-sounding numbers to tooth 2.04/2.73–3.0 mm as if same scale — implant values reflect microgap mechanics; use tooth STA target for tooth-side decisions only.
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[implants/mbl/linkevicius-2009-influence-soft-tissue-thickness-crestal-bone]] [prospective, abstract-only] — controlled trial of 46 implants: supracrestal implants in thin mucosa lost 1.61 mm mesially at 1 year against 0.26 mm in thick mucosa. It is one of the first clinical signals that vertical mucosal thickness drives early crestal loss.
+- [[implants/mbl/puisys-2015-influence-mucosal-tissue-thickening-crestal-bone]] [prospective, abstract-only] — controlled trial of 97 implants: untreated thin mucosa lost 1.22 mm of bone at 1 year, against 0.24 mm after thickening with an allogenic membrane and 0.22 mm in naturally thick mucosa. Thickness can be corrected, not only diagnosed.
+
 ## Gaps & Future Research
 
 - No RCT directly measuring peri-implant biologic width as a treatment target (all implant-side numbers are observational/bone-sounding distributions, often device-specific).
