@@ -16,14 +16,6 @@ tags: [zygomatic-implants, all-on-four, long-term, survival, sinusitis, platform
 relations:
   - type: extends
     target: uesugi-2024-risk-factors-early-failure-all-on-four
-  - type: compares
-    target: scocca-2026-zygomatic-implants-head-neck-cancer-sr-ma
-  - type: compares
-    target: menchini-fabris-2025-zygomatic-full-arch-3yr
-  - type: compares
-    target: grandi-2025-zygomatic-hybrid-full-arch-1yr
-  - type: compares
-    target: gianfreda-2025-trans-sinus-full-arch-sr-ma
 ---
 
 > [!summary] 한국어 핵심요약
