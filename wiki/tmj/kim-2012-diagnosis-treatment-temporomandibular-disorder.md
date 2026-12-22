@@ -87,7 +87,7 @@ Narrative clinical review — no systematic search, no quantitative synthesis. A
 - **DC/TMD (2014)** — Diagnostic Criteria for TMD, the current research-grade case definition.
 - **Singh 2024 Cochrane SR (occlusal interventions)** — strong recommendation *against* irreversible occlusal work; the splint protocol in this paper aligns, but the term "occlusal stabilization" should be understood as reversible appliance therapy, not occlusal adjustment.
 - **BMJ 2023 chronic TMD pain guideline** — supports conservative first-line; conditional BTX-A in refractory myofascial pain.
-- **Zhu 2020 / Saini 2024 BTX-A meta-analyses** — quantify BTX-A effect on myofascial pain (pain reduction yes, MMO improvement minimal).
+- **Zhu 2020 / Saini 2024 BTX-A meta-analyses** — conflict on myofascial pain (Zhu positive, Saini not better than placebo); neither shows a mouth-opening gain.
 - **IJOMS 2023 SR+MA on arthrocentesis** — quantifies arthrocentesis MMO improvement at +1.12 mm.
 
 Where this paper is most useful today: the *bedside exam protocol* (end-feel, opening path, loading test, palpation of cervical referred pain sources) and the *trigger point injection technique*. Where it should be cross-checked: any specific treatment recommendation should be re-validated against the post-2014 evidence base (~~(미ingest) tmd-clinical-pathway-2025~~ if/when written).
