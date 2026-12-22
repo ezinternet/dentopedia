@@ -196,6 +196,12 @@ The molecular mechanism page has limits that the clinical overview must supply:
 3. **Surface aging effects**: Hydrocarbon contamination kinetics are captured in [[overviews/implant-surface-comparison]] but not in Ballo 2011 (2011 predates the Att/Ogawa photofunctionalization evidence).
 4. **Hydrophilic surface variants**: SLActive and CA surfaces were not fully characterized in either source paper; their enhanced early stability is detailed in [[overviews/implant-surface-comparison]].
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[implants/surface/plasma/becker-2019-lpp-app-plasma-proinflammatory-cytokines]] [in-vitro] — in-vitro whole-blood study of 30 implants: plasma treatment lowered IL1-β and TNF-α expression at 8 h, but the effect reversed at 24 h. One donor; the surface effect on early inflammation is transient here.
+
 ## Related Papers
 
 
