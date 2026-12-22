@@ -12,13 +12,6 @@ pmid: "41393586"
 source_collection: pubmed-text
 text_path: /Users/oracleneo/llm-wiki/papers/harimkar-2025-zirconia-peek-marginal-fit-cad-cam.txt
 text_filename: harimkar-2025-zirconia-peek-marginal-fit-cad-cam.txt
-relations:
-  - target: overviews/implant-abutment-restoration-interface-material-morphology-fit-overview
-    type: contributes-to
-  - target: prosthetic-materials/alammar-2022-zirconia-bonding-durability-clinical-outcomes-sr
-    type: related
-  - target: prosthetic-materials/ban-2021-classification-properties-dental-zirconia-implant
-    type: related
 ---
 
 ## Three-line Summary
