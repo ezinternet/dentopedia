@@ -34,7 +34,7 @@ Locally delivered doxycycline 2 weeks before regenerative surgery is a clinicall
 
 ## 세줄요약
 
-3중맹검 평행군 RCT (n=60, 비흡연 3·4기 치주염, 치아당 골내결손 ≥3 mm): 최소침습재생술(MIST)+EMD+이종골 시행 2주 전 치은연하 독시사이클린(doxycycline, DOX) 겔 BOOST 투여군 vs 위약 비교, 12개월 추적.
+3중맹검 평행군 RCT (n=60, 비흡연 3·4기 치주염, 환자당 골내결손 1개 ≥3 mm): 최소침습재생술(MIST)+EMD+이종골 시행 2주 전 치은연하 독시사이클린(doxycycline, DOX) 겔 BOOST 투여군 vs 치은연하 기구조작 단독(투여 모의 시행) 비교, 12개월 추적.
 
 BOOST군에서 임상부착수준(Clinical Attachment Level, CAL) 획득 4.1 vs 3.2 mm (p=0.019), 치주낭깊이(PPD) 감소 4.4 vs 3.6 mm (p=0.040), 복합 성공률(Composite Outcome, COM) 83.3% vs 46.7% (NNT=2.73), 방사선 골충전 3.5 vs 2.7 mm (p=0.027); 수술 당일 출혈탐침(BOP) 30% vs 66.7% (p<0.001).
 
@@ -99,6 +99,8 @@ Multivariate regression identified four independent predictors of CAL gain: trea
 |---|---|---|---|
 | IBD fill (BC–BD) | 3.5 ± 1.2 mm | 2.7 ± 1.3 mm | 0.027 |
 | Defect angle change | 9.7° ± 5.1° | 3.6° ± 4.5° | < 0.001 |
+
+**Source discrepancy**: the abstract gives p = 0.027 for wound healing and p < 0.001 for defect fill, whereas the body gives p = 0.041 for EHI and p = 0.027 for defect fill at 12 months. Body values are used here.
 
 **Multivariate predictors of CAL gain:**
 
