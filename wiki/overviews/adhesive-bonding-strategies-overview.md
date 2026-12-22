@@ -47,6 +47,7 @@ source_wiki:
 > - **격리 1순위의 임상 근거는 생각보다 약함**: 직접 무작위 비교(Loguercio 2015 split-mouth RCT)에서 러버댐 vs 코튼롤/압배코드 18개월 유지 **73% vs 73%** 무차이. Mahn 2015의 러버댐 효과는 시험 간 비교, Cochrane(Miao 2021)은 6개월만 low-certainty. → 오염이 결합력을 떨어뜨린다는 in-vitro 근거는 강하지만, 러버댐 자체가 임상 탈락률을 바꾼다는 근거는 불확실.
 > - **전처리: in-vitro 이득 ≠ 임상 이득**: 산부식 후 10% 차아염소산나트륨 (NaOCl) 탈단백은 NCCL 유지력 추가 이득 없음(Favetti 2022 RCT 3년, 연간 실패율 9% vs 17.8%, p=0.077, 초록만). 반면 상아질을 버로 조면화하지 않고 세정만 하면 7.7년 탈락 27.8%로 최고(Lührs 2020 RCT) — 기계적 조면화는 임상에서 확인된 전처리.
 > - **[2026-12-08] 선택적 법랑질 산부식 (Selective Enamel Etching, SEE) — 축 9 (3편, 모두 초록만)**: Koup 2024 서술 리뷰는 "예외가 적고, 어떤 접착 시스템이든 SEE를 기본으로" 권고. 그러나 **실제로 법랑질에만 바르기는 어렵다** — Amran 2023(시험관, 술자 2명) 정확도 61.1–87.0%, 제5급 > 제2급 인레이 > 제4급(p<0.001), 적용 시간과 무관(p=0.07): 법랑질 옆 상아질이 의도치 않게 산부식되는 일이 흔할 수 있다. 유치 법랑질: Hamdy 2025(유치 대구치 96개, 유니버설 3종)에서 인산 산부식이 미세인장결합강도 (Microtensile Bond Strength, µTBS)를 유의하게 올렸고(p<0.001) **15초 = 30초**; 6개월 노화 후 Scotchbond Universal 15초군만 저하. → 위의 Oliveira 2025 NMA("유니버설에 인산 추가해도 법랑질 결합 유의 증가 없음", 24시간만)와 **방향이 엇갈림** — 둘 다 시험관 연구.
+> - **유치 상아질 (Alpoz 2005, 주사전자현미경, 군당 3개 관찰)**: Clearfil SE Bond 단독으로 약 3–4 µm의 균질한 혼성층이 형성됐다. 10% 폴리아크릴산 전처리는 레진 태그를 더 뚜렷하게 했지만 **결합강도는 재지 않았다** → 전처리를 추가할 근거로는 부족.
 > - **확신도**: 축 1·2·3·4·6 = 근거강함(in-vitro 한정); 축 5 stamp = 미검증(case report); 축 8 = 임상(MA·RCT, 단 다수 초록만); 축 9 = 권고는 서술 리뷰, 정확도·유치 데이터는 시험관·초록만.
 
 ## Three-line Summary
@@ -216,6 +217,7 @@ Selective enamel etching (SEE) means phosphoric acid on enamel only, with the un
 **Reading across.**
 - *Recommendation vs execution.* Koup's "SEE by default" assumes the etch stays on enamel. Amran says it often does not: up to ~39% of the target area was mis-etched in the hardest geometry (class IV). The practical consequence is that a "selective" etch is often a partial dentin etch, so the dentin bond behaves partly like an etch-and-rinse bond with a self-etch-mode adhesive on it. The wiki holds no paper measuring what that partial over-etch does to dentin bond strength or sensitivity for current universal adhesives, so the size of the penalty is unknown. Two operators and a gel surrogate limit generalization.
 - *Primary enamel: a direct conflict.* Oliveira 2025 (NMA, 14 in-vitro studies, 24 h only) found that adding phosphoric etch to universal adhesives did **not** significantly raise deciduous-enamel bond strength. Hamdy 2025 (single in-vitro study, three universal adhesives) found that it **did** (p<0.001), and that 15 s was enough. The NMA pools more studies, but the single study tested the exact question with aging. Neither is clinical. The safer chairside reading for children is a short (15 s) enamel etch with universal adhesives, since it costs little time and at worst adds nothing.
+- *Primary dentin: morphology only (added 2026-12-23).* [[resin-bonding/alpoz-2005-evaluation-bonding-procedure-clearfil-se]] (SEM, 10 primary molars, 3 imaged per group) found that Clearfil SE Bond alone formed a homogeneous hybrid layer of about 3–4 µm with short tags and plugged tubules. Conditioning for 15 s with 10% polyacrylic acid cleared the smear plugs and gave more visible tags, and the author suggests this could improve adhesion. No bond strength was measured. Axis 6 is the reason for caution: in permanent dentin, sealing of the hybrid layer predicted bond strength, not the depth of demineralization. Longer tags are therefore not evidence for adding a conditioning step before a 2-step self-etch adhesive in children.
 - *Etch time.* Hamdy's 15 s = 30 s result on primary enamel matches the 15 s SEE protocol used in the permanent-tooth RCTs summarized in the direct-resin overview.
 
 ---
@@ -276,6 +278,10 @@ The functional-monomer rationale underlying steps 2–3 is now spelled out at th
 → 이 근거는 in-vitro 우위(Borouziniat 2024, 지르코니아 SBS)가 **임상 생존율에서도 non-inferiority로 이어짐을 확인**하는 임상적 근거점(clinical anchor). [확인; abstract-only, HR 정밀값 미회수]
 
 ## Related Papers
+
+### 신규 추가 (2026-12-23)
+
+- [[resin-bonding/alpoz-2005-evaluation-bonding-procedure-clearfil-se]] — in-vitro SEM, primary molars: Clearfil SE Bond hybrid layer ~3–4 µm; polyacrylic acid opens tubules; no bond-strength data
 
 ### 신규 추가 (2026-12-08, SEE 클러스터)
 
