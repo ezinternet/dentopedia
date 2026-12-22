@@ -39,6 +39,7 @@ relations:
 > - **시간 기반 프로토콜(Misch 2010)**: ① 수술 중: 국소 덱사메타손 4 mg/mL ± 임플란트 제거(신경 절단 확인 시 즉시 의뢰). ② 1주 이내: 경구 덱사메타손 테이퍼 + 이부프로펜 600–800 mg TID×3주 + 조기 PBM·B12 개시. ③ 12주 이내 개선 없음: 전문의 의뢰 ± 수술적 감압/재건.
 > - **한계**: 치료 관련 RCT가 단 1편(Reus 2024 SR) — 모든 권고는 소규모 RCT·증례·동물 연구 수준; 표준 프로토콜 미확립; 동물→인간 용량 외삽 미검증.
 > - **임상 결론**: 예방(≥2 mm 안전거리·CBCT) → 조기 발견(술 중·술 후 감각 검사) → 36시간 내 임플란트 제거(직접 손상 의심 시) → 덱사메타손 조기 투여 → PBM + 메틸코발라민 × 4–8주 → 12주 무반응 시 신경외과 의뢰. 이 **시간 축 원칙**이 현존하는 가장 강력한 임상 레버다.
+> - **안전 거리 근거 추가 (2026-12-23)**: 메타분석(Pena-Cardelles 2025, 관찰연구 14편)에서 감각이상은 하악관과 1 mm 이상 떨어지면 0%, 0–1 mm면 68%, 관 침범 시 53%. 이질적인 관찰연구라 계획 기준은 2 mm를 유지한다.
 
 ## Three-line Summary
 
@@ -177,6 +178,12 @@ The interforaminal region is often treated as the "safe" implant zone because th
 4. Perforating the lingual cortex here is primarily a **haemorrhage/airway** risk (Sfondrini 2024), not a nerve one.
 
 ---
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[oral-surgery/nerve-injury/pena-cardelles-2025-ian-damage-implant-placement-sr-ma]] [sr+ma] — meta-analysis of 14 observational studies: neurosensory alteration was 0% when the implant apex was at least 1 mm from the canal, 68% at 0–1 mm and 53% when it entered the canal. It suggests that 1 mm may suffice, but the estimate rests on heterogeneous observational studies, so 2 mm stays the planning default here.
 
 ## Axis 3 — The 36-Hour Window (Implant-Related Injury)
 
