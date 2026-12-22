@@ -103,7 +103,7 @@ A key finding: **larger-diameter arteries (>1 mm) sit significantly closer to bo
 | PSAA → sinus floor | R: 7.08±2.89 mm / L: 8.53±3.41 mm | 8.30±4.31 mm overall |
 | PSAA → alveolar crest | R: 15.93±3.45 mm / L: 17.24±3.71 mm | (by window class — see §2) |
 
-Clinical implication: the alveolar-crest mean of ~16 mm is the principal osteotomy height cap in Gulec's framework. Urechescu's window-class distances refine this further (see §2).
+Clinical implication: the alveolar-crest mean of ~16 mm has an SD of about 3.5 mm, so it is not a safe osteotomy height cap; the individual CBCT position sets the height. Urechescu's window-class distances refine this further (see §2).
 
 ### 1.5 Third cohort — Stank 2023 (AAA bony canal, n=148)
 
@@ -202,7 +202,7 @@ Based on the seven held papers (four anatomic, two single cases, one review), th
 
 | Scenario | Recommended approach |
 |---|---|
-| PSAA not visible on CBCT | Standard technique; remain vigilant below alveolar crest + 16 mm |
+| PSAA not visible on CBCT | Standard technique; remain vigilant at any window height (the ~16 mm mean is not a safety limit) |
 | Submucosal PSAA, small diameter | Standard membrane elevation; expect artery to elevate with membrane |
 | Intraosseous PSAA, small diameter | Plan osteotomy to stay inferior to canal; reposition window if possible |
 | Intraosseous canal in the window that cannot be avoided | Double window or smaller window (Stank 2023, cited recommendation) |
