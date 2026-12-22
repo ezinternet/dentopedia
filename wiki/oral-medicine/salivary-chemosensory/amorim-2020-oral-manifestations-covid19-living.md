@@ -11,11 +11,6 @@ source_collection: pubmed-abstract
 full_text: false
 pmid: "32914677"
 tags: [covid-19, oral-manifestations, taste-disorders, dysgeusia, hypogeusia, ageusia, oral-mucosal-lesions, sars-cov-2, systematic-review, meta-analysis, living-sr, gustatory-impairment]
-relations:
-  - target: oral-medicine/salivary-chemosensory/amorim-2021-oral-manifestations-covid19-6month
-    type: superseded_by
-  - target: oral-medicine/salivary-chemosensory/wang-2023-the-pathogenesis-of-covid-19
-    type: related
 ---
 
 ## Three-line Summary
