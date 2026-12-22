@@ -42,7 +42,7 @@ This is the largest prevalence meta-analysis of the three-rooted permanent mandi
 
 The headline numbers: **8.85% of teeth (95% CI 6.60–11.39)** and **10.3% of patients (95% CI 6.9–14.4)** carry a third root, and among affected patients **~46% show it bilaterally**. The most clinically actionable finding is the **ethnic/geographic gradient**: prevalence falls steeply from East Asia (~24% of teeth, ~29% of patients) westward to Europe (~2%) and Africa (~0.9%). The authors attribute the distribution to the Mongoloid lineage, with globalization/admixture blurring it in migrant populations (e.g. Americas). Right side > left side; no sex difference.
 
-For an endodontist, this is a **missed-canal map**: in an East-Asian / Mongoloid patient, roughly one in four mandibular first molars (and ~one in three by side) has an extra distolingual root and its own canal — so the radix root must be actively searched for, the access cavity modified, and the contralateral tooth checked.
+For an endodontist, this is a **missed-canal map**: in an East-Asian / Mongoloid patient, roughly one in four mandibular first molars (and ~29% of patients) has an extra distolingual root and its own canal — so the radix root must be actively searched for, the access cavity modified, and the contralateral tooth checked.
 
 ## Key Contributions
 
