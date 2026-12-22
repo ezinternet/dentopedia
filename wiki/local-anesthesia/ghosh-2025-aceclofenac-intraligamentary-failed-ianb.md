@@ -24,17 +24,17 @@ relations:
 
 Prospective, randomised, double-blinded RCT in 126 mandibular molar patients with symptomatic irreversible pulpitis and confirmed failed primary IANB (85% failure rate), randomised 2×2 to aceclofenac/placebo premedication × articaine/mepivacaine intraligamentary injection.
 Aceclofenac + 4% articaine intraligamentary achieved 87.1% success vs 66.7% (placebo + articaine), 60.6% (aceclofenac + mepivacaine), and 53.1% (placebo + mepivacaine); articaine groups were significantly superior to mepivacaine groups (p<0.05); aceclofenac augmented efficacy only in the articaine group (p=0.048, NSD for mepivacaine p=0.595).
-Best-evidence supplemental protocol for failed IANB in SIP is aceclofenac premedication + 4% articaine with 1:100,000 epinephrine intraligamentary injection; mepivacaine without epinephrine remains inferior even with premedication.
+The best-performing arm in this single-center trial was aceclofenac premedication + 4% articaine with 1:100,000 epinephrine; articaine beat plain mepivacaine overall (77.0% vs 56.9%), but without premedication the articaine–mepivacaine difference was not significant.
 
 ## 세줄요약
 
 불가역성 치수염 (Symptomatic Irreversible Pulpitis, SIP) 하악 대구치에서 1차 하악 치조신경 차단 마취 (Inferior Alveolar Nerve Block, IANB) 실패(85%) 후 126명을 2×2 무작위 이중맹검으로 배정 — 아세클로페낙 (Aceclofenac)/위약 × 아티카인 (Articaine)/메피바카인 (Mepivacaine) 치주인대 주사 (Intraligamentary Injection, IL).
 아세클로페낙 + 4% 아티카인 치주인대주사 87.1% 성공, 위약 + 아티카인 66.7%, 아세클로페낙 + 메피바카인 60.6%, 위약 + 메피바카인 53.1%; 아티카인군이 메피바카인군보다 유의하게 우수(p<0.05), 아세클로페낙은 아티카인군에서만 유의미한 향상(p=0.048).
-실패한 IANB의 최선 보완 프로토콜: 아세클로페낙 전처치 + 4% 아티카인 (1:100,000 에피네프린) 치주인대주사 — 에피네프린 없는 메피바카인은 전처치 추가에도 열등함.
+이 단일기관 시험에서 가장 성적이 좋은 군은 아세클로페낙 전처치 + 4% 아티카인 (1:100,000 에피네프린) 치주인대주사 — 전체로는 아티카인이 우세(77.0% vs 56.9%)하나, 전처치가 없으면 두 약제 차이는 비유의.
 
 ## Summary
 
-This prospective, randomised, double-blinded RCT enrolled 126 mandibular molar patients with symptomatic irreversible pulpitis (SIP) whose primary IANB failed (85% failure rate confirmed). Using a 2×2 factorial design, patients received either aceclofenac 100 mg or placebo 15 minutes before the IANB, and after IANB failure received supplemental intraligamentary injection with either 4% articaine 1:100,000 epinephrine or 3% plain mepivacaine. The best combination — aceclofenac premedication plus articaine IL injection — achieved 87.1% success, nearly 34 percentage points above the worst combination (placebo + mepivacaine at 53.1%). Articaine consistently outperformed mepivacaine regardless of premedication status, and aceclofenac provided a significant additive benefit only when paired with articaine. The study establishes a clear first-line salvage protocol for the hot tooth scenario and implicates epinephrine-mediated vasoconstriction and peripheral NSAID action as the two independent augmentation axes.
+This prospective, randomised, double-blinded RCT enrolled 126 mandibular molar patients with symptomatic irreversible pulpitis (SIP) whose primary IANB failed (85% failure rate confirmed). Using a 2×2 factorial design, patients received either aceclofenac 100 mg or placebo 15 minutes before the IANB, and after IANB failure received supplemental intraligamentary injection with either 4% articaine 1:100,000 epinephrine or 3% plain mepivacaine. The best combination — aceclofenac premedication plus articaine IL injection — achieved 87.1% success, nearly 34 percentage points above the worst combination (placebo + mepivacaine at 53.1%). Articaine outperformed mepivacaine overall and with aceclofenac (p=0.02), but the placebo-arm comparison (66.7% vs 53.1%) was not significant, and aceclofenac provided a significant additive benefit only when paired with articaine. The result supports this combination as a salvage option for the hot tooth; because only the articaine solution contained epinephrine, agent and vasoconstrictor effects cannot be separated.
 
 ## Key Contributions
 
