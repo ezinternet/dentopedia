@@ -22,23 +22,23 @@ text_filename: ludlow-2008-patient-risk-dental-radiographic-examinations.txt
 
 ## Three-line Summary
 
-Phantom dosimetry study (Alderson-Rando head phantom, 28-organ TLD sites) recalculating effective doses for all common dental radiographic modalities under the updated ICRP 2007 tissue-weighting scheme, which newly included salivary glands, extrathoracic region, and oral mucosa.
+Phantom dosimetry study (tissue-equivalent head phantom; only the abstract is held) recalculating effective doses for all common dental radiographic modalities under the updated ICRP 2007 tissue-weighting scheme, which newly included salivary glands, extrathoracic region, and oral mucosa.
 
 Under ICRP 2007, FMX with PSP and rectangular collimation = 34.9 µSv; 4 bitewings = 5.0 µSv; FMX with round collimation = 170.7 µSv — all values 32–422% higher than prior ICRP 1990 estimates; switching from D-speed film + round to PSP + rectangular collimation reduces FMX dose by ~91%.
 
-This paper is the foundational benchmark dose table for dental radiography: clinicians can dramatically reduce patient exposure through collimation choice, and all reported doses remain well below the risk threshold of medical imaging.
+This paper is the foundational benchmark dose table for dental radiography: the authors consider the increased doses high enough to warrant reconsidering how to reduce exposure, and recommend digital receptors or F-speed film, rectangular collimation and selection criteria.
 
 ## 세줄요약
 
-조직 등가 두경부 팬텀(28개 장기 TLD 배치)으로 주요 치과 방사선 촬영의 유효선량을 ICRP 2007 조직가중계수(타액선·구강점막·흉곽외 신규 포함)로 재산정한 선량측정 연구.
+조직 등가 두부 팬텀으로(보유 자료는 초록뿐) 주요 치과 방사선 촬영의 유효선량을 ICRP 2007 조직가중계수(타액선·구강점막·흉곽외 신규 포함)로 재산정한 선량측정 연구.
 
 ICRP 2007 기준 전악구내방사선(Full Mouth Radiograph, FMX; PSP + 직사각 조준기) 34.9 µSv, 4매 교익 5.0 µSv, 원형 조준기 FMX 170.7 µSv — 이전 ICRP 1990 값 대비 32–422% 상승; D속도 필름+원형→PSP+직사각으로 전환 시 FMX 선량 ~91% 절감.
 
-치과 방사선 선량의 표준 참고표로 가장 많이 인용되며, 조준기 선택만으로도 환자 피폭을 획기적으로 줄일 수 있음을 수량화했다.
+저자는 늘어난 유효선량이 피폭 감소 방법을 다시 검토할 만큼 높다고 보고, 디지털 센서 또는 F속도 필름, 직사각 조준기, 촬영 기준 적용을 권했다.
 
 ## Summary
 
-Ludlow, Davies-Ludlow & White (2008) is the foundational benchmark paper for dental radiograph effective dose. Using a tissue-equivalent head phantom with TLDs at 28 organ sites, they recalculated effective doses under both ICRP 1990 and the updated ICRP 2007 tissue-weighting scheme, which newly included salivary glands, extrathoracic region, and oral mucosa — organs directly in the dental X-ray beam. The result: ICRP 2007 values are substantially higher than 1990 values across all modalities. Key message: clinicians can reduce patient dose by ~91% on FMX simply by switching from D-speed film + round collimation to PSP/F-speed + rectangular collimation.
+Ludlow, Davies-Ludlow & White (2008) is the foundational benchmark paper for dental radiograph effective dose. Using a tissue-equivalent head phantom, they recalculated effective doses under both ICRP 1990 and the updated ICRP 2007 tissue-weighting scheme, which newly included salivary glands, extrathoracic region, and oral mucosa — organs directly in the dental X-ray beam. The result: ICRP 2007 values are substantially higher than 1990 values across all modalities. Key message: clinicians can reduce patient dose by ~91% on FMX simply by switching from D-speed film + round collimation to PSP/F-speed + rectangular collimation.
 
 ## Key Contributions
 
@@ -49,8 +49,7 @@ Ludlow, Davies-Ludlow & White (2008) is the foundational benchmark paper for den
 
 ## Methodology
 
-- Alderson-Rando tissue-equivalent head phantom.
-- TLD chips at 28 radiosensitive organ sites (thyroid, salivary glands, bone marrow, brain, skin, eyes, gonads, etc.).
+- Tissue-equivalent head phantom (model, dosimeters and organ sites are not given in the abstract).
 - Compared multiple receptor/collimation combinations across all common dental radiograph types.
 - Effective dose calculated per ICRP 1990 and ICRP 2007 weighting factors.
 
