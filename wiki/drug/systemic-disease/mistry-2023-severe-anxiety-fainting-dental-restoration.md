@@ -19,11 +19,6 @@ tags:
   - medical-emergency
   - BLS
   - prodrome
-relations:
-  - type: companion-to
-    target: malave-2022-vasovagal-reactions-during-interventional-pain
-  - type: companion-to
-    target: gebhardt-2019-anxiolytic-premedication-vasovagal-reactions
 ---
 
 ## Three-line Summary
