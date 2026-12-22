@@ -63,7 +63,7 @@ Post-surgical CA is a validated option offering measurable quality-of-life advan
 
 - Stability outcome complements [[orthodontics/clear-aligner/cunha-2025-class-iii-surgery-first-aligner-fixed-ohrqol]] (Class III SFA RCT with OHRQoL data)
 - Patient PRO findings align with [[orthodontics/clear-aligner/patil-2026-perception-satisfaction-ca-vs-fa]] (CA superiority in comfort, OHIP)
-- Compliance 45–50% context from [[orthodontics/clear-aligner/chong-2025-patient-experiences-cat-scoping-review]] (36% full compliance in general population)
+- Patient-experience context: [[orthodontics/clear-aligner/chong-2025-patient-experiences-cat-scoping-review]]
 
 ## 7. Glossary
 
