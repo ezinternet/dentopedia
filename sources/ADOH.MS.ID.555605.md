@@ -14,12 +14,12 @@ In vitro study examining the correlation between insertion torque (IT) and ISQ v
 
 ## Three-line Summary
 - In vitro study (n=140 implants in 10 bovine ribs, bone quality type II) comparing ISQ (Osstell) and insertion torque with vs without thread initiator.
-- Thread initiator reduced mean insertion torque (24.36±14.88 N vs 35.30±10.51 N) but did not significantly affect ISQ (69.14±8.39 vs 72.17±5.76); correlation IT-ISQ was moderate with thread initiator (r=0.587, p<0.05) and weak/non-significant without (r=0.193, p=0.11).
+- Thread initiator lowered mean insertion torque (24.36±14.88 N vs 35.30±10.51 N; no p-value given) with no reported influence on ISQ (69.14±8.39 vs 72.17±5.76); correlation IT-ISQ was moderate with thread initiator (r=0.587, p<0.05) and weak/non-significant without (r=0.193, p=0.11).
 - Using a thread initiator lowers insertion torque without compromising primary stability (ISQ), suggesting IT and ISQ reflect different aspects of primary stability.
 
 ## 세줄요약
 - 소골 type II에서 140개 임플란트를 이용해 스레드 개시자(thread initiator) 사용 유무에 따른 삽입 토크(IT)와 ISQ(Osstell) 상관관계를 비교한 in vitro 연구
-- 스레드 개시자 사용 시 평균 IT가 유의하게 감소(24.36→35.30 N)했으나 ISQ는 유의한 차이 없음; IT-ISQ 상관계수는 개시자 사용 시 0.587(p<0.05), 미사용 시 0.193(p=0.11)
+- 스레드 개시자 사용 시 평균 IT가 낮았으나(35.30→24.36 N) ISQ에는 영향이 없다고 저자는 결론(전체 평균 비교의 p값은 미보고); IT-ISQ 상관계수는 개시자 사용 시 0.587(p<0.05), 미사용 시 0.193(p=0.11)
 - 스레드 개시자는 초기 고정(ISQ)을 저하시키지 않으면서 삽입 토크를 낮추며, IT와 ISQ는 초기 고정의 서로 다른 차원(전단력 vs 굽힘 저항)을 반영함을 시사
 
 ## 1. Document Information
@@ -41,13 +41,13 @@ In vitro study examining the correlation between insertion torque (IT) and ISQ v
 ## 4. Key Results and Benchmarks
 | Outcome | Group A (Thread Initiator) | Group B (No Thread Initiator) | p-value / Significance |
 |---|---|---|---|
-| Mean Insertion Torque | 24.36 ± 14.88 N | 35.30 ± 10.51 N | Significant reduction |
-| Mean ISQ | 69.14 ± 8.39 | 72.17 ± 5.76 | NS |
+| Mean Insertion Torque | 24.36 ± 14.88 N | 35.30 ± 10.51 N | Lower in A; p not reported |
+| Mean ISQ | 69.14 ± 8.39 | 72.17 ± 5.76 | "No influence" per authors; p not reported |
 | Pearson r (IT vs ISQ) | 0.587 | 0.193 | p<0.05 vs p=0.11 |
 | ISQ < 60 (Group A) | 12.00 ± 2.33 N | — | p<0.004 vs Group A ISQ≥60 |
-| ISQ ≥ 60 (Group A) | 25.95 ± 10.08 N | — | p<0.001 vs Group A ISQ<60 |
-| IT < 30 N (Group A) | 66.97 ± 8.41 ISQ | — | p<0.0008 vs Group A IT≥30 |
-| IT ≥ 30 N (Group A) | 74.97 ± 4.91 ISQ | — | p<0.0005 vs Group B IT≥30 |
+| ISQ ≥ 60 (Group A) | 25.95 ± 10.08 N | — | p<0.004 vs Group A ISQ<60; p<0.003 vs Group B ISQ≥60 |
+| IT < 30 N (Group A) | 66.97 ± 8.41 ISQ | — | p<0.0008 vs Group A IT≥30; p<0.0005 vs Group B IT≥30 |
+| IT ≥ 30 N (Group A) | 74.97 ± 4.91 ISQ | — | p<0.0008 vs Group A IT<30 |
 
 ## 5. Limitations and Future Work
 - In vitro bovine rib model (type II bone) — limited generalizability to human clinical scenarios with varied bone qualities
