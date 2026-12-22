@@ -96,7 +96,7 @@ Nutrient canals (NCs) are radiolucent neurovascular channels visible on mandibul
 | Hypertension (HTN) | 66% | 0.000003 |
 | Chronic periodontitis | 52% | 0.00085 |
 
-Disease duration — not age or sex — was the significant within-group NC correlate. Most NCs (72–74%) were located periapically (beyond the root apex). [[radiology/kumar-2014-incidence-nutrient-canals-hypertensive]], [[radiology/kaur-2019-evaluation-mandibular-anterior-nutrient]], [[radiology/abdar-esfahani-2013-mandibular-anterior-nutrient-canals]] add single-disease and anatomical location data.
+Disease duration — not age or sex — was the significant within-group NC correlate. Most NCs (72–74%) were located periapically (beyond the root apex) in this sample, but the location is not settled: Kaur 2019 (n=600) found the opposite, with about 93–95% of canals between the roots. [[radiology/kumar-2014-incidence-nutrient-canals-hypertensive]], [[radiology/kaur-2019-evaluation-mandibular-anterior-nutrient]], [[radiology/abdar-esfahani-2013-mandibular-anterior-nutrient-canals]] add single-disease and anatomical location data.
 
 **Clinical implication**: Elevated NC frequency on a routine anterior IOPAR is a potential screening indicator for undiagnosed DM, HTN, or periodontitis. Single-center design limits generalizability; use as an ancillary prompt, not a diagnostic test.
 
