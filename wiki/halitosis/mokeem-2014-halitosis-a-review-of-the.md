@@ -11,15 +11,6 @@ source_collection: pubmed-abstract
 full_text: false
 pmid: "25825113"
 tags: [halitosis, etiology, systemic-conditions, organoleptic, gas-chromatography, volatile-sulfur-compounds, management, multidisciplinary]
-relations:
-  - target: halitosis/memon-2022-aetiology-associations-halitosis-systematic
-    type: related
-  - target: halitosis/campisi-2010-halitosis-could-it-be-more
-    type: related
-  - target: halitosis/kumbargere-2019-interventions-managing-halitosis
-    type: related
-  - target: halitosis/dou-2016-halitosis-helicobacter-pylori-meta-analysis
-    type: related
 ---
 
 ## Three-line Summary
