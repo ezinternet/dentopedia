@@ -13,14 +13,11 @@ pmcid: "PMC8061444"
 text_path: /Users/oracleneo/llm-wiki/papers/gaonkar-2021-survival-rates-of-axial-and.txt
 text_filename: gaonkar-2021-survival-rates-of-axial-and.txt
 relations:
-  - target: implants/full-arch/del-fabbro-2022-full-arch-tilted-axial-implants-sr-ma
-    type: corroborates
-    note: "경사/축방향 임플란트 생존율 메타분석과 일치하는 SR 결과"
   - target: implants/full-arch/mehta-2021-tilted-axial-implants-edentulous-maxilla-sr-ma
-    type: corroborates
+    type: reinforces
     note: "상악 무치악 경사/축방향 SR 메타와 일관성 확인"
   - target: implants/full-arch/lin-2018-clinical-performance-tilted-versus-axial
-    type: corroborates
+    type: reinforces
     note: "경사 vs 축방향 임상 성능 비교 연구와 결과 일치"
   - target: implants/full-arch/de-araujo-nobre-2025-mandibular-all-on-four-20-25yr
     type: extends
