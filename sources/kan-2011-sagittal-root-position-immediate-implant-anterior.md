@@ -13,11 +13,19 @@ source_collection: external
 ## Why Ingested
 Original source of the Kan SRP Class I–IV taxonomy used by every later SRP study in [[immediate-implant/anatomic-assessment/anatomic-assessment]] (e.g., [[immediate-implant/anatomic-assessment/kong-2020-srp-maxillary-anterior-korean-population]]) and the anatomic gate in [[overviews/immediate-implant-decision-ladder]]. Re-ingested 2026-12-18 to correct title/authors (previous entry listed a non-existent co-author) and to add the full frequency table and per-class clinical implications from the PDF. No DOI is registered for this article; PubMed PMID 21841998.
 
-## One-line Summary
-Retrospective CBCT cross-sectional study of 600 maxillary anterior teeth (100 patients) proposing the Class I–IV sagittal root position classification: 81.1% Class I, 6.5% Class II, 0.7% Class III, 11.7% Class IV.
+## Three-line Summary
+Retrospective single-center CBCT cross-sectional study (Loma Linda University; 100 patients, 600 maxillary anterior teeth, canine to canine) that proposed the four-class sagittal root position (SRP) classification for planning immediate implant placement and provisionalization (IIPP).
 
-## 한줄요약
-환자 100명·상악 전치 600개의 후향적 CBCT 단면 연구로 SRP Class I–IV 분류를 제안했으며, Class I 81.1%·II 6.5%·III 0.7%·IV 11.7%였고 Class IV는 IIPP 금기로 제시됨.
+Class I (root against the labial plate) made up 81.1%, Class II (centered) 6.5%, Class III (against the palatal plate) 0.7%, and Class IV (at least two-thirds of the root engaging both plates) 11.7%; Class IV was more frequent at lateral incisors (14%) and canines (13%) than at central incisors (8%).
+
+The authors rate Class I as favorable for IIPP, Class II and III as technique-sensitive, and Class IV as a contraindication needing augmentation first; this guidance is anatomic reasoning, as no implant outcomes were measured.
+
+## 세줄요약
+단일기관 후향적 콘빔 CT (Cone-Beam Computed Tomography, CBCT) 단면 연구(로마린다대; 환자 100명, 상악 전치 600개, 견치~견치): 즉시 임플란트 식립·임시수복 (Immediate Implant Placement and Provisionalization, IIPP) 계획을 위한 시상면 치근 위치 (Sagittal Root Position, SRP) 4단계 분류를 제안함.
+
+Class I(순측 피질골 접촉) 81.1%, Class II(중앙 위치) 6.5%, Class III(구개측 피질골 접촉) 0.7%, Class IV(치근의 2/3 이상이 양측 피질골에 접촉) 11.7%였고, Class IV는 측절치(14%)·견치(13%)에서 중절치(8%)보다 많았음.
+
+저자들은 Class I은 IIPP에 유리, Class II·III는 술식 민감, Class IV는 증대술이 먼저 필요한 금기로 봄. 단, 임플란트 결과를 측정하지 않은 해부학적 추론임.
 
 ## 1. Document Information
 - Int J Oral Maxillofac Implants 2011 Jul–Aug;26(4):873–876. PMID 21841998. No DOI.
