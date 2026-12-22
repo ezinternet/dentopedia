@@ -25,9 +25,7 @@ tags:
   - barrier-durability
   - M2-macrophage
 relations:
-  - type: mechanism-for
-    target: smidt-2019-ossix-volumax-lateral-ridge-augmentation
-  - type: supports
+  - type: reinforces
     target: friedmann-2011-rct-cross-linked-vs-non-crosslinked-lateral-augmentation
 ---
 
