@@ -21,7 +21,7 @@ Cochrane SR (29 RCTs, 13,036 participants, pub2): SDF probably prevents new root
 
 ## Three-line Summary
 
-Worthington et al. (2024) published the second update of the Cochrane systematic review on topical silver diamine fluoride (SDF) for preventing and managing dental caries, synthesising 29 RCTs with 13,036 participants (predominantly children, with 1,016 older adults for root caries studies). The review covered 5 comparison frameworks and is the most comprehensive evidence synthesis of SDF available, addressing both primary dentition in children and permanent dentition in older adults.
+Worthington et al. (2024) published the Cochrane systematic review (pub2) on topical silver diamine fluoride (SDF) for preventing and managing dental caries, synthesising 29 RCTs with 13,036 participants (predominantly children, with 1,016 older adults for root caries studies). The review covered 5 comparison frameworks and is the most comprehensive evidence synthesis of SDF available, addressing both primary dentition in children and permanent dentition in older adults.
 
 The only moderate-certainty finding was that SDF probably prevents new root caries compared to placebo/no treatment (MD −0.79 surfaces, 95% CI −1.40 to −0.17). All other outcomes—coronal caries prevention in children, caries arrest, and all comparisons with active comparators—were rated low or very low certainty. All 29 included studies had high risk of bias, and the inherent impossibility of blinding participants to SDF's distinctive black staining was an unavoidable limitation.
 
