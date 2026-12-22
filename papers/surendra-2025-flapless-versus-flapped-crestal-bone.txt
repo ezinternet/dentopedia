@@ -1,37 +1,86 @@
-Source: PubMed Central PMC12788411 | PMID 41523004 | DOI 10.4103/jpbs.jpbs_1368_25
 Title: Comparative Study of Crestal Bone Loss Around Implants Placed Using Flapless Versus Flapped Technique
-Authors: Ambrapali Surendra, Brijesh Byrappa, Debeshwari Ningombam, R Shrunga, Krishan Yadav, Charudutt Patil
-Journal: Journal of Pharmacy & Bioallied Sciences, 2025
+ID[pmid]: 41523004
+ID[pmc]: PMC12788411
+ID[doi]: 10.4103/jpbs.jpbs_1368_25
+License: licenses/by-nc-nd/
+Source: PubMed Central full text (JATS body, tables kept; references omitted)
 
-ABSTRACT
-Background: Crestal bone loss is a critical determinant of long-term implant success. The choice of surgical technique—flapless versus flapped—may influence peri-implant bone preservation.
-Objective: To compare the crestal bone loss around dental implants placed using the flapless technique versus the conventional flapped technique over a 6-month follow-up period.
-Methods: A prospective, randomized clinical trial was conducted involving 40 systemically healthy patients requiring single-tooth implants in the posterior mandible. Participants were randomly assigned to two groups: Group A (flapless technique, n=20) and Group B (flapped technique, n=20). Standardized periapical radiographs were taken at baseline, 3 months, and 6 months to assess marginal bone loss. Crestal bone levels were measured mesially and distally using calibrated digital software. The primary outcome was mean crestal bone loss. Data were analyzed using paired and unpaired t-tests.
-Results: At 6 months, the mean crestal bone loss in Group A was 0.48 ± 0.16 mm, while Group B showed 0.82 ± 0.21 mm. The difference between groups was statistically significant (p<0.001). Intragroup analysis revealed significant bone loss from baseline to 6 months in both groups (p<0.05), but bone preservation was significantly better in the flapless group.
-Conclusion: The flapless implant placement technique demonstrated significantly reduced crestal bone loss compared to the flapped approach. Minimally invasive protocols may contribute to better preservation of peri-implant tissues in suitable clinical scenarios.
+## ABSTRACT
 
-INTRODUCTION
-Dental implants have become the gold standard for the replacement of missing teeth. One of the major parameters influencing long-term success is maintenance of crestal bone around the implant fixture. Marginal bone loss, particularly in the early healing phase, can be affected by surgical technique, implant design, loading protocols, and peri-implant soft tissue management. Traditionally, implant placement has involved reflection of a full-thickness mucoperiosteal flap to allow direct visualization of underlying bone. However, this may compromise blood supply to the cortical bone, particularly the crestal area, potentially leading to increased marginal bone resorption. In contrast, flapless implant surgery, performed by means of a tissue punch or direct drilling through the mucosa, aims to minimize surgical trauma, preserve the periosteum, and enhance early soft tissue healing. Limited evidence exists on its effect on crestal bone preservation compared to conventional flapped techniques, particularly in early healing phases.
+## Background:
+Crestal bone loss is a critical determinant of long-term implant success. The choice of surgical technique—flapless versus flapped—may influence peri-implant bone preservation.
 
-METHODS
-Prospective randomized clinical trial at Department of Periodontology and Implantology, 40 patients aged 25-55 requiring single posterior mandibular tooth replacement.
-Inclusion: Healthy, no systemic disease affecting bone metabolism; adequate bone volume on CBCT (min 6 mm width, 10 mm height); good oral hygiene (plaque index <20%); non-smokers or light smokers (<10 cig/day).
-Exclusion: Uncontrolled systemic conditions (e.g., diabetes); history of radiotherapy/chemotherapy; poor oral hygiene/active periodontal disease; need for simultaneous bone augmentation.
-Randomization: computer-generated sequence, n=20 each. Group A (flapless): implant placement using soft tissue punch. Group B (flapped): implant with full-thickness mucoperiosteal flap.
-Surgical protocol: single experienced surgeon, local anesthesia. Group A: circular soft tissue punch to expose bone, osteotomy, implant placement. Group B: mid-crestal incision and mucoperiosteal flap. Both groups: same diameter (4.0 mm) and length (10 mm) implants. Healing abutments placed immediately; sutures only in Group B. Recalls at 7 days, 3 months, 6 months.
-Radiographic evaluation: standardized periapical radiographs at baseline, 3 months, 6 months with customized film holder. Digital measurement from implant-abutment junction to first bone-to-implant contact mesially and distally.
-Statistics: SPSS v26, paired/unpaired t-tests, p<0.05 significant.
+## Objective:
+To compare the crestal bone loss around dental implants placed using the flapless technique versus the conventional flapped technique over a 6-month follow-up period.
 
-RESULTS
-All 40 patients completed 6-month follow-up without complications. Implant survival 100% in both groups.
-Crestal bone loss (mm):
-- 3 months: Group A (flapless) 0.32±0.10 vs Group B (flapped) 0.56±0.14, p<0.001
-- 6 months: Group A 0.48±0.16 vs Group B 0.82±0.21, p<0.001
-Intragroup: significant bone loss from 3 to 6 months in both groups (Group A p=0.012, Group B p=0.005).
+## Methods:
+A prospective, randomized clinical trial was conducted involving 40 systemically healthy patients requiring single-tooth implants in the posterior mandible. Participants were randomly assigned to two groups: Group A (flapless technique, n = 20) and Group B (flapped technique, n = 20). Standardized periapical radiographs were taken at baseline, 3 months, and 6 months to assess marginal bone loss. Crestal bone levels were measured mesially and distally using calibrated digital software. The primary outcome was mean crestal bone loss. Data were analyzed using paired and unpaired t-tests.
 
-DISCUSSION
-Flapless approach resulted in significantly lower crestal bone loss than conventional flapped technique at both 3 and 6 months, supporting the hypothesis that preservation of periosteal blood supply and minimal trauma contribute to improved bone stability. Similar findings reported by Jeong et al. (reduced marginal bone loss with flapless in 12-month study) and Lin et al. systematic review (less postoperative discomfort, shorter healing, comparable success). Flap elevation likely compromised vascular supply, contributing to resorptive bone remodeling. Flapless is technique-sensitive and contraindicated where bone augmentation needed or anatomical landmarks unclear; inadequate visualization may increase malpositioning risk.
-Limitations: short follow-up (6 months); 2D imaging precision limits; CBCT volumetric analysis recommended for future.
+## Results:
+At 6 months, the mean crestal bone loss in Group A was 0.48 ± 0.16 mm, while Group B showed 0.82 ± 0.21 mm. The difference between groups was statistically significant (P <0.001). Intragroup analysis revealed significant bone loss from baseline to 6 months in both groups (P <0.05), but bone preservation was significantly better in the flapless group.
 
-CONCLUSION
-Within limitations, flapless implant placement offers a significant advantage in preserving crestal bone vs traditional flapped approach. In carefully selected cases, minimally invasive surgery may enhance peri-implant tissue outcomes.
+## Conclusion:
+The flapless implant placement technique demonstrated significantly reduced crestal bone loss compared to the flapped approach. Minimally invasive protocols may contribute to better preservation of peri-implant tissues in suitable clinical scenarios.
+
+## INTRODUCTION
+Dental implants have become the gold standard for the replacement of missing teeth due to their high success rates and ability to preserve alveolar bone structure.[1] One of the major parameters influencing the long-term success of implants is the maintenance of crestal bone around the implant fixture. Marginal bone loss, particularly in the early healing phase, can be affected by surgical technique, implant design, loading protocols, and peri-implant soft tissue management.[2]
+Traditionally, implant placement has involved the reflection of a full-thickness mucoperiosteal flap to allow direct visualization of the underlying bone. However, this approach may compromise the blood supply to the cortical bone, particularly the crestal area, potentially leading to increased marginal bone resorption.[3] In contrast, flapless implant surgery, performed by means of a tissue punch or direct drilling through the mucosa, aims to minimize surgical trauma, preserve the periosteum, and enhance early soft tissue healing.[4]
+Several clinical trials have evaluated the benefits of flapless surgery, reporting favorable outcomes in terms of patient comfort and soft tissue aesthetics.[5] However, limited evidence exists on its effect on crestal bone preservation compared to conventional flapped techniques, particularly in the early phases of healing. Moreover, variations in implant systems, bone quality, and operator technique contribute to the heterogeneity of findings.[6]
+This study aims to address the gap in current literature by conducting a controlled comparison of crestal bone loss around implants placed using flapless and flapped techniques over a 6-month period in posterior mandibular sites.
+
+## MATERIALS AND METHODS
+
+## Study design and population
+This prospective randomized clinical trial was conducted at the Department of Periodontology and Implantology, enrolling 40 patients aged between 25 and 55 years requiring single posterior mandibular tooth replacement.
+
+## Inclusion criteria
+Healthy individuals with no systemic diseases affecting bone metabolism
+Adequate bone volume confirmed via cone beam computed tomography (CBCT) (minimum 6 mm width and 10 mm height)
+Good oral hygiene (plaque index <20%)
+Non-smokers or light smokers (<10 cigarettes/day).
+
+## Exclusion criteria
+Uncontrolled systemic conditions (e.g., diabetes mellitus)
+History of radiotherapy or chemotherapy
+Poor oral hygiene or active periodontal disease
+Need for simultaneous bone augmentation.
+
+## Randomization and group allocation
+Patients were randomly assigned to two groups (n = 20 each) using a computer-generated sequence:
+Group A (flapless): Implant placement using a soft tissue punch
+Group B (flapped): Implant placement with full-thickness mucoperiosteal flap elevation.
+
+## Surgical protocol
+All surgeries were performed by a single experienced surgeon under local anesthesia. In Group A, a circular soft tissue punch was used to expose the underlying bone, followed by osteotomy preparation and implant placement. In Group B, a mid-crestal incision and mucoperiosteal flap were elevated to expose the bone, followed by implant placement. In both groups, implants of the same diameter (4.0 mm) and length (10 mm) were used.
+Healing abutments were placed immediately, and sutures were used only in Group B. Postoperative instructions and medications were standardized. Patients were recalled at 7 days, 3 months, and 6 months for follow-up.
+
+## Radiographic evaluation
+Standardized periapical radiographs were taken at baseline (immediately after placement), 3 months, and 6 months using a customized film holder to ensure reproducibility. Digital measurements were made from the implant-abutment junction to the first bone-to-implant contact mesially and distally. Crestal bone loss was calculated by comparing changes from baseline.
+
+## Statistical analysis
+Data were analyzed using SPSS version 26 (IBM Corp., Armonk, NY, USA). Descriptive statistics were expressed as mean ± standard deviation. Intragroup comparisons were done using paired t-tests, and intergroup differences were analyzed using unpaired t-tests. A P < 0.05 was considered statistically significant.
+
+## RESULTS
+All 40 patients completed the 6-month follow-up without complications. The implant survival rate was 100% in both groups. The results are summarized in Table 1.
+
+[TABLE] Table 1 Crestal bone loss (mm) at 3 and 6 months
+Time point |  | Group A (flapless) |  | Group B (flapped) |  | P
+3 months |  | 0.32±0.10 |  | 0.56±0.14 |  | <0.001
+6 months |  | 0.48±0.16 |  | 0.82±0.21 |  | <0.001
+
+## Intragroup analysis
+Group A: Significant bone loss from 3 to 6 months (P = 0.012)
+Group B: Significant bone loss from 3 to 6 months (P = 0.005).
+
+## DISCUSSION
+The current study demonstrated that the flapless surgical approach resulted in significantly lower crestal bone loss than the conventional flapped technique at both 3 and 6 months. This supports the hypothesis that preservation of periosteal blood supply and minimal trauma to the surrounding tissues contribute to improved bone stability.
+Similar findings were reported by Jeong et al., who observed significantly reduced marginal bone loss with flapless implant placement in a 12-month study.[4] Moreover, a systematic review by Lin et al. highlighted that flapless surgery was associated with lesser postoperative discomfort and shorter healing times, with comparable success rates.
+The reduction in bone loss seen in this study may also be attributed to less disruption of soft tissue attachment and reduced inflammatory response following minimally invasive procedures. Conversely, flap elevation in the flapped group likely compromised vascular supply, contributing to resorptive bone remodeling, as proposed by Scortecci et al.
+Despite these advantages, flapless implant placement is technique-sensitive and contraindicated in cases requiring bone augmentation or where anatomical landmarks are not clearly defined. Moreover, inadequate visualization may increase the risk of malpositioning, as emphasized in studies by Campelo and Camara.[7]
+A limitation of the present study includes the short duration of follow-up. Long-term studies are required to determine if the observed trends persist over time. Furthermore, although radiographs were standardized, the inherent limitations of 2D imaging may have influenced measurement precision. Future studies utilizing CBCT for volumetric analysis could offer greater accuracy.
+
+## CONCLUSION
+Within the limitations of this study, it can be concluded that the flapless implant placement technique offers a significant advantage in preserving crestal bone when compared to the traditional flapped approach. This suggests that, in carefully selected cases, minimally invasive surgery may enhance peri-implant tissue outcomes and should be considered as a viable alternative in clinical practice.
+
+## Conflicts of interest
+There are no conflicts of interest.
