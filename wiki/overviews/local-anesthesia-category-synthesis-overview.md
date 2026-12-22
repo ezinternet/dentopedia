@@ -11,13 +11,6 @@ pdf_path: N/A
 pdf_filename: N/A
 source_collection: internal
 tags: [local-anesthesia, ianb, articaine, lidocaine, mepivacaine, buffered-lidocaine, supplementary-injection, topical-anesthetic, premedication, cclad, neurological-complications, accessory-innervation, anesthesia-success, sip, overview]
-relations:
-  - type: synthesizes
-    target: local-anesthesia/li-2025-anesthesia-protocols-symptomatic-irreversible-pulpitis-meta-analysis
-  - type: synthesizes
-    target: local-anesthesia/gong-2026-articaine-lidocaine-dental-anesthesia-meta-analysis
-  - type: synthesizes
-    target: local-anesthesia/panya-2025-lidocaine-mepivacaine-ianb-comparison-rct
 ---
 
 ## 한국어 핵심요약
