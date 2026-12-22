@@ -19,8 +19,6 @@ relations:
     target: silva-2013-occlusal-factors-nccl-systematic-review
   - type: contradicts
     target: senna-2012-nccl-occlusion-systematic-review
-  - type: superseded_by
-    target: dioguardi-2024-abfraction-theory-controversy-scoping-review
 ---
 
 > [!note] Partially superseded → [[dioguardi-2024-abfraction-theory-controversy-scoping-review]]
