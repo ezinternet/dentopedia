@@ -10,13 +10,9 @@ category: prosthetic-materials
 tags: [zirconia, frc, inlay-retained-fdp, cantilever, rct, 5-year, clinical-outcomes]
 evidence_level: rct
 relations:
-  - type: supersedes
+  - type: extends
     target: kasem-2025-frc-vs-zirconia-cantilever-irfdp-36month
     note: 5-year extension of same RCT
-  - type: contextualized_by
-    target: ma-2026-clinical-outcomes-zirconia-restorations-sr-ma
-  - type: compared_with
-    target: boemicke-2025-zirconia-rbfpd-inlay-wing-3year-rct
 ---
 
 ## 한국어 핵심요약
