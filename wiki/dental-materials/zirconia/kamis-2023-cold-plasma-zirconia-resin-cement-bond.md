@@ -19,11 +19,6 @@ tags:
   - MDP-primer
   - CAD-CAM
   - in-vitro
-relations:
-  - target: resin/muller-2022-resin-cements-zirconia-bulk-ageing
-    type: related
-  - target: overviews/ceramic-bonding-hf-silane-contamination-overview
-    type: related
 ---
 
 ## Three-line Summary
