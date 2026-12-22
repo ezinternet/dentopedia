@@ -164,7 +164,7 @@ ABI and IO were each significantly superior to PDL and repeat IANB (p=0.001). AB
 
 **Why ABI works better than repeat IANB**: ABI deposits articaine (higher lipid solubility) directly into the buccal mucosa adjacent to the tooth's apex — a much shorter diffusion distance than the standard IANB depot, and in slightly less inflamed tissue than the periapical zone.
 
-### 4.2 NSAID Premedication + IL Injection (Best Salvage Protocol)
+### 4.2 NSAID Premedication + IL Injection (Best Arm in One RCT)
 
 [확인] Ghosh 2025 (n=126, 2×2 RCT) — aceclofenac premedication vs placebo × articaine vs mepivacaine IL:
 
