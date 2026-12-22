@@ -10,44 +10,50 @@ evidence_level: narrative-review
 pdf_path: /Users/oracleneo/llm-wiki/papers/araujo-2019-socket-healing-immediate-implant-review.pdf
 pdf_filename: araujo-2019-socket-healing-immediate-implant-review.pdf
 source_collection: external
+full_text: false
 tags: [immediate-implant, socket-healing, ridge-modeling, bundle-bone, latin-america]
 ---
 
 ## Three-line Summary
 
-Narrative review (Periodontology 2000, 2019) synthesizing Latin-American clinical and dog-model studies on socket healing with vs without immediate implant placement (IIP), combining electronic search of MEDLINE, Scopus, SciELO, Lilacs, and Embase.
+Narrative review (Periodontology 2000, 2019) of Latin-American clinical and animal studies on socket healing with and without immediate implant placement (IIP), searched in MEDLINE, Scopus, SciELO, Lilacs and Embase; **abstract-only page (the held PDF contains the abstract and reference list, not the body text)**.
 
-IIP achieves >95% short-term survival and confirmed osseointegration, but does NOT arrest post-extraction ridge resorption; buccal bundle-bone loss averages 1.5–2 mm vertically at 12 weeks in dog models, and horizontal ridge loss is reduced only ~30–50% by xenograft gap fill.
+Immediate implants gave predictable osseointegration and high survival, but failed to prevent bone modeling and dimensional reduction of the alveolar ridge; the abstract reports no pooled or numeric effect sizes.
 
-Immediate placement should be reframed as a restorative, not preservative, technique; adjunctive gap grafting and CTG reduce but do not abolish ridge collapse, and this limitation must inform case selection and patient consent.
+Hard- and soft-tissue grafting at immediate placement may help compensate for ridge reduction, and regenerative procedures right after extraction may decrease it — so IIP alone should not be relied on to preserve the ridge.
 
 ## 세줄요약
 
-서사적 문헌고찰 (Periodontology 2000, 2019): 라틴아메리카 발표 임상·동물 연구를 통해 즉시식립(IIP) 유무에 따른 발치와 치유를 종합, MEDLINE·SciELO·Lilacs 등 다중 데이터베이스 검색.
+서사적 문헌고찰 (Periodontology 2000, 2019): 즉시식립 (Immediate Implant Placement, IIP) 유무에 따른 발치와 치유를 다룬 라틴아메리카 임상·동물 연구를 5개 데이터베이스에서 검색해 정리 — **초록 기반 페이지(보유 PDF에는 초록과 참고문헌만 있고 본문이 없음)**.
 
-즉시식립은 단기 생존율 >95%이지만 협측 속골(bundle bone) 흡수(동물 12주 평균 1.5–2 mm 수직 손실)를 막지 못하며, 이종골 간극 이식 시 수평 치조제 손실이 약 30–50%만 감소.
+즉시식립은 예측 가능한 골유착과 높은 생존율을 보였으나 치조제의 골 모델링과 크기 감소는 막지 못했다. 초록에는 구체적 효과 수치가 없다.
 
-즉시식립은 치조제 보존이 아닌 수복적 술식으로 재정의되어야 하며, 간극 이식과 CTG는 흡수를 줄이지만 완전히 방지하지 못해 증례 선택과 환자 동의에 이 한계를 반영해야 한다.
+식립과 동시에 하는 경·연조직 이식은 치조제 감소를 보완하는 데 도움이 될 수 있고, 발치 직후 재생술식은 감소량을 줄일 수 있다 — 즉시식립만으로 치조제 보존을 기대해서는 안 된다.
 
 ## Summary
-Periodontology 2000 narrative review (Araújo et al. 2019) compiling Latin-American clinical and dog-model studies on socket healing with vs. without immediate implant placement. Across two decades of work the central conclusion is consistent: placing an implant into a fresh extraction socket does not arrest the biological remodelling of the alveolar ridge. The buccal bundle bone — being part of the periodontal attachment apparatus — resorbs after extraction whether or not an implant is present, producing horizontal and vertical contour loss especially on the buccal aspect. Immediate implants nonetheless show high osseointegration and 1- to 3-year survival rates (>95%) when primary stability is achieved in apical bone. Adjunctive procedures (xenograft fill of the buccal gap, connective tissue graft, immediate provisionalization) reduce but do not abolish ridge collapse. The review reframes immediate placement as a restorative, not preservative, technique.
+This review collects Latin-American clinical and animal evidence on extraction sockets healing with or without an immediate implant. Its abstract concludes that immediate placement is predictable for osseointegration and survival but does not stop the ridge from remodeling and shrinking. Hard- and soft-tissue grafting at placement is presented as a possible way to compensate, not as prevention.
+
+**Correction (2026-12-22):** earlier versions listed a survival figure, a vertical bone-loss range, a percentage reduction with xenograft gap fill and multi-year CTG results. None of these appear in the held file, so they were removed; restore them only after checking the full text.
 
 ## Key Contributions
-- Reaffirms that the buccal bundle bone, not the implant, governs post-extraction ridge resorption.
-- Synthesises Latin-American evidence largely overlooked in European/North-American reviews.
-- Frames augmentation (gap grafting, CTG, flapless approach) as compensatory rather than preventive.
+- Separates implant success (osseointegration, survival) from ridge preservation, which IIP did not achieve.
+- Brings together Latin-American studies on socket healing.
+- Presents grafting at placement as compensatory for ridge reduction.
 
 ## Methodology
-- Electronic search of MEDLINE, Scopus, SciELO, Lilacs, Embase.
-- Inclusion required Latin-American institutional authorship and clinical or histological data on socket healing with/without immediate implant.
-- Animal (dog) and human clinical studies pooled; narrative synthesis, no meta-analysis.
+- Electronic search of MEDLINE (PubMed), Scopus, SciELO, Lilacs and Embase.
+- Inclusion: clinical and/or histological data on socket healing with or without immediate implant; approval by a Latin-American ethics committee or comparable; at least one author from, or study conducted in, a Latin-American institution.
+- Clinical and experimental (animal) studies; no meta-analysis reported in the abstract.
 
 ## Results
-- Immediate implant survival: typically >95% short-term; comparable to staged placement.
-- Bundle bone resorption: 1.5–2 mm vertical buccal loss at ~12 weeks in dog model regardless of implant.
-- Horizontal ridge loss reduced ~30–50% by xenograft-filled buccal gap but not eliminated.
-- CTG at time of placement improves mid-facial mucosal level stability over 1–3 years.
-- No prevention of ridge modeling by implant placement alone.
+- Immediate implant installation: predictable osseointegration and high survival rates (no figure given in the abstract).
+- It failed to prevent bone modeling and dimensional reduction of the alveolar ridge.
+- Hard- and soft-tissue grafts at the time of placement may be beneficial to compensate for the ridge reduction.
+- Regenerative approaches immediately after extraction may decrease the amount of ridge reduction.
+
+## Limitations
+- Only the abstract and reference list are held; body-text figures cannot be verified here.
+- Restricted to Latin-American studies; narrative synthesis without effect sizes in the abstract.
 
 ## Related Papers
 - [[immediate-implant/araujo-2005-ridge-alterations-immediate-implant-dog]] — foundational dog model.
