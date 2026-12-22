@@ -15,23 +15,23 @@ text_filename: khalil-2024-posterior-maxillary-teeth-sinus-mucosal-thickening.tx
 
 ## Why Ingested
 
-구체적 치아 위치, 치근-상악동 인접도, 치주골 소실 정도를 변수로 상악동 점막비후 위험을 로지스틱 회귀로 정량화한 연구. 제1대구치가 가장 높은 위험(AOR=3.97), 치근단 병변이 압도적 위험(AOR=32.7)임을 제시. [[sinus-lift/lateral/maska-2017-implant-grafting-success-mucosal-thickening-sinus]]의 치주질환 연관성을 다변량 분석으로 더욱 세분화.
+구체적 치아 위치, 치근-상악동 인접도, 치주골 소실 정도를 변수로 상악동 점막비후 위험을 로지스틱 회귀로 정량화한 연구. 발치 부위 대비 AOR은 치근단 병변 치아 32.7, 병변 없는 치아 19.8이며 제1대구치 AOR 3.97은 원문 CI와 맞지 않음. [[sinus-lift/lateral/maska-2017-implant-grafting-success-mucosal-thickening-sinus]]의 치주질환 연관성을 다변량 분석으로 더욱 세분화.
 
 ## Three-line Summary
 
-Retrospective CBCT study (n=124 patients, 992 teeth) quantified risk factors for maxillary sinus mucosal thickening: first molars (AOR=3.97), periapical lesions (AOR=32.7), and severe periodontal bone loss (AOR=2.75) were strongest predictors.
+Retrospective cross-sectional CBCT study (n=124 patients, 992 posterior maxillary teeth, Egypt 2023–2024) using multivariable logistic regression to quantify independent predictors of maxillary sinus mucosal thickening (MT).
 
-(incomplete)
+Against extracted sites, AOR was 32.7 for teeth with a periapical lesion and 19.8 for teeth without one (about 1.7-fold between them); severe periodontal bone loss had AOR 2.75, and first molars 3.97 (outside its own printed CI); MT prevalence was 72.6% of patients.
 
-(incomplete)
+Pre-sinus-lift CBCT should specifically assess first molars and second molars for periapical lesions and severe periodontal bone loss, with ENT collaboration for significant thickening before augmentation.
 
 ## 세줄요약
 
-CBCT 후향적 연구(n=124명, 992치): 제1대구치(AOR=3.97), 치근단 병변(AOR=32.7), 중증 치주골 소실(AOR=2.75)이 상악동 점막비후의 강력한 위험인자.
+후향적 CBCT 단면연구 (n=124명, 992치, 이집트 2023–2024): 다변량 로지스틱 회귀로 상악동 점막비후 (Mucosal Thickening, MT) 독립 예측인자 정량화; MT 유병률 72.6%.
 
-(incomplete)
+발치 부위 대비 AOR은 치근단 병변 (Periapical Lesion) 있는 치아 32.7, 없는 치아 19.8 — 병변 자체의 추가 효과는 약 1.7배; 중증 치주골 소실 AOR=2.75, 제1대구치 AOR=3.97(원문 CI 1.82–3.10과 불일치).
 
-(incomplete)
+상악동거상술 전 콘빔 전산화 단층촬영 (CBCT)에서 제1·2대구치의 치근단 병변과 치주골 소실을 집중 평가하고, 유의한 점막비후 시 이비인후과 협진 권고.
 
 ## 1. Document Information
 
@@ -44,7 +44,7 @@ CBCT 후향적 연구(n=124명, 992치): 제1대구치(AOR=3.97), 치근단 병�
 
 - Quantified AOR for specific tooth positions (1st premolar vs 1st/2nd molar vs 2nd premolar)
 - Applied Sharan's root tip proximity (RPMT) classification (Types 0-4) with logistic regression
-- Demonstrated that periapical lesions have by far the highest AOR for mucosal thickening (32.7)
+- **How to read the tooth-condition ORs**: the reference is *extracted sites*, so 32.7 (periapical lesion) and 19.8 (tooth without lesion) share one baseline; the lesion itself adds only about 1.7-fold (32.7/19.8) over a lesion-free tooth, with very wide CIs. The printed first-molar AOR (3.97 in the table, 3.79 in the abstract) lies outside its own CI (1.82–3.10), so treat it as unreliable.
 - Recommends pre-treatment CBCT screening for high-risk cases (second molars, periodontal involvement)
 
 ## 3. Methodology and Architecture
@@ -82,7 +82,7 @@ CBCT 후향적 연구(n=124명, 992치): 제1대구치(AOR=3.97), 치근단 병�
 | RPMT Type 1 vs Type 0 | 2.24 | 1.54-3.26 |
 | Severe periodontitis vs none | 2.75 | 1.29-5.86 |
 | Mild-moderate periodontitis vs none | 1.68 | 1.19-4.93 |
-| Periapical lesion present | 32.7 | 4.53-83.61 |
+| Periapical lesion vs extracted | 32.7 | 4.53-83.61 |
 | No periapical lesion vs extracted | 19.8 | 8.18-74.23 |
 | Gender | NS | — |
 
