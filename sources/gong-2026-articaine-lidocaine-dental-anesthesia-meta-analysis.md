@@ -40,7 +40,7 @@ relations:
 
 ## Three-line Summary
 
-Largest published MA comparing 4% articaine vs 2% lidocaine (36 RCTs, 3,088 cases; BMC Anesthesiol 2026; PROSPERO CRD420251110177), stratified by infiltration vs nerve block technique with four primary outcomes: onset, duration, pain intensity, and success rate.
+MA comparing 4% articaine vs 2% lidocaine (36 RCTs, 3,088 cases; BMC Anesthesiol 2026; PROSPERO CRD420251110177), stratified by infiltration vs nerve block technique with four primary outcomes: onset, duration, pain intensity, and success rate.
 
 Articaine achieves faster onset (infiltration −1.34 min; nerve block −0.27 min) and longer duration (infiltration +18.68 min; nerve block +53.63 min) than lidocaine, and lower pain scores for infiltration (−4.41 VAS) — but anesthetic success rates are NOT significantly different in either technique (RR 1.03 infiltration; RR 1.06 nerve block).
 
