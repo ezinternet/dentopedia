@@ -10,13 +10,6 @@ category: [dental-materials/zirconia]
 evidence_level: in-vitro
 source_collection: pubmed-abstract
 tags: [zirconia, translucent-zirconia, bond-strength, surface-treatment, hot-acid-etching, piranha-acid, airborne-particle-abrasion, silano-pen, panavia-sa, theracem, self-adhesive-resin-cement, microtensile, thermal-aging, SEM]
-relations:
-  - target: dental-materials/zirconia/al-akhali-2025-zirconia-cleaning-bonding-duration
-    type: related
-  - target: dental-materials/zirconia/atoche-socola-2021-cleaning-zirconia-microshear
-    type: related
-  - target: inlay/al-fodeh-2026-monolithic-zirconia-inlays-cement-aging
-    type: related
 ---
 
 ## Three-line Summary
