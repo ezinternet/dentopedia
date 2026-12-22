@@ -29,7 +29,7 @@ relations:
 
 Prospective single-surgeon cohort in 387 adults (mean 56 ± 17 y; 183 women) injected with 2% lidocaine + 1:100,000 epinephrine subcutaneously, without sedation, for minor skin, eyelid and hand procedures in Newfoundland (July 2019–November 2020) — **not a dental cohort**.
 
-15/387 (3.9%) reported reactions: an "adrenaline rush" in 8 (2.2%) and a vasovagal response in 7 (1.8%); adrenaline rush was likelier at ages 18–50 (6/112, 5.4% vs 2/256, 0.8%; P = 0.006), with head/neck or upper-extremity injection (P = 0.048) and with onset >10 min after injection (P = 0.034), while dose (P = 0.433) and sex (P = 0.933) were unrelated.
+15/387 (3.9%) reported reactions: an "adrenaline rush" in 8 (2.2%) and a vasovagal response in 7 (1.8%); adrenaline rush was likelier at ages 18–50 (6/112, 5.4% vs 2/256, 0.8%; P = 0.006), with head/neck or upper-extremity injection (P = 0.048) and with an injection-to-surgery interval >10 min (P = 0.034), while dose (P = 0.433) and sex (P = 0.933) were unrelated.
 
 Because every patient received epinephrine there is no epinephrine-free comparison, so the usable clinical content is the differential label at the moment of injection — sympathetic (palpitations/tremor/flushing → reassure) versus vasovagal (bradycardia/hypotension/pallor → head-down) — and the fact that mislabelling as allergy starts a false allergy record.
 
@@ -37,19 +37,19 @@ Because every patient received epinephrine there is no epinephrine-free comparis
 
 단일 술자 전향적 코호트, 성인 387명(평균 56 ± 17세, 여 183명) — 2% 리도카인 + 1:100,000 에피네프린(epinephrine)을 진정 없이 피하 주입해 피부·안검·수부 소수술을 시행했다(뉴펀들랜드, 2019-07~2020-11). **치과 코호트가 아니다.**
 
-387명 중 15명(3.9%)이 반응을 보고 — "아드레날린 러시"(adrenaline rush) 8명(2.2%), 미주신경성 반응(vasovagal response) 7명(1.8%). 아드레날린 러시는 18–50세(6/112, 5.4% vs 2/256, 0.8%; P = 0.006), 두경부·상지 주입(P = 0.048), 주입 후 10분 초과 발현(P = 0.034)에서 많았고 용량(P = 0.433)·성별(P = 0.933)과는 무관했다.
+387명 중 15명(3.9%)이 반응을 보고 — "아드레날린 러시"(adrenaline rush) 8명(2.2%), 미주신경성 반응(vasovagal response) 7명(1.8%). 아드레날린 러시는 18–50세(6/112, 5.4% vs 2/256, 0.8%; P = 0.006), 두경부·상지 주입(P = 0.048), 주입부터 수술 시작까지 10분 초과(P = 0.034)에서 많았고 용량(P = 0.433)·성별(P = 0.933)과는 무관했다.
 
 전원이 에피네프린을 받아 **에피네프린 무첨가군과의 비교는 불가** — 이 논문의 쓸모는 주입 순간의 감별(교감신경성 = 안심 / 미주신경성 = 두위 하강)과, 알레르기로 오분류하면 허위 알레르기 기록이 생긴다는 점이다.
 
 ## Summary
 
-This is a prospective single-surgeon cohort of 387 consecutive adults injected with 2% lidocaine containing 1:100,000 epinephrine for minor procedures (skin lesion excision, eyelid surgery, trigger finger and other small hand cases), all subcutaneous, all at room temperature, none sedated. Every patient was asked to describe any unusual symptom after injection and its duration, and the authors then sorted the reports into two labelled groups: an "adrenaline rush" (nervousness, anxiety, tremor, shaky feeling, flushing, diaphoresis, light-headedness, tingling, "heart racing") and a vasovagal response (nausea, feeling unwell, light-headedness, circumoral pallor, "may faint"). Fifteen of 387 patients (3.9%) reported any reaction: 8 (2.2%) were classed as adrenaline rush and 7 (1.8%) as vasovagal. Adrenaline rush was associated with younger age (18–50 y, 6/112 = 5.4% vs 2/256 = 0.8%; P = 0.006), with head/neck or upper-extremity injection rather than trunk/lower extremity (P = 0.048), and with onset more than 10 minutes after injection (P = 0.034); it was unrelated to sex or to volume injected. The population is non-dental (hand and plastic surgery), and because no patient received plain lidocaine the paper cannot say how much of the reaction is attributable to epinephrine — its clinical use is the bedside distinction between a sympathetic and a vasovagal reaction, and the argument that telling patients in advance prevents a false "local anaesthetic allergy" label.
+This is a prospective single-surgeon cohort of 387 consecutive adults injected with 2% lidocaine containing 1:100,000 epinephrine for minor procedures (skin lesion excision, eyelid surgery, trigger finger and other small hand cases), all subcutaneous, all at room temperature, none sedated. Every patient was asked to describe any unusual symptom after injection and its duration, and the authors then sorted the reports into two labelled groups: an "adrenaline rush" (nervousness, anxiety, tremor, shaky feeling, flushing, diaphoresis, light-headedness, tingling, "heart racing") and a vasovagal response (nausea, feeling unwell, light-headedness, circumoral pallor, "may faint"). Fifteen of 387 patients (3.9%) reported any reaction: 8 (2.2%) were classed as adrenaline rush and 7 (1.8%) as vasovagal. Adrenaline rush was associated with younger age (18–50 y, 6/112 = 5.4% vs 2/256 = 0.8%; P = 0.006), with head/neck or upper-extremity injection rather than trunk/lower extremity (P = 0.048), and with more than 10 minutes between injection and the start of surgery (P = 0.034); it was unrelated to sex or to volume injected. The population is non-dental (hand and plastic surgery), and because no patient received plain lidocaine the paper cannot say how much of the reaction is attributable to epinephrine — its clinical use is the bedside distinction between a sympathetic and a vasovagal reaction, and the argument that telling patients in advance prevents a false "local anaesthetic allergy" label.
 
 ## Key Contributions
 
 - Puts **two incidence figures side by side from one cohort**: adrenaline rush 2.2% (8/387) and vasovagal response 1.8% (7/387), against 3.9% (15/387) reporting any reaction at all.
 - Documents the **mislabelling pathway**: adrenaline-rush symptoms are commonly interpreted by patients as allergy, and the authors supply a pre-injection explanation script ("like you have had too much coffee … you are not allergic … it will go away in 30–60 minutes").
-- Identifies **conditional risk markers for the sympathetic reaction**: age 18–50 (P = 0.006), head/neck or upper extremity site (P = 0.048), and onset >10 min (P = 0.034) — the latter consistent with slow extravascular→lymphatic epinephrine entry rather than an immediate intravascular spike.
+- Identifies **conditional risk markers for the sympathetic reaction**: age 18–50 (P = 0.006), head/neck or upper extremity site (P = 0.048), and an injection-to-surgery interval >10 min (P = 0.034) — the latter consistent with slow extravascular→lymphatic epinephrine entry rather than an immediate intravascular spike.
 - Restates a **vasovagal rescue sequence** usable at the chair: supine injection, then hip/knee flexion, pillow moved from head to feet, and Trendelenburg positioning.
 
 ## Methodology
@@ -75,7 +75,7 @@ This is a prospective single-surgeon cohort of 387 consecutive adults injected w
 | Vasovagal response | 7/387 = 1.8% |
 | Age 18–50 vs 50–95 (adrenaline rush) | 6/112 (5.4%) vs 2/256 (0.8%); χ² = 7.671; **P = 0.006** |
 | Site (adrenaline rush) | Head & neck 3/205 (1.5%), upper extremity 5/77 (6.5%), trunk 0/17, lower extremity 0/10; χ² = 9.572; **P = 0.048** |
-| Onset time (adrenaline rush) | 0–10 min 2/230 (0.9%) vs >10 min 6/146 (4.1%); χ² = 4.502; **P = 0.034** |
+| Injection-to-surgery interval (adrenaline rush) | 0–10 min 2/230 (0.9%) vs >10 min 6/146 (4.1%); χ² = 4.502; **P = 0.034** |
 | Volume (adrenaline rush) | 0–9 mL 3/180, 10–20 mL 5/130, >20 mL 0/8; χ² = 1.674; P = 0.433 |
 | Sex (adrenaline rush) | Men 4/194 (2.1%) vs women 4/183 (2.2%); P = 0.933 |
 | Epinephrine-free comparison | **None** — every patient received 1:100,000 epinephrine |
