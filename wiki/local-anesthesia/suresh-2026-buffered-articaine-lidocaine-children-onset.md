@@ -26,10 +26,8 @@ tags:
   - behavioral-cooperation
   - rct
 relations:
-  - type: companion-to
+  - type: extends
     target: local-anesthesia/hamad-2025-buffered-lidocaine-infiltration-extraction-rct
-  - type: companion-to
-    target: local-anesthesia/chakraborty-2025-articaine-lidocaine-sip-ianb-onset
 ---
 
 ## Three-line Summary
