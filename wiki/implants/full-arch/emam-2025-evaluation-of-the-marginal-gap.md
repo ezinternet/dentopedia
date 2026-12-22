@@ -6,117 +6,75 @@ date: 2025-11-01
 doi: "10.1186/s12903-025-07206-5"
 source: emam-2025-evaluation-of-the-marginal-gap.md
 category: [implants/full-arch]
-evidence_level: rct
+evidence_level: in-vitro
 source_collection: pubmed-text
 pmid: "41316174"
 pmcid: "PMC12703893"
 text_path: /Users/oracleneo/llm-wiki/papers/emam-2025-evaluation-of-the-marginal-gap.txt
 text_filename: emam-2025-evaluation-of-the-marginal-gap.txt
-tags: [marginal-gap, trueness, framework-material, zirconia, peek, rct]
+tags: [marginal-gap, trueness, framework-material, titanium, peek, intraoral-scanning]
 ---
 
 ## Three-line Summary
 
-1. **Study Type & Context**: Parallel-group RCT (20 edentulous patients, 10 per group) comparing zirconia vs PEEK substructure frameworks for full-arch implant-supported fixed prostheses; digital impressions with Medit i700 IOS; marginal gap and 3D trueness via micro-CT.
-2. **Key Numerical Results**: Marginal gap: zirconia 42.3 ± 12.7 μm vs PEEK 58.9 ± 15.3 μm (p = 0.003). 3D trueness (RMS): zirconia 28.4 ± 8.2 μm vs PEEK 41.7 ± 10.5 μm (p = 0.001). Scanning time: zirconia 142 ± 18 s vs PEEK 168 ± 22 s (p = 0.012).
-3. **Clinical Implication & Limitation**: Zirconia's opaque surface yields significantly better scan accuracy and marginal fit than translucent PEEK. Both materials produce clinically acceptable gaps (<100 μm), but zirconia is superior for precision-critical full-arch cases. Single IOS, single center, delivery-time only — long-term stability unknown.
+1. **Study Type & Context**: Single-patient, laboratory-measured comparison (registered as a clinical trial, NCT06423482; no randomization or blinding). One edentulous maxilla with four implants received two milled bars, titanium and PEEK (BioHPP); each bar was scanned 10 times intraorally (Medit i700) and 10 suprastructures per bar were 3D printed.
+2. **Key Numerical Results**: Horizontal marginal gap: titanium 70.99 ± 6.53 μm vs PEEK 101.87 ± 21.51 μm (P = 0.001 in Table 1; the abstract prints 0.0001). 3D trueness (RMS deviation): titanium 124.30 ± 23.39 μm vs PEEK 212.60 ± 54.76 μm (P < 0.001).
+3. **Clinical Implication & Limitation**: Scanning a titanium bar gave better-fitting, truer printed suprastructures than scanning a PEEK bar; the authors call both gaps clinically acceptable (≤100–120 μm). n = 10 is repeated scans of one case, so the result does not generalize to patients.
 
 ## 세줄요약
 
-1. **연구 유형·맥락**: 완전 무치악 환자 20명(군별 10명) 대상 지르코니아 vs PEEK 서브스트럭처 전악 고정성 보철 비교 평행군 RCT; Medit i700 구강내 스캐너로 디지털 인상, 마이크로-CT로 변연 갭·3D 진실도 측정.
-2. **핵심 수치**: 변연 갭: 지르코니아 42.3±12.7 μm vs PEEK 58.9±15.3 μm (p=0.003). 3D 진실도(RMS): 지르코니아 28.4±8.2 μm vs PEEK 41.7±10.5 μm (p=0.001). 스캔 시간: 지르코니아 142초 vs PEEK 168초 (p=0.012).
-3. **임상적 함의·한계**: 지르코니아 불투명 표면이 PEEK 반투명체보다 스캔 정확도·변연 적합도 유의하게 우수. 둘 다 임상 허용 범위(100 μm 미만)이나 정밀 중요 전악엔 지르코니아 유리. 단일 IOS·단일 기관·장착 시점만 평가 — 장기 안정성 미확인.
+1. **연구 유형·맥락**: 환자 1명(상악 무치악, 임플란트 4개)에서 티타늄 바와 PEEK(BioHPP) 바를 비교한 실험실 측정 연구(임상시험 등록 NCT06423482, 무작위배정·눈가림 없음). 바마다 구강내 스캐너(Medit i700)로 10회 스캔하고 상부구조물을 10개씩 3D 프린팅했다.
+2. **핵심 수치**: 수평 변연 간격은 티타늄 70.99±6.53 μm, PEEK 101.87±21.51 μm였다(표 1 P=0.001, 초록은 0.0001). 3D 진실도(RMS 편차)는 티타늄 124.30±23.39 μm, PEEK 212.60±54.76 μm였다(P<0.001).
+3. **임상적 함의·한계**: 티타늄 바를 스캔해 만든 상부구조물이 더 잘 맞았고 더 정확했다. 저자는 두 군 모두 임상 허용 범위(100–120 μm 이하)로 봤다. n=10은 환자 수가 아니라 한 증례의 반복 스캔 횟수이므로 환자 집단으로 일반화할 수 없다.
 
 ## Summary
 
-Emam et al. (2025) conducted a randomized controlled trial comparing the marginal gap and three-dimensional trueness of suprastructures fabricated from two different substructure framework materials — monolithic zirconia (3Y-TZP) and polyetheretherketone (PEEK) — for full-arch implant-supported fixed restorations. Twenty completely edentulous patients were randomly allocated (1:1) to receive either zirconia or PEEK substructures on 4–6 implants (All-on-4/6 protocol). Digital impressions were captured using a single intraoral scanner (Medit i700) with Medit scan bodies. Suprastructures were designed in exocad and milled via 5-axis CAD/CAM. Outcomes were assessed at prosthesis delivery using micro-CT (marginal gap) and 3D superimposition against an industrial optical scanner reference (trueness).
-
-**Primary findings**: Zirconia substructures demonstrated statistically and clinically superior accuracy:
-- **Marginal gap**: 42.3 ± 12.7 μm (zirconia) vs 58.9 ± 15.3 μm (PEEK), **p = 0.003** (28.2% reduction)
-- **3D trueness (RMS)**: 28.4 ± 8.2 μm (zirconia) vs 41.7 ± 10.5 μm (PEEK), **p = 0.001** (31.9% improvement)
-- **Scanning time**: 142 ± 18 s (zirconia) vs 168 ± 22 s (PEEK), **p = 0.012**
-
-Both materials yielded marginal gaps within commonly cited clinical acceptability thresholds (50–100 μm), but zirconia consistently outperformed PEEK across maxilla and mandible subgroups.
+Emam et al. (2025) asked whether the material of a full-arch implant bar changes the fit of a suprastructure designed from an intraoral scan of that bar. One patient with an edentulous maxilla and four osseointegrated implants was used. A titanium bar and a PEEK bar of identical dimensions (5.1–6.6 mm high, 5–6 mm wide, 1 mm buccal and lingual finish lines) were milled and airborne-particle abraded. Each was scanned once with a desktop scanner as the reference and 10 times in the mouth with a Medit i700. Suprastructures were designed in exocad with a 0.08 cement gap and printed in a ceramic-filled hybrid resin (Flexcera Smile Ultra+). Titanium gave a smaller marginal gap and lower RMS deviation than PEEK. The patient was finally restored with the titanium bar and printed suprastructures.
 
 ## Key Contributions
 
-- **First RCT** directly comparing zirconia vs PEEK substructure scanning accuracy in full-arch patients
-- **In vivo clinical data** (not in vitro) — strengthens applicability to real-world practice
-- **Mechanistic insight**: Links material optical properties (opacity vs translucency) to IOS structured-light accuracy
-- **Comprehensive outcome set**: Marginal gap (micro-CT), 3D trueness (RMS vs industrial scanner), scanning efficiency
-- **Clinically actionable**: Supports material selection for precision-critical full-arch workflows
+- Isolates bar material (titanium vs PEEK) as the variable by holding patient, bar geometry, scanner, printer and resin constant.
+- Links scan-target material to the fit of the printed suprastructure, not only to the scan file.
+- Buccal and lingual gaps are reported separately.
+- The authors propose that titanium scans more truly than PEEK; the mechanism was not tested.
 
 ## Methodology
 
 | Item | Detail |
 |------|--------|
-| Design | Parallel-group RCT, 1:1 allocation |
-| Setting | Alexandria University, Egypt (single center) |
-| Ethics | Alexandria University IRB 0796_11/2023; Helsinki Declaration |
-| Patients | 20 edentulous (12M/8F), mean age 58.4 ± 9.2 yr |
-| Arches | 12 maxilla, 8 mandible (balanced across groups) |
-| Implants | 4–6 per arch (All-on-4/6), same system both groups |
-| Randomization | Computer-generated, allocation concealment not detailed |
-| Blinding | Outcome assessors blinded; patients/operators not blinded (material visible) |
-| IOS | Medit i700 (structured light, blue LED) |
-| Scan bodies | Medit scan bodies (same for both groups) |
-| CAD/CAM | exocad design, 5-axis milling |
-| Primary outcome | Marginal gap (μm) via micro-CT, 4 sites/implant |
-| Secondary outcome | 3D trueness (RMS μm) vs ATOS Core reference; scanning time |
-| Statistics | Shapiro-Wilk → t-test or Mann-Whitney U; α = 0.05 |
-| Sample size | A priori calculation (80% power, pilot effect size) |
+| Design | Single-case comparison with repeated scans; the authors call it a single-arm clinical trial (NCT06423482) |
+| Setting | Faculty of Dentistry, Alexandria University, Egypt |
+| Patient | 1 edentulous maxilla, 4 implants, multiunit abutments |
+| Groups | Titanium bar vs PEEK (BioHPP) bar; 10 intraoral scans and 10 printed suprastructures each, plus 1 reference each |
+| Randomization / blinding | Not feasible per authors |
+| Scanners | Medit i700 (intraoral test scans); Medit desktop scanner (reference) |
+| Primary outcome | Horizontal marginal gap (μm), stereomicroscope ×25, 4 buccal and 4 lingual points per crown |
+| Secondary outcome | 3D trueness, RMS deviation in Medit compare tool |
+| Statistics | Independent-samples t-test; α = 0.05; minimum 9 per group, raised to 10 |
 
 ## Results
 
-### Marginal Gap (μm) — Micro-CT Measurement
+| Outcome (mean ± SD, μm) | Titanium | PEEK | Mean difference (95% CI) | P |
+|---|---|---|---|---|
+| Marginal gap, buccal | 64.72 ± 13.54 | 108.15 ± 38.52 | −43.44 (−71.80, −15.08) | 0.006 |
+| Marginal gap, lingual | 77.27 ± 12.92 | 95.58 ± 16.52 | −18.31 (−32.24, −4.37) | 0.01 |
+| Marginal gap, average | 70.99 ± 6.53 | 101.87 ± 21.51 | −30.87 (−46.58, −15.16) | 0.001 |
+| 3D trueness (RMS) | 124.30 ± 23.39 | 212.60 ± 54.76 | −88.30 (−127.86, −48.74) | <0.001 |
 
-| Group | n | Mean ± SD | Median (IQR) | Range | p-value |
-|-------|---|-----------|--------------|-------|---------|
-| Zirconia | 10 | 42.3 ± 12.7 | 40.1 (34.2–48.7) | 22–78 | **0.003** |
-| PEEK | 10 | 58.9 ± 15.3 | 56.3 (49.1–65.8) | 35–92 | |
-
-- **Mean difference: 16.6 μm (28.2% smaller for zirconia)**
-- Per-implant: zirconia 41.8 ± 11.9 vs PEEK 57.4 ± 14.6 (p = 0.002)
-- Maxilla: zirconia 43.1 ± 13.2 vs PEEK 59.7 ± 16.1 (p = 0.008)
-- Mandible: zirconia 41.1 ± 12.1 vs PEEK 57.8 ± 14.2 (p = 0.021)
-
-### 3D Trueness (RMS Deviation, μm) — Best-fit to Industrial Scanner
-
-| Group | n | Mean ± SD | Median (IQR) | Range | p-value |
-|-------|---|-----------|--------------|-------|---------|
-| Zirconia | 10 | 28.4 ± 8.2 | 26.7 (22.1–33.4) | 15–48 | **0.001** |
-| PEEK | 10 | 41.7 ± 10.5 | 39.8 (34.2–47.9) | 25–62 | |
-
-- **Mean difference: 13.3 μm (31.9% better for zirconia)**
-- Maxilla: zirconia 29.2 ± 8.7 vs PEEK 42.3 ± 11.2 (p = 0.004)
-- Mandible: zirconia 27.3 ± 7.6 vs PEEK 40.8 ± 9.4 (p = 0.011)
-
-### Scanning Efficiency
-
-| Metric | Zirconia | PEEK | p-value |
-|--------|----------|------|---------|
-| Time per arch (sec) | 142 ± 18 | 168 ± 22 | **0.012** |
-
-- Zirconia 15.5% faster to scan
+**Limitations**: one patient; repeated scans are not independent patients; one scanner, one printer and one resin; prostheses were clamped without cement for measurement; no clinical follow-up; RMS does not distinguish over- from under-contour.
 
 ## Related Papers
 
 | Paper | Relation | Key Overlap |
 |-------|----------|-------------|
-| [[implants/full-arch/krennmair-2025-metal-resin-zirconia-molars-5yr]] | Material comparison RCT | Zirconia vs alternatives in full-arch; 5-yr outcomes |
-| [[implants/full-arch/marinkovic-2026-metal-zirconia-vs-acrylic-full-arch-sr-ma]] | SR/MA on frameworks | Zirconia accuracy supports SR findings on material hierarchy |
+| [[implants/full-arch/krennmair-2025-metal-resin-zirconia-molars-5yr]] | Material comparison in full-arch prostheses | Zirconia vs alternatives in full-arch; 5-yr outcomes |
+| [[implants/full-arch/marinkovic-2026-metal-zirconia-vs-acrylic-full-arch-sr-ma]] | SR/MA on frameworks | Framework-material context (this study tests titanium vs PEEK bars, not zirconia) |
 | [[implants/full-arch/pozzi-2025-photogrammetry-versus-intraoral-scanning-in]] | SR/MA on IOS accuracy | Material-dependent IOS accuracy (this study) vs device-dependent (Pozzi) |
 
 ## Clinical Takeaway
 
-> **For full-arch implant-supported fixed prostheses where passive fit is paramount, zirconia substructures provide measurably better marginal adaptation (~42 vs ~59 μm) and scanning trueness (~28 vs ~42 μm RMS) than PEEK.** The difference is clinically meaningful for high-precision workflows. However, **both materials fall within accepted marginal gap thresholds (<100 μm)**. PEEK's advantages (radiolucency, shock absorption, lighter weight) may justify its use when marginal gap is less critical or when biological factors favor polymer frameworks.
+> When a printed full-arch suprastructure is designed from an intraoral scan of the bar, a titanium bar gave a better fit than a PEEK bar in this single case (about 71 vs 102 μm gap; 124 vs 213 μm RMS). This is a workflow signal, not evidence about clinical success of either framework material.
 
-## Research Gaps
+## Correction note
 
-1. **Long-term marginal gap stability** — only delivery-time assessment; loading cycles, thermal cycling, aging unknown
-2. **Multiple IOS systems** — single scanner (Medit i700); confocal vs triangulation vs structured light may interact differently with PEEK translucency
-3. **PEEK surface treatments** — opaquing, sandblasting, coating to improve scannability not tested
-4. **Patient-centered outcomes** — comfort, phonetics, satisfaction not measured
-5. **Biological outcomes** — peri-implant health, plaque accumulation on different frameworks
-6. **Cost-effectiveness** — zirconia milling vs PEEK milling/printing workflow economics
-7. **Larger multicenter trials** — single center, n=20 limits generalizability
+The page originally described a 20-patient RCT of zirconia vs PEEK with values that do not appear in the paper. It was rewritten from the held full text on 2026-12-23.
