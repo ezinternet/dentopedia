@@ -28,12 +28,6 @@ relations:
   - type: extends
     target: "[[immediate-implant/esthetic-soft-tissue/slagter-2021-immediate-single-implant-provisionalization-5year]]"
     note: "5-year follow-up by same group extending this 2014 SR's findings"
-  - type: related
-    target: "[[immediate-implant/esthetic-soft-tissue/hamilton-2023-type1a-immediate-implant-immediate-loading-esthetic-sr-ma]]"
-    note: "More recent SR+MA of type 1a immediate loading in esthetic zone"
-  - type: related
-    target: "[[immediate-implant/esthetic-soft-tissue/asghar-2023-immediate-vs-early-implant-esthetic-zone-sr-ma]]"
-    note: "SR+MA comparing immediate vs early placement in esthetic zone, later evidence"
 ---
 
 > **abstract-only** — full text not retrieved (OA: none; built from PubMed abstract only. DOI: [10.1902/jop.2014.130632](https://doi.org/10.1902/jop.2014.130632))
