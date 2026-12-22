@@ -32,7 +32,7 @@ Despite deeper anatomical proximity in the articaine group, pain perception was 
 
 → [[local-anesthesia/gulnahar-2023-articaine-lidocaine-ianb-implant-surgery-rct]]
 
-Largest RCT (n=577 patients, 1185 implants) directly comparing 4% articaine vs 2% lidocaine for IANB in posterior mandibular implant surgery. Provides definitive evidence that both agents are equivalent in pain control for implant placement, settling the clinical debate about articaine superiority in this specific context.
+RCT (n=577 patients, 1185 implants) directly comparing 4% articaine vs 2% lidocaine for IANB in posterior mandibular implant surgery. No difference in pain scores was found, among patients whose first block succeeded.
 
 ## Summary
 
@@ -51,9 +51,9 @@ Despite articaine group having implants placed anatomically closer to the mandib
 
 ## Clinical Implications
 
-- 2% lidocaine 1:100,000 epi IANB provides equivalent anesthesia to 4% articaine for posterior mandible implant surgery
+- 2% lidocaine 1:100,000 epi IANB showed no pain difference from 4% articaine for posterior mandible implant surgery
 - Either agent is suitable; cost, availability, and risk profile (articaine: higher paresthesia risk at 4% concentration) should guide choice
-- IANB technique quality and proximity to nerve are primary determinants of success — not the agent
+- Technique quality was not tested; ~9% in each arm needed a second injection
 - Correlation between injection pain and surgical pain suggests pre-op pain management matters
 
 ## Limitations
