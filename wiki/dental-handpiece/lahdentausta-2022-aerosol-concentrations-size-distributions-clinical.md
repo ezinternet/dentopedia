@@ -24,17 +24,17 @@ relations:
 
 Prospective real-clinical aerosol-measurement study (84 patients, 253 procedures, 8 procedure categories) at a Helsinki specialist clinic using an optical particle sizer (0.3–10 µm) with per-procedure background subtraction.
 
-Air-turbine handpiece generated the highest <1 µm and total aerosol concentrations (emission rate ~5.2×10⁸ #/min, estimated fallow time ~98.5 min); low-speed handpiece dominated coarse >5 µm particles; high-speed electric handpiece showed no significant rise above its own background.
+Air-turbine handpiece generated the highest <1 µm and total aerosol concentrations (emission rate ~5.2×10⁷ #/min, estimated fallow time ~98.5 min); low-speed handpiece dominated coarse >5 µm particles; high-speed electric handpiece showed no significant rise above its own background.
 
-The air turbine → electric high-speed substitution is empirically supported; the ~98.5 min air-turbine fallow time far exceeds typical room-turnover intervals, making high-volume evacuation and rubber dam the most practical real-time mitigations.
+The data favour replacing the air turbine with an electric high-speed handpiece, but the two were compared with their own backgrounds in few measurements, not head-to-head; the ~98.5 min air-turbine fallow time far exceeds typical room-turnover intervals, making high-volume evacuation and rubber dam the most practical real-time mitigations.
 
 ## 세줄요약
 
 헬싱키 전문 클리닉에서 84명 환자·253건·8개 술식 카테고리를 대상으로 한 실제 진료 전향적 에어로졸 관찰연구(광학입자측정기 0.3–10 µm, 술식별 배경농도 보정).
 
-에어터빈 핸드피스가 <1 µm 미세·총 에어로졸 최다(방출률 ~5.2×10⁸ #/min, 예측 공기 정화 시간 ~98.5분); 로우스피드는 >5 µm 조대 입자 우세; 전동 하이스피드 핸드피스는 자체 배경 대비 유의한 상승 없음.
+에어터빈 핸드피스가 <1 µm 미세·총 에어로졸 최다(방출률 ~5.2×10⁷ #/min, 예측 공기 정화 시간 ~98.5분); 로우스피드는 >5 µm 조대 입자 우세; 전동 하이스피드 핸드피스는 자체 배경 대비 유의한 상승 없음.
 
-에어터빈 → 전동 핸드피스 교체에 실증적 근거 확보; ~98.5분 공기 정화 시간은 일반적 환자 교체 간격을 훨씬 초과 — 고용량 흡인 및 러버댐이 현실적으로 가장 효과적인 실시간 통제 수단.
+에어터빈 → 전동 핸드피스 교체를 지지하는 방향의 자료이나, 소수 측정에서 각자 배경과 비교한 것이고 두 기구의 직접 비교는 아님; ~98.5분 공기 정화 시간은 일반적 환자 교체 간격을 훨씬 초과 — 고용량 흡인 및 러버댐이 현실적으로 가장 효과적인 실시간 통제 수단.
 
 ## Summary
 
@@ -44,7 +44,7 @@ This study quantified aerosol generation across eight categories of routine dent
 
 - Rare **real-clinical** (not bench) quantification of handpiece aerosol with routine high-volume suction already in use.
 - Size-resolved head-to-head: air turbine dominates **<1 μm**; low-speed handpiece dominates **>5 μm**.
-- High-speed electric handpiece showed no significant rise over its own background — empirical basis for the air-turbine → high-speed substitution recommendation.
+- High-speed electric handpiece showed no significant rise over its own background — indirect support for the air-turbine → electric high-speed substitution (few measurements, no direct between-handpiece test).
 - Quantified clearance kinetics (half-life ~21.7 min; air-turbine fallow ~98.5 min) exceeding typical room-turnover intervals.
 
 ## Methodology
@@ -58,7 +58,7 @@ Prospective observational aerosol-measurement study. 84 patients (mean age 53.3 
 - **High-speed:** NS vs own background; significant vs oral examination.
 - **Ultrasonic scaler:** slight >5 μm maximum number/mass elevation.
 - Significant concentration peaks: air turbine 7/8; low-speed 2/30; high-speed 3/6; root canal 6/12.
-- Emission rate: air turbine ~5.2×10⁸ #/min; root canal ~1.5×10⁸ #/min.
+- Emission rate: air turbine ~5.2×10⁷ #/min; root canal ~1.5×10⁷ #/min.
 - Clearance: median half-life 21.7 min (range 8.5–47.9); estimated air-turbine fallow time ~98.5 min.
 
 ## Related Papers
