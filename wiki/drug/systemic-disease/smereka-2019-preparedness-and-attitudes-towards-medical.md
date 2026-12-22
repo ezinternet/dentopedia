@@ -22,10 +22,6 @@ tags:
   - cross-sectional
   - polish-dentists
   - competence-gaps
-relations:
-  - target: drug/systemic-disease/jevon-2020-management-anaphylaxis-dental-practice-update
-    type: contextualizes
-    note: "Provides epidemiological baseline for emergency types and competence gaps that Jevon 2020 addresses in anaphylaxis management protocols"
 ---
 
 ## 한국어 핵심요약
