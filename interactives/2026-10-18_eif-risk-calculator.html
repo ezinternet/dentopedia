@@ -15,7 +15,8 @@ source_wiki:
   - wiki/drug/systemic-disease/saravi-2021-impact-renin-angiotensin-system-inhibitors-beta-blockers.md
   - wiki/drug/systemic-disease/seki-2020-antihypertensive-medications-clinical-parameters-anodized.md
   - wiki/implants/survival/tonini-2022-successful-osseointegrated-implants-hypertensive.md
-  verified 2026-12-01: early-implant-failure 2026-11-21 변경은 항고혈압제-보호 신호에 Seki 2020 반대근거(생존≠조직건강) 추가; 본 도구 범위(조기 실패)와 별개 — 도구는 보호 방향 이미 정확, 장기 유지관리 경고는 scope 외.
+  updated 2026-12-23: 항고혈압제·스타틴 '보호' 표현을 '연관'으로 정정; 스타틴은 CI가 1을 넘어 계산에서 제외(×1)
+  verified 2026-12-01: early-implant-failure 2026-11-21 변경은 항고혈압제-보호 신호에 Seki 2020 반대근거(생존≠조직건강) 추가; 본 도구 범위(조기 실패)와 별개 — 도구는 방향 이미 정확, 장기 유지관리 경고는 scope 외.
 ---
 -->
 <script>
@@ -24,7 +25,7 @@ source_wiki:
   var HK='_cr_h_2026_10_18_eif_risk_calculator';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261201-v1';
+  const PAGE_VERSION='20261223-v1';
   var VK='_cr_v_2026_10_18_eif_risk_calculator';
   try{
     var sv=localStorage.getItem(VK);
@@ -543,22 +544,22 @@ body {
       </div>
 
       <div class="factor-section">
-        <div class="factor-section-label">약물 보호인자</div>
+        <div class="factor-section-label">약물 — 낮은 실패와 연관 (인과 미확정)</div>
         <div class="factor-list">
 
           <div class="factor-item protective" data-key="aht">
             <div class="factor-checkbox"><svg class="check-icon" viewBox="0 0 10 10"><polyline points="2,5.5 4,8 8,2.5" stroke="white" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
             <div class="factor-text">
-              <div class="factor-name">항고혈압제 규칙적 복용 ✓ 보호</div>
-              <div class="factor-or">HR 0.23 · Chidiac 2026 — 비복용 고혈압 환자 최고위험</div>
+              <div class="factor-name">항고혈압제 규칙적 복용</div>
+              <div class="factor-or">HR 0.23 (0.07–0.74) · Chidiac 2026 — Masri 2024는 보정 후 비유의 (OR 0.618, p=.059)</div>
             </div>
           </div>
 
           <div class="factor-item protective" data-key="statin">
             <div class="factor-checkbox"><svg class="check-icon" viewBox="0 0 10 10"><polyline points="2,5.5 4,8 8,2.5" stroke="white" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
             <div class="factor-text">
-              <div class="factor-name">스타틴 (Statin) 복용 ✓ 보호</div>
-              <div class="factor-or">HR 0.16 · Chidiac 2026</div>
+              <div class="factor-name">스타틴 (Statin) 복용 — 계산에 반영 안 함</div>
+              <div class="factor-or">HR 0.16이나 95% CI 0.02–1.15로 불확실 · Chidiac 2026</div>
             </div>
           </div>
 
@@ -630,7 +631,7 @@ const FACTORS = {
   radiation:  { or: 2.73,  label: '두경부 방사선',    protective: false },
   ssri:       { or: 2.17,  label: 'SSRI',             protective: false },
   aht:        { or: 0.23,  label: '항고혈압제',       protective: true  },
-  statin:     { or: 0.16,  label: '스타틴',           protective: true  }
+  statin:     { or: 1,     label: '스타틴',           protective: true  }
 };
 
 let activeSite = 'ant-max';
