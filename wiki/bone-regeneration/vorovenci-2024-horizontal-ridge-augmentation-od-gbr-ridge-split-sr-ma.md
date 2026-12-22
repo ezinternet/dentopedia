@@ -34,25 +34,25 @@ relations:
 
 ## Three-line Summary
 
-SR+MA (PRISMA, 18 studies → 17 meta-analyzed as 21 independent groups; 336 patients / 665 implants; Jan 2017–Dec 2022) providing the first pooled head-to-head comparison of guided bone regeneration (GBR), ridge splitting (RS), and osseodensification (OD) for horizontal ridge augmentation.
+SR+MA (PRISMA, 18 studies → 17 meta-analyzed as 21 independent groups; 336 patients / 665 implants; Jan 2017–Dec 2022) pooling, for the first time together, single arms of guided bone regeneration (GBR), ridge splitting (RS), and osseodensification (OD) for horizontal ridge augmentation.
 
 Mean horizontal bone gain ranked GBR 4.036 mm > RS 3.661 mm > OD 2.151 mm (ANOVA P=0.002); GBR vs RS was not significant (P=0.09), while both significantly exceeded OD; implant survival was ~99% for all three techniques, and OD was applied to the widest ridges (4.37 mm initial width) while RS was applied to the narrowest (3.43 mm).
 
-Implant survival is not the discriminating factor (~99% all techniques) — selection should be driven by required bone gain magnitude, starting ridge width, complication profile (GBR: 20% membrane dehiscence; RS: 12.3% site dehiscence; OD: favorable safety), and autologous/mixed graft significantly augments gain (4.98 vs 2.47 mm no-graft, P<0.001).
+Implant survival is not the discriminating factor (~99% all techniques) — selection should be driven by required bone gain magnitude, starting ridge width, complication profile (GBR: 20% membrane dehiscence; RS: 12.3% site dehiscence; OD: no complication data reported), and autologous/mixed graft significantly augments gain (4.98 vs 2.47 mm no-graft, P<0.001).
 
 ## 세줄요약
 
-SR+MA(PRISMA, 17편 메타분석 21군; 환자 336명·임플란트 665개; 2017–2022): 수평 치조제 증대 3종 — 가이드골재생(Guided Bone Regeneration, GBR)·치조제분할(Ridge Split, RS)·골밀도화(Osseodensification, OD) — 최초 풀링 직접비교.
+SR+MA(PRISMA, 17편 메타분석 21군; 환자 336명·임플란트 665개; 2017–2022): 수평 치조제 증대 3종 — 가이드골재생(Guided Bone Regeneration, GBR)·치조제분할(Ridge Split, RS)·골밀도화(Osseodensification, OD) — 최초 통합 비교(단일군 간 간접 비교).
 
 평균 수평 골증대: GBR 4.036 mm > RS 3.661 mm > OD 2.151 mm (P=0.002); GBR vs RS 차이 NS(P=0.09), 둘 다 OD보다 유의하게 큼; 임플란트 생존율 3가지 모두 ~99%; OD는 가장 넓은 치조제(초기 4.37 mm)에, RS는 가장 좁은 치조제(3.43 mm)에 적용.
 
-생존율은 변별인자 아님 — 술식 선택은 필요 골증대량·초기 치조제 폭·합병증 프로파일(GBR: 막 열개 20%; RS: 열개 12.3%; OD: 안전성 양호)·자가골/혼합 이식 여부(4.98 mm, 무이식 대비 P<0.001)로 결정해야 함.
+생존율은 변별인자 아님 — 술식 선택은 필요 골증대량·초기 치조제 폭·합병증 프로파일(GBR: 막 열개 20%; RS: 열개 12.3%; OD: 합병증 자료 보고 없음)·자가골/혼합 이식 여부(4.98 mm, 무이식 대비 P<0.001)로 결정해야 함.
 
 ## Summary
 
-This is the first meta-analysis to pool **osseodensification (OD) ridge expansion** and benchmark it head-to-head against **guided bone regeneration (GBR)** and the **ridge-split (RS) technique** for horizontal ridge augmentation. Across 17 meta-analyzed studies (split into 21 independent comparison groups; 336 patients, 665 implants), the mean horizontal bone gain ranked **GBR (4.036 mm) > RS (3.661 mm) > OD (2.151 mm)**, significant by ANOVA (P=0.002). The GBR↔RS difference was not significant (P=0.09 — the two overlap), whereas both clearly beat OD (GBR vs OD P=0.001; RS vs OD P=0.004).
+This is the first meta-analysis to pool **osseodensification (OD) ridge expansion** and compare it indirectly (pooled single arms) with **guided bone regeneration (GBR)** and the **ridge-split (RS) technique** for horizontal ridge augmentation. Across 17 meta-analyzed studies (split into 21 independent comparison groups; 336 patients, 665 implants), the mean horizontal bone gain ranked **GBR (4.036 mm) > RS (3.661 mm) > OD (2.151 mm)**, significant by ANOVA (P=0.002). The GBR↔RS difference was not significant (P=0.09 — the two overlap), whereas both exceeded OD (GBR vs OD P=0.001; RS vs OD P=0.004).
 
-Critically, the three techniques are applied to **different starting ridge widths**: OD is used on the widest ridges (4.37 mm), GBR on intermediate (3.87 mm), and RS on the narrowest (3.43 mm) — so OD's lower gain partly reflects that its real indication is low-density (D3/D4) bone, not the truly narrow ridge. **Implant survival was technique-independent (~99% all three)**, moving the modality decision onto bone-gain need, ridge width, complication profile and operator skill rather than survival. Autologous/mixed graft gave the largest gain (4.98 mm) vs no graft (2.47 mm). The authors conclude OD is a worthwhile, predictable, easy-to-apply addition to the lateral-augmentation toolkit, even though GBR and RS yield more bone.
+Critically, the three techniques are applied to **different starting ridge widths**: OD is used on the widest ridges (4.37 mm), GBR on intermediate (3.87 mm), and RS on the narrowest (3.43 mm) — so OD's lower gain partly reflects that its real indication is low-density (D3/D4) bone, not the truly narrow ridge. **Implant survival did not differ significantly (GBR 99.7%, RS 98.7%, OD 98%)**, moving the modality decision onto bone-gain need, ridge width, complication profile and operator skill rather than survival. Autologous/mixed graft gave the largest gain (4.98 mm) vs no graft (2.47 mm). The authors conclude OD is a worthwhile, predictable, easy-to-apply addition to the lateral-augmentation toolkit, even though GBR and RS yield more bone.
 
 ## Key Contributions
 
