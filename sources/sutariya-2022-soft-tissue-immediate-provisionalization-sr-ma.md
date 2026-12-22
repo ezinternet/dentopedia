@@ -12,19 +12,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA: 즉시식립에서 즉시임시치관 (IP) 유무에 따른 PES (pink esthetic
+SR+MA of nine studies (4 RCTs, 4 prospective, 1 retrospective; 404 patients, 435 implants; ≥1 year) on soft-tissue esthetics of anterior maxillary immediate implants with vs without immediate provisionalization (IP).
 
-score) 중심 연조직 심미 결과 — BoP, PD, plaque
+IP favored PES (MD 1.54, 95% CI 0.82–2.27, I² 83%) and distal papillary recession (MD −0.32 mm, 95% CI −0.50 to −0.13); midfacial recession (MD −0.47 mm, 95% CI −1.01 to 0.07) and mesial papillary recession were not significant.
 
-index, papilla recession, midfacial mucosal recession 보조 평가; GRADE 적용.
+The PES result is weak evidence: only two of its seven studies had a group without IP, and the authors attribute the high heterogeneity to this.
 
 ## 세줄요약
 
-SR+MA: 즉시식립에서 즉시임시치관 (IP) 유무에 따른 PES (pink esthetic
+상악 전치부 즉시식립에서 즉시 임시보철 (Immediate Provisionalization, IP) 유무에 따른 연조직 심미를 본 연구 9편(RCT 4, 전향 4, 후향 1; 404명, 임플란트 435개, 1년 이상)의 체계적 문헌고찰·메타분석 (Systematic Review and Meta-Analysis, SR+MA).
 
-score) 중심 연조직 심미 결과 — BoP, PD, plaque
+IP군에서 핑크 심미 점수 (Pink Esthetic Score, PES)가 높고 (MD 1.54, 95% CI 0.82–2.27, I² 83%) 원심 유두 퇴축이 적었으나 (MD −0.32 mm, 95% CI −0.50–−0.13), 순측 중앙 퇴축 (MD −0.47 mm, 95% CI −1.01–0.07)과 근심 유두는 유의차 없음.
 
-index, papilla recession, midfacial mucosal recession 보조 평가; GRADE 적용.
+PES 결과는 근거가 약하다: 통합한 7편 중 IP를 하지 않은 비교군이 있는 연구는 2편뿐이고, 저자도 높은 이질성의 이유로 이 점을 들었다.
 
 ## 1. Document Information
 - **Title**: The soft tissue esthetic outcome with and without immediate provisionalization in immediate implants: A systematic review and meta-analysis
@@ -34,18 +34,29 @@ index, papilla recession, midfacial mucosal recession 보조 평가; GRADE 적�
 - **DOI**: 10.4103/jips.jips_227_21
 - **Study Type**: sr+ma
 - **Category**: immediate-implant
+- **Correction (2026-12-22)**: Earlier versions claimed equivalent survival (not an outcome of this review) and less midfacial recession (not significant). They also missed that only 2 of the 7 studies in the PES analysis had a comparison group.
 
 ## 2. Key Contributions
-PRISMA-compliant SR+MA on PES and secondary soft tissue outcomes (BoP, PD, plaque index, mesial/distal papillary recession, midfacial mucosal recession) of immediately placed implants in anterior maxilla with vs without IP. MEDLINE/Cochrane/Science Direct/GS, English-only, no time limit. Evidence Project RoB tool. GRADE for evidence quality.
+- One of the few reviews to pool PES for this comparison
+- Separates mesial and distal papillae: only the distal difference was significant
 
 ## 3. Methodology
-PRISMA. Two reviewers. Evidence Project RoB tool. GRADE. Random-effects MA.
+MEDLINE, Cochrane CENTRAL, ScienceDirect and Google Scholar, English only; 213 records → 9 studies. Evidence Project risk-of-bias tool (all nine rated low); random-effects model in RevMan 5.4; GRADEpro. Full text checked.
 
 ## 4. Key Results
-(본문 기반: IP 군이 PES 약간 우위; midfacial mucosal recession 감소 경향; 생존율 동등.)
+
+| Outcome | IP vs no IP | I² | Comparative studies |
+|---|---|---|---|
+| PES | MD 1.54 (95% CI 0.82–2.27), P<0.0001 | 83% | 2 of 7 |
+| Midfacial mucosal recession | MD −0.47 mm (95% CI −1.01 to 0.07), P=0.09 | 89% | 2 |
+| Mesial papillary recession | MD −0.10 mm (95% CI −0.31 to 0.10), P=0.33 | 35% | 2 |
+| Distal papillary recession | MD −0.32 mm (95% CI −0.50 to −0.13), P=0.0007 | 0% | 2 |
+| Probing depth | MD 0.17 mm (95% CI −0.13 to 0.48), P=0.26 | 73% | 2 |
+| Bleeding on probing | MD 4.00 (95% CI −1.15 to 9.15), P=0.13 | – | 1 |
+| Plaque index | MD −1.00 (95% CI −7.56 to 5.56), P=0.77 | – | 1 |
 
 ## 5. Clinical Relevance
-Qin 2023, Pitman 2022와 일관된 결론. 전치부 IIP에서 1차 안정성 충분 시 IP 권장. Indian Prosthodontic Society 발표로 동남아 임상 가이드라인에 영향.
+The authors rate the evidence as moderate quality and favor IP in the esthetic zone. Given the missing comparison groups and non-randomized studies, treat the PES gain as provisional; the midfacial direction matches Pitman 2022 and Qin 2023 but is not significant here.
 
 ## 6. Related Work
 - [[immediate-implant/esthetic-soft-tissue/pitman-2022-immediate-implant-provisionalization-sr-ma]] — 동일 주제 Cosyn SR+MA
@@ -53,4 +64,4 @@ Qin 2023, Pitman 2022와 일관된 결론. 전치부 IIP에서 1차 안정성 �
 - [[immediate-implant/esthetic-soft-tissue/slagter-2021-immediate-single-implant-provisionalization-5year]] — 5년 prospective
 
 ## 7. Limitations and Future Work
-- 자세한 한계·후속 연구 방향은 원문 Discussion/Conclusion 참고.
+- See the risk-of-bias and missing-data notes above.
