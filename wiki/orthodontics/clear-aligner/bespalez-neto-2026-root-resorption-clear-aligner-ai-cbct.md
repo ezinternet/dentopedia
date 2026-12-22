@@ -12,7 +12,7 @@ pdf_filename: bespalez-neto-2026-root-resorption-clear-aligner-ai-cbct.pdf
 source_collection: external
 tags: [clear-aligner, root-resorption, CBCT, artificial-intelligence, 3D-analysis, incisors]
 relations:
-  - type: counterpoint
+  - type: contradicts
     target: orthodontics/clear-aligner/yildirim-2026-cbct-earr-clear-aligner-vs-fixed-sr-ma
     description: "This RCT (n=32) found no CA-vs-FA difference in EARR; Yildirim 2026 SR+MA found CA significantly greater EARR. Yildirim attributes the discordance to smaller RCT power, heterogeneous case selection, and different measurement methods (AI-3D volumetric vs. linear CBCT landmark) — not a true biological contradiction."
 ---
@@ -51,3 +51,5 @@ Randomized clinical trial at Uniderp and Universidade Federal Fluminense (Brazil
 
 - [[orthodontics/clear-aligner/ronchi-lemos-2026-adverse-effects-orthodontic-aligners-sr]] — broader EARR evidence synthesis
 - [[orthodontics/clear-aligner/butsabul-2024-clear-aligner-root-resorption-cbct-sr-ma]] — related root resorption SR+MA
+- [[orthodontics/clear-aligner/yildirim-2026-cbct-earr-clear-aligner-vs-fixed-sr-ma]] — This RCT (n=32) found no CA-vs-FA difference in EARR; Yildirim 2026 SR+MA found CA significantly greater EARR. Yildirim attributes the discordance to smaller RCT power, heterogeneous case selection, and different measurement methods (AI-3D volumetric vs. linear CBCT landmark) — not a true biological contradiction.
+
