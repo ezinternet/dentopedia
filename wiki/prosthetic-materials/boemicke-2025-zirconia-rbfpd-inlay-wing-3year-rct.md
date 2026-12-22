@@ -13,10 +13,6 @@ relations:
   - type: extends
     target: waldecker-2026-multilayer-zirconia-rbfpd-load-bearing
     note: clinical counterpart of in vitro load-bearing study from same Heidelberg group
-  - type: contextualized_by
-    target: ma-2026-clinical-outcomes-zirconia-restorations-sr-ma
-  - type: compared_with
-    target: kasem-2026-zirconia-frc-inlay-retained-fdp-5year-rct
 ---
 
 ## 한국어 핵심요약
