@@ -1,55 +1,166 @@
-Source: PubMed Central PMC12695446
-PMID: 40968075
-DOI: 10.1111/jcpe.70038
-Retrieved via PubMed MCP full text
+Title: Accuracy of Robotic Computer‐Assisted Implant Surgery Combined With Transcrestal Sinus Floor Elevation for Single‐Tooth Implants: A Retrospective Case Series
+ID[pmid]: 40968075
+ID[pmc]: PMC12695446
+ID[doi]: 10.1111/jcpe.70038
+License: licenses/by-nc/
+Source: PubMed Central full text (JATS body, tables kept; references omitted)
 
-Accuracy of Robotic Computer-Assisted Implant Surgery Combined With Transcrestal Sinus Floor Elevation for Single-Tooth Implants: A Retrospective Case Series
+## ABSTRACT
 
-Authors: Jieyong Jia, Liangzhi Du, Longlong He, Zhe Li, Yuncong Li, Chengpeng Lv
-Journal: Journal of Clinical Periodontology, 2025, Vol 53, Issue 1, Pages 46-57
-Date: 2025-09-18 (epub)
+## ABSTRACT
 
---- KEY DATA ---
+## Aim
+To evaluate the accuracy and safety of robotic computer‐assisted implant surgery (r‐CAIS) for transcrestal sinus floor elevation (TSFE) in single‐tooth implant placement.
 
-Study design: Retrospective case series, single center (Xi'an Jiaotong University Stomatology), Nov 2022–Dec 2024
-System: Remebot robotic system (CAIS), surgical planning via RemebotDent software
-Imaging: Orthophos XG CBCT, 110 kV/5 mA, 0.3 mm voxel, DICOM format
+## Materials and Methods
+In this retrospective case series, we assessed the positional accuracy of r‐CAIS combined with TSFE in the posterior maxilla. Preoperative and postoperative cone‐beam computed tomography (CBCT) scans were used to determine implant positioning accuracy. Subgroup analyses evaluated the effects of various factors on accuracy. Additionally, complications were recorded and evaluated.
 
-Inclusion: Age ≥18, RBH 4–9 mm on preoperative CBCT, no sinus infection/pathology, robotic osteotomy + placement
-Exclusion: Sinus disease, bisphosphonates, heavy smoking, uncontrolled perio, bruxism
+## Results
+A total of 40 patients and 40 implants were included. Only one case (Case XIX) exhibited a Schneiderian membrane perforation, resulting in a perforation rate of 2.5% (1/40). The mean global coronal and apical deviations were 0.50 ± 0.22 mm and 0.54 ± 0.21 mm, respectively, with an angular deviation of 1.25° ± 0.61°. A linear mixed model (LMM) analysis revealed no statistically significant differences between subgroups (implant position, side of arch, bone quality, implant type, implant size and registration method) and implant deviations (p > 0.05).
 
-Total n: 40 patients, 40 implants
-- Sex: 20M/20F; Age: 20–72 years (mean 46.8 ± 15.3)
-- RBH: 6.4 ± 1.5 mm
-- Sites: 10 premolars, 30 molars (posterior maxilla)
-- Arch side: 23 right, 17 left
-- Bone quality: 22 type III, 18 type IV (Misch)
-- Timing: 32 delayed, 8 early (NO immediate)
-- Implants: 33 Straumann BLT, 4 Nobel Replace CC, 1 Astra EVS, 2 BEGO
-- Length: 34 <10 mm, 6 ≥10 mm
-- Registration: 19 CBCT, 21 IOS
+## Conclusions
+r‐CAIS showed excellent accuracy and safety for TSFE in single‐tooth implant placement. This study suggests r‐CAIS can achieve favourable clinical outcomes, although further clinical evidence is needed to confirm its broader efficacy.
 
-Protocol: 1-mm safety margin below sinus floor for osteotomy; manual TSFE by Summers osteotomes post-drilling; robotic arm handles only osteotomy and implant placement.
+## Introduction
+Accurate positioning of dental implants is critical for the long‐term health and aesthetic integrity of peri‐implant tissues (Herrera et al. 2023). With the advancement of digital technologies, computer‐assisted implant surgery (CAIS) has revolutionised the field of implantology (J. Wang, Wang, et al. 2024). CAIS includes static (s‐CAIS), dynamic (d‐CAIS) and robotic (r‐CAIS) approaches, aimed at both overcoming the limitations of freehand techniques and improving implant placement accuracy (Khaohoen et al. 2024). s‐CAIS employs pre‐fabricated surgical guides to enable detailed preoperative planning—thereby reducing intraoperative decision making and minimising distractions; however, it is limited by poor visualisation and flow restrictions of cooling agents during drilling (Abuhajar et al. 2023; Li et al. 2024; Lin et al. 2020). In contrast, d‐CAIS offers real‐time tracking and enables precise localisation and visualisation, although it is affected by the surgeon's experience and potential workflow disruptions, as constant switching between the screen and surgical site may reduce focus (J. Chen et al. 2024; M. Yu, Luo, et al. 2025).
+The challenge of insufficient residual bone height (RBH) in the posterior maxilla is widespread, particularly due to the presence of the maxillary sinus, which complicates implant placement in this area (Stelzle and Benner 2011). To overcome these limitations, sinus floor elevation (SFE) is frequently employed, and transcrestal sinus floor elevation (TSFE) has emerged as a minimally invasive and effective alternative to lateral sinus floor elevation (LSFE) (Farina et al. 2023).
+TSFE can be performed using various techniques, including osteotomy, piezoelectric surgery, osseodensification and hydraulic methods (Decker et al. 2024). Among these, the Summers osteotome technique is the most widely adopted because of its simplicity; however, its success is largely dependent on the surgeon's expertise (Si et al. 2016). Challenges such as complex maxillary sinus anatomy, uneven bone wall thickness and limited visual access can lead to adverse events, with sinus membrane perforation being the most common complication (Hsu et al. 2022). Indeed, a multi‐centre analysis by Stacchi et al. reported a sinus membrane perforation rate of 7.2% (Stacchi et al. 2022). Furthermore, incorrect implant positioning and angulation can increase the difficulty of subsequent restorative procedures and predispose patients to mechanical and biological complications (Sailer et al. 2022). M. Yang, Ma, et al. (2024) and B.‐Z. Wu et al. (2023) reported that d‐CAIS applied to TSFE procedures could yield favourable implant outcomes. However, the accuracy of both methods can be influenced by human factors such as hand tremors, fatigue and the skill (Xu et al. 2024). These challenges underscore the need for more precise methods to guide TSFE.
+By integrating a robotic arm, r‐CAIS delivers high levels of accuracy and stability by combining real‐time dynamic feedback with precise operational control as an innovative digital technology in oral and maxillofacial surgery (Deng et al. 2025; Liu et al. 2024). Wu et al. conducted a systematic review reporting the high accuracy of r‐CAIS in clinical studies, with no documented adverse events. Their analysis notably included a substantial number of clinical studies using the Remebot robotic system (X. Wu et al. 2024). Furthermore, an in vitro study employing 3D‐printed TSFE models has demonstrated that Remebot enables highly accurate and safe procedures, further supporting its clinical applicability (S. Yu, Wang, et al. 2024). Although interest in r‐CAIS combined with TSFE for implant placement has been increasing, to the best of our knowledge, only a limited number of clinical studies have investigated its impact on TSFE. Specifically, Su et al. (2024) presented a clinical report, while Zhao et al. (2025) conducted a retrospective case series, highlighting the need for further research in this area.
+This study aims to evaluate the accuracy and safety of r‐CAIS in single‐tooth implants by assessing the discrepancies between the planned and placed implant positions during TSFE procedures manually. The results of this study provide a more comprehensive understanding of the potential of r‐CAIS in enhancing the accuracy of TSFE procedures, particularly in posterior regions, where anatomical challenges and accessibility issues are more pronounced.
 
-Accuracy results (planned vs placed):
-- Global coronal deviation: 0.50 ± 0.22 mm (95% CI: 0.43–0.57)
-- Global apical deviation: 0.54 ± 0.21 mm (95% CI: 0.47–0.60)
-- Angular deviation: 1.25° ± 0.61° (95% CI: 1.06°–1.45°)
-- Vertical coronal: 0.18 ± 0.38 mm
-- Vertical apical: 0.17 ± 0.38 mm
-- Lateral coronal: 0.33 ± 0.14 mm
-- Lateral apical: 0.37 ± 0.14 mm
+## Materials and Methods
 
-LMM analysis (7 fixed factors):
-- Only "timing of implant placement" reached significance (p<0.05) on coronal and apical deviations
-- Implant position, arch side, bone quality, implant type, size, registration method: all NS (p>0.05)
+## Study Design
+This retrospective study was conducted between November 2022 and December 2024 using the Remebot system (Baihui Weikang Technology Co. Ltd.; Beijing, China). The study was carried out in accordance with the principles of the Helsinki Declaration and adhered to the Standards for Reporting of Observational Studies (STROBE) guidelines. The protocol received approval from the Ethics Committee of the College of Stomatology, Xi'an Jiaotong University (KY‐QT‐20250004), and written informed consent was obtained from all participants.
 
-Complications:
-- Schneiderian membrane perforation: 2.5% (1/40, Case XIX, #17 site)
-- No other intraoperative/postoperative complications (6-month follow-up)
-- Perforation case: postoperative CBCT showed low-density fluid in sinus; no clinical sequelae
+## Eligibility Criteria
+Between November 2022 and December 2024, patients scheduled to undergo TSFE procedure in the posterior region were screened at the Department of Digital Oral Implantology and Prosthodontics, College of Stomatology, Xi'an Jiaotong University. Eligible patients received the necessary pre‐treatment procedures prior to enrolment.
+The inclusion criteria were as follows: (1) adults aged ≥ 18 years; (2) no severe bone defects, with RBH between 4 and 9 mm as measured on preoperative cone‐beam computed tomography (CBCT); (3) absence of acute or chronic maxillary sinus infections or other sinus diseases; and (4) implant bed preparation and implant placement performed by the robotic arm, with TSFE procedure manually executed by the dentist.
+The exclusion criteria were as follows: (1) acute or chronic maxillary sinus infections or other sinus diseases; (2) uncontrolled systemic or psychiatric conditions; (3) history of radiotherapy to the jaw or use of bisphosphonates; (4) heavy smoking (≥ 10 cigarettes/day) or alcohol abuse; (5) general contraindications for implant placement, such as uncontrolled periodontal disease, bruxism or immunodeficiency; and (6) pregnancy.
 
-Comparison context:
-- Dynamic CAIS (d-CAIS) + TSFE: Wu et al. reported higher deviations than this r-CAIS study
-- Multi-center TSFE sinus membrane perforation rate (osteotome): 7.2% (Stacchi et al.)
-- This r-CAIS rate: 2.5% (significant reduction)
+## Workflow of r‐CAIS
+A commercially available image‐guided dental robotic system, Remebot, was used in this study. As mentioned by Yang (Dupont et al. 2021), the robotic system consists of four primary components (Figure 1a): an operating system, a robotic arm, an optical tracker and a positioning marker. According to the manufacturer's specifications, the robotic arm achieves a mean trueness of 156 μm and a mean precision of 33 μm, ensuring high accuracy in implant placement. As shown in Figure 1b, the workflow of r‐CAIS involves three primary phases: preoperative preparation phase, surgical phase and postoperative phase.
+[FIGURE] FIGURE 1Robotic system components and workflow of r‐CAIS. (a) The four constituent components of r‐CAIS. (b) The workflow of r‐CAIS.
+
+## Preoperative Planning and Surgical Planning
+All patients underwent preoperative CBCT examinations (Orthophos XG, Dentsply Sirona, Germany) using the following parameters: operating voltage/current 110 kV/5 mA; voxel size 0.3 mm; scanning time 12 s. The resulting CBCT data were exported in Digital Imaging and Communications in Medicine (DICOM) format. Based on prosthetic‐driven principles, the implant position and specifications were planned and configured in the software (Figure 2a). In addition, the sequential drilling protocol was designed to maintain a 1‐mm safety margin below the maxillary sinus floor for subsequent TSFE procedure, thereby minimising the risk of Schneiderian membrane perforation. As shown in Figure 2b,c, a universal positioning marker with reflective spheres (Remebot, Beijing) was non‐invasively fixed to 2–3 adjacent residual teeth in the surgical region using self‐curing acrylic resin (Protemp, 3M ESPE, Neuss, Germany). Selection of these teeth was based on their proximity to the implant site and adequate periodontal support, and the marker was positioned outside the planned trajectory of the robotic arm to ensure stable fixation and avoid intraoperative interference. Patients with the fixed marker then underwent either CBCT or intraoral scanning (IOS), with IOS data exported in Standard Tessellation Language (STL) format. Both the preoperative DICOM and the marker‐associated DICOM or STL data were uploaded to the Remebot surgical planning software (RemebotDent, Beijing) for algorithmic integration and overlay. The spatial relationship among the optical tracker, robotic arm and jawbone was calibrated using a three‐dimensional calibration plate, enabling precise intraoperative tracking.
+[FIGURE] FIGURE 2Preoperative planning and surgical preparation. (a) Preoperative CBCT acquisition and virtual 3D treatment planning. (b) A universal positioning marker with integrated reflective spheres. (c) Fixation of the positioning marker to the dentition.
+
+## Intraoperative Phase
+After intraoral and extraoral disinfection, local anaesthesia was administered with Primacaine (4% articaine, 1:100,000 adrenaline, ACTEON, Mérignac, France). The surgical procedures followed a stepwise protocol using r‐CAIS, as illustrated in Figure 3a,b. The robotic arm was registered and aligned with the positioning marker through automatic calibration to establish spatial accuracy (Figure 3c). A flapless, minimally invasive surgical approach was employed to preserve soft‐tissue integrity and reduce patient discomfort. Sequential osteotomy drilling (ensuring a 1‐mm safety margin below the maxillary sinus floor) was performed automatically by the robotic arm according to the preoperative plan, with the surgeon monitoring real‐time feedback data, including drilling depth, force and orientation, displayed in transverse, coronal and sagittal planes, as shown in Figure 3d. The ideal drilling sequence is preoperatively designed through virtual planning but may be modified intraoperatively in response to the patient's actual clinical conditions. For maxillary sinus elevation, the surgeon manually performed a gentle elevation of the sinus floor to the predetermined height using the Summers osteotomes (Komet, Besigheim, Germany). The elevation process was carefully monitored to avoid membrane perforation. The detailed TSFE process is given in Supporting Information.
+[FIGURE] FIGURE 3Intraoperative images of autonomous implant osteotomy and placement. (a) The surgical team performing r‐CAIS placement in a clinical setting. (b) Robot‐assisted dental implant surgery. (c) Registration and calibration process. (d) Real‐time feedback on drilling data, optical tracking and surgical planning. (e) Intraoral view of the implant site after osteotomy completion. (f) Postoperative intraoral view showing the wound condition.
+The implant was placed using the robotic system after the completion of osteotomy. Insertion torque values (ITVs) were measured to assess primary stability. Upon completion, the positioning marker was removed, as illustrated in Figure 3e. If the ITV exceeded 35 N·cm, a healing abutment was directly installed without the need for suturing, as shown in Figure 3f. Otherwise, a cover screw was placed and primary soft‐tissue closure was achieved using resorbable sutures (Truglyde fast 4‐0, Healthium Medtech Private Limited, Bangalore, India). Patients were prescribed 0.12% chlorhexidine solution, analgesics and oral antibiotics for postoperative care.
+
+## Postoperative Instructions
+Immediately after surgery, patients underwent a CBCT examination using the same parameters as used for the preoperative scan. Patients were advised not to blow their noses for 2 weeks and, if necessary, to cough or sneeze with their mouths open. Standard postoperative care included rinsing with a 0.12% chlorhexidine solution twice daily for 7 days. Prophylactic antibiotics (amoxicillin 500 mg twice daily) were prescribed for 5 days, and loxoprofen sodium (60 mg three times daily) was administered as needed for pain relief.
+
+## Accuracy Assessment and Analysis
+Following surgery, all patients underwent postoperative CBCT scans using the same imaging protocol as in the preoperative examination. The preoperative virtual implant plan and the postoperative CBCT‐derived DICOM files were uploaded to the surgical verification software (RemebotDent Surgical Navigation Software, v.1.0; Remebot, Beijing, China). For registration and image superimposition, corresponding anatomical landmarks, such as the buccal cusp of molars, the cusp of canine teeth, the zygomatic alveolar ridge and the anterior nasal spine, were selected as reference points. The software automatically aligned the images, facilitating accurate analysis of the deviations between the planned and placed implant positions, as previously reported in detail (S. Yang et al. 2023). Two measurements were performed by an experienced and well‐trained examiner following the identical measurement protocol. Inter‐class correlation coefficients (ICCs) for intra‐examiner reliability were 0.96, indicating excellent agreement.
+As illustrated in Figure 4, the accuracy analysis quantified seven deviation metrics consistent with previous descriptions: global, vertical and lateral deviations at both coronal and apical levels, as well as angular deviation, defined as the angular divergence of the implant axis (W. Chen et al. 2023; W. Wang et al. 2023). These deviations were reported in millimetres for spatial displacements and in degrees for angular measurements.
+[FIGURE] FIGURE 4Schematic representation of the deviations between the planned (white) and placed (dark grey) implants. (This figure was created using BioRender).
+
+## Statistical Analysis
+Statistical analyses were performed using SPSS statistical software (SPSS v27.0, IBM Corp., Armonk, NY, USA) and GraphPad PRISM (version 9.5.1, GraphPad Software Inc., San Diego, CA, USA). Quantitative data were presented using standard descriptive statistics, including the mean, standard deviation (SD), 95% confidence interval (CI), median, interquartile range (P25–P75) as well as minimum and maximum values. Statistical significance was set at p < 0.05. The Shapiro–Wilk test was employed to assess the normality of variable distributions (α = 0.05). A linear mixed model was applied to investigate the potential effects of implant position, side of arch, bone quality, timing of implant placement, implant type, implant size and registration method on deviations. These seven factors were treated as fixed effects in this study.
+
+## Results
+
+## Participants' Demographic and Surgical Information
+This retrospective study included 40 patients (20 males and 20 females) who underwent r‐CAIS for TSFE in single‐tooth implant placement. The patients' ages ranged from 20 to 72 years (mean 46.8 ± 15.3 years), and the RBH was 6.4 ± 1.5 mm. One patient experienced a Schneiderian membrane perforation during the maxillary sinus insufflation test; aside from this case, all sinus tests were negative and no intraoperative or postoperative adverse events were reported. Table 1 presents the clinical characteristics of the patients. Specifically, the TSFE procedures were performed in the posterior maxillary region, with 10 premolars and 30 molars included. Implant positioning was classified as 23 right‐sided and 17 left‐sided. Based on posterior maxillary bone quality, 22 patients exhibited type III bone, while 18 exhibited type IV. Regarding the timing of implant placement, 8 implants were placed early and 32 implants were placed after a delay. The implants included 33 Straumann BLT, 4 Nobel Replace CC, 1 Astra EVS and 2 BEGO. Regarding implant lengths, 34 implants were less than 10 mm, and 6 implants were ≥ 10 mm. Registration methods included 19 cases with CBCT and 21 with IOS. Additional details of non‐TSFE implant surgeries performed concurrently are provided in Table S1.
+
+[TABLE] TABLE 1 Participants' demographic and surgical information.
+Patient no. | Sex | Age (years) | Site | Bone quality | Implant timeline | Implant type | Implant size (mm) | Registration method | RBH (mm)
+I | M | 36 | #26 | III | Delay | Straumann BLT | 4.8 × 8 | CBCT | 8
+II | M | 38 | #27 | III | Delay | BEGO SCX | 4.5 × 8.5 | CBCT | 6
+III | M | 45 | #17 | IV | Delay | BEGO RSX | 4.5 × 8.5 | CBCT | 7
+IV | F | 30 | #16 | IV | Delay | Straumann BLT | 4.8 × 8 | CBCT | 7
+V | F | 40 | #16 | IV | Delay | Nobel Replace CC | 5.0 × 8 | CBCT | 9
+VI | M | 25 | #15 | IV | Delay | Straumann BLT | 4.1 × 8 | CBCT | 6
+VII | F | 34 | #25 | III | Delay | Straumann BLT | 4.1 × 8 | IOS | 7
+VIII | F | 30 | #15 | IV | Early | Straumann BLT | 4.1 × 8 | IOS | 8
+IX | F | 60 | #26 | IV | Early | Straumann BLT | 4.8 × 8 | IOS | 9
+X | M | 40 | #26 | IV | Delay | Straumann BLT | 4.8 × 8 | IOS | 6
+XI | F | 20 | #16 | IV | Delay | Straumann BLT | 4.8 × 8 | IOS | 6
+XII | M | 31 | #26 | III | Early | Straumann BLT | 4.8 × 8 | IOS | 6
+XIII | F | 31 | #16 | IV | Delay | Straumann BLT | 4.8 × 10 | IOS | 10
+XIV | M | 47 | #15 | III | Delay | Straumann BLT | 4.1 × 8 | IOS | 7
+XV | F | 61 | #25 | III | Early | Straumann BLT | 4.1 × 8 | IOS | 8
+XVI | F | 30 | #15 | III | Delay | Straumann BLT | 4.1 × 10 | IOS | 7
+XVII | M | 28 | #15 | IV | Early | Straumann BLT | 4.1 × 10 | IOS | 9
+XVIII | M | 31 | #14 | III | Early | Straumann BLT | 4.1 × 10 | IOS | 7
+XIX | M | 58 | #17 | III | Delay | Straumann BLT | 4.8 × 8 | CBCT | 7
+XX | F | 72 | #26 | III | Delay | Straumann BLT | 4.8 × 8 | CBCT | 5.5
+XXI | M | 62 | #16 | III | Delay | Straumann BLT | 4.8 × 8 | CBCT | 6
+XXII | F | 33 | #16 | IV | Delay | Nobel Replace CC | 5.0 × 8 | CBCT | 7
+XXIII | F | 70 | #16 | IV | Delay | Astra EVS | 4.2 × 8 | IOS | 4
+XXIV | F | 66 | #17 | III | Early | Straumann BLT | 4.8 × 8 | IOS | 6
+XXV | M | 27 | #26 | III | Delay | Straumann BLT | 4.8 × 10 | IOS | 6
+XXVI | F | 62 | #16 | IV | Delay | Straumann BLT | 4.8 × 8 | CBCT | 4
+XXVII | F | 31 | #16 | IV | Early | Straumann BLT | 4.8 × 8 | IOS | 4
+XXVIII | M | 63 | #26 | III | Delay | Straumann BLT | 4.8 × 8 | IOS | 4
+XXIX | M | 69 | #15 | III | Delay | Straumann BLT | 4.1 × 10 | CBCT | 8
+XXX | F | 55 | #16 | III | Delay | Straumann BLT | 4.8 × 8 | IOS | 8
+XXXI | F | 66 | #26 | IV | Delay | Nobel Replace CC | 5.0 × 8 | CBCT | 5
+XXXII | M | 58 | #16 | III | Delay | Straumann BLT | 4.8 × 8 | CBCT | 6
+XXXIII | M | 57 | #26 | IV | Delay | Straumann BLT | 4.8 × 8 | CBCT | 4
+XXXIV | F | 49 | #26 | III | Delay | Straumann BLT | 4.8 × 8 | IOS | 5
+XXXV | M | 57 | #26 | III | Delay | Straumann BLT | 4.8 × 8 | IOS | 6
+XXXVI | F | 46 | #26 | III | Delay | Straumann BLT | 4.8 × 8 | IOS | 7
+XXXVII | M | 57 | #16 | IV | Delay | Straumann BLT | 4.8 × 8 | CBCT | 4
+XXXVIII | M | 41 | #24 | III | Delay | Straumann BLT | 4.1 × 8 | CBCT | 5
+XXXVIX | M | 47 | #16 | IV | Delay | Nobel Replace CC | 5.0 × 8 | CBCT | 6
+XXXX | F | 69 | #26 | III | Delay | Straumann BLT | 4.1 × 8 | CBCT | 7
+[TABLE NOTE] Abbreviation: RBH, residual bone height.
+
+## Complications
+All patients experienced routine postoperative reactions, such as pain and discomfort, which resolved within 1 week. No postoperative complications, including infection, wound dehiscence or early implant failure, were observed during a mean follow‐up duration of 6 months. During the intraoperative phase, one case (Case XIX) exhibited a Schneiderian membrane perforation, yielding a perforation rate of 2.5% (1/40). Postoperative CBCT imaging of Case XIX revealed a low‐density fluid level within the sinus, whereas no fluid plane was detected in the remaining cases.
+
+## Accuracy of the Robot‐Assisted Maxillary Sinus Floor Elevation for Single‐Tooth Implants
+As shown in Figure 5a, the planned and placed implants showed good alignment. Furthermore, Figure 5b displays the quantitative results for global coronal deviation, global apical deviation and angular deviation for each case. The overall implant deviations, as summarised in Table 2 and Figure S1, were as follows: mean global coronal deviation = 0.50 ± 0.22 mm (95% CI: 0.43–0.57 mm); mean global apical deviation = 0.54 ± 0.21 mm (95% CI: 0.47–0.60 mm); angular deviation = 1.25° ± 0.61° (95% CI: 1.06°–1.45°). The vertical deviations at the coronal and apical levels were 0.18 ± 0.38 mm (95% CI: 0.06–0.30 mm) and 0.17 ± 0.38 mm (95% CI: 0.05–0.30 mm), respectively. Additionally, the lateral deviations at the coronal and apical levels were 0.33 ± 0.14 mm (95% CI: 0.28–0.37 mm) and 0.37 ± 0.14 mm (95% CI: 0.33–0.42 mm), respectively.
+[FIGURE] FIGURE 5Postoperative assessment. (a) CBCT fusion images between the planned and placed implants. The red profile represents the virtually planned implant, while the green or white profile indicates the placed implant. (b) Results of the global coronal, apical and angular deviations for each case.
+
+[TABLE] TABLE 2 Descriptive statistics of implant deviations.
+Deviation | Global coronal deviation (mm) | Vertical coronal deviation (mm) | Lateral coronal deviation (mm) | Global apical deviation (mm) | Vertical apical deviation (mm) | Lateral apical deviation (mm) | Angular deviation (°)
+Mean ± SD | 0.50 ± 0.22 | 0.18 ± 0.38 | 0.33 ± 0.14 | 0.54 ± 0.21 | 0.17 ± 0.38 | 0.37 ± 0.14 | 1.25 ± 0.61
+Lower 95% CI | 0.43 | 0.06 | 0.28 | 0.47 | 0.05 | 0.33 | 1.06
+Upper 95% CI | 0.57 | 0.30 | 0.37 | 0.60 | 0.30 | 0.42 | 1.45
+Median | 0.49 | 0.14 | 0.34 | 0.48 | 0.13 | 0.36 | 1.24
+P25 | 0.34 | −0.04 | 0.19 | 0.38 | −0.04 | 0.27 | 0.80
+P75 | 0.63 | 0.43 | 0.42 | 0.68 | 0.42 | 0.41 | 1.63
+Min | 0.11 | −0.93 | 0.11 | 0.22 | −0.93 | 0.10 | 0.32
+Max | 1.0 | 0.98 | 0.69 | 1.1 | 0.98 | 0.85 | 2.83
+Shapiro–Wilk test (p) | 0.41 | 0.59 | 0.19 | 0.01 | 0.64 | 0.01 | 0.04
+[TABLE NOTE] Abbreviations: CI, confidence interval; Max, maximum; Min, minimum; P25, 25th percentile; P75, 75th percentile; SD, standard deviation.
+As shown in Table S2 and Figure S2, the 40 patients included in this study were categorised into seven subgroups. The results revealed no statistically significant differences in the deviations within each subgroup, indicating that these seven factors did not affect the accuracy of r‐CAIS in this study. As shown in Table S3, a linear mixed model (LMM) was applied to analyse the influence of the various factors on implant deviations. The results revealed that only the ‘timing of implant placement’ had a statistically significant effect on implant deviations, with a notable difference in slope (p < 0.05). For the other six fixed effects—implant position, side of arch, bone quality, implant type, implant size and registration method—no statistically significant evidence of an effect on r‐CAIS accuracy was found (p > 0.05).
+
+## Discussion
+This study evaluated the accuracy and safety of r‐CAIS for TSFE in single‐tooth implant placement. The findings showed that r‐CAIS could achieve an accuracy within clinically acceptable limits and maintained safety, as confirmed by CBCT imaging. Importantly, subgroup analyses failed to show any significant impact on the accuracy of implant placement for the parameters examined.
+Accurate implant placement is critical for the long‐term success of dental implants (Zhuang et al. 2025). Deviations from the ideal position can result in significant complications, such as tissue dehiscence, prosthetic misalignment and secondary bone resorption, ultimately affecting both the function and aesthetics (Pimkhaokham et al. 2022). In our study, the mean global coronal, global apical and angular deviations were 0.50 ± 0.22 mm, 0.54 ± 0.21 mm and 1.25° ± 0.61°, respectively. These deviations are less than those reported by B.‐Z. Wu et al. (2023) in their pilot study using d‐CAIS for TSFE, and are comparable to the clinical findings of Su et al. (2024) and Zhao et al. (2025) with r‐CAIS, as well as to the results of a recent systematic review and meta‐analysis (Luo et al. 2025).
+The maxillary sinus membrane, particularly the Schneiderian membrane, plays an essential role in bone growth and remodelling; thus, its integrity is crucial for preventing complications such as sinus perforation (Oliveira‐Santos et al. 2024). However, sinus membrane perforation is most commonly caused by an underestimation of RBH, which can lead to postoperative complications such as infection and sinusitis (Gaspar et al. 2025; Khijmatgar et al. 2023). Gao et al. (2023) reported a 6.4% Schneiderian membrane perforation rate using the osteotome technique. In our study, only one case (Case XIX) showed a perforation, which corresponds to a rate of 2.5% (1/40) and is notably less than that reported in the literature. These findings suggest that TSFE performed manually by the dentist under r‐CAIS guidance for single‐tooth implant placement offers a more precise and safer method.
+In this study, patients were divided into seven subgroups based on various factors. No statistically significant differences in deviations were observed across these subgroups, suggesting that the performance of r‐CAIS remains stable and consistent, even in complex cases of TSFE. The high accuracy of r‐CAIS ensures that prosthetically guided implant surgery can be carried out effectively.
+LMM analysis revealed that only the variable ‘timing of implant placement’ significantly influenced the global coronal and apical deviations (p < 0.05), a result that may be biased by the study's limited sample size. Moreover, following Xie et al.'s (2024) approach, patients should ideally be treated as a random effect in the LMM, but this was not considered in our study due to sample size limitations. It is noteworthy that the ‘registration method’ did not significantly affect the deviations, indicating that, when using preoperative CBCT to design the surgical plan, a universal positioning marker fixed in the oral cavity allows for IOS registration. By merging STL and DICOM data, the accuracy achieved can be comparable to that by CBCT registration, which also reduces patient radiation exposure.
+Despite its high accuracy, r‐CAIS has several limitations. Firstly, r‐CAIS is more time consuming due to the extra steps (CBCT acquisition; marker installation and removal; robotic arm registration and calibration), potentially increasing patient discomfort (M. Wang, Liu, et al. 2024). Secondly, r‐CAIS incurs high cost and requires specialised training, resulting in a steep learning curve and limited cost effectiveness (J. Chen et al. 2025). Furthermore, the robotic arm's autonomous pathway limits its application in patients with restricted mouth opening or in areas with challenging access. In clinical practice, the optical tracker must remain stationary, and the positioning marker should not be obstructed during surgery, which could complicate intraoperative procedures. Additionally, the current function of the robotic system is restricted to implant osteotomy and placement, highlighting the need for further advancements to expand its capabilities (T. Yang, Xu, et al. 2024).
+This study has several limitations that should be acknowledged. First, as a case series, it lacked a comparative cohort, and no control groups were included to facilitate direct comparisons. Moreover, the small sample size may have introduced bias, thus limiting the generalisability of the findings. Second, the small sample size may have resulted in insufficient statistical power, so a type II error cannot be ruled out. Additionally, bone density was evaluated in Hounsfield units (HU) using preoperative CBCT, and categorising posterior maxillary alveolar bone according to Misch's classification proved inaccurate. Moreover, temporal bias cannot be excluded, as the registration method and surgery date were not independently randomised.
+Future studies should address these limitations through larger, multi‐centre randomised controlled trials to provide more robust evidence. Non‐radiological evaluation methods, such as dental magnetic resonance imaging (Schwindling et al. 2021) and intraoral scanning (Joda et al. 2024) should be explored to minimise radiation exposure during accuracy assessments. Additionally, it is essential to design patient satisfaction scales and evaluate the long‐term outcomes of peri‐implant tissues to ensure comprehensive assessments. Finally, investigations should extend to more complex surgical scenarios, including cases with more challenging anatomical conditions.
+
+## Conclusion
+Within the limitations of this case series, manual TSFE for single‐tooth implant placement under r‐CAIS guidance by experienced dentists demonstrated high accuracy and safety. Further large‐scale, multicentre randomised clinical trials are needed to support the clinical outcomes observed in this study and to validate the efficacy of r‐CAIS in a broader clinical setting.
+
+## Author Contributions
+Jieyong Jia contributed to the conceptualisation, original draft preparation, methodology, validation, investigation, data curation and visualisation. Liangzhi Du contributed to the original draft preparation, investigation and formal analysis. Longlong He contributed to the conceptualisation, methodology, supervision and writing – review and editing, and provided resources. Zhe Li contributed to the conceptualisation, project administration, resource provision and writing – review and editing. Yuncong Li contributed to the conceptualisation, methodology, supervision and writing – review and editing. Chengpeng Lv contributed to the conceptualisation, project administration, supervision, funding acquisition and writing – review and editing. All authors critically reviewed the manuscript, approved the final version and agreed to be accountable for all aspects of the work.
+
+## Conflicts of Interest
+The authors declare no conflicts of interest.
+
+## Supporting information
+Figure S1: Box plots of the accuracy assessment quantified by seven deviation metrics: global, vertical and lateral deviations at both the coronal and apical levels, along with angular deviation.
+Figure S2: Box plots illustrating the median, quartile and range values for implant deviations across various factors, including implant position, side of arch, bone quality, timing of implant placement, implant type, implant size and registration method. (a) Box plot showing the coronal deviation of implants. (b) Box plot displaying the apical deviation of implants. (c) Box plot illustrating the angular deviation of implants.
+Table S1: Supplemental demographic and surgical information of participants.
+Table S2: Deviation between planned and actual implants. SD, standard deviation.
+Table S3: Linear mixed models for investigating the potential factors contributing to implant deviations. B, multifactorial slope coefficient; SE, standard error.
+Data S1: STROBE statement—checklist of items that should be included in reports of observational studies.
+
+## Acknowledgements
+We thank Mr. Fuqiang Zhao, Engineer at Beijing BHV Technology Co. Ltd., for the technical support provided. This work was supported by the Key Research and Development Program of Shaanxi Province (Grant Number: 2024SF‐YBXM‐262).
+
+## Data Availability Statement
+The data that support the findings of this study are available on request from the corresponding author. The data are not publicly available due to privacy or ethical restrictions.
