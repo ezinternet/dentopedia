@@ -21,7 +21,7 @@ relations:
 > [!summary] 한국어 핵심요약
 > - **범위**: 측방창 상악동거상술 (Lateral Window Sinus Floor Elevation, LSFE)에서 골창(antrostomy) 크기·수직 위치·수평 위치 계획에 관한 보유 근거 종합. 술전 콘빔CT (Cone-Beam CT, CBCT) 기반 개인화 계획의 세 축(크기·높이·전후)을 각각 지배하는 인자를 정리한다. [확인]
 > - **크기: 천공 위험인자 아님** — Alalshaikh 2024 SR+MA는 창 크기가 슈나이더막 천공 (Schneiderian Membrane Perforation, SMP) 에 영향을 주지 않음을 확인했다. [확인] 그러나 작은 창은 생물학적 이점(조직학적 골성숙↑)이 있고(Sun 2026 Avila-Ortiz 인용), 임상 트렌드도 최소화 방향이다(Scaini 2025). [확인]
-> - **수직 위치: PSAA가 결정인자** — 창 높이 >11 mm에서 골내형 (intraosseous) 후상치조동맥 (Posterior Superior Alveolar Artery, PSAA) 비율이 유의하게 증가한다(χ²=19.11, p=0.004; Urechescu 2026). 치조정 기준 PSAA 평균 위치 ~16 mm(Gulec 2025). [확인]
+> - **수직 위치: PSAA가 결정인자** — 창 높이 >11 mm에서 골내형 (intraosseous) 후상치조동맥 (Posterior Superior Alveolar Artery, PSAA) 비율이 유의하게 증가한다(χ²=19.11, p=0.004; Urechescu 2026). 치조정 기준 PSAA 위치는 평균 ~16 mm지만 표준편차가 약 3.5 mm라 안전 한계로 쓸 수 없다(Gulec 2025). [확인]
 > - **수평 위치: 중격이 결정인자** — 상악동 중격 (Maxillary Sinus Septa) 유병률 33.2%(Henriques 2022, 22,460 상악동 SR+MA). 86%가 횡방향으로 표준 창 절개선을 가로지른다. 중격 위에 창을 걸면 천공 위험 OR 4.03(Yang 2024). [확인]
 > - **측벽 두께: 기구 선택 기준** — 측방창 측벽 두께 (Lateral Wall Thickness, LWT) ≥1.25 mm는 리머 드릴 접근의 안전 임계값(Monje 2016). 얇은 측벽에서는 피에조전기 기구 (piezoelectric device) 로 전환한다. [확인]
 > - **실용 순서**: CBCT에서 ① 중격 유무·위치(수평 창 디자인), ② PSAA 위치·유형·직경(수직 창 높이 계획), ③ 측벽 두께(기구 선택) 순으로 판독한다. [미검증 — 이 순서 자체는 추론]
@@ -109,7 +109,7 @@ Urechescu 2026 introduced the evidence basis for the **vertical position decisio
 
 Gulec 2025 (Turkish cohort, 510 sinuses): mean PSAA-to-alveolar-crest distance **15.93 mm (R) / 17.24 mm (L)**, i.e., ~16 mm average. [확인]
 
-This provides the absolute upper reference: the superior osteotomy line approaching 16 mm above the alveolar crest significantly increases PSAA encounter probability. Combined with Urechescu's >11 mm height rule (from the sinus floor), both thresholds converge toward the same clinical caution zone.
+This is a mean with an SD of about 3.5 mm, not an upper safety limit: many arteries lie lower. Use it for orientation only and set the superior osteotomy line from the individual CBCT, alongside Urechescu's >11 mm window-height finding.
 
 ### 2.4 Practical vertical planning rule
 
