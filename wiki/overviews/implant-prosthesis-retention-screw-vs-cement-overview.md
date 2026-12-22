@@ -24,10 +24,11 @@ tags: [prosthetic-materials, screw-retained, cement-retained, scrp, retention, c
 > - **[2026-09-21 신규] Khurshid 2025 (전향적, n=100, 12개월)**: 합병증 프로파일 정량 — 나사유지: 스크류 풀림(Screw Loosening) 18% vs 4%(p=0.032)↑; 시멘트유지: 변연 간격(Marginal Gap) 20% vs 8%, 시멘트 용해(Cement Washout) 14% vs 2%(모두 p<0.05)↑; 임플란트 주위염은 시멘트유지에서 경향(10% vs 4%)이나 유의하지 않음(12개월). 어느 방식도 절대 우열 없음 — 어떤 합병증이 수용 불가능한지로 선택.
 > - **[2026-09-21 신규] Park 2025 (예비 RCT, n=35, ~6개월)**: 완전 디지털 시멘트리스 나사유지 보철(Cementless Screw-Retained Prosthesis, CL-SRP, 오스템 DR 스크류) vs 재래식 혼합 보철(Combined Screw-and-Cement-Retained Prosthesis, CSCRP) — CL-SRP군: 총 보철시간 −57%(588 vs 1363초, p<0.001), 장착시간 −72%(p<0.001), 조기 MBL 유의하게 낮음(0.47 vs 0.71 mm, p<0.05). **FEA 생역학 이점(Lee 2021·2025)을 임상 RCT로 처음 확인한 근거.**
 > - **임상 종합 (2026-09-21 갱신)**: 나사계열(나사유지/SCRP) 우선 — 특히 지르코니아 크라운은 Tomar 2025 SR+MA로 초기 MBL·합병증 모두 우위 확인. 디지털 CL-SRP는 체어타임 −57%·조기 MBL 감소(Park 2025)로 차세대 표준 후보. SAH 심미·각도 문제 시 시멘트유지로 전환하되 잔류시멘트 통제 필수. 나사유지 선택 시 스크류 풀림 ~18% 예상(Khurshid 2025) — 리콜 시 재토크 루틴화.
+> - **[2026-12-23 보강] 단일 크라운 밖에서도 같은 갈림**: Hamed 2020(SR 12편) — 생존율 차이 없음, 시멘트유지는 생물학적 합병증·나사유지는 기계적 합병증이 많음. Sheykhian 2026(SR+MA 7편, 나사유지 세라믹 비니어 보철 663개) — 생존 97%·성공 82%·합병증 13%. 전악(Tomar 2026 umbrella)에서도 임플란트 주위염은 시멘트유지에서 더 높음. 체외연구(Gehrke 2019)에서 잔류시멘트는 **모든 변연 깊이**에서 남고 깊을수록 늘어 — 시멘트유지라면 변연을 점막하 1.5 mm보다 깊게 두지 않는다.
 
 ## Three-line Summary
 
-Synthesis of 8 papers on implant single-crown retention: screw-retained gives retrievability and zero residual-cement risk; cement-retained allows passive-fit latitude but introduces peri-implantitis risk; SCRP feasible only 52–78.8% of the time in maxillary premolars (Park 2022 CBCT); for zirconia crowns specifically, screw-retained shows lower 6-month MBL (SMD -0.63) and 46% fewer complications vs cement-retained (Tomar 2025 SR+MA, 7 studies, 334 crowns) — long-term MBL equivalent.
+Synthesis of 12 papers on implant crown retention (8 on single crowns, 4 added 2026-12 covering bridges, full arches and cement remnants): screw-retained gives retrievability and zero residual-cement risk; cement-retained allows passive-fit latitude but introduces peri-implantitis risk; SCRP feasible only 52–78.8% of the time in maxillary premolars (Park 2022 CBCT); for zirconia crowns specifically, screw-retained shows lower 6-month MBL (SMD -0.63) and 46% fewer complications vs cement-retained (Tomar 2025 SR+MA, 7 studies, 334 crowns) — long-term MBL equivalent.
 
 First clinical RCT on fully digital cementless screw-retained (CL-SRP) workflow demonstrates −57% total prosthetic time and lower early MBL vs conventional CSCRP (Park 2025, n=35, ~6 months), confirming the FEA stress advantage (Lee 2021, Lee 2025); screw-retained complication profile is predominantly screw loosening (~18%, Khurshid 2025), managed by recall retorque, while cement-retained suffers marginal gap and cement washout.
 
@@ -35,7 +36,7 @@ When cement retention is chosen, no single luting agent satisfies all requiremen
 
 ## 세줄요약
 
-임플란트 단일 크라운 유지(나사 vs 시멘트 vs 혼합 SCRP) 8편 종합: 나사계열은 회수성·잔류시멘트 회피 장점이나 나사접근홀 위치 제약, 시멘트유지는 적합 여유·심미 장점이나 잔류시멘트 위험, SCRP는 양쪽 결합이지만 상악 소구치에서 해부학적으로 52–78.8%만 가능(Park 2022 CBCT, n=47); 지르코니아 크라운 특화 SR+MA에서 나사유지가 6개월 MBL(SMD -0.63, p=0.002)·합병증(RR 0.54, p=0.02) 모두 유의하게 우위 — 장기는 동등(Tomar 2025, 7편, 334개, 3–10년).
+임플란트 단일 크라운 유지(나사 vs 시멘트 vs 혼합 SCRP) 12편 종합(단일 크라운 8편 + 2026-12 추가 4편): 나사계열은 회수성·잔류시멘트 회피 장점이나 나사접근홀 위치 제약, 시멘트유지는 적합 여유·심미 장점이나 잔류시멘트 위험, SCRP는 양쪽 결합이지만 상악 소구치에서 해부학적으로 52–78.8%만 가능(Park 2022 CBCT, n=47); 지르코니아 크라운 특화 SR+MA에서 나사유지가 6개월 MBL(SMD -0.63, p=0.002)·합병증(RR 0.54, p=0.02) 모두 유의하게 우위 — 장기는 동등(Tomar 2025, 7편, 334개, 3–10년).
 
 디지털 시멘트리스 나사유지 보철(CL-SRP)이 체어타임 −57%·조기 MBL 감소를 처음으로 임상 RCT에서 확인(Park 2025, n=35, ~6개월) — Lee 2021·2025 FEA 응력 이점이 임상으로 연결됨; 나사유지 합병증은 스크류 풀림 ~18%(Khurshid 2025)가 주이므로 리콜 재토크로 관리.
 
@@ -84,12 +85,23 @@ Three papers added in September 2026 upgrade this framework from FEA + anatomy t
 | Chairside time (CL-SRP digital) | **−57% total, −72% placement** (Park 2025 RCT) | — | — |
 | Luting-agent dependence | None (or cylinder-only in HRP) | High — see Leung 2022 | Low–moderate (controlled cement) |
 
+### Added 2026-12-23 — does the trade-off hold beyond the zirconia single crown?
+
+| Paper | Type | Finding |
+|---|---|---|
+| [[prosthetic-materials/abutment-screw/hamed-2020-screw-vs-cement-implant-sr]] | SR, 12 studies | no significant survival difference; more biological complications with cement (peri-implantitis, mucositis, remnants), more mechanical ones with screws (loosening, fracture); marginal bone loss trended lower with screws |
+| [[prosthetic-materials/sheykhian-2026-survival-biological-complications-ceramic-veneered]] | SR+MA, 7 studies, 663 screw-retained ceramic-veneered prostheses, 3–12 years | pooled survival 97%, success 82% (I²=55.3%), complications 13%; mostly chipping, screw loosening and screw or prosthesis fracture |
+| [[prosthetic-materials/tomar-2026-prosthetic-complications-complete-arch-umbrella]] | umbrella, 7 SRs, complete arch, ≥5 years | prosthetic survival 89.5–100%; screw loosening 5–15%; peri-implantitis 4–18%, higher with cement retention |
+| [[prosthetic-materials/tooth-preparation/gehrke-2019-influence-margin-location-luting]] | in-vitro, 20 abutments | cement remnants at every margin depth from 0 to 3 mm, increasing with depth; authors advise no deeper than 1.5 mm submucosally in proximal and oral regions |
+
+The split (cement fails biologically, screws fail mechanically) repeats across single crowns, bridges and full arches, so it is a property of the retention mode rather than of zirconia. Two limits: Sheykhian 2026 has no cement-retained arm and its upper confidence limit for survival exceeds 100% (0.92–1.09), so 97% is a benchmark, not a comparison. Gehrke 2019 also qualifies the usual advice to "clean up carefully": remnants persisted even at a margin level with the mucosa, which makes margin position the more reliable control.
+
 ### Retention-mode selection framework
 
 1. **Default toward a screw-based mode (screw-retained or SCRP)** when retrievability and avoidance of subgingival cement matter — i.e., most posterior single crowns, and any case where future component access or hygiene is a priority. Screw-based modes also carry the FEA-favored stress profile (Lee 2021, Lee 2025).
 2. **Check SCRP feasibility at planning from CBCT** (Park 2022): measure the ridge angle (RA) and confirm the screw channel can exit between the cusps. In the maxillary first-premolar region especially, expect ~half of cases to be geometrically *unsuitable* for SCRP.
 3. **Switch to cement-retained (CRP)** when the screw access hole would compromise esthetics (anterior/buccal emergence) or occlusal contacts, or when implant angulation is non-ideal and only a cement gap can absorb it (Park 2022's high-RA cases).
-4. **When cementing, select the luting agent by restoration and substrate** (Leung 2022): resin or hybrid CaAl/GI for zirconia/lithium-disilicate, zinc phosphate for cast-metal cores, non-eugenol provisional cement before composite, light/dual-cured resin for thin (<2 mm) ceramics — and control residual cement meticulously.
+4. **When cementing, select the luting agent by restoration and substrate** (Leung 2022): resin or hybrid CaAl/GI for zirconia/lithium-disilicate, zinc phosphate for cast-metal cores, non-eugenol provisional cement before composite, light/dual-cured resin for thin (<2 mm) ceramics — and control residual cement meticulously: keep the margin no deeper than 1.5 mm submucosally, since remnants were found at every depth tested (Gehrke 2019, in vitro).
 5. **For zirconia crowns specifically**, screw-retained is the evidence-based first choice — Tomar 2025 SR+MA (7 studies, 334 crowns) shows lower 6-month MBL (SMD -0.63) and 46% fewer complications; long-term equivalence means the early benefit comes without long-term sacrifice.
 6. **Adopt the digital CL-SRP workflow where feasible** — Park 2025 RCT demonstrates −57% total chair time and lower early MBL vs conventional CSCRP, with the first clinical confirmation of the FEA stress advantage. Budget for retorque (~18% screw loosening at 12 mo, Khurshid 2025) — build it into recall protocol rather than treating it as failure.
 7. **Consider next-generation cement-/screw-minimizing designs** (cementless SRP, hook HRP, BSRP) for favorable FEA stress profiles (Lee 2021, Lee 2025) and equivalent short-term survival (Kim 2023); long-term RCT data remain pending.
@@ -105,3 +117,7 @@ Three papers added in September 2026 upgrade this framework from FEA + anatomy t
 - [[prosthetic-materials/abutment-screw/khurshid-2025-screw-vs-cement-crown-complications]] — Prospective 12-mo (n=100): SR screw loosening 18% vs 4%; CR marginal gap 20% vs 8%, cement washout 14% vs 2% — complication profiles quantified; peri-implantitis trending CR but NS at 12 mo.
 - [[prosthetic-materials/abutment-screw/park-2025-cementless-screw-retained-single-implant-rct]] — Preliminary RCT (n=35, ~6 mo): CL-SRP digital workflow vs CSCRP — total time −57%, placement −72%, early MBL lower (0.47 vs 0.71 mm); first clinical RCT confirming FEA cementless advantage.
 - [[overviews/prosthetic-materials-decision-ladder]] — Broader prosthetic-materials decision ladder this retention-mode framework feeds into.
+- [[prosthetic-materials/abutment-screw/hamed-2020-screw-vs-cement-implant-sr]] — SR (12 studies): equal survival, biological (cement) vs mechanical (screw) complication split.
+- [[prosthetic-materials/sheykhian-2026-survival-biological-complications-ceramic-veneered]] — SR+MA: long-term benchmark for screw-retained ceramic-veneered prostheses (97% survival, 82% success, 13% complications).
+- [[prosthetic-materials/tomar-2026-prosthetic-complications-complete-arch-umbrella]] — complete-arch umbrella: peri-implantitis higher with cement retention.
+- [[prosthetic-materials/tooth-preparation/gehrke-2019-influence-margin-location-luting]] — in-vitro: cement remnants at every margin depth, 1.5 mm ceiling.
