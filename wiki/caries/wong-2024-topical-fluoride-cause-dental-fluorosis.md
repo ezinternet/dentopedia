@@ -16,55 +16,45 @@ relations:
     target: iheozor-ejiofor-2024-water-fluoridation-prevention-dental
 ---
 
-## One-line Summary
-Cochrane SR (43 studies — 3 RCTs + 40 observational, pub3): all evidence very low certainty; cannot determine which topical fluoride practices increase dental fluorosis risk in children.
-
-## 한줄요약
-코크란 SR (43편 — RCT 3편 + 관찰 40편, pub3): 전체 근거 확신도 매우 낮음; 소아에서 어떤 국소 불소 (Topical Fluoride) 사용이 치아불소증 (Dental Fluorosis) 위험을 높이는지 판단 불가.
-
 ## Three-line Summary
 
-Wong et al. (2024) published the third update of the Cochrane systematic review on topical fluoride as a cause of dental fluorosis in children, synthesising 43 studies (3 RCTs + 40 observational) covering evidence to July 2022. The review examined five topical fluoride exposure categories: age at toothbrushing initiation, brushing frequency, toothpaste amount, fluoride concentration, and other topical fluoride exposures (varnishes, gels, mouth rinses), across the critical developmental period for dental fluorosis (ages 0–6 for incisors).
+Cochrane review update (43 studies: 3 RCTs, 4 cohort, 10 case-control, 26 cross-sectional; search to 28 July 2022) on topical fluoride use in young children and fluorosis of the permanent teeth.
 
-All evidence was rated very low certainty (GRADE) throughout all comparisons, primarily due to the observational nature of most studies, inconsistency across studies, and risk of bias from recall biases in retrospective fluoride use reporting. No clear association between any specific topical fluoride practice and increased dental fluorosis risk could be established with confidence across all five exposure categories.
+Two RCTs (1,968 children) give moderate-certainty evidence that lower-fluoride toothpaste before age 6 likely reduces fluorosis: 550 vs 1,000 ppm RR 0.75 (95% CI 0.57–0.99) and 440 vs 1,450 ppm RR 0.72 (0.58–0.89).
 
-The clinical significance is not that topical fluorides are safe with respect to fluorosis risk, but that existing evidence is too heterogeneous and confounded to generate definitive guidance. Paediatric fluoride application protocols for children therefore continue to be driven by clinical consensus and precautionary principles rather than definitive trial evidence. This uncertainty coexists with the established association between community water fluoridation and fluorosis (Iheozor-Ejiofor 2024).
+For age at starting toothpaste, amount of toothpaste, brushing frequency and fluoride varnish the evidence is low or very low certainty and inconclusive; most fluorosis reported was mild.
 
 ## 세줄요약
 
-웡 등(2024)은 소아에서 국소 불소제가 치아 불소증(Dental Fluorosis)의 원인이 되는지를 평가한 코크란 SR 3판으로 43편(RCT 3편+관찰 40편, 근거 2022년 7월까지)을 종합했다. 치솔질 시작 연령, 빈도, 치약 사용량, 불소 농도, 불소 바니시/젤 등 5개 노출 범주를 대상으로 했다.
+소아의 국소 불소 (Topical Fluoride) 사용과 영구치 치아 불소증 (Dental Fluorosis)을 다룬 코크란 고찰 개정판(43편: RCT 3, 코호트 4, 환자-대조군 10, 단면 26; 2022-07-28까지 검색).
 
-모든 비교에서 근거 확신도는 매우 낮음(GRADE)이었다. 절대다수 연구가 관찰 설계, 불일관성, 회상 편향으로 고위험 비뚤림을 보였다. 어떤 특정 국소 불소 처방도 불소증 위험 증가와 명확한 연관성을 확립하지 못했다.
+RCT 2편(1,968명)에서 6세 미만에 불소 농도가 낮은 치약을 쓰면 불소증 위험이 줄어들 가능성이 높았다(중등도 확신도): 550 vs 1,000 ppm RR 0.75 (95% CI 0.57–0.99), 440 vs 1,450 ppm RR 0.72 (0.58–0.89).
 
-이 매우 낮은 확신도의 의미: 국소 불소제가 안전하다는 것이 아니라, 현재 근거가 특정 처방에 대한 명확한 지침을 제시하기에 너무 이질적이다. 소아 국소 불소 처방 프로토콜은 여전히 임상 합의와 예방 원칙에 의존한다.
-
-## Summary
-This Cochrane SR evaluated whether topical fluoride products — toothpaste, gel, varnish, mouthrinse — cause dental fluorosis in children. Forty-three studies were included (3 RCTs, 4 cohort, 10 case-control, 26 cross-sectional) with evidence to July 2022. The review examined timing of first toothpaste use, toothpaste concentration, brushing frequency, fluoride gel/varnish applications, mouthrinse use, and swallowing patterns. All evidence was judged very low certainty due to the observational nature of most studies, inconsistency across studies, and risk of bias. The review cannot determine which specific topical fluoride practices increase fluorosis risk, nor what threshold (dose/timing) is clinically relevant. This leaves paediatric fluoride recommendations largely unsupported by high-quality evidence.
-
-## Key Contributions
-- Cannot determine which topical fluoride practices increase fluorosis risk — insufficient evidence
-- Early introduction of toothpaste, high-concentration toothpaste, gel/varnish applications, and fluoride mouthrinse all studied but no conclusions possible
-- Only 3 RCTs in the entire evidence base — overwhelmingly observational
-- Critical evidence gap: dental fluorosis develops during tooth formation (ages 0–6 for incisors), requiring long-term follow-up that RCTs have not provided
-- Publication covers evidence through July 2022
-
-## Methodology
-- 43 studies: 3 RCTs, 4 cohort, 10 case-control, 26 cross-sectional; evidence to July 2022
-- Population: children under risk period for dental fluorosis development
-- Exposures: age at first toothpaste use, toothpaste fluoride concentration, brushing frequency/supervision, fluoride gel, fluoride varnish, fluoride mouthrinse
-- Outcome: dental fluorosis (various indices: Dean's, TF, TSIF)
-- Risk of bias: Cochrane tool; mostly moderate-to-high risk
-- Certainty: GRADE (all outcomes very low)
+치약 사용 시작 연령, 치약 양, 칫솔질 횟수, 불소 바니시는 낮음~매우 낮은 확신도로 결론을 내릴 수 없다. 보고된 불소증은 대부분 경도였다.
 
 ## Results
-| Exposure | Outcome | Finding | Certainty |
-|---|---|---|---|
-| Age at first toothpaste use | Dental fluorosis | Very mixed, cannot conclude | Very low |
-| Toothpaste concentration | Dental fluorosis | Very mixed, cannot conclude | Very low |
-| Brushing frequency | Dental fluorosis | Very mixed, cannot conclude | Very low |
-| Fluoride gel/varnish applications | Dental fluorosis | Very mixed, cannot conclude | Very low |
-| Fluoride mouthrinse | Dental fluorosis | Very mixed, cannot conclude | Very low |
-| Toothpaste ingestion/swallowing | Dental fluorosis | Very mixed, cannot conclude | Very low |
+
+| Comparison | Effect on fluorosis | Certainty |
+|---|---|---|
+| Toothpaste 550 vs 1,000 ppm (RCT) | RR 0.75 (95% CI 0.57–0.99) | Moderate |
+| Toothpaste 440 vs 1,450 ppm (RCT) | RR 0.72 (0.58–0.89) | Moderate |
+| Toothpaste <1,000 vs ≥1,000 ppm (2 case-control) | OR 0.89 (0.52–1.52) | Very low |
+| Starting toothpaste ≤12 vs >12 months | RR 0.98 (0.81–1.18) | Very low |
+| Starting before vs after 24 months | RR 0.83 (0.61–1.13) | Very low |
+| Starting before vs after 4 years | OR 1.60 (0.77–3.35) | Very low |
+| Brushing <2 vs ≥2 times/day | OR 1.63 (0.81–3.28) | Very low |
+| Brushing <1 vs ≥1 time/day (2 cross-sectional) | OR 0.62 (0.53–0.74) | Low |
+| Less than half vs half or more of the brush (case-control) | OR 0.77 (0.41–1.46) | Very low |
+| Varnish before 4 years vs none (1 RCT, 123 children) | RR 0.77 (0.45–1.31) | Low |
+| Varnish before 4 years (2 cross-sectional, 982 children) | OR 2.18 (1.46–3.25) | Low |
+
+The RCT children started brushing at 24 months (550 vs 1,000 ppm) and 12 months (440 vs 1,450 ppm).
+
+## Limitations
+
+- All three RCTs had some concerns for risk of bias; most observational studies were at high risk.
+- The review did not weigh caries benefit against fluorosis risk in these comparisons.
+- Held record is the abstract and a short extract, not the full review.
 
 ## Related Papers
 - [[caries/iheozor-ejiofor-2024-water-fluoridation-prevention-dental]] — context: systemic (water) fluoride also associated with fluorosis
