@@ -23,7 +23,7 @@ tags: [dental-handpiece, air-turbine, high-speed, low-speed, dental-bur, diamond
 > - **로우스피드 (low-speed) 핸드피스**는 더 굵은 (>5 μm) 입자를 내고, 실리콘러버 연마 시 입자수 자체는 최다 — 즉 "저속 = 안전"이 아니라 입자 *크기 분포*가 다름 (Lahdentausta, Matys).
 > - **흡입 (suction) 이 술자 노출의 1차 가변인자**: 고용량흡입기 (High-Volume Evacuator, HVE)가 타액흡인기 대비 마네킹 에어로졸 ~4배, 술자 ~3배 감소; 넓은 맞춤형 HVE·Zirc evacuator는 최대 88% 저감 (Matys).
 > - **bur 종류별 역할**: 다이아몬드 bur (연삭형)는 법랑질·세라믹·지르코니아에, 텅스텐카바이드 bur (절삭형)는 상아질·아말감·변연 마감에 유리. **지르코니아에서의 절삭효율은 인비트로 근거 보강**: 다이아몬드 버 3종 전부 카바이드 버보다 소결 지르코니아 절삭효율 유의 우위, 전 버 시간 경과 시 효율 저하·SEM 마모 확인 — 카바이드 버는 "rather ineffective" (Peters 2019 in-vitro). 임상 선호도는 Sharma 2014 설문(다이아몬드 75% > 카바이드 15%).
-> - **레이저 vs bur 적응증**: Er,Cr:YSGG 레이저 와동형성은 전통 bur와 **미세누출 동등** (SR+MA, 유의차 없음) — 레이저의 가치는 봉쇄력이 아니라 *무접촉·저진동·저소음·마취 절감* (Zhang).
+> - **레이저 vs bur 적응증**: Er,Cr:YSGG 레이저 와동형성은 전통 bur와 **미세누출 유의차 없음** (SR+MA, in-vitro) — 레이저의 가치는 봉쇄력이 아니라 *무접촉·저진동·저소음·마취 절감* (Zhang).
 > - **레이저 임상 결과(신규 보강, Esteves-Oliveira 2025 MA 20편)**: 레이저 우식 제거는 **수복물 생존 (RR 1.51, 비유의)·치수생활력 (RR 1.46, 비유의) 이 bur와 동등**, **마취 필요 (RR 0.29)·통증 (RR 0.35) 은 유의하게 감소**, 단 **시술 시간은 유의하게 증가 (MD +2.23)** — 근거수준 낮음~매우낮음. 즉 레이저는 결과 우월이 아닌 *환자 편의 vs 의자시간*의 적응증 선택.
 > - **레이저 사용 시 접착 주의**: 레이저 형성면(콜라겐 융합·smear layer 없음)은 자가부식 접착제 침투를 방해 → **산부식 추가 시 자가부식 접착제 봉쇄 유의 개선** (RR=2.69), 단 etch-and-rinse엔 비유의 (Zhang).
 > - **bur 재사용·멸균 현실**: 임상의 85%가 마모될 때까지 재사용하고 효율저하 인지는 33%에 불과 — 절삭효율 저하·교차감염 관리 측면의 실무 격차 (Sharma, 초록만).
@@ -33,7 +33,7 @@ tags: [dental-handpiece, air-turbine, high-speed, low-speed, dental-bur, diamond
 
 Synthesis of 8 papers framing dental rotary-cutting-instrument selection across three axes: on the aerosol/exposure axis, air-turbine handpieces generate the highest sub-micron (<1 µm) aerosol and should be substituted by electric high-speed in epidemic conditions; high-volume evacuation (HVE) cuts aerosol ~4× vs saliva ejector and up to 88% with wide custom tips (Matys 2020 in-vitro; Lahdentausta 2022 prospective n=253); 85% of clinicians reuse burs until worn while only 33% recognize efficiency decline (Sharma 2014 survey).
 
-On the laser-vs-bur axis, Er,Cr:YSGG cavity preparation is equivalent to bur for microleakage (Zhang 2020 SR+MA, no significant difference); erbium-laser caries removal matches bur on restoration survival (RR 1.51 NS) and pulp vitality (RR 1.46 NS) but significantly reduces anesthesia need (RR 0.29) and pain (RR 0.35) at the cost of longer procedure time (MD +2.23 min) across 20 in-vivo RCTs (Esteves-Oliveira 2025 SR+MA; GRADE low/very-low); acid-etching after laser prep improves self-etch adhesive sealing (RR=2.69) but not etch-and-rinse.
+On the laser-vs-bur axis, Er,Cr:YSGG cavity preparation shows no significant microleakage difference from bur (Zhang 2020 SR+MA, in-vitro); erbium-laser caries removal matches bur on restoration survival (RR 1.51 NS) and pulp vitality (RR 1.46 NS) but significantly reduces anesthesia need (RR 0.29) and pain (RR 0.35) at the cost of longer procedure time (MD +2.23 min) across 20 in-vivo RCTs (Esteves-Oliveira 2025 SR+MA; GRADE low/very-low); acid-etching after laser prep improves self-etch adhesive sealing (RR=2.69) but not etch-and-rinse.
 
 Clinical bottom line: laser is a patient-comfort/anesthesia-reduction option, not a microleakage or survival superiority device; on the bur-type axis, the substrate × handpiece interaction is now bench-documented — diamond outperforms carbide on zirconia (Peters 2019), but carbide outperforms diamond on glass-ceramic with electric handpiece (Ercoli 2009); electric handpiece is overall more efficient and cooler than air-turbine; handpiece engine mechanics (Pegg 2019) remains the sole unquantified gap in this corpus.
 
@@ -41,7 +41,7 @@ Clinical bottom line: laser is a patient-comfort/anesthesia-reduction option, no
 
 8편 종합(핸드피스 종류·bur 종류·레이저 대안의 3축): 에어로졸/노출 축 — 에어터빈이 <1µm 미세에어로졸 압도; HVE가 4배·최대 88% 저감(Matys 2020); 임상의 85%가 bur 마모까지 재사용하나 33%만 효율 저하 인지(Sharma 2014).
 
-레이저 vs bur 축 — Er,Cr:YSGG 와동형성은 bur와 미세누출 동등(Zhang 2020 SR+MA); 레이저 우식 제거는 수복물 생존·치수생활력 bur와 동등이나 마취 필요(RR 0.29)·통증(RR 0.35) 유의 감소, 단 시술 시간 증가(MD +2.23분)(Esteves-Oliveira 2025 SR+MA); 레이저 형성면은 자가부식 접착제에 산부식 추가 필요(RR=2.69).
+레이저 vs bur 축 — Er,Cr:YSGG 와동형성은 bur와 미세누출 유의차 없음(Zhang 2020 SR+MA, in-vitro); 레이저 우식 제거는 수복물 생존·치수생활력 bur와 동등이나 마취 필요(RR 0.29)·통증(RR 0.35) 유의 감소, 단 시술 시간 증가(MD +2.23분)(Esteves-Oliveira 2025 SR+MA); 레이저 형성면은 자가부식 접착제에 산부식 추가 필요(RR=2.69).
 
 임상 결론: 레이저는 환자 편의·마취 절감 도구; 버 선택은 **기질×핸드피스 상호작용** — 지르코니아는 항상 다이아몬드 우위(Peters 2019), 비지르코니아 기질에서 전동 핸드피스 사용 시 카바이드 우위 가능성(Ercoli 2009); 전동 핸드피스 전체 절삭효율 에어터빈 대비 높고 치수강 온도 낮음; 이 토크 차이의 기계적 기원은 터빈(공기제트 직접 구동, 저토크·가변) vs 회전베인 마이크로모터(고토크·일정) 구조 차이(Pegg 2019). 기존 공백 모두 해소됨.
 
@@ -98,7 +98,7 @@ Choosing a dental cutting setup is not one decision but three linked ones — **
 
 - [[dental-handpiece/lahdentausta-2022-aerosol-concentrations-size-distributions-clinical]] — handpiece-type aerosol ranking (clinical); air-turbine → high-speed substitution.
 - [[dental-handpiece/matys-2020-dental-aerosol-hazard-risk-dental]] — handpiece + suction aerosol control (bench); low-speed < high-speed < laser.
-- [[dental-handpiece/zhang-2020-er-cr-ysgg-microleakage-cavity-preparation-sr-ma]] — laser-vs-bur instrument indication; microleakage equivalence + acid-etch rule.
+- [[dental-handpiece/zhang-2020-er-cr-ysgg-microleakage-cavity-preparation-sr-ma]] — laser-vs-bur instrument indication; no significant microleakage difference + acid-etch recommendation.
 - [[dental-handpiece/esteves-oliveira-2025-laser-assisted-caries-removal-meta-analysis]] — laser-vs-bur clinical outcomes (survival/vitality NS, anesthesia/pain ↓, time ↑).
 - [[dental-handpiece/sharma-2014-selection-usage-disposal-dental-burs]] — clinician bur-type selection behavior (diamond vs carbide).
 - [[dental-handpiece/peters-2019-cutting-efficiency-burs-zirconia]] — in-vitro bench evidence: diamond > carbide on sintered zirconia cutting efficiency; zirconia-specific diamond burs most durable.
