@@ -19,19 +19,19 @@ text_filename: salari-2021-maxillary-sinus-pathologic-findings-cbct-implant.txt
 
 ## Three-line Summary
 
-Cross-sectional CBCT study (n=140 implant candidates) found 63.5% had maxillary sinus pathologies;
+Cross-sectional CBCT study (n=140 implant candidates, 280 sinuses, northern Iran) found pathology in 63.5% of sinuses (178/280); mucosal thickening (>5 mm threshold) was most prevalent at 31.4%, followed by retention cysts at 17.1%.
 
-mucosal thickening (31.4%) was most prevalent, followed by retention cysts (17.1%), with no significant association with age, sex, or dentition status.
+No statistically significant associations were found between pathology and age, gender, or dentition status; one dentition group reached 90.9% (20/22, p=0.061), labelled partial edentulism in Table 2 although the text counts 22 patients as completely edentulous.
 
-(incomplete)
+The study used a >5 mm threshold for mucosal thickening — higher than the current >2–3 mm consensus — likely underestimating mild thickening prevalence compared to more recent larger studies.
 
 ## 세줄요약
 
-임플란트 후보 환자 140명 CBCT 분석: 63.5%에서 상악동 병변, 점막비후(31.4%)가 가장 흔하고 연령·성별·치아 상태와 유의한 연관 없음.
+횡단면 CBCT 연구(n=140, 이란 북부 임플란트 후보자): 상악동 280개 중 63.5%에서 병변 확인, 점막비후(>5 mm 기준) 31.4%로 가장 흔하고 잔류낭종(Retention Cyst) 17.1%가 두 번째.
 
-(incomplete)
+연령·성별·치아 상태와 통계적으로 유의한 연관 없음; 한 군에서 90.9%(20/22, p=0.061) — 표에는 부분 무치악이나 본문 인원수(22명=완전 무치악)와 어긋나 라벨 오류 가능.
 
-(incomplete)
+>5 mm의 높은 점막비후 기준치 사용으로 경미한 비후를 과소평가했을 가능성이 있으며, 현 기준(>2–3 mm)을 적용하면 실제 유병률은 더 높을 것으로 추정됨.
 
 ## 1. Document Information
 
