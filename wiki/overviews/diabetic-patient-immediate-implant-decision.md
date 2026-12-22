@@ -120,6 +120,12 @@ Diabetic patient, considering immediate implant
 - **Wagner's <8% vs Ebenezer's ≥7% threshold**: Wagner 2022 (SR) uses <8%/8–9%/≥9% operational bands; Ebenezer 2026 (RCT) shows the inflection for clinically relevant MBL is already at ≥7%. Patients in the 7–8% range fall inside Wagner's "proceed normally" band but Ebenezer's elevated-risk stratum. Resolution: treat 7–8% as a gray zone warranting enhanced SPT/MBL surveillance even if not triggering a full "enhanced precautions" protocol. The two thresholds are not contradictory — Wagner bands are practice guidelines for *decision to proceed*; Ebenezer quantifies *bone loss risk gradient* within proceeding patients.
 - **Diehl 2024 NDI scope limitation**: 4-year non-significance is reassuring but the study is small (n=26) and attrition-biased toward higher-HbA1c completers. NDI findings may not generalise to bone-level implants or platform-switched designs.
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[implants/survival/meza-mauricio-2019-diabetes-implant-failure-peri-implant]] [sr] — umbrella review of 12 systematic reviews: none of the three meta-analyses found a significant difference in implant failure between diabetic and non-diabetic patients, whereas peri-implantitis risk appeared higher. Half of the reviews were critically low quality.
+
 ## Related Overviews
 - [[overviews/immediate-implant-decision-ladder]] — the general (non-diabetic) IIP decision axes
 - [[overviews/implant-placement-timing-immediate-early-delayed]] — timing head-to-head
