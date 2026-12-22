@@ -247,7 +247,7 @@ tr.hidden { display: none; }
   var HK='_cr_h_2026_10_31_hypertension_implant_outcomes';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261121-v1';
+  const PAGE_VERSION='20261223-v1';
   var VK='_cr_v_2026_10_31_hypertension_implant_outcomes';
   try{
     var sv=localStorage.getItem(VK);
@@ -278,7 +278,7 @@ tr.hidden { display: none; }
     <div class="stat-chip">🔬 <span>RCT 없음</span></div>
     <div class="stat-chip">✅ <span>고혈압 자체 OR 1.100 NS</span></div>
     <div class="stat-chip">⬇️ <span>AHT 복용 HR 0.12–0.23</span></div>
-    <div class="stat-chip">⚠️ <span>미복용 고혈압 28.6%</span></div>
+    <div class="stat-chip">⚠️ <span>미복용 고혈압 28.6% (4/14명)</span></div>
   </div>
 </header>
 
@@ -299,8 +299,8 @@ tr.hidden { display: none; }
     <div class="card-title" style="color:var(--primary);">🔑 핵심 3줄</div>
     <div style="font-size:12.5px; line-height:1.8;">
       ① 고혈압 <em>자체</em>는 임플란트 실패를 높이지 않는다 (Hamadé 2024 SR+MA OR 1.100, p=0.671)<br>
-      ② 항고혈압약 <em>복용군</em>이 정상혈압 대조군보다 낮은 실패율 (Wu 2016 HR 0.12 · Masri 2024 2.29% vs 4.33%)<br>
-      ③ <strong style="color:var(--red);">최악은 미복용 고혈압</strong> — 환자 수준 실패율 28.6% (Masri 2024)
+      ② 항고혈압약 <em>복용군</em>이 정상혈압 대조군보다 낮은 실패율 (Wu 2016 HR 0.12 · Masri 2024 2.29% vs 4.33%, 단 보정 후 OR 0.618, p=.059 비유의) — 연관이지 인과 아님<br>
+      ③ <strong style="color:var(--red);">가장 높은 군은 미복용 고혈압</strong> — 환자 수준 실패율 28.6% (Masri 2024, 14명 중 4명뿐)
     </div>
   </div>
 
@@ -398,7 +398,7 @@ tr.hidden { display: none; }
 
   <!-- RAAS panel -->
   <div id="mech-raas" class="mech-panel active card">
-    <div class="card-title" style="color:var(--primary);">RAAS 억제제 (ARB / ACEi) — 골 보호 메커니즘</div>
+    <div class="card-title" style="color:var(--primary);">RAAS 억제제 (ARB / ACEi) — 골 보호 가설</div>
     <svg class="pathway-svg" viewBox="0 0 540 220" xmlns="http://www.w3.org/2000/svg">
       <!-- Disease pathway (red) -->
       <rect x="10" y="60" width="110" height="36" rx="8" fill="#FDECEA" stroke="#C0392B" stroke-width="1.5"/>
@@ -442,7 +442,7 @@ tr.hidden { display: none; }
 
   <!-- β-AR panel -->
   <div id="mech-beta" class="mech-panel card">
-    <div class="card-title" style="color:var(--primary);">β-차단제 (BB) — 골 보호 메커니즘</div>
+    <div class="card-title" style="color:var(--primary);">β-차단제 (BB) — 골 보호 가설</div>
     <svg class="pathway-svg" viewBox="0 0 540 200" xmlns="http://www.w3.org/2000/svg">
       <rect x="10" y="60" width="110" height="36" rx="8" fill="#FDECEA" stroke="#C0392B" stroke-width="1.5"/>
       <text x="65" y="75" text-anchor="middle" font-size="11" font-weight="700" style="fill:#C0392B">고혈압</text>
@@ -484,7 +484,7 @@ tr.hidden { display: none; }
 
   <!-- Thiazide panel -->
   <div id="mech-thiazide" class="mech-panel card">
-    <div class="card-title" style="color:var(--primary);">치아자이드계 이뇨제 — 골 보호 메커니즘</div>
+    <div class="card-title" style="color:var(--primary);">치아자이드계 이뇨제 — 골 보호 가설</div>
     <svg class="pathway-svg" viewBox="0 0 540 195" xmlns="http://www.w3.org/2000/svg">
       <!-- Hypertension harm -->
       <rect x="10" y="30" width="100" height="36" rx="8" fill="#FDECEA" stroke="#C0392B" stroke-width="1.5"/>
@@ -549,7 +549,7 @@ const PAPERS = [
   { type:'implant-failure', badge:'임플란트 실패', badgeClass:'badge-red',
     author:'Wu 2016', design:'후향코호트', n:'1,499', finding:'AHT 복용 HR <strong>0.12</strong> (0.6% vs 4.1%)' },
   { type:'implant-failure', badge:'임플란트 실패', badgeClass:'badge-red',
-    author:'Masri 2024', design:'후향코호트', n:'2,971', finding:'HTN+복용 2.29% vs NT 4.33% (p=.01); <strong>HTN 미복용 6.25%</strong>' },
+    author:'Masri 2024', design:'후향코호트', n:'2,971', finding:'HTN+복용 2.29% vs NT 4.33% (보정 전 p=.01, 보정 OR 0.618 p=.059 NS); <strong>HTN 미복용 6.25%</strong>' },
   { type:'implant-failure', badge:'임플란트 실패', badgeClass:'badge-red',
     author:'Chidiac 2026', design:'후향코호트', n:'2,004', finding:'AHT HR <strong>0.23</strong> (1.29% vs 5.12%, p=.013)' },
   { type:'null', badge:'귀무결과', badgeClass:'badge-gray',
@@ -559,7 +559,7 @@ const PAPERS = [
   { type:'tissue', badge:'조직 건강', badgeClass:'badge-amber',
     author:'Seki 2020', design:'후향코호트', n:'272 임플란트', finding:'임플란트 주위염 OR <strong>7.38</strong> (26.5% vs 4.7%); 손실 0건 — 생존≠성공' },
   { type:'tissue', badge:'조직 건강', badgeClass:'badge-amber',
-    author:'Carlos 2024', design:'단면연구', n:'165 임플란트', finding:'HTN 환자 골흡수 (MBL) 78.95% (p&lt;0.001)' },
+    author:'Carlos 2024', design:'단면연구', n:'165 임플란트', finding:'골흡수 비율(78.95% 등)은 표본 내 비율 — 변연골소실 (MBL) 발생률로 읽지 말 것' },
   { type:'periop', badge:'수술 전후', badgeClass:'badge-purple',
     author:'Liu 2024', design:'후향코호트', n:'728', finding:'임플란트+골증대 중 혈압급등 <strong>26.77%</strong>; 남성 RR 1.74, ≥60세 RR 2.35' },
   { type:'bone-quality', badge:'골질 (방사선)', badgeClass:'badge-green',
@@ -668,12 +668,12 @@ function answer(key, val, btn) {
     if (val === 'no') {
       showResult('defer',
         '🔴 미복용 고혈압 — 연기 권고',
-        '미복용 고혈압이 최악의 상태입니다. 환자 수준 임플란트 실패율 28.6% (복용군 9.7%·정상혈압 14.5%; Masri 2024). 내과 의뢰 후 약물 치료 시작, 혈압 조절 확인 후 임플란트 재계획을 권고합니다.',
+        '미복용 고혈압군의 실패율이 가장 높았습니다. 환자 수준 28.6% (14명 중 4명, 복용군 9.7%·정상혈압 14.5%; Masri 2024) — 표본이 작아 크기는 불확실합니다. 내과 의뢰 후 약물 치료 시작, 혈압 조절 확인 후 임플란트 재계획을 권고합니다.',
         'Masri 2024 (n=2,971), Wu 2016 (HR 0.12 복용군)');
     } else if (val === 'intermittent') {
       showResult('caution',
         '🟡 불규칙 복용 — 상담 필요',
-        '복용 규칙성이 결과의 핵심 예측 인자입니다. 불규칙 복용군은 별도로 연구된 바 없으나, Wu 2016의 보호 효과(HR 0.12)는 규칙적 복용군에서 관찰됐습니다. 임플란트 전 최소 4~8주 규칙적 복용을 확인하십시오.',
+        '불규칙 복용군은 별도로 연구된 바 없으나, Wu 2016의 낮은 실패율(HR 0.12)은 규칙적 복용군에서 관찰됐습니다. 임플란트 전 최소 4~8주 규칙적 복용을 확인하십시오.',
         'Wu 2016, Masri 2024');
     } else {
       document.getElementById('q3').style.display = 'block';
@@ -692,7 +692,7 @@ function answer(key, val, btn) {
     } else {
       showResult('go',
         '✅ 잘 조절된 고혈압 — 진행 가능',
-        `항고혈압약 규칙 복용 + 혈압 조절 양호 → 임플란트 적응증입니다. 근거: Wu 2016 HR 0.12·Masri 2024 2.29%·Chidiac 2026 HR 0.23 모두 복용군이 정상혈압보다 낮은 실패율.\n\n<strong>장기 조직 모니터링</strong>: Seki 2020 — 생존 동등하나 임플란트 주위염 OR 7.38 (26.5% vs 4.7%). 매 6개월 탐침·골흡수 확인.\n\n<strong>수술 중</strong>: Liu 2024 — 임플란트+골증대 동시 시술 시 26.77%에서 혈압 급등 (남성·60세↑·60분↑ 위험). 처치 중 혈압 모니터링.`,
+        `항고혈압약 규칙 복용 + 혈압 조절 양호 → 임플란트 적응증입니다. 근거: Wu 2016 HR 0.12·Masri 2024 2.29%·Chidiac 2026 HR 0.23 모두 복용군이 정상혈압보다 낮은 실패율이었으나 후향 연구이고 Masri는 보정 후 비유의(p=.059).\n\n<strong>장기 조직 모니터링</strong>: Seki 2020 — 생존 동등하나 임플란트 주위염 OR 7.38 (26.5% vs 4.7%). 매 6개월 탐침·골흡수 확인.\n\n<strong>수술 중</strong>: Liu 2024 — 임플란트+골증대 동시 시술 시 26.77%에서 혈압 급등 (남성·60세↑·60분↑ 위험). 처치 중 혈압 모니터링.`,
         'Wu 2016, Masri 2024, Chidiac 2026, Seki 2020, Liu 2024');
     }
   }
