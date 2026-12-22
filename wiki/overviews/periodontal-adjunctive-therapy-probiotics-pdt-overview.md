@@ -15,6 +15,7 @@ source_wiki:
   - wiki/periodontics/host-modulation/mendoca-2024-probiotics-nspt-nma.md
   - wiki/periodontics/host-modulation/benavides-reyes-2025-probiotics-periodontitis-ma.md
   - wiki/implants/peri-implantitis/srinivasan-2025-pdt-periimplantitis-nonsurgical-sr-ma.md
+  - wiki/periodontics/host-modulation/mendonca-2024-effects-probiotic-therapy-periodontal.md
 category: [periodontics]
 evidence_level: synthesis
 tags: [probiotics, aPDT, NSPT, SRP, adjunctive-therapy, periodontal-treatment, subgingival-irrigation, clean-and-seal, NaOCl, hyaluronic-acid]
@@ -298,6 +299,12 @@ A high-throughput in-vitro scratch-assay screen of 39 lactic acid bacteria on gi
 **Relevance to this overview**: this is a candidate *mechanism* paper, not a clinical trial — it offers a plausible cellular-level explanation for why probiotic adjuncts (§Probiotics as NSPT Adjunct) might accelerate soft-tissue healing after non-surgical instrumentation, but the strain (*S. salivarius* MS-oral-D6) is different from the strains used in Lundtorp-Olsen 2026 (Lactobacillus PB01 + Enterococcus EB10) and Jeon 2026 (OraCMU) — the mechanism is a hypothesis for the class of intervention, not a confirmed explanation for either clinical RCT's specific result. Entirely in-vitro; no animal or human confirmation of the purified protein's effect exists yet.
 
 See [[periodontics/host-modulation/fernandez-gutierrez-2017-streptococcus-salivarius-gingival-reepithelialization]].
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[periodontics/host-modulation/mendonca-2024-effects-probiotic-therapy-periodontal]] [sr+ma] — umbrella review of 30 systematic reviews: probiotics improve probing depth, attachment and bleeding for up to 3 months around teeth, but the benefit is not sustained at 6 months and is weak or absent around implants. No review reported tooth or implant loss.
 
 ## Gaps & Limitations
 
