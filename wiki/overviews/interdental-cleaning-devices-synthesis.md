@@ -131,6 +131,12 @@ The dominant finding across the evidence is that **no single device is universal
 - Peri-implant evidence is **limited** (Bishti 2025: only 2 of 6 studies meta-analysable).
 - The toothpick *method* evidence is largely **professional-delivery**, not self-performed (see its overview).
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[periodontics/oral-hygiene-instruction/baumann-2025-effectiveness-hapa-based-oral-hygiene]] [rct] — RCT in 62 adults aged 65-87: stage-tailored interdental-brush instruction lowered plaque more than standard instruction (p=.026) but not gingival bleeding (p=.70) at 12 weeks. Teaching style changes plaque slightly; the device and its use matter more.
+
 ## Related Papers
 
 
