@@ -72,7 +72,7 @@ Key caveat: "it is not possible to state that penicillin allergy per se constitu
 
 ## Related Papers
 - [[drug/antibiotics/momand-2024-antibiotic-prophylaxis-early-implant-failure]] — SR+MA finding routine amoxicillin prophylaxis does not reduce early failure in healthy patients; this review extends the question to penicillin-allergic patients and the alternative agent.
-- [[drug/antibiotics/torof-2023-antibiotic-dental-implant-procedures-sr-ma]] — SR+MA recommending preoperative amoxicillin 2 g with clindamycin 600 mg as the penicillin-allergy alternative; this review qualifies that fallback by linking clindamycin to elevated failure/infection.
+- [[drug/antibiotics/torof-2023-antibiotic-dental-implant-procedures-sr-ma]] — SR+MA of antibiotic vs none; one included trial used clindamycin 600 mg for allergic participants (not a recommendation of the review). This paper cautions against that fallback by linking clindamycin to elevated failure/infection.
 - [[drug/antibiotics/thornhill-2019-adverse-reactions-oral-antibiotics-dentists]] — NHS/MHRA data on the danger of the reflex "penicillin allergy → clindamycin" substitution (clindamycin highest fatal-ADR rate); this review adds an implant-failure argument against it.
 - [[drug/antibiotics/esposito-2013-antibiotics-dental-implant-placement-cochrane]] — original Cochrane synthesis establishing preoperative amoxicillin as the reference prophylaxis that allergic patients are denied.
 - Salgado-Peralvo et al. (2022) consensus on preventive antibiotic therapy in dental implant surgery — the same group's later consensus statement operationalising the azithromycin recommendation (not yet in the wiki).
