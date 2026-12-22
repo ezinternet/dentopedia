@@ -16,65 +16,34 @@ tags: [chlorhexidine, essential-oils, mouthwash, NMA, gingivitis, anti-plaque]
 
 ## Three-line Summary
 
-SR and network meta-analysis (53 RCTs, n=8,457) comparing anti-plaque agents (mouthrinses and dentifrices) for gingivitis over ≥6 months of home use.
+Systematic review with network meta-analyses of 6-month home-use RCTs (53 papers; 19 mouth-rinse studies with 5,775 subjects, 32 dentifrice studies with 2,682) comparing anti-plaque agents by change in gingival index.
 
-Essential oils ranked highest for gingival index reduction; CHX ≥0.10% and triclosan-copolymer were effective; all active agents were superior to placebo, but head-to-head differences were mostly non-significant.
+Among mouth rinses, essential oils showed the greatest effect; triclosan-copolymer, chlorhexidine at ≥0.10% and cetylpyridinium chloride above 0.05% also ranked among the most effective agents. Dentifrices did not differ from each other, with sanguinarine and baking soda lowest.
 
-CHX ≥0.10% is confirmed as the effective concentration threshold; below 0.10% evidence is insufficient, and essential oils offer comparable efficacy without CHX staining side effects for long-term use.
+Some, not all, active agents were significantly better than placebo. The abstract gives no effect sizes and does not test a chlorhexidine concentration threshold or side effects.
 
 ## 세줄요약
 
-SR + 네트워크 메타분석(53 RCT, n=8,457명) — 가글류 및 치약의 치은염 감소 효능을 6개월 이상 가정 사용 기준으로 비교한 연구.
+6개월 가정 사용 무작위 시험 53편(가글 19편 5,775명, 치약 32편 2,682명)을 네트워크 메타분석 (Network Meta-Analysis, NMA)으로 비교해 항치태 제제의 치은지수 (Gingival Index, GI) 변화를 평가했다.
 
-치은지수(GI) 감소 순위는 에센셜오일 > triclosan-copolymer > CHX ≥0.10% > CPC; 활성 제제 간 통계적 유의차는 대부분 없었지만 모두 위약 대비 유의하게 우수.
+가글에서는 에센셜오일의 효과가 가장 컸고, 트리클로산 공중합체, 클로르헥시딘 (Chlorhexidine, CHX) ≥0.10%, 염화세틸피리디늄 (Cetylpyridinium Chloride, CPC) >0.05%도 효과가 큰 제제에 들었다. 치약끼리는 차이가 없었고 상귀나린·베이킹소다가 가장 낮았다.
 
-CHX 유효 농도 임계값은 ≥0.10%로 확인됐으며, 에센셜오일은 유사한 효능을 착색 부작용 없이 제공해 장기 사용 대안으로 고려 가능하다.
+위약보다 유의하게 나은 것은 일부 활성 제제다. 초록에는 효과 크기, CHX 농도 임계값 검정, 부작용 자료가 없다.
 
-## Summary
+## Results (abstract)
 
-6개월 home-use RCTs를 대상으로 화학적 항균 가글·치약의 치은염 감소 효능을 NMA로 비교했다. 직접 비교 RCT가 없는 제품 간 간접 비교를 제공한다는 점에서 중요하다.
+| Product type | Studies / subjects | Finding |
+|---|---|---|
+| Mouth rinses | 19 / 5,775 | Greatest effect: essential oils, triclosan-copolymer, CHX ≥0.10%, CPC >0.05%; essential oils highest |
+| Dentifrices | 32 / 2,682 | No differences among agents; lowest effect for sanguinarine and baking soda |
 
-**가글 순위 (GI 감소)**:
-1. **에센셜오일 (Essential oils)**: 가장 큰 GI 감소 — Listerine류 (thymol·eucalyptol·menthol·methyl salicylate)
-2. **Triclosan-copolymer**: CHX와 유사
-3. **CHX ≥0.10%**: 에센셜오일·triclosan과 통계적 차이는 없으나 수치상 낮음
-4. **CPC >0.05%**: 유효
+The order of triclosan-copolymer, CHX and CPC relative to each other is not stated in the abstract.
 
-**CHX 농도 임계값**: CHX ≥0.10% 농도에서 GI 유의 감소; 0.05% 이하는 데이터 부충분.
+## Limitations
 
-**치약 비교**: 모든 활성 치약 간 차이 없음; sanguinarine·baking soda는 최하위.
-
-**임상적 해석**:
-- 에센셜오일 가글은 CHX와 효능 유사하면서 착색 side effect 없음 → 장기 사용 시 대안 고려 가능
-- 하지만 연구 간 이질성·NMA 가정(transitivity) 한계 고려 필요
-
-## Key Contributions
-
-1. **가글 간 순위** 제공 — CHX를 에센셜오일·triclosan·CPC와 맥락 비교
-2. **CHX 농도 임계값 ≥0.10%** 확립 — 0.12%·0.2% 등 표준 농도 근거
-3. 53 RCT NMA — 직접 head-to-head 없는 제품 간 간접 비교
-
-## Methodology
-
-- **Selection**: 6개월 home-use RCTs; GI 측정
-- **Studies**: 19 mouthrinse (n=5,775) + 32 dentifrice (n=2,682)
-- **Scales**: Löe & Silness GI, modified GI, gingival severity index
-- **NMA protocol**: Direct + indirect comparison; SMD
-
-## Results
-
-**Mouthrinse NMA 순위 (GI)**:
-
-| Agent | Efficacy rank |
-|---|---|
-| Essential oils | 1 (highest) |
-| Triclosan-copolymer | 2 |
-| CHX ≥0.10% | 3 |
-| CPC >0.05% | 4 |
-| Placebo | Last |
-
-- Active agent 간 직접 비교에서 통계적 유의차는 대부분 없음
-- Vs placebo는 상위 4개 모두 유의
+- Abstract-only record; no standardized mean differences, heterogeneity or risk-of-bias results.
+- CHX ≥0.10% is the concentration group analysed, not a tested threshold.
+- Staining and other adverse effects were not reported in the abstract.
 
 ## Related Papers
 
