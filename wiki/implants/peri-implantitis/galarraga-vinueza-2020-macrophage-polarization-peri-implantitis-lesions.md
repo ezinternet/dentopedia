@@ -26,7 +26,7 @@ relations:
 
 Cross-sectional immunohistochemical study (n=20 patients, 20 implants; Goethe University Frankfurt) characterizing the macrophage compartment of peri-implantitis granulation tissue curetted from intrabony defects during surgery, stratified by disease severity (slight/moderate/advanced).
 
-Macrophages constituted 14.36% (95% CI 11.4–17.2) of inflammatory connective tissue; M1 (CD80) significantly exceeded M2 (CD206) only at advanced sites (M1/M2 ratio 1.56), and CD68 and M1 expression positively correlated with probing depth (R=0.77 and R=0.57 respectively).
+Macrophages constituted 14.36% (95% CI 11.4–17.2) of inflammatory connective tissue; M1 (CD80) significantly exceeded M2 (CD206) only at advanced sites (mean M1/M2 ratio across all severities 1.56), and CD68 and M1 expression positively correlated with probing depth (R=0.77 and R=0.57 respectively).
 
 An M1-skewed, destructive macrophage response accompanies deeper pockets and advanced osteolysis in peri-implantitis, suggesting that shifting macrophage polarization from M1 to M2 may be a key target for resolution and repair beyond mechanical debridement.
 
@@ -34,7 +34,7 @@ An M1-skewed, destructive macrophage response accompanies deeper pockets and adv
 
 임플란트주위염 수술 중 골내 결손부에서 채취한 육아조직의 대식세포(Macrophage) 구획을 면역조직화학으로 분석한 단면 연구(n=20명, 중증도 별 분류; 프랑크푸르트 괴테 대학).
 
-대식세포가 염증성 결합조직의 14.36%(95% CI 11.4–17.2)를 차지했으며, 진행된 병소에서만 M1(CD80)이 M2(CD206)보다 유의하게 우세(M1/M2 비 1.56), CD68·M1 발현이 탐침깊이(Probing Depth, PD)와 양의 상관(R=0.77, R=0.57).
+대식세포가 염증성 결합조직의 14.36%(95% CI 11.4–17.2)를 차지했으며, 진행된 병소에서만 M1(CD80)이 M2(CD206)보다 유의하게 우세(전체 평균 M1/M2 비 1.56), CD68·M1 발현이 탐침깊이(Probing Depth, PD)와 양의 상관(R=0.77, R=0.57).
 
 탐침깊이가 깊고 골용해가 진행된 임플란트주위염에서 M1 편향 파괴적 대식세포 반응이 동반되므로, 기계적 변연부 청소 외에 대식세포 M1→M2 분극 전환이 해소 및 복구의 핵심 표적이 될 수 있음을 시사.
 
@@ -42,7 +42,7 @@ An M1-skewed, destructive macrophage response accompanies deeper pockets and adv
 
 This Frankfurt Goethe University study characterized the **macrophage compartment of peri-implantitis (PI) granulation tissue** — the inflamed, vascular connective tissue curetted from the intrabony defect during surgery. Twenty patients with PI (BOP ± suppuration, PD ≥6 mm, MBL ≥3 mm) had all granulation tissue circumferentially harvested and stained immunohistochemically for CD68 (pan-macrophage), CD80 (M1, pro-inflammatory) and CD206 (M2, reparative), with CD68 used as a control to confirm M1/M2 attribution.
 
-Macrophages were a substantial fraction of the infiltrate (**14.36% of inflammatory connective tissue**), higher than earlier reports (5-11%), which the authors attribute to lesion severity and to sampling the intrabony-defect granulation tissue (where macrophages drive granulation-tissue formation) rather than supracrestal soft tissue. Overall M1 and M2 did not differ, but at **advanced** sites M1 significantly exceeded M2 (mean **M1/M2 ratio 1.56**), and both CD68 and M1 expression correlated with probing depth. The interpretation is that an **M1-skewed, "destructive" macrophage response** accompanies deeper pockets and more advanced osteolysis, and that shifting M1→M2 may be key to resolution and repair.
+Macrophages were a substantial fraction of the infiltrate (**14.36% of inflammatory connective tissue**), higher than earlier reports (5-11%), which the authors attribute to lesion severity and to sampling the intrabony-defect granulation tissue (where macrophages drive granulation-tissue formation) rather than supracrestal soft tissue. Overall M1 and M2 did not differ, but at **advanced** sites M1 significantly exceeded M2 (the **M1/M2 ratio of 1.56** is the mean across all severities), and both CD68 and M1 expression correlated with probing depth. The interpretation is that an **M1-skewed, "destructive" macrophage response** accompanies deeper pockets and more advanced osteolysis, and that shifting M1→M2 may be key to resolution and repair.
 
 This is the innate-immunity counterpart to the adaptive Treg-dysfunction picture of the same tissue described by [[implants/peri-implantitis/cafferata-2025-impaired-treg-mediated-immune-regulation]].
 
