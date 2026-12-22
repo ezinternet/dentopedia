@@ -25,7 +25,7 @@ relations:
 > - **스플린트·운동**: 스플린트 vs 운동 동등 또는 운동 우위 (Zhang 2021); 안정화 스플린트는 conditional add-on. **환자교육·자기관리(Education and Self-Management, ED/SM) 단독**은 다른 비수술 치료보다 단기 통증·삶의질에서 열세일 수 있으나(SMD 0.67·0.61) 전반적 우열은 일관되지 않음 — 모든 근거 very low~low, 저위험 RCT 0편 (Ferland 2026 SR+MA, 47 RCT). 정복성 전방관절원판변위(ADDwR)에서 신규 일체형 단일블록 전방재위치장치(Mono-Block ARS)가 트윈블록보다 관절잡음·편안함 우월하나 둘 다 관절원판을 지속 정복 못 함 (Liu 2026 RCT, n=118).
 > - **교합 중재**: Cochrane 2024(Singh) — 교합 중재 evidence 매우 낮음, 교합조정 미지지. "교합조정·교합거상이 TMD 1차"는 오판.
 > - **약물**: 전반 GRADE 낮음 — 관절통엔 NSAIDs/관절강내 스테로이드·히알루론산, 근육통엔 cyclobenzaprine; 비약물과 병행, 단독 만성 사용 지양 (Häggman-Henrikson 2017).
-> - **중재(arthrocentesis) — 근거 갱신**: 기존엔 보존 실패 시 최대개구(MMO) +1.12 mm 유의 개선(IJOMS 2023, 7 RCT)으로 봤으나, 비교군을 보존·관절내주사·관절경까지 넓힌 32 RCT(n=1247) SR+MA는 **통증(VAS) 차이 없음(MD −0.25, p=0.55) + MMO/MIO는 오히려 비교군 우세**로, 관절천자의 *우월성*을 입증 못 함 — 보조 옵션이지 결정적 치료 아님 (Valenzuela-Fuenzalida 2026, GRADE very low). 단, **부가 주입제는 별개**: 주입형 혈소판농축섬유소(i-PRF) 병용은 통증 VAS −1.62·MMO +5.03 mm 유의, Trial Sequential Analysis(TSA)로 결정적·충분검정력 확인, GRADE moderate (Bader Alzamanan 2026, 9 RCT) — HA·스테로이드 부가 근거(Zhang 2024)와 일관.
+> - **중재(arthrocentesis) — 근거 갱신**: 기존엔 보존 실패 시 최대개구(MMO) +1.12 mm 유의 개선(IJOMS 2023, 7 RCT)으로 봤으나, 비교군을 보존·관절내주사·관절경까지 넓힌 32 RCT(n=1247) SR+MA는 **통증(VAS) 차이 없음(MD −0.25, p=0.55) + MMO/MIO는 오히려 비교군 우세**로, 관절천자의 *우월성*을 입증 못 함 — 보조 옵션이지 결정적 치료 아님 (Valenzuela-Fuenzalida 2026, GRADE very low). 단, **부가 주입제는 별개**: 주입형 혈소판농축섬유소(i-PRF) 병용은 통증 VAS −1.62·MMO +5.03 mm 유의, Trial Sequential Analysis(TSA)로 결정적·충분검정력 확인, GRADE moderate (Bader Alzamanan 2026, 9 RCT) — Zhang 2024 NMA(RCT 40편)에서도 3개월 시점에 위약·세척보다 유의하게 나은 것은 i-PRF뿐이었다.
 > - **TMJ 골관절염(OA)**: CT가 골변화 gold standard(κ=0.71 vs 파노라마 0.16); 피질골 연속성 소실(미란·낭종)이 단순 편평화보다 진단적; 보존 우선 ladder (Song 2023, Kim 2023, KDA).
 > - **삶의 질·고경**: 모든 TMD군 QoL 유의 저하, 근육형·관절통형이 디스크변위형보다 심각(Pigozzi 2021); 수직고경(OVD) 거상은 교합 상실보다 과두 연골 손상 빠르고 심각 → 점진 거상+TMJ 모니터링 (Wang 2024 동물).
 > - **편측저작 축(축 10)**: 습관저작측 = TMD 통증측(Kappa=0.767), 위험비 4.5 (Santana-Mora 2021); 이명 동반 TMD에서 편측저작 선호(CSP) 유병률 90.7% vs 76.0%, 이명측=저작측 동측성 (Ma 2025); 후방 과두 위치 단독은 신뢰할 TMD 지표 아님 (Ma 2022, p=0.054 trend); 하악 편위 환자는 비편위측 단독 저작이 TMJ 응력 최고 → 양측/편위측 저작 권고 (Zheng 2025 FEA, 소규모).
@@ -70,7 +70,7 @@ TMD 36편(SR+MA·가이드라인 27 + 편측저작·과두·이명 5 + TMJ OA �
 6. **약물 치료: TMD-joint — NSAIDs/IA corticosteroid·hyaluronate; TMD-muscle — cyclobenzaprine; BMS — clonazepam·capsaicin. 전반적 GRADE 낮음** — Häggman-Henrikson 2017 NMA. [확인]
 6-1. **TMD-MPS 처방·주사 순위(베이지안 NMA, 14 RCT·674명): 리도카인주사·허혈성압박 SUCRA 최상위(91.7%·88.7%)이나 기본치료 직접비교 RCT 0편으로 근거 매우낮음; PRP·레이저는 근거 낮음; 경구 근이완제는 유의차 없음** — Ma 2026 (BMC Oral Health, 中 간쑤중의약대학). [참고수준 — 간접비교 위주, RCT 9/14 고위험 편향]
 6-2. **관절내 TMD 약물 NMA (23 RCT, 1264명): DD-MESNA·HA 관절강세척이 장기 통증 유의; OA-PEA·아보카도콩 단기, 글루코사민+HA 장기 통증·MMO; 전반 낮음~매우낮음 — 어떤 약물도 자신있게 권고 불가** — Al-Hamed 2026 SR+NMA (CINeMA 확실성). [확인 — 아형별 실행 가능한 계층, 단 근거 한계 명시 필요]
-7. **Arthrocentesis 보존 실패 시 MMO +1.12mm 유의 개선; HA·스테로이드 부가 강화** — IJOMS 2023 SR+MA, Zhang 2024 SR. [확인]
+7. **Arthrocentesis 보존 실패 시 MMO +1.12mm 유의 개선; 부가 주입제 순위는 시점별로 다름(1개월 HA+PRP, 3개월 i-PRF, 6개월 이상 BMAC)** — IJOMS 2023 SR+MA, Zhang 2024 NMA. [확인]
 7-1. **관절천자 단독의 *우월성*은 비교군 확장 시 입증 안 됨: 32 RCT(n=1247) SR+MA에서 통증(VAS) 차이 없음(MD −0.25, p=0.55), MMO/MIO는 비교군 우세 — 보조 옵션이지 결정적 치료 아님 (GRADE very low)** — Valenzuela-Fuenzalida 2026 SR+MA. [확인 — 단, 극단적 이질성]
 7-2. **부가 주입제는 별개로 근거 우위: i-PRF 병용은 통증 VAS −1.62·MMO +5.03mm 유의, TSA로 결정적·충분검정력 확인 (GRADE moderate)** — Bader Alzamanan 2026 SR+MA+TSA (9 RCT, n=320). [확인]
 7-3. **관절천자 메타분석 풀링 추정치 해석 주의: 기전이 다른 비교군을 I²=85–98% 이질성·mm척도 SMD·혼합진단으로 통합하면 임상적 해석 불가 — random-effects가 정당화 못 함** — Fuentes-Barría 2026 Letter. [방법론 caveat]
@@ -163,7 +163,7 @@ TMD 36편(SR+MA·가이드라인 27 + 편측저작·과두·이명 5 + TMJ OA �
 | Spine paper | Evidence | Key finding |
 |---|---|---|
 | [[tmj/ijoms-2023-arthrocentesis-conservative-tmd-sr-ma]] | sr+ma (7 RCT, n=448) | Arthrocentesis vs 보존 — MMO +1.12mm 유의(p=0.001); pain borderline |
-| [[tmj/zhang-2024-arthrocentesis-injectable-agent-tmd-sr]] | sr | Arthrocentesis + HA/스테로이드/PRP/BTX — HA·스테로이드 근거 우위 |
+| [[tmj/zhang-2024-arthrocentesis-injectable-agent-tmd-sr]] | sr+ma (NMA, 40 RCT) | Arthrocentesis 병용 주사제 순위 — 1개월 HA+PRP, 3개월 i-PRF, ≥6개월 BMAC; 세 약제 간 유의차 없음; 스테로이드 하위권 |
 | [[tmj/valenzuela-fuenzalida-2026-arthrocentesis-vs-other-modalities-tmd-sr-ma]] | sr+ma (32 RCT, n=1247) | 비교군 확장(보존·주사·관절경): 관절천자 **우월성 없음** — 통증 VAS 차이 없음(MD −0.25, p=0.55, I²=96%), MMO/MIO는 비교군 우세; GRADE very low |
 | [[tmj/bader-alzamanan-2026-arthrocentesis-iprf-tmd-meta-tsa]] | sr+ma+TSA (9 RCT, n=320) | 관절천자 + i-PRF 부가: 통증 VAS −1.62·MMO +5.03mm 유의(p<0.001); TSA로 통증 결과 결정적·충분검정력; GRADE moderate |
 | [[tmj/fuentes-barria-2026-heterogeneity-tmd-meta-analytic-interpretability]] | narrative-review (Letter) | 방법론 caveat: 기전 다른 비교군을 I²=85–98%·mm척도 SMD·혼합진단으로 통합하면 풀링 추정치 임상 해석 불가 |
@@ -171,7 +171,7 @@ TMD 36편(SR+MA·가이드라인 27 + 편측저작·과두·이명 5 + TMJ OA �
 **임상 ladder (2차)**:
 1. **적응증**: 4–6주 보존 비반응 + 임상적 폐쇄/clicking 동반 + closed lock 의심.
 2. **단순 arthrocentesis** — saline lavage 단독으로도 MMO 개선 가능. **단, 단독 천자의 *우월성* 기대는 낮춰야 함**: Valenzuela-Fuenzalida 2026(32 RCT)에서 보존·주사·관절경 등 비교군 대비 통증 차이 없고 MMO/MIO는 오히려 비교군 우세 — 천자는 결정적 치료가 아니라 stepwise 전략 속 보조 옵션.
-3. **부가 약물(부가 주입제가 핵심 가치)** — Hyaluronic acid (HA)·corticosteroid 근거 우위(Zhang 2024). **i-PRF 병용은 통증·MMO 모두 유의 개선 + TSA로 근거 결정적(GRADE moderate)** — Bader Alzamanan 2026; 12개월 추적에서 i-PRF는 유지, 천자 단독은 6개월 후 감쇠(Isik RCT). → 부가 주입제 없는 순수 천자보다 부가 주입형 천자를 선호.
+3. **부가 약물(부가 주입제가 핵심 가치)** — Zhang 2024 NMA(RCT 40편): HA 단독·PRP 단독은 1개월과 6개월 이상에서 위약보다 통증이 유의하게 적지만 3개월엔 유의차 없음; corticosteroid는 6개월 이상 통증만 유의, 순위는 하위권. **i-PRF 병용은 통증·MMO 모두 유의 개선 + TSA로 근거 결정적(GRADE moderate)** — Bader Alzamanan 2026; 12개월 추적에서 i-PRF는 유지, 천자 단독은 6개월 후 감쇠(Isik RCT). → 부가 주입제 없는 순수 천자보다 부가 주입형 천자를 선호.
 4. **단계적 확장** — 실패 시 arthroscopy → open surgery (OMFS 의뢰).
 
 **오판 패턴**: "교합조정·교합거상이 TMD 1차 치료" — Cochrane 2024 + BMJ 2023 모두 미지지. 비가역 치료는 보존 실패 후 단계적. [확인]
@@ -320,7 +320,7 @@ TMD 36편(SR+MA·가이드라인 27 + 편측저작·과두·이명 5 + TMJ OA �
 
 ### Thread F — Arthrocentesis: 천자 단독 vs 부가 주입제 vs 보존
 **문제**: 보존 실패 후 천자만 하면 되나? → **Valenzuela-Fuenzalida 2026** (천자 단독 우월성 없음; 비교군 대비 통증 차이 없고 MMO/MIO 비교군 우세) → 순수 천자에 결정적 효과 기대 금지.
-**문제**: 그럼 천자에 무엇을 더하나? → **Bader Alzamanan 2026** (i-PRF 부가 — 통증·MMO 유의 + TSA 결정적, GRADE moderate) + Zhang 2024(HA·스테로이드) → 부가 주입형 천자를 순수 천자보다 선호.
+**문제**: 그럼 천자에 무엇을 더하나? → **Bader Alzamanan 2026** (i-PRF 부가 — 통증·MMO 유의 + TSA 결정적, GRADE moderate) + Zhang 2024 NMA(3개월 i-PRF 1위) → 부가 주입형 천자를 순수 천자보다 선호.
 **문제**: 이 SR+MA 수치를 얼마나 믿나? → **Fuentes-Barría 2026 Letter** (I²=85–98%·SMD-on-mm·혼합진단 풀링은 임상 해석 불가) → 고이질성 풀링은 *방향성*만, 단일비교+TSA(i-PRF) 결과는 상대적으로 신뢰.
 
 ## Phase 2 확장 후보 (Stub)
@@ -334,7 +334,7 @@ TMD 36편(SR+MA·가이드라인 27 + 편측저작·과두·이명 5 + TMJ OA �
 - [[tmj/ferland-2026-patient-education-self-management-tmd-sr-ma]] — 교육·자기관리(ED/SM) 단독은 타 비수술 치료보다 단기 통증·HRQoL 열세(축 2 보존 ladder 보강; "교육만으로 충분한가"에 답).
 - [[tmj/liu-2026-monoblock-vs-twinblock-splint-addwr-rct]] — ADDwR용 ARS *설계* 비교 RCT; Mono-Block > 트윈블록 관절잡음·편안함, 둘 다 disc 지속 정복 못 함(축 2 스플린트 rung 확장).
 - [[tmj/valenzuela-fuenzalida-2026-arthrocentesis-vs-other-modalities-tmd-sr-ma]] — 비교군 확장 시 관절천자 우월성 없음; 기존 IJOMS 2023(+1.12mm)의 modest-benefit 결론을 재맥락화(축 5 갱신·일부 반박).
-- [[tmj/bader-alzamanan-2026-arthrocentesis-iprf-tmd-meta-tsa]] — 천자 + i-PRF 부가가 통증·MMO 유의, TSA로 결정적; Zhang 2024 injectable-agent 프레임을 i-PRF로 확장(축 5 부가 주입제 근거).
+- [[tmj/bader-alzamanan-2026-arthrocentesis-iprf-tmd-meta-tsa]] — 천자 + i-PRF 부가가 통증·MMO 유의, TSA로 결정적; Zhang 2024 NMA의 i-PRF 3개월 1위를 단독 메타분석으로 보강(축 5 부가 주입제 근거).
 - [[tmj/fuentes-barria-2026-heterogeneity-tmd-meta-analytic-interpretability]] — 천자 SR+MA의 극단적 이질성·SMD-on-mm 풀링이 임상 해석 불가임을 경고; 축 5 모든 풀링 추정치를 읽는 방법론 caveat.
 - [[tmj/zhang-2026-nonpharmacological-myogenic-tmd-nma]] — 근육성 TMD 비약물 10가지 NMA: PBMT > 도수치료 > 교합안정장치·운동(통증 기준); 도수치료 > 나머지(MMO 기준) — 축 2 비약물 보존 순위 근거 직접 제공.
 - [[tmj/al-hamed-2026-pharmacological-intraarticular-tmd-nma]] — 관절내 TMD 약물 23 RCT NMA: DD/OA 아형별 약물 선택 가이드 — Häggman-Henrikson 2017의 총괄 약물 NMA를 관절내 TMD로 특화·심화(축 3 보강).
