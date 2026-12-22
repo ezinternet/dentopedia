@@ -21,8 +21,6 @@ tags:
   - ultrasound-guidance
   - dose-calculation
 relations:
-  - type: supersedes
-    target: asra-last-checklist-2012
   - type: companion-to
     target: klein-2016-tumescent-lidocaine-estimated-maximal-safe-dosages
   - type: companion-to
