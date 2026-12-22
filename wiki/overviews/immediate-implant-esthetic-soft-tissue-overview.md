@@ -62,6 +62,7 @@ source_papers:
   - wiki/immediate-implant/esthetic-soft-tissue/chu-2018-flapless-postextraction-socket-implant-placement-part3-color.md
   - wiki/immediate-implant/esthetic-soft-tissue/saito-2018-flapless-postextraction-platform-switch-soft-tissue-thickness.md
   - wiki/immediate-implant/ferrus-2010-factors-influencing-ridge-alterations.md
+  - wiki/immediate-implant/esthetic-soft-tissue/jurado-2025-achieving-optimal-esthetics-with-immediate.md
 tags: [palatal-positioning, sagittal-root-position, emergence-angle, placement-timing, volumetric-analysis, gingival-biotype, socket-grafting]
 ---
 
@@ -221,6 +222,12 @@ Assess buccal wall + biotype + infection + gap **before** committing.
 - **Platform switching as a soft-tissue lever is unproven here**: Saito 2018 associated platform-switched implants with thicker mucosa, but the PS and non-PS arms used different implant brands and grafting was not truly random; treat it as hypothesis-generating.
 - **Guided/digital workflow** → guide-delivered (even indexless) provisionals are feasible with favorable 1-yr tissue stability (Nechita 2026).
 - **Always keep the provisional out of occlusion**; immediate functional occlusal loading is a separate, higher-risk decision (excluded from the soft-tissue evidence base; Zadikian 2026).
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[immediate-implant/esthetic-soft-tissue/jurado-2025-achieving-optimal-esthetics-with-immediate]] [case-report] — case report: two immediate central-incisor implants in sockets with chronic abscess, with a palatal soft-tissue graft, remained free of peri-implant disease at 3 years. It shows feasibility after debridement and is not evidence for routine use in infected sites.
 
 ## Gaps & Future Research
 
