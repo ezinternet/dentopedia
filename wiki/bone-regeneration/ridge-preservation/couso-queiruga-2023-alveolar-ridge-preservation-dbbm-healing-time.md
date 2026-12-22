@@ -15,12 +15,8 @@ text_filename: couso-queiruga-2023-alveolar-ridge-preservation-dbbm-healing-time
 relations:
   - target: bone-regeneration/ridge-preservation/poli-2017-socket-preservation-dbbm-collagen-matrix-histology
     type: extends
-  - target: bone-regeneration/ridge-preservation/kim-2024-collagenated-xenograft-arp-rct
-    type: related
   - target: bone-regeneration/ridge-preservation/avila-ortiz-2014-alveolar-ridge-preservation-systematic-review
     type: extends
-  - target: bone-regeneration/ridge-preservation/avila-ortiz-2019-alveolar-ridge-preservation-interventions
-    type: related
 ---
 
 ## Three-line Summary
