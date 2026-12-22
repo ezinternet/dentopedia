@@ -145,6 +145,13 @@ Conventional membranes have a ~26% pooled complication rate (Liu 2026). Current 
 
 ---
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[bone-regeneration/zhou-2025-flap-advancement-bone-graft-displacement]] [animal] — ex vivo pig-mandible study of 60 augmentations: greater flap advancement (9.20 vs 4.42 mm) lowered flap tension and reduced crestal graft displacement. Membrane fixation cannot compensate for a tight flap.
+- [[bone-regeneration/brunello-2026-global-consensus-maintenance]] [consensus] — survey of 116 experts on the augmented maxilla: 44 of 94 statements reached consensus. It is useful for follow-up intervals, not for membrane choice.
+
 ## Related Papers
 
 - [[bone-regeneration/sasaki-2021-barrier-membranes-tissue-regeneration-review]] — Component-based membrane taxonomy; defines GTR 4–6w vs GBR 16–24w barrier function requirement; crosslinking agent comparison table; identifies absence of evidence-based selection guidelines beyond biodegradability
