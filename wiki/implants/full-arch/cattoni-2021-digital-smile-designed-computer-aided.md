@@ -13,15 +13,9 @@ pmcid: "PMC8037328"
 text_path: /Users/oracleneo/llm-wiki/papers/cattoni-2021-digital-smile-designed-computer-aided.txt
 text_filename: cattoni-2021-digital-smile-designed-computer-aided.txt
 relations:
-  - target: implants/full-arch/del-fabbro-2022-full-arch-tilted-axial-implants-sr-ma
-    type: corroborates
-    note: "경사/축방향 임플란트 생존율 메타분석과 일치하는 4년 생존 데이터 제공"
   - target: implants/full-arch/szabo-2022-all-on-four-tilted-distal-implants-mbl
     type: extends
     note: "경사 원심 임플란트 MBL 데이터에 디지털 워크플로 우위 추가"
-  - target: implants/full-arch/mehta-2021-tilted-axial-implants-edentulous-maxilla-sr-ma
-    type: corroborates
-    note: "상악 무치악 경사/축방향 임플란트 결과와 일관성 확인"
 ---
 
 # Digital Smile Designed Computer-Aided Surgery versus Traditional Workflow in All-on-4: 4-Year RCT
