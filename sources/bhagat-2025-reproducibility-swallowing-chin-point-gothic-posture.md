@@ -80,7 +80,7 @@ Reproducibility (Table 1; coefficient / reliability %, all p=0.000, significant 
 - **Gothic-arch tracing (Method 3)** = most reproducible (~0.98 / ~99%), **excellent reproducibility regardless of posture** (no significant change between upright and supine).
 - **Chin-point guidance (Method 2)** = second best (~0.79 / ~88%); high reproducibility and consistency, **reliable in the supine posture**; Y-coordinate stable in the back position.
 - **Swallowing (Method 1)** = least reproducible (~0.62 / ~77%); **most reliable only in the upright position**.
-- **Clinical bottom line**: among posture-sensitive bedside methods, **light chin-point guidance is more reproducible than swallowing and is dependable supine**, making it the preferable clinical choice over swallowing; gothic-arch tracing remains the overall reproducibility benchmark and is posture-independent.
+- **Clinical bottom line**: among posture-sensitive bedside methods, **light chin-point guidance is more reproducible than swallowing and is dependable supine**, making it the preferable clinical choice over swallowing; gothic-arch tracing has the highest tabulated coefficient and is posture-independent. (Internal inconsistency in the paper: the abstract conclusion calls light chin positioning the most reproducible of the tested methods, while Table 1 gives the gothic arch 0.98 / 98.98%.)
 
 ## 5. Limitations and Future Work
 
