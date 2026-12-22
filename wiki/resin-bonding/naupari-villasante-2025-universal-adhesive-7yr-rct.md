@@ -14,11 +14,8 @@ pdf_filename: naupari-villasante-2025-universal-adhesive-7yr-rct.pdf
 tags: [universal-adhesive, NCCL, bonding-technique, etch-and-rinse, self-etch, longevity, split-mouth, RCT]
 relations:
   - target: resin-bonding/assis-2023-acid-etching-universal-adhesive-nccl-sr-ma
-    type: consistent_with
+    type: refines
     note: "both show comparable performance across bonding strategies in NCCLs; this RCT extends to 7.5yr"
-  - target: resin-bonding/hamdi-2025-surface-pretreatments-sclerotic-dentin-bond-sr
-    type: related
-    note: "both address adhesive strategy selection for cervical dentin"
 ---
 
 ## Three-line Summary
