@@ -15,12 +15,12 @@ Ex vivo mechanical data on insertion force/torque for cortical (basal) implants 
 
 ## Three-line Summary
 Ex vivo dried human skull study assessing insertion force/torque for cortical (basal) implants placed in strategic maxillary and mandibular anatomic sites.
-Using torque-wrench measurements across strategic locations (e.g., nasal floor/canine fossa/pterygoid, symphysis/parasymphysis/lingual cortex/retromolar pad), the authors reported a significant correlation between implant diameter and insertion force/torque.
+Using torque-wrench measurements across strategic locations (e.g., nasal floor/canine fossa/pterygoid, symphysis/parasymphysis/lingual cortex/retromolar pad), cortical torque was 15–40 Ncm in the maxilla and 40–80 Ncm in the mandible; the authors claim a significant diameter correlation, but give no statistic and Table 1 does not show one (recalculated r = −0.09).
 Provides anatomic mechanical guidance for cortical implant anchorage, but dried-skull bench conditions limit direct clinical extrapolation.
 
 ## 세줄요약
 건조 인간 두개골에서 전략적 상악/하악 부위에 피질골 임플란트(cortical/basal implant)를 식립할 때의 삽입력/토크를 평가한 ex vivo 연구다.
-비강저·견치와·익상·결합·이공·설측 피질골·후구치 삼각 등 전략 부위에서 토크 렌치로 측정한 결과, 임플란트 직경과 삽입력/토크 간 유의한 상관이 보고되었다.
+비강저·견치와·익상·결합·이공·설측 피질골·후구치 삼각 등 전략 부위에서 토크 렌치로 측정한 결과 피질골 토크는 상악 15–40 Ncm, 하악 40–80 Ncm였다. 저자는 직경과 유의한 상관을 주장하나 통계값이 없고 표 1 재계산으로는 상관이 없다(r = −0.09).
 해부학적 고정 부위 선택에 기계적 참고값을 주지만, 건조 골 표본의 실험실 조건이라 실제 임상 안정성/생존율로 직접 일반화하기는 어렵다.
 
 ## 1. Document Information
@@ -30,7 +30,7 @@ Provides anatomic mechanical guidance for cortical implant anchorage, but dried-
 
 ## 2. Key Contributions
 - Mapped insertion torque/force for cortical implants across strategic basal-cortical jaw locations in dried skulls.
-- Reported diameter-torque correlation relevant to selecting cortical implant dimensions for anatomic anchorage.
+- Claims a diameter-torque correlation, but it is not supported by the paper's own Table 1 (see Results).
 - Framed basal implant stability as cortical engagement in atrophied jaw regions.
 
 ## 3. Methodology and Architecture
@@ -42,7 +42,9 @@ Provides anatomic mechanical guidance for cortical implant anchorage, but dried-
 | Outcome | Result (as reported) |
 |---|---|
 | Primary measurement | Insertion force/torque by torque wrench during cortical implant placement |
-| Main association | Significant correlation between insertion force and implant diameter |
+| Cortical torque | Maxilla 15–40 Ncm, mandible 40–80 Ncm (one reading per site, 16 sites) |
+| Authors' claim | Significant correlation between insertion force and implant diameter (no statistic given) |
+| Recalculated from Table 1 | r = −0.09 overall; site and diameter confounded |
 | Strategic sites assessed | Maxillary and mandibular basal cortical anchorage sites (e.g., nasal floor, canine fossa, pterygoid, symphysis, lingual cortex, retromolar pad) |
 
 ## 5. Limitations and Future Work
