@@ -11,15 +11,6 @@ pdf_filename: ""
 source_collection: pubmed-abstract
 date: "2026-01-01"
 tags: [GBR, suture, mattress-suture, wound-dehiscence, primary-closure, RCT, bone-regeneration]
-relations:
-  - target: "suture-wound-closure/attia-2023-coronally-advanced-lingual-flap-titanium-mesh"
-    type: related
-  - target: "suture-wound-closure/raabe-2025-impact-two-flap-advancement-techniques"
-    type: related
-  - target: "suture-wound-closure/kim-2015-clinical-study-flap-advancement-without-vertical"
-    type: related
-  - target: "overviews/suture-wound-closure-decision-ladder"
-    type: contributes_to
 ---
 
 ## Three-line Summary
