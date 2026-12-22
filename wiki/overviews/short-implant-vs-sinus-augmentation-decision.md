@@ -33,6 +33,9 @@ source_papers:
   - wiki/implants/short-narrow/pommer-2011-impact-of-dental-implant-length.md
   - wiki/implants/short-narrow/olate-2010-influence-of-diameter-and-length.md
   - wiki/sinus-lift/transcrestal/shi-2016-survival-of-implants-using-the.md
+  - wiki/implants/full-arch/merli-2018-implant-prosthetic-rehabilitation-bone-atrophy.md
+  - wiki/implants/full-arch/pala-2026-global-consensus-edentulous-maxilla-group2.md
+  - wiki/implants/full-arch/strauss-2026-global-consensus-survey-short-zygomatic-implants.md
 ---
 
 ## 한국어 핵심요약
@@ -49,6 +52,7 @@ source_papers:
 > - **시나리오별 확실성(Ravida 2024, RCT만 + 시험순차분석 + GRADE, 2026-10-28 추가)**: 상악동 거상 대체(6 mm), 자연골, 전악 수복에서 5년 생존·합병증이 장경과 같다는 근거는 중등도~높음이다. 하악 수직 증대 대체와 4–5 mm 길이는 근거 부족이다. Pohl 2017 다기관 RCT(잔존골 5–7 mm)도 3년 생존 100% vs 100%, MBL −0.44 vs −0.43 mm로 Thoma 계열과 독립적으로 같은 결과였다. [확인]
 > - **결정 2번째 gate(C/I·부하)**: 단, Torres-Alemany 2020은 C/I 비가 임플란트 상실(p=0.9)·MBL(p=0.36)에 유의 영향 없음 → 높은 C/I 단독은 숏 거부의 약한 이유, 진짜 gate는 교합부하/parafunction. 예외: 비고정(nonsplinted) 숏 단일치관(≤6 mm)은 장기 생존 열위(Xu 2020, RR 0.94, p=.01) → splinting/거상 고려.
 > - **결정 3·4번째**: 동등 시 숏은 이환·비용·시간·술후통증 우위, 거상은 publish된 track record 우위 → 환자 우선순위로 tie-break. 거상 시 RBH 충분하면 경치조골(transcrestal)이 측방창보다 술후 통증 적음(Menini 2025, PROM 초록 기반·미검증).
+> - **완전 무치악 상악은 예외 (2026-12-23 추가)**: 글로벌 컨센서스(Pala 2026)는 짧은 임플란트 (short implant)만으로 하는 전악 수복을 권고하지 않는다(77% 합의). 위의 "짧은 임플란트 우선"은 부분 무치악 구치부에 한한다.
 
 ## Three-line Summary
 
@@ -119,6 +123,14 @@ Decision logic in prose:
 2. **Crown-to-implant ratio / occlusal load is the second gate.** Favorable C/I and load → short implant. Heavy bruxism, unfavorable C/I, or long spans bias toward augmentation + longer implants, though survival data still do not penalize short implants. Notably, **Torres-Alemany 2020** found C/I ratio had no significant effect on implant loss (p=0.9) or MBL (p=0.36), so an elevated C/I ratio alone is a weak reason to reject a short implant — the gate is really occlusal load/parafunction, not the geometric ratio per se. One scenario does warrant caution: **Xu 2020** showed that nonsplinted short single crowns (≤6 mm) in the posterior region had poorer long-term survival (RR 0.94, p=.01), so splinting or augmentation should be weighed for isolated short single crowns. When splinting is chosen for short implants, **Anitua 2019** (retrospective, n=16/48 implants, 6.5 mm BTI, 14 months) adds a refinement: short-short (SS) splinting produced significantly less *distal* marginal bone loss (0.37 mm) than short-long (SL) splinting (0.94 mm, p<0.05), with 100% implant and prosthesis survival in both groups — biomechanically matched pairing of equally-short implants is preferred over mixing short + longer when splinting is the chosen strategy. [미검증 — retrospective, 14 months, single-center, author COI]
 3. **Patient priorities break ties.** When both are technically viable, short implants win on morbidity, cost, treatment time, and post-op pain; augmentation wins on the longer published track record. [확인]
 4. **If augmenting, choose approach by RBH and morbidity.** Transcrestal is associated with less post-op discomfort than the lateral window (Menini 2025); reserve the lateral window for very low RBH or large lifts. [확인 / PROM abstract-only — 미검증]
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[implants/full-arch/merli-2018-implant-prosthetic-rehabilitation-bone-atrophy]] [sr, abstract-only] — umbrella review of 12 systematic reviews of RCTs: short implants (≤8 mm) had fewer complications than long implants with augmentation, and no sinus-lift technique, membrane or bone substitute was superior for implant or prosthesis outcomes. It supports the short-implant-first reading.
+- [[implants/full-arch/pala-2026-global-consensus-edentulous-maxilla-group2]] [consensus] — consensus report for the edentulous maxilla: six recommendations, all at the 75–90% consensus level. It makes no recommendation for short implants alone in the edentulous maxilla (77%) and reserves zygomatic implants for severe atrophy where grafting is infeasible (87%). The short-implant-first reading above is therefore for the partially edentulous posterior maxilla, not for full-arch cases.
+- [[implants/full-arch/strauss-2026-global-consensus-survey-short-zygomatic-implants]] [cross-sectional] — survey of 118 experts: 68 of 110 statements on standard, short and zygomatic implants reached consensus. It records expert opinion and does not add outcome data.
 
 ## Gaps & Future Research
 - **Long-term (≥5 y) evidence is improving but still narrow.** Pooled ≥5 y SR/MAs rest on few high-RoB RCTs (Mester 5, Alemán 7); Thoma 2024 now adds a 10-year multi-centre RCT (96.0% vs 100% survival, 0.00 mm median MBL) that strongly supports durability, but it carries 21% drop-out and a single-trial sample. More powered decade-horizon RCTs remain the key missing piece.
