@@ -1,0 +1,49 @@
+{
+  "overview": "clear-aligner-indications-limitations",
+  "date": "2026-12-23",
+  "title": "투명교정 적응증 — 리콜",
+  "source_wiki": [
+    "wiki/overviews/clear-aligner-indications-limitations.md"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "q": "비발치 경도~중등도 증례에서 투명교정과 고정식 장치의 교합 결과는?",
+      "opts": [
+        "투명교정이 유의하게 열등",
+        "고정식이 치료 불가",
+        "차이 없음 (RCT 21편 메타분석)",
+        "투명교정이 유의하게 우수"
+      ],
+      "ans": 2,
+      "rat": "Baneshi 2024(RCT 21편, n=970): ABO·LII·PAR 모두 차이 없음. 중증 증례와 특정 이동에서는 투명교정이 열등하다(Yassir 2022 우산고찰).",
+      "cite": "overviews/clear-aligner-indications-limitations"
+    },
+    {
+      "id": "q2",
+      "q": "상악 전치 이동 중 투명교정의 정확도가 가장 낮은 것은?",
+      "opts": [
+        "토크",
+        "설측 경사",
+        "근심 이동",
+        "치간 공간 폐쇄"
+      ],
+      "ans": 0,
+      "rat": "Gonçalves 2023: 토크 정확도 49.1–51.5%로 가장 낮았다. 발치 증례에서는 치근 이동이 치관 이동보다 항상 덜 달성됐다(Wang 2025, 절치 치근 최대 오차 5.49 mm). 설계 때 치근·토크 과보정을 고려한다.",
+      "cite": "overviews/clear-aligner-indications-limitations"
+    },
+    {
+      "id": "q3",
+      "q": "교환 주기를 7–10일로 줄일 때 14일보다 불리한 이동은?",
+      "opts": [
+        "모든 전치 이동",
+        "후방 압하·원심경사·협측 토크",
+        "없음 — 모든 이동이 같다",
+        "통증이 더 심해진다"
+      ],
+      "ans": 1,
+      "rat": "Monisha 2024 SR(6편, n=449, GRADE 매우 낮음): 전치부는 차이 없지만 후방 압하·원심경사·협측 토크는 14일이 더 정확했다. 단순 이동은 단축, 복잡 이동은 14일로 나눈다.",
+      "cite": "overviews/clear-aligner-indications-limitations"
+    }
+  ]
+}
