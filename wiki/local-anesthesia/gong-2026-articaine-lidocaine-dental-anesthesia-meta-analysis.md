@@ -25,13 +25,6 @@ tags:
   - anesthesia-duration
   - anesthesia-success
   - dental-anesthesia
-relations:
-  - type: companion-to
-    target: local-anesthesia/li-2025-anesthesia-protocols-symptomatic-irreversible-pulpitis-meta-analysis
-  - type: companion-to
-    target: local-anesthesia/panya-2025-lidocaine-mepivacaine-ianb-comparison-rct
-  - type: companion-to
-    target: local-anesthesia/moore-2008-lidocaine-epinephrine-pk-phentolamine-reversal
 ---
 
 ## Three-line Summary
