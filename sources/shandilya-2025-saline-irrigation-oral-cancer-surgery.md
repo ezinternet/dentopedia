@@ -19,19 +19,19 @@ text_filename: shandilya-2025-saline-irrigation-oral-cancer-surgery.txt
 
 ## Three-line Summary
 
-Prospective cohort (n=132) of oral cavity SCC surgery demonstrating that normal saline irrigation significantly reduced wound contamination by exfoliated epithelial cells from 55% to 7.6% (p<0.001).
+Prospective consecutive cohort (n=104 analyzed; 132 enrolled) of treatment-naïve oral cavity squamous cell carcinoma patients undergoing resection and neck dissection at a single Indian oncology center.
 
-(incomplete)
+Normal saline irrigation (500–1,500 mL) reduced wound contamination (exfoliated epithelial/abnormal cells) from 55% pre-wash to 7.6% post-wash — a 47.4-percentage-point reduction (chi²=29.8, p<0.001) via purely mechanical action.
 
-(incomplete)
+Perineural invasion was the only clinico-pathological predictor of higher lavage positivity (p=0.037); T-stage, N-stage, and all other variables were non-significant. PNI was present in only 5 patients, and with no cytotoxic comparator the study cannot show that saline alone is sufficient.
 
 ## 세줄요약
 
-구강 편평세포암 (Squamous Cell Carcinoma, SCC) 수술 132명 전향적 코호트 — 생리식염수 (Normal Saline) 세정으로 박리 상피세포 오염률을 55%에서 7.6%로 유의하게 감소 (p<0.001).
+전향적 연속 코호트(132명 등록, 104명 분석): 인도 단일 종양 센터에서 구강 편평세포암(Squamous Cell Carcinoma, SCC) 절제 + 경부절제 후 생리식염수(Normal Saline) 세정 효과 세포학적 평가.
 
-(incomplete)
+세정 전 55% vs 세정 후 7.6% 오염률 — 47.4%p 감소 (p<0.001); 단 세정 전(세포블록)과 후(도말)의 검사법이 다르고, 세정 후 양성 8건은 모두 세포 잔해.
 
-(incomplete)
+신경주위침윤(Perineural Invasion, PNI)만이 세정액 양성 예측인자(p=0.037); T/N 병기·조직학적 등급 등 기타 변수는 모두 비유의 — 단 PNI는 5명뿐이고 화학적 세정제 비교군이 없어 생리식염수만으로 충분하다고 결론낼 수 없음.
 
 ## 1. Document Information
 
