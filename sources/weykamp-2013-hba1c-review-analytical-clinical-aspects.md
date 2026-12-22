@@ -15,7 +15,7 @@ Single-author narrative review (Ann Lab Med 2013) covering five HbA1c measuremen
 
 chromatography, capillary electrophoresis, affinity chromatography, immunoassay, enzymatic), IFCC/NGSP standardization, common interferences (Hb variants S/C/D/E,
 
-HbF, carbamylated/acetylated Hb), and clinical applications including diagnosis (≥6.5%), monitoring, pregnancy, and POC testing.
+HbF, carbamylated/acetylated Hb), and clinical applications including diagnosis (>6.4%), monitoring, pregnancy, and POC testing.
 
 ## 세줄요약
 
@@ -23,7 +23,7 @@ Single-author narrative review (Ann Lab Med 2013) covering five HbA1c measuremen
 
 chromatography, capillary electrophoresis, affinity chromatography, immunoassay, enzymatic), IFCC/NGSP standardization, common interferences (Hb variants S/C/D/E,
 
-HbF, carbamylated/acetylated Hb), and 임상적 (Clinical) applications including diagnosis (≥6.5%), monitoring, pregnancy, and POC testing.
+HbF, carbamylated/acetylated Hb), and 임상적 (Clinical) applications including diagnosis (>6.4%), monitoring, pregnancy, and POC testing.
 
 ## 1. Document Information
 - **Title**: HbA1c: A Review of Analytical and Clinical Aspects
@@ -38,7 +38,7 @@ HbF, carbamylated/acetylated Hb), and 임상적 (Clinical) applications includin
 - Comprehensive classification of HbA1c analytical methods into **two principles**: separation methods (IEC, CE, AC) vs chemical reaction methods (IA, enzymatic), each with strengths/weaknesses table.
 - Detailed treatment of **standardization architecture**: IFCC Reference Measurement Procedure (RMP) + NGSP harmonization, including the dual-reporting controversy (% vs mmol/mol).
 - Practical framework for **quality management** in clinical labs: accreditation, internal QC design, External Quality Assessment (EQA) / Proficiency Testing (PT), pre/post-analytical controls.
-- Summary of **clinical interpretation**: A1C as risk predictor for retinopathy/nephropathy/neuropathy; diagnostic cutoffs (≥6.5%); applications in pregnancy and POC settings.
+- Summary of **clinical interpretation**: A1C as risk predictor for retinopathy/nephropathy/neuropathy; diagnostic cutoffs (>6.4%); applications in pregnancy and POC settings.
 - Discussion of **POC HbA1c** strengths (convenience, no lab visit) vs weaknesses (variable quality, non-lab staff handling) — relevant to dental chairside testing.
 
 ## 3. Methodology and Architecture
@@ -54,16 +54,16 @@ HbF, carbamylated/acetylated Hb), and 임상적 (Clinical) applications includin
 
 ## 4. Key Results and Benchmarks
 - **HbA1c reference range**: 4–6% (20–42 mmol/mol).
-- **Diagnostic cutoff**: ≥6.5% (≥48 mmol/mol) for diabetes; 5.7–6.4% prediabetes.
+- **Diagnostic cutoff**: >6.4% (>46 mmol/mol) for diabetes; 5.8–6.4% (40–46 mmol/mol) increasing risk.
 - **Hb variant prevalence (99% of all variants fall into 4 categories)**:
   - **S**: high in Black Africans/Americans, Mediterranean, Indian populations.
   - **C**: Black Africans/Americans.
   - **E**: Southeast Asian.
   - **D**: globally distributed.
 - **β-thalassemia**: β-chain production inhibited → HbF, HbA2 elevated → method-specific interference.
-- **HbF interference**: γ-chain has terminal glycine (not valine) → glycated only at lysines; with IA, HbA1c decreases by ~1%; with AC, glycation rate ~1/3 of HbA.
+- **HbF interference**: γ-chain has terminal glycine (not valine) → glycated only at lysines; for every 1% HbF, HbA1c falls by 1% with IA and 0.7% with AC; HbF glycation rate is about 1/3 of HbA.
 - **Hb derivatives (HbCarb, pre-HbA1c Schiff base)**: post-translational modifications creating measurement artifacts.
-- **Analytical performance goals**: total CV <2% (NGSP optimum); bias from RMP <2%.
+- **Analytical performance goals**: intralaboratory CV <3% (<2% NGSP); interlaboratory CV <5% (<3.5% NGSP).
 
 ## 5. Limitations and Future Work
 - Single-author narrative review without systematic search methodology — selection bias possible.
