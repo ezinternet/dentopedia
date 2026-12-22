@@ -150,7 +150,7 @@ Expert consensus from closed meeting of 14 experienced GBR clinicians (Bologna, 
 - [[wiki/overviews/bone-regeneration-protocol-ladder]] — ARP/GBR decision ladder by socket defect type
 - [[wiki/bone-regeneration/buser-2023-gbr-implant-35years-basic-principle-review]] — definitive 35-year GBR review by pioneers
 - [[wiki/bone-regeneration/sasaki-2021-barrier-membranes-tissue-regeneration-review]] — component-based membrane taxonomy, GTR 4–6w vs GBR 16–24w
-- [[wiki/bone-regeneration/mizraji-2023-barrier-membranes-gbr-overview]] — independent Tier-1 reconfirmation + exposure-risk hierarchy
+- [[wiki/bone-regeneration/mizraji-2023-barrier-membranes-gbr-overview]] — narrative review of GBR membranes (abstract only, no figures)
 
 ## Glossary
 
