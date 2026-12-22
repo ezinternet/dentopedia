@@ -1378,5 +1378,50 @@
     "box": 1,
     "due": "2026-12-06",
     "last": null
+  },
+  "calcified-canal-negotiation-stepwise-overview::q1": {
+    "box": 1,
+    "due": "2026-12-23",
+    "last": null
+  },
+  "calcified-canal-negotiation-stepwise-overview::q2": {
+    "box": 1,
+    "due": "2026-12-23",
+    "last": null
+  },
+  "calcified-canal-negotiation-stepwise-overview::q3": {
+    "box": 1,
+    "due": "2026-12-23",
+    "last": null
+  },
+  "dentin-pulp-complex-dentinogenesis-aging-overview::q1": {
+    "box": 1,
+    "due": "2026-12-23",
+    "last": null
+  },
+  "dentin-pulp-complex-dentinogenesis-aging-overview::q2": {
+    "box": 1,
+    "due": "2026-12-23",
+    "last": null
+  },
+  "dentin-pulp-complex-dentinogenesis-aging-overview::q3": {
+    "box": 1,
+    "due": "2026-12-23",
+    "last": null
+  },
+  "pulp-stones-clinical-overview::q1": {
+    "box": 1,
+    "due": "2026-12-23",
+    "last": null
+  },
+  "pulp-stones-clinical-overview::q2": {
+    "box": 1,
+    "due": "2026-12-23",
+    "last": null
+  },
+  "pulp-stones-clinical-overview::q3": {
+    "box": 1,
+    "due": "2026-12-23",
+    "last": null
   }
 }
