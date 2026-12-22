@@ -84,6 +84,8 @@ source_papers:
   - wiki/sinus-lift/transcrestal/volpe-2022-osteotome-blood-clot-collagen-sponge-atrophied-maxilla.md
   - wiki/sinus-lift/transcrestal/zhao-2018-transalveolar-osteotome-sinus-floor-rct-protocol.md
   - wiki/sinus-lift/transcrestal/ozbay-2024-enamel-matrix-derivative-transcrestal-sinus-rct.md
+  - wiki/sinus-lift/lateral/urechescu-2026-psaa-localization-lateral-window-sinus.md
+  - wiki/implants/survival/bonsmann-2025-risk-factors-early-implant-failure-sinus-nested.md
 evidence_level: synthesis
 source: synthesis
 ---
@@ -415,6 +417,13 @@ Molnar 2022는 골개(bone lid) 계열을 콜라겐 막과 무작위로 직접 �
 - [[sinus-lift/transcrestal/felix-2022-subantral-sinus-augmentation-hydraulic-lift-system]] — Hydraulic lift + phosphosilicate
 - [[sinus-lift/transcrestal/mudalal-2019-endoscopic-sinus-lifting-immediate-implant]] — Endoscopic + PRF case
 - [[sinus-lift/transcrestal/mccrea-2012-trans-socket-sinus-floor-elevation]] — Trans-socket TSFE case series
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[sinus-lift/lateral/urechescu-2026-psaa-localization-lateral-window-sinus]] [retrospective] — CBCT study of 1152 sinuses: the posterior superior alveolar artery was visible in 68.1%, and windows taller than 11 mm more often met an intraosseous vessel (p=0.004). Window height belongs in the lateral-approach plan.
+- [[implants/survival/bonsmann-2025-risk-factors-early-implant-failure-sinus-nested]] [retrospective] — nested case-control study in 8 German centres (129 early failures, 273 controls) restricted to augmented sinuses; it supplies adjusted risk estimates for failure within 12 months in this setting. See the linked page for the individual factors.
 
 ## Related Overviews
 
