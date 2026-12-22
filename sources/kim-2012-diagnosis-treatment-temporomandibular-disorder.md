@@ -80,7 +80,7 @@ Narrative clinical review structured as:
 - Zhang 2020 RCT-SR — occlusal splint vs no treatment / vs placebo splint.
 - Singh 2024 Cochrane SR — occlusal interventions: low evidence overall, strong against irreversible work.
 - IJOMS 2023 SR+MA — arthrocentesis MMO improvement +1.12 mm.
-- Zhang 2024 SR — arthrocentesis + HA most evidence; PRP emerging.
+- Zhang 2024 NMA — arthrocentesis adjuncts ranked by follow-up: HA+PRP (1 month), i-PRF (3 months), BMAC (≥6 months).
 - Zhu 2020 SR+MA — BTX-A in myofascial TMD.
 - BMJ 2023 chronic TMD pain guideline — conservative first; conditional recommendation for BTX in refractory myofascial pain.
 
