@@ -1,102 +1,122 @@
-Introduction
+Title: Comparative Evaluation of Maintenance of Periodontal Ligament Cell Viability of Energy Drink and Fruit Juice with Dextrose Normal Saline, ORS, and Hanks Balanced Salt Solution for Transportation of an Avulsed Tooth – An In vitro Study
+ID[pmid]: 40448448
+ID[pmc]: PMC12588408
+ID[doi]: 10.4103/aam.aam_138_24
+License: licenses/by-nc-sa/
+Source: PubMed Central full text (JATS body, tables kept; references omitted)
 
-Traumatic dental problems in children and teenagers frequently involve injuries to teeth and their supporting structures. Avulsion is the most severe type of traumatic dental injury — complete displacement of a tooth from its socket. Avulsion is complicated by impaired neurovascular supply, loss of pulp vitality, and tearing of the periodontal ligament (PDL), leaving viable PDL cells on the root surface.
+## ABSTRACT
 
-Immediate reimplantation within the socket is the ideal course of action. However, instantaneous reimplantation is seldom achieved due to: patient consciousness, lack of first aid familiarity, consent issues, and fear.
+## Background and Objective:
+The viability of the periodontal ligament (PDL) cells on the root surface of the avulsed tooth determines the prognosis of the replanted tooth, which in turn is determined by a suitable transport medium in which the tooth was stored. The aim of the present study was to evaluate the effectiveness of energy drink and fruit juice as a storage medium for an avulsed tooth in maintaining the PDL cell viability with dextrose normal saline (DNS), oral rehydration salt (ORS), and hanks balanced salt solution (HBSS).
 
-Ideal management: immediate reimplantation within 5 min, which improves PDL repair and significantly reduces root resorption and ankylosis. Success of reimplantation depends largely on the presence of viable PDL fibroblasts on the root surface and an appropriate storage medium.
+## Materials and Methods:
+A total of 62 freshly extracted human teeth were divided into five experimental groups and two control groups. The positive and negative controls corresponded to 0-min and 8-h dry time, respectively. The experimental teeth were stored dry for 30 min and then immersed in one of five experimental media (HBSS, ORS, DNS, ENERGY DRINK, and FRUIT JUICE) for 45 min. The teeth were then treated with collagenase type III and trypsin for 10 min. The number of viable PDL cells was counted with a hemocytometer and analyzed.
 
-Ideal properties of storage medium:
-- Good shelf life
-- Preserve PDL cellularity for new cell generation
-- Minimize osteoclast adhesion to PDL fibers
-- Osmolarity and pH close to physiological conditions
-- No antigen-antibody reaction
-- Readily available at site of accident
-- Reduce inflammatory reactions and root resorption
-- Antioxidant properties
-- Remove toxic products
-- Restore depleted PDL cells
+## Results:
+Statistical analysis showed that HBSS, ORS, and DNS had no statistically significant differences among them in maintaining the viability of the PDL cells but were significantly better than FRUIT JUICE. No statistically significant difference was found between ORS, DNS, and ENERGY DRINK in the number of viable PDL cells.
 
-Objective: Assess the ability of Normal Saline, Dextrose Normal Saline (DNS), ORS, HBSS, energy drink (Monster), and fruit juice (Frooti) to maintain PDL cell viability for storage of avulsed teeth.
+## Conclusion:
+HBSS, ORS, and DNS showed similar results within the parameters of the study, concluded that among the agents used ORS and DNS can be used as alternative storage media for avulsed teeth. FRUIT JUICE, ENERGY DRINK, and ORS could serve as short-term storage media if the other solutions are not readily available.
 
-Materials and Methods
+## Clinical Significance:
+The basic idea behind this study is to search for an appropriate storage medium with favorable pH and osmolarity and ease of availability.
 
-Sample size: Calculated using G*Power software; 80% power, 5% significance, large effect size (Cohen 0.4).
+## INTRODUCTION
+Traumatic dental problems in children and teenagers around the world frequently involve injuries to the teeth and their supporting structures. Avulsion is the most severe type of traumatic dental injury. Complete displacement of a tooth from its socket is referred to as avulsion or exarticulation.[1] An avulsion is complicated by a substantially impaired neurovascular supply and the loss of vitality of the pulp also the periodontal ligament’s (PDL) causes tearing, which leaves viable PDL cells on the majority of the root surface.[2] When dental exarticulation occurs, there and then, the replacement of the tooth in the empty alveolar socket is the ideal course of action for the survival of PDL cells.[3] However, instantaneous reimplantation is seldom achieved, due to multiple associated factors such as consciousness of the patient, no familiarity with first aid regarding tooth avulsion, consent of patient and family members, and fear issues along with apprehension in people around the scene of the accident.[4]
+As mentioned, the ideal management of dental avulsion consists of immediate reimplantation within the socket in a time interval of 5 min,[5] which improves the repair of the periodontal ligament (LPD) and significantly reduces root resorption and ankylosis.[5] The success of reimplantation of a dental organ depends largely on the presence of viable cells (fibroblasts) on the surface of the root, and an appropriate storage medium.
+Hence, when a patient is subjected to any trauma with avulsion, the use of transport media to carry the avulsed tooth is very crucial, that means the transport media should have the properties to maintain the viability of pdl cells.
 
-62 freshly extracted human premolar teeth, closed apices, normal periodontal health, extracted atraumatically. Patients below 30 years. Exclusions: traumatically extracted teeth, periodontal disease, caries, developmental anomaly, damaged in handling. PDL cells from coronal 3 mm scraped with sharp curette to remove potentially damaged cells.
+## Ideal properties of storage medium
+Good shelf lifeThe cellularity of the remaining PDL should be preserved so that new cells can be generatedAdherence of osteoclasts to the PDL fibers should be minimizedShould have osmolarity and pH closer to physiological condition to maintain the viability of PDL cellsIt should not produce any antigen-antibody reactionIt should be readily available at the site of accident so that the tooth can be immediately placed into itShould be capable of reducing inflammatory reactions and root resorptionAntioxidant property to protect the damage of the cells from oxidative radicalsCapable of removing toxic productsHelps in restoring depleted PDL cells.[1]
+However, there is lack of study conducted on an ideal storage media that can be readily available.
+This article will assess the ability of Normal tap water, normal saline, hanks balanced salt solution (HBSS) solution, oral rehydration salt (ORS), Frooti and monster drink to be used as a storage media to carry the avulsed tooth, so that the viability of the pdl cells is maintained.
 
-Storage media preparation: HBSS, DNS (5%), ORS — commercially procured, freshly prepared per manufacturer instructions. Experimental media: Monster energy drink and Frooti fruit juice — commercially procured.
+## MATERIALS AND METHODS
+Sample size was calculated using the G*power software (Heinrich-Heine-University Düsseldorf, Westphalia, Germany). The sample size was calculated to achieve 80% power of the study at a 5% level of significance assuming a large effect size (0.4, according to Cohen).
+Total of 62 freshly extracted human premolar teeth with closed apices, having normal periodontal health, which were extracted atraumatically, was chosen for this study. Patients selected were below 30 years of age. Traumatically extracted teeth, teeth with periodontal issues or caries or any developmental anomaly, or those damaged while handling after extraction were excluded from the study. Following extractions, the premolars were held from the coronal region with the help of forceps. The PDL cells that might have been damaged were scraped off from the coronal 3 mm of the PDL with a sharp curette.
 
-Groups:
-- Group I (n=10): HBSS (Hanks Balanced Salt Solution)
-- Group II (n=10): DNS (Dextrose Normal Saline — 5% dextrose + 0.9% NaCl)
-- Group III (n=10): ORS (Oral Rehydration Salt)
-- Group IV (n=10): Energy drink (Monster)
-- Group V (n=10): Fruit juice (Frooti)
-- Group VI positive control (n=6): Assayed immediately, no dry time, no storage medium
-- Group VII negative control (n=6): 8 h dry time, no storage medium
+## Preparation of storage media
+HBSS, dextrose normal saline (DNS), and ORS were procured commercially and was freshly prepared according to manufacturer instructions. Experimental storage media energy drink (viz., monster drink) and fruit juice (viz., frooti) were procured commercially.
 
-Protocol: All experimental groups had 30 min dry time (to simulate delay), then 45 min in storage medium.
+## Method of storage of teeth
+After tooth preparation, random assignment of samples was done to one of the five experimental storage media ranging from groups I to V, i.e. HBSS DNS, ORS, Energy drink, and fruit juice with 10 samples in each group. After a dry time of 30 min in all the experimental groups, including the time for curetting, the teeth were subsequently placed in one of the five storage media for 45 min.
+Two control groups were made with six teeth each. Teeth in the positive control (group VI) were assayed immediately for cell vitality without any dry time or being stored in any storage media. Teeth in the negative control (group VII) were kept extraorally with a dry time of 8 h following no storage media time and later assayed for cell vitality.
 
-PDL cell isolation: Each tooth washed in PBS, then placed in sterile 15 mL Falcon tube with 1 mL enzyme solution (collagenase type III + trypsin) for 10 min. Fetal bovine serum added to stop enzymatic reaction. Centrifugation at 90 rpm x 4 min.
+## Isolation of PDL cells
+Each tooth sample, after extraoral and storage media time, was delicately washed in phosphate buffer saline (PBS) to get rid of blood and debris clinging to the radicular part of the teeth. Each PBS-rinsed tooth sample was kept in a sterile 15 mL Falcon tube for 10 min. The tubes contained 1 mL of enzyme solution (collagenase type III and trypsin) to enzymatically isolate PDL cells. For the last 2–3 min of immersion, the solution was shaken with the help of a micropipette to detach the cells. After 10 min of enzyme treatment, the teeth were removed from the solution. In a separate microtube, 1 mL of enzyme solution was taken into which 10 μL of fetal bovine serum was mixed. Centrifugation of the microtube was done at 90 rpm for 4 min.
 
-Cell viability assay: Trypan blue dye exclusion (0.4% w/v, 1:1 ratio). Viable cells = membrane intact (exclude dye). Neubauer's hemocytometer at 10x magnification.
+## Cell viability assay
+The loss of membrane integrity was assessed using trypan blue (0.4% (w/v) in a 1:1 ratio (100 μL of solution with 100 μL of dye), also called the dye exclusion test. Enumeration of viable and nonviable cells was carried out using Neubauer’s counting chamber, which was viewed on a light microscope at ×10 magnification.
 
-Statistical analysis: One-way ANOVA, Tukey's HSD multiple comparison test. p<0.05 significant.
+## Statistical analysis
+The data were entered into the Excel sheet and analyzed using SPSS (Statistical Package for Social Sciences) 21.0 version, IBM, Chicago. Statistical analysis was carried out using one-way analysis of variance (ANOVA) and multiple comparisons were made using the post hoc Scheffe test. P <0.05 was considered statistically significant.
 
-Results
+## RESULTS
+The cells which maintained the integrity of the cell membrane were considered viable. The mean of viable cells obtained in various groups is presented in Table 1. Among the storage media, the maximum number of mean viable PDL cells was shown by teeth stored in HBSS, followed by ORS, DNS, energy drink, and fruit juice, respectively.
 
-Mean viable PDL cells (±SD):
+[TABLE] Table 1 Summary statistics of the mean number of viable cells
+Group | Number of sample | Mean | SD
+HBSS | 10 | 341.80000 | 19.896877
+ORS | 10 | 320.00000 | 23.400244
+DNS | 10 | 316.20000 | 22.722550
+Energy drink | 10 | 298.06667 | 15.021255
+Fruit juice | 10 | 287.46667 | 19.141827
+Positive control | 6 | 521.80000 | 22.554379
+Negative control | 6 | 1.00000 | 1.732051
+[TABLE NOTE] SD=Standard deviation, DNS=Dextrose normal saline, ORS=Oral rehydration salt, HBSS=Hanks balanced salt solution
+Table 1 and Figure 1 compare the mean vital cells in each group. The outcomes of the ANOVA showed differences among the groups, which were statistically significant (P ≤ 0.05) and summarized in Table 2.
+[FIGURE] Figure 1Mean no of viable cells
 
-| Group | Mean viable cells | SD |
-|---|---|---|
-| Positive control (0 min dry) | 521.8 | 22.6 |
-| HBSS | 341.8 | 19.9 |
-| ORS | 320.0 | 23.4 |
-| DNS (Dextrose Normal Saline) | 316.2 | 22.7 |
-| Energy drink (Monster) | 298.1 | 15.0 |
-| Fruit juice (Frooti) | 287.5 | 19.1 |
-| Negative control (8h dry) | 1.0 | 1.7 |
+[TABLE] Table 2 Comparison of seven groups with respect to the number of viable cells by one-way analysis of variance test
+ | Sum of squares | Degree of freedom | Mean square | F-ratio | P
+Between groups | 727,756.510 | 6 | 121,292.752 | 307.447 | <0.0001 highly significant
+Within groups | 30,772.267 | 78 | 394.516 |  | 
+Total | 758,528.77684 | 84 |  |  | 
+[TABLE NOTE] *Significant (P≤0.05)
+Table 3 represents three points:
 
-ANOVA: F = 307.447, p < 0.0001 (highly significant).
+[TABLE] Table 3 Pair-wise comparison of groups with respect to the mean number of viable cells by Tukey’s honestly significant difference multiple post hoc test
+Comparison | Mean value | P | Significance
+Positive versus group FJ | 234.333 | <0.001** | Highly significant
+Positive versus group ED | 223.733 | <0.001** | Highly significant
+Positive versus group ORS | 201.800 | <0.001** | Highly significant
+Positive versus group DNS | 205.600 | <0.001** | Highly significant
+Positive versus group HBSS | 180.000 | <0.001** | Highly significant
+Negative versus group FJ | −286.466 | <0.001** | Highly significant
+Negative versus group ED | −297.066 | <0.001** | Highly significant
+Negative versus group ORS | −319.000 | <0.001** | Highly significant
+Negative versus group DNS | −315.200 | <0.001** | Highly significant
+Negative versus group HBSS | −340.800 | <0.001** | Highly significant
+Group FJ versus group ED | −10.600 | 0.904 | Not significant
+Group FJ versus group ORS | −32.533 | 0.005 | Significant
+Group FJ versus group DNS | −28.733 | 0.023 | Significant
+Group FJ versus group HBSS | −54.333 | <0.001** | Highly significant
+Group ED versus group ORS | −21.933 | 0.181 | Not significant
+Group ED versus group DNS | −18.133 | 0.405 | Not significant
+Group ED versus group HBSS | −43.733 | <0.001** | Highly significant
+Group ORS versus group DNS | 3.800 | 1.000 | Not significant
+Group ORS versus group HBSS | −21.800 | 0.187 | Not significant
+Group DNS versus group HBSS | −25.600 | 0.065 | Not significant
+[TABLE NOTE] **Highly significant P<0.01. DNS=Dextrose normal saline, ORS=Oral rehydration salt, HBSS=Hanks balanced salt solution, ED=Energy Drink, FJ=Fruit Juice
+Statistically significant difference between positive and negative control group with that of experimental groups (P ≤ 0.05)Statistically significant difference between HBSS and ED, HBSS and FJ, DNS and FJ, and ORS and FJ (P ≤ 0.05)No statistically significant difference between FJ and ED, ED and ORS, ED and DNS, ORS and DNS, ORS and HBSS, and DNS and HBSS.
 
-Tukey's HSD pairwise comparisons:
-- HBSS vs ORS: NS (p = 0.187)
-- HBSS vs DNS: NS (p = 0.065)
-- ORS vs DNS: NS (p = 1.000)
-- HBSS vs Energy drink: p < 0.001 (highly significant)
-- HBSS vs Fruit juice: p < 0.001 (highly significant)
-- DNS vs Fruit juice: p = 0.023 (significant)
-- ORS vs Fruit juice: p = 0.005 (significant)
-- DNS vs Energy drink: NS (p = 0.405)
-- ORS vs Energy drink: NS (p = 0.181)
-- Energy drink vs Fruit juice: NS (p = 0.904)
+## DISCUSSION
+Clinical studies suggest that tooth fractures occurring due to trauma in kids and teens are a widespread issue, and numerous researches have revealed an increase in the occurrence of these injuries. The ability of each cell in the affected tissues, including the pulp and PDL cells, to recover will determine the regrowth trend of an avulsed teeth after reimplantation.[6] The principal cause for reimplantation failure in traumatically avulsed teeth is the absence of viable PDL cells. The direct correlation between the survival of a reimplanted tooth and the number of viable PDL cells was first addressed by Hammer[5] in 1955. A study conducted by Andreasen and Hjorting-Hansen[78] mentions immediate replantation as a treatment modality for avulsed teeth. However, if the same is not possible, teeth must be stored in a suitable storage media having the ability to maintain the viability of periodontal cells till the time definitive treatment is rendered.[910]
+Recent evidence suggest that successful replantation is dependent upon many factors. The two most crucial factors affecting the prognosis of an avulsed tooth are extra-oral dry time and the storage medium, in which tooth is placed or transported before reimplantation. Practically, it is not always possible to replant the tooth immediately, so the need for storage media arises. The delay in replantation can vary from few minutes to hours, so a storage media that can maintain the PDL cell viability for a long duration is needed.[6]
+For avulsed tooth storage, the American Association of Endodontists recommends Hank’s Balanced Salt Solution as the standard storage solution.[11] However, in an effort to find alternate media, several solutions such as milk and egg white have been tested.[12] These media, apart from maintaining the cell viability, should also be easily available, inexpensive, and simple to use. Therefore in the present study the ability of DNS, ORS, energy drink, and fruit juice to preserve the viability of periodontal cells was evaluated since they are readily available anywhere.[13]
+Souza et al.[14] reported that milk and HBSS are more effective in maintaining cell viability and proliferation capacity than any other storage media. HBSS has long been used for cell maintenance and tissue preservation because of its ideal pH and osmolality that help preserve cell vitality; therefore, it has been widely employed as a positive control in studies related to dental avulsion.[1112] Hiltz and Trope[15] In their study demonstrated that HBSS is effective for 24 h with 71.3% of vital cells still present. At 48 h 38% of vital cells were present and at 120 h no cell survived.
+DNS is a parenteral solution available in various concentrations. In the present study, 5% DNS, which is commonly available in all pharmacies/medical stores, as ready to use a solution containing 5% of dextrose and 0.9% sodium chloride, was used thus providing a source of water, carbohydrate, and electrolytes.
+Oral rehydration solution (ORS), a combination of glucose and vital salts used for treating dehydration, has been observed to provide physiological pH and osmolality, which makes it suitable for cellular growth. Ease of availability and being inexpensive are other beneficial properties.[16] In contrast to the present study, Mahesh et al.[4] compared electrol solution, RL, coconut water, and ORS liquid and concluded that RL showed maximum PDL cell viability while ORS showed minimum PDL cell viability. Subramaniam et al.[17] reported that oral rehydration solution-liquid is as effective as HBSS in maintaining the PDL cell viability which supports the present study. Rajendran et al.,[18] in their study summarized that the ability of an oral rehydrating solution, to retain PDL cell vitality was similar to HBSS, which is in total agreement to the present study. In the present study, ORS was found to be similar to HBSS in its efficacy as a storage medium. Furthermore, the results of ORS and DNS were comparable when the mean numbers of viable cells were studied.
+Monster energy drink is a functional beverage with a unique combination of ingredients. It has been specially developed for times of increased mental and physical exertion. Monster Energy drinks contain ingredients such as Carbonated water, Sugar, Glucose, Citric acid, Taurine, Sodium citrate, Panax ginseng root extract, L-carnitine L-tartrate, and Caffeine. The presence of electrolytes was thought to be the cause of maintaining periodontal ligament cell viability.
+Fruit juice (Frooti),[19] a potential source of vitamin C is known for its antibacterial potential, antioxidant activities. It has been proven that physiologic osmolality, pH, and appropriate temperature are required to allow optimal cell growth and survival Septembre-Malaterre et al.[20] characterized the ability of polyphenol-rich fruit extract of passion fruit to protect cells against free radical damage and high concentration of Vitamin C. In contrast to the present study, Buttke and Trope[21] suggested that the storage of avulsed teeth in a medium containing one or more antioxidant components may improve the prognosis of replantation.
+In a study done by Babaji et al.,[22] extracted teeth were immediately immersed in the storage medium, producing greater viability of the periodontal ligament cells and therefore a greater count of them which agrees to the present study, where the positive control had no dry time resulting in the highest number of mean viable cells. Negative control of the present study is as it is left to dry for 8 h, displayed the least number of viable cells which shows a similar result as in a study done by Kokkali et al.[23] and Abraham et al.[24] This is because of the complete loss of PDL cell viability due to dehydration. The difference between the experimental group with the positive and negative control group was statistically significant.
+The experiment was conducted using extracted premolars and not in a clinical setting involving actual avulsed teeth. The results may not accurately reflect the conditions and outcomes of tooth avulsion in real-life situations.[25] However, using additional evaluation methods, such as gene expression analysis or histological examination, a more comprehensive assessment of cell viability would have been provided.
+In this study, comparison of the mean number of viable PDL cells was done amongst the studied storage media ORS showed better results, followed by DNS, energy drink and fruit juice. The favorable results of ORS can be attributed to its physiological properties, including pH and osmolality compatible with that of the PDL cells.
 
-Discussion
+## CONCLUSION
+The search for an appropriate storage media is still desirable, having all the required characteristics, that is, the one capable of conserving the viability of the PDL along with physiological pH and osmolality. Other important characteristics include antioxidant properties, no or minimal microbial contamination, ease of accessibility at accident sites, homes, schools, hospitals, dental offices and most importantly of low cost. Based on our results, it could be stated that:
+As ORS, DNS, and energy drink within the parameters of the study revealed comparable results, it can be concluded that they can be used as a suitable alternative storage media for avulsed teethFruit juice showed poor results amongst the studied experimental media, probably because of its low pH and hypertonic osmolalityEnergy drink can be considered as a short-term storage medium in case other media are not readily available.
 
-HBSS has long been used for cell maintenance and tissue preservation due to ideal pH and osmolality; widely used as positive control. Hiltz and Trope: HBSS effective for 24h (71.3% viable), 48h (38%), 120h (0%).
-
-DNS (5%): parenteral solution providing water, carbohydrate, and electrolytes. 5% DNS = 5% dextrose + 0.9% NaCl.
-
-ORS: combination of glucose and vital salts, physiological pH and osmolality, suitable for cellular growth; inexpensive and easily available. Prior studies: Subramaniam — ORS as effective as HBSS; Rajendran — ORS ability to retain PDL cell vitality similar to HBSS (consistent with present study). One conflicting study (Mahesh): ORS showed minimum viability compared to RL, coconut water, electrol solution.
-
-Monster energy drink: carbonated water, sugar, glucose, citric acid, taurine, sodium citrate, panax ginseng, L-carnitine, caffeine. Electrolytes thought to help maintain PDL viability. Useful as short-term storage media.
-
-Fruit juice (Frooti): source of vitamin C, antibacterial potential, antioxidant. However, poor results due to low pH and hypertonic osmolality. Buttke and Trope: storage media with antioxidants may improve replantation prognosis, but the pH/osmolality problem outweighs this benefit.
-
-Limitations: Extracted premolars in laboratory setting, not actual avulsed teeth in clinical conditions. No gene expression analysis or histological examination for more comprehensive cell viability assessment.
-
-Conclusions
-
-1. ORS, DNS, and energy drink showed comparable results within the parameters of this study — can be used as alternative storage media.
-2. Fruit juice showed poorest results (low pH, hypertonic osmolality).
-3. Energy drink can serve as short-term storage if other media unavailable.
-4. HBSS remains the gold standard but DNS and ORS are practical, widely available alternatives.
-
-Clinical significance: Search for appropriate storage media with favorable pH, osmolarity, and ease of availability at accident sites, homes, schools, dental offices. DNS and ORS meet these criteria and showed viability comparable to HBSS.
-
-Source: Annals of African Medicine 2025;24(4):724-728 (published online 2025 May 30)
-DOI: 10.4103/aam.aam_138_24
-PMID: 40448448
-PMCID: PMC12588408
+## Conflicts of interest
+There are no conflicts of interest.
