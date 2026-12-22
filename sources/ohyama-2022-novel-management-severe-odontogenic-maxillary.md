@@ -19,19 +19,19 @@ This case documents the pathophysiology of natural-ostium reclosure/recurrence i
 
 ## Three-line Summary
 
-Single case report (n=1, 54-year-old man) of severe OMS from underfilled teeth #25/#26 spreading to the frontal sinus, treated by conservative maxillary sinus management (CMSM) — Caldwell–Luc access, mucosa preservation, a large inferior-meatus nasoantral window, plus apicoectomy and retrograde filling — with complete recovery at 2 years and preserved teeth and sinus function.
+Single case report (n=1, 54-year-old man) of severe odontogenic maxillary sinusitis (OMS) from underfilled teeth #25/#26 spreading to the frontal sinus, refractory to endodontic re-treatment and long-term antibiotics.
 
-(incomplete)
+Conservative maxillary sinus management (CMSM) — Caldwell–Luc access with mucosa preservation, large inferior-meatus nasoantral window, plus apicoectomy and retrograde filling — achieved complete sinus and functional recovery at 2 years with the window patent and teeth preserved.
 
-(incomplete)
+The pathophysiologic rationale for CMSM: OMS causative sites lie below the natural ostium and pus gravitates to the inferior meatus, so ostium-based drainage (ESS) is anatomically mismatched and prone to reclosure; mucosa preservation avoids postoperative maxillary cyst (POMC).
 
 ## 세줄요약
 
-증례보고 1례(54세 남성): 근관충전 불량 #25/#26 치아에서 전두동까지 파급된 중증 치성 상악동염(OMS)을 Caldwell–Luc 접근으로 점막을 보존하고 하비도에 큰 비강-상악동창(nasoantral window)을 만들며 치근단절제·역충전을 병행한 보존적 상악동관리(CMSM)로 치료해, 2년 후 완전 회복·원인치 보존·상악동 기능 회복을 얻음.
+증례보고 (n=1, 54세 남성): 근관충전 불량 #25/#26에서 전두동까지 파급된 중증 치성 상악동염 (Odontogenic Maxillary Sinusitis, OMS) — 재근관치료 및 장기 항생제 무효.
 
-(incomplete)
+보존적 상악동 관리 (Conservative Maxillary Sinus Management, CMSM) — Caldwell–Luc 접근에서 점막 보존, 하비도 대형 비강-상악동창 (Nasoantral Window) 형성, 치근단절제술 (Apicoectomy) + 역충전 (Retrograde Filling) 시행 → 2년 후 완전 회복, 창 개방 유지, 원인치 보존.
 
-(incomplete)
+OMS의 원인부위는 자연공 (Natural Ostium) 하방에 위치하므로 자연공 기반 내시경 부비동 수술 (ESS) 은 해부학적으로 부적합하고 재폐쇄 위험; 점막 보존으로 술후 상악동낭종 (Postoperative Maxillary Cyst, POMC) 방지.
 
 ## 1. Document Information
 
