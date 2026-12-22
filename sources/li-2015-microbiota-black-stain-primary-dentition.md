@@ -18,20 +18,18 @@ text_filename: li-2015-microbiota-black-stain-primary-dentition.txt
 Black stain (BS) is a clinical phenotype that appears caries-protective but whose microbial basis is poorly characterized. This 16S rRNA cross-sectional study in caries-free children directly characterizes the BS plaque and saliva microbiome, providing the molecular evidence base for [[caries/zyla-2015-black-stain-dental-caries-review]] (if present) or any overview on black stain's anti-caries mechanism. Actinomyces enrichment in BS+ plaque here serves as a candidate keystone taxon for future mechanistic work.
 
 ## Three-line Summary
+16S rRNA amplicon cross-sectional study (25 caries-free Chinese children: BS+ n=10, BS− n=15) characterizing the oral microbiome of black stain (BS) plaque and saliva in the primary dentition.
 
-16S rRNA cross-sectional study (n=25 caries-free children) found that black stain plaque harbors a distinct, heterogeneous microbiota enriched in Actinomyces and depleted in Campylobacter, with significantly lower salivary microbial diversity vs controls.
+BS+ plaque was enriched in Actinomyces, Haemophilus, Corynebacterium, and Treponema; salivary alpha diversity (Shannon/Simpson) was significantly lower in BS+ children; PCA showed BS+ plaque split into two heterogeneous subgroups.
 
-(incomplete)
-
-(incomplete)
+Actinomyces is the candidate keystone taxon in BS formation; microbiome heterogeneity within BS+ suggests mechanistic or host subtypes, consistent with BS's known caries-protective association.
 
 ## 세줄요약
+16S rRNA 횡단 연구(우식 없는 아동 25명: BS+ 10명, BS− 15명): 유치열 흑색 착색(Black Stain, BS) 치태와 타액의 구강 미생물군 특성화.
 
-우식이 없는 25명의 아동을 대상으로 한 16S rRNA 횡단 연구에서 흑색 착색(Black Stain, BS) 치태에는 Actinomyces가 증가하고 Campylobacter가 감소하는 특이 미생물 군집이 존재하며 타액 내 미생물 다양성이 대조군에 비해 유의하게 낮음을 확인하였다.
+BS+ 치태에 Actinomyces·Haemophilus·Corynebacterium·Treponema 증가; 타액 알파다양성(Shannon/Simpson) BS+에서 유의 감소; PCA에서 BS+ 치태가 두 이질적 아군으로 분리.
 
-(incomplete)
-
-(incomplete)
+Actinomyces가 BS 형성의 핵심 분류군 후보이며, BS+ 내 미생물 이질성은 기계적 또는 숙주 아형의 존재를 시사한다.
 
 ## 1. Document Information
 
@@ -53,8 +51,8 @@ Black stain (BS) is a clinical phenotype that appears caries-protective but whos
 
 ## 3. Methodology and Architecture
 
-- **Study design**: Cross-sectional; samples collected from children in Peking University School and Hospital of Stomatology
-- **Groups**: BS+ (n=10, black stain present on ≥3 primary teeth, caries-free); BS− controls (n=15, caries-free, no stain)
+- **Study design**: Cross-sectional; children aged 4–5 years recruited from one kindergarten in Beijing (study run by Peking University School and Hospital of Stomatology)
+- **Groups**: BS+ (n=10, at least six black-stained teeth, caries-free); BS− controls (n=15, caries-free, no stain)
 - **Sample types**: Supragingival plaque and saliva from each child
 - **Sequencing**: 16S rRNA V3–V4 hypervariable region amplicon sequencing (Illumina MiSeq)
 - **Analysis**: OTU clustering, taxonomic assignment, alpha diversity (Shannon, Simpson), beta diversity (PCA/PCoA), relative abundance comparisons
