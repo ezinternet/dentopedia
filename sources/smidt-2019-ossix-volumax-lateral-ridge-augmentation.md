@@ -107,6 +107,6 @@ The procedure was simpler than conventional GBR (no bone substitute required) an
 
 ## 6. Relations to Wiki
 
-- Ossix Volumax also mentioned in [[huang-2024-biomaterial-scaffolds-maxillofacial-bone-te]] (Table 1: volume increase study)
+- Ossix Volumax also mentioned in [[huang-2024-biomaterial-scaffolds-maxillofacial-bone-te]] (Table 1, ref. 58: 30-subject trial; volume rose with FDBA, negligible change with Ossix Volumax at 9 months)
 - Lateral augmentation context: [[benic-2014-horizontal-bone-augmentation-guided-regeneration]], [[esposito-2009-horizontal-vertical-bone-augmentation-cochrane]]
 - Collagen membrane comparison: [[darby-2024-resorbable-membrane-dbbm-gbr-dehiscence]]
