@@ -11,11 +11,6 @@ evidence_level: consensus
 source_collection: pubmed-abstract
 full_text: false
 tags: [supracrestal-tissue-attachment, biologic-width, 2017-world-workshop, classification, gingival-phenotype, restoration-margin, consensus]
-relations:
-  - type: related
-    target: alam-2024-supracrestal-tissue-attachment-biologic-width
-  - type: related
-    target: padilla-avallos-2026-supracrestal-tissue-attachment-biologic-width
 ---
 
 ## Three-line Summary
