@@ -17,16 +17,19 @@ text_filename: li-2026-syncope-in-dentistry-risk-factors.txt
 
 치과 chairside에서 가장 흔한 의료응급인 미주신경성 실신 (Vasovagal Syncope, VVS)을 위험인자·예방·P–CAB–D 처치·회복·기립성 저혈압 관리까지 치과 맥락으로 통합한 최신 서술적 고찰이 필요했다. 기존 [[wiki/drug/systemic-disease/malave-2022-vasovagal-reactions-during-interventional-pain]]가 통증 중재 시술 영역에 머문 것을 치과 시술(삼차신경-심장 반사, 국소마취 주입)로 확장하고, [[wiki/drug/systemic-disease/smereka-2019-preparedness-and-attitudes-towards-medical]]의 "VVS가 치과 응급 1위" 역학을 독립적으로 재확인한다.
 
+> [!warning] Mislabelled secondary figures (checked 2026-12-22)
+> Li's "~75% triggered by local anaesthesia" and "39% before the procedure" (its ref. 18, Tables 3-4) match the **all-emergency** distribution of [[drug/medical-emergencies/alsebaei-2024-medical-emergencies-teaching-dental-hospital-saudi]] (n=300; every one of nine procedure percentages is identical). Only 62.3% of those events were syncope, and 75% is "after local anaesthesia" (timing), not "caused by" it. Do not cite either figure as a syncope statistic. The source match is inferred from the identical tables.
+
 ## Three-line Summary
 
 Narrative review (5 databases, July 1997–October 2025) of vasovagal syncope in dental settings, synthesizing etiology, trigeminocardiac/psychogenic pathophysiology, risk factors, prevention, P–CAB–D management, and recovery criteria.
-Vasovagal syncope accounts for more than 60% of dental-office emergency incidents and over 50% of all syncope cases; local anesthetic administration triggers approximately 75% of episodes and 39% occur before the procedure begins, with male adolescents 2.69-fold more likely to faint after dental injection.
+Vasovagal syncope accounts for more than 60% of dental-office emergency incidents and over 50% of all syncope cases; the review states that local anesthetic triggers ~75% of episodes and 39% precede the procedure (mislabelled all-emergency figures, see the warning above), with male adolescents 2.69-fold more likely to faint after dental injection.
 Management is positioning-based (supine, legs level or slightly elevated; Trendelenburg 15–30° remains controversial) with atropine 0.5 mg IV up to 3 mg for symptomatic bradycardia and ephedrine 5 mg IV (max 50 mg) for hypotension with heart rate >60 beats/min; evidence is narrative, not systematic, and tables were not captured in the extracted text.
 
 ## 세줄요약
 
 서술적 고찰 (Narrative Review): 5개 데이터베이스(Google Scholar·EMBASE·PubMed·ScienceDirect·Cochrane)에서 1997년 7월–2025년 10월 문헌을 검색해 치과에서의 미주신경성 실신 (Vasovagal Syncope, VVS)의 병인·병태생리·위험인자·예방·처치를 통합.
-VVS는 치과 응급 발생의 60% 이상, 전체 실신의 50% 이상을 차지하며 국소마취제 투여가 약 75%의 삽화를 유발하고 39%는 시술 시작 전에 발생, 남자 청소년은 치과 주사 후 실신 위험이 2.69배.
+VVS는 치과 응급 발생의 60% 이상, 전체 실신의 50% 이상을 차지하며 국소마취 유발 75%·시술 전 39%라는 수치는 전체 응급의 분포를 실신으로 잘못 라벨한 것이며(위 경고 참조), 남자 청소년은 치과 주사 후 실신 위험이 2.69배.
 처치는 체위(앙와위, 다리를 머리와 같은 높이 또는 약간 높게; 제렌델렌부르크 체위 (Trendelenburg Position) 15–30°는 논란) 중심이며 증상성 서맥에 아트로핀 (Atropine) 0.5 mg IV 최대 3 mg, 심박수 >60/min 저혈압에 에페드린 (Ephedrine) 5 mg IV 최대 50 mg; 근거 수준은 서술적 고찰이고 표 1–7은 추출 텍스트에 포함되지 않았다.
 
 ## 1. Document Information
@@ -73,8 +76,8 @@ VVS는 치과 응급 발생의 60% 이상, 전체 실신의 50% 이상을 차지
 
 **Triggers and at-risk groups**
 
-- Local anesthetic administration: approximately 75% of reported syncope episodes.
-- 39% of episodes occur before the procedure starts (anticipatory anxiety).
+- Local anesthetic administration: printed as ~75% of syncope episodes; mislabelled, see the warning above.
+- Printed as 39% of episodes before the procedure (anticipatory anxiety); mislabelled, see the warning above.
 - Young adult males 16–35 years are over-represented; male adolescents are 2.69-fold more likely to experience syncope after dental injection than female adolescents.
 - Medications (especially NSAIDs and sedatives) increase susceptibility; medication-related causes account for 5–15% of syncope cases.
 
@@ -82,6 +85,7 @@ VVS는 치과 응급 발생의 60% 이상, 전체 실신의 50% 이상을 차지
 
 - Syncope phase: heart rate may fall below 50 beats/min; blood pressure may drop to as low as 30/15 mmHg; respiration may become irregular or apneic; convulsive movements may mimic seizure.
 - Post-syncopal symptoms may persist several hours, occasionally up to 24 h.
+- After an episode: continuing treatment at the same visit is generally discouraged (raised recurrence risk); low-risk patients may be discharged with a responsible escort, high-risk patients are referred to hospital.
 - Delayed recovery flags: >2 min to regain consciousness, or >15–20 min for complete recovery → consider hyperventilation, hypoglycemia, anemia, seizure.
 
 **Prevention**
