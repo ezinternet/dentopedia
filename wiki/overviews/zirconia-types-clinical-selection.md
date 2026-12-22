@@ -198,6 +198,13 @@ grade별 강도 spectrum(축 1)은 in vitro 중심이므로, 최신 임상 데�
 - **국산 (DDS, HASS 등)** — 3Y-TZP 후방부 합리적 옵션. 5Y 가용성 lab 따라 다름.
 - 두께 1.0-1.5 mm preparation 결정 — preparation 시 ditto / chamfer / shoulder 선택은 lab 과 사전 협의.
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[dental-materials/zirconia/le-2023-three-types-all-ceramic-posterior-3year-rct]] [rct, abstract-only] — RCT (84 posterior crowns at 3 years): high-translucency zirconia, the same with a partial buccal veneer, and lithium disilicate all survived without fracture, 98.8% combined. At this follow-up the choice can rest on aesthetics and reduction.
+- [[prosthetic-materials/pjetursson-2023-implant-fdp-material-design-outcomes-sr-ma]] [sr+ma, abstract-only] — meta-analysis of posterior implant-supported bridges: 3-year survival was similar for metal-ceramic (98.3%), veneered zirconia (97.5%), monolithic zirconia (98.9%) and lithium disilicate (97.0%), with more chipping in veneered designs.
+
 ## Related Papers
 
 - See also [[overviews/zirconia-chairside-adjustment-polishing-overview]] — finishing after chairside adjustment (roughness, strength, phase, color, protocol; 35 papers, 2026-11-20)
