@@ -34,7 +34,7 @@ relations:
 > [!summary] 한국어 핵심요약
 > - **핵심 명제**: 감염 부위 즉시식립(Immediate Implant Placement, IIP)의 안전성은 **감염 유형**에 따라 결정된다 — 만성 치근단 병변(chronic periapical lesion)은 프로토콜 준수 시 IIP 가능; 급성 농양(acute purulent abscess)은 8–12주 조기식립(Early placement)이 더 나은 변연골 소실(Marginal Bone Loss, MBL) 결과; 수술 후 감염(postoperative infection)은 70.6% 실패라는 별개의 고위험 사건.
 > - **증거 구조**: Pranckeviciene 2024 SR+MA (대조연구 6편·환자 271명, 앵커)·Saijeva 2020 SR+MA (9편, n=2,281)·AlMugeiren 2024 MA (RCT 10편, n=849)·Amato 2025 후향적 (n=143, 2–12년 추적) 포함 초기 10편에, 2026-09-29 갱신에서 Elaskary 2024를 포함해 총 21편이 되도록 10편(상충 MA 1·후향/비교 코호트 4·증례/증례군 5)을 추가.
-> - **만성 병변 군**: 생존율 비감염 대비 유의차 없음 (RR=0.99, Saijeva 2020; OR=2.08 유의하나 92–100% 범위, AlMugeiren 2024). 단, 각화치은폭(Keratinized Gingiva Width, KGW)은 감염 군에서 미세하게 감소 — 모니터링 필요.
+> - **만성 병변 군**: 생존율 비감염 대비 유의차 없음 (RR=0.99, Saijeva 2020; OR=2.08 유의하나 92–100% 범위, AlMugeiren 2024). 단, 각화치은폭(Keratinized Gingiva Width, KGW)은 Lee 2018에서만 유의 감소(−0.51 mm, P=.02)였고 Saijeva 2020 통합값은 비유의(MD 0.25 mm, P=0.38) — 모니터링은 합리적이나 확정 신호는 아님.
 > - **급성 농양 분기**: Prati 2017 (n=131)에서 급성 농양 → 8–12주 조기식립 → MBL 24개월 0.48 mm (최선), IIP 군 0.78 mm, 지연식립(Delayed) 군 1.02 mm. 이 결과는 Muñoz-Cámara 2020 (급성 감염 군 100% 생존)와 외관상 충돌하지만 대상 정의가 다름 — 자세한 논의는 '충돌 해석' 섹션 참조.
 > - **수술 후 감염**: 감염 발생 시 70.6% 실패 (Tabrizi 2020, n=34 감염 환자/980명). 항생제 투여 임계일: 비흡연자 9일, 흡연자 6일 초과 시 HR 기하급수 증가. 예방이 핵심.
 > - **공통 프로토콜 요소**: ① atraumatic 발치, ② 철저한 소파(curettage)·세척(saline·CHX), ③ 예방적 항생제(아목시실린 500 mg tid 5–7일 또는 아목시실린/클라불란산 625 mg bid), ④ 초기 안정성(Initial Stability) 확보 (삽입토크(Insertion Torque, IT) ≥35 N·cm 권장).
@@ -59,7 +59,7 @@ Absolute contraindications remain active purulence, fistula, cellulitis, and sin
 
 수술 후 감염은 별개 고위험 사건(70.6% 실패, Tabrizi 2020): 항생제 임계일(비흡연 9일·흡연 6일) 이후 급격히 위험도 상승 — 예방이 치료보다 훨씬 효율적.
 
-절대 금기는 활동성 화농성 삼출·봉와직염·상악동 천공(임상 원칙에 근거한 합의이며, 발치 시점 pus로 층화한 즉시식립 결과는 위키에 없고, 실패 위험 3배를 보고한 2019 MA는 이후 종합에서 재현되지 않음); 각화치은폭(Keratinized Gingiva Width, KGW)은 감염 군에서 지속적으로 감소 → 수술 후 모니터링 필수.
+절대 금기는 활동성 화농성 삼출·봉와직염·상악동 천공(임상 원칙에 근거한 합의이며, 발치 시점 pus로 층화한 즉시식립 결과는 위키에 없고, 실패 위험 3배를 보고한 2019 MA는 이후 종합에서 재현되지 않음); 각화치은폭(Keratinized Gingiva Width, KGW)감소는 근거가 엇갈림(Lee 2018 유의, Saijeva 2020 비유의) → 수술 후 모니터링 권장.
 
 ---
 
@@ -74,9 +74,9 @@ Absolute contraindications remain active purulence, fistula, cellulitis, and sin
 | Paper | Design | n | Key outcome |
 |---|---|---|---|
 | Pranckeviciene 2024 | SR+MA | 6 controlled studies (22 full texts reviewed); 271 pt | Survival equivalent; acute purulence = contraindication |
-| Saijeva 2020 | SR+MA | 9 studies, n=2,281 | RR=0.99; only KGW differs |
+| Saijeva 2020 | SR+MA | 9 studies, n=2,281 | RR=0.99; all secondary parameters NS (KGW MD 0.25, P=0.38, despite the paper's wording) |
 | AlMugeiren 2024 | MA | 10 RCTs, n=849 | OR=2.08 (marginal worse infected but all 92–100%) |
-| Lee 2018 | SR+MA | 5 CCTs | Risk diff NS; WKG differs |
+| Lee 2018 | SR+MA | 5 CCTs | Risk diff NS; WKG reduced 0.51 mm more in infected sites (P=.02) |
 | Chrcanovic 2015 | SR | 28 studies | High survival w/ decontamination; no RCTs (2013 search) |
 | Amato 2025 | Retrospective | n=143, 2–12 yr | 96.5% overall; NS between acute/chronic/non-infected (p=0.8) |
 | Blus 2015 | Prospective | n=168 | 1-yr survival NS (acute 94.4%, chronic 100%, non-infected 98.8%) |
@@ -123,7 +123,7 @@ Evidence anchor: [[immediate-implant/infected-socket/pranckeviciene-2024-immedia
 5. Prophylactic antibiotics: amoxicillin 500 mg tid × 5–7 days (or amoxicillin/clavulanate 625 mg bid where resistance concern)
 6. Primary stability IT ≥35 N·cm
 
-**Monitoring**: KGW is the one parameter consistently reduced in infected IIP (Saijeva 2020, Lee 2018). If initial KGW <2 mm, consider simultaneous free gingival graft (Free Gingival Graft, FGG) or plan secondary vestibuloplasty.
+**Monitoring**: KGW is the one soft-tissue parameter with a signal, and it is inconsistent: Lee 2018 pooled a 0.51 mm greater reduction in infected sites (95% CI 0.09–0.93, P=.02; 3 CCTs), whereas Saijeva 2020 is non-significant (MD 0.25 mm, 95% CI −0.3 to 0.8, P=0.38). If initial KGW <2 mm, consider simultaneous free gingival graft (Free Gingival Graft, FGG) or plan secondary vestibuloplasty.
 
 **VST + 6-day decontamination variant (Elaskary 2024)**: Note that this variant does not fit the Tier A definition above (no sinus tract): 11 of its 19 infected sites had a sinus tract (57.9%), 3 swelling, 3 radiolucency only, 2 fistula, and pus was not documented. It is also not same-day placement — the implant went in on day 6 after the extracted root was disinfected and splinted back. For Type II sockets (deficient labial plate) with signs of infection (periapical radiolucency, fistulae, sinus tracts), the 6-day protocol — socket debridement/metronidazole irrigation + temporary tooth reimplantation — followed by Vestibular Socket Therapy (VST) achieved 100% 1-year survival with bone gain (apical 2.4 mm, mid 1.6 mm, crestal 0.85 mm) and minimal mucosal recession (0.29–0.51 mm), comparable to non-infected controls. This protocol addresses the specific challenge of Type II infected sockets in the esthetic zone where conventional curettage alone may be insufficient for decontamination.
 
@@ -251,7 +251,7 @@ Pre-extraction assessment
 |---|---|---|---|
 | Survival (SR+MA) | 97.64% | 98.57% | NS (RR=0.99) |
 | MBL | Slightly higher in some studies | Comparator | NS in most |
-| KGW | Reduced | Reference | Significant (Saijeva, Lee) |
+| KGW | Possibly reduced | Reference | Mixed: significant in Lee 2018, NS in Saijeva 2020 |
 | PD, mBI, MGL | Equivalent | Equivalent | NS |
 | Post-op infection failure | 70.6% (if occurs) | Lower baseline risk | — |
 | Implant failure risk ratio (de Oliveira-Neto 2019) | RR 2.99 (95% CI 1.04–8.56) | Reference | Significant but borderline; not reproduced by Saijeva 2020 / Pranckeviciene 2024 |
@@ -272,7 +272,7 @@ Pre-extraction assessment
 ## Related Papers
 
 - [[immediate-implant/infected-socket/pranckeviciene-2024-immediate-implant-periapical-pathology-sr-ma]] — SR+MA anchor (2024)
-- [[immediate-implant/infected-socket/saijeva-2020-immediate-implant-placement-non-infected-sockets]] — SR+MA, KGW signal
+- [[immediate-implant/infected-socket/saijeva-2020-immediate-implant-placement-non-infected-sockets]] — SR+MA, survival NS; KGW difference NS (P=0.38)
 - [[immediate-implant/infected-socket/almugeiren-2024-placement-immediate-dental-implants-extraction]] — RCT-only MA
 - [[immediate-implant/infected-socket/amato-2025-single-tooth-immediate-implant-esthetic-infected]] — Longest-term retrospective (Tarnow group)
 - [[immediate-implant/infected-socket/prati-2017-immediate-early-delayed-implants-endodontic-infections]] — MBL timing hierarchy
