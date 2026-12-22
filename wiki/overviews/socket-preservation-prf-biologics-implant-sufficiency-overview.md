@@ -159,6 +159,12 @@ Most ARP trials enroll single-rooted anterior/premolar sites. Vora et al. 2026 a
 
 ---
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[bone-regeneration/ridge-preservation/zhang-2026-component-network-meta-analysis-scaffold]] [sr+ma] — component network meta-analysis of 31 RCTs: PRF as an adjunct saved a further 0.40 mm of ridge width (95% CI 0.14 to 0.66), less than the membrane component (1.31 mm). Certainty is low or very low.
+
 ## Related Overviews
 
 - [[overviews/socket-preservation-arp-overview]] — parent synthesis
