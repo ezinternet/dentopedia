@@ -11,17 +11,6 @@ pdf_path: N/A
 pdf_filename: N/A
 source_collection: synthesis
 tags: [gingival-recession, root-coverage, connective-tissue-graft, de-epithelialized-gingival-graft, coronally-advanced-flap, mcaf, tunnel-technique, platelet-rich-fibrin, rhpdgf-bb, collagen-matrix, multiple-gingival-recessions, long-term-stability, patient-reported-outcomes, dentinal-hypersensitivity, esthetics, nccl, combined-defect, overview]
-relations:
-  - type: synthesizes
-    target: wiki/periodontics/santamaria-2026-gr-nccl-treatment-decision-tree
-  - type: synthesizes
-    target: wiki/periodontics/arbildo-vega-2026-periodontal-restorative-nccl-gr-sr
-  - type: synthesizes
-    target: wiki/periodontics/stefanini-2025-multiple-recession-esthetic-prom-sr-ma
-  - type: synthesizes
-    target: wiki/periodontics/benfenati-2026-dgg-vs-sctg-recession-sr-ma
-  - type: synthesizes
-    target: wiki/periodontics/tavelli-2025-collagen-matrix-rhpdgf-root-coverage-3yr-rct
 ---
 
 ## 한국어 핵심요약
