@@ -16,7 +16,7 @@ source_collection: external
 
 노출 증례에서 dexamethasone 국소 도포 + 경구
 
-prednisolone 점감법 + NSAIDs로 36일 내 neuropraxia 완전 회복.
+prednisolone 점감법 + NSAIDs로 36일째 neuropraxia의 이감각증 소실.
 
 ## 세줄요약
 
@@ -24,7 +24,7 @@ prednisolone 점감법 + NSAIDs로 36일 내 neuropraxia 완전 회복.
 
 노출 증례에서 dexamethasone 국소 도포 + 경구
 
-prednisolone 점감법 + NSAIDs로 36일 내 neuropraxia 완전 회복.
+prednisolone 점감법 + NSAIDs로 36일째 neuropraxia의 이감각증 소실.
 
 ## 1. Document Information
 - **Journal**: J Korean Academy of Advanced General Dentistry 2015;4:33-37
@@ -49,7 +49,7 @@ prednisolone 점감법 + NSAIDs로 36일 내 neuropraxia 완전 회복.
 - 발치 중: 마지막 치근 제거 시 전기쇼크 통증 → 신경혈관 다발 노출 + 과다출혈 확인
 
 ### 치료 프로토콜
-1. **즉시 국소 처치**: Dexamethasone 2 mL → 노출된 신경 표면에 5분간 도포
+1. **즉시 국소 처치**: Dexamethasone 2 mL → 노출된 신경 표면에 5분간 도포 (고찰에는 1 mL, 2분 — 원문 내 불일치)
 2. **경구 steroid 점감법 (Prednisolone/Solondo)**:
    - Day 1–2: 25 mg
    - Day 3–4: 20 mg
@@ -66,10 +66,10 @@ prednisolone 점감법 + NSAIDs로 36일 내 neuropraxia 완전 회복.
 | 3차 | 술 후 5일 | 100/70 | 이감각증 |
 | 4차 | 술 후 8일 | 100/70 | 호전 중 |
 | 5차 | 술 후 12일 | 100/90 | 현저히 감소 |
-| 6차 | 술 후 36일 | 100/100 | 완전 회복 |
+| 6차 | 술 후 36일 | 100/90 (핀 검사 100/100) | 이감각증 소실; 표에는 "progressive healing" |
 
 ## 5. 핵심 약리학
-- **Dexamethasone 국소도포**: 염증·부종 감소 → 신경압박 해소; 전신투여보다 국소가 더 효과적 (Suslu et al.)
+- **Dexamethasone 국소도포**: 염증·부종 감소 → 신경압박 해소; 전신투여보다 국소가 더 효과적 (Suslu et al., 쥐 모델)
 - **Prednisolone (glucocorticoid)**: 세포막 안정화, 모세혈관 투과율 감소, 항염증 전구성분 방출 억제
 - **NSAIDs**: 말초 신경 말단 prostaglandin 합성 억제; steroid와 병용 시 급성 삼차신경 회복에 유용
 - **냉각요법**: 삼차신경절 세포 대사 변성률 낮춤, 신경종 발생률 억제
