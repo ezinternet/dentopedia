@@ -21,17 +21,17 @@ full_text: true
 
 Secondary analysis of a double-blind non-inferiority RCT (n=48) comparing CAD/CAM titanium mesh versus PTFE mesh for vertical ridge augmentation in terms of patient-reported outcomes, operative times, and costs.
 
-CAD/CAM Ti mesh was non-inferior to PTFE mesh in complication rate (8.3% vs 12.5%, p=0.645); PROMs, pain, NSAID use, OHIP-14, and total material cost (~€1272 vs €1200) were all statistically equivalent.
+CAD/CAM Ti mesh was non-inferior to PTFE mesh in complication rate (8.3% vs 12.5%, p=0.645); PROMs, pain, NSAID use, OHIP-14, and total material cost (~€1272 vs €1200) did not differ significantly (non-inferiority was tested for complications only).
 
-Ti mesh requires 3× longer pre-operative planning time (84.4 vs 26.6 min, p<0.0001), which clinicians must account for despite equivalent patient experience and surgical outcomes.
+Ti mesh requires 3× longer pre-operative planning time (84.4 vs 26.6 min, p<0.0001), which clinicians must account for although patient experience and surgical outcomes did not differ significantly.
 
 ## 세줄요약
 
 이중맹검 비열등성 RCT 2차분석 (n=48): CAD/CAM 티타늄(Titanium, Ti) 메쉬와 PTFE 메쉬의 수직골증대술 환자보고결과(Patient-Reported Outcome Measures, PROMs)·수술 시간·비용 비교.
 
-Ti 메쉬는 합병증 비율 비열등 확인(8.3% vs 12.5%, p=0.645); 통증·NSAID 사용·구강건강영향지수(OHIP-14)·총 재료비(약 €1272 vs €1200) 모두 동등.
+Ti 메쉬는 합병증 비율 비열등 확인(8.3% vs 12.5%, p=0.645); 통증·NSAID 사용·구강건강영향지수(OHIP-14)·총 재료비(약 €1272 vs €1200)는 모두 유의차 없음(비열등성 검정은 합병증에만 적용).
 
-Ti 메쉬는 수술 전 계획 시간이 3배 이상 소요(84.4 vs 26.6분, p<0.0001)되므로, 환자 경험은 동등하더라도 임상가의 계획 부담을 고려해야 함.
+Ti 메쉬는 수술 전 계획 시간이 3배 이상 소요(84.4 vs 26.6분, p<0.0001)되므로, 환자 경험에 유의차가 없더라도 임상가의 계획 부담을 고려해야 함.
 
 ## 1. Document Information
 
