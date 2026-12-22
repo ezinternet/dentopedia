@@ -1,58 +1,93 @@
-Comparative evaluation of wettability of AH plus, Ceraseal and Guttaflow bioseal root canal sealers on root canal dentin: An in vitro study
-PMID: 39583278 | PMCID: PMC11581372 | DOI: 10.4103/JCDE.JCDE_484_24
-Journal: J Conserv Dent Endod, 2024 (2024-10-05)
+Title: Comparative evaluation of wettability of AH plus, Ceraseal and Guttaflow bioseal root canal sealers on root canal dentin: An in vitro study
+ID[pmid]: 39583278
+ID[pmc]: PMC11581372
+ID[doi]: 10.4103/JCDE.JCDE_484_24
+License: licenses/by-nc-sa/
+Source: PubMed Central full text (JATS body, tables kept; references omitted)
 
-ABSTRACT
-Context: Effective root canal treatment relies on the ability of sealers to wet and penetrate the root canal system, ensuring a tight seal and preventing bacterial leakage. The current study investigates the wetting ability of newer root canal sealers by evaluating their contact angle.
-Aim: To evaluate and compare the wetting behavior of Guttaflow bioseal, Ceraseal, and AH plus root canal sealers.
-Materials and Methods: Decoronation and apical third resections of thirty extracted single-rooted human mandibular premolars were done. The roots were split longitudinally into two halves buccolingually. The root dentin surfaces were treated using 10 mL 3% sodium hypochlorite for 5 min, 10 mL of 17% ethylenediaminetetraacetic acid for 5 min, and 2% chlorhexidine for 10 min. Then, these sixty dentin bars were randomly divided into three groups (n = 20): Group 1 – AH Plus, Group 2 – Ceraseal, and Group 3 – Guttaflow bioseal. The controlled volume of 0.1 mL sealer was dispensed onto the dentin specimen using a micropipette. The contact angle of a drop of sealer was measured after 5 min using Ossila goniometer.
-Statistical Analysis Used: The data were analyzed using one-way analysis of variance and Tukey post hoc tests. The statistical significance was at P < 0.05.
-Results: The mean contact angle values for AH Plus sealer were lower when compared to the other two sealer groups which is statistically highly significant.
-Conclusions: AH Plus showed lesser contact angle thereby better wettability than Ceraseal and Guttaflow bioseal on the root canal dentin surface.
+## ABSTRACT
 
-INTRODUCTION
-The success of endodontic therapy depends on proper cleaning, shaping, obturation, and maintenance of the coronal seal to create a fluid-impervious seal. To prevent reinfection, a fluid-tight barrier prevents bacteria and their by-products from penetrating the periapical tissues. To improve the fluid-tight seal, root canal sealers have been used with solid core obturating materials.
+## Context:
+Effective root canal treatment relies on the ability of sealers to wet and penetrate the root canal system, ensuring a tight seal and preventing bacterial leakage. The current study investigates the wetting ability of newer root canal sealers by evaluating their contact angle.
 
-Root canal sealers are used to attain a hermetic seal and to seal the spaces and irregularities between the dentinal wall and the core obturating material. Satisfactory wetting and adequate flow are essential properties for root canal sealers to establish a fluid impervious seal.
+## Aim:
+The objective of the present study was to evaluate and compare the wetting behavior of Guttaflow bioseal, Ceraseal, and AH plus root canal sealers.
 
-Wettability is defined as the ability of a liquid drop to spread on a solid surface; it gives an idea of the potential of interaction with the dentin substrate. The wetting ability of root canal sealers, measured by the contact angle, influences their adaptability to the radicular dentin. Wettability depends on surface tension, thickness, flow, and viscosity of the root canal sealer.
+## Materials and Methods:
+Decoronation and apical third resections of thirty extracted singlerooted human mandibular premolars were done. The roots were then split longitudinally into two halves buccolingually. The root dentin surfaces were treated using 10 mL 3% sodium hypochlorite for 5 min, 10 mL of 17% ethylenediaminetetraacetic acid for 5 min, and 2% chlorhexidine for 10 min. Then, these sixty dentin bars were randomly divided into three groups (n = 20): Group 1 – AH Plus, Group 2 – Ceraseal, and Group 3 – Guttaflow bioseal. The controlled volume of 0.1 mL sealer has been dispensed onto the dentin specimen using a micropipette. The contact angle of a drop of sealer was measured after 5 min using Ossila goniometer.
 
-AH Plus sealer (Dentsply, De Trey, Konstanz, Germany) is a resin-based, paste-to-paste epoxy resin system; it is used as the control group due to its good flowability, proper film thickness, and viscosity, and contains silicone oils. Guttaflow (Colténe/Whaledent, Altstätten, Switzerland) is an injectable silicone-based root canal-filling paste, a variation of RoekoSeal incorporating gutta-percha particles as filler. Ceraseal sealer (Meta Biomed Co., Cheongju, Korea) is a pure bioceramic sealant with excellent biocompatibility and antimicrobial action. Its setting reaction begins by absorbing water from the dentinal tubules: calcium silicate hydrates to calcium silicate gel, forms calcium hydroxide, and releases Si4+, Ca++, and OH− ions during setting, producing calcium silicate hydrogel and hydroxyapatite that bond chemically with dentin without shrinkage during setting.
+## Statistical Analysis Used:
+The data were analyzed using one-way analysis of variance and Tukey post hoc tests. The statistical significance was at P < 0.05.
 
-Sodium hypochlorite (NaOCl) and chlorhexidine (CHX) are the most common irrigants used in root canal disinfection. Root canal irrigation with 17% EDTA followed by NaOCl effectively removes the smear layer. To date, the wetting ability of Ceraseal and Guttaflow bioseal compared to AH Plus had not been reported.
+## Results:
+The mean contact angle values for AH Plus sealer were lower when compared to the other two sealer groups which is statistically highly significant.
 
-MATERIALS AND METHODS
-Sealers tested: AH Plus, Ceraseal, Guttaflow bioseal.
-Sample preparation: Thirty intact single-rooted human mandibular premolar teeth extracted for orthodontic purposes (institutional ethical committee approval). Stored in saline. Decoronation and apical third resections with high-speed diamond disk under water spray. Root segments split longitudinally buccolingually with diamond disk at low speed. The 60 root halves were smoothened with Sof-lex disks (3M Sof-Lex) and stored in normal saline. Mounted on cold-cure resin blocks. All samples surface treated with 10 mL of 3% NaOCl for 5 min, 10 mL of 17% EDTA for 5 min, and 2% CHX for 10 min, then dried with blotting paper. Randomly divided into three groups: Group 1 – AH Plus (n = 20), Group 2 – Ceraseal (n = 20), Group 3 – Guttaflow bioseal (n = 20).
-Contact angle measurement: Specimens blot-dried and stabilized. Contact angle measured 5 min after a controlled volume of 0.1 mL sealer was dispensed onto treated root canal dentin using a micropipette. Measured with an Ossila goniometer.
-Statistical analysis: One-way ANOVA and Tukey post hoc tests; significance at P < 0.05.
+## Conclusions:
+AH Plus showed lesser contact angle thereby better wettability than Ceraseal and Guttaflow bioseal on the root canal dentin surface.
 
-RESULTS
-Mean contact angles (degrees) on root canal dentin:
-Group 1 – AH Plus: mean 47.3995, SD 5.73024, SE 1.28132 (n=20)
-Group 2 – Ceraseal: mean 61.6353, SD 4.53076, SE 1.01311 (n=20)
-Group 3 – Guttaflow bioseal: mean 95.6425, SD 3.89777, SE 0.87157 (n=20)
-F = 537.74, P = 0.000 (highly significant).
+## INTRODUCTION
+The success of endodontic therapy depends on proper cleaning, shaping, obturation, and maintenance of the coronal seal to create a fluid-impervious seal.[1] To prevent reinfection, a fluid-tight barrier will prevent bacteria and their by-products from penetrating the periapical tissues.[2] To improve the fluid-tight seal, root canal sealers have been used with solid core obturating materials.[3]
+Various root canal sealers are available, each with its benefits and drawbacks. However, their selection is based on their efficacy against microbes, biocompatibility, sealing capacity, and adhesive qualities, such as resin-based sealers, glass ionomer cement sealers, and zinc oxide eugenol-based sealers.[4]
+Root canal sealers are used to attain a hermetic seal and to seal the spaces and irregularities between the dentinal wall and the core obturating material.[5] Satisfactory wetting and adequate flow are the essential properties for root canal sealers to establish fluid impervious seal.[6]
+Wettability is defined as the ability of a liquid drop to spread on a solid surface; it gives an idea of the potential of interaction with the dentin substrate.[7] The wetting ability of root canal sealers, measured by the contact angle, influences their adaptability to the radicular dentin.[8] The wettability of the root canal sealer depends on the following factors: surface tension, thickness, flow, and viscosity of the root canal sealer.[9]
+Recently, interest has grown in bioceramic sealers with exceptional physicochemical and biological properties. The most popular sealants formerly used were those with a zinc oxide eugenol based.[10]
+AH Plus sealer (Dentsply, De Trey, Konstanz, Germany) has demonstrated good qualities among the resin-based sealers. It consists of a paste-to-paste system, supplied in two tubes in a double-barrel syringe. AH Plus contains silicone oils along with other ingredients.[11] In this study, the AH Plus sealer is considered as the control group against which other new sealers have been compared because of its good flowability, proper film thickness, and viscosity.[12] A recently developed injectable root canal-filling substance based on silicone is Guttaflow (Colténe/Whaledent, Altstätten, Switzerland). This novel root canal-filling paste is a variation of RoekoSeal, a sealer that includes gutta-percha particles as a filler substance. However, Guttaflow seems to have a better spreading capacity than that of RSA RoekoSeal initially, possibly because of the presence of tiny gutta-percha particles.[13] Ceraseal sealer (Meta Biomed Co., Cheongju, Korea) is a pure bioceramic sealant with excellent biocompatibility and antimicrobial action. The setting reaction of the Ceraseal begins by absorbing water from the dentinal tubules. Calcium silicate hydrates to calcium silicate gel forms calcium hydroxide and ultimately releases various ions, including Si4+, Ca++, and OH− ions, during setting. Calcium silicate hydrogel and hydroxyapatite compounds are created after this reaction. The calcium silicate hydrogel binds chemically to the hydroxyapatite via the hydroxyl groups. The hydroxyapatite in the sealer shows a continuous process of crystal growth, and both sealer compounds form a strong chemical bond with the dentin; these sealers also flow inside the dentinal tubules without any shrinkage during the setting.[14]
+Irrigants used during the chemomechanical preparation of the root canal system may affect the characteristics of the dentinal substrate.[15] Sodium hypochlorite (NaOCl) (Prime Dental, Thane, India) and chlorhexidine (CHX) (Vishal Dentocare, Gujarat, India) are the most common irrigants used in root canal disinfection. Root canal irrigation with 17% ethylenediaminetetraacetic acid (EDTA) (PrevestDenpro, India) followed by NaOCl effectively removes the smear layer.[16]
+To date, the wetting ability of Ceraseal and Guttaflow bioseal compared to AH Plus has not yet been reported. Hence, the purpose of the present study is to evaluate the contact angle of silicate-based (Guttaflow bioseal), bioceramic-based (Ceraseal), and resin-based sealers (AH Plus) on the root canal dentin treated with 10 mL 3% NaOCl for 5 min, 10 mL of 17% EDTA for 5 min, and 2% CHX for 10 min using Ossila goniometer, 5 min after the sealer dispensal.
 
-Pairwise mean differences (Tukey, all P = 0.000 HS):
-Group 1 vs Group 2 (AH Plus vs Ceraseal): −14.23575
-Group 1 vs Group 3 (AH Plus vs Guttaflow bioseal): −48.24300
-Group 2 vs Group 3 (Ceraseal vs Guttaflow bioseal): −34.00725
+## MATERIALS AND METHODS
 
-AH Plus recorded statistically significantly lower contact angle values than the other two sealers regardless of dentinal wall treatment. Ceraseal showed a statistically significant lower contact angle than Guttaflow bioseal.
+## Sealers tested
+AH Plus (Dentsply, De Trey, Konstanz, Germany), Ceraseal (Meta Biomed Co., Cheongju, Korea), and Guttaflow bioseal (Colténe/Whaledent, Altstätten, Switzerland) were tested in this study.
 
-DISCUSSION
-When the contact angle is <90° the liquid wets the surface; >90° is nonwetting; zero is complete wetting. A lower contact angle (greater surface free energy) means higher wettability and better spreading/interaction of sealer.
+## Sample preparation
+Thirty intact single-rooted human mandibular premolar teeth extracted for orthodontic purposes were used in the present study with the approval of the institutional ethical committee. The teeth were stored in saline after the tissue remnants present on the root surface of the teeth were cleaned using an ultrasonic scaler. Decoronation and apical third resections of these teeth were done using the high-speed diamond disk with water spray cooling. The remaining root segments were then split longitudinally through the root canal in a buccolingual direction with a diamond disk at low speed. The inner dentinal portions of the 60 root halves thus obtained were smoothened with Sof-lex disks (3M™ Sof-Lex™, Minnesota, United States). The samples were then stored in a normal saline solution until use. Then they were mounted on resin (Dpi Rr Cold Cure, Dental Products of India, Bombay) blocks and prepared for further testing. All the samples were surface treated using 10 mL of 3% NaOCl for 5 min, 10 mL of 17% EDTA for 5 min, and 2% CHX for 10 min and then dried using blotting paper. After the surface treatment samples were randomly divided into three groups: Group 1 – AH Plus - Epoxy resin-based sealer (n = 20), Group 2 – Ceraseal - Calcium silicate-based bioceramic sealer (n = 20), Group 3 – Guttaflow bioseal - silicone-based sealer (n = 20).
 
-AH Plus (47.40°) wet the dentin best. Superior wetting attributed to penetration of microirregularities and chemical bonding to root dentin by reacting with exposed amino groups in collagen forming covalent bonds between epoxy resin and collagen. Result agrees with Tummala et al. (AH Plus lower contact angle than ZOE and Guttaflow bioseal) and Tammineedi et al. (AH Plus better wettability than MTA Fillapex).
+## Contact angle measurement
+Once the specimens were blot-dried, they were stabilized on a flat surface. The contact angle was measured 5 min after a controlled volume of 0.1 mL sealer was dispensed onto the treated root canal dentin surface using a Micropipette (Microfill, S.S. Enterprises, Lucknow). The contact angle of the sealers was measured using an Ossilla goniometer.
 
-Ceraseal (61.64°) showed lesser wettability than AH Plus but greater than Guttaflow bioseal. Ceraseal is a pure bioceramic sealant of zirconium oxide, thickening agent, calcium aluminate, and tricalcium silicates; it can creep past dentinal walls and penetrate lateral micro-canals due to small grain size, attraction for water, and low contact angle.
+## Statistical analysis
+The contact angle values obtained on each root dentin surface with different sealers were tabulated and the data was analyzed using one-way analysis of variance and Tukey post hoc tests. The statistical significance of the data was considered at P < 0.05.
 
-Guttaflow bioseal (95.64°) showed poor wetting (>90°, nonwetting) due to silicone producing high surface tension forces making spreading challenging; hydrophobic gutta-percha on setting pulls away the sealer.
+## RESULTS
+The mean values and standard deviation of the contact angles for each sealer on the root canal dentin surface are shown in Tables 1 and 2. The mean contact angles of the sealers measured using the Ossila contact angle goniometer are shown in Figure 1. Figure 2 shows a graphical representation of the mean contact angle values of three root canal sealers Group 1 – AH Plus, Group 2 – Ceraseal, and Group 3 – Guttaflow bioseal. Statistically significant lower contact angle values were recorded for AH Plus as compared to the other two sealers, irrespective of the root canal dentinal wall treatment. Comparing the contact angle of the Ceraseal sealer and Guttaflow bioseal, Ceraseal sealer showed a statistically significant lower contact angle value compared to the Guttaflow bioseal sealer.
 
-LIMITATIONS
-- Influence of irrigants and irrigation techniques on wettability was not evaluated.
-- No load was applied while measuring contact angle; sealers may behave differently under pressure during obturation.
+[TABLE] Table 1 Mean contact angles of root canal sealers Group 1 - AH plus, Group 2 - Ceraseal, Group 3 - Guttaflow bioseal
+ | n | Mean | SD | SE | F | P
+Group 1 | 20 | 47.3995 | 5.73024 | 1.28132 | 537.74 | 0.000 HS
+Group 2 | 20 | 61.6353 | 4.53076 | 1.01311 |  | 
+Group 3 | 20 | 95.6425 | 3.89777 | 0.87157 |  | 
+[TABLE NOTE] SD: Standard deviation, SE: Standard error, HS: Highly significant
 
-CONCLUSIONS
-AH Plus showed a lesser contact angle, thereby better wettability, than Ceraseal and Guttaflow bioseal on the root canal dentin surface.
+[TABLE] Table 2 Comparison of mean contact angles of root canal sealers using Ossila goniometer on root dentin surface
+(I) group | (J) group | Mean difference (I−J) | Significant
+Group 1 | Group 2 | −14.23575* | 0.000 HS
+ | Group 3 | −48.24300* | 0.000 HS
+Group 2 | Group 3 | −34.00725* | 0.000 HS
+[TABLE NOTE] *P<0.01. HS: Highly significant
+[FIGURE] Figure 1Mean Contact angles of the sealers measured by using Ossila goniometer (a) AH Plus, (b) Ceraseal, (c) Guttaflow bioseal
+[FIGURE] Figure 2Graphical representation of mean contact angle values of the three root canal sealers Group 1 – AH Plus, Group 2 – Ceraseal, Group 3 – Guttaflow bioseal
+
+## DISCUSSION
+The ultimate goal of obturation is to avert the re-infection of root canals that have been biomechanically cleaned, shaped, and disinfected by instrumentation, and irrigation. Successful obturation requires the utilization of materials and techniques capable of densely filling the entire root canal system and providing a fluid-tight seal from the apical segment of the canal to the canal orifice to avert reinfection.[17]
+Achievement of fluidtight seal is dependent on the flow and wetting ability of sealers to play their role as binding agents between root canal walls and the main root filling material.[1819] Intimate contact between the sealer and the substrate is necessary for optimal adhesion to promote molecular attraction and enable either chemical adhesion or penetration for micromechanical surface interlocking.[20]
+When the contact angle is <90°, the liquid wets the surface; however, when it is >90°, it is said to be nonwetting. A zero-contact angle represents complete wetting.[21]
+The surface possessing a lower contact angle or greater surface free energy presents with high wettability, which means that the spreading and interaction of sealer is better in a solid presenting with high surface energy, thus resulting in the formation of a lower contact angle.[22]
+In this study, the Ossila goniometer was used to analyze the contact angles. A controlled-volume droplet of each sealer (0.1 mL) was placed over the surface of a specimen from each group. The volume of each sealer was controlled using a micropipette to maintain volumetric change which affects the value of contact angle.[23]
+Within practical limits, the entire experimental procedure was performed under standard environmental conditions, because the surface tension coefficient of liquids is influenced by temperature change and humidity. The aim of polishing the inner dentin surface of the root halves with SO-FLEX was to reduce the influence of the roughness on the surface energy of the radicular dentin wall and thus reduce its influence on the contact angle.[7]
+In the present study, AH Plus sealer showed an average contact angle of 47.3995 by wetting the root dentin surface better than Ceraseal and Guttaflow bioseal. This result is in accordance with a study done by Tummala et al.,[24] who have evaluated and compared the wetting behavior of zinc oxide eugenol, AH Plus, and Guttaflow bioseal sealers. The contact angle values with AH Plus sealer were significantly lower when compared with the other two sealer groups ZOE and Guttaflow bioseal. This result is also in agreement with the study by Tammineedi et al.,[25] concluded in a study that AH Plus showed significantly lesser contact angles and better wettability than MTA Fillapex.
+Superior wetting of AH Plus sealer on the root dentin surface could be because of its ability to penetrate the microirregularities better.[26] Greater adaptation of AH Plus is due to its ability to bond to root dentin chemically by reacting with the exposed amino groups in collagen to form covalent bonds between the epoxy resin and collagen.[27]
+In the current study, Ceraseal showed a lesser wettability when compared with resin-based sealer, AH Plus, and greater wetting ability when compared to Guttaflow bioseal. Ceraseal sealer is a pure bioceramic sealant made up of zirconium oxide, a thickening agent, calcium aluminate, and tricalcium silicates. The advantage of Ceraseal is that it can easily creep past the dentinal walls inside the canal and penetrate the lateral micro-canals due to the small size of its constituent grains, attraction for water, and low contact angle.[28]
+Guttaflow bioseal also demonstrated poor wetting on the root dentin surface with an average contact angle of 95.6425, due to the presence of silicone, which may produce high surface tension forces and make the spreading of these materials more challenging.[12] Gutta-percha is hydrophobic on setting that it pulls away the root canal sealer this may also influence the contact angles of the sealers.[29]
+
+## Limitations of the study
+Influence of irrigants and irrigation techniques on the wettability of root canal sealers was not evaluatedNo load was applied to the sealer while measuring the contact angle of the sealers. Sealers may behave differently when pressure is applied during root canal obturation.
+
+## CONCLUSIONS
+Based on the results of the study, AH plus showed a lesser contact angle thereby better wettability than Ceraseal and Guttaflow bioseal on the root canal dentin surface.
+
+## Financial support and sponsorship
+Nil.
+
+## Conflicts of interest
+There are no conflicts of interest.
