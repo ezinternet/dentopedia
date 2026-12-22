@@ -21,10 +21,6 @@ tags:
   - in-vitro
 text_path: /Users/oracleneo/llm-wiki/papers/sayed-2024-the-impact-of-repeated-steam.txt
 text_filename: sayed-2024-the-impact-of-repeated-steam.txt
-relations:
-  - type: companion
-    target: dental-materials/zirconia/lunkad-2025-evaluation-of-surface-roughness-of
-    note: companion study by overlapping authors comparing 3 polishing kits under flash sterilization on MMLZ
 ---
 
 ## Three-line Summary
