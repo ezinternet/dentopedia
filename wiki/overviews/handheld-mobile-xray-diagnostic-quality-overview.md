@@ -70,7 +70,7 @@ The 61% secondary-finding rate deserves emphasis: it represents diagnoses that w
 
 ### Comparison to Published Benchmarks
 
-Geibel 2025 compared its outcomes to a 2012 study of wall-mounted intraoral units and other stationary/inpatient benchmarks. On no metric did the handheld unit perform significantly worse:
+Geibel 2025 compared its outcomes to a 2012 study of wall-mounted intraoral units and other stationary/inpatient benchmarks. The comparison is descriptive (no side-by-side arm, no significance test):
 
 - Diagnostically relevant defect-free rate: **83%** (handheld) vs. **83%** (stationary)
 - German quality criteria met: **>96%** (handheld) vs. **83%** (non-mobile benchmark)
