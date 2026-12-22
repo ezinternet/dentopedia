@@ -24,13 +24,6 @@ tags:
   - intralipid
   - cardiac-arrest
   - systematic-review
-relations:
-  - type: companion-to
-    target: nendumba-2025-intravenous-lipid-emulsions-drug-toxicities-review
-  - type: companion-to
-    target: saraghi-2015-local-anesthetic-calculations-pediatric-last
-  - type: companion-to
-    target: ciechanowicz-2012-last-lipid-emulsion-dental-review
 ---
 
 ## Three-line Summary
