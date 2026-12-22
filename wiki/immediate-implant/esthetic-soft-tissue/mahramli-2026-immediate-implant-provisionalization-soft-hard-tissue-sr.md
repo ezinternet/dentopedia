@@ -59,6 +59,6 @@ Four databases, RCTs from 2015, at least 12 months follow-up, single implants wi
 
 ## Related Papers
 
-- [[immediate-implant/esthetic-soft-tissue/pitman-2022-immediate-implant-provisionalization-sr-ma]] — extends: the 2022 SR+MA found soft-tissue contour benefits with provisionalization; this RCT-only GRADE review finds no consistent tissue benefit (low certainty)
+- [[immediate-implant/esthetic-soft-tissue/pitman-2022-immediate-implant-provisionalization-sr-ma]] — extends: the 2022 SR+MA found less midfacial recession (0.87 mm, low certainty) with provisionalization; this RCT-only GRADE review finds no consistent tissue benefit (low certainty)
 - [[immediate-implant/esthetic-soft-tissue/seyssens-2021-immediate-implant-connective-tissue-graft-sr-ma]] — extends: adds a 5-year, moderate-certainty CTG recession estimate
 - [[overviews/immediate-implant-esthetic-soft-tissue-overview]] — topic overview
