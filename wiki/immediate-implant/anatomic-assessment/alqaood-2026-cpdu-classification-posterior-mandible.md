@@ -75,7 +75,7 @@ Prevalence data confirm that U-type/undercut is the dominant mandibular posterio
 **Lingual concavity depth by undercut presence:**
 | Undercut | Left (mm) | Right (mm) |
 |---|---|---|
-| Present | 1.72 ± 1.40 | 1.93 ± 1.56 |
+| Present | 1.72 ± 1.40 | 2.01 ± 1.55 |
 | Absent | 0.61 ± 0.64 | 0.71 ± 0.69 |
 | *p*-value | 0.001 | <0.001 |
 
