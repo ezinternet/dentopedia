@@ -13,8 +13,6 @@ source_collection: pubmed-text
 full_text: false
 tags: []
 relations:
-  - type: parallel
-    target: drug/antibiotics/momand-2024-antibiotic-prophylaxis-early-implant-failure
   - type: contradicts
     target: drug/antibiotics/esposito-2026-antibiotics-implant-placement-cochrane-pub5
 ---
