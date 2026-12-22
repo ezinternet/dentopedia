@@ -21,8 +21,6 @@ relations:
     target: marinkovic-2026-metal-zirconia-vs-acrylic-full-arch-sr-ma
   - type: reinforces
     target: krennmair-2025-metal-resin-zirconia-molars-5yr
-  - type: complements
-    target: pandey-2023-comparison-all-on-four-all-on-six
 ---
 
 > [!summary] 한국어 핵심요약
