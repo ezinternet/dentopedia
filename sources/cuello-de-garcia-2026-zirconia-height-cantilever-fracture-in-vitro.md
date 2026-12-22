@@ -1,103 +1,63 @@
 ---
 title: "Optimizing Strength in Full-Arch Restorations: Height Matters for Cantilevered Zirconia on Titanium Frameworks-An In Vitro Study."
-authors: Cuello de Garcia O, Payer M, Heschl A, Maier C, Kqiku L
+authors: Cuello de Garcia C, Wu W, Hunnicutt WA, Brügger A, Pimenta LA
 year: 2026
-doi: 10.11607/ijp.9088
+doi: 10.11607/ijp.9566
 category: [implants/full-arch]
 source_collection: pubmed-text
 full_text: false
 pmid: "41616108"
-text_path: /Users/oracleneo/llm-wiki/papers/cuello-de-garcia-2026-zirconia-height-cantilever-fracture-in-vitro.txt
-text_filename: cuello-de-garcia-2026-zirconia-height-cantilever-fracture-in-vitro.txt
+text_path: /Users/oracleneo/llm-wiki/papers/cuello-de-garcia-2026-zirconia-height-cantilever-fracture-in-vitro-pubmed.txt
+text_filename: cuello-de-garcia-2026-zirconia-height-cantilever-fracture-in-vitro-pubmed.txt
 ---
 
 ## Why Ingested
 
-No held paper directly tested whether varying the zirconia veneering height (2, 4, 6mm) on a titanium framework affects cantilever fracture resistance. This addresses a specific clinical design question: does increasing zirconia height provide additional structural benefit? The finding that it does not — and that screw fracture dominates — redirects clinical attention to screw design and fixation protocols.
+Tests whether zirconia height (2, 4, 6 mm) over a titanium framework changes the static strength of a cantilever design, a common question when prosthetic space is limited.
 
-[[implants/full-arch/cuello-de-garcia-2026-zirconia-height-cantilever-fracture-in-vitro]]
+→ [[implants/full-arch/cuello-de-garcia-2026-zirconia-height-cantilever-fracture-in-vitro]]
+
 ## Three-line Summary
 
-In-vitro bench study, 45 specimens (3 groups n=15 each: 2mm, 4mm, 6mm zirconia height over Ti framework) representing cantilever full-arch prostheses; cyclic loading 1.2M cycles at 200N followed by static loading to fracture; failure mode and fracture resistance recorded.
+In-vitro static-load study: 30 partially stabilized zirconia superstructures (heights 2, 4 or 6 mm; 35 × 10 mm) bonded to grade 5 titanium frameworks with a 10-mm cantilever, screw-retained on implant analogs and loaded vertically to failure.
 
-Fracture resistance 849±142N (2mm), 862±158N (4mm), 871±133N (6mm) — no significant difference (P>.05); most common failure: prosthetic screw fracture 86.7%; zirconia fracture 13.3%; zero Ti framework fractures.
+Mean fracture loads were 2,809 ± 78 N (2 mm), 2,896 ± 104 N (4 mm) and 2,892 ± 77 N (6 mm), not significantly different (P > .05); the most frequent failure was fracture of the prosthetic screw distal to the loading point, and no zirconia fracture or framework deformation occurred.
 
-Zirconia height (2–6mm) does not affect fracture resistance of cantilever full-arch prostheses on Ti framework; screw fracture is the dominant failure mode, suggesting future focus should shift to screw design and fixation protocols.
+On a rigid titanium framework, 2-mm zirconia was as strong as thicker designs under static vertical load, which supports use where space is limited; fatigue and lateral loading were not tested.
 
 ## 세줄요약
 
-인비트로, 45 시편, 3군(지르코니아 높이 2/4/6mm), 전악 캔틸레버 Ti 프레임워크; 순환 하중 120만 회 + 파절까지 정적 하중.
+체외 정적 하중 연구: 부분안정화 지르코니아 상부구조 30개(높이 2/4/6 mm)를 10 mm 캔틸레버가 있는 티타늄 (Titanium, Ti) 프레임워크에 접착하고 임플란트 아날로그에 나사 고정한 뒤 파절까지 수직 하중을 가했다.
 
-파절 저항력 849/862/871N — 유의차 없음; 나사 골절 86.7%, 지르코니아 골절 13.3%, Ti 골절 0%.
+평균 파절 하중은 2,809 / 2,896 / 2,892 N으로 유의차가 없었다(P > .05). 가장 흔한 실패는 하중점 원심측 보철 나사 파절이었고, 지르코니아 파절이나 프레임워크 변형은 없었다.
 
-지르코니아 높이 무관; 나사 파절이 주 실패 모드 — 나사 설계·고정 프로토콜에 집중 필요.
+단단한 Ti 프레임워크 위에서는 2 mm 지르코니아도 정적 강도가 두꺼운 설계와 비슷해 공간이 부족할 때 쓸 근거가 된다. 피로 하중과 측방력은 시험하지 않았다.
 
-## 1. Document Information
+## Document Information
 
-- **PMID**: 41616108
-- **PMCID**: not available
-- **DOI**: 10.11607/ijp.9088
-- **Journal**: Int J Prosthodont. 2026;39(1):51-59
-- **Publication date**: 2026
-- **Article type**: In-vitro experimental study
-- **Full text retrieved**: No (abstract only)
+- PMID 41616108; DOI 10.11607/ijp.9566; Int J Prosthodont. 2026 Sep 11;39(7):23-29
+- Abstract only
 
-## 2. Key Contributions
+## Study Design
 
-- Null finding: zirconia height 2–6mm has no significant effect on cantilever fracture resistance over Ti framework
-- Dominant failure mode shift: prosthetic screw fracture (86.7%) >> zirconia fracture (13.3%) >> Ti framework fracture (0%)
-- Redirects clinical design focus from veneering height to screw design and fixation protocols
-- Cyclic fatigue methodology (1.2M cycles) mimics realistic masticatory loading before static failure testing
-- Clinically: thinner zirconia (2mm) is not structurally inferior — allows more space for hygiene access
+- In vitro; n = 30 zirconia superstructures (Zirlux Transitions, 35 × 10 mm) in three height groups (2, 4, 6 mm)
+- Inverted T-shaped grade 5 Ti frameworks (35 × 10 × 6 mm) with 10-mm cantilever, screw-retained on implant analogs
+- Static vertical load to failure (1 mm/min, 3-mm hemispherical tip); fracture surfaces examined at 50×
 
-## 3. Methodology
+## Key Results
 
-| Parameter | Detail |
+| Zirconia height | Mean fracture load ± SD (N) |
 |---|---|
-| Design | In-vitro bench study |
-| N specimens | 45 (3 groups × 15) |
-| Groups | 2mm, 4mm, 6mm zirconia height over Ti framework |
-| Loading | Cyclic: 1.2M cycles at 200N; then static to fracture |
-| Outcome 1 | Fracture resistance (N) |
-| Outcome 2 | Failure mode (screw / zirconia / Ti framework) |
-| Configuration | Cantilever full-arch on Ti framework |
+| 2 mm | 2,809.45 ± 78.43 |
+| 4 mm | 2,895.60 ± 104.49 |
+| 6 mm | 2,892.30 ± 76.54 |
 
-## 4. Key Results
+- No significant difference between groups (P > .05).
+- Most frequent failure: prosthetic screw fracture distal to the loading point (the abstract gives no percentage).
+- Two 2-mm specimens showed superficial cracks; no zirconia fracture and no framework deformation in any group.
 
-### Fracture Resistance
+## Limitations
 
-| Group (zirconia height) | Mean fracture resistance | SD |
-|---|---|---|
-| 2 mm | 849 N | ±142 N |
-| 4 mm | 862 N | ±158 N |
-| 6 mm | 871 N | ±133 N |
-| **P value** | **> .05 (NS)** | — |
-
-### Failure Mode Distribution
-
-| Mode | N/45 | % |
-|---|---|---|
-| Prosthetic screw fracture | 39 | **86.7%** |
-| Zirconia fracture | 6 | **13.3%** |
-| Titanium framework fracture | 0 | **0%** |
-
-## 5. Clinical Interpretation
-
-The null finding on zirconia height has practical implications:
-
-1. **Space allocation**: When vertical prosthetic space is limited, the 2mm minimum zirconia height is structurally equivalent to 6mm — clinicians can allocate the saved space to improved hygiene access or additional Ti framework bulk
-2. **Failure mode insight**: 86.7% screw fracture means the structural weak link is the fixation system, not the veneering material or even the framework — future engineering efforts should target screw fatigue resistance
-3. **Ti framework robustness**: Zero Ti framework fractures across all 45 specimens — current Ti framework design is not the limiting factor under this loading protocol
-
-## 6. Limitations
-
-- In-vitro — no saliva, temperature cycling, or bone/implant interface simulation
-- Single Ti framework design tested — results may not generalize to other framework geometries
-- Abstract only — specific screw specifications, cantilever length, and statistical methods details unavailable
-- 200N cyclic load may not represent the full range of parafunctional forces (bruxism can exceed 700N)
-
-## 7. Related Work
-
-- [[implants/full-arch/tirone-2025-cad-parameters-cantilever-fracture]] — CL/CSCA and CL/SAOL thresholds for cantilever fracture; screw fracture here is a different failure mode — complementary failure mapping
-- [[implants/full-arch/papaspyridakos-2026-zirconia-full-arch-140-jaws-8yr]] — CSSA ≥80mm²; clinical prosthetic space requirements
-- [[implants/full-arch/bishti-2026-veneering-design-full-arch-sr]] — veneering design SR; occlusal contact on zirconia vs acrylic relevant to fracture mode comparison
+- Static vertical loading only; no fatigue, lateral force or oral environment.
+- One framework geometry and one zirconia material.
+- Abstract-level source: group sizes, screw specification and torque are not stated.
