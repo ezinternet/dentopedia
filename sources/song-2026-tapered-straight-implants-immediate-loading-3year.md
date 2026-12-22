@@ -21,17 +21,17 @@ The wiki holds insertion torque thresholds (≥30 Ncm for immediate loading) dis
 
 ## Three-line Summary
 
-3-year follow-up RCT (n=28 patients, 61 implants, posterior maxilla/mandible): tapered self-tapping implants (TI) vs straight implants (SI) under immediate loading; all failures confined to year 1 (1 TI, 5 SI); patient-level survival 95.8% TI vs 78.3% SI (p=0.109, NS).
+3-year follow-up RCT (n=28 patients, 61 implants, posterior maxilla/mandible): tapered self-tapping implants (TI) vs straight implants (SI) under immediate loading; all failures confined to year 1 (2 TI per Results/Table 3, 1 TI per abstract; 5 SI); patient-level survival 95.8% TI vs 78.3% SI (p=0.109, NS).
 
-Composite immediate loading protocol failure rate more than doubled in SI (13/43) versus TI (4/36); MBL was minimal and equivalent at 3 years (TI ~0.23 mm, SI ~0.50 mm, NS); zero late failures in either group after year 1.
+Composite immediate loading protocol failures were more frequent in SI (13) than TI (4); MBL was minimal and did not differ at 3 years (model estimate TI 0.23 vs SI 0.50 mm; observed 0.61 vs 0.53 mm; NS); zero late failures in either group after year 1.
 
 Tapered macro-design is preferable for immediate loading in posterior sites due to more reliable primary stability; once osseointegrated, implant macro-design does not influence long-term bone or survival outcomes.
 
 ## 세줄요약
 
-3년 추적 무작위대조시험 (RCT, 후방 상·하악 임플란트 61개/28명): 테이퍼형 자기절삭 임플란트 (Tapered Implant, TI) vs 직선형 임플란트 (Straight Implant, SI) 즉시 부하 비교; 모든 실패는 1년 이내 집중 (TI 1개, SI 5개); 환자 수준 생존율 TI 95.8% vs SI 78.3% (p=0.109, 비유의적).
+3년 추적 무작위대조시험 (RCT, 후방 상·하악 임플란트 61개/28명): 테이퍼형 자기절삭 임플란트 (Tapered Implant, TI) vs 직선형 임플란트 (Straight Implant, SI) 즉시 부하 비교; 모든 실패는 1년 이내 집중 (TI 2개 — 초록은 1개로 표기, SI 5개); 환자 수준 생존율 TI 95.8% vs SI 78.3% (p=0.109, 비유의적).
 
-즉시 부하 프로토콜 복합 실패율 SI에서 현저히 높음 (SI 13/43 vs TI 4/36); 변연골 소실 (Marginal Bone Loss, MBL)은 3년 시점 양군 모두 미미하고 동등 (TI ~0.23 mm, SI ~0.50 mm, 비유의적); 1년 이후 후기 실패 없음.
+즉시 부하 프로토콜 복합 실패 건수 SI에서 더 많음 (SI 13개 vs TI 4개); 변연골 소실 (Marginal Bone Loss, MBL)은 3년 시점 양군 모두 미미하고 동등 (모형 추정 0.23 vs 0.50 mm, 실측 0.61 vs 0.53 mm, 비유의적); 1년 이후 후기 실패 없음.
 
 즉시 부하 시 테이퍼형 거시설계가 더 안정적인 1차 안정성 (Primary Stability) 제공으로 우위; 골유착 (Osseointegration) 성립 후에는 거시설계가 장기 골 및 생존 결과에 영향 없음.
 
@@ -50,7 +50,7 @@ Tapered macro-design is preferable for immediate loading in posterior sites due 
 
 - First RCT directly comparing tapered (self-tapping) vs straight implants under immediate loading in posterior dentition with 3-year follow-up
 - All implant failures occurred within the first year; zero late failures (years 1–3) in either group
-- Composite immediate loading protocol success: TI 4/36 failures vs SI 13/43 failures — more than twice the failure rate in straight implants
+- Composite immediate loading protocol success: TI 4 vs SI 13 failures. Denominators are not stated in the paper; with the originally loaded implants (50 TI, 43 SI) the shares are 8.0% vs 30.2%. Number of TI failures is inconsistent in the paper: the abstract says 1, Results and Table 3 say 2 (2 vs 5, all early). Corrected 2026-12-22 (earlier version gave 4/36 and 11.1%).
 - Insufficient primary stability (ITV <30 Ncm) was exclusively an SI problem (2 implants); tapered design reliably achieved threshold
 - MBL was minimal (<1 mm mean) and statistically equivalent between groups at 3 years
 - Peri-implantitis case in TI group attributed to convex emergence profile with angle >30°, not macro-design per se
@@ -110,6 +110,8 @@ Tapered macro-design is preferable for immediate loading in posterior sites due 
 | 1 year | 0.13 ± 0.18 mm | 0.21 ± 0.20 mm | 0.543 |
 | 3 years | 0.23 ± 0.42 mm | 0.50 ± 0.64 mm | 0.729 |
 | Annual rate | 0.13 ± 0.13 mm/yr | 0.11 ± 0.14 mm/yr | 0.868 |
+
+Observed (raw) MBL at the last visit was 0.61 ± 1.70 mm (TI) vs 0.53 ± 0.53 mm (SI), p=0.428; the TI value is pulled up by two peri-implantitis implants in one patient, so the model estimates (0.23 vs 0.50) and raw means point in opposite directions — both non-significant.
 
 **Complications**:
 - Biologic: 2 TI-group implants (1 patient) — peri-implantitis; MBL reached ~7 mm at 3 years; managed conservatively
