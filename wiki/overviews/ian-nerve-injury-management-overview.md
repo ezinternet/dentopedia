@@ -179,12 +179,6 @@ The interforaminal region is often treated as the "safe" implant zone because th
 
 ---
 
-## Added Evidence (2026-12-23)
-
-Papers that cite this overview but were not yet covered above.
-
-- [[oral-surgery/nerve-injury/pena-cardelles-2025-ian-damage-implant-placement-sr-ma]] [sr+ma] — meta-analysis of 14 observational studies: neurosensory alteration was 0% when the implant apex was at least 1 mm from the canal, 68% at 0–1 mm and 53% when it entered the canal. It suggests that 1 mm may suffice, but the estimate rests on heterogeneous observational studies, so 2 mm stays the planning default here.
-
 ## Axis 3 — The 36-Hour Window (Implant-Related Injury)
 
 **Khawaja 2009** (4 cases, King's College Hospital) provides the clearest clinical evidence for time-critical implant removal:
@@ -387,6 +381,12 @@ WEEKS 1–12 (established paresthesia)
 | Anterior vs posterior NSD risk | Padmanabhan 2020 SR+MA (2 studies for this comparison) | Not established (CI crosses zero) |
 
 **Key evidence gap**: no study isolates incisive-nerve injury from implant drilling (Axis 2B relies on graft-harvest proxies). Only 1 RCT addresses management of implant-specific IAN injury (Reus 2024); the rest are generalized paresthesia treatments. Clinical guidelines urgently need prospective, powered RCTs.
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[oral-surgery/nerve-injury/pena-cardelles-2025-ian-damage-implant-placement-sr-ma]] [sr+ma] — meta-analysis of 14 observational studies: neurosensory alteration was 0% when the implant apex was at least 1 mm from the canal, 68% at 0–1 mm and 53% when it entered the canal. It suggests that 1 mm may suffice, but the estimate rests on heterogeneous observational studies, so 2 mm stays the planning default here.
 
 ## Related Papers
 
