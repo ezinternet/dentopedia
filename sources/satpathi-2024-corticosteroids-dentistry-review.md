@@ -12,50 +12,44 @@ source_collection: external
 
 ## Three-line Summary
 
-Narrative review: corticosteroids in dentistry — anti-inflammatory/immunosuppressive use across specialties (OLP, aphthous stomatitis, post-op edema)
+Short narrative review (3 pages, J Pharm Bioall Sci 2024) listing uses of corticosteroids in dentistry: oral lichen planus, aphthous ulcers, temporomandibular joint disorders, pemphigus vulgaris, oral submucous fibrosis, allergic reactions, traumatic ulcers, periodontal therapy, Sjögren's syndrome and postoperative swelling.
 
-adrenal crisis risk from steroid-dependent patients
+Table 1 pairs drugs with indications (for example dexamethasone for postoperative swelling, prednisone for severe inflammatory conditions, hydrocortisone cream for mild lesions). The paper gives **no doses, no treatment durations and no quantitative data**.
 
-overcautious prescribing concerns.
+General advice: use the lowest effective dose for the shortest time, check for infection, diabetes and osteoporosis, ensure adequate steroid cover for long-term users before major or stressful procedures, and taper after long-term use. It is not a dosing reference.
 
 ## 세줄요약
 
-Narrative review: corticosteroids in dentistry — anti-inflammatory/immunosuppressive use across specialties (OLP, aphthous stomatitis, post-op edema)
+치과에서 코르티코스테로이드(Corticosteroid)를 쓰는 상황을 나열한 3쪽짜리 서술적 고찰이다(J Pharm Bioall Sci 2024). 구강편평태선, 아프타성 궤양, 턱관절장애, 심상성 천포창, 구강점막하섬유증, 알레르기 반응, 외상성 궤양, 치주치료, 쇼그렌증후군, 술후 부종을 다룬다.
 
-adrenal crisis risk from steroid-dependent patients
+표 1은 약과 적응증을 짝지었다(예: 덱사메타손은 술후 부종, 프레드니손은 중증 염증성 질환, 하이드로코르티손 크림은 경미한 병소). **용량, 투여 기간, 정량 자료는 전혀 없다.**
 
-overcautious prescribing concerns.
+일반 원칙은 최소 유효 용량을 최단 기간 쓰고, 감염·당뇨·골다공증을 확인하며, 장기 복용자는 큰 시술 전에 충분한 스테로이드 보충을 확보하고, 장기 사용 후에는 서서히 줄이라는 것이다. 용량 근거로 쓸 수 없다.
 
 ## 1. Document Information
-- Journal: J Pharmacy Bioallied Sci 16(Suppl 4):S3034-S3036 (December 2024)
-- DOI: 10.4103/jpbs.jpbs_870_24
-- Design: Narrative review
+- **Journal**: Journal of Pharmacy and Bioallied Sciences 2024;16(Suppl 4):S3034–S3036
+- **DOI**: 10.4103/jpbs.jpbs_870_24
 
-## 2. Commonly Used Dental Corticosteroids
+## 2. Drugs and Indications (Table 1)
 
-| Drug | Route | Relative Potency | Use |
-|---|---|---|---|
-| Hydrocortisone | Systemic / Topical | 1× (reference) | Emergency (adrenal crisis), topical paste |
-| Dexamethasone | Systemic / IV | 25× | Post-op edema, severe oral lesions |
-| Methylprednisolone | Systemic | 5× | Post-surgical swelling |
-| Prednisolone | Systemic | 4× | Oral lichen planus, pemphigus |
-| Triamcinolone acetonide | Topical (paste) | 5× | Aphthous ulcers, OLP — Kenalog in Orabase |
-| Clobetasol propionate | Topical | 500× | Severe OLP, recalcitrant lesions |
+| Corticosteroid | Forms | Indication (Table 1) |
+|---|---|---|
+| Dexamethasone | Oral tablets, injectable, mouth rinses | Postoperative swelling, inflammation after oral surgery, severe oral lesions |
+| Prednisone | Oral tablets | Oral lichen planus, erythema multiforme, pemphigus vulgaris |
+| Betamethasone | Injectable, topical | Severe inflammatory and autoimmune mucosal conditions |
+| Hydrocortisone | Topical creams and ointments | Mild inflammation, localized lesions, sensitive areas |
+| Beclomethasone | Aerosol, topical solutions | Recurrent aphthous stomatitis |
 
-## 3. Clinical Applications
-- **Oral Lichen Planus (OLP)**: topical clobetasol or triamcinolone first-line; systemic prednisolone for severe erosive
-- **Recurrent Aphthous Stomatitis**: topical triamcinolone/betamethasone
-- **Post-surgical edema**: dexamethasone 4–8mg PO/IM before/after extraction
-- **Pericoronitis**: short course dexamethasone + antibiotics
-- **Allergic reactions in dental office**: hydrocortisone IV (emergency)
-- **Temporomandibular joint**: intra-articular corticosteroid injection
+## 3. Guidance Given by the Authors
 
-## 4. Adrenal Insufficiency — Dental Risk
-- Patients on long-term systemic corticosteroids (>2 weeks at ≥5mg prednisolone/day): HPA axis suppression
-- Dental stress protocol: supplemental corticosteroid dose before major/stressful procedures
-- Hydrocortisone 25–50mg IV/IM for major oral surgery in steroid-dependent patients
+1. Assess history for contraindications (infection, diabetes, osteoporosis).
+2. Use the lowest effective dose for the shortest duration.
+3. For patients on long-term corticosteroids, ensure adequate steroid cover during major or stressful procedures (no regimen given).
+4. Watch for oral infection, which steroids can mask.
+5. Explain side effects and adherence.
+6. Taper after long-term use to avoid adrenal insufficiency.
+7. Schedule regular check-ups.
 
-## 5. Key Cautions
-- Overcautious prescription concern highlighted: many clinicians prescribe corticosteroids for minor extractions without indication
-- Systemic side effects of long-term use: osteoporosis, diabetes, hypertension, immunosuppression
-- Short-course single doses (dexamethasone 4–8mg) for post-op: minimal systemic risk
+## 4. Limitations
+- No search methods, no doses, no evidence grading.
+- **Correction (2026-12-23)**: the earlier page listed specific regimens (for example dexamethasone 4–8 mg, prednisolone 40–60 mg/day, hydrocortisone 25–50 mg, 100 mg and 200 mg, triamcinolone 10–20 mg), a relative-potency table and a "≥5 mg/day for >2 weeks" threshold. The paper contains none of these. Do not trace any dose to this review.
