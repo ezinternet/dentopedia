@@ -20,6 +20,7 @@ source_wiki:
   - wiki/sinus-lift/lateral/kozuma-2017-chronic-sinusitis-sinus-augmentation-infection.md
 tags: [sinus-lift, perforation, risk-calculator, interactive]
 note: "의사결정 보조 도구. 가중치는 보고된 효과크기(HR/OR)를 순서화한 휴리스틱이며 예측 타당도는 RCT 미검증. 2026-07-13 재검증: wang-2023 흡연 근거(OR 1.58, 95% CI 1.10–2.25)는 수치 변경 없음 — 흡연 가중치(+2) 유지. 2026-09-09 source_wiki 동기화: 격벽 Yang 2024 OR>2 추가, 다수치 결손 HR 68.09 정밀도, Sala 2024 실패율 2.1% 추가, 부비동염 권고에 Nam 2014(>4mm 돌출 역치)·Park 2024(막절개 동시 배액 대안) 반영. 2026-10-06 재검증: odontogenic-maxillary-sinusitis-overview 2026-09-29 커밋 확인 — paper count·source_papers 메타데이터 수정만, 임상 수치 변경 없음."
+# updated 2026-12-23: Gulec 2025 치조정 거리 16mm는 평균값(SD 약 3.5mm)임을 명시, 환자별 CBCT 기준으로 변경
 ---
 -->
 <!DOCTYPE html>
@@ -79,7 +80,7 @@ note: "의사결정 보조 도구. 가중치는 보고된 효과크기(HR/OR)를
   var HK='_cr_h_2026_06_12_sinus_perforation_risk_calcul';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261121-v1';
+  const PAGE_VERSION='20261223-v1';
   var VK='_cr_v_2026_06_12_sinus_perforation_risk_calcul';
   try{
     var sv=localStorage.getItem(VK);
@@ -253,7 +254,7 @@ function recsFor(){
     r.push(['warn','SFE 연기 + 이비인후과 선평가·치료(절대금기 확인)','술전 만성 부비동염 = 술후 감염·임플란트 실패 최강 예측(p=0.007) — Kozuma 2017; 자연공 폐쇄·중비도 농배출·진균증은 ENT 선치료 절대금기 — Kim 2019/Craig 2024; 기식립 임플란트 &gt;4 mm 돌출 시 부비동염 위험(Nam 2014); ENT 협진 거부 시 대안: 의도적 막절개 동시 배액·이식·식립 — 1년 추적 100% 생존·부비동염 0(Park 2024, n=2 흡연자)']);
   }
   if(state.psaa){
-    r.push(['','창 상연을 PSAA 하방으로 낮추거나 우회','골내형 PSAA 63%·치조정 ~16mm — Gulec 2025, 출혈 합병증 예방']);
+    r.push(['','창 상연을 PSAA 하방으로 낮추거나 우회','골내형 PSAA 63%. 치조정까지 평균 ~16mm지만 표준편차가 약 3.5mm라 더 낮은 혈관도 많음 — 평균값이 아니라 환자별 CBCT 위치로 창 높이 결정 (Gulec 2025)']);
   }
   if(state.omc){
     r.push(['','술전 CBCT로 OMC(자연공) 개존 평가','OMC 변이가 점막비후·골공폐쇄와 유의 연관 — Gulbey 2026; 자연공이 진짜 협진 기준 — Kim 2019']);
