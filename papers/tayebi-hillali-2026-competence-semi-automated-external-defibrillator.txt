@@ -1,93 +1,165 @@
 Title: Competence in the use of a semi-automated external defibrillator among undergraduate dental students: evaluation and proposal for improvement
-Authors: Tayebi-Hillali H, Aballe M, Santana D, Varela-Aneiros I, Diniz-Freitas M, Diz-Dios P
-PMID: 42919346
-PMC: PMC13692938
-DOI: 10.1186/s12909-026-10025-z
-Journal: BMC Medical Education (BMC Med Educ)
-Year: 2026, published 2026-07-27
+ID[pmid]: 42919346
+ID[pmc]: PMC13692938
+ID[doi]: 10.1186/s12909-026-10025-z
+License: licenses/by-nc-nd/
+Source: PubMed Central full text (JATS body, tables kept; references omitted)
 
-Introduction
+## ABSTRACT
 
-The annual incidence of out-of-hospital cardiac arrest is estimated at 350,000 cases in Europe and 400,000 cases in the United States, with survival rates barely reaching 10%. Approximately 70-85% of these cardiac arrests are of cardiac origin.
+## Background
+The dental clinical setting is inherently stressful and may precipitate medical emergencies, including life-threatening cardiovascular events. Dentists carry both an ethical and legal responsibility to promptly recognize and effectively manage such situations. This responsibility demands not only training in cardiopulmonary resuscitation but also proficiency in the correct use of a semi-automatic external defibrillator. The present study aims to evaluate the competence of final-year dental students in operating a semi-automatic external defibrillator within a simulated scenario, to identify critical deficiencies in performance, and to determine the impact of providing clearer and more precise verbal instructions.
 
-The combination of conventional CPR with early defibrillation through an automated defibrillator, applied by trained non-healthcare professionals, significantly improves survival. More than 90% of out-of-hospital cardiac arrest episodes could potentially be reversed if defibrillation were delivered within the first minute; however, survival probability decreases rapidly over time (~10% decline per minute of delay).
+## Methods
+A group of final-year dental students from the University of Santiago de Compostela, Spain, participated in a simulation-based assessment using a simulation manikin involving a confirmed cardiorespiratory arrest scenario. In the first phase, students followed the conventional instructions provided by the semi-automatic external defibrillator. Based on the errors detected, a modified set of instructions was developed and applied in the second phase. Ten items, grouped into 3 categories—preparation, electrode placement and shock delivery, and post-shock actions—were evaluated.
 
-The dental clinical environment represents a particularly high-risk setting for medical emergencies, whose prevalence is increasing in parallel with population aging and widespread use of multiple medications. Retrospective surveys report prevalence of 0.5-2 medical emergencies per dentist per year. Incidence ranges from 3.7 per 100,000 outpatients (Japanese University Dental Hospital) to 37 per 100,000 (Australian Dental School). Syncope and hypoglycemia were most frequently reported emergencies. Although cardiac arrest incidence in dental practice is low (~0.003 events per dentist per year), consequences can be catastrophic if not managed promptly.
+## Results
+Of a total of 87 eligible students, 81 (93.1%) participated in the study. In the first phase, 42 students followed the conventional semi-automated external defibrillator instructions, whereas 39 students participated in the second phase using the modified instructions. Performance during the first phase was suboptimal: in 8 out of 10 assessed items, fewer than 10% (range 0-9.5%) of learners correctly completed the required actions. The median time to shock delivery was 143 s (95% CI 129–156 s). In the second phase, significant improvements were observed compared to the first phase in the following items: device activation (p < 0.001), adherence to instructions (p < 0.001), electrode connection (p = 0.006), and safety check prior to shock delivery (p < 0.001). The median time to shock delivery decreased to 116 s (95% CI 107–124 s) (p < 0.001).
 
-The study aims to: (1) evaluate practical competence of final-year dental students in operating an AED in simulated environment, (2) develop alternative instruction set based on identified deficiencies, and (3) assess impact of modified instructions. Secondary objectives: influence of sex and prior training on performance.
+## Conclusions
+Dental students demonstrate insufficient preparedness for the use of a semi-automatic external defibrillator. However, the provision of clearer verbal instructions markedly improves performance. These findings support the integration of specific training on the use of the semi-automatic external defibrillator into the dental curriculum.
 
-Methods
+## Introduction
+The annual incidence of out-of-hospital cardiac arrest is estimated at 350,000 cases in Europe [1] and 400,000 cases in the United States [2], with survival rates barely reaching 10% [3]. Approximately 70–85% of these cardiac arrests are of cardiac origin [4].
+It has been demonstrated that the combination of conventional cardiopulmonary resuscitation (CPR) with early defibrillation through an automated defibrillator, applied by trained non-healthcare professionals, significantly improves survival in patients experiencing out-of-hospital cardiac arrest [5]. More than 90% of these episodes could potentially be reversed if defibrillation were delivered within the first minute; however, survival probability decreases rapidly over time, with an estimated 10% decline for every minute of delay [6].
+These data highlight the importance of ensuring the availability of semi-automatic external defibrillators (AEDs) in all clinical settings, as well as providing ongoing, specific training in their use [7].
+Defibrillation consists of delivering an electrical impulse to the heart, depolarizing all myocardial cells simultaneously to produce a transient cessation of cardiac activity, thereby allowing the heart’s natural pacemaker—the sinoatrial node—to reestablish normal sinus rhythm [8]. The AED is a portable device designed to diagnose and treat cardiac arrest, as well as two specific arrhythmias: pulseless ventricular tachycardia—characterized by ineffective electrical and mechanical activity—and ventricular fibrillation, in which the heart exhibits disorganized electrical activity without effective mechanical contraction [9]. However, some AED models do not detect whether the patient has a pulse and therefore deliver shocks only in cases of ventricular fibrillation.
+In several countries, including Spain, AEDs can be operated by laypersons in out-of-hospital emergencies, regardless of specialized training, since the device is designed to be user-friendly and relies on verbal, visual, and auditory prompts to guide the rescuer [9]. Being semi-automatic, the device requires the user to press a button to deliver the shock, which constitutes the main difference from the fully automatic external defibrillator, where the shock is administered without user intervention [8].
+The dental clinical environment represents a particularly high-risk setting for medical emergencies, whose prevalence is increasing in parallel with population aging and the widespread use of multiple medications to treat chronic diseases such as cardiovascular conditions and diabetes [10]. Retrospective surveys among dental practitioners have reported a prevalence of between 0.5 and 2 medical emergencies per dentist per year [11, 12]. The reported incidence of medical emergencies ranges from 3.7 per 100,000 outpatients attending a Japanese University Dental Hospital [13] to 37 per 100,000 outpatients treated at an Australian Dental School [14]. Syncope and hypoglycemia were the most frequently reported emergencies [10]. Although the incidence of cardiac arrest in dental practice is low [10], with an estimated frequency of approximately 0.003 events per dentist per year of practice [10, 11], its consequences can be catastrophic if not managed promptly [15].
+Dental professionals have both an ethical and legal obligation to recognize and manage medical emergencies occurring in the dental clinic [15]. More than two decades ago, the American Dental Association (ADA) granted its Seal of Acceptance to certain defibrillators specifically designed for use by lay rescuers [16]. Consequently, all oral healthcare personnel, are strongly encouraged to remain up to date with CPR guidelines and to be competent in the appropriate use of defibrillators to assist victims of cardiac arrest [17]. In Spain, legislation governing the availability of AEDs in dental clinics varies across Autonomous Communities. Nevertheless, there is a general trend toward mandatory availability, particularly in clinics where surgical procedures or sedation are performed. This applies in Galicia (an Autonomous Community in northwestern Spain), where the present study was conducted.
+The present study aims to evaluate the practical competence of final-year dental students in operating a AED in a simulated environment and, based on the deficiencies identified in the device’s voice prompts, to develop an alternative set of instructions and assess its impact. Secondary objectives included assessing the influence of sex and prior training in basic life support and/or AED use on performance.
 
-Design: Simulation-based assessment study, OSCE-style format. Conducted during academic years 2023-2024 (Phase 1) and 2024-2025 (Phase 2).
+## Materials and methods
+The study protocol was reviewed and approved by the Bioethics Committee of the University of Santiago de Compostela. The activities were conducted during the 2023–2024 and 2024–2025 academic years.
 
-Setting: University of Santiago de Compostela, Spain (Faculty of Dentistry). Bioethics Committee approved.
+## Learners (participants)
+Inclusion criteria were: being enrolled in the final year of the Dentistry degree program at the University of Santiago de Compostela (Spain), having no physical limitation preventing kneeling for up to 10 min, and providing voluntary consent to participate.
+Sociodemographic variables collected from each learner included sex, age, and previous training in basic life support and first aid.
 
-Participants: Final-year dental students. Inclusion: enrolled in final year, no physical limitation preventing kneeling, voluntary consent.
+## Materials
+The simulation based training scenario was conducted with the following equipment: a training AED Philips HeartStart FRx (Philips Ibérica, Madrid, Spain); AED electrodes for adults (Philips HeartStart FRx SMART II) and for children (Philips FR2 S/2 HeartStart); a Little Anne QCPR resuscitation manikin (Laerdal España, Madrid, Spain), fitted with a wet T-shirt and a metallic necklace to reproduce a more realistic context; scissors (to cut the T-shirt if necessary); and absorbent paper (to dry the manikin’s chest).
 
-Equipment: Training AED (Philips HeartStartFRx, Philips Ibérica), adult and pediatric electrodes, resuscitation manikin (Laerdal España) fitted with wet T-shirt and metallic necklace (realistic simulation context), scissors, absorbent paper.
+## Procedure
+The study employed a simulation-based assessment approach comparable to Objective Structured Clinical Examination (OSCE)-style formats, in which learners perform predefined clinical tasks within a standardized scenario and their performance is evaluated using predefined assessment criteria. The simulation procedure was designed and developed by two of the researchers (MDF and PDD), who have more than 15 years of experience in OSCE formats. The activity was supervised by a single simulation facilitator (MA) trained in CPR. Before starting the simulation, learners were given the following instructions: use and arrangement of the materials were at their discretion; manipulation of the AED was exclusively their responsibility; all materials were disposable except for the manikin and the AED; the simulation facilitator acted as a non-intervening second rescuer and never handled the AED; the simulation facilitator performed only those resuscitation actions explicitly requested by the learner, maintaining them until new instructions were provided, including CPR maneuvers when deemed appropriate (consequently, these actions were not included in the evaluation, as they were performed by the simulation facilitator rather than by the student); no verbal cues or stress-inducing prompts were provided; and all questions related to the exercise had to be raised prior to beginning the simulation.
+The simulation reproduced a scenario of confirmed cardiorespiratory arrest. The student, assisted by the simulation facilitator acting as a second rescuer, was required to intervene on a manikin prepared with a wet T-shirt and metallic necklace to simulate a more realistic clinical context. To standardize the setting, it was assumed that the AED had already been brought to the victim and that emergency services had been activated. At that point, the exercise began, and a stopwatch was activated to record the time elapsed until the first shock was delivered.
+The study was conducted in two phases. In the first phase (academic year 2023–2024), the performance and knowledge of final-year dental students in using the AED were evaluated with the conventional voice prompts of the device recorded by the simulation facilitator in a simulated practical scenario (Table 1). In the first phase, the duration of the recorded instructions was 22 s. In the second phase (academic year 2024–2025), using the same evaluation criteria, the effectiveness of a modified set of instructions—designed on the basis of errors identified in the first phase—was assessed with a new group of final-year dental students (Table 2); in this phase, the instructions were delivered through a message recorded by the simulation facilitator, following the structure of the device’s original voice prompts, and lasting 80 s. In order to minimize the risk of confounding variables, the simulation scenario was set up in a dental operatory of the University Dental Clinic, equipped with standard dental equipment and routinely used by students for their daily clinical training. Both phases of the study were conducted in the same operatory.
 
-Procedure: Simulated cardiorespiratory arrest scenario. Simulation facilitator acted as non-intervening second rescuer. Stopwatch measured time to first shock delivery.
+[TABLE] Table 1 Conventional recorded instructions in the Phillips HeartStartFRx training model (Philips Ibérica, Madrid, Spain) were used during the first phase of the simulation
+• Plug the connector into the main port.• Apply the electrodes to the patient’s bare chest.• While analyzing the cardiac rhythm, DO NOT touch the patient.• A shock is recommended; charge the device.• Deliver a shock now.• A shock is not recommended.
 
-Phase 1 (2023-2024): Conventional AED voice prompts (Philips device), 22-second instructions.
-Phase 2 (2024-2025): Modified longer instructions (80 seconds), developed based on errors identified in Phase 1.
 
-Assessment tool (10 items, 3 domains):
-- Preparation (4 items): turn on AED, check battery, follow verbal instructions, connect electrodes to monitor
-- Electrode Placement and Shock Delivery (4 items): place electrodes on bare dry chest, remove rescuers during analysis, ensure no contact before shock, deliver shock when indicated
-- Post-shock Actions (2 items): immediately resume CPR, reevaluate patient at 2 minutes
 
-Competence criterion: 100% of critical steps completed correctly.
 
-Statistical analysis: Chi-square/Fisher's exact test for categorical variables. Mann-Whitney U test for time to shock delivery (non-parametric).
+[TABLE] Table 2 Compared with those provided by the Phillips HeartStartFRx training model (Philips Ibérica, Madrid, Spain), modified instructions were used during the second phase of the simulation
+Power On | Turn on the device and ensure the battery is charged. If not, a red X or light will appear in the upper-right corner of the device. Is the device on?
+Connector | Select the electrodes you will use, adult or pediatric. The electrodes are attached to cables that converge in a connector, which must be plugged into the female port of the semi-automatic external defibrillator.
+Electrodes | Ensure the patient’s bare chest is completely dry and free of collars or other metallic objects.Remove the protective plastic from the electrodes and place them according to the diagrams on the adhesive pads.
+Analysis | The defibrillator will announce: “Analyzing cardiac rhythm. Do not touch the patient.” At this point, stop chest compressions and ensure that no one is in contact with the patient.
+Charging | If the defibrillator says, “Shock not advised,” continue cardiopulmonary resuscitation without removing the device and follow further instructions from the device.If the defibrillator says, “Shock advised…charging the device,” wait until the shock button light illuminates and the device emits a continuous beep.
+Shock | When the device announces, “Deliver a shock now,” ensure that no one is touching the patient, checking from head to toe, then press the shock button.
+Post-shock Care | After delivering the shock, continue cardiopulmonary resuscitation without removing the defibrillator, following all instructions given by the device until emergency services arrive.
 
-Results
 
-Phase 1 (2023-2024): n=42 students (93.3% participation; 33F, 9M)
-- Prior BLS/AED training: 14.2% (6/42)
-- No university-led BLS training during degree: 85.7%
-- Performance: In 8 of 10 items, <10% (range 0-9.5%) correctly completed required actions
-- Battery check: 0% compliance
-- Turned on AED correctly: 4.8%
-- Electrode connection to monitor: 80.9%
-- Delivered shock: 59.5%
-- Median time to shock delivery: 143 s (95% CI 129-156 s)
 
-Phase 2 (2024-2025): n=39 students (31F, 8M)
-- Prior BLS/AED training: 7.6% (3/39)
-- No university-led BLS training: 92.3%
 
-Comparative results (Phase 1 vs Phase 2):
-| Item | Phase 1 | Phase 2 | p-value |
-|---|---|---|---|
-| Power On | 4.7% | 100% | <0.001 |
-| Check Battery | 0% | 61.5% | <0.001 |
-| Follow Instructions | 4.7% | 97.4% | <0.001 |
-| Electrode Connection to Monitor | 80.9% | 100% | 0.006 |
-| Electrode Placement on Patient | 7.1% | 87.1% | <0.001 |
-| Remove Rescuers | 14.2% | 87.1% | <0.001 |
-| Do Not Touch Patient | 7.1% | 46.1% | <0.001 |
-| Deliver Shock | 59.5% | 76.9% | 0.150 |
-| Resume CPR | 9.5% | 7.6% | 1.000 |
-| Reevaluation | 9.5% | 0% | 0.117 |
-| Time to shock delivery | 143 s | 116 s | <0.001 |
+## Evaluation tool
+The simulation-based assessment instrument was adapted from a previous study [18] and comprised ten items distributed into 3 domains: preparation (4 items), electrode placement and shock delivery (4 items), and post-shock actions (2 items), as detailed in Table 3.
 
-Key findings:
-- Modified instructions reduced time to shock delivery by 27 s (143→116 s, p<0.001)
-- Post-shock CPR resumption remained poor in both phases (9.5% vs 7.6%, p=1.000)
-- Post-shock reevaluation: 9.5% in Phase 1, 0% in Phase 2 (neither significant)
-- No significant sex differences in overall performance
-- Prior BLS/AED training did not guarantee competence
+[TABLE] Table 3 Evaluated variables in the use of the Phillips HeartStartFRx training model (Philips Ibérica, Madrid, Spain) during the simulation
+Preparation | • Turn on the semi-automatic external defibrillator.• Check the battery status.• Follow the verbal instructions provided by the defibrillator.• Correctly connect the electrodes to the defibrillator monitor.
+Electrode Placement and Shock Delivery | • Properly place the electrodes on the patient’s bare chest (no clothing, dry, and free of metallic objects).• Remove yourself and the second rescuer when the defibrillator announces, “Analyzing cardiac rhythm.”• Ensure that no one is touching the patient when a shock is advised.• Deliver the shock when the defibrillator indicates, confirmed by the illuminated light and continuous sound.(Record the elapsed time until shock delivery.)
+Post-shock Actions | • Immediately resume cardiopulmonary resuscitation unless the defibrillator advises otherwise (chest compressions and ventilation).• Check the patient again at two minutes according to the defibrillator’s subsequent analysis.
 
-Discussion
 
-Ideal time to shock delivery should not exceed 1 minute (90 s accepted minimum). Median of 143 s in Phase 1 (>2 min) is concerning. Similar findings reported by Breuer et al. (time from opening defibrillator to rhythm analysis already approached 1 min). Modified instructions were longer but resulted in shorter time, probably reflecting reduced extraneous cognitive load.
 
-Similar deficiencies in other European countries: Belgium, Poland, Italy, Greece (~half of surveyed dentists had not received specific undergraduate BLS/AED training).
+Consistent with standard practices in training and competency assessments, learners were considered to have achieved adequate competence in AED use only when 100% of the critical steps were completed correctly.
 
-ILCOR recommendations: periodic refresher training, preferably incorporating simulation- and manikin-based practice every 12-24 months for long-term retention.
+## Statistical analysis
+Measures of central tendency and dispersion were calculated. The number and percentage of learners who successfully completed each item were reported, as well as the median and 95% confidence interval for non-parametric variables. Differences in categorical variables between learners from both phases were analyzed using the Chi-square test or Fisher’s exact test, depending on expected frequencies. Data regarding the time elapsed until shock delivery among the two group were found to be nonparametric and were analyzed using the Mann-Whitney U test.
 
-Limitations: Convenience sample, no sample size calculation, marked sex imbalance (~1 male per 5 students), simulation duration limited reevaluation assessment, AED model-specific results.
+## Results
+Most learners were female, aged 22–23 years, and had no prior training in CPR or AED use (Table S1). No differences in sociodemographic characteristics were observed between learners in the first phase and the second phase of the study.
 
-Conclusion
+## First phase of the study (academic year 2023–2024)
+Of a total of 45 eligible students, 42 (93.3%) participated in this phase (33 women and 9 men). Only 6 learners (14.2%) reported previous training in basic life support and/or the use of an AED, whereas the remaining 36 (85.7%) had not received any university-led basic life support training during their degree.
+In 8 of the 10 items assessed, fewer than 10% (range 0-9.5%) of learners correctly completed the required actions (Table 4). None of the students checked the battery status of the device, and only 4.8% turned it on correctly. The highest compliance rates were observed in connecting the electrodes to the AED monitor (81%) and delivering the shock (59.5%). The median time to shock delivery was 143 s (95% CI 129–156 s).
 
-Dental students demonstrate insufficient preparedness for use of a semi-automatic external defibrillator. Provision of clearer verbal instructions markedly improves performance. Findings support integration of specific AED training into the undergraduate dental curriculum. Optimizing voice instructions should complement, not replace, structured training programs.
+[TABLE] Table 4 Comparative analysis of the performance of final-year dental students in the use of a semi-automatic external defibrillator when provided with conventional verbal instructions (academic year 2023–2024) versus modified instructions (academic year 2024–2025)
+Evaluated Item | Conventional Instructions (N = 42) | Modified Instructions (N = 39) | P value
+Power On | 2 (4.7%) | 39 (100%) | < 0.001ᵃ
+Check Battery | 0 | 24 (61.5%) | < 0.001ᵃ
+Follow Instructions | 2 (4.7%) | 38 (97.4%) | < 0.001ᵃ
+Electrode Connection to Monitor | 34 (80.9%) | 39 (100%) | 0.006ᵇ
+Electrode Placement on Patient | 3 (7.1%) | 34 (87.1%) | < 0.001ᵃ
+Remove Rescuers | 6 (14.2%) | 34 (87.1%) | < 0.001ᵇ
+Do Not Touch Patient | 3 (7.1%) | 18 (46.1%) | < 0.001ᵃ
+Deliver Shock | 25 (59.5%) | 30 (76.9%) | 0.150ᵇ
+Resume Cardiopulmonary Resuscitation | 4 (9.5%) | 3 (7.6%) | 1.000ᵃ
+Reevaluation | 4 (9.5%) | 0 | 0.117ᵃ
+Time to shock deliveryc | 143 s(95% CI 129–156 s) | 116 s(95% CI 107–124 s) | < 0.001d
+[TABLE NOTE] A detailed description of each evaluated item is provided in Table 3The numbers and percentages shown in each cell correspond to learners who successfully completed the itemN number of learnersCPR cardiopulmonary resuscitationa: Fisher’s Exact Test; b: Chi-Square Test; c: Time to shock delivery is measured from the start of the simulation scenario until the first shock is administered; d: Mann-Whitney U test
+
+
+
+No significant sex-related differences were observed. None of the male learners turned on the device or resumed resuscitation immediately after the shock, whereas the percentage of female learners who delivered the shock correctly was 5.2 times higher than that of male learners (p = 0.060). Median time to shock delivery was 147 s for women and 130 s for men, although this difference did not reach statistical significance.
+Among the six learners with previous training in basic life support and/or AED use, only one correctly connected the electrodes and delivered the shock, and none performed patient reassessment or resumed cardiopulmonary resuscitation.
+
+## Second phase of the study (academic year 2024–2025)
+Of the 42 potential candidates, 39 participated in this phase (31 women and 8 men), of whom only 3 (7.6%) reported prior training in basic life support and/or AED use, whereas the remaining 36 (92.3%) had not received any university-led basic life support training during their degree.
+In this phase, where the modified set of verbal instructions was applied, substantial improvement was observed compared with the previous phase (Table 4). Items with compliance rates greater than 90% were device activation (p < 0.001), adherence to verbal instructions (p < 0.001), and correct electrode connection (p = 0.006). The items with the lowest compliance were ensuring that no one was in contact with the patient before shock delivery (46.2%; p < 0.001), immediate resumption of cardiopulmonary resuscitation after shock delivery (7.7%; p = 1.000), and rhythm reassessment after 2 min (0%; p = 0.117). The median time to shock delivery was 116 s (95% CI 107–124 s), representing an average improvement of 27 s compared with the first phase (p < 0.001).
+When comparing results between the two study phases, women showed significant improvement in the following items: device activation (p < 0.001), battery check (p < 0.001), adherence to instructions (p < 0.001), connection of electrodes to the monitor (p < 0.001), connection of electrodes to the patient (p < 0.001), withdrawal of rescuers (p < 0.001), ensuring no contact with the patient (p < 0.001), and shock delivery (p = 0.007). Male learners demonstrated significant improvement in device activation (p < 0.001), adherence to instructions (p < 0.001), connection of electrodes to the monitor (p < 0.001), connection of electrodes to the patient (p = 0.007), and withdrawal of rescuers (p < 0.001).
+Notable deficiencies were also observed among the three students with previous training in basic life support and/or AED use: one failed to check the battery status, another did not deliver the shock when indicated nor resumed resuscitation, and none performed patient reassessment.
+
+## Discussion
+According to the guidelines governing the European Degree in Dentistry, professionals must be competent in performing basic life support and in the use of defibrillation devices during cardiorespiratory arrest [19]. Simulation-based education programs have been shown not only to teach the technical skills required for AED use but also to significantly improve adherence to advanced life support protocols, enhance user confidence in stressful situations, and reduce both anxiety and response time [20]. However, the present study demonstrates that the overall competence of final-year dental students in using an AED is generally poor, although performance can be substantially improved by modifying the content of the device’s verbal instructions.
+In recent decades, there has been a sustained increase in both the incidence of medical emergencies in the dental setting and the availability of AEDs in dental clinics, together with a greater willingness among dental professionals to use them [21]. Nonetheless, important educational deficiencies persist. For example, a recent survey of dentists in Saudi Arabia revealed that, although 3% of respondents reported having used an automated defibrillator in a clinical situation, 46% admitted they were not familiar with its operation or had never received specific training [22].
+Consistent with our findings, a study conducted more than two decades ago at the University of Pittsburgh reported AED handling errors in 60% of first-year dental students and in 30% of third-year students, although only 10 learners were included in each group. Among the most common errors was failure to remove the patient’s clothing, partly attributed to the lack of clarity in the device’s instructions [23]. Subsequent studies identified additional frequent mistakes among final-year dental students, such as failing to ensure safety during shock delivery by maintaining contact with the patient or delivering a shock prematurely before the previous discharge was completed [24]. Unlike our cohort, however, other studies reported that learners did not interrupt CPR after shock delivery, which may be explained by the fact that all had received prior training in cardiovascular life support [24]. The low rate of CPR resumption after shock delivery may reflect a task completion bias, with learners perceiving the scenario as completed once the shock had been delivered. In addition, because the simulation facilitator acted as a second rescuer, students may have assumed that chest compressions would be restarted by the other team member, despite current European guidelines recommending immediate resumption of CPR after defibrillation [25].
+It has been suggested that the ideal time to shock delivery should not exceed one minute, with 90 s accepted as the minimum standard [26]. In contrast, the median time in the first phase of our study was over 2 min, consistent with the findings of Breuer et al., who reported that the time from opening the defibrillator package to the initiation of rhythm analysis already approached one minute [24]. This underscores the need to clearly specify the exact time intervals being measured to avoid bias. Although the modified AED instructions were longer, they resulted in a shorter time to shock delivery, probably reflecting reduced extraneous cognitive load due to clearer step-by-step instructions [27]. However, the duration of the modified instructions was relatively long, and a shorter version should be developed to avoid unnecessarily prolonging the overall time to defibrillation.
+Overall, our findings support previous evidence indicating that, when conventional voice prompts are followed in a simulated scenario, laypersons without adequate training are unable to use an AED effectively, particularly under stressful conditions [28]. The low proportion of students with previous AED training and the generally poor performance observed during the first phase of the present study further highlight persistent deficiencies in undergraduate preparation for medical emergencies. Unfortunately, similar findings have been reported in other European countries, including Belgium [29], Poland [30], Italy [31], and Greece [32], where approximately half of surveyed dentists acknowledged that they had not received specific undergraduate training in basic life support or AED use.
+Consequently, in line with European Union recommendations, it is imperative that dental curricula include structured training in medical emergencies and AED use [24]. Dental students’ confidence in their ability to perform basic life support has been shown not to predict their actual competence, further emphasizing the need for additional hands-on training, particularly in the use of AEDs [33]. Moreover, previous studies have demonstrated that dental students experience a decline in both theoretical knowledge and practical basic life support skills within two years of training; however, these competencies can be effectively maintained through periodic retraining during their undergraduate education [34].
+Many studies have highlighted the need to improve dental practitioners´ preparedness for medical emergencies through participation in basic life support courses and dedicated training programmes [25, 35]. Accordingly, international guidelines recommend that dentists undertake regular practical training, ideally on an annual basis, in the recognition and management of medical emergencies [25]. Furthermore, current International Liaison Committee on Resuscitation (ILCOR) recommendations emphasize the importance of periodic refresher training, preferably incorporating simulation- and manikin-based practice every 12–24 months, to ensure the long-term retention of resuscitation knowledge and skills [36].
+As previously suggested, the future development of AEDs should incorporate clearer and more precise instructions tailored for operators with little or no prior training [20]. Verbal instructions provided by AEDs have been shown to directly influence the quality of resuscitation performance [37]. Furthermore, modifications to AED voice-prompt protocols aimed at encouraging the immediate resumption of cardiopulmonary resuscitation have been associated with significant reductions in both pre-shock and post-shock pauses [38]. In this regard, the present study provides evidence that modifying AED verbal prompts significantly enhances operator performance and may represent a promising, low-cost strategy to facilitate device use by inexperienced rescuers. Nevertheless, optimizing voice instructions should not be regarded as a substitute for comprehensive life-support education. Rather, such technological improvements should complement structured training programs and periodic refresher courses, which remain the cornerstone of effective emergency preparedness and high-quality resuscitation practice.
+
+## Limitations
+This study has several limitations that should be considered when interpreting the results. A convenience sample was selected without calculating the sample size; however, the number of learners exceeded that of previously published series [24, 26], and no selection bias was present since 93% of final-year students agreed to participate voluntarily. Stratifying the results according to variables such as sex AED training would provide potentially biased information due to the marked imbalance in the sex distribution of the sample (approximately one male for every five learners). The same limitation applies to participants with previous training, particularly in the second phase of the study, where only three learners had prior AED training.
+The exercise was never interrupted, allowing students to continue the maneuver until completion. Furthermore, the assessment of rhythm reevaluation after two minutes was limited by the simulation’s duration, as the training device did not reach the re-analysis phase within the assessed scenario. Previous studies adopted the same approach but penalized errors by extending the duration of the procedure, for example by adding 15 s when clothing removal was omitted [26]. At the time of participation, students had not yet received specific training in basic life support. In the undergraduate curriculum of Spanish universities, such training does not include AED handling per se; however, specific AED training has been suggested to facilitate intervention success [26].
+The documentary sources used to develop the evaluation questionnaire were very limited, and the questionnaire itself was not validated [18]. Results might also vary depending on the device employed. Nevertheless, it has been shown that when learners use one defibrillator and repeat the same scenario 6 months later with a different device, performance remains effective, although the time to shock delivery increases [28].
+
+## Perspectives
+The findings of this study suggest that clearer and more descriptive AED prompts may facilitate effective device use by final-year dental students in simulated cardiac arrest scenarios. The completion of a simulation-based medical emergency curriculum in a dental clinical setting has been confirmed as an effective pedagogical tool for acquiring the knowledge, skills, and confidence required to manage such situations [39]. However, the effectiveness of simulation-based training is influenced by multiple variables, including scenario design, the setting in which the activity takes place, the simulation facilitators, the evaluation methods, and the selected assessment items [40]. Our findings underscore the need for regulatory bodies to modernize standard AED voice protocols based on human-factor testing.
+
+## Conclusion
+This study demonstrated, within a simulated medical emergency scenario, that the knowledge and skills of dental students in the use of AEDs are insufficient, highlighting the need to incorporate AED training into the undergraduate dental curriculum. Modifying the verbal instructions issued by the device into a clearer and more precise format proved to be an effective strategy to optimize adherence to critical procedures, particularly improving performance in tasks such as powering on the AED and correct electrode placement. Nevertheless, relevant deficiencies remain, especially regarding the execution of the post-shock sequence, although these deficiencies can be readily addressed through targeted educational interventions.
+Publisher’s note
+Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+
+## Acknowledgements
+Not applicable.
+
+## Clinical trial number
+Not applicable.
+
+## Authors’ contributions
+HTH, PDD and MDF were involved in the conception and design of the study. The acquisition of data was performed by MA, DS and IV. MA, IV and HTH analysed and interpreted the results. HTH, DS and IV drafted the article. PDD, MDF and HTH critically revised the manuscript for important intellectual content. All authors gave their final approval of the version to be submitted.
+
+## Funding
+Not applicable.
+
+## Data availability
+Data and materials will be provided by the authors upon request.
+
+## Declarations
+
+## Ethics approval and consent to participate
+This study was conducted in accordance with the Declaration of Helsinki and was approved by the Ethics Committee of the University of Santiago de Compostela, Spain (Reference number: 20240904.JMCM). The requirement for informed consent was waived by this Committee, as the study involved the use of anonymized data and posed minimal risk to learners. This waiver complies with national regulations as outlined in Spanish biomedical research legislation (Law 14/2007, of July 3, on Biomedical Research).
+
+## Consent for publication
+Not applicable.
+
+## Competing interests
+The authors declare no competing interests.
+
+## Abbreviations
+Cardiopulmonary resuscitation
+Automated External Defibrillator
+American Dental Association
