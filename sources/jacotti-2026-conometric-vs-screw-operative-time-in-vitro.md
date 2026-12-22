@@ -45,9 +45,9 @@ Screw-retained preferred for provisional restorations (faster delivery); conomet
 ## 2. Key Contributions
 
 - First time-comparison data between screw-retained and conometric for full-arch prostheses
-- Establishes optimal conometric activation torque: 15Ncm (no coping deformation; <10Ncm insufficient retention, >15Ncm causes deformation at lower values)
+- Establishes optimal conometric activation torque: 15Ncm (no coping deformation; results at other torques are not in the abstract)
 - Identifies inverse efficiency: screw faster delivery, conometric faster maintenance
-- Conometric approach more standardized and less operator-experience dependent
+- Authors state a prosthesis can be made in a less operator-dependent manner (no data in abstract)
 - Practical recommendation: screw-retained for provisionals, conometric for finals
 
 ## 3. Methodology
@@ -67,7 +67,6 @@ Screw-retained preferred for provisional restorations (faster delivery); conomet
 
 | Torque | Coping condition |
 |---|---|
-| 10–14 Ncm | Insufficient data / lower retention |
 | **15 Ncm** | **No coping deformation** — optimal activation |
 | >15 Ncm | Deformation observed |
 
@@ -82,7 +81,7 @@ Screw-retained preferred for provisional restorations (faster delivery); conomet
 
 ### Operator Dependence
 
-Conometric technique showed less variability between operators of different experience levels — the friction-fit activation is more standardized than torque-dependent screw placement.
+No operator-variability data are given in the abstract.
 
 ## 5. Clinical Interpretation
 
