@@ -13,47 +13,55 @@ source_collection: external
 tags: [botulinum-toxin, btx, tmd, meta-analysis, myofascial-pain]
 ---
 
+> [!warning] Correction (2026-12-22)
+> Until this date the page stated that BTX significantly reduced pain versus placebo. The paper concludes the opposite. The page was rewritten from the full text; the earlier GRADE rating, quality-of-life outcome, and TMD-subtype findings are not in the paper and were removed.
+
 ## Three-line Summary
-SR+MA (PLoS ONE 2024, King Khalid University) of BTX (types A and B) vs placebo/active comparator for TMD, searching PubMed/Embase/Cochrane CENTRAL/Scopus/Web of Science; extends the Zhu 2020 evidence base with RCTs published to 2024.
 
-BTX was significantly superior to placebo for pain reduction (VAS/NRS) across TMD subtypes, with the strongest and most consistent benefit in myofascial pain; modest MMO improvement found in disc-displacement subgroup analyses; quality-of-life outcomes included; GRADE certainty low to moderate; adverse effects transient and mild.
+SR+MA of 14 RCTs (395 patients; PubMed, Dimensions, Scopus, Google Scholar) of botulinum toxin (BTX) for temporomandibular disorders (TMD); four studies were pooled for pain and five for adverse events, all against placebo injections.
 
-BTX is an evidence-supported option for refractory TMD pain, particularly myofascial subtype; low-to-moderate GRADE certainty limits routine first-line use and aligns with the BMJ 2023 guideline's conditional recommendation for refractory cases.
+The authors conclude that BTX was not better than placebo for pain at 1, 3, or 6 months (MD −1.71, −1.53, −1.33), nor for adverse events, mouth opening, bruxism events, or maximum occlusal force.
+
+Point estimates favored BTX, and the reported 95% CIs at 1 and 3 months exclude zero, which conflicts with the stated non-significance; read it as "benefit not established", not as proof of no effect.
 
 ## 세줄요약
-PLoS ONE 2024 SR+MA (킹칼리드대학교): BTX(A·B형) vs 위약/활성 대조군, PubMed·Embase·Cochrane CENTRAL·Scopus·Web of Science 검색; Zhu 2020 이후 RCT 포함해 근거 기반 확장.
 
-BTX가 TMD 여러 아형에서 위약 대비 통증(VAS/NRS) 유의하게 감소; 효과 가장 일관된 아형은 근막통증형; 디스크변위형 하위분석에서 최대개구량(MMO) 소폭 개선; QoL 결과 포함; GRADE 근거 확실성 낮음~중등; 부작용 경미·일시적.
+턱관절장애 (Temporomandibular Disorders, TMD)에 대한 보툴리눔독소 (Botulinum Toxin, BTX)의 무작위시험 14편(395명) 체계적 고찰·메타분석; 통증은 4편, 이상반응은 5편을 위약 주사와 비교해 통합.
 
-BTX는 불응성 TMD 통증(특히 근막통증형)에 근거 지지된 치료 선택지; 낮음~중등 GRADE 확실성은 1차 일상 사용보다 불응성 환자에 제한적 사용을 지지하며, BMJ 2023 가이드라인의 조건부 권고와 일치.
+저자 결론: 1·3·6개월 통증(평균차 −1.71, −1.53, −1.33) 모두 위약보다 낫지 않았고, 이상반응·개구량·이갈이 횟수·최대 교합력도 차이 없음.
+
+점추정치는 BTX 쪽이고 1·3개월 95% 신뢰구간은 0을 포함하지 않아 "비유의"라는 본문과 어긋난다. "효과 없음"이 아니라 "이득이 입증되지 않음"으로 읽어야 한다.
 
 ## Summary
-This 2024 systematic review and meta-analysis from King Khalid University, published in PLoS ONE, provides the most current comprehensive synthesis of 보툴리눔독소 (Botulinum Toxin, BTX) effectiveness for 악관절증 (TMD). The study incorporates trials published after Zhu et al. (2020) and confirms BTX is significantly superior to placebo for pain reduction across TMD subtypes, with effect most pronounced in myofascial pain. Modest MMO improvement was found in disc displacement subgroups in some analyses. GRADE certainty was rated low to moderate. The review consolidates BTX as an evidence-supported option for refractory TMD pain.
+
+Saini and colleagues pooled placebo-controlled trials of BTX for TMD. Their meta-analysis did not establish a pain benefit at any time point, and the secondary outcomes did not differ from placebo or other treatments. Only four small studies entered the pain analysis. The authors ask for more high-quality RCTs. The result does not support BTX as a routine TMD treatment.
 
 ## Key Contributions
-- Most up-to-date SR+MA of BTX for TMD (2024); extends evidence base of Zhu 2020
-- Confirms pain benefit across TMD subtypes, not only myofascial
-- Identifies emerging MMO benefit in some disc displacement subgroups
-- Includes quality-of-life outcomes — broader perspective than earlier reviews
-- GRADE certainty assessment: low to moderate
+
+- Null authors' conclusion for pain, mouth opening, bruxism events, occlusal force, and adverse events
+- Shows how thin the poolable placebo-controlled base is (four studies for pain)
 
 ## Methodology
-- Search: PubMed, Embase, Cochrane CENTRAL, Scopus, Web of Science
-- Inclusion: RCTs and controlled trials; BTX (types A and B) vs. placebo/active comparator
-- Primary: pain (VAS/NRS), MMO (mm)
-- Secondary: muscle tenderness, jaw function, QoL
-- Random-effects meta-analysis; subgroup by TMD subtype and dose
-- Cochrane RoB 2.0; GRADE
+
+- Databases: PubMed, Dimensions, Scopus, Google Scholar; 14 RCTs, 395 patients
+- Risk of bias: RoB 2; authors describe low to moderate quality of evidence
+- Primary outcome: pain (VAS); mean differences and risk ratios, random effects
 
 ## Results
-- BTX significantly > placebo for pain reduction (consistent with Zhu 2020)
-- Myofascial TMD: strongest and most consistent pain benefit
-- Disc displacement with pain: some MMO improvement in subgroup analyses
-- Arthralgia: limited dedicated trials
-- Adverse effects: transient and mild
-- GRADE: low to moderate certainty overall
+
+| Follow-up | Pain, MD vs placebo (95% CI) | p / I² as printed | Authors' reading |
+|---|---|---|---|
+| 1 month | −1.71 (−2.87 to −0.5) | 0.37 / 0% | not significant |
+| 3 months | −1.53 (−2.80 to −0.27) | 0.15 / 47% | not significant |
+| 6 months | −1.33 (−2.74 to 0.77) | 0.15 / 51% | not significant |
+
+- Adverse events: RR 1.34 (0.48–6.78) at 1 month and 1.17 (0.54–3.88) at 3 months, not significant.
+- Several individual trials reported larger pain reductions with BTX than with placebo.
+- **Internal inconsistency**: the 1- and 3-month intervals exclude zero although the text calls them non-significant. The printed p values sit beside I² and may be heterogeneity tests (our reading; the paper does not say so).
 
 ## Related Papers
-- [[tmj/zhu-2020-btx-painful-tmd-sr-ma]] — earlier SR+MA this study updates and extends
-- [[botulinum-toxin/serrera-figallo-2020-botulinum-toxin-orofacial-review]] — practical orofacial BTX application guide
-- [[tmj/bmj-2023-tmd-chronic-pain-management-guideline]] — conditional recommendation supports BTX for refractory cases
+
+- [[tmj/zhu-2020-btx-painful-tmd-sr-ma]] — earlier SR+MA (20 RCTs, 6 pooled) that found BTX better than placebo for myofascial pain; opposite conclusion
+- [[botulinum-toxin/desantana-2026-botulinum-toxin-type-myogenous-temporomandibular]] — RCT-only SR, no consistent superiority over saline; same direction
+- [[tmj/ma-2026-comparison-ranking-interventions-tmd]] — NMA, BTX interval crosses the null; same direction
+- [[tmj/bmj-2023-tmd-chronic-pain-management-guideline]] — guideline context
