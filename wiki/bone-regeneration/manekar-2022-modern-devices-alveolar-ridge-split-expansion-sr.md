@@ -24,7 +24,7 @@ relations:
 
 PROSPERO-registered SR+MA (24 studies: 22 cohort + 2 RCT; 1287 implants in 634 patients; GRADE very Low) comparing modern alveolar ridge split and expansion (ARSE) devices — ultrasonographic/piezo (USG) vs motorized ridge expander (MRE) — for horizontally deficient (2–6 mm) ridges.
 
-USG achieved greater ridge width gain than MRE (3.40 vs 2.83 mm, p<0.0001) but overall implant survival was equivalent (~98.42% USG vs ~98.97% MRE; pooled 98.07%); high heterogeneity in width gain (I²>96%) limits pooled estimates.
+USG achieved greater ridge width gain than MRE (3.40 vs 2.83 mm, p<0.0001) but implant survival was similar (~98.42% USG vs ~98.97% MRE; pooled 98.07%); high heterogeneity in width gain (I²>96%) limits pooled estimates.
 
 USG suits osteo-mobilization with delayed implant placement; MRE suits minimally-invasive crestal osteo-condensation with immediate implant placement — device selection should follow the intended split biology, not width gain alone.
 
@@ -32,7 +32,7 @@ USG suits osteo-mobilization with delayed implant placement; MRE suits minimally
 
 PROSPERO 등록 SR+MA(24편: 코호트 22+RCT 2, 634명·1287 임플란트, GRADE 매우 낮음): 수평결핍(2–6 mm) 치조제에서 초음파/피에조(Ultrasonographic/piezo, USG) vs 전동치조제확장기(Motorized Ridge Expander, MRE) 비교.
 
-USG 골폭 증가 3.40 mm vs MRE 2.83 mm (p<0.0001); 임플란트 생존율은 동등(USG ~98.42%, MRE ~98.97%, 전체 98.07%); 골폭 증가 이질성 높음(I²>96%).
+USG 골폭 증가 3.40 mm vs MRE 2.83 mm (p<0.0001); 임플란트 생존율은 비슷(USG ~98.42%, MRE ~98.97%, 전체 98.07%); 골폭 증가 이질성 높음(I²>96%).
 
 USG는 지연 식립 골이동술(Osteo-Mobilization, OM), MRE는 즉시 식립 최소침습 골응축(Crestal Osteo-Condensation, CO-OC)에 적합 — 기기 선택은 원하는 분할 생물학에 따라 결정.
 
@@ -40,7 +40,7 @@ USG는 지연 식립 골이동술(Osteo-Mobilization, OM), MRE는 즉시 식립 
 
 Manekar et al. (2022, PROSPERO CRD42020213264) systematically reviewed the *device choice* for alveolar ridge split and expansion (ARSE) in horizontally deficient (2–6 mm) ridges, a gap left by prior reviews that catalogued devices without reporting outcomes. From 1020+10 records, PRISMA screening yielded **24 eligible studies (22 cohort + 2 RCT)**, totaling **1287 implants in 634 patients** (age 17–70 y, mean follow-up 13.23 months, ≥3 months minimum). The two dominant modern device families — **ultrasonographic/piezo (USG)** and **motorized ridge expander (MRE)** — were meta-analyzed (10 USG + 7 MRE articles).
 
-The clinical bottom line is a device-to-biology mapping: **USG is the precise osteotomy tool best suited to osteo-mobilization (OM)** (vertical + horizontal corticotomies, technique-sensitive, more buccal-fracture risk, typically delayed implant placement), whereas **MRE drives minimally invasive crestal-osteotomy + osteo-condensation (CO-OC)** with non-cutting low-speed expansion drills, permitting **immediate implant placement** and fewer surgical stages. Despite USG's larger width gain, survival is essentially equal between devices (~98%). GRADE certainty is **"very Low"** (observational-dominant, only 2 small RCTs, no direct conventional-vs-modern comparison).
+The clinical bottom line is a device-to-biology mapping: **USG is the precise osteotomy tool best suited to osteo-mobilization (OM)** (vertical + horizontal corticotomies, technique-sensitive, more buccal-fracture risk, typically delayed implant placement), whereas **MRE drives minimally invasive crestal-osteotomy + osteo-condensation (CO-OC)** with non-cutting low-speed expansion drills, permitting **immediate implant placement** and fewer surgical stages. Despite USG's larger width gain, survival is similar between devices (~98%). GRADE certainty is **"very Low"** (observational-dominant, only 2 small RCTs, no direct conventional-vs-modern comparison).
 
 ## Key Contributions
 
