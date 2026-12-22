@@ -17,13 +17,13 @@ Demonstrates an integrated digital dentistry workflow — CBCT-guided implant su
 
 (Line 1: Case report — single 78-year-old Korean female with severely reduced OVD due to multiple tooth loss and generalized attrition, treated at Seoul National University Prosthodontics.)
 (Line 2: OVD raised 2.5 mm guided by freeway space 7 mm, Willis measurement, and phonetics; 10 implants placed with CBCT-fabricated surgical guides; CAD/CAM PMMA provisionals produced without chairside occlusal adjustment; final full-arch zirconia restorations achieved canine guidance right / group function left.)
-(Line 3: Digital workflow — particularly the scan-merge of provisional + abutment models — eliminated intraoral occlusal adjustment at final delivery; night-guard prescribed for long-term protection; follow-up duration not specified.)
+(Line 3: Digital workflow — particularly the scan-merge of provisional + abutment models — allowed provisional delivery without occlusal adjustment; final restorations were adjusted on the articulator before seating; night-guard prescribed for long-term protection; follow-up duration not specified.)
 
 ## 세줄요약
 
 (줄1: 증례보고 — 다수의 치아 상실과 전반적 치아 마모로 수직고경이 감소된 78세 여성, 서울대학교 치과보철학교실 치료.)
 (줄2: 자유공극 7 mm·Willis 계측·발음 평가로 수직고경(Occlusal Vertical Dimension, OVD) 2.5 mm 거상; CBCT 기반 수술용 가이드로 임플란트 10개 식립; CAD/CAM PMMA 임시 보철물 장착 시 교합 조정 없이 원하는 교합 확보; 최종 지르코니아 수복 후 우측 상호보호교합·좌측 군기능교합.)
-(줄3: 스캔 합성(double-scan) 디지털 워크플로우로 최종 수복 시 구강 내 교합 조정 불필요; 취침 시 나이트가드 처방; 추시 기간 미기술.)
+(줄3: 스캔 합성(double-scan) 디지털 워크플로우로 임시 수복물은 교합 조정 없이 장착, 최종 수복물은 교합기에서 조정 후 장착; 취침 시 나이트가드 처방; 추시 기간 미기술.)
 
 ## 1. Document Information
 - **Journal**: J Korean Acad Prosthodont 2019;57(4):456-66
@@ -34,7 +34,7 @@ Demonstrates an integrated digital dentistry workflow — CBCT-guided implant su
 - Systematic OVD determination protocol combining freeway space (~7 mm), Willis anthropometric measurement, and phonetic assessment — resulting in 2.5 mm of OVD raise at the canine zenith level
 - Full digital implant planning pipeline: CBCT + provisional model IOS scan merged in Implant Studio → OneGuide surgical guide → fully guided multi-implant surgery in partially dentate arch
 - Occlusal surface generation via N.A.T. (Naturgemäße Aufwachs-Technik) wax-up + N.F.R. (Natural Functional Reconstruction) with articulator condylar parameters derived from Arcus Digma 2 electronic jaw movement recording
-- Double-scan CAD/CAM workflow: provisional wax-up scan + abutment scan merged to replicate desired occlusal morphology and anterior guidance in PMMA provisionals, then transferred to final zirconia with no chairside adjustment
+- Double-scan CAD/CAM workflow: provisional wax-up scan + abutment scan merged to replicate desired occlusal morphology and anterior guidance in PMMA provisionals, then transferred to final zirconia, which was occlusally adjusted on the articulator before seating
 - Hybrid occlusal scheme: mutual protection (canine guidance) on natural tooth side, group function on implant-supported side — to distribute lateral loads away from single cantilever implant canine
 
 ## 3. Methodology and Architecture
