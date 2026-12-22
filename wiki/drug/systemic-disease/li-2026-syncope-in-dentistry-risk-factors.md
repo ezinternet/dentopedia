@@ -35,21 +35,24 @@ relations:
     target: drug/systemic-disease/jevon-2020-management-anaphylaxis-dental-practice-update
 ---
 
+> [!warning] Mislabelled secondary figures (checked 2026-12-22)
+> Li's "~75% triggered by local anaesthesia" and "39% before the procedure" (its ref. 18, Tables 3-4) match the **all-emergency** distribution of [[drug/medical-emergencies/alsebaei-2024-medical-emergencies-teaching-dental-hospital-saudi]] (n=300; every one of nine procedure percentages is identical). Only 62.3% of those events were syncope, and 75% is "after local anaesthesia" (timing), not "caused by" it. Do not cite either figure as a syncope statistic. The source match is inferred from the identical tables.
+
 ## Three-line Summary
 
 Narrative review of vasovagal syncope (VVS) in dental practice, synthesizing 5 databases (Google Scholar, EMBASE, PubMed, ScienceDirect, Cochrane; July 1997–October 2025) on etiology, trigeminocardiac/psychogenic pathophysiology, risk factors, prevention, P–CAB–D management, and recovery criteria.
-VVS accounts for more than 60% of reported dental-office emergency incidents and over 50% of all syncope cases; local anesthetic administration triggers approximately 75% of episodes, 39% occur before the procedure starts, and male adolescents are 2.69-fold more likely to faint after dental injection.
+VVS accounts for more than 60% of reported dental-office emergency incidents and over 50% of all syncope cases; the review also states that local anesthetic triggers ~75% of episodes and 39% precede the procedure (mislabelled all-emergency figures, see the warning above), and male adolescents are 2.69-fold more likely to faint after dental injection.
 Management is positioning-first (supine with legs level or slightly higher; Trendelenburg 15–30° controversial) with atropine 0.5 mg IV up to 3 mg for symptomatic bradycardia and ephedrine 5 mg IV (max 50 mg) for hypotension with heart rate >60/min; the evidence base is narrative and Tables 1–7 were missing from the extracted text.
 
 ## 세줄요약
 
 치과 진료에서의 미주신경성 실신 (Vasovagal Syncope, VVS)을 병인·삼차신경-심장 반사 (Trigeminocardiac Reflex, TCR)·정신성 병태생리·위험인자·예방·P–CAB–D 처치·회복 기준까지 통합한 서술적 고찰 (Narrative Review, 5개 데이터베이스, 1997년 7월–2025년 10월).
-VVS는 치과 응급 발생의 60% 이상, 전체 실신의 50% 이상을 차지하고 국소마취제 투여가 약 75%의 삽화를 유발하며 39%는 시술 전에 발생, 남자 청소년은 치과 주사 후 실신 위험이 2.69배.
+VVS는 치과 응급 발생의 60% 이상, 전체 실신의 50% 이상을 차지하고 국소마취 유발 75%·시술 전 39%라는 수치도 제시하지만 이는 실신이 아닌 전체 응급의 분포를 잘못 라벨한 것이며(위 경고 참조), 남자 청소년은 치과 주사 후 실신 위험이 2.69배.
 처치는 체위 우선(앙와위, 다리를 머리와 같은 높이 또는 약간 높게; 제렌델렌부르크 체위 (Trendelenburg Position) 15–30°는 논란)이고 증상성 서맥에 아트로핀 (Atropine) 0.5 mg IV 최대 3 mg, 심박수 >60/min 저혈압에 에페드린 (Ephedrine) 5 mg IV 최대 50 mg; 근거는 서술적 고찰 수준이며 표 1–7은 추출 텍스트에 없었다.
 
 ## Summary
 
-This narrative review (J Dent Anesth Pain Med 2026;26(1):29-40) consolidates the dental-specific evidence on vasovagal syncope, the single most common medical emergency in dental practice. The authors searched five databases from July 1997 to October 2025 and organized the material into etiology, pathophysiology, clinical phases, predisposing risk factors, prevention, diagnosis, treatment, and recovery. Vasovagal syncope is reported to account for more than 60% of dental-office emergency incidents and over 50% of all syncope cases, with local anesthetic administration the dominant procedural trigger (approximately 75%), 39% of episodes occurring before treatment begins, and male adolescents carrying 2.69-fold the risk of female adolescents after dental injection. Two mechanisms are described: a trigeminocardiac reflex driven by maxillary (CN V2) and mandibular (CN V3) afferents, and a psychogenic neurocardiogenic reflex routed through the central nucleus of the amygdala. Management follows the P–CAB–D algorithm, with supine positioning (legs level or slightly elevated) preferred over Trendelenburg, oxygen 6–10 L/min for conscious and 10–15 L/min by bag-valve mask for unconscious patients, atropine 0.5 mg IV every 3–5 min (max 3 mg) for symptomatic bradycardia, and ephedrine 5 mg IV (max 50 mg) for hypotension with heart rate >60 beats/min. Clinically, the review's value is operational — triage thresholds (ASA III screening, age <10 or >40 with unexplained syncope needing urgent referral) and recovery criteria (>2 min to consciousness or >15–20 min for full recovery suggest an alternative diagnosis) — but it is not systematic and does not grade its evidence.
+This narrative review (J Dent Anesth Pain Med 2026;26(1):29-40) consolidates the dental-specific evidence on vasovagal syncope, the single most common medical emergency in dental practice. The authors searched five databases from July 1997 to October 2025 and organized the material into etiology, pathophysiology, clinical phases, predisposing risk factors, prevention, diagnosis, treatment, and recovery. Vasovagal syncope is reported to account for more than 60% of dental-office emergency incidents and over 50% of all syncope cases, with local anesthetic administration named as the dominant procedural trigger (approximately 75%) and 39% of episodes said to occur before treatment begins (both mislabelled, see the warning above), and male adolescents carrying 2.69-fold the risk of female adolescents after dental injection. Two mechanisms are described: a trigeminocardiac reflex driven by maxillary (CN V2) and mandibular (CN V3) afferents, and a psychogenic neurocardiogenic reflex routed through the central nucleus of the amygdala. Management follows the P–CAB–D algorithm, with supine positioning (legs level or slightly elevated) preferred over Trendelenburg, oxygen 6–10 L/min for conscious and 10–15 L/min by bag-valve mask for unconscious patients, atropine 0.5 mg IV every 3–5 min (max 3 mg) for symptomatic bradycardia, and ephedrine 5 mg IV (max 50 mg) for hypotension with heart rate >60 beats/min. Clinically, the review's value is operational — triage thresholds (ASA III screening, age <10 or >40 with unexplained syncope needing urgent referral) and recovery criteria (>2 min to consciousness or >15–20 min for full recovery suggest an alternative diagnosis) — but it is not systematic and does not grade its evidence.
 
 ## Key Contributions
 
@@ -74,8 +77,8 @@ Narrative (non-systematic) review. Databases: Google Scholar, EMBASE, PubMed, Sc
 | Dentists managing ≥1 syncope/year | 45% (mean 1.2 incidents/year) |
 | Feel inadequately prepared | ~36% |
 | Uncomplicated recovery time | 1–2 min |
-| Local anesthesia as trigger | ~75% of reported episodes |
-| Episodes before procedure starts | 39% |
+| Local anesthesia as trigger | ~75% as printed; mislabelled (all emergencies after local anaesthesia) |
+| Episodes before procedure starts | 39% as printed; mislabelled (all emergencies) |
 | Male adolescent post-injection risk | 2.69-fold vs female adolescents |
 | Highest-risk age band | males 16–35 years |
 | Orthostatic hypotension prevalence | ~20% of adults >60 years |
@@ -93,6 +96,8 @@ Narrative (non-systematic) review. Databases: Google Scholar, EMBASE, PubMed, Sc
 | Atropine | 0.5 mg IV every 3–5 min, max 3 mg (HR <60 with hypotension) |
 | Ephedrine | 5 mg IV, max cumulative 50 mg (HR >60 with hypotension) |
 | Delayed recovery thresholds | >2 min to consciousness; >15–20 min for full recovery |
+| Same-visit treatment after syncope | generally discouraged (raised recurrence risk) |
+| Discharge | low risk: with a responsible escort; high risk: hospital referral |
 | Urgent cardio/neuro referral | age <10 or >40, unexplained syncope, no prodrome |
 | Orthostatic hypotension, next visit | dental chair inclined ~10° |
 
