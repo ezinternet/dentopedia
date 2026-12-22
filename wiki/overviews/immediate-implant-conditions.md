@@ -169,7 +169,7 @@ LLM-Wiki `immediate-implant/` 24편 합성. SR+MA 4편 · SR 2편 · RCT 4편 ·
 | Confidence | 출처 | 결론 |
 |---|---|---|
 | **sr+ma** | [[immediate-implant/socket-shield/gharpure-2022-socket-shield-conventional-implant-sr-ma]] | 협측 골 MD −0.5mm 우위 but **합병증 (실드 노출) 5–17%** |
-| **rct** | [[immediate-implant/socket-shield/atef-2021-socket-shield-xenograft-immediate-implant-rct]] | 소켓실드 −0.28mm vs 이종골 −0.94mm (협측 흡수) |
+| **rct** | [[immediate-implant/socket-shield/atef-2021-socket-shield-xenograft-immediate-implant-rct]] | 소켓실드 0.35mm vs 이종골 1.71mm (6개월 수직 협측 골흡수) |
 | **sr** | [[immediate-implant/socket-shield/ogawa-2022-socket-shield-technique-systematic-review]] | **합병증 9.5%, 무합병증 생존 90.5%; 증례보고 위주 — 장기 예측성 불명확** |
 
 [미검증] **소켓 실드는 보류 영역.** 협측 골 보존 효과는 있지만 합병증 비율이 무시 못할 수준. 표준 protocol (gap 충전 + 임시치관 + 연조직 이식)이 더 안전한 선택.
