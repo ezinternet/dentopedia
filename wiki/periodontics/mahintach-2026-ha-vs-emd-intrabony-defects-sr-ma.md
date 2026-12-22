@@ -9,9 +9,6 @@ category: [periodontics]
 evidence_level: sr+ma
 source_collection: pubmed-abstract
 tags: [hyaluronic-acid, enamel-matrix-derivative, intrabony-defect, periodontal-regeneration, CAL, surgical-periodontics]
-relations:
-  - type: extends
-    target: pockpa-2026-ha-surgical-periodontitis-sr
 ---
 
 ## Three-line Summary
