@@ -148,6 +148,12 @@ llm-wiki의 800+ 임상 paper 대부분이 SR+MA / RCT / retrospective cohort. �
 - PRISMA 2020·GRADE·AMSTAR 2·RoB 2·ROBINS-I 등 최신 (post-2015) 평가 도구는 D'Arrigo 2024와 cheatsheet에 항목으로만 등장. 본격 ingest 권장 (예: Page 2021 PRISMA 2020 statement, Sterne 2019 RoB 2, Schünemann GRADE handbook).
 - cheatsheet는 표준 biostatistics reference에서 추출한 synthesis로, 자체적으로 원문 citation을 보유하지 않음. 동일 정의의 일차 출처가 필요하면 축 1~5의 paper로 역참조.
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[immediate-implant/garcia-sanchez-2022-immediate-vs-delayed-implant-placement-sr-ma]] [sr+ma] — worked example for reading order: the same review answers one question from 6 head-to-head RCTs (survival RR 0.98, 95% CI 0.95–1.01) and another from 53 mixed-design studies. Check which pool a quoted figure comes from.
+
 ## Related (cross-category)
 - 본 toolkit은 `implants/`, `bone-regeneration/`, `endodontics/`, `sinus-lift/` 등 모든 SR+MA / RCT / cohort 페이지를 읽는 데 기본 도구로 적용.
 - `wiki-living-document` 원칙(memory file): 임상 페이지를 무비판적으로 옮기지 않는 원칙의 운영적 backbone.
