@@ -7,8 +7,8 @@ category: [implants/full-arch]
 source_collection: pubmed-text
 full_text: false
 pmid: "41720288"
-text_path: /Users/oracleneo/llm-wiki/papers/mijiritsky-2026-segmented-full-arch-digital-workflow-mandible-pubmed.txt
-text_filename: mijiritsky-2026-segmented-full-arch-digital-workflow-mandible-pubmed.txt
+text_path: /Users/oracleneo/llm-wiki/papers/mijiritsky-2026-segmented-full-arch-digital-workflow-mandible.txt
+text_filename: mijiritsky-2026-segmented-full-arch-digital-workflow-mandible.txt
 ---
 
 ## Why Ingested
