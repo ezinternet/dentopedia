@@ -24,11 +24,6 @@ tags:
   - DMP1
   - BSP
   - DPSC
-relations:
-  - type: product-reference
-    target: resin/theracem-bisco-product-reference
-  - type: clinical-comparison
-    target: resin-bonding/alvarenga-2024-self-adhesive-vs-conventional-cement-failure-sr-ma
 ---
 
 ## Three-line Summary
