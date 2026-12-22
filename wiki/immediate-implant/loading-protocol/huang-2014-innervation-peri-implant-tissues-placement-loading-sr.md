@@ -24,10 +24,6 @@ tags:
   - implant-loading
   - peri-implant-tissue
   - systematic-review
-relations:
-  - type: related
-    target: "[[immediate-implant/molar-septum/atieh-2010-immediate-placement-loading-molar-implants-sr-ma]]"
-    note: same loading-protocol evidence domain
 ---
 
 > **abstract-only** — full text not retrieved (OA: none; built from PubMed abstract only. DOI: [10.1111/clr.12344](https://doi.org/10.1111/clr.12344))
