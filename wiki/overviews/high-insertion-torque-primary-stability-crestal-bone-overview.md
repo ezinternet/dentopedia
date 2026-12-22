@@ -46,6 +46,11 @@ source_wiki:
   - wiki/implants/canullo-2022-hybrid-funnel-technique-a-novel.md
   - wiki/implants/mbl/kanayama-2024-implant-blades-cortical-pressure-mbl-dogs.md
   - wiki/implants/osteotomy-thermal/seleem-2021-evaluation-oversized-drilling-implant-survival.md
+  - wiki/implants/survival/spresser-2025-high-insertional-torque-early.md
+  - wiki/implants/survival/carr-2022-low-insertional-torque-early.md
+  - wiki/implants/survival/ramesh-2024-compression-necrosis-cause-concern-early.md
+  - wiki/implants/ceddia-2025-the-influence-of-insertion-torque.md
+  - wiki/implants/isq/cha-2015-multiscale-analyses-of-the-bone.md
 relations:
   - type: refines
     target: monje-2019-relationship-between-primary-mechanical-and
@@ -237,6 +242,16 @@ The held evidence does not support answers to any of the following, and this pag
 4. **Gap #4 — partially addressed (2026-09-13).** Song 2026 (RCT, 3-year follow-up, immediately loaded, IT ≥30 Ncm gate) shows minimal MBL (~0.23–0.50 mm, NS) and zero late failures after year 1 in immediately loaded posterior implants. This establishes that immediate loading per se does not impose severe 3-year crestal loss. What remains unanswered: Song did not isolate "high IT" cases or compare high vs low IT within the immediately loaded cohort, so the specific question of whether high IT imposes a crestal cost under immediate loading over 3 years is still unresolved.
 5. **Aldahlawi's follow-up duration is not recorded on its wiki page** — its MBL magnitude therefore cannot be placed on the same time axis as Marconcini's 3-year values. Re-reading `papers/aldahlawi-2018-implant-torque-crestal-bone-remodeling.pdf` (full text held) would close this.
 6. **No threshold study.** Marconcini says ≥50, Aldahlawi says >55, Faot says ≥45 is fine, Trisi says 110 is fine in sheep. No held paper was designed to find a breakpoint, so any "safe upper limit" quoted from this cluster is interpolation — Lemos explicitly names establishing one as the open question.
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[implants/survival/spresser-2025-high-insertional-torque-early]] [prospective, abstract-only] — prospective cohort of 207 implants: ≥60 N·cm carried higher early failure than 30–59 N·cm (OR 9.00, 95% CI 1.06–76.18). It adds early implant loss to the crestal-bone harms above, with a very wide interval.
+- [[implants/survival/carr-2022-low-insertional-torque-early]] [retrospective, abstract-only] — retrospective cohort of 214 implants: <30 N·cm carried higher early failure than ≥30 N·cm (HR 13.909, 95% CI 1.835–105.416). It marks the opposite end of the torque range, so avoiding high torque should not become accepting very low torque.
+- [[implants/survival/ramesh-2024-compression-necrosis-cause-concern-early]] [case-report] — case report with histology: aseptic bone necrosis at 6 weeks after 35–50 Ncm into an undersized osteotomy (3.2 mm final drill for a 3.5 mm implant). Harm can occur below the usual high-torque cut-offs when dense cortical bone is under-prepared.
+- [[implants/ceddia-2025-the-influence-of-insertion-torque]] [in-vitro] — finite element study of a 4 mm long, 6 mm wide implant: 75 N·cm pushed cortical stress in D4 bone above the 90 MPa strength threshold, while 35 N·cm stayed below it. This is a modelled mechanism, not a clinical outcome.
+- [[implants/isq/cha-2015-multiscale-analyses-of-the-bone]] [animal, abstract-only] — murine experiment: high insertion torque more than doubled the zone of dying osteocytes beside the osteotomy, with micro-fractures and more resorption. It supplies the cellular mechanism for the compression hypothesis.
 
 ## Related Papers
 
