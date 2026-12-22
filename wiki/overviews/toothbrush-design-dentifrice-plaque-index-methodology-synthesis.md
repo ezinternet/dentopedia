@@ -110,6 +110,12 @@ Both trials score plaque with a Quigley–Hein family index, so within this pair
 4. **Interpreting/designing plaque-outcome research**: state which index was used and do not directly compare magnitudes across studies using different indices (D'Elia 2023); a Full-Mouth Plaque Score of 20-25% is an acceptable maintenance target, ≤15% before regenerative periodontal surgery.
 5. **Choosing a plaque-documentation method for research or longitudinal chairside tracking**: intraoral 2D photography and 3D intraoral scanning are both valid RMNPI surrogates (Giese-Kraft 2022) — prefer 2D when oral/lingual-surface precision matters, 3D when whole-arch speed and multi-angle re-review matter more than absolute sharpness.
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[periodontics/oral-hygiene-instruction/thomassen-2026-exploring-toothbrushing-duration-among]] [sr] — systematic review of 12 studies: uninstructed adults brushed for 87.3 s with a manual and 151.1 s with a powered brush. Brush comparisons that do not control time partly measure duration.
+
 ## Gaps & Future Research
 
 - No trial here directly randomizes bristle-design parameters (Axe 2023) in vivo — the in-vitro robot findings await clinical (plaque-index) confirmation the authors themselves call for.
