@@ -14,6 +14,8 @@ source_wiki:
   - wiki/periodontics/srimaneepong-2022-fixed-prosthetic-restorations-periodontal-health.md
   - wiki/periodontics/hajaj-2025-marginal-tooth-preparation-periodontal-health.md
   - wiki/periodontics/lamichhane-2025-crown-margins-marginal-adaptation-periodontal.md
+  - wiki/dental-materials/bollen-1997-comparison-surface-roughness-oral-hard.md
+  - wiki/prosthetic-materials/zhang-2026-zirconia-restorations-inflammatory-masticatory-function.md
 ---
 
 > [!summary] 한국어 핵심요약
@@ -71,6 +73,13 @@ The seven papers converge on a single clinical object — the line where a resto
 | Restorative material | Prefer CAD/CAM zirconia over conventional cast alloy for fit, lower inflammation, easier maintenance; polish to reduce biofilm | [[periodontics/srimaneepong-2022-fixed-prosthetic-restorations-periodontal-health]] |
 | Finish-line design | Individualize: BOPT (vertical) for anterior/thin-biotype esthetic cases, chamfer/shoulder (horizontal) for posterior/high-load; superiority of BOPT unproven | [[periodontics/hajaj-2025-marginal-tooth-preparation-periodontal-health]] |
 | Abutment-tooth surveillance | All FDP abutments need periodic periodontal monitoring — they carry significantly worse PI/GI/PD/CAL than non-abutment teeth | [[periodontics/lamichhane-2025-crown-margins-marginal-adaptation-periodontal]] |
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[dental-materials/bollen-1997-comparison-surface-roughness-oral-hard]] [narrative-review, abstract-only] — narrative review: a roughness of about 0.2 µm is proposed as the threshold below which plaque accumulation does not fall further. It is the basis for polishing restoration margins and avoiding needless extra finishing.
+- [[prosthetic-materials/zhang-2026-zirconia-restorations-inflammatory-masticatory-function]] [retrospective] — matched cohort (79 zirconia vs 79 metal-ceramic crowns, 3 months): inflammatory markers and masticatory scores favoured zirconia, but material is confounded with digital workflow and cement. The effect sizes are implausibly large for one crown, so this should not drive material choice.
 
 ## Related Pages
 
