@@ -106,7 +106,7 @@ Evidence for every procedure except routine placement is weak (LoE 2+ to 4, few 
 
 ## 6. Related Work
 
-- Torof 2023 (SR+MA): preoperative single 2 g amoxicillin for implant placement, no benefit from postoperative extension — this consensus turns that into a graded, procedure-stratified protocol.
+- Torof 2023 (SR+MA): fewer implant failures with antibiotics (RR 0.31), routine use not endorsed, dose not established — this consensus is the source that sets a graded, procedure-stratified protocol.
 - Esposito 2013 (Cochrane): preoperative amoxicillin 2–3 g reduces implant failure (RR 0.33, NNT 25); a foundational input to PICO 1.
 - Momand 2024 / Dubedout 2025: placebo-RCT-restricted syntheses finding no significant early-failure reduction — partial counterweight to PICO 1's GRADE A.
 - Mohammadpour 2025 (scoping SR, oral surgery): single-dose amoxicillin standard, no >24 h extension, clindamycin only for penicillin allergy — independently converges with this consensus.
