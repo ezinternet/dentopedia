@@ -133,6 +133,12 @@ MI는 ECC 예방에 SR+MA 수준 효과(Jahanshahi 2022, 6 RCT, n=2,776) + 일�
 - [ ] `wiki/overviews/shared-decision-making-dentistry.md` — SDM 임상 도입 + 환자 선호도 도구.
 - [ ] `wiki/overviews/korean-dental-attendance-policy.md` — 한국 보험·정책·문화적 attendance 결정인자.
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[local-anesthesia/rossit-2021-nitrous-oxide-oxygen-procedural-sedation-success]] [sr+ma] — meta-analysis of 19 RCTs: nitrous oxide sedation succeeded in 94.9% overall, 99.9% of adults and 91.9% of children. A dependable next step when communication alone does not control anxiety.
+
 ## Related overviews
 
 - [[overviews/drug-clinical-decision-ladder]] — 환자 약물·전신 질환 동반 (커뮤니케이션 critical)
