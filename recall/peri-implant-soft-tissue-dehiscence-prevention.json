@@ -24,12 +24,12 @@
       "q": "PSTD 예방의 각화조직(KT) 임계값과 즉시식립 CTG의 효과가 최대인 대상은?",
       "opts": [
         "KT는 무관, CTG는 모든 환자에서 효과 동일",
-        "KT 2mm가 임계값(<2mm면 plaque/BoP/MBL 증가); 즉시식립 CTG는 midfacial 보존 ~0.4~0.7mm로 thin biotype에서 effect 최대(Seyssens 2021)",
+        "KT 2mm가 임계값(<2mm면 plaque/BoP/MBL 증가); 즉시식립 CTG는 midfacial 퇴축을 0.41 mm 줄이며 thin biotype 등 고위험에서 우선 고려(Seyssens 2021)",
         "KT ≥5mm 필요, CTG는 thick biotype에서 최대",
         "CTG는 효과가 없다"
       ],
       "ans": 1,
-      "rat": "KT 2mm가 임계값 — <2mm면 plaque/BoP/MBL 증가, 식립 전·후 KT 평가·증대가 1차 예방(Thoma 2018). 즉시식립 CTG는 midfacial 보존 ~0.4~0.7mm로 thin biotype에서 effect 최대(Seyssens 2021). CTG vs 이종 콜라겐 매트릭스 우위는 marginal(Azadi 2025) → thin biotype 아니면 콜라겐 매트릭스 대체 가능.",
+      "rat": "KT 2mm가 임계값 — <2mm면 plaque/BoP/MBL 증가, 식립 전·후 KT 평가·증대가 1차 예방(Thoma 2018). 즉시식립 CTG는 midfacial 퇴축을 0.41 mm 줄이고(95% CI 0.21–0.61), 저자는 thin biotype 등 고위험에서 고려하라고 권고한다(Seyssens 2021). CTG vs 이종 콜라겐 매트릭스 우위는 marginal(Azadi 2025) → thin biotype 아니면 콜라겐 매트릭스 대체 가능.",
       "cite": "overviews/peri-implant-soft-tissue-dehiscence-prevention"
     },
     {
