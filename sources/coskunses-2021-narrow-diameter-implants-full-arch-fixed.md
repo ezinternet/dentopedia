@@ -19,7 +19,7 @@ text_filename: coskunses-2021-narrow-diameter-implants-full-arch-fixed.txt
 
 ## Three-line Summary
 
-2-year prospective-design clinical study at Kocaeli University (28 patients, 37 jaws, 179 Straumann Roxolid BLT implants: 67 NDI 3.3 mm + 97×4.1 mm + 15×4.8 mm, immediate loading 78%); axial and tilted implants mixed.
+2-year prospective-design clinical study at Kocaeli University (28 patients, 37 jaws, 179 Straumann Roxolid BLT implants: 67 NDI 3.3 mm + 97×4.1 mm + 15×4.8 mm, immediate loading 130/179); axial and tilted implants mixed.
 
 Overall implant CSR 99.4%; NDI CSR 98.5%; mean MBL at 1yr 0.51 mm, at 2yr 0.73 mm; 6-implant-supported prostheses had significantly lower MBL than 4-implant at 1yr (0.35 vs 0.63 mm, P=0.006); NDI MBL at 2yr 1.02 mm vs 4.1 mm diameter 0.44 mm (P=0.035 at 2yr).
 
@@ -27,7 +27,7 @@ NDIs are viable in full-arch rehabilitation when ridge width is insufficient, bu
 
 ## 세줄요약
 
-코카엘리대 2년 임상 연구(28명, 37악궁, Straumann Roxolid BLT 179개: NDI 3.3 mm 67개 + 4.1 mm 97개 + 4.8 mm 15개; 즉시 부하 78%).
+코카엘리대 2년 임상 연구(28명, 37악궁, Straumann Roxolid BLT 179개: NDI 3.3 mm 67개 + 4.1 mm 97개 + 4.8 mm 15개; 즉시 부하 130/179개).
 
 전체 CSR(누적생존율, Cumulative Survival Rate) 99.4%, NDI 98.5%; 1년 평균 MBL 0.51 mm, 2년 0.73 mm; 6 임플란트 지지 보철이 4개 지지보다 MBL 유의하게 낮음(0.35 vs 0.63 mm, P=0.006); 2년째 NDI MBL 1.02 mm — 표준직경(4.1 mm) 0.44 mm 대비 유의하게 높음(P=0.035).
 
@@ -44,7 +44,7 @@ NDIs are viable in full-arch rehabilitation when ridge width is insufficient, bu
 
 - First study specifically evaluating 3.3 mm Ti-Zr NDIs in fixed full-arch rehabilitation
 - Demonstrates 4 vs 6 implant number effect: 6-implant significantly better MBL at 1yr
-- Shows immediate vs late loading produces equivalent MBL outcomes (clinically important for protocol selection)
+- Shows immediate vs late loading showed no significant MBL difference (clinically important for protocol selection)
 - Mandible > maxilla MBL (attributed to higher % of 4-implant mandible cases vs 6-implant maxilla cases)
 
 ## 3. Methodology
