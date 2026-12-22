@@ -10,15 +10,6 @@ pmid: "38558205"
 source_collection: pubmed-abstract
 full_text: false
 tags: []
-relations:
-  - target: immediate-implant/esthetic-soft-tissue/asghar-2023-immediate-vs-early-implant-esthetic-zone-sr-ma
-    type: updates
-  - target: immediate-implant/esthetic-soft-tissue/hamilton-2023-type1a-immediate-implant-immediate-loading-esthetic-sr-ma
-    type: related
-  - target: immediate-implant/esthetic-soft-tissue/chen-2014-esthetic-outcomes-immediate-early-implant
-    type: related
-  - target: immediate-implant/pommer-2021-maxillary-single-tooth-timing-protocols-sr-ma
-    type: related
 ---
 
 ## 한국어 핵심요약
