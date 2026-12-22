@@ -24,7 +24,7 @@ relations:
 
 Meta-analysis (10 RCTs, n=849 patients, 2000–2022): immediate implant placement in apical pathosis sites vs non-infected sites; Saudi Arabia/Riyadh Elm University.
 
-Infected sites: plaque index RR=0.59 (p<0.05), bleeding index RR=0.77 (p<0.05), implant survival OR=2.08 (p<0.05); individual RCT survival rates 92–100%.
+Infected sites: plaque index RR=0.59 (p<0.05), bleeding index RR=0.77 (p<0.05), individual-study survival 92–100%. The pooled survival OR of 2.08 is printed with a 95% CI of 1.56–1.79 that does not contain it, and the listed trials show equal or slightly lower survival in infected sites, so its size and direction cannot be interpreted.
 
 Immediate implant placement in apical pathosis is clinically viable when antiseptic environment and proper debridement are ensured.
 
@@ -32,17 +32,17 @@ Immediate implant placement in apical pathosis is clinically viable when antisep
 
 MA (RCT 10편, n=849, 2000–2022): 치근단 병소 있는 즉시식립 vs 비감염 즉시식립 비교.
 
-감염 부위: 플라크 지수 (Plaque Index) RR=0.59, 출혈 지수 (Bleeding Index) RR=0.77, 임플란트 생존 OR=2.08 — 모두 p<0.05; 개별 RCT 생존율 92–100%.
+감염 부위: 플라크 지수 (Plaque Index) RR=0.59, 출혈 지수 (Bleeding Index) RR=0.77, 모두 p<0.05; 개별 연구 생존율 92–100%. 통합 생존 OR 2.08은 함께 인쇄된 95% CI(1.56–1.79)가 추정치를 포함하지 않고, 개별 연구 생존율은 감염 부위가 같거나 약간 낮아 크기·방향 모두 해석 불가.
 
 소독 환경과 철저한 소파 시 치근단 병소 부위 즉시식립 임상적으로 실현 가능.
 
 ## Summary
 
-Based on articles retrieved from PubMed, this meta-analysis ([DOI](https://doi.org/10.1016/j.jobcr.2024.03.008)) synthesized 10 RCTs (n=849) comparing immediate implant placement in sites with apical pathosis vs non-infected sites. All three pooled outcomes favored the infected-site approach: plaque index RR=0.59 indicates lower plaque accumulation, bleeding index RR=0.77 indicates lower peri-implant inflammation, and implant survival OR=2.08 indicates favorable odds of implant success. High heterogeneity (I²=83–90%) reflects diverse protocols. Individual RCTs showed consistent results: Crespi (4yr, 98.9% vs 100%), Camara (1yr, no retrograde peri-implantitis in acutely infected sites), Jung (5yr, 100% both groups), Kakar (95.45% with laser decontamination). The authors conclude that immediate dental implant placement in apical pathosis sites is safe and effective when antiseptic protocols are applied, supported by statistically significant meta-analysis results.
+Based on articles retrieved from PubMed, this meta-analysis ([DOI](https://doi.org/10.1016/j.jobcr.2024.03.008)) synthesized 10 RCTs (n=849) comparing immediate implant placement in sites with apical pathosis vs non-infected sites. Two pooled soft-tissue indices were lower at infected sites: plaque index RR=0.59 indicates lower plaque accumulation, bleeding index RR=0.77 indicates lower peri-implant inflammation. The pooled survival OR of 2.08 is printed with a 95% CI of 1.56–1.79 that does not contain it, and the listed trials show equal or slightly lower survival in infected sites, so its size and direction cannot be interpreted. High heterogeneity (I²=83–90%) reflects diverse protocols. Individual RCTs showed consistent results: Crespi (4yr, 98.9% vs 100%), Camara (1yr, no retrograde peri-implantitis in acutely infected sites), Jung (5yr, 100% both groups), Kakar (95.45% with laser decontamination). The authors conclude that immediate dental implant placement in apical pathosis sites is safe and effective when antiseptic protocols are applied, supported by statistically significant meta-analysis results.
 
 ## Key Contributions
 
-- Quantified benefit of immediate implantation in infected sites: OR=2.08 for survival (higher than 1 = favorable)
+- Reports a pooled survival OR of 2.08, but with an impossible CI (1.56–1.79); do not cite it as a benefit or a penalty
 - Demonstrated low plaque (RR=0.59) and bleeding (RR=0.77) indices post-implant in infected sites
 - Included Camara et al.: 100 patients with acutely infected periapical sites — no retrograde peri-implantitis at 1 year
 - 10 RCTs from 2000–2022 — most comprehensive RCT-based MA on this topic
@@ -61,7 +61,7 @@ Based on articles retrieved from PubMed, this meta-analysis ([DOI](https://doi.o
 |---|---|---|---|---|
 | Plaque index (RR) | 0.59 | 0.36–0.96 | 90% | <0.05 |
 | Bleeding index (RR) | 0.77 | 0.60–0.98 | 89% | <0.05 |
-| Implant survival (OR) | 2.08 | 1.56–1.79 | 83% | <0.05 |
+| Implant survival (OR) | 2.08 (uninterpretable) | 1.56–1.79 as printed (excludes the estimate) | 83% | <0.05 |
 
 Selected RCT results:
 
