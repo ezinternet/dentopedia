@@ -143,7 +143,7 @@ Mandibular opening path — a pre-specified measure — was reported by **none**
 - Tarhio 2023 (Clin Oral Investig, retrospective n=260) — real-world recurrence 61.9%, cited here as the recurrence-rate benchmark.
 - Prechel 2018 (Dtsch Arztebl Int, clinical practice guideline) — adult/child CPG; recurrence 22% after the first episode; eminectomy framed within a guideline algorithm.
 - Hoppe 2025 paper's unique contribution vs all three above: paediatric-only eligibility, a BoNT-A-first preference, and an explicit refusal to treat age as a surgical contraindication.
-- Saini 2024 (PLoS ONE, SR+MA of botulinum toxin in TMD) — corroborates BoNT as the best-supported minimally invasive TMJ intervention in general, though in adult/mixed TMD rather than paediatric recurrent dislocation.
+- Saini 2024 (PLoS ONE, SR+MA of botulinum toxin in TMD) — found no benefit over placebo for adult/mixed TMD pain; a different indication from paediatric recurrent dislocation.
 - Bae 2025 (US assessment of the lateral pterygoid) — the imaging basis for the muscle that this review identifies as the BoNT-A target.
 - Chana 2026 (US for TMJ in juvenile idiopathic arthritis, SR) — paediatric TMJ imaging context; same under-18 imaging/measurement problem.
 - Papoutsis 2018 (OAEM, Swiss urban ED retrospective) — recurrent fraction 62.5%, source of the majority-recurrent claim.
