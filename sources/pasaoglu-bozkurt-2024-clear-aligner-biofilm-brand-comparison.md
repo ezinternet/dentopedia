@@ -13,34 +13,33 @@ text_path: /Users/oracleneo/llm-wiki/papers/pasaoglu-bozkurt-2024-clear-aligner-
 text_filename: pasaoglu-bozkurt-2024-clear-aligner-biofilm-brand-comparison.txt
 ---
 ## Why Ingested
-First head-to-head microbiological comparison of 6 clear aligner brands (Invisalign, Clarity, ClearCorrect, Smartee, Orthero, Graphy) for time-dependent biofilm formation — provides brand-level caries/periodontal risk data absent from clinical outcome studies; extends [[orthodontics/clear-aligner/kobkiatkawin-2025-clear-aligner-color-stability-brand]] which addressed color/mechanical brand differences.
+Head-to-head microbiological comparison of 6 clear aligner brands (Invisalign, Clarity, ClearCorrect, Smartee, Orthero, Graphy) for time-dependent biofilm formation — provides brand-level caries/periodontal risk data absent from clinical outcome studies; extends [[orthodontics/clear-aligner/kobkiatkawin-2025-clear-aligner-color-stability-brand]] which addressed color/mechanical brand differences.
 
 ## Three-line Summary
 In vitro time-course study comparing biofilm formation and microbial adhesion (S. mutans + L. acidophilus) on 6 clear aligner systems at 0, 24, 48, 72, 96, 120, 168, and 240 h; two-way repeated-measures ANOVA with Bonferroni T2 post-hoc.
 
-ClearCorrect showed significantly more bacterial formation than Smartee at 120, 168, and 240 h (p<0.05); Graphy showed more biofilm than Smartee at 168 h (p<0.05); combined S. mutans + L. acidophilus formed more biofilm on Graphy than on Invisalign at 120 and 168 h (p<0.05); Smartee consistently lowest biofilm among all brands.
+ClearCorrect showed significantly more bacterial formation than Smartee at 120, 168, and 240 h (p<0.05); Graphy showed more biofilm than Smartee at 168 h (p<0.05); combined S. mutans + L. acidophilus formed more biofilm on Graphy than on Invisalign at 120 and 168 h (p<0.05). No overall brand ranking is reported.
 
-All 6 aligner materials support elevated biofilm formation over extended wear periods; Smartee (China) performed best microbiologically; Invisalign was not the worst performer — Graphy showed more combined biofilm than Invisalign at peak time points.
+Biofilm formation was elevated across all six materials, so extended use carries a colonization risk; the abstract does not rank the brands.
 
 ## 세줄요약
 6개 CA 브랜드(Invisalign·Clarity·ClearCorrect·Smartee·Orthero·Graphy)에 대해 S. mutans + L. acidophilus 바이오필름 형성을 0–240시간 추적 비교; 이원 반복측정 분산분석 + Bonferroni T2 사후검정.
 
-ClearCorrect > Smartee (120·168·240시간, p<0.05); Graphy > Smartee (168시간, p<0.05); S. mutans+L. acidophilus 혼합 기준 Graphy > Invisalign (120·168시간, p<0.05); Smartee가 전 브랜드 중 일관적으로 최저 바이오필름.
+ClearCorrect > Smartee (120·168·240시간, p<0.05); Graphy > Smartee (168시간, p<0.05); S. mutans+L. acidophilus 혼합 기준 Graphy > Invisalign (120·168시간, p<0.05). 전체 브랜드 순위는 보고되지 않음.
 
-모든 브랜드에서 장시간 사용 시 바이오필름이 현저히 증가; Smartee가 미생물학적으로 가장 우수; Graphy는 Invisalign보다 혼합 바이오필름이 많아 최악 순위에 위치.
+모든 재료에서 바이오필름이 증가해 장기간 사용 시 집락 위험에 유의; 초록은 브랜드 순위를 제시하지 않음.
 
 ## 1. Document Information
 - **Type**: In vitro comparative microbiological study
 - **Journal**: American Journal of Orthodontics and Dentofacial Orthopedics (AJO-DO)
 - **Year**: 2024 (published October 2024)
-- **Institution**: Istanbul Aydin University + University of Sydney
 - **Evidence level**: In vitro (microbiology)
 - **Note**: Abstract-only (no PMC full text available)
 
 ## 2. Key Contributions
-- First biofilm time-course comparison across 6 commercially diverse aligner brands
-- Time-series resolution (0–240h) shows that brand differences emerge at 120+ hours of use
-- Identifies Smartee as the lowest biofilm brand; Graphy as worst for combined S. mutans + L. acidophilus
+- Biofilm time-course comparison across 6 commercially diverse aligner brands
+- Time-series resolution (0–240h) with the reported significant differences at 120 h or later
+- Reports three significant pairwise differences, not a ranking of the six brands
 - Elevates caries/periodontal risk assessment from generic CA concern to brand-specific consideration
 
 ## 3. Methodology
@@ -54,13 +53,12 @@ ClearCorrect > Smartee (120·168·240시간, p<0.05); Graphy > Smartee (168시�
 - **ClearCorrect > Smartee** at 120 h, 168 h, 240 h (p<0.05)
 - **Graphy > Smartee** at 168 h (p<0.05)
 - **Graphy > Invisalign** for combined S. mutans + L. acidophilus at 120 h and 168 h (p<0.05)
-- **Smartee**: consistently lowest biofilm among all brands
-- All 6 materials showed increasing biofilm over time; no brand maintained consistently low biofilm at 240 h
+- No result is given for Clarity or Orthero, and no overall ranking is reported
+- Biofilm formation was elevated across all materials
 
 ## 5. Limitations
 - Abstract only; detailed material characterization and exact CFU counts not available from abstract
 - In vitro — does not account for saliva, toothbrushing, pH cycling, or patient wear duration
-- Single-lab study (Istanbul Aydin University)
 
 ## 6. Related Work
 - Complements chemical color stability data (Kobkiatkawin 2025, Salvatori 2025) with microbiological risk data
