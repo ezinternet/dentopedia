@@ -1,64 +1,409 @@
-The effect of modern devices of alveolar ridge split and expansion in the management of horizontally deficient alveolar ridge for dental implant: A systematic review
-Manekar VS, Shenoi RS, Manekar SM, Morey S
-Natl J Maxillofac Surg 2022. DOI: 10.4103/njms.njms_423_21 | PMID 38273919 | PMCID PMC10806315
+Title: The effect of modern devices of alveolar ridge split and expansion in the management of horizontally deficient alveolar ridge for dental implant: A systematic review
+ID[pmid]: 38273919
+ID[pmc]: PMC10806315
+ID[doi]: 10.4103/njms.njms_423_21
+License: licenses/by-nc-sa/
+Source: PubMed Central full text (JATS body, tables kept; references omitted)
 
-ABSTRACT
-The alveolar ridge split and expansion (ARSE) can be performed using conventional devices (osteotome/chisel) or modern devices (ultrasonographic [USG], motorized ridge expansion [MRE], etc.). The aim of this systematic review was to evaluate the effect of modern devices for ARSE. Registered at PROSPERO CRD42020213264. Systematic search by two reviewers in PubMed, MEDLINE, Cochrane Central Register of Controlled Trials, Grey Open, hand search of reference lists and prior SRs. Articles published until September 2020. 24 eligible studies (22 cohort + 2 RCT). 1287 dental implants installed in 634 patients, age 17-70 years, minimum 3 months follow-up. 10 USG-device articles and 7 MRE-device articles evaluated for meta-analysis. Mean ridge width gain 3.40 mm (USG) and 2.83 mm (MRE). Overall implant survival 98.07%. Mean width gain USG vs MRE significantly different (p<0.0001, HS). Heterogeneity significant (I2=88.39%, p<0.0001). No publication bias (Egger intercept 6.6634, p=0.6142, NS). Most commonly used devices USG and MRE. USG more effective for osteo-mobilization type; MRE for minimally invasive osteo-condensation.
+## ABSTRACT
+The alveolar ridge split and expansion (ARSE) can be performed using conventional devices (osteotome/chisel) or modern devices (ultrasonographic [USG], motorized ridge expansion [MRE], etc.). The aim of this systematic review was to evaluate the effect of modern devices for ARSE. This review has been registered at PROSPERO under the number CRD42020213264. A systematic search was conducted by two reviewers independently in databases PubMed, MEDLINE, Cochrane Central Register of Controlled Trials, Grey Open, Hand search of reference lists of relevant studies, and previously published systematic reviews. The article published until September 2020 were searched for this review. The searches identified 24 eligible studies, twenty-two cohort and two randomized control trial studies. A total of 1287 dental implants were installed in 634 patients with the age range of 17–70 years and a minimum of 3 months of follow-up. Ten articles of USG device and seven of MRE device were finally evaluated for metanalysis. The mean ridge width gain was 3.40 mm (USG device) and 2.83 mm (MRE device). The overall implant survival rate was 98.07%. Mean width gain between USG and MRE devices was significantly different (P < 0.0001, HS). Test of heterogeneity was significant (Q = 88.3877, P < 0.0001, HS) and there was no publication bias (Intercept = 6.6634, P = 0.6142, NS) by Egger's test. The most commonly used devices were USG and MRE. USG is more effective for osteo-mobilization type and MRE device for minimally invasive osteo-condensation.
 
-INTRODUCTION / RATIONALE
-Horizontally deficient ridge managed by GBR, ARSE, block bone grafting, etc. Ridge split concept introduced by Tatum 1986. ARSE described by Simion 1992 (split-crest, chisel/beaver blade No 62 tapped with hammer). Scipion 1994/1999 used No 64 beaver blade for intra-osseous groove. Summers proposed cylindrical/tapered osteotomes for ridge expansion osteotomy. Vercellotti 2000 introduced piezoelectric (ultrasonic) surgery for ridge split. Hand expansion screws, motorized expansion kits = new ARSE-specific devices. Modern devices reduce surgical trauma, surgical time, easier to use, better results.
-Prior SR by Jha listed traditional devices (chisel hand/electric mallet, osteotomes, surgical blade, micro-saw) vs modern (motorized ridge expanders, threaded bone expanders, expansion crest devices, lasers, ultrasonic/piezoelectric) but did NOT study width gain or implant survival with modern devices.
-Aim: evaluate effect of modern ARSE devices on ridge width gain (RWG) and implant survival.
-PICO: P horizontally deficient (2-6 mm) edentulous arches indicated for implant; I ARSE with modern devices; C conventional ARSE or GBR; O ridge width gain, survival rate.
+## INTRODUCTION
 
-METHODS
-Inclusion: RCT/CCT/cohort/case-control; sample >=10 implants; modern ARSE device; min 3 months follow-up after prosthesis; English; abstract+full text; device mentioned.
-Exclusion: case reports, sample <10 implants.
-Two reviewers extracted; discrepancies resolved by third.
-Sources: PubMed/MEDLINE, Cochrane CENTRAL, Grey Open, hand search, prior SRs. Until Sep 2020.
-PRISMA: 1020 records from databases + 10 other = ; after dedup 110 articles; abstract screen excluded 79; 31 full-text assessed; 7 excluded (<10 implants / case reports); 24 included.
-Risk of bias: 22 observational via modified Newcastle-Ottawa; 2 RCT via modified Cochrane tool. GRADE rating "very Low."
+## Rationale
+The horizontally deficient alveolar ridge is a frequently encountered clinical scenario. Various procedures are performed by clinicians for increasing the horizontal width namely guided bone regeneration (GBR), alveolar ridge split and expansion (ARSE), block bone grafting, etc., The novel concept of ridge split was introduced by Tatum in 1986. ARSE as described by Simion[1] in 1992 utilized the split crest technique. He had split the alveolar ridge longitudinally into two parts by positioning a small chisel (Beaver blade No 62) and gently tapping it with a hammer, using this as an ARSE device, to create a space making defect. Scipion[23] later published the clinical results obtained by using the No. 64 beaver blade for creating an intra-osseous groove for edentulous ridge expansion in 1994 and 1999.
+Summers[4] proposed the use of customized cylindrical and tapered osteotomes to perform ridge expansion osteotomy.
+The ARSE is now routinely used for the gain in ridge width. The conventional instruments used for osteotomies are surgical blade, thin bur, chisel/osteotomes. This is followed by expansion with osteotomes or chisels. The development in technology introduced new devices for the ARSE. Vercellotti T[5] (2000) introduced piezo-electric (ultrasonic bone cutting device) surgery in dental implantology for ridge split technique.
+Hand expansion screws, motorized expansion kits are the new devices specifically designed for ARSE. These technically advanced devices improve surgical skills, the convenience of the procedure and provide a better experience for both the patient and dental implant surgeon. This refined surgical procedure results in lesser surgical trauma, reduces the surgical time and is easy to use with better results. The purpose of this study was to review the results of the use of modern devices for ARSE. This review has been registered at PROSPERO under the number CRD42020213264.
 
-RESULTS - DEMOGRAPHICS
-634 patients total. Of studies reporting gender: 200 males, 286 females. Age range 17-70 years. Mean follow-up 13.23 months. 1287 implants.
+## Section 1.1: The rationale for the review in the context of available published systematic review
+There are no reviews on the use of modern devices for ARSE. In their systematic review Jha et al.[6] studied the devices for the alveolar ridge expansion technique. They have listed chisel (hand mallet/electric mallet), osteotomes, surgical blade, micro-saw blade as traditional devices.
+Motorized ridge expanders (MRE), threaded bone expanders, expansion crest devices, lasers, ultrasonic/piezoelectric devices have been classified as Modern devices. This article did not study the width gain and implant survival rate using modern devices.
+The increasing use of modern equipment indicates the need of review of the clinical results and possible complications and limitations of the modern devices used for ARSE. Hence this systematic review is carried out.
+The aim of this systematic review was to evaluate the effect of modern devices of ARSE for ridge width gain (RWG) and implant survival.
+Research question-What is the gain in ridge width and implant survival rate of the ARSE technique for dental implants insertion using modern devices? P-horizontally deficient (2–6 mm) edentulous dental arches indicated for dental implant in partially/completely edentulous mandible/maxilla;
+I-the ARSE technique for dental implants insertion using modern devices; C-ARSE with conventional technique or GBR;
+O-RWG; Survival rate;
 
-DEVICE TYPES
-HSE = hand screw expander.
-USG (ultrasonographic/piezo): USG1 = USG for osteotomies + chisel mallet for expansion; USG2 = USG for osteotomies + osteotome for expansion; USG3 = USG for crestal osteotomy + implant as expander.
-MRE (motorized ridge expander): MRE1 = disk/split + motorized expansion drills; MRE2 = USG split + motorized expansion drills.
-CCBS = crest control bone splitting system. OD = osteodensification.
-Study counts: PS=10 prospective, CS=1 case series, RS=6 retrospective series, RCT=2 (one in 24-study count; text says CS-1, RS-6, RCT-1 for one table grouping).
+## METHODS
+The studies of modern ARSE devices were included with the Inclusion criteria:
+Study design used: Randomized control trial (RCT), CCT, Cohort studies, Case-control studiesSample size of at least ten and more number of implantsUse of the modern devices for ridge split and expansionMinimum 3 months follow-up period after prosthesisLiterature in the English languageAbstract and full text availableMention of the ARSE device used.
 
-ARSE TYPES (osteo-condensation vs osteo-mobilization)
-OC = osteo-condensation (lateral condensation of cancellous bone, increases peri-implant density).
-CO-OC = crestal osteotomy + osteo-condensation.
-OM = osteo-mobilization (precise osteotomies of residual alveolus; 2 vertical + 1/2 horizontal osteotomies).
-DOM = delayed (two-stage) osteo-mobilization.
-SOM = staged osteo-mobilization (graft added in osteotomised site, implant after 6 months / third stage).
-OC and CO-OC: simple, minimally invasive, immediate implant. OM/DOM: implants delayed (second stage). SOM: implants third stage.
-Implant insertion timing: III = immediate (same surgery), DII = delayed (second stage), TSII = third-stage. All MRE studies used immediate implant insertion; USG studies used time-consuming delayed insertion (DII). Grafting done in 15 studies.
+## Exclusion criteria
+Case reportsIn-vitro studiesSample size <10 implants.
+The data were collected in an excel sheet after manual search for the outcome variables. Two reviewers extracted the data through extensive search of abstracts followed by a complete article reading. The discrepancies were resolved by a third reviewer. Information sources reviewed included PubMed, MEDLINE, Cochrane Central Register of Controlled Trials, Grey Open, Hand search of reference lists of relevant studies, and previously published systematic reviews.
 
-META-ANALYSIS - RIDGE WIDTH GAIN
-USG group (10 articles): mean initial ridge width 3.76 mm, mean final ridge width 7.13 mm, mean RWG 3.40 mm.
-MRE group (7 articles): mean initial 3.78 mm, mean final 5.92 mm, mean RWG 2.83 mm.
-Width gain slightly higher in USG. USG vs MRE RWG significantly different p<0.0001.
-USG width-gain meta (8 studies in forest plot, 654 total): SMD fixed -4.769 (95% CI -5.095 to -4.444), random -6.315 (95% CI -8.126 to -4.504), p<0.001. Heterogeneity Q=195.78, DF=7, I2=96.42%. Egger intercept -11.07 (p=0.0208).
-MRE width-gain meta (6 studies, 342 total): SMD fixed -3.879 (95% CI -4.297 to -3.461), random -6.396 (95% CI -9.210 to -3.583), p<0.001. Heterogeneity Q=178.70, DF=5, I2=97.20%. Egger intercept -9.92 (p=0.0442).
+## Search strategy
+Keywords used were devices for ridge split, motorized ridge split, hand expanders, the alveolar ridge expanders, piezo split; narrow alveolar ridge, split crest, ridge expansion, ridge augmentation. The article published until September 2020 were searched for review. The PRISMA flow diagram[7] of the screening and selection process is presented in Table 1. The records identified after initial search thorough database searching 1020 nos, and 10 were from other searches. After removal of duplicates 110 articles. These were screened through abstracts and 79 searches were excluded according to inclusion and exclusion criteria. The remaining 31 were assessed for eligibility as the complete articles were screened for eligibility criteria. The total seven searches were excluded for <10 number of implants sample size and case reports. The total number of studies which matched the eligibility criteria, included in the systematic review were twenty-four (n = 24) were subsequently analyzed.
 
-META-ANALYSIS - IMPLANT SURVIVAL (proportion)
-USG group: mean success rate 98.42% (forest: 9 studies, n=371, pooled 97.85%, 95% CI 95.83-99.06; I2=3.31%, p=0.4072; Egger p=0.8301 no bias).
-MRE group: mean success rate 98.97% (forest: 6 studies, n=171, pooled 98.50%, 95% CI 95.41-99.73; I2=0%, p=0.4690; Egger p=0.4795 no bias).
-Overall implant survival 98.07%.
+[TABLE] Table 1 Flow diagram of selection process of research papers
 
-KEY PER-DEVICE DATA (Table 3 highlights)
-USG width gains by study: Blus 2006 2.8mm (96.5% survival), Holtzclaw 2010 4.03mm (100%), Scarano 2015 5.17mm (96.88%), Agabiti 2016 2.7mm (100%), Zahran 2016 2.93mm (100%), Gurler 2017 2.65mm (93.9%), Li 2017 2.37mm (95.35%), Kheur grpA 3.82mm/grpB 2.57mm (100%).
-MRE width gains: Anitua 2011 3.35mm (100%), Anitua 2016 one-stage 2.2mm / two-stage 1.8mm (100%), Nguyen 2.6mm (100%), Jamil 2016 4.24mm (100%), Mustafa 3.7mm (100%), Souza 2020 2.97mm (100%), Koutouzis 2019 1.8mm (92.8%).
 
-DISCUSSION
-Jha SR concluded motorized expanders and ultrasonic systems easier and less traumatic than mallets/osteotomes, but cost limits adoption; osteotomes remain popular.
-Effect-size studies: 360 implants by USG, 202 by MRE analyzed (text; vs 10 USG + 7 MRE articles).
-OM type used with USG: extensive, technique-sensitive, more buccal-fracture risk; USG = precise bone-cutting, minimal trauma; used for horizontal+vertical osteotomies then expansion via chisel/osteotome.
-CO-OC type used with MRE: minimally invasive, crestal osteotomy + OC with non-cutting drill-like expanders at low speed; all MRE studies used immediate implant insertion -> fewer surgeries, shorter total treatment.
-Most common complication = implant failure, then buccal plate fracture / bad split, peri-implantitis. Some MRE studies noted buccal plate dehiscence.
-Mahmoud RCT compared mucosal vs mucoperiosteal flap in USG split (small n, peri-implant health focus). Kheur 2017 RCT compared graft particle type/size. Inconsistent data on buccal dehiscence, bad split, cervical bone loss, implant stability -> not meta-analyzed. No study compared conventional vs modern devices. GRADE "very Low."
-CONCLUSION: USG and MRE are the most commonly used modern ARSE devices. USG (precise osteotomy) more effective for OM type; MRE makes ARSE minimally invasive with immediate implant placement. Large RCTs with long follow-up needed.
+## Risk of bias assessment
+For observational studies (22 no), the adapted version of Newcastle-Ottawa[8] (modified) was used. The criteria adapted for quality assessment for selection of the study (Defined inclusion and exclusion criteria); Representation of cases; Selection of controls type of modern devices for ridge split), comparability (of cases and control); for the outcome (Report of losses to follow-up; Validated measurements for outcome measures; Primary outcome mentioned; Statistical analysis; Sample size calculation; Follow-up duration; Success rate of implants). Appendix A gives details of the quality assessment of articles. Quality Assessment of the observational studies is represented in Figure 1.
+[FIGURE] Figure 1Quality assessment of the observational studies
+
+## Randomized control trial
+Assessment of RCT (2 no) for risk of bias was performed according to Cochrane Collaboration modified tool[9] for assessing the risk of bias for RCT's, to assess the risk of bias for randomized controlled trial. And Use this form to assess the risk of bias for randomized controlled trials. Only two RCT were included in this study. The Randomisation was done in both. Only one study did computerized allocation. Controlled group present in both, very small sample size, no sample size calculation, the outcome variables were clear in both. Statistical calculations mentioned [Appendix A].
+
+## RESULTS
+
+## Demographic data
+The selected studies included a total of 634 patients [Table 2]. As per studies which mentioned gender; there were 200 males and 286 females. Few studies did not mention gender. The age range was 17-70 years. Mean follow-up duration of 13.23 months. Eligible studies included 1287 implants. The distribution of the location of cases is shown in Figure 2.
+[FIGURE] Figure 2Location distribution of alveolar ridge split and expansion in maxilla/mandible
+
+[TABLE] Table 2 Demogrphics details
+(a) Observational studies
+Devices used | Author | Number of patients | Male | Female | Number of implants | Age years | Follow up duration | Type of study
+HSE | Nishioka and Souza[11] | 53 | 25 | 43 | 68 | 3 years |  | PS
+Cortes and Cortes[12] | 21 | 5 | 16 | 40 | 49-75 | NM | PS
+USG 1 | Sohn et al.[13] | 32 | 5 | 27 | 84 | Mean 48 | NM | PS
+Holtzclaw et al.[14] | 13 | 7 | 6 | 31 | 35.15 | 6 months | RS
+González-García et al.[15] | 8 | NM | NM | 33 | 53 | 28 months | RS
+Scarano et al.[16] | 32 | 9 | 23 | 64 | 57 years mean | 3 months | PS
+Li et al.[17] | 18 | 6 | 12 | 43 | 17-70 | 20 months | RS
+USG 2 | Scarano et al.[18] | 22 | 8 | 14 | 44 | 59 | 3 months | PS
+Agabiti and Botticelli (2017)[19] | 10 | 4 | 6 | 15 | 37-69 | 4 years | RS
+USG 2 | Gurler et al.[20] | 17 | NM | NM | 17 | NM | 3 years | RS
+USG 3 | Zahran et al.[21] | 28 | 18 | 10 | 56 | NM | NM | PS
+MRE1 | Chele[22] | 10 | NM | NM | 28 | 20-45 years | NM | CS
+MRE 2 | Anitua et al.[23] | 15 | NM | NM | 37 | Mean 53.67 | Mean 17.5 months | RS
+Nguyen et al.[24] | 10 | 5 | 5 | 11 | NM | 8 months | CL
+Anitua and Alkhraisat[25] | 20 | 2 | 18 | 31 | 55 | 5 years | RS
+Jamil and Al-Adili (2017)[26] | 23 | 5 | 18 | 57 | 18-60 years | 4 months | PS
+Mustafa et al.[27] | 7 | NM | NM | 15 | NM | 6 months | PS
+de Souza et al.[28] | 13 | 3 | 10 | 23 | 44.2 | 18.3 months | PS
+CCBS | Ella et al.[29] | 32 | 41% | 59% | 64 | NM | 3 years | PS
+Tang et al.[30] | 133 | NM | NM | 197 | 2.8 years | 2.8 years | RS
+OD | Koutouzis et al.[31] | 21 | 9 | 12 | 28 | 53.7 | 6 months | RS
+USG 1 | Blus and Szmukler-Moncler[32] | 57 | 28 | 29 | 152 | 50.2 | Upto 3 years | PS
+USG with hand expanders and CCBS | 78
+(b) Randomised controlled trial
+Devices used | Author | Number of patients | Male | Female | Number of implants | Age years | Follow up duration | Maxilla/mandible
+
+MRE 2 | Mahmoud et al.[33] | 16 | 6 | 10 | 22 | 25-45 | 9 months | Man posterior
+USG 1 | Kheur et al.[34] | 23 | 14 | 9 | 49 | NM | NM | Man posterior
+[TABLE NOTE] Types of devices used - HSE, USG (USG1: USG for osteotomies and chisel mallet for expansion, USG 2: USG for osteotomies and osteotome for expansion, USG 3: USG for crestal osteotomy and implant as expander), MRE (MRE 1: Disk or split and motorised expansion drills for expansion, MRE 2: USG split and motorised expansion drills for expansion). MRE: Motorised ridge expander, CCBS: Crest control bone splitting system, OD: Osteodensification, PS-10: Prospective, CS-1: Case series, RS-6: Retrospective series, RCT-1: Randomised clinical trial, NM: Not mentioned, HSE: Hand Screw expander, USG: Ultrasonographic, MRE: Motorised ridge expander
+
+## The modern devices and type of alveolar ridge split and expansion data
+The ARSE for management of horizontally deficient alveolar ridge was performed with modern devices. These devices include (ultrasonographic [USG] bone cutting instrument, also called as piezo device), hand screw expanders, motorized ridge split kit (MRE), crest control bone splitting device, osteodensifiers. The ARSE procedure includes an initial alveolar ridge split followed by the expansion. These devices are used for the types of ARSE,[10] namely osteo-condensation (OC) and osteo-mobilization (OM). OC refers to lateral condensation of cancellous bone resulting in an increase in peri-implant density. OM refers to the use of precise bone osteotomies of the residual alveolus. Two vertical and one/two horizontal osteotomies were carried out to increase horizontal dimension. The types of ARSE technique used in the included studies were: OC-osteo-condensation; CO-OC-Crestal osteotomy and osteo-condensation; OM-osteo-mobilization; delayed osteo mobilisation (DOM); SOM-Staged osteo-mobilization.
+DOM refers to two-stage OM wherein wide exposure is obtained, the vertical and horizontal osteotomies were followed by soft tissue closure. The surgical site is re-entered with limited incision and expansion carried out. Staged OM, SOM refers to the addition of graft in the osteotomised site and expansion of the alveolar bone. The implant is inserted after 6 months. The OC and CO-OC were simple, minimally invasive type. The implants were inserted at the same surgical procedure itself whereas in OM, DOM types of ARSE the Implants were delayed and inserted in the second stage. In SOM the implants are inserted at the third stage. Figure 3 shows the distribution of the number of articles, type of ARSE and devices used for ARSE. The total 1287 implants installed in the eligible studies were categorized according to the time of implant insertion. These included implant insertions Immediately after ARSE in the same surgery (III). Implant insertion in the second stage is the delayed implant insertion (DII); In cases of staged ARSE, the implants were inserted in the third stage (TSII). Figure 4 shows the distribution of time of implant insertion according to the type of device used. For the sake of comparison, two main groups were used as USG devices and MRE. The grafting was done in 15 studies only.
+[FIGURE] Figure 3Distribution of the number of articles, type of ARSE and devices used for ARSE. Types of devices used: HSE: Hand Screw expander, USG1: USG for osteotomies and chisel mallet for expansion, USG 2: USG for osteotomies and osteotome for expansion, USG 3: USG for crestal osteotomy and implant as expander, MRE 1: Disk or split and motorized expansion drills for expansion, MRE 2: USG Split and motorized expansion drills for expansion, CCBS: Crest control bone splitting system, OD: Osteodensification. Colored bars – type of ARSE: OC: Osteocondensaion, CO-OC: Crestal osteotomy and osteocondensation, OM: Osteomobilization. DOM: Delayed osteomobilization, SOM: Staged osteomobilization
+[FIGURE] Figure 4Distribution of time of implant insertion according to the type of device used. Horizontal bar- Categories of time of implant insertion- III: Immediate implant insertion, DII: Delayed implant insertion, TSII: Third-stage implant insertion - Delayed Implant insertion. Colored bars: Types of devices used – HSE: Hand screw expander, USG: USG1 - USG for osteotomies and chisel mallet for expansion, USG 2: USG for osteotomies and osteotome for expansion, USG 3: USG for crestal osteotomy and implant as expander, MRE: MRE 1-, Disk or split and motorized expansion drills for expansion, MRE 2: USG Split and motorized expansion drills for expansion, CCBS: Crest control bone splitting system, OD: Osteodensification
+
+[TABLE] 
+Meta-analysis: Continuous measure
+Variable for studies | Study
+1. Intervention groups
+Variable for number of cases | Initial_cases
+Variable for mean | Initial_mean
+Variable for SD | Initial_SD
+2. Control groups
+Variable for number of cases | Final_cases
+Variable for mean | Final_Mean
+Variable for SD | Final_SD
+
+[TABLE] 
+Study | N1 | N2 | Total | SMD | SE | 95% CI | t | P | Weight (%)
+Fixed | Random
+Blus 2006 | 57 | 57 | 114 | −3.648 | 0.305 | −4.252-−3.044 |  |  | 29.56 | 13.07
+Holtzclaw 2010 | 31 | 31 | 62 | −6.595 | 0.643 | −7.882-−5.309 |  |  | 6.65 | 12.46
+Scarano 2011 | 64 | 64 | 128 | −8.438 | 0.556 | −9.539-−7.338 |  |  | 8.90 | 12.65
+Agabiti 2016 | 15 | 15 | 30 | −3.608 | 0.586 | −4.808-−2.408 |  |  | 8.01 | 12.59
+Zaharan 2016 | 56 | 56 | 112 | −6.988 | 0.503 | −7.985-−5.990 |  |  | 10.86 | 12.76
+Gurler 2017 | 17 | 17 | 34 | −3.746 | 0.564 | −4.896-−2.597 |  |  | 8.63 | 12.63
+Li 2017 | 43 | 43 | 86 | −3.267 | 0.328 | −3.920-−2.614 |  |  | 25.51 | 13.04
+Kheur | 44 | 44 | 88 | −15.777 | 1.208 | −18.179-−13.376 |  |  | 1.88 | 10.8
+Total (fixed effects) | 327 | 327 | 654 | −4.769 | 0.166 | −5.095-−4.444 | −28.765 | <0.001 | 100 | 100
+Total (random effects) | 327 | 327 | 654 | −6.315 | 0.922 | −8.126-−4.504 | −6.848 | <0.001 | 100 | 100
+
+[TABLE] 
+Test for heterogeneity
+Q | 195.7834
+DF | 7
+Significance level | P<0.0001
+I2 (inconsistency) | 96.42%
+95% CI for I2 | 94.65-97.61
+
+[TABLE] 
+Publication bias
+Egger's test
+Intercept | −11.0712
+95% CI | −19.7818-−2.3605
+Significance level | P=0.0208
+Begg's test
+Kendall's Tau | −0.4286
+Significance level | P=0.1376
+
+## Outcome variables
+The outcome variables for which data were sought include demographic data, site, device used, type of ARSE, time of implant insertion, and complications encountered. The main outcome variables were RWG, implant survival, cervical bone loss, stability torque. These were to decide the success of the procedure.
+The quantitative outcome variables of metanalysis were RWG and survival rate of implants. The ten articles of USG device and seven articles of MRE device qualified for the inclusion of these outcome variables. The data are included in Table 3 in detail. This data were analyzed for metanalysis. The mean initial ridge width (IRW) of the included ten articles of USG device was 3.76 mm, the mean final ridge width (FRW) was 7.13 mm. The mean RWG was 3.40 mm. Similarly, the mean IRW of the selected seven articles of MRE was 3.78 mm, FRW was 5.92 mm and RWG was 2.83 mm. The WG is little higher in the USG group. The mean success rate of the selected articles of USG studies was 98.42% and of MRE studies were 98.97%. The forest plot for the articles evaluated for the USG group [as per Table 3] evaluated the RWG is as shown in Figure 5. The results are statistically significant (P < 0.01, 95% of confidence interval) significance level by Egger's and Begg's test. Similarly, Figure 6 shows the forest plot for the articles of MRE of seven articles included in metanalysis. The result is significant (P < 0.01, 95% confidence interval), significance level by Egger's and Begg's test. Figures 7 and 8 show the asymmetrical funnel plot for the effect size for the survival rate of implants in USG and MRE groups, respectively.
+[FIGURE] Figure 5Forest plot for gain in width of ultrasonographic articles
+[FIGURE] Figure 6Forest plot for gain in width by MRE
+[FIGURE] Figure 7Funnel plot for implant survival rate by ultrasonographic
+[FIGURE] Figure 8Funnel plot for implant survival rate by MRE
+
+[TABLE] Table 3 Data of the two devices namely ultrasonographic and motorised ridge expander for width gain and implant success rate for metanalysis
+Author | Number of implants | Number of patients | Initial width (mm) | Final width (mm) | Width gain (mm) | Implant size (mm) | Implant success implant survival (%)
+Mean | SD | Mean | SD | Mean | SD | Mean | SD
+USG
+Blus 2006 | 57 | 57 | 3.2 | - | 6 | - | 2.8 | - | - | - | 96.5
+Holtzclawn 2010 | 31 | 13 | 3.63 | - | 7.66 | - | 4.03 | 0.67 | 4.71 | 0.46 | 100
+Gonza'lez-Garcı'a (2011) | 33 | 8 | - |  | - |  | - | - | - | - | 100
+Scarano 2015 | 64 | 32 | 3.14 |  | 8.31 | 0.83 | 5.17 | 0.86 | - | - | 96.88
+Agabiti 2016 | 15 | 10 | 4.1 | 0.5 | 6.8 | 0.9 | 2.7 | 0.8 | 4 | 0.5 | 100
+Zaharan (2016) | 56 | 28 | 4.52 | 0.41 | 7.44 | 0.42 | 2.93 | 0.13 | - | - | 100
+Gurler 2017 | 17 | 17 | 3.2 | - | 5.85 | - | 2.65 | - | - | - | 93.9
+Li (2017) | 43 | 18 | 4.14 | 1.06 | 7.89 | 1.21 | 2.37 | 1.44 | - | - | 95.35
+Scarano 2011 | 44 | 22 | - | - | - | - | 5 | 3 | - | - | 100
+Kheur group A |  |  | 4.40 | 0.24 | - | - | 3.82 | 0.19 | - | - | 100
+Kheur group B |  |  | 3.52 | 0.59 | - | - | 2.57 | 0.16 | - | - | 100
+MEAN |  |  | 3.63 |  | 7.66 |  | 4.03 |  |  |  | 
+MRE
+Anitua 2011 | 37 | 15 | 4.29 | 0.16 | 7.63 | 0.32 | 3.35 | 0.34 | - | - | 100
+Anitua 2016 one stage ARSE |  |  | 4.2 | 1.4 | 6.4 | 1 | 2.2 | - | 3.1 | 0.4 | 100
+Anitua 2016 two stage ARSE |  |  | 2.9 |  | 4.7 | 0.7 | 1.8 | - | 3.4 | 0.4 | 
+Nguyen | 11 | 10 | 4.1 | 0.2 | 6.8 | 0.4 | 2.6 | 0.4 | - | - | 100
+Jamil 2016 | 57 | 23 | 2.28 | 0.72 | 6.52 | 0.66 | 4.24 | - | - | - | 100
+Muatafa | 15 | 7 | 4.1 | 0.8 | 7.8 | 1.1 | 3.7 | - | - | - | 100
+Souza 2020 | 23 | 13 | 2.92 | 0.34 | 6.37 | 0.66 | 2.97 | - | - | - | 100
+Koutouzis et al., 2019 | 28 | 21 | 5.2 | 1.4 | 7.1 | 1 | 1.8 | 1.1 | - | - | 92.8
+Mean |  |  | 4.2 |  | 6.4 |  | 2.2 |  |  |  | 
+[TABLE NOTE] USG: Ultrasonographic, MRE: Motorised ridge expander, SD: Standard deviation, ARSE: Alveolar ridge split and expansion
+
+[TABLE] 
+Meta-analysis: Continuous measure
+Variable for studies | Study
+1. Intervention groups
+Variable for number of cases | Initial_cases
+Variable for mean | Initial_mean
+Variable for SD | Initial_SD
+2. Control groups
+Variable for number of cases | Final_cases
+Variable for mean | Final_Mean
+Variable for SD | Final_SD
+
+[TABLE] 
+Study | N1 | N2 | Total | SMD | SE | 95% CI | t | P | Weight (%)
+Fixed | Random
+Anitua 2011 | 37 | 37 | 74 | −13.064 | 1.098 | −15.254-−10.875 |  |  | 3.74 | 15.95
+Aguyen | 11 | 11 | 22 | −8.213 | 1.304 | −10.934-−5.492 |  |  | 2.65 | 15.36
+Jamil 2016 | 57 | 57 | 114 | −6.098 | 0.445 | −6.979-−5.217 |  |  | 22.83 | 17.31
+Muataza | 15 | 15 | 30 | −3.743 | 0.6 | −4.971-−2.514 |  |  | 12.55 | 17.08
+Souza 2020 | 23 | 23 | 46 | −6.459 | 0.733 | −7.936-−4.981 |  |  | 8.40 | 16.83
+Koutouzis et al. 2019 | 28 | 28 | 56 | −1.54 | 0.301 | −2.144-−0.936 |  |  | 49.82 | 17.47
+Total (fixed effects) | 171 | 171 | 342 | −3.879 | 0.212 | −4.297-−3.461 | −18.256 | <0.001 | 100 | 100
+Total (random effects) | 171 | 171 | 342 | −6.396 | 1.43 | −9.210-−3.583 | −4.471 | <0.001 | 100 | 100
+
+[TABLE] 
+Test for heterogeneity
+Q | 178.7030
+DF | 5
+Significance level | P<0.0001
+I2 (inconsistency) | 97.20%
+95% CI for I2 | 95.65-98.20
+
+[TABLE] 
+Publication bias
+Egger's test
+Intercept | −9.9227
+95% CI | −19.4278-−0.4177
+Significance level | P=0.0442
+Begg's test
+Kendal's Tau | −0.3333
+Significance level | P=0.3476
+
+## DISCUSSION
+ARSE is the routinely used preprosthetic procedure for the management of narrow alveolar ridge before insertion of the dental implant. Jha et al.[6] in their systematic review analyzed the devices used for ARSE. They concluded that the motorized expanders and ultrasonic surgery systems are easier to use and cause less trauma to the bone compared to the traditional/conventional instruments like mallets and osteotomes. However, their cost was a limiting factor; hence, osteotomes remain a popular mode of instrumentation.
+In this study, we systematically reviewed the 22 observational studies and two randomized controlled studies using modern devices. The document of PRISMA [Appendix A] explains the methodology. We carried out this study to find evidence in the literature for the effect of modern devices for ARSE.
+
+[TABLE] 
+Meta-analysis: Proportion
+Variable for studies | Study
+Variable for total number of cases | Total_cases
+Variable for number of positive cases | Positive_cases
+
+[TABLE] 
+Study | Sample size | Proportion (%) | 95% CI | Weight (%)
+Fixed | Random
+Blus 2006 | 57 | 96.491 | 87.893-99.572 | 15.26 | 15.15
+Holtzclaw 2010 | 31 | 100 | 88.781-100.000 | 8.42 | 8.53
+Scarano 2011 | 64 | 96.875 | 89.163-99.619 | 17.11 | 16.88
+Agabiti 2016 | 15 | 100 | 78.198-100.000 | 4.21 | 4.32
+Zaharan 2016 | 56 | 100 | 93.625-100.000 | 15 | 14.9
+Gurler 2017 | 17 | 94.118 | 71.311-99.851 | 4.74 | 4.85
+Li 2017 | 43 | 95.349 | 84.189-99.432 | 11.58 | 11.62
+Scarano 2011 | 44 | 100 | 91.958-100.000 | 11.84 | 11.87
+Kheur | 44 | 100 | 91.958-100.000 | 11.84 | 11.87
+Total (fixed effects) | 371 | 97.847 | 95.832-99.055 | 100 | 100
+Total (random effects) | 371 | 97.848 | 96.111-99.082 | 100 | 100
+
+[TABLE] 
+Test for heterogeneity
+Q | 8.2735
+DF | 8
+Significance level | P=0.4072
+I2 (inconsistency) | 3.31%
+95% CI for I2 | 0.00-66.21
+
+[TABLE] 
+Publication bias
+Egger's test
+Intercept | −0.3830
+95% CI | −4.4496-3.6836
+Significance level | P=0.8301
+Begg's test
+Kendall's Tau | −0.2000
+Significance level | P=0.4529
+We evaluated two parameters namely RWG and survival rate mentioned in the selected articles. The effect size of the selected studies for these parameters was 10 studies. These 10 studies using USG device and seven studies using MRE device were analyzed as per these parameters. A total of 360 implants inserted by USG and 202 by MRE were studied. The mean RWG by USG (3.40 mm) and MRE (2.83 mm) devices were comparable. OM type of ARSE was used with the USG device. OM was extensive and technique sensitive with more chances of buccal fracture. USG was a precise bone-cutting tool causing minimal trauma to the bone. This was used for horizontal and vertical osteotomies for OM type of ARSE, followed by expansion using chisel or osteotome.
+CO-OC type was used using the MRE device. CO-OC was minimally invasive, only crestal osteotomy followed by OC with noncutting drill-like expanders with low speed resulted in the expansion of ridge. Considering the time of implant insertion, all studies of MRE used immediate implant insertion whereas, studies of USG devices used time-consuming DII. Thus, the MRE device reduced the number of surgical procedures and total treatment duration.
+
+[TABLE] 
+Meta-analysis: proportion
+Variable for studies | Study
+Variable for total number of cases | Total_cases
+Variable for number of positive cases | Positive_cases
+
+[TABLE] 
+Study | Sample size | Proportion (%) | 95% CI | Weight (%)
+Fixed | Random
+Anitua 2011 | 37 | 100 | 90.511-100.000 | 21.47 | 21.47
+Aguyen | 11 | 100 | 71.509-100.000 | 6.78 | 6.78
+Jamil 2016 | 57 | 100 | 93.733-100.000 | 32.77 | 32.77
+Muataza | 15 | 100 | 78.198-100.000 | 9.04 | 9.04
+Souza 2020 | 23 | 100 | 85.181-100.000 | 13.56 | 13.56
+Koutouzis et al. 2019 | 28 | 92.857 | 76.497-99.123 | 16.38 | 16.38
+Total (fixed effects) | 171 | 98.496 | 95.409-99.729 | 100 | 100
+Total (random effects) | 171 | 98.496 | 96.184-99.757 | 100 | 100
+
+[TABLE] 
+Test for heterogeneity
+Q | 4.5819
+DF | 5
+Significance level | P=0.4690
+I2 (inconsistency) | 0.00%
+95% CI for I2 | 0.00-73.11
+
+[TABLE] 
+Publication bias
+Egger's test
+Intercept | −1.2539
+95% CI | −5.7225-3.2147
+Significance level | P=0.4795
+Begg's test
+Kendall's Tau | −0.6000
+Significance level | P=0.0909
+The most common complication mentioned was implant failure followed by buccal plate fracture or bad split, peri-implantitis. Few studies mentioned the possibility of buccal plate dehiscence in using MRE expanders. Mahmoud et al.[33] studied mucosal verses mucoperiosteal flap in ridge split using USG. The sample size was small and the results focused on the peri-implant health of the patient. Kheur et al.[34] (2017) compared the graft particle type and size in ARSE. Although the study design was RCT, these studies could not contribute to the objectives of this systematic review. The other studies were observational studies. There was inconsistent data for important parameters like buccal wall dehiscence, bad split, cervical bone loss, stability of implants among these studies. Hence could not be evaluated for metanalysis. There was no study in the literature comparing the conventional and modern devices of ARSE. The effect size for each outcome from the observational studies was small. The analysis of the strength of the body of evidence, GRADE (Grading of Recommendations, Assessment, Development, and Evaluations) rating is “very Low.” This manuscript has followed the PRISMA-P 2015 checklist [Appendix B].
+We conclude that the USG unit and MRE are the most commonly used modern ARSE devices. USG being a precise osteotomy tool is more effective for OM type. Using the MRE device the ARSE procedure is minimally invasive and implants inserted immediately. However, for literature evidence the randomized controlled trial with a sufficiently large sample and long follow-up duration is needed.
+
+## Financial support and sponsorship
+Nil.
+
+## Conflicts of interest
+There are no conflicts of interest.
+
+## APPENDIX A: QUALITY ASSESSMENT OF THE INCLUDED STUDIES (TABLES A TO E)
+For cohort studies
+For the observational studies, the adapted version of Newcastle-Ottawa (modified) was used. The following topics were evaluated for quality assessment for selection of study group (criteria 1, 2, 3,4), compariabilty (criteria no 5); for outcome (criteria no 6,7,8,9,10,11,12)
+
+[TABLE] Table A List of criteria for observational studies
+Criteria | Discription
+1 | Defined inclusion and exclusion criteria
+2 | Representation of cases included and excluded for ridge expansion
+3 | Selection of controls (ridge expansion not performed)
+4 | Type of modern devices for ridge split
+5 | Comparability of cases and control based on study design, instrumentation used
+6 | Report of losses to follow up
+7 | Validated measurements for outcome measures
+8 | Primary outcome ridge width gain mentioned
+9 | Statistical analysis
+10 | Sample size calculation
+11 | Follow up duration
+12 | Success rate of implants
+
+[TABLE] Table B The risk of bias assessment of 22 articles with observational studies. Vertical column of criteria as listed in Table A. The article Number in first row according to table no 2 in manuscript
+Criteria | Articles
+1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22
+1 | * | NM | NM | * | NM | * | NM | * | * | * | * | NM | * | * | * | NM | * | * | * | * | * | *
+2 | * | NM | NM | * | * | * | * | * | * | * | NM | NM | * | * | * | * | * | * | * | * | * | *
+3 | NM | NM | NM | NM | NM | NM | NM | NM | NM | * | NM | NM | NM | * | NM | NM | NM | NM | * | * | NM | NM
+4 | * | * | * | * | * | * | * | * | * | * | * | * | * | * | * | * | * | * | * | * | * | *
+5 | NM | NM | NM | NM | NM | NM | NM | NM | NM | * | NM | NM | NM | * | NM | NM | NM | NM | * | * | NM | NM
+6 | * | * | NM | * | * | NM | * | * | * | * | * | NM | * | * | * | NM | NM | * | NM | * | * | *
+7 | * | NM | NM | * | NM | NM | * | NM | * | * | * | NM | * | * | * | * | * | * | NM | * | * | *
+8 | NM | NM | NM | * | NM | * | * | * | * | * | * | NM | * | * | * | * | * | * | NM | NM | * | *
+9 | NM | NM | NM | * | NM | * | * | NM | * | * | * | NM | * | * | * | * | * | * | NM | * | * | *
+10 | NM | NM | NM | NM | NM | NM | NM | NM | NM | NM | NM | NM | NM | NM | NM | NM | NM | NM | NM | NM | NM | NM
+11 | * | NM | NM | * | * | NM | * | NM | * | * | * | NM | * | * | * | NM | NM | * | * | * | * | *
+12 | NM | NM | NM | * | * | * | * | * | * | * | * | NM | * | * | * | * | NM | * | NM | * | * | *
+Total | 6* | 2* | 1* | 9* | 5* | 6* | 7* | 6* | 9* | 9* | 8* | 1* | 9* | 11* | 9* | 6* | 6* | 9* | 6* | 10* | 9* | 9*
+[TABLE NOTE] NM: Not mentioned. For observational studies (22 no), the adapted version of Newcastle Ottawa[8] (modified) was used for Risk of Bias. The Table B is ‘The risk of bias assessment of these 22 articles with observational studies. Vertical column of criteria as listed in Table A. The article Number in first row according to table no 2 in manuscript
+The study was analyzed based on stars given to each parameter. A total of 12 stars were given, of which studies with 9–12 stars (more than 80% domain fulfilled) were high-quality studies, 5–8 were medium quality, and less than 5 were considered low-quality studies
+
+[TABLE] Table C Quality assessment of the observational studies
+Quality of study | Criteria | Total
+High quality study | 9-12 stars | 10
+Medium quality study | 5-8 | 9
+Low quality study | <5 | 3
+
+For randomized control trial (RCT):
+Only two RCT were included in this study.
+The Randomization was done. Only one study did computerized allocation. Controlled group present in both, very small sample size, no sample size calculation the outcome variables were clear in both. Statistical calculations mentioned
+
+[TABLE] Table D Assessment of randomized control trial for risk of bias according to Cochrane Collaboration modified tool for assessing the risk of bias for randomized control trial's, to assess the risk of bias for randomized controlled trial. And use this form to assess the risk of bias for randomized controlled trials
+Article name | Criteria
+Selection bias Random sequence generation | Selection bias Allocation concealment | Reporting bias Selective reporting | Performance bias Blinding (participants and personnel) | Detection bias Blinding (outcome assessment | Attrition bias Incomplete outcome data
+Ziad 2017 | Unclear | Unclear | unclear | Unclear | Unclear | Unclear
+Kheur 2017 | High | Unclear | unclear | Unclear | Unclear | Unclear
+
+[TABLE] Table E Studies using ultrasonographic device not included in this review
+Author's name | Reason
+Moro | Procedure studied is guided bone regeneration with wedge grafting
+Bassetti 2013 | Sample size less than eight implants
+Kheur 2017 | RCT for comparing the type of grafting material
+Enislidis | Technical note
+Mazzocco (2011) | Nonspecific data
+Contessi 2013 | Sample size less than ten implants
+Crespi 2013 | Unconventional device
+[TABLE NOTE] RCT: Randomized control trial
+
+## Appendix B: PRISMA 2009 checklist
+
+[TABLE] 
+Section/topic | Number | Checklist item | Reported on page number
+Title
+Title | 1 | Identify the report as a systematic review, meta-analysis, or both | 1
+Abstract
+Structured summary | 2 | Provide a structured summary including, as applicable: background; objectives; data sources; study eligibility criteria, participants, and interventions; study appraisal and synthesis methods; results; limitations; conclusions and implications of key findings; systematic review registration number | 1
+Introduction
+Rationale | 3 | Describe the rationale for the review in the context of what is already known | 3
+Objectives | 4 | Provide an explicit statement of questions being addressed with reference to participants, interventions, comparisons, outcomes, and study design (PICOS) | 4
+Methods
+Protocol and registration | 5 | Indicate if a review protocol exists, if and where it can be accessed (e.g., Web address), and, if available, provide registration information including registration number | 3
+Eligibility criteria | 6 | Specify study characteristics (e.g., PICOS, length of follow-up) and report characteristics (e.g., years considered, language, publication status) used as criteria for eligibility, giving rationale | 4
+Information sources | 7 | Describe all information sources (e.g., databases with dates of coverage, contact with study authors to identify additional studies) in the search and date last searched | 5
+Search | 8 | Present full electronic search strategy for at least one database, including any limits used, such that it could be repeated | 5
+Study selection | 9 | State the process for selecting studies (i.e., screening, eligibility, included in the systematic review, and, if applicable, included in the meta-analysis) | 5
+Data collection process | 10 | Describe the method of data extraction from reports (e.g., piloted forms, independently, in duplicate) and any processes for obtaining and confirming data from investigators | 5
+Data items | 11 | List and define all variables for which data were sought (e.g., PICOS, funding sources) and any assumptions and simplifications made | 8
+Risk of bias in individual studies | 12 | Describe methods used for assessing the risk of bias of individual studies (including specification of whether this was done at the study or outcome level), and how this information is to be used in any data synthesis | 5
+Summary measures | 13 | State the principal summary measures (e.g., risk ratio, the difference in means) | 8
+Synthesis of results | 14 | Describe the methods of handling data and combining results of studies, if done, including measures of consistency (e.g., I2) for each meta-analysis | 9
+Risk of bias across studies | 15 | Specify any assessment of risk of bias that may affect the cumulative evidence (e.g., publication bias, selective reporting within studies) | 8.9
+Additional analyses | 16 | Describe methods of additional analyses (e.g., sensitivity or subgroup analyses, meta-regression), if done, indicating which were pre-specified | 9
+Risk of bias across studies | 15 | Specify any assessment of the risk of bias that may affect the cumulative evidence (e.g., publication bias, selective reporting within studies) | 8.9
+Additional analyses | 16 | Describe methods of additional analyses (e.g., sensitivity or subgroup analyses, meta-regression), if done, indicating which were prespecified | 9
+Results
+Study selection | 17 | Give numbers of studies screened, assessed for eligibility, and included in the review, with reasons for exclusions at each stage, ideally with a flow diagram | 5
+Study characteristics | 18 | For each study, present characteristics for which data were extracted (e.g., study size, PICOS, follow-up period) and provide the citations | 8
+Risk of bias within studies | 19 | Present data on the risk of bias of each study and, if available, any outcome level assessment (see item 12) | 6
+Results of individual studies | 20 | For all outcomes considered (benefits or harms), present, for each study: (a) Simple summary data for each intervention group (b) Effect estimates and confidence intervals, ideally with a forest plot | 19-24
+Synthesis of results | 21 | Present results of each meta-analysis done, including confidence intervals and measures of consistency | 19-24
+Risk of bias across studies | 22 | Present results of any assessment of the risk of bias across studies (see Item 15) | 19-24
+Additional analysis | 23 | Give results of additional analyses, if done (e.g., sensitivity or subgroup analyses, meta-regression [see Item 16]) | 25-27
+Discussion
+Summary of evidence | 24 | Summarize the main findings including the strength of evidence for each main outcome; consider their relevance to key groups (e.g., healthcare providers, users, and policymakers) | 10
+Limitations | 25 | Discuss limitations at study and outcome level (e.g., risk of bias), and at review-level (e.g., incomplete retrieval of identified research, reporting bias) | 11
+Conclusions | 26 | Provide a general interpretation of the results in the context of other evidence, and implications for future research | 11
+Funding
+Funding | 27 | Describe sources of funding for the systematic review and other support (e.g., supply of data); role of funders for the systematic review | 11
