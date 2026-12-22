@@ -19,7 +19,7 @@ tags: [toothpaste, dentifrice, biofilm, fluoride, umbrella-review]
 
 Umbrella review of 72 systematic/narrative reviews on toothpaste active ingredients, covering efficacy across six oral conditions (gum health, caries, dentine hypersensitivity, tooth surface loss, oral malodour, tooth whitening).
 
-Nineteen active ingredients identified across six fluoride types; six ingredients showed significant benefit for their targeted condition, with efficacy varying notably among fluoride types.
+Nineteen toothpaste ingredients, including six types of fluoride, were identified for six oral conditions; six ingredients showed significant benefit for their targeted condition, with efficacy varying notably among fluoride types.
 
 Clinical implication: toothpaste selection should be tailored to patient-specific oral conditions rather than assuming all toothpastes are equivalent; abstract-only — full text not retrieved.
 
@@ -37,7 +37,7 @@ This umbrella review synthesizes 72 systematic and narrative reviews to map the 
 
 ## Key Contributions
 
-- First umbrella-review synthesis spanning six distinct oral condition domains for toothpaste ingredient efficacy in one framework.
+- Umbrella-review synthesis spanning six distinct oral condition domains for toothpaste ingredient efficacy in one framework.
 - Identifies specific ingredient-condition pairings clinicians can use for tailored recommendations (e.g., condition-specific fluoride selection).
 - Surfaces the clinical misconception that all toothpastes perform similarly.
 
