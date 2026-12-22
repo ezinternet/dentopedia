@@ -26,6 +26,8 @@ source_papers:
   - wiki/endodontics/obturation/mushtaq-2026-obturation-techniques-endodontic-outcomes-srma.md
   - wiki/endodontics/obturation/li-2024-comparative-assessment-of-vertical-fracture.md
   - wiki/endodontics/obturation/lee-2026-ortho-mta-iii-vs-gp-infected-canals-rct.md
+  - wiki/endodontics/kamath-2025-hedp-triton-dislodgement-ahplus-ceraseal.md
+  - wiki/endodontics/sarilaksmi-2026-intact-mta-sealer-gutta-percha-surface-modification.md
 ---
 
 ## 한국어 핵심요약
@@ -133,6 +135,13 @@ Synthesis: these four papers reframe single-cone obturation as a **system (prepa
 - **Evidence weight**: clinical base is single-arm/retrospective cohorts + small pilot RCTs + one low-certainty meta-analysis (no large multicentre trial); the technique/protocol evidence (Feng 2025, Surana-Bhandari 2026) is lab-only; over half the papers are in-vitro.
 - **Bioactive ≠ osteoinductive**: apatite formation and gene-expression shifts have not been shown to improve functional mineralization (de Almeida-Junior 2024) or hard clinical healing beyond AH Plus.
 - **Cytokine nuance**: at the protein level AH Plus produced the highest cytokines (Gaafar 2025), but all bioceramics — including Ceraseal — carry dose-dependent irritant potential; "bioceramic" is not a license to overfill.
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[endodontics/kamath-2025-hedp-triton-dislodgement-ahplus-ceraseal]] [in-vitro] — ex vivo push-out study (60 premolars): after a final HEDP plus hypochlorite rinse CeraSeal reached 11.36 MPa, against 5.85 MPa after Triton. Bond strength of this sealer depends on the irrigant used before it; the clinical meaning is unknown.
+- [[endodontics/sarilaksmi-2026-intact-mta-sealer-gutta-percha-surface-modification]] [in-vitro] — in-vitro study of plasma plus cetylpyridinium chloride treatment of gutta-percha so that unmodified MTA can act as sealer. It approaches the sealer to gutta-percha interface from the core side; it did not test CeraSeal.
 
 ## Related Papers
 
