@@ -11,7 +11,7 @@ source_collection: external
 
 ## Why Ingested
 
-This Cochrane SR (pub4, last substantively updated June 2013, reaffirmed "stable" in 2019) is the foundational trial-level evidence behind the now-standard "single preoperative 2g amoxicillin" implant-prophylaxis recommendation, yet it was missing from the wiki even though two newer analyses that build on and dispute it — [[drug/antibiotics/torof-2023-antibiotic-dental-implant-procedures-sr-ma]] (reinforces the same conclusion) and [[drug/antibiotics/momand-2024-antibiotic-prophylaxis-early-implant-failure]] (a stricter placebo-controlled/double-blind-only re-analysis that found no significant benefit) — were already ingested. Adding the original Cochrane synthesis closes that gap and lets the wiki show, evidence-trail style, exactly how the RCT-inclusion criteria shift the conclusion from RR 0.33 (significant) to RR 0.66 (non-significant).
+This Cochrane SR (pub4, last substantively updated June 2013, reaffirmed "stable" in 2019) is the foundational trial-level evidence behind the now-standard "single preoperative 2g amoxicillin" implant-prophylaxis recommendation, yet it was missing from the wiki even though two newer analyses that build on and dispute it — [[drug/antibiotics/torof-2023-antibiotic-dental-implant-procedures-sr-ma]] (also finds fewer failures, but advises against routine use) and [[drug/antibiotics/momand-2024-antibiotic-prophylaxis-early-implant-failure]] (a stricter placebo-controlled/double-blind-only re-analysis that found no significant benefit) — were already ingested. Adding the original Cochrane synthesis closes that gap and lets the wiki show, evidence-trail style, exactly how the RCT-inclusion criteria shift the conclusion from RR 0.33 (significant) to RR 0.66 (non-significant).
 
 ## Three-line Summary
 
@@ -77,7 +77,7 @@ Evidence graded moderate quality; no trials compared different antibiotics or do
 
 ## 6. Related Work
 
-- [[drug/antibiotics/torof-2023-antibiotic-dental-implant-procedures-sr-ma]] — 2023 PRISMA/PROSPERO SR+MA reaching the same core conclusion (single preop 2g amoxicillin reduces early implant failure; postop continuation adds no benefit).
+- [[drug/antibiotics/torof-2023-antibiotic-dental-implant-procedures-sr-ma]] — 2023 PRISMA/PROSPERO SR+MA also finding fewer implant failures with antibiotics (RR 0.31, any regimen); unlike this review it does not recommend a dose or routine use.
 - [[drug/antibiotics/momand-2024-antibiotic-prophylaxis-early-implant-failure]] — 2024 SR+MA restricted to placebo-controlled, double-blind, low/moderate-risk-of-bias RCTs only; found no significant benefit (RR 0.66, NNT 143), directly qualifying this Cochrane review's headline finding.
 - [[implants/yari-2023-risk-factors-early-implant-failure]] — retrospective risk-factor analysis for early implant failure, complementary population-level context.
 
