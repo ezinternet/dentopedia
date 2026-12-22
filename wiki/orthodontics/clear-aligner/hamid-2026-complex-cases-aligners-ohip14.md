@@ -36,7 +36,7 @@ relations:
 > [!summary] 한국어 핵심요약
 > - n=60(CA 30/FA 30), 복잡 부정교합(≥2항목: 심한 총생 ≥6mm·발치계획·큰 회전/토크·개방·과개교합·비대칭), 전향 비교연구
 > - 교합 결과 (Peer Assessment Rating, PAR) 감소: 두 군 동등(유의차 없음) — 복잡케이스도 CA로 교합 목표 달성 가능
-> - 치료기간: FA 유의하게 단축(p<0.05) — 발치 역학에서 FA 효율 우위
+> - 치료기간: FA 유의하게 단축(p<0.05) — 전체 비교이며 발치 여부별 분석은 없음
 > - 진료 내원 횟수: CA 적음; 수정단계 횟수: CA 많음
 > - OHIP-14: 1개월 차 CA 유의하게 우수(p<0.05) → **치료 완료 시 수렴**
 > - 발치 공간 폐쇄·치근 조절: FA 우위
@@ -44,11 +44,11 @@ relations:
 
 ## Three-line Summary
 
-Prospective comparative study (n=60; 30 CA, 30 FA) in complex malocclusions showing equivalent PAR reduction between modalities; fixed appliances had shorter treatment duration for extraction-heavy cases, but clear aligners showed significantly better OHIP-14 at 1 month (p<0.05) that converged by treatment completion. Complex cases with aligners require meticulous staging, auxiliaries, and high compliance.
+Prospective comparative study (n=60; 30 CA, 30 FA) in complex malocclusions showing equivalent PAR reduction between modalities; fixed appliances had shorter overall treatment duration, but clear aligners showed significantly better OHIP-14 at 1 month (p<0.05) that converged by treatment completion. Complex cases with aligners require meticulous staging, auxiliaries, and high compliance.
 
 ## 세줄요약
 
-n=60 복잡 부정교합 전향 비교: PAR 감소 두 군 동등; FA 치료기간 유의 단축(발치 역학). OHIP-14 1개월 CA 우수→치료 완료 시 수렴. 복잡케이스 CA 성공 전제: 정밀 스테이징·높은 순응도.
+n=60 복잡 부정교합 전향 비교: PAR 감소 두 군 동등; FA 전체 치료기간 유의 단축. OHIP-14 1개월 CA 우수→치료 완료 시 수렴. 복잡케이스 CA 성공 전제: 정밀 스테이징·높은 순응도.
 
 ## Background
 
@@ -56,7 +56,7 @@ Clear aligners have been historically considered unsuitable for complex malocclu
 
 ## Methods
 
-Prospective comparative study; university orthodontic clinic. Adults 16–35y. Complex malocclusion defined as ≥2 of: severe crowding (≥6mm ≥1 arch), premolar extraction plan, significant rotation (≥15°) or incisor torque correction (≥8°), deep/open bite requiring vertical control, clinically relevant asymmetry. n=60 (30 CA, 30 FA). CA: attachments, elastics, and refinements permitted. FA: preadjusted edgewise. Primary outcome: PAR change T0 to completion. Secondary: treatment duration, clinical visits, refinements, OHIP-14 at 1 month and completion. Independent t-test or Mann-Whitney; chi-square; p<0.05.
+Prospective comparative study; university orthodontic clinic. The abstract states random assignment, but no randomization procedure is described. Adults 16–35y. Complex malocclusion defined as ≥2 of: severe crowding (≥6mm ≥1 arch), premolar extraction plan, significant rotation (≥15°) or incisor torque correction (≥8°), deep/open bite requiring vertical control, clinically relevant asymmetry. n=60 (30 CA, 30 FA). CA: attachments, elastics, and refinements permitted. FA: preadjusted edgewise. Primary outcome: PAR change T0 to completion. Secondary: treatment duration, clinical visits, refinements, OHIP-14 at 1 month and completion. Independent t-test or Mann-Whitney; chi-square; p<0.05.
 
 ## Results
 
@@ -84,4 +84,4 @@ Clear aligners can achieve equivalent occlusal improvement to fixed appliances e
 | Hamid 2026 | Cohort | 60 | PAR equivalent; FA faster extraction; OHIP-14 converges | — |
 | Patil 2026 | Cohort | 120 | OHIP-14 converges at 12mo (non-extraction) | [[orthodontics/clear-aligner/patil-2026-perception-satisfaction-ca-vs-fa]] |
 | AlGhafli 2026 | SR | 10 studies | Fewer appointments with CA in surgical cases | [[orthodontics/clear-aligner/alghafli-2026-postsurgical-aligners-sr]] |
-| Chong 2025 | Scoping review | 37 studies | Complex cases gap identified | [[orthodontics/clear-aligner/chong-2025-patient-experiences-cat-scoping-review]] |
+| Chong 2025 | Scoping review | 37 studies | OHRQoL/pain most studied; heterogeneous malocclusions | [[orthodontics/clear-aligner/chong-2025-patient-experiences-cat-scoping-review]] |
