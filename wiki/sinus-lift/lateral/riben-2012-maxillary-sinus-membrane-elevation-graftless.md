@@ -11,10 +11,6 @@ pdf_path: /Users/oracleneo/llm-wiki/papers/riben-2012-maxillary-sinus-membrane-e
 pdf_filename: riben-2012-maxillary-sinus-membrane-elevation-graftless.pdf
 source_collection: external
 tags: [graftless, lateral-window, Schneiderian-membrane, blood-clot, osteogenic, narrative-review, Uppsala]
-relations:
-  - type: superseded_by
-    target: dongo-2018-lateral-sinus-floor-graftless-meta-analysis
-    note: Dongo 2018 provides quantitative meta-analysis of 11 studies/660 implants with 97.5% pooled survival; Riben 2012 is qualitative narrative
 ---
 
 ## Three-line Summary
