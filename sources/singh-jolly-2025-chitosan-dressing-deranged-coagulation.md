@@ -13,12 +13,12 @@ source_url: https://pubmed.ncbi.nlm.nih.gov/40090379/
 
 ## Three-line Summary
 Prospective split-mouth RCT (n=102 patients with deranged coagulation — INR 1.5–4, liver cirrhosis, thrombocytopenic purpura; 204 sockets) comparing chitosan dressing vs gauze pressure after dental extraction without medication alteration.
-Chitosan achieved hemostasis in 83.1% of sockets within 10 min vs 18.8% for gauze; mean hemostasis times 15.10 min vs 45.20 min (p<0.001); largest chitosan dataset in a mixed coagulopathy population.
+Chitosan achieved hemostasis in 83.1% of sockets within 10 min vs 18.8% for gauze; mean hemostasis times 15.10 min vs 45.20 min; largest chitosan dataset in a mixed coagulopathy population.
 Results extend chitosan evidence from antiplatelet patients to genuinely compromised hemostasis; within-subject design eliminates inter-individual coagulation variability; no medication discontinuation required.
 
 ## 세줄요약
 응고 이상 환자(INR 1.5–4·간경변·혈소판감소 자반증, n=102, 204 소켓) split-mouth RCT — 약물 유지 하에 키토산 드레싱 vs 거즈 압박 비교.
-10분 내 지혈 달성: 키토산 83.1% vs 거즈 18.8%; 평균 지혈 시간 15.10분 vs 45.20분(p<0.001); 복합 응고병증 군에서 가장 큰 키토산 데이터셋.
+10분 내 지혈 달성: 키토산 83.1% vs 거즈 18.8%; 평균 지혈 시간 15.10분 vs 45.20분; 복합 응고병증 군에서 가장 큰 키토산 데이터셋.
 항혈소판제 환자를 넘어 실제 응고 장애 환자에 키토산 근거 확장 — 약물 중단 없이 사용 가능하고 피험자 내 설계로 개인 간 응고 편차 제거.
 
 ## Why Ingested
@@ -27,11 +27,11 @@ Results extend chitosan evidence from antiplatelet patients to genuinely comprom
 
 ## One-line Summary
 
-Prospective split-mouth RCT (n=102 patients with deranged coagulation; 204 sockets) showing chitosan dressing achieves hemostasis in 83.1% of sockets within 10 min vs 18.8% for gauze, with mean times 15.10 vs 45.20 min (p<0.001).
+Prospective split-mouth RCT (n=102 patients with deranged coagulation; 204 sockets) showing chitosan dressing achieves hemostasis in 83.1% of sockets within 10 min vs 18.8% for gauze, with mean times 15.10 vs 45.20 min.
 
 ## 한줄요약
 
-응고이상 환자(항응고 요법, 간경변, 혈소판감소 포함, n=102/204개 소켓) split-mouth RCT: 키토산 드레싱 10분 내 지혈 83.1% vs 거즈 18.8%, 평균 지혈시간 15.10±12.88분 vs 45.20±20.62분 (p<0.001); 부종 발생률도 유의하게 낮음(3.9% vs 15.7%).
+응고이상 환자(항응고 요법, 간경변, 혈소판감소 포함, n=102/204개 소켓) split-mouth RCT: 키토산 드레싱 10분 내 지혈 83.1% vs 거즈 18.8%, 평균 지혈시간 15.10±12.88분 vs 45.20±20.62분; 부종 발생률도 유의하게 낮음(3.9% vs 15.7%).
 
 ## 1. Document Information
 
@@ -72,7 +72,8 @@ Prospective split-mouth RCT (n=102 patients with deranged coagulation; 204 socke
 | 30 min cumulative | 93.9% | 35.5% |
 | 60 min cumulative | 99.8% | 99.5% |
 
-- Mean hemostasis time: **15.10 ± 12.88 min** (test) vs **45.20 ± 20.62 min** (control); p<0.001
+- Mean hemostasis time: **15.10 ± 12.88 min** (test) vs **45.20 ± 20.62 min** (control); no p-value for the mean in the held text
+- Allocation: teeth toward the midline were controls and lateral teeth were test sites, so allocation was not random despite the RCT label
 - Dry socket: 6 patients (5.9%) test vs 1 (1%) control; p>0.05 (NS — slight excess not significant)
 - Infection: 0 in either group
 - Swelling: 4 (3.92%) test vs 16 (15.68%) control; p<0.05 (significant)
