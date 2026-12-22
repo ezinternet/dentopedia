@@ -11,13 +11,6 @@ source_collection: pubmed-abstract
 full_text: false
 pmid: "21140240"
 tags: [halitosis, extra-oral, systemic-disease, blood-borne-halitosis, pseudo-halitosis, halitophobia, diagnosis, referral]
-relations:
-  - target: halitosis/memon-2022-aetiology-associations-halitosis-systematic
-    type: related
-  - target: halitosis/mokeem-2014-halitosis-a-review-of-the
-    type: related
-  - target: halitosis/wang-2024-association-between-halitosis-and
-    type: related
 ---
 
 ## Three-line Summary
