@@ -174,6 +174,14 @@ Clinical takeaway: for implant patients with bruxism, use splint as first-line p
 - [ ] `wiki/overviews/occlusal-force-dissipation-mechanics.md` — PDL vs 임플란트 충격흡수·고유감각 차이의 생체역학.
 - [ ] interactive: bruxer 임플란트 위험 스크리닝 체크리스트(EMG/PSG·임상징후) — `agenda/` 선행 필요.
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[implants/survival/barboza-2026-bruxism-implant-failure-umbrella-review]] [sr+ma] — umbrella review of 8 systematic reviews (5 with meta-analysis): the more recent reviews consistently identify bruxism as a risk factor for failure of implant-supported prostheses, with uneven review quality. It strengthens the implant-hardware branch of this axis.
+- [[tmj/taut-2024-condylar-parameters-and-mandibular-movement]] [cross-sectional] — case-control study of 20 eccentric bruxers and 20 controls: condylar inclination and Bennett angle did not differ between groups. In young adults, bruxism shows as behaviour rather than as a condylar-guidance signature.
+- [[inlay/wang-2025-foundation-restoration-onlay-mandibular-molar-endodontic-fea]] [in-vitro] — finite element study of endodontically treated molars under vertical 600 N and oblique 200 N loads: complete-coverage onlays over a resin foundation distributed stress better than partial coverage. It is a laboratory argument for cuspal coverage when overload is expected.
+
 ## Related overviews
 
 - [[overviews/btx-orofacial-applications-overview]] — BTX 적용 5축(이 페이지는 그 중 bruxism/TMD 축을 병태생리로 재배열)
