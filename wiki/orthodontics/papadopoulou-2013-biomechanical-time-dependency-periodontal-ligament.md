@@ -11,11 +11,6 @@ pdf_path: /Users/oracleneo/llm-wiki/papers/papadopoulou-2013-biomechanical-time-
 pdf_filename: papadopoulou-2013-biomechanical-time-dependency-periodontal-ligament.pdf
 source_collection: external
 tags: [periodontal-ligament, viscoelasticity, biomechanics, finite-element-analysis, bilinear-material, tooth-mobility, loading-velocity, time-dependency, pdl]
-relations:
-  - type: related
-    target: keilig-2016-in-vivo-measurements-pdl
-  - type: related
-    target: jepsen-2023-biomechanical-properties-periodontal-tissues-non-periodontitis
 ---
 
 ## Three-line Summary
