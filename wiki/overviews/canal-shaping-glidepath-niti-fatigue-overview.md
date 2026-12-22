@@ -113,6 +113,12 @@ ProTaper Gold는 여러 연구에서 "비교군 하한" 역할을 한다. Khalil
 - Glide path 생략 vs 시행의 본 성형 file 파절률 영향 논문 — **부분 해소 (2026-12-13)**: Plotino 2020 SR이 bench 수준에서 '글라이드패스는 파절 무영향, 사전 확대는 감소'를 정리. 임상 비교 연구는 여전히 없음.
 - 근관 탐색 난이도·시도 횟수·소요 시간을 보고한 임상 연구 (De-Deus 2026이 요구한 변수).
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[endodontics/visit-protocol/mergoni-2022-single-versus-multiple-visits-cochrane-sr]] [sr+ma] — Cochrane review of 47 RCTs: single-visit treatment carried more pain within 1 week (RR 1.55, 95% CI 1.14–2.09) with equivalent radiological success. Pain after shaping should be interpreted with the visit protocol, not attributed to the file system alone.
+
 ## Related Papers
 
 ### 신규 추가 (2026-06)
