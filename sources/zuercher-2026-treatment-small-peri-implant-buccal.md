@@ -49,7 +49,7 @@ Small sample limits inferential analysis; adequately powered RCTs needed; EFP S3
 
 - Longest published follow-up (3 years) of a randomized comparison of SCTG vs GBR for small peri-implant buccal bone dehiscences (≤3 mm) at implant placement time
 - Demonstrates buccal contour stability of both approaches beyond the first year — most remodeling occurs in year 0–1
-- SCTG achieved greater KM width (3.0 mm) vs GBR (2.1 mm) at 3 years
+- KM width at 3 years: SCTG 3.0 mm vs GBR 2.1 mm, the same gap as at baseline (median 3.0 vs 2.0 mm)
 - BBT at implant shoulder numerically lower in SCTG (median 0.05 mm) vs GBR (0.55 mm) — SCTG does not regenerate bone; GBR partially does but with variability
 - MBL stable in both groups: SCTG median 0.0 mm (Q1: −0.1; Q3: 0.2), GBR 0.3 mm (Q1: 0.0; Q3: 2.1)
 - One peri-implantitis case in SCTG group (excluded from 3-year analysis)
