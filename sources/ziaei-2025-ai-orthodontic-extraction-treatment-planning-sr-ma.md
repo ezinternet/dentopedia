@@ -75,6 +75,7 @@ PRISMA/PROSPERO(CRD42024582455) 체계적 문헌고찰+메타분석(2025년 6월
 - **Sensitivity/specificity asymmetry is not discussed as a clinical-deployment risk** by the authors — a 70%-sensitivity model used as a screening aid would systematically under-flag extraction cases, and those false negatives would concentrate in exactly the borderline cases where clinical judgment is hardest.
 - **Small number of countries and geographically narrow evidence base** limits generalizability despite the 6-country spread.
 - Authors' own conclusion ("can be used to create predictive models... to increase accuracy") is stated without qualifying the 61% lower-bound CI on sensitivity or the extreme heterogeneity — a stronger caveat is warranted before any clinical-implementation reading.
+- **Figure-caption inconsistency (as printed):** the published Fig. 2 caption says the forest plot covers "three included studies" while Methods and Results state seven studies entered the meta-analysis; not reconciled.
 
 ## 6. Related Work
 
