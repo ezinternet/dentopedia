@@ -34,7 +34,7 @@ output_wiki:
 
 - wiki/overviews/drug-clinical-decision-ladder.md — 5축 허브·한국 임상 조정(Clindamycin→Cephalexin/Azithromycin, 임신 Felypressin 회피)
 - wiki/overviews/drug-antibiotic-odontogenic-pain-overview.md — 통증≠감염 원칙, ADA 2019 CPG 결정표, 지연처방, 치관주위염, 소아 4 D's, 임플란트 NNT=143
-- wiki/overviews/drug-antibiotic-stewardship-overview.md — IE 4개 고위험군, 단순발치 무효(Lodi), 임플란트 단일 2g(Torof), 상악동(Díaz), 약물 안전성(Thornhill), 치주 국소전달(Aimetti·Milinkovic)
+- wiki/overviews/drug-antibiotic-stewardship-overview.md — IE 4개 고위험군, 단순발치 무효(Lodi), 임플란트 단일 2g(Esposito 2026 Cochrane·SEI 2022), 상악동(Díaz), 약물 안전성(Thornhill), 치주 국소전달(Aimetti·Milinkovic)
 - wiki/overviews/drug-analgesics-postop-pain-overview.md — Ibu400+APAP1000 NNT≈1.5, alternate>concurrent, opioid 회피, preemptive 시술별 차이, endo 시간대 의존, NSAID 안전성 4축, 피린계 SJS/TEN
 - wiki/overviews/drug-anticoagulant-antiplatelet-perioperative-overview.md — TXA 4.8% 양치 프로토콜, INR ≤3.5 비중단
 - wiki/overviews/drug-systemic-disease-dental-management-overview.md — DM/HbA1c 임계, 1:200,000 epinephrine, 임신 vasoconstrictor, 고령 DDI 40.7%
