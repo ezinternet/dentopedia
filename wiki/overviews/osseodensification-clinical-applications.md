@@ -270,7 +270,7 @@ The spine SR (Fontes Pereira 2023) has low-to-moderate evidence quality, few RCT
 
 ### 신규 추가 (2026-09-29) — 동물 모델 in vivo 근거
 
-- [[implants/osseodensification/ibrahim-2025-osseodensification-conventional-drilling-dogs-maxilla]] — **개 상악 split-mouth in vivo RCT(n=6, 18개, 3·6개월 조직계측·ISQ·BIC)**: OD(CCW+역회전) vs CD — OD군 섬유아세포·혈관형성 우세·미성숙 골 유리형 골형성; CD군 골세포 성숙 우세; **ISQ: OD>CD (3mo 76.17 vs 70.83, 6mo 82.00 vs 79.83, 두 시점 NS**); 조직계측: 두 군 유의차 없음(NS). 기존 벤치·ex vivo 위주 OD 근거의 동물 in vivo 확장; 성숙도 차이는 6개월까지 수렴 가능성 시사. (animal RCT, 2025)
+- [[implants/osseodensification/ibrahim-2025-osseodensification-conventional-drilling-dogs-maxilla]] — **개 상악 split-mouth 동물실험(8마리, 0일·2개월, 조직계측 + CBCT)**: OD(Densah) vs CD(NucleOSS) — 골 면적 **22.26±2.58% vs 11.11±0.82%**(p<0.001), CBCT 골밀도 협측 1678.75 vs 919.5·구개측 1785 vs 1186.5(p<0.001). CD군은 드릴링 직후 열성 골괴사, OD군은 생활골 조각이 와동벽에 압축. 한계: 표본 소수, 추적 2개월, 최종 드릴 직경이 다름(OD 3.0 mm vs CD 3.5 mm). ISQ는 보고하지 않음. (animal, 2025)
 
 ## Clinical Quiz
 <!-- quiz_spec -->
