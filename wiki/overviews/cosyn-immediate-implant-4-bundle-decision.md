@@ -21,10 +21,10 @@ source_papers:
 
 > [!summary] 한국어 핵심요약
 > - 핵심: 즉시식립(Immediate Implant Placement, IIP) 확정 후의 4개 술식 변수 — 판막(Flap vs Flapless), 즉시 임시치관(Immediate Provisionalization, IP), 결합조직이식(Connective Tissue Graft, CTG), 소켓 골이식(Socket Grafting, SG) — 를 Cosyn 그룹 SR+MA 4편 + 신규 RCT/NMA 7편으로 묶은 의사결정 페이지.
-> - Flapless: 협측 골판 intact + 각화조직(KT) ≥2mm이면 경조직·연조직 보존에 약간 우위; 생존은 양 군 동등(≥95%). 협측 흡수 ~0.2~0.4mm 감소(Pitman 2023).
+> - Flapless: (거의) 온전한 발치와에서 수평 협측 골을 0.48 mm 더 보존(95% CI 0.13–0.84); 생존은 차이 없음(RR 1.00). 임상·심미 이득은 보고가 부족해 미확인(Pitman 2023, RCT 5편).
 > - IP: 1차 안정성 ≥35 Ncm이면 권장 — 온전한 발치와에서 midfacial 퇴축 0.87 mm 적음(95% CI 0.57–1.17, GRADE 낮음); 생존·유두·MBL은 유의차 없음(Pitman 2022; 35 Ncm 기준은 이 논문 출처가 아님).
-> - CTG: thin biotype·협측 dehiscence 위험에서 midfacial 보존 ~0.4~0.7mm (Seyssens 2021) — 서로 다른 메타분석이라 IP의 0.87 mm와 크기를 직접 비교하지 말 것.
-> - SG(이종골): jump space ≥2mm에서 협측 경조직 보존의 표준 — 협측 흡수 ~0.4mm 감소(Seyssens 2022, Sanz 2017 임계값). 신규 CBCT(Araújo 2026)는 이 임계값을 *치조제 차원 보존*으로 정량화 — DBBM 충전한 gap >2mm는 치조제 단면적 90% 이상 보존(8.5% 감소) vs ≤2mm는 비이식 소켓처럼 ~41% 흡수(p<0.001), gap 폭이 *유일한* 흡수 예측인자(기준 협측골 두께·CTG는 비유의).
+> - CTG: thin biotype·협측 dehiscence 위험에서 midfacial 퇴축 0.41 mm 감소(95% CI 0.21–0.61), 1 mm 이상 비대칭 위험 약 12배 감소; PES는 차이 없음(Seyssens 2021) — 서로 다른 메타분석이라 IP의 0.87 mm와 크기를 직접 비교하지 말 것.
+> - SG(이종골): jump space ≥2mm에서 협측 경조직 보존의 표준 — 협측 수평 흡수 0.59 mm(54%)·midfacial 퇴축 0.58 mm 감소(Seyssens 2022; 간극 임계값은 이 논문이 아니라 Sanz 2017·Araújo 2026 근거). 신규 CBCT(Araújo 2026)는 이 임계값을 *치조제 차원 보존*으로 정량화 — DBBM 충전한 gap >2mm는 치조제 단면적 90% 이상 보존(8.5% 감소) vs ≤2mm는 비이식 소켓처럼 ~41% 흡수(p<0.001), gap 폭이 *유일한* 흡수 예측인자(기준 협측골 두께·CTG는 비유의).
 > - 1차 안정성 floor의 정량화(Wang 2026, n=120): 즉시군은 식립 시 ISQ 더 낮아도(63 vs 71) ITV ≥20 N·cm·ISQ ≥50 충족 시 12개월 성공률·최종 ISQ 동등 + MBL 더 적고(0.48 vs 0.85mm) PES 더 높음(11.5 vs 10.1) — ISQ gap은 12개월에 소멸. IP 권장 35 Ncm은 유지하되, 즉시식립 *가능* 하한은 ITV ≥20·ISQ ≥50로 더 낮다.
 > - 협측 dehiscence면 flapless가 *필수*(flap이 협측골판 혈류 차단) — Cosyn 2026이 11개 dehiscence morphotype을 재생잠재력 3단계(modified trimodal / four-pillar+막 / four-pillar+supportive막+composite graft)로 매핑; Type III(dehiscence+facial recession)와 extended defect(인접치까지 골소실)는 *절대 금기*.
 > - 가이드 식립(신규 축): 전상악 IIP는 drill이 구개 경사를 따라가 협측으로 밀리기 쉬움 → Fettouh 2026 Safe Angle Concept + plateau-drill 2-guide로 편차 각도 4.56°·platform 0.91mm·apex 1.47mm, 전 증례 safe angle 내·각도형 지대주 0건(단, 단일군). Nechita 2026은 가이드 전달 무회전방지 5° Morse taper 즉시 프로비저널로 1년 MBL 0.37mm·협측 윤곽 +1.41mm·완전 유두 70%(n=20 후향).
@@ -39,7 +39,7 @@ source_papers:
 
 ## Three-line Summary
 
-Synthesis of 20 wiki entries (4 Cosyn-group SR+MA as anchors + 8 newer RCT/NMA/SR+MA + 5 esthetic-soft-tissue extensions + 2 customized-abutment/soft-tissue-conditioning RCTs; plus one loading-protocol umbrella cross-reference) quantifying independent effect sizes of the 4 surgical variables after Immediate Implant Placement (IIP): flapless ~0.2–0.4 mm buccal bone reduction vs flap, immediate provisionalization (IP) 0.87 mm less midfacial recession in intact alveoli (low certainty), CTG ~0.4–0.7 mm (mainly for thin biotype), SG ~0.4 mm horizontal (near-mandatory at jump space ≥2 mm; CBCT confirms >2 mm gap with DBBM preserves 90% ridge cross-section vs ~41% loss without graft, Araújo 2026).
+Synthesis of 20 wiki entries (4 Cosyn-group SR+MA as anchors + 8 newer RCT/NMA/SR+MA + 5 esthetic-soft-tissue extensions + 2 customized-abutment/soft-tissue-conditioning RCTs; plus one loading-protocol umbrella cross-reference) quantifying independent effect sizes of the 4 surgical variables after Immediate Implant Placement (IIP): flapless 0.48 mm less horizontal buccal bone loss vs flap, immediate provisionalization (IP) 0.87 mm less midfacial recession in intact alveoli (low certainty), CTG 0.41 mm less midfacial recession (mainly for thin biotype), SG 0.59 mm less horizontal buccal resorption (near-mandatory at jump space ≥2 mm; CBCT confirms >2 mm gap with DBBM preserves 90% ridge cross-section vs ~41% loss without graft, Araújo 2026).
 
 Primary stability floor for IP is ITV ≥20 N·cm and ISQ ≥50 (Wang 2026 n=120): meeting this threshold yields equivalent 12-month success and ISQ, lower MBL (0.48 vs 0.85 mm), and higher PES (11.5 vs 10.1) versus delayed placement; buccal dehiscence makes flapless mandatory (flap cuts buccal bone blood supply), and Cosyn 2026 maps 11 dehiscence morphotypes into three regenerative tiers with Type III and extended defects as absolute contraindications.
 
@@ -47,7 +47,7 @@ Clinical bottom line: anterior single-tooth default is Flapless + IP + optional 
 
 ## 세줄요약
 
-20편 종합(Cosyn 그룹 SR+MA 4편 + 신규 RCT/NMA·SR+MA 8편 + 심미연조직 5편 + 맞춤 치유지대주·연조직 컨디셔닝 RCT 2편; + 로딩 우산리뷰 교차참조 1편): IIP 결정 후 4개 술식 변수의 독립 effect size — flapless(협측골 흡수 ~0.2–0.4mm 감소), IP(midfacial 퇴축 0.87mm 감소, 온전한 발치와·GRADE 낮음), CTG(~0.4–0.7mm, 주로 thin biotype), SG(~0.4mm 수평, jump space ≥2mm에서 표준; DBBM 충전 시 치조제 단면적 90% 보존 vs 무이식 41% 흡수, Araújo 2026).
+20편 종합(Cosyn 그룹 SR+MA 4편 + 신규 RCT/NMA·SR+MA 8편 + 심미연조직 5편 + 맞춤 치유지대주·연조직 컨디셔닝 RCT 2편; + 로딩 우산리뷰 교차참조 1편): IIP 결정 후 4개 술식 변수의 독립 effect size — flapless(수평 협측골 흡수 0.48mm 감소), IP(midfacial 퇴축 0.87mm 감소, 온전한 발치와·GRADE 낮음), CTG(midfacial 퇴축 0.41mm 감소, 주로 thin biotype), SG(수평 협측 흡수 0.59mm 감소, jump space ≥2mm에서 표준; DBBM 충전 시 치조제 단면적 90% 보존 vs 무이식 41% 흡수, Araújo 2026).
 
 IP 1차 안정성 하한: ITV ≥20 N·cm·ISQ ≥50 충족 시 12개월 성공률·최종 ISQ 동등 + MBL 더 적고·PES 높음(Wang 2026, n=120); 협측 dehiscence 시 flapless 필수(flap은 협측골판 혈류 차단); Cosyn 2026이 11개 dehiscence morphotype을 3단계 재생전략으로 매핑, Type III·extended defect는 절대 금기.
 
@@ -86,13 +86,12 @@ Cosyn 그룹 (Ghent Univ + Gent Univ Hospital, J Cosyn lead author)이 2021–20
 
 | Outcome | 효과 추정 (flapless − flap) | 해석 |
 |---|---|---|
-| Horizontal buccal change | flapless 약간 우위 | 협측 골 보존 |
-| Vertical midfacial mucosa | flapless 약간 우위 | recession 감소 |
-| Implant survival | 차이 없음 | 양 군 모두 ≥95% |
-| Clinical inflammation | 차이 없음 | BoP·PD 동등 |
-| Patient-reported (pain) | flapless 우위 | atraumatic |
+| Horizontal buccal bone change | MD 0.48 mm (95% CI 0.13–0.84, p=.007) flapless 우위 | 협측 골 보존 |
+| Vertical buccal bone·통증 | 통합 불가; 개별 연구는 일관되게 flapless 우위 | 참고 수준 |
+| Implant survival | RR 1.00 (95% CI 0.93–1.07) | 차이 없음 |
+| 임상·심미 지표 | 보고 부족 | 결론 없음 |
 
-요점: 협측 골판이 intact하고 keratinized tissue가 충분하면 flapless가 hard·soft tissue 보존에 약간 유리. 결손 case는 flap + GBR 필요. [확인]
+요점: RCT 5편 중 4편이 (거의) 온전한 발치와라 결론은 그 조건에 한정된다. 온전하면 flapless가 수평 협측 골을 약 0.5 mm 더 보존한다. 결손 case의 flap + GBR은 이 논문이 비교한 내용이 아니다. [확인]
 
 ### (B) Immediate Provisionalization (IP) — Pitman 2022 SR+MA (JCP 2022;49:1012)
 
@@ -110,18 +109,18 @@ Cosyn 그룹 (Ghent Univ + Gent Univ Hospital, J Cosyn lead author)이 2021–20
 
 - 5 RCT + 3 NRS, n=409 implants (IIP+CTG 246 vs IIP 163), follow-up ≥12 mo.
 - Vertical midfacial soft tissue change: CTG 군 유의하게 적음.
-- Pooled effect: midfacial level 보존 **~0.4–0.7 mm** (CTG 우위).
+- Pooled effect (RCT만): midfacial 퇴축 **0.41 mm** 감소 (95% CI 0.21–0.61); 1 mm 이상 비대칭 RR 12.10 (95% CI 2.57–56.91). PES·MBL·탐침깊이는 유의차 없음.
 
-요점: Thin biotype·협측 골 결손 risk case에서 CTG 동반이 midfacial recession을 약 0.5 mm 줄여줌. [확인]
+요점: CTG는 midfacial 퇴축을 평균 0.41 mm 줄인다. 저자는 퇴축 위험이 높은 경우(thin biotype, 협측골 <0.5 mm)에 고려하라고 권고한다(GRADE 중등도). [확인]
 
 ### (D) Socket Grafting (SG) — Seyssens 2022 SR+MA (CIDRR 2022;24:339)
 
 - 15 RCT, n=577 patients / 604 implants (IIP+SG 298 vs IIP 306), follow-up 4–36 mo.
-- Horizontal hard tissue loss: SG 군 유의하게 적음.
-- BBT (buccal bone thickness) 보존, vertical soft tissue 일부 우위.
-- Implant survival 동등.
+- 수평 협측 골 흡수: SG 군 0.59 mm(95% CI 0.41–0.78), 54% 적음.
+- Midfacial 퇴축: SG 군 0.58 mm(95% CI 0.28–0.88) 적음. 근심 유두·수직 협측 골은 유의차 없음.
+- PES·MBL·탐침깊이는 자료 부족으로 통합 불가. 생존율 비교는 초록에 없음.
 
-요점: Jump space ≥2 mm 시 xenograft (Bio-Oss 등) 충전이 *horizontal hard tissue 보존의 standard*. [확인]
+요점: 간극 이식은 협측 골과 midfacial 높이를 모두 보존한다(GRADE 중등도). [확인] "Jump space ≥2 mm" 기준은 이 초록에 없으며 Sanz 2017(≥3 mm)·Araújo 2026(>2 mm)에서 온 것이다.
 
 ---
 
@@ -129,7 +128,7 @@ Cosyn 그룹 (Ghent Univ + Gent Univ Hospital, J Cosyn lead author)이 2021–20
 
 Cosyn 4편은 *각 변수의 독립 효과*만 평가한다. 4변수 모두 동시 적용 시의 통합 효과는 SR+MA로 직접 비교되지 않았다. 그러나 주변 RCT 합성으로 추정 가능. [미검증]
 
-**Sanz 2017 (rct)** — 협측 틈새 ≥3 mm 이종골 충전 RCT. 충전군 협측 흡수 −0.46 mm vs 비충전 −0.84 mm. → SG의 effect size ≈ 0.4 mm 감소. Seyssens 2022 SR과 일치.
+**Sanz 2017 (rct)** — 협측 틈새 ≥3 mm 이종골 충전 RCT. 충전군 협측 흡수 −0.46 mm vs 비충전 −0.84 mm. → 차이 ≈ 0.4 mm. Seyssens 2022 통합값(0.59 mm)과 같은 방향이다.
 
 **Paknejad 2017 (rct)** — Flapless + SG (이종골) 협측 틈새 충전. 6·12mo 흡수 유의 감소. → Flapless + SG 조합 가능 + 추가 우위.
 
@@ -141,7 +140,7 @@ Cosyn 4편은 *각 변수의 독립 효과*만 평가한다. 4변수 모두 동�
 
 **Mansouri 2025 (sr+ma)** — Flapless + bone grafting 조합 SR+MA. RCT만 포함; 골이식 군 hard tissue 보존 경향.
 
-**Qin 2023 + Sutariya 2022** — IP의 midfacial mucosa·PES 우위 경향. midfacial 방향은 Pitman 2022와 일치하나 Pitman은 PES를 통합하지 못했다. [확인]
+**Qin 2023 + Sutariya 2022** — IP의 midfacial 이득은 Qin 2023에서 0.48 mm로 유의했고(Pitman 2022와 같은 방향), Sutariya 2022에서는 비유의였다(−0.47 mm, P=0.09). PES는 Sutariya만 통합해 IP 우위(+1.54)를 보였으나 7편 중 비교군이 있는 연구는 2편뿐이다. Qin은 IP군의 BoP가 약간 많다고도 보고했다. [확인]
 
 **Araújo 2026 (retrospective CBCT, n=28 상악 중절치)** — SG의 ≥2 mm gap 임계값을 *치조제 차원 보존*으로 정량화. DBBM으로 단단히 충전한 협측 gap **>2 mm는 치조제 단면적의 90% 이상 보존(흡수 8.5% ± 11%)**, 반면 **≤2 mm gap은 이식해도 비이식 소켓처럼 ~41% 흡수**(p<0.001) — 압축할 공간이 부족해 얇은(~0.7 mm) bundle bone 흡수 후 결손이 collapse. 회귀에서 **gap 폭이 유일한 유의 예측인자**(adjusted β=31.2, 95% CI 16.6–45.8); 기준 협측골 두께·CTG·임플란트 직경·기능기간은 모두 비유의. 광폭군의 치유된 2 mm 협측 벽은 *전부 gap 내 신생골* — 원래 얇은 벽은 치료와 무관하게 소실. → Seyssens 2022·Sanz 2017의 임계값에 *왜 ≤2 mm는 이식해도 소용없는가*의 차원적 기전을 보강. 단, 단일 숙련 술자·후향·중절치/intact wall 한정. [근거중간(retrospective)]
 
@@ -161,10 +160,10 @@ Cosyn 4편은 *각 변수의 독립 효과*만 평가한다. 4변수 모두 동�
 
 | 변수 | 권장 case | Effect size (vs 비적용) | 평균 follow-up |
 |---|---|---|---|
-| **Flapless** | Intact buccal wall + ≥2 mm KT | 협측 흡수 ~0.2–0.4 mm 감소 | 12mo |
+| **Flapless** | Intact buccal wall + ≥2 mm KT | 수평 협측 골 흡수 0.48 mm 감소 (Pitman 2023) | 6–12mo |
 | **Immediate Provisional (IP)** | IP 권장 ≥35 Ncm; 즉시식립 자체 floor **ITV ≥20·ISQ ≥50** (Wang 2026), 전치부 single tooth | midfacial 퇴축 0.87 mm 감소 (Pitman 2022); floor 충족 시 MBL 0.48 vs 0.85 mm·PES 11.5 vs 10.1 (Wang 2026) | 12mo–5yr |
-| **CTG** | Thin biotype, 협측 dehiscence risk | midfacial 보존 ~0.4–0.7 mm | 12mo–24mo |
-| **Socket Grafting (SG, xenograft)** | Jump space ≥2 mm (≤2 mm은 이식해도 비이식 수준, Araújo 2026) | horizontal 협측 흡수 ~0.4 mm 감소; gap >2 mm → 치조제 단면적 90%+ 보존 (Araújo 2026) | 12mo–36mo |
+| **CTG** | Thin biotype, 협측 dehiscence risk | midfacial 퇴축 0.41 mm 감소 (Seyssens 2021) | 12–108mo |
+| **Socket Grafting (SG, xenograft)** | Jump space ≥2 mm (≤2 mm은 이식해도 비이식 수준, Araújo 2026) | 수평 협측 흡수 0.59 mm·midfacial 퇴축 0.58 mm 감소 (Seyssens 2022); gap >2 mm → 치조제 단면적 90%+ 보존 (Araújo 2026) | 12mo–36mo |
 | **가이드 식립 정확도** (보조 축) | 전상악 IIP (drill 협측 slippage 위험) | Safe Angle + plateau-drill: 편차 각도 4.56°·apex 1.47 mm, 각도형 지대주 0건 (Fettouh 2026) | 9mo |
 
 4개 effect size를 *단순 가산하지 말 것* — Cosyn 4편이 각 변수의 *조정 효과*를 보고했으므로 일부 중첩 가능. [미검증]
@@ -237,7 +236,7 @@ Cosyn 4편은 *각 변수의 독립 효과*만 평가한다. 4변수 모두 동�
 ## 임상 권고 요약 [미검증]
 
 - 4변수 *기본 default*: 전치부 single immediate placement → **Flapless + IP + Optional CTG + SG (jump space ≥2 mm)**.
-- Thin biotype은 CTG 추가로 ~0.5 mm midfacial 보존을 기대.
+- Thin biotype은 CTG 추가로 평균 0.41 mm midfacial 보존을 기대.
 - Jump space **>2 mm**는 SG 거의 mandatory; xenograft가 표준이지만 자가골·CGF도 동등. **≤2 mm gap은 이식해도 비이식 수준으로 흡수**(Araújo 2026) — 차원 보존 측면에서 SG 이득이 제한적.
 - 즉시식립 자체 가능 하한은 **ITV ≥20·ISQ ≥50**(Wang 2026); IP 권장 토크 ≥35 Ncm은 별개. floor만 충족하면 낮은 초기 ISQ도 12개월에 지연식립과 동등(MBL·PES는 즉시군 우위).
 - 협측 dehiscence는 **flapless 필수**(Cosyn 2026); morphotype으로 재생전략 결정하되 Type III·extended defect는 IIP 금기 → ARP + 지연식립.
