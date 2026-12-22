@@ -21,17 +21,17 @@ source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7393932/
 
 SR+MA (9 cohort studies, n=2281 sockets): infected vs non-infected extraction sockets in immediate implant placement, follow-up up to 5 years.
 
-No significant difference in implant survival rates (RR=0.99; 97.64% vs 98.57%); MBL, MGL, PD, mBI all comparable; only WKG showed slight but significant reduction favoring non-infected group.
+No significant difference in implant survival rates (RR=0.99; 97.64% vs 98.57%); MBL, MGL, PD, mBI all comparable; the authors call a keratinized-width difference "slight but significant", but their own pooled estimate is not (MD 0.25 mm, 95% CI −0.3 to 0.8, P=0.38).
 
-Infected sockets are not a contraindication to immediate implantation after thorough debridement and antibiotic prophylaxis, but keratinized tissue width should be monitored.
+Infected sockets are not a contraindication to immediate implantation after thorough debridement and antibiotic prophylaxis; the keratinized-width signal is unproven in this dataset.
 
 ## 세줄요약
 
 SR+MA (9편 코호트, n=2281 소켓): 감염 vs 비감염 발치와 즉시식립 (최대 5년 추적).
 
-임플란트 생존율 유의한 차이 없음 (RR=0.99; 97.64% vs 98.57%); 변연골 소실·치은연·탐침 깊이·수정출혈지수 모두 두 군 동등; 각화치은폭(WKG)만 비감염 군에 유리한 미세 차이.
+임플란트 생존율 유의한 차이 없음 (RR=0.99; 97.64% vs 98.57%); 변연골 소실·치은연·탐침 깊이·수정출혈지수 모두 두 군 동등; 각화치은폭(WKG)은 저자가 "약간 유의"하다고 썼지만 실제 통합값은 비유의 (MD 0.25 mm, 95% CI −0.3–0.8, P=0.38).
 
-철저한 소파와 항생제 병용 시 감염 소켓도 즉시식립 금기 아님; 단 각화치은폭 관리 유의.
+철저한 소파와 항생제 병용 시 감염 소켓도 즉시식립 금기 아님; 각화치은폭 감소는 이 자료로는 입증되지 않음.
 
 ## 1. Document Information
 
@@ -43,8 +43,8 @@ SR+MA (9편 코호트, n=2281 소켓): 감염 vs 비감염 발치와 즉시식�
 ## 2. Key Contributions
 
 - First SR+MA to analyze MBL, MGL, PD, mBI, WKG separately for infected vs non-infected immediate implant sockets (not just survival)
-- Confirmed equal survival rates (RR=0.99) across 9 studies with 2281 sockets
-- Identified WKG as the only parameter significantly different between groups — clinical implication for aesthetics
+- Found no significant survival difference (RR=0.99; not an equivalence test) across 9 studies with 2281 sockets
+- Describes WKG as the only differing parameter, but the reported estimate is non-significant (MD 0.25, 95% CI −0.3 to 0.8, P=0.38) — text and statistics conflict
 - Comprehensive risk of bias assessment using Joanna Briggs Institute Checklist for Cohort Studies
 
 ## 3. Methodology and Architecture
@@ -66,7 +66,7 @@ SR+MA (9편 코호트, n=2281 소켓): 감염 vs 비감염 발치와 즉시식�
 | MGL (2yr) | — | MD=-0.07 (P=0.23) NS |
 | PD (2yr) | — | MD=0.06 (P=0.70) NS |
 | mBI (3yr+) | — | MD=-0.002 (P=0.97) NS |
-| WKG (3yr+) | NIS favored | MD=0.25 (P=0.38) slight↓ IS |
+| WKG (3yr+) | NIS favored | MD=0.25 (95% CI −0.3 to 0.8, P=0.38) NS |
 
 No RCTs found; all evidence from retrospective/prospective cohorts.
 
