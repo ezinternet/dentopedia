@@ -16,34 +16,34 @@ tags: [smoking, tobacco, cigarette, e-cigarette, vaping, waterpipe, smokeless-to
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - 흡연·담배제품과 치주·임플란트·발치 위험을 다룬 논문 19편(인제스트 완료, 2026-11-22 Yahya 추가)을 기전/미생물 → 임플란트 생존·골소실·임플란트주위염 발생 → **제품별 골소실 위험 순위** → 용량-반응 → 금연 효과 → 수술·발치 합병증 → 신흥 노출경로(간접흡연·전자담배)로 종합한 페이지 (2026-11-21 갱신: Vámos 2024·Bangiev 2025·Gould 2026 추가; Kim 2024·Li 2025·Huang 2025·Abtahi 2026·Majid 2025는 본문 인용·미인제스트). [확인]
+> - 흡연·담배제품과 치주·임플란트·발치 위험을 다룬 논문 23편(전부 보유)을 기전/미생물 → 임플란트 생존·골소실·임플란트주위염 발생 → **제품별 골소실 위험 순위** → 용량-반응 → 금연 효과 → 수술·발치 합병증 → 신흥 노출경로(간접흡연·전자담배)로 종합한 페이지 (2026-11-21 갱신: Vámos 2024·Bangiev 2025·Gould 2026 추가; 2026-12-23: 보유하지 않은 논문 5편의 수치를 빼고 보유 코호트로 교체, 용량-반응·코티닌 수치를 원문대로 정정). [확인]
 > - **기전 (Apatzidou 2022, narrative review; Chih 2023 SR; Shibli 2024)**: 흡연은 중성구 기능 저하·MMP(특히 MMP-8) 상승·치주/임플란트주위 미생물 변화·창상치유 장애를 통해 조직 항상성을 손상 — 치주염 위험 약 2–6배, 임플란트주위염 위험 유의 증가의 기전적 근거. **Chih 2023**(SR, 14편, abstract-only)은 건강 임플란트 부위에서 흡연자의 혐기성 병원균 빈도 증가·미생물 다양성 감소, 질환 이행 시 공생균 감소·병원균 우세로의 dysbiosis 신호를 보고해 임플란트주위 미생물 경로를 보강한다. [확인]
 > - **[2026-11-22] 타액·설태 경로 (Yahya 2026, 단면연구 78명)**: 흡연자는 타액 완충능이 낮고(p=0.002) 설태가 두껍고 넓었다(p=0.008, p<0.001). 유량·pH는 같았다. 치주낭 밖의 숙주 방어 경로로서 우식 위험·구취와 연결된다. 소규모 단면연구라 인과는 입증되지 않았다. [확인]
 > - **임플란트 생존·골소실 정량 근거 수렴**: Mustapha 2022(실패율+MBL 모두 유의), Fan 2024(조기실패 OR 2.59, 95% CI 2.08–3.23, 32편/59,246 임플란트), **Calciolari 2026**(45편/44연구, 임플란트 단위 생존 OR 0.40·환자 단위 OR 0.43·CBL +0.64mm). [확인]
 > - **임플란트주위염 발생(incidence) 근거 추가 (Reis 2023, SR+MA, abstract-only)**: 흡연자는 임플란트주위염 발생 위험이 높았다 — 임플란트 단위 RR 2.04(초록 보고값, **95% CI 1.46–1.85로 내부 불일치 가능성 있어 원문 확인 필요**, p<.0001), 환자 단위 RR 2.79(95% CI 1.42–5.50, p=.003), GRADE 중등도. 생존/MBL을 넘어 발생 위험 축을 보강한다. [확인, abstract-only·CI 주의]
-> - **조기 실패 근거는 불일치**: Fan 2024·Kim 2024·Li 2025·Huang 2025는 위험 증가를 지지하나, **Abtahi 2026**(103,920명/207,568 임플란트, HR 1.04, 95% CI 0.89–1.22, p=0.63)은 조기 실패 증가를 확인하지 못했다. "흡연=조기 실패 위험"을 단정하지 말고 근거 불일치를 함께 설명해야 한다. [확인]
+> - **조기 실패 근거는 불일치**: Fan 2024(OR 2.59)와 보정 코호트 Yari 2023(OR 1.84)·Uesugi 2024(OR 2.92)·Zhang 2025(OR 2.148)는 위험 증가를 지지하나, 스웨덴 다기관 **Wåhlberg 2025**(1,875명/4,670 임플란트)에서는 보정 후 유의하지 않았다(OR 1.61, 95% CI 0.88–2.94, p=0.12). 같은 연구에서 조기 **합병증**은 유의하게 늘었다(OR 2.30, 1.61–3.29). 방향은 같고 확실성이 갈리는 것이므로 이 점을 함께 설명한다. [확인]
 > - **제품별 변연골 소실(Marginal Bone Loss, MBL) 위험 순위 (신규 2026-11-21)**: 독립 메타분석 2편이 같은 결론 — 궐련·물담배(Waterpipe, WP)·무연담배(Smokeless Tobacco, ST)는 모두 비흡연 대비 MBL을 유의하게 늘리고, 전자담배(E-Cigarette, EC)는 그보다 작다. **Vámos 2024**(베이지안 네트워크 메타분석, 32편): 궐련 +1.34mm, WP +1.58mm, **ST +2.53mm(최고)**, EC +0.52mm(**비유의**, CrI −0.33–1.36). **Bangiev 2025**(SR+MA, PubMed만, abstract-only): 궐련 +2.16mm, WP +1.90mm, EC +0.83mm(**유의**). [확인, abstract-only]
 > - **전자담배 MBL은 "작지만 0은 아님"으로 읽는다**: 두 메타분석의 점추정은 모두 양(+0.52/+0.83mm)이고 유의성만 갈린다 — "전자담배는 골소실 위험 없음"도 "궐련과 같다"도 근거가 아니다. 궐련 효과크기 자체도 연구마다 크게 다르다(Calciolari +0.64 / Vámos +1.34 / Bangiev +2.16mm) → 숫자 하나를 단정 인용하지 말 것. [확인]
 > - **탐침출혈(Bleeding on Probing, BOP) 역설**: Bangiev 2025·Guney 2024 모두 흡연·전자담배군에서 BOP가 **감소** — 니코틴 혈관수축으로 염증이 가려지는 것이므로 흡연자에서 "출혈 없음 = 건강"으로 판독하면 안 된다. 사이토카인 IL-1β는 궐련 +239.6, 전자담배 +170pg/mL로 상승. [확인, abstract-only]
-> - **용량-반응**: Naseri 2020 — 비흡연자 대비 <10개비/일 RR 1.53 (1.14–2.04), ≥20개비/일 RR 2.02 (1.63–2.51). 경흡연도 위험 증가. [확인]
+> - **용량-반응**: Naseri 2020 — 하루 **20개비 초과** 흡연자의 임플란트 실패 RR은 임플란트 단위 **2.45 (95% CI 1.42–4.22)**, 환자 단위 **4.0 (2.72–5.89)**. 개비 수가 늘수록 위험이 커졌으나, 보유한 초록에는 그보다 적은 흡연량의 구간별 수치가 없다. [확인, abstract-only]
 > - **금연 효과**: Caggiano 2022 — 전향적 연구에서 금연 시 임플란트 실패율·MBL이 현흡연자 수준에서 비흡연자 수준으로 감소. "줄이는 것보다 끊는 것"의 근거. [확인]
 > - **수술·발치 합병증 (갱신)**: Wang 2023 — 흡연자는 상악동 거상술 시 Schneiderian 막 천공 위험 증가(OR 1.58, 95% CI 1.10–2.25). **Taberner-Vallverdú 2017 SR**(건성발치와/alveolar osteitis 예방·위험인자, 24편, abstract-only)에서는 포함 연구들에서 흡연이 일관된 유의 위험인자로 합의되지 않았고, 국소 클로르헥시딘(CHX)·혈소판 풍부 혈장(PRP)은 건성발치와 가능성을 낮추는 방향, 항생제 예방 처방은 효과 불명확이었다. **Asmael 2018 RCT**(흡연자 발치와 40개소, PRF, abstract-only)에서는 PRF가 연조직 치유 질/염증을 개선했으나 통증·상피화·건성발치와 빈도는 유의차가 없었다 — 흡연자 발치와 보조요법 이득은 제한적·지표별로 다를 수 있음. [확인, abstract-only]
-> - **간접흡연(ETS)도 위험**: Ye 2026 SR+MA(14편, 비흡연 성인 115,925명) — **ETS 노출 비흡연자의 치주염 OR 1.47 (95% CI 1.22–1.76)**, 코티닌 객관평가 OR 2.05. [확인]
-> - **전자담배·무연담배 — "안전한 대안" 근거 없음 (갱신)**: La Rosa 2026·Majid 2025·Calciolari 2026의 제한적 근거에 더해, **Guney 2024 SR+MA**(7편, abstract-only)는 전자담배 사용에서 치주주머니 깊이(PD)·골소실·IL-1β 증가 및 탐침출혈(BOP) 감소 신호를 보고했으나 이질성 높고 GRADE 낮음. "덜 나쁘다/안전하다" 결론은 불가. **Gould 2026 SR**(메타분석 불가, abstract-only)은 **치료 반응** 축을 더해, 전자담배 사용자의 치주·임플란트주위 치료 결과가 비흡연자보다 나쁘고 궐련 흡연자와 비슷한 경향(확실성 낮음–매우 낮음)이라 보고 → 상담 시 전자담배를 궐련과 같은 수준의 위험인자로 다루라고 권고. [확인, abstract-only]
+> - **간접흡연(ETS)도 위험**: Ye 2026 SR+MA(14편, 비흡연 성인 115,925명) — **ETS 노출 비흡연자의 치주염 OR 1.47 (95% CI 1.22–1.76)**, 노출을 생체지표(코티닌)로 잰 연구에서는 OR 1.85 (1.42–2.39), 자가보고 연구에서는 1.19 (1.04–1.37). [확인]
+> - **전자담배·무연담배 — "안전한 대안" 근거 없음 (갱신)**: La Rosa 2026·Calciolari 2026의 제한적 근거에 더해, **Guney 2024 SR+MA**(7편, abstract-only)는 전자담배 사용에서 치주주머니 깊이(PD)·골소실·IL-1β 증가 및 탐침출혈(BOP) 감소 신호를 보고했으나 이질성 높고 GRADE 낮음. "덜 나쁘다/안전하다" 결론은 불가. **Gould 2026 SR**(메타분석 불가, abstract-only)은 **치료 반응** 축을 더해, 전자담배 사용자의 치주·임플란트주위 치료 결과가 비흡연자보다 나쁘고 궐련 흡연자와 비슷한 경향(확실성 낮음–매우 낮음)이라 보고 → 상담 시 전자담배를 궐련과 같은 수준의 위험인자로 다루라고 권고. [확인, abstract-only]
 
 ## Three-line Summary
 
-Synthesis of 18 ingested papers (updated 2026-11-21; 5 additional papers cited in-text but not yet ingested: Kim 2024, Li 2025, Huang 2025, Abtahi 2026, Majid 2025) on smoking/tobacco across periodontal, implant, and extraction contexts: mechanism/microbiota (Apatzidou 2022, Chih 2023, Shibli 2024) → implant survival/MBL and peri-implantitis incidence (Mustapha 2022, Fan 2024, Calciolari 2026, Reis 2023) → product-specific MBL gradient (Vámos 2024 network MA, Bangiev 2025) → dose-response (Naseri 2020) → cessation benefit (Caggiano 2022) → surgical/extraction complications (Wang 2023 sinus perforation; Taberner-Vallverdú 2017 dry socket prevention/risk; Asmael 2018 PRF in smokers' sockets) → emerging exposures (ETS Ye 2026; e-cigarette/vape La Rosa 2026, Majid 2025, Guney 2024, Gould 2026).
+Synthesis of 23 held papers (updated 2026-12-23) on smoking/tobacco across periodontal, implant, and extraction contexts: mechanism/microbiota (Apatzidou 2022, Chih 2023, Shibli 2024) → implant survival/MBL and peri-implantitis incidence (Mustapha 2022, Fan 2024, Calciolari 2026, Reis 2023) → product-specific MBL gradient (Vámos 2024 network MA, Bangiev 2025) → dose-response (Naseri 2020) → cessation benefit (Caggiano 2022) → surgical/extraction complications (Wang 2023 sinus perforation; Taberner-Vallverdú 2017 dry socket prevention/risk; Asmael 2018 PRF in smokers' sockets) → emerging exposures (ETS Ye 2026; e-cigarette/vape La Rosa 2026, Guney 2024, Gould 2026).
 
-Across SR/MAs and a 2026 large registry, smoking is broadly associated with higher implant failure/MBL/peri-implant complications and peri-implantitis incidence (Calciolari 2026: implant-level survival OR 0.40, patient-level OR 0.43, +0.64 mm CBL; Reis 2023: peri-implantitis RR 2.79 patient-level, implant-level RR 2.04 as reported with CI caveat), but early-failure evidence remains inconsistent (support: Fan/Kim/Li/Huang vs Abtahi 2026 HR 1.04, NS).
+Across SR/MAs, smoking is broadly associated with higher implant failure/MBL/peri-implant complications and peri-implantitis incidence (Calciolari 2026: implant-level survival OR 0.40, patient-level OR 0.43, +0.64 mm CBL; Reis 2023: peri-implantitis RR 2.79 patient-level, implant-level RR 2.04 as reported with CI caveat), but early-failure evidence is not uniform (support: Fan OR 2.59, Yari 1.84, Uesugi 2.92, Zhang 2.148; non-significant after adjustment in Wåhlberg 2025, OR 1.61, 0.88–2.94).
 
 Passive ETS exposure raises periodontitis odds in non-smokers (Ye 2026, OR 1.47), while e-cigarettes sit below combustibles and smokeless tobacco on the MBL gradient (Vámos 2024 +0.52 mm NS; Bangiev 2025 +0.83 mm significant) and show adverse clinical/immunologic and treatment-response signals with low certainty (Guney 2024, Gould 2026) and smokeless/vape data remain insufficient for "safer alternative" claims; extraction-socket outcomes in smokers are nuanced (no consensus smoking risk for dry socket in Taberner-Vallverdú 2017 SR, limited PRF benefit in Asmael 2018 RCT).
 
 ## 세줄요약
 
-흡연·담배제품과 치주/임플란트/발치 위험에 관한 인제스트 완료 19편 종합(2026-11-21; 2026-11-22 +1): 기전·미생물(Apatzidou 2022, Chih 2023, Shibli 2024) → 생존/골소실·임플란트주위염 발생(Mustapha 2022, Fan 2024, Calciolari 2026, Reis 2023) → 제품별 MBL 순위(Vámos 2024, Bangiev 2025) → 용량-반응(Naseri 2020) → 금연 효과(Caggiano 2022) → 수술·발치 합병증(Wang 2023, Taberner-Vallverdú 2017, Asmael 2018) → 신흥 노출(ETS Ye 2026, 전자담배 La Rosa 2026·Majid 2025·Guney 2024·Gould 2026).
+흡연·담배제품과 치주/임플란트/발치 위험에 관한 보유 논문 23편 종합(2026-12-23 갱신): 기전·미생물(Apatzidou 2022, Chih 2023, Shibli 2024) → 생존/골소실·임플란트주위염 발생(Mustapha 2022, Fan 2024, Calciolari 2026, Reis 2023) → 제품별 MBL 순위(Vámos 2024, Bangiev 2025) → 용량-반응(Naseri 2020) → 금연 효과(Caggiano 2022) → 수술·발치 합병증(Wang 2023, Taberner-Vallverdú 2017, Asmael 2018) → 신흥 노출(ETS Ye 2026, 전자담배 La Rosa 2026·Guney 2024·Gould 2026).
 
-흡연은 임플란트 실패·MBL·임플란트주위염 발생 위험 증가와 연관되나(Calciolari 2026; Reis 2023 환자 단위 RR 2.79, 임플란트 단위 RR 2.04는 초록 보고 CI 주의), 조기 실패 근거는 불일치(Fan/Kim/Li/Huang 지지 vs Abtahi 2026 HR 1.04 비유의).
+흡연은 임플란트 실패·MBL·임플란트주위염 발생 위험 증가와 연관되나(Calciolari 2026; Reis 2023 환자 단위 RR 2.79, 임플란트 단위 RR 2.04는 초록 보고 CI 주의), 조기 실패 근거는 일치하지 않는다(Fan·Yari·Uesugi·Zhang 지지 vs Wåhlberg 2025 보정 후 OR 1.61 비유의).
 
 간접흡연도 비흡연자 치주염 위험을 높이고(Ye 2026), 전자담배는 MBL이 궐련·물담배·무연담배보다 작지만 0은 아니고(Vámos +0.52mm 비유의, Bangiev +0.83mm 유의) 치료 반응도 불리한 경향(Gould 2026)이라 "안전한 대안"으로 단정할 수 없으며, 흡연자의 발치와·건성발치와 위험/보조요법 이득은 근거에 따라 뉘앙스가 있다.
 
@@ -116,33 +116,36 @@ Two independent meta-analyses rank nicotine products against non-smokers (NS) on
 
 ---
 
-## Early Failure — Conflicting Evidence (updated 2026-07-08)
+## Early Failure — Conflicting Evidence (updated 2026-12-23)
 
 The overall implant-failure/MBL signal is robust (above), but **early failure (pre-loading / osseointegration phase)** is where held evidence diverges:
 
 | Source | Design / scale | Early-failure estimate | Reading |
 |---|---|---|---|
 | Fan 2024 (SR+MA) | 32 studies, 59,246 implants | OR **2.59** (95% CI 2.08–3.23) | Smoking increases early failure |
-| Kim 2024 (SR umbrella, 9 MAs) | 4 of 9 MAs on smoking | HR **~1.35–1.80** (ranges vary) | Consistent increased early-failure risk |
-| Li 2025 (ScR) | 88 studies, pre-loading window | Smoking repeatedly identified as risk factor | Scoping-level support; not pooled |
-| Huang 2025 (umbrella SR) | 164 SRs, highest-level synthesis | Smoking among established risk factors | Convergent umbrella signal |
-| **Abtahi 2026 (registry, Sweden)** | 103,920 patients / 207,568 implants (2014–2022) | Cox HR **1.04** (95% CI 0.89–1.22, p=0.63) | **No significant increase** in early failure for smokers |
+| Yari 2023 (retrospective cohort) | 1,323 implants / 738 patients | adjusted OR **1.84** (p=0.031) | Independent predictor |
+| Uesugi 2024 (all-on-four, immediate loading) | 561 implants | adjusted OR **2.92** (p=0.030) | Independent predictor, with maxilla (OR 3.12) |
+| Zhang 2025 (single-centre cohort, abstract-only) | 3,533 implants | adjusted OR **2.148** | Independent predictor |
+| **Wåhlberg 2025 (multicentre, Sweden)** | 1,875 patients / 4,670 implants (2007 and 2017) | failure: adjusted OR **1.61** (95% CI 0.88–2.94, p=0.12); early complications: OR **2.30** (1.61–3.29) | Failure **not significant**; complications significant |
 
-**How to use this in practice**: do not collapse the discordance into a single claim. A defensible statement is: "Most SR/MAs associate smoking with higher early failure, but the largest recent registry analysis (207k implants) did not confirm that association (HR 1.04, NS)." Mechanistic plausibility and MBL/survival data still justify strong cessation counseling; the early-failure *timing* signal specifically is unsettled.
+**How to use this in practice**: do not collapse the discordance into a single claim. A defensible statement is: "The pooled estimate and most adjusted cohorts associate smoking with higher early failure; one Swedish multicentre cohort found the same direction without significance, while showing more early complications in smokers." Mechanistic plausibility and MBL/survival data still justify strong cessation counseling; the size of the early-failure effect specifically is unsettled.
+
+*Revision note (2026-12-23)*: earlier versions of this table quoted Kim 2024 (umbrella), Li 2025 (scoping), Huang 2025 (umbrella) and a Swedish registry analysis (Abtahi 2026). None of these is held in this wiki, so their figures could not be checked and were replaced with held cohorts.
 
 ---
 
 ## Dose-Response
 
-**Naseri 2020 (SR+MA, 23 studies, quantitative dose subset)**:
+**Naseri 2020 (SR+MA, 23 studies reporting cigarettes/day; abstract-level data)**:
 
-| Daily cigarettes | Relative Risk of implant failure (vs. non-smoker) |
+| >20 cigarettes/day vs. non-smoker | Relative risk of implant failure |
 |---|---|
-| <10 / day | **1.53** (95% CI 1.14–2.04) |
-| 10–19 / day | *(intermediate; per-figure gradient)* |
-| ≥20 / day | **2.02** (95% CI 1.63–2.51) |
+| Implant-based | **2.45** (95% CI 1.42–4.22, p=.001) |
+| Patient-based | **4.0** (95% CI 2.72–5.89, p<.001) |
 
-**Clinical use**: even "light" smoking (<10/day) is not risk-neutral. Dose-reduction is better than nothing, but the cessation data below argue that complete cessation is the biologically meaningful target.
+The abstract states that risk rose with the number of cigarettes per day but gives no estimate for the lower bands. *Revision note (2026-12-23)*: earlier versions listed RR 1.53 (<10/day) and 2.02 (≥20/day); neither figure appears in the held text.
+
+**Clinical use**: the gradient argues against calling light smoking risk-neutral, but no held figure quantifies it. Dose-reduction is better than nothing, but the cessation data below argue that complete cessation is the biologically meaningful target.
 
 ---
 
@@ -177,7 +180,7 @@ The overall implant-failure/MBL signal is robust (above), but **early failure (p
 
 ### Environmental Tobacco Smoke (ETS) — Ye 2026 (SR+MA, 신규)
 - **14 studies, 115,925 non-smoking adults.** Pooled **OR 1.47** (95% CI 1.22–1.76, p < 0.0001) for periodontitis in ETS-exposed vs. unexposed non-smokers.
-- When exposure was measured objectively (salivary **cotinine**), association strengthened to **OR 2.05** (95% CI 1.14–3.67) — suggesting self-report underestimates true exposure.
+- By exposure measurement: biological marker (serum or salivary **cotinine**, 6 studies) **OR 1.85** (95% CI 1.42–2.39) vs self-report (5 studies) OR 1.19 (1.04–1.37) — suggesting self-report underestimates true exposure.
 - Clinical implication: periodontal and peri-implant risk counseling cannot stop at the patient's own smoking status; household and occupational secondhand exposure belong in the history.
 
 ### E-cigarettes / vaping and smoke-free tobacco — mixed signals, low certainty
@@ -185,7 +188,6 @@ The overall implant-failure/MBL signal is robust (above), but **early failure (p
 | Source | Focus | Finding | Certainty / limitation |
 |---|---|---|---|
 | **La Rosa 2026 (SR, 12편)** | Oral microbiome in e-cigarette users | Microbial community composition differs vs. non-smokers (dysbiosis signal) | **GRADE very low**; direct peri-implant clinical outcomes not established |
-| **Majid 2025 (SR)** | Periodontal clinical parameters in e-cigarette users | Limited/inconsistent clinical evidence; cannot conclude parity with non-smokers or with cigarettes | Insufficient primary data |
 | **Guney 2024 (SR+MA, 7 studies, abstract-only, 신규 2026-11-19)** | Peri-implant clinical/radiographic/immunologic parameters in e-cigarette users | Abstract reports increased **PD, bone loss, IL-1β** and decreased **BOP** vs non-smokers; conventional-smoker comparisons not uniform | **High heterogeneity, GRADE low**; abstract-only — full-text verification needed for exact estimates/subgroups |
 | **Gould 2026 (SR, no MA, abstract-only, 신규 2026-11-21)** | Periodontal and peri-implant **treatment outcomes** in vapers | Vapers trend toward worse treatment response than non-smokers, similar to cigarette smokers; less favorable immunologic profile; some studies report delayed healing | **Certainty low to very low** (observational, heterogeneous exposure definitions, short follow-up); authors explicitly decline causal claims |
 | **Vámos 2024 / Bangiev 2025 (MAs)** | EC peri-implant MBL vs NS | +0.52 mm (NS) / +0.83 mm (significant) — lowest of the products studied | See Product-Specific MBL Gradient above |
@@ -199,12 +201,12 @@ The overall implant-failure/MBL signal is robust (above), but **early failure (p
 
 | Clinical situation | Evidence-based action |
 |---|---|
-| Current smoker, <10/day | Disclose **~1.5× implant failure risk** (Naseri 2020) and higher peri-implantitis/MBL risk; strongly recommend cessation; if proceeding, tighten maintenance and document consent. |
-| Current smoker, ≥20/day | Disclose **~2× failure risk** (Naseri) + **+0.64 mm CBL / lower survival odds** (Calciolari) + peri-implantitis incidence signal (Reis 2023, abstract-only caveat); cessation pre-treatment is the preferred path. |
+| Current smoker, <10/day | Disclose that failure risk rises with the number of cigarettes (Naseri 2020; no held figure for this band) and that peri-implantitis/MBL risk is higher; strongly recommend cessation; if proceeding, tighten maintenance and document consent. |
+| Current smoker, >20/day | Disclose **~2.5× implant-level / ~4× patient-level failure risk** (Naseri, abstract-only) + **+0.64 mm CBL / lower survival odds** (Calciolari) + peri-implantitis incidence signal (Reis 2023, abstract-only caveat); cessation pre-treatment is the preferred path. |
 | Planning sinus augmentation | Add **membrane perforation risk OR 1.58** (Wang 2023) to consent/risk plan. |
 | Extraction in a smoker (AO concerns) | Counsel that AO is multifactorial; **smoking was not a consensus risk factor** in Taberner-Vallverdú 2017 SR, but overall healing risk and patient factors matter. Consider evidence-supported local measures where appropriate (CHX/PRP per SR; antibiotics not for AO prevention). PRF may improve soft-tissue healing appearance in smokers but did not clearly reduce pain/epithelialization/AO in Asmael 2018 RCT (abstract-only, small). |
 | Patient asks about "cutting down" | Dose-response is real, but Caggiano 2022 suggests **cessation** (not reduction) moves outcomes toward never-smoker levels — frame reduction as a step, not the endpoint. |
-| Non-smoker with ETS exposure | Screen household/occupational exposure; Ye 2026 shows **OR 1.47** periodontitis risk in exposed non-smokers (cotinine-based OR 2.05). |
+| Non-smoker with ETS exposure | Screen household/occupational exposure; Ye 2026 shows **OR 1.47** periodontitis risk in exposed non-smokers (cotinine-based OR 1.85). |
 | Patient using e-cigarettes/vapes | **No "safer alternative" claim.** EC MBL is smaller than cigarettes but not shown to be zero (+0.52 mm NS, Vámos 2024; +0.83 mm, Bangiev 2025); treatment response trends toward cigarette smokers (Gould 2026); dysbiosis/immunologic signals (La Rosa 2026, Guney 2024); no firm implant-survival evidence (Calciolari 2026). Counsel as a smoker; recommend full cessation rather than a switch. |
 | Patient using smokeless tobacco or waterpipe | Treat as **at least cigarette-level risk**: ST had the largest MBL (+2.53 mm, Vámos 2024); WP +1.58–1.90 mm, comparable to cigarettes (Vámos, Bangiev). Ask about these products explicitly — patients often do not report them as "smoking". |
 | Peri-implant exam in any smoker/vaper | Do not read **absent BOP** as health — nicotine suppresses bleeding while IL-1β rises (Bangiev 2025, Guney 2024). Rely on PD, radiographic bone level, suppuration. |
@@ -220,6 +222,10 @@ The overall implant-failure/MBL signal is robust (above), but **early failure (p
 - [[implants/survival/calciolari-2026-tobacco-smoking-smoke-free-products]]
 - [[implants/survival/fan-2024-smoking-early-implant-failure-sr-ma]]
 - [[implants/survival/naseri-2020-smoking-levels-implant-failure-sr-ma]]
+- [[implants/survival/yari-2023-risk-factors-early-implant-failure]]
+- [[implants/full-arch/uesugi-2024-risk-factors-early-failure-all-on-four]]
+- [[implants/survival/zhang-2025-risk-factors-early-failure-simple-taper-implants]]
+- [[implants/survival/wahlberg-2025-multicenter-early-implant-failures-part-2-patient]]
 - [[implants/survival/mustapha-2022-smoking-dental-implants-sr-ma]]
 - [[implants/survival/caggiano-2022-smoking-cessation-periodontal-peri-implant-sr]]
 - [[implants/survival/shibli-2024-implant-surface-smoking-human-peri-implant-bone]]
@@ -243,15 +249,15 @@ The overall implant-failure/MBL signal is robust (above), but **early failure (p
 
 **Q1.** A patient smokes 8 cigarettes/day and asks if "cutting down" makes implant treatment safe. How would you answer using held evidence? *(근거: Naseri 2020, Caggiano 2022)*
 
-> **모범답안**: <10개비/일도 비흡연자 대비 임플란트 실패 위험이 약 **1.53배**(Naseri 2020)로 위험 중립이 아니다. 용량-반응은 있으나, 전향 연구에서는 **금연 시 실패율·MBL이 비흡연자 수준에 근접**하는 반면 단순 감량의 동일 효과는 확인되지 않았다(Caggiano 2022). "줄이기"는 단계일 수 있지만, 생물학적으로 의미 있는 목표는 **완전 금연**으로 상담한다.
+> **모범답안**: 임플란트 실패 위험은 하루 개비 수가 늘수록 커진다(Naseri 2020; 20개비 초과에서 임플란트 단위 RR 2.45, 환자 단위 4.0). 8개비 구간의 수치는 보유 근거에 없으므로 "안전하다"고도, 특정 배수로도 말하지 않는다. 용량-반응은 있으나, 전향 연구에서는 **금연 시 실패율·MBL이 비흡연자 수준에 근접**하는 반면 단순 감량의 동일 효과는 확인되지 않았다(Caggiano 2022). "줄이기"는 단계일 수 있지만, 생물학적으로 의미 있는 목표는 **완전 금연**으로 상담한다.
 
-**Q2.** A patient uses e-cigarettes and says "at least it is safer than cigarettes for implants." What can and cannot be claimed from this overview? *(근거: Calciolari 2026, La Rosa 2026, Majid 2025, Guney 2024, Vámos 2024, Bangiev 2025, Gould 2026)*
+**Q2.** A patient uses e-cigarettes and says "at least it is safer than cigarettes for implants." What can and cannot be claimed from this overview? *(근거: Calciolari 2026, La Rosa 2026, Guney 2024, Vámos 2024, Bangiev 2025, Gould 2026)*
 
-> **모범답안**: "더 안전하다"고 확인해 줄 수 없다. La Rosa 2026(SR 12편)과 Majid 2025는 방향성 신호/근거 불충분을 보였고, Guney 2024(SR+MA, abstract-only)는 전자담배 사용에서 PD·골소실·IL-1β 증가 및 BOP 감소 신호를 보고했으나 이질성 높고 GRADE 낮다. Calciolari 2026은 전자담배/무연담배의 임플란트 생존·CBL에 대해 메타분석 자체가 불가능할 정도로 데이터가 부족하다고 명시했다. "근거 없음" 또는 "낮은 확실성의 불리 신호"를 "안전하다"로 해석해서는 안 된다. 상대 비교로는 "궐련보다 골소실이 적다"까지는 말할 수 있다 — 두 메타분석에서 전자담배 MBL은 +0.52mm(비유의, Vámos 2024)·+0.83mm(유의, Bangiev 2025)로 궐련보다 작았다. 다만 치료 반응은 궐련 흡연자와 비슷한 경향(Gould 2026)이고, 비흡연자 수준으로 되돌리는 근거가 있는 것은 **금연**뿐이다(Caggiano 2022).
+> **모범답안**: "더 안전하다"고 확인해 줄 수 없다. La Rosa 2026(SR 12편)은 미생물 조성 변화라는 방향성 신호를 보였고, Guney 2024(SR+MA, abstract-only)는 전자담배 사용에서 PD·골소실·IL-1β 증가 및 BOP 감소 신호를 보고했으나 이질성 높고 GRADE 낮다. Calciolari 2026은 전자담배/무연담배의 임플란트 생존·CBL에 대해 메타분석 자체가 불가능할 정도로 데이터가 부족하다고 명시했다. "근거 없음" 또는 "낮은 확실성의 불리 신호"를 "안전하다"로 해석해서는 안 된다. 상대 비교로는 "궐련보다 골소실이 적다"까지는 말할 수 있다 — 두 메타분석에서 전자담배 MBL은 +0.52mm(비유의, Vámos 2024)·+0.83mm(유의, Bangiev 2025)로 궐련보다 작았다. 다만 치료 반응은 궐련 흡연자와 비슷한 경향(Gould 2026)이고, 비흡연자 수준으로 되돌리는 근거가 있는 것은 **금연**뿐이다(Caggiano 2022).
 
 **Q3.** For a non-smoker, is smoking-related periodontal risk still relevant to history-taking? *(근거: Ye 2026)*
 
-> **모범답안**: **필요하다.** Ye 2026(SR+MA, 14편, 비흡연 성인 115,925명)에서 **비흡연자도 간접흡연(ETS) 노출만으로 치주염 위험 유의 증가**(OR 1.47, 95% CI 1.22–1.76)가 확인됐고, 코티닌 기반 객관 평가에서는 OR 2.05로 더 높았다. 문진에 가정·직장 내 흡연 노출 여부를 포함해야 한다.
+> **모범답안**: **필요하다.** Ye 2026(SR+MA, 14편, 비흡연 성인 115,925명)에서 **비흡연자도 간접흡연(ETS) 노출만으로 치주염 위험 유의 증가**(OR 1.47, 95% CI 1.22–1.76)가 확인됐고, 코티닌 기반 객관 평가에서는 OR 1.85로 자가보고(1.19)보다 높았다. 문진에 가정·직장 내 흡연 노출 여부를 포함해야 한다.
 
 **Q4.** A smoker needs a tooth extraction and asks whether PRF will prevent dry socket. What does the held evidence support? *(근거: Taberner-Vallverdú 2017, Asmael 2018)*
 
