@@ -21,11 +21,7 @@ tags:
   - maximum-dose
   - clark-rule
 relations:
-  - type: companion-to
-    target: lee-2024-lipid-emulsion-last-pediatric-systematic-review
-  - type: companion-to
-    target: gutenberg-2013-methemoglobin-prilocaine-lidocaine-pediatric-dental
-  - type: companion-to
+  - type: applies-to
     target: moore-2010-local-anesthetics-pharmacology-toxicity
 ---
 
