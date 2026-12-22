@@ -26,11 +26,11 @@ No clinically validated diagnostic threshold exists for any instrument; burnout 
 
 번아웃 정의·6가지 원인이론·조직/개인 선행요인·결과·1차~3차 예방전략·측정도구 10종 이상을 망라한 내러티브 리뷰 (모든 직종).
 마슬라흐 3차원 모델(정서적 소진 → 비인격화 → 직업효능 저하)이 주류; WHO/ICD-11은 번아웃을 직업적 현상(occupational phenomenon)으로 분류; 유병률 추정 3.2%~91.4%.
-어떤 도구도 임상적으로 검증된 진단 절단값(cutoff)이 없음 — 개입은 대부분 개인 수준이나 번아웃의 주원인은 조직 요인.
+대부분의 도구에 임상적으로 검증된 진단 절단값(cutoff)이 없음 — 개입은 대부분 개인 수준이나 번아웃의 주원인은 조직 요인.
 
 ## Summary
 
-This 2022 UNED (Spain) narrative review provides the most comprehensive publicly available synthesis of burnout theory and measurement. It traces the construct from Freudenberger's (1974) clinical observations through Maslach & Jackson's (1981/1986) operationalization of the three-dimension model — emotional exhaustion (EE), depersonalization/cynicism (DP), reduced professional efficacy (PA) — now recognized by WHO in ICD-11 as an occupational phenomenon. Six complementary etiological theories are reviewed (social cognitive, social exchange, organizational, JD-R, structural, emotional contagion), alongside organizational antecedents (work overload, emotional labor, role conflict, inadequate supervision) and individual moderating factors (neuroticism, locus of control, coping style). Crucially, the paper explains why burnout prevalence estimates range from 3.2% to 91.4%: instruments differ in dimensions, scoring, and — critically — none has a clinically validated diagnostic cutoff. Most interventions wrongly target individuals despite burnout being primarily organizational in origin.
+This 2022 UNED (Spain) narrative review provides the most comprehensive publicly available synthesis of burnout theory and measurement. It traces the construct from Freudenberger's (1974) clinical observations through Maslach & Jackson's (1981/1986) operationalization of the three-dimension model — emotional exhaustion (EE), depersonalization/cynicism (DP), reduced professional efficacy (PA) — now recognized by WHO in ICD-11 as an occupational phenomenon. Six complementary etiological theories are reviewed (social cognitive, social exchange, organizational, JD-R, structural, emotional contagion), alongside organizational antecedents (work overload, emotional labor, role conflict, inadequate supervision) and individual moderating factors (neuroticism, locus of control, coping style). Crucially, the paper explains why burnout prevalence estimates range from 3.2% to 91.4%: instruments differ in dimensions, scoring, and — critically — most lack a clinically validated diagnostic cutoff. Most interventions wrongly target individuals despite burnout being primarily organizational in origin.
 
 ## Key Contributions
 
@@ -60,7 +60,7 @@ WHO/ICD-11 (2019): burnout is an occupational phenomenon — NOT a disease or me
 
 ### Prevalence Heterogeneity
 
-US surgery residents: **3.2%–91.4%** across definitions. Source: different instruments, different dimensions, no validated cutoff in any instrument.
+US surgery residents: **3.2%–91.4%** across definitions. Source: different instruments, different dimensions, no validated cutoff in most instruments.
 
 ### Burnout Subtypes (Montero-Marín)
 
@@ -81,7 +81,7 @@ US surgery residents: **3.2%–91.4%** across definitions. Source: different ins
 | BAT | 33 | 4 core + 2 secondary | Most comprehensive |
 | BCSQ-12 | 12 | Overload, Lack of development, Neglect | Subtype-based |
 
-**Critical gap**: None of the above have clinically validated diagnostic cutoffs → prevalence figures across studies cannot be directly compared.
+**Critical gap**: Most instruments lack clinically validated diagnostic cutoffs → prevalence figures across studies cannot be directly compared.
 
 ### Antecedents (Summary)
 
