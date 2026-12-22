@@ -59,7 +59,7 @@ Air/water syringe output water is heavily and variably contaminated; suck-back a
 
 - Median 166 (31.5, 672.5) CFU/mL; range 0–3,816,000; 42.6% below 100 CFU/mL.
 - By specialty: periodontics 335 CFU/mL > prosthodontics 141 > endodontics 79 (H=27.441, P<0.01).
-- Before vs after daily practice: no significant difference (192 vs 160 CFU/mL, Z=−1.626, P=0.104) — flushing alone insufficient because suck-back reintroduces contamination.
+- Before vs after daily practice: no significant difference (192 vs 160 CFU/mL, Z=−1.626, P=0.104) — both samplings followed flushing, so flushing itself was not tested; authors suggest suck-back as the cause.
 - Proteobacteria >85%. Genera >5%: Pseudomonas 31.08%, Curvibacter 10.93%, Sphingobium 9.61%, Acinetobacter 7.64%, Acidovorax 5.95%.
 - 7 potential pathogens >1%: Pseudomonas, Acinetobacter (21% in prosthodontics), Ochrobactrum, Sphingomonas, Methylobacterium, Rhizobium, Brevundimonas.
 - Alpha-diversity similar across specialties (P>0.05); beta-diversity (community structure) differs — periodontics separate.
