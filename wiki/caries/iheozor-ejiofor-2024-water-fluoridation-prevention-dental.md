@@ -16,59 +16,41 @@ relations:
     target: wong-2024-topical-fluoride-cause-dental-fluorosis
 ---
 
-## One-line Summary
-Cochrane SR (157 non-randomised studies, pub3): contemporary (post-1975) evidence on community water fluoridation is very limited and very low certainty; older pre-1975 evidence suggests benefit but may not apply to current dental care contexts.
-
-## 한줄요약
-코크란 SR (비무작위 157편, pub3): 현대(1975년 이후) 수돗물 불소화 (Community Water Fluoridation, CWF) 근거는 매우 제한적이고 확신도 매우 낮음; 1975년 이전 근거는 혜택 시사하나 현재 임상 환경에 적용 불확실.
-
 ## Three-line Summary
 
-Iheozor-Ejiofor et al. (2024) published the third update of the Cochrane systematic review on community water fluoridation (CWF) for caries prevention, synthesising 157 non-randomised studies covering evidence to August 2023. The review makes a critical distinction between pre-1975 evidence (conducted before widespread fluoride toothpaste adoption) and post-1975 contemporary evidence; the analytical separation reveals that the two evidence periods have fundamentally different implications for practice.
+Cochrane review update (157 non-randomised studies, search to 16 August 2023) of community water fluoridation (CWF); 21 studies cover starting CWF, one covers stopping it and 135 address dental fluorosis.
 
-Pre-1975 studies consistently suggest CWF reduces DMFT (mean difference ~1.8) and increases proportions caries-free, but all evidence is very low certainty by modern standards. Post-1975 (contemporary) evidence is sparse and very low certainty, with insufficient data to draw meaningful conclusions about efficacy in environments with widespread topical fluoride access. Dental fluorosis is associated with CWF across all time periods.
+In studies after 1975, starting CWF may give a slightly greater reduction in dmft (MD 0.24, 95% CI −0.03 to 0.52; 2 studies, 2,908 children) and about 3–4 percentage points more caries-free children, all low certainty with intervals that include no benefit; effects from 1975 or earlier were larger but very low certainty.
 
-The clinical significance is that existing CWF public health programmes rest primarily on historical pre-1975 evidence that may not transfer to contemporary dental care environments. The absence of high-quality contemporary trials is the central evidence gap, and the review highlights a methodological impasse: RCTs of CWF are ethically and practically infeasible at the population level.
+At 0.7 ppm about 12% of people had fluorosis of aesthetic concern (95% CI 8–17%) and about 40% any fluorosis (carried over from the previous version, low certainty); no study reported caries in adults, and the effect of stopping CWF is unknown.
 
 ## 세줄요약
 
-이해오조르-에지이포르 등(2024)은 수돗물 불소화(Community Water Fluoridation, CWF) 우식 예방 효과를 평가한 코크란 SR 3판으로 157편 비무작위 연구(근거 2023년 8월까지)를 종합했다. 이 리뷰는 불소치약 보급 이전(~1975) 연구와 현대(1975 이후) 연구를 분리해 분석한 것이 핵심이다.
+수돗물 불소화 (Community Water Fluoridation, CWF) 코크란 고찰 개정판(비무작위 연구 157편, 2023-08-16까지 검색): 도입 효과 21편, 중단 효과 1편, 불소증 135편.
 
-1975년 이전 연구들은 CWF가 DMFT 감소(평균 약 1.8)와 무우식치 비율 증가를 시사하나 현대 기준으로 모두 매우 낮은 확신도다. 1975년 이후 현대 근거는 매우 희박하고 확신도도 매우 낮아 현재의 국소 불소 접근성이 보편화된 환경에서의 효과에 대한 의미 있는 결론을 도출할 수 없다. 치아 불소증(Dental Fluorosis)은 모든 시기에 걸쳐 CWF와 연관된다.
+1975년 이후 연구에서 CWF 도입은 유치 우식경험치 (dmft)를 조금 더 줄일 수 있고(MD 0.24, 95% CI −0.03~0.52; 2편, 2,908명) 무우식 소아 비율을 약 3–4%p 높일 수 있으나, 모두 낮은 확신도이며 신뢰구간에 효과 없음이 포함된다. 1975년 이전 연구는 효과가 더 컸지만 확신도가 매우 낮다.
 
-현재 CWF 공중보건 프로그램은 주로 1975년 이전의 역사적 근거에 의존하고 있으며, 현대적 고품질 임상시험의 부재가 중심 근거 공백이다. 인구 수준의 RCT는 윤리적·실제적으로 불가능하다는 근본적 한계가 있다.
-
-## Summary
-This Cochrane SR is the most comprehensive evaluation of community water fluoridation (CWF) for caries prevention, covering 157 non-randomised studies. The review makes a critical distinction between pre-1975 evidence (conducted before widespread fluoride toothpaste adoption) and post-1975 evidence (contemporary context). Pre-1975 evidence consistently suggests fluoridated water reduces caries prevalence (DMFT and caries-free proportions), but this evidence is very low certainty by modern standards and may not apply to contemporary dental care environments with widespread topical fluoride access. Contemporary (post-1975) evidence is sparse and has very low certainty due to severe methodological limitations. Dental fluorosis (white spots or mottling on teeth) is associated with fluoridation across all time periods. The review highlights a fundamental evidence gap: no high-quality contemporary trials of CWF exist.
-
-## Key Contributions
-- Pre-1975 evidence suggests CWF reduces DMFT (mean difference ~1.8) and increases caries-free proportions — but very low certainty
-- Post-1975 (contemporary) evidence is very sparse and very low certainty — cannot draw meaningful conclusions
-- Dental fluorosis: consistently associated with CWF across time periods (very low certainty on magnitude)
-- Critical context: pre-1975 trials conducted before fluoride toothpaste was widely available; results may not transfer to current dental care environment
-- Policy implication: existing CWF programs rest primarily on historical pre-1975 evidence
-
-## Methodology
-- 157 non-randomised studies; evidence to August 2023
-- Pre-1975 vs post-1975 stratification as primary analytical distinction
-- Study designs: primarily ecological, cohort, before-after
-- Outcomes: DMFT, proportion caries-free, dental fluorosis prevalence/severity
-- Certainty: GRADE (all outcomes very low)
-- Limitations: no RCTs; ecological confounders; secular trends in background fluoride exposure; impossible to blind
+0.7 ppm에서 심미적으로 문제 되는 치아 불소증 (Dental Fluorosis)은 약 12%(95% CI 8–17%), 모든 정도의 불소증은 약 40%였다(이전 판 결과, 낮은 확신도). 성인 우식 자료는 없고 중단 효과도 알 수 없다.
 
 ## Results
-**Pre-1975 studies:**
-| Outcome | Direction | Certainty |
-|---|---|---|
-| DMFT reduction | Favours CWF (MD ~1.8) | Very low |
-| Proportion caries-free | Favours CWF | Very low |
-| Dental fluorosis | Associated with CWF | Very low |
 
-**Post-1975 (contemporary) studies:**
-| Outcome | Direction | Certainty |
+| Outcome (CWF initiation, after 1975) | Effect favouring CWF | Certainty |
 |---|---|---|
-| DMFT | Insufficient data, inconsistent | Very low |
-| Dental fluorosis | Associated with CWF | Very low |
+| Change in dmft (primary teeth) | MD 0.24 (95% CI −0.03 to 0.52); 2 studies, 2,908 children | Low |
+| Caries-free, primary dentition | MD −0.04 (−0.09 to 0.01), about 4 percentage points; 2 studies, 2,908 children | Low |
+| Caries-free, permanent dentition | MD −0.03 (−0.07 to 0.01), about 3 percentage points; 2 studies, 2,348 children | Low |
+| Change in DMFT, DMFS | Very uncertain (4 studies, 2,856 children; 1 study, 343 children) | Very low |
+
+- **1975 or earlier**: size of effect unsure for every outcome (very low certainty). The abstract gives no pooled value.
+- **Cessation**: 1 study (2,994 children), very low certainty; effect on DMFS could not be determined.
+- **Fluorosis at 0.7 ppm** (previous version, not updated): aesthetic concern about 12% (95% CI 8–17%; 40 studies), any level about 40% (35–44%; 90 studies); low certainty.
+- **Equity**: one study after 1975 reported socioeconomic disparities and found no evidence that deprivation changed the relationship.
+
+## Limitations
+
+- All studies are non-randomised, with confounding and unblinded assessment.
+- Older evidence was downgraded for indirectness because it predates fluoride toothpaste.
+- Held record is the abstract and a short extract, not the full review.
 
 ## Related Papers
 - [[caries/worthington-2024-sdf-preventing-managing-dental-caries]] — context: topical SDF as alternative caries-prevention agent
