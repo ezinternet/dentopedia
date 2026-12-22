@@ -67,7 +67,7 @@ CBCT-derived and behavioral risk factors converge on a growing list.
 ### Lateral wall thickness and vascular anatomy
 
 - **Lateral wall thickness.** Monje 2016 (reamer-drill technique, dual-center retrospective) reported 12.5% SMP rate overall and identified ≥1.25 mm lateral wall as the safe-zone threshold for the reamer approach.
-- **PSAA vascular anatomy.** Gulec 2025 (retrospective CBCT, n=255, 510 sinuses, Turkey) characterizes the posterior superior alveolar artery (PSAA), the primary source of intraoperative hemorrhage in lateral-window SFE. PSAA is bilateral in 70.2%, intraosseous in ~63%, diameter <1 mm in ~55%, and positioned on average ~16 mm above the alveolar crest. Larger-diameter PSAAs sit significantly closer to the sinus floor and alveolar crest, raising hemorrhage risk. No significant association between PSAA presence and sinus septa or sinus pathology was found. CBCT-based PSAA localization before window placement is the standard-of-care implication.
+- **PSAA vascular anatomy.** Gulec 2025 (retrospective CBCT, n=255, 510 sinuses, Turkey) characterizes the posterior superior alveolar artery (PSAA), the primary source of intraoperative hemorrhage in lateral-window SFE. PSAA is bilateral in 70.2%, intraosseous in ~63%, diameter <1 mm in ~55%, and positioned on average ~16 mm above the alveolar crest (SD about 3.5 mm, so many lie lower). The authors report that larger-diameter PSAAs sit closer to the sinus floor and crest, but the signs in their table are ambiguous, so the direction is uncertain. No significant association between PSAA presence and sinus septa or sinus pathology was found. CBCT-based PSAA localization before window placement is the standard-of-care implication.
 
 ### Sinus floor anatomy and residual ridge height
 
