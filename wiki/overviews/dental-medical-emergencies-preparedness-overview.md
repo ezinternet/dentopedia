@@ -2,7 +2,7 @@
 title: "치과 진료 중 응급 대응·준비도 종합"
 authors: Synthesis (Damian Lee)
 year: 2026
-date: 2026-11-03
+date: 2026-12-22
 doi: N/A
 source: N/A
 category: overviews
@@ -22,6 +22,7 @@ tags: [medical-emergencies, BLS, CPR, AED, preparedness, dental-students, dentis
 > - **AED 역량**: 스페인 최종학년생 기준 충격(shock) 도달 시간 중앙값 143초(권고 90초 초과). 수정 지시문으로 116초로 단축 가능하나 충격 후 심폐소생술(CPR) 재개는 여전히 불량 (Tayebi-Hillali 2026).
 > - **CPR 피드백**: 모니터 피드백은 흉부압박(chest compression, CC) 깊이를 개선하고, 강사 피드백은 CC 속도를 개선한다. 두 방식 단독으로는 두 지표를 동시에 최적화 불가 (Yoshimine 2025 RCT).
 > - **고위험 환자 안전 기준**: 발치 전 안전 기준 — HbA1c < 9%, INR ≤ 3.5, 혈압 < 180/110 mmHg; 기관지경련(bronchospasm) 위험은 천식 환자 3–6% (Gazal 2026 narrative review).
+> - **실제 발생률**: 기관 자료 3개에서 10만 방문(진료)당 3.66건(일본)·17.4건(사우디)·37건(호주)이고 실신이 모두 1위(25.0–62.3%)다. 드물지만 사우디 자료에서 13%는 응급실로 갔다 — 급성 천식 33.3%, 흉통 100%, 실신 5.9% (Al-Sebaei 2024).
 > - **지식 갭 패턴**: 흔한 응급(실신·출혈)은 높은 정확도, 아나필락시스·경련·고혈압 위기는 일관된 취약점.
 > - **훈련 효과의 빠른 감퇴**: 워크숍 이후 지식 보유가 감소하는 것이 유사 문헌의 공통 패턴 — 반복 훈련 필수.
 > - **임상 핵심 ladder**: ①고위험 환자 사전 식별(HbA1c/INR/BP 기준) → ②응급 키트 비치(에피네프린·기도관리·AED) → ③연 1회 이상 BLS+AED 시뮬레이션 훈련 → ④실신 vs 심정지 감별 훈련(특히 실신 과잉분류 방지).
@@ -29,7 +30,7 @@ tags: [medical-emergencies, BLS, CPR, AED, preparedness, dental-students, dentis
 
 ## Three-line Summary
 
-A synthesis of 7 studies (2025–2026) on medical emergency preparedness among dentists and dental students across Turkey, Saudi Arabia, Brazil, Spain, and Japan reveals a consistent global pattern: emergency knowledge is moderate at best (median 11/16 MCQ in Turkey), practical AED competence is critically deficient (143 s median shock time vs. 90 s threshold), and only ~26–40% of practitioners feel sufficiently prepared — with vasovagal syncope over-classified as cardiac arrest in 70% of students.
+A synthesis of 7 preparedness studies (2025–2026), read against three institutional incidence series, on medical emergency preparedness among dentists and dental students across Turkey, Saudi Arabia, Brazil, Spain, and Japan reveals a consistent global pattern: emergency knowledge is moderate at best (median 11/16 MCQ in Turkey), practical AED competence is critically deficient (143 s median shock time vs. 90 s threshold), and only ~26–40% of practitioners feel sufficiently prepared — with vasovagal syncope over-classified as cardiac arrest in 70% of students.
 
 Training history and emergency equipment availability are the strongest modifiable predictors of preparedness (aOR 4.9–13.0 for workshop attendance); however no single feedback modality (monitor vs. instructor) simultaneously optimizes all CPR metrics, supporting combined training designs; safe-to-proceed thresholds for high-risk extractions (HbA1c <9%, INR ≤3.5, BP <180/110) provide a structured clinical decision framework.
 
@@ -37,7 +38,7 @@ The key clinical gap is not knowledge of common emergencies (syncope, bleeding) 
 
 ## 세줄요약
 
-다국적 7편(터키·사우디·브라질·스페인·일본) 종합: 치과의사·학생 응급 대응 준비도는 전반적으로 낮으며, 아나필락시스·경련·고혈압 위기가 공통 취약점이고 AED 충격 도달 시간은 기준치(90초)를 초과한다.
+다국적 준비도 연구 7편(터키·사우디·브라질·스페인·일본)과 기관 발생률 자료 3편 종합: 치과의사·학생 응급 대응 준비도는 전반적으로 낮으며, 아나필락시스·경련·고혈압 위기가 공통 취약점이고 AED 충격 도달 시간은 기준치(90초)를 초과한다.
 
 훈련 이력이 준비도의 최강 예측인자(aOR 4.9–13.0); 모니터·강사 단독 피드백은 CPR 지표를 동시 최적화 불가 → 복합 설계 지지.
 
@@ -45,7 +46,19 @@ The key clinical gap is not knowledge of common emergencies (syncope, bleeding) 
 
 ## Summary
 
-본 페이지는 `wiki/drug/medical-emergencies/` 7편을 **준비도 갭·훈련 효과·임상 결정 기준** 세 축으로 통합한다.
+본 페이지는 준비도 연구 7편을 **준비도 갭·훈련 효과·임상 결정 기준** 세 축으로 통합하고, 기관 발생률 자료 3편을 **축 0**으로 앞에 둔다.
+
+### 축 0 — 실제로 얼마나, 무엇이 생기나 (Incidence)
+
+| Paper | Setting | Rate | Syncope share |
+|---|---|---|---|
+| [[drug/systemic-disease/obata-2021-medical-emergencies-dental-treatment-incidence]] | Japan, 1,146,929 visits | 3.66 per 100,000 visits | 61.9% |
+| [[drug/medical-emergencies/alsebaei-2024-medical-emergencies-teaching-dental-hospital-saudi]] | Saudi Arabia, 1,722,252 visits | 17.4 per 100,000 visits | 62.3% |
+| [[drug/systemic-disease/zachar-2022-frequency-characteristics-medical-emergencies-australian]] | Australia, dental school (abstract-only) | 37 per 100,000 services | 25.0% |
+
+사건 정의가 서로 달라(응급호출 + 정맥로 / 원내 응급팀 호출 / 사건보고) 비율을 직접 비교하면 안 되고, 셋 다 하한이다. 훈련 우선순위에는 **빈도와 중증도를 나눠** 쓴다: 가장 흔한 것은 실신과 저혈당이지만, 응급실 전원율은 흉통 100%(6/6), 급성 천식 33.3%(4/12), 발작 33.3%(2/6)로 드문 사건에서 높았다(Al-Sebaei 2024; 사건 수가 적어 비율은 불안정). 준비도 연구가 지적한 취약점(아나필락시스·경련·고혈압 위기)과 같은 방향이다.
+
+실신 자체의 감별·처치는 [[overviews/dental-vasovagal-syncope-overview]]가 정본이다.
 
 ### 축 1 — 준비도 갭 (Preparedness Gap)
 
@@ -97,7 +110,7 @@ The key clinical gap is not knowledge of common emergencies (syncope, bleeding) 
 
 - **응급 키트 표준화**: 7편 어디도 kit 구성품의 RCT 비교 없음 — 가이드라인 기반 권고만 존재
 - **장기 훈련 보유 효과**: 훈련 후 지식 감퇴 속도 — 이 클러스터에서 측정 없음
-- **실제 응급 발생률**: 7편 모두 preparedness/simulation 연구, 실제 in-office emergency 발생 빈도 데이터 없음
+- **개원가 발생률**: 축 0의 발생률은 모두 대학병원·치과대학 자료다. 일반 개원가의 방문당 발생률과, 준비도가 실제 결과를 바꾸는지는 여전히 자료가 없다
 
 ## Relations
 
