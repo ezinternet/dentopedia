@@ -45,7 +45,7 @@ A 59-year-old woman developed severe trismus (18 mm opening) within 12 hours of 
 
 - **Design**: Single retrospective case report
 - **Patient**: 59-year-old female, no significant medical history
-- **Procedure**: Restorative treatment tooth 47 (lower right first molar); two IANB injections totaling ~3.4 cc Persocaine® (2% lidocaine + 1:100,000 epinephrine)
+- **Procedure**: Restorative treatment tooth 47 (lower right second molar); two IANB injections totaling ~3.4 cc Persocaine® (2% lidocaine + 1:100,000 epinephrine)
 - **Outcome measures**: Interincisal opening (mm), lateral movement (mm), oedema resolution, pain on palpation
 
 ## Key Results
@@ -81,7 +81,7 @@ A 59-year-old woman developed severe trismus (18 mm opening) within 12 hours of 
 
 ### Natural History Context
 
-- Acute iatrogenic trismus typically resolves in **2–6 weeks** (range 4–20 weeks)
+- Acute iatrogenic trismus typically resolves in about **6 weeks** (range 4–20 weeks)
 - Chronic trismus: severe trauma, delayed/inadequate management, local infections, TMD, radiotherapy, neoplastic processes, connective tissue disorders → scar tissue → progressive restriction
 
 ## Limitations
