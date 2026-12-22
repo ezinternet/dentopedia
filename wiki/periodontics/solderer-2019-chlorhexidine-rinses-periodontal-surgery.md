@@ -18,17 +18,17 @@ tags: [chlorhexidine, surgery, periodontal, implant, mouthwash]
 
 Systematic review (11 studies, 691 titles screened; search cutoff June 2018) of CHX rinse after periodontal or implant surgery vs placebo or lower-concentration/non-staining formulations.
 
-CHX reduces plaque 29–86% and bleeding up to 73% at 1 week vs placebo; 0.12% concentration is equivalent in efficacy to 0.2% but with fewer side effects; PPD improvement was not observed beyond what mechanical debridement achieved.
+CHX reduces plaque 29–86% and bleeding up to 73% at 1 week vs placebo; no consensus was found on the best formulation, though lower concentrations such as 0.12% looked most promising for limiting side effects; PPD improvement was not observed beyond what mechanical debridement achieved.
 
-0.12% CHX with antidiscoloration system (ADS; ascorbic acid, sodium bisulfate) offers the best benefit-to-side-effect profile for the mandatory post-surgical period when normal mechanical hygiene is impossible.
+CHX is a useful chemo-preventive tool for the post-surgical period when oral hygiene is compromised; antidiscoloration additives or herbal extracts may reduce side effects while keeping efficacy.
 
 ## 세줄요약
 
 치주·임플란트 수술 후 CHX 가글 vs 위약/저농도/비착색 제형을 비교한 SR (11편; 2018년 6월 검색 종료).
 
-수술 후 1주 치태 29–86%·출혈 최대 73% 감소; 0.12% 농도는 0.2%와 동등 효능에 부작용 적음; PPD 추가 개선 효과는 없음.
+수술 후 1주 치태 29–86%·출혈 최대 73% 감소; 최적 제형에 대한 합의는 없고, 0.12% 같은 저농도가 부작용을 줄이는 데 가장 유망; PPD 추가 개선 효과는 없음.
 
-항착색 시스템(ADS) 첨가 0.12% CHX가 기계적 구강위생 수행이 어려운 술후 기간의 화학적 예방 도구로 효능과 부작용 최적 균형을 제공함.
+CHX는 구강위생이 어려운 술후 기간의 화학적 예방 도구로 쓸 수 있고, 항착색 시스템 (Antidiscoloration System, ADS)이나 허브 추출물 첨가가 효능을 유지하며 부작용을 줄일 가능성이 있음.
 
 ## Summary
 
@@ -41,9 +41,9 @@ CHX reduces plaque 29–86% and bleeding up to 73% at 1 week vs placebo; 0.12% c
 - **역할 정의**: 수술 직후 구강위생 수행 어려운 기간의 "chemo-preventive tool"
 
 **농도 권장**:
-0.12% CHX가 표준(0.2%)과 동등한 효능을 보이면서 착색·미각 이상 등 side effect가 적어 **가장 유망한 농도**로 결론됨.
+저농도 제형(예: 0.12%)이 부작용을 줄이면서 비슷한 임상 효과를 유지하는 데 **가장 유망**하다고 보았으나, 최적 제형에 대한 합의는 없음.
 
-**항착색 시스템(ADS)**: ascorbic acid, sodium bisulfate 등 첨가 시 착색 감소 — 효능 유지하면서 부작용 완화 가능.
+**항착색 시스템(ADS)**: 첨가 시 착색 감소 — 효능 유지하면서 부작용 완화 가능.
 
 ## Key Contributions
 
@@ -63,7 +63,7 @@ CHX reduces plaque 29–86% and bleeding up to 73% at 1 week vs placebo; 0.12% c
 - 플라크: 29–86% 감소 (연구별 이질성 높음)
 - 출혈: 최대 73% 감소
 - PPD: 군간 차이 없음
-- 최적 제형: 0.12% CHX ± ADS
+- 최적 제형: 합의 없음 (저농도 0.12%가 유망)
 
 ## Related Papers
 
