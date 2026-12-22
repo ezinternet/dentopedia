@@ -26,7 +26,7 @@ Retrospective cross-sectional CBCT study (n=255 patients, 510 sinuses, Turkey) c
 
 PSAA was bilateral in 70.2%, predominantly intraosseous (~63%), diameter <1 mm in ~55%, mean PSAA-to-alveolar-crest distance ~16 mm; larger-diameter arteries (>1 mm) had significantly reduced clearance to both sinus floor and alveolar crest.
 
-Vertical osteotomy height for lateral windows should stay below ~16 mm from the alveolar crest, and CBCT identification of PSAA type and diameter is essential for safe window design.
+The ~16 mm crest distance is a mean (SD about 3.5 mm), so many arteries lie lower; window height should follow the individual CBCT, not the average.
 
 ## 세줄요약
 
@@ -34,7 +34,7 @@ Vertical osteotomy height for lateral windows should stay below ~16 mm from the 
 
 여성에서 부비동 병리 유병률 유의하게 높음 (p=0.002); 남성에서 PSAA-동저 거리 더 큼 (p=0.049); PSAA 유무와 격벽·병리 간 유의 관계 없음.
 
-측방창 골절개 높이는 치조정 기준 ~16 mm 이하로 계획해야 하며, 수술 전 콘빔 전산화 단층촬영 (Cone Beam Computed Tomography, CBCT)으로 PSAA 유형·직경 확인이 출혈 예방의 핵심.
+치조정까지 약 16 mm는 평균값이고 표준편차가 약 3.5 mm라 더 낮은 혈관도 많다. 측방창 높이는 평균이 아니라 환자별 콘빔 전산화 단층촬영 (Cone Beam Computed Tomography, CBCT)으로 정해야 한다.
 
 ## Summary
 
@@ -67,7 +67,7 @@ Intraosseous type (PSAA fully enclosed by cortical bone within lateral antral wa
 | 1–2 mm | 22.4% | 20.0% |
 | >2 mm | 0.8% | 1.2% |
 
-Larger PSAA diameter (>1 mm) correlates with significantly *smaller* anatomical clearance distances — i.e., the artery sits closer to the sinus floor and alveolar crest, raising hemorrhage risk during osteotomy.
+Larger PSAA diameter (>1 mm) correlates with significantly *smaller* anatomical clearance distances — i.e., the artery sits closer to the sinus floor and alveolar crest, raising hemorrhage risk during osteotomy (authors' reading). The signs in Table 5 are ambiguous: the row for <1 mm shows negative mean differences, which would point the other way, so the direction should be treated as uncertain.
 
 ### 4. Key Anatomical Distances (mm, mean ± SD)
 
@@ -77,7 +77,7 @@ Larger PSAA diameter (>1 mm) correlates with significantly *smaller* anatomical 
 | PSAA → alveolar crest | 15.93 ± 3.45 | 17.24 ± 3.71 |
 | PSAA → medial wall | 13.11 ± 3.45 | 13.31 ± 3.32 |
 
-Clinical implication: vertical incisions for lateral window sinus lift should be planned with awareness that the PSAA is positioned ~16 mm above the alveolar crest on average; osteotomy height should stay safely below this.
+Clinical implication: vertical incisions for lateral window sinus lift should be planned with awareness that the PSAA is positioned ~16 mm above the alveolar crest on average, with an SD of about 3.5 mm; the individual CBCT position should set the osteotomy height.
 
 ### 5. Gender Effects
 
