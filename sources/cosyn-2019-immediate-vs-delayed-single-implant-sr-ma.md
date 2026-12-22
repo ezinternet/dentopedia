@@ -63,7 +63,7 @@ Probing depth (WMD 0.43 mm, p=0.35) and pink aesthetic score (standardized WMD �
 
 | Outcome | Immediate (IIP) | Delayed (DIP) | Effect estimate (95% CI) | p-value | Interpretation |
 |---|---|---|---|---|---|
-| Implant failure | 5.1% (13/233) | 1.1% (3/240) | — | — | All failures early (12 ≤6 mo, 2 at 1 yr, 2 timing NR) |
+| Implant failure | 5.1% (13/256 installed) | 1.1% (3/261 installed) | — | — | All failures early (12 ≤6 mo, 2 at 1 yr, 2 timing NR) |
 | Implant survival (primary) | 94.9% | 98.9% | RR 0.96 (0.93–0.99), I²=0% | 0.02 | Significantly lower for IIP |
 | Survival — no postoperative antibiotics | — | — | RR 0.93 (0.86–1.00), I²=0% | 0.07 | Trend toward lower IIP survival |
 | Survival — postoperative antibiotics given | — | — | RR 0.98 (0.94–1.02), I²=0% | 0.35 | No significant difference |
@@ -92,7 +92,7 @@ Probing depth (WMD 0.43 mm, p=0.35) and pink aesthetic score (standardized WMD �
 ## 6. Related Work
 
 - [[immediate-implant/mello-2017-immediate-fresh-extraction-vs-delayed-healed-socket-sr-ma]] — earlier SR+MA (30 studies, 3,049 implants, both single and multiple implants) also found significantly lower survival with immediate placement (95.21% vs 98.38%, p=.001); Cosyn 2019 narrows the question to single implants and adds surgical/aesthetic/patient-reported outcomes, but rests on a much smaller, mostly high-risk evidence base.
-- [[immediate-implant/garcia-sanchez-2022-immediate-vs-delayed-implant-placement-sr-ma]] — later SR+MA reaching no significant survival difference; the divergence illustrates how design mix and inclusion criteria shift the conclusion on the same timing question.
+- [[immediate-implant/garcia-sanchez-2022-immediate-vs-delayed-implant-placement-sr-ma]] — later SR+MA reaching no significant survival difference; the authors attribute the divergence to the non-randomised studies included here, yet this review's RCT-only subgroup (RR 0.96, 0.93–1.00) matches its NRS subgroup (0.95, 0.90–1.01), and the two RCT sets share only Tonetti 2017.
 - [[immediate-implant/patel-2023-immediate-vs-delayed-implant-survival-sr-ma]] — companion SR+MA on immediate-vs-delayed implant survival, useful for triangulating the direction and magnitude of the pooled effect.
 - [[immediate-implant/pommer-2021-maxillary-single-tooth-timing-protocols-sr-ma]] — single-tooth maxillary timing-protocol SR+MA, overlapping population but different outcome emphasis.
 - [[immediate-implant/tonetti-2017-immediate-vs-delayed-implant-timing-rct]] — one of the three included RCTs and the only study without a high-risk-of-bias rating; supplies the wound-healing-complication figures cited here.
