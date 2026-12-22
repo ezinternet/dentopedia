@@ -8,7 +8,7 @@ source: tian-2015-paucity-nanolayering-mdp-resin-dentin.md
 category: [resin-bonding]
 evidence_level: in-vitro
 source_collection: pubmed-text
-full_text: true
+full_text: false
 pmid: "26701351"
 pmcid: "PMC4802780"
 source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4802780/
@@ -19,6 +19,8 @@ relations:
   - type: refines
     target: yoshihara-2011-nanolayering-mdp-enamel-dentin
 ---
+
+abstract-only — full text not retrieved
 
 ## Three-line Summary
 
