@@ -27,7 +27,7 @@ SR+MA restricted to RCTs (3 trials, n=259) comparing single-cone bioceramic obtu
 
 Single-cone bioceramic yielded numerically higher success at every time point (88.7/87.1/92.0% vs 76.4/76.4/90.7%) but no statistically significant difference was detected (OR 1.12–2.09, all p>0.05); GRADE certainty was low and heterogeneity was high at early time points (I²=63.3% at 6 mo, resolving to 0% at 18 mo).
 
-The evidence base is thin (only 3 eligible RCTs, short follow-up, one with high risk of bias), so the clinical message is equivalence with a non-significant bioceramic trend — not proven superiority — and workflow simplicity remains the main argument for single-cone bioceramic.
+The evidence base is thin (only 3 eligible RCTs, short follow-up, one with high risk of bias), so the clinical message is that no difference has been shown — neither superiority nor equivalence, given the wide confidence intervals — and workflow simplicity remains the main argument for single-cone bioceramic.
 
 ## 세줄요약
 
@@ -35,13 +35,13 @@ The evidence base is thin (only 3 eligible RCTs, short follow-up, one with high 
 
 수치상으로는 바이오세라믹이 모든 시점에서 높았으나(88.7/87.1/92.0% vs 76.4/76.4/90.7%) 통계적 유의차는 없었고(OR 1.12–2.09, 전부 p>0.05) GRADE 근거수준은 낮음이었다.
 
-포함 RCT가 3편에 불과하고 추적 기간이 짧아 결론은 '동등성(equivalence)'이며, 임상적 강점은 술식 단순성과 수분 내성에 있다.
+포함 RCT가 3편에 불과하고 추적 기간이 짧아 결론은 '차이가 입증되지 않음'이고(신뢰구간이 넓어 동등성 증명도 아님), 임상적 강점은 술식 단순성과 수분 내성에 있다.
 
 ## Summary
 
-This is the first systematic review and meta-analysis restricted to **randomized controlled trials** that compares single-cone obturation with bioceramic (calcium-silicate) sealers against conventional obturation (warm vertical compaction or single-cone with resin-based sealers) on **clinical and radiographic healing** — not laboratory surrogates such as sealing ability or push-out strength. Across three RCTs (259 participants), bioceramic single-cone consistently produced numerically higher periapical success at every follow-up, but the difference never reached statistical significance and converged to near-equivalence by 18 months. The honest bottom line is **equivalence with a non-significant trend toward bioceramic**, on **low-certainty** evidence.
+This is the first systematic review and meta-analysis restricted to **randomized controlled trials** that compares single-cone obturation with bioceramic (calcium-silicate) sealers against conventional obturation (warm vertical compaction or single-cone with resin-based sealers) on **clinical and radiographic healing** — not laboratory surrogates such as sealing ability or push-out strength. Across three RCTs (259 participants), bioceramic single-cone consistently produced numerically higher periapical success at every follow-up, but the difference never reached statistical significance and converged to near-equivalence by 18 months. The honest bottom line is **no demonstrated difference**, on **low-certainty** evidence; the intervals (e.g. 0.38–3.25 at 18 months) are too wide to establish equivalence.
 
-The clinical message mirrors the single-paper signals already in this wiki: the simplified, technique-insensitive single-cone + bioceramic approach is at least as good as operator-dependent conventional techniques for healing — its advantages are workflow (simplicity, moist-field tolerance, reduced procedural error), not a proven healing superiority.
+The clinical message mirrors the single-paper signals already in this wiki: the simplified, technique-insensitive single-cone + bioceramic approach has not been shown to heal worse than operator-dependent conventional techniques — its advantages are workflow (simplicity, moist-field tolerance, reduced procedural error), not a proven healing superiority.
 
 ## Key Contributions
 
@@ -73,7 +73,7 @@ The clinical message mirrors the single-paper signals already in this wiki: the 
 
 - [[endodontics/obturation/spinelli-2024-three-year-single-cone-ceraseal-cohort]] — single-cohort 3-y Ceraseal data consistent with the pooled bioceramic success rate.
 - [[endodontics/obturation/song-2022-sealer-based-obturation-epoxy-calcium-silicate-rct]] — unit-level RCT (CaSi ≈ epoxy) that this meta aggregates.
-- [[endodontics/obturation/zamparini-2026-single-cone-vs-carrier-based-neosealer-36mo]] — 36-mo cohort extending the technique-equivalence finding to carrier-based.
+- [[endodontics/obturation/zamparini-2026-single-cone-vs-carrier-based-neosealer-36mo]] — 36-mo cohort extending the no-difference finding to carrier-based.
 - [[endodontics/obturation/abada-2025-obturation-techniques-post-obturation-pain-rct]] — pain endpoint: technique irrelevant, AH Plus more painful.
 - [[endodontics/obturation/feng-2025-ultrasonic-activation-single-cone-filling-sr-ma]] — lab-quality modifier (ultrasonic activation) for single-cone fills.
 - [[overviews/ceraseal-bioceramic-sealer-clinical-material-synthesis]] — synthesis this SR reinforces.
