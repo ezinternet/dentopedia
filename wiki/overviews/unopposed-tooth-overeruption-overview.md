@@ -32,7 +32,7 @@ relations:
     target: fujita-2009-supraposition-unopposed-molars-young-adult-rats
   - type: extends
     target: fujita-2010-overeruption-periodontally-affected-unopposed-rats
-  - type: reinforces
+  - type: extends
     target: hayashi-2014-low-level-laser-periodontal-hypofunctional-teeth
     note: "Rat model: occlusal hypofunction thins PDL and reduces alveolar bone BMD — mechanistic support for the 'PDL/alveolar-bone–driven' thesis in Q2."
   - type: applies-to
