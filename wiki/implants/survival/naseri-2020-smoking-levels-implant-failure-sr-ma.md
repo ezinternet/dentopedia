@@ -43,9 +43,17 @@ This builds beyond binary smoker/non-smoker analyses (which obscure dose-respons
 4 databases (PubMed, Embase, WoS, Scopus) through Jan 2019; required cigarettes/day reporting; fixed/random effects MA.
 
 ## Results
-[확인] Implant failure RR rises with cigarettes/day. Heavy smokers significantly higher risk vs non-smokers.
+Implant failure RR rises with cigarettes/day.
+
+| >20 cigarettes/day vs non-smokers | RR (95% CI) | p |
+|---|---|---|
+| Implant-based | 2.45 (1.42–4.22) | .001 |
+| Patient-based | 4.0 (2.72–5.89) | <.001 |
+
+The held file is the publisher's abstract page; estimates for lower consumption bands are not in it.
 
 ## Limitations
+- Held text is abstract-level; band-by-band estimates not retrieved
 - Observational base
 - Smoking quantification heterogeneity
 - Cannot distinguish current vs lifetime cumulative exposure
