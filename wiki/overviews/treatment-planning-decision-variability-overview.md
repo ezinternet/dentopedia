@@ -18,6 +18,7 @@ source_papers:
   - wiki/behavioral-dentistry/communication-relationship/asaad-2019-shared-decision-making-sdm-dentistry.md
   - wiki/behavioral-dentistry/communication-relationship/iyer-2026-shared-decision-making-knowledge-attitude-dental-trainees.md
   - wiki/implants/bhuva-2025-endodontic-dental-implant-treatment-key.md
+  - wiki/evidence-appraisal/asl-aminabadi-2025-implication-gap-why-evidence.md
 tags: [treatment-planning, clinical-decision-making, practice-variation, extraction-vs-retention, tooth-preservation, intentional-replantation, autotransplantation, immediate-implant, artificial-intelligence, shared-decision-making, publication-bias, outcome-calibration, adoption-barriers, referral, overview]
 ---
 
@@ -145,6 +146,12 @@ A final observation, offered as a hypothesis rather than a finding: the human an
 | Comparing either against an implant | Intentional replantation: **no comparison exists**. Autotransplantation: one **indirect, abstract-only** cohort pooling vs immediate implant, no significant difference at 12/36 mo — present as "no difference shown", not "equally good" | Zhang 2025, Li 2026, Elmsmari 2026 |
 | Using AI decision support | Assistant/agreement role yes; autonomous decision no (sens 70%, circular ground truth) | Ziaei 2025, Alabdulkareem 2026 |
 | Low-resource / public setting | Extraction may be a rational plan; do not moralise the gap | Dufey-Portilla 2026 |
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[evidence-appraisal/asl-aminabadi-2025-implication-gap-why-evidence]] [narrative-review] — editorial naming four barriers to guideline use: unreimbursed preventive time, unusable guideline format, real-world patient variation and cognitive overload. Opinion, offered as an explanation for part of the variability described here.
 
 ## Gaps & Future Research
 
