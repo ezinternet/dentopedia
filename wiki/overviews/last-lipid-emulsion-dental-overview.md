@@ -16,31 +16,6 @@ tags:
   - emergency-preparedness
 evidence_level: synthesis
 source_collection: synthesis
-relations:
-  - type: synthesizes
-    target: local-anesthesia/nendumba-2025-intravenous-lipid-emulsions-drug-toxicities-review
-  - type: synthesizes
-    target: local-anesthesia/lee-2024-lipid-emulsion-last-pediatric-systematic-review
-  - type: synthesizes
-    target: local-anesthesia/bakir-2026-last-knowledge-awareness-dental-dentists
-  - type: synthesizes
-    target: local-anesthesia/ciechanowicz-2012-last-lipid-emulsion-dental-review
-  - type: synthesizes
-    target: local-anesthesia/gutenberg-2013-methemoglobin-prilocaine-lidocaine-pediatric-dental
-  - type: synthesizes
-    target: local-anesthesia/saraghi-2015-local-anesthetic-calculations-pediatric-last
-  - type: synthesizes
-    target: local-anesthesia/moore-2010-local-anesthetics-pharmacology-toxicity
-  - type: synthesizes
-    target: drug/systemic-disease/gazal-2026-local-anesthetic-medically-compromised-review
-  - type: synthesizes
-    target: local-anesthesia/klein-2016-tumescent-lidocaine-estimated-maximal-safe-dosages
-  - type: synthesizes
-    target: local-anesthesia/neal-2018-asra-last-practice-advisory-executive-summary
-  - type: synthesizes
-    target: local-anesthesia/moore-2008-lidocaine-epinephrine-pk-phentolamine-reversal
-  - type: synthesizes
-    target: local-anesthesia/karatassas-1993-lignocaine-safety-hernia-elderly
 ---
 
 > [!summary] 한국어 핵심요약
