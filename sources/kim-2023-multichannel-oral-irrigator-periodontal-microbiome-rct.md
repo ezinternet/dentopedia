@@ -15,23 +15,23 @@ text_filename: kim-2023-multichannel-oral-irrigator-periodontal-microbiome-rct.t
 
 ## Why Ingested
 
-Extends the oral-irrigation evidence in our `interdental-cleaning` category from a clinical-index angle into a mechanistic, microbiome angle. [[interdental-cleaning/liu-2025-water-flossing-adjunct-nspt-periodontitis-rct]] also used 16S rRNA sequencing to link water flossing to microbial shifts in periodontitis patients; this Kim 2023 RCT provides the complementary "healthy-mouth + 3-day no-brushing challenge" model, showing how a multichannel oral irrigator (MCOI) blunts dysbiotic shifts (Prevotella, Bacteroidetes) that arise when mechanical cleaning is withheld. Reinforces the device-efficacy line of [[interdental-cleaning/mancinelli-lyle-2024-water-flosser-vs-interdental-brush-rct]] and the microbiome line of [[interdental-cleaning/min-2024-brushing-flossing-mouthrinsing-plaque-microbiota]].
+Extends the oral-irrigation evidence in our `interdental-cleaning` category from a clinical-index angle into a mechanistic, microbiome angle. [[interdental-cleaning/liu-2025-water-flossing-adjunct-nspt-periodontitis-rct]] also used 16S rRNA sequencing to link water flossing to microbial shifts in periodontitis patients; this Kim 2023 RCT provides the complementary "healthy-mouth + 3-day no-brushing challenge" model, showing how a multichannel oral irrigator (MCOI) blunts dysbiotic shifts (Porphyromonas, Bacteroidetes) that arise when mechanical cleaning is withheld. Reinforces the device-efficacy line of [[interdental-cleaning/mancinelli-lyle-2024-water-flosser-vs-interdental-brush-rct]] and the microbiome line of [[interdental-cleaning/min-2024-brushing-flossing-mouthrinsing-plaque-microbiota]].
 
 ## Three-line Summary
 
-Small preliminary RCT (n=29 healthy adults, 3-day no-brushing model): a multichannel oral irrigator (COMORAL, 45° gingival-margin jet + suction) kept PI/SBI stable and lowered % BOP, and prevented the Prevotella/Bacteroidetes increase seen in the no-cleaning control, enriching pioneer non-mutans streptococci instead.
+Preliminary two-group RCT (n=29 healthy adults, Seoul National University) using a 3-day no-brushing challenge to test whether a multichannel oral irrigator (COMORAL, simultaneous 45° gingival-margin jets + synchronized suction) protects periodontal health and oral microbiome ecology compared to no cleaning.
 
-(incomplete)
+The COMORAL group maintained stable plaque index and sulcus bleeding index, significantly reduced % BOP, and prevented the Porphyromonas (+114%, p=0.003) and Bacteroidetes (p=0.031) increases seen in the no-cleaning control, instead enriching pioneer non-mutans streptococci (LDA score 3.06).
 
-(incomplete)
+The multichannel irrigator's benefit is concentrated at the gingival margin/subgingival microbiome rather than supragingival plaque removal; the synchronized suction design addresses aspiration risk, making it potentially relevant for elderly and dysphagia patients.
 
 ## 세줄요약
 
-소규모 예비 RCT(건강한 성인 29명, 3일 무칫솔질 모델): 다채널 구강세정기 (Multichannel Oral Irrigator, MCOI;
+예비 2군 RCT(n=29, 서울대 치과병원, 건강 성인): 3일 무칫솔질 환경에서 다채널 구강세정기(Multichannel Oral Irrigator, MCOI; COMORAL, 잇몸변연 45° 동시분사 + 동기화 흡입)의 치주건강·구강 미생물군집 보호 효과를 무세정 대조군과 비교.
 
-COMORAL, 잇몸변연 45° 분사 + 석션)는 치태지수·치은열구출혈지수를 유지하고 탐침시출혈 (Bleeding on Probing, BOP) 비율을 낮췄으며, 무세정 대조군에서 나타난 Prevotella·Bacteroidetes 증가를 막고 대신 선구균(비뮤탄스 연쇄상구균)을 늘렸다.
+MCOI군은 치태지수·치은열구출혈지수를 유지하고 탐침시출혈(Bleeding on Probing, BOP) 비율을 유의하게 낮췄으며, 대조군의 Porphyromonas(+114%, p=0.003)·Bacteroidetes(p=0.031) 증가를 억제하고 선구 비뮤탄스 연쇄상구균(LDA 3.06)을 풍부화.
 
-(incomplete)
+MCOI의 이점은 치은연상 치태 제거보다 치은변연·치은연하 미생물군집 조절에 집중되며; 동기화 흡입 기능이 흡인 위험을 낮춰 노인·연하장애 환자에게 적용 가능성이 있다.
 
 ## 1. Document Information
 
@@ -47,7 +47,7 @@ COMORAL, 잇몸변연 45° 분사 + 석션)는 치태지수·치은열구출혈�
 1. First evaluation of a **multichannel** oral irrigator (dozens of simultaneous water jets through a mouthpiece, with synchronized suction to prevent aspiration) — distinct from conventional one-channel pulsating irrigators.
 2. Couples clinical periodontal indices (PI, SBI, BOP, swelling) with **16S rRNA amplicon + shotgun metagenome** sequencing of saliva, linking the device to oral-microbiome ecology, not just plaque scores.
 3. Uses a **3-day no-brushing challenge model** to expose whether the irrigator alone can blunt dysbiotic shifts that appear when mechanical cleaning is withheld.
-4. Identifies an ecological signature: MCOI enriches **pioneer non-mutans streptococci** (oral commensals) and suppresses the Prevotella/Bacteroidetes rise and cariogenic/acidogenic metabolic pathways seen in the control.
+4. Identifies an ecological signature: MCOI enriches **pioneer non-mutans streptococci** (oral commensals) and suppresses the Porphyromonas/Bacteroidetes rise and cariogenic/acidogenic metabolic pathways seen in the control.
 
 ## 3. Methodology and Architecture
 
@@ -69,7 +69,7 @@ COMORAL, 잇몸변연 45° 분사 + 석션)는 치태지수·치은열구출혈�
 **Microbiome (16S rRNA)**
 - No significant alpha-diversity difference between groups.
 - Control: phylum **Bacteroidetes significantly increased** (15.3 ± 6.98% → 20.4 ± 5.19%; p=0.031); MCOI maintained near-basal distribution.
-- Control: **Prevotella spp. increased 114.28% (p=0.003)** (opportunistic periodontal pathogens, possible disease-progression signal); no significant Prevotella change in MCOI.
+- Control: **Porphyromonas spp. increased 114.28% (p=0.003)** (opportunistic periodontal pathogens, possible disease-progression signal); no significant Porphyromonas change in MCOI.
 - Beta diversity differed between groups (PCoA ANOSIM p=0.023 and 0.006).
 - LDA: **pioneer species (oral commensals) significantly enriched in MCOI (LDA score 3.06)**. Cariogenic mutans streptococci seldom detected in either group.
 
@@ -101,5 +101,5 @@ COMORAL, 잇몸변연 45° 분사 + 석션)는 치태지수·치은열구출혈�
 - **16S rRNA amplicon sequencing**: targeted sequencing of a bacterial marker gene to profile microbial community composition.
 - **Shotgun metagenome**: untargeted sequencing of all DNA in a sample, giving species + functional-pathway resolution.
 - **Pioneer species / non-mutans streptococci**: early-colonizing oral commensal bacteria associated with a healthy biofilm ecology.
-- **Prevotella spp.**: gram-negative anaerobes; opportunistic periodontal pathogens whose increase can signal dysbiosis.
+- **Porphyromonas spp.**: gram-negative anaerobes; opportunistic periodontal pathogens whose increase can signal dysbiosis.
 - **LDA score**: linear discriminant analysis effect-size score (LEfSe) ranking taxa that differ between groups.
