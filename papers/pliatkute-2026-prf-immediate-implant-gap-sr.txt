@@ -1,6 +1,17 @@
-Platelet-rich fibrin for peri-implant gap filling in immediate implant placement: A systematic review
-(Authors as indexed in PubMed) 
-Journal/Year per PubMed entry (abstract only - full text not retrieved)
+Source: PubMed Abstract PMID 41378897
+PMID: 41378897
+DOI: 10.23736/S2724-6329.25.05171-X
+Title: The efficacy of platelet-rich fibrin in immediate dental implant placement: a systematic literature review.
+Authors: Pliatkute I, Pliavga V, Jakonyte A, Juodzbalys G
+Journal: Minerva Dent Oral Sci 2026;75:110-126
+Retrieved: 2026-12-23 via PubMed
 
-ABSTRACT
-Systematic review/meta-analysis or randomized controlled trial identified from PubMed sweep (2026-06-28). Full text not available at ingest time. Evidence summarized from PubMed abstract. Detailed methods/results require full-text retrieval. See agenda/2026-06-28_iip-pubmed-sweep.md for context. PMID pending extraction from records.
+== ABSTRACT ==
+
+INTRODUCTION: During immediate dental implant placement, regenerative materials are often used to fill the peri-implant space following tooth extraction and implant insertion. One such material gaining popularity in contemporary dentistry is platelet-rich fibrin (PRF). This study aims to examine existing scientific literature to determine if PRF effectively promotes the filling of the peri-implant gap and regeneration of soft tissue in single-unit immediate dental implant placement compared to alternative materials.
+
+EVIDENCE ACQUISITION: The systematic literature review was performed according to PRISMA guidelines. Databases searched included PubMed, Cochrane Library, ScienceDirect, Google Scholar, Scopus, and ResearchGate, up to November 19, 2024. Selection criteria included studies on humans, written in English, and using PRF for the management of the peri-implant gap in immediate implantation.
+
+EVIDENCE SYNTHESIS: Seven publications were reviewed: 2 studies compared PRF with blood clots, 2 with collagen and bone substitute, and 3 with bone substitute alone. Implant stability quotient results in slightly favoured PRF over blood clot and collagen with bone substitute, although results were inferior to bone substitutes alone. One study noted significant crestal bone improvement with PRF versus collagen and deproteinized bovine bone (DBB). One study reported higher resorption in the PRF group compared to DBB and beta-tricalcium phosphate at the buccal site. Control groups generally exhibited lower peri-implant pocket depths, though no significant differences were observed between groups across studies and follow-up.
+
+CONCLUSIONS: PRF effectively promotes regeneration of the peri-implant hard and of soft tissue in single-unit immediate dental implant placement compared to control groups, although no significant differences were observed between alternative materials across studies and follow-up.
