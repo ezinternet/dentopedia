@@ -61,7 +61,7 @@ Clinical bottom line: in vitro evidence supports conservative access cavity desi
 | Ninja cavities | —not enough data— | — | Insufficient studies for NMA |
 
 **Key Magnitudes**: 
-- CEC vs TEC difference: ~562 N preservation (−365.59 − (−927.52) = +561.93 N stronger with CEC)
+- CEC vs TEC: simple difference of point estimates +561.93 N (wiki arithmetic; no direct estimate or interval in the abstract)
 - CEC confidence interval: includes zero, suggesting non-significant advantage over intact vs TEC (moderate-to-low confidence)
 
 ### Evidence Confidence (CINeMA/GRADE)
@@ -76,7 +76,7 @@ Clinical bottom line: in vitro evidence supports conservative access cavity desi
 
 ### Limitations
 - **In vitro only**: All 14 studies laboratory-based; no clinical long-term fracture/survival data to validate lab findings
-- **Moderate to low confidence**: Multiple evidence-quality downgrades per CINeMA (publication bias, inconsistency, risk-of-bias distribution)
+- **Moderate to low confidence**: Multiple evidence-quality downgrades per CINeMA (reasons not stated in the held abstract)
 - **Molar-skewed**: Network meta-analysis focused on mandibular molars (10 studies, n=456); limited data on premolars, incisors (which have different anatomy/stress distributions)
 - **Outcome heterogeneity**: Studies used different load-to-fracture protocols (compression vs shear), moisture states, thermomechanical cycling presence/absence, confounding restoration materials
 - **Small sample sizes**: Several included studies had n=10–20 teeth per group; power/precision limited
