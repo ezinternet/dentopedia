@@ -91,7 +91,7 @@ Consensus report structured per PRISMA; expert panel of 12 dentists/stomatologis
 
 ## Related Papers
 
-- [[drug/antibiotics/torof-2023-antibiotic-dental-implant-procedures-sr-ma]] — applies-to (turns the SR+MA's "preoperative single-dose amoxicillin, no postoperative extension" finding into a graded, procedure-stratified protocol)
+- [[drug/antibiotics/torof-2023-antibiotic-dental-implant-procedures-sr-ma]] — related SR+MA: fewer implant failures with antibiotics (RR 0.31) but no endorsement of routine use; this consensus is the source that sets a graded, procedure-stratified protocol
 - [[drug/antibiotics/esposito-2013-antibiotics-dental-implant-placement-cochrane]] — applies-to (the Cochrane RR 0.33 / NNT 25 result is a foundational input to the PICO 1 GRADE A recommendation)
 - [[drug/antibiotics/mohammadpour-2025-antibiotic-prophylaxis-oral-surgery-sr]] — reinforces (independent oral-surgery scoping review converges: single-dose amoxicillin standard, no >24 h extension, clindamycin only for penicillin allergy)
 - [[drug/antibiotics/diaz-2025-antibiotics-sinus-lift-infection-umbrella]] — reinforces (umbrella review localizes sinus-lift prophylaxis benefit to high-risk cases — perforation, lateral window — matching PICO 3's perforation-contingent escalation)
