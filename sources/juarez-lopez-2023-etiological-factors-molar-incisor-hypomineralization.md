@@ -20,7 +20,7 @@ pmcid: PMC10217283
 
 ## Three-line Summary
 
-SR+MA of 40 studies (25 included in meta-analysis; 44,037 participants from Asia, Europe, America; 2004–2022 literature); PRISMA/PROSPERO-registered; random-effects model due to significant heterogeneity (I²=54–94%).
+SR+MA of 40 studies (25 included in meta-analysis; 44,037 participants from Asia, Europe, America; 2004–2022 literature); PRISMA/PROSPERO-registered; random-effects model due to significant heterogeneity (I²=54–96%).
 Maternal illness during pregnancy (OR 4.03, 95% CI 1.33–12.16), low birth weight (OR 1.23, 95% CI 1.10–1.38), childhood illness (OR 4.06, 95% CI 2.03–8.11), antibiotic use (OR 1.76, 95% CI 1.31–2.37), and high fever (OR 1.48, 95% CI 1.18–1.84) were significantly associated with MIH; prematurity, cesarean, and respiratory disorders were not.
 MIH etiology is multifactorial; a simultaneous combination of ≥2 risk factors with genetic susceptibility is likely required, underscoring the need for early dental surveillance in at-risk children.
 
@@ -44,7 +44,7 @@ MIH는 다인자성 — 유전적 감수성과 복합 위험 인자의 공동 �
 - Confirms **maternal illness during last trimester** as strongest prenatal predictor (OR 4.03)
 - Quantifies postnatal antibiotic use (amoxicillin) and high fever as independent risk factors
 - Refutes prematurity, cesarean birth, and respiratory disorders as significant MIH predictors
-- Documents high heterogeneity (I²=54–94%) — evidence calls for cautious interpretation pending higher-quality cohort studies
+- Documents high heterogeneity (I²=54–96%) — evidence calls for cautious interpretation pending higher-quality cohort studies
 
 ## Methodology
 
@@ -78,7 +78,7 @@ MIH는 다인자성 — 유전적 감수성과 복합 위험 인자의 공동 �
 - Language restriction (English/Spanish/Portuguese only) — may miss literature
 - 75% of studies cross-sectional with questionnaire-based medical history — recall bias
 - Maternal illness and childhood disease categories heterogeneous across studies
-- High I² values (54–94%) reduce precision of pooled estimates
+- High I² values (54–96%) reduce precision of pooled estimates
 - Number of studies per subgroup relatively small
 - Genetic factors excluded — may underestimate gene-environment interaction
 - Need for well-designed cohort studies with documented medical records
