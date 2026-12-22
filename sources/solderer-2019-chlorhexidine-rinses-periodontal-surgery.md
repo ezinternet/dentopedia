@@ -18,7 +18,7 @@ pdf_filename: solderer-2019-chlorhexidine-rinses-periodontal-surgery.txt
 
 Systematic review (11 studies) — CHX mouthrinse after periodontal/implant surgery reduces plaque 29–86% and bleeding up to 73% at 1 week;
 
-0.12% concentration shows most favorable benefit-to-side-effect ratio.
+No consensus on the best formulation; lower concentrations such as 0.12% look most promising for limiting side effects.
 
 (incomplete)
 
@@ -58,7 +58,7 @@ SR (11편) — 치주·임플란트 수술 후 CHX 가글은 1주 치태 29–86
 - 최근 연구: 신제형(항착색·허브) vs 표준 CHX 비교
 - **Plaque 감소**: 29–86% (1주, 연구별 변동)
 - **Bleeding 감소**: 최대 73% (vs 위약)
-- **결론**: 0.12% CHX = efficacy 유지 + side effect 최소 → 최적 농도
+- **결론**: 최적 제형 합의 없음; 0.12% 등 저농도가 부작용 감소에 가장 유망
 
 ## 5. Limitations and Future Work
 
@@ -72,5 +72,5 @@ SR (11편) — 치주·임플란트 수술 후 CHX 가글은 1주 치태 29–86
 
 ## 7. Glossary
 
-- **ADS**: Anti-Discoloration System (항착색 시스템 — 아스코르브산 등 첨가)
+- **ADS**: Anti-Discoloration System (항착색 시스템)
 - **Substantivity**: CHX 점막 결합·지속성 → 1–12시간 항균 지속
