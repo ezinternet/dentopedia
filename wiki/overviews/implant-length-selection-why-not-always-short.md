@@ -28,6 +28,7 @@ source_papers:
   - wiki/sinus-lift/transcrestal/seker-2014-bicortical-short-graft-long-tilted-fpd-fea-posterior-maxilla.md
   - wiki/sinus-lift/transcrestal/moriwaki-2016-implant-length-diameter-bicortical-anchorage-sinus-augmentation-fea.md
   - wiki/sinus-lift/transcrestal/zheng-2025-ultrashort-implants-posterior-maxilla-bicortical-osfe-fea.md
+  - wiki/implants/full-arch/thoma-2026-short-standard-zygomatic-edentulous-maxilla-pro.md
 relations:
   - type: extends
     target: short-implant-vs-sinus-augmentation-decision
@@ -160,6 +161,12 @@ Decision logic in prose:
 - **Clinical implication**: in high-load sites, prioritize **wider diameter** over length extension; only in low-density (D3/D4) bone does adequate length become increasingly important.
 
 This FEA SR adds biomechanical rationale to the survival-based evidence above: the marginal-bone-level advantage of short implants in clinical studies is consistent with the FEA finding that length contributes little to crestal load distribution. Limitation: all FEA, no anisotropic bone models, only 1/40 studies performed experimental validation.
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[implants/full-arch/thoma-2026-short-standard-zygomatic-edentulous-maxilla-pro]] [sr] — systematic review of 12 studies (575 participants, 3367 implants) in the edentulous maxilla: patient-reported outcomes were collected in half of the publications with unstandardised questionnaires, so short, standard and zygomatic options cannot yet be ranked by patient experience.
 
 ## Gaps & Future Research
 - **The ≥5 y gap is now scenario-specific.** Ravidà 2024 settles 5-year survival parity for ≤6 mm in native bone and full-arch cases and for 6 mm vs sinus lift; RCTs are still insufficient for 4–5 mm vs sinus lift and for ≤6 mm vs vertical ridge augmentation. Beyond 5 years, no pooled RCT evidence is held.
