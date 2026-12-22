@@ -20,6 +20,7 @@ source_wiki:
   - wiki/implants/short-narrow/kavitha-2023-outcome-implant-diameter-length-distribution.md
   - wiki/implants/sahoo-2024-finite-element-analysis-influence-implant.md
   - wiki/implants/singh-2024-influence-implant-design-length-stress.md
+  - wiki/immediate-implant/esposito-2026-7mm-5mm-immediate-molar-rct.md
 relations:
   - type: extends
     target: implants-isq-stability-ladder
@@ -125,6 +126,12 @@ Narrative determinant synthesis (no pooled meta-analysis; heterogeneous designs)
 5. **Insertion torque** — useful primary-stability readout, but **not** a secondary-stability / osseointegration predictor.
 
 **Do-not:** compare ISQ numbers across different RFA devices; treat FEA MPa values as clinical thresholds; assume "longer = safer" as a universal rule.
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[immediate-implant/esposito-2026-7mm-5mm-immediate-molar-rct]] [rct] — RCT (n=39) of 7 mm vs 5 mm implants placed immediately in molar sockets: failures (0/19 vs 1/20) and bone loss did not differ, but minor complications were more frequent with 7 mm (21.1% vs 0%, p=0.047). Wider is not better by default; the trial is underpowered.
 
 ## Related Papers
 
