@@ -26,6 +26,7 @@ source_papers:
   - wiki/food-impaction/liu-2025-mm-dd-occlusal-adjustment-preventing-open-contacts.md
   - wiki/food-impaction/alsaloum-2026-proximal-contact-loss-interproximal-caries-implants-review.md
   - wiki/food-impaction/atieh-2026-open-proximal-contacts-peri-implant-diseases.md
+  - wiki/prosthetic-materials/abutment-screw/gulgezen-aydin-2026-connection-fit-proximal-contact-screw-loosening.md
 tags: [food-impaction, proximal-contact-loss, interproximal-contact-loss, implant-prosthesis, overview]
 ---
 
@@ -95,6 +96,12 @@ Open contacts raise peri-implant mucositis risk (RR 1.74; Atieh 2026 SR+MA) and 
    - (b) 크라운 재제작: 확실하나 비용·시간↑, 임플란트 보철에선 screw-retained가 retrievability 유리. [미검증]
    - (c) 무개입 관찰 + 위생 교육(치간칫솔): Liang에서 치간칫솔 빈용이 오히려 mesial PCL과 연관 — 위생 자체보다 PCL의 결과(이미 벌어져 칫솔 사용)일 가능성, 인과 해석 주의. [미검증]
 6. **왜 막아야 하나 — downstream 결과.** 개방접촉은 식편압입을 부르고(OPC site에서 2.2×; Atieh 2026), 임플란트주위점막염 위험지표(RR 1.74; Atieh 2026 SR+MA)이며, 인접 자연치 인접면 우식의 직접 위험인자(Alsaloum 2026)다. 단 동일 SR+MA에서 MBL·PPD·주위염은 비유의 — 좋은 위생 코호트에서는 **가역적 연조직 염증·우식 위험**이 주 결과이고 골소실까지 진행하는지는 불확실. 따라서 개입 동기는 "골 파괴 예방"보다 "식편압입·점막염·인접치 우식 예방"으로 환자에게 설명한다. [확인·범위한정]
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[prosthetic-materials/abutment-screw/gulgezen-aydin-2026-connection-fit-proximal-contact-screw-loosening]] [in-vitro] — bench study of 40 implants: reduced proximal contact alone lowered removal torque slightly (26.82 to 25.51 N·cm), and combined with a loose abutment fit it fell to 21.70 N·cm. An open contact may be a mechanical as well as a food-impaction problem.
 
 ## Gaps & Future Research
 - **Prosthesis design 효과 미해결**: splinting, screw vs cement, 접촉 형태/재료가 PCL을 줄이는지 RCT 부재(Abduo·Fathi 공통 지적).
