@@ -13,15 +13,6 @@ source_collection: pubmed-text
 text_path: /Users/oracleneo/llm-wiki/papers/mckenna-2018-sda-vs-rpd-older-patients-rct.txt
 text_filename: mckenna-2018-sda-vs-rpd-older-patients-rct.txt
 tags: [SDA, shortened-dental-arch, RPD, OHRQoL, OHIP-14, older-adults, elderly, geriatric, rct, resin-bonded-bridgework, functional-treatment, frailty]
-relations:
-  - type: related
-    target: walter-2021-shortened-dental-arch-15year-rct
-  - type: related
-    target: kalsi-2021-periodontal-health-shortened-dental-arch
-  - type: related
-    target: nassani-2013-fesrpd-shortened-dental-arch-reappraisal
-  - type: related
-    target: fueki-2017-sda-vs-rpdp-ohrqol-sr-ma
 ---
 
 ## Three-line Summary
