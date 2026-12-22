@@ -18,11 +18,6 @@ tags:
   - syncope
   - medical-emergency
   - loss-of-consciousness
-relations:
-  - type: companion-to
-    target: kapusta-2008-vasovagal-syncope-children-adolescents
-  - type: companion-to
-    target: mistry-2023-severe-anxiety-fainting-dental-restoration
 ---
 
 ## Three-line Summary
