@@ -523,3 +523,17 @@
 | 2026-12-22 | dental-foreign-body-aspiration-ingestion-overview | tambakis-2023-management-of-foreign-body-ingestion | 51d8e962c065 | 비치과·수감자 중심 의도적 삼킴 집단의 적용 범위 주의문이며 충돌 아님. ESGE 지침과의 관계는 tambakis-2023의 refines→birk-2016 엣지로 이미 기록됨. |
 | 2026-12-22 | zukauskas-2021-implant-placement-depth-soft-tissue-crestal-stability | linkevicius-2015-crestal-bone-stability-soft-tissue-thickening-matching | 9b865d007a9e | 얇은 연조직에서 골소실이 크다는 방향이 같음(충돌 아님). zukauskas는 연결 형태·식립 깊이·연조직 두께가 함께 달라 연조직 단독 효과를 못 가르므로 reinforces 근거로도 약함. counterpoint는 플랫폼 스위칭 기대효과를 가리킴. |
 | 2026-12-22 | ockerman-2021-tranexamic-acid-bleeding-noac-dental-extraction | kaddah-2024-tranexamic-acid-gelfoam-warfarin | 37c12a279988 | 문장 자체가 '지지도 반박도 아님'. ockerman은 출혈, kaddah는 통증(VAS)만 측정해 비교 가능한 결과가 없음. |
+| 2026-12-23 | hu-2022-diagnosis-of-in-vivo-vertical | de-2025-exploring-diagnostic-reliability-of-cbct | 78d067a259eb | AI 판독(생체 내)과 사람 판독(체외 메타분석)의 비교 배경. 상충하는 결론 없음. |
+| 2026-12-23 | carlos-2024-marginal-bone-loss-hypertension-hyperlipidemia-diabetes | masri-2024-early-implant-failure-antihypertensive-medications | 4846f38c767b | MBL(단면 연구)과 조기 실패(코호트)로 결과변수가 다르고, 페이지가 교란·선택편향으로 이미 화해시킴. |
+| 2026-12-23 | seki-2020-antihypertensive-medications-clinical-parameters-anodized | hamade-2024-hypertension-dental-implants-sr-ma | 74275b86a7bb | Seki는 주위염 증가, Hamade는 실패율 무차이. Seki도 임플란트 소실은 없어 상충 아님. |
+| 2026-12-23 | saravi-2021-impact-renin-angiotensin-system-inhibitors-beta-blockers | seki-2020-antihypertensive-medications-clinical-parameters-anodized | cc9e554dadd8 | Saravi는 ISQ, Seki는 주위염. 결과변수가 다름. |
+| 2026-12-23 | holtzman-2026-effect-of-connective-tissue-graft | soldini-2025-reconstructive-therapy-peri-implantitis-rct | d9e185d747ac | 해소율 차이는 기저 중증도·프로토콜 차이로 설명됨. 같은 주장을 다투지 않음. |
+| 2026-12-23 | scoffier-2026-aetiology-of-early-implant-failure | yari-2023-risk-factors-early-implant-failure | e82f75ac8331 | 다요인 병인이라는 결론이 일치함. 문장은 뒤집지 않는다는 취지. |
+| 2026-12-23 | pham-2026-clear-aligner-deep-bite-rct | charoenrat-2025-clear-aligner-anterior-open-bite-molar-intrusion-sr-ma | 46667118d32d | 과개교합과 개방교합, 적응증이 서로 다름. |
+| 2026-12-23 | occlusal-splint-tmd-value-adjunct-prediction-overview | honnef-2022-stabilization-splints-signs-symptoms-muscular-tmd | 512384842f69 | overview가 인용한 구성 논문. 효과를 확인도 반박도 못 한다는 내용이라 충돌 아님. |
+| 2026-12-23 | early-implant-failure-risk-prevention-overview | seki-2020-antihypertensive-medications-clinical-parameters-anodized | 9bd8b7b2b159 | overview 구성 논문. 생존과 조직 건강이라는 다른 결과를 대비한 서술. |
+| 2026-12-23 | low-absent-primary-stability-implant-success-overview | barbera-millan-2021-primary-stability-low-density-osseodensification | 9f21d3fe99ef | overview 구성 논문. 체외 결과와 임상 메타분석을 대비한 서술이며 본문에 이미 정리됨. |
+| 2026-12-23 | geibel-2019-artifact-properties-ceramic-titanium-mri | wamasing-2018-imaging-bifid-mandibular-canal | ccd62af79a2c | MRI 인공음영과 하악관 영상, 주제가 다름. |
+| 2026-12-23 | van-2023-osteoinductive-calcium-phosphate-with-submicron | alkandari-2025-bcp-dbbm-sinus-elevation-sr-ma | 3f261b151948 | 골유도성 CaP와 통상 BCP, 재료가 다름. |
+| 2026-12-23 | occlusal-splint-tmd-value-adjunct-prediction-overview | honnef-2022-stabilization-splints-signs-symptoms-muscular-tmd | 8e5165ba0534 | overview 구성 논문을 설명하는 Related Papers 문장. 같은 쌍의 다른 문장도 2026-12-23 충돌 아님으로 판정. |
+| 2026-12-23 | early-implant-failure-risk-prevention-overview | seki-2020-antihypertensive-medications-clinical-parameters-anodized | a1c801cd6b3a | overview 구성 논문을 설명하는 Related Papers 문장. 같은 쌍의 다른 문장도 2026-12-23 충돌 아님으로 판정. |
