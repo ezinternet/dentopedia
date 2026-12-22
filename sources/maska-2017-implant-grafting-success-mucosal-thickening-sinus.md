@@ -19,19 +19,19 @@ text_filename: maska-2017-implant-grafting-success-mucosal-thickening-sinus.txt
 
 ## Three-line Summary
 
-Retrospective CBCT study (n=29, University of Michigan, mean follow-up 3.3y) showed 100% implant survival despite 93.1% prevalence of mucosal thickening;
+Retrospective CBCT study (n=29, mean follow-up 3.3 years) of sinus floor elevation (SFE) patients at the University of Michigan (2004–2014), assessing whether preexisting mucosal thickening affects implant and grafting outcomes.
 
-only periodontal disease history was significantly associated with thickening severity.
+100% implant and grafting survival despite 93.1% prevalence of mucosal thickening, including 65.5% classified as severe (>5 mm mean maximum 8.34 mm); periodontal disease history was the sole significant independent predictor (p=0.004).
 
-(incomplete)
+Physiologic mucosal thickening — even severe — is not a contraindication for SFE provided no active sinusitis or periapical pathosis is present; an ENT consult is warranted only when sinusitis is suspected.
 
 ## 세줄요약
 
-CBCT 후향적 연구(n=29, 추적 3.3년): 93.1%에서 점막비후 존재에도 임플란트 생존율 100%, 치주질환 과거력만이 비후 정도와 유의한 연관인자.
+미시간대학교 후향적 CBCT 연구 (n=29, 평균 추적 3.3년): 상악동거상술 (Sinus Floor Elevation, SFE) 환자에서 기존 점막비후 (Mucosal Thickening)가 결과에 미치는 영향 평가.
 
-(incomplete)
+93.1%에서 점막비후 확인 (65.5%가 중증 >5 mm, 평균 최대 8.34 mm)에도 임플란트·골이식 생존율 100%; 치주질환 (Periodontal Disease) 과거력만 유의한 독립 예측인자 (p=0.004).
 
-(incomplete)
+활성 부비동염 (Sinusitis)·근단병소 (Periapical Pathosis) 가 없으면 생리적 점막비후는 SFE 금기가 아님; 부비동염 의심 시에만 이비인후과 (ENT) 협진 필요.
 
 ## 1. Document Information
 
@@ -43,7 +43,7 @@ CBCT 후향적 연구(n=29, 추적 3.3년): 93.1%에서 점막비후 존재에�
 ## 2. Key Contributions
 
 - First study proposing a 4-tier "Mucosal Thickening Index": no (≤1mm), minimal (1-2mm), moderate (2-5mm), severe (>5mm)
-- Demonstrated 100% implant survival with physiologic mucosal thickening (up to 1/3 sinus volume)
+- Demonstrated 100% implant survival with physiologic mucosal thickening ("up to 1/3 sinus volume" was the study hypothesis, not a measured result)
 - Identified periodontal disease as the only independent predictor of mucosal thickening
 - Proposed clinical threshold: mucosal thickening not contraindicated for SFE if no sinusitis/infection signs
 
@@ -70,7 +70,7 @@ CBCT 후향적 연구(n=29, 추적 3.3년): 93.1%에서 점막비후 존재에�
 - **Implant survival rate**: 100% (all patients, including those with severe thickening)
 - **Mean maximum thickening**: 8.34±5.70mm (range 1.55-22.81mm)
 - **Middle section average**: 4.87±5.10mm; anterior: 4.63±4.95mm; posterior: 3.46±3.17mm
-- **Only significant factor**: periodontal disease history (p=0.004) — periodontal disease 3-5× more likely to have mucosal thickening
+- **Only significant factor**: periodontal disease history (p=0.004) — the 3× and OR 4.62 figures in the discussion come from other studies (Phothikhun, Ren)
 - **Not significant**: gender (p=0.054), smoking (p=0.541), endodontic treatment (p=0.379), ridge height (p=0.889)
 
 ## 5. Limitations and Future Work
