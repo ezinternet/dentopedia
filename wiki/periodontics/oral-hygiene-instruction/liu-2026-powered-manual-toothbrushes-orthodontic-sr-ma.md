@@ -26,7 +26,7 @@ SR+MA (23 papers / 39 comparisons, fixed-appliance orthodontic patients, GRADE):
 
 Evidence quality is GRADE-LOW throughout (I² 80–93%, possible publication bias, trial sequential analysis inconclusive); only counter-rotational PTBs beat MTBs on plaque by action-mode subgroup (very low quality), while oscillating-rotating, oscillating-rotating-pulsating, and sonic modes did not.
 
-No clinical recommendation was issued; for fixed-appliance patients, brushing technique quality matters more than device type, and bleeding-score benefit was the most robust finding across all sensitivity restrictions.
+No clinical recommendation was issued; the overall evidence quality was low for all three parameters; the bleeding-score benefit was the most robust finding across sensitivity restrictions.
 
 ## 세줄요약
 
@@ -91,7 +91,7 @@ GS and BS action-mode subgroups were all non-significant — no action mode beat
 
 **GRADE**: LOW quality for PS, GS, BS (downgraded for RoB, inconsistency, possible publication bias) → **no clinical recommendation**. Effect-size magnitudes: PS medium, GS large, BS medium. By action mode (PS): OR moderate-quality (no effect), CR very-low (large effect), ORP/sonic low-to-very-low.
 
-**Clinical bottom line**: PTBs *may* modestly help fixed-appliance orthodontic patients (most robustly on bleeding), but the evidence is low quality and fragile to study-quality restriction — far weaker than the established PTB > MTB benefit in non-orthodontic patients. Recommend either brush executed well; reinforce oral-hygiene instruction over device type.
+**Clinical bottom line**: PTBs *may* modestly help fixed-appliance orthodontic patients (most robustly on bleeding), but the evidence is low quality and fragile to study-quality restriction — far weaker than the established PTB > MTB benefit in non-orthodontic patients. The review made no recommendation for or against either brush.
 
 ## Related Papers
 
