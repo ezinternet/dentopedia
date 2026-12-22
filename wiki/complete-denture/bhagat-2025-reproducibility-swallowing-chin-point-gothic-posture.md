@@ -26,7 +26,7 @@ In-vivo within-subject method comparison (n=30 edentulous/overdenture patients) 
 
 Gothic-arch tracing was most reproducible (coefficient ~0.98, reliability ~99%) and posture-independent; light chin-point guidance ranked second (~0.79, ~88%) and remained reliable supine; swallowing was least reproducible (~0.62, ~77%) and dependable only upright (all differences p=0.000).
 
-Clinicians should prefer light chin-point guidance over swallowing for chairside centric-relation recording, especially for supine patients; gothic-arch tracing remains the reproducibility gold standard when quantitative precision is required.
+Clinicians should prefer light chin-point guidance over swallowing for chairside centric-relation recording, especially for supine patients; gothic-arch tracing had the highest tabulated coefficient, although the abstract conclusion names light chin positioning as most reproducible (internal inconsistency in the paper).
 
 ## 세줄요약
 
