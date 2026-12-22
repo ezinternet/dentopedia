@@ -20,11 +20,6 @@ tags:
   - elderly
   - safety-margin
   - Cmax
-relations:
-  - type: companion-to
-    target: klein-2016-tumescent-lidocaine-estimated-maximal-safe-dosages
-  - type: companion-to
-    target: moore-2008-lidocaine-epinephrine-pk-phentolamine-reversal
 ---
 
 ## Three-line Summary
