@@ -16,8 +16,6 @@ tags: [digital-workflow, reverse-scan-body, intraoral-scanner, TRIOS, verificati
 relations:
   - type: extends
     target: mijiritsky-2026-segmented-full-arch-digital-workflow-mandible
-  - type: compares
-    target: pozzi-2025-photogrammetry-versus-intraoral-scanning-in
 ---
 
 > [!summary] 한국어 핵심요약
