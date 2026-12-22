@@ -26,10 +26,6 @@ tags:
   - risk-factors
   - prevention
   - management
-relations:
-  - target: drug/systemic-disease/jevon-2020-management-anaphylaxis-dental-practice-update
-    type: companion
-    note: "Companion emergency management review — anaphylaxis vs. vasovagal syncope in outpatient procedural settings"
 ---
 
 ## 한국어 핵심요약
