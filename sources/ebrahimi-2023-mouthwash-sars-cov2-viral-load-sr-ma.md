@@ -39,7 +39,7 @@ PVP-I 구강세정제는 치과 시술 전후 구강 내 SARS-CoV-2 바이러스
 - 1% povidone-iodine mouthwash significantly increases Ct value (MD = 3.61), indicating viral load reduction.
 - CPC mouthwash shows no significant effect on SARS-CoV-2 viral load (MD = 0.61, p = 0.47).
 - CHX mouthwash shows no significant effect on SARS-CoV-2 viral load (MD = -0.04, p = 0.95).
-- PVP-I effect sustained at 5 min, 1h, 2h, 3h, and 6h after rinsing.
+- PVP-I subgroups: only 2 h is significant (Figure 2); 5 min, 1 h, 3 h and 6 h intervals include zero. The pooled estimate uses two studies of 4 patients each.
 - PVP-I mouthwash recommended for pre-procedural use in dental settings during COVID-19 pandemic.
 - All included studies had low risk of bias (modified Downs and Black score ≥5).
 
@@ -57,14 +57,14 @@ PVP-I 구강세정제는 치과 시술 전후 구강 내 SARS-CoV-2 바이러스
 
 ## 4. Key Results and Benchmarks
 
-- **PVP-I vs control (Ct value)** — MD = 3.61 (95% CI: 1.03 to 6.19, p = 0.006, I² = 0%)
+- **PVP-I, before vs after rinsing (Ct value)** — MD = 3.61 (95% CI: 1.03 to 6.19, p = 0.006, I² = 0%)
   - 5 min subgroup: MD = 1.67 (95% CI: -7.86 to 11.20, p = 0.73)
   - 1h subgroup: MD = 4.69 (95% CI: -0.49 to 9.87, p = 0.08)
   - 2h subgroup: MD = 6.06 (95% CI: 0.88 to 11.24, p = 0.02)
   - 3h subgroup: MD = 2.47 (95% CI: -2.20 to 7.13, p = 0.30)
   - 6h subgroup: MD = 0.50 (95% CI: -6.84 to 7.84, p = 0.89)
-- **CHX vs control (Ct value)** — MD = -0.04 (95% CI: -1.20 to 1.12, p = 0.95)
-- **CPC vs control (Ct value)** — MD = 0.61 (95% CI: -1.03 to 2.25, p = 0.47)
+- **CHX, before vs after rinsing (Ct value)** — MD = -0.04 (95% CI: -1.20 to 1.12, p = 0.95)
+- **CPC, before vs after rinsing (Ct value)** — MD = 0.61 (95% CI: -1.03 to 2.25, p = 0.47)
 
 ## 5. Limitations and Future Work
 
