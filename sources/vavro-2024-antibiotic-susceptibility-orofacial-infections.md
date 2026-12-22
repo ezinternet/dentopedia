@@ -19,19 +19,19 @@ text_filename: vavro-2024-antibiotic-susceptibility-orofacial-infections.txt
 
 ## Three-line Summary
 
-10-year retrospective (n=744 orofacial infections, Bratislava): amoxicillin-clavulanate had the lowest resistance (4.9% per isolate;
+Single-center 10-year retrospective cohort (n=744 hospitalized orofacial infection patients, Comenius University Bratislava, 2014–2023) analyzing antibiotic susceptibility patterns and clinical predictors of outcomes.
 
-7.7% per patient) vs clindamycin 25.8% / metronidazole 25.5% / penicillin 15.3%;
+Amoxicillin-clavulanate had the lowest resistance (4.9% per isolate; 7.7% per patient) vs clindamycin 25.8%, metronidazole 25.5%, penicillin 15.3%; aetiology was predominantly odontogenic (83.3%); CRP increased ~24.75 mg/L per additional pathogen.
 
-supports amox-clav as first-line empirical choice.
+Amox-clav is the preferred empirical first-line antibiotic when antibiotics are indicated; high clindamycin/metronidazole resistance limits penicillin-allergic alternatives; surgical source control and drainage outweigh antibiotic selection in determining outcomes.
 
 ## 세줄요약
 
-구강안면감염 744명 10년 후향연구: amoxicillin-clavulanate 내성률이 4.9%로 최저(clindamycin 25.8%·metronidazole 25.5%·penicillin 15.3%) → 경험적 1차 항생제로 amox-clav 권고.
+단일기관 10년 후향 코호트(구강안면감염 입원 환자 744명, Bratislava Comenius대, 2014–2023): 항생제 감수성 패턴 및 임상 결과 예측인자 분석.
 
-단 항생제는 외과적 배농·원인제거에 부차적.
+Amoxicillin-clavulanate(Amox-clav) 내성 최저(분리균주 4.9%; 환자 기준 7.7%) vs clindamycin 25.8%, metronidazole 25.5%, penicillin 15.3%; 치성 원인 83.3%; CRP는 추가 병원체당 약 24.75 mg/L 증가.
 
-(incomplete)
+항생제가 필요한 경우 amox-clav 경험적 1차 선택 권고; clindamycin·metronidazole 내성 높아 페니실린 알레르기 대안 제한적; 외과적 배농·감염원 제거가 항생제 선택보다 결과에 더 중요.
 
 ## 1. Document Information
 - Clinical Oral Investigations 2024;28(10):538. DOI 10.1007/s00784-024-05937-3 · PMID 39304566 · PMC11415437.
