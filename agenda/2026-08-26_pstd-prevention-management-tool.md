@@ -62,7 +62,7 @@ VST panel: Type II socket + 심미부위 → VST vs open-flap GBR 비교 (Ebrahi
 ### 핵심 수치 배지
 - PSTD prevalence 46.2% (Tavelli 2025, disease-free)
 - MREC 23.1%
-- CTG IIP midfacial 보존 0.4-0.7mm (Seyssens 2021)
+- CTG IIP midfacial 퇴축 0.41mm 감소 (Seyssens 2021)
 - VST PES 12.78 vs GBR 11.56 p=0.03 (Ebrahim 2026)
 - 금연 효과: ≥6mo 전 금연 권고 (Caggiano 2022)
 
