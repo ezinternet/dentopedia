@@ -10,13 +10,7 @@ evidence_level: synthesis
 source_collection: internal
 tags: [CBCT, Hounsfield-units, ARP, ridge-preservation, bone-quality, implant-readiness, xenograft, allograft, FDBA, PRF, ISQ, Misch, post-ARP]
 relations:
-  - type: synthesizes
-    target: abdulkarim-2021-bone-graft-cbct-bone-density-pilot
-  - type: synthesizes
-    target: ivanova-2020-bone-density-primary-stability-histomorphometric-maxilla
-  - type: synthesizes
-    target: hartmann-2026-bio-oss-collagen-ridge-preservation-cbct-cohort
-  - type: synthesizes
+  - type: refines
     target: raghavan-2025-bone-density-implant-dentistry-review
 ---
 
