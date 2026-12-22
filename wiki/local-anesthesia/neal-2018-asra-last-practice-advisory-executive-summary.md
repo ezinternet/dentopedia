@@ -20,13 +20,6 @@ tags:
   - treatment-protocol
   - ultrasound-guidance
   - dose-calculation
-relations:
-  - type: companion-to
-    target: klein-2016-tumescent-lidocaine-estimated-maximal-safe-dosages
-  - type: companion-to
-    target: nendumba-2025-intravenous-lipid-emulsions-drug-toxicities-review
-  - type: companion-to
-    target: ciechanowicz-2012-last-lipid-emulsion-dental-review
 ---
 
 ## Three-line Summary
