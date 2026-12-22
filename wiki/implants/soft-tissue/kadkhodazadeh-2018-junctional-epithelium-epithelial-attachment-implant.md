@@ -11,9 +11,6 @@ pdf_path: /Users/oracleneo/llm-wiki/papers/kadkhodazadeh-2018-junctional-epithel
 pdf_filename: kadkhodazadeh-2018-junctional-epithelium-epithelial-attachment-implant.pdf
 source_collection: external
 tags: [peri-implant-epithelium, junctional-epithelium, epithelial-attachment, hemidesmosome, basal-lamina, laminin-5, integrin, soft-tissue-seal, histology, terminology]
-relations:
-  - type: related
-    target: lee-2025-emergence-angle-soft-hard-tissue-splinted-implants
 ---
 
 ## Three-line Summary
@@ -68,3 +65,7 @@ Narrative review. Search: PubMed, Science Direct, Google Scholar; May 1980–May
 - Heterogeneous primary studies across species (rat/dog/human) and implant systems — conflicting adhesion-strength results unresolved.
 - Terminology recommendation is expert opinion; no consensus body endorsement.
 - No quantitative synthesis of implant-site epithelial thickness/length values comparable to tooth JE reference data.
+
+## Related Papers
+
+- [[implants/soft-tissue/lee-2025-emergence-angle-soft-hard-tissue-splinted-implants]]
