@@ -12,12 +12,6 @@ pdf_filename: N/A
 source_collection: synthesis
 tags: [clear-aligner, root-resorption, earr, oiirr, cbct, fixed-appliance, maxillary-central-incisor, intrusion, extraction-orthodontics, risk-assessment, meta-analysis, overview]
 relations:
-  - type: synthesizes
-    target: butsabul-2024-clear-aligner-root-resorption-cbct-sr-ma
-  - type: synthesizes
-    target: yildirim-2026-cbct-earr-clear-aligner-vs-fixed-sr-ma
-  - type: synthesizes
-    target: samulak-2026-cbct-anterior-root-resorption-ca-vs-fa-sr-ma
   - type: extends
     target: clear-aligner-adverse-effects-overview
 ---
