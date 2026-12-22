@@ -22,10 +22,6 @@ tags:
   - immediate-placement
   - survival-rate
   - systematic-review
-relations:
-  - target: immediate-implant/aung-2024-tapered-sla-immediate-implant-survival
-    type: related
-    note: "Single-site immediate implant survival with positional stratification (jaw region)"
 ---
 
 > **abstract-only** — full text not retrieved (OA: none; built from PubMed abstract only. PMID: 27314123)
