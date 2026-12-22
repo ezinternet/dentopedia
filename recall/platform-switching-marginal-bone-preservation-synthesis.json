@@ -1,0 +1,49 @@
+{
+  "overview": "platform-switching-marginal-bone-preservation-synthesis",
+  "date": "2026-12-23",
+  "title": "플랫폼 스위칭 — 리콜",
+  "source_wiki": [
+    "wiki/overviews/platform-switching-marginal-bone-preservation-synthesis.md"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "q": "플랫폼 스위칭의 변연골 보존 이득의 크기는?",
+      "opts": [
+        "2 mm 이상",
+        "효과 없음으로 확정",
+        "생존율 향상으로 나타난다",
+        "대략 0.2–0.5 mm로 작고, 생존율은 차이 없음"
+      ],
+      "ans": 3,
+      "rat": "Strietzel 2015 약 0.5 mm, Juan-Montesinos 2022 0.255 mm. 방향은 대체로 일치하지만 Rossi 2015 RCT(6개월)는 차이가 없었다. 이득은 골 보존이지 생존이 아니다.",
+      "cite": "overviews/platform-switching-marginal-bone-preservation-synthesis"
+    },
+    {
+      "id": "q2",
+      "q": "플랫폼 스위칭의 역학적 대가로 유한요소분석이 시사한 것은?",
+      "opts": [
+        "피질골 응력이 증가한다",
+        "지대주와 나사 쪽으로 응력이 옮겨간다",
+        "임플란트 표면이 부식된다",
+        "대가가 없다"
+      ],
+      "ans": 1,
+      "rat": "Sahabi 2013과 Yadav 2025: 치조정 골의 응력은 줄지만 임플란트·지대주·나사로 옮겨가며, 사면하중에서 두드러진다. 유한요소분석이라 임상 합병증으로 확인된 것은 아니다.",
+      "cite": "overviews/platform-switching-marginal-bone-preservation-synthesis"
+    },
+    {
+      "id": "q3",
+      "q": "\"플랫폼 스위칭이 염증을 줄여 골을 보존한다\"는 기전 설명의 상태는?",
+      "opts": [
+        "확정됐다",
+        "모든 직접 측정이 지지한다",
+        "보유한 유일한 직접 측정(Chien 2016)은 1주차 TNF-α가 오히려 높아 확정할 수 없다",
+        "동물에서 반증됐다"
+      ],
+      "ans": 2,
+      "rat": "Chien 2016(분할구강 14명): 1주차 TNF-α 17±7 vs 6±1 pg로 플랫폼 스위칭 쪽이 높았다. 미세간극 이격은 가설로 설명한다.",
+      "cite": "overviews/platform-switching-marginal-bone-preservation-synthesis"
+    }
+  ]
+}
