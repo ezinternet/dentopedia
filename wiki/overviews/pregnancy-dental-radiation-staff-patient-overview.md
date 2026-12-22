@@ -172,7 +172,7 @@ The limits are **not interchangeable numbers**: fetal dose (EU/ICRP), abdomen-su
 | [[radiology/horner-2004-european-guidelines-radiation-protection-dental-radiology]] | consensus | EU fetus <1 mSv, 20 mSv/y, 2 m distance |
 | [[radiology/kim-2016-occupational-radiation-procedures-doses-korean-dentists]] | cross-sectional | Korean baseline 0.13–0.18 mSv/y |
 | [[radiology/gijbels-2005-dosimetry-digital-panoramic-occupational-exposure]] | in-vitro | Panoramic scatter at 1 m |
-| [[radiology/kabier-2025-xray-radiation-exposure-open-dental-clinics-tld]] | prospective | Unshielded clinics ~30× higher |
+| [[radiology/kabier-2025-xray-radiation-exposure-open-dental-clinics-tld]] | prospective | Open clinics in Iraq, 5.28 mSv/y over the apron; not a shielded-vs-unshielded comparison |
 | [[radiology/rottke-2018-operator-safety-during-the-acquisition]] | in-vitro | Handheld safe behind focal-spot plane |
 | [[radiology/makdissi-2016-effects-device-position-operators-radiation]] | in-vitro | Handheld dose depends on hold position |
 | [[radiology/berkhout-2015-justification-and-good-practice-using]] | consensus | Handheld = exceptional use |
