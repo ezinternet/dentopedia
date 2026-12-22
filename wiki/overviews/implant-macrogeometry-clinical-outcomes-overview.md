@@ -11,6 +11,7 @@ source_wiki:
   - wiki/implants/hussein-2019-thread-depth-implant-shape-stress-mandible-fea.md
   - wiki/implants/chang-2024-optimization-implant-design-bone-quality-fea.md
   - wiki/immediate-implant/primary-stability/hernandez-2026-wide-thread-implant-macrogeometry-immediate.md
+  - wiki/implants/singh-2024-influence-implant-design-length-stress.md
 category: [implants]
 evidence_level: synthesis
 tags: [macrogeometry, tapered, cylindrical, neck-design, primary-stability, ISQ, MBL, immediate-implant, wide-thread]
@@ -126,6 +127,12 @@ Albrektsson et al. (1981) codified the six prerequisites for achieving and maint
 ### Surgical technique prioritization
 
 The Mourão (2025) RCT appraisal establishes that drilling protocol — specifically, degree of under-preparation relative to implant diameter — is a stronger determinant of primary stability than macrogeometry. This means the highest-yield intervention for improving stability in a given case is often optimizing the osteotomy protocol, not selecting a different implant shape. Implant design should be considered after, not instead of, technique optimization.
+
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[implants/singh-2024-influence-implant-design-length-stress]] [in-vitro] — 2D finite element study in D4 bone: 10 mm implants carried lower interface stress than 6 mm ones, most clearly in the step design (188 vs 35.44 MPa under vertical load). A hypothesis for soft bone, not a clinical result.
 
 ## Gaps & Limitations
 
