@@ -24,16 +24,6 @@ tags:
   - hard-tissue
   - meta-analysis
   - marginal-bone-loss
-relations:
-  - type: superseded_by
-    target: "[[asghar-2023-immediate-vs-early-implant-esthetic-zone-sr-ma]]"
-    note: "2023 SR+MA on immediate vs early placement esthetic zone — broader scope, more recent RCTs"
-  - type: superseded_by
-    target: "[[gaddale-2024-immediate-implant-loading-esthetic-tissue-sr-ma]]"
-    note: "2024 SR+MA specifically on immediate loading esthetic tissue outcomes — more recent"
-  - type: reinforced_by
-    target: "[[hamilton-2023-type1a-immediate-implant-immediate-loading-esthetic-sr-ma]]"
-    note: "2023 Type-1a immediate implant immediate loading SR+MA in esthetic zone — overlapping conclusion"
 ---
 
 > **abstract-only** — full text not retrieved (OA: none; built from PubMed abstract only. DOI: [10.11607/jomi.4668](https://doi.org/10.11607/jomi.4668))
