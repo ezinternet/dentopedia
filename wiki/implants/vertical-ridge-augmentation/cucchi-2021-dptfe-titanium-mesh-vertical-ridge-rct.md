@@ -22,7 +22,7 @@ relations:
 
 RCT 1-year peri-implant follow-up (n=30/40 completed, posterior mandible) of the Cucchi pilot series comparing Ti-reinforced d-PTFE membranes (Group A) vs Ti mesh + collagen membranes (Group B) after simultaneous implant placement and VRA.
 
-Peri-implant bone loss (PBL) was equivalent between groups (0.67 mm d-PTFE vs 0.61 mm Ti mesh; difference −0.05 mm, 95% CI −0.27 to 0.16, p>0.93); all soft-tissue parameters (PPD, BoP, mPI, mGI, tKT, wKT, fornix depth) showed no significant between-group differences; MBL remained <1.0 mm in both groups — within clinical acceptance.
+Peri-implant bone loss (PBL) was equivalent between groups (0.67 mm d-PTFE vs 0.61 mm Ti mesh; difference −0.05 mm, 95% CI −0.27 to 0.16, p>0.93); all soft-tissue parameters (PPD, mPI, mGI, tKT, wKT, fornix depth) showed no significant differences (the abstract does not report the BoP result); MBL remained <1.0 mm in both groups — within clinical acceptance.
 
 The strong interproximal bone peak (IBP)–PBL correlation (p<0.0001) suggests IBP at loading is a predictive marker for subsequent peri-implant bone maintenance regardless of which VRA technique was used.
 
@@ -30,7 +30,7 @@ The strong interproximal bone peak (IBP)–PBL correlation (p<0.0001) suggests I
 
 하악 구치부 수직골증대(Vertical Ridge Augmentation, VRA) + 동시 임플란트 식립 후 1년 임플란트주위 추적 RCT(완료 30/40명): Ti 강화 d-PTFE막(그룹 A) vs Ti 메시+콜라겐막(그룹 B) 비교.
 
-임플란트주위골소실(Peri-implant Bone Loss, PBL) 동등: 0.67 mm(d-PTFE) vs 0.61 mm(Ti 메시), 차이 −0.05 mm(95% CI −0.27~0.16, p>0.93); 치주낭깊이(PPD)·출혈(BoP)·세균막·치은·각화 점막 등 모든 연조직 지표 유의차 없음; 양 군 MBL <1.0 mm 유지.
+임플란트주위골소실(Peri-implant Bone Loss, PBL) 동등: 0.67 mm(d-PTFE) vs 0.61 mm(Ti 메시), 차이 −0.05 mm(95% CI −0.27~0.16, p>0.93); 치주낭깊이(PPD)·세균막·치은·각화 점막 등 모든 연조직 지표 유의차 없음; 양 군 MBL <1.0 mm 유지.
 
 치간골정(Interproximal Bone Peak, IBP)–PBL 강한 상관(p<0.0001) — IBP가 임플란트주위골 유지의 예측 인자로, VRA 기법 선택과 무관하게 1년 예후를 예측할 수 있음.
 
@@ -40,7 +40,7 @@ This RCT (registration NCT04332679, Bologna/Rome) is the 1-year peri-implant fol
 
 At 1 year post-prosthetic loading, both groups showed comparable outcomes:
 - **Peri-implant bone loss**: 0.67 mm (d-PTFE) vs 0.61 mm (Ti mesh), difference -0.05 mm (95% CI: -0.27 to 0.16, p>0.9337)
-- All soft-tissue parameters (PPD, BoP, mPI, mGI, tKT, wKT, fornix depth) showed no significant between-group differences
+- All soft-tissue parameters (PPD, mPI, mGI, tKT, wKT, fornix depth) showed no significant differences (the abstract does not report the BoP result)
 - Strong IBP–PBL correlation (p<0.0001): interproximal bone peaks are predictors of peri-implant bone levels
 - Both groups: MBL <1.0 mm in first year — within clinical acceptance thresholds
 
