@@ -57,7 +57,7 @@ FRC post군 평균 파절하중이 ParaPost군보다 유의하게 높음 (380.1 
 ## 4. Key Results and Benchmarks
 
 - Group means (N): I 452±61.5; II 412.6±42.4; III 362.4±40.8; IV 430.4±112.4; V 384.2±90.6; VI 288.1±81.5; VII 240.6±74.2; VIII 276.4±68.1; IX 246.5±50.2.
-- Pooled FRC (II–V) 380.1±72.1 vs pooled ParaPost (VI–IX) 262.8±70.6; t=8.2, P=0.01.
+- Pooled FRC (II–V) 380.1±72.1 (as printed; the four group means average 397.4 N) vs pooled ParaPost (VI–IX) 262.8±70.6; t=8.2, P=0.01.
 - FRC posts higher fracture resistance than ParaPosts; core material type not a determinant.
 
 ## 5. Limitations and Future Work
