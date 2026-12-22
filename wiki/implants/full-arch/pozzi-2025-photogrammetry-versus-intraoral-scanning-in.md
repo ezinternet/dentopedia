@@ -13,13 +13,6 @@ pmcid: "PMC12144927"
 text_path: /Users/oracleneo/llm-wiki/papers/pozzi-2025-photogrammetry-versus-intraoral-scanning-in.txt
 text_filename: pozzi-2025-photogrammetry-versus-intraoral-scanning-in.txt
 tags: [photogrammetry, intraoral-scanning, digital-impression, systematic-review, meta-analysis]
-relations:
-  - target: implants/full-arch/mijiritsky-2026-segmented-full-arch-digital-workflow-mandible
-    type: relates_to
-    note: "Segmented digital workflow; SPG vs IOS accuracy relevant to workflow choice"
-  - target: implants/full-arch/la-monaca-2022-immediate-flapless-full-arch-rehabilitation
-    type: relates_to
-    note: "Digital workflow in immediate full-arch; impression accuracy affects fit"
 ---
 
 ## Three-line Summary
