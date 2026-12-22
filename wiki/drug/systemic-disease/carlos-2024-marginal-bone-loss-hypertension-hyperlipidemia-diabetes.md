@@ -26,7 +26,7 @@ relations:
 
 Cross-sectional record-based study (UNLV dental clinics, 2012–2022; 1,310 records screened → 57 patients/165 implants; predominantly elderly ≥65yr = 79%; IRB exempt) evaluating MBL correlation with hypertension (HTN), hyperlipidemia (HL), and diabetes mellitus (DM).
 
-MBL prevalence was highest in HTN (78.95%, p<0.001) and HL (73.68%, p<0.001) patients, lowest in DM (40.35%, NS); combined HTN+HL had highest MBL incidence (29.82%, p=0.036); antihypertensive and statin medications themselves showed MBL association (both p<0.001).
+Among the 57 patients, 78.95% had HTN (p<0.001), 73.68% HL (p<0.001), and 40.35% DM (NS); 29.82% had HTN+HL (comorbidity pattern p=0.036). These are shares of the sample with each diagnosis, not MBL rates within each disease. Antihypertensive and statin use were also associated with MBL (both p<0.001).
 
 The MBL-medication association likely reflects polypharmacy confounding in multimorbid elderly patients rather than direct drug-mediated bone loss — this is a descriptive cross-sectional study with a very small sample (n=57) and cannot establish causation.
 
@@ -34,7 +34,7 @@ The MBL-medication association likely reflects polypharmacy confounding in multi
 
 횡단연구(UNLV 치과클리닉, 2012–2022; 1,310건 스크린→57환자/165임플란트; 65세 이상 79%; IRB 면제) — 고혈압·고지혈증·당뇨와 임플란트 주변 변연골소실(MBL) 상관관계.
 
-MBL 유병률: 고혈압 78.95%(p<0.001), 고지혈증 73.68%(p<0.001) — 최고; 당뇨 40.35%(NS). 고혈압+고지혈증 병존 시 MBL 최고(29.82%, p=0.036); 항고혈압약·스타틴 복용도 MBL과 통계적 연관성(p<0.001).
+표본 57명 중 고혈압 보유 78.95%(p<0.001), 고지혈증 73.68%(p<0.001), 당뇨 40.35%(NS), 고혈압+고지혈증 29.82%(동반질환 양상 p=0.036) — 각 질환 환자의 MBL 발생률이 아니라 표본 내 진단 비율임. 항고혈압약·스타틴 복용도 MBL과 통계적 연관성(p<0.001).
 
 항고혈압약 자체가 MBL을 야기한다는 해석보다, 다중이환 고령 환자에서의 다약제복용(polypharmacy) 혼란 변수로 보는 것이 적절 — 소규모(n=57) 횡단연구로 인과관계 수립 불가.
 
@@ -67,22 +67,24 @@ MBL 유병률: 고혈압 78.95%(p<0.001), 고지혈증 73.68%(p<0.001) — 최�
 
 ## Results
 
-### MBL by Systemic Disease
+### Systemic Diagnoses in the Sample
 
-| Systemic disease | % with MBL | Chi-square | p-value |
+**How to read the percentages (corrected 2026-12-22)**: 78.95%, 73.68%, 40.35% and 29.82% are the shares of the 57-patient sample that had each diagnosis (45, 42, 23 and 17 patients). They are not the proportion of patients with that disease who developed MBL, so they cannot be compared as MBL prevalence rates.
+
+| Systemic disease | % of sample with diagnosis | Chi-square | p-value |
 |---|---|---|---|
 | Hypertension (HTN) | **78.95%** | 19.105 | **<0.001** |
 | Hyperlipidemia (HL) | **73.68%** | 12.789 | **<0.001** |
 | Diabetes mellitus (DM) | 40.35% | 2.123 | 0.145 (NS) |
 
-### MBL by Comorbidity Combination
+### Comorbidity Combinations
 
-| Combination | % with MBL | p-value |
+| Combination | Patients | p-value |
 |---|---|---|
-| HTN + HL | 29.82% | **0.036** |
-| HTN + DM | — | NS |
-| HL + DM | — | NS |
-| HTN + HL + DM | — | NS |
+| HTN + HL | 17 (29.82%) | χ² 11.947, **p=0.036** (one test across all patterns) |
+| HTN + DM | 6 | — |
+| HL + DM | 4 | — |
+| HTN + HL + DM | 13 | — |
 
 More systemic diseases → higher MBL burden (chi-square trend significant).
 
@@ -92,7 +94,7 @@ More systemic diseases → higher MBL burden (chi-square trend significant).
 |---|---|---|---|
 | HTN medications | 41 | 30.422 | **<0.001** |
 | Statin medications | 40 | 34.381 | **<0.001** |
-| Diabetic medications | 24 | — | NS |
+| Diabetic medications | 24 | — | not reported as significant |
 
 **Important**: ≥5 medications group had highest MBL burden.
 
@@ -122,4 +124,4 @@ The study finds antihypertensive and statin medications associated with MBL — 
 
 ## Clinical Takeaway
 
-This paper provides descriptive epidemiological data from a highly multimorbid elderly population. The main finding is that **HTN and hyperlipidemia are associated with higher MBL prevalence in a dental school elderly cohort** — but the study cannot determine whether this is caused by the diseases, the medications, or by confounders (polypharmacy, age, oral hygiene). It should be read alongside larger cohort studies (Chidiac 2026, Masri 2024) which show antihypertensives are protective for implant osseointegration.
+This paper provides descriptive epidemiological data from a highly multimorbid elderly population. The main finding is that **HTN and hyperlipidemia were the most common diagnoses in this sample of mostly elderly dental-school implant patients** — but the study cannot determine whether this is caused by the diseases, the medications, or by confounders (polypharmacy, age, oral hygiene). It should be read alongside larger cohort studies (Chidiac 2026, Masri 2024) in which antihypertensive users had lower implant failure (observational; adjusted OR in Masri 0.618, p=.059).
