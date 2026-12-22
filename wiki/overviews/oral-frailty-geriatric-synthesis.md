@@ -100,6 +100,14 @@ geriatric-dentistry 종합: 구강노쇠는 11지표·4영역이며 잔존치아
 - [ ] `wiki/overviews/xerostomia-polypharmacy-management.md` — 약물성 구강건조 원인약물·관리(감량처방 연계 포함).
 - [ ] interactive: 노년 구강노쇠 스크리닝 체크리스트(OFI 기반) — `agenda/` 선행.
 
+## Added Evidence (2026-12-23)
+
+Papers that cite this overview but were not yet covered above.
+
+- [[occlusion/franco-2025-prevalence-self-assessed-masticatory-disorders]] [sr+ma] — meta-analysis of 21 studies (165,220 community-dwelling adults aged ≥60 years): 36% reported a masticatory disorder, with extreme heterogeneity (I² = 100%). It sets the scale of the chewing component of oral frailty; the exact figure depends on the questionnaire.
+- [[periodontics/oral-hygiene-instruction/baumann-2025-effectiveness-hapa-based-oral-hygiene]] [rct] — RCT of 62 adults aged 65-87: stage-tailored interdental-brush instruction did not reduce gingival bleeding more than standard instruction at 12 weeks (p=.70). Tailored coaching should not be assumed to outperform good standard teaching in this age group.
+- [[bone-biology/issa-2026-bone-biology-aging-periodontal-peri-implant-tissues]] [narrative-review] — narrative review linking ageing bone (matrix cross-linking, cellular senescence, blunted immunity) to periodontal breakdown and slower peri-implant healing. This is mechanism, largely preclinical.
+
 ## Related overviews
 
 - [[overviews/caries-detection-remineralization-overview]] — 우식 비침습 관리와 교차
