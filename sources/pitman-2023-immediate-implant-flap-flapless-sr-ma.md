@@ -12,19 +12,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA (Cosyn 그룹): 단일 즉시식립 시
+SR+MA of 5 RCTs (140 patients, 140 single immediate implants; flapless 68, flap 72; 6–12 months of follow-up; search to June 2022) comparing flapless with flap surgery; four of the five RCTs involved (nearly) intact alveoli.
 
-mucoperiosteal flap vs flapless — 협측
+Flapless surgery preserved more horizontal buccal bone (mean difference 0.48 mm, 95% CI 0.13–0.84, p=0.007); implant survival did not differ (RR 1.00, 95% CI 0.93–1.07).
 
-hard/soft tissue 변화, 임상·심미·PROMs 비교; RCT만 포함.
+Clinical relevance is unclear: clinical and aesthetic outcomes were underreported, three of the five RCTs were at high risk of bias, and the result does not address sockets with buccal defects.
 
 ## 세줄요약
 
-SR+MA (Cosyn 그룹): 단일 즉시식립 시
+단일 즉시식립 (Immediate Implant Placement, IIP)에서 무피판 (Flapless)과 판막 (Flap) 수술을 비교한 RCT 5편(140명, 임플란트 140개, 추적 6–12개월)의 체계적 문헌고찰·메타분석 (Systematic Review and Meta-Analysis, SR+MA); 5편 중 4편은 (거의) 온전한 발치와가 대상.
 
-mucoperiosteal flap vs flapless — 협측
+무피판이 수평 협측 골을 0.48 mm 더 보존했고 (95% CI 0.13–0.84, p=0.007), 임플란트 생존율은 차이가 없었다 (RR 1.00, 95% CI 0.93–1.07).
 
-hard/soft tissue 변화, 임상·심미·PROMs 비교; RCT만 포함.
+임상·심미 결과 보고가 부족해 임상적 의미는 불분명하고, 5편 중 3편은 비뚤림 위험이 높으며, 협측 결손이 있는 발치와에는 적용할 수 없다.
 
 ## 1. Document Information
 - **Title**: Immediate implant placement with flap or flapless surgery: A systematic review and meta-analysis
@@ -34,18 +34,26 @@ hard/soft tissue 변화, 임상·심미·PROMs 비교; RCT만 포함.
 - **DOI**: 10.1111/jcpe.13795
 - **Study Type**: sr+ma
 - **Category**: immediate-implant
+- **Correction (2026-12-22)**: Earlier versions gave no numbers and claimed a soft-tissue volume benefit and "operator-dependent" differences. The abstract reports one significant pooled benefit (horizontal buccal bone) and says clinical and aesthetic outcomes were underreported.
 
 ## 2. Key Contributions
-Aim: impact of mucoperiosteal flap elevation for single IIP on buccal hard/soft tissue changes, clinical, esthetic and patient-reported outcomes. PubMed/WoS/Embase/Cochrane to June 2022. RCTs comparing flapless vs flap IIP included. Primary outcome: horizontal buccal change.
+- RCT-only estimate of the bone cost of flap elevation: 0.48 mm horizontally
+- Shows that aesthetic and clinical benefit is unproven, not merely small
 
 ## 3. Methodology
-PRISMA. Two reviewers. RoB Cochrane. Random-effects meta-analysis.
+PubMed, Web of Science, Embase, Cochrane plus manual search to June 2022; 1,029 records → 5 RCTs; two at low and three at high risk of bias. Primary outcome: horizontal buccal bone change. **Abstract-level extraction**: the held PDF contains the abstract and references only, so per-study data and methods details could not be checked.
 
 ## 4. Key Results
-(본문 기반: flapless 군이 horizontal buccal change·연조직 양 보존에서 약간 우위 경향; clinical/esthetic 차이는 작음. 술자 술기 의존.)
+
+| Outcome | Flapless vs flap |
+|---|---|
+| Horizontal buccal bone change | MD 0.48 mm favouring flapless (95% CI 0.13–0.84), p=0.007 |
+| Implant survival | RR 1.00 (95% CI 0.93–1.07), p=0.920 |
+| Vertical buccal bone change, pain | Not pooled; available studies consistently favoured flapless |
+| Clinical and aesthetic parameters | Underreported; no conclusion |
 
 ## 5. Clinical Relevance
-단일 IIP에서 flapless가 가능한 case (intact buccal plate, good keratinized tissue)에서는 협측 골·연조직 보존 우위. Flap이 필요한 결손 case에서는 GBR과 함께 시행. Cosyn 시리즈 (4편)의 한 부분.
+Supports flapless placement when the socket is intact. The abstract gives no comparison for sockets with buccal defects, so a "raise a flap when the defect is ≥2 mm" rule cannot be attributed to this paper.
 
 ## 6. Related Work
 - [[immediate-implant/esthetic-soft-tissue/seyssens-2021-immediate-implant-connective-tissue-graft-sr-ma]] — Cosyn 시리즈 — CTG
@@ -54,4 +62,4 @@ PRISMA. Two reviewers. RoB Cochrane. Random-effects meta-analysis.
 - [[immediate-implant/gap-grafting/mansouri-2025-flapless-immediate-implant-bone-grafting-sr-ma]] — flapless + 골이식 SR+MA
 
 ## 7. Limitations and Future Work
-- 자세한 한계·후속 연구 방향은 원문 Discussion/Conclusion 참고.
+- See the risk-of-bias and missing-data notes above.
