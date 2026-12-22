@@ -87,8 +87,8 @@ PRISMA-2020·PROSPERO 등록 체계적 문헌고찰(20편, 최대 20년 추적);
 |---|---|---|
 | All-on-Four (immediate) | 94.5–99.6% | 89.7–97.9% |
 | FDP4+ (delayed) | 89.7–95.1% | — |
-| FDP4+ (immediate) | 94.4–96.1% | — |
-| FDP4+ (long-term) | — | 98.9–99.0% |
+| FDP4+ (immediate loading) | 98.9–99.0% (time point not stated) | — |
+| FDP4+ (five or six implants) | — | 98.9% at 20 yr |
 
 Two long-term studies: All-on-Four 90% at 25yr vs FDP4+ 98.9% at 20yr.
 
