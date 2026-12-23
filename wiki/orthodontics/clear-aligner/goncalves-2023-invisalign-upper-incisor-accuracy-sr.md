@@ -28,7 +28,7 @@ Systematic review (PRISMA, PROSPERO CRD42020190272) of 5 non-randomized studies 
 
 Accuracy ranged from 0% (predicted intrusion instead reversed into extrusion) to 155.7% (lingual tip overshoot); torque was consistently among the lowest-accuracy movements (49.1–51.5%), tip ranged 38.5–155.7%, rotation 41.8–66.2%, and extrusion was the standout high-accuracy movement (up to 142.4%) while horizontal translation was comparably good (67.6–78.9%).
 
-Clinically, upper-incisor aligner efficiency is inconsistent by movement type — torque and intrusion are unreliable and often need overcorrection/refinement, while extrusion and translation are relatively predictable; attachments/Power Ridge improve but do not resolve the torque/intrusion weak points, and no RCT evidence exists on the topic.
+Clinically, upper-incisor aligner efficiency is inconsistent by movement type — torque and intrusion are unreliable and often need overcorrection/refinement, while extrusion and translation are relatively predictable; attachments/Power Ridge improve but do not resolve the torque/intrusion weak points, and no RCT evidence exists on the topic. The authors themselves conclude that overall efficiency for upper incisors is good, with highly accurate lateral-incisor tip.
 
 ## 세줄요약
 
@@ -36,7 +36,7 @@ Clinically, upper-incisor aligner efficiency is inconsistent by movement type �
 
 정확도는 0%(예측된 함입이 반대로 정출됨)부터 155.7%(설측경사 과달성)까지; torque는 일관되게 가장 낮은 정확도 축(49.1–51.5%), tip 38.5–155.7%, rotation 41.8–66.2%, extrusion은 최대 142.4%로 가장 정확한 축이었고 수평이동(translation)도 67.6–78.9%로 양호.
 
-임상적으로 상악절치 aligner 효율은 이동유형별 편차가 커 torque·intrusion은 신뢰도 낮아 과교정/재조정이 자주 필요한 반면 extrusion·translation은 비교적 예측가능; attachment·Power Ridge가 정확도를 개선하나 torque·intrusion 약점을 완전히 해결하지 못하며, 해당 주제 RCT 근거는 전무.
+임상적으로 상악절치 aligner 효율은 이동유형별 편차가 커 torque·intrusion은 신뢰도 낮아 과교정/재조정이 자주 필요한 반면 extrusion·translation은 비교적 예측가능; attachment·Power Ridge가 정확도를 개선하나 torque·intrusion 약점을 완전히 해결하지 못하며, 해당 주제 RCT 근거는 전무. 단, 저자들의 결론은 상악 절치에서 전반적 효율이 양호하며 측절치 tip은 매우 정확하다는 것이다.
 
 ## Summary
 
@@ -48,7 +48,7 @@ The headline finding is that **accuracy varies sharply by movement type** rather
 
 ## Key Contributions
 
-- First SR to isolate Invisalign accuracy data **specifically for upper incisors** (vs. prior SRs organized by movement type across all teeth), giving tooth-group-specific clinical guidance.
+- SR isolating Invisalign accuracy data **specifically for upper incisors** (vs. prior SRs organized by movement type across all teeth), giving tooth-group-specific clinical guidance.
 - Uniformizes heterogeneous accuracy reporting (percentage ratio vs. mm/degree mean-difference vs. min/max range) into comparable accuracy percentages across the 5 studies.
 - Flags that "torque" is inconsistently defined in the underlying primary-study literature (clinical torque vs. labiolingual tip conflated in some studies) — a field-wide measurement problem, not just this review's limitation.
 - Overturns the common clinical assumption that vertical movement is uniformly hard for aligners: intrusion is unreliable (down to 0%), but extrusion is one of the *most* accurate movements (up to 142.4%).
