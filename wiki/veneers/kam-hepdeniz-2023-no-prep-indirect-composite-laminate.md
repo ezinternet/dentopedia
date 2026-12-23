@@ -20,7 +20,7 @@ relations:
 
 ## Three-line Summary
 
-Prospective single-center case series (Suleyman Demirel University, Turkey; n=80 no-prep indirect microhybrid composite laminate veneers, 35 patients, indications: diastema closure 80%, wedge anomalies 11.3%, re-shaping 8.8%, all on intact enamel, 84-month follow-up) evaluated by modified USPHS criteria.
+Prospective single-center case series (Suleyman Demirel University, Turkey; n=80 no-prep indirect microhybrid composite laminate veneers, 35 patients, indications: diastema closure 80%, wedge anomalies 11.3%, re-shaping 8.8% [calc], all on intact enamel, 84-month follow-up) evaluated by modified USPHS criteria.
 
 Kaplan-Meier survival was 91.3% (mean retention time 78.3 months); absolute failures were 7/80 (4 debondings, 3 fractures from hard food non-compliance); zero tooth fractures, secondary caries, antagonist wear, or postoperative sensitivity were observed throughout 7 years.
 
@@ -28,7 +28,7 @@ This no-prep indirect composite dataset supports the enamel-bonding hypothesis �
 
 ## 세줄요약
 
-전향적 단일기관 증례 연구 (터키 Suleyman Demirel 대학; 무삭제 간접 마이크로하이브리드 레진 라미네이트 비니어 80개, 35명 — 치간이개 폐쇄(Diastema Closure) 80%·쐐기형 이상(Wedge Anomaly) 11.3%·재형성 8.8%, 전 증례 법랑질 위, 84개월): 수정 USPHS 기준 평가.
+전향적 단일기관 증례 연구 (터키 Suleyman Demirel 대학; 무삭제 간접 마이크로하이브리드 레진 라미네이트 비니어 80개, 35명 — 치간이개 폐쇄(Diastema Closure) 80%·쐐기형 이상(Wedge Anomaly) 11.3%·재형성 8.8% [계산], 전 증례 법랑질 위, 84개월): 수정 USPHS 기준 평가.
 
 Kaplan-Meier 생존율 91.3% (평균 유지 기간 78.3개월); 절대 실패 7개 (탈접 4·파절 3 — 모두 딱딱한 음식 비순응); 7년간 치아파절·이차 우식(Secondary Caries)·대합치 마모·술후 과민 0건.
 
@@ -36,7 +36,7 @@ Kaplan-Meier 생존율 91.3% (평균 유지 기간 78.3개월); 절대 실패 7�
 
 ## Summary
 
-Kam Hepdeniz and Temel (BMC Oral Health 2023) conducted a 7-year (84-month) prospective case series evaluating 80 no-prep indirect composite laminate veneers in 35 patients at Suleyman Demirel University, Turkey. All veneers were fabricated from microhybrid indirect composite (Gradia, GC) by a single technician and placed by one experienced clinician without any enamel preparation. Indications were diastema closure (80%), wedge tooth anomalies (11.3%), and re-shaping (8.8%). Veneers were cemented with light-cured resin cement (Choice 2, Bisco) using All-Bond 3 adhesive (Bisco). Clinical evaluation used the modified USPHS criteria at baseline, 24 months, and 84 months. The overall survival rate was 91.3% (Kaplan-Meier), with a mean retention time of 78.3 months. Seven absolute failures were recorded: 4 debondings (in 2 patients) and 3 fractures (each following patient-reported hard food biting). Critically, zero tooth fractures, secondary caries, antagonist wear, or postoperative sensitivity were observed at any recall. Surface roughness (41/73 veneers scored 1 at 84 months) and marginal discoloration (15/73) were the most common minor complications; both were polishable and acceptable. Compared to published composite veneer survival with preparation (87% at 3 years, 75% at 10 years), the no-prep enamel-only bonding approach outperformed, attributable to optimal enamel bond strength.
+Kam Hepdeniz and Temel (BMC Oral Health 2023) conducted a 7-year (84-month) prospective case series evaluating 80 no-prep indirect composite laminate veneers in 35 patients at Suleyman Demirel University, Turkey. All veneers were fabricated from microhybrid indirect composite (Gradia, GC) by a single technician and placed by one experienced clinician without any enamel preparation. Indications were diastema closure (80%), wedge tooth anomalies (11.3%), and re-shaping (8.8%) [calc]. Veneers were cemented with light-cured resin cement (Choice 2, Bisco) using All-Bond 3 adhesive (Bisco). Clinical evaluation used the modified USPHS criteria at baseline, 24 months, and 84 months. The overall survival rate was 91.3% (Kaplan-Meier), with a mean retention time of 78.3 months. Seven absolute failures were recorded: 4 debondings (in 2 patients) and 3 fractures (each following patient-reported hard food biting). Critically, zero tooth fractures, secondary caries, antagonist wear, or postoperative sensitivity were observed at any recall. Surface roughness (41/73 veneers scored 1 at 84 months) and marginal discoloration (15/73) were the most common minor complications; both were polishable and acceptable. Compared to published composite veneer survival with preparation (87% at 3 years, 75% at 10 years), the no-prep enamel-only bonding approach outperformed, attributable to optimal enamel bond strength.
 
 ## Key Contributions
 
