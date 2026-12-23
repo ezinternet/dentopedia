@@ -45,7 +45,7 @@ vitamin D appears to positively affect osseointegration, marginal bone loss, imp
 
 ## 2. Key Contributions
 
-- First **umbrella review** dedicated to vitamin D and osseointegration of dental implants — sits one tier above the existing SRs and integrates them.
+- **Umbrella review** dedicated to vitamin D and osseointegration of dental implants — sits one tier above the existing SRs and integrates them.
 - Quantifies the evidence funnel: 351 records → 300 de-duplicated → 5 SRs included; those 5 SRs cumulatively cite 51 primary studies (22 duplicated → 29 unique), of which only **8 primary studies (2014–2021)** actually met the umbrella's eligibility criteria.
 - Exposes the methodological fragility of the field: none of the 5 SRs performed a meta-analysis; only one SR used dual independent reviewers and appraised primary-study quality; SR quality scores ranged 4–9 (JBI), i.e., low to high.
 - Documents **confirmation/selective-outcome-reporting bias** — Werny (2022) and Hakim (2021) reported only positive findings of Mangano (2018) / Salomó-Coll (2016) while omitting non-significant results.
