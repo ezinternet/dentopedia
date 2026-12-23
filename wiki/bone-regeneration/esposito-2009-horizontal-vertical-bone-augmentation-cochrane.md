@@ -38,7 +38,7 @@ This Cochrane systematic review (CD003607, pub4 2009) evaluated the evidence fro
 
 **Key clinical conclusions:**
 
-1. **Short implants vs vertical augmentation**: In resorbed mandibles, vertical augmentation carried borderline-significantly more implant failures (OR=5.74, 95% CI 0.94–35.0, p=0.06) and significantly more complications (OR=4.97, 95% CI 1.31–18.8, p<0.05) compared to using short implants. This finding supports short implants as the preferred strategy when feasible.
+1. **Short implants vs vertical augmentation**: In resorbed mandibles, vertical augmentation carried borderline-significantly more implant failures (OR=5.74, 95% CI 0.92–35.82, p=0.06) and significantly more complications (OR=4.97, 95% CI 1.10–22.40, p<0.05) compared to using short implants. This finding supports short implants as the preferred strategy when feasible.
 
 2. **Osteodistraction vs inlay grafting**: Osteodistraction (distraction osteogenesis) produced 3.25 mm more vertical bone gain than inlay/interpositional grafting (MD=3.25 mm), though both techniques were associated with high complication rates (up to 60%).
 
