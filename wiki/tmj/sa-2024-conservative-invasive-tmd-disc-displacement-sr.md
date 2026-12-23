@@ -52,7 +52,7 @@ The 38 studies were grouped into seven treatment categories: physical therapy (n
 | High-intensity laser (HILT) | 2 RCTs | Pain ↓ 48%, MMO ↑ 24%; superior to TENS |
 | LLLT | 3 RCTs | Effective; combination with splint faster than mono |
 | Occlusal devices (stabilization splint, ARA) | 15 RCTs | Most-studied; both types effective; ARA faster for DDwR |
-| Arthrocentesis ± injectate | 14 RCTs | Effective for DDwR and DDwoR; hyaluronic acid best injectate |
+| Arthrocentesis ± injectate | 14 RCTs | Effective for DDwR and DDwoR; hyaluronic acid numerically best injectate (p > 0.05) |
 | Arthroscopic surgery | 4 RCTs | Effective in refractory cases |
 | Open joint surgery | 5 RCTs | Good outcomes for pain/function; higher risk |
 
@@ -65,7 +65,7 @@ No meta-analysis was possible due to heterogeneity in populations, outcomes, and
 - Botulinum toxin (BTX) intraoral injection shown faster and equally effective as extraoral (4.86 vs 10.29 min)
 - Physical exercise after arthrocentesis reduced pain (VAS difference 1.81) but did not improve MMO range
 - Pulsed electromagnetic fields (PEMF) showed no specific treatment effect (p>0.05)
-- Hyaluronic acid intra-articular injection showed most significant pain reduction among injectates
+- Hyaluronic acid intra-articular injection showed the largest pain reduction among injectates, but not statistically significant (p > 0.05)
 
 ## Methodology
 
@@ -94,7 +94,7 @@ No meta-analysis was possible due to heterogeneity in populations, outcomes, and
 - PEMF: no specific treatment effect (p>0.05)
 
 ### Intra-Articular Injections
-- 100-patient RCT: hyaluronic acid > tenoxicam ≈ dexamethasone for pain reduction
+- 100-patient RCT: hyaluronic acid had the largest pain reduction vs tenoxicam and dexamethasone, not significant (p > 0.05)
 
 ### Occlusal Devices (15 RCTs)
 - Largest treatment category; stabilization splint most studied
