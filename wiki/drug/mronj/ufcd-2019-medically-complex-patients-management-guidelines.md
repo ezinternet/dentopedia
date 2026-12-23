@@ -18,20 +18,20 @@ tags: [guideline, systemic-disease, ASA-classification, vasoconstrictor, anticoa
 
 148-page institutional clinical practice guideline (University of Florida College of Dentistry, 2019) covering dental management of 23 systemic disease categories including ASA classification, vasoconstrictor protocols, and medical-consultation indications.
 
-Key numeric thresholds: continue warfarin for routine extractions if INR ≤3.5; defer elective treatment if BP ≥180/110; delay implants if HbA1c ≥9%; oral BP ≥3 yr or IV BP requires 2-month drug holiday before and after invasive procedures.
+Key numeric thresholds: simple extractions usually need no warfarin change up to INR 3.5–4.0 with local hemostasis, but UFCD student clinics require INR ≤3.0; BP ≥180/110 contraindicates all elective treatment and BP 160–179/100–109 calls for limited vasoconstrictor and physician referral; HbA1c >9% is classed as high risk.
 
-Clinical implication: this is the most comprehensive single-source reference in the wiki for medically compromised patient protocols — vasoconstrictor limits, anticoagulant management, MRONJ drug holiday, and antibiotic prophylaxis indications are all covered in one document.
+Clinical implication: one institutional document covering vasoconstrictor limits, anticoagulants, MRONJ and antibiotic prophylaxis. On antiresorptives it states there is no convincing evidence that a drug holiday changes MRONJ risk.
 
 ## 세줄요약
 
 UF 치과대학 임상 진료 가이드라인(148쪽, 2019) — ASA 분류, 혈관수축제 프로토콜, 의과 협진 적응증 포함 23개 전신질환 치과 관리.
 
-주요 수치 기준: INR ≤3.5이면 와파린 유지하며 일반 발치 가능; BP ≥180/110이면 선택적 치료 연기; HbA1c ≥9%이면 임플란트 연기; 경구 BP ≥3년 또는 IV BP는 침습 처치 전후 2개월 drug holiday.
+주요 수치 기준: 단순 발치는 국소 지혈을 병행하면 INR 3.5–4.0까지 와파린 조정이 대개 불필요하나 UFCD 학생 진료실은 INR ≤3.0 요구; BP ≥180/110이면 모든 선택적 치료 금기, 160–179/100–109이면 혈관수축제 제한과 의과 의뢰; HbA1c >9%는 고위험군으로 분류.
 
-임상적 의미: 혈관수축제 용량 제한, 항응고제 관리, MRONJ drug holiday, 항생제 예방 적응증을 모두 포함하는 위키 내 가장 포괄적인 전신질환 단일 레퍼런스.
+임상적 의미: 혈관수축제 용량 제한, 항응고제, MRONJ, 항생제 예방을 한 문서에서 다룬 기관 지침. 골흡수억제제 휴약 (Drug Holiday)이 MRONJ 위험을 바꾼다는 설득력 있는 근거는 없다고 명시한다.
 
 ## Summary
-148-page institutional clinical practice guideline covering dental management of all major systemic conditions. The most comprehensive single-source reference in this wiki for medically compromised patient protocols. Covers 23 disease categories + ASA classification + vasoconstrictor use.
+148-page institutional clinical practice guideline covering dental management of all major systemic conditions. Covers 23 disease categories + ASA classification + vasoconstrictor use.
 
 ## 의과 협진 필수 적응증
 
@@ -58,33 +58,36 @@ UF 치과대학 임상 진료 가이드라인(148쪽, 2019) — ASA 분류, 혈�
 | Condition | Epinephrine Use | Limit |
 |---|---|---|
 | Controlled HTN, IHD | ✅ Safe | 2 cartridges (0.036 mg epi 1:100,000) |
-| Uncontrolled HTN | ⚠️ Caution | Minimize or plain LA |
-| Unstable angina / Recent MI <6mo | ❌ Avoid | Plain LA or felypressin |
-| Uncontrolled arrhythmia | ❌ Avoid | Consult cardiologist |
+| HTN 160–179/100–109 | ⚠️ Limit | Limit initial and total dose; refer to physician |
+| HTN ≥180/110 | ❌ Usually contraindicated | Emergency palliative care only |
+| Unstable/CCS-IV angina; MI or bypass surgery within 30 days | ❌ Contraindicated | — |
+| Symptomatic or significant arrhythmia; uncontrolled CHF | ❌ Contraindicated | — |
+| Sulfite sensitivity | ❌ Contraindicated | LA without vasoconstrictor |
 | Pheochromocytoma | ❌ Contraindicated | — |
 | Uncontrolled hyperthyroidism | ❌ Contraindicated | — |
-| Patients on non-selective β-blockers | ⚠️ Hypertensive rebound risk | Plain LA preferred |
+| Patients on non-selective β-blockers | ⚠️ Excess epinephrine can raise BP dangerously | Limit initial dose |
 
 ## Key Protocols by Disease
 
 ### Anticoagulants (Section 3)
-- **Continue warfarin** for routine extractions if INR ≤3.5
-- DOACs: continue; for major surgery — skip morning dose, consult prescriber
-- Local hemostasis: tranexamic acid 4.8% mouthwash, oxidized cellulose, pressure
+- **Warfarin**: simple extractions usually need no change unless INR exceeds 3.5–4.0, with local hemostatic measures as needed
+- **UFCD student clinics**: INR must be ≤3.0, tested within 48 h (preferably 12 h) before invasive treatment
+- DOACs: consult the physician; if interruption is needed because of bleeding risk, stop at least 24 h before elective surgery (longer depending on procedure and renal function)
+- Local hemostasis: gauze moistened with 5% tranexamic acid or 5% aminocaproic acid, gelatin or oxidized cellulose, sutures, pressure
 
 ### Bisphosphonates / MRONJ (Section 6)
-- Oral BP <3 years, no risks: proceed normally
-- Oral BP ≥3 years or any IV BP: drug holiday (2 months before + after), specialist consult
-- Staging: Stage 0–1 = conservative; Stage 2–3 = no invasive procedures without specialist
+- Low risk (low-dose bisphosphonate or denosumab ≤3 years, no comorbidity such as steroids or chemotherapy): bone surgery may be performed after discussing MRONJ risk
+- High risk (cancer-dose drugs, or low-dose >3 years): prefer non-surgical options; avoid implants, particularly after high-dose antiresorptives
+- Drug holiday: no clear or convincing evidence of benefit; a theoretical benefit may apply only to the highest-risk patients, and stopping is a medical decision
+- With zoledronate 5 mg yearly or denosumab 60 mg every 6 months for osteoporosis, the suggested timing of surgery is 2 months after the last dose
 
 ### Diabetes (Section 12)
-- HbA1c ≥9% = poorly controlled → delay elective surgery
-- Morning appointments; patient must eat; glucose check ≥70 mg/dL before procedure
-- Hypoglycemia emergency kit: oral glucose + glucagon injection
+- HbA1c >9% or fasting glucose >200 mg/dL = ASA IV, high risk for dental treatment; 7.1–9.0% = ASA III
+- Morning appointments; patient must eat; if chairside glucose is below 70–90 mg/dL, give carbohydrates before treatment
 
 ### Hypertension (Section 15)
 - BP ≥180/110: **defer all elective treatment**
-- BP 160–179/100–109: defer elective; emergency with precautions
+- BP 160–179/100–109: limit vasoconstrictor dose and refer to a physician
 - BP <160/100: proceed with monitoring
 
 ### Infective Endocarditis (Section 16)
