@@ -56,5 +56,5 @@ This retrospective cohort study from the Complutense University of Madrid evalua
 
 ## Related Papers
 - [[immediate-implant/primary-stability/jang-2025-flapless-immediate-implant-low-primary-stability]] — reinforces: independent confirmation in the opposite placement context; jang (immediate flapless, n=16, 100% survival) and this study (conventional, n=92, 96.7% survival) both show low/absent primary stability is manageable, not an absolute contraindication.
-- [[immediate-implant/primary-stability/kim-2016-immediately-placed-implant-without-primary]] — extends: single-case proof of osseointegration without primary stability scaled to a 92-implant cohort under conventional loading.
+- [[immediate-implant/primary-stability/kim-2016-immediately-placed-implant-without-primary]] — extends: two-case proof of osseointegration without primary stability scaled to a 92-implant cohort under conventional loading.
 - [[immediate-implant/primary-stability/witoonkitvanich-2025-immediate-implant-stability-maxilla-mandible]] — related: the ISQ-trajectory view (rising secondary stability) that mechanistically explains why the C-group losses here were early rather than distributed.
