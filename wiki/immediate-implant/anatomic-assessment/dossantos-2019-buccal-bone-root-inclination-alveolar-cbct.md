@@ -3,7 +3,7 @@ title: "Analysis of the Buccal Bone Plate, Root Inclination and Alveolar Bone Di
 authors: Joana Gomes dos Santos, Ana Paula Oliveira Reis Durão, António Cabral de Campos Felino, Ricardo Manuel Casaleiro Lobo de Faria de Almeida
 year: 2019
 date: 2019-03-30
-doi: 10.5037/jomr.2019.10104
+doi: 10.5037/jomr.2019.10204
 source: dossantos-2019-buccal-bone-root-inclination-alveolar-cbct.md
 category: [immediate-implant/anatomic-assessment]
 evidence_level: cross-sectional
