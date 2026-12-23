@@ -46,8 +46,8 @@ In bruxist patients — typically excluded from NCCL trials — both GH and CR a
 ### Retention
 - CR: 73.5% (13/49 restorations lost)
 - GH: 66.7% (16/48 restorations lost)
-- Log-rank test: p=0.464 (ns)
-- Kaplan-Meier survival curves: p=0.487 (ns)
+- Chi-square test (60 months): p=0.464 (ns)
+- Kaplan-Meier with log-rank test: p=0.487 (ns)
 
 ### Tooth Wear Index (TWI) Correlation
 - TWI significantly correlated with CR retention loss (p<0.05)
