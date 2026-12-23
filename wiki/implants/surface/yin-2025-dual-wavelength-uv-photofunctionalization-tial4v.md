@@ -44,8 +44,8 @@ This study directly compared four UV photofunctionalization conditions on 3D-pri
 
 ## Key Contributions
 
-- First direct 3-arm UV wavelength comparison (UVC vs. UVA vs. UV-AC dual) on the **same 3D-printed porous Ti6Al4V implant** with both in vitro and in vivo endpoints.
-- UV-AC (dual) > UVC (single) for osseointegration — extends and partially contradicts the implicit "UVC sufficient" reading of Houshmand 2023.
+- Direct 3-arm UV wavelength comparison (UVC vs. UVA vs. UV-AC dual) on the **same 3D-printed porous Ti6Al4V implant** with both in vitro and in vivo endpoints.
+- UV-AC (dual) > UVC (single) for osseointegration — adds to the implicit "UVC sufficient" reading of Houshmand 2023.
 - Mechanotransduction pathway characterization: UV-PF effect operates via integrin/cytoskeleton/YAP axis, not merely wettability.
 - UV treatment leaves mechanical integrity of porous scaffold unchanged — safety finding relevant to load-bearing applications.
 - In vivo fluorescence labeling confirms faster early bone apposition in UV-AC group.
