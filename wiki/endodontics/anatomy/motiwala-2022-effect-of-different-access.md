@@ -19,14 +19,14 @@ relations:
 ## Three-line Summary
 Systematic review and network meta-analysis of 14 in vitro studies (10 studies, n=456 extracted molars) ranking traditional endodontic cavities (TEC), conservative endodontic cavities (CEC), truss, and ninja access designs by fracture resistance using SUCRA and CINeMA/GRADE confidence framework.
 
-Conservative endodontic cavities ranked second best (SUCRA 51.4%, MD vs intact: −365.59 N [95% CI −759.02, 27.83]), while traditional cavities ranked last (MD: −927.52 N [95% CI −1304.80, −550.24]), a simple difference of ~562 N between the two point estimates (no CEC vs TEC estimate is given in the abstract).
+Conservative endodontic cavities ranked second best (SUCRA 51.4%, MD vs intact: −365.59 N [95% CI −759.02, 27.83]), while traditional cavities ranked last (MD: −927.52 N [95% CI −1304.80, −550.24]), a simple difference of ~562 N [calc] between the two point estimates (no CEC vs TEC estimate is given in the abstract).
 
 Clinical bottom line: in vitro evidence favors CEC for structural preservation of endodontically treated teeth; overall confidence is low-to-moderate and all studies are laboratory-based, so clinical long-term outcome data are needed.
 
 ## 세줄요약
 14개 체외(in vitro) 연구의 체계적 고찰 및 네트워크 메타분석 (NMA, Network Meta-Analysis) — NMA는 대구치 연구 10편, n=456: 보존적 근관 접근강 (Conservative Endodontic Cavity, CEC), 전통적 접근강 (Traditional Endodontic Cavity, TEC), truss, ninja 4가지 설계를 파절저항성 (Fracture Resistance)으로 순위화.
 
-CEC가 2순위 (SUCRA 51.4%, MD −365.59 N); TEC 최하위 (MD −927.52 N); 두 값의 단순 차이는 약 562 N이며, CEC와 TEC의 직접 비교 유의성은 초록에 없다.
+CEC가 2순위 (SUCRA 51.4%, MD −365.59 N); TEC 최하위 (MD −927.52 N); 두 값의 단순 차이는 약 562 N [계산]이며, CEC와 TEC의 직접 비교 유의성은 초록에 없다.
 
 보유 자료는 출판사 미리보기(초록)뿐. 근거 신뢰도 '낮음~중등도', 전 연구 체외(in vitro) 설계 — 임상 장기 생존율 데이터 필요.
 
@@ -35,7 +35,7 @@ This 2022 systematic review and network meta-analysis from Aga Khan University H
 
 ## Key Contributions
 - First network meta-analysis applying SUCRA ranking and formal CINeMA/GRADE confidence grading to compare multiple endodontic access designs (TEC, CEC, truss, ninja) simultaneously
-- Quantifies the structural advantage of CEC over TEC: ~562 N additional fracture load preserved (MD: −365.59 vs −927.52 relative to intact baseline)
+- Quantifies the structural advantage of CEC over TEC: ~562 N [calc] additional fracture load preserved (MD: −365.59 vs −927.52 relative to intact baseline)
 - Demonstrates TEC's fracture resistance reduction is statistically significant (95% CI excludes zero), while CEC's reduction vs intact teeth is not (CI includes zero)
 - SUCRA reported in the abstract: intact 85.4%, CEC 51.4%
 
