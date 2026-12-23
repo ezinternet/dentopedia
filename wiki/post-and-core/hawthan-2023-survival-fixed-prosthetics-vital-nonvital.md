@@ -21,7 +21,7 @@ Systematic review (26 studies, ≥24 months follow-up) quantifying 5-year surviv
 
 Among nonvital teeth, fiber post + all-ceramic SC achieves the highest survival (95.0%), while no-post nonvital SC is the worst subgroup (85.7%); for FDPs, vitality significantly predicts survival (84.9% vital vs 81.3% nonvital, P=.049).
 
-Fiber post + all-ceramic SC on nonvital teeth (95.0%) significantly outperforms metal-ceramic + fiber post (91.3%); both post-type and crown material independently affect nonvital tooth outcomes, with absence of post carrying the steepest survival penalty.
+Fiber post + all-ceramic SC on nonvital teeth (95.0%) significantly outperforms metal-ceramic + fiber post (91.3%); post type and crown material were both associated with survival, and crowns without a post had the lowest survival (85.7%).
 
 ## 세줄요약
 
@@ -29,15 +29,15 @@ Fiber post + all-ceramic SC on nonvital teeth (95.0%) significantly outperforms 
 
 비활력치에서 파이버포스트 + 올세라믹 단관이 최고 생존율(95.0%), 포스트 없는 비활력치가 최저(85.7%); FDP에서 지대치 활력 유무가 생존에 유의한 영향(활력치 84.9% vs 비활력치 81.3%, P=.049).
 
-비활력치에서 파이버포스트+올세라믹(95.0%)이 금속세라믹+파이버포스트(91.3%)를 유의하게 상회하며 — 포스트 종류와 크라운 재료 모두 독립적으로 비활력치 예후에 영향하고, 포스트 미시행이 가장 큰 생존율 감소 요인이다.
+비활력치에서 파이버포스트+올세라믹(95.0%)이 금속세라믹+파이버포스트(91.3%)를 유의하게 상회하며 — 포스트 종류와 크라운 재료 모두 생존율과 관련이 있었고, 포스트 없는 단관의 생존율이 가장 낮았다(85.7%).
 
 ## Summary
 
-This systematic review synthesized 26 studies (minimum 24-month follow-up) to evaluate survival of full-coverage tooth-supported fixed restorations — single crowns (SCs) and fixed dental prostheses (FDPs) — disaggregated by tooth vitality, post type, and prosthetic material. Key finding: tooth vitality contributes positively to restoration survival across all material and post-type combinations. Among nonvital teeth, fiber post + all-ceramic SC is the highest-performing combination; absence of post carries the steepest survival penalty.
+This systematic review synthesized 26 studies (minimum 24-month follow-up) to evaluate survival of full-coverage tooth-supported fixed restorations — single crowns (SCs) and fixed dental prostheses (FDPs) — disaggregated by tooth vitality, post type, and prosthetic material. Key finding: tooth vitality contributes positively to restoration survival across all material and post-type combinations. Among nonvital teeth, fiber post + all-ceramic SC is the highest-performing combination; crowns without a post had the lowest survival.
 
 ## Key Contributions
 
-- Quantifies the three-way interaction of vitality × post type × crown material on 5-year SC survival
+- Reports 5-year SC survival by vitality, post type, and crown material (subgroup estimates, no interaction test)
 - Demonstrates all-ceramic SCs with fiber post (95.0%) statistically outperform metal-ceramic with fiber post (91.3%) on nonvital teeth
 - No-post nonvital SCs (85.7%) represent the lowest-survival identifiable subgroup — a clinically actionable threshold
 - FDP survival penalty for nonvital abutments is modest but statistically significant (−3.6%, P=.049)
