@@ -5,7 +5,7 @@ year: 2014
 doi: ""
 date: 2014-01-01
 source: jo-2008-management-of-dental-biofilm-through.md
-evidence_level: narrative-review
+evidence_level: retrospective
 category: periodontics/oral-hygiene-instruction
 pdf_path: /Users/oracleneo/llm-wiki/papers/jo-2008-management-of-dental-biofilm-through.pdf
 pdf_filename: jo-2008-management-of-dental-biofilm-through.pdf
@@ -13,128 +13,40 @@ source_collection: local
 tags: [biofilm-management, professional-oral-hygiene, plaque-control, periodontal-health, prevention]
 ---
 
-
 ## Three-line Summary
-
-Longitudinal clinical study (2014 doctoral dissertation, Korea) investigating changes in patients' plaque control ability through periodic professional oral health care programs with multiple follow-up timepoints.
-
-Recurring professional oral health care significantly improved patients' independent plaque removal ability: plaque accumulation between visits decreased, plaque removal speed increased, and patient skill progressively advanced with repeated professional instruction and reinforcement.
-
-SPT programs should shift from passive professional cleaning to active patient-skill training; baseline plaque control ability should be assessed to guide recall frequency, and outcomes are best when professional instruction is coupled with motivational tools such as plaque disclosure.
+Retrospective chart study (doctoral dissertation, Chosun University, 2014) of 552 patients who attended at least 5 professional oral health care visits with repeated toothbrushing instruction between January 2009 and March 2014.
+Mean O'Leary plaque control rate (100 minus plaque index; higher is better) rose from 39.08 at the first visit to 48.48 at the fifth and 48.80 at the final visit (P<0.001), with no difference in change by sex or age group.
+Among 188 patients with 10 or more visits, the gain levelled off after visit 5 and was maintained; without a control group, the change cannot be attributed to the program alone.
 
 ## 세줄요약
+후향적 진료기록 연구(조선대 박사학위논문, 2014): 2009년 1월~2014년 3월에 전문구강건강관리와 잇솔질 교육을 5회 이상 받은 552명.
+오리어리 치면세균막 관리지수(높을수록 좋음)는 첫 내원 39.08에서 5회 48.48, 최종 48.80으로 증가(P<0.001); 성별·연령군별 증가량 차이는 없음.
+10회 이상 내원한 188명에서는 5회까지 오르고 이후 유지됨; 대조군이 없어 프로그램만의 효과로 단정할 수 없음.
 
-종단적 임상연구(2014년 박사학위논문, 한국) — 주기적 전문 구강건강관리 프로그램을 통한 환자의 치면세균막 관리능력 변화를 다회 측정점에서 추적.
+## Methodology
+- 552 of 3,952 patients (14.0%) met the criteria: plaque index recorded from the first visit and at least 5 visits.
+- Each visit: plaque disclosure and O'Leary record, explanation, brushing instruction with practice, professional toothbrushing, and scaling or other care when needed.
+- Repeated-measures ANOVA and multiple linear regression.
 
-반복 전문 구강건강관리로 환자 독립적 플라크 제거 능력이 유의하게 향상: 내원 간 플라크 축적 감소, 제거 속도 증가, 반복 지도를 통한 기술 점진적 향상 확인.
+## Results
+| Visit | Plaque control rate, mean ± SD |
+|---|---|
+| 1 (before instruction) | 39.08 ± 16.40 |
+| 2 | 43.81 ± 18.69 |
+| 3 | 46.33 ± 19.04 |
+| 4 | 46.91 ± 19.39 |
+| 5 | 48.48 ± 19.40 |
+| Final | 48.80 ± 18.32 |
 
-SPT는 수동 전문 청소에서 능동 환자기술 훈련으로 패러다임 전환이 필요; 기저 플라크 조절 능력 평가로 내원 주기를 조정하고, 플라크 염색과 동기부여를 결합한 지도가 효과적.
+- Mean gain 9.72 ± 17.74. The change was significant for Watanabe, combined Watanabe, rolling and orthodontic methods, but not for the Bass method or for patients without brushing instruction; the amount of change did not differ between methods (P=0.110).
+- In regression, Watanabe instruction, number of fully covered teeth and number of implants were significant for the final rate (R²=0.215).
 
-# Management of Dental Biofilm Through Professional Oral Health Care
+## Limitations
+- No control group; only patients who kept attending were included.
+- Several recorders without calibration, and no inter-examiner agreement.
+- Plaque was the only outcome; periodontal disease and recurrence were not measured.
 
-**Source**: [[periodontics/oral-hygiene-instruction/jo-2008-management-of-dental-biofilm-through]]  
-**Year**: 2014 (Doctoral dissertation) | **Study Type**: Longitudinal clinical study | **Focus**: Plaque control efficacy through professional care
+> Corrected 2026-12-23 against the held original: the previous page gave no data and claimed outcomes that were not measured (plaque removal speed, reduced disease recurrence, recall frequency set by baseline ability).
 
-## Clinical Research Question
-
-### Does Professional Oral Health Care Improve Plaque Control Ability?
-**Study examined changes in patient's plaque removal capability** through consistent professional instruction and intervention over extended observation period.
-
-**Key Finding**: Professional oral health care programs **demonstrably improve** patient's ability to control plaque independent of professional removal.
-
-## Plaque Control Ability: Patient Skill Component
-
-### Often Overlooked in Periodontitis Management
-Most periodontal treatment assumes patient **cannot control plaque** or provides **passive professional cleaning**. This study examined whether **active training improves capacity**.
-
-**Importance for practice**:
-- Patient plaque control ability varies widely
-- Baseline skill level predicts treatment response
-- Professional instruction can shift capability
-- Improved capability = reduced disease recurrence
-
-## Study Design and Approach
-
-### Longitudinal Observation
-- Tracked changes in patients' plaque control metrics
-- Professional oral health care interventions
-- Multiple measurement timepoints
-- Assessment of learning and skill development
-
-### Plaque Control Metrics
-- **Plaque accumulation rate** (how quickly plaque reforms)
-- **Removal efficiency** (effectiveness of patient's cleaning)
-- **Skill progression** (improvement over time with instruction)
-- **Behavior change** (compliance with recommendations)
-
-## Clinical Outcomes
-
-### Demonstrated Improvements
-Professional oral health care programs resulted in:
-- **Measurable increase in plaque control ability**
-- **Faster plaque removal by patient** (skill improvement)
-- **Reduced plaque accumulation** between professional visits
-- **Patient capability progression** from baseline
-
-**Interpretation**: Patients are trainable and improveable; passive compliance insufficient.
-
-## Integration with Treatment Planning
-
-### Shift in Paradigm
-**Instead of**: "Patients have poor hygiene; perform professional cleaning"  
-**Consider**: "How can professional program improve patient's own capability?"
-
-### Patient-Centered Approach
-1. **Assess baseline**: Evaluate patient's current plaque control ability
-2. **Identify barriers**: Why current technique ineffective?
-3. **Educate**: Teach specific technique improvements
-4. **Demonstrate**: Show patient where misses occur
-5. **Support**: Provide motivation and feedback
-6. **Measure**: Track improvement over time
-7. **Reinforce**: Periodic reinforcement prevents regression
-
-## Practical Clinical Application
-
-### Modified Recall Appointment Structure
-**Beyond simple prophylaxis**:
-- **Plaque disclosure** to show patient areas of miss
-- **Technique instruction** for identified problem areas
-- **Individualized aids**: Recommend specific tools (floss, brushes, etc.) for anatomy
-- **Written instructions** with diagrams for patient's anatomy
-- **Follow-up verification**: Next visit confirm improvement
-- **Positive reinforcement**: Acknowledge progress
-
-### Progressive Expectations
-- **Visit 1-2**: Establish baseline, identify problem areas, provide instruction
-- **Visit 3-4**: Assess improvement, reinforce technique
-- **Visit 5-6**: Measure capability gains, advance to next skill level
-- **Ongoing**: Sustain gains through periodic reinforcement
-
-## Patient Selection and Motivation
-
-### Who Benefits Most
-- Patients with acknowledged poor oral hygiene
-- Motivated patients willing to invest in improvement
-- Adequate cognitive function to learn techniques
-- Dexterity sufficient for recommended aids
-- Realistic time commitment available
-
-### Addressing Barriers
-- Dexterity limitations → adapted aids or family help
-- Time constraints → simplified routine focusing priority areas
-- Motivation issues → goal-setting and feedback
-- Cognitive barriers → simplified instructions with visuals
-
-## Evidence for Supportive Periodontal Therapy
-
-### SPT Success Depends on Plaque Control
-Since patient compliance with home care is make-or-break factor for disease control:
-- Professional programs improving capacity = improved SPT outcomes
-- Baseline capability assessment guides SPT frequency decisions
-- Patient education priority in SPT appointment
-
-## Evidence Grade
-**Longitudinal Clinical Study (Dissertation Research)** — Doctoral-level rigor with extended observation period; provides evidence for educational intervention efficacy
-
----
-**Related**: [[periodontics/non-surgical-instrumentation/unknown-2009-non-surgical-and-surgical-periodontal]] | Oral hygiene technique and disease control | Patient education methods
+## Related Papers
+- [[periodontics/non-surgical-instrumentation/unknown-2009-non-surgical-and-surgical-periodontal]] — periodontal outcomes during maintenance
