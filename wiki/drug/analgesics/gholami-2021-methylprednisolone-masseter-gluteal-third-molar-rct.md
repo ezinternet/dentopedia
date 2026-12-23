@@ -37,7 +37,7 @@ Single-blind placebo-controlled RCT (n=60) found no significant difference in pa
 Gholami et al. conducted a single-blind RCT in 60 patients (31F/29M, ages 19–35) with impacted lower third molars, randomized to 40 mg methylprednisolone IM in masseter, 40 mg methylprednisolone IM in gluteal muscle, or no medication (30 min preoperatively). Pain was assessed by VAS at days 1, 5, 7; edema by ultrasound imaging at days 5 and 7; trismus by interincisal distance at days 5 and 7. Friedman (within-group) and Kruskal-Wallis (between-group) tests found no significant differences on any outcome across the three groups. The study specifically challenges the local-depot hypothesis — that masseter injection provides superior tissue-level drug concentration near the surgical site.
 
 ## Key Contributions
-- Only RCT directly comparing masseter vs gluteal IM route for methylprednisolone in M3 surgery
+- RCT directly comparing masseter vs gluteal IM route for methylprednisolone in M3 surgery
 - Ultrasound-based edema measurement — objective, superior to facial tape measurement
 - Null result for both routes vs control — does not support routine methylprednisolone for M3 regardless of injection site
 - Consistent with Larsen 2021 null result; collectively challenges positive SR+MA conclusions
@@ -50,7 +50,7 @@ Single-blind, placebo-controlled RCT. n=60 (31F/29M), age 19–35. Three groups 
 - Edema: p=0.250 (CI=0.22±0.42) — NS
 - Trismus: p=0.337 (CI=−5.93±2.22) — NS
 - Neither masseter nor gluteal route superior to no intervention
-- No adverse effects reported
+- Adverse effects are not described in the held text
 
 ## Related Papers
 - [[drug/analgesics/larsen-2021-methylprednisolone-doses-split-mouth-rct]] — reinforces (null result, dose comparison; same year)
