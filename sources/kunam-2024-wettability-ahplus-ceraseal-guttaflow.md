@@ -45,7 +45,7 @@ AH Plus는 콜라겐 공유결합으로 가장 우수한 습윤성, Ceraseal은 
 
 ## 2. Key Contributions
 
-- First reported comparison of the wetting ability (contact angle) of Ceraseal (calcium-silicate bioceramic) and Guttaflow bioseal (silicone) against AH Plus (epoxy resin) on human root-canal dentin.
+- Comparison of the wetting ability (contact angle) of Ceraseal (calcium-silicate bioceramic) and Guttaflow bioseal (silicone) against AH Plus (epoxy resin) on human root-canal dentin.
 - Quantifies a three-tier wettability ranking driven by sealer chemistry: epoxy resin > bioceramic > silicone.
 - Establishes that Guttaflow bioseal is *nonwetting* (contact angle >90°) on irrigant-treated radicular dentin, whereas AH Plus and Ceraseal are wetting (<90°).
 
