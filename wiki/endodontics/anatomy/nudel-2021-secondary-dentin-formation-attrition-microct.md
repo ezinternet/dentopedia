@@ -78,7 +78,7 @@ Reasoning from this paper, not a clinical recommendation. The paper itself links
 
 - [[endodontics/anatomy/giri-2025-calcified-canal-management-sr]] — management of calcified/obliterated canals; this paper supplies the physiologic pattern of SD-driven narrowing (relation: extends in depth of mechanism, not in clinical management)
 - [[endodontics/anatomy/floratos-2017-intraoperative-cbct-calcified-canals]] — clinical technique for locating calcified canals; context for where narrowing is expected
-- [[endodontics/vpt/nowicka-2015-tomographic-reparative-dentin-pulp-capping]] — micro-CT of reparative (tertiary) dentin after pulp capping; contrasts with physiologic SD studied here
+- [[endodontics/vpt/nowicka-2015-tomographic-reparative-dentin-pulp-capping]] — CBCT of reparative (tertiary) dentin after pulp capping; contrasts with physiologic SD studied here
 - [[endodontics/anatomy/goldberg-2011-dentin-structure-composition-mineralization]] — dentin structure background (sibling in this ingest batch)
 - [[endodontics/anatomy/lee-2023-physiologic-dentin-regeneration-review]] — physiologic dentin formation (sibling in this ingest batch)
 - [[endodontics/anatomy/couve-2013-odontoblast-activity-autophagy-aging]] — odontoblast aging and activity (sibling in this ingest batch)
