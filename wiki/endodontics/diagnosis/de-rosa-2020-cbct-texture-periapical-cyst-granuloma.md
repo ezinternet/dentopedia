@@ -43,7 +43,7 @@ Mechanism: radicular cysts produce more homogeneous CBCT texture due to semi-sol
 
 Non-invasive differentiation of radicular cysts from periapical granulomas remains a central challenge in endodontic diagnosis. The clinical stakes are high: granulomas tend to heal with non-surgical root canal treatment (NSRCT), whereas true (enclosed-lumen) cysts are unlikely to resolve without surgery (Nair 2006). Conventional 2D radiographs cannot distinguish the two; CBCT has moderately better accuracy depending on lesion size but routine visual interpretation remains unreliable.
 
-**Texture analysis** (mathematical extraction of spatial grey-level variation from digital images) is a computer-aided approach that can reveal structure invisible to the human eye. This study is the first to apply it to CBCT images of periapical lesions, extending prior MRI-based work.
+**Texture analysis** (mathematical extraction of spatial grey-level variation from digital images) is a computer-aided approach that can reveal structure invisible to the human eye. This study applies it to CBCT images of periapical lesions, extending prior MRI-based work.
 
 ### Study Design
 
@@ -114,9 +114,9 @@ Texture analysis shows promise as an **adjunctive** non-invasive tool, but is no
 
 ## Key Contributions
 
-- First CBCT texture analysis study for periapical lesion differentiation (prior work: MRI only)
+- CBCT texture analysis for periapical lesion differentiation
 - Demonstrated that **spatial texture parameters** (ASM, sum of squares, contrast, correlation) differentiate cysts from granulomas, while **simple grey density** (mean HU) cannot (cf. AlMadi 2020: AUC 0.44)
-- Identified the biological mechanism underlying texture difference: homogeneity of cyst content vs. heterogeneity of granuloma tissue
+- Authors' proposed explanation for the texture difference (not tested): homogeneity of cyst content vs. heterogeneity of granuloma tissue
 - AUC 81.2% with 100% sensitivity for cyst detection — promising upper bound for the approach pending validation
 
 ## Related Papers
