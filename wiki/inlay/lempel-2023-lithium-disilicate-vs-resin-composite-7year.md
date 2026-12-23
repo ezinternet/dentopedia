@@ -3,7 +3,7 @@ title: "Clinical evaluation of lithium disilicate versus indirect resin composit
 authors: Lempel E, Gyulai S, Lovász BV, Jeges S, Szalma J
 year: 2023
 date: 2023-01-01
-doi: 10.1016/j.dental.2023.09.021
+doi: 10.1016/j.dental.2023.10.017
 source: lempel-2023-lithium-disilicate-vs-resin-composite-7year.md
 category: [inlay]
 evidence_level: retrospective
