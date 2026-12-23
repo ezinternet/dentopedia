@@ -1,7 +1,7 @@
 ---
 title: "A Comparison of Image Characteristics and Convenience in Panoramic Radiography Using Charge-Coupled Device, Storage Phosphor, and Film Receptors"
 authors: Farman AG, Farman TT
-year: 2010
+year: 2001
 doi: 10.1007/BF03190294
 category: [radiology]
 pdf_path: /Users/oracleneo/llm-wiki/papers/farman-2010-panoramic-ccd-storage-phosphor-film.pdf
@@ -33,14 +33,14 @@ OP100D CCD는 넓은 초점골(위치오차 허용) 제공하나 선량 증가; 
 
 - Title: A Comparison of Image Characteristics and Convenience in Panoramic Radiography Using Charge-Coupled Device, Storage Phosphor, and Film Receptors
 - Authors: Farman AG, Farman TT
-- Year: 2010 | Journal: Journal of Digital Imaging | DOI: 10.1007/BF03190294
+- Year: 2001 (J Digit Imaging 14(2) Suppl 1:48–51; the file name keeps "2010") | Journal: Journal of Digital Imaging | DOI: 10.1007/BF03190294
 - Study type: in-vitro
 
 ## 2. Key Contributions
 
-- OP100D CCD: instant image, wide focal trough (positioning-error tolerant) but higher dose than film.
+- OP100D CCD (Instrumentarium prototype): instant image, wide focal trough (positioning-error tolerant) but higher dose than film.
 - DigiPan CCD: significant dose reduction + instant image, but narrower trough (positioning-error prone).
-- DenOptix storage phosphor: high resolution, reasonable trough width, but slower and no dose saving vs film.
+- DenOptix storage phosphor: high resolution, reasonable trough width, but slower than film and needing slightly more dose.
 
 ## 3. Methodology and Architecture
 
@@ -48,7 +48,14 @@ Comparative evaluation of image-layer characteristics, dose requirements, and co
 
 ## 4. Key Results and Benchmarks
 
-Establishes the receptor-level trade-off between focal-trough width (positioning tolerance), dose, and workflow speed during the film-to-digital transition.
+Receptor-level trade-off between focal-trough width (positioning tolerance), dose and workflow speed:
+
+| Receptor | Relative dose | Procedure time | Trough width, midline / posterior (1.5 lp/mm) |
+|---|---|---|---|
+| Film | 1 | 4 min | 17 / 44 mm |
+| DenOptix (storage phosphor) | 1.25 | 6 min | 23 / 65 mm |
+| DigiPan (CCD) | 0.3 | 2 min | 14 / 43 mm |
+| OP100D (CCD) | 1.50 | 2 min | 20 / 71 mm |
 
 ## 5. Limitations and Future Work
 
