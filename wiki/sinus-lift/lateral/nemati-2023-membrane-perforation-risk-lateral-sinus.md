@@ -24,7 +24,7 @@ relations:
 
 Prospective cohort (n=140, mean RBH 2.83 mm) at a single Iranian university quantifying perforation risk factors in lateral-window sinus floor elevation using Cox proportional hazards regression.
 
-Four independent risk factors were identified with all p<0.001: sinus septa (HR 8.07), smoking (HR 25.0), mucous retention cyst (HR 27.75), and multi-tooth edentulous span (HR 68.09 vs single-tooth gap).
+Four independent risk factors were identified with all p<0.001: sinus septa (HR 8.07), smoking (HR 25.0), mucous retention cyst (HR 27.75), and multi-tooth edentulous span (HR 68.09 vs single-tooth gap; this value lies outside its own printed CI, 9.52–49.16).
 
 Pre-operative CBCT should systematically assess septa, mucous retention cysts, and lateral wall thickness, and smoking history must be documented — repair materials (PRF, collagen) should be prepared before surgery for high-risk cases.
 
@@ -32,7 +32,7 @@ Pre-operative CBCT should systematically assess septa, mucous retention cysts, a
 
 단일 기관 전향적 코호트 (n=140, 평균 잔류치조골 높이 2.83 mm): Cox 비례위험 회귀분석으로 측방창 상악동거상술 (Lateral Window Sinus Floor Elevation, LSFE) 중 슈나이더 막 천공 (Schneiderian Membrane Perforation, SMP) 위험인자를 정량화.
 
-독립 위험인자 4가지 모두 p<0.001: 격벽 (Septa) HR 8.07, 흡연 (Smoking) HR 25.0, 점액낭종 (Mucous Retention Cyst, MRC) HR 27.75, 다수치 결손 (Multi-tooth Edentulous Span, ≥2치) HR 68.09.
+독립 위험인자 4가지 모두 p<0.001: 격벽 (Septa) HR 8.07, 흡연 (Smoking) HR 25.0, 점액낭종 (Mucous Retention Cyst, MRC) HR 27.75, 다수치 결손 (Multi-tooth Edentulous Span, ≥2치) HR 68.09(논문에 인쇄된 신뢰구간 9.52–49.16을 벗어난 값).
 
 수술 전 CBCT로 격벽·MRC·측방 골벽 두께를 계통적으로 평가하고 흡연력을 문서화해야 하며, 고위험 환자는 수술 전 PRF·콜라겐 막 등 천공 수복 재료를 준비해야 한다.
 
@@ -47,7 +47,7 @@ Cox proportional hazards regression identified four independent perforation risk
 - Provides prospective, multi-variable quantification of perforation risk using hazard ratios (not just prevalence comparisons).
 - Identifies sinus septa as an 8× independent risk multiplier.
 - Quantifies smoking as a 25× risk factor — the single most impactful modifiable factor.
-- Identifies mucous retention cyst (MRC) as a 27.75× risk factor — the strongest anatomical predictor.
+- Identifies mucous retention cyst (MRC) with HR 27.75 (95% CI 8.73–88.23), an interval that overlaps those of smoking and septa.
 - Demonstrates that multi-tooth edentulous span carries an extreme HR of 68.09 vs single-tooth gaps, likely reflecting longer, technically more demanding membrane elevation.
 - Supports a structured pre-operative CBCT checklist for risk communication with patients.
 
