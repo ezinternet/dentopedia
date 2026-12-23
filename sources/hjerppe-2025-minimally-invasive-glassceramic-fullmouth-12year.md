@@ -11,7 +11,7 @@ source_collection: external
 
 ## Three-line Summary
 
-전악 최소침습 유리세라믹 수복 전향적코호트(n=20, 439개 수복물, 최대 12.4년): 5년 생존율 96.6%(수복물)/86.4%(환자)
+전악 최소침습 유리세라믹 수복 후향적 코호트(n=20, 439개 수복물, 최대 12.4년): 5년 생존율 96.6%(수복물)/86.4%(환자)
 
 탈락 및 파절 3%
 
@@ -19,7 +19,7 @@ source_collection: external
 
 ## 세줄요약
 
-전악 최소침습 유리세라믹 수복 전향적코호트(n=20, 439개 수복물, 최대 12.4년): 5년 생존율 96.6%(수복물)/86.4%(환자)
+전악 최소침습 유리세라믹 수복 후향적 코호트(n=20, 439개 수복물, 최대 12.4년): 5년 생존율 96.6%(수복물)/86.4%(환자)
 
 탈락 및 파절 3%
 
@@ -31,7 +31,7 @@ source_collection: external
 - **Year**: 2025
 - **Journal**: Journal of Prosthetic Dentistry 2025
 - **DOI**: 10.1016/j.prosdent.2024.12.001
-- **Study type**: prospective
+- **Study type**: retrospective (patients treated 2009–2017, recalled for examination)
 - **Category**: prosthetic-materials
 
 ## 2. Key Contributions
@@ -42,7 +42,7 @@ source_collection: external
 - Patient-reported: VAS esthetics 9.5/10, function 9.3/10
 
 ## 3. Methodology and Architecture
-Prospective cohort (n=20 patients, 439 restorations) evaluating minimally invasive glass-ceramic full-mouth rehabilitation over up to 12 years. Restoration types: lithium disilicate (79.7%), feldspathic porcelain (17.5%), leucite (2.7%). Design: partial coverage (35.3%), full-contour (31.2%), veneers (27.8%), onlays (4.6%), inlays (1.1%). Mean follow-up 4.5 years (max 12.4yr). Kaplan-Meier 5-year survival: 96.6% (restoration), 86.4% (patient). Technical complications 3% (chipping n=5, retention loss n=7). Biological complications 4.3%. Patient satisfaction: esthetics VAS 9.5, function VAS 9.3.
+Retrospective cohort (n=20 patients, 439 restorations) evaluating minimally invasive glass-ceramic full-mouth rehabilitation over up to 12 years. Restoration types: lithium disilicate (79.7%), feldspathic porcelain (17.5%), leucite (2.7%). Design: partial coverage (35.3%), full-contour (31.2%), veneers (27.8%), onlays (4.6%), inlays (1.1%). Mean follow-up 4.5 years (max 12.4yr). Kaplan-Meier 5-year survival: 96.6% (restoration), 86.4% (patient). Technical complications 3% (chipping n=5, retention loss n=7). Biological complications 4.3%. Patient satisfaction: esthetics VAS 9.5, function VAS 9.3.
 
 ## 4. Key Results and Benchmarks
 - 5-year restoration survival 96.6%, patient-level 86.4% (Kaplan-Meier)
