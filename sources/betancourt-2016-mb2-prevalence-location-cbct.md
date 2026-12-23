@@ -2,7 +2,7 @@
 title: "Prevalence and location of the secondary mesiobuccal canal in 1,100 maxillary molars using cone beam computed tomography"
 authors: Pablo Betancourt, Pablo Navarro, Gonzalo Muñoz, Ramón Fuentes
 year: 2016
-doi: 10.1186/s12903-016-0168-1
+doi: 10.1186/s12880-016-0168-2
 category: [endodontics/anatomy]
 pdf_path: /Users/oracleneo/llm-wiki/papers/betancourt-2016-mb2-prevalence-location-cbct.pdf
 pdf_filename: betancourt-2016-mb2-prevalence-location-cbct.pdf
@@ -30,7 +30,7 @@ MB2 존재율: 제1대구치 69.82%(여성↑, p=0.005), 제2대구치 46.91%(�
 단일 인구(칠레) 한계; 마이크로CT 검증 없는 CBCT 해상도 제한; 측정 단면 위치에 따라 존재율 변동 가능.
 
 ## 1. Document Information
-- BMC Oral Health 16:47 (2016)
+- BMC Medical Imaging 16:66 (2016)
 - Universidad de La Frontera, Temuco, Chile
 - Open Access, CC-BY 4.0
 
