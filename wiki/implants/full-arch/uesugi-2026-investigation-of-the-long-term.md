@@ -21,7 +21,7 @@ relations:
 > [!summary] 한국어 핵심요약
 > - **핵심 명제**: 일본인 203명, 923임플란트(지그 323 + 컨벤 600) 3-13년 추적 — **지그 생존율 95.9%(임플란트 레벨), 컨벤 98.7%(p=0.0178)**; **구개측 플랫폼 18배 위험(HR 18.2)**, **전신질환 15배 위험(HR 14.9)**
 > - **연구 규모**: 203명(남 108, 여 95), 평균 8.3년 추적, 즉각 부하 all-on-four 프로토콜(Malo + AGA), Nobel Biocare 지그 시스템 3종
-> - **실패 패턴**: 지그 11개 실패(9명) 중 **6개가 상악동염(67%)** — 구개측/능선 플랫폼 집중; 컨벤 7개 실패(4명)
+> - **실패 패턴**: 지그 실패 9명(11개) 중 **6명이 상악동염(67%)** — 구개측/능선 플랫폼 집중; 컨벤 7개 실패(4명)
 > - **다변량 콕스**: 구개측 플랫폼(HR 18.18, p=0.026), 전신질환 보유(HR 14.87, p=0.012) — 실패 건수 적어 탐색적 해석 필요
 > - **임상 시사점**: 구개측 플랫폼 회피(전정/능선 선호), 전신질환(특히 순환기) 환자 철저 관리, 평생 3-6개월 유지관리 필수
 
@@ -37,7 +37,7 @@ Long-term all-on-four with zygomatic implants shows high but inferior survival v
 
 일본인 203명, 지그+컨벤 923임플란트, all-on-four 즉각부하 3-13년(평균 8.3년) 생존 분석.
 
-지그 95.9% vs 컨벤 98.7%(임플란트 레벨 유의차); 구개측 플랫폼 92.5%(HR 18.2), 전신질환 환자 HR 14.9; 실패 11개 중 6개 상악동염(구개/능선 집중).
+지그 95.9% vs 컨벤 98.7%(임플란트 레벨 유의차); 구개측 플랫폼 92.5%(HR 18.2), 전신질환 환자 HR 14.9; 실패 9명(11개) 중 6명 상악동염(구개/능선 집중).
 
 구개측 플랫폼 회피가 최우선 예방; 전신질환자 평생 집중 관리; 상악동염 주 실패 모드.
 
@@ -118,8 +118,8 @@ Long-term all-on-four with zygomatic implants shows high but inferior survival v
 
 ## Key Contributions
 
-1. **Largest long-term ZI+CI cohort** (203 pts, 923 implants, up to 13 yr) in Asian population
-2. **Palatal platform = 18× failure hazard** — first multivariable quantification of platform position risk
+1. **Long-term ZI+CI cohort** (203 pts, 923 implants, up to 13 yr) in Asian population
+2. **Palatal platform = 18× failure hazard** in multivariable Cox regression (95% CI 1.4–233)
 3. **Sinusitis = dominant failure mode (67%)** — directly linked to palatal/ridge platform anatomy
 4. **Systemic disease (circulatory) = 15× patient-level hazard** — highlights medical optimization importance
 5. **CI survival excellent (98.7%)** — supports maximizing conventional implants when bone allows
