@@ -52,7 +52,7 @@ tags: [navigation, category-index, gap-grafting]
 | [[sanz-2017-bone-graft-gap-immediate-implant-rct|Effect of placing a bone replacement graft in the gap at immediately placed implants: RCT]] |
 | [[seyssens-2022-immediate-implant-socket-grafting-sr-ma|Immediate implant placement with or without socket grafting: A systematic review and meta-analysis]] |
 | [[sotomayor-julio-2026-immediate-implant-placement-infected-sites|Immediate implant placement in infected sites using the \"Roll BMP\" technique: a 3-year case report with bioinformatic analysis]] |
-| [[stagnaro-borgia-2022-immediate-implant-buccal-defect-tuberosity-rct|Immediate implants with buccal defects: tuberosity autograft vs xenograft — 1-year RCT]] |
+| [[stagnaro-borgia-2022-immediate-implant-buccal-defect-tuberosity-rct|Immediate implants with buccal defects filled with bone from the tuberosity or a xenograft: 1-year randomized trial]] |
 | [[trombelli-2024-bioarp-bone-dehiscence-immediate-implant|Biologically-oriented alveolar ridge preservation to correct bone dehiscence at immediate implant placement]] |
 | [[wang-2021-titanium-mesh-cgf-immediate-implantation-anterior|Short-Term Evaluation of Guided Bone Reconstruction with Titanium Mesh Membranes and CGF Membranes in Immediate Implantation of Anterior Maxillary Tooth]] |
 | [[zaki-2021-bone-substitute-materials-immediate-implant-sr-ma|Efficacy of bone-substitute materials use in immediate dental implant placement: A systematic review and meta-analysis]] |
