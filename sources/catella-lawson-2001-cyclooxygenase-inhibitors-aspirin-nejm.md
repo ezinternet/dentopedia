@@ -13,15 +13,15 @@ source_collection: external
 
 Pharmacodynamic crossover study in healthy volunteers testing whether concurrent NSAIDs (ibuprofen, rofecoxib, diclofenac, acetaminophen) interfere with low-dose aspirin 81 mg antiplatelet efficacy, assessed via serum thromboxane B2 (TXB2) and platelet aggregation.
 
-Ibuprofen 400 mg taken 2 hours before aspirin significantly blocked aspirin's irreversible COX-1 acetylation (TXB2 inhibition lost, platelet aggregation not suppressed); rofecoxib, diclofenac, and acetaminophen did not interfere; aspirin taken before ibuprofen fully preserved the antiplatelet effect.
+Ibuprofen 400 mg taken 2 hours before aspirin significantly blocked aspirin's irreversible COX-1 acetylation (TXB2 inhibition lost, platelet aggregation not suppressed); rofecoxib, diclofenac, and acetaminophen did not interfere; aspirin taken 2 h before a single daily ibuprofen dose preserved the antiplatelet effect, but with ibuprofen three times daily the effect was blocked even though aspirin came first.
 
-In patients on low-dose aspirin for cardiovascular protection, concurrent ibuprofen may abolish the cardioprotective benefit; timing (aspirin first, ibuprofen 2 h later) is the critical clinical variable.
+In patients on low-dose aspirin for cardiovascular protection, concurrent ibuprofen may abolish the cardioprotective benefit; taking aspirin first protects only when ibuprofen is a single daily dose.
 
 ## 세줄요약
 
 건강한 지원자 대상 교차설계 약력학 연구로, 이부프로펜·로페콕시브·디클로페낙·아세트아미노펜이 저용량 아스피린(81 mg)의 항혈소판 효과(혈청 TXB2·혈소판 응집)에 미치는 영향을 평가.
 
-이부프로펜 400 mg을 아스피린 2시간 전에 복용하면 COX-1 불가역적 아세틸화가 차단되어 항혈소판 효과 소실; 로페콕시브·디클로페낙·아세트아미노펜은 간섭 없음; 아스피린을 먼저 복용하면 이부프로펜 후속 복용에도 항혈소판 효과 완전 보존.
+이부프로펜 400 mg을 아스피린 2시간 전에 복용하면 COX-1 불가역적 아세틸화가 차단되어 항혈소판 효과 소실; 로페콕시브·디클로페낙·아세트아미노펜은 간섭 없음; 아스피린을 먼저 복용하면 이부프로펜 하루 1회일 때만 효과가 보존되고, 하루 3회 복용하면 아스피린을 먼저 먹어도 차단.
 
 심혈관 보호 목적으로 저용량 아스피린을 복용하는 환자에서 이부프로펜 병용이 보호 효과를 소실시킬 수 있으며, 복용 순서(아스피린 선행, 이부프로펜 2시간 후)가 핵심 임상 변수.
 
@@ -34,7 +34,7 @@ In patients on low-dose aspirin for cardiovascular protection, concurrent ibupro
 
 ## 2. Key Contributions
 - First rigorously controlled human study to demonstrate pharmacodynamic interaction between ibuprofen and low-dose aspirin at the COX-1 active site
-- Showed that the interaction is critically dependent on the **order of administration**: ibuprofen before aspirin blocks acetylation; aspirin before ibuprofen preserves full antiplatelet effect
+- Showed that the interaction is critically dependent on the **order of administration**: ibuprofen before aspirin blocks acetylation; aspirin before a single daily ibuprofen dose preserves it, but not with ibuprofen three times daily
 - Demonstrated that a selective COX-2 inhibitor (rofecoxib 25 mg) does NOT interfere with aspirin's antiplatelet action
 - Confirmed that diclofenac (delayed-release 75 mg BID) and acetaminophen (1000 mg) likewise do not antagonize aspirin
 - Clinical implication: in patients on aspirin for cardioprotection, concurrent ibuprofen may abolish the cardiovascular benefit
