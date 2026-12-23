@@ -22,7 +22,7 @@ SR+MA of 21 RCTs (n=970) comparing clear aligners vs fixed appliances in simple 
 
 No significant difference in occlusal outcomes (ABO-OGS, LII, PAR); CA significantly better on plaque index (MD −0.76), gingival index (MD −0.61), bleeding index (MD −0.71), and 6-month QoL (MD −4.37).
 
-CA is equivalent to fixed appliances for occlusal correction in simple malocclusions and shows a consistent periodontal/QoL advantage, but the evidence is limited to non-extraction cases and most RCTs carry unclear risk of bias.
+CA did not differ significantly from fixed appliances for occlusal correction in simple malocclusions and shows a consistent periodontal/QoL advantage, but the evidence is limited to non-extraction cases and most RCTs carry unclear risk of bias.
 
 ## 세줄요약
 
@@ -30,7 +30,7 @@ RCT 21편 SR+MA(n=970) — 단순 비발치 부정교합에서 CA vs FA를 비�
 
 교합결과(ABO/LII/PAR)는 군간 유의차 없음; CA는 치태지수(MD −0.76)·치은지수(MD −0.61)·출혈지수(MD −0.71)·6개월 QoL(MD −4.37) 모두 유의하게 우월.
 
-단순 비발치 부정교합에서 CA는 교합 효과가 동등하고 치주·QoL 이점이 있으나, 복잡·발치 증례로의 일반화는 제한되며 대부분 RCT의 비뚤림 위험이 불명확하다.
+단순 비발치 부정교합에서 CA는 교합 효과에 유의차가 없고 치주·QoL 이점이 있으나, 복잡·발치 증례로의 일반화는 제한되며 대부분 RCT의 비뚤림 위험이 불명확하다.
 
 ## 1. Document Information
 
@@ -43,11 +43,11 @@ RCT 21편 SR+MA(n=970) — 단순 비발치 부정교합에서 CA vs FA를 비�
 
 - RCT-only restriction (RoB 2) raises evidence bar vs mixed-design SRs.
 - Quantifies periodontal advantage of CA with pooled effect sizes.
-- Confirms occlusal-outcome equivalence in simple non-extraction cases.
+- No significant occlusal-outcome difference in simple non-extraction cases.
 
 ## 3. Methodology and Architecture
 
-EMBASE/Medline/Cochrane/LILACS/WoS/EBMR to Oct 2024; RCTs only; RoB 2. 600 records -> 21 RCTs, 970 participants. MA (RevMan 5.4) feasible for secondary outcomes only.
+RCTs only (databases, dates and tools are not in the held abstract). 600 records -> 21 RCTs, 970 participants. MA feasible for secondary outcomes only.
 
 ## 4. Key Results and Benchmarks
 
