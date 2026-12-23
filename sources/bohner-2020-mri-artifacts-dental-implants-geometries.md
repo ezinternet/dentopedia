@@ -28,9 +28,9 @@ First paper in the new `radiology/mri` category together with its sibling on cer
 - **Institution**: Department of Cranio-Maxillofacial Surgery, Muenster University Hospital, Germany; University of São Paulo, Brazil; RWTH Aachen University, Germany
 
 ## 2. Key Contributions
-- First controlled ex vivo comparison isolating implant GEOMETRY (diameter x height: 3.3x8, 4.1x8, 4.1x14 mm) as an independent factor in MRI artifact magnitude, alongside material.
+- Controlled ex vivo comparison isolating implant GEOMETRY (diameter x height: 3.3x8, 4.1x8, 4.1x14 mm) as an independent factor in MRI artifact magnitude, alongside material.
 - Quantified titanium vs zirconia artifact extent at 3T T1W — titanium ~7x larger artifact zone (2.57 vs 0.37 mm) with high intrarater reliability (Cronbach's alpha 0.92).
-- Demonstrated geometry does NOT affect artifact extent (p=0.43), contradicting the extrapolation from larger fixation-screw data (Ganapathi 2002) that longer implants would produce longer artifacts.
+- Demonstrated geometry does NOT affect artifact extent (p=0.43), unlike the larger fixation-screw data (Ganapathi 2002) that longer implants would produce longer artifacts.
 
 ## 3. Methodology and Architecture
 - **Design**: Ex vivo bench/experimental study (porcine rib bone specimens)
