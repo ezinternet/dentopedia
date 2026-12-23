@@ -59,5 +59,5 @@ PRISMA-guided umbrella review of systematic reviews on coronectomy root migratio
 ## Related Papers
 
 - [[oral-surgery/third-molar/di-spirito-2025-re-intervention-rate-timing-indications]] — that umbrella review gives root migration 12.20% and re-intervention 4.45%; this one details migration itself (likely overlapping primary studies)
-- [[oral-surgery/third-molar/peixoto-2024-coronectomy-benefits-lower-third-molar-sr-ma]] — SR+MA reporting ~2-3 mm/2 yr migration, consistent with the 2-4 mm range here
+- [[oral-surgery/third-molar/peixoto-2024-coronectomy-benefits-lower-third-molar-sr-ma]] — SR+MA of 42 observational studies: lower IAN injury odds, higher reintervention odds after coronectomy (its abstract gives no migration distance)
 - [[oral-surgery/third-molar/cervera-espert-2016-coronectomy-mandibular-third-molar-sr]] — earlier SR+MA (~2 mm/2 yr migration)
