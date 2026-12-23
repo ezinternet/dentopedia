@@ -14,12 +14,12 @@ This systematic review and meta-analysis directly quantifies how autograft donor
 
 ## Three-line Summary
 This systematic review and meta-analysis (23 studies, 14 for meta-analysis) compared implant survival rates and donor site complications between iliac crest bone grafts (ICG) and intraoral bone grafts (IOG) for dental implant placement, following PRISMA guidelines with PROSPERO registration.
-Intraoral grafts consistently outperformed iliac crest grafts at all timepoints: 6-month (98.4% vs. 95.8%), 12-month (98.4% vs. 97.0%), 24-month (98.2% vs. 85.9%), 60-month (91.5% vs. 90.0%), and 120-month (95.2% vs. 88.8%), all p<0.001; iliac crest grafts also carried higher rates of donor site complications including pain, gait disturbance, and sensory disturbance.
+Pooled implant survival was higher for intraoral than iliac crest grafts at all timepoints: 6-month (98.4% vs. 95.8%), 12-month (98.4% vs. 97.0%), 24-month (98.2% vs. 85.9%), 60-month (91.5% vs. 90.0%), and 120-month (95.2% vs. 88.8%), all p<0.001; the 24-month intraoral figure excludes one study (Johansson 2010) and was 76.3%, below iliac crest, before that exclusion, and the 120-month figures rest on one study per arm; iliac crest grafts also carried higher rates of donor site complications including pain, gait disturbance, and sensory disturbance.
 Intraoral autografts are superior to iliac crest grafts for implant survival and morbidity, though evidence robustness is limited by a small number of high-quality studies and heterogeneous complication reporting.
 
 ## 세줄요약
 본 체계적 문헌고찰 및 메타분석(23개 연구, 14개 메타분석)은 PRISMA 지침과 PROSPERO 등록을 따르며 임플란트 식립을 위한 장골능 골이식 (Iliac Crest Graft, ICG)과 구강내 골이식 (Intraoral Bone Graft, IOG) 간의 임플란트 생존율과 공여부 합병증을 비교했다.
-구강내 골이식은 모든 추적 기간에서 일관되게 우수했다: 6개월(98.4% vs 95.8%), 12개월(98.4% vs 97.0%), 24개월(98.2% vs 85.9%), 60개월(91.5% vs 90.0%), 120개월(95.2% vs 88.8%), 모두 p<0.001; 장골능 이식에서 통증, 보행 장애, 감각 장애 등 공여부 합병증이 더 빈번히 보고됐다.
+통합 임플란트 생존율은 모든 시점에서 구강내 골이식이 높았다: 6개월(98.4% vs 95.8%), 12개월(98.4% vs 97.0%), 24개월(98.2% vs 85.9%), 60개월(91.5% vs 90.0%), 120개월(95.2% vs 88.8%), 모두 p<0.001; 단 24개월 구강내 수치는 연구 1편(Johansson 2010)을 뺀 값이고 제외 전에는 76.3%로 장골능보다 낮았으며, 120개월은 군당 1편뿐; 장골능 이식에서 통증, 보행 장애, 감각 장애 등 공여부 합병증이 더 빈번히 보고됐다.
 구강내 자가골이식이 임플란트 생존율과 이환율에서 장골능 이식보다 우수하나, 고품질 연구 수 부족과 합병증 보고의 이질성으로 근거 견고성이 제한된다.
 
 ## 1. Document Information
@@ -59,7 +59,7 @@ Intraoral autografts are superior to iliac crest grafts for implant survival and
 | 60 months | 90.0% (CI: 81.3–94.9) | 91.5% (CI: 31.8–99.6) | <0.001 |
 | 120 months | 88.8% (CI: 79.8–94.0) | 95.2% (CI: 84.6–98.6) | <0.001 |
 
-Most striking difference at 24 months: 12.3 percentage-point gap favoring IOG.
+24 months: 12.3 percentage-point gap favoring IOG after excluding Johansson 2010; before exclusion IOG was 76.3%, below ICG. 60-month IOG 95% CI 31.8–99.6%; 120 months rests on one study per arm.
 
 ## 5. Limitations and Future Work
 - Small number of high-quality studies limits robustness of findings
