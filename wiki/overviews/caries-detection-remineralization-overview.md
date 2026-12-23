@@ -22,7 +22,7 @@ relations:
 > - 핵심 명제: 우식 탐지·예방·관리 SR/SR+MA 8편을 **탐지·백색반점(WSL)·재광화·근관거리(root caries) 우식·2차 우식** 5축으로 통합한 결정 ladder.
 > - **탐지**: DIAGNOdent Pen이 가장 민감(민감도 0.81–0.89), 교합면 방사선은 0–0.29로 거의 무용 (Foros 2021 SR+MA). 따라서 "교합면 우식은 방사선으로 잡는다"는 오판 — 시진+ICDAS+DIAGNOdent 위주.
 > - **ICDAS**: 재현성 pooled >0.65, SROC D1 >0.75로 임상 표준 (Ekstrand 2018 SR, 54편). 코드 1–2 = 재광화 영역, 3 이상 = 수복 고려.
-> - **백색반점(White Spot Lesion, WSL)**: 외관 개선은 레진 침투(resin infiltration, Icon)가 NMA 최상위 — 불소 바니시 대비 표준화평균차(SMD) 1.24 우위 (Xie 2023 NMA, Bourouni 2021). 교정 후 WSL·불소증에도 효과.
+> - **백색반점(White Spot Lesion, WSL)**: 레진 침투(resin infiltration, Icon)와 P11-4+불소 바니시가 NMA 최상위(SUCRA 88.7%·89.7%, 둘 다 불소 바니시보다 유의하게 우수; Xie 2023). 레진 침투는 무처치 대비 표준화평균차(SMD) 1.24, 불소 바니시 대비 DIAGNOdent MD 4.76 (Bourouni 2021). 교정 후 WSL·불소증에도 효과.
 > - **재광화**: 불소 + CPP-ACP 병용이 가장 효과적; 유치는 불소 바니시/겔과 CPP-ACP 모두 유의하나 방법 간 차이 없음(NS) — 환자 협조도 위주 선택 (Malcangi 2023, Ancira-Gonzalez 2018).
 > - **근관거리(root) 우식**: 9개 RCT NMA에서 재료·접착 전략 간 통계적 차이 없음 (Schmidt 2024). 실무는 접근성·경부 민감도·구강위생으로 선택; 고령 hyposalivation 시 GIC 우선.
 > - **2차 우식 예방**: GIC = 레진 ≥ 아말감 (Ge 2023 SR+MA, 64 RCT). 고위험·저협조 환자엔 GIC 불소 방출 이점(ART) 활용.
@@ -32,7 +32,7 @@ relations:
 
 ## Three-line Summary
 
-Synthesis of 8 caries SR/SR+MAs across 5 axes: for detection, DIAGNOdent Pen achieves sensitivity 0.81–0.89 while occlusal radiography is near-useless (0–0.29; Foros 2021 SR+MA), and ICDAS is the clinical standard (pooled ICC >0.65, SROC D1 >0.75; Ekstrand 2018 SR, 54 papers); for white spot lesion (WSL) esthetics, resin infiltration (Icon) is NMA top-ranked — SMD 1.24 over fluoride varnish (Xie 2023); for remineralization, fluoride + CPP-ACP combination is most effective.
+Synthesis of 8 caries SR/SR+MAs across 5 axes: for detection, DIAGNOdent Pen achieves sensitivity 0.81–0.89 while occlusal radiography is near-useless (0–0.29; Foros 2021 SR+MA), and ICDAS is the clinical standard (pooled ICC >0.65, SROC D1 >0.75; Ekstrand 2018 SR, 54 papers); for white spot lesion (WSL) esthetics, resin infiltration (Icon) and P11-4 + fluoride varnish are top-ranked in the NMA (SUCRA 88.7% and 89.7%; Xie 2023), and resin infiltration beats no treatment by SMD 1.24 (Bourouni 2021); for remineralization, fluoride + CPP-ACP combination is most effective.
 
 For root caries, 9-RCT NMA shows no statistical winner among restorative/adhesive strategies (Schmidt 2024) — select by access, hypersensitivity, and hygiene; for secondary caries prevention, GIC = composite ≥ amalgam (Ge 2023 SR+MA, 64 RCTs); adjunct SDF + sealant combination ranks top for lesion arrest/reversal (Urquhart 2019 ADA NMA); fissure sealant vs fluoride varnish for 1st molars is equivalent in dentin caries at high population prevalence, with fluoride varnish cost-effective in mass-screening contexts (Chestnutt 2017 RCT).
 
@@ -40,7 +40,7 @@ Clinical takeaway: radiographs alone miss up to 71–100% of incipient occlusal 
 
 ## 세줄요약
 
-우식 탐지·예방·관리 SR/SR+MA 8편 5축 통합: 탐지 — DIAGNOdent Pen 민감도 0.81–0.89(최고) vs 교합면 방사선 0–0.29(거의 무용; Foros 2021); ICDAS 임상 표준(ICC >0.65; Ekstrand 2018); 백색반점(White Spot Lesion, WSL) 외관 — 레진 침투(Resin Infiltration, Icon)가 NMA 최상위(불소 바니시 대비 SMD 1.24; Xie 2023).
+우식 탐지·예방·관리 SR/SR+MA 8편 5축 통합: 탐지 — DIAGNOdent Pen 민감도 0.81–0.89(최고) vs 교합면 방사선 0–0.29(거의 무용; Foros 2021); ICDAS 임상 표준(ICC >0.65; Ekstrand 2018); 백색반점(White Spot Lesion, WSL) 외관 — 레진 침투(Resin Infiltration, Icon)와 P11-4+불소 바니시가 NMA 최상위(SUCRA 88.7%·89.7%; Xie 2023), 레진 침투는 무처치 대비 SMD 1.24(Bourouni 2021).
 
 재광화 = 불소 + CPP-ACP 병용이 최선; 근관거리(root) 우식 수복 전략 간 통계적 winner 없음(Schmidt 2024 NMA, 9 RCT) — 접근성·민감도·위생으로 선택; 2차 우식 예방 = GIC ≥ 레진 ≥ 아말감 (Ge 2023 SR+MA, 64 RCT); SDF+실란트 병용이 병소 정지·역전 최상위권(Urquhart 2019 ADA NMA).
 
@@ -53,7 +53,7 @@ Clinical takeaway: radiographs alone miss up to 71–100% of incipient occlusal 
 핵심 명제 6개:
 1. **탐지 — DIAGNOdent Pen이 가장 민감(0.81–0.89), 방사선 교합면 0–0.29로 매우 낮음** — Foros 2021 SR+MA. [확인]
 2. **ICDAS — 재현성 pooled >0.65, SROC D1 >0.75; 임상 표준** — Ekstrand 2018 SR (54편). [확인]
-3. **WSL 외관 개선 — Resin infiltration이 NMA 최상위; 불소 바니시 대비 SMD 1.24 우위** — Xie 2023 NMA, Bourouni 2021 SR+MA. [확인]
+3. **WSL 외관 개선 — Resin infiltration과 P11-4+불소 바니시가 NMA 최상위; 레진 침투는 무처치 대비 SMD 1.24, 불소 바니시 대비 MD 4.76** — Xie 2023 NMA, Bourouni 2021 SR+MA. [확인]
 4. **재광화 — 불소 + CPP-ACP 병용이 가장 효과적; 유치는 불소 바니시·겔과 CPP-ACP 모두 유의** — Malcangi 2023 SR, Ancira-Gonzalez 2018 SR. [확인]
 5. **근관거리 우식 — 9개 RCT NMA에서 통계적 winner 없음; 2/3-step etch-and-rinse + 레진이 weak trend** — Schmidt 2024 NMA. [확인]
 6. **2차 우식 예방 — GIC = 레진 ≥ 아말감(64개 RCT MA)** — Ge 2023 SR+MA. [확인]
@@ -79,8 +79,8 @@ Clinical takeaway: radiographs alone miss up to 71–100% of incipient occlusal 
 
 | Spine paper | Evidence | Key finding |
 |---|---|---|
-| [[caries/xie-2023-white-spot-lesion-therapies-sr-nma]] | sr+nma | 4 치료법 — Resin infiltration optical 개선 최상위 |
-| [[caries/bourouni-2021-resin-infiltration-white-spot-sr-ma]] | sr+ma | 교정후/비교정 WSL + 불소증 — 불소 바니시 대비 SMD 1.24 우위 |
+| [[caries/xie-2023-white-spot-lesion-therapies-sr-nma]] | sr+nma | 7개 군 — P11-4+FV(SUCRA 89.7%)·Resin infiltration(88.7%) 최상위 |
+| [[caries/bourouni-2021-resin-infiltration-white-spot-sr-ma]] | sr+ma | 교정후/비교정 WSL + 불소증 — 무처치 대비 SMD 1.24, 불소 바니시 대비 MD 4.76 |
 
 **임상 ladder (WSL)**:
 1. **활성 평가** — opaque white(활성) vs glossy(비활성).
