@@ -18,14 +18,14 @@ In vitro study (Braz Oral Res 2016; UNESP/UFSM) evaluated Y-TZP ground at three 
 
 Grinding increased monoclinic phase content and characteristic flexural strength via compressive surface stress, but no correlation was found between surface roughness and flexural strength; heat treatment reversed the monoclinic-to-tetragonal transformation back to a controlled level.
 
-Clinically, a coarse-to-fine grinding sequence is recommended for final surface quality, and post-heavy-grinding heat treatment is indicated when minimizing monoclinic phase content is a concern.
+The authors note that finer-grit burs give a smoother surface when zirconia must be adjusted; heat treatment is an option when the amount of monoclinic phase is a concern.
 
 ## 세줄요약
 in-vitro(Braz Oral Res 2016; UNESP/UFSM): Y-TZP를 3종 입도(200·160·25 μm)로 연삭 후 열처리(1200°C, 2h) 유무에 따른 단사정 상 함량과 굴곡강도 평가.
 
 연삭은 단사정 상 함량과 특성강도를 증가시켰으나(압축응력 유발) 표면조도-굴곡강도 상관 없음; 열처리는 단사정상을 정방정상으로 역변환해 제어 수준으로 복귀.
 
-임상적으로 조립→세립 순서 마감이 최적 표면질 달성에 권장되며, 과도한 연삭 후에는 단사정 상 과잉이 우려될 때 열처리 추가가 유익하다.
+저자들은 지르코니아 조정 시 고운 입자의 버가 더 매끄러운 표면을 만든다고 했으며, 단사정상 양이 우려될 때는 열처리를 고려할 수 있다고 보았다.
 
 ## Summary
 UNESP/UFSM study demonstrating that grinding Y-TZP increases monoclinic phase and characteristic strength, but heat treatment at 1200°C reverses the monoclinic transformation. Provides guidance for laboratory handling of ground zirconia.
