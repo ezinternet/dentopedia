@@ -3,7 +3,7 @@ title: "National-level Dental Radiological Dose Management"
 authors: Ju Hee Kang
 year: 2024
 date: 2024-04-01
-doi: null
+doi: 10.22974/jkda.2024.62.2.006
 source: kang-2024-national-dental-radiological-dose-management.md
 category: [radiology]
 evidence_level: narrative-review
