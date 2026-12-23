@@ -137,7 +137,7 @@ notes: |
   </div>
 
   <p class="cite" style="text-align:center">
-    근거: Omar 2026 (DOI 10.1186/s12903-026-07710-2) · Ali 2023 · Saravi 2021 · Aswal 2023 · Kwon 2024 · Souza 2021 · Basheer 2026 · Fouda 2025 (DOI 10.1111/jopr.14061) ·
+    근거: Omar 2026 (DOI 10.1186/s12903-026-07710-2) · Lampl 2023 · Saravi 2021 · Aswal 2023 · Kwon 2024 · Souza 2021 · Basheer 2026 · Fouda 2025 (DOI 10.1111/jopr.14061) ·
     이 도구는 임상 판단 보조이며 개별 환자·재료 선택을 대체하지 않습니다.
   </p>
 </div>
@@ -201,13 +201,13 @@ const DATA = [
   cite:'Fouda 2025, J Prosthodont'
 },
 {
-  id:'general-failure', label:'CAD/CAM 수복물 일반 실패 원인 (전체)',
+  id:'general-failure', label:'CAD/CAM 수복물 장기 생존·성공률 (전체)',
   confidence:'sr+ma',
-  mill:{title:'파절 (전체 실패의 55%)', num:'55%', sub:'두께 &lt;1.5mm(교합면) 시 위험 유의 증가'},
-  print:{title:'탈락 (debonding)', num:'20%', sub:'접착 프로토콜 미준수와 연관'},
-  threshold:'가공법(밀링/프린팅) 무관하게 재료 두께·접착 프로토콜이 실패의 핵심 변수',
-  verdict:'tie', verdictText:'적정 두께(≥1.5mm 교합면) + 엄격 접착 프로토콜이 가공법보다 실패 예방에 결정적',
-  cite:'Ali 2023, SR+MA'
+  mill:{title:'추정 생존율', num:'85.6–100%', sub:'5년 기준 · 10년 71–100% (가공법 구분 없음)'},
+  print:{title:'추정 성공률', num:'74.2–92.8%', sub:'5년 기준 · 10년 33.3–85.5% (가공법 구분 없음)'},
+  threshold:'RCT 9편 + 전향 연구 6편. 초록에는 실패 유형·두께별 수치가 없음',
+  verdict:'tie', verdictText:'밀링과 프린팅을 비교한 자료가 아님 — 최소 두께는 재료별 제조사 지침을 따를 것',
+  cite:'Lampl 2023, SR+MA'
 },
 ];
 
