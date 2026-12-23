@@ -18,29 +18,29 @@ tags: [antibiotic-prophylaxis, infective-endocarditis, IE, AHA, NICE, dental-pro
 
 SR+MA (JAMA Cardiology 2024, n=1,152,345 IE cases) risk-stratified analysis of antibiotic prophylaxis efficacy after invasive dental procedures across high-, moderate-, low-, and unknown-risk cardiac patient groups.
 
-Prophylaxis significantly reduces IE incidence only in high-risk patients (prosthetic valves, prior IE, certain congenital heart disease, cardiac transplant with valvulopathy); no significant effect in moderate, low, or unknown risk groups.
+Prophylaxis significantly reduces IE incidence only in high-risk patients (prosthetic valves, prior IE, certain congenital heart disease, cardiac transplant with valvulopathy); no association was found in low/unknown-risk groups, and data for moderate-risk patients were insufficient.
 
-Empirically supports AHA 2007/2017 and NICE 2008 high-risk-only prophylaxis policy; 90%+ of patients under old universal prophylaxis recommendations would derive no measurable IE benefit.
+Supports the AHA and ESC recommendations to reserve prophylaxis for high-risk patients (pooled RR 0.41, 95% CI 0.29–0.57); NICE 2008, by contrast, had advised against routine prophylaxis altogether.
 
 ## 세줄요약
 
 SR+MA (JAMA Cardiology 2024, n=1,152,345 IE 사례): 침습적 치과시술 후 항생제 예방 효과를 고위험·중간위험·저위험·불명 위험 심장질환군으로 층화 분석.
 
-항생제 예방이 IE 발생 유의하게 감소시키는 것은 고위험군(인공판막, 과거 IE, 특정 선천성 심장병, 이식 후 판막병)에서만; 나머지 위험군에서는 유의하지 않음.
+항생제 예방이 IE 발생 유의하게 감소시키는 것은 고위험군(인공판막, 과거 IE, 특정 선천성 심장병, 이식 후 판막병)에서만; 저위험·불명 위험군에서는 연관 없음, 중간위험군은 자료 부족.
 
-AHA 2007/2017·NICE 2008의 고위험군 한정 권고를 대규모 데이터로 실증 지지; 과거 전체예방 권고 하의 환자 90% 이상은 실질적 IE 예방 이득 없음.
+AHA·ESC의 고위험군 한정 권고를 지지(통합 상대위험도 RR 0.41, 95% CI 0.29–0.57); NICE 2008은 고위험군 한정이 아니라 예방 자체를 권고하지 않았다.
 
 ## Summary
-Largest SR+MA to date on dental antibiotic prophylaxis for infective endocarditis (IE) prevention, including data on 1,152,345 IE cases. Stratifies analysis by patient IE risk category (high vs moderate vs low/unknown) — a critical methodological choice given the long debate over whom prophylaxis benefits.
+SR+MA of dental antibiotic prophylaxis for infective endocarditis (IE) prevention: 30 studies, including data on 1,152,345 IE cases. Stratifies analysis by patient IE risk category (high vs moderate vs low/unknown) — a critical methodological choice given the long debate over whom prophylaxis benefits.
 
-The headline: antibiotic prophylaxis significantly reduces IE incidence *only* in high-risk patients (prosthetic valves, history of IE, congenital heart disease, valvular disease post heart transplant). For moderate-risk and low-risk patients, no significant prophylactic effect was detected at population scale.
+The headline: antibiotic prophylaxis significantly reduces IE incidence *only* in high-risk patients (prosthetic valves, history of IE, congenital heart disease, valvular disease post heart transplant). No association was found in low/unknown-risk patients; data were insufficient for moderate-risk patients.
 
-[확인] This evidence supports the modern AHA 2007/2017 and NICE 2008 positions limiting prophylaxis to high-risk patients only and aligns with the long-running trend of reducing unnecessary antibiotic exposure in dentistry.
+This evidence supports the AHA and ESC positions limiting prophylaxis to high-risk patients and aligns with the long-running trend of reducing unnecessary antibiotic exposure in dentistry.
 
 ## Key Contributions
-- Definitive risk-stratified meta-analysis settling decades of debate over universal vs targeted prophylaxis.
-- Population scale (1.15M cases) gives statistical power that prior smaller reviews lacked.
-- Anchors the antibiotic stewardship case in dentistry: 90%+ of patients on the old "universal prophylaxis" recommendations would derive no IE benefit.
+- Risk-stratified meta-analysis of targeted prophylaxis.
+- Large case base (1.15M IE cases).
+- Relevant to antibiotic stewardship in dentistry: no association was found outside the high-risk group.
 
 ## Methodology
 SR+MA stratified by patient IE risk category; includes observational studies given the ethical impossibility of an RCT for IE primary endpoint.
@@ -48,9 +48,9 @@ SR+MA stratified by patient IE risk category; includes observational studies giv
 ## Results
 | IE risk group | Effect of prophylaxis |
 |---|---|
-| High | Significant ↓ IE |
-| Moderate | NS |
-| Low/unknown | NS |
+| High | Significant ↓ IE (pooled RR 0.41, 95% CI 0.29–0.57) |
+| Moderate | Insufficient data |
+| Low/unknown | No association |
 
 ## Limitations
 - Observational evidence base (no RCT possible)
