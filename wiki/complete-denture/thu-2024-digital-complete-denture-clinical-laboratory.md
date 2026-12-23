@@ -28,7 +28,7 @@ Despite time savings, border-molded impressions and formal trial denture placeme
 
 ## 세줄요약
 
-PRISMA 2020 SR(1,780건 → 39편 임상연구, 2000–2022; 대부분 낮음·보통 질, RCT 7편만 양호) — 디지털 총의치 제작의 임상·기공 절차 변이를 최초로 체계적으로 매핑.
+PRISMA 2020 SR(1,780건 → 39편 임상연구, 2000–2022; 대부분 낮음·보통 질, RCT 7편만 양호) — 디지털 총의치 제작의 임상·기공 절차 변이를 체계적으로 정리.
 
 테두리형성 인상의 상악 기저부 유지력(14.5–16.1 N)은 구내스캔(6.2–6.6 N)보다 유의하게 높음(p<0.05); 디지털 워크플로우는 205–233분 절약, 그러나 합병증: 유지력 상실 37.5%, 재제작 31.3%, 압박 궤양 66.7%.
 
@@ -36,7 +36,7 @@ PRISMA 2020 SR(1,780건 → 39편 임상연구, 2000–2022; 대부분 낮음·�
 
 ## Summary
 
-This systematic review (PRISMA 2020, PROSPERO CRD42023393061) from the University of Hong Kong and University of Bern systematically maps the clinical and laboratory procedure variations across 39 clinical studies on digital complete denture fabrication published between 2000 and 2022. It is the first SR to focus specifically on *which procedures* are used (rather than simply comparing outcomes), revealing substantial heterogeneity and identifying which steps most influence clinical success.
+This systematic review (PRISMA 2020, PROSPERO CRD42023393061) from the University of Hong Kong and University of Bern systematically maps the clinical and laboratory procedure variations across 39 clinical studies on digital complete denture fabrication published between 2000 and 2022. It focuses on *which procedures* are used (rather than simply comparing outcomes), revealing substantial heterogeneity and identifying which steps most influence clinical success.
 
 Of the 39 included studies, 26 assessed definitive complete dentures, 7 assessed denture bases only, 2 assessed trial dentures, and 4 assessed digital images. The majority of included studies had poor-to-fair methodological quality; only 7 were RCTs rated fair-to-good.
 
@@ -44,7 +44,7 @@ Key finding: despite the promise of fully digital workflows, border-molded impre
 
 ## Key Contributions
 
-1. **Procedure mapping**: First comprehensive mapping of clinical and laboratory procedure variability in digital complete denture fabrication across 39 studies.
+1. **Procedure mapping**: Mapping of clinical and laboratory procedure variability in digital complete denture fabrication across 39 studies.
 2. **Impression technique impact**: Quantified retention deficit when intraoral scanning replaces border-molded impression (~60% lower retention force).
 3. **Trial denture underuse**: Only 13/39 studies performed trial denture placement, yet omitting this step is associated with higher complication rates (esthetic errors, occlusal discrepancies, extra visits).
 4. **Fabrication method parity**: Both milling (21 studies) and 3D printing (17 studies) achieve acceptable outcomes with similar patient satisfaction — material and process choice can be guided by cost/availability rather than clinical outcomes alone.
