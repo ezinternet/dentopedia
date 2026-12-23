@@ -17,7 +17,7 @@ source_collection: external
 
 ## Three-line Summary
 
-Umbrella review (PROSPERO CRD42025634487) of 25 meta-analyses (9 of RCTs, 26 of cohort/case-control observational studies, 35 total associations) examining factors associated with dental implant failure, searched Scopus/PubMed/Cochrane/Epistemonikos through June 2024.
+Umbrella review (PROSPERO CRD42025634487) of 25 articles describing 35 associations (9 from RCT meta-analyses, 26 from cohort/case-control meta-analyses) examining factors associated with dental implant failure, searched Scopus/PubMed/Cochrane/Epistemonikos through June 2024.
 
 Among RCT meta-analyses, turned-vs-anodized implants, submerged-vs-nonsubmerged healing, and bone augmentation with long-vs-short implants showed high-certainty evidence of higher failure risk; among observational meta-analyses, smoking showed highly suggestive evidence and 9 other factors (periodontal compromise, PPI therapy, Crohn's disease, bone quality II/III vs IV, immediate loading protocols, short implants, SSRI use, turned-vs-anodized) showed suggestive evidence — none reached "convincing" grade.
 
@@ -25,7 +25,7 @@ Clinical implication: smoking is the best-supported modifiable observational ris
 
 ## 세줄요약
 
-우산리뷰(Umbrella Review, PROSPERO CRD42025634487) — 메타분석 25편(RCT 메타분석 9편, 코호트·환자대조군 관찰연구 메타분석 26편, 총 35개 연관성)을 종합, Scopus/PubMed/Cochrane/Epistemonikos에서 2024년 6월까지 검색.
+우산리뷰(Umbrella Review, PROSPERO CRD42025634487) — 논문 25편, 연관성 35개(RCT 메타분석 9개, 코호트·환자대조군 메타분석 26개)을 종합, Scopus/PubMed/Cochrane/Epistemonikos에서 2024년 6월까지 검색.
 
 RCT 메타분석 중 turned vs anodized 임플란트, submerged vs nonsubmerged 치유, 장골증대+장임플란트 vs 단임플란트는 고신뢰도(high certainty)로 실패 위험 증가와 연관; 관찰연구 메타분석 중 흡연(Smoking)은 highly suggestive 등급, 나머지 9개 인자(치주염 이환·양성자펌프억제제(PPI)·크론병·II/III형 골질 vs IV형·즉시로딩·단임플란트·SSRI·turned vs anodized)는 suggestive 등급 — "convincing"(확증적) 등급은 없음.
 
