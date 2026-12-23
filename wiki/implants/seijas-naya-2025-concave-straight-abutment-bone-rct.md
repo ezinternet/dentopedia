@@ -42,9 +42,11 @@ The primary finding is that concave abutments appear to protect marginal bone pr
 
 The most clinically novel finding is the **abutment height × shape interaction**: in straight abutments, taller height is associated with more bone loss (consistent with prior literature). In concave abutments, taller height is associated with *less* bone loss — a reversed effect suggesting concave geometry confers resilience to height-related biological width challenges, possibly through improved biological width accommodation or a platform-switching-like effect.
 
+**Reading note (source-fidelity check).** The paper's regression results and its own conclusion do not agree on direction: the Results give a positive association between height and bone loss for straight abutments, while the Conclusion says greater height of straight abutments was associated with positive bone growth and calls the concave effect more complex. Treat the interaction as exploratory.
+
 ## Key Contributions
 
-1. **24-month extension** of the 6-month Pérez-Sayáns 2023 dataset — longest follow-up RCT comparing full-length straight vs. concave abutment shape on MBL
+1. **24-month extension** of the 6-month Pérez-Sayáns 2023 dataset, comparing full-length straight vs. concave abutment shape on MBL
 2. **Quantification of height × shape interaction**: straight group → height worsens MBL; concave group → height mitigates MBL (p<0.01, mixed regression)
 3. **Early protective effect confirmed**: concave advantage is already present at 8 weeks (pre-loading); interaction terms at T8wk and T6mo are significant; T24mo reaches borderline significance mesially (p=0.072) and full significance distally and on average (<0.01)
 4. Use of GAMs (generalized additive models) to visualize non-parametric height effect in addition to parametric mixed models
