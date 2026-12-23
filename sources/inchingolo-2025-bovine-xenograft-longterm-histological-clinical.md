@@ -46,7 +46,7 @@ GRADE 평가상 단기·중기 임플란트 생존·이식재 통합의 근거�
 
 ## 2. Key Contributions
 
-- First systematic review (per the authors) to specifically focus on **long-term safety and late-onset complications** of bovine-derived xenografts, rather than short-term volumetric/survival outcomes that dominate prior reviews.
+- Focuses specifically on **long-term safety and late-onset complications** of bovine-derived xenografts, rather than short-term volumetric/survival outcomes that dominate prior reviews.
 - Applies formal **GRADE** certainty-of-evidence grading across four outcome domains (implant survival, histological remodeling/graft integration, long-term complications, comparisons with autograft/porcine graft) and **ROBINS-I** risk-of-bias assessment across the 11 included non-randomized studies.
 - Synthesizes across three clinical contexts — maxillary sinus floor elevation, alveolar ridge preservation (ARP), and horizontal/vertical ridge augmentation — under a single risk-benefit framework for the same biomaterial class (DBBM).
 - Highlights the "Proteus Phenomenon" (selective publication of positive findings) as a structural bias limiting the existing bovine-xenograft literature, and calls for standardized complication reporting and long-term histological validation in future trials.
