@@ -19,7 +19,7 @@ In-vitro study (JPD 1992) comparing platinum foil vs. refractory die porcelain v
 
 Platinum foil produced significantly better vertical marginal fidelity but significantly more overcontouring; both techniques exhibited universal microleakage at the tooth–composite resin interface, with the porcelain–composite interface remaining essentially sealed; no significant correlation was found between marginal gap size and microleakage extent.
 
-The finding that gap size does not predict microleakage has direct clinical implications: minimizing the marginal gap alone does not guarantee a sealed tooth–cement interface, pointing to bond quality at the dentinal substrate as the critical variable.
+The finding that gap size does not predict microleakage has direct clinical implications: minimizing the marginal gap alone does not guarantee a sealed tooth–cement interface, so marginal fit and leakage should be judged separately.
 
 ## 세줄요약
 
@@ -31,7 +31,7 @@ The finding that gap size does not predict microleakage has direct clinical impl
 
 ## Summary
 
-Sorensen et al. (1992) conducted one of the earliest controlled in-vitro comparisons of porcelain veneer fabrication techniques with respect to marginal accuracy and sealing performance. Maxillary incisors with matched enamel quantity received uniform 0.5 mm intraenamel labial preparations. Veneers fabricated by either the platinum foil or refractory die technique were etched, silanated, and cemented with composite resin; margins were finished and polished. After thermocycling (1000×, 37°C), specimens were stained with silver nitrate, sectioned buccolingually and mesiodistally, and examined at ×250 magnification.
+Sorensen et al. (1992) conducted a controlled in-vitro comparison of porcelain veneer fabrication techniques with respect to marginal accuracy and sealing performance. Maxillary incisors with matched enamel quantity received uniform 0.5 mm intraenamel labial preparations. Veneers fabricated by either the platinum foil or refractory die technique were etched, silanated, and cemented with composite resin; margins were finished and polished. After thermocycling (1000×, 37°C), specimens were stained with silver nitrate, sectioned buccolingually and mesiodistally, and examined at ×250 magnification.
 
 The platinum foil technique produced significantly better vertical marginal fidelity but significantly more overcontouring at the margin. Both techniques exhibited microleakage universally at the tooth–composite resin interface, whereas the porcelain–composite resin interface remained essentially sealed. Critically, no significant correlation was found between the size of the marginal gap and the extent of microleakage — suggesting that microleakage at the tooth–cement interface is a material/bond property, not simply a gap-size problem.
 
@@ -46,7 +46,7 @@ The platinum foil technique produced significantly better vertical marginal fide
 
 - **Specimens**: Matched maxillary incisors (size and enamel quantity); 0.5 mm uniform intraenamel labial reduction.
 - **Groups**: Platinum foil veneers vs. refractory die veneers.
-- **Luting**: HF etching + silane + composite resin cement; margins finished and polished.
+- **Luting**: Etching (agent not specified in the held text) + silane + composite resin cement; margins finished and polished.
 - **Aging**: 37°C water storage + 1000 thermocycles.
 - **Microleakage**: Silver nitrate staining; sections imaged at ×250.
 - **Marginal measurement**: Vertical marginal gap and overcontour quantified at multiple sites per section.
