@@ -1,6 +1,6 @@
 ---
-title: "Smear Layer Removing Ability of Root Canal Irrigants: A Literature Review"
-authors: Zahed Mohammadi, Sousan Shalavi, Latif Barghi, Hamid Jafarzadeh
+title: "Smear Layer Removing Ability of Root Canal Irrigation Solutions: A Review"
+authors: Mohammadi Z, Shalavi S, Yaripour S, Kinoshita JI, Manabe A, Kobayashi M, Giardino L, Palazzi F, Sharifi F, Jafarzadeh H
 year: 2019
 date: 2019-01-01
 doi: null
@@ -14,47 +14,44 @@ tags: [smear-layer, edta, mtad, qmix, maleic-acid, hebp, nacl, chx, chelation, d
 ---
 
 ## Three-line Summary
-Narrative literature review comparing smear-layer-removing ability of root canal irrigants — EDTA, MTAD, QMix, maleic acid, citric acid, HEBP (etidronate), NaOCl, and CHX — across their chelating efficiency, surface characteristics, and clinical protocols.
 
-MTAD showed the fastest and most complete smear-layer removal (superior to EDTA in speed and completeness); QMix matched EDTA while adding antibacterial action; maleic acid 7% was comparable to EDTA 17%; HEBP demonstrated the weakest chelating action; NaOCl alone cannot remove the inorganic smear component (a chelating agent is always necessary); CHX has zero chelating action.
+Narrative review (J Contemp Dent Pract 2019;20(3):395–402; only the abstract is held) of how well root canal irrigants remove the smear layer: EDTA, MTAD, Tetraclean, citric acid, QMiX, maleic acid, phosphoric acid, HEBP and SmearClear.
 
-The standard clinical sequence (NaOCl throughout → final EDTA 1 min → distilled water flush) remains well-supported, with single-step alternatives (QMix or MTAD after NaOCl) available when simplification is desired — direct NaOCl/CHX mixing must always be avoided due to PCA precipitate formation.
+MTAD is described as superior to and faster than EDTA, although the authors note that some reports rank EDTA above MTAD and call that comparison controversial; QMiX is considered as efficient as EDTA, maleic acid similar or even better, and phosphoric acid comparable.
+
+HEBP can be combined with NaOCl but is a weak decalcifying agent and cannot serve as the sole final rinse, whereas QMiX should be used as a final rinse; the choice depends on the clinical situation.
 
 ## 세줄요약
-EDTA·MTAD·QMix·말레산·구연산·HEBP(에티드론산)·NaOCl·CHX의 스미어층 제거 능력을 킬레이션 효율·표면 특성·임상 프로토콜 면에서 비교한 내러티브 리뷰.
 
-MTAD가 가장 빠르고 완전한 스미어층 제거(EDTA 대비 속도·완성도 우월); QMix≈EDTA+항균 이점; 7% 말레산≈17% EDTA; HEBP가 킬레이션 최약; NaOCl 단독은 무기질 스미어 성분 제거 불가(킬레이트제 필수); CHX는 킬레이션 효과 전무.
+근관 세척제의 도말층 (Smear Layer) 제거 능력에 대한 서술적 고찰 (J Contemp Dent Pract 2019;20(3):395–402, 초록만 보유): EDTA·MTAD·Tetraclean·구연산·QMiX·말레산·인산·HEBP·SmearClear.
 
-표준 순서(NaOCl → 최종 EDTA 1분 → 증류수 세척)가 기본, 단순화 원할 시 QMix·MTAD 단일 단계 대안 가능 — NaOCl과 CHX 직접 혼합은 PCA 침전 형성으로 반드시 금지.
+MTAD가 EDTA보다 우수하고 빠르다고 기술하지만, EDTA가 더 낫다는 보고도 있어 저자들은 이 비교를 논란으로 본다; QMiX는 EDTA와 동등, 말레산은 비슷하거나 더 나음, 인산은 EDTA에 견줄 만함.
+
+HEBP는 NaOCl과 병용할 수 있으나 탈회력이 약해 단독 최종 세척제로 쓸 수 없고, QMiX는 최종 세척에 사용한다; 선택은 임상 상황에 따른다.
 
 ## Summary
-Narrative literature review comparing the smear layer-removing ability of root canal irrigants: EDTA, MTAD, QMix, maleic acid, citric acid, HEBP (etidronate), NaOCl, and CHX. MTAD showed the fastest and most complete smear layer removal, outperforming EDTA. QMix was equivalent to EDTA while adding antibacterial action. Maleic acid (7%) was comparable to EDTA 17%. HEBP demonstrated the weakest chelating action. NaOCl alone cannot remove the inorganic smear component; a chelating agent is always necessary.
+Narrative review of the smear-layer-removing ability of root canal irrigants. This page is built from the abstract only; concentrations, contact times and clinical sequences are not given there.
 
 ## Key Contributions
-- **NaOCl alone is insufficient**: removes only organic smear component; chelator always required
-- **MTAD**: fastest smear removal; superior to EDTA in speed and completeness
-- **QMix**: matches EDTA + adds CHX antibacterial + surfactant penetration (single-step advantage)
-- **Maleic acid 7%**: EDTA equivalent; may offer lower surface tension for better tubule penetration
-- **HEBP (etidronate)**: weakest chelator; not recommended as sole smear-removal agent
-- **CHX**: zero chelating action; smear layer entirely unaffected
+- Sets MTAD, QMiX, maleic acid and phosphoric acid against EDTA, with the MTAD–EDTA ranking left open.
+- Separates irrigants that can serve as a final rinse (QMiX) from those that cannot be used alone (HEBP).
 
-## Results — Smear Layer Removal Hierarchy
+## Results
 
-| Irrigant | Efficacy | Key Notes |
-|---|---|---|
-| MTAD | Best | Doxycycline + citric acid + Tween 80; fastest, most complete |
-| EDTA 17% | Reference standard | 1–3 min contact; removes inorganic component |
-| QMix | ≈ EDTA | Combines EDTA + CHX + Brij-35; single-step |
-| Maleic acid 7% | ≈ EDTA | Lower surface tension; less studied |
-| Citric acid 10% | ≈ EDTA | Adequate; less clinical use |
-| HEBP (etidronate) | Inferior | Weakest chelation; requires high concentration |
-| NaOCl (any %) | None (inorganic) | Dissolves organic smear only |
-| CHX (any %) | None | No chelating action |
+| Irrigant | Smear layer removal as stated in the abstract |
+|---|---|
+| MTAD | Superior to and faster than EDTA (comparison called controversial) |
+| Tetraclean | Acid + antibiotic + detergent, similar to MTAD; doxycycline is believed to help |
+| EDTA | Chelating agent; some reports rank it above MTAD, Tetraclean, SmearClear and 20% citric acid |
+| QMiX (CHX + EDTA + detergent) | As efficient as EDTA; use as the final rinse |
+| Maleic acid | Similar to or even better than EDTA |
+| Phosphoric acid | Comparable to EDTA |
+| Citric acid | Believed usable as a smear-removing agent |
+| HEBP | Weak decalcifying agent; compatible with NaOCl; not a sole final rinse |
+| SmearClear | 17% EDTA plus anionic and cationic (cetrimide) surfactants |
 
-### Two-step vs. one-step considerations
-- Standard: NaOCl throughout → final EDTA rinse (1 min) → distilled water flush
-- Single-step alternative: NaOCl → water flush → QMix or MTAD (eliminates separate chelating step)
-- **Do not mix NaOCl directly with CHX** (PCA precipitate); water rinse between mandatory
+## Limitations
+- Narrative review; abstract only. No pooled estimates, no stated concentrations or exposure times.
 
 ## Related Papers
 - [[endodontics/irrigation/lim-2020-qmix-antibacterial-e-faecalis-sr]] — QMix antibacterial efficacy SR
