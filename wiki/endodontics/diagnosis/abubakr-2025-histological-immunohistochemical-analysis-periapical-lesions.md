@@ -47,7 +47,7 @@ AbuBakr et al. (2025) conducted a case-control histological and immunohistochemi
 ## Key Contributions
 
 - Quantifies histological inflammatory severity differences between PGs (severe, median score 4) and RCs (moderate, median score 3), p<0.001.
-- First study to jointly quantify and correlate TGF-β1 and CD68 area-percentage immunoexpression across PG, RC, and healthy-pulp-control groups.
+- Jointly quantifies and correlates TGF-β1 and CD68 area-percentage immunoexpression across PG, RC, and healthy-pulp-control groups.
 - Shows both markers are significantly higher in PGs than RCs (not just higher than control), supporting a mechanistic distinction beyond simple "inflamed vs less inflamed."
 - Identifies a significant negative TGF-β1–CD68 correlation, especially strong in PGs (r=-0.88), proposed to reflect a temporal shift from TGF-β1-driven macrophage recruitment to TGF-β1-driven immunosuppression.
 
