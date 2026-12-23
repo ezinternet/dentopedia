@@ -17,7 +17,7 @@ abstract-only — full text not retrieved; PubMed abstract only (PMID 33009747).
 
 ## Why Ingested
 
-Directly addresses the user's clinical question: does CBCT Hounsfield Unit (HU) value predict implant primary stability (ISQ) after socket preservation? This is the only paper found that measures CBCT HU at 4 months post-ARP and correlates it with both ISQ and histomorphometric % new bone formation. Complements [[wiki/bone-regeneration/ridge-preservation/abdulkarim-2021-bone-graft-cbct-bone-density-pilot]] (which showed HU unreliable after xenograft ARP) — Ivanova used FDBA/PRF (allograft-type), consistent with Abdulkarim's finding that allograft does not break the HU–quality correlation.
+Directly addresses the user's clinical question: does CBCT Hounsfield Unit (HU) value predict implant primary stability (ISQ) after socket preservation? It measures CBCT HU at 4 months post-ARP and correlates it with both ISQ and histomorphometric % new bone formation. Complements [[wiki/bone-regeneration/ridge-preservation/abdulkarim-2021-bone-graft-cbct-bone-density-pilot]] (which showed HU unreliable after xenograft ARP) — Ivanova used FDBA/PRF (allograft-type), consistent with Abdulkarim's finding that allograft does not break the HU–quality correlation.
 
 ## Three-line Summary
 
@@ -45,9 +45,9 @@ FDBA 또는 PRF를 이용한 소켓 보존 4개월 후 CBCT 골밀도(HU)는 임
 
 ## Key Contributions
 
-- First (and rare) study to simultaneously measure CBCT HU, ISQ, and histomorphometry in the **same** post-ARP implant sites
+- Measures CBCT HU, ISQ, and histomorphometry in the **same** post-ARP implant sites
 - Established that CBCT HU at 4 months post-FDBA/PRF socket preservation predicts ISQ at implant placement — supports HU as a clinical readiness proxy in allograft/PRF ARP
-- Strong HU↔histomorphometry correlation (r=0.776) validates that CBCT captures real biological bone regeneration, not just residual graft opacity — specific to FDBA/PRF which resorb fully
+- Strong HU↔histomorphometry correlation (r=0.776) links CBCT density to new bone formation; residual graft contribution is not separated in the abstract
 - Moderate (not strong) HU↔ISQ correlation (r≈0.40) — HU predicts direction and range of ISQ, but other factors (implant design, drill protocol, cortical engagement) also contribute
 - Consistent with Abdulkarim 2021 in which allograft sites maintained HU–quality correlation while xenograft sites did not — FDBA is allograft-class
 
@@ -91,7 +91,7 @@ FDBA 또는 PRF를 이용한 소켓 보존 4개월 후 CBCT 골밀도(HU)는 임
 
 - **ISQ (Implant Stability Quotient, 임플란트 안정성 지수)**: 0–100 scale from resonance frequency analysis (RFA); >65 = high stability for loading; measured immediately post-placement
 - **Osstell Idx**: device for ISQ measurement via resonance frequency analysis
-- **FDBA (Freeze-Dried Bone Allograft, 동결건조골 동종이식재)**: human-derived, freeze-dried allograft; resorbs and is replaced by native bone → post-healing HU reflects native bone
-- **PRF (Platelet-Rich Fibrin, 혈소판풍부섬유소)**: autologous blood-derived fibrin matrix; not a radiopaque material → post-ARP CBCT HU reflects native bone regeneration directly
+- **FDBA (Freeze-Dried Bone Allograft, 동결건조골 동종이식재)**: human-derived, freeze-dried allograft; resorption is gradual, so residual graft may contribute to post-healing HU
+- **PRF (Platelet-Rich Fibrin, 혈소판풍부섬유소)**: autologous blood-derived fibrin matrix; not a radiopaque material
 - **Histomorphometry (조직계측학)**: quantitative histological analysis of bone architecture; % newly formed bone = gold standard for bone quality assessment
 - **Trephine core**: cylindrical bone sample harvested at implant osteotomy site; sacrifices ~1–2mm diameter core for histology
