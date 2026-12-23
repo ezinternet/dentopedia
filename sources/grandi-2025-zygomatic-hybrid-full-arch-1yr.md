@@ -27,7 +27,7 @@ Hybrid zygomatic-conventional full-arch rehabilitation achieves excellent 1-year
 
 후향적 연구, 35명, 수직 98개+접합골(Zygomatic) 81개 임플란트, 혼합형 전악수복; 경사 어버트먼트(Angled Abutment) 45°/52.5°/60° 비교; 1년 추적.
 
-임플란트 생존율 100%; 보철 생존율 94.3%; 접합골 임플란트 분류(Zygomatic Implant Classification Level, ZICL) 0-1 95%; 부비동 불투명화(Sinus Opacity) 7명(20%), 2명 막 천공.
+임플란트 생존율 100%; 보철 생존율 94.3%; 접합골 임플란트 분류(Zygomatic Implant Classification Level, ZICL) 0-1 95%; 부비동 불투명화(Sinus Opacity) 7명(20%) [계산], 2명 막 천공.
 
 경사도에 따른 임상 지수 차이 없음; 1년 단기 결과 양호하나 부비동 합병증 모니터링 필요.
 
