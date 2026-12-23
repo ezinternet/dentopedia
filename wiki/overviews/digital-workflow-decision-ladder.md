@@ -76,7 +76,7 @@ Schiavon 2025 NMA + Najeeb 2025 + Zhang 2025 spine.
 | [[digital-workflow/singh-2025-intraoral-scanners-accuracy-umbrella-review]] | sr+ma (umbrella, 10 SR) | TRIOS 3·Primescan 전악 최상. 무치악 한계 |
 | [[digital-workflow/achmadi-2025-intraoral-scanner-edentulous-accuracy-scoping]] | sr (scoping, 8편) | 무치악 — 기공실 스캐너가 IOS보다 우위 |
 | [[digital-workflow/buhl-2025-intraoral-scanner-full-arch-accuracy-invitro]] | in-vitro | 전악 trueness 50-200 μm. 기기 간 유의차. 구치부 오차↑ |
-| [[digital-workflow/ciocan-2024-intraoral-scanners-comparison-four-in-vitro]] | in-vitro (4종 IOS) | 단일 수복 임상 허용. 전치 vs 구치 순위 상이 |
+| [[digital-workflow/ciocan-2024-intraoral-scanners-comparison-four-in-vitro]] | in-vitro (4종 IOS) | 유치악 전악 MAD 112–127 µm, 기기 간 차이 <26 µm (저자 기준 200 µm 이내). 단일 수복은 측정 안 함 |
 | [[digital-workflow/alkadi-2023-intraoral-scanner-accuracy-factors]] | narrative-review | 스캐너 기술·악궁 크기·술자 경험·온도·분말 다인자 |
 | [[digital-workflow/schlenz-2022-transfer-accuracy-digital-conventional-full-arch]] | in-vitro (reference-aid, 5 IOS) | 고정성 교정장치(브라켓±와이어) 존재 시 IOS가 알지네이트보다 전이정확도 우수(28–141 µm vs 103–212 µm, p<0.001); 자연치 단독은 알지네이트가 최상(21±20 µm) |
 | [[digital-workflow/oguz-2026-trueness-precision-intraoral-scanners-3d-printed]] | in-vitro (5 IOS, 3D프린팅 모형) | 클리어얼라이너 컴포지트 부착물 모형에서 Primescan·TRIOS 3 최상위 동률, Rapideye MI-1000 최하위(p<0.001); 얼라이너 워크플로 스캐너 오차 목표 ~50µm 제안(1단계 이동량 ~250µm의 20%) |
