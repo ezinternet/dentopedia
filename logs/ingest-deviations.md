@@ -1637,3 +1637,8 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-12-23 | benekou-2025-histological-arp-vs-spontaneous-healing-sr-ma | source-data-issue | Source-fidelity check: >3-month MD -16.30 reported as favoring ARP, but the paper contradicts its own sign convention; p-value for xenograft+membrane corrected |
 | 2026-12-23 | lee-2019-full-mouth-rehabilitation-reduced | source-data-issue | Source-fidelity check: "no adjustment at final delivery" not in source; finals were adjusted on the articulator |
 | 2026-12-23 | mate-2021-clinical-electromyographic-evaluation-botulinum-toxin | source-data-issue | Source-fidelity check: Korean summary reversed the 2-week to 3-month C-MAP change |
+| 2026-12-23 | unknown-2009-non-surgical-and-surgical-periodontal | source-data-issue | Source-fidelity check: page described a 2009 review; original is a 2006 clinical comparison (28 vs 19); rewritten |
+| 2026-12-23 | jo-2008-management-of-dental-biofilm-through | source-data-issue | Source-fidelity check: no data and unmeasured outcomes; rewritten from the dissertation (n=552) |
+| 2026-12-23 | warnakulasuriya-2020-opmd-comprehensive-review | source-data-issue | Source-fidelity check: lesion-specific transformation rates not in the held preview; removed |
+| 2026-12-23 | lee-2021-immediate-implant-placement-in-fresh | source-data-issue | Source-fidelity check: gap thresholds, bone-density criteria and loading times not in the paper; rewritten |
+| 2026-12-23 | kim-2016-immediately-placed-implant-without-primary | source-data-issue | Source-fidelity check: both cases missing; 6+ month loading requirement not in the paper; rewritten |
