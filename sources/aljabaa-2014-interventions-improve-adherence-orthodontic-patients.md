@@ -44,7 +44,7 @@ The effective interventions share a common thread — clinician time and attenti
 
 ## 2. Key Contributions
 
-- First systematic review focused specifically on interventions to improve **adherence/compliance in adolescent orthodontic patients**, an age group where non-adherence (poor oral hygiene, missed appointments) commonly compromises treatment.
+- Systematic review focused specifically on interventions to improve **adherence/compliance in adolescent orthodontic patients**, an age group where non-adherence (poor oral hygiene, missed appointments) commonly compromises treatment.
 - Defined adherence broadly across four outcome domains: recall of information given by the orthodontic team, attendance at appointments, self-reported oral hygiene behavior, and clinical oral-hygiene indexes.
 - Catalogued the intervention types tested in RCTs and their direction of effect, exposing how thin the high-quality evidence base actually is (only 4 RCTs).
 
