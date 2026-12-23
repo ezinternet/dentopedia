@@ -40,7 +40,7 @@ This Journal of Prosthetic Dentistry SR+MA puts numbers on the **anthropometric 
 
 ## Key Contributions
 
-- First meta-analytic **ranking of anthropometric (facial/finger) proxies** by their correlation with the standard OVD method.
+- Meta-analytic **ranking of anthropometric (facial/finger) proxies** by their correlation with the standard OVD method.
 - **Sex-stratified** best predictors via subgroup analysis.
 - PRISMA 2020 / PICOT reporting; QUADAS-2 risk-of-bias appraisal.
 
