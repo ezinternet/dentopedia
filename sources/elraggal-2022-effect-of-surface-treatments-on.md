@@ -17,11 +17,11 @@ Directly relevant to clinical practice of adjusting and bonding zirconia restora
 
 ## Three-line Summary
 
-LT zirconia (3Y-TZP, Cercon/Lava) has significantly higher biaxial flexural strength (~1247–1271 MPa) than HT zirconia (4Y-PSZ, Katana/BruxZir, ~813–834 MPa), but HT zirconia shows higher fracture toughness and better fatigue resistance. Low-pressure APA (50 µm alumina, 0.5 bar) increased flexural strength in all groups except BruxZir, while surface grinding consistently and significantly decreased both flexural strength and fracture toughness in all zirconia types. Cyclic fatigue (10⁶ cycles) further reduced residual flexural strength and Weibull reliability for all materials, with LT zirconia losing proportionally more strength (17–32%) than HT zirconia (11–14%).
+LT zirconia (3Y-TZP, Cercon/Lava) has significantly higher biaxial flexural strength (~1247–1271 MPa) than HT zirconia (4Y-PSZ, Katana/BruxZir, ~813–834 MPa), but HT zirconia shows higher fracture toughness and better fatigue resistance. Low-pressure APA (50 µm alumina, 0.5 bar) increased flexural strength in all groups except BruxZir, while surface grinding consistently and significantly decreased both flexural strength and fracture toughness in all zirconia types. Cyclic fatigue (10⁶ cycles) further reduced residual flexural strength and Weibull reliability for all materials, with LT zirconia losing proportionally more strength (13–32%) than HT zirconia (11–14%).
 
 ## 세줄요약
 
-저투명 지르코니아(LT, 3Y-TZP)는 고투명 지르코니아(HT, 4Y-PSZ)보다 이축 굴곡강도가 현저히 높으나(~1247 vs ~813 MPa), HT 지르코니아는 파절인성과 피로저항성이 더 우수하다. 저압 입자분사연마(APA, 50 µm 알루미나, 0.5 bar)는 BruxZir를 제외한 모든 군에서 굴곡강도를 유의하게 증가시킨 반면, 연삭(그라인딩)은 모든 지르코니아 종류에서 굴곡강도와 파절인성을 유의하게 감소시켰다. 주기적 피로부하(10⁶회)는 모든 군의 잔류 굴곡강도와 Weibull 신뢰성을 추가 감소시켰으며, LT 지르코니아(17–32%)가 HT 지르코니아(11–14%)보다 더 큰 감소를 보였다.
+저투명 지르코니아(LT, 3Y-TZP)는 고투명 지르코니아(HT, 4Y-PSZ)보다 이축 굴곡강도가 현저히 높으나(~1247 vs ~813 MPa), HT 지르코니아는 파절인성과 피로저항성이 더 우수하다. 저압 입자분사연마(APA, 50 µm 알루미나, 0.5 bar)는 BruxZir를 제외한 모든 군에서 굴곡강도를 유의하게 증가시킨 반면, 연삭(그라인딩)은 모든 지르코니아 종류에서 굴곡강도와 파절인성을 유의하게 감소시켰다. 주기적 피로부하(10⁶회)는 모든 군의 잔류 굴곡강도와 Weibull 신뢰성을 추가 감소시켰으며, LT 지르코니아(13–32%)가 HT 지르코니아(11–14%)보다 더 큰 감소를 보였다.
 
 ## Document Information
 
@@ -35,7 +35,7 @@ LT zirconia (3Y-TZP, Cercon/Lava) has significantly higher biaxial flexural stre
 
 ## Key Contributions
 
-1. First study to compare both APA and grinding effects across four clinically relevant zirconia brands spanning both HT and LT categories simultaneously.
+1. Compares both APA and grinding effects across four clinically relevant zirconia brands spanning both HT and LT categories simultaneously.
 2. Demonstrated that low-pressure APA (0.5 bar) is beneficial or neutral for flexural strength, countering concerns about APA-induced surface damage.
 3. Showed HT zirconia has paradoxically higher fracture toughness than LT zirconia despite lower flexural strength — attributed to larger grain size and longer crack paths.
 4. Provided Weibull reliability data showing HT zirconia has lower moduli (less predictable fracture), clinically relevant for restoration planning.
