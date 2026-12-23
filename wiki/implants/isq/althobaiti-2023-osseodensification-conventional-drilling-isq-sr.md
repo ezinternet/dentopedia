@@ -3,7 +3,7 @@ title: "A Comparative Assessment of Primary Implant Stability Using Osseodensifi
 authors: Althobaiti AK, Ashour AW, Halteet FA, Alghamdi SI, AboShetaih MM, Al-Hayazi AM, Saaduddin AM
 year: 2023
 date: 2023-10-11
-doi: 10.7759/cureus.49024
+doi: 10.7759/cureus.46841
 source: althobaiti-2023-osseodensification-conventional-drilling-isq-sr.md
 category: [implants/isq]
 evidence_level: sr
@@ -37,7 +37,7 @@ Systematic review comparing osseodensification (OD) vs conventional drilling for
 - NRSIs (observational evidence): low RoB — more trustworthy within their design limits
 - RCTs: HIGH overall RoB — major limitation that undermines the review's conclusions
 - Identifies gap: need for well-designed, low-RoB RCTs (Konuklu 2026 partially addresses this)
-- OD principle: clockwise compaction preserves bone volume, densifies trabecular bone at osteotomy walls
+- OD principle: anti-clockwise burs compact bone instead of cutting it (more effective in low-density bone; clockwise rotation is for denser bone), preserving bone volume and densifying trabecular bone at osteotomy walls
 
 ## Methodology
 PRISMA SR. Databases: PubMed, Scopus, EMBASE, Cochrane Oral Health Group, EBSCO. Search: January 2013–December 2022. Inclusion: RCTs and NRSIs, OD vs conventional, ISQ reported, ≥3 months follow-up. Risk of bias: RoB 2 (RCTs), ROBINS-I (NRSIs). 2 independent investigators.
