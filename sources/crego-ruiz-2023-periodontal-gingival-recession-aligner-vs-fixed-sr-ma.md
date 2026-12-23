@@ -15,7 +15,7 @@ text_filename: crego-ruiz-2023-periodontal-gingival-recession-aligner-vs-fixed-s
 
 ## Why Ingested
 
-[[wiki/orthodontics/clear-aligner/baneshi-2024-clear-aligners-malocclusion-sr-ma]] already links TO this paper as the "periodontal outcome, more cautious" counterpart. Baneshi 2024 (RCT-only) reports relatively optimistic pro-CA periodontal effect sizes; this Crego-Ruiz SR+MA refines that optimism by showing only 2 of many pooled estimates reached significance (PI mid-term, PPD long-term), both with extreme heterogeneity (I²=99%), and concluding there is insufficient evidence that clear aligners (CA) maintain better periodontal health than fixed appliances (FA). It anchors the periodontal axis of the clear-aligner limitations batch and supplies the cautious bottom line that balances [[wiki/orthodontics/clear-aligner/baneshi-2024-clear-aligners-malocclusion-sr-ma]] and the [[wiki/orthodontics/clear-aligner/yassir-2022-cat-vs-fat-overview-systematic-reviews]] umbrella.
+[[wiki/orthodontics/clear-aligner/baneshi-2024-clear-aligners-malocclusion-sr-ma]] already links TO this paper as the "periodontal outcome, more cautious" counterpart. Baneshi 2024 (RCT-only) reports relatively optimistic pro-CA periodontal effect sizes; this Crego-Ruiz SR+MA refines that optimism by showing only 2 of many pooled estimates reached significance (PI mid-term with I²=99%; PPD long-term from a single study), and concluding there is insufficient evidence that clear aligners (CA) maintain better periodontal health than fixed appliances (FA). It anchors the periodontal axis of the clear-aligner limitations batch and supplies the cautious bottom line that balances [[wiki/orthodontics/clear-aligner/baneshi-2024-clear-aligners-malocclusion-sr-ma]] and the [[wiki/orthodontics/clear-aligner/yassir-2022-cat-vs-fat-overview-systematic-reviews]] umbrella.
 
 ## Three-line Summary
 
@@ -46,7 +46,7 @@ CA가 통계적으로 유의한 우위를 보인 항목은 중기 치태지수(M
 
 ## 2. Key Contributions
 
-- First SR+MA to **simultaneously** address (a) periodontal-health maintenance and (b) gingival-recession development under CA vs FA, with corrected search strategy and inclusion criteria (prior MA by Jiang et al. had pooled studies not actually using CA).
+- SR+MA **simultaneously** addressing (a) periodontal-health maintenance and (b) gingival-recession development under CA vs FA, with corrected search strategy and inclusion criteria (prior MA by Jiang et al. had pooled studies not actually using CA).
 - Pooled 612 patients (291 CA, 321 FA) across 12 studies (3 RCTs, 8 prospective cohorts, 1 retrospective), 8 of which entered quantitative MA.
 - Stratified each periodontal index by **follow-up window** (short ≤2–3 mo, mid 6–9 mo, long ≥12 mo), exposing that significance appears only at specific windows, not uniformly.
 - Delivered a deliberately **cautious bottom line**: appliance type itself has little-to-null effect on periodontal health when adequate oral-hygiene programs are in place; the apparent CA advantage is small, heterogeneous, and of limited clinical relevance.
