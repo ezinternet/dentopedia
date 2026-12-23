@@ -5,7 +5,7 @@ year: 2026
 date: 2026-06-26
 type: overview
 category: [overviews]
-tags: [abutment-screw, preload, torque-loss, screw-loosening, settling, retightening, morse-taper, connection-design, fatigue]
+tags: [abutment-screw, preload, torque-loss, screw-loosening, settling, retightening, morse-taper, connection-design, fatigue, screw-fracture, screw-retrieval]
 source_papers:
   - wiki/prosthetic-materials/abutment-screw/bulaqi-2015-dynamic-nature-abutment-screw-retightening.md
   - wiki/prosthetic-materials/abutment-screw/kim-2020-axial-displacements-removal-torque-changes.md
@@ -34,6 +34,9 @@ source_papers:
   - wiki/prosthetic-materials/abutment-screw/rutkunas-2025-misfit-direction-abutment-type-torque-loss.md
   - wiki/prosthetic-materials/abutment-screw/fayaz-2014-effect-sterilization-number-use-accuracy.md
   - wiki/implants/seijas-naya-2025-concave-straight-abutment-bone-rct.md
+  - wiki/prosthetic-materials/abutment-screw/nayana-2022-retrieval-fractured-implant-abutment-screws.md
+  - wiki/prosthetic-materials/abutment-screw/sane-2023-clinical-tip-conservative-retrieval-fractured.md
+  - wiki/prosthetic-materials/abutment-screw/kazim-2025-design-use-customized-hand-instruments.md
 evidence_level: synthesis
 source: synthesis
 ---
@@ -63,23 +66,24 @@ source: synthesis
 > - 어버트먼트 형태와 골 응력 (Aalaei 2017, FEA): 세그먼트형(분리형) 어버트먼트는 각도 하중 시 변연골 응력을 1/4로 낮추되(31 vs 126 MPa) 나사 응력은 약간 높임(430 vs 375 MPa) — 골 보호와 나사 보호 사이의 trade-off. 각도(비축성) 하중이 임상 주벡터이므로 골 보호 쪽이 유리.
 > - 어버트먼트 **재료**도 독립적 골응력 레버 (Ziada 2025, FEA): 연결부 형태 2종×재료 4종(티타늄·Co-Cr·Co-Cr-S·지르코니아) 조합 전부에서 **티타늄이 최저·최안정 von Mises 응력** — Co-Cr이 최악(사면하중 최대 99.06 MPa). 세그먼트화(Aalaei)와 재료(Ziada)는 서로 다른 두 골보호 레버.
 > - **나사가 이미 풀렸을 때의 처치**(Krishnan 2013, 서술고찰+증례): 보존적 제거(크라운+지대주+나사 일체 제거→시멘트 가열분해→35 Ncm 재체결+10분 후 재토크→당일 재합착) vs 개창법(access-hole) vs 파괴적 절단 3가지 관리법 — 이 페이지의 예방 프로토콜이 다루지 않던 "이미 풀렸을 때" 공백을 메움.
+> - **나사가 이미 부러졌을 때의 처치**(2026-12-24 추가, 3편): 지대주 나사 파절 (Abutment Screw Fracture)은 드물고(0.5–8%, Nayana 2022 인용값) 대개 풀림이 선행한다. 먼저 **파절 높이와 끼임 여부**를 본다. 임플란트 몸체 위쪽이면 지혈겸자 (Hemostat), 안쪽이면 탐침 → 초음파 스케일러 (Ultrasonic Scaler) 반시계 회전 → 홈 형성+스푼 익스카베이터 → 상용 키트 순(Nayana 2022). 절삭 전에 써 볼 수 있는 선택지로 칼라 높이~바로 아래 파절에는 라이트바디 믹싱팁(Sane 2023, 1례), 안쪽 파절편에는 뾰족하게 간 치즐·해칫·코튼 플라이어 반쪽(Kazim 2025)이 있다. 과토크로 부러진 나사는 풀린 적이 없어 가장 어렵다. **근거는 증례·술식 수준이며 성공률 비교가 없다.**
 > - **in-vitro 5편 추가(2026-11-11) — 재조임·나사 재사용·토크 수준·적합도**: ① 비틀림 반복 하중에서는 5분 후 재조임이 오히려 하중 후 제거 토크 (Removal Torque, RT)가 가장 낮았다 — 티타늄 27.9 vs 즉시 재조임 28.9 vs 재조임 없음 30.2 Ncm, 지르코니아 2피스는 모든 프로토콜에서 티타늄보다 낮음(Hara 2026). **'지연 재조임은 항상 이득'이 아니라 하중 방식에 따라 다르다.** ② 역회전 토크 값 (Reverse Torque Value, RTV)은 30개 나사 전부에서 가한 토크보다 낮았고(73–89%, 중앙값 87%), 반복 조임에 따른 저하는 시스템마다 달랐다(Batista 2026) — 코팅 여부와 무관하게 나사는 '횟수 제한 부품'. ③ 6° 콘 모스 결합에서 25–40 Ncm 중 30 Ncm의 미세간극 (Microgap)이 가장 작았다(Lorusso 2025) — 토크는 높을수록 좋은 게 아니다. ④ 연결부 수평 부적합 25 µm와 느슨한 인접면 접촉이 각각, 그리고 상호작용하며 RTV를 낮췄다(26.82→21.70 N·cm; Gülgezen Aydın 2026). 반면 3본 고정성 보철의 100 µm 부적합은 역회전 토크를 바꾸지 않았고 원심 임플란트가 근심보다 낮았다(13.5 vs 18.6 Ncm; Rutkūnas 2025). 5편 모두 실제 풀림은 없었고 n이 작다.
 
 ## Three-line Summary
 
-Hub synthesis of 25 prosthetic-materials papers on the implant abutment screw joint: screw loosening (~10.4% at 5 years, ~20.8% at 10 years) is driven by preload loss via two mechanisms — settling/embedment relaxation (2–10% even unloaded) and cyclic fatigue (16.1–39% total removal-torque loss) — with friction/thread roughness as the master lever (only ~8–10% of applied torque converts to preload; carbon-coated screws lose preload 329.9→253.7 N over 10 reuses, Sagheb 2023).
+Hub synthesis of 30 papers on the implant abutment screw joint: screw loosening (~10.4% at 5 years, ~20.8% at 10 years) is driven by preload loss via two mechanisms — settling/embedment relaxation (2–10% even unloaded) and cyclic fatigue (16.1–39% total removal-torque loss) — with friction/thread roughness as the master lever (only ~8–10% of applied torque converts to preload; carbon-coated screws lose preload 329.9→253.7 N over 10 reuses, Sagheb 2023).
 
 Retightening counters settling (optimal interval debated: 10 min per Nithyapriya 2018/Vinhas 2022 vs 2 min per Varvara 2020; plateau at 2nd retorque); connection-design loosening superiority is contested (SR: Morse-taper best vs Vinhas 2022: no design effect); screw geometry governs loosening independently (KSIII <25% vs TSIII 36.5–51.8%, ~35 Ncm optimal; Lee 2025); screwless taper-lock joints subside under load causing late occlusal drift (Ren 2024).
 
-Loosening control is procedural — manufacturer-specified torque with a calibrated wrench (which under-delivers 11–29.3%), clean connection, delayed retorque, and recall re-verification; PTFE tape lowers preload (avoid); GapSeal preserves it; abutment contamination drops preload even partially; custom and stock abutments are fatigue-equivalent; titanium abutments minimize peri-implant bone stress independent of connection design (Ziada 2025); and when prevention fails, conservative crown-preserving retrieval is the first-line management route (Krishnan 2013).
+Loosening control is procedural — manufacturer-specified torque with a calibrated wrench (which under-delivers 11–29.3%), clean connection, delayed retorque, and recall re-verification; PTFE tape lowers preload (avoid); GapSeal preserves it; abutment contamination drops preload even partially; custom and stock abutments are fatigue-equivalent; titanium abutments minimize peri-implant bone stress independent of connection design (Ziada 2025); and when prevention fails, conservative crown-preserving retrieval is the first-line management route for a loosened screw (Krishnan 2013), while a fractured screw is approached from the least to the most invasive tool, on case-report-level evidence only (Nayana 2022).
 
 ## 세줄요약
 
-25편 종합: 나사 풀림(5년 ~10.4%, 10년 ~20.8%)은 전하중 손실이 원인이며, 기전은 세틀링(무하중에서도 2–10%)과 동적 피로(제거토크 손실 16.1–39%) 둘 — 마찰·조도가 핵심 레버(가해진 토크 중 ~8–10%만 전하중化; 탄소코팅 나사 10회 재사용 시 전하중 329.9→253.7 N 감소, Sagheb 2023).
+30편 종합: 나사 풀림(5년 ~10.4%, 10년 ~20.8%)은 전하중 손실이 원인이며, 기전은 세틀링(무하중에서도 2–10%)과 동적 피로(제거토크 손실 16.1–39%) 둘 — 마찰·조도가 핵심 레버(가해진 토크 중 ~8–10%만 전하중化; 탄소코팅 나사 10회 재사용 시 전하중 329.9→253.7 N 감소, Sagheb 2023).
 
 재조임이 세틀링 보상(최적 시점 논쟁: 10분 Nithyapriya 2018·Vinhas 2022 vs 2분 Varvara 2020; 2회째에 plateau); 연결부 형태의 풀림 효과 논쟁적(SR: 모스테이퍼 우위 vs Vinhas 2022: 차이 없음); 나사 설계 자체가 풀림 좌우(KSIII <25% vs TSIII 36.5–51.8%, ~35 Ncm 최적; Lee 2025); 나사 없는 순수 테이퍼락은 하중으로 침하해 후기 교합 저하(Ren 2024).
 
-풀림 관리는 절차 — 보정 토크렌치로 제조사 지정 토크(11–29.3% 낮게 전달됨을 감안), 연결부 청결, 단시간 후 재토크, 리콜 재확인; PTFE 테이프는 전하중 저하(회피); GapSeal은 유지; 어버트먼트 오염은 부분만으로도 전하중 감소; 맞춤·기성 어버트먼트는 피로 동등.
+풀림 관리는 절차 — 보정 토크렌치로 제조사 지정 토크(11–29.3% 낮게 전달됨을 감안), 연결부 청결, 단시간 후 재토크, 리콜 재확인; PTFE 테이프는 전하중 저하(회피); GapSeal은 유지; 어버트먼트 오염은 부분만으로도 전하중 감소; 맞춤·기성 어버트먼트는 피로 동등; 이미 부러진 나사는 덜 침습적인 도구부터 단계적으로 제거하되 근거는 증례 수준(Nayana 2022).
 
 ## Summary
 
@@ -161,6 +165,30 @@ Everything above is prevention. Krishnan 2013 (narrative review + clinical case)
 | Destructive sectioning | Vertical cuts through the crown to force separation | No — crown discarded |
 
 The conservative route — demonstrated in the paper's case (maxillary central-incisor crown, loosened one week after cementation) — retightens to 35 Ncm followed by a **10-minute re-torque**, i.e. the same delayed-retorque logic this overview's protocol recommends, applied to a *repair* rather than an initial seating. This closes a genuine gap in the prevention-only framing above: even with correct initial procedure, screws loosen in practice, and access-preserving retrieval should be attempted before resorting to destructive sectioning.
+
+## Managing a Fractured Screw (once the screw has broken)
+
+A fractured screw is a different problem from a loose one: the crown and abutment come off, and a fragment stays in the implant. Fracture is uncommon (0.5–8%, as quoted by Nayana 2022), and most articles in that review attribute it to earlier screw loosening. The prevention protocol above is therefore also fracture prevention.
+
+**First question: where is the fragment, and is it jammed?** A fragment above the implant body can be grasped. One inside the body is harder. The hardest is a screw broken by excessive torque, because it never loosened and stays locked in the threads (Nayana 2022).
+
+| Step | Tool | Fits best when | Source |
+|---|---|---|---|
+| 1 | Hemostat (above the body); sharp probe or explorer (within it), turned counterclockwise | Fragment is loose or can be grasped | Nayana 2022 |
+| 2 | Ultrasonic scaler tip run counterclockwise around the fragment; an assistant can wedge a straight probe on the opposite side | Probe alone fails; torque-induced fracture | Nayana 2022 |
+| Option | Light-body mixing tip cut to a snug fit and turned anticlockwise | Break at the collar or just below it, with an exposed end; not for a deeper, fully tightened fragment | Sane 2023 (n = 1) |
+| Option | Hand instruments ground to a sharp point that engages the fragment perimeter: straight chisel (accessible maxilla), hatchet (posterior), half of a cotton plier (deep posterior) | Fragment lies inside the implant and access limits the choice of tool | Kazim 2025 (no case count) |
+| 3 | Groove cut in the fragment, then a modified spoon excavator | Steps above fail | Nayana 2022 |
+| 4 | Commercial retrieval kit with drill guides | Conservative methods fail | Nayana 2022 |
+| 5 | Keep the implant without retrieval: short cut screw (at least 3.5 threads), or custom post and core | Fragment cannot be removed | Nayana 2022 |
+
+Steps 1–4 follow the Nayana flow chart. Placing the mixing tip and the sharpened hand instruments before any cutting of the fragment is this page's reading, because neither removes metal; no study compares the order [inference].
+
+**What to protect.** The internal threads decide whether the implant can be restored again. Low-speed rotary instruments can damage them irreversibly (Nayana 2022), which is why cutting steps come late.
+
+**After removal.** Fit a new abutment screw, and look for the cause before repeating the same restoration: prosthesis misfit, incomplete abutment seating, occlusal interference or wrong torque. Then follow the tightening protocol above.
+
+**Evidence level.** Low. One narrative review built mostly on case reports, one single case, and one technique article without outcome data. No success rate can be quoted for any method, and failures are probably under-reported [inference]. Kazim 2025 cites a bench study in which customized hand instruments and a manufacturer's kit were equally effective, and two systematic reviews of retrieval techniques; the wiki holds none of these three papers.
 
 ## Thread Lockers — Adjunct for High-Load Situations
 
@@ -259,4 +287,7 @@ Papers that cite this overview but were not yet covered above.
 - [[overviews/prosthetic-materials-decision-ladder]] — parent decision ladder for crown/bridge/implant prosthesis material and retention choices; this overview supplies the screw-joint mechanics layer.
 - [[overviews/implant-occlusion-loading-biomechanics-overview]] — settling- and subsidence-driven occlusal change is why taper-lock and high-load molar occlusion must be finalized after the joint settles.
 - [[prosthetic-materials/abutment-screw/krishnan-2013-management-abutment-screw-loosening]] — narrative review + case: 3-route taxonomy for managing an *already-loosened* screw (conservative removal / access-hole retightening / destructive sectioning); conservative protocol uses the same delayed-retorque logic as this page's prevention protocol, applied to repair.
+- [[prosthetic-materials/abutment-screw/nayana-2022-retrieval-fractured-implant-abutment-screws]] — narrative review (17 articles): no consensus on retrieving fractured screws; stepwise protocol by fracture level.
+- [[prosthetic-materials/abutment-screw/sane-2023-clinical-tip-conservative-retrieval-fractured]] — single case: cut mixing tip as a friction sleeve for fragments at or just below the collar.
+- [[prosthetic-materials/abutment-screw/kazim-2025-design-use-customized-hand-instruments]] — technique article: sharpened chisel, hatchet and cotton-plier half, chosen by position and depth; no outcome data.
 - [[prosthetic-materials/abutment-screw/ziada-2025-abutment-material-stress-distribution-fea]] — 3D FEA: abutment material (not just connection design or segmentation) independently governs peri-implant bone stress — titanium lowest/most stable across all connection×load combinations, Co-Cr worst.
