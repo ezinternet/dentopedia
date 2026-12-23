@@ -30,5 +30,5 @@ veneering porcelain: most enamel wear; polish > glaze.
 - Surface roughness order (smooth→rough): polished Zr < glazed Zr < polished+reglazed Zr < veneering porcelain < enamel
 - Ceramic wear: polished Zr = none; glazed Zr = significant; veneering porcelain = most
 - Enamel antagonist wear: polished Zr least; veneering porcelain most; glazed Zr > polished Zr
-- Surface roughness predicts antagonist wear
+- Surface roughness (Ra) was measured alongside wear; the highest Ra was on enamel
 - UAB (University of Alabama at Birmingham)
