@@ -34,7 +34,7 @@ BTX has a clinically meaningful late-phase advantage for sleep quality in implan
 This 3-arm RCT (NCT04366869, MSA Cairo + Taibah + Ibb) compared botulinum toxin (BTX) injection (n=14), conventional occlusal splint (n=14), and overnight OD removal (control, n=14) in implant-overdenture-rehabilitated sleep bruxers (definite SB by AASM + Bruxoff ambulatory EMG/ECG). Over 12 months, BTX and splint groups significantly improved patient satisfaction (TMD numeric scale: baseline ≈9 → 12-mo 3.8 BTX, 4.3 splint, 7.49 control) and sleep quality (PSQI: ≈8 → 5.04 BTX, 6.94 splint, 8.30 control), with BTX achieving the lowest scores at 9 and 12 months for both outcomes. Mechanical (prosthodontic) complications were highest in the control group.
 
 ## Key Contributions
-- Only RCT addressing the specific population of implant-overdenture bruxers — clinically distinct from dentate TMD/myalgia cohorts.
+- RCT addressing the specific population of implant-overdenture bruxers — clinically distinct from dentate TMD/myalgia cohorts.
 - 12-month follow-up exceeds most BTX-for-bruxism RCTs.
 - Uses Bruxoff (validated EMG/ECG) for definite-bruxism diagnosis rather than self-report alone.
 - Captures mechanical prosthodontic complications, a critical outcome for overdenture practice.
