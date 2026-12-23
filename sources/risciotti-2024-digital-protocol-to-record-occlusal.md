@@ -42,7 +42,7 @@ PSM은 측방 운동 중 간섭을 줄이지만 스캔 피팅 오류는 보정�
 ## Key Contributions
 
 - Introduces a step-by-step fully digital occlusal analysis protocol using IOS + PSM for single and multi-unit metal-free restorations
-- Demonstrates 77% of restorations required no occlusal adjustment; 17.3% subtractive (chairside) and 7.7% additive (lab)
+- Demonstrates that about 75% (computed) of restorations required no occlusal adjustment; 17.3% subtractive (chairside) and 7.7% additive (lab)
 - Establishes the importance of verifying digital scan fit against 21 µm articulating paper clinical contacts before CAD design
 - Shows that PSM effectively controls excursive (dynamic) occlusion errors but cannot compensate for intermaxillary scan-fitting inaccuracies
 - Uses 25 µm additive morphing in CAD to reinforce centric contacts and counter periodontal ligament compressibility artefacts
@@ -68,7 +68,7 @@ PSM은 측방 운동 중 간섭을 줄이지만 스캔 피팅 오류는 보정�
 | Variable | n | % |
 |---|---|---|
 | Total restorations | 52 | 100% |
-| No occlusal adjustment needed | 40 | ~77% |
+| No occlusal adjustment needed | 39 | ~75% (computed) |
 | Subtractive occlusal adjustment | 9 | 17.3% |
 | Additive occlusal adjustment | 4 | 7.7% |
 | Subtractive performed chairside | 9 | 100% of subtractive |
