@@ -32,7 +32,7 @@ relations:
 > - **기대-경험 격차 위험** (Nemec 2026, n=82, 빈): 치료 전 기대가 천장 수준 — 예측가능성 8.6/10, 고정식 교정 동등 효과 9.5/10. 결과 질을 위해 비용·기간·보조장치를 양보하려는 의향은 극히 낮음(≤2.6/10). **~54.8%가 치료 후 불만을 경험**한다는 데이터와 함께 읽으면: informed consent에서 기대 calibration이 필수.
 > - **우식 예방 강점 — 백색반점 (White Spot Lesion, WSL)**: CA 11.7% vs FA 31.7%(p=0.008, Patil 2026) — 치태지수도 CA 우위(6개월 1.2 vs 1.8, p<0.001). 우식 고위험 환자에서 CA 선택의 근거.
 > - **브랜드별 색안정성 (Kobkiatkawin 2025, 4브랜드, in vitro)**: PETG 계열(Beforedent·Käse) > ClearCorrect(PETG외층/PU코어 3층) > Invisalign(폴리우레탄, TPU) 순으로 커피 착색에 취약. 임상 허용치 ΔE*>3.3 기준 Invisalign은 커피 6·12시간 모두 초과, ClearCorrect는 12시간에만 초과. **커피·차 섭취 시 장치 제거가 전 브랜드에서 필수**.
-> - **브랜드별 바이오필름 (Pasaoglu Bozkurt 2024, 6브랜드, in vitro)**: 120시간 이후 브랜드 간 차이 발현. Smartee 최저, Graphy 최고(Invisalign 대비도 유의). 모든 브랜드에서 착용시간 증가 → 바이오필름 증가. 교체 주기 준수가 브랜드보다 중요.
+> - **브랜드별 바이오필름 (Pasaoglu Bozkurt 2024, 6브랜드, in vitro)**: 120시간 이후 일부 쌍에서만 차이: ClearCorrect > Smartee(120·168·240h), Graphy > Smartee(168h), Graphy > Invisalign(두 균 함께, 120·168h). 6브랜드 전체 순위는 보고 없음. 모든 브랜드에서 착용시간 증가 → 바이오필름 증가. 교체 주기 준수가 브랜드보다 중요.
 > - **브랜드별 가상치료계획 차이 (Telles 2025, 4브랜드, 동일 환자 10명)**: 교정장치 수(ClearCorrect 최소 19.7개 vs 3M Clarity 최다 32.7개), 어태치먼트 수, 견치 Class I 달성 계획(ClearCorrect 15% vs 3M Clarity 70%)에서 유의한 브랜드 간 차이(p<0.05). **VTS ≠ 실제 결과 — 임상의 검토·수정이 필수**.
 > - **복잡 케이스**: PAR 감소 CA=FA 동등; FA가 발치 케이스에서 치료기간 유의 단축(Hamid 2026). 복잡케이스 CA 성공 전제는 정밀 스테이징·어태치먼트·탄성체·높은 순응도.
 
@@ -268,7 +268,7 @@ CA의 초기 OHRQoL 저하폭은 8–12%(FA 청소년 35%·성인 48%). 연구 6
 | Hamid 2026 | 전향 비교 | n=60, 복잡 | PAR 동등; FA 발치 기간 유리; OHIP 수렴 |
 | Nemec 2026 | 전향 코호트 | n=82 | 기대치 천장; 54.8% 불만; 기대 calibration |
 | Kobkiatkawin 2025 | In vitro | 704개 샘플, 4브랜드 | PETG > TPU 색안정성; Invisalign ΔE*>3.3 |
-| Pasaoglu Bozkurt 2024 | In vitro | 6브랜드, 0–240h | 120h+ 차이; Smartee 최저, Graphy 최고 |
+| Pasaoglu Bozkurt 2024 | In vitro | 6브랜드, 0–240h | 120h+에서 3쌍만 차이; 전체 순위 없음 |
 | Telles 2025 | 파일럿 교차 | 10환자, 4브랜드 | VTS 브랜드 간 유의차; 견치 Class I ClearCorrect 15% |
 | Almotairy 2026 | SR (95편) | 다브랜드·재료 | 커피 ΔE=70.9, 차 18.4; 힘감쇠 48h내 40–90%; TPU/DPA > PETG |
 | Kaur 2026 | SR+MA (32편/28 메타) | n=28–145/study | QoL 1주 SMD −0.985; 치료종료 SMD −0.970; 12개월 NS(−0.531, p=0.108); 통증 SMD −0.419 |
