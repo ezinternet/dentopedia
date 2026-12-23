@@ -24,7 +24,7 @@ relations:
 
 Single-blind RCT (n=36 completers, fixed-orthodontic gingivitis patients, 3 groups of 12: conventional toothbrush [C-TB] + modified Bass, orthodontic toothbrush [O-TB] + Bass, single-tufted toothbrush [ST-TB] + Solo/circular technique, 3-month follow-up after professional debridement).
 
-By 3 months, ST-TB maintained significantly lower plaque (TQHI) and bleeding on probing (BOP) than both other groups (p<0.001/p<0.05), while O-TB's early plaque advantage over C-TB (seen at weeks 1 and 6) had disappeared; ST-TB also showed lower gingival index (GI) throughout, and posterior teeth scored worse than anterior across all groups.
+By 3 months, ST-TB maintained significantly lower plaque (TQHI) and bleeding on probing (BOP) than both other groups (p<0.001/p<0.05), while O-TB's early plaque advantage over C-TB (seen at weeks 1 and 6) had disappeared; ST-TB and C-TB both had lower gingival index (GI) than O-TB at all time points, and posterior teeth scored worse than anterior across all groups.
 
 Small single-center sample (n=36) with unsupervised home brushing and technique bundled to device type (so brush vs. technique effects are not fully separable), but the durability of ST-TB's benefit to 3 months — versus O-TB's fading effect — is a clinically actionable signal for orthodontic-gingivitis patients specifically.
 
@@ -32,19 +32,19 @@ Small single-center sample (n=36) with unsupervised home brushing and technique 
 
 단일맹검 RCT (n=36 완료, 고정성 교정장치 치은염 환자, 군당 12명: 일반칫솔[C-TB]+수정 Bass법, 교정용칫솔[O-TB]+Bass법, 총모칫솔[ST-TB]+Solo/원형법, 전문가 스케일링 후 3개월 추적).
 
-3개월 시점에 ST-TB군은 치면세균막(TQHI)·탐침시출혈(BOP) 모두 나머지 두 군보다 유의하게 낮게 유지(p<0.001/p<0.05)된 반면, O-TB의 초기 치면세균막 우위(1·6주차)는 3개월에 소멸; ST-TB는 전 기간 치은지수(GI)도 가장 낮았고, 후방치아가 전방치아보다 항상 더 나쁜 지표를 보임.
+3개월 시점에 ST-TB군은 치면세균막(TQHI)·탐침시출혈(BOP) 모두 나머지 두 군보다 유의하게 낮게 유지(p<0.001/p<0.05)된 반면, O-TB의 초기 치면세균막 우위(1·6주차)는 3개월에 소멸; 치은지수(GI)는 전 기간 ST-TB와 C-TB가 모두 O-TB보다 낮았고, 후방치아가 전방치아보다 항상 더 나쁜 지표를 보임.
 
 단일기관 소표본(n=36)·가정 내 비감독 칫솔질·기기와 술식이 결합돼 분리 불가능하다는 한계가 있으나, ST-TB의 효과가 3개월까지 지속(O-TB는 소멸)된다는 점은 교정용 치은염 환자에 대한 임상적으로 실행 가능한 신호임.
 
 ## Summary
 
-This single-blind RCT (Istanbul Okan University, Sept 2023–Apr 2024; NCT06510179) compared three toothbrush types — conventional (C-TB), orthodontic (O-TB, V-groove bristle design), and single-tufted (ST-TB) — each paired with a technique matched to the brush (modified Bass, Bass, and Solo/single-tooth circular respectively) in **36 completers with gingivitis and fixed orthodontic appliances**, following baseline professional mechanical debridement. All groups improved significantly from baseline on TQHI (plaque), GI, and BOP, but the trajectories diverged: O-TB's early (week 1–6) plaque and bleeding advantage over C-TB faded to parity by month 3, whereas ST-TB maintained the lowest plaque, gingival index, and bleeding scores of all three groups at every time point through 3 months. No group showed a significant PPD difference from another at any time point. Posterior teeth consistently scored worse than anterior teeth across all groups and time points, though ST-TB retained its relative advantage regardless of tooth location.
+This single-blind RCT (Istanbul Okan University, Sept 2023–Apr 2024; NCT06510179) compared three toothbrush types — conventional (C-TB), orthodontic (O-TB, V-groove bristle design), and single-tufted (ST-TB) — each paired with a technique matched to the brush (modified Bass, Bass, and Solo/single-tooth circular respectively) in **36 completers with gingivitis and fixed orthodontic appliances**, following baseline professional mechanical debridement. All groups improved significantly from baseline on TQHI (plaque), GI, and BOP, but the trajectories diverged: O-TB's early (week 1–6) plaque and bleeding advantage over C-TB faded to parity by month 3, whereas ST-TB kept the lowest plaque and bleeding scores at 3 months. For gingival index, both ST-TB and C-TB were significantly lower than O-TB at all time points. No group showed a significant PPD difference from another at any time point. Posterior teeth consistently scored worse than anterior teeth across all groups and time points, though ST-TB retained its relative advantage regardless of tooth location.
 
 ## Key Contributions
 
-- First head-to-head, technique-matched comparison of conventional, orthodontic, and single-tufted toothbrushes specifically in a **fixed-orthodontic gingivitis** population (prior single-tufted-brush studies used periodontally healthy subjects and 72-hour windows).
+- Technique-matched comparison of conventional, orthodontic, and single-tufted toothbrushes specifically in a **fixed-orthodontic gingivitis** population (prior single-tufted-brush studies used periodontally healthy subjects and 72-hour windows).
 - Extends the observation period to 3 months, revealing that O-TB's plaque advantage over C-TB is **not durable**, while ST-TB's is.
-- First anterior-vs-posterior stratified analysis for toothbrush-type comparisons in this population.
+- Anterior-vs-posterior stratified analysis for toothbrush-type comparisons in this population.
 - Provides a concrete alternative signal to the powered-vs-manual literature: **brush design + technique combination** (not just powered vs. manual) can meaningfully affect long-term plaque/gingivitis control in orthodontic gingivitis patients.
 
 ## Methodology
@@ -66,7 +66,7 @@ This single-blind RCT (Istanbul Okan University, Sept 2023–Apr 2024; NCT065101
 | Parameter | Week 1–6 | Month 3 |
 |---|---|---|
 | TQHI (plaque) | O-TB, ST-TB < C-TB | ST-TB < C-TB ≈ O-TB (p<0.001) |
-| GI | ST-TB < C-TB, O-TB (all timepoints); C-TB ≈ O-TB | ST-TB lowest |
+| GI | ST-TB and C-TB < O-TB (all timepoints) | ST-TB and C-TB < O-TB |
 | BOP | O-TB, ST-TB < C-TB | Only ST-TB < C-TB, O-TB |
 | PPD | No significant between-group difference at any time point (p=0.424) | — |
 
