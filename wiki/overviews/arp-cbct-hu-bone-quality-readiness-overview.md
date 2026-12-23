@@ -56,7 +56,7 @@ The standard framework for preoperative bone quality assessment is Misch's D1–
 | D3 | 350–850 | Thin cortical + fine trabecular | Undersized drilling; extended healing |
 | D4 | 150–350 | Fine trabecular only | OD; aggressive protocol modification |
 
-Raghavan 2025 narrative review establishes these ranges as the clinical reference for surgical protocol selection. **Critical caveat**: these thresholds were established in native, non-grafted bone. Two papers published in 2020–2021 reveal that this framework requires qualification before application to post-ARP sites.
+The HU ranges are the Misch values quoted in [[implants/isq/turkyilmaz-2008-bone-density-implant-stability-success]]; Raghavan 2025 describes the same classes without HU cut-offs, and the protocol column is this wiki's summary. **Critical caveat**: these thresholds were established in native, non-grafted bone. Two papers published in 2020–2021 reveal that this framework requires qualification before application to post-ARP sites.
 
 ## The Graft-Type Dependency Problem
 
@@ -169,7 +169,7 @@ The reframing: after xenograft ARP, CBCT is a **space and anatomy** tool, not a 
 - **Ivanova 2020**: n=30 only, abstract-only (no full text), maxilla only, FDBA and PRF not separated; 4-month timing only
 - **No RCT** directly comparing CBCT HU-guided vs ISQ-guided implant placement timing after ARP
 - **No study with Bio-Oss-specific post-ARP CBCT HU thresholds** — the literature gap remains open
-- **Misch D1-D4 ranges** (Raghavan 2025) are from native bone; no validated post-ARP–specific HU classification exists
+- **Misch D1-D4 ranges** (quoted in Turkyilmaz 2008) are from native bone; no validated post-ARP–specific HU classification exists
 
 ## Papers Synthesized
 
@@ -178,4 +178,4 @@ The reframing: after xenograft ARP, CBCT is a **space and anatomy** tool, not a 
 | [[bone-regeneration/ridge-preservation/abdulkarim-2021-bone-graft-cbct-bone-density-pilot]] | 118 sites (38 grafted) | Retrospective pilot | Xenograft: HU–quality correlation broken; allograft: unaffected |
 | [[bone-regeneration/ridge-preservation/ivanova-2020-bone-density-primary-stability-histomorphometric-maxilla]] | 30 | Prospective | FDBA/PRF 4mo: HU↔ISQ r=0.39–0.41; HU↔new bone r=0.776 |
 | [[bone-regeneration/ridge-preservation/hartmann-2026-bio-oss-collagen-ridge-preservation-cbct-cohort]] | 80 | Retrospective | Bio-Oss ARP: 78/80 volume-adequate; 2 "low quality" failures (no HU threshold) |
-| [[implants/raghavan-2025-bone-density-implant-dentistry-review]] | Narrative | Review | Misch D1–D4 HU reference for native bone; basis for comparison |
+| [[implants/raghavan-2025-bone-density-implant-dentistry-review]] | Narrative | Review | Misch D1–D4 classes for native bone (no HU cut-offs given) |
