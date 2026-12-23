@@ -20,7 +20,7 @@ tags: [dental-materials, zirconia, 3y-tzp, 4y-psz, 5y-psz, uhtz, monolithic, tra
 > - 핵심 원리: 이트리아(Yttria, Y₂O₃) 함량↑ → cubic phase 비율↑ → 투명도↑ but 상전이 강화(phase transformation toughening) 약화로 강도↓.
 > - Grade별 정량: 단일 실측 이축 굴곡강도(Flexural Strength) 3Y 1133 ± 109 vs 5Y 562 ± 68 MPa (Hergeröder 2022). 신공정 초고투명 지르코니아(Ultra-High Translucent Zirconia, UHTZ; 6Y 조성)는 5Y와 비슷한 강도로 보고 (Ban 2023, Shofu 제공 시편) — 인레이·온레이·라미네이트 비니어 후보.
 > - 축② 적응증: 후방부 단관·장경간 FPD → 3Y-TZP(강도), 전치부 단관 → 5Y-PSZ 또는 multilayer M5Y(투명도), 전치부 short-span FPD → 4Y-PSZ. "투명한 UHTZ를 전 부위에"는 오판(후방부 stress에서 파절).
-> - 축③ 두께: 모든 grade 공통 최소 occlusal 1.5mm. 두께 <1mm 시 파절 위험 급증(Ali 2023, CAD/CAM 실패의 파절 55%·탈락 20%), UHTZ일수록 두께 sensitivity↑. "Zr는 강하니 minimal prep OK"는 오판.
+> - 축③ 두께: grade별 제조사 권장 최소 두께 확보. 공통 최소치(1.5mm)나 <1mm 파절 급증을 입증한 보유 논문은 없음(2026-12-23 원문 대조로 정정). "Zr는 강하니 minimal prep OK"는 오판.
 > - FPD 베니어 칩핑이 5년 실데이터 최다 합병증(Lolos 2025) → monolithic으로 회피 가능. Connector 단면: 후방부 4mm², 전치부 9mm²(3Y 기준).
 > - 축④ 대합치 마모: 단일체 Zr 마모는 임상 허용, 연마(polishing) < 유약(glazing)의 역설 — 유약 표면이 첫 layer 마모 후 거친 표면 노출(Steiner 2024). Zr < 금속도재·장석도재, 단 **LDS보다 적지 않음**(León Velastegui 2022: Zr 0.2574 vs LDS 0.0189 μm; Lawson 2014 연마 시 대등). Grade 간 차이는 표면처리에 비해 작음. 상세·교정 근거는 [[overviews/zirconia-antagonist-enamel-wear-overview]].
 > - 임상: 모든 grade 시적 후 occlusal 조정 → 연마 마감(유약 회피), 인계받은 유약 보철 조정부는 재폴리싱.
@@ -34,28 +34,28 @@ tags: [dental-materials, zirconia, 3y-tzp, 4y-psz, 5y-psz, uhtz, monolithic, tra
 
 Sub-overview decomposing dental zirconia grade selection (3Y-TZP, 4Y-PSZ, 5Y-PSZ, 6Y/UHTZ) into 5 axes: crystallography and the strength–translucency trade-off, grade × indication matrix, thickness–fracture threshold, antagonist enamel wear, and adhesion/surface treatment; yttria ↑ = translucency ↑ but strength ↓ (measured 3Y 1133 vs 5Y 562 MPa, Hergeröder 2022; UHTZ reported at 5Y-level strength, Ban 2023), with grade × indication: posterior FPD/high-load → 3Y, anterior single crown → 5Y-PSZ/multilayer, anterior short-span FPD → 4Y-PSZ.
 
-All grades require ≥1.5 mm occlusal thickness (fracture risk increases sharply below 1 mm; Ali 2023 SR+MA); polishing beats glazing for antagonist wear (glazing leaves rough surface after first layer wears; Steiner 2024); all grades use the same APC bonding protocol (air-abrasion + MDP primer + resin cement), with 5Y-PSZ retaining MDP chemical bonding despite its cubic-dominant phase (Comba 2021 in vitro).
+Keep the manufacturer's minimum occlusal thickness for each grade (no held paper establishes a common 1.5 mm minimum); polishing beats glazing for antagonist wear (glazing leaves rough surface after first layer wears; Steiner 2024); all grades use the same APC bonding protocol (air-abrasion + MDP primer + resin cement), with 5Y-PSZ retaining MDP chemical bonding despite its cubic-dominant phase (Comba 2021 in vitro).
 
-Clinical error patterns to avoid: placing UHTZ in posterior high-load sites; "zirconia is strong so minimal prep is fine" (1 mm or less → fracture); assuming 5Y-PSZ bonds poorly because it is cubic; re-glazing after intraoral occlusal adjustment instead of polishing.
+Clinical error patterns to avoid: placing UHTZ in posterior high-load sites; "zirconia is strong so minimal prep is fine"; assuming 5Y-PSZ bonds poorly because it is cubic; re-glazing after intraoral occlusal adjustment instead of polishing.
 
 ## 세줄요약
 
 치과용 지르코니아 grade 선택 5축 sub-overview: 이트리아 함량 ↑ = 투명도 ↑·강도 ↓(실측 3Y 1133 vs 5Y 562 MPa, Hergeröder 2022; UHTZ는 5Y 수준 강도로 보고, Ban 2023); grade × 적응증 매트릭스 — 후방부 FPD/고하중 → 3Y-TZP, 전치부 단관 → 5Y-PSZ/multilayer, 전치부 단교 → 4Y-PSZ.
 
-모든 grade 공통 최소 교합면 두께 1.5 mm 필수, 두께 <1 mm 시 파절 급증(Ali 2023 SR+MA); 대합치 마모는 연마(polishing) < 유약(glazing) 역설 — 유약층 마모 후 거친 면 노출(Steiner 2024); 지르코니아 마모량 < 금속도재·장석도재(Aljomard 2022 SR+MA, Shah 2024 umbrella), LDS와는 대등하거나 LDS가 더 적음(León Velastegui 2022 via Shah 2024; Lawson 2014).
+grade별 제조사 권장 최소 교합면 두께 확보(공통 1.5 mm를 입증한 보유 논문 없음); 대합치 마모는 연마(polishing) < 유약(glazing) 역설 — 유약층 마모 후 거친 면 노출(Steiner 2024); 지르코니아 마모량 < 금속도재·장석도재(Aljomard 2022 SR+MA, Shah 2024 umbrella), LDS와는 대등하거나 LDS가 더 적음(León Velastegui 2022 via Shah 2024; Lawson 2014).
 
 접착: 모든 grade 공통 APC(air-abrasion + MDP primer + resin cement); 5Y-PSZ는 cubic 우세이지만 MDP 화학결합 유지(Comba 2021 in vitro); UHTZ를 전 부위에 쓰거나 "Zr 강하니 최소삭제 OK"는 오판 — 임상 결정은 적응증 → 두께 → 표면처리 순으로 판단한다.
 
 ## Summary
 
-[[dental-materials-decision-ladder]] 축 2 는 "CAD/CAM 단관·FPD vs PFM" 에서 단관은 grade 무관 PFM 대등하다고 결론. 본 페이지는 그 안 의 grade 선택 (3Y · 4Y · 5Y · 6Y/UHTZ) 을 5축으로 분해 — 결정학적 phase 와 yttria 함량이 강도·투명도·접착 거동을 결정하는 chain. Ban 2023 이 spine, Comba 2021 (5Y-PSZ 접착), Aljomard 2022 + Shah 2024 (대합치 마모), Ali 2023 (두께 파절) supporting.
+[[dental-materials-decision-ladder]] 축 2 는 "CAD/CAM 단관·FPD vs PFM" 에서 단관은 grade 무관 PFM 대등하다고 결론. 본 페이지는 그 안 의 grade 선택 (3Y · 4Y · 5Y · 6Y/UHTZ) 을 5축으로 분해 — 결정학적 phase 와 yttria 함량이 강도·투명도·접착 거동을 결정하는 chain. Ban 2023 이 spine, Comba 2021 (5Y-PSZ 접착), Aljomard 2022 + Shah 2024 (대합치 마모), Lampl 2023 (CAD/CAM 생존·합병증) supporting.
 
 핵심 명제 5개:
 1. **Yttria 함량 ↑ → 투명도 ↑, 강도 ↓ — trade-off 는 결정상 비율 (tetragonal vs cubic) 로 설명** — Ban 2023 narrative-review. [확인]
 2. **실측 굴곡강도 3Y 1133 vs 5Y 562 MPa** — Hergeröder 2022. UHTZ는 5Y와 비슷 (Ban 2023). 후방부 FPD 는 3Y, 전치부 단관 monolithic 은 5Y/UHTZ. [확인]
 3. **5Y-PSZ (cubic phase 우세) 도 MDP 화학결합 유지 — 접착 약점 아님. CoJet + 실란 + MDP primer 가 6mo 안정성 최고** — Comba 2021 in-vitro. [확인]
 4. **단일체 지르코니아 대합치 enamel 마모는 임상 허용 수준. 연마 < 유약 처리 (역설). Zr < 금속도재·장석도재 (LDS보다 적지는 않음)** — Aljomard 2022 SR+MA + Shah 2024 umbrella; 2026-12-09 교정, [[overviews/zirconia-antagonist-enamel-wear-overview]]. [확인]
-5. **두께 < 1 mm 시 파절 위험 급증. 모든 grade 공통, 최소 occlusal 1.5 mm 확보 필수** — Ali 2023 SR+MA. UHTZ 일수록 두께 sensitivity↑. [확인]
+5. **두께는 grade 별 제조사 권장 최소치를 확보한다** — 공통 1.5 mm 기준과 <1 mm 파절 급증은 보유 논문으로 확인되지 않음. [미검증]
 
 ## Key Contributions
 
@@ -112,17 +112,17 @@ Clinical error patterns to avoid: placing UHTZ in posterior high-load sites; "zi
 
 ### 축 3 — Thickness-Failure Threshold
 
-**1차 권고**: 모든 grade 공통 **최소 occlusal 1.5 mm 확보**. < 1 mm 시 파절 risk 급증. UHTZ 일수록 두께 sensitivity↑. [확인]
+**1차 권고**: **grade 별 제조사 권장 최소 occlusal 두께 확보**. 공통 수치 기준을 입증한 보유 논문은 없음. [미검증]
 
 | Spine paper | Evidence | Key finding |
 |---|---|---|
-| [[dental-materials/ali-2023-cadcam-restoration-failure-reasons-sr-ma]] | sr+ma | CAD/CAM 실패 — 파절 55%, 탈락 20%. **두께 < 1mm 시 파절 위험 유의 증가**. 두께 ≥ 1.5 mm occlusal + 엄격 접착 protocol 이 risk 감소 |
+| [[dental-materials/ali-2023-cadcam-restoration-failure-reasons-sr-ma]] | sr+ma | CAD/CAM 수복물 추정 생존율 5년 85.55–100%, 10년 71–100% (Lampl 2023, 초록). 실패 유형·두께별 자료 없음 |
 | [[dental-materials/zirconia/lolos-2025-zirconia-restorations-5year-retrospective]] | retrospective (5y, 루마니아) | Zr 단관·FPD 모두 5y >90% 생존. **FPD 의 베니어 칩핑 > 단관** (stress distribution 차이) |
 | [[dental-materials/zirconia/aswal-2023-cadcam-zirconia-lithium-disilicate-crowns-sr-ma]] | sr+ma (13편 1,598 수복물) | 심미 합병증 OR 16.88 (Zr+LDS > PFM). 생존율 대등. 두께 prerequisite 강조 |
 | [[dental-materials/ceramic/saravi-2021-cadcam-all-ceramic-fdp-clinical-sr-ma]] | sr+ma | Zr FDP 프레임 파절 드묾. **베니어 칩핑이 주 합병증** — monolithic 으로 회피 가능 |
 | [[dental-materials/ceramic/almashaan-2023-lithium-disilicate-survival-sr]] | sr | LDS 단관 PFM 대등. 장경간 FPD 는 LDS 한계 — Zr 가 필요 |
 
-**임상 ladder — preparation 단계**:
+**임상 ladder — preparation 단계** (아래 두께·단면적 수치는 보유 논문으로 확인되지 않음 [미검증] — 제조사 지침 우선):
 1. **3Y-TZP monolithic 후방부 단관**: occlusal 1.0-1.5 mm, axial 0.8 mm 충분.
 2. **5Y-PSZ monolithic 전치부 단관**: occlusal/incisal **1.5 mm**, axial 1.0 mm. 두께 부족 시 파절.
 3. **UHTZ 전치부 (심미 전용)**: 최소 1.5 mm. preparation 충분 안 되면 grade 하향 (multilayer M5Y).
@@ -131,7 +131,7 @@ Clinical error patterns to avoid: placing UHTZ in posterior high-load sites; "zi
 
 **Lolos 2025 의 함의**: 5y 실데이터에서 FPD 베니어 칩핑이 최다 합병증. Monolithic 으로 가면 회피 가능. [확인]
 
-**오판 패턴**: "Zr 는 강하니 minimal preparation 도 OK" — Ali 2023 SR+MA 가 두께 < 1mm 파절 risk 증가 직접 보고. [확인]
+**오판 패턴**: "Zr 는 강하니 minimal preparation 도 OK" — 재료·grade 별 제조사 최소 두께를 확인해야 한다. (종전 인용 문헌에는 두께 자료가 없음)
 
 ### 축 4 — Antagonist Enamel Wear
 
@@ -214,7 +214,7 @@ Papers that cite this overview but were not yet covered above.
 - [[dental-materials/zirconia/ban-2023-dental-zirconia-types-development-review]] — grade 발전사·결정학 spine
 - [[dental-materials/zirconia/miyazaki-2013-current-status-zirconia-restoration-review]] — 종합 review
 - [[dental-materials/zirconia/comba-2021-chemical-bonding-cubic-zirconia]] — 5Y-PSZ MDP 결합
-- [[dental-materials/ali-2023-cadcam-restoration-failure-reasons-sr-ma]] — 두께-파절 SR+MA
+- [[dental-materials/ali-2023-cadcam-restoration-failure-reasons-sr-ma]] — CAD/CAM 수복물 생존·성공률 SR+MA (Lampl 2023)
 - [[dental-materials/zirconia/lolos-2025-zirconia-restorations-5year-retrospective]] — 5y retrospective
 - [[dental-materials/zirconia/aswal-2023-cadcam-zirconia-lithium-disilicate-crowns-sr-ma]] — CAD/CAM vs PFM SR+MA
 - [[dental-materials/ceramic/saravi-2021-cadcam-all-ceramic-fdp-clinical-sr-ma]] — all-ceramic FDP SR+MA
@@ -241,14 +241,14 @@ Papers that cite this overview but were not yet covered above.
 
 - [ ] 본 sub-overview 는 grade 선택의 chairside reference. 새 grade (예: 7Y 가설적) · 새 multilayer system ingest 시 갱신.
 - [ ] Lab 협의 — Katana / e.max ZirCAD / 국산 별 grade 선택 SOP 정리.
-- [ ] Preparation guideline — 두께 1.5 mm 확보 위한 부위별 reduction protocol 환자 안내.
+- [ ] Preparation guideline — grade 별 권장 두께 확보 위한 부위별 reduction protocol 환자 안내.
 - [ ] Polishing kit 확인 — chairside Zr polishing kit (Brasseler · Komet) 보유 점검.
 - [ ] 환자 안내 — "Zr 단관 = grade 에 따라 강도·심미 다름" 평어 설명서.
 
 확신도 등급 글로벌:
 - 축 1 결정학·강도 = [확인] (재료과학 narrative + 정량).
 - 축 2 grade × 적응증 = [확인] (SR+MA + 5y retrospective).
-- 축 3 두께 = [확인] (SR+MA + 5y).
+- 축 3 두께 = [미검증] (제조사 지침 의존).
 - 축 4 대합치 마모 = [확인] (SR+MA + umbrella + in vitro).
 - 축 5 접착 차이 = [확인] (in vitro 중심, 임상 RCT 부족).
 - 한국 가용성 = [미검증]+[미검증].
