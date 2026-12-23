@@ -2,7 +2,7 @@
 title: "Maxillary Sinus Augmentation and Implant Installation in Patients With Pseudocysts and Mucous Retention Cysts"
 authors: Won-Uk Lee, Jeong Joon Han, Ik-Jae Kwon
 year: 2024
-doi: 10.1097/SCS.0000000000010048
+doi: 10.1097/SCS.0000000000009980
 journal: Journal of Craniofacial Surgery 35(2):e312-e316
 category: [sinus-lift/pseudocyst]
 pdf_path: /Users/oracleneo/llm-wiki/papers/lee-2024-pseudocyst-mrc-sinus-augmentation-cases.pdf
