@@ -11,31 +11,23 @@ source_collection: external
 
 ## Three-line Summary
 
-Integrative review (Biomedicines 2023;11:3116) covering optical (translucency, opalescence, fluorescence), mechanical (flexural strength, fracture toughness, aging/LTD), adhesive (surface treatment protocols, cement selection), and implant-restoration aspects of 3Y-TZP, 4Y-TZP, and 5Y-TZP translucent zirconia in fixed prosthodontics.
+Integrative overview (Biomedicines 2023; PRISMA-guided search June–July 2023, mostly in vitro studies) of translucent zirconia (3Y, 4Y, 5Y) in fixed prosthodontics: optical behavior, strength, surface treatment, adhesion, marginal fit and implant-supported use.
 
-3Y-TZP: highest strength (~1,200 MPa), lowest translucency, best LTD resistance; 4Y-TZP: intermediate (~800 MPa), clinically acceptable esthetics; 5Y-TZP: highest translucency but lowest strength (~500 MPa), limited to low-load anterior cases; air abrasion + modern self-adhesive resin cements achieve adequate adhesion for all types.
+Lower yttria content and greater thickness raise fracture load; high-translucency grades are generally weaker than conventional zirconia, though the included studies do not fully agree. At 0.7 mm thickness only 3Y survived masticatory simulation, and 1.2 mm was the minimum for 4Y and 5Y.
 
-Monolithic translucent zirconia (3Y/4Y-TZP) now displaces veneered zirconia for posterior single crowns and implant superstructures; clinical selection requires matching yttria content to functional load and esthetic region; long-term aging data for 4Y/5Y-TZP still limited.
+Suggested sandblasting particle size depends on grade (110 µm for 3Y; smaller particles for 4Y and 5Y). The authors ask clinicians to match grade to esthetic, mechanical and adhesive needs and call for standardized testing.
 
 ## 세줄요약
 
-투명 지르코니아(3Y/4Y/5Y-TZP) 광학·기계·접착·임플란트 적용 종합 고찰(Biomedicines 2023): 3Y-TZP 최고 강도(~1,200 MPa)·최저 투명도, 5Y-TZP 최고 투명도·최저 강도(~500 MPa).
+고정성 보철에서 투명 지르코니아(3Y·4Y·5Y)의 광학·강도·표면처리·접착·변연 적합·임플란트 적용을 정리한 통합 고찰(Biomedicines 2023; PRISMA 기반 2023년 6–7월 검색, 대부분 in vitro).
 
-에어 어브레이션 + 현대 자가접착 레진 시멘트로 모든 투명 지르코니아 접착력 개선 가능; 모놀리식 디자인이 베니어드 지르코니아 대체 — 치핑 위험 제거.
+이트리아 함량이 낮고 두꺼울수록 파절하중 증가; 고투명 등급은 대체로 기존 지르코니아보다 약하지만 포함 연구 결과가 모두 일치하지는 않음. 두께 0.7 mm에서는 3Y만 저작 모의시험을 견뎠고, 4Y·5Y는 최소 1.2 mm 필요.
 
-임상 선택 원칙: 이트리아 함량 = 기능 하중 + 심미 요구 맞춤; 4Y/5Y-TZP 장기 에이징 데이터 아직 제한적 — 고응력 구치부에 5Y-TZP 사용 주의.
+샌드블라스팅 입자 크기는 등급별로 다르게 권고(3Y 110 µm, 4Y·5Y는 더 작은 입자). 저자는 심미·기계·접착 요구에 맞춘 등급 선택과 평가법 표준화를 강조.
 
 ## Why Ingested
 
-투명 지르코니아(translucent zirconia)의 미학·강도·접착·임플란트 적용까지 망라한 종합 고찰로, [[prosthetic-materials/ban-2021-classification-properties-dental-zirconia-implant]] 분류 체계의 임상 적용판 — 위키에 없던 고투명 지르코니아(4Y/5Y) 임상 특성 근거 보강.
-
-## One-line Summary
-
-Integrative review (Biomedicines 2023) covering light properties, mechanical attributes, adhesive strategies, and implant-restoration use of translucent zirconia types (3Y-TZP, 4Y-TZP, 5Y-TZP), with focus on strength-esthetics trade-offs.
-
-## 한줄요약
-
-투명 지르코니아(3Y/4Y/5Y-TZP) 광학·기계·접착·임플란트 적용 종합 고찰: 이트리아 증가로 투명도↑·강도↓ 트레이드오프 명확, 표면처리+현대 접착제로 접착력 개선 가능.
+투명 지르코니아(translucent zirconia)의 심미·강도·접착·임플란트 적용을 모은 통합 고찰로, [[prosthetic-materials/ban-2021-classification-properties-dental-zirconia-implant]] 분류 체계를 임상 적용 관점에서 보완.
 
 ## 1. Document Information
 
@@ -46,36 +38,23 @@ Integrative review (Biomedicines 2023) covering light properties, mechanical att
 
 ## 2. Key Contributions
 
-- Comprehensive characterization of 3Y-TZP vs 4Y-TZP vs 5Y-TZP strength-translucency spectrum
-- Light-conducting properties: translucent zirconia achieves natural dental appearance through unique optical properties
-- Fracture resistance evaluation under simulated physiological conditions (cyclic loading)
-- Adhesive strategies: surface treatments + modern adhesives essential for durable bond to translucent zirconia
-- Implant-supported restorations: translucent zirconia suitable for precision, reliability, aesthetic adaptability
+- One overview of optical, mechanical, adhesive and marginal-fit studies on 3Y, 4Y and 5Y zirconia
+- Yttria content and thickness both govern fracture load
 
 ## 3. Methodology and Architecture
 
-- **Study design:** Narrative/integrative review
-- **Scope:** Fixed prosthodontics applications — single crowns, FDPs, implant-supported restorations
-- **Topics:** Optical properties, mechanical properties, surface treatment, adhesion protocols, clinical performance
+- Integrative review with a PRISMA-guided search (June 1 – July 29, 2023) and Mixed Methods Appraisal Tool
 
 ## 4. Key Results and Benchmarks
 
-**Zirconia types — strength-translucency trade-off:**
-| Type | Yttria content | Translucency | Flexural strength | Indication |
-|---|---|---|---|---|
-| 3Y-TZP | 3 mol% | Low | Highest (~1,000–1,200 MPa) | Posterior high-stress |
-| 4Y-TZP | 4 mol% | Medium | Medium (~700–900 MPa) | Anterior single crowns |
-| 5Y-TZP | 5 mol% | High | Lowest (~400–600 MPa) | Anterior esthetics, single |
-
-- Fracture resistance: commendable under simulated physiological conditions; cyclic loading reduces 4Y/5Y more than 3Y
-- Adhesion: sandblasting (Al₂O₃ 50–110 µm) + MDP-containing resin cement remains standard surface treatment protocol
-- Marginal fit: CAD/CAM zirconia achieves clinically acceptable marginal adaptation (comparable to metal-ceramic)
+- Lower yttria and greater thickness raise fracture load; 1.2 mm minimum for 4Y/5Y; at 0.7 mm only 3Y survived masticatory simulation
+- High-translucency grades weaker than conventional zirconia in most, not all, included studies
+- Grade-specific sandblasting particle sizes (110 µm for 3Y; smaller for 4Y and 5Y)
+- The paper gives no MPa ranges per grade
 
 ## 5. Limitations and Future Work
 
-- Integrative overview without systematic search/meta-analysis
-- Long-term clinical data for translucent zirconia (≥5 years) still limited compared to opaque 3Y-TZP
-- Need for standardized adhesive protocols specific to translucent subtypes
+- Mostly in vitro evidence with varied test methods; authors call for standardized evaluation and further research
 
 ## 6. Related Work
 
