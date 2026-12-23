@@ -26,7 +26,7 @@ relations:
 
 Bone-implant interface von Mises stress was consistently lower for 10 mm than 6 mm implants, with the step design showing the widest length gap (vertical 188 → 35.44 MPa; oblique 319.2 → 96.9 MPa); step 6 mm was the highest-stress model and step 10 mm the lowest across all conditions, and oblique loads exceeded vertical everywhere.
 
-In low-density bone with adequate height, standard-diameter long step implants are biomechanically preferable; crestal microthreads concentrate stress in the thin D4 cortical layer, while standard-diameter short implants did not achieve favorable stress distribution.
+In low-density bone with adequate height, standard-diameter long step implants are biomechanically preferable; the authors regard crestal microthreads with acme body threads as a good option under immediate loading, while standard-diameter short implants did not achieve favorable stress distribution.
 
 ## 세줄요약
 
@@ -34,7 +34,7 @@ D4 상악 구치부·즉시하중 조건에서 표준직경(3.75 mm) 테이퍼�
 
 골-임플란트 계면 von Mises 응력은 10 mm가 6 mm보다 일관되게 낮았고 스텝 디자인에서 길이 차가 가장 컸으며(수직 188→35.44 MPa, 사면 319.2→96.9 MPa), 스텝 6 mm가 전 조건 최고·스텝 10 mm가 최저 응력, 사면하중이 수직보다 항상 높았다.
 
-저밀도골에 골높이가 충분하면 표준직경 긴 스텝 임플란트가 역학적으로 유리하고, crestal 마이크로스레드는 얇은 D4 피질골에 응력을 집중시키며, 표준직경 짧은 임플란트는 응력 분산이 불리했다.
+저밀도골에 골높이가 충분하면 표준직경 긴 스텝 임플란트가 역학적으로 유리하고, 저자들은 crestal 마이크로스레드 + acme 체부 나사를 즉시부하의 좋은 선택으로 보며, 표준직경 짧은 임플란트는 응력 분산이 불리했다.
 
 ## Summary
 
@@ -46,7 +46,7 @@ Because absolute MPa depend on model assumptions (2D; homogeneous, isotropic, li
 
 - Quantifies the **length axis** (6 vs 10 mm) that design/density FEA in this wiki did not isolate: longer fixtures lower interface stress in every design/load combination.
 - Shows the length benefit is **design-dependent** — the step design amplifies the long-vs-short gap far more than the tapered design (step vertical stress drops ~81% from 6→10 mm vs tapered ~50%).
-- Confirms **oblique loading** as the peak-stress driver and crestal microthreads as a stress concentrator in the thin D4 cortical layer.
+- Confirms **oblique loading** as the peak-stress driver; all designs shared the same microthread + acme scheme, so the thread effect itself was not tested.
 
 ## Methodology
 
