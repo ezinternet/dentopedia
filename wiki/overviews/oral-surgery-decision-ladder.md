@@ -90,7 +90,7 @@ PRF: 초기 2–3개월 통증 −66%·연조직 +75%·골충전 +85%, 6개월 �
 | Spine paper | Evidence | Key finding |
 |---|---|---|
 | [[oral-surgery/third-molar/camps-font-2024-antibiotic-prophylaxis-dry-socket-nma]] | sr+ma (NMA, 16 RCT 2158명) | 항생제 예방 dry socket·SSI 위험 감소. 매복·외과 적응 |
-| [[oral-surgery/third-molar/gonzalez-2025-low-level-laser-third-molar-complications-sr-ma]] | sr+ma | LLLT — 통증·부종·trismus 유의 감소. 중등도 효과 |
+| [[oral-surgery/third-molar/gonzalez-2025-low-level-laser-third-molar-complications-sr-ma]] | sr+ma | LLLT — 48시간 통증·부종 감소, 7일 개구장애 개선; 근거 확실성 낮음 (초록 기반) |
 | [[oral-surgery/al-maawi-2021-prf-extraction-socket-healing-sr]] | sr (20편) | PRF — 2-3mo 통증 66%↓, 연조직 75%↑, 골 충전 85%↑ |
 | [[oral-surgery/third-molar/pattnayak-2024-prf-prp-third-molar-extraction-sr]] | sr (6편) | PRF > PRP — 연조직 치유·골밀도. PRF 준비 용이·완전 자가 |
 | [[oral-surgery/third-molar/hajibagheri-2025-prf-alveolar-osteitis-post-extraction-sr]] | sr | PRF — dry socket·부종·trismus·통증 유의 감소 |
