@@ -11,7 +11,7 @@ source_collection: external
 
 ## Why Ingested
 
-Foundational, widely-cited (J Oral Rehabil) review that classifies every OVD-determination method specifically for the **complete-denture** patient — the clean taxonomy the wiki needs as the anchor of the new `complete-denture` category, paired with the newer Cureus review [[complete-denture/fayad-2025-vertical-dimension-determination-prosthodontics-review]] (which cites it). Together they frame the vertical-relation side of edentulous rehabilitation alongside the occlusal-scheme side in [[occlusion/bhambhani-2020-choosing-denture-occlusion-systematic-review]].
+J Oral Rehabil review that classifies every OVD-determination method specifically for the **complete-denture** patient — the clean taxonomy the wiki needs as the anchor of the new `complete-denture` category, paired with the newer Cureus review [[complete-denture/fayad-2025-vertical-dimension-determination-prosthodontics-review]] (which cites it). Together they frame the vertical-relation side of edentulous rehabilitation alongside the occlusal-scheme side in [[occlusion/bhambhani-2020-choosing-denture-occlusion-systematic-review]].
 
 ## Three-line Summary
 
