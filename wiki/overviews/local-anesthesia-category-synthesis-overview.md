@@ -23,7 +23,7 @@ tags: [local-anesthesia, ianb, articaine, lidocaine, mepivacaine, buffered-lidoc
 > - **표면마취 전 주사**(본 페이지 신규 종합): 소아에서 8% lidocaine·20% benzocaine·5% EMLA 2분 도포 후 IANB — 세 군 간 통증·행동·맥박 유의차 없음(Karkoutly 2024 RCT, n=45, underpowered). EMLA 2분은 불충분(권장 ~5분). 어떤 표면마취 제제가 우월한지에 대한 데이터 불충분.
 > - **IANB 실패 해부학**: 실패는 다인성 — 피질골 두께, 바늘 편향, 신경위치 파악 어려움, 부신경지배. 부신경지배 경로 3가지: 이설골근신경(Mylohyoid Nerve), 경부신경총(Cervical Plexus, C2–C3), 후구치관(Retromolar Canal, RMC, 유병률 16.12%). "입술 마비 있는데 치아 아프면" → 반복 IANB 아닌 부신경 의심 + 보충 전략.
 > - **CCLAD·STA 장치 편익 재조정**: 가장 엄격한 5군 RCT(Küçükkurt 2026, n=200)에서 5개 시스템 간 주사 통증강도 유의차 없음(p=0.380). 장치의 실질 이득은 "덜 아프다"가 아니라 "덜 무섭다(공포 감소)·보충마취 필요율 감소·소아 협조도 개선"에 있다.
-> - **신경학적 합병증**(본 페이지 신규 종합): 복시·안검하수·일과성 실명(중경막동맥→안동맥 우발 혈관내 확산), 4% articaine IANB의 감각이상(Paresthesia) 위험 7.3배(vs 2% lidocaine, Garisto 등), 안면신경마비(Bell's Palsy)가 IANB 후 가장 흔한 신경학적 합병증(Ghafoor 2023 서술적 리뷰). → 실제 발생률 추정은 불가; 기전·인식 수준으로 활용.
+> - **신경학적 합병증**(본 페이지 신규 종합): 복시·안검하수·일과성 실명(중경막동맥→안동맥 우발 혈관내 확산), 4% articaine IANB의 감각이상(Paresthesia) 보고 신호 7.3배(Becker 2012가 인용한 Garisto 자발보고), 안면신경마비(Bell's Palsy)가 IANB 후 가장 흔한 신경학적 합병증(Ghafoor 2023 서술적 리뷰). → 실제 발생률 추정은 불가; 기전·인식 수준으로 활용.
 > - **아티카인 vs 리도케인 성공률 동등** (Gong 2026 최대 규모 메타분석 (Meta-Analysis, MA), 36 RCT, 3,088례): 침윤·신경차단 두 술식 모두 성공률 유의차 없음 (RR 1.03 침윤; RR 1.06 신경차단); 아티카인 이점은 발현 빠름 (침윤 −1.34분)·지속 김 (신경차단 +53.63분, High 근거)에 국한 — "아티카인 = 더 높은 성공"이라는 임상 오해를 대규모 MA로 교정. 리도케인이 저렴하고 성공률 동등 → 비용 대비 기본값.
 > - **SIP 변형 프로토콜 정량화** (Li 2025 SR+MA, 16 RCT; Panya 2025 RCT n=62): 표준 하치조신경전달마취 (Inferior Alveolar Nerve Block, IANB) 대비 변형 프로토콜 OR 3.34 (95% CI: 2.49–4.48; I²=0%; 고질 근거); 약제별 — 4% 아티카인 OR 4.18 vs 2% 리도케인 OR 3.94 (CI 겹침; 약제 간 차이 없음); 건강 성인 IANB 성공률 78.6% (Panya 2025)는 배정 후 마취 실패·지연 18명을 제외한 값이라 상한 추정치로만 볼 것.
 > - **임신·특수 환자**: 표준 2% lidocaine + 1:200,000 에피네프린(Epinephrine). 확진된 amide 알레르기는 드물며 diphenhydramine 기반 대체 가능. 진성 amide 알레르기 감별에서 보조제(방부제) 과민이 실제 원인인 경우 많음(Bina 2018).
@@ -252,7 +252,7 @@ This gap means Korean practitioners must integrate:
 | Buffering SIP IANB success ~37% → ~84% | [[local-anesthesia/karunakar-2024-buffered-precooled-lidocaine-ianb-pulpitis]] |
 | 5-system injection pain: no difference (p=0.380) | [[local-anesthesia/kucukkurt-2026-comparison-five-anesthetic-delivery]] |
 | Topical agents (8% lido / 20% benzo / EMLA): no difference | [[local-anesthesia/karkoutly-2024-topical-anesthetics-lidocaine-benzocaine-emla-ianb]] |
-| 4% articaine IANB paresthesia 7.3× risk; ophthalmic/facial complications | [[local-anesthesia/ghafoor-2023-neurological-complications-local-anesthesia-dentistry]] |
+| Paresthesia more frequent with 4% solutions (the 7.3× figure is from Becker 2012); ophthalmic/facial complications | [[local-anesthesia/ghafoor-2023-neurological-complications-local-anesthesia-dentistry]] |
 | Retromolar canal prevalence 16.12% (CBCT) | [[local-anesthesia/filo-2015-frequency-anatomy-retromolar-canal-implications]] |
 | Gow-Gates / Akinosi-Vazirani as IANB alternatives | [[local-anesthesia/haas-2011-alternative-mandibular-nerve-block-techniques]] |
 | SRP: injected LA superior to intrapocket topical on pain intensity (P=.03) + rescue need (P<.0001); pain risk + preference equal | [[local-anesthesia/wambier-2017-intrapocket-topical-versus-injected-anesthetic-srp]] |
