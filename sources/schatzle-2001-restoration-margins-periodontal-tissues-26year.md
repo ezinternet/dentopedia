@@ -52,7 +52,7 @@ This is the foundational longitudinal evidence behind the modern guidance synthe
 
 ## 4. Key Results and Benchmarks
 
-- Test (subgingival-margin) sites showed significantly higher plaque index and gingival index than control sites at nearly every survey (GI p<0.001 at all 7 surveys; e.g. survey 1 GI 1.19 test vs 0.76 control).
+- Test (subgingival-margin) sites showed a significantly higher gingival index at all 7 surveys (p=0.001) and a higher plaque index at surveys 1–6 but not 7 (p=0.097) (GI e.g. survey 1 GI 1.19 test vs 0.76 control).
 - Subgingival restorations were confirmed detrimental to gingival and periodontal health (plaque-retention mechanism, consistent with Waerhaug's histology).
 - Increased loss of attachment at subgingival-margin teeth started slowly and was clinically detectable 1–3 years after restoration placement, followed by a suggested "burn-out" effect (the rate of additional damage tapered over time).
 
