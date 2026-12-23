@@ -11,7 +11,7 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA of 64 studies (n=11,560 crowns) showing that monolithic lithium-disilicate single crowns
+SR+MA of 64 studies (n=11,560 crowns [calc]) showing that monolithic lithium-disilicate single crowns
 
 achieve the highest 5-year survival rate (98.5%), comparable to or exceeding metal-ceramic
 
@@ -19,7 +19,7 @@ achieve the highest 5-year survival rate (98.5%), comparable to or exceeding met
 
 ## 세줄요약
 
-체계적 고찰 및 메타분석 (SR+MA) of 64 studies (n=11,560 crowns) showing that monolithic lithium-disilicate single crowns
+체계적 고찰 및 메타분석 (SR+MA) of 64 studies (n=11,560 crowns [calc]) showing that monolithic lithium-disilicate single crowns
 
 achieve the highest 5-year survival rate (98.5%), comparable to or exceeding metal-ceramic
 
