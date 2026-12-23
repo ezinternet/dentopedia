@@ -37,7 +37,7 @@ tags: [navigation, category-index, transcrestal]
 | [[al-aroomi-2024-cgf-maxillary-sinus-augmentation-sr|Effectiveness of concentrated growth factor (CGF) in maxillary sinus augmentation: a systematic review]] |
 | [[alajami-2024-antral-balloon-vs-densah-crestal-sinus|Antral membrane balloon technique versus Densah bur in crestal sinus lift with simultaneous implant placement: a randomized clinical trial]] |
 | [[albadani-2024-graftless-sinus-lifting-simultaneous|A graftless maxillary sinus lifting approach with simultaneous dental implant placement: a prospective clinical study]] |
-| [[albash-2023-implant-protrusion-initial-bone-tsfe|Effect of implant protrusion length and initial bone height on initial bone gain after transcrestal sinus floor elevation: a retrospective cohort study]] |
+| [[albash-2023-implant-protrusion-initial-bone-tsfe|Influence of implant protrusion length and initial bone height on intrasinus bone gain in transalveolar sinus floor elevation without bone graft: a 2-year retrospective study]] |
 | [[better-2026-umbrella-review-meta-analyses-transcrestal-sinus-floor-elevation|An Umbrella Review of Meta-Analyses on Transcrestal Sinus Floor Elevation: Methodological Quality, Primary-Study Overlap, and Interpretive Boundaries]] |
 | [[bhave-2023-unicortical-bicortical-anchorage-posterior-maxilla|Comparative evaluation of dental implants in posterior maxilla placed using unicortical and bicortical anchorage—A split-mouth prospective study]] |
 | [[canullo-2023-ossix-bone-transcrestal-sinus-augmentation|Sinus floor augmentation using crestal approach in conjunction with hydroxyapatite/cross-linked collagen sponge: A pilot study]] |
