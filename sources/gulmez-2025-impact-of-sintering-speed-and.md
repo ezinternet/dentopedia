@@ -19,7 +19,7 @@ Speed sintering is clinically critical for same-day zirconia delivery. This in-v
 
 ## Three-line Summary
 
-Speed sintering did not significantly affect flexural strength (p = 0.245) or translucency (p = 0.478) of monolithic zirconia with varying yttria content across three commercially available materials (Katana UTML 5Y-PSZ, Katana STML 4Y-PSZ, DD Cube Bio ZX2 3Y-TZP). Speed sintering reduced average grain size in all materials and produced a smoother surface topography in 3Y-TZP, while glazed groups showed smoother surfaces than polished groups in 4Y-PSZ and 5Y-PSZ after aging. Higher yttria content increased translucency, cubic phase, and grain size, while reducing flexural strength (DD Cube Bio ZX2: ~891–1081 MPa vs. Katana UTML: ~508–568 MPa) and monoclinic phase formation after aging.
+Speed sintering did not significantly affect flexural strength (p = 0.245) or translucency (p = 0.478) of monolithic zirconia with varying yttria content across three commercially available materials (Katana UTML 5Y-PSZ, Katana STML 4Y-PSZ, DD Cube Bio ZX2 3Y-TZP). Speed sintering reduced average grain size in all materials and produced a smoother surface topography in 3Y-TZP, while glazed groups showed smoother surfaces than polished groups in 4Y-PSZ and 5Y-PSZ after aging. Higher yttria content increased translucency, cubic phase, and grain size, while reducing flexural strength (DD Cube Bio ZX2: ~891–1081 MPa vs. Katana UTML: ~508–569 MPa) and monoclinic phase formation after aging.
 
 ## 세줄요약
 
@@ -60,7 +60,7 @@ Speed sintering did not significantly affect flexural strength (p = 0.245) or tr
 **Flexural strength (MPa, after aging)**:
 - DD Cube Bio ZX2 (3Y-TZP): 891–1081 MPa (highest)
 - Katana STML (4Y-PSZ): 660–707 MPa
-- Katana UTML (5Y-PSZ): 508–568 MPa
+- Katana UTML (5Y-PSZ): 508–569 MPa
 - Speed sintering vs. conventional: no significant difference within any material (p > 0.05)
 - Surface treatment: no significant effect (p = 0.189)
 
