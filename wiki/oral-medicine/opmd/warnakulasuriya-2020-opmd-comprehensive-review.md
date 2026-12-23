@@ -14,34 +14,25 @@ tags: []
 ---
 
 ## Three-line Summary
-
-Comprehensive narrative review (Oral Oncology 2020, PubMed/Cochrane) of the full oral potentially malignant disorder (OPMD) spectrum — WHO classification, risk factors, malignant transformation rates, and management across leukoplakia, erythroplakia, OLP, OSF, and actinic cheilitis.
-
-OLP MTR ~0.5–1.4% (strict criteria) to 0.4–12.5% (all studies); leukoplakia MTR ~1–17.5% (non-homogeneous highest); erythroplakia carries the highest per-lesion malignant risk; risk-factor elimination (smoking cessation) is first-line management.
-
-The review serves as the authoritative clinical reference for the full OPMD spectrum, linking WHO classification through evidence-based MTR estimates to surveillance and treatment decision trees.
+Narrative review (Oral Oncology 2020;102:104550) on the clinical features and management of oral potentially malignant disorders (OPMDs). The held file is only the publisher preview (abstract, introduction and conclusion).
+The preview reports a global OPMD prevalence of 4.47% (95% CI 2.43–7.08) and states that up to a third of OPMDs may transform to squamous cell carcinoma, while the rate for some conditions is close to 1%.
+Risk stratification considers red areas, size over 200 mm², lichenoid features and higher dysplasia grade; excision of high-risk lesions and regular follow-up are recommended, and no chemopreventive measure is effective yet.
 
 ## 세줄요약
+구강 잠재적 악성 질환 (Oral Potentially Malignant Disorders, OPMD)의 임상 양상과 관리에 대한 서술적 고찰(2020); 보유 파일은 출판사 미리보기(초록·서론·결론)뿐임.
+전 세계 유병률 4.47%(95% CI 2.43–7.08); OPMD의 최대 3분의 1이 편평세포암으로 전환될 수 있다고 서술하며, 일부 질환의 전환율은 1%에 가까움.
+위험 평가 요소는 붉은 부위, 200 mm² 초과, 태선양 소견, 높은 이형성 등급; 고위험 병소 절제와 정기 추적을 권고하고, 효과적인 화학예방법은 아직 없음.
 
-구강잠재악성질환(OPMD) 전 스펙트럼(WHO 분류: 백반증·홍반증·OLP·구강점막하섬유증(OSF)·광선구순염)의 위험인자·악성전환율·관리를 아우르는 포괄 내러티브 고찰 (Oral Oncology 2020, PubMed/Cochrane).
+## Key Points From the Held Preview
+- Oral leukoplakia is the OPMD seen most often in practice.
+- Optical fluorescence imaging or toluidine blue may increase the number of lesions detected compared with visual examination alone.
+- Main risk factors: tobacco (smoked and smokeless), excess alcohol, and betel quid with areca nut. The role of human papillomavirus remains controversial.
+- Patient education on risky lifestyles is the core of secondary prevention.
 
-OLP 악성전환율(MTR) ~0.5–1.4%(엄격 기준) ~ 0.4–12.5%(전체 연구); 백반증 MTR ~1–17.5%(비균질형 최고); 홍반증이 병소 단위 악성 위험 가장 높음; 위험인자 제거(금연)가 1차 관리.
+## Limitations
+- Narrative review; the full text is not held. Lesion-specific malignant transformation rates cannot be cited from this file.
 
-WHO 분류부터 근거 기반 MTR 추정치, 추적·치료 의사결정까지 OPMD 전 스펙트럼의 권위 있는 임상 참고문헌 역할.
-
-## Summary
-Comprehensive narrative review covering the OPMD spectrum: definition, WHO classification, risk factors, malignant transformation rates, and management.
-
-## Key Contributions
-- WHO OPMD classification: leukoplakia, erythroplakia, OLP, OSF, actinic cheilitis
-- Malignant transformation rates: OLP 0.4–12.5%, leukoplakia 1–17.5%
-- Management: smoking cessation, lesion excision, surveillance protocols
-
-## Methodology
-Narrative review based on PubMed and Cochrane literature.
-
-## Results
-OLP MTR ~0.5–1.4% (strict criteria). Leukoplakia MTR ~3–17%; non-homogeneous higher risk. Risk factor elimination is first-line management.
+> Corrected 2026-12-23 against the held original: transformation rates for lichen planus (0.4–12.5%), leukoplakia (1–17.5%) and erythroplakia (up to 50%) were removed because the held preview does not contain them.
 
 ## Related Papers
 - [[oral-medicine/opmd/warnakulasuriya-2021-opmd-consensus-nomenclature-who]] — related
