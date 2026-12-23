@@ -1,8 +1,8 @@
 ---
 title: "A Comparison of Image Characteristics and Convenience in Panoramic Radiography Using Charge-Coupled Device, Storage Phosphor, and Film Receptors"
 authors: Farman AG, Farman TT
-year: 2010
-date: 2010-01-01
+year: 2001
+date: 2001-06-01
 doi: 10.1007/BF03190294
 source: farman-2010-panoramic-ccd-storage-phosphor-film.md
 category: [radiology]
@@ -18,7 +18,7 @@ relations:
 
 ## Three-line Summary
 
-Comparative evaluation of image-layer characteristics, dose requirements, and workflow convenience for four panoramic receptor types — conventional film, DenOptix storage phosphor, and two CCD sensors (Kodak OP100D and Trophy DigiPan) — during the film-to-digital transition.
+Comparative evaluation of image-layer characteristics, dose requirements, and workflow convenience for four panoramic receptor types — conventional film, DenOptix storage phosphor, and two CCD sensors (Instrumentarium OP100D prototype and Trex/Trophy DigiPan) — during the film-to-digital transition.
 
 OP100D CCD produced instant images with a wide focal trough (positioning-error tolerant) but at higher dose than film; DigiPan CCD achieved significant dose reduction with instant images but with a narrower focal trough prone to positioning errors; DenOptix storage phosphor gave high resolution but no dose saving and was slower.
 
@@ -34,13 +34,20 @@ OP100D CCD: 즉각 영상·넓은 초점골(Focal Trough)(위치오류 허용) b
 
 ## Summary
 
-Establishes the receptor-level trade-off between focal-trough width (positioning tolerance), dose, and workflow speed during the film-to-digital transition.
+Receptor-level trade-off between focal-trough width (positioning tolerance), dose and workflow speed:
+
+| Receptor | Relative dose | Procedure time | Trough width, midline / posterior (1.5 lp/mm) |
+|---|---|---|---|
+| Film | 1 | 4 min | 17 / 44 mm |
+| DenOptix (storage phosphor) | 1.25 | 6 min | 23 / 65 mm |
+| DigiPan (CCD) | 0.3 | 2 min | 14 / 43 mm |
+| OP100D (CCD) | 1.50 | 2 min | 20 / 71 mm |
 
 ## Key Contributions
 
-- OP100D CCD: instant image, wide focal trough (positioning-error tolerant) but higher dose than film.
+- OP100D CCD (Instrumentarium prototype): instant image, wide focal trough (positioning-error tolerant) but higher dose than film.
 - DigiPan CCD: significant dose reduction + instant image, but narrower trough (positioning-error prone).
-- DenOptix storage phosphor: high resolution, reasonable trough width, but slower and no dose saving vs film.
+- DenOptix storage phosphor: high resolution, reasonable trough width, but slower than film and needing slightly more dose.
 
 ## Methodology
 
@@ -48,7 +55,14 @@ Comparative evaluation of image-layer characteristics, dose requirements, and co
 
 ## Results
 
-Establishes the receptor-level trade-off between focal-trough width (positioning tolerance), dose, and workflow speed during the film-to-digital transition.
+Receptor-level trade-off between focal-trough width (positioning tolerance), dose and workflow speed:
+
+| Receptor | Relative dose | Procedure time | Trough width, midline / posterior (1.5 lp/mm) |
+|---|---|---|---|
+| Film | 1 | 4 min | 17 / 44 mm |
+| DenOptix (storage phosphor) | 1.25 | 6 min | 23 / 65 mm |
+| DigiPan (CCD) | 0.3 | 2 min | 14 / 43 mm |
+| OP100D (CCD) | 1.50 | 2 min | 20 / 71 mm |
 
 ## Related Papers
 
