@@ -20,7 +20,7 @@ relations:
 
 ## Three-line Summary
 
-7-year RCT (37 patients, 63 implants) comparing 1-mm vs 3-mm definitive abutments on subcrestally placed implants (1.5 mm subcrestal); the longest RCT follow-up on this topic to date.
+7-year RCT (37 patients, 63 implants) comparing 1-mm vs 3-mm definitive abutments on subcrestally placed implants (1.5 mm subcrestal).
 
 3-mm abutments had significantly less marginal bone loss surgery to year 7 (mesial: −0.27 vs −0.42 mm; p<0.001), and a clinically notable but non-significant lower peri-implantitis rate (3.2% vs 18.2%; p=0.158).
 
@@ -28,7 +28,7 @@ Use 3-mm abutments at subcrestal implants to minimize early-phase bone remodelli
 
 ## 세줄요약
 
-7년 RCT (37명, 63임플란트): 1.5mm 피개매식 임플란트에서 1mm vs 3mm 지대주(abutment)를 무작위 비교; 현재까지 동 주제 최장 RCT.
+7년 RCT (37명, 63임플란트): 1.5mm 피개매식 임플란트에서 1mm vs 3mm 지대주(abutment)를 무작위 비교.
 
 3mm 지대주군이 수술~7년간 유의하게 낮은 MBL 변화 (근심: −0.27 vs −0.42 mm, p<0.001); 주위염 발생률(3.2% vs 18.2%)은 통계적 유의 미달(p=0.158).
 
@@ -36,7 +36,7 @@ Use 3-mm abutments at subcrestal implants to minimize early-phase bone remodelli
 
 ## Summary
 
-This 7-year randomised controlled trial extends the authors' prior 1-year study to provide the longest available follow-up data comparing 1-mm (control) vs 3-mm (test) definitive abutment heights on subcrestally placed implants. All implants (Klockner system) were placed 1.5 mm subcrestally and received definitive screw-retained restorations after 16 weeks.
+This 7-year randomised controlled trial extends the authors' prior 1-year study with longer follow-up, comparing 1-mm (control) vs 3-mm (test) definitive abutment heights on subcrestally placed implants. All implants (Klockner system) were placed 1.5 mm subcrestally and received definitive screw-retained restorations after 16 weeks.
 
 Of 65 original patients (99 implants), 37 patients (63 implants) completed 7-year follow-up — a 43% dropout rate largely attributed to COVID-19 disruptions, patient mortality, and loss to contact.
 
