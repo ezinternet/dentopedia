@@ -2,7 +2,7 @@
 title: "보철재료·지대주나사 — abutment-screw"
 authors: navigation
 year: 2026
-date: 2026-11-11
+date: 2026-12-24
 doi: N/A
 source: navigation
 category: prosthetic-materials/abutment-screw
@@ -15,20 +15,20 @@ tags: [navigation, category-index, abutment-screw]
 > [!summary] 한국어 핵심요약
 > - **분야**: 보철재료·지대주나사
 > - **범위**: Implant abutment screw & retention biomechanics — preload, removal/insertion torque, screw-loosening, settling effect, retightening, screw coatings, morse-taper/conical connections, screw- vs cement-retention comparisons
-> - **수록 논문**: 44편
+> - **수록 논문**: 47편
 
 ## Three-line Summary
 
 **Scope**: Implant abutment screw & retention biomechanics — preload, removal/insertion torque, screw-loosening, settling effect, retightening, screw coatings, morse-taper/conical connections, screw- vs cement-retention comparisons
-**Indexed papers**: 44 papers in `wiki/prosthetic-materials/abutment-screw/`.
+**Indexed papers**: 47 papers in `wiki/prosthetic-materials/abutment-screw/`.
 
 ## 세줄요약
 
 **분야**: 보철재료·지대주나사
-**수록 논문**: 44편
+**수록 논문**: 47편
 **하위 카테고리**: 없음
 
-## Papers in this Category (44)
+## Papers in this Category (47)
 
 | Paper |
 |---|
@@ -45,6 +45,7 @@ tags: [navigation, category-index, abutment-screw]
 | [[hamed-2020-screw-vs-cement-implant-sr|Screw vs Cement-Retained Implant-Supported Reconstructions: A Systematic Review]] |
 | [[hara-2026-tightening-protocols-two-piece-zirconia-screw|Effect of tightening protocols on abutment screw loosening and morphological changes in two-piece zirconia implants: A comparative study using cyclic torsional loading]] |
 | [[hjerppe-2026-ti-base-custom-abutment-monolithic-zirconia-rct|3-Year RCT: Screw-Retained Monolithic ZrO₂ Crown on Ti-Base vs Customized Ti Abutment]] |
+| [[kazim-2025-design-use-customized-hand-instruments|Design and use of customized hand instruments for removing fractured implant abutment screws]] |
 | [[khurshid-2025-screw-vs-cement-crown-complications|Assessment of Prosthodontic Complications in Screw-Retained vs Cement-Retained Implant Crowns]] |
 | [[kim-2019-astra-implant-dissection-solutions|아스트라 임플란트 대해부: 나사 풀림과 픽스쳐 찢어짐의 해결책]] |
 | [[kim-2020-axial-displacements-removal-torque-changes|Axial Displacements and Removal Torque Changes of Five Different Implant-Abutment Connections under Static Vertical Loading]] |
@@ -56,6 +57,7 @@ tags: [navigation, category-index, abutment-screw]
 | [[lorusso-2025-tightening-torques-cone-morse-fatigue|The Effect of Different Tightening Torques of Implant Cone Morse Abutment Connection Under Dynamic Fatigue Loading: An In Vitro Study]] |
 | [[marenzi-2026-torque-limiting-devices-accuracy-manufacturers|Accuracy of Mechanical Torque-Limiting Devices Provided by Different Dental Implant Manufacturers: An In Vitro Study]] |
 | [[molinero-mourelle-2026-intermediate-abutments-screw-retained|Does the use of intermediate abutments impact screw-retained implant-supported fixed partial prostheses outcomes? A systematic review and meta-analysis of randomized controlled trials]] |
+| [[nayana-2022-retrieval-fractured-implant-abutment-screws|Retrieval of Fractured Implant Abutment Screws: A Narrative Review]] |
 | [[nithyapriya-2018-factors-loss-preload-dental-implants|Systematic analysis of factors that cause loss of preload in dental implants]] |
 | [[packaeser-2025-effect-resin-composite-filling-thickness|Effect of Resin Composite Filling Thickness in Zirconia Abutment Screw-Access on the Fatigue Behavior of a Cement-Retained Lithium Disilicate Material]] |
 | [[pardal-pelaez-2017-preload-loss-abutment-screws-dynamic-fatigue|Preload loss of abutment screws after dynamic fatigue in single implant-supported restorations. A systematic review.]] |
@@ -66,6 +68,7 @@ tags: [navigation, category-index, abutment-screw]
 | [[rutkunas-2025-misfit-direction-abutment-type-torque-loss|Influence of misfit direction and abutment type on torque loss and fracture strength of implant-supported fixed dental prostheses]] |
 | [[sagheb-2023-preload-friction-carbon-coated-abutment-screw|Preload and friction in an implant–abutment–screw complex including a carbon-coated titanium alloy abutment screw: an in vitro study]] |
 | [[saleh-saber-2017-repeated-torque-tightening-abutment-lengths|The effect of repeated torque tightening on total lengths of implant abutments in different internal implant–abutment connections]] |
+| [[sane-2023-clinical-tip-conservative-retrieval-fractured|A clinical tip for conservative retrieval of fractured abutment screw]] |
 | [[selvi-2025-custom-stock-abutment-fatigue-sem|Two Million Cycle Fatigue Performance of Custom and Stock Conical-Hex Abutments: A Removal Torque and SEM Study]] |
 | [[singla-2025-comparative-microbial-assessment-different-screw|Comparative Microbial Assessment of Different Screw Access Hole Plugging Materials in Screw Retained Implants: An In Vivo Study]] |
 | [[sterzenbach-2025-hybrid-abutment-crowns-zirconia-titanium-implants|A Randomised Controlled Trial Evaluating 3-Year Survival Rates and Technical Complications of Screw-Retained Hybrid Abutment Crowns on Two-Piece Zirconia and Titanium Implants]] |
