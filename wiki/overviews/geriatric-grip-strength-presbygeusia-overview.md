@@ -65,7 +65,7 @@ Together, these findings suggest a two-part geriatric dental screening protocol:
 | Follow-up | Median 4.0 years | Mean 7.1 years |
 | Deaths | 3,379 | 13,322 |
 | All-cause mortality HR per 5 kg ↓ | 1.16 (1.13–1.20) | 1.16–1.20 |
-| CVD mortality HR per 5 kg ↓ | 1.17 (1.11–1.24) | 1.19–1.24 |
+| CVD mortality HR per 5 kg ↓ | 1.17 (1.11–1.24) | 1.19–1.22 |
 | Respiratory mortality HR per 5 kg ↓ | Not reported | 1.24–1.31 |
 | Cancer mortality HR per 5 kg ↓ | Not a primary finding | 1.10–1.17 |
 | vs. systolic BP | Grip stronger predictor | Grip stronger predictor |
