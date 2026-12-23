@@ -20,7 +20,7 @@ source_wiki:
 > [!summary] 한국어 핵심요약
 > - 핵심 명제: 임플란트 안정성 지수 (Implant Stability Quotient, ISQ) 부하 결정의 견고한 임계값은 **<70 위험·≥70 안전** (Andersson 2019, n=745, 5년 누적생존율 (CSR) 97.3%). ISQ 언급 27편 횡단 합성.
 > - ISQ는 단독 결정 지표가 아니다: 골질·삽입토크 (Insertion Torque, IT)·표면처리·시점 5요소와 함께 해석. ISQ–IT 상관은 r=0.44, I²>90%로 중등도이며 비교 불가 (Tisci 2026 SR+MA) — 두 지표 모두 측정 권장.
-> - 원형 임계값 (Sennerby 2008, Oh 2008): ISQ <60 지연부하, 60–70 조기부하+모니터링, >70 즉시/조기부하. 핵심은 단일 70 컷오프가 아니라 **60–70 회색지대의 존재**.
+> - 단순화된 임계값 (Oh 2008): ISQ <60 지연부하, 60–70 조기부하+모니터링, >70 즉시/조기부하. 핵심은 단일 70 컷오프가 아니라 **60–70 회색지대의 존재**.
 > - 즉시부하 결정: ISQ ≥70 + IT ≥35 Ncm 양조건 충족 시 안전 (Wittneben 2023 SR). IT >40 Ncm 단독으로도 6–8주 조기부하 가능 (Andreatta 2020).
 > - 골질별 보정 (Lekholm-Zarb): Type I–III는 표준 임계값 (≥70), **Type IV (상악 구치부)는 ISQ 58–65이 정상 분포**이므로 70 미달이라고 자동 지연 결정 아님. 실패 위험은 Type I 대비 1.92배 (Rosa 2024).
 > - Type IV 보정 수단: 친수성/생체활성 표면이 안정성 딥 (stability dip) 제거 (Canullo 2024), 골밀도화 (Osseodensification, OD)가 Type IV에서 ISQ 상승 최대 (Fontes-Pereira 2023).
@@ -66,15 +66,15 @@ ISQ는 단독 결정 지표 불가 — ISQ–IT 상관 r=0.44, I²>90%(Tisci 202
 
 ## 1. Foundation Thresholds — 어디서 왔는가
 
-ISQ 부하 임계값의 원형은 Sennerby & Meredith (2008, narrative-review) 가 제시한 다음 구조에서 출발한다 [확인]:
+Sennerby & Meredith (2008, narrative-review)는 부하 시기별 단계표가 아니라 **임플란트 유형별 안전역과 경고 수준**을 제시했다 [확인]:
 
-| ISQ | 권고 | 근거 시점 |
+| ISQ | 저자 기술 | 근거 시점 |
 |---|---|---|
-| < 55–60 | 지연 부하 (Delayed loading) | 2008 narrative |
-| 60–65 | 신중한 조기 부하 + 모니터링 | 2008 narrative |
-| > 65–70 | 즉시/조기 부하 고려 가능 | 2008 narrative |
+| 65–75 (Brånemark형) / 55–65 (Straumann형) | 안전한 안정성 수준 | 2008 narrative |
+| < 55 (Brånemark형) / < 45 (Straumann형) | 경고 수준 — 안정성 개선 조치 | 2008 narrative |
+| > 65 | 즉시 부하에 유리 (≥60을 포함 기준으로 쓴 연구에서 실패율 낮음) | 2008 narrative |
 
-Oh & Chang (2008, in-vivo, 한국 임상 가이드) 가 동일 구조를 다음과 같이 단순화 [미검증 — 근거 등급 in-vivo로 약함, 그러나 한국 임상 실무 표준]:
+Oh & Chang (2008, in-vivo, 한국 임상 가이드) 는 부하 시기를 다음과 같이 단순화 [미검증 — 근거 등급 in-vivo로 약함, 그러나 한국 임상 실무 표준]:
 
 - **ISQ < 60**: 지연 부하 (4–6개월)
 - **ISQ 60–70**: 조기 부하 + 8–12주 모니터링
@@ -164,7 +164,7 @@ Lekholm-Zarb 분류 기반. [[implants/rosa-2024-do-dental-implants-bone-types]]
 
 ### 2.5 Stability Dip — 부하 시점 결정의 함정
 
-[확인 — Sennerby 2008 narrative 원형, Lee 2011 prospective 확인, Canullo 2024 prospective로 표면 의존성 확인]
+[확인 — Sennerby 2008 narrative는 유형별 안전역 제시, Lee 2011 prospective 확인, Canullo 2024 prospective로 표면 의존성 확인]
 
 ```
 ISQ
@@ -185,7 +185,7 @@ ISQ
 | 친수성 테이퍼, 상악 구치부 | Dip 미보고, 6주 부하 가능 | Kim 2016 RCT |
 | UV-PF 위축골 | Dip 없음, 6주에 +21.9 상승 | Hirota 2020 prospective |
 
-**임상 시사** [미검증]: "ISQ 트라젝토리는 표면처리가 결정한다." 식립시 ISQ가 같아도 표면에 따라 30–45일 ISQ는 5–10 차이 발생 가능. 부하 결정은 **식립시 단일값보다 2–4주 follow-up RFA가 더 신뢰성 높음** (Sennerby 2008 narrative).
+**임상 시사** [미검증]: "ISQ 트라젝토리는 표면처리가 결정한다." 식립시 ISQ가 같아도 표면에 따라 30–45일 ISQ는 5–10 차이 발생 가능. 부하 결정은 **식립시 단일값보다 추적 RFA의 변화 추이가 더 유용** (Sennerby 2008 narrative; 측정 주차는 특정하지 않음).
 
 ---
 
