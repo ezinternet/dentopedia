@@ -15,7 +15,7 @@ Five-year prospective study of 13 head-and-neck cancer patients (44
 
 implants) who received short dental implants in microvascular bone
 
-free flaps (fibula/iliac crest/scapula). Assesses survival, success, and quality-of-life.
+free flaps (fibula/iliac crest/scapular tip/medial femoral condyle). Assesses survival, success, and quality-of-life.
 
 ## 세줄요약
 
@@ -23,7 +23,7 @@ Five-year 전향적 (Prospective) study of 13 head-and-neck cancer patients (44
 
 implants) who received short dental implants in microvascular bone
 
-free flaps (fibula/iliac crest/scapula). Assesses survival, success, and quality-of-life.
+free flaps (fibula/iliac crest/scapular tip/medial femoral condyle). Assesses survival, success, and quality-of-life.
 
 ## 1. Document Information
 - **Title:** Quality of life of patients receiving short dental implants in microvascular free flaps: a five year prospective study
@@ -33,7 +33,7 @@ free flaps (fibula/iliac crest/scapula). Assesses survival, success, and quality
 - **Study type:** prospective
 
 ## 2. Key Contributions
-First substantial prospective QoL data for short implants placed in free-flap-reconstructed jaws — directly informs oncologic-reconstruction prosthodontic protocols.
+Prospective QoL data for short implants placed in free-flap-reconstructed jaws — directly informs oncologic-reconstruction prosthodontic protocols.
 
 ## 3. Methodology and Architecture
 Prospective cohort; 13 patients, 44 implants in 4 free-flap types. 63-month follow-up. QoL questionnaires at multiple time points.
