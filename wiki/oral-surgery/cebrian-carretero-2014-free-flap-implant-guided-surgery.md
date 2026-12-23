@@ -3,7 +3,7 @@ title: "Predictable dental rehabilitation in maxillomandibular reconstruction wi
 authors: José-Luis Cebrian-Carretero, Jorge Guiñales-Díaz de Cevallos, José-Andrés Sobrino, Tomás Yu, Miguel Burgueño-García
 year: 2014
 date: 2014-11-01
-doi: 10.4317/medoral.19873
+doi: 10.4317/medoral.19116
 source: cebrian-carretero-2014-free-flap-implant-guided-surgery.md
 category: [oral-surgery]
 evidence_level: narrative-review
