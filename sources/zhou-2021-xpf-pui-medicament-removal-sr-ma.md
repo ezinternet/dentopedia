@@ -32,12 +32,12 @@ but advantage disappears when both use NaOCl+EDTA combined (OR 1.51, NS).
 
 ## 2. Key Contributions
 - **Overall**: PUI significantly superior to XPF for medicament removal (OR 3.09, 95% CI 1.96–4.86)
-- **Key modifier**: When both methods use NaOCl+EDTA combined irrigation, the difference becomes non-significant (OR 1.51, 95% CI 0.71–3.20)
+- **Key modifier**: When both methods use NaOCl+EDTA combined irrigation, the difference becomes non-significant (OR 1.51, 95% CI 0.74–3.09)
 - **Dressing duration**: PUI significantly superior for **2-week** Ca(OH)2 dressing removal; no significant difference for 1-week dressing
 - Apical third medicament removal remains the most challenging across both techniques
 
 ## 3. Methodology
-- **Databases**: PubMed, Cochrane, Embase, Web of Science, CNKI
+- **Databases**: PubMed, Web of Science, Embase, Cochrane, Google Scholar
 - **Inclusion**: In vitro studies; Ca(OH)2 or other intracanal medicament; extracted human teeth; comparing XPF vs. PUI with quantitative removal measurement
 - **Primary outcome**: Medicament removal score (microCT area/volume, SEM score, or direct weighing)
 - **Statistical**: Random-effects model; OR with 95% CI; I² for heterogeneity
@@ -48,7 +48,7 @@ but advantage disappears when both use NaOCl+EDTA combined (OR 1.51, NS).
 | Comparison | OR | 95% CI | p |
 |---|---|---|---|
 | PUI vs. XPF (all studies) | 3.09 | 1.96–4.86 | <.001 |
-| PUI vs. XPF (NaOCl+EDTA only) | 1.51 | 0.71–3.20 | NS |
+| PUI vs. XPF (NaOCl+EDTA only) | 1.51 | 0.74–3.09 | NS |
 
 ### By dressing duration
 | Duration | Winner | Significance |
@@ -58,7 +58,7 @@ but advantage disappears when both use NaOCl+EDTA combined (OR 1.51, NS).
 
 ### By canal third
 - Apical third consistently lowest removal rate for both techniques
-- PUI advantage most pronounced at apical third
+- Subgroups favoring PUI: NaOCl alone OR 5.23 (2.79–9.82); apical third OR 3.42 (1.32–8.84); 2-week dressing OR 7.73 (3.71–16.07). Not significant: 1-week (1.54) and >2-week (1.42) dressings
 
 ## 5. Limitations
 - All studies in vitro; clinical applicability unconfirmed
