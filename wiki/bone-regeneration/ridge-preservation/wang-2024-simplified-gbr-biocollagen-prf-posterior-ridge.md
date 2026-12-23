@@ -20,15 +20,15 @@ tags: [gbr, prf, bio-collagen, ridge-preservation, seibert-class-i, posterior, s
 
 Retrospective study (n=44, 22 per group) comparing simplified GBR (Bio-collagen + autologous PRF membrane) versus classical GBR (Bio-Oss + Bio-Gide) for posterior Seibert Class I horizontal ridge defects.
 
-Simplified GBR produced 1.50 mm horizontal width gain vs 1.83 mm in the classical group at 6-month CBCT; buccal contour Type A (good) was comparable in both groups (64% vs 50%) and Type C (poor) was lower in the simplified group (5% vs 14%).
+Simplified GBR produced 1.50 mm horizontal width gain vs 1.83 mm in the classical group at 6-month CBCT; buccal contour Type A (good) was comparable in both groups (64% vs 50% [calc]) and Type C (poor) was lower in the simplified group (5% vs 14%).
 
-The 0.33 mm gap in horizontal gain is likely clinically minor for minor posterior ridge defects, suggesting Bio-collagen + PRF is a cost-effective biologic alternative to xenograft + collagen membrane for this indication.
+The 0.33 mm [calc] gap in horizontal gain is likely clinically minor for minor posterior ridge defects, suggesting Bio-collagen + PRF is a cost-effective biologic alternative to xenograft + collagen membrane for this indication.
 
 ## 세줄요약
 
 후향적 연구(n=44, 군당 22명): 후방 Seibert Class I 수평 결손에 단순화 GBR(Bio-collagen + 자가 PRF막) vs 고전적 GBR(Bio-Oss + Bio-Gide)을 비교하였다.
 
-단순화 GBR군의 수평폭경 증가는 1.50 mm로 고전적 GBR군(1.83 mm)보다 0.33 mm 적었으나, 협측 윤곽 Type A 비율(64% vs 50%)·Type C 비율(5% vs 14%)에서 단순화군이 비열등한 경향을 보였다.
+단순화 GBR군의 수평폭경 증가는 1.50 mm로 고전적 GBR군(1.83 mm)보다 0.33 mm [계산] 적었으나, 협측 윤곽 Type A 비율(64% vs 50%)·Type C 비율(5% vs 14%)에서 단순화군이 비열등한 경향을 보였다.
 
 두 군 간 차이는 임상적으로 미미하여, 경미한 후방 치조제 결손에는 Bio-collagen + PRF가 이종골 + 콜라겐막의 비용 효과적 대안이 될 수 있음을 시사한다.
 
@@ -36,13 +36,13 @@ The 0.33 mm gap in horizontal gain is likely clinically minor for minor posterio
 
 For minor Seibert Class I ridge defects in the posterior region (horizontal deficiency, normal height), extensive augmentation with expensive xenograft + collagen membrane may be unnecessary. This retrospective study tested a **simplified GBR** approach using **Bio-collagen (BC) + autologous PRF membrane** as a cost-effective, biologic alternative to classical Bio-Oss + Bio-Gide GBR.
 
-At 6 months (CBCT), both approaches produced meaningful horizontal width gain: simplified GBR 1.50 mm vs classical 1.83 mm. Buccal ridge contour (Type A = good, B = moderate, C = poor) was predominantly Type A in both groups. The 0.33 mm gap in HW gain is likely clinically minor for the target indication (minor posterior ridge defects pre-implant). The study introduces a 3-type buccal contour morphology classification (Type A/B/C) as a qualitative outcome tool.
+At 6 months (CBCT), both approaches produced meaningful horizontal width gain: simplified GBR 1.50 mm vs classical 1.83 mm. Buccal ridge contour (Type A = good, B = moderate, C = poor) was predominantly Type A in both groups. The 0.33 mm [calc] gap in HW gain is likely clinically minor for the target indication (minor posterior ridge defects pre-implant). The study introduces a 3-type buccal contour morphology classification (Type A/B/C) as a qualitative outcome tool.
 
 ## Key Contributions
 
 1. **PRF membrane as substitute** for resorbable collagen barrier in minor posterior ridge defects — avoids Bio-Gide cost while maintaining augmentation effect
 2. **Buccal contour classification (A/B/C)** introduced as morphological outcome measure for ridge augmentation
-3. **HW gain 1.50 mm** with simplified GBR — statistically significant vs baseline; 0.33 mm less than classical GBR
+3. **HW gain 1.50 mm** with simplified GBR — statistically significant vs baseline; 0.33 mm [calc] less than classical GBR
 4. Type C (poor contour) lower in simplified vs classical group (5% vs 14%) — trend favoring simplified
 
 ## Methodology
