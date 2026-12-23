@@ -25,7 +25,7 @@ Clinicians can sterilize ETP files repeatedly without compromising fatigue resis
 
 in vitro 연구 (NiTi 파일 60개, 3종 × autoclave 0/1/5/10회 조건) — 금속 커브 캐널 블록에서 EdgeTaper Platinum(ETP), ProTaper Gold(PTG), TruNatomy Prime의 cyclic fatigue 저항성 비교.
 
-ETP가 모든 조건에서 최고 cyclic fatigue 저항성; autoclave 1·10회 후 ETP만 저항성 유의 증가 (p=0.039, 0.021), PTG·TruNatomy는 멸균 영향 유의차 없음.
+ETP는 모든 군에서 TruNatomy보다 높고, PTG보다는 5회 멸균 후에만 유의하게 높음; autoclave 1·10회 후 ETP만 저항성 유의 증가 (p=0.039, 0.021), PTG·TruNatomy는 멸균 영향 유의차 없음.
 
 ETP는 반복 멸균 후에도 fatigue 저항성 손상 없음; 단일 캐널 형태·임상 파절률 상관 미검증으로 일반화 제한.
 
@@ -46,7 +46,7 @@ ETP는 반복 멸균 후에도 fatigue 저항성 손상 없음; 단일 캐널 �
 - Kruskal-Wallis + Dunn-Bonferroni post-hoc, α=0.05
 
 ## 4. Key Results and Benchmarks
-- Order (모든 autoclave 조건): ETP > PTG ≥ TruNatomy (TN과 PTG는 5회 후 ETP보다 유의 낮음, p=0.014)
+- ETP > TruNatomy (모든 군); ETP > PTG는 5회 후에만 유의 (p=0.014)
 - Autoclave 영향:
   - ETP: 1회·10회 후 fatigue resistance 유의 증가 (p=0.039, 0.021), broken segment 길이도 길어짐 (p=0.010)
   - PTG, TN: NS (모든 cycle)
