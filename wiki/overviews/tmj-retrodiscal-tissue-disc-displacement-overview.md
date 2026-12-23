@@ -22,7 +22,7 @@ tags: [tmj, tmd, retrodiscal-tissue, bilaminar-zone, disc-displacement, ADDWOR, 
 > - **② 그러나 균질한 한 덩어리도 아니다**: 후하방 부착부 (posterior inferior attachment, PIA)는 후상방 부착부 (posterior superior attachment, PSA)보다 강성 **2.13배**·강도 2.30배·콜라겐 1.93배·가교 (crosslink) 1.78배 (Donahue 2023). 뻣뻣한 PIA = 원판을 과두 (condyle)에 붙드는 닻, 무른 PSA = 관절융기 (articular eminence) 활주 허용.
 > - **⚠️ 두 편이 부위 방향에서 어긋난다**: Coombs는 **측두골측**이 더 뻣뻣하다 하고(p<0.001), Donahue는 **과두측(PIA)**이 더 뻣뻣하다 한다. 둘 다 돼지·체외·초록만 확보(abstract-only)라 절대값 비교가 불가능하며, 프로토콜(점증적 응력완화 vs 인장)과 부위 정의가 달라 미해결로 남는다.
 > - **③ 세포 — 약하니까 바뀐다**: 전방 원판 변위 (anterior disc displacement, ADD) 후 후방조직이 하중 견디는 섬유연골 (fibrocartilage)로 전환된다. 전구세포 유사 섬유아세포 FB2 증식 + 혈관주위세포 (pericyte) 유래 벽세포 (mural cell) 아군집 MC4 출현 → **MC4→FB2 FGF2·BMP5 곁분비** → ERK1/2(~6h) → SMAD1/5/9(~24h) (Yuan 2026). 즉 **원판을 되돌리지 못해도 조직이 스스로 원판처럼 되어간다**.
-> - **④ 신경 — 아픈 건 원판이 아니라 후방조직**: 관절원판은 **신경이 아예 없다**(pgp9.5 음성). 후방조직만 비펩타이드성 통각수용기 (non-peptidergic nociceptor, MrgprD/A3/C11) ~20%를 가지며 CGRP+ 75% 배경 위에 얹혀 있다. 모든 TMJ 조직에 저역치기계수용기 (A-LTMR)가 없어 **기계적 자극은 고유감각이 아니라 통각으로 처리된다** (Alfaro 2025).
+> - **④ 신경 — 아픈 건 원판이 아니라 후방조직**: 관절원판은 **신경이 뚜렷하게 검출되지 않는다**(pgp9.5, 마우스). 후방조직만 비펩타이드성 통각수용기 (non-peptidergic nociceptor, MrgprD/A3/C11) ~20%를 가지며 CGRP+ 75% 배경 위에 얹혀 있다. 저역치기계수용기 (A-LTMR)는 모든 TMJ 조직에서 거의 없어(0.8–6.9%) **기계적 자극은 주로 통각으로 처리될 것으로 추정된다** (Alfaro 2025).
 > - **⑤ 영상 — 사람에서도 후방조직이 먼저 움직인다**: 후방조직 T2 이완시간 (T2 relaxation time) 정상 34.4 ± 3.2 → 편측 ADD 반대측 37.8 ± 5.8 → 환측 41.6 ± 7.1 ms (p<0.001); 비정복성 (ADDwoR) 환측 43.3, 정복성 (ADDwR)은 35.8로 사실상 정상. 원판 자체 T2는 환측에서만 변했다 (Kakimoto 2024).
 > - **🔗 가장 강한 수렴 — "편측"은 편측이 아니다**: 사람 T2(무증상 반대측 상승)와 돼지 scRNA-seq(무처치 반대측도 재형성, ECM 신호는 오히려 더 강함)가 **다른 종·다른 방법으로 같은 결론**에 도달한다. 편측 원판 변위 환자에서 반대측 관절을 정상으로 가정하지 말 것.
 > - **⚠️ 남는 긴장 — 적응과 퇴행을 영상이 구분 못 한다**: Kakimoto에서 삼출·골관절염·골수부종 (JE/OA/BE)이 없는 변위 단독군(n=8)은 T2가 정상과 무차이였는데, Yuan에서는 염증 없이도 재형성이 뚜렷했다. **T2 상승은 퇴행(수분↑·콜라겐 붕괴)을 읽고, 적응성 치밀화는 오히려 반대 방향일 수 있다** — 현재 영상으로 둘을 분리할 수단이 없다 (가설, 미검증).
@@ -82,7 +82,7 @@ The therapeutic move Yuan derives from this is deliberately unconventional: rath
 
 **The articular disc is completely devoid of nerve fibres (pgp9.5-negative).** Disc displacement per se therefore cannot be a direct pain generator. The retrodisc, by contrast, carries the only dual nociceptor architecture in the joint: **~20% non-peptidergic nociceptors (MrgprD, MrgprA3, MrgprC11)**, absent from the capsule and anterior disc, layered on a **75% CGRP+ peptidergic** background (versus ~96–99% CGRP+ and near-total Htr3a+ coverage in capsule and anterior disc). And across **every** TMJ tissue there are **no low-threshold mechanoreceptors** — no parvalbumin+ fibres, no NFH+CGRP− myelinated afferents.
 
-That last absence changes the interpretation of "the retrodisc is a sensory organ." It is not a proprioceptive organ. **Mechanical input to this joint has no non-nociceptive channel to travel in.** Compression of the retrodisc by a displaced disc is routed, at the level of fibre identity, as pain.
+That last absence changes the interpretation of "the retrodisc is a sensory organ." It is not a proprioceptive organ. **Mechanical input to this joint appears to have almost no non-nociceptive channel to travel in** (A-LTMR-type fibres 0.8–6.9%; mouse histology, not a functional test). Compression of the retrodisc by a displaced disc is routed, at the level of fibre identity, as pain.
 
 ### 5. In living patients, the retrodisc moves first — and on both sides
 
@@ -111,7 +111,7 @@ Timing compounds it: Yuan's endpoint is **5 weeks** (early, adaptive), while Kak
 | [[tmj/coombs-2017-structure-function-relationships-temporomandibular-retrodiscal]] | Ex-vivo tensile, 20 porcine specimens (abstract-only) | Mechanics | Young's modulus **<1 MPa** at 5–20% strain, max **2.9 MPa** at 50%; region p<0.001, strain p<0.001; collagen organized at disc boundary, disorganized posteriorly | Removes the "posterior brake" — the restraint model is not mechanically supported |
 | [[tmj/donahue-2023-characterization-temporomandibular-joint-disc-complex]] | Yucatan minipig, structural/tensile/biochemical (abstract-only) | Regional structure | PIA vs PSA: stiffness **2.13×**, strength 2.30×, collagen 1.93×, crosslinks 1.78×; lateral disc GAG **1.48–5.39×** the attachments | Splits the retrodisc into two mechanically distinct laminae; reassigns the tether to the PIA; supplies the healthy biochemical baseline |
 | [[tmj/yuan-2026-distinct-mural-cells-fibroblasts-drive]] | Porcine unilateral ADD + scRNA-seq (2 sham / 2 ADD, 5 wk) + rat drug model | Cells / mechanism | FB2 progenitor expansion; **MC4** pericyte-derived mural subcluster emerges as dominant hub; **FGF2–FGFR1 + BMP5–BMPR1A/BMPR2**; ERK1/2 ~6 h → SMAD1/5/9 ~24 h; contralateral remodels with stronger ECM signatures; zaprinast validated in vitro + rat | Explains *how* the weak tissue converts to load-bearing fibrocartilage, and proposes amplifying adaptation instead of repositioning the disc |
-| [[tmj/alfaro-2025-sensory-fiber-types-mouse-tmj]] | Mouse IHC + transgenic reporter lines, tissue-resolved | Innervation / pain | Articular disc **pgp9.5-negative (no nerves)**; retrodisc **~20% Mrgpr+** non-peptidergic on **75% CGRP+**; **no A-LTMRs / PV+ fibres anywhere** in the joint | Locates the pain generator in the retrodisc and shows the joint has no non-nociceptive mechanosensory channel |
+| [[tmj/alfaro-2025-sensory-fiber-types-mouse-tmj]] | Mouse IHC + transgenic reporter lines, tissue-resolved | Innervation / pain | Articular disc **no nerves reliably detected (pgp9.5)**; retrodisc **~20% Mrgpr+** non-peptidergic on **75% CGRP+**; **minimal-to-no A-LTMRs / PV+ fibres anywhere** in the joint | Locates the pain generator in the retrodisc and shows the joint has no non-nociceptive mechanosensory channel |
 | [[tmj/kakimoto-2024-comparison-t2-values-displaced-unilateral]] | Human retrospective cross-sectional, 1.5T T2 mapping, 65 uADD + 17 volunteers | In-vivo imaging | Retrodiscal T2 **34.4 → 37.8 (contralateral) → 41.6 ms**; ADDwoR affected **43.3**, ADDwR affected 35.8; disc changed only on affected side; **no-JE/OA/BE subgroup (n=8) = normal** | The only human evidence: confirms the retrodisc as the earlier, more sensitive compartment, and makes "unilateral" bilateral |
 
 ## Clinical Decision Points
@@ -160,7 +160,7 @@ Timing compounds it: Yuan's endpoint is **5 weeks** (early, adaptive), while Kak
 
 **Nerves — why it hurts**
 
-- [[tmj/alfaro-2025-sensory-fiber-types-mouse-tmj]] — disc is nerve-free; retrodisc uniquely carries non-peptidergic nociceptors; no low-threshold mechanoreceptors anywhere in the joint
+- [[tmj/alfaro-2025-sensory-fiber-types-mouse-tmj]] — no nerves reliably detected in the disc; retrodisc uniquely carries non-peptidergic nociceptors; minimal low-threshold mechanoreceptors in the joint
 
 **Imaging — what you can see in a patient**
 
