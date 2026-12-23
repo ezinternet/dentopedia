@@ -40,7 +40,7 @@ SR+MA of 16 RCTs/CCTs (n=446 patients) showing CTG yields +0.64 mm STT gain vs n
 
 ## 2. Key Contributions
 
-1. First SR+MA focused exclusively on **peri-implant soft tissue thickening (STT)** — separating this endpoint from keratinized mucosa width studies.
+1. SR+MA focused on **peri-implant soft tissue thickening (STT)** — separating this endpoint from keratinized mucosa width studies.
 2. Two PICOS questions answered separately: CTG vs no graft (FQ1) and CTG vs soft-tissue substitutes (FQ2).
 3. Confirms that STT gain from CTG exceeds soft tissue substitutes by a clinically meaningful margin (WMD +0.51 mm), and that greater long-term STT benefit is seen at ≥1-year follow-up vs <1 year.
 4. Demonstrates CTG superiority for pink esthetic score (PES) and soft-tissue margin stability (less recession) over substitutes, while MBL, PPD, plaque, and bleeding indices show no significant differences between techniques.
@@ -124,7 +124,7 @@ SR+MA of 16 RCTs/CCTs (n=446 patients) showing CTG yields +0.64 mm STT gain vs n
 | Term | Definition |
 |---|---|
 | STT (Soft Tissue Thickness) | Horizontal buccal mucosal thickness at implant site; measured in mm |
-| CTG (Connective Tissue Graft) | Autogenous subepithelial graft harvested from palate/tuberosity; gold standard |
+| CTG (Connective Tissue Graft) | Autogenous subepithelial graft harvested from palate/tuberosity |
 | XCM (Xenogeneic Collagen Matrix) | Porcine-derived collagen matrix (e.g., Geistlich Mucograft); most common substitute tested |
 | ADM (Acellular Dermal Matrix) | Allogeneic dermal graft stripped of cells; alternative to CTG |
 | PRF (Platelet-Rich Fibrin) | Autologous fibrin membrane derived from centrifuged blood |
