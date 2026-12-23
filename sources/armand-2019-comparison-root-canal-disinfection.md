@@ -25,7 +25,7 @@ He/O₂ cold plasma jet is the most effective among compared modalities for root
 
 시험관 연구(추출 단근치 100개, 용량반응 + 직접 비교: He 플라즈마, He/O₂ 플라즈마, PDT를 1주 E. faecalis 바이오필름에 비교).
 
-He/O₂ 플라즈마: CFU log 5.39→0.2(~5.2 log 감소, 8분) — PDT 및 He 플라즈마 능가; SEM에서 바이오필름 완전 소실 및 상아세관 폐쇄 확인; 두 플라즈마 유형 모두 용량-반응 관계 확인.
+He/O₂ 플라즈마: CFU log 5.39→0.2(~5.2 log 감소, 8분) — PDT 및 He 플라즈마 능가; SEM에서 바이오필름 완전 소실 및 상아세관 개구부 소실 확인; 두 플라즈마 유형 모두 용량-반응 관계 확인.
 
 He/O₂ 냉플라즈마 제트가 비교 방법 중 E. faecalis 근관 소독 효과 최대 — 단, 장치 비표준화·시험관 연구만이라 임상 외삽 제한.
 
@@ -76,7 +76,7 @@ He/O₂ 냉플라즈마 제트가 비교 방법 중 E. faecalis 근관 소독 �
 | Control | 5.5 (approx.) | No change | — |
 
 - **Ranking (best → weakest)**: He/O₂ plasma > PDT > He plasma, all better than control.
-- **SEM**: He/O₂ group showed complete biofilm elimination; dentinal tubule openings obliterated — suggests deeper reactive species penetration.
+- **SEM**: He/O₂ group showed complete biofilm elimination; dentinal tubule openings obliterated.
 - Increasing plasma exposure time correlates with increasing bactericidal effect (dose-response confirmed for both gases).
 
 ## 5. Limitations and Future Work
