@@ -52,7 +52,7 @@ Porcine unilateral anterior disc displacement (ADD) model (Ni-Ti-spring elastic 
 
 ## Summary
 
-For decades, MRI and histology have shown that in long-standing anterior disc displacement without reduction the retrodiscal tissue can transform into a "pseudo-disc" — dense fibrous tissue with scattered chondrocytes and increased glycosaminoglycan — that lets patients regain function even though the disc is never recaptured. This paper is the first cellular-resolution account of how that transformation happens.
+For decades, MRI and histology have shown that in long-standing anterior disc displacement without reduction the retrodiscal tissue can transform into a "pseudo-disc" — dense fibrous tissue with scattered chondrocytes and increased glycosaminoglycan — that lets patients regain function even though the disc is never recaptured. This paper gives a cellular-resolution account of how that transformation happens.
 
 Using a porcine unilateral ADD model and single-cell RNA sequencing of disc and retrodiscal tissue, the authors show that the retrodisc (not the disc) is the mechanically responsive compartment: fibroblasts expand markedly after ADD, led by a progenitor-like subcluster (FB2, EFEMP1/APOE signature) that feeds both matrix-producing and matrix-modulating fibroblast fates, with one subcluster (FB3) acquiring a fibrocartilage signature. In parallel, a mural-cell subcluster absent from healthy retrodiscal tissue — MC4, arising from pericytes and carrying an ECM-remodeling signature — emerges after ADD and becomes the dominant signaling hub. MC4 signals to fibroblasts through FGF2 and BMP5, activating ERK1/2 early and SMAD1/5/9 later, together driving proliferation, matrix deposition, and fibrocartilage formation. TGF-β pushes mural cells toward the MC4 phenotype. Both the loaded side and the untreated contralateral side remodel, matching the bilateral biochemical signal seen on patient T2 mapping.
 
@@ -60,7 +60,7 @@ Feeding the fibroblast expression data into a combined deep-learning (P-NET) and
 
 ## Key Contributions
 
-1. **First single-cell atlas of porcine TMJ disc vs retrodiscal tissue** (sham, ADD side, contralateral side) — 5 principal cell types; porcine disc is substantially vascularized, unlike rodent disc.
+1. **Single-cell atlas of porcine TMJ disc vs retrodiscal tissue** (sham, ADD side, contralateral side) — 5 principal cell types; porcine disc is substantially vascularized, unlike rodent disc.
 2. **Retrodiscal tissue is the adaptive compartment** — fibroblast proportion jumps after ADD while the disc barely changes.
 3. **FB2 progenitor fibroblast** (EFEMP1, APOE; top pseudotime potential) expands after ADD and gives rise to ECM-producing (FB1, FB3) and modulatory (FB4–6) fibroblasts; FB3 = fibrocartilage signature.
 4. **MC4, a pericyte-derived ECM-remodeling mural-cell subcluster**, is nearly absent in healthy retrodiscal tissue and emerges after ADD as the dominant cell–cell signaling hub.
