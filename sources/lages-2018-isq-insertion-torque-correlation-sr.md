@@ -35,17 +35,17 @@ measure independent aspects of primary stability — low certainty evidence.
 - 12 studies included (from 2,017 identified)
 
 ## 2. Key Contributions
-- Pooled Pearson r=0.366, p=0.079 — NOT statistically significant
+- Spearman correlation rs=0.366, p=0.079 — NOT statistically significant
 - IT and RFA are independent, incomparable methods: each captures different biomechanical properties
 - Certainty of evidence: LOW (downgraded for risk of bias and indirectness)
 - Clinical recommendation: define ONE method per implant/patient; do not interchange or combine as equivalent measures
 - Contrasts with Tisci 2026 (r=0.44, p<0.001 — moderate and significant) — likely reflects search date and included study differences
 
 ## 3. Methodology
-PRISMA-compliant SR. Electronic databases: PubMed, Web of Science, SCOPUS, Cochrane, OVID, SciELO. Manual searches. No restrictions. Clinical trials reporting RFA (ISQ) and IT included. 3 independent researchers. 12 final studies. Pearson r pooled.
+PRISMA-compliant SR. Electronic databases: PubMed, Web of Science, SCOPUS, Cochrane, OVID, SciELO. Manual searches. No restrictions. Clinical trials reporting RFA (ISQ) and IT included. 3 independent researchers. 12 final studies. Spearman correlation between mean IT and mean ISQ.
 
 ## 4. Key Results
-- Pooled r: 0.366 (p=0.079, NS)
+- Spearman rs: 0.366 (p=0.079, NS)
 - Certainty: Low
 - Conclusion: IT and RFA are independent measurement methods
 
