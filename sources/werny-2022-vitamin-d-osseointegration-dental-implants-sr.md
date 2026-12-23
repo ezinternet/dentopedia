@@ -46,7 +46,7 @@ titanium implants 24–1740) finding vitamin D deficiency negatively affects new
 
 ## 2. Key Contributions
 
-- First systematic mapping of the vitamin D ↔ osseointegration evidence across both animal and human subjects, framed by two PICO questions (deficiency → inferior osseointegration? supplementation → superior osseointegration?).
+- Systematic mapping of the vitamin D ↔ osseointegration evidence across both animal and human subjects, framed by two PICO questions (deficiency → inferior osseointegration? supplementation → superior osseointegration?).
 - Establishes that the evidence base is overwhelmingly preclinical: 13 of 18 included studies are animal experimental; human evidence is 2 clinical studies + 3 case reports only.
 - Documents a consistent deficiency signal (3/3 animal deficiency studies showed reduced BIC/new bone formation) and a supplementation signal in disease models (8 animal studies showed enhanced BIC/NBF), while flagging that healthy-subject supplementation has only weak effect.
 - Surfaces the human early-implant-failure association (Mangano: low serum 25(OH)D → higher early dental implant failure tendency) as the clinically actionable human-side finding.
