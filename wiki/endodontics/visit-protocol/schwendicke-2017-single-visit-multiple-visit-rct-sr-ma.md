@@ -20,7 +20,7 @@ relations:
 
 SR+MA+TSA (29 RCTs, 4,341 patients, BMJ Open 2017) comparing single-visit vs multiple-visit root canal treatment for long-term complications, post-operative pain, and flare-up, with Trial Sequential Analysis to test evidence robustness.
 
-Long-term complications (RR 1.00) and post-operative pain (RR 0.99) were equivalent; single-visit showed a higher flare-up risk (RR 2.13, 95% CI 1.16–3.89) driven largely by one outlier study, but TSA confirmed the evidence was insufficient to cross the sequential monitoring boundary.
+Long-term complications (RR 1.00) and post-operative pain (RR 0.99) did not differ significantly; single-visit showed a higher flare-up risk (RR 2.13, 95% CI 1.16–3.89) driven largely by one outlier study, but TSA confirmed the evidence was insufficient to cross the sequential monitoring boundary.
 
 No outcome reached the Diversity-Adjusted Required Information Size in TSA, meaning no firm conclusion for or against either protocol is statistically supportable from the existing trial base.
 
@@ -28,13 +28,13 @@ No outcome reached the Diversity-Adjusted Required Information Size in TSA, mean
 
 단회 vs 다회 근관치료의 장기 합병증·술후 통증·flare-up을 비교한 SR+MA+TSA(29편 RCT, 4,341명, BMJ Open 2017); 순차 시험 분석(Trial Sequential Analysis, TSA)으로 근거 견고성 검증.
 
-장기 합병증(RR 1.00)·술후 통증(RR 0.99) 동등; 단회법에서 flare-up 위험 더 높음(RR 2.13)이나 한 편의 이상치 연구가 주도하며 TSA 순차 감시 경계를 넘지 못해 확정 근거 불충분.
+장기 합병증(RR 1.00)·술후 통증(RR 0.99) 유의차 없음; 단회법에서 flare-up 위험 더 높음(RR 2.13)이나 한 편의 이상치 연구가 주도하며 TSA 순차 감시 경계를 넘지 못해 확정 근거 불충분.
 
 TSA 기준 어떤 결과도 필요 정보량(DARIS)에 도달하지 못해, 기존 RCT 데이터로는 두 프로토콜 중 하나를 통계적으로 지지하는 확고한 결론 도출 불가.
 
 ## Summary
 
-This 2017 BMJ Open SR+MA+TSA by Schwendicke & Göstemeyer (Charité Berlin) is the first endodontic visit-protocol review to apply Trial Sequential Analysis to quantify the robustness of the accrued evidence. 29 controlled trials (4,341 patients) were included; 23/29 were at high risk of bias.
+This 2017 BMJ Open SR+MA+TSA by Schwendicke & Göstemeyer (Charité Berlin) applies Trial Sequential Analysis to quantify the robustness of the accrued evidence. 29 controlled trials (4,341 patients) were included; 23/29 were at high risk of bias.
 
 **Core finding**: There is insufficient evidence to determine whether clinically important differences exist between single-visit and multiple-visit root canal treatment for any of the three outcomes examined. TSA confirmed that the Diversity-Adjusted Required Information Size (DARIS) was not reached for any outcome — meaning no firm conclusion of benefit, harm, or futility is statistically supportable.
 
@@ -43,8 +43,8 @@ This 2017 BMJ Open SR+MA+TSA by Schwendicke & Göstemeyer (Charité Berlin) is t
 ## Key Contributions
 
 1. **TSA applied to visit-protocol evidence**: TSA monitoring boundaries spuriously crossed for flare-up by conventional meta-analysis — TSA correctly identifies this as insufficient evidence, not firm harm.
-2. **Long-term equivalence**: RR 1.00 (0.75–1.35) for complications ≥1 year; consistent across vitality, pain status, and periapical lesion subgroups.
-3. **Pain equivalence**: RR 0.99 (0.76–1.30); moderate GRADE evidence — the most reliable finding in this review.
+2. **Long-term complications, no significant difference**: RR 1.00 (0.75–1.35) for complications ≥1 year; consistent across vitality, pain status, and periapical lesion subgroups.
+3. **Pain, no significant difference**: RR 0.99 (0.76–1.30); moderate GRADE evidence — the most reliable finding in this review.
 4. **Flare-up signal with important caveat**: RR 2.13 (1.16–3.89), but one study (flare-up rate 20% in single-visit arm) drives the estimate; excluding it gives RR 1.85 (0.89–3.86; non-significant).
 5. **Null moderators**: Pulp vitality, preoperative pain, periapical lesion status, instrumentation type, and calcium hydroxide intracanal medication did not significantly moderate any outcome in meta-regression.
 
