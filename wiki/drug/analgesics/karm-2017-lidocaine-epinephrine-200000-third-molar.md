@@ -42,7 +42,7 @@ Clinical implication: for hemodynamically vulnerable patients — uncontrolled h
 
 ## Key Contributions
 
-1. **Multicenter RCT-level evidence for equivalent efficacy at half the epinephrine dose**: prior literature (Aggarwal 2014 in symptomatic irreversible pulpitis) had shown this for IAN block; this trial extends the finding to surgical extraction of bilateral impacted mandibular third molars — a more painful, more vasoconstriction-dependent indication.
+1. **Multicenter RCT-level evidence for equivalent efficacy at 40% of the epinephrine concentration**: prior literature (Aggarwal 2014 in symptomatic irreversible pulpitis) had shown this for IAN block; this trial extends the finding to surgical extraction of bilateral impacted mandibular third molars — a more painful, more vasoconstriction-dependent indication.
 2. **Quantified hemodynamic safety margin**: ΔSBP and ΔHR significantly smaller with 1:200,000 (p ≤ 0.01). Continuous monitoring protocol (q1 min × 5 min → q3 min × 20 min → q5 min × 70 min) gives a robust hemodynamic curve.
 3. **Crossover design controls inter-patient variability**: each participant received both formulations contralaterally, eliminating pain-threshold confounding between groups.
 4. **Practical recommendation for high-risk cohorts**: in patients where the cardiovascular safety margin matters more than the marginal vasoconstriction benefit, 1:200,000 is the preferred choice.
