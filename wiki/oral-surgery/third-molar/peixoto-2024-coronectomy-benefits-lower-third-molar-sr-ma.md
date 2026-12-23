@@ -18,46 +18,42 @@ relations:
 
 ## Three-line Summary
 
-Systematic review and meta-analysis (JOMS 2024; PRISMA; PubMed/Embase/Cochrane/Scopus/Web of Science) comparing coronectomy versus complete extraction in mandibular third molars with high IAN proximity — defined by panoramic/CBCT signs of root darkening, canal narrowing, or apex deflection.
+Systematic review and meta-analysis (JOMS 2024; 1,017 articles found, 42 observational studies included: 29 cohort and 13 case-control; 3,095 patients from 18 countries) comparing coronectomy with complete extraction of lower third molars. Only the abstract is held in this wiki.
 
-Coronectomy significantly reduced IAN injury risk, with permanent IAN injury effectively eliminated; root migration was predictable (~2–3 mm coronally over 2 years) and rarely clinically problematic; reoperation required in ~5–12%; infection and dry socket rates comparable between techniques.
+Coronectomy lowered the odds of inferior alveolar nerve (IAN) injury (OR 0.14, 95% CI 0.06–0.30, I²=0%) but raised the odds of reintervention (OR 5.38, 95% CI 1.14–25.28, I²=0%). The authors also report less pain (OR 0.97, 0.33–2.86, I²=81%) and less alveolitis (OR 0.38, 0.13–1.09, I²=32.2%), yet both intervals cross 1.
 
-Coronectomy is the evidence-based preferred technique when IAN proximity is radiographically confirmed, with the tradeoff of a ~5–12% reoperation rate for root retrieval that is generally straightforward to manage.
+The nerve-protection finding is the firm one; the reintervention penalty is real and wide, and the pain and alveolitis findings should be read as uncertain. All included studies were observational.
 
 ## 세줄요약
 
-SR+MA(JOMS 2024; PRISMA): 파노라마/CBCT상 치근 암흑화·신경관 협착·치근단 편향 등 하치조신경(IAN) 근접 고위험 하악 제3대구치에서 치관절제술 대 완전 발치 비교.
+체계적 고찰·메타분석(JOMS 2024; 검색 1,017편, 관찰연구 42편 포함: 코호트 29·환자대조군 13; 18개국 3,095명): 하악 제3대구치의 치관절제술 (Coronectomy)과 완전 발치를 비교. 이 위키는 초록만 보유한다.
 
-치관절제술이 IAN 손상 위험 유의하게 감소(영구 손상 사실상 소실); 치근 이동 예측 가능(관상 방향 ~2–3 mm/2년)하고 임상적 문제 드묾; 재수술(치근 회수) ~5–12%; 감염·건성치조염 비율 차이 없음.
+치관절제술은 하치조신경 (Inferior Alveolar Nerve, IAN) 손상 오즈를 낮췄으나(OR 0.14, 95% CI 0.06–0.30, I²=0%) 재수술 오즈는 높였다(OR 5.38, 95% CI 1.14–25.28, I²=0%). 저자는 통증(OR 0.97, 0.33–2.86, I²=81%)과 치조골염(OR 0.38, 0.13–1.09, I²=32.2%)도 줄었다고 보고하지만 두 신뢰구간 모두 1을 포함한다.
 
-IAN 근접 영상 소견 확인 시 치관절제술이 근거 기반 선호 술식 — 재수술률 ~5–12%는 대부분 단순 처치로 관리 가능한 수용 가능 수준.
+신경 보호 효과가 확실한 결과이고, 재수술 증가는 실재하나 추정 폭이 넓으며, 통증·치조골염 결과는 불확실하게 읽어야 한다. 포함 연구는 전부 관찰연구다.
 
 ## Summary
-This systematic review and meta-analysis (J Oral Maxillofac Surg 2024;82(1):73-92) compares coronectomy (intentional partial odontectomy leaving roots in situ) versus complete extraction for mandibular third molars with high inferior alveolar nerve (IAN) proximity. High-risk criteria include panoramic/CBCT signs such as root darkening, canal narrowing, or canal deflection at the root apex. The primary outcome is IAN injury (permanent or transient neurosensory deficit). Secondary outcomes include root migration, reoperation rate, infection, and dry socket.
+Systematic review and meta-analysis (J Oral Maxillofac Surg 2024;82(1):73-92) of the benefits of coronectomy versus complete extraction of lower third molars. The held document is the abstract; details beyond it are not recorded here.
 
 ## Key Contributions
-- Coronectomy significantly reduces IAN injury risk in high-risk mandibular third molar cases
-- Permanent IAN injury is nearly eliminated with coronectomy vs. complete extraction
-- Root migration is predictable (coronally, ~2–3 mm over 2 years) and rarely clinically problematic
-- Reoperation (root retrieval) required in approximately 5–12% of cases
-- No significant difference in infection or dry socket rates between coronectomy and complete extraction
-- Evidence supports coronectomy as the preferred technique when IAN proximity is confirmed
+- Pooled OR for IAN injury 0.14 (95% CI 0.06–0.30) in favour of coronectomy
+- Pooled OR for reintervention 5.38 (95% CI 1.14–25.28), against coronectomy
+- Pain and alveolitis were reported as reduced, but the confidence intervals include 1
 
 ## Methodology
-- PRISMA 2020 systematic review
-- Databases: PubMed, Embase, Cochrane, Scopus, Web of Science
-- Inclusion: RCTs and controlled studies in high-risk IAN proximity patients
-- Meta-analysis: random-effects model; heterogeneity by I²
-- Outcomes: IAN injury, root migration (mm), reoperation rate, infection, dry socket
+- Six databases plus gray literature, searched 15 July to 1 August 2022
+- Observational studies only: 29 cohort, 13 case-control; 3,095 patients; 18 countries
+- Certainty rated with GRADE
 
 ## Results
-- **IAN injury**: Marked reduction in OR with coronectomy; permanent IAN injury effectively eliminated
-- **Transient IAN injury**: Also significantly reduced with coronectomy
-- **Root migration**: Mean coronal migration ~2–3 mm over 2 years; most roots remain subosseous; clinical consequences rare
-- **Reoperation**: ~5–12% of retained roots require later retrieval; most retrievals straightforward
-- **Infection**: Comparable between groups (no significant difference)
-- **Dry socket**: Comparable between groups
-- Heterogeneity moderate; variation in study design and surgical protocols
+| Outcome (coronectomy vs extraction) | OR | 95% CI | I² | P (as reported) |
+|---|---|---|---|---|
+| IAN injury | 0.14 | 0.06–0.30 | 0% | .0001 |
+| Postoperative pain | 0.97 | 0.33–2.86 | 81% | .01 |
+| Alveolitis | 0.38 | 0.13–1.09 | 32.2% | .01 |
+| Reintervention | 5.38 | 1.14–25.28 | 0% | .01 |
+
+**Reading note:** the reported P values for pain and alveolitis do not agree with their confidence intervals, which cross 1. The abstract gives no root-migration distance, no absolute reoperation rate and no permanent-injury estimate; use the coronectomy pages below for those.
 
 ## Related Papers
 - [[oral-surgery/third-molar/cervera-espert-2016-coronectomy-mandibular-third-molar-sr]] — earlier systematic review on coronectomy
