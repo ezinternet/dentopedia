@@ -22,7 +22,7 @@ text_filename: kim-2016-occupational-radiation-procedures-doses-korean-dentists.
 
 Cross-sectional survey of 658 South Korean dentists (2012–2013) linked to the National Dose Registry, examining occupational radiation doses and protection behaviors across demographic and regional subgroups.
 
-Mean annual effective dose was 0.18 mSv (male) and 0.13 mSv (female) — below 1% of the 20 mSv/year occupational limit — with panoramic radiography the most frequently performed procedure; female dentists in provincial areas had significantly higher cumulative doses than metropolitan counterparts.
+Mean annual effective dose was 0.18 mSv (male) and 0.13 mSv (female) — below 1% of [calc] the 20 mSv/year occupational limit — with panoramic radiography the most frequently performed procedure; female dentists in provincial areas had significantly higher cumulative doses than metropolitan counterparts.
 
 Average recorded doses were well below the occupational limit; higher doses among female dentists in provincial areas suggest where monitoring could focus (our inference; the abstract does not assess health risk).
 
@@ -30,7 +30,7 @@ Average recorded doses were well below the occupational limit; higher doses amon
 
 한국 치과의사 658명을 국가선량레지스트리에 연계한 2012–2013년 단면 연구로, 인구통계 및 지역별 직업 방사선 피폭과 방호 행태를 분석했다.
 
-연평균 유효선량은 남성 0.18 mSv, 여성 0.13 mSv로 직업 한도(20 mSv/y)의 1% 미만이었고, 파노라마 촬영(Panoramic Radiography)이 가장 빈번했으며 지방 여성 치과의사의 누적 선량이 대도시보다 유의하게 높았다.
+연평균 유효선량은 남성 0.18 mSv, 여성 0.13 mSv로 직업 한도(20 mSv/y)의 1% 미만 [계산]이었고, 파노라마 촬영(Panoramic Radiography)이 가장 빈번했으며 지방 여성 치과의사의 누적 선량이 대도시보다 유의하게 높았다.
 
 표준 방호 시설 하에서 치과 방사선 업무의 직업적 위험은 매우 낮으나, 지역 및 행태 격차를 고려해 지방·농촌 환경에서의 방사선 방호 모니터링 강화가 권고된다.
 
