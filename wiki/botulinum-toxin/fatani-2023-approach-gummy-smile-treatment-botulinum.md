@@ -18,7 +18,7 @@ tags: [gummy-smile, botulinum-toxin-a, narrative-review, yonsei-point, dosing, m
 
 Narrative review (62 screened → 28 included) of BTX-A for gummy smile (muscular etiology), covering Mazzuco-Hexsel subtype classification (anterior/posterior/asymmetric/mixed), injection technique (Yonsei point and subtype-specific 4-point protocol), and dosing across 9 tabulated clinical trials.
 
-Standard dose is 2.0–2.5 IU per muscle region (gender/severity-adjusted; range across studies 1.25–7.5 U); effect onset is 1–2 weeks, peak ~2 weeks, duration 4–6 months; ptosis and asymmetric smile are the main dose-dependent complications.
+Standard dose is 2.0–2.5 IU per muscle region (gender/severity-adjusted; the tabulated studies used about 2–5 IU); effect onset is 1–2 weeks, peak ~2 weeks, duration 4–6 months; overdose can cause ptosis or lip drooping.
 
 No PRISMA/risk-of-bias appraisal and single authorship limit evidence weight; practical value lies in the indication framework (corrective/adjuvant/palliative) and contraindication checklist, rather than as quantitative evidence synthesis.
 
@@ -26,7 +26,7 @@ No PRISMA/risk-of-bias appraisal and single authorship limit evidence weight; pr
 
 PubMed·Google Scholar 검색 62편 → 28편 포함 서술적 고찰 — muscular-etiology gummy smile에서 BTX-A의 Mazzuco-Hexsel 아형 분류, Yonsei point 기반 4-point 주사 기법, 9편 임상시험 dose·결과 표 제공.
 
-표준 용량 2.0–2.5 IU/region(성별·중증도 조정, 범위 1.25–7.5 U); 효과 onset 1–2주, 지속 4–6개월; ptosis·smile 비대칭은 dose-dependent 주요 합병증.
+표준 용량 2.0–2.5 IU/region(성별·중증도 조정, 표에 실린 연구들은 약 2–5 IU); 효과 onset 1–2주, 지속 4–6개월; 과용량 시 하수(Ptosis)·입술 처짐 가능.
 
 PRISMA·비뚤림위험 평가 없고 단독 저자 검색이어서 근거 등급은 낮음; 적응증 3축 framework(corrective/adjuvant/palliative) 및 금기 체크리스트는 임상 실용 가치 있음.
 
