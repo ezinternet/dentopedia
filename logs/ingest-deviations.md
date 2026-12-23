@@ -1699,3 +1699,36 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-12-23 | ali-eldin-2026-giomer-hvgic-class-ii-primary-molars-rct | source-data-issue | Source-fidelity check: giomer was also better on fracture/retention and marginal adaptation at 3 months |
 | 2026-12-23 | giok-2026-factors-implant-failure-umbrella-review | source-data-issue | Source-fidelity check: 25 articles describing 35 associations, not 25 meta-analyses |
 | 2026-12-23 | catella-lawson-2001-cyclooxygenase-inhibitors-aspirin-nejm | source-data-issue | Source-fidelity check: aspirin-first protects only with a single daily ibuprofen dose |
+| 2026-12-23 | kaur-2026-cracked-tooth-syndrome-umbrella-review | source-data-issue | Source-fidelity check: "independently predicted" softened to "associated with" |
+| 2026-12-23 | cimino-2025-counselling-vs-splint-tmd-neck-pain-rct | source-data-issue | Source-fidelity check: "first RCT specifically powered" claim removed |
+| 2026-12-23 | emshoff-2026-subchondral-bone-splint-tmd-arthralgia-cbct | source-data-issue | Source-fidelity check: "first study" and "establishes" claims softened |
+| 2026-12-23 | saad-2024-reliability-of-the-digital-functionally | source-data-issue | Source-fidelity check: "first" and "validated, comparable to T-Scan" claims removed |
+| 2026-12-23 | zhang-2025-llm-patient-instructions-dentistry-sr-ma | source-data-issue | Source-fidelity check: "first quantitative pooled accuracy" claim removed |
+| 2026-12-23 | mrinalini-2024-endodontic-access-cavity-design-and | source-data-issue | Source-fidelity check: 2020-guided and OSF-registered, not "2020-registered"; "first" claim removed |
+| 2026-12-23 | saeed-2021-impact-of-access-cavity | source-data-issue | Source-fidelity check: screening and inclusion counts differ between abstract and body; discrepancy noted |
+| 2026-12-23 | paixao-2022-sonic-ultrasonic-activation-sr-ma | source-data-issue | Source-fidelity check: 12 databases; effect is a mean difference, not SMD; CIs added; in vitro only, no pain outcome |
+| 2026-12-23 | keykha-2024-iatrogenic-paresthesia-mandibular-treatment-sr | source-data-issue | Source-fidelity check: photobiomodulation evidence is 5 studies, 4 of 5 positive |
+| 2026-12-23 | gonzalez-martin-2024-ultrathin-feldspathic-veneer-sem-etching | source-data-issue | Source-fidelity check: "first study to demonstrate" softened (exploratory, no statistics) |
+| 2026-12-23 | kam-hepdeniz-2023-no-prep-indirect-composite-laminate | source-data-issue | Source-fidelity check: "longest published" claim removed |
+| 2026-12-23 | fatani-2023-approach-gummy-smile-treatment-botulinum | source-data-issue | Source-fidelity check: dose range corrected |
+| 2026-12-23 | rojo-sanchis-2023-non-surgical-management-gingival-smile | source-data-issue | Source-fidelity check: number of included studies corrected to 15 |
+| 2026-12-23 | badawy-2025-enamel-wear-zirconia-endocrowns-2year | source-data-issue | Source-fidelity check: wear is volumetric (mm3), not depth in mm |
+| 2026-12-23 | esposito-2009-horizontal-vertical-bone-augmentation-cochrane | source-data-issue | Source-fidelity check: CIs corrected to 0.92-35.82 and 1.10-22.40 |
+| 2026-12-23 | araujo-2005-dimensional-ridge-alterations-tooth-extraction | source-data-issue | Source-fidelity check: claim about immediate implants removed (not studied in the paper) |
+| 2026-12-23 | cho-2024-crestal-sinus-augmentation-limited-bone | source-data-issue | Source-fidelity check: kit brand and "zero perforations" are not reported; healing 225.5 days, CBCT at 202.3 days |
+| 2026-12-23 | albash-2023-implant-protrusion-initial-bone-tsfe | source-data-issue | Source-fidelity check: title corrected; IBG means intrasinus bone gain; initial bone height not correlated |
+| 2026-12-23 | kozuma-2017-chronic-sinusitis-sinus-augmentation-infection | source-data-issue | Source-fidelity check: abstract-only: rewritten to its correlations; "all 8 in sinusitis group" and the treatment protocol are not supported |
+| 2026-12-23 | lee-2020-cbct-inferior-maxillary-sinus-3d-evaluation | source-data-issue | Source-fidelity check: male right side showed the reverse pattern; 2-D underestimation claim removed |
+| 2026-12-23 | stagnaro-borgia-2022-immediate-implant-buccal-defect-tuberosity-rct | source-data-issue | Source-fidelity check: 0.61 vs 0.58 mm buccal resorption not in the paper; ridge thickness change <0.5 mm, n=31 |
+| 2026-12-23 | azarias-2025-survival-rate-immediate-loaded-implants | source-data-issue | Source-fidelity check: 0.07-1.6 mm bone loss range not in the paper |
+| 2026-12-23 | ghafoor-2023-neurological-complications-local-anesthesia-dentistry | source-data-issue | Source-fidelity check: 7.3x paresthesia figure is not in this paper (it is from Becker 2012) |
+| 2026-12-23 | zhou-2026-surgical-protocols-peri-implantitis-cohort | source-data-issue | Source-fidelity check: odds ratio had been worded as probability |
+| 2026-12-23 | heuzeroth-2021-thermal-exposure-osteotomy-osseointegration | source-data-issue | Source-fidelity check: drilling times corrected to 4.5 vs 10.3 s |
+| 2026-12-23 | benic-2014-loading-protocols-single-implant-crowns-sr-ma | source-data-issue | Source-fidelity check: 10 RCTs vs conventional plus 1 RCT vs early loading |
+| 2026-12-23 | roccuzzo-2022-implants-periodontitis-history-20year-prospective | source-data-issue | Source-fidelity check: survival 94.9/91.8/93.1% (p=.29), not 91.2 vs 81.0%; non-compliance OR 14.59 |
+| 2026-12-23 | samani-2025-nsaids-endodontic-postoperative-network | source-data-issue | Source-fidelity check: "first network MA" claim removed |
+| 2026-12-23 | karm-2017-lidocaine-epinephrine-200000-third-molar | source-data-issue | Source-fidelity check: epinephrine concentration wording corrected to 40% |
+| 2026-12-23 | zhang-2021-exercise-vs-splint-tmd-sr-ma | source-data-issue | Source-fidelity check: no significant difference in pain or MMO; "exercise superior", GRADE and adherence claims removed |
+| 2026-12-23 | padmakumar-2022-irrigating-solutions-dentin-structure-ftir | source-data-issue | Source-fidelity check: title, authors and groups corrected; silver citrate, not silver nitrate; no microhardness, EDTA or CHX in the study |
+| 2026-12-23 | ban-2023-dental-zirconia-types-development-review | source-data-issue | Source-fidelity check: strength ranges per grade are not in the paper; UHTZ strength is comparable to 5Y |
+| 2026-12-23 | kui-2023-translucent-zirconia-fixed-prosthodontics-overview | source-data-issue | Source-fidelity check: strength ranges, single-crown-only limit and MDP standard not in the paper; minimum 1.2 mm for 4Y/5Y |
