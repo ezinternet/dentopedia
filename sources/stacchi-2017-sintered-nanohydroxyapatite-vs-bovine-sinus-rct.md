@@ -48,7 +48,7 @@ The prespecified null hypothesis was therefore **accepted**: at 6 months the ost
 
 ## 2. Key Contributions
 
-- First prospective **split-mouth** direct histological comparison of *pure sintered* nanohydroxyapatite against ABB in lateral maxillary sinus augmentation — prior nanocrystalline HA evidence used HA embedded in a highly porous silica gel matrix, not pure sintered NHA.
+- Prospective **split-mouth** direct histological comparison of *pure sintered* nanohydroxyapatite against ABB in lateral maxillary sinus augmentation — prior nanocrystalline HA evidence used HA embedded in a highly porous silica gel matrix, not pure sintered NHA.
 - Provides a within-patient controlled estimate that removes inter-individual healing variability, the main confounder of between-patient graft comparisons.
 - Couples the histological endpoint (6-month histomorphometry) with a clinical endpoint (implant survival after 12 months of loading) in the same cohort — a pairing most histology-only sinus trials lack.
 - Documents a **null result** (34.9% vs 38.5% vital bone) with adequate power calculation (24 sinuses/group to detect effect size 0.6, α = 0.05, power 80%), which is the useful direction for the alloplast-vs-xenograft question: absence of a detectable difference, not a claim of superiority.
