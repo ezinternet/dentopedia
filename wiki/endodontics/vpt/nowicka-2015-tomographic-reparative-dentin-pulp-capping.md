@@ -14,35 +14,38 @@ tags: [DPC, Biodentine, MTA, calcium-hydroxide, dentin-bridge, CBCT, in-vivo]
 ---
 
 ## Three-line Summary
-In vivo human study with CBCT and histology (J Endod 2015, 44 human third molars scheduled for extraction, 4 groups, 6-week observation) evaluating reparative dentin bridge formation after mechanical pulp exposure capped with Ca(OH)₂, MTA, Biodentine, or Single Bond Universal (SBU).
+In vivo human study (44 intact third molars scheduled for extraction, 4 groups, 6 weeks) using CBCT and histology to evaluate reparative dentin bridges after mechanical pulp exposure capped with Ca(OH)₂, MTA, Biodentine, or Single Bond Universal (SBU).
 
-Biodentine produced the most complete and homogeneous dentin bridges, followed by MTA, then Ca(OH)₂ (with frequent tunnel defects); SBU triggered cytotoxic/inflammatory responses and is contraindicated for DPC.
+Bridges in the Ca(OH)₂, MTA and Biodentine groups were significantly thicker and larger than with SBU; Biodentine had the highest average and maximum volume, and MTA had the highest mean density (SBU the lowest).
 
-These CBCT findings support the clinical preference hierarchy Biodentine ≥ MTA > Ca(OH)₂, and provide a hard-tissue formation rationale for bioceramic superiority in vital pulp therapy.
+Only Biodentine and MTA exceeded SBU in average bridge volume in the conclusion; the held text is the abstract, which gives no significant ranking among the three bioactive/Ca(OH)₂ groups.
 
 ## 세줄요약
-생체 내 (In vivo) 사람 치아 연구 — 콘빔 CT (CBCT)·조직검사(J Endod 2015, 발치 예정 3대구치 44개, 4군, 6주): 기계적 치수 노출 후 Ca(OH)₂·MTA·Biodentine·Single Bond Universal(SBU) 4종 첩약의 수복상아질 교(Dentin Bridge) 형성 평가.
+사람 치아 생체 내 (In vivo) 연구 — 발치 예정 건전 제3대구치 44개, 4군, 6주: 기계적 치수 노출 후 Ca(OH)₂·MTA·Biodentine·Single Bond Universal (SBU)로 덮고 콘빔 CT (CBCT)와 조직검사로 상아질 교 (Dentin Bridge)를 평가.
 
-Biodentine이 가장 균질하고 완전한 상아질 교 형성(1위), MTA 2위, Ca(OH)₂는 터널 결함이 많아 열위; SBU는 독성/염증 반응 → DPC 금기.
+Ca(OH)₂·MTA·Biodentine군의 교는 SBU군보다 유의하게 두껍고 부피가 컸다; 평균·최대 부피는 Biodentine, 평균 밀도는 MTA가 가장 높았고 SBU가 가장 낮았다.
 
-이 미세CT 소견은 임상 재료 선택 우선순위(Biodentine ≥ MTA > Ca(OH)₂)를 경조직 형성 측면에서 뒷받침하며, 생체활성 세라믹 재료의 우위에 대한 기전적 근거를 제공한다.
+결론에서 SBU보다 평균 부피가 유의하게 큰 것은 Biodentine과 MTA였다; 보유 본문은 초록이며 나머지 세 재료 사이의 유의한 순위는 제시되지 않는다.
 
 ## Summary
-J Endod 2015 in vivo. 44개 발치 예정 무우식 3대구치; 기계적 치수 노출; Ca(OH)₂/MTA/Biodentine/Single Bond Universal 적용; 6주 후 발치해 CBCT·조직검사로 상아질 교형성 평가.
+Forty-four caries-free human third molars were mechanically exposed, capped with one of four materials, and extracted after 6 weeks. CBCT density and volume of the reparative dentin bridge were scored. Bridge volume depended on the capping material.
 
 ## Key Contributions
-- Biodentine: 가장 균질하고 완전한 dentin bridge 형성
-- MTA: 양호한 bridge 형성
-- Ca(OH)₂: bridge 형성 열위 (터널 결함 多)
-- SBU(Single Bond Universal): 독성 반응 → DPC 금기
-- Biodentine ≥ MTA > Ca(OH)₂ >> SBU
+- Biodentine: highest average and maximum bridge volume
+- MTA: highest mean bridge density
+- SBU: lowest density, and significantly thinner and smaller bridges than the other three materials
 
 ## Methodology
-In vivo; 44 human third molars scheduled for extraction (extracted at 6 wk); mechanical exposure; 4 groups (n=11); 6wk observation; CBCT and histologic analysis
+In vivo; 44 human third molars scheduled for extraction; mechanical exposure; 4 groups; 6-week observation; CBCT and histologic examination.
 
 ## Results
-Complete dentin bridge: Biodentine > MTA > Ca(OH)₂ > SBU  
-SBU: inflammatory/toxic response observed
+| Outcome | Finding |
+|---|---|
+| Thickness and volume | Ca(OH)₂, MTA, Biodentine > SBU (significant) |
+| Highest average and maximum volume | Biodentine |
+| Mean density | Highest MTA, lowest SBU |
+
+The abstract does not report tunnel defects, bridge homogeneity, or an inflammatory/toxic response.
 
 ## Related Papers
 - [[endodontics/vpt/hatipoglu-2025-direct-pulp-capping-nmr-rct]] — 임상 DPC NMR
