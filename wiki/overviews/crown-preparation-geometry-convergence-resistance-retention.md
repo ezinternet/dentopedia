@@ -17,7 +17,7 @@ source: synthesis
 > - **핵심 명제**: Shillingburg 교과서의 6° 총수렴각(Total Occlusal Convergence, TOC)은 임상에서 도달 불가능한 이상치이고, 실제 권장 범위는 **10–22°**(Tiu 2015 SR)이며 실제 임상은 25–32°까지 과도하게 over-taper 되어 있다.
 > - TOC 측정 단계별 비교: 학생 preclinical 약 11–12° → 임상(Dubai 개원의) MD 24.6°/BL 32.6° → preclinical↔clinical gap이 1.5–2배.
 > - **치아별 TOC 민감도**(Vinnakota 2015): 견치·대구치는 민감(8° 증가 시 retention ~40% 감소), 소구치는 둔감(NS) → 견치·대구치는 14° 이하로 통제할 가치가 있고 소구치는 약간 over-taper 허용.
-> - **보조 유지·저항형의 trade-off**(핵심 발견): grooves/holes는 retention을 ~35–50% 올리지만 변연부 들뜸(marginal float)을 2–3배 악화시킨다 (Yang 2015). Roudsari 2011은 marginal float을 측정 안 해 grooves를 호의적으로 보고 → 두 논문을 같이 읽어야 정확.
+> - **보조 유지·저항형의 trade-off**(핵심 발견): grooves/holes는 retention을 ~35–50% 올리지만 변연부 들뜸(marginal float)을 2–3배 악화시킨다 (Yang 2015). Roudsari 2011에서는 치경부 1.5 mm의 TOC 감소(221 N)가 인접면 홈(157 N)보다 유의하게 효과적이었다 → 짧은 대구치에서는 홈보다 치경부 축벽 평행화가 먼저다.
 > - **운영 규칙**: retention이 충분하면 보조형을 예방적으로 박지 말 것. 명백한 retention 부족 시(path-of-insertion 측정 후)에만 적용. 20° groove만 retention↑(미미)+fit 유지의 Goldilocks이나 gain이 작음.
 > - **임시 크라운**(Alqarawi 2024): 3D 프린팅이 milling 대비 모든 조건에서 retention 2–3배 우위 → 장기 임시(임플란트 healing 6개월, ortho-resto 단계)는 3D 프린팅 우선, 단기 1–2주는 chair-side milling/PMMA로 충분.
 > - **지르코니아 cementation**(Harb 2021): 핫애시드(48% HF + 69% HNO₃) etching은 유지력을 유의 향상시키나(p=0.001) 안전상 일반 진료실 사용 불가 → 실용 baseline은 air-abrasion(50 μm 알루미나) + MDP 함유 primer + Panavia SA Cement.
@@ -72,7 +72,7 @@ Clinical bottom line: avoid prophylactic auxiliary features when geometry is alr
 
 ## Cluster 1 — 권장 TOC vs 임상 실제 TOC
 
-**권장 TOC의 역사적 이동 [확인]** — Tiu 2015 SR (J Prosthet Dent 2015;113(3):175, 1006→23편)에 따르면 권장 TOC는 1960년대 교과서의 2-5°에서 현재 10-22°까지 약 4-decade에 걸쳐 이동했다. 핵심 원인은 임상에서 2-5°가 도달 불가능하기 때문 — 자체 결과에서도 in-mouth가 out-of-mouth보다 일관되게 높았다.
+**권장 TOC의 역사적 이동 [확인]** — Tiu 2015 SR (J Prosthet Dent 2015;113(3):175, 1006→23편)에 따르면 권장 TOC는 1960년대 교과서의 2-5°에서 현재 10-22°까지 약 4-decade에 걸쳐 이동했다. 핵심 원인은 임상에서 2-5°가 도달 불가능하기 때문 — 초록은 권장값이 구강 외 조건에서 달성되기 더 쉽다고 적는다.
 
 **TOC values 측정 단계별 비교**
 
@@ -106,9 +106,9 @@ Clinical bottom line: avoid prophylactic auxiliary features when geometry is alr
 ## Cluster 3 — 보조 유지·저항형의 retention-fit trade-off
 
 **Roudsari 2011** — 짧은 대구치(3.0 mm 높이) × 22° TOC × chamfer 기본형에서:
-- Proximal grooves 추가 → 156.75 N (control 대비 유의 ↑)
-- Cervical 1.5 mm TOC 22°→4° 환원 → control 대비 유의 ↑
-- **단, marginal fit은 측정하지 않음** — retention만 보면 두 옵션 모두 OK
+- Proximal grooves 추가 → 156.75 (30.96) N (control 대비 P=.002)
+- Cervical 1.5 mm TOC 22°→4° 환원 → 221.06 (27.02) N (control 대비 P<.001; grooves 대비도 P<.001로 우월)
+- 저자 결론: **치경부 TOC 감소가 더 효과적**. 보유한 초록에 marginal fit 결과는 없음
 
 **Yang 2015 [확인 — Roudsari의 빈틈을 채움]** — 같은 조건(20° TOC, 2.5 mm 높이 짧은 대구치)에서 보조형 효과를 retention + marginal float 둘 다 측정:
 
@@ -125,10 +125,10 @@ Clinical bottom line: avoid prophylactic auxiliary features when geometry is alr
 (굵게 = control 대비 P<0.05 marginal float 악화)
 
 **Synthesis [미검증] — 핵심 발견**
-1. **Roudsari 2011 단독으로는 grooves를 routine 권장할 수 있지만, Yang 2015 결합 시 그 권장은 보류**된다. Retention은 ~35-50% 증가하지만 marginal float이 2-3배 악화되어 장기 cement washout / 이차 우식 위험 증가.
+1. **Roudsari 2011에서도 grooves는 치경부 TOC 감소보다 열위였고, Yang 2015를 더하면 grooves의 routine 권장은 근거가 약하다.** Retention은 ~35-50% 증가하지만 marginal float이 2-3배 악화되어 장기 cement washout / 이차 우식 위험 증가.
 2. **20° groove는 유일하게 retention 약간↑(NS) + marginal fit 유지** — Goldilocks configuration이지만 retention gain이 미미해 실제 활용 가치는 낮다.
 3. **Operating rule**: 충분한 retention이 있을 때 보조형 박지 말 것. 명백히 retention 부족할 때만 (path-of-insertion 측정 후) 적용. Yang 2015 저자 결론과 일치.
-4. **Roudsari가 grooves를 favorably 보고한 이유**는 marginal float을 측정하지 않았기 때문 — 두 논문을 같이 읽지 않으면 잘못된 결론에 도달.
+4. **두 논문의 방향은 일치한다** — Roudsari는 치경부 TOC 감소를 grooves보다 위에 두었고, Yang은 grooves의 변연 적합 비용을 보였다.
 
 ## Cluster 4 — 임시 크라운 제작 기술 × TOC × finish line
 
