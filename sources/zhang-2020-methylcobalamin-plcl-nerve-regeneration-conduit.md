@@ -41,7 +41,7 @@ Biodegradable PLCL conduits with local MeCbl delivery offer a promising alternat
 
 - Demonstrated fabrication of rolled-and-sutured PLCL nerve guidance conduits (NGCs) loaded with methylcobalamin (MeCbl) at three concentrations (5%, 15%, 25% wt).
 - Showed sustained in vitro MeCbl release from PLCL films for up to 21 days.
-- Established dose-dependent effects: 15% MeCbl loading was optimal for Schwann cell proliferation/elongation and Neuro2a neuron cell proliferation in vitro.
+- MeCbl films promoted Schwann cell proliferation/elongation and Neuro2a proliferation in vitro; the 15% conduit gave the most satisfactory recovery in vivo.
 - Confirmed in vivo peripheral nerve regeneration across a 10 mm sciatic nerve gap in rats, with motor and sensory function recovery and improved myelination at the 15% dose.
 
 ## 3. Methodology and Architecture
@@ -54,7 +54,7 @@ Biodegradable PLCL conduits with local MeCbl delivery offer a promising alternat
 ## 4. Key Results and Benchmarks
 
 - MeCbl released sustainably from PLCL films up to 21 days.
-- MeCbl-loaded films enhanced Schwann cell proliferation and elongation (dose-dependent, optimal at 15%).
+- MeCbl-loaded films enhanced Schwann cell proliferation and elongation.
 - Enhanced Neuro2a cell proliferation on MeCbl films.
 - In vivo: 15% MeCbl-PLCL conduit demonstrated largest axon diameter and thickest myelinated fibers among groups.
 - Recovery of both motor and sensory function observed with MeCbl-loaded conduits.
