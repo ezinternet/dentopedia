@@ -3,7 +3,7 @@ title: "Current understanding of the etiology, diagnosis, treatment, and managem
 authors: Yun-Jeong Kim, Young Woo Song, Shin-Young Park, Jae-Kook Cha, Jun-Beom Park, Ki-Tae Koo
 year: 2024
 date: 2024-12-30
-doi: 10.5051/jpis.2404630231
+doi: 10.5051/jpis.2403920196
 source: kim-2024-peri-implant-diseases-consensus-korean-academy-periodontology.md
 category: [implants/peri-implantitis]
 evidence_level: consensus
