@@ -42,7 +42,7 @@ Split-mouth randomized clinical trial. n=20 patients (40 onlays: 20 e.max CAD, 2
 
 ## Results
 - 90% KM survival: both groups at 2 years (no difference, p>0.05)
-- 2 failures per group (debonding or fracture)
+- 2 failures per group: 2 mechanical (debonded onlays) and 2 biological (hypersensitivity needing root canal treatment); no fractures
 - Marginal discoloration, adaptation, surface texture: significant within-group changes over time
 - Voco Grandio color match: significant within-group change
 - e.max CAD: numerically better surface texture over time
