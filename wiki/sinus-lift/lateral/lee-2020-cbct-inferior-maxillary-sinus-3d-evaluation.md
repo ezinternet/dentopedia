@@ -17,7 +17,7 @@ tags: [cbct, maxillary-sinus, 3d-visualization, nasal-cavity-floor, anatomy, sex
 
 Retrospective 3-D CBCT study (n=60 young Korean adults, 30 M / 30 F, 20s, Mimics 22.0 segmentation) measuring inferior maxillary sinus height, width, and volume relative to the nasal cavity floor (NCF) reference plane.
 
-All inferior sinus dimensions were significantly larger in males (NCF-F height ~15 vs ~11 mm, CW ~24.5 vs ~20.5 mm, SW ~32.5 vs ~26.1 mm, volume); dimensions were generally larger with bizygomatic breadth ≥127 mm, except on the right side in males, where the <127 mm group was larger.
+All inferior sinus dimensions were significantly larger in males (NCF-F height ~15 vs ~11 mm, CW ~24.5 vs ~20.5 mm, SW ~32.5 [calc] vs ~26.1 mm, volume); dimensions were generally larger with bizygomatic breadth ≥127 mm, except on the right side in males, where the <127 mm group was larger.
 
 Pre-implant CBCT in the posterior maxilla should account for sex-based sinus size differences.
 
@@ -25,7 +25,7 @@ Pre-implant CBCT in the posterior maxilla should account for sex-based sinus siz
 
 한국인 20대 60명 (남 30 / 여 30) 후향적 콘빔 전산화 단층촬영 (CBCT) 3차원 연구 (Mimics 22.0): 비강저 (Nasal Cavity Floor, NCF) 기준면에서 상악동 하부 높이·폭·부피 계측.
 
-모든 하부 상악동 치수가 남성에서 유의하게 큼 (NCF-F 높이 ~15 vs ~11 mm, CW ~24.5 vs ~20.5 mm, SW ~32.5 vs ~26.1 mm); 협골 폭 (Bizygomatic Breadth) ≥127 mm에서 대체로 더 크나 남성 우측은 반대.
+모든 하부 상악동 치수가 남성에서 유의하게 큼 (NCF-F 높이 ~15 vs ~11 mm, CW ~24.5 vs ~20.5 mm, SW ~32.5 [계산] vs ~26.1 mm); 협골 폭 (Bizygomatic Breadth) ≥127 mm에서 대체로 더 크나 남성 우측은 반대.
 
 후방 상악 임플란트 전 CBCT 계획 시 성별 차이 고려 필요.
 
