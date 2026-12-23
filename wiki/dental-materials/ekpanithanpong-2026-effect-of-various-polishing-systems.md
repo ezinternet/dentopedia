@@ -23,7 +23,7 @@ In vitro bench study (BMC Oral Health 2026; Chulalongkorn University group, Bang
 
 Polishing always improved roughness but never reached the glazed baseline (zirconia Ra glaze 0.02, grind 0.97, EVE 0.68, Komet 0.39, OptraGloss 0.40 µm; lithium disilicate Ra glaze 0.03, grind 1.29, EVE 0.86, Komet 0.51, OptraGloss 0.44 µm; P < 0.001), the three kits differed in roughness but not in bacterial adhesion (lithium disilicate P = 1.000; zirconia P ≥ 0.903), and polishing lowered biofilm only on zirconia (2.59% ground → 0.33–0.74%), not on lithium disilicate (8.51% ground → 6.38–8.11%).
 
-Clinically, chairside polishing is a defensible endpoint after adjusting zirconia (Komet or OptraGloss bring Ra to 0.39–0.40 µm, under the 0.5 µm tactile threshold, and cut biofilm ~3.5–8×), whereas adjusted lithium disilicate gains no biofilm benefit and should be re-glazed when feasible — a single-species, 48-h static in vitro conclusion with no strength or aging data.
+Clinically, chairside polishing is a defensible endpoint after adjusting zirconia (Komet or OptraGloss bring Ra to 0.39–0.40 µm, under the 0.5 µm tactile threshold, and cut biofilm ~3.5–8× [calc]), whereas adjusted lithium disilicate gains no biofilm benefit and should be re-glazed when feasible — a single-species, 48-h static in vitro conclusion with no strength or aging data.
 
 ## 세줄요약
 
@@ -31,7 +31,7 @@ Clinically, chairside polishing is a defensible endpoint after adjusting zirconi
 
 연마는 항상 조도를 개선했지만 유약 기준선에는 도달하지 못했고 (지르코니아 Ra: 유약 0.02, 연삭 0.97, EVE 0.68, Komet 0.39, OptraGloss 0.40 µm; LDS Ra: 유약 0.03, 연삭 1.29, EVE 0.86, Komet 0.51, OptraGloss 0.44 µm; P < 0.001), 세 키트는 조도에서는 유의차가 있었으나 세균 부착에서는 차이가 없었으며 (LDS P = 1.000; 지르코니아 P ≥ 0.903), 생물막 감소는 지르코니아에서만 나타났다 (연삭 2.59% → 0.33–0.74%; LDS는 연삭 8.51% → 6.38–8.11%).
 
-임상적으로 조정된 지르코니아는 체어사이드 연마로 마무리해도 되지만 (Komet·OptraGloss가 Ra 0.39–0.40 µm로 촉각 인지 한계 0.5 µm 이하, 생물막 약 3.5–8배 감소), 조정된 LDS는 생물막 이득이 없어 재유약이 권장된다 — 단일 균종·48시간 정적 인비트로 모델이며 강도·노화 데이터는 없음.
+임상적으로 조정된 지르코니아는 체어사이드 연마로 마무리해도 되지만 (Komet·OptraGloss가 Ra 0.39–0.40 µm로 촉각 인지 한계 0.5 µm 이하, 생물막 약 3.5–8 [계산]배 감소), 조정된 LDS는 생물막 이득이 없어 재유약이 권장된다 — 단일 균종·48시간 정적 인비트로 모델이며 강도·노화 데이터는 없음.
 
 ## Summary
 
@@ -46,7 +46,7 @@ The biological outcome split by material rather than by kit: on zirconia, polish
 - **Head-to-head of three chairside polishing protocols on two ceramic classes**, framed as material-specific (EVE Diapro/Diacera) versus universal (OptraGloss, Komet) — a comparison the material-specific-kit marketing implies but rarely tests directly.
 - **Quantifies the residual roughness gap left by adjustment**: even the best kit ends 13–20× above glaze (0.39–0.40 µm vs 0.02 µm on zirconia) and above the 0.2 µm plaque threshold, against a 0.5 µm patient-detectability ceiling.
 - **Material-dependent ranking**: OptraGloss best on lithium disilicate (0.44 µm, tied with Komet at 0.51), Komet best on zirconia (0.39 µm, tied with OptraGloss at 0.40); EVE worst on both (0.86 / 0.68 µm).
-- **Pairs roughness with a microbiological endpoint** on the same specimens: zirconia polishing reduces *S. mutans* coverage 3.5–8×, lithium disilicate polishing reduces it not at all.
+- **Pairs roughness with a microbiological endpoint** on the same specimens: zirconia polishing reduces *S. mutans* coverage 3.5–8× [calc], lithium disilicate polishing reduces it not at all.
 - **Shows Ra is an insufficient predictor of adhesion**: Komet and OptraGloss gave essentially identical zirconia Ra (0.39 vs 0.40 µm) with different biofilm (0.74% vs 0.33%) and visibly different SEM scratch patterns.
 - **Characterizes the abrasives** by SEM/EDS: diamond in a C/O polyurethane matrix, EVE with the largest particles, OptraGloss stage 2 additionally containing Al and Si (likely Al₂O₃/SiC), which the authors offer as the explanation for its finer finish.
 - **Explicit material-specific clinical protocol**: re-glaze lithium disilicate when feasible; chairside polish is acceptable for zirconia because of its intrinsically lower bacterial retention.
