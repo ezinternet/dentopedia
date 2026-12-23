@@ -15,7 +15,7 @@ text_filename: ureni-2024-elastodontic-devices-sagittal-malocclusion-scoping-rev
 
 ## Why Ingested
 
-Seeds the EF-Line / elastodontic (myofunctional-orthodontics) evidence base in the new `orthodontics/myofunctional` subcategory. This is the first scoping review to evaluate elastodontic-device outcomes specifically by **cephalometric** measurement on the **sagittal plane** in mixed-dentition Class II patients, so it anchors the quantitative ceiling (ANB, SNB, OVJ effect ranges) against which the batch siblings are read. It reinforces [[wiki/orthodontics/myofunctional/ronsivalle-2023-elastodontic-appliances-malocclusion-interception-children-review]] (interception-in-children review) and pairs with the AMCOP-protocol and overjet/overbite-reduction siblings — all establish that elastodontic appliances beat no-treatment but underperform rigid functional appliances (twin-block).
+Seeds the EF-Line / elastodontic (myofunctional-orthodontics) evidence base in the new `orthodontics/myofunctional` subcategory. This is a scoping review to evaluate elastodontic-device outcomes specifically by **cephalometric** measurement on the **sagittal plane** in mixed-dentition Class II patients, so it anchors the quantitative ceiling (ANB, SNB, OVJ effect ranges) against which the batch siblings are read. It reinforces [[wiki/orthodontics/myofunctional/ronsivalle-2023-elastodontic-appliances-malocclusion-interception-children-review]] (interception-in-children review) and pairs with the AMCOP-protocol and overjet/overbite-reduction siblings — all establish that elastodontic appliances beat no-treatment but underperform rigid functional appliances (twin-block).
 
 ## Three-line Summary
 
@@ -45,7 +45,7 @@ Scoping review (PRISMA-ScR;
 
 ## 2. Key Contributions
 
-- **First scoping review to assess elastodontic devices by cephalometric (teleradiographic) outcomes** on the sagittal plane in growing mixed-dentition subjects; secondary aim compares them to conventional functional appliances and to untreated controls.
+- **Scoping review assessing elastodontic devices by cephalometric (teleradiographic) outcomes** on the sagittal plane in growing mixed-dentition subjects; secondary aim compares them to conventional functional appliances and to untreated controls.
 - Consolidates **16 studies** (search 13 May 2024 across Scopus, PubMed, Embase, Web of Science) with quantitative effect ranges for the key sagittal cephalometric variables.
 - Establishes the field consensus: **elastodontic appliances (EAs) > no treatment**, but **EAs < rigid functional appliances (twin-block)** for skeletal/dental/soft-tissue change — though EAs are simpler, less invasive, and cost-effective.
 
