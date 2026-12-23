@@ -176,7 +176,7 @@ Orthognathic surgery (extended/high-dose):
 ## 4. Safety
 
 - **Infection risk** (single perioperative dose): pooled RR 1.0041, P=.89 — not significant across oral surgery trials (Dan 2010). Do not withhold perioperative CS for fear of infection.
-- **Adverse effects in RCTs**: None reported across all included RCTs in Singh 2023, Libório 2025, Larsen 2021, Gholami 2021, Ibikunle 2016, Buyukkurt 2006.
+- **Adverse effects in RCTs**: None reported across all included RCTs in Singh 2023, Libório 2025, Larsen 2021, Ibikunle 2016, Buyukkurt 2006.
 - **Wound healing**: No reports of decreased healing in either oral or orthognathic settings (Dan 2010).
 - **Adrenal crisis risk**: Patients on chronic systemic corticosteroids  — ensure adequate steroid cover before major or stressful procedures (Satpathi 2024, no dose given). No held paper supports a specific duration cut-off or hydrocortisone dose; decide with the treating physician.
 - **Orthognathic surgery high-dose**: Distinct risk profile — avascular osteonecrosis, steroid-induced psychosis, adrenal suppression (Dan 2010); not applicable to single-dose perioperative M3 context.
