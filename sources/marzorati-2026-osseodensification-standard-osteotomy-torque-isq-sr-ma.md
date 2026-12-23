@@ -53,7 +53,7 @@ Databases were searched up to 11 September 2025. PRISMA 2020 was followed. Quali
 By tightening inclusion to OD-only studies, this SR addresses the prior literature's frequent conflation of densification methodologies. The narrower scope explains why effect sizes appear smaller than in Yu 2022 (which lumped OD with osteotome and under-drilling).
 
 ## 4. Key Results and Benchmarks
-- IT: OD 45.75 ± 6.55 N·cm vs standard 38.00 ± 7.01 N·cm — difference ~7.75 N·cm, P < 0.001.
+- IT: OD 45.75 ± 6.55 N·cm vs standard 38.00 ± 7.01 N·cm — difference ~7.75 N·cm [calc], P < 0.001.
 - ISQ: random-effects mean difference 3.24, 95% CI 0.72–5.95, P = 0.024. Lower CI bound is close to 0; effect is statistically significant but the magnitude is small (<5 ISQ units).
 - 685 implants total (343 OD / 342 standard).
 - Longitudinal ISQ pooling was not possible due to heterogeneity / insufficient data.
