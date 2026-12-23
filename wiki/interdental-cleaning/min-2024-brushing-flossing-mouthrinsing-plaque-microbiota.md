@@ -15,7 +15,7 @@ tags: [listerine, mouthwash, essential-oil, plaque, microbiome, flossing, oral-h
 
 ## Three-line Summary
 
-Examiner-blind 12-week parallel RCT (n=288 analyzed, 258 gingivitis subjects across 5 arms: brushing only, brushing+flossing, brushing+Listerine Antiseptic, brushing+Listerine Zero, and brushing+flossing+Listerine Zero) using first-ever quantitative absolute-abundance shotgun metagenomics (CMU via spiked-DNA).
+Examiner-blind 12-week parallel RCT (n=288 analyzed, 258 gingivitis subjects across 5 arms: brushing only, brushing+flossing, brushing+Listerine Antiseptic, brushing+Listerine Zero, and brushing+flossing+Listerine Zero) using quantitative absolute-abundance shotgun metagenomics (CMU via spiked-DNA).
 
 Brushing+flossing produced no significant difference vs brushing alone in supragingival plaque microbiota (diversity, richness, total bacteria all NS); all essential-oil mouthrinse arms significantly reduced these metrics (alcohol-containing BA reducing gingivitis-associated species by 91–94%); flossing+rinsing combined was the only regimen with significant subgingival synergy (reduced total bacteria, P. gingivalis, F. nucleatum).
 
@@ -23,7 +23,7 @@ Flossing alone provides no meaningful antimicrobial benefit over brushing at the
 
 ## 세줄요약
 
-검사자 맹검 12주 평행군 RCT(n=288 분석, 치은염 258명 5군: 칫솔질 단독·+치실·+Listerine Antiseptic·+Listerine Zero·+치실+Listerine Zero): 최초의 정량 절대풍도 샷건 메타게놈(CMU, spiked-DNA 표준) 적용.
+검사자 맹검 12주 평행군 RCT(n=288 분석, 치은염 258명 5군: 칫솔질 단독·+치실·+Listerine Antiseptic·+Listerine Zero·+치실+Listerine Zero): 정량 절대풍도 샷건 메타게놈(CMU, spiked-DNA 표준) 적용.
 
 치솔질+치실(BF)은 칫솔질 단독 대비 치은연상 플라크 미생물군집(다양성·풍부도·총세균량)에서 유의차 없음; 에센셜오일 가글 3군 모두 유의한 감소(알코올 함유 BA가 치은염 연관 세균 91–94% 감소로 최강); 치실+가글 병용만이 치은연하에서 총세균·P. gingivalis·F. nucleatum 유의 감소(상승효과).
 
@@ -35,7 +35,7 @@ This 12-week RCT (n=288 analyzed; 258 randomized gingivitis subjects) compared f
 
 ## Key Contributions
 
-- First quantitative absolute-abundance metagenomics RCT for oral hygiene comparison (CMU via spiked-DNA standard curves vs. conventional relative-abundance 16S)
+- Quantitative absolute-abundance metagenomics RCT for oral hygiene comparison (CMU via spiked-DNA standard curves vs. conventional relative-abundance 16S)
 - Established microbiome-level evidence that flossing alone does not reduce supragingival plaque microbiota vs. brushing alone
 - Demonstrated EO mouthrinses (alcohol and alcohol-free) significantly reduce plaque microbial diversity and biomass — effect sustained at 12 weeks
 - Alcohol-containing BA > alcohol-free BZ/BFZ for supragingival bacterial load reduction
