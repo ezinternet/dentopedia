@@ -17,7 +17,7 @@ text_filename: al-aroomi-2025-cgf-third-molar-postop-sr.txt
 
 ## Three-line Summary
 
-Systematic review of 11 RCTs evaluating concentrated growth factor (CGF) application after mandibular third molar extraction; meta-analysis not feasible due to high heterogeneity.
+Systematic review of 11 RCTs evaluating concentrated growth factor (CGF) application after third molar extraction; meta-analysis not feasible due to high heterogeneity.
 
 CGF reduced pain in 75% of studies, swelling in 57%, analgesic consumption in 100%, and improved radiographic bone fill in 80%; periodontal parameters distal to the second molar improved in all 4 evaluating studies; effects on trismus and alveolar osteitis remain uncertain.
 
@@ -40,7 +40,7 @@ CGF는 사랑니 발치 후 통증·진통제 소비·골충전에 유망한 보
 - **Funding/COI**: Not specified in abstract
 
 ## 2. Key Contributions
-- First SR specifically on CGF (not PRF, L-PRF, or PRP) after third molar extraction
+- Focuses on CGF (not PRF or PRP) after third molar extraction
 - Evaluated 11 RCTs from 380 initially identified studies
 - CGF consistently reduces pain (75% of studies) and analgesic consumption (100% of studies)
 - Radiographic bone fill improved in 80% of studies (4/5)
@@ -53,7 +53,7 @@ CGF는 사랑니 발치 후 통증·진통제 소비·골충전에 유망한 보
 - **Included studies**: 11 RCTs (from 380 identified)
 - **Excluded**: Non-RCTs, non-adult patients, case reports, non-third molar extractions
 - **Risk of bias**: 5 studies — unclear risk; 6 studies — low risk (modified Cochrane tool)
-- **Reason no meta-analysis**: High heterogeneity in study designs, CGF preparation protocols, and outcome measurement
+- **Reason no meta-analysis**: High heterogeneity in study designs, methodologies, and outcomes
 
 ## 4. Key Results and Benchmarks
 
@@ -72,8 +72,6 @@ CGF는 사랑니 발치 후 통증·진통제 소비·골충전에 유망한 보
 ## 5. Limitations and Future Work
 - No meta-analysis possible due to heterogeneity — limits evidence strength
 - Small number of included studies (11/380)
-- Variable CGF preparation protocols across studies
-- Unclear mechanism of action distinction from PRF/L-PRF not discussed
 - Need for large-scale standardized RCTs
 
 ## 6. Related Work
@@ -83,7 +81,7 @@ CGF는 사랑니 발치 후 통증·진통제 소비·골충전에 유망한 보
 - Al-Maawi 2021 — PRF for extraction socket healing SR
 
 ## 7. Glossary
-- **CGF (Concentrated Growth Factors)**: 농축 성장인자 — Medifuge 원심분리기를 이용한 자가 혈소판 농축물; PRF보다 더 조밀한 피브린 매트릭스 형성
+- **CGF (Concentrated Growth Factors)**: 농축 성장인자 — 재생 목적으로 쓰는 자가 유래 생체재료
 - **L-PRF**: Leukocyte- and Platelet-Rich Fibrin — 백혈구 함유 혈소판풍부피브린
 - **A-PRF**: Advanced PRF — 저속 원심분리 PRF 프로토콜
 - **Alveolar osteitis (dry socket)**: 치조골염 — 발치 후 혈병 소실로 인한 통증 합병증
