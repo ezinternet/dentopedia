@@ -1,5 +1,5 @@
 ---
-title: "Immediate implants with buccal defects: tuberosity autograft vs xenograft — 1-year RCT"
+title: "Immediate implants with buccal defects filled with bone from the tuberosity or a xenograft: 1-year randomized trial"
 authors: Gonzalo Stagnaro Borgia, Pablo Pebé, Roberto Barbot, Alex Nogueira Haas
 year: 2022
 date: 2022-01-01
@@ -15,33 +15,41 @@ tags: []
 
 ## Three-line Summary
 
-Prospective 1-year RCT (n=24) comparing tuberosity autograft vs xenograft for grafting buccal defects at immediate implant placement sites on buccal bone resorption and implant survival.
+1-year randomized trial of 31 patients with a single upper anterior tooth to extract and a tomographic buccal bone defect: immediate implant plus either deproteinized bovine bone mineral (DBBM) with a collagen membrane or a small bone block from the maxillary tuberosity (TUBER).
 
-Buccal bone resorption was statistically equivalent between groups (autograft 0.61 mm vs xenograft 0.58 mm); both groups achieved 100% implant survival at 1 year.
+Facial-palatal ridge thickness on casts changed by <0.5 mm with no significant difference between groups: reductions of 1% (DBBM) and 0.6% (TUBER) at the gingival margin and 5% and 2% at 6 mm apical (p > 0.05).
 
-Tuberosity autograft is a viable alternative to xenograft for buccal defect filling at immediate implant sites without requiring a separate donor-site procedure, as tuberosity bone is routinely accessible in the same field.
+Implant success was 100% in both groups; pink esthetic score was 11.5 ± 1.7 (DBBM) vs 10.8 ± 1.9 (TUBER), p = 0.37, and patient-reported pain, satisfaction and quality of life did not differ.
 
 ## 세줄요약
 
-즉시식립 부위의 협측 결손 충전에 결절부 자가골 vs 이종골을 비교한 전향적 1년 RCT (n=24); 주 결과: 협측 골 흡수량 및 임플란트 생존율.
+협측골 결손이 있는 상악 전치 단일 발치 환자 31명의 1년 무작위 임상시험: 즉시식립과 함께 탈단백 우골(Deproteinized Bovine Bone Mineral, DBBM)+콜라겐 차단막 또는 상악결절(Tuberosity) 골블록을 적용.
 
-협측 골 흡수량은 두 군간 동등 (자가골 0.61 mm vs 이종골 0.58 mm); 양군 1년 임플란트 생존율 100%.
+모형에서 잰 협구개 치조제 두께(Facial-Palatal ridge Thickness, FPT) 변화는 0.5 mm 미만으로 군간 유의차 없음: 치은연 1% vs 0.6%, 6 mm 하방 5% vs 2% 감소(DBBM vs 결절, p > 0.05).
 
-결절부 자가골은 별도의 공여 부위 수술 없이 동일 술야에서 채취 가능하며, 즉시식립 협측 결손 충전에 이종골과 동등한 대안이다.
+양군 임플란트 성공률 100%; 핑크심미점수(Pink Esthetic Score, PES) 11.5 ± 1.7 vs 10.8 ± 1.9(p = 0.37), 통증·만족도·삶의 질도 차이 없음.
 
 ## Summary
-1-year RCT comparing tuberosity autograft vs xenograft for filling buccal defects at immediate implant sites.
+For immediate implants in upper anterior sockets with a buccal bone defect, a tuberosity block and DBBM plus membrane gave similar ridge dimensions, peri-implant clinical parameters and patient-reported outcomes at 1 year.
 
 ## Key Contributions
-- No significant difference in buccal bone resorption: autograft 0.61mm vs xenograft 0.58mm
-- Tuberosity autograft: donor site without additional morbidity
-- Both groups: 100% survival at 1 year
+- Ridge thickness change <0.5 mm in both groups; no significant difference
+- 100% implant success at 1 year in both groups
+- Similar esthetic scores and patient-reported outcomes, including pain
 
 ## Methodology
-Prospective RCT; n=24; 1-year follow-up.
+Randomized trial; 31 patients; primary outcome facial-palatal ridge thickness measured on casts 1 year after function. Buccal bone resorption itself was not the measured outcome.
 
 ## Results
-Tuberosity autograft and xenograft equally effective for buccal defect filling at immediate implant sites. Autograft avoids additional surgical site when tuberosity bone available.
+
+| Outcome (1 y) | DBBM + membrane | Tuberosity block | p |
+|---|---|---|---|
+| Ridge thickness reduction, gingival margin | 1% | 0.6% | > 0.05 |
+| Ridge thickness reduction, 6 mm apical | 5% | 2% | > 0.05 |
+| Pink esthetic score | 11.5 ± 1.7 | 10.8 ± 1.9 | 0.37 |
+| Implant success | 100% | 100% | — |
+
+A tuberosity graft uses a second intraoral donor site.
 
 ## Related Papers
 - [[immediate-implant/gap-grafting/sanz-2017-bone-graft-gap-immediate-implant-rct]] — related
