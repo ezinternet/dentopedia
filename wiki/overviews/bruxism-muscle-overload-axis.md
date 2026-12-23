@@ -33,7 +33,7 @@ relations:
 > [!summary] 한국어 핵심요약
 > - 핵심 명제: 이갈이(Bruxism)는 공통 상류 인자다. 과도한 저작근 힘이 충분한 완충(치주인대 PDL·임플란트 주위)을 못 만나면 가장 약한 구조로 방전된다.
 > - 분기 3갈래: 하류 ① 턱관절·근육(TMJ, 통증·내장애·두통), 하류 ② 치아·보철(교모·균열치·보철 파절), 하류 ③ 임플란트(픽스처·스크류 파절, 변연골소실 MBL, decementation).
-> - 턱관절·근육장애(Temporomandibular Disorder, TMD) 유병률 pooled ~31% (Valesan 2021 SR+MA). 1차 치료는 보존(운동·스플린트), 운동요법 ≥ 스플린트(Zhang 2021).
+> - 턱관절·근육장애(Temporomandibular Disorder, TMD) 유병률 pooled ~31% (Valesan 2021 SR+MA). 1차 치료는 보존(운동·스플린트), 운동요법 ≈ 스플린트(Zhang 2021).
 > - 보툴리눔 독소 A형(Botulinum toxin A, BoNT-A)은 placebo보다 우위이나 표준치료와 동등(de-la-torre-canales 2024 umbrella); SR은 많으나 13/14가 AMSTAR-2 critically low(Coelho 2025) — SR 개수 ≠ 근거 질.
 > - 임플란트 합병증은 골유착(초기)이 아니라 late failure(과부하)다 (Song 2021). 임플란트 파절률 ~0.5%; PDL이 없어 충격흡수·고유감각이 결여됨(Stilwell 2024).
 > - 세 중재의 작용 지점이 다르다: 스플린트=하류 완충/분산, 교합조정(occlusal adjustment)=접촉 재형성(비가역), BoNT-A=상류 근육 힘 생성 차단.
@@ -71,7 +71,7 @@ Clinical takeaway: for implant patients with bruxism, use splint as first-line p
 
 1. **이갈이는 흔하고, 그 핵심 병리는 "근육이 만든 힘 vs 그 힘을 받는 구조의 내성"의 불균형이다.** TMD 어떤 sign/symptom pooled 유병률 ~31% — Valesan 2021 SR+MA. [확인]
 2. **힘은 가장 약한 구조로 방전된다 — 동일 상류, 다른 하류.** 같은 이갈이가 환자에 따라 TMJ 통증, 치아 균열, 또는 임플란트 파절로 나타난다. 이건 인과 모형이지 통계 명제가 아니다. [미검증]
-3. **하류 ① 관절·근육 — 보존(운동·스플린트)이 1차, BTX는 placebo 우위이나 표준치료 대비 동등.** Zhang 2021(운동≥스플린트), de-la-torre-canales 2024 umbrella(BoNT-A>placebo, ≈standard). [확인]
+3. **하류 ① 관절·근육 — 보존(운동·스플린트)이 1차, BTX는 placebo 우위이나 표준치료 대비 동등.** Zhang 2021(운동≈스플린트), de-la-torre-canales 2024 umbrella(BoNT-A>placebo, ≈standard). [확인]
 4. **하류 ② 치아·보철 — 이갈이는 cracked tooth 병인 인자이며, 보철 재료 선택·마모를 좌우한다.** Li 2021(병인), Ferracane 2023(registry), Alfrisany 2019(zirconia 마모). [확인]
 5. **하류 ③ 임플란트 — 이갈이는 골유착(초기)이 아니라 late failure(픽스처·스크류·보철 파절, MBL)를 구동한다.** 임플란트엔 치주인대가 없어 충격흡수·고유감각이 없다. Song 2021, Stilwell 2024(파절률 ~0.5%, no PDL). [확인]
 6. **세 중재는 사슬의 다른 지점에 작용한다.** 스플린트=하류 완충/분산, 교합조정=접촉 재형성(TMD에 이롭다는 근거 없음 — Singh 2024 Cochrane, 결론 유보), BoNT-A=상류(근육) 힘 생성 차단. [확인]
@@ -108,7 +108,7 @@ Clinical takeaway: for implant patients with bruxism, use splint as first-line p
 |---|---|---|
 | [[tmj/valesan-2021-tmd-prevalence-sr-ma]] | sr+ma | TMD pooled 유병률 ~31%; 여성·청년 우세 |
 | [[tmj/minakuchi-2022-sleep-bruxism-management-sr]] | sr | 수면이갈이 — 스플린트·biofeedback 근거 우위, 약물·BTX 보조 |
-| [[tmj/zhang-2021-exercise-vs-splint-tmd-sr-ma]] | sr+ma | 운동요법 ≥ 스플린트 (pain·MMO) |
+| [[tmj/zhang-2021-exercise-vs-splint-tmd-sr-ma]] | sr+ma | 운동요법 ≈ 스플린트 (pain·MMO 유의차 없음, RCT 6편) |
 | [[botulinum-toxin/de-la-torre-canales-2024-botulinum-toxin-a-myogenous]] | umbrella (18 high-quality SR) | BoNT-A > placebo, ≈ standard treatment; 근육 부작용 주의 |
 | [[botulinum-toxin/sahin-2024-comparison-effectiveness-botulinum-toxin-dry]] | rct (4-arm, n=80) | BTX·dry needling·약물·manual 12주 NS — 모두 동등 |
 
@@ -202,7 +202,7 @@ Papers that cite this overview but were not yet covered above.
 
 **Q1.** 이갈이가 의심되는 TMD 환자가 내원했습니다. 이 오버뷰에 근거해 TMD 1차 치료를 선택하고, 교합조정(occlusal adjustment)을 적용하지 않는 이유를 설명하세요. *(근거: Zhang 2021 + Singh 2024 Cochrane)*
 
-> **모범답안**: 1차 치료: **보존 치료(운동요법·스플린트)** — Zhang 2021에서 운동요법이 스플린트와 동등 이상. 교합조정을 배제하는 이유: Singh 2024 Cochrane은 교합 중재 전체의 근거 확실성을 **매우 낮음**으로 보고 결론을 유보했으며, 교합조정이 이롭다는 추정치가 없다. 교합조정은 비가역적 처치(치아 삭제)임에도 불구하고 인과적 근거가 없어, 이 오버뷰는 "비가역 치료를 1차로 사용하지 말 것"을 명시한다. 스플린트는 힘을 하류에서 완충·분산하는 가역적 중재이고, BoNT-A는 상류 근육에서 힘 자체를 차단하나 표준치료 대비 동등 수준(de-la-torre-canales 2024 umbrella)이라 1차보다는 escalation 위치에 있다.
+> **모범답안**: 1차 치료: **보존 치료(운동요법·스플린트)** — Zhang 2021에서 운동요법과 스플린트 간 유의차 없음. 교합조정을 배제하는 이유: Singh 2024 Cochrane은 교합 중재 전체의 근거 확실성을 **매우 낮음**으로 보고 결론을 유보했으며, 교합조정이 이롭다는 추정치가 없다. 교합조정은 비가역적 처치(치아 삭제)임에도 불구하고 인과적 근거가 없어, 이 오버뷰는 "비가역 치료를 1차로 사용하지 말 것"을 명시한다. 스플린트는 힘을 하류에서 완충·분산하는 가역적 중재이고, BoNT-A는 상류 근육에서 힘 자체를 차단하나 표준치료 대비 동등 수준(de-la-torre-canales 2024 umbrella)이라 1차보다는 escalation 위치에 있다.
 
 **Q2.** 이갈이 임플란트 환자에게 보툴리눔 독소 A형(BoNT-A) 교근 주사로 과부하를 줄이고 싶습니다. 이 오버뷰가 경고하는 핵심 역설을 설명하세요. *(근거: Deng 2023 동물실험 + 임상 결정 원칙)*
 
