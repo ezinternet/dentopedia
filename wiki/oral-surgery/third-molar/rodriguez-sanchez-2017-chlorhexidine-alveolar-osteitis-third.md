@@ -8,10 +8,11 @@ pmid: "28189661"
 source: rodriguez-sanchez-2017-chlorhexidine-alveolar-osteitis-third.md
 category: [oral-surgery/third-molar]
 evidence_level: sr+ma
-source_collection: external
-pdf_path: /Users/oracleneo/llm-wiki/papers/rodriguez-sanchez-2017-chlorhexidine-alveolar-osteitis-third.txt
-pdf_filename: rodriguez-sanchez-2017-chlorhexidine-alveolar-osteitis-third.txt
+source_collection: pubmed-text
+text_path: /Users/oracleneo/llm-wiki/papers/rodriguez-sanchez-2017-chlorhexidine-alveolar-osteitis-third.txt
+text_filename: rodriguez-sanchez-2017-chlorhexidine-alveolar-osteitis-third.txt
 tags: [chlorhexidine, alveolar-osteitis, dry-socket, third-molar, extraction]
+full_text: false
 ---
 
 ## Three-line Summary
@@ -20,7 +21,7 @@ SR+MA of 18 RCTs (23 publications) (2,824 third molar extraction sites) examinin
 
 CHX reduced alveolar osteitis risk by ~47% compared to placebo (RR=0.53, 95% CI 0.45–0.62; NNT=8); CHX gel was slightly superior to rinse (RR 0.47 vs 0.58); heterogeneity was low (I²=9.3%).
 
-Adverse effects were not significantly different from placebo, and no specific concentration or application timing showed superiority, supporting flexible CHX prescription.
+Adverse effects were not significantly different from placebo, and the authors conclude CHX is efficacious in any formulation, concentration, or regimen.
 
 ## 세줄요약
 
@@ -28,11 +29,11 @@ SR+MA (RCT 18편(논문 23편), 2,824 발치): 사랑니 발치 후 제형·농�
 
 CHX 겔이 가글보다 약간 우수 (RR 0.47 vs 0.58); 이질성 낮음 (I²=9.3%) — 연구 간 일관된 효과.
 
-이상반응은 위약 대비 차이 없고 특정 농도·적용시기 우위 없어 처방 유연성 확보 가능.
+이상반응은 위약 대비 차이 없고 저자는 제형·농도·용법에 관계없이 효과가 있다고 결론.
 
 ## Summary
 
-발치 후 건성발치와(Alveolar Osteitis, AO / dry socket)는 특히 하악 사랑니 발치 후 발생률이 높고(약 20–30%) 통증·치유 지연으로 삶의 질에 큰 영향을 미친다. 이 SR+MA는 CHX의 예방 효과를 체계적으로 분석했다.
+발치 후 건성발치와(Alveolar Osteitis, AO / dry socket)의 예방법은 논란이 있는 주제다. 이 SR+MA는 CHX의 예방 효과를 체계적으로 분석했다.
 
 **핵심 결과**:
 - **전체 RR = 0.53** (95% CI 0.45–0.62; p<0.0001)
@@ -45,9 +46,9 @@ CHX 겔이 가글보다 약간 우수 (RR 0.47 vs 0.58); 이질성 낮음 (I²=9
 | CHX 가글 (rinse) | 0.58 | 0.47–0.71 |
 | CHX 겔 | 0.47 | 0.37–0.60 |
 
-겔이 가글보다 RR 기준 약간 우수 — 국소 적용·지속성 차이로 추정.
+겔의 RR이 가글보다 낮지만 신뢰구간이 겹친다. 초록 결과는 "no relevant differences", 결론은 겔이 "moderately more efficacious"라고 적었다.
 
-**어떤 농도/제형/용법도 유효**: 특정 농도 threshold 없음; 표준 사용 시 예방 효과 기대 가능.
+**어떤 농도/제형/용법도 유효**: 저자 결론 그대로이며, 농도별 세부 결과는 초록에 없음.
 
 **부작용**: CHX와 위약 간 이상반응 빈도 차이 없음 — 안전성 확인.
 
