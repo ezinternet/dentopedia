@@ -32,7 +32,7 @@ resorption by 1.72 mm (95% CI −2.14 to −1.30); TSA confirmed the evidence ba
 - **Reporting**: PRISMA framework; random-effects inverse-variance pooling.
 
 ## 2. Key Contributions
-- One of the first ARP meta-analyses to apply **trial sequential analysis (TSA)** — adjusting for type I/II errors and assessing whether the cumulative evidence base is adequately powered.
+- Applies **trial sequential analysis (TSA)** — adjusting for type I/II errors and assessing whether the cumulative evidence base is adequately powered.
 - Provides pooled estimates for both horizontal ridge width reduction (HRWR) and vertical ridge height reduction (VRHR) for the specific clinically relevant combination (graft + resorbable membrane vs spontaneous healing).
 - Confirms statistical and informational sufficiency of the existing literature despite heterogeneity — clinicians do not need to await further RCTs to act on this evidence.
 
