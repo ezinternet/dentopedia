@@ -32,7 +32,7 @@ ChatGPT-3.5 > Bing, NS vs ChatGPT-4.0/Bard.
 - Type: PRISMA-compliant systematic review with meta-analysis
 
 ## 2. Key Contributions
-- First quantitative pooled accuracy estimate for LLMs in dental patient communication
+- Pooled accuracy estimate for LLMs in dental patient communication
 - Compares LLM versions (ChatGPT-3.5 vs ChatGPT-4.0 vs Bard vs Bing)
 - Distinguishes accuracy from clinical acceptability as separate endpoints
 
