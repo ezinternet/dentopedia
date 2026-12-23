@@ -24,7 +24,7 @@ Prospective single-center case series (Suleyman Demirel University, Turkey; n=80
 
 Kaplan-Meier survival was 91.3% (mean retention time 78.3 months); absolute failures were 7/80 (4 debondings, 3 fractures from hard food non-compliance); zero tooth fractures, secondary caries, antagonist wear, or postoperative sensitivity were observed throughout 7 years.
 
-This longest published no-prep indirect composite dataset supports the enamel-bonding hypothesis — 91.3% survival exceeds historical prepared composite data (87% at 3y, 75% at 10y) — but the no-bruxism, no-severe-malocclusion exclusion criteria limit applicability to screened low-risk cases.
+This no-prep indirect composite dataset supports the enamel-bonding hypothesis — 91.3% survival exceeds historical prepared composite data (87% at 3y, 75% at 10y) — but the no-bruxism, no-severe-malocclusion exclusion criteria limit applicability to screened low-risk cases.
 
 ## 세줄요약
 
