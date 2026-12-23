@@ -364,6 +364,7 @@ Papers that cite this overview but were not yet covered above.
 
 ### 인접 overview
 - [[drug-clinical-decision-ladder]] — drug 카테고리 허브
+- [[oral-actinomycosis-infection-overview]] — 구강·악안면 방선균 감염증 전체(진단·치료기간)
 - [[drug-antibiotic-stewardship-overview]] — 항생제 prophylaxis 일반 원칙
 - [[bone-regeneration-protocol-ladder]] — 발치와 보존·MRONJ 사이트 재건
 - [[oral-surgery-decision-ladder]] — 비외상적 발치 protocol
