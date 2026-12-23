@@ -29,7 +29,7 @@ relations:
 > - **OHRQoL 3단계 궤적** (Chehab 2026, 140편 narrative review): ①초기적응기(통증·불편감 최고, OHRQoL 최저) → ②안정화(점진 개선) → ③종료/유지(기저치 회복). CA는 연구 65–75%에서 고정장치 (Fixed Appliance, FA) 보다 **초기 편안함**이 우수하나 장기 결과는 82%에서 유의차 없음. CA의 초기 OHRQoL 저하폭은 8–12%.
 > - **통증 역학 (장치 공통)**: 24–48시간에 피크(연구 87%), 4–7일 이내 소실(79%) (Chehab 2026). Caldas 2024에서 중등도 통증군의 OHIP-14가 경도 통증군보다 높음(3.92 vs 2.69, p=0.036), 주로 심리적 불편감 영역. 치료만족도는 전반적으로 높음.
 > - **CA vs FA 만족도 패턴**: CA가 심미·편안함에서 전 기간 우수(PIDAQ 78.3% "우수" vs FA 41.7%, Patil 2026; DIDL 불만족 FA초기 35.7% vs CA후기 0%, Oliveira 2026) — 그러나 **OHIP-14는 치료 완료 시 두 군 수렴** (Patil 12개월 p=0.156, Hamid 복잡케이스 종료 시). 기능적 삶의 질 최종 결과는 동등하다.
-> - **기대-경험 격차 위험** (Nemec 2026, n=82, 빈): 치료 전 기대가 천장 수준 — 예측가능성 8.6/10, 고정식 교정 동등 효과 9.5/10. 결과 질을 위해 비용·기간·보조장치를 양보하려는 의향은 극히 낮음(≤2.6/10). **~54.8%가 치료 후 불만을 경험**한다는 데이터와 함께 읽으면: informed consent에서 기대 calibration이 필수.
+> - **기대-경험 격차 위험** (Nemec 2026, n=82, 빈): 치료 전 기대가 천장 수준 — 예측가능성 8.6/10, 고정식 교정 동등 효과 9.5/10. 결과 질을 위해 비용·기간·보조장치를 양보하려는 의향은 극히 낮음(≤2.6/10). 저자들이 인용한 선행 연구 1편에서 **54.8%가 치료 중 불만을 보고**한 점과 함께 읽으면: informed consent에서 기대 calibration이 필수.
 > - **우식 예방 강점 — 백색반점 (White Spot Lesion, WSL)**: CA 11.7% vs FA 31.7%(p=0.008, Patil 2026) — 치태지수도 CA 우위(6개월 1.2 vs 1.8, p<0.001). 우식 고위험 환자에서 CA 선택의 근거.
 > - **브랜드별 색안정성 (Kobkiatkawin 2025, 4브랜드, in vitro)**: PETG 계열(Beforedent·Käse) > ClearCorrect(PETG외층/PU코어 3층) > Invisalign(폴리우레탄, TPU) 순으로 커피 착색에 취약. 임상 허용치 ΔE*>3.3 기준 Invisalign은 커피 6·12시간 모두 초과, ClearCorrect는 12시간에만 초과. **커피·차 섭취 시 장치 제거가 전 브랜드에서 필수**.
 > - **브랜드별 바이오필름 (Pasaoglu Bozkurt 2024, 6브랜드, in vitro)**: 120시간 이후 일부 쌍에서만 차이: ClearCorrect > Smartee(120·168·240h), Graphy > Smartee(168h), Graphy > Invisalign(두 균 함께, 120·168h). 6브랜드 전체 순위는 보고 없음. 모든 브랜드에서 착용시간 증가 → 바이오필름 증가. 교체 주기 준수가 브랜드보다 중요.
@@ -42,7 +42,7 @@ Synthesis of 13 papers (1 scoping review, 1 narrative review, 2 systematic revie
 
 Brand-level evidence shows meaningful material-dependent differences in coffee staining (PETG > PU, Invisalign exceeds ΔE*>3.3 at 6h), biofilm formation (120h+ differences; Smartee lowest, Graphy highest), and virtual setup planning quality (canine Class I: ClearCorrect 15% vs 3M Clarity 70%), none of which are captured in efficacy-focused studies.
 
-Patient expectations start near-ceiling (predictability 8.6/10, outcome equivalence to braces 9.5/10) but ~54.8% experience post-treatment dissatisfaction — the expectation-experience gap requires proactive informed consent management.
+Patient expectations start near-ceiling (predictability 8.6/10, outcome equivalence to braces 9.5/10) while 54.8% in one earlier study cited by the authors reported dissatisfaction during treatment — the expectation-experience gap requires proactive informed consent management.
 
 ## 세줄요약
 
@@ -50,7 +50,7 @@ Patient expectations start near-ceiling (predictability 8.6/10, outcome equivale
 
 브랜드 차이: 커피 착색 PETG 계열 우수(Invisalign TPU 6h부터 임상 허용치 초과), 바이오필름 120h 이후 Graphy>Invisalign>Smartee, VTS 견치 Class I 달성 계획 ClearCorrect 15% vs Invisalign 65%.
 
-기대 천장(예측가능성 8.6/10, FA 동등 효과 9.5/10) + 치료 후 불만 54.8% — informed consent에서 기대 calibration이 핵심.
+기대 천장(예측가능성 8.6/10, FA 동등 효과 9.5/10) + 선행 연구 1편의 치료 중 불만 54.8% — informed consent에서 기대 calibration이 핵심.
 
 ---
 
@@ -171,7 +171,7 @@ CA의 초기 OHRQoL 저하폭은 8–12%(FA 청소년 35%·성인 48%). 연구 6
 
 ### §4-3. 기대-경험 불일치
 
-90%가 긍정적 기대로 시작하지만 **~54.8%가 치료 후 불만 경험** (심미·불편감·식이제한·언어 영역). 마지막에 기대 대비 결과를 평가할 때 격차가 발생한다.
+90%가 긍정적 기대로 시작하지만 **54.8%가 치료 중 불만을 보고**(Nemec이 인용한 선행 연구 1편) (심미·불편감·식이제한·언어 영역). 마지막에 기대 대비 결과를 평가할 때 격차가 발생한다.
 
 **임상 함의**: Informed consent에서 세 가지를 명시해야 한다 — ①순응도 기대치(22시간 착용은 절반가량만 달성), ②3단계 OHRQoL 궤적(초기 불편은 정상), ③복잡 케이스에서 치료 기간이 더 길다는 것.
 
@@ -266,7 +266,7 @@ CA의 초기 OHRQoL 저하폭은 8–12%(FA 청소년 35%·성인 48%). 연구 6
 | Caldas 2024 | 단면 | n=94 | OHIP-14 3.36; 중간 통증 p=0.036 |
 | Oliveira 2026 | 단면 (4그룹) | n=112 | FA 초기 불만족 35.7%; CA 후기 0% |
 | Hamid 2026 | 전향 비교 | n=60, 복잡 | PAR 동등; FA 발치 기간 유리; OHIP 수렴 |
-| Nemec 2026 | 전향 코호트 | n=82 | 기대치 천장; 54.8% 불만; 기대 calibration |
+| Nemec 2026 | 전향 코호트 | n=82 | 기대치 천장; 불만 54.8%는 인용된 선행 연구; 기대 calibration |
 | Kobkiatkawin 2025 | In vitro | 704개 샘플, 4브랜드 | PETG > TPU 색안정성; Invisalign ΔE*>3.3 |
 | Pasaoglu Bozkurt 2024 | In vitro | 6브랜드, 0–240h | 120h+에서 3쌍만 차이; 전체 순위 없음 |
 | Telles 2025 | 파일럿 교차 | 10환자, 4브랜드 | VTS 브랜드 간 유의차; 견치 Class I ClearCorrect 15% |
@@ -283,7 +283,7 @@ CA의 초기 OHRQoL 저하폭은 8–12%(FA 청소년 35%·성인 48%). 연구 6
 - [[orthodontics/clear-aligner/caldas-2024-pain-ohrqol-satisfaction-aligner]] — OHIP-14 3.36; 중간 통증 (§2)
 - [[orthodontics/clear-aligner/oliveira-2026-daily-life-impact-aligners-vs-fixed]] — DIDL 4그룹; FA 초기 불만족 35.7% (§3)
 - [[orthodontics/clear-aligner/hamid-2026-complex-cases-aligners-ohip14]] — 복잡 케이스; PAR 동등; OHIP 수렴 (§3)
-- [[orthodontics/clear-aligner/nemec-2026-clear-aligner-patient-needs-expectations]] — 기대 천장; 54.8% 불만 (§4)
+- [[orthodontics/clear-aligner/nemec-2026-clear-aligner-patient-needs-expectations]] — 기대 천장 (§4)
 - [[orthodontics/clear-aligner/kobkiatkawin-2025-clear-aligner-color-stability-brand]] — 4브랜드 색안정성; PETG vs TPU (§6)
 - [[orthodontics/clear-aligner/pasaoglu-bozkurt-2024-clear-aligner-biofilm-brand-comparison]] — 6브랜드 바이오필름 (§6)
 - [[orthodontics/clear-aligner/telles-2025-clear-aligner-brand-virtual-setup-comparison]] — 4브랜드 VTS 비교 (§6)
