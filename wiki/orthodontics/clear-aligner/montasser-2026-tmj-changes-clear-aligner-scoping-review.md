@@ -24,7 +24,7 @@ relations:
 
 ## Three-line Summary
 
-PRISMA-ScR scoping review (6 databases, 320 records → 4 retrospective CBCT comparative studies; all from China, 2023–2025; ROBINS-I risk of bias) mapping TMJ morphological and positional changes after clear-aligner orthodontic treatment — the first scoping review dedicated to this question.
+PRISMA-ScR scoping review (6 databases, 320 records → 4 retrospective CBCT comparative studies; all from China, 2023–2025; ROBINS-I risk of bias) mapping TMJ morphological and positional changes after clear-aligner orthodontic treatment.
 
 In adults, clear aligner treatment produced no significant change in condylar position or joint spaces in skeletal Class I (extraction + non-extraction) and Class II non-extraction; Class II division 2 showed forward condylar repositioning (posterior fraction 61%→14%) in both aligner and fixed groups; adolescent Class II division 1 functional aligners produced growth-driven condylar-dimension and fossa changes comparable to Twin Block.
 
@@ -32,7 +32,7 @@ Current CBCT evidence is reassuring for routine adult Class I and Class II non-e
 
 ## 세줄요약
 
-PRISMA-ScR scoping review (6개 데이터베이스, 320건 → 후향 CBCT 비교연구 4편; 모두 중국, 2023–2025; ROBINS-I): 투명교정 후 TMJ 형태·위치 변화를 다룬 최초 scoping review.
+PRISMA-ScR scoping review (6개 데이터베이스, 320건 → 후향 CBCT 비교연구 4편; 모두 중국, 2023–2025; ROBINS-I): 투명교정 후 TMJ 형태·위치 변화를 다룬 scoping review.
 
 성인에서 투명교정 후 골격성 Class I(발치·비발치)·Class II 비발치에서 과두 위치·관절강 거의 변화 없음; Class II div 2는 투명교정·고정장치 모두 과두 전방 재위치(후방 분율 61%→14%); 청소년 Class II div 1 기능성 투명교정은 트윈블록과 유사한 성장 기반 과두 변화.
 
@@ -48,7 +48,7 @@ Clinically: current CBCT evidence is reassuring but weak — for routine adult C
 
 ## Key Contributions
 
-- First scoping review dedicated to TMJ change after clear-aligner treatment, defining the CBCT outcome domains (position, joint spaces, condylar dimensions/inclination, fossa).
+- Scoping review dedicated to TMJ change after clear-aligner treatment, defining the CBCT outcome domains (position, joint spaces, condylar dimensions/inclination, fossa).
 - Exposes the thin, clustered evidence base: 4 retrospective studies, all serious RoB, no RCTs, no clinical TMD measures.
 - Separates adult (limited growth) from adolescent (growth modification) effects and contrasts Class I / Class II non-extraction (stable) vs Class II div 2 (forward repositioning).
 
