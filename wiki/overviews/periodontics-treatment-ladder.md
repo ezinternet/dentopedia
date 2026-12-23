@@ -126,7 +126,7 @@ SRP 강한 권고; 전신 독시사이클린 추가 PPD 이득 0.2–0.4 mm(소)
 | [[periodontics/miron-2026-30-years-of-enamel-matrix]] | sr+ma (67 RCT, 전문) | EMD vs OFD CAL +1.14 mm; EMD+골이식 vs EMD CAL +0.33 mm(미미, 출판편향 의심); GTR vs EMD 전체 비유의, 비흡수성 차폐막 하위군만 PPD 1.08 mm 더 감소; GRADE 매우 낮음 |
 | [[periodontics/wang-2025-long-term-clinical-outcomes-of]] | sr+ma (17 RCT, ≥5년, 전문) | GTR 기저 대비 CAL +3.27 mm 유지, OFD 대비 1.52 mm p=0.06 비유의, 확실성 낮음 |
 | [[periodontics/nibali-2016-tooth-loss-furcation-involvement-sr-ma]] | sr+ma (21편) | 치근분지부 침범 — SPT 10-15y 발치 위험 2.21배. 3도 포함 대부분 보존 가능 |
-| [[implants/survival/roccuzzo-2022-implants-periodontitis-history-20year-prospective]] | prospective (20y) | 치주염력 임플란트 생존 81% vs 비병력 91%. SPT 순응도 결정적 |
+| [[implants/survival/roccuzzo-2022-implants-periodontitis-history-20year-prospective]] | prospective (20y) | 20년 생존 치주염력 91.8–93.1% vs 건강군 94.9% (p=.29); 유지관리 불순응 치주염 환자 상실 OR 14.59 (1.30–164.29) |
 | [[implants/survival/marty-2024-implant-treated-periodontitis-sr-ma]] | sr+ma (10편) | 치주염력 환자 — peri-implantitis 위험 ~4.8배 |
 | [[periodontics/blyleven-2024-periodontal-implant-surgery-complications]] | retrospective (1135건) | 치주·임플란트 외과 합병증 — 술중 2.8%, 술후 15.2%. Lateral SES가 가장 강력한 예측인자 |
 | [[periodontics/host-modulation/lee-2017-oxysterol-periodontal-regeneration-pdlsc-alveolar-bone]] | animal + in-vitro | 오옥시스테롤(SS) → PDLSC 골분화 (LXR↔Hh) + rat 발치와 골재생 ≈ rhBMP-2 (μCT NS) |
