@@ -2,7 +2,7 @@
 title: "Managements of sleep bruxism in adult: A systematic review"
 authors: Hajime Minakuchi, Masanori Fujisawa, Yuka Abe et al., Okayama University
 year: 2022
-doi: 10.1016/j.jdsr.2021.12.001
+doi: 10.1016/j.jdsr.2022.02.004
 category: [tmj]
 pdf_path: /Users/oracleneo/llm-wiki/papers/minakuchi-2022-sleep-bruxism-management-sr.pdf
 pdf_filename: minakuchi-2022-sleep-bruxism-management-sr.pdf
@@ -27,7 +27,7 @@ Certainty was moderate for biofeedback, low to very low for oral appliances and 
 
 ## 1. Document Information
 - **Journal**: Japanese Dental Science Review 2022
-- **DOI**: 10.1016/j.jdsr.2021.12.001
+- **DOI**: 10.1016/j.jdsr.2022.02.004
 - **Affiliation**: Okayama University
 - **Study type**: Systematic review
 
