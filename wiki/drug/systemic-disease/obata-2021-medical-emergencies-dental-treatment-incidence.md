@@ -42,7 +42,7 @@ relations:
 > [!summary] 한국어 핵심요약
 > - 일본 오카야마대학병원 치과 외래 8년 (2012-04–2019-03) 후향적 관찰연구
 > - 분모: 치과 외래 방문 **1,146,929건** — 치과 응급 문헌에 없던 denominator
-> - 응급 호출 + 정맥로 확보가 필요했던 증례 **42건 = 0.0037%** (파생: 방문당 10만 건당 3.66건, 약 27,300방문당 1건)
+> - 응급 호출 + 정맥로 확보가 필요했던 증례 **42건 = 0.0037%** (파생: 방문당 10만 건당 3.66건, 약 27,300방문당 1건 [계산])
 > - 미주신경성 실신 (Vasovagal Syncope, VVS) 26건 (61.9%) 압도적 1위
 > - 탈수 4건 (9.5%), 저혈당 4건 (9.5%), 발작 3건 (7.1%), 예기치 않은 출혈 3건 (7.1%), 기타 2건 (4.8%)
 > - 술식: 발치 19건 (45.2%), 일반 치과치료 12건 (28.6%), 기타 구강악안면 수술 6건 (14.3%)
@@ -58,13 +58,13 @@ Because a case required both an emergency call and an i.v. line, this is a floor
 
 ## 세줄요약
 
-일본 오카야마대학병원 치과 외래 8년 (2012-04–2019-03) 후향적 관찰연구: 분모 1,146,929방문, 응급 42건 (0.0037%; 파생 방문당 10만 건당 3.66건, 약 27,300방문당 1건).
+일본 오카야마대학병원 치과 외래 8년 (2012-04–2019-03) 후향적 관찰연구: 분모 1,146,929방문, 응급 42건 (0.0037%; 파생 방문당 10만 건당 3.66건, 약 27,300방문당 1건 [계산]).
 미주신경성 실신 (VVS) 26건 (61.9%)이 1위, 탈수 4건 (9.5%), 저혈당 4건 (9.5%), 발작 3건 (7.1%), 예기치 않은 출혈 3건 (7.1%) 순; 발치가 19건 (45.2%)이며 술전·술중·술후가 17·12·13건으로 거의 균등, 90.5% 당일 회복·귀가 / 9.5% 입원.
 증례 정의가 "응급 호출 + 정맥로 확보"이므로 이는 중증 응급의 **하한 추정치**이며 전체 실신 발생률이 아니고, 단일 대학병원이라 일반화에 한계가 있다.
 
 ## Summary
 
-This is the denominator paper the dental-emergency literature usually lacks. Over eight years the dental outpatient department of Okayama University Hospital recorded 1,146,929 visits and 42 medical emergencies — an incidence of 0.0037%, or a derived 3.66 events per 100,000 visits (~1 per 27,300 visits). The numerator is dominated by vasovagal syncope (26/42, 61.9%), with dehydration and hypoglycemia at 9.5% each, then seizure and unexpected bleeding at 7.1% each. Extraction accounted for 45.2% of events, general dental treatment 28.6%, and other surgery (implant placement, maxillofacial trauma) 14.3%. Events were distributed almost evenly before (17), during (12) and after (13) treatment — the pre-treatment group was older (median 59 vs 26 years, P = 0.030) and far more comorbid (88.2% vs 15.4%, P < 0.001). Rescue was medical: 41/42 (97.6%) received i.v. fluids, 14 (33.3%) needed emergency-department support, 38 (90.5%) recovered and went home the same day, 4 (9.5%) were hospitalised, and there were no cardiac arrests.
+This is the denominator paper the dental-emergency literature usually lacks. Over eight years the dental outpatient department of Okayama University Hospital recorded 1,146,929 visits and 42 medical emergencies — an incidence of 0.0037%, or a derived 3.66 events per 100,000 visits (~1 per 27,300 visits [calc]). The numerator is dominated by vasovagal syncope (26/42, 61.9%), with dehydration and hypoglycemia at 9.5% each, then seizure and unexpected bleeding at 7.1% each. Extraction accounted for 45.2% of events, general dental treatment 28.6%, and other surgery (implant placement, maxillofacial trauma) 14.3%. Events were distributed almost evenly before (17), during (12) and after (13) treatment — the pre-treatment group was older (median 59 vs 26 years, P = 0.030) and far more comorbid (88.2% vs 15.4%, P < 0.001). Rescue was medical: 41/42 (97.6%) received i.v. fluids, 14 (33.3%) needed emergency-department support, 38 (90.5%) recovered and went home the same day, 4 (9.5%) were hospitalised, and there were no cardiac arrests.
 
 The critical caveat is built into the case definition: an event only entered the numerator if it triggered an emergency call **and** an i.v. line. Ordinary chairside syncope managed by positioning and observation never appears. So 0.0037% is a **floor estimate of severe emergencies as defined**, not the incidence of vasovagal syncope, and it cannot be read as "syncope is vanishingly rare in dentistry" — it means *escalation* to a medical rescue is vanishingly rare per visit. For a denominator-loving reader this is still the best available per-visit anchor: it converts the survey literature's "46% of dentists saw a syncope last year" into "one rescue-level event per ~27,000 visits".
 
@@ -99,7 +99,7 @@ The critical caveat is built into the case definition: an event only entered the
 |---|---|
 | As printed | 42/1,146,929 = **0.0037%** |
 | Per-visit (derived) | **3.66 per 100,000 visits** |
-| Reciprocal (derived) | about **1 event per 27,300 visits** |
+| Reciprocal (derived) | about **1 event per 27,300 visits [calc]** |
 
 Only the 0.0037% is the paper's own figure; the other two are arithmetic on 42 ÷ 1,146,929 and are offered here because "0.0037%" hides how large the denominator is.
 
