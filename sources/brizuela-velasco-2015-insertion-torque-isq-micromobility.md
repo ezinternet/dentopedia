@@ -17,17 +17,17 @@ Foundational in-vitro study directly linking both insertion torque (IT) and ISQ/
 
 In vitro study (n=19 Klockner Essential Cone implants in fresh cow ribs) measuring insertion torque (IT), Osstell ISQ, and Questar-microscope implant micromotion under 100 N axial-angled load simultaneously in the same specimen set.
 
-Perpendicular ISQ vs micromotion: inverse linear relationship (r=0.91, R²≈0.83, p<0.0001); IT vs micromotion: inverse exponential (R²=0.78, p<0.0001) with a critical threshold near 30–34 N·cm below which micromotion escalates sharply; IT vs ISQ: direct significant correlation (R²=0.73 perpendicular, 0.62 parallel).
+Perpendicular ISQ vs micromotion: inverse linear relationship (r=0.91, R²=0.82, p<0.0001); IT vs micromotion: inverse exponential (R²=0.78, p<0.0001) with a critical threshold near 30–34 N·cm below which micromotion escalates sharply; IT vs ISQ: direct significant correlation (R²=0.73 perpendicular, 0.62 parallel).
 
-IT and ISQ measure overlapping but non-identical stability constructs — ISQ shows cleaner linear prediction of micromotion while IT shows a threshold-dependent exponential pattern; implant micromobility above 50–150 µm risks fibrous interface formation.
+IT and ISQ measure overlapping but non-identical stability constructs — ISQ shows cleaner linear prediction of micromotion while IT shows a threshold-dependent exponential pattern; micromotion of 150 µm corresponded to ISQ 57 or only 11.57 N·cm, so the study does not itself set a minimum loading torque.
 
 ## 세줄요약
 
 체외 연구(n=19, Klockner Essential Cone 임플란트, 신선 소갈비뼈): 같은 시편에서 삽입 토크(IT)·Osstell ISQ·100 N 부하 하 임플란트 미세운동을 동시 측정.
 
-수직 ISQ vs 미세운동: 역 선형 상관(r=0.91, R²≈0.83, p<0.0001); IT vs 미세운동: 역 지수 곡선(R²=0.78), 30–34 N·cm 임계값 미만에서 미세운동 급증; IT vs ISQ: 직접 유의 상관(R²=0.73 수직, 0.62 수평).
+수직 ISQ vs 미세운동: 역 선형 상관(r=0.91, R²=0.82, p<0.0001); IT vs 미세운동: 역 지수 곡선(R²=0.78), 30–34 N·cm 임계값 미만에서 미세운동 급증; IT vs ISQ: 직접 유의 상관(R²=0.73 수직, 0.62 수평).
 
-IT와 ISQ는 유사하지만 비동일한 안정성 구조를 측정하며, ISQ는 미세운동의 선형 예측인자, IT는 역치 의존 지수 패턴을 보임.
+IT와 ISQ는 유사하지만 비동일한 안정성 구조를 측정하며, ISQ는 미세운동의 선형 예측인자, IT는 지수 패턴을 보임; 150 µm에 해당하는 값은 ISQ 57 또는 11.57 N·cm에 불과함.
 
 ## 1. Document Information
 
@@ -38,7 +38,7 @@ IT와 ISQ는 유사하지만 비동일한 안정성 구조를 측정하며, ISQ�
 ## 2. Key Contributions
 
 - Simultaneous measurement of IT, ISQ, and directly measured micromotion (Questar QM100 microscope, 2 µm resolution) in the same specimens — resolves the indirect-inference gap in prior IT-ISQ correlation studies
-- Identifies ~30–34 N·cm as a clinically critical IT threshold: below this, micromotion escalates steeply; above this, each 1 N·cm gain yields only ~1 µm reduction in micromotion (diminishing returns)
+- Identifies ~30–34 N·cm as the bend in the bench IT curve: below this, micromotion escalates steeply; above this, each 1 N·cm gain yields only ~1 µm reduction in micromotion (diminishing returns)
 - Demonstrates ISQ (RFA) is a stronger linear predictor of micromotion under load than IT alone (r=0.91 vs R²=0.78 exponential), supporting ISQ's primary role in loading decisions
 - Direct IT-ISQ correlation confirmed (R²=0.73 perpendicular, 0.62 parallel), but non-identical biomechanical sensitivity validates their complementary use
 
@@ -66,7 +66,7 @@ IT와 ISQ는 유사하지만 비동일한 안정성 구조를 측정하며, ISQ�
 
 | Correlation pair | r / R² | p-value | Shape |
 |---|---|---|---|
-| Perpendicular ISQ vs micromotion | r=0.91, R²≈0.83 | <0.0001 | Inverse linear |
+| Perpendicular ISQ vs micromotion | r=0.91, R²=0.82 | <0.0001 | Inverse linear |
 | Parallel ISQ vs micromotion | r=0.86, R²=0.74 | <0.0001 | Inverse linear |
 | IT vs micromotion | R²=0.78 | <0.0001 | Inverse exponential |
 | IT vs perpendicular ISQ | R²=0.73 | <0.0001 | Direct linear |
@@ -74,6 +74,7 @@ IT와 ISQ는 유사하지만 비동일한 안정성 구조를 측정하며, ISQ�
 
 - IT < 30 N·cm: micromotion escalates sharply
 - IT > 34 N·cm: each +1 N·cm → approximately −1 µm micromotion (near-plateau effect)
+- 150 µm of micromotion corresponded to ISQ 57 and IT 11.57 N·cm
 - Micromotion range 50–150 µm: tolerated; above 150 µm → fibrous interface risk
 
 ## 5. Limitations and Future Work
