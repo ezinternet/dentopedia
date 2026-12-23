@@ -89,15 +89,11 @@ bar = best retention, telescopic = best patient satisfaction.
 
 ### Retention (qualitative)
 - Bar attachment: highest retention
-- Ball/stud: good retention, simple
-- Telescopic: good retention with favorable tissue response
-- Magnet: lowest retention, most maintenance needed
+- Magnet: no retention ranking in the held text
 
 ### Patient Satisfaction (qualitative)
 - Telescopic: best patient satisfaction + least peri-implant mucosal changes
-- Bar: high satisfaction but technically demanding and costly
 - Ball: good satisfaction, preferred for limited inter-arch space
-- Magnet: lower satisfaction due to corrosion and demagnetization
 
 ### Clinical Decision Summary
 | Scenario | Recommended attachment |
