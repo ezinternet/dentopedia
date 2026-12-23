@@ -18,7 +18,7 @@ Retrospective cohort from 58 Maccabi-Dent clinics in Israel (260,905 patients tr
 
 Composite failed less often than amalgam (11.87% vs 17.38%; odds ratio for amalgam 1.255, 95% CI 1.231–1.279), and the direction held in every subset: 1 surface (OR 1.50), 2–3 surfaces (OR 1.80), and 4–5 surfaces (OR 1.18).
 
-The authors find no evidence that amalgam is superior; material choice was not randomized and amalgam placements were concentrated in earlier years, so within-year gaps (about 1–2 points) are much smaller than the crude 5.5-point gap.
+The authors find no evidence that amalgam is superior; material choice was not randomized and amalgam placements were concentrated in earlier years, so within-year gaps (about 1–2 points) are much smaller than the crude 5.5-point gap [calc].
 
 ## 세줄요약
 
@@ -26,7 +26,7 @@ The authors find no evidence that amalgam is superior; material choice was not r
 
 복합레진 (Composite Resin)의 실패가 아말감 (Amalgam)보다 적었다(11.87% vs 17.38%; 아말감의 오즈비 (Odds Ratio, OR) 1.255, 95% CI 1.231–1.279). 1면(OR 1.50)·2–3면(OR 1.80)·4–5면(OR 1.18) 모두 같은 방향.
 
-저자 결론은 "아말감 우월 근거 없음". 재료 선택이 무작위가 아니고 아말감이 이른 연도에 몰려 있어, 같은 연도끼리의 차이(약 1–2%p)는 전체 차이 5.5%p보다 훨씬 작다.
+저자 결론은 "아말감 우월 근거 없음". 재료 선택이 무작위가 아니고 아말감이 이른 연도에 몰려 있어, 같은 연도끼리의 차이(약 1–2%p)는 전체 차이 5.5%p [계산]보다 훨씬 작다.
 
 ## 1. Document Information
 - **Journal**: Bioengineering 2024, 11, 579
