@@ -20,7 +20,7 @@ tags: []
 
 ## Three-line Summary
 
-Narrative review (PubMed only; 1980–March 2014; 730 records → 9 retained after critical appraisal) of patient satisfaction with dental school clinic services, deriving five satisfaction dimensions: quality (perceived clinical/technical), interaction (patient–provider communication), access (availability/waiting time), environment (physical setting), and cost (financial aspects).
+Narrative review (PubMed only; 1980–March 2014; 730 records → 9 retained after critical appraisal) of patient satisfaction with dental school clinic services, deriving five satisfaction dimensions: quality, interaction, access, environment, and cost (the abstract does not define them).
 
 The review positions satisfaction as an operational lever — it influences treatment cooperation, which supports long-term oral health — rather than a mere service-courtesy metric; however, the evidence base is thin (730 records reduced to only 9 after appraisal).
 
