@@ -24,7 +24,7 @@ relations:
 
 In-vitro 3-way factorial study (64 extracted maxillary premolars, MOD inlays; Trios 3 IOS → Ceramill CAD → 5-axis milling; n=8/subgroup) comparing zirconia material (4Y-TZP Zolid Gen-X vs 3Y/5Y-gradient IPS e.max ZirCAD Prime), resin cement (self-adhesive RelyX Unicem vs MDP-based Panavia F 2.0), and thermomechanical aging (24 h vs 1,200,000 cycles) on marginal and internal fit.
 
-Zirconia material had no significant effect on marginal fit (both within 50–120 μm clinical range); cement choice significantly affected marginal gaps (RelyX occlusal 60.5 vs Panavia 71.2 μm, P=0.031; proximal 78.0 vs 89.8 μm, P=0.006), thermomechanical aging widened gaps significantly (+16.9 μm occlusal, P<0.001), and a significant Cement × Aging interaction showed Panavia degraded more under aging (+37.9%) than RelyX (+20.8%); internal fit was unaffected by any factor.
+Zirconia material had no significant effect on marginal fit (both within 50–120 μm clinical range); cement choice significantly affected marginal gaps (RelyX occlusal 60.5 vs Panavia 71.2 μm, P=0.031; proximal 78.0 vs 89.8 μm, P=0.006), thermomechanical aging widened gaps significantly (+16.9 μm [calc] occlusal, P<0.001), and a significant Cement × Aging interaction showed Panavia degraded more under aging (+37.9%) than RelyX (+20.8%); internal fit was unaffected by any factor.
 
 The clinical implication: when cementing monolithic zirconia MOD inlays, cement selection and long-term aging susceptibility matter more than zirconia generation — self-adhesive RelyX Unicem provides better marginal seal stability than MDP-based Panavia F 2.0.
 
@@ -32,7 +32,7 @@ The clinical implication: when cementing monolithic zirconia MOD inlays, cement 
 
 인비트로 3방향 요인설계 (발거 상악 소구치 64개, MOD 인레이; Trios 3 IOS → Ceramill CAD → 5축 밀링; 군당 n=8): 지르코니아 재료(4Y-TZP Zolid Gen-X vs 3Y/5Y 그라디언트 IPS e.max ZirCAD Prime), 레진 시멘트(자가접착 RelyX Unicem vs MDP 기반 Panavia F 2.0), 열기계적 노화(24시간 vs 120만 사이클)가 변연·내면 적합도에 미치는 영향 비교.
 
-지르코니아 재료는 변연 적합도에 유의한 영향 없음(두 재료 모두 50–120 μm 임상 허용 범위 내); 시멘트 종류가 변연 간격에 유의한 영향(RelyX 교합면 60.5 vs Panavia 71.2 μm, P=0.031; 인접면 78.0 vs 89.8 μm, P=0.006), 열기계적 노화로 변연 간격 유의하게 증가(교합면 +16.9 μm, P<0.001), Cement × Aging 상호작용 유의(Panavia 노화 후 변연간격 +37.9% vs RelyX +20.8%); 내면 적합도는 어떤 인자에도 영향 없음.
+지르코니아 재료는 변연 적합도에 유의한 영향 없음(두 재료 모두 50–120 μm 임상 허용 범위 내); 시멘트 종류가 변연 간격에 유의한 영향(RelyX 교합면 60.5 vs Panavia 71.2 μm, P=0.031; 인접면 78.0 vs 89.8 μm, P=0.006), 열기계적 노화로 변연 간격 유의하게 증가(교합면 +16.9 μm [계산], P<0.001), Cement × Aging 상호작용 유의(Panavia 노화 후 변연간격 +37.9% vs RelyX +20.8%); 내면 적합도는 어떤 인자에도 영향 없음.
 
 임상적 시사점: 단일구조 지르코니아 MOD 인레이 합착 시, 지르코니아 세대보다 시멘트 선택과 장기 노화 저항성이 더 중요하며 — 자가접착 RelyX Unicem이 MDP 기반 Panavia F 2.0보다 변연 밀폐 안정성 우수.
 
@@ -104,7 +104,7 @@ The central finding: zirconia material did not significantly affect marginal fit
 **Key quantitative takeaways**
 - Marginal gaps: all mean values within clinically acceptable 50-120 μm range regardless of material, cement, or aging.
 - Cement effect (marginal): RelyX mean occlusal 60.5 ± 15.47 μm vs Panavia 71.16 ± 26.59 μm; RelyX proximal 77.96 ± 15.93 μm vs Panavia 89.80 ± 22.42 μm.
-- Aging effect (marginal): occlusal 57.4 → 74.3 μm (+16.9 μm); proximal 74.6 → 93.2 μm (+18.6 μm).
+- Aging effect (marginal): occlusal 57.4 → 74.3 μm (+16.9 μm) [calc]; proximal 74.6 → 93.2 μm (+18.6 μm).
 - Cement × Aging differential: Panavia occlusal gap +21.1 μm (37.9%); RelyX +12.3 μm (20.8%) after aging.
 - Internal fit regional variation (P < 0.001): axiogingival angles ~175 ± 42 μm (highest); axiopulpal angles ~121 ± 38 μm (lowest).
 - Actual cement thickness (after -50 μm spacer): Zolid Gen-X ~77.4 μm; IPS e.max ZirCAD Prime ~98.1 μm — both within 50-100 μm target.
