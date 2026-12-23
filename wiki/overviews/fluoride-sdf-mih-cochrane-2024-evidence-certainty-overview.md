@@ -19,27 +19,27 @@ relations:
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - 핵심: 코크란(Cochrane) 2024 SR 3편(수돗물불소화·국소불소 불소증·SDF)은 **거의 전 종점이 근거확실성 '매우 낮음'** — 불소의 이득도 해(불소증)도 현재 근거로는 정량 불가. 유일한 중등도 확실성은 SDF의 치근우식 예방.
-> - 수돗물불소화 (Community Water Fluoridation, CWF): 1975년 이전 연구에서 DMFT 평균차 약 1.8 감소(매우 낮음), 1975년 이후(불소치약 보편화 이후) 근거는 희박·결론 불가. 불소증(Dental Fluorosis)은 전 시기에서 CWF와 연관(매우 낮음).
-> - 국소불소 불소증 (Wong 2024): 43편(RCT 3 + 관찰 40) — 치약 시작 시기·농도·횟수·겔/바니시·구강세정액 어느 것도 불소증 위험 증가 여부를 판단 불가(매우 낮음).
+> - 핵심: 코크란(Cochrane) 2024 SR 3편(수돗물불소화·국소불소 불소증·SDF)은 **대부분의 종점이 근거확실성 낮음~매우 낮음**이다. 중등도 확실성은 두 가지로, SDF의 치근우식 예방과 저농도 불소치약의 불소증 감소다.
+> - 수돗물불소화 (Community Water Fluoridation, CWF): 1975년 이후 연구에서 dmft 평균차 0.24(95% CI −0.03~0.52, 낮음)로 이득이 작고 신뢰구간이 0을 포함한다. 1975년 이전 연구의 효과는 더 컸으나 확실성이 매우 낮다. 0.7 ppm에서 미관상 문제가 되는 불소증(Dental Fluorosis)은 약 12%(낮음).
+> - 국소불소 불소증 (Wong 2024): 43편(RCT 3 + 관찰 40) — 6세 전 저농도 불소치약은 불소증을 줄일 가능성이 높다(550 vs 1,000 ppm RR 0.75, 440 vs 1,450 ppm RR 0.72; RCT 2편, 중등도). 시작 시기·사용량·횟수·바니시는 결론을 낼 수 없다(낮음~매우 낮음).
 > - SDF (Worthington 2024): RCT 29편(13,036명) 전부 비뚤림 위험 높음. 치근우식 예방 MD -0.79면(95% CI -1.40 ~ -0.17, 중등도). 유치 우식 정지 MD 0.86(0.39–1.33, 낮음). **SDF vs 불소바니시 유치 우식 예방은 MD 0.00(-0.26 ~ 0.26, 낮음) — 차이 없음.**
 > - 기존 NRCT overview와의 긴장: Zheng 2025 RCT(SDF > 불소바니시, 예방분율 39%) vs Worthington 2024 SR(차이 없음, 낮은 확실성) — 단일 RCT 대 SR의 불일치이며 어느 쪽도 확정적이지 않음.
 > - SDF 착색(흑변)의 환자 수용도는 SR에서 **충분히 평가되지 않음** — 동의 과정에서 근거 공백으로 취급.
 > - MIH (Kumari 2026): 코크란 **프로토콜**(결과 없음). 6–14세 비침습 관리(불소·CPP-ACP·SDF·실란트·레진침투·감각저하제)의 효능은 현재 위키에 인용 가능한 수치가 없다.
-> - 임상 takeaway(제 판단으로는): 이 4편은 현행 불소 진료를 바꿀 근거도, 정당화할 정량 근거도 아니다. 보호자 불소증 질문엔 "위험 용량·시기 임계값은 현 근거로 확정 불가"라고 정직하게 답하고, 수치를 지어내지 않는다.
+> - 임상 takeaway(제 판단으로는): 이 4편은 현행 불소 진료를 바꿀 근거도, 정당화할 정량 근거도 아니다. 보호자 불소증 질문엔 "6세 전에는 저농도 치약이 불소증을 줄이지만, 안전한 양과 시작 나이의 기준값은 확정돼 있지 않다"고 정직하게 답하고, 수치를 지어내지 않는다.
 > - **MIH 병인 SR+MA 추가(2026-11-10, Juárez-López 2023)**: 40편(메타분석 25편, 44,037명) — 임신 말기 모체 질환 OR 4.03, 소아기 질환 OR 4.06, 항생제 사용 OR 1.76, 고열 OR 1.48, 저체중 출생 OR 1.23이 유의; 조산·제왕절개·호흡기 질환은 비유의. 어금니-앞니 저광화 (Molar Incisor Hypomineralization, MIH)의 **치료 효능 근거가 없다는 결론은 그대로**이고, 이 논문은 '누구를 일찍 볼 것인가'만 알려준다. 이질성 큼(I² 54–94%).
 
 ## Three-line Summary
 
-Three 2024 Cochrane SRs on fluoride and SDF are almost uniformly very-low-certainty: community water fluoridation shows benefit only in pre-1975 data (DMFT MD ~1.8, very low) with sparse contemporary evidence, fluorosis is associated with CWF across eras, and topical-fluoride fluorosis risk (43 studies, 3 RCTs) cannot be determined; SDF has one moderate-certainty finding (root-caries prevention, MD -0.79 surfaces) amid 29 high-risk-of-bias RCTs.
+Three 2024 Cochrane SRs on fluoride and SDF are mostly low or very low certainty: community water fluoridation may give a small benefit in studies after 1975 (dmft MD 0.24, 95% CI −0.03 to 0.52, low), with larger but very-low-certainty effects before; lower-fluoride toothpaste before age 6 likely reduces fluorosis (RR 0.72–0.75, moderate), while other topical practices are inconclusive; SDF has one moderate-certainty finding (root-caries prevention, MD -0.79 surfaces) amid 29 high-risk-of-bias RCTs.
 
 SDF vs fluoride varnish for primary-dentition caries prevention shows no difference in the Cochrane SR (MD 0.00, low certainty), in tension with the single SDF > varnish RCT already synthesized in the NRCT overview; SDF staining acceptability remains unevaluated.
 
-The MIH non-invasive-management page is a Cochrane protocol with no results, so MIH management remains an evidence gap in this wiki — benefit and harm of topical fluoride cannot be quantified from these pages alone.
+The MIH non-invasive-management page is a Cochrane protocol with no results, so MIH management remains an evidence gap in this wiki — apart from toothpaste concentration, the fluorosis risk of topical fluoride practices cannot be quantified from these pages.
 
 ## 세줄요약
 
-2024 코크란 SR 3편은 거의 전부 근거확실성 매우 낮음: 수돗물불소화는 1975년 이전 자료에서만 이득(DMFT 평균차 ~1.8, 매우 낮음)이고 현대 근거는 희박, 불소증은 전 시기 연관, 국소불소의 불소증 위험(43편, RCT 3편)은 판단 불가; SDF의 중등도 확실성 결과는 치근우식 예방(MD -0.79면) 하나뿐이며 RCT 29편 모두 비뚤림 위험 높음.
+2024 코크란 SR 3편은 대부분 근거확실성 낮음~매우 낮음: 수돗물불소화는 1975년 이후 연구에서 이득이 작고(dmft 평균차 0.24, 95% CI −0.03~0.52, 낮음), 6세 전 저농도 불소치약은 불소증을 줄일 가능성이 높으며(RR 0.72–0.75, 중등도) 그 밖의 국소불소 사용법은 판단 불가; SDF의 중등도 확실성 결과는 치근우식 예방(MD -0.79면)이며 RCT 29편 모두 비뚤림 위험 높음.
 
 SDF vs 불소바니시 유치 우식 예방은 코크란 SR에서 차이 없음(MD 0.00, 낮음) — 기존 NRCT overview의 단일 RCT(SDF 우위)와 긴장; SDF 착색 수용도는 미평가.
 
@@ -51,16 +51,16 @@ This page does not add a new treatment algorithm; the algorithmic synthesis live
 
 | Page | Design | Key finding | Certainty |
 |---|---|---|---|
-| [[caries/iheozor-ejiofor-2024-water-fluoridation-prevention-dental]] | Cochrane SR, 157 non-randomised studies | Pre-1975: DMFT MD ~1.8 favouring CWF; post-1975: sparse, inconclusive; fluorosis associated with CWF in all eras | Very low (all outcomes) |
-| [[caries/wong-2024-topical-fluoride-cause-dental-fluorosis]] | Cochrane SR, 43 studies (3 RCT, 4 cohort, 10 case-control, 26 cross-sectional) | Cannot determine which topical practices raise fluorosis risk | Very low |
+| [[caries/iheozor-ejiofor-2024-water-fluoridation-prevention-dental]] | Cochrane SR, 157 non-randomised studies | Studies after 1975: dmft MD 0.24 (95% CI −0.03 to 0.52; 2 studies, 2,908 children); 1975 or earlier: larger effects; at 0.7 ppm about 12% had fluorosis of aesthetic concern | Low (after 1975, fluorosis); very low (1975 or earlier) |
+| [[caries/wong-2024-topical-fluoride-cause-dental-fluorosis]] | Cochrane SR, 43 studies (3 RCT, 4 cohort, 10 case-control, 26 cross-sectional) | Lower-fluoride toothpaste before age 6 likely reduces fluorosis (550 vs 1,000 ppm RR 0.75; 440 vs 1,450 ppm RR 0.72); starting age, amount, frequency and varnish inconclusive | Moderate (toothpaste concentration); low to very low (rest) |
 | [[caries/worthington-2024-sdf-preventing-managing-dental-caries]] | Cochrane SR, 29 RCTs, 13,036 participants | Root-caries prevention MD -0.79 surfaces (95% CI -1.40 to -0.17); primary-dentition arrest MD 0.86 (0.39–1.33); vs varnish MD 0.00 (-0.26 to 0.26) | Moderate (root caries); low or very low otherwise |
 | [[caries/kumari-2026-noninvasive-management-molar-incisor-hypomineralization]] | Cochrane protocol (CD016369) | No results; will assess fluoride, CPP-ACP, SDF, sealants, resin infiltration, desensitising agents in ages 6–14 | n/a |
 
-## Benefit and harm are both unquantified
+## Benefit is small and uncertain; harm is partly quantified
 
-The benefit side and the harm side of fluoride rest on the same weak footing. The CWF review's benefit signal comes from studies run before fluoride toothpaste was widely available, so it may not transfer to current care (Iheozor-Ejiofor 2024). The harm side is no firmer: the topical-fluoride fluorosis review found 43 studies, only 3 of them RCTs, and could not rank toothpaste timing, concentration, frequency, gel/varnish, or rinse by fluorosis risk (Wong 2024). Fluorosis develops during tooth formation (ages 0–6 for incisors), which needs long follow-up that these trials have not supplied.
+The CWF review's larger benefit signal comes from studies run before fluoride toothpaste was widely available; in studies after 1975 the gain is small and the interval includes no benefit (Iheozor-Ejiofor 2024, low certainty). On the harm side, two RCTs give moderate-certainty evidence that lower-fluoride toothpaste before age 6 reduces fluorosis, while starting age, amount, frequency and varnish remain inconclusive (Wong 2024). Fluorosis develops during tooth formation (ages 0–6 for incisors), which needs long follow-up that these trials have not supplied.
 
-Practical reading: neither review supports telling a parent a specific safe dose or start age. Neither supports abandoning topical fluoride either, because the absence of a determinable harm threshold is not evidence of harm. The extent to which community-level and topical evidence should be combined is not addressed in any held page.
+Practical reading: toothpaste concentration before age 6 is a supported lever for fluorosis, weighed against caries risk, but neither review gives a specific safe amount or start age. Neither supports abandoning topical fluoride either, because the absence of a determinable harm threshold is not evidence of harm. The extent to which community-level and topical evidence should be combined is not addressed in any held page.
 
 ## SDF: one solid finding, one live tension
 
@@ -90,8 +90,8 @@ The MIH page is a protocol. It tells us the planned population (6–14 years, at
 
 ## Related Papers
 
-- [[caries/iheozor-ejiofor-2024-water-fluoridation-prevention-dental]] — CWF benefit confined to pre-1975 data; fluorosis associated across eras
-- [[caries/wong-2024-topical-fluoride-cause-dental-fluorosis]] — topical-fluoride fluorosis risk cannot be determined (43 studies, 3 RCTs)
+- [[caries/iheozor-ejiofor-2024-water-fluoridation-prevention-dental]] — small, uncertain CWF benefit after 1975 (dmft MD 0.24, low certainty); about 12% aesthetic fluorosis at 0.7 ppm
+- [[caries/wong-2024-topical-fluoride-cause-dental-fluorosis]] — lower-fluoride toothpaste before age 6 likely reduces fluorosis (moderate); other practices inconclusive
 - [[caries/worthington-2024-sdf-preventing-managing-dental-caries]] — SDF Cochrane SR; root-caries prevention moderate certainty; SDF ≈ varnish in primary dentition
 - [[caries/kumari-2026-noninvasive-management-molar-incisor-hypomineralization]] — MIH Cochrane protocol, no results yet
 - [[caries/zheng-2025-silver-diamine-fluoride-vs-varnish-caries-prevention-rct]] — single RCT in tension with the SR's SDF-vs-varnish result
