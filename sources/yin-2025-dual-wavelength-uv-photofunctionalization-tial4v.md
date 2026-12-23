@@ -33,7 +33,7 @@ The finding that dual-wavelength UV provides synergistic effects has implication
 
 ## 세줄요약
 
-인 등(2025)은 3D 프린팅 다공성 Ti6Al4V 임플란트에서 단일 파장 UVC(270 nm), UVA(365 nm), 복합 파장 UV-AC(270+365 nm) 세 조건을 쥐 골수 중간엽줄기세포(Bone Marrow Mesenchymal Stem Cell, BMSC) 시험관 내 실험과 토끼 대퇴과 결손 동물 모델로 비교했다. 하우스만드 2023이 단일 파장 연구에서 UVC만 탄소 제거 실효를 보인 것에서 나아가, 두 파장 조합의 시너지 효과 여부를 최초로 직접 검증했다.
+인 등(2025)은 3D 프린팅 다공성 Ti6Al4V 임플란트에서 단일 파장 UVC(270 nm), UVA(365 nm), 복합 파장 UV-AC(270+365 nm) 세 조건을 쥐 골수 중간엽줄기세포(Bone Marrow Mesenchymal Stem Cell, BMSC) 시험관 내 실험과 토끼 대퇴과 결손 동물 모델로 비교했다. 하우스만드 2023이 단일 파장 연구에서 UVC만 탄소 제거 실효를 보인 것에서 나아가, 두 파장 조합의 시너지 효과 여부를 직접 검증했다(저자는 단일·다중 파장 비교 연구가 부족했다고 기술).
 
 UV-AC는 접촉각(초친수성에 근접)·14일 ALP 활성·in vivo 골-임플란트 접촉률(Bone-to-Implant Contact, BIC)·골유양골 비율 모두에서 단일 파장 군을 유의하게 상회하는 시너지 효과를 보였다. 기전 분석에서 UV-AC는 초점 부착 단백(인테그린 β1·빈쿨린·탈린) 발현, F-액틴/미오신 세포골격 조직화, YAP 핵이전 모두 가장 높아 접착–세포골격–핵 기계적신호전달 경로를 통한 작용이 확인됐다. UV 처치는 3D 프린팅 지지체의 기계적 물성에 영향을 주지 않았다.
 
@@ -47,7 +47,7 @@ UV-AC는 접촉각(초친수성에 근접)·14일 ALP 활성·in vivo 골-임플
 
 ## 2. Key Contributions
 
-- First study to directly compare UVC, UVA, and UV-AC (dual-wavelength) on the **same 3D-printed porous Ti6Al4V implant** using both in vitro (BMSCs) and in vivo (rabbit condyle) endpoints.
+- Directly compares UVC, UVA, and UV-AC (dual-wavelength) on the **same 3D-printed porous Ti6Al4V implant** using both in vitro (BMSCs) and in vivo (rabbit condyle) endpoints.
 - Demonstrates that UV-AC produces synergistic osteogenic effects exceeding either wavelength alone — challenges the implicit assumption that UVC alone is sufficient.
 - Mechanistic arm: UV-AC upregulated focal adhesion proteins (integrin, vinculin, talin) and cytoskeletal structures (actin, myosin), coupling to YAP/TAZ nuclear signaling.
 - UV photofunctionalization leaves mechanical properties (compressive strength, elastic modulus) of the 3D-printed scaffold statistically unchanged.
