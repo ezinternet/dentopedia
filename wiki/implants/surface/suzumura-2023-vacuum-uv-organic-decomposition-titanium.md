@@ -24,7 +24,7 @@ relations:
 
 ## Three-line Summary
 
-In vitro study (grade 4 cp-Ti + grade 5 Ti-6Al-4V + PMMA; methylene blue as model organic molecule): four UV sources compared — UVC (254 nm, 1.2 mW/cm²), HUVC (high-energy UVC commercial device), PUV (proprietary UV commercial device), and VUV (172 nm xenon excimer, ~60 mW/cm²) — for 1-minute organic decomposition in quartz ampoules.
+In vitro study (grade 4 cp-Ti + grade 5 Ti-6Al-4V + PMMA; methylene blue as model organic molecule): four UV sources compared — UVC (1.2 mW/cm²), HUVC (high-energy UVC commercial device), PUV (proprietary UV commercial device), and VUV (172 nm xenon excimer, ~60 mW/cm²) — for 1-minute organic decomposition in quartz ampoules.
 
 VUV decomposed 57% of coated methylene blue in 1 minute vs. 2% (UVC), 36% (HUVC), 42% (PUV); dose-dependency plateau at 60 s (R² = 0.93); quartz ampoules did not compromise VUV efficacy.
 
