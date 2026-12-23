@@ -64,7 +64,7 @@ tags: [navigation, category-index, irrigation]
 | [[paixao-2022-sonic-ultrasonic-activation-sr-ma|Sonic and ultrasonic activation of root canal irrigants: A systematic review and meta-analysis]] |
 | [[rao-2025-maleic-acid-root-canal-scoping-review|Role of maleic acid in root canal therapy: a scoping review]] |
 | [[rossi-fedele-2023-irrigation-dressing-apical-periodontitis-sr-ma|Irrigation and intracanal dressing protocols for apical periodontitis: a systematic review and meta-analysis]] |
-| [[shalavi-2021-qmix-root-canal-irrigation-overview|QMix as a Root Canal Irrigant: An Overview]] |
+| [[shalavi-2021-qmix-root-canal-irrigation-overview|An Overview on a Promising Root Canal Irrigation Solution: QMix]] |
 | [[shunmugavelu-2025-intracanal-medications-periapical-abscess-sr|Infectious role of periapical abscesses and its influence on healing outcomes]] |
 | [[singh-2026-precision-endodontics-nanorobots-targeted-antimicrobial|Precision endodontics with nanorobots: Targeted antimicrobial and regenerative strategies]] |
 | [[teja-2022-herbal-agents-edta-smear-layer-removal-sr|Herbal Agents versus Ethylene Diamine Tetra Acetic Acid on Removal of the Smear Layer—A Systematic Review of In Vitro Studies]] |
