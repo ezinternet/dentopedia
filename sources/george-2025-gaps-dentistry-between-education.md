@@ -44,7 +44,7 @@ Graduates specifically named deficits in practice management, medical emergencie
 
 ## 2. Key Contributions
 
-- First explicit description of the **theory–practice gap in undergraduate dentistry** as perceived by graduates themselves — the authors note the concept has long been described in nursing (since 1943), medicine, and paramedics, but "is yet to be described clearly" in dentistry.
+- Explicit description of the **theory–practice gap in undergraduate dentistry** as perceived by graduates themselves — the authors note the concept has long been described in nursing (since 1943), medicine, and paramedics, but "is yet to be described clearly" in dentistry.
 - Maps the gap onto **three operational domains**: knowledge (theoretical understanding), skills (procedural competence), practice (application in real-world settings).
 - Identifies **six themes** via grounded/emergent thematic analysis and links them to practice preparedness and **patient safety**.
 - Proposes concrete educational remedies: curriculum integration (case-based/patient-based learning), competency-based redesign, preceptor development, direct supervision, reflection-based assessment, bridging programmes.
