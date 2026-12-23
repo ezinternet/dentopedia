@@ -18,7 +18,7 @@ relations:
 
 ## Three-line Summary
 
-Seminal Science narrative review establishing the canonical definition of a biofilm — "a structured community of bacterial cells enclosed in a self-produced polymeric matrix adherent to a surface" — with a reference table explicitly listing dental caries and periodontitis among >50% of persistent infections in mildly compromised hosts.
+Seminal Science narrative review establishing the canonical definition of a biofilm — "a structured community of bacterial cells enclosed in a self-produced polymeric matrix adherent to a surface" — with a reference table of human biofilm infections that lists dental caries and periodontitis, and the statement that more than half of the infectious diseases affecting mildly compromised individuals involve commensal or common environmental species.
 
 Three distinct mechanisms explain biofilm's inherent phenotypic antibiotic tolerance: (1) matrix penetration/reaction-diffusion barrier against reactive oxidants; (2) slow-growing nutrient-limited subpopulations; and (3) a distinct surface-induced biofilm phenotype — all demonstrated via the P. aeruginosa cystic-fibrosis lung biofilm model.
 
@@ -26,7 +26,7 @@ Clinically, antibiotics clear shed planktonic cells (transient symptom relief) b
 
 ## 세줄요약
 
-표면 부착 세균이 자가 생성 고분자 기질에 둘러싸여 구조화된 biofilm 군집을 이루며, 경증 면역저하 숙주의 감염 >50%가 biofilm 기반임을 확립한 Science 기념비적 Narrative review — 우식·치주염이 참조표에 명시적 포함.
+표면 부착 세균이 자가 생성 고분자 기질에 둘러싸여 구조화된 biofilm 군집을 이루며, 경미하게 저항력이 떨어진 사람의 감염병 절반 이상에 상재균이나 흔한 환경균이 관여한다고 적은 Science 서술적 종설 — 우식·치주염이 사람 biofilm 감염 표에 포함.
 
 항생제 내성의 3가지 내재적 표현형 기전: (1) 기질의 반응성 산화물 확산 차단; (2) 영양 결핍으로 인한 저속 성장 아집단; (3) 표면 유도 biofilm 표현형 — P. aeruginosa 낭포성 섬유증 폐 biofilm 모델로 입증.
 
@@ -43,7 +43,7 @@ Using the *Pseudomonas aeruginosa* cystic-fibrosis lung biofilm as the molecular
 ## Key Contributions
 
 - Gave the field its **canonical definition** of a biofilm and reframed sessile bacteria as the dominant biomass and disease mode.
-- Asserted that **>50% of infections** in mildly compromised hosts are biofilm-based, with a reference table explicitly listing **dental caries and periodontitis**.
+- States that more than half of the infectious diseases affecting mildly compromised individuals involve commensal or common environmental species, and lists **dental caries and periodontitis** in its table of human biofilm infections.
 - Distinguished **inherent phenotypic tolerance** of biofilms from acquired genetic resistance, and synthesized its three leading mechanisms.
 - Explained the **clinical signature** of biofilm infection: insidious onset, antibody-resistant, recurrent after antibiotic cycles, often requiring physical removal.
 - Established **molecular-genetic dissection and quorum sensing** (via the *P. aeruginosa* model) as the path to anti-biofilm therapeutics.
@@ -58,7 +58,7 @@ Narrative review (Science). Conceptual structure:
 
 ## Results
 
-- **>50%** of infections in compromised hosts involve biofilm-forming species.
+- More than half of the infectious diseases affecting mildly compromised individuals involve commensal or common environmental species; the paper gives no biofilm share for all infections.
 - Antibiotics relieve symptoms (kill shed planktonic cells) but **fail to eradicate the biofilm** → recurrent cycles until surgical/physical removal.
 - Antibodies are produced but **cannot kill biofilm-resident bacteria**; immune complexes may damage surrounding tissue.
 - Biofilm tolerance is **inherent and multifactorial** (penetration barrier + metabolic dormancy + biofilm phenotype), not merely classical resistance.
