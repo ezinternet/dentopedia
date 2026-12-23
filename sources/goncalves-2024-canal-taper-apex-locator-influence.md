@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-근관 테이퍼(taper) 차이가 두 전자근관장측정기(EAL)
+In vitro study of 25 disto-buccal roots of extracted maxillary molars, instrumented from .01 to .12 taper at a size 25 tip, comparing Root ZX II and Romiapex A-15 readings with the visually determined foramen position (16× microscope).
 
-측정값에 미치는 영향 분석 —
+Taper did not significantly influence the accuracy of either electronic apex locator (EAL) at the 0.0 reference point (P>0.05), with a tendency toward underestimation; at ±1.0 mm both devices were highly precise.
 
-테이퍼 증가 시 측정 정확도에 영향.
+At the ±0.5 mm margin, Romiapex A-15 was more accurate (P=0.0248); these are bench data and do not test a clinical re-verification protocol.
 
 ## 세줄요약
 
-발치 소구치에서 근관 테이퍼(0.02–0.08+ ) 변화에 따른 2종 EAL 정확도 비교 in vitro
+발거한 상악 대구치 원심협측 치근 25개를 #25 팁, 테이퍼 .01–.12로 순차 성형하며 전자근관장측정기 (Electronic Apex Locator, EAL) 2종(Root ZX II, Romiapex A-15)의 값을 현미경으로 본 실제 근단공 위치와 비교한 in vitro 연구.
 
-테이퍼 증가 시 EAL 정확도 저하 경향, 장치 간 성능 편차 확인
+0.0 기준점에서 테이퍼는 두 기기의 정확도에 유의한 영향을 주지 않았고(P>0.05) 짧게 측정하는 경향만 보였다; ±1.0 mm 오차 범위에서는 두 기기 모두 매우 정밀했다.
 
-대테이퍼 파일 사용 시 EAL 신뢰도 감소 — 임상적으로 파일 선택 및 EAL 해석 주의 필요
+±0.5 mm 범위에서는 Romiapex A-15가 더 정확했다(P=0.0248); 실험실 연구이므로 임상 재측정 프로토콜을 검증한 것은 아니다.
 
 ## 1. Document Information
 - **Title**: Influence of root canal taper on the measurement of two different electronic apex locators
@@ -35,20 +35,19 @@ source_collection: external
 - **Category**: endodontics/eal
 
 ## 2. Key Contributions
-- 근관 테이퍼가 EAL 정확도에 미치는 영향 정량화
-- 2종 EAL 장치 비교 (다른 회사 제품)
-- 임상적으로 EAL 사용 시 테이퍼 선택이 변수가 될 수 있음 제시
+- 근관 테이퍼는 0.0 기준점에서 EAL 정확도에 유의한 영향 없음
+- ±0.5 mm 범위에서만 기기 간 차이(Romiapex A-15 우세)
 
 ## 3. Methodology and Architecture
-In vitro; 발치 치아; 다양한 테이퍼(0.02–0.08 또는 그 이상) 근관 성형 후 EAL 측정; 방사선 측정값과 비교
+In vitro; 발거 상악 대구치 원심협측 치근 25개; #25 팁, 테이퍼 .01–.12 순차 성형; Root ZX II와 Romiapex A-15; 기준은 16배 현미경으로 확인한 파일 위치; ANOVA와 Bonferroni
 
 ## 4. Key Results and Benchmarks
-- 테이퍼 증가: EAL 정확도 저하 경향
-- 장치 간 차이: 일부 테이퍼에서 유의차
-- 임상 적용: 대테이퍼 파일 사용 시 EAL 신뢰도 주의 요망
+- 테이퍼 간 차이 없음(P>0.05), 짧게 측정하는 경향
+- ±0.5 mm: Romiapex A-15가 더 정확(P=0.0248)
+- ±1.0 mm: 두 기기 모두 매우 정밀
 
 ## 5. Limitations and Future Work
-In vitro; 발치 치아(임상 환경 차이); 치근 형태 변수 통제 필요
+In vitro; 단일 치근 유형; 임상 조건과 차이
 
 ## 6. Related Work
 - [[endodontics/eal/nasiri-2021-apex-locator-generations-accuracy-sr-ma]] — EAL 세대별 정확도 SR
