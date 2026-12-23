@@ -101,7 +101,7 @@ tags: [navigation, category-index, survival]
 | [[popelut-2010-sponsorship-implant-failure-rate-sr|Relationship between Sponsorship and Failure Rate of Dental Implants: A Systematic Approach]] |
 | [[rallis-2025-statins-dental-implant-osseointegration|Statins and Dental Implant Osseointegration - Bridging Molecular Science and Next Generation Clinical Outcomes: A Review]] |
 | [[ramesh-2024-compression-necrosis-cause-concern-early|\"Compression Necrosis\" – A Cause of Concern for Early Implant Failure? Case Report and Review of Literature]] |
-| [[roccuzzo-2022-implants-periodontitis-history-20year-prospective|Implants in patients with/without periodontitis history: 20-year prospective study]] |
+| [[roccuzzo-2022-implants-periodontitis-history-20year-prospective|Clinical outcomes of dental implants in patients with and without history of periodontitis: A 20-year prospective study]] |
 | [[scoffier-2026-aetiology-of-early-implant-failure|Aetiology of early implant failure: a scoping review]] |
 | [[serroni-2024-history-of-periodontitis-as|History of periodontitis as a risk factor for implant failure and incidence of peri-implantitis: A systematic review, meta-analysis, and trial sequential analysis of prospective cohort studies]] |
 | [[shafiee-2025-bruxism-in-implant-supported-rehabilitations|Bruxism in implant-supported rehabilitations: a narrative review of clinical complications and management strategies]] |
