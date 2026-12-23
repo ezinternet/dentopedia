@@ -44,7 +44,7 @@ This systematic review and meta-analysis (Hamad√©, El-Disoki & Chrcanovic, Malm√
 
 ## Key Contributions
 
-- Largest direct SR+MA on hypertension and implant failure, expanding beyond a prior 3-study SR restricted to medication-type reporting.
+- Direct SR+MA on hypertension and implant failure, expanding beyond a prior 3-study SR restricted to medication-type reporting.
 - Clinically reassuring null result: controlled-or-not, hypertension by itself does not appear to increase implant failure odds.
 - Pooled across 21,066 implants (4874 hypertensive / 16,192 normotensive) from 24 "good"-quality studies.
 
