@@ -28,7 +28,7 @@ the elastodontic device achieved expansion comparable to the conventional remova
 
 후방 교차교합 아동 70명(평균 11±1세)을 대상으로 엘라스토돈틱 장치(Eptamed Equilibrator series 00)와 슈바르츠 판(Schwartz plate)의 구개 확장 효과를 비교한 무작위대조시험(RCT).
 
-엘라스토돈틱 장치는 전통적 가철식 확장 장치와 동등한 확장량을 보이면서 환자 편안함과 순응도가 더 높았다 (초록만 확보).
+엘라스토돈틱 장치는 전통적 가철식 확장 장치와 비슷한 확장량을 보이면서 환자 편안함과 순응도가 더 높았다 (초록만 확보).
 
 (incomplete)
 
