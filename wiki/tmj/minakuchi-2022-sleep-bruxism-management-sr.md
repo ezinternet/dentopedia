@@ -14,45 +14,39 @@ tags: [sleep-bruxism, occlusal-splint, biofeedback, botulinum-toxin, polysomnogr
 ---
 
 ## Three-line Summary
-Systematic review (Okayama University, Japanese Dental Science Review 2022) of management strategies for adult sleep bruxism using PSG-validated or EMG-confirmed bruxism diagnoses; narrative synthesis with evidence grading.
 
-Occlusal splints reduce muscle activity and protect teeth but do not reduce bruxism episode frequency; biofeedback shows the strongest evidence for reducing episodes; BTX injection reduces masseter volume/pain but yields equivocal results on bruxism frequency; clonazepam and clonidine have limited evidence and notable side effects.
+Systematic review (Japanese Dental Science Review 2022; MEDLINE, Cochrane Library and Web of Science to 1 October 2021) of four managements of adult sleep bruxism assessed by polysomnography and/or electromyography: oral appliance therapy (11 articles), cognitive-behavioral therapy (3), biofeedback therapy (14) and pharmacological therapy (22).
 
-No currently available treatment permanently eliminates sleep bruxism; the clinical priority of splints should be understood as tooth protection, not bruxism treatment.
+Stabilization splints tended to reduce the number of sleep bruxism events but were not significantly different from other splint types; CBT was not well supported; biofeedback, rabeprazole, clonazepam, clonidine and botulinum toxin type A significantly reduced specific sleep bruxism parameters, with several side effects reported.
+
+Certainty was moderate for biofeedback, low to very low for oral appliances and very low for CBT; the authors conclude that larger, rigorous, long-term randomized trials are needed to establish efficacy and safety.
 
 ## 세줄요약
-오카야마대 PSG/EMG 확진 성인 수면이갈이 관리 전략 체계적 문헌고찰(일본치과과학리뷰, 2022): 근거 등급화 서술 종합.
 
-교합안정장치는 근육활동 감소·치아 보호 효과는 있으나 이갈이 빈도는 줄이지 못함; 바이오피드백이 이갈이 빈도 감소에 가장 높은 근거 수준; 보툴리눔독소는 교근 부피·통증 감소에는 효과적이나 빈도에 대한 결과 모호; 클로나제팜·클로니딘은 근거 제한적·부작용 있음.
+성인 수면이갈이 (Sleep Bruxism, SB) 관리법 체계적 문헌고찰 (Systematic Review, SR; Jpn Dent Sci Rev 2022; MEDLINE·Cochrane·Web of Science, 2021-10-01까지): 수면다원검사 (Polysomnography, PSG)·근전도 (Electromyography, EMG)로 평가한 구강장치 11편, 인지행동치료 (Cognitive-Behavioral Therapy, CBT) 3편, 바이오피드백 (Biofeedback Therapy, BFT) 14편, 약물 22편.
 
-현재 이갈이를 완전히 없애는 치료는 없음; 스플린트의 임상적 역할은 이갈이 치료가 아닌 치아 보호임을 명확히 해야 함.
+안정화 스플린트 (Stabilization Splint)는 SB 횟수를 줄이는 경향이 있으나 다른 스플린트와 유의차 없음; CBT는 근거 부족; BFT·라베프라졸·클로나제팜·클로니딘·보툴리눔독소 A형은 특정 SB 지표를 유의하게 줄였고 부작용도 보고됨.
+
+근거 확실성은 BFT 중등도, 구강장치 낮음~매우 낮음, CBT 매우 낮음; 저자들은 효능·안전성 확정에 대규모 장기 무작위시험이 필요하다고 결론.
 
 ## Summary
-This systematic review from Okayama University in the Japanese Dental Science Review (2022) comprehensively evaluates management strategies for 수면이갈이 (Sleep Bruxism) in adults. A critical finding is that 교합안정장치 (Occlusal Splint) — the most commonly prescribed intervention — does not reduce bruxism episode frequency; it protects teeth but does not treat the underlying bruxism. Biofeedback devices showed the most consistent evidence for reducing bruxism episodes. 보툴리눔독소 (Botulinum Toxin, BTX) injection reduced muscle activity and pain but showed equivocal results for bruxism episode frequency. Pharmacological options (clonazepam, clonidine) had limited evidence and notable side effects. No currently available treatment permanently eliminates sleep bruxism.
+The review asks, for each of four managements, whether it reduces sleep bruxism measured by PSG and/or EMG. No option is established as definitive: splints show a tendency toward fewer events, biofeedback and several drugs reduce specific parameters, and CBT lacks support.
 
 ## Key Contributions
-- Clarifies the fundamental limitation of splints for bruxism: tooth protection, not bruxism treatment
-- Identifies biofeedback as having the strongest evidence for reducing bruxism episode frequency
-- Provides evidence hierarchy: biofeedback > BTX > pharmacotherapy for bruxism reduction
-- Synthesizes PSG-validated vs. EMG-only studies — important methodological distinction
-- Highlights that no current treatment cures sleep bruxism
+- Reviews oral appliances, CBT, biofeedback and drugs under one instrumental-outcome framework.
+- Provides GRADE profiles per management; biofeedback has the highest certainty (moderate).
+- Shows that evidence for splints is comparative (against other splints) and of low certainty.
 
 ## Methodology
-- Databases: PubMed, Embase, Cochrane
-- Inclusion: RCTs and clinical trials on sleep bruxism management in adults; preferred PSG or EMG-validated diagnosis
-- Primary: bruxism episode frequency (PSG-based), EMG amplitude
-- Secondary: pain, tooth wear, sleep quality, patient-reported outcomes
-- Narrative synthesis with evidence grading
-- ICSD-3 and AASM bruxism definitions applied
+- Databases: MEDLINE, Cochrane Library, Web of Science, to 1 October 2021, plus reference-list and hand searches
+- Outcomes: SB events or parameters measured by PSG and/or EMG
+- Two reviewers per therapy; risk of bias and GRADE assessment; qualitative synthesis
 
 ## Results
-- **Occlusal splints** (교합안정장치): Reduces muscle activity and protects teeth; does NOT reduce bruxism episode frequency
-- **Biofeedback devices**: Best evidence for reducing bruxism episodes; compliance challenge
-- **BTX injection** (보툴리눔독소): Reduces masseter volume/pain; equivocal for bruxism frequency
-- **Clonazepam**: Short-term bruxism reduction; limited by dependency, drowsiness
-- **Clonidine**: Some evidence; limited by hypotensive side effects
-- **CBT/relaxation**: Low evidence; favorable safety
-- No treatment permanently eliminates sleep bruxism
+- **Stabilization splint**: tended to reduce the number of SB events; no significant difference from other splint types. GRADE low to very low.
+- **Biofeedback therapy (BFT)**: significant reductions in specific SB parameters. GRADE moderate.
+- **Pharmacological therapy**: rabeprazole, clonazepam, clonidine and botulinum toxin type A injection showed significant reductions in specific SB parameters; several side effects were reported.
+- **CBT**: potential benefits not well supported. GRADE very low.
 
 ## Related Papers
 - [[botulinum-toxin/serrera-figallo-2020-botulinum-toxin-orofacial-review]] — BTX dosing for masseter/temporalis in bruxism
