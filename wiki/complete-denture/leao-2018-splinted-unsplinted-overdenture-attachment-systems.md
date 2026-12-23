@@ -17,30 +17,30 @@ tags: [implant-overdenture, splinted, unsplinted, bar-attachment, ball-attachmen
 
 PRISMA SR+MA of 9 studies (984 implants, 380 patients, mean age 62.8 y; JOOR 2018) compared splinted (bar, rigid bar) vs unsplinted (ball/stud, LOCATOR) overdenture attachment systems on MBL, prosthetic complications, and implant survival.
 
-No statistically significant difference was found across all three outcomes: MBL MD=−0.11 mm (95% CI −0.37 to 0.14, P=.39), prosthetic complication RR=1.26 (P=.31), and implant survival RR=0.37% (P=.14).
+No statistically significant difference was found across all three outcomes: MBL MD=−0.11 mm (95% CI −0.37 to 0.14, P=.39), prosthetic complication RR=1.26 (P=.31), and implant survival RR=0.37 (printed as 0.37%) (P=.14).
 
-The clinically negligible MBL difference (0.11 mm is within measurement error) means the splinting decision can be driven by cost, patient hygiene ability, inter-implant angulation, and preference rather than biological superiority.
+With no significant difference in these outcomes, the review does not favor either design; weighing hygiene, implant angulation, cost and preference is our suggestion, not a finding.
 
 ## 세줄요약
 
 PRISMA SR+MA(9편, 984개 임플란트, 380명, 평균 62.8세; JOOR 2018)로 스플린트(바·리지드바) vs 비스플린트(볼/스터드·LOCATOR) 오버덴처 어태치먼트를 변연골소실, 보철 합병증, 임플란트 생존율 측면에서 비교하였다.
 
-모든 세 결과에서 통계적으로 유의한 차이가 없었다: MBL MD=−0.11 mm(P=.39), 보철 합병증 RR=1.26(P=.31), 임플란트 생존율 RR=0.37%(P=.14).
+모든 세 결과에서 통계적으로 유의한 차이가 없었다: MBL MD=−0.11 mm(P=.39), 보철 합병증 RR=1.26(P=.31), 임플란트 생존율 RR=0.37 (printed as 0.37%)(P=.14).
 
-임상적으로 무시할 수 있는 MBL 차이(0.11 mm은 측정 오차 범위)를 고려할 때, 스플린팅 여부는 비용·위생관리 능력·임플란트 각도·환자 선호도에 따라 결정할 수 있다.
+세 결과 모두 유의차가 없어 어느 한쪽을 권하지 않는다; 위생관리·임플란트 각도·비용·선호도를 함께 고려하라는 것은 위키의 제안이며 이 고찰의 결과는 아니다.
 
 ## Summary
 
 This 2018 PRISMA-compliant SR+MA from the Journal of Oral Rehabilitation addressed a focused PICO question: do splinted overdenture attachment systems produce better clinical results than unsplinted systems? Nine eligible studies (RCTs and prospective studies, ≥10 participants, ≥6-month follow-up, comparing both systems within the same study) were identified from PubMed/MEDLINE, Scopus, and Cochrane (search through October 2017). The pooled sample comprised 984 implants placed in 380 patients (mean age 62.8 years).
 
-Meta-analysis demonstrated no statistically significant differences between splinted and unsplinted systems on any of the three primary outcomes. Marginal bone loss showed a mean difference of −0.11 mm (95% CI: −0.37 to 0.14, P=.39). Prosthetic complication relative risk was 1.26 (95% CI: 0.80–1.99, P=.31). Implant survival relative risk was 0.37% (95% CI: 0.10–1.36, P=.14). Both attachment categories performed equivalently across bone preservation, prosthetic maintenance, and implant retention.
+Meta-analysis demonstrated no statistically significant differences between splinted and unsplinted systems on any of the three primary outcomes. Marginal bone loss showed a mean difference of −0.11 mm (95% CI: −0.37 to 0.14, P=.39). Prosthetic complication relative risk was 1.26 (95% CI: 0.80–1.99, P=.31). Implant survival relative risk was 0.37 (printed as 0.37%) (95% CI: 0.10–1.36, P=.14). No significant difference was found in bone preservation, prosthetic maintenance, and implant retention.
 
 ## Key Contributions
 
-1. **Splinting equivalence confirmed by meta-analysis**: No significant difference across MBL, complications, and survival — the clinical decision to splint or not may be driven by cost, patient preference, and hygiene access rather than clinical outcomes.
+1. **No significant difference by meta-analysis** in MBL, complications, or survival. This is not a formal equivalence test.
 2. **PICO-focused design**: Unlike broader attachment-type reviews, this SR specifically isolated the splinting variable — methodologically cleaner for the splinted/unsplinted question.
-3. **Quantified MBL difference is clinically negligible**: MD −0.11 mm between splinted and unsplinted is well within measurement error and far below the 1.5 mm first-year / 0.2 mm annual threshold for biological failure.
-4. **Updates Stoumpis & Kohal (2011)**: Earlier qualitative SR on splinting upgraded to a quantitative SR+MA, strengthening the equivalence conclusion.
+3. **MBL difference**: MD −0.11 mm (95% CI −0.37 to 0.14), not significant.
+4. **Updates Stoumpis & Kohal (2011)**: Earlier qualitative SR on splinting upgraded to a quantitative SR+MA, with the same direction of conclusion.
 
 ## Methodology
 
@@ -67,13 +67,13 @@ Meta-analysis demonstrated no statistically significant differences between spli
 |---------|----------|-------|--------|---------|--------------|
 | Marginal bone loss | MD | −0.11 mm | −0.37 to 0.14 | .39 | No |
 | Prosthetic complications | RR | 1.26 | 0.80–1.99 | .31 | No |
-| Implant survival | RR | 0.37% | 0.10–1.36 | .14 | No |
+| Implant survival | RR | 0.37 (printed as 0.37%) | 0.10–1.36 | .14 | No |
 
 ### Clinical Summary
 
-- Splinted and unsplinted systems achieve **equivalent** bone preservation, prosthetic durability, and implant survival.
+- Splinted and unsplinted systems showed **no significant difference** in marginal bone loss, prosthetic complications, or implant survival.
 - Neither system shows a biologically or clinically meaningful advantage over the other at the SR+MA level.
-- Choice between bar (splinted) and independent attachments (unsplinted) can therefore be individualized based on: hygiene ability, cost, maintenance access, inter-implant angulation, and patient/clinician preference.
+- Choice between bar (splinted) and independent attachments (unsplinted) can be individualized (our suggestion) by: hygiene ability, cost, maintenance access, inter-implant angulation, and patient/clinician preference.
 
 ## Related Papers
 
