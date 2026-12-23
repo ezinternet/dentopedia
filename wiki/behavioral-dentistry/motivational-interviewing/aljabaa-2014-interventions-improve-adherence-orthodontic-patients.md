@@ -42,7 +42,7 @@ Adolescent orthodontic patients (12–18 y) frequently fail to maintain oral hyg
 
 ## Key Contributions
 
-- First SR focused on **adherence-improving interventions specifically in adolescent (12–18 y) orthodontic patients**.
+- SR focused on **adherence-improving interventions specifically in adolescent (12–18 y) orthodontic patients**.
 - Adherence defined across four domains: information recall, appointment attendance, self-reported oral-hygiene behavior, and clinical oral-hygiene indexes.
 - Exposed the thinness of the evidence base — only 4 RCTs — and catalogued the direction of effect for each intervention type.
 
