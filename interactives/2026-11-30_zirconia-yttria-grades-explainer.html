@@ -223,7 +223,7 @@ tags: [zirconia, 3y-tzp, 4y-psz, 5y-psz, multilayer, translucency, flexural-stre
     </div>
     <div class="bars" id="f6bars"></div>
     <div class="callout" id="f6note"></div>
-    <div class="callout warn"><b>근거 공백 — ISO 6872 등급.</b> 카드뉴스는 "≥300 MPa 단관 · ≥500 MPa 대구치 포함 3유닛 · ≥800 MPa 4유닛 이상"(ISO 6872:2015)을 제시했지만, 규격 원문은 위키에 없다. 보유 근거의 적응증: 자유지지 다수 유닛 브릿지 → 3Y/4Y (<b>Yan 2018</b>, <b>Ban 2023</b>), 전치부 4–5Y는 단관 한정 (<b>Kui 2023</b>), 5Y 단독 RBFPD는 하중 안전역 부족 (<b>Waldecker 2026</b>).</div>
+    <div class="callout warn"><b>근거 공백 — ISO 6872 등급.</b> 카드뉴스는 "≥300 MPa 단관 · ≥500 MPa 대구치 포함 3유닛 · ≥800 MPa 4유닛 이상"(ISO 6872:2015)을 제시했지만, 규격 원문은 위키에 없다. 보유 근거의 적응증: 자유지지 다수 유닛 브릿지 → 3Y/4Y (<b>Yan 2018</b>), 4–5Y는 전치부 단관·짧은 스팬에 최소 두께 1.2 mm (<b>Kui 2023</b>), 5Y 단독 RBFPD는 하중 안전역 부족 (<b>Waldecker 2026</b>).</div>
     <div class="src">출처: <b>Yan 2018</b> (Luxisse 3Y/4Y/5Y vs IPS e.max CAD, n=10, 단조하중·평판). 3Y·4Y 자유지지 강도는 본문의 "LDS의 약 2배·1.5배"를 환산한 근사값. 피로하중에선 LDS가 더 빨리 열화할 수 있음(SCG 지수 20 vs 25).</div>
   </section>
 
@@ -312,7 +312,6 @@ const CUBIC_SRC = {
 };
 const STRENGTH_SRC = [
   { id:'cesar', label:'Cesar 2024 (리뷰)', on:true, d:{ '3Y':[900,1200], '4Y':[700,900], '5Y':[600,700] } },
-  { id:'kui',   label:'Kui 2023 (리뷰)', on:true, d:{ '3Y':[1000,1200], '5Y':[400,600] } },
   { id:'herg',  label:'Hergeröder 2022 (실측, Katana HT/UTML)', on:true, d:{ '3Y':[1133], '5Y':[562] } },
   { id:'yan',   label:'Yan 2018 (실측)', on:true, d:{ '5Y':[593], 'LDS':[488] } },
   { id:'card',  label:'SNS 카드 주장', on:false, d:{ '3Y':[900,1500], '4Y':[600,1000], '5Y':[400,900] } },
