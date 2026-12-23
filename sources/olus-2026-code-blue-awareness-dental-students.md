@@ -47,7 +47,7 @@ Only 7.38% of students correctly rejected all non-indicated Code Blue scenarios,
 
 ## 2. Key Contributions
 
-- First study assessing Code Blue awareness specifically among dental students
+- Assesses Code Blue awareness specifically among dental students
 - Demonstrates that clinical exposure (5th year) improves Code Blue knowledge but gaps persist
 - Identifies vasovagal syncope misclassification as Code Blue — 70.5% error rate (a common, manageable dental emergency being over-triaged as cardiac arrest)
 - Only 7.38% correctly rejected ALL non-indicated Code Blue scenarios
@@ -66,14 +66,14 @@ Only 7.38% of students correctly rejected all non-indicated Code Blue scenarios,
 - **Overall Code Blue recognition**: 70.43%
 - **Most recognized code**: Code White (82.26%)
 - **5th-year vs. 3rd-year Code Blue awareness**: 77.3% vs. 62.9% (p < 0.05)
-- **Vasovagal syncope misclassified as Code Blue**: 70.49%
+- **Vasovagal syncope misclassified as Code Blue**: 70.49% (86/122 who answered)
 - **All non-indicated scenarios correctly rejected**: Only 7.38%
 - **BLS knowledge difference between years**: NS (p = 0.8153)
 
 ## 5. Limitations and Future Work
 
 - Single-center pilot; small sample — generalizability limited
-- No validated instrument (10-item questionnaire, pilot design)
+- Instrument validated for content only (five-expert panel); pilot design
 - Cross-sectional — cannot determine if clinical training caused improved Code Blue awareness
 - No objective skill assessment — self-reported or quiz-based only
 - Multi-center studies recommended by authors
