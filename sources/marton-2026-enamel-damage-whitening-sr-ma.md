@@ -21,11 +21,11 @@ SR+MA of 81 in vitro studies (9 in synthesis) found peroxide bleaching causes sm
 
 95% CI 0.84–0.94), unlikely to be clinically meaningful;
 
-exposure time but not concentration was a significant moderator.
+exposure time was a weak signal that lost significance after excluding one influential study, and concentration was not a significant moderator.
 
 ## 세줄요약
 
-81편 인비트로 연구의 SR+MA에서 과산화물 미백은 법랑질 미세경도를 통계적으로 유의하게 소폭 감소시켰으나(ROM = 0.89), 임상적 의미는 불명확하며 노출 시간이 주요 조절 변수였다.
+81편 인비트로 연구의 SR+MA에서 과산화물 미백은 법랑질 미세경도를 통계적으로 유의하게 소폭 감소시켰으나(ROM = 0.89), 임상적 의미는 불명확하며 노출 시간의 영향은 연구 1편에 좌우되는 약한 신호였다.
 
 (incomplete)
 
@@ -46,7 +46,7 @@ exposure time but not concentration was a significant moderator.
 - First SR+MA to use ISO 28,399-aligned eligibility criteria for enamel microhardness studies
 - Applied multilevel random-effects meta-analysis with log-transformed ratio of means (ROM)
 - Found a pooled microhardness reduction (ROM = 0.89, 95% CI 0.84–0.94) whose point estimate is just past the 10% threshold while the CI straddles it; the authors conclude there is no clear evidence of a clinically meaningful effect
-- Showed exposure time — not peroxide concentration — is the key moderator of enamel damage
+- Found exposure time to be a significant moderator (p = 0.044), but only as a fragile signal: significance was lost after excluding one influential study
 - Concluded that current evidence does not support strict regulatory peroxide concentration limits (e.g., EU 6% cap) on the basis of enamel hardness alone
 
 ## 3. Methodology and Architecture
