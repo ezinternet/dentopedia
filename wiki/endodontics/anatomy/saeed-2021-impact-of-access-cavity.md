@@ -21,7 +21,7 @@ relations:
 ---
 
 > [!note] Partially superseded by [[endodontics/anatomy/motiwala-2022-effect-of-different-access]]
-> The **quantitative fracture-resistance question** in this SR — does conservative access (ConsAC/CEC) preserve fracture resistance better than traditional access (TradAC/TEC) in molars? — is better answered by the 2022 **network meta-analysis** (Motiwala et al.), which pools 14 studies with SUCRA ranking and CINeMA/GRADE confidence (CEC ranked 2nd, SUCRA 51.4%; TEC 4th, 15.3%). Prefer that page for the pooled effect estimate and ranking.
+> The **quantitative fracture-resistance question** in this SR — does conservative access (ConsAC/CEC) preserve fracture resistance better than traditional access (TradAC/TEC) in molars? — is better answered by the 2022 **network meta-analysis** (Motiwala et al.), which pools 14 studies with SUCRA ranking and CINeMA/GRADE confidence (CEC ranked 2nd, SUCRA 51.4%; TEC last). Prefer that page for the pooled effect estimate and ranking.
 > This page is **not fully superseded**: its narrative synthesis of study-level heterogeneity, methodological confounders (obturation/restoration status, load protocols), and the **mandibular-vs-maxillary** tooth-position distinction are not captured by the NMA and remain useful.
 
 ## Three-line Summary
@@ -75,6 +75,6 @@ This systematic review (no meta-analysis) synthesized 10 in vitro comparative st
 
 ## Related Papers
 
-- [[endodontics/anatomy/motiwala-2022-effect-of-different-access]] — 2022 network meta-analysis on the same question; higher evidence tier (SUCRA + CINeMA/GRADE), **partially supersedes** this SR's quantitative ranking (CEC 2nd/51.4%, TEC 4th/15.3%).
+- [[endodontics/anatomy/motiwala-2022-effect-of-different-access]] — 2022 network meta-analysis on the same question; higher evidence tier (SUCRA + CINeMA/GRADE), **partially supersedes** this SR's quantitative ranking (CEC 2nd/51.4%, TEC last).
 - [[endodontics/anatomy/rover-2020-influence-minimally-invasive-endodontic-access]] — in vitro study in mandibular incisors; ConsAC preserved fracture resistance but increased root-filling voids. This SR extends the fracture-resistance question to molars.
 - [[endodontics/anatomy/kapetanaki-2021-access-cavity-designs-endodontic-review]] — narrative review of access-cavity taxonomy (TradAC, ConsAC, UltraAC, truss); this SR refines that taxonomy with graded evidence on the fracture-resistance outcome.
