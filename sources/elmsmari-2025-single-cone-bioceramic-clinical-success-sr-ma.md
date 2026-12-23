@@ -42,7 +42,7 @@ The evidence base is thin (only 3 eligible RCTs, short follow-up, one with high 
 
 ## 2. Key Contributions
 
-- First SR+MA restricted to **RCTs** comparing single-cone bioceramic obturation vs conventional obturation on **clinical + radiographic healing** endpoints (not lab surrogates).
+- SR+MA restricted to **RCTs** comparing single-cone bioceramic obturation vs conventional obturation on **clinical + radiographic healing** endpoints (not lab surrogates).
 - Pooled periapical success consistently favors bioceramic at every time point but **never reaches significance**; gap narrows to near-equivalence by 18 mo.
 - Quantifies a genuine evidence gap: only **3 eligible RCTs** exist (one at high risk of bias), with short follow-up and no patient-reported outcomes.
 
