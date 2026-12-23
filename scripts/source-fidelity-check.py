@@ -95,6 +95,7 @@ def squash(s: str) -> str:
 def norm(s: str) -> str:
     s = unicodedata.normalize("NFKC", s)
     s = re.sub(r"[‐‑‒–—−]", "-", s)
+    s = re.sub(r"(?<![\d.,])0,(?=\d{1,4}(?![\d,]))", "0.", s)  # decimal comma: 0,587
     return re.sub(r"(?<=\d)[·∙•](?=\d)", ".", s)
 
 
