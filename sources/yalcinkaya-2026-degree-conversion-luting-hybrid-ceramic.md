@@ -40,7 +40,7 @@ in-vitro FTIR 연구(그룹당 n=7, 총 63개 시편) — hybrid ceramic(Cerasma
 - Funding/conflicts: not stated in the extracted full text
 
 ## 2. Key Contributions
-- First direct three-way comparison of dual-cure resin cement, flowable composite, and bulk-fill composite polymerization efficiency beneath the same hybrid ceramic CAD/CAM material across three clinically relevant restoration thicknesses.
+- Direct three-way comparison of dual-cure resin cement, flowable composite, and bulk-fill composite polymerization efficiency beneath the same hybrid ceramic CAD/CAM material across three clinically relevant restoration thicknesses.
 - Quantifies optical property changes (translucency parameters RTP_ab/RTP_00, opalescence, contrast ratio) of Cerasmart hybrid ceramic across 1.5–2.5 mm and links them mechanistically to the degree-of-conversion decline of the luting materials underneath.
 - Demonstrates a statistically significant material × thickness interaction effect (p<0.001) — the ranking of "best" luting material for DC flips depending on restoration thickness, rather than one material being universally superior.
 - Identifies a clinically meaningful esthetic threshold: the 1.5→2.0 mm thickness step exceeds translucency perceptibility/acceptability thresholds, while 2.0→2.5 mm stays within acceptable limits (non-linear/curvilinear translucency-thickness relationship).
