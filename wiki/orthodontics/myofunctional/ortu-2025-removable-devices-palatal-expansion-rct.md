@@ -25,15 +25,15 @@ Randomised open-label clinical trial (n=70 children, mean age 11±1 y; 30 boys, 
 
 The elastodontic device achieved palatal expansion comparable to the Schwartz plate, while delivering greater patient comfort and compliance; exact mm expansion values are not retrievable from the abstract.
 
-The Eptamed Equilibrator is a viable comfort-favourable alternative to the screw-activated Schwartz plate for mild posterior crossbite in children, but fixed/screw expanders (Haas/RME) should be preferred when larger skeletal expansion is required.
+The Eptamed Equilibrator is a viable comfort-favourable alternative to the screw-activated Schwartz plate for mild posterior crossbite in children, but the trial did not test cases needing larger skeletal expansion (fixed expanders such as Haas/RME are our suggestion there, not a finding).
 
 ## 세줄요약
 
 무작위 공개 임상시험(n=70, 평균 11±1세, 남 30·여 40명) — Eptamed Equilibrator 탄성교정장치(00 시리즈) vs 슈바르츠 판(Schwartz plate) 구개 확장 비교; 6·12개월 제1소구치간 폭경 측정.
 
-탄성교정장치는 슈바르츠 판과 동등한 구개 확장을 달성하면서 환자 편안함·순응도가 더 높았음; 초록만 확보되어 수치(mm) 및 통계적 유의값 불가.
+탄성교정장치는 슈바르츠 판과 비슷한 구개 확장을 달성하면서 환자 편안함·순응도가 더 높았음; 초록만 확보되어 수치(mm) 및 통계적 유의값 불가.
 
-Eptamed Equilibrator는 성장기 아동 후방 반대교합의 경도 확장에 슈바르츠 판 대안으로 적합하나, 더 큰 골격적 확장 필요 시 고정식 확장장치(Haas/급속구개확장, RME) 선택.
+Eptamed Equilibrator는 성장기 아동 후방 반대교합의 경도 확장에 슈바르츠 판 대안으로 적합하나, 더 큰 골격적 확장이 필요한 증례는 이 시험에서 다루지 않았음(고정식 확장장치(Haas/급속구개확장, RME) 고려는 위키의 추론).
 
 ## Summary
 
@@ -41,7 +41,7 @@ According to PubMed ([DOI 10.23804/ejpd.2025.2230](https://doi.org/10.23804/ejpd
 
 This page is **abstract-only** — the full text was not retrieved (no open-access copy), so numeric expansion magnitudes (mm gained), between-group p-values, and per-timepoint data are not available; only the directional conclusion is citable.
 
-**Clinically:** in growing children with posterior crossbite, a prefabricated elastodontic appliance can be considered a comfort/compliance-friendly alternative to a screw-activated Schwartz plate when the goal is mild transverse/palatal expansion — expecting comparable expansion rather than superior expansion. Reserve fixed/screw expanders (Haas/RME) when larger or skeletally driven transverse correction is required, since this trial only establishes parity with another removable device, not with fixed expansion.
+**Clinically:** in growing children with posterior crossbite, a prefabricated elastodontic appliance can be considered a comfort/compliance-friendly alternative to a screw-activated Schwartz plate when the goal is mild transverse/palatal expansion — expecting comparable expansion rather than superior expansion. As our inference, consider fixed/screw expanders (Haas/RME) when larger or skeletally driven transverse correction is required, since this trial only establishes parity with another removable device, not with fixed expansion.
 
 ## Key Contributions
 
