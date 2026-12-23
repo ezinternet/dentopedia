@@ -22,7 +22,7 @@ superseded_scope: partial
 
 Systematic review and meta-analysis (Healthcare 2022; 11 studies, PubMed/Cochrane/Web of Science 2009–2021) comparing IAN injury rates by inferior alveolar canal (IAC) position — lingual versus buccal — relative to lower third molar roots.
 
-Lingual IAC position is significantly associated with higher IAN injury risk than buccal position; meta-analysis confirms this anatomical risk factor as the strongest CBCT-identifiable predictor of nerve damage; buccal position carries comparatively lower but non-zero risk.
+Lingual IAC position is significantly associated with higher IAN injury risk than buccal position; pooled OR 4.96 (95% CI 2.11–11.62, p=0.0002) with high heterogeneity (I²=65%); buccal position carries comparatively lower but non-zero risk.
 
 This provides quantitative justification for CBCT-guided pre-surgical nerve position assessment in cases with OPG signs of root-canal proximity; it is partially superseded by a larger 18-study SR+MA (Thereza-Bussolaro 2026) which refines the OR estimate.
 
@@ -30,7 +30,7 @@ This provides quantitative justification for CBCT-guided pre-surgical nerve posi
 
 SR+MA(Healthcare 2022; 11편; PubMed·Cochrane·Web of Science 2009–2021): 하악 제3대구치 치근에 대한 하치조신경관(IAC) 위치(설측 vs 협측)별 하치조신경(IAN) 손상률 비교.
 
-설측 IAC 위치가 협측 대비 IAN 손상 위험 유의하게 높음; 메타분석이 이를 CBCT로 식별 가능한 가장 강력한 해부학적 위험 인자로 확인; 협측 위치도 위험이 없지는 않음.
+설측 IAC 위치가 협측 대비 IAN 손상 위험 유의하게 높음; 통합 교차비 (Odds Ratio, OR) 4.96(95% CI 2.11–11.62, p=0.0002), 이질성 높음(I²=65%); 협측 위치도 위험이 없지는 않음.
 
 OPG에서 치근-신경관 근접 소견 시 CBCT 기반 신경 위치 평가의 정량적 근거 제공; 18편 대규모 SR+MA(Thereza-Bussolaro 2026)로 OR 추정치 부분 갱신됨.
 
@@ -43,7 +43,7 @@ Lingual IAC position (canal on tongue side of roots) is significantly associated
 - Lingual IAC: highest IAN injury risk — the nerve has less bone buffer between root apex and nerve when canal is lingual
 - Buccal IAC position: comparatively lower risk, though not risk-free
 - Supports CBCT use when OPG suggests IAC-root proximity — lingual position determination requires cross-sectional imaging
-- Meta-analysis provides the strongest current evidence for this specific anatomical risk factor
+- Quantifies one anatomical risk factor; it does not compare it with other CBCT features
 
 ## Methodology
 - **Databases**: PubMed, Cochrane CENTRAL, Web of Science, Journals@Ovid
@@ -58,7 +58,7 @@ Lingual IAC position (canal on tongue side of roots) is significantly associated
 |---|---|
 | Lingual (tongue-side) | Significantly higher — highest risk |
 | Buccal (cheek-side) | Lower |
-| Meta-analysis result | Lingual position: significantly increased IAN injury (statistically significant) |
+| Meta-analysis result | Lingual vs buccal: OR 4.96 (95% CI 2.11–11.62; p=0.0002; I²=65%) |
 
 ## Related Papers
 - [[oral-surgery/nerve-injury/sarikov-2014-ian-injury-third-molar-review]] — IAN paresthesia 0.35–8.4%; additional risk factors (age, impaction type, surgeon experience)
