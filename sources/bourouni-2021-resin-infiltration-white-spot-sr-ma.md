@@ -2,7 +2,7 @@
 title: "Efficacy of resin infiltration to mask post-orthodontic or non-post-orthodontic white spot lesions or fluorosis — a systematic review and meta-analysis"
 authors: Bourouni S, Dritsas K, Kloukos D, Wierichs RJ
 year: 2021
-doi: 10.1007/s00784-021-03931-z
+doi: 10.1007/s00784-021-03931-7
 category: [caries]
 pdf_path: /Users/oracleneo/llm-wiki/papers/bourouni-2021-resin-infiltration-white-spot-sr-ma.pdf
 pdf_filename: bourouni-2021-resin-infiltration-white-spot-sr-ma.pdf
@@ -30,13 +30,13 @@ Evidence quality is limited by small heterogeneous RCTs and lack of long-term du
 - **Authors**: Bourouni S, Dritsas K, Kloukos D, Wierichs RJ
 - **Year**: 2021
 - **Journal**: Clinical Oral Investigations
-- **DOI**: 10.1007/s00784-021-03931-z
+- **DOI**: 10.1007/s00784-021-03931-7
 - **Study Type**: sr+ma
 - **Category**: caries
 
 ## 2. Key Contributions
 - Resin infiltration vs. untreated: SMD 1.24 [0.59, 1.88] optical improvement (moderate evidence)
-- Resin infiltration vs. fluoride varnish: MD 4.76 [0.74, 8.x] 유의 우위
+- Resin infiltration vs. fluoride varnish: MD 4.76 [0.74, 8.78], DIAGNOdent readings 유의 우위
 - 표백 병용 여부: 외관 개선 유의차 없음
 
 ## 3. Methodology and Architecture
