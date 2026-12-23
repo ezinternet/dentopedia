@@ -31,7 +31,7 @@ tags: [gbr, barrier-membrane, collagen, edc-crosslink, ptfe, titanium-mesh, prog
 > - 합성 흡수성 막의 임상 진입: 3D 예성형 PLGA막 (Son 2026, 전향 20명) 이 티타늄 메쉬급 수평 골증대 (~3 mm, 획득률 87.2%) 를 막 노출 0건·2차 제거 불필요로 달성 — Ti-mesh의 15–50% 노출 부담을 회피. 그러나 흡수성 cage scaffold 전반은 근거가 희박 (Seiler 2026 SR: 7편·45부위, RCT 1편, 모든 연구가 분해속도 미보고, 비뚤림 위험 높음) 하여 Ti-mesh의 검증된 예측가능성을 아직 못 따라잡는다.
 > - 어류유래 (잉어피부) EDC/NHS 콜라겐막 (Bujda 2026, 쥐 대퇴골) 은 단독 사용 시 우세 경향 + 비자극성 (생체적합성 우수) 이나 비critical-size 모델 한계로 통계 비유의 — 콜라겐 원료 다변화 (zoonotic/종교·윤리/비용 회피) 방향을 제시하나 graft 병용 시 Bio-Oss+Bio-Gide에 열등.
 > - 임상 takeaway: 1차 결정은 가교화 종류가 아니라 결손 유형이며, 어떤 흡수성 막도 공간 유지가 필요한 결손에는 내부 이식재 (DBBM 선호) 가 필수다. 막 노출을 막는 무장력 봉합이 막 재료 선택보다 결과에 더 큰 영향을 준다.
-> - Mizraji 2023 (Periodontology 2000, 2023) 이 Sasaki 2021의 흡수성/비흡수성 분류를 독립적으로 재확인하며, 정량적 노출위험 위계를 추가: 티타늄 메쉬 (7–66%) > 가교화 콜라겐 (native 대비 ~30% 높음) > native 콜라겐 > d-PTFE (~15%, open-healing 허용). 두 개의 독립적 Tier-1 리뷰가 같은 분류에 수렴 — 분류 신뢰도 강화.
+> - Mizraji 2023 (Periodontology 2000, 2023) 이 Sasaki 2021의 흡수성/비흡수성 분류를 다루는 막 총론이나, 보유한 초록에는 노출률·흡수기간·막 순위가 없다. 이전에 이 자리에 있던 노출률 수치는 원문에서 확인되지 않아 삭제했다(2026-12-23).
 
 ## Three-line Summary
 
@@ -155,7 +155,7 @@ Papers that cite this overview but were not yet covered above.
 ## Related Papers
 
 - [[bone-regeneration/sasaki-2021-barrier-membranes-tissue-regeneration-review]] — Component-based membrane taxonomy; defines GTR 4–6w vs GBR 16–24w barrier function requirement; crosslinking agent comparison table; identifies absence of evidence-based selection guidelines beyond biodegradability
-- [[bone-regeneration/mizraji-2023-barrier-membranes-gbr-overview]] — Periodontology 2000 (2023) comprehensive membrane review; independently reconfirms Sasaki 2021's resorbable/non-resorbable taxonomy; adds quantified exposure-risk hierarchy (Ti mesh 7–66% > XL collagen ~30% higher than native > native > d-PTFE ~15%)
+- [[bone-regeneration/mizraji-2023-barrier-membranes-gbr-overview]] — Periodontology 2000 (2023) comprehensive membrane review; abstract only; states that membrane material dictates its behaviour, gives no exposure rates or ranking
 - [[bone-regeneration/verissimo-2014-collagen-membranes-gbr-rat-calvarial]] — Animal study (n=190 Wistar rats, 12w); GA-crosslinked mineralized PAC membranes outperform commercial collagen; fibrous capsule at 12w; GA crosslinking vs mineral cycling as the active driver
 - [[bone-regeneration/park-2015-edc-crosslinked-collagen-bcp-gbr-rabbit]] — Animal study (n=12 rabbits, 8w); EDC-crosslinked membrane (Rapigide) sustained barrier + transmembraneous angiogenesis; membrane collapse without graft support; hierarchy: BCP + EDC > BCP alone > EDC alone > sham
 - [[bone-regeneration/liu-2026-barrier-membranes-gbr-design-applications]] — 2026 narrative review (Bioactive Materials); programmable interface concept; osteoimmune biology framing; 4 next-generation material families; 4 structural architectures; ~26% GBR complication rate from 100-study SR/MA
