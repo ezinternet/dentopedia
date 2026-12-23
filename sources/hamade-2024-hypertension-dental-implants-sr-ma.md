@@ -44,7 +44,7 @@ SR+MA (24 studies, 21,066 implants) finding that hypertensive patients show no h
 
 ## 2. Key Contributions
 
-- First broad SR+MA (4 databases, no medication-type restriction) directly quantifying the effect of hypertension on dental-implant failure, superseding a prior 3-study SR that only included studies reporting antihypertensive-drug type.
+- Broad SR+MA (4 databases, no medication-type restriction) directly quantifying the effect of hypertension on dental-implant failure, superseding a prior 3-study SR that only included studies reporting antihypertensive-drug type.
 - Pooled 24 studies (published 2005-2021): **4874 implants (257 failures) in hypertensive** vs **16,192 implants (809 failures) in normotensive** patients (21,066 implants total).
 - Bottom line: **hypertension does NOT raise implant failure odds** (OR 1.100, 95% CI 0.709-1.707, p=0.671); effect did not change with follow-up time (meta-regression p=0.824); no clear publication bias.
 
