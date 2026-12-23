@@ -1,5 +1,5 @@
 ---
-title: "Insertion Torque and Implant Stability Quotient (ISQ) as Stability Parameters for Immediate Loading in the Posterior Maxilla and Mandible in Patients with Fresh Extraction Sockets"
+title: "A Retrospective Study on Insertion Torque and Implant Stability Quotient (ISQ) as Stability Parameters for Immediate Loading of Implants in Fresh Extraction Sockets"
 authors: Bavetta G, Bavetta G Jr, Randazzo V, Cavataio A, Paderni C, Grassia V, Amodio E, Di Fede O, Galanakis A, Compilato D, Campisi G, Lo Russo L
 year: 2019
 doi: 10.1155/2019/9720419
