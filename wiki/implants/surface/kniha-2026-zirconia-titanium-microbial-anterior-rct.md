@@ -40,16 +40,16 @@ Findings are explicitly exploratory — supragingival sampling only, no subgingi
 
 This one-year split-mouth RCT enrolled 20 completely edentulous mandibular patients, each receiving two zirconia (Straumann PURE Ceramic) and two titanium (Straumann TL SLactive) implants in the anterior mandible for overdenture retention. Supragingival microbial sampling was performed at T0 (3 months, post-osseointegration), T1 (6 months), and T2 (12 months), with natural teeth as a control group. 16S rRNA V1-V3 amplicon sequencing (QIIME2/DADA2/SILVA 138) was analyzed for alpha diversity, beta diversity, and differential abundance (MaAsLin2, Benjamini-Hochberg corrected).
 
-Key findings: Both implant materials showed increasing microbial diversity over 12 months. At T2, titanium had significantly lower microbial diversity than zirconia. Zirconia showed reduction in Fusobacteria, Proteobacteria, and Leptotrichia over 6 months; titanium showed Actinomyces israelii increase at 12 months and lower Actinobacteria at T2. Red complex pathogens (Porphyromonas gingivalis, Tannerella forsythia, Treponema denticola) tended lower on zirconia. Beta diversity did not differ significantly between materials (PERMANOVA NS) at any timepoint. Natural teeth consistently showed the highest microbial diversity.
+Key findings: Both implant materials showed increasing microbial diversity over 12 months. At T2, titanium had significantly lower microbial diversity than zirconia. Zirconia showed reduction in Fusobacteria, Proteobacteria, and Leptotrichia over 6 months; titanium showed an Actinomyces israelii increase at 12 months. At T2, Actinobacteria were less abundant on zirconia than on titanium (p=0.04). Red complex pathogens (Porphyromonas gingivalis, Tannerella forsythia, Treponema denticola) tended lower on zirconia. Beta diversity did not differ significantly between materials (PERMANOVA NS) at any timepoint. Natural teeth consistently showed the highest microbial diversity.
 
 The authors explicitly caution against interpreting these microbiome differences as evidence of clinical superiority of either material; findings are descriptive and exploratory, with clinical implications requiring dedicated longitudinal studies including subgingival sampling and formal clinical outcome measures.
 
 ## Key Contributions
 
-1. First split-mouth RCT comparing peri-implant microbiome (16S rRNA) of zirconia vs titanium in overdenture patients over 12 months
+1. Split-mouth RCT comparing peri-implant microbiome (16S rRNA) of zirconia vs titanium in overdenture patients over 12 months
 2. Zirconia demonstrated higher alpha diversity at 12 months and less accumulation of key pathogenic taxa
 3. Rigorous bioinformatics pipeline: 14-test ROC evaluation to select MaAsLin2 + bootstrapping sensitivity analysis
-4. Natural teeth consistently harbored more diverse microbiome than either implant material — peri-implant niche is simpler but potentially more pathogenic
+4. Natural teeth consistently harbored more diverse microbiome than either implant material
 5. Beta diversity equivalence (PERMANOVA NS) suggests overall community composition similarity despite alpha diversity and specific taxa differences
 6. Explicitly identifies limitations: supragingival only, no subgingival, no clinical outcomes in this paper
 
