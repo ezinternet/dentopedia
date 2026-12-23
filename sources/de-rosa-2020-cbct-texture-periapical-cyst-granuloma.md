@@ -45,7 +45,7 @@ Mechanism: radicular cysts have more homogeneous CBCT texture (semi-solid necrot
 
 ## Key Contributions
 
-- First CBCT-based texture analysis study for periapical lesion differentiation (prior work used MRI)
+- CBCT-based texture analysis for periapical lesion differentiation
 - Established that **simple grey density (mean HU)** cannot differentiate (supports AlMadi 2020 negative finding), but **spatial texture parameters can**
 - Five Haralick GLCM parameters predictive: angular second moment, sum of squares, sum of average, contrast, correlation
 - Best discriminator: angular second moment >0.10 at S(1.0) → radicular cyst (AUC 81.2%, sensitivity 100%, specificity 54.5%)
