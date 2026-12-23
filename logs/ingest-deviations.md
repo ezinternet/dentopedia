@@ -1947,3 +1947,21 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-12-23 | lopez-2017-osseodensification-spinal-surgical-hardware-fixation | source-data-issue | Source-fidelity check: DOI 10.1016/j.jmbbm.2016.12.020 corrected to 10.1016/j.jmbbm.2017.01.020, as printed in the original |
 | 2026-12-23 | hockova-2025-short-implants-microvascular-free-flaps | source-data-issue | Source-fidelity check: DOI 10.1038/s41598-025-01012-x corrected to 10.1038/s41598-025-01012-3, as printed in the original |
 | 2026-12-23 | minakuchi-2022-sleep-bruxism-management-sr | source-data-issue | Source-fidelity check: DOI 10.1016/j.jdsr.2021.12.001 corrected to 10.1016/j.jdsr.2022.02.004, as printed in the original |
+| 2026-12-23 | cesar-2024-dental-zirconia-15years-material-processing | source-data-issue | Source-fidelity check: cubic fractions, strengths (4Y 900-1000, 5Y 600-800 MPa), generation labels, HIP and speed-sintering statements corrected from PMC full text |
+| 2026-12-23 | lam-2024-alveolar-ridge-preservation-in-posterior | source-data-issue | Source-fidelity check: Test 2 sinus volume +0.8% not -2.1%; ridge heights corrected; sinus volume is a secondary outcome with n=3-5; "first RCT" removed |
+| 2026-12-23 | padmanabhan-2024-patient-safety-dentistry-narrative | source-data-issue | Source-fidelity check: institutional framework has 8 components, not 7 |
+| 2026-12-23 | saeed-2024-leadership-patient-safety-dentistry | source-data-issue | Source-fidelity check: 41.67% and 33.33% are positive-response rates, not % afraid; "strongest predictor" -> correlate |
+| 2026-12-23 | rodriguez-sanchez-2017-chlorhexidine-alveolar-osteitis-third | source-data-issue | Source-fidelity check: 18 RCTs (23 publications); unsupported baseline 20-30% and subgroup statements removed; abstract only |
+| 2026-12-23 | solderer-2019-chlorhexidine-rinses-periodontal-surgery | source-data-issue | Source-fidelity check: 1-week figure applies to plaque only; substantivity and heterogeneity statements removed; abstract only |
+| 2026-12-23 | escribano-2010-low-concentration-chlorhexidine-periodontitis | source-data-issue | Source-fidelity check: F. nucleatum/P. intermedia fell subgingivally, saliva was total count; abstract only |
+| 2026-12-23 | al-shareef-2025-black-stain-bacterial-origin-review | source-data-issue | Source-fidelity check: H2S/ferric sulfide mechanism is not in this abstract; superiority/evidence claims removed; abstract only |
+| 2026-12-23 | celik-2021-metagenomic-black-stain-permanent-dentition | source-data-issue | Source-fidelity check: 16S, Turkish cohort and Actinomyces-not-dominant claims are not in the abstract; removed |
+| 2026-12-23 | mousa-2022-black-stain-caries-children-sr-ma | source-data-issue | Source-fidelity check: databases, 13 of 14 in meta-analysis, "first meta-analysis" removed |
+| 2026-12-23 | zyla-2015-black-stain-dental-caries-review | source-data-issue | Source-fidelity check: no language restriction; permanent-dentition report; mixed caries, iron, pH findings added |
+| 2026-12-23 | thereza-bussolaro-2026-cbct-ian-predictive-factors-sr-ma | source-data-issue | Source-fidelity check: "first", PRISMA, random-effects, p-value of combined OR not in abstract; removed |
+| 2026-12-23 | thereza-bussolaro-2026-ian-risk-cbct-at-risk-sr-ma | source-data-issue | Source-fidelity check: 1.05% is of screened records; unsupported reasons for GRADE removed |
+| 2026-12-23 | al-aroomi-2025-cgf-third-molar-postop-sr | source-data-issue | Source-fidelity check: "first SR", Medifuge, denser fibrin, mandibular not in abstract; removed |
+| 2026-12-23 | michiels-2023-somatosensory-tinnitus-diagnosis-treatment | source-data-issue | Source-fidelity check: "validated" criteria -> proposed |
+| 2026-12-23 | tank-2024-interocclusal-registration-materials-vertical-accuracy-centric-relation | source-data-issue | Source-fidelity check: only alu wax differed from MIP; "all comparisons significant" removed |
+| 2026-12-23 | sujith-2014-microscope-ultrasonic-mb2-detection-vivo | source-data-issue | Source-fidelity check: p<0.001 applies to naked eye vs DOM only |
+| 2026-12-23 | armand-2019-comparison-root-canal-disinfection | source-data-issue | Source-fidelity check: strain number not in the held text; removed |
