@@ -1,1 +1,9 @@
+TITLE: Somatosensory Tinnitus: Recent Developments in Diagnosis and Treatment.
+AUTHORS: Michiels Sarah
+JOURNAL: Journal of the Association for Research in Otolaryngology : JARO 2023;24(5):465-472
+PMID: 37794291
+PMCID: PMC10695899
+DOI: 10.1007/s10162-023-00912-3
 
+## ABSTRACT
+Somatosensory tinnitus (ST) is a type of tinnitus where changes in somatosensory input from the head-neck area are one of the influencing factors of a patient's tinnitus. As there are often several influencing factors, identifying a clear somatosensory influence on an individual patient's tinnitus is often a challenge. Therefore, a decision tree using four clinical criteria has been proposed that can help diagnose ST with an accuracy of 82.2%, a sensitivity of 82.5%, and a specificity of 79%. Once correctly diagnosed, patients can be successfully treated using a musculoskeletal physical therapy treatment. This type of treatment can either be directed at cervical spine dysfunctions, temporomandibular disorders, or both and consists of a combination of counseling, exercises, and manual techniques to restore normal function of the cervical spine and temporomandibular area. Other techniques have been suggested but need further investigation in larger RCTs. In most cases, ST treatment shows a decrease in tinnitus severity or loudness, but in rare cases, total remission of the tinnitus is achieved.
