@@ -20,17 +20,17 @@ relations:
 
 ## Three-line Summary
 
-In a 25-disc in vitro study, Ceramill Zolid monolithic zirconia specimens were polished with eZr or OptraFine kits after chairside grinding and compared to glazed controls; OptraFine achieved the lowest Ra (0.47 μm) vs eZr (0.49 μm) vs glazed control (0.53 μm). No statistically significant difference existed between the two polishing kits by one-way ANOVA. Both kits produced Ra values below glazed-only control and dramatically below the unpolished roughened baseline (1.24 μm), supporting chairside polishing as an effective alternative to reglazing.
+In a 25-disc in vitro study, Ceramill Zolid monolithic zirconia specimens were polished with eZr or OptraFine kits after chairside grinding and compared to glazed controls; OptraFine achieved the lowest Ra (0.47 μm) vs eZr (0.49 μm) vs glazed control (0.53 μm). No statistically significant difference existed between the two polishing kits by one-way ANOVA. Both kits produced Ra values below glazed-only control and dramatically below the unpolished roughened baseline (1.24 μm) [calc], supporting chairside polishing as an effective alternative to reglazing.
 
 ## 세줄요약
 
-25개 단일체 지르코니아(Ceramill Zolid HT) 디스크를 임상 조정 후 eZr·OptraFine 두 키트로 연마하고 글레이징과 비교한 인비트로 연구. OptraFine Ra 0.47 μm로 최저, eZr 0.49 μm, 글레이징 0.53 μm 순이나 세 군 간 통계적 유의차 없음. 두 키트 모두 재글레이징 대안으로 유효하며, 연마 미적용 군(1.24 μm) 대비 현저한 표면 개선 확인.
+25개 단일체 지르코니아(Ceramill Zolid HT) 디스크를 임상 조정 후 eZr·OptraFine 두 키트로 연마하고 글레이징과 비교한 인비트로 연구. OptraFine Ra 0.47 μm로 최저, eZr 0.49 μm, 글레이징 0.53 μm 순이나 세 군 간 통계적 유의차 없음. 두 키트 모두 재글레이징 대안으로 유효하며, 연마 미적용 군(1.24 μm) [계산] 대비 현저한 표면 개선 확인.
 
 ## Summary
 
 This Indian in vitro study (Gaonkar et al., 2020) evaluated two commercially available chairside polishing kits — eZr (Garrison Dental Solution) and OptraFine (Ivoclar Vivadent) — for reducing surface roughness of monolithic zirconia after simulated chairside occlusal adjustment. Twenty-five Ceramill Zolid HT discs were fabricated via CAD/CAM and divided into five groups (n=5): negative control (roughened only), positive control (glazed without roughening), eZr polishing, OptraFine polishing, and roughened-then-glazed. Surface roughness (Ra) was measured with a contact profilometer and qualitative surface morphology with SEM.
 
-OptraFine achieved the numerically lowest Ra (0.47 μm), slightly below eZr (0.49 μm), glazed control (0.53 μm), and roughened-then-glazed (0.59 μm). The unpolished roughened group had a mean Ra of 1.24 μm — roughly 2.5× higher than any finishing treatment. One-way ANOVA found no statistically significant difference between the three finishing groups (Groups 3, 4, 5). SEM showed OptraFine produced more uniform, regularly polished surfaces with fewer striations compared to eZr.
+OptraFine achieved the numerically lowest Ra (0.47 μm), slightly below eZr (0.49 μm), glazed control (0.53 μm), and roughened-then-glazed (0.59 μm). The unpolished roughened group had a mean Ra of 1.24 μm [calc] — roughly 2.5× higher than any finishing treatment. One-way ANOVA found no statistically significant difference between the three finishing groups (Groups 3, 4, 5). SEM showed OptraFine produced more uniform, regularly polished surfaces with fewer striations compared to eZr.
 
 The authors conclude that OptraFine can serve as an alternative to reglazing after chairside adjustment of monolithic zirconia, with performance comparable to or better than glazing in terms of surface smoothness.
 
@@ -39,7 +39,7 @@ The authors conclude that OptraFine can serve as an alternative to reglazing aft
 1. **Kit-level Ra benchmark**: OptraFine (0.47 μm) ≈ eZr (0.49 μm); both below glazed control (0.53 μm)
 2. **Statistical equivalence**: no significant difference between the two polishing systems (ANOVA)
 3. **SEM morphology advantage**: OptraFine surfaces smoother and more regular under SEM
-4. **Polishing vs glazing**: both polishing kits outperformed roughened-then-glazed (0.59 μm) and unpolished baseline (1.24 μm)
+4. **Polishing vs glazing**: both polishing kits outperformed roughened-then-glazed (0.59 μm) and unpolished baseline (1.24 μm) [calc]
 
 ## Methodology
 
@@ -55,7 +55,7 @@ The authors conclude that OptraFine can serve as an alternative to reglazing aft
 
 | Group | Treatment | Mean Ra (μm) |
 |---|---|---|
-| Group 1 (negative control) | Roughened, unpolished | 1.24 |
+| Group 1 (negative control) | Roughened, unpolished | 1.24 [calc] |
 | Group 2 (positive control) | Glazed (no roughening) | 0.53 |
 | Group 3 | Roughened + eZr | 0.49 |
 | Group 4 | Roughened + OptraFine | 0.47 |
