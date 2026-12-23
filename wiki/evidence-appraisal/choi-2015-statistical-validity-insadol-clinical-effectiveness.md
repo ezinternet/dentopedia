@@ -20,7 +20,7 @@ Critical methodological appraisal (Korea University × Mayo Clinic, J Korean Den
 
 All four trials share the same failures: absent sample-size rationale, no balance check after randomization (1 of 4 randomizations explicitly failed), unclear blinding in 2 of 4, and inappropriate statistical tests (wrong t-test type, ANOVA on n=10/arm without normality verification, missing multiple-comparison correction) in 3 of 4.
 
-None of the four trials provide compelling evidence of effectiveness; Insadol prescribing should acknowledge this 20-year evidence gap, framing the drug as low-cost and low-risk but with unproven clinical benefit — while illustrating key biostatistical pitfalls applicable to all Korean clinical-trial appraisal.
+None of the four trials provide compelling evidence of effectiveness; Insadol prescribing should acknowledge this 20-year evidence gap, and present its clinical benefit as unproven — while illustrating key biostatistical pitfalls applicable to all Korean clinical-trial appraisal.
 
 ## 세줄요약
 
@@ -28,7 +28,7 @@ None of the four trials provide compelling evidence of effectiveness; Insadol pr
 
 4편 모두 표본수 근거 부재; 무작위배정 후 균형 검정 1/4(그마저 불균형 발견); 2/4 맹검 불명확; 3/4에서 부적절 통계검정(t-test 유형 오류·소표본 ANOVA·다중비교 미보정).
 
-4편 중 어느 것도 설득력 있는 효능 근거 불충족; 20년 증거 공백을 인정하며 인사돌은 저비용·저위험이나 임상 유효성 미입증으로 처방해야 하며, 한국 임상시험 평가 전반에 적용 가능한 생통계 함정 교육 사례.
+4편 중 어느 것도 설득력 있는 효능 근거 불충족; 20년 증거 공백을 인정하며 인사돌은 임상 유효성이 입증되지 않았음을 밝히고 처방해야 하며, 한국 임상시험 평가 전반에 적용 가능한 생통계 함정 교육 사례.
 
 ## Summary
 This 2015 critical appraisal — co-authored by Korea University Institute of Clinical Dental Research (Choi, Lee, Shin) and Mayo Clinic (Steven E. Eckert) — audits the four retrievable Korean clinical trials (1982, 1988, 1991, 1994) that the Insadol manufacturer cites as evidence of clinical effectiveness for periodontal disease. Despite Insadol holding **66.8% market share** of the Korean periodontal-drug market in 2011, the authors conclude that **none of the four trials provide compelling evidence** of clinical effectiveness for the titrated unsaponifiable Zea mays L. fraction, whether as monotherapy or as adjunct to standard periodontal care. The flaws span the entire methodology pipeline: undefined target population (age ranges 20–66 across trials), no rationale for sample size, no pathophysiological rationale for follow-up duration (1–4 months), randomization failure in 1 of 4 trials and unchecked balance in 3 of 4, unclear blinding in 2 of 4, and inappropriate statistical tests (wrong choice of t-test type, ANOVA on n = 10 per arm without normality verification, missing multiple-comparison correction) in 3 of 4 trials. The paper also flags that no new Insadol trial has been performed since 1994 (a 20-year evidence gap at time of writing).
@@ -81,7 +81,7 @@ The four available clinical trials have **not demonstrated compelling evidence o
 
 ## Clinical Implications
 1. **Evidence-based prescribing**: Insadol's strong market position in Korea is not matched by strong clinical evidence. When patients ask whether they should take Insadol, this is the source to cite for the honest answer: "the existing trials have important methodological flaws and the most recent one is from 1994."
-2. **Patient counseling**: Avoid implying clinical effectiveness; frame as a low-cost, low-risk supplement with **mechanistic plausibility** (see [[periodontics/host-modulation/kim-2018-magnoliae-cortex-zea-mays-modulate|Kim 2018 in vitro]] for the active-ingredient mechanism) but **weak clinical evidence**.
+2. **Patient counseling**: Avoid implying clinical effectiveness; present it as a product with **mechanistic plausibility** (see [[periodontics/host-modulation/kim-2018-magnoliae-cortex-zea-mays-modulate|Kim 2018 in vitro]] for the active-ingredient mechanism) but **weak clinical evidence**.
 3. **Note on combination products**: subsequent research (Kim 2018 in vitro, Kim 2024 canine) has tested **Magnoliae cortex + Zea mays L. combination**, not the registered Insadol monotherapy. Therefore that newer animal/mechanistic literature **does not retroactively validate** the existing Insadol formulation; it suggests that a different combination might be more potent.
 4. **Methodological lessons**:
    - Randomization without balance check is incomplete — always verify with a table-1 comparison
@@ -89,7 +89,7 @@ The four available clinical trials have **not demonstrated compelling evidence o
    - For small n (~10/arm), use rank-based tests (Wilcoxon, Mann-Whitney, Kruskal-Wallis), not parametric tests
    - For pre/post measurements in the same subjects, use paired tests
    - For multiple comparisons across ≥3 arms, apply Bonferroni or Tukey-HSD correction after a significant omnibus test
-5. **Pragmatic clinical stance**: Insadol is widely tolerated and inexpensive. Patients who insist on taking it can do so without harm, but it should not displace scaling, root planing, and home plaque control. Do not promise periodontal benefit beyond mild symptom relief.
+5. **Pragmatic clinical stance**: This paper did not assess safety or cost. Insadol should not displace scaling, root planing, and home plaque control. Do not promise periodontal benefit beyond mild symptom relief.
 6. **Comparison to other Korean periodontal supplement evidence**: a parallel drug class — CELC (vitamin C + vitamin E + lysozyme + carbazochrome, brand IGATAN F) — was tested in a properly designed multicenter RCT ([[periodontics/host-modulation/hong-2019-randomized-double-blind-placebo-controlled-multicenter|Hong 2019]]) and showed a small but statistically significant effect on gingival index only. So even with rigorous methodology, the achievable effect of these adjunct supplements appears small and confined to gingivitis indices.
 
 ## Related Papers
