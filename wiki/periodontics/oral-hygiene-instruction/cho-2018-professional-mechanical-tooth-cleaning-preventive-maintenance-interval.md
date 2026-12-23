@@ -69,5 +69,5 @@ At 3‑month follow‑up, plaque control worsened, but remained improved compare
 
 ## Related Papers
 
-- [[periodontics/oral-hygiene-instruction/jo-2008-management-of-dental-biofilm-through]] — argues SPT should shift from passive professional cleaning to active patient-skill training with recall frequency guided by baseline plaque-control ability; this study supplies the empirical interval (1 month before skill is established, degrading by 3 months) that recommendation implies.
+- [[periodontics/oral-hygiene-instruction/jo-2008-management-of-dental-biofilm-through]] — retrospective data (n=552) showing plaque control improving over repeated professional care with instruction; this study adds data on the recall interval.
 - [[periodontics/farooqi-2015-periodontal-maintenance-recall-interval-sr]] — broader SR on periodontal maintenance recall intervals; this Korean PMTC-specific prospective study adds concrete before/after data at the shorter end of that interval range.
