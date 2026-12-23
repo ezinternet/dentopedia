@@ -2,7 +2,7 @@
 title: "Cone beam computerized tomography evaluation of incisive canal and anterior maxillary bone thickness for placement of immediate implants"
 authors: Mousumi Panda, Thatapudi Shankar, Anjana Raut, Shruti Dev, Aswini Kumar Kar, Sadanand Hota
 year: 2018
-doi: 10.4103/jips.jips_103_18
+doi: 10.4103/jips.jips_167_18
 category: [immediate-implant]
 pdf_path: /Users/oracleneo/llm-wiki/papers/panda-2018-cbct-incisive-canal-anterior-maxillary.pdf
 pdf_filename: panda-2018-cbct-incisive-canal-anterior-maxillary.pdf
@@ -29,7 +29,7 @@ Gender and age were important factors for these dimensions, which supports indiv
 - **Title:** Cone beam computerized tomography evaluation of incisive canal and anterior maxillary bone thickness for placement of immediate implants
 - **Authors:** Mousumi Panda, Thatapudi Shankar, Anjana Raut, Shruti Dev, Aswini Kumar Kar, Sadanand Hota
 - **Year:** 2018
-- **DOI:** 10.4103/jips.jips_103_18
+- **DOI:** 10.4103/jips.jips_167_18
 - **Study type:** cross-sectional
 
 ## 2. Key Contributions
