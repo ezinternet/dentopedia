@@ -82,7 +82,7 @@ relations:
 > - **대체 NSAID**: 에토리콕시브 (Etoricoxib) 120mg은 제3대구치 발치 후 ibuprofen 400mg 대비 구제 진통제 필요 환자 수를 유의 감소(p=0.00001), 이상반응 차이 없음(Franco-de la Torre 2021 SR+MA) — 단 선택적 COX-2 억제제라 임플란트 환자 회피 원칙은 동일; tenoxicam은 1일 1회 옵션(Altuhafy 2026).
 > - **소아(≤12세)**: ibuprofen ≈ APAP(차이 사소), **ibuprofen 5mg/kg + APAP 15mg/kg 병용**이 APAP 단독보다 통증 강도 중요 감소(MD −0.75, 중등도 확실성), APAP+코데인 이득은 사소, 이상반응은 전 비교에서 매우 낮은 확실성(Miroshnychenko 2023 소아 SR+MA, 6 RCT). 12–17세 오피오이드는 극도 주의(ADA 2024).
 > - **음주 환자**: 규칙적 ibuprofen 복용 + 음주 시 상부위장관 출혈 위험 약 2.7배(Kaufman 1999, Dominiczak 2025 리뷰 인용)·신독성 강화 → 복용 기간 금주 상담; APAP로 바꾸더라도 만성 알코올 사용자의 1일 상한은 4g이 아니라 **2g**(Becker 2010).
-> - **임신**: 3기 NSAID는 태아 동맥관 조기 폐쇄 때문에 회피 → APAP(Kotowska-Rodziewicz 2023; Aliabadi 2022도 APAP 1차), 치과 치료 자체는 전 삼분기 안전(ACOG 2013)이라 원인 치료가 우선. APAP–자녀 신경발달장애 연관 SR(Prada 2025: 46편 중 27편 양성, 최대 코호트의 형제 대조 분석에선 null로 약화)은 인과 미확립 — 저자 최종 권고대로 **최소 유효용량·최단 기간**.
+> - **임신**: 3기 NSAID는 태아 동맥관 조기 폐쇄 때문에 회피 → APAP(Kotowska-Rodziewicz 2023; Aliabadi 2022도 APAP 1차), 즉시 필요한 치과 처치는 임신 중 언제든 가능(ACOG 2013)하므로 원인 치료가 우선. APAP–자녀 신경발달장애 연관 SR(Prada 2025: 46편 중 27편 양성, 최대 코호트의 형제 대조 분석에선 null로 약화)은 인과 미확립 — 저자 최종 권고대로 **최소 유효용량·최단 기간**.
 > - **환자 소통**: ADA RESPITE 환자용 유인물(발치·치통)은 술자 지침과 약물·용량이 같고 0–10 통증척도·회복일 타임라인·진통 지속시간 막대·'확정치료 전까지' 배너를 더함 — 한국 적용 시 비오피오이드 사다리와 소통 설계만 옮기고 미국형 오피오이드 단계는 제외.
 > - 처치별 매트릭스: 단순발치·매복치는 Opioid X + Ibuprofen/APAP alternate, 임플란트·치주는 술전 preemptive 추가, 근관치료(술전 통증)는 Ibuprofen 600 기반 + Diclofenac K 대안.
 > - 한국 임상은 미국 대비 opioid 처방 낮으나(Tramadol 정도) Tramadol도 Network MA에서 위약 동등이라 처방 정당화 어려움 — ADA opioid-sparing 원칙 동일 적용.
@@ -316,7 +316,7 @@ Metamizole (a pyrazolone) was the single most common cause of SJS/TEN in a 17-ye
 
 ### 특수 인구 — 임신 (§6-6)
 - [[drug/antibiotics/aliabadi-2022-antibiotic-use-endodontic-treatment-pregnancy]] — narrative review: acetaminophen first-line analgesic for odontogenic pain in pregnancy (narrative, 2022)
-- [[oral-medicine/acog-2013-oral-health-care-during-pregnancy]] — ACOG Committee Opinion: dental care, local anesthesia and most medications safe across all trimesters (consensus, 2013)
+- [[oral-medicine/acog-2013-oral-health-care-during-pregnancy]] — ACOG Committee Opinion: shielded dental X-rays and local anesthesia are safe during pregnancy; conditions needing immediate treatment may be managed at any time (consensus, 2013)
 
 ### 인접 overview
 - [[drug-clinical-decision-ladder]] — drug 카테고리 허브
