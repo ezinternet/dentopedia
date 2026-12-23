@@ -15,7 +15,7 @@ tags: [oral-microbiology, salivary-microbiome, diagnostic-biomarker, periodontit
 
 ## Three-line Summary
 
-Multi-batch 16S (V3-V4/Illumina MiSeq) study pooling 796 participants (50 healthy + 74 periodontitis from own cohort; 672 from 4 external datasets); before batch-effect removal, a 16-ASV random forest classifier achieved AUC=0.944, sensitivity=90.73%, specificity=87.16% — good/excellent diagnostic accuracy for periodontitis from saliva.
+Multi-batch 16S (V3-V4/Illumina MiSeq) study pooling 796 participants (50 healthy + 74 periodontitis from own cohort; 672 [calc] from 4 external datasets); before batch-effect removal, a 16-ASV random forest classifier achieved AUC=0.944, sensitivity=90.73%, specificity=87.16% — good/excellent diagnostic accuracy for periodontitis from saliva.
 
 After batch-effect removal, specificity improved slightly (91.51%) but required 200 ASVs (vs 16 before) to achieve AUC=0.935 with lower sensitivity (81.79%) — batch correction reduces false positives but produces less parsimonious models that may be harder to implement clinically.
 
