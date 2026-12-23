@@ -42,7 +42,7 @@ flowable composite had the highest DC (top 74%, bottom >60%), bulk-fill the lowe
 
 ## 2. Key Contributions
 
-- First study (per authors) to combine curing distance, exposure mode, AND material type into one factorial design, rather than testing distance or mode in isolation.
+- Combines curing distance, exposure mode, AND material type into one factorial design, rather than testing distance or mode in isolation.
 - Follow-up to the authors' own prior photometer study — this paper moves from measuring light irradiance at a sensor surface to measuring actual degree of conversion (DC) within composite specimens via Raman spectroscopy, at both top and bottom surfaces.
 - Demonstrates that the significant factors differ by depth: distance matters at the top surface, exposure mode matters at the bottom surface — a depth-dependent dissociation not previously characterized together.
 - Flags bulk-fill composite bottom-surface DC (<45%) as falling below the ~55% clinically suggested minimum threshold, with clinical relevance for thick-increment posterior restorations.
