@@ -49,7 +49,7 @@ Each patient had CR determined by **both** methods: the digital simplified trace
 
 ## Key Contributions
 
-- First-described **CAD/CAM simplified intraoral Gothic arch tracer** validated against the conventional intraoral tracer for complete-denture CR.
+- **CAD/CAM simplified intraoral Gothic arch tracer** validated against the conventional intraoral tracer for complete-denture CR.
 - Sub-0.5 mm mandibular positional agreement (midline + molar regions) by STL best-fit superimposition.
 - Significant chair-time reduction (~15.6 min) without measurable loss of CR accuracy.
 
