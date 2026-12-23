@@ -51,7 +51,7 @@ He/O₂ 냉플라즈마 제트가 비교 방법 중 E. faecalis 근관 소독 �
 **Specimen preparation**:
 - 100 single-rooted extracted human teeth; crowns cut, standardised length 12 mm.
 - Canals prepared with crown-down technique; sterilised with 5.25% NaOCl.
-- Contaminated with *Enterococcus faecalis* (ATCC 29212); incubated 1 week to form biofilm.
+- Contaminated with *Enterococcus faecalis*; incubated 1 week to form biofilm.
 
 **Phase 1 — dose–response (n=60)**:
 - He plasma group (n=20): 5 subgroups × 4 teeth — control, 2, 4, 6, 8 min treatment.
