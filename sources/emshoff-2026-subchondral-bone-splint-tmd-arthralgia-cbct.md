@@ -45,7 +45,7 @@ CBCT SBA 등급이 스플린트 치료 반응 예측에 활용될 수 있으나,
 
 ## 2. Key Contributions
 
-- First study to apply a CBCT-based SBA grading system (mild/moderate/severe grades 1–4) to predict functional outcomes of occlusal splint therapy in TMJ arthralgia
+- Applies a CBCT-based SBA grading system (mild/moderate/severe grades 1–4) to predict functional outcomes of occlusal splint therapy in TMJ arthralgia
 - Demonstrates that severe condylar SBAs are associated with significantly worse masticatory functional improvement after 6-month splint therapy even after controlling for baseline covariates
 - Supports CBCT as a potential prognostic tool for TMJ arthralgia treatment planning beyond diagnosis
 
