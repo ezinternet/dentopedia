@@ -18,11 +18,11 @@ Only systematic review combining post-surgical CA stability, efficiency (appoint
 
 ## Three-line Summary
 
-Systematic review (10 studies, n=258, 2 RCTs) of clear aligners in post-surgical orthodontic management. Skeletal/dental stability was comparable to fixed appliances with no significant short-term relapse; RCT evidence showed significantly better periodontal health (plaque index, BOP, probing depth), OHIP-14 (p=0.004), and OQLQ-22 (p=0.002) with clear aligners. Surgery-first protocols with CA reduced treatment duration by ~4.8 months vs traditional sequencing.
+Systematic review (10 studies, n=258, 2 RCTs) of clear aligners in post-surgical orthodontic management. Skeletal/dental stability was comparable to fixed appliances with no significant short-term relapse; RCT evidence showed significantly better periodontal health (plaque index, BOP, probing depth), OHIP-14 (p=0.004), and OQLQ-22 (p=0.002) with clear aligners. Surgery-first protocols with CA reduced treatment duration by ~4.8 months [calc] vs traditional sequencing.
 
 ## 세줄요약
 
-10편(RCT 2편 포함, n=258) 체계적 리뷰: 수술 후 클리어얼라이너의 골격·치아 안정성 고정장치와 동등(단기). RCT 근거: CA군 치주건강(PBI·탐침깊이), OHIP-14(p=0.004), OQLQ-22(p=0.002) 모두 유의하게 우수. 수술-우선 프로토콜+CA 조합에서 치료기간 약 4.8개월 단축(18.05 vs 22.83개월, p<0.05).
+10편(RCT 2편 포함, n=258) 체계적 리뷰: 수술 후 클리어얼라이너의 골격·치아 안정성 고정장치와 동등(단기). RCT 근거: CA군 치주건강(PBI·탐침깊이), OHIP-14(p=0.004), OQLQ-22(p=0.002) 모두 유의하게 우수. 수술-우선 프로토콜+CA 조합에서 치료기간 약 4.8개월 [계산] 단축(18.05 vs 22.83개월, p<0.05).
 
 ## 1. Document Information
 
