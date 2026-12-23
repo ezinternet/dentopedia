@@ -52,7 +52,7 @@ This comprehensive narrative review synthesizes 64 studies on the treatment of p
 
 - Demonstrates that monitoring is a first-line option for asymptomatic cracked teeth: 80% stable at 3 years; symptoms decrease in 23% and increase in only 10% over 1 year without treatment
 - Distinguishes single-stage vs. multiple-stage restorative approaches with evidence tables (Tables 1–3)
-- Documents that full-crown restoration post-RCT dramatically improves survival: 97% vs 68% without crown at 4.5 years
+- Documents that full-crown restoration post-RCT is associated with better survival: 97% with full crowns vs 68% overall
 - Identifies Iowa Index (periradicular diagnosis + distal marginal crack + probing ≥5 mm) as a clinical decision tool
 - Demonstrates endodontic outcomes for cracked teeth comparable to non-cracked teeth when appropriately restored
 
