@@ -31,7 +31,7 @@ source_papers:
 > - IP 변수 교차참조: 단일 임플란트 즉시부하 (Immediate Loading, IL) vs 비즉시부하 (Nonimmediate Loading, NIL) 우산리뷰 (umbrella review, Rismanchian 2025, SR 24편)는 생존·변연골소실 (Marginal Bone Loss, MBL)에서 IL≈NIL을 재확인 — Pitman 2022의 "IP 생존 동등"을 넓은 모집단에서 보강할 뿐. 식립시기 (치유골 vs 발치와) 미구분·심미 (midfacial·PES) 미보고라 IP의 실제 이득인 연조직 effect size와 35 Ncm 기준에는 정보 없음.
 > - 서베일런스 (2026-11-24): 2021–2026 PubMed 우산리뷰 검색에서 신규 없음; Cochrane 연조직 증대 overview (PMID 40662426)·즉시 vs 지연 식립 우산리뷰 (PMID 42674793)는 프로토콜만 존재 → 재확인 예정.
 > - 4개 effect size를 단순 가산하지 말 것 — 각 변수가 조정 효과로 보고돼 일부 중첩 가능.
-> - SG 재료 선택은 결과 차이 작음 — 자가골 vs 이종골 협측 흡수 0.61 vs 0.58mm 동등(Stagnaro-Borgia 2022); 술자 친숙도·환자 부담 기준 선택.
+> - SG 재료 선택은 결과 차이 작음 — 자가골 vs 이종골 1년 치조제 두께 변화 <0.5 mm로 유의차 없음(Stagnaro-Borgia 2022); 술자 친숙도·환자 부담 기준 선택.
 > - CTG vs 이종 콜라겐 매트릭스(Collagen Matrix)의 우위는 통계적으로 marginal — thin biotype이 아니면 콜라겐 매트릭스로 대체 가능(Azadi 2025 NMA).
 > - 전치부 single 즉시식립 기본 default: Flapless + IP + Optional CTG + SG(jump space ≥2mm).
 > - 의사결정: ISQ <70 또는 구치부 large socket → 지연 임시치관; 협측 결손 → flap + GBR 필수(≥5mm 결손도 IIP 가능하나 advanced).
@@ -132,7 +132,7 @@ Cosyn 4편은 *각 변수의 독립 효과*만 평가한다. 4변수 모두 동�
 
 **Paknejad 2017 (rct)** — Flapless + SG (이종골) 협측 틈새 충전. 6·12mo 흡수 유의 감소. → Flapless + SG 조합 가능 + 추가 우위.
 
-**Stagnaro-Borgia 2022 (rct)** — SG 자가골 (결절) vs 이종골 1년. 두 재료 동등 (협측 흡수 0.61 vs 0.58 mm). → SG의 *재료 선택*은 결과에 큰 차이 없음 — 술자 친숙도·환자 부담 기준으로 선택. [확인]
+**Stagnaro-Borgia 2022 (rct)** — SG 자가골 (결절) vs 이종골 1년. 치조제 두께 변화 <0.5 mm로 두 재료 유의차 없음 (n=31). → SG의 *재료 선택*은 결과에 큰 차이 없음 — 술자 친숙도·환자 부담 기준으로 선택. [확인]
 
 **Bajaj 2025 (rct, n=40, 12mo)** — SG (CGF-enriched bone graft) + IP. 시험군이 RW·VD·JS·RA·Testori 심미점수 모두 유의 우위. → SG + IP 조합 effect 강화. [확인]
 
