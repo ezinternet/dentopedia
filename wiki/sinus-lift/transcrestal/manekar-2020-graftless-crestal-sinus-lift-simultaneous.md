@@ -3,7 +3,7 @@ title: "Graftless crestal hydraulic sinus lift with simultaneous implant inserti
 authors: Varsha Sunil Manekar
 year: 2020
 date: 2020-01-01
-doi: 10.4103/njms.NJMS_18_19
+doi: 10.4103/njms.NJMS_38_19
 source: manekar-2020-graftless-crestal-sinus-lift-simultaneous.md
 category: [sinus-lift/transcrestal]
 evidence_level: prospective
