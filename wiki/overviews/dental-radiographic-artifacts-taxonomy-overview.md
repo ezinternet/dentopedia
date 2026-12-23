@@ -26,7 +26,7 @@ source: synthesis
 > - **유령상은 드물지만 소아에 몰림**: 파노라마 error 10(reflected/ghost)은 전체 ~2.2%로 최소 빈도지만 5–12세에서 유의(P=0.001), 대표 사례가 갑상선보호대 유령상 (Lingam 2023).
 > - **초점골(Focal Trough)이 기하 왜곡의 근원**: 초점골 밖 물체는 수평/수직 배율이 달라 확대·축소·중첩된다. 물체 위치→배율 관계가 이론적으로 규명됐고 (Devlin 2013), 실측 매핑도 됨 (Martins 2022).
 > - **구내(PA) artifact는 치근단 영상에 집중**: 구내 PSP(광자극형광판, Photostimulable Phosphor plate) 5만 장 중 7.1%가 artifact로 재촬영, **그중 80.8%가 치근단(Periapical, PA)** (Elkhateeb 2022).
-> - **PA 기술 artifact 3범주**: 술자오류(70.4%, cone cut 39.5% 최다) > 판오류(교흔 bite mark 40.3%) > 스캐닝오류(지연 스캐닝 delayed scanning 39.9%). PSP는 필름보다 굽힘·긁힘·스캐닝 artifact가 많음 (Elkhateeb 2022, Farman 2010).
+> - **PA 기술 artifact 3범주**: 술자오류(70.4%, cone cut 39.5% 최다) > 판오류(교흔 bite mark 40.3%) > 스캐닝오류(지연 스캐닝 delayed scanning 39.9%). PSP 판은 굽힘·긁힘·스캐닝 artifact에 취약 (Elkhateeb 2022).
 > - **해석적 광학 artifact가 우식을 위조**: 마하밴드(Mach Band, 밀도경계 착시)·치경부소각(Cervical Burnout, 접선투과)·삼각형투과상(Triangular-Shaped Radiolucency, TSR)이 우식으로 오인. 상악 대구치 비우식 TSR ~26%, 위양성(false positive) ~13% (Dioguardi 2025 SR+MA).
 > - **소아 과진단 경보**: TSR은 유치(~51%)가 영구치(~27%)보다 훨씬 흔해, 소아 bitewing에서 없는 우식을 치료할 위험이 크다 (Dioguardi 2025).
 > - **감별 원칙**: 유령상은 "반대측+상방+흐림+확대", 실상은 정위치·선명. 광학 artifact는 **masking test**(법랑질 변연 가림 → 투과상 소실 시 마하밴드)·회전(cone cut은 재촬영). 최종 확진은 **임상검사·필요시 CBCT**로 보완 — 방사선은 임상을 보조하되 대체하지 않는다.
@@ -36,7 +36,7 @@ source: synthesis
 
 Synthesis of 8 papers organizing dental radiographic artifacts into 4 mechanistic classes: (1) geometry/positioning — only 32.8% of 2,629 panoramics are error-free; 77.2% carry ≥1 error; ~15% are diagnostically unacceptable, above the ≤10% benchmark (Lingam 2023); cone cut is the most frequent intraoral PSP operator error (39.5% of operator errors, Elkhateeb 2022); (2) ghost/double images — contralateral, superior, magnified, blurred projections from radiopaque objects between the X-ray source and rotation center; real, ghost, and pseudo-ghost images can coexist on one film (Kim 2024); pediatric-skewed prevalence (~2.2% of panoramic errors, P=0.001 in 5–12 year olds, Lingam 2023).
 
-(3) Receptor/scanning artifacts — 7.1% of 50,000 PSP intraoral images required retake due to artifacts; 80.8% of artifact retakes were periapical (PA); technique errors 70.4% (cone cut 39.5%), plate errors (bite marks 40.3%), and scanning errors (delayed scanning 39.9%) are the main categories (Elkhateeb 2022); PSP has more bending/scratching/scanning artifacts than film (Farman 2010); (4) optical/interpretive artifacts — Mach band, cervical burnout, and triangular-shaped radiolucency (TSR) mimic caries; ~26% of maxillary molar non-carious approximal surfaces show TSR and ~13% are optical false-positives (Dioguardi 2025 SR+MA); primary teeth show TSR in ~51% vs ~27% in permanent — pediatric bitewing is highest false-positive risk.
+(3) Receptor/scanning artifacts — 7.1% of 50,000 PSP intraoral images required retake due to artifacts; 80.8% of artifact retakes were periapical (PA); technique errors 70.4% (cone cut 39.5%), plate errors (bite marks 40.3%), and scanning errors (delayed scanning 39.9%) are the main categories (Elkhateeb 2022); PSP plates are prone to bending, scratching and scanning artifacts; (4) optical/interpretive artifacts — Mach band, cervical burnout, and triangular-shaped radiolucency (TSR) mimic caries; ~26% of maxillary molar non-carious approximal surfaces show TSR and ~13% are optical false-positives (Dioguardi 2025 SR+MA); primary teeth show TSR in ~51% vs ~27% in permanent — pediatric bitewing is highest false-positive risk.
 
 Clinical bottom line: classes 1–3 demand retake (dose problem); class 4 demands clinical correlation (overtreatment problem); differentiation rules — ghost images are contralateral + superior + magnified + blurred; optical TSR/Mach band disappears when enamel margin is masked; final diagnosis requires clinical examination and CBCT when pathology remains uncertain.
 
@@ -44,7 +44,7 @@ Clinical bottom line: classes 1–3 demand retake (dose problem); class 4 demand
 
 8편 종합: 치과 방사선 artifact를 4계열로 분류 — (1) 기하/자세: 파노라마 2,629장 중 오류 없음 32.8%뿐, 77.2%에서 오류 ≥1개, ~15%가 진단 불가(Lingam 2023); 구내 PSP 술자오류 1위는 cone cut(39.5%, Elkhateeb 2022); (2) 유령상: 방사선원과 회전중심 사이 불투과체가 반대측·상방·확대·흐릿하게 투영; 실상·유령상·유사유령상 공존 가능(Kim 2024); 소아(5~12세) 집중(Lingam 2023).
 
-(3) 수용체/스캐닝: PSP 5만 장 중 7.1%가 재촬영 필요, 그중 80.8%가 PA; 술자오류 70.4%·판 오류(교흔 40.3%)·스캐닝 오류(지연 39.9%)(Elkhateeb 2022); PSP는 필름보다 굽힘·스캐닝 artifact 많음(Farman 2010); (4) 해석적 광학: 마하밴드·치경부소각·삼각형투과상(TSR)이 우식 위조; 상악 대구치 비우식 TSR ~26%·위양성 ~13%(Dioguardi 2025 SR+MA); 유치 TSR ~51% vs 영구치 ~27%.
+(3) 수용체/스캐닝: PSP 5만 장 중 7.1%가 재촬영 필요, 그중 80.8%가 PA; 술자오류 70.4%·판 오류(교흔 40.3%)·스캐닝 오류(지연 39.9%)(Elkhateeb 2022); PSP 판은 굽힘·긁힘·스캐닝 artifact에 취약; (4) 해석적 광학: 마하밴드·치경부소각·삼각형투과상(TSR)이 우식 위조; 상악 대구치 비우식 TSR ~26%·위양성 ~13%(Dioguardi 2025 SR+MA); 유치 TSR ~51% vs 영구치 ~27%.
 
 임상 결론: 계열 1~3 → 재촬영(피폭 문제); 계열 4 → 임상 교차확인(과진단 문제); 감별: 유령상=반대측·상방·확대·흐림; 광학 TSR/마하밴드는 법랑질 변연 차단 시 소실; 병변 불확실 시 임상검사 + 필요 시 CBCT.
 
@@ -60,7 +60,7 @@ Dental radiographic artifacts sort cleanly by **mechanism**, and the mechanism d
 |---|---|---|---|---|
 | **1. Geometry / positioning** | Panoramic + PA | Cone cut, chin tilt (V-shape/gazebo), midline asymmetry, magnification/distortion, focal-trough loss of sharpness | Image degraded → **retake / dose** | Lingam 2023; Devlin 2013; Martins 2022; Elkhateeb 2022 |
 | **2. Ghost / double images** | Panoramic (rotational) | Contralateral magnified blurred shadows of jewelry, earrings, lead apron, thyroid collar, spine, mandible | Mimics a lesion / obscures anatomy → **misread** | Ramos 2016; Kim 2024; Lingam 2023 |
-| **3. Receptor / scanning** | Intraoral PSP (also CCD) | Bite marks, scratches, image-size reduction, delayed-scan fading, white/black lines, reversed image | Image degraded → **retake / dose** | Elkhateeb 2022; Farman 2010 |
+| **3. Receptor / scanning** | Intraoral PSP (also CCD) | Bite marks, scratches, image-size reduction, delayed-scan fading, white/black lines, reversed image | Image degraded → **retake / dose** | Elkhateeb 2022 |
 | **4. Optical / interpretive** | PA + bitewing | Mach band, cervical burnout, triangular-shaped radiolucencies (TSR) | Fakes disease → **false-positive / overtreatment** | Dioguardi 2025 |
 
 **The load-bearing distinction**: classes 1–3 make the image *wrong or unusable* (you retake it, costing dose); class 4 makes a *normal image look pathological* (you over-treat). Recognizing which class you face decides whether the next step is "repeat the exposure" or "prove this isn't a real lesion."
@@ -85,7 +85,7 @@ Dental radiographic artifacts sort cleanly by **mechanism**, and the mechanism d
 - **Plate (19.3%)** — **bite marks (40.3%)**, image-size reduction, scratches, contamination, coat peeling.
 - **Scanning (10.3%)** — **delayed-scan fading (39.9%)** from ambient-light latent-image loss, white lines (scanner-slit dust), black lines (electromagnetic interference), double image (incomplete erasing), reversed image (plate placed backwards).
 
-**Receptor choice modulates the artifact profile:** PSP plates are cordless and film-like but bend/scratch-prone and add scanning-stage artifacts, whereas CCD/CMOS give immediate images without a scanning step (Farman 2010). The fix is training + gentle handling + prompt scanning + scanner maintenance — and every avoided retake is avoided dose.
+**Receptor choice modulates the artifact profile:** PSP plates are cordless and film-like but bend/scratch-prone and add scanning-stage artifacts, whereas CCD/CMOS give immediate images without a scanning step (panoramic procedure time 2 min for CCD vs 6 min for storage phosphor; Farman 2001). The fix is training + gentle handling + prompt scanning + scanner maintenance — and every avoided retake is avoided dose.
 
 ## Class 4 — Optical / Interpretive Artifacts (the dangerous class)
 
