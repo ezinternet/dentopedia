@@ -22,55 +22,62 @@ text_filename: kucukkurt-2025-maxillary-sinus-pathologies-cbct-prevalence.txt
 
 ## Three-line Summary
 
-Retrospective CBCT study (n=1,000 scans, 500 male/500 female, largest single-center series) of dental implant candidates found that ~68% had at least one maxillary sinus pathology, with mucosal thickening (>3 mm) the most prevalent at ~47%.
+Retrospective single-center CBCT study of 1,000 dental implant candidates (500 men, 500 women; 2,000 sinuses): 54.8% of patients and 39.5% of sinuses had at least one pathology; among the 790 pathologic sinuses, mucosal thickening (>3 mm) made up 61%, cysts/polyps 27.6% and opacification 11.4%.
 
-Periapical lesions and periodontal disease were significantly and independently associated with mucosal thickening on logistic regression; no significant gender difference was observed.
+Among 1,408 sinuses with root contact, pathology was present in 65% with a periapical lesion and no root canal treatment, 55.8% with a root-canal-treated tooth and a lesion, 46.5% with a root-canal-treated tooth without a lesion (not significant) and 32.8% with healthy teeth; edentulism was also associated with pathology, and overall prevalence did not differ by sex (p=0.120).
 
-Clinicians should conduct nuanced preoperative CBCT assessment — not all thickening represents infection requiring treatment delay before implant placement.
+An untreated periapical lesion near the sinus is the clearest dental warning sign on a pre-implant CBCT; periodontal disease was not shown to be a risk factor in this study.
 
 ## 세줄요약
 
-후향적 CBCT 연구(n=1,000, 남500/여500, 단일 센터 최대 규모): 임플란트 후보자의 약 68%에서 상악동 병변이 확인되었으며, 점막비후(>3 mm)가 약 47%로 가장 흔했음.
+후향적 단일기관 콘빔 CT (Cone-Beam CT, CBCT) 연구 — 임플란트 후보 1,000명(남 500·여 500, 상악동 2,000개): 환자의 54.8%, 상악동의 39.5%에서 병변 발견; 병변이 있는 상악동 790개 중 점막비후 (Mucosal Thickening, >3 mm) 61%, 낭종·폴립 27.6%, 혼탁 11.4%.
 
-치근단 병변·치주질환이 점막비후와 유의하게 독립적으로 연관(로지스틱 회귀); 성별 간 유의차 없음.
+치근이 닿은 상악동 1,408개에서 병변 비율은 근관치료 안 된 치근단 병소 65%, 병소가 남은 근관치료 치아 55.8%, 병소 없는 근관치료 치아 46.5%(유의차 없음), 건전 치아 32.8%; 무치악도 병변과 연관, 전체 유병률의 성별 차이는 없음(p=0.120).
 
-임플란트 계획 전 CBCT에서 모든 점막비후가 치료 지연을 요하는 감염을 의미하지 않으므로 세밀한 판독과 선별적 처치 결정이 필요함.
+임플란트 전 CBCT에서 상악동에 가까운 미치료 치근단 병소가 가장 뚜렷한 치성 경고 신호이며, 치주질환은 이 연구에서 위험인자로 제시되지 않음.
 
 ## Summary
 
-This is the largest single-center CBCT-based study examining maxillary sinus pathology prevalence in dental implant candidates. A retrospective analysis of 1,000 CBCT scans (500 males, 500 females) revealed that approximately 68% of sinuses showed at least one pathologic finding. Mucosal thickening (defined as Schneiderian membrane thickness >3 mm) was the most prevalent pathology at approximately 47%. Other findings included mucus retention cysts, polyps, mucoceles, and non-specific opacifications.
-
-Key findings:
-- **Pathological threshold**: >3 mm for Schneiderian membrane thickening (current consensus)
-- **Odontogenic associations**: periapical lesions and periodontal disease were significantly and independently associated with mucosal thickening
-- **Demographic**: male/female prevalence similar
-- Clinicians need nuanced preoperative CBCT assessment — not all thickening represents infection requiring treatment delay
+Küçükkurt et al. reviewed the CBCT scans of 1,000 dental implant candidates (2,000 maxillary sinuses). More than half of the patients (54.8%) had a sinus finding, but at the level of individual sinuses the figure was 39.5%, so the unit must be stated when this study is quoted. Mucosal thickening above 3 mm was the most common finding. In sinuses touched by tooth roots, pathology was most frequent next to teeth with an untreated periapical lesion.
 
 ## Key Contributions
 
-- Largest published CBCT prevalence study in implant candidates
-- Statistical analysis of odontogenic risk factors (not just frequency counts)
-- Reinforces >3mm threshold for pathological mucosal thickening
+- Gives patient-level and sinus-level prevalence separately
+- Links sinus findings to the endodontic status of the neighbouring teeth (counts and chi-square tests)
+- Uses a >3 mm threshold for mucosal thickening
 
 ## Methodology
 
-- Retrospective CBCT review, 1,000 scans (500M/500F)
-- Dental implant candidates only
-- Pathology categories: mucosal thickening, retention cysts, polyps, mucoceles, opacifications
-- Logistic regression for odontogenic risk factor associations
+- Retrospective CBCT review, single center: 1,000 implant candidates aged 18–80 (mean 44.4), 500 men and 500 women, 2,000 sinuses
+- Only non-smokers and light smokers (≤10 cigarettes/day) were included
+- Categories: mucosal thickening (>3 mm), cyst/polyp, opacification (≥50% of sinus volume)
+- Dental analysis limited to the 1,408 sinuses with root contact (592 excluded)
 
 ## Results
 
-| Pathology | Prevalence (approx.) |
-|---|---|
-| Any pathology | ~68% |
-| Mucosal thickening (>3mm) | ~47% |
-| Retention cysts | 2nd most common |
-| Other (polyps, mucoceles) | less common |
+- **Patients**: 548 of 1,000 (54.8%) had at least one pathology; men 55.2%, women 54.4% (p=0.120)
+- **Sinuses**: 790 of 2,000 (39.5%); men 41%, women 38% (p=0.123)
 
-- Periapical lesions: significantly associated with mucosal thickening (OR not specified in available text)
-- Periodontal disease: significantly associated
-- No significant gender difference
+| Pathology | Sinuses | Share of the 790 pathologic sinuses |
+|---|---|---|
+| Mucosal thickening (>3 mm) | 482 | 61% |
+| Cyst / polyp | 218 | 27.6% |
+| Opacification (≥50% of volume) | 90 | 11.4% |
+
+- Cysts/polyps were more frequent in men (p=0.020); no difference between age groups in prevalence; bilateral pathology was more frequent at 41–60 years (p<0.0001)
+- Thickening was mainly bilateral (p<0.0001); cysts were more often unilateral (p=0.003)
+
+**Dental status (1,408 sinuses with root contact; 608, or 43.2%, pathologic)**
+
+| Dental status | Sinuses with pathology | p |
+|---|---|---|
+| Periapical lesion, no root canal treatment | 208/320 (65%) | — |
+| Root canal treatment with lesion | 53/95 (55.8%) | 0.013 |
+| Root canal treatment without lesion | 72/155 (46.5%) | 0.411 (NS) |
+| Healthy teeth | 275/838 (32.8%) | <0.0001 |
+
+- Edentulism was associated with pathology, especially thickening (p<0.0001)
+- The methods name chi-square tests and multivariable logistic regression, but no odds ratios are reported
 
 ## Related Papers
 
