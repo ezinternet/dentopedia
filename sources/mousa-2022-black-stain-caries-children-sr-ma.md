@@ -7,7 +7,7 @@ pmid: "35906494"
 pmcid: "PMC9338195"
 category: [caries]
 source_collection: pubmed-text
-full_text: false
+full_text: true
 source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9338195/
 text_path: /Users/oracleneo/llm-wiki/papers/mousa-2022-black-stain-caries-children-sr-ma.txt
 text_filename: mousa-2022-black-stain-caries-children-sr-ma.txt
@@ -66,7 +66,7 @@ SR+MA (14편, 소아): 블랙 스테인 (Black Stain, BS) 아동에서 우식 �
 ## 4. Key Results and Benchmarks
 
 **Primary outcome — likelihood of caries:**
-- OR = 0.67 (95% CI 0.54–0.82), p < 0.001
+- OR = 0.67 (95% CI 0.54–0.82)
 - I² = 37% (moderate heterogeneity — acceptable)
 - Interpretation: children with BS have ~33% lower odds of having caries vs non-BS children
 
@@ -87,17 +87,17 @@ SR+MA (14편, 소아): 블랙 스테인 (Black Stain, BS) 아동에서 우식 �
 
 ## 5. Limitations and Future Work
 
-- Abstract-only data available for this summary (full_text: false)
+- Only English-language reports were eligible; one of the 14 studies was left out of the meta-analyses for low quality
 - High heterogeneity for tooth and surface count outcomes (I²=79–85%) limits confidence in precise MD estimates
 - Most underlying studies cross-sectional — cannot establish causality
 - Variation in BS diagnostic criteria across studies (visual, photographic, index-based)
-- Publication bias not fully characterized
+- Funnel plots were asymmetric, so publication bias is possible
 - Future: longitudinal RCTs or cohort studies tracking BS presence → caries incidence over time; microbiome sequencing to clarify whether BS microflora is mechanistically protective
 
 ## 6. Related Work
 
 - [[caries/zyla-2015-black-stain-dental-caries-review]] — Narrative review (2001–2014) providing the biological mechanistic framework (Actinomyces microflora, Fe/S chemistry, salivary properties) that this SR+MA's quantitative findings build upon
-- Koch et al.: prevalence data on black stain in Scandinavian pediatric populations (likely included in this SR+MA)
+- Koch et al.: prevalence data on black stain in Italian schoolchildren (included in this SR+MA)
 
 ## 7. Glossary
 
