@@ -29,7 +29,7 @@ proximal lesion location was the dominant risk factor for failure (OR=18.18).
 
 성숙 영구치의 우식 유발 가역성 치수염(Reversible Pulpitis)에서 직접치수복조(Direct Pulp Capping, DPC) 재료 3종 — iRoot BP Plus(바이오세라믹, Bioceramic), MTA(Mineral Trioxide Aggregate), 수산화칼슘(Calcium Hydroxide, CH) — 을 비교한 단맹 무작위 대조 연구(Randomized Controlled Trial, RCT)(n=120, 상하이): 12개월 성공률 iRoot BP Plus 88.5%, MTA 93.1%, CH 84.6%로 세 군 간 유의한 차이 없음(p=0.6);
 
-근심면 국한 우식(Proximal Lesion)이 실패의 가장 강력한 예측인자(OR=18.18).
+인접면 국한 우식(Proximal Lesion)이 실패의 가장 강력한 예측인자(OR=18.18).
 
 (incomplete)
 
@@ -167,4 +167,4 @@ Note: Anterior teeth were strongly correlated with proximal lesion location (OR=
 - **가역성 치수염 (Reversible Pulpitis)**: Pulp inflammation where vitality can be preserved if the irritant is removed; characterized by brief pain response to cold/sweet stimuli
 - **근첨주위지수 (Periapical Index, PAI)**: Radiographic scoring system (1–5) for periapical health; PAI 1–2 = healthy/minimal changes; PAI ≥3 = pathology
 - **지혈 (Hemostasis)**: Cessation of bleeding at the pulp exposure site; required within 5 min using 3% NaOCl in this protocol; failure indicates excessive pulpal inflammation → exclusion
-- **근심면 우식 (Proximal Caries)**: Caries located on the mesial or distal surface of a tooth; in this study, lesions confined to the proximal surface had dramatically higher DPC failure rates (OR=18.18)
+- **인접면 우식 (Proximal Caries)**: Caries located on the mesial or distal surface of a tooth; in this study, lesions confined to the proximal surface had dramatically higher DPC failure rates (OR=18.18)
