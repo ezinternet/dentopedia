@@ -18,7 +18,7 @@ source_collection: external
 
 Systematic review (cohort studies and case series, PubMed/Embase) evaluating whether maxillary sinus mucous retention cysts (MRCs) and pseudocysts are risk factors for dental implants and sinus lift procedures.
 
-Implant survival rates were generally maintained in the presence of MRCs/pseudocysts; no clinically significant increase in failure risk was established; complication rates (sinusitis, membrane perforation) varied by case.
+19 studies were included (2 cohort studies, 17 case series or reports): 182 patients, 195 sinuses and 233 implants, followed for a mean of 17.6 months, with two implant failures; the lesion was aspirated or removed in 54% and left in place in 31.5%, with no difference between approaches.
 
 Sinus MRCs/pseudocysts are not absolute contraindications for implant placement or sinus lift; a stratified approach is recommended, and high-quality RCT evidence remains lacking.
 
@@ -26,7 +26,7 @@ Sinus MRCs/pseudocysts are not absolute contraindications for implant placement 
 
 체계적 문헌고찰(코호트 및 증례집, PubMed/Embase): 상악동 점액낭종(Mucous Retention Cyst, MRC)·위낭종(Pseudocyst)이 임플란트 또는 상악동 거상술의 위험인자인지 평가.
 
-임플란트 생존율은 낭종 존재 시에도 일반적으로 높게 유지되었으며, 임상적으로 유의한 위험 증가는 입증되지 않았으나 상악동염·막 천공 등 합병증은 증례별 차이가 있었다.
+포함 연구 19편(코호트 2편, 증례 17편): 182명·상악동 195개·임플란트 233개, 평균 17.6개월, 임플란트 실패 2건; 병소 흡인·제거 54%, 그대로 둔 경우 31.5%로 접근법 간 차이 없음(근거수준 4).
 
 상악동 낭종·위낭종은 임플란트 식립이나 상악동 거상술의 절대적 금기가 아니지만 계층화된 접근이 권장되며, 근거 수준은 제한적이다.
 
@@ -44,7 +44,7 @@ Systematic review, 2021, UIRMI (Vitoria, Spain). Eduardo Anitua = Anitua Foundat
 - 다양한 study design 통합 (RCT 부족 — cohort·case series 위주)
 
 ## 4. Key Results
-- Implant survival rate 일반적으로 높게 유지 — risk factor로서 강한 신호 없음
+- 19편(코호트 2·증례 17), 182명·상악동 195개·임플란트 233개, 평균 17.6개월, 실패 2건 (CEBM level 4)
 - Sinusitis·perforation 등 합병증은 case별 차이
 - 결론: **routine implant 식립에 절대적 금기 아님**, 단 stratified approach 필요
 
