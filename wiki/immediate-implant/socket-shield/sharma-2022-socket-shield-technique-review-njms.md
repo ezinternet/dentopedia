@@ -1,10 +1,10 @@
 ---
-title: "Socket shield technique vs conventional immediate implant placement: review of treatment outcomes"
+title: "Socket shield technique: An unconventional method for immediate implant placement – A review"
 authors: Ankit Sharma, Komal Maheshwari, Bhawana Tiwari, Dwarakananda Naik
 year: 2022
 date: 2022-05-05
-doi: 10.4103/njms.NJMS_xx_xx
-journal: National Journal of Maxillofacial Surgery 13(Suppl 1):S24-S31
+doi: 10.4103/njms.NJMS_53_20
+journal: National Journal of Maxillofacial Surgery 13(Suppl 1):S24-S35
 source: sharma-2022-socket-shield-technique-review-njms.md
 evidence_level: narrative-review
 category: [immediate-implant/socket-shield]
@@ -16,38 +16,37 @@ tags: [socket-shield-technique, SST, conventional-comparison, treatment-outcome,
 
 ## Three-line Summary
 
-Narrative review (19 eligible studies from 606 screened, PubMed/Google Scholar/Cochrane) directly comparing the socket-shield technique (SST) versus conventional immediate implant placement in the esthetic zone.
+Review (Natl J Maxillofac Surg 2022;13:S24-35; PubMed, Google Scholar, Cochrane; 606 records → 122 → 19 full texts → 18 included studies) of the socket shield technique (SST) for immediate implant placement versus the conventional approach.
 
-SST showed superior esthetics (PES) and buccal bone preservation (reduced bundle bone resorption) but carried SST-specific complications — shield mobility, exposure, infection, and migration.
+Implant survival was comparable between SST and conventional immediate placement, while SST performed better for bone preservation, esthetics and patient satisfaction; shield exposure, infection and migration are its specific complications.
 
-Long-term comparative data remain limited; the review is lower evidence than SR+MA and should be interpreted alongside Lin 2022 and Velasco 2021.
+Only 3 of the 18 studies were RCTs and 3 were available as abstracts only; the authors call for more RCTs before firm conclusions.
 
 ## 세줄요약
 
-서술 고찰 (NJMS 2022, ESIC Dental College 델리, 606편 중 19편 선별): SST 대 일반 즉시 임플란트 식립 직접 비교 연구들을 정리한 내러티브 리뷰.
+리뷰(Natl J Maxillofac Surg 2022;13:S24-35; PubMed·Google Scholar·Cochrane; 606편 → 122편 → 전문 19편 → 최종 18편): 즉시식립에서 소켓쉴드 술식 (Socket Shield Technique, SST)과 기존 방식을 비교.
 
-SST가 미용 점수(PES)·협측 골보존(bundle bone 흡수 감소) 면에서 우월한 신호를 보였으나, shield 관련 특이 합병증(이동·노출·감염·이탈) 발생.
+임플란트 생존은 두 방식이 비슷했고, SST가 골 보존·심미·환자 만족에서 더 나았다. 쉴드 노출·감염·이동은 SST 특유의 합병증이다.
 
-장기 비교 데이터 부족 — 서술 리뷰 한계로 인해 SR+MA(Lin 2022, Velasco 2021)와 함께 해석 필요.
+18편 중 무작위 대조시험 (Randomized Controlled Trial, RCT)은 3편뿐이고 3편은 초록만 이용했다. 저자는 확정적 결론 전에 RCT가 더 필요하다고 본다.
 
 ## Summary
-SST 분야 narrative review. SR+MA보다는 lower evidence level이지만 SST vs conventional 직접 비교 framework이 임상 의사결정에 유용.
+Review comparing SST with conventional immediate implant placement. It narrows 606 records to 18 studies and reports the comparison narratively.
 
 ## Methodology
 - Electronic search: PubMed, Google Scholar, Cochrane
-- 606 → 19 eligible
-- Exclusion: in-vitro, case report, review, SR
+- 606 records → 122 → 19 full texts; 2 excluded and 1 added by hand search → **18 included** (15 full texts, 3 abstracts)
+- Designs: 3 RCTs, 7 retrospective, 4 prospective, 1 prospective case series, 1 prospective non-randomized controlled, 2 comparative
 
 ## Key Findings
-- SST 미용 (PES) 우월
-- 협측 골보존 우월 (Bundle bone resorption 감소)
-- 합병증: shield mobility, exposure, infection, migration
-- Long-term comparison data 여전 제한
+- Implant survival: comparable between SST and conventional immediate placement
+- Bone preservation, esthetics and patient satisfaction: better with SST
+- Shield-related complications are reported: internal and external shield exposure (20 exposures in total), infection, migration and abutment loosening
+- The authors ask for more RCTs
 
 ## Strengths and Caveats
-[narrative-review] Lower evidence level than SR+MA
-[미검증] SR cluster와 일관된 신호로 보임 (미용·골보존 SST 우월) — 본 review 자체가 아닌 타 SR과의 교차비교이므로 Claude 종합
-[미검증] 단일 review로 의사결정 어렵 — SR (Lin 2022·Ogawa 2022·Velasco 2021)과 종합 필요
+- Narrative synthesis; lower evidence level than the SR+MA pages below
+- [미검증] The direction agrees with the SRs in this wiki (Lin 2022, Ogawa 2022, Velasco 2021); that comparison is the wiki's, not the paper's
 
 ## Related Papers
 - [[immediate-implant/socket-shield/gharpure-2022-socket-shield-conventional-implant-sr-ma]] — SR+MA SST vs conventional
