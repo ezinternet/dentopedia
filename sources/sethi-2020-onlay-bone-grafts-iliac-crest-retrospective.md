@@ -28,7 +28,7 @@ Iliac crest onlay grafts remain viable for large jaw defects where intraoral sou
 - **Institution**: Centre for Implant and Reconstructive Dentistry, London, UK
 
 ## 2. Key Contributions
-- Largest single-center ICG retrospective with up to 23-year follow-up (mean 109 months)
+- Single-center ICG retrospective with up to 23-year follow-up (mean 109 months)
 - Kaplan-Meier estimates: >92.3% survival at 200 months; 82% at 250 months (22 implants remaining)
 - Donor-site morbidity was minimal: seroma in 11/173 patients; all returned to normal function
 - Only 2/190 grafts (1%) failed before implant placement (both successfully retreated)
