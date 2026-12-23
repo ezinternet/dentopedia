@@ -34,7 +34,7 @@
 |---|---|---|---|---|---|
 | shin-ih-2009-... | ✅ | ✅ | narrative-review ✅ | null (학회 자료, 없음) | ✅ |
 | kiriakou-2014-... | ✅ | ✅ | narrative-review ✅ | 10.1186/s40510-014-0058-5 | ✅ |
-| flechner-2011-... | ✅ | ✅ | narrative-review ✅ | 10.4103/0970-1591.91446 | ✅ |
+| flechner-2011-... | ✅ | ✅ | narrative-review ✅ | 10.4103/0970-1591.91447 | ✅ |
 | barraclough-2011-... | ✅ | ✅ | narrative-review ✅ | 10.1097/JTO.0b013e31821b10ab | ✅ |
 | anonymous-nd-... | ✅ | ⚠️ year null | narrative-review ✅ | null (worksheet) | ✅ |
 | shin-wj-2015-... | ✅ | ✅ | narrative-review ✅ | 10.7599/hmr.2015.35.1.9 | ✅ |
