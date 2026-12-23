@@ -2,7 +2,7 @@
 title: "Effectiveness of the socket shield technique in reducing buccal bone plate resorption: a systematic review"
 authors: Stefano Oliva, Maurizio D'Amario, et al.
 year: 2023
-doi: 10.5051/jpis.2203780189
+doi: 10.5051/jpis.2201780089
 journal: Journal of Periodontal & Implant Science 53(2):99-?
 category: [immediate-implant/socket-shield]
 pdf_path: /Users/oracleneo/llm-wiki/papers/oliva-2023-socket-shield-buccal-bone-preservation-sr.pdf
