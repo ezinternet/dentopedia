@@ -24,7 +24,7 @@ Cross-sectional survey of 658 South Korean dentists (2012–2013) linked to the 
 
 Mean annual effective dose was 0.18 mSv (male) and 0.13 mSv (female) — below 1% of the 20 mSv/year occupational limit — with panoramic radiography the most frequently performed procedure; female dentists in provincial areas had significantly higher cumulative doses than metropolitan counterparts.
 
-Dental radiation work under standard shielded-room conditions poses minimal occupational risk, but geographic and behavioral disparities suggest that rural/provincial settings warrant more active radiation protection monitoring.
+Average recorded doses were well below the occupational limit; higher doses among female dentists in provincial areas suggest where monitoring could focus (our inference; the abstract does not assess health risk).
 
 ## 세줄요약
 
@@ -40,7 +40,7 @@ Kim et al. surveyed 658 South Korean dentists (April 2012–May 2013) and linked
 
 ## Key Contributions
 
-- First large-scale Korean cohort linking dentist survey to National Dose Registry
+- Korean survey of 658 dentists linked to National Dose Registry
 - Confirms panoramic radiography as the dominant radiation procedure in Korean dental practice
 - Establishes Korean baseline: 0.13–0.18 mSv/y, substantially lower than the 20 mSv limit
 - Identifies geographic disparity: provincial female dentists receive higher doses
