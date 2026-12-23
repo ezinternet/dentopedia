@@ -20,17 +20,17 @@ relations:
 
 In vitro study (n=19 implants in fresh cow ribs) simultaneously measuring insertion torque (IT), Osstell ISQ, and directly observed implant micromotion under 100 N load via Questar microscope (2 µm resolution).
 
-ISQ vs micromotion: inverse linear (perpendicular r=0.91, R²≈0.83; parallel r=0.86, R²=0.74; both p<0.0001); IT vs micromotion: inverse exponential (R²=0.78, p<0.0001) with a threshold at ~30–34 N·cm below which micromotion escalates steeply; IT vs ISQ: direct significant correlation (R²=0.73 perpendicular, 0.62 parallel).
+ISQ vs micromotion: inverse linear (perpendicular r=0.91, R²=0.82; parallel r=0.86, R²=0.74; both p<0.0001); IT vs micromotion: inverse exponential (R²=0.78, p<0.0001) with a threshold at ~30–34 N·cm below which micromotion escalates steeply; IT vs ISQ: direct significant correlation (R²=0.73 perpendicular, 0.62 parallel).
 
-ISQ is a stronger linear predictor of micromobility than IT alone; the ~34 N·cm IT threshold provides a biomechanical rationale for minimum torque guidelines in immediate-loading protocols.
+ISQ is a stronger linear predictor of micromobility than IT alone; the curve flattens above ~34 N·cm, yet only 11.57 N·cm (or ISQ 57) was enough to keep micromotion under 150 µm at 100 N, so the study does not itself set a minimum torque for immediate loading.
 
 ## 세줄요약
 
 체외 연구(n=19, Klockner Essential Cone 임플란트, 소갈비뼈): 같은 시편에서 삽입 토크(IT)·Osstell ISQ·100 N 부하 하 미세운동을 Questar 현미경(2 µm 분해능)으로 동시 측정.
 
-수직 ISQ vs 미세운동: 역 선형(r=0.91, R²≈0.83, p<0.0001), 수평 r=0.86; IT vs 미세운동: 역 지수 곡선(R²=0.78), 30–34 N·cm 임계값 미만 급증; IT vs ISQ: 직접 유의 상관(R²=0.73 수직, 0.62 수평).
+수직 ISQ vs 미세운동: 역 선형(r=0.91, R²=0.82, p<0.0001), 수평 r=0.86; IT vs 미세운동: 역 지수 곡선(R²=0.78), 30–34 N·cm 임계값 미만 급증; IT vs ISQ: 직접 유의 상관(R²=0.73 수직, 0.62 수평).
 
-ISQ는 IT보다 미세운동의 더 강력한 선형 예측인자이며, 34 N·cm IT 임계값은 즉시 부하 최소 토크 지침의 생체역학적 근거를 제공함.
+ISQ는 IT보다 미세운동의 더 강력한 선형 예측인자이며, 곡선은 약 34 N·cm 위에서 완만해지지만 100 N에서 미세운동 150 µm 이하는 11.57 N·cm(또는 ISQ 57)로도 충족되어, 이 연구가 즉시 부하의 최소 토크를 정해 주지는 않음.
 
 ## Summary
 
@@ -59,7 +59,7 @@ Brizuela-Velasco et al. (2015) conducted an in vitro study using 19 Klockner Ess
 
 | Correlation | r or R² | Shape | p |
 |---|---|---|---|
-| Perpendicular ISQ vs micromotion | r=0.91, R²≈0.83 | Inverse linear | <0.0001 |
+| Perpendicular ISQ vs micromotion | r=0.91, R²=0.82 | Inverse linear | <0.0001 |
 | Parallel ISQ vs micromotion | r=0.86, R²=0.74 | Inverse linear | <0.0001 |
 | IT vs micromotion | R²=0.78 | Inverse exponential | <0.0001 |
 | IT vs perpendicular ISQ | R²=0.73 | Direct linear | <0.0001 |
@@ -72,7 +72,7 @@ Brizuela-Velasco et al. (2015) conducted an in vitro study using 19 Klockner Ess
 | Parallel ISQ | 72.0 (6.5) | 59–83 |
 | Micromotion (µm) | 68.2 (44.3) | 14.6–164 |
 
-Key threshold: IT < 30 N·cm → micromotion escalates steeply; IT > 34 N·cm → each +1 N·cm ≈ −1 µm micromotion (diminishing returns near-plateau).
+Key threshold: IT < 30 N·cm → micromotion escalates steeply; IT > 34 N·cm → each +1 N·cm ≈ −1 µm micromotion (diminishing returns near-plateau). Micromotion of 150 µm corresponded to ISQ 57 and IT 11.57 N·cm.
 
 ## Related Papers
 
