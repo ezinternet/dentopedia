@@ -133,7 +133,7 @@ LLM-Wiki 세정·소독 **36편 합성** (2026-07-11 refresh — 34편 버전에
 
 | Confidence | 출처 | 결론 |
 |---|---|---|
-| **sr+ma (in-vitro)** | [[endodontics/irrigation/paixao-2022-sonic-ultrasonic-activation-sr-ma]] | **음파 (Sonic)가 근첨 1/3 도말층 제거 우수** (SMD −0.48, p=0.03); **초음파 (PUI)는 중간·근첨 1/3 push-out 결합강도 우수**; 치관부 동등 |
+| **sr+ma (in-vitro)** | [[endodontics/irrigation/paixao-2022-sonic-ultrasonic-activation-sr-ma]] | **음파 (Sonic)가 근첨 1/3 도말층 제거 우수** (MD −0.48, p=0.03); **초음파 (PUI)는 중간·근첨 1/3 push-out 결합강도 우수**; 치관부 동등 |
 | **sr+ma (in-vitro)** | [[endodontics/irrigation/zhou-2021-xpf-pui-medicament-removal-sr-ma]] | Ca(OH)₂ 제거: **PUI > XP-Endo Finisher** (OR 3.09); **NaOCl+EDTA 병용 시 차이 소실** (OR 1.51); PUI 우위는 2주 드레싱에서 유의 |
 | **narrative-review** | [[endodontics/irrigation/mohammadi-2019-smear-layer-irrigants-review]] | MTAD > EDTA (속도); QMix ≈ EDTA ≈ 말레산; HEBP 최약; **NaOCl 단독은 무기질 제거 불가** |
 
@@ -280,7 +280,7 @@ GentleWave®(GWS)는 광대역 음향주파수 + 근첨 음압 + 연속 유체�
 |---|---|---|
 | **sr+ma (44편)** | [[endodontics/irrigation/agarwal-2024-irrigating-solutions-dentin-microhardness-sr-ma]] | **모든 세정제가 상아질 미세경도 감소**; 측정값은 시험법(하중·접촉시간·절단)에 크게 의존 → 절대값 해석 주의 |
 | **sr (FTIR, 30편)** | [[endodontics/irrigation/elfarraj-2024-irrigants-tooth-dentin-infrared-spectroscopy-slr]] | **NaOCl=유기질(amide) 감소, EDTA=무기질(phosphate) 영향, 글리콜산 > EDTA** |
-| **in-vitro (FTIR+SEM)** | [[endodontics/irrigation/padmakumar-2022-irrigating-solutions-dentin-structure-ftir]] | NaOCl 5.25% 화학변성 최대; **질산은·오존올리브오일이 최소** (실험적 대안); 전 세정제 미세경도 감소 |
+| **in-vitro (FTIR+EDS+SEM)** | [[endodontics/irrigation/padmakumar-2022-irrigating-solutions-dentin-structure-ftir]] | NaOCl 5.25%가 구연산은·오존올리브오일보다 상아질 화학변화 큼 (실험적 대안); 도말층은 구연산은 제거·NaOCl 부분 제거·오존올리브오일 미제거; 미세경도 미측정 |
 | **in-vitro (SEM/EDS)** | [[endodontics/irrigation/nascimento-2015-gel-formulations-residues-dentinal-walls-sem-eds]] | **gel 제형(NaOCl·CHX·EDTA gel) 잔류물이 최종 식염수·초음파 세척 후에도 상아질벽에 남음** |
 
 [확인] 세 갈래가 일관 — 세정제는 화학적 분업(NaOCl 유기질 / EDTA 무기질, Elfarraj 2024)을 하면서 **불가피하게 상아질을 연화**시킨다(Agarwal 2024, Padmakumar 2022). 단 Agarwal 2024는 미세경도 절대값이 측정법 의존적이라 과대해석 경계.
@@ -288,7 +288,7 @@ GentleWave®(GWS)는 광대역 음향주파수 + 근첨 음압 + 연속 유체�
 [미검증] 임상 함의:
 - **농도·접촉시간 절제** — 특히 NaOCl 5.25% 장시간 노출 회피 (Padmakumar 2022)
 - **gel 제형보다 액상 선호** — gel 잔류가 접착·밀폐를 방해할 수 있음 (Nascimento 2015), 액상 NaOCl이 근첨 debris도 적음 (Cruz 2014)
-- 질산은·오존올리브오일·글리콜산은 실험 단계 — 표준 임상 미적용 (Padmakumar 2022, Elfarraj 2024)
+- 구연산은·오존올리브오일·글리콜산은 실험 단계 — 표준 임상 미적용 (Padmakumar 2022, Elfarraj 2024)
 
 ---
 
@@ -356,7 +356,7 @@ GentleWave®(GWS)는 광대역 음향주파수 + 근첨 음압 + 연속 유체�
 | 신규 세정제·활성화 | — | in-vitro 우위, **임상 치유 미입증** (Gupta SR) | 장기 outcome RCT |
 | 내원간 약제 (E. faecalis) | **항생제 페이스트(TAP) > CH 단독** (Ardila SR+MA, 단 pooling n=2) | CH ~99.5%·항염 표준, TAPC/나노 통증, Ledermix 급성 최속 (Shunmugavelu SR) | 약제 head-to-head RCT |
 | 근첨 도달 우선 | **ANP > PUI** (Kumar SR+MA) | 임상 결과 격차 미확정 | 임상 치유 RCT |
-| 도말층 제거 | 음파=근첨 1/3 / PUI=중간 1/3 (Paixao SR+MA) | 부위별 다름 | 부위별 통합 프로토콜 |
+| 도말층 제거 | 음파=근첨 1/3 (Paixao SR+MA; 중간·치관부 유의차 없음) | 부위별 다름 | 부위별 통합 프로토콜 |
 | Ca(OH)₂ 제거 | PUI > XPF, NaOCl+EDTA 시 동등 (Zhou SR+MA) | — | — |
 | 킬레이트제 선택 | EDTA 17% 최우수, HEDP 양립성 (Fortea SR) | 말레산 근첨 우위 (Rao scoping), herbal 미성숙 (Teja SR) | 말레산 임상 RCT |
 | 상아질 손상 | 전 세정제 미세경도↓ (Agarwal SR+MA), NaOCl 유기질/EDTA 무기질 (Elfarraj SR) | gel 잔류 (Nascimento), 농도↓ 권장 (Padmakumar) | 임상 파절률 연관성 |
