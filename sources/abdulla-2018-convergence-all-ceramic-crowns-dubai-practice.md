@@ -2,7 +2,7 @@
 title: "Convergence angles of all-ceramic full crown preparations performed in Dubai private practice"
 authors: Fahad Abdulla, Hassan Khamis, Alexander Milosevic, Moosa Abuzayda
 year: 2018
-doi: 10.4317/jced.55305
+doi: 10.4317/jced.55269
 category: [prosthetic-materials]
 pdf_path: /Users/oracleneo/llm-wiki/papers/abdulla-2018-convergence-all-ceramic-crowns-dubai-practice.pdf
 pdf_filename: abdulla-2018-convergence-all-ceramic-crowns-dubai-practice.pdf
