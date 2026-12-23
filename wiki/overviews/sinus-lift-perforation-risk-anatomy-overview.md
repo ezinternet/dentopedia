@@ -19,7 +19,7 @@ relations:
 > - 범위: 측방창 천공을 술 전에 예측하는 해부·행동 인자(모체 클러스터 2)를 모은 하위 종합. 절 번호는 모체 기준을 유지한다. [확인]
 > - 중격: 상악동당 유병률 33.2%, 환자당 41.0%(Henriques 2022, 62편 SR+MA, 상동 22,460개). 86%가 횡방향이라 표준 측방창 절개선을 가로지른다. 약 3개 상동 중 1개는 변형 접근이 필요하다. [확인]
 > - 중격은 천공 위험을 높인다(Yang 2024, OR 4.03). Nemati 2023 다변량 Cox에서 중격 HR은 8.07이었다. [확인]
-> - 막 낭종(MRC)은 Nemati 2023 다변량 모델에서 HR 27.75로, 같은 모델의 중격보다 강한 해부 예측인자였다. [확인]
+> - 막 낭종(MRC)은 Nemati 2023 다변량 모델에서 HR 27.75로, 점추정치는 중격보다 높았으나 신뢰구간(8.73–88.23)이 겹친다. [확인]
 > - 흡연: Wang 2023 SR+MA(9편, n=1,424)는 OR 1.58을 보고했다. Nemati 2023(고위험 코호트)의 HR 25는 설계와 대상 차이를 반영하므로, 일반화 가능한 쪽은 Wang의 풀링 추정치다. [확인]
 > - 막 두께는 연속적 추세이고 명확한 cutoff가 없다. 천공 막은 얇았고(MD −0.91 mm), 아주 얇거나(<0.5 mm) 아주 두꺼운(>3 mm) 막에서 천공이 많은 U자형 관계가 제안된다(Ke 2024, 11편, 1,841 SFE). [확인]
 > - 잔존 치조능 높이: 천공군이 낮았다(MD −0.89 mm, Ye 2025, 10편, 1,809 SFE). 풀링 천공률은 19.2%다. [확인]
@@ -78,7 +78,7 @@ CBCT-derived and behavioral risk factors converge on a growing list.
 
 ### Mucous retention cysts and multi-factor risk models
 
-- **Mucous retention cyst (MRC).** Nemati 2023 (prospective cohort, n=140) identified MRC as the strongest anatomical perforation predictor: **HR 27.75 (95% CI 8.73–88.23, p<0.001)** — substantially exceeding septa (HR 8.07) in the same model.
+- **Mucous retention cyst (MRC).** Nemati 2023 (prospective cohort, n=140) found the highest anatomical point estimate for MRC: **HR 27.75 (95% CI 8.73–88.23, p<0.001)** — above septa (HR 8.07), though the confidence intervals overlap.
 
 ### Smoking — the dominant modifiable risk factor
 
