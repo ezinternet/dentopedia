@@ -1,8 +1,8 @@
 ---
 title: "Current options concerning the endodontically-treated teeth restoration with the adhesive approach"
-authors: "Marco Aurélio de CARVALHO, Priscilla Cardoso LAZARI, Marco GRESNIGT, Altair Antoninha DEL BEL CURV, Pascal MAGNE"
-year: 2020
-doi: "10.xxxx/xxxxx"
+authors: "Marco Aurélio de CARVALHO, Priscilla Cardoso LAZARI, Marco GRESNIGT, Altair Antoninha DEL BEL CURY, Pascal MAGNE"
+year: 2018
+doi: "10.1590/1807-3107bor-2018.vol32.0074"
 category: [post-and-core]
 pdf_path: /Users/oracleneo/llm-wiki/papers/carvalho-2020-endodontically-treated-teeth-restoration-adhesive-approach.pdf
 pdf_filename: carvalho-2020-endodontically-treated-teeth-restoration-adhesive-approach.pdf
@@ -17,7 +17,7 @@ Directly engages [[post-and-core/naumann-2017-ferrule-first-post-second-systemat
 
 This critical review surveys current evidence on adhesive approaches for restoring endodontically treated teeth (ETT) with and without extensive coronal tissue loss, examining partial versus full coverage, ferrule effect, post type influence on catastrophic failures, and postless alternatives including endocrowns and postless build-ups.
 
-Preservation of remaining tooth structure is paramount; the presence of a 1.5-2 mm ferrule improves fracture resistance, while partial restorations show comparable survival to full crowns (94-100% vs 91.9-100%), and randomized trials with PFM crowns demonstrate post placement improves retention but adhesive approaches with bonded ceramics may render posts unnecessary.
+Preservation of remaining tooth structure is paramount; the presence of a 1.5-2 mm ferrule improves fracture resistance, while partial restorations show comparable survival to full crowns (91.9-100% vs 94-100%), and randomized trials with PFM crowns demonstrate post placement improves retention but adhesive approaches with bonded ceramics may render posts unnecessary.
 
 Clinical evidence remains contradictory: in vitro studies favor postless approaches with bonded ceramic crowns to reduce catastrophic failures, but RCTs using PFM crowns show higher success with posts (84% cast vs 95% fiber post over 4 years), highlighting that restoration type (cemented vs bonded) critically influences outcomes and more clinical studies on modern adhesive postless techniques are needed.
 
@@ -25,14 +25,14 @@ Clinical evidence remains contradictory: in vitro studies favor postless approac
 
 본 종설은 근관치료된 치아 (Endodontically Treated Teeth, ETT)의 접착 수복에 관한 현재 지식을 조사하였으며, 부분 피개 대 완전 피개, 페룰 효과, 포스트 종류가 치명적 파절에 미치는 영향, 엔도크라운 및 포스트 없는 코어 축성 (postless build-up)과 같은 무포스트 대안을 검토하였다.
 
-잔존 치아 구조의 보존이 가장 중요하며, 1.5-2 mm 페룰의 존재는 파절 저항성을 향상시키고, 부분 수복물은 완전관과 유사한 생존율을 보였으며 (94-100% 대 91.9-100%), PFM 크라운을 사용한 무작위 임상시험에서는 포스트 식립이 유지력을 향상시켰으나 접착성 세라믹을 사용한 접근법에서는 포스트가 불필요할 수 있음을 시사하였다.
+잔존 치아 구조의 보존이 가장 중요하며, 1.5-2 mm 페룰의 존재는 파절 저항성을 향상시키고, 부분 수복물은 완전관과 유사한 생존율을 보였으며 (91.9-100% 대 94-100%), PFM 크라운을 사용한 무작위 임상시험에서는 포스트 식립이 유지력을 향상시켰으나 접착성 세라믹을 사용한 접근법에서는 포스트가 불필요할 수 있음을 시사하였다.
 
 임상 근거는 여전히 상반된데, 시험관 연구는 접착성 세라믹 크라운과 무포스트 접근법이 치명적 파절을 감소시킨다고 보는 반면, PFM 크라운을 사용한 RCT는 포스트 식립이 더 높은 성공률을 보였으며 (4년간 주조포스트 84% 대 섬유포스트 95%), 이는 수복물 유형 (시멘트형 대 접착형)이 결과에 결정적 영향을 미침을 강조하며, 현대 접착 무포스트 기법에 관한 추가 임상 연구가 필요함을 시사한다.
 
 ## 1. Document Information
 
-- Journal: Not reported
-- DOI: 10.xxxx/xxxxx
+- Journal: Brazilian Oral Research 2018;32(suppl):e74 (the file name keeps "2020")
+- DOI: 10.1590/1807-3107bor-2018.vol32.0074
 - PMID: Not reported
 - Registration: Not reported
 - Funding: National Council for Scientific and Technological Development (CNPq grants 150054/2018-1 to M.A.C)
@@ -41,7 +41,7 @@ Clinical evidence remains contradictory: in vitro studies favor postless approac
 ## 2. Key Contributions
 
 - Preservation of coronal tooth structure is paramount for ETT survival; 1.5-2 mm ferrule significantly improves fracture resistance and lowers impact of post-and-core systems.
-- Partial adhesive restorations (direct composite, indirect onlays) show comparable survival to full crowns (94-100% vs 91.9-100%) for ETT with minimal to moderate tissue loss, challenging the need for full crown preparation.
+- Partial adhesive restorations (direct composite, indirect onlays) show comparable survival to full crowns (91.9-100% vs 94-100%) for ETT with minimal to moderate tissue loss, challenging the need for full crown preparation.
 - Post placement does not improve fatigue resistance of posterior teeth with ferrule and is associated with more catastrophic root fractures in vitro; postless approaches show more favorable failure modes.
 - Endocrowns represent a promising conservative alternative for posterior ETT, with 90-95% survival in short-term reports and up to 99% success over 44.7 months for lithium disilicate.
 - Clinical evidence is contradictory: RCTs with PFM crowns show posts improve survival (84% cast vs 95% fiber post at 4 years; up to 50% crown dislodgment without posts), but studies with bonded ceramic crowns favor postless approaches.
