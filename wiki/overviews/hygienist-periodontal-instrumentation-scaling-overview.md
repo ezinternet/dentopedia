@@ -2,44 +2,47 @@
 title: "Overview: Hygienist-Delivered Scaling & Periodontal Instrumentation — Effectiveness, Operator Ergonomics, Aerosols, and Chairside Safety"
 category: overviews
 evidence_level: synthesis
-date: 2026-07-20
+date: 2026-12-24
 tags: [periodontal-instrumentation, dental-hygienist, scaling-root-planing, non-surgical-periodontal-therapy, ergonomics, musculoskeletal-disorder, ultrasonic-scaler, aerosol, infection-control, overview]
 ---
 
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - **논지(thesis)**: 치위생사(Dental Hygienist, DH) 스케일링·치주기구조작(periodontal instrumentation)을 14편으로 **네 전선(front)**에서 종합 — ①효과성·적응증(indication), ②술자의 몸(ergonomics·근골격계질환), ③에어로졸·감염관리, ④체어사이드 안전 2건(항응고·교정브라켓). "스케일링" 한 단어에 서로 다른 임상질문 네 개가 겹쳐 있다.
+> - **논지(thesis)**: 치위생사(Dental Hygienist, DH) 스케일링·치주기구조작(periodontal instrumentation)을 19편으로 **네 전선(front)**에서 종합 — ①효과성·적응증(indication), ②술자의 몸(ergonomics·근골격계질환), ③에어로졸·감염관리, ④체어사이드 안전·편안함 4건(항응고·교정브라켓·마취·피하기종). "스케일링" 한 단어에 서로 다른 임상질문 네 개가 겹쳐 있다.
 > - **적응증 경계가 최우선**: 저위험 건강 성인의 **루틴 스케일링·폴리싱(routine scale & polish)**은 치은염·치주낭깊이(Probing Pocket Depth, PPD)·삶의질에 이득이 거의 없음(치석만 소폭↓; Cochrane 고신뢰도, RCT 2편·n=1,711) — 반면 진단된 치주염의 **치료적 스케일링·치근활택술(Scaling and Root Planing, SRP)**은 크고 임상적으로 의미 있는 이득. 이 둘을 뭉뚱그리면 안 된다.
 > - **효과성은 실제 진료로 일반화됨**: DH 95명(클리닉 59곳)이 실제 진료에서 낸 치주낭 폐쇄율 **~69–72%**가 효능시험(efficacy) 벤치마크와 일치; 환자교육 선행 1회 시술(Guided Periodontal Infection Control, GPIC)이 다회 내원 SRP와 **비열등(non-inferior)**하면서 총 시술시간 **~17%↓**(134 vs 161분).
+> - **[2026-12-24 추가] 기대 효과의 크기**: SRP 단독의 임상부착수준(Clinical Attachment Level, CAL) 개선은 평균 약 0.5 mm(중등도 확실성), 보조제를 더해도 0.2–0.6 mm 추가(Smiley 2015, ADA, 72편, 초록만) — 치주낭 폐쇄율과 함께 설명할 것.
+> - **[2026-12-24 추가] 장비보다 술식 충실도**: 감독받는 학생이 시술해도 바이오필름 유도 치료(Guided Biofilm Therapy, GBT)와 통상 SRP의 폐쇄율이 같았고(91.1% vs 90.9%), 시간만 GBT가 짧았다(사분악당 30.3 vs 34.6분; Cyris 2024, n=60).
 > - **비반응 예측인자**: 흡연(승산비 Odds Ratio, OR 0.56)·고령(OR 0.97/년)·구치(molar, OR 0.41)·기저 PPD(OR 0.33/mm)가 폐쇄 확률을 독립적으로 낮춤 → 금연상담·과잉시술 회피의 근거(treatment group 자체는 유의차 없음).
 > - **술기 습득은 빠름**: 8.5시간 사전임상 교육만으로 학생이 타이포던트(typodont)에서 숙련 DH 수준(치면세정률 67.4%)에 도달(gartenmann, 초록만 확보).
 > - **실제 임상은 병용**: 유럽치주과학연맹(European Federation of Periodontology, EFP) 회원 2,008명 중 **94.4%가 손기구+기계식 병용**(Gracey 큐렛 + 초음파) — hand-vs-ultrasonic 이분법이 아님; 단 기구 마모 점검은 <50%로 품질관리 공백.
 > - **술자 부담은 실재하며 과소관리됨**: 압전형 초음파 스케일러 측방력이 권장 상한 **0.5 N을 경질치석에서 시술시간의 54–56% 초과**(숙련자도; 힘은 치석 경도가 결정, 직종 무관·수직성분 우세) — 의원성(iatrogenic) 치근 손상과 술자 근피로를 동시에 시사.
 > - **설계로 완화 가능(단 근거는 초기)**: 적응형(adaptive) 손잡이·부착식 실리콘 슬리브가 표면근전도(surface Electromyography, sEMG) 근작업량↓·편안함/피로도↑·촉각 보존 — 그러나 전부 typodont/pilot(n=10–20). **근골격계질환(Musculoskeletal Disorder, MSD) 보유 자체**가 기구와 무관하게 근작업량 ~2배·피로도 ~99% 악화(wink)로 최대 변수.
 > - **에어로졸: 기구 유무보다 종류·위치가 결정**: 초음파 물방울 >99%가 12–200 µm·>65%가 <1 m/s; 포집효율 구강외국소흡인(Extraoral Local Extractor, ELE) 96% > 고용량흡인(High-Volume Evacuation, HVE) 88% > 타액흡입기 63%, 단 노즐 14→18 cm에 96→56%로 급락; **능동추종형(dynamic) > 고정형(static)**; 하이스피드 핸드피스가 스케일러보다 입자 3.4배; 구강외흡인의 주 이득은 **보조인력 보호**(오염원은 타액 아닌 수관물 시사).
+> - **[2026-12-24 추가] 마취와 피하기종**: 주사 마취가 치주낭 내 도포 젤보다 통증 강도(P=.03)와 추가 마취(P<.0001)가 적지만 환자 선호는 차이 없음(P=.09; Wambier 2017, RCT 6편). 치은연하 에어폴리싱은 5 mm 낭에서도 피하기종으로 3일 입원한 증례가 있어(Hussein 2026, n=1) 시술 중 갑작스러운 부종·염발음이 있으면 즉시 중단.
 > - **체어사이드 안전 2건**: (항응고) 비타민K길항제(VKA) 203초·이중항혈소판요법(Dual Antiplatelet Therapy, DAPT) 190초로 출혈시간 최장이나 **거즈 압박만으로 전원 지혈 → 스케일링 전 중단 불필요**(pesce); (교정) 초음파가 베이스 작은 설측브라켓 전단결합강도를 임상 최소치(6–8 MPa) 밑으로 떨어뜨림 → 소형 설측브라켓 주변 초음파 시간·압력 최소화(scribante).
 > - **근거 등급 주의**: 최강은 lamont(Cochrane 고신뢰)·tomasi(대규모 effectiveness RCT); **vadvadgi는 본문 서술 수치와 표 수치가 불일치**(표에 "illustrative purposes only" 명시, Methods 미기재)로 점추정치를 신뢰해 인용 불가; 술자측 근거(ergonomics·force·aerosol)는 대부분 typodont·bench·pilot로 외적타당도 공백.
 
 ## Three-line Summary
 
-Synthesis of 14 papers on hygienist-delivered scaling and periodontal instrumentation across four fronts — effectiveness/indication, operator ergonomics, aerosol/infection control, and two chairside adjuncts. The central indication boundary: routine scale-and-polish confers little or no periodontal benefit in low-risk healthy adults (Lamont Cochrane, high certainty, n=1711), whereas therapeutic SRP in diagnosed periodontitis produces large, real-world-reproducible benefit (Tomasi, 95 hygienists, ~69–72% pocket closure, non-inferior to multi-visit protocols at ~17% less chair time).
+Synthesis of 19 papers on hygienist-delivered scaling and periodontal instrumentation across four fronts — effectiveness/indication, operator ergonomics, aerosol/infection control, and chairside safety and comfort. The central indication boundary: routine scale-and-polish confers little or no periodontal benefit in low-risk healthy adults (Lamont Cochrane, high certainty, n=1711), whereas therapeutic SRP in diagnosed periodontitis produces large, real-world-reproducible benefit (Tomasi, 95 hygienists, ~69–72% pocket closure, non-inferior to multi-visit protocols at ~17% less chair time).
 
 On the operator side, piezoelectric scaling force exceeds the recommended 0.5 N ceiling 54–56% of the time on hard calculus even for experienced clinicians (Stutzer), and hygienist musculoskeletal-disorder burden is high — adaptive handles and add-on silicone sheaths reduce sEMG muscle work and improve comfort while preserving tactile feedback (Lin, Wink, Dang), though all operator-side evidence is typodont/bench/pilot scale.
 
-For aerosols, device type and positioning govern droplet escape more than mere suction presence (dynamic HVE/ELE outperform static/low-volume; ELE efficiency falls 96%→56% over a 4 cm nozzle shift; Ou, Piela, Senpuku); two adjuncts round it out — continue anticoagulants/antiplatelets for scaling (gauze pressure suffices despite 3–4× bleeding time; Pesce), and limit ultrasonic exposure on small-base lingual orthodontic brackets to avoid bond failure (Scribante).
+For aerosols, device type and positioning govern droplet escape more than mere suction presence (dynamic HVE/ELE outperform static/low-volume; ELE efficiency falls 96%→56% over a 4 cm nozzle shift; Ou, Piela, Senpuku); chairside points round it out — injected anaesthetic controls SRP pain better than pocket gel without a clear patient preference (Wambier), subgingival air polishing carries a rare emphysema risk (Hussein), continue anticoagulants/antiplatelets for scaling (gauze pressure suffices despite 3–4× bleeding time; Pesce), and limit ultrasonic exposure on small-base lingual orthodontic brackets to avoid bond failure (Scribante).
 
 ## 세줄요약
 
-치위생사 스케일링·치주기구조작 14편을 네 전선 — 효과성·적응증, 술자 인체공학, 에어로졸·감염관리, 체어사이드 안전 2건 — 으로 종합. 핵심 적응증 경계: 저위험 건강 성인의 루틴 스케일링·폴리싱은 치주 이득이 거의 없으나(Lamont, Cochrane 고신뢰, n=1,711), 진단된 치주염의 치료적 스케일링·치근활택술(SRP)은 크고 실제 진료에서 재현되는 이득(Tomasi, DH 95명, 치주낭 폐쇄 ~69–72%, 다회 내원 대비 비열등·시술시간 ~17%↓).
+치위생사 스케일링·치주기구조작 19편을 네 전선 — 효과성·적응증, 술자 인체공학, 에어로졸·감염관리, 체어사이드 안전·편안함 — 으로 종합. 핵심 적응증 경계: 저위험 건강 성인의 루틴 스케일링·폴리싱은 치주 이득이 거의 없으나(Lamont, Cochrane 고신뢰, n=1,711), 진단된 치주염의 치료적 스케일링·치근활택술(SRP)은 크고 실제 진료에서 재현되는 이득(Tomasi, DH 95명, 치주낭 폐쇄 ~69–72%, 다회 내원 대비 비열등·시술시간 ~17%↓).
 
 술자측: 압전형 초음파 스케일링 힘이 경질치석에서 권장 상한 0.5 N을 시술시간의 54–56% 초과(숙련자도; Stutzer); DH의 근골격계질환 부담이 크며 적응형 손잡이·부착 실리콘 슬리브가 표면근전도 근작업량↓·편안함↑·촉각 보존(Lin·Wink·Dang) — 단 전부 typodont·bench·pilot 규모.
 
-에어로졸은 흡인 유무보다 기구 종류·위치가 escape를 결정(능동추종형 HVE/ELE > 고정형·저용량; ELE 노즐 4 cm 이동에 96→56%; Ou·Piela·Senpuku); 두 부가 안전: 스케일링 시 항응고·항혈소판 유지(출혈시간 3–4배여도 거즈 압박으로 충분; Pesce), 소형 설측 교정브라켓 주변 초음파 최소화로 탈락 방지(Scribante).
+에어로졸은 흡인 유무보다 기구 종류·위치가 escape를 결정(능동추종형 HVE/ELE > 고정형·저용량; ELE 노즐 4 cm 이동에 96→56%; Ou·Piela·Senpuku); 체어사이드: 주사 마취가 치주낭 젤보다 통증을 더 줄이나 선호는 비슷(Wambier), 치은연하 에어폴리싱의 드문 피하기종(Hussein), 스케일링 시 항응고·항혈소판 유지(출혈시간 3–4배여도 거즈 압박으로 충분; Pesce), 소형 설측 교정브라켓 주변 초음파 최소화로 탈락 방지(Scribante).
 
-## Why these 14 papers belong together
+## Why these 19 papers belong together
 
-The topic sweep was "치위생사 스케일링 술기" — dental-hygienist scaling technique. But "scaling" is not one clinical question; it is at least four, and these papers separate cleanly along them. **Front 1 (effectiveness & indication)** asks whether hygienist instrumentation works and *when it is even indicated*. **Front 2 (the instrument–hand interface)** asks what the same stroke costs the operator's body and the patient's root surface, through the shared currency of **applied force**. **Front 3 (aerosols)** asks what the stroke releases into the room. **Front 4** collects two narrow but common chairside-safety questions a hygienist actually faces — a patient on anticoagulants, and a patient in lingual orthodontic appliances. Read together they describe the full envelope around a single scaling appointment: *does it help, does it hurt (operator or tissue), does it contaminate, and what breaks it.*
+The topic sweep was "치위생사 스케일링 술기" — dental-hygienist scaling technique. But "scaling" is not one clinical question; it is at least four, and these papers separate cleanly along them. **Front 1 (effectiveness & indication)** asks whether hygienist instrumentation works and *when it is even indicated*. **Front 2 (the instrument–hand interface)** asks what the same stroke costs the operator's body and the patient's root surface, through the shared currency of **applied force**. **Front 3 (aerosols)** asks what the stroke releases into the room. **Front 4** collects narrow but common chairside questions a hygienist actually faces — a patient on anticoagulants, a patient in lingual orthodontic appliances, how to numb the pocket, and what to do when tissue swells during air polishing. Read together they describe the full envelope around a single scaling appointment: *does it help, does it hurt (operator or tissue), does it contaminate, and what breaks it.*
 
 A running theme across Fronts 2–3 is an **external-validity gradient**: the effectiveness evidence (Front 1) is anchored by a Cochrane review and a 615-patient real-world RCT, whereas most operator- and aerosol-side data come from typodont manikins, bench rigs, and n=10–20 pilots. That gradient should calibrate how hard each finding is pushed into practice.
 
@@ -66,6 +69,11 @@ A second RCT (n=120, moderate-to-severe disease, India + Saudi Arabia) compared 
 
 > [!warning] Data-quality caveat on the surgery-vs-non-surgical RCT
 > The surgery-vs-non-surgical numbers above must be cited **loosely, not as precise point estimates**. The paper's PMC full text is internally inconsistent: its own narrative Results paragraphs report a *different* set of PPD/CAL/patient-outcome values than its Tables 1–3, the tables are captioned "arbitrary and for illustrative purposes only," the Methods section leaves template placeholders unfilled, and **no between-group p-values or confidence intervals are reported** despite the stated statistical plan. Use it for the *direction* of the trade-off (surgery a bit more reduction, non-surgical better tolerated) — not for the exact millimetres.
+
+### How large is the benefit, and does the device change it? (added 2026-12-24)
+
+- **Size of the effect.** An ADA expert-panel meta-analysis (72 articles, trials of at least 6 months; abstract-only here) put the average attachment gain from SRP alone at **about 0.5 mm** (moderate certainty), with adjuncts adding 0.2–0.6 mm. This does not conflict with Tomasi's ~70% pocket closure: a mean across all sites hides large gains at some of them [inference]. Quote both, because "0.5 mm" alone undersells the result and "70% closed" alone oversells it.
+- **Device choice.** In a split-mouth RCT of 60 patients with stage III/IV periodontitis, treated by supervised dental students, Guided Biofilm Therapy (erythritol air polishing plus ultrasonic) and conventional SRP reached the same pocket closure (**91.1% vs 90.9%** of sites at PPD ≤4 mm). GBT was quicker (**30.3 vs 34.6 min per quadrant**, p<0.001) and pain was the same. The stricter endpoint, closed *and* not bleeding, was only 11.5% vs 11.2% among diseased sites. A systematic review that includes this trial (5 RCTs, n=231, very low certainty; [[periodontics/non-surgical-instrumentation/yein-2026-guided-biofilm-therapy-periodontal-efficacy-sr]]) also found no consistent clinical superiority. The sibling air-polishing overview covers that debate in full; the point here is that inexperienced operators got equal results with either protocol.
 
 ### Skill is acquired fast; real practice combines modalities
 
@@ -107,11 +115,13 @@ Ultrasonic scaling is an aerosol-generating procedure (AGP). Three studies conve
 - **Suction-device taxonomy (manikin, real-time particle sensors)**: across ultrasonic scaling *and* high-speed handpiece use, **every** suction device beat no-suction (p<0.001), but only **dynamic (instrument-following) high-volume devices — standard HVE, Purevac® — brought counts to near/below background**, while **static/hands-free devices (DryShield®, ReLeaf™) and standard low-volume suction left periodic particle "spikes"** at the labial/incisal regions. Also useful: without suction, the **high-speed handpiece generated 3.4× more particles/min than the ultrasonic scaler** — the scaler is not the worst offender in a restorative-plus-hygiene practice.
 - **Biological endpoint + who is protected (field study, 3 volunteers)**: measuring ATP (RLU) and CFU rather than particle counts, both oral suction and oral+extraoral suction cut contamination vs. none, but **extraoral suction's distinct added benefit appeared specifically at the position behind-and-left of the chair head — where a right-handed operator's chairside assistant stands**. Oral-bacteria (BHI) plates showed no group differences while waterline-favoring (R2A) plates did, implying the simulated-scaling droplets were **dominated by ultrasonic-scaler waterline water, not saliva**. So extraoral suction's main role is **protecting the assistant**, and waterline quality (see the infection-control overview) partly governs what the aerosol even contains.
 
-**Boundary**: all three are simulation/field studies on manikins or non-scaling volunteers; none demonstrates reduced *infection* (only reduced particles/contamination), and inter-operator and patient factors (saliva, breathing, coughing) are largely untested.
+- **Professional guidance**: the joint Canadian and American dental hygienists' position paper (78 studies, 2012–2022; abstract-only here) supports combined eyewear, mask and face shield, evacuation devices, and adequate ventilation. It reports that mouthrinses lower bacterial contamination but have limited effect on SARS-CoV-2, and that evidence on hygienist–patient transmission is itself limited. It gives no pooled effect sizes, so it backs the layered approach without ranking the devices.
 
-## Front 4 — Two chairside safety adjuncts
+**Boundary**: the three device studies are simulation/field studies on manikins or non-scaling volunteers; none demonstrates reduced *infection* (only reduced particles/contamination), and inter-operator and patient factors (saliva, breathing, coughing) are largely untested.
 
-Two single-paper angles don't fit the fronts above but are exactly the kind of question a hygienist meets in a routine chair.
+## Front 4 — Chairside safety and comfort
+
+Four single-paper angles don't fit the fronts above but are exactly the kind of question a hygienist meets in a routine chair.
 
 ### Anticoagulated/antiplatelet patients — do not interrupt therapy for scaling
 
@@ -132,11 +142,19 @@ The clinically decisive result: **VKA and DAPT bleeding times were 3–4× contr
 
 An in-vitro study (200 bovine incisors) tested whether ultrasonic instrumentation (Mini Piezon G1 tip, 8 W, 15 s/side) weakens orthodontic bracket bonds. **Ultrasonic instrumentation significantly reduced shear bond strength in the three small-base lingual brackets (TTR, Idea, 2D; p<0.05) — some values falling below the clinically accepted 6–8 MPa minimum — while the large-base lingual bracket (STB) and the vestibular control (Victory) were unaffected.** Bracket base/mesh area correlated linearly with the magnitude of the drop, and ultrasonic instrumentation also raised the adhesive remnant index (more adhesive left on the bracket). The takeaway is procedural, not prohibitive: **minimize ultrasonic time/pressure directly on the bases of small-mesh lingual brackets**, rather than avoiding ultrasonic scaling in orthodontic patients. Limits: bovine (not human) enamel and a single tip/power protocol.
 
+### Pain control during SRP — injection vs pocket gel (added 2026-12-24)
+
+A meta-analysis of 6 RCTs in adults found **injected anaesthetic gave lower pain intensity (P=.03) and less need for rescue anaesthetic (P<.0001)** than intrapocket topical gel. The risk of having any pain was similar and patient preference did not differ (P=.09). Pocket gel is therefore a reasonable first offer for needle-averse patients, with injection available if it falls short; deep or tender sites favour starting with injection [inference]. Who may inject depends on local scope-of-practice rules.
+
+### Subcutaneous emphysema from subgingival air polishing — rare, but know the sign (added 2026-12-24)
+
+One case report describes facial emphysema after glycine air polishing with a subgingival nozzle in a **5 mm pocket** without bleeding or suppuration, during supportive therapy. The patient had periorbital and cheek swelling, stayed in hospital for 3 days with antibiotics, and recovered fully. A single case gives no incidence. It does show that a quiet pocket is not a guarantee: follow the nozzle's depth and pressure instructions, and stop at once if sudden swelling or crepitus appears.
+
 ## Cross-cutting tensions & how confidently to cite
 
 1. **"Scaling" is four questions, not one.** The single biggest interpretive risk is conflating routine prophylaxis (Lamont: little benefit in low-risk healthy adults) with therapeutic SRP (Tomasi/Vadvadgi: large benefit in disease). Match the evidence to the indication.
 2. **Force is the shared root of two harms.** Stutzer shows force is set by calculus hardness and frequently overshoots the safe ceiling; that same overshoot is both an iatrogenic-root-damage driver and an operator-strain driver, which is why the ergonomics papers (handle/sheath) and the tissue-safety literature are two views of one variable.
-3. **Evidence strength is uneven.** High confidence: Lamont (Cochrane, high certainty) and Tomasi (615-patient effectiveness RCT). Low/qualified confidence: Vadvadgi (internal numeric inconsistency — cite direction only), Gartenmann and Laleman (abstract-only ingests), and the entire operator-/aerosol-side set (typodont, bench, n=10–20 pilots; manikins can't confirm infection or long-term MSD outcomes).
+3. **Evidence strength is uneven.** High confidence: Lamont (Cochrane, high certainty) and Tomasi (615-patient effectiveness RCT). Low/qualified confidence: Vadvadgi (internal numeric inconsistency — cite direction only), Gartenmann, Laleman, Smiley, Ghoneim and Hussein (abstract-only ingests; Hussein is one patient), and the entire operator-/aerosol-side set (typodont, bench, n=10–20 pilots; manikins can't confirm infection or long-term MSD outcomes).
 4. **Design mitigations are promising but unproven at the outcome level.** Adaptive handles/sheaths reliably lower *measured strain* on a typodont; none yet shows reduced *MSD incidence* in practice. Sell them as low-risk ergonomic hedges, not proven prevention.
 
 ## Evidence Map
@@ -157,6 +175,11 @@ An in-vitro study (200 bovine incisors) tested whether ultrasonic instrumentatio
 | [[dental-handpiece/senpuku-2021-effects-extraoral-suction-droplets]] | Field study (3 volunteers, ATP/CFU) | 3 · aerosol | Extraoral suction's distinct benefit is at the chairside-assistant position; contamination waterline-water-dominated (BHI ns, R2A significant) |
 | [[drug/anticoagulants/pesce-2024-effect-different-anticoagulants-antiplatelets]] | Cross-sectional (n=93, oral Ivy test) | 4 · bleeding | VKA 203 s / DAPT 190 s longest (3–4× control) but gauze pressure sufficed in every group → don't interrupt therapy for scaling |
 | [[orthodontics/scribante-2017-dental-hygiene-orthodontics-effect]] | In-vitro (200 bovine incisors) | 4 · brackets | Ultrasonic instrumentation drops SBS below the 6–8 MPa minimum for small-base lingual brackets (base area linearly predicts loss); large-base unaffected |
+| [[periodontics/non-surgical-instrumentation/smiley-2015-systematic-review-and-meta-analysis]] | SR+MA (72 articles) — abstract-only | 1 · effectiveness | SRP alone ≈0.5 mm CAL gain (moderate certainty); adjuncts add 0.2–0.6 mm |
+| [[periodontics/non-surgical-instrumentation/cyris-2024-guided-biofilm-therapy-versus-conventional]] | Split-mouth RCT (n=60, student operators) | 1 · device | GBT vs SRP pocket closure 91.1% vs 90.9%; GBT 30.3 vs 34.6 min/quadrant |
+| [[dental-handpiece/ghoneim-2024-aerosol-generating-procedures-control-mitigation]] | CDHA/ADHA position paper (78 studies) — abstract-only | 3 · aerosol | Layered PPE, evacuation and ventilation; transmission evidence limited |
+| [[local-anesthesia/wambier-2017-intrapocket-topical-versus-injected-anesthetic-srp]] | SR+MA (6 RCTs) | 4 · pain | Injection: less pain (P=.03) and rescue (P<.0001); preference no different (P=.09) |
+| [[periodontics/non-surgical-instrumentation/hussein-2026-subcutaneous-emphysema-subgingival-air-polishing-case]] | Case report (n=1) — abstract-only | 4 · emphysema | Facial emphysema after subgingival air polishing of a 5 mm pocket; 3-day admission, full recovery |
 
 ## Evidence Gaps / Open Questions
 
@@ -178,6 +201,8 @@ An in-vitro study (200 bovine incisors) tested whether ultrasonic instrumentatio
 5. **For aerosols, choose and *position* the device.** A dynamic, instrument-following high-volume evacuator (or a correctly positioned high-flow extraoral extractor within ~14 cm) beats static/low-volume options; position matters as much as presence, and extraoral suction's main payoff is protecting the chairside assistant (Ou, Piela, Senpuku). Remember the high-speed handpiece out-aerosolizes the scaler.
 6. **Keep anticoagulants/antiplatelets going for scaling** — even VKA/DAPT bleeding (3–4× control) is controlled by gauze pressure alone; interruption is not warranted for routine hygiene (Pesce).
 7. **Ease off the ultrasonic on small lingual brackets** — reduce time/pressure on small-mesh-base lingual orthodontic brackets to avoid bond strength dropping below the clinical minimum (Scribante).
+8. **Offer a choice of anaesthesia for SRP** — injection controls pain better, pocket gel is less invasive, and patients as a group do not clearly prefer either (Wambier).
+9. **Pick the device on time and comfort, not on expected healing** — GBT and conventional SRP closed the same share of pockets (Cyris). With any subgingival air polishing, stop if sudden swelling or crepitus appears (Hussein).
 
 ## Related Papers
 
