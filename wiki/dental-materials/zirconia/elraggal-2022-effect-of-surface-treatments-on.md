@@ -25,7 +25,7 @@ relations:
 
 ## Three-line Summary
 
-LT zirconia (3Y-TZP, Cercon/Lava, ~1247–1271 MPa) has significantly higher biaxial flexural strength than HT zirconia (4Y-PSZ, Katana/BruxZir, ~813–834 MPa), but HT zirconia demonstrates higher fracture toughness and superior fatigue resistance. Low-pressure APA (50 µm alumina, 0.5 bar) increased flexural strength in all groups except BruxZir, while surface grinding consistently and significantly decreased both flexural strength and fracture toughness across all zirconia types. Cyclic fatigue (10⁶ cycles) further reduced residual strength and Weibull reliability for all materials, with LT zirconia losing proportionally more strength (17–32%) than HT zirconia (11–14%).
+LT zirconia (3Y-TZP, Cercon/Lava, ~1247–1271 MPa) has significantly higher biaxial flexural strength than HT zirconia (4Y-PSZ, Katana/BruxZir, ~813–834 MPa), but HT zirconia demonstrates higher fracture toughness and superior fatigue resistance. Low-pressure APA (50 µm alumina, 0.5 bar) increased flexural strength in all groups except BruxZir, while surface grinding consistently and significantly decreased both flexural strength and fracture toughness across all zirconia types. Cyclic fatigue (10⁶ cycles) further reduced residual strength and Weibull reliability for all materials, with LT zirconia losing proportionally more strength (13–32%) than HT zirconia (11–14%).
 
 ## 세줄요약
 
