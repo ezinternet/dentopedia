@@ -26,7 +26,7 @@ Critical review of PubMed case reports (1978–2020, n=426 screened → 111 rele
 
 Of the 30 entities, 83.3% mimicked chronic apical periodontitis and 16.7% mimicked dentoalveolar abscess; malignant tumors accounted for 43.3%; 68.4% of nonendodontic lesions tested negative on pulp vitality, and swelling did not reliably discriminate endodontic from nonendodontic origin.
 
-Pain, swelling, and pulp response alone cannot reliably exclude a nonendodontic lesion at a periapical radiolucency — a positive pulp vitality test is the strongest (though imperfect) red flag, and should prompt CBCT/biopsy workup before assuming endodontic origin.
+Pain, swelling, and pulp response alone cannot reliably exclude a nonendodontic lesion at a periapical radiolucency — a positive pulp vitality test is a useful but imperfect red flag (positive in only 31.6%; the authors consider clinical tests limited), and should prompt CBCT/biopsy workup before assuming endodontic origin.
 
 ## 세줄요약
 
@@ -34,17 +34,17 @@ PubMed 문헌 비평적 고찰(1978–2020, 426편 스크리닝 → 111편 관�
 
 30개 병소 중 83.3%는 만성 근단치주염을, 16.7%는 치조골 농양을 모방; 악성종양이 전체의 43.3%; 비치성 병소의 68.4%에서 치수생활력검사(Pulp Vitality Test, PVT) 음성이었고, 부종(swelling)은 치성·비치성 감별에 신뢰할 수 있는 지표가 아니었음.
 
-통증·부종·치수 반응만으로는 근단 방사선투과상에서 비치성 병소를 배제하기 부족하며, PVT 양성이 그나마 가장 유용한(그러나 불완전한) 단서로 근관치료 전제 전 CBCT·생검 워크업을 촉발해야 함.
+통증·부종·치수 반응만으로는 근단 방사선투과상에서 비치성 병소를 배제하기 부족하며, PVT 음성도 비치성 병소를 배제하지 못하므로 근관치료를 전제하기 전에 모든 근단 병소를 영상·임상경과와 함께 평가해야 함.
 
 ## Summary
 
-This critical review screened PubMed case reports (1978–2020) for nonendodontic pathological entities reported as clinically or radiographically mimicking, masquerading as, or being misdiagnosed as endodontic periapical lesions (chronic apical periodontitis, periapical granuloma, radicular cyst, or dentoalveolar abscess). From 426 initial hits, 111 relevant case reports were retained, consolidating into 30 distinct nonendodontic entities across five categories: malignant tumors (primary + metastatic, 43.3%), noninflammatory odontogenic lesions (23.1%), nonodontogenic cysts, bone-related lesions, and anatomic defects. Of the 30 entities, 83.3% mimicked chronic apical periodontitis and 16.7% mimicked dentoalveolar abscess. Neither pain nor swelling reliably distinguished endodontic from nonendodontic lesions; the most useful (though imperfect) discriminator was pulp vitality testing — 68.4% of nonendodontic lesions still tested negative (via secondary/coincidental pulp necrosis), but a **positive** pulp response accompanying a periapical radiolucency should raise strong suspicion of nonendodontic origin, since inflammatory endodontic disease requires pulp necrosis.
+This critical review screened PubMed case reports (1978–2020) for nonendodontic pathological entities reported as clinically or radiographically mimicking, masquerading as, or being misdiagnosed as endodontic periapical lesions (chronic apical periodontitis, periapical granuloma, radicular cyst, or dentoalveolar abscess). From 426 initial hits, 111 relevant case reports were retained, consolidating into 30 distinct nonendodontic entities across five categories: malignant tumors (primary + metastatic, 43.3%), noninflammatory odontogenic lesions (23.1%), nonodontogenic cysts, bone-related lesions, and anatomic defects. Of the 30 entities, 83.3% mimicked chronic apical periodontitis and 16.7% mimicked dentoalveolar abscess. Neither pain nor swelling reliably distinguished endodontic from nonendodontic lesions; pulp vitality testing was also limited: 13 of the 19 entities with data (68.4%) tested negative and 6 (31.6%) positive. A positive response with a periapical radiolucency is atypical for endodontic disease (wiki interpretation), but a negative one does not exclude a nonendodontic lesion.
 
 ## Key Contributions
 
 - Catalogs 30 nonendodontic entities (malignancies, odontogenic/nonodontogenic cysts and tumors, bone-related lesions, anatomic defects) documented in the literature as periapical-radiolucency mimickers of endodontic disease.
 - Quantifies pain/swelling/pulp-vitality prevalence across the 30 entities, showing pain and swelling are not discriminating features.
-- Identifies **positive pulp vitality with a periapical radiolucency** as the strongest available red flag for a nonendodontic process — a directly actionable chairside rule.
+- Shows that clinical tests are limited for this distinction, so every periapical lesion needs correlation of tests, imaging and clinical course.
 - Provides a synthesized diagnostic flowchart distinguishing apical-periodontitis-like vs abscess-like nonendodontic presentations.
 
 ## Methodology
@@ -70,5 +70,5 @@ Malignancy subgroup showed the highest pain prevalence (84.6%); metastatic tumor
 ## Related Papers
 
 - [[endodontics/diagnosis/karamifar-2020-endodontic-periapical-lesion-an-overview]] — extends: Karamifar's framework covers etiology/diagnosis/treatment once a periapical lesion is confirmed as endodontic in origin; this review supplies the differential-diagnosis safety net that should be applied one step earlier, to first confirm the radiolucency is actually endodontic before Karamifar's granuloma-vs-cyst framework is even relevant.
-- [[endodontics/diagnosis/yamamoto-silva-2017-chondroblastic-osteosarcoma-mimicking-periapical-abscess]] — a concrete single-case instantiation of one of the 30 catalogued malignant entities (chondroblastic osteosarcoma), directly cited in this review's malignancy table; illustrates the positive-pulp-vitality red flag this review generalizes.
+- [[endodontics/diagnosis/yamamoto-silva-2017-chondroblastic-osteosarcoma-mimicking-periapical-abscess]] — a concrete single-case instantiation of one of the 30 catalogued malignant entities (chondroblastic osteosarcoma), directly cited in this review's malignancy table; a malignant mimic of an endodontic lesion.
 - [[endodontics/diagnosis/asgary-2024-apical-periodontitis-vital-nonvital]] — important caveat: apical periodontitis can also occur with a vital pulp (ALEO), so a positive PVT is suggestive of nonendodontic origin but not fully definitive on its own.
