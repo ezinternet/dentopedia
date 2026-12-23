@@ -1777,3 +1777,51 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-12-23 | pimenta-carvalho-2021-differential-diagnosis-nonodontogenic-endodontic-radiolucent | source-data-issue | Source-fidelity check: "positive pulp test is the best red flag" was a wiki inference |
 | 2026-12-23 | thu-2024-digital-complete-denture-clinical-laboratory | source-data-issue | Source-fidelity check: "first" claims softened |
 | 2026-12-23 | goyal-2026-anthropometric-methods-vertical-dimension-occlusion-sr-ma | source-data-issue | Source-fidelity check: "first" claim softened |
+| 2026-12-23 | avelino-2024-clinical-performance-digitally-fabricated-complete | source-data-issue | Source-fidelity check: superlative or "first" claim not in the original removed |
+| 2026-12-23 | peixoto-2024-coronectomy-benefits-lower-third-molar-sr-ma | source-data-issue | Source-fidelity check: invented 5-12% reoperation rate and 2-3 mm/2 yr migration removed; replaced with OR 0.14 (IAN) and OR 5.38 (reintervention), 42 observational studies, 3,095 patients |
+| 2026-12-23 | pires-2017-late-mandibular-fracture-third-molar-sr | source-data-issue | Source-fidelity check: fracture peak 1-3 weeks corrected to postoperative weeks 2-4; risk profile and treatment rewritten from the abstract |
+| 2026-12-23 | schlichting-2022-ultrathin-cadcam-occlusal-veneers-dental-erosion | source-data-issue | Source-fidelity check: superlative or "first" claim not in the original removed |
+| 2026-12-23 | sorensen-1992-porcelain-veneer-marginal-fidelity-techniques | source-data-issue | Source-fidelity check: etchant not specified in the held text; superlative or "first" claim not in the original removed |
+| 2026-12-23 | costerton-1999-bacterial-biofilms-persistent-infections | source-data-issue | Source-fidelity check: ">50% of bacterial infections are biofilm" is not in the paper; it says more than half of infections in mildly compromised people involve commensal or environmental species |
+| 2026-12-23 | hu-2024-oral-microbiome-bone-related-diseases-homeostasis | source-data-issue | Source-fidelity check: superlative or "first" claim not in the original removed |
+| 2026-12-23 | carvalho-2020-endodontically-treated-teeth-restoration-adhesive-approach | source-data-issue | Source-fidelity check: year (2018), authors and DOI corrected |
+| 2026-12-23 | lempel-2023-lithium-disilicate-vs-resin-composite-7year | source-data-issue | Source-fidelity check: n=91 is patients, not restorations (198); failure pattern corrected |
+| 2026-12-23 | farman-2010-panoramic-ccd-storage-phosphor-film | source-data-issue | Source-fidelity check: year corrected to 2001 and CCD device names corrected; paper does not report PSP bending artifacts |
+| 2026-12-23 | ruiz-2025-handheld-fixed-xray-image-quality-comparison | source-data-issue | Source-fidelity check: superlative or "first" claim not in the original removed |
+| 2026-12-23 | janyavula-2013-wear-polished-glazed-zirconia-enamel | source-data-issue | Source-fidelity check: greatest roughness was on enamel, not veneering porcelain; "roughness predicts wear" removed |
+| 2026-12-23 | kengtanyakich-2020-hydrothermal-degradation-cubic-translucent-zirconia | source-data-issue | Source-fidelity check: superlative or "first" claim not in the original removed |
+| 2026-12-23 | inchingolo-2025-bovine-xenograft-longterm-histological-clinical | source-data-issue | Source-fidelity check: superlative or "first" claim not in the original removed |
+| 2026-12-23 | zhang-2025-platelet-bone-enhancers-dbbm-sinus | source-data-issue | Source-fidelity check: superlative or "first" claim not in the original removed |
+| 2026-12-23 | henriques-2022-maxillary-sinus-septa-prevalence-sr-ma | source-data-issue | Source-fidelity check: largest-estimate claim and "crosses the window" inference removed |
+| 2026-12-23 | malzoni-2021-lprf-schneiderian-membrane-large-perforations | source-data-issue | Source-fidelity check: 9 is the number of perforations, not patients |
+| 2026-12-23 | akbari-2022-maxillary-sinus-mucosal-thickening-ridge-height | source-data-issue | Source-fidelity check: perforation-risk thickness is cited literature, not a study result |
+| 2026-12-23 | schatzle-2001-restoration-margins-periodontal-tissues-26year | source-data-issue | Source-fidelity check: GI p=0.001 (not <0.001); plaque higher at surveys 1-6 only |
+| 2026-12-23 | benavides-reyes-2025-probiotics-periodontitis-ma | source-data-issue | Source-fidelity check: plaque benefit significant only beyond 8 weeks, not larger there |
+| 2026-12-23 | acog-2013-oral-health-care-during-pregnancy | source-data-issue | Source-fidelity check: "most medications safe" and "untreated disease poses greater risk" are not in the opinion |
+| 2026-12-23 | sharma-2022-socket-shield-technique-review-njms | source-data-issue | Source-fidelity check: 18 studies included, survival comparable; complications restated |
+| 2026-12-23 | chen-2009-clinical-esthetic-outcomes-implants-postextraction | source-data-issue | Source-fidelity check: survival >95% in most studies, not all types; recession figures corrected |
+| 2026-12-23 | dutra-2025-customized-healing-abutments-immediate-implants | source-data-issue | Source-fidelity check: non-significant secondary outcomes stated |
+| 2026-12-23 | nechita-2026-guided-provisionalization-emergence-profile-esthetic-zone | source-data-issue | Source-fidelity check: superlative or "first" claim not in the original removed |
+| 2026-12-23 | dossantos-2019-buccal-bone-root-inclination-alveolar-cbct | source-data-issue | Source-fidelity check: maxillary teeth only (1,463), not both jaws; no root-inclination correlation |
+| 2026-12-23 | panda-2018-cbct-incisive-canal-anterior-maxillary | source-data-issue | Source-fidelity check: implant trajectories were not measured; measured dimensions added |
+| 2026-12-23 | bourouni-2021-resin-infiltration-white-spot-sr-ma | source-data-issue | Source-fidelity check: SMD 1.24 is versus no treatment, not fluoride varnish (MD 4.76) |
+| 2026-12-23 | min-2024-brushing-flossing-mouthrinsing-plaque-microbiota | source-data-issue | Source-fidelity check: superlative or "first" claim not in the original removed |
+| 2026-12-23 | hjerppe-2025-minimally-invasive-glassceramic-fullmouth-12year | source-data-issue | Source-fidelity check: retrospective, not prospective; mean follow-up 4.5 y |
+| 2026-12-23 | tajti-2023-monolithic-zirconia-metal-ceramic-implant-crowns-sr-ma | source-data-issue | Source-fidelity check: OR 0.31 / RR 1.0 / MD -0.05 replaced with chipping OR 0.17 and MBL MD -0.11 (NS); title and DOI corrected |
+| 2026-12-23 | coelho-2025-screw-coating-ptfe-gapseal-cyclic-load | source-data-issue | Source-fidelity check: superlative or "first" claim not in the original removed |
+| 2026-12-23 | abdulla-2018-convergence-all-ceramic-crowns-dubai-practice | source-data-issue | Source-fidelity check: bucco-lingual SD corrected (15.3, not 11.8); speculation about cement masking failure replaced with the anterior/posterior results |
+| 2026-12-23 | tiu-2015-clinical-tooth-preparations-measuring-sr | source-data-issue | Source-fidelity check: claim that in-mouth angles were consistently higher is not in the held abstract |
+| 2026-12-23 | roudsari-2011-auxiliary-features-resistance-short-molars-invitro | source-data-issue | Source-fidelity check: cervical TOC reduction (221 N) was significantly better than grooves (157 N) |
+| 2026-12-23 | wambier-2017-intrapocket-topical-versus-injected-anesthetic-srp | source-data-issue | Source-fidelity check: superlative or "first" claim not in the original removed |
+| 2026-12-23 | raabe-2025-impact-two-flap-advancement-techniques | source-data-issue | Source-fidelity check: superlative or "first" claim not in the original removed |
+| 2026-12-23 | seijas-naya-2025-concave-straight-abutment-bone-rct | source-data-issue | Source-fidelity check: note added: results and conclusion of the paper disagree for straight abutments; superlative or "first" claim not in the original removed |
+| 2026-12-23 | munoz-2025-1mm-3mm-abutments-7year-rct | source-data-issue | Source-fidelity check: superlative or "first" claim not in the original removed |
+| 2026-12-23 | kim-2024-peri-implant-diseases-consensus-korean-academy-periodontology | source-data-issue | Source-fidelity check: DOI corrected |
+| 2026-12-23 | miron-2025-vitamin-d-deficiency-early-implant-failure | source-data-issue | Source-fidelity check: superlative or "first" claim not in the original removed |
+| 2026-12-23 | duarte-2025-vitamin-d-periimplant-periodontal | source-data-issue | Source-fidelity check: 30-60 ng/mL range is not defined in the paper |
+| 2026-12-23 | yin-2025-dual-wavelength-uv-photofunctionalization-tial4v | source-data-issue | Source-fidelity check: superlative or "first" claim not in the original removed |
+| 2026-12-23 | chauhan-2018-biomechanical-factors-heat-generation-osteotomy | source-data-issue | Source-fidelity check: "worn drills of any design exceed the threshold" is wrong; effect depends on the system |
+| 2026-12-23 | attia-2025-influence-platform-switching-marginal-bone | source-data-issue | Source-fidelity check: mesial total bone loss p=0.476 (NS); p=0.044 belongs to the current bone level |
+| 2026-12-23 | sennerby-2008-implant-stability-resonance-frequency-analysis | source-data-issue | Source-fidelity check: ISQ <60 / >70 loading tiers are not in the paper; its levels are 65-75 (Branemark type) and 55-65 (Straumann type) |
+| 2026-12-23 | althobaiti-2023-osseodensification-conventional-drilling-isq-sr | source-data-issue | Source-fidelity check: DOI corrected; densifying rotation is anti-clockwise |
+| 2026-12-23 | xie-2023-white-spot-lesion-therapies-sr-nma | source-data-issue | Source-fidelity check: bleaching was not a compared therapy; ranking corrected to P11-4 + FV (SUCRA 89.7) and resin infiltration (88.7) |
