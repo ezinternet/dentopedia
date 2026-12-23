@@ -2,7 +2,7 @@
 title: "Graftless crestal hydraulic sinus lift with simultaneous implant insertion"
 authors: Varsha Sunil Manekar
 year: 2020
-doi: 10.4103/njms.NJMS_18_19
+doi: 10.4103/njms.NJMS_38_19
 category: [sinus-lift/transcrestal]
 pdf_path: /Users/oracleneo/llm-wiki/papers/manekar-2020-graftless-crestal-sinus-lift-simultaneous.pdf
 pdf_filename: manekar-2020-graftless-crestal-sinus-lift-simultaneous.pdf
@@ -36,7 +36,7 @@ Graftless CHSL with simultaneous implant insertion is a predictable, minimally i
 - **Study type**: Prospective interventional study
 - **n**: 17 patients, 26 implants (Osstem TS III)
 - **Follow-up**: 1 year
-- **DOI**: 10.4103/njms.NJMS_18_19
+- **DOI**: 10.4103/njms.NJMS_38_19
 
 ## 2. Key Contributions
 
