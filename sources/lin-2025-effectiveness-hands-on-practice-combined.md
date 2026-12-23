@@ -22,7 +22,7 @@ Single-centre RCT (Xiamen, China; n=120 randomized, 113 analysed [57 vs 56]; ado
 
 At 3-month follow-up the intervention group had lower plaque index (1.0 vs 1.7; difference -0.7, 95% CI -0.9 to -0.5) and gingival index (0.9 vs 1.5; difference -0.6), higher knowledge scores (17.9 vs 13.8) and lower OHIP-14 (10.8 vs 16.8), all P<0.001, with baseline plaque/gingival indices balanced (2.1 vs 2.0; 1.8 vs 1.7).
 
-The bundled package is confounded with roughly six times more contact time (about 180 vs 30 min) and is unblinded for participants, follow-up is only 3 months, and several reporting features (see Limitations) warrant cautious weighting; treat as supportive, low-certainty evidence that structured practice-based education beats a single verbal session.
+The bundled package is confounded with roughly six times more contact time (about 180 [calc] vs 30 min) and is unblinded for participants, follow-up is only 3 months, and several reporting features (see Limitations) warrant cautious weighting; treat as supportive, low-certainty evidence that structured practice-based education beats a single verbal session.
 
 ## 세줄요약
 
@@ -30,7 +30,7 @@ The bundled package is confounded with roughly six times more contact time (abou
 
 3개월 추적에서 중재군이 치태지수 (Plaque Index, PI) 1.0 vs 1.7 (차이 −0.7, 95% CI −0.9 ~ −0.5), 치은지수 (Gingival Index, GI) 0.9 vs 1.5, 지식점수 17.9 vs 13.8, 구강건강영향지수 (OHIP-14) 10.8 vs 16.8로 모두 유리 (P<0.001); 기저 PI/GI는 균형 (2.1 vs 2.0; 1.8 vs 1.7).
 
-패키지 효과가 접촉시간 (약 180분 vs 30분)과 뒤섞여 있고 참가자 눈가림이 불가하며 추적이 3개월뿐이고 보고상 의문점이 있어, 구조화된 실습형 교육이 1회 구두설명보다 낫다는 낮은 확실성의 지지 근거로만 가중할 것.
+패키지 효과가 접촉시간 (약 180분 [계산] vs 30분)과 뒤섞여 있고 참가자 눈가림이 불가하며 추적이 3개월뿐이고 보고상 의문점이 있어, 구조화된 실습형 교육이 1회 구두설명보다 낫다는 낮은 확실성의 지지 근거로만 가중할 것.
 
 ## 1. Document Information
 - **Journal**: Oral Health Prev Dent 2025;23:711-720 (published 2025-11-26)
@@ -62,7 +62,7 @@ The bundled package is confounded with roughly six times more contact time (abou
 
 ## 5. Limitations and Future Work
 - Authors: 3-month follow-up only; single centre; no cost-effectiveness analysis; participants/educators unblinded; subgroup power limited.
-- Contact time differs about sixfold between arms (about 180 vs 30 min), so the effect of *hands-on plus multimedia* cannot be separated from *more instruction*; no arm isolates hands-on alone or multimedia alone.
+- Contact time differs about sixfold between arms (about 180 [calc] vs 30 min), so the effect of *hands-on plus multimedia* cannot be separated from *more instruction*; no arm isolates hands-on alone or multimedia alone.
 - Behaviour outcomes are self-reported; OHIP-14 is labelled an "attitude" measure although it captures oral-health-related quality of life.
 - Reporting concerns noted from the text: the registry is named without a registration number; the ethics approval number (KS20250507001) appears to encode a May 2025 date, while enrolment is stated as January 2023–June 2024; the data-availability statement refers to "simulation experiment data"; the SDs are small and effect sizes very large (d 1.4–1.9) for an education trial. These do not prove error but lower confidence.
 
