@@ -36,7 +36,7 @@ Intrapocket topical gel remains a clinically reasonable, less-invasive option fo
 This systematic review with meta-analysis evaluated pain control during scaling and root planing (SRP) in adults, comparing intrapocket topical anesthetic gel against injectable local anesthetic. From 976 articles, 6 RCTs entered qualitative synthesis (4 low, 2 unclear risk of bias). Injected anesthetic produced lower pain intensity and less need for rescue anesthetic, but patients did not prefer one over the other and the overall risk of developing pain was comparable — meaning intrapocket topical gel remains a reasonable, less-invasive option for SRP despite injection's edge on pain intensity.
 
 ## Key Contributions
-- First SR+MA directly comparing intrapocket topical vs injected anesthesia for SRP.
+- SR+MA directly comparing intrapocket topical vs injected anesthesia for SRP.
 - Separated outcomes: pain intensity, rescue-anesthetic need, patient preference, risk of pain.
 - Frames the efficacy-vs-invasiveness trade-off relevant to hygienist-led periodontal therapy.
 
