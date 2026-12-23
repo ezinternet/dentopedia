@@ -2,7 +2,7 @@
 title: "A Comparative Assessment of Primary Implant Stability Using Osseodensification vs. Conventional Drilling Methods: A Systematic Review"
 authors: Althobaiti AK, Ashour AW, Halteet FA, Alghamdi SI, AboShetaih MM, Al-Hayazi AM, Saaduddin AM
 year: 2023
-doi: 10.7759/cureus.49024
+doi: 10.7759/cureus.46841
 category: [implants/isq]
 pdf_path: /Users/oracleneo/llm-wiki/papers/althobaiti-2023-osseodensification-conventional-drilling-isq-sr.pdf
 pdf_filename: althobaiti-2023-osseodensification-conventional-drilling-isq-sr.pdf
@@ -31,7 +31,7 @@ OD가 1차 안정성을 향상시키는 것으로 보이나, RCT의 높은 비�
 
 ## 1. Document Information
 - Journal: Cureus 2023 (Published October 11, 2023)
-- DOI: 10.7759/cureus.49024 [미검증 — Cureus DOI format; exact number from filename]
+- DOI: 10.7759/cureus.46841
 - Design: Systematic review
 - Databases: PubMed, Scopus, EMBASE, Cochrane Oral Health Group, EBSCO (Dentistry and Oral Science Source)
 - Search period: January 2013–December 2022
