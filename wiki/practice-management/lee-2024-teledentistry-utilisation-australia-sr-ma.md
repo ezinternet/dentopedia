@@ -25,7 +25,7 @@ SR+MA (18 articles across 6 diagnostic tests, 6 cross-sectional, 4 economic eval
 
 Pooled caries-screening accuracy: average sensitivity 69.7%, average specificity 97.4% (non-significant negative correlation between the two, r=0.432); patient acceptance was positive, clinician opinions were mixed; economic evaluations suggested cost savings for both patients and providers; access improved especially in regional/rural/remote areas.
 
-High specificity (97.4%) means few false positives, making teledentistry a useful rule-in screen, but moderate sensitivity (~70%) means roughly 30% of caries lesions may be missed — confirming that teledentistry screens but does not replace in-person examination.
+High specificity (97.4%) means few false positives, making teledentistry a useful rule-in screen, but moderate sensitivity (~70%) means roughly 30% [calc] of caries lesions may be missed — confirming that teledentistry screens but does not replace in-person examination.
 
 ## 세줄요약
 
@@ -58,7 +58,7 @@ This systematic review and meta-analysis evaluated the utilisation of teledentis
 
 ## Results
 
-- **Caries screening accuracy**: average sensitivity = 69.7%; average specificity = 97.4% — high specificity (few false positives) with moderate sensitivity (~30% of lesions potentially missed), so teledentistry screens well but does not replace confirmatory in-person examination.
+- **Caries screening accuracy**: average sensitivity = 69.7%; average specificity = 97.4% — high specificity (few false positives) with moderate sensitivity (~30% [calc] of lesions potentially missed), so teledentistry screens well but does not replace confirmatory in-person examination.
 - Non-significant negative correlation between specificity and sensitivity (r = 0.432).
 - **Acceptance**: patient opinions positive; clinician opinions mixed.
 - **Economics**: potential savings for patients and healthcare providers.
