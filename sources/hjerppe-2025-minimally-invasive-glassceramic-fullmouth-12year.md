@@ -2,7 +2,7 @@
 title: "Minimally invasive glass-ceramic restorations: Clinical and patient-reported outcomes in full-mouth rehabilitations"
 authors: Hjerppe J, Mühlemann S, Ioannidis A, Naenni N, Jung RE, Thoma DS
 year: 2025
-doi: 10.1016/j.prosdent.2024.12.001
+doi: 10.1016/j.jdent.2025.105571
 category: [prosthetic-materials]
 pdf_path: /Users/oracleneo/llm-wiki/papers/hjerppe-2025-minimally-invasive-glassceramic-fullmouth-12year.pdf
 pdf_filename: hjerppe-2025-minimally-invasive-glassceramic-fullmouth-12year.pdf
@@ -30,7 +30,7 @@ source_collection: external
 - **Authors**: Hjerppe J, Mühlemann S, Ioannidis A, Naenni N, Jung RE, Thoma DS
 - **Year**: 2025
 - **Journal**: Journal of Prosthetic Dentistry 2025
-- **DOI**: 10.1016/j.prosdent.2024.12.001
+- **DOI**: 10.1016/j.jdent.2025.105571
 - **Study type**: retrospective (patients treated 2009–2017, recalled for examination)
 - **Category**: prosthetic-materials
 
