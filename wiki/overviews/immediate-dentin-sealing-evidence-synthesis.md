@@ -2,7 +2,7 @@
 title: "즉시 상아질 밀봉 (Immediate Dentin Sealing, IDS) 근거 종합 — in-vitro 강함 vs 임상 POS 논쟁"
 authors: synthesis (llm-wiki)
 year: 2026
-date: 2026-09-14
+date: 2026-12-24
 type: overview
 category: [overviews]
 tags: [immediate-dentin-sealing, ids, dentin-bonding, indirect-restoration, ubts, postoperative-sensitivity, inlay-onlay, veneer, overview]
@@ -15,6 +15,7 @@ source_papers:
   - wiki/resin-bonding/samartzi-2021-immediate-dentin-sealing-review.md
   - wiki/resin-bonding/josic-2022-ids-postoperative-sensitivity-sr-ma.md
   - wiki/resin-bonding/alghauli-2025-clinical-benefits-immediate-dentin-sealing.md
+  - wiki/veneers/gresnigt-2019-ceramic-laminate-veneers-ids-11year.md
 evidence_level: synthesis
 source: synthesis
 relations:
@@ -29,20 +30,21 @@ relations:
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - 즉시 상아질 밀봉(Immediate Dentin Sealing, IDS) 논문 8편 종합 — 근거가 2층으로 갈린다.
+> - 즉시 상아질 밀봉(Immediate Dentin Sealing, IDS) 논문 9편 종합 — 근거가 2층으로 갈린다.
 > - 핵심 명제: in-vitro 결합강도는 강하고 일관되나, 임상 outcome은 논쟁적. 두 질문("더 잘 붙는가" vs "시린 느낌을 줄이는가")을 섞으면 안 됨.
 > - IDS 정의: 삭제 직후·인상 채득 전에 상아질 결합제(DBA)를 도포·광중합 — 지연 밀봉(Delayed Dentin Sealing, DDS, 최종 합착 시 도포)과 대비(Magne 2005 origin).
 > - in-vitro 결합강도(미세인장결합강도 µTBS): IDS 58 MPa ≈ direct 대조군 55 MPa >> DDS 12 MPa(Magne 2005); SR+MA 21편서 IDS > DDS 일관(Hardan 2022, 근거강함).
 > - 효과 최대 조건: 3-step etch-and-rinse(E&R, OptiBond FL) 또는 (접착제 + flowable resin) 조합; universal adhesive는 MDP-함유(GLUMA) > MDP-free(iBOND).
 > - 임시 기간 ~12주까지 bond 유지(Magne 2007) — lab 지연 동안 결합 보존이라는 임상 안전 마진. 단 6개월 노화로 강도 감소는 불가피(Abo-Alazm 2022).
 > - 임상 survival: IDS 96.4–100% vs non-IDS 81.8–96.7%(Alghauli 2025) — 단 관찰기간 길수록 격차 축소.
+> - 가장 긴 임상 자료: 전향적 11년 라미네이트 비니어(Laminate Veneer, LV) 384개에서 상아질 노출 >50%일 때 IDS 96.4% vs 비IDS 81.8%(유의, Gresnigt 2019). 단 무작위 배정이 아니고, 두 수치가 Alghauli 범위의 하한과 똑같아 **별개의 추가 근거로 두 번 세면 안 됨** [추론].
 > - 핵심 충돌: 술후과민(Postoperative Sensitivity, POS)에서 두 SR+MA가 정면충돌 — Alghauli 2025(11편, IDS 유의 감소 P<.05) ↔ Josic 2022(4편, GRADE low, 차이 없음). 양쪽 다 유효, 미해결.
 > - 임상 결론: 간접수복(inlay·onlay·veneer·crown)에서 IDS는 표준 채택 정당화(비용 낮고 in-vitro 근거 강함). 단 환자에게 "시린 느낌을 줄여준다"는 약속 금지.
 > - 술식: 임시는 비접착(non-eugenol), 최종 합착 전 IDS 면 청결화/재활성화; biomimetic 마케팅(Magne의 4대 이득 중 POS)은 비판적으로 읽을 것.
 
 ## Three-line Summary
 
-Synthesis of 8 IDS papers showing a two-tier evidence split: in-vitro bond-strength benefit is strong and consistent (Hardan 2022 SR+MA of 21 studies: IDS > delayed dentin sealing; Magne 2005: IDS 58 MPa vs DDS 12 MPa; provisional period up to 12 weeks with bond preserved; Abo-Alazm 2022: universal adhesive + physiologic pulp pressure confirmed), with 3-step etch-and-rinse or adhesive+flowable maximizing the effect and MDP-containing universals preferred.
+Synthesis of 9 IDS papers showing a two-tier evidence split: in-vitro bond-strength benefit is strong and consistent (Hardan 2022 SR+MA of 21 studies: IDS > delayed dentin sealing; Magne 2005: IDS 58 MPa vs DDS 12 MPa; provisional period up to 12 weeks with bond preserved; Abo-Alazm 2022: universal adhesive + physiologic pulp pressure confirmed), with 3-step etch-and-rinse or adhesive+flowable maximizing the effect and MDP-containing universals preferred.
 
 Clinical outcomes are contested — SR+MAs on postoperative sensitivity (POS) directly conflict: Alghauli 2025 (11 studies) reports IDS significantly reduces POS (P<.05) and improves clinical survival (96.4–100% vs non-IDS 81.8–96.7%), while Josic 2022 (4 studies, GRADE low) finds no significant POS difference; the gap is insufficient sample size and heterogeneity, not a refutation.
 
@@ -50,7 +52,7 @@ IDS is defensible as routine practice for indirect restorations (inlay, onlay, v
 
 ## 세줄요약
 
-8편 종합 — 근거가 2층으로 갈림: ①**in-vitro 결합강도**는 강하고 일관됨(Hardan 2022 SR+MA 21편: IDS > DDS; Magne 2005: IDS 58 MPa vs DDS 12 MPa; 임시보철 12주까지 결합 보존(Magne 2007); Abo-Alazm 2022: 생리적 치수압+universal 접착제 조건 확인) — 효과 최대는 3-step E&R 또는 접착제+flowable, MDP-함유 universal 우선.
+9편 종합 — 근거가 2층으로 갈림: ①**in-vitro 결합강도**는 강하고 일관됨(Hardan 2022 SR+MA 21편: IDS > DDS; Magne 2005: IDS 58 MPa vs DDS 12 MPa; 임시보철 12주까지 결합 보존(Magne 2007); Abo-Alazm 2022: 생리적 치수압+universal 접착제 조건 확인) — 효과 최대는 3-step E&R 또는 접착제+flowable, MDP-함유 universal 우선.
 
 ②**임상 outcome**은 논쟁적 — 술후과민(Postoperative Sensitivity, POS)에서 Alghauli 2025(11편, IDS 유의 감소 P<.05 + 생존율 이득: IDS 96.4–100% vs non-IDS 81.8–96.7%)와 Josic 2022(4편, GRADE low, 차이 없음)가 정면충돌; 차이의 원인은 표본 크기 부족·이질성이지 반박이 아님.
 
@@ -129,6 +131,12 @@ IDS is defensible as routine practice for indirect restorations (inlay, onlay, v
   - complication rate: IDS < non-IDS(정성적 방향).
   - **첫 임상(non-in-vitro) outcome 중심 SR+MA**.
 
+### 4-1b. 가장 긴 1차 자료 — 상아질 노출이 클 때의 비니어 (Gresnigt 2019)
+- [[veneers/gresnigt-2019-ceramic-laminate-veneers-ids-11year]] (전향적 11년, 104명·장석계 LV 384개) [확인]: 삭제 시 **상아질 노출 >50%**인 치아에서 생존율 **IDS 96.4% vs 비IDS 81.8%**(유의).
+- **적용 범위**: 이득이 확인된 곳은 상아질이 크게 노출된 비니어다. 법랑질이 대부분 남은 비니어나 다른 수복물로 그대로 넓힐 수 없다 [추론].
+- **중복 계산 주의**: 96.4%와 81.8%는 Alghauli 2025가 보고한 두 범위의 하한과 정확히 같다. Alghauli의 참고문헌에 이 연구팀 논문이 있어 같은 자료일 가능성이 높다 [추론 — Alghauli는 초록만 확인]. SR과 이 시험을 서로 독립된 두 근거로 세지 말 것.
+- **한계**: IDS 여부가 무작위 배정이 아니라 상아질 노출 정도에 따라 정해져 교란을 배제할 수 없다.
+
 ### 4-2. POS — 정면충돌 (Alghauli ↔ Josic)
 
 | 항목 | Alghauli 2025 | Josic 2022 |
@@ -179,6 +187,7 @@ IDS is defensible as routine practice for indirect restorations (inlay, onlay, v
 - [[resin-bonding/samartzi-2021-immediate-dentin-sealing-review]] — 88편 narrative; 금기 없음, 미해결 영역 정리
 - [[resin-bonding/josic-2022-ids-postoperative-sensitivity-sr-ma]] — 임상 SR+MA: POS 차이 없음(GRADE low)
 - [[resin-bonding/alghauli-2025-clinical-benefits-immediate-dentin-sealing]] — 임상 SR+MA(11편): survival 우위 + POS 감소(P<.05)
+- [[veneers/gresnigt-2019-ceramic-laminate-veneers-ids-11year]] — 전향적 11년 LV: 상아질 노출 >50%에서 IDS 96.4% vs 81.8%
 - [[overviews/adhesive-bonding-strategies-overview]] — 접착 전략 상위 overview
 - [[overviews/direct-resin-restoration-adhesion-placement-overview]] — 직접 레진 접착
 - [[overviews/lithium-disilicate-inlay-onlay-evidence]] — 간접 LiDiSi 수복(IDS 적용 대상)
