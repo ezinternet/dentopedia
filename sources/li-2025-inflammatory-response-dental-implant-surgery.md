@@ -13,16 +13,16 @@ source_collection: external
 T2DM 임플란트 환자에서 peri-implantitis (치주염, Peri-Implantitis, PI) 발생률과 독립 위험인자를 다변량 로지스틱 회귀로 특정한 임상 코호트 연구. [[implants/peri-implantitis/sbricoli-2026-peri-implant-disease-prevalence-type2-diabetes]]의 유병률 데이터에 구체적인 염증 바이오마커(사이토카인, Cytokine) 궤적과 ISQ(임플란트 안정성 지수, Implant Stability Quotient, ISQ) 비교를 추가함.
 
 ## One-line Summary
-Retrospective cohort (146 T2DM vs 60 controls) finding 43.2% peri-implantitis incidence in T2DM patients, with significantly elevated TNF-α, IL-1β, IL-6 in gingival crevicular fluid and lower ISQ at 6 months; high HbA1c, smoking, and brushing frequency <1×/day were independent risk predictors.
+Retrospective cohort (146 T2DM vs 60 controls) finding 43.2% [calc] peri-implantitis incidence in T2DM patients, with significantly elevated TNF-α, IL-1β, IL-6 in gingival crevicular fluid and lower ISQ at 6 months; high HbA1c, smoking, and brushing frequency <1×/day were independent risk predictors.
 
 ## 한줄요약
-T2DM 146명 vs 대조 60명 후향적 코호트: T2DM에서 PI 발생률 43.2%, 6개월 GCF TNF-α·IL-6 유의하게 높고 ISQ 낮음; 고 HbA1c·흡연·칫솔질 1회 미만이 독립 위험인자.
+T2DM 146명 vs 대조 60명 후향적 코호트: T2DM에서 PI 발생률 43.2% [계산], 6개월 GCF TNF-α·IL-6 유의하게 높고 ISQ 낮음; 고 HbA1c·흡연·칫솔질 1회 미만이 독립 위험인자.
 
 ## Three-line Summary
 
 Single-centre retrospective cohort of 146 type 2 diabetes (T2DM) patients and 60 controls followed for 6 months after implant surgery.
 
-Peri-implantitis occurred in 43.2% of T2DM patients, with higher gingival crevicular fluid TNF-α (1.98 vs 0.70 ng/mL), IL-6 (4.88 vs 1.59) and IL-1β (2.08 vs 0.43) and lower ISQ at 3 and 6 months (65.88 vs 70.88 at 6 months).
+Peri-implantitis occurred in 43.2% [calc] of T2DM patients, with higher gingival crevicular fluid TNF-α (1.98 vs 0.70 ng/mL), IL-6 (4.88 vs 1.59) and IL-1β (2.08 vs 0.43) and lower ISQ at 3 and 6 months (65.88 vs 70.88 at 6 months).
 
 High HbA1c, smoking and brushing less than once a day were independent risk factors and brushing ≥3 min was protective; follow-up is only 6 months and HbA1c was not analysed as a continuous value.
 
@@ -30,7 +30,7 @@ High HbA1c, smoking and brushing less than once a day were independent risk fact
 
 임플란트 수술 후 6개월간 제2형 당뇨 (T2DM) 환자 146명과 대조군 60명을 추적한 단일기관 후향적 코호트다.
 
-T2DM군의 임플란트 주위염 발생률은 43.2%였고, 치은열구액 TNF-α (1.98 대 0.70 ng/mL), IL-6 (4.88 대 1.59), IL-1β (2.08 대 0.43)가 더 높았으며 ISQ는 3·6개월에 더 낮았다 (6개월 65.88 대 70.88).
+T2DM군의 임플란트 주위염 발생률은 43.2% [계산]였고, 치은열구액 TNF-α (1.98 대 0.70 ng/mL), IL-6 (4.88 대 1.59), IL-1β (2.08 대 0.43)가 더 높았으며 ISQ는 3·6개월에 더 낮았다 (6개월 65.88 대 70.88).
 
 높은 HbA1c, 흡연, 하루 1회 미만 칫솔질이 독립 위험인자였고 3분 이상 칫솔질은 보호인자였다; 추적이 6개월뿐이며 HbA1c를 연속값으로 분석하지 않았다.
 
@@ -42,7 +42,7 @@ T2DM군의 임플란트 주위염 발생률은 43.2%였고, 치은열구액 TNF-
 - COI: None declared
 
 ## 2. Key Contributions
-- PI incidence rate specifically quantified in T2DM implant cohort: 43.2% (63/146)
+- PI incidence rate specifically quantified in T2DM implant cohort: 43.2% [calc] (63/146)
 - Longitudinal GCF cytokine (사이토카인) trajectory: TNF-α and IL-6 continue rising at 6 months in T2DM vs stabilizing in controls
 - ISQ trajectory comparison: T2DM ISQ reaches only 65.88 at 6mo vs 70.88 in controls
 - Multivariate logistic regression identifies 4 independent risk factors for PI
@@ -81,7 +81,7 @@ T2DM군의 임플란트 주위염 발생률은 43.2%였고, 치은열구액 TNF-
 - Anterior tooth implant site: independent risk factor
 - Brushing duration ≥3 min: protective factor
 
-**PI incidence**: 63/146 (43.2%) in T2DM
+**PI incidence**: 63/146 (43.2% [calc]) in T2DM
 
 ## 5. Limitations and Future Work
 - Single center, retrospective
