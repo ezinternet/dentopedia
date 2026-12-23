@@ -10,7 +10,7 @@ source_collection: external
 ---
 
 ## Why Ingested
-메틸프레드니솔론 투여 경로(Masseter vs Gluteal vs Control)를 직접 비교한 유일한 RCT. [[drug/liborio-2025-methylprednisolone-third-molar-sr-ma]]에서 투여 경로 이질성이 한계로 지목된 부분을 보완하는 원저 데이터.
+메틸프레드니솔론 투여 경로(Masseter vs Gluteal vs Control)를 직접 비교한 RCT. [[drug/liborio-2025-methylprednisolone-third-molar-sr-ma]]에서 투여 경로 이질성이 한계로 지목된 부분을 보완하는 원저 데이터.
 
 ## Three-line Summary
 Single-blind placebo-controlled RCT (n=60) from Iran compared 40 mg methylprednisolone IM injected into the masseter muscle vs gluteal muscle vs no intervention, administered 30 minutes before impacted lower third molar surgery.
