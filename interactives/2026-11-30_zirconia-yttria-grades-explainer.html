@@ -253,10 +253,10 @@ tags: [zirconia, 3y-tzp, 4y-psz, 5y-psz, multilayer, translucency, flexural-stre
       <thead><tr><th>카드 주장</th><th>보유 근거</th><th>판정</th></tr></thead>
       <tbody>
         <tr><td>3Y/4Y/5Y = 이트리아 함량</td><td>Yan 2018, Ban 2023</td><td class="v ok">확인</td></tr>
-        <tr><td>3Y 입방정 &lt;15%</td><td>29% (Yan) · 0% (Kengtanyakich T군)</td><td class="v bad">근거 없음</td></tr>
-        <tr><td>4Y &gt;25% · 5Y &gt;50% 입방정</td><td>4Y &gt;30% · 5Y &gt;50% (Cesar) · 57% · 69% (Yan)</td><td class="v ok">방향 확인</td></tr>
+        <tr><td>3Y 입방정 &lt;15%</td><td>최대 15% (Cesar) · 29% (Yan) · 0% (Kengtanyakich T군)</td><td class="v warn">리뷰와 일치·제품차</td></tr>
+        <tr><td>4Y &gt;25% · 5Y &gt;50% 입방정</td><td>4Y 25–30% · 5Y 약 50–80% (Cesar) · 57% · 69% (Yan)</td><td class="v ok">방향 확인</td></tr>
         <tr><td>정방정이 균열을 멈춘다 (Hannink 2000)</td><td>Ban 2023, Hergeröder 2022 — Hannink 원문은 미보유</td><td class="v ok">기전 확인</td></tr>
-        <tr><td>3Y 900–1500 · 4Y 600–1000 · 5Y 400–900 MPa</td><td>리뷰 3Y 900–1200 · 4Y 700–900 · 5Y 400–700 / 실측 3Y 1133 · 5Y 562–593</td><td class="v warn">범위 겹침·카드가 넓음</td></tr>
+        <tr><td>3Y 900–1500 · 4Y 600–1000 · 5Y 400–900 MPa</td><td>리뷰(Cesar) 3Y 1000–1200 · 4Y 900–1000 · 5Y 600–800 / 실측 3Y 1133 · 5Y 562–593</td><td class="v warn">범위 겹침·카드가 넓음</td></tr>
         <tr><td>투광성 3Y &lt; 4Y &lt; 5Y</td><td>Yan 2018 (한 제품군) · Nassary Zadeh 초록은 grade별 서열 없음</td><td class="v ok">확인 (Yan)</td></tr>
         <tr><td>ISO 6872 ≥300 / ≥500 / ≥800 MPa 등급</td><td>규격 원문 미보유</td><td class="v warn">근거 공백</td></tr>
         <tr><td>enamel 535–634 · body 911–989 MPa</td><td>Inokoshi 2023</td><td class="v ok">확인</td></tr>
@@ -302,16 +302,16 @@ const GRADES = {
 };
 const CUBIC_SRC = {
   yan:   { label: 'Yan 2018 Rietveld', v: { '3Y': [29,29], '4Y': [57,57], '5Y': [69,69] },
-           note: 'Luxisse 한 제품군의 실측값. 3Y도 입방정이 29% — 카드뉴스의 "3Y <15%"와 다르다.' },
-  cesar: { label: 'Cesar 2024 리뷰', v: { '3Y': null, '4Y': [30,100], '5Y': [50,100] },
-           note: '리뷰는 하한만 제시(4Y >30%, 5Y >50%). 3Y 값은 제시되지 않음.' },
+           note: 'Luxisse 한 제품군의 실측값. 3Y도 입방정이 29% — 카드뉴스·리뷰(Cesar)의 "3Y ≤15%"보다 높다.' },
+  cesar: { label: 'Cesar 2024 리뷰', v: { '3Y': [6,15], '4Y': [25,30], '5Y': [50,80] },
+           note: '리뷰가 정리한 범위: 3Y 약 6–15%, 4Y 25–30%, 5Y 약 50–80%.' },
   keng:  { label: 'Kengtanyakich 2020', v: { '3Y': [0,0], '4Y': [30,50], '5Y': [50,100] },
            note: '상용 제품을 입방정 범주로 분류(T 0% · XT 30–50% · P >50%). grade 라벨 대응은 근사. 입방정 >30% 범주는 122 °C/8 h 노화 후 단사정 미검출(LTD 저항).' },
   card:  { label: 'SNS 카드 주장', v: { '3Y': [0,15], '4Y': [25,100], '5Y': [50,100] },
-           note: '카드뉴스 주장(Zhang & Lawn 2018 인용). 원 리뷰는 초록만 보유해 수치 확인 불가 — 3Y <15%는 보유 실측과 불일치.' },
+           note: '카드뉴스 주장(Zhang & Lawn 2018 인용). 원 리뷰는 초록만 보유해 수치 확인 불가 — 3Y <15%는 Cesar 리뷰와 맞지만 Yan 실측(29%)과는 불일치.' },
 };
 const STRENGTH_SRC = [
-  { id:'cesar', label:'Cesar 2024 (리뷰)', on:true, d:{ '3Y':[900,1200], '4Y':[700,900], '5Y':[600,700] } },
+  { id:'cesar', label:'Cesar 2024 (리뷰)', on:true, d:{ '3Y':[1000,1200], '4Y':[900,1000], '5Y':[600,800] } },
   { id:'herg',  label:'Hergeröder 2022 (실측, Katana HT/UTML)', on:true, d:{ '3Y':[1133], '5Y':[562] } },
   { id:'yan',   label:'Yan 2018 (실측)', on:true, d:{ '5Y':[593], 'LDS':[488] } },
   { id:'card',  label:'SNS 카드 주장', on:false, d:{ '3Y':[900,1500], '4Y':[600,1000], '5Y':[400,900] } },
