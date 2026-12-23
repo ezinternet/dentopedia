@@ -17,17 +17,17 @@ tags: [hazard-ratio, kaplan-meier, survival-analysis, biostatistics, ebm-tutoria
 
 Narrative biostatistics primer (J Thoracic Oncology 2011) for clinicians: defines hazard ratio (HR) as a time-averaged instantaneous hazard-rate ratio under the proportional-hazards (PH) assumption, built using Kaplan-Meier censoring, and distinguishes it from relative risk (RR), which uses cumulative incidence at a fixed time point.
 
-PH assumption violation (crossing or fanning Kaplan-Meier curves) makes a single HR misleading; the paper recommends stratified analysis, milestone survival, or RMST when PH fails.
+PH assumption violation (crossing or fanning Kaplan-Meier curves) makes a single HR misleading; the paper advises looking for a subgroup interaction that explains the crossing, and reading the HR with medians or survival at fixed time points; minor violations matter little.
 
-For dental implant survival studies where PH is often unchecked, HR of 1.5–3.0 (e.g., smoking effect on early failure) should be translated to absolute risk at a clinically relevant horizon before patient counseling.
+Wiki application, not from the paper: for dental implant survival studies where PH is often unchecked, HR of 1.5–3.0 (e.g., smoking effect on early failure) should be translated to absolute risk at a clinically relevant horizon before patient counseling.
 
 ## 세줄요약
 
 임상의 대상 biostatistics primer (J Thoracic Oncology 2011): HR을 비례위험(PH) 가정 하에서 시간 평균된 즉시 hazard rate 비율로 정의하고, KM 생존곡선·중도절단과의 관계를 설명하며 RR(고정 시점 누적 발생률 비)과 구분.
 
-PH 가정 위반(KM 곡선 교차·발산) 시 단일 HR은 오도적 — 층화 분석·마일스톤 생존율·RMST로 대체 권고.
+PH 가정 위반(KM 곡선 교차·발산) 시 단일 HR은 오도적 — 교차를 설명하는 하위군 상호작용을 찾고 중앙값·특정 시점 생존율과 함께 읽을 것을 권고(경미한 위반은 영향 작음).
 
-임플란트 생존 연구에서 HR 1.5–3.0(흡연 조기 실패 위험 등)은 PH 검증 없이 보고되는 경우가 많으므로, 환자 상담 전 임상적으로 의미 있는 시점(1년·5년)의 절대위험으로 변환 필요.
+(위키 적용 — 논문 내용 아님) 임플란트 생존 연구에서 HR 1.5–3.0(흡연 조기 실패 위험 등)은 PH 검증 없이 보고되는 경우가 많으므로, 환자 상담 전 임상적으로 의미 있는 시점(1년·5년)의 절대위험으로 변환 필요.
 
 ## Summary
 Implant and bone-graft outcome studies in this wiki routinely report HR (e.g., for time-to-failure, time-to-MBL-threshold, time-to-peri-implantitis). This paper is the reference for how to read those numbers honestly.
@@ -39,13 +39,13 @@ Implant and bone-graft outcome studies in this wiki routinely report HR (e.g., f
 
 ## Methodology
 - Narrative review with hypothetical two-arm RCT (weekly death rates, censoring, KM curve construction).
-- Walks through how PH violation looks on KM plots (crossing or fanning curves) and what to do (stratified analysis, milestone survival, RMST).
+- Walks through how PH violation looks on KM plots (crossing or fanning curves) and what to do (check for a subgroup interaction; report medians or time-point survival alongside the HR).
 
 ## Results
 No empirical results.
 
 ## Clinical Applicability
-- Implant survival HRs of 1.5–3.0 (e.g., smoking effect on early failure) sound large until you remember HR is multiplicative and time-averaged — translate to absolute risk at a relevant horizon (1y, 5y) before counseling patients.
+- (Wiki application, not from the paper) Implant survival HRs of 1.5–3.0 (e.g., smoking effect on early failure) sound large until you remember HR is multiplicative and time-averaged — translate to absolute risk at a relevant horizon (1y, 5y) before counseling patients.
 - For dental survival curves with very few late events, the PH assumption is often unchecked. Treat HR as an approximation, not a precise summary.
 
 ## Caveats
