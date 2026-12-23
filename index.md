@@ -141,7 +141,7 @@ tags: []
 - [[implants/james-2025-future-dental-implants-trends-technologies]] — 서술적 고찰(Cureus 2025, 2015-2025): 임플란트 미래 — 지르코니아·Ti-Zr 합금, AI·로보틱스·3D프린팅, 바이오액티브 표면, 스마트 임플란트; 비용·장기데이터 부족이 현실 장벽
 - [[implants/peri-implantitis/hong-2024-peri-implantitis-treatment-protocol-flowchart]] — 서술적 고찰(JPIS 2024;54:295, 연세대/서울대): 임플란트 주위염 단계적 치료 프로토콜 제안 — 실패vs실패중 분류→비수술(소파±항생제)→수술(결손형태별)→SPT; 플로우차트 포함
 - [[implants/peri-implantitis/vrazic-2026-peri-implantitis-treatment-magnesium-membrane]] — 서술적 고찰+증례보고(MDPI Dentistry 2026, Zagreb/Osijek): 임플란트 주위염 치료 총론 + 마그네슘막 GBR 증례 3건; 생분해성 Mg막 신개념; 예비 임상 단계
-- [[implants/gehrke-2024-implant-dentistry-review-2024]] — 현대 임플란트 치의학 서술적 고찰 — 표면 처리(SLA·SLActive·UV), 지르코니아 임플란트, 디지털 가이드 수술.
+- [[implants/gehrke-2024-implant-dentistry-review-2024]] — 임플란트 구강스캔 정확도 영향 요인 SR(16편, 대부분 in vitro): 스캔바디 위치·형태·재질과 스캐너·스캔 범위가 영향; 단일·짧은 구간은 기존 인상과 비슷, 전악은 근거 부족.
 - [[implants/padhye-2020-quantitative-edentulous-posterior-maxilla]] — CBCT 후향 분석 (349개 무치악 부위, 250명): 상악 구치부 절반 이상이 폭 < 6 mm·높이 < 8 mm이며 54.14%가 경사진 상악동 저부 → 표준 임플란트 식립 전 증대술이 빈번 필요
 - [[implants/short-narrow/zhang-2024-short-vs-long-implants-sinus]] — Network meta-analysis (17 studies, 1,076 patients, 1,751 implants): SFE에서 short implant(4–8 mm) vs long(≥8 mm) 생존율 동등·MBL 단축형이 유의하게 적음.
 - [[implants/survival/bonsmann-2025-risk-factors-early-implant-failure-sinus-nested]] — JCP 2025 다기관 nested case-control (8 독일 센터, 2016-2021, n=129 case + 273 control): sinus augmentation 후 조기 임플란트 실패 (≤12 month) — multivariable logistic regression으로 위험인자 OR 산출.
@@ -1068,7 +1068,7 @@ tags: []
 - [[endodontics/irrigation/zhou-2021-xpf-pui-medicament-removal-sr-ma]] — SR+MA (in vitro): PUI > XPF for Ca(OH)₂ removal overall (OR 3.09); NS when both use NaOCl+EDTA; PUI advantage for 2-week dressing
 - [[endodontics/irrigation/lim-2020-qmix-antibacterial-e-faecalis-sr]] — SR (14 studies): QMix > NaOCl/EDTA/CHX/MTAD/Cetrimide vs E. faecalis; vs NaOCl only when contact <10 min or volume <3 mL
 - [[endodontics/irrigation/mohammadi-2019-smear-layer-irrigants-review]] — Narrative review: MTAD > EDTA (smear speed); QMix ≈ EDTA; maleic acid ≈ EDTA; HEBP weakest; NaOCl alone cannot remove inorganic smear
-- [[endodontics/irrigation/shalavi-2021-qmix-root-canal-irrigation-overview]] — Narrative overview: QMix composition (2% CHX+EDTA+Brij-35); single-step final rinse; mandatory water flush before use (NaOCl–CHX precipitate)
+- [[endodontics/irrigation/shalavi-2021-qmix-root-canal-irrigation-overview]] — Narrative overview: QMix (CHX+EDTA+detergent) final rinse; smear removal ≥ EDTA, little tissue dissolution, less precipitate with NaOCl than CHX
 - [[endodontics/irrigation/marques-2025-irrigation-protocols-coronal-dentin-composition]] — Marques 2025 · in-vitro (사람 제3대구치 25개, Raman+FTIR+EDS+SEM) · 상아질 성분 구성(유기 20wt%·무기 70wt%·수분, 유기의 90% 제1형 콜라겐; 대조군 Ca/P 1.87) + 4개 세정 프로토콜의 콜라겐/아파타이트/Ca/P·상아세관 변화. NaOCl 단독=탈단백 "ghost mineral"층, EDTA>HEDP 탈회, EDTA만 Ca/P 교란(1.99) (DOI 10.1111/jerd.13460)
 - [[endodontics/irrigation/padmakumar-2022-irrigating-solutions-dentin-structure-ftir]] — In vitro FTIR+SEM (n=48): silver citrate least dentin chemical alteration; NaOCl 5.25%+EDTA best smear removal but most microhardness loss
 - [[endodontics/irrigation/do-2020-eryag-laser-pips-endodontic-irrigation-review]] — Literature review (59 studies): Er:YAG LAI/PIPS superior in 33/59 studies; strong bench evidence for smear layer removal; no in vivo studies available; large protocol variability
@@ -1081,7 +1081,7 @@ tags: []
 - [[endodontics/irrigation/padmakumar-2022-irrigating-solutions-dentin-structure-ftir]] — 세정제-상아질(Dentin) 화학구조 영향 in vitro(n=48, FTIR+SEM): 질산은·오존올리브오일이 NaOCl 5.25%보다 상아질 화학변성 최소; 질산은(Silver Citrate)은 도말층 제거 SEM 확인; 전 세정제 대조군 대비 미세경도 감소.
 - [[endodontics/irrigation/paixao-2022-sonic-ultrasonic-activation-sr-ma]] — 음파 vs 초음파 활성화 SR+MA(in vitro): 음파는 치근단 도말층(Smear Layer) 제거 우수(SMD −0.48, p=.03), 초음파는 중간·치근단 1/3 push-out 결합강도 우수; 치관부는 유의차 없음.
 - [[endodontics/irrigation/rossi-fedele-2023-irrigation-dressing-apical-periodontitis-sr-ma]] — 치근단 치주염(Apical Periodontitis) 임상 SR+MA: 단회 치료(Single-visit Treatment)가 Ca(OH)₂ 다회 방문보다 방사선학적 치유율 유의 우수(RR 1.10, 1.03–1.19); NaOCl 농도 차이·CHX vs NaOCl 간 7일 통증 유의차 없음.
-- [[endodontics/irrigation/shalavi-2021-qmix-root-canal-irrigation-overview]] — QMix 근관세정제(Root Canal Irrigant) 종합 개요: 2% CHX + EDTA + Brij-35 단일 최종 세정(Final Rinse)으로 도말층 제거 + 항균 동시 수행; NaOCl과 직접 혼합 금지(PCA 침전 위험).
+- [[endodontics/irrigation/shalavi-2021-qmix-root-canal-irrigation-overview]] — QMix 서술적 고찰(50편, 대부분 실험실 연구): 도말층 제거는 EDTA와 같거나 우수, 조직 용해력 거의 없음, NaOCl과의 침전은 CHX보다 적음.
 - [[endodontics/irrigation/tonini-2022-irrigating-solutions-activation-methods-sr]] — SR (RCT 7편): 활성화 기법(PUI, XP-endo, EndoVac)이 기존 주사기 관개 대비 유의하게 우수; NaOCl+HEDP/MTAD 병용은 항균력 추가 이점 없음
 - [[endodontics/irrigation/zhou-2021-xpf-pui-medicament-removal-sr-ma]] — 수산화칼슘(Ca(OH)₂) 잔류 세정 SR+MA(in vitro): 수동초음파세정(PUI) > XP-Endo Finisher 전반적 우세(OR 3.09), 단 NaOCl+EDTA 병용 시 유의차 소실(OR 1.51); PUI 우위는 2주 기간 calcium hydroxide에서 유의.
 - [[endodontics/irrigation/singh-2026-precision-endodontics-nanorobots-targeted-antimicrobial]] — Editorial (JCDE 2026, Shishir Singh): Nanorobot/nanozyme/biodegradable nanoparticle(AgNP·ZnO·chitosan·bioactive glass·PLGA)을 통한 dentinal tubule·apical ramification·isthmus 단위 targeted disinfection 비전; 임상 도달 전 (aspirational), biocompatibility·cytotoxicity·regulatory 미해결.
@@ -1277,7 +1277,7 @@ tags: []
 - [[periodontics/barootchi-2024-autologous-platelet-concentrates-root-coverage]] — Barootchi 2024 · sr+ma (NMA, 109 RCT · RT1 치은퇴축 4712 · 3188명): CAF에 더한 APC 중 PRF만 평균 근면피복 +6.12%(p=0.02), PRP·CGF 무의미; baseline KTW 클수록 PRF 효과↑, KTW·GT는 개선 못함 · DOI 10.1111/prd.12614
 - [[periodontics/non-surgical-instrumentation/unknown-2009-non-surgical-and-surgical-periodontal]] — Kim & Chung 2006, non-randomized (28 vs 19 patients): surgery reduced probing depth more at 1 month (1.36 vs 0.71 mm), gap narrowed at 6 months (1.10 vs 0.86 mm); recession greater after non-surgical therapy
 - [[periodontics/oral-hygiene-instruction/jo-2008-management-of-dental-biofilm-through]] — Retrospective, n=552: O'Leary plaque control rate 39.08 → 48.80 over repeated professional care with brushing instruction (P<0.001); no control group
-- [[periodontics/oral-hygiene-instruction/cho-2018-professional-mechanical-tooth-cleaning-preventive-maintenance-interval]] — Cho 2018 · prospective · PMTC 중심 예방관리프로그램에서 4주간 점진적 개선, 3개월 추적 시 악화 → 1개월 관리주기가 적정 (n=33, p<0.001) (DOI none)
+- [[periodontics/oral-hygiene-instruction/cho-2018-professional-mechanical-tooth-cleaning-preventive-maintenance-interval]] — Cho 2018 · prospective · PMTC 중심 예방관리프로그램에서 4주간 점진적 개선, 3개월 추적 시 악화 → 1개월 관리주기 제안 (n=33, p<0.001) (DOI 10.17135/jdhs.2017.17.6.508)
 - [[periodontics/oral-hygiene-instruction/choi-2013-dental-plaque-control-ohi-domestic-literature-sr]] — Choi 2013 · sr · 국내 문헌 16편 고찰: 치면착색제 활용 반복 구강위생교습(OHI)이 치면세균막지수를 유의하게 개선(최대 74% 감소, p<0.001), 전문가 치면세마와 병행 시 효과 증대 (DOI none) · superseded_by choi-2017 (partial)
 - [[periodontics/oral-hygiene-instruction/choi-2017-dental-plaque-control-oral-hygiene-education-korea-sr]] — Choi 2017 · sr · 한국 PMPR+OHE 문헌 22편 고찰: 1~2주 간격 4~5회 방문 최적, 착색제 교육 효과 우수, 치면세균막 38~94% 감소, 치주낭 깊이 2.25 mm 감소 (DOI 10.17135/jdhs.2017.17.2.87)
 - [[periodontics/oral-hygiene-instruction/lee-2024-single-tuft-plaque-removal-sr]] — Lee 2024 · sr · 첨단칫솔은 대구치 인접면과 교정장치 주변에서 일반칫솔보다 우수한 치면세균막 제거 효과(p<0.05)를 보였으나, 치실·치간칫솔과 유의한 차이는 없었고 사용률은 5.6%에 불과함 (DOI 10.11149/jkaoh.2024.48.4.216)
@@ -1994,7 +1994,7 @@ tags: []
 - [[resin-bonding/leyva-del-rio-2021-heated-hf-feldspathic-lithium-disilicate-bond]] — Leyva del Rio 2021 in-vitro: heated HF (70°C) improves bond strength only for lithium disilicate (29.11 MPa), not feldspathic ceramic; heated HF increases surface roughness in both ceramics
 - [[resin-bonding/kheirkhah-2021-universal-adhesive-silane-porcelain-repair-bond]] — Valian/Kheirkhah 2021 in-vitro: separate silane application improves porcelain repair SBS with Single Bond Universal and All Bond Universal (p<0.001) but not FuturaBond Universal; separate silane step remains necessary for most universal adhesives
 - [[resin-bonding/dimitriadi-2019-silane-reactivity-lithium-disilicate-bond-strength]] — Dimitriadi 2019 in-vitro: 13C-NMR shows most universal adhesives contain degraded siloxane silane forms; prehydrolyzed silanol monomer (Calibra Silane) achieves highest bond reliability; HF etching compensates via micromechanical retention
-- [[resin-bonding/simasetha-2021-surface-treatment-lithium-disilicate-bond-strength]] — Simasetha 2021 in vitro: silane + adhesive layer on HF-etched LDGC is the key variable; EXP/ADP highest SBS (45.49 MPa); KS silane alone ≈ no-treatment control
+- [[resin-bonding/simasetha-2021-surface-treatment-lithium-disilicate-bond-strength]] — Simasetha 2021 in vitro: adhesive after silane raised SBS further on HF-etched LDGC; EXP/ADP highest (45.49 MPa); Kerr silane alone ≈ no treatment, but two other silanes alone were significantly higher
 - [[resin-bonding/sagen-2025-composite-porcelain-bond-strength-surface-treatment]] — Sagen 2025 in vitro: for feldspathic porcelain chipping repair, bonding method (separate silane+adhesive >> universal adhesive) dominates over surface treatment (HF ≈ diamond roughening); 50-70% universal adhesive debonding at thermal cycling
 - [[resin-bonding/grangeiro-2024-preheated-composite-picn-feldspathic-bond-strength]] — Grangeiro 2024 in vitro: preheated composite (68°C) achieves highest µSBS to both Vita Mark II feldspathic ceramic and Vita Enamic PICN vs resin cement and flowable composite, at baseline and after thermocycling
 - [[resin-bonding/del-bianco-2025-lithium-disilicate-cleaning-bond-strength]] — Del Bianco 2025 in vitro: after saliva+try-in paste contamination of IPS e.max CAD, Monobond Etch&Prime (self-etching ceramic primer) equals 5% HF re-etching in SBS; water, PA, ethanol, Ivoclean all insufficient
@@ -2140,7 +2140,7 @@ tags: []
 - [[drug/analgesics/singh-2023-dexamethasone-vs-methylprednisolone-third-molar-sr-ma]] — Singh 2023 · sr+ma · 덱사메타손 vs 메틸프레드니솔론 직접 비교(7 RCT, PROSPERO CRD42020161341): 통증·부종 동등, 덱사메타손이 술후 2일 개구제한 유의 우월(SMD −0.69mm, p<0.0001); 근거 중-저 (Sci World J 2023, DOI 10.1155/2023/7412026)
 - [[drug/analgesics/gholami-2021-methylprednisolone-masseter-gluteal-third-molar-rct]] — Gholami 2021 · rct · 메틸프레드니솔론 40mg 교근(Masseter) vs 둔근(Gluteal Muscle) vs 대조군 RCT(n=60): 세 군 간 통증·초음파 부종·개구제한 모두 유의차 없음 (J Oral Maxillofac Surg 2021;79:1829)
 - [[drug/analgesics/ibikunle-2016-prednisolone-qol-third-molar-rct]] — Ibikunle 2016 · rct · 프레드니솔론(Prednisolone) 40mg 경구 vs 점막하 주사 vs 대조(n=186): 양 투여군이 대조 대비 OHIP-14 유의 개선, 점막하 주사가 경구보다 우월(p=0.001) (Oral Maxillofac Surg 2016;20:343)
-- [[drug/analgesics/buyukkurt-2006-prednisolone-diclofenac-third-molar-rct]] — Buyukkurt 2006 · rct · 프레드니솔론 25mg 단독 vs +디클로페낙(Diclofenac) vs 대조(n=45): 병용군이 6h 통증·2·7일 개구제한·7일 부종 모두 우월; 광범위 연조직 부종 예상 시 병용 추천 (J Oral Maxillofac Surg 2006;64:1761)
+- [[drug/analgesics/buyukkurt-2006-prednisolone-diclofenac-third-molar-rct]] — Buyukkurt 2006 · rct · 프레드니솔론 25mg 단독 vs +디클로페낙(Diclofenac) vs 대조(n=45): 병용군이 6h 통증은 대조군보다, 2·7일 개구제한·7일 부종은 단독군·대조군 모두보다 우월; 광범위 연조직 부종 예상 시 병용 추천 (J Oral Maxillofac Surg 2006;64:1761)
 - [[drug/analgesics/etikala-2019-nsaids-periodontal-implant-therapy-review]] — 서술적 고찰: NSAIDs 치주 치유 상충 결과; COX-2 억제제는 임플란트 골유착 저해 가능; 인체 근거 부족 (Compend 2019)
 - [[drug/analgesics/gomes-2015-nsaids-osseointegration-review]] — 리뷰(31편: 임상2·동물20·세포9): COX-1 억제제는 골유착 저해 안 함, COX-2 억제 능력 있는 약은 저해 가능(in vitro 최강 depressor). 술후 COX-2 선택제 주의 — 'COX-2가 범인' 명제의 근거.
 - [[drug/analgesics/luo-2018-nsaids-osteogenic-activity-osseointegration-sr]] — 체계적문헌고찰(PRISMA/PROSPERO, 13편): 핵심 반전 — 인체 임상(ibuprofen 7일 RCT 2편)은 골유착 영향 無, in vitro·동물만 저해. 효과는 용량·기간·COX-2 선택성 의존, 장기만 저해. 인체 COX-2 선택제 연구 부재(공백).
@@ -5048,7 +5048,7 @@ tags: []
 
 ### complete-denture
 - [[complete-denture/sharka-2019-ohrqol-dentures-implant-overdentures]] — Umbrella SR(JBI, 8편: SR 6/SR+MA 1/MA 1, SIGN 1+~1-): 임플란트유지 오버덴처(IROD)가 통상총의치(CCD) 대비 OHRQoL·만족도 우위 [sr, abstract-only]
-- [[complete-denture/jofre-2010-splinting-mini-implants-marginal-bone-loss-rct]] — Jofre 2010 · RCT+FEA(n=45, 24개월) · 미니임플란트 바 스플린팅 0.92mm < 볼(비스플린팅) 1.43mm 변연골소실; FEA 골응력 52% 감소 확인
+- [[complete-denture/jofre-2010-splinting-mini-implants-marginal-bone-loss-rct]] — Jofre 2010 · RCT+FEA(n=45, 24개월) · 미니임플란트 바 스플린팅 0.92mm vs 볼(비스플린팅) 1.43mm 변연골소실(경향), 수직 골흡수는 비스플린팅에서 유의하게 많음; FEA 골응력 52% 감소 확인
 - [[complete-denture/slot-2022-maxillary-bar-overdentures-four-six-implants-10year]] — Slot 2022 · RCT(n=46, 10년) · 상악 바 오버덴처 4임플란트=6임플란트 생존·MBL·만족도 동등; 골증대 상악에서 4임플란트로 충분
 
 ## Batch ingest (added 2026-07-12) — 즉시식립(IIP) 타이밍 개별 SR/MA 4편 (umbrella review 부재 확인 후 개별 SR/MA로 선회, PMC 풀텍스트 없어 PubMed 초록 기반)
@@ -5198,7 +5198,7 @@ tags: []
 - [[implants/isq/kim-2026-ist-versus-isq-reliability-inter-examiner]] — Controlled lab (7 hygienists, 3 bone models): Anycheck IST vs Osstell ISQ; ICC>0.90 and r>0.85 for both, experience-level independent (Kim & Kahm 2026)
 - [[implants/isq/rosasdiaz-2024-insertion-compression-primary-stability]] — In-vitro (n=120, type II-A bone): under-milling 0.2/0.5/0.8mm increases ITV (25→63 Ncm, p<0.001) but ISQ unchanged (67.6 vs 65.7, p=0.166) — ITV–ISQ dissociation (Rosas-Díaz 2024)
 - [[implants/isq/pagliani-2013-rfa-lateral-displacement]] — 소 골 블록 in vitro(n=30부위): RFA↑ ↔ 측방 변위↓ (P≤0.001), 양쪽 모두 CBCT 골밀도와 유의 상관 — ISQ는 미세이동성(micromobility)의 대리지표
-- [[implants/isq/brizuela-velasco-2015-insertion-torque-isq-micromobility]] — IT vs ISQ vs 임플란트 미세운동 체외 연구: ISQ-미세운동 역선형(r=0.91), IT-미세운동 역지수(R²=0.78), IT 임계값 ~34 N·cm 미만 급증, IT-ISQ 직접 유의 상관(R²=0.73)
+- [[implants/isq/brizuela-velasco-2015-insertion-torque-isq-micromobility]] — IT vs ISQ vs 임플란트 미세운동 체외 연구: ISQ-미세운동 역선형(r=0.91), IT-미세운동 역지수(R²=0.78), IT 약 30 N·cm 미만에서 급증하나 11.57 N·cm에서도 150 µm 이하, IT-ISQ 직접 유의 상관(R²=0.73)
 - [[implants/isq/alimoradi-2024-acoustic-modal-analysis]] — 마이크+FFT 음향모달해석(AMA)이 Osstell ISQ와 R²=0.93 선형 상관; 밀도 2배 시 NF 82% 상승(1219→2239 Hz) vs ISQ 47% — AMA가 더 민감 (PU 골유사체 인비트로)
 - [[implants/isq/ceddia-2025-finite-element-analysis-of-implant]] — FEA로 Cyroth 임플란트 경사(0°·15°·20°)별 ISQ 예측 검증: 실측치 대비 오차 ≤2.86%, 경사 증가 시 ISQ 소폭 상승(D2 60.96→61.10; D3 55.68→55.90)·피질골 응력 55.4→68.4 MPa
 
