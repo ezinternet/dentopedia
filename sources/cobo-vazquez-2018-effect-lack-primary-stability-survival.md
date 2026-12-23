@@ -57,7 +57,7 @@ Clinical implication: poor/absent primary stability at conventional placement do
 
 ## 6. Related Work
 - [[wiki/immediate-implant/primary-stability/jang-2025-flapless-immediate-implant-low-primary-stability]]: immediate flapless cohort with low/no primary stability — 100% survival; this study is the conventional-placement counterpart.
-- [[wiki/immediate-implant/primary-stability/kim-2016-immediately-placed-implant-without-primary]]: single case of osseointegration without primary stability — scale-up to n=92 here.
+- [[wiki/immediate-implant/primary-stability/kim-2016-immediately-placed-implant-without-primary]]: two cases of osseointegration without primary stability — scale-up to n=92 here.
 - Rodrigo et al. 2010 (Clin Oral Implants Res): source of the B/C/D primary-stability-absence classification used here.
 
 ## 7. Glossary
