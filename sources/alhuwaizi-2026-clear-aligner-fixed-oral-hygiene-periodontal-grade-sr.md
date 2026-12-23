@@ -41,7 +41,7 @@ CA의 치주 우위는 장치 자체의 본질적 우월성이 아닌 순응도(
 
 ## 2. Key Contributions
 
-- First SR to apply a **dual RoB 2 + GRADE** appraisal specifically to the CA-vs-FA oral-hygiene / periodontal-health question.
+- SR applying a **dual RoB 2 + GRADE** appraisal specifically to the CA-vs-FA oral-hygiene / periodontal-health question.
 - Anchors the periodontal CA advantage to formal certainty grades (very-low / low) rather than narrative claims.
 - Reframes the CA periodontal "edge" as **compliance-dependent**, not an intrinsic device superiority.
 
