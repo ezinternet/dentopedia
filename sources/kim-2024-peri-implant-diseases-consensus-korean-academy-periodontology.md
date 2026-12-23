@@ -2,7 +2,7 @@
 title: "Current understanding of the etiology, diagnosis, treatment, and management of peri-implant diseases: a narrative review for the consensus report of the Korean Academy of Periodontology"
 authors: Yun-Jeong Kim, Young Woo Song, Shin-Young Park, Jae-Kook Cha, Jun-Beom Park, Ki-Tae Koo
 year: 2024
-doi: 10.5051/jpis.2404630231
+doi: 10.5051/jpis.2403920196
 category: [periodontics]
 pdf_path: /Users/oracleneo/llm-wiki/papers/kim-2024-peri-implant-diseases-consensus-korean-academy-periodontology.pdf
 pdf_filename: kim-2024-peri-implant-diseases-consensus-korean-academy-periodontology.pdf
@@ -29,7 +29,7 @@ definition/prevalence/classification, risk indicators, diagnostic criteria, and 
 - **Title:** Current understanding of the etiology, diagnosis, treatment, and management of peri-implant diseases: a narrative review for the consensus report of the Korean Academy of Periodontology
 - **Authors:** Yun-Jeong Kim, Young Woo Song, Shin-Young Park, Jae-Kook Cha, Jun-Beom Park, Ki-Tae Koo
 - **Year:** 2024
-- **DOI:** 10.5051/jpis.2404630231
+- **DOI:** 10.5051/jpis.2403920196
 - **Study type:** consensus
 
 ## 2. Key Contributions
