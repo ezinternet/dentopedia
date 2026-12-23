@@ -27,9 +27,9 @@ tags: [mri, artifacts, titanium-implant, zirconia-implant, implant-geometry, mag
 This ex vivo study evaluated whether dental implant geometry influences the severity of MRI artifacts independent of material. Six implants (three titanium SLA and three zirconia, Straumann) in three geometries (3.3x8 / 4.1x8 / 4.1x14 mm) were placed in nine porcine rib bone samples, scanned with a 3T T1W turbo spin echo protocol, and measured against micro-CT reference images of the implant bed. Titanium produced a mean artifact zone of 2.57 ± 1.09 mm versus 0.37 ± 0.20 mm for zirconia (p<0.01 material effect), but neither measurement site (p=0.73) nor implant geometry (p=0.43) affected artifact extent. Clinically, artifact reduction in MRI is therefore achieved through material selection — zirconia implants yield roughly a 7-fold smaller artifact — not by choosing a narrower or shorter implant.
 
 ## Key Contributions
-- First controlled comparison isolating implant geometry (diameter x height) from material as an independent MRI-artifact factor at 3T.
+- Controlled comparison isolating implant geometry (diameter x height) from material as an independent MRI-artifact factor at 3T.
 - Quantified a ~7-fold smaller artifact zone for zirconia vs titanium (0.37 vs 2.57 mm), intrarater reliability 0.92.
-- Shows geometry does not drive artifact extent, refuting the extrapolation from larger fixation-screw data that longer implants artifact more.
+- Shows geometry does not drive artifact extent, unlike earlier fixation-screw data (16–22 mm screws), which the authors attribute to the larger sizes; only one implant per geometry and material was tested.
 
 ## Methodology
 - **Design**: Ex vivo bench experiment (porcine rib bone, n = 9, G*Power-calculated; formaldehyde-fixed)
