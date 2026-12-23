@@ -44,7 +44,7 @@ The null hypothesis (coatings do not affect preload or RTV) was rejected for PTF
 
 ## Key Contributions
 
-- **RTV reversal effect**: PTFE's clinically problematic low RTV (nCL) flips to the highest RTV under oral-environment cyclic loading — a clinically important and previously unreported phenomenon.
+- **RTV reversal effect**: PTFE's clinically problematic low RTV (nCL) flips to the highest RTV under oral-environment cyclic loading — a clinically important finding.
 - **GapSeal stability**: Maintains high RTV without CL and no microgap creation; appropriate for non-parafunctional or early-loading scenarios.
 - **Preload caveat**: Both coatings leave preload ≤ control; PTFE significantly reduces preload in all conditions (30.29–29.92 Ncm vs 31.72–30.95 Ncm for control).
 - **Micro-CT safety**: Neither coating introduces microgaps at the implant–abutment interface.
