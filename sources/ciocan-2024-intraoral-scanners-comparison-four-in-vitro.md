@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-In vitro study (Diagnostics 2024, Carol Davila University Bucharest) head-to-head comparing four intraoral scanner (IOS) systems on trueness (deviation from reference, µm) and precision (scan-to-scan repeatability, µm) using a standardized dental model under identical conditions.
+In vitro study (Diagnostics 2024; Bucharest) of full-arch scanning accuracy of four intraoral scanners (IOS): Trios 5, CEREC Primescan, Planmeca Emerald S and Medit i700. A maxillary digital master model (ISO 20896-1) was 3D-printed, scanned 15 times per scanner, and each STL file was aligned to the master STL.
 
-Statistically significant differences in both trueness and precision were found between scanners, with performance rankings varying by arch region (anterior vs posterior); all devices fell within clinically acceptable range for single-unit prosthetics, but variation increased for full-arch scanning.
+Mean absolute deviation was 112 / 127 / 117 / 114 µm and trueness ((90th−10th percentile)/2) was 168 / 192 / 181 / 161 µm for Trios 5 / Primescan / Emerald S / i700; the largest difference between systems was under 26 µm. The authors judged all four to be within a 200 µm full-arch threshold, with Primescan approaching the limit.
 
-In vitro testing on a single typodont does not capture the complexity of clinical conditions (moisture, saliva, patient movement), and the four-scanner comparison does not represent the full market; generalizability requires clinical validation studies.
+The authors conclude that any of the four can record a dentate full arch; edentulous and implant full-arch cases need more study. Single-unit accuracy was not measured, and no p-values for scanner-to-scanner differences are reported.
 
 ## 세줄요약
 
-In vitro 연구 (Diagnostics 2024, 루마니아 Carol Davila 대학교) — 표준화된 치아 모형을 이용해 구강내 스캐너 (Intraoral Scanner, IOS) 4종을 동일 조건에서 진정도 (Trueness, µm) 및 정밀도 (Precision, µm)로 직접 비교.
+구강스캐너 (Intraoral Scanner, IOS) 4종(Trios 5, CEREC Primescan, Planmeca Emerald S, Medit i700)의 전악 스캔 정확도를 비교한 in vitro 연구(Diagnostics 2024, 부쿠레슈티). ISO 20896-1 기반 상악 디지털 마스터 모형을 3D 프린팅해 기기당 15회 스캔하고 마스터 STL과 중첩했다.
 
-스캐너 간 진정도와 정밀도 모두 통계적으로 유의한 차이가 있었으며, 성능 순위는 치열궁 부위(전치부 vs 구치부)에 따라 달라졌음; 단일치 보철에서는 모든 기기가 임상적 허용 범위 내에 있었으나 전악 스캔 시 편차가 증가.
+평균 절대 편차 (Mean Absolute Deviation, MAD)는 Trios 5 112·Primescan 127·Emerald S 117·i700 114 µm, 진실도 (Trueness)는 168·192·181·161 µm였고 기기 간 최대 차이는 26 µm 미만이었다. 저자들은 4종 모두 전악 기준 200 µm 이내이며 Primescan은 상한에 가깝다고 보았다.
 
-단일 모형에서의 in vitro 검사는 구내 임상 환경(수분·타액·환자 움직임)을 반영하지 못하고 4종 비교는 전체 시장을 대표하지 않으므로, 임상 적용을 위해서는 임상 검증 연구가 필요.
+유치악 전악 스캔은 4종 모두 가능하다는 결론이다. 무치악·임플란트 전악은 추가 연구가 필요하고, 단일 수복물 정확도는 측정하지 않았으며 기기 간 차이의 p값도 보고하지 않았다.
 
 ## 1. Document Information
 - **Journal**: Diagnostics 2024, 14, 1453
@@ -32,25 +32,31 @@ In vitro 연구 (Diagnostics 2024, 루마니아 Carol Davila 대학교) — 표�
 - **Study type**: In vitro; Carol Davila University of Medicine and Pharmacy, Bucharest, Romania
 
 ## 2. Key Contributions
-- Head-to-head in vitro comparison of 4 different IOS devices on trueness (deviation from reference) and precision (reproducibility)
-- Provides clinically relevant accuracy benchmarks across devices tested in identical conditions
-- Identifies which scanners perform better for specific clinical scenarios
+- Compares Trios 5, CEREC Primescan, Planmeca Emerald S and Medit i700 for full-arch accuracy under one protocol.
+- Largest difference between systems was under 26 µm; all within the authors' 200 µm full-arch threshold.
 
 ## 3. Methodology
-- **Design**: In vitro; standardized dental model scanned with 4 IOS systems
-- **Metrics**: Trueness (deviation from reference scan, µm) and precision (scan-to-scan repeatability, µm)
-- **Reference**: Laboratory scanner or CT scan as gold standard
-- **Setting**: Carol Davila University, Bucharest
+- **Design**: in vitro; ISO 20896-1 maxillary digital master model, 3D-printed, 15 scans per scanner
+- **Reference**: the master STL file (not a laboratory scanner or CT)
+- **Software**: Medit Link / Medit Design v3.1.0
 
 ## 4. Key Results
-- Statistically significant differences in trueness and precision between scanners
-- Specific performance ranking dependent on arch region (anterior vs posterior)
-- All devices within clinically acceptable range for single-unit prosthetics but variation increases for full-arch scanning
+| Metric (µm) | Trios 5 | Primescan | Emerald S | Medit i700 |
+|---|---|---|---|---|
+| Mean absolute deviation (MAD) | 112 | 127 | 117 | 114 |
+| Root mean square error (RMSE) | 165 | 179 | 156 | 174 |
+| Standard deviation | 164 | 179 | 153 | 174 |
+| Median | 11 | 15 | 14 | 6 |
+| Trueness, (90th − 10th percentile)/2 | 168 | 192 | 181 | 161 |
+
+- The largest difference between systems was under 26 µm, which the authors consider of no considerable clinical significance.
+- The abstract reports lower deviation in the anterior region (MAD 112 µm) than in the posterior region (127 µm).
+- No p-values for scanner-to-scanner differences and no single-unit results are reported.
 
 ## 5. Limitations
 - In vitro setting; clinical (intraoral) performance may differ due to moisture, saliva, patient movement
 - Limited to 4 devices; rapidly changing market
-- Single model/typodont may not represent all clinical tooth preparations
+- One 3D-printed dentate model; edentulous and implant full arches need more study
 
 ## 6. Related Work
 - Alkadi 2023 (IOS accuracy factors narrative review, Diagnostics)
