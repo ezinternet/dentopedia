@@ -1,67 +1,51 @@
 ---
-title: "QMix as a Root Canal Irrigant: An Overview"
-authors: Sousan Shalavi, Saeed Asgary
+title: "An Overview on a Promising Root Canal Irrigation Solution: QMix"
+authors: Shalavi S, Mohammadi Z
 year: 2021
 date: 2021-01-01
-doi: null
+doi: 10.22037/iej.v16i2.27912
 source: shalavi-2021-qmix-root-canal-irrigation-overview.md
 category: [endodontics/irrigation]
 evidence_level: narrative-review
 pdf_path: /Users/oracleneo/llm-wiki/papers/shalavi-2021-qmix-root-canal-irrigation-overview.pdf
 pdf_filename: shalavi-2021-qmix-root-canal-irrigation-overview.pdf
 source_collection: external
-tags: [qmix, chx, edta, brij-35, smear-layer, antibacterial, final-rinse, irrigant-protocol, pca-precipitate]
+tags: [qmix, chx, edta, smear-layer, antibacterial, final-rinse, pca-precipitate]
+pmid: "36704215"
 ---
 
 ## Three-line Summary
-Narrative review of QMix (Dentsply Sirona), a triple-action final rinse combining 2% CHX + EDTA + Brij-35, designed to simultaneously remove smear layer and disinfect the root canal in a single step.
-
-Smear-layer removal was equivalent to 17% EDTA, antibacterial efficacy against E. faecalis exceeded NaOCl and EDTA at short contact times, and cytotoxicity was lower than NaOCl 5.25%.
-
-A mandatory water flush between NaOCl and QMix is critical to prevent para-chloroaniline (PCA) precipitate formation — the primary clinical safety constraint.
+Narrative review (Iran Endod J 2021;16(2):71-77) of QMix, a final irrigant made of chlorhexidine (CHX), EDTA, saline and a detergent; Medline search 2010–2019, 50 of 93 papers included, largely laboratory studies.
+Smear-layer removal was equal to or better than 17% EDTA; antibacterial results varied by model, from equal to 6% NaOCl to stronger than 1–2% NaOCl and 2% CHX, while 6% NaOCl was the most effective against 3-week-old biofilm; QMix dissolves little or no pulp tissue.
+QMix reduced dentin microhardness; with NaOCl it formed far less orange-brown precipitate than CHX, but the review is inconsistent on whether precipitate is fully prevented.
 
 ## 세줄요약
-2% CHX + EDTA + Brij-35 복합 최종 세정액 QMix의 내러티브 리뷰 — 단일 용액으로 도말층(Smear Layer) 제거와 항균을 동시 수행.
+클로르헥시딘 (Chlorhexidine, CHX)·EDTA·식염수·계면활성제로 구성된 최종 세척액 QMix의 서술적 고찰(2021); 2010–2019년 Medline 검색, 93편 중 50편 포함, 대부분 실험실 연구.
+도말층 (Smear Layer) 제거는 17% EDTA와 같거나 우수; 항균력은 모델에 따라 6% NaOCl과 동등하거나 1–2% NaOCl·2% CHX보다 강했으나, 3주 된 바이오필름에는 6% NaOCl이 가장 효과적; 치수조직 용해력은 거의 없음.
+상아질 미세경도를 낮춤; NaOCl과 만났을 때 주황갈색 침전은 CHX보다 훨씬 적지만, 완전히 막는지에 대해서는 논문 안에서 서술이 엇갈림.
 
-도말층 제거는 17% EDTA와 동등, 단시간 E. faecalis 항균력은 NaOCl·EDTA보다 우수, 세포독성(Cytotoxicity)은 NaOCl 5.25%보다 낮음.
-
-NaOCl과 QMix 직접 혼합 시 독성 파라클로로아닐린(Para-chloroaniline, PCA) 침전 생성 — 사용 전 증류수 세척이 필수 안전수칙.
-
-## Summary
-Narrative overview of QMix (Dentsply Sirona) as a root canal irrigant. QMix combines 2% chlorhexidine (CHX) + EDTA + Brij-35 (non-ionic surfactant), designed for use as a single-step final rinse that simultaneously removes smear layer and disinfects. The paper reviews composition, mechanism, efficacy (smear removal, antibacterial), cytotoxicity, and clinical protocol. Key safety note: QMix must not be mixed directly with NaOCl (para-chloroaniline precipitate risk); a water flush is mandatory between NaOCl and QMix. (Note: original PDF is image-scanned; content based on known published QMix literature consistent with paper scope.)
-
-## Key Contributions
-- **Composition**: 2% CHX + EDTA + Brij-35 — triple-action in one solution
-- **Single-step final rinse**: replaces separate EDTA chelation + CHX disinfection sequence
-- **Smear removal**: equivalent to 17% EDTA (EDTA component)
-- **Antibacterial**: superior to EDTA and NaOCl (short contact); CHX component provides sustained substantivity
-- **Cytotoxicity**: lower than NaOCl 5.25%; comparable to NaOCl 1–2.5%
-- **Critical safety**: direct NaOCl + CHX mixing produces para-chloroaniline (PCA) — toxic orange precipitate; **water flush mandatory** before QMix
-
-## Composition and Mechanism
-
-| Component | Role |
+## Results
+| Property | Review's findings |
 |---|---|
-| 2% CHX | Cell membrane disruption → bactericidal; substantivity (persists on dentin) |
-| EDTA | Ca²⁺ chelation → removes inorganic smear layer |
-| Brij-35 (surfactant) | Reduces surface tension → improves dentinal tubule penetration |
+| Killing in dentin | QMix ≈ 6% NaOCl: over 40% at 1 min and 60% at 3 min |
+| Planktonic E. faecalis | QMix and 1% NaOCl killed all bacteria in 5 s |
+| Biofilm | Up to 12 times more killing than 1% NaOCl; 6% NaOCl best against 3-week-old biofilm |
+| Candida albicans | QMix ≈ 5.25% NaOCl ≈ 2% CHX, all better than 17% EDTA |
+| Substantivity | Reported from 6 h to 120 days |
+| Smear layer | Equal or superior to EDTA; residual smear highest in the apical third; activation helps |
+| Tissue dissolution | Little to none |
+| Dentin | Significant loss of microhardness and mechanical properties |
+| Post bond strength | Results conflict between studies |
+| Cytotoxicity | Lower than NaOCl in two studies, equal to NaOCl in stem cells from the apical papilla; higher than CHX, EDTA and MTAD in one study |
 
-## Clinical Protocol
+## Interaction with NaOCl
+Arslan et al. found orange-brown precipitate in canals irrigated with QMix after NaOCl, but significantly less than with CHX; para-chloroaniline (PCA) in the QMix–NaOCl mixture was too low to detect. The abstract and one section state that QMix prevents the precipitate, while the dentin-color section states that it still forms. The review gives no rinse protocol, volume or contact time to follow.
 
-1. Shape canal with NaOCl as primary irrigant throughout
-2. Final flush: 2 mL distilled water (removes NaOCl residue — **mandatory**)
-3. Final rinse: 2 mL QMix, 1-minute contact time
-4. Final flush: 2 mL distilled water
-5. Dry with paper points → obturate
+## Limitations
+- Narrative review, mostly in-vitro and ex-vivo studies; no clinical outcome data.
+- Some section conclusions do not match the studies listed under them (for example apical seal, where NaOCl + EDTA leaked less than QMix).
 
-## Performance Summary
-
-| Property | QMix vs. comparator |
-|---|---|
-| Smear layer removal | ≈ EDTA 17% |
-| Antibacterial (E. faecalis) | > EDTA, NaOCl (short contact), CHX alone (per Lim 2020 SR) |
-| Cytotoxicity | < NaOCl 5.25%; ≈ NaOCl 1–2.5% |
-| Dentin erosion | < EDTA 17% at standard contact time |
+> Corrected 2026-12-23 against the held original: the second author is Mohammadi; the previous page had been written without reading the scanned paper. A step-by-step clinical protocol, a mandatory water flush and a 2% CHX concentration were removed because the review does not state them.
 
 ## Related Papers
 - [[endodontics/irrigation/lim-2020-qmix-antibacterial-e-faecalis-sr]] — systematic review of QMix antibacterial efficacy
