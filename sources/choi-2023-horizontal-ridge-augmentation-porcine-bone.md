@@ -45,11 +45,11 @@ Porcine xenograft holds up over 5+ years in HRA with MBL comparable to published
 
 ## Key Contributions
 
-- Provides the **first ≥5-year implant-level outcome data for horizontal ridge augmentation using a porcine-derived xenograft**, a graft species that until now was supported here only by 4–6-month histology and CBCT width data.
+- Provides **≥5-year implant-level outcome data for horizontal ridge augmentation using a porcine-derived xenograft**, a graft species that until now was supported here only by 4–6-month histology and CBCT width data.
 - Separates a **porcine-only subgroup (n=24)** from a **mixed-graft subgroup (n=25)** and shows the two behave very differently — 100% survival/success versus 92.0% survival / 80.0% success — making case complexity, not material species, the dominant explanatory variable.
 - Reports **membrane use has no measurable effect** on MBL in either the whole cohort or the porcine-only subset (12 vs 12 split, P=0.443 at 1 year and P=0.843 at final), consistent with Gielkens et al.'s null finding.
 - Isolates **infection as the single mechanism of every failure**: all 5 failed/compromised sites occurred in 2 patients, all were ridge-split plus mixed-graft sites, and all had perioperative infection with a causal link traced to prosthesis loading.
-- Reports **ISQ trajectory** (primary 72.1 ± 8.9 → secondary 76.9 ± 10.8) for simultaneously grafted implants, i.e. no stability dip below the immediate-loading threshold even with simultaneous HRA.
+- Reports **ISQ trajectory** (primary 72.1 ± 8.9 → secondary 76.9 ± 10.8) for simultaneously grafted implants, measured at two time points only.
 
 ## Methodology
 
