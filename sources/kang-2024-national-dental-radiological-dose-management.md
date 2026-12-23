@@ -2,7 +2,7 @@
 title: "National-level Dental Radiological Dose Management"
 authors: Ju Hee Kang
 year: 2024
-doi: null
+doi: 10.22974/jkda.2024.62.2.006
 category: [radiology]
 pdf_path: /Users/oracleneo/llm-wiki/papers/kang-2024-national-dental-radiological-dose-management.pdf
 pdf_filename: kang-2024-national-dental-radiological-dose-management.pdf
