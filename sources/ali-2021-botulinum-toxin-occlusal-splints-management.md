@@ -35,7 +35,7 @@ BTX와 교합안정장치 모두 대조군 대비 환자만족도(TMD/NS)·수�
 - **Design**: 3-arm parallel, single-blinded (assessor), pretest-posttest RCT, 12-month follow-up
 
 ## 2. Key Contributions
-- First RCT to evaluate BTX vs. occlusal splints vs. nightly OD removal in implant-supported overdenture (OD) bruxers.
+- RCT evaluating BTX vs. occlusal splints vs. nightly OD removal in implant-supported overdenture (OD) bruxers.
 - Combines subjective sleep quality (PSQI), subjective satisfaction (TMD numeric scale), and objective prosthodontic (mechanical) complications.
 - 12-month follow-up — longer than most BTX-bruxism RCTs.
 - Bruxoff ambulatory EMG/ECG used as definite-bruxism diagnostic device.
