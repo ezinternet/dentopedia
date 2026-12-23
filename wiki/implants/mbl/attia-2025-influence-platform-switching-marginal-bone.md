@@ -26,7 +26,7 @@ relations:
 
 Retrospective clinical study (37 patients with immediate dental implants, 21 platform switching (PS) vs 16 platform matching (PM), follow-up 6 months to 23 years, University Hospital Gießen) comparing marginal bone loss (MBL) and implant success.
 
-Mesial MBL was significantly lower with PS (0.26mm vs 0.75mm, p=0.044); regression confirmed PM associated with significantly greater mesial bone loss (β=2.11, p=0.039); distal MBL and overall implant success (Buser/Albrektsson/Attia scores) showed no significant group difference.
+Mesial total bone loss did not differ significantly between groups (PS 0.26 vs PM 0.75 mm, p=0.476); the mesial current bone level did (2.24 vs 3.00 mm, p=0.044), and in adjusted regression PM was associated with greater mesial bone loss (β=2.11, p=0.039); distal MBL and overall implant success (Buser/Albrektsson/Attia scores) showed no significant group difference.
 
 Both configurations remained functional long-term (up to 23 years); PS may offer a mesial-bone-preservation advantage in immediate implants, but small sample size and an uneven smoking-status distribution (PS group only) limit certainty.
 
@@ -34,7 +34,7 @@ Both configurations remained functional long-term (up to 23 years); PS may offer
 
 후향적 임상연구(즉시식립 임플란트 37명, 플랫폼 스위칭(Platform Switching, PS) 21 vs 일반형(Platform Matching, PM) 16, 추적 6개월~23년, 독일 기센대학병원) — 변연골소실(Marginal Bone Loss, MBL)·임플란트 성공률 비교.
 
-근심측 MBL은 PS군에서 유의하게 낮음(0.26mm vs 0.75mm, p=0.044); 회귀분석에서도 PM이 근심측 골소실 증가와 유의하게 연관(β=2.11, p=0.039); 원심측 MBL·전체 성공률(Buser/Albrektsson/Attia 점수)은 군간 유의차 없음.
+근심측 총 골소실은 군간 유의차 없음(PS 0.26 vs PM 0.75mm, p=0.476); 유의했던 것은 근심측 현재 골높이(2.24 vs 3.00mm, p=0.044)이며, 보정 회귀분석에서는 PM이 근심측 골소실 증가와 연관(β=2.11, p=0.039); 원심측 MBL·전체 성공률(Buser/Albrektsson/Attia 점수)은 군간 유의차 없음.
 
 두 방식 모두 장기(최대 23년) 기능 유지; PS가 즉시식립에서 근심측 골보존 이점을 가질 수 있으나, 소표본·흡연자가 PS군에만 편중된 점이 확신도를 제한.
 
