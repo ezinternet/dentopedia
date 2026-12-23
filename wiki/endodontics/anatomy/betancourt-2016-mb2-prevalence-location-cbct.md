@@ -24,7 +24,7 @@ Large cross-sectional in vivo CBCT survey (n=1,100 Chilean maxillary molars, 550
 
 MB2 prevalence was 69.8% in first molars (1MM; female predominance, p=0.005) and 46.9% in second molars (2MM; male predominance, p<0.001); PMB1-PMB2 distance averaged 2.68 mm (1MM) and 2.41 mm (2MM).
 
-Clinicians can use the geometric rule "search ~2.5 mm palatal to MB1, slightly mesial to the MB1-PP line, just apical to the chamber floor"; high ethnic-population specificity means these figures should not be extrapolated to non-Chilean populations.
+Clinicians can use the geometric rule "search ~2.5 mm [calc] palatal to MB1, slightly mesial to the MB1-PP line, just apical to the chamber floor"; high ethnic-population specificity means these figures should not be extrapolated to non-Chilean populations.
 
 ## 세줄요약
 
