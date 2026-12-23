@@ -27,11 +27,9 @@ findings are exploratory with no definitive clinical superiority of either mater
 
 ## 세줄요약
 
-분할구 RCT (20명, 12개월): 지르코니아 임플란트는 12개월 시점 Actinobacteria 감소·미생물 다양성 우세 경향을 보였고 티타늄은 다양성 감소;
+분할구 RCT (20명, 12개월): 지르코니아 임플란트는 12개월 시점 Actinobacteria 감소·티타늄보다 높은 미생물 다양성을 보였다(두 재료 모두 시간에 따라 다양성 증가);
 
 베타 다양성은 재료 간 차이 없으며, 어느 재료의 임상적 우위도 결론 짓기 어렵다.
-
-(incomplete)
 
 ## 1. Document Information
 
@@ -48,7 +46,7 @@ findings are exploratory with no definitive clinical superiority of either mater
 
 ## 2. Key Contributions
 
-1. First split-mouth RCT using 16S rRNA sequencing to compare peri-implant microbiome of zirconia vs titanium over 12 months in overdenture patients
+1. Split-mouth RCT using 16S rRNA sequencing to compare peri-implant microbiome of zirconia vs titanium over 12 months in overdenture patients
 2. Zirconia showed higher microbial diversity at 12 months than titanium (Shannon index)
 3. Zirconia showed decreases in Fusobacteria and Proteobacteria (T0→T1); titanium showed Actinomyces israelii increase at 12 months
 4. Beta diversity (community composition overall) did not differ significantly between materials — null hypothesis partially rejected for composition/diversity metrics but composition overlap is large
