@@ -11,7 +11,7 @@ source_collection: external
 
 ## Why Ingested
 
-치주염 기왕력이 임플란트 실패·치주위임플란트염의 독립 위험인자라는 결론을 **전향 코호트만 선별 + 시험순차분석 (Trial Sequential Analysis, TSA)** 으로 처음 검증한 SR+MA — 기존 [[wiki/implants/survival/marty-2024-implant-treated-periodontitis-sr-ma]] (혼합설계 SR, 치주위임플란트염 약 4.8배)와 [[wiki/implants/survival/roccuzzo-2022-implants-periodontitis-history-20year-prospective]] (단일 20년 코호트, HR ≈ 2)의 결론을 12코호트 4,425개 임플란트 풀링(RR 1.74 / 4.09)으로 재확인하되, 필요정보량 (Required Information Size, RIS) 미달로 치주위임플란트염·변연골소실·탐침깊이는 "유의하나 미확정"으로 격하시킨다 — [미검증] 근거등급 경계를 데이터로 보여주는 페이지.
+치주염 기왕력이 임플란트 실패·치주위임플란트염의 독립 위험인자라는 결론을 **전향 코호트만 선별 + 시험순차분석 (Trial Sequential Analysis, TSA)** 으로 처음 검증한 SR+MA — 기존 [[wiki/implants/survival/marty-2024-implant-treated-periodontitis-sr-ma]] (혼합설계 SR, 치주위임플란트염 약 4.8배)와 [[wiki/implants/survival/roccuzzo-2022-implants-periodontitis-history-20year-prospective]] (단일 20년 코호트; 생존율 군간 차이 없음, 유지관리 불순응 시 상실 증가)를 12코호트 4,425개 임플란트 풀링(RR 1.74 / 4.09)으로 확장하되, 필요정보량 (Required Information Size, RIS) 미달로 치주위임플란트염·변연골소실·탐침깊이는 "유의하나 미확정"으로 격하시킨다 — [미검증] 근거등급 경계를 데이터로 보여주는 페이지.
 
 ## Three-line Summary
 
