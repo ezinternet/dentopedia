@@ -135,7 +135,7 @@ LLM-Wiki 세정·소독 **36편 합성** (2026-07-11 refresh — 34편 버전에
 |---|---|---|
 | **sr+ma (in-vitro)** | [[endodontics/irrigation/paixao-2022-sonic-ultrasonic-activation-sr-ma]] | **음파 (Sonic)가 근첨 1/3 도말층 제거 우수** (MD −0.48, p=0.03); **초음파 (PUI)는 중간·근첨 1/3 push-out 결합강도 우수**; 치관부 동등 |
 | **sr+ma (in-vitro)** | [[endodontics/irrigation/zhou-2021-xpf-pui-medicament-removal-sr-ma]] | Ca(OH)₂ 제거: **PUI > XP-Endo Finisher** (OR 3.09); **NaOCl+EDTA 병용 시 차이 소실** (OR 1.51); PUI 우위는 2주 드레싱에서 유의 |
-| **narrative-review** | [[endodontics/irrigation/mohammadi-2019-smear-layer-irrigants-review]] | MTAD > EDTA (속도); QMix ≈ EDTA ≈ 말레산; HEBP 최약; **NaOCl 단독은 무기질 제거 불가** |
+| **narrative-review** | [[endodontics/irrigation/mohammadi-2019-smear-layer-irrigants-review]] | MTAD > EDTA (단 저자들도 논란으로 표기); QMix ≈ EDTA; 말레산 ≥ EDTA; **HEBP는 탈회력이 약해 단독 최종 세척 불가** (초록만 보유) |
 
 [확인] 도말층·약물 잔류 제거 정리:
 - **근첨 1/3**: Sonic이 가장 효율적 (Paixao 2022)
