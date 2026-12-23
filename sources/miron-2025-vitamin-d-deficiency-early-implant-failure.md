@@ -14,7 +14,7 @@ text_filename: miron-2025-vitamin-d-deficiency-early-implant-failure.txt
 
 ## Why Ingested
 
-This is the newest and largest systematic review (43 studies: 16 animal + 27 human, published up to May 2025) establishing the vitamin D–osseointegration subdomain, reporting that vitamin D deficiency is associated with up to a fourfold increase in early implant failures. It extends the earlier sibling SR [[implants/vitamin-d/werny-2022-vitamin-d-osseointegration-dental-implants-sr]] and the umbrella review [[implants/vitamin-d/tallon-2024-vitamin-d-osseointegration-umbrella-review]], and adds a modifiable systemic risk factor alongside the classic risk landscape in [[implants/moy-2005-dental-implant-failure-rates-risk]] and the smoking-EDIF evidence in [[implants/fan-2024-smoking-early-implant-failure-sr-ma]].
+This is a recent systematic review (43 studies: 16 animal + 27 human, published up to May 2025) establishing the vitamin D–osseointegration subdomain, reporting that vitamin D deficiency is associated with up to a fourfold increase in early implant failures. It extends the earlier sibling SR [[implants/vitamin-d/werny-2022-vitamin-d-osseointegration-dental-implants-sr]] and the umbrella review [[implants/vitamin-d/tallon-2024-vitamin-d-osseointegration-umbrella-review]], and adds a modifiable systemic risk factor alongside the classic risk landscape in [[implants/moy-2005-dental-implant-failure-rates-risk]] and the smoking-EDIF evidence in [[implants/fan-2024-smoking-early-implant-failure-sr-ma]].
 
 (Note: abstract-only — full text not retrieved from PMC; all claims below are grounded in the published abstract.)
 
@@ -47,7 +47,7 @@ Systematic review (43 studies = 16 animal + 27 human, search to May 2025) findin
 
 ## 2. Key Contributions
 
-- Largest synthesis to date of the vitamin D–osseointegration relationship: 43 included studies from 151 screened.
+- Synthesis of the vitamin D–osseointegration relationship: 43 included studies from 151 screened.
 - Quantifies the deficiency signal: vitamin D deficiency associated with up to a fourfold increase in early implant failures.
 - Separates the evidence by species: 16 animal and 27 human studies, with directionally concordant findings.
 - Highlights supplementation as a modifiable, pre-operative intervention that improves osseointegration, BIC, and peri-implant bone preservation, including in diabetics.
