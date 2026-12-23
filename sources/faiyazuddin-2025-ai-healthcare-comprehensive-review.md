@@ -33,7 +33,7 @@ Narrative 방법론(PRISMA 무, 질 평가 없음), risk-of-bias 등급화 미�
 - Note: General healthcare focus (not dentistry-specific); included for broader AI context
 
 ## 2. Key Contributions
-- Quantifies AI-in-healthcare publication growth trajectory (4.5× over decade)
+- Quantifies AI-in-healthcare publication growth trajectory (about 4.6× over decade)
 - Maps AI core technology stack (robotics, ML, DL, NLP) to deployment domains (patient interaction, predictive analytics, remote monitoring)
 - Names case studies (Google Health, IBM Watson Health) as deployment exemplars
 
