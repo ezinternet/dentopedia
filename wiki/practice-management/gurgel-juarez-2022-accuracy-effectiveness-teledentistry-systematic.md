@@ -42,7 +42,7 @@ The major caveat is evidence quality: all 6 SRs were low (1) or critically low (
 
 ## Key Contributions
 
-- First umbrella-level synthesis quantifying teledentistry **accuracy and effectiveness** across the full screening → diagnosis → treatment pathway.
+- Umbrella-level synthesis quantifying teledentistry **accuracy and effectiveness** across the full screening → diagnosis → treatment pathway.
 - Endorses teledentistry for **referrals, treatment planning, and monitoring** as the evidence-supported service-delivery use cases.
 - Identifies the **asynchronous + smartphone** configuration as the feasible, scalable implementation pathway.
 - Names the practical accuracy moderator: assessor **education/experience parity** between remote and in-person clinicians.
