@@ -20,6 +20,7 @@ source_papers:
   - wiki/digital-workflow/papaspyridakos-2014-accuracy-of-implant-impressions.md
   - wiki/digital-workflow/schlenz-2022-transfer-accuracy-digital-conventional-full-arch.md
   - wiki/digital-workflow/fouda-2025-accuracy-digital-workflow-implant-fullarch.md
+  - wiki/digital-workflow/papazoglou-2019-accuracy-complete-arch-implant-impression.md
 ---
 
 ## 한국어 핵심요약
@@ -33,12 +34,13 @@ source_papers:
 > - **IOS 오차의 위치**: 원심 말단 변형과 국소 인접면·치경부 편차 (Ender 2016 편차 지도) — 전악 후방으로 갈수록 오차가 쌓인다는 decision ladder의 결론과 같다.
 > - **숫자를 읽는 주의점**: Ender 2026 임상 trueness는 참값이 아니라 **전통 폴리에테르 인상으로 만든 모형을 기준**으로 잰 값이다 → "전통 인상과 얼마나 가까운가"이지 절대 정확도가 아니다. in vitro와 in vivo 수치도 직접 비교하면 안 된다.
 > - **임플란트 인상 (Papaspyridakos 2014 SR, 76편)**: 연결(splinted) 인상 > 비연결 — 완전 무치악 15:1:9, 부분 무치악 8:2:3 (우세:열세:차이없음); 완전 무치악은 개방형 트레이 (open tray) > 폐쇄형 10:1:10, 부분 무치악 임상 1편은 차이 없음; 인상재(폴리에테르 vs PVS) 영향 없음, 임플란트 각도는 영향 있음. 2014년 시점 디지털 임플란트 인상 근거는 부족.
+> - **"인상재 영향 없음"의 단서 (Papazoglou 2019, in vitro, 초록만)**: 무치악 모형·임플란트 4개에서 교합인기용 실리콘+개방형 맞춤 트레이+비연결이 폴리에테르+연결과 유의차가 없었고 나머지 4술식보다 정확했다. 같은 실리콘도 플라스틱 기성 트레이에서는 최하위. 모형 연구 1편이고 오차 수치를 확인하지 못해 **연결+개방형 권고는 그대로 둔다**.
 > - **그 공백의 현재**: Fouda 2025 (in vitro, TRIOS 5 전악 임플란트 프레임 10개) — 수동적 적합 통과 3/10, 주 오차원은 스캔. 전악 임플란트에서는 IOS 단독보다 기공실 검증·시적 확인이 여전히 필요하다.
 > - **임상 결론**: ① 단관·사분악 → IOS를 기본으로 (전통 고정밀 인상과 동등, 3중 트레이보다 우수) ② 자연치 전악 고정성 보철 → 최신 IOS도 임상 허용 범위지만 최고 정밀도가 필요하면 전통 PVS/폴리에테르 ③ 알지네이트는 연구모형용이지 정밀 인상 대체재가 아님 ④ 전통 임플란트 인상이면 연결 + (무치악) 개방형 ⑤ 전악 임플란트 디지털 인상은 검증 단계 필수.
 
 ## Three-line Summary
 
-An 8-paper synthesis led by one research group's five studies (Ender 2013, 2016 ×2, 2019, 2026) that measured conventional and intraoral-scanner impression accuracy with the same family of 3D superimposition methods over 13 years, plus one implant-impression systematic review and two context papers.
+A 9-paper synthesis led by one research group's five studies (Ender 2013, 2016 ×2, 2019, 2026) that measured conventional and intraoral-scanner impression accuracy with the same family of 3D superimposition methods over 13 years, plus one implant-impression systematic review, one implant-impression bench study and two context papers.
 
 Conventional elastomer complete-arch precision stayed at 10.6–21 µm throughout, while IOS closed the gap only partly: quadrant precision reached parity in 2016 (conventional 18.8 vs best IOS 21.7 µm; triple tray 58.5 µm was worse than most scanners), but in 2026 conventional complete-arch precision (21 µm) was still significantly better than every IOS (p<0.001), and alginate (162 µm) was worse than any IOS.
 
@@ -46,7 +48,7 @@ For implant impressions with conventional technique, splinted beats nonsplinted 
 
 ## 세줄요약
 
-한 연구 그룹이 같은 계열의 3D 중첩 방법으로 13년간 전통 인상과 구강스캐너 (IOS) 정확도를 잰 5편(Ender 2013·2016×2·2019·2026)을 중심으로, 임플란트 인상 SR 1편과 맥락 논문 2편을 더한 8편 종합.
+한 연구 그룹이 같은 계열의 3D 중첩 방법으로 13년간 전통 인상과 구강스캐너 (IOS) 정확도를 잰 5편(Ender 2013·2016×2·2019·2026)을 중심으로, 임플란트 인상 SR 1편, 임플란트 인상 모형 연구 1편, 맥락 논문 2편을 더한 9편 종합.
 
 전통 탄성 인상재 전악 정밀도는 내내 10.6–21 µm였고 IOS는 격차를 일부만 좁혔다: 사분악은 2016년에 이미 동등 (전통 18.8 vs 최우수 IOS 21.7 µm, 3중 트레이 58.5 µm는 대부분의 스캐너보다 나쁨), 전악은 2026년에도 전통 인상 정밀도 21 µm가 모든 IOS보다 유의하게 우수 (p<0.001), 알지네이트(162 µm)는 모든 IOS보다 나빴다.
 
@@ -56,7 +58,7 @@ For implant impressions with conventional technique, splinted beats nonsplinted 
 
 This page answers one question: **how accurate is an intraoral scan compared with a conventional impression, and does the answer depend on span?** Device-by-device ranking and other digital axes (guided surgery, AI, LLM, occlusion) are in [[overviews/digital-workflow-decision-ladder]]; Primescan-specific decisions are in [[overviews/primescan-clinical-performance-overview]].
 
-The core is a methodological series rather than a pooled estimate. Ender and colleagues (Zurich) reported conventional and IOS accuracy in 2013, 2016 (complete arch and quadrant), 2019 and 2026. The 2016 and 2026 papers state the same summary metric — the (90th − 10th percentile)/2 of signed 3D deviations after best-fit superimposition. Because the same group used related methods and kept a high-precision conventional elastomer in every study, the conventional arm works as a stable internal yardstick across 13 years. Four of these papers were ingested on 2026-12-15 (Ender 2013, 2016 ×2, 2019) together with Papaspyridakos 2014; Ender 2026, Schlenz 2022 and Fouda 2025 were already held.
+The core is a methodological series rather than a pooled estimate. Ender and colleagues (Zurich) reported conventional and IOS accuracy in 2013, 2016 (complete arch and quadrant), 2019 and 2026. The 2016 and 2026 papers state the same summary metric — the (90th − 10th percentile)/2 of signed 3D deviations after best-fit superimposition. Because the same group used related methods and kept a high-precision conventional elastomer in every study, the conventional arm works as a stable internal yardstick across 13 years. Four of these papers were ingested on 2026-12-15 (Ender 2013, 2016 ×2, 2019) together with Papaspyridakos 2014; Ender 2026, Schlenz 2022 and Fouda 2025 were already held. Papazoglou 2019 was added on 2026-12-24.
 
 **Two terms.** *Trueness* = closeness to a reference (requires a reference model; easy in vitro, hard in vivo). *Precision* = agreement among repeated impressions of the same arch (measurable in patients).
 
@@ -72,6 +74,7 @@ The core is a methodological series rather than a pooled estimate. Ender and col
 | [[digital-workflow/ender-2013-accuracy-of-complete-arch-dental]] | In vitro, steel model, 5 + 5 | Method validation; first conventional vs IOS (CEREC AC) complete-arch comparison |
 | [[digital-workflow/schlenz-2022-transfer-accuracy-digital-conventional-full-arch]] | In vitro, reference-aid, 5 IOS | Context: alginate vs IOS with and without fixed orthodontic appliances |
 | [[digital-workflow/fouda-2025-accuracy-digital-workflow-implant-fullarch]] | In vitro micro-CT, 10 frameworks | Context: full-arch implant IOS → framework passivity |
+| [[digital-workflow/papazoglou-2019-accuracy-complete-arch-implant-impression]] | In vitro, 60 impressions of one edentulous cast, 6 techniques (abstract only) | Material × tray × splinting for complete-arch implant impressions |
 
 All in vivo samples are small (5–10 participants). No RCT exists or would be the natural design for this question.
 
@@ -119,6 +122,8 @@ Alginate was the least precise of 12 methods in vivo (162.2 ± 71.3 µm), about 
 
 Vote counts are a weak synthesis method and 72 of 76 studies were in vitro, but the direction is consistent: when a conventional implant impression is taken, splint it, and in edentulous arches use an open tray.
 
+**A qualifier on material (Papazoglou 2019, in vitro, abstract only).** On an edentulous cast with four implants, occlusal registration silicone in an open custom tray without splinting did not differ significantly from splinted polyether, and both were more accurate than the other four techniques. In a plastic stock tray the same silicone was the least accurate of all. Within polyether, splinting still improved accuracy. So "material has no effect" may hold for polyether vs conventional PVS but not for a stiffer registration silicone, and the tray can cancel the benefit [inference]. This is one bench study whose deviation values are not in the abstract, and a non-significant difference does not prove the two are the same. The splinted, open-tray recommendation stands.
+
 **Digital implant impressions.** In 2014 the authors called for more digital studies. The held evidence since then is mostly in vitro and points in two directions: scanbody-based full-arch IOS can achieve good angular and positional accuracy on models (see the device rows in [[overviews/digital-workflow-decision-ladder]]), but when the scan is carried through to a milled titanium framework, only 3 of 10 frameworks passed micro-CT passivity, 0 of 10 passed the single-screw test, and scanning error was the dominant source of misfit (Fouda 2025). For full-arch implant cases, digital impressions need a verification step (laboratory check, verification jig or try-in) before final fabrication.
 
 ## 6. Chairside framework — which impression for which job
@@ -129,7 +134,7 @@ Vote counts are a weak synthesis method and 72 of 76 studies were in vitro, but 
 | Complete-arch fixed prosthesis on natural teeth | Best IOS clinically acceptable (trueness <100 µm) but conventional precision still better (2026, p<0.001) | Current top-tier IOS acceptable; conventional PVS/polyether when maximal precision is required |
 | Full-arch with fixed orthodontic appliances | IOS > alginate (Schlenz 2022) | IOS |
 | Study models / diagnostic casts | Alginate least precise (2016) | Alginate acceptable for diagnosis only |
-| Conventional implant impression | Splinted > nonsplinted; open > closed tray in edentulous (2014) | Splinted, open tray |
+| Conventional implant impression | Splinted > nonsplinted; open > closed tray in edentulous (2014); registration silicone + open custom tray without splinting matched splinted polyether in one bench study (2019) | Splinted, open tray; custom rather than plastic stock tray if registration silicone is used |
 | Full-arch implant, digital | 3/10 frameworks passive (Fouda 2025) | IOS plus verification before fabrication |
 
 ## 7. Contradictions and caveats
@@ -155,6 +160,7 @@ Vote counts are a weak synthesis method and 72 of 76 studies were in vitro, but 
 - [[digital-workflow/ender-2019-accuracy-of-complete-and-partial]] — in vitro: conventional complete-arch trueness 16.3 µm; Primescan posterior partial 21.9 µm
 - [[digital-workflow/ender-2026-complete-arch-accuracy-six-ios]] — in vivo: Primescan trueness 41 µm; conventional precision 21 µm still best
 - [[digital-workflow/papaspyridakos-2014-accuracy-of-implant-impressions]] — SR: splinted > nonsplinted; open > closed tray in edentulous
+- [[digital-workflow/papazoglou-2019-accuracy-complete-arch-implant-impression]] — in vitro: unsplinted registration silicone in an open custom tray vs splinted polyether, no significant difference
 - [[digital-workflow/schlenz-2022-transfer-accuracy-digital-conventional-full-arch]] — IOS > alginate with fixed orthodontic appliances
 - [[digital-workflow/fouda-2025-accuracy-digital-workflow-implant-fullarch]] — full-arch implant IOS: 3/10 frameworks passive
 
