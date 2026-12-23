@@ -1825,3 +1825,47 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-12-23 | sennerby-2008-implant-stability-resonance-frequency-analysis | source-data-issue | Source-fidelity check: ISQ <60 / >70 loading tiers are not in the paper; its levels are 65-75 (Branemark type) and 55-65 (Straumann type) |
 | 2026-12-23 | althobaiti-2023-osseodensification-conventional-drilling-isq-sr | source-data-issue | Source-fidelity check: DOI corrected; densifying rotation is anti-clockwise |
 | 2026-12-23 | xie-2023-white-spot-lesion-therapies-sr-nma | source-data-issue | Source-fidelity check: bleaching was not a compared therapy; ranking corrected to P11-4 + FV (SUCRA 89.7) and resin infiltration (88.7) |
+| 2026-12-23 | bavetta-2019-insertion-torque-isq-immediate-loading-extraction-socket | source-data-issue | Source-fidelity check: title corrected |
+| 2026-12-23 | lopez-2017-osseodensification-spinal-surgical-hardware-fixation | source-data-issue | Source-fidelity check: first use in a spine model, not first use outside dentistry |
+| 2026-12-23 | hockova-2025-short-implants-microvascular-free-flaps | source-data-issue | Source-fidelity check: flap types completed; unsupported "first/largest" claims removed |
+| 2026-12-23 | barboza-2026-bruxism-implant-failure-umbrella-review | source-data-issue | Source-fidelity check: OR 4.68 came from one systematic review, not a pooled result; unsupported "first/largest" claims removed |
+| 2026-12-23 | lehmann-2026-distance-exposure-mode-degree-conversion-rbc | source-data-issue | Source-fidelity check: unsupported "first/largest" claims removed |
+| 2026-12-23 | yalcinkaya-2026-degree-conversion-luting-hybrid-ceramic | source-data-issue | Source-fidelity check: unsupported "first/largest" claims removed |
+| 2026-12-23 | delgado-2025-functional-monomers-dental-adhesive-technology | source-data-issue | Source-fidelity check: 10-MDP is in "most" marketed adhesives; ~50% not in the original |
+| 2026-12-23 | magne-2007-ids-supports-delayed-restoration-placement | source-data-issue | Source-fidelity check: P values at 7W/12W corrected; "contraindicated" removed |
+| 2026-12-23 | alghauli-2025-clinical-benefits-immediate-dentin-sealing | source-data-issue | Source-fidelity check: unsupported "first/largest" claims removed |
+| 2026-12-23 | salgado-peralvo-2021-penicillin-allergy-risk-factor-early-implant-failure | source-data-issue | Source-fidelity check: unsupported "first/largest" claims removed |
+| 2026-12-23 | wells-2011-ibuprofen-acetaminophen-endodontic-necrosis-rct | source-data-issue | Source-fidelity check: conclusion was reversed: no significant difference between ibuprofen and ibuprofen + APAP; ~20% in both groups needed escape medication |
+| 2026-12-23 | gholami-2021-methylprednisolone-masseter-gluteal-third-molar-rct | source-data-issue | Source-fidelity check: adverse-event statement not in the original; unsupported "first/largest" claims removed |
+| 2026-12-23 | zingel-2025-nsaids-cardiovascular-risk-inflammatory-arthritis | source-data-issue | Source-fidelity check: journal, year and DOI corrected; absolute "no CV risk" softened (RR 1.18 in some studies) |
+| 2026-12-23 | etikala-2019-nsaids-periodontal-implant-therapy-review | source-data-issue | Source-fidelity check: DOI belonged to another journal, set to null; COX-2 finding concerns orthopedic implants; animal results conflict |
+| 2026-12-23 | olus-2026-code-blue-awareness-dental-students | source-data-issue | Source-fidelity check: 70.5% refers to 86/122 who answered; statements not in the paper removed |
+| 2026-12-23 | yoshimine-2025-monitor-feedback-versus-instructor-feedback | source-data-issue | Source-fidelity check: unsupported "first/largest" claims removed |
+| 2026-12-23 | aquino-2026-perceived-confidence-managing-medical-emergencies | source-data-issue | Source-fidelity check: EI and training are univariable associations, not independent predictors; EI not associated with overall confidence |
+| 2026-12-23 | kakka-2022-treatment-cracked-teeth-comprehensive-narrative | source-data-issue | Source-fidelity check: 68% is overall survival, not the no-crown group |
+| 2026-12-23 | minakuchi-2022-sleep-bruxism-management-sr | source-data-issue | Source-fidelity check: splints tended to reduce events; biofeedback certainty moderate; databases and drug results corrected |
+| 2026-12-23 | valenzuela-fuenzalida-2026-arthrocentesis-vs-other-modalities-tmd-sr-ma | source-data-issue | Source-fidelity check: unsupported "first/largest" claims removed |
+| 2026-12-23 | salloum-2024-stabilization-splint-ultrasound-myofascial-pain-rct | source-data-issue | Source-fidelity check: unsupported "first/largest" claims removed |
+| 2026-12-23 | yuan-2026-distinct-mural-cells-fibroblasts-drive | source-data-issue | Source-fidelity check: unsupported "first/largest" claims removed |
+| 2026-12-23 | sa-2024-conservative-invasive-tmd-disc-displacement-sr | source-data-issue | Source-fidelity check: hyaluronic acid advantage was not significant (p > 0.05); unsupported "first/largest" claims removed |
+| 2026-12-23 | li-2021-periodontium-orthodontic-tooth-movement-biomechanics | source-data-issue | Source-fidelity check: CBCT monitoring advice not in the original |
+| 2026-12-23 | mohammadi-2019-smear-layer-irrigants-review | source-data-issue | Source-fidelity check: title and authors corrected; concentrations, protocols and NaOCl/CHX ratings not in the held abstract removed |
+| 2026-12-23 | schmutzler-2021-cleaning-removable-dental-prostheses-sr | source-data-issue | Source-fidelity check: agent-specific details not in the held abstract removed |
+| 2026-12-23 | al-akhali-2017-fracture-resistance-ceramic-polymer-occlusal | source-data-issue | Source-fidelity check: mechanism and non-aged attribution not in the held abstract |
+| 2026-12-23 | gurgel-juarez-2022-accuracy-effectiveness-teledentistry-systematic | source-data-issue | Source-fidelity check: unsupported "first/largest" claims removed |
+| 2026-12-23 | ergezen-2026-botulinum-toxin-sleep-quality-bruxism | source-data-issue | Source-fidelity check: six PSQI components reported, not all seven; sleep-architecture claim removed |
+| 2026-12-23 | elraggal-2022-effect-of-surface-treatments-on | source-data-issue | Source-fidelity check: fatigue strength-loss range corrected to 13-32%; unsupported "first/largest" claims removed |
+| 2026-12-23 | monteiro-2026-effect-of-occlusal-adjustment-and | source-data-issue | Source-fidelity check: Cercon hT strength gain is 48%, not 60% |
+| 2026-12-23 | donkiewicz-2021-survival-rates-implants-autogenous-allogeneic | source-data-issue | Source-fidelity check: unsupported "first/largest" claims removed |
+| 2026-12-23 | troiano-2018-bone-graft-membrane-ridge-preservation | source-data-issue | Source-fidelity check: unsupported "first/largest" claims removed |
+| 2026-12-23 | cecchinato-2026-biomaterial-used-to-counteract-ridge | source-data-issue | Source-fidelity check: unsupported "first/largest" claims removed |
+| 2026-12-23 | risciotti-2024-digital-protocol-to-record-occlusal | source-data-issue | Source-fidelity check: 77% no-adjustment figure came from another study; about 75% by computation |
+| 2026-12-23 | jkda-2022-60-4-002 | source-data-issue | Source-fidelity check: two cases, not one; cyst-fluid aspiration and timing added |
+| 2026-12-23 | celis-morales-2018-grip-strength-cardiovascular-respiratory-cancer | source-data-issue | Source-fidelity check: CVD mortality HR 1.19-1.22; reverse causality reduced, not excluded; weakness exceptions added |
+| 2026-12-23 | singh-2024-influence-implant-design-length-stress | source-data-issue | Source-fidelity check: crestal microthreads are presented as a good option, not as a stress concentrator |
+| 2026-12-23 | werny-2022-vitamin-d-osseointegration-dental-implants-sr | source-data-issue | Source-fidelity check: unsupported "first/largest" claims removed |
+| 2026-12-23 | tallon-2024-vitamin-d-osseointegration-umbrella-review | source-data-issue | Source-fidelity check: unsupported "first/largest" claims removed |
+| 2026-12-23 | gallucci-2018-implant-placement-loading-protocols-partially | source-data-issue | Source-fidelity check: note wrongly said the paper lacked quality assessment |
+| 2026-12-23 | hamade-2024-hypertension-dental-implants-sr-ma | source-data-issue | Source-fidelity check: unsupported "first/largest" claims removed |
+| 2026-12-23 | al-ansari-2022-diabetes-mellitus-dental-implants-sr-ma | source-data-issue | Source-fidelity check: mandible not split into posterior; HbA1c advice marked as inference |
+| 2026-12-23 | ceinos-2026-light-curing-units-restorative-dentistry | source-data-issue | Source-fidelity check: unsupported "first/largest" claims removed |
