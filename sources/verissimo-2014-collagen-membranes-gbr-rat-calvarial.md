@@ -15,7 +15,7 @@ Novel glutaraldehyde (GA) cross-linked mineralized polyanionic collagen (PAC) me
 
 ## Three-line Summary
 
-Animal study (n=190 Wistar rats, 5-mm CSD) showing that GA-crosslinked mineralized PAC collagen membranes (0, 25, 75 HA cycles) promoted significantly more new bone formation than a commercial membrane while avoiding resorption and reducing TNF-α at 4 and 12 weeks.
+Animal study (n=190 Wistar rats, 5-mm CSD) showing that GA-crosslinked mineralized PAC collagen membranes (0, 25, 75 HA cycles) promoted significantly more new bone formation than a commercial membrane and reduced TNF-α at 24 h; the GA and 25GA membranes persisted at 12 weeks, the 75GA membrane was resorbing.
 
 (incomplete)
 
@@ -23,7 +23,7 @@ Animal study (n=190 Wistar rats, 5-mm CSD) showing that GA-crosslinked mineraliz
 
 ## 세줄요약
 
-동물실험(흰쥐 190마리, 5-mm 두개골 임계 결손) — GA 가교 광물화 폴리음이온 콜라겐 막이 상업용 막보다 신생골 형성이 현저히 우수하고 막 흡수 없이 TNF-α를 감소시킴을 보임.
+동물실험(흰쥐 190마리, 5-mm 두개골 임계 결손) — GA 가교 광물화 폴리음이온 콜라겐 막이 상업용 막보다 신생골 형성이 현저히 우수하고 TNF-α(24시간)를 감소시킴; GA·25GA 막은 12주까지 유지되고 75GA 막은 상당히 흡수됨.
 
 (incomplete)
 
@@ -42,7 +42,7 @@ Animal study (n=190 Wistar rats, 5-mm CSD) showing that GA-crosslinked mineraliz
 
 1. Introduced three novel polyanionic collagen (PAC) membranes from bovine intestinal serosa, mineralized with 0, 25, or 75 hydroxyapatite (HA) alternate-soaking cycles, then crosslinked with glutaraldehyde (GA) — termed GA, 25GA, and 75GA.
 2. Demonstrated that all three PAC membranes significantly increased new bone formation compared with commercial collagen membrane (Genderm) and sham groups in rat 5-mm calvarial CSDs.
-3. Showed that GA-crosslinked PAC membranes resisted resorption over 12 weeks, which is advantageous for large defects requiring prolonged barrier function.
+3. GA and 25GA membranes resisted resorption over 12 weeks (75GA did not), which is advantageous for large defects requiring prolonged barrier function.
 4. Confirmed anti-inflammatory profile: experimental membranes reduced TNF-α compared with the control membrane, with no significant difference in MPO activity or IL-1β.
 5. Established that increasing HA mineral cycling did not proportionally improve bone formation outcomes at the tested timepoints, suggesting GA crosslinking itself is the dominant beneficial variable.
 
@@ -66,12 +66,12 @@ Animal study (n=190 Wistar rats, 5-mm CSD) showing that GA-crosslinked mineraliz
 ## 4. Key Results and Benchmarks
 
 - **New bone formation** (% of defect filled, at 12 weeks): GA, 25GA, and 75GA groups all showed significantly greater bone formation than sham and control groups (exact % not stated numerically in extracted text, but all three experimental groups were superior to control)
-- **Membrane resorption**: Commercial membrane (Genderm) showed signs of resorption; GA, 25GA, and 75GA membranes were still present and enclosed in thick fibrous capsule at 12 weeks
+- **Membrane resorption**: Commercial membrane (Genderm) showed signs of resorption; GA and 25GA membranes were still present in a thick fibrous capsule at 12 weeks, while 75GA was in advanced resorption
 - **Inflammation** (24h):
   - TNF-α: significantly decreased in GA, 25GA, 75GA vs control
   - MPO activity: no significant difference between groups
   - IL-1β: no significant difference between groups
-- **HA mineral cycles**: No statistically significant differences among GA, 25GA, and 75GA groups, suggesting GA crosslinking is the key beneficial variable
+- **HA mineral cycles**: No statistically significant differences among GA, 25GA, and 75GA groups; no non-crosslinked PAC group was tested
 - **Fibrous encapsulation**: GA-crosslinked membranes encapsulated in thick fibrous tissue — potential concern for membrane integration but did not impair bone outcomes
 
 ## 5. Limitations and Future Work
