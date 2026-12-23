@@ -30,7 +30,7 @@ evidence_level: synthesis
 > - **PFM 황금기**: 1950년대 개발, 40년 이상 임상 황금기준. Behr 2014: 25년 추적(n=997), 5년 생존율 97.5%(구치), 10년 95.9% — 타의 추종 불허 장기 데이터
 > - **전세라믹 1세대 도전**: Sailer 2015 SR(67편): LD·알루미나는 PFM과 동등, 지르코니아 생존율도 92.1%로 충분하나 베니어 치핑 문제로 1차 선택 비권장
 > - **지르코니아 분류 체계 확립**: Ban 2021 — 이트리아 함량·단/다색·조성·층수 4축으로 12종 분류; 3Y→5Y: 강도↓·투명도↑ 트레이드오프; ATZ/NanoZR은 임플란트 고정체용
-> - **투명 지르코니아 임상화**: Kui 2023 — 모놀리식 디자인으로 치핑 문제 해결; 4Y/5Y-TZP로 LD 수준 심미 가능; 속성 소결은 3Y-PSZ만 안전(Aboushelib 2026)
+> - **투명 지르코니아 임상화**: Kui 2023 — 이트리아 ↓·두께 ↑일수록 파절하중 ↑, 4Y/5Y는 최소 두께 1.2 mm; 속성 소결은 3Y-PSZ만 안전(Aboushelib 2026)
 > - **현재 근거 종합** (Pjetursson 2026 Part 1 단관 + Romandini 2026 Part 2 다유닛): 모놀리식 지르코니아 = 금속도재관 동등(단관·다유닛 모두) — LD 다유닛 FDP는 MC보다 유의하게 낮음(82.5%, p<0.05); 5Y-PSZ 다유닛 최초 임상 데이터(Güth 2024: 100% 생존, 기계적 합병증 0); 지르코니아 어버트먼트 13년 RCT(Humm 2023): Ti 동등
 > - **디지털 전환**: CAD/CAM이 보철 패러다임 변화 가속; Ti-base 지대주 표준화; 모놀리식 밀링으로 기공 단계 간소화
 > - **임상 takeaway**: 오늘날 단단관 1차 선택 = 모놀리식 3Y/4Y-TZP(구치) + LD(전치); PFM은 특수 목적으로 한정; 베니어드 지르코니아는 치핑 위험 때문에 적응증 축소
@@ -182,11 +182,11 @@ The engineering solution was **monolithic design**: milling the entire crown fro
 
 ### Translucent Zirconia: Kui 2023
 
-[[prosthetic-materials/kui-2023-translucent-zirconia-fixed-prosthodontics-overview]] synthesized the clinical properties of modern translucent zirconia types:
+[[prosthetic-materials/kui-2023-translucent-zirconia-fixed-prosthodontics-overview]] collected mostly in vitro studies of modern translucent zirconia types:
 
-- **Optical**: 4Y/5Y-TZP achieves translucency comparable to lithium disilicate; structural color (opalescence, fluorescence) added through dopants
-- **Adhesion**: surface treatment (air abrasion 50 µm alumina) + modern self-adhesive resin cements achieve adequate bond strength for all types
-- **Implant superstructures**: 3Y/4Y-TZP preferred for implant-supported crowns and FDPs; monolithic design eliminating chipping risk
+- **Strength**: lower yttria content and greater thickness raise fracture load; 1.2 mm is the minimum for 4Y/5Y, and at 0.7 mm only 3Y survived masticatory simulation
+- **Surface treatment**: suggested sandblasting particle size depends on grade (110 µm for 3Y, smaller for 4Y and 5Y)
+- **Grade choice**: the authors ask clinicians to match grade to esthetic, mechanical and adhesive needs
 
 ### Speed Sintering and Clinical Workflow: Aboushelib 2026
 
