@@ -23,7 +23,7 @@ relations:
 > - 분류(Sasaki 2021): 비생분해성(e-PTFE, d-PTFE, Ti 강화 PTFE, 순수 티타늄·합금, 코발트-크롬)과 생분해성으로 나눈다. d-PTFE는 e-PTFE와 임상적으로 동등하면서 제거가 쉽고, 코발트-크롬은 임상에서 권장하지 않는다. [확인]
 > - 가교제: UV는 염증 반응으로 피하고, 글루타르알데히드(GA)는 세포독성과 불균일한 가교 때문에 legacy이며, 리보스(Ossix Plus)는 임상에서 쓸 수 있고, EDC가 현재 선호된다. 합성 폴리에스터(PLA/PGA/PLGA/PCL)는 분해 속도를 조절할 수 있지만 산성 분해 부산물이 문제다. [확인]
 > - 필요한 장벽 기능 기간: GTR 4–6주, GBR 16–24주다. 생분해성 여부를 넘어서는 근거 기반 선택 지침은 없다(Sasaki 2021). [확인]
-> - Mizraji 2023(초록만, 방향만 신뢰): 공간 유지는 Ti 메시 > Ti-PTFE > d-PTFE > 가교 콜라겐 > 천연 콜라겐 ≈ 합성 순이다. 노출 위험은 Ti 메시(7–66%)가 가장 높고, 가교 콜라겐은 천연보다 약 30% 높으며 d-PTFE는 약 15%다. [확인]
+> - Mizraji 2023(초록만 보유): 막 재료가 특성과 GBR 원리 유지 능력을 결정한다는 총론이다. 초록에는 노출률·흡수기간·막 순위가 없어, 이전에 적혀 있던 공간 유지·노출 위험 순위를 삭제했다(2026-12-23). [확인]
 > - GA(Veríssimo 2014, 쥐 임계 크기 두개골 결손, n=190): 12주에 상업용 막이 흡수된 뒤에도 GA 가교 막은 구조를 유지했다. 하이드록시아파타이트 광물화 주기(25 vs 75)는 GA 가교 이상의 이득이 없었고, 12주에는 섬유성 캡슐화가 있었다. [확인]
 > - EDC(Park 2015, 토끼 8 mm 두개골 결손, n=12): 2주에 막을 통과하는 혈관 신생이 있었고 8주에 막 형태가 유지되었으며 이물 반응이 없었다. 막 단독군은 2주에 중앙부가 붕괴되었고 BCP + EDC 막 > BCP > EDC 막 > sham 순이어서, 막은 내부 이식재 지지 없이 공간을 유지하지 못한다. [확인]
 > - 어류 콜라겐(Bujda 2026, 쥐 대퇴 결손, n=21): 잉어 피부 EDC/NHS 막 단독이 가장 좋은 경향을 보였고 모든 시점에서 비자극성이었다. Bio-Oss를 더해도 이득이 없었고, 비임계 크기의 네 벽 결손이라 임상 증대로 외삽할 수 없다. [확인]
@@ -31,7 +31,7 @@ relations:
 > - 리보스(GLYMATRIX) 임상 라인 6편 추가(2026-10-28): 사람 RCT에서 Ossix는 e-PTFE와 조직형태계측상 동등했고(광물화골 42% vs 39%, NS; Friedmann 2002), 측방 증대에서 비가교 막보다 치조정 수준 골 획득이 컸다(1.8 vs 0.7 mm, p=0.046; Friedmann 2011). [확인]
 > - 같은 라인의 발치와 보존(Cook 2012 RCT): 가교 스펀지 + Ossix Plus가 생활골 47.03% vs 32.83%(P<0.001), 잔존 이식재 0% vs 13.44%였다. 쥐 두개골(Baggio 2025)에서는 30일엔 Bio-Gide가 앞섰지만 60일에 Ossix Plus가 역전했다(BV 17.33 vs 8.06 mm³). [확인]
 > - 단독 스캐폴드 사용: Ossix Volumax 단독 측방 증대(Smidt 2019, 증례 1례)와 Ossix Bone 단독 치조정접근 상악동 거상 (Transcrestal Sinus Floor Elevation, TSFE)(Canullo 2023, 24명 파일럿, ISQ 62→77)은 가설 생성 수준이다. [확인]
-> - 주의: 6편이 모두 한 제조사 기술(GLYMATRIX) 계열이라 독립 반복이 부족하고, Mizraji 2023의 "가교 콜라겐은 노출 위험이 약 30% 높다"는 신호와 함께 읽어야 한다. [확인]
+> - 주의: 6편이 모두 한 제조사 기술(GLYMATRIX) 계열이라 독립 반복이 부족하다. [확인]
 > - 종합 한 줄: 현재 선호는 EDC 계열(포유류·어류 콜라겐)이고 리보스는 임상에서 쓸 수 있으며 GA는 legacy다. 가교 효과 근거는 대부분 동물 연구에 있다. [미검증]
 
 ## Three-line Summary
@@ -86,16 +86,11 @@ The definitive 2021 component-based taxonomy divides all dental barrier membrane
 
 No evidence-based clinical selection guidelines beyond the biodegradability distinction exist (Sasaki 2021) — membrane selection beyond this binary remains clinician-experience-dependent.
 
-**Independent Tier-1 reconfirmation and exposure-rate hierarchy (Mizraji 2023)**
+**A later review (Mizraji 2023, abstract only)**
 
-Mizraji 2023 (Periodontology 2000) is a more recent comprehensive membrane review that reinforces Sasaki 2021's non-resorbable/resorbable taxonomy from an independent editorial line, while adding a quantified **exposure-risk hierarchy** that Sasaki 2021 does not tabulate:
+Mizraji 2023 (Periodontology 2000) reviews the characteristics, advantages and disadvantages of occlusive membranes and states that the membrane material dictates its behaviour. The held abstract reports no exposure rates, resorption times or ranking.
 
-| Metric | Hierarchy (worst → best exposure profile) |
-|---|---|
-| Space maintenance | Ti mesh > Ti-PTFE > d-PTFE > cross-linked collagen > native collagen ≈ synthetic |
-| Exposure risk | Ti mesh (7–66% range; bone loss ~16.3%/cm² when exposed) > cross-linked collagen (~30% higher than native, per Wessing 2018 SR+MA) > native collagen > d-PTFE (~15%, open-healing tolerable) |
-
-Mizraji 2023 also draws the same ribose-vs-glutaraldehyde crosslinking distinction as Sasaki 2021 (ribose/OSSIXPlus clinically available and non-cytotoxic; glutaraldehyde/BioMend Extend carries residual cytotoxicity concern), and maps clinical indication by defect type: large vertical defects favor non-resorbable membranes (Ti mesh/Ti-PTFE/d-PTFE); ridge preservation/socket sealing is adequately served by resorbable collagen. This is a two-source convergence (Sasaki 2021 + Mizraji 2023) on the same taxonomy from independent review teams — strengthening rather than merely repeating the Axis 1 classification. Note: Mizraji 2023 is abstract-only in this wiki (full text paywalled), so its numeric hierarchy should be treated as directionally reliable but not independently re-verified against primary meta-analysis tables.
+> Corrected 2026-12-23: an earlier version listed a space-maintenance and exposure-risk hierarchy (Ti mesh 7–66%, d-PTFE ~15%, crosslinked collagen ~30% higher than native) and a crosslinking comparison under this citation. None of these can be verified in the held text.
 
 ---
 
@@ -157,7 +152,7 @@ What this adds:
 - **The time course matters.** Baggio 2025 shows the native membrane ahead early and the crosslinked one ahead late. This matches the Axis 1 requirement that GBR needs 16–24 weeks of barrier function, and it means short-term comparisons can make crosslinked membranes look worse than they are.
 - **The advantage is local.** In Friedmann 2011 the gain difference sits at the crest and disappears at the flap margin, so the crosslinked barrier seems to matter most where soft-tissue pressure and early resorption threaten the graft.
 - **Membrane-as-graft is not established.** Smidt 2019 (n=1) and Canullo 2023 (24 patients, no control arm) use crosslinked collagen as the only augmentation material. These are hypothesis-generating; they do not overturn the Park 2015 finding (Axis 2) that a membrane without graft support collapses in a critical-size defect.
-- **Limits.** All six papers test one manufacturer's technology, and several come from groups close to its development, so independent replication is thin. The benefit must also be weighed against the higher exposure rate reported for crosslinked collagen (Mizraji 2023, Axis 1).
+- **Limits.** All six papers test one manufacturer's technology, and several come from groups close to its development, so independent replication is thin.
 
 **Crosslinking decision synthesis**:
 
