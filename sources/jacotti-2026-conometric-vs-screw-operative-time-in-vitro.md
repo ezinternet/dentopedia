@@ -28,7 +28,7 @@ Screw-retained preferred for provisional restorations (faster delivery); conomet
 
 인비트로, 나사 고정 vs 코노메트릭(Orbit, Bionica), All-on-4/6 전악 비교; 활성화 토크 15Ncm에서 코핑 변형 없음.
 
-나사 전달 더 빠름(4지: 6분 vs 14분); 코노메트릭 체크업 더 빠름(4지: 0.5분 vs 9분); 코노메트릭 술자 의존성 낮음.
+나사 전달 더 빠름(4지: 6분 vs 14분); 코노메트릭 체크업 더 빠름(4지: 0.5분 [계산] vs 9분); 코노메트릭 술자 의존성 낮음.
 
 나사=임시보철 선호; 코노메트릭=최종보철 선호.
 
