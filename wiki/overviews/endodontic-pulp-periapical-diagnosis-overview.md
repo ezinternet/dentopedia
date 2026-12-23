@@ -142,5 +142,6 @@ Periapical radiolucencies and their sequelae are not always endodontic in origin
 - [[endodontics/diagnosis/hwang-2021-radicular-cysts-actinomycosis-clinicopathological]] — 6 radicular cysts with actinomycosis; recurrent sinus tract as the clinical flag.
 - [[endodontics/diagnosis/dioguardi-2020-actinomyces-persistent-extraradicular-lesions-sr]] — pooled prevalence 0.108 in persistent extraradicular lesions, high heterogeneity.
 - [[endodontics/diagnosis/dioguardi-2020-genus-actinomyces-primary-secondary-endodontic-lesions]] — genera that co-occur with Actinomyces.
+- [[overviews/oral-actinomycosis-infection-overview]] — all oral and jaw forms of actinomycosis, with diagnosis and duration.
 
 <!-- thesis-reviewed: 2026-12-23 -->
