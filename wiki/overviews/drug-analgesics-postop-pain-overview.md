@@ -267,7 +267,7 @@ Metamizole (a pyrazolone) was the single most common cause of SJS/TEN in a 17-ye
 
 ### 1차 약물 효과 (Network MA·SR-MA)
 - [[drug/analgesics/bailey-2013-ibuprofen-paracetamol-wisdom-teeth-cochrane]] — Cochrane SR: ibuprofen 400mg > paracetamol 1000mg (RR 1.47, high-quality); combo 추가효과 (sr+ma, 2013)
-- [[drug/analgesics/bailey-2014-ibuprofen-paracetamol-wisdom-bdj-summary]] — BDJ Verifiable CPD 요약본 (Cochrane CD004624): ibuprofen>paracetamol (NNT=4), 병용 Nuromol NNT=3 — Bailey 2013 SR의 임상가용 distillation; Bailey 2013에 의해 superseded (bdj/summary, 2014)
+- [[drug/analgesics/bailey-2014-ibuprofen-paracetamol-wisdom-bdj-summary]] — BDJ Verifiable CPD 요약본 (Cochrane CD004624): ibuprofen>paracetamol (RR 1.47), 병용은 단일 약제보다 우월(RR 1.77, 1편 n=170) — Bailey 2013 SR의 임상가용 distillation; Bailey 2013에 의해 superseded (bdj/summary, 2014)
 - [[drug/analgesics/miroshnychenko-2023-analgesics-acute-dental-pain]] — **소아(≤12세)** 발치 후 경구 진통제 SR+MA (6 RCT): ibuprofen=acetaminophen 단독, 병용(ibup 5mg/kg + APAP 15mg/kg)이 APAP 단독 대비 유의 우월(MD −0.75, 중등도 확실성); APAP+codeine 이득 미미; ADA 소아 CPG의 근거 SR (sr+ma/pediatric, 2023)
 - [[drug/analgesics/miroshnychenko-2023-dental-extraction-pain-network-meta]] — 발치 통증 Network MA n=9,095
 - [[drug/analgesics/moore-2015-single-dose-oral-analgesics-cochrane-overview]] — Single-dose Cochrane overview
