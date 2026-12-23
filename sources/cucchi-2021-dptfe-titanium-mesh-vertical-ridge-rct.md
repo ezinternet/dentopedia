@@ -22,7 +22,7 @@ RCT 1-year follow-up (n=30 of 40 enrolled, posterior mandible; abstract-only) co
 
 Peri-implant bone loss was equivalent between groups (0.67 vs 0.61 mm, treatment difference −0.05 mm, 95% CI −0.27 to 0.16, p>0.93); all soft-tissue parameters (PPD, mPI, mGI, keratinized tissue thickness/width, fornix depth) were also non-significantly different; a strong correlation was found between interproximal bone peaks and peri-implant bone levels (p<0.0001).
 
-Single-center, single-surgeon study with 25% dropout (30/40) and abstract-only availability, limiting access to detailed per-parameter values and longer-term bone-remodeling data.
+Single-center, single-surgeon study with 25% dropout [calc] (30/40) and abstract-only availability, limiting access to detailed per-parameter values and longer-term bone-remodeling data.
 
 ## 세줄요약
 
@@ -30,7 +30,7 @@ Single-center, single-surgeon study with 25% dropout (30/40) and abstract-only a
 
 임플란트주위골소실(Peri-implant Bone Loss, PBL) 동등(0.67 vs 0.61 mm, 치료차이 −0.05 mm, 95% CI −0.27~0.16, p>0.93); 치주낭깊이·치태지수·치은지수·각화점막두께/폭·전정부 깊이 모두 군간 유의차 없음; 인접면 골정점과 PBL 간 강한 상관(p<0.0001).
 
-단일 센터·단일 술자, 25% 중도탈락(30/40), 초록 한정 접근으로 세부 파라미터값 및 장기 골개조 데이터 미확인.
+단일 센터·단일 술자, 25% 중도탈락 [계산](30/40), 초록 한정 접근으로 세부 파라미터값 및 장기 골개조 데이터 미확인.
 
 ## 1. Document Information
 
@@ -71,7 +71,7 @@ Single-center, single-surgeon study with 25% dropout (30/40) and abstract-only a
 ## 5. Limitations and Future Work
 
 - Abstract-only; detailed per-parameter values not available
-- 25% dropout (30/40 completed) — modified ITT not specified
+- 25% dropout [calc] (30/40 completed) — modified ITT not specified
 - Single-center, same surgeon — generalizability limited
 - 1-year follow-up; longer-term VRA remodeling unknown
 
