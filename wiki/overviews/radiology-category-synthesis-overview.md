@@ -18,7 +18,7 @@ tags: [radiology, cbct, panoramic, dose-optimization, anatomy, bifid-mandibular-
 > [!summary] 한국어 핵심요약
 > - **범주 구조**: 방사선학(Radiology) 57편은 5개 주제군으로 정리된다 — ① 선량·최적화, ② 콘빔CT(Cone-Beam CT, CBCT) 진단 성능, ③ 이미지 아티팩트·품질, ④ 해부학적 변이(하악관·영양관·비구개관), ⑤ 방사선 감별진단. 각 주제군에 별도 overview가 있으며, 본 페이지는 그 overview들을 위한 한 단계 위의 지도다.
 > - **선량 의사결정 핵심**(→ `dental-imaging-radiation-dose-optimization-overview`): Modality 위계(구내 ~1.3 µSv ≪ 파노라마 ~18 µSv ≪ CBCT ~121 µSv)가 단일 최대 선량 절감 레버. 이후 FOV·kVp/mAs·복셀·빔높이 4개 조절 레버. 갑상선·생식선 접촉 차폐 중단 권고(Benavides 2023 합의). 정책 앵커: Horner 2004(EU RP136 유럽 규정 기준, 연령별 위험 배수 ×3 소아·×0.3 노령) + Benavides 2024(ADA 2024 가이드라인, 95편 SR, 디지털 센서·직사각형 조준기(Rectangular Collimation) 우선).
-> - **CBCT 적응증 결정 원칙**(→ `cbct-diagnostic-performance-overview`): ALADAIP — "2D로 충분하면 2D". 외흡수 진단 민감도 78.1%·특이도 79.3%(Baena 2022 SR+MA, 17편), 근관치료 계획 변경 24–56%(Tay 2022 SR). routine follow-up CBCT는 불필요.
+> - **CBCT 적응증 결정 원칙**(→ `cbct-diagnostic-performance-overview`): ALADAIP — "2D로 충분하면 2D". 외흡수 진단 민감도 78.1%·특이도 79.3%(Baena 2022 SR+MA, 17편), 근관치료 계획 변경 24.3–66.7%(Tay 2022 SR, 16편 중 15편). routine follow-up CBCT는 불필요.
 > - **아티팩트 인식**(→ `dental-radiographic-artifacts-taxonomy-overview`): 해석적 광학 아티팩트(삼각형 방사선투과상 Triangular-Shaped Radiolucency, TSR·마하밴드·치경부 소각)가 위양성 우식 ~13%(Dioguardi 2025 SR+MA); 파노라마 오류율 77.2%(Lingam 2023, n=2,629).
 > - **해부학 변이 — 이분하악관**(본 페이지 신규 종합): CT/CBCT 촬영 환자 약 20.7%에서 이분 하악관(Bifid Mandibular Canal, BMC) 관찰(Aung 2023 SR+MA, 40편, n=17,714) — 임플란트 계획·하치조신경차단(Inferior Alveolar Nerve Block, IANB) 마취 실패의 해부학적 원인.
 > - **해부학 변이 — 영양관**(본 페이지 신규 종합): 하악 전치부 치근단방사선(IOPAR) 영양관(Nutrient Canal, NC) 출현이 당뇨병(DM 84%), 고혈압(HTN 66%), 치주염(52%) 군에서 건강 대조군(20%)보다 유의하게 높음(Hasan 2022) — 미진단 전신질환 스크리닝 단서.
