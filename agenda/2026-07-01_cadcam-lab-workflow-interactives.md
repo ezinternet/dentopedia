@@ -31,7 +31,7 @@ CAD/CAM 치과 기공(dental laboratory) 관련 신규 인제스트 4편(fouda-2
 # Input
 
 - wiki/dental-materials/omar-2026-marginal-gap-additive-subtractive-nanoceramic.md — 밀링 34–38µm vs 3D프린팅 60–64µm 마진갭 (하이브리드 나노세라믹 임플란트 크라운)
-- wiki/dental-materials/ali-2023-cadcam-restoration-failure-reasons-sr-ma.md — CAD/CAM 수복물 파절 55%/탈락 20%, 두께 <1.5mm 위험 증가
+- wiki/dental-materials/ali-2023-cadcam-restoration-failure-reasons-sr-ma.md — CAD/CAM 수복물 추정 생존율 5년 85.55–100%·10년 71–100% (2026-12-23 정정: 파절·탈락 비율, 두께 기준은 원문에 없음)
 - wiki/dental-materials/saravi-2021-cadcam-all-ceramic-fdp-clinical-sr-ma.md — 5년 생존 >90%, 지르코니아 베니어링 치핑 최다 합병증
 - wiki/dental-materials/zirconia/aswal-2023-cadcam-zirconia-lithium-disilicate-crowns-sr-ma.md — 심미 합병증 OR 16.88 (지르코니아 vs LiDi)
 - wiki/dental-materials/zirconia/kwon-2024-strength-limiting-defects-zirconia-cad-cam.md — 밀링 유발 표면결함(gouge/scratch/chip) vs 폴리싱 후 강도-신뢰도 트레이드오프
