@@ -2,7 +2,7 @@
 title: "Immediate implant using an inverted body-shift design versus a conventional conical implant: A randomized clinical trial with 1 year follow-up"
 authors: Andrea Galve-Huertas, Susana García-González, Louis Decadt, Octavi Ortíz-Puigpelat, Federico Hernández-Alfaro, Samir Aboul-Hosn Centenero
 year: 2026
-doi: 10.4317/medoral.27220
+doi: 10.4317/medoral.27776
 category: [immediate-implant]
 pdf_path: /Users/oracleneo/llm-wiki/papers/galve-huertas-2026-inverted-body-shift-vs-conical-rct.pdf
 pdf_filename: galve-huertas-2026-inverted-body-shift-vs-conical-rct.pdf
@@ -31,7 +31,7 @@ This study provided RCT-level evidence for the novel geometry initially validate
 - **Title:** Immediate implant using an inverted body-shift design versus a conventional conical implant: A randomized clinical trial with 1 year follow-up
 - **Authors:** Andrea Galve-Huertas, Susana García-González, Louis Decadt, Octavi Ortíz-Puigpelat, Federico Hernández-Alfaro, Samir Aboul-Hosn Centenero
 - **Year:** 2026
-- **DOI:** 10.4317/medoral.27220
+- **DOI:** 10.4317/medoral.27776
 - **Study type:** rct
 
 ## 2. Key Contributions
