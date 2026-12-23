@@ -21,7 +21,7 @@ Clinically, spring-style design alone does not guarantee tolerance — the speci
 
 ## 세줄요약
 In vitro 벤치 연구: 스프링식 기계식 토크제한장치(Mechanical Torque-Limiting Device, MTLD) 9개(Implance·Astra Tech·DIO 각 3개)를 각사 임플란트에 연결해 기계적 반복 하중(목표 토크별 10회) + 134°C 증기소균을 40회 반복하고, 교정된 디지털 토크 테스터(정확도 ±0.2% full scale)로 단일 연구자가 측정했다.
-제조사별 정확도 차이가 크고 사용 이력에 따라 변했다 — 전체 평균 백분율 편차(Percentage Deviation)는 Astra Tech 3.33%, Implance 11.43%, DIO 16.67%였고, ±10% 허용범위 초과 측정 비율은 각각 5%, 60%, 95%(χ²=99.241, p<0.001)였다. 실험 사이클(Experimental cycle)이 세 제조사 모두 토크차이에 유의한 영향을 주었고(p=0.004/<0.001/0.007), 사이클×제조사 상호작용도 유의했다(p<0.001).
+제조사별 정확도 차이가 크고 사용 이력에 따라 변했다 — 전체 중앙값 백분율 편차 (Percentage Deviation)는 Astra Tech 3.33%, Implance 11.43%, DIO 16.67%였고, ±10% 허용범위 초과 측정 비율은 각각 5%, 60%, 95%(χ²=99.241, p<0.001)였다. 실험 사이클(Experimental cycle)이 세 제조사 모두 토크차이에 유의한 영향을 주었고(p=0.004/<0.001/0.007), 사이클×제조사 상호작용도 유의했다(p<0.001).
 임상적으로 스프링식 설계만으로는 허용정확도를 보장하지 못하므로 실제 사용하는 MTLD-임플란트 시스템 조합을 식재(35 Ncm)· abutment 나사 체결(25 Ncm) 각각의 토크값에서 검증해야 한다. 다만 본 연구의 허용범위 초과율은 기재 구조 자체가 아니라 제조사와 사용 이력의 함수이며, 한계는 제조사당 3개 기기·단일 연구자·기계하중과 소균의 혼재이다.
 
 ## 1. Document Information
