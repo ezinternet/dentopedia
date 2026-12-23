@@ -48,7 +48,7 @@ PTFE의 RTV 역전은 파쇄된 PTFE 파편의 기계적 맞물림으로 추정�
 
 ## 2. Key Contributions
 
-1. First study comparing PTFE tape and GapSeal screw coatings both with and without ISO-standardized cyclic loading in the same experimental framework.
+1. Compares PTFE tape and GapSeal screw coatings both with and without ISO-standardized cyclic loading in the same experimental framework.
 2. Demonstrates that PTFE's effect on RTV is **loading-condition-dependent**: PTFE lowers RTV vs control without CL, but raises RTV above all other groups after CL.
 3. Micro-CT confirms neither coating creates microgaps at the implant–abutment interface.
 4. SEM shows PTFE tape sustains more tears/cuts post-CL than post-nCL, yet generates higher RTV — mechanical interlocking of fragmented PTFE debris as proposed mechanism.
