@@ -30,11 +30,11 @@ relations:
 
 ## Three-line Summary
 
-Speed sintering does not significantly affect flexural strength (p = 0.245) or translucency (p = 0.478) in Katana UTML (5Y-PSZ), Katana STML (4Y-PSZ), or DD Cube Bio ZX2 (3Y-TZP) zirconia. Speed sintering reduces grain size in all materials and produces a smoother surface topography in 3Y-TZP, while glazed surfaces are smoother than polished in 4Y-PSZ and 5Y-PSZ after aging. Higher yttria content increases translucency and cubic phase ratio but reduces flexural strength (508–568 MPa for 5Y-PSZ vs. 891–1081 MPa for 3Y-TZP) and monoclinic phase stability under aging.
+Speed sintering does not significantly affect flexural strength (p = 0.245) or translucency (p = 0.478) in Katana UTML (5Y-PSZ), Katana STML (4Y-PSZ), or DD Cube Bio ZX2 (3Y-TZP) zirconia. Speed sintering reduces grain size in all materials and produces a smoother surface topography in 3Y-TZP, while glazed surfaces are smoother than polished in 4Y-PSZ and 5Y-PSZ after aging. Higher yttria content increases translucency and cubic phase ratio but reduces flexural strength (508–569 MPa for 5Y-PSZ vs. 891–1081 MPa for 3Y-TZP) and monoclinic phase stability under aging.
 
 ## 세줄요약
 
-고속 소결은 5Y-PSZ(카타나 UTML), 4Y-PSZ(카타나 STML), 3Y-TZP(DD Cube Bio ZX2) 모두에서 굴곡강도(p=0.245)와 반투명도(p=0.478)에 유의한 영향을 미치지 않았다. 고속 소결은 모든 재료에서 입자 크기를 감소시켰으며 3Y-TZP에서는 균일한 표면을 형성했고, 에이징 후 4Y-PSZ/5Y-PSZ에서는 광택(글레이징)이 연마보다 더 매끄러운 표면을 나타냈다. 이트리아 함량 증가는 반투명도·큐빅상을 높이고 굴곡강도(3Y-TZP: 891–1081 MPa, 5Y-PSZ: 508–568 MPa)와 에이징 후 단사정상 형성을 감소시켰다.
+고속 소결은 5Y-PSZ(카타나 UTML), 4Y-PSZ(카타나 STML), 3Y-TZP(DD Cube Bio ZX2) 모두에서 굴곡강도(p=0.245)와 반투명도(p=0.478)에 유의한 영향을 미치지 않았다. 고속 소결은 모든 재료에서 입자 크기를 감소시켰으며 3Y-TZP에서는 균일한 표면을 형성했고, 에이징 후 4Y-PSZ/5Y-PSZ에서는 광택(글레이징)이 연마보다 더 매끄러운 표면을 나타냈다. 이트리아 함량 증가는 반투명도·큐빅상을 높이고 굴곡강도(3Y-TZP: 891–1081 MPa, 5Y-PSZ: 508–569 MPa)와 에이징 후 단사정상 형성을 감소시켰다.
 
 ## Summary
 
