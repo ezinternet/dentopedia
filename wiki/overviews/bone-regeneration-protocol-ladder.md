@@ -99,7 +99,7 @@ Clinical takeaway: socket-defect-driven decision tree — intact 4-wall socket �
 | [[bone-regeneration/ridge-preservation/atieh-2015-alveolar-ridge-preservation-cochrane-review]] | sr+ma (Cochrane, 8 RCT) | 이종골 ARP — 높이 −2.60 mm, 폭 −1.97 mm 소실 감소 (중등도 근거) |
 | [[bone-regeneration/ridge-preservation/atieh-2021-interventions-replacing-missing-teeth]] | sr+ma (Cochrane update 16 RCT) | xenograft ARP — width −1.18 mm, height −1.35 mm 감소. GRADE 낮음 |
 | [[bone-regeneration/ridge-preservation/cecchinato-2026-biomaterial-used-to-counteract-ridge]] | rct (4-centre, n=42, adjacent 2-tooth extractions) | DBBM-C + resorbable membrane vs natural healing at 6 mo: width loss 23.0% vs 57.7% (p<0.001); buccal vertical −1.5 vs −3.0 mm |
-| [[bone-regeneration/ridge-preservation/lam-2024-alveolar-ridge-preservation-in-posterior]] | rct (pilot, n=28, posterior maxilla) | Control height −39.7%; sites needing lateral SFE (RBH <8 mm) 89% → 40.0–42.8% with DBBM granules or DBBM-C block; granules vs block NS |
+| [[bone-regeneration/ridge-preservation/lam-2024-alveolar-ridge-preservation-in-posterior]] | rct (pilot, n=28, posterior maxilla) | Control height −39.7%; sites needing lateral SFE (residual height <5 mm) 89% → 40.0–42.8% with DBBM granules or DBBM-C block; granules vs block NS |
 
 **임상 ladder (발치 시점 결정)**:
 1. 즉시 식립 가능 + 협측골 intact + 1차 안정성 확보 → 즉시 식립 (별도 페이지).
