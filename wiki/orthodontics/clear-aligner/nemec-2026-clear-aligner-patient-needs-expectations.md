@@ -22,7 +22,7 @@ Prospective cohort study (n=82 adult Invisalign patients) at two Vienna centers 
 
 Patients held near-ceiling expectations for treatment predictability (8.6/10) and outcome equivalence to fixed braces (9.5/10), while expressing near-zero willingness to compromise outcome quality for reduced time, cost, or fewer auxiliaries (Willingness-to-Compromise items all ≤2.6/10).
 
-Clinicians should proactively address the expectation–experience gap during informed consent, especially for patients with severe malocclusion (PAR >17) who show significantly higher pain and diet-restriction concerns, since ~54.8% of CAT patients reportedly experience post-treatment dissatisfaction.
+Clinicians should proactively address the expectation–experience gap during informed consent, especially for patients with severe malocclusion (PAR >17) who show significantly higher pain and diet-restriction concerns, since one earlier study cited by the authors reported that 54.8% of CAT patients expressed dissatisfaction later during treatment.
 
 ## 세줄요약
 
@@ -30,7 +30,7 @@ Clinicians should proactively address the expectation–experience gap during in
 
 치료 예측가능성(8.6/10)·고정식 교정 동등 효과(9.5/10)에 대한 기대가 최고 수준인 반면, 비용·기간 단축을 위해 결과 질을 양보하려는 의향은 거의 없었음(타협 항목 모두 ≤2.6/10).
 
-약 54.8%가 치료 후 불만을 경험한다는 데이터를 고려해, 특히 교합 이상(PAR >17)이 심한 환자에게는 통증·식이제한 우려에 대해 사전 충분한 설명이 필요.
+인용된 선행 연구 1편에서 54.8%가 치료 중 불만을 보고한 점을 고려해, 특히 교합 이상(PAR >17)이 심한 환자에게는 통증·식이제한 우려에 대해 사전 충분한 설명이 필요.
 
 ## Summary
 
@@ -55,7 +55,7 @@ Prospective cohort design; 82 adult patients (mean age 35 ± 12 years, 74.4% fem
 - **Willingness to compromise**: uniformly very low (2.1–2.6/10) across time, cost, elastics, and attachments — patients will not trade outcome quality.
 - **Quality of treatment expectations**: near-ceiling expectation (9.5/10) that CAT will correct malocclusion at least as well as fixed braces; strong expectation of lifetime (8.8/10) or ≥5-year (8.7/10) durability.
 - **Subgroup effects**: women rated predictability and time-efficiency higher and were more accepting of elastics than men; patients >35 years valued time efficiency more but wanted fewer visible attachments; patients with higher PAR index (more severe malocclusion) were significantly more worried about pain and dietary restriction; patients with worse baseline OHRQoL (OHIP ≥1) expected greater confidence gains post-treatment.
-- Findings align with prior social-media-based reports that ~90% of CAT patients start with positive expectations, while ~54.8% report later dissatisfaction (aesthetics, discomfort, diet, speech) — underscoring a expectation-experience gap risk.
+- Findings align with prior social-media-based reports that ~90% of CAT patients start with positive expectations, while 54.8% in one cited study reported dissatisfaction later during treatment (aesthetics, discomfort, diet, speech) — underscoring a expectation-experience gap risk.
 
 ## Related Papers
 
