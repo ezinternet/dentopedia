@@ -24,7 +24,7 @@ Multicenter RCT (n=42, 4 Italian specialist clinics, 6 months) testing DBBM-C + 
 
 DBBM-C reduced horizontal ridge width loss from 57.7% to 23.0% and buccal vertical ridge loss from 3.0 mm to 1.5 mm (all primary endpoints p<0.001); lingual vertical loss also significantly reduced (3.0 → 1.3 mm).
 
-First multicenter RCT for alveolar ridge preservation (ARP) after adjacent tooth extraction; specialist private-clinic setting; supports DBBM-C as effective for preserving volume in multi-tooth extraction scenarios at 6 months.
+Multicenter RCT for alveolar ridge preservation (ARP) after adjacent tooth extraction; specialist private-clinic setting; supports DBBM-C as effective for preserving volume in multi-tooth extraction scenarios at 6 months.
 
 ## 세줄요약
 
@@ -32,7 +32,7 @@ First multicenter RCT for alveolar ridge preservation (ARP) after adjacent tooth
 
 DBBM-C군 수평 치조 폭 감소 57.7%→23.0%, 협측 수직 감소 3.0 mm→1.5 mm (전 지표 p<0.001); 설측 수직 감소도 유의하게 차이.
 
-인접 복수 발치 후 치조골 보존 (Alveolar Ridge Preservation, ARP) 최초 다기관 RCT; DBBM-C는 다치아 발치 시나리오에서 치조 용적 보존에 효과적.
+인접 복수 발치 후 치조골 보존 (Alveolar Ridge Preservation, ARP) 다기관 RCT; DBBM-C는 다치아 발치 시나리오에서 치조 용적 보존에 효과적.
 
 ## 1. Document Information
 - Journal: Journal of Periodontology 2026;97(7):1481–1490
@@ -42,7 +42,7 @@ DBBM-C군 수평 치조 폭 감소 57.7%→23.0%, 협측 수직 감소 3.0 mm→
 - Conflicts: Not specified
 
 ## 2. Key Contributions
-- First multicenter RCT specifically for DBBM-C ARP following **adjacent tooth extractions** (not single sockets)
+- Multicenter RCT specifically for DBBM-C ARP following **adjacent tooth extractions** (not single sockets)
 - STL e-models from stone casts as dimensional measurement method (not CBCT — reduces radiation)
 - Quantifies both horizontal (57.7% → 23.0%) and vertical (buccal −3.0→−1.5mm; lingual −2.2→−1.3mm) preservation with p<0.001 for all primary endpoints
 - Private specialist multicenter design increases external validity for specialist practices
