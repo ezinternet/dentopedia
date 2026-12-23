@@ -86,4 +86,4 @@ Narrative CE review of experimental animal studies (primarily dog models, Araúj
 
 - [[immediate-implant/araujo-2006-tissue-modeling-implant-extraction-sockets]] — Araújo dog model series showing buccal plate resorption pattern; DBBM reduces horizontal loss
 - [[immediate-implant/botticelli-2004-immediate-implant-hard-tissue]] — original jumping distance reassessment in dogs; defects 1–2.25 mm filled spontaneously
-- [[immediate-implant/esthetic-soft-tissue/chen-2009-clinical-esthetic-outcomes-implants-postextraction]] — review of biomaterials in immediate implant gap; DBBM most used, all techniques gave acceptable resolution
+- [[immediate-implant/esthetic-soft-tissue/chen-2009-clinical-esthetic-outcomes-implants-postextraction]] — ITI consensus review of 91 studies on postextraction implants; survival >95% in most studies, midfacial recession frequent with Type 1 placement
