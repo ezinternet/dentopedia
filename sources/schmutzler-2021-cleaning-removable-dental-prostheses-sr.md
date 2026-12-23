@@ -15,19 +15,19 @@ Denture hygiene is a critical aspect of removable dental prosthetics management,
 
 ## Three-line Summary
 
-Systematic review of 44 prospective clinical studies (1975–2020) showing that combined mechanical + chemical denture cleaning is significantly more effective than either approach alone for biofilm removal from removable dental prostheses.
+PROSPERO-registered systematic review (CRD42020189649) of 44 prospective clinical studies (June 1975–May 2020) on cleaning removable dental prostheses: biofilm removal in situ and effects on denture base materials. Only the abstract page is held.
 
-(incomplete)
+Combining mechanical and chemical denture hygiene was significantly more effective than single approaches at removing biofilm and microorganisms.
 
-(incomplete)
+Clinical evidence on how cleaning affects denture base material properties is limited.
 
 ## 세줄요약
 
-44개 전향적 임상연구(1975–2020)의 체계적 문헌고찰로, 기계적+화학적 의치 세정의 병용이 단독 세정보다 생물막 제거에 유의하게 우수함을 확인한 연구.
+PROSPERO 등록 체계적 문헌고찰 (Systematic Review, SR; CRD42020189649): 가철성 의치 세정에 관한 전향적 임상연구 44편(1975-06~2020-05)으로 구강 내 사용 의치의 생물막 제거와 의치상 재료 영향을 평가. 초록 페이지만 보유.
 
-(incomplete)
+기계적 세정과 화학적 세정의 병용이 단일 방법보다 생물막·미생물 제거에 유의하게 효과적이었다.
 
-(incomplete)
+세정이 의치상 재료 물성에 미치는 영향에 대한 임상 근거는 제한적이다.
 
 ## 1. Document Information
 
@@ -42,8 +42,8 @@ Systematic review of 44 prospective clinical studies (1975–2020) showing that 
 
 ## 2. Key Contributions
 
-1. First PROSPERO-registered SR focusing exclusively on prospective clinical studies of denture cleaning for RDPs (removable dental prostheses)
-2. Establishes combined mechanical + chemical cleaning as the gold standard for biofilm removal
+1. PROSPERO-registered SR focusing exclusively on prospective clinical studies of denture cleaning for RDPs (removable dental prostheses)
+2. Establishes combined mechanical + chemical cleaning as more effective than single approaches for biofilm removal
 3. Highlights severe gap in clinical evidence regarding the effect of cleaning on denture base material properties (color stability, surface roughness, dimensional stability)
 4. Covers all major cleaning modalities: brushing, chemical soaking (effervescent tablets, alkaline peroxide, sodium hypochlorite, Ricinus communis), microwave disinfection, ultrasonic cleaning
 
