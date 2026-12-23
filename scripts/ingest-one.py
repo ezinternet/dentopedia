@@ -8,6 +8,7 @@ Sequential loop:
       Claude reads output, then writes sources/{stem}.md, wiki/{category}/{stem}.md, index.md.
 
   2.  python3 scripts/ingest-one.py --finish <stem>
+      - Compares the pages with the original (scripts/source-fidelity-check.py --new); stops on errors
       - Per-file git commits  (sources/{stem}.md, wiki/{category}/{stem}.md, index.md)
       - Refreshes the category landing page(s) the new wiki page landed in
       - git push origin main
@@ -259,6 +260,26 @@ def cmd_finish(stem: str, force: bool = False):
                 f"{stem} --force"
             )
             sys.exit(1)
+
+    # 0-b. Source fidelity gate — 원문 대조. 형식이 아니라 내용(저자·DOI·제목·요약 수치·인용문)을 본다.
+    print("\n  comparing with the original …")
+    r = subprocess.run(
+        [sys.executable, str(REPO / "scripts" / "source-fidelity-check.py"), stem, "--new"],
+        cwd=str(REPO), capture_output=True, text=True,
+    )
+    print("    " + (r.stdout.strip() or r.stderr.strip()).replace("\n", "\n    "))
+    if r.returncode != 0:
+        if not force:
+            print(
+                "\n  ❌ 인제스트 중단 — 원문과 맞지 않습니다. papers/의 원문을 다시 읽고 고친 뒤 --finish 하세요.\n"
+                "     직접 계산한 수치면 그 줄에 [calc], 위키의 해석이면 [inference]를 붙입니다.\n"
+                "     원문을 눈으로 확인했는데도 막힐 때만 --force (deviation 로그에 기록됩니다)."
+            )
+            sys.exit(1)
+        print("  [--force] 원문 대조 오류를 무시하고 계속합니다.\n")
+        n = r.stdout.count("ERROR ")
+        subprocess.run([sys.executable, str(REPO / "scripts" / "log-deviation.py"), stem, "step-skipped",
+                        f"source-fidelity gate bypassed with --force ({n} errors)"], cwd=str(REPO))
 
     # 1. Find all files belonging to this stem
     source_file = SOURCES / f"{stem}.md"
