@@ -46,7 +46,7 @@ The review supports the guideline recommendation to begin with conservative, rev
 
 ## 2. Key Contributions
 
-- First SR to comprehensively compare all treatment tiers (conservative → surgical) in TMD disc displacement using RCT-only inclusion
+- Compares all treatment tiers (conservative → surgical) in TMD disc displacement using RCT-only inclusion
 - 38 RCTs included from 2289 initial records (kappa 0.719)
 - Seven treatment categories: physical therapy (n=8), physical agents (n=3), pharmacological (n=3), occlusal devices (n=15), arthrocentesis (n=14), arthroscopic surgery (n=4), open TMJ surgery (n=5)
 - No meta-analysis due to clinical and methodological heterogeneity
@@ -78,7 +78,7 @@ The review supports the guideline recommendation to begin with conservative, rev
 - Pulsed electromagnetic fields (PEMF): no specific treatment effect (p>0.05)
 
 ### Intra-Articular Injections
-- Hyaluronic acid vs tenoxicam vs dexamethasone: hyaluronic acid had most significant pain reduction
+- Hyaluronic acid vs tenoxicam vs dexamethasone: hyaluronic acid had the largest pain reduction, not significant (p > 0.05)
 
 ### Occlusal Devices (15 RCTs)
 - Largest category; stabilization splints widely studied
