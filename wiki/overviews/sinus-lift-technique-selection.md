@@ -463,7 +463,7 @@ Papers that cite this overview but were not yet covered above.
 - [[sinus-lift/lateral/tian-2026-large-sinus-membrane-perforations-collagen]] — 테크니컬 노트: 고정핀 콜라겐 차폐막으로 >10mm 천공 1단계 구출 — "2단계 전환" 기본 알고리듬에 구출 옵션 추가. (technical-note, 2026)
 - [[sinus-lift/lateral/kim-2026-collagen-membrane-fibrin-sinus-perforation]] — 케이스: 콜라겐+피브린 핸들 기법으로 골다공증·데노수맙 환자 5–7mm 천공 처리. (case-report, 2026)
 - [[sinus-lift/lateral/gulbey-2026-osteomeatal-complex-variations-maxillary]] — CBCT 후향 (n=1957동): OMC UPSA 3·4·6 = 폴립성 비후·골공 폐쇄 유의 관련; 54% 점막 비후; 상악동거상술 전 OMC 평가 필요. (cross-sectional, 2026)
-- [[sinus-lift/lateral/gulec-2025-psaa-cbct-maxillary-sinus-anatomy]] — CBCT 후향 (n=510): PSAA 직경 >1mm 시 동저·치조정 거리 감소; 치조정 평균 ~16mm; 측창 골절개 높이 기준 제공. (cross-sectional, 2025)
+- [[sinus-lift/lateral/gulec-2025-psaa-cbct-maxillary-sinus-anatomy]] — CBCT 후향 (n=510): PSAA 직경 >1mm 시 동저·치조정 거리 감소; 치조정 평균 ~16mm(SD 약 3.5mm); 창 높이는 환자별 CBCT로 결정. (cross-sectional, 2025)
 - [[sinus-lift/lateral/zhang-2025-platelet-bone-enhancers-dbbm-sinus]] — SR+MA (16편, 372명): PRF/PRGF+DBBM = 신생골 +5.92%, 잔류이식재 −1.93%; ISQ·생존율 무차이; PRP 효과 없음 — 계열별 차등 효과. (sr+ma, 2025)
 - [[sinus-lift/lateral/almutairi-2025-lprf-dbbm-sinus-augmentation-sr-ma]] — SR+MA (5 RCT, 140명): L-PRF+DBBM = 신생골 +7.07%, 잔류이식재 −7.93%; ISQ 무차이(p=0.56). (sr+ma, 2025)
 - [[sinus-lift/lateral/alkandari-2025-bcp-dbbm-sinus-elevation-sr-ma]] — SR+MA (10 RCT, 328명): BCP vs DBBM — BCP 신생골 +3.48%(p=0.01), 잔류이식재 −8.41%(p<0.001); 생존 데이터 없음; I²=86% 고이질성. (sr+ma, 2025)
