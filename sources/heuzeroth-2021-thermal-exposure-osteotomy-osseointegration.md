@@ -14,14 +14,14 @@ Minipig in vivo study (n=36 implants, 4 groups): optimized test drills with nove
 
 BIC at 2 weeks: 44.9% vs 31.3% (p<0.0001); at 8 weeks: 73.7% vs 66.2% (p=0.0455); control group reached 47°C thermal necrosis threshold, test drill stayed below.
 
-Clinical implication: optimized drill design and shortened sequence can achieve superior early osseointegration over standard conservative protocols; thermal injury avoidance directly translates to increased initial stability and 13.6% BIC gain at 2 weeks.
+Clinical implication: optimized drill design and shortened sequence can achieve superior early osseointegration over standard conservative protocols; thermal injury avoidance directly translates to increased initial stability and 13.6 percentage-point BIC gain at 2 weeks.
 
 ## 세줄요약
 미니돼지 in vivo 실험(하악골, 36개 임플란트, 4개군, 조직형태계측 2·8주): 최적화된 새로운 드릴 설계 + 표면처리 + 단축 드릴 시퀀스 → 골절제술 피크 온도 35.4°C(대조군 46.5°C) 달성(p=0.0021); 온도 차이 ~11°C.
 
 BIC 2주: 44.9% vs 31.3% (p<0.0001), 8주: 73.7% vs 66.2% (p=0.0455); 대조군은 47°C 열괴사 임계값 도달(CI 상한 52°C), 신규 드릴은 임계값 이하 유지.
 
-임상적 의미: 최적화된 드릴 설계·단축 시퀀스가 표준 보수적 프로토콜을 능가하는 조기 골유합 성취 가능; 열손상 회피가 초기 안정성 및 2주 BIC 증가(13.6%)에 직결.
+임상적 의미: 최적화된 드릴 설계·단축 시퀀스가 표준 보수적 프로토콜을 능가하는 조기 골유합 성취 가능; 열손상 회피가 초기 안정성 및 2주 BIC 증가(13.6%p)에 직결.
 
 ## 1. Document Information
 - Journal: Clinical Oral Implants Research, 2021;32(6):672–683
