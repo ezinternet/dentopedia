@@ -3,7 +3,7 @@ title: "Efficacy of resin infiltration to mask post-orthodontic or non-post-orth
 authors: Bourouni S, Dritsas K, Kloukos D, Wierichs RJ
 year: 2021
 date: 2021-04-01
-doi: 10.1007/s00784-021-03931-z
+doi: 10.1007/s00784-021-03931-7
 source: bourouni-2021-resin-infiltration-white-spot-sr-ma.md
 category: [caries]
 evidence_level: sr+ma
@@ -34,18 +34,18 @@ Clinical Oral Investigations 2021 SR+MA. 5개 DB 검색, 11개 연구(1834개 �
 
 ## Key Contributions
 - RI vs untreated: SMD 1.24 [0.59, 1.88] — moderate evidence
-- RI vs fluoride varnish: MD 4.76 [0.74, 8.x]
-- RI ± bleaching: 유의차 없음 → 표백 추가 불필요
+- RI vs fluoride varnish: MD 4.76 [0.74, 8.78], DIAGNOdent readings
+- RI ± bleaching (fluorosis): MD −0.30 [−0.98, 0.39], no significant difference
 
 ## Methodology
-5 DB (Central, PubMed, MEDLINE, EMBASE, LILACS); 11 studies; visual-tactile/DIAGNOdent; 9 RCTs + 2 other
+5 DB (Central, PubMed, MEDLINE, EMBASE, LILACS); 11 studies; visual-tactile/DIAGNOdent; 9 RCTs, 1 prospective cohort, 1 of unclear design
 
 ## Results
 | Comparison | Effect size | Evidence |
 |---|---|---|
 | RI vs untreated | SMD 1.24 [0.59, 1.88] | moderate |
-| RI vs fluoride varnish | MD 4.76 | moderate |
-| RI ± bleaching | NS | moderate |
+| RI vs fluoride varnish | MD 4.76 [0.74, 8.78] | moderate |
+| RI ± bleaching (fluorosis) | MD −0.30 [−0.98, 0.39], NS | moderate |
 
 ## Related Papers
 - [[caries/xie-2023-white-spot-lesion-therapies-sr-nma]] — WSL NMA 비교
