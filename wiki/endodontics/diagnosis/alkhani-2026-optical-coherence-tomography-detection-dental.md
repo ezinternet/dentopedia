@@ -39,7 +39,7 @@ This PRISMA-ScR scoping review synthesizes 10 in-vitro studies (2008–2021, sam
 
 ## Key Contributions
 
-- First scoping synthesis dedicated to OCT for dental crack/VRF detection, consolidating diagnostic accuracy data across heterogeneous OCT platforms (TD-OCT, SD-OCT, SS-OCT).
+- Scoping synthesis dedicated to OCT for dental crack/VRF detection, consolidating diagnostic accuracy data across heterogeneous OCT platforms (TD-OCT, SD-OCT, SS-OCT).
 - Structured comparison table contrasting OCT with ultrasound, conventional radiographs, and CBCT/micro-CT across strengths, limitations, and current endodontic applications.
 - Pinpoints the specific engineering bottlenecks (near-infrared penetration depth, catheter/probe size) that explain why OCT — despite superior sensitivity/specificity numbers in vitro — has not reached clinical practice for VRF diagnosis.
 - Documents that catheter-based OCT (Shemesh et al.) achieved the strongest individual VRF-detection performance (sensitivity 0.93, specificity 0.95) but at the cost of requiring extensive canal preparation (ISO 50–90).
