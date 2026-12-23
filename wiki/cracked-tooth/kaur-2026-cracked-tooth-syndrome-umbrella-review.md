@@ -29,7 +29,7 @@ relations:
 
 First umbrella review on cracked tooth syndrome therapies (Manipal CDS, JCDE 29(1):11–19, 2026; PROSPERO CRD420250648720) searched 5 databases (PubMed, Cochrane, Scopus, EMBASE, Web of Science; 433 records) and synthesised 4 eligible SRs covering 30 primary studies (45 occurrences), with per-SR AMSTAR-2 confidence ranging High (Olivieri) to Critically low (Zhang, Mathew) and 17% CCA overlap.
 
-Endodontic therapy plus full cuspal coverage gave the best tooth survival (Zhang 92.8–97.8% vital / 90.5–91.1% post-RCT; Mathew 75.8–100%; Olivieri 88%; Leong 84.1% at 60 months) and success rates; omitting cuspal coverage raised extraction risk 11.3-fold (Olivieri) and progression-to-RCT risk 3-fold (Zhang), while probing depth >4 mm independently predicted worse survival.
+Endodontic therapy plus full cuspal coverage gave the best tooth survival (Zhang 92.8–97.8% vital / 90.5–91.1% post-RCT; Mathew 75.8–100%; Olivieri 88%; Leong 84.1% at 60 months) and success rates; omitting cuspal coverage raised extraction risk 11.3-fold (Olivieri) and progression-to-RCT risk 3-fold (Zhang), while probing depth >4 mm was associated with worse survival.
 
 As the highest available evidence level for CTS, the findings support endo + crown/onlay as the standard of care for advanced cracked teeth, but only 1 of 4 constituent SRs reached AMSTAR-2 "high confidence," the 17% CCA confirms substantial cross-SR overlap, and conservative adhesive restoration remains reasonable for minimally symptomatic vital cracks with limited crack propagation.
 
