@@ -112,6 +112,6 @@ Do NOT refer for:
 ## Related Papers
 
 - [[sinus-lift/lateral/maska-2017-implant-grafting-success-mucosal-thickening-sinus]] — 100% implant survival with physiologic MT → supports "no referral" recommendation for thickening
-- [[sinus-lift/pseudocyst/kucukkurt-2025-maxillary-sinus-pathologies-cbct-prevalence]] — 68% of implant candidates have sinus pathology → context for referral algorithm necessity
+- [[sinus-lift/pseudocyst/kucukkurt-2025-maxillary-sinus-pathologies-cbct-prevalence]] — 54.8% of implant candidates have sinus pathology → context for referral algorithm necessity
 - [[sinus-lift/lateral/kozuma-2017-chronic-sinusitis-sinus-augmentation-infection]] — chronic sinusitis = strongest failure predictor → supports Grade 5 contraindication
 - [[sinus-lift/pseudocyst/yeung-2022-cbct-maxillary-sinus-pathology-review]] — CBCT diagnostic framework for sinus pathology classification
