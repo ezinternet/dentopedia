@@ -2,7 +2,7 @@
 title: "디지털워크플로우 — digital-workflow"
 authors: navigation
 year: 2026
-date: 2026-12-20
+date: 2026-12-24
 doi: N/A
 source: navigation
 category: digital-workflow
@@ -15,20 +15,20 @@ tags: [navigation, category-index, digital-workflow]
 > [!summary] 한국어 핵심요약
 > - **분야**: 디지털워크플로우
 > - **범위**: IOS accuracy, CBCT, CAD/CAM, guided surgery
-> - **수록 논문**: 72편
+> - **수록 논문**: 73편
 
 ## Three-line Summary
 
 **Scope**: IOS accuracy, CBCT, CAD/CAM, guided surgery
-**Indexed papers**: 72 papers in `wiki/digital-workflow/`.
+**Indexed papers**: 73 papers in `wiki/digital-workflow/`.
 
 ## 세줄요약
 
 **분야**: 디지털워크플로우
-**수록 논문**: 72편
+**수록 논문**: 73편
 **하위 카테고리**: 없음
 
-## Papers in this Category (72)
+## Papers in this Category (73)
 
 | Paper |
 |---|
@@ -79,6 +79,7 @@ tags: [navigation, category-index, digital-workflow]
 | [[oguz-2026-trueness-precision-intraoral-scanners-3d-printed|Trueness and Precision of Intraoral Scanners for 3D-Printed Orthodontic Models with Attachments: An In Vitro Comparative Study]] |
 | [[oh-2023-deep-learning-osseointegration-prediction-radiographs|Deep learning-based prediction of osseointegration of dental implants using plain radiography]] |
 | [[papaspyridakos-2014-accuracy-of-implant-impressions|Accuracy of Implant Impressions for Partially and Completely Edentulous Patients: A Systematic Review]] |
+| [[papazoglou-2019-accuracy-complete-arch-implant-impression|Accuracy of complete-arch implant impression made with occlusal registration material]] |
 | [[park-2023-deep-learning-implant-size-classification|Deep learning and clustering approaches for dental implant size classification based on periapical radiographs]] |
 | [[park-2025-comparison-of-interference-from-eccentric|Comparison of interference from eccentric movements of dental crowns fabricated via dynamic jaw motion tracking and conventional methods: a double-blind clinical study]] |
 | [[ramos-morro-2026-patient-perception-reliability-reproducibility-chairside|Evaluation of the patient's perception, reliability and reproducibility, and chairside time with intraoral scanners in adult population—a systematic review]] |
