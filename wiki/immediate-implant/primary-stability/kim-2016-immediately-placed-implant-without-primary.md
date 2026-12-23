@@ -14,125 +14,40 @@ source_collection: local
 tags: [immediate-implant-placement, primary-stability, extraction-socket, osseointegration, healing, case-report]
 ---
 
-
 ## Three-line Summary
-
-Case report with literature review documenting successful osseointegration of an immediately placed implant despite the absence of primary stability, using a modified surgical protocol.
-
-Biological factors (bone density, cortical bone, healing potential) can compensate for lack of mechanical fixation when delayed loading of 6+ months and careful gap management are applied.
-
-This case-level evidence supports the feasibility of immediate placement without primary stability in selected sites, but comparative outcome data are lacking.
+Two-case report with literature review: maxillary left second premolars in women aged 26 and 34, extracted for caries-related crown fracture and replaced immediately without any measurable primary stability.
+Implants (4.0×11.5 mm and 4.5×8.5 mm, TS3, Osstem) were seated without drilling or incision, with gap grafting and a collagen plug; abutments were tightened to 30 Ncm at 3 months and 10 weeks, and both prostheses were stable at 20 and 6 months after restoration.
+The authors conclude that lack of primary stability alone need not mean failure in a well-selected premolar socket; two successful cases cannot give a failure rate.
 
 ## 세줄요약
+증례 2건과 문헌 고찰: 우식성 치관 파절로 상악 좌측 제2소구치를 발치한 26세·34세 여성에서 초기고정을 측정할 수 없는 상태로 즉시 식립.
+드릴링·절개 없이 식립하고 틈에 골이식과 콜라겐 플러그 적용; 지대주는 각각 3개월·10주에 30 Ncm으로 체결했고, 보철 후 20개월·6개월까지 안정적.
+형태가 적합한 소구치 발치와라면 초기고정이 없다는 이유만으로 실패를 단정할 필요는 없다는 결론; 성공 증례 2건이므로 실패율은 알 수 없음.
 
-1차 안정성이 없는 상태에서 즉시 식립한 임플란트의 성공적 골유착을 보고한 증례보고 및 문헌 고찰.
+## Summary
+The authors describe two implants placed directly into premolar sockets without drilling. Insertion torque could not be measured in either case. In case 1 fixation was only enough to connect the healing screw lightly, and the sinus was pneumatized to near mid-root distally; the patient declined sinus elevation.
 
-골밀도·피질골·치유잠재력 등 생물학적 요소로 기계적 안정성 부재를 보상할 수 있었으며, 6개월 이상의 지연부하가 필수적이었다.
+## Results
+| | Case 1 | Case 2 |
+|---|---|---|
+| Patient, site | 26 F, maxillary left second premolar | 34 F, maxillary left second premolar |
+| Implant | 4.0×11.5 mm | 4.5×8.5 mm |
+| Drilling / flap | None / none | None / none |
+| Gap | Bone graft + collagen plug, gingiva sutured | Bone graft + collagen plug, no suture |
+| Abutment | 3 months, 30 Ncm | Restoration started at 10 weeks, 30 Ncm |
+| Follow-up after restoration | 20 months | 6 months |
 
-증례 수준의 근거로 선택적 적응증에서 가능성을 시사하지만, 대조군 비교 데이터가 없어 일반화에 주의가 필요하다.
+## Authors' Case-Selection Points
+- Premolar roots resemble the implant body, so micromotion may be low even without primary stability.
+- Maxillary anterior sites are less suitable: following the socket can lead to labial bone resorption and a poor esthetic result.
+- The paper notes that the 2004 consensus advised against immediate placement when primary stability cannot be obtained.
 
-# Immediate Implant Placement Without Primary Stability: Case Report and Evidence
+## Limitations
+- Two selected successes, no control group, short follow-up in case 2.
+- The paper does not set a minimum healing time; restoration began at about 10 weeks to 3 months.
 
-**Source**: [[immediate-implant/primary-stability/kim-2016-immediately-placed-implant-without-primary]]  
-**Year**: 2016 | **Study Type**: Clinical Case Report | **Focus**: Successful osseointegration despite mechanical instability
+> Corrected 2026-12-23 against the held original: the previous page omitted both cases and stated that loading after 6+ months was essential, which the paper does not say.
 
-## Clinical Challenge Addressed
-
-### Primary Stability Paradigm Reconsidered
-Traditional implantology teaches that **primary stability is mandatory** for osseointegration. This case documentation **challenges that absolute requirement**, showing successful integration despite compromised mechanical fixation.
-
-**Key Principle**: Biological factors can compensate for mechanical deficiency when conditions optimized.
-
-## When Primary Stability Cannot Be Achieved
-
-### Clinical Scenarios
-- Compromised extraction socket (large defect, poor bone walls)
-- Narrow or short bone height
-- Grade IV (poor quality) bone
-- Large implant-socket gap
-- Socket with concave walls providing minimal thread engagement
-
-### Previous Assumption
-These situations → extraction → grafting → delayed placement  
-**New Evidence**: Immediate placement still possible with modified protocol
-
-## Achieving Success Without Primary Stability
-
-### Required Modifications
-
-**Surgical Approach**:
-- Careful socket preparation preserving bone contours
-- Precise implant positioning to maximize any bone contact
-- Gap management (bone graft, membrane, or spontaneous healing) for socket defects
-- Tissue handling to promote soft tissue adaptation
-
-**Biologically Supportive Factors**:
-- Fresh socket provides growth factors and healing dynamics
-- Extraction trauma + immediate implant may trigger favorable healing response
-- Delayed loading allows biological integration without mechanical stress
-- Extended healing timeline (vs. 3-4 months standard) acceptable trade-off
-
-**Loading Protocol**:
-- **Delayed loading essential** (6+ months minimum)
-- No early or immediate loading without primary stability
-- Extended osseointegration observation period required
-- Monitor for any signs of movement before functional loading
-
-## Treatment Timeline Implications
-
-**Advantage vs. Delayed Placement**:
-- Single surgical stage (immediate vs. two surgical stages for delayed)
-- Extraction → immediate implant → delayed loading, then restoration
-- Avoids second surgery for implant placement
-- Reduces total treatment time despite longer implant healing
-
-**Time Comparison**:
-- Immediate (no primary stability): Extraction + 6-month healing + restoration = 8 months
-- Delayed: Extraction + 3-month socket healing + implant surgery + 4-month healing + restoration = 10+ months
-
-## Clinical Decision Criteria
-
-### When Appropriate to Attempt
-- Socket defect significant but finite (not complete loss)
-- Bone quality acceptable even if quantity limited
-- Patient accepts extended loading timeline
-- Esthetics or functional demands justify approach
-- Patient compliance likely (delayed loading compliance critical)
-
-### When Contraindicated
-- Severe bone deficiency (insufficient for implant stability even 0-mm fit)
-- Poor patient compliance (cannot wait for loading)
-- High implant failure consequences (critical esthetic zones without backup)
-- Systemic factors compromising healing (severe diabetes, immunosuppression, smoking)
-
-## Radiographic and Clinical Monitoring
-
-**Pre-operative**:
-- Assess socket bone volume and contours
-- Evaluate implant sizing options
-- Plan gap management strategy
-
-**Intra-operative**:
-- Document any implant mobility during insertion attempt
-- Confirm reasonable fit despite lack of primary stability
-- Execute gap management protocol
-
-**Post-operative Monitoring**:
-- Clinical: No mobility on percussion, no inflammation
-- Radiographic: Observe bone changes over healing months
-- Timeline: Avoid loading until radiographic evidence of osseointegration
-- Success marker: Stable implant, bone apposition visible, no radiolucency
-
-## Evidence Limitations
-
-- Small sample size (case report format)
-- Long-term follow-up duration critical but short-term outcomes documented
-- Biological response variables uncontrolled
-- Success definition variable between studies
-- Need for prospective comparative trials
-
-## Evidence Grade
-**Case Report/Series** — Documents feasibility and successful outcomes but lacks comparative data on failure rates vs. standard protocols
-
----
-**Related**: [[implants/isq/oh-2008-comparison-of-initial-implant-stability]] | [[immediate-implant/lee-2021-immediate-implant-placement-in-fresh]]
+## Related Papers
+- [[implants/isq/oh-2008-comparison-of-initial-implant-stability]] — initial stability measurement
+- [[immediate-implant/lee-2021-immediate-implant-placement-in-fresh]] — immediate placement technique
