@@ -16,13 +16,13 @@ source_collection: external
 ## Three-line Summary
 
 Prospective comparative clinical study (n=20, 10/group) in partially edentulous anterior maxilla using flapless implant surgery; immediate loading (single-piece, metal-ceramic crown day 14) vs delayed loading (two-piece, loaded at 4 months).
-IL success 80% vs DL 90% (NS); mPI, mBI, ML, WKM showed no intergroup difference; PPI at Day 60 significantly higher in IL (mean 2.00 vs 1.00, p<0.05), with greater PPI change Day 60–180 in IL.
+IL success 80% vs DL 90% (NS); mPI, mBI, ML, WKM showed no intergroup difference; PPI at Day 60 significantly higher in IL (mean 2.00 vs 1.00, p<0.05), but IL also started higher (1.63 vs 1.00 at Day 0); DL gained more from Day 60 to 180 (final 2.50 vs 2.22).
 Flapless surgery enhances peri-implant esthetics regardless of loading protocol, but small n (10/group), short 6-month follow-up, and single-piece vs two-piece implant confounding limit generalizability.
 
 ## 세줄요약
 
 전치부 부분 무치악 환자 20명을 대상으로 무열개 수술법 (Flapless Implant Surgery) 하에서 즉시 하중 (Immediate Loading, IL, n=10) vs 지연 하중 (Delayed Loading, DL, n=10)의 연조직 파라미터를 0·60·120·180일 시점에 비교한 전향적 비교 임상 연구.
-성공률 IL 80% vs DL 90% (유의차 없음); 변연연조직 위치 (ML), 각화점막 폭 (Width of Keratinized Mucosa, WKM), 변형치태지수 (Modified Plaque Index, mPI), 변형출혈지수 (Modified Bleeding Index, mBI) 모두 그룹 간 차이 없음; Day 60 유두충전지수 (Papilla Presence Index, PPI)는 IL이 유의하게 높았으나 (p<0.05) 이후 DL이 더 빠르게 개선.
+성공률 IL 80% vs DL 90% (유의차 없음); 변연연조직 위치 (ML), 각화점막 폭 (Width of Keratinized Mucosa, WKM), 변형치태지수 (Modified Plaque Index, mPI), 변형출혈지수 (Modified Bleeding Index, mBI) 모두 그룹 간 차이 없음; Day 60 유두충전지수 (Papilla Presence Index, PPI)는 IL이 유의하게 높았으나 (p<0.05) 시작값도 IL이 높았고(1.63 vs 1.00), 이후 증가 폭은 DL이 더 컸음(최종 2.50 vs 2.22).
 무열개 수술법은 즉시·지연 하중 모두에서 연조직 심미 향상에 효과적이나, 소표본·단기 추적·임플란트 종류 혼재라는 한계가 결론의 적용 범위를 제한함.
 
 ## 1. Document Information
