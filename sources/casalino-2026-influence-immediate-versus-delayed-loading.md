@@ -17,7 +17,7 @@ The first comparative FEA to pair a porous scaffold-based dental implant against
 
 Comparative 3D FEA (ABAQUS/Standard) of a bone block with a 0.2 mm peri-implant callus: threaded Ti-6Al-4V implant (Model A) vs porous scaffold implant (Model B, 64.26% porosity, apparent E 14.05 GPa), each under immediate (IL, frictional interface μ=0.3) and delayed (DL, tied interface) loading with 100 N vertical load.
 
-Under IL, Model B reduced cortical bone stress from ~88 to 32.5 MPa (~63% reduction) and raised callus mechanical stimulation from ~2.5 to 20.5–31.6 MPa; Prendergast–Huiskes mechanobiological analysis predicted higher immature+mature bone (84.8% vs 46.7%) and far less cartilage (14.5% vs 50.4%) than Model A.
+Under IL, Model B reduced cortical bone stress from ~88 to 32.5 MPa (~63% reduction) and raised callus mechanical stimulation from ~2.5 to 20.5–31.6 MPa; Prendergast–Huiskes mechanobiological analysis predicted higher immature+mature bone (84.8% [calc] vs 46.7%) and far less cartilage (14.5% vs 50.4%) than Model A.
 
 The porous implant thus offers a mechanically more favorable early-healing environment, particularly under immediate loading, and reduces stress shielding; all implant stresses stayed below yield strength, but results are purely in silico and require validation.
 
@@ -25,7 +25,7 @@ The porous implant thus offers a mechanically more favorable early-healing envir
 
 골 블록에 0.2 mm 임플란트주위 가골(peri-implant callus)을 모델링해 나사형 Ti-6Al-4V 임플란트(모델 A)와 다공성 스캐폴드 임플란트(모델 B, 다공률 64.26%, 등가 탄성계수 14.05 GPa)를 즉시부하(Immediate Loading, IL)·지연부하(Delayed Loading, DL) 조건에서 비교한 3D 유한요소해석(Finite Element Analysis, FEA) 연구.
 
-IL에서 모델 B는 피질골 응력을 약 88→32.5 MPa로(약 63% 감소) 낮추고 가골 자극을 약 2.5→20.5~31.6 MPa로 크게 높였으며, Prendergast–Huiskes 기전생물학 분석상 미성숙·성숙골 분율이 46.7%→84.8%로 높아지고 연골은 50.4%→14.5%로 줄었음.
+IL에서 모델 B는 피질골 응력을 약 88→32.5 MPa로(약 63% 감소) 낮추고 가골 자극을 약 2.5→20.5~31.6 MPa로 크게 높였으며, Prendergast–Huiskes 기전생물학 분석상 미성숙·성숙골 분율이 46.7%→84.8% [계산]로 높아지고 연골은 50.4%→14.5%로 줄었음.
 
 다공성 임플란트가 특히 즉시부하 조건에서 초기 골유착(osseointegration) 치유와 응력 차폐(stress shielding) 감소에 유리한 기계적 환경을 제공하나, 모든 조건에서 임플란트 응력은 항복강도 미만 — 시뮬레이션이므로 실험·임상 검증이 필요함.
 
