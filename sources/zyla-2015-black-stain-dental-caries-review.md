@@ -7,7 +7,7 @@ pmid: "25802850"
 pmcid: "PMC4354720"
 category: [caries]
 source_collection: pubmed-text
-full_text: false
+full_text: true
 source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4354720/
 text_path: /Users/oracleneo/llm-wiki/papers/zyla-2015-black-stain-dental-caries-review.txt
 text_filename: zyla-2015-black-stain-dental-caries-review.txt
@@ -78,8 +78,7 @@ Narrative review of English-language literature published 2001–2014. Search te
 
 **Chemical/chromogenic mechanism**
 - Iron (Fe) and copper (Cu) combine with sulfur (S) compounds from bacterial metabolism
-- Ferrous sulfide complexes (FeS) and related compounds impart the black/dark coloration
-- Extrinsic chromogens from diet (tea, coffee) may interact with these complexes
+- Ferric sulfide complexes (FeS) and related compounds impart the black/dark coloration
 
 **Salivary properties in black stain patients**
 - Higher calcium (Ca²⁺) concentration
@@ -91,7 +90,7 @@ Narrative review of English-language literature published 2001–2014. Search te
 - Proposed mechanisms: antimicrobial iron compounds, low-cariogenicity microflora, protective saliva chemistry
 
 **Contributing factors**
-- Dietary habits (tea, coffee consumption linked to stain formation)
+- Dietary habits (vegetables, fruits, dairy products, eggs, soy sauce)
 - Iron supplementation (systemic or topical)
 - Socioeconomic status (some studies show inverse correlation with SES, but confounders noted)
 
@@ -108,7 +107,7 @@ Narrative review of English-language literature published 2001–2014. Search te
 
 - [[caries/mousa-2022-black-stain-caries-children-sr-ma]] — SR+MA (14 studies) quantifying the caries-protective association (OR 0.67)
 - Tanzer et al. (classic): *Actinomyces viscosus* and iron interactions in dental pigmentation
-- Koch et al.: black stain prevalence in Scandinavian children
+- Koch et al.: black stain prevalence in Italian children
 
 ## 7. Glossary
 
@@ -116,7 +115,7 @@ Narrative review of English-language literature published 2001–2014. Search te
 |---|---|
 | Black stain (BS) | Extrinsic dark pigmentation, cervical third, line or coalescent dots |
 | Actinomyces spp. | Gram-positive filamentous bacteria dominant in BS microflora |
-| Ferrous sulfide (FeS) | Iron-sulfur compound responsible for black coloration in BS |
+| Ferric sulfide (FeS) | Iron-sulfur compound responsible for black coloration in BS |
 | dmft/DMFT | Decayed, Missing, Filled Teeth index (lower case = primary; upper case = permanent) |
 | Buffering capacity | Saliva's ability to neutralize acid — higher in BS patients |
 | Chromogen | Pigment-producing compound; dietary chromogens (tea polyphenols) interact with Fe/S complexes |
