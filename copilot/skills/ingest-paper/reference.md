@@ -72,6 +72,11 @@ source_collection: external
 (줄2: 핵심 결과/수치)
 (줄3: 임상적 의미 또는 핵심 한계)
 
+## Key Quotes
+- "{the paper's own words around the primary result, with the number}" — p. {N}
+- "{sample size or design}" — p. {N}
+- "{key limitation or the authors' conclusion}" — p. {N}
+
 ## 1. Document Information
 - **Journal**: Journal Name Year;Vol(No):Pages
 - **DOI**: {doi}
@@ -105,9 +110,20 @@ source_collection: external
 
 `## Why Ingested` is **mandatory** for papers ingested on/after 2026-05-27 (lint-enforced by `scripts/ingest-rationale-lint.py`). Pre-cutoff sources are grandfathered — no backfill.
 
+`## Key Quotes` is **mandatory** for papers ingested from 2026-12-23 on (checked by `scripts/source-fidelity-check.py --new`). 3–5 quotes (abstract-only: at least 2), copied word for word, **25 words at most each** — the clause that carries the number, not the whole paragraph (the repo is public). `p. N` is the PDF page counted from 1; for a `.txt` write `Abstract` or the section name. Skipped words: `…`.
+
 **PubMed-text variant** (full text pulled via PubMed MCP, no PDF): replace `source_collection: external` → `pubmed-text`; drop `pdf_path`/`pdf_filename`; add `full_text:` (`false` if abstract-only), `pmid:`, `pmcid:` (if any), `source_url:`, `text_path:`/`text_filename:` pointing at `papers/{stem}.txt`. See INGEST.md Step 1-T.
 
-**Abstract-only PDF variant** (paywalled landing page, no body text): keep `source_collection: external` + `pdf_path`/`pdf_filename`, add `full_text: false`, and state `abstract-only — full text not retrieved` above the Three-line Summary. See INGEST.md Step 1-A.
+**Abstract-only PDF variant** (paywalled landing page, no body text): keep `source_collection: external` + `pdf_path`/`pdf_filename`, add `full_text: false`, and state `abstract-only — full text not retrieved` above the Three-line Summary. See INGEST.md Step 1-A. **Use the short template below for both tiers.**
+
+### Abstract-only template (`full_text: false`) — short on purpose
+
+An empty section invites invented content. Write only what the abstract says.
+
+- `sources/`: Why Ingested · Three-line Summary · 세줄요약 · Key Quotes (≥2) · 1. Document Information · 4. Key Results and Benchmarks · 5. Limitations and Future Work
+- `wiki/`: Three-line Summary · 세줄요약 · Summary (2–3 sentences) · Results · Wiki Inference (optional) · Related Papers
+- **Not allowed**: any mechanism, clinical, protocol, decision or guidance section (the check stops the ingest). If the abstract does not give a method, dose, p-value or subgroup, write "not reported in the abstract".
+- **Our own interpretation** goes only under `## Wiki Inference`, or on a line marked `[inference]` / `[추론]`. Third summary line: what the abstract cannot tell us, not advice.
 
 ---
 
