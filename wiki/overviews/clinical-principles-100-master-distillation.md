@@ -343,8 +343,8 @@ The wiki holds 182 `wiki/overviews/` synthesis pages. No clinician re-reads 182 
 76. **Zirconia bonding = APC (air-abrade → MDP primer → cement); clean saliva contamination with Ivoclean or re-air-abrasion — never HF/silane alone.** 🟡 → [[dental-materials-decision-ladder]] · [[zirconia-material-clinical-overview]]
    — 한글: 지르코니아 접착 = APC (air-abrade → MDP 프라이머 → 시멘트); 타액 오염은 Ivoclean 또는 재샌드블라스팅으로 제거하라 — HF/실란 단독은 절대 안 된다.
 
-77. **Zirconia grade selection is a strength–translucency trade-off: higher yttria = more translucent but weaker (3Y ~1200 MPa for posterior FPDs → 5Y/UHTZ ~300–500 MPa for anterior/monolithic esthetics).** 🟡 → [[zirconia-types-clinical-selection]]
-   — 한글: 지르코니아 등급 선택은 강도–투명도 trade-off다: 이트리아가 높을수록 투명하나 약하다 (후방 고정성보철 (FPD) 용 3Y ~1200 MPa → 전방/모놀리식 심미용 5Y/UHTZ ~300–500 MPa).
+77. **Zirconia grade selection is a strength–translucency trade-off: higher yttria = more translucent but weaker (measured 3Y 1133 MPa for posterior FPDs → 5Y 562 MPa, UHTZ similar to 5Y, for anterior/monolithic esthetics).** 🟡 → [[zirconia-types-clinical-selection]]
+   — 한글: 지르코니아 등급 선택은 강도–투명도 trade-off다: 이트리아가 높을수록 투명하나 약하다 (후방 고정성보철 (FPD) 용 3Y 실측 1133 MPa → 전방/모놀리식 심미용 5Y 562 MPa, UHTZ는 5Y와 비슷).
 
 78. **Crown preparation: target total occlusal convergence ~10–20° (clinical preps run higher), and it is resistance form — not retention alone — that governs fracture resistance.** 🟠 → [[crown-preparation-geometry-convergence-resistance-retention]]
    — 한글: 크라운 프렙: 전체교합수렴각 (Total Occlusal Convergence, TOC) 목표는 ~10–20° (임상 프렙은 더 크다), 그리고 파절저항을 지배하는 것은 유지 단독이 아니라 저항형 (resistance form) 이다.
