@@ -32,7 +32,7 @@ In vitro study on fresh low-density bovine ribs comparing three osteotomy system
 
 Nothing reached significance: no differences between cervical/body/apical regions, none between systems on microarchitecture, and none on insertion torque (SIN 35 ± 21.5, VERSAH 43.2 ± 27.1, MAXIMUS 59.6 ± 28.5 N·cm) — though the means ordered MAXIMUS > VERSAH > SIN, a ~70% spread.
 
-The authors read this as densification hitting a "threshold of utility" in extremely porous bone; but with n=5–8/group and SDs of 21–28 N·cm swamping a 24.6 N·cm mean gap, the study is very likely underpowered — a failure to detect a difference, not evidence that none exists.
+The authors read this as densification hitting a "threshold of utility" in extremely porous bone; but with n=5–8/group and SDs of 21–28 N·cm swamping a 24.6 N·cm [calc] mean gap, the study is very likely underpowered — a failure to detect a difference, not evidence that none exists.
 
 ## 세줄요약
 
@@ -40,7 +40,7 @@ The authors read this as densification hitting a "threshold of utility" in extre
 
 유의차 전무: 경부/체부/근단부 간 차이 없음, 시스템 간 미세구조 차이 없음, 식립 토크도 차이 없음 (SIN 35 ± 21.5, VERSAH 43.2 ± 27.1, MAXIMUS 59.6 ± 28.5 N·cm) — 다만 평균은 MAXIMUS > VERSAH > SIN 순, 최저–최고 약 70% 차이.
 
-저자는 극도로 다공성인 골에서 골밀도화가 "유용성의 한계점 (threshold of utility)"에 도달했다고 해석하나, 군당 n=5–8에 표준편차 21–28 N·cm가 평균 격차 24.6 N·cm를 덮는다 — **검정력 부족**이 유력하다. "차이를 못 찾았다"이지 "차이가 없다"가 아니다.
+저자는 극도로 다공성인 골에서 골밀도화가 "유용성의 한계점 (threshold of utility)"에 도달했다고 해석하나, 군당 n=5–8에 표준편차 21–28 N·cm가 평균 격차 24.6 N·cm [계산]를 덮는다 — **검정력 부족**이 유력하다. "차이를 못 찾았다"이지 "차이가 없다"가 아니다.
 
 ## Summary
 
@@ -94,7 +94,7 @@ The abstract states, twice, that there were "no statistically significant differ
 
 ### ⚠️ Underpowered — "no difference found" ≠ "no difference exists"
 
-n=5 (micro-CT) / n=8 (torque) per group, SDs of 21.5–28.5 N·cm, no a priori power calculation. The SIN→MAXIMUS gap of 24.6 N·cm — ~70% relative, and spanning the 30 N·cm immediate-loading threshold — still fails to separate, which is the signature of insufficient n rather than of an absent effect. For contrast, [[implants/osseodensification/de-lima-2026-osseodensification-vs-conventional-drilling-exvivo]] used a **paired** design (all three techniques per bone block), n=16, power 0.80, and did separate its groups in the same substrate class. The unpaired design here also folds between-rib density variation into the group SDs, inflating exactly the denominator that had to be beaten.
+n=5 (micro-CT) / n=8 (torque) per group, SDs of 21.5–28.5 N·cm, no a priori power calculation. The SIN→MAXIMUS gap of 24.6 N·cm [calc] — ~70% relative, and spanning the 30 N·cm immediate-loading threshold — still fails to separate, which is the signature of insufficient n rather than of an absent effect. For contrast, [[implants/osseodensification/de-lima-2026-osseodensification-vs-conventional-drilling-exvivo]] used a **paired** design (all three techniques per bone block), n=16, power 0.80, and did separate its groups in the same substrate class. The unpaired design here also folds between-rib density variation into the group SDs, inflating exactly the denominator that had to be beaten.
 
 ## Limitations
 
