@@ -44,7 +44,7 @@ text_filename: munoz-2025-1mm-3mm-abutments-7year-rct.txt
 
 ## 2. Key Contributions
 
-1. **Longest RCT on abutment height**: Provides 7-year longitudinal data on 1mm vs 3mm abutments — the longest follow-up RCT to date on this topic.
+1. **Long-term RCT on abutment height**: Provides 7-year longitudinal data on 1mm vs 3mm abutments.
 2. **Confirms short-term advantage of tall abutments extends to 7 years**: Statistically significant MBL difference (p<0.001) from surgery to year 7, though inter-group differences narrow after year 1.
 3. **Peri-implantitis trend**: 3-mm group had 3.2% peri-implantitis vs 18.2% in 1-mm group — a clinically meaningful 5.7× difference, but underpowered (p=0.158) due to dropout.
 4. **Keratinized mucosa as independent protective factor**: Both groups showed ~1 mm less KM in mucositis cases vs healthy implants (p=0.043–0.010).
