@@ -12,7 +12,7 @@ text_filename: ceinos-2026-light-curing-units-restorative-dentistry.txt
 ---
 
 ## Why Ingested
-First comprehensive SANRA-compliant narrative review (2026) to address LCU performance, selection criteria, and emerging optical functions as a unified clinical framework — fills a gap alongside existing RCT/in-vitro literature on individual parameters. Provides authoritative guidance on why manufacturer-reported irradiance is insufficient and how polywave 3rd-generation LED LCUs should be selected.
+SANRA-compliant narrative review (2026) to address LCU performance, selection criteria, and emerging optical functions as a unified clinical framework — fills a gap alongside existing RCT/in-vitro literature on individual parameters. Provides authoritative guidance on why manufacturer-reported irradiance is insufficient and how polywave 3rd-generation LED LCUs should be selected.
 → [[resin/lehmann-2026-distance-exposure-mode-degree-conversion-rbc]]
 
 ## Three-line Summary
