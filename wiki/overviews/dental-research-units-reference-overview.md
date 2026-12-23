@@ -95,7 +95,7 @@ Mnemonic: Ncm is the "turning" force, N is the "pushing" force.
 
 ## 3. Material strength — megapascal (MPa) and gigapascal (GPa)
 
-- **MPa = N/mm²** — pressure/strength. Read it as "how many Newtons per square millimeter." Flexural strength: zirconia ~1000–1200 MPa vs lithium disilicate ~400 MPa ([[ban-2023-dental-zirconia-types-development-review]], [[cesar-2024-dental-zirconia-15years-material-processing]]). Adhesive Bond strength: typically 20–40 MPa ([[magne-2005-ids-improves-bond-strength-indirect]]).
+- **MPa = N/mm²** — pressure/strength. Read it as "how many Newtons per square millimeter." Flexural strength: zirconia ~1000–1200 MPa vs lithium disilicate ~400 MPa ([[cesar-2024-dental-zirconia-15years-material-processing]]). Adhesive Bond strength: typically 20–40 MPa ([[magne-2005-ids-improves-bond-strength-indirect]]).
 - **GPa = MPa × 1000** — reserved for Elastic modulus (stiffness): dentin ~18 GPa, titanium ~110 GPa. A high strength (MPa) with low modulus (GPa) behaves very differently from the reverse.
 
 ## 4. Radiation dose — sievert (Sv) family and gray (Gy)
@@ -141,7 +141,7 @@ Clinical takeaway: when a unit appears in a paper, let it trigger the reflex *"w
 - [[implant-bite-force-stability-short-implant-mbl-overview]] — MBL (mm) and bite force (N)
 - [[dental-imaging-radiation-dose-optimization-overview]] — effective dose (µSv/mSv) optimization
 - [[dental-imaging-effective-dose-background-equivalent-overview]] — dose expressed as background-equivalent
-- [[ban-2023-dental-zirconia-types-development-review]] — flexural strength / modulus (MPa/GPa)
+- [[ban-2023-dental-zirconia-types-development-review]] — UHTZ strength compared with 5Y and lithium disilicate
 - [[cesar-2024-dental-zirconia-15years-material-processing]] — zirconia strength context
 - [[magne-2005-ids-improves-bond-strength-indirect]] — adhesive bond strength (MPa)
 - [[hasegawa-2020-meso-micro-nano-rough-titanium-surface]] — surface roughness (µm/Ra)
