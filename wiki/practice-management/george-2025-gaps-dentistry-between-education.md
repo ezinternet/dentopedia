@@ -40,7 +40,7 @@ The authors position this as the first clear description of the theory–practic
 
 ## Key Contributions
 
-- First qualitative characterization of the theory–practice gap in undergraduate dentistry, from graduates' own accounts.
+- Qualitative characterization of the theory–practice gap in undergraduate dentistry, from graduates' own accounts.
 - A domain-structured gap map (knowledge / skills / practice) plus an education-gaps vs practice-gaps vs recommendations checklist (Table 2).
 - Explicit linkage of educational gaps to **patient safety**, elevating a pedagogical issue to a safety issue.
 - Cross-national benchmark figures showing under-preparedness is global, not India-specific (85–93% want established practice/mentorship in Australia; 40% unprepared in Saudi Arabia; 65% low confidence in India).
