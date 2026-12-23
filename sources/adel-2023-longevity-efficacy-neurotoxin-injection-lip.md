@@ -34,7 +34,7 @@ No serious complications; the combined approach is proposed as longer-lasting th
 - Study design: Experimental single-arm (case series) with structured pre-/post-intervention measurement
 
 ## 2. Key Contributions
-- First study combining IncoBotulinumTox A (Xeomin) pre-surgery + lip repositioning surgery + repeated BTX-A at 2/4/8 months
+- Combines IncoBotulinumTox A (Xeomin) pre-surgery + lip repositioning surgery + repeated BTX-A at 2/4/8 months
 - Dose individualized to gingival display (1 U per mm at Yonsei point)
 - Maintains zero gingival display through 8 months; minimal relapse (0.78 mm) at 12 months
 - Hypothesis: BTX-A muscle relaxation stabilizes the surgical site, allowing fibrous tissue maturation in the newly reduced vestibular depth
