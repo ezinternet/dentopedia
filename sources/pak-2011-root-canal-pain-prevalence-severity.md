@@ -33,7 +33,7 @@ J Endod 2011;37:429-438. MEDLINE, Embase, Cochrane, PsycINFO 검색, 5,517편 �
 - 통증 강도(0-100점): 54 → 24 → 5
 - L'Abbé plot으로 RCT 처치 효과 시각화
 - 보조마취(supplemental injection) 필요율 60(±24)%
-- 근관치료 자체가 통증을 유의하게 감소시킴을 체계적으로 검증한 최초 SR+MA
+- 근관치료 자체가 통증을 유의하게 감소시킴을 체계적으로 검증한 SR+MA
 
 ## 3. Methodology
 체계적 DB 검색 + 제목/초록/전문 스크리닝 + 질 평가. L'Abbé plot으로 처치 전후 유병률·강도 비교. 술전·술중·술후 3시점 데이터 분리 분석.
