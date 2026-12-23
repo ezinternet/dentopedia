@@ -23,7 +23,7 @@ text_filename: tank-2024-interocclusal-registration-materials-vertical-accuracy-
 
 Clinical cross-sectional study (n=30 dentate subjects, 20–45 y) comparing four interocclusal registration materials — alu wax, hard wax, polyvinylsiloxane (PVS, Jetbite), and bis-acrylic resin (Luxabite) — for vertical accuracy in recording centric relation (CR), against a direct-closure maximum intercuspation (MIP) baseline, on a Hanau Wide Vue articulator with Lucia jig stabilization.
 
-On the recovered left-side data (Table 1), mean vertical readings were MIP 48.05±9.01, ALU 54.28±8.98, HARD 58.48±9.42, JET 50.24±8.95, LUX 50.11±8.94 (unit not stated in text, presumed mm); computed discrepancy from MIP was largest for hard wax (+10.43) and alu wax (+6.23), smallest for Jetbite (+2.19) and Luxabite (+2.06), all left-side intergroup differences p<0.05. Right-side numeric data were not recoverable from the extracted full text — only the qualitative statement survives (lowest MIP, highest hard wax).
+On the recovered left-side data (Table 1), mean vertical readings were MIP 48.05±9.01, ALU 54.28±8.98, HARD 58.48±9.42, JET 50.24±8.95, LUX 50.11±8.94 (unit not stated in text, presumed mm); computed discrepancy from MIP was largest for hard wax (+10.43 [calc]) and alu wax (+6.23), smallest for Jetbite (+2.19) and Luxabite (+2.06), of the pairwise comparisons with MIP only alu wax was significant. Right-side numeric data were not recoverable from the extracted full text — only the qualitative statement survives (lowest MIP, highest hard wax).
 
 Waxes distorted the vertical relationship most; PVS and bis-acrylic resin distorted least — the paper's framing is that closure onto any record material and its subsequent removal (bite release) inherently introduces vertical error, not just that materials differ in quality.
 
@@ -31,7 +31,7 @@ Waxes distorted the vertical relationship most; PVS and bis-acrylic resin distor
 
 임상 횡단연구(치열이 있는 20–45세 성인 30명) — alu wax, hard wax, 폴리비닐실록산(Polyvinylsiloxane, PVS, Jetbite), bis-acrylic 레진(Luxabite) 4종의 교합채득재를 중심위(Centric Relation, CR) 채득 수직 정확도 기준으로 비교. 기준은 재료 없이 직접 폐구한 최대교두감합위(Maximum Intercuspation, MIP), Hanau Wide Vue 교합기·Lucia jig 사용.
 
-복구된 왼쪽 데이터(Table 1)에서 평균값은 MIP 48.05±9.01, ALU 54.28±8.98, HARD 58.48±9.42, JET 50.24±8.95, LUX 50.11±8.94(단위 본문 미기재, 추정 mm); MIP 대비 산출 편차는 hard wax(+10.43)·alu wax(+6.23)에서 가장 크고 Jetbite(+2.19)·Luxabite(+2.06)에서 가장 작았다(왼쪽 군간 비교 모두 p<0.05). 오른쪽 수치표는 PMC 전문 추출에서 유실되어 복구 불가 — "MIP 최저, hard wax 최고"라는 정성적 서술만 남는다.
+복구된 왼쪽 데이터(Table 1)에서 평균값은 MIP 48.05±9.01, ALU 54.28±8.98, HARD 58.48±9.42, JET 50.24±8.95, LUX 50.11±8.94(단위 본문 미기재, 추정 mm); MIP 대비 산출 편차는 hard wax(+10.43 [계산])·alu wax(+6.23)에서 가장 크고 Jetbite(+2.19)·Luxabite(+2.06)에서 가장 작았다(MIP와 쌍별로 유의차를 보인 것은 alu wax뿐). 오른쪽 수치표는 PMC 전문 추출에서 유실되어 복구 불가 — "MIP 최저, hard wax 최고"라는 정성적 서술만 남는다.
 
 왁스류가 수직 방향 왜곡이 가장 컸고 PVS·bis-acrylic 레진이 가장 작았다 — 논문의 논지는 재료 자체의 우열뿐 아니라 채득재 위에서 폐구했다가 다시 제거(bite release)하는 행위 자체가 본질적으로 수직 오차를 만든다는 것.
 
@@ -73,7 +73,7 @@ Waxes distorted the vertical relationship most; PVS and bis-acrylic resin distor
 |---|---|---|---|
 | MIP (direct closure, no material) | 48.05 | 9.01 | — (baseline) |
 | ALU wax | 54.28 | 8.98 | +6.23 |
-| HARD wax | 58.48 | 9.42 | +10.43 |
+| HARD wax | 58.48 | 9.42 | +10.43 [calc] |
 | JET (Jetbite, PVS) | 50.24 | 8.95 | +2.19 |
 | LUX (Luxabite, bis-acrylic) | 50.11 | 8.94 | +2.06 |
 
