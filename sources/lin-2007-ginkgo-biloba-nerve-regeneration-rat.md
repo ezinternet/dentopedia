@@ -20,7 +20,7 @@ Rat sciatic nerve transection-and-repair model (n=120 Sprague-Dawley rats, 4 gro
 
 EGb significantly improved sensory regeneration distance, SFI, motor nerve conduction velocity, CMAP, axon regeneration index, and muscle mass vs saline; all parameters except SFI were best in the high-dose (200 mg/kg/d) group.
 
-EGb promotes peripheral nerve regeneration in a dose-dependent manner, supporting its potential as an adjunct in IAN injury management, though translation from rat sciatic to human IAN requires further clinical study.
+EGb promotes peripheral nerve regeneration in rats, best at the high dose; use in human IAN injury is our extrapolation, not tested here.
 
 ## 세줄요약
 
@@ -28,7 +28,7 @@ EGb promotes peripheral nerve regeneration in a dose-dependent manner, supportin
 
 EGb군은 대조군 대비 감각 재생 거리, SFI, 운동신경전도속도, CMAP, 축삭 재생 지수, 근육량 모두 유의하게 우수; SFI를 제외한 모든 지표에서 고용량(200 mg/kg/d)이 가장 우수.
 
-EGb는 말초신경 재생을 용량 의존적으로 촉진하며, IAN 감각이상 보조요법으로의 임상 적용 가능성을 뒷받침하나 쥐→인체 외삽에는 추가 임상 연구 필요.
+EGb는 말초신경 재생을 촉진했고 고용량에서 가장 좋았으나, IAN 감각이상에 대한 적용은 위키의 외삽이며 검증된 바 없음.
 
 ## 1. Document Information
 
@@ -41,7 +41,7 @@ EGb는 말초신경 재생을 용량 의존적으로 촉진하며, IAN 감각이
 ## 2. Key Contributions
 
 - First systematic dose-response characterization of EGb on peripheral nerve regeneration using a controlled 4-group rat sciatic nerve transection model
-- Demonstrated that EGb's neuroregenerative effect is dose-dependent across the tested range (50–200 mg/kg/d)
+- Demonstrated that EGb's neuroregenerative effect was greatest at the high dose (200 mg/kg/d) of the three doses tested
 - Multi-parameter functional, electrophysiological, and histological outcome assessment provides a comprehensive efficacy profile
 
 ## 3. Methodology and Architecture
@@ -72,8 +72,8 @@ EGb는 말초신경 재생을 용량 의존적으로 촉진하며, IAN 감각이
 | Axon regeneration index | Lowest | ↑ | ↑↑ | ↑↑↑ |
 | Muscle mass | Lowest | ↑ | ↑↑ | ↑↑↑ |
 
-- SFI was the only parameter that did NOT show a statistically significant dose-response gradient (all EGb doses improved SFI over saline, but 50 ≈ 100 ≈ 200)
-- All other parameters: dose-response relationship confirmed (200 > 100 > 50 > saline)
+- SFI was the only parameter that did NOT show a statistically significant dose-response gradient (EGb improved SFI over saline)
+- All other parameters: high dose better than moderate and low doses; the abstract reports no 100-vs-50 difference
 
 **Mechanism (proposed)**: EGb's flavonoids and terpene lactones act via:
 - Neuroprotection (anti-apoptotic, anti-oxidant)
