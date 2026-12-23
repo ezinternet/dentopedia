@@ -36,10 +36,10 @@ This canine study from Yonsei University (Jung group) investigated whether early
 
 ## Key Contributions
 
-- First direct preclinical comparison of 2-month vs 4-month re-entry timing after simultaneous GBR using histomorphometric and 3D micro-CT endpoints (including volumetric mucosal assessment).
+- Preclinical comparison of 2-month vs 4-month re-entry timing after simultaneous GBR using histomorphometric and 3D micro-CT endpoints (including volumetric mucosal assessment).
 - Confirms that re-entry surgery after complete membrane resorption (~2 months for EDC-crosslinked collagen) does not impair the regenerative compartment or osseointegration — the bone healing process continues undisturbed beneath the implant shoulder.
 - Documents a qualitative soft-tissue advantage of early re-entry: denser, more mature, and more complex collagen fiber architecture in the lamina propria of the early group vs a looser fibrous arrangement in the late group.
-- One late-group implant failed (fibrin incarceration), suggesting that longer submerged healing is not inherently safer and may carry its own failure risk.
+- One late-group implant failed (fibrin incarceration); one event does not show that later re-entry is riskier.
 - Supports the biological rationale that the critical GBR protective window is the first ~6 weeks while the membrane is functional, not the entire 4-month healing period traditionally observed.
 
 ## Methodology
