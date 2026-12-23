@@ -49,7 +49,7 @@ Clinically: do not promise patients that aligners "protect the gums" as an inher
 
 ## Key Contributions
 
-- First CA-vs-FA oral-hygiene/periodontal SR to apply a **dual RoB 2 + GRADE** appraisal.
+- CA-vs-FA oral-hygiene/periodontal SR applying a **dual RoB 2 + GRADE** appraisal.
 - Converts the narrative "CA is gentler on the gums" claim into formal certainty grades (very-low / low).
 - Reframes the periodontal edge as **compliance-dependent**, not intrinsic to the appliance.
 
