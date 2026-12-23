@@ -12,7 +12,7 @@ text_filename: park-2025-comparison-of-interference-from-eccentric.txt
 
 ## Why Ingested
 
-동적 하악운동 추적 (Dynamic Jaw Motion Tracking, DJMT) 방법으로 제작된 지르코니아 크라운이 기존 방법 대비 편심위 교합 간섭 조정량을 유의하게 감소시킨다는 임상 RCT 근거를 제공한다. IOS와 CAD/CAM 디지털 워크플로우에서 하악운동 기록이 보철 적합도에 미치는 임상적 가치를 정량화한 최초 수준의 임상 연구다.
+동적 하악운동 추적 (Dynamic Jaw Motion Tracking, DJMT) 방법으로 제작된 지르코니아 크라운이 기존 방법 대비 편심위 교합 간섭 조정량을 유의하게 감소시킨다는 임상 RCT 근거를 제공한다. IOS와 CAD/CAM 디지털 워크플로우에서 하악운동 기록이 보철 적합도에 미치는 임상적 가치를 정량화한 임상 연구다.
 
 → [[digital-workflow/park-2025-comparison-of-interference-from-eccentric]]
 
@@ -36,7 +36,7 @@ Dynamic jaw motion tracking (DJMT) integrated into CAD software significantly re
 
 ## Key Contributions
 
-1. First quantitative clinical study comparing DJMT-designed vs conventional single-crown restorations using RMS 3D inspection analysis.
+1. Quantitative clinical comparison of DJMT-designed vs conventional single-crown restorations using RMS 3D inspection analysis.
 2. Demonstrates statistically significant reduction in eccentric interference adjustment: 67.5 µm vs 91.8 µm (26.5% reduction, P = .028).
 3. No significant difference between anterior and posterior crown adjustment amounts (P = .450), suggesting DJMT is effective across locations.
 4. Double-blind design with blind-coded crowns eliminates clinician bias in adjustment decisions.
