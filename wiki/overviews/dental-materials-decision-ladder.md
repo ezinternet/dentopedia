@@ -25,7 +25,7 @@ relations:
 > - 5년 부분안정화 지르코니아(5Y-PSZ)도 MDP 화학결합 유지 — cubic phase가 접착 약점이 아님(Comba 2021). "산 부식으로 표면 활성화"는 오판.
 > - 축 2 — CAD/CAM 전부도재 단관은 PFM과 생존율 대등, 심미 합병증은 OR 16.88로 우위(Aswal 2023, 13편 1,598 수복물). 장경간 FPD는 지르코니아 우위.
 > - **[2026-12-16 갱신] 다수 유닛 FPD 재료 순위 (Romandini 2026 SR+MA, 5년 생존 2,132개)**: 베니어 지르코니아 92.9% · 도재금속 91.3% · 모놀리식 지르코니아 87.9% · 리튬 디실리케이트 (Lithium Disilicate, LDS) 82.5% — **LDS만 도재금속보다 유의하게 낮음**, LDS 프레임 파절 5년 >10%; 모놀리식 지르코니아는 칩핑 최소. 재료 무관 5년 무합병증률 71.0% → 다수 유닛 FPD는 LDS 금지, 지르코니아(베니어 또는 모놀리식) 또는 도재금속.
-> - 두께 임계값: 두께 < 1mm가 파절 주원인(Ali 2023) → 최소 occlusal 1.5mm 확보. "지르코니아는 강해서 두께 무관"은 오판.
+> - 두께: 재료별 제조사 권장 최소 두께 확보(공통 임계값을 입증한 보유 논문 없음). "지르코니아는 강해서 두께 무관"은 오판.
 > - 대합치 법랑질 마모: 잘 폴리싱된 지르코니아 < 글레이즈 처리 < 장석질 도재(역설). 교합 조정 후에는 반드시 재폴리싱(글레이즈 재도포보다 우선).
 > - 축 3 — 아말감 vs 복합레진 후방부: 근거가 엇갈리며 아말감 우월은 확정되지 않음. SR+MA는 통계적 차이 없음(RR 0.96, Al-Sulimman 2025), big data는 오히려 레진 실패가 적음(11.87% vs 17.38%, Tobias 2024; 비무작위). 한국 환경(수은 규제·심미)에서는 복합레진이 1차.
 > - 술자 기술·격리·접착 충실도가 재료 차이보다 결과에 더 큼 — "복합레진은 어려우니 아말감"은 오판.
@@ -114,7 +114,7 @@ Clinical bottom line: operator skill, isolation, and adhesive protocol fidelity 
 | [[dental-materials/zirconia/aswal-2023-cadcam-zirconia-lithium-disilicate-crowns-sr-ma]] | sr+ma (13편 1,598) | 심미합병증 OR 16.88 — CAD/CAM > PFM. 생존율 대등 |
 | [[dental-materials/ceramic/almashaan-2023-lithium-disilicate-survival-sr]] | sr | LDS 단관 PFM 대등. 장경간 FPD는 LDS 한계 |
 | [[dental-materials/ceramic/saravi-2021-cadcam-all-ceramic-fdp-clinical-sr-ma]] | sr+ma | 지르코니아 FPD 프레임 파절 드묾. 베니어 칩핑 주 합병증 |
-| [[dental-materials/ali-2023-cadcam-restoration-failure-reasons-sr-ma]] | sr+ma | CAD/CAM 실패 — 파절 55%, 탈락 20%. 두께 < 1mm 시 파절 위험↑ |
+| [[dental-materials/ali-2023-cadcam-restoration-failure-reasons-sr-ma]] | sr+ma | CAD/CAM 수복물 추정 생존율 5년 85.55–100%, 10년 71–100% (Lampl 2023, 초록) |
 | [[dental-materials/zirconia/lolos-2025-zirconia-restorations-5year-retrospective]] | retrospective (5y) | 지르코니아 단관·FPD 모두 5y 높은 생존. FPD 베니어 칩핑 빈도↑ |
 | [[dental-materials/ceramic/warreth-2020-all-ceramic-restorations-narrative-review]] | narrative-review | 세라믹 분류·적응증 정리 |
 | [[dental-materials/zirconia/ban-2023-dental-zirconia-types-development-review]] | narrative-review | UHTZ 제조기술·물성; 투명도·강도 trade-off (UHTZ는 5Y 수준 강도) |
@@ -124,9 +124,9 @@ Clinical bottom line: operator skill, isolation, and adhesive protocol fidelity 
 2. 구치부 단관 → monolithic 3Y-TZP (강도) 또는 monolithic 4Y-PSZ (균형).
 3. 후방부 short-span FPD (3 unit) → monolithic 3Y-TZP.
 4. 장경간 FPD (4 unit 이상) → monolithic 3Y-TZP 또는 ZrO₂ 코어 + 압축형 베니어. PFM 대안.
-5. 두께 1mm 미만 → 파절 위험 급증. 최소 1.5mm 확보 또는 LDS로 변경.
+5. 제조사 권장 최소 두께를 확보하지 못하면 재료 변경을 검토. [미검증 — 수치 기준은 제조사 지침]
 
-**오판 패턴**: "지르코니아는 강해서 두께 무관" — Ali 2023 SR+MA에서 두께 < 1mm가 파절 주 원인. [확인]
+**오판 패턴**: "지르코니아는 강해서 두께 무관" — 재료별 제조사 최소 두께 확인 필요.
 
 **보강 근거 — 대합치 법랑질 마모.** Monolithic 지르코니아 단관의 임상 trade-off 중 하나는 대합치 마모다. 핵심 결론은 일관된다 — **잘 폴리싱된 지르코니아가 글레이즈된 것보다 대합치 마모가 적고**, 장석질 도재보다도 유리하다([[dental-materials/zirconia/janyavula-2013-wear-polished-glazed-zirconia-enamel]], [[dental-materials/zirconia/lawson-2014-wear-enamel-zirconia-lithium-disilicate]], [[dental-materials/zirconia/park-2014-antagonist-wear-cad-cam-zirconia-enamel]], [[dental-materials/zirconia/stawarczyk-2013-two-body-wear-monolithic-veneered-zirconia]], [[dental-materials/zirconia/alfrisany-2019-occlusal-adjustments-zirconia-enamel-wear]], [[dental-materials/zirconia/tachibana-2021-polishing-zirconia-antagonist-wear]], [[dental-materials/zirconia/miyazaki-2013-current-status-zirconia-restoration-review]]). 인레이/엔도크라운 형태에서도 같은 폴리싱-우선 원칙이 적용된다([[inlay/behera-2021-lithium-disilicate-vs-zirconia-inlays-1year]], [[inlay/bomicke-2025-3ytzp-inlay-enamel-wear-5year]], [[dental-materials/zirconia/badawy-2025-enamel-wear-zirconia-endocrowns-2year]]). 신소재로 3D 프린팅 하이브리드 + 플라즈마 본딩이 등장하고 있다([[dental-materials/el-shazly-2026-3d-printed-hybrid-plasma-bonding]]). → **임상 함의**: 교합 조정 후 반드시 재폴리싱(글레이즈 재도포보다 우선). [확인]
 
@@ -172,7 +172,7 @@ Clinical bottom line: operator skill, isolation, and adhesive protocol fidelity 
 ## Phase 2 확장 후보 (Stub)
 
 - [ ] `wiki/overviews/zirconia-types-clinical-selection.md` — 3Y vs 4Y vs 5Y vs UHTZ별 적응증 깊이 (Ban 2023 spine).
-- [ ] `wiki/overviews/cad-cam-thickness-failure-threshold.md` — 두께-파절 dose-response (Ali 2023 + Lolos 2025).
+- [ ] `wiki/overviews/cad-cam-thickness-failure-threshold.md` — 두께-파절 dose-response (근거 논문 확보 필요).
 - [ ] `wiki/overviews/resin-bonding-protocols.md` — IDS·etch-and-rinse·universal adhesive 비교 (wiki/resin-bonding 합성).
 - [ ] `wiki/overviews/amalgam-policy-transition.md` — 한국 미나마타 협약·아말감 단계적 폐지 정책 + 임상 대안.
 - [ ] in vitro SBS·µSBS 정량 데이터 lookup 테이블 — 모든 brand의 spec 비교.
