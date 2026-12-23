@@ -46,8 +46,8 @@ SR+MA (62편, 22,460개 상악동): CBCT/CT 기반 상악동 격벽 (Sinus Septa
 
 ## 2. Key Contributions
 
-- Establishes **pooled sinus septa prevalence** (33.2% per sinus; 41.0% per patient) from the largest sample assembled to that date (62 studies, 22,460 sinuses).
-- Provides clinically actionable anatomy data: septa most often in the **mid-sinus** region and with **transverse orientation** (86%) — the orientation that bisects the lateral window and forces a two-window approach.
+- Establishes **pooled sinus septa prevalence** (33.2% per sinus; 41.0% per patient) from 62 studies (22,460 sinuses).
+- Provides clinically actionable anatomy data: septa most often in the **mid-sinus** region and with **transverse orientation** (86%) — the orientation most likely to interfere with a lateral window.
 - Tests **sex difference** (OR 0.785; 95% CI 0.59–1.05; P = 0.098) — no statistically significant sex effect on septa presence.
 - Quantifies substantial **heterogeneity** (I² ≈ 96–98%) and explores sources via meta-regression.
 - Supersedes the earlier smaller SR+MA by Pommer et al. 2012 (J Clin Periodontol 39:769) in sample size; provides the benchmark against which single-population CBCT studies are calibrated.
@@ -86,7 +86,7 @@ SR+MA (62편, 22,460개 상악동): CBCT/CT 기반 상악동 격벽 (Sinus Septa
 - **Total literature reviewed:** 62 studies, 13,701 patients, 22,460 sinuses.
 
 ### Transverse orientation importance
-Transversely-oriented septa bisect the intended lateral window, requiring either (a) a modified two-window technique or (b) piezoelectric removal of the septum — both are associated with higher intraoperative complexity and (per Yang 2024) OR >4× for Schneiderian membrane perforation.
+Transversely-oriented septa can cross the intended lateral window; options described elsewhere (not tested in this paper) are (a) a modified two-window technique or (b) piezoelectric removal of the septum — both are associated with higher intraoperative complexity and (per Yang 2024) OR >4× for Schneiderian membrane perforation.
 
 ## 5. Limitations and Future Work
 
