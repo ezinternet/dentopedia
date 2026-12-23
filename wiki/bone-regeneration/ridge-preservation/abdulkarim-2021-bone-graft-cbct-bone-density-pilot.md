@@ -68,6 +68,6 @@ Retrospective review of implant surgical records + preoperative CBCT scans, 2017
 
 ## Related Papers
 
-- [[implants/raghavan-2025-bone-density-implant-dentistry-review]] — refines: Misch D1–D4 HU ranges are established for native bone; Abdulkarim 2021 adds the caveat that xenograft ARP sites do not follow these ranges clinically
+- [[implants/raghavan-2025-bone-density-implant-dentistry-review]] — refines: Raghavan describes Misch D1–D4 for native bone (without HU cut-offs); Abdulkarim 2021 adds the caveat that xenograft ARP sites do not follow native-bone classes clinically
 - [[bone-regeneration/ridge-preservation/hartmann-2026-bio-oss-collagen-ridge-preservation-cbct-cohort]] — reinforces: Hartmann 2026 reported 2/80 post-ARP sites failed for "low bone quality" without HU threshold — this paper explains why CBCT HU after Bio-Oss ARP is unreliable as a readiness gate
 - [[bone-regeneration/ridge-preservation/canullo-2021-arp-biomaterials-dimensional-nma]] — xenograft is the most effective and most commonly used ARP material; this result most directly affects those post-xenograft-ARP implant planning decisions
