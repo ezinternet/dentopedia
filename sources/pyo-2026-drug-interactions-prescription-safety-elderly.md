@@ -39,7 +39,7 @@ NSAIDs, antibiotics, and local anesthetic vasoconstrictors in the context of pol
 - Synthesizes Korean and international DDI epidemiology data into a single dentist-facing reference
 - Quantifies the dentist-recognition gap (42.7% mean correct classification of clinically important DDIs; 18.2% for warfarin–cimetidine)
 - Translates GFR/LFT-based dose-titration rules into a single dental prescribing table (Table 1)
-- Compares dental antibiotics by ADR rate (amoxicillin 21.5 vs. clindamycin 337.3 per million prescriptions — 15.7× higher)
+- Compares dental antibiotics by ADR rate (amoxicillin 21.5 vs. clindamycin 337.3 per million prescriptions — 15.7× [calc] higher)
 - Codifies epinephrine restriction in non-selective beta-blocker and TCA users (1:200,000, ≤2 cartridges, or substitute mepivacaine)
 
 ## 3. Methodology and Architecture
@@ -72,7 +72,7 @@ NSAIDs, antibiotics, and local anesthetic vasoconstrictors in the context of pol
 | Drug | ADR rate |
 |---|---|
 | Amoxicillin | 21.5 |
-| Clindamycin | 337.3 (15.7× higher; high *C. difficile* risk) |
+| Clindamycin | 337.3 (15.7× [calc] higher; high *C. difficile* risk) |
 | Metronidazole, erythromycin | CYP2C9/CYP3A4 inhibition → warfarin INR ↑ |
 
 ### Local anesthetic / vasoconstrictor cautions
