@@ -44,7 +44,7 @@ Abstract-only — full text not retrieved (PMC full-text body returned empty); t
 
 ## 2. Key Contributions
 
-- Summarizes a validated 4-criterion clinical decision tree for diagnosing somatosensory tinnitus (ST), reporting 82.2% diagnostic accuracy, 82.5% sensitivity, and 79% specificity.
+- Summarizes a proposed 4-criterion clinical decision tree for diagnosing somatosensory tinnitus (ST), reporting 82.2% diagnostic accuracy, 82.5% sensitivity, and 79% specificity.
 - Frames ST treatment around musculoskeletal physical therapy (counseling, exercises, manual techniques) directed at cervical spine dysfunction, temporomandibular disorders, or both.
 - Notes that other proposed techniques exist but require further investigation in larger RCTs.
 
