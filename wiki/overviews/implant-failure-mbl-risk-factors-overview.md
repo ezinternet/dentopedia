@@ -107,7 +107,7 @@ This is the mirror question to early implant failure ([[overviews/early-implant-
 |---|---|---|---|---|
 | [[implants/survival/giok-2026-factors-implant-failure-umbrella-review]] | Umbrella review | 25 MA / 35 associations | Only smoking "highly suggestive"; anodized surface concordant RCT+observational; 0/35 "convincing" | sr+ma |
 | [[implants/mbl/ting-2017-surgical-patient-factors-affecting-marginal]] | Umbrella (AMSTAR overview of SRs) | 41 SRs (116 screened) | Periodontitis, smoking, male sex ↑MBL; most surgical-technique variables NS; augmentation > shorter-implant for MBL | sr |
-| [[implants/survival/barboza-2026-bruxism-implant-failure-umbrella-review]] | Umbrella review | 8 SRs (5 with MA) | Bruxism → implant failure OR 4.68 (one MA); upgrades narrative claim to SR+MA tier | sr+ma |
+| [[implants/survival/barboza-2026-bruxism-implant-failure-umbrella-review]] | Umbrella review | 8 SRs (5 with MA) | Bruxism → implant failure OR 4.68 (one SR); upgrades narrative claim to SR+MA tier | sr+ma |
 | [[implants/mbl/malak-2024-implant-failure-marginal-bone-loss]] | Umbrella review + MA | 8 SR+MA/MA | Tilted vs axial: failure RR=1.02 (NS); MBL NS short-term, +0.08mm@3y, +0.18mm long-term (both P<.00001) | sr+ma |
 | [[implants/survival/pacheco-2025-dental-implant-survival-irradiated]] | Umbrella review | 11 SRs / 73,674 implants | Irradiated 81.52% vs non-irradiated 94.64% survival; maxilla/grafted worse; all 11 SRs AMSTAR2 critically low | sr+ma |
 | [[implants/dambrosio-2026-clinical-risk-medico-legal-implications]] | Umbrella review (narrative, no MA) | 11 SRs | ZI survival 90–100%; sinusitis 2.4–27.2% (ZAGA 3.7% vs OST 27.2%); medico-legal/informed-consent framework | sr |
