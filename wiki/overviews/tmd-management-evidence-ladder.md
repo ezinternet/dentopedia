@@ -74,7 +74,7 @@ TMD 36편(SR+MA·가이드라인 27 + 편측저작·과두·이명 5 + TMJ OA �
 7-1. **관절천자 단독의 *우월성*은 비교군 확장 시 입증 안 됨: 32 RCT(n=1247) SR+MA에서 통증(VAS) 차이 없음(MD −0.25, p=0.55), MMO/MIO는 비교군 우세 — 보조 옵션이지 결정적 치료 아님 (GRADE very low)** — Valenzuela-Fuenzalida 2026 SR+MA. [확인 — 단, 극단적 이질성]
 7-2. **부가 주입제는 별개로 근거 우위: i-PRF 병용은 통증 VAS −1.62·MMO +5.03mm 유의, TSA로 결정적·충분검정력 확인 (GRADE moderate)** — Bader Alzamanan 2026 SR+MA+TSA (9 RCT, n=320). [확인]
 7-3. **관절천자 메타분석 풀링 추정치 해석 주의: 기전이 다른 비교군을 I²=85–98% 이질성·mm척도 SMD·혼합진단으로 통합하면 임상적 해석 불가 — random-effects가 정당화 못 함** — Fuentes-Barría 2026 Letter. [방법론 caveat]
-8. **수면이갈이 — 스플린트·biofeedback 우위; 약물·BTX 보조** — Minakuchi 2022 SR. [확인]
+8. **수면이갈이 — biofeedback(근거 중등도)·일부 약물·BTX-A가 특정 지표 유의 감소; 스플린트는 감소 경향(근거 낮음)** — Minakuchi 2022 SR. [확인]
 9. **TMJ 골관절염 — CT gold standard; 보존 우선; 피질골 연속성(미란·낭종)이 편평화보다 진단적** — Song 2023, Kim 2023 (KDA). [확인]
 9-1. **TMJ OA(임상+방사선 이중확진) 아형에서 6개월 가정 물리치료(온열·마사지·스트레칭·관절가동·강화운동)만으로 통증·Helkimo 기능지수가 중증→경증으로 유의 개선(p=0.001), NSAID 사용 미미 — Cochrane이 근거불충분으로 배제했던 "TMJ OA + 운동치료" 공백을 메우는 전향적 데이터** — Macías-Hernández 2022 (JKAOMS, n=15명·26관절, 단일군 전후비교, 대조군 없음). [참고수준 — prospective, no control]
 10. **TMD 환자 모든 그룹에서 QoL 크게 저하; 근육형·관절통형이 디스크변위형보다 심각** — Pigozzi 2021 SR+MA (n=3,829). [확인]
@@ -182,7 +182,7 @@ TMD 36편(SR+MA·가이드라인 27 + 편측저작·과두·이명 5 + TMJ OA �
 
 | Spine paper | Evidence | Key finding |
 |---|---|---|
-| [[tmj/minakuchi-2022-sleep-bruxism-management-sr]] | sr | 스플린트·biofeedback 근거 우위; 약물·BTX 보조 |
+| [[tmj/minakuchi-2022-sleep-bruxism-management-sr]] | sr | biofeedback·일부 약물·BTX-A 특정 지표 감소; 스플린트는 감소 경향(근거 낮음) |
 | [[tmj/albadi-2026-sleep-disorders-tmj-pain-dysfunction]] | sr (7편, 2009–2024) | TMD 환자 ~90%가 수면의 질 저하 vs 비-TMD ~15%; 수면무호흡 증상이 OPPERA 코호트에서 TMD 위험 예측; 퇴행성 TMJ 변화가 스트레스·불량 수면과 연관; 이갈이-TMD 및 OSA-TMD 연관은 연구 간 불일치 — 수면장애는 TMD의 감춰진 유발·지속 인자 |
 
 **임상 ladder (이갈이)**:
