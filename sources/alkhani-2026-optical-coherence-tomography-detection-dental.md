@@ -45,7 +45,7 @@ Scoping review(PRISMA-ScR, 5개 DB + 회색문헌, in-vitro 연구 10편, 2008�
 
 ## 2. Key Contributions
 
-- First scoping review specifically synthesizing OCT's use for detecting dental cracks (including craze lines, fractured cusps, cracked tooth, split tooth) and vertical root fractures (VRF), across the full spectrum of crack severity per the AAE classification.
+- Scoping review synthesizing OCT's use for detecting dental cracks (including craze lines, fractured cusps, cracked tooth, split tooth) and vertical root fractures (VRF), across the full spectrum of crack severity per the AAE classification.
 - Consolidates diagnostic performance metrics (sensitivity/specificity) across heterogeneous OCT systems (TD-OCT, SD-OCT, SS-OCT) and study designs into a single comparative table.
 - Produces a structured technology comparison table (OCT vs. ultrasound vs. conventional radiographs vs. CBCT/micro-CT) mapping strengths, limitations, and current endodontic applications of each.
 - Identifies the specific engineering bottleneck (probe size requiring ISO 50–90 K-file canal preparation, near-infrared wavelength limiting penetration to 1–3 mm) blocking OCT's transition from bench to chairside for VRF diagnosis.
