@@ -151,7 +151,7 @@ Clinical takeaway: short-term symptom relief and sleep quality gains are real, b
 | Spine paper | Evidence | Key finding |
 |---|---|---|
 | [[botulinum-toxin/hira-2026-masseter-botulinum-bruxism-severity-pain-sleep]] | prospective (n=80, 6mo) | PSQI 10.0→2.8 (6mo, 지속); BDI 20.8→4.3 (1mo, 부분 회귀); 수면질>통증 지속성 |
-| [[botulinum-toxin/ergezen-2026-botulinum-toxin-sleep-quality-bruxism]] | prospective (n=40F, awake+sleep bruxism) | 양호수면(PSQI≤5) 17.5%→60% (p<0.001); 7개 PSQI 하위항목 모두 개선 |
+| [[botulinum-toxin/ergezen-2026-botulinum-toxin-sleep-quality-bruxism]] | prospective (n=40F, awake+sleep bruxism) | 양호수면(PSQI≤5) 17.5%→60% (p<0.001); PSQI 6개 항목 개선(약물 사용 항목은 초록에 없음) |
 | [[botulinum-toxin/ali-2021-botulinum-toxin-occlusal-splints-management]] | rct (3-arm, n=42) | (위) BTX·splint 모두 overdenture 환자 수면질 개선 |
 
 **임상 함의**: 교근 BoNT-A의 수면질 개선은 대조군 없는 전향적 관찰이어서 위약 효과를 배제 못함. 그러나 PSQI 개선이 통증보다 더 지속적이라는 패턴은 두 독립 연구에서 일관. 수면 브럭시즘 환자에서 BTX 처방 목표에 "수면질 개선"을 포함할 근거로 활용 가능. [한계: 대조군 없음, 소규모, 자가보고 PSQI]
