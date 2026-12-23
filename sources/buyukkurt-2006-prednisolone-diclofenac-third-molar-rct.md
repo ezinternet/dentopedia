@@ -14,19 +14,19 @@ source_collection: external
 
 ## Three-line Summary
 Three-arm RCT (n=45) from Turkey compared immediate postoperative IM injection of prednisolone 25 mg alone, prednisolone 25 mg combined with diclofenac, or saline control in patients undergoing lower third molar removal.
-The prednisolone+diclofenac combination was significantly superior to both prednisolone alone and control for pain at 6h, trismus at days 2 and 7, and swelling at day 7 (all p<0.05); prednisolone alone reduced swelling vs control at day 2 only.
-Results support combining a corticosteroid with an NSAID for comprehensive postoperative symptom control, though the small sample (n=45, 15 per group) and abstract-only access limit the study's generalizability.
+The prednisolone+diclofenac combination reduced pain at 6h versus control, and was superior to both prednisolone alone and control for trismus at days 2 and 7 and swelling at day 7 (all p<0.05); prednisolone alone reduced pain at 7h and swelling at day 2 vs control.
+Results support combining a corticosteroid with an NSAID for comprehensive postoperative symptom control, though the small sample (n=45, 3 groups) and abstract-only access limit the study's generalizability.
 
 ## 세줄요약
 줄1: 터키의 3군 무작위대조시험 (Randomized Controlled Trial, RCT) (n=45)에서 하악 사랑니 발치 직후 프레드니솔론 (Prednisolone) 25 mg 단독, 프레드니솔론+디클로페낙 (Diclofenac) 병용, 또는 식염수 대조군을 근육 내 주사로 비교했다.
-줄2: 프레드니솔론+디클로페낙 병용군이 6시간 통증·2·7일 개구제한 (Trismus)·7일 부종 (Swelling) 모두에서 단독군 및 대조군 대비 유의하게 우월했으며(p<0.05), 프레드니솔론 단독군은 2일 부종만 대조군 대비 유의했다.
-줄3: 코르티코스테로이드 (Corticosteroid)와 비스테로이드성 소염진통제 (Nonsteroidal Anti-inflammatory Drug, NSAID) 병용이 술후 종합 관리에 유리하나, 군당 15명의 소규모 표본과 초록만 접근 가능한 점이 일반화 한계다.
+줄2: 프레드니솔론+디클로페낙 병용군은 6시간 통증이 대조군보다, 2·7일 개구제한 (Trismus)과 7일 부종 (Swelling)이 단독군·대조군보다 유의하게 적었고(p<0.05), 단독군은 7시간 통증과 2일 부종이 대조군보다 적었다.
+줄3: 코르티코스테로이드 (Corticosteroid)와 비스테로이드성 소염진통제 (Nonsteroidal Anti-inflammatory Drug, NSAID) 병용이 술후 종합 관리에 유리하나, 45명(3군)의 소규모 표본과 초록만 접근 가능한 점이 일반화 한계다.
 
 ## One-line Summary
 RCT (n=45, 3 groups) found prednisolone 25 mg IM alone reduced swelling vs control at day 2, but the prednisolone+diclofenac IM combination showed superior pain suppression at 6h, trismus reduction at days 2 and 7, and swelling reduction at day 7.
 
 ## 한줄요약
-3군 RCT (n=45)에서 프레드니솔론(Prednisolone) 25 mg 근주 단독은 2일 부종을 감소시켰으나, 프레드니솔론+디클로페낙(Diclofenac) 병용군이 통증(6시간), 개구제한(2·7일), 부종(7일) 모두에서 단독군 및 대조군보다 우월했다.
+3군 RCT (n=45)에서 프레드니솔론(Prednisolone) 25 mg 근주 단독은 2일 부종을 감소시켰으나, 프레드니솔론+디클로페낙(Diclofenac) 병용군은 6시간 통증이 대조군보다, 개구제한(2·7일)과 부종(7일)이 단독군·대조군보다 적었다.
 
 ## 1. Document Information
 - Journal: Journal of Oral and Maxillofacial Surgery, 2006 Dec;64(12):1761-1766
@@ -63,7 +63,7 @@ RCT (n=45, 3 groups) found prednisolone 25 mg IM alone reduced swelling vs contr
 - No adverse effects reported
 
 ## 5. Limitations and Future Work
-- Small n=45 (15 per group) — underpowered for subgroup analysis
+- Small n=45 (3 groups) — underpowered for subgroup analysis
 - Abstract-only access — blinding details, exact diclofenac dose, and randomization process unclear
 - Single timepoint pain VAS (hours 6 and 7) — limited temporal coverage
 - Post-operative administration only — no preemptive dosing comparison
