@@ -24,7 +24,7 @@ SR+MA (16 RCTs/CCTs, n=446) with two PICOS questions targeting soft-tissue thick
 
 CTG yielded +0.64 mm STT over no graft (p=0.01) and +0.51 mm over substitutes (p<0.001), with better Pink Esthetic Scores (+1.02, p=0.01) and less recession (+0.50 mm, p=0.014); no significant MBL difference; CTG required ~1.68 more analgesic tablets (p<0.001).
 
-Substitute gains diminish relative to CTG at ≥1 year, supporting CTG as the gold standard for peri-implant tissue thickening when esthetic longevity is the priority.
+Substitute gains diminish relative to CTG at ≥1 year, supporting CTG for peri-implant tissue thickening when esthetic longevity is the priority.
 
 ## 세줄요약
 
@@ -32,7 +32,7 @@ Substitute gains diminish relative to CTG at ≥1 year, supporting CTG as the go
 
 CTG는 무처치 대비 STT +0.64 mm(p=0.01), 대체재 대비 +0.51 mm(p<0.001), 핑크 심미 점수 +1.02(p=0.01), 퇴축 감소 +0.50 mm; MBL 차이 없음; 진통제 소비 ~1.68정 더 많음(p<0.001).
 
-대체재의 STT 이득은 ≥1년 시점에서 CTG 대비 감소 — 심미 지속성이 중요할 때 CTG가 금본위 술식임을 지지.
+대체재의 STT 이득은 ≥1년 시점에서 CTG 대비 감소 — 심미 지속성이 중요할 때 CTG 선택을 지지.
 
 ## Summary
 
@@ -47,9 +47,9 @@ Long-term follow-up (≥1 year) showed a larger STT advantage for CTG over subst
 
 ## Key Contributions
 
-1. First SR+MA to isolate **STT gain** (not KM width) as the primary outcome — fills a gap in the evidence hierarchy for tissue-thickening decisions.
+1. SR+MA isolating **STT gain** (not KM width) as the primary outcome — fills a gap in the evidence hierarchy for tissue-thickening decisions.
 2. Quantifies CTG advantage over substitutes with 95% prediction intervals: +0.51 mm WMD (PI [−0.09; 1.12]) — wide PI signals individual study variability despite the significant pooled effect.
-3. Confirms esthetic (PES) and soft-tissue margin stability benefits of CTG over substitutes, establishing CTG as the gold standard for STT augmentation.
+3. Confirms esthetic (PES) and soft-tissue margin stability benefits of CTG over substitutes.
 4. Long-term analysis demonstrates that substitute STT gains diminish relative to CTG at ≥1 year — important for treatment planning when donor-site morbidity is a concern.
 5. No MBL benefit identified for CTG over either no graft or substitutes — STT augmentation does not independently protect marginal bone.
 
