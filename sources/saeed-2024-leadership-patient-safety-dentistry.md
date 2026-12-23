@@ -20,7 +20,7 @@ Cross-sectional study at Riphah Dental Hospital, Islamabad (n=104 dentists, resp
 
 Overall leadership (Total Leadership Score) was moderately correlated with Total Patient Safety Score (r=0.455, p<0.001); inspirational communication (r=0.504) and supportive leadership (r=0.373) drove most of the association; vision dimension had no significant correlation with safety.
 
-High positive responses in teamwork (82.91%), organizational learning (78.41%), patient care tracking (77.05%); lowest in work pressure and pace (32%) and personal recognition (57.14%); staff felt errors were held against them (positive response 17.2%) and afraid to ask questions (41.67%).
+High positive responses in teamwork (82.91%), organizational learning (78.41%), patient care tracking (77.05%); lowest in work pressure and pace (32%) and personal recognition (57.14%); staff felt errors were held against them (positive response 17.2%) and positive responses on not being afraid to ask questions were 41.67%.
 
 ## 세줄요약
 
@@ -28,7 +28,7 @@ High positive responses in teamwork (82.91%), organizational learning (78.41%), 
 
 전체 리더십(TLS)과 전체 환자안전점수(TPSS) 간 중간 상관관계 r=0.455(p<0.001); 영감적 소통(r=0.504)·지지적 리더십(r=0.373)이 주 구동인자; 비전 차원은 유의 상관 없음.
 
-팀워크 양성응답 82.91%·조직학습 78.41%로 높은 반면, 업무 압박 32%·"오류가 나를 불리하게 이용된다" 양성응답 17.2%·"질문하기 두렵다" 41.67% — 비처벌 문화 구축 필요성 시사.
+팀워크 양성응답 82.91%·조직학습 78.41%로 높은 반면, 업무 압박 32%·"오류가 나를 불리하게 이용된다" 양성응답 17.2%·질문하기 두렵지 않다는 긍정 응답 41.67% — 비처벌 문화 구축 필요성 시사.
 
 ## Document Information
 
@@ -40,12 +40,12 @@ High positive responses in teamwork (82.91%), organizational learning (78.41%), 
 
 ## Key Contributions
 
-- **First dental-specific quantification of leadership → safety culture**: r=0.455 (p<0.001) — moderate positive correlation
+- **Dental-specific quantification of leadership → safety culture**: r=0.455 (p<0.001) — moderate positive correlation
 - **DMOSOPS application**: dental-adapted MOSPSC (10 safety dimensions + 2 supplementary); high teamwork (82.91%), high organizational learning (78.41%)
 - **Vision ≠ safety**: 'vision' leadership dimension had no/very weak correlation with patient safety dimensions — having a long-term vision does not itself improve day-to-day safety
 - **Recognition gap**: 'acknowledges improvement in my quality of work' positive response only 19% — leadership fails at recognition despite otherwise supportive stance
 - **Work pressure crisis**: 'we often feel rushed' (19.23%), 'too many patients for providers' (21.57%) — high-volume settings undermine safety regardless of leadership
-- **Blame culture persists**: errors held against staff (17.2% positive = only 17.2% feel safe), afraid to ask questions (41.67%), difficult to voice disagreement (33.33%)
+- **Blame culture persists**: errors held against staff (17.2% positive = only 17.2% feel safe), not afraid to ask questions (41.67% positive), able to voice disagreement (33.33% positive)
 - **Co-Lead recommendation**: Collective Leadership for Safety Cultures programme — leadership as team responsibility, applicable to dental multidisciplinary settings
 
 ## Methodology
