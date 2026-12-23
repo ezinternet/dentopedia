@@ -282,7 +282,7 @@ tags: []
 - [[implants/surface/smeets-2016-implant-surface-modifications-osseointegration]] — 서술적 고찰(BioMed Res Int 2016): SLA·SLActive·DCD·레이저·단백질·성장인자 코팅 등 표면처리 종합; 취약 골 환자 전략
 - [[implants/surface/abu-alfaraj-2023-osseointegration-strategies-implantology-review]] — 다학제 서술고찰(Cureus 2023): 설계·표면·PRF·BMP-2·디지털 워크플로우 포함 골유착 최적화 전략
 - [[implants/surface/abu-alfaraj-2023-osseointegration-strategies-implantology-review]] — 다학제 서술적 고찰(Cureus 2023): 골유착 최적화 전략 — 임플란트 설계·표면처리(SLA/나노)·전신인자·생물학적 보조제(PRF·BMP-2)·디지털 워크플로우 종합.
-- [[implants/surface/attik-2022-comparison-of-biological-behavior-and]] — 최소침습 vs 표준 임플란트 생체적합성 동등; 공간 제한 해부학 부위에서 최소침습 임플란트 고려 가능  # Biological Behavior of Minimally Invasive vs. Standard Implants (In Vitro Study)  **Source**: [[implants/surface/attik-2022-comparison-of-biological-behavior-and]]   **Year**: 2022 | **Study Type**: In Vitro Cell Culture | **Comparison**: MagiCore® vs. NobelParallel™
+- [[implants/surface/attik-2022-comparison-of-biological-behavior-and]] — 최소침습 vs 표준 임플란트 생체적합성 동등; 칼슘 침착은 표준 임플란트가 유의하게 높음; 임상 자료 없음  # Biological Behavior of Minimally Invasive vs. Standard Implants (In Vitro Study)  **Source**: [[implants/surface/attik-2022-comparison-of-biological-behavior-and]]   **Year**: 2022 | **Study Type**: In Vitro Cell Culture | **Comparison**: MagiCore® vs. NobelParallel™
 - [[implants/surface/dorigatti-de-avila-2015-uv-photofunctionalization-bacterial-biofilm]] — 인비트로(Biomaterials 2015): UV 광기능화 (Photofunctionalization) Ti → 초친수성 표면 → 구강 다균종 세균 부착 및 생물막 (Biofilm) 형성 유의 감소; 살균 효과 없음; 액체 보관 후에도 항균 부착 기능 유지.
 - [[implants/surface/hasegawa-2020-meso-micro-nano-rough-titanium-surface]] — 인비보+인비트로(Int J Mol Sci 2020): H2SO4 140°C 산부식으로 메조+마이크로+나노 계층형 거칠기 표면 제작 — 골아세포 (osteoblast) 분화 유의 향상, 부착 손상 없음, 골유착 (osseointegration) 강도 마이크로 단독 대비 최대 향상.
 - [[implants/surface/hayashi-2014-hydrocarbon-attenuates-osteoblast-titanium]] — 인비트로(J Dent Res 2014): 탄소/티타늄 (C/Ti) 비율이 높을수록 골아세포 (Osteoblast) 부착·증식·분화 농도 의존적 감소; C/Ti=1.0에서 알칼리인산분해효소 (ALP)·칼슘 무기화 >40% 감소 — 탄화수소 오염이 골-임플란트 접촉률 (BIC) 정체의 직접 원인임을 최초 실증.
@@ -296,7 +296,7 @@ tags: []
 - [[implants/surface/park-2025-uv-photofunctionalization-osseointegration-soft-tissue]] — 서술적 고찰(J Prosthodont Res 2025): UV 광기능화 (Photofunctionalization) — 골유착·연조직·세균 3개 계면 종합 리뷰; VUV(1분) 차세대 방법 소개; 탄화수소 제거 → 초친수성 → 세포·조직 반응 개선.
 - [[implants/surface/smeets-2016-implant-surface-modifications-osseointegration]] — 서술적 고찰: SLA·SLActive·DCD·레이저·단백질·성장인자 코팅 등 임플란트 표면처리 종합 리뷰; 정상 및 전신 취약 골에서의 골유착 최적화 전략.
 - [[implants/surface/yamada-2012-nanopolymorphic-hydroxyapatite-titanium-implant]] — 동물실험(쥐, IJN 2012): 나노다형성 결정질 수산화인회석 (Hydroxyapatite, HA) 코팅(Ca/P=1.66, 55% 결정화도) → 골-임플란트 접촉률 (BIC) 및 강도 조기·후기 모두 향상, 연조직 침투 감소; 효과는 임플란트 표면 50 µm 이내로 한정.
- - [[implants/surface/attik-2022-comparison-of-biological-behavior-and]] — 인비트로(2022): 최소침습 vs 표준 임플란트 생체적합성 동등; 공간 제한 해부학 부위에서 최소침습 임플란트 고려 가능
+ - [[implants/surface/attik-2022-comparison-of-biological-behavior-and]] — 인비트로(2022): 최소침습 vs 표준 임플란트 생체적합성 동등; 칼슘 침착은 표준 임플란트가 유의하게 높음; 임상 자료 없음
  - [[implants/surface/safaei-2024-surface-topography-soft-tissue-implant]] — 서술적 고찰(IJN 2024): transmucosal 표면 지형(은 함유 나노튜브 등)이 연조직 반응 제어 — fibrous encapsulation 형성 감소, 항균 기능; 표면처리 → 연조직 밀봉 전략 종합
  - [[implants/surface/vijay-2021-carbon-nanomaterials-diabetic-implants]] — 서술적 고찰(Nanomaterials 2021): 당뇨 환자 임플란트 실패(골유착 실패·섬유성 포위·감염) 대응 탄소 나노재료 개질 생체모방 임플란트 — 국소 인슐린·항-OIM 전략 포함 종합
 
@@ -470,7 +470,7 @@ tags: []
 - [[implants/surface/koshy-2015-dental-implant-surfaces-overview]] — Koshy 2015, titanium implant surface modification methods (additive/subtractive) narrative overview
 - [[implants/surface/ballo-2011-dental-implant-surfaces-physicochemical-biological]] — Ballo 2011, dental implant surface physicochemical properties, biological response, and clinical trends (InTech book chapter)
 - [[implants/surface/cochran-2002-reduced-healing-iti-sla-surface]] — 전향 다기관(326 SLA ITI, 110명): ~6주(class IV ~12주) 조기수복 — 지대주 성공 99.3%, 1·2년 생존 99.1% — SLA 단축치유 랜드마크
-- [[implants/surface/attik-2022-comparison-of-biological-behavior-and]] — Minimally invasive vs. standard implants show biocompatibility equivalence despite surface property differences; consider minimally invasive for space-limited anatomy
+- [[implants/surface/attik-2022-comparison-of-biological-behavior-and]] — In vitro: MagiCore vs NobelParallel cytocompatibility equivalent; calcium deposition higher on NobelParallel; no clinical data
 - [[implants/surface/kim-2022-ca-implant-superhydrophilic-surface-long-term]] — 후향적(258개 Osstem CA, 62mo): 생존율 97.3%, 성공률 94.2%, MBL 0.074mm — 초친수성 칼슘 표면 장기 우수 예후
 - [[implants/surface/kim-2020-sa-implant-acid-etched-alumina-long-term]] — 후향적(96개 Osstem SA, ≥8yr): 생존율 94.8%; 합병증·MBL>1mm/1yr 모두 유의한 장기 실패 예측인자
 - [[implants/surface/kim-2016-hydrophilic-tapered-implant-6week-12week-loading]] — RCT(30명, 상악 41개): 친수성 테이퍼 6주 부하 vs 12주 동등(97.56%, MBL<1mm); 6주군 골질만 안정성 상관
@@ -2267,7 +2267,7 @@ tags: []
 - [[oral-surgery/mahmoudi-2023-gelatin-hemostatic-sponge-extraction-rct]] — Split-mouth double-blind RCT (n=26): novel cross-linked gelatin sponge > Gelfoam; absorbed blood 3.97 vs 6.32g (p<0.05); pain VAS lower (p<0.05); 0 vs 1 dry socket
 - [[oral-surgery/third-molar/hajibagheri-2025-prf-alveolar-osteitis-post-extraction-sr]] — SR (BMC Oral Health 2025): PRF 발치 소켓 적용 → 건성치조염 발생 유의하게 감소, 통증·부종·개구제한 모두 대조군 대비 유의한 개선
 - [[oral-surgery/third-molar/peixoto-2024-coronectomy-benefits-lower-third-molar-sr-ma]] — SR+MA (JOMS 2024;82:73-92): 하악 IAN 고위험 제3대구치에서 치관절제술은 완전 발치 대비 IAN 손상 위험 유의하게 감소; 재수술률 5–12%; 잔존근 이동 ~2–3 mm/2년
-- [[oral-surgery/third-molar/gonzalez-2025-low-level-laser-third-molar-complications-sr-ma]] — SR+MA (JADA 2025;156:211-224): 저출력 다이오드 레이저(LLLT) 제3대구치 발치 후 통증·부종·개구제한 유의하게 감소; 파장 800–940 nm 효과 최적; 부작용 없음
+- [[oral-surgery/third-molar/gonzalez-2025-low-level-laser-third-molar-complications-sr-ma]] — SR+MA (JADA 2025;156:211-224): 저출력 레이저(LLLT) 하악 제3대구치 발치 후 48시간 통증(SMD −1.11)·부종(−0.50) 감소, 7일 개구장애 개선; 근거 확실성 낮음 (초록 기반)
 - [[oral-surgery/third-molar/pires-2017-late-mandibular-fracture-third-molar-sr]] — SR (Int J OMS 2017;46:46-53, 124증례): 발치 후 지연성 하악 골절 피크 1–3주; 하악각 부위; 수평매복·Pell-Gregory III/C·얇은 설측판이 주요 위험인자
 - [[oral-surgery/van-der-merwe-2023-aminoglycosides-ludwigs-angina-63-cases]] — 후향적(n=63, 남아공): 루드비히 앙기나 균배양 = 연쇄구균 우세(아미노글리코사이드 내성); 경험적 아미노글리코사이드 사용 미생물학적 근거 부족; β-lactam 기반 요법 권장
 - [[oral-surgery/gargava-2022-deep-neck-space-infection-150-cases]] — 전향적(n=150, 인도): 심경부 감염 치성 42.66%, 루드비히 앙기나 24.66%, 연쇄구균 31.33%; 절개배농 38%, 응급기관절개술 일부
