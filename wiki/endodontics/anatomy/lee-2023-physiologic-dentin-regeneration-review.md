@@ -73,7 +73,7 @@ Reasoning from this review and not from clinical outcome data: the review refram
 
 ## Related Papers
 
-- [[endodontics/vpt/nowicka-2015-tomographic-reparative-dentin-pulp-capping]] — micro-CT bridge formation after DPC; this review refines how such bridges should be judged (tubular vs bone-like).
+- [[endodontics/vpt/nowicka-2015-tomographic-reparative-dentin-pulp-capping]] — CBCT bridge formation after DPC; this review refines how such bridges should be judged (tubular vs bone-like).
 - [[endodontics/vpt/duncan-2019-ese-deep-caries-exposed-pulp-position]] — clinical VPT standard of care that regenerative bioactive approaches would need to meet or improve.
 - [[endodontics/vpt/kundzina-2017-mta-vs-calcium-hydroxide-dpc-rct]] — clinical survival comparison of capping materials; outcome is survival, not dentin quality.
 - [[endodontics/vpt/li-2026-direct-pulp-capping-materials-rct-12mo]] — recent clinical DPC RCT, a contrast with the preclinical status of the molecules in this review.
