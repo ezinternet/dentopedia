@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-pSS 의심 환자에서 2002 AECG
+Prospective single-centre cohort (n=290 suspected pSS, 2006–2016) comparing AECG 2002 and ACR/EULAR 2016 criteria.
 
-vs 2016 ACR/EULAR 기준 비교
+Agreement was excellent (κ=0.92); 11 patients (4%) met ACR/EULAR only and none met AECG only.
 
-+ 침샘 초음파(SGUS)의 부가가치 평가.
+Adding salivary gland ultrasonography (SGUS) raised ACR/EULAR sensitivity from 87.4% to 91.1% (physician diagnosis as reference).
 
 ## 세줄요약
 
-pSS 의심 환자에서 2002 AECG
+원발성 쇼그렌증후군 (pSS) 의심 환자 290명의 단일기관 전향적 코호트(2006–2016)에서 AECG 2002와 ACR/EULAR 2016 기준을 비교.
 
-vs 2016 ACR/EULAR 기준 비교
+일치도는 매우 우수(κ=0.92); ACR/EULAR만 충족 11명(4%), AECG만 충족 0명.
 
-+ 침샘 초음파(SGUS)의 부가가치 평가.
+침샘 초음파 (SGUS)를 추가하면 ACR/EULAR 민감도가 87.4%에서 91.1%로 상승(의사 진단 기준).
 
 ## 1. Document Information
 - **Title**: Comparison of 2002 AECG and 2016 ACR/EULAR classification criteria and added value of salivary gland ultrasonography in suspected primary Sjögren syndrome
@@ -35,18 +35,20 @@ vs 2016 ACR/EULAR 기준 비교
 - **Category**: drug
 
 ## 2. Key Contributions
-- 두 기준 간 일치도(κ=0.73) 및 차이 분석
-- SGUS 추가 시 진단 정확도 향상 — 특히 항체 음성 환자에서 유용
-- SGUS의 신기준 통합 가능성 제안
+- 두 기준 간 일치도 매우 우수(κ=0.92)
+- SGUS를 ACR/EULAR에 추가 시 민감도 87.4% → 91.1%
+- SGUS는 생검의 대체가 아니라 추가 항목·첫 단계 검사로 제안
 
 ## 3. Methodology and Architecture
-단일기관 전향적 코호트; 170명 pSS 의심 환자.
+단일기관 전향적 코호트(Brittany DIApSS); pSS 의심 환자 290명; 표준화 평가와 SGUS; Cohen's κ.
 
 ## 4. Key Results and Benchmarks
-신기준이 AECG보다 민감도 약간 높음; SGUS 이상 소견은 항체 음성 환자 분류에 도움.
+- ACR/EULAR 충족 125명(43%), 두 기준 모두 114명(39%), ACR/EULAR만 11명(4%), AECG만 0명, 둘 다 미충족 165명(57%)
+- ACR/EULAR만 충족한 11명: 안구·구강 건조와 타액선 기능장애가 적음(p<0.01); 전신 침범 91%, 건조 증상 없음 27%, 생검 이상 91%, 항-SSA 46%, 의사 진단 pSS 64%
+- 둘 다 미충족 165명 중 SGUS 이상 12%
 
 ## 5. Limitations and Future Work
-단일기관; SGUS 판독자 간 신뢰도 이슈.
+단일기관; 의사 진단이 참조 기준.
 
 ## 6. Related Work
 - [[drug/shiboski-2016-acr-eular-sjogren-classification-criteria]] — related
