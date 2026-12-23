@@ -3,7 +3,7 @@ title: "Are mucous retention cysts and pseudocysts in the maxillary sinus a risk
 authors: Eduardo Anitua, Mohammad Hamdan Alkhraisat, Aintzane Torre, Asier Eguia
 year: 2021
 date: 2021-05-01
-doi: 10.4317/medoral.24123
+doi: 10.4317/medoral.24155
 journal: Med Oral Patol Oral Cir Bucal 26(3):e276-283
 source: anitua-2021-mucous-cysts-pseudocysts-implants-sr.md
 evidence_level: sr
