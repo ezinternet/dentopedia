@@ -15,7 +15,7 @@ evidence_level: animal
 
 ## Why Ingested
 
-Adaptive remodeling of the bilaminar zone / retrodiscal tissue after anterior disc displacement has been described histologically for decades ("pseudo-disc" formation) but never at cellular/molecular resolution. This porcine single-cell RNA-seq study is the first mechanistic account of *how* loose retrodiscal connective tissue converts to load-bearing fibrocartilage, and it converts the "adaptation" concept underlying conservative disc-displacement management ([[wiki/tmj/sa-2024-conservative-invasive-tmd-disc-displacement-sr]]) from a black box into a targetable pathway. It complements the innervation map in [[wiki/tmj/alfaro-2025-sensory-fiber-types-mouse-tmj]] and the in-vivo T2 degeneration signal in [[wiki/tmj/kakimoto-2024-comparison-t2-values-displaced-unilateral]], and it independently reproduces the bilateral (affected + contralateral) retrodiscal response those imaging data show.
+Adaptive remodeling of the bilaminar zone / retrodiscal tissue after anterior disc displacement has been described histologically for decades ("pseudo-disc" formation) but never at cellular/molecular resolution. This porcine single-cell RNA-seq study is a mechanistic account of *how* loose retrodiscal connective tissue converts to load-bearing fibrocartilage, and it converts the "adaptation" concept underlying conservative disc-displacement management ([[wiki/tmj/sa-2024-conservative-invasive-tmd-disc-displacement-sr]]) from a black box into a targetable pathway. It complements the innervation map in [[wiki/tmj/alfaro-2025-sensory-fiber-types-mouse-tmj]] and the in-vivo T2 degeneration signal in [[wiki/tmj/kakimoto-2024-comparison-t2-values-displaced-unilateral]], and it independently reproduces the bilateral (affected + contralateral) retrodiscal response those imaging data show.
 
 ## Three-line Summary
 
@@ -37,7 +37,7 @@ Porcine unilateral anterior disc displacement (ADD) model (titanium-spring elast
 
 ## 2. Key Contributions
 
-1. **First single-cell transcriptomic atlas of porcine TMJ disc vs retrodiscal tissue** in health and after ADD — 7 clusters / 5 principal cell types (endothelial, fibroblast, mural, immune, cycling).
+1. **Single-cell transcriptomic atlas of porcine TMJ disc vs retrodiscal tissue** in health and after ADD — 7 clusters / 5 principal cell types (endothelial, fibroblast, mural, immune, cycling).
 2. **Bilateral retrodiscal remodeling** — both the ADD side and the untreated contralateral side (CADD) remodeled; the contralateral side showed *superior* ECM-reorganization gene signatures.
 3. **FB2 as the responsive progenitor fibroblast** — cholesterol-metabolism / ECM-integrity signature (EFEMP1, APOE), high developmental potential by pseudotime; differentiates into ECM-producing (FB1, FB3) and modulatory (FB4–6) fibroblasts. FB3 carries the fibrocartilage signature (COL2A1/ACAN-type genes).
 4. **MC4 — a new ECM-remodeling mural-cell (smooth-muscle-like) subcluster** essentially absent in sham retrodiscal tissue, emerging after ADD, derived from pericytes (MC2), and acting as the dominant signaling hub post-ADD.
