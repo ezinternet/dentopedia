@@ -152,7 +152,7 @@ The laboratory literature points in a partly different direction. Jedlinski 2023
 | Extrusion precondition | [[orthodontics/clear-aligner/baik-2024-3d-printed-aligner-premolar-extrusion-force-moment]] | in-vitro | No attachment → intrusive force in all 8 designs |
 | Rotation accuracy | [[orthodontics/clear-aligner/benedetti-2025-clear-aligner-rotation-accuracy-sr]] | sr (12) | ~65% overall; canine 36–58%; attachment effect inconsistent |
 | Resin properties | [[orthodontics/clear-aligner/frias-2026-material-properties-of-composite]] | sr (15; 11 in-vitro) | SBS ~6–14 MPa for all; nanohybrid/high-viscosity mechanically superior; flowables rougher/stain |
-| Bonding to crowns | [[orthodontics/clear-aligner/kaur-2026-evaluation-bonding-clear]] | sr (9 in-vitro) | HF + Filtek Z350 highest SBS on LD and zirconia |
+| Bonding to crowns | [[orthodontics/clear-aligner/kaur-2026-evaluation-bonding-clear]] | sr (9 in-vitro) | Authors recommend HF + Filtek Z350 on LD and zirconia; air abrasion ranked highest in some included studies |
 | FEA mechanism | [[orthodontics/clear-aligner/cao-2025-clear-aligner-biomechanics-finite-element-analysis-sr]] | sr (29 FEA) | Auxiliaries rebalance crown/root stress, tipping → translation |
 | Margin demineralization | [[caries/unal-2025-clear-aligner-attachment-remineralization-diagnodent]] | prospective (n=40) | Toothpaste alone worsens; nHAp/varnish/CPP-ACP improve |
 | Scan fidelity | [[digital-workflow/oguz-2026-trueness-precision-intraoral-scanners-3d-printed]] | in-vitro | Deviation concentrates at attachment/undercut regions |
