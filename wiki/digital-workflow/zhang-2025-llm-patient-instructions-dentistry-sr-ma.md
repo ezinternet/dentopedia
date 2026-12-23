@@ -31,7 +31,7 @@ LLM 정확도 풀링 81.87%(95% CI 77.24–86.51%), 임상 수용 가능 응답 
 PRISMA-compliant systematic review with meta-analysis (Journal of Prosthodontics, e-pub 10 Dec 2025) of LLMs answering dental patient inquiries. 25 studies (Nov 2022 – Jun 2024) across 7 databases; quality by modified QUADAS-2.
 
 ## Key Contributions
-- **First quantitative pooled accuracy**: 81.87% for LLMs in dental patient communication
+- **Pooled accuracy**: 81.87% for LLMs in dental patient communication
 - **Acceptability distinct from accuracy**: 69.9% clinically acceptable — a meaningful gap
 - **Version comparison**: ChatGPT-3.5 outperforms Bing significantly; NS vs ChatGPT-4.0/Bard
 
