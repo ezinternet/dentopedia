@@ -24,21 +24,21 @@ relations:
 
 Double-blind, placebo-controlled RCT (n=60 TMD patients, randomized 30/30) comparing 20 sessions of low-level laser therapy (LLLT, applied in closed-mouth and maximum-mouth-opening positions) versus sham laser over 8 weeks; abstract-only ingest.
 
-Both groups improved in pain, maximum mouth opening, clicking, and mandibular deviation, but the LLLT group showed a statistically better treatment outcome than the placebo group.
+Both groups improved in pain, maximum mouth opening, clicking, and mandibular deviation, but the LLLT group showed a better treatment outcome than the placebo group.
 
-LLLT is a viable non-surgical adjunct for TMD symptom management with a favorable safety profile that can be combined with other conservative modalities; exact effect sizes and laser parameters are not recoverable because only the abstract was retrievable (PMC full-text body was empty for this record).
+The authors regard LLLT as a non-surgical option for TMD symptoms that can be combined with other conservative modalities; exact effect sizes and laser parameters are not recoverable because only the abstract was retrievable (PMC full-text body was empty for this record).
 
 ## 세줄요약
 
 이중맹검·위약대조 RCT (n=60명 측두하악장애 환자, 30/30 무작위배정): 저출력레이저치료 (Low-Level Laser Therapy, LLLT, 폐구위·최대개구위 조사) 20회기 vs 위약 레이저, 8주간 시행; 초록만 확보.
 
-두 군 모두 통증·최대개구량·클리킹·하악 편위에서 호전을 보였으나, LLLT 군이 위약군보다 통계적으로 더 나은 치료 결과를 보임.
+두 군 모두 통증·최대개구량·클리킹·하악 편위에서 호전을 보였으나, LLLT 군이 위약군보다 더 나은 치료 결과를 보임(초록에 통계치 없음).
 
-LLLT는 다른 보존치료와 병용 가능한 안전한 비수술적 TMD 보조요법이나, PMC 전문 본문이 비어 있어 초록만 확보되어 정확한 효과크기·레이저 파라미터는 파악 불가.
+LLLT는 다른 보존치료와 병용 가능한 비수술적 TMD 보조요법이나, PMC 전문 본문이 비어 있어 초록만 확보되어 정확한 효과크기·레이저 파라미터는 파악 불가.
 
 ## Summary
 
-This double-blind, placebo-controlled RCT from the Indian Army Dental Corps directly tests whether **low-level laser therapy (LLLT)** outperforms a true sham comparator for temporomandibular disorder (TMD) symptoms — a more rigorous isolation of LLLT's specific effect than multi-modality comparison trials that bundle LLLT alongside splints, exercise, or manual therapy.
+This double-blind, placebo-controlled RCT tests whether **low-level laser therapy (LLLT)** outperforms placebo for temporomandibular disorder (TMD) symptoms — a more rigorous isolation of LLLT's specific effect than multi-modality comparison trials that bundle LLLT alongside splints, exercise, or manual therapy.
 
 Sixty TMD patients were randomized 1:1 into a placebo group (sham laser) and an LLLT group. Both groups received 20 treatment sessions over 8 weeks, with the laser (active or sham) applied in both the closed-mouth position and at maximum mouth opening. Four outcome domains were tracked: pain, maximum mouth opening (MMO), joint clicking, and mandibular deviation.
 
@@ -65,7 +65,7 @@ Both groups improved across all four domains — a reminder that conservative/pl
 
 - Both the placebo and LLLT groups showed improvement in pain reduction, maximum mouth opening, and reduction in deviation and clicking
 - The **LLLT group showed a better treatment outcome** than the placebo group across the assessed domains
-- Conclusion: conservative measures alone improve TMD symptoms, but LLLT adds a further, statistically better benefit versus sham — supporting its use as a non-surgical adjunct, potentially in combination with other conservative modalities
+- Conclusion: conservative measures alone improve TMD symptoms, but LLLT gave a better outcome than placebo (no statistics in the abstract) — supporting its use as a non-surgical adjunct, potentially in combination with other conservative modalities
 - Precise effect sizes, p-values, and laser parameters (wavelength, power density, energy per session) are not available from the abstract-only retrieval
 
 ## Related Papers
