@@ -75,4 +75,4 @@ This controlled in vitro study from the Loguercio/Reis group systematically eval
 
 - [[tooth-whitening/centenaro-2025-low-vs-high-hp-in-office]] — concentration (6% vs 35%) effect on in-office sensitivity (clinical RCT)
 - [[tooth-whitening/de-geus-2025-at-home-vs-in-office-bleaching]] — in-office bleaching safety/efficacy overview
-- [[tooth-whitening/marton-2026-enamel-damage-whitening-sr-ma]] — enamel safety of peroxide bleaching (exposure time moderator)
+- [[tooth-whitening/marton-2026-enamel-damage-whitening-sr-ma]] — enamel safety of peroxide bleaching (exposure time: weak signal dependent on one study)
