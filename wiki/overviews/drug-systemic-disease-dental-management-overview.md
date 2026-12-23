@@ -194,7 +194,7 @@ Clinical decision thresholds: HbA1c <7.0% proceed normally; 7.0–9.0% proceed w
 ### 5-2. 임신·수유 환자
 
 [확인] **Uritu 2025 SR** (9 studies/guidelines, 2000–2025):
-- **임신: 1:100,000–200,000 epinephrine만 안전**
+- **임신: 1:100,000–200,000 epinephrine만 안전**, 회당 최대 0.04 mg (1:100,000 약 4 mL, 1:200,000 약 8 mL)
 - **Levonordefrin**: 안전성 데이터 부족 — 회피
 - **Felypressin**: **금기** (oxytocic, 자궁수축 가능)
 
