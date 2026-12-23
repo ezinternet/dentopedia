@@ -14,34 +14,30 @@ tags: []
 ---
 
 ## Three-line Summary
-
-RCT (n=20, 12-month CBCT follow-up) evaluating whether filling the buccal gap (≥3 mm) at immediate implant placement sites with xenograft reduces buccal hard tissue resorption compared with no graft.
-
-Xenograft gap filling significantly reduced buccal bone thickness change (−0.46 mm graft vs −0.84 mm control, p<0.05); 100% implant survival in both groups at 12 months.
-
-Xenograft filling is recommended when the buccal gap is ≥3 mm at immediate implant placement; below 3 mm, natural bone fill may be sufficient without grafting.
+Randomized parallel trial of 86 subjects (43 per group) testing demineralized bovine bone mineral with 10% collagen (DBBM-C) in the gap between an immediately placed implant and the inner socket walls in the anterior maxilla. Only the abstract is held.
+At 16 weeks horizontal buccal crest reduction was 1.1 mm (29%) with the graft and 1.6 mm (38%) without it (P=0.02); the difference was larger in the anterior maxilla and with thinner buccal plates.
+Gap grafting reduces horizontal resorption but does not prevent it; the abstract gives no gap-width threshold for deciding when to graft.
 
 ## 세줄요약
-
-즉시식립 부위의 협측 틈새 (≥3 mm)를 이종골로 충전하는 것이 협측 경조직 흡수를 줄이는지 평가한 RCT (n=20, 12개월 CBCT 추적).
-
-이종골 충전군의 협측 골 두께 변화가 유의하게 작음 (−0.46 mm vs 대조군 −0.84 mm, p<0.05); 양군 12개월 생존율 100%.
-
-협측 틈새 ≥3 mm인 즉시식립 부위에서는 이종골 충전 권고; 3 mm 미만은 자연 골충전으로 충분할 수 있다.
-
-## Summary
-RCT evaluating whether filling the buccal gap (≥3mm) at immediate implant sites with xenograft reduces buccal bone loss.
-
-## Key Contributions
-- Xenograft filling group: buccal bone thickness change -0.46mm vs control -0.84mm (p<0.05)
-- Benefit significant when jumping gap ≥3mm at placement
-- Both groups: 100% implant survival at 12 months
+상악 전치부 즉시식립 임플란트와 발치와 내벽 사이 간극에 10% 콜라겐 함유 소유래골 (DBBM-C)을 충전한 효과를 본 무작위 대조시험, 86명(군당 43명); 초록만 보유.
+16주 후 협측 수평 치조제 감소는 이식군 1.1 mm(29%), 비이식군 1.6 mm(38%)(P=0.02); 전치부와 얇은 협측 골판에서 차이가 더 큼.
+간극 이식은 수평 흡수를 줄이지만 막지는 못함; 이식 여부를 정할 간극 폭 임계값은 초록에 없음.
 
 ## Methodology
-RCT; n=20; 12-month follow-up; CBCT measurement of buccal bone.
+- Horizontal and vertical crestal changes relative to the implant, measured directly with a periodontal probe at placement and 16 weeks later.
 
 ## Results
-Xenograft filling of buccal gap ≥3mm recommended. Below 3mm gap, natural bone fill may be sufficient.
+| Group | Buccal horizontal crest reduction |
+|---|---|
+| DBBM-C (n=43) | 1.1 mm (29%) |
+| No graft (n=43) | 1.6 mm (38%) |
+| P | 0.02 |
+
+## Limitations
+- 16-week hard-tissue outcome; the abstract reports no implant survival, CBCT or esthetic data.
+- The full text is not held.
+
+> Corrected 2026-12-23 against the held original: sample size (n=20), 12-month CBCT follow-up, −0.46 vs −0.84 mm, 100% survival and the ≥3 mm gap threshold were removed because they contradict or are absent from the held abstract.
 
 ## Related Papers
 - [[immediate-implant/gap-grafting/stagnaro-borgia-2022-immediate-implant-buccal-defect-tuberosity-rct]] — related
