@@ -203,7 +203,7 @@ Clinical decision thresholds: HbA1c <7.0% proceed normally; 7.0–9.0% proceed w
 ### 5-3. β-blocker·MAO inhibitor·TCA 동시 복용
 
 [확인] **UFCD 2019** + Colibasanu 2025:
-- **비선택적 β-blocker (Propranolol)**: Epinephrine 추가 시 hypertensive crisis 위험 — 1:200,000 + 용량 minimize.
+- **비선택적 β-blocker (Propranolol)**: 과량의 epinephrine이 위험한 혈압 상승을 유발할 수 있음(UFCD 2019) — 초기 용량 제한.
 - **TCA (Amitriptyline)·MAO inhibitor·코카인**: Epinephrine 강화 → 농도·총량 제한.
 
 ### 5-4. 한국 마취·진정 표준화 현황
