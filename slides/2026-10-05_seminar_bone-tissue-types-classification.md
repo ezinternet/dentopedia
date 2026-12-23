@@ -123,7 +123,7 @@ lang: ko
 
 > 하악 전치부 D1, 상악 구치부 D3–D4가 흔함.
 
-[확인] Raghavan 2025
+HU 구간: Misch 기준 (Turkyilmaz 2008 인용) · 골 구성: Raghavan 2025
 
 ---
 
@@ -229,7 +229,7 @@ lang: ko
 - [[overviews/bone-tissue-types-classification-overview]] — 이 슬라이드의 모든 근거 종합
 - [[bone-biology/rowe-2023-physiology-bone-remodeling]] — 골 리모델링 생리 (StatPearls)
 - [[implants/irandoust-2020-interplay-bone-healing-remodeling-dental]] — FEM 시뮬레이션 (woven→cortical 전환 수치)
-- [[implants/raghavan-2025-bone-density-implant-dentistry-review]] — Misch D1–D4 + HU 분류
+- [[implants/raghavan-2025-bone-density-implant-dentistry-review]] — Misch D1–D4 분류 (HU 구간은 [[implants/isq/turkyilmaz-2008-bone-density-implant-stability-success]])
 - [[implants/surface/bosshardt-2017-osseointegration-titanium-zirconia-review]] — 안정성 강하 메커니즘
 
 ---
