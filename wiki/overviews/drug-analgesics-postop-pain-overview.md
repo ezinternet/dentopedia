@@ -279,7 +279,7 @@ Metamizole (a pyrazolone) was the single most common cause of SJS/TEN in a 17-ye
 
 ### 투약 패턴·병용 (RCT)
 - [[drug/analgesics/gaballah-2025-ibuprofen-paracetamol-concurrent-alternate-rct]] — Alternate vs concurrent
-- [[drug/analgesics/wells-2011-ibuprofen-acetaminophen-endodontic-necrosis-rct]] — Endo necrosis 병용
+- [[drug/analgesics/wells-2011-ibuprofen-acetaminophen-endodontic-necrosis-rct]] — 치수괴사 응급 RCT(n=71): 이부프로펜 600 vs +APAP 1,000 유의차 없음, 양 군 약 20% 구제약
 
 ### Endodontic Pain
 - [[drug/analgesics/di-spirito-2022-endodontic-pain-management-overview]] — Overview of SRs
@@ -303,7 +303,7 @@ Metamizole (a pyrazolone) was the single most common cause of SJS/TEN in a 17-ye
 - [[drug/analgesics/kumchai-2025-naproxen-implant-osseointegration-pilot-rct]] — 최초 인체 RCT 파일럿 n=12: 나프록센군 ISQ 증가↓·MBL↑ (통계 미유의)
 - [[drug/analgesics/gomes-2025-nsaids-kidney-toxicity-icu-retrospective]] — NSAID AKI OR 1.98
 - [[drug/analgesics/dominiczak-2025-nsaid-alcohol-interaction-review]] — narrative review of the NSAID–alcohol interaction: CYP2E1 induction and ADH competition, additive GI mucosal injury (cited ibuprofen + alcohol upper-GI bleeding RR 2.7) and enhanced nephrotoxicity (§6-5) (narrative-review, 2025)
-- [[drug/analgesics/zingel-2025-nsaids-cardiovascular-risk-inflammatory-arthritis]] — RA·AS 환자 NSAID CV 안전
+- [[drug/analgesics/zingel-2025-nsaids-cardiovascular-risk-inflammatory-arthritis]] — RA·AS 환자 NSAID CV 위험 서술고찰: 대체로 증가 없음, 단 일부 연구는 소폭 증가(RR 1.18)
 - [[drug/analgesics/beaudart-2025-celecoxib-safety-musculoskeletal-sr-ma]] — Celecoxib umbrella review: GI 안전 우수(moderate), CV·신장 비열등(low certainty), 14/16 SR critically low
 
 ### 투여 경로 (Route)
