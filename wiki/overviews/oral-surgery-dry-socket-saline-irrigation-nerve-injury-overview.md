@@ -68,7 +68,7 @@ Alveolar osteitis (dry socket) occurs in approximately 20–30% of mandibular th
 
 | Parameter | Value |
 |---|---|
-| Studies included | 23 RCTs (18 trials, 23 publications) |
+| Studies included | 18 RCTs (23 publications) |
 | Total extraction sites | 2,824 (1,458 CHX / 1,366 control) |
 | Overall RR for AO | 0.53 (95% CI 0.45–0.62) |
 | NNT | 8 (CI 7–11) |
@@ -80,11 +80,11 @@ Alveolar osteitis (dry socket) occurs in approximately 20–30% of mandibular th
 | Formulation | RR | 95% CI | Clinical note |
 |---|---|---|---|
 | CHX rinse (mouthwash) | 0.58 | 0.47–0.71 | Convenient, widely available |
-| CHX gel (local application) | 0.47 | 0.37–0.60 | Slightly superior; topical retention advantage |
+| CHX gel (local application) | 0.47 | 0.37–0.60 | Lower RR, overlapping CI |
 
 ### Key Clinical Points
 
-- **No threshold effect by concentration or timing**: any standard CHX formulation applied peri-operatively reduces AO risk. Clinician choice of rinse vs gel can be guided by patient preference and availability, with gel preferred when AO risk is high.
+- **Any formulation**: the authors conclude CHX works in any formulation, concentration, or regimen (abstract only; no dose-by-dose results held). Clinician choice of rinse vs gel can be guided by patient preference and availability, with gel preferred when AO risk is high.
 - **Effect is consistent**: I²=9.3% confirms the finding replicates across diverse surgical settings and patient populations.
 - **NNT=8** means 8 patients treated with CHX prevent one case of AO — a clinically meaningful benefit given AO's significant pain burden and the need for repeated appointments.
 - **Safety**: CHX causes no more adverse events than placebo in this context. Staining and taste effects (common at higher doses for gingivitis indications) were not a significant study endpoint here.
