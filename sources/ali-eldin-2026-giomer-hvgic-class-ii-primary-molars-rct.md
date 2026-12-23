@@ -21,7 +21,7 @@ literature-surveillance `pediatric-dentistry` 토픽 첫 sweep(2026-06-20)의 OA
 
 RCT (124 primary molars, Class II cavities, Ain Shams University, 1:1 randomization) comparing HVGIC (EQUIA Forte HT) vs. giomer injectable composite (Beautifil Flow Plus X F00) evaluated by FDI criteria at 3, 6, and 12 months.
 
-Clinical success rates were comparable (HVGIC 88.3% vs. giomer 93.4%, p>0.05); functional and biological FDI outcomes were equivalent; the giomer was significantly better only in esthetics (surface luster p=0.002, color match p<0.001) with no recurrent caries or postoperative sensitivity in either group.
+Clinical success rates were comparable (HVGIC 88.3% vs. giomer 93.4%, p>0.05); biological outcomes were comparable; giomer scored better on fracture/retention and marginal adaptation at 3 months only; at 12 months the giomer was significantly better only in esthetics (surface luster p=0.002, color match p<0.001) with no recurrent caries or postoperative sensitivity in either group.
 
 Both materials are clinically viable for Class II primary molar restorations; esthetics-driven selection favors the giomer, while fluoride-releasing bioactivity and lower cost may favor HVGIC — longer follow-up and multi-center confirmation are needed.
 
@@ -29,7 +29,7 @@ Both materials are clinically viable for Class II primary molar restorations; es
 
 RCT(유구치 124개, Class II, 아인샴스대, 1:1 무작위배정): HVGIC(EQUIA Forte HT) vs 지오머 주입형 컴포지트(Beautifil Flow Plus X F00); FDI 기준으로 3·6·12개월 평가.
 
-임상 성공률 동등(HVGIC 88.3% vs 지오머 93.4%, p>0.05); 기능·생물학적 FDI 항목 동등; 지오머는 심미(표면 광택 p=0.002, 색조 일치 p<0.001)에서만 유의 우위; 양군 모두 이차우식·술후 과민 없음.
+임상 성공률 동등(HVGIC 88.3% vs 지오머 93.4%, p>0.05); 생물학적 항목 동등, 기능 항목(파절·유지, 변연 적합)은 3개월에만 지오머 우위; 12개월에는 지오머가 심미(표면 광택 p=0.002, 색조 일치 p<0.001)에서만 유의하게 우위; 양군 모두 이차우식·술후 과민 없음.
 
 양 재료 모두 유구치 Class II 수복에 임상적으로 적합; 심미를 중시하면 지오머, 불소 방출·비용을 고려하면 HVGIC 선호 가능 — 단일 기관·12개월 한계로 장기 다기관 연구 필요.
 
@@ -54,7 +54,7 @@ RCT(유구치 124개, Class II, 아인샴스대, 1:1 무작위배정): HVGIC(EQU
 
 - 12-mo clinical success: **EQUIA Forte HT 88.3% vs giomer 93.4% — no significant difference (p>0.05)**.
 - Giomer superior esthetics: surface luster (p=0.002), color match (p<0.001).
-- Functional (fracture & retention, marginal adaptation): comparable, no significant difference.
+- Functional: giomer better at 3 months for fracture/retention (p=0.036) and marginal adaptation (p=0.039); no significant difference later. The authors' conclusion credits giomer with better functional performance.
 - Biological: comparable; no recurrent caries or postoperative sensitivity in either group.
 
 ## 5. Limitations and Future Work
