@@ -36,13 +36,13 @@ Conclusions: Based on this review, ZIs were commonly used for rehabilitation of 
 ## Three-line Summary
 
 - SR (42편, 1247명·2919개 ZI), 위축 상악 전악 재활에서 지그마틱 임플란트 생존율·술식별 결과 종합.
-- 전체 생존율 98.22%(52실패/2919개, 추시 1–228개월), 인트라시누살 98.3% vs 엑스트라시누살 99.1% vs 신서슬롯 97.7%; 상악동염 39례 최다 합병증.
+- 전체 생존율 98.22%(52실패/2919개, 추시 1–228개월), 인트라시누살 98.3% vs 엑스트라시누살 99.1% vs 신서슬롯 97.7% [계산]; 상악동염 39례 최다 합병증.
 - ZI는 술식 불문 높은 생존율로 무치악 상악 재활에 유효하나, RCT 부재·이질성·산업체 펀딩 한계. 술식 선택은 술자 경험·해부학 따라 결정.
 
 ## 세줄요약
 
 - SR (42편, 1247명·2919개 ZI), 위축 상악 전악 재활에서 지그마틱 임플란트 생존율·술식별 결과 종합.
-- 전체 생존율 98.22%(52실패/2919개, 추시 1–228개월), 인트라시누살 98.3% vs 엑스트라시누살 99.1% vs 신서슬롯 97.7%; 상악동염 39례 최다 합병증.
+- 전체 생존율 98.22%(52실패/2919개, 추시 1–228개월), 인트라시누살 98.3% vs 엑스트라시누살 99.1% vs 신서슬롯 97.7% [계산]; 상악동염 39례 최다 합병증.
 - ZI는 술식 불문 높은 생존율로 무치악 상악 재활에 유효하나, RCT 부재·이질성·산업체 펀딩 한계. 술식 선택은 술자 경험·해부학 따라 결정.
 
 ## Key Points
@@ -54,7 +54,7 @@ Conclusions: Based on this review, ZIs were commonly used for rehabilitation of 
 - Most common technique: intrasinusal (23 studies), 98.3% survival
 - Extrasinusal: 11 studies, 99.1% survival (464 implants)
 - Combined intrasinusal+extrasinusal: 3 studies, 96.7% survival
-- Sinus slot: 4 studies (2 standalone), 97.7% survival (1 loss/44)
+- Sinus slot: 4 studies (2 standalone), 97.7% [calc] survival (1 loss/44)
 - Most common complication: sinusitis (39 cases)
 - Other complications: paresthesia (9), local infection (16), fistula (7)
 - No RCTs included; meta-analysis not possible due to heterogeneity
