@@ -23,7 +23,7 @@ SR+MA (89 publications, 68,290 implants; 5,510 diabetic vs 62,780 non-diabetic) 
 
 Diabetic patients had 77.7% higher implant failure odds (OR 1.777, p<0.001); T1DM carried significantly greater risk than T2DM (OR 4.477); MBL was +0.776 mm greater in DM and widened by +0.032 mm/month; the failure difference was significant only in the maxilla, not the mandible.
 
-Maxillary implants in diabetes require stricter HbA1c monitoring and longer surveillance; posterior mandible implants appear relatively safe even in DM; T1DM warrants a more conservative approach than T2DM.
+Maxillary implants in diabetes require stricter HbA1c monitoring and longer surveillance; mandibular implants showed no significant excess failure in DM; T1DM warrants a more conservative approach than T2DM.
 
 ## 세줄요약
 
@@ -31,10 +31,10 @@ Maxillary implants in diabetes require stricter HbA1c monitoring and longer surv
 
 당뇨 환자의 임플란트 실패 위험 77.7% 높음(OR 1.777, p<0.001); T1DM이 T2DM보다 유의하게 고위험(OR 4.477); MBL +0.776 mm·월 +0.032 mm 증가; 실패 차이는 상악에서만 유의(하악은 유의하지 않음).
 
-상악 임플란트는 당뇨 환자에서 엄격한 HbA1c 조절·장기 모니터링 필요; 하악 구치부 임플란트는 당뇨에서도 상대적으로 안전; T1DM은 T2DM보다 보수적 접근이 필요하다.
+상악 임플란트는 당뇨 환자에서 엄격한 HbA1c 조절·장기 모니터링 필요; 하악 임플란트는 당뇨에서 실패 증가가 유의하지 않음; T1DM은 T2DM보다 보수적 접근이 필요하다.
 
 ## Summary
-Largest meta-analysis on DM and dental implants (89 publications, 68,290 implants total). Diabetic patients have **77.7% higher implant failure risk** (OR 1.777, p<0.001). Type 1 DM carries a significantly greater risk than Type 2 (OR 4.477). MBL is 0.776 mm greater in DM patients and widens over time.
+Large meta-analysis on DM and dental implants (89 publications, 68,290 implants total). Diabetic patients have **77.7% higher implant failure risk** (OR 1.777, p<0.001). Type 1 DM carries a significantly greater risk than Type 2 (OR 4.477). MBL is 0.776 mm greater in DM patients and widens over time.
 
 ## Meta-Analysis Results
 
@@ -48,13 +48,13 @@ Largest meta-analysis on DM and dental implants (89 publications, 68,290 implant
 | Mandible failure difference | **Not significant** | — |
 
 ## Key Interpretation
-- **Mandible**: DM patients do NOT show significantly higher failure → posterior mandible implants relatively safe even in DM
+- **Mandible**: DM patients do NOT show significantly higher failure (posterior vs anterior not separated)
 - **Maxilla**: DM significantly increases failure → extra caution in upper jaw
 - MBL diverges over time → long-term monitoring more critical in DM patients
 - OR decreases slightly with longer follow-up → surviving implants in DM eventually become stable
 
 ## Clinical Takeaway
-- Maxillary implants in DM: higher risk → stricter HbA1c control, longer monitoring
+- Maxillary implants in DM: higher risk → closer glycemic control and monitoring is a reasonable inference (no HbA1c threshold tested here)
 - MBL monitoring mandatory at every recall in DM patients (gap widens over time)
 - T1DM: significantly more risky than T2DM → more conservative approach warranted
 
