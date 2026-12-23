@@ -35,10 +35,10 @@ SR+MA: 생존율 RET 97.8% / MAP 97.1%,
 - **Category**: endodontics/regenerative
 
 ## 2. Key Contributions
-- RET vs MAP 최초 대규모 SR+MA
+- RET vs MAP SR+MA(정성 144편, 하위분석 RCT 10편)
 - 생존율(survival): MAP 97.1%, RET 97.8% — 유의차 없음
 - 성공율(success): MAP 94.6%, RET 91.3% — 유의차 없음
-- 근거 수준: 낮음(low) — RCT 부재
+- 근거 수준: 낮음(low) — 대부분 증례보고·증례시리즈
 
 ## 3. Methodology and Architecture
 문헌 검색; 포함 기준: 미성숙 영구치, 치수괴사, 개방 치근단; MAP 및 RET 결과 비교; pooled survival/success rates
@@ -46,11 +46,11 @@ SR+MA: 생존율 RET 97.8% / MAP 97.1%,
 ## 4. Key Results and Benchmarks
 - Pooled survival: MAP 97.1%, RET 97.8%
 - Pooled success: MAP 94.6%, RET 91.3%
-- 두 군 간 유의차 없음 (p > 0.05)
-- 근거 수준 낮음 — 대부분 case series/retrospective
+- 두 군 간 유의차 없음 (생존 P=1.00, 성공 P=.58)
+- 근거 수준 낮음 — 대부분 case report/case series
 
 ## 5. Limitations and Future Work
-근거 수준 낮음; RCT 부재; outcome 정의 불일치; 이질적 연구 디자인
+근거 수준 낮음; 두 방법을 직접 비교한 고품질 연구 부족; outcome 정의 불일치; 이질적 연구 디자인
 
 ## 6. Related Work
 - [[endodontics/regenerative/meschi-2023-revitalization-apical-periodontitis-sr-ma]] — revitalization SR+MA
