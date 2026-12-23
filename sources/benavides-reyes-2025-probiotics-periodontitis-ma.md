@@ -46,7 +46,7 @@ In gingivitis, PI and BOP showed non-significant trends favoring probiotics, wit
 ## 2. Key Contributions
 
 - First MA to stratify probiotic effects by disease type (gingivitis vs. periodontitis) AND by follow-up time.
-- Reveals time-dependency: PI improves at longer follow-up (>8 weeks); BOP improves at shorter follow-up (≤12 weeks).
+- Reveals time-dependency: PI is significant only beyond 8 weeks (SMD −0.33; ≤8 weeks −0.51, NS); BOP improves at shorter follow-up (≤12 weeks).
 - Demonstrates gingivitis is less responsive to probiotic therapy than periodontitis.
 - Identifies L. reuteri, L. rhamnosus, and combinations as most frequently studied.
 
@@ -61,7 +61,7 @@ In gingivitis, PI and BOP showed non-significant trends favoring probiotics, wit
 ## 4. Key Results
 
 **Periodontitis (14 studies):**
-- **PI**: SMD=−0.35 (95% CI [−0.54;−0.15], p=0.001) — significant; larger in studies >8-week follow-up
+- **PI**: SMD=−0.35 (95% CI [−0.54;−0.15], p=0.001) — significant; by subgroup only in studies >8 weeks
 - **BOP**: SMD=−0.32 (95% CI [−0.58;−0.05], p=0.021) — significant; only in ≤12-week studies
 - **PPD**: SMD=−0.25 (95% CI [−0.53;+0.03], p=0.077) — overall non-significant; significant in ≤12-week studies (SMD=−0.42; p=0.019)
 
