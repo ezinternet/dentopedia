@@ -19,7 +19,7 @@ tags: [tmj, myogenous-tmd, xeomin, incobotulinumtoxinA]
 
 Retrospective single-center cohort (n=98, DC/TMD-confirmed myogenous TMD only, ≥3 months conservative failure, 12-month follow-up, Portugal) evaluating a fully described standardized incobotulinumtoxinA (Xeomin, ~200U bilateral) injection protocol across masseter, temporalis, and sternocleidomastoid, with 5 physiotherapy sessions as adjunct.
 
-Large reductions in myalgia (r=0.86) and VAS pain (2.44 → 0.37, d=0.76) were achieved with preserved maximum mouth opening (MMO 42.55 → 43.10 mm, d=0.10); 79.6% achieved the composite favorable outcome; 20 treatment failures included 7 repeat BoNT-A and 5 arthrocentesis.
+Large reductions in myalgia (r=0.86) and VAS pain (2.44 → 0.37, d=0.76) were achieved with preserved maximum mouth opening (MMO 42.55 → 43.10 mm [calc], d=0.10); 79.6% achieved the composite favorable outcome; 20 treatment failures included 7 repeat BoNT-A and 5 arthrocentesis.
 
 IncobotulinumtoxinA (only pure 150 kDa neurotoxin without complexing proteins) is advocated for lower immunogenicity and zero reported resistance cases, and the SCM inclusion is rationale-based on cervical-mandibular functional coupling.
 
@@ -27,7 +27,7 @@ IncobotulinumtoxinA (only pure 150 kDa neurotoxin without complexing proteins) i
 
 줄1: DC/TMD로 진단 확정된 근육성 악관절장애(n=98, ≥3개월 보존치료 실패, 12개월 추적, 포르투갈) — 표준화된 incobotulinumtoxinA(Xeomin, ~200U 양측) 교근·측두근·흉쇄유돌근 주사 + 물리치료 5회 프로토콜 후향 코호트.
 
-줄2: 근통 대폭 감소(r=0.86), VAS 2.44→0.37(d=0.76), MMO 유지(42.55→43.10 mm, d=0.10); 79.6% 복합 호전 기준 달성; 치료 실패 20명(BTX 재주사 7, 관절강세척 5).
+줄2: 근통 대폭 감소(r=0.86), VAS 2.44→0.37(d=0.76), MMO 유지(42.55→43.10 mm [계산], d=0.10); 79.6% 복합 호전 기준 달성; 치료 실패 20명(BTX 재주사 7, 관절강세척 5).
 
 줄3: IncobotulinumtoxinA는 복합단백 없는 순수 150 kDa 신경독소로 면역원성 최저·저항 사례 없음; 흉쇄유돌근 포함은 경부-하악 기능적 연결에 근거.
 
