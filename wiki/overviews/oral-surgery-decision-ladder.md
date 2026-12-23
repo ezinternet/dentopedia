@@ -22,7 +22,7 @@ relations:
 
 > [!summary] 한국어 핵심요약
 > - 구강외과 33편을 5축으로 묶은 결정 ladder — 제3대구치, 발치 후 합병증 감소, 지혈, 심경부 감염, 골 drilling 열·재건.
-> - 축1 제3대구치·IAN: 절대 적응증은 반복 관주위염·낭종·인접치 흡수; IAN(하치조신경, Inferior Alveolar Nerve) 고위험(canal 설측·근접 ≤1mm) 시 관상절제술(coronectomy) — IAN 손상 0.59%로 완전 발치 대비 IAN·dry socket 유의 감소, 재수술 5–12% 수용 가능[확인].
+> - 축1 제3대구치·IAN: 절대 적응증은 반복 관주위염·낭종·인접치 흡수; IAN(하치조신경, Inferior Alveolar Nerve) 고위험(canal 설측·근접 ≤1mm) 시 관상절제술(coronectomy) — IAN 손상 0.59%로 완전 발치 대비 IAN·dry socket 유의 감소, 재시술률은 4.45%(Di Spirito 2025)–5.28%(Povoa 2021), 발치 대비 재시술 오즈는 높음(OR 5.38, Peixoto 2024)[확인].
 > - 제3대구치 ladder: 무증상 매복은 NICE 보존/AAOMS risk-management → 적응증 있으면 CBCT로 IAN 영상평가 → 저위험은 완전 발치, 고위험은 coronectomy → 지연 골절 위험군(깊은 매복·수평·얇은 설측판·40–60세 남성)은 6주 soft diet+monitoring.
 > - 축2 발치 후 합병증: 항생제 예방은 dry socket·SSI 위험 감소하나 NNT=25 → 매복·외과적 발치에 한정(amoxicillin 2g 단일 술전, Camps-Font 2024 NMA), 단순 발치엔 불요.
 > - PRF(혈소판풍부피브린): 발치와 초기 2–3개월 통증 66%↓·연조직 75%↑·골 충전 85%↑이나 6개월 이후 자연치유와 동등(Al-Maawi 2021); PRF > PRP.
@@ -34,7 +34,7 @@ relations:
 
 ## Three-line Summary
 
-Synthesis of 22 oral-surgery papers across 5 clinical axes — third molars + inferior alveolar nerve (IAN), post-extraction complication reduction, hemostasis, deep neck infection, and bone-drilling thermal biology: extract third molars for absolute indications (recurrent pericoronitis, cyst, adjacent tooth resorption) and use coronectomy for high IAN risk (IAN injury 0.59% with coronectomy vs significantly higher with full extraction; Cervera-Espert 2016 SR+MA; re-operation rate 5–12% is acceptable); antibiotic prophylaxis reduces dry socket and SSI risk but NNT≈25 — reserved for impacted/surgical extractions only (single preop amoxicillin 2g, Camps-Font 2024 NMA, 16 RCTs, n=2158).
+Synthesis of 22 oral-surgery papers across 5 clinical axes — third molars + inferior alveolar nerve (IAN), post-extraction complication reduction, hemostasis, deep neck infection, and bone-drilling thermal biology: extract third molars for absolute indications (recurrent pericoronitis, cyst, adjacent tooth resorption) and use coronectomy for high IAN risk (IAN injury 0.59% with coronectomy vs significantly higher with full extraction; Cervera-Espert 2016 SR+MA; re-intervention rate 4.45% (Di Spirito 2025) to 5.28% (Povoa 2021), with higher odds than extraction (OR 5.38, 95% CI 1.14–25.28; Peixoto 2024)); antibiotic prophylaxis reduces dry socket and SSI risk but NNT≈25 — reserved for impacted/surgical extractions only (single preop amoxicillin 2g, Camps-Font 2024 NMA, 16 RCTs, n=2158).
 
 PRF placed in the socket improves early outcomes (pain −66%, soft-tissue healing +75%, bone fill +85% at 2–3 months) but is equivalent to natural healing by 6 months (Al-Maawi 2021 SR, 20 studies); hemostasis escalates suture+30-min gauze → oxidized cellulose/gelatin sponge (85%+ control) → tranexamic acid 5% rinse (anticoagulant/multiple-extraction cases) → fibrin sealant (70–90%); LLLT moderately reduces post-extraction pain, swelling, and trismus (Gonzalez 2025 SR+MA).
 
@@ -42,7 +42,7 @@ Deep neck infections are ~43% odontogenic (Gargava 2022), Ludwig's angina 24.66%
 
 ## 세줄요약
 
-구강외과 5축(제3대구치·IAN·관상절제술 / 발치후 PRF·dry socket / 항생제·LLLT 합병증 감소 / 지혈 / 심경부 감염·골 drilling) 33편 종합: 제3대구치는 절대 적응증(반복 치관주위염·낭종·인접치 흡수) 때 발치, IAN 고위험 시 관상절제술(Coronectomy) — IAN 손상률 0.59%(완전 발치 대비 유의 감소; Cervera-Espert 2016 SR+MA), 재수술률 5–12% 수용 가능; 항생제 예방은 dry socket·SSI 감소하나 NNT=25 → 매복·외과적 발치 한정(술전 amoxicillin 2g, Camps-Font 2024 NMA).
+구강외과 5축(제3대구치·IAN·관상절제술 / 발치후 PRF·dry socket / 항생제·LLLT 합병증 감소 / 지혈 / 심경부 감염·골 drilling) 33편 종합: 제3대구치는 절대 적응증(반복 치관주위염·낭종·인접치 흡수) 때 발치, IAN 고위험 시 관상절제술(Coronectomy) — IAN 손상률 0.59%(완전 발치 대비 유의 감소; Cervera-Espert 2016 SR+MA), 재시술률은 4.45%(Di Spirito 2025)–5.28%(Povoa 2021), 발치 대비 오즈는 높음(OR 5.38, Peixoto 2024); 항생제 예방은 dry socket·SSI 감소하나 NNT=25 → 매복·외과적 발치 한정(술전 amoxicillin 2g, Camps-Font 2024 NMA).
 
 PRF: 초기 2–3개월 통증 −66%·연조직 +75%·골충전 +85%, 6개월 이후 자연치유와 동등(Al-Maawi 2021 SR, 20편); 지혈 ladder: 봉합+거즈 → 산화셀룰로오스/젤라틴 스폰지(85%+) → 트라넥사민산 5% 양치(항응고제·다중 발치) → 피브린 실란트(70–90%).
 
@@ -54,7 +54,7 @@ PRF: 초기 2–3개월 통증 −66%·연조직 +75%·골충전 +85%, 6개월 �
 
 핵심 명제 6개:
 1. **제3대구치 적응증 — 반복 관주위염, 낭종, 인접치 흡수 절대. IAN 고위험 시 coronectomy** — Damico 2025 narrative. [확인]
-2. **Coronectomy IAN 손상률 0.59%. 완전 발치 대비 IAN·dry socket 유의 감소. 재수술률 5-12% 수용 가능** — Cervera-Espert 2016 SR+MA, Peixoto 2024 SR+MA, Povoa 2021 SR (16편 2,176례). [확인]
+2. **Coronectomy IAN 손상률 0.59%. 완전 발치 대비 IAN·dry socket 유의 감소. 재시술률 4.45–5.28%, 발치 대비 재시술 OR 5.38** — Cervera-Espert 2016 SR+MA, Peixoto 2024 SR+MA(IAN OR 0.14; 치조골염 OR 0.38은 CI가 1 포함), Di Spirito 2025, Povoa 2021 SR (16편 2,176례). [확인]
 3. **제3대구치 발치 항생제 예방 — dry socket·SSI 위험 통계적 감소 but NNT=25 (de Angelis 2025 + Camps-Font 2024 NMA). 매복·외과적 발치에 한정** — Camps-Font 2024 NMA (16 RCT 2158명). [확인]
 4. **LLLT (Low-Level Laser Therapy) 발치 후 통증·부종·trismus 유의 감소. 중등도 효과 크기** — Gonzalez 2025 SR+MA. [확인]
 5. **PRF 발치와 — 초기 2-3개월 통증 66%↓, 연조직 75%↑, 골 충전 85%↑. 6개월 이후 자연치유와 차이 없음** — Al-Maawi 2021 SR (20편). [확인]
@@ -71,10 +71,10 @@ PRF: 초기 2–3개월 통증 −66%·연조직 +75%·골충전 +85%, 6개월 �
 | [[oral-surgery/nerve-injury/sarikov-2014-ian-injury-third-molar-review]] | narrative-review (14편) | IAN 손상 0.35-8.4%. 24세 초과·수평매복·수련의 위험 |
 | [[oral-surgery/nerve-injury/li-2022-ian-position-nerve-injury-sr-ma]] | sr+ma (11편) | 설측 canal 위치 → IAN 손상 위험↑. 사전 영상평가 |
 | [[oral-surgery/nerve-injury/lee-2015-inferior-alveolar-nerve-injury-management]] | case-report | IAN 노출 → dexamethasone 국소 + prednisolone tapering → 36일째 감각 거의 회복(대조군 없음, 자연 회복과 구분 불가) |
-| [[oral-surgery/third-molar/pires-2017-late-mandibular-fracture-third-molar-sr]] | sr (124례) | 지연 골절 1-3주 내 하악각. 깊은 매복·수평·얇은 설측판 위험 |
+| [[oral-surgery/third-molar/pires-2017-late-mandibular-fracture-third-molar-sr]] | sr (124례) | 지연 골절은 대부분 술후 2–4주. 35세 초과 남성·II/III급·B/C·완전 골매복이 전형; 대체로 비변위, 비수술 치료. 과도한 골삭제가 위험 |
 | [[guillaumet-claure-2022-iatrogenic-mandibular-fracture-third-molar-sr]] | sr | 의인성 골절 0.0033-0.075%. 40-60세 남성·깊은 매복 |
 | [[oral-surgery/third-molar/cervera-espert-2016-coronectomy-mandibular-third-molar-sr]] | sr+ma (12편) | Coronectomy — IAN·dry socket 유의 감소. 치근편 2y 2mm 이동 |
-| [[oral-surgery/third-molar/peixoto-2024-coronectomy-benefits-lower-third-molar-sr-ma]] | sr+ma | IAN 고위험 — coronectomy IAN 손상↓. 재수술 5-12% |
+| [[oral-surgery/third-molar/peixoto-2024-coronectomy-benefits-lower-third-molar-sr-ma]] | sr+ma | 42편 3,095명 — coronectomy IAN 손상 OR 0.14, 재시술 OR 5.38 |
 | [[oral-surgery/third-molar/povoa-2021-coronectomy-inferior-alveolar-nerve-sr]] | sr (16편 2,176례) | Coronectomy IAN 손상 0.59%. 안전·실행 가능 대안 |
 
 **임상 ladder (제3대구치)**:
@@ -82,7 +82,7 @@ PRF: 초기 2–3개월 통증 −66%·연조직 +75%·골충전 +85%, 6개월 �
 2. **반복 관주위염·낭종·인접 흡수** → 발치 적응.
 3. **IAN 영상 평가** — CBCT 우선. canal 설측·근접 (≤ 1mm) 시 고위험.
 4. **저위험 IAN** → 완전 발치 + 표준 외과.
-5. **고위험 IAN (canal 접촉 또는 root grooving)** → Coronectomy (IAN 손상 0.59%). 재수술 5-12% 동의서.
+5. **고위험 IAN (canal 접촉 또는 root grooving)** → Coronectomy (IAN 손상 0.59%). 재시술 약 4–5%, 발치보다 높음을 동의서에 명시.
 6. **지연 골절 위험 (깊은 매복·수평·얇은 설측판·40-60세 남성)** → 6주 부드러운 식이 + monitoring.
 
 ### 축 2 — 발치 후 합병증 감소 (PRF·항생제·LLLT)
