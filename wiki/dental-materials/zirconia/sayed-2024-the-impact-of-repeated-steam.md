@@ -37,7 +37,7 @@ Steam sterilization of chairside adjustment kits (CAK) is clinically necessary b
 
 Key finding: **flash sterilization (134°C, 3 min)** preserves polishing efficacy significantly better than **standard sterilization (121°C, 15 min)**. The difference is primarily attributed to the shorter exposure duration to steam (3 vs. 15 min) rather than the higher temperature, since moisture-driven hydrolysis and oxidative degradation of the elastomeric matrix is time-dependent. The clinically unacceptable Ra threshold of 0.25 μm was crossed at 10 flash cycles and 15 standard cycles.
 
-Clinical translation: When using EVE Diacera for HTMLZ adjustment, limit flash sterilization to ≤10 cycles (manufacturer's recommendation validated with caveats). If standard sterilization is used, degrade the kit after ≤5 cycles. Surface roughness beyond 0.25 μm compromises HTMLZ translucency, promotes biofilm accumulation, and increases antagonist tooth wear.
+Clinical translation: When using EVE Diacera for HTMLZ adjustment, limit flash sterilization to ≤10 cycles (manufacturer's recommendation validated with caveats). The paper gives no separate cycle limit for standard sterilization. Surface roughness beyond 0.25 μm compromises HTMLZ translucency, promotes biofilm accumulation, and increases antagonist tooth wear.
 
 ## Key Contributions
 
