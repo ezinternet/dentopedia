@@ -21,7 +21,7 @@ text_filename: daware-2021-assessment-postoperative-discomfort-nerve-injuries.tx
 
 Prospective cohort study of 163 patients undergoing surgical extraction of impacted mandibular third molars (M3) to assess postoperative discomfort, complications, and neurosensory deficits.
 
-Transient lingual nerve injury (LNI) occurred in 4 patients (2.45% of cases; reported as 2%), resolving completely within 12 weeks, while no cases of inferior alveolar nerve paresthesia (IANP), dry socket, or postoperative infection were reported.
+Transient lingual nerve injury (LNI) occurred in 4 patients (2.45% [calc] of cases; reported as 2%), resolving completely within 12 weeks, while no cases of inferior alveolar nerve paresthesia (IANP), dry socket, or postoperative infection were reported.
 
 Although surgical extraction is a safe procedure with low long-term morbidity, adequate preoperative risk assessment and patient education regarding potential neurosensory deficits are critical.
 
@@ -29,7 +29,7 @@ Although surgical extraction is a safe procedure with low long-term morbidity, a
 
 매복 하악 제3대구치 (Mandibular Third Molar, M3) 외과적 발치를 시행한 환자 163명을 대상으로 수술 후 불편감, 합병증, 신경감각 결손을 평가한 전향적 코호트 연구임.
 
-일시적인 설신경 손상 (Lingual Nerve Injury, LNI)은 4명(2.45%, 본문 내 2%로 기술)에서 발생하여 12주 이내에 완전히 회복되었으며, 하치조신경 감각이상 (Inferior Alveolar Nerve Paresthesia, IANP)이나 건성 발치와 (Alveolar Osteitis / Dry Socket, AO), 술 후 감염 사례는 보고되지 않음.
+일시적인 설신경 손상 (Lingual Nerve Injury, LNI)은 4명(2.45% [계산], 본문 내 2%로 기술)에서 발생하여 12주 이내에 완전히 회복되었으며, 하치조신경 감각이상 (Inferior Alveolar Nerve Paresthesia, IANP)이나 건성 발치와 (Alveolar Osteitis / Dry Socket, AO), 술 후 감염 사례는 보고되지 않음.
 
 외과적 발치는 장기적인 합병증 발생률이 낮은 안전한 시술이나, 잠재적인 신경감각 저하 및 심리적 영향에 대한 철저한 사전 위험 평가와 환자 교육이 필수적임.
 
@@ -46,7 +46,7 @@ Although surgical extraction is a safe procedure with low long-term morbidity, a
 ## 2. Key Contributions
 
 * **Complication Profiling**: Establishes a prospective profile of postoperative discomfort (pain, swelling, trismus) and neurosensory disturbances following mandibular third molar (M3) surgery.
-* **Transient Neurological Deficit Quantification**: Reports a 2.45% (reported as 2%) incidence of lingual nerve injury (LNI) with 100% recovery within 12 weeks. Confirms 0% incidence of inferior alveolar nerve paresthesia (IANP) in this cohort.
+* **Transient Neurological Deficit Quantification**: Reports a 2.45% [calc] (reported as 2%) incidence of lingual nerve injury (LNI) with 100% recovery within 12 weeks. Confirms 0% incidence of inferior alveolar nerve paresthesia (IANP) in this cohort.
 * **Psychological & Life Satisfaction Correlation**: Highlights that although LNI or IANP may not heavily limit physical functions, they impose a severe negative psychological impact, higher depression levels, and reduced life satisfaction, especially in patients over 40.
 
 ## 3. Methodology and Architecture
@@ -74,7 +74,7 @@ Although surgical extraction is a safe procedure with low long-term morbidity, a
   * Mean difference in interincisal mouth opening was 8.067 mm, showing a statistically significant reduction postoperatively (p < 0.001).
   * Facial swelling measurements showed a statistically significant increase at day 7 compared to baseline (p < 0.001).
 * **Nerve Injuries**:
-  * *Lingual Nerve Injury (LNI)*: 4 patients (2.45% of 163; 2 males, 2 females). All 4 cases were temporary and resolved completely by 12 weeks.
+  * *Lingual Nerve Injury (LNI)*: 4 patients (2.45% [calc] of 163; 2 males, 2 females). All 4 cases were temporary and resolved completely by 12 weeks.
   * *Inferior Alveolar Nerve Injury (IANI)*: 0 patients (0%).
 * **Other Complications**:
   * Dry socket (AO): 0%
