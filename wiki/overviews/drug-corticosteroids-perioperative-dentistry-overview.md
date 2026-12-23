@@ -35,7 +35,7 @@ source_papers:
 > - **메틸프레드니솔론 단독 근주 RCT 2편** (Larsen 2021, Gholami 2021): 통증·부종·개구제한 전부 비유의 → SR+MA 긍정결과와 대비, 경로·용량·이질성 문제
 > - **코르티코스테로이드+NSAID 병용**: 코르티코스테로이드 단독 대비 통증·개구제한·부종 모두 추가 이점 (Buyukkurt 2006)
 > - **안전성**: 단회 주위수술기 투여 → 감염 위험 증가 없음 (RR 1.004, Dan 2010); 악교정수술(Orthognathic Surgery) 고용량 반복은 무혈성 골괴사·부신억제 위험 다름
-> - **부신위기 프로토콜**: 장기 스테로이드 복용환자(≥5 mg/일 >2주) 대수술 시 하이드로코르티손 (Hydrocortisone) 25–50 mg IV/IM 보충 (Satpathi 2024)
+> - **부신위기 프로토콜**: 장기 스테로이드 복용환자는 큰 처치 전 스테로이드 보충 여부를 담당 내과와 결정 (Satpathi 2024는 용량을 제시하지 않으며, 위키에 보충 용량을 뒷받침하는 논문이 없음)
 > - **[2026-12-23 보강] 저용량 근주와 사랑니 밖의 근거**: 술전 덱사메타손 4 mg 근주(split-mouth RCT, 60명; Tamgadge 2025)는 통증(2일 1.2 vs 2.3)·개구량(3.5 vs 2.7 cm)·부종을 함께 개선. 치주수술(SR+MA 6 RCT, 262명; Abusamak 2025)은 0–6시간 NSAID, 48시간 스테로이드가 앞서나 차이는 임상적 최소 차이 미만. 비가역적 치수염에서는 경구 덱사메타손 4 mg이 하치조신경 마취 성공률을 3.6%→39.3%로 올림(디클로페낙 21.4%, 두 약 간 차이 없음; Rodrigues 2024).
 
 ## Three-line Summary
@@ -67,7 +67,7 @@ This overview synthesizes 17 papers. The 13 in the table below are one network m
 | [[drug/analgesics/dan-2010-corticosteroid-administration-oral-orthognathic-surgery]] | SR+MA | NR | Oral surgery + orthognathic, infection safety |
 | [[drug/analgesics/singh-2023-dexamethasone-vs-methylprednisolone-third-molar-sr-ma]] | SR+MA (7 RCTs) | NR | Dexamethasone vs methylprednisolone head-to-head |
 | [[drug/analgesics/liborio-2025-methylprednisolone-third-molar-sr-ma]] | SR+MA (9 RCTs, 5 pooled) | NR | Methylprednisolone only |
-| [[drug/analgesics/satpathi-2024-corticosteroids-dentistry-review]] | Narrative review | — | Full dentistry scope, dosing reference |
+| [[drug/analgesics/satpathi-2024-corticosteroids-dentistry-review]] | Narrative review | — | Dentistry-wide indications; gives no doses |
 | [[drug/analgesics/larsen-2021-methylprednisolone-doses-split-mouth-rct]] | RCT split-mouth | 52 | MP 20/30/40 mg vs placebo |
 | [[drug/analgesics/gholami-2021-methylprednisolone-masseter-gluteal-third-molar-rct]] | RCT | 60 | MP masseter vs gluteal vs no-Rx |
 | [[drug/analgesics/bakri-2024-prednisolone-prescribing-styles-third-molar]] | RCT split-mouth | 15 | Oral prednisolone single vs 3-day taper |
@@ -178,9 +178,9 @@ Orthognathic surgery (extended/high-dose):
 - **Infection risk** (single perioperative dose): pooled RR 1.0041, P=.89 — not significant across oral surgery trials (Dan 2010). Do not withhold perioperative CS for fear of infection.
 - **Adverse effects in RCTs**: None reported across all included RCTs in Singh 2023, Libório 2025, Larsen 2021, Gholami 2021, Ibikunle 2016, Buyukkurt 2006.
 - **Wound healing**: No reports of decreased healing in either oral or orthognathic settings (Dan 2010).
-- **Adrenal crisis risk**: Patients on chronic systemic corticosteroids (≥5 mg prednisolone/day >2 weeks) — supplement with hydrocortisone (Hydrocortisone) 25–50 mg IV/IM before major dental surgery (Satpathi 2024).
+- **Adrenal crisis risk**: Patients on chronic systemic corticosteroids  — ensure adequate steroid cover before major or stressful procedures (Satpathi 2024, no dose given). No held paper supports a specific duration cut-off or hydrocortisone dose; decide with the treating physician.
 - **Orthognathic surgery high-dose**: Distinct risk profile — avascular osteonecrosis, steroid-induced psychosis, adrenal suppression (Dan 2010); not applicable to single-dose perioperative M3 context.
-- **Long-term topical CS**: Oral candidiasis risk — concurrent antifungal recommended (Satpathi 2024).
+- **Long-term topical CS**: Oral candidiasis risk — monitor for infection.
 
 ---
 
@@ -194,7 +194,7 @@ Orthognathic surgery (extended/high-dose):
 | Prednisolone | Submucosal | 40 mg | Perioperative | QoL/patient comfort (route advantage) |
 | CS + diclofenac | IM combination | Prednisolone 25 mg + diclofenac | Immediately post-op | Pain + trismus + swelling combined |
 
-*Reference: [[drug/analgesics/satpathi-2024-corticosteroids-dentistry-review]] for full dentistry-wide drug table.*
+*[[drug/analgesics/satpathi-2024-corticosteroids-dentistry-review]] lists drugs by indication only and gives no doses.*
 
 ---
 
