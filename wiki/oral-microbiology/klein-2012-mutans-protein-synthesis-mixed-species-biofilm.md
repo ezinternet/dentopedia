@@ -18,7 +18,7 @@ In vitro MudPIT shotgun proteomics study of S. mutans UA159 in three-species bio
 
 Mixed-species context significantly up-regulated glucan-synthesis proteins (GtfB, GtfC, DexA, GbpB) and acid-tolerance proteins (F1F0-ATPase/AtpD, FabM, GroEL) compared to single-species controls (P<0.05), with S. mutans shifting from minority to dominant species by 115 h post-sucrose; RT-qPCR across 4 time points corroborated the proteomic trends.
 
-This study provides the mechanistic basis explaining why interspecies context amplifies S. mutans cariogenic virulence — community signals induce both the EPS matrix assembly and acid-stress systems simultaneously, a combination not triggered in monospecies conditions.
+This study provides the mechanistic basis explaining why interspecies context amplifies S. mutans cariogenic virulence — community signals induce both the EPS matrix assembly and acid-stress systems at higher levels than in single-species biofilms.
 
 ## 세줄요약
 타액 코팅 hydroxyapatite 디스크 위 3종 바이오필름(S. mutans UA159 + A. naeslundii + S. oralis)에서 MudPIT 정량 프로테오믹스를 수행한 In vitro 연구 — S. mutans 단백질체의 최대 60% 검출; 29시간째 1% 수크로스 투여, 67·115시간에 수확.
@@ -31,7 +31,7 @@ This study provides the mechanistic basis explaining why interspecies context am
 Klein et al. applied MudPIT shotgun proteomics to characterize S. mutans UA159 protein expression during formation of 3-species biofilms (with A. naeslundii and S. oralis) on saliva-coated hydroxyapatite discs following sucrose-induced ecological challenge. The method detected up to 60% of the S. mutans proteome within biofilms. Mixed-species conditions significantly elevated glucan-synthesis (gtfB, gtfC, dexA) and glucan-binding (gbpB) proteins, as well as acid-stress adaptations (F1F0-ATPase, FabM, GroEL), compared with single-species controls. After 1% sucrose introduction at 29 h, S. oralis predominance reversed and S. mutans became dominant by 115 h. Findings were corroborated by RT-qPCR across 4 time points (n=12). This study mechanistically explains how interspecies context amplifies S. mutans cariogenic virulence.
 
 ## Key Contributions
-- First quantitative MudPIT proteomics dataset for S. mutans in an ecologically relevant 3-species biofilm model.
+- Quantitative MudPIT proteomics dataset for S. mutans in an ecologically relevant 3-species biofilm model.
 - Demonstrated that up to 60% of the S. mutans UA159 proteome is detectable in biofilms.
 - Showed mixed-species context amplifies GtfB/C-driven glucan matrix assembly and acid-tolerance mechanisms.
 - Linked sucrose introduction (1%) to ecological dominance shift from S. oralis to S. mutans by 115 h.
