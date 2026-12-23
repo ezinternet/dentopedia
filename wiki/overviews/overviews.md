@@ -2,7 +2,7 @@
 title: "종합 — overviews"
 authors: navigation
 year: 2026
-date: 2026-12-18
+date: 2026-12-23
 doi: N/A
 source: navigation
 category: overviews
@@ -15,20 +15,20 @@ tags: [navigation, category-index, overviews]
 > [!summary] 한국어 핵심요약
 > - **분야**: 종합
 > - **범위**: Synthesis pages spanning multiple categories
-> - **수록 논문**: 410편
+> - **수록 논문**: 411편
 
 ## Three-line Summary
 
 **Scope**: Synthesis pages spanning multiple categories
-**Indexed papers**: 410 papers in `wiki/overviews/`.
+**Indexed papers**: 411 papers in `wiki/overviews/`.
 
 ## 세줄요약
 
 **분야**: 종합
-**수록 논문**: 410편
+**수록 논문**: 411편
 **하위 카테고리**: 없음
 
-## Papers in this Category (410)
+## Papers in this Category (411)
 
 | Paper |
 |---|
@@ -277,6 +277,7 @@ tags: [navigation, category-index, overviews]
 | [[odontogenic-maxillary-sinusitis-overview|Overview: Odontogenic Maxillary Sinusitis (OMS) — Diagnosis → Source Control → FESS Sequencing → OAF Closure]] |
 | [[open-healing-arp-technique-variables-overview|Open-Healing 치조제 보존술(ARP) — 술기 변수(판막·봉합·막·압축력) vs 큰 그림 종합]] |
 | [[opmd-malignant-transformation-risk-stratification-overview|구강잠재악성질환 (OPMD) 악성전환 위험 층화 — 병소 유형별 종합]] |
+| [[oral-actinomycosis-infection-overview|구강·악안면 방선균 감염증(Actinomycosis) 종합: 네 가지 임상형, 조직검사 중심 진단, 형태별 치료기간]] |
 | [[oral-frailty-geriatric-synthesis|구강노쇠(Oral Frailty) 종합 — 측정 가능한·가역적 노년 증후군]] |
 | [[oral-hygiene-instruction-overview|Oral Hygiene Instruction Overview]] |
 | [[oral-immune-mediated-mucosal-disease-overview|구강 면역매개성 점막질환 — 천포창·유천포창·탈락성 치은염·다형홍반·GvHD·SLE 종합]] |
