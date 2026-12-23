@@ -55,7 +55,7 @@ tags: [navigation, category-index, irrigation]
 | [[lim-2020-qmix-antibacterial-e-faecalis-sr|Antibacterial effect of QMix on Enterococcus faecalis: a systematic review]] |
 | [[llena-2020-outcome-root-canal-treatments-provided|Outcome of Root Canal Treatments Provided by Endodontic Postgraduate Students. A Retrospective Study]] |
 | [[marques-2025-irrigation-protocols-coronal-dentin-composition|Advancing Adhesive Strategies for Endodontically Treated Teeth—Part I: Impact of Endodontic Irrigation Protocols on the Chemical Composition and Structural Integrity of Coronal Dentin]] |
-| [[mohammadi-2019-smear-layer-irrigants-review|Smear Layer Removing Ability of Root Canal Irrigants: A Literature Review]] |
+| [[mohammadi-2019-smear-layer-irrigants-review|Smear Layer Removing Ability of Root Canal Irrigation Solutions: A Review]] |
 | [[nascimento-2015-gel-formulations-residues-dentinal-walls-sem-eds|Residues of different gel formulations on dentinal walls: A SEM/EDS analysis]] |
 | [[ordinola-zapata-2022-intracanal-medicaments-status-directions|Present status and future directions of intracanal medicaments]] |
 | [[orozco-gallego-2025-irrigation-protocols-endodontic-umbrella|Effectiveness of Irrigation Protocols in Endodontic Therapy: An Umbrella Review]] |
