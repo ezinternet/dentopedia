@@ -24,7 +24,7 @@ SR+MA with trial sequential analysis (TSA; 7 RCT-level studies) comparing alveol
 
 Graft + resorbable membrane significantly reduced horizontal ridge width loss by 2.19 mm (95% CI −2.67 to −1.71) and vertical height loss by 1.72 mm (95% CI −2.14 to −1.30); TSA confirmed the evidence base has crossed the required information size, validating the conclusion despite high heterogeneity.
 
-These ~2 mm horizontal and ~1.7 mm vertical preservation benefits are now the standard clinical expectation for grafted ARP; TSA redirects future research from overall efficacy confirmation to graft-membrane optimization.
+These ~2 mm horizontal and ~1.7 mm vertical preservation benefits summarize the expected benefit of grafted ARP; TSA redirects future research from overall efficacy confirmation to graft-membrane optimization.
 
 ## 세줄요약
 
@@ -32,13 +32,13 @@ These ~2 mm horizontal and ~1.7 mm vertical preservation benefits are now the st
 
 이식재+흡수성막 조합: 수평 치조제 폭 흡수 2.19 mm (95% CI −2.67 to −1.71) + 수직 높이 흡수 1.72 mm (95% CI −2.14 to −1.30) 유의 감소; TSA 결론 — 이질성에도 불구하고 필요 정보 규모 충족으로 근거 충분.
 
-~2 mm 수평·~1.7 mm 수직 보존 효과가 임상 기대치 표준이 됨; TSA는 추후 연구 방향을 전체 효능 확인에서 이식재·막 조합 최적화로 전환할 것을 권고.
+~2 mm 수평·~1.7 mm 수직 보존 효과가 기대 이득의 요약치; TSA는 추후 연구 방향을 전체 효능 확인에서 이식재·막 조합 최적화로 전환할 것을 권고.
 
 ## Summary
 This systematic review, meta-analysis, and trial sequential analysis evaluated alveolar ridge preservation (ARP) using allogenic/xenogenic bone graft combined with a resorbable membrane versus spontaneous healing after extraction. Across 7 studies, the combination significantly reduced horizontal ridge width reduction by 2.19 mm (95% CI −2.67 to −1.71) and vertical ridge height reduction by 1.72 mm (95% CI −2.14 to −1.30). TSA confirmed that the body of evidence has reached the required information size to validate this benefit despite substantial heterogeneity in graft and membrane choices.
 
 ## Key Contributions
-- Among the first ARP meta-analyses to apply TSA, providing power-adjusted evidence sufficiency rather than relying on pooled P-values alone.
+- Applies TSA to ARP, providing power-adjusted evidence sufficiency rather than relying on pooled P-values alone.
 - Establishes ~2 mm horizontal and ~1.7 mm vertical preservation benefit as a clinically usable expectation.
 - Concludes that further RCTs are not strictly necessary to confirm overall efficacy, redirecting research toward graft × membrane optimization.
 
