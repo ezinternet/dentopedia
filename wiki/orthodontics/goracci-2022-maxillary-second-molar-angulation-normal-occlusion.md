@@ -81,7 +81,7 @@ Preadjusted appliance (straight-wire) brackets encode tip and torque prescriptio
 2. The **magnitude** of the discrepancy (∼19° difference in tip) is clinically large.
 3. **Torque prescription** also differs, though by a smaller margin (∼2.6°).
 
-These findings imply that if brackets are programmed to Andrews' values, the upper second molar may need additional first-order (tip) adjustment during treatment to achieve a naturally occurring final position.
+These findings imply that if brackets are programmed to Andrews' values, the upper second molar may need additional second-order (tip) adjustment during treatment to achieve a naturally occurring final position.
 
 ## Limitations
 
