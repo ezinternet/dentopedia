@@ -11,7 +11,7 @@ source_collection: external
 
 ## Three-line Summary
 
-후향적연구(n=91, 평균 7.8년): 리튬디실리케이트 생존율 96.8% vs 간접레진 84.9%
+후향적연구(환자 91명·수복물 198개, 평균 7.8년): 리튬디실리케이트 생존율 96.8% vs 간접레진 84.9%
 
 연간실패율 LidiSi 0.2% vs RBC 1.0%
 
@@ -19,7 +19,7 @@ source_collection: external
 
 ## 세줄요약
 
-후향적연구(n=91, 평균 7.8년): 리튬디실리케이트 생존율 96.8% vs 간접레진 84.9%
+후향적연구(환자 91명·수복물 198개, 평균 7.8년): 리튬디실리케이트 생존율 96.8% vs 간접레진 84.9%
 
 연간실패율 LidiSi 0.2% vs RBC 1.0%
 
@@ -39,17 +39,17 @@ source_collection: external
 - Annual failure rate: LidiSi 0.2%, RBC 1.0%
 - Both >98% survival at 6 years; RBC dropped to 60% by year 15
 - Failure causes: secondary caries, fracture, endodontic complication
-- LidiSi additional failure: tooth fracture; RBC: marginal discoloration
+- LidiSi only: tooth fracture (1); RBC only: marginal gap (4), loss of retention (1)
 
 ## 3. Methodology and Architecture
-Retrospective evaluation (n=91) of lithium disilicate (LidiSi) vs resin-based composite (RBC) inlay/onlay/overlay restorations placed 2007-2017. Mean observation 7.8±3.3 years. LidiSi survival 96.8% vs RBC 84.9%; annual failure rate 0.2% vs 1.0%. LidiSi survival remained >95% through 15 years while RBC dropped to 60%. Failure causes: secondary caries, fracture, endodontic complication. Modified USPHS criteria; Kaplan-Meier analysis.
+Retrospective evaluation (91 patients, 198 restorations) of lithium disilicate (LidiSi) vs resin-based composite (RBC) inlay/onlay/overlay restorations placed 2007-2017. Mean observation 7.8±3.3 years. LidiSi survival 96.8% vs RBC 84.9%; annual failure rate 0.2% vs 1.0%. RBC survival dropped to 60% at the end of year 15. Failure causes: secondary caries, fracture, endodontic complication. Modified USPHS criteria; Kaplan-Meier analysis.
 
 ## 4. Key Results and Benchmarks
 - LidiSi 96.8% survival vs RBC 84.9% at 7.8 years (p<0.05)
 - Annual failure rate: LidiSi 0.2%, RBC 1.0%
 - Both >98% survival at 6 years; RBC dropped to 60% by year 15
 - Failure causes: secondary caries, fracture, endodontic complication
-- LidiSi additional failure: tooth fracture; RBC: marginal discoloration
+- LidiSi only: tooth fracture (1); RBC only: marginal gap (4), loss of retention (1)
 
 ## 5. Limitations and Future Work
 See wiki page for detailed analysis.
