@@ -3,7 +3,7 @@ title: "Pain Prevalence and Severity before, during, and after Root Canal Treatm
 authors: Pak JG, White SN
 year: 2011
 date: 2011-01-01
-doi: 10.1016/j.joen.2011.01.016
+doi: 10.1016/j.joen.2010.12.016
 source: pak-2011-root-canal-pain-prevalence-severity.md
 category: [endodontics]
 evidence_level: sr+ma
