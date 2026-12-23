@@ -45,6 +45,8 @@ Schropp et al. (2003, Int J Periodontics Restorative Dent) is the foundational 1
 - Outcomes: buccolingual width, vertical mid-buccal height, soft-tissue contour.
 
 ## Results
+> **Source note**: only the abstract is held. It confirms 46 patients, 12 months and that major changes occur within the first year; the ~50% and two-thirds figures come from the full text and could not be checked here.
+
 - Buccolingual ridge width: ~50% reduction over 12 months.
 - ~Two-thirds of total horizontal resorption within the first 3 months.
 - Vertical mid-buccal change: smaller in magnitude but measurable.
