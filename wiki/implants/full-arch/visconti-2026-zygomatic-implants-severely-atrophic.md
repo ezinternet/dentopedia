@@ -20,7 +20,7 @@ relations:
 Cochrane SR (2 RCTs, 3yr): zygomatic implants probably reduce implant failures and time to rehabilitation vs bone-grafted conventional implants (1.3 vs 444 days), but probably increase complication rate (~80% vs ~50%).
 
 ## 한줄요약
-코크란 SR (RCT 2편, 3년): 지그마 임플란트 (Zygomatic Implant)는 골이식 통상 임플란트 대비 임플란트 실패 감소 및 재활 기간 대폭 단축(1.3일 vs 444일), 합병증은 약 4.5배 증가.
+코크란 SR (RCT 2편, 3년): 지그마 임플란트 (Zygomatic Implant)는 골이식 통상 임플란트 대비 임플란트 실패 감소 및 재활 기간 대폭 단축(1.3일 vs 444일), 합병증 증가(약 80% vs 50%, OR 4.53).
 
 ## Three-line Summary
 
@@ -28,7 +28,7 @@ Visconti et al. (2026) published the fourth update of the Cochrane systematic re
 
 Zygomatic implants probably reduce implant failures versus grafted conventional implants (OR 0.23; moderate certainty) and dramatically shorten time to rehabilitation (1.3 days vs 444 days; moderate certainty). However, zygomatic implants also probably increase complications (OR 4.53; ~80% vs ~50%; moderate certainty). No clinically important difference was found between piezoelectric and rotary drilling for zygomatic site preparation, though rotary was moderately faster (9 minutes less operative time).
 
-The near-halving of implant failure rates and the elimination of an extended grafting timeline represent meaningful clinical advantages, balanced against a substantially higher complication burden that clinicians and patients must weigh in treatment planning. The evidence base remains limited to 2 small RCTs with serious imprecision, and longer-term follow-up with larger RCTs is needed.
+The lower odds of implant failure and the elimination of an extended grafting timeline represent meaningful clinical advantages, balanced against a substantially higher complication burden that clinicians and patients must weigh in treatment planning. The evidence base remains limited to 2 small RCTs with serious imprecision, and longer-term follow-up with larger RCTs is needed.
 
 ## 세줄요약
 
