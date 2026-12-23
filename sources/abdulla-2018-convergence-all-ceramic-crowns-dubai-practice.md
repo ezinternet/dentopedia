@@ -46,7 +46,7 @@ Dubai private-practice convergence angles mirror overpreparation patterns report
 
 ## 4. Key Results and Benchmarks
 - Mean MD convergence angle: 24.6° (SD 11.8°)
-- Mean BL convergence angle: 32.6° (SD ≈11.8°)
+- Mean BL convergence angle: 32.6° (SD 15.3°); overall mean 28.6°
 - Both substantially exceed:
   - Shillingburg ideal 6°
   - Realistic 10-22° range (per Tiu 2015 SR)
