@@ -16,7 +16,7 @@ Landmark animal study (12 mongrel dogs, mandibular 3rd/4th premolar distal roots
 
 Buccal bone loss was significantly greater than lingual loss at all time points; phase 1: bundle bone resorption (buccal crest loses height rapidly); phase 2: external surface osteoclast activity on buccal and lingual walls.
 
-Buccal ridge resorption after extraction is biologically inevitable — immediate implant placement alone cannot prevent it — providing the mechanistic rationale for alveolar ridge preservation.
+Buccal ridge resorption after extraction is biologically inevitable, which provides the rationale for alveolar ridge preservation.
 
 ## 세줄요약
 
@@ -24,7 +24,7 @@ Buccal ridge resorption after extraction is biologically inevitable — immediat
 
 순측골 소실이 설측보다 모든 시점에서 현저히 크고; 1단계: bundle bone 흡수(순측 치조정 수직 급감); 2단계: 골벽 외측면 파골세포 흡수(수평·수직 추가 감소).
 
-발치 후 순측골 흡수는 생물학적으로 불가피 — 즉시식립만으로 예방 불가 — 발치와 보존술의 근거 기반 landmark 논문.
+발치 후 순측골 흡수는 생물학적으로 불가피 — 발치와 보존술의 근거 기반 landmark 논문.
 
 ## 1. Document Information
 - **Journal**: Journal of Clinical Periodontology 2005;32:212-218
@@ -58,7 +58,7 @@ Buccal ridge resorption after extraction is biologically inevitable — immediat
 - **8주**: 순측골 높이가 설측 대비 유의하게 낮음; 두 단계 흡수 완료
 
 ## 5. Clinical Implications
-- 발치 후 순측골 소실은 생물학적으로 불가피 → 즉시식립만으로 예방 불가
+- 발치 후 순측골 소실은 생물학적으로 불가피 → 즉시식립의 예방 효과는 이 연구의 평가 대상이 아님
 - 순측 치조정 보존을 위해 발치와 보존술 필요
 - 박벽형(thin-wall)에서 Phase 1 소실이 더욱 극심
 
