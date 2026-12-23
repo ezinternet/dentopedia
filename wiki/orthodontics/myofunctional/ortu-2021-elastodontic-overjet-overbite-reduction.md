@@ -44,7 +44,7 @@ Clinically: in mixed-dentition Class II children, removable elastodontic applian
 
 ## Key Contributions
 
-- First head-to-head clinical comparison of EQ Series II (Eptamed) vs Occlus-o-Guide (Sweden & Martina) for OJ/OB reduction in growing Class II patients.
+- Head-to-head clinical comparison of EQ Series II (Eptamed) vs Occlus-o-Guide (Sweden & Martina) for OJ/OB reduction in growing Class II patients.
 - Outcome assessment by **digital 3D model superimposition** (iTero scan of plaster casts) rather than manual caliper measurement.
 - Shows elastodontic device **brand/design affects correction magnitude** — the EQ Series II achieved significantly greater OJ and OB reduction at 12 months.
 - Reinforces elastodontic appliances as low-burden interceptive tools (overnight wear, fewer check-ups, lower microbiota impact than fixed appliances) acting on the neuromuscular/stomatognathic system.
