@@ -35,7 +35,7 @@ This in-vitro study compared surface roughness (Ra) of monolithic zirconia (Cera
 
 ## Key Contributions
 
-1. Quantitative Ra comparison: OptraFine (0.47 μm) ≈ eZr (0.49 μm) < glazed control (0.53 μm) < roughened+glazed (0.59 μm) << unpolished roughened (1.24 μm)
+1. Quantitative Ra comparison: OptraFine (0.47 μm) ≈ eZr (0.49 μm) < glazed control (0.53 μm) < roughened+glazed (0.59 μm) << unpolished roughened (1.24 μm) [calc]
 2. No statistically significant difference between the two polishing kits (one-way ANOVA, post hoc, P < 0.05)
 3. SEM showed OptraFine produces smoother, more regular surface morphology with fewer striations vs eZr
 4. Both polishing systems achieve Ra values below the glazed control and significantly below the unpolished roughened baseline
@@ -58,7 +58,7 @@ This in-vitro study compared surface roughness (Ra) of monolithic zirconia (Cera
 
 | Group | Treatment | Ra (μm) |
 |---|---|---|
-| Group 1 | Roughened, unpolished | 1.24 |
+| Group 1 | Roughened, unpolished | 1.24 [calc] |
 | Group 2 | Glazed (positive control) | 0.53 |
 | Group 3 | Roughened + eZr | 0.49 |
 | Group 4 | Roughened + OptraFine | 0.47 |
