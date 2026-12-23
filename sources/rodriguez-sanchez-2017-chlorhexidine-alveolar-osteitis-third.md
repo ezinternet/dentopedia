@@ -5,9 +5,10 @@ year: 2017
 doi: 10.1016/j.joms.2017.01.002
 pmid: "28189661"
 category: [oral-surgery]
-source_collection: external
-pdf_path: /Users/oracleneo/llm-wiki/papers/rodriguez-sanchez-2017-chlorhexidine-alveolar-osteitis-third.txt
-pdf_filename: rodriguez-sanchez-2017-chlorhexidine-alveolar-osteitis-third.txt
+source_collection: pubmed-text
+text_path: /Users/oracleneo/llm-wiki/papers/rodriguez-sanchez-2017-chlorhexidine-alveolar-osteitis-third.txt
+text_filename: rodriguez-sanchez-2017-chlorhexidine-alveolar-osteitis-third.txt
+full_text: false
 ---
 
 ## Why Ingested
@@ -20,7 +21,7 @@ SR+MA (18 RCTs (23 publications), 2,824 extractions) — CHX in any formulation/
 
 gel slightly more efficacious than rinse (RR 0.47 vs 0.58).
 
-(incomplete)
+The overall RR of 0.53 (95% CI 0.45–0.62) corresponds to an NNT of 8 (95% CI 7–11), with low heterogeneity (I²=9.3%) and no excess adverse reactions versus placebo.
 
 ## 세줄요약
 
@@ -28,7 +29,7 @@ SR+MA (RCT 18편(논문 23편), 2,824 발치) — CHX는 제형·농도에 무�
 
 겔이 가글보다 약간 우수 (RR 0.47 vs 0.58).
 
-(incomplete)
+전체 RR 0.53(95% CI 0.45–0.62), NNT 8(95% CI 7–11); 이질성은 낮고(I²=9.3%) 이상반응은 위약보다 많지 않았음.
 
 ## 1. Document Information
 
@@ -43,7 +44,7 @@ SR+MA (RCT 18편(논문 23편), 2,824 발치) — CHX는 제형·농도에 무�
 
 1. **CHX AO 예방 효과**: RR 0.53 (95% CI 0.45–0.62; p<0.0001); NNT = 8 (CI 7–11)
 2. **제형 비교**: 겔 RR 0.47 (CI 0.37–0.60) vs 가글 RR 0.58 (CI 0.47–0.71) — 겔이 약간 우수
-3. **어떤 제형·농도·용법도 유효**: 농도 or 적용 regimen에 무관하게 효과 확인
+3. **어떤 제형·농도·용법도 유효**: 저자 결론은 "any formulation, concentration, or regimen"
 4. **이상반응**: CHX와 위약 간 유해반응 비율 차이 없음
 5. **이질성 낮음**: I² = 9.3% (p=0.336)
 
@@ -63,13 +64,12 @@ SR+MA (RCT 18편(논문 23편), 2,824 발치) — CHX는 제형·농도에 무�
 | CHX gel | 0.47 | 0.37–0.60 |
 
 - NNT = 8 (발치 8건 중 1건 AO 예방)
-- 기저 AO 발생률 약 20–30% 감소
 
 ## 5. Limitations and Future Work
 
 - 1979–2015 연구 포함 — 조기 연구 방법론적 다양성 높음
-- 농도별 서브그룹 분석 없음 (모든 농도 풀링)
-- 겔 vs 가글 간 직접 비교 RCT 필요
+- 초록만 확보 — 농도별 세부 결과는 확인 불가
+- 겔과 가글의 차이는 초록에서 "no relevant differences"(결과)와 "moderately more efficacious"(결론)로 달리 표현됨
 
 ## 6. Related Work
 
