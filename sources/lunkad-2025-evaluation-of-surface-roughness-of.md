@@ -15,17 +15,17 @@ text_filename: lunkad-2025-evaluation-of-surface-roughness-of.txt
 
 ## Why Ingested
 
-다층형 단일체 지르코니아 (Multilayered Monolithic Zirconia, MMLZ) 의 표면조도 (Surface Roughness, Ra) 에 대한 반복 멸균 주기의 영향을 3종 연마 시스템 비교로 정량화한 in vitro 연구. 의장 추천 시스템(EVE Diacera, SS White)과 범용 시스템(Ultradent Jiffy) 의 임상 허용 기준 충족 여부와 멸균 주기별 효능 변화를 직접 비교한 최초 연구. 플래시 고압증기멸균 10주기 후에도 임상 허용 범위(Ra < 0.5 μm) 내 유지됨을 확인.
+다층형 단일체 지르코니아 (Multilayered Monolithic Zirconia, MMLZ) 의 표면조도 (Surface Roughness, Ra) 에 대한 반복 멸균 주기의 영향을 3종 연마 시스템 비교로 정량화한 in vitro 연구. 의장 추천 시스템(EVE Diacera, SS White)과 범용 시스템(Ultradent Jiffy) 의 임상 허용 기준 충족 여부와 멸균 주기별 효능 변화를 직접 비교한 연구. 플래시 고압증기멸균 10주기 후에도 임상 허용 범위(Ra < 0.5 μm) 내 유지됨을 확인.
 
 → [[dental-materials/zirconia/lunkad-2025-evaluation-of-surface-roughness-of]]
 
 ## Three-line Summary
 
-This in vitro study compared the effect of up to 10 flash sterilization cycles on the surface roughness of multilayered monolithic zirconia (MMLZ) specimens polished with three commercial polishing kits: EVE Diacera, SS White, and Ultradent Jiffy. All three systems produced clinically acceptable surface roughness (Ra ≤ 0.0325 μm) after 10 autoclave cycles, with no statistically significant differences within any single polishing system across cycles. The study supports reuse of polishing kits through the manufacturer-recommended maximum of 10 flash sterilization cycles without meaningful loss of polishing efficiency.
+This in vitro study compared the effect of up to 10 flash sterilization cycles on the surface roughness of multilayered monolithic zirconia (MMLZ) specimens polished with three commercial polishing kits: EVE Diacera, SS White, and Ultradent Jiffy. All three systems produced clinically acceptable surface roughness after 10 autoclave cycles (polished medians 0.023–0.025 μm; glazed control 0.0325 μm); within each system, roughness did not change significantly across cycles except for an EVE Diacera increase at cycle 5 (P=0.0009). The study supports reuse of polishing kits through the manufacturer-recommended maximum of 10 flash sterilization cycles without meaningful loss of polishing efficiency.
 
 ## 세줄요약
 
-다층형 단일체 지르코니아 (MMLZ) 시편 100개를 3종 연마 시스템(EVE Diacera, SS White, Ultradent Jiffy)으로 연마한 후 플래시 고압증기멸균 1·5·10주기에 따른 표면조도 변화를 비교한 in vitro 연구. 세 시스템 모두 10주기 멸균 후에도 임상 허용 기준(Ra < 0.5 μm) 충족(최고값 Ra 0.0325 μm). 각 시스템 내 주기별 표면조도 차이는 통계적 유의성 없음 — 제조사 권장 최대 10주기 재사용 가이드라인 지지.
+다층형 단일체 지르코니아 (MMLZ) 시편 100개를 3종 연마 시스템(EVE Diacera, SS White, Ultradent Jiffy)으로 연마한 후 플래시 고압증기멸균 1·5·10주기에 따른 표면조도 변화를 비교한 in vitro 연구. 세 시스템 모두 10주기 멸균 후에도 임상 허용 기준(Ra < 0.5 μm) 충족(10주기 후 중앙값 0.023–0.025 μm, 글레이징 대조군 0.0325 μm). 각 시스템 내 주기별 표면조도 차이는 EVE Diacera의 5주기 증가(P=0.0009)를 제외하면 유의하지 않음 — 제조사 권장 최대 10주기 재사용 가이드라인 지지.
 
 ## Document Information
 
@@ -37,7 +37,7 @@ This in vitro study compared the effect of up to 10 flash sterilization cycles o
 
 ## Key Contributions
 
-1. **First study comparing sterilization-cycle effects on three commercial MMLZ polishing kits** — EVE Diacera (manufacturer-recommended), SS White (manufacturer-recommended), and Ultradent Jiffy (generic/universal).
+1. **Comparison of sterilization-cycle effects on three commercial MMLZ polishing kits** — EVE Diacera (manufacturer-recommended), SS White (manufacturer-recommended), and Ultradent Jiffy (generic/universal).
 2. **All polishing systems maintained clinically acceptable Ra after 10 flash sterilization cycles** — Ra values ranged from 0.022–0.0325 μm, well below the 0.5 μm clinical threshold.
 3. **Polished surfaces smoother than glazed controls** — control glazed group had highest Ra (0.0325 μm vs. all polished groups), contradicting the assumption that glazing is superior.
 4. **No cross-system significant differences post-autoclaving** — generic Ultradent Jiffy performed comparably to manufacturer-recommended systems across all sterilization cycles.
