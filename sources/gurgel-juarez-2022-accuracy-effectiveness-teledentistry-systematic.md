@@ -44,7 +44,7 @@ Umbrella review (review of 6 SRs, >7,000 participants, 30 primary studies of int
 
 ## 2. Key Contributions
 
-- First umbrella synthesis (review of SRs) quantifying the **accuracy and effectiveness of teledentistry** vs in-person consultation across screening, diagnosis, and therapeutic management in children and adults.
+- Umbrella synthesis (review of SRs) quantifying the **accuracy and effectiveness of teledentistry** vs in-person consultation across screening, diagnosis, and therapeutic management in children and adults.
 - Establishes that teledentistry is **effective for dental referrals, treatment planning, and treatment monitoring** — the core service-delivery use cases for practice management.
 - Identifies the **most feasible practical configuration**: asynchronous (store-and-forward) communication + smartphone image capture for routine implementation.
 - Maps the evidence's concentration in **paediatrics and oral medicine** and flags a critical gap: no treatment-efficacy data and low methodological quality of the underlying SRs.
