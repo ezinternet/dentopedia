@@ -21,7 +21,7 @@ Prospective study (n=320 enrolled, 200 completed, 2-year follow-up, Basrah Iraq,
 
 Sustained pain reduction was demonstrated at 2 years (pain score 7.99 → 3.87); younger age (26–35 yr), higher income, and higher education predicted better early response at 8 weeks, but the income and education differences decreased by 2 years.
 
-The 37.5% loss to follow-up and the lack of a control group limit the finding. (abstract-only)
+The 37.5% [calc] loss to follow-up and the lack of a control group limit the finding. (abstract-only)
 
 ## 세줄요약
 
@@ -29,7 +29,7 @@ The 37.5% loss to follow-up and the lack of a control group limit the finding. (
 
 줄2: 2년 시점까지 통증 지속 감소(통증 점수 7.99→3.87); 초기 반응(8주)은 연령 26~35세·고소득·고학력에서 유리하였으나 2년 시점에는 소득·학력에 따른 차이가 줄어듦.
 
-줄3: 37.5% 탈락률이 한계이나, 인구학적 동질화 장기 결과는 초기 반응 불량 환자에 대한 상담에 중요한 임상 함의. (초록만)
+줄3: 37.5% [계산] 탈락률이 한계이나, 인구학적 동질화 장기 결과는 초기 반응 불량 환자에 대한 상담에 중요한 임상 함의. (초록만)
 
 ## Summary
 
@@ -37,7 +37,7 @@ This prospective study from Basrah, Iraq reports a 2-year follow-up of botulinum
 
 The study also contributes a rarely reported clinical finding: while demographic and socioeconomic factors (younger age, higher income, higher education) predict better **early** pain response (at 8 weeks), these advantages disappear by the 2-year assessment — long-term outcomes appear demographically equitable. This has clinical implications for counseling patients who initially respond less well.
 
-The high dropout rate (37.5% did not complete) is a limitation that could introduce selection bias toward patients with better outcomes.
+The high dropout rate (37.5% [calc] did not complete) is a limitation that could introduce selection bias toward patients with better outcomes.
 
 ## Key Contributions
 
