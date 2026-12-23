@@ -18,7 +18,7 @@ tags: [iti-classification, type1-4, immediate-implant, esthetic-outcome, surviva
 
 ITI 4th consensus systematic review (91 studies, Int J Oral Maxillofac Implants 2009 Suppl) evaluating clinical and esthetic outcomes of implants in post-extraction sites across timing types (Type 1–4).
 
-Survival exceeded 95% across all timing types; Type 1 (immediate) showed frequent midfacial mucosal recession — the three key esthetic risk factors were thin tissue biotype, facial implant malposition, and thin/damaged buccal wall.
+Most studies reported survival above 95%, with similar rates for Type 1 and Type 2; Type 1 (immediate) showed frequent midfacial mucosal recession — the three key esthetic risk factors were thin tissue biotype, facial implant malposition, and thin/damaged buccal wall.
 
 Type 2 (early, 4–8 weeks) is more esthetically predictable than Type 1; strict Type 1 case selection (intact facial wall + thick biotype + ideal position) substantially reduces but does not eliminate recession risk.
 
@@ -26,12 +26,12 @@ Type 2 (early, 4–8 weeks) is more esthetically predictable than Type 1; strict
 
 ITI 4차 컨센서스 SR (91편, Int J Oral Maxillofac Implants 2009 Suppl, Chen & Buser): 발치 후 임플란트 식립 시기별(Type 1–4) 임상·심미 결과 종합.
 
-모든 식립 시기 생존율 >95%; Type 1(즉시)에서 순측 점막 퇴축 빈번 — 3대 심미 위험인자: 얇은 생체형·협측 오식립·얇거나 손상된 협측골.
+대부분의 연구가 생존율 95% 초과를 보고했고 Type 1과 Type 2가 비슷했다; Type 1(즉시)에서 순측 점막 퇴축 빈번 — 3대 심미 위험인자: 얇은 생체형·협측 오식립·얇거나 손상된 협측골.
 
 Type 2 조기 식립이 심미적으로 더 예측가능 — Type 1은 엄격한 선택 기준(온전한 협측벽·두꺼운 생체형·이상적 위치) 충족 시에만 권고.
 
 ## Summary
-ITI 4차 컨센서스 체계적 고찰(91개 연구). 즉시(Type 1)·조기(Type 2/3) 모두 생존율 >95%. **Type 1에서 순측 점막 퇴축 빈번** — 얇은 생물형·순측 오식립·손상된 순측골이 3대 위험인자. Type 2가 심미적으로 더 예측 가능.
+ITI 4차 컨센서스 체계적 고찰(91개 연구). 대부분의 연구에서 생존율 >95%(Type 1과 Type 2 유사). **Type 1에서 순측 점막 퇴축 빈번** — 얇은 생물형·순측 오식립·손상된 순측골이 3대 위험인자. Type 2·3은 Type 1보다 퇴축 빈도가 낮다. 골증대는 Type 1–3이 Type 4보다 성공적이었다.
 
 ## ITI Type 1–4 Classification
 
@@ -46,10 +46,10 @@ ITI 4차 컨센서스 체계적 고찰(91개 연구). 즉시(Type 1)·조기(Typ
 
 | 타입 | 생존율 | 퇴축 빈도 |
 |---|---|---|
-| Type 1 (즉시) | >95% | **빈번** |
-| Type 2 (조기) | >95% | 낮음 |
-| Type 3 (조기) | >95% | 낮음 |
-| Type 4 (지연) | >95% | 낮음 |
+| Type 1 (즉시) | 대부분의 연구 >95% | **빈번** |
+| Type 2 (조기) | Type 1과 유사 | 낮음 |
+| Type 3 (조기) | 시기별 수치 없음 | 낮음 |
+| Type 4 (지연) | 시기별 수치 없음 | 비교 결론 없음 |
 
 ### Type 1 위험인자 3대 요소
 1. **Thin tissue biotype** (얇은 연조직 생물형)
