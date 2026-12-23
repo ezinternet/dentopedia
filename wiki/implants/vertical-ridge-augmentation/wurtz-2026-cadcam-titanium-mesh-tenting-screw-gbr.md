@@ -63,7 +63,7 @@ Both groups achieved comparable vertical and horizontal bone gain at 6 months (p
 
 ## Results
 
-**6-month bone gain (mean ± SD):**
+**Bone height and width at 6 months (mean ± SD; absolute dimensions, not gain):**
 
 | Site | Tent-pole H | Ti-mesh H | Tent-pole W | Ti-mesh W |
 |---|---|---|---|---|
