@@ -48,7 +48,7 @@ PubMed 문헌 비평적 고찰(1978–2020, 426편 스크리닝 → 111편 관�
 
 - Systematically catalogs 30 distinct nonendodontic ("nonodontogenic" in the title sense of not arising from pulp/periapical infection) pathological entities across five groups: primary malignant tumors, metastatic tumors, noninflammatory odontogenic lesions (cysts + tumors), nonodontogenic cysts, bone-related lesions, and anatomic defects — all reported in the literature as clinically/radiographically mimicking endodontic periapical lesions.
 - Quantifies how often each clinical parameter (pain, swelling, pulp vitality) is present or absent across the 30 entities, showing none of them reliably discriminates endodontic from nonendodontic origin on its own.
-- Highlights pulp sensibility/vitality testing as the single most useful (though imperfect) discriminator: a nonendodontic lesion overlying a tooth with a **positive** pulp response should raise strong suspicion of a nonendodontic process, since inflammatory endodontic lesions require pulp necrosis.
+- Shows that pulp sensibility/vitality testing is limited: negative in 13 of 19 nonendodontic entities with data (68.4%), positive in 6 (31.6%). A positive response is atypical for endodontic disease (wiki interpretation); a negative one does not exclude a nonendodontic lesion.
 - Proposes a diagnostic flowchart (Figure 1) summarizing which nonendodontic entities present as apical-periodontitis-like vs abscess-like radiolucencies.
 
 ## 3. Methodology and Architecture
