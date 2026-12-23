@@ -1,6 +1,6 @@
 ---
 title: "Reasons for Failure of CAD/CAM Restorations in Clinical Studies: A Systematic Review and Meta-analysis"
-authors: Ali, et al.
+authors: Stephan Lampl, Deepa Gurunathan, Jogikalmat Krithikadatta, Deepak Mehta, Desigar Moodley
 year: 2023
 doi: 10.5005/jp-journals-10024-3472
 category: ['dental-materials']
@@ -11,23 +11,25 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA of clinical studies (PubMed/Embase) on failure reasons of CAD/CAM restorations across multiple material types (resin nanoceramic, zirconia, lithium disilicate).
+SR+MA by Lampl et al. (J Contemp Dent Pract 2023; PubMed and Cochrane) of why CAD/CAM restorations fail in clinical studies: 9 RCTs (median follow-up 36 months) and 6 prospective observational studies (median 60 months). Abstract only.
 
-Fracture was the dominant failure mode (55%) and debonding accounted for 20%; zirconia showed relatively less fracture than resin nanoceramic, and bonding failures were associated with protocol non-compliance; restoration thickness <1 mm increased fracture risk.
+The RCTs recorded 58 failures and 118 technical/biological complications; the prospective studies recorded 9 failures and 58 complications. Estimated survival was 85.55–100% at 5 years and 71–100% at 10 years; estimated success was 74.2–92.75% and 33.3–85.5%.
 
-Clinicians should prioritize minimum thickness requirements and strict adhesive protocols for CAD/CAM restorations — fracture remains the main failure risk and is material- and thickness-dependent.
+The abstract does not break failures down by type, material, or thickness. It cannot be cited for a fracture share, a debonding share, or a minimum thickness.
 
 ## 세줄요약
 
-CAD/CAM 수복물의 임상 실패 원인을 분석한 SR+MA(PubMed/Embase, 전향·후향 임상 연구 포함); 레진 나노세라믹·지르코니아·리튬디실리케이트 재료별 비교.
+임상연구에서 CAD/CAM 수복물이 실패하는 원인을 정리한 체계적 문헌고찰·메타분석(Lampl 등, 2023; PubMed·Cochrane): 무작위대조시험 (Randomized Controlled Trial, RCT) 9편(중앙 추적 36개월)과 전향적 관찰연구 6편(60개월). 초록만 확보.
 
-파절이 압도적 주요 실패 원인(55%), 탈락 20%; 지르코니아는 레진 나노세라믹 대비 파절이 적고, 접착 실패는 프로토콜 미준수와 연관; 두께 <1mm에서 파절 위험 증가.
+RCT에서 실패 58건·기술적/생물학적 합병증 118건, 전향 연구에서 실패 9건·합병증 58건. 추정 생존율은 5년 85.55–100%, 10년 71–100%; 추정 성공률은 5년 74.2–92.75%, 10년 33.3–85.5%.
 
-최소 두께 요구사항 준수와 접착 프로토콜의 철저한 이행이 임상 실패 예방의 핵심이며, 파절 위험은 재료 종류와 두께에 따라 다르게 관리해야 한다.
+초록에는 실패 유형·재료·두께별 수치가 없다. 파절 비율, 탈락 비율, 최소 두께의 근거로 인용할 수 없다.
 
 ## 1. Document Information
 - **Title**: Reasons for Failure of CAD/CAM Restorations in Clinical Studies: A Systematic Review and Meta-analysis
-- **Authors**: Ali, et al.
+- **Authors**: Lampl S, Gurunathan D, Krithikadatta J, Mehta D, Moodley D
+- **PMID**: 37272145
+- **Artifact**: PubMed abstract page only (no full text held)
 - **Year**: 2023
 - **Journal**: Journal of Contemporary Dental Practice
 - **DOI**: 10.5005/jp-journals-10024-3472
@@ -35,18 +37,24 @@ CAD/CAM 수복물의 임상 실패 원인을 분석한 SR+MA(PubMed/Embase, 전�
 - **Category**: dental-materials
 
 ## 2. Key Contributions
-- 가장 흔한 실패 원인: 파절(fracture) 55%, 탈락(debonding) 20%
-- 재료별 실패 양상 차이: 레진 나노세라믹 vs 지르코니아 vs 리튬디실리케이트
-- 수복물 두께 < 1mm에서 파절 위험 증가
+- Pools 5- and 10-year survival and success of CAD/CAM restorations from prospective studies
+- Describes technical and biological complications as causes of failure
 
 ## 3. Methodology and Architecture
-PubMed/Embase SR+MA; 전향적·후향적 임상 연구.
+PICOS-based search of PubMed and Cochrane; 9 RCTs (median 36 months) and 6 prospective observational studies (median 60 months); Poisson regression.
 
 ## 4. Key Results and Benchmarks
-파절이 압도적 주요 실패 원인. 지르코니아: 탈락보다 파절 적음. 접착 실패는 접착 프로토콜 불준수와 연관.
+| Outcome | 5 years | 10 years |
+|---|---|---|
+| Estimated survival (%) | 85.55–100 | 71–100 |
+| Estimated success (%) | 74.2–92.75 | 33.3–85.5 |
+
+- RCTs: about 58 failures and 118 technical/biological complications.
+- Prospective studies: 9 failures and 58 technical/biological complications.
 
 ## 5. Limitations and Future Work
-보고 기준 이질성.
+- Abstract only. Failure types, materials and thickness are not reported there.
+- File name keeps the earlier, wrong author name ("ali") so that links do not break.
 
 ## 6. Related Work
 - [[dental-materials/saravi-2021-cadcam-all-ceramic-fdp-clinical-sr-ma]] — related
