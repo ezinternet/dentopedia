@@ -72,7 +72,7 @@ This is a single-group, pre-post experimental (prospective) study from Mexico's 
 
 - [[tmj/kim-2023-treatment-tmj-osteoarthritis]] — extends: Kim 2023 reviews TMJ OA treatment options generally; this study supplies concrete longitudinal pain/function/structure outcome data for the conservative home-exercise arm.
 - [[tmj/song-2023-understanding-tmj-osteoarthritis-pathophysiology]] — companion: Song 2023 covers TMJ OA pathophysiology/diagnostic imaging (CT gold standard); this paper covers the conservative-management outcome side of the same OA subtype.
-- [[tmj/zhang-2021-exercise-vs-splint-tmd-sr-ma]] — reinforces: Zhang 2021 SR+MA found exercise ≥ splint therapy across TMD broadly; this OA-specific prospective study reinforces that exercise is effective even in the structurally advanced OA subgroup.
+- [[tmj/zhang-2021-exercise-vs-splint-tmd-sr-ma]] — reinforces: Zhang 2021 SR+MA found no significant difference between exercise and splint therapy in painful TMD; this OA-specific prospective study reinforces that exercise is effective even in the structurally advanced OA subgroup.
 - [[tmj/gonzalez-sanchez-2023-tmj-physiotherapy-treatment-sr]] — reinforces: adds primary-study-level detail (a fully specified, replicable protocol) to the general physiotherapy-for-TMD SR conclusion.
 - [[tmj/calixtre-2015-manual-therapy-tmd-pain-rom-sr]] — applies-to: this study's intervention closely mirrors manual-therapy/exercise components reviewed by Calixtre 2015, and the paper explicitly cites a similarly designed smaller study (Calixtre et al., n=12, 5-week follow-up) as a comparator.
 - [[tmj/zhu-2024-exercise-therapy-tmj-derangement-sr]] — related: exercise therapy evidence for TMJ internal derangement generally; this paper is OA-subtype-specific.
