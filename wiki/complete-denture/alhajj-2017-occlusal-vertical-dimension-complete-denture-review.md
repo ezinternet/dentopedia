@@ -24,7 +24,7 @@ Updated narrative review (J Oral Rehabil 2017) organizing all available methods 
 
 Every listed method is empirical and lacks robust scientific validation; pre-extraction records demand foresight and are usually unavailable in long-term edentulous patients, while post-extraction physiologic and esthetic methods are subjective and population-dependent.
 
-The clinical recommendation is to combine multiple techniques rather than relying on any single method; this review is the foundational reference for the complete-denture OVD category and is the predecessor cited by subsequent 2025 and 2026 SR+MA reviews.
+The clinical recommendation is to combine multiple techniques rather than relying on any single method.
 
 ## 세줄요약
 
@@ -32,11 +32,11 @@ J Oral Rehabil 2017 업데이트 서사 리뷰: 완전 무치악 환자의 교�
 
 모든 방법이 경험적이고 과학적 검증이 부족함; 발치 전 기록은 선견지명이 필요하고 장기 무치악 환자에게는 대부분 없으며, 발치 후 생리·심미적 방법은 주관적이고 집단 의존적.
 
-임상 권고: 단일 방법에 의존하지 않고 다중 기법을 병용; 본 리뷰는 총의치 OVD 카테고리의 기초 참조 문헌이며 이후 2025·2026 SR+MA 리뷰들이 인용하는 선행 연구.
+임상 권고: 단일 방법에 의존하지 않고 다중 기법을 병용.
 
 ## Summary
 
-A frequently-cited Journal of Oral Rehabilitation review that organizes the determination of **occlusal vertical dimension (OVD)** for **complete-denture (edentulous)** patients into a clean two-stream framework. Because the teeth are gone, the clinician must reconstruct a vertical jaw relation that was previously defined by the natural dentition — and this paper lays out the available routes and their weaknesses. It is the conceptual anchor of the `complete-denture` category and the predecessor cited by the 2025 Cureus Part II review.
+A Journal of Oral Rehabilitation review that organizes the determination of **occlusal vertical dimension (OVD)** for **complete-denture (edentulous)** patients into a clean two-stream framework. Because the teeth are gone, the clinician must reconstruct a vertical jaw relation that was previously defined by the natural dentition — and this paper lays out the available routes and their weaknesses.
 
 ## Key Contributions
 
