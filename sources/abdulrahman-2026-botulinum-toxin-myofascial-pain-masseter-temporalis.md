@@ -22,7 +22,7 @@ Prospective clinical study (Basrah, Iraq; 320 enrolled, 200 completed 2-year fol
 
 Mean pain score decreased from 7.99 (SD 0.79) at baseline to 3.87 (SD 1.53) at 2 years; age 26–35 years, higher income, and education predicted better early response (8-week), but the income and education differences decreased by the 2-year assessment.
 
-BTX injection provides large and sustained myofascial pain reduction for at least 2 years; early responders may differ by demographics but long-term benefit is broadly applicable — limited by absence of a control group and 37.5% dropout. Abstract-only.
+BTX injection provides large and sustained myofascial pain reduction for at least 2 years; early responders may differ by demographics but long-term benefit is broadly applicable — limited by absence of a control group and 37.5% [calc] dropout. Abstract-only.
 
 ## 세줄요약
 
@@ -30,7 +30,7 @@ BTX injection provides large and sustained myofascial pain reduction for at leas
 
 기저 평균 통증 점수 7.99 → 2년 시점 3.87로 지속 감소; 연령 26–35세·고소득·고학력이 초기(8주) 반응 예측인자이나 2년 시점에는 인구통계 차이 동질화.
 
-BTX 주사는 근막통증에 최소 2년간 대규모·지속 효과 제공; 대조군 부재·37.5% 탈락이 주요 한계 — 초록만 수집.
+BTX 주사는 근막통증에 최소 2년간 대규모·지속 효과 제공; 대조군 부재·37.5% [계산] 탈락이 주요 한계 — 초록만 수집.
 
 ## 1. Document Information
 
@@ -71,7 +71,7 @@ BTX 주사는 근막통증에 최소 2년간 대규모·지속 효과 제공; �
 
 - Abstract only — injection dose, volume, preparation, exact injection sites not detailed
 - No control group; no sham injection
-- High dropout rate (120/320 = 37.5% did not complete)
+- High dropout rate (120/320 = 37.5% [calc] did not complete)
 - Iraq single-center cohort; generalizability unclear
 - Demographic subgroup analyses likely underpowered
 
