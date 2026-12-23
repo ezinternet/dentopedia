@@ -3,7 +3,7 @@ title: "Maxillary Sinus Augmentation and Implant Installation in Patients With P
 authors: Won-Uk Lee, Jeong Joon Han, Ik-Jae Kwon
 year: 2024
 date: 2024-03-01
-doi: 10.1097/SCS.0000000000010048
+doi: 10.1097/SCS.0000000000009980
 journal: Journal of Craniofacial Surgery 35(2):e312-e316
 source: lee-2024-pseudocyst-mrc-sinus-augmentation-cases.md
 evidence_level: case-report
