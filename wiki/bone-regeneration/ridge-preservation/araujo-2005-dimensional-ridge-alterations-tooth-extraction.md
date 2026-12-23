@@ -20,7 +20,7 @@ Dog histological landmark study: serial sacrifice at 1/2/4/8 weeks post-extracti
 
 Two-phase resorption mechanism first described — Phase 1: rapid bundle bone loss after loss of periodontal ligament vasculature; Phase 2: ongoing external-surface osteoclastic resorption on both buccal and lingual plates.
 
-Immediate implant placement does not prevent buccal collapse, establishing the biological rationale for alveolar ridge preservation and grafting at extraction.
+The trial did not test implants or grafts; it gives the biological rationale for alveolar ridge preservation and grafting at extraction.
 
 ## 세줄요약
 
@@ -28,7 +28,7 @@ Immediate implant placement does not prevent buccal collapse, establishing the b
 
 2단계 흡수 기전 최초 기술 — 1단계: 다발골 소실 (Phase 1); 2단계: 파골세포에 의한 협·설 외표면 흡수 (Phase 2).
 
-협측 > 설측 소실의 생물학적 근거 확립, 즉시 임플란트만으로 협측 붕괴 예방 불가 — 발치와 보존술 (Alveolar Ridge Preservation, ARP) 필요성의 생물학적 기초.
+협측 > 설측 소실의 생물학적 근거 확립 — 발치와 보존술 (Alveolar Ridge Preservation, ARP) 필요성의 생물학적 기초.
 
 ## Summary
 개 하악 소구치 발치 후 1/2/4/8주 조직학적 분석. 순측골 소실이 설측보다 현저히 크며, **Phase 1(bundle bone 흡수)** + **Phase 2(외측면 파골세포 흡수)** 두 단계 기전 최초 기술. 발치 후 순측골 소실의 생물학적 근거를 제공한 landmark paper.
@@ -37,7 +37,7 @@ Immediate implant placement does not prevent buccal collapse, establishing the b
 - 발치 후 치조골 흡수 **2단계 기전** 최초 기술
 - Bundle bone이 순측 치조정의 유일한 구성 요소 → 치아 발치 직후 급격 소실
 - 순측 > 설측 소실의 생물학적 설명 제공
-- 즉시식립만으로 발치 후 골소실 예방 불가 확인
+- 임플란트나 이식재는 이 연구에서 시험하지 않음 (즉시식립 결과는 [[immediate-implant/araujo-2005-ridge-alterations-immediate-implant-dog]] 참조)
 
 ## Two-Phase Resorption Mechanism
 
@@ -53,7 +53,7 @@ Immediate implant placement does not prevent buccal collapse, establishing the b
 
 ## Clinical Relevance
 - 발치 후 순측골 소실은 생물학적으로 불가피
-- 즉시식립(Type 1)만으로 골소실 예방 불가 → 발치와 보존술 또는 골이식 병행 필요
+- 2단계(외측면 흡수)의 원인은 저자도 "아직 밝혀지지 않음"으로 기술
 - 박벽형에서 Phase 1 손실이 더욱 심각
 
 ## Related Papers
