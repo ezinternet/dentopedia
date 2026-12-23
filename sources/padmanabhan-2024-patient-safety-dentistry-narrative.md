@@ -12,13 +12,13 @@ full_text: true
 
 ## Why Ingested
 
-Narrative review (BMJ Open Quality 2024) providing dental-specific definitions (dental adverse event, dental near miss, dental safety culture, dental sentinel event) absent from the existing overview, plus a practical 7-component institutional framework for building safety culture in dental schools and hospitals. Extends [[wiki/practice-management/bailey-2021-patient-safety-culture-primary-dental-care]] with dental-specific conceptual grounding.
+Narrative review (BMJ Open Quality 2024) providing dental-specific definitions (dental adverse event, dental near miss, dental safety culture, dental sentinel event) absent from the existing overview, plus a practical 8-component institutional framework for building safety culture in dental schools and hospitals. Extends [[wiki/practice-management/bailey-2021-patient-safety-culture-primary-dental-care]] with dental-specific conceptual grounding.
 
 ## Three-line Summary
 
 Narrative review (BMJ Open Quality 2024) synthesising patient safety literature specific to dentistry: defines dental-specific terms (dental adverse event, near miss, safety culture, sentinel event) and identifies reasons for dentistry's delayed recognition of patient safety (technical-proficiency focus, ambulatory/dispersed practice, private-practice profit concerns, lower perceived risk).
 
-Seven-component institutional safety framework: strategic priority, care-delivery integration, annual training, patient safety plan, incident management system, blame-free culture, performance indicators, plus ethical framework and patient representatives — applicable to dental practices, dental schools, and hospitals.
+Seven-component institutional safety framework: strategic priority, care-delivery integration, annual training, patient safety plan, incident management system, blame-free culture, performance indicators, ethical framework, plus ethical framework and patient representatives — applicable to dental practices, dental schools, and hospitals.
 
 Dentistry must be proactive given: pharmaceutical use, aggressive surgical techniques (implantology), ionising radiation and laser use, and infection-control risks; safety culture must be ingrained from dental school through clinical career.
 
@@ -26,7 +26,7 @@ Dentistry must be proactive given: pharmaceutical use, aggressive surgical techn
 
 서사 검토(BMJ Open Quality 2024): 치과 특화 용어 정의(치과 이상반응, near miss, 안전문화, sentinel event), 치과 환자안전 도입 지연 이유(기술 숙련 중심 문화, 분산형 개원, 낮은 위험 인식, 수익 우선) 규명.
 
-7요소 제도 프레임워크: 전략적 우선순위 지정, 진료 모델 통합, 연간 교육, 안전 계획, 사고관리 시스템, 비처벌 문화, 성과지표 — 개원/치과대학/치과병원 모두 적용 가능.
+8요소 제도 프레임워크: 전략적 우선순위 지정, 진료 모델 통합, 연간 교육, 안전 계획, 사고관리 시스템, 비처벌 문화, 성과지표, 윤리 프레임워크 — 개원/치과대학/치과병원 모두 적용 가능.
 
 임플란트·레이저·방사선·감염관리 위험을 고려할 때 치과는 안전문화 면에서 적극적이어야 하며, 치과대학 교육부터 임상 전 과정에 안전 개념 내재화 필요.
 
@@ -41,7 +41,7 @@ Dentistry must be proactive given: pharmaceutical use, aggressive surgical techn
 
 - **Dental-specific definitions**: dental adverse event, dental medical error, dental near miss, dental safety culture, dental sentinel event — distinct from general healthcare equivalents
 - **7 reasons for delayed patient safety recognition in dentistry**: (1) historical technical-proficiency focus; (2) lower perceived risk vs. medicine; (3) lack of standardised reporting; (4) professional autonomy; (5) ambulatory dispersed practices; (6) private profit concerns; (7) absence of explicit safety culture
-- **7-component institutional safety framework**: strategic priority, care-delivery integration, annual training, patient safety plan, incident management system, blame-free culture, performance indicators
+- **8-component institutional safety framework**: strategic priority, care-delivery integration, annual training, patient safety plan, incident management system, blame-free culture, performance indicators, ethical framework
 - **Role of dental schools**: safety culture instilled during education → dental graduates equipped from career start
 - **Patient representatives in decision-making**: patient-centred perspective improves safety protocol design
 
