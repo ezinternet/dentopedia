@@ -20,7 +20,7 @@ relations:
 
 ## Three-line Summary
 
-SR+MA (16 RCTs/CCTs, n=446) with two PICOS questions targeting soft-tissue thickness (STT) gain as the primary outcome around dental implants.
+SR+MA (16 RCTs/CCTs; 254 + 192 patients for the two questions = 446 [calc]) with two PICOS questions targeting soft-tissue thickness (STT) gain as the primary outcome around dental implants.
 
 CTG yielded +0.64 mm STT over no graft (p=0.01) and +0.51 mm over substitutes (p<0.001), with better Pink Esthetic Scores (+1.02, p=0.01) and less recession (+0.50 mm, p=0.014); no significant MBL difference; CTG required ~1.68 more analgesic tablets (p<0.001).
 
@@ -28,7 +28,7 @@ Substitute gains diminish relative to CTG at ≥1 year, supporting CTG for peri-
 
 ## 세줄요약
 
-임플란트 주위 연조직 두께(STT) 증가를 주요 결과로 설정한 16편 RCT/CCT SR+MA(n=446), PICOS 2개 질문 체계.
+임플란트 주위 연조직 두께(STT) 증가를 주요 결과로 설정한 16편 RCT/CCT SR+MA(질문별 254명 + 192명 = 446명 [계산]), PICOS 2개 질문 체계.
 
 CTG는 무처치 대비 STT +0.64 mm(p=0.01), 대체재 대비 +0.51 mm(p<0.001), 핑크 심미 점수 +1.02(p=0.01), 퇴축 감소 +0.50 mm; MBL 차이 없음; 진통제 소비 ~1.68정 더 많음(p<0.001).
 
