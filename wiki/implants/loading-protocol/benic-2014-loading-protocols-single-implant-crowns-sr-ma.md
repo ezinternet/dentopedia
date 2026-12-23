@@ -15,7 +15,7 @@ tags: [loading-protocol, immediate-loading, single-crown, ISQ, insertion-torque,
 
 ## Three-line Summary
 
-SR+MA of 11 RCTs (Medline/Embase through 2012) comparing immediate versus conventional loading protocols for single-implant crowns, with ≥1-year follow-up and outcomes of implant survival, marginal bone loss (MBL), papilla level, and buccal mucosa recession.
+SR+MA of 11 RCTs (Medline/Embase through 2012) comparing immediate with conventional loading (10 RCTs) or early loading (1 RCT) protocols for single-implant crowns, with ≥1-year follow-up and outcomes of implant survival, marginal bone loss (MBL), papilla level, and buccal mucosa recession.
 
 Immediately and conventionally loaded single-implant crowns achieved equivalent survival (1-yr OR 0.75, 95% CI 0.32–1.76) and MBL (SMD −0.05 mm, 95% CI −0.41 to +0.31) at 1, 2, 3, and 5 years; no difference in papilla level; buccal mucosa recession evidence was contradictory and inconclusive.
 
@@ -23,7 +23,7 @@ This equivalence holds specifically when implants are placed with adequate prima
 
 ## 세줄요약
 
-11개 RCT SR+MA (Medline/Embase, 2012까지): 단일 임플란트 단관에서 즉시 로딩 vs 통상 로딩 비교, 추적 ≥1년, 생존율·변연골소실(MBL)·유두지수·협측 점막 퇴축 평가.
+11개 RCT SR+MA (Medline/Embase, 2012까지): 단일 임플란트 단관에서 즉시 로딩 vs 통상 로딩(10편)·조기 로딩(1편) 비교, 추적 ≥1년, 생존율·변연골소실(MBL)·유두지수·협측 점막 퇴축 평가.
 
 즉시 로딩과 통상 로딩은 1·2·3·5년에서 생존율(1년 OR 0.75, 95% CI 0.32–1.76)·MBL(SMD −0.05 mm, CI −0.41~+0.31) 동등, 유두 수준 차이 없음; 협측 점막 퇴축 결과는 비일관적·결론 불가.
 
