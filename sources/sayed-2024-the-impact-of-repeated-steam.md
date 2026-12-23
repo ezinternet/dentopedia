@@ -15,7 +15,7 @@ text_filename: sayed-2024-the-impact-of-repeated-steam.txt
 
 ## Why Ingested
 
-Addresses a direct clinical workflow question: how many times can a chairside adjustment kit (CAK) be steam-sterilized before it degrades polishing efficacy on highly translucent monolithic layered zirconia (HTMLZ)? First study to investigate steam sterilization's effect on a zirconia-specific polishing kit (EVE Diacera). Provides concrete cycle thresholds (flash ≤10, standard ≤5) referenced to the 0.25 μm Ra clinical acceptability threshold.
+Addresses a direct clinical workflow question: how many times can a chairside adjustment kit (CAK) be steam-sterilized before it degrades polishing efficacy on highly translucent monolithic layered zirconia (HTMLZ)? First study to investigate steam sterilization's effect on a zirconia-specific polishing kit (EVE Diacera). Provides concrete cycle thresholds (the authors recommend flash sterilization, at most 10 cycles) referenced to the 0.25 μm Ra clinical acceptability threshold.
 
 → [[dental-materials/zirconia/sayed-2024-the-impact-of-repeated-steam]]
 
@@ -41,7 +41,7 @@ This in vitro study evaluated the effect of two steam sterilization techniques �
 
 1. **First study** to systematically assess steam sterilization's effect on a zirconia-specific CAK (EVE Diacera).
 2. Establishes that **flash sterilization is superior** to standard for preserving polishing efficacy on HTMLZ.
-3. Provides clinically actionable **cycle thresholds**: flash ≤10 cycles, standard ≤5 cycles for Ra within 0.25 μm.
+3. Provides clinically actionable **cycle thresholds**: mean Ra passed 0.25 μm at cycle 10 with flash and cycle 15 with standard sterilization; the authors recommend flash, at most 10 cycles.
 4. Identifies **sterilization duration** (not temperature/pressure alone) as the dominant degradation driver — the 15-min standard cycle caused more elastomeric binder degradation than the 3-min flash cycle.
 5. Validates EVE Diacera's manufacturer recommendation of flash sterilization ≤10 cycles (with caveats on the study's multi-specimen-per-cycle design).
 
