@@ -11,7 +11,7 @@ source_collection: external
 
 ## Why Ingested
 
-치주염 병력 환자의 임플란트 장기 생존에 지지 치주치료 (Supportive Periodontal Therapy, SPT) 순응도가 얼마나 위험을 상쇄하는지, 단일 임플란트 시스템 다기관 코호트로 정량한 최신 근거 — SPT 순응도 효과를 환자 수준 위험비 (aHR 2.35)와 치주염 상실 유형별 층화 분석(98.8% vs 96.3%, p=0.004)으로 구체화. 기존 페이지 [[wiki/implants/survival/roccuzzo-2022-implants-periodontitis-history-20year-prospective]]의 20년 전향 코호트 결론(치주염 병력·SPT 순응이 결정 변수)을 13배 규모의 독립 코호트로 재확인하고, [[wiki/overviews/supportive-peri-implant-therapy-maintenance-overview]]의 위험 기반 유지관리 근거에 임플란트 생존 종점을 추가한다.
+치주염 병력 환자의 임플란트 장기 생존에 지지 치주치료 (Supportive Periodontal Therapy, SPT) 순응도가 얼마나 위험을 상쇄하는지, 단일 임플란트 시스템 다기관 코호트로 정량한 최신 근거 — SPT 순응도 효과를 환자 수준 위험비 (aHR 2.35)와 치주염 상실 유형별 층화 분석(98.8% vs 96.3%, p=0.004)으로 구체화. 기존 페이지 [[wiki/implants/survival/roccuzzo-2022-implants-periodontitis-history-20year-prospective]]의 20년 전향 코호트 결론(SPT 순응이 결정 변수, 병력만으로는 생존율 차이 없음)을 더 큰 독립 코호트로 보강하고, [[wiki/overviews/supportive-peri-implant-therapy-maintenance-overview]]의 위험 기반 유지관리 근거에 임플란트 생존 종점을 추가한다.
 
 ## Three-line Summary
 
@@ -69,7 +69,7 @@ Regular SPT largely offsets the periodontitis survival penalty in periodontitis-
 - 향후: 전향적 설계 + 표준화된 결손 문서화 + 등간격 연속 방사선 추적 필요.
 
 ## 6. Related Work
-- [[wiki/implants/survival/roccuzzo-2022-implants-periodontitis-history-20year-prospective]]: 치주염 병력 + SPT 순응이 임플란트 장기 생존의 결정 변수라는 동일 결론을 20년 전향 코호트로 제시 — 본 연구가 대규모 독립 코호트로 재확인.
+- [[wiki/implants/survival/roccuzzo-2022-implants-periodontitis-history-20year-prospective]]: SPT 불순응 치주염 환자에서 임플란트 상실 증가(OR 14.59)를 20년 전향 코호트로 제시; 병력만으로는 생존율 차이 없음 — 순응도 결론을 본 연구가 보강.
 - [[wiki/implants/peri-implantitis/mojaver-2025-supportive-peri-implant-therapy-efficacy-sr]]: 위험 기반 지지 임플란트주위 치료 (SPiT)의 효과를 종합한 SR — 본 연구는 그 유지치료 혜택을 임플란트 생존 종점의 aHR로 독립 정량.
 - [[wiki/implants/survival/gurbanov-2024-implants-grafted-nongrafted-sites-sr]]: 이식부 vs 비이식부 10년 이상 생존율 유사 (96–100% vs 91.6–94%) 결론 — 본 연구의 "GBR 시행부위 고위험" 결과는 적응증 편향 경고로 그 결론을 한정.
 - [[wiki/overviews/supportive-peri-implant-therapy-maintenance-overview]]: 위험 기반 유지관리 종합 — 본 연구는 임플란트 생존 대상 SPT 상호작용 층화 데이터로 확장.
