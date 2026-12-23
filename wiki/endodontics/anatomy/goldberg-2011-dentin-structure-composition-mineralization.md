@@ -76,13 +76,13 @@ Goldberg et al. argue that "whole dentin" is a puzzle of different dentin types 
 ## Clinical Relevance
 Reasoning from this review only; it reports no clinical outcome data.
 - **Deep caries and stepwise/selective removal**: the review's description of reactionary dentin as odontoblast-made (or Hohl-layer-made) and bounded by a calciotraumatic line implies that preserving a viable odontoblast layer and its subjacent progenitors is what lets a tubular, dentin-like barrier form; extensive injury shifts the response toward bone-like reparative tissue.
-- **VPT and "dentin bridge" interpretation**: because reparative "dentin" is progenitor-derived and bone-like, a radiographic or micro-CT bridge after pulp capping (see [[endodontics/vpt/nowicka-2015-tomographic-reparative-dentin-pulp-capping]]) reflects bridge presence and quality, not regeneration of orthodentin; this is a reason to read bridge studies as hard-tissue evidence, not as proof of normal tubular dentin.
+- **VPT and "dentin bridge" interpretation**: because reparative "dentin" is progenitor-derived and bone-like, a radiographic or CBCT bridge after pulp capping (see [[endodontics/vpt/nowicka-2015-tomographic-reparative-dentin-pulp-capping]]) reflects bridge presence and quality, not regeneration of orthodentin; this is a reason to read bridge studies as hard-tissue evidence, not as proof of normal tubular dentin.
 - **Restorative materials**: the paper notes that resin monomers and amalgam components may themselves provoke a dentin response, supporting caution with material choice near thin remaining dentin.
 - **Endodontic access**: lifelong secondary dentin deposition at a few micrometers per day narrows the pulp space, which is the biological background to calcified canals and access difficulty in older teeth (see [[endodontics/anatomy/giri-2025-calcified-canal-management-sr]]); the review itself does not discuss access.
 - **Sensitivity**: tubule density and the collagen-free, hypermineralized peritubular ring determine permeability; mantle and outer-layer structure is relevant to hypersensitivity discussions (see [[dentin-hypersensitivity/kaur-2026-dentin-hypersensitivity-enigma-revisited]]).
 
 ## Related Papers
-- [[endodontics/vpt/nowicka-2015-tomographic-reparative-dentin-pulp-capping]] — micro-CT of reparative dentin bridges; this review qualifies the term (bone-like, progenitor-derived).
+- [[endodontics/vpt/nowicka-2015-tomographic-reparative-dentin-pulp-capping]] — CBCT of reparative dentin bridges; this review qualifies the term (bone-like, progenitor-derived).
 - [[endodontics/vpt/duncan-2019-ese-deep-caries-exposed-pulp-position]] — clinical VPT position statement; this review provides the dentin-type biology behind tertiary dentin formation.
 - [[endodontics/anatomy/caviedes-bucheli-2026-neuropeptide-y-dental-pulp]] — NPY/Y1-BMP-2 axis in tertiary dentinogenesis; BMP-2 also activates DSPP here.
 - [[endodontics/anatomy/giri-2025-calcified-canal-management-sr]] — canal calcification, the clinical consequence of lifelong dentin apposition.
