@@ -70,7 +70,7 @@ AAPD 2025가 비가역 치수염에도 VPT 고려를 허용하고, 유치는 MTA
 | [[endodontics/vpt/aapd-2025-vital-pulp-therapy-permanent-teeth-guideline]] | consensus (AAPD 2025) | 영구치 VPT 최초 가이드라인. 비가역 치수염도 VPT 고려 |
 | [[endodontics/vpt/aapd-2024-vital-pulp-therapy-primary-teeth-guideline]] | consensus (AAPD 2024) | 유치 VPT — MTA 1차. Formocresol 대안 |
 | [[endodontics/vpt/nowicka-2015-tomographic-reparative-dentin-pulp-capping]] | in-vivo (4 재료 CBCT) | Biodentine > MTA > Ca(OH)₂ 수복상아질. Single Bond Universal 독성 |
-| [[endodontics/vpt/jang-2026-vital-pulp-therapy-busan]] | narrative-review (한국 임상 강의) | VPT 임상 — Endoseem ≥3mm barrier, working length 근단 2mm 내 |
+| [[endodontics/vpt/jang-2026-vital-pulp-therapy-busan]] | narrative-review (한국 임상 강의) | VPT 임상 — Endoseem ≥3mm barrier, working length 근관 입구에서 2–3 mm 깊이 |
 | [[endodontics/vpt/smail-faugeron-2018-pulp-treatment-primary-teeth-cochrane]] | sr+ma (Cochrane, 유치) | 유치 치수 치료 — MTA 93%, FC 85-92%, IPC 유효 |
 
 **임상 ladder (VPT 결정)**:
