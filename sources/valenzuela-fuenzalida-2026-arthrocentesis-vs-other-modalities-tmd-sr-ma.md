@@ -45,7 +45,7 @@ MMO and MIO statistically favored comparators; only masticatory efficiency (2 st
 
 ## 2. Key Contributions
 
-- Largest direct head-to-head SR+MA of TMJ arthrocentesis **vs all comparator modalities** (not just conservative care): 32 RCTs, 1247 patients, published 1996–2023.
+- Direct head-to-head SR+MA of TMJ arthrocentesis **vs all comparator modalities** (not just conservative care): 32 RCTs, 1247 patients, published 1996–2023.
 - Comparators pooled by **direct pairwise within-trial comparison** (no synthetic pooled comparator arm), covering conservative therapy (splints/physiotherapy/pharmacology), intra-articular injections (hyaluronic acid, PRP, i-PRF), arthroscopy, and alternative arthrocentesis protocols.
 - Outcomes stratified into four pathology subgroups: disc displacement, osteoarthritis, arthralgia, and "other" (juvenile idiopathic arthritis, condylar fracture, TMJ dysfunction syndrome).
 - Bottom line: arthrocentesis shows **no superiority** for pain or most functional outcomes; should be positioned as an adjunctive option in a stepwise strategy, not a definitive/superior intervention.
