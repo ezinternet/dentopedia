@@ -85,7 +85,7 @@ Two common misjudgments: "veneered ceramic is esthetically superior" (monolithic
 | [[prosthetic-materials/abutment-screw/tomar-2025-cement-vs-screw-zirconia-crown-sr-ma]] | sr+ma (7편 334 imp, 3-10y) | Screw 6mo MBL SMD −0.63 낮음. 장기 NS. 합병증 46% ↓ |
 | [[prosthetic-materials/abutment-screw/hamed-2020-screw-vs-cement-implant-sr]] | sr (12편) | 생존 동등. 생물학적 합병증 cement↑, 기계적 합병증 screw↑ |
 | [[prosthetic-materials/abutment-screw/khurshid-2025-screw-vs-cement-crown-complications]] | prospective (100명 12mo) | Screw loosening 18% > cement 4%. 변연·시멘트 용해 cement↑ |
-| [[prosthetic-materials/abutment-screw/kim-2019-astra-implant-dissection-solutions]] | narrative-review | Astra screw loosening 예방 — 35 Ncm 토크·교합력 조절 |
+| [[prosthetic-materials/abutment-screw/kim-2019-astra-implant-dissection-solutions]] | narrative-review | Astra형 연결부 깊이와 나사 풀림에 대한 의견 글 — 깊은 연결 + 부하 후 재조임 권고, 토크 수치·환자 자료 없음 |
 
 **임상 ladder (screw vs cement)**:
 1. **1차 권장: screw retention** — Excess cement → peri-implantitis 위험 회피 (Hamed 2020). 회수 가능.
