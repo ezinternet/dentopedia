@@ -3,7 +3,7 @@ title: "Prevalence and location of the secondary mesiobuccal canal in 1,100 maxi
 authors: Pablo Betancourt, Pablo Navarro, Gonzalo Muñoz, Ramón Fuentes
 year: 2016
 date: 2016-04-19
-doi: 10.1186/s12903-016-0168-1
+doi: 10.1186/s12880-016-0168-2
 source: betancourt-2016-mb2-prevalence-location-cbct.md
 category: [endodontics/anatomy]
 evidence_level: cross-sectional
