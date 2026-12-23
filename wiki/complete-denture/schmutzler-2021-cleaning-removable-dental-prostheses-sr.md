@@ -15,35 +15,33 @@ tags: [denture-hygiene, biofilm, cleaning, removable-prosthesis, complete-dentur
 
 ## Three-line Summary
 
-PROSPERO-registered systematic review (CRD42020189649) of 44 prospective clinical trials (4,307 records screened, June 1975–May 2020) evaluated in situ biofilm removal and denture base material effects for brushing, alkaline peroxide, sodium hypochlorite, Ricinus communis, microwave irradiation, and ultrasonic cleaning.
+PROSPERO-registered systematic review (CRD42020189649) of 44 prospective clinical studies (June 1975–May 2020) on cleaning removable dental prostheses: biofilm removal in situ and effects on denture base materials. Only the abstract page is held.
 
-Combined mechanical + chemical cleaning (brushing + overnight alkaline peroxide soaking) was consistently the most effective protocol, outperforming any single modality; chemical agents reduced Candida albicans load relevant to denture stomatitis prevention.
+Combining mechanical and chemical denture hygiene was significantly more effective than single approaches at removing biofilm and microorganisms.
 
-Clinical evidence on denture base material property effects (color stability, surface roughness, dimensional stability) is sparse, identifying a high-priority research gap particularly relevant for newer 3D-printed and milled resin formulations.
+Clinical evidence on how cleaning affects denture base material properties is limited.
 
 ## 세줄요약
 
-PROSPERO 등록 체계적 문헌고찰(CRD42020189649, 44편 전향적 임상시험, 4,307편 검색, 1975–2020년)로 가철성 의치의 생물막 제거 및 의치상 재료 영향을 칫솔질, 알칼리 과산화물, 차아염소산나트륨, 피마자유, 전자레인지, 초음파 세정 측면에서 평가하였다.
+PROSPERO 등록 체계적 문헌고찰 (Systematic Review, SR; CRD42020189649): 가철성 의치 세정에 관한 전향적 임상연구 44편(1975-06~2020-05)으로 구강 내 사용 의치의 생물막 제거와 의치상 재료 영향을 평가. 초록 페이지만 보유.
 
-기계적+화학적 병용(칫솔질+야간 알칼리 과산화물 침지)이 단일 방법보다 생물막 제거에 일관되게 우수하였으며, 화학적 세정제는 의치성 구내염 예방과 관련된 Candida albicans 부하를 감소시켰다.
+기계적 세정과 화학적 세정의 병용이 단일 방법보다 생물막·미생물 제거에 유의하게 효과적이었다.
 
-의치상 재료 특성(색안정성, 표면거칠기, 치수안정성)에 대한 임상 근거가 부족하여, 특히 새로운 3D 프린팅·밀링 레진 재료에 대한 연구가 시급한 것으로 확인되었다.
+세정이 의치상 재료 물성에 미치는 영향에 대한 임상 근거는 제한적이다.
 
 ## Summary
 
 This PROSPERO-registered systematic review (CRD42020189649) by Schmutzler et al. (2021) synthesizes prospective clinical evidence on denture hygiene for removable dental prostheses (RDPs). Published in the Journal of Evidence Based Dental Practice, the review included 44 studies identified from a search of PubMed, Embase, ICTRP, and ClinicalTrials.gov covering June 1975 to May 2020.
 
-The central finding is that **combined use of mechanical and chemical denture hygiene is significantly more effective than either approach alone** for removing biofilms and microorganisms from the surface of RDPs in situ. Chemical agents alone (alkaline peroxide, sodium hypochlorite, Ricinus communis) show meaningful antimicrobial activity, but the addition of mechanical brushing consistently outperforms chemical soaking in isolation. Evidence for microwave disinfection and ultrasonic cleaning as adjuncts is also supported by included clinical studies.
+The central finding is that **combined use of mechanical and chemical denture hygiene is significantly more effective than either approach alone** for removing biofilms and microorganisms from the surface of RDPs in situ. The abstract does not rank individual agents.
 
 Regarding the secondary question of effects on denture base material properties (color stability, surface roughness, dimensional stability), the review found only **limited clinical evidence**, with insufficient data to draw firm clinical conclusions.
 
 ## Key Contributions
 
-1. **Combined protocol as gold standard**: Mechanical + chemical cleaning is superior to any single modality — the clearest actionable recommendation from this SR
+1. **Combined protocol**: Mechanical + chemical cleaning is superior to single approaches — the clearest actionable recommendation from this SR
 2. **In situ clinical focus**: Restricted to prospective clinical studies (≥10 participants), avoiding the overoptimism common in in vitro studies of cleaning efficacy
-3. **Candida management**: Multiple studies confirm reduction of Candida albicans with chemical soaking (especially overnight in alkaline peroxide), directly relevant to denture stomatitis prevention and treatment
-4. **Material property evidence gap**: Despite concerns about chemical degradation of PMMA, clinical data are sparse — identifies a high-priority research gap
-5. **Broad modality coverage**: Reviews brushing, effervescent tablets, sodium hypochlorite, Ricinus communis, microwave irradiation, and ultrasonic cleaning within one framework
+3. **Material property evidence gap**: Despite concerns about chemical degradation of PMMA, clinical data are sparse — identifies a high-priority research gap
 
 ## Methodology
 
@@ -57,24 +55,16 @@ Regarding the secondary question of effects on denture base material properties 
 
 ### Biofilm / Microorganism Removal
 
-- **Combined cleaning (mechanical + chemical)** is the most effective protocol — consistently outperforms single-modality approaches across included studies
-- **Brushing alone**: Effective but technique-dependent; adequate as daily maintenance but insufficient for thorough disinfection
-- **Alkaline peroxide (effervescent tablets)**: Standard chemical option; overnight soaking reduces biofilm mass and alters composition; effective against Candida
-- **Sodium hypochlorite**: Potent antimicrobial; effective at dilute concentrations; some concerns about color changes at high concentrations with prolonged use
-- **Ricinus communis solution**: Comparable to sodium hypochlorite in some studies for biofilm control
-- **Microwave disinfection**: Clinical evidence supports efficacy; used particularly in context of denture stomatitis
-- **Ultrasonic cleaning**: Effective and increasingly used; reduces need for manual brushing effort
+- **Combined mechanical + chemical cleaning** was significantly more effective than single approaches.
+- Results for individual agents and devices are in the full text, which is not held.
 
 ### Material Properties (denture base)
 
-- **Limited clinical evidence**: Insufficient prospective clinical data to make firm recommendations
-- High-concentration sodium hypochlorite may affect color stability of PMMA
-- Dimensional stability and surface roughness effects are largely unstudied in clinical settings
-- More in vitro than clinical data available — emphasizes research gap
+- Limited clinical evidence; no firm conclusion.
 
 ### Key Clinical Takeaway
 
-The review endorses a **two-step protocol**: daily mechanical brushing combined with chemical soaking (e.g., overnight in alkaline peroxide tablet solution) as the evidence-based standard for RDP hygiene.
+Recommend brushing together with a chemical cleanser rather than either alone. The abstract does not specify an agent, concentration or soaking time.
 
 ## Related Papers
 
