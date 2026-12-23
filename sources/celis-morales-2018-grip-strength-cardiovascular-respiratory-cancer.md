@@ -38,7 +38,7 @@ GS 5 kg 감소당 전사망 위험비(Hazard Ratio, HR) 1.16–1.20, 심혈관 �
 
 ## 2. Key Contributions
 
-- Largest prospective cohort (n=502,293) to date examining grip strength across cardiovascular, respiratory, and cancer outcomes simultaneously
+- Large prospective cohort (n=502,293) examining grip strength across cardiovascular, respiratory, and cancer outcomes simultaneously
 - Each 5 kg lower grip strength independently predicted higher hazard for all-cause mortality, CVD, respiratory disease, COPD, and most cancer subtypes in both men and women
 - Muscle weakness thresholds (≤26 kg men; ≤16 kg women) identified as clinically useful risk strata
 - Grip strength addition to an established office-based risk score (age/sex/BMI/SBP/diabetes/smoking) meaningfully improved cardiovascular mortality prediction (ΔC=0.012) and all-cause mortality (ΔC=0.013)
@@ -70,7 +70,7 @@ GS 5 kg 감소당 전사망 위험비(Hazard Ratio, HR) 1.16–1.20, 심혈관 �
 | Breast cancer mortality | 1.24 (1.10–1.39) | — |
 | Prostate cancer mortality | — | 1.05 (0.96–1.15) NS |
 
-- Associations survived landmark analysis (events within 2 years excluded), ruling out major reverse causality
+- Associations survived landmark analysis (events within 2 years excluded), which reduces but does not rule out reverse causality
 - Significant grip×age interactions: hazard ratios were larger in younger participants (≤55 years) for most outcomes
 - Muscle weakness (≤26 kg / ≤16 kg) increased risk for nearly all outcomes except prostate cancer and some lung/colorectal cancers
 
