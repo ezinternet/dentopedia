@@ -72,7 +72,7 @@ SR+MA with trial sequential analysis, PRISMA-reported, PECOS-framed, PROSPERO CR
 
 ## Related Papers
 
-- [[implants/survival/roccuzzo-2022-implants-periodontitis-history-20year-prospective]] — extends: one of the 12 pooled cohorts (its 20-year HR ≈ 2 becomes part of a 12-cohort pooled RR with duration strata and TSA confirmation).
+- [[implants/survival/roccuzzo-2022-implants-periodontitis-history-20year-prospective]] — extends: one of the 12 pooled cohorts (its 20-year data become part of a 12-cohort pooled RR with duration strata and TSA confirmation).
 - [[implants/survival/marty-2024-implant-treated-periodontitis-sr-ma]] — independent same-year SR+MA converges on the same magnitudes (~4.8-fold peri-implantitis odds vs RR 4.09 here); Marty reports increased probing depth where this prospective-only pool finds none (very-low certainty either way).
 - [[implants/peri-implantitis/giok-2024-risk-factors-peri-implantitis-umbrella]] — independent umbrella review graded periodontitis history "highly suggestive" (OR 3.84); this prospective-only pool corroborates the same effect size (RR 4.09) and adds the duration gradient.
 - [[implants/survival/lee-2026-supportive-periodontal-therapy-improves-implant]] — quantifies the baseline periodontitis-history penalty (RR 1.74 / 4.09) that this Korean multicenter cohort shows is largely offset by regular SPT compliance.
