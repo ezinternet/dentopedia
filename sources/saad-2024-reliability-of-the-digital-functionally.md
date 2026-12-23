@@ -44,7 +44,7 @@ A within-patient RCT (n=13) compared CAD-CAM zirconia crowns adjusted using bucc
 - Group II (buccal + lateral record) crowns showed 20.7% less lateral excursion pressure and 10.5% less MI pressure vs Group I (buccal only)
 - Crown volume in Group II was significantly smaller (157.63 vs 160.36 mm³, p=0.001), indicating effective pre-milling material removal — preserving zirconia surface integrity vs post-milling grinding
 - Digital FGP workflow using IOS eliminates need for intraoral articulating-paper-based occlusal adjustment, which is limited by poor visibility, saliva, and marking imprecision
-- Occlusense (60-micron sensor, 60 Hz, wireless) validated as equivalent to T-Scan for this application
+- Occlusense (60-micron sensor, 60 Hz, wireless) used as the digital occlusal analysis tool for this application
 
 ## Methodology
 
