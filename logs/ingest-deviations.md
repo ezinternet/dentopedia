@@ -1732,3 +1732,48 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-12-23 | padmakumar-2022-irrigating-solutions-dentin-structure-ftir | source-data-issue | Source-fidelity check: title, authors and groups corrected; silver citrate, not silver nitrate; no microhardness, EDTA or CHX in the study |
 | 2026-12-23 | ban-2023-dental-zirconia-types-development-review | source-data-issue | Source-fidelity check: strength ranges per grade are not in the paper; UHTZ strength is comparable to 5Y |
 | 2026-12-23 | kui-2023-translucent-zirconia-fixed-prosthodontics-overview | source-data-issue | Source-fidelity check: strength ranges, single-crown-only limit and MDP standard not in the paper; minimum 1.2 mm for 4Y/5Y |
+| 2026-12-23 | goracci-2022-maxillary-second-molar-angulation-normal-occlusion | source-data-issue | Source-fidelity check: tip is second-order, not first-order |
+| 2026-12-23 | ortu-2021-elastodontic-overjet-overbite-reduction | source-data-issue | Source-fidelity check: "first" claim removed |
+| 2026-12-23 | kaur-2026-evaluation-bonding-clear | source-data-issue | Source-fidelity check: HFA + Z350 is the authors' recommendation, not uniformly the highest bond strength; "first" claim removed |
+| 2026-12-23 | tang-2025-evaluating-the-effectiveness-of-clear | source-data-issue | Source-fidelity check: 2.5 mm curve-of-Spee threshold is not in the paper |
+| 2026-12-23 | gonzalez-mancilla-2022-dens-invaginatus-cbct-prevalence-sr-ma | source-data-issue | Source-fidelity check: "double" and "3.6x" were wiki computations; softened |
+| 2026-12-23 | armand-2019-comparison-root-canal-disinfection | source-data-issue | Source-fidelity check: deep-penetration inference removed |
+| 2026-12-23 | lunkad-2025-evaluation-of-surface-roughness-of | source-data-issue | Source-fidelity check: EVE Diacera roughness rose significantly at cycle 5; "no within-system differences" was wrong; 0.0325 um is the glazed control |
+| 2026-12-23 | ivanova-2020-bone-density-primary-stability-histomorphometric-maxilla | source-data-issue | Source-fidelity check: abstract-only: claims on residual graft and FDBA resorption removed |
+| 2026-12-23 | livas-2016-fixed-retention-unopposed-molar-overeruption | source-data-issue | Source-fidelity check: "first" claim softened |
+| 2026-12-23 | stacchi-2017-sintered-nanohydroxyapatite-vs-bovine-sinus-rct | source-data-issue | Source-fidelity check: "first" claim softened |
+| 2026-12-23 | aricioglu-2017-prf-sinus-membrane-perforation-animal | source-data-issue | Source-fidelity check: significance vs controls is visible for collagen only; "cost-free" and "best evidence" removed |
+| 2026-12-23 | aykol-sahin-2024-toothbrush-types-orthodontic-gingivitis | source-data-issue | Source-fidelity check: gingival index was lower than the orthodontic brush for both single-tufted and conventional brushes |
+| 2026-12-23 | wurtz-2026-cadcam-titanium-mesh-tenting-screw-gbr | source-data-issue | Source-fidelity check: 6-month bone height/width had been labelled as bone gain |
+| 2026-12-23 | kniha-2026-zirconia-titanium-microbial-anterior-rct | source-data-issue | Source-fidelity check: Actinobacteria were less abundant on zirconia, not titanium; Korean summary repaired |
+| 2026-12-23 | uesugi-2026-investigation-of-the-long-term | source-data-issue | Source-fidelity check: 6 of 9 failed patients (not 6 of 11 implants) had sinusitis; "largest/first" softened |
+| 2026-12-23 | bishti-2026-veneering-design-full-arch-sr | source-data-issue | Source-fidelity check: Korean label for multilayer corrected |
+| 2026-12-23 | valles-2022-soft-tissue-augmentation-tissue-thickening-implants-sr-ma | source-data-issue | Source-fidelity check: "first" and "gold standard" claims removed |
+| 2026-12-23 | legoff-2017-sjogren-classification-criteria-comparison | source-data-issue | Source-fidelity check: rewritten: n=290 and kappa 0.92 (not 170 and 0.73); SGUS raised sensitivity 87.4 to 91.1% |
+| 2026-12-23 | sperotto-2024-antibiotic-prophylaxis-infective-endocarditis-sr-ma | source-data-issue | Source-fidelity check: moderate risk is insufficient data, not no effect; RR 0.41 added; NICE 2008 did not recommend prophylaxis at all |
+| 2026-12-23 | ibikunle-2016-prednisolone-qol-third-molar-rct | source-data-issue | Source-fidelity check: "largest" claim removed |
+| 2026-12-23 | ufcd-2019-medically-complex-patients-management-guidelines | source-data-issue | Source-fidelity check: MRONJ drug holiday, INR limits, 5% tranexamic acid, HbA1c >9%, MI interval and vasoconstrictor table corrected; felypressin removed |
+| 2026-12-23 | mehta-2025-accuracy-assessment-robot-assisted-dental | source-data-issue | Source-fidelity check: "first" claim softened |
+| 2026-12-23 | nemec-2026-clear-aligner-patient-needs-expectations | source-data-issue | Source-fidelity check: 54.8% dissatisfaction is from one cited study, during treatment |
+| 2026-12-23 | montasser-2026-tmj-changes-clear-aligner-scoping-review | source-data-issue | Source-fidelity check: "first" claim softened |
+| 2026-12-23 | almalki-2024-clear-aligner-masticatory-stomatognathic-sr | source-data-issue | Source-fidelity check: bite force reduced to <20%, not by <20%; "first" claim softened |
+| 2026-12-23 | goncalves-2023-invisalign-upper-incisor-accuracy-sr | source-data-issue | Source-fidelity check: authors' positive overall conclusion added; "first" claim softened |
+| 2026-12-23 | fonseca-planells-2026-clear-aligner-maxillary-expansion-growing | source-data-issue | Source-fidelity check: "first" claims removed |
+| 2026-12-23 | baik-2024-3d-printed-aligner-premolar-extrusion-force-moment | source-data-issue | Source-fidelity check: "first" claim softened |
+| 2026-12-23 | crego-ruiz-2023-periodontal-gingival-recession-aligner-vs-fixed-sr-ma | source-data-issue | Source-fidelity check: I2=99% applies to plaque index only; pocket depth rests on one study |
+| 2026-12-23 | huang-2026-clear-aligner-mandibular-advancement-vs-functional-class-ii-sr-ma | source-data-issue | Source-fidelity check: "first" claim softened |
+| 2026-12-23 | zhang-2025-clear-aligner-extraction-protocol-alveolar-bone-cbct | source-data-issue | Source-fidelity check: "first" claim softened |
+| 2026-12-23 | tabone-2026-clear-aligner-oral-microbiome-sr | source-data-issue | Source-fidelity check: "first" claim softened |
+| 2026-12-23 | kobkiatkawin-2025-clear-aligner-color-stability-brand | source-data-issue | Source-fidelity check: "first" claims softened |
+| 2026-12-23 | pak-2011-root-canal-pain-prevalence-severity | source-data-issue | Source-fidelity check: "first" wording softened (original supports it) |
+| 2026-12-23 | goncalves-2024-canal-taper-apex-locator-influence | source-data-issue | Source-fidelity check: rewritten: 25 roots; taper had no significant effect on EAL accuracy |
+| 2026-12-23 | nasiri-2021-apex-locator-generations-accuracy-sr-ma | source-data-issue | Source-fidelity check: rewritten: 15 studies, no significant difference between generations; journal and DOI checked |
+| 2026-12-23 | nowicka-2015-tomographic-reparative-dentin-pulp-capping | source-data-issue | Source-fidelity check: rewritten from the abstract: CBCT, not micro-CT; bridge ranking, tunnel defects and toxicity are not supported |
+| 2026-12-23 | gowda-2025-guided-tissue-regeneration-surgical-endodontic-outcome-umbrella | source-data-issue | Source-fidelity check: "first" claim softened |
+| 2026-12-23 | torabinejad-2017-ret-mta-apical-plug-sr-ma | source-data-issue | Source-fidelity check: 10 RCTs were included in subgroup analyses; "no RCTs" was wrong |
+| 2026-12-23 | lee-2026-residual-pericervical-apical-dentine-vertical | source-data-issue | Source-fidelity check: "first" claim softened |
+| 2026-12-23 | abubakr-2025-histological-immunohistochemical-analysis-periapical-lesions | source-data-issue | Source-fidelity check: "first" claim softened |
+| 2026-12-23 | alkhani-2026-optical-coherence-tomography-detection-dental | source-data-issue | Source-fidelity check: "first" claim softened |
+| 2026-12-23 | pimenta-carvalho-2021-differential-diagnosis-nonodontogenic-endodontic-radiolucent | source-data-issue | Source-fidelity check: "positive pulp test is the best red flag" was a wiki inference |
+| 2026-12-23 | thu-2024-digital-complete-denture-clinical-laboratory | source-data-issue | Source-fidelity check: "first" claims softened |
+| 2026-12-23 | goyal-2026-anthropometric-methods-vertical-dimension-occlusion-sr-ma | source-data-issue | Source-fidelity check: "first" claim softened |
