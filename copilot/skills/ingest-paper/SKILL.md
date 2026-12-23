@@ -78,6 +78,7 @@ Dispatch **all papers at once** — one `Agent` call per paper, in a **single me
 - The subagent does **NOT** touch `index.md`, does **NOT** git-commit/push, and does **NOT** run qmd **index maintenance** (`qmd update` / `qmd embed`). Those are Phase 2, parent-only. **읽기 검색은 다르다** — Step 3.5(b)의 `qmd search`/`vsearch`는 서브에이전트가 **반드시** 돌려야 하고, MCP 도구가 아니라 **Bash CLI**로 돈다. (이 구분이 흐려서 `qmd-unavailable` 편차 7건이 났다.)
 - The subagent does **NOT** use `isolation: worktree` — it must write into the main working tree the parent then commits.
 - The subagent **logs deviations** immediately when it handles a non-standard case (empty PMC text, DOI conflict, category boundary, skipped step): `python3 scripts/log-deviation.py <stem> <type> "<desc>"` (non-blocking, <1s).
+- The subagent runs **Step 7.5** (`source-fidelity-check.py {stem} --new`) on its own pages and fixes every ERROR before returning.
 - The subagent **RETURNS** a compact record: `{stem, category, evidence_level, index_line, status: ok|skip:<reason>}`.
 
 Model routing per subagent (from Step 0 table):
@@ -250,6 +251,7 @@ Fill in all fields from the extracted text:
 Sections to write:
 1. **Why Ingested** — 1–2 sentences on why this paper, now (gap/conflict/new evidence/requested/current case); at least one `[[wiki/category/stem]]` wikilink to a page it reinforces/contradicts/extends, found via `qmd query` (never grep/find). **Mandatory** for papers ingested on/after 2026-05-27 (lint-enforced by `scripts/ingest-rationale-lint.py`).
 2. **Three-line Summary** (English) + **세줄요약** (Korean) — two separate sections, this order, each exactly 3 lines: study type/n/context, primary result with numbers, clinical implication or key limitation.
+   **Key Quotes** (`## Key Quotes`, right after 세줄요약, mandatory) — 3–5 short word-for-word quotes (≤25 words, `- "..." — p. N`) that carry the summary's key numbers. Pick the quotes **first**, then write the summary from them.
 3. **Document Information** — journal, DOI, institution
 4. **Key Contributions** — bullet points of novel claims
 5. **Methodology** — design, databases, n, outcomes
@@ -297,6 +299,20 @@ Add a one-line entry under the correct section heading in `/Users/oracleneo/llm-
 ```
 
 Find the correct section by matching the category to the section header. Use Edit tool to insert the new line at the **bottom** of the correct section (just before the blank line before the next `##`).
+
+---
+
+### Step 7.5 — Compare with the original (mandatory, serial AND batch)
+
+```bash
+python3 scripts/source-fidelity-check.py {stem} --new
+```
+
+lint checks format; this checks content against `papers/{stem}.*` — author, DOI, title, every key number in the three-line summary, every Key Quote. **ERROR → re-read the original and fix the page. Never fix it by rewording around the check.** Own arithmetic: `[calc]` on the line. Own interpretation: `[inference]`. Read the warnings too ("first/largest", "equivalent/non-inferior", numbers outside the summary). `--finish` runs the same check and stops on errors, but the single-paper path does not use `--finish`, so run it here.
+
+A pass does not prove the page is right: a real number with the wrong meaning (e.g. BDI = depression scale, read as bruxism severity) passes. Check what each scale, group and comparator means yourself.
+
+**Abstract-only paper (`full_text: false`)** → use the short template in [reference.md](reference.md) for Steps 5 and 6.
 
 ---
 
