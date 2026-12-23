@@ -2,7 +2,7 @@
 title: "Effect of preparation convergence on retention of multiple unit restorations — An in vitro study"
 authors: Dileep Nag Vinnakota
 year: 2015
-doi: 10.4103/0976-237X.161914
+doi: 10.4103/0976-237X.161904
 category: [prosthetic-materials]
 pdf_path: /Users/oracleneo/llm-wiki/papers/vinnakota-2015-convergence-retention-multiple-unit-invitro.pdf
 pdf_filename: vinnakota-2015-convergence-retention-multiple-unit-invitro.pdf
