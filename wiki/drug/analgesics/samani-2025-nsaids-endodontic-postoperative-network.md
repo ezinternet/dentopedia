@@ -33,7 +33,7 @@ NSAIDs·코르티코스테로이드가 모든 시점에서 통증 유의하게 �
 Network meta-analysis of 16 RCTs (n=2,021) comparing medications for post-operative endodontic pain (PEP) after non-surgical root canal treatment. NSAIDs and corticosteroids showed statistically significant pain reduction at all assessed timepoints (8, 12, 24, 48, 72 hours). Effect sizes diminished over time, with the largest effect at 8 hours (pooled effect −3.10, I²=100%) and smallest at 72 hours (−0.64, I²=73.1%). Funnel plot was symmetrical (low publication bias). High heterogeneity limits direct clinical translation of pooled estimates.
 
 ## Key Contributions
-- First network MA to systematically compare medications at 5 timepoints across 8–72 h post-NSRCT
+- Network MA that compares medications at 5 timepoints across 8–72 h post-NSRCT
 - Confirms NSAIDs + corticosteroids as statistically effective across all timepoints
 - Effect magnitude declines predictably: 8h > 12h > 24h > 48h > 72h
 - Symmetrical funnel plot → publication bias unlikely
