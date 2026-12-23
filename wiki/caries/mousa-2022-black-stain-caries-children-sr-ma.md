@@ -12,7 +12,7 @@ evidence_level: sr+ma
 source_collection: pubmed-text
 text_path: /Users/oracleneo/llm-wiki/papers/mousa-2022-black-stain-caries-children-sr-ma.txt
 text_filename: mousa-2022-black-stain-caries-children-sr-ma.txt
-full_text: false
+full_text: true
 tags: [black-stain, caries, children, meta-analysis, actinomyces, caries-risk]
 relations:
   - type: extends
