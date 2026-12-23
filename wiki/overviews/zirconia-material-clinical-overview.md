@@ -17,7 +17,7 @@ tags: [zirconia, y-tzp, monolithic-zirconia, ltd, low-temperature-degradation, c
 
 > [!summary] 한국어 핵심요약
 > - 세라믹 강도 위계: 다결정 지르코니아(Y-TZP, 800–1500 MPa)가 치과 세라믹 강도 사다리 최상단 — 이규산리튬(lithium disilicate, 300–500 MPa)의 2배 이상, 장석질 도재(70–90 MPa)의 약 10배(Warreth 2020).
-> - 세대 분류 — 강도 vs 투명도 trade-off: 이트리아 함량 증가(3Y-TZP→4Y-PSZ→5Y-PSZ)는 투명도를 얻는 대신 굴곡강도(900–1200→700–900→600–700 MPa)와 파괴인성을 잃는다. 입방상(cubic phase)은 변태강화가 불가하기 때문(Cesar 2024).
+> - 세대 분류 — 강도 vs 투명도 trade-off: 이트리아 함량 증가(3Y-TZP→4Y-PSZ→5Y-PSZ)는 투명도를 얻는 대신 굴곡강도(약 1000–1200→900–1000→600–800 MPa)와 파괴인성을 잃는다. 입방상(cubic phase)은 변태강화가 불가하기 때문(Cesar 2024).
 > - 변태강화(transformation toughening)가 핵심 기계적 자산이자 LTD의 원인: 균열 첨단 응력이 정방→단사정(t→m) 변태(약 3–5% 부피팽창, Kengtanyakich 2020)를 유발해 균열을 닫고 파괴인성을 높인다(KIc 3.5–4.9 MPa·m^0.5; Yan 2018, Chopra 2024). 동일한 상 불안정성이 체온·습기에서 저온분해(Low-Temperature Degradation, LTD) 취약성을 만든다(Chopra 2024).
 > - 임상 파절 기원은 블록 내재 결함이 아니라 CAD/CAM 밀링 결함: as-sintered 시편은 밀링 gouge·edge chip에서 파절(낮은 평균강도·높은 Weibull), 연마 시 내재 기공·결정군집으로 이동(높은 평균·낮은 Weibull). 어느 표면 상태도 신뢰도가 명확히 우월하지 않음(Kwon 2024).
 > - 베니어 지르코니아 5년 생존율은 금속도재관과 동등(97.6% vs 98.3%, NS)하나 재료 파절률은 10배 높음(2.1% vs 0.2%, p=0.001). chipping은 거의 동일(2.8% vs 2.9%)(Pjetursson 2018, SR 35편 n=5,275).
@@ -37,7 +37,7 @@ tags: [zirconia, y-tzp, monolithic-zirconia, ltd, low-temperature-degradation, c
 
 ## Three-line Summary
 
-Synthesis of dental zirconia across 22 studies: evolution from opaque 3Y-TZP cores (900–1200 MPa; LTD-susceptible via t→m phase transformation) through yttria-content-graded generations to composition-gradient multilayer blocks; strength hierarchy Y-TZP (800–1500 MPa) > lithium disilicate (300–500 MPa) > feldspathic porcelain (70–90 MPa; Warreth 2020), with each generation trading strength for translucency as cubic phase increases (Cesar 2024).
+Synthesis of dental zirconia across 22 studies: evolution from opaque 3Y-TZP cores (~1000–1200 MPa; LTD-susceptible via t→m phase transformation) through yttria-content-graded generations to composition-gradient multilayer blocks; strength hierarchy Y-TZP (800–1500 MPa) > lithium disilicate (300–500 MPa) > feldspathic porcelain (70–90 MPa; Warreth 2020), with each generation trading strength for translucency as cubic phase increases (Cesar 2024).
 
 5-year survival is comparable to metal-ceramic (veneered 97.6% vs 98.3%, NS; monolithic 91–100%), but veneered zirconia has 10× higher material fracture (2.1% vs 0.2%, p=0.001; Pjetursson 2018 SR, 35 studies, n=5,275); intraoral LTD confirmed from 6 months, progressing significantly to 5 years as localized monoclinic clusters, glazing offers no protection, and grain pull-out from occlusal tribological stress raises a new nanoparticle-release concern (Koenig 2021, 2024).
 
@@ -47,7 +47,7 @@ For conservative fixed replacements on intact abutments: zirconia RBFPD reaches 
 
 ## 세줄요약
 
-치과용 지르코니아 22편 종합: 불투명 3Y-TZP 코어(900–1200 MPa, 정방→단사정 변태강화·LTD 취약)에서 조성경사 다층 블록까지 진화; 강도 위계 Y-TZP > 이규산리튬(300–500 MPa) > 장석질 도재(70–90 MPa; Warreth 2020); 이트리아 함량↑ = 투명도↑·입방상↑ but 변태강화 약화→강도↓(Cesar 2024).
+치과용 지르코니아 22편 종합: 불투명 3Y-TZP 코어(약 1000–1200 MPa, 정방→단사정 변태강화·LTD 취약)에서 조성경사 다층 블록까지 진화; 강도 위계 Y-TZP > 이규산리튬(300–500 MPa) > 장석질 도재(70–90 MPa; Warreth 2020); 이트리아 함량↑ = 투명도↑·입방상↑ but 변태강화 약화→강도↓(Cesar 2024).
 
 5년 생존율은 금속도재관과 유사(베니어 97.6% vs 98.3%, NS)하나 재료 파절은 10배 높고(2.1% vs 0.2%, p=0.001; Pjetursson 2018 SR, 35편), 구강 내 LTD는 6개월부터 확인·5년까지 유의 진행, 유약 보호효과 없음; 5년 교합 tribological 마모에서 나노입자 유출 가능성 신규 우려(Koenig 2024).
 
@@ -61,7 +61,7 @@ CAD/CAM 밀링 결함이 임상 파절의 주된 기원이며, 구강 내 파절
 
 1. **Ceramic strength hierarchy**: Polycrystalline zirconia (Y-TZP, 800–1500 MPa) anchors the top of the dental ceramic strength ladder — more than double lithium disilicate (300–500 MPa) and an order of magnitude above feldspathic porcelain (70–90 MPa) (Warreth 2020).
 
-2. **Generational taxonomy — strength vs. translucency trade-off**: Each increase in yttria content from 3Y-TZP through 4Y-PSZ to 5Y-PSZ gains translucency (>50% cubic phase at 5Y) at the direct cost of flexural strength (900–1200 MPa → 700–900 MPa → 600–700 MPa) and fracture toughness, because cubic phase cannot undergo transformation toughening (Cesar 2024).
+2. **Generational taxonomy — strength vs. translucency trade-off**: Each increase in yttria content from 3Y-TZP through 4Y-PSZ to 5Y-PSZ gains translucency (>50% cubic phase at 5Y) at the direct cost of flexural strength (~1000–1200 MPa → 900–1000 MPa → 600–800 MPa) and fracture toughness, because cubic phase cannot undergo transformation toughening (Cesar 2024).
 
 3. **Transformation toughening is the central mechanical asset — and the LTD liability**: Stress at a crack tip drives tetragonal → monoclinic (t→m) phase transformation (about 3–5% volume expansion; Kengtanyakich 2020) that closes the crack and raises fracture toughness (KIc 3.5–4.9 MPa·m^0.5 versus 2–2.8 for lithium disilicate; Yan 2018, Chopra 2024). The same phase susceptibility makes 3Y-TZP vulnerable to moisture-driven LTD at body temperature (Chopra 2024).
 
@@ -87,16 +87,16 @@ Cesar et al. (2024) established the definitive generational taxonomy after scree
 
 | Generation | Composition | Cubic phase | Flexural strength | Translucency | Clinical role |
 |---|---|---|---|---|---|
-| 1st gen | 3Y-TZP (high alumina ~0.25 wt%) | <5% | 900–1200 MPa | Low (opaque) | Framework/core only; veneered |
-| 2nd gen | Low-alumina 3Y-TZP | <5% | 900–1100 MPa | Improved | Monolithic posterior crowns/FPDs |
-| 3rd gen | 4Y-PSZ | >30% | 700–900 MPa | High | Monolithic anterior and posterior |
-| 4th gen | 5Y-PSZ | >50% | 600–700 MPa | Very high | Monolithic esthetic restorations |
-| Ultra | >5 mol% Y | ~60% | 500–600 MPa | Maximum | High-esthetic, limited load areas |
-| Current standard | Composition-gradient multilayer | Varies by layer | 3Y base + 5Y occlusal/incisal | Layered gradient | Full-contour, all indications |
+| 1st gen | 3Y-TZP (high alumina ~0.25 wt%) | ~6–15% | ~1000–1200 MPa | Low (opaque) | Framework/core only; veneered |
+| 2nd gen | Low-alumina 3Y-TZP | ~6–15% | ~1000–1200 MPa | Improved | Monolithic posterior crowns/FPDs |
+| 3rd gen | 4Y-PSZ | 25–30% | 900–1000 MPa | High | Monolithic anterior and posterior |
+| 3rd gen | 5Y-PSZ | ~50–80% | 600–800 MPa | Very high | Monolithic esthetic restorations |
+| 3rd gen | >5 mol% Y | >50% | 500–600 MPa | Maximum | High-esthetic, limited load areas |
+| 4th gen (market trend) | Composition-gradient multilayer | Varies by layer | 3Y base + 5Y occlusal/incisal | Layered gradient | Full-contour, all indications |
 
-**The alumina/yttria trade-off is the engine of every generation**: alumina (~0.25 wt%) improved sinterability and grain boundary strength in 1st gen, but reduces light transmittance. Reducing alumina and increasing yttria stabilizes more cubic phase (larger grains → less light scattering → more translucent), but cubic phase cannot transform under stress → no transformation toughening → lower KIc. Composition-gradient multilayer blocks resolve this by placing tough 3Y-TZP at the structural gingival zone and translucent 5Y-PSZ at the incisal/occlusal zone; inter-layer flaw problems of earlier versions have been resolved by newer powder compaction technology (Cesar 2024).
+**The alumina/yttria trade-off is the engine of every generation**: alumina (~0.25 wt%) improved sinterability and grain boundary strength in 1st gen, but reduces light transmittance. Reducing alumina and increasing yttria stabilizes more cubic phase (larger grains → less light scattering → more translucent), but cubic phase cannot transform under stress → no transformation toughening → lower KIc. Composition-gradient multilayer blocks resolve this by placing tough 3Y-TZP at the structural gingival zone and translucent 5Y-PSZ at the incisal/occlusal zone; inter-layer flaw problems of earlier versions appear to have been solved by newer powder compaction technology (Cesar 2024).
 
-High-speed sintering (30–90 min vs. ~8 h standard) and 3D-printed zirconia remain under development and are not yet clinically reliable (Cesar 2024).
+High-speed sintering (down to 25 min vs. 8–12 h) shows promising strength but needs more clinical study, and 3D-printed zirconia still falls behind milled (Cesar 2024).
 
 Warreth (2020) provides the broader ceramic hierarchy context: zirconia at 800–1500 MPa sits above all other dental ceramic classes, enabling its use in high-load posterior positions and multi-unit frameworks where glass-based ceramics would fail.
 
