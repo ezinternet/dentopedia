@@ -48,6 +48,8 @@ first 12 months after extraction**, with most resorption (~two-thirds of horizon
 - Analysis: paired comparisons over the 12-month follow-up.
 
 ## 4. Key Results and Benchmarks
+> **Source note**: only the abstract is held. It confirms 46 patients, 12 months and that major changes occur within the first year; the ~50% and two-thirds figures come from the full text and could not be checked here.
+
 - **Buccolingual ridge width**: reduced approximately 50% during the 12-month observation period (~12 mm baseline → ~5.9 mm at 12 months in original reporting).
 - **Two-thirds of total horizontal resorption occurred within the first 3 months** after extraction.
 - Vertical changes (mid-buccal): less pronounced than horizontal but still measurable.
