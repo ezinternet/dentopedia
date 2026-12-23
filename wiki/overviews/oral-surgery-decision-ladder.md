@@ -70,7 +70,7 @@ PRF: 초기 2–3개월 통증 −66%·연조직 +75%·골충전 +85%, 6개월 �
 | [[oral-surgery/third-molar/bailey-2020-surgical-techniques-mandibular-wisdom-teeth-sr]] | sr (Cochrane) | 피판·설신경 보호·골삭제 — 종합 비교 |
 | [[oral-surgery/nerve-injury/sarikov-2014-ian-injury-third-molar-review]] | narrative-review (14편) | IAN 손상 0.35-8.4%. 24세 초과·수평매복·수련의 위험 |
 | [[oral-surgery/nerve-injury/li-2022-ian-position-nerve-injury-sr-ma]] | sr+ma (11편) | 설측 canal 위치 → IAN 손상 위험↑. 사전 영상평가 |
-| [[oral-surgery/nerve-injury/lee-2015-inferior-alveolar-nerve-injury-management]] | case-report | IAN 노출 → dexamethasone 국소 + prednisolone tapering → 36d 회복 |
+| [[oral-surgery/nerve-injury/lee-2015-inferior-alveolar-nerve-injury-management]] | case-report | IAN 노출 → dexamethasone 국소 + prednisolone tapering → 36일째 감각 거의 회복(대조군 없음, 자연 회복과 구분 불가) |
 | [[oral-surgery/third-molar/pires-2017-late-mandibular-fracture-third-molar-sr]] | sr (124례) | 지연 골절 1-3주 내 하악각. 깊은 매복·수평·얇은 설측판 위험 |
 | [[guillaumet-claure-2022-iatrogenic-mandibular-fracture-third-molar-sr]] | sr | 의인성 골절 0.0033-0.075%. 40-60세 남성·깊은 매복 |
 | [[oral-surgery/third-molar/cervera-espert-2016-coronectomy-mandibular-third-molar-sr]] | sr+ma (12편) | Coronectomy — IAN·dry socket 유의 감소. 치근편 2y 2mm 이동 |
