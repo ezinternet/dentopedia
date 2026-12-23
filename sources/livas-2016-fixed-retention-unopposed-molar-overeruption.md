@@ -45,7 +45,7 @@ partial occlusal contact restrained eruption as well as fixed retention.
 
 ## 2. Key Contributions
 
-1. **First clinical study** of whether bonded multistranded sectional retention wires actually prevent overeruption of nonoccluding mandibular second molars.
+1. **Clinical study** of whether bonded multistranded sectional retention wires actually prevent overeruption of nonoccluding mandibular second molars.
 2. Finds **no statistically significant difference** between fixed retention and partial-contact controls — both ~0.1 mm movement, clinically insignificant.
 3. Concentrates **overeruption epidemiology** from prior literature: ≥2 mm risk 4.9× over 12 y; 18% never overerupt; maxillary > mandibular; fastest in first years; younger age amplifies.
 
