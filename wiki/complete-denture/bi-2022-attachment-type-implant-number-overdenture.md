@@ -19,7 +19,7 @@ Bayesian NMA of 28 studies (19 RCTs, n=1166 patients, 2666 implants) simultaneou
 
 Only 4-implant bar and 4-implant telescopic overdentures showed significantly less marginal bone loss than 2-implant locator; all other attachment-implant combinations showed no significant difference in MBL, PPD, plaque, bleeding, or gingival index.
 
-Overall implant survival was 98.4%, and since most combinations are clinically equivalent, attachment selection can be individualized based on cost, hygiene access, and patient factors.
+Overall implant survival was 98.4%, and since most combinations did not differ significantly, attachment selection can be individualized based on cost, hygiene access, and patient factors.
 
 ## 세줄요약
 
@@ -27,7 +27,7 @@ Overall implant survival was 98.4%, and since most combinations are clinically e
 
 4임플란트+바 및 4임플란트+텔레스코픽만이 2임플란트+로케이터보다 변연골 소실이 유의하게 적었고, 나머지 조합 간에는 변연골소실·탐침깊이·치태·출혈·치은지수 모두 유의차 없었다.
 
-전체 임플란트 생존율 98.4%이며 대부분 조합이 임상적으로 동등하므로, 어태치먼트 선택은 비용·위생관리 용이성·환자 인자에 따라 개별화할 수 있다.
+전체 임플란트 생존율 98.4%이며 대부분 조합 간 유의차가 없으므로, 어태치먼트 선택은 비용·위생관리 용이성·환자 인자에 따라 개별화할 수 있다.
 
 ## Summary
 
