@@ -43,7 +43,7 @@ ZOE as pulpectomy root filling material in primary teeth: no significant differe
 
 ## 2. Key Contributions
 
-- First meta-analysis (per the authors) to directly compare Ca(OH)2/iodoform paste against ZOE (and ZOE/iodoform, and ZOE/iodoform combined with Ca(OH)2) for primary tooth pulpectomy outcomes.
+- Meta-analysis directly comparing Ca(OH)2/iodoform paste against ZOE (and ZOE/iodoform, and ZOE/iodoform combined with Ca(OH)2) for primary tooth pulpectomy outcomes.
 - Synthesizes 15 studies (1,669 primary teeth: 337 anterior, 1,332 molars) across follow-up periods from 1 week to 30 months.
 - Stratifies analysis by study quality (modified CONSORT 2010 checklist, 27-point scale) revealing that conclusions differ substantially between high-quality and moderate-quality studies — a methodological contribution beyond the raw pooled result.
 - Provides a clinical recommendation stratified by expected tooth exfoliation timing: Ca(OH)2/iodoform for teeth nearing exfoliation; ZOE or ZOE/iodoform+Ca(OH)2 otherwise.
