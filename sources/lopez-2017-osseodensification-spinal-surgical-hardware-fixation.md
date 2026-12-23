@@ -11,7 +11,7 @@ source_collection: external
 
 ## Why Ingested
 
-Cross-disciplinary validation of the osseodensification (OD) mechanism — the first application outside dentistry (spinal hardware fixation in a sheep model), showing OD raises pullout strength, BIC and BAFO. Strengthens the mechanistic generalizability claim in [[overviews/osseodensification-clinical-applications]] by demonstrating the compaction-autografting effect holds in non-dental bone.
+Cross-disciplinary validation of the osseodensification (OD) mechanism — a first spine-model assessment (spinal hardware fixation in sheep), showing OD raises pullout strength, BIC and BAFO. Strengthens the mechanistic generalizability claim in [[overviews/osseodensification-clinical-applications]] by demonstrating the compaction-autografting effect holds in non-dental bone.
 
 ## Three-line Summary
 
@@ -37,7 +37,7 @@ and BAFO (p=0.024) vs regular drilling over 0/3/6-week time points.
 - **Primary Question**: Does osseodensification drilling improve pullout strength and bone integration of spinal surgical hardware vs regular drilling?
 
 ## 2. Key Contributions
-- **Translates OD outside dentistry** — first published application of Densah/OD principle to spinal hardware fixation.
+- **Translates OD outside dentistry** — first assessment in a spine model, per the authors.
 - Pullout strength significantly higher for OD vs regular drilling (collapsed over time, **p<0.01**; Wilcoxon at C2/C4 p=0.031; C3 collapsed at 3+6 weeks p=0.027).
 - BIC% significantly higher for OD vs R (**p<0.01**).
 - BAFO% significantly higher for OD vs R (**p=0.024**).
