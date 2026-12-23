@@ -40,9 +40,9 @@ SR+MA+TSA of 29 RCTs (4,341 patients): single-visit RCT did not increase long-te
 
 ## 2. Key Contributions
 
-1. First SR+MA to apply **Trial Sequential Analysis (TSA)** to the single-visit vs multiple-visit RCT evidence base — separates spuriously crossed significance thresholds from true firm evidence.
-2. Demonstrates that **long-term complications** (≥1 year: pain, infection, periapical lesion change) are equivalent between strategies (RR 1.00; 95% CI 0.75–1.35; weak evidence; n=1,257 teeth, 10 trials).
-3. **Postoperative pain** is also equivalent (RR 0.99; 95% CI 0.76–1.30; moderate evidence; n=3,008 teeth, 20 trials).
+1. Applies **Trial Sequential Analysis (TSA)** to the single-visit vs multiple-visit RCT evidence base — separates spuriously crossed significance thresholds from true firm evidence.
+2. Demonstrates that **long-term complications** (≥1 year: pain, infection, periapical lesion change) do not differ significantly between strategies (RR 1.00; 95% CI 0.75–1.35; weak evidence; n=1,257 teeth, 10 trials).
+3. **Postoperative pain** also does not differ significantly (RR 0.99; 95% CI 0.76–1.30; moderate evidence; n=3,008 teeth, 20 trials).
 4. **Flare-up** is significantly higher with single-visit (RR 2.13; 95% CI 1.16–3.89; very weak evidence; n=1,110 teeth, 8 trials) — but a single high-incidence study drives the estimate; excluding it renders the finding non-significant (RR 1.85; 0.89–3.86).
 5. Meta-regression shows preoperative pulp status (vital/non-vital), pain, periapical lesion, instrumentation type, and intracanal medication do **not** significantly moderate any outcome.
 6. GRADE: long-term complications = weak; pain = moderate; flare-up = very weak.
