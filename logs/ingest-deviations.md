@@ -1650,3 +1650,19 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-12-23 | mortazavi-2012-ethanol-wet-bonding-clinical-trial | source-data-issue | Source-fidelity check: ethanol wet bonding retention at 9 months is 91.67%, not 100% |
 | 2026-12-23 | gousias-2025-preemptive-analgesia-periodontal-implant-sr-ma | source-data-issue | Source-fidelity check: benefit lasts up to 8 h, not 72 h; 1,008 patients, not 1,995; rewritten |
 | 2026-12-23 | betancourt-2016-mb2-prevalence-location-cbct | source-data-issue | Source-fidelity check: DOI and journal corrected |
+| 2026-12-23 | kim-2023-bsrp-vs-scrp-prospective-multicenter | source-data-issue | Source-fidelity check: one screw fracture in the BSRP group was missing from the summary |
+| 2026-12-23 | gaspar-2022-implant-stability-osseodensification-conventional-sr-ma | source-data-issue | Source-fidelity check: Korean summary was unfinished |
+| 2026-12-23 | shalavi-2021-qmix-root-canal-irrigation-overview | source-data-issue | Source-fidelity check: page described content not in the paper (protocol, water flush, 2% CHX); author and DOI corrected; rewritten |
+| 2026-12-23 | prott-2024-partial-coverage-restorations-posterior-sr-ma | source-data-issue | Source-fidelity check: review found no material difference in non-vital teeth, added; 93.5/83.1 subgroup not in held text |
+| 2026-12-23 | gehrke-2024-implant-dentistry-review-2024 | source-data-issue | Source-fidelity check: page described another paper; rewritten from the held PDF |
+| 2026-12-23 | visconti-2026-zygomatic-implants-severely-atrophic | source-data-issue | Source-fidelity check: wording of failure and complication odds |
+| 2026-12-23 | jofre-2010-splinting-mini-implants-marginal-bone-loss-rct | source-data-issue | Source-fidelity check: bone-loss difference is a trend, p value for vertical loss not reported |
+| 2026-12-23 | el-kholey-2019-drilling-technique-low-density-bone-sr | source-data-issue | Source-fidelity check: held PDF is another paper; page rests on the PubMed abstract (PMID 31205268) |
+| 2026-12-23 | buyukkurt-2006-prednisolone-diclofenac-third-molar-rct | source-data-issue | Source-fidelity check: which comparisons were significant at 6 h and 7 h |
+| 2026-12-23 | li-2022-ian-position-nerve-injury-sr-ma | source-data-issue | Source-fidelity check: "strongest predictor" not in the paper; OR added |
+| 2026-12-23 | sansupakorn-2024-osfe-bcp-graft-versus-no-graft-rct | source-data-issue | Source-fidelity check: only 20 implants in the 1-year analysis |
+| 2026-12-23 | cho-2018-professional-mechanical-tooth-cleaning-preventive-maintenance-interval | source-data-issue | Source-fidelity check: year, issue and DOI; motivation effect not significant |
+| 2026-12-23 | gaviria-2014-current-trends-dental-implants-review | source-data-issue | Source-fidelity check: 95.5 vs 75.4% is an animal study; SLA "gold standard" not in the paper |
+| 2026-12-23 | brizuela-velasco-2015-insertion-torque-isq-micromobility | source-data-issue | Source-fidelity check: 150 µm corresponds to 11.57 N·cm, so no minimum torque follows |
+| 2026-12-23 | ravindran-2010-flapless-implant-surgery-soft-tissue | source-data-issue | Source-fidelity check: papilla index already differed at baseline |
+| 2026-12-23 | simasetha-2021-surface-treatment-lithium-disilicate-bond-strength | source-data-issue | Source-fidelity check: only one of three silanes alone equalled control; group values corrected |
