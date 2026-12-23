@@ -1,6 +1,6 @@
 ---
-title: "Smear Layer Removing Ability of Root Canal Irrigants: A Literature Review"
-authors: Zahed Mohammadi, Sousan Shalavi, Latif Barghi, Hamid Jafarzadeh
+title: "Smear Layer Removing Ability of Root Canal Irrigation Solutions: A Review"
+authors: Mohammadi Z, Shalavi S, Yaripour S, Kinoshita JI, Manabe A, Kobayashi M, Giardino L, Palazzi F, Sharifi F, Jafarzadeh H
 year: 2019
 doi: null
 category: [endodontics/irrigation]
@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Narrative review of smear layer removal efficacy of root canal irrigants: MTAD fastest overall
+Narrative review (J Contemp Dent Pract 2019;20(3):395–402; only the abstract is held) of how well root canal irrigants remove the smear layer: EDTA, MTAD, Tetraclean, citric acid, QMiX, maleic acid, phosphoric acid, HEBP and SmearClear.
 
-QMix ≈ EDTA
+MTAD is described as superior to and faster than EDTA, although the authors note that some reports rank EDTA above MTAD and call that comparison controversial; QMiX is considered as efficient as EDTA, maleic acid similar or even better, and phosphoric acid comparable.
 
-maleic acid ≈ EDTA; HEBP (etidronate) weakest; NaOCl alone inadequate.
+HEBP can be combined with NaOCl but is a weak decalcifying agent and cannot serve as the sole final rinse, whereas QMiX should be used as a final rinse; the choice depends on the clinical situation.
 
 ## 세줄요약
 
-Narrative review of smear layer removal efficacy of root canal irrigants: MTAD fastest overall
+근관 세척제의 도말층 (Smear Layer) 제거 능력에 대한 서술적 고찰 (J Contemp Dent Pract 2019;20(3):395–402, 초록만 보유): EDTA·MTAD·Tetraclean·구연산·QMiX·말레산·인산·HEBP·SmearClear.
 
-QMix ≈ EDTA
+MTAD가 EDTA보다 우수하고 빠르다고 기술하지만, EDTA가 더 낫다는 보고도 있어 저자들은 이 비교를 논란으로 본다; QMiX는 EDTA와 동등, 말레산은 비슷하거나 더 나음, 인산은 EDTA에 견줄 만함.
 
-maleic acid ≈ EDTA; HEBP (etidronate) weakest; NaOCl alone inadequate.
+HEBP는 NaOCl과 병용할 수 있으나 탈회력이 약해 단독 최종 세척제로 쓸 수 없고, QMiX는 최종 세척에 사용한다; 선택은 임상 상황에 따른다.
 
 ## 1. Document Information
 - **Journal**: Journal of Contemporary Dental Practice 20(3):395–402, 2019
@@ -31,47 +31,29 @@ maleic acid ≈ EDTA; HEBP (etidronate) weakest; NaOCl alone inadequate.
 - **Study type**: Narrative review
 
 ## 2. Key Contributions
-- Comprehensive comparison of smear layer-removing irrigants: EDTA, MTAD, QMix, maleic acid, citric acid, HEBP, NaOCl, CHX
-- **MTAD**: superior smear layer removal speed vs. EDTA; complete removal in shorter contact time
-- **QMix**: equivalent to EDTA for smear layer removal; advantage of combined antibacterial (CHX) action
-- **Maleic acid (7%)**: comparable to EDTA 17%; lower surface tension may aid penetration
-- **HEBP (etidronate)**: weakest chelating action; not recommended as sole smear layer remover
-- **NaOCl alone**: cannot remove smear layer inorganic component; EDTA/chelator always required
-- **CHX**: no chelating action; smear layer remains; antibacterial only
+- Compares smear-layer removal across EDTA, MTAD, Tetraclean, citric acid, QMiX, maleic acid, phosphoric acid, HEBP and SmearClear.
+- Leaves the MTAD-versus-EDTA ranking open ("controversial").
 
 ## 3. Methodology
-- Narrative review; no systematic search protocol or PRISMA
-- Sources: PubMed literature up to ~2018
-- Authors: Experienced endodontists; included in vitro, in vivo, and clinical data where available
-- No quantitative pooling; qualitative summary by irrigant type
+- Narrative review; no search protocol described in the abstract. Only the abstract is held.
 
 ## 4. Key Results by Irrigant
 
-### Chelating agents (smear layer removal)
-| Irrigant | Efficacy | Notes |
-|---|---|---|
-| EDTA 17% | Standard reference | Requires 1–3 min contact; removes inorganic smear |
-| MTAD | Superior to EDTA | Faster; also antibacterial (tetracycline + acid + detergent) |
-| QMix | ≈ EDTA | Adds CHX antibacterial; single-step |
-| Maleic acid 7% | ≈ EDTA | Lower surface tension; comparable removal |
-| Citric acid 10% | ≈ EDTA | Less studied; adequate chelation |
-| HEBP (etidronate) | Inferior | Weakest chelation; needs high concentration/contact |
-
-### Non-chelating agents
-| Irrigant | Smear layer | Notes |
-|---|---|---|
-| NaOCl (any %) | None | Dissolves organic component only; cannot remove inorganic |
-| CHX (any %) | None | No chelating action; purely antibacterial |
-
-### Recommended protocols (from review)
-- NaOCl throughout shaping → final rinse with EDTA 17% (1 min) or QMix or MTAD → distilled water rinse (for EDTA to avoid precipitate with NaOCl if sequenced incorrectly)
-- NaOCl + EDTA alternating sequence: removes both organic and inorganic smear layer components
+| Irrigant | Smear layer removal as stated in the abstract |
+|---|---|
+| MTAD | Superior to and faster than EDTA (comparison called controversial) |
+| Tetraclean | Acid + antibiotic + detergent, similar to MTAD; doxycycline is believed to help |
+| EDTA | Chelating agent; some reports rank it above MTAD, Tetraclean, SmearClear and 20% citric acid |
+| QMiX (CHX + EDTA + detergent) | As efficient as EDTA; use as the final rinse |
+| Maleic acid | Similar to or even better than EDTA |
+| Phosphoric acid | Comparable to EDTA |
+| Citric acid | Believed usable as a smear-removing agent |
+| HEBP | Weak decalcifying agent; compatible with NaOCl; not a sole final rinse |
+| SmearClear | 17% EDTA plus anionic and cationic (cetrimide) surfactants |
 
 ## 5. Limitations
-- Narrative review; no systematic search; selection bias possible
-- In vitro results dominate; clinical relevance unverified for most comparators
-- HEBP data sparse; requires larger confirmatory studies
-- MTAD tetracycline staining risk not addressed clinically
+- Abstract only: concentrations, contact times and protocols are not available here.
+- Narrative design; selection bias possible.
 
 ## 6. Related Work
 - Lim et al. 2020 (QMix antibacterial SR)
@@ -80,7 +62,6 @@ maleic acid ≈ EDTA; HEBP (etidronate) weakest; NaOCl alone inadequate.
 - Tonini et al. 2022 (irrigating solutions SR)
 
 ## 7. Glossary
-- **Smear layer**: Amorphous debris layer created by instrumentation; covers dentinal tubule orifices; inorganic (hydroxyapatite) + organic (collagen, bacteria, pulp remnants) components
-- **HEBP (etidronate)**: Bisphosphonate chelator; weaker than EDTA; proposed as NaOCl-compatible (no precipitate), but inferior smear removal
-- **MTAD**: Mixture of tetracycline isomer (doxycycline) + citric acid + Tween 80; removes smear layer + antibacterial
-- **Maleic acid**: Organic acid chelator; 7% solution ≈ EDTA 17% smear removal; proposed as less cytotoxic alternative
+- **Smear layer**: layer of organic and inorganic debris produced by instrumentation; may contain bacteria and hinder tubule penetration and sealer adaptation.
+- **HEBP (etidronate)**: weak chelator that can be combined with NaOCl.
+- **MTAD**: mixture of a tetracycline isomer (doxycycline), an acid and a detergent.
