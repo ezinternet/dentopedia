@@ -40,8 +40,15 @@ def make_stem(meta):
     return f"{author}-{year}-{slugify_title(meta.get('title', ''))}"
 
 
-def txt(e):
-    return "".join(e.itertext())
+def txt(e, skip=()):
+    if not skip:
+        return "".join(e.itertext())
+    parts = [e.text or ""]
+    for c in e:
+        if c.tag not in skip:
+            parts.append(txt(c, skip))
+        parts.append(c.tail or "")
+    return "".join(parts)
 
 
 def stem_owner_pmid(stem):
@@ -98,6 +105,12 @@ def jats_to_text(root):
         return "\n".join(out)
     for sec in body.findall('sec'):
         render_sec(sec, out, 2)
+    # 섹션 밖(본문 직속·floats-group)의 문단·표·그림 — 빠뜨리면 표 수치를 원문과 대조할 수 없다
+    loose = ET.Element('sec')
+    loose.extend([c for c in body if c.tag != 'sec'])
+    for fg in art.findall('.//floats-group'):
+        loose.extend(list(fg))
+    render_sec(loose, out, 2)
     return "\n".join(out)
 
 
@@ -113,10 +126,16 @@ def render_sec(sec, out, level):
         elif tag == 'sec':
             render_sec(child, out, min(level + 1, 6))
         elif tag in ('p', 'list', 'statement', 'disp-quote', 'boxed-text'):
-            t = txt(child).strip()
+            # 문단 안에 든 표·그림은 따로 뽑는다 — 그대로 이어 붙이면 셀 숫자가 "17.618.93"처럼 붙어버린다
+            inner = [e for e in child.iter() if e.tag in ('table-wrap', 'fig')]
+            t = txt(child, skip=('table-wrap', 'fig')).strip()
             if t:
                 out.append(t)
                 out.append("")
+            if inner:
+                box = ET.Element('sec')
+                box.extend(inner)
+                render_sec(box, out, level)
         elif tag == 'table-wrap':
             cap = child.find('caption')
             if cap is not None and txt(cap).strip():
@@ -124,8 +143,8 @@ def render_sec(sec, out, level):
             tb = child.find('.//table')
             if tb is not None:
                 for row in tb.iter('tr'):
-                    cells = [txt(c).strip() for c in row.iter('td')]
-                    if cells:
+                    cells = [txt(c).strip() for c in row if c.tag in ('td', 'th')]
+                    if any(cells):
                         out.append(" | ".join(cells))
             out.append("")
         elif tag == 'fig':
