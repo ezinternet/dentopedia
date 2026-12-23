@@ -1645,3 +1645,8 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-12-23 | attik-2022-comparison-of-biological-behavior-and | source-data-issue | Source-fidelity check: clinical indications not in the paper removed; calcium result corrected |
 | 2026-12-23 | koc-vural-2024-glass-hybrid-composite-bruxist-nccl-60m | source-data-issue | Source-fidelity check: p=0.464 is the chi-square test, 0.487 the log-rank test |
 | 2026-12-23 | gonzalez-2025-low-level-laser-third-molar-complications-sr-ma | source-data-issue | Source-fidelity check: unsupported wavelength, safety and time-point claims removed; low certainty added |
+| 2026-12-23 | li-2026-direct-pulp-capping-materials-rct-12mo | source-data-issue | Source-fidelity check: proximal surface was translated as mesial; 3-month p values not in held text |
+| 2026-12-23 | sanz-2017-bone-graft-gap-immediate-implant-rct | source-data-issue | Source-fidelity check: sample, follow-up, method, effect sizes and gap threshold did not match the held abstract; rewritten |
+| 2026-12-23 | mortazavi-2012-ethanol-wet-bonding-clinical-trial | source-data-issue | Source-fidelity check: ethanol wet bonding retention at 9 months is 91.67%, not 100% |
+| 2026-12-23 | gousias-2025-preemptive-analgesia-periodontal-implant-sr-ma | source-data-issue | Source-fidelity check: benefit lasts up to 8 h, not 72 h; 1,008 patients, not 1,995; rewritten |
+| 2026-12-23 | betancourt-2016-mb2-prevalence-location-cbct | source-data-issue | Source-fidelity check: DOI and journal corrected |
