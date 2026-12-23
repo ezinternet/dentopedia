@@ -88,6 +88,6 @@ Metal-component fractures (implant body, abutment, screw) carry the highest OR e
 
 ## Related Papers
 
-- [[implants/survival/barboza-2026-bruxism-implant-failure-umbrella-review]] — umbrella review reporting overall OR 4.68 for implant failure; this paper **extends** with 7-subgroup complication breakdown
+- [[implants/survival/barboza-2026-bruxism-implant-failure-umbrella-review]] — umbrella review citing one SR's OR of 4.68 for implant failure; this paper **extends** with 7-subgroup complication breakdown
 - [[implants/survival/chawki-2026-particularities-of-the-implant-supported]] — implant survival particularities; this paper **reinforces** the importance of bruxism as a risk modifier
 - [[overviews/bruxism-muscle-overload-axis]] — synthesis overview; these 7-subgroup ORs directly feed the evidence base
