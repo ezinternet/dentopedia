@@ -53,7 +53,7 @@ source_papers:
 
 > [!summary] 한국어 핵심요약
 > - **범주 구조**: 치과경영(Practice Management) 35편은 5개 주제군으로 정리된다 — ① 환자 안전 문화, ② 팀워크·커뮤니케이션, ③ 예약 불이행·관리, ④ 원격진료(Teledentistry), ⑤ 인력·의사결정·경제.
-> - **환자 안전 핵심 명제**: 치과 안전 사고의 원인은 개인 실수가 아니라 **시스템 구조와 안전 문화** — Bailey 2025(Safety I→II 전환, CRM), Padmanabhan 2024(7개 장벽·7개 요소 제도 프레임워크). 의료기관 대비 치과는 9/10 안전 문화 차원에서 하위 성적(Yansane 2020).
+> - **환자 안전 핵심 명제**: 치과 안전 사고의 원인은 개인 실수가 아니라 **시스템 구조와 안전 문화** — Bailey 2025(Safety I→II 전환, CRM), Padmanabhan 2024(7개 장벽·8개 요소 제도 프레임워크). 의료기관 대비 치과는 9/10 안전 문화 차원에서 하위 성적(Yansane 2020).
 > - **팀워크 효과**: 팀워크 과정(Teamwork Process)이 임상 성과와 유의한 중간 효과 상관(r=0.28, OR≈2.8); 구성 형태·규모·과제 유형에 무관하게 일관됨(Schmutz 2019 SR+MA, k=31). SBAR 구조화 인계 도구는 예기치 않은 사망·재입원 유의 감소(Muller 2018 SR).
 > - **예약 불이행(No-Show)**: 율은 국가·환경에 따라 **42–52%**로 매우 높음; 단일 최강 예측인자는 **예약-방문 간격(Lead Time)**(Alabdulkarim 2022, AUC 7.5% 기여). 문자(SMS) 알림보다 **음성 알림이 유의하게 우수**(Nelson 2011 RCT: 8.2% vs 17.7%, p=.04). 부모 불이행이 자녀 불이행의 최강 독립 예측인자(Samohyl 2021 AOR 4.19).
 > - **원격진료(Teledentistry, TDK)**: 우식 스크리닝 민감도 69.7%·특이도 97.4%(Lee 2024 SR+MA); 진단·치료계획 민감도 81–88%(Gurgel-Juarez 2022 우산 SR). 단 비용 효과성 근거는 취약(경제 평가 1차 연구 5편만, Scheerman 2024); 스페인어권 농촌 성인의 57%가 TDK에 관심 없음(Garcia 2023).
@@ -98,8 +98,8 @@ Five evidence clusters structure this synthesis:
 | [[practice-management/yansane-2020-patient-safety-culture-dentistry-assessment]] | cross-sectional | AHRQ MOSPSC adapted for dentistry (n=656, 4 US dental institutions): medical outperformed dental on 9/10 safety dimensions; dental relative strengths = organizational learning (85%) + teamwork (79%). |
 | [[practice-management/bailey-2021-patient-safety-culture-primary-dental-care]] | narrative-review | 95% of dental care in primary care but safety research from secondary settings; error is systemic not individual; second-victim recognition; over-regulation suppresses open reporting. |
 | [[practice-management/bailey-2025-patient-safety-dentistry-decade]] | narrative-review | Safety I→II transition; HALT/IMSAFE frameworks; CRM for hierarchy; wrong-tooth extraction removed from NHS never-events 2021; PSIRF + NHS primary-care safety strategy 2024. |
-| [[practice-management/padmanabhan-2024-patient-safety-dentistry-narrative]] | narrative-review | 7 barriers (historical focus, low perceived risk, no standardised reporting, professional autonomy, dispersed practice, profit, no culture) + 7-component institutional framework. |
-| [[practice-management/saeed-2024-leadership-patient-safety-dentistry]] | cross-sectional | n=104 dentists; leadership ↔ safety culture r=0.455; inspirational communication strongest predictor (r=0.504); teamwork and organizational learning highest-scoring safety dimensions. |
+| [[practice-management/padmanabhan-2024-patient-safety-dentistry-narrative]] | narrative-review | 7 barriers (historical focus, low perceived risk, no standardised reporting, professional autonomy, dispersed practice, profit, no culture) + 8-component institutional framework. |
+| [[practice-management/saeed-2024-leadership-patient-safety-dentistry]] | cross-sectional | n=104 dentists; leadership ↔ safety culture r=0.455; inspirational communication strongest correlate (r=0.504); teamwork and organizational learning highest-scoring safety dimensions. |
 
 ### Cluster 2: Teamwork & Communication
 
