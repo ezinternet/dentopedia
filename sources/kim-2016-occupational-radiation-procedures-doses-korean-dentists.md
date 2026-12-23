@@ -41,7 +41,7 @@ Cross-sectional survey of 658 South Korean dentists linked to national dose regi
 
 ## 2. Key Contributions
 
-- First large-scale Korean cohort linking dentist survey data to National Dose Registry dosimetry
+- Korean survey of 658 dentists linked to National Dose Registry dosimetry
 - Documents that panoramic radiography is the most common radiation procedure among Korean dentists, followed by intraoral and portable
 - Quantifies sex differences: male dentists perform more radiation procedures and receive higher annual doses
 - Identifies provincial vs metropolitan disparity in female dentists
