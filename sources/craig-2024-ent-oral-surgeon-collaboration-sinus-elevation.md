@@ -103,7 +103,7 @@ No prospective validation of the grading system exists, and most underlying evid
 ## 6. Related Work
 
 - [[sinus-lift/lateral/maska-2017-implant-grafting-success-mucosal-thickening-sinus]] — confirms physiologic MT does not affect implant survival (supports "no referral for MT" recommendation)
-- [[sinus-lift/pseudocyst/kucukkurt-2025-maxillary-sinus-pathologies-cbct-prevalence]] — prevalence data showing 68% of implant candidates have some pathology
+- [[sinus-lift/pseudocyst/kucukkurt-2025-maxillary-sinus-pathologies-cbct-prevalence]] — prevalence data showing 54.8% of implant candidates have some pathology
 - [[sinus-lift/pseudocyst/nosaka-2024-sinus-elevation-radiopaque-lesions-review]] — DDx framework for radiopaque sinus lesions
 - [[sinus-lift/lateral/kozuma-2017-chronic-sinusitis-sinus-augmentation-infection]] — chronic sinusitis as strongest predictor of MSE failure (supports Grade 5 contraindication)
 
