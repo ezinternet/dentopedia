@@ -26,7 +26,7 @@ relations:
 > - FTIR 확인: ClearCorrect의 고분자는 예전(2020 이전 연구)의 PU에서 현재 PETG 외층(ClearQuartz 3층)으로 업데이트됨
 > - 기전: PU 카바메이트기(-NHCOO-)가 PETG 에스터기(-COO-)보다 극성 높아 수분·색소 흡수 증가
 > - 임상 조언: 커피·차 섭취 시 교정장치 반드시 제거; 커피 중독자·고심미 요구 환자에는 PETG 기반 브랜드 우선 고려
-> - 기존 연구 대비 새로운 점: ClearCorrect 재료가 PU → PETG 외층으로 바뀐 것을 FTIR로 최초 확인
+> - 기존 연구 대비 새로운 점: ClearCorrect 재료가 PU → PETG 외층으로 바뀐 것을 FTIR로 확인
 
 ## Three-line Summary
 
@@ -46,7 +46,7 @@ FTIR로 확인: Invisalign=방향족 TPU, ClearCorrect=PETG 외층/PU 코어/PET
 
 ## Background
 
-According to PubMed ([DOI 10.1186/s12903-025-06343-1](https://doi.org/10.1186/s12903-025-06343-1)), aligner discoloration from beverages is a clinically significant issue because it affects patient self-esteem, can cause noncompliance, and is directly linked to the polymer chemistry used by each manufacturer. Different brands use different thermoplastics — polyurethane (PU), polyethylene terephthalate glycol (PETG), polyethylene terephthalate (PET) — with distinct color stability profiles. This study is the first to compare color stability across four brands simultaneously with molecular-level FTIR confirmation of polymer identity, and the first to detect the ClearCorrect material change from PU to PETG outer layer (ClearQuartz tri-layer).
+According to PubMed ([DOI 10.1186/s12903-025-06343-1](https://doi.org/10.1186/s12903-025-06343-1)), aligner discoloration from beverages is a clinically significant issue because it affects patient self-esteem, can cause noncompliance, and is directly linked to the polymer chemistry used by each manufacturer. Different brands use different thermoplastics — polyurethane (PU), polyethylene terephthalate glycol (PETG), polyethylene terephthalate (PET) — with distinct color stability profiles. This study compares color stability across four brands simultaneously with molecular-level FTIR confirmation of polymer identity, and detects the ClearCorrect material change from PU to PETG outer layer (ClearQuartz tri-layer).
 
 ## Methods
 
