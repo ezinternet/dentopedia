@@ -297,7 +297,7 @@ OD는 임플란트 안정성 지수(Implant Stability Quotient, ISQ)가 오스�
 - 골이식 여부는 생존율에 유의한 영향 없음
 - RBH가 충분할 때 무이식 선택 가능
 - CGF(Concentrated Growth Factors) 보조 효과 불확실 (Al-Aroomi 2024)
-- **임플란트 돌출 길이(Implant Protrusion Length, IPL)와 초기 골높이(Initial Bone Height, IBH)가 동내 골획득량(Intrasinus Bone Gain, IBG)의 핵심 변수**: Yu 2021(105 임플란트, 3~9년)과 Albash 2023(34 임플란트, CBCT 6개월)에서 IPL이 길수록 IBG 증가 경향 — 최적 IPL 범위 존재 (>2mm 권장, 과도한 돌출은 동내 이물반응 위험)
+- **임플란트 돌출 길이(Implant Protrusion Length, IPL)가 동내 골획득량(Intrasinus Bone Gain, IBG)의 핵심 변수** (Albash 2023에서 초기 골높이(Initial Bone Height, IBH)는 상관 없음): Yu 2021(105 임플란트, 3~9년)과 Albash 2023(34 임플란트, CBCT 6개월)에서 IPL이 길수록 IBG 증가 경향 — 최적 IPL 범위 존재 (>2mm 권장, 과도한 돌출은 동내 이물반응 위험)
 - **비이식 OSFE 6개월 CBCT**: Suk-Arj 2019(예비연구)에서 RBH와 IPL의 상관관계 확인, 신규 골형성 신뢰할 수 있는 신호
 - **무이식 동시 임플란트 식립**: Albadani 2024에서 임상적으로 실현 가능함을 확인
 - **무이식 OSFE 2년 전향 추적**: Brizuela 2014(36 임플란트, 평균 RBH 7.4±0.4 mm)에서 평균 동내 골획득 1.8±0.3 mm(>3 mm는 4개), 평균 돌출 2.1±0.3 mm, 24개월 성공률 91.6% — 중등도 RBH에서 무이식 OSFE의 골획득은 **소폭이며 평균 돌출 길이(2.1 mm)보다 작음** — IPL을 골획득과 연결하는 위 Yu/Albash 관찰과 방향이 일관. 이식 대조군 부재·소표본 한계
@@ -412,7 +412,7 @@ Papers that cite this overview but were not yet covered above.
 ### 비이식 IPL · 골증가량
 - [[sinus-lift/transcrestal/suk-arj-2019-osfe-without-grafting-bone-cbct]] — OSFE 비이식 CBCT 6개월 골형성 예비연구 (2019)
 - [[sinus-lift/transcrestal/yu-2021-implant-protrusion-length-nongrafting-osfe]] — 비이식 OSFE IPL 영향 3~9년 후향 (105 임플란트) (2021)
-- [[sinus-lift/transcrestal/albash-2023-implant-protrusion-initial-bone-tsfe]] — TSFE 비이식: IPL+초기골높이 → 동내 골획득량 상관 CBCT (2023)
+- [[sinus-lift/transcrestal/albash-2023-implant-protrusion-initial-bone-tsfe]] — TSFE 비이식: IPL은 동내 골획득량과 양의 상관, 초기골높이는 상관 없음 (CBCT) (2023)
 - [[sinus-lift/transcrestal/albadani-2024-graftless-sinus-lifting-simultaneous]] — 비이식 상악동거상 동시 임플란트 BMC 연구 (2024)
 - [[sinus-lift/transcrestal/brizuela-2014-osteotome-sinus-floor-elevation-without-grafting]] — 무이식 OSFE 2년 전향(36 임플란트): 골획득 1.8mm, 성공률 91.6% (2014)
 - [[sinus-lift/transcrestal/kostakis-2025-graftless-sinus-lift-simultaneous-8year]] — 8년 전향 코호트(n=89): 무이식 동시 식립 성공률 97.76% vs 이식군 86.6%; 잔존골높이 유의 예측인자 (2025)
