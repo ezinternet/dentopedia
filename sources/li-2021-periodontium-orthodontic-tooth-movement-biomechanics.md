@@ -57,7 +57,7 @@ PDL세포·골세포 역할 새 가설
 
 - Optimal orthodontic force: sufficient to activate remodeling without causing sustained hyalinization or root resorption
 - Acceleration methods: corticotomy, LIPUS, vibration, pharmacological RANKL modulation
-- Root resorption prevention: avoiding heavy/continuous forces; monitoring with CBCT
+- Root resorption prevention: avoiding heavy/continuous forces
 
 ## 5. Limitations
 - Narrative structure despite systematic literature selection; no formal risk of bias
