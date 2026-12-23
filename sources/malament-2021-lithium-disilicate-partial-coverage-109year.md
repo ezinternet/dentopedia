@@ -40,7 +40,7 @@ source_collection: external
 - Inlays (n=246): 93.9% survival at 9.9 years
 - Onlays (n=305): 98.3% survival at 9.8 years
 - Molar teeth: higher failure risk
-- Failure mode: bulk fracture (no debonding reported)
+- Failure mode: bulk fracture or large chip; 3 inlays and 3 onlays, all molars
 
 ## 3. Methodology and Architecture
 Long-term retrospective study of pressed acid-etched lithium disilicate (IPS e.max Press) partial coverage restorations in private practice. 551 restorations (inlays n=246, onlays n=305), mean patient age 62 years, follow-up to 10.9 years. Overall failure rate 0.3%/year; 10-year estimated cumulative survival 95.6%. Inlay survival 93.9% (9.9yr), onlay survival 98.3% (9.8yr). 6 total failures (bulk fracture). Molar teeth: higher failure risk. Age, sex: no significant effect.
@@ -51,7 +51,7 @@ Long-term retrospective study of pressed acid-etched lithium disilicate (IPS e.m
 - Inlays (n=246): 93.9% survival at 9.9 years
 - Onlays (n=305): 98.3% survival at 9.8 years
 - Molar teeth: higher failure risk
-- Failure mode: bulk fracture (no debonding reported)
+- Failure mode: bulk fracture or large chip; 3 inlays and 3 onlays, all molars
 
 ## 5. Limitations and Future Work
 See wiki page for detailed analysis.
