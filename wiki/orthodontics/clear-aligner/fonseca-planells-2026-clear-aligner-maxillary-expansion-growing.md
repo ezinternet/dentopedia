@@ -19,7 +19,7 @@ tags: [clear-aligner, invisalign, maxillary-expansion, transverse, growing-patie
 
 ## Three-line Summary
 
-PROSPERO-registered SR+MA (PRISMA, 5 databases, 267 screened, 15 included / 7 meta-analyzed) comparing clear aligner maxillary expansion to conventional expanders in growing/mixed-dentition patients — the first quantitative transverse comparison for this population.
+PROSPERO-registered SR+MA (PRISMA, 5 databases, 267 screened, 15 included / 7 meta-analyzed) comparing clear aligner maxillary expansion to conventional expanders in growing/mixed-dentition patients.
 
 Clear aligners produced significantly less transverse gain than conventional expanders: intermolar distance (6-6) −1.77 mm (95% CI 0.97–2.57; p<0.0001), palatal volume −460.6 mm³ (p=0.0011), and arch perimeter −1.75 mm (p=0.0003); aligner-driven expansion was predominantly dentoalveolar (anterior, deciduous teeth) rather than skeletal/posterior.
 
@@ -27,7 +27,7 @@ For mild dentoalveolar transverse needs in a growing patient aligners are a plau
 
 ## 세줄요약
 
-PROSPERO 등록 SR+MA (PRISMA, 5개 데이터베이스, 267건 검색, 15편 포함/7편 메타분석): 성장기/혼합치열 환자에서 투명교정 상악 확장과 conventional expander를 비교한 최초 정량 연구.
+PROSPERO 등록 SR+MA (PRISMA, 5개 데이터베이스, 267건 검색, 15편 포함/7편 메타분석): 성장기/혼합치열 환자에서 투명교정 상악 확장과 conventional expander를 비교한 정량 연구.
 
 투명교정이 conventional expander 대비 횡적 확장량 유의하게 부족: 구치간 거리(6-6) −1.77 mm (p<0.0001), 구개 용적 −460.6 mm³ (p=0.0011), 호선 둘레 −1.75 mm (p=0.0003); 투명교정 확장은 골격성·후방부보다 치조성·전치부·유치 중심.
 
@@ -35,7 +35,7 @@ PROSPERO 등록 SR+MA (PRISMA, 5개 데이터베이스, 267건 검색, 15편 포
 
 ## Summary
 
-According to PubMed ([DOI 10.1186/s40510-026-00620-7](https://doi.org/10.1186/s40510-026-00620-7)), this is the first clear-aligner page in the wiki (the orthodontics category had been TAD/miniscrew- and tooth-movement-biology-only). It is a PROSPERO-registered SR+MA on whether clear aligners can produce maxillary transverse expansion in growing patients, and how they compare to conventional expanders.
+According to PubMed ([DOI 10.1186/s40510-026-00620-7](https://doi.org/10.1186/s40510-026-00620-7)), this is a PROSPERO-registered SR+MA on whether clear aligners can produce maxillary transverse expansion in growing patients, and how they compare to conventional expanders.
 
 The answer is nuanced: clear aligners **can** expand the maxilla, but **significantly less** than conventional expanders. Pooling 7 of 15 included studies, conventional expanders outperformed aligners on intermolar distance (6-6) by **1.77 mm (95% CI 0.97–2.57; p<0.0001)**, total palatal volume by **460.6 mm³ (182.9–738.3; p=0.0011)**, and arch perimeter by **1.75 mm (0.80–2.71; p=0.0003)** (the abstract reports these as negative differences in the aligner direction). Mechanistically, aligner-driven expansion is largely **dentoalveolar** — more pronounced anteriorly and at the deciduous teeth — whereas conventional expanders deliver greater **skeletal/posterior** transverse change, the advantage widening in patients with pronounced transverse deficiency.
 
@@ -43,7 +43,7 @@ Clinically: for mild dentoalveolar transverse needs in a growing/mixed-dentition
 
 ## Key Contributions
 
-- First quantitative aligner-vs-expander transverse comparison in the wiki.
+- Quantitative aligner-vs-expander transverse comparison.
 - Aligners under-expand relative to conventional expanders (intermolar −1.77 mm, palatal volume −460.6 mm³, arch perimeter −1.75 mm).
 - Aligner expansion is predominantly dentoalveolar, not skeletal.
 
