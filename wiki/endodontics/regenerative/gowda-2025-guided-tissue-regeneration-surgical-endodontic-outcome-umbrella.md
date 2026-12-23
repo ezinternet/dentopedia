@@ -39,7 +39,7 @@ The result is a clean hierarchy: membrane+graft (or membrane+biologic) combinati
 
 ## Key Contributions
 
-- First study to combine an umbrella-review overlap correction (CCA/GROOVE) with a primary-study-level NMA specifically for GTR in surgical endodontics, avoiding the double-counting that plagued prior fragmented reviews.
+- Combines an umbrella-review overlap correction (CCA/GROOVE) with a primary-study-level NMA specifically for GTR in surgical endodontics, avoiding the double-counting that plagued prior fragmented reviews.
 - Produces an actionable 16-node SUCRA hierarchy rather than a series of disconnected pairwise comparisons.
 - Explicitly separates "which material ranks highest" (NMA/SUCRA) from "how much should we trust that" (Class I-IV credibility grading + CINeMA certainty) — a methodological discipline often missing from single meta-analyses.
 - Quantifies the clinical benefit of the top intervention in absolute terms (NNT ≈ 5 for e-PTFE + hydroxyapatite over no-GTR control, assuming ~70% baseline control success), translating an OR into something directly usable chairside.
