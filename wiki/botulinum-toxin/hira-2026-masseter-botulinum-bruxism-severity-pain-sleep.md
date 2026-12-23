@@ -17,37 +17,31 @@ tags: [bruxism, sleep-quality, PSQI, BDI]
 
 ## Three-line Summary
 
-Prospective study (n=80, 4 timepoints: baseline, 1, 3, 6 months) of masseter BoNT-A injection for bruxism, measuring BDI (bruxism severity), PSQI (sleep quality), and VAS pain with repeated-measures ANOVA.
+Prospective uncontrolled study (n=80; baseline, 1, 3, 6 months) of masseter BoNT-A injection for bruxism, measuring the Beck Depression Inventory (BDI), Pittsburgh Sleep Quality Index (PSQI), and VAS pain with repeated-measures ANOVA. Abstract only.
 
-BDI dropped rapidly at 1 month (20.8 ± 4.3 → 4.3 ± 1.5) then showed partial rebound by 6 months; PSQI improved steadily and was sustained at 6 months (10.0 ± 2.3 → 2.8 ± 1.0; p<0.001); VAS pain reduction was significant throughout (p=0.004).
+BDI fell from 20.8 ± 4.3 to 4.3 ± 1.5 at 1 month (p<0.001) with a partial rebound at 6 months; PSQI improved from 10.0 ± 2.3 to 2.8 ± 1.0 at 6 months (p<0.001); VAS pain also fell significantly (p=0.004).
 
-Clinical implication: sleep quality (PSQI) is the most durable outcome of masseter BoNT-A — when counseling patients on longevity, "sleep benefits outlast bruxism severity suppression"; re-injection intervals may be shorter for bruxism severity control than for sleep-focused goals.
+BDI is a depression questionnaire, so the abstract contains no direct measure of bruxism severity even though the title names it. The sleep-quality gain was sustained to 6 months, but without a control group the effect cannot be attributed to the injection alone.
 
 ## 세줄요약
 
-교근 BoNT-A 주사 브럭시즘 전향 연구(n=80, 4개 시점: baseline·1·3·6개월) — BDI(브럭시즘 중증도), PSQI(수면의 질), VAS 통증을 반복측정 ANOVA로 분석.
+이갈이 환자의 교근 보툴리눔 독소 A형 (Botulinum Neurotoxin Type A, BoNT-A) 주사 전향 연구(n=80, 대조군 없음; 기준·1·3·6개월). 벡 우울척도 (Beck Depression Inventory, BDI), 피츠버그 수면질지수 (Pittsburgh Sleep Quality Index, PSQI), 통증 시각아날로그척도 (Visual Analogue Scale, VAS)를 측정했다. 초록만 확보.
 
-BDI는 1개월에 급격 감소(20.8→4.3)하다 6개월에 부분 반등; PSQI는 지속 개선되어 6개월까지 유지(10.0→2.8, p<0.001); VAS 통증도 전 기간 유의 감소(p=0.004).
+BDI는 1개월에 20.8→4.3으로 감소한 뒤 6개월에 일부 되돌아왔고, PSQI는 6개월까지 10.0→2.8로 개선이 유지됐으며(p<0.001), VAS 통증도 유의하게 감소했다(p=0.004).
 
-임상 의미: 수면의 질(PSQI)이 가장 지속적인 효과 — "수면 이득이 브럭시즘 중증도 억제보다 오래간다"는 환자 상담 핵심; 재주사 간격은 브럭시즘 중증도 목적(단기)과 수면 목적(장기)이 다를 수 있음. 초록만이므로 용량 등 세부 정보 미확인.
+BDI는 우울 설문이므로, 제목과 달리 초록에는 이갈이 중증도를 직접 잰 지표가 없다. 수면의 질 개선은 6개월까지 유지됐으나 대조군이 없어 주사 효과로 단정할 수 없다.
 
 ## Summary
 
-This prospective study from a single center (n=80, 6-month follow-up) is notable for using PSQI as a systematic sleep quality outcome — a measure rarely employed as a primary endpoint in bruxism BoNT-A studies, which more commonly rely on VAS pain alone.
+This abstract-only study followed 80 patients with bruxism for 6 months after masseter BoNT-A injection. Depression score (BDI), sleep quality (PSQI) and pain (VAS) all improved. The BDI gain partly rebounded by 6 months, while the PSQI gain was sustained.
 
-The key finding is a **temporal dissociation** between outcomes:
-- **BDI** (bruxism severity / psychological burden proxy): large early gain at 1 month → **partial rebound** by 6 months
-- **PSQI** (sleep quality): improvement initiated early → **sustained through 6 months** without rebound
-
-This differential durability has practical significance: if a patient asks "what will still be better at 6 months?", the answer appears to be sleep quality rather than bruxism severity scores. This may support re-injection intervals tailored to bruxism severity rebound (shorter) vs sleep-focused patients (potentially longer).
+The BDI is the Beck Depression Inventory. It does not measure bruxism severity, so the abstract cannot show how long any reduction in bruxism itself lasts, and it does not support choosing re-injection intervals.
 
 ## Key Contributions
 
-- PSQI as systematic sleep quality endpoint in bruxism BoNT-A research (rare in literature)
-- **Differential durability**: sleep quality (PSQI) sustained at 6 months; bruxism severity (BDI) shows partial rebound
-- Temporal profile across 4 timepoints: baseline, 1mo, 3mo, 6mo — captures kinetics
-- Provides patient counseling data: "sleep quality benefits outlast bruxism severity suppression"
-- Significant VAS pain reduction throughout (p=0.004)
+- Reports sleep quality (PSQI) and depression score (BDI) after masseter BoNT-A, alongside pain
+- PSQI improvement sustained at 6 months; BDI improvement partly rebounded
+- Four timepoints: baseline, 1, 3, 6 months
 
 ## Methodology
 
@@ -66,8 +60,7 @@ This differential durability has practical significance: if a patient asks "what
 | PSQI | 10.0 ± 2.3 | — | 2.8 ± 1.0 (sustained) | <0.001 |
 | VAS pain | — | — | Significant | 0.004 |
 
-- PSQI threshold ≤5 (good sleep): direction favored (specific rate not in abstract)
-- **Key pattern**: BDI rebounds, PSQI does not → distinct mechanisms or differential persistence of BoNT-A effect
+- No bruxism-severity instrument, control group, or injection dose is reported in the abstract.
 
 ## Related Papers
 
