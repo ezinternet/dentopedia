@@ -20,7 +20,7 @@ relations:
 
 Invited narrative review (JKAOMS 2014, biomedical engineering perspective) covering dental implant science from history (600 AD Maya through 1957 Brånemark osseointegration discovery) to current endosseous implant design parameters and surface modification strategies.
 
-Threaded endosseous implants: ~95.5% survival vs smooth implants 75.4%; ~450,000 implants placed per year globally (2014); SLA surface combination (blasting + acid-etching) established as clinical gold standard; HA coating offers early osseointegration gains with long-term delamination concerns.
+In one cited animal study threaded implants survived more often than smooth ones (95.5% vs 75.4%); ~450,000 implants placed per year (2014); surface modification covers blasting, acid-etching (SLA) and coatings; HA coating offers early osseointegration gains with long-term delamination concerns.
 
 Useful structured primer linking biomaterial science to macro design parameters; no primary data, no systematic search; authored by engineers rather than clinicians — emerging trends (drug-eluting surfaces, zirconia, smart implants) now partially realized.
 
@@ -28,7 +28,7 @@ Useful structured primer linking biomaterial science to macro design parameters;
 
 초청 서사적 총론 (JKAOMS 2014, 생의공학 시각): 600년대 마야 임플란트~1957년 Brånemark 골유착 발견의 역사, 나사산·직경·길이·어버트먼트 연결 등 설계 파라미터, SLA·HA코팅·성장인자 표면처리 전략 체계적 정리.
 
-나사형 임플란트 ~95.5% vs 매끈형 75.4% 생존율; 2014년 기준 연간 ~45만 개 식립; SLA 표면(샌드블라스팅+산에칭)이 골유착 황금표준; HA 코팅은 초기 골유착 이점이나 장기 박리 우려.
+인용된 동물 연구에서 나사형 95.5% vs 매끈형 75.4% 생존율; 2014년 기준 연간 ~45만 개 식립; 표면처리는 샌드블라스팅·산에칭(SLA)·코팅을 다룸; HA 코팅은 초기 골유착 이점이나 장기 박리 우려.
 
 임상가보다 공학자 시각의 입문서; 1차 데이터 없음; 신흥 트렌드(약물용출·지르코니아·스마트 임플란트)는 현재 일부 실현됨 — 역사·설계 이론 배경으로 활용 가능.
 
@@ -85,7 +85,7 @@ Surface characteristics profoundly affect osseointegration speed and quality. Th
 
 **Chemical modification**
 - 산 에칭 (Acid-etching): HF, HCl/H2SO4 creates micropits; promotes osteoblast attachment
-- **SLA (Sandblasted Large-grit Acid-etched)**: combined blasting + acid-etching; current gold standard for surface roughness
+- **SLA (Sandblasted Large-grit Acid-etched)**: combined blasting + acid-etching
 - 양극산화 (Anodization): electrochemical TiO2 layer formation; improves corrosion resistance; can create porous nanotubular structure
 
 **Biochemical/biological modification**
@@ -95,7 +95,7 @@ Surface characteristics profoundly affect osseointegration speed and quality. Th
 - 항균 코팅 (Antibacterial coating): Ag nanoparticles, chlorhexidine — emerging approach to reduce peri-implantitis risk
 
 ### Clinical benchmarks (2014 data)
-- ~450,000 osseointegrated implants placed/year globally
+- ~450,000 osseointegrated implants placed/year
 - ~95% success rate for single-tooth implant-supported crown
 - 69% of adults 35–44 have lost ≥1 permanent tooth
 - 26% of adults >74 have lost all permanent teeth
