@@ -1966,3 +1966,4 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-12-23 | sujith-2014-microscope-ultrasonic-mb2-detection-vivo | source-data-issue | Source-fidelity check: p<0.001 applies to naked eye vs DOM only |
 | 2026-12-23 | armand-2019-comparison-root-canal-disinfection | source-data-issue | Source-fidelity check: strain number not in the held text; removed |
 | 2026-12-23 | borrell-garcia-2025-chromogenic-black-stain-caries-sr-ma | duplicate-distinct | dedup title Jaccard 79% vs mousa-2022; different DOI, authors and pool - distinct paper, ingested |
+| 2026-12-24 | papazoglou-2019-accuracy-complete-arch-implant-impression | abstract-only | user PDF is a PubMed abstract printout; built from abstract with full_text: false |
