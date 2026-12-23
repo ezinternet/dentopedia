@@ -60,7 +60,7 @@ tags: [navigation, category-index, irrigation]
 | [[ordinola-zapata-2022-intracanal-medicaments-status-directions|Present status and future directions of intracanal medicaments]] |
 | [[orozco-gallego-2025-irrigation-protocols-endodontic-umbrella|Effectiveness of Irrigation Protocols in Endodontic Therapy: An Umbrella Review]] |
 | [[otaify-2026-lllt-vs-calcium-hydroxide-postoperative-pain-rct|Effect of low-level laser therapy versus calcium hydroxide intra-canal medication on postoperative pain and inflammatory mediator reduction in symptomatic apical periodontitis: a randomized clinical trial]] |
-| [[padmakumar-2022-irrigating-solutions-dentin-structure-ftir|Effect of Irrigating Solutions on the Chemical Structure of Root Dentine]] |
+| [[padmakumar-2022-irrigating-solutions-dentin-structure-ftir|Evaluation of Effects of Various Irrigating Solutions on Chemical Structure of Root Canal Dentin Using FTIR, SEM, and EDS]] |
 | [[paixao-2022-sonic-ultrasonic-activation-sr-ma|Sonic and ultrasonic activation of root canal irrigants: A systematic review and meta-analysis]] |
 | [[rao-2025-maleic-acid-root-canal-scoping-review|Role of maleic acid in root canal therapy: a scoping review]] |
 | [[rossi-fedele-2023-irrigation-dressing-apical-periodontitis-sr-ma|Irrigation and intracanal dressing protocols for apical periodontitis: a systematic review and meta-analysis]] |
