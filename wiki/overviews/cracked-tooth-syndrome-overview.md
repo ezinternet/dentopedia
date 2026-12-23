@@ -256,7 +256,7 @@ Two 2026 J Endod papers (both abstract-only) extend the Chan 2025 anchor in oppo
 | NP/RP — 간접 복합레진 온레이 (6년) | 93% | Signore et al. |
 | NP/RP — 크라운/온레이 (5년) | 80% | Abbott & Leow |
 | 근관치료 균열치 — 크라운 (5년 SR) | **84%** | Leong SR |
-| 근관치료 균열치 — 크라운 無 vs 有 | 68% vs **97%** | Nguyen Thi & Jansson |
+| 근관치료 균열치 생존 — 전체 vs 전부피복 크라운 | 68% vs **97%** | Nguyen Thi & Jansson |
 
 **모니터링 근거 정량화**: 무치료 1,850치에서 1년 추적(Hilton et al.) — 증상 감소 23%, 증상 악화 10%; 감소가 2배 이상 흔함. 3년 추적(Ferracane et al.) 중 80%가 계속 모니터링 권고. → **Kwak 보수적 입장의 수치 근거**
 
