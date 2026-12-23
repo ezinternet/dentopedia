@@ -76,7 +76,7 @@ Ingested as the pediatric evidence review underpinning the 2022 ADA clinical pra
 ## 6. Related Work
 
 - [[wiki/drug/analgesics/moore-2015-single-dose-oral-analgesics-cochrane-overview]] — adult single-dose oral analgesia Cochrane overview; this SR extends the same comparative question to children ≤ 12 years in the dental setting.
-- [[wiki/drug/analgesics/wells-2011-ibuprofen-acetaminophen-endodontic-necrosis-rct]] — adult endodontic pain RCT favoring ibuprofen + acetaminophen combination; independently reinforced here in pediatric post-extraction pain.
+- [[wiki/drug/analgesics/wells-2011-ibuprofen-acetaminophen-endodontic-necrosis-rct]] — adult endodontic pain RCT with no significant difference between ibuprofen and ibuprofen + acetaminophen; different comparator and setting from this pediatric post-extraction SR.
 - [[wiki/drug/analgesics/miroshnychenko-2023-injectable-topical-anesthetics-acute-pain-sr]] — companion SRs by the same McMaster/Penn group within the same ADA-FDA guideline project, covering local anesthetics rather than systemic analgesics.
 - [[wiki/drug/analgesics/di-spirito-2022-endodontic-pain-management-overview]] — endodontic pain management overview; complementary adult-focused pharmacologic context.
 - Hartling et al. 2016 (cited ref 1): pediatric acute nonsurgical pain analgesic safety SR — opioid-containing regimens showed highest acute adverse event proportions (132% for codeine 2 mg/kg vs ≤ 15% for ibuprofen 10 mg/kg or acetaminophen 15 mg/kg), cited by this paper to contextualize its own very-low-certainty safety findings.
