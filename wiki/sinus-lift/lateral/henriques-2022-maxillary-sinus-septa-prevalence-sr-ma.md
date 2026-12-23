@@ -24,7 +24,7 @@ PROSPERO-registered SR+MA (62 studies, 22,460 sinuses, 13,701 patients) using CB
 
 Pooled per-sinus prevalence was 33.2% (95% CI 27.8–38.5%; I²=98.32%) and per-patient prevalence 41.0% (95% CI 36.0–46.0%); 86% of septa were transversely oriented and most common in the mid-sinus region; no significant sex difference (OR 0.785, p=0.098).
 
-Roughly 1 in 3 sinuses harbors septa that will likely cross the planned lateral-window osteotomy, making preoperative CBCT for septa detection warranted before every lateral SFE.
+Roughly 1 in 3 sinuses harbors septa that may interfere with sinus floor elevation, making preoperative CBCT for septa detection warranted before every lateral SFE.
 
 ## 세줄요약
 
@@ -40,8 +40,8 @@ Henriques et al. conducted a PROSPERO-registered (CRD42019124933) SR+MA searchin
 
 ## Key Contributions
 
-- Provides the largest pooled **baseline prevalence estimate** for maxillary sinus septa (62 studies; supersedes Pommer 2012 at n=9 studies).
-- Confirms **transverse** orientation as the dominant morphology (86%) — the orientation that bisects the lateral window osteotomy and mandates a two-window technique or piezoelectric septum removal.
+- Provides a pooled **baseline prevalence estimate** for maxillary sinus septa from 62 studies.
+- Confirms **transverse** orientation as the dominant morphology (86%) — the orientation most likely to interfere with a lateral window. Window design (for example two windows) is a surgical choice the paper did not test.
 - Demonstrates **no significant sex difference** (P = 0.098), ruling out sex as a clinical screening criterion.
 - Identifies mid-sinus as the **most common location** — the region where the lateral window osteotomy is typically placed, maximizing conflict probability.
 - Provides the **denominator** needed to translate Yang 2024's perforation OR (>4×) into absolute pre-operative risk.
