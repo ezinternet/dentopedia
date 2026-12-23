@@ -38,7 +38,7 @@ Case series of 9 large Schneiderian membrane (SM) perforations during lateral-wi
 - Provides clinical workflow detail for using autologous fibrin biomaterial as an adhesive perforation patch.
 
 ## 3. Methodology and Architecture
-- Patient population: 9 patients undergoing lateral window SFA with intraoperative SM large perforation.
+- Patient population: 9 large intraoperative SM perforations during lateral window SFA (patient number not given).
 - Repair technique: **L-PRF membranes interposed over the perforated SM** until the rupture was no longer visible, providing both physical seal and biological adhesive.
 - Grafting: maxillary sinus cavity filled with **deproteinized bovine bone mineral (DBBM, Bio-Oss; Geistlich, Switzerland)**.
 - Closure: **collagen membrane** covering the lateral access window.
@@ -49,7 +49,7 @@ Case series of 9 large Schneiderian membrane (SM) perforations during lateral-wi
 - **Perforations treated**: 9/9 closed successfully with L-PRF.
 - **Implants placed**: 13 implants total at 8-month re-entry; all achieved satisfactory **primary stability**.
 - **Long-term outcomes**: osseointegration of all 13 implants confirmed radiographically at 3–5 year follow-up.
-- **Sinus health**: no signs of postoperative sinusitis, mucus accumulation, or graft migration on CBCT/panoramic imaging.
+- **Sinus health**: no signs of sinus infection or mucus accumulation on CBCT/panoramic imaging.
 
 ## 5. Limitations and Future Work
 - Small sample (n = 9 perforations); no control arm comparing L-PRF vs collagen-only repair.
