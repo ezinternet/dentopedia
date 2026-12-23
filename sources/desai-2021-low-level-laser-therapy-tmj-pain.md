@@ -22,19 +22,19 @@ TMD 보존적 치료 근거군에 저출력레이저치료 (Low-Level Laser Ther
 
 ## Three-line Summary
 
-Double-blind, placebo-controlled RCT (n=60 TMD patients, Indian Army Dental Corps setting) comparing 20 sessions of low-level laser therapy (LLLT, applied in closed-mouth and maximum-mouth-opening positions) versus placebo laser over 8 weeks.
+Double-blind, placebo-controlled RCT (n=60 TMD patients) comparing 20 sessions of low-level laser therapy (LLLT, applied in closed-mouth and maximum-mouth-opening positions) versus placebo laser over 8 weeks.
 
-Both groups improved in pain, maximum mouth opening, clicking, and mandibular deviation, but the LLLT group showed statistically better treatment outcomes than the placebo group.
+Both groups improved in pain, maximum mouth opening, clicking, and mandibular deviation, but the LLLT group showed better treatment outcomes than the placebo group.
 
-LLLT is a viable non-surgical adjunct for TMD symptom management with a favorable safety profile; abstract-only retrieval (PMC full text body was empty for this record) limits access to exact statistical values and laser parameters (wavelength, dose, power).
+The authors regard LLLT as a non-surgical option for TMD symptoms; safety data are not in the abstract; abstract-only retrieval (PMC full text body was empty for this record) limits access to exact statistical values and laser parameters (wavelength, dose, power).
 
 ## 세줄요약
 
-이중맹검·위약대조 RCT (n=60명 측두하악장애 환자, 인도 육군 치과단 세팅): 저출력레이저치료 (Low-Level Laser Therapy, LLLT, 폐구위·최대개구위 양쪽 조사) 20회기 vs 위약 레이저, 8주간 시행.
+이중맹검·위약대조 RCT (n=60명 측두하악장애 환자): 저출력레이저치료 (Low-Level Laser Therapy, LLLT, 폐구위·최대개구위 양쪽 조사) 20회기 vs 위약 레이저, 8주간 시행.
 
-두 군 모두 통증·최대개구량·클리킹·하악 편위에서 호전을 보였으나, LLLT 군이 위약군보다 통계적으로 더 나은 치료 결과를 보임.
+두 군 모두 통증·최대개구량·클리킹·하악 편위에서 호전을 보였으나, LLLT 군이 위약군보다 더 나은 치료 결과를 보임(초록에 통계치 없음).
 
-LLLT는 안전한 비수술적 TMD 보조요법으로 활용 가능; 단, 본 레코드는 PMC 전문 본문이 비어 있어 초록만 확보되었고, 정확한 통계치·레이저 파라미터(파장·용량·출력)는 파악 불가.
+LLLT는 비수술적 TMD 보조요법으로 활용 가능; 단, 본 레코드는 PMC 전문 본문이 비어 있어 초록만 확보되었고, 정확한 통계치·레이저 파라미터(파장·용량·출력)는 파악 불가.
 
 ## 1. Document Information
 
@@ -43,13 +43,13 @@ LLLT는 안전한 비수술적 TMD 보조요법으로 활용 가능; 단, 본 �
 - **PMID**: 36274894 / **PMC**: PMC9474957
 - **Study type**: Double-blind, placebo-controlled randomized controlled trial (RCT)
 - **Date**: 2021-05-25
-- **Setting**: Indian Army Dental Corps
+- **Setting**: not stated in the held abstract
 
 *Abstract-only — full text not retrieved (PMC full-text body was empty for this record at time of ingest)*
 
 ## 2. Key Contributions
 
-- Isolates LLLT as the sole variable versus a true placebo (sham laser) arm, in a double-blind design — a more rigorous test of LLLT-specific efficacy than multi-modality comparison trials
+- Isolates LLLT as the sole variable versus a placebo arm, in a double-blind design — a more rigorous test of LLLT-specific efficacy than multi-modality comparison trials
 - Applies LLLT in both closed-mouth and maximum-mouth-opening positions across 20 sessions over 8 weeks, a relatively intensive dosing protocol
 - Assesses four clinically relevant TMD outcome domains together: pain, maximum mouth opening, clicking, and mandibular deviation
 
