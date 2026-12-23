@@ -47,7 +47,7 @@ MPS 단기 통증 완화에는 초음파 치료 또는 안정화 교합장치가
 
 ## 2. Key Contributions
 
-- First 4-arm RCT directly comparing ultrasound therapy, stabilization splint, TheraBite passive motion device, and masticatory muscle exercises head-to-head for MPS
+- 4-arm RCT directly comparing ultrasound therapy, stabilization splint, TheraBite passive motion device, and masticatory muscle exercises head-to-head for MPS
 - Demonstrates that ultrasound therapy and SS achieve equivalent, superior VAS pain reduction vs. exercises at the 4-week endpoint
 - Shows that all four modalities converge to equivalent mandibular mobility at 5-month follow-up, suggesting exercises catch up functionally even if slower for pain
 - Provides data that TheraBite performs intermediately for pain (VAS ~2.5 at week 4) and is superior to exercises for lateral mandibular movement
