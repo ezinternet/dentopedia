@@ -12,115 +12,30 @@ tags: [즉시-임플란트-식립, 발거-소켓, 신선한-소켓, 골유착, �
 ---
 
 ## Three-line Summary
-Clinical perspective on immediate implant placement in fresh extraction sockets: successful osseointegration achievable despite suboptimal initial stability in healing bone.
-
-Single-stage approach compresses treatment timeline vs delayed placement; primary stability challenging but attainable with atraumatic extraction and proper socket assessment; socket wall engagement and gap management critical.
-
-Clinical implication: immediate implant placement viable for esthetic and functional sites via atraumatic technique, socket evaluation, primary stability optimization, gap management (graft/membrane/spontaneous), and modified loading protocols; esthetic outcome superior in anterior region.
+Editor's opinion (J Korean Assoc Oral Maxillofac Surg 2021;47:57-61) on immediate implant placement (IIP) in fresh extraction sockets: technique, depth, grafting, coverage and infected sockets.
+IIP shows survival similar to delayed placement in several studies, though the author also cites reviews reporting lower survival; key steps are atraumatic extraction, use of septal and apical bone, palatal/lingual positioning, flapless surgery, gap grafting and coverage with a membrane.
+Main drawbacks are difficult early bony support, the socket-implant gap and lack of soft-tissue cover, which raise infection and implant-loss risk; this is expert opinion without new data.
 
 ## 세줄요약
-신선한 발거 소켓에서의 즉시 임플란트 식립 임상 관점: 치유 중인 골에서도 초기 안정성이 부전족하지만 골유착 달성 가능.
+발치 후 즉시 식립 (Immediate Implant Placement, IIP)에 대한 편집자 의견 논문(2021): 식립 위치·깊이·골이식·피개·감염 발치와를 다룸.
+생존율은 지연 식립과 비슷하다는 보고가 많지만 더 낮다는 체계적 고찰도 함께 인용; 핵심은 비외상적 발치, 중격골·치근단골 고정, 구개측/설측 위치, 무피판, 틈새 골이식, 차폐막 피개.
+단점은 초기 골 지지 확보의 어려움, 발치와-임플란트 틈, 연조직 피개 부족에 따른 감염·실패 위험; 새 자료가 없는 전문가 의견임.
 
-단일 단계 접근으로 치료 시간 단축(지연 식립 대비); 초기 안정성은 도전적이나 비외상적 발거·소켓 평가로 달성 가능; 소켓벽 접촉·갭 관리 필수.
+## Technique Points
+- **Position**: palatal or lingual aspect of the socket, because the thin buccal plate resorbs. In molars, use septal bone.
+- **Depth, esthetic zone**: about 4 mm beneath the soft tissue (about 1 mm expected marginal bone loss plus 3 mm of soft tissue). **Posterior**: more than 1 mm deeper than the alveolar crest.
+- **Length**: slightly longer than for delayed placement; if septal support is insufficient, engage 4 mm or more of bone beyond the apex.
+- **Flap**: flapless is preferred to protect the buccal blood supply.
+- **Gap**: bone grafting is recommended when the gap is wide. The author states that evidence on the need for grafting, and on which procedure, is insufficient.
+- **Cover**: resorbable collagen membrane, or non-resorbable high-density PTFE, which needs a second surgery; platelet-rich fibrin is suggested with a resorbable membrane.
+- **Infected socket**: conventional placement after healing is common. IIP is possible if the lesion is small or infection is controlled, after thorough curettage and saline irrigation, with consent covering possible failure of osseointegration.
+- **Surface**: a hydroxyapatite-coated fixture can raise initial stability; surface matters less if apical or lateral bone gives stability.
 
-임상적 의미: 즉시 임플란트 식립은 비외상적 기법, 소켓 평가, 초기 안정성 최적화, 갭충전(이식/막/자발), 변형된 하중 프로토콜을 통해 심미·기능 부위에서 실행 가능; 전치부 영역에서 심미 결과 우수.
+## Limitations
+- Single-author opinion with no systematic search and no original data.
+- The paper gives no gap-size cut-offs for choosing between healing, membrane and graft, and no loading schedule.
 
-## 한 줄 요약
-신선한 발거 소켓에서 성공적인 골유착을 위한 즉시 임플란트 식립 기법 및 프로토콜에 대한 임상 관점.
+> Corrected 2026-12-23 against the held original: gap-size thresholds (<2, 2–4, >4 mm), D1–D4 criteria, 4–6 month loading times and the 3–7 month time saving were not in the paper and were removed.
 
-## 문헌 정보
-- **유형**: 임상 의견/관점 논문
-- **저자**: Won Lee
-- **발행년**: 2021
-- **발행 유형**: Creative Commons 개방 접근 라이선스가 있는 저널 논문
-- **임상 초점**: 즉시 임플란트 식립 프로토콜 및 임상 관리
-- **범위**: 발거-임플란트 흐름에 대한 치료 시기 및 기술 고려사항
-
-## 주요 기여도
-- 신선한 소켓에서 즉시 임플란트 식립의 시기 및 가능성 다룸
-- 즉시 식립 프로토콜에 대한 임상 의사결정 논의
-- 지연 식립 방법 회피의 이점 및 문제점 평가
-- 즉시 식립 임플란트의 치유 동역학에 대한 관점 제시
-- 치료 시간 압축 이점 다룸
-- 즉시 식립으로 환자 만족도 및 미적 결과 탐색
-- 즉시 임플란트 기법 문서화의 진화에 기여
-
-## 방법론 및 구조
-- **임상 접근**: 즉시 식립에 대한 근거 및 경험 기반 관점
-- **주요 고려사항**:
-  - 발거 소켓의 해부학 및 크기
-  - 신선한 소켓 환경에서의 치유 시간표
-  - 소켓 벽에 상대적인 임플란트 위치
-  - 손상된 골에서의 초기 안정성 평가
-  - 즉시 임플란트 식립에 대한 조직 반응
-  - 임플란트와 소켓 벽 간 갭 관리
-  - 연조직 적응 시간표
-- **치료 순서**:
-  - 치아 발거 기법 (비외상적 접근)
-  - 소켓 평가 및 준비
-  - 임플란트 위치 및 고정
-  - 갭 관리 전략 (이식, 막, 또는 자발적 치유)
-  - 하중 프로토콜 결정
-  - 조직 조절 및 치유 모니터링
-
-## 주요 발견
-- 즉시 임플란트 식립은 신선한 소켓에서 기능적 골유착 달성
-- 지연 식립 대비 단일 단계 접근의 치료 시간 이점
-- 신선한 소켓의 치유 시간표는 치유된 능선 식립과 다름
-- 초기 안정성은 발거 소켓에서 도전적이지만 달성 가능
-- 소켓 크기 및 골질은 변동적이지만 종종 관리 가능
-- 적절한 관리로 연조직 적응 유리
-- 임상 성공은 기법 정밀성 및 치유 프로토콜에 의존
-- 전치부 지역에서 즉시 식립으로 미적 결과 우수
-- 장기 골 리모델링 패턴은 즉시 식립 시기에 의해 영향받음
-
-## 임상적 함의
-- 즉시 식립은 지연 프로토콜 대비 단축된 치료 기간 제공
-- 비외상적 발거 기법은 소켓 보존에 중요
-- 임플란트 위치는 소켓 해부학 및 치유를 고려해야 함
-- 초기 안정성은 최적이 아닐 수 있지만 치유 프로토콜 준수 시 수용 가능
-- 갭 관리 필수—채워지지 않은 갭은 통합을 손상시킬 수 있음
-- 수정된 하중 프로토콜 종종 필요 (지연 하중 권장)
-- 조직 조절은 치유 단계 중 필수
-- 환자 선택 중요—골질 및 골량 평가 필요
-- 미적 요구사항은 미적 중요 영역의 전치부에서 즉시 식립 정당화
-- 기능적 요구 부위는 적절한 프로토콜로 즉시 식립 견딜 수 있음
-- 장기 유지관리는 종래의 임플란트 식립과 유사
-
-## 제한점 및 향후 연구
-- 즉시 식립이 모든 발거 부위에 보편적으로 적용 가능하지 않음
-- 심각한 골 결손은 즉시 식립 방법 금기일 수 있음
-- 전신 요소 (흡연, 손상된 치유, 골질환)는 결과에 영향
-- 장기 골 리모델링 패턴은 연장된 추적 문서화 필요
-- 신선한 소켓의 치유 동역학이 분자 수준에서 완전히 이해되지 않음
-- 소켓 해부학 및 치유 능력의 개인차 높음
-- 임상 의사결정은 경험 및 판단 필요
-- 합병증 (천공, 악위, 통합 실패) 가능
-- 지연 식립 결과 대비 전향적 비교 연구 필요
-- 즉시 대 지연 식립 접근 비용-효익 분석
-- 최적 갭충전 전략은 표준화 및 검증 필요
-- 미적 결과 예측성은 조직 생검형 및 전신 요소에 의존
-
-## 용어 해설
-- **즉시 임플란트 식립**: 치아 발거 시점에 치과 임플란트 식립
-- **신선한 발거 소켓**: 치아 제거 직후 치유가 시작되기 전의 치조골 결손
-- **초기 안정성**: 임플란트와 발거 소켓 벽 간 마찰로부터의 기계적 안정성
-- **갭 관리**: 임플란트 표면과 소켓 벽 간 공간 해결 전략 (이식, 막, 자발적 치유)
-- **연조직 적응**: 치은 및 결합조직이 임플란트 주위에서 리모델링되는 과정
-- **비외상적 발거**: 골 및 연조직 손상 최소화를 위해 설계된 치아 제거 기법
-- **지연 하중**: 생물학적 통합이 성숙할 때까지 보철 보철 식립 연기
-- **미적 영역**: 치아 가시성이 높은 전치부—미적 결과가 환자 만족도에 중요
-- **소켓 치유**: 치아 발거 후 치조골 리모델링의 생물학적 과정
-- **골유착**: 중간 연조직 없이 직접적인 골-임플란트 접촉 형성
-
-## 관련 연구
-- 발거 소켓 해부학 및 치유 시간표
-- 비외상적 치아 발거 기법
-- 신선한 골에서의 임플란트 안정성 평가
-- 즉시 임플란트 부위를 위한 갭충전 재료
-- 즉시 식립의 연조직 관리
-- 즉시 대 지연 임플란트 식립의 미적 결과
-- 즉시 임플란트 치료에 대한 환자 만족도
-- 즉시 식립 임플란트 주변의 장기 골 리모델링
-- 발거 소켓의 임플란트에 대한 하중 프로토콜
-- 전치부 영역의 미적 임플란트 치의학
+## Why Ingested
+→ [[immediate-implant/lee-2021-immediate-implant-placement-in-fresh]]
