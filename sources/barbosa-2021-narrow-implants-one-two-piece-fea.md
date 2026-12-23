@@ -17,17 +17,17 @@ Narrow- and extra-narrow-diameter implants are frequently selected for anatomica
 
 In-vitro FEA study (3 implant models: 2.5 mm one-piece, 3.0 mm one-piece, 3.5 mm two-piece Morse taper) loaded with 150 N axial and 30° angled forces in a maxillary-lateral-incisor bone model; von Mises and Mohr-Coulomb stress analyses performed.
 
-The 2.5 mm extra-narrow one-piece implant exceeded titanium yield strength (1130 MPa) by 93.6% under angled loading (2188 MPa), indicating fracture risk; the 3.0 mm one-piece and 3.5 mm two-piece Morse-taper implants remained within safe stress limits under both loading conditions.
+The 2.5 mm extra-narrow one-piece implant reached 2188 MPa under angled loading, 93.6% above the titanium limit (1130 MPa); the 3.0 mm one-piece (1375 MPa) and 3.5 mm two-piece (1330 MPa) were far lower but also above it in the table, although the authors call both designs adequate.
 
-Extra-narrow (2.5 mm) one-piece implants carry a structural fracture risk under angled forces; the 3.5 mm Morse-taper two-piece design also reduces cortical bone stress by redistributing load to the internal cone, making it biomechanically preferable.
+Extra-narrow (2.5 mm) one-piece implants need great caution under angled forces; the 3.5 mm Morse-taper two-piece design gave the lowest cortical bone stress under both axial and angled loads.
 
 ## 세줄요약
 
 FEA 연구(3 모델: 2.5 mm one-piece, 3.0 mm one-piece, 3.5 mm two-piece Morse taper) — 상악 측절치 골모델에서 150 N 축방향·30° 경사 하중; 폰미제스·모어-쿨롱 응력 분석.
 
-2.5 mm 초소경 one-piece는 경사하중 시 티타늄 항복강도(1130 MPa)를 93.6% 초과(2188 MPa)해 파절 위험; 3.0 mm one-piece 및 3.5 mm Morse taper two-piece는 축방향·경사 하중 모두에서 안전 범위 유지.
+2.5 mm 초소경 one-piece는 경사하중에서 2188 MPa로 티타늄 한계(1130 MPa)를 93.6% 초과; 3.0 mm one-piece(1375 MPa)와 3.5 mm two-piece(1330 MPa)는 훨씬 낮지만 표에서는 역시 한계를 넘으며, 저자는 두 설계를 적절하다고 평가.
 
-2.5 mm one-piece 임플란트는 경사력 하에서 구조적 파절 위험이 있고, 3.5 mm Morse taper two-piece는 하중을 내부 콘으로 분산해 피질골 응력을 감소시키므로 생역학적으로 더 유리하다.
+2.5 mm one-piece 임플란트는 경사력에서 매우 신중히 사용해야 하고, 3.5 mm Morse taper two-piece는 축·경사 하중 모두에서 피질골 응력이 가장 낮아 생역학적으로 더 유리하다.
 
 ## 1. Document Information
 
@@ -62,9 +62,9 @@ FEA 연구(3 모델: 2.5 mm one-piece, 3.0 mm one-piece, 3.5 mm two-piece Morse 
 ## 4. Key Results and Benchmarks
 
 **Implant structure (von Mises)**:
-- G1 axial: 224.26 MPa; G2 axial: 169.2 MPa; G3 axial: 1593.3 MPa (at Morse cone, below limit)
+- G1 axial: 224.26 MPa; G2 axial: 169.2 MPa; G3 axial: 1593.3 MPa (at Morse cone; above 1130 MPa, although the authors state axial values were below the limits)
 - G1 angled: 2188 MPa — **93.6% ABOVE titanium yield limit** (fracture risk)
-- G2 and G3 angled: within safe limits
+- G2 angled: 1375.4 MPa; G3 angled: 1330.2 MPa
 
 **Cortical bone (axial)**:
 - G1 cortical stress 22.35% higher than G2; 321.23% higher than G3
@@ -72,11 +72,11 @@ FEA 연구(3 모델: 2.5 mm one-piece, 3.0 mm one-piece, 3.5 mm two-piece Morse 
 
 **Cortical bone (angled)**:
 - G1 and G2 similar values (≤3.5% difference)
-- G3 391.8% higher than G1/G2 under angled loading (stress redirection to cone rather than bone is reversed under angled forces)
+- G1 607.9, G2 587.47, G3 123.6 MPa: G1 391.8% higher than G3; all above the 50 MPa limit
 
-**Cancellous bone**: All groups low (3–12 MPa), well within limits
+**Cancellous bone**: 3–12 MPa axial; 12–24 MPa angled (G1 > G2 > G3)
 
-**Mohr-Coulomb (bone)**: Confirmed von Mises findings; no bone failure predicted for any group
+**Mohr-Coulomb (bone)**: least favorable for G1 (axial) and G2 (angled); most favorable for G3
 
 ## 5. Limitations and Future Work
 
