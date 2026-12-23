@@ -153,7 +153,7 @@ Clinical decision thresholds: HbA1c <7.0% proceed normally; 7.0–9.0% proceed w
 2. **생화학적**: 개인별 glycation rate 차이.
 3. **혈액학적**: RBC 수명 변화 — 빈혈, 용혈, 수혈, **만성신부전(CKD)**.
 
-[확인] **Weykamp 2013** review — 5가지 측정법 (ion exchange, capillary electrophoresis, affinity, immunoassay, enzymatic), IFCC/NGSP 표준화, 흔한 interference, 임상 진단 임계 ≥6.5%.
+[확인] **Weykamp 2013** review — 5가지 측정법 (ion exchange, capillary electrophoresis, affinity, immunoassay, enzymatic), IFCC/NGSP 표준화, 흔한 interference, 임상 진단 임계 >6.4%(>46 mmol/mol).
 
 [확인] **Nathan 2008** — eAG (mg/dL) = 28.7 × A1C − 46.7 (R²=0.84). HbA1c를 estimated Average Glucose로 환산.
 
@@ -260,11 +260,11 @@ NRS (Numeric Rating Scale)를 outcome으로.
 
 [확인] **Satpathi 2024** narrative — 치과 corticosteroid:
 - **단기 적응**: 술후 부종 (impacted third molar, periapical surgery), 구강편평태선 (Oral Lichen Planus, OLP), 재발성 아프타구내염.
-- **장기 복용 환자 부신위기 (adrenal crisis) 위험**: 만성 prednisolone 복용자.
+- **장기 복용 환자**: 큰 처치 전 충분한 스테로이드 보충(steroid cover)을 확인하라는 일반 권고만 있고 용량은 없음.
 - **과잉처방 우려**: indication 좁게 유지.
 
 → **치과 임상 적용**:
-- 술후 부종 control: Dexamethasone 4–8mg single dose 술전 또는 술후.
+- 술후 부종 control: Dexamethasone 8 mg(점막하·경구, Canellas 2022 NMA) 또는 4 mg 근육주사(Tamgadge 2025 RCT). Satpathi 2024에는 용량이 없음.
 - 만성 corticosteroid 복용 환자 침습적 처치: 부신위기 가능성 — 내분비 협진, stress dose 고려 (현재는 routine stress dose는 권고 안 됨, case-by-case).
 
 ---
