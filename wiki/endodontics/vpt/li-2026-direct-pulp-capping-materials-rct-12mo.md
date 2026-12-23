@@ -33,9 +33,9 @@ Case selection — particularly avoiding proximal-cavity and anterior DPC — ma
 
 상하이 성숙 영구치 가역성 치수염(Reversible Pulpitis) 환자 대상 단맹 RCT(n=120): iRoot BP Plus 바이오세라믹·ProRoot MTA·Calxyl 수산화칼슘(Calcium Hydroxide, CH)으로 직접치수복조(Direct Pulp Capping, DPC) 비교.
 
-12개월 성공률 세 군 동등(iRoot BP Plus 88.5%·MTA 93.1%·CH 84.6%, p=0.6); 근심면 우식 위치가 가장 강한 실패 예측인자(OR=18.18, p=0.001)로 재료 선택보다 압도적으로 중요.
+12개월 성공률 세 군 동등(iRoot BP Plus 88.5%·MTA 93.1%·CH 84.6%, p=0.6); 인접면 우식 위치가 가장 강한 실패 예측인자(OR=18.18, p=0.001)로 재료 선택보다 압도적으로 중요.
 
-재료 선택보다 증례 선택(근심·전치부 DPC 회피)이 더 중요하며, iRoot BP Plus는 MTA와 동등한 성공률에 취급성 우수.
+재료 선택보다 증례 선택(인접면·전치부 DPC 회피)이 더 중요하며, iRoot BP Plus는 MTA와 동등한 성공률에 취급성 우수.
 
 ## Summary
 
