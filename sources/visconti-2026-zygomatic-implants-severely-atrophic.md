@@ -24,7 +24,7 @@ Visconti et al. (2026) published the fourth update (pub4) of the Cochrane system
 
 However, zygomatic implants also showed moderate-certainty evidence for significantly more complications than grafted conventional implants (OR 4.53; approximately 80% vs 50% complication rate), without a significant difference in patient satisfaction. The comparison of drilling techniques (piezoelectric vs rotary) for zygomatic implant site preparation showed moderate-certainty evidence for no meaningful outcome difference, though rotary drilling was moderately faster (9 minutes less operative time).
 
-The evidence base remains limited to 2 small RCTs with serious imprecision throughout. The near-halving of implant failure rates and the elimination of an extended grafting timeline (from 444 days to 1.3 days) represent meaningful clinical advantages for high-volume atrophic maxilla rehabilitation, balanced against a substantially higher complication burden that clinicians and patients must weigh in treatment planning. Longer-term follow-up and larger RCTs are needed.
+The evidence base remains limited to 2 small RCTs with serious imprecision throughout. The lower odds of implant failure and the elimination of an extended grafting timeline (from 444 days to 1.3 days) represent meaningful clinical advantages for high-volume atrophic maxilla rehabilitation, balanced against a substantially higher complication burden that clinicians and patients must weigh in treatment planning. Longer-term follow-up and larger RCTs are needed.
 
 ## 세줄요약
 
