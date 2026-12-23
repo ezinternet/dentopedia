@@ -26,26 +26,26 @@ relations:
 
 Cross-sectional study at Riphah Dental Hospital, Islamabad, Pakistan (n=104 dentists, response rate 86.7%): measured transformational leadership (TLS, 15 items) and patient safety culture (DMOSOPS, 44 items) in a teaching dental hospital.
 
-Overall leadership correlated moderately with patient safety culture (r=0.455, p<0.001); inspirational communication was strongest predictor (r=0.504); vision dimension showed no significant correlation; teamwork (82.91%) and organizational learning (78.41%) were highest-scoring safety dimensions; work pressure and pace (32.02%) was lowest.
+Overall leadership correlated moderately with patient safety culture (r=0.455, p<0.001); inspirational communication was the strongest correlate (r=0.504); vision dimension showed no significant correlation; teamwork (82.91%) and organizational learning (78.41%) were highest-scoring safety dimensions; work pressure and pace (32.02%) was lowest.
 
-Blame culture persists: only 17.2% felt errors were not held against them; 41.67% afraid to ask questions; 33.33% found it difficult to disagree — punishment myth undermines safety reporting in a dental hospital setting.
+Blame culture persists: only 17.2% felt errors were not held against them; positive responses were also low for not being afraid to ask questions (41.67%) and for being able to disagree (33.33%).
 
 ## 세줄요약
 
 파키스탄 Riphah Dental Hospital 단면조사(n=104 치과의사, 응답률 86.7%): 변혁적 리더십(TLS 15항목)과 환자안전문화(DMOSOPS 44항목) 측정.
 
-전체 리더십(TLS)↔전체 환자안전점수(TPSS) r=0.455(p<0.001) 중간 상관; 영감적 소통(r=0.504)이 최강 예측인자, 비전 차원은 유의 상관 없음; 팀워크(82.91%)·조직학습(78.41%) 최고, 업무 압박(32.02%) 최저.
+전체 리더십(TLS)↔전체 환자안전점수(TPSS) r=0.455(p<0.001) 중간 상관; 영감적 소통(r=0.504)이 가장 강한 상관 인자, 비전 차원은 유의 상관 없음; 팀워크(82.91%)·조직학습(78.41%) 최고, 업무 압박(32.02%) 최저.
 
-비처벌 문화 미흡: "오류가 불리하게 이용된다" 양성응답 17.2%·"질문하기 두렵다" 41.67%·"반대 의견 표현 어렵다" 33.33% — 치과병원 설정에서 비처벌 문화 구축 필요성 시사.
+비처벌 문화 미흡: "오류가 불리하게 이용된다" 양성응답 17.2%·질문하기 두렵지 않다 41.67%·반대 의견을 말할 수 있다 33.33%(모두 긍정 응답률) — 치과병원 설정에서 비처벌 문화 구축 필요성 시사.
 
 ## Summary
 
-Saeed et al. (2024) conducted the first study to quantify the relationship between transformational leadership style and patient safety culture specifically in a dental hospital, using validated instruments: the Transformational Leadership Scale (TLS, 5 subdimensions) and the dental-adapted Medical Office Survey on Patient Safety Culture (DMOSOPS, 10 dimensions). At Riphah Dental Hospital, Islamabad (n=104 dentists, 86.7% response), overall leadership correlated moderately with overall patient safety (r=0.455, p<0.001). Among leadership subdimensions, **inspirational communication** (r=0.504) and **supportive leadership** (r=0.373) drove most of the association, while **vision** showed no/very weak correlation with safety outcomes — suggesting that having a long-term practice vision does not itself translate into safer day-to-day patient care. The highest-scoring safety dimensions were teamwork (82.91%) and organizational learning (78.41%), replicating Yansane's (2020) finding that these are dentistry's relative strengths. However, the lowest was work pressure and pace (32.02%), with 19.23% feeling they were "often rushed" — a structural risk factor independent of leadership style. Critically, only 17.2% felt errors were not held against them, and 41.67% were afraid to ask questions — indicators of persisting blame culture that undermine the safety-reporting system. Authors recommend the Co-Lead (Collective Leadership for Safety Cultures) programme as applicable to dental multidisciplinary teams.
+Saeed et al. (2024) quantified the relationship between transformational leadership style and patient safety culture specifically in a dental hospital, using validated instruments: the Transformational Leadership Scale (TLS, 5 subdimensions) and the dental-adapted Medical Office Survey on Patient Safety Culture (DMOSOPS, 10 dimensions). At Riphah Dental Hospital, Islamabad (n=104 dentists, 86.7% response), overall leadership correlated moderately with overall patient safety (r=0.455, p<0.001). Among leadership subdimensions, **inspirational communication** (r=0.504) and **supportive leadership** (r=0.373) drove most of the association, while **vision** showed no/very weak correlation with safety outcomes — suggesting that having a long-term practice vision does not itself translate into safer day-to-day patient care. The highest-scoring safety dimensions were teamwork (82.91%) and organizational learning (78.41%), replicating Yansane's (2020) finding that these are dentistry's relative strengths. However, the lowest was work pressure and pace (32.02%), with 19.23% feeling they were "often rushed" — a structural risk factor independent of leadership style. Critically, only 17.2% felt errors were not held against them, and 41.67% were afraid to ask questions — indicators of persisting blame culture that undermine the safety-reporting system. Authors recommend the Co-Lead (Collective Leadership for Safety Cultures) programme as applicable to dental multidisciplinary teams.
 
 ## Key Contributions
 
-- First dental-specific quantification of leadership → patient safety culture: r=0.455 (p<0.001)
-- Inspirational communication strongest leadership predictor of safety (r=0.504)
+- Dental-specific quantification of leadership → patient safety culture: r=0.455 (p<0.001)
+- Inspirational communication strongest leadership correlate of safety (r=0.504)
 - Vision has no significant correlation with safety — leadership vision ≠ safer care
 - Teamwork (82.91%) and organizational learning (78.41%) are dental strengths — consistent with Yansane 2020
 - Work pressure/pace (32%) is a structural risk regardless of leadership
