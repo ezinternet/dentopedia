@@ -31,7 +31,7 @@ high heterogeneity (I²>95%).
 - **Institution**: Tri-Service General Hospital / National Defense Medical University, Taipei, Taiwan
 
 ## 2. Key Contributions
-- First SR+MA specifically focused on Han Chinese population CBCT-based MB2 prevalence
+- SR+MA specifically focused on Han Chinese population CBCT-based MB2 prevalence
 - 14 studies, 15,639 participants, 35,929 teeth
 - Sex-stratified analysis: males significantly higher MB2 odds in both molar types
 - No significant left-right side difference
