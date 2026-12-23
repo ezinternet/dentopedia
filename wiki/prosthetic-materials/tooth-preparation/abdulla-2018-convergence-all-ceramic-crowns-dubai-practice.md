@@ -3,7 +3,7 @@ title: "Convergence angles of all-ceramic full crown preparations performed in D
 authors: Fahad Abdulla, Hassan Khamis, Alexander Milosevic, Moosa Abuzayda
 year: 2018
 date: 2018-12-01
-doi: 10.4317/jced.55305
+doi: 10.4317/jced.55269
 source: abdulla-2018-convergence-all-ceramic-crowns-dubai-practice.md
 category: [prosthetic-materials/tooth-preparation]
 evidence_level: cross-sectional
