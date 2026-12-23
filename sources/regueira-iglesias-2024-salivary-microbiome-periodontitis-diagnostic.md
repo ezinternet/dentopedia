@@ -19,7 +19,7 @@ First rigorous 16S multi-batch study on the salivary microbiome as a periodontit
 
 ## Three-line Summary
 
-Multi-batch 16S (V3-V4/Illumina MiSeq) study pooling 796 participants (50 healthy, 74 periodontitis — own cohort; 672 from 4 external datasets); before batch-effect removal, a 16-ASV classifier achieved AUC=0.944, sensitivity=90.73%, specificity=87.16%.
+Multi-batch 16S (V3-V4/Illumina MiSeq) study pooling 796 participants (50 healthy, 74 periodontitis — own cohort; 672 [calc] from 4 external datasets); before batch-effect removal, a 16-ASV classifier achieved AUC=0.944, sensitivity=90.73%, specificity=87.16%.
 
 After batch-effect removal, diagnostic accuracy improved slightly for specificity (91.51%) but required 200 ASVs (vs 16) to achieve AUC=0.935 — more variables needed for slightly lower sensitivity (81.79%), indicating batch correction reduces false positives but creates less parsimonious models.
 
@@ -27,7 +27,7 @@ The salivary microbiome demonstrates good/excellent diagnostic potential for per
 
 ## 세줄요약
 
-다중 배치(multi-batch) 16S(V3-V4/Illumina) 연구; 796명(자체 50+74명, 외부 672명) 풀링; 배치 효과 제거 전 16 ASV 분류기 AUC=0.944, 민감도=90.73%, 특이도=87.16%.
+다중 배치(multi-batch) 16S(V3-V4/Illumina) 연구; 796명(자체 50+74명, 외부 672 [계산]명) 풀링; 배치 효과 제거 전 16 ASV 분류기 AUC=0.944, 민감도=90.73%, 특이도=87.16%.
 
 배치 효과 제거 후 특이도 소폭 개선(91.51%)이나 200 ASV 필요(vs 16), AUC=0.935·민감도=81.79% — 배치 보정 → 위양성 감소하지만 모델 복잡도 증가.
 
