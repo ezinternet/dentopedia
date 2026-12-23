@@ -46,7 +46,7 @@ Despite the clear ranking hierarchy, credibility grading of the 27 underlying ef
 
 ## 2. Key Contributions
 
-- First umbrella review to quantitatively re-extract primary-study-level data across all eligible GTR/apical-surgery systematic reviews and run a unified NMA, avoiding double-counting from the high overlap (CCA = 13.46%) among the 14 source reviews.
+- Umbrella review that re-extracts primary-study-level data across all eligible GTR/apical-surgery systematic reviews and run a unified NMA, avoiding double-counting from the high overlap (CCA = 13.46%) among the 14 source reviews.
 - Ranks 16 distinct regenerative interventions (membranes, grafts, autologous platelet concentrates, and their combinations) head-to-head via SUCRA, rather than relying on the pairwise comparisons reported piecemeal across the source reviews.
 - Applies a formal 7-domain credibility framework (Class I-IV) to each of the 27 underlying effect estimates, and CINeMA (GRADE-based) certainty rating to each NMA comparison — explicitly separating "which intervention ranks highest" from "how much should we trust that ranking."
 - Provides an actionable clinical hierarchy: membrane + graft combinations (e-PTFE + HA; collagen + bovine HA; CGF + xenogenic collagen graft) outperform any single-component strategy, and no-GTR control performs worst of all 16 nodes.
