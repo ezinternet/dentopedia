@@ -22,7 +22,7 @@ relations:
 > - 핵심 명제: 턱관절장애(Temporomandibular Disorder, TMD) 관리 SR+MA·가이드라인 27편 + 편측저작·과두형태·이명 5편 + TMJ OA 가정운동 전향적 연구 1편 + TMD-MPS 처방·주사 NMA 1편(총 34편)을 10축으로 통합. 보존·비약물 1차, 비가역 교합치료는 최후.
 > - **역학·진단**: pooled 유병률 31%, 여성·청년 우세, biopsychosocial(심리·사회) 요인 중요 (Valesan 2021, OPPERA). 근육형이 가장 흔함(전체의 45%).
 > - **최고 근거 치료(BMJ NMA 2023, Yao, 233 RCT, 59 개입)**: 인지행동치료(CBT)+바이오피드백(위험차 RD 36%), 치료사 보조 하악 가동화(36%), 수기 트리거포인트(32%)가 TOP 3 → "운동·대처 촉진 치료가 일관 최선".
-> - **스플린트·운동**: 스플린트 vs 운동 동등 또는 운동 우위 (Zhang 2021); 안정화 스플린트는 선택적 추가이며 **BMJ 2023 지침은 만성 TMD 통증에 가역적 교합안정장치를 조건부 비권고**한다. **환자교육·자기관리(Education and Self-Management, ED/SM) 단독**은 다른 비수술 치료보다 단기 통증·삶의질에서 열세일 수 있으나(SMD 0.67·0.61) 전반적 우열은 일관되지 않음 — 모든 근거 very low~low, 저위험 RCT 0편 (Ferland 2026 SR+MA, 47 RCT). 정복성 전방관절원판변위(ADDwR)에서 신규 일체형 단일블록 전방재위치장치(Mono-Block ARS)가 트윈블록보다 관절잡음·편안함 우월하나 둘 다 관절원판을 지속 정복 못 함 (Liu 2026 RCT, n=118).
+> - **스플린트·운동**: 스플린트 vs 운동 통증·개구량 유의차 없음 (Zhang 2021, RCT 6편); 안정화 스플린트는 선택적 추가이며 **BMJ 2023 지침은 만성 TMD 통증에 가역적 교합안정장치를 조건부 비권고**한다. **환자교육·자기관리(Education and Self-Management, ED/SM) 단독**은 다른 비수술 치료보다 단기 통증·삶의질에서 열세일 수 있으나(SMD 0.67·0.61) 전반적 우열은 일관되지 않음 — 모든 근거 very low~low, 저위험 RCT 0편 (Ferland 2026 SR+MA, 47 RCT). 정복성 전방관절원판변위(ADDwR)에서 신규 일체형 단일블록 전방재위치장치(Mono-Block ARS)가 트윈블록보다 관절잡음·편안함 우월하나 둘 다 관절원판을 지속 정복 못 함 (Liu 2026 RCT, n=118).
 > - **교합 중재**: Cochrane 2024(Singh) — 교합 중재 전체 근거 확실성 매우 낮음, 결론 유보; 교합조정의 단독 효과 추정치 없음. "교합조정·교합거상이 TMD 1차"는 오판.
 > - **약물**: 전반 GRADE 낮음 — 관절통엔 NSAIDs/관절강내 스테로이드·히알루론산, 근육통엔 cyclobenzaprine; 비약물과 병행, 단독 만성 사용 지양 (Häggman-Henrikson 2017).
 > - **중재(arthrocentesis) — 근거 갱신**: 기존엔 보존치료 대비 최대개구(MMO) +1.12 mm 개선(IJOMS 2023, 7 RCT; 저자도 임상적 의미는 적다고 봄)으로 봤으나, 비교군을 보존·관절내주사·관절경까지 넓힌 32 RCT(n=1247) SR+MA는 **통증(VAS) 차이 없음(MD −0.25, p=0.55) + MMO/MIO는 오히려 비교군 우세**로, 관절천자의 *우월성*을 입증 못 함 — 보조 옵션이지 결정적 치료 아님 (Valenzuela-Fuenzalida 2026, GRADE very low). 단, **부가 주입제는 별개**: 주입형 혈소판농축섬유소(i-PRF) 병용은 통증 VAS −1.62·MMO +5.03 mm 유의, Trial Sequential Analysis(TSA)로 결정적·충분검정력 확인, GRADE moderate (Bader Alzamanan 2026, 9 RCT) — Zhang 2024 NMA(RCT 40편)에서도 3개월 시점에 위약·세척보다 유의하게 나은 것은 i-PRF뿐이었다.
@@ -62,7 +62,7 @@ TMD 36편(SR+MA·가이드라인 27 + 편측저작·과두·이명 5 + TMJ OA �
 1. **TMD pooled 유병률 31%; 여성·청년 우세; 비생물학적 요인(심리·사회) 중요** — Valesan 2021, Kapos 2020 (OPPERA). [확인]
 2. **만성 TMD 최고 근거 치료: CBT+바이오피드백(RD 36%), 하악 가동화(36%), 수기 트리거포인트(32%)** — Yao 2023 NMA (233 RCT, BMJ). [확인]
 3. **BMJ 2023 Rapid Recommendation: CBT·하악 가동화·수기 압통점 치료·지도하 운동·통상 관리 강한 권고; 가역적 스플린트·관절천자·보툴리눔독소 조건부 비권고; 비가역적 구강 스플린트·관절원판절제술·NSAIDs+오피오이드 강한 비권고** — BMJ 2023 guideline. [확인]
-4. **스플린트 vs 운동 동등 (또는 운동 우위)** — Zhang 2021 SR+MA. [확인]
+4. **스플린트 vs 운동 유의차 없음** (통증 SMD −0.29, 95% CI −0.62~0.04) — Zhang 2021 SR+MA. [확인]
 4-3. **근육성 TMD 비약물요법 NMA (41 RCT, 2021명): 통증 목표-PBMT 1위(SUCRA 88.9%, vs 대조군 SMD −1.49); 교합안정장치·운동치료는 대조군 대비 통증 유의차 없음. MMO 목표-도수치료 1위(SUCRA 92.9%)** — Zhang 2026 NMA (frequentist, SUCRA). [확인 — 단, 축 2 전체와 일관되게 "운동·스플린트의 장기 자가관리 가치"는 별개로 유지]
 4-1. **환자교육·자기관리(ED/SM) 단독은 다른 비수술 치료보다 단기 통증(SMD 0.67)·HRQoL(SMD 0.61)에서 열세일 수 있으나 전반적 우열 불일치; 모든 근거 very low~low (저위험 RCT 0/47)** — Ferland 2026 SR+MA (47 RCT, n=3,238). [확인]
 4-2. **ADDwR에서 신규 일체형 Mono-Block 전방재위치장치(ARS)가 트윈블록보다 관절잡음(T6 82.1% vs 54.4%, p=0.001)·편안함·안정성 우월; 통증·MMO·CBCT 위치는 동등; 두 ARS 모두 관절원판 지속 정복 못 함** — Liu 2026 RCT (n=118, open-label). [참고수준 — RCT, open-label·6개월]
@@ -111,7 +111,7 @@ TMD 36편(SR+MA·가이드라인 27 + 편측저작·과두·이명 5 + TMJ OA �
 | [[tmj/mauro-2024-tmj-management-whats-new-scoping]] | sr (109 SR scoping) | 2024 evidence map: PT·CBT 최강; PRP·오존 신흥; BTX 중등 |
 | [[tmj/singh-2024-occlusal-interventions-tmd-cochrane-sr]] | sr (Cochrane) | 57 RCT; 전 비교 매우 낮은 확실성, 결론 유보; 교합조정 단독 추정치 없음 |
 | [[tmj/zhang-2020-occlusal-splint-tmd-rct-sr]] | sr (RCTs) | 안정화 스플린트 pain/function 중등도 개선 |
-| [[tmj/zhang-2021-exercise-vs-splint-tmd-sr-ma]] | sr+ma | 운동 ≥ 스플린트 pain·MMO; non-appliance 대안 |
+| [[tmj/zhang-2021-exercise-vs-splint-tmd-sr-ma]] | sr+ma | 운동 ≈ 스플린트 pain·MMO; non-appliance 대안 |
 | [[tmj/zhu-2024-exercise-therapy-tmj-derangement-sr]] | sr | 수술·중재 후 운동 — MMO 개선, pain 감소 |
 | [[tmj/ferland-2026-patient-education-self-management-tmd-sr-ma]] | sr+ma (47 RCT, n=3,238) | 교육·자기관리(ED/SM) 단독 vs 타 비수술 치료: 단기 통증(SMD 0.67)·HRQoL(SMD 0.61)은 타 치료 우세, 전반 우열 불일치; 저위험 RCT 0편 (very low~low) |
 | [[tmj/liu-2026-monoblock-vs-twinblock-splint-addwr-rct]] | rct (n=118, open-label) | ADDwR: 신규 Mono-Block ARS > 트윈블록 관절잡음(82.1% vs 54.4%, p=0.001)·편안함·안정성; 통증·MMO·CBCT 위치 동등; 두 ARS 모두 원판 지속 정복 못 함 |
