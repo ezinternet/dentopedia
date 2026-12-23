@@ -2,7 +2,7 @@
 title: "Clinical evaluation of lithium disilicate versus indirect resin composite partial posterior restorations – A 7.8-year retrospective study"
 authors: Lempel E, Gyulai S, Lovász BV, Jeges S, Szalma J
 year: 2023
-doi: 10.1016/j.dental.2023.09.021
+doi: 10.1016/j.dental.2023.10.017
 category: [inlay]
 pdf_path: /Users/oracleneo/llm-wiki/papers/lempel-2023-lithium-disilicate-vs-resin-composite-7year.pdf
 pdf_filename: lempel-2023-lithium-disilicate-vs-resin-composite-7year.pdf
@@ -30,7 +30,7 @@ source_collection: external
 - **Authors**: Lempel E, Gyulai S, Lovász BV, Jeges S, Szalma J
 - **Year**: 2023
 - **Journal**: Dental Materials 39(2023):1095-1104
-- **DOI**: 10.1016/j.dental.2023.09.021
+- **DOI**: 10.1016/j.dental.2023.10.017
 - **Study type**: retrospective
 - **Category**: inlay
 
