@@ -36,7 +36,7 @@ Clinically robot-assisted placement appears to improve positional accuracy (apic
 - **Institution**: Dept. of Dental Research Cell, Dr D.Y. Patil Dental College and Hospital, Dr D.Y. Patil Vidyapeeth, Pune, India (lead); IMU University, Kuala Lumpur, Malaysia (senior author affiliation)
 
 ## 2. Key Contributions
-- First umbrella review (SR-of-SRs) specifically on robot-assisted dental implant surgery positional accuracy, applying AMSTAR-2 critical appraisal to the included systematic reviews.
+- Umbrella review (SR-of-SRs) on robot-assisted dental implant surgery positional accuracy, applying AMSTAR-2 critical appraisal to the included systematic reviews.
 - Performed a random-effects meta-analysis on non-duplicate primary studies pooled from the included reviews (rather than simply narratively summarizing review-level conclusions), addressing double-counting of overlapping primary studies — a known weakness of prior single-layer SRs in this space.
 - Explicitly stratifies findings by level of robotic automation (fully automatic, semi-automatic, passive), flagging that accuracy claims are not uniform across robot types.
 
