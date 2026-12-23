@@ -22,11 +22,11 @@ relations:
 
 > [!summary] 한국어 핵심요약
 > - 핵심 명제: 항균 가글은 **기계적 위생의 보조이지 대체가 아니며**, 치은염·치태에는 효과적이나 부착소실(부착수준, CAL/치주낭깊이, PD)을 개선하지 못한다. 약물 선택은 "효능"보다 **부작용·사용기간·미생물 영향**으로 갈린다. 7편 종합(NMA 1 + Cochrane SR+MA 1 + SR 1 + RCT 4, 치주학 + 구강미생물학 교차).
-> - **효능 순위 (치은염 감소, 네트워크 메타분석/NMA)**: 에센셜오일 (Essential Oil, EO) ≥ 클로르헥시딘 (Chlorhexidine, CHX) ≥0.10% ≈ triclosan-copolymer > 세틸피리디늄 (CPC) >0.05% (Figuero 2019, 53 RCT, n=8,457). EO가 수치상 최상위.
+> - **효능 순위 (치은염 감소, 네트워크 메타분석/NMA)**: 에센셜오일 (Essential Oil, EO)이 효과가 가장 컸고, triclosan-copolymer·클로르헥시딘 (Chlorhexidine, CHX) ≥0.10%·세틸피리디늄 (CPC) >0.05%도 상위권 (Figuero 2019, 53편, n=8,457; 초록에 효과 크기 없음).
 > - **치태 억제 챔피언은 CHX**: Cochrane SR+MA에서 CHX 가글 치태 표준화평균차 (Standardized Mean Difference, SMD) **−1.45** (대폭), 치은염 GI −0.21 (통계적 유의하나 임상적 효과는 경미) (James 2017, 51 RCT).
 > - **CHX 농도 논쟁**: Figuero는 유효 임계값 **≥0.10%** 제시; James(Cochrane)는 "어느 농도(0.05/0.12/0.2%)가 더 낫다는 근거 없다"; Escribano RCT는 **0.05% CHX+CPC**도 치태·출혈(BoP)·타액 세균(F. nucleatum·P. intermedia)을 유의 감소시킴을 실증. → 표준 0.12%, 저농도도 임상 유효.
 > - **CHX의 아킬레스건 = 부작용**: 치아 착색 SMD **+1.07** (4주↑ 일관), 미각이상·점막 자극·작열감 (James). 따라서 **장기 사용 부적합** → 단기·고필요 상황에 한정.
-> - **수술 후 적응증**: 치주·임플란트 수술 후 기계적 위생이 어려운 기간에 CHX 가글이 1주 치태 29–86%·출혈 최대 73% 감소; **0.12% + 항착색시스템(ADS)** 이 효능/부작용 비율 최적 (Solderer 2019, 11편). 단 PD 추가 개선은 없음.
+> - **수술 후 적응증**: 치주·임플란트 수술 후 기계적 위생이 어려운 기간에 CHX 가글이 1주 치태 29–86%·출혈 최대 73% 감소; 최적 제형에 대한 합의는 없으나 0.12% 등 저농도가 부작용 면에서 유망 (Solderer 2019, 11편). 단 PD 추가 개선은 없음.
 > - **EO의 강점 = 착색 없음 + 미생물 친화적**: Listerine형 EO는 CHX와 효능 유사하면서 착색 부작용이 없어 **장기 가정 사용 대안**. 12주 매일 사용에도 구인두 마이크로바이오타 유의 변화 없음(안전) (Plummer 2022); 반면 CHX는 7일 사용만으로도 다양성·질산환원균 감소 보고.
 > - **EO의 미생물 "reset" (단, 이해상충 주의)**: spike-in 절대정량 메타게놈 RCT에서 EO 가글이 4주 만에 이상증식(dysbiosis) 치태를 건강 조성으로 전환, 치은염 ≥37% 감소 — 단 Johnson & Johnson 후원 연구로 해석 주의 (Min 2024). 기전은 광범위 살균 후 건강 상재균 우선 재정착.
 > - **비치과적 보조변수**: 흡연자는 NSPT 후 가글의 항진균·치주 효과가 상쇄됨 (Basudan 2023); 허브 가글(miswak)은 항염에서 CHX와 유의차 없으나(치주염 환자는 없던 시험) Candida 억제는 CHX가 우월.
@@ -38,7 +38,7 @@ relations:
 
 Synthesis of 11 papers (1 NMA of 53 RCTs, 1 Cochrane SR+MA of 51 RCTs, 1 post-surgical SR, 4 RCTs) on antiseptic mouthrinses: mouthrinses are adjuncts to mechanical hygiene and reduce plaque/gingivitis but never improve pocket depth or clinical attachment level.
 
-Efficacy ranking for gingivitis: essential oils (EO) ≥ chlorhexidine (CHX) ≥0.10% ≈ triclosan-copolymer (Figuero 2019 NMA); CHX is the strongest plaque suppressor (Cochrane SMD −1.45; James 2017) but carries a defining liability of tooth staining (SMD +1.07), while EO is microbiome-neutral at 12 weeks and possibly resets dysbiotic plaque (Min 2024, industry-funded).
+For gingivitis, essential oils (EO) showed the greatest effect, with triclosan-copolymer, chlorhexidine (CHX) ≥0.10% and CPC >0.05% also among the most effective (Figuero 2019 NMA); CHX is the strongest plaque suppressor (Cochrane SMD −1.45; James 2017) but carries a defining liability of tooth staining (SMD +1.07), while EO is microbiome-neutral at 12 weeks and possibly resets dysbiotic plaque (Min 2024, industry-funded).
 
 Clinical takeaway: long-term home rinse → EO (efficacy ≈ CHX, no staining, microbiome-friendly); short-term/post-surgery/NSPT adjunct → 0.12% CHX + antidiscoloration system; smoking blunts any rinse benefit.
 
@@ -56,7 +56,7 @@ Chemical plaque control with antiseptic mouthrinses is one of the most common ad
 
 ### Axis 1 — Comparative efficacy for gingivitis
 
-Figuero 2019's NMA (53 RCTs, n=8,457; 6-month home-use studies) ranks essential oils highest for gingival index reduction, with CHX ≥0.10% and triclosan-copolymer statistically indistinguishable and CPC >0.05% also effective. The clinically important message is that **EO matches CHX efficacy for gingivitis** while avoiding CHX's staining — making EO a reasonable long-term alternative. Windhorst 2025 (SR+MA, 14 RCTs, 18 comparisons) adds a direct CPC vs CHX head-to-head: in brushing studies, CPC-MW and CHX-MW are statistically equivalent for plaque (WMD=0.04, p=0.11) and gingival index (WMD=0.02, p=0.20); in non-brushing studies, CHX retains a small but significant plaque advantage over CPC (WMD=0.55, p=0.003). Practical implication: **CPC is a stain-free viable substitute for CHX in brushing patients; CHX remains superior when brushing is impractical**.
+Figuero 2019's NMA (53 RCTs, n=8,457; 6-month home-use studies) ranks essential oils highest for gingival index reduction, with triclosan-copolymer, CHX ≥0.10% and CPC >0.05% also among the most effective (the held abstract gives no effect sizes or pairwise tests). The practical reading is that **EO is at least a comparable option to CHX for gingivitis** while avoiding CHX's staining — making EO a reasonable long-term alternative. Windhorst 2025 (SR+MA, 14 RCTs, 18 comparisons) adds a direct CPC vs CHX head-to-head: in brushing studies, CPC-MW and CHX-MW are statistically equivalent for plaque (WMD=0.04, p=0.11) and gingival index (WMD=0.02, p=0.20); in non-brushing studies, CHX retains a small but significant plaque advantage over CPC (WMD=0.55, p=0.003). Practical implication: **CPC is a stain-free viable substitute for CHX in brushing patients; CHX remains superior when brushing is impractical**.
 
 ### Axis 2 — Plaque suppression: CHX is the strongest
 
@@ -68,7 +68,7 @@ Three lines of evidence converge on a nuanced position. Figuero sets an efficacy
 
 ### Axis 4 — Side effects: CHX's defining constraint
 
-CHX's Achilles heel is its side-effect profile: **tooth staining (SMD +1.07**, consistent beyond 4 weeks), taste disturbance, mucosal irritation/desquamation, and burning sensation (James 2017). This is precisely why CHX is **not** a long-term agent. Solderer 2019 shows that **antidiscoloration systems (ADS)** (ascorbic acid, sodium bisulfate) added to 0.12% CHX reduce staining while preserving efficacy — the best benefit-to-harm ratio. Van Swaaij 2019 (SR+MA, 13 RCTs, 16 comparisons) isolates the ADS effect directly: CHX-MW+ADS vs CHX-MW — ADS significantly reduced staining in non-brushing studies (SMD=−3.19, p=0.0005, 95% CI −3.98 to −1.41) with no significant difference in plaque (DiffM=0.10, p=0.45) or gingival index (DiffM=0.04, p=0.15). **ADS preserves CHX plaque/gingival efficacy while substantially cutting its most visible side effect.**
+CHX's Achilles heel is its side-effect profile: **tooth staining (SMD +1.07**, consistent beyond 4 weeks), taste disturbance, mucosal irritation/desquamation, and burning sensation (James 2017). This is precisely why CHX is **not** a long-term agent. Solderer 2019 notes that antidiscoloration additives (ADS) may reduce side effects while keeping efficacy, but found no consensus on the best formulation. Van Swaaij 2019 (SR+MA, 13 RCTs, 16 comparisons) isolates the ADS effect directly: CHX-MW+ADS vs CHX-MW — ADS significantly reduced staining in non-brushing studies (SMD=−3.19, p=0.0005, 95% CI −3.98 to −1.41) with no significant difference in plaque (DiffM=0.10, p=0.45) or gingival index (DiffM=0.04, p=0.15). **ADS preserves CHX plaque/gingival efficacy while substantially cutting its most visible side effect.**
 
 ### Axis 5 — Microbiome effects: EO is gentler, and may "reset"
 
@@ -76,7 +76,7 @@ The microbiology axis separates the two agents further. Plummer 2022 (OMEGA subs
 
 ### Axis 6 — Indication-specific use and modifiers
 
-- **Post-surgery** (Solderer 2019): CHX is a chemo-preventive tool during the window when mechanical hygiene is impaired — 1-week plaque reduction 29–86%, bleeding up to 73%; use **0.12% + ADS**. No additional PD improvement.
+- **Post-surgery** (Solderer 2019): CHX is a chemo-preventive tool during the window when mechanical hygiene is impaired — 1-week plaque reduction 29–86%, bleeding up to 73%; lower concentrations such as 0.12% looked most promising for limiting side effects, with no consensus on formulation. No additional PD improvement.
 - **NSPT adjunct** (Basudan 2023): 0.12% CHX reduces periodontal inflammation in non-smokers; in smokers no periodontal or antifungal benefit was detected. No participant had periodontitis. Herbal *Salvadora persica* (miswak) did not differ from CHX for anti-inflammation, but CHX is superior for *Candida* suppression.
 - **Non-compliant SPC** (Escribano 2010): low-concentration CHX controls plaque and pathogens when mechanical hygiene alone is insufficient.
 - **Home gingivitis control** (Figuero/James): EO or CHX; EO favored for long-term because of staining.
@@ -108,10 +108,10 @@ Every rinse in this synthesis controls plaque and inflammation but **does not im
 
 ## Related Papers
 
-- [[periodontics/oral-hygiene-instruction/figuero-2019-adjunctive-antiplaque-chemical-agents-gingivitis]] — NMA (53 RCTs) ranking agents: EO ≥ CHX ≥0.10% ≈ triclosan; establishes CHX efficacy threshold
+- [[periodontics/oral-hygiene-instruction/figuero-2019-adjunctive-antiplaque-chemical-agents-gingivitis]] — NMA (53 RCTs) ranking agents: EO greatest effect; triclosan, CHX ≥0.10% and CPC >0.05% also high; no threshold test
 - [[periodontics/oral-hygiene-instruction/james-2017-chlorhexidine-mouthrinse-adjunctive-gingival]] — Cochrane SR+MA: CHX plaque SMD −1.45, staining SMD +1.07, no concentration superiority
 - [[periodontics/oral-hygiene-instruction/escribano-2010-low-concentration-chlorhexidine-periodontitis]] — RCT: 0.05% CHX+CPC effective on plaque/bleeding/pathogens in non-compliant SPC, no PD gain
-- [[periodontics/solderer-2019-chlorhexidine-rinses-periodontal-surgery]] — SR: post-surgical CHX, 0.12%+ADS best benefit/side-effect ratio, no PD improvement
+- [[periodontics/solderer-2019-chlorhexidine-rinses-periodontal-surgery]] — SR: post-surgical CHX, no consensus on formulation; 0.12% promising for side effects, no PD improvement
 - [[periodontics/oral-hygiene-instruction/basudan-2023-chlorhexidine-salvadora-mouthwash-periodontal]] — RCT (periodontal inflammation, no periodontitis): 0.12% CHX and miswak not different for inflammation, CHX superior for Candida, smoking blunts benefit
 - [[oral-microbiology/min-2024-essential-oil-mouthrinses-plaque-microbiome]] — RCT (spike-in metagenomics): EO resets dysbiotic plaque, ≥37% gingivitis reduction (industry-funded)
 - [[oral-microbiology/plummer-2022-listerine-mouthwash-oropharyngeal-microbiota]] — RCT: 12-week Listerine Zero microbiota-neutral (vs CHX's known disruption)
