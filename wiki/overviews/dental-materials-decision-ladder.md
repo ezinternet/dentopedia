@@ -117,7 +117,7 @@ Clinical bottom line: operator skill, isolation, and adhesive protocol fidelity 
 | [[dental-materials/ali-2023-cadcam-restoration-failure-reasons-sr-ma]] | sr+ma | CAD/CAM 실패 — 파절 55%, 탈락 20%. 두께 < 1mm 시 파절 위험↑ |
 | [[dental-materials/zirconia/lolos-2025-zirconia-restorations-5year-retrospective]] | retrospective (5y) | 지르코니아 단관·FPD 모두 5y 높은 생존. FPD 베니어 칩핑 빈도↑ |
 | [[dental-materials/ceramic/warreth-2020-all-ceramic-restorations-narrative-review]] | narrative-review | 세라믹 분류·적응증 정리 |
-| [[dental-materials/zirconia/ban-2023-dental-zirconia-types-development-review]] | narrative-review | 3Y vs 4Y vs 5Y vs UHTZ. 투명도·강도 trade-off |
+| [[dental-materials/zirconia/ban-2023-dental-zirconia-types-development-review]] | narrative-review | UHTZ 제조기술·물성; 투명도·강도 trade-off (UHTZ는 5Y 수준 강도) |
 
 **임상 ladder**:
 1. 전치부 단관 (심미 우선) → 리튬 디실리케이트 또는 4Y-PSZ.
