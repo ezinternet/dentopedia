@@ -19,7 +19,7 @@ Narrative systematic review (34 articles, 1992–2015; PubMed + manual search) c
 
 Osteotomy heat is governed by multiple interacting factors — drill geometry, material, wear, drilling method (intermittent > continuous), irrigation type/temperature, bone quality, speed, and axial load — with no single variable dominating.
 
-Clinical heat management requires a multi-factor approach; controlling irrigation alone is insufficient, and worn drills of any design exceed the thermal necrosis threshold — the 2015 evidence cutoff means newer techniques (osseodensification, piezo, guided surgery) are not reflected.
+Clinical heat management requires a multi-factor approach; controlling irrigation alone is insufficient, and the effect of drill wear depends on the drill system (in one included study two systems stayed below 47°C after 25 uses while a third exceeded it from first use) — the 2015 evidence cutoff means newer techniques (osseodensification, piezo, guided surgery) are not reflected.
 
 ## 세줄요약
 
@@ -27,7 +27,7 @@ Clinical heat management requires a multi-factor approach; controlling irrigatio
 
 발열은 다인자적 — drill 기하학·재질·마모, drilling 방법 (간헐 > 연속), irrigation 종류/온도, 골질, 속도, 축방향 하중이 독립적·상호작용적으로 관여; 단독 지배인자 없음.
 
-임상적 발열 관리는 다인자 접근 필수 — irrigation만으로 불충분; 마모된 drill은 어떤 디자인이든 열 괴사 임계값 초과 가능; 2015년 이전 근거로 골밀도화·압전·가이드 수술은 미반영.
+임상적 발열 관리는 다인자 접근 필수 — irrigation만으로 불충분; 드릴 마모의 영향은 시스템에 따라 다름(포함 연구 1편에서 두 시스템은 25회 사용 후에도 47°C 미만, 한 시스템은 첫 사용부터 초과); 2015년 이전 근거로 골밀도화·압전·가이드 수술은 미반영.
 
 ## Summary
 A narrative systematic review of 34 articles (1992–2015) cataloguing the biomechanical determinants of osteotomy heat generation. The principal conclusion is that heat is governed by multiple interacting factors — drill geometry, material, wear, drilling method (intermittent/continuous/sequential), irrigation type and temperature, bone quality, speed, and load. No single variable dominates; clinical management must address several simultaneously.
