@@ -44,7 +44,7 @@ CAT 초기 저작근 활성도·불편감 일시 증가, 추적 시 정상화; �
 
 ## 2. Key Contributions
 
-1. First focused SR isolating clear aligner therapy (rather than fixed appliances) effects on the masticatory musculature and stomatognathic system.
+1. Focused SR isolating clear aligner therapy (rather than fixed appliances) effects on the masticatory musculature and stomatognathic system.
 2. Synthesizes the **temporal pattern**: early (T0→T1) rise in muscle activity / discomfort that reverts to baseline on later follow-up (attributed to muscle plasticity / occlusal adaptation).
 3. Flags **bite-force reduction** during CAT as a consistent secondary finding.
 4. Concludes CAT is broadly **TMD-neutral** (no causal link to TMD onset), consistent with the wider orthodontics-TMD literature.
@@ -67,7 +67,7 @@ CAT 초기 저작근 활성도·불편감 일시 증가, 추적 시 정상화; �
 | Liu et al. | China | 2017 | 23 | 26.8±2.4 | 6 mo | Anterior temporalis (TA) activity ↑ T0→T1 (P<0.05); TA & SCM ↑ at MVC at T1; OBC score ↓ (fewer parafunctions); insignificant after 3 mo (muscle plasticity) |
 | Manfredini et al. | Italy | 2018 | 19 | 28.3±2.4 | Unspecified | Invisible retainers did NOT significantly affect sleep-time masticatory muscle activity (sMMA) / SB index |
 | Nota et al. | Italy | 2021 | 16 | 22.5±3.5 | 3 mo | Masseter sEMG at rest ↓ at T1, returned to baseline at T2; palpation pain 12.5%→25% at T1; no change at clenching |
-| Paes et al. | Brazil | 2023 | 10 | 29.9±5.5 | 8 mo | sEMG (RMS) ↑ ~30% (p=0.001); **bite force ↓ <20% (p<0.05)**; more clenching reported |
+| Paes et al. | Brazil | 2023 | 10 | 29.9±5.5 | 8 mo | sEMG (RMS) ↑ ~30% (p=0.001); **bite force reduced to <20% (p<0.05)**; more clenching reported |
 | Pittar et al. | New Zealand | 2023 | 31 | 22±4.3 | 9 days | Passive clear aligners → mean contraction-episode amplitude ↓ (p=0.003); occlusal discomfort ↑ (p=0.048, esp. high-parafunction); TMD symptoms persisted in both groups |
 | Tran et al. | Canada | 2020 | 27 | 35.3±17.6 | 4 wk | Mild tooth pain + masticatory muscle soreness across phases; aligner fit perceived more painful than active phase; pain correlated with trait anxiety (r=0.423; p=0.008) |
 
