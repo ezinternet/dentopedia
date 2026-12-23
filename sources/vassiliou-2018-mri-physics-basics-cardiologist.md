@@ -17,7 +17,7 @@ Seeds the new `radiology/mri` category with a foundation physics primer. The wik
 
 Narrative review (~2018) of MRI physics aimed at clinical readers (cardiologist-oriented; physics is generic). Covers hardware, net magnetization/Larmor precession, radiofrequency (RF) excitation, T1 (spin-lattice) and T2 (spin-spin) relaxation, frequency/phase encoding, and sequences — spin echo, gradient echo/SSFP cine, late gadolinium enhancement (LGE), and quantitative T1 (MOLLI/ECV) and T2 mapping.
 
-Key quantitative anchors: Larmor frequency f = γ·B0 with γ(H) = 42.6 MHz/T (1.5 T → 63.9 MHz); T1 = time to recover 63% of longitudinal magnetization; T2 = time for transverse (Mxy) signal to decay to 37%; T2* = combined T2 + T2′ dephasing; peak transmit RF power ~10,000 W; first human image 1977 (>4 h scan).
+Key quantitative anchors: Larmor frequency f = γ·B0 with γ(H) = 42.6 MHz/T (1.5 T → 63.9 MHz [calc]); T1 = time to recover 63% of longitudinal magnetization; T2 = time for transverse (Mxy) signal to decay to 37%; T2* = combined T2 + T2′ dephasing; peak transmit RF power ~10,000 W; first human image 1977 (>4 h scan).
 
 No clinical efficacy data — a didactic primer. Read as the physics foundation for MRI-based dental research pages (low-field MRI, T2-weighted PDL imaging) and for explaining to patients why MRI carries no ionizing radiation.
 
@@ -25,7 +25,7 @@ No clinical efficacy data — a didactic primer. Read as the physics foundation 
 
 줄1: 심장 영상 임상가를 대상으로 MRI 물리 기본을 정리한 내러티브 리뷰(2018) — 하드웨어, 순자화·라모르 세차운동(Larmor precession), 고주파(RF) 여기, 세로이완(T1)·가로이완(T2), 주파수·위상 부호화(encoding), 시퀀스(spin echo, 구배에코/SSFP, 지연가돌리늄증강(LGE), T1·T2 mapping)를 망라.
 
-줄2: 핵심 수치 — 라모르 주파수(Larmor frequency) f = γ·B0, 수소 자기회전비율(gyromagnetic ratio, γ) 42.6 MHz/T (1.5 T에서 63.9 MHz); T1은 세로자화 63% 회복 시점, T2는 가로(Mxy) 신호 37% 감쇠 시점, T2* = T2 + T2′ 탈위상; 송신 RF 피크 출력 약 10,000 W; 최초 인체 영상 1977년(4시간 이상 촬영).
+줄2: 핵심 수치 — 라모르 주파수(Larmor frequency) f = γ·B0, 수소 자기회전비율(gyromagnetic ratio, γ) 42.6 MHz/T (1.5 T에서 63.9 MHz [계산]); T1은 세로자화 63% 회복 시점, T2는 가로(Mxy) 신호 37% 감쇠 시점, T2* = T2 + T2′ 탈위상; 송신 RF 피크 출력 약 10,000 W; 최초 인체 영상 1977년(4시간 이상 촬영).
 
 줄3: 임상 성적 근거가 아니라 교과서적 기본 물리 원리 — 치과 MRI를 방법으로 쓴 위키 페이지(저자기장 소아 MRI, T2 강조 치주인대(PDL)) 해석과 환자에게 "MRI는 전리방사선이 없다"를 설명할 근간.
 
@@ -54,7 +54,7 @@ Didactic content (values exactly as stated in the paper):
 
 | Concept | Parameter as stated |
 |---|---|
-| Larmor frequency | f = γ × B0; γ(hydrogen) = 42.6 MHz/T; 1.5 T → 63.9 MHz |
+| Larmor frequency | f = γ × B0; γ(hydrogen) = 42.6 MHz/T; 1.5 T → 63.9 MHz [calc] |
 | T1 (spin-lattice / longitudinal) | time for z-magnetization to recover to 63% of initial value; tighter-bonded protons → shorter T1 |
 | T2 (spin-spin / transverse) | time for total transverse (Mxy) signal to decay to 37%; usually much faster than T1 |
 | T2* (T2 star) | combined dephasing of T2 + T2′; T2′ usually but not always faster than T2 |
@@ -80,7 +80,7 @@ Sequence notes: spin echo recovers T2′ inhomogeneity at the echo time to leave
 
 ## 7. Glossary
 
-- **Larmor frequency**: the precession frequency of net magnetization, f = γ × B0; it sets the operating (RF) frequency of the scanner — 42.6 MHz × 1.5 T = 63.9 MHz.
+- **Larmor frequency**: the precession frequency of net magnetization, f = γ × B0; it sets the operating (RF) frequency of the scanner — 42.6 MHz × 1.5 T = 63.9 MHz [calc].
 - **Gyromagnetic ratio (γ)**: ratio of a nucleus's magnetic dipole moment to its angular momentum (42.6 MHz/T for hydrogen); hydrogen wins on abundance and highest ratio in the body.
 - **T1 (spin-lattice / longitudinal relaxation)**: recovery of z-axis magnetization after RF excitation — the time to reach 63% of equilibrium; energy released to the molecular environment.
 - **T2 (spin-spin / transverse relaxation)**: decay of in-plane (Mxy) signal from spin-spin interaction — the time to drop to 37% of the original value; usually much faster than T1.
