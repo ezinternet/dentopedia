@@ -15,20 +15,20 @@ source_collection: external
 ## Three-line Summary
 ACOG Committee Opinion No. 569 (2013), a multidisciplinary consensus statement by ACOG, ADA, HRSA, and the National Maternal and Child Oral Health Resource Center, synthesizes published literature and meta-analyses on oral health throughout pregnancy; at the time of publication, 56% of US women had not visited a dentist during pregnancy (2007–2009 data).
 
-Dental care—including radiographs, local anesthesia, and most medications—is endorsed as safe across all trimesters; periodontal treatment during pregnancy does NOT reduce preterm birth or low birth weight based on multiple meta-analyses; endocarditis prophylaxis is limited to AHA highest-risk cardiac patients only.
+Dental X-rays (with abdominal and thyroid shielding) and local anesthesia (lidocaine with or without epinephrine) are stated to be safe during pregnancy; periodontal treatment during pregnancy does NOT reduce preterm birth or low birth weight based on multiple meta-analyses; endocarditis prophylaxis is limited to AHA highest-risk cardiac patients only.
 
 Untreated oral disease poses greater risk to mother and fetus than dental treatment itself; maternal-to-infant Streptococcus mutans transmission via utensil sharing is a modifiable caries risk factor warranting counseling.
 
 ## 세줄요약
 줄1: ACOG Committee Opinion No. 569 (2013), 미국산부인과학회(ACOG)·미국치과의사협회(ADA)·HRSA 다학제 합의문; 발표 당시 미국 임산부 56%가 임신 중 치과 미방문(2007–2009).
-줄2: 치과방사선촬영·국소마취(Local Anesthesia)·대부분의 치과 약물이 전 임신 기간 안전; 임신 중 치주 치료(Periodontal Treatment)는 조산(Preterm Birth)·저체중아 감소 효과 없음(다수 메타분석); 감염성 심내막염 예방적 항생제(Endocarditis Prophylaxis)는 AHA 최고위험 환자에게만.
+줄2: 치과방사선촬영(복부·갑상선 차폐)과 국소마취(Local Anesthesia, 리도카인±에피네프린)는 임신 중 안전하다고 명시; 임신 중 치주 치료(Periodontal Treatment)는 조산(Preterm Birth)·저체중아 감소 효과 없음(다수 메타분석); 감염성 심내막염 예방적 항생제(Endocarditis Prophylaxis)는 AHA 최고위험 환자에게만.
 줄3: 치료하지 않은 구강 질환이 치과 치료 자체보다 모태·태아에 더 큰 위험; 모자 간 뮤탄스균(Streptococcus mutans) 식기 공유 전파는 상담으로 예방 가능한 우식 위험 요인.
 
 ## One-line Summary
-ACOG Committee Opinion (2013) concludes that dental care—including dental X-rays, local anesthesia, and most medications—is safe throughout pregnancy, and untreated oral disease poses greater risk than dental treatment.
+ACOG Committee Opinion (2013) states that shielded dental X-rays and local anesthesia are safe during pregnancy, that conditions needing immediate treatment may be managed at any time, and that delay may lead to more complex problems.
 
 ## 한줄요약
-ACOG 위원회 의견서(2013)는 치과 X선·국소마취·대부분의 치과 약물이 임신 중 안전하며, 구강 질환 방치가 치과 치료보다 더 큰 위험이라고 결론짓는다.
+ACOG 위원회 의견서(2013)는 차폐한 치과 X선과 국소마취는 임신 중 안전하고, 즉시 치료가 필요한 상태는 임신 중 언제든 처치할 수 있으며, 미루면 문제가 더 복잡해질 수 있다고 밝힌다.
 
 ## 1. Document Information
 - Journal: Obstetrics & Gynecology, 2013 Aug;122(2 Pt 1):417-422
@@ -39,7 +39,7 @@ ACOG 위원회 의견서(2013)는 치과 X선·국소마취·대부분의 치과
 
 ## 2. Key Contributions
 - Authoritative multidisciplinary position statement (OB/GYN + Dentistry)
-- Explicitly endorses dental care safety during all trimesters
+- States that shielded dental X-rays and local anesthesia are safe during pregnancy
 - Addresses periodontal disease–preterm birth relationship: notes no benefit of periodontal treatment on preterm birth/low birth weight in recent meta-analyses
 - Provides specific guidance on antibiotic prophylaxis (AHA criteria only), endocarditis risk, oral cancer screening
 - Recommends counseling on maternal-to-infant transmission of cariogenic bacteria via sharing utensils
@@ -53,7 +53,7 @@ ACOG 위원회 의견서(2013)는 치과 X선·국소마취·대부분의 치과
 - Dental visits during pregnancy: 35% of US women did not have a dental visit in past year; 56% did not visit dentist during pregnancy (2007–2009 data)
 - Periodontal disease + preterm birth: Recent meta-analyses show NO benefit of periodontal treatment for reducing preterm birth or low birth weight
 - Periodontal disease association with preeclampsia: Conflicting evidence
-- Safety statement: "Oral health care, including use of radiographs, pain medication, and local anesthesia, is safe throughout pregnancy"
+- Safety statement (paraphrased): dental X-rays with abdominal and thyroid shielding, and lidocaine with or without epinephrine, are safe during pregnancy
 - Fluoride: Recommended for cavity prevention during pregnancy
 - Endocarditis prophylaxis: Only for patients at highest cardiac risk (AHA criteria)
 
