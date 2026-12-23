@@ -62,7 +62,7 @@ Two common misjudgments: "veneered ceramic is esthetically superior" (monolithic
 |---|---|---|
 | [[prosthetic-materials/pjetursson-2026-metal-ceramic-all-ceramic-crowns-survival-sr-ma]] | sr+ma (64편 11,560 crowns) | 단일체 LDS 5y 98.5% (최고). Zr·PFM 97.1%. 단일체 > 베니어 (chipping↓) |
 | [[prosthetic-materials/laumacher-2025-lithium-disilicate-single-crowns-overview-sr]] | sr | LDS 5y 95-98%. 임플란트 지지 LDS 근거 증가 |
-| [[prosthetic-materials/tajti-2023-monolithic-zirconia-metal-ceramic-implant-crowns-sr-ma]] | sr+ma | 구치부 임플란트 단관 — 단일체 Zr vs PFM 기술 합병증 OR 0.31 (Zr 우위) |
+| [[prosthetic-materials/tajti-2023-monolithic-zirconia-metal-ceramic-implant-crowns-sr-ma]] | sr+ma | 구치부 임플란트 단관 — 단일체 Zr vs PFM 도재 치핑 OR 0.17 (Zr 우위) |
 | [[prosthetic-materials/gseibat-2025-zirconia-metal-ceramic-posterior-5year-rct]] | rct (5y) | 디지털 Zr vs PFM 후방 — 생존 동등, Zr 칩핑 없음 |
 | [[prosthetic-materials/hosseini-2022-zirconia-metal-implant-premolar-5year-rct]] | rct (5y) | 소구치 임플란트 — Zr-based vs metal-based 동등, Zr 칩핑 없음 |
 | [[prosthetic-materials/waltenberger-2025-zirconia-implant-dentistry-guideline]] | consensus (DGI/DGZMK S3) | 단관 LDS/Zr 권고. 단위 브릿지·전악 — 3Y-TZP만 근거 충분 |
@@ -119,12 +119,12 @@ Two common misjudgments: "veneered ceramic is esthetically superior" (monolithic
 |---|---|---|
 | [[prosthetic-materials/chan-2026-fea-cad-cam-zirconia-3d-printed-hybrid]] | in-vitro (FEA) | CAD/CAM Zr crown + 3D-printed hybrid abutment — custom abutment 응력 −90%, Ti-base −27% |
 | [[prosthetic-materials/abutment-screw/ziada-2025-abutment-material-stress-distribution-fea]] | in-vitro (FEA) | Internal connection × abutment material — Ti가 일관된 응력 분포. Co-Cr·Zr 비교 |
-| [[prosthetic-materials/tooth-preparation/tiu-2015-clinical-tooth-preparations-measuring-sr]] | sr (23편) | 권장 TOC 1960s 2-5° → 현재 10-22°. in-mouth 측정 평균 11-22° |
+| [[prosthetic-materials/tooth-preparation/tiu-2015-clinical-tooth-preparations-measuring-sr]] | sr (23편) | 권장 TOC 1960s 2-5° → 현재 10-22°. 권장값은 구강 외에서 달성되기 더 쉬움(초록) |
 | [[prosthetic-materials/tooth-preparation/abdulla-2018-convergence-all-ceramic-crowns-dubai-practice]] | cross-sectional | All-ceramic prep TOC 평균 MD 21° |
 | [[prosthetic-materials/habibzadeh-2024-full-ceramic-rbfdp-sr]] | sr (14편 3-10y) | RBFDP 생존 76-100%. Cantilever > fixed-fixed. e.max ZirCAD 등 |
 | [[prosthetic-materials/kasem-2025-frc-vs-zirconia-cantilever-irfdp-36month]] | rct (36mo) | Zr vs FRC cantilever IR-FDP — 생존 97.5%, 성공 96.6% NS |
 | [[dental-materials/zirconia/malgaj-2026-cantilever-zirconia-rbfdp-alumina-coating]] | rct (8y, 64 RBFDP) | 캔틸레버 지르코니아 RBFDP — 비침습 나노알루미나코팅(NAC) 유지율 88.4% ≈ 분사연마(APA) 89.1% (p=0.99), 보철 생존 100% |
-| [[prosthetic-materials/hjerppe-2025-minimally-invasive-glassceramic-fullmouth-12year]] | prospective (12y, 439 restorations) | 전악 최소침습 유리세라믹 — 5y 생존 96.6%. 환자만족도 9.5/9.3 |
+| [[prosthetic-materials/hjerppe-2025-minimally-invasive-glassceramic-fullmouth-12year]] | retrospective (평균 4.5y·최대 12.4y, 439 restorations) | 전악 최소침습 유리세라믹 — 5y 생존 96.6%. 환자만족도 9.5/9.3 |
 | [[prosthetic-materials/ghodsi-2023-resin-cement-partial-coverage-sr]] | sr (68편) | PCR (inlay·onlay·veneer·endocrown) cement 선택 — 금속 PCR self/dual, 얇은 세라믹 light-cure |
 
 **임상 ladder (abutment·prep)**:
@@ -133,7 +133,7 @@ Two common misjudgments: "veneered ceramic is esthetically superior" (monolithic
 3. **CAD/CAM Zr crown + hybrid abutment** — Chan 2026 FEA가 우수. 신기술 옵션.
 4. **Crown prep TOC** — 10-22° (Tiu 2015). 1960s 2-5°는 비현실적.
 5. **RBFDP (cantilever)** — Kasem 2025 36mo + Habibzadeh 2024 SR이 fixed-fixed 우위. 최소침습 옵션. 지르코니아 RBFDP 표면 전처리는 분사연마(APA)가 표준이나, Malgaj 2026 8년 RCT는 비침습 나노알루미나코팅(NAC)이 APA와 동등한 유지율(88.4% vs 89.1%, p=0.99)·100% 생존을 달성 — APA의 표면결함 유발 우려가 큰 translucent zirconia에서 대안 가능성.
-6. **전악 최소침습** — Hjerppe 2025 prospective 12y가 가능성 입증. 단 케이스 선택 신중.
+6. **전악 최소침습** — Hjerppe 2025(후향, n=20, 평균 4.5년)가 가능성을 시사. 단 케이스 선택 신중.
 
 ## Phase 2 확장 후보 (Stub)
 
