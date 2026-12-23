@@ -26,7 +26,7 @@ relations:
 
 Narrative review (BMJ Open Quality 2024) defining dental-specific patient safety terms (dental adverse event, dental near miss, dental safety culture, dental sentinel event) and identifying 7 barriers to dentistry's delayed patient safety recognition: historical technical-proficiency focus, lower perceived risk, lack of standardised reporting, professional autonomy, ambulatory/dispersed practices, profit concerns, absence of safety culture.
 
-Seven-component institutional framework for building safety culture: (1) strategic priority, (2) care-delivery integration, (3) annual training, (4) patient safety plan, (5) incident management system, (6) blame-free culture, (7) performance indicators; plus ethical framework and patient representatives in decision-making.
+Eight-component institutional framework for building safety culture: (1) strategic priority, (2) care-delivery integration, (3) annual training, (4) patient safety plan, (5) incident management system, (6) blame-free culture, (7) performance indicators, (8) ethical framework; plus patient representatives in decision-making.
 
 Dentistry must be proactive given pharmaceutical use, aggressive surgical techniques (implantology), ionising radiation/laser use, and infection-control risks; safety culture must be built from dental school education through to clinical career.
 
@@ -34,7 +34,7 @@ Dentistry must be proactive given pharmaceutical use, aggressive surgical techni
 
 서사 검토(BMJ Open Quality 2024): 치과 특화 용어 정의(치과 이상반응, 아차사고, 안전문화, sentinel event)와 치과 환자안전 인식 지연의 7가지 원인(기술 숙련 중심, 낮은 위험 인식, 표준화 보고 부재, 전문가 자율성, 분산형 개원, 수익 우선, 안전문화 부재) 규명.
 
-제도 구축 7요소 프레임워크: 전략적 우선순위·진료 모델 통합·연간 교육·안전 계획·사고관리 시스템·비처벌 문화·성과지표, + 윤리 프레임워크·환자 대표 의사결정 참여.
+제도 구축 8요소 프레임워크: 전략적 우선순위·진료 모델 통합·연간 교육·안전 계획·사고관리 시스템·비처벌 문화·성과지표·윤리 프레임워크, + 환자 대표 의사결정 참여.
 
 임플란트·레이저·방사선·감염관리 위험을 고려할 때 치과는 선제적이어야 하며, 치과대학 교육부터 임상 전 과정에 안전 개념 내재화가 필수.
 
@@ -46,7 +46,7 @@ Padmanabhan et al. (2024) provide a comprehensive narrative review of patient sa
 
 - Dental-specific definitions for 5 key patient safety concepts
 - 7-barrier explanation for dentistry's delayed patient safety recognition
-- 7-component institutional safety framework applicable across practice types
+- 8-component institutional safety framework applicable across practice types
 - Patient representative involvement in safety governance
 - Ethical framework as foundation for safety culture
 - Annual training and continuous improvement cycles as core components
