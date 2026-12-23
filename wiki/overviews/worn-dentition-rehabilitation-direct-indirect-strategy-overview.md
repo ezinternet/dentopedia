@@ -68,7 +68,7 @@ Two SR+MAs published 2024–2026 (Chantler, Fan) now provide meta-analytic pooli
 | [[fan-2026-fixed-dahl-restorations-localized-tooth-wear-sr-ma]] | SR+MA | 11 studies | 1.3–7 yr | Direct Dahl | Indirect Dahl | AFR direct 0–8.7% vs indirect 0–0.7% (p<0.05); 86.9% occlusal re-establishment |
 | [[ferrando-cascales-2023-total-rehabilitation-adhesive-restorations-severe]] | Case series | 8 pts / 212 restorations | 60 mo | Resin (86.3% survival) | Ceramic (93.1%) | p=0.107 NS; posterior HR 0.143 (p=0.008); 18/21 complications repaired directly |
 | [[josic-2023-direct-indirect-resin-longevity-sr-ma]] | SR+MA | 23 studies (8 MA) | Short/medium/long | Direct composite | Indirect composite | RR NS at all timepoints; worn dentition subgroup also NS |
-| [[lee-2019-full-mouth-rehabilitation-reduced]] | Case report | 1 | N/A | PMMA provisional | Zirconia final | Digital double-scan workflow; OVD +2.5 mm; no chairside occlusal adjustment at delivery |
+| [[lee-2019-full-mouth-rehabilitation-reduced]] | Case report | 1 | N/A | PMMA provisional | Zirconia final | Digital double-scan workflow; OVD +2.5 mm; provisionals needed no occlusal adjustment, final restorations were adjusted on the articulator |
 
 ---
 
@@ -111,7 +111,7 @@ Posterior veneer placement is the single strongest significant risk factor for f
 The minimally invasive philosophy couples direct composite with VDO monitoring:
 - Semi-additive protocol: posterior occlusal composite first → anterior guidance → esthetic veneers (Ferrando-Cascales 2023, Lee 2019)
 - Short-term composite provisionals allow freeway space verification before irreversible commitment
-- Digital workflow eliminates chairside occlusal adjustment at final delivery (Lee 2019: PMMA double-scan, no adjustment needed)
+- Digital workflow can reduce chairside occlusal adjustment (Lee 2019, one case: double-scanned PMMA provisionals needed no adjustment; final zirconia was adjusted on the articulator)
 
 ---
 
