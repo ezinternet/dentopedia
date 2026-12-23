@@ -2,7 +2,7 @@
 title: "Influence of root canal taper on the measurement of two different electronic apex locators"
 authors: Gonçalves FNR, Santos AB, Paula ALLS, Freitas NA, Palheta Filho RS, D'Assunção FLC, Frota LMA, Candeiro GTM
 year: 2024
-doi: 10.4317/jced.16.e733
+doi: 10.4317/jced.61352
 category: [endodontics/eal]
 pdf_path: /Users/oracleneo/llm-wiki/papers/goncalves-2024-canal-taper-apex-locator-influence.pdf
 pdf_filename: goncalves-2024-canal-taper-apex-locator-influence.pdf
@@ -30,7 +30,7 @@ At the ±0.5 mm margin, Romiapex A-15 was more accurate (P=0.0248); these are be
 - **Authors**: Gonçalves FNR et al. (Unichristus, Brazil)
 - **Year**: 2024
 - **Journal**: Journal of Clinical and Experimental Dentistry, Vol.16(6), pp.e733–e739
-- **DOI**: 10.4317/jced.16.e733
+- **DOI**: 10.4317/jced.61352
 - **Study Type**: in-vitro
 - **Category**: endodontics/eal
 
