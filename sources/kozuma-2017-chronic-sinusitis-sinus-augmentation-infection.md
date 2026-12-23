@@ -10,6 +10,10 @@ pdf_filename: kozuma-2017-chronic-sinusitis-sinus-augmentation-infection.pdf
 source_collection: external
 ---
 
+## Why Ingested
+
+측방 접근 상악동거상술 (Lateral Sinus Augmentation, LSA)의 합병증을 다룬 기존 [[wiki/sinus-lift/lateral/diaz-olivares-2021-schneiderian-membrane-perforation-sinus-lift]]는 슈나이더 막 천공 중심이며, 이 논문은 술전 만성 부비동염 (Chronic Sinusitis, CS)과 술후 감염·임플란트 상실의 연관을 보탠다. [[wiki/overviews/odontogenic-maxillary-sinusitis-overview]]의 술전 부비동 평가 논거를 보강한다 (초록만 보유).
+
 ## Three-line Summary
 
 Retrospective study of 109 patients (121 sinuses, 252 implants) that used logistic regression to look for causes of postoperative infection and implant loss after lateral sinus augmentation.
