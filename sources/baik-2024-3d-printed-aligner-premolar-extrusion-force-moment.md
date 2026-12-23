@@ -46,7 +46,7 @@ Attachment 존재가 정출의 핵심 조건이며 없으면 힘 체계가 예�
 
 ## 2. Key Contributions
 
-- First direct force/moment measurement of mandibular premolar **extrusion** with 3D-printed clear aligners across 8 systematic design combinations (margin geometry × attachment).
+- Direct force/moment measurement of mandibular premolar **extrusion** with 3D-printed clear aligners across 8 systematic design combinations (margin geometry × attachment).
 - Combines a mechanical force/moment transducer system (modified from Grant et al.) with digital image correlation (DIC) to simultaneously quantify (a) the force/moment delivered to teeth and (b) the aligner's own surface displacement/strain — linking cause (aligner deformation) to effect (force transmission).
 - Directly tests three under-studied design levers for extrusion: attachment presence, margin extension (subgingival 1 mm), margin thickening, and buccolingual margin width reduction.
 - Identifies attachment as the dominant factor for extrusion — without it, aligners generate an intrusive (opposite-direction) force rather than extrusion, regardless of margin design.
