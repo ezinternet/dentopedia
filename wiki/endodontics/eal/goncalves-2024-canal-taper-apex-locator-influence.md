@@ -3,7 +3,7 @@ title: "Influence of root canal taper on the measurement of two different electr
 authors: Gonçalves FNR, Santos AB, Paula ALLS, Freitas NA, Palheta Filho RS, D'Assunção FLC, Frota LMA, Candeiro GTM
 year: 2024
 date: 2024-02-12
-doi: 10.4317/jced.16.e733
+doi: 10.4317/jced.61352
 source: goncalves-2024-canal-taper-apex-locator-influence.md
 category: [endodontics/eal]
 evidence_level: in-vitro
