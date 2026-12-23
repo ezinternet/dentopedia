@@ -46,7 +46,7 @@ This is a clinical expert lecture, not a primary research study.
 **Concept of Vital Pulpectomy (바이탈 근관치료)**:
 - Remove only potentially infected intracoronal/upper canal pulp tissue
 - Preserve healthy apical pulp to stimulate tertiary dentin formation
-- Working length: 2–3 mm short of apex (상아-시멘트 경계부)
+- Working length: 2–3 mm below the canal orifice; 3 mm beyond the infected area in proximal caries or cervical lesions
 - Canal enlargement: 2–3 sizes above initial file size, removed within 2–3 years
 
 **Protocol Steps**:
@@ -90,5 +90,5 @@ This is a clinical expert lecture, not a primary research study.
 - **Vital Pulpotomy (바이탈 치수절단술)**: Removal of coronal pulp only; canal pulp fully preserved
 - **Endoseem (엔도셈)**: Bioceramic material used as the coronal barrier in Vital Pulpectomy; must be ≥3 mm thick
 - **Tertiary dentin (삼차상아질)**: Reparative/reactionary dentin formed by vital pulp in response to Endoseem barrier
-- **Working length (작업장 길이)**: Distance from reference point to termination point (2–3 mm short of apex in Vital Pulpectomy)
+- **Working length (작업장 길이)**: Distance from reference point to termination point (2–3 mm below the canal orifice in Vital Pulpectomy)
 - **Pressure hemostasis (압박지혈)**: Wet cotton pellet compression to achieve hemostasis before Endoseem placement
