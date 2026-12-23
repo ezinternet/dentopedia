@@ -23,7 +23,7 @@ Systematic review (PRISMA, PROSPERO CRD42020190272) of 5 studies (4 retrospectiv
 
 Achieved-vs-predicted accuracy ranged from 0% (intrusion moving opposite direction, i.e. extruding) to 155.7% (lingual tip overshooting); torque accuracy was consistently among the lowest (49.1–51.5% when reported as %), while extrusion showed some of the highest values (up to 142.4%) and horizontal translations were comparably accurate (67.6–78.9%).
 
-No RCTs exist on the topic post-2010; overall aligner efficiency on upper incisors is low and inconsistent across movement types, meaning refinements/overcorrection are frequently required, with attachments and Power Ridge features improving but not resolving accuracy for torque and intrusion.
+No RCTs exist on the topic post-2010; the authors judge overall efficiency on upper incisors as good, but accuracy varies across movement types, with attachments and Power Ridge features improving but not resolving accuracy for torque and intrusion.
 
 ## 세줄요약
 
@@ -42,7 +42,7 @@ No RCTs exist on the topic post-2010; overall aligner efficiency on upper inciso
 
 ## 2. Key Contributions
 
-- First SR to isolate accuracy data specifically for **upper incisors** (rather than movement type across all teeth, as prior SRs did), enabling tooth-group-specific clinical interpretation.
+- SR isolating accuracy data specifically for **upper incisors** (rather than movement type across all teeth, as prior SRs did), enabling tooth-group-specific clinical interpretation.
 - Uniformizes heterogeneous accuracy reporting (percentage ratios vs. mean predicted-achieved differences in mm/degrees) into comparable accuracy percentages across studies.
 - Documents that torque terminology is inconsistently used across the underlying studies (clinical torque vs. labiolingual tip conflated), flagging a measurement-definition problem in the field.
 - Confirms intrusion as the least accurate movement (sometimes reversing direction entirely) and extrusion as the most accurate/overachieved movement — the opposite of common clinical assumption that vertical movement is uniformly hard for aligners.
