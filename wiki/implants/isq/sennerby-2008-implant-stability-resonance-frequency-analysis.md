@@ -18,9 +18,9 @@ tags: [rfa, isq, stability-dip, osseointegration, early-loading, immediate-loadi
 
 Narrative review (Periodontology 2000, 2008) by Sennerby and Meredith (the RFA inventor) synthesising the biological and biomechanical principles of RFA-based implant stability measurement and clinical loading decision-making.
 
-ISQ is governed by three factors — bone mechanical properties, implant-bone contact strength, and effective exposed length (EL) — and exhibits a stability dip during the primary-to-secondary stability transition as old bone resorbs before new bone matures.
+ISQ is governed by three factors — bone mechanical properties, implant-bone contact strength, and effective exposed length (EL) — and can show a temporary stability loss during the primary-to-secondary stability transition as old bone resorbs before new bone matures.
 
-Clinical thresholds: ISQ <55–60 → delayed loading; ISQ 60–65 → cautious early loading with monitoring; ISQ >65–70 → immediate/early loading; serial ISQ monitoring over time is more informative than any single reading.
+Reference levels given by the authors: safe ISQ 65–75 for Brånemark-type and 55–65 for Straumann-type implants; warning below 55 and 45 respectively; above 65 favourable for immediate loading, with low failure rates when ISQ ≥60 was the inclusion criterion. Falling values over time are a warning sign.
 
 ## 세줄요약
 
@@ -28,10 +28,10 @@ Clinical thresholds: ISQ <55–60 → delayed loading; ISQ 60–65 → cautious 
 
 ISQ를 결정하는 3대 인자 — 골의 기계적 특성, 임플란트-골 접촉 강도, 유효 노출 길이 (Effective Length, EL) — 를 정의하며, 구 골 흡수 후 신생골 성숙 이전 기간에 일시적 안정성 감소(Stability Dip)가 발생함을 설명.
 
-임상 임계값: ISQ <55–60 → 지연부하; 60–65 → 모니터링과 함께 신중한 조기부하; >65–70 → 즉시/조기부하 가능; 단일 측정보다 경시적 ISQ 추적이 더 많은 임상 정보를 제공.
+저자가 제시한 기준: 안전역 ISQ는 Brånemark형 65–75, Straumann형 55–65이고 경고 수준은 각각 55 미만, 45 미만이다. 65 초과는 즉시부하에 유리하며, ISQ ≥60을 포함 기준으로 쓴 즉시부하 연구에서 실패율이 낮았다. 시간에 따른 하락은 경고 신호다.
 
 ## Summary
-RFA/ISQ의 생물학적·생체역학적 원리 종합 리뷰. ISQ를 결정하는 3대 인자(골의 기계적 특성, 임플란트-골 접촉 강도, 유효 노출 길이)와 **stability dip** 현상(1차→2차 안정성 전환기 일시 저하) 설명. ISQ < 55-60 → 지연부하, ISQ > 65-70 → 즉시/조기부하 고려.
+RFA/ISQ의 생물학적·생체역학적 원리 종합 리뷰. ISQ를 결정하는 3대 인자(골의 기계적 특성, 임플란트-골 접촉 강도, 유효 노출 길이)와 **stability dip** 현상(1차→2차 안정성 전환기 일시 저하) 설명. 안전역은 임플란트 유형별로 다르게 제시(Brånemark형 65–75, Straumann형 55–65).
 
 ## ISQ 결정 3대 인자
 
@@ -47,7 +47,7 @@ RFA/ISQ의 생물학적·생체역학적 원리 종합 리뷰. ISQ를 결정하�
 ISQ
   │   ╭─── 1차 안정성 (기계적)
   │  ╭╯
-  │ ╭╯    ← dip 구간 (2-4주)
+  │ ╭╯    ← dip 구간 (개념도; 기간 수치 없음)
   │╭╯╰──────── 2차 안정성 (생물학적)
   └──────────────────────→ 시간
 ```
@@ -56,11 +56,12 @@ ISQ
 
 ## Clinical Decision Guide
 
-| ISQ | 권고 |
+| ISQ | 저자 기술 |
 |---|---|
-| < 55-60 | 지연 부하 |
-| 60-65 | 신중한 조기 부하 + 모니터링 |
-| > 65-70 | 즉시/조기 부하 고려 가능 |
+| 65-75 (Brånemark형) / 55-65 (Straumann형) | 안전역 |
+| < 55 (Brånemark형) / < 45 (Straumann형) | 경고 수준 — 안정성 개선 조치·추적 |
+| > 65 | 즉시 부하에 유리 |
+| ≥ 60 | 즉시 부하 연구에서 포함 기준으로 사용 시 실패율 낮음 |
 
 - 단일 측정보다 **경시적 추적(serial ISQ)** 이 더 유용
 - ISQ 하락 추세 → 실패 조기 경보
