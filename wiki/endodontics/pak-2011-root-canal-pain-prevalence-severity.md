@@ -33,7 +33,7 @@ The data establish that pretreatment pain is moderate-to-severe but resolves rap
 Systematic review and meta-analysis of 72 studies quantifying pain prevalence and severity at three timepoints: pre-treatment, 24 hours post-treatment, and 1 week post-treatment. L'Abbé plots demonstrated that root canal treatment substantially reduces both pain prevalence and severity. Pretreatment pain prevalence was 81 (±28)%, dropping to 40 (±24)% at 24 hours and 11 (±14)% at 1 week. Severity on a 100-point scale fell from 54 to 24 to 5. Supplemental anesthesia was frequently required in 60 (±24)% of cases.
 
 ## Key Contributions
-- First SR+MA to systematically quantify how RCT changes pain prevalence and severity across three timepoints
+- SR+MA quantifying how RCT changes pain prevalence and severity across three timepoints
 - Establishes that pretreatment pain is moderate-to-severe but resolves rapidly
 - High supplemental anesthesia requirement (60%) highlights inadequacy of primary injection alone
 - Provides normative data useful for patient counseling and research benchmarking
