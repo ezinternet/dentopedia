@@ -65,7 +65,7 @@ No statistically significant associations were found between pathology and age (
 
 ## Results
 
-- 63.5% of sinuses with pathology (vs 68% in Küçükkurt 2025 using >3mm threshold)
+- 63.5% of sinuses with pathology (vs 39.5% of sinuses in Küçükkurt 2025 using a >3 mm threshold)
 - Highest rate 90.9% (20/22; NS, p=0.061): partial edentulism per Table 2, probably completely edentulous per the text counts
 - Mucosal thickening likely reflects odontogenic irritation — consistent with adjacent periapical/periodontal pathology
 
