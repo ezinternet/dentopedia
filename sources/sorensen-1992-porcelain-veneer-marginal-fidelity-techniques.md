@@ -52,7 +52,7 @@ platinum foil showed better vertical marginal fidelity but more overcontouring, 
 
 - **Specimens**: Maxillary incisors matched for size and enamel quantity; uniform intraenamel preparation of 0.5 mm labial reduction.
 - **Fabrication**: Veneers made by both platinum foil and refractory die techniques.
-- **Cementation**: Veneers etched (HF), silanated, luted with composite resin; margins finished and polished.
+- **Cementation**: Veneers etched, silanated, luted with composite resin; margins finished and polished.
 - **Storage & thermocycling**: Teeth stored at 37°C water, thermocycled 1000 times.
 - **Microleakage assessment**: Silver nitrate staining, embedded in resin, sectioned buccolingually and mesiodistally.
 - **Marginal measurement**: Optical microscopy at ×250 magnification.
