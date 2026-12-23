@@ -231,7 +231,7 @@ Three RCTs extend the dimensional evidence to situations the earlier trials did 
 | Paper | Design | Finding |
 |---|---|---|
 | [[bone-regeneration/ridge-preservation/cecchinato-2026-biomaterial-used-to-counteract-ridge]] | Multicentre RCT, n=42, two adjacent teeth removed, DBBM-C + resorbable membrane vs natural healing, 6 months, STL models | Horizontal ridge reduction 23.0% vs 57.7% (p<0.001); buccal vertical loss 1.5 vs 3.0 mm. |
-| [[bone-regeneration/ridge-preservation/lam-2024-alveolar-ridge-preservation-in-posterior]] | Randomised pilot, n=28, posterior maxilla, unassisted vs DBBM granules vs DBBM-C, CBCT at 4 months | Need for lateral sinus floor elevation fell from 89% to 42%; sinus pneumatisation was significantly reduced (p=0.03). |
+| [[bone-regeneration/ridge-preservation/lam-2024-alveolar-ridge-preservation-in-posterior]] | Randomised pilot, n=28, posterior maxilla, unassisted vs DBBM granules vs DBBM-C, CBCT at 4 months | Need for lateral sinus floor elevation was 89% (8/9) vs 42.8% (3/7) and 40% (4/10); sinus volume differed only between control and granules (p=0.03; 4 vs 3 sinuses). |
 | [[bone-regeneration/ridge-preservation/couso-queiruga-2023-alveolar-ridge-preservation-dbbm-healing-time]] | Three-arm RCT, n=42, non-molar sites, DBBM-C + collagen matrix, re-entry at 3, 6 or 9 months | Mineralised tissue 13.53% → 33.33% → 37.05%; residual graft 16.94% → 10.69% → 9.46%. 16.7% of sites needed ancillary GBR, and 85.7% of those had facial bone ≤1 mm at baseline. |
 
 **Synthesis.**
