@@ -34,7 +34,7 @@ The combined protocol is proposed to be more durable than BTX-A alone (expected 
 Experimental single-arm study (n=10 female, age 25-37) of a 5-stage combined protocol: Stage 1 — IncoBotulinumTox A (Xeomin) injection; Stage 2 — lip repositioning surgery 2 weeks later; Stages 3-5 — repeat Xeomin at 2, 4, 8 months. Dose individualized to gingival display (1 U per mm at Yonsei point). Result: gingival display 5.12 → 0 mm sustained from 14 days through 8 months, only 0.78 mm relapse at 12 months; interlabial distance 17.99 → 6.84 mm at 14 days, gradually 12.21 mm at 12 months. No serious complications. Authors propose this combined approach produces longer-lasting outcomes than either BTX-A alone or surgery alone.
 
 ## Key Contributions
-- First protocol combining pre-surgery BTX-A + lip repositioning + 3 maintenance BTX-A injections at 2/4/8 months
+- Protocol combining pre-surgery BTX-A + lip repositioning + 3 maintenance BTX-A injections at 2/4/8 months
 - Individualized dose: 1 U per mm gingival display at the Yonsei point
 - Achieves complete elimination (0 mm) of gingival display sustained through 8 months
 - Minimal relapse at 12 months (0.78 mm)
