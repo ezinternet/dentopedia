@@ -19,7 +19,7 @@ Controlled clinical trial (n=66 patients, 102 implants) comparing buccal dehisce
 
 Delayed placement produced the best defect reduction (height 88.8% vs. 77.4% immediate and 75.2% late; area 95.6% vs. 90.2% and 87.6%) — a non-monotonic result, the middle timing beating both extremes.
 
-Spontaneous membrane exposure and multiple simultaneous implant placement each independently predicted worse healing, regardless of timing group.
+Spontaneous membrane exposure and multiple simultaneous implant placement were each associated with worse healing (no multivariable analysis is described).
 
 ## 세줄요약
 
@@ -27,7 +27,7 @@ Spontaneous membrane exposure and multiple simultaneous implant placement each i
 
 지연식립이 결손 감소율(높이 88.8% vs 즉시77.4%/후기75.2%, 면적 95.6% vs 90.2%/87.6%)로 가장 우수 — 양극단이 아니라 중간 시점이 승리하는 비단조적 결과.
 
-막 노출과 다수 임플란트 동시식립은 시점군과 무관하게 각각 독립적으로 치유를 악화시킴.
+막 노출과 다수 임플란트 동시식립은 각각 불량한 치유와 연관됨(다변량 분석 기술 없음).
 
 ## Summary
 
@@ -37,7 +37,7 @@ This 2002 controlled clinical trial (Tel Aviv University) compared clinical heal
 
 - One of the earliest controlled comparisons isolating placement timing itself as the variable driving buccal dehiscence-defect healing, under a fixed membrane+graft protocol
 - Establishes delayed placement as empirically superior to both immediate and late placement for this specific outcome — a non-monotonic finding (the middle timing option wins, not either extreme)
-- Identifies membrane/cover-screw exposure and multi-implant simultaneous placement as independent negative predictors, foreshadowing the mechanistic graft-containment and closure-tension findings later characterized in ex vivo models (Raabe 2025, Zhou 2025)
+- Identifies membrane/cover-screw exposure and multi-implant simultaneous placement as factors associated with worse healing, foreshadowing the mechanistic graft-containment and closure-tension findings later characterized in ex vivo models (Raabe 2025, Zhou 2025)
 - Provides a pre-2000s baseline against which the primary-closure and membrane-fixation-centric literature synthesized in [[overviews/gbr-simultaneous-implant-placement-contour-dehiscence-overview]] can be read
 
 ## Methodology
@@ -54,7 +54,7 @@ Controlled clinical trial (not randomized), 3 parallel groups by placement-timin
 | **Delayed** | 25/39 | **88.8% ± 15.29%** | **95.6% ± 8.73%** |
 | Late | 22/40 | 75.2% ± 17.99% | 87.6% ± 11.48% |
 
-Between-group differences statistically significant. Spontaneous cover-screw exposure and multiple-implant simultaneous placement each independently associated with significantly worse defect reduction.
+Between-group differences statistically significant. Spontaneous cover-screw exposure and multiple-implant simultaneous placement each associated with significantly worse defect reduction.
 
 ## Related Papers
 
