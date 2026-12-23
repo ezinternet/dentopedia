@@ -3,7 +3,7 @@ title: "Understanding results: P-values, confidence intervals, and number need t
 authors: Flechner L, Tseng TY
 year: 2011
 date: 2011-10-01
-doi: 10.4103/0970-1591.91446
+doi: 10.4103/0970-1591.91447
 source: flechner-2011-pvalues-confidence-intervals-number-needed.md
 category: evidence-appraisal
 evidence_level: narrative-review
