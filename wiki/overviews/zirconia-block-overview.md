@@ -18,11 +18,11 @@ tags: [dental-materials, zirconia, cad-cam, blank, block, multilayer, sintering,
 > [!summary] 한국어 핵심요약
 > - 결론: 지르코니아 블록(CAD/CAM pre-sintered blank/disc)을 **제조 → 화학 설계 → 멀티레이어 → 결함 → 소결 → 임상 선택**의 6축으로 분해한 sub-overview. 기존 두 자매 오버뷰([[overviews/zirconia-material-clinical-overview]] = 재료과학·수명, [[overviews/zirconia-types-clinical-selection]] = grade 선택)가 비워둔 **"블록 단위" 시점**을 채운다.
 > - 블록은 반제품이다: 부분소결(pre-sintered) 상태로 밀링하고 최종 소결(≈1500°C)에서 완제품이 된다. 소결 선형 수축 20–25%(용적 49–57%) → CAM 확대계수(예 1.23×) 입력이 적합도의 관문 [미검증 — 일반 공정 지식·웹 출처].
-> - 화학 설계가 성능을 결정: 이트리아(Y₂O₃)↑ → 입방상(cubic)↑ → 투명도↑·강도↓. 3Y-TZP 900–1200 → 4Y-PSZ 700–900 → 5Y-PSZ 600–700 → 6Y/UHTZ 500–600 MPa (Cesar 2024 spine; 신공정 UHTZ는 5Y 수준 강도로 보고, Ban 2023). [확인]
+> - 화학 설계가 성능을 결정: 이트리아(Y₂O₃)↑ → 입방상(cubic)↑ → 투명도↑·강도↓. 3Y-TZP 약 1000–1200 → 4Y-PSZ 900–1000 → 5Y-PSZ 600–800 → 5 mol% 초과 500–600 MPa (Cesar 2024 spine; 신공정 UHTZ는 5Y 수준 강도로 보고, Ban 2023). [확인]
 > - 현재 시장 표준은 조성경사형 멀티레이어 블록: 3Y(치경부·구조) + 5Y(절연부) gradient. 구세대 층간 결함은 신규 분말 압축 기술로 해결(Cesar 2024). [확인]
 > - **블록 위치(네스팅)가 강도를 좌우**: 3Y/5Y 멀티레이어는 디스크 중심부 네스팅 > 상단부(Waldecker 2026 in-vitro, RBFPD 하중 지지능). 5Y 단독 블록은 RBFPD에 하중 안전역 부족. [확인 — in-vitro]
 > - **임상 파절의 상당 기원은 밀링 결함**: as-sintered는 외재적(밀링 gouge·에지 칩), 고연마 시 내재적(기공·결정군집·이물질)으로 전환 — 평균강도↑ but Weibull 계수(신뢰도)↓의 "연마 역설". 제조사별 블랭크 품질(EDS Al·Si·Ca·Fe 오염)이 임상적으로 중요하나 불투명한 변수(Kwon 2024). [확인 — in-vitro]
-> - 소결: 표준 ~8h/≈1500°C, 고속 소결(30–90분)은 임상 신뢰성 미성숙, HIP는 신뢰성↑이나 아직 표준 아님(Cesar 2024). 교합 조정 후 grinding mark 재도입 = 새 응력집중 → 반드시 재연마. [확인]
+> - 소결: 표준 8–12h/≈1500°C, 고속 소결(최단 25분)은 강도는 유망하나 임상 근거 부족, HIP는 초기 보고는 우호적이나 최신 3Y-TZP 연구에서 결함 치유 효과 없음(Cesar 2024). 교합 조정 후 grinding mark 재도입 = 새 응력집중 → 반드시 재연마. [확인]
 > - 임상 선택: 후방 고하중 → 3Y-TZP monolithic, 전치 심미 → 5Y/멀티레이어, 전치 단교 → 4Y/멀티레이어. 어느 블록이든 **제조사 권장 최소 두께** 확보(보유 논문으로 확인된 공통 수치는 없음)와 APC 접착(air-abrasion + MDP)은 공통.
 > - 확신도: 축 2–5 = 재료과학 narrative + in-vitro 중심(근거강함~중간), 축 6 = SR+MA 파생(근거강함). 소결 수축 수치·제조사 스펙·한국 가용성 = [미검증].
 
@@ -49,11 +49,11 @@ Clinical translation: choose block grade by indication (posterior high-load → 
 핵심 명제 7개:
 
 1. **블록은 반제품이다 — 부분소결 상태로 밀링, 최종 소결에서 완제품** — 소결 선형 수축 20–25%이므로 CAM 확대계수(제조사 라벨, 예 1.23×) 입력이 적합도(fit)를 결정. 블록 교체 시 확대계수 갱신 필수. [미검증 — 일반 공정 지식·웹 출처]
-2. **이트리아 함량이 성능을 결정** — Y₂O₃↑ → cubic↑ → 투명도↑·강도↓; 3Y-TZP 900–1200 → 4Y-PSZ 700–900 → 5Y-PSZ 600–700 → 6Y/UHTZ 500–600 MPa (Cesar 2024). [확인]
+2. **이트리아 함량이 성능을 결정** — Y₂O₃↑ → cubic↑ → 투명도↑·강도↓; 3Y-TZP 약 1000–1200 → 4Y-PSZ 900–1000 → 5Y-PSZ 600–800 → 5 mol% 초과 500–600 MPa (Cesar 2024). [확인]
 3. **조성경사형 멀티레이어가 현 시장 표준** — 3Y(치경부/구조) + 5Y(절연/교합) gradient; 구세대 층간 결함은 신규 분말 압축 기술로 해결 (Cesar 2024). [확인]
 4. **네스팅 위치가 강도를 좌우** — 3Y/5Y 멀티레이어는 디스크 중심부 > 상단부; 5Y 단독은 RBFPD 하중 안전역 부족 (Waldecker 2026 in-vitro). [확인 — in-vitro]
 5. **as-sintered 파절 기원은 밀링 결함** — 외재적(밀링 gouge·에지 칩) → 고연마 시 내재적(기공·결정군집·EDS 오염) 전환; 평균강도↑·Weibull 계수↓의 연마 역설 (Kwon 2024). [확인 — in-vitro]
-6. **소결 프로토콜이 곧 신뢰성** — 표준 ≈8h/1500°C; 고속 소결(30–90분)은 일관성 미확립, HIP는 reliability↑이나 비표준 (Cesar 2024). [확인]
+6. **소결 프로토콜이 곧 신뢰성** — 표준 8–12h; 고속 소결(최단 25분)은 임상 근거 부족, HIP는 초기 보고는 우호적이나 최신 3Y-TZP 연구에서 결함 치유 효과 없음 (Cesar 2024). [확인]
 7. **임상가의 레버는 grade·두께·마감** — 블록 화학은 선택으로, 파절은 두께(제조사 권장 최소치)와 마감(재연마)으로 통제; 접착은 grade 무관 APC. [확인]
 
 ## Results
@@ -69,7 +69,7 @@ Clinical translation: choose block grade by indication (posterior high-load → 
 | 부분소결 | ≈900–1000°C pre-sintering | 여기서 "블랭크(disk/puck)" 완성 — 밀링 가능하게 |
 | CAD/CAM 밀링 | 카바이드 버, 5축, 20–25% 확대 | 밀링 결함(gouge·에지 칩)이 파절 기원 후보 (Kwon 2024) [확인] |
 | 최종소결 | ≈1500°C, ≈2h | 수축·결정립 성장·완성 |
-| 마감 (선택) | HIP / 연마·유약 | HIP는 reliability↑, 유약은 LTD 보호 못 함 |
+| 마감 (선택) | HIP / 연마·유약 | HIP 효과는 불확실, 유약은 LTD 보호 못 함 |
 
 - **확대 밀링(oversize milling)**: 블록은 소결 수축을 예상해 크게 깎는다. CAM이 확대계수(예 1.23×)를 적용하며, **배치별 편차가 있어 라벨 확인·소프트웨어 갱신이 remake 원인 통제의 핵심**이다. [미검증 — 웹 출처, 실무 공정 지식]
 - **블록 두께/직경 규격**: 통상 Ø98.5mm 디스크, 높이 12–25mm(예: ZirCAD Prime 16mm). 디스크 높이와 레스토레이션 배치가 네스팅 가능 범위를 제한. [미검증 — 제조사 데이터]
@@ -93,12 +93,12 @@ Clinical translation: choose block grade by indication (posterior high-load → 
 
 | Generation | 이트리아/조성 | cubic | 굴곡강도 | 투명도 | 블록 용도 |
 |---|---|---|---|---|---|
-| 1세대 3Y-TZP(고알루미나 ~0.25wt%) | 3 mol% | <5% | 900–1200 MPa | 낮음 | 코어 전용(베니어) |
-| 2세대 저알루미나 3Y-TZP | 3 mol% | <5% | 900–1100 MPa | 향상 | monolithic 후방 |
-| 3세대 4Y-PSZ | 4 mol% | >30% | 700–900 MPa | 높음 | monolithic 전후방 |
-| 4세대 5Y-PSZ | 5 mol% | >50% | 600–700 MPa | 매우 높음 | monolithic 심미 |
-| UHTZ | >5 mol% | ~60% | 500–600 MPa | 최대 | 심미·저하중 |
-| 멀티레이어 | gradient | 층별 | 3Y base + 5Y top | gradient | full contour |
+| 1세대 3Y-TZP(고알루미나 ~0.25wt%) | 3 mol% | 약 6–15% | 약 1000–1200 MPa | 낮음 | 코어 전용(베니어) |
+| 2세대 저알루미나 3Y-TZP | 3 mol% | 약 6–15% | 약 1000–1200 MPa | 향상 | monolithic 후방 |
+| 3세대 4Y-PSZ | 4 mol% | 25–30% | 900–1000 MPa | 높음 | monolithic 전후방 |
+| 3세대 5Y-PSZ | 5 mol% | 약 50–80% | 600–800 MPa | 매우 높음 | monolithic 심미 |
+| UHTZ | >5 mol% | >50% | 500–600 MPa (2021년 신제품 약 750) | 최대 | 심미·저하중 |
+| 4세대 멀티레이어 | gradient | 층별 | 3Y base + 5Y top | gradient | full contour |
 
 - Spine: [[dental-materials/zirconia/cesar-2024-dental-zirconia-15years-material-processing]] (5,102편 서술적 고찰, 15년 taxonomy) — [[dental-materials/zirconia/ban-2023-dental-zirconia-types-development-review]]가 발전사·결정학으로 정합. [확인]
 - **알루미나 트레이드오프**: 1세대의 소량 알루미나(~0.25wt%)는 소결성·입계강도를 올리지만 광투과를 낮춘다; 알루미나를 줄이고 이트리아를 늘리면 투명해지나 변태강화를 잃는다(Cesar 2024). [확인]
@@ -140,13 +140,13 @@ Clinical translation: choose block grade by indication (posterior high-load → 
 | 프로토콜 | 시간 | 온도 | 근거 상태 | 임상 함의 |
 |---|---|---|---|---|
 | 표준 labside | ≈6–8h | ≈1500°C, 유지 ~12분 | 확립 | 기본값, 적합도·강도 예측 가능 |
-| 고속(express) | 30–90분 | 제조사별 상이 | 미성숙(Cesar 2024) | chairside 1회 내원용 — 일관성·강도 패널티 우려 [확인, 다만 정량은 미검증] |
-| HIP(후처리) | — | 소결 −100–200°C, 등압 | 효과 인정·비표준 | 기공·연마 결함 치유 → reliability↑ [확인] |
+| 고속(express) | 최단 25분 | 제조사별 상이 | 미성숙(Cesar 2024) | chairside 1회 내원용 — 일관성·강도 패널티 우려 [확인, 다만 정량은 미검증] |
+| HIP(후처리) | — | 소결 −100–200°C, 등압 | 최신 연구에서 효과 없음 | 10–60 µm 결함이 닫히지 않음 (Cesar 2024) [확인] |
 
 - **수축률**: 부분소결 블록은 선형 20–25%(용적 49–57%) 수축 → 적합도는 확대계수 정확도에 직결. [미검증 — 일반 공정 지식·웹 출처]
-- **고속 소결(30–90분)**: Cesar 2024가 **"일관된 임상 신뢰성 위해 추가 개발 필요"로 미성숙 판정**. [확인]
+- **고속 소결(최단 25분)**: Cesar 2024가 강도는 유망하다고 보되 **추가 실험·임상 연구가 필요하다고 판정**. [확인]
 - **적합도와 급속 소결의 상호작용**: "급속 소결이 3Y 적합도는 개선하나 4Y 적합도는 저하"라는 최근 JPD 보도가 있으나 소셜 미디어 요약만 확보 — **원문 확인 전 인용 금지, [미검증]으로만 취급**. [미검증]
-- **HIP(열간등방압)**: 소결 온도보다 100–200°C 낮은 온·압에서 기공·연마 결함을 치유해 신뢰성↑ — 그러나 아직 임상 표준 아님(Cesar 2024). [확인]
+- **HIP(열간등방압)**: 소결 온도보다 100–200°C 낮은 온도의 등방압 처리로 결함 치유를 노리지만, 최신 3Y-TZP 연구에서 10–60 µm 결함은 닫히지 않았다(Cesar 2024). [확인]
 - **3D 프린팅 지르코니아**: 유망하나 아직 임상 사용 불가 수준(Cesar 2024). [확인]
 - **결정립-상 안정성**: 결정립이 커지면 정방상이 불안정해져 LTD 취약↑ — 3Y-TZP가 가장 취약하고 5Y는 cubic 비율이 높아 덜하다([[dental-materials/zirconia/kengtanyakich-2020-hydrothermal-degradation-cubic-translucent-zirconia]], [[dental-materials/zirconia/koenig-2021-ltd-monolithic-zirconia-prospective]], [[dental-materials/zirconia/koenig-2024-ltd-monolithic-zirconia-5year-prospective]]). [확인]
 
@@ -156,7 +156,7 @@ Clinical translation: choose block grade by indication (posterior high-load → 
 
 | 임상 시나리오 | 추천 블록 | 피할 블록 | 근거 |
 |---|---|---|---|
-| 후방부 단관(고하중, 비이갈이) | 3Y-TZP monolithic | UHTZ(500–600 MPa 부족) | Cesar 2024, Warreth 2020 |
+| 후방부 단관(고하중, 비이갈이) | 3Y-TZP monolithic | >5 mol% PSZ(500–600 MPa, 부족) | Cesar 2024, Warreth 2020 |
 | 전치부 단관(심미) | 5Y-PSZ 또는 3Y/5Y 멀티레이어 | — | Cesar 2024 |
 | 전치부 short-span FPD | 4Y-PSZ 또는 멀티레이어 | 5Y 단독 | Waldecker 2026 |
 | 후방 장경간 FPD(4 unit+) | 3Y 코어 + 베니어 또는 monolithic 3Y | 5Y 계열 | Saravi 2021 SR+MA |
