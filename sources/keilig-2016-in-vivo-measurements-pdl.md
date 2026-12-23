@@ -26,7 +26,7 @@ In vivo clinical study (n=5 healthy volunteers) measuring time-dependent force/d
 - **Conflicts of interest**: None declared
 
 ## 2. Key Contributions
-- First in vivo characterization of PDL mechanical properties across a wide range of loading velocities (0.1–5.0 s) using a novel intraoral measurement device
+- In vivo characterization of PDL mechanical properties across a wide range of loading velocities (0.1–5.0 s) using a novel intraoral measurement device
 - Demonstrated clear time-dependence: maximum force decreases with increasing loading time (viscoelastic/poroelastic behavior)
 - Quantified Young's modulus: 1.2 MPa (fast loading, 0.1 s) → 0.9 MPa (slow loading, 5.0 s)
 - Developed individual FEM models per subject, fitted to experimental force/displacement curves
