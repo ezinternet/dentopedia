@@ -17,24 +17,24 @@ tags: [prf, platelet-rich-fibrin, schneiderian-membrane, perforation, collagen-m
 
 Preclinical randomized animal study (42 New Zealand female rabbits, 84 sinuses) comparing platelet-rich fibrin (PRF) membrane versus resorbable collagen membrane for repair of standardized 1 cm Schneiderian membrane perforations, with untreated contralateral sinuses as controls.
 
-At 1, 2, and 4 weeks, histological cell counts (lymphocytes, fibroblasts, veins, collagen fibrils) showed no significant difference between PRF and collagen membrane (p>0.05); both treated groups significantly outperformed untreated controls.
+At 1, 2, and 4 weeks, histological cell counts (lymphocytes, fibroblasts, veins, collagen fibrils) showed no significant difference between PRF and collagen membrane (p>0.05); treated sides healed better than untreated control sides (significance is stated in the held text for the collagen group).
 
-PRF is an autologous, cost-free alternative to commercial collagen membranes for closing intraoperative sinus membrane perforations — human RCT evidence is still needed before widespread clinical adoption.
+PRF is an autologous alternative to commercial collagen membranes for closing intraoperative sinus membrane perforations — human RCT evidence is still needed before widespread clinical adoption.
 
 ## 세줄요약
 
 표준화된 1 cm 슈나이더 막(Schneiderian Membrane) 천공 수복에 혈소판풍부피브린(Platelet-Rich Fibrin, PRF) 막과 흡수성 콜라겐막(Collagen Membrane, CM)을 비교한 무작위 전임상 동물연구(뉴질랜드 암컷 토끼 42마리, 84 동; 미처치 대측 동 = 대조군).
 
-1·2·4주 시점 조직학적 세포 수(림프구, 섬유아세포, 혈관, 콜라겐 섬유)에서 PRF vs 콜라겐막 간 유의차 없음(p>0.05); 양 처치군 모두 무처치 대조군보다 유의하게 우수.
+1·2·4주 시점 조직학적 세포 수(림프구, 섬유아세포, 혈관, 콜라겐 섬유)에서 PRF vs 콜라겐막 간 유의차 없음(p>0.05); 처치 측이 무처치 대조 측보다 우수(보유 본문에서 유의성이 확인되는 것은 콜라겐군).
 
-PRF는 상업용 콜라겐막의 자가유래 무비용 대안 — 임상 적용 확산 전 인체 RCT 근거 필요.
+PRF는 상업용 콜라겐막의 자가유래 대안 — 임상 적용 확산 전 인체 RCT 근거 필요.
 
 ## Summary
-Rabbit animal study comparing PRF membrane vs resorbable collagen membrane for repair of standardized 1 cm Schneiderian membrane perforations. At 1, 2, and 4 weeks, histological cell counts (lymphocytes, fibroblasts, veins, collagen fibrils) showed no statistically significant difference between PRF and collagen membrane. Both materials significantly outperformed untreated contralateral controls.
+Rabbit animal study comparing PRF membrane vs resorbable collagen membrane for repair of standardized 1 cm Schneiderian membrane perforations. At 1, 2, and 4 weeks, histological cell counts (lymphocytes, fibroblasts, veins, collagen fibrils) showed no statistically significant difference between PRF and collagen membrane. Treated sides were better than untreated contralateral sides; the held text (abstract and snippets) states significance for the collagen group.
 
 ## Key Contributions
 - Direct histological PRF-vs-collagen comparison with contralateral within-animal controls.
-- Establishes PRF as an autologous, low-cost alternative to commercial collagen membranes.
+- Establishes PRF as an autologous alternative to commercial collagen membranes.
 - Provides three-timepoint healing curve (1/2/4 weeks).
 
 ## Methodology
@@ -46,13 +46,13 @@ Rabbit animal study comparing PRF membrane vs resorbable collagen membrane for r
 
 ## Results
 - **PRF vs collagen membrane**: no significant histological difference at any timepoint (p > .05).
-- **Treated vs untreated control**: both PRF and collagen significantly improved healing parameters.
+- **Treated vs untreated control**: significant difference stated for the collagen group; the PRF-group result is not visible in the held text.
 - No infection, dehiscence, or animal loss across the study.
 - Authors conclude PRF is an acceptable alternative for closing sinus membrane perforations.
 
 ## Clinical Relevance
-- Chair-side autologous option — no membrane material cost, no foreign body risk.
-- Best evidence for small/medium perforations; >10 mm perforations not modeled.
+- Chair-side autologous option.
+- Only standardized 1 cm perforations were modeled.
 - Human RCT evidence still needed before widespread clinical adoption.
 
 ## Related Papers
