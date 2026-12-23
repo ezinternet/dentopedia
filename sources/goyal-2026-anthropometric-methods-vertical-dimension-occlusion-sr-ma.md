@@ -39,7 +39,7 @@ J Prosthet Dent 2026) — 인체계측(안면·손가락) 측정이 표준 OVD �
 
 ## 2. Key Contributions
 
-- First meta-analysis to **rank anthropometric (facial/finger) measurements by their correlation with the standard OVD recording method**, answering "which anthropometric proxy best predicts OVD?"
+- Meta-analysis that **ranks anthropometric (facial/finger) measurements by their correlation with the standard OVD recording method**, answering "which anthropometric proxy best predicts OVD?"
 - Provides **sex-stratified** best predictors (subgroup analysis by sex).
 - Concludes anthropometric methods are usable OVD predictors but flags **very high heterogeneity** and **high risk of bias**.
 
