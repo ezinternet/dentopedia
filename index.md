@@ -1132,7 +1132,7 @@ tags: []
 - [[endodontics/anatomy/dioguardi-2024-access-cavity-designs-canal-orifice-scoping]] — Scoping review (3,697→10 studies): ConsAC → more debris; TradAC/guided → superior canal orifice localization precision
 - [[endodontics/anatomy/floratos-2017-intraoperative-cbct-calcified-canals]] — 3-case series: GP point + intraoperative CBCT → 3D distance to obliterated canal orifice; no perforation
 - [[endodontics/anatomy/mohammadi-2016-methods-decrease-missed-root-canals]] — Narrative review: 5 strategies to reduce missed canals — CBCT, access cavity design, ultrasonics, DOM, transillumination
-- [[endodontics/anatomy/sujith-2014-microscope-ultrasonic-mb2-detection-vivo]] — In vivo 60 patients: MB2 detection naked eye 20% → DOM 55% → DOM+ultrasonic 70%; p<0.001
+- [[endodontics/anatomy/sujith-2014-microscope-ultrasonic-mb2-detection-vivo]] — In vivo 60 patients: MB2 detection naked eye 20% → DOM 55% → DOM+ultrasonic 70%; significant only naked eye vs DOM (p<0.001)
 - [[endodontics/anatomy/camacho-aparicio-2022-dom-ultrasonic-mb2-maxillary-molar]] — In vivo 84 patients (CBCT gold standard): MB2 prevalence 79%; sensitivity explorer 79% → DOM 82% → DOM+ultrasonic 86%; specificity 100%
 - [[endodontics/anatomy/wu-2025-mb2-prevalence-maxillary-molar-han-cbct-sr]] — SR+MA (14 CBCT studies, 35,929 teeth, Han population): PMFM MB2 63.7%, PMSM 23.3%; males OR 1.53–1.79; I²>95%
 - [[endodontics/anatomy/hasheminia-2025-mb2-prevalence-maxillary-molar-iranian-sr]] — SR+MA (29 studies, Iranian population): PMFM MB2 60%, PMSM 33%; microscope 78%/61% vs PA radiograph 15%/4%; I²=97%
@@ -1149,7 +1149,7 @@ tags: []
 - [[endodontics/anatomy/mohammadi-2016-methods-decrease-missed-root-canals]] — 서술적 리뷰: 놓친 근관 감소를 위한 5가지 전략(술전 CBCT, 접근와동 디자인, 초음파, DOM 확대, 투과조명) 종합 정리
 - [[endodontics/anatomy/ribeiro-2022-guided-endodontics-static-dynamic-review]] — 문헌고찰 (63편): 정적·동적 컴퓨터 유도 근관치료 모두 석회화 및 복잡 해부 구조에서 정확한 최소침습 접근 제공 — 임상 상황에 따라 각 방법의 적응증이 다름.
 - [[endodontics/anatomy/song-2008-cross-sectional-morphology-and-minimum-canal]] — C형 근관 아시아인 30–50% 유병률; 협측 오목부 최소 상아질 두께 → 천공 고위험; 보존적 기구조작 필수  # C-Shaped Canal Anatomy: Morphology and Safety Margins  **Source**: [[endodontics/anatomy/song-2008-cross-sectional-morphology-and-minimum-canal]]   **Year**: 2008 | **Study Type**: Anatomical morphological analysis | **Tooth Type**: Mandibular molars
-- [[endodontics/anatomy/sujith-2014-microscope-ultrasonic-mb2-detection-vivo]] — In vivo 60명(상악 제1대구치): MB2 발견율 — 육안 20% → DOM 55% → DOM+초음파 70%; 단계적 프로토콜 통계적 유의(p<0.001)
+- [[endodontics/anatomy/sujith-2014-microscope-ultrasonic-mb2-detection-vivo]] — In vivo 60명(상악 제1대구치): MB2 발견율 — 육안 20% → DOM 55% → DOM+초음파 70%; 유의차는 육안과 DOM 사이만(p<0.001)
 - [[endodontics/anatomy/wu-2025-mb2-prevalence-maxillary-molar-han-cbct-sr]] — SR+MA (14개 CBCT 연구, 35,929치): 한족 상악 제1대구치 MB2 유병률 63.7%, 제2대구치 23.3% — 남성이 유의하게 높은 오즈비 (OR 1.53–1.79), 이분산성 매우 높음.
 
 ## 근관치료 — 진단 (Endodontics: Pulp & Periapical Diagnosis)
@@ -1226,7 +1226,7 @@ tags: []
 - [[periodontics/oral-hygiene-instruction/james-2017-chlorhexidine-mouthrinse-adjunctive-gingival]] — James 2017 · sr+ma (Cochrane, 51 RCT, 5,345명) · CHX 가글 치태 대폭 감소(SMD 1.45)·치은염 소폭 감소; 농도별(0.05%/0.12%/0.2%) 효능 차이 없음; 착색 부작용 일관 (DOI 10.1002/14651858.CD008676.pub2)
 - [[periodontics/solderer-2019-chlorhexidine-rinses-periodontal-surgery]] — Solderer 2019 · sr (11편) · 치주·임플란트 수술 후 CHX 가글 1주 치태 29–86%·출혈 최대 73% 감소; 최적 제형 합의 없음, 0.12% 등 저농도가 부작용 면에서 유망 (DOI 10.1007/s00784-018-2761-y)
 - [[periodontics/oral-hygiene-instruction/figuero-2019-adjunctive-antiplaque-chemical-agents-gingivitis]] — Figuero 2019 · sr+ma (NMA, 53편, 8,457명) · 가글의 치은염 감소는 에센셜오일이 가장 컸고 triclosan·CHX ≥0.10%·CPC >0.05%도 상위권; 초록에 효과 크기·농도 임계 검정 없음 (DOI 10.1111/jcpe.13127)
-- [[periodontics/oral-hygiene-instruction/escribano-2010-low-concentration-chlorhexidine-periodontitis]] — Escribano 2010 · rct (47명, 3개월) · SPC 불순응 치주염 환자: 0.05% CHX + CPC 가글이 위약 대비 치태·타액 세균(F. nucleatum·P. intermedia) 유의 감소; PPD·CAL 추가 개선 없음 (DOI 10.1111/j.1600-051X.2009.01521.x)
+- [[periodontics/oral-hygiene-instruction/escribano-2010-low-concentration-chlorhexidine-periodontitis]] — Escribano 2010 · rct (47명, 3개월) · SPC 불순응 치주염 환자: 0.05% CHX + CPC 가글이 위약 대비 치태·출혈, 치은연하 F. nucleatum·P. intermedia, 타액 총세균수 유의 감소; 그 밖의 임상 지표 차이 없음 (DOI 10.1111/j.1600-051X.2009.01521.x)
 - [[periodontics/oral-hygiene-instruction/basudan-2023-chlorhexidine-salvadora-mouthwash-periodontal]] — Basudan 2023 · rct (191명, 6주) · 치주염 없는 치주염증 대상, 0.12% CHX와 miswak 항염 유의차 없음; CHX > miswak (Candida 억제); 흡연자에서 가글 항진균 효과 없음 (DOI 10.3290/j.ohpd.b4169713)
 - [[periodontics/demolon-2026-periodontitis-bone-loss-signaling-pathways]] — de Molon 2026 · narrative-review · 치주염 치조골 소실의 NF-κB·JAK/STAT·MAPK·PI3K/Akt 신호경로와 신흥 치료전략(denosumab·JAK억제제·천연화합물) 비판적 종합 (DOI 10.1038/s41413-025-00478-1)
 - [[periodontics/herrera-2025-consensus-report-periodontal-diagnosis]] — Herrera 2025 · consensus (EFP 20차 워크숍, 70명·21개국, 8 SR) · 수기 탐침 = 기준 표준 확립; CBCT 일상 사용 불가; 바이오마커·AI 유망하나 진단 검증 미흡 (DOI 10.1111/jcpe.14152)
@@ -2243,7 +2243,7 @@ tags: []
 - [[oral-surgery/latimer-2026-biological-principles-alveolar-bone-soft-tissue]] — Latimer 2026 · narrative-review · 치조골·연조직·치주 재생 생물학; 4단계 창상치유 + 구강 미생물·기계·면역 중첩 조절; 면역공학(M1→M2)·바이오프린팅 차세대 전략 (DOI 10.1111/jre.70068)
 - [[oral-surgery/walton-2026-beyond-re-epithelialization-prolonged-remodeling]] — Walton 2026 · animal (마우스 경구개 2mm 전층 절제창) · 재상피화(Re-Epithelialization)는 14일 완료, Wnt-반응성 줄기세포(Axin2+) 복귀·분화 마커 회복에 5–6개월 — 구강 창상 치유의 2단계 패러다임 (DOI 10.1038/s41419-026-08804-z)
 - [[oral-surgery/martins-2023-bacteremia-following-different-oral]] — Martins 2023 · sr+ma · 구강 술식별 균혈증(Bacteremia) 발생률: 발치 62–66% > SRP 44–36% > OHP 27–28%; 최고조 5분 이내
-- [[oral-surgery/third-molar/rodriguez-sanchez-2017-chlorhexidine-alveolar-osteitis-third]] — Rodríguez Sánchez 2017 · sr+ma (23 RCT, 2,824 발치) · CHX (제형·농도 무관) 사랑니 발치 후 건성발치와 위험 47% 감소 (RR=0.53, NNT=8); 겔 > 가글 (RR 0.47 vs 0.58) (DOI 10.1016/j.joms.2017.01.002)
+- [[oral-surgery/third-molar/rodriguez-sanchez-2017-chlorhexidine-alveolar-osteitis-third]] — Rodríguez Sánchez 2017 · sr+ma (18 RCT·논문 23편, 2,824 발치) · CHX (제형·농도 무관) 사랑니 발치 후 건성발치와 위험 47% 감소 (RR=0.53, NNT=8); 겔 > 가글 (RR 0.47 vs 0.58) (DOI 10.1016/j.joms.2017.01.002)
 - [[oral-surgery/nerve-injury/lee-2015-inferior-alveolar-nerve-injury-management]] — 증례보고: 제3대구치 발치 중 IAN 노출 → dexamethasone 국소도포 + prednisolone 점감 + NSAIDs → 36일째 감각이상 소실(촉각 70→90); 1례라 자연 회복과 구분 불가
 - [[oral-surgery/nerve-injury/zeytinoglu-2026-comparative-effects-low-level-laser]] — Zeytinoğlu 2026 · prospective (n=27, IAN 18·LN 9) · Aδ/C섬유(통증자극) vs Aβ섬유(무통자극) 구분 CSP 검사 병행 — LLLT가 TENS·위약보다 유의하게 우수한 임상회복(통증·화끈거림·발음·물림), 단 전기생리(CSP) 회복은 비유의
 - [[oral-surgery/kim-2019-bone-collector-drill-assembly]] — 특허(등록 10-2327565, (주)해냄/김성주): 자가골 채집 드릴조립체 — 탄성스토퍼 접힘밴드가 삽입깊이 외부 표시 + 종래 경질 수집통 가압통증 완화, 수집공으로 골·혈액 채집
@@ -2876,10 +2876,10 @@ tags: []
 ## 우식 (Caries)
 - [[caries/zyla-2015-black-stain-dental-caries-review]] — Żyła 2015 · narrative-review · 흑색착색(Black Stain, BS) 정의·역학(유병률 2.4–18%, 성별 동등)·원인(Actinomyces, 철/구리-황 복합체)·우식 역상관 관계 종합 (DOI 10.1155/2015/469392)
 - [[caries/mousa-2022-black-stain-caries-children-sr-ma]] — Mousa 2022 · sr+ma (14편) · BS 아동 우식 위험 33% 낮음(OR 0.67); 이환 치아수 −0.98개, 이환 면수 −2.34면; 보호 기전 vs 저우식 microbiome 우선 논란 (DOI 10.1186/s42506-022-00107-3)
-- [[caries/al-shareef-2025-black-stain-bacterial-origin-review]] — Al-Shareef 2025 · narrative-review · BS 최신(2025) 종합: Actinomyces→H₂S + Fe³⁺→FeS 기전, 타액 조성 차이(철·구리·Ca·pH↑, 유량↓), 치료(초음파→aPDT·코코넛오일·lactoferrin·프로바이오틱) (DOI 10.1111/eos.70007)
+- [[caries/al-shareef-2025-black-stain-bacterial-origin-review]] — Al-Shareef 2025 · narrative-review · BS 최신(2025) 종합: Actinomyces 최다·철 이온 침착 해석, 타액 조성 차이(철·구리·Ca·pH↑, 유량↓), 치료(초음파→aPDT·코코넛오일·lactoferrin·프로바이오틱) (DOI 10.1111/eos.70007)
 - [[caries/li-2015-microbiota-black-stain-primary-dentition]] — Li 2015 · cross-sectional (n=25, 16S rRNA) · BS+ 아동 치태: Actinomyces·Cardiobacterium·Haemophilus·Corynebacterium·Tannerella↑, Campylobacter↓; 타액 다양성 감소; PCA: BS+ 치태 이질성 높음 (DOI 10.1371/journal.pone.0137030)
 - [[caries/zheng-2023-oral-gut-microbiome-black-stain-caries]] — Zheng 2023 · cross-sectional (2,675명 검진·2,331명 분석 + 38명 16S rRNA; 구강+장내 마이크로바이옴) · BS 유병률 12.10%, EBS+/caries-free군 Lautropia·Pseudopropionibacterium↑, Actinomyces↑는 EBS+우식 동반군; 장내 Lactobacillus는 EBS+ 무우식군에서 우식군보다 많음 (DOI 10.3389/fmicb.2023.1081629)
-- [[caries/celik-2021-metagenomic-black-stain-permanent-dentition]] — Çelik 2021 · cross-sectional (n=52 성인, NGS) · 영구치 BS+/caries-free군: Capnocytophaga(10.8%)·Cardiobacterium·Rothia 풍부; BS+ 환자 무우식 치아 비율 유의하게 높음(p=0.007) — 성인 영구치 BS 최초 NGS 분석 (DOI 10.1016/j.archoralbio.2021.105171)
+- [[caries/celik-2021-metagenomic-black-stain-permanent-dentition]] — Çelik 2021 · cross-sectional (n=52 성인, NGS) · 영구치 BS+/caries-free군: Capnocytophaga(10.8%)·Cardiobacterium·Rothia 풍부; BS+ 환자 무우식 치아 비율 유의하게 높음(p=0.007) — 성인 영구치 BS의 초기 NGS 연구 중 하나 (DOI 10.1016/j.archoralbio.2021.105171)
 - [[caries/schwendicke-2021-cavitated-dentine-carious-lesions-treatment-nma]] — Schwendicke 2021 · sr+ma · 우식조직 절삭전략 코크란 NMA, 깊은우식서 완전절삭(CR) 실패최다·SE/SW/HT 우수, 유치 HT 우월 (DOI 10.1002/14651858.CD013039.pub2)
 - [[caries/rashed-2022-sealant-vs-fluoride-varnish-caries-prevention-sr-ma]] — Rashed 2022 · sr+ma · 레진 치면열구전색 vs 불소바니시, 제1대구치 우식예방 2년 시점 유의차 없음(RR 0.65); 더 싼 불소바니시 권장 (DOI 10.1155/2022/8635254)
 - [[caries/banihani-2021-minimal-intervention-primary-teeth-carious-umbrella-review]] — BaniHani 2021 · sr · 유치 상아질 우식 MID 우산리뷰(SR 18편): SDF·Hall·선택적제거·ART 권장, fissure sealant은 비권장 (DOI 10.1007/s40368-021-00675-6)
@@ -3077,8 +3077,8 @@ tags: []
 - [[practice-management/bailey-2021-patient-safety-culture-primary-dental-care]] — Bailey 2021 · narrative-review · 1차 치과진료(전체의 ~95%) 환자안전문화 구축: 인적요인·second victim·과잉규제 경계 (초록기반)
 - [[practice-management/yansane-2020-patient-safety-culture-dentistry-assessment]] — Yansane 2020 · cross-sectional(미국 4개 치대, n=656) · MOSPSC 측정 — 의료가 치과를 10개 중 9개 안전문화 차원에서 앞섬; 치과 강점은 조직학습(85%)·팀워크(79%) (초록기반)
 - [[practice-management/bailey-2025-patient-safety-dentistry-decade]] — Bailey 2025 · narrative-review · 치과 환자안전 10주년 업데이트: Safety I→II, HALT/IMSAFE, PSIRF 2023-24, NHS 일차의료 안전전략 2024(일차치과의료 명시), Project Sphere
-- [[practice-management/padmanabhan-2024-patient-safety-dentistry-narrative]] — Padmanabhan 2024 · narrative-review · 치과 특화 정의(이상반응·아차사고·안전문화·sentinel event) + 도입 지연 7원인 + 7요소 제도 안전문화 구축 프레임워크
-- [[practice-management/saeed-2024-leadership-patient-safety-dentistry]] — Saeed 2024 · cross-sectional(n=104, DMOSOPS+TLS) · 리더십↔환자안전문화 r=0.455(p<0.001), 치과병원 최초 정량화; 영감적 소통 r=0.504 최강 예측인자; 비전 차원 무상관
+- [[practice-management/padmanabhan-2024-patient-safety-dentistry-narrative]] — Padmanabhan 2024 · narrative-review · 치과 특화 정의(이상반응·아차사고·안전문화·sentinel event) + 도입 지연 7원인 + 8요소 제도 안전문화 구축 프레임워크
+- [[practice-management/saeed-2024-leadership-patient-safety-dentistry]] — Saeed 2024 · cross-sectional(n=104, DMOSOPS+TLS) · 리더십↔환자안전문화 r=0.455(p<0.001), 치과병원; 영감적 소통 r=0.504로 가장 강한 상관; 비전 차원 무상관
 - [[practice-management/ono-2022-cost-sharing-childhood-dental-utilization-japan]] — Ono 2022 · retrospective(DiD, 일본 청구자료 n=1,108) · 소아 치과보조금 중단(만10세)이 단기 이용·비용·중증치아상태에 유의 변화 없음 — 보편의료 맥락 cost-sharing (초록기반)
 - [[practice-management/listl-2019-what-is-health-economics-oral-health]] — Listl 2019 · narrative-review · 치과 보건경제학 입문: 수요·비대칭정보·시장실패(효율·형평)·경제성평가·공급자유발수요·인력기획 (초록기반)
 - [[practice-management/team-feedback-system-johari]] — 내부 SOP (synthesis, 2026-07-11 신설) · 조하리의 창 기반 팀 피드백 시스템 운영 매뉴얼: 상향 익명 → 실장 1:1 실명 → 파트 수평 3단계, 리더 자기개방 선행·루프 클로징 원칙, 위생사 ~20명 팀 대상. 도입 결정 [[note-meeting/2026-07-11_wiki-team-feedback-system]]
@@ -5004,7 +5004,7 @@ tags: []
 - [[implants/full-arch/merli-2018-implant-prosthetic-rehabilitation-bone-atrophy]] — 우산리뷰(SR 12편, RCT 기반, ROBIS 저위험 8/12): 짧은 임플란트(≤8mm)는 골증대 동반 긴 임플란트 대비 합병증 뚜렷이 감소 [sr, abstract-only]
 - [[implants/full-arch/pellicer-chover-2014-single-blind-randomized-clinical-trial]] — Pellicer-Chover 2014 · pilot RCT · 15명 144 임플란트: 발치 즉시 식립 vs 6개월 치유 후 식립, 전악 고정성; 12개월 MBL 0.54 vs 0.66 mm(p=0.201), 양군 실패 0 (DOI 10.4317/medoral.19536)
 - [[implants/full-arch/cappare-2019-conventional-versus-digital-impressions-for]] — Cappare 2019 · RCT · 상악 전악 나사고정 보철에서 기존(석고) vs 디지털(IOS) 인상 정확도 비교: 3차원 편차 유의차 없음, 디지털이 임상적으로 수용 가능 (DOI 10.3390/ijerph16050829)
-- [[implants/full-arch/gracher-2021-full-arch-rehabilitation-in-patients]] — Gracher 2021 · SR · 위축 상악에서 관골임플란트(ZI) 이용 전악 재건 42편 SR: 생존율 93-100%, ZI가 무이식 대안으로 유효 (DOI 10.1186/s40729-021-00297-z)
+- [[implants/full-arch/gracher-2021-full-arch-rehabilitation-in-patients]] — Gracher 2021 · SR · 위축 상악에서 관골임플란트(ZI) 이용 전악 재건 42편 SR: 전체 생존율 98.22%(52/2919 실패), ZI가 무이식 대안으로 유효 (DOI 10.1186/s40729-021-00297-z)
 - [[implants/full-arch/fernandez-ruiz-2021-evaluation-of-quality-of-life]] — Fernandez-Ruiz 2021 · RCT · 위축 상악에서 관골 고정보철 vs All-on-4 QoL 전향 RCT: ZI군에서 기능·심리 영역 유의 우위, 생존율 동등 (DOI 10.3390/ijerph18073426)
 - [[implants/full-arch/cattoni-2021-digital-smile-designed-computer-aided]] — Cattoni 2021 · RCT · All-on-4에서 디지털 스마일 디자인 가이드 수술 vs 전통 워크플로우 4년 RCT: 디지털군이 정확도·심미·환자만족도 우위 (DOI 10.3390/ijerph18073449)
 - [[implants/full-arch/gaonkar-2021-survival-rates-of-axial-and]] — Gaonkar 2021 · SR · 무치악 악궁 재건에서 axial vs tilted 임플란트 생존율 SR: tilted가 생존율·MBL 동등하거나 우위, all-on-4 개념 지지 (DOI 10.4103/jips.jips_100_20)
@@ -5719,7 +5719,7 @@ tags: []
 ### bone-regeneration/ridge-preservation
 - [[bone-regeneration/ridge-preservation/jung-2013-radiographic-evaluation-different-techniques-ridge]] — Jung 2013 · rct (4군, n=40) · DBBM-C(CM/PG 피개)가 자연치유·코팅 β-TCP 대비 치조제 수축 현저히 감소(crest 1mm 하방 폭 −1.2/−1.4mm vs −3.3/−6.1mm); CM≈PG(p>0.05)
 - [[bone-regeneration/ridge-preservation/cecchinato-2026-biomaterial-used-to-counteract-ridge]] — Cecchinato 2026 · rct · 다중기관 RCT (n=42, 4개 이탈리아 전문의 원, 6개월): 인접 2개 발치 후 DBBM-C + 흡수성 차폐막으로 수평 폭 감소 57.7%→23.0%, 협측 수직 감소 −3.0→−1.5mm (모두 p<0.001). STL e-model 계측, 조직학 없음. (DOI 10.1002/jper.70084)
-- [[bone-regeneration/ridge-preservation/lam-2024-alveolar-ridge-preservation-in-posterior]] — Lam 2024 · rct · 파일럿 RCT (n=28, 호주, 4개월): 상악 후방 발치 후 DBBM 입자 또는 DBBM-C 블록 ARP가 상악동 공기화 억제(+3.9%→−3.7%, p=0.03) + 측방 상악동 거상 필요 89%→42%; 두 DBBM 제형 간 차이 없음 — 예방적 치조제 보존술로 상악동 수술 회피 첫 RCT 근거. (DOI 10.1111/clr.14344)
+- [[bone-regeneration/ridge-preservation/lam-2024-alveolar-ridge-preservation-in-posterior]] — Lam 2024 · rct · 파일럿 RCT (n=28, 호주, 4개월): 상악 후방 발치 후 DBBM 입자 또는 DBBM-C 블록 ARP가 치조제 중앙 높이 유지, 측방 상악동 거상 필요 89% vs 40–43%; 상악동 부피는 입자군만 대조군과 차이(p=0.03, 3 vs 4개); 두 DBBM 제형 간 차이 없음. (DOI 10.1111/clr.14344)
 
 ### drug/antibiotics
 - [[drug/antibiotics/edibam-2023-self-reported-allergy-penicillin-clindamycin]] — 자가보고 페니실린 알레르기→클린다마이신 대체가 임플란트 실패를 3.3배 높임을 최초 메타분석으로 정량화(후향 코호트 4편·10,853개; OR 3.30, 95% CI 2.58–4.22, p<.00001; 누적 실패율 11.0% vs 3.8%) + 위험군별 페니실린 알레르기 라벨 해제(Delabeling) 프로토콜 제안
