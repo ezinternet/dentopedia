@@ -42,7 +42,7 @@ This in vitro preliminary study evaluated how curing-light-tip distance (0/2/4 m
 ## Key Contributions
 - Combines curing distance, LED exposure mode, and composite material type in a single factorial design, rather than isolating one variable as most prior work has done.
 - Follow-up to the authors' own prior photometer study (irradiance measured at a sensor) — this study measures actual DC within the composite, adding a validated in-material outcome to the earlier light-output data.
-- Shows the significant DC-driving factor differs by specimen depth: distance governs top-surface DC, exposure mode governs bottom-surface DC — a previously uncharacterized depth-dependent dissociation.
+- Shows the significant DC-driving factor differs by specimen depth: distance governs top-surface DC, exposure mode governs bottom-surface DC — a depth-dependent dissociation.
 - Identifies bulk-fill composite bottom-surface DC (<45%) as falling below the ~55% clinically suggested minimum, a concrete polymerization-adequacy warning for thick posterior increments cured at increased tip distance.
 - Soft-start mode is the best performer at the top surface (69%) and nearly matches standard mode at the bottom (56% vs 57%); pulse mode gives the lowest overall DC but may reduce pulp-overheating risk in deep, vital-pulp cavities.
 
