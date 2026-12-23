@@ -42,7 +42,7 @@ PRISMA SR+MA (16편, PROSPERO CRD42023433909) — 밀링·3D 프린팅 디지털
 
 ## 2. Key Contributions
 
-1. First comprehensive SR+MA comparing both milled and 3D-printed CDs against conventional CDs on **both** clinical performance and PROMs
+1. SR+MA comparing both milled and 3D-printed CDs against conventional CDs on **both** clinical performance and PROMs
 2. Meta-analysis of denture retention separately for printed vs milled vs conventional CDs
 3. Pooled analysis of patient satisfaction across different digital fabrication methods
 4. Evidence certainty graded using GRADE approach
