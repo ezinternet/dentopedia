@@ -24,7 +24,7 @@ relations:
 > - 리튬 디실리케이트 (Lithium Disilicate, LDS): 가열한 HF(70°C)가 미세인장결합강도 (μTBS)를 ~18→~29 MPa로 선택적으로 향상(Leyva del Rio 2021) — 장석계에는 이득 없음(결정 미세구조 차이).
 > - 축 2 — 실란: 대부분의 유니버설 접착제는 분해된 실란(실록산 형태)을 함유해 반응성이 낮음 — 별도 사전가수분해 실란 프라이머가 화학적으로 우수(Dimitriadi 2019, NMR로 입증, Calibra Silane만 활성 실라놀 단량체 함유).
 > - 별도 실란 단계는 대부분의 유니버설 접착제에서 필수(Single Bond·All Bond Universal은 p<0.001로 향상)이나 FuturaBond는 예외 — Scotchbond Universal 단독은 열순환 시 50-70% 탈락(Sagen 2025).
-> - 실란만으로는 불충분: HF 처리한 LDS에 실란만 적용 시 무처리 대조군과 차이 없음(20.17 vs 18.36 MPa) — 실란 후 레진 접착제 레이어 추가가 결정적(45.49 MPa로 최고, Simasetha 2021).
+> - 실란 단독의 효과는 제품에 따라 다름: HF 처리한 LDS에서 Kerr Silane Primer는 무처리와 차이 없었지만(20.17 vs 18.36 MPa) 다른 실란 2종은 단독으로도 유의하게 높았고(25.16·32.52 MPa), 실란 후 접착제 레이어를 추가하면 더 높아짐(최고 45.49 MPa, Simasetha 2021).
 > - 축 3 — 트라이인(try-in) 오염 회복: 타액+실리콘 페이스트 오염 후 Monobond Etch&Prime (MEP) 또는 5% HF 재처리만 결합강도 회복 — 물·인산·에탄올·Ivoclean은 모두 불충분(Del Bianco 2025), Ivoclean은 마케팅과 달리 최악의 활성 세정제.
 > - 축 4 — 시멘트: 예열 복합레진(68°C, 10분)이 통상 레진 시멘트·유동성 복합레진보다 우수(Grangeiro 2024) — 유동성 복합레진은 최저 성능에 세라믹 파절 위험까지 증가하므로 합착재로 비권장.
 > - 임상 프로토콜 [claude 해석]: ① HF 산부식(장석계 5-10%/60초, LDS 9%/20초) → ② 전용 실란 프라이머 → ③ 레진 접착제 레이어 → ④ 예열 복합레진 합착.
@@ -33,7 +33,7 @@ relations:
 
 ## Three-line Summary
 
-Nine in vitro studies establish that successful silica-based ceramic bonding depends on a chain of four decisions: HF concentration (feldspathic ceramic requires ≥3%, with 10% optimal for durability after aging; Venturini 2015, Moura 2020); dedicated prehydrolyzed silane primer (most universal adhesives contain inactive siloxane forms — only Calibra Silane contained active silanol monomers by NMR; Dimitriadi 2019) followed by a separate adhesive layer (silane alone without adhesive equals untreated control; Simasetha 2021).
+Nine in vitro studies establish that successful silica-based ceramic bonding depends on a chain of four decisions: HF concentration (feldspathic ceramic requires ≥3%, with 10% optimal for durability after aging; Venturini 2015, Moura 2020); dedicated prehydrolyzed silane primer (most universal adhesives contain inactive siloxane forms — only Calibra Silane contained active silanol monomers by NMR; Dimitriadi 2019) followed by a separate adhesive layer (it raised bond strength beyond silane alone; one of three silanes used alone was no better than the untreated control; Simasetha 2021).
 
 After try-in contamination (saliva + silicone paste), only Monobond Etch&Prime or 5% HF re-etch restore bond strength — water, phosphoric acid, ethanol, and Ivoclean are all insufficient (Del Bianco 2025); heated HF (70°C) selectively enhances lithium disilicate bond strength (~18 → ~29 MPa) but provides no benefit for feldspathic ceramic (Leyva del Rio 2021); separate silane is necessary even with silane-containing universal adhesives, with product-specific exceptions (FuturaBond; Sagen 2025).
 
@@ -41,7 +41,7 @@ Clinical takeaway: HF etch → dedicated silane primer → adhesive layer → pr
 
 ## 세줄요약
 
-9편 인 비트로(in vitro) 연구 종합: 실리카 기반 세라믹 접착 성공은 4가지 결정의 연쇄 — ①불산(HF) 농도 ≥3%(장석계는 10% 최적, 노화 내구성 근거; Moura 2020), ②별도 사전가수분해 실란 프라이머(대부분 유니버설 접착제는 비활성 실록산 함유, Calibra Silane만 활성 실라놀; Dimitriadi 2019 NMR), ③실란 후 접착제 레이어(실란 단독은 무처리 대조군과 차이 없음; Simasetha 2021).
+9편 인 비트로(in vitro) 연구 종합: 실리카 기반 세라믹 접착 성공은 4가지 결정의 연쇄 — ①불산(HF) 농도 ≥3%(장석계는 10% 최적, 노화 내구성 근거; Moura 2020), ②별도 사전가수분해 실란 프라이머(대부분 유니버설 접착제는 비활성 실록산 함유, Calibra Silane만 활성 실라놀; Dimitriadi 2019 NMR), ③실란 후 접착제 레이어(실란 단독보다 더 높음; 단독 실란 3종 중 1종은 무처리와 차이 없음; Simasetha 2021).
 
 트라이인(try-in) 오염(타액+실리콘 페이스트) 후 결합강도 회복은 Monobond Etch&Prime 또는 5% HF 재처리만 유효 — 물·인산·에탄올·Ivoclean은 모두 불충분(Del Bianco 2025); 가열 HF(70°C)는 리튬 디실리케이트만 선택적 강화(~18→~29 MPa; Leyva del Rio 2021); 유니버설 접착제에서도 별도 실란 단계 필요(제품 예외 있음; Sagen 2025).
 
@@ -63,8 +63,8 @@ Dimitriadi et al. (2019) used 13C-NMR to characterize five commercial silane pro
 **4. Separate silane application is necessary even with silane-containing universal adhesives — but product-dependent exceptions exist.**
 Kheirkhah et al. (2021) showed that adding separate Bis-Silane significantly increased SBS with Single Bond Universal and All Bond Universal on feldspathic porcelain after 5,000 thermocycles (p<0.001 for both), but not with FuturaBond Universal (p>0.05). Sagen et al. (2025) confirmed the broader pattern: when repairing feldspathic porcelain chips, Scotchbond Universal (with silane) caused 50–70% debonding during thermal cycling, while a separate silane primer + adhesive protocol (BISCO) produced dramatically superior and durable results regardless of surface treatment (HF etching or diamond disc roughening). The inferiority of universal adhesives is attributed to silane monomer hydrolysis at the product's acidic all-in-one pH. *(Evidence: in-vitro × 2)*
 
-**5. Adding an adhesive layer after silane priming is critical — silane alone is insufficient for optimal LDS bond strength.**
-Simasetha et al. (2021) showed that Kerr Silane Primer alone on HF-etched (4.5%, 20 s) lithium disilicate was statistically no better than the untreated control (KS: 20.17 MPa vs. Control: 18.36 MPa; p>0.05). The addition of a resin adhesive (Adper Scotchbond Multi-purpose) after a pure γ-MPS experimental silane elevated SBS to 45.49 MPa — the study maximum. This demonstrates that the silane layer creates a chemical bridge but the adhesive resin layer is needed to build mechanical bulk and integrate the silanized surface with the luting cement. *(Evidence: in-vitro)*
+**5. Adding an adhesive layer after silane priming raises LDS bond strength further; what silane alone achieves depends on the product.**
+Simasetha et al. (2021) showed that Kerr Silane Primer alone on HF-etched (4.5%, 20 s) lithium disilicate was statistically no better than the untreated control (KS: 20.17 MPa vs. Control: 18.36 MPa; p>0.05), whereas Signum Ceramic Bond I alone (25.16 MPa) and an experimental γ-MPS silane alone (32.52 MPa) were both significantly better than the control. The addition of a resin adhesive (Adper Scotchbond Multi-purpose) after a pure γ-MPS experimental silane elevated SBS to 45.49 MPa — the study maximum. The authors conclude that prehydrolyzed silane improves bond strength with or without an adhesive. *(Evidence: in-vitro)*
 
 **6. After try-in contamination (saliva + silicone paste), only self-etching ceramic primer (Monobond Etch&Prime) or HF re-etching restores bond strength — water, phosphoric acid, ethanol, and Ivoclean are all insufficient.**
 Del Bianco et al. (2025) contaminated IPS e.max CAD with fresh saliva and silicone try-in paste, then applied seven cleaning protocols. Only MEP (Monobond Etch&Prime, self-etching primer) and 5% HF re-etching achieved high SBS (statistically equivalent to each other; p>0.05). Water rinse, 37% phosphoric acid, 70% ethanol, and Ivoclean cleaning paste all yielded significantly lower bond strength (p<0.001). SEM confirmed that no method achieved complete contaminant removal, but MEP's combined etching-and-priming chemistry overcame residual contamination. Ivoclean performed worst among active cleaning agents — notably poor given its marketing positioning. *(Evidence: in-vitro)*
@@ -126,13 +126,14 @@ Both studies confirm that for most universal adhesive products, a separate silan
 
 **The adhesive layer requirement (Simasetha 2021)**
 
-Silane alone is not sufficient. The critical hierarchy for lithium disilicate bond strength (Simasetha 2021):
+An adhesive layer adds to the effect of silane. Lithium disilicate bond strength (Simasetha 2021):
 
 1. No silane (Control): 18.36 MPa
-2. Commercial silane alone (KS): 20.17 MPa — not significantly different from control
-3. Silane + resin adhesive (EXP/ADP): 45.49 MPa — highest
+2. Kerr Silane Primer alone (KS): 20.17 MPa — not significantly different from control
+3. Other silanes alone (SGI, EXP): 25.16 and 32.52 MPa — significantly higher than control
+4. Silane + resin adhesive (EXP/ADP): 45.49 MPa — highest
 
-The adhesive resin layer integrates the silanized ceramic surface with the cement matrix, building the mechanical bulk needed for clinical durability.
+These are laboratory values after 5,000 thermal cycles; the study did not test clinical durability.
 
 **Clinical rule:** For ceramic bonding (both feldspathic and LDS), use: **(1) dedicated prehydrolyzed silane primer → (2) resin adhesive layer → (3) resin cement**. Do not rely on silane-in-adhesive alone unless the specific product (e.g., FuturaBond) has been tested and validated.
 
@@ -195,8 +196,8 @@ All groups declined significantly after 5,000 thermal cycles, but rank order was
 - Apply silane according to manufacturer instructions; allow solvent evaporation
 
 **Step 3 — Resin Adhesive Layer**
-- Apply a resin adhesive after silane priming — this step is critical
-- Silane alone provides no significant bond advantage over untreated control for LDS (Simasetha 2021)
+- Apply a resin adhesive after silane priming — it raised LDS bond strength further in vitro
+- Silane alone is product-dependent: Kerr Silane Primer was no better than the untreated control, two other silanes were (Simasetha 2021)
 - Light-cure the adhesive layer
 
 **Step 4 — Luting Agent Selection**
@@ -258,7 +259,7 @@ Papers that cite this overview but were not yet covered above.
 - [[resin-bonding/leyva-del-rio-2021-heated-hf-feldspathic-lithium-disilicate-bond]] — heated HF (70°C) benefit selective to lithium disilicate only
 - [[resin-bonding/dimitriadi-2019-silane-reactivity-lithium-disilicate-bond-strength]] — NMR proof that most universal adhesives contain degraded silane; prehydrolyzed silane is chemically superior
 - [[resin-bonding/kheirkhah-2021-universal-adhesive-silane-porcelain-repair-bond]] — separate silane required with SBU and ABU; FuturaBond exception
-- [[resin-bonding/simasetha-2021-surface-treatment-lithium-disilicate-bond-strength]] — silane alone ≈ no treatment; adhesive layer after silane is the critical step for LDS
+- [[resin-bonding/simasetha-2021-surface-treatment-lithium-disilicate-bond-strength]] — one of three silanes alone ≈ no treatment; an adhesive layer after silane raised LDS bond strength further
 - [[resin-bonding/sagen-2025-composite-porcelain-bond-strength-surface-treatment]] — bonding method dominates over surface treatment for feldspathic repair; universal adhesive debonding failure
 - [[resin-bonding/grangeiro-2024-preheated-composite-picn-feldspathic-bond-strength]] — preheated composite (68°C) as superior luting agent for feldspathic and PICN ceramics
 - [[resin-bonding/del-bianco-2025-lithium-disilicate-cleaning-bond-strength]] — MEP = HF re-etch after try-in contamination; Ivoclean insufficient
