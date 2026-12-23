@@ -42,7 +42,7 @@ This page seeds the wiki's first Ceraseal / calcium-silicate-bioceramic sealer c
 
 ## Key Contributions
 
-- First reported wettability comparison of Ceraseal and Guttaflow bioseal vs AH Plus on human root dentin.
+- Wettability comparison of Ceraseal and Guttaflow bioseal vs AH Plus on human root dentin.
 - Three-tier ranking by sealer chemistry: epoxy resin (AH Plus) > bioceramic (Ceraseal) > silicone (Guttaflow bioseal).
 - Identifies Guttaflow bioseal as nonwetting (>90°) on irrigant-treated radicular dentin.
 
