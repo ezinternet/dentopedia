@@ -22,7 +22,7 @@ relations:
 
 ## Three-line Summary
 
-Scoping review (PRISMA-ScR; 1662→16 studies, n=345 treated, mean age 8.48 y; 12 retrospective, 4 prospective; 15 Class II, 1 Class III) — first cephalometric-outcome scoping review of elastodontic devices for sagittal malocclusion in mixed dentition.
+Scoping review (PRISMA-ScR; 1662→16 studies, n=345 treated, mean age 8.48 y; 12 retrospective, 4 prospective; 15 Class II, 1 Class III) — cephalometric-outcome scoping review of elastodontic devices for sagittal malocclusion in mixed dentition.
 
 Elastodontic appliances produced statistically significant sagittal correction: SNB ↑ in 13 Class II studies (+0.61° to +2.82°), ANB ↓ in 11–12 studies (−0.38° to −2.42°), overjet ↓ in 10 studies (−2.1 to −4.58 mm); head-to-head comparisons showed EAs beat no-treatment but were weaker than twin-block.
 
@@ -30,7 +30,7 @@ Elastodontic appliances are a simpler, less invasive option for mild-to-moderate
 
 ## 세줄요약
 
-스코핑 리뷰(PRISMA-ScR; 1662→16편, 치료군 345명, 평균 8.48세; 후향 12·전향 4; 2급 15·3급 1편) — 혼합치열기 시상면 부정교합에서 탄성교정장치(Elastodontic Appliance, EA)의 두부방사선 계측 결과에 대한 최초 스코핑 리뷰.
+스코핑 리뷰(PRISMA-ScR; 1662→16편, 치료군 345명, 평균 8.48세; 후향 12·전향 4; 2급 15·3급 1편) — 혼합치열기 시상면 부정교합에서 탄성교정장치(Elastodontic Appliance, EA)의 두부방사선 계측 결과에 대한 스코핑 리뷰.
 
 EA는 유의한 시상면 개선 달성: SNB ↑ 13편(+0.61°~+2.82°), ANB ↓ 11~12편(−0.38°~−2.42°), 수평피개(Overjet) ↓ 10편(−2.1~−4.58 mm); 직접 비교에서 무치료 대비 효과적이나 트윈블록(Twin-Block)보다 약함.
 
@@ -38,11 +38,11 @@ EA는 성장기 경~중등도 2급 환자에 간단하고 비침습적인 선택
 
 ## Summary
 
-According to PubMed ([DOI 10.3390/dj12080247](https://doi.org/10.3390/dj12080247)), this is the first scoping review (PRISMA-ScR) to evaluate elastodontic-device outcomes by cephalometric measurement on the sagittal plane in growing mixed-dentition patients. From 1662 records (search 13 May 2024), 16 studies were included (12 retrospective, 4 prospective; 14 with control), totaling 345 treated patients (mean age 8.48 y); 15 studies were Class II and 1 was Class III. Elastodontic appliances (EAs) — preformed or custom removable silicone/elastic devices activated by the patient's muscle function — produced statistically significant sagittal correction: SNB increased in 13 Class II studies (+0.61° to +2.82°), ANB decreased in 11–12 studies (−0.38° to −2.42°, indicating mandibular advancement or forward repositioning), and overjet decreased in 10 studies (−2.1 to −4.58 mm). Overbite decreased in 4 studies; mandibular length increased in 8. Vertical/divergence parameters (FMA, SN-Go-Gn) were largely unchanged. Head-to-head, EAs beat no-treatment but were weaker than rigid functional appliances (twin-block superior in Johnson; greater OVJ/OVB reduction with twin-block vs Occlus-o-Guide in Galluccio), plausibly because high appliance elasticity makes a sustained protrusive mandibular posture hard to maintain. No methodological-quality appraisal was performed and compliance was poorly documented. Clinically: in growing mixed-dentition patients with mild-to-moderate Class II and altered oral function, EAs are a simpler, less-invasive, cost-effective adjunct that meaningfully reduce overjet and advance the mandible — but they do not replace validated functional/orthopedic appliances, so case selection and compliance (typically 1–4 h/day plus overnight) are decisive.
+According to PubMed ([DOI 10.3390/dj12080247](https://doi.org/10.3390/dj12080247)), this is a scoping review (PRISMA-ScR) to evaluate elastodontic-device outcomes by cephalometric measurement on the sagittal plane in growing mixed-dentition patients. From 1662 records (search 13 May 2024), 16 studies were included (12 retrospective, 4 prospective; 14 with control), totaling 345 treated patients (mean age 8.48 y); 15 studies were Class II and 1 was Class III. Elastodontic appliances (EAs) — preformed or custom removable silicone/elastic devices activated by the patient's muscle function — produced statistically significant sagittal correction: SNB increased in 13 Class II studies (+0.61° to +2.82°), ANB decreased in 11–12 studies (−0.38° to −2.42°, indicating mandibular advancement or forward repositioning), and overjet decreased in 10 studies (−2.1 to −4.58 mm). Overbite decreased in 4 studies; mandibular length increased in 8. Vertical/divergence parameters (FMA, SN-Go-Gn) were largely unchanged. Head-to-head, EAs beat no-treatment but were weaker than rigid functional appliances (twin-block superior in Johnson; greater OVJ/OVB reduction with twin-block vs Occlus-o-Guide in Galluccio), plausibly because high appliance elasticity makes a sustained protrusive mandibular posture hard to maintain. No methodological-quality appraisal was performed and compliance was poorly documented. Clinically: in growing mixed-dentition patients with mild-to-moderate Class II and altered oral function, EAs are a simpler, less-invasive, cost-effective adjunct that meaningfully reduce overjet and advance the mandible — but they do not replace validated functional/orthopedic appliances, so case selection and compliance (typically 1–4 h/day plus overnight) are decisive.
 
 ## Key Contributions
 
-- First cephalometric-outcome scoping review of elastodontic devices for sagittal malocclusion in mixed dentition.
+- Cephalometric-outcome scoping review of elastodontic devices for sagittal malocclusion in mixed dentition.
 - Quantifies the effect ceiling: SNB +0.61° to +2.82°, ANB −0.38° to −2.42°, OVJ −2.1 to −4.58 mm.
 - Establishes the consensus: EAs > no treatment, but EAs < twin-block / rigid functional appliances.
 
