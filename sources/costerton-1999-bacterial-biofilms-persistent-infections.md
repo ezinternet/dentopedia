@@ -15,7 +15,7 @@ This is the seminal Science review that reframed biofilms — not planktonic cel
 
 ## Three-line Summary
 
-Seminal narrative review (Science 1999; Costerton, Stewart, Greenberg; Center for Biofilm Engineering, Montana State University) synthesizing evidence that surface-attached bacteria enclosed in a self-produced polymeric matrix — biofilms — represent the dominant mode of bacterial life in most environments, accounting for >50% of human bacterial infections.
+Seminal narrative review (Science 1999; Costerton, Stewart, Greenberg; Center for Biofilm Engineering, Montana State University) synthesizing evidence that surface-attached bacteria enclosed in a self-produced polymeric matrix — biofilms — are a common mode of bacterial life and lie at the root of many persistent and chronic infections.
 
 Biofilm communities exhibit inherent antibiotic and host-defense tolerance through three mechanisms: matrix diffusion barrier, slow-growth nutrient-limited subpopulations, and a distinct surface-induced phenotype; antibiotic cycles clear planktonic-shed cells but spare the biofilm, causing the characteristic relapse cycles seen in dental caries, periodontitis, cystic-fibrosis pneumonia, and device-related infections.
 
@@ -23,7 +23,7 @@ This foundational paper reframes the dental plaque paradigm — caries and perio
 
 ## 세줄요약
 
-기념비적 종설(Science 1999; Costerton, Stewart, Greenberg; 몬태나주립대 Center for Biofilm Engineering): 표면에 부착해 자가 생성 고분자 기질(matrix)에 둘러싸인 biofilm 세균이 대부분 환경의 지배적 세균 생존 형태이며 인간 세균 감염의 >50%를 차지한다는 패러다임 확립.
+기념비적 종설(Science 1999; Costerton, Stewart, Greenberg; 몬태나주립대 Center for Biofilm Engineering): 표면에 부착해 자가 생성 고분자 기질(matrix)에 둘러싸인 biofilm 세균이 흔한 세균 생존 형태이며 많은 지속성·만성 감염의 근원임을 정리.
 
 biofilm 내 세균이 항생제·숙주 방어에 내재적으로 내성을 갖는 세 가지 기전 — 기질 확산 장벽·서성장 영양결핍 아집단·표면 유도 페노타입; 항생제 치료는 부유 세균(planktonic)만 제거하고 biofilm을 온존해 우식·치주염·CF 폐렴 등에서 재발 반복.
 
@@ -57,7 +57,7 @@ This is a narrative review, not a primary study. Its conceptual architecture:
 
 ## 4. Key Results and Benchmarks
 
-- **>50%** of infectious diseases affecting mildly compromised individuals involve biofilm-forming commensal/environmental species (e.g., *Staphylococcus epidermidis*, *Pseudomonas aeruginosa*).
+- **>50%** of infectious diseases affecting mildly compromised individuals involve commensal or common environmental species (e.g., *Staphylococcus epidermidis*, *Pseudomonas aeruginosa*).
 - **Antibiotic tolerance is inherent**, not (only) genetic resistance — three proposed mechanisms:
   1. **Penetration/reaction-diffusion barrier**: the matrix retards antibiotic diffusion; reactive oxidants (hypochlorite, H₂O₂ — also phagocyte oxidative-burst products) are deactivated in outer layers faster than they penetrate, partly explaining why phagocytes fail against biofilms.
   2. **Slow-growth / nutrient-limited subpopulations**: starved or non-growing cells are intrinsically refractory to most antibiotics; biofilms are physiologically heterogeneous, so some cells survive any metabolically directed attack.
