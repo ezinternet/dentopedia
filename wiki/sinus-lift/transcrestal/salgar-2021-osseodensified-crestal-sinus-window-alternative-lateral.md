@@ -3,7 +3,7 @@ title: "Osseodensified Crestal Sinus Window Augmentation: An Alternative Procedu
 authors: Salgar
 year: 2021
 date: 2021-01-01
-doi: 10.1563/aaid-joi-D-19-00292
+doi: 10.1563/aaid-joi-D-19-00288
 source: salgar-2021-osseodensified-crestal-sinus-window-alternative-lateral.md
 category: [sinus-lift/transcrestal]
 evidence_level: case-report
