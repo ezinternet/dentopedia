@@ -35,7 +35,7 @@ felypressin contraindicated (oxytocic properties → uterine contractions).
 
 | Agent | Safety in Pregnancy | Evidence | Recommendation |
 |---|---|---|---|
-| **Epinephrine** 1:100,000–1:200,000 | Generally safe at low doses | Moderate | ✅ Use; limit 2 carpules |
+| **Epinephrine** 1:100,000–1:200,000 | Generally safe at low doses | Moderate | ✅ Use; max 0.04 mg per session |
 | **Levonordefrin** | Insufficient safety data; potential uterine vasoconstriction | Weak | ⚠️ Avoid |
 | **Felypressin** | Oxytocic properties → uterine contractions | Moderate (contraindication) | ❌ Contraindicated |
 
@@ -48,7 +48,7 @@ felypressin contraindicated (oxytocic properties → uterine contractions).
 
 ## 4. Clinical Protocol Recommendations
 - Use lowest effective concentration (1:200,000 preferred over 1:100,000)
-- Limit to 2 cartridges maximum
+- Maximum 0.04 mg epinephrine per session (about 4 mL of 1:100,000 or 8 mL of 1:200,000)
 - Avoid plain (vasoconstrictor-free) LA for prolonged procedures (insufficient duration → repeat injections → more total drug)
 - Consult obstetrician for complex or lengthy procedures
 - Emergency dental care: any trimester; elective: 2nd trimester
