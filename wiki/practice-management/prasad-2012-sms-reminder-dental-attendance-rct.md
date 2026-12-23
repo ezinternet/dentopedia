@@ -21,7 +21,7 @@ tags: [appointment-attendance, no-show, sms-reminder, practice-management]
 
 Two-group controlled trial across 4 outpatient dental departments (ITS-CDSR, India, n=206: SMS group 96, control 110) testing whether a mobile SMS reminder improves appointment attendance versus no reminder.
 
-On-time attendance was 79.2% in the SMS group vs 35.5% in the no-reminder control — a ~2.2-fold improvement reported as statistically significant, targeting the two leading nonattendance causes (forgetting; date/time confusion).
+On-time attendance was 79.2% in the SMS group vs 35.5% in the no-reminder control — a ~2.2-fold improvement reported as statistically significant, targeting two common nonattendance causes (forgetting; date/time confusion).
 
 Study limitations include apparent non-randomized allocation, no confidence intervals reported, single academic centre, and abstract-only ingest; results should be interpreted as directionally strong but methodologically low-certainty.
 
@@ -44,7 +44,7 @@ This page is built from the structured abstract only — the PMC full-text body 
 ## Key Contributions
 
 - Demonstrates a large attendance gain from a low-cost SMS reminder in a real dental-clinic setting spanning four specialties.
-- Directly targets the two leading nonattendance causes (forgetting; date/time confusion) with a single intervention.
+- Directly targets two common nonattendance causes (forgetting; date/time confusion) with a single intervention.
 - Provides controlled-trial efficacy evidence to pair with descriptive no-show studies that documented patient demand for reminders.
 
 ## Methodology
