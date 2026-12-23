@@ -2,7 +2,7 @@
 title: "Understanding results: P-values, confidence intervals, and number need to treat"
 authors: Flechner L, Tseng TY
 year: 2011
-doi: 10.4103/0970-1591.91446
+doi: 10.4103/0970-1591.91447
 category: evidence-appraisal
 pdf_path: /Users/oracleneo/llm-wiki/papers/flechner-2011-pvalues-confidence-intervals-number-needed.pdf
 pdf_filename: flechner-2011-pvalues-confidence-intervals-number-needed.pdf
