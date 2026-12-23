@@ -2,7 +2,7 @@
 title: "Osseodensification for Enhancement of Spinal Surgical Hardware Fixation"
 authors: Lopez, Alifarag, Torroni, Tovar, Diaz-Siso, Witek, Rodriguez, Coelho
 year: 2017
-doi: 10.1016/j.jmbbm.2016.12.020
+doi: 10.1016/j.jmbbm.2017.01.020
 category: [implants]
 pdf_path: /Users/oracleneo/llm-wiki/papers/lopez-2017-osseodensification-spinal-surgical-hardware-fixation.pdf
 pdf_filename: lopez-2017-osseodensification-spinal-surgical-hardware-fixation.pdf
@@ -32,7 +32,7 @@ and BAFO (p=0.024) vs regular drilling over 0/3/6-week time points.
 ## 1. Document Information
 - **Type**: Animal experimental (in vivo, biomechanical + histomorphometric), orthopaedic/spinal context
 - **Journal**: Journal of the Mechanical Behavior of Biomedical Materials 2017;69:275–281
-- **DOI**: 10.1016/j.jmbbm.2016.12.020 (also reported as 10.1016/j.jmbbm.2017.01.020 in NIH manuscript metadata — DOI mismatch noted)
+- **DOI**: 10.1016/j.jmbbm.2017.01.020 (also reported as 10.1016/j.jmbbm.2017.01.020 in NIH manuscript metadata — DOI mismatch noted)
 - **Sample**: 12 sheep (~65 kg avg), fixation devices 4 × 10 mm placed in C2, C3, C4 vertebral bodies; left = regular drilling, right = OD; C2/C4 = t=0, C3 = t=3 and t=6 weeks
 - **Primary Question**: Does osseodensification drilling improve pullout strength and bone integration of spinal surgical hardware vs regular drilling?
 
