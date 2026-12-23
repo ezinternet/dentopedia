@@ -2,7 +2,7 @@
 title: "Various Bio-mechanical Factors Affecting Heat Generation during Osteotomy Preparation: A Systematic Review"
 authors: Chirag J Chauhan, Darshana N Shah, Foram B Sutaria
 year: 2018
-doi: 10.4103/ijdr.IJDR_119_17
+doi: 10.4103/ijdr.IJDR_729_16
 category: [implants]
 pdf_path: /Users/oracleneo/llm-wiki/papers/chauhan-2018-biomechanical-factors-heat-generation-osteotomy.pdf
 pdf_filename: chauhan-2018-biomechanical-factors-heat-generation-osteotomy.pdf
