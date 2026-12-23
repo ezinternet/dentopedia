@@ -1156,7 +1156,7 @@ tags: []
 - [[endodontics/diagnosis/yamamoto-silva-2017-chondroblastic-osteosarcoma-mimicking-periapical-abscess]] — Yamamoto-Silva 2017 · case-report · 18세 남성, 생활치 #29/#30/#31에 근단 방사선투과상·PDL 확대·치조백선 소실로 치근단 농양 의심했으나 절개생검에서 연골모세포성 골육종 확진; 비치성 악성종양을 근단병소 감별진단에 포함 (DOI 10.1590/1678-7757-2016-0424)
 
 ### endodontics/diagnosis (NEW category, added 2026-06-12, batch j)
-- [[overviews/endodontic-pulp-periapical-diagnosis-overview]] — **Overview**: 치수·근단 진단 종합(4편) — reference standard 부재로 진단정확도 한계, vitality>sensibility, 소아 동일 논리, 미진단 괴사→근단병소 (2026)
+- [[overviews/endodontic-pulp-periapical-diagnosis-overview]] — **Overview**: 치수·근단 진단 종합(14편, 2026-12-23 치근단 방선균증 추가) — reference standard 부재로 진단정확도 한계, vitality>sensibility, 소아 동일 논리, 미진단 괴사→근단병소 (2026)
 - [[endodontics/diagnosis/donnermeyer-2023-effectiveness-of-diagnosing-pulpitis-a]] — Donnermeyer 2023 · sr · ESE 위촉 28편 — pulpitis 진단 효과 낮음(reference standard 부재); 다검사 "diagnostic package" 권고 (DOI 10.1111/iej.13762)
 - [[endodontics/diagnosis/patro-2022-diagnostic-accuracy-of-pulp-vitality]] — Patro 2022 · sr+ma · 정성10/MA5 — 통합 DOR: 맥박산소계측 628.5 ≫ cold 17.24 > EPT 10.75 > heat 3.47; 고품질 연구 없음 (DOI 10.3390/ijerph19159599)
 - [[endodontics/diagnosis/igna-2022-diagnostic-insight-of-dental-pulp]] — Igna 2022 · narrative-review · 소아 치수검사 — sensibility test 비권고, 유치·미성숙영구치엔 vitality test 선호 (DOI 10.3390/medicina58050665)
@@ -1177,6 +1177,11 @@ tags: []
 - [[endodontics/diagnosis/grung-1990-periapical-surgery-scar-477-teeth]] — Grung 1990 · retrospective · 치근단 수술 477치 추적: 완전 치유 78%, 반흔 치유 (Scar Tissue Healing) 9%, 실패 13%; 술전 대형 병소 → 반흔율 증가; 역행 충전 실패 28% vs 순행 4% (DOI 10.1016/S0099-2399(06)81882-0)
 - [[endodontics/diagnosis/lee-2021-periapical-scar-clinicopathological]] — Lee 2021 · retrospective · 치근단 반흔 (Periapical Scar, PS) 7례 조직병리: 유병률 1.6%(445개 병소 중); 86% 무증상; 병소 크기 3–10 mm; 5-기준 임상진단(적절한 충전+무증상+크기 불변 방사선투과상); 피질판 소실 → 조골세포 선점 불가 → 반흔화 (DOI 10.1016/j.jds.2021.05.008)
 - [[endodontics/diagnosis/kasperek-2023-periapical-scar-cleidocranial-dysplasia]] — Kasperek 2023 · case-report · 쇄골두개이형성증 (Cleidocranial Dysplasia, CCD) 환자에서 치근단 반흔을 근관치료 실패로 오진한 증례; 반흔 유병률 2.5–12%; 위험인자·장기 감시 프로토콜 기술 (DOI 10.1016/j.joen.2023.01.008)
+- [[endodontics/diagnosis/dioguardi-2020-actinomyces-persistent-extraradicular-lesions-sr]] — Dioguardi 2020 · sr+ma · SR+MA 46편: 방선균 유병률 지속성 근관외 병소 10.8%·근관감염 13.0%, I² 88~91%; 일차/이차 차이 OR 0.57(0.32–1.02)은 비유의 (DOI 10.3390/jcm9020457)
+- [[endodontics/diagnosis/dioguardi-2020-genus-actinomyces-primary-secondary-endodontic-lesions]] — Dioguardi 2020 · sr+ma · SR+MA 11편·331시료: 방선균과 Streptococcus OR 2.49·Eubacterium 2.68·Peptostreptococcus 2.14 동반, Propionibacterium은 비유의; A. israelii 최다 (DOI 10.3390/antibiotics9080433)
+- [[endodontics/diagnosis/hirshberg-2003-periapical-actinomycosis-clinicopathologic-study]] — Hirshberg 2003 · retrospective · 치근단 생검 963예 중 방선균증 1.8%(17예); 소파술 + 단기 항생제로 전원 치유; 비교군 없음, 초록만 (DOI 10.1067/moe.2003.87)
+- [[endodontics/diagnosis/esteves-2017-periapical-actinomycosis-frequency-persistent-lesion]] — Esteves 2017 · retrospective · 치근단 병소 218예 중 방선균증 7예(3.2% 계산값; 초록 표기 0.3%는 오류로 보임): 전부 치료저항성, 집락 크기-병소 크기 r=0.657; 초록만 (DOI 10.1590/0103-6440201701449)
+- [[endodontics/diagnosis/hwang-2021-radicular-cysts-actinomycosis-clinicopathological]] — Hwang 2021 · case-report · 치근낭 239예 중 방선균증 6예: 5예 반복 근관치료 실패, 4예 누공·배농, 임상의 의심 0예 (DOI 10.1016/j.jds.2021.04.008)
 
 ## 치간 청소 (Interdental Cleaning)
 - [[overviews/interdental-cleaning-devices-synthesis]] — **Overview** (Synthesis 2026-06-19, 8편+토스픽 overview): 치간 청소도구 종합 — 치실 vs 치간칫솔(IDB) vs 구강세정기/워터픽(WF) vs 토스픽법 비교·적응증 결정 트리. 핵심: 어느 도구도 *보편적* 우월 없음(순응도가 효능보다 중요), 치간칫솔이 들어가는 공간이면 1순위(IDB>floss 근거 다수), 치실은 좁은 접촉/순응 환자, 워터픽은 교정·임플란트·손재주 제약·치주염 보조에 강점; 나무 이쑤시개는 치간유두 위해라 권장 안 함
@@ -2088,6 +2093,13 @@ tags: []
 - [[drug/mronj/ufcd-2019-medically-complex-patients-management-guidelines]] — 임상 가이드라인(148쪽): 23개 전신질환 × 치과 관리 프로토콜; ASA 분류; 혈관수축제·항응고제·비스포스포네이트 프로토콜 (UF 치과대학)
 - [[drug/anticoagulants/gupta-2022-dental-management-cardiovascular-disease]] — 서술적 고찰: 고혈압·IHD·MI(30일 금기)·부정맥·IE·심부전·뇌졸중·박동기 치과 관리 + 약물 상호작용 표
 - [[drug/mronj/ghimire-2022-medically-compromised-prosthodontic-patients]] — 서술적 고찰: 관절염·CVD·당뇨·비스포스포네이트·방사선골괴사·CKD·간경화 등 보철과 특화 수정 지침
+- [[drug/mronj/kivela-rajamaki-2026-actinomyces-mronj-vs-non-medication-osteonecrosis]] — Kivelä-Rajamäki 2026 · retrospective · MRONJ 98 vs 비약물성 악골괴사 93명: 방선균 85% vs 51%, 보정 OR 3.47; 비약물성도 절반 양성 → 특이적이지 않음 (DOI 10.1007/s10096-026-05501-9)
+- [[drug/mronj/brody-2022-targeted-histology-actinomyces-mronj]] — Brody 2022 · retrospective · MRONJ 시료 112개 재판독: 방선균 8.93% → 삼중염색 93.75%, 배양은 5.13%; 병리 의뢰 시 방선균 명시 (DOI 10.1038/s41598-022-07375-1)
+- [[drug/mronj/russmueller-2016-mronj-actinomyces-infection-association]] — Russmueller 2016 · retrospective · MRONJ 111명 골생검: 방선균 조직검사 89% vs 배양 7명; 구분되는 위험인자 없음(음성 12명뿐) (DOI 10.1038/srep31604)
+- [[drug/mronj/cerrato-2021-actinomyces-mronj-retrospective-literature-review]] — Cerrato 2021 · retrospective · 파도바 MRONJ 확진 101명: 방선균 82.18%, 문헌 30편 고찰; 비교군 없음, 초록만 (DOI 10.1016/j.jormas.2020.07.012)
+- [[drug/mronj/panya-2017-culture-pcr-actinomyces-mronj]] — Panya 2017 · retrospective · MRONJ 95명 골 시료: PCR 방선균 양성 55명(58% 계산값); 침범 증명은 아님, 초록만 (DOI 10.1016/j.jcms.2017.01.006)
+- [[drug/mronj/schipmann-2013-bone-resorption-inhibitors-actinomyces-51-cases-sr]] — Schipmann 2013 · retrospective · 골흡수억제제 악골병변 51명 + 문헌 371예: 방선균 86%/63.3%, 원인인지 집락인지 미해결 명시; 초록만 (DOI 10.1111/jop.12038)
+- [[drug/mronj/de-ceulaer-2014-actinomyces-osteomyelitis-bronj-missing-link]] — De Ceulaer 2014 · narrative-review · BRONJ = 약물 유발 방선균 골수염 가설(수정 코흐 가설, 분리율 73.2%); 연관성 근거뿐, 초록만 (DOI 10.1007/s10096-014-2160-5)
 - [[drug/anticoagulants/inchingolo-2024-anticoagulation-therapy-dental-practice-sr]] — SR(25편): VKA·DOAC·항혈소판제 복용 환자 치과 처치 시 중단 불필요; 트라넥사민산 양치액 1차 지혈제
 - [[drug/anticoagulants/moldovan-2023-anticoagulant-oral-surgery-bleeding-sr]] — SR (7 studies): continuous vs discontinuous anticoagulant and vs bridging — no significant bleeding difference; HAS-BLED/CHA₂DS₂-VASc risk scores guide decisions
 - [[drug/anticoagulants/yong-2022-dapt-dental-extraction-umbrella-review]] — Yong 2022 · sr+ma(umbrella review, 초록기반) · 기존 SR 4편 종합: DAPT는 발치 후 출혈 위험↑이나 국소지혈로 충분히 조절 가능 — 중단 불필요, 중단 시 혈전색전 합병증이 더 치명적일 수 있음
@@ -2311,6 +2323,15 @@ tags: []
 - [[oral-surgery/chiarella-2007-iatrogenic-bppv-dental-maxillofacial-surgery]] — 이비인후과 관점 리뷰+증례(abstract-only): 치과·구강악안면외과 수술 후 의인성 BPPV — sinus lift에 국한되지 않은 일반화된 기전(수술적 외상 유래) 근거
 - [[oral-surgery/nerve-injury/daware-2021-assessment-postoperative-discomfort-nerve-injuries]] — Daware 2021 · prospective (n=163) · 매복 하악 제3대구치 (Mandibular Third Molar, M3) 발치 후 합병증 평가 — 설신경 손상 (Lingual Nerve Injury, LNI) 발생률 2.45%(4건), 12주 내 전원 완전 회복; 하치조신경 감각이상 (Inferior Alveolar Nerve Paresthesia, IANP) 및 건성 발치와 (Alveolar Osteitis / Dry Socket, AO) 발생률 0%
 - [[oral-surgery/nerve-injury/tojyo-2019-risk-of-lingual-nerve-injuries]] — Tojyo 2019 · retrospective case-control (n=79, 설신경 미세수술 봉합례) · 원심경사 (Distoangular) 매복 하악 제3대구치가 6개 문헌대조군 대비 중증 설신경손상 (Lingual Nerve Injury, LNI)군에서 유의하게 과다대표(30.8% vs 0.2–15.8%); 여성·고령도 유의 연관, 손상측(좌/우)은 무관 — 대조군이 비매칭 문헌자료라는 한계 (DOI 10.1186/s40902-019-0222-4)
+- [[oral-surgery/valour-2014-actinomycosis-etiology-diagnosis-treatment-review]] — Valour 2014 · narrative-review · 방선균증 종설: 경안면형 약 60%, 배양 50% 넘게 음성, 페니실린계 6~12개월(수술 충분하면 단축), RCT 없음, 메트로니다졸은 시험관 내 활성 없음 (DOI 10.2147/IDR.S39601)
+- [[oral-surgery/karanfilian-2020-cervicofacial-actinomycosis-three-stage-review]] — Karanfilian 2020 · narrative-review · 경안면 방선균증 3단계 분류 제안(누공 없음 → 누공 동반 → 파종성); 검증 자료 없음, 초록만 (DOI 10.1111/ijd.14833)
+- [[oral-surgery/moghimi-2013-treatment-cervicofacial-actinomycosis-19-cases]] — Moghimi 2013 · retrospective · 경안면 방선균증 19명 + 문헌 12편: 선행요인 발치 52.6%, 배농 + 페니실린 G·메트로니다졸 1~4주(문헌 3~52주); 비교군 없음 (DOI 10.4317/medoral.19124)
+- [[oral-surgery/matsuda-2021-orofacial-soft-tissue-actinomycosis-10-year]] — Matsuda 2021 · retrospective · 구강안면 연조직 방선균증 9명: 44.4%가 처음 종양 의심, PET/CT 2/2 섭취 증가, 조직검사로 확진, 전원 치유 (DOI 10.1016/j.jds.2020.01.003)
+- [[oral-surgery/third-molar/vandeplas-2021-cervicofacial-actinomycosis-third-molar-removal]] — Vandeplas 2021 · case-report · 사랑니 발치 후 경안면 방선균증 6예: 초기 통증성 급속 종창 → 무통성 경결·청자색 피부; 발생률 자료 없음, 초록만 (DOI 10.1007/s10006-020-00896-x)
+- [[oral-surgery/lo-muzio-2014-histopathology-cervicofacial-actinomycosis-68-cases]] — Lo Muzio 2014 · retrospective · 배양 음성 경안면 병소 68예 재검: 연속절편 12장 + PAS로 22예(32%) 추가 진단; 초록만 (DOI 10.1007/s10096-014-2165-0)
+- [[oral-surgery/choi-2022-machine-learning-actinomycotic-osteomyelitis-jaw]] — Choi 2022 · retrospective · 악골 골수염 222명(충북대): 방선균 31.5%, 발치 OR 28.25·골흡수억제제 OR 12.02(단변량), ML AUC 0.81~0.88, 재발은 방선균군만 9명 (DOI 10.1186/s12903-022-02201-6)
+- [[oral-surgery/kaplan-2009-clinical-spectrum-actinomyces-lesions-oral-jaw]] — Kaplan 2009 · retrospective · 방선균 연관 구강·악골 병소 106예: BP 골수염·방사선골괴사·치근단·낭·임플란트 주위염까지; 집락밀도-항생제기간 R=0.284; 초록만 (DOI 10.1016/j.tripleo.2009.06.019)
+- [[oral-surgery/hansen-2006-actinomyces-infected-osteoradionecrosis]] — Hansen 2006 · cross-sectional · 감염성 방사선골괴사 31명: 방선균 집락 64.5%, 거의 괴사골에만 부착 → MRONJ 특이적이지 않음; 초록만 (DOI 10.1016/j.humpath.2005.09.018)
 
 
 ## 레진 (Resin)
@@ -3282,7 +3303,7 @@ tags: []
 - [[overviews/dental-radiographic-artifacts-taxonomy-overview]] — 치과 방사선 artifact 4계열 분류 종합 (8편, 2026-07-03 신설): ①기하/자세 ②유령상(ghost) ③수용체/스캐닝 ④해석적 광학(optical) — 앞 셋은 화질·피폭(재촬영) 문제, 넷째는 과진단 문제. 파노라마 오류 77.2%(Lingam 2023)·구내 artifact 재촬영의 80.8%가 PA(Elkhateeb 2022)·유령상 물리(Ramos 2016)·실상/유령/유사유령(Kim 2024)·초점골 왜곡(Devlin 2013/Martins 2022)·마하밴드·치경부소각·TSR 위양성 ~13%(Dioguardi 2025 SR+MA). artifact↔진짜병변 감별 워크플로우(masking test 등) 포함
 
 - [[overviews/drug-clinical-decision-ladder]] — drug 카테고리 허브 (2026-05-27 분할 후 재정의): 5개 sub-overview 진입점 + 5축 핵심 명제 + Cross-cutting Themes (NSAID-Aspirin 상호작용·RA/SLE·고령자·임신·이식) + 한국 임상 조정. paper wikilink는 sub-overview로 위임.
-- [[overviews/drug-mronj-antiresorptive-overview]] — MRONJ·항흡수제 종합 (9편, 2026-05-27 신설·2026-06-01 보강): AAOMS 2022 staging 유지·drug holiday 합의 없음·CTX 권고 제외; Denosumab 누적≥32 dose MRONJ 31.2% (Yokoo 2025); 항흡수제 후 임플란트 23% 실패 83% MRONJ (Li 2024); 단일 vs 3일 AMPC prophylaxis 동등 (Iwata 2025); 4-level prevention framework
+- [[overviews/drug-mronj-antiresorptive-overview]] — MRONJ·항흡수제 종합 (26편, 2026-12-23 방선균 근거 추가): AAOMS 2022 staging 유지·drug holiday 합의 없음·CTX 권고 제외; Denosumab 누적≥32 dose MRONJ 31.2% (Yokoo 2025); 항흡수제 후 임플란트 23% 실패 83% MRONJ (Li 2024); 단일 vs 3일 AMPC prophylaxis 동등 (Iwata 2025); 4-level prevention framework
 - [[overviews/statin-bone-healing-implant-osseointegration-overview]] — 스타틴·고지혈증·치과 골치유 종합 (2026-10-17): 스타틴 골아세포 자극·RANK/RANKL 억제 기전, 발치와 골재생·임플란트 골유착 영향 SR 종합
 - [[overviews/drug-antibiotic-stewardship-overview]] — 항생제 stewardship 종합 (13편, 2026-05-27 신설): IE prophylaxis 4개 최고위험군만 (Wilson 2021 AHA, Sperotto 2024 SR-MA n=1.15M); 단순 발치 prophylaxis 무효 (Lodi 2021 Cochrane); 임플란트 단일 Amoxicillin 2g (Torof 2023); AP 항생제 과잉처방 (Mendez-Millan 2024); Amoxicillin 1차·Clindamycin 회피 (Thornhill 2019 NHS 7년)
 - [[overviews/antibiotics-comprehensive-overview]] — 치과 항생제 전영역 종합 (21편, 2026-08-18): SIP·치수괴사·국소농양은 항생제 불필요(Lockhart 2019 ADA); 보조 전신항생제 CAL +0.3–0.4mm만(Botelho 2025); 술전 단일 2g amoxicillin이면 충분, 연장 무효
