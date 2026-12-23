@@ -3,7 +3,7 @@ title: "Managements of sleep bruxism in adult: A systematic review"
 authors: Hajime Minakuchi, Masanori Fujisawa, Yuka Abe et al., Okayama University
 year: 2022
 date: 2022-01-01
-doi: 10.1016/j.jdsr.2021.12.001
+doi: 10.1016/j.jdsr.2022.02.004
 source: minakuchi-2022-sleep-bruxism-management-sr.md
 category: [tmj]
 evidence_level: sr
