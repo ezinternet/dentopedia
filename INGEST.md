@@ -61,6 +61,7 @@ PHASE 2 — finalize (serial, parent only — avoids git/index races):
   for each returned ok-paper (one at a time, in order):
     • Step 4  add its index_line to index.md
     • Step 5a  lint that page (scripts/lint.py) + orphan check (scripts/orphan-check.py)
+      (원문 대조 Step 3.5는 --finish가 자동 실행 — 오류면 커밋 전에 중단)
     • python3 scripts/ingest-one.py --finish <stem>
         ← per-file git commit + 카테고리 랜딩 갱신 + push + qmd update/embed (incremental) + mark processed
   for each returned skip-paper: delete the duplicate PDF, mark queue processed (no page)
@@ -250,6 +251,7 @@ source_collection: external
 ## Why Ingested
 ## Three-line Summary
 ## 세줄요약
+## Key Quotes
 ## 1. Document Information
 ## 2. Key Contributions
 ## 3. Methodology and Architecture
@@ -456,6 +458,23 @@ When the audit flags one, read both pages and pick:
 3. **동의율은 계산해 본다.** 인쇄된 %를 투표수로 다시 계산해서, 합의 기준선 근처(예: 75%) 값이 실제로는 미달인 경우를 표시한다.
 
 *Why (2026-11-30)*: 위키의 Schwarz 2026 총괄 지침 페이지는 GCCG `WG1_Rec4`를 "5–6개 선호"로 의역해 두었는데, Group 1 원 보고서 원문은 "최소 4개, 6개 제안(we suggest 6)"이었다. 이 의역이 four-vs-six overview의 결정 규칙("해부학이 허락하면 5–6개")에 그대로 옮겨져 있었다. WG4_Rec10·12도 같은 방향으로 원문보다 강하게 적혀 있었다. 또 Group 2 Rec6는 75%로 인쇄돼 있었지만 투표수로 계산하면 66/89 = 74.2%로 합의 기준선 미달이었다(같은 보고서의 다른 권고 5개는 인쇄값과 일치). 정정 기록: PR #25–#27.
+
+## Step 3.5 — 원문 대조 (필수, 2026-12-23 신설)
+
+```bash
+python3 scripts/source-fidelity-check.py {stem} --new
+```
+
+`lint.py`는 형식만 본다. 이 단계는 `papers/`의 원문과 **내용**을 비교한다. `--finish`가 자동으로 돌리고 오류면 중단하지만, **1편 직렬 경로는 `--finish`를 안 거치므로 직접 돌려야 한다.** 검사 항목·예외 표기의 정본은 스크립트 docstring, 페이지 양식의 정본은 `ingest-paper` 스킬의 `reference.md`다.
+
+- **오류(중단)**: 저자·DOI·제목 불일치, 세줄요약의 핵심 수치가 원문에 없음, `## Key Quotes` 부족 또는 원문에 없는 인용, 초록 전용 페이지의 기전·임상 지침 섹션, `.txt` 원문이 비었거나 TITLE/AUTHORS/DOI 머리줄이 없음.
+- **경고(통과)**: 요약 밖 수치, "최초·최대·동등·비열등" 표현, 초록 전용 페이지의 권고 문장.
+- **`## Key Quotes`** (sources/): 핵심 수치가 든 원문 구절 3~5개(초록 전용은 2개 이상), 각 25단어 이하, `- "원문 그대로" — p. N`. 인용을 먼저 고르고 요약을 쓴다.
+- **초록 전용(`full_text: false`)**은 `reference.md`의 짧은 양식을 쓴다. 위키의 해석은 `## Wiki Inference` 섹션이나 `[추론]` 표시가 있는 줄에만 쓴다.
+- 직접 계산한 수치는 그 줄에 `[calc]`/`[계산]`을 붙인다. 표시로 오류를 덮지 말고 원문을 다시 읽는다.
+- **통과는 정확하다는 증명이 아니다.** 숫자는 맞고 뜻이 틀린 오류(BDI를 이갈이 중증도로 읽은 사례)는 못 잡는다.
+
+*Why*: 902편을 원문과 대조하니 363편을 고쳐야 했고, 기존 검사는 전부 통과한 페이지들이었다.
 
 ## Step 4 — Update `index.md` (+ 카테고리 랜딩)
 
