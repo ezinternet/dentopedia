@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Systematic review and meta-analysis demonstrating that coronectomy significantly reduces
+Systematic review and meta-analysis (JOMS 2024; 1,017 articles found, 42 observational studies included: 29 cohort and 13 case-control; 3,095 patients from 18 countries) comparing coronectomy with complete extraction of lower third molars. Only the abstract is held in this wiki.
 
-inferior alveolar nerve (IAN) injury risk compared to complete
+Coronectomy lowered the odds of inferior alveolar nerve (IAN) injury (OR 0.14, 95% CI 0.06–0.30, I²=0%) but raised the odds of reintervention (OR 5.38, 95% CI 1.14–25.28, I²=0%). The authors also report less pain (OR 0.97, 0.33–2.86, I²=81%) and less alveolitis (OR 0.38, 0.13–1.09, I²=32.2%), yet both intervals cross 1.
 
-extraction, with acceptable reoperation rates and favorable root migration outcomes.
+The nerve-protection finding is the firm one; the reintervention penalty is real and wide, and the pain and alveolitis findings should be read as uncertain. All included studies were observational.
 
 ## 세줄요약
 
-체계적 고찰 (Systematic Review, SR) and 메타분석 (Meta-analysis, MA) demonstrating that coronectomy significantly reduces
+체계적 고찰·메타분석(JOMS 2024; 검색 1,017편, 관찰연구 42편 포함: 코호트 29·환자대조군 13; 18개국 3,095명): 하악 제3대구치의 치관절제술 (Coronectomy)과 완전 발치를 비교. 이 위키는 초록만 보유한다.
 
-inferior alveolar nerve (IAN) injury risk compared to complete
+치관절제술은 하치조신경 (Inferior Alveolar Nerve, IAN) 손상 오즈를 낮췄으나(OR 0.14, 95% CI 0.06–0.30, I²=0%) 재수술 오즈는 높였다(OR 5.38, 95% CI 1.14–25.28, I²=0%). 저자는 통증(OR 0.97, 0.33–2.86, I²=81%)과 치조골염(OR 0.38, 0.13–1.09, I²=32.2%)도 줄었다고 보고하지만 두 신뢰구간 모두 1을 포함한다.
 
-extraction, with acceptable reoperation rates and favorable root migration outcomes.
+신경 보호 효과가 확실한 결과이고, 재수술 증가는 실재하나 추정 폭이 넓으며, 통증·치조골염 결과는 불확실하게 읽어야 한다. 포함 연구는 전부 관찰연구다.
 
 ## 1. Document Information
 - **Journal**: Journal of Oral and Maxillofacial Surgery 2024;82(1):73-92
@@ -32,32 +32,24 @@ extraction, with acceptable reoperation rates and favorable root migration outco
 - **Year**: 2024
 
 ## 2. Key Contributions
-- First comprehensive meta-analysis comparing coronectomy vs. complete extraction specifically regarding IAN injury rates in high-risk mandibular third molar cases
-- Quantifies the reduction in IAN injury risk with coronectomy
-- Evaluates root migration patterns post-coronectomy and their clinical significance
-- Assesses reoperation (root retrieval) rates and indications
-- Provides evidence-based guidance for surgical decision-making in patients with close IAN proximity
+- Pooled comparison of coronectomy and complete extraction from 42 observational studies (3,095 patients)
+- Lower odds of IAN injury and higher odds of reintervention after coronectomy
 
 ## 3. Methodology and Architecture
-- Systematic review following PRISMA 2020 guidelines
-- Search in PubMed, Embase, Cochrane, Scopus, Web of Science
-- Included: RCTs and prospective/retrospective controlled studies comparing coronectomy vs. complete extraction in mandibular third molars with high IAN proximity risk (CBCT-confirmed or panoramic high-risk criteria)
-- Outcomes: IAN injury (permanent/transient), reoperation rate, root migration, infection, dry socket
-- Meta-analysis with random-effects model; heterogeneity assessed via I²
+- 1,017 articles found in six databases plus gray literature (15 July to 1 August 2022); 42 included (29 cohort, 13 case-control)
+- Observational studies only; GRADE for certainty
+- Only the abstract is held
 
 ## 4. Key Results and Benchmarks
-- **IAN injury**: Coronectomy significantly reduced IAN injury risk (OR markedly favoring coronectomy; permanent IAN injury nearly eliminated vs. complete extraction)
-- **Reoperation rate**: Root retrieval required in approximately 5–12% of coronectomy cases; most cases uneventful
-- **Root migration**: Retained roots migrate coronally over time (average 2–3 mm over 2 years) but rarely cause clinical problems; most roots remain subosseous
-- **Infection**: No significant difference in postoperative infection rates between coronectomy and complete extraction
-- **Dry socket**: Comparable rates between groups
-- Overall complication profile favors coronectomy in high-risk cases
+- **IAN injury**: OR 0.14 (95% CI 0.06–0.30), I²=0%, P=.0001
+- **Postoperative pain**: OR 0.97 (0.33–2.86), I²=81%, P=.01 as reported; the interval crosses 1
+- **Alveolitis**: OR 0.38 (0.13–1.09), I²=32.2%, P=.01 as reported; the interval crosses 1
+- **Reintervention**: OR 5.38 (1.14–25.28), I²=0%, P=.01
 
 ## 5. Limitations and Future Work
-- Variability in inclusion criteria for "high-risk" IAN proximity across studies
-- Heterogeneity in surgical technique (amount of crown removal, bone coverage protocol)
-- Long-term follow-up data on root migration >5 years limited
-- Need for standardized CBCT-based criteria defining "high-risk" cases
+- Observational evidence only
+- Reported P values for pain and alveolitis conflict with their confidence intervals
+- The abstract does not report root-migration distance or absolute reoperation rates
 
 ## 6. Related Work
 - Follows earlier systematic reviews by Cervera-Espert et al. (2016) and Povo et al. (2021) on coronectomy
@@ -67,6 +59,6 @@ extraction, with acceptable reoperation rates and favorable root migration outco
 ## 7. Glossary
 - **Coronectomy**: Intentional partial odontectomy removing only the crown of a mandibular third molar, leaving roots in situ when they are in close proximity to the IAN
 - **IAN (Inferior Alveolar Nerve)**: Major sensory nerve running in the mandibular canal; injury causes numbness/paresthesia of lower lip and chin
-- **Root Migration**: Spontaneous coronal movement of retained roots after coronectomy; typically 2–3 mm over 2 years
+- **Root Migration**: Spontaneous coronal movement of retained roots after coronectomy
 - **Reoperation**: Subsequent surgical retrieval of retained roots after coronectomy, indicated for infection, symptomatic roots, or migration into prosthetic site
 - **High-risk criteria**: Radiographic features (darkening of root, narrowing of canal, deflection of canal) indicating close IAN-root relationship
