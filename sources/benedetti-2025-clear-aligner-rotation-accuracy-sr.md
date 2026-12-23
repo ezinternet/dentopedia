@@ -21,7 +21,7 @@ text_filename: benedetti-2025-clear-aligner-rotation-accuracy-sr.txt
 
 Systematic review (12 studies, 1 RCT + 11 non-randomized; PRISMA; July 2025 search) of clear aligner rotational accuracy in adult patients, measuring predicted vs achieved tooth movement via 3D digital superimposition before refinement.
 
-Overall rotational accuracy averaged ~65% (range 36–85%); accuracy varied significantly by tooth type: molars most predictable (74–85%), followed by premolars (54–83%) and incisors (35.1–90%), with canines least predictable (~36–58%, ~4.5° residual error); attachment effectiveness and IPR benefit remain inconsistent across studies.
+Overall rotational accuracy averaged ~65% (range 36–85%); accuracy varied significantly by tooth type: incisors (35.1–90%) and molars (74–85%) more predictable, maxillary canines (~36–58%, ~4.5° residual error) and premolars (54–83%) least reliable; attachment effectiveness and IPR benefit remain inconsistent across studies.
 
 Evidence quality is low to moderate (1 RCT: moderate; 11 non-randomized: low); well-designed RCTs with standardized protocols are needed before reliable clinical guidelines can be established.
 
@@ -29,7 +29,7 @@ Evidence quality is low to moderate (1 RCT: moderate; 11 non-randomized: low); w
 
 체계적 문헌고찰(12편, 1 RCT+11 비무작위; PRISMA; 2025년 7월 검색): 성인 투명교정 회전 정확도를 3D 디지털 중첩으로 평가(리파인먼트 전).
 
-전체 회전 정확도 평균 약 65%(범위 36–85%); 부위별: 대구치 74–85%로 가장 높고, 소구치 54–83%, 절치 35.1–90%, 견치 36–58%(잔여 오차 약 4.5°)로 최저; 부착물·IPR의 효과는 연구간 불일치.
+전체 회전 정확도 평균 약 65%(범위 36–85%); 부위별: 절치 35.1–90%·대구치 74–85%가 비교적 예측 가능하고, 상악 견치 36–58%(잔여 오차 약 4.5°)·소구치 54–83%가 가장 낮은 편; 부착물·IPR의 효과는 연구간 불일치.
 
 근거 수준 낮음–보통(RCT 1편: 보통, 비무작위 11편: 낮음); 표준화된 RCT 설계 필요.
 
