@@ -23,7 +23,7 @@ relations:
 
 ## Three-line Summary
 
-PRISMA/PROSPERO-registered systematic review (PROSPERO 628072; 34 records → 12 observational studies, 4h–12 months follow-up; no RCTs; AXIS risk-of-bias tool) — the first review to unify oral microbiome composition data (16S rRNA, qPCR) with clinical periodontal/caries parameters across the full timeline of clear aligner treatment.
+PRISMA/PROSPERO-registered systematic review (PROSPERO 628072; 34 records → 12 observational studies, 4h–12 months follow-up; no RCTs; AXIS risk-of-bias tool) — a review combining oral microbiome composition data (16S rRNA, qPCR) with clinical periodontal/caries parameters across the full timeline of clear aligner treatment.
 
 Short-term (4–24h) CA use produced transient alpha-diversity decreases, increased Firmicutes, and increasingly acidic aligner-liquid pH; medium-to-long-term (1–12 months) CA consistently outperformed fixed appliances on plaque index, S. mutans/Lactobacilli risk (~8–10% high-risk vs ~40% in brackets), and periodontal stability — though one dissenting study (Wang et al., functional metagenome) found Invisalign was not superior to fixed appliances in microbiome composition or function.
 
@@ -31,7 +31,7 @@ Evidence is uniformly weak: all 12 studies are non-randomized observational, mos
 
 ## 세줄요약
 
-PRISMA/PROSPERO 등록 체계적 문헌고찰 (PROSPERO 628072; 34건 → 관찰연구 12편, 4시간~12개월 추적; RCT 없음; AXIS 비뚤림 도구): 투명교정 전체 기간에 걸쳐 구강 미생물총 구성 데이터(16S rRNA, qPCR)와 임상 치주·우식 지표를 통합한 최초 SR.
+PRISMA/PROSPERO 등록 체계적 문헌고찰 (PROSPERO 628072; 34건 → 관찰연구 12편, 4시간~12개월 추적; RCT 없음; AXIS 비뚤림 도구): 투명교정 전체 기간에 걸쳐 구강 미생물총 구성 데이터(16S rRNA, qPCR)와 임상 치주·우식 지표를 통합한 SR.
 
 단기(4–24시간) CA 착용은 일시적 alpha diversity 감소, Firmicutes 증가, aligner 내 액체 pH 산성화; 중장기(1–12개월) CA는 치태지수(PI), S. mutans/유산균 고위험 비율(~8–10% vs 브라켓 ~40%), 치주 안정성에서 FA 대비 일관 우위 — 단, Wang et al.(기능성 메타게놈)은 Invisalign이 FA 대비 미생물총 구성·기능에서 우월하지 않다는 반론 결과 보고.
 
@@ -39,7 +39,7 @@ PRISMA/PROSPERO 등록 체계적 문헌고찰 (PROSPERO 628072; 34건 → 관찰
 
 ## Summary
 
-This PRISMA-guided, PROSPERO-registered (628072) systematic review is the first to unify **oral microbiome composition data** (16S rRNA sequencing, qPCR, CRT bacteria system) with **clinical periodontal/caries parameters** (PI, GI, BOP, PPD) across the full timeline of clear aligner (CA) treatment — from 4 hours to 12 months. From 34 records (16 PubMed + 18 other databases via OvidSP) screened down to 12 included observational studies (cross-sectional and longitudinal; no RCTs), the review addresses two questions: (Q1) how does CA use associate with specific shifts in oral microbial composition, and (Q2) how does CA use affect oral health parameters that themselves shape the microbiome.
+This PRISMA-guided, PROSPERO-registered (628072) systematic review combines **oral microbiome composition data** (16S rRNA sequencing, qPCR, CRT bacteria system) with **clinical periodontal/caries parameters** (PI, GI, BOP, PPD) across the full timeline of clear aligner (CA) treatment — from 4 hours to 12 months. From 34 records (16 PubMed + 18 other databases via OvidSP) screened down to 12 included observational studies (cross-sectional and longitudinal; no RCTs), the review addresses two questions: (Q1) how does CA use associate with specific shifts in oral microbial composition, and (Q2) how does CA use affect oral health parameters that themselves shape the microbiome.
 
 The overall pattern across studies: CA use causes a **transient early dysbiosis** in the first 4–24 hours (decreased alpha diversity, modest beta-diversity increase, increased Firmicutes and some anaerobic/periodontal-pathogen taxa, increasingly acidic aligner-liquid pH after 12h of continuous wear). Over the medium term (1–6 months) and long term (12 months), CA is associated with **more stable microbial communities and better periodontal/caries outcomes than FA** — lower plaque index (PI), lower gingival index (GI), lower risk of high cariogenic-bacteria (S. mutans/Lactobacilli) levels, and stable probing parameters, contrasted against FA/multi-bracket (MB) patients who showed progressive PI/GI/PD deterioration and enrichment of disease-associated genera over time.
 
