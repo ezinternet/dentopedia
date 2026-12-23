@@ -16,19 +16,19 @@ tags: [sonic-activation, ultrasonic-activation, pui, endoactivator, smear-layer,
 ## Three-line Summary
 PRISMA 2020 systematic review and meta-analysis (databases inception–2021) of in vitro studies comparing sonic irrigation (EndoActivator-type) vs passive ultrasonic irrigation (PUI) for smear-layer removal and push-out bond strength in human single-canal teeth using a final NaOCl/EDTA sequence.
 
-Sonic activation was significantly superior for apical-third smear-layer removal (SMD −0.48, 95% CI −0.93 to −0.02, p=.03), while PUI was significantly superior for push-out bond strength at both the middle (SMD −0.69) and apical thirds; neither method showed a significant advantage in the coronal third for either outcome.
+Sonic activation was significantly superior for apical-third smear-layer removal (MD −0.48, 95% CI −0.92 to −0.04, p=.03), while PUI was significantly superior for push-out bond strength at both the middle (MD −0.69) and apical thirds; neither method showed a significant advantage in the coronal third for either outcome.
 
-The clinical implication is outcome-specific — favor sonic when the primary goal is clearing apical debris/smear layer, and favor PUI when maximizing sealer-dentin bond strength; both activation methods remain superior to conventional needle irrigation alone.
+The clinical implication is outcome-specific — favor sonic when the primary goal is clearing apical debris/smear layer, and favor PUI when maximizing sealer-dentin bond strength.
 
 ## 세줄요약
-사람 단근치에서 음파 활성화(EndoActivator)와 수동초음파 세정(PUI)을 최종 NaOCl/EDTA 순서에서 비교한 in vitro 연구의 PRISMA 2020 체계적 문헌고찰·메타분석(1980년대~2021).
+사람 단근치에서 음파 활성화(EndoActivator)와 수동초음파 세정(PUI)을 최종 NaOCl/EDTA 순서에서 비교한 in vitro 연구의 PRISMA 2020 체계적 문헌고찰·메타분석.
 
-음파 활성화가 치근단 1/3 스미어층 제거에서 유의하게 우월(SMD −0.48, 95% CI −0.93~−0.02, p=.03); PUI는 중간·치근단 1/3 push-out 결합강도에서 우월(SMD −0.69); 치관부에서는 어느 결과지표도 유의차 없음.
+음파 활성화가 치근단 1/3 스미어층 제거에서 유의하게 우월(MD −0.48, 95% CI −0.92~−0.04, p=.03); PUI는 중간·치근단 1/3 push-out 결합강도에서 우월(MD −0.69); 치관부에서는 어느 결과지표도 유의차 없음.
 
-임상 선택은 목적 의존적 — 치근단 스미어 제거 우선 시 음파, 실러-상아질 결합강도 최대화 시 PUI 선호; 두 기법 모두 일반 주사기 세정보다 우월.
+임상 선택은 목적 의존적 — 치근단 스미어 제거 우선 시 음파, 실러-상아질 결합강도 최대화 시 PUI 선호.
 
 ## Summary
-Systematic review and meta-analysis (PRISMA 2020) of in vitro studies comparing sonic vs. ultrasonic irrigant activation. Sonic activation (EndoActivator-type) was significantly superior for apical-third smear layer removal (SMD −0.48, 95% CI −0.93 to −0.02, p = .03). Ultrasonic activation (passive ultrasonic irrigation, PUI) was significantly superior for push-out bond strength at both the middle (SMD −0.69) and apical thirds. No significant difference was found for coronal/middle smear layer removal or coronal push-out bond strength.
+Systematic review and meta-analysis (PRISMA 2020) of in vitro studies comparing sonic vs. ultrasonic irrigant activation. Sonic activation (EndoActivator-type) was significantly superior for apical-third smear layer removal (MD −0.48, 95% CI −0.92 to −0.04, p = .03). Ultrasonic activation (passive ultrasonic irrigation, PUI) was significantly superior for push-out bond strength at both the middle (MD −0.69) and apical thirds. No significant difference was found for coronal/middle smear layer removal or coronal push-out bond strength.
 
 ## Key Contributions
 - Sonic activation outperforms ultrasonic specifically at the **apical third for smear layer removal**
@@ -38,22 +38,22 @@ Systematic review and meta-analysis (PRISMA 2020) of in vitro studies comparing 
 
 ## Methodology
 - **Study type**: SR+MA; PRISMA 2020; in vitro studies only
-- **Databases**: PubMed, Cochrane, Embase, Web of Science (inception–2021)
+- **Databases**: 12 electronic databases (inception–2021)
 - **Inclusion**: Human single-canal teeth; final NaOCl/EDTA sequence; SEM-based smear layer scoring; sonic vs. ultrasonic comparison
-- **Statistical**: Random-effects model; SMD (standardized mean difference)
+- **Statistical**: Random-effects model; MD (mean difference)
 
 ## Results
 
-| Outcome | Advantage | SMD | 95% CI | p |
+| Outcome | Advantage | MD | 95% CI | p |
 |---|---|---|---|---|
-| Apical smear layer removal | Sonic | −0.48 | −0.93 to −0.02 | .03 |
-| Middle smear layer | NS | — | — | NS |
+| Apical smear layer removal | Sonic | −0.48 | −0.92 to −0.04 | .03 |
+| Middle smear layer | NS | −0.34 | −0.92 to 0.25 | .26 |
 | Coronal smear layer | NS | — | — | NS |
-| Middle push-out bond strength | Ultrasonic | −0.69 | sig. | <.05 |
-| Apical push-out bond strength | Ultrasonic | −0.78 | sig. | <.05 |
+| Middle push-out bond strength | Ultrasonic | −0.69 | −1.13 to −0.25 | .002 |
+| Apical push-out bond strength | Ultrasonic | −0.78 | −1.09 to −0.46 | <.05 |
 | Coronal push-out bond strength | NS | — | — | NS |
 
-**Clinical implication**: For apical debris/smear clearance → favor sonic. For maximizing sealer-dentin bond strength → favor PUI. Both are superior to needle irrigation alone.
+**Clinical implication**: For apical debris/smear clearance → favor sonic. For maximizing sealer-dentin bond strength → favor PUI.
 
 ## Related Papers
 - [[endodontics/irrigation/kumar-2023-irrigant-activation-working-length-sr-meta-analysis]] — irrigant activation + working length SR+MA
