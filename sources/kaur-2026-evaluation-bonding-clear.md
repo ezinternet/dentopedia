@@ -20,11 +20,11 @@ This SR synthesizes the sparse in vitro evidence on bonding clear aligner attach
 
 ## Three-line Summary
 
-A PRISMA-compliant SR of 9 in vitro studies (2015–2025) investigated surface treatments and bonding agents for clear aligner attachments on aesthetic crown materials (lithium disilicate, monolithic zirconia, 3D-printed resin, bis-acryl composite). Hydrofluoric acid (HFA) etching with Filtek Z350 composite consistently produced the highest shear bond strength (전단결합강도, SBS) on lithium disilicate and zirconia; however, narrative synthesis without meta-analysis was required due to substantial heterogeneity among studies. Higher surface roughness (표면거칠기, Ra) did not linearly predict higher bond strength, underscoring the multifactorial nature of adhesion.
+A PRISMA-compliant SR of 9 in vitro studies (2015–2025) investigated surface treatments and bonding agents for clear aligner attachments on aesthetic crown materials (lithium disilicate, monolithic zirconia, 3D-printed resin, bis-acryl composite). Hydrofluoric acid (HFA) etching with Filtek Z350 composite was the authors' recommended protocol for shear bond strength (전단결합강도, SBS) on lithium disilicate and zirconia, although air abrasion ranked highest in some included studies; narrative synthesis without meta-analysis was required due to substantial heterogeneity among studies. Higher surface roughness (표면거칠기, Ra) did not linearly predict higher bond strength, underscoring the multifactorial nature of adhesion.
 
 ## 세줄요약
 
-투명교정장치 부착체(clear aligner attachment)를 심미 보철물(리튬 디실리케이트·모놀리식 지르코니아·3D 프린팅 레진·비스아크릴 복합재)에 접합하는 방법을 평가한 PRISMA 체계 문헌고찰(SR) — 9편 실험실연구(2015–2025). 불산(hydrofluoric acid, HFA) 에칭 + Filtek Z350 복합레진 조합이 리튬 디실리케이트(lithium disilicate)와 모놀리식 지르코니아(monolithic zirconia) 모두에서 가장 높은 전단결합강도(shear bond strength, SBS)를 보였다. 표면거칠기(surface roughness, Ra)가 높다고 결합강도가 선형적으로 높아지지 않으며, 이질성으로 인해 메타분석은 불가능하여 서술적 합성에 그쳤다.
+투명교정장치 부착체(clear aligner attachment)를 심미 보철물(리튬 디실리케이트·모놀리식 지르코니아·3D 프린팅 레진·비스아크릴 복합재)에 접합하는 방법을 평가한 PRISMA 체계 문헌고찰(SR) — 9편 실험실연구(2015–2025). 불산(hydrofluoric acid, HFA) 에칭 + Filtek Z350 복합레진 조합이 리튬 디실리케이트(lithium disilicate)와 모놀리식 지르코니아(monolithic zirconia) 모두에서 저자들이 권고한 조합이다. 다만 일부 연구에서는 air abrasion의 전단결합강도(shear bond strength, SBS)가 가장 높았다. 표면거칠기(surface roughness, Ra)가 높다고 결합강도가 선형적으로 높아지지 않으며, 이질성으로 인해 메타분석은 불가능하여 서술적 합성에 그쳤다.
 
 ## Summary
 
@@ -43,8 +43,8 @@ Key clinical conclusion: hydrofluoric acid etching for 1 min + Filtek Z350 compo
 
 ## Key Contributions
 
-1. **First SR** exclusively targeting clear aligner attachment bonding to aesthetic crown materials (not natural enamel)
-2. **HFA vs sandblasting** hierarchy quantified: on LD and MZ, HFA consistently outperforms or matches sandblasting for SBS; sandblasting produces higher Ra on LD but lower Ra on MZ vs HFA
+1. **SR** targeting clear aligner attachment bonding to aesthetic crown materials (not natural enamel)
+2. **HFA vs sandblasting** hierarchy quantified: mixed across studies — HFA highest in Fayyadh (LD) and Alhunayni (MZ), air abrasion highest in Alsaud (LD) and Çokakoğlu (MZ); sandblasting produces higher Ra on LD but lower Ra on MZ vs HFA
 3. **Surface roughness ≠ bond strength** (non-linear): excessive roughness may impede adhesive penetration, create voids, concentrate stress — Jennings' finding confirmed across SR
 4. **Packable Filtek Z350 > flowable composites** on both LD and MZ consistently
 5. **3D-printed crown with prefabricated attachment** identified as promising multidisciplinary alternative (pending further in vitro/clinical validation)
