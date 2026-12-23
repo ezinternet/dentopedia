@@ -13,7 +13,7 @@ source_collection: external
 
 ## Three-line Summary
 
-In-vitro study (42 extracted molars, 7 groups) evaluating the effect of thermal cycling (1K–2K cycles, 5–55°C) and mechanical cycling (50K–200K cycles, 125N) on microtensile bond strength (µTBS) of Clearfil SE Bond to superficial dentin.
+In-vitro study (42 extracted molars, 7 groups) evaluating the effect of thermal cycling (1K cycles, 5–55°C) and mechanical cycling (50K, 100K and 500K cycles, 125N) on microtensile bond strength (µTBS) of Clearfil SE Bond to superficial dentin.
 
 All cycling groups showed significantly lower µTBS than control (p<0.001); the mechanical cycling effect became significant only from 100K cycles, and combined thermal + mechanical loading at 50K cycles showed no additive reduction compared to mechanical alone.
 
