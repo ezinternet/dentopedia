@@ -65,7 +65,7 @@ Systematic review per PRISMA, narrative synthesis (no meta-analysis). Databases:
 | Quality appraisal (NOS, 10 comparison studies) | good 7, fair 1, poor 2; most studies "uncertain" risk of bias for outcome measurement |
 
 ## Related Papers
-- [[implants/survival/barboza-2026-bruxism-implant-failure-umbrella-review]] — umbrella review reaching the same conclusion at higher evidence weight (pooled OR 4.68); this SR supplies the primary-cohort numbers beneath it (no supersession — same direction).
+- [[implants/survival/barboza-2026-bruxism-implant-failure-umbrella-review]] — umbrella review reaching the same conclusion at higher evidence weight (OR 4.68 from one included SR); this SR supplies the primary-cohort numbers beneath it (no supersession — same direction).
 - [[implants/survival/song-2021-implant-complications-bruxism-patients]] — narrative editor's opinion (late-failure framework, screening, splint/BoNT); this SR quantifies its claims at SR level.
 - [[occlusion/mojaver-2025-occlusal-overload-peri-implant-health-sr]] — complementary axis: occlusal overload → peri-implant pathology (MBL 0.65–3.0 mm, peri-implantitis 20–50%) vs this review's prosthesis-survival axis.
 - [[occlusion/sadowsky-2019-occlusal-overload-dental-implants-review]] — narrative review; agrees bruxism raises failure risk (OR 2.71) but argues unsplinted/high-C/I/cantilever avoidance is unevidenced — a tension rather than a contradiction (different outcome targets: bone level vs prosthetic mechanical complications) with this review's splinting/extension-avoidance recommendations.
