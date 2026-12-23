@@ -67,4 +67,4 @@ Retrospective cohort, all-inclusive (single specialist clinic). n=642 patients; 
 ## Related Papers
 - [[implants/survival/chawki-2026-particularities-of-the-implant-supported]] — SR of 20 cohorts (including Chrcanovic series) synthesizing bruxism–implant outcomes at the SR level; this paper is likely an included primary study
 - [[implants/survival/song-2021-implant-complications-bruxism-patients]] — editorial framing bruxism's late-failure role; complementary perspective
-- [[implants/survival/barboza-2026-bruxism-implant-failure-umbrella-review]] — umbrella review (OR 4.68); provides pooled effect size this cohort contributes to
+- [[implants/survival/barboza-2026-bruxism-implant-failure-umbrella-review]] — umbrella review citing one SR's OR of 4.68
