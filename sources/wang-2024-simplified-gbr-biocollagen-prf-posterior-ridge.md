@@ -43,7 +43,7 @@ comparable contour morphology.
 
 1. **Simplified GBR feasibility**: Bio-collagen (BC) + PRF membrane achieves clinically significant horizontal ridge width gain in posterior Seibert Class I defects — avoids expensive Bio-Oss/Bio-Gide combination for minor defects
 2. **Contour morphology classification**: Type A (good contour) predominated in both groups (14/22 simplified vs 11/22 classical); Type C (poor) minimal in both
-3. **HW gain**: 1.50 mm (simplified) vs 1.83 mm (classical) — classical GBR numerically superior but clinical significance of 0.33 mm difference requires contextualization
+3. **HW gain**: 1.50 mm (simplified) vs 1.83 mm (classical) — classical GBR numerically superior but clinical significance of 0.33 mm [calc] difference requires contextualization
 4. Supports PRF as barrier membrane substitute in low-demand posterior ridge augmentation scenarios
 
 ## 3. Methodology
@@ -56,7 +56,7 @@ comparable contour morphology.
 
 ## 4. Key Results and Benchmarks
 
-- **HW increase**: Simplified GBR 1.50 mm vs Classical GBR 1.83 mm (difference 0.33 mm)
+- **HW increase**: Simplified GBR 1.50 mm vs Classical GBR 1.83 mm (difference 0.33 mm [calc])
 - **Contour Type A**: 14/22 (64%) simplified vs 11/22 (50%) classical
 - **Contour Type C (poor)**: 1/22 (5%) simplified vs 3/22 (14%) classical — simplified trended better
 - Both approaches achieved statistically significant bone augmentation
