@@ -21,7 +21,7 @@ Sjögren-specific implant outcome evidence to anchor the autoimmune-dental impla
 
 Systematic review (6 observational studies, 1997–2016, 357 implants in primary/secondary Sjögren's syndrome patients; no meta-analysis; PROSPERO CRD42016053277) evaluating implant survival, MBL, biological complications, and quality of life.
 
-Pooled mean implant survival was 93.7–94.6% over a mean 3.97 years; MBL was low and comparable to healthy subjects; mucositis was the most common biological complication; all studies that assessed QoL reported improvement in masticatory function and satisfaction.
+Pooled mean implant survival was 94.6 ± 5.6% over a mean 3.97 years; MBL was low and comparable to healthy subjects; mucositis was the most common biological complication; all studies that assessed QoL reported improvement in masticatory function and satisfaction.
 
 No RCTs were available and only 1 study was prospective; the two studies with highest failure rates used machined (not roughened) surface implants, but conclusions about surface effects cannot be drawn; future prospective long-term studies are needed.
 
@@ -29,7 +29,7 @@ No RCTs were available and only 1 study was prospective; the two studies with hi
 
 체계적 문헌고찰 (관찰 연구 6편, 1997–2016, 쇼그렌증후군(Sjögren's Syndrome, SS) 환자 임플란트 357개, 메타분석 없음) — 임플란트 생존율, 변연골소실(MBL), 생물학적 합병증, 삶의 질 평가.
 
-평균 약 3.97년간 합동 임플란트 생존율 93.7–94.6%; MBL 낮고 비 SS군과 유사; 점막염이 가장 흔한 생물학적 합병증; 삶의 질(저작 기능·만족도) 모든 연구에서 개선.
+평균 약 3.97년간 합동 임플란트 생존율 94.6 ± 5.6%; MBL 낮고 비 SS군과 유사; 점막염이 가장 흔한 생물학적 합병증; 삶의 질(저작 기능·만족도) 모든 연구에서 개선.
 
 RCT 없음, 전향 연구 1편뿐; 기계 연마 표면 임플란트를 사용한 연구 2편에서 실패율 높았으나 표면 효과 결론 불가; 장기 전향 연구 필요.
 
@@ -49,7 +49,7 @@ RCT 없음, 전향 연구 1편뿐; 기계 연마 표면 임플란트를 사용�
 
 - First systematic review (per authors, as of 2017) to assess implant survival/success specifically in Sjögren's syndrome (SS) patients — a population with no prior synthesized evidence despite high dental rehabilitation need.
 - Synthesizes 6 observational studies (1 case series, 1 prospective cohort, 4 retrospective cohorts), 357 implants in primary/secondary SS subjects.
-- Reports a SS-pooled mean implant survival of 94.6 ± 5.6% over a mean 3.97 years (an alternate reported figure of 93.7% appears across the dataset depending on weighting); positions this against ~95.3–96.5% 10-year survival in healthy patients, suggesting possible higher early-failure risk in SS.
+- Reports a SS-pooled mean implant survival of 94.6 ± 5.6% over a mean 3.97 years; positions this against ~95.3–96.5% 10-year survival in healthy patients, suggesting possible higher early-failure risk in SS.
 - Documents low MBL (good bone stability comparable to non-SS subjects) and predominantly low biological complications, with mucositis the most common.
 - Confirms quality-of-life improvement (masticatory function, comfort, satisfaction) in all studies that assessed it.
 
