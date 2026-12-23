@@ -15,7 +15,7 @@ source_collection: external
 
 ## Three-line Summary
 
-Controlled clinical trial (n=66 patients, 102 implants) comparing buccal dehiscence-defect healing across immediate (n=23), delayed (n=39), and late (n=40) maxillary implant placement with collagen membrane + bone graft.
+Controlled clinical trial (n=66 patients, 102 implants [calc]) comparing buccal dehiscence-defect healing across immediate (n=23), delayed (n=39), and late (n=40) maxillary implant placement with collagen membrane + bone graft.
 
 Delayed placement produced the best defect reduction (height 88.8% vs. 77.4% immediate and 75.2% late; area 95.6% vs. 90.2% and 87.6%) — a middle timing beating both extremes, not a monotonic trend.
 
@@ -23,7 +23,7 @@ Spontaneous membrane/cover-screw exposure and multiple simultaneous implant plac
 
 ## 세줄요약
 
-대조군 임상시험(n=66명, 임플란트 102개): 즉시(n=23)·지연(n=39)·후기(n=40) 상악 임플란트 식립 시 협측 이개열 결손을 콜라겐막+골이식으로 처리한 치유 결과 비교.
+대조군 임상시험(n=66명, 임플란트 102개 [계산]): 즉시(n=23)·지연(n=39)·후기(n=40) 상악 임플란트 식립 시 협측 이개열 결손을 콜라겐막+골이식으로 처리한 치유 결과 비교.
 
 지연식립이 결손 감소율(높이 88.8% vs 즉시77.4%/후기75.2%, 면적 95.6% vs 90.2%/87.6%)로 가장 우수 — 양극단이 아니라 중간 시점이 승리.
 
@@ -46,7 +46,7 @@ Spontaneous membrane/cover-screw exposure and multiple simultaneous implant plac
 ## 3. Methodology and Architecture
 
 - Design: controlled clinical trial, 3 parallel groups by placement protocol, single measurement framework
-- Population: 66 patients, 102 implants total
+- Population: 66 patients, 102 implants [calc] total
   - Group 1 (immediate): 19 patients, 23 implants — site closed primarily with a rotated split palatal flap at extraction
   - Group 2 (delayed): 25 patients, 39 implants — site closed with a rotated full-thickness palatal flap at extraction, implant placed weeks later
   - Group 3 (late): 22 patients, 40 implants — implant placed after complete site healing
