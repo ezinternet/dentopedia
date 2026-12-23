@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-즉시임플란트 협측 결손부 충전:
+1-year randomized trial of 31 patients with a single upper anterior tooth to extract and a tomographic buccal bone defect: immediate implant plus either deproteinized bovine bone mineral (DBBM) with a collagen membrane or a small bone block from the maxillary tuberosity (TUBER).
 
-상악 결절(tuberosity) 자가골 vs
+Facial-palatal ridge thickness on casts changed by <0.5 mm with no significant difference between groups: reductions of 1% (DBBM) and 0.6% (TUBER) at the gingival margin and 5% and 2% at 6 mm apical (p > 0.05).
 
-이종골 비교 1년 RCT.
+Implant success was 100% in both groups; pink esthetic score was 11.5 ± 1.7 (DBBM) vs 10.8 ± 1.9 (TUBER), p = 0.37, and patient-reported pain, satisfaction and quality of life did not differ.
 
 ## 세줄요약
 
-즉시임플란트 협측 결손부 충전:
+협측골 결손이 있는 상악 전치 단일 발치 환자 31명의 1년 무작위 임상시험: 즉시식립과 함께 탈단백 우골(Deproteinized Bovine Bone Mineral, DBBM)+콜라겐 차단막 또는 상악결절(Tuberosity) 골블록을 적용.
 
-상악 결절(tuberosity) 자가골 vs
+모형에서 잰 협구개 치조제 두께(Facial-Palatal ridge Thickness, FPT) 변화는 0.5 mm 미만으로 군간 유의차 없음: 치은연 1% vs 0.6%, 6 mm 하방 5% vs 2% 감소(DBBM vs 결절, p > 0.05).
 
-이종골 비교 1년 RCT.
+양군 임플란트 성공률 100%; 핑크심미점수(Pink Esthetic Score, PES) 11.5 ± 1.7 vs 10.8 ± 1.9(p = 0.37), 통증·만족도·삶의 질도 차이 없음.
 
 ## 1. Document Information
 - **Title**: Immediate implants with buccal defects filled with bone from the tuberosity or a xenograft: 1-year randomized trial
@@ -35,21 +35,20 @@ source_collection: external
 - **Category**: immediate-implant
 
 ## 2. Key Contributions
-- 두 충전재 간 협측 골 흡수량 유의한 차이 없음
-- 자가골(tuberosity)은 추가 공여부 이환율 없이 충분한 골량 확보 가능
-- 두 군 생존율 100%(1년)
+- No significant difference in ridge thickness change between tuberosity bone and DBBM + membrane
+- 100% implant success in both groups at 1 year
 
 ## 3. Methodology and Architecture
-전향적 RCT; 24명; 1년 추적.
+Randomized trial; 31 patients with a buccal bone defect at a single upper anterior tooth; primary outcome facial-palatal ridge thickness on casts at 1 year.
 
 ## 4. Key Results and Benchmarks
-협측 골 흡수: 자가골 0.61±0.4mm vs 이종골 0.58±0.3mm (NS). 두 재료 모두 수용 가능한 결과.
+Ridge thickness reduction DBBM vs TUBER: 1% vs 0.6% at the gingival margin, 5% vs 2% at 6 mm apical (p > 0.05). PES 11.5 ± 1.7 vs 10.8 ± 1.9 (p = 0.37).
 
 ## 5. Limitations and Future Work
-소규모; 단기 추적.
+Small sample; 1-year follow-up.
 
 ## 6. Related Work
 - [[immediate-implant/gap-grafting/sanz-2017-bone-graft-gap-immediate-implant-rct]] — related
 
 ## 7. Glossary
-tuberosity autograft: 상악 결절 자가골; xenograft: 이종골; buccal defect: 협측 결손
+TUBER: autologous bone from the maxillary tuberosity; DBBM: deproteinized bovine bone mineral; FPT: facial-palatal ridge thickness
