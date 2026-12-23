@@ -38,7 +38,7 @@ This SR+MA (PROSPERO CRD42016037563) compares Ca(OH)2/iodoform paste (commercial
 
 ## Key Contributions
 
-- First reported meta-analysis directly comparing Ca(OH)2/iodoform (Vitapex/Metapex) against ZOE-based materials for primary tooth pulpectomy success.
+- Meta-analysis directly comparing Ca(OH)2/iodoform (Vitapex/Metapex) against ZOE-based materials for primary tooth pulpectomy success.
 - Quality-stratified subgroup analysis reveals that pooling all studies together masks a real quality-dependent signal: high-quality studies show ZOE-based materials significantly outperforming Ca(OH)2/iodoform beyond 12 months, while low/moderate-quality studies dilute this to non-significance.
 - Confirms via subgroup analysis that intracanal irrigation type (NaOCl vs. other) and tooth type (mandibular-only vs. combined maxillary/mandibular molars) do not significantly influence success rates.
 - Translates evidence into a practical, exfoliation-timing-based material selection recommendation for pediatric dentists.
@@ -50,7 +50,7 @@ PRISMA-guided SR+MA; PubMed/MEDLINE, Google Scholar, Scopus searched without lan
 ## Results
 
 - 15 studies included in SR (1,669 primary teeth); 10 studies pooled in meta-analysis; 2 rated high-quality, 11 moderate-quality, 2 low-quality (modified CONSORT).
-- **Overall pooled OR (Ca(OH)2/iodoform vs. ZOE)**: 6 months — clinical OR 1.84 (95% CI 0.51–6.61, p=0.35), radiographical OR 0.71 (95% CI 0.34–1.51, p=0.38); 12 months — clinical OR 0.78 (95% CI 0.21–2.88, p=0.07), radiographical OR 0.39 (95% CI 0.07–2.35, p=0.31); ≥18 months — clinical OR 0.52 (95% CI 0.17–1.59, p=0.25), radiographical OR 0.13 (95% CI 0.06–1.61, p=0.16). None statistically significant.
+- **Overall pooled OR (Ca(OH)2/iodoform vs. ZOE)**: 6 months — clinical OR 1.84 (95% CI 0.51–6.61, p=0.35), radiographical OR 0.71 (95% CI 0.34–1.51, p=0.38); 12 months — clinical OR 0.78 (95% CI 0.21–2.88, p=0.07), radiographical OR 0.39 (95% CI 0.07–2.35, p=0.31); ≥18 months — clinical OR 0.52 (95% CI 0.17–1.59, p=0.25), radiographical OR 0.13 (95% CI 0.06–1.61, p=0.16). None statistically significant. (The abstract words the ≥18-month result as significantly higher success for ZOE; in the body this holds only for the high-quality subgroup.)
 - **Quality-stratified**: In high-quality studies only, ZOE and ZOE/iodoform+Ca(OH)2 showed statistically significantly higher success than Ca(OH)2/iodoform at 12 months (p<0.05) and ≥18 months (clinical OR 0.21, 95% CI 0.07–0.69, p=0.010 vs. ZOE; OR 0.10, 95% CI 0.02–0.45, p=0.003 vs. ZOE/iodoform+Ca(OH)2). Moderate-quality studies showed no significant difference at any timepoint.
 - Heterogeneity was strong at 12 months (I²=45% clinical, 62% radiographical) and ≥18 months (I²=58% clinical, 42% radiographical); low at 6 months.
 - Egger's test detected significant small-study/publication-bias effect only for radiographical success at ≥18 months (p=0.02).
