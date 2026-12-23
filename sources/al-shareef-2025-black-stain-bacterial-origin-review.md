@@ -5,10 +5,10 @@ year: 2025
 doi: 10.1111/eos.70007
 pmid: "39994703"
 category: [caries]
-source_collection: external
+source_collection: pubmed-text
 full_text: false
-pdf_path: /Users/oracleneo/llm-wiki/papers/al-shareef-2025-black-stain-bacterial-origin-review.txt
-pdf_filename: al-shareef-2025-black-stain-bacterial-origin-review.txt
+text_path: /Users/oracleneo/llm-wiki/papers/al-shareef-2025-black-stain-bacterial-origin-review.txt
+text_filename: al-shareef-2025-black-stain-bacterial-origin-review.txt
 ---
 
 ## Why Ingested
@@ -19,17 +19,17 @@ The most current (2025) narrative review consolidating the clinical, microbiolog
 
 2025 narrative review (Eur J Oral Sci) synthesizing clinical, microbiological, and salivary-chemistry evidence for bacterial-origin dental black stain etiology, epidemiology, and management.
 
-Black stain is driven by Actinomyces-dominant biofilm metabolizing sulfur compounds to H₂S, which reacts with elevated salivary iron to form insoluble ferric-sulfide; prevalence is 2.4–20%, affecting both genders equally; black stain carriers show lower caries incidence (inverse association).
+Actinomyces spp. are the most abundant species in most studies, and the authors attribute the stain to oral bacteria causing iron-ion deposition in patients with altered saliva; prevalence is 2.4–20%, affecting both genders equally; black stain carriers show lower caries incidence (inverse association).
 
-Standard treatment is repeated ultrasonic professional cleaning; the inverse caries association and high salivary calcium/phosphate support a caries-protective role, but narrative design and absence of RCTs for alternatives (PDT, probiotics, coconut oil) limit evidence strength.
+Standard treatment is repeated ultrasonic professional cleaning; the inverse caries association and high salivary calcium/phosphate fit a caries-protective role, but this is a narrative review and only its abstract was available.
 
 ## 세줄요약
 
 2025년 서사적 고찰 (Eur J Oral Sci) — 세균성 치과 흑색 착색(black stain)의 임상, 미생물학, 타액화학 근거를 종합; 병인론·역학·처치를 업데이트.
 
-흑색 착색은 Actinomyces 주도 바이오필름의 황화수소(H₂S) 대사가 타액 내 상승된 철분과 반응해 불용성 황화철(ferric sulfide)을 형성; 유병률 2.4–20%, 남녀 동등; 흑색 착색 보유자는 우식 발생률 역상관(낮음).
+대부분의 연구에서 Actinomyces가 가장 많았고, 저자는 구강 세균이 관여해 타액 조성이 달라진 환자에서 철 이온이 침착된다고 해석; 유병률 2.4–20%, 남녀 동등; 흑색 착색 보유자는 우식 발생률 역상관(낮음).
 
-표준 치료는 반복 초음파 스케일링; 높은 타액 칼슘/인산염과의 역우식 연관성이 우식 보호 기전을 지지하지만, 서사적 설계 및 PDT·프로바이오틱스·코코넛오일 등 대안 치료의 RCT 부재로 근거 수준 제한적.
+표준 치료는 반복 초음파 스케일링; 높은 타액 칼슘/인산염과의 역우식 연관성이 우식 보호 기전을 지지하지만, 서사적 고찰이고 초록만 확인한 한계가 있음.
 
 ## 1. Document Information
 
@@ -43,17 +43,17 @@ Standard treatment is repeated ultrasonic professional cleaning; the inverse car
 ## 2. Key Contributions
 
 - Most up-to-date (2025) synthesis of dental black stain etiology, microbiology, salivary chemistry, and treatment
-- Proposes unified mechanism: oral bacteria (especially Actinomyces spp.) metabolize sulfur compounds → H₂S + salivary iron → insoluble ferric sulfide/iron sulfide deposits form the characteristic black pigment
+- Interprets the cause as oral bacteria leading to deposition of iron ions in patients with altered salivary composition (the H₂S → ferric sulfide step is described in [[caries/zyla-2015-black-stain-dental-caries-review]], not in this abstract)
 - Confirms prevalence range 2.4–20%, affecting both genders equally across all ages
 - Identifies salivary differences in black stain individuals: elevated iron, sodium, copper, calcium/phosphate; higher pH; lower salivary flow
 - Reviews treatment hierarchy: ultrasonic scaling (standard), with PDT, virgin coconut oil, peroxide therapy, lactoferrin, and probiotics as alternatives
-- Emphasizes repeated professional cleaning as primary intervention; cautions against enamel damage from aggressive therapies
+- Emphasizes repeated professional cleaning as primary intervention; advises weighing any treatment against potential damage to the teeth
 
 ## 3. Methodology and Architecture
 
-- Narrative review design; no systematic search protocol or PRISMA
+- Narrative review design
 - Sources: contemporary literature on black stain microbiology, salivary biochemistry, epidemiology, and clinical management
-- Scope: bacterial-origin black stain only (distinguished from extrinsic staining from tobacco, food, chlorhexidine, etc.)
+- Scope: bacterial-origin black stain only
 - Covers clinical presentation (dark lines/incomplete coalescence of dark spots at cervical third), prevalence, microflora, salivary parameters, and treatment options
 
 ## 4. Key Results and Benchmarks
@@ -67,20 +67,16 @@ Standard treatment is repeated ultrasonic professional cleaning; the inverse car
 | Salivary pH | Higher in black stain individuals |
 | Salivary flow | Lower in black stain individuals |
 | Other elevated ions | Sodium, copper, calcium/phosphate |
-| Pigment chemistry | Iron ions + H₂S (bacterial metabolite) → ferric sulfide/iron sulfide |
+| Proposed cause | Oral bacteria → deposition of iron ions, with altered saliva |
 | Standard treatment | Repeated ultrasonic professional cleaning |
 | Alternative treatments | PDT, virgin coconut oil, peroxide therapy, lactoferrin, oral probiotics |
 
-- Caries-protective effect hypothesized from: elevated pH, high calcium/phosphate (remineralization potential), and antimicrobial properties of Actinomyces-dominant biofilm
-- No single treatment shown superior to ultrasonic scaling in evidence quality
+- [inference] Caries-protective effect could follow from: elevated pH, high calcium/phosphate (remineralization potential), and antimicrobial properties of Actinomyces-dominant biofilm
 
 ## 5. Limitations and Future Work
 
 - Narrative (not systematic) review: no formal risk-of-bias assessment or heterogeneity quantification
-- Underlying mechanistic pathway (iron sulfide precipitation) remains inferential — no in vitro confirmation model cited
-- Most cited epidemiological studies have heterogeneous diagnostic criteria for black stain
-- Limited RCT evidence for alternative treatments (PDT, probiotics, coconut oil)
-- Salivary composition findings are largely cross-sectional; directionality unproven
+- Abstract only: the evidence behind the proposed mechanism and the alternative treatments could not be checked
 
 ## 6. Related Work
 
