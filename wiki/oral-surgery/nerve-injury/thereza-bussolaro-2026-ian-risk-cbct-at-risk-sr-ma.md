@@ -24,17 +24,17 @@ relations:
 
 PRISMA-compliant SR+MA (11 studies) requiring both preoperative CBCT and objective post-operative neurosensory testing, screening 1,039 records to characterize absolute IAN injury risk by tomographic feature.
 
-Overall IAN injury risk is 9.52% (95% CI 7.18–12.53%); high-risk CBCT cases 14.76%; mandibular canal cortical bone absence yields 15.65% risk vs only 0.39% with intact cortex — a 40-fold difference directly usable in patient counseling.
+Overall IAN injury risk is 9.52% (95% CI 7.18–12.53%); high-risk CBCT cases 14.76%; mandibular canal cortical bone absence yields 15.65% risk vs only 0.39% with intact cortex — about a 40-fold difference [calc].
 
-GRADE certainty is low to very low due to substantial heterogeneity; only 1.05% of published studies met the strict dual-criterion inclusion, revealing a critical evidence gap requiring standardized prospective studies.
+GRADE certainty is low to very low ; 11 of 1,039 screened records (1.05%) were included, and the authors call for high-quality studies.
 
 ## 세줄요약
 
-PRISMA SR+MA (1,039 검색, 11편 포함): 술전 CBCT + 객관적 신경감각검사 양쪽 모두 요구하는 엄격한 포함기준 — 공개 연구의 단 1.05%만 포함.
+PRISMA SR+MA (1,039 검색, 11편 포함): 술전 CBCT + 객관적 신경감각검사 양쪽 모두 요구하는 엄격한 포함기준 — 검색된 기록의 1.05%만 포함.
 
-전체 IAN 손상률 9.52%; 고위험 CBCT군 14.76%; 하치조신경관(Mandibular Canal, MC) 피질골 소실 시 15.65% vs 피질골 존재 시 0.39% (40배 차이) — 직접 환자 상담에 활용 가능한 절대 위험도.
+전체 IAN 손상률 9.52%; 고위험 CBCT군 14.76%; 하치조신경관(Mandibular Canal, MC) 피질골 소실 시 15.65% vs 피질골 존재 시 0.39% (약 40배) [계산] — 직접 환자 상담에 활용 가능한 절대 위험도.
 
-GRADE 근거 수준 낮음~매우 낮음; 이질성 상당 — 임상 해석 시 주의 필요하며 표준화된 전향적 연구 시급.
+GRADE 근거 수준 낮음~매우 낮음 — 해석에 주의가 필요하며 표준화된 전향적 연구 시급.
 
 ## Summary
 
@@ -42,9 +42,9 @@ This SR+MA by Thereza-Bussolaro et al. (JOMS 2026) is a companion to their JADA 
 
 ## Key Contributions
 - Absolute risk figures (%) by CBCT feature — directly usable in patient counseling ("your risk is ~15% due to absent cortical bone")
-- Cortical bone status is the most powerful discriminator: 40× difference in IAN injury risk
+- Cortical bone status is the most powerful discriminator: about 40× difference in IAN injury risk [calc]
 - Filters to only objective neurosensory testing — higher validity than studies using subjective patient report
-- Only 1.05% of published studies met quality criteria for inclusion — reveals evidence gap in this field
+- 11 of 1,039 screened records (1.05%) were included
 - Motivates a more rigorous CBCT-based stratification system for mandibular third molar extraction
 
 ## Methodology
@@ -68,7 +68,7 @@ This SR+MA by Thereza-Bussolaro et al. (JOMS 2026) is a companion to their JADA 
 | MC shape variation | 6.56–18.36% |
 
 - GRADE certainty: low to very low
-- Substantial heterogeneity across studies; results should be interpreted with caution
+- Substantial variation in risk by tomographic feature; results should be interpreted with caution
 
 ## Related Papers
 - [[oral-surgery/nerve-injury/thereza-bussolaro-2026-cbct-ian-predictive-factors-sr-ma]] — reinforces: companion paper by same group reporting OR values (JADA 2026)
