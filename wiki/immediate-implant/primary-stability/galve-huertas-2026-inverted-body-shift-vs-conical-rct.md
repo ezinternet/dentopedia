@@ -3,7 +3,7 @@ title: "Immediate implant using an inverted body-shift design versus a conventio
 authors: Andrea Galve-Huertas, Susana García-González, Louis Decadt, Octavi Ortíz-Puigpelat, Federico Hernández-Alfaro, Samir Aboul-Hosn Centenero
 year: 2026
 date: 2026-03-01
-doi: 10.4317/medoral.27220
+doi: 10.4317/medoral.27776
 source: galve-huertas-2026-inverted-body-shift-vs-conical-rct.md
 category: [immediate-implant/primary-stability]
 evidence_level: rct
