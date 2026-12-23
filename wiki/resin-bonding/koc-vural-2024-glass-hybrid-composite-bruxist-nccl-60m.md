@@ -64,8 +64,8 @@ In bruxist NCCL patients, GH and CR are clinically equivalent at 60 months; GH's
 
 - **CR**: 73.5% retention (13/49 restorations lost)
 - **GH**: 66.7% retention (16/48 restorations lost)
-- **Log-rank test**: p=0.464 (not significant)
-- **Kaplan-Meier**: p=0.487 (not significant)
+- **Chi-square test (60 months)**: p=0.464 (not significant)
+- **Kaplan-Meier with log-rank test**: p=0.487 (not significant)
 
 No material demonstrated superiority in bruxist patients over 60 months.
 
