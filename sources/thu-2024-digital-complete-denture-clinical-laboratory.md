@@ -11,7 +11,7 @@ source_collection: external
 
 ## Why Ingested
 
-기존 [[complete-denture/srinivasan-2021-cad-cam-removable-complete-dentures]]과 [[complete-denture/avelino-2024-clinical-performance-digitally-fabricated-complete]]는 디지털 총의치의 임상 성능·결과(outcome)를 종합했으나, **어떤 임상·기공 절차**를 사용해야 하는지(테두리 형성 인상 vs IOS, 시적의치 필요 여부, 밀링 vs 3D 프린팅 재료 선택 등)에 대한 절차(procedure) 중심 체계적 리뷰가 없었다. 본 SR(JPD 2024)은 39편 임상연구를 PRISMA 방식으로 종합해 디지털 총의치 제작 절차의 변이와 그에 따른 합병증을 최초로 체계적으로 정리한다.
+기존 [[complete-denture/srinivasan-2021-cad-cam-removable-complete-dentures]]과 [[complete-denture/avelino-2024-clinical-performance-digitally-fabricated-complete]]는 디지털 총의치의 임상 성능·결과(outcome)를 종합했으나, **어떤 임상·기공 절차**를 사용해야 하는지(테두리 형성 인상 vs IOS, 시적의치 필요 여부, 밀링 vs 3D 프린팅 재료 선택 등)에 대한 절차(procedure) 중심 체계적 리뷰가 없었다. 본 SR(JPD 2024)은 39편 임상연구를 PRISMA 방식으로 종합해 디지털 총의치 제작 절차의 변이와 그에 따른 합병증을 체계적으로 정리한다.
 
 ## Three-line Summary
 
@@ -42,7 +42,7 @@ SR of 39 clinical studies on digital complete denture fabrication (2000–2022) 
 
 ## 2. Key Contributions
 
-1. First SR to systematically map clinical and laboratory procedure variability across 39 digital complete denture studies (2000–2022).
+1. Systematically maps clinical and laboratory procedure variability across 39 digital complete denture studies (2000–2022).
 2. Demonstrated that border-molded impression technique produces significantly higher maxillary denture base retention (14.5–16.1 N) than intraoral scanning (6.2–6.6 N).
 3. Showed that only 13/39 studies performed trial denture placement — yet extra visits and remakes were most frequent when this step was omitted.
 4. Established that digital CDs save 205–233 minutes of clinical time vs conventional workflow, but require ≥1 extra visit in most cases.
