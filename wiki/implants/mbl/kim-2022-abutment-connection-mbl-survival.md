@@ -20,7 +20,7 @@ relations:
 
 ## Three-line Summary
 
-Retrospective 5-year cohort (374 implants, 175 patients, Gangneung-Wonju National University, Korea) comparing external hex versus internal 11° conical hex connections using identical implant designs differing only in connection type.
+Retrospective 5-year cohort (374 implants, 175 patients [calc], Gangneung-Wonju National University, Korea) comparing external hex versus internal 11° conical hex connections using identical implant designs differing only in connection type.
 
 External connections showed significantly greater 1-year MBL (1.23 vs 0.72 mm, p<0.001), though this gap disappeared by year 5 (1.20 vs 1.00 mm, p=0.137); 8-year cumulative survival was not significantly different (93.3% vs 90.7%).
 
