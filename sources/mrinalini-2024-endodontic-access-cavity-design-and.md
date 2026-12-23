@@ -10,10 +10,10 @@ source_collection: external
 ---
 
 ## Why Ingested
-This systematic review and meta-analysis quantifies fracture resistance outcomes across access cavity designs (conventional vs. conservative/truss), providing level-1 evidence to inform the ongoing debate between traditional straight-line access and newer minimally invasive approaches — directly complements [[endodontics/anatomy/kapetanaki-2021-access-cavity-designs-endodontic-review]], [[endodontics/anatomy/dioguardi-2024-access-cavity-designs-canal-orifice-scoping]], and [[endodontics/shaping/rathke-2024-ex-vivo-minimally-invasive-endodontic]].
+This systematic review and meta-analysis quantifies fracture resistance outcomes across access cavity designs (conventional vs. conservative/truss), providing pooled in vitro evidence to inform the ongoing debate between traditional straight-line access and newer minimally invasive approaches — directly complements [[endodontics/anatomy/kapetanaki-2021-access-cavity-designs-endodontic-review]], [[endodontics/anatomy/dioguardi-2024-access-cavity-designs-canal-orifice-scoping]], and [[endodontics/shaping/rathke-2024-ex-vivo-minimally-invasive-endodontic]].
 
 ## Three-line Summary
-Systematic review and meta-analysis (PRISMA-registered) of 14 in vitro studies comparing fracture resistance of mandibular molars prepared with conventional endodontic access (CEA) vs. conservative (contracted) and truss access cavity designs.
+Systematic review and meta-analysis (PRISMA-guided, OSF-registered) of 14 in vitro studies comparing fracture resistance of mandibular molars prepared with conventional endodontic access (CEA) vs. conservative (contracted) and truss access cavity designs.
 Conservative and truss access cavities demonstrated significantly higher fracture resistance than conventional access (standardized mean difference [SMD] = 2.61, 95% CI 1.47–3.74, p < 0.001 for conservative; SMD = −1.26, 95% CI −1.81 to −0.71, p < 0.001 for truss, with I² = 92% and 65.6%, respectively).
 Extent of access cavity preparation has a substantial impact on tooth fracture resistance; newer conservative and truss designs offer biomechanical advantages over traditional wide cavities despite reduced visibility.
 
@@ -32,7 +32,7 @@ Extent of access cavity preparation has a substantial impact on tooth fracture r
 
 ## 2. Key Contributions
 - **Comparative meta-analysis of access cavity fracture resistance**: Quantifies the effect size (SMD) of conservative and truss access designs relative to conventional access, addressing a key clinical trade-off: does tooth structure preservation offset reduced visibility and access?
-- **Evidence-based support for minimally invasive access**: Both conservative (contracted) and truss designs yield superior fracture resistance, providing level-1 evidence to refute the assumption that wider cavities are necessary for biomechanical integrity.
+- **Evidence-based support for minimally invasive access**: Both conservative (contracted) and truss designs yield superior fracture resistance, providing pooled in vitro evidence to refute the assumption that wider cavities are necessary for biomechanical integrity.
 - **Heterogeneity interpretation**: High heterogeneity (I² = 92% for conservative) indicates substantial variation across included studies, likely driven by tooth type, instrumentation system, and operator technique — highlights need for standardized methodology in comparative access-cavity research.
 
 ## 3. Methodology and Architecture
