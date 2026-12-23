@@ -2,7 +2,7 @@
 title: "Overview: Inflammatory Arthritis of the TMJ (JIA · RA · PsA) — Silent Disease, Unstable Imaging, Empty Treatment Evidence"
 type: synthesis
 category: overviews
-date: 2026-07-18
+date: 2026-12-24
 evidence_level: synthesis
 source_papers:
   - wiki/tmj/pawlaczyk-kamienska-2026-facial-asymmetry-mandibular-hypomobility-jia-tmj.md
@@ -11,11 +11,14 @@ source_papers:
   - wiki/tmj/bernardi-2024-psoriatic-arthritis-tmj-pathogenesis-gender-differences.md
   - wiki/tmj/aiello-2025-tmj-arthritis-rheumatic-diseases-rehabilitative-pain-relief-sr.md
   - wiki/tmj/ravelo-2025-tmj-replacement-degenerative-disease-sr.md
+  - wiki/radiology/mri/liedke-2026-tmj-structures-dental-dedicated-mri.md
+  - wiki/drug/analgesics/zingel-2025-nsaids-cardiovascular-risk-inflammatory-arthritis.md
+  - wiki/periodontics/dolcezza-2024-rheumatoid-arthritis-periodontal-disease-sr-ma.md
 tags: [tmj, inflammatory-arthritis, juvenile-idiopathic-arthritis, rheumatoid-arthritis, psoriatic-arthritis, ultrasonography, mri, condylar-damage, facial-asymmetry, total-joint-replacement, multidisciplinary, overview]
 ---
 
 > [!summary] 한국어 핵심요약
-> - **다루는 것**: 자가면역·염증성 관절염이 턱관절(Temporomandibular Joint, TMJ)을 침범한 경우 — 소아특발성관절염 (Juvenile Idiopathic Arthritis, JIA)·류마티스관절염 (Rheumatoid Arthritis, RA)·건선관절염 (Psoriatic Arthritis, PsA). 위키의 TMJ 오버뷰 8개는 근막통·스플린트·관절강세척·퇴행성 골관절염 (Osteoarthritis, OA) 축을 덮지만 **염증성 축은 없었다** — 기전·진단·치료가 모두 다른 별개 질환군이다.
+> - **다루는 것**: 자가면역·염증성 관절염이 턱관절(Temporomandibular Joint, TMJ)을 침범한 경우 — 소아특발성관절염 (Juvenile Idiopathic Arthritis, JIA)·류마티스관절염 (Rheumatoid Arthritis, RA)·건선관절염 (Psoriatic Arthritis, PsA). 위키의 다른 TMJ 오버뷰는 근막통·스플린트·관절강세척·퇴행성 골관절염 (Osteoarthritis, OA) 축을 덮지만 **염증성 축은 없었다** — 기전·진단·치료가 모두 다른 별개 질환군이다.
 > - **핵심 테제 — 임상의가 평소 이어 쓰는 세 고리가 여기서는 각각 끊어져 있다**: ①증상→질환 ②영상→질환 ③전신 활성도→관절, 그리고 ④치료반응→구조. 넷 다 어긋나므로 **증상으로 선별할 수도, 초음파로 확진할 수도, 혈액지표로 추적할 수도, 영상으로 치료성공을 확인할 수도 없다.**
 > - **고리 ① 증상이 질환을 드러내지 않는다**: JIA의 TMJ 침범 유병률은 진단법에 따라 **17%~90% 이상**으로 요동하고, 최대개구량 (Maximum Mouth Opening, MMO)은 TMJ 관절염이 **있는 JIA와 없는 JIA를 구분하지 못한다**(Stoll·Koss). 과두 방사선 손상의 심도와 증상 유무·강도 사이에 직접 연관이 없어 — **심한 변형인데 무증상, 경미한 변화인데 유증상**이 공존한다. 지표 증례: 9세 여아, TMJ 증상 전무, CBCT Billiau 3/4 손상.
 > - **고리 ② 영상이 안정적으로 잡아내지 못한다 — 그리고 불안정한 방식이 질환마다 뒤집힌다**: JIA에서 초음파(US)는 과두 변화에 강하고 삼출에 약한데(과두 85%/80%, 삼출 **민감도 23%**/89%), RA에서는 정반대로 삼출에 강하고 구조에 약하다(삼출 **92.4%**/90.3%, 디스크 72%, 과두 표면 53%). **US로 무엇을 볼 수 있는가에 안정된 답이 없다.**
@@ -27,10 +30,13 @@ tags: [tmj, inflammatory-arthritis, juvenile-idiopathic-arthritis, rheumatoid-ar
 > - **수술 종착점 — 숫자는 크지만 전부 대조군이 없다**: 전치환술 16편/760명 중 퇴행성·염증성 579명(OA>골관절증>JIA>RA), 개구 24.32±5.8 → **40.74±3.1mm**, 통증 소실, 기계적 실패 4.07%. 단 **GRADE 16편 전부 low**, 무작위·대조·맹검 0. **⚠️ 그리고 619명 중 210명(33.92%)이 사전 치료 없이 곧장 인공관절로 갔다** — "언제 수술할지 정할 근거가 없다"는 저자 결론과 겹쳐 읽어야 할 수치.
 > - **기전은 질환마다 다르고, 그게 영상 표적과 연결돼야 하는데 아무도 검증하지 않았다**: PsA는 부착부염(enthesitis)·IL-17/22/23 주도로 **변연부 미란 + 증식성 골변화**가 공존, RA는 활막 주도, OA는 기계적 부하. Bernardi는 감별에 **미란 위치 규칙**(OA는 중심부만, PsA는 중심·변연 모두)을 제시한다. JIA/RA에서 US 최적 표적이 뒤집힌 것도 이 기전 차이로 설명될 수 있으나 — **질환별 US 표적 성능을 비교한 연구는 없다**(가설).
 > - **원장 실무 요지**: ①JIA 아동은 증상이 없어도 얼굴 대칭·개구로 편위·MMO를 본다(과두는 성장중심이라 증상이 날 땐 이미 늦다) ②음성 US로 안심시키지 말 것 ③건선·RA 환자의 새 TMJ 증상은 스플린트가 아니라 **류마티스내과 협진 대화** ④국소 주사는 수주 단위 완화이지 질환조절이 아님 ⑤PsA 항TNF는 **턱뼈 골괴사** 보고가 있어 침습 처치 전 확인.
+> - **[2026-12-24 추가] 치과가 직접 할 수 있는 일 — RA 환자의 치주치료**: 비외과적 치주치료는 RA 활성도를 낮췄다(DAS28 −0.56, 95% CI −0.82~−0.31, RCT 6편·약 2개월; Dolcezza 2024). 단 **턱관절 결과는 측정하지 않았으므로** TMJ가 좋아진다고 설명하면 안 된다.
+> - **[2026-12-24 추가] 통증과 활막염의 분리는 RA 전반의 문제**: RA의 관절 불편감은 활막 염증과 강하게 연결되지 않는다(Zingel 2025, 서술적 고찰). 고리 ①·④가 TMJ만의 특이 현상이 아닐 수 있다 [추론]. 진통에 비스테로이드소염제(Nonsteroidal Anti-inflammatory Drug, NSAID)를 쓸 때는 개별 심혈관 위험으로 판단.
+> - **[2026-12-24 추가] MRI 접근성의 후보**: 치과 전용 자기공명영상(dental-dedicated MRI, ddMRI, 0.55 T)은 방사선 없이 뼈·디스크·관절액을 함께 보여 주지만, 24명 타당성 연구이고 관찰자 간 일치도 κ=0.36이며 **관절염 환자에서 검증되지 않았다**(Liedke 2026).
 
 ## Three-line Summary
 
-Six-paper synthesis on autoimmune/inflammatory arthritis of the temporomandibular joint (JIA, RA, PsA) — an axis none of the wiki's eight existing TMD/TMJ overviews covers, because its biology, diagnostics, and treatment ladder differ from mechanical TMD and from degenerative osteoarthritis.
+Nine-paper synthesis (six on the TMJ itself, three supporting) on autoimmune/inflammatory arthritis of the temporomandibular joint (JIA, RA, PsA) — an axis the wiki's other TMD/TMJ overviews do not cover, because its biology, diagnostics, and treatment ladder differ from mechanical TMD and from degenerative osteoarthritis.
 
 The unifying finding is a set of broken links: symptoms do not reveal the disease (JIA TMJ involvement is frequently silent; MMO does not discriminate JIA patients with versus without TMJ arthritis; radiographic damage severity and symptom severity are unassociated), ultrasound does not reliably find it and fails inconsistently — its best and worst targets invert between JIA (condylar 85% sens, effusion 23%) and RA (effusion 92.4%, condylar surface 53%), with two independent zero-sensitivity results (Weiss κ=0.00 for acute arthritis, Zwir 0% for power-Doppler synovitis) — systemic disease-activity indices track joint findings only inconsistently, and symptomatic improvement after local injection leaves structural findings unchanged (Elshoura: VAS p<0.001, effusion 57.1%→42.8% p=0.57).
 
@@ -38,7 +44,7 @@ What survives clinically is morphological screening (facial asymmetry 23–41%, 
 
 ## 세줄요약
 
-턱관절의 자가면역·염증성 관절염(JIA·RA·PsA) 6편 종합 — 위키의 기존 TMD/TMJ 오버뷰 8개가 덮지 않는 축이다(기전·진단·치료 사다리가 기계적 TMD·퇴행성 OA와 다르다).
+턱관절의 자가면역·염증성 관절염(JIA·RA·PsA) 9편 종합(TMJ 직접 6편 + 보조 3편) — 위키의 다른 TMD/TMJ 오버뷰가 덮지 않는 축이다(기전·진단·치료 사다리가 기계적 TMD·퇴행성 OA와 다르다).
 
 관통하는 소견은 **끊어진 고리들**이다: 증상이 질환을 드러내지 않고(JIA 침범은 흔히 무증상, MMO는 TMJ 관절염 유무를 구분 못 함, 방사선 손상 심도와 증상이 무관), 초음파는 안정적으로 잡지 못하며 **실패 방식이 질환마다 뒤집힌다**(JIA는 과두 85%·삼출 23%, RA는 삼출 92.4%·과두 53%; 독립적인 민감도 0% 결과가 둘 — Weiss κ=0.00, Zwir 0%), 전신 활성도 지표는 관절 소견과 비일관하게만 연관되고, 국소 주사로 통증이 좋아져도 구조 소견은 그대로다(Elshoura: 통증 p<0.001인데 삼출 57.1%→42.8% p=0.57).
 
@@ -56,11 +62,15 @@ Two results deserve to be read as hard limits rather than low numbers. Weiss fou
 
 **Link 3 — systemic disease activity does not track the joint.** Associations between US findings and DAS28, HAQ, or pain were significant in some analyses (El-Melegy 2017) and absent in others; Tenório reports them as inconsistent overall, and notes US-detected structural change in clinically asymptomatic patients. On the treatment side, Kroese found response to intra-articular steroid **uncorrelated with ESR, CRP, serotonin, or IL-1β**. The TMJ is not a reliable readout of the systemic disease, and the systemic disease is not a reliable readout of the TMJ.
 
-**Link 4 — and treatment response does not track structure.** Elshoura's perineural dextrose series improved pain convincingly (VAS at rest median 5→3, at maximum opening 7→5, both p<0.001) while **joint effusion moved 57.1%→42.8% (p=0.57) and mouth opening and ultrasound findings were unchanged**. Symptomatic success and structural success are separate outcomes here, and the literature routinely reports the first.
+**Link 4 — and treatment response does not track structure.** Elshoura's perineural dextrose series improved pain convincingly (VAS at rest median 5→3, at maximum opening 7→5, both p<0.001) while **joint effusion moved 57.1%→42.8% (p=0.57) and mouth opening and ultrasound findings were unchanged**. Symptomatic success and structural success are separate outcomes here, and the literature routinely reports the first. The same split is described for RA in general: a narrative review notes that joint discomfort in RA is not strongly linked to synovial inflammation ([[drug/analgesics/zingel-2025-nsaids-cardiovascular-risk-inflammatory-arthritis]]). Links 1 and 4 may therefore be features of the disease and not peculiarities of the jaw joint [inference].
+
+**Could MRI itself become easier to reach?** One feasibility study of a dental-dedicated 0.55 T scanner ([[radiology/mri/liedke-2026-tmj-structures-dental-dedicated-mri]], 24 patients, 48 joints) showed bone, disc and joint fluid without radiation, with no significant difference from CBCT for bony findings. Its limits matter here: mean inter-observer κ was only 0.36, the patients were general TMJ referrals and not an arthritis cohort, and active synovitis was not an endpoint. It is a development to watch, not a replacement for conventional MRI in suspected arthritis.
 
 **What follows for practice is not paralysis but a change of instrument.** Since symptoms fail as a trigger and ultrasound fails as a rule-out, the screening burden falls on **objective morphological signs**, which the JIA literature reports far more consistently: facial asymmetry in 23–41%, mandibular deviation on opening in up to 62% (>2 mm in 46.15% in the authors' own prior cohort, deviating toward the more damaged side), reduced MMO in 32–58%, and a proposed marker of **MMO < 40 mm**. These are cheap, need no machine, and are exactly what a dentist is already positioned to observe in a child seen for anything else.
 
 **The treatment layer is close to empty, and its papers know it.** [[tmj/aiello-2025-tmj-arthritis-rheumatic-diseases-rehabilitative-pain-relief-sr]] screened 479 records and included **5** (1996–2021, n=11–91): intra-articular corticosteroid in three, perineural dextrose in one, LLLT in one. Only two had any control group; only one was an RCT — and that RCT studied systemic lupus, not RA. Effects, where present, are short: Kroese's steroid injections improved pain from T0 to T1 (median VAS 3→2, p<0.01) with **benefit lost by T2 (~6.3 weeks)**. Every cohort remained on systemic therapy (methotrexate, leflunomide, hydroxychloroquine, etanercept) throughout, and **no study analysed the interaction between that systemic therapy and the local intervention** — which matters, because the local layer is an adjunct to rheumatological disease control, not a substitute for it. The authors' verdict — heterogeneity and low quality preclude firm conclusions — is the honest one and should not be softened into an endorsement of steroid injection or LLLT.
+
+**One treatment a dentist controls acts on the systemic disease, not on the joint.** A meta-analysis of 6 RCTs ([[periodontics/dolcezza-2024-rheumatoid-arthritis-periodontal-disease-sr-ma]]) found that non-surgical periodontal therapy lowered RA activity (DAS28 −0.56, 95% CI −0.82 to −0.31) over about two months in patients with both diseases. No TMJ outcome was measured, and Link 3 warns against assuming that lower systemic activity protects the TMJ. It is a sound reason to screen RA patients for periodontitis, and no basis for promising jaw-joint benefit.
 
 **At the far end sits total joint replacement, with impressive numbers and no comparator.** [[tmj/ravelo-2025-tmj-replacement-degenerative-disease-sr]] pooled 16 studies and 760 patients (1,231 prostheses), of whom **579 (76.18%) had degenerative or inflammatory disease** — osteoarthritis most frequent, then osteoarthrosis, **JIA, and RA**, which is why this surgical endpoint belongs to the inflammatory chain and not only to the degenerative one. Maximum mouth opening rose from 24.32 ± 5.8 mm to **40.74 ± 3.1 mm**, all participants reported reduced or absent pain and progressed to a solid diet, and prosthesis replacement for system failure was **4.07%**. But ROBINS-I rated 3 of 16 studies at moderate and 2 at high risk of bias, **GRADE rated all 16 low certainty**, and not one had a control arm — so the ~16 mm gain cannot be attributed to the prosthesis with the confidence the number invites.
 
@@ -78,6 +88,9 @@ Two further details in that review deserve to be uncomfortable. The authors stat
 | [[tmj/aiello-2025-tmj-arthritis-rheumatic-diseases-rehabilitative-pain-relief-sr]] | SR (JBI appraisal) | 479 records → **5 studies**, n=11–91 | **Treatment layer** — and how empty it is | Steroid ×3, dextrose ×1, LLLT ×1; only **2/5 controlled**, **1 RCT** (and that one was SLE); Kroese VAS 3→2 p<0.01 with **benefit lost by ~6.3 wk**, uncorrelated with ESR/CRP/IL-1β; Elshoura pain p<0.001 but **effusion p=0.57** (Link 4); systemic-therapy interaction **unanalysed** |
 | [[tmj/ravelo-2025-tmj-replacement-degenerative-disease-sr]] | SR (ROBINS-I, GRADE) | 16 studies, 760 patients, 1,231 prostheses | **Surgical endpoint** shared with the degenerative axis | Degenerative/inflammatory subgroup **579 (76.18%)** incl. JIA and RA; MMO **24.32 → 40.74 mm**; system failure 4.07%; **GRADE low ×16**, no control arms; **no timing evidence**; **210/619 (33.92%) had no prior treatment** |
 | [[tmj/bernardi-2024-psoriatic-arthritis-tmj-pathogenesis-gender-differences]] | Narrative review | — (epidemiology "hard to find", authors' own words) | **Disease-specific mechanism** — why one imaging recipe cannot fit all | PsA = enthesitis + IL-17/22/23; **simultaneous erosion and proliferative bone** (IL-22 → Wnt-3a, BMP4); differentiator **erosion central-only (OA) vs central-or-marginal (PsA)**; anti-TNF → **reported ONJ**; **no PsA-TMJ-specific sex-stratified data exists** (claims extrapolated from general PsA/TMD) |
+| [[radiology/mri/liedke-2026-tmj-structures-dental-dedicated-mri]] | Cross-sectional feasibility | 24 patients, 48 TMJs (not an arthritis cohort) | **Supporting, Link 2** — possible easier access to MRI | κ 0.36 (ddMRI) vs 0.50 (CBCT); no significant CBCT difference for bone; synovitis not assessed |
+| [[drug/analgesics/zingel-2025-nsaids-cardiovascular-risk-inflammatory-arthritis]] | Narrative review (first author industry-affiliated) | RA and ankylosing spondylitis | **Supporting, Links 1 and 4** — pain and synovitis diverge in RA generally | NSAID cardiovascular risk mostly not increased in RA/AS, a few studies show a small increase (RR 1.18, 1.01–1.38) |
+| [[periodontics/dolcezza-2024-rheumatoid-arthritis-periodontal-disease-sr-ma]] | SR+MA, 6 RCTs | 124 treated vs 131 control, ~2 months | **Supporting, systemic layer** — what the dental team can treat | DAS28 **−0.56** (−0.82 to −0.31); **no TMJ outcome** |
 
 ## Clinical Decision Points
 
@@ -91,6 +104,7 @@ Two further details in that review deserve to be uncomfortable. The authors stat
 
 | Situation | What the evidence supports | Primary source |
 |---|---|---|
+| RA patient with periodontitis | Treat the periodontitis: RA activity fell in 6 RCTs; TMJ effect unknown | Dolcezza 2024 |
 | Child with JIA, no TMJ complaint | Examine anyway: asymmetry, deviation, MMO <40 mm | Pawlaczyk-Kamieńska 2026 |
 | Ultrasound comes back normal | **Excludes nothing** — triage tool only; MRI is the standard | Chana 2026 (US 0% acute; GRADE low) |
 | Adult RA, suspected TMJ effusion | US is comparatively strong here (single study 92.4%) but weak for disc/bone; operator-dependent | Tenório 2026 |
@@ -129,9 +143,13 @@ Two further details in that review deserve to be uncomfortable. The authors stat
 
 - [[tmj/bernardi-2024-psoriatic-arthritis-tmj-pathogenesis-gender-differences]] — PsA as enthesitis/cytokine-driven with simultaneous erosion and proliferative bone; erosion-location differentiator; anti-TNF and ONJ; no PsA-TMJ epidemiology
 
-## Related Papers
+**Supporting evidence from outside the TMJ (2026-12)**
 
-### 신규 추가 (2026-09)
+- [[radiology/mri/liedke-2026-tmj-structures-dental-dedicated-mri]] — dental-dedicated 0.55 T MRI feasibility; not tested in arthritis
+- [[drug/analgesics/zingel-2025-nsaids-cardiovascular-risk-inflammatory-arthritis]] — RA pain not strongly linked to synovitis; NSAID cardiovascular risk
+- [[periodontics/dolcezza-2024-rheumatoid-arthritis-periodontal-disease-sr-ma]] — periodontal therapy lowers DAS28; no TMJ outcome
+
+**Differential, not arthritis (2026-09)**
 
 - [[tmj/akbar-2026-tmj-ganglion-cyst-ear-obstruction-case-report]] — 증례보고 (72세 여성, 2년 추적): 하악 교합 시에만 발생하는 좌측 청력 소실 — 동적 외이도(EAC) 협착 확인. MRI: 후관절 조직 부착 약 7×10mm 신경절 낭종. 이개 전방 접근으로 절제, 술후 조직병리로 확진, 2년 청력 정상·통증 소실. TMJ 낭종의 기계적 귀 폐색 기전 및 개방 수술 치료 근거. (case-report, 2026)
 
