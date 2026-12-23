@@ -62,7 +62,7 @@ Narrative review (2014) tracing dental implant history from ancient civilization
 - 1992: Start of modern ceramic surface development
 
 ### Implant design parameters
-- **Body shape**: tapered vs cylindrical; conical implants show higher primary stability but cylindrical show higher survival (canine study: 95.5% threaded vs 75.4% smooth)
+- **Body shape**: tapered vs cylindrical; conical implants show higher primary stability but cylindrical showed higher success (canine study, NS); separately, threaded 95.5% vs smooth 75.4% survival (animal study)
 - **Thread design**: pitch, depth, and helix angle affect bone-implant contact and stress distribution
 - **Diameter**: standard (3.75–4.0 mm), narrow (<3.5 mm), wide (>4.5 mm); wider diameter increases bone contact area
 - **Length**: affects primary stability; longer implants preferred in low-density bone (D3/D4)
@@ -70,7 +70,7 @@ Narrative review (2014) tracing dental implant history from ancient civilization
 
 ### Surface modification
 - **Sandblasting/grit-blasting**: Ra 1–2 µm; increases surface area; improves mechanical interlocking
-- **Acid-etching (SLA)**: HF or HCl/H2SO4 creates micropits; promotes osteoblast attachment; SLA surface is gold standard for rough surface
+- **Acid-etching (SLA)**: HF or HCl/H2SO4 creates micropits; promotes osteoblast attachment
 - **Anodization**: TiO2 oxide layer formation; can increase oxide thickness; improves corrosion resistance
 - **HA coating**: plasma spray (25–50 µm); enhances early osseointegration but long-term stability concerns (coating delamination)
 - **Growth factor delivery**: BMP-2, BMP-7, VEGF, FGF loaded onto implant surfaces; promote osteogenesis and angiogenesis
