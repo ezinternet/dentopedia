@@ -44,7 +44,7 @@ Class II div 2 비발치는 과두가 전방(중심)으로 재위치, 청소년 
 
 ## 2. Key Contributions
 
-- First scoping review to map the CBCT evidence on TMJ morphological/positional change specifically after clear-aligner (CA) orthodontic treatment.
+- Scoping review mapping the CBCT evidence on TMJ morphological/positional change specifically after clear-aligner (CA) orthodontic treatment.
 - Defines the outcome domains: primary = condylar position + joint spaces; secondary = condylar dimensions/inclination + mandibular fossa dimensions.
 - Documents that the entire evidence base is 4 retrospective comparative studies, all with serious risk of bias (ROBINS-I) and institutional clustering (two paired institutions, overlapping teams).
 - Establishes a clear research gap: no RCTs, no clinical TMD outcome measures (pain/sounds/function), CBCT-only.
