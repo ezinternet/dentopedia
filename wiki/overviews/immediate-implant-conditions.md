@@ -193,7 +193,7 @@ LLM-Wiki `immediate-implant/` 24편 합성. SR+MA 4편 · SR 2편 · RCT 4편 ·
 
 | Confidence | 출처 | 결론 |
 |---|---|---|
-| **case-report** | [[immediate-implant/primary-stability/kim-2016-immediately-placed-implant-without-primary]] | 1차 안정성 없이도 생물학적 요소 (골밀도·피질골·치유잠재력) 보상 가능; **6개월 이상 지연부하 + 변형 수술 protocol 필요** |
+| **case-report** | [[immediate-implant/primary-stability/kim-2016-immediately-placed-implant-without-primary]] | 상악 소구치 2건: 초기고정 측정 불가 상태로 식립, 틈새 골이식+콜라겐 플러그, 10주~3개월에 보철; 보철 후 20개월·6개월 안정 (성공 증례 2건뿐) |
 
 [미검증] 예외적 케이스에 한정. 표준은 IT ≥25 Ncm 미달이면 type-2로 전환.
 
