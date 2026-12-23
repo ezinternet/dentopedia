@@ -15,7 +15,7 @@ J Prosthet Dent 2015;113(3):175-184 (Otago, NZ) — systematic review of 1006 �
 
 recommended TOC values have shifted from unachievable 2-5° taper (1960s) to a realistic 10-22° range
 
-in-mouth preparation gives higher TOC than out-of-mouth; calls for standardized cross-section-based measurement.
+recommended values are more likely to be reached outside the mouth; calls for standardized cross-section-based measurement.
 
 ## 세줄요약
 
@@ -23,7 +23,7 @@ J Prosthet Dent 2015;113(3):175-184 (Otago, NZ) — systematic review of 1006 �
 
 recommended TOC values have shifted from unachievable 2-5° taper (1960s) to a realistic 10-22° range
 
-in-mouth preparation gives higher TOC than out-of-mouth; calls for standardized cross-section-based measurement.
+recommended values are more likely to be reached outside the mouth; calls for standardized cross-section-based measurement.
 
 ## 1. Document Information
 - Journal: Journal of Prosthetic Dentistry 2015;113(3):175-184
@@ -47,7 +47,7 @@ in-mouth preparation gives higher TOC than out-of-mouth; calls for standardized 
   - 1960s era: 2-5° (unachievable)
   - Current: 10-22° (realistic, clinically achievable)
 - TOC is the dominant preparation parameter
-- In-mouth preparations consistently exceed recommended values
+- Recommended values are more likely to be reached outside the mouth (abstract)
 - Out-of-mouth (e.g. on extracted teeth, typodont) closer to recommendation
 
 ## 5. Limitations and Future Work
