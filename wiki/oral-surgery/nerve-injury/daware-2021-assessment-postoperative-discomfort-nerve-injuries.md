@@ -35,8 +35,8 @@ This prospective clinical study by Daware et al. evaluates the incidence of post
 
 ## Key Contributions
 
-* **Neurological Injury Quantitation**: Identifies a 2.45% (reported as 2%) incidence of temporary lingual nerve injury (4 out of 163 patients) associated with surgical third molar extractions. Crucially, all affected patients fully recovered tactile and nociceptive function within 12 weeks, confirming a neuropraxia or low-grade axonotmesis injury mechanism.
-* **Absence of IANI**: Documents 0% incidence of inferior alveolar nerve injury (IANI) in this sample, supporting the safety of standard bone removal and tooth sectioning techniques.
+* **Neurological Injury Quantitation**: Identifies a 2.45% (reported as 2%) incidence of temporary lingual nerve injury (4 out of 163 patients) associated with surgical third molar extractions. Crucially, all affected patients fully recovered tactile and nociceptive function within 12 weeks, which fits a mild, temporary injury (the study did not classify the injury type).
+* **Absence of IANI**: Documents 0% incidence of inferior alveolar nerve injury (IANI) in this sample, which in a sample of 163 cannot exclude a low risk.
 * **Patient-Reported Pain Profiles**: Demonstrates that by postoperative day 7, 98% of patients experience either no pain (32%) or only mild pain (66%) on a Visual Analogue Scale (VAS).
 * **Mouth Opening & Swelling Benchmarks**: Establishes that surgical removal results in a statistically significant reduction in mouth opening (mean interincisal reduction of 8.067 mm) and a significant increase in facial swelling at day 7 (p < 0.001).
 
