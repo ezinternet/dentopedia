@@ -21,7 +21,7 @@ tags: [overview, zirconia, monolithic-zirconia, antagonist-wear, enamel-wear, po
 > - **리튬 디실리케이트 (Lithium Disilicate, LDS)보다 덜 마모시킨다는 근거는 없다.** Mao 2024 NMA: 자연치 대비 금속-도재 +82.5 > 지르코니아 +40.1 > LDS +5.0 µm (LDS는 자연치와 유의차 없음, [−48.2; 58.1]). León Velastegui 2022 SR+MA 선형 마모도 장석계 8.9149 > 지르코니아 0.2574 > LDS 0.0189 μm. in vitro (Lawson 2014)에서는 연마 시 0.33 vs 0.36 mm³로 대등. 위키의 기존 "Zr < LDS" 서술은 2026-12-09 교정됨.
 > - **연마 (polishing) vs 글레이즈 (glazing)**: in vitro 6편 중 5편이 연마 < 글레이즈 (Janyavula 2013, Park 2014 1.11 vs 3.07 mm³, Lawson 2014, Steiner 2024, Tachibana 2021). 기전: 얇은 글레이즈층은 수개월 내 닳아 그 아래 거친 기질이 노출된다.
 > - **반대 결과 1편**: Alfrisany 2019 — 인공 법랑질 (steatite) 대합에서 연마 0.09 vs 글레이즈 0.02 mm³. 대합재가 실제 법랑질이 아니라는 한계.
-> - **임상에서는 차이가 사라진다**: Badawy 2025 엔도크라운 (endocrown) 2년 — 연마 0.422 vs 글레이즈 0.491 mm, p=0.108 (n=20). in vivo에서 글레이즈가 닳아 수렴했을 가능성.
+> - **임상에서는 차이가 사라진다**: Badawy 2025 엔도크라운 (endocrown) 2년 — 연마 0.422 vs 글레이즈 0.491 mm³, p=0.108 (n=20). in vivo에서 글레이즈가 닳아 수렴했을 가능성.
 > - **가장 확실한 규칙 — 조정 후 반드시 재연마**: 교합 조정으로 갈린 면은 마모를 키우고 (Lawson: 조정만 한 면 > 조정+연마), **그 위에 글레이즈를 덧입혀도 회복되지 않는다** (Steiner 2024: 거친 면+글레이즈 > 연마 단독 0.4 mm³).
 > - **부피 손실 ≠ 안전**: Stawarczyk 2013 — 연마 지르코니아가 마모량은 최소 (27 μm)였지만 대합 법랑질 **균열 100%** (글레이즈 50%). 단단하고 매끈한 면은 접촉 응력을 집중시킨다는 경고 신호 (in vitro 1편).
 > - **보철 형태별 임상 데이터**: 단일 크라운 외에 인레이·날개 유지형 접착성 고정성 국소의치 (Resin-Bonded Fixed Partial Denture, RBFPD) 5년 (Bömicke 2025), 엔도크라운 2년 (Badawy 2025), 임플란트 지지 보철 12개월 (Gohil 2026: 단일 15.2 vs 3-unit 19.7 μm) — 모두 "허용 범위"이나 표본이 작다 (n=6–120).
@@ -34,7 +34,7 @@ tags: [overview, zirconia, monolithic-zirconia, antagonist-wear, enamel-wear, po
 
 Synthesis of 19 wiki pages that measured or reviewed antagonist enamel wear against zirconia (4 systematic-review tier, 6 clinical, 7 in vitro, 2 narrative reviews), plus 4 roughness-proxy papers: surface roughness of the contacting zirconia — not its hardness — is the dominant determinant of opposing enamel wear.
 
-Polished monolithic zirconia wears enamel far less than feldspathic/veneering porcelain and less than glazed zirconia in 5 of 6 in vitro studies (Park 2014: 1.11 vs 3.07 mm³), but clinically it mostly wears enamel slightly more than enamel-on-enamel (Mao 2024 clinical NMA: +40.1 µm [22.2; 58.0] vs natural teeth; Bömicke 2025: 77 vs 54 μm at 5 years; one 2-year RCT dissents for polished 5Y-TZP, Woraganjanaboon 2025: 0.042 vs 0.046 mm³, P>.05), it is not less abrasive than lithium disilicate (Mao 2024: LDS +5.0 µm, not different from enamel; León Velastegui 2022: 0.2574 vs 0.0189 μm), and the two small clinical grade comparisons conflict under identical polishing (Hussein 2026: gradient multilayer > 3Y-type, 97.2 vs 68.77 μm RMS at 12 months; Khan 2026 pilot: 3Y ≈ 5Y, P=.582), and the polish-vs-glaze gap vanished in the only clinical comparison (Badawy 2025: 0.422 vs 0.491 mm, p=0.108).
+Polished monolithic zirconia wears enamel far less than feldspathic/veneering porcelain and less than glazed zirconia in 5 of 6 in vitro studies (Park 2014: 1.11 vs 3.07 mm³), but clinically it mostly wears enamel slightly more than enamel-on-enamel (Mao 2024 clinical NMA: +40.1 µm [22.2; 58.0] vs natural teeth; Bömicke 2025: 77 vs 54 μm at 5 years; one 2-year RCT dissents for polished 5Y-TZP, Woraganjanaboon 2025: 0.042 vs 0.046 mm³, P>.05), it is not less abrasive than lithium disilicate (Mao 2024: LDS +5.0 µm, not different from enamel; León Velastegui 2022: 0.2574 vs 0.0189 μm), and the two small clinical grade comparisons conflict under identical polishing (Hussein 2026: gradient multilayer > 3Y-type, 97.2 vs 68.77 μm RMS at 12 months; Khan 2026 pilot: 3Y ≈ 5Y, P=.582), and the polish-vs-glaze gap vanished in the only clinical comparison (Badawy 2025: 0.422 vs 0.491 mm³, p=0.108).
 
 The robust clinical rule is to re-polish any ground zirconia surface with a zirconia-specific kit — glazing over a rough ground surface does not restore low wear (Steiner 2024) — while treating "low volumetric wear" cautiously given 100% antagonist enamel cracking against polished zirconia in one in vitro study (Stawarczyk 2013).
 
@@ -42,7 +42,7 @@ The robust clinical rule is to re-polish any ground zirconia surface with a zirc
 
 지르코니아 대합치 법랑질 마모를 측정·검토한 위키 페이지 19편 (SR 4, 임상 6, in vitro 7, 서술적 리뷰 2)과 거칠기 대리지표 4편 종합 — 대합치 마모를 결정하는 것은 지르코니아의 경도가 아니라 접촉 표면의 거칠기다.
 
-연마된 단일체 지르코니아는 장석계·전장 도재보다, 그리고 in vitro 6편 중 5편에서 글레이즈 지르코니아보다 대합치를 덜 마모시킨다 (Park 2014: 1.11 vs 3.07 mm³). 그러나 임상적으로는 대체로 자연치-자연치보다 약간 더 마모시키고 (Mao 2024 임상 NMA: 자연치 대비 +40.1 µm; Bömicke 2025 5년 77 vs 54 μm; 반대로 Woraganjanaboon 2025 2년 RCT는 연마 5Y-TZP가 자연치와 차이 없음), 리튬 디실리케이트보다 덜 마모시키지 않으며 (Mao 2024: LDS +5.0 µm, 자연치와 차이 없음; León Velastegui 2022), 동일 연마 조건의 등급 비교 소규모 임상시험 2편은 상충하며 (Hussein 2026: 그라디언트 다층 > 3Y 계열, 12개월 RMS 97.2 vs 68.77 μm; Khan 2026 파일럿: 3Y ≈ 5Y, P=.582), 유일한 임상 비교에서는 연마·글레이즈 차이가 사라졌다 (Badawy 2025: 0.422 vs 0.491 mm, p=0.108).
+연마된 단일체 지르코니아는 장석계·전장 도재보다, 그리고 in vitro 6편 중 5편에서 글레이즈 지르코니아보다 대합치를 덜 마모시킨다 (Park 2014: 1.11 vs 3.07 mm³). 그러나 임상적으로는 대체로 자연치-자연치보다 약간 더 마모시키고 (Mao 2024 임상 NMA: 자연치 대비 +40.1 µm; Bömicke 2025 5년 77 vs 54 μm; 반대로 Woraganjanaboon 2025 2년 RCT는 연마 5Y-TZP가 자연치와 차이 없음), 리튬 디실리케이트보다 덜 마모시키지 않으며 (Mao 2024: LDS +5.0 µm, 자연치와 차이 없음; León Velastegui 2022), 동일 연마 조건의 등급 비교 소규모 임상시험 2편은 상충하며 (Hussein 2026: 그라디언트 다층 > 3Y 계열, 12개월 RMS 97.2 vs 68.77 μm; Khan 2026 파일럿: 3Y ≈ 5Y, P=.582), 유일한 임상 비교에서는 연마·글레이즈 차이가 사라졌다 (Badawy 2025: 0.422 vs 0.491 mm³, p=0.108).
 
 확실한 임상 규칙은 "갈린 지르코니아 면은 전용 키트로 반드시 재연마" — 거친 면 위 글레이즈로는 회복되지 않는다 (Steiner 2024). 또 연마 지르코니아에서 대합 법랑질 균열 100%가 보고된 in vitro 연구 (Stawarczyk 2013)가 있어 "마모량이 적다 = 안전하다"로 읽으면 안 된다.
 
@@ -72,7 +72,7 @@ Three claims need to be kept apart, because the wiki has previously blurred them
 | Page | Evidence | Restoration | Key finding |
 |---|---|---|---|
 | [[inlay/bomicke-2025-3ytzp-inlay-enamel-wear-5year]] | prospective, n=6, 5 years | Polished 3Y-TZP inlay- or wing-retained RBFPD | Opposing enamel 77 μm vs 54 μm enamel–enamel control; significant from year 2 (p<0.05); both < 100 μm; no fracture or debonding |
-| [[dental-materials/zirconia/badawy-2025-enamel-wear-zirconia-endocrowns-2year]] | prospective, n=20, 2 years | Monolithic zirconia endocrowns, mandibular first molars | Polished 0.422 ± 0.130 mm vs glazed 0.491 ± 0.105 mm, p=0.108; 100% survival |
+| [[dental-materials/zirconia/badawy-2025-enamel-wear-zirconia-endocrowns-2year]] | prospective, n=20, 2 years | Monolithic zirconia endocrowns, mandibular first molars | Polished 0.422 ± 0.130 mm³ vs glazed 0.491 ± 0.105 mm³, p=0.108; 100% survival |
 | [[dental-materials/zirconia/hussein-2026-gradient-vs-monolithic-zirconia-antagonist-wear-rct]] | rct, n=26, 12 months | Gradient multilayer (ZirCAD Prime) vs 3Y-type monolithic (Zolid HT) molar crowns, identical occlusal polish (DIACERA rubbers + diamond paste) | Enamel RMS 97.2 ± 22.1 vs 68.77 ± 16.9 μm (p=0.0046); 6 months ns (p=0.1081 in table; abstract's 0.0119 is an internal error); crown wear ns. Product-level, not grade-level; RMS is a mean-deviation metric; crown RMS 70–90 μm suggests a measurement floor; no bruxers |
 | [[dental-materials/zirconia/khan-2026-3y-vs-5y-zirconia-antagonist-enamel-wear-pilot-rct]] | rct (pilot, split-mouth), n=11, 1 year — **abstract only** | Polished 3Y (Lava Plus) vs 5Y (Lava Esthetic) molar crowns, same EVE Diacera polish, natural-enamel control | Both > enamel–enamel (P<.001); 3Y ≈ 5Y for antagonist wear (P=.582) and crown wear (P=.64). Abstract CIs (−12.17 to 21.94) span zero despite P<.001 and give no means or units — internally inconsistent; contradicts Hussein 2026 |
 | [[dental-materials/zirconia/woraganjanaboon-2025-5y-tzp-vs-lds-antagonist-enamel-wear-rct]] | rct, n=24 (12 per arm), 2 years — **abstract only** | Polished 5Y-TZP (Lava Esthetic) vs polished LDS (IPS e.max CAD) first-molar crowns; contralateral enamel–enamel control | Antagonist volume loss = control for both: zirconia 0.042 ± 0.005 vs 0.046 ± 0.004 mm³, LDS 0.048 ± 0.006 vs 0.050 ± 0.005 mm³ (P>.05); roughness unrelated to wear. Maximum vertical loss measured but not given in the abstract; polishing kit not stated; dropouts not stated |
@@ -146,9 +146,9 @@ Physiological reference values reported in Shah 2024: about 29 μm/year for mola
 | Solá-Ruíz 2020 (maximum) | 6.13 μm/month | up to ~74 μm/year |
 | Mao 2024 NMA (≤24 months) | +40.1 μm above natural teeth (excess, not total) | — |
 | Hussein 2026 (12 months, RMS mean deviation) | 68.77 (3Y-type) / 97.2 μm (gradient) | ~70–100 μm/year — inflated by RMS being unsigned and a likely scan-noise floor |
-| Badawy 2025 (2 years) | 0.422–0.491 mm | ~210–245 μm/year |
+| Badawy 2025 (2 years) | 0.422–0.491 mm³ (volume) | not convertible to depth |
 
-Badawy's values are reported in mm in the original PDF (verified 2026-12-09). They are an order of magnitude above the other clinical cohorts. Most likely the measurement metrics differ, for example maximum vertical depth against mean depth, though this is not confirmed. Do not pool or directly compare Badawy's absolute values with the other studies. Its within-study polished-vs-glazed comparison remains valid.
+Badawy's values are volumetric: the abstract reports mm³ (rechecked against the held paper on 2026-12-23; this page previously read them as mm). Do not pool or directly compare them with the depth measurements of the other studies. The within-study polished-vs-glazed comparison remains valid.
 
 ## Added Evidence (2026-12-23)
 
