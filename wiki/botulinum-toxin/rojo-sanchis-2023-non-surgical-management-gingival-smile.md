@@ -16,7 +16,7 @@ tags: [gummy-smile, botulinum-toxin-a, systematic-review, meta-analysis, prisma,
 
 ## Three-line Summary
 
-PRISMA-compliant SR+MA (PROSPERO CRD42019115783; 1,250 screened → 16 included → 11 in meta-analysis) of BTX-A for gummy smile (>2 mm gingival exposure, muscular etiology), pooling prospective and one retrospective study with ROBINS-I bias appraisal and meta-regression.
+PRISMA-compliant SR+MA (PROSPERO CRD42019115783; 1,250 screened → 15 included → 11 in meta-analysis) of BTX-A for gummy smile (>2 mm gingival exposure, muscular etiology), pooling prospective and one retrospective study with ROBINS-I bias appraisal and meta-regression.
 
 Pooled random-effects estimate: BTX-A reduces gingival exposure by −3.22 mm at 2 weeks (95% CI −4.43, −2.01) and −2.70 mm at 3 months (95% CI −4.52, −0.88); the 2-week vs 3-month difference is not significant (Q=0.221, p=0.638); dose (1.25–7.5 U/side) shows no dose-response on meta-regression (p=0.78 at 2 wk), and heterogeneity is high (I² >95%).
 
@@ -24,7 +24,7 @@ Clinical implication: within the 1.25–7.5 U/side range, higher dosing is not s
 
 ## 세줄요약
 
-PRISMA 기반 SR+MA(PROSPERO CRD42019115783; 1,250편 스크리닝 → 16편 포함 → 11편 메타분석) — gummy smile(>2mm 잇몸노출, 근육성) BTX-A 치료를 ROBINS-I 편향 평가와 메타회귀 포함 분석.
+PRISMA 기반 SR+MA(PROSPERO CRD42019115783; 1,250편 스크리닝 → 15편 포함 → 11편 메타분석) — gummy smile(>2mm 잇몸노출, 근육성) BTX-A 치료를 ROBINS-I 편향 평가와 메타회귀 포함 분석.
 
 무작위 효과 메타분석: BTX-A는 2주차 잇몸노출 -3.22 mm(95% CI -4.43, -2.01), 3개월차 -2.70 mm(95% CI -4.52, -0.88); 2주-3개월 차이 NS(p=0.638); 용량(1.25–7.5 U/side) → 효과 메타회귀 NS(p=0.78, 2주); 이질성 높음(I²>95%).
 
