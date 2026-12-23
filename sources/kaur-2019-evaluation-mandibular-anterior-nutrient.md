@@ -63,7 +63,7 @@ NC는 모든 군에서 치근단 주변보다 치근 사이(interradicular)에 �
 
 ## 4. Key Results and Benchmarks
 
-- Interobserver reliability: substantial-to-near-perfect agreement (kappa 0.635-0.87 across measures), P<0.01 for all kappa tests — indicating negligible interobserver bias.
+- Interobserver reliability: the paper reports no significant interobserver bias by Cohen's kappa (P<0.01); kappa values are not in the held text.
 - NC presence by group (observer 1): Group II (DM) 187/200 = 93.5%; Group I (HT) 177/200 = 88.5%; Group III (control) 89/200 = 44.5%. HT group 1.9x controls; DM group 2.1x controls.
 - Total NC count (observer 1): Group I 394 (65.5%); Group II 356 (59.3%); Group III 138 (23%) — out of 888 total NCs across all 600 patients.
 - Both disease groups significantly exceeded controls (Chi-square, P<0.05); HT vs DM difference not significant (P>0.05).
