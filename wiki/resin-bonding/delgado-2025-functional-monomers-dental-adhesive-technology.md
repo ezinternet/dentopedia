@@ -24,7 +24,7 @@ relations:
 
 Narrative review (PubMed/Scopus/LILACS, 2005–2025) from Van Meerbeek's group mapping physico-chemical properties (MW, Log P, pKa) and bonding performance of the three key acidic functional monomers — 10-MDP, GPDM, and 4-META — across self-etch and universal adhesive systems.
 
-10-MDP (~50% of marketed adhesives) outperforms 4-META and GPDM on bond strength, hydrolytic stability, and collagen interaction via ~1.9-nm nano-layered Ca salts; 4-META is a carboxylic monomer (pKa ≈ 2.9) that hydrolyzes to 4-MET and forms more soluble, less stable Ca salts without stable collagen complexation.
+10-MDP (present in most marketed self-etch/universal adhesives) outperforms 4-META and GPDM on bond strength, hydrolytic stability, and collagen interaction via ~1.9-nm nano-layered Ca salts; 4-META is a carboxylic monomer (pKa ≈ 2.9) that hydrolyzes to 4-MET and forms more soluble, less stable Ca salts without stable collagen complexation.
 
 Monomer chemistry — not marketing — should guide adhesive selection: 10-MDP's long 10-carbon spacer + phosphate group explains its clinical superiority; only 40 wt% 4-META maintains bonding at 1 year, relevant to the Super-Bond/4-META-MMA-TBB resin family used in fragment repair.
 
@@ -32,7 +32,7 @@ Monomer chemistry — not marketing — should guide adhesive selection: 10-MDP'
 
 Van Meerbeek 그룹의 내러티브 리뷰(PubMed/Scopus/LILACS, 2005–2025): 현대 자가산부식(Self-Etch, SE) 및 유니버설 접착제의 핵심 산성 기능성 단량체(Functional Monomer, FM) 3종(10-MDP, GPDM, 4-META)의 물리화학적 특성(MW, Log P, pKa)과 결합 성능 종합.
 
-10-MDP(시판 제품의 약 50%)는 약 1.9 nm 나노층 칼슘염 형성·안정적 콜라겐 복합체로 결합력·가수분해 안정성·콜라겐 상호작용에서 4-META·GPDM 보다 우수; 4-META는 카르복실산계(pKa ≈ 2.9)로 수용액에서 4-MET로 가수분해되어 더 용해성 높은 칼슘염을 형성하며 콜라겐 안정적 복합체 형성 불가.
+10-MDP(시판 자가산부식/유니버설 접착제 대부분에 함유)는 약 1.9 nm 나노층 칼슘염 형성·안정적 콜라겐 복합체로 결합력·가수분해 안정성·콜라겐 상호작용에서 4-META·GPDM 보다 우수; 4-META는 카르복실산계(pKa ≈ 2.9)로 수용액에서 4-MET로 가수분해되어 더 용해성 높은 칼슘염을 형성하며 콜라겐 안정적 복합체 형성 불가.
 
 접착제 선택은 마케팅이 아닌 단량체 화학으로 해야 하며, 10-MDP의 10탄소 사슬+인산기 구조가 임상 우위를 설명; 4-META는 40 wt% 농도에서만 1년 접착 유지 — Super-Bond/4-META-MMA-TBB 레진을 이용한 치근파절 수복 시 임상적으로 중요한 맥락.
 
@@ -79,7 +79,7 @@ For this wiki the page's value is as the **canonical 4-META composition referenc
 
 ### 10-MDP / GPDM benchmark
 
-- **10-MDP**: ~50% of marketed adhesives; long 10-C spacer + phosphate → ~1.9-nm nano-layering, stable collagen complexation, best hydrolytic stability. Meta-analytic data (64 adhesives): 10-MDP **significantly > 4-META, 4-MET, 6-MHP, PENTA, Pyro-EMA (P<0.01)**.
+- **10-MDP**: in most marketed self-etch/universal adhesives; long 10-C spacer + phosphate → ~1.9-nm nano-layering, stable collagen complexation, best hydrolytic stability. Meta-analytic data (64 adhesives): 10-MDP **significantly > 4-META, 4-MET, 6-MHP, PENTA, Pyro-EMA (P<0.01)**.
 - **GPDM**: short spacer, hydrophilic, tends to **etch rather than adhere**; lower bonding efficacy.
 
 ## Related Papers
