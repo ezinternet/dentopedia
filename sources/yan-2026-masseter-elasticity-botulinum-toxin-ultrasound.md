@@ -13,7 +13,7 @@ category: [botulinum-toxin]
 
 ## Why Ingested
 
-처음으로 초음파 탄성영상(USE)을 이용해 BoNT-A 후 교근의 미세구조 변화(두께 vs 탄성)를 시계열로 정량화. 탄성 회복이 6개월에 기저선으로 돌아오므로 재주사 타이밍 결정에 직접 임상 적용 가능. 두께 회복과 탄성 회복이 비상관적이라는 발견은 서로 다른 회복 기전을 시사하며, [[botulinum-toxin/eberlikose-2026-botulinum-toxin-mandibular-bone-bruxism]]의 골 리모델링 연구와 보완 관계.
+초음파 탄성영상(USE)을 이용해 BoNT-A 후 교근의 미세구조 변화(두께 vs 탄성)를 시계열로 정량화. 탄성 회복이 6개월에 기저선으로 돌아오므로 재주사 시점 논의에 참고 가능(재주사 간격 자체는 검증 안 함). 두께 회복과 탄성 회복이 비상관적이라는 발견은 서로 다른 회복 기전을 시사하며, [[botulinum-toxin/eberlikose-2026-botulinum-toxin-mandibular-bone-bruxism]]의 골 리모델링 연구와 보완 관계.
 
 ## Three-line Summary
 
@@ -43,7 +43,7 @@ Abstract-only.
 
 ## 2. Key Contributions
 
-- First human study using **ultrasound elastography (USE)** to track BoNT-A-induced masseter microstructural changes over time
+- Human study using **ultrasound elastography (USE)** to track BoNT-A-induced masseter microstructural changes over time
 - Key finding: elasticity (shear wave velocity) **fully recovers to baseline by 6 months** despite only partial volume recovery (47.4%)
 - Thickness and elasticity recovery are **uncorrelated** — supports two distinct mechanisms (atrophy vs fibrosis/stiffness)
 - Clinical implication: USE elasticity can serve as objective readiness marker for re-injection timing
