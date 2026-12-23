@@ -18,7 +18,7 @@ tags: [maxillary-sinus, mucous-retention-cyst, antral-pseudocyst, dental-implant
 
 Systematic review (Anitua group, Med Oral 2021) evaluating whether maxillary sinus mucous retention cysts (MRC) and antral pseudocysts represent a risk factor for dental implants or sinus lift outcomes, synthesizing cohort studies and case series in the absence of RCTs.
 
-No clinically significant increase in implant loss or sinus lift failure was demonstrated with cyst presence; implant survival generally remained high; cyst presence was not a strong risk signal, though study heterogeneity was high.
+19 studies were included (2 cohort studies, 17 case series or reports): 182 patients, 195 sinuses and 233 implants, followed for a mean of 17.6 months, with two implant failures; the lesion was aspirated or removed in 54% and left in place in 31.5%, with no difference between approaches.
 
 Maxillary sinus MRC/pseudocysts are not an absolute contraindication to implant placement or sinus lift; a stratified, procedurally cautious approach is still required, and size- and type-specific risk data remain limited to subsequent cohort studies.
 
@@ -26,7 +26,7 @@ Maxillary sinus MRC/pseudocysts are not an absolute contraindication to implant 
 
 체계적 문헌고찰 (Systematic Review, SR, Anitua 그룹, Med Oral 2021): 상악동 점액 낭종 (Mucous Retention Cyst, MRC) 및 위낭종 (Antral Pseudocyst)이 임플란트 또는 상악동거상술 결과에 미치는 위험인자 여부를 코호트·증례 보고 합성 (RCT 없음).
 
-낭종 존재에 따른 임플란트 소실 또는 거상술 실패의 임상적으로 유의한 증가 미입증; 임플란트 생존율 일반적으로 높게 유지; 낭종 존재 자체는 강한 위험 신호 아님 — 단 연구 이질성 높음.
+포함 연구 19편(코호트 2편, 증례 17편): 182명·상악동 195개·임플란트 233개, 평균 17.6개월, 임플란트 실패 2건; 병소 흡인·제거 54%, 그대로 둔 경우 31.5%로 접근법 간 차이 없음(근거수준 4).
 
 상악동 MRC/위낭종은 임플란트 식립 또는 상악동거상술의 절대 금기가 아님; 단계적·주의적 접근 필요; 크기·유형별 위험 데이터는 이후 코호트 연구로 보완.
 
@@ -40,7 +40,7 @@ Cyst 발견 시 술자의 1차 질문 "이게 implant 위험인가?"에 대한 S
 - Outcome: implant survival, sinusitis, membrane perforation, MBL 등
 
 ## Key Findings
-- Implant survival rate는 일반적으로 높게 유지
+- 19편(코호트 2·증례 17), 182명·임플란트 233개, 평균 17.6개월, 실패 2건
 - Cyst 존재 자체가 strong risk signal 만들지 못함
 - Membrane perforation·sinusitis는 case-specific 차이
 - 결정 트리: 절대 금기 아님 → 처치 방법 선택 단계로 진입
