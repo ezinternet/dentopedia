@@ -36,7 +36,7 @@ Double-blind RCT (n=100; India; 2025–2026) comparing buffered 4% articaine (1:
 
 Pulpal success rates were equivalent (84% vs 82%, p=1.000), confirming that buffered articaine's comfort and onset advantages do not come at the cost of clinical effectiveness; prolonged soft-tissue anesthesia (159 vs 138 min, p<0.001) did not increase lip/cheek biting (12% vs 16%, p=0.773).
 
-Non-buffered lidocaine onset in children is ~1.92 min — far shorter than adult IANB (~5–8 min) due to pediatric mandibular anatomy (thinner cortex, higher porosity, shorter diffusion distance); buffered articaine reduces this further to ~1.20 min, critical for maintaining cooperation in the anxious waiting window.
+Non-buffered lidocaine onset in children is ~1.92 min [calc] — far shorter than adult IANB (~5–8 min) due to pediatric mandibular anatomy (thinner cortex, higher porosity, shorter diffusion distance); buffered articaine reduces this further to ~1.20 min, critical for maintaining cooperation in the anxious waiting window.
 
 ## 세줄요약
 
@@ -44,7 +44,7 @@ Non-buffered lidocaine onset in children is ~1.92 min — far shorter than adult
 
 치수마취 성공률 동등 (84% vs 82%, p=1.000); 연조직 지속시간은 완충 아티카인이 더 길었으나 (159 vs 138분, p<0.001) 입술/볼 깨물기 차이 없음 (12% vs 16%, p=0.773).
 
-소아에서 비완충 리도케인 발현 ~1.92분 — 성인 IANB (~5–8분)보다 훨씬 짧음 (소아 피질골 얇음·골공극 높음·확산거리 짧음); 완충 아티카인은 ~1.20분으로 단축, 불안 대기시간 최소화에 임상적으로 중요.
+소아에서 비완충 리도케인 발현 ~1.92분 [계산] — 성인 IANB (~5–8분)보다 훨씬 짧음 (소아 피질골 얇음·골공극 높음·확산거리 짧음); 완충 아티카인은 ~1.20분으로 단축, 불안 대기시간 최소화에 임상적으로 중요.
 
 ## Study Design
 
@@ -98,7 +98,7 @@ Use:  Immediately after mixing
 |---|---|---|
 | Adults healthy (IANB) | ~5.17 min | Normal cortical thickness, diffusion distance |
 | Adults SIP (IANB) | ~7.8 min | Inflamed tissue pH↓ extends ionization |
-| Children 6–12y (various) | **~1.92 min** | Thin cortex, high porosity, short diffusion distance |
+| Children 6–12y (various) | **~1.92 min [calc]** | Thin cortex, high porosity, short diffusion distance |
 | Children buffered articaine | **~1.20 min** | pH optimization + superior articaine pharmacokinetics |
 
 Sources: Panya 2025 ([[panya-2025-lidocaine-mepivacaine-ianb-comparison-rct]]), Chakraborty 2025 ([[chakraborty-2025-articaine-lidocaine-sip-ianb-onset]]), this study.
