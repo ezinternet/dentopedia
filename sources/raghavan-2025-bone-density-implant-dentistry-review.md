@@ -11,26 +11,33 @@ source_collection: external
 
 ## Three-line Summary
 
-Narrative review of bone density classification (Misch D1–D4,
+Narrative review of the Misch bone density classes (D1–D4, plus D5 for immature bone), where they occur in the jaws, and how density affects bone-to-implant contact, stress transfer and treatment planning.
 
-Lekholm-Zarb), measurement methods (CBCT HU), and clinical implications
+Initial bone-to-implant contact is given as over 85% in the dense anterior mandible (D1), 65–75% in D2, 40–50% in D3 and below 30% in D4; softer bone carries higher crestal stress and is found mainly in the posterior maxilla.
 
-for implant treatment planning, surgical technique, and loading protocols.
+For softer bone the authors advise wider and longer implants, more and deeper threads, a rougher surface, longer healing and progressive loading; density should be judged from CT and tactile sense, because periapical and panoramic radiographs are not accurate for it.
 
 ## 세줄요약
 
-Narrative review of bone density classification (Misch D1–D4,
+서술적 고찰 (Narrative Review) — Misch 골밀도 분류(D1–D4, 미성숙골 D5)와 악골 내 분포, 골밀도가 골-임플란트 접촉률 (Bone-to-Implant Contact, BIC)·응력 전달·치료계획에 미치는 영향 정리.
 
-Lekholm-Zarb), measurement methods (CBCT HU), and 임상적 (Clinical) implications
+초기 BIC는 하악 전치부 치밀골(D1) 85% 초과, D2 65–75%, D3 40–50%, D4 30% 미만으로 제시; 무른 골일수록 치조정 응력이 크고 주로 상악 구치부에 분포.
 
-for implant treatment planning, 외과적 (Surgical) technique, and loading protocols.
+무른 골에는 더 넓고 긴 임플란트, 더 많고 깊은 나사산, 거친 표면, 긴 치유기간, 점진적 부하를 권고; 치근단·파노라마 사진은 골밀도 평가에 부정확하므로 CT와 촉각으로 판단.
 
 ## 1. Document Information
 - **Journal**: International Journal of Research in Medical Sciences 2025; 13(9):3904–3907
 - **Study type**: Narrative review
 
 ## 2. Key Contributions
-- Concise review of Misch D1–D4 and Lekholm-Zarb bone quality classification systems
-- CBCT Hounsfield unit (HU) thresholds for bone density assessment
-- Clinical protocol adaptations: undersized drilling in D3/D4, modified loading in poor bone
-- Consolidates practical guidelines for implant planning based on bone density
+| Class | Description | Initial BIC |
+|---|---|---|
+| D1 | Dense cortical bone, mainly anterior mandible | >85% |
+| D2 | Thick cortical with coarse trabecular bone | 65–75% |
+| D3 | Thin cortical with fine trabecular bone | 40–50% |
+| D4 | Little or no cortical bone, fine trabecular; mainly posterior maxilla | <30% |
+| D5 | Very soft, immature bone (e.g. developing graft sites) | not given |
+
+- Stress: at similar loads, crestal strain is greatest in D4 and reaches further down the implant.
+- Implant length matters less than design and width for crestal bone loss, but D4 bone benefits from relatively longer implants.
+- **Not in this review**: Hounsfield-unit cut-offs, undersized drilling and osseodensification. The Misch HU ranges (D1 >1250 … D4 150–350, D5 <150) are quoted in [[implants/isq/turkyilmaz-2008-bone-density-implant-stability-success]].
