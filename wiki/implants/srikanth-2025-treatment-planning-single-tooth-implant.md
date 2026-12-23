@@ -127,7 +127,7 @@ Narrative review / clinical guide with no systematic-search component. Databases
 
 ## Related Papers
 
-- [[implants/raghavan-2025-bone-density-implant-dentistry-review]] — independent narrative review of the same Misch D1–D4 density framework and CBCT Hounsfield thresholds; both papers agree that density drives drilling/loading modification, but this one adds the per-region dimensions and safety margins Raghavan omits.
+- [[implants/raghavan-2025-bone-density-implant-dentistry-review]] — independent narrative review of the same Misch D1–D4 density framework (without Hounsfield thresholds); both papers agree that density should change implant choice and loading, but this one adds the per-region dimensions and safety margins Raghavan omits.
 - [[implants/joshi-2025-implant-tooth-proximity-sr-ma]] — SR+MA that supplies the pooled evidence (pulpal/periapical damage in 20–25% of contact cases, ITD ≥1.5 mm) underlying this paper's fixed implant-to-root clearance rule.
 - [[implants/loading-protocol/zhou-2021-placement-loading-protocols-single-implants-sr]] — ITI Group 2 systematic review computing weighted survival by site × placement × loading; this paper extends that matrix with the anatomic, dimensional, and occlusal criteria that determine which protocol fits each site.
 - [[implants/chrcanovic-2014-flapless-vs-conventional-implant-surgery-ma]] — flapless-vs-flap meta-analysis reporting ~75% higher relative failure with flapless surgery; read alongside this paper's Table 7, which lists flapless advantages without that risk signal.
