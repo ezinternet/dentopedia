@@ -19,15 +19,15 @@ RCT (n=30, 1 yr): OSFE with BCP (HA30:TCP70) shows no significant advantage over
 
 BCP group had higher marginal bone change.
 
-(incomplete)
+Only 20 implants (10 per group) remained for the 1-year analysis, so the comparison is small.
 
 ## 세줄요약
 
 RCT(30임플란트, 1년): OSFE+BCP(HA30:TCP70)는 무이식 OSFE 대비 ISQ(p=0.56)·생존율·CBCT 골이득에서 유의미한 이점 없음;
 
-BCP 군에서 오히려 MMBC 높음.
+BCP 군에서 오히려 변연골 변화량 (MMBC) 높음.
 
-(incomplete)
+1년 분석에는 20개(군당 10개)만 남아 비교 규모가 작음.
 
 ## 1. Document Information
 - **Journal**: Clinical Oral Investigations 2024;28:342
@@ -57,7 +57,7 @@ BCP 군에서 오히려 MMBC 높음.
 
 ## 4. Key Results and Benchmarks
 - **ISQ mean** at 1 yr: 79.18±3.43 overall (BCP: 78.72±3.46; no-graft: 79.65±3.52); p=0.56 (NS)
-- **Survival**: BCP=13/15 (2 failures); no-graft=14/15 (1 failure); no statistical difference
+- **Survival**: 2 failures in the BCP group, 1 in the graftless group; 20 implants (10 per group) in the 1-year analysis
 - **MMBC**: no-graft group significantly lower at 6, 9, 12mo (p<0.05) — BCP group showed MORE marginal bone change
 - **ESBG-CT / ESBG-2D**: between-group differences not significant
 - **Conclusion**: BCP provides no extraordinary benefit; OSFE without grafting preferred clinically
