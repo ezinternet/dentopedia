@@ -63,7 +63,7 @@ Inlay/onlay 카테고리 wiki 13편을 합쳐 4축으로 정리: ①장기 임�
 | Spine paper | Evidence | Key finding |
 |---|---|---|
 | [[inlay/malament-2021-lithium-disilicate-partial-coverage-109year]] | retrospective (n=551, 10.9y) | LiDiSi 인레이/온레이 10년 95.6%, 인레이 93.9% < 온레이 98.3%, 대구치 위험↑ |
-| [[inlay/lempel-2023-lithium-disilicate-vs-resin-composite-7year]] | retrospective (n=91, 7.8y) | LiDiSi 96.8% vs 간접 RBC 84.9%, 연간실패율 5배 차이; 15년 RBC 60% |
+| [[inlay/lempel-2023-lithium-disilicate-vs-resin-composite-7year]] | retrospective (91명·198개, 7.8y) | LiDiSi 96.8% vs 간접 RBC 84.9%, 연간실패율 5배 차이; 15년 RBC 60% |
 | [[inlay/abdulrahman-2021-lithium-disilicate-clinical-success-retrospective]] | retrospective (n=87,203, 5y) | e.max CEREC — 인레이/온레이 99.4%, 베니어 98.6%, FPD 52.9% |
 | [[inlay/bresser-2023-intracoronal-restorations-longevity-sr-ma]] | sr+ma (12편, 1-7y) | 4재료 비교 — 간접 RBC 실패율↑, 금·LiDiSi 우위, 루사이트 양호 |
 | [[inlay/fan-2021-inlay-onlay-overlay-long-term-sr-ma]] | sr+ma | 5년: 레진 91% / 세라믹 89%; 10년: 세라믹 89%로 장기 안정 |
