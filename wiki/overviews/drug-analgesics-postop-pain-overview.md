@@ -186,7 +186,7 @@ The NSAID safety checks before prescribing are summarized here; the full evidenc
 |---|---|---|---|
 | **단순 발치** | — | Ibuprofen 400 / APAP 1000 alternate q4h × 48h | Opioid X (**ADA 2024 반대 권고**) |
 | **매복 third molar(외과 발치)** | **NSAID-preemptive 약함**(Costa 2015) — 권고 안 함; 대신 **술전 Dexamethasone 4mg IM 1회**(Tamgadge 2025, 항염 목적) 권장 | Ibuprofen 400 / APAP 1000 alternate × day 3; 불충분 시에만 APAP + opioid 2선(≤3일, ADA 2024) | Preop은 NSAID가 아닌 항염 목적 corticosteroid |
-| **임플란트** | Ibuprofen 400 술전 30–60min (Gousias 2025) | **APAP 1000 단독 우선** or Ibuprofen 400 단기(운영값 ≤48h — 보수적 기준, 시험된 임계값 아님) + APAP; 인체 근거는 7일까지 무영향(과소검정) → NSAID 7일 초과 자제 | COX-2 selective 회피(Etikala 2019); 비선택적도 조기 실패 연관 신호(Chatzopoulos 2025, 후향, 인과 미확정) |
+| **임플란트** | Ibuprofen 400 술전 30–60min (운영값; 선제 진통 효과는 술후 8시간까지, Gousias 2025) | **APAP 1000 단독 우선** or Ibuprofen 400 단기(운영값 ≤48h — 보수적 기준, 시험된 임계값 아님) + APAP; 인체 근거는 7일까지 무영향(과소검정) → NSAID 7일 초과 자제 | COX-2 selective 회피(Etikala 2019); 비선택적도 조기 실패 연관 신호(Chatzopoulos 2025, 후향, 인과 미확정) |
 | **치주 수술** | Ibuprofen 400 술전 30–60min | 동상; 복합/성형 수술(GBR·연조직)은 SAID(dexamethasone) 고려 | NSAID 초기·SAID 48h 우위 (Abusamak 2025) |
 | **치통 잠정관리** (확정 Tx 즉시 불가) | 내원 중 단시간 국소마취제 + 선택적 benzocaine 10–20% | NSAID ± APAP 1선 → 불충분 시 APAP + opioid 2선 (2–3일 내 의뢰 bridge, ADA 2024 Scenario B) | just-in-case 처방 금지; 12–17세 극도 주의 |
 | **근관치료 (술전 통증)** | Ibuprofen 600 (Smith 2017) | Ibuprofen 600 / APAP 1000 alternate × 2–3일; **6–8h 급성엔 Diclofenac+APAP·Ketorolac, 24h 지속엔 Naproxen·Novafen** (Kelidari·Ping 2026) | Diclofenac K 대안; Ketorolac IN(Sprix) 비침습 옵션 |
@@ -218,7 +218,7 @@ Metamizole (a pyrazolone) was the single most common cause of SJS/TEN in a 17-ye
 | Opioid 비-opioid 대비 우월하지 않음 | 강함 (RCT n=1,815, SR-MA) | Feldman 2024, Watson 2022 |
 | Alternate > Concurrent 투약 | 중간 (RCT n=56) | Gaballah 2025 |
 | Third molar preemptive 효과 약함 | 중간 (Meta n=420) | Costa 2015 |
-| 치주·임플란트 preemptive 효과 있음 | 중간 (SR-MA 18 RCT) | Gousias 2025 |
+| 치주·임플란트 preemptive 효과 있음 | 중간 (SR 18 RCT, MA 7편; 술후 8시간까지) | Gousias 2025 |
 | 술전 Dexamethasone 4mg이 third molar 통증·부종·개구 개선 | 중간 (split-mouth RCT n=60) | Tamgadge 2025 |
 | Endo 단회 진통은 시간대 의존 (6–8h Diclofenac+APAP > 24h Naproxen/Novafen) | 중간-강함 (NMA n=347) | Kelidari 2026 |
 | Ketorolac이 endo 6h 통증·rescue(RR 0.50) 우수, 12–24h 소실 | 강함 (SR-MA 7 RCT) | Ping 2026 |
