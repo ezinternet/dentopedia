@@ -65,7 +65,7 @@ tags: [navigation, category-index, implants]
 | [[fish-2000-mandibular-bone-growth-hydroxyapatite-subperiosteal-case|Mandibular bone growth induced by a hydroxylapatite-coated subperiosteal implant: a case report]] |
 | [[gallucci-2026-current-state-of-evidence-for|Current State of Evidence for Implant Placement and Loading in Partially Edentulous Patients: A Systematic Review.]] |
 | [[gaviria-2014-current-trends-dental-implants-review|Current trends in dental implants]] |
-| [[gehrke-2024-implant-dentistry-review-2024|Contemporary aspects of implant dentistry: a narrative review]] |
+| [[gehrke-2024-implant-dentistry-review-2024|A systematic review of factors impacting intraoral scanning accuracy in implant dentistry with emphasis on scan bodies]] |
 | [[gehrke-2026-influence-reduced-cortical-bone-compression|Influence of Reduced Cortical Bone Compression by Implant Macrogeometry on Peri-Implant Bone Healing: An In Vitro and In Vivo Experimental Study]] |
 | [[hussein-2019-thread-depth-implant-shape-stress-mandible-fea|Thread Depth and Implant Shape on Stress Distribution in the Mandible: A Finite Element Analysis]] |
 | [[irandoust-2020-interplay-bone-healing-remodeling-dental|The interplay between bone healing and remodeling around dental implants]] |
