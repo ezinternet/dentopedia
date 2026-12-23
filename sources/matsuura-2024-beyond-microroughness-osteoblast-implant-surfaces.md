@@ -96,4 +96,4 @@ UV-PF는 표면 형태와 무관하게(Surface-agnostic) 적용 가능해 나노
 - Nanonodular texturing: TiO₂ sputter deposition creating nano-nodules on microrough Ti, converting knife-edges to soft-edges
 - Meso-scale texturing: surface texturing at length scales between micro (0.5–5 µm) and macro (>10 µm)
 - Hydrocarbon pellicle: carbon-containing contamination layer on stored titanium (biological aging)
-- BIC plateau: observed clinical BIC of 45–65%; below the theoretical 100%
+- BIC plateau: reported BIC of 45% ± 16% or 50–75%; below the theoretical 100%
