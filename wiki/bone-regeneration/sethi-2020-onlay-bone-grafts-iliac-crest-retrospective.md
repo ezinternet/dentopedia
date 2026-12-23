@@ -27,12 +27,12 @@ Iliac crest onlay grafts remain viable for large jaw defects where intraoral sou
 줄3: 장골능 피개골이식은 구강내 공여부로 불충분한 대형 치조골 결손에서 장기적 임플란트 생존이 수용 가능하나, 추적 소실률 31.8%와 단일기관 후향 설계가 한계다.
 
 ## Summary
-This retrospective analysis reports the largest single-center series of iliac crest onlay grafts for jaw reconstruction prior to implant placement, spanning 25 years (1992–2017) with a mean follow-up of 109 months. Among 173 consecutive patients receiving 190 block grafts, 869 implants were placed 3 months post-grafting. The overall Kaplan-Meier survival estimate of 95% ± 2.7% remained above 92.3% at 200 months, though it dropped to 82% at 250 months with only 22 implants still under observation. Donor-site morbidity was remarkably low, with seroma (11/173) as the only reported complication and all patients returning to normal function. These long-term figures directly reinforce the ICG arm of the McKenna 2022 SR+MA, which pooled data showing ICG survival rates of 88.8% at 120 months — consistent with Sethi's trajectory.
+This retrospective analysis reports a single-center series of iliac crest onlay grafts for jaw reconstruction prior to implant placement, spanning 25 years (1992–2017) with a mean follow-up of 109 months. Among 173 consecutive patients receiving 190 block grafts, 869 implants were placed 3 months post-grafting. The overall Kaplan-Meier survival estimate of 95% ± 2.7% remained above 92.3% at 200 months, though it dropped to 82% at 250 months with only 22 implants still under observation. Donor-site morbidity was remarkably low, with seroma (11/173) as the only reported complication and all patients returning to normal function. These long-term figures directly reinforce the ICG arm of the McKenna 2022 SR+MA, which pooled data showing ICG survival rates of 88.8% at 120 months — consistent with Sethi's trajectory.
 
 ## Key Contributions
-- Largest single-center ICG cohort with up to 23-year follow-up (mean 109 months)
+- Single-center ICG cohort with up to 23-year follow-up (mean 109 months)
 - Kaplan-Meier survival curves stratified by Cawood-Howell deficiency class (IV, V, VI)
-- Quantified donor-site morbidity: seroma only; gait disturbance and sensory loss not reported
+- Quantified donor-site morbidity: seroma only; the paper does not mention gait disturbance or sensory loss, so their absence cannot be assumed
 - Graft failure rate before implant placement: 1% (2/190)
 - Concurrent procedures (sinus augmentation, nerve lateralization) documented without survival compromise
 
