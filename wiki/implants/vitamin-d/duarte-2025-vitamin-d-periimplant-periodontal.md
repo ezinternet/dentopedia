@@ -47,7 +47,7 @@ Vitamin D deficiency affects more than 1 billion individuals globally, with asso
 ### Dose-Response (U-curve — critical finding)
 - Serum vitamin D **deficient/insufficient** → lower implant survival, greater MBL (Tabrizi 2022, Mahendra 2025)
 - Serum vitamin D **>70 ng/mL (hypervitaminosis)** → 21.1-fold increased peri-implant bone loss risk vs intermediate (Cheng 2024)
-- Optimal range: intermediate serum levels (likely 30–60 ng/mL range, though not explicitly defined)
+- Optimal range: intermediate serum levels; the paper does not define a range
 
 ## Key Findings — Periodontal
 
