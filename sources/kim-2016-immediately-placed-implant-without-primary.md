@@ -14,82 +14,38 @@ tags: [immediate-implant-placement, primary-stability, extraction-socket, osseoi
 ---
 
 ## Three-line Summary
-
-Case report and literature review of
-
-successfully osseointegrated implants placed immediately in
-
-extraction sockets despite lack of primary stability.
+Two-case report with literature review: maxillary left second premolars in women aged 26 and 34, extracted for caries-related crown fracture and replaced immediately without any measurable primary stability.
+Implants (4.0×11.5 mm and 4.5×8.5 mm, TS3, Osstem) were seated without drilling or incision, with gap grafting and a collagen plug; abutments were tightened to 30 Ncm at 3 months and 10 weeks, and both prostheses were stable at 20 and 6 months after restoration.
+The authors conclude that lack of primary stability alone need not mean failure in a well-selected premolar socket; two successful cases cannot give a failure rate.
 
 ## 세줄요약
+증례 2건과 문헌 고찰: 우식성 치관 파절로 상악 좌측 제2소구치를 발치한 26세·34세 여성에서 초기고정을 측정할 수 없는 상태로 즉시 식립.
+드릴링·절개 없이 식립하고 틈에 골이식과 콜라겐 플러그 적용; 지대주는 각각 3개월·10주에 30 Ncm으로 체결했고, 보철 후 20개월·6개월까지 안정적.
+형태가 적합한 소구치 발치와라면 초기고정이 없다는 이유만으로 실패를 단정할 필요는 없다는 결론; 성공 증례 2건이므로 실패율은 알 수 없음.
 
-Case report and literature review of
+## Summary
+The authors describe two implants placed directly into premolar sockets without drilling. Insertion torque could not be measured in either case. In case 1 fixation was only enough to connect the healing screw lightly, and the sinus was pneumatized to near mid-root distally; the patient declined sinus elevation.
 
-successfully osseointegrated implants placed immediately in
+## Results
+| | Case 1 | Case 2 |
+|---|---|---|
+| Patient, site | 26 F, maxillary left second premolar | 34 F, maxillary left second premolar |
+| Implant | 4.0×11.5 mm | 4.5×8.5 mm |
+| Drilling / flap | None / none | None / none |
+| Gap | Bone graft + collagen plug, gingiva sutured | Bone graft + collagen plug, no suture |
+| Abutment | 3 months, 30 Ncm | Restoration started at 10 weeks, 30 Ncm |
+| Follow-up after restoration | 20 months | 6 months |
 
-extraction sockets despite lack of primary stability.
+## Authors' Case-Selection Points
+- Premolar roots resemble the implant body, so micromotion may be low even without primary stability.
+- Maxillary anterior sites are less suitable: following the socket can lead to labial bone resorption and a poor esthetic result.
+- The paper notes that the 2004 consensus advised against immediate placement when primary stability cannot be obtained.
 
-## 1. Document Information
-- **Type**: Clinical case report with literature review
-- **Institution**: Inje University Sanggye Paik Hospital, Department of Oral & Maxillofacial Surgery
-- **Journal**: Journal of Dental Implant Research
-- **Volume**: 35, No. 1
-- **Year**: 2016
-- **Pages**: 17-21
-- **Clinical Scenario**: Immediate implant placement where mechanical stability difficult to achieve
+## Limitations
+- Two selected successes, no control group, short follow-up in case 2.
+- The paper does not set a minimum healing time; restoration began at about 10 weeks to 3 months.
 
-## 2. Key Contributions
-- Challenges paradigm that primary stability absolutely required for successful osseointegration
-- Documents successful healing in immediate placement without rigid primary stability
-- Discusses biological factors that can compensate for mechanical deficiency
-- Provides clinical management strategy for compromised extraction socket situations
-- Expands treatment options when optimal primary stability cannot be achieved
+> Corrected 2026-12-23 against the held original: the previous page omitted both cases and stated that loading after 6+ months was essential, which the paper does not say.
 
-## 3. Methodology and Architecture
-- **Case Presentation**: Single or multiple clinical cases
-- **Clinical Variables**:
-  - Extraction socket characteristics (bone volume, cortical plate integrity)
-  - Implant design features (diameter, length, thread pitch)
-  - Insertion torque values
-  - Stability assessment methods
-- **Follow-up Evaluation**:
-  - Clinical healing progression
-  - Radiographic osseointegration evidence
-  - Functional outcomes
-  - Implant survival confirmation
-- **Literature Review**: Supporting evidence from immediate implant research
-
-## 4. Key Results and Findings
-- Implants placed immediately after extraction achieve osseointegration despite low primary stability
-- Healing timeline may extend compared to conventional delayed placement
-- Bone remodeling and resorption patterns documented
-- Clinical success achieved through modified loading protocols (delayed loading)
-- Radiographic evidence confirms bone apposition and implant integration
-
-## 5. Clinical Implications
-- Immediate placement can be attempted even when primary stability suboptimal
-- Modified treatment approach required: delayed loading protocol essential
-- Careful case selection critical (avoid severe compromising factors)
-- Surgical technique modifications may enhance soft tissue adaptation
-- Shorter treatment timeline benefits despite extended implant healing phase
-- Patient satisfaction remains high due to esthetic and functional outcomes
-
-## 6. Limitations and Future Work
-- Small sample size in single case report
-- Long-term follow-up outcomes require extended observation
-- Biological response variables not fully controlled in clinical setting
-- Need for prospective studies comparing immediate placement with/without primary stability
-- Definition and measurement of "primary stability" varies—inconsistent terminology
-
-## 7. Glossary
-- **Immediate implant placement (즉시 식립)**: Implant insertion at time of tooth extraction
-- **Primary stability (초기고정)**: Mechanical stability from implant-bone friction at insertion
-- **Extraction socket (발치와)**: Alveolar bone defect following tooth removal
-- **Osseointegration (골유착)**: Direct bone-implant contact formation
-- **Delayed loading**: Implant loading deferred until biological integration mature
-
-## Related Work
-- Extraction socket anatomy and healing
-- Delayed implant placement in healed sockets
-- Bone remodeling after tooth extraction
-- Early vs. delayed loading protocols
+## Why Ingested
+→ [[immediate-implant/primary-stability/kim-2016-immediately-placed-implant-without-primary]]
