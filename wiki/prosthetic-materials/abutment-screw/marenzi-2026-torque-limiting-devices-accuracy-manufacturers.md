@@ -19,7 +19,7 @@ In vitro study (3 manufacturers' mechanical torque-limiting devices, n=5 wrenche
 
 All wrenches under-delivered torque by 11–29.3%; wrench A (Biotech Dental, 5° taper) was significantly more accurate than B and C; at 25 Ncm, all manufacturers achieved zero microgap at the implant-abutment interface; at 20 Ncm, group A showed smaller gaps than B and C.
 
-25 Ncm is a safe clinical threshold that abolishes microgap despite systematic torque under-delivery; taper angle interacts with delivered torque at borderline settings, suggesting connection geometry matters when wrench accuracy is uncertain.
+In this bench study a 25 Ncm setting left no visible microgap despite torque under-delivery; it is not a tested clinical threshold; taper angle interacts with delivered torque at borderline settings, suggesting connection geometry matters when wrench accuracy is uncertain.
 
 ## 세줄요약
 
@@ -27,7 +27,7 @@ All wrenches under-delivered torque by 11–29.3%; wrench A (Biotech Dental, 5°
 
 모든 렌치 설정값 대비 11–29.3% 낮은 토크 전달; 렌치 A(5° 테이퍼)가 B·C보다 유의미하게 정확; 25 Ncm 설정 시 전 제조사 임플란트-어버트먼트 계면 미세간극(Microgap) 없음; 20 Ncm에서는 그룹 A가 B·C보다 간극 작음.
 
-25 Ncm은 체계적 토크 과소전달에도 미세간극을 없애는 안전한 임상 기준값; 경계 설정 시 연결부 테이퍼 각도가 계면 품질에 영향을 미침.
+이 실험에서는 25 Ncm 설정이면 토크가 덜 전달돼도 미세간극이 보이지 않았으나 임상에서 검증된 기준값은 아님; 경계 설정 시 연결부 테이퍼 각도가 계면 품질에 영향을 미침.
 
 ## Summary
 
