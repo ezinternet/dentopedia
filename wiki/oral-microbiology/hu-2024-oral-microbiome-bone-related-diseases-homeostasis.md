@@ -38,7 +38,7 @@ RA: P. gingivalis PAD → 시트룰린화(citrullination) → 항-CCP 항체; �
 
 The "homeostatic medicine" framework conceptualizes disease as the failure of regulatory systems to maintain physiological equilibrium. Applied to the oral-bone axis: a healthy oral microbiome supports local periodontal homeostasis; dysbiosis disrupts this, and through bacteremia, systemic inflammation, gut-axis effects, and immune cross-reactivity, disrupts homeostasis in remote skeletal tissues.
 
-This 2024 review from Southern Medical University provides the most detailed organ-specific mapping of oral microbiome → bone disease pathways, complementing [[oral-microbiology/rajasekaran-2024-oral-microbiome-systemic-health-review]] (broader systemic disease coverage) with bone-focused mechanistic depth.
+This 2024 review from Southern Medical University provides an organ-specific mapping of oral microbiome → bone disease pathways, complementing [[oral-microbiology/rajasekaran-2024-oral-microbiome-systemic-health-review]] (broader systemic disease coverage) with bone-focused mechanistic depth.
 
 ## Pathogenic Routes by Disease
 
