@@ -38,7 +38,7 @@ This prospective randomized clinical trial evaluated CAD-CAM ultrathin occlusal 
 
 ## Key Contributions
 
-- Provides the first medium-term RCT data (up to 3 years) directly comparing CAD-CAM ceramic vs composite resin ultrathin occlusal veneers in dental erosion patients.
+- Provides RCT data (up to 3 years) directly comparing CAD-CAM ceramic vs composite resin ultrathin occlusal veneers in dental erosion patients.
 - Demonstrates that the ultrathin occlusal veneer approach is clinically viable: zero complete failures across both groups at 3 years.
 - Highlights a clinically meaningful but statistically non-significant 15-percentage-point survival gap favoring ceramic — study was likely underpowered.
 - Quantifies significantly greater surface degradation in CAD-CAM composite resin (Lava Ultimate) vs ceramic (e.max CAD), raising long-term durability concerns.
