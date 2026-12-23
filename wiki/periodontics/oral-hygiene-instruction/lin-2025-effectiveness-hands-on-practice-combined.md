@@ -28,7 +28,7 @@ Single-centre RCT (Xiamen, China; n=120 randomized, 113 analysed [57 vs 56]; ado
 
 At 3-month follow-up the intervention group had lower plaque index (1.0 vs 1.7; difference -0.7, 95% CI -0.9 to -0.5) and gingival index (0.9 vs 1.5; difference -0.6), higher knowledge scores (17.9 vs 13.8) and lower OHIP-14 (10.8 vs 16.8), all P<0.001, with baseline plaque/gingival indices balanced (2.1 vs 2.0; 1.8 vs 1.7).
 
-The bundled package is confounded with roughly six times more contact time (about 180 vs 30 min) and is unblinded for participants, follow-up is only 3 months, and several reporting features (see Limitations) warrant cautious weighting; treat as supportive, low-certainty evidence that structured practice-based education beats a single verbal session.
+The bundled package is confounded with roughly six times more contact time (about 180 [calc] vs 30 min) and is unblinded for participants, follow-up is only 3 months, and several reporting features (see Limitations) warrant cautious weighting; treat as supportive, low-certainty evidence that structured practice-based education beats a single verbal session.
 
 ## 세줄요약
 
@@ -36,7 +36,7 @@ The bundled package is confounded with roughly six times more contact time (abou
 
 3개월 추적에서 중재군이 치태지수 (Plaque Index, PI) 1.0 vs 1.7 (차이 −0.7, 95% CI −0.9 ~ −0.5), 치은지수 (Gingival Index, GI) 0.9 vs 1.5, 지식점수 17.9 vs 13.8, 구강건강영향지수 (OHIP-14) 10.8 vs 16.8로 모두 유리 (P<0.001); 기저 PI/GI는 균형 (2.1 vs 2.0; 1.8 vs 1.7).
 
-패키지 효과가 접촉시간 (약 180분 vs 30분)과 뒤섞여 있고 참가자 눈가림이 불가하며 추적이 3개월뿐이고 보고상 의문점이 있어, 구조화된 실습형 교육이 1회 구두설명보다 낫다는 낮은 확실성의 지지 근거로만 가중할 것.
+패키지 효과가 접촉시간 (약 180분 [계산] vs 30분)과 뒤섞여 있고 참가자 눈가림이 불가하며 추적이 3개월뿐이고 보고상 의문점이 있어, 구조화된 실습형 교육이 1회 구두설명보다 낫다는 낮은 확실성의 지지 근거로만 가중할 것.
 
 ## Summary
 This single-centre Chinese RCT randomized 120 adolescents (12–18 y) in fixed orthodontic treatment to a three-session programme (custom app, instructional videos, typodont hands-on practice with plaque-disclosing feedback) or one 30-min verbal session plus pamphlet. Among 113 analysed, the intervention group had lower plaque (1.0 vs 1.7) and gingival (0.9 vs 1.5) indices, higher knowledge and lower OHIP-14 at 3 months (all P<0.001). Because the arms differ in contact time by roughly sixfold and no arm isolates a single component, the result supports "more structured, practice-based education" rather than proving a specific hands-on-plus-multimedia synergy. Reporting oddities (ethics number date, "simulation experiment data" statement, very large effect sizes) argue for cautious weighting.
@@ -59,7 +59,7 @@ Parallel RCT; stratified computer-generated randomization with sealed envelopes;
 Baseline PI 2.1 vs 2.0 and GI 1.8 vs 1.7. Self-reported brushing at least twice daily 89.5% vs 62.5%; daily interdental aid use 77.2% vs 42.9%. Satisfaction 93%; no age/gender interaction; no adverse events.
 
 ## Limitations
-Contact time confounded with format (about 180 vs 30 min); unblinded participants; 3-month horizon; single centre; self-reported behaviours; no registration number given and ethics approval number that appears to postdate the stated enrolment window; data statement mentions "simulation experiment data".
+Contact time confounded with format (about 180 [calc] vs 30 min); unblinded participants; 3-month horizon; single centre; self-reported behaviours; no registration number given and ethics approval number that appears to postdate the stated enrolment window; data statement mentions "simulation experiment data".
 
 ## Related Papers
 - [[periodontics/oral-hygiene-instruction/choi-2017-dental-plaque-control-oral-hygiene-education-korea-sr]] — reinforces: that SR found disclosing-agent-based instruction beat verbal/model education alone; this trial's plaque-disclosing typodont practice fits the same direction (different population, design and dose).
