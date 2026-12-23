@@ -1,9 +1,9 @@
 ---
-title: "Socket shield technique vs conventional immediate implant placement: review of treatment outcomes"
+title: "Socket shield technique: An unconventional method for immediate implant placement – A review"
 authors: Ankit Sharma, Komal Maheshwari, Bhawana Tiwari, Dwarakananda Naik
 year: 2022
-doi: 10.4103/njms.NJMS_xx_xx
-journal: National Journal of Maxillofacial Surgery 13(Suppl 1):S24-S31
+doi: 10.4103/njms.NJMS_53_20
+journal: National Journal of Maxillofacial Surgery 13(Suppl 1):S24-S35
 category: [immediate-implant/socket-shield]
 pdf_path: /Users/oracleneo/llm-wiki/papers/sharma-2022-socket-shield-technique-review-njms.pdf
 pdf_filename: sharma-2022-socket-shield-technique-review-njms.pdf
@@ -12,46 +12,44 @@ source_collection: external
 
 ## Why Ingested
 
-SST vs conventional immediate implant 비교 review — 19편 eligible. [[immediate-implant/socket-shield/gharpure-2022-socket-shield-conventional-implant-sr-ma]] SR+MA의 narrative review 보완. ESIC Dental College (Delhi, India) perspective.
+SST vs conventional immediate implant 비교 review — 18편 포함(606편 검색). [[immediate-implant/socket-shield/gharpure-2022-socket-shield-conventional-implant-sr-ma]] SR+MA를 보완하는 review. ESIC Dental College (Delhi, India) perspective.
 
 ## Three-line Summary
 
-Review (ESIC Dental College Delhi, NJMS 2022): SST
+Review (Natl J Maxillofac Surg 2022;13:S24-35; PubMed, Google Scholar, Cochrane; 606 records → 122 → 19 full texts → 18 included studies) of the socket shield technique (SST) for immediate implant placement versus the conventional approach.
 
-vs conventional immediate implant placement treatment outcome 비교
+Implant survival was comparable between SST and conventional immediate placement, while SST performed better for bone preservation, esthetics and patient satisfaction; shield exposure, infection and migration are its specific complications.
 
-— PubMed/Google Scholar/Cochrane 검색 606 articles → 19 eligible.
+Only 3 of the 18 studies were RCTs and 3 were available as abstracts only; the authors call for more RCTs before firm conclusions.
 
 ## 세줄요약
 
-Review (ESIC Dental College Delhi, NJMS 2022): SST
+리뷰(Natl J Maxillofac Surg 2022;13:S24-35; PubMed·Google Scholar·Cochrane; 606편 → 122편 → 전문 19편 → 최종 18편): 즉시식립에서 소켓쉴드 술식 (Socket Shield Technique, SST)과 기존 방식을 비교.
 
-vs conventional immediate implant placement treatment outcome 비교
+임플란트 생존은 두 방식이 비슷했고, SST가 골 보존·심미·환자 만족에서 더 나았다. 쉴드 노출·감염·이동은 SST 특유의 합병증이다.
 
-— PubMed/Google Scholar/Cochrane 검색 606 articles → 19 eligible.
+18편 중 무작위 대조시험 (Randomized Controlled Trial, RCT)은 3편뿐이고 3편은 초록만 이용했다. 저자는 확정적 결론 전에 RCT가 더 필요하다고 본다.
 
 ## 1. Document Information
 저자: Ankit Sharma, Komal Maheshwari, Bhawana Tiwari (corresp), Dwarakananda Naik. ESIC Dental College, Rohini, Delhi, India. National Journal of Maxillofacial Surgery (Medknow).
 
 ## 2. Key Contributions
-- SST vs conventional immediate implant 직접 비교 review
-- 19 eligible studies — case series 2개 exclude
-- Treatment outcome focus
+- Review of SST versus conventional immediate implant placement, 18 included studies
+- Outcomes: implant survival, bone preservation, esthetics, patient satisfaction
 
 ## 3. Methodology
 - Electronic search: PubMed, Google Scholar, Cochrane
-- 606 initial hits → 19 eligible (full-text)
-- Exclusion: in-vitro, case reports, reviews, SR, unrelated
+- 606 records → 122 → 19 full texts; 2 excluded, 1 added by hand → 18 included (15 full texts, 3 abstracts)
+- 3 RCTs, 7 retrospective, 4 prospective, 1 prospective case series, 1 prospective non-randomized controlled, 2 comparative
 
 ## 4. Key Results
-- 본문 outcome 표 (생존율·합병증·미용)
-- SST가 conventional 대비 미용·골보존 우월 신호
-- 합병증 패턴은 SST 특유 issue (shield 관련)
+- Implant survival comparable
+- SST better for bone preservation, esthetics and patient satisfaction
+- Shield-related complications: internal and external exposure (20 in total), infection, migration, abutment loosening
 
 ## 5. Limitations
-- Narrative review (not meta-analysis)
-- Single institution 평가
-- 2022 시점
+- Narrative synthesis, no meta-analysis
+- Few RCTs; the authors call for more
 
 ## 6. Related Work
 - gharpure-2022 — SR+MA SST vs conventional
