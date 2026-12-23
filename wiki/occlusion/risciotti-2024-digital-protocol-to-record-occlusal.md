@@ -40,7 +40,7 @@ This pilot clinical audit evaluated a fully digital protocol for occlusal analys
 ## Key Contributions
 
 - Step-by-step fully digital occlusal analysis protocol (IOS + PSM + CAD) for single/multi-unit metal-free restorations
-- 77% of restorations required no occlusal adjustment; 17.3% subtractive (chairside only); 7.7% additive (lab only)
+- About 75% of restorations required no occlusal adjustment (computed from the two adjustment rates); 17.3% subtractive (chairside only); 7.7% additive (lab only)
 - Scan fit verification against 21 µm Accufilm II contacts is identified as the critical quality gate PSM alone cannot replace
 - 25 µm additive MI contact morphing in CAD counters periodontal ligament compressibility artefacts in virtual articulation
 - Monolithic zirconia with 0.2 mm milling resolution demonstrated clinically acceptable fit without master models
@@ -64,7 +64,7 @@ This pilot clinical audit evaluated a fully digital protocol for occlusal analys
 
 | Outcome | n | % |
 |---|---|---|
-| Restorations with no adjustment | ~40 | ~77% |
+| Restorations with no adjustment | ~39 | ~75% (computed) |
 | Subtractive adjustment (chairside) | 9 | 17.3% |
 | Additive adjustment (lab) | 4 | 7.7% |
 | Restorations in monolithic zirconia | 33 patients | ~89% |
