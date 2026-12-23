@@ -14,7 +14,7 @@ tags: []
 relations:
   - type: extends
     target: moore-2015-single-dose-oral-analgesics-cochrane-overview
-  - type: reinforces
+  - type: extends
     target: wells-2011-ibuprofen-acetaminophen-endodontic-necrosis-rct
 ---
 
@@ -63,6 +63,6 @@ Bottom line: NSAID monotherapy and acetaminophen both outperform placebo with on
 ## Related Papers
 
 - [[drug/analgesics/moore-2015-single-dose-oral-analgesics-cochrane-overview]] — adult single-dose oral analgesia Cochrane overview; this SR extends the comparative analgesia question from adults to children ≤ 12 years in dental settings, reaching a concordant NSAID-first conclusion.
-- [[drug/analgesics/wells-2011-ibuprofen-acetaminophen-endodontic-necrosis-rct]] — independent confirmation of ibuprofen + acetaminophen combination superiority over monotherapy, here in pediatric post-extraction rather than adult endodontic pain.
+- [[drug/analgesics/wells-2011-ibuprofen-acetaminophen-endodontic-necrosis-rct]] — adult endodontic RCT that found no significant difference between ibuprofen alone and ibuprofen + acetaminophen; this SR compares the combination with acetaminophen alone in pediatric post-extraction pain, a different comparator and setting.
 - [[drug/analgesics/miroshnychenko-2023-injectable-topical-anesthetics-acute-pain-sr]] — companion SR pair by the same group within the same ADA-FDA guideline project, covering local anesthetics for acute dental pain.
 - [[drug/analgesics/di-spirito-2022-endodontic-pain-management-overview]] — endodontic pain pharmacologic management overview; complementary adult context where pulpitis pain IS covered, unlike this pediatric review's extraction-only evidence.
