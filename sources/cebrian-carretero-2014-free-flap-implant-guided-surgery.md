@@ -2,7 +2,7 @@
 title: "Predictable dental rehabilitation in maxillomandibular reconstruction with free flaps. The role of implant guided surgery"
 authors: José-Luis Cebrian-Carretero, Jorge Guiñales-Díaz de Cevallos, José-Andrés Sobrino, Tomás Yu, Miguel Burgueño-García
 year: 2014
-doi: 10.4317/medoral.19873
+doi: 10.4317/medoral.19116
 category: [oral-surgery]
 pdf_path: /Users/oracleneo/llm-wiki/papers/cebrian-carretero-2014-free-flap-implant-guided-surgery.pdf
 pdf_filename: cebrian-carretero-2014-free-flap-implant-guided-surgery.pdf
@@ -29,7 +29,7 @@ Evidence is case-illustration based with no quantitative outcome synthesis; the 
 - **Title:** Predictable dental rehabilitation in maxillomandibular reconstruction with free flaps. The role of implant guided surgery
 - **Authors:** José-Luis Cebrian-Carretero, Jorge Guiñales-Díaz de Cevallos, José-Andrés Sobrino, Tomás Yu, Miguel Burgueño-García
 - **Year:** 2014
-- **DOI:** 10.4317/medoral.19873
+- **DOI:** 10.4317/medoral.19116
 - **Study type:** narrative-review
 
 ## 2. Key Contributions
