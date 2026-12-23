@@ -40,7 +40,7 @@ Prospective RCT (n=11 participants, 60 restorations) comparing CAD-CAM ceramic (
 
 ## 2. Key Contributions
 
-1. **First medium-term RCT** directly comparing CAD-CAM ceramic (lithium disilicate, e.max CAD) vs CAD-CAM composite resin (Lava Ultimate) ultrathin occlusal veneers in patients with severe dental erosion.
+1. **RCT with up to 3 years of follow-up** directly comparing CAD-CAM ceramic (lithium disilicate, e.max CAD) vs CAD-CAM composite resin (Lava Ultimate) ultrathin occlusal veneers in patients with severe dental erosion.
 2. **No complete failures** in either group over up to 3 years; all failures were partial (chipping, restorable) in the composite resin group only.
 3. **Survival rates**: 100% ceramic vs 84.7% composite resin — clinically relevant gap that was not statistically significant at this sample size.
 4. **Surface degradation**: Composite resin veneers showed significantly greater surface roughness increase compared to ceramic, indicating clinical aging concern.
