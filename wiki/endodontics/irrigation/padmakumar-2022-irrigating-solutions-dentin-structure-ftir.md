@@ -67,5 +67,5 @@ All irrigants significantly reduced vs. control (p < .05); NaOCl 5.25% + EDTA sh
 ## Related Papers
 - [[endodontics/irrigation/mohammadi-2019-smear-layer-irrigants-review]] — smear layer removal review by irrigant type
 - [[endodontics/irrigation/lim-2020-qmix-antibacterial-e-faecalis-sr]] — QMix antibacterial SR
-- [[endodontics/irrigation/shalavi-2021-qmix-root-canal-irrigation-overview]] — QMix protocol overview
+- [[endodontics/irrigation/shalavi-2021-qmix-root-canal-irrigation-overview]] — QMix narrative review
 - [[endodontics/irrigation/tonini-2022-irrigating-solutions-activation-methods-sr]] — irrigating solutions and activation SR
