@@ -28,14 +28,14 @@ Clinical implication: PNE is a credible non-pharmacological alternative to BTA i
 
 양 군 모두 28일부터 90일까지 VAS(≈6.5→2.6), MIO(+4mm), 측방 운동, 전방 돌출, QoL에서 군내 유의 개선(모두 p<0.001); 군간 차이는 어느 변수에서도 없었고, PNE에서만 경미한 이상반응 4건(멍·통증) 발생.
 
-임상 의미: 만성 국소 교근통에서 PNE는 BTA와 동등한 효과를 가진 비약물적 대안 — 부작용 프로필과 환자 선호도에 따라 선택 가능(PNE는 근육위축 위험 없음; BTA는 이 시험에서 이상반응 0건).
+임상 의미: 만성 국소 교근통에서 PNE는 BTA와 유의차가 없었던 비약물적 대안 — 부작용 프로필과 환자 선호도에 따라 선택 가능(PNE는 근육위축 위험 없음; BTA는 이 시험에서 이상반응 0건).
 
 ## Summary
 This Seville-based RCT randomized 52 adults with refractory chronic localized masticatory myalgia (>12 months) and active trigger points to either bilateral BTA injection (100 U total) or single-session percutaneous needle electrolysis (PNE, 0.5 mA × 3 s × 3 applications). Both treatments produced statistically significant within-group improvements in pain (VAS ≈6.5 → ≈2.6), maximum interincisal opening (+4 mm), lateral movements, protrusion, and quality of life from day 28 and sustained through day 90 (p < 0.001 within-group). No between-group difference emerged on any variable; only PNE produced mild adverse events (4 cases of bruising/pain at the puncture site).
 
 ## Key Contributions
 - Head-to-head comparison of two minimally invasive therapies (BTA vs. PNE) in carefully phenotyped refractory localized masticatory myalgia.
-- Demonstrates equivalence: clinician choice can be informed by AE profile and patient preference rather than expected efficacy.
+- No significant between-group difference (not an equivalence trial): clinician choice can be informed by AE profile and patient preference rather than expected efficacy.
 - 90-day follow-up sufficient to show sustained improvement after a single session of either intervention.
 - DC/TMD-aligned diagnostic restriction (localized myalgia, not referred or myofascial-referred pain) sharpens applicability.
 - EMG + MRI baseline rules out internal joint pathology — strengthens phenotype consistency.
@@ -57,14 +57,14 @@ RCT, single center, 52 adults (26 BTA, 26 PNE) with chronic localized MM > 12 mo
 - Most improvement occurred between day 0 and day 28; values stable thereafter.
 
 ## Clinical Implications
-- For refractory chronic localized masticatory myalgia, PNE is a credible non-pharmacological alternative to BTA with equivalent efficacy at 90 days.
+- For refractory chronic localized masticatory myalgia, PNE is a credible non-pharmacological alternative to BTA with no significant difference at 90 days.
 - A single session of either intervention provides a 3-month durability of benefit in this population.
 - AE profile favors BTA in this trial (no AEs vs. 4 mild PNE cases), but PNE avoids drug exposure and muscle atrophy risk.
 - Reasonable to prefer PNE in patients reluctant to receive BTX, in younger patients (cumulative atrophy concern), or where masticatory performance preservation is critical.
 - Use only after conservative therapy failure and confirmed localized (non-referred) myalgia on DC/TMD.
 
 ## Related Papers
-- [[botulinum-toxin/sahin-2024-comparison-effectiveness-botulinum-toxin-dry]] — extends "equivalence" finding to DN/PT/MT alternatives.
+- [[botulinum-toxin/sahin-2024-comparison-effectiveness-botulinum-toxin-dry]] — extends the no-difference finding to DN/PT/MT alternatives.
 - [[botulinum-toxin/de-la-torre-canales-2024-botulinum-toxin-a-myogenous]] — umbrella review supporting BTA non-superiority over standard care.
 - [[botulinum-toxin/kim-sr-2023-effect-botulinum-toxin-masticatory-muscle]] — pilot RCT BoNT/A vs. saline in MMP.
 - [[botulinum-toxin/minston-2025-effect-pain-following-botulinum-toxin]] — RCT showing single-session BTX-A also non-superior in jaw myalgia.
