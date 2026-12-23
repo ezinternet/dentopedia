@@ -40,7 +40,7 @@ The IDS-favorable POS result directly contradicts Josic 2022 SR+MA (4 studies, G
 
 ## Key Contributions
 
-1. First SR+MA focused specifically on clinical (not in-vitro) outcomes of IDS for indirect restorations.
+1. SR+MA focused specifically on clinical (not in-vitro) outcomes of IDS for indirect restorations.
 2. Quantifies survival gap: IDS 96.4–100% vs non-IDS 81.8–96.7%, with narrowing over time.
 3. Statistically confirms POS reduction (P<.05) — directly opposing Josic 2022 conclusion.
 
