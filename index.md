@@ -1007,7 +1007,7 @@ tags: []
 - [[sinus-lift/pseudocyst/lee-2024-pseudocyst-mrc-sinus-augmentation-cases]] — Case series (서울대 OMFS, JCFS 2024, n=3): sinus pathology를 type 1 (PsC) / type 2 (MRC <20mm) / type 3 (MRC >20mm)로 분류 → spontaneous drainage·aspiration·enucleation 차등 적용. **결정 트리 framework 직접 시각화**
 - [[overviews/sinus-lift-pseudocyst-mrc-overview]] — Synthesis (15편, 2026): AP·MRC 동반 상악동거상술+임플란트 4단계 결정 트리 — 위험 자체평가(Anitua 2021 미입증)→처치(제거·흡인·미처치, subtype·크기 기반)→장기 trajectory(1·6·15년 anchor)
 - [[sinus-lift/pseudocyst/jkaoms-48-2-101]] — Case series + review (원광대 OMFS, JKAOMS 2022, n=6): PsC·MRC·mucocele 병리·해부 구분 + 측방창 sinus lift 6 case. 한국어 임상 참조
-- [[sinus-lift/pseudocyst/jkda-2022-60-4-002]] — Case report (전북대 치주과 윤정호 그룹, JKDA 2022): MRC 동반 sinus floor augmentation + implant — 한국 치주과 임상 narrative
+- [[sinus-lift/pseudocyst/jkda-2022-60-4-002]] — 2증례 보고 (전북대 치주과 윤정호 그룹, JKDA 2022): MRC 동반 sinus floor augmentation + implant — 한국 치주과 임상 narrative
 - [[sinus-lift/pseudocyst/berberi-2023-mucous-retention-cyst-sinus-lift]] — Case report (Lebanese Univ, Case Rep Dent 2023, 1yr): MRC + lateral sinus lift + 즉시 implant 1년 생존
 - [[sinus-lift/pseudocyst/silva-2025-sinus-lift-mrc-drainage-6year]] — Case report (USP Ribeirão Preto + ARDEC, Cureus 2025, 6yr + 조직학): MRC simultaneous drainage + lateral SFE → guided implant, 6년 안정
 - [[sinus-lift/pseudocyst/grun-2023-antral-pseudocyst-15year-sinus-implant-case]] — Case report (Danube Private Univ Austria, IJSCR 2023, 15yr): AP 잔존(untreated) + sinus augmentation + implant — 15년간 implant 안정·AP 동적 radiographic 변화. 분야 최장 추적
@@ -1065,7 +1065,7 @@ tags: []
 - [[endodontics/irrigation/rossi-fedele-2023-irrigation-dressing-apical-periodontitis-sr-ma]] — Clinical SR+MA: single-visit RR 1.10 (1.03–1.19) over multi-visit+Ca(OH)₂ for AP healing; NaOCl concentration and CHX vs NaOCl NS for pain
 - [[endodontics/irrigation/zhou-2021-xpf-pui-medicament-removal-sr-ma]] — SR+MA (in vitro): PUI > XPF for Ca(OH)₂ removal overall (OR 3.09); NS when both use NaOCl+EDTA; PUI advantage for 2-week dressing
 - [[endodontics/irrigation/lim-2020-qmix-antibacterial-e-faecalis-sr]] — SR (14 studies): QMix > NaOCl/EDTA/CHX/MTAD/Cetrimide vs E. faecalis; vs NaOCl only when contact <10 min or volume <3 mL
-- [[endodontics/irrigation/mohammadi-2019-smear-layer-irrigants-review]] — Narrative review: MTAD > EDTA (smear speed); QMix ≈ EDTA; maleic acid ≈ EDTA; HEBP weakest; NaOCl alone cannot remove inorganic smear
+- [[endodontics/irrigation/mohammadi-2019-smear-layer-irrigants-review]] — Narrative review: MTAD > EDTA (called controversial); QMiX ≈ EDTA; maleic acid ≥ EDTA; HEBP too weak as sole final rinse (abstract-only)
 - [[endodontics/irrigation/shalavi-2021-qmix-root-canal-irrigation-overview]] — Narrative overview: QMix (CHX+EDTA+detergent) final rinse; smear removal ≥ EDTA, little tissue dissolution, less precipitate with NaOCl than CHX
 - [[endodontics/irrigation/marques-2025-irrigation-protocols-coronal-dentin-composition]] — Marques 2025 · in-vitro (사람 제3대구치 25개, Raman+FTIR+EDS+SEM) · 상아질 성분 구성(유기 20wt%·무기 70wt%·수분, 유기의 90% 제1형 콜라겐; 대조군 Ca/P 1.87) + 4개 세정 프로토콜의 콜라겐/아파타이트/Ca/P·상아세관 변화. NaOCl 단독=탈단백 "ghost mineral"층, EDTA>HEDP 탈회, EDTA만 Ca/P 교란(1.99) (DOI 10.1111/jerd.13460)
 - [[endodontics/irrigation/padmakumar-2022-irrigating-solutions-dentin-structure-ftir]] — In vitro FTIR+EDS+SEM (n=48, 4 groups): silver citrate and ozonated olive oil alter dentin less than 5.25% NaOCl; smear layer removed with silver citrate, partly with NaOCl
@@ -1074,7 +1074,7 @@ tags: []
 - [[endodontics/irrigation/do-2020-eryag-laser-pips-endodontic-irrigation-review]] — 문헌고찰 (59편): Er:YAG 레이저 활성 관개(LAI)/광유도 광음향 스트리밍(PIPS)이 33/59 연구에서 기존 방법보다 우수 — 체내 연구 없음, 표준화 프로토콜 부재.
 - [[endodontics/irrigation/kumar-2023-irrigant-activation-working-length-sr-meta-analysis]] — SR+MA: 관개액 근첨부 도달 효율 비교 — ANP(EndoVac) > PUI > 소닉 > MDA > 일반 주사기; 모든 활성화 기법이 conventional needle보다 유의하게 우수
 - [[endodontics/irrigation/lim-2020-qmix-antibacterial-e-faecalis-sr]] — QMix 항균효과 SR(14개 in vitro 연구): 장구균(E. faecalis)에 대해 NaOCl·EDTA·CHX·MTAD·Cetrimide 모두 대비 우수; NaOCl 대비 우위는 접촉 시간 <10분 또는 용량 <3mL 조건에서만.
-- [[endodontics/irrigation/mohammadi-2019-smear-layer-irrigants-review]] — 도말층(Smear Layer) 제거 능력 내러티브 리뷰: MTAD > EDTA (속도); QMix ≈ EDTA; 말레산 ≈ EDTA; HEBP 최약; NaOCl 단독은 무기질 성분 제거 불가.
+- [[endodontics/irrigation/mohammadi-2019-smear-layer-irrigants-review]] — 도말층(Smear Layer) 제거 능력 내러티브 리뷰: MTAD > EDTA (논란 있음); QMiX ≈ EDTA; 말레산 ≥ EDTA; HEBP는 단독 최종 세척 불가 (초록만 보유).
 - [[endodontics/irrigation/orozco-gallego-2025-irrigation-protocols-endodontic-umbrella]] — 우산 리뷰(SR 4편+MA 9편): PUI가 미생물 감소(RD −0.15, p=0.03) 및 근첨 치유(RD −0.09, p=0.01) 모두에서 가장 강한 근거; 관개 프로토콜 간 높은 이질성
 - [[endodontics/irrigation/padmakumar-2022-irrigating-solutions-dentin-structure-ftir]] — 세정제-상아질(Dentin) 화학구조 영향 in vitro(n=48, FTIR+EDS+SEM): 구연산은(Silver Citrate)·오존올리브오일이 NaOCl 5.25%보다 상아질 화학변화 적음; 도말층은 구연산은에서 제거, NaOCl에서 부분 제거.
 - [[endodontics/irrigation/paixao-2022-sonic-ultrasonic-activation-sr-ma]] — 음파 vs 초음파 활성화 SR+MA(in vitro): 음파는 치근단 도말층(Smear Layer) 제거 우수(MD −0.48, p=.03), 초음파는 중간·치근단 1/3 push-out 결합강도 우수; 치관부는 유의차 없음.
@@ -1448,7 +1448,7 @@ tags: []
 - [[complete-denture/bi-2022-attachment-type-implant-number-overdenture]] — SR+NMA (28 studies, n=1166) comparing implant number × attachment type (ball/bar/locator/telescopic/magnet) for mandibular OD peri-implant health; only 4-bar/telescopic showed significantly less MBL than 2-locator
 - [[complete-denture/shu-2021-systematic-review-meta-analysis-denture-adhesives]] — SR+MA (39 RCTs/CCTs) confirming denture adhesives improve complete denture retention (SMD 1.34), bite force (SMD 0.98), and masticatory performance (SMD 0.72)
 - [[complete-denture/prasad-2024-attachment-systems-mandibular-implant]] — SR+MA of 25 RCTs comparing attachment systems (ball/LOCATOR/magnet/bar/telescopic) for mandibular implant-supported overdentures; high survival regardless of type, LOCATOR fewest prosthetic complications, magnets 7.4× more
-- [[complete-denture/schmutzler-2021-cleaning-removable-dental-prostheses-sr]] — SR of 44 clinical studies: combined mechanical + chemical cleaning is gold standard for removable dental prosthesis biofilm removal
+- [[complete-denture/schmutzler-2021-cleaning-removable-dental-prostheses-sr]] — SR of 44 clinical studies: combined mechanical + chemical cleaning removes biofilm from removable dental prostheses significantly better than either alone
 - [[complete-denture/abou-ayash-2023-implant-supported-fixed-complete-dentures]] — SR+MA (28 studies, n=1457): large PRO treatment effects for both IFCD (g=1.68) and IOD (g=1.26); no overall difference, but denture stability favors IFCD
 - [[complete-denture/avelino-2024-clinical-performance-digitally-fabricated-complete]] — SR+MA (16 studies) showing digitally fabricated CDs (milled/3D-printed) have similar or better clinical performance vs conventional, with no significant difference in patient satisfaction PROMs
 - [[complete-denture/koay-2024-comparative-effectiveness-denture-adhesives]] — Network meta-analysis (17 RCTs) ranking denture adhesive types: cream and powder most effective for mandibular retention and bite force (moderate certainty)
@@ -1633,7 +1633,7 @@ tags: []
 - [[dental-materials/zirconia/lunkad-2025-evaluation-of-surface-roughness-of]] — MMLZ 표면조도: 3종 연마 시스템(EVE Diacera·SS White·Ultradent Jiffy) 모두 플래시 멸균 10주기 후에도 임상 허용 기준(역치 0.5 μm) 충족(10주기 후 0.023–0.025 μm, 글레이징 대조 0.0325); 주기별 변화는 EVE Diacera 5주기 증가(P=0.0009)만 유의
 - [[dental-materials/zirconia/mazzir-2026-color-stability-of-extrinsically-colored]] — 외재성 착색 단일체 지르코니아 색 안정성 서술적 고찰: 교합면 조정 >100 μm 시 ΔE00 >1.8 초과, 유약 처리가 연마보다 색 안정성 보존에 우수 (9편 체외 연구 종합)
 - [[dental-materials/zirconia/mielak-2024-alternative-treatments-for-zirconium-oxide]] — 지르코니아 표면처리 6종(연마·연삭·샌드블라스팅·화학부식·레이저·플라즈마) 비교: 단사정상 함량 최소 화학부식 1.8%, 레이저·플라즈마는 조절 가능한 구조+낮은 상변환으로 추천
-- [[dental-materials/zirconia/monteiro-2026-effect-of-occlusal-adjustment-and]] — 4종 단일구조 지르코니아 교합조정 후 연마 vs 재유약: 투명도 보존, 굴곡강도 (Flexural Strength) 소재별 상이(Cercon hT +60%↑ 856 MPa; Lava Plus -60%↓ 229 MPa)
+- [[dental-materials/zirconia/monteiro-2026-effect-of-occlusal-adjustment-and]] — 4종 단일구조 지르코니아 교합조정 후 연마 vs 재유약: 투명도 보존, 굴곡강도 (Flexural Strength) 소재별 상이(Cercon hT +48%↑ 856 MPa; Lava Plus -60%↓ 229 MPa)
 - [[dental-materials/zirconia/ozkan-2025-effects-of-surface-treatments-ltd]] — 4Y-TZP·6Y-TZP 고투명 지르코니아 표면처리+LTD+pH 복합 평가: 연마+폴리싱 최우수 강도 보존, pH 3+LTD 조합 최대 단사정 22%+강도 30% 감소
 - [[digital-workflow/park-2025-comparison-of-interference-from-eccentric]] — 동적 하악운동 추적 (DJMT) 지르코니아 크라운 편심위 조정량 감소 확인: 67.5 µm vs 91.8 µm (P=.028), 15명 이중맹검 RCT
 - [[dental-materials/zirconia/phatphutthitham-2025-effect-of-grinding-and-polishing]] — 5Y-PSZ 고투명 지르코니아 연삭·연마 2종 프로토콜 비교: Jota 고속 버(프로토콜 II)가 더 낮은 표면조도 달성; Lava Esthetic+EVE 군에서만 굴곡강도 유의 감소(508→424 MPa); 단사정상 상전환 없음
@@ -2145,7 +2145,7 @@ tags: []
 - [[drug/analgesics/chatzopoulos-2025-nsaid-early-dental-implant-failure-cohort]] — 후향코호트(12,943명·49,997 임플란트): NSAID군 조기실패 조정 OR — ibuprofen 2.29(implant)/2.87(patient), naproxen 2.65(implant); 교란(고령·당뇨·골다공증 보정)이나 association-only. 최대 인체근거.
 - [[drug/analgesics/lupepsa-2021-low-dose-aspirin-osseointegration-rats]] — 동물(rat tibia, n=32): 저용량 아스피린(6.75mg/kg≈인체 75–80mg) 7일째 BIC 유의 저하(62.8% vs 82.7%)이나 28일째 회복(91.9%≈89.9%). 초기 골침착만 일시 지연 — 심혈관용 저용량 아스피린의 골유착 영향을 정량, 임플란트 금기 아님.
 - [[drug/analgesics/gomes-2025-nsaids-kidney-toxicity-icu-retrospective]] — 후향적 ICU(n=1,157): NSAIDs → AKI OR 1.98; 중증 AKI → 2년 생존율 악화(aHR 1.42); 신기능 취약 환자 NSAID 주의
-- [[drug/analgesics/zingel-2025-nsaids-cardiovascular-risk-inflammatory-arthritis]] — 서술적 고찰: RA·AS 환자에서 NSAIDs CV 위험 증가 없음; 전신염증 억제로 심보호 효과 가능 (Semin Arthritis Rheum 2025)
+- [[drug/analgesics/zingel-2025-nsaids-cardiovascular-risk-inflammatory-arthritis]] — 서술적 고찰: RA·AS 환자에서 NSAIDs CV 위험은 대체로 증가 없음(일부 연구 소폭 증가 RR 1.18); 전신염증 억제로 심보호 가능 (Atherosclerosis Plus 2026)
 - [[drug/analgesics/beaudart-2025-celecoxib-safety-musculoskeletal-sr-ma]] — Beaudart 2025 · sr+ma · 셀레콕십은 비선택성 NSAID보다 위십이지장 궤양 위험을 78% 감소시켰으나, 대부분의 근거 품질은 낮음 (RR 0.22, 95% CI 0.15–0.32, I² = 0%); CV 사망률은 비선택 NSAID 대비 오히려 낮음(RR 0.75)
 - [[drug/analgesics/endo-2026-comparison-of-the-efficacy-and]] — 65세 이상 고관절·슬관절 골관절염 RCT(n=400, 8주): 아세트아미노펜 1800 mg vs NSAID(록소프로펜·셀레콕시브), 통증감소 차이 0.14(95% CI -0.33~0.61)로 비열등성 근소 미달; 위장관 장애 17.1% vs 25.9%, 위장관 장애 중단 0.5% vs 록소프로펜 8.2%·셀레콕시브 6.1% (비치과, 단기 치과 처방 외삽 제한)
 - [[drug/analgesics/rosa-2026-analgesic-efficacy-and-adverse-effects]] — 제3대구치 발치 후 파라세타몰+코데인 RCT 6편(582명) 메타분석: 구제약 필요 지연 OR 0.45, 이상반응 졸림 25%(NNH 7)·오심 18%(NNH 11)·어지럼 12%(NNH 15); NSAID 금기 시 대안 (초록만)
@@ -2201,7 +2201,7 @@ tags: []
 - [[drug/anticoagulants/uspstf-2022-aspirin-cardiovascular-disease-prevention]] — USPSTF 2022 권고 (JAMA): 저용량 aspirin 1차예방 — 40-59세 ≥10% 10년 CVD 위험 성인은 C등급 개별 결정; ≥60세 신규 시작 권고 안 함 (D등급) — 2016년 권고에서 후퇴, 출혈 위험 (GI·뇌출혈) > 이득.
 - [[drug/analgesics/vatankhah-2023-ibuprofen-diclofenac-endodontic-pain-rct]] — RCT (Eur Endod J 2023): 비가역적 치수염 1대구치 endodontic treatment 후 — diclofenac potassium 50mg이 ibuprofen 400mg보다 pain-free 비율 + 평균 VAS 점수 유의하게 우수. Ibuprofen 무반응 환자의 대안.
 - [[drug/analgesics/watson-2022-acetaminophen-codeine-ibuprofen-third-molar-sr-ma]] — SR+MA (Pain Med 2022, SIU/WashU/UH): 제3대구치 발치 후 통증 — APAP 600 + codeine 60 병용 vs ibuprofen 400 단독 — ibuprofen 단독이 동등 또는 우수, opioid combination 정당화 부족 → ADA 2022 opioid-sparing 가이드라인 직접 지지.
-- [[drug/analgesics/wells-2011-ibuprofen-acetaminophen-endodontic-necrosis-rct]] — RCT (J Endod 2011, OSU, n=71 emergency endodontic 환자 치수괴사+근첨방사선투과+중-중증 통증): 술후 ibuprofen 600 + APAP 1000 병용군이 ibuprofen 600 단독보다 통증 감소·escape medication 사용 감소 → 응급 endodontic 환경에서 combination 우위 확인.
+- [[drug/analgesics/wells-2011-ibuprofen-acetaminophen-endodontic-necrosis-rct]] — RCT (J Endod 2011, OSU, n=71 emergency endodontic 환자 치수괴사+근첨방사선투과+중-중증 통증): 술후 ibuprofen 600 + APAP 1000 병용군과 ibuprofen 600 단독군 사이에 진통제·구제약 사용 유의차 없음, 양 군 모두 약 20%가 구제약 필요.
 - [[periodontics/host-modulation/hong-2019-randomized-double-blind-placebo-controlled-multicenter]] — 다기관 RCT (BMC Oral Health 2019, n=100, 8주): SRP 보조 CELC (vitamin C/E + lysozyme + carbazochrome, IGATAN F) 위약 대비 GI 4주 -0.18 vs +0.01 (p=0.015), GEE OR=2.46 (p=0.022); PD·CAL·PI NS — 임상적 효능 한계 명확
 - [[periodontics/host-modulation/kim-2024-magnoliae-cortex-zea-mays-extracts]] — 비글견 RCT (BMC Vet Res 2024, n=10, 8주): Magnoliae cortex 40mg + Zea mays L. 20mg 경구 → GI·PPD·CAL·BoP 위약 대비 유의 개선, tissue TNF-α 감소 — Insadol 계열 in vivo 항염 확인
 - [[periodontics/host-modulation/kim-2018-magnoliae-cortex-zea-mays-modulate]] — SNU 치주과 in vitro (JPIS 2018, RAW 264.7 + P. gingivalis): Magnoliae Cortex 60 µg + 옥수수 불검화 추출물 300 µg 병용 → NF-κB·ERK1/2·iNOS 억제, NO·PGE₂·IL-1β·IL-6 분비 감소 — 단독보다 병용이 synergy
@@ -2739,7 +2739,7 @@ tags: []
 - [[tmj/saini-2024-botulinum-toxin-tmd-sr-ma]] — SR+MA: RCT 14편(395명), 저자 결론은 BTX가 위약보다 낫지 않음(통증·개구량·교합력); Zhu 2020 (출판 2024)과 상반 (PLoS ONE 2024)
 - [[tmj/ma-2026-comparison-ranking-interventions-tmd]] — Ma 2026 (中 간쑤중의약대학, BMC Oral Health) · sr+ma(베이지안 NMA, 14 RCT·674명) · TMD-근막통증증후군(MPS) 처방·주사 중재 순위: 리도카인주사·허혈성압박 SUCRA 1·2위(91.7%·88.7%)이나 기본치료 직접비교 없이 간접근거뿐 → 근거 매우낮음; PRP·레이저는 근거 낮음; 근이완제 단독은 유의차 없음
 - [[botulinum-toxin/serrera-figallo-2020-botulinum-toxin-orofacial-review]] — 서술 고찰: 구강안면 BTX 임상 적용 전반; 교근 25–75U, 측두근 15–50U 프로토콜 (Toxins 2020)
-- [[tmj/minakuchi-2022-sleep-bruxism-management-sr]] — SR: 수면이갈이(Sleep Bruxism) 관리 — 교합안정장치는 치아 보호만, 바이오피드백이 이갈이 빈도 감소 최고 근거 (Jpn Dent Sci Rev 2022)
+- [[tmj/minakuchi-2022-sleep-bruxism-management-sr]] — SR: 수면이갈이(Sleep Bruxism) 관리 — 안정화 스플린트는 SB 횟수 감소 경향(타 스플린트와 차이 없음, 근거 낮음), 바이오피드백·일부 약물·BTX-A는 특정 지표 유의 감소, CBT 근거 부족 (Jpn Dent Sci Rev 2022)
 - [[tmj/bmj-2023-tmd-chronic-pain-management-guideline]] — BMJ 2023 임상진료지침: 만성 TMD 통증: CBT·가동화·지도하 운동 강한 권고; 가역적 스플린트·관절천자·BTX 조건부 비권고; 비가역적 구강 스플린트·관절원판절제술 강한 비권고
 - [[tmj/kim-2012-diagnosis-treatment-temporomandibular-disorder]] — Narrative review (KDA Journal 50(5) 2012, Dong-A OMFS 김철훈): 측두하악장애 (TMD) 임상가용 진단·치료 가이드 — "정상기능+자극>생리적 내성" 공식, 근육 vs 관절 감별(end-feel·deviation/deflection·하중검사·진단마취), 가역적 술식 우선(NSAID·교합안정장치·관절천자세정술); 2014 DC/TMD 이전 narrative
 - [[tmj/zhang-2024-tmj-morphology-ipilffdp-cbct]] — CBCT cohort: IPILFFDP 후 VD ~2mm 증가에도 1년 TMJ 형태 유의한 변화 없음 (J Oral Rehabil 2024)
@@ -2869,7 +2869,7 @@ tags: []
 - [[botulinum-toxin/hira-2026-masseter-botulinum-bruxism-severity-pain-sleep]] — Prospective (n=80, 6mo, J Craniofac Surg 2026): masseter BoNT-A — BDI 20.8→4.3 (1mo), PSQI 10.0→2.8 sustained (6mo); sleep quality most durable outcome
 - [[botulinum-toxin/aldosari-2026-occlusal-splints-vs-botulinum-sleep-bruxism-sr-ma]] — **SR+MA** (36 studies, Cranio 2026): OS vs BTX-A for adult sleep bruxism — no significant pain difference at intermediate follow-up; BTX-A faster short-term; OS preferred for mechanical protection
 - [[botulinum-toxin/yan-2026-masseter-elasticity-botulinum-toxin-ultrasound]] — Prospective self-controlled (n=14, USE, Aesthetic Plast Surg 2025): BoNT-A — masseter thickness ↓28.9-31.5% at 1-3mo; elasticity (shear wave velocity) fully returned to baseline by 6mo; thickness and elasticity recovery uncorrelated
-- [[botulinum-toxin/ergezen-2026-botulinum-toxin-sleep-quality-bruxism]] — Prospective (n=40F, awake+sleep bruxism, IJOMS 2025): 30U masseter+20U temporalis BTX — good sleep (PSQI≤5) 17.5%→60% (p<0.001); all 7 PSQI subscales improved
+- [[botulinum-toxin/ergezen-2026-botulinum-toxin-sleep-quality-bruxism]] — Prospective (n=40F, awake+sleep bruxism, IJOMS 2025): 30U masseter+20U temporalis BTX — good sleep (PSQI≤5) 17.5%→60% (p<0.001); six PSQI components improved
 - [[botulinum-toxin/ramos-herrada-2022-botulinum-toxin-myofascial-pain-temporomandibular]] — 불응성 TMD 근막통증 보툴리눔 독소 SR (RCT 8편, n=314, 저용량 효과적이나 RoB 2.0 7편 일부 우려·GRADE 중등도~낮음; 초록만)
 - [[botulinum-toxin/desantana-2026-botulinum-toxin-type-myogenous-temporomandibular]] — 근육성 TMD BoNT-A RCT 10편 질적 SR(메타분석 없음): 위약 대비 일관된 우월성 없음(난치성 근막통 시험만 약 50% 통증 감소), 효과 8~24주, 40~100 U 용량-반응 불명, 1차 치료 비권고
 
@@ -4976,7 +4976,7 @@ tags: []
 - [[bone-regeneration/ridge-preservation/fok-2024-alveolar-socket-healing-evolving-knowledge]] — 발치 후 치조와 치유 종합 리뷰 + overview-of-SR(11편, 전부 AMSTAR-2 critically low); 수평 감소 29-63% vs 수직 11-22%, ARP는 완화하되 완전차단은 못함 [sr]
 
 ### implants (일반)
-- [[implants/survival/barboza-2026-bruxism-implant-failure-umbrella-review]] — 우산리뷰(8 SR, 5 MA): 이갈이는 임플란트 지지 보철 실패의 중요 위험 인자, 한 메타분석 OR 4.68 [sr+ma, abstract-only]
+- [[implants/survival/barboza-2026-bruxism-implant-failure-umbrella-review]] — 우산리뷰(8 SR, 5 MA): 이갈이는 임플란트 지지 보철 실패의 중요 위험 인자, 한 SR의 OR 4.68 [sr+ma, abstract-only]
 - [[implants/survival/giok-2026-factors-implant-failure-umbrella-review]] — 우산리뷰(메타분석 25편/35개 연관성): 흡연이 관찰연구 근거 중 유일하게 highly suggestive 등급 [sr+ma, abstract-only]
 - [[implants/malak-2024-implant-failure-marginal-bone-loss]] — 우산리뷰(8편 SR+MA): 경사 임플란트 MBL이 3년(MD=0.08mm)·장기(MD=0.18mm) 유의하게 더 큼(단기는 NS), 실패위험 차이 없음(RR=1.02) [sr+ma, abstract-only]
 - [[implants/dambrosio-2026-clinical-risk-medico-legal-implications]] — 관골 임플란트(ZI) 합병증 umbrella review(SR 11편, 2016–2024): 생존율 90–100%로 높으나 부비동염(2.4–27.2%)이 최다 합병증; 의료법적 사전동의 강조 [sr]
@@ -5855,7 +5855,7 @@ tags: []
 - [[drug/medical-emergencies/yoshimine-2025-monitor-feedback-versus-instructor-feedback]] — 2025 · rct · 치과대학생 BLS RCT (n=34): 모니터 피드백→CC 깊이 개선, 교관 피드백→CC 속도 개선; 하이브리드 방식 권장
 - [[drug/medical-emergencies/cangul-2026-knowledge-attitudes-clinical-preparedness-dentists]] — 2026 · cross-sectional · 터키 치과의사 전국조사 (n=300): 지식 중앙값 11/16, 역량감 40%만; 아나필락시스·고혈압 위기에서 결정적 격차
 - [[drug/medical-emergencies/olus-2026-code-blue-awareness-dental-students]] — 2026 · cross-sectional · 치과대학생 코드블루 인지도 (n=186): 70.4% 인지, 혈관미주신경성 실신을 코드블루로 잘못 분류 70.5%
-- [[drug/medical-emergencies/aquino-2026-perceived-confidence-managing-medical-emergencies]] — 2026 · cross-sectional · 치과대학생 응급 처치 자기 확신도 + 감성지능 (n=100): 82% 미준비, EI가 진단 준비도 예측(p=0.04)
+- [[drug/medical-emergencies/aquino-2026-perceived-confidence-managing-medical-emergencies]] — 2026 · cross-sectional · 치과대학생 응급 처치 자기 확신도 + 감성지능 (n=100): 82% 미준비, EI는 진단 준비도와 연관(p=0.04), 전체 자신감과는 무관
 - [[drug/medical-emergencies/tiwana-2004-aspiration-and-ingestion-in-dental]] — Tiwana 2004 · retrospective · 미국 치과대학 10년 후향: 후인두 이물 36건 중 삼킴 25·흡인 1·배제 10; 고정성 보철 최다, 합착 단일 수복물에서 흡인 가능성↑ (abstract-only)
 - [[drug/medical-emergencies/huh-2022-foreign-body-aspiration-and-ingestion]] — Huh 2022 · retrospective · 연세치대병원 7년: 39건(흡인 2·삼킴 37), 전체 14.6/백만 방문·해당 시술 97.6/백만; 80세↑ 100.5/백만, 남성 2.8배, 학부 실습·보철과 최고; 크라운·브리지·임플란트 구성품
 - [[drug/medical-emergencies/yadav-2015-accidental-aspiration-ingestion-of-foreign]] — Yadav 2015 · narrative-review · 근관 브로치 흡인 1례 + 위험요인·증상·관리 알고리즘·예방·법적 책임; 삼킨 이물 소화관 92.5% vs 기관지 7.5%(인용), 식도 이물 24시간 내 제거, 러버댐 핵심
@@ -5957,7 +5957,7 @@ tags: []
 - [[occlusion/patil-2026-masticatory-efficiency-single-implant-crown]] — Patil 2026 · prospective(비무작위, n=60) · 단일체 임플란트 크라운이 3-unit 금속도재 FPD보다 아몬드 분쇄 MP% 우수(3/6/12개월 28.4/32.1/35.7 vs 22.6/25.4/28.3, p=0.001) (DOI 10.7759/cureus.101229)
 - [[prosthetic-materials/zhang-2026-zirconia-restorations-inflammatory-masticatory-function]] — Zhang 2026 · retrospective(성향점수 79 vs 79) · 지르코니아 vs 금속도재 전장관: IL-6·CRP 더 크게 감소, 저작효율 78.6% vs 70.2%, CRP 효과 약 30%는 치은지수 매개 — **관찰연구, 인과 아님** (DOI 10.1097/md.0000000000046823)
 - [[overviews/masticatory-performance-measurement-overview]] — **종합** · 저작성능은 하나의 숫자가 아니다: 표준 검사 부재(COSMIN 40편) → PROM 측정오차 미검증 → 유병률 4.3–61.7% (I²=100%) → 중재 수치 합산 불가(MP% vs 색혼합%) → 지르코니아 축은 "접촉 정확도"에서 멈춘다
-- [[occlusion/risciotti-2024-digital-protocol-to-record-occlusal]] — IOS+PSM 디지털 교합분석 프로토콜 파일럿(37명, 52보철물): 77% 조정 불필요; 교합지 적합 확인이 편심 오류 방지의 핵심 단계
+- [[occlusion/risciotti-2024-digital-protocol-to-record-occlusal]] — IOS+PSM 디지털 교합분석 프로토콜 파일럿(37명, 52보철물): 약 75% 조정 불필요; 교합지 적합 확인이 편심 오류 방지의 핵심 단계
 
 ## Batch ingest (added 2026-11-16) — 측방접근 상악동거상술(lateral window) PubMed 서베일런스 (PMC 전문 10편)
 
