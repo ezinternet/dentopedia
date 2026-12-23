@@ -25,17 +25,17 @@ relations:
 
 Cross-sectional study (n=100 dental students, Brazil) evaluated the relationship between technical knowledge, practical training, and emotional intelligence (EI) with self-reported confidence in managing medical emergencies.
 
-82% of students did not feel prepared; 91% could not administer injectable medications; students who reported satisfactory technical and practical training showed significantly higher confidence (p < 0.01); EI significantly predicted diagnostic preparedness (p = 0.04).
+82% of students did not feel prepared; 91% could not administer injectable medications; students who reported satisfactory technical and practical training showed significantly higher confidence (p < 0.01); students who felt prepared to diagnose had higher EI (5.21 vs 5.00, p = 0.04), but EI was not associated with overall confidence (p = 0.740).
 
-Dental emergency preparedness is multidimensional: technical training and EI are both independent predictors of confidence — purely cognitive curricula are insufficient; emotionally intelligent students are better equipped to translate knowledge into confident action.
+Dental emergency preparedness is multidimensional: training satisfaction was associated with confidence, while EI was linked only to perceived readiness to diagnose; all analyses were univariable, so no independent predictor can be claimed.
 
 ## 세줄요약
 
 단면연구 (n=100, 브라질 치과대학생) — 기술 지식·실기 훈련·감성지능 (Emotional Intelligence, EI)과 응급 처치 자기 확신도 (Perceived Confidence) 관계 분석.
 
-82%가 응급 처치 미준비 느낌; 91%가 주사용 약물 투여 불가; 충분한 기술+실기 훈련이 있는 학생은 자신감 유의하게 높음 (p<0.01); EI는 응급 진단 준비도를 유의하게 예측 (p=0.04).
+82%가 응급 처치 미준비 느낌; 91%가 주사용 약물 투여 불가; 충분한 기술+실기 훈련이 있는 학생은 자신감 유의하게 높음 (p<0.01); EI는 진단 준비도와만 연관 (5.21 vs 5.00, p=0.04), 전체 자신감과는 무관 (p=0.740).
 
-치과 응급 준비도는 다차원적 — 기술 훈련과 감성지능 양쪽이 독립 예측 변수; 인지적 교육만으로는 임상 응급 대응 확신도 형성에 불충분.
+치과 응급 준비도는 다차원적 — 훈련 만족도는 자신감과, 감성지능은 진단 준비도와 연관; 단변량 분석이라 독립 예측 변수로 볼 수 없음.
 
 ---
 
@@ -59,9 +59,10 @@ Dental emergency preparedness is multidimensional: technical training and EI are
 | Cannot administer injectable medications | 91% |
 | Mean EI score (TEIQue-SF) | 5.06 ± 0.49 |
 | Satisfactory training → confidence | p < 0.01 (significant) |
-| EI → diagnostic preparedness | p = 0.04 (significant) |
+| EI vs diagnostic preparedness | 5.21 vs 5.00, p = 0.04 (significant) |
+| EI vs overall confidence | p = 0.740 (not significant) |
 
-## Emotional Intelligence and Emergency Confidence — Mechanism
+## Emotional Intelligence and Emergency Confidence — Interpretation (hypotheses, not tested)
 
 - Students who felt able to diagnose emergencies had significantly higher EI scores
 - EI regulates emotional responses in high-stress clinical situations
