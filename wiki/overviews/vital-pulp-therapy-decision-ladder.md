@@ -23,7 +23,7 @@ tags: [VPT, vital-pulp-therapy, direct-pulp-capping, pulpotomy, MTA, Biodentine,
 > - 단, 올바르게 선별된 가역성 치수염 증례에서는 재료 차이가 사라진다 — 3-way 직접치수복조(DPC) RCT(Li 2026, n=120, 12개월): iRoot BP Plus(바이오세라믹) 88.5%·MTA 93.1%·Ca(OH)₂ 84.6%로 유의차 없음(p=0.6); 실패의 최강 예측인자는 재료가 아니라 인접면 우식(Proximal Lesion, OR=18.18) — 재료 선택보다 증례 선택(case selection)이 결과를 좌우.
 > - 전체 VPT 성공률 >93%(Elmsmari 2026 Bayesian NMA + CINeMA, 35 RCT); MTA vs Ca(OH)₂ HIGH certainty 우월, silicate끼리(MTA vs Biodentine)는 우열 없음.
 > - 유럽치내치료학회(ESE 2019) 4단계 위계: 간접치수복조(IPC) → 직접치수복조(DPC) → 부분치수절단술 → 전부치수절단술(침습도 순).
-> - 임상 pearl — 생활치수절단술(Vital Pulpectomy, Jang 2026): 치관부+상부치근 치수만 제거하고 근첨 생활치수 보존; Endoseem(바이오세라믹) ≥3 mm 차폐, 작업장 근첨서 2–3 mm 짧게, 충전관(crown) 필수.
+> - 임상 pearl — 생활치수절단술(Vital Pulpectomy, Jang 2026): 치관부+상부치근 치수만 제거하고 근첨 생활치수 보존; Endoseem(바이오세라믹) ≥3 mm 차폐, 작업장 길이는 근관 입구에서 2–3 mm 깊이(감염 부위가 있으면 그 하방 3 mm), 충전관(crown) 필수.
 > - 진단 게이트: 냉/전기치수검사(EPT) 양성, 자발통·30초 이상 지속통이면 비가역성 → 근관치료; 노출부 출혈이 선홍색·5분내 지혈되면 양호. 단, 증상성 비가역성 치수염 (SIP)의 전부 치수절단술은 AAPD 2025가 일부 허용하고 umbrella review(Mtalsi 2026)가 단기 80–95% 성공을 보고하나 기저 SR 11편 중 10편이 저/극저 품질 — 근거 약한 대안이지 DPC 적응증이 아니다.
 > - 미성숙 치근이 VPT에 유리하나, 성숙 치근도 올바른 진단이면 허용(Taha 2017).
 > - 추적 필수: 6·12·24개월(모든 NMA서 시간 경과로 성공률 감소); 실패 징후 — 통증·종창·누공·치근단 병변·내흡수.
@@ -149,7 +149,7 @@ No significant difference between materials (p=0.6; log-rank p=0.66). The decisi
 A clinical concept distinct from full root canal treatment: removes coronal + upper-root pulp while preserving apical vital pulp to stimulate tertiary dentin. Key protocol:
 
 - Material: Endoseem (bioceramic), ≥3 mm barrier thickness mandatory
-- Working length: 2–3 mm SHORT of apex (not at apex)
+- Working length: 2–3 mm below the canal orifice (3 mm beyond the infected area in proximal caries or cervical lesions)
 - Irrigation: NaOCl 5.25% + ultrasonic; EDTA not used (NaOCl handles smear layer)
 - Hemostasis: sustained pressure; Endoseem for persistent bleeding
 - Restoration: crown mandatory (Endoseem dissolves without crown seal)
