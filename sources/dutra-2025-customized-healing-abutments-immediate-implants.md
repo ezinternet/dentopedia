@@ -2,7 +2,7 @@
 title: "Effectiveness of customized healing abutments in immediate implants: a randomized clinical trial"
 authors: Dutra MDZ, De Carli JP, Dallepiane FG, Facenda JC, Da Silva PRP, Dal Bello Y, Dogenski LC, Di Domenico MB, Corazza PH
 year: 2025
-doi: 10.1590/1807-3107bor-2025.vol39.0084
+doi: 10.1590/1807-3107bor-2025.vol39.084
 journal: "Brazilian Oral Research 2025;39:e084"
 category: [immediate-implant]
 pdf_path: /Users/oracleneo/llm-wiki/papers/dutra-2025-customized-healing-abutments-immediate-implants.pdf
@@ -29,7 +29,7 @@ CHA use at immediate implant placement is favorable for gingival papilla preserv
 - **Authors**: Dutra MDZ, De Carli JP, Dallepiane FG, Facenda JC, Da Silva PRP, Dal Bello Y, Dogenski LC, Di Domenico MB, Corazza PH
 - **Year**: 2025
 - **Journal**: Brazilian Oral Research 2025;39:e084
-- **DOI**: 10.1590/1807-3107bor-2025.vol39.0084
+- **DOI**: 10.1590/1807-3107bor-2025.vol39.084
 - **Study Type**: rct
 - **Category**: immediate-implant
 
