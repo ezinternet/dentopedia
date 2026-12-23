@@ -118,7 +118,7 @@ ISQ와 삽입토크(IT)는 보완 지표(상관 r=0.44, I²>90%, Tisci 2026 SR+M
 | (Andersson 2019 — spine paper, [[overviews/isq-loading-threshold]] 참조) | rct | ISQ ≥65 early loading threshold |
 | (Bavetta 2024 — [[overviews/dental-materials-decision-ladder]] · [[overviews/sinus-lift-isq-loading-timing]] 참조) | in-vitro | Osstell vs Osseo 보정 |
 
-**즉시부하 ISQ 궤적 (Balshi 2005, prospective n=344 Brånemark)**: 식립 직후 ISQ 70.35 → 30일 66.38(안정성 딥 stability dip) → 60일 68.01 → 90일 68.82 회복. 연조직(type III/IV) + 구치부 + 여성에서 딥 더 크고 회복 더 느림. 생존율 98.5%. — 즉시부하 60일 이전 프로토콜 수정 금지의 근거.
+**즉시부하 ISQ 궤적 (Balshi 2005, prospective n=344 Brånemark)**: 식립 직후 ISQ 70.35 → 30일 66.38(안정성 딥 stability dip) → 60일 68.01 → 90일 68.82 회복. ISQ는 상악과 연질골에서 모든 시점에 더 낮았고, 성별 차이는 수술 당일만 유의했다. 생존율 98.5%. — 저자는 첫 2개월간 건드리지 않는 치유를 제안한다.
 
 **임상 ladder (loading 결정, ISQ 기반)**:
 1. **식립 직후 ISQ ≥70 + 1차 안정성 ≥35 Ncm** → Immediate provisional 가능 (전치부 단일치).
@@ -126,7 +126,7 @@ ISQ와 삽입토크(IT)는 보완 지표(상관 r=0.44, I²>90%, Tisci 2026 SR+M
 3. **식립 직후 ISQ < 60** → Conventional loading. 추가 healing 필요.
 4. **MSFA·GBR 동반** → ISQ 임계값 +3 보정 (augmented bone safety margin).
 5. **Type IV bone** → +2 보정.
-6. **즉시부하 시 30일 stability dip 주의** — Balshi 2005: dip 최저점(30일)까지 약 4 ISQ 하락 후 90일 자연 회복. 연조직·구치부·여성에서 더 심함 → 이 시기 protocol 변경 금지.
+6. **즉시부하 시 30일 stability dip 주의** — Balshi 2005: dip 최저점(30일)까지 약 4 ISQ 하락 후 90일 자연 회복. 상악·연질골은 ISQ 자체가 낮음 → 이 시기에는 건드리지 않는 치유를 권장(저자 제안).
 
 자세한 ladder는 [[overviews/isq-loading-threshold]] + chairside 도구는 [[interactives/2026-06-02_isq-rfa-loading-simulator-v1]] 참조.
 
@@ -259,7 +259,7 @@ ISQ와 삽입토크(IT)는 보완 지표(상관 r=0.44, I²>90%, Tisci 2026 SR+M
 ## Related Papers (added 2026-06-18)
 
 **즉시부하 ISQ 궤적·안정성 딥 (immediately loaded implants)**
-- [[implants/isq/balshi-2005-rfa-immediately-loaded-maxillary-mandibular]] — prospective (51명, 344 Brånemark, 90d): ISQ 70.4→66.4(30d 딥)→68.8(90d 회복); 연조직·구치부·여성에서 딥 더 크고 회복 더 느림; 생존율 98.5% — 즉시부하 60일 이내 프로토콜 수정 금지의 핵심 근거.
+- [[implants/isq/balshi-2005-rfa-immediately-loaded-maxillary-mandibular]] — prospective (51명, 344 Brånemark, 90d): ISQ 70.4→66.4(30d 딥)→68.8(90d 회복); 상악·연질골에서 ISQ가 더 낮음; 생존율 98.5% — 첫 2개월간 건드리지 않는 치유를 제안한 근거.
 
 **직경·위치가 ISQ에 미치는 영향**
 - [[implants/isq/kim-2013-implant-stability-retrospective-rfa-isq]] — retrospective (90 Osstem, 72명): ø5mm > ø4mm +5 ISQ, 하악 > 상악 +5 ISQ (p<0.05); 길이(10–13mm) 유의 영향 없음; 전 군 ISQ ≥65 달성 → 직경과 악궁 위치가 길이보다 ISQ에 더 크게 작용.
