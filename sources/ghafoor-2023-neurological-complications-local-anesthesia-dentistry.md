@@ -21,7 +21,7 @@ text_filename: ghafoor-2023-neurological-complications-local-anesthesia-dentistr
 
 Narrative (non-systematic) review of neurological complications following dental local anesthesia, organized by nerve — ophthalmic (CN V1), maxillary (CN V2), mandibular (CN V3), and facial (CN VII).
 
-Documents ocular complications (diplopia, ptosis, transient/permanent blindness) via inadvertent intravascular spread through the middle meningeal → ophthalmic artery pathway, mandibular-block paresthesia (7.3x risk with 4% articaine per Garisto et al.), and facial nerve palsy (Bell's palsy) as the most frequent neurological complication after IANB, with immediate (parotid-gland anatomic) vs delayed (sympathetic vasospasm/viral reactivation) mechanisms.
+Documents ocular complications (diplopia, ptosis, transient/permanent blindness) via inadvertent intravascular spread through the middle meningeal → ophthalmic artery pathway, mandibular-block paresthesia (more frequent with 4% solutions such as articaine and prilocaine), and facial nerve palsy (Bell's palsy) as the most frequent neurological complication after IANB, with immediate (parotid-gland anatomic) vs delayed (sympathetic vasospasm/viral reactivation) mechanisms.
 
 Cureus narrative review with no systematic search strategy or PRISMA methodology — findings are mechanism/case-report-level awareness points, not incidence estimates suitable for informed-consent quantification.
 
@@ -29,7 +29,7 @@ Cureus narrative review with no systematic search strategy or PRISMA methodology
 
 치과 국소마취(LA) 후 신경학적 합병증을 안신경(CN V1)·상악신경(CN V2)·하악신경(CN V3)·안면신경(CN VII)별로 정리한 서술적(비체계적) 리뷰.
 
-안구 합병증(복시·안검하수·일과성/영구 실명 — 중뇌막동맥→안동맥 경로의 우발적 혈관내 확산), 하악블록 감각이상(4% 아티카인 시 위험 7.3배, Garisto 등), IANB 후 가장 흔한 신경학적 합병증인 안면신경마비(벨마비, 즉시형=이하선 해부학적 변이·지연형=교감신경혈관연축/바이러스재활성화)를 다룸.
+안구 합병증(복시·안검하수·일과성/영구 실명 — 중뇌막동맥→안동맥 경로의 우발적 혈관내 확산), 하악블록 감각이상(아티카인·프릴로카인 등 4% 용액에서 더 흔함), IANB 후 가장 흔한 신경학적 합병증인 안면신경마비(벨마비, 즉시형=이하선 해부학적 변이·지연형=교감신경혈관연축/바이러스재활성화)를 다룸.
 
 체계적 검색전략·PRISMA 방법론이 없는 Cureus 서술적 리뷰 — 발생률 추정치가 아닌 기전·사례 수준의 인지 포인트로 취급해야 함.
 
