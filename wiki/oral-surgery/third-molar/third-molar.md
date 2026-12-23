@@ -2,7 +2,7 @@
 title: "구강외과·제3대구치(사랑니) — third-molar"
 authors: navigation
 year: 2026
-date: 2026-11-24
+date: 2026-12-23
 doi: N/A
 source: navigation
 category: oral-surgery/third-molar
@@ -15,20 +15,20 @@ tags: [navigation, category-index, third-molar]
 > [!summary] 한국어 핵심요약
 > - **분야**: 구강외과·제3대구치(사랑니)
 > - **범위**: Third molar (wisdom tooth) extraction — surgical indications/technique (flap design, bone removal, sectioning), coronectomy, pericoronitis, extraction complications (mandibular fracture, dry socket/alveolar osteitis), postop adjuncts (PRF/CGF, LLLT, cooled irrigation, pain management)
-> - **수록 논문**: 31편
+> - **수록 논문**: 32편
 
 ## Three-line Summary
 
 **Scope**: Third molar (wisdom tooth) extraction — surgical indications/technique (flap design, bone removal, sectioning), coronectomy, pericoronitis, extraction complications (mandibular fracture, dry socket/alveolar osteitis), postop adjuncts (PRF/CGF, LLLT, cooled irrigation, pain management)
-**Indexed papers**: 31 papers in `wiki/oral-surgery/third-molar/`.
+**Indexed papers**: 32 papers in `wiki/oral-surgery/third-molar/`.
 
 ## 세줄요약
 
 **분야**: 구강외과·제3대구치(사랑니)
-**수록 논문**: 31편
+**수록 논문**: 32편
 **하위 카테고리**: 없음
 
-## Papers in this Category (31)
+## Papers in this Category (32)
 
 | Paper |
 |---|
@@ -62,4 +62,5 @@ tags: [navigation, category-index, third-molar]
 | [[sun-2026-third-molar-health-management-expert-consensus|Expert consensus on the management of third molar health]] |
 | [[toledano-serrabona-2021-xenograft-periodontal-defects-mandibular-third|A systematic review and meta-analysis on the effectiveness of xenograft to prevent periodontal defects after mandibular third molar extraction]] |
 | [[torof-2023-the-role-of-antibiotic-use|The Role of Antibiotic Use in Third Molar Tooth Extractions: A Systematic Review and Meta-Analysis]] |
+| [[vandeplas-2021-cervicofacial-actinomycosis-third-molar-removal|Cervicofacial actinomycosis following third molar removal: case-series and review]] |
 | [[ye-2021-mandibular-third-molar-impaction-pathologies|Pathologies associated with the mandibular third molar impaction]] |
