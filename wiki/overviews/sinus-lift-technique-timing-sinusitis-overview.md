@@ -21,7 +21,7 @@ relations:
 > - 발치 전 변형 측방 거상(Yue 2022, 3년 증례): 잔존 골 1–2 mm가 12–14 mm로 늘었고, 13개월 뒤 발치와 즉시 식립을 했다. 순서를 뒤집는 전략이지만 1례 보고다. [확인]
 > - 바닥 결손이 있는 상동에서 막 우선 측방 거상은 1단계 완료율 97.2%였다. 1–7년 누적 생존은 96.5%였지만 8년에는 64.3%로 떨어져, 후기 꼬리를 추적해야 한다(Wen 2023, n=35/36). [확인]
 > - 부비동염 빈도(Rocha 2023, SR+MA 27편): 측방창 1.35%, 치조정 0.00%, 관골 임플란트는 sinus-slot 21.62% vs 상동 외 0.00%. 술식의 범주보다 세부 기법이 위험을 더 많이 결정한다. [확인]
-> - 술 전 만성 부비동염은 감염과 임플란트 손실의 1순위 예측인자다(Kozuma 2017, n=109, 121 상동, p=0.007). 모든 합병증 8건(6.6%)이 이 군에서 나왔다. 프로토콜은 비과 평가 → ENT 의뢰 → 클래리스로마이신 ≥12주 또는 FESS → 해소 확인 후 거상이다. [확인]
+> - 술 전 만성 부비동염은 감염과 임플란트 손실의 1순위 예측인자다(Kozuma 2017, n=109, 121 상동, p=0.007). 합병증은 상악동 121개 중 8건(6.6%)이었다. 저자는 거상 전에 만성 부비동염을 진단하고 적절히 치료하라고 권고한다(초록만 보유, 구체적 치료 프로토콜은 확인 불가). [확인]
 > - 가역·비가역 금기 분류(Pignataro 2008): 전문가 의견이라 수치는 인용할 수 없고, 후속 연구가 수치로 채우는 틀로 쓴다. [확인]
 > - 증례 수준 예방: 비강 스테로이드와 LTRA를 2개월 쓴 1례에서 울혈이 해소된 뒤 양측 거상을 했고 7개월 동안 부비동염이 없었다(Suzuki-Yamazaki 2020, n=1). [확인]
 > - 거상 직후 상악동 입구(MSO)가 일시적으로 좁아지는 것은 생리적 반응이다. 그 자체로 항생제를 늘릴 근거는 아니다(Sakuma 2020). [확인]
@@ -56,12 +56,12 @@ This cluster addresses the downstream complication — postoperative sinusitis �
 
 ### Preoperative chronic sinusitis: the #1 risk factor for infection and implant loss
 
-Kozuma 2017 (retrospective cohort, 109 patients, 121 sinuses, 252 implants) established the strongest multivariate signal for postoperative sinus complications after lateral augmentation: **preoperative chronic sinusitis was the #1 independent predictor of both postoperative infection (p=0.007) and implant loss (p=0.007)** by logistic regression. All 8 complicated cases (6.6%) occurred in the chronic-sinusitis-positive subset. The risk hierarchy from Kozuma 2017:
+Kozuma 2017 (retrospective cohort, 109 patients, 121 sinuses, 252 implants) examined postoperative complications after lateral augmentation by logistic regression: **preoperative chronic sinusitis had the strongest correlation with both postoperative infection (p=0.007) and implant loss (p=0.007)**. Complications occurred in 8 of 121 sinuses (6.6%). Order of correlation reported in the abstract:
 
-- *Infection axis*: chronic sinusitis > timing of implant insertion > membrane perforation (NS) > diabetes (NS)
-- *Implant loss axis*: chronic sinusitis > sex (male) > diabetes > postoperative denture use > membrane perforation
+- *Infection axis*: chronic sinusitis > timing of implant insertion
+- *Implant loss axis*: chronic sinusitis > sex > diabetes > postoperative denture use > membrane perforation
 
-The clinical protocol Kozuma proposes: mandatory preoperative rhinologic workup (SNOT-20 + nasal endoscopy + CT paranasal sinuses) → ENT referral if chronic sinusitis diagnosed → macrolide therapy (clarithromycin ≥12 weeks) or FESS to achieve clearance → confirm resolution → only then proceed to augmentation. Removable denture pressure over the grafted sinus should be avoided postoperatively.
+Kozuma concludes that chronic sinusitis should be diagnosed and treated with proper methods before augmentation. Only the abstract is held, so the work-up and treatment details cannot be cited from this paper.
 
 ### The Pignataro framework: when ENT involvement is mandatory, and what it can and cannot fix
 
@@ -72,7 +72,7 @@ Pignataro 2008 (Italian position paper, expert opinion — no original clinical 
 | Reversible (FESS-correctable) | OMC anatomical variants, chronic rhinosinusitis, nasal polyposis, oro-antral fistula | Correct via FESS (or, per Suzuki-Yamazaki 2020 below, medical management), then proceed to SFE |
 | Irreversible (absolute contraindication) | Cystic fibrosis, Kartagener's syndrome, primary immunodeficiency, sinonasal malignancy | SFE precluded |
 
-As expert opinion with no original incidence data, Pignataro 2008's specific numbers cannot be cited — but the *framework* is what later papers operationalize with data: Kozuma 2017 supplies the multivariate evidence that preoperative chronic sinusitis (a "reversible" condition in Pignataro's schema) is the dominant risk factor once actually measured, and Gulbey 2026 (Cluster 2) supplies the CBCT-based OMC-variant detection that the "preventive-diagnostic" step calls for. Read this way, Pignataro 2008 is the organizing skeleton the rest of Cluster 4 fills in with numbers.
+As expert opinion with no original incidence data, Pignataro 2008's specific numbers cannot be cited — but the *framework* is what later papers operationalize with data: Kozuma 2017 supplies the regression evidence that preoperative chronic sinusitis (a "reversible" condition in Pignataro's schema) is the dominant risk factor once actually measured, and Gulbey 2026 (Cluster 2) supplies the CBCT-based OMC-variant detection that the "preventive-diagnostic" step calls for. Read this way, Pignataro 2008 is the organizing skeleton the rest of Cluster 4 fills in with numbers.
 
 ### High-risk patients: ENT stratification before sinus lift
 
