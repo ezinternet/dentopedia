@@ -181,7 +181,7 @@ CBCT RBH 측정
 | **case-report** | [[sinus-lift/transcrestal/liu-2018-endoscopically-controlled-flapless-transcrestal-sinus]] | RBH 3.5mm에서도 내시경 보조 TSFE 가능 (특수기법) | 식립 ISQ 72.6 |
 | **sr+ma (n=14 RCTs)** | [[sinus-lift/lateral/toledano-2022-short-versus-standard-implants-sinus]] | 단임플란트(≤6mm) = 표준+거상 동등; MBL 더 적음 | 901 implants |
 | **sr+ma (17편, n=1,259 implants)** | [[sinus-lift/lateral/shah-2022-survival-rate-dental-implant-placed]] | 직접법(측방창) vs 간접법(치조정/골절단기·풍선·피에조) **formal head-to-head 생존율 비교** — 96.9%(337개) vs 97.0%(922개), 통계적 유의차 없음 | 6+13 studies, I²=0% |
-| **retrospective (n=11)** | [[sinus-lift/transcrestal/cho-2024-crestal-sinus-augmentation-limited-bone]] | **RBH <3mm에서도 전용 경치조골 키트로 TSFE 가능** — 골높이 2.1→8.8mm(+6.7mm, p<0.001), 천공 0건, 2단계(평균 202일 치유); 기존 "<3mm=측방창 표준" 문턱을 도전하나 소규모·대조군·임플란트 생존데이터 부재 | 서울성모병원 |
+| **retrospective (n=11)** | [[sinus-lift/transcrestal/cho-2024-crestal-sinus-augmentation-limited-bone]] | **RBH <3mm에서도 전용 경치조골 키트로 TSFE 가능** — 골높이 2.1→8.8mm(+6.7mm, p<0.001), 천공 건수 미보고, 2단계(CBCT 평균 202일, 치유 평균 225.5일); 기존 "<3mm=측방창 표준" 문턱을 도전하나 소규모·대조군·임플란트 생존데이터 부재 | 서울성모병원 |
 | **sr+ma (7 RCTs, ≥5yr)** | [[sinus-lift/lateral/aleman-2025-short-vs-long-implants-sinus-lift-5yr-sr-ma]] | **단임플란트 ≤6mm vs 거상+표준 임플란트 ≥5년 추적 SR+MA**: RR 2.37 (95% CI 0.83–6.78), NS — toledano-2022 단기 데이터를 장기로 연장해도 생존율 무차이 유지. 단, 포함 7편 중 5편 높은 비뚤림위험 (Rob2); 장기 선택지로 활용 신중 | 5yr min follow-up |
 
 [확인] **5mm가 critical threshold**. 단, OD 도입 시 4mm까지 TSFE 가능 영역 확장. **모든 술식 생존율 97–99% 동등**이라는 위 결론은 그동안 narrative-review·개별 SR 인용에 의존했는데, Shah 2022가 처음으로 직접법·간접법 양쪽을 대칭적 random-effects 비율 메타분석으로 직접 head-to-head 검증해(I²=0%, 양쪽 모두 저이질성) 정식 근거를 제공한다 — RBH 기준 기법 선택이라는 이 페이지의 핵심 원칙(원칙 2·3)을 통계적으로 뒷받침. **Derbishi 2026 SR+MA는 장기 생존 >97%를 추가 확인**하나, 경치조골의 실패율이 측방창보다 낮은 경향을 보고하면서도 **이를 환자선택 편향으로 명시 귀속**한다 — RBH 낮은 케이스가 측방창으로 선별되기 때문이며, 기법 우위 해석 불가 (근거 확실성 낮음).
@@ -484,7 +484,7 @@ Papers that cite this overview but were not yet covered above.
 
 - [[sinus-lift/transcrestal/song-2020-tenting-effect-implant-sinus-graftless]] — Retrospective (49 implants/26명): 임플란트 텐팅 효과가 골형성 견인 — 정점상방 골형성 39.1%, 돌출길이-신생골높이 유의 상관(p<0.001); 실패 전부 1차안정성 부족. (retrospective, 2020)
 - [[sinus-lift/transcrestal/manekar-2020-graftless-crestal-sinus-lift-simultaneous]] — Prospective (26개 임플란트/17명, RBH 4–8mm): 수압식 무이식 CHSL(CAS kit) 동시식립 1년 생존 100%, 골높이 +5.6mm, 천공 0건. (prospective, 2020)
-- [[sinus-lift/transcrestal/cho-2024-crestal-sinus-augmentation-limited-bone]] — Retrospective (n=11, RBH <3mm): 전용 경치조골 키트로 골높이 2.1→8.8mm(+6.7mm), 천공 0건, 2단계(202일) — "<3mm=측방창 표준" 문턱에 신흥 대안 제시 (소규모, 대조군·임플란트생존 데이터 없음). (retrospective, 2024)
+- [[sinus-lift/transcrestal/cho-2024-crestal-sinus-augmentation-limited-bone]] — Retrospective (n=11, RBH <3mm): 전용 경치조골 키트로 골높이 2.1→8.8mm(+6.7mm), 천공 건수 미보고, 2단계 — "<3mm=측방창 표준" 문턱에 신흥 대안 제시 (소규모, 대조군·임플란트생존 데이터 없음). (retrospective, 2024)
 
 ### 신규 추가 (2026-07-23)
 
