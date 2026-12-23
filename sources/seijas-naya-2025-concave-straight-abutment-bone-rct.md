@@ -47,7 +47,7 @@ Concave (slim) abutments offer a bone-protective advantage primarily in the crit
 ## 2. Key Contributions
 
 1. Longest published RCT comparing straight vs. concave (slim) abutment shapes on MBL — 24-month follow-up extending the same trial's 6-month data.
-2. First quantification of the **height × shape interaction**: increasing abutment height increases MBL in the straight group, but decreases MBL in the concave group (p<0.01 across all models).
+2. Quantifies the **height × shape interaction**: increasing abutment height increases MBL in the straight group, but decreases MBL in the concave group (p<0.01 across all models).
 3. Confirms that the concave abutment protective effect appears **early** (pre-loading, 8 weeks) and is sustained, though the mesial interaction reaches only borderline significance at 24 months (p=0.072).
 4. Generalized Additive Models (GAMs) used in addition to mixed linear regression to visualize the non-parametric effect of abutment height on MBL estimation — a methodological upgrade over earlier analyses.
 
@@ -105,6 +105,7 @@ Concave (slim) abutments offer a bone-protective advantage primarily in the crit
 - Concave group coefficient (mesial): **+1.948**, p=0.006; distal: +2.105, p=0.026; average: +2.016, p=0.006 (positive value = less MBL relative to straight)
 - Abutment height main effect (straight group): **positive association** with MBL (greater height → more bone loss)
 - Concave × height interaction: **negative coefficient** (mesial: −1.058, p=0.001; distal: −1.144, p=0.008; average: −1.094, p=0.001) — in concave group, greater height mitigates bone loss
+- **Caution**: the paper's Conclusion describes the opposite direction for straight abutments (height associated with positive bone growth); treat the interaction as exploratory
 
 ### Stability & Periodontal Indices
 - ISQ at 24 months: straight 70.2 ± 8.7, concave 71.0 ± 9.1 — no significant difference
