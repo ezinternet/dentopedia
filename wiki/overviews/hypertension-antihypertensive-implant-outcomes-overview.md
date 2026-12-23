@@ -83,7 +83,7 @@ A critical counterpoint is that survival does not equal success: antihypertensiv
 
 | Paper | Design | n | Key finding |
 |---|---|---|---|
-| [[drug/systemic-disease/seki-2020-antihypertensive-medications-clinical-parameters-anodized]] | Retrospective | 83 patients / 272 implants | Peri-implantitis 26.5% vs 4.7% (OR 7.38); survival: 0 implant loss |
+| [[drug/systemic-disease/seki-2020-antihypertensive-medications-clinical-parameters-anodized]] | Retrospective | 35 patients / 77 implants | Peri-implantitis 26.5% vs 4.7% (OR 7.38); survival: 0 implant loss |
 | [[drug/systemic-disease/carlos-2024-marginal-bone-loss-hypertension-hyperlipidemia-diabetes]] | Cross-sectional | 57 patients / 165 implants | 78.95% of the sample had HTN (p<0.001; not an MBL rate in HTN patients); AHT medication associated with MBL (confounded) |
 
 ### Perioperative Risk
@@ -139,7 +139,7 @@ The authors hypothesise that the drugs do more than correct disease-induced harm
 
 ## The Survival ≠ Success Distinction (Seki 2020)
 
-Seki 2020 is the most important counterpoint in this corpus. In a 7-year TiUnite cohort, antihypertensive users and non-users had **identical implant survival (0 losses in both groups)**, yet the antihypertensive group had dramatically higher **peri-implantitis prevalence**: 26.5% vs 4.7% (OR 7.38, p<0.001). Marginal bone loss was also greater.
+Seki 2020 is the most important counterpoint in this corpus. In a 7-year TiUnite cohort, antihypertensive users and non-users had **identical implant survival (0 losses in both groups)**, yet the antihypertensive group had dramatically higher **peri-implantitis prevalence**: 26.5% vs 4.7% (implant level, OR 7.38; at patient level 30.8% vs 9.1%, not significant). Marginal bone loss was also greater.
 
 The mechanism is speculative but plausible: antihypertensive medications (particularly those causing xerostomia — thiazides, beta-blockers) may alter salivary flow and composition → dysbiotic peri-implant microbiome → subclinical tissue inflammation that does not reach the failure threshold but accumulates as bone loss and tissue inflammation.
 
@@ -205,7 +205,7 @@ Papers that cite this overview but were not yet covered above.
 
 3. **Blood pressure control status rarely documented**: Hamadé 2024 meta-analysis identified this as the primary quality limitation across all 24 included studies. Whether outcomes track with BP value (e.g., SBP ≥140 vs SBP 120–139) is unknown.
 
-4. **The Seki 2020 peri-implantitis paradox needs replication**: OR 7.38 in a 7-year single-cohort study is compelling but based on n=83 patients. Does this hold across longer follow-up, other implant surfaces, and larger samples?
+4. **The Seki 2020 peri-implantitis paradox needs replication**: OR 7.38 in a 7-year single-cohort study is compelling but based on 35 patients (77 implants), and the patient-level difference was not significant. Does this hold across longer follow-up, other implant surfaces, and larger samples?
 
 5. **Perioperative BP surge and osseointegration**: Liu 2024 quantifies incidence but does not connect intraoperative BP events to later failure outcomes. Does the perioperative surge translate to higher EIF or MBL rates?
 
