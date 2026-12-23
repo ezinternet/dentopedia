@@ -62,7 +62,7 @@ Preoperative risk stratification is supported — patients with advanced bone re
 - Patients with more advanced bone resorption (greater pneumatization, lower bone height) showed significantly higher rates of mucosal thickening
 - Male-predominant sample (62.1%)
 - Sinus mucosal thickening prevalence: majority had some degree of thickening
-- Thin sinus membrane (<0.8mm) also noted as perforation risk: perforation risk lowest at 1.5-2mm membrane thickness
+- Perforation risk by thickness (lowest at 1.5-2mm; higher <0.8 or >3mm) is cited from earlier literature, not measured here
 
 ## 5. Limitations and Future Work
 
