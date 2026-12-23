@@ -36,11 +36,11 @@ source_collection: external
 
 ## 2. Key Contributions
 - 5항목 가중 점수 체계(항-SSA/Ro 항체, 타액선 생검 병리, 안구염색점수, Schirmer 검사, UWSF)
-- 총점 ≥4점 시 분류 기준 충족; 민감도 96.1%, 특이도 95.2%
+- 총점 ≥4점 시 분류 기준 충족; 민감도 96%(95% CI 92–98), 특이도 95%(92–97)
 - 2002 AECG 기준 대비 민감도·특이도 개선
 
 ## 3. Methodology and Architecture
-다국적 코호트 연구 (n=6,608) 데이터 기반 logistic regression + 전문가 합의.
+SICCA(3,514명)·Paris-Sud(1,011명)·OMRF(837명) 코호트의 증례 1,196건을 개발·검증 세트로 나눈 분석 + 전문가 합의.
 
 ## 4. Key Results and Benchmarks
 신기준은 2002 AECG 기준보다 진단 일관성 향상. 항-SSA(Ro) 항체 가중치 가장 높음(3점).
