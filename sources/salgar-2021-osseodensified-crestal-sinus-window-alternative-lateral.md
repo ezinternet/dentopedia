@@ -2,7 +2,7 @@
 title: "Osseodensified Crestal Sinus Window Augmentation: An Alternative Procedure to the Lateral Window Technique"
 authors: Salgar
 year: 2021
-doi: 10.1563/aaid-joi-D-19-00292
+doi: 10.1563/aaid-joi-D-19-00288
 category: [sinus-lift/transcrestal]
 pdf_path: /Users/oracleneo/llm-wiki/papers/salgar-2021-osseodensified-crestal-sinus-window-alternative-lateral.pdf
 pdf_filename: salgar-2021-osseodensified-crestal-sinus-window-alternative-lateral.pdf
@@ -32,7 +32,7 @@ bone gain comparable to lateral window with no membrane perforations.
 ## 1. Document Information
 - **Type**: Case report / case series (n = 3 patients)
 - **Journal**: Journal of Oral Implantology 2021;47(1):45
-- **DOI**: 10.1563/aaid-joi-D-19-00292 (manuscript text references aaid-joi-D-19-00288 in footer — minor inconsistency)
+- **DOI**: 10.1563/aaid-joi-D-19-00288 (manuscript text references aaid-joi-D-19-00288 in footer — minor inconsistency)
 - **Sample**: 3 healthy non-smoking patients with RBH 0.4–1.5 mm (single hyperpneumatized molar site; large posterior sextant with/without septum)
 - **Primary Question**: Can osseodensification be used to create a transcrestal "window" that achieves lateral-window-equivalent vertical bone gain in extremely atrophic posterior maxilla?
 
