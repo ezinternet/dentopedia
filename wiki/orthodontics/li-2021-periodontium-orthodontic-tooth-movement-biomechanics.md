@@ -19,7 +19,7 @@ Structured literature review (6,808 → 170 studies after quality filtering, IJO
 
 PDL cells (PDLCs) and osteocytes are proposed as primary mechanosensors within a novel 4-step sequential model: extracellular mechanobiology → cell strain → cell activation/differentiation (RANKL↑ compression, Runx2↑ tension, sterile inflammation) → tissue remodeling (bone resorption/formation, PDL width changes).
 
-Clinical implications include defining the optimal orthodontic force (OOF) to avoid sustained hyalinization or root resorption, with CBCT monitoring recommended for high-risk cases.
+Clinical implications include defining the optimal orthodontic force (OOF) to avoid sustained hyalinization or root resorption.
 
 ## 세줄요약
 
@@ -27,7 +27,7 @@ Clinical implications include defining the optimal orthodontic force (OOF) to av
 
 PDL 세포(PDLCs)와 골세포(osteocyte)를 일차 기계감지세포로 새롭게 제안하는 4단계 순차 모델: ①세포외 기계생물학 → ②세포변형 → ③세포 활성/분화(RANKL↑·Runx2↑·무균성 염증) → ④조직 재형성(골흡수/형성·PDL 폭 변화).
 
-최적 교정력(OOF)을 초과하면 지속 초자화나 치근흡수가 발생하므로 고위험군에서는 CBCT 모니터링이 권고됨.
+최적 교정력(OOF)을 초과하면 지속 초자화나 치근흡수가 발생할 수 있음.
 
 ## Summary
 Structured literature review (6,808 → 170 studies after quality/relevance filtering) updating OTM mechanisms for the 2020s decade. IJOS 2021. West China Hospital of Stomatology, Sichuan University.
@@ -42,7 +42,7 @@ Proposes new hypothesis: PDL cells (PDLCs) and osteocytes serve as primary mecha
   4. Tissue remodeling: compression side bone resorption + PDL compression; tension side new bone + PDL widening; root resorption risk at excess force
 - **Osteocyte role**: newly emphasized as mechanosensors transmitting canalicular signals to osteoclasts/osteoblasts
 - **Optimal orthodontic force (OOF)**: sufficient to activate remodeling without sustained hyalinization or root resorption
-- **Root resorption prevention**: avoid heavy/continuous forces; CBCT monitoring for high-risk cases
+- **Root resorption prevention**: avoid heavy/continuous forces
 - Research models: in vivo rat/mouse (most common), in vitro PDL cell culture, FEM analytical models
 
 ## Methodology
