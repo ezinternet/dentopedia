@@ -27,7 +27,7 @@ This double-blind randomized clinical trial (RCT) compared intraoral occlusal ad
 
 ## Key Contributions
 
-1. **Quantitative clinical evidence**: First clinical study to quantify DJMT benefit for single-crown zirconia restorations using RMS 3D inspection (Geomagic Control X).
+1. **Quantitative clinical evidence**: Quantifies DJMT benefit for single-crown zirconia restorations using RMS 3D inspection (Geomagic Control X).
 2. **26.5% adjustment reduction**: DJMT yielded mean 67.5 µm vs 91.8 µm conventional — statistically significant (P = .028).
 3. **Double-blind design**: Blind-coded crowns eliminate clinician selection bias, strengthening internal validity.
 4. **Location-independent benefit**: No anterior vs posterior difference (P = .450) — DJMT benefit applies broadly.
