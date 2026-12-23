@@ -10,7 +10,7 @@ text_filename: alnazzawi-2026-role-of-cold-atmospheric.txt
 ---
 
 ## Why Ingested
-Directly compares CAP vs APA for 3Y-TZP AND 5YSZ to dentin using self-adhesive resin cement — the exact clinical scenario for zirconia inlay/onlay cementation. First study to show CAP ≈ APA for dentin bonding across both generation zirconia types, and first to explicitly show that combining treatments (APA+CAP, HF+CAP) reduces rather than improves SBS. Contextualizes and extends the single-type plasma evidence in [[dental-materials/zirconia/kamis-2023-cold-plasma-zirconia-resin-cement-bond]] and challenges "more treatment = better" assumptions in [[dental-materials/zirconia/nasri-2025-surface-conditioning-zirconia-bonding-umbrella]].
+Directly compares CAP vs APA for 3Y-TZP AND 5YSZ to dentin using self-adhesive resin cement — the exact clinical scenario for zirconia inlay/onlay cementation. Shows CAP ≈ APA for dentin bonding across both zirconia types, and that combining treatments (APA+CAP, HF+CAP) reduces rather than improves SBS. Contextualizes and extends the single-type plasma evidence in [[dental-materials/zirconia/kamis-2023-cold-plasma-zirconia-resin-cement-bond]] and challenges "more treatment = better" assumptions in [[dental-materials/zirconia/nasri-2025-surface-conditioning-zirconia-bonding-umbrella]].
 
 ## One-line Summary
 In vitro study (n=200, 3Y-TZP + 5YSZ, 10,000 thermocycles): CAP and APA produce equivalent SBS to dentin; zirconia type (3Y vs 5Y) does not affect SBS; combined treatments (APA+CAP, HF+CAP) reduce rather than increase bond strength; MDP primer is essential.
@@ -24,7 +24,7 @@ In vitro study (n=200, 3Y-TZP and 5YSZ, 10,000 thermocycles) comparing cold atmo
 
 CAP and APA produced equivalent SBS (~17 MPa without primer, ~27 MPa with MDP primer); zirconia generation (3Y vs 5Y) did not significantly affect results (p=0.354); combination treatments (APA+CAP, HF+CAP) reduced bond strength vs single-modality treatments.
 
-MDP primer is the dominant variable (η²=0.86); CAP is a viable APA equivalent for clinical zirconia cementation, and combination surface treatments offer no advantage.
+Surface treatment (η²=0.94) and MDP primer (η²=0.86) both had large effects; CAP is a viable APA equivalent for clinical zirconia cementation, and combination surface treatments offer no advantage.
 
 ## 세줄요약
 
@@ -32,7 +32,7 @@ MDP primer is the dominant variable (η²=0.86); CAP is a viable APA equivalent 
 
 CAP와 APA 동등 (~17 MPa 프라이머 없음, ~27 MPa 10-MDP 프라이머 있음); 지르코니아 세대(3Y vs 5Y) 차이 없음 (p=0.354); 복합처리(APA+CAP, HF+CAP)는 오히려 결합강도 감소.
 
-10-MDP 프라이머가 최우선 결정 변수(η²=0.86); CAP는 APA의 임상적 동등 대안이며, 복합 표면 처리는 추가 이점 없음.
+표면처리(η²=0.94)와 10-MDP 프라이머(η²=0.86) 모두 효과가 큼; CAP는 APA와 결합강도가 비슷한 대안이며(in vitro), 복합 표면 처리는 추가 이점 없음.
 
 ## 1. Document Information
 - Journal: Biomaterials Investigations in Dentistry 2026;13:45563
@@ -41,10 +41,10 @@ CAP와 APA 동등 (~17 MPa 프라이머 없음, ~27 MPa 10-MDP 프라이머 있�
 - Funding/Conflicts: Not specified
 
 ## 2. Key Contributions
-- First study comparing CAP vs APA for zirconia-to-DENTIN bonding (previous studies focused on composite or resin-only)
+- Compares CAP vs APA for zirconia-to-DENTIN bonding
 - Demonstrates 3Y-TZP and 5YSZ produce equivalent SBS with proper protocol — zirconia generation does not dictate bonding protocol
 - Key finding: combinations (APA+CAP, HF+CAP) reduce SBS vs individual treatments — rough APA surface may interfere with CAP surface activation
-- Primer critical: 10-MDP primer addition is the single most impactful variable (η²=0.86)
+- 10-MDP primer had a large effect (η²=0.86), second to surface treatment (η²=0.94)
 - HF acid etching confirmed ineffective even when combined with CAP — no role for HF in zirconia cementation
 
 ## 3. Methodology and Architecture
