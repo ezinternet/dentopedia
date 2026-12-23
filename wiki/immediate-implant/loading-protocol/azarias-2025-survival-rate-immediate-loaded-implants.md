@@ -53,7 +53,7 @@ Electronic search of PubMed/MEDLINE, 2006 to February 2024, using MeSH descripto
 - Implant survival across all 15 included studies: >93% (range ~93.9–100%), follow-up 1–10 years, both maxilla and mandible, both All-on-4 and traditional (5–6+ implant) configurations.
 - Bergkvist et al (2009): mean ISQ 50.6 at placement (below the commonly cited 60 threshold) yet 98.2% survival at 3 years — full-arch/multi-implant splinting may tolerate lower individual-implant ISQ than single-implant immediate loading.
 - Mohamed et al (2022): mean ISQ >65 (adequate), 100% survival at 1 year; only study to explicitly confirm cantilever lengths met the clinically-acceptable 1.5× rule.
-- Marginal bone loss: <2 mm at 1 year in all reporting studies (values ranged roughly 0.07–1.6 mm depending on study/timepoint).
+- Marginal bone loss: <2 mm at 1 year in all reporting studies.
 - Prosthesis-level outcomes: provisional and definitive prosthesis survival was 100% in essentially every included study; provisional prosthesis fractures occurred in several studies but were always repairable.
 
 ## Related Papers
