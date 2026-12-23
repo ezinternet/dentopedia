@@ -15,7 +15,7 @@ source: synthesis
 > [!summary] 한국어 핵심요약
 > - 근육형/근막성 턱관절장애(Myogenous/Myofascial Temporomandibular Disorder, TMD)의 **보존적 물리치료 모달리티**(운동치료·도수치료·건침·분사신장·근육내주사/보툴리눔)를 머리-대-머리로 비교한 22편 종합 — 기존 5축 [[overviews/tmd-management-evidence-ladder]]의 물리치료 축을 모달리티 단위로 심화.
 > - **최상위 근거 결론**: 능동적(active) 치료가 수동적(passive)·약물 치료를 이긴다 — Yao 2023 BMJ 네트워크 메타분석(Network Meta-Analysis, NMA; 233 RCT, n=8,713, 59개입)에서 통증감소 TOP3가 인지행동치료(Cognitive Behavioral Therapy, CBT)+바이오피드백(위험차 Risk Difference, RD 36%), 하악 가동화(jaw mobilization, 36%), 수기 트리거포인트 치료(manual trigger-point therapy, 32%)로 모두 중등-높은 근거; 약물은 낮은 근거.
-> - **1차(foundation)**: 환자교육+자가관리+치료적 운동(therapeutic exercise) — 운동치료는 교합안정장치(Occlusal Splint)와 통증 동등·최대개구량(Maximal Mouth Opening, MMO)에서 일부 우월(Zhang 2021), 내장증 시술 후 조기 운동이 MMO·통증 회복(Zhu 2024).
+> - **1차(foundation)**: 환자교육+자가관리+치료적 운동(therapeutic exercise) — 운동치료는 교합안정장치(Occlusal Splint)와 통증·최대개구량(Maximal Mouth Opening, MMO) 모두 유의차 없음(Zhang 2021, RCT 6편), 내장증 시술 후 조기 운동이 MMO·통증 회복(Zhu 2024).
 > - **2차(core)**: 도수치료(Manual Therapy, MT) 추가 — 저작근 근막이완·마사지+하악 가동화가 대조군 대비 통증·MMO·압통역치(Pressure Pain Threshold, PPT) 개선(Calixtre 2015, GRADE 저~고), **MT+운동 병용이 최선**(González-Sánchez 2023 SR 15 RCT); 단 MT가 상담·보툴리눔보다 우월하진 않음(de Melo 2020).
 > - **3차(trigger-point 표적)**: 건침(Dry Needling, DN) ↔ 분사신장(Spray-and-Stretch)은 상호교환적 보조 — DN vs MT 간접비교 유의차 없음(Menéndez-Torre 2023 NMA, MD −0.263)이나 순위는 MT(SUCRA 0.932) > 심부건침(0.775); 분사신장은 DN에 비열등(Ustun 2024)하고 즉시 MMO↑(Koole 2019)·건침후통증 완화 보조(Martín-Pintado 2014, 단 효과 <6h).
 > - **4차(escalation)**: 근육내 주사 — 보툴리눔독소(Botulinum Toxin, BTX-A)는 근막통에서 위약 대비 근거가 엇갈리고(Zhu 2020 (출판 2024) 유의 감소, Saini 2024 비유의) **MMO 개선은 없음**; 저작근 주사는 교근(masseter) 65%·측두근 27% 집중(Nowak 2021). MT와 BTX 효과 동등(Calixtre·de Melo) → BTX는 1차 아님.
@@ -73,7 +73,7 @@ This NMA's verdict — active manual + behavioral therapies on top, drugs at the
 **Step 0 — Confirm myogenous subtype.** DC/TMD myalgia / myofascial pain / tendonitis / spasm; palpation + referral pattern (Chan 2022, Pal 2014). ~80%+ of TMD is manageable non-surgically (Alowaimer 2024).
 
 **Step 1 — Foundation: education + self-care + therapeutic exercise.**
-- Exercise therapy = occlusal splint for pain, with some MMO superiority (Zhang 2021 SR+MA).
+- Exercise therapy showed no significant difference from occlusal splints for pain or MMO (Zhang 2021 SR+MA, 6 RCTs).
 - Early exercise restores MMO and reduces pain after derangement procedures (Zhu 2024 SR).
 
 **Step 2 — Core: add manual therapy.**
