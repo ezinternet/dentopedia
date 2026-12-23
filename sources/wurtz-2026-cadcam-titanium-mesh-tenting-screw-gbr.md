@@ -58,7 +58,7 @@ CAD/CAM Ti 메시는 텐팅 스크루와 골증대 차이가 검출되지 않았
 
 ## 4. Key Results and Benchmarks
 
-**Bone gain at 6 months (T1):**
+**Bone height and width at 6 months (T1; absolute dimensions, not gain):**
 
 | Site | Tent-pole height | Ti-mesh height | Tent-pole width | Ti-mesh width |
 |---|---|---|---|---|
