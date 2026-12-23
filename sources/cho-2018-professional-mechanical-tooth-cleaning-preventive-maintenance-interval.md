@@ -1,8 +1,8 @@
 ---
 title: "Effective Management Interval Focused on Professional Mechanical Tooth Cleaning"
 authors: "Min Jeong Cho"
-year: 2018
-doi: "Not reported"
+year: 2017
+doi: "10.17135/jdhs.2017.17.6.508"
 category: [periodontics/oral-hygiene-instruction]
 pdf_path: /Users/oracleneo/llm-wiki/papers/cho-2018-professional-mechanical-tooth-cleaning-preventive-maintenance-interval.pdf
 pdf_filename: cho-2018-professional-mechanical-tooth-cleaning-preventive-maintenance-interval.pdf
@@ -19,7 +19,7 @@ A prospective interventional study in 33 healthy adults receiving weekly profess
 
 At the 4th weekly visit, plaque control score improved from 38.98 to 57.57 (p<0.001) and gingival index decreased from 1.55 to 0.85 (p<0.001). At 3‑month follow‑up, scores worsened (plaque 46.33, GI 1.15; p<0.05), but both remained improved vs baseline. At 6‑month follow‑up, plaque score was 48.93 (p<0.05 vs baseline) and GI was 1.01 (p<0.05 vs 3‑month).
 
-The optimal maintenance interval based on participant questionnaire responses (54.5% chose 1 month) and the finding that hygiene ability declined at 3 months suggests a 1‑month interval when proper self‑care skills are not yet established. Use of phase‑contrast microscopy and evaluation index scores showed motivational potential.
+The optimal maintenance interval based on participant questionnaire responses (54.5% chose 1 month) and the finding that hygiene ability declined at 3 months suggests a 1‑month interval when proper self‑care skills are not yet established. Phase‑contrast microscopy and evaluation index scores showed only non-significant motivational trends (p>0.05).
 
 ## 세줄요약
 
@@ -27,12 +27,12 @@ The optimal maintenance interval based on participant questionnaire responses (5
 
 4번째 주간 방문에서 치면세균막관리점수는 38.98에서 57.57로 향상되었고 (p<0.001), 치은염지수는 1.55에서 0.85로 감소하였다 (p<0.001). 3개월 추적관리 시 점수는 악화되었으나 (치면세균막 46.33, 치은염 1.15; p<0.05), 두 지표 모두 기준치보다는 개선된 상태를 유지하였다. 6개월 추적관리 시 치면세균막점수는 48.93 (기준 대비 p<0.05), 치은염지수는 1.01 (3개월 대비 p<0.05)이었다.
 
-참가자 설문 응답 (54.5%가 1개월 선택)과 3개월 시점에서 위생 관리 능력이 저하된 결과를 바탕으로, 올바른 자가관리 능력이 확립되지 않은 상태에서의 적정 관리주기는 1개월로 제안되었다. 위상차현미경과 평가점수 산출이 동기부여에 효과적인 것으로 나타났다.
+참가자 설문 응답 (54.5%가 1개월 선택)과 3개월 시점에서 위생 관리 능력이 저하된 결과를 바탕으로, 올바른 자가관리 능력이 확립되지 않은 상태에서의 적정 관리주기는 1개월로 제안되었다. 위상차현미경과 평가점수 산출은 동기부여 경향만 보였고 유의하지 않았다(p>0.05).
 
 ## 1. Document Information
 
-- Journal: Journal of Dental Hygiene Science, Vol 18(2): 65–72, 2018 (inferred from publication context; exact issue not reported)
-- DOI: Not reported
+- Journal: Journal of Dental Hygiene Science, Vol 17(6): 508–515, 2017 (the file name says 2018)
+- DOI: 10.17135/jdhs.2017.17.6.508
 - PMID: Not reported / PMCID: Not reported
 - Registration: Not reported
 - Funding: Supported by research grant from Research Institute of Clinical Dentistry, Praha Dental Clinic
