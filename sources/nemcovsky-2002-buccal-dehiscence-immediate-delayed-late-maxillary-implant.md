@@ -19,7 +19,7 @@ Controlled clinical trial (n=66 patients, 102 implants) comparing buccal dehisce
 
 Delayed placement produced the best defect reduction (height 88.8% vs. 77.4% immediate and 75.2% late; area 95.6% vs. 90.2% and 87.6%) — a middle timing beating both extremes, not a monotonic trend.
 
-Spontaneous membrane/cover-screw exposure and multiple simultaneous implant placement each independently predicted worse healing regardless of timing group.
+Spontaneous membrane/cover-screw exposure and multiple simultaneous implant placement were each associated with worse healing (no multivariable analysis is described).
 
 ## 세줄요약
 
@@ -27,7 +27,7 @@ Spontaneous membrane/cover-screw exposure and multiple simultaneous implant plac
 
 지연식립이 결손 감소율(높이 88.8% vs 즉시77.4%/후기75.2%, 면적 95.6% vs 90.2%/87.6%)로 가장 우수 — 양극단이 아니라 중간 시점이 승리.
 
-막 노출과 다수 임플란트 동시식립은 시점군과 무관하게 각각 독립적으로 치유를 악화시킴.
+막 노출과 다수 임플란트 동시식립은 각각 불량한 치유와 연관됨(다변량 분석 기술 없음).
 
 ## 1. Document Information
 
@@ -40,7 +40,7 @@ Spontaneous membrane/cover-screw exposure and multiple simultaneous implant plac
 
 - One of the earliest controlled comparisons isolating **placement timing** (immediate vs. delayed vs. late) as the primary variable for buccal dehiscence-defect healing under a common protocol (collagen membrane + bone graft)
 - Establishes delayed placement (extraction site closed with a full-thickness rotated palatal flap, implant placed some weeks later) as the empirically best-performing timing for buccal dehiscence resolution among the three tested
-- Identifies two independently significant modifiers of healing quality: **spontaneous membrane/cover-screw exposure** (worse outcome) and **number of simultaneously placed implants** (single implant > multiple implants)
+- Identifies two factors associated with healing quality: **spontaneous membrane/cover-screw exposure** (worse outcome) and **number of simultaneously placed implants** (single implant > multiple implants)
 - Predates and foreshadows the later mechanistic finding (Raabe 2025, Zhou 2025 — held in this wiki) that primary-closure integrity and mechanical factors, not graft material choice, dominate GBR outcomes at this indication
 
 ## 3. Methodology and Architecture
@@ -63,7 +63,7 @@ Spontaneous membrane/cover-screw exposure and multiple simultaneous implant plac
 | 3 — Late | 22 / 40 | 75.2% ± 17.99% | 87.6% ± 11.48% |
 
 - Between-group differences: statistically significant
-- Spontaneous implant cover-screw exposure: associated with significantly smaller defect height/area reduction (worse healing) regardless of group
+- Spontaneous implant cover-screw exposure: associated with significantly smaller defect height/area reduction (worse healing)
 - Single vs. multiple simultaneous implant placement: single implant placement produced significantly better healing results
 
 ## 5. Limitations and Future Work
