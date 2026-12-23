@@ -19,7 +19,7 @@ Pilot SEM in vitro study (Int J Periodontics Restorative Dent 2024) evaluating t
 
 Optimal roughness was achieved at 120 s for platinum foil veneers and 90 s for refractory die veneers; extending to 150 s provided no additional benefit in either group and risks over-etching ultrathin ceramics.
 
-This is the first study to demonstrate that fabrication technique creates structurally different intaglio surfaces requiring different HF etching durations — a clinically actionable distinction, though the pilot design (exploratory, no statistical analysis) limits generalization.
+The study reports that fabrication technique creates structurally different intaglio surfaces requiring different HF etching durations — a clinically actionable distinction, though the pilot design (exploratory, no statistical analysis) limits generalization.
 
 ## 세줄요약
 
@@ -27,7 +27,7 @@ This is the first study to demonstrate that fabrication technique creates struct
 
 백금박 기법은 120초, 내화 다이 기법은 90초에서 최적 미세거칠기 패턴; 150초는 양군 모두 추가 이점 없음 — 과에칭 위험 주의.
 
-제작 기법별로 인타글리오 표면 구조가 달라 최적 에칭 시간이 다르다는 첫 보고이나, 탐색적 설계(통계 분석 없음)로 일반화 제한.
+제작 기법별로 인타글리오 표면 구조가 달라 최적 에칭 시간이 다르다고 보고했으나, 탐색적 설계(통계 분석 없음)로 일반화 제한.
 
 ## Summary
 
@@ -35,7 +35,7 @@ Gonzalez-Martin et al. (2024) conducted a pilot in-vitro SEM investigation to de
 
 The 120-second protocol produced a favorable microroughness surface pattern in the platinum foil group, comparable to what was achieved with 90 seconds in the refractory die group. Extending etching time to 150 seconds did not improve the roughness pattern in either group. The unetched controls showed smooth surfaces inadequate for bonding.
 
-This is the first study to demonstrate that the fabrication technique creates structurally different intaglio surfaces, requiring different etching durations to achieve optimal bonding substrate morphology — a clinically actionable distinction for laboratory and chairside protocols.
+The study reports that the fabrication technique creates structurally different intaglio surfaces, requiring different etching durations to achieve optimal bonding substrate morphology — a clinically actionable distinction for laboratory and chairside protocols.
 
 ## Key Contributions
 
