@@ -48,7 +48,7 @@ PSIRF(2023–24 NHS 출시), NHS 일차의료 환자안전 전략(2024년 9월, 
 - **Project Sphere**: NHS England + Chief Dental Officer initiative specifically targeting dental safety culture; published huddle sheets June 2023
 - **Freedom to speak up guardians**: all NHS organisations required; response to high-profile failures (Lucy Letby case cited)
 - **Burnout/wellbeing**: NHS absence rate 5.6% in 2022; 170,000 staff left or considering leaving due to workload; Maslow-based NHS staff wellbeing needs framework
-- **Hierarchy and CRM**: crew resource management (CRM) from aviation; Korean Air 6509 anecdote (junior didn't speak up to senior) as hierarchy risk illustration; dental-specific mitigation: induction, huddles, visible name/role badges
+- **Hierarchy and CRM**: crew resource management (CRM) from aviation; Korean Air 8509 anecdote (junior didn't speak up to senior) as hierarchy risk illustration; dental-specific mitigation: induction, huddles, visible name/role badges
 
 ## Methodology
 
