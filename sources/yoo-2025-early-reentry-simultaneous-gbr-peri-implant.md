@@ -33,7 +33,7 @@ Early second-stage surgery at 2 months does not compromise GBR outcome and may e
 
 ## 2. Key Contributions
 
-- First preclinical study directly comparing early (2-month) vs conventional (4-month) re-entry surgery following simultaneous GBR with submerged implant healing using histomorphometric and 3D micro-CT endpoints.
+- Preclinical study comparing early (2-month) vs conventional (4-month) re-entry surgery following simultaneous GBR with submerged implant healing using histomorphometric and 3D micro-CT endpoints.
 - Demonstrates that re-entry surgery at the biologically sound 2-month point (after full resorbable collagen membrane resorption, ~6 weeks) does not disrupt ongoing bone regeneration or osseointegration.
 - Shows that early re-entry may produce denser, more mature connective tissue architecture in the peri-implant mucosa due to an additional 3-month period of soft-tissue maturation vs only 1 month in the late group.
 - Documents one implant failure (fibrin incarceration) in the late group, suggesting that extended submerged healing is not inherently safer.
