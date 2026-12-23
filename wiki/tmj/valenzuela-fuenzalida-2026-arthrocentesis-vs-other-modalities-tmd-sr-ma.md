@@ -46,7 +46,7 @@ The bottom line: **arthrocentesis does not demonstrate superiority** for pain or
 
 ## Key Contributions
 
-- Largest direct comparative SR+MA of arthrocentesis vs *all* therapeutic modalities (not conservative care alone).
+- Direct comparative SR+MA of arthrocentesis vs *all* therapeutic modalities (not conservative care alone).
 - Pathology-stratified analysis: disc displacement, osteoarthritis, arthralgia, "other" (JIA, condylar fracture, TMJ dysfunction syndrome).
 - Converts the prior "modest MMO benefit vs conservative" message into "no superiority once injections/arthroscopy/alternative protocols are the comparators."
 
