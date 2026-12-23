@@ -20,7 +20,7 @@ tags: [no-show, appointment-attendance, practice-management]
 
 Retrospective secondary analysis of 1,364 missed dental appointments (Prince Sultan Military Medical City, Riyadh, Jan–May 2024) characterizing the demographic and scheduling profile of non-attenders using descriptive statistics, chi-square, and ANOVA.
 
-The dominant non-attendance profile was single (56.2%), female (60.7%), aged ≤35 years (67.3%), new/initial-visit patients in morning slots; Tuesday had the highest count (331 missed); however, all formal association tests (age, gender, marital status vs. time/date/day) were non-significant (all p > 0.1).
+The dominant non-attendance profile was single (56.2%), female (60.7%), aged ≤35 years (67.3% [calc]), new/initial-visit patients in morning slots; Tuesday had the highest count (331 missed); however, all formal association tests (age, gender, marital status vs. time/date/day) were non-significant (all p > 0.1).
 
 Despite the descriptive skew, no patient characteristic reliably predicted timing of missed appointments; the authors recommend evening appointments and walk-in slots as operational interventions.
 
@@ -28,7 +28,7 @@ Despite the descriptive skew, no patient characteristic reliably predicted timin
 
 사우디 리야드 군병원 치과 미내원(no-show) 1,364건 후향적 2차 분석 (2024년 1~5월): 기술통계·카이제곱·ANOVA로 미내원 인구학적·스케줄링 프로파일 분석.
 
-미내원 우세 프로파일: 미혼 56.2%, 여성 60.7%, ≤35세 67.3%, 초진·오전 슬롯; 화요일 최다(331건); 그러나 연령·성별·혼인 상태와 예약 시간/날짜/요일 간 공식 연관 검정은 모두 비유의 (p > 0.1).
+미내원 우세 프로파일: 미혼 56.2%, 여성 60.7%, ≤35세 67.3% [계산], 초진·오전 슬롯; 화요일 최다(331건); 그러나 연령·성별·혼인 상태와 예약 시간/날짜/요일 간 공식 연관 검정은 모두 비유의 (p > 0.1).
 
 서술적 패턴에도 불구하고 어떤 환자 특성도 결석 시점을 예측하지 못함; 저녁 진료·워크인 슬롯을 운영 대책으로 권고.
 
@@ -57,7 +57,7 @@ Single-center retrospective secondary analysis of appointment records at the Den
 - Marital status: **Single 56.2%** (767) > Married 43.3% (591); Divorced 0.1%, Widow 0.3%.
 - Gender: **Female 60.7%** (828) > Male 39.3% (536).
 - Health status: Fit 59.4% > Unfit 40.6%.
-- Age: **≤25y 36.7%** + **26–35y 30.6%** = 67.3% of no-shows; ≥56y only **3.8%**.
+- Age: **≤25y 36.7%** + **26–35y 30.6%** = 67.3% [calc] of no-shows; ≥56y only **3.8%**.
 
 **Timing:**
 - **Morning slots** (8:00 AM–3:00 PM) most missed; fewer 4:00–8:00 PM.
