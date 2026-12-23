@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Systematic review analyzing 124 cases of
+Systematic review (Int J Oral Maxillofac Surg 2017; PubMed/MEDLINE, LILACS, Embase, Scopus) analysing 124 published cases of late mandibular fracture after third molar removal. Only the abstract is held in this wiki.
 
-late mandibular fracture following third molar
+The typical case was a man over 35 with a tooth in position II/III and B/C, completely impacted in bone, with local bone-like alterations; most late fractures happened in the second to fourth postoperative week, were generally not displaced, and were typically treated non-surgically.
 
-removal, identifying risk factors, timing, and management strategies.
+Excessive ostectomy and local alterations raise the risk, so conservative bone removal and dietary advice during the first weeks are the practical points.
 
 ## 세줄요약
 
-체계적 고찰 (Systematic Review, SR) analyzing 124 cases of
+체계적 고찰(Int J Oral Maxillofac Surg 2017; PubMed/MEDLINE·LILACS·Embase·Scopus): 제3대구치 발치 후 지연성 하악골 골절 124증례 분석. 이 위키는 초록만 보유한다.
 
-late mandibular fracture following third molar
+전형적 증례는 35세 초과 남성, II/III급·B/C 위치, 완전 골매복, 국소 골 변화 동반이었다. 지연 골절은 대부분 술후 2–4주에 발생했고 대체로 비변위성이었으며 전형적 치료는 비수술적이었다.
 
-removal, identifying risk factors, timing, and management strategies.
+과도한 골삭제 (Ostectomy)와 국소 병변이 위험을 높이므로, 보존적 골삭제와 술후 초기 몇 주의 식이 지도가 실무 요점이다.
 
 ## 1. Document Information
 - **Journal**: International Journal of Oral and Maxillofacial Surgery 2017;46(1):46-53
@@ -32,34 +32,23 @@ removal, identifying risk factors, timing, and management strategies.
 - **Year**: 2017
 
 ## 2. Key Contributions
-- Comprehensive analysis of late-onset (>24h postoperative) mandibular angle fractures after third molar extraction
-- Identifies key patient- and procedure-related risk factors predisposing to late fracture
-- Characterizes typical time window for fracture occurrence
-- Describes most common fracture patterns and management approaches
-- Differentiates late fracture from intraoperative mandibular fracture
+- Analysis of 124 published cases of late mandibular fracture after third molar removal
+- Describes the typical patient, tooth position, timing and treatment
 
 ## 3. Methodology and Architecture
-- Systematic review with case series analysis
-- Literature search in PubMed, Medline, Cochrane, and other databases
-- Included: case reports and case series describing late mandibular fracture (>24h postoperatively) following third molar extraction
-- Total: 124 cases compiled and analyzed
-- Data extracted: patient demographics, third molar classification, depth of impaction, time to fracture, precipitating event, treatment, outcome
-- No meta-analysis due to nature of data (case-level reporting)
+- Systematic review of published cases: PubMed/MEDLINE, LILACS, Embase, Scopus
+- Only the abstract is held
 
 ## 4. Key Results and Benchmarks
-- **Timing**: Most fractures occurred within 4 weeks postoperatively; peak risk at 1–3 weeks
-- **Gender**: Male predominance (males at higher risk due to greater masticatory force and higher prevalence of deeply impacted third molars)
-- **Tooth depth/classification**: Deeply impacted (horizontal and mesioangular) third molars associated with highest risk; Pell-Gregory Class III/C most common
-- **Risk factors**: Deep impaction, osteoporosis/osteopenia, prior radiation therapy, large follicular cysts, aggressive bone removal, thin lingual plate, immediate loading/trauma after extraction
-- **Precipitating event**: Many fractures triggered by normal chewing or minimal trauma
-- **Management**: Most treated with open reduction internal fixation (ORIF); outcomes generally favorable
-- **Fracture location**: Mandibular angle almost exclusively
+- **Patient**: male, over 35 years
+- **Tooth**: positions II/III and B/C, complete bony impaction, local bone-like alterations
+- **Timing**: mostly the second to fourth postoperative week
+- **Fracture and treatment**: generally not displaced; typical treatment non-surgical
+- **Risk**: excessive ostectomy and/or local alterations; dietary advice recommended
 
 ## 5. Limitations and Future Work
-- Data derived from case reports; likely significant underreporting
-- Heterogeneous reporting of surgical details limits risk factor analysis
-- No standardized definition of "late fracture" across included studies
-- Need for prospective registries to better quantify true incidence
+- Case-level data; no incidence estimate
+- The abstract does not report fracture-site percentages or trigger events
 
 ## 6. Related Work
 - Related to literature on mandibular third molar surgical technique (ostectomy, tooth sectioning)
