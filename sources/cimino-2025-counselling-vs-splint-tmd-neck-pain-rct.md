@@ -46,7 +46,7 @@ Adding an occlusal splint to counselling provides no additional benefit for neck
 
 ## 2. Key Contributions
 
-1. First RCT specifically powered to detect between-group differences in cervical outcomes (NDI) in TMD patients with coexisting neck pain.
+1. RCT designed to detect between-group differences in cervical outcomes (NDI) in TMD patients with coexisting neck pain.
 2. Demonstrates that self-management counselling alone is sufficient to improve neck pain and NDI in TMD patients — splint adds no cervical benefit.
 3. Supports international consensus that conservative self-management should be the primary TMD treatment modality.
 4. Highlights baseline imbalance in TMD pain (counselling group higher at baseline), requiring cautious interpretation of within-group TMD pain comparisons.
