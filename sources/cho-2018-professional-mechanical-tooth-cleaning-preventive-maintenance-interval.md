@@ -11,7 +11,7 @@ source_collection: external
 
 ## Why Ingested
 
-Prospective Korean study giving an empirical answer to a question [[periodontics/oral-hygiene-instruction/jo-2008-management-of-dental-biofilm-through]] argues for on principle — that recall/management interval should track the patient's own plaque-control skill rather than a fixed default. Also complements [[periodontics/farooqi-2015-periodontal-maintenance-recall-interval-sr]]'s general SPT recall-interval evidence with PMTC-specific Korean data (1-month interval optimal before self-care skill is established; degrades by 3 months).
+Prospective Korean study on the recall interval, a question left open by [[periodontics/oral-hygiene-instruction/jo-2008-management-of-dental-biofilm-through]] (retrospective, n=552, plaque control improving over repeated professional care). Also complements [[periodontics/farooqi-2015-periodontal-maintenance-recall-interval-sr]]'s general SPT recall-interval evidence with PMTC-specific Korean data (1-month interval optimal before self-care skill is established; degrades by 3 months).
 
 ## Three-line Summary
 
