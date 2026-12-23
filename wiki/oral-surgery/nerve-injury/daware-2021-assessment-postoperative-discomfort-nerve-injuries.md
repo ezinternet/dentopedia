@@ -17,7 +17,7 @@ tags: [third-molar, lingual-nerve-injury, paresthesia, postop-discomfort, trismu
 
 Prospective cohort study of 163 patients undergoing surgical extraction of impacted mandibular third molars (M3) to assess postoperative discomfort, complications, and neurosensory deficits.
 
-Transient lingual nerve injury (LNI) occurred in 4 patients (2.45% of cases; reported as 2%), resolving completely within 12 weeks, while no cases of inferior alveolar nerve paresthesia (IANP), dry socket, or postoperative infection were reported.
+Transient lingual nerve injury (LNI) occurred in 4 patients (2.45% [calc] of cases; reported as 2%), resolving completely within 12 weeks, while no cases of inferior alveolar nerve paresthesia (IANP), dry socket, or postoperative infection were reported.
 
 Although surgical extraction is a safe procedure with low long-term morbidity, adequate preoperative risk assessment and patient education regarding potential neurosensory deficits are critical.
 
@@ -25,7 +25,7 @@ Although surgical extraction is a safe procedure with low long-term morbidity, a
 
 매복 하악 제3대구치 (Mandibular Third Molar, M3) 외과적 발치를 시행한 환자 163명을 대상으로 수술 후 불편감, 합병증, 신경감각 결손을 평가한 전향적 코호트 연구임.
 
-일시적인 설신경 손상 (Lingual Nerve Injury, LNI)은 4명(2.45%, 본문 내 2%로 기술)에서 발생하여 12주 이내에 완전히 회복되었으며, 하치조신경 감각이상 (Inferior Alveolar Nerve Paresthesia, IANP)이나 건성 발치와 (Alveolar Osteitis / Dry Socket, AO), 술 후 감염 사례는 보고되지 않음.
+일시적인 설신경 손상 (Lingual Nerve Injury, LNI)은 4명(2.45% [계산], 본문 내 2%로 기술)에서 발생하여 12주 이내에 완전히 회복되었으며, 하치조신경 감각이상 (Inferior Alveolar Nerve Paresthesia, IANP)이나 건성 발치와 (Alveolar Osteitis / Dry Socket, AO), 술 후 감염 사례는 보고되지 않음.
 
 외과적 발치는 장기적인 합병증 발생률이 낮은 안전한 시술이나, 잠재적인 신경감각 저하 및 심리적 영향에 대한 철저한 사전 위험 평가와 환자 교육이 필수적임.
 
@@ -35,7 +35,7 @@ This prospective clinical study by Daware et al. evaluates the incidence of post
 
 ## Key Contributions
 
-* **Neurological Injury Quantitation**: Identifies a 2.45% (reported as 2%) incidence of temporary lingual nerve injury (4 out of 163 patients) associated with surgical third molar extractions. Crucially, all affected patients fully recovered tactile and nociceptive function within 12 weeks, which fits a mild, temporary injury (the study did not classify the injury type).
+* **Neurological Injury Quantitation**: Identifies a 2.45% [calc] (reported as 2%) incidence of temporary lingual nerve injury (4 out of 163 patients) associated with surgical third molar extractions. Crucially, all affected patients fully recovered tactile and nociceptive function within 12 weeks, which fits a mild, temporary injury (the study did not classify the injury type).
 * **Absence of IANI**: Documents 0% incidence of inferior alveolar nerve injury (IANI) in this sample, which in a sample of 163 cannot exclude a low risk.
 * **Patient-Reported Pain Profiles**: Demonstrates that by postoperative day 7, 98% of patients experience either no pain (32%) or only mild pain (66%) on a Visual Analogue Scale (VAS).
 * **Mouth Opening & Swelling Benchmarks**: Establishes that surgical removal results in a statistically significant reduction in mouth opening (mean interincisal reduction of 8.067 mm) and a significant increase in facial swelling at day 7 (p < 0.001).
@@ -60,7 +60,7 @@ This prospective clinical study by Daware et al. evaluates the incidence of post
   * *Severe pain (VAS 7–9)*: 1%
 * **Trismus & Swelling**: A statistically significant postoperative increase in facial swelling and a mean reduction in maximum interincisal opening of 8.067 mm (p < 0.001) were documented.
 * **Complication Rates**:
-  * *Lingual Nerve Injury (LNI)*: 2.45% (4 patients: 2 males, 2 females). All recovered fully within 12 weeks.
+  * *Lingual Nerve Injury (LNI)*: 2.45% [calc] (4 patients: 2 males, 2 females). All recovered fully within 12 weeks.
   * *Inferior Alveolar Nerve Injury (IANI)*: 0%
   * *Dry Socket (Alveolar Osteitis)*: 0%
   * *Postoperative Infection*: 0%
