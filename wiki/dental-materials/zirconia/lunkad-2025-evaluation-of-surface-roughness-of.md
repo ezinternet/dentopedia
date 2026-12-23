@@ -25,22 +25,22 @@ text_filename: lunkad-2025-evaluation-of-surface-roughness-of.txt
 
 ## Three-line Summary
 
-This in vitro study compared the effect of up to 10 flash sterilization cycles on the surface roughness of multilayered monolithic zirconia (MMLZ) specimens polished with three commercial polishing kits: EVE Diacera, SS White, and Ultradent Jiffy. All three systems produced clinically acceptable surface roughness (Ra ≤ 0.0325 μm) after 10 autoclave cycles, with no statistically significant differences within any single polishing system across cycles. The study supports reuse of polishing kits through the manufacturer-recommended maximum of 10 flash sterilization cycles without meaningful loss of polishing efficiency.
+This in vitro study compared the effect of up to 10 flash sterilization cycles on the surface roughness of multilayered monolithic zirconia (MMLZ) specimens polished with three commercial polishing kits: EVE Diacera, SS White, and Ultradent Jiffy. All three systems produced clinically acceptable surface roughness after 10 autoclave cycles (polished medians 0.023–0.025 μm; glazed control 0.0325 μm); within each system, roughness did not change significantly across cycles except for an EVE Diacera increase at cycle 5 (P=0.0009). The study supports reuse of polishing kits through the manufacturer-recommended maximum of 10 flash sterilization cycles without meaningful loss of polishing efficiency.
 
 ## 세줄요약
 
-다층형 단일체 지르코니아 (Multilayered Monolithic Zirconia, MMLZ) 시편 100개를 3종 연마 시스템(EVE Diacera, SS White, Ultradent Jiffy)으로 연마 후 플래시 고압증기멸균 1·5·10주기에 따른 표면조도 (Surface Roughness, Ra) 변화를 비교한 in vitro 연구. 세 시스템 모두 10주기 멸균 후에도 임상 허용 기준(Ra < 0.5 μm) 충족(최고값 Ra 0.0325 μm). 각 시스템 내 주기별 표면조도 차이는 통계적 유의성 없음 — 제조사 권장 최대 10주기 재사용 가이드라인 지지.
+다층형 단일체 지르코니아 (Multilayered Monolithic Zirconia, MMLZ) 시편 100개를 3종 연마 시스템(EVE Diacera, SS White, Ultradent Jiffy)으로 연마 후 플래시 고압증기멸균 1·5·10주기에 따른 표면조도 (Surface Roughness, Ra) 변화를 비교한 in vitro 연구. 세 시스템 모두 10주기 멸균 후에도 임상 허용 기준(Ra < 0.5 μm) 충족(10주기 후 중앙값 0.023–0.025 μm, 글레이징 대조군 0.0325 μm). 각 시스템 내 주기별 표면조도 차이는 EVE Diacera의 5주기 증가(P=0.0009)를 제외하면 유의하지 않음 — 제조사 권장 최대 10주기 재사용 가이드라인 지지.
 
 ## Summary
 
 Repeated chairside grinding of multilayered monolithic zirconia (MMLZ) restorations followed by polishing is routine clinical practice. Concern exists that multiple sterilization cycles degrade polishing instrument efficacy (rubber matrix hardening, thermal degradation). This study directly tested whether EVE Diacera, SS White (both manufacturer-recommended for zirconia), and Ultradent Jiffy (generic/universal polishing kit) maintain clinically acceptable polishing performance through 10 flash sterilization cycles.
 
-One hundred disc-shaped MMLZ specimens (Zolid Gen-X, 10 mm × 3 mm) were milled, assigned to polishing groups and sterilization-cycle subgroups (n=10 each), then surface roughness (Ra) was measured by profilometer and SEM. The glazed control group (no polishing) served as comparator. All three polishing systems produced surfaces with Ra well below the 0.5 μm clinical threshold throughout all sterilization cycles. Polished surfaces were consistently smoother than the glazed control (Ra 0.0325 μm). No statistically significant within-system change across 1, 5, or 10 cycles was detected for any polishing kit after Bonferroni correction.
+One hundred disc-shaped MMLZ specimens (Zolid Gen-X, 10 mm × 3 mm) were milled, assigned to polishing groups and sterilization-cycle subgroups (n=10 each), then surface roughness (Ra) was measured by profilometer and SEM. The glazed control group (no polishing) served as comparator. All three polishing systems produced surfaces with Ra well below the 0.5 μm clinical threshold throughout all sterilization cycles. Polished surfaces were consistently smoother than the glazed control (Ra 0.0325 μm). Within systems, the only significant change after Bonferroni correction was an increase for EVE Diacera at cycle 5 (P=0.0009).
 
 ## Key Contributions
 
-1. **First comparative study on sterilization-cycle effects across three MMLZ polishing kits**, including both manufacturer-recommended and generic systems.
-2. **Clinically acceptable Ra maintained through 10 flash autoclave cycles** — maximum Ra 0.0325 μm, all groups far below 0.5 μm threshold.
+1. **Comparison of sterilization-cycle effects across three MMLZ polishing kits**, including both manufacturer-recommended and generic systems.
+2. **Clinically acceptable Ra maintained through 10 flash autoclave cycles** — polished medians up to about 0.026 μm (glazed control 0.0325 μm), all groups far below 0.5 μm threshold.
 3. **Polished MMLZ surfaces were smoother than glazed controls** — glazed group Ra 0.0325 μm (highest); polished groups 0.022–0.025 μm.
 4. **Generic system (Ultradent Jiffy) equivalent to manufacturer-recommended kits** in polishing performance across all sterilization cycles.
 5. **EVE Diacera: statistically significant Ra increase at cycle 5 (P=0.0009), partial recovery at cycle 10** — the only within-system significant change, though still clinically acceptable.
@@ -76,7 +76,7 @@ One hundred disc-shaped MMLZ specimens (Zolid Gen-X, 10 mm × 3 mm) were milled,
 
 **Statistically significant vs. glazed control** (polished smoother): EVE Diacera at cycles 1 (P=0.0002) and 10 (P=0.0010); Ultradent Jiffy at cycles 5 (P=0.0003) and 10 (P=0.0001); SS White at cycles 1 (P<0.0001) and 5 (P<0.0001).
 
-**Within-system across cycles**: No significant differences within EVE Diacera (1E/5E/10E), Ultradent Jiffy (1U/5U/10U), or SS White (1W/5W/10W) — all P > 0.0011.
+**Within-system across cycles**: EVE Diacera rose significantly at cycle 5 (P=0.0009); no significant differences within Ultradent Jiffy (1U/5U/10U) or SS White (1W/5W/10W).
 
 **Cross-system comparisons**: Most pairwise comparisons between different polishing systems at same cycle were not statistically significant.
 
