@@ -3,7 +3,7 @@ title: "Minimally invasive glass-ceramic restorations: Clinical and patient-repo
 authors: Hjerppe J, Mühlemann S, Ioannidis A, Naenni N, Jung RE, Thoma DS
 year: 2025
 date: 2025-01-01
-doi: 10.1016/j.prosdent.2024.12.001
+doi: 10.1016/j.jdent.2025.105571
 source: hjerppe-2025-minimally-invasive-glassceramic-fullmouth-12year.md
 category: [prosthetic-materials]
 evidence_level: retrospective
