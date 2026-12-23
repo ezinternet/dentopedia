@@ -44,7 +44,7 @@ Subgroup analysis shows PRF/PRGF (not PRP) drive the residual-graft reduction, a
 
 ## 2. Key Contributions
 
-- Largest pooled synthesis to date specifically restricted to two-stage sinus floor elevation with DBBM ± platelet-derived enhancer (16 studies, 372 patients, 455 procedures), spanning PRP, PRF, and PRGF as distinct subgroups.
+- Pooled synthesis restricted to two-stage sinus floor elevation with DBBM ± platelet-derived enhancer (16 studies, 372 patients, 455 procedures), spanning PRP, PRF, and PRGF as distinct subgroups.
 - Demonstrates a genuine class-level bone-neoformation benefit (MD=5.92%) that is not sensitive to omission of the case-control study, with non-significant publication bias (Egger p=0.189, Begg p=0.102).
 - Shows residual graft volume reduction is driven by PRF (MD=−4.32) and PRGF (MD=−1.89) subgroups, not PRP — directly clarifies that "platelet concentrate" is not a uniform intervention.
 - Confirms implant stability (RFA) and survival rate are unaffected by adjunct type, healing interval, or DBBM particle size in every subgroup tested — decouples histomorphometric gain from functional/clinical implant outcomes.
