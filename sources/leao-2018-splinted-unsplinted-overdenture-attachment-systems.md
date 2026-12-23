@@ -40,12 +40,12 @@ SR+MA of 9 studies (984 implants, 380 patients) found no significant difference 
 
 ## 2. Key Contributions
 
-1. **Splinting vs unsplinting equivalence**: No statistically significant difference between splinted and unsplinted systems across all three primary outcomes (MBL, complications, survival).
+1. **Splinting vs unsplinting**: No statistically significant difference between splinted and unsplinted systems across all three primary outcomes (MBL, complications, survival).
 2. **PICO-driven SR+MA**: Focused specifically on the clinical question of splinting — separates this from attachment-type comparisons in broader reviews.
 3. **Marginal bone loss quantified**: MD −0.11 mm (95% CI: −0.37 to 0.14), P=.39 — favoring no difference.
 4. **Prosthetic complications**: RR 1.26 (95% CI: 0.80–1.99), P=.31 — no significant difference.
-5. **Implant survival**: RR 0.37% (95% CI: 0.10–1.36), P=.14 — no significant difference.
-6. **Clinical implication**: Choice between splinted (bar) and unsplinted (ball/stud) attachments may be guided by patient preference, cost, and maintenance burden rather than bone or complication risk.
+5. **Implant survival**: RR 0.37 (printed as 0.37%) (95% CI: 0.10–1.36), P=.14 — no significant difference.
+6. **Clinical implication**: Choice between splinted (bar) and unsplinted (ball/stud) attachments is not settled by these outcomes; preference, cost and maintenance are our suggested considerations.
 
 ## 3. Methodology and Architecture
 
@@ -71,7 +71,7 @@ SR+MA of 9 studies (984 implants, 380 patients) found no significant difference 
 |---------|------------|--------|---------|
 | Marginal bone loss | MD: −0.11 mm | −0.37 to 0.14 | .39 |
 | Prosthetic complications | RR: 1.26 | 0.80–1.99 | .31 |
-| Implant survival rate | RR: 0.37% | 0.10–1.36 | .14 |
+| Implant survival rate | RR: 0.37 (printed as 0.37%) | 0.10–1.36 | .14 |
 
 - All three outcomes showed **no statistically significant difference** between splinted and unsplinted systems.
 - Both splinted and unsplinted systems achieved comparable clinical performance across bone preservation, prosthetic maintenance, and implant retention.
