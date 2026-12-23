@@ -1,27 +1,14 @@
-Lee J, Park JS, Feng B, Wang KN.
-The utilisation of teledentistry in Australia: A systematic review and meta-analysis.
-Journal of Dentistry. 2024;149:105265.
-DOI: 10.1016/j.jdent.2024.105265
+TITLE: The utilisation of teledentistry in Australia: A systematic review and meta-analysis.
+AUTHORS: Lee Joshua, Park Joon Soo, Feng Boxi, Wang Kate N
+JOURNAL: Journal of dentistry 2024;149():105265
 PMID: 39059707
+PMCID: 
+DOI: 10.1016/j.jdent.2024.105265
 
-ABSTRACT (abstract-only — full text not retrieved)
-
-Teledentistry is the use of information-based technologies to deliver healthcare
-remotely — used in regional/rural/remote regions and during COVID-19. This
-systematic review and meta-analysis aimed to determine teledentistry utilisation
-in Australia. The authors searched PubMed, Google Scholar, EMBASE, and Web of
-Science to June 2024; the JBI Critical Appraisal Tools were used for quality/bias
-assessment.
-
-Eighteen articles met inclusion: six diagnostic tests, six cross-sectional studies,
-four economic evaluations, one qualitative study, one expert opinion.
-
-Teledentistry was accurate for screening caries (average sensitivity = 69.7%,
-average specificity = 97.4%); a non-significant negative correlation between
-specificity and sensitivity (r = 0.432). Opinions were MIXED from clinicians but
-POSITIVE from patients. Teledentistry may lead to savings for patients and
-healthcare providers.
-
-Conclusion: teledentistry increases healthcare access especially in
-regional/rural/remote areas and is an effective caries-screening tool; clinician
-opinions are mixed, with implementation barriers identified.
+## ABSTRACT
+BACKGROUND: Teledentistry is the usage of information-based technologies to deliver healthcare services remotely. It is used to deliver care in regional, rural and remote regions and was particularly useful to deliver care during the COVID-19 pandemic.
+OBJECTIVE: This systematic review and meta-analysis aimed to determine teledentistry utilisation in Australia.
+METHODS: The databases PubMed, Google Scholar, EMBASE and Web of Science were searched from inception to June-2024. The phrases "Dental" AND "Telehealth" AND "Australia" and "Teledentistry" AND "Australia" were used. Two authors completed the study selection and data extraction. The Joanna Briggs Institute Critical Appraisal Tools were used to assess quality and bias.
+RESULTS: Eighteen articles met the inclusion criteria. There were six diagnostic tests, six cross-sectional studies, 4 economic evaluations, one qualitative study and one expert opinion. Teledentistry was accurate for screening caries (average sensitivity=69.7 %, average specificity=97.4 %). There also appeared to be a non-significant negative correlation between specificity and sensitivity (r = 0.432). Opinions regarding teledentistry were mixed from clinicians but positive from patients. Teledentistry may also lead to savings for patients and healthcare providers.
+CONCLUSION: Teledentistry increases healthcare access especially for people in regional, rural and remote areas. It is an effective screening tool for caries. Whilst the opinions of clinicians were mixed, potential implementation barriers were identified which could improve opinions of clinicians and increase implementation.
+CLINICAL IMPORTANCE: This study demonstrates teledentistry as a satisfactory tool for screening caries. This could be beneficial to those with difficulties visiting dentists in-person, particularly if they live in regional, rural or remote areas.
