@@ -16,7 +16,7 @@ tags: [Clearfil-SE-Bond, microTBS, thermal-cycling, mechanical-cycling, fatigue,
 
 ## Three-line Summary
 
-In vitro study (42 molars, 6 groups) evaluating how simulated oral aging — thermal cycling (1,000 cycles) and mechanical load cycling (50,000 and 100,000 cycles) — reduces microtensile bond strength (µTBS) of Clearfil SE Bond to superficial dentin.
+In vitro study (42 molars, 7 groups) evaluating how simulated oral aging — thermal cycling (1,000 cycles) and mechanical load cycling (50,000 and 100,000 cycles) — reduces microtensile bond strength (µTBS) of Clearfil SE Bond to superficial dentin.
 
 Both thermal and mechanical cycling significantly reduced µTBS (p<0.001); mechanical cycling became significant at the 100K-cycle threshold; combined thermal + mechanical cycling produced no additive reduction beyond mechanical alone.
 
@@ -24,7 +24,7 @@ Clearfil SE Bond bonds degrade progressively with masticatory and thermal fatigu
 
 ## 세줄요약
 
-In vitro 연구(42개 구치, 6군): 열 사이클링(1,000회)과 기계적 하중 사이클링(50,000·100,000회)이 Clearfil SE Bond의 표층 상아질 미세인장결합강도(Microtensile Bond Strength, µTBS)에 미치는 영향 평가.
+In vitro 연구(42개 구치, 7군): 열 사이클링(1,000회)과 기계적 하중 사이클링(50,000·100,000회)이 Clearfil SE Bond의 표층 상아질 미세인장결합강도(Microtensile Bond Strength, µTBS)에 미치는 영향 평가.
 
 열 사이클링·기계적 사이클링 모두 µTBS를 유의하게 감소(p<0.001)시켰으며, 기계적 사이클링은 100K회에서 유의한 역치에 도달; 복합 사이클링(열+기계)은 기계적 사이클링에 추가 감소 효과 없음.
 
