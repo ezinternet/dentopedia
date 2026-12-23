@@ -33,10 +33,10 @@ No gold standard treatment exists; all 7 included RCTs had small sample sizes an
 
 Iatrogenic paresthesia of the inferior alveolar nerve (IAN) and lingual nerve (LN) occurs in 0.26–8.4% and 0.1–22% of relevant dental procedures, respectively. Keykha cites Padmanabhan's meta-analysis as an "annual incidence of persistent NSD of 18.67%" — but the source figure is a rate of **18.67 per 100 person-years** among patients who already had NSD after mandibular implant surgery (6 studies; crude 34/90 still affected at ≥1 year), not a percentage of all treated patients per year ([[oral-surgery/nerve-injury/padmanabhan-2020-neurosensory-disturbance-mandibular-implant-ma]]). This SR addressed a specific gap: treatments for *late* paresthesia (≥1 week post-procedure), deliberately excluding preemptive or adjunctive-during-procedure interventions.
 
-From 3122 database records, 7 RCTs were included. Treatments studied: PBM (4 studies), electroacupuncture (1), vitamin B12/pyrimidine ribonucleotides (1 arm within a 3-arm RCT), prednisolone (1). Microsurgery/nerve grafting did not appear in any qualifying RCT.
+From 3122 database records, 7 RCTs were included. Treatments studied: PBM (5 studies, one of them the 3-arm RCT with vitamin B12), electroacupuncture (1), vitamin B12/pyrimidine ribonucleotides (1 arm within a 3-arm RCT), prednisolone (1). Microsurgery/nerve grafting did not appear in any qualifying RCT.
 
 **Key findings**:
-- **PBM**: 4 of the PBM studies showed significant benefit in light touch, 2-point discrimination, and subjective VAS; one RCT (Miloro 2018, >90-day delay, IAN+LN) found no difference vs sham — suggesting delay-to-treatment and nerve type may moderate PBM efficacy
+- **PBM**: 4 of the 5 PBM studies showed significant benefit in light touch, 2-point discrimination, and subjective VAS; one RCT (Miloro 2018, >90-day delay, IAN+LN) found no difference vs sham — suggesting delay-to-treatment and nerve type may moderate PBM efficacy
 - **Vitamin B12 + pyrimidine ribonucleotides**: improved neurosensory recovery; no significant overall difference from PBM at 4 weeks; cost-effective alternative with fewer visits
 - **Prednisolone**: administration 3–6 weeks post-op accelerated sensation recovery; optimal timing window important; long-term corticosteroid risks (adrenal insufficiency, osteoporosis, GI) must be weighed
 - **Electroacupuncture**: minimal benefit — only tactile sensation improved; no 2-point discrimination or EPT benefit
@@ -62,7 +62,7 @@ From 3122 database records, 7 RCTs were included. Treatments studied: PBM (4 stu
 
 | Treatment | Studies (n) | Main Outcome |
 |---|---|---|
-| PBM (laser photobiomodulation) | 4 RCTs | Significant benefit in 3/4 studies; non-significant in 1 (>90-day delay) |
+| PBM (laser photobiomodulation) | 5 RCTs | Significant benefit in 4/5 studies; non-significant in 1 (>90-day delay) |
 | Vitamin B12 + pyrimidine ribonucleotides | 1 arm (Oliveira 2021) | Comparable to PBM at 4 weeks; superior to PBM acupuncture |
 | Prednisolone (corticosteroid) | 1 RCT (Seo) | Accelerates recovery when initiated 3–6 weeks post-op |
 | Electroacupuncture | 1 RCT (Oliveira 2017) | Only tactile sense improved; no EPT/2-pt discrimination benefit |
