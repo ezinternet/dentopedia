@@ -377,10 +377,9 @@ svg{max-width:100%;height:auto}
     document.getElementById("cardDip").classList.toggle("hidden", !dip);
     if(dip){
       var risky=[];
-      if(S.site==="post") risky.push("구치부");
       if(S.bone==="3"||S.bone==="4") risky.push("연질골(Type "+(S.bone==="3"?"III":"IV")+")");
       document.getElementById("dipRisk").innerHTML = risky.length
-        ? "<b>이 케이스는 딥이 더 깊고 회복이 느릴 수 있다</b> — "+risky.join(" · ")+". Balshi 2005는 연조직·구치부·여성에서 딥이 더 크고 회복이 느렸다고 보고한다. 추적 간격을 좁힌다."
+        ? "<b>이 케이스는 ISQ 값 자체가 낮게 나올 수 있다</b> — "+risky.join(" · ")+". Balshi 2005에서 ISQ는 연질골과 상악에서 모든 시점에 더 낮았다. 추적 간격을 좁힌다."
         : "일반적 회복 경과가 예상되는 조건이다. 그래도 30일 최저점은 정상 경과로 읽는다.";
     }
 
