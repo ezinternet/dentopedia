@@ -2,7 +2,7 @@
 title: "Quality of life of patients receiving short dental implants in microvascular free flaps: a five year prospective study"
 authors: Barbora Hocková, Rastislav Slávik, Dušan Poruban, Estevam A. Bonfante, Rolf Ewers, Adam Stebel, Yu-Chi Cheng
 year: 2025
-doi: 10.1038/s41598-025-01012-x
+doi: 10.1038/s41598-025-01012-3
 category: [implants]
 pdf_path: /Users/oracleneo/llm-wiki/papers/hockova-2025-short-implants-microvascular-free-flaps.pdf
 pdf_filename: hockova-2025-short-implants-microvascular-free-flaps.pdf
@@ -29,7 +29,7 @@ free flaps (fibula/iliac crest/scapular tip/medial femoral condyle). Assesses su
 - **Title:** Quality of life of patients receiving short dental implants in microvascular free flaps: a five year prospective study
 - **Authors:** Barbora Hocková, Rastislav Slávik, Dušan Poruban, Estevam A. Bonfante, Rolf Ewers, Adam Stebel, Yu-Chi Cheng
 - **Year:** 2025
-- **DOI:** 10.1038/s41598-025-01012-x
+- **DOI:** 10.1038/s41598-025-01012-3
 - **Study type:** prospective
 
 ## 2. Key Contributions
