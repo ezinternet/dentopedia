@@ -18,7 +18,7 @@ source_url: https://doi.org/10.1902/jop.2000.71.4.546
 
 Retrospective radiographic study (J Periodontol 2000; n=36 patients, each with 2 adjacent implants) measuring inter-implant crestal bone loss and lateral bone loss per implant.
 
-Inter-implant crestal bone loss was 1.04 mm when IID ≤3 mm vs 0.45 mm when IID >3 mm; lateral bone loss was ~1.34–1.40 mm per implant shoulder, and the ≥3 mm guideline derives mechanistically from two overlapping ~1.4 mm zones summing to ~2.8 mm.
+Inter-implant crestal bone loss was 1.04 mm when IID ≤3 mm vs 0.45 mm when IID >3 mm; lateral bone loss was ~1.34–1.40 mm per implant shoulder, and the ≥3 mm guideline derives mechanistically from two overlapping ~1.4 mm zones summing to ~2.8 mm [calc].
 
 The foundational "3 mm IID rule" comes from a 2000 study whose abstract does not state the implant connection — modern internal-conical platform-switched designs may perform differently, and subsequent case series have challenged direct applicability to contemporary implant systems.
 
@@ -56,7 +56,7 @@ The foundational "3 mm IID rule" comes from a 2000 study whose abstract does not
 | >3 mm | 0.45 mm |
 
 - Lateral bone loss: 1.34 mm (mesial) / 1.40 mm (distal) from each implant shoulder
-- **Mechanism**: two lateral loss zones (~1.4 mm each) = total 2.8 mm needed to prevent overlap → guideline of ≥3 mm
+- **Mechanism**: two lateral loss zones (~1.4 mm each) = total 2.8 mm [calc] needed to prevent overlap → guideline of ≥3 mm
 
 ## 5. Limitations
 - Implant connection type is not stated in the abstract
