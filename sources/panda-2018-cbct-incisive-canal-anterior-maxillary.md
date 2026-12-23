@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Cross-sectional CBCT study evaluating incisive canal dimensions
+Cross-sectional CBCT study (300 participants, eastern India) measuring the incisive canal and anterior maxillary bone thickness as background for immediate implant placement.
 
-and anterior maxillary bone thickness, with implications
+Mean diameters were 3.27 mm (nasopalatine foramen), 3.62 mm (incisive foramen) and 2.12 mm (canal); mean canal length was 10.66 mm, and the incisive foramen lay 13.81 mm from the labial cortical plate. Bone was thickest at the nasal spine level (10.94 mm), narrowest at the lower labial alveolus (7.16 mm) and averaged 8.36 mm.
 
-for immediate implant placement risk of canal perforation.
+Gender and age were important factors for these dimensions, which supports individual CBCT assessment before implants in the central incisor area; implant trajectories were not measured.
 
 ## 세줄요약
 
-Cross-sectional CBCT study evaluating incisive canal dimensions
+단면 CBCT 연구(300명, 인도 동부): 즉시식립의 기초 자료로 절치관 (Incisive Canal)과 상악 전치부 골 두께를 측정.
 
-and anterior maxillary bone thickness, with implications
+평균 직경은 비구개공 3.27 mm, 절치공 3.62 mm, 절치관 2.12 mm였다. 절치관 길이는 평균 10.66 mm, 절치공은 순측 피질골판에서 13.81 mm 떨어져 있었다. 골 두께는 비극 높이에서 가장 두껍고(10.94 mm) 하부 순측 치조골에서 가장 얇았으며(7.16 mm) 평균 8.36 mm였다.
 
-for immediate implant placement risk of canal perforation.
+성별과 연령이 이 수치에 중요한 인자였으므로 중절치 부위 임플란트 전 개별 CBCT 평가를 뒷받침한다. 임플란트 식립 궤적은 측정하지 않았다.
 
 ## 1. Document Information
 - **Title:** Cone beam computerized tomography evaluation of incisive canal and anterior maxillary bone thickness for placement of immediate implants
@@ -33,16 +33,18 @@ for immediate implant placement risk of canal perforation.
 - **Study type:** cross-sectional
 
 ## 2. Key Contributions
-Highlights incisive canal as a frequently under-appreciated anatomic constraint in central incisor IIP, especially when palatal positioning is pursued for buccal bone preservation.
+Reference dimensions of the incisive canal and anterior maxillary bone in 300 participants from eastern India, with variation by gender and age.
 
 ## 3. Methodology and Architecture
-Retrospective CBCT measurements: incisive canal dimensions, position relative to central incisors, and labial/palatal bone thickness.
+CBCT (Hyperion X9) of 300 participants; canal and foramen diameters, canal length, distance to the labial cortical plate, and bone thickness at three levels.
 
 ## 4. Key Results and Benchmarks
-Provides population-specific dimensional data. Quantifies how palatal IIP trajectories may approach canal walls.
+- Nasopalatine foramen 3.27 mm; incisive foramen 3.62 mm; canal 2.12 mm; canal length 10.66 mm (7.3–17.7)
+- Incisive foramen 13.81 mm from the labial cortical plate
+- Bone thickness: 10.94 mm at the nasal spine, 7.16 mm at the lower labial alveolus, 8.36 mm on average (male 8.54, female 8.18)
 
 ## 5. Limitations and Future Work
-Cross-sectional; single population; no outcome data.
+Cross-sectional; single population; no implant outcome data and no trajectory measurement.
 
 ## 6. Related Work
 - [[immediate-implant/anatomic-assessment/kan-2011-sagittal-root-position-immediate-implant-anterior]]
