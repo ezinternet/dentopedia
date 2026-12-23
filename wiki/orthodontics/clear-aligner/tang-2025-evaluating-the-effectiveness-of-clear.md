@@ -43,7 +43,7 @@ This retrospective study quantifies the biomechanical penalty of premolar extrac
 
 4. **Moderate crowding may be beneficial**: Higher initial crowding was paradoxically protective (negatively correlated with CoS leveling failure), possibly because it limits anterior retraction force intensity and thus reduces torque loss. In severe crowding, CoS leveling may be secondarily improved.
 
-5. **Pre-treatment CoS depth predicts difficulty**: Deep pre-treatment CoS (>2.5 mm) predicts greater leveling difficulty; plan for additional refinement aligner stages or consider hybrid CAT + fixed appliance approach.
+5. **Pre-treatment CoS depth predicts difficulty**: A deeper pre-treatment CoS predicts greater leveling difficulty; plan for additional refinement aligner stages or consider hybrid CAT + fixed appliance approach.
 
 ## Key Findings
 
