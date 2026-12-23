@@ -23,7 +23,7 @@ text_filename: wang-2024-changes-occlusal-contacts-cementation-zirconia.txt
 
 In-vitro bench study (Dentistry Journal 2024; Harvard School of Dental Medicine) — 30 identical zirconia crowns (Katana, 3Shape CAD-CAM) on 3D-printed casts of a prepared right maxillary first molar, mounted in maximum intercuspation, split into 70 μm (n=15) and 120 μm (n=15) cement-space groups.
 
-Occlusal contact area more than doubled after cementation in both groups (70 μm: 2339 ± 1206 → 6281 ± 3310 μm²; 120 μm: 2071 ± 909 → 5545 ± 3491 μm²; both p<0.001), and contact intensity (grayscale) rose by 0–30 units in 74% of 70 μm samples and 57% of 120 μm samples.
+Occlusal contact area more than doubled after cementation in both groups (70 μm: 2339 ± 1206 → 6281 ± 3310 μm²; 120 μm: 2071 ± 909 → 5545 ± 3491 μm²; both p<0.001), and contact intensity (grayscale) rose by 0–30 units in 74% of 70 μm samples and 57% [calc] of 120 μm samples.
 
 Cementation reliably increases occlusal contact area and intensity and can shift contacts from point to area contact (occasionally from central fossa onto cusp inclines), so a thorough occlusal re-evaluation after cementation is mandatory — and the smaller cement space carries the higher risk of hyperocclusion.
 
@@ -31,7 +31,7 @@ Cementation reliably increases occlusal contact area and intensity and can shift
 
 In-vitro 벤치 연구(Dentistry Journal 2024; 하버드 치과대학) — 상악 우측 제1대구치 지대치를 3D 프린팅한 석고모형에 동일 설계 지르코니아 크라운(Katana, 3Shape CAD-CAM) 30개를 제작, 최대 교합 접촉(Maximum Intercuspation, MIP)으로 교합기에 장착하고 시멘트 스페이서(Cement Space) 70 μm군(n=15)과 120 μm군(n=15)으로 나눠 비교했다.
 
-합착 후 교합접촉 면적이 두 군 모두 2배 이상 증가(70 μm: 2339 ± 1206 → 6281 ± 3310 μm²; 120 μm: 2071 ± 909 → 5545 ± 3491 μm²; 모두 p<0.001)했고, 접촉강도(그레이스케일)는 70 μm군 74%, 120 μm군 57%에서 0–30 단위 증가했다.
+합착 후 교합접촉 면적이 두 군 모두 2배 이상 증가(70 μm: 2339 ± 1206 → 6281 ± 3310 μm²; 120 μm: 2071 ± 909 → 5545 ± 3491 μm²; 모두 p<0.001)했고, 접촉강도(그레이스케일)는 70 μm군 74%, 120 μm군 57% [계산]에서 0–30 단위 증가했다.
 
 합착은 교합접촉 면적·강도를 일관되게 증가시키고 접촉을 점접촉에서 면접촉으로(때로는 중심와에서 교두 경사면으로) 이동시킬 수 있으므로 합착 후 교합 재평가가 필수이며, 시멘트 스페이서가 작을수록 과교합(Hyperocclusion) 위험이 크다.
 
@@ -84,7 +84,7 @@ In-vitro 벤치 연구(Dentistry Journal 2024; 하버드 치과대학) — 상�
 | 70 μm | 47% | 7% | 20% |
 | 120 μm | 33% | 17% | 7% |
 
-- Remaining samples showed no significant change in light intensity. Summed across bins: 74% of 70 μm samples and 57% of 120 μm samples showed some measurable intensity increase (arithmetic sum of the three reported bins).
+- Remaining samples showed no significant change in light intensity. Summed across bins: 74% of 70 μm samples and 57% [calc] of 120 μm samples showed some measurable intensity increase (arithmetic sum of the three reported bins).
 - The 70 μm group had the higher proportion of samples with increased intensity → higher hyperocclusion risk with the smaller cement space.
 
 **Pattern change (qualitative, reported in Discussion)**: many samples in both groups shifted from **point contact to area contact** after cementation; in extreme cases contacts migrated off the main functional area (central fossa) onto **cusp inclines** — a pattern that can destabilize occlusion and, if unadjusted, promote wear, microfractures, or restoration failure.
