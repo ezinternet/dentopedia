@@ -15,7 +15,7 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA of 11 RCTs (Medline/Embase search to August 2012; IJOMI 2014 supplement) comparing immediate vs conventional loading for single-implant crowns; outcomes assessed at 1, 2, 3, and 5 years.
+SR+MA of 11 RCTs (Medline/Embase search to August 2012; IJOMI 2014 supplement) comparing immediate with conventional (10 RCTs) or early (1 RCT) loading for single-implant crowns; outcomes assessed at 1, 2, 3, and 5 years.
 
 Immediate and conventional loading showed equivalent 1-year implant survival (OR 0.75, 95% CI 0.32–1.76), 1-year marginal bone loss (SMD −0.05 mm, 95% CI −0.41 to 0.31), and no differences at 2, 3, or 5 years; buccal mucosa recession results were contradictory across the 3 reporting RCTs.
 
@@ -23,7 +23,7 @@ Immediate loading of single-implant crowns is safe and equivalent to conventiona
 
 ## 세줄요약
 
-11개 RCT SR+MA(Medline/Embase 검색 2012년 8월; IJOMI 2014 보충호) — 단일 임플란트 단관의 즉시 vs 통상 로딩 비교; 1·2·3·5년 추적 결과 평가.
+11개 RCT SR+MA(Medline/Embase 검색 2012년 8월; IJOMI 2014 보충호) — 단일 임플란트 단관의 즉시 vs 통상 로딩(10편)·조기 로딩(1편) 비교; 1·2·3·5년 추적 결과 평가.
 
 즉시·통상 로딩 간 1년 생존율(OR 0.75, 95% CI 0.32–1.76)·1년 변연골소실(SMD −0.05 mm, 95% CI −0.41~0.31) 동등; 2·3·5년도 차이 없음; 협측 점막 퇴축은 3개 RCT에서 결과 불일치.
 
