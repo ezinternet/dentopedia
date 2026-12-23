@@ -101,7 +101,7 @@ The two TMJs are also paired and coupled through the occlusion and the muscles, 
 
 - **Role**: A movable fibrous socket that fills the incongruity between a convex condyle and a convex eminence, travelling with the condyle.
 - **Normal**: Biconcave, thinnest centrally (intermediate zone), posterior border thicker than anterior, medial thicker than lateral; the thick borders keep it seated on the round condyle. In the closed position it sits at **11:30–12:30** on the condyle ([[tmj/young-2015-internal-derangements-tmj-anatomy-diagnosis-management]]). Medially and laterally it is tied to the condylar poles by collateral (discal) ligaments; in human sections the lateral discal ligament merges with the capsule before inserting on the lateral pole ([[tmj/christo-2005-discal-attachments-human-temporomandibular-joint]]). In minipigs the lateral disc has 1.48–5.39× the GAG of the posterior attachments and the most anisotropic collagen ([[tmj/donahue-2023-characterization-temporomandibular-joint-disc-complex]]).
-- **The disc does not hurt**: it is completely devoid of nerve fibres (pgp9.5 negative) in the mouse ([[tmj/alfaro-2025-sensory-fiber-types-mouse-tmj]]). Displacement is therefore a mechanical event whose pain comes from what the condyle now loads instead.
+- **The disc does not hurt**: no nerve fibres were reliably detected in it (pgp9.5) in the mouse ([[tmj/alfaro-2025-sensory-fiber-types-mouse-tmj]]). Displacement is therefore probably a mechanical event whose pain comes from what the condyle now loads instead.
 - **Abnormal → pathology (DC/TMD internal derangement)** ([[tmj/young-2015-internal-derangements-tmj-anatomy-diagnosis-management]]):
 
 | Subtype | What the disc does | Sign |
