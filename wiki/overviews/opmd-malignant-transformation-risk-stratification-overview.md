@@ -84,7 +84,7 @@ WHO 협력센터 국제 합의문은 'potentially malignant disorder'를 'pre-ma
 | 연구 | 설계 | n | 풀링 MTR | 비고 |
 |---|---|---|---|---|
 | Pimenta-Barros 2025 | SR+MA (55편, 1934–2024) | 41,231 | **6.64%** (CI 5.21–8.21) | 역사적 최대 규모 |
-| Aguirre-Urizar 2021 | SR+MA (32편, 2015–2020) | NR | 3.5% (CI 2.2–5.1) | 최근 5년 |
+| Aguirre-Urizar 2021 | SR+MA (24편, 2015–2020) | 16,604명 | 9.8% (CI 7.9–11.7) | 최근 5년 |
 
 **MTR 예측인자 — Pimenta-Barros 2025 (n=41,231):**
 | 인자 | RR | 절대 MTR |
@@ -208,7 +208,7 @@ WHO 협력센터 국제 합의문은 'potentially malignant disorder'를 'pre-ma
 
 ### 백반증 악성전환 (OLK MTR)
 - [[oral-medicine/opmd/pimenta-barros-2025-leukoplakia-malignant-transformation-sr-ma]] — 최신 최대 규모 SR+MA (n=41,231, 6.64%); RR 인자 정량화 — **이 오버뷰의 1차 근거**
-- [[oral-medicine/opmd/aguirre-urizar-2021-leukoplakia-malignant-transformation-sr-ma]] — Pimenta-Barros 2025의 전신 (SR+MA, 2015–2020, 3.5%)
+- [[oral-medicine/opmd/aguirre-urizar-2021-leukoplakia-malignant-transformation-sr-ma]] — Pimenta-Barros 2025의 전신 (SR+MA 24편, 2015–2020, 9.8%)
 - [[oral-medicine/opmd/sapkota-2024-oral-leukoplakia-recurrence-malignant]] — 재발 OLK MTR RR=7.39, 수술 재발률 22%
 
 ### OLP 악성전환 (OLP MTR)
