@@ -1,0 +1,15 @@
+TITLE: Association between black stains and early childhood caries - A systematic review.
+AUTHORS: Asokan Sharath, Varshini Kirthi R, Geetha Priya P R, Vijayasankari V
+JOURNAL: Indian J Dent Res 2020;31(6):957-962
+ID[pmid]: 33753668
+ID[pmc]: -
+ID[doi]: 10.4103/ijdr.IJDR_327_20
+AFFILIATION: Department of Pediatric and Preventive Dentistry, K.S.R. Institute of Dental Science and Research, Tamil Nadu, India.
+SOURCE: PubMed abstract only (full text not retrieved)
+
+ABSTRACT
+OBJECTIVE: To systematically review the association between black stains and early childhood caries.
+METHODS: Seven electronic databases and hand search were carried out using keywords on black stains and early childhood caries. Articles published in English from January 1947 to January 2020 were included. A total of 38,686 articles were retrieved, and 38,645 duplicate and irrelevant records were removed. Among the 41 articles obtained, 21 articles were excluded after screening the title and abstracts. Fifteen articles were excluded after analyzing the full text. Finally, five articles with cross-sectional study designs were included in this review. Quality analysis was carried out using a modified Newcastle-Ottawa scale.
+RESULTS: All the five articles included in this review had a low risk of bias. Two articles showed a significant negative association and one article showed a significant positive association between black stains and early childhood caries.
+CONCLUSION: Cross-sectional design and heterogeneity of the included articles provide an ambiguous opinion on the association between black stains and early childhood caries. More of longitudinal studies following rigid methodology is needed to establish the association between black stains and early childhood caries.
+
