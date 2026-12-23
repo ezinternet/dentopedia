@@ -3,7 +3,7 @@ title: "Quality of life of patients receiving short dental implants in microvasc
 authors: Barbora Hocková, Rastislav Slávik, Dušan Poruban, Estevam A. Bonfante, Rolf Ewers, Adam Stebel, Yu-Chi Cheng
 year: 2025
 date: 2025-01-01
-doi: 10.1038/s41598-025-01012-x
+doi: 10.1038/s41598-025-01012-3
 source: hockova-2025-short-implants-microvascular-free-flaps.md
 category: [implants/short-narrow]
 evidence_level: prospective
