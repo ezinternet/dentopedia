@@ -6182,3 +6182,10 @@ tags: []
 - [[immediate-implant/esthetic-soft-tissue/groenendijk-2023-factors-associated-esthetic-outcomes-flapless]] — 다기관 전향적 증례군(6개 센터, 상악 전치 무판막 즉시식립·즉시수복 100명 중 3년 83명): 생존율 100%, PES 12.2·modPES 8.5·WES 8.2(1년 대비 감소 없음), 만족도 8.9/10, PES 부적절 2%; 협측 골결손 크기·흡연 무관, 측절치·넓은 협측 간극(PES −0.41/mm)·볼록한 맹출 형태(PES −1.26)는 낮은 점수와 연관
 - [[implants/berglundh-2003-de-novo-alveolar-bone-formation]] — 래브라도견 20마리·SLA 임플란트 160개(2시간~12주) 치유 챔버 모델: 혈병→육아조직→임시기질→직조골(1주 내 시작)→층판골, 1~2주에 pitch(초기안정) 부위 골이 흡수·교체되나 임플란트는 임상적으로 안정; 골유착=동적 과정 (초록만, 정량수치 없음)
 - [[immediate-implant/socket-shield/attia-2020-immediate-implant-placement-esthetic-zone]] — RCT 3편만 포함한 소켓실드(PET) vs 기존 즉시식립 SR(Ain Shams 2020): 3편 모두 치조정 골소실·순측골판 두께·PES·연조직 부피에서 유의한 우위(순측골판 높이는 Bissar 2017만 비유의), 효과크기·n·생존율 미보고, 눈가림 미보고
+
+## Batch ingest (added 2026-12-24) — 루트 PDF 4편: 파절 지대주 나사 제거 3편 + 전악 임플란트 인상 1편
+
+- [[prosthetic-materials/abutment-screw/nayana-2022-retrieval-fractured-implant-abutment-screws]] — Nayana 2022 · narrative-review(17편): 파절 지대주 나사 제거 술식 정리, 합의된 술식 없음·파절 빈도 0.5–8%(인용), 탐침→초음파 스케일러→홈+스푼 익스카베이터→상용 키트 순 프로토콜 제안(성공률 비교 없음)
+- [[prosthetic-materials/abutment-screw/sane-2023-clinical-tip-conservative-retrieval-fractured]] — Sane 2023 · case-report(n=1): 스케일러·탐침·근관 파일 실패 후 라이트바디 믹싱팁을 잘라 끼워 반시계 회전으로 제거; 칼라 높이~바로 아래 파절에만 적용
+- [[prosthetic-materials/abutment-screw/kazim-2025-design-use-customized-hand-instruments]] — Kazim 2025 · 술식 논문(성공률 미보고): 치즐(상악 접근 용이부)·해칫(구치부)·코튼 플라이어 반쪽(깊은 구치부)을 뾰족하게 갈아 파절편 가장자리를 반시계로 회전
+- [[digital-workflow/papazoglou-2019-accuracy-complete-arch-implant-impression]] — Papazoglou 2019 · in-vitro(인상 60회, 초록만): 교합인기용 실리콘+개방형 맞춤 트레이+비연결 = 폴리에테르+연결과 유의차 없음(나머지 4술식보다 정확), 플라스틱 기성 트레이에서는 최하위
