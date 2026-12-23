@@ -2238,6 +2238,7 @@ tags: []
 - [[drug/antibiotics/liu-2024-antibiotic-prophylaxis-surgical-nonsurgical-safety-umbrella-review]] — Liu 2024 (Int J Surg) · sr+ma · 우산리뷰(75 SR·725 RCT·119개 결과지표·163,832명, 78개 임상시나리오): 항생제 예방투여(AP) 56.3% 유의 이득이나 70%가 low~very-low 확실성; 창상 청결도와 효능은 대체로 무관, 방광경·화학요법후 무열성 호중구감소증은 내성/부작용 유의 증가 → 루틴 적용보다 케이스별 판단 필요
 
 ## 구강외과 (Oral Surgery)
+- [[overviews/oral-actinomycosis-infection-overview]] — **Overview** (2026-12-23, 21편): 구강·악안면 방선균 감염증 종합 — 네 임상형(경안면·치근단·골수염·괴사골 집락), 배양 50% 넘게 음성이라 조직검사+특수염색, 치료기간은 형태별(단기~6–12개월), RCT 없음
 - [[oral-surgery/third-molar/mathew-2026-root-migration-coronectomy-umbrella-review]] — Mathew 2026 · sr (엄브렐러, SR 13편·일차연구 178편): **치관절제술(coronectomy) 후 치근 이동** 발생 6%~거의 100%, 3–6개월 시작·1년 후 안정, 평균 2–4 mm; 젊은 나이·여성·치근/매복 형태가 위험인자, 드물게 치근노출·재수술; 개념적 위험층화 모델 (초록만, DOI 10.1007/s10006-026-01560-6)
 - [[oral-surgery/balaguermart-2015-immediate-bleeding-complications-in-dental]] — Balaguer-Martí 2015 · sr · 임플란트 즉시 중증출혈 증례 15편: 하악 견치부 최다, 설측 피질골 천공→설하동맥 손상, 임플란트 ≥15 mm, 즉시 70.6%·최대 7h 지연, 삽관 41%·기관절개 47%, 사망 0 (항응고 환자 제외)
 - [[oral-surgery/law-2017-floor-of-mouth-hematoma-following]] — Law 2017 · case-report(+문헌 25증례) · 구강저 혈종 84% 설측 천공 기인, 응급 기도확보 68%, 병원 수술관리 72%, 술전 3D 영상 1/17뿐 (초록만)
