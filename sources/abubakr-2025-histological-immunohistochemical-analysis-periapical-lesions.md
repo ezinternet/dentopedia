@@ -46,7 +46,7 @@ PG의 염증침윤 중증도(median score 4)가 RC(median score 3)보다 유의�
 ## 2. Key Contributions
 
 - Quantifies histological inflammatory severity (4-point scoring, ×400 field counts) showing PGs (median score 4, severe) exceed RCs (median score 3, moderate) in inflammatory cell density.
-- First study to directly correlate TGF-β1 and CD68 area-percentage immunoexpression between PGs and RCs and control pulp using ANOVA + post hoc Tukey.
+- Directly correlates TGF-β1 and CD68 area-percentage immunoexpression between PGs and RCs and control pulp using ANOVA + post hoc Tukey.
 - Demonstrates a significant negative Pearson correlation between TGF-β1 and CD68 within both PG (r=-0.8803) and RC (r=-0.1389) groups, proposed to reflect TGF-β1's shift from pro-inflammatory (macrophage recruitment) to immunosuppressive (macrophage activity reduction) signaling over lesion evolution.
 - Supports the biological plausibility that PGs are the more "active" immune-response lesion and RCs the more "stable"/chronic lesion, consistent with the Malassez-epithelial-rest cyst-transformation hypothesis discussed in prior literature.
 
