@@ -40,7 +40,7 @@ ALBB가 AUBB의 실행 가능한 대안임을 시사하지만, 낮은 근거 수
 
 ## 2. Key Contributions
 
-- Largest systematic review to date comparing implant survival in AUBB vs ALBB grafted sites (100 studies, 10,295 implants total).
+- Large systematic review comparing implant survival in AUBB vs ALBB grafted sites (100 studies, 10,295 implants total).
 - Establishes no statistically significant difference in ISR between AUBB (96.23%) and ALBB (97.66%) (p=0.54).
 - Identifies specific subgroup factors that significantly affect ISR within each graft type.
 - For AUBB: intraoral donor sites outperform extraoral sites (p=0.0003); cortical grafts outperform cortico-cancellous (p=0.005); partial edentulism outperforms total edentulism (98.08% vs 93.92%, p=0.0002); early placement outperforms immediate (97.60% vs 91.56%, p=0.018).
