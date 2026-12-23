@@ -1,5 +1,5 @@
 ---
-title: "Effect of implant protrusion length and initial bone height on initial bone gain after transcrestal sinus floor elevation: a retrospective cohort study"
+title: "Influence of implant protrusion length and initial bone height on intrasinus bone gain in transalveolar sinus floor elevation without bone graft: a 2-year retrospective study"
 authors: "Ziad Albash, Ali Khalil, Nadim Sleman"
 year: 2023
 doi: "10.1097/MS9.0000000000000870"
@@ -11,23 +11,23 @@ source_collection: external
 
 ## Why Ingested
 
-First retrospective cohort quantifying the independent effects of implant protrusion length (IPL) vs initial bone height (IBH) on initial bone gain (IBG) after graftless transcrestal SFE — shows IPL is the critical factor while IBH is not an influencing factor; complements [[sinus-lift/transcrestal/yu-2021-implant-protrusion-length-nongrafting-osfe]] which analyzed similar IPL-outcome relationships.
+First retrospective cohort quantifying the independent effects of implant protrusion length (IPL) vs initial bone height (IBH) on intrasinus bone gain (IBG) after graftless transcrestal SFE — shows IPL is the critical factor while IBH is not an influencing factor; complements [[sinus-lift/transcrestal/yu-2021-implant-protrusion-length-nongrafting-osfe]] which analyzed similar IPL-outcome relationships.
 
 ## Three-line Summary
 
-Retrospective cohort study (34 implants in 29 patients; Tishreen University, Syria; January 2020–September 2022) using motorized threaded bone expanders for graftless transcrestal sinus floor elevation with simultaneous implant placement, measuring initial bone height (IBH), implant protrusion length (IPL), and initial bone gain (IBG) by pre-operative and 6-month post-operative CBCT.
+Retrospective cohort study (34 implants in 29 patients; Tishreen University, Syria; January 2020–September 2022) using motorized threaded bone expanders for graftless transcrestal sinus floor elevation with simultaneous implant placement, measuring initial bone height (IBH), implant protrusion length (IPL), and intrasinus bone gain (IBG) by pre-operative and 6-month post-operative CBCT.
 
 Mean IBG was 1.69±0.44 mm at 6 months; IPL showed a strong positive correlation with IBG while IBH showed no significant correlation; membrane perforations occurred in 8.82% of cases (3/34) and were managed without aborting the procedure; 100% implant survival at 6 months.
 
-Implant protrusion length into the sinus is the critical determinant of initial bone gain in graftless transcrestal sinus floor elevation, while pre-operative residual bone height does not independently influence bone formation — supporting IPL as the primary clinical planning parameter.
+Implant protrusion length into the sinus is the critical determinant of intrasinus bone gain in graftless transcrestal sinus floor elevation, while pre-operative residual bone height does not independently influence bone formation — supporting IPL as the primary clinical planning parameter.
 
 ## 세줄요약
 
-전동 나사형 골확장기를 사용한 무이식 치조정접근 상악동 거상술(Transcrestal Sinus Floor Elevation, TSFE) + 동시 임플란트에 대한 후향적 코호트(34개 임플란트/29명; 시리아 티쉬린대; 2020–2022); 술전·6개월 후 CBCT로 초기 잔존 골 높이(Initial Bone Height, IBH)·임플란트 돌출 길이(IPL)·초기 골증가(Initial Bone Gain, IBG) 측정.
+전동 나사형 골확장기를 사용한 무이식 치조정접근 상악동 거상술(Transcrestal Sinus Floor Elevation, TSFE) + 동시 임플란트에 대한 후향적 코호트(34개 임플란트/29명; 시리아 티쉬린대; 2020–2022); 술전·6개월 후 CBCT로 초기 잔존 골 높이(Initial Bone Height, IBH)·임플란트 돌출 길이(IPL)·상악동 내 골증가(intrasinus bone gain, IBG) 측정.
 
 6개월 후 평균 IBG 1.69±0.44mm; IPL–IBG는 강한 양의 상관, IBH–IBG는 유의 상관 없음; 막 천공 8.82%(3/34, 시술 중단 없이 관리); 생존율 100%.
 
-무이식 TSFE에서 상악동 내 임플란트 돌출 길이(IPL)가 초기 골증가의 결정 인자이며, 술전 잔존골 높이는 독립적 영향 인자가 아님 — IPL이 임상 계획의 핵심 파라미터.
+무이식 TSFE에서 상악동 내 임플란트 돌출 길이(IPL)가 상악동 내 골증가의 결정 인자이며, 술전 잔존골 높이는 독립적 영향 인자가 아님 — IPL이 임상 계획의 핵심 파라미터.
 
 ## One-line Summary
 
@@ -35,7 +35,7 @@ Retrospective cohort (34 implants, 29 patients; motorized threaded bone expander
 
 ## 한줄요약
 
-후향적 코호트 (34개 임플란트, 29명; 전동 나사형 골확장기; 술전·6개월 후 CBCT): 평균 초기 골증가 (Initial Bone Gain, IBG) 1.69mm; 임플란트 돌출 길이 (Implant Protrusion Length, IPL)–IBG 강한 양의 상관; 초기 잔존 골 높이 (Initial Bone Height, IBH)–IBG 상관 없음; 막 천공 8.82%; 생존율 100% — IPL이 결정 인자, IBH는 영향 인자 아님.
+후향적 코호트 (34개 임플란트, 29명; 전동 나사형 골확장기; 술전·6개월 후 CBCT): 평균 상악동 내 골증가 (intrasinus bone gain, IBG) 1.69mm; 임플란트 돌출 길이 (Implant Protrusion Length, IPL)–IBG 강한 양의 상관; 초기 잔존 골 높이 (Initial Bone Height, IBH)–IBG 상관 없음; 막 천공 8.82%; 생존율 100% — IPL이 결정 인자, IBH는 영향 인자 아님.
 
 ## 1. Document Information
 
@@ -52,12 +52,12 @@ Retrospective cohort (34 implants, 29 patients; motorized threaded bone expander
 
 - Mean initial bone height (IBH): 6.37 ± 0.85 mm
 - Mean implant protrusion length (IPL): 2.01 ± 0.55 mm
-- Mean initial bone gain (IBG): 1.69 ± 0.44 mm
+- Mean intrasinus bone gain (IBG): 1.69 ± 0.44 mm
 - Membrane perforations: 3/34 (8.82%)
 - Implant survival rate at 6 months: 100%
 - Strong positive correlation IPL–IBG (r = high): IPL is the critical determinant
 - No significant correlation IBH–IBG: initial bone height does not independently influence bone gain
-- Conclusion: The length of implant protrusion into the sinus is the critical factor for initial bone gain in graftless transcrestal SFE
+- Conclusion: The length of implant protrusion into the sinus is the critical factor for intrasinus bone gain in graftless transcrestal SFE
 
 ## 3. Methodology and Architecture
 
@@ -73,7 +73,7 @@ Retrospective cohort (34 implants, 29 patients; motorized threaded bone expander
 |---|---|
 | Initial bone height (IBH) | 6.37 ± 0.85 mm |
 | Implant protrusion length (IPL) | 2.01 ± 0.55 mm |
-| Initial bone gain (IBG) | 1.69 ± 0.44 mm |
+| intrasinus bone gain (IBG) | 1.69 ± 0.44 mm |
 | Membrane perforations | 3/34 (8.82%) |
 | Survival rate | 100% (34/34) |
 
@@ -102,6 +102,6 @@ Retrospective cohort (34 implants, 29 patients; motorized threaded bone expander
 
 - **IBH (Initial Bone Height, 초기 잔존 골 높이)**: pre-operative residual alveolar bone height below sinus floor
 - **IPL (Implant Protrusion Length, 임플란트 돌출 길이)**: length of implant apex protruding beyond the native sinus floor into the sinus cavity
-- **IBG (Initial Bone Gain, 초기 골증가)**: new bone formed around the implant apex in the sinus at 6-month CBCT
+- **IBG (intrasinus bone gain, 상악동 내 골증가)**: new bone formed around the implant apex in the sinus at 6-month CBCT
 - **Motorized threaded bone expander (전동 나사형 골확장기)**: rotary instrument that condenses and elevates sinus floor via crestal approach
 - **Graftless TSFE (무이식 치조정접근 상악동 거상, TSFE)**: transcrestal sinus floor elevation relying solely on blood clot for bone formation
