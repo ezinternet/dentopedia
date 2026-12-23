@@ -52,7 +52,7 @@ Cross-sectional comparative study, Surendera Dental College and Hospital, Rajast
 
 ## Results
 
-- Interobserver agreement: kappa 0.635-0.87 across measures (P<0.01), indicating negligible bias.
+- Interobserver agreement: no significant interobserver bias by Cohen's kappa (P<0.01); kappa values are not in the held text.
 - NC presence: DM 93.5% (187/200) > HT 88.5% (177/200) > control 44.5% (89/200); HT group 1.9x controls, DM group 2.1x controls.
 - Total NC count (of 888 total): HT 394 (65.5%) > DM 356 (59.3%) > control 138 (23%).
 - Intergroup comparison: both disease groups significantly exceeded controls (P<0.05); HT vs DM not significantly different (P>0.05).
