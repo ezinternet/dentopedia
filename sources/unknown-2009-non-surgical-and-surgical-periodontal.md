@@ -1,7 +1,7 @@
 ---
-title: "만성 치주염의 비외과적 및 외과적 치주치료"
-authors: Unknown
-year: 2009
+title: "만성 치주염에서 비외과적 또는 외과적 치주치료 후 유지관리기 동안 임상적 변화의 비교"
+authors: Kim, Jee-Hyon; Chung, Hyun-Ju
+year: 2006
 doi: ""
 source: unknown-2009-non-surgical-and-surgical-periodontal.md
 category: periodontics
@@ -12,86 +12,39 @@ tags: [chronic-periodontitis, non-surgical-therapy, surgical-therapy, scaling-ro
 ---
 
 ## Three-line Summary
-
-Comprehensive review of non-surgical
-
-and surgical treatment approaches
-
-for chronic periodontitis with evidence-based outcomes.
+Non-randomized clinical comparison (Kim & Chung, 2006, Chonnam National University) of non-surgical therapy (scaling and root planing, 28 patients) and surgical therapy (19 patients) in non-smokers with moderate-to-severe chronic periodontitis, followed through 6 months of maintenance.
+Surgery reduced probing depth more at 1 month (1.36 vs 0.71 mm), but the gap narrowed by 6 months (1.10 vs 0.86 mm); recession at 6 months was greater after non-surgical therapy (0.90 vs 0.52 mm).
+At sites ≥7 mm, 6-month probing-depth reduction was nearly equal (3.93 surgical vs 3.87 mm non-surgical); allocation was not random, so the difference cannot be attributed to treatment alone.
 
 ## 세줄요약
+비무작위 임상 비교연구(전남대, 2006): 중등도 이상 만성 치주염 비흡연자에서 비외과적 치료(28명)와 외과적 치료(19명)를 유지관리기 6개월까지 비교.
+1개월 치주낭 깊이 감소는 외과가 더 컸으나(1.36 vs 0.71 mm) 6개월에는 차이가 줄었고(1.10 vs 0.86 mm), 6개월 치은퇴축은 비외과가 더 컸음(0.90 vs 0.52 mm).
+7 mm 이상 깊은 치주낭의 6개월 감소량은 거의 같음(외과 3.93, 비외과 3.87 mm); 무작위 배정이 아니어서 차이를 치료 효과로만 볼 수 없음.
 
-Comprehensive review of non-외과적 (Surgical)
+## Methodology
+- Journal of the Korean Academy of Periodontology 2006;36(1). Mean age 47.5 (non-surgical) and 47.3 years (surgical); systemically healthy non-smokers.
+- Non-surgical: scaling and root planing by quadrant at 1-week intervals. Surgical: gingivectomy or modified Widman flap in patients judged to need it at re-examination 1–6 months after non-surgical therapy.
+- Baseline was 1 month after treatment; recall with examination and prophylaxis at 1, 2, 3 and 6 months. One examiner.
 
-and 외과적 (Surgical) treatment approaches
+## Results (change from before treatment to 6 months of maintenance)
+| Sites | Measure | Non-surgical | Surgical |
+|---|---|---|---|
+| All | Probing depth reduction | 0.86 mm | 1.10 mm |
+| All | Recession increase | 0.90 mm | 0.52 mm |
+| All | Attachment level | 0.07 mm loss | 0.27 mm gain |
+| Initial ≤3 mm | Attachment loss | 0.63 mm | 0.39 mm |
+| Initial 4–6 mm | Probing depth reduction | 1.60 mm | 1.81 mm |
+| Initial 4–6 mm | Attachment gain | 0.48 mm | 0.75 mm |
+| Initial ≥7 mm | Probing depth reduction | 3.87 mm | 3.93 mm |
+| Initial ≥7 mm | Attachment gain | 2.05 mm | 1.78 mm |
 
-for chronic periodontitis with evidence-based outcomes.
+During maintenance, probing depth kept falling after non-surgical therapy and rose after surgery (p<0.01). Tooth mobility fell more after non-surgical therapy from month 3 (p<0.01).
 
-## 1. Document Information
-- **Type**: Literature review/educational article
-- **Year**: 2009 (Korean Journal of Aesthetic Dentistry)
-- **Subject**: Therapeutic management of chronic periodontitis
-- **Scope**: Comparative analysis of treatment modalities
+## Limitations
+- No randomization; surgical patients were those with residual need after non-surgical therapy.
+- 47 patients, one center, 6 months of maintenance.
 
-## 2. Key Contributions
-- Establishes hierarchy of periodontal disease treatment: non-surgical as primary therapy, surgical as adjunctive
-- Documents evidence for non-surgical periodontal therapy efficacy
-- Defines indications for surgical intervention when non-surgical fails
-- Reviews mechanisms by which both approaches achieve periodontal health
-- Provides clinical decision-making framework for treatment selection
+> Corrected 2026-12-23 against the held original: the file was previously described as a 2009 narrative review by an unknown author; it is a 2006 clinical comparison. The file name is kept so that links do not break.
 
-## 3. Methodology and Architecture
-- **Evidence Base**: Published literature on periodontitis treatment outcomes
-- **Non-surgical Treatment Components**:
-  - Mechanical debridement (scaling and root planing with hand or ultrasonic instruments)
-  - Biofilm control and patient oral hygiene
-  - Subgingival antimicrobial therapy (adjunctive)
-- **Surgical Treatment Options**:
-  - Periodontal regeneration (grafting, membrane techniques)
-  - Periodontal access flaps for deep pocket elimination
-  - Guided tissue regeneration (GTR)
-  - Osseous surgery
-- **Outcome Measures**: Probing depth reduction, clinical attachment level gain, bleeding reduction, bacterial composition changes
-
-## 4. Key Results and Findings
-- Non-surgical therapy alone achieves:
-  - Probing depth reduction
-  - Clinical attachment level improvement
-  - Gingival inflammation reduction
-  - Shift toward healthier microbial flora
-- Axelsson and Lindhe studies: Long-term improvements maintained with non-surgical approach
-- Badersten et al.: Similar outcomes with and without surgery for many cases
-- Surgical therapy reserved for:
-  - Residual pockets >4mm after non-surgical therapy
-  - Need for periodontal regeneration
-  - Access limitations requiring surgical visibility
-  - Esthetic requirements
-
-## 5. Clinical Implications
-- Non-surgical therapy is primary treatment for chronic periodontitis
-- Mandatory re-evaluation phase critical—assess response before surgical intervention
-- Patient motivation and compliance essential for sustained results
-- Supportive periodontal therapy (SPT) maintains treatment outcomes long-term
-- Surgical intervention rates decreased with evidence-based non-surgical approach
-- Combined approach (non-surgical + surgical) most effective for advanced disease
-
-## 6. Limitations and Future Work
-- Outcomes vary based on patient compliance
-- Long-term maintenance requires ongoing professional care and patient self-care
-- Response to therapy influenced by systemic factors (smoking, diabetes, etc.)
-- Need for standardized outcome reporting across studies
-- Clinical trial data for newer antimicrobial agents
-
-## 7. Glossary
-- **Chronic periodontitis (만성 치주염)**: Bacterial infection of periodontal tissues with slow progression and attachment loss
-- **Non-surgical therapy (비외과적 치료)**: Mechanical and antimicrobial treatment without surgical flaps
-- **Scaling and root planing (치석제거 및 치근활택술)**: Mechanical removal of subgingival biofilm and calculus
-- **Probing pocket depth (치주낭 깊이)**: Measurement from gingival margin to base of pocket
-- **Clinical attachment level (임상부착수준)**: Measurement of periodontal support loss
-- **Supportive periodontal therapy (주기적 치주치료)**: Ongoing professional care to maintain treatment outcomes
-
-## Related Work
-- Periodontal microbiology and pathogenesis
-- Evidence-based treatment guidelines (AAP, ESE)
-- Systemic factors influencing periodontitis severity and treatment response
-- Regenerative periodontal surgery outcomes
+## Why Ingested
+→ [[periodontics/non-surgical-instrumentation/unknown-2009-non-surgical-and-surgical-periodontal]]
