@@ -46,7 +46,7 @@ relations:
 
 ## Three-line Summary
 
-Systematic review (10 studies, 2 RCTs, n=258) of clear aligners in post-surgical orthodontic management. Skeletal/dental stability was comparable to fixed appliances; RCT evidence showed significantly better OHIP-14 (p=0.004), OQLQ-22 (p=0.002), and periodontal health with clear aligners. Surgery-first protocols with CA reduced treatment duration by ~4.8 months vs fixed appliances.
+Systematic review (10 studies, 2 RCTs, n=258) of clear aligners in post-surgical orthodontic management. Skeletal/dental stability was comparable to fixed appliances; RCT evidence showed significantly better OHIP-14 (p=0.004), OQLQ-22 (p=0.002), and periodontal health with clear aligners. Surgery-first protocols with CA reduced treatment duration by ~4.8 months [calc] vs fixed appliances.
 
 ## 세줄요약
 
