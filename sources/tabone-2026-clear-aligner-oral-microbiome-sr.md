@@ -44,7 +44,7 @@ Systematic review (PRISMA, PROSPERO 628072) of 12 observational studies (4 hours
 
 ## 2. Key Contributions
 
-- First SR to unify **microbial composition data** (16S rRNA sequencing, qPCR, CRT bacteria system) with **clinical periodontal/caries parameters** (PI, GI, BOP, PPD) across the full time spectrum of CA treatment, from 4 hours to 12 months.
+- SR combining **microbial composition data** (16S rRNA sequencing, qPCR, CRT bacteria system) with **clinical periodontal/caries parameters** (PI, GI, BOP, PPD) across the full time spectrum of CA treatment, from 4 hours to 12 months.
 - Organizes evidence around two PICO-derived research questions: (Q1) associations between specific oral microbial composition and CA treatment; (Q2) impact of CA on oral health parameters that in turn influence the microbiome.
 - Synthesizes findings across short-term (4–24h), medium-term (up to 6 months), and long-term (12 months) time horizons, showing a consistent pattern of early transient dysbiosis followed by relative microbial stabilization under CA compared to FA.
 - Flags one dissenting study (Wang et al., inferred metagenome analysis) that found both FA and Invisalign caused oral microbiome dysbiosis, with Invisalign not outperforming FA and showing higher predisposition to periodontal disease-associated metabolic pathways — directly countering the review's dominant narrative.
