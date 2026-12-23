@@ -22,7 +22,7 @@ relations:
 
 Meta-analysis of 24 RCTs (951 participants; 10 gingivitis, 14 periodontitis) evaluating probiotics as adjunct to periodontal therapy; in periodontitis, PI (SMD=−0.35, p=0.001) and BOP (SMD=−0.32, p=0.021) were significantly reduced but PPD non-significant overall.
 
-Time-dependency observed: PI benefit is greater at >8-week follow-up; BOP benefit is confined to ≤12-week follow-up; PPD shows significance only in ≤12-week studies (SMD=−0.42, p=0.019) — suggesting transient rather than sustained probiotic effect on probing depth.
+Time-dependency observed: PI benefit is statistically significant only in studies longer than 8 weeks (SMD −0.33; ≤8 weeks −0.51, NS); BOP benefit is confined to ≤12-week follow-up; PPD shows significance only in ≤12-week studies (SMD=−0.42, p=0.019) — suggesting transient rather than sustained probiotic effect on probing depth.
 
 In gingivitis, no parameter reached significance (high heterogeneity I²=94–96%), and overall GRADE evidence quality is low — probiotics provide a measurable but modest benefit in periodontitis specifically for plaque and bleeding outcomes.
 
@@ -30,7 +30,7 @@ In gingivitis, no parameter reached significance (high heterogeneity I²=94–96
 
 24편 RCT(951명; 치은염 10, 치주염 14) 메타분석; 치주염에서 PI(SMD=−0.35, p=0.001)·BOP(SMD=−0.32, p=0.021) 유의 감소, PPD 전체 비유의(SMD=−0.25, p=0.077).
 
-시간 의존성: PI 개선은 >8주 추적에서 큼; BOP 개선은 ≤12주 추적에서만 유의; PPD는 ≤12주에서만 유의(SMD=−0.42, p=0.019) — 치은연하 깊이에 대한 프로바이오틱스 효과는 일시적.
+시간 의존성: PI 개선은 8주 초과 연구에서만 유의(SMD −0.33; 8주 이하 −0.51은 비유의); BOP 개선은 ≤12주 추적에서만 유의; PPD는 ≤12주에서만 유의(SMD=−0.42, p=0.019) — 치은연하 깊이에 대한 프로바이오틱스 효과는 일시적.
 
 치은염에서 유의 지표 없음(I²=94–96%); GRADE 전반 낮은 근거 수준 — 프로바이오틱스는 치주염의 플라크·출혈 지표에 제한적이나 측정 가능한 효과.
 
@@ -52,7 +52,7 @@ While [[periodontics/host-modulation/mendoca-2024-probiotics-nspt-nma]] provides
 ### Periodontitis (14 studies, n=?)
 | Outcome | SMD | 95% CI | p | Note |
 |---------|-----|---------|---|------|
-| PI | −0.35 | [−0.54; −0.15] | 0.001 | Significant; larger at >8-week follow-up |
+| PI | −0.35 | [−0.54; −0.15] | 0.001 | Significant; by subgroup, only at >8-week follow-up |
 | BOP | −0.32 | [−0.58; −0.05] | 0.021 | Significant; only in ≤12-week studies |
 | PPD | −0.25 | [−0.53; +0.03] | 0.077 | Overall non-significant |
 | PPD (≤12 wk) | −0.42 | [−0.77; −0.07] | 0.019 | Significant in short-term |
@@ -75,7 +75,7 @@ The stark contrast between periodontitis (responsive) and gingivitis (non-respon
 
 ## Clinical Takeaway
 
-Probiotics as SRP adjuncts can reduce plaque accumulation (PI) and gingival bleeding (BOP) in periodontitis patients, with effects most pronounced at moderate follow-up (8–12 weeks). Pocket depth benefit is clinically marginal and not sustained. No clear benefit demonstrated for gingivitis patients. Should be interpreted alongside [[periodontics/host-modulation/mendoca-2024-probiotics-nspt-nma]] for strain-specific guidance (*L. reuteri* preferred).
+Probiotics as SRP adjuncts can reduce plaque accumulation (PI) and gingival bleeding (BOP) in periodontitis patients, with PI significant only beyond 8 weeks and BOP only up to 12 weeks. Pocket depth benefit is clinically marginal and not sustained. No clear benefit demonstrated for gingivitis patients. Should be interpreted alongside [[periodontics/host-modulation/mendoca-2024-probiotics-nspt-nma]] for strain-specific guidance (*L. reuteri* preferred).
 
 ## Evidence Map
 
