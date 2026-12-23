@@ -35,7 +35,7 @@ Systematic review + meta-analysis of 18 studies (n=2,132) finding a pooled body 
 - Received 18 May 2023; accepted 2 Aug 2023.
 
 ## 2. Key Contributions
-- First meta-analytic pooled BDD prevalence estimate in rhinoplasty candidates (32.7%).
+- Meta-analytic pooled BDD prevalence estimate in rhinoplasty candidates (32.7%).
 - Quantifies the diagnostic-tool effect: BDD-YBOCS yields higher prevalence than questionnaire screening.
 - Subgroup/meta-regression mapping of heterogeneity sources (region, sample size, tool, quality).
 - Reinforces preoperative psychological screening for esthetic-procedure candidates.
