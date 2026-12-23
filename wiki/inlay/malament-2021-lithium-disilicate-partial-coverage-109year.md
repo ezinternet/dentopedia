@@ -14,14 +14,14 @@ tags: []
 ---
 
 ## Three-line Summary
-Long-term retrospective private-practice study (n=551 IPS e.max Press inlays and onlays; 246 inlays, 305 onlays; up to 10.9-year follow-up; Kaplan-Meier with Cox regression) of pressed acid-etched lithium disilicate partial coverage restorations.
+Long-term retrospective private-practice study (n=556 IPS e.max Press inlays and onlays; 246 inlays, 305 onlays; up to 10.9-year follow-up; Kaplan-Meier with Cox regression) of pressed acid-etched lithium disilicate partial coverage restorations.
 
 10-year cumulative survival was 95.6% (annual failure rate 0.3%); onlays significantly outperformed inlays (98.3% vs 93.9%; p<0.05); molar location was a significant failure risk factor; all six failures were bulk fractures.
 
 Pressed lithium disilicate demonstrates excellent long-term partial-coverage performance; the paper gives higher cumulative survival for onlays than inlays; all failures occurred in molars.
 
 ## 세줄요약
-후향적 개인치과 연구(n=551 IPS e.max Press 인레이/온레이; 인레이 246·온레이 305; 최대 10.9년; KM + Cox 회귀): 산식각 접착 프레스 리튬디실리케이트 부분피개 수복물.
+후향적 개인치과 연구(n=556 IPS e.max Press 인레이/온레이; 인레이 246·온레이 305; 최대 10.9년; KM + Cox 회귀): 산식각 접착 프레스 리튬디실리케이트 부분피개 수복물.
 
 10년 누적 생존율 95.6%(연간실패율 0.3%); 온레이가 인레이보다 유의하게 우수(98.3% vs 93.9%; p<0.05); 대구치 위험 높음; 6건 전부 파절 실패.
 
@@ -40,7 +40,7 @@ Long-term retrospective study of pressed acid-etched lithium disilicate (IPS e.m
 - Patient age and sex: no significant effect on survival
 
 ## Methodology
-Private practice retrospective study. n=551 IPS e.max Press partial coverage restorations (inlays + onlays). Mean patient age 62 years. Follow-up range: several months to 10.9 years. Kaplan-Meier analysis. Log-rank test for inlay vs onlay comparison. Cox proportional hazards for failure risk factors. All restorations: acid-etched with HF + silane + adhesive resin cement.
+Private practice retrospective study. n=556 IPS e.max Press partial coverage restorations (inlays + onlays). Mean patient age 62 years. Follow-up range: several months to 10.9 years. Kaplan-Meier analysis. Log-rank test for inlay vs onlay comparison. Cox proportional hazards for failure risk factors. All restorations: acid-etched with HF + silane + adhesive resin cement.
 
 ## Results
 - Cumulative survival at 10 years: 95.6%
