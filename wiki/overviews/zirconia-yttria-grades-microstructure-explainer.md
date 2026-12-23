@@ -18,9 +18,9 @@ tags: [zirconia, 3y-tzp, 4y-psz, 5y-psz, yttria, cubic-phase, transformation-tou
 
 > [!summary] 한국어 핵심요약
 > - **결론(thesis)**: "지르코니아"는 한 재료가 아니다. 3Y·4Y·5Y의 숫자는 이트리아(Yttria, Y₂O₃) mol%이고, 이트리아가 늘면 입방정(cubic phase)이 늘어 투광성(translucency)은 오르고 변태강화(transformation toughening)는 줄어 강도·인성이 떨어진다 — 이 한 줄의 인과사슬로 grade·적응증·다층 디스크가 모두 설명된다 [확인].
-> - **입방정 비율은 grade 라벨이 고정하지 않는다**: 4Y >30%·5Y >50%(Cesar 2024), Rietveld 실측 3Y 29%·4Y 57%·5Y 69%(Yan 2018, 단일 제품군), 상용 3Y 범주는 0%(Kengtanyakich 2020) — 카드뉴스의 "3Y <15%"는 보유 근거로 확인 불가 [확인].
+> - **입방정 비율은 grade 라벨이 고정하지 않는다**: 리뷰 3Y 약 6–15%·4Y 25–30%·5Y 약 50–80%(Cesar 2024), Rietveld 실측 3Y 29%·4Y 57%·5Y 69%(Yan 2018, 단일 제품군), 상용 3Y 범주는 0%(Kengtanyakich 2020) — 카드뉴스의 "3Y <15%"는 리뷰(최대 15%)와 맞지만 Yan 실측 29%와는 어긋남 [확인].
 > - **변태강화 기전**: 균열 첨단의 정방정(tetragonal) 결정이 단사정(monoclinic)으로 변하며 국소 압축응력을 만들어 균열을 멈춘다; 입방정은 변하지 않으므로 이 방어가 없다(Ban 2023, Hergeröder 2022) [확인].
-> - **강도 서열은 일관, 절대값은 문헌마다 다르다**: 3Y 900–1200 → 4Y 700–900 → 5Y 600–700 MPa(Cesar 2024); 단일 실측 3Y 1133 ± 109 / 5Y 562 ± 68 MPa(Hergeröder 2022), 5Y 593 vs 리튬다이실리케이트(Lithium Disilicate, LDS) 488 MPa(Yan 2018) [확인].
+> - **강도 서열은 일관, 절대값은 문헌마다 다르다**: 3Y 1000–1200 → 4Y 900–1000 → 5Y 600–800 MPa(Cesar 2024); 단일 실측 3Y 1133 ± 109 / 5Y 562 ± 68 MPa(Hergeröder 2022), 5Y 593 vs 리튬다이실리케이트(Lithium Disilicate, LDS) 488 MPa(Yan 2018) [확인].
 > - **투광성: 빛은 더 들어오지만 유리는 아니다**: 5Y는 LDS에 근접(Yan 2018)하나, 입방/정방 지르코니아 6종 모두 LDS보다 투광성·와이블 신뢰도(Weibull modulus)가 낮았고, 강도는 같아도 제품별 투광성은 크게 달랐다(Nassary Zadeh 2018) [확인].
 > - **대비 — 접착하면 서열이 바뀐다**: 상아질 유사 기판에 접착 시 하중지지력 LDS 872 N ≈ 4Y 864 N > 5Y 715 N, 3Y 1195 N — 탄성계수가 낮은 LDS(95 vs 210 GPa)가 지지조직과 덜 어긋나기 때문(Yan 2018) [확인].
 > - **적응증 분기**: 자유지지(free-standing) 다수 유닛 브릿지 → 3Y/4Y(Yan 2018), 전치부 단관·짧은 스팬 → 4–5Y(최소 두께 1.2 mm; Kui 2023), 5Y 단독 RBFPD는 하중 안전역 부족(Waldecker 2026). ISO 6872 등급 기준(≥300/≥500/≥800 MPa)은 위키에 원문 미보유 — **근거 공백** [확인].
@@ -32,7 +32,7 @@ tags: [zirconia, 3y-tzp, 4y-psz, 5y-psz, yttria, cubic-phase, transformation-tou
 
 Explainer-style synthesis that rebuilds an SNS carousel's seven-step story of dental zirconia (yttria content → cubic phase → transformation toughening → strength → translucency → indication → multilayer discs) from papers held in this wiki, and grades every carousel number as confirmed, divergent or unsupported.
 
-Held evidence confirms the causal chain and its direction (more yttria → more cubic → more translucent, weaker, less tough) but not fixed per-grade numbers: cubic fraction spans 0–29% for "3Y" and 57% to >50% for 4Y/5Y across sources, and 5Y strength ranges 400–700 MPa by review vs 562–593 MPa in single studies; bonded to dentin, lithium disilicate matches 4Y-PSZ (872 vs 864 N) and beats 5Y-PSZ (715 N).
+Held evidence confirms the causal chain and its direction (more yttria → more cubic → more translucent, weaker, less tough) but not fixed per-grade numbers: cubic fraction spans 0–29% for "3Y", 25–57% for 4Y and about 42–80% for 5Y across sources, and 5Y strength is 600–800 MPa in one review vs 562–593 MPa in single studies; bonded to dentin, lithium disilicate matches 4Y-PSZ (872 vs 864 N) and beats 5Y-PSZ (715 N).
 
 Strength-gradient multilayer discs (enamel 535–634 MPa, body 911–989 MPa, interfaces not a weak link) operationalize the trade-off inside one blank — but ISO 6872 class thresholds are not held here, and color-gradient "multilayer" 5Y discs are not strength-gradient evidence.
 
@@ -40,7 +40,7 @@ Strength-gradient multilayer discs (enamel 535–634 MPa, body 911–989 MPa, in
 
 SNS 카드뉴스의 7단계 서사(이트리아 → 입방정 → 변태강화 → 강도 → 투광성 → 적응증 → 다층 디스크)를 위키 보유 논문만으로 재구성하고, 카드의 모든 수치를 확인·불일치·근거부재로 판정한 설명형 종합.
 
-인과 방향(이트리아↑ → 입방정↑ → 투광성↑·강도/인성↓)은 확인되지만 grade별 고정 수치는 아니다 — "3Y" 입방정 0–29%, 5Y 강도는 리뷰 400–700 MPa vs 단일 연구 562–593 MPa; 상아질 접착 시 LDS는 4Y-PSZ와 동급(872 vs 864 N), 5Y-PSZ(715 N)보다 높다.
+인과 방향(이트리아↑ → 입방정↑ → 투광성↑·강도/인성↓)은 확인되지만 grade별 고정 수치는 아니다 — "3Y" 입방정 0–29%, 5Y 강도는 리뷰 600–800 MPa vs 단일 연구 562–593 MPa; 상아질 접착 시 LDS는 4Y-PSZ와 동급(872 vs 864 N), 5Y-PSZ(715 N)보다 높다.
 
 강도구배 다층 디스크(enamel 535–634 / body 911–989 MPa, 계면 약점 없음)가 한 블랭크 안에서 trade-off를 해결하지만 — ISO 6872 등급 기준은 미보유, 색상 다층 5Y는 강도구배 근거가 아니다.
 
@@ -58,7 +58,7 @@ Yttria stabilizes the cubic phase. Reported cubic fractions:
 
 | Source | 3Y | 4Y | 5Y |
 |---|---|---|---|
-| [[dental-materials/zirconia/cesar-2024-dental-zirconia-15years-material-processing]] (review) | — | >30% | >50% |
+| [[dental-materials/zirconia/cesar-2024-dental-zirconia-15years-material-processing]] (review) | ~6–15% | 25–30% | ~50–80% |
 | [[dental-materials/zirconia/yan-2018-load-bearing-capacity-lithium-disilicate]] (Rietveld, Luxisse) | 29% | 57% | 69% |
 | [[dental-materials/zirconia/kengtanyakich-2020-hydrothermal-degradation-cubic-translucent-zirconia]] (commercial categories) | 0% (T) | 30–50% (XT) | >50% (P) |
 | [[dental-materials/zirconia/cokic-2024-coloring-multilayer-zirconia-pigment-agglomerates-ltd]] (multilayer 5Y grades) | — | — | 42–55 wt% |
@@ -75,7 +75,7 @@ The same metastability is the root of low-temperature degradation (LTD); the fli
 
 | Source | 3Y | 4Y | 5Y | Lithium disilicate |
 |---|---|---|---|---|
-| Cesar 2024 (review) | 900–1200 | 700–900 | 600–700 | — |
+| Cesar 2024 (review) | ~1000–1200 | 900–1000 | 600–800 | — |
 | Yan 2018 (biaxial, measured) | ≈2× LDS | ≈1.5× LDS | 593 | 488 |
 | Hergeröder 2022 (biaxial, measured; Katana HT / UTML) | 1133 ± 109 | — | 562 ± 68 | — |
 | Kengtanyakich 2020 | — | <500 for >30% cubic | <500 | — |
@@ -110,10 +110,10 @@ Clinical corollary: position the restoration so connectors and high-stress zones
 | Carousel claim (cited source) | Held evidence | Verdict |
 |---|---|---|
 | 3Y/4Y/5Y = yttria content (Zhang & Lawn 2018) | Yan 2018, Ban 2023 | Confirmed |
-| 3Y <15% cubic (Zhang & Lawn 2018) | 29% (Yan), 0% (Kengtanyakich T) | Not supported; product-dependent |
-| 4Y >25%, 5Y >50% cubic | 4Y >30% / 5Y >50% (Cesar); 57% / 69% (Yan) | Direction confirmed; 5Y >50% supported |
+| 3Y <15% cubic (Zhang & Lawn 2018) | Up to 15% (Cesar), 29% (Yan), 0% (Kengtanyakich T) | Supported by review; product-dependent |
+| 4Y >25%, 5Y >50% cubic | 4Y 25–30% / 5Y ~50–80% (Cesar); 57% / 69% (Yan) | Direction confirmed; 5Y >50% supported |
 | Tetragonal grains stop cracks (Hannink 2000) | Ban 2023, Hergeröder 2022 | Mechanism confirmed; Hannink 2000 not held |
-| 3Y 900–1500, 4Y 600–1000, 5Y 400–900 MPa (Zhang & Lawn; Yan) | Reviews 3Y 900–1200, 4Y 700–900, 5Y 400–700; measured 3Y 1133, 5Y 562–593 | Overlaps; carousel ranges wider than held reviews |
+| 3Y 900–1500, 4Y 600–1000, 5Y 400–900 MPa (Zhang & Lawn; Yan) | Review (Cesar) 3Y 1000–1200, 4Y 900–1000, 5Y 600–800; measured 3Y 1133, 5Y 562–593 | Overlaps; carousel ranges wider than held reviews |
 | Translucency 3Y < 4Y < 5Y (Nassary Zadeh; Yan) | Yan 2018 within one family | Confirmed in Yan; Nassary Zadeh abstract does not rank by grade |
 | ISO 6872 classes ≥300/≥500/≥800 MPa | Standard not held | Evidence gap |
 | Incisal layer 5Y; enamel 535–634, body 911–989 MPa (Inokoshi; Hergeröder) | Inokoshi 2023 | Numbers confirmed; Hergeröder is color-gradient, not supporting |
