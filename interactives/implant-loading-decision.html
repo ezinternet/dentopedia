@@ -562,7 +562,7 @@ notes: |
 <div id="pending-msg">부위를 선택하면 결과가 표시됩니다.</div>
 
 <footer>
-  ISQ 임계값 참고: Sennerby 2008; Meredith 1998 (표준 ISQ ≥70 = 안전역, 65–69 = 경계역, &lt;65 = 재골유착 위험).<br>
+  이 도구의 ISQ 구간(≥70 안전역, 65–69 경계역, &lt;65 보류)은 보수적으로 잡은 자체 기준입니다. Sennerby 2008은 안전역을 Brånemark형 65–75, Straumann형 55–65로, 경고 수준을 각각 55·45 미만으로 제시했습니다.<br>
   협폭경 보정: Diehl 2022 (NDI 3.3mm n=48, ISQ ~64 = 완전골유착); Shiffler 2016. 광폭 보정: Stoilov 2023 (직경&gt;길이 결론 유효; 테이퍼 일관 우위는 <b>D4에서 폐기됨</b> — stoilov-2025 동저자 후속; ISQ 축·직경&gt;길이 여전히 유효).<br>
   <b>[신규 2026-09-29]</b> Novellino 2017 (RCT n=64, 상악 구치부): 친수성 SAE 임플란트 ISQ ≥70 도달 속도 <b>2.24×</b> 빠름 — 표면처리는 임계값 하강 아닌 도달 속도 가속.<br>
   본 도구는 임상 의사결정 보조 목적이며 최종 판단은 임상의에게 있습니다.
@@ -590,7 +590,7 @@ notes: |
 
   const DIAM_CONTEXT = {
     narrow:   '협폭경 기준 ISQ ≥64 = 완전골유착 도달 (Diehl 2022, NDI 3.3mm n=48)',
-    standard: '표준 기준 ISQ ≥65–70 (Sennerby 안전역)',
+    standard: '표준 기준 ISQ ≥65–70 (도구의 보수적 기준)',
     wide:     '광폭 기준 ISQ ≥68 (골접촉 면적 우세, Stoilov 2023)',
   };
 
@@ -795,7 +795,7 @@ notes: |
         return {
           level: 'red', icon: '❌', label: '로딩 보류',
           sublabel: 'ISQ < 65 — 골유착 불충분',
-          rationale: 'ISQ < 65는 Sennerby 임계값 미만으로 골유착이 불충분한 상태입니다. 임플란트 주위 계면 안정성이 확보되지 않은 시점에서 로딩 시 과부하에 의한 재골유착 실패(marginal bone loss 가속)가 발생할 수 있습니다.',
+          rationale: 'ISQ < 65는 이 도구의 보수적 기준에 미달합니다. 임플란트 주위 계면 안정성이 확보되지 않은 시점에서 로딩 시 과부하에 의한 재골유착 실패(marginal bone loss 가속)가 발생할 수 있습니다.',
           action: '로딩 연기 + 원인 파악 — 최소 4–8주 후 재측정',
           caution: 'ISQ 하강 추세(stability dip)라면 1–2주 간격으로 추적 측정하여 반등 여부를 확인하세요. 골질 불량·감염·과부하 여부를 우선 배제해야 합니다.',
         };
@@ -824,7 +824,7 @@ notes: |
         return {
           level: 'green', icon: '✅', label: '로딩 가능',
           sublabel: 'ISQ ≥ 70 · ' + months + '개월 · ' + siteLabel,
-          rationale: 'ISQ ≥ 70은 Sennerby 안전역으로 골유착이 충분히 확립된 상태입니다. 2개월 이상 경과로 2차 안정성이 안정기에 접어들었으며 로딩에 의한 추가 골형성도 기대할 수 있습니다.',
+          rationale: 'ISQ ≥ 70은 이 도구의 안전역으로, 안정성이 충분한 수준입니다. 2개월 이상 경과로 2차 안정성이 안정기에 접어들었으며 로딩에 의한 추가 골형성도 기대할 수 있습니다.',
           action: '즉시 최종보철 진행 가능',
           caution: site === 'anterior'
             ? '전치부이므로 초기 교합 시 편심위(protrusive/lateral) 교합 간섭을 최소화하고, 보철 장착 후 2–4주 내 교합 재확인을 권장합니다.'
@@ -866,7 +866,7 @@ notes: |
         return {
           level: 'yellow', icon: '⚠️', label: '신중 검토',
           sublabel: 'ISQ 65–69 · ' + months + '개월 · 전치부',
-          rationale: 'ISQ 65–69 경계역에서 3개월 이상 경과했지만, 전치부는 미적 위험도가 높아 추가 안정성 확인이 권장됩니다. Sennerby 안전역(≥70)에 미달이므로 최종 로딩은 신중히 판단해야 합니다.',
+          rationale: 'ISQ 65–69 경계역에서 3개월 이상 경과했지만, 전치부는 미적 위험도가 높아 추가 안정성 확인이 권장됩니다. 도구의 안전역(≥70)에 미달이므로 최종 로딩은 신중히 판단해야 합니다.',
           action: 'ISQ 추세 확인 후 로딩 — 가능하면 70 이상 상승 후 진행',
           caution: '전치부 보철 장착 후 교합 간섭(protrusive guidance)이 임플란트에 전달되지 않도록 occlusal scheme을 설계하고, 정기적 MBL 모니터링을 실시하세요.',
         };
