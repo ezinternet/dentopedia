@@ -26,7 +26,7 @@ Single-center retrospective observational study of all medical emergencies requi
 ## 세줄요약
 
 일본 오카야마대학병원 치과 외래의 8년(2012-04–2019-03) 단일기관 후향적 관찰연구 — 응급 호출과 정맥로 확보가 필요했던 증례 42건, 분모는 치과 외래 방문 1,146,929건.
-발생률 0.0037% (방문당 10만 건당 3.66건, 약 27,300방문당 1건)이며 미주신경성 실신 (Vasovagal Syncope, VVS)이 26/42 (61.9%)로 1위, 탈수 4건 (9.5%), 저혈당 4건 (9.5%), 발작 3건 (7.1%), 예기치 않은 출혈 3건 (7.1%) 순; 발치 중 발생이 19건 (45.2%).
+발생률 0.0037% (방문당 10만 건당 3.66건, 약 27,300방문당 1건 [계산])이며 미주신경성 실신 (Vasovagal Syncope, VVS)이 26/42 (61.9%)로 1위, 탈수 4건 (9.5%), 저혈당 4건 (9.5%), 발작 3건 (7.1%), 예기치 않은 출혈 3건 (7.1%) 순; 발치 중 발생이 19건 (45.2%).
 90.5%는 당일 회복·귀가, 9.5%는 입원했으나 "응급 호출 + 정맥로"라는 증례 정의 때문에 이는 전체 실신의 발생률이 아니라 **하한 추정치(floor estimate)**다.
 
 ## 1. Document Information
@@ -65,7 +65,7 @@ Single-center retrospective observational study of all medical emergencies requi
 | Dental outpatient visits, 8 years | 1,146,929 |
 | Medical emergencies | 42 |
 | Incidence | 0.0037% |
-| Derived per-visit rate | 3.66 per 100,000 visits (~1 per 27,300 visits) |
+| Derived per-visit rate | 3.66 per 100,000 visits (~1 per 27,300 visits [calc]) |
 
 The derived rate is arithmetic on the printed numerator/denominator (42 ÷ 1,146,929), not a figure the paper prints.
 
