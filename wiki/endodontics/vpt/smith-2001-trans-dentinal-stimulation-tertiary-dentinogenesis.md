@@ -85,7 +85,7 @@ Reasoning from the abstract only, no new facts:
 
 ## Related Papers
 
-- [[endodontics/vpt/nowicka-2015-tomographic-reparative-dentin-pulp-capping]] — micro-CT measurement of reparative dentin bridge formation after direct pulp capping; this review supplies a proposed signalling mechanism (extends).
+- [[endodontics/vpt/nowicka-2015-tomographic-reparative-dentin-pulp-capping]] — CBCT measurement of reparative dentin bridge formation after direct pulp capping; this review supplies a proposed signalling mechanism (extends).
 - [[glass-ionomer/singh-2024-gic-rmgic-biological-response-sr]] — compares conventional GIC and RMGIC on human cells including tertiary dentin formation; this review proposes restorative-material leaching as a modifier of such signalling (extends).
 - [[endodontics/vpt/duncan-2019-ese-deep-caries-exposed-pulp-position]] — clinical position statement on deep caries and exposed pulps, the decision setting in which tertiary dentin responses matter.
 - [[endodontics/vpt/farges-2015-pulp-defence-repair-dental-caries]] — same-batch page on pulp defence and repair in caries.
