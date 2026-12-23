@@ -3,7 +3,7 @@ title: "Osseodensification for Enhancement of Spinal Surgical Hardware Fixation"
 authors: Lopez, Alifarag, Torroni, Tovar, Diaz-Siso, Witek, Rodriguez, Coelho
 year: 2017
 date: 2017-05-01
-doi: 10.1016/j.jmbbm.2016.12.020
+doi: 10.1016/j.jmbbm.2017.01.020
 source: lopez-2017-osseodensification-spinal-surgical-hardware-fixation.md
 category: [implants/osseodensification]
 evidence_level: animal
@@ -60,7 +60,7 @@ OD significantly outperformed regular drilling on all three outcomes: pullout st
 - 6 weeks max follow-up; no fatigue/loaded data.
 - 12 sheep, paired design — moderate power.
 - NYU Coelho group authorship cluster (shared with Witek 2019 and other OD literature) — chain of evidence not independently replicated.
-- DOI inconsistency between citation (10.1016/j.jmbbm.2016.12.020) and manuscript metadata (10.1016/j.jmbbm.2017.01.020).
+- DOI inconsistency between citation (10.1016/j.jmbbm.2017.01.020) and manuscript metadata (10.1016/j.jmbbm.2017.01.020).
 
 ## Living Document Notes
 - Cite for **mechanism transferability** and **proof of OD principle outside dental** — not for dental clinical numbers.
