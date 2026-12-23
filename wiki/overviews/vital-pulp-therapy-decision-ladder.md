@@ -20,7 +20,7 @@ tags: [VPT, vital-pulp-therapy, direct-pulp-capping, pulpotomy, MTA, Biodentine,
 > - 가장 중요한 임상 takeaway: 진단이 술식보다 결과를 좌우한다 — 가역성 치수염 진단이 핵심 게이트, 올바르게 선별된 증례 안에서만 재료·술식이 결과를 최적화.
 > - 재료 위계: Biodentine·MTA가 1차 재료; 직접치수복조(DPC)서 수산화칼슘 Ca(OH)₂ 대비 교차비 OR 4.41(Biodentine)·3.02(MTA)(Hatipoglu 2025), SUCRA 순위 Biodentine > MTA > TheraCal > Ca(OH)₂.
 > - Ca(OH)₂는 어떤 VPT 술식에서도 1차 재료로 비권장 — MTA 대비 2.3–2.5배 실패율(Komora 2024); Biodentine·Totalfill은 MTA와 동등.
-> - 단, 올바르게 선별된 가역성 치수염 증례에서는 재료 차이가 사라진다 — 3-way 직접치수복조(DPC) RCT(Li 2026, n=120, 12개월): iRoot BP Plus(바이오세라믹) 88.5%·MTA 93.1%·Ca(OH)₂ 84.6%로 유의차 없음(p=0.6); 실패의 최강 예측인자는 재료가 아니라 근심면 우식(Proximal Lesion, OR=18.18) — 재료 선택보다 증례 선택(case selection)이 결과를 좌우.
+> - 단, 올바르게 선별된 가역성 치수염 증례에서는 재료 차이가 사라진다 — 3-way 직접치수복조(DPC) RCT(Li 2026, n=120, 12개월): iRoot BP Plus(바이오세라믹) 88.5%·MTA 93.1%·Ca(OH)₂ 84.6%로 유의차 없음(p=0.6); 실패의 최강 예측인자는 재료가 아니라 인접면 우식(Proximal Lesion, OR=18.18) — 재료 선택보다 증례 선택(case selection)이 결과를 좌우.
 > - 전체 VPT 성공률 >93%(Elmsmari 2026 Bayesian NMA + CINeMA, 35 RCT); MTA vs Ca(OH)₂ HIGH certainty 우월, silicate끼리(MTA vs Biodentine)는 우열 없음.
 > - 유럽치내치료학회(ESE 2019) 4단계 위계: 간접치수복조(IPC) → 직접치수복조(DPC) → 부분치수절단술 → 전부치수절단술(침습도 순).
 > - 임상 pearl — 생활치수절단술(Vital Pulpectomy, Jang 2026): 치관부+상부치근 치수만 제거하고 근첨 생활치수 보존; Endoseem(바이오세라믹) ≥3 mm 차폐, 작업장 근첨서 2–3 mm 짧게, 충전관(crown) 필수.
@@ -48,7 +48,7 @@ Diagnosis of reversible vs irreversible pulpitis is the critical gate: cold/EPT 
 
 22편 종합(7 SR+MA/NMA, 4 RCT, 1 consensus, 1 전향, 1 in-vitro, 1 사람 조직형태계측, 7 서술[강의 1 포함]): Biodentine·MTA 1차 재료(DPC에서 Ca(OH)₂ 대비 OR 4.41·3.02; SUCRA: Biodentine > MTA > TheraCal > Ca(OH)₂); Ca(OH)₂는 어떤 VPT 술식에서도 1차 재료 비권장(MTA 대비 2.3–2.5배 실패율; Komora 2024).
 
-전체 VPT 성공률 >93%(Elmsmari 2026 Bayesian NMA, 35 RCT; MTA vs Ca(OH)₂ HIGH certainty 우월); 단 올바르게 선별된 가역성 치수염 증례에서는 재료 차이 소멸(Li 2026 3-way RCT n=120, p=0.6), 근심면 우식이 최강 실패 예측인자(OR 18.18) — 재료 선택보다 증례 선택이 결과를 좌우.
+전체 VPT 성공률 >93%(Elmsmari 2026 Bayesian NMA, 35 RCT; MTA vs Ca(OH)₂ HIGH certainty 우월); 단 올바르게 선별된 가역성 치수염 증례에서는 재료 차이 소멸(Li 2026 3-way RCT n=120, p=0.6), 인접면 우식이 최강 실패 예측인자(OR 18.18) — 재료 선택보다 증례 선택이 결과를 좌우.
 
 가역성 vs 비가역성 치수염 진단이 핵심 게이트: 냉/EPT 양성·자발통·30초 지속통 없음 → 가역성; 선홍색 노출부 출혈 5분 내 지혈 → 양호; ESE 2019 침습도 위계: IPC → DPC → 부분절단 → 전부절단 → 생활치수절단술 순. 연령은 술식별로 다르다: DPC는 40세 미만에서 성공 오즈가 높고(비보정 OR 4.85; Moretto 2025, 초록만) 치수절단술 생존은 연령과 무관(HR 1.02). 기전 논문들은 이 게이트의 이유(수복은 감염 조절 뒤에만; 반응성 vs 수복성 경로)를 설명하고, "상아교" 지표는 경조직 존재를 잴 뿐 세관성 생리적 상아질을 뜻하지 않는다고 경고하며, 전부 치수절단술 후 사람 조직학에서 6개월에 완전한 교는 30개 중 0개였다(Nassri 2025).
 
