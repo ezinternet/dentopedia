@@ -17,7 +17,7 @@ relations:
 
 ## Why Ingested
 
-Directly addresses the clinical tradeoff in [[dental-materials/zirconia/koenig-2021-ltd-monolithic-zirconia-prospective]]: does adding cubic phase for translucency eliminate LTD risk? This in-vitro study categorizes four zirconia types by cubic content (0%, <30%, 30–50%, >50%) and tests hydrothermal aging resistance — the first study to draw the ">30% cubic = LTD-resistant" threshold.
+Directly addresses the clinical tradeoff in [[dental-materials/zirconia/koenig-2021-ltd-monolithic-zirconia-prospective]]: does adding cubic phase for translucency eliminate LTD risk? This in-vitro study categorizes four zirconia types by cubic content (0%, <30%, 30–50%, >50%) and tests hydrothermal aging resistance, proposing a ">30% cubic = LTD-resistant" threshold.
 
 ## Three-line Summary
 
