@@ -43,7 +43,7 @@ tooth vitality significantly predicts FDP survival (84.9% vital vs 81.3% nonvita
 ## 2. Key Contributions
 
 - Disaggregates survival by three simultaneous variables: tooth vitality, post type, and prosthetic material
-- First SR to directly compare all-ceramic vs metal-ceramic SCs in the context of post-and-core planning
+- SR comparing all-ceramic vs metal-ceramic SCs in the context of post-and-core planning
 - Demonstrates that crown material selection interacts with post type on survival outcome (fiber post + all-ceramic > fiber post + metal-ceramic)
 - Quantifies the survival penalty of no-post restoration on nonvital teeth (85.7% vs 95.0%)
 
