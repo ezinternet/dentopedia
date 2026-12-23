@@ -130,7 +130,7 @@ Treatment effects of this size at 3 months are implausible for a single crown an
 - [[wiki/prosthetic-materials/pjetursson-2026-metal-ceramic-all-ceramic-crowns-survival-sr-ma]] — SR+MA (64 studies, 11,560 crowns) finds metal-ceramic 97.1% and veneered zirconia 97.3% 5-year survival, i.e. equivalent; this study's 3-month success gap does not contradict that, it measures another axis.
 - [[wiki/prosthetic-materials/gseibat-2025-zirconia-metal-ceramic-posterior-5year-rct]] — 5-year RCT with survival equivalence (96% vs 97%) and fewer chipping events in zirconia; the strongest design we hold on this material pair.
 - [[wiki/prosthetic-materials/ma-2026-clinical-outcomes-zirconia-restorations-sr-ma]] — zirconia outcomes by restoration type (GRADE very low); the benchmark this observational cohort's complication rates should be read against.
-- [[wiki/prosthetic-materials/tajti-2023-monolithic-zirconia-metal-ceramic-implant-crowns-sr-ma]] — monolithic zirconia vs metal-ceramic, technical complications OR 0.31; relevant because the zirconia crowns here were **veneered**, not monolithic.
+- [[wiki/prosthetic-materials/tajti-2023-monolithic-zirconia-metal-ceramic-implant-crowns-sr-ma]] — monolithic zirconia vs metal-ceramic, chipping OR 0.17; relevant because the zirconia crowns here were **veneered**, not monolithic.
 - [[wiki/overviews/restorative-margin-periodontal-interface-overview]] — the wiki's synthesis of how margin fit/location drives gingival inflammation; this paper proposes that same local pathway as the mediator to a systemic marker.
 
 ## 7. Glossary
