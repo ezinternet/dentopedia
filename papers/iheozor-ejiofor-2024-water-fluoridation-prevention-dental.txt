@@ -1,48 +1,15 @@
-Water fluoridation for the prevention of dental caries
-
-Cochrane Database of Systematic Reviews 2024 (pub3)
+TITLE: Water fluoridation for the prevention of dental caries.
+AUTHORS: Iheozor-Ejiofor Zipporah, Walsh Tanya, Lewis Sharon R, Riley Philip, Boyers Dwayne, Clarkson Janet E, Worthington Helen V, Glenny Anne-Marie, O'Malley Lucy
+JOURNAL: The Cochrane database of systematic reviews 2024;10(10):CD010856
+PMID: 39362658
+PMCID: PMC11449566
 DOI: 10.1002/14651858.CD010856.pub3
-PMID: 39362658 | PMC: PMC11449566
 
-AUTHORS: Iheozor-Ejiofor et al.
-Evidence current to: 16 August 2023
-(Update of Cochrane review first published 2015)
-
-BACKGROUND
-Dental caries affects 60-90% of school children in most industrialised countries. Community water fluoridation (CWF) is practised in about 25 countries. This review evaluates effects of CWF initiation/cessation on caries and its association with dental fluorosis.
-
-OBJECTIVES
-1. Evaluate effects of initiation or cessation of CWF programmes for caries prevention
-2. Evaluate association of water fluoridation (artificial or natural) with dental fluorosis
-
-INCLUDED STUDIES
-157 studies — all non-randomised designs
-(Downgraded for confounding, blinding, old studies)
-
-OUTCOMES
-- Caries: dmft/DMFT, dmfs/DMFS, proportion caries-free (primary and permanent dentition)
-- Pre-1975 (before widespread fluoride toothpaste) vs post-1975 data stratified
-
-KEY FINDINGS
-
-Water fluoridation INITIATION (21 studies):
-Evidence from pre-1975 studies suggested benefits — large reductions in caries in primary and permanent teeth. Post-1975 (contemporary) evidence for caries prevention is very limited and of very low certainty, partly because baseline caries rates have already fallen substantially due to other preventive measures including fluoride toothpaste.
-
-Water fluoridation CESSATION:
-Very limited evidence; suggests some increase in caries after CWF cessation, but very low certainty.
-
-DENTAL FLUOROSIS association:
-Evidence of an association between water fluoridation and increased dental fluorosis prevalence. However, most fluorosis at non-aesthetic levels. Studies on fluorosis are older; not updated with new evidence in this review.
-
-CERTAINTY OF EVIDENCE
-- Downgraded for: risk of bias (confounding, non-random designs), indirectness (older evidence), inconsistency, imprecision
-- Most contemporary (post-1975) evidence: very low certainty
-- Pre-1975 evidence: low certainty
-
-LIMITATIONS
-- No RCTs available (ethical/practical infeasibility of CWF RCTs)
-- Pre-1975 evidence may not apply to contemporary settings (high background fluoride exposure from toothpaste)
-- Contemporary evidence very limited and low certainty
-
-AUTHORS' CONCLUSIONS
-Very limited contemporary evidence for effects of water fluoridation initiation on caries. Pre-1975 evidence suggests benefit but may not apply today. The association with dental fluorosis is established but most fluorosis is non-aesthetic. Policy decisions must consider this trade-off alongside other contextual factors.
+## ABSTRACT
+BACKGROUND: Dental caries is a major public health problem in most industrialised countries, affecting 60% to 90% of school children. Community water fluoridation (CWF) is currently practised in about 25 countries; health authorities consider it to be a key strategy for preventing dental caries. CWF is of interest to health professionals, policymakers and the public. This is an update of a Cochrane review first published in 2015, focusing on contemporary evidence about the effects of CWF on dental caries.
+OBJECTIVES: To evaluate the effects of initiation or cessation of CWF programmes for the prevention of dental caries. To evaluate the association of water fluoridation (artificial or natural) with dental fluorosis.
+SEARCH METHODS: We searched CENTRAL, MEDLINE, Embase and four other databases up to 16 August 2023. We also searched two clinical trials registers and conducted backward citation searches.
+SELECTION CRITERIA: We included populations of all ages. For our first objective (effects of initiation or cessation of CWF programmes on dental caries), we included prospective controlled studies comparing populations receiving fluoridated water with those receiving non-fluoridated or naturally low-fluoridated water. To evaluate change in caries status, studies measured caries both within three years of a change in fluoridation status and at the end of study follow-up. For our second objective (association of water fluoridation with dental fluorosis), we included any study design, with concurrent control, comparing populations exposed to different water fluoride concentrations. In this update, we did not search for or include new evidence for this objective.
+DATA COLLECTION AND ANALYSIS: We used standard methodological procedures expected by Cochrane. For our first objective, we included the following outcomes as change from baseline: decayed, missing or filled teeth ('dmft' for primary and 'DMFT' for permanent teeth); decayed, missing or filled tooth surfaces ('dmfs' for primary and 'DMFS' for permanent teeth); proportion of caries-free participants for both primary and permanent dentition; adverse events. We stratified the results of the meta-analyses according to whether data were collected before or after the widespread use of fluoride toothpaste in 1975. For our second objective, we included dental fluorosis (of aesthetic concern, or any level of fluorosis), and any other adverse events reported by the included studies.
+MAIN RESULTS: We included 157 studies. All used non-randomised designs. Given the inherent risks of bias in these designs, particularly related to management of confounding factors and blinding of outcome assessors, we downgraded the certainty of all evidence for these risks. We downgraded some evidence for imprecision, inconsistency or both. Evidence from older studies may not be applicable to contemporary societies, and we downgraded older evidence for indirectness. Water fluoridation initiation (21 studies) Based on contemporary evidence (after 1975), the initiation of CWF may lead to a slightly greater change in dmft over time (mean difference (MD) 0.24, 95% confidence interval (CI) -0.03 to 0.52; P = 0.09; 2 studies, 2908 children; low-certainty evidence). This equates to a difference in dmft of approximately one-quarter of a tooth in favour of CWF; this effect estimate includes the possibility of benefit and no benefit. Contemporary evidence (after 1975) was also available for change in DMFT (4 studies, 2856 children) and change in DMFS (1 study, 343 children); we were very uncertain of these findings. CWF may lead to a slightly greater change over time in the proportion of caries-free children with primary dentition (MD -0.04, 95% CI -0.09 to 0.01; P = 0.12; 2 studies, 2908 children), and permanent dentition (MD -0.03, 95% CI -0.07 to 0.01; P = 0.14; 2 studies, 2348 children). These low-certainty findings (a 4 percentage point difference and 3 percentage point difference for primary and permanent dentition, respectively) favoured CWF. These effect estimates include the possibility of benefit and no benefit. No contemporary data were available for adverse effects. Because of very low-certainty evidence, we were unsure of the size of effects of CWF when using older evidence (from 1975 or earlier) on all outcomes: change in dmft (5 studies, 5709 children), change in DMFT (3 studies, 5623 children), change in proportion of caries-free children with primary dentition (5 studies, 6278 children) or permanent dentition (4 studies, 6219 children), or adverse effects (2 studies, 7800 children). Only one study, conducted after 1975, reported disparities according to socioeconomic status, with no evidence that deprivation influenced the relationship between water exposure and caries status. Water fluoridation cessation (1 study) Because of very low-certainty evidence, we could not determine if the cessation of CWF affected DMFS (1 study conducted after 1975; 2994 children). Data were not available for other review outcomes for this comparison. Association of water fluoridation with dental fluorosis (135 studies) The previous version of this review found low-certainty evidence that fluoridated water may be associated with dental fluorosis. With a fluoride level of 0.7 parts per million (ppm), approximately 12% of participants had fluorosis of aesthetic concern (95% CI 8% to 17%; 40 studies, 59,630 participants), and approximately 40% had fluorosis of any level (95% CI 35% to 44%; 90 studies, 180,530 participants). Because of very low-certainty evidence, we were unsure of other adverse effects (including skeletal fluorosis, bone fractures and skeletal maturity; 5 studies, incomplete participant numbers).
+AUTHORS' CONCLUSIONS: Contemporary studies indicate that initiation of CWF may lead to a slightly greater reduction in dmft and may lead to a slightly greater increase in the proportion of caries-free children, but with smaller effect sizes than pre-1975 studies. There is insufficient evidence to determine the effect of cessation of CWF on caries and whether water fluoridation results in a change in disparities in caries according to socioeconomic status. We found no eligible studies that report caries outcomes in adults. The implementation or cessation of CWF requires careful consideration of this current evidence, in the broader context of a population's oral health, diet and consumption of tap water, movement or migration, and the availability and uptake of other caries-prevention strategies. Acceptability, cost-effectiveness and feasibility of the implementation and monitoring of a CWF programme should also be taken into account.
