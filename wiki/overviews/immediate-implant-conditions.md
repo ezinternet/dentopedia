@@ -140,7 +140,7 @@ LLM-Wiki `immediate-implant/` 24편 합성. SR+MA 4편 · SR 2편 · RCT 4편 ·
 |---|---|---|
 | **rct** | [[immediate-implant/gap-grafting/sanz-2017-bone-graft-gap-immediate-implant-rct]] | **Gap ≥3mm 이종골 충전 시 협측 흡수 유의 감소** (−0.46 vs −0.84mm) |
 | **rct** | [[immediate-implant/gap-grafting/paknejad-2017-flapless-immediate-implant-buccal-gap-rct]] | 무피판 즉시식립 + 이종골 충전 → 6·12개월 협측 흡수 유의 감소 |
-| **rct** | [[immediate-implant/gap-grafting/stagnaro-borgia-2022-immediate-implant-buccal-defect-tuberosity-rct]] | 결절 자가골 vs 이종골 — 동등 (협측 0.61 vs 0.58mm) |
+| **rct** | [[immediate-implant/gap-grafting/stagnaro-borgia-2022-immediate-implant-buccal-defect-tuberosity-rct]] | 결절 자가골 vs 이종골 — 유의차 없음 (치조제 두께 변화 <0.5 mm, n=31) |
 | **sr+ma** | [[immediate-implant/esthetic-soft-tissue/rondone-2024-tissue-grafts-immediate-implant-sr-ma]] | 경조직+연조직 복합 이식 = 최고 심미 결과 (PES) |
 
 [확인] **Gap ≥2mm = 이종골/자가골 충전 표준.** 자가골 vs 이종골은 동등.
