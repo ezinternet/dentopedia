@@ -61,6 +61,9 @@ This systematic review (no meta-analysis) synthesized 10 in vitro comparative st
 
 ## Results
 
+- **Reporting discrepancy in the paper**: the abstract states 105 studies screened and 8 included (5 low risk of bias), while the body reports 108 hits and 10 included. This page follows the body.
+
+
 | Outcome | Result |
 |---|---|
 | Studies included / screened | 10 / 105 (108 raw hits) |
