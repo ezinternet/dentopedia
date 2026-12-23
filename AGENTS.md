@@ -67,6 +67,9 @@ OpenCode V2는 `CLAUDE.md`를 대체 파일로 읽지 않습니다 — `AGENTS.m
 
 인제스트 후 **반드시** `python3 scripts/lint.py` 를 실행하고 FAIL이 없을 때만 커밋한다.
 
+그다음 **반드시** `python3 scripts/source-fidelity-check.py {stem} --new` 로 원문과 대조한다.
+ERROR가 있으면 원문을 다시 읽고 고친 뒤 커밋한다 (`## Key Quotes` 양식 포함 — `INGEST.md` Step 3.5).
+
 ### evidence_level 유효값 (전체 목록 — 이외 값은 lint FAIL)
 
 ```
