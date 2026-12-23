@@ -32,7 +32,7 @@ A 13-point ISQ gain at baseline is clinically meaningful and strikingly consiste
 
 임상 적용 한계: 연구 단 3편·모두 비무작위로 무작위대조시험 (Randomized Controlled Trial, RCT) 부재이므로 추가 RCT 필요.
 
-(incomplete)
+기저 시점의 13점 차이는 연구 간에 일관되지만(I²=0%) 근거가 비무작위 연구 3편뿐임; 현재는 Lima Monteiro 2024와 Kalra 2025를 우선 참고.
 
 ## Summary
 Gaspar and colleagues (2022, IJOMI) conducted the first human-focused systematic review and meta-analysis directly comparing osseodensification (OD) drilling with conventional drilling on implant stability outcomes. Searching five databases through July 2020, they identified three non-randomised studies of interventions (NRSIs), all rated low risk of bias, and pooled them with random-effects meta-analysis.
