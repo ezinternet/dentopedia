@@ -40,15 +40,15 @@ FDBA/PRF 소켓 보존 4개월 후 CBCT 골밀도(HU)는 임플란트 1차 안�
 
 ## Summary
 
-This prospective cohort study from Medical University of Plovdiv uniquely combined three simultaneous measurements at the same post-socket-preservation implant sites: CBCT bone density (Hounsfield units at 4 months post-ARP), implant stability quotient (ISQ via Osstell Idx, measured immediately post-placement), and histomorphometric % newly formed bone (trephine core, ImageJ analysis). Socket preservation was performed with FDBA or PRF in 30 maxillary patients. CBCT HU showed significant moderate correlations with ISQ on both vestibulo-oral and mesiodistal axes, and a strong correlation with histomorphometric bone formation. The results support CBCT HU as a biologically meaningful proxy for bone regeneration quality after allograft/PRF socket preservation — consistent with Abdulkarim 2021, which showed allograft sites preserve the HU–clinical quality correlation that xenograft sites lose.
+This prospective cohort study from Medical University of Plovdiv uniquely combined three simultaneous measurements at the same post-socket-preservation implant sites: CBCT bone density (Hounsfield units at 4 months post-ARP), implant stability quotient (ISQ via Osstell Idx, measured immediately post-placement), and histomorphometric % newly formed bone (trephine core, ImageJ analysis). Socket preservation was performed with FDBA or PRF in 30 maxillary patients. CBCT HU showed significant moderate correlations with ISQ on both vestibulo-oral and mesiodistal axes, and a strong correlation with histomorphometric bone formation. The results are compatible with CBCT HU tracking new bone after allograft/PRF socket preservation; the held text is the abstract only. Compare Abdulkarim 2021, which showed allograft sites preserve the HU–clinical quality correlation that xenograft sites lose.
 
 ## Key Contributions
 
-- Only paper directly correlating post-ARP CBCT HU with both ISQ and histomorphometry in the same sites
-- Validates CBCT HU as a biologically grounded metric after FDBA/PRF ARP: strong HU↔%new bone (r=0.776) means HU reflects real bone, not residual graft opacity
+- Correlates post-ARP CBCT HU with both ISQ and histomorphometry in the same sites
+- Strong HU↔%new bone correlation after FDBA/PRF ARP (r=0.776); residual graft opacity was not separately assessed in the abstract
 - Moderate HU↔ISQ correlation (r≈0.40) establishes HU as a clinically useful but not standalone predictor
 - 4-month timing (post-FDBA/PRF) appears sufficient to achieve meaningful bone regeneration measurable by HU
-- Consistent with Abdulkarim 2021's allograft-safe finding: FDBA resorbs fully → HU measures native bone
+- Direction agrees with Abdulkarim 2021's allograft finding; whether FDBA had fully resorbed at 4 months is not reported in the abstract
 
 ## Methodology
 
