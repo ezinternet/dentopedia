@@ -1,6 +1,6 @@
 ---
-title: "Effect of Irrigating Solutions on the Chemical Structure of Root Dentine"
-authors: Sreelakshmi Padmakumar, Ambily Nair, Ashna Sebastian, Leena Devadas, Devika Krishnan, Unnikrishnan V. S.
+title: "Evaluation of Effects of Various Irrigating Solutions on Chemical Structure of Root Canal Dentin Using FTIR, SEM, and EDS: An In Vitro Study"
+authors: Indu Padmakumar, Dharam Hinduja, Abdul Mujeeb, Raghu Kachenahalli Narasimhaiah, Ashwini Kumar Saraswathi, Mubashir Baig Mirza, Ali Robaian, Syed Nahid Basheer, Mohmed Isaqali Karobari, Giuseppe Alessandro Scardina
 year: 2022
 doi: 10.3390/jfb13040197
 category: [endodontics/irrigation]
@@ -10,84 +10,44 @@ source_collection: external
 ---
 
 ## Three-line Summary
+In vitro study of 48 extracted single-rooted mandibular premolars in four groups of 12 (5.25% NaOCl, silver citrate, ozonated olive oil, distilled water), measuring root dentin chemistry with FTIR and EDS and inspecting the canal wall with SEM.
 
-In vitro FTIR + SEM study (n=48): silver citrate and ozonated olive oil cause less chemical alteration of root dentin than NaOCl 5.25%
+NaOCl lowered the FTIR carbonate and phosphate peaks significantly compared with silver citrate and ozonated olive oil (p < 0.05); its collagen decrease was not statistically significant. On SEM the smear layer was removed with silver citrate, partly removed with NaOCl, and not removed with ozonated olive oil or distilled water.
 
-silver citrate removes smear layer on SEM
-
-all solutions lower microhardness vs. control.
+All tested irrigants altered dentin to some degree; silver citrate and ozonated olive oil changed organic and mineral content less than NaOCl. Mechanical properties and antibacterial effect were not tested.
 
 ## 세줄요약
+발치한 단근 하악 소구치 48개를 12개씩 4군(5.25% NaOCl, 구연산은(Silver Citrate), 오존 올리브오일, 증류수)으로 나눠 치근 상아질 화학 조성을 FTIR·EDS로, 근관벽을 SEM으로 본 in vitro 연구.
 
-In vitro FTIR + SEM study (n=48): silver citrate and ozonated olive oil cause less chemical alteration of root dentin than NaOCl 5.25%
+NaOCl은 구연산은·오존 올리브오일보다 FTIR 탄산염·인산염 피크를 유의하게 낮췄고(p < 0.05), 콜라겐 감소는 유의하지 않음. SEM에서 도말층(Smear Layer)은 구연산은에서 제거, NaOCl에서 부분 제거, 오존 올리브오일·증류수에서는 제거되지 않음.
 
-silver citrate removes smear layer on SEM
-
-all solutions lower microhardness vs. control.
+모든 세정제가 상아질을 어느 정도 변화시키나 구연산은·오존 올리브오일이 NaOCl보다 유기질·무기질 변화가 적음. 기계적 성질과 항균 효과는 평가하지 않음.
 
 ## 1. Document Information
+- **Title**: Evaluation of Effects of Various Irrigating Solutions on Chemical Structure of Root Canal Dentin Using FTIR, SEM, and EDS: An In Vitro Study
 - **Journal**: Journal of Functional Biomaterials 13(4):197, 2022
 - **DOI**: 10.3390/jfb13040197
-- **Study type**: In vitro; n=48 extracted single-rooted human teeth
+- **Study type**: In vitro; 48 extracted single-rooted mandibular premolars
 
 ## 2. Key Contributions
-- First FTIR analysis comparing silver citrate and ozonated olive oil (alternative/novel irrigants) vs. NaOCl 5.25%
-- **Silver citrate**: Smear layer removal on SEM comparable to NaOCl; less FTIR dentin chemical alteration
-- **Ozonated olive oil**: Minimal smear layer removal; least chemical alteration overall
-- **NaOCl 5.25%**: Effective smear layer removal at coronal/middle; greatest FTIR dentin chemical change (collagen denaturation signal)
-- All irrigants reduced microhardness compared to distilled water control; NaOCl had greatest reduction
-- EDTA + NaOCl combination: best overall smear layer removal (SEM score) but more chemical alteration than alternatives
+- Silver citrate and ozonated olive oil altered dentin chemistry less than 5.25% NaOCl
+- Smear layer: removed with silver citrate, partly with NaOCl, not with ozonated olive oil
 
 ## 3. Methodology
-- **n=48**: Human extracted single-rooted premolars; standardized preparation to ISO #40
-- **Groups** (n=8 each):
-  1. Distilled water (control)
-  2. NaOCl 5.25%
-  3. NaOCl 2.5%
-  4. EDTA 17%
-  5. NaOCl 5.25% + EDTA 17%
-  6. Silver citrate 0.12%
-  7. Ozonated olive oil
-  8. CHX 2%
-- **Outcomes**:
-  - FTIR spectroscopy: chemical bond analysis (mineral/organic ratio, collagen integrity)
-  - SEM: smear layer scoring (1–5 scale by canal third)
-  - Vickers microhardness
+- Four groups of 12: 5.25% NaOCl, ozonated olive oil (Ozonoid), silver citrate (BioAKT), distilled water
+- FTIR (collagen, phosphate, carbonate), EDS (C, O, P, Ca), SEM at 1500×; ANOVA with post hoc Bonferroni
 
 ## 4. Key Results
-
-### Smear layer removal (SEM score, lower = less smear)
-| Irrigant | Coronal | Middle | Apical |
-|---|---|---|---|
-| NaOCl 5.25% + EDTA | Best | Best | Best |
-| NaOCl 5.25% | Good | Good | Moderate |
-| Silver citrate | Good | Moderate | Moderate |
-| CHX 2% | Poor | Poor | Poor |
-| Ozonated olive oil | Minimal | Minimal | Minimal |
-
-### FTIR dentin alteration (collagen integrity)
-- NaOCl 5.25% > NaOCl 2.5% > EDTA > Silver citrate > Ozonated olive oil
-- Lower collagen/mineral ratio with NaOCl = collagen denaturation
-- Silver citrate and ozonated olive oil: FTIR near-baseline (minimal collagen disruption)
-
-### Microhardness
-- All irrigants: reduced vs. distilled water control (p < .05)
-- NaOCl 5.25% + EDTA: greatest microhardness reduction
+- NaOCl: carbonate and phosphate peaks significantly lower than silver citrate and ozonated olive oil (p < 0.05); collagen decrease not significant
+- Silver citrate: lower mean Ca and P than other groups, not significant
 
 ## 5. Limitations
-- In vitro only; does not reflect clinical irrigation dynamics (agitation, temperature, flow)
-- Silver citrate and ozonated olive oil not validated for clinical root canal use
-- Antibacterial efficacy of novel irrigants not assessed in this study
-- n=8 per group is small
+- In vitro; physical properties and antibacterial efficacy not assessed
 
 ## 6. Related Work
 - Mohammadi et al. 2019 (smear layer removal review)
-- Lim et al. 2020 (QMix antibacterial SR)
 - Tonini et al. 2022 (irrigating solutions SR)
-- Paixão et al. 2022 (sonic vs. ultrasonic activation SR+MA)
 
 ## 7. Glossary
-- **FTIR (Fourier Transform Infrared Spectroscopy)**: Technique measuring chemical bond vibration; identifies changes in mineral (phosphate peak 1035 cm⁻¹) and organic (amide I/II peaks 1640/1540 cm⁻¹) dentin components
-- **Silver citrate**: Silver salt of citric acid; antimicrobial; proposed alternative to CHX; not yet in routine clinical use
-- **Ozonated olive oil**: Olive oil saturated with ozone gas; antimicrobial/antifungal; low tissue toxicity; not standard irrigation protocol
-- **Vickers microhardness**: Indentation hardness test; measures dentin resistance to permanent deformation; decreased by chelating agents that remove Ca²⁺
+- **FTIR**: Fourier transform infrared spectroscopy, identifies organic and mineral components by bond vibration
+- **EDS**: energy-dispersive spectroscopy, measures elemental content
