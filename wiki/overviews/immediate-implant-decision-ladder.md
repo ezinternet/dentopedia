@@ -22,7 +22,7 @@ tags: [immediate-implant, type-1, iipp, socket-shield, esthetic-zone, loading, d
 > - 상악 심미부 단일 즉시식립+즉시부하(Type 1A IIPP)는 5년 생존 97.1%, 1년 변연골소실(MBL) −0.32 mm, 심미점수(PES) 7.2(Wittneben 2023 SR). Hamilton 2023 ITI 합의 SR+MA(68편)는 생존 개선 인자 3개 — 협측 gap >2 mm(+3.1%p)·근관 감염 부재(+2.6%p)·2012년 이후 술식(+1.9%p) — 를 제시. (이전 판은 위 수치를 Hamilton으로 잘못 귀속했음 — 정정.)
 > - ITI 4-Type: Type 1(발치 직후, 협측 plate intact+4벽+1차 안정성 ≥35 Ncm) / Type 2(4–8주) / Type 3(12–16주, 협측 결손 2–5mm+GBR) / Type 4(≥6개월, 결손 ≥5mm 또는 ARP 후).
 > - 오판 패턴 1: "협측 plate 얇으면 Type 1 절대 금기" — Meijer 2024 10년 RCT는 협측 결손 ≥5mm도 IIP+GBR+지연 provisionalization으로 ARP 후 지연식립과 10년 결과에 유의한 차이 없음(변연골 변화 −0.71 vs −0.36 mm, p=0.063; 사후 검정력 72%로 동등성 입증은 아님). 단 술자 숙련·정밀 GBR·환자 협조 prerequisite.
-> - Jumping gap ≥2 mm는 grafting 권고 — 이식 시 협측 골 흡수 0.59 mm(54%) 감소(Seyssens 2022 SR+MA 15 RCT; 간극 임계값은 보고하지 않음), Sanz 2017(간극 ≥3 mm −0.46 vs −0.84 mm).
+> - Jumping gap ≥2 mm는 grafting 권고 — 이식 시 협측 골 흡수 0.59 mm(54%) 감소(Seyssens 2022 SR+MA 15 RCT; 간극 임계값은 보고하지 않음), Sanz 2017(RCT 86명, 16주: 협측 수평 흡수 1.1 mm(29%) vs 비이식 1.6 mm(38%), P=0.02; 간극 임계값 미보고).
 > - 협측에서 ≥2 mm palatal positioning이 buccal crest 보존의 결정인자(Staas 2026). 식립 전 CBCT로 치근 시상위치(Sagittal Root Position, SRP) class 분류, Class I이라도 천공 위험 높으면 palatal trajectory.
 > - 심미부 IIP 표준: 결합조직 이식 (Connective Tissue Graft, CTG) 추가 시 midfacial recession 0.41 mm 감소, PES는 차이 없음(Seyssens 2021). 즉시식립 재료 비교 NMA에서는 CTG만 연조직 두께를 유의하게 늘렸고 재료 간 차이는 대부분 비유의, PES 순위 1위는 단층 이종 콜라겐 기질이었다(Azadi 2025) — "CTG가 모든 대체재보다 우월"은 과장이므로 이번 판에서 정정. Socket Shield(SST)는 합병증 9.5%(Ogawa 2022) — 숙련자 한정·동의서 필수. **신규**: 얇은 협측골(<1.5 mm)에서 SST가 IIP 단독보다 1년 수평·수직·체적 골소실이 적었고(Saez-Alcaide 2026 RCT, n=40), Bayesian NMA에서 단기 PES가 통상 IIP보다 높았다(Li 2026, 21편 — 탐색적). 부가술식(이종골·CTG·SST)은 조직 안정성을 조금 올리지만 **술후 통증을 늘린다**(VAS +19.45 mm; de Rubertis 2025).
 > - 즉시 임시치관이 불가하면 맞춤형 치유지대주(Custom Healing Abutment, CHA)가 기성 지대주보다 PES·중안면 점막퇴축에서 우위(Tamim 2026 SR+MA, 6 RCT, 중등도 GRADE). 협측벽 결손 socket의 전정접근 소켓 치료 (Vestibular Socket Therapy, VST)는 단일 RCT에서 조기식립+윤곽증대보다 퇴축이 적었지만(Elaskary 2022), **비-VST 대조와 통합하면 우위가 사라진다** — Nerkar 2026 SR+MA(2 RCT·64명): 중안면 점막 변화 MD 0.75 mm(95% CI −0.35~1.86, I²=89%)·협측골 두께 MD 0.19 mm(−0.35~0.74) 모두 비유의, GRADE 매우 낮음. Soliman 2026 SR+MA와 포함 시험이 겹치고 근거 전부가 한 연구자 네트워크 → 우월성도 동등성도 미입증, 선택지일 뿐 표준 아님.
@@ -553,7 +553,7 @@ Liu 2025 ([[immediate-implant/liu-2025-iip-iipp-classification-surgical-restorat
 
 **Q2.** 즉시식립 시 구개측 ≥2mm 위치와 점핑갭(Jumping Gap) ≥2mm 이식이 이 오버뷰에서 "비협상 기술 원칙"인 이유를 설명하세요. *(근거: Staas 2026 + Seyssens 2022 SR+MA)*
 
-> **모범답안**: **구개측 ≥2mm 위치**: Staas 2026(전향적 CBCT 3년)에서 구개측 위치가 협측 치조정 두께·높이 보존의 결정인자로 확인됐다. 임플란트를 협측으로 너무 가깝게 식립하면 협측 골이 흡수되고 점막 퇴축으로 이어진다. **점핑갭 ≥2mm 이식**: Seyssens 2022 SR+MA(15 RCT n=577)에서 간극 이식이 수평 협측 골 흡수를 0.59mm(54%) 줄였다. 개별 RCT인 Sanz 2017(간극 ≥3mm)에서는 이식군 −0.46mm vs 비이식군 −0.84mm였다. ≥2mm라는 기준 자체는 Seyssens 2022가 아닌 다른 문헌에서 온 것이다. 발치와 내벽과 임플란트 사이 공간을 이식재로 채우지 않으면 협측 골 흡수가 더 크다.
+> **모범답안**: **구개측 ≥2mm 위치**: Staas 2026(전향적 CBCT 3년)에서 구개측 위치가 협측 치조정 두께·높이 보존의 결정인자로 확인됐다. 임플란트를 협측으로 너무 가깝게 식립하면 협측 골이 흡수되고 점막 퇴축으로 이어진다. **점핑갭 ≥2mm 이식**: Seyssens 2022 SR+MA(15 RCT n=577)에서 간극 이식이 수평 협측 골 흡수를 0.59mm(54%) 줄였다. 개별 RCT인 Sanz 2017(86명, 16주)에서는 협측 수평 흡수가 이식군 1.1mm(29%) vs 비이식군 1.6mm(38%)였다(P=0.02). ≥2mm라는 기준 자체는 Seyssens 2022가 아닌 다른 문헌에서 온 것이다. 발치와 내벽과 임플란트 사이 공간을 이식재로 채우지 않으면 협측 골 흡수가 더 크다.
 
 **Q3.** 치근단 농양으로 발치가 필요한 상악 전치 환자입니다. "감염 병변이므로 즉시식립 불가, ARP 후 6개월 대기"라는 결정이 이 오버뷰에서 근거가 있습니까? *(근거: Pranckeviciene 2024)*
 
