@@ -2,7 +2,7 @@
 title: "Analysis of the Buccal Bone Plate, Root Inclination and Alveolar Bone Dimensions in the Jawbone. A Descriptive Study Using Cone-Beam Computed Tomography"
 authors: Joana Gomes dos Santos, Ana Paula Oliveira Reis Durão, António Cabral de Campos Felino, Ricardo Manuel Casaleiro Lobo de Faria de Almeida
 year: 2019
-doi: 10.5037/jomr.2019.10104
+doi: 10.5037/jomr.2019.10204
 category: [immediate-implant]
 pdf_path: /Users/oracleneo/llm-wiki/papers/dossantos-2019-buccal-bone-root-inclination-alveolar-cbct.pdf
 pdf_filename: dossantos-2019-buccal-bone-root-inclination-alveolar-cbct.pdf
@@ -29,7 +29,7 @@ Few maxillary sites meet a 1 mm buccal-bone criterion; the authors advise agains
 - **Title:** Analysis of the Buccal Bone Plate, Root Inclination and Alveolar Bone Dimensions in the Jawbone. A Descriptive Study Using Cone-Beam Computed Tomography
 - **Authors:** Joana Gomes dos Santos, Ana Paula Oliveira Reis Durão, António Cabral de Campos Felino, Ricardo Manuel Casaleiro Lobo de Faria de Almeida
 - **Year:** 2019
-- **DOI:** 10.5037/jomr.2019.10104
+- **DOI:** 10.5037/jomr.2019.10204
 - **Study type:** cross-sectional
 
 ## 2. Key Contributions
