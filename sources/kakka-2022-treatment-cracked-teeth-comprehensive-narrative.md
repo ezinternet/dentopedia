@@ -14,7 +14,7 @@ text_filename: kakka-2022-treatment-cracked-teeth-comprehensive-narrative.txt
 
 ## Why Ingested
 
-Largest comprehensive narrative review (64 studies) on cracked tooth treatment outcomes up to 2022, covering monitoring, restorative, and endodontic approaches with evidence tables. Provides the foundational synthesis that later SR+MA by [[wiki/cracked-tooth/zhang-2024-cracked-teeth-treatment-outcomes-sr-ma]] extends with pooled quantitative data. Complements [[wiki/cracked-tooth/li-2021-cracked-tooth-syndrome-etiology-review]] (etiology/diagnosis focus) with a treatment-outcomes lens.
+Comprehensive narrative review (64 studies) on cracked tooth treatment outcomes up to 2022, covering monitoring, restorative, and endodontic approaches with evidence tables. Provides the foundational synthesis that later SR+MA by [[wiki/cracked-tooth/zhang-2024-cracked-teeth-treatment-outcomes-sr-ma]] extends with pooled quantitative data. Complements [[wiki/cracked-tooth/li-2021-cracked-tooth-syndrome-etiology-review]] (etiology/diagnosis focus) with a treatment-outcomes lens.
 
 ## Three-line Summary
 
@@ -40,11 +40,11 @@ No consensus on crack line management or timing; treatment should be individuali
 
 ## Key Contributions
 
-- First comprehensive narrative review synthesizing monitoring, restorative, and endodontic data in one framework
+- Synthesizes monitoring, restorative, and endodontic data in one framework
 - Distinguishes single-stage vs. multiple-stage restorative approaches with outcome tables
 - Confirms monitoring viability: 80% of asymptomatic teeth remain stable at 3 years; symptom decrease (23%) is twice as common as increase (10%) at 1 year
 - Documents Iowa Index (Krell & Caplan) as prognostic tool: periradicular diagnosis + distal marginal crack + probing ≥5 mm
-- Establishes that full-crown restoration after RCT strongly protects survival (97% vs 68% without crown, Nguyen Thi & Jansson)
+- Establishes that full-crown restoration after RCT is associated with better survival (97% with full crowns vs 68% overall, Nguyen Thi & Jansson)
 - Notes endodontic outcomes for cracked teeth are comparable to non-cracked root-filled teeth when appropriately restored
 
 ## Methodology
