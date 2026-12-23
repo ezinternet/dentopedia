@@ -16,33 +16,36 @@ tags: [endodontic-pain, pulp-necrosis, ibuprofen, acetaminophen, APAP, RCT, OSU,
 
 ## Three-line Summary
 
-Prospective double-blind RCT (J Endod 2011, n=71, OSU) in emergency endodontic patients with pulp necrosis, apical radiolucency, and moderate-to-severe preoperative pain — a high-baseline-pain subgroup.
+Prospective randomized double-blind RCT (J Endod 2011; 71 adults, Ohio State University) in emergency patients with a symptomatic tooth, pulpal necrosis, an associated periapical radiolucency and moderate-to-severe pain, comparing ibuprofen 600 mg with ibuprofen 600 mg + acetaminophen 1,000 mg after debridement.
 
-Ibuprofen 600 mg + acetaminophen 1,000 mg q6h produced significantly less postoperative pain and significantly less rescue-medication use than ibuprofen 600 mg alone after emergency debridement.
+Postoperative pain and analgesic use decreased over time in both groups, and there was **no statistically significant difference between the two groups** in analgesic use or escape-medication use; about 20% of patients in both groups needed escape medication (Vicodin).
 
-In the most severe endodontic pain presentations, ibuprofen + APAP combination is the protocol of choice; single-NSAID monotherapy is inferior in this high-baseline-pain context.
+The trial therefore does not show an added benefit of acetaminophen in this indication, and roughly one patient in five needed something stronger with either regimen.
 
 ## 세줄요약
 
-전향적 이중맹검 RCT (J Endod 2011, n=71, OSU): 치수괴사+근첨방사선투과+중-중증 술전 통증을 동반한 응급 근관치료 환자(고기저통증 하위군).
+전향적 무작위 이중맹검 임상시험 (Randomized Controlled Trial, RCT; J Endod 2011, 성인 71명, 오하이오주립대): 치수괴사 + 치근단 방사선투과상 + 중등도~중증 통증의 응급 환자에서 근관 내 괴사조직 제거 후 이부프로펜 (Ibuprofen) 600 mg과 이부프로펜 600 mg + 아세트아미노펜 (Acetaminophen, APAP) 1,000 mg을 비교.
 
-응급 근관 처치 후 이부프로펜 600 mg + APAP 1,000 mg q6h가 이부프로펜 600 mg 단독 대비 통증 및 구제 진통제 사용 유의하게 감소.
+두 군 모두 시간이 지나며 통증과 진통제 사용이 줄었고, 진통제·구제약 사용에서 **두 군 간 통계적 유의차가 없었다**; 양 군 모두 약 20%가 구제약(Vicodin)을 필요로 했다.
 
-가장 심한 근관 통증 환자에서 이부프로펜+APAP 병용이 1차 선택; 단독 NSAID는 이 고기저통증 상황에서 열등함 확인.
+따라서 이 적응증에서 APAP 추가의 이득을 보여주지 못한 시험이며, 어느 요법이든 다섯 명 중 한 명꼴로 더 강한 약이 필요했다.
 
 ## Summary
-Prospective randomized double-blind RCT in 71 emergency endodontic patients with high pre-op pain (necrosis + apical radiolucency + moderate-to-severe pain). After emergency debridement, randomized to ibuprofen 600mg q6h alone vs ibuprofen 600mg + APAP 1000mg q6h. Combination superior in pain reduction and reduced rescue analgesic use.
+Prospective randomized double-blind RCT in 71 adult emergency patients (pulpal necrosis + periapical radiolucency + moderate-to-severe pain). After debridement, patients took ibuprofen 600 mg or ibuprofen 600 mg + APAP 1,000 mg. Pain and analgesic use fell over time in both groups; the groups did not differ significantly in analgesic or escape-medication use.
 
 ## Key Contributions
-- Real-world emergency endodontic patient cohort (high baseline pain).
-- Confirms ibuprofen + APAP > ibuprofen alone in this indication.
-- Adds clinical-context endorsement to the NNT-based Moore 2015 framework.
+- Tests the combination in a high-baseline-pain endodontic emergency population.
+- **Null comparison**: no significant advantage of adding APAP to ibuprofen 600 mg.
+- Documents that ~20% of patients in both groups needed escape medication (Vicodin).
+- Contrast with the single-dose third-molar literature (Moore 2015), where the combination ranks best; the two settings should not be merged.
 
 ## Methodology
-Prospective double-blind RCT; n=71; ibuprofen 600mg q6h vs ibuprofen 600mg + APAP 1000mg q6h post emergency debridement.
+Prospective double-blind RCT; n=71; ibuprofen 600 mg vs ibuprofen 600 mg + APAP 1,000 mg after emergency debridement, with an escape medication available. Only the abstract is held; the dosing interval is not stated there.
 
 ## Results
-[확인] Combination → significantly less pain + less rescue medication use.
+- Postoperative pain and analgesic use decreased over time in both groups.
+- Analgesic use and escape-medication use: **no statistically significant difference** between groups.
+- Escape medication (Vicodin) needed by ~20% of patients in both groups.
 
 ## Limitations
 - Small (n=71), single-center
@@ -50,7 +53,7 @@ Prospective double-blind RCT; n=71; ibuprofen 600mg q6h vs ibuprofen 600mg + APA
 - Single year of testing
 
 ## Clinical Implication
-For Korean endodontic emergency practice: combination ibuprofen + APAP is the protocol of first choice for symptomatic necrosis cases. Single-NSAID monotherapy is inferior.
+After debridement of a symptomatic necrotic tooth, ibuprofen 600 mg alone performed as well as the combination in this trial. The case for ibuprofen + APAP rests on other trials and guidelines, not on this one. Plan for rescue analgesia whichever regimen is chosen.
 
 ## Related Papers
 - [[drug/analgesics/moore-2015-single-dose-oral-analgesics-cochrane-overview]] — NNT framework.
