@@ -213,7 +213,7 @@ Pre-surgical CBCT, ≥2 mm palatal positioning and gap grafting remain the techn
 | [[immediate-implant/gap-grafting/sanz-2017-bone-graft-gap-immediate-implant-rct]] | rct | Jumping gap ≥ 3mm 이종골 충전 → 협측 골 흡수 −0.46 vs −0.84 mm |
 | [[immediate-implant/gap-grafting/paknejad-2017-flapless-immediate-implant-buccal-gap-rct]] | rct | 무피판 IIP + jumping gap 이종골 → 6·12mo 협측 흡수 유의 감소 |
 | [[immediate-implant/gap-grafting/mansouri-2025-flapless-immediate-implant-bone-grafting-sr-ma]] | sr+ma | Flapless IIP + gap grafting — hard/soft tissue 평가 |
-| [[immediate-implant/gap-grafting/stagnaro-borgia-2022-immediate-implant-buccal-defect-tuberosity-rct]] | rct (1y) | 협측 결손 자가골 (결절) vs 이종골 → 동등 (협측 흡수 0.61 vs 0.58 mm) |
+| [[immediate-implant/gap-grafting/stagnaro-borgia-2022-immediate-implant-buccal-defect-tuberosity-rct]] | rct (1y) | 협측 결손 자가골 (결절) vs 이종골 → 유의차 없음 (치조제 두께 변화 <0.5 mm, n=31) |
 | [[immediate-implant/esthetic-soft-tissue/bouffleur-2026-open-vs-closed-healing-immediate-implant-rct]] | rct (n=94) | Open vs closed healing — open이 PES 유의하게 우수 |
 | [[immediate-implant/gap-grafting/elsheikh-2023-prf-xenograft-alloplastic-immediate-implant]] | rct | Jumping gap PRF·이종골·합성골 — 모두 수용 가능 |
 | [[immediate-implant/primary-stability/sierra-rebolledo-2021-undersized-drilling-immediate-tapered-implants-maxilla]] | rct (n=30) | 축경 드릴링 — IT 약간↑(NS), RFA/ISQ는 통상군 우위; 즉시식립 1차 안정성 유의 개선 못 함 |
