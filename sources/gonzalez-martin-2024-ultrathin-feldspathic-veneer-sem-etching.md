@@ -42,7 +42,7 @@ platinum foil required 120 s for optimal roughness vs. 90 s for refractory die.
 
 ## 2. Key Contributions
 
-- First study to directly compare the effect of HF etching duration on intaglio surface microroughness of ultrathin feldspathic veneers differentiated by fabrication technique (platinum foil vs. refractory die).
+- Compares the effect of HF etching duration on intaglio surface microroughness of ultrathin feldspathic veneers differentiated by fabrication technique (platinum foil vs. refractory die).
 - Established that optimal etching time is fabrication-technique dependent: platinum foil requires longer etching (120 s) to achieve comparable microroughness to refractory die at 90 s.
 - Confirmed that 150 s etching provides no additional roughness benefit over the respective optimal protocol — avoiding over-etching guidance.
 - Described under-etching (0 s control) intaglio as structurally smooth, supporting the necessity of HF treatment.
