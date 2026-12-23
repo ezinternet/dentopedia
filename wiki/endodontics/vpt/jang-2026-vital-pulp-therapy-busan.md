@@ -16,14 +16,14 @@ tags: [vital-pulpotomy, vital-pulpectomy, endoseem, bioceramic, vpt, pulp-preser
 ## Three-line Summary
 Clinical expert lecture (69 slides, Busan April 2026) presenting a step-by-step protocol for vital pulpectomy — a technique that removes only coronal and upper-root pulp while preserving the apical vital pulp using an Endoseem (bioceramic) barrier of ≥3 mm thickness.
 
-Working length is intentionally set 2–3 mm short of the apex (distinguishing this from full RCT), using 5.25% NaOCl + ultrasonic irrigation (no EDTA) and sustained wet-cotton pressure hemostasis; crown restoration is mandatory for long-term Endoseem stability.
+Working length is set only 2–3 mm deep from the canal orifice, or 3 mm beyond the infected area (distinguishing this from full RCT), using 5.25% NaOCl + ultrasonic irrigation (no EDTA) and sustained wet-cotton pressure hemostasis; crown restoration is mandatory for long-term Endoseem stability.
 
 This protocol is especially suited for cracked teeth, geriatric patients, and over-erupted implant-opposing teeth, but is based on clinical expert opinion rather than controlled trial data.
 
 ## 세줄요약
 임상 강의(슬라이드 69매, 부산 2026년 4월): 치관부 및 근관 상부 치수만 제거하고 근단 치수를 보존하는 바이탈 근관치료(Vital Pulpectomy) 프로토콜 — 엔도셈(Endoseem) 바이오세라믹 배리어 ≥3mm 적용.
 
-작업장 길이(Working Length, WL)를 근단에서 2–3mm 단축하여 완전 근관치료와 구별하며, 5.25% NaOCl + 초음파 세정(EDTA 불사용)·습윤 면구 가압 지혈 프로토콜 적용; 크라운 수복 필수.
+작업장 길이 (Working Length, WL)를 근관 입구에서 2–3 mm 깊이(감염 부위가 있으면 그 하방 3 mm)로 잡아 완전 근관치료와 구별하며, 5.25% NaOCl + 초음파 세정(EDTA 불사용)·습윤 면구 가압 지혈 프로토콜 적용; 크라운 수복 필수.
 
 균열치, 노인 환자, 과맹출 임플란트 대합치에 특히 적합하지만, 본 프로토콜은 임상 전문가 강의 기반으로 대조 연구 근거가 없다.
 
@@ -31,7 +31,7 @@ This protocol is especially suited for cracked teeth, geriatric patients, and ov
 This 69-slide clinical lecture, presented in Busan on April 12, 2026, outlines a comprehensive protocol for Vital Pulp Therapy (VPT) with emphasis on Vital Pulpectomy — a technique that removes only the coronal and upper-root pulp tissue while preserving healthy apical pulp to stimulate tertiary dentin formation. The presenter advocates Endoseem (a bioceramic material) as the barrier material, placed at ≥3 mm thickness between the resin core and the residual vital pulp. Working length is intentionally set 2–3 mm short of the apical constriction, distinguishing this technique from full root canal treatment. The lecture covers specific indications (cracked teeth, geriatric patients, over-erupted opposing teeth), step-by-step protocol, hemostasis management, FAQ, and clinical cases.
 
 ## Key Contributions
-- **Vital Pulpectomy concept**: Distinct from full RCT; coronal pulp removed to ~2–3 mm short of apex; bioceramic barrier seals the vital apical pulp
+- **Vital Pulpectomy concept**: Distinct from full RCT; pulp removed to ~2–3 mm below the canal orifice; bioceramic barrier seals the vital apical pulp
 - **Endoseem barrier requirement**: Minimum 3 mm thickness; must be interposed between core and living pulp; acts as defense layer against secondary infection
 - **Irrigation protocol revision**: Replace EDTA with NaOCl 5.25% + ultrasonic (simultaneously dissolves pulp surface tissue and removes smear layer, minimizing wound)
 - **Pressure hemostasis**: Wet cotton pellet expansion + sustained pressure; Endoseem used for hemostasis of persistently bleeding canals
@@ -43,7 +43,7 @@ This 69-slide clinical lecture, presented in Busan on April 12, 2026, outlines a
 |---|---|
 | Design | Clinical expert lecture (not RCT/SR) |
 | Material | Endoseem (bioceramic) |
-| Working length | 2–3 mm short of apex |
+| Working length | 2–3 mm below the canal orifice (3 mm beyond the infected area in proximal caries or cervical lesions) |
 | Canal enlargement | 2–3 sizes above initial file (removed 2–3 years later) |
 | Irrigation | NaOCl 5.25% + ultrasonic; 10s × 3–9 cycles |
 | Hemostasis | Pressure (wet cotton pellet); Endoseem for persistent bleed |
@@ -51,8 +51,8 @@ This 69-slide clinical lecture, presented in Busan on April 12, 2026, outlines a
 | Restoration | Crown (mandatory for long-term seal) |
 
 **Working length reference values**:
-- Maxillary molars: access opening 2 mm, orifice to apex 6 mm → WL ~10 mm (or 8 mm with severe occlusal wear)
-- Mandibular molars: access opening 1.5 mm, orifice to apex 6 mm → WL ~10 mm (or 8 mm with severe occlusal wear)
+- Maxillary molars: access opening 2 mm, cusp to orifice about 6 mm → WL ~10 mm (or 8 mm with severe occlusal wear)
+- Mandibular molars: access opening 1.5 mm, cusp to orifice about 6 mm → WL ~10 mm (or 8 mm with severe occlusal wear)
 
 ## Results
 (Clinical lecture — no original data. Summarizes clinical experience and published evidence.)
