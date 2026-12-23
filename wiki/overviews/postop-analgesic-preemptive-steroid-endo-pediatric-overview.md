@@ -95,7 +95,7 @@ The corticosteroid question splits by intent, and the two intents have different
 
 [확인] **Samani 2025 Network MA** (16 RCT, n=2,021) — NSAIDs·corticosteroid가 비외과적 근관치료 후 8–72h 통증 유의 감소. 이질성 높아 최적 약제 결론 유보.
 
-[확인] **Wells 2011 RCT** (n=71, 응급 endodontic 치수괴사 환자) — Ibuprofen 600 vs Ibuprofen 600 + APAP 1000, **병용군이 통증·rescue 사용 감소 trend**.
+[확인] **Wells 2011 RCT** (n=71, 응급 endodontic 치수괴사 환자) — Ibuprofen 600 vs Ibuprofen 600 + APAP 1000, **진통제·구제약 사용에 두 군 간 유의차 없음** (양 군 모두 약 20%가 구제약 필요).
 
 [확인] **Vatankhah 2023 RCT** — 비가역적 치수염 1대구치 환자에서 **Diclofenac potassium 50mg이 Ibuprofen 400mg보다 우수**. Diclofenac이 옵션.
 
