@@ -1642,3 +1642,6 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-12-23 | warnakulasuriya-2020-opmd-comprehensive-review | source-data-issue | Source-fidelity check: lesion-specific transformation rates not in the held preview; removed |
 | 2026-12-23 | lee-2021-immediate-implant-placement-in-fresh | source-data-issue | Source-fidelity check: gap thresholds, bone-density criteria and loading times not in the paper; rewritten |
 | 2026-12-23 | kim-2016-immediately-placed-implant-without-primary | source-data-issue | Source-fidelity check: both cases missing; 6+ month loading requirement not in the paper; rewritten |
+| 2026-12-23 | attik-2022-comparison-of-biological-behavior-and | source-data-issue | Source-fidelity check: clinical indications not in the paper removed; calcium result corrected |
+| 2026-12-23 | koc-vural-2024-glass-hybrid-composite-bruxist-nccl-60m | source-data-issue | Source-fidelity check: p=0.464 is the chi-square test, 0.487 the log-rank test |
+| 2026-12-23 | gonzalez-2025-low-level-laser-third-molar-complications-sr-ma | source-data-issue | Source-fidelity check: unsupported wavelength, safety and time-point claims removed; low certainty added |
