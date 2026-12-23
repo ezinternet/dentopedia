@@ -41,7 +41,7 @@ Penicillin allergy per se cannot be called a risk factor because the allergy was
 - **Design**: Systematic review without meta-analysis (search updated to March 2021)
 
 ## 2. Key Contributions
-- First systematic review to ask specifically whether penicillin-allergic implant patients — who are denied amoxicillin — carry a higher early-failure risk, rather than re-analysing amoxicillin-vs-placebo data.
+- Systematic review asking specifically whether penicillin-allergic implant patients — who are denied amoxicillin — carry a higher early-failure risk, rather than re-analysing amoxicillin-vs-placebo data.
 - Separates two confounded explanations: penicillin allergy as an intrinsic (possibly HLA-linked) patient factor vs clindamycin as a suboptimal prophylactic agent; argues the evidence points at clindamycin.
 - Proposes a concrete alternative protocol — azithromycin 500 mg 1 h preoperatively — with a pharmacokinetic/anti-inflammatory rationale (higher crevicular-fluid levels, lower G-CSF/IL-6/IL-8 during early healing).
 - Assembles mechanistic support for clindamycin harm: high in-vitro resistance of peri-implantitis pathogens (~46.7%), MRSA selection, and dose-dependent suppression of osteoblast alkaline phosphatase / matrix calcification.
