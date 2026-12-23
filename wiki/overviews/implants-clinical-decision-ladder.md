@@ -83,7 +83,7 @@ DM 위험은 [[drug-systemic-disease-dental-management-overview]] 2절(Al-Ansari
 
 | Spine paper | Evidence | Key finding |
 |---|---|---|
-| [[implants/raghavan-2025-bone-density-implant-dentistry-review]] | narrative-review | 골밀도 측정·HU·임플란트 success 통합 |
+| [[implants/raghavan-2025-bone-density-implant-dentistry-review]] | narrative-review | Misch D1–D4 분포·초기 BIC·무른 골의 임플란트 설계와 부하 조정 |
 | [[implants/cicciu-2023-buccal-palatal-bone-thickness-marginal]] | retrospective | 협측·구개측 BBT가 MBL의 강한 predictor |
 | [[implants/lee-2018-unilateral-mastication-bone-density-alveolus]] | clinical | 일측 저작이 골밀도 비대칭 유발 |
 | [[implants/munjal-2015-implants-low-density-bone-d3d4]] | clinical | D3–D4에서 디자인 선택 권고 |
