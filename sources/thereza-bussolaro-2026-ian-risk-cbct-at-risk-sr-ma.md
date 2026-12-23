@@ -19,9 +19,9 @@ text_filename: thereza-bussolaro-2026-ian-risk-cbct-at-risk-sr-ma.txt
 
 SR+MA of 11 prospective/retrospective cohorts with CBCT: overall IAN injury risk 9.52%, rising to 14.76% in high-risk cases;
 
-cortical bone absence elevates risk to 15.65%, lingual canal position ranges 1.34–27.47% by subclassification.
+cortical bone absence elevates risk to 15.65%, risk by canal position ranges 1.34–27.47% by subclassification.
 
-(incomplete)
+Certainty was low to very low (GRADE), so these absolute risks are rough guides for counseling; the abstract does not explain the downgrade.
 
 ## 세줄요약
 
@@ -29,7 +29,7 @@ CBCT 보유 11개 코호트 SR+MA — 전체 하치조신경(IAN) 손상률 9.52
 
 고위험군 14.76%;
 
-피질골 소실 시 15.65%; 설측 위치에 따라 1.34–27.47% 범위.
+피질골 소실 시 15.65%; 하악관 위치에 따라 1.34–27.47% 범위.
 
 ## 1. Document Information
 - **Journal**: Journal of Oral and Maxillofacial Surgery (JOMS)
@@ -42,9 +42,9 @@ CBCT 보유 11개 코호트 SR+MA — 전체 하치조신경(IAN) 손상률 9.52
 - Provides absolute IAN injury risk percentages stratified by CBCT feature (not just OR)
 - 9.52% overall IAN injury risk in patients undergoing mandibular third molar surgery with preoperative CBCT
 - High-risk CBCT profile elevates injury rate to 14.76%
-- Cortical bone absence: 15.65% risk vs 0.39% with cortical bone present (40× difference)
+- Cortical bone absence: 15.65% risk vs 0.39% with cortical bone present (about 40×) [calc]
 - Mandibular canal (MC) position risk ranges 1.34–27.47% by subclassification
-- MC shape risk: 6.56–18.36%; GRADE certainty: low to very low (limited sample sizes)
+- MC shape risk: 6.56–18.36%; GRADE certainty: low to very low
 
 ## 3. Methodology and Architecture
 - **Inclusion**: Prospective + retrospective cohorts with CBCT imaging AND objective neurosensory testing (not subjective patient report)
@@ -64,13 +64,12 @@ CBCT 보유 11개 코호트 SR+MA — 전체 하치조신경(IAN) 손상률 9.52
 | MC position (range by subclassification) | 1.34–27.47% |
 | MC shape (range) | 6.56–18.36% |
 
-- GRADE certainty: low to very low due to limited high-quality prospective studies
+- GRADE certainty: low to very low
 - Substantial variation in risk by specific tomographic feature — underscoring the need for individualized CBCT-based assessment
 
 ## 5. Limitations and Future Work
-- Only 11 studies met strict inclusion criteria (objective neurosensory testing + CBCT) — most published studies rely on subjective assessment
+- Only 11 studies met strict inclusion criteria (objective neurosensory testing + CBCT)
 - Low to very low GRADE certainty limits clinical generalizability
-- High heterogeneity in CBCT acquisition protocols and neurosensory testing methods
 - Need for multi-center prospective studies with standardized CBCT and quantified neurosensory testing
 
 ## 6. Related Work
