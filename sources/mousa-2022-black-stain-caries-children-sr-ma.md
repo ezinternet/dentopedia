@@ -15,15 +15,15 @@ text_filename: mousa-2022-black-stain-caries-children-sr-ma.txt
 
 ## Why Ingested
 
-블랙 스테인이 우식 경험 저하와 관련된다는 기존 서사적 리뷰([[caries/zyla-2015-black-stain-dental-caries-review]])의 주장을 최초로 메타분석 수준에서 정량화한 연구. OR 0.67 (95% CI 0.54–0.82)라는 구체적 수치를 제공하여 임상 인식 전환의 근거로 사용 가능.
+블랙 스테인이 우식 경험 저하와 관련된다는 기존 서사적 리뷰([[caries/zyla-2015-black-stain-dental-caries-review]])의 주장을 메타분석으로 정량화한 연구. OR 0.67 (95% CI 0.54–0.82)라는 구체적 수치를 제공하여 임상 인식 전환의 근거로 사용 가능.
 
 ## Three-line Summary
 
 SR+MA (14 studies, children) finding black stain associated with lower odds of caries (OR 0.67, 95% CI 0.54–0.82) and fewer affected teeth (MD −0.98) and surfaces (MD −2.34), though causality direction remains uncertain.
 
-(incomplete)
+The tooth and surface counts agree in direction but are heterogeneous (I² 79–85%), and design matters: OR 0.73 (0.58–0.92) in cross-sectional and 0.44 (0.27–0.74) in case-control studies.
 
-(incomplete)
+Of 2,164 records, 14 studies were included (8 cross-sectional, 6 case-control; mean quality 10.9/16); one was excluded from the meta-analyses, and asymmetric funnel plots suggest possible publication bias.
 
 ## 세줄요약
 
@@ -31,7 +31,7 @@ SR+MA (14편, 소아): 블랙 스테인 (Black Stain, BS) 아동에서 우식 �
 
 인과 방향은 불명확.
 
-(incomplete)
+설계별 OR은 단면 연구 0.73(0.58–0.92), 환자-대조군 연구 0.44(0.27–0.74); 14편 중 1편은 질이 낮아 메타분석에서 제외, 깔때기 그림 비대칭으로 출판 편향 가능성.
 
 ## 1. Document Information
 
@@ -44,7 +44,7 @@ SR+MA (14편, 소아): 블랙 스테인 (Black Stain, BS) 아동에서 우식 �
 
 ## 2. Key Contributions
 
-- First meta-analysis to pool quantitative data on the black stain–caries association in children
+- Pools quantitative data on the black stain–caries association in children
 - Provides OR, mean difference (MD) for teeth and surfaces affected — concrete clinical effect sizes
 - Distinguishes between "BS is protective" vs "low-caries microbiome favors BS formation" as competing explanatory models
 - Moderate heterogeneity (I²=37%) for the primary outcome (likelihood of caries) — more acceptable than surface/tooth counts (I²=79–85%)
@@ -53,9 +53,9 @@ SR+MA (14편, 소아): 블랙 스테인 (Black Stain, BS) 아동에서 우식 �
 ## 3. Methodology and Architecture
 
 - Systematic review following PRISMA guidelines
-- Databases searched: PubMed, Scopus, Web of Science, and others (search details in abstract-level data)
+- Databases searched: PubMed, Web of Science, Scopus, Google Scholar, OpenGrey, EULC, to 31 December 2020; English only
 - Inclusion: observational studies comparing caries experience between BS and non-BS children
-- 14 studies included in quantitative synthesis
+- 14 studies included; 13 in the meta-analyses [calc]
 - Statistical pooling: fixed-effect model for caries likelihood; random-effects for teeth and surfaces
 - Heterogeneity assessed via I² statistic
 - Outcomes:
