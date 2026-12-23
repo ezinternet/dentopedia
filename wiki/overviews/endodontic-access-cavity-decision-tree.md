@@ -102,7 +102,7 @@ Evidence levels: TEC — established (basic + clinical); MIA fracture resistance
 ### 근거 현황 (2021 기준)
 | 주장 | 근거 | 결론 |
 |---|---|---|
-| 치아 파절 저항성 향상 | 조건부 — 변연능선 2개 온전 시 유의(Ballester 2021); 풀링 MA 2편도 이득 보고(Motiwala 2022 SUCRA 51.4% vs 15.3%; Mrinalini 2024 SMD 2.61) | 조건부 인정 (전부 in vitro) |
+| 치아 파절 저항성 향상 | 조건부 — 변연능선 2개 온전 시 유의(Ballester 2021); 풀링 MA 2편도 이득 보고(Motiwala 2022 SUCRA 51.4%(2위), TEC 최하위; Mrinalini 2024 SMD 2.61) | 조건부 인정 (전부 in vitro) |
 | 근관 치료 성공률 동등 | 임상 RCT 없음 | 미검증 |
 | 의원성 합병증 감소 | 없음; 오히려 증가 가능 | 부정적 |
 
