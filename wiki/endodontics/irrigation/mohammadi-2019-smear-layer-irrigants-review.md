@@ -58,6 +58,6 @@ Narrative literature review comparing the smear layer-removing ability of root c
 
 ## Related Papers
 - [[endodontics/irrigation/lim-2020-qmix-antibacterial-e-faecalis-sr]] — QMix antibacterial efficacy SR
-- [[endodontics/irrigation/shalavi-2021-qmix-root-canal-irrigation-overview]] — QMix clinical protocol
+- [[endodontics/irrigation/shalavi-2021-qmix-root-canal-irrigation-overview]] — QMix narrative review
 - [[endodontics/irrigation/padmakumar-2022-irrigating-solutions-dentin-structure-ftir]] — FTIR dentin alteration by irrigants
 - [[endodontics/irrigation/tonini-2022-irrigating-solutions-activation-methods-sr]] — irrigating solutions SR
