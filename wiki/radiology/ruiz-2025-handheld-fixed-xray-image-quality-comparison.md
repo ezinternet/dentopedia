@@ -39,7 +39,7 @@ This in-vitro study objectively compared the image quality of a handheld portabl
 
 ## Key Contributions
 
-- First objective (ImageJ gray-value) rather than subjective/examiner-rated comparison of handheld vs fixed intraoral X-ray image quality across two different CMOS sensor systems.
+- Objective (ImageJ gray-value) rather than subjective/examiner-rated comparison of handheld vs fixed intraoral X-ray image quality across two different CMOS sensor systems.
 - Methodologically isolates equipment-intrinsic effects from operator hand-movement/fatigue by platform-mounting the handheld unit.
 - Shows noise direction is sensor-dependent (increases with Digora Toto, decreases with Snapshot when using handheld equipment), implicating sensor sensitivity/processing algorithms/scintillator material/detector electronics as interacting variables rather than a uniform handheld noise penalty.
 - Provides a reusable step-wedge % contrast-variation quantification method for future handheld-vs-fixed image-quality comparisons.
