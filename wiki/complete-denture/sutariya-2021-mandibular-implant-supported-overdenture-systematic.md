@@ -20,7 +20,7 @@ relations:
 
 PRISMA SR+MA of 6 RCTs (2010–2020; 235 records screened, all low risk of bias) comparing ball/stud, bar, magnet/locator, and telescopic attachment systems for mandibular 2-implant overdentures with ≥1 year follow-up.
 
-Meta-analysis (2 comparisons feasible): ball attachment had significantly fewer prosthodontic complications than locator (RR 0.55, p=0.03); milled bar vs. telescopic showed no significant difference in peri-implant probing depth or marginal bone loss (both p>0.05); qualitatively, bar gave best retention and telescopic gave best patient satisfaction and mucosal health.
+Meta-analysis (2 comparisons feasible): ball attachment had significantly fewer prosthodontic complications than locator (RR 0.55, p=0.03); milled bar vs. telescopic showed no significant difference in peri-implant probing depth or marginal bone loss (both p>0.05); both comparisons rest on a single trial; qualitatively, bar gave best retention and telescopic gave best patient satisfaction and mucosal health.
 
 Evidence is limited to small individual RCTs and meta-analysis was feasible for only 2 comparisons; selection should be individualized based on inter-arch space (ball for limited space), retention priority (bar), or peri-implant mucosal health and satisfaction goals (telescopic).
 
@@ -45,7 +45,7 @@ Retention and patient satisfaction were reviewed qualitatively: bar attachment p
 
 ## Key Contributions
 
-- First SR+MA to specifically cover the 2010–2020 literature on mandibular overdenture attachment systems using PRISMA methodology
+- SR+MA covering the 2010–2020 literature on mandibular overdenture attachment systems using PRISMA methodology
 - Provides comparative framework across 4 attachment types on 4 clinically relevant outcomes
 - Identifies telescopic attachment as underutilized option with favorable mucosal and satisfaction outcomes
 - Confirms ball attachment as practical choice for limited inter-arch space and non-parallel implants
@@ -75,10 +75,10 @@ Retention and patient satisfaction were reviewed qualitatively: bar attachment p
 
 | Attachment | Retention | Patient Satisfaction | Peri-implant Tissue | Complication burden |
 |---|---|---|---|---|
-| Ball/stud | Good | Good | Moderate | Low (vs. locator) |
-| Bar | Best | High | Moderate | Moderate (technical) |
-| Magnet/Locator | Lowest | Lower | Variable | Higher (demagnetization, wear) |
-| Telescopic | Good | Best | Best | Low |
+| Ball/stud | Not ranked | Not ranked | Not ranked | Fewer than the comparator (RR 0.55) |
+| Bar | Best | Not ranked | No significant difference vs. telescopic | Not ranked |
+| Magnet | Not ranked in the held text | Not ranked | Not ranked | Significantly more prosthodontic complications in one ball-vs-magnet comparison in the abstract |
+| Telescopic | Not ranked | Best | Least mucosal change | Not ranked |
 
 ### Clinical decision guide
 
