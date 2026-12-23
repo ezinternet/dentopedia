@@ -48,7 +48,7 @@ Across 20 consecutive single-tooth cases (18 anterior, 2 premolar; mostly thin p
 
 ## Key Contributions
 
-- First focused clinical report on a **non-antirotational (indexless) 5° Morse taper** immediate provisionalization workflow for emergence-profile shaping, distinct from conventional antirotational single-crown protocols.
+- Focused clinical report on a **non-antirotational (indexless) 5° Morse taper** immediate provisionalization workflow for emergence-profile shaping, distinct from conventional antirotational single-crown protocols.
 - Documents that an indexless screw-retained provisional can shape the esthetic-zone emergence profile with low biologic complications and favorable 1-year tissue stability, at the cost of a 25% (benign, chairside-managed) dislodgement rate.
 - Frames provisional contour design via critical/subcritical contour and the Esthetic Biological Contour model.
 
