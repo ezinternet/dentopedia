@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Retrospective CBCT analysis in Portuguese population measuring buccal plate thickness, tooth root inclination (Kan class), and alveolar bone dimensions across maxillary and mandibular sites for immediate implant planning.
+Descriptive CBCT study (202 scans, 1,463 maxillary anterior and posterior teeth, voxel 0.15 mm) asking whether the buccal bone is thick enough for immediate implant placement.
 
-Buccal plate predominantly thin in anterior maxilla; root inclinations (Kan I/II/III/IV) correlate with relative buccal/palatal bone distribution — provides site-specific anatomic reference data for fenestration/dehiscence risk.
+At the most coronal level buccal bone was thinner than 0.6 mm in 50% of teeth (lowest in canines, 0.5 mm, and first premolars, 0.4 mm) and averaged 0.96 (SD 0.6) mm at mid-root; the crest lay 3.6 (1.2) mm from the CEJ and the root-to-bone angle averaged 12.1°. Buccal bone over 1 mm was found in only 12.5% of central incisors, 22.5% of lateral incisors, 14.9% of canines and 9.5% of first premolars and first molars.
 
-Descriptive; no outcome correlation or clinical follow-up — serves as planning tool only; single-center cross-sectional design.
+Few maxillary sites meet a 1 mm buccal-bone criterion; the authors advise against immediate placement in such sites, or combining it with regeneration.
 
 ## 세줄요약
 
-포르투갈 인구의 즉시식립 계획용 CBCT 기반 기술적 분석: 협측판 두께, 치근 경향(Kan 분류), 치조제 골 치수 (상악·하악 전역).
+기술적 CBCT 연구(202 스캔, 상악 전치·구치 1,463치, 복셀 0.15 mm): 즉시식립에 충분한 협측골 두께가 있는지 조사.
 
-협측판 상악 전치부에서 주로 얇음; 치근 경향(Kan I/II/III/IV)은 협측/구개측 골 분포와 연관 — 특정 위치의 해부학적 위험도 예측용 참고 자료.
+가장 치관쪽 협측골은 치아의 50%에서 0.6 mm 미만이었고(견치 0.5 mm·제1소구치 0.4 mm로 최저), 치근 중간은 평균 0.96 (SD 0.6) mm였다. 치조정–백악법랑경계 거리는 3.6 (1.2) mm, 치근–치조골 각도는 평균 12.1°였다. 협측골이 1 mm를 넘는 비율은 중절치 12.5%, 측절치 22.5%, 견치 14.9%, 제1소구치와 제1대구치 9.5%에 그쳤다.
 
-기술적 설명 연구; 임상 결과 연관성 없음, 단일 센터 횡단면 설계.
+협측골 1 mm 기준을 충족하는 상악 부위는 드물다. 저자는 이런 부위의 즉시식립을 권하지 않거나 골재생술과 병행하도록 제안한다.
 
 ## 1. Document Information
 - **Title:** Analysis of the Buccal Bone Plate, Root Inclination and Alveolar Bone Dimensions in the Jawbone. A Descriptive Study Using Cone-Beam Computed Tomography
@@ -33,16 +33,21 @@ Descriptive; no outcome correlation or clinical follow-up — serves as planning
 - **Study type:** cross-sectional
 
 ## 2. Key Contributions
-Comprehensive per-site reference data combining bone plate thickness with root inclination — relevant to fenestration and dehiscence risk in IIP.
+- Buccal bone thickness, crest–CEJ distance and root angulation for 1,463 maxillary teeth
+- Share of sites with more than 1 mm of buccal bone by tooth type
 
 ## 3. Methodology and Architecture
-Retrospective CBCT measurements at multiple sites along both arches. Buccal plate thickness at standard levels; tooth root inclination relative to alveolar long axis.
+- 202 CBCT scans, voxel 0.15 mm; maxillary anterior and posterior teeth
+- Thickness at the most coronal level and at mid-root; sagittal angle between tooth and alveolar bone
 
 ## 4. Key Results and Benchmarks
-Quantifies site-by-site variation; buccal plate predominantly thin in anterior maxilla; varying root inclinations correlate with relative buccal/palatal bone distribution.
+- Coronal buccal bone < 0.6 mm in 50% of teeth; lowest in canines (0.5 mm) and first premolars (0.4 mm)
+- Mid-root mean 0.96 (0.6) mm; crest–CEJ 3.6 (1.2) mm; angulation mean 12.1°, highest 13.9° over age 60
+- Buccal bone > 1 mm: central 12.5%, lateral 22.5%, canine 14.9%, first premolar 9.5%, first molar 9.5%
+- Conclusion: immediate placement not recommended in such sites, or combine with regeneration
 
 ## 5. Limitations and Future Work
-Descriptive; no outcome correlation; single-center cohort.
+Descriptive; no implant outcomes; maxilla only.
 
 ## 6. Related Work
 - [[immediate-implant/anatomic-assessment/shafizadeh-2021-alveolar-bone-thickness-healthy-sr]]
