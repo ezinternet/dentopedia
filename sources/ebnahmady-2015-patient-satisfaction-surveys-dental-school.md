@@ -22,7 +22,7 @@ A compact, citable framework for *what dimensions* patient satisfaction is built
 
 Narrative review of literature (1980–March 2014) from PubMed: 730 articles identified, screened to 41, then critically appraised to 9 retained articles assessing patient satisfaction with dental school clinic services.
 
-Five recurring measurement dimensions identified: quality (clinical/technical care), interaction (patient–provider communication), access (availability/waiting), environment (physical facilities), and cost (financial aspects).
+Five recurring measurement dimensions identified: quality, interaction, access, environment, and cost (not defined in the abstract).
 
 These five dimensions are offered as a generic taxonomy that dental institutions should measure to improve care quality and patient cooperation with treatment.
 
