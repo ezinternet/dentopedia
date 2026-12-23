@@ -1,6 +1,6 @@
 ---
-title: "Reasons for failure of CAD/CAM restorations: SR+MA"
-authors: Ali, et al.
+title: "Reasons for Failure of CAD/CAM Restorations in Clinical Studies: A Systematic Review and Meta-analysis"
+authors: Stephan Lampl, Deepa Gurunathan, Jogikalmat Krithikadatta, Deepak Mehta, Desigar Moodley
 year: 2023
 date: 2023-02-01
 doi: 10.5005/jp-journals-10024-3472
@@ -15,33 +15,40 @@ tags: []
 
 ## Three-line Summary
 
-SR+MA (PubMed/Embase systematic review) identifying and quantifying the clinical failure modes of CAD/CAM restorations across ceramic material types.
+SR+MA by Lampl et al. (J Contemp Dent Pract 2023; PubMed and Cochrane) of why CAD/CAM restorations fail in clinical studies: 9 RCTs (median follow-up 36 months) and 6 prospective observational studies (median 60 months). Abstract only.
 
-Fracture was the dominant failure mode (55% of failures), followed by debonding/detachment (20%); restoration thickness <1 mm significantly increased fracture risk, and adequate occlusal thickness (≥1.5 mm) combined with strict adhesive protocols markedly reduced failure risk.
+The RCTs recorded 58 failures and 118 technical/biological complications; the prospective studies recorded 9 failures and 58 complications. Estimated survival was 85.55–100% at 5 years and 71–100% at 10 years; estimated success was 74.2–92.75% and 33.3–85.5%.
 
-Posterior zirconia and nanoceramic restorations showed the highest fracture prevalence; adhesive protocol deviations were the primary driver of debonding failures.
+The abstract does not break failures down by type, material, or thickness. It cannot be cited for a fracture share, a debonding share, or a minimum thickness.
 
 ## 세줄요약
 
-SR+MA(PubMed/Embase): 세라믹 재료 유형별 CAD/CAM 수복물의 임상 실패 원인과 빈도를 정량화.
+임상연구에서 CAD/CAM 수복물이 실패하는 원인을 정리한 체계적 문헌고찰·메타분석(Lampl 등, 2023; PubMed·Cochrane): 무작위대조시험 (Randomized Controlled Trial, RCT) 9편(중앙 추적 36개월)과 전향적 관찰연구 6편(60개월). 초록만 확보.
 
-파절(Fracture)이 주요 실패 원인(전체의 55%), 이어서 탈락·탈접착(Debonding, 20%); 두께 <1 mm에서 파절 위험 유의하게 증가, 교합면 두께 ≥1.5 mm + 접착 프로토콜 준수 시 실패 위험 현저히 감소.
+RCT에서 실패 58건·기술적/생물학적 합병증 118건, 전향 연구에서 실패 9건·합병증 58건. 추정 생존율은 5년 85.55–100%, 10년 71–100%; 추정 성공률은 5년 74.2–92.75%, 10년 33.3–85.5%.
 
-구치부 지르코니아·나노세라믹에서 파절 빈도 최고; 접착 프로토콜 이탈이 탈접착의 주요 원인.
+초록에는 실패 유형·재료·두께별 수치가 없다. 파절 비율, 탈락 비율, 최소 두께의 근거로 인용할 수 없다.
 
 ## Summary
-SR+MA identifying and quantifying failure modes of CAD/CAM restorations in clinical studies.
+The review describes causes of failure of CAD/CAM restorations and estimates long-term survival and success. The authors conclude that several technical and biological complications contribute to failure, and that routine chairside materials might have clinically meaningful long-term success rates.
+
+> Correction (2026-12-23): earlier versions of this page named the wrong authors and gave a fracture share (55%), a debonding share (20%) and thickness limits (<1 mm, ≥1.5 mm). None of these are in the held abstract. The file name still says "ali" so that existing links keep working.
 
 ## Key Contributions
-- Fracture: 55% of failures; most common in posterior zirconia and nanoceramic
-- Debonding/detachment: 20% of failures; adhesive protocol deviations major cause
-- Restoration thickness <1mm significantly increases fracture risk
+- Pools 5- and 10-year survival and success of CAD/CAM restorations from prospective studies
+- Separates failures from technical/biological complications in RCTs and prospective studies
 
 ## Methodology
-PubMed/Embase systematic review + meta-analysis.
+PICOS-based search of PubMed and Cochrane; RCTs and prospective observational studies reporting survival. Failure causes were described; survival and success were estimated with Poisson regression.
 
 ## Results
-Fracture dominant failure mode. Adequate thickness (≥1.5mm occlusal) and strict adhesive protocol reduce failure risk significantly.
+| Outcome | 5 years | 10 years |
+|---|---|---|
+| Estimated survival (%) | 85.55–100 | 71–100 |
+| Estimated success (%) | 74.2–92.75 | 33.3–85.5 |
+
+- RCTs: about 58 failures and 118 technical/biological complications.
+- Prospective studies: 9 failures and 58 technical/biological complications.
 
 ## Related Papers
 - [[resin/worthington-2021-composite-vs-amalgam-cochrane-sr]] — related
