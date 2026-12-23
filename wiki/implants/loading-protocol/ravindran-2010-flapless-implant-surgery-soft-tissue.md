@@ -25,23 +25,23 @@ relations:
 ## Three-line Summary
 
 Prospective comparative clinical study (n=20, 10/group) in partially edentulous anterior maxilla using flapless technique; immediate loading (single-piece, provisional → metal-ceramic day 14) vs delayed loading (two-piece, permanent crowns at 4 months); soft-tissue parameters assessed at Day 0, 60, 120, 180.
-IL success 80% vs DL 90% (NS); mPI, mBI, ML, WKM showed no intergroup difference; PPI at Day 60 significantly higher in IL (mean 2.00 vs 1.00, p<0.05), with DL catching up by Day 120–180.
+IL success 80% vs DL 90% (NS); mPI, mBI, ML, WKM showed no intergroup difference; PPI at Day 60 was significantly higher in IL (mean 2.00 vs 1.00, p<0.05), but IL also started higher (1.63 vs 1.00 at Day 0); DL gained more from Day 60 to 180 (final 2.50 vs 2.22).
 Flapless surgery supports esthetics in both loading protocols, but design confound (single-piece IL vs two-piece DL), small n, and 6-month limit restrict conclusions.
 
 ## 세줄요약
 
 전치부 부분 무치악 환자 20명에서 무열개 수술법 (Flapless Implant Surgery) 적용 하에 즉시 하중 (Immediate Loading, IL, n=10) vs 지연 하중 (Delayed Loading, DL, n=10)의 연조직 파라미터를 0·60·120·180일에 측정한 전향적 비교 임상 연구.
-성공률 IL 80% vs DL 90% (유의차 없음); 변형치태지수 (Modified Plaque Index, mPI), 변형출혈지수 (Modified Bleeding Index, mBI), 변연연조직 위치 (Marginal Level, ML), 각화점막 폭 (Width of Keratinized Mucosa, WKM) 모두 그룹 간 차이 없음; Day 60 유두충전지수 (Papilla Presence Index, PPI)는 IL이 유의하게 높았으나 (2.00 vs 1.00, p<0.05) DL은 이후 더 빠르게 회복.
+성공률 IL 80% vs DL 90% (유의차 없음); 변형치태지수 (Modified Plaque Index, mPI), 변형출혈지수 (Modified Bleeding Index, mBI), 변연연조직 위치 (Marginal Level, ML), 각화점막 폭 (Width of Keratinized Mucosa, WKM) 모두 그룹 간 차이 없음; Day 60 유두충전지수 (Papilla Presence Index, PPI)는 IL이 유의하게 높았으나 (2.00 vs 1.00, p<0.05) 시작값도 IL이 높았고(1.63 vs 1.00), 이후 증가 폭은 DL이 더 컸음(최종 2.50 vs 2.22).
 무열개 수술법은 하중 시기와 무관하게 연조직 심미 향상에 기여하지만, 임플란트 종류 혼재 (단일 vs 2피스) · 소표본 · 단기 추적이 결론 해석을 제한함.
 
 ## Summary
 
-This 2010 comparative clinical study from Chennai, India evaluated soft-tissue outcomes after flapless implant surgery across two loading protocols in the anterior maxilla. Twenty patients with partial edentulism were allocated to either immediate loading (IL, single-piece implants, metal-ceramic crown by day 14) or delayed loading (DL, two-piece implants, permanent crowns at 4 months). Both groups underwent flapless surgery with the same operator. At 180 days, success rates (80% IL vs 90% DL) and all soft-tissue metrics except PPI trajectory were equivalent. The key finding — higher PPI at Day 60 in the IL group with DL catching up by 120–180 days — suggests IL provisionalization may support earlier papilla fill, but the two-piece vs single-piece implant difference is a confound that cannot be separated from the loading protocol effect.
+This 2010 comparative clinical study from Chennai, India evaluated soft-tissue outcomes after flapless implant surgery across two loading protocols in the anterior maxilla. Twenty patients with partial edentulism were allocated to either immediate loading (IL, single-piece implants, metal-ceramic crown by day 14) or delayed loading (DL, two-piece implants, permanent crowns at 4 months). Both groups underwent flapless surgery with the same operator. At 180 days, success rates (80% IL vs 90% DL) and all soft-tissue metrics except PPI trajectory were equivalent. The key finding — higher PPI at Day 60 in the IL group with DL catching up by 120–180 days — may reflect the higher IL baseline (1.63 vs 1.00) as much as provisionalization, and the two-piece vs single-piece implant difference is a confound that cannot be separated from the loading protocol effect.
 
 ## Key Contributions
 
 - First comparative report on flapless surgery + IL vs DL specifically measuring PPI, ML, and WKM in the Indian academic literature (JISP 2010)
-- PPI trajectory finding: IL achieves faster initial papilla recovery; DL shows greater gain from Day 60 to 180
+- PPI trajectory finding: IL was higher at Day 60, having started higher at Day 0; DL shows greater gain from Day 60 to 180
 - No significant difference in plaque/bleeding control (mPI, mBI) between protocols — infection-risk equivalence with flapless approach
 - 80% vs 90% success gap (NS, small n) aligns with contemporary reports that IL carries modestly higher early-failure risk in flapless anterior cases
 
