@@ -15,7 +15,7 @@ tags: [osseodensification, spinal-hardware, pullout-strength, BIC, BAFO, sheep, 
 
 ## Three-line Summary
 
-Paired-design animal study (n=12 sheep, bilateral placement in cervical vertebrae C2–C4, time points 0/3/6 weeks) applying osseodensification (OD) to spinal hardware fixation — the first publication of OD outside a dental context.
+Paired-design animal study (n=12 sheep, bilateral placement in cervical vertebrae C2–C4, time points 0/3/6 weeks) applying osseodensification (OD) to spinal hardware fixation — to the authors' knowledge the first assessment of OD in a spine model.
 
 OD significantly outperformed conventional drilling on all three outcomes: pullout strength (p<0.01), bone-to-implant contact BIC (p<0.01), and bone area fraction occupancy BAFO (p=0.024); histology showed residual bone chips in OD osteotomies acting as osteogenic nucleation sites, with a characteristic BAFO dip at 3 weeks followed by recovery by 6 weeks.
 
@@ -37,7 +37,7 @@ OD significantly outperformed regular drilling on all three outcomes: pullout st
 **Important context flag**: this is an **orthopaedic / spinal** application. The OD principle is plausibly transferable to dental osteotomy, but cervical vertebrae are biomechanically and compositionally different from edentulous alveolar ridge. Cite the mechanism (bone chips as nucleation sites; densified wall) freely, but do not cite the pullout-strength numbers as if they applied to a dental implant in maxillary D3/D4 bone.
 
 ## Key Contributions
-- First published application of OD outside dentistry — establishes the principle as transferable to general hardware fixation.
+- First assessment of OD in a spine model (authors' statement) — supports the principle as transferable to general hardware fixation.
 - Paired within-subject sheep design (left R vs right OD across three vertebrae) reduces between-animal variance.
 - Three time points (0, 3, 6 weeks) capture the early-remodeling BAFO dip-and-recover pattern.
 - Numerical OD advantage: pullout p<0.01, BIC p<0.01, BAFO p=0.024 — three independent outcomes, consistent direction.
