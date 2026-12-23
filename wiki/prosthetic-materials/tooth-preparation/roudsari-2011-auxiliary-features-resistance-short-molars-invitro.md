@@ -15,50 +15,46 @@ tags: [resistance-form, auxiliary-features, proximal-groove, short-molar, overta
 
 ## Three-line Summary
 
-In vitro study (Ivorine short molar, 22° TOC, 3.0 mm height, chamfer; 3 groups, n=10 each; 45° buccal-to-lingual load, universal testing machine, Co-Cr copings, zinc phosphate cement) testing two auxiliary strategies for overtapered short molar preparations.
+In vitro study (Ivorine short molar, 22° TOC, 3.0 mm height, chamfer; 3 groups, n=10 each; 45° buccal-to-lingual load, Co-Cr copings, zinc phosphate cement) testing two auxiliary changes for overtapered short molar preparations.
 
-Both proximal grooves (mean dislodgement force 156.75 N) and cervical-only TOC reduction (22°→4° in cervical 1.5 mm) significantly restored resistance form vs control (p<0.05).
+Mean dislodging force was 156.75 (30.96) N with proximal grooves (P=.002 vs control) and 221.06 (27.02) N when TOC was reduced from 22° to 4° in the cervical 1.5 mm (P<.001 vs control); the TOC reduction was significantly more effective than the grooves (P<.001).
 
-Both strategies are practical rescue options for compromised short molar preparations; proximal grooves are simpler to add clinically; the 22° TOC + 3.0 mm height configuration is explicitly the failure-prone baseline pattern to recognize.
+Both changes improve resistance form, but the authors conclude that reducing cervical TOC is the more effective one. Only the abstract is held; it does not state the control-group force.
 
 ## 세줄요약
 
-과도 수렴각의 짧은 대구치 지대치 준비 보완 전략 2가지를 비교한 in vitro 연구(Ivorine 짧은 대구치, 22° TOC, 3.0 mm 높이, chamfer; 3군, n=10; 45° 협설 하중, Co-Cr 코핑, 인산아연 시멘트).
+과도 수렴각의 짧은 대구치 지대치 보완법 2가지를 비교한 시험관 연구(Ivorine 대구치, 총교합수렴각 (Total Occlusal Convergence, TOC) 22°, 높이 3.0 mm, 챔퍼; 3군 각 n=10; 45° 협설 하중, Co-Cr 코핑, 인산아연 시멘트).
 
-인접면 groove 추가(평균 탈락력 156.75 N)와 치경부 1.5 mm 한정 TOC 22°→4° 감소 — 두 방식 모두 control 대비 저항형 유의하게 회복(p<0.05).
+평균 탈락력은 인접면 홈 156.75 (30.96) N(대조군 대비 P=.002), 치경부 1.5 mm의 TOC를 22°→4°로 줄인 군 221.06 (27.02) N(P<.001)이었고, TOC 감소가 인접면 홈보다 유의하게 효과적이었다(P<.001).
 
-두 전략 모두 불량 짧은 대구치 프렙의 실용적 보완 옵션; 인접면 groove가 임상적으로 더 간편; 22° TOC + 3.0 mm 높이가 문제 발생 전형적 패턴으로 인식 필요.
+두 방법 모두 저항형을 높이지만 저자의 결론은 치경부 TOC 감소가 더 효과적이라는 것이다. 초록만 보유하며 대조군 탈락력 수치는 초록에 없다.
 
 ## Summary
-In vitro study (Journal of Prosthetic Dentistry November 2011) testing two practical auxiliary features for compromised short molar preparations. Ivorine tooth substrate, milled to 22° TOC + 3.0 mm height + chamfer finish line. Three configurations tested against ANOVA.
+In vitro study (J Prosthet Dent, November 2011) of two modifications for short, overtapered molar preparations (22° TOC, 3.0 mm height, chamfer). Both raised resistance to dislodgement; cervical TOC reduction raised it more.
 
 ## Key Contributions
-- Quantifies two distinct rescue strategies for overtapered short molars
-- **Proximal grooves** (Group Grv) — 156.75 N mean dislodgement force
-- **Cervical-only TOC reduction** (Group Rdc, 22°→4° in cervical 1.5 mm) — also significantly higher than Ctrl
-- Both options recover resistance form despite poor base prep
+- Direct comparison of two rescue strategies on the same baseline geometry
+- **Cervical TOC reduction** (22°→4° in the cervical 1.5 mm): 221.06 (27.02) N
+- **Proximal grooves**: 156.75 (30.96) N
 
 ## Methodology
-- Single Ivorine tooth milled with controlled geometry: 22° TOC, 3.0 mm occlusocervical height, chamfer finish line
-- 3 groups (n=10 each):
-  - Ctrl — 22° TOC baseline
-  - Grv — Ctrl + proximal grooves
-  - Rdc — TOC reduced 22°→4° in cervical 1.5 mm
-- Co-Cr copings cast, zinc phosphate cement
-- 45° buccal-to-lingual load via universal testing machine
-- One-way ANOVA + Bonferroni post-hoc, α = .05
+- Single Ivorine tooth: 22° TOC, 3.0 mm occlusocervical height, chamfer finish line
+- 3 groups (n=10 metal dies each): Ctrl (22° TOC), Grv (Ctrl + proximal grooves), Rdc (TOC 22°→4° in the cervical 1.5 mm)
+- Co-Cr copings, zinc phosphate cement; 45° buccal-to-lingual load
+- One-way ANOVA with Bonferroni post-hoc
 
 ## Results
-- Proximal grooves (Grv): 156.75 N mean dislodgement force, significantly > Ctrl
-- Cervical TOC reduction (Rdc): also significantly > Ctrl
-- Both auxiliary strategies restore resistance form
+| Group | Mean dislodging force (SD) | vs control |
+|---|---|---|
+| Rdc (cervical TOC reduction) | 221.06 (27.02) N | P<.001 |
+| Grv (proximal grooves) | 156.75 (30.96) N | P=.002 |
+| Ctrl | not given in the abstract | — |
+
+Rdc vs Grv: P<.001 in favour of Rdc.
 
 ## Clinical Implications [미검증]
-- For short molar preps where TOC inevitably exceeds 22°, **proximal grooves** are the simpler clinical add-on — drill MD or DM proximal groove with cylindrical bur
-- **Cervical-only TOC reduction** requires more precise instrumentation but preserves occlusal aspect for retention while improving cervical fit
-- Both options should be in routine clinical toolkit for short molar / overprepared cases
-- 22° TOC + 3.0 mm height is the explicit failure-prone configuration documented — clinical recognition is the first defense
-- For Korean clinics: 짧은 대구치 prep 시 인접면 groove 추가가 가장 실용적 retention/resistance recovery
+- For a short, overtapered molar preparation, making the cervical 1.5 mm more parallel is the first choice on this evidence; grooves are the second option
+- Marginal fit was not reported in the abstract, so read this with Yang 2015 before adding grooves
 
 ## Related Papers
 - [[prosthetic-materials/tooth-preparation/yang-2015-auxiliary-resistance-marginal-fitness-short-molar]] — auxiliary features in short molars, with marginal fit trade-off quantification
