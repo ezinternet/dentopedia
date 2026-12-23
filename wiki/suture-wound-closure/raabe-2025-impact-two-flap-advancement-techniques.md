@@ -42,7 +42,7 @@ This ex vivo preclinical study (34 fresh pig hemimandibles, 68 GBR procedures, r
 
 ## Key Contributions
 
-- Isolates flap-advancement **technique** (not just advancement magnitude) and periosteal suturing (PS) as two independently randomized variables affecting intraoperative graft displacement — the first study to test both together.
+- Isolates flap-advancement **technique** (not just advancement magnitude) and periosteal suturing (PS) as two independently randomized variables affecting intraoperative graft displacement.
 - PS significantly reduces graft displacement at the crestal/implant-platform level (L0–L2) independent of which flap-advancement technique is used — no significant MPRI-PS vs. MDT-PS or MPRI+PS vs. MDT+PS interaction at any level.
 - Counters the assumption that pouch-style flaps (MDT) better contain graft material than a full-thickness flap with periosteal releasing incision (MPRI): both achieved equivalent advancement (~8.3 mm) and equivalent graft protection.
 - Confirms soft-tissue phenotype (KMW, flap thickness) does not predict flap advancement achieved or graft displacement magnitude in this model.
