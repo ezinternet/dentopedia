@@ -42,7 +42,7 @@ Clinicians should not expect the choice between MPRI and a pouch-style MDT to pr
 
 ## 2. Key Contributions
 
-- First study to isolate flap-advancement **technique** (as opposed to advancement magnitude alone) and membrane stabilization by periosteal suturing (PS) as two independently randomized variables affecting intraoperative graft material displacement during GBR primary wound closure.
+- Isolates flap-advancement **technique** (as opposed to advancement magnitude alone) and membrane stabilization by periosteal suturing (PS) as two independently randomized variables affecting intraoperative graft material displacement during GBR primary wound closure.
 - Shows periosteal suturing significantly reduces graft displacement at the crestal/implant-platform level regardless of which flap-advancement technique is used (no significant MPRI-PS vs. MDT-PS or MPRI+PS vs. MDT+PS interaction).
 - Shows two mechanistically distinct flap-advancement techniques (full-thickness flap with periosteal releasing incision vs. split-thickness pouch/mucosal-detachment flap) achieve statistically equivalent flap advancement (~8.3 mm) and equivalent graft protection — countering the assumption that pouch-style flaps better contain graft material.
 - Establishes a standardized 0.1 N flap-tension threshold (via spring dynamometer) as the operational definition of "adequate" primary-closure advancement, based on prior clinical evidence that tensions above 0.1 N increase dehiscence risk.
