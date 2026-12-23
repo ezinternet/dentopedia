@@ -39,7 +39,7 @@ This retrospective case-control study investigated whether residual pericervical
 
 ## Key Contributions
 
-- First study to isolate molars (excluding premolars/anteriors) when testing the dentine-loss-VRF association, addressing prior mixed-tooth-type confounding.
+- Isolates molars (excluding premolars/anteriors) when testing the dentine-loss-VRF association, addressing prior mixed-tooth-type confounding.
 - Develops and validates (kappa >0.8) a periapical-radiograph-based 4-tier classification (intact/minimum/traditional/excessive) for residual pericervical and apical dentine, using reference cut-offs from 48 non-study roots.
 - Identifies residual **apical** dentine loss — not pericervical — as the dominant significant radiographic risk factor for VRF in molars (adjusted OR 12.9, 95% CI 2.92–57.5), refining the pericervical-dentine-preservation paradigm for this tooth group.
 - Quantifies fatigue/cumulative-damage risk factors: reRCT history (adjusted OR up to 87.9 for ≥2 reRCTs) and time since pRCT ≥15 years (adjusted OR 20.7).
