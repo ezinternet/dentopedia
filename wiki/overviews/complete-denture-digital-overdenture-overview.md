@@ -558,7 +558,7 @@ Papers that cite this overview but were not yet covered above.
 - [[complete-denture/sutariya-2021-mandibular-implant-supported-overdenture-systematic]] — mandibular IOD attachment comparison SR+MA
 - [[complete-denture/shu-2021-systematic-review-meta-analysis-denture-adhesives]] — DA efficacy: retention SMD 1.34, bite force SMD 0.98
 - [[complete-denture/koay-2024-comparative-effectiveness-denture-adhesives]] — DA type NMA: cream and powder first-line
-- [[complete-denture/schmutzler-2021-cleaning-removable-dental-prostheses-sr]] — cleaning protocols: combined mechanical+chemical gold standard
+- [[complete-denture/schmutzler-2021-cleaning-removable-dental-prostheses-sr]] — cleaning protocols: combined mechanical+chemical more effective than either alone
 - [[complete-denture/sousa-2021-denture-microwave-disinfection-stomatitis-sr-ma]] — microwave disinfection = nystatin for denture stomatitis
 - [[complete-denture/alhajj-2017-occlusal-vertical-dimension-complete-denture-review]] — OVD determination methods taxonomy
 - [[complete-denture/fayad-2025-vertical-dimension-determination-prosthodontics-review]] — comprehensive OVD review including digital methods
