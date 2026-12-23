@@ -35,10 +35,10 @@ This randomized clinical trial (NCT06272474) evaluated a novel digital workflow 
 
 ## Key Contributions
 
-- First in vivo RCT validating IOS-based Patient Specific Motion (PSM)/digital FGP for pre-milling occlusal interference removal in monolithic zirconia crowns
+- In vivo RCT testing IOS-based Patient Specific Motion (PSM)/digital FGP for pre-milling occlusal interference removal in monolithic zirconia crowns
 - Lateral excursion pressure reduced by 20.7% (Group II vs Group I, p<0.0001) and MI pressure by 10.5% (p=0.001) with the new technique
 - Crown volume statistically significantly smaller in Group II (157.63 vs 160.36 mm³, p=0.001) — demonstrates effective virtual material removal before milling rather than chairside grinding
-- Occlusense validated as reliable digital occlusal analysis tool comparable to T-Scan for this application
+- Occlusense used as the digital occlusal analysis tool for this application
 - Workflow: IOS lateral excursion scan → Exocad intersection cutting → virtual interference removal → milling without intraoral occlusal adjustment
 
 ## Methodology
