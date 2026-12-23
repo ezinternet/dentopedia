@@ -62,7 +62,7 @@ Like every paper in this cluster, Livas **does not stratify by pulp vitality or 
 
 ## Key Contributions
 
-- First clinical test of bonded sectional retention wires for preventing overeruption of unopposed molars — found non-significant vs partial-contact controls.
+- Clinical test of bonded sectional retention wires for preventing overeruption of unopposed molars — found non-significant vs partial-contact controls.
 - Reframes "fixed retention prevents overeruption" as **caution-warranted, not established**.
 - Consolidates quantitative overeruption epidemiology (4.9× ≥2 mm risk over 12 y; 18% non-eruptors; maxilla > mandible; fastest early; younger faster).
 
