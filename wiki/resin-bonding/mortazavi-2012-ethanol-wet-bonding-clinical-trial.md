@@ -44,7 +44,7 @@ EWB는 12개월에서 수치상 열세였으나 통계적으로 무의미 — �
 |---|---|---|---|
 | OptiBond FL (E&R) | 100% | 100% | **100%** |
 | Clearfil SE Bond | 100% | 100% | **100%** |
-| Ethanol wet bonding | 100% | 100% | **91.67%** |
+| Ethanol wet bonding | 100% | 91.67% | **91.67%** |
 
 - p=0.358 at 12 months — no significant difference
 - No marginal defects, discoloration, or caries in any group
