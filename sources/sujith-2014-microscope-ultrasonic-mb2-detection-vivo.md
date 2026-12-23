@@ -15,26 +15,26 @@ source_collection: external
 
 In vivo (60 patients, maxillary first molar): naked eye MB2 detection 20%
 
-+DOM 55%
++DOM 55% (33/60) [calc]
 
-+DOM+ultrasonic trough 70%; stepwise protocol statistically significant (p<0.001).
++DOM+ultrasonic trough 70%; significant difference only between naked eye and DOM (p<0.001).
 
 ## 세줄요약
 
 In vivo (60 patients, maxillary first molar): naked eye MB2 detection 20%
 
-+DOM 55%
++DOM 55% (33/60) [calc]
 
-+DOM+ultrasonic trough 70%; stepwise protocol statistically significant (p<0.001).
++DOM+ultrasonic trough 70%; significant difference only between naked eye and DOM (p<0.001).
 
 ## 1. Document Information
 Sri Jagadguru Murugarajendra Dental College, India. In vivo study evaluating sequential escalation of detection tools for MB2 canal in maxillary first molars.
 
 ## 2. Key Contributions
 - Stepwise detection protocol: naked eye → DOM → DOM + ultrasonic trough
-- Each step adds significant detection power
+- Detection rose at each step; only naked eye vs DOM was significant
 - Ultrasonics (3-mm trough toward palatal canal) reveals canals hidden by dentin bridges
-- Statistical significance by ROC curve analysis (p<0.001)
+- ROC analysis: naked eye vs DOM significant (p<0.001)
 
 ## 3. Methodology
 - 60 patients needing root canal therapy in maxillary first molar
@@ -49,7 +49,7 @@ Sri Jagadguru Murugarajendra Dental College, India. In vivo study evaluating seq
 | + DOM | 33 / 60 (55%) |
 | + DOM + ultrasonic | 42 / 60 (70%) |
 
-- p<0.001 between methods (ROC analysis)
+- ROC analysis: significant only between naked eye and DOM (p<0.001)
 
 ## 5. Limitations
 - Single center, India — MB2 prevalence may differ by ethnicity/population
