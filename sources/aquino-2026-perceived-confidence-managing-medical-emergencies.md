@@ -13,29 +13,29 @@ text_filename: aquino-2026-perceived-confidence-managing-medical-emergencies.txt
 
 ## Why Ingested
 
-치과대학생 응급 처치 자기 확신도 + 감성지능 (Emotional Intelligence) 분석 — 기술적 지식·실기 훈련·감성지능이 응급 처치 자신감에 미치는 영향을 동시에 평가한 최초 연구. [[drug/medical-emergencies/olus-2026-code-blue-awareness-dental-students]] (인지도)와 짝을 이뤄 치과대학 교육과정에서의 응급 준비도 다차원 모델을 구성한다.
+치과대학생 응급 처치 자기 확신도 + 감성지능 (Emotional Intelligence) 분석 — 기술적 지식·실기 훈련·감성지능이 응급 처치 자신감에 미치는 영향을 함께 평가한 연구. [[drug/medical-emergencies/olus-2026-code-blue-awareness-dental-students]] (인지도)와 짝을 이뤄 치과대학 교육과정에서의 응급 준비도 다차원 모델을 구성한다.
 
 ## One-line Summary
 
-Cross-sectional study (n=100, Brazil) found 82% of dental students felt unprepared for emergencies, with perceived confidence significantly predicted by technical training, practical training, and emotional intelligence scores.
+Cross-sectional study (n=100, Brazil) found 82% of dental students felt unprepared for emergencies, with perceived confidence associated with satisfaction with technical and practical training; emotional intelligence was linked only to readiness to diagnose.
 
 ## 한줄요약
 
-단면연구 (n=100, 브라질 치과대학생) — 82%가 응급 처치 미준비 느낌, 자기 확신도 (Perceived Confidence)는 기술 교육·실기 훈련·감성지능 (Emotional Intelligence, EI) 에 의해 유의하게 예측됨.
+단면연구 (n=100, 브라질 치과대학생) — 82%가 응급 처치 미준비 느낌, 자기 확신도 (Perceived Confidence)는 기술 교육·실기 훈련 만족도와 연관; 감성지능 (Emotional Intelligence, EI)은 진단 준비도와만 연관.
 
 ## Three-line Summary
 
 Cross-sectional study (n=100, Brazil) examining perceived confidence in managing medical emergencies among clinical-year dental students, with concurrent assessment of technical knowledge, practical training, and emotional intelligence (EI) using the TEIQue-SF.
 
-82% of students felt unprepared for emergencies and 91% reported inability to administer injectable medications; perceived confidence was significantly predicted by technical training, practical training, and EI scores, with EI independently correlating with diagnostic preparedness (p=0.04).
+82% of students felt unprepared for emergencies and 91% reported inability to administer injectable medications; perceived confidence was associated with technical and practical training; EI was associated with diagnostic preparedness (p=0.04) but not with overall confidence (p=0.740).
 
-Purely cognitive training is insufficient; EI represents a psychoemotional, modifiable predictor of emergency readiness that dental curricula should address alongside practical skills.
+Analyses were univariable, so EI and training are associated factors, not independent predictors.
 
 ## 세줄요약
 
 단면연구 (n=100, 브라질 치과대학생): 의료 응급 처치 자기 확신도 (Perceived Confidence)와 기술 교육·실기 훈련·감성지능 (Emotional Intelligence, EI) 연관성 평가, TEIQue-SF 사용.
 
-82% 미준비 느낌, 91% 주사제 투여 불가; 자기 확신도는 기술 교육·실기 훈련·EI에 의해 유의하게 예측됨 (p<0.05); EI는 진단 준비도와 독립적으로 연관 (p=0.04).
+82% 미준비 느낌, 91% 주사제 투여 불가; 자기 확신도는 기술 교육·실기 훈련과 연관; EI는 진단 준비도와 연관 (p=0.04)되나 전체 자신감과는 무관 (p=0.740).
 
 인지 훈련만으로 부족하며, EI는 수정 가능한 정서적 역량으로 치과대학 응급 교육과정에 포함 필요.
 
@@ -47,10 +47,10 @@ Purely cognitive training is insufficient; EI represents a psychoemotional, modi
 
 ## 2. Key Contributions
 
-- First study examining emotional intelligence as a predictor of emergency confidence in dental students
+- Examines emotional intelligence alongside emergency confidence in dental students
 - Quantifies the magnitude of unpreparedness: 82% not prepared for emergency management, 91% cannot administer injectable medications
 - Demonstrates that EI correlates with diagnostic preparedness (p = 0.04)
-- Practical training (not just theoretical) is the main modifiable predictor
+- Practical training (not just theoretical) was associated with confidence
 - Highlights the psychoemotional dimension of emergency preparedness — purely cognitive training may be insufficient
 
 ## 3. Methodology and Architecture
