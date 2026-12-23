@@ -66,7 +66,7 @@ The key clinical gap is not knowledge of common emergencies (syncope, bleeding) 
 |---|---|---|
 | [[drug/medical-emergencies/cangul-2026-knowledge-attitudes-clinical-preparedness-dentists]] | cross-sectional, Turkey n=300 | 중위 지식 11/16; 40% 자신있다고 응답; 아나필락시스·경련·고혈압 위기 취약 |
 | [[drug/medical-emergencies/khattak-2026-clinical-readiness-knowledge-attitude-bls]] | cross-sectional, Saudi n=400 | BLS 지식 양호 26%; AED 보유 7.5%; 응급 프로토콜 44.5% |
-| [[drug/medical-emergencies/aquino-2026-perceived-confidence-managing-medical-emergencies]] | cross-sectional, Brazil n=100 students | 82% 미준비; 91% 주사제 투여 불가; 기술·실기 훈련이 자신감 유의 예측(p<0.01) |
+| [[drug/medical-emergencies/aquino-2026-perceived-confidence-managing-medical-emergencies]] | cross-sectional, Brazil n=100 students | 82% 미준비; 91% 주사제 투여 불가; 기술·실기 훈련 만족도와 자신감 연관(p<0.01, 단변량) |
 | [[drug/medical-emergencies/olus-2026-code-blue-awareness-dental-students]] | cross-sectional, Turkey n=186 students | Code Blue 인식 70.4%; 실신을 Code Blue로 오분류 70.5% |
 
 **공통 패턴**: 흔한 응급(실신·출혈 지혈)은 상대적으로 높은 정확도, **아나필락시스·경련·고혈압 위기는 일관된 취약점** — 4개국 독립적으로 확인. 학생이 실습 이전 단계에서 심각하게 낮음 → 임상 교육 과정에서 조기 체험 교육 필요.
