@@ -466,6 +466,7 @@ URL 그대로 휴대폰 브라우저에서 접속. Quartz가 모바일 반응형
 | `.github/workflows/deploy-pages.yml` | Quartz 빌드 + GitHub Pages 게시 |
 | `scripts/daily-audit.py` | 20종 audit 단일 진입점 (에러 4 + 신호 16) → logs/ |
 | `scripts/lint.py` | frontmatter 필수 필드 검사 (wiki/) |
+| `scripts/source-fidelity-check.py {stem} --new` | 인제스트 직후 페이지와 원문 대조 (저자·DOI·제목·요약 수치·Key Quotes). `--finish`가 자동 실행, 1편 직렬 경로는 직접 실행 |
 | `scripts/orphan-check.py` | PDF ↔ sources 1:1 매칭 |
 | `scripts/find-no-wiki.py` | paper마다 wiki 페이지 존재 검사 |
 | `scripts/operations-lint.py` | OPERATIONS frontmatter cross-link 검사 |
