@@ -62,7 +62,7 @@ For practice: choose the splint by target — fast relief for acute muscular pai
 | Spine paper | Evidence | Key finding |
 |---|---|---|
 | [[tmj/salloum-2024-stabilization-splint-ultrasound-myofascial-pain-rct]] | rct (4-arm, n=80) | MPS: SS ≈ 초음파 > 저작근 운동 (4주 VAS 1.1·1.1·4.7; SS vs 운동 p=0.013); **5개월엔 4군 통증·하악운동 동등(p=0.383)** — TheraBite는 중간 |
-| [[tmj/zhang-2021-exercise-vs-splint-tmd-sr-ma]] | sr+ma | 운동 ≥ 스플린트 (마스터 ladder 축 2 근거) — Salloum RCT가 within-study로 일관 |
+| [[tmj/zhang-2021-exercise-vs-splint-tmd-sr-ma]] | sr+ma | 운동 ≈ 스플린트 (통증 SMD −0.29, p=0.08) (마스터 ladder 축 2 근거) — Salloum RCT가 within-study로 일관 |
 | [[tmj/orzeszek-2023-efficiency-occlusal-splint-therapy-orofacial]] | sr (13 RCT, n=589) | 근육통에서 스플린트 ≈ 대부분의 능동 대안 (전 RCT 비뚤림 위험 높음, 메타분석 불가); 상담/교육이 3개월 자발통 완화에서 더 나은 RCT 1편 (p=0.034) |
 | [[tmj/honnef-2022-stabilization-splints-signs-symptoms-muscular-tmd]] | sr (10 studies) | 스플린트 n=160 ≈ 타 치료 n=209 (PPT·저작통·개구량 등); 확신도 모든 결과에서 매우 낮음 — 효과를 확인도 반박도 못 함 |
 | [[tmj/boulatar-2026-effectiveness-occlusal-stabilization-splint-myogenous]] | sr (10 RCT, n=539) | 기저선 대비 통증·개구량 개선 보고 다수, 그러나 근거 질 낮고 기저선 비교라 자연경과/위약과 분리 불가 |
