@@ -20,7 +20,7 @@ Comprehensive narrative review (68 pages, 571+ citations, Inflammopharmacology 2
 
 OTC dose range (800–1,200 mg/day) has a safety profile comparable to paracetamol; prescription range (1,800–2,400 mg/day) is indicated for chronic rheumatic disease with higher GI/CV monitoring; mechanism is dose-dependent COX-1/COX-2 inhibition reducing prostanoid production.
 
-The OTC vs prescription dose-safety dichotomy established here underpins the dental prescribing model of 400 mg q6h (1,600 mg/day) — between the two ranges, within the well-tolerated zone for short-course use.
+The OTC vs prescription dose-safety dichotomy established here underpins the dental prescribing model of 400 mg q6h (1,600 mg/day [calc]) — between the two ranges, within the well-tolerated zone for short-course use.
 
 ## 세줄요약
 
