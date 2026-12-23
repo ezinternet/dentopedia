@@ -3,7 +3,7 @@ title: "Fiber-reinforced composite or zirconia in cantilever fixed dental prosth
 authors: Kasem AT, Tribst JPM, Abo-Madina M, Al-Zordk W
 year: 2025
 date: 2025-01-01
-doi: 10.1016/j.jdent.2025.01.001
+doi: 10.1016/j.jdent.2025.105705
 source: kasem-2025-frc-vs-zirconia-cantilever-irfdp-36month.md
 category: [prosthetic-materials]
 evidence_level: rct
