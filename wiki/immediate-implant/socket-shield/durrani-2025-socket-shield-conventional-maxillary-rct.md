@@ -28,7 +28,7 @@ Parallel-arm randomized controlled trial (n=24; 12 socket-shield technique [SST]
 
 SST consistently outperformed conventional IIP at all time points: MBL at 36 months was 1.40 vs 1.70 mm (p=0.040), PES was 10.50 vs 9.36 (p=0.008); both groups achieved 100% implant survival over 36 months.
 
-The SST advantage did not diminish over 3 years; both MBL difference (0.30 mm) and PES difference (~1.1 points) were statistically significant at 36 months in Type I intact sockets; with 12 implants per group, their clinical weight is uncertain.
+The SST advantage did not diminish over 3 years; both MBL difference (0.30 mm [calc]) and PES difference (~1.1 points) were statistically significant at 36 months in Type I intact sockets; with 12 implants per group, their clinical weight is uncertain.
 
 ## 세줄요약
 
@@ -36,7 +36,7 @@ The SST advantage did not diminish over 3 years; both MBL difference (0.30 mm) a
 
 SST가 전 추적 시점에서 유의하게 우수: 36개월 MBL 1.40 vs 1.70 mm (p=0.040), PES 10.50 vs 9.36 (p=0.008); 양군 100% 생존.
 
-SST 우위는 3년간 감소하지 않았으며, MBL 차이(0.30 mm)와 PES 차이(~1.1점) 모두 36개월에 통계적으로 유의; 군당 12개로 작아 임상적 의미는 불확실.
+SST 우위는 3년간 감소하지 않았으며, MBL 차이(0.30 mm [계산])와 PES 차이(~1.1점) 모두 36개월에 통계적으로 유의; 군당 12개로 작아 임상적 의미는 불확실.
 
 ## One-line Summary
 RCT (n=24, 36-month, maxillary esthetic zone, Type I sockets): socket-shield technique yielded significantly less marginal bone loss (1.40 vs 1.70 mm, p=0.040) and superior Pink Esthetic Score (10.50 vs 9.36, p=0.008) vs conventional IIP at 36 months; 100% survival in both groups.
@@ -51,7 +51,7 @@ This randomized controlled trial from Banaras Hindu University compared socket-s
 - Long-term (36-month) RCT comparing SST vs conventional IIP — one of the few with this duration
 - SST advantage consistent across all time points, not just short-term — benefits do not diminish over 3 years
 - 100% survival in both groups confirms SST safety comparable to conventional approach
-- MBL difference (0.30 mm at 36mo) is statistically significant
+- MBL difference (0.30 mm [calc] at 36mo) is statistically significant
 - PES advantage (~1.1 points) is statistically significant
 
 ## Methodology
