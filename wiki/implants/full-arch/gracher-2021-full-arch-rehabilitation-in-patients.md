@@ -18,20 +18,20 @@ tags: [zygomatic-implants, atrophic-maxilla, full-arch, systematic-review, survi
 ## Three-line Summary
 
 - **Study type & context:** PRISMA systematic review (PROSPERO CRD42020144836) of 42 clinical studies (2003–2019) encompassing 1247 patients and 2919 zygomatic implants for full-arch rehabilitation of atrophic maxillae.
-- **Key results:** Overall ZI survival 98.22% (52/2919 failures) over 1–228 months follow-up. Intrasinusal most used (23 studies, 98.3% survival); extrasinusal 99.1% survival (11 studies, 464 ZIs); sinus slot 97.7% (4 studies). Sinusitis most common complication (39 cases).
+- **Key results:** Overall ZI survival 98.22% (52/2919 failures) over 1–228 months follow-up. Intrasinusal most used (23 studies, 98.3% survival); extrasinusal 99.1% survival (11 studies, 464 ZIs); sinus slot 97.7% [calc] (4 studies). Sinusitis most common complication (39 cases).
 - **Clinical implication:** ZIs provide high survival for atrophic maxillary rehabilitation regardless of technique; technique choice should follow surgeon experience and anatomy. Evidence limited by heterogeneity, no RCTs, and industry funding (Neodent).
 
 ## 세줄요약
 
 - **연구 유형·맥락:** PRISMA 체계적 문헌고찰(PROSPERO 등록)로 42편(2003–2019), 1247명·2919개 지그마틱 임플란트(ZI)의 무치악 상악 전악 재활 성과 종합.
-- **핵심 수치:** 전체 생존율 98.22%(52실패/2919식립, 추시 1–228개월). 술식별: 인트라시누살 98.3%(23연구), 엑스트라시누살 99.1%(11연구, 464개), 신서슬롯 97.7%(4연구). 합병증 1위는 상악동염 39례.
+- **핵심 수치:** 전체 생존율 98.22%(52실패/2919식립, 추시 1–228개월). 술식별: 인트라시누살 98.3%(23연구), 엑스트라시누살 99.1%(11연구, 464개), 신서슬롯 97.7% [계산](4연구). 합병증 1위는 상악동염 39례.
 - **임상적 함의:** 술식 불문 ZI 높은 생존율로 무치악 상악 재활에 유효하나, RCT 부재·이질성·산업체 펀딩(Neodent) 한계. 술식 선택은 술자 경험·해부학 따라 결정.
 
 ## Summary
 
 This PRISMA-compliant systematic review (PROSPERO CRD42020144836) synthesized clinical evidence on zygomatic implants (ZIs) for full-arch rehabilitation of atrophic maxillae. PubMed search (December 2019) with terms "zygom* AND dental (Implant OR implants) AND edentulous NOT (biomechanic* OR finite element) NOT cadaver" yielded 42 eligible studies (20 prospective, 19 retrospective, 2 case series, 1 longitudinal cohort) published March 2003–April 2019. No RCTs were identified. Data extracted: study type, follow-up, patient/implant counts, surgical technique, failures, complications (paresthesia, sinusitis, infection, fistula). Oxford CEBM levels of evidence assigned.
 
-**Aggregate results:** 1247 patients, 2919 ZIs placed, 52 failures → **98.22% survival** (follow-up 1–228 months). Surgical technique distribution: intrasinusal (classic Brånemark) — 23 studies, 945 ZIs, 16 failures (98.3%); extrasinusal — 11 studies, 464 ZIs, 4 failures (99.1%); combined intrasinusal+extrasinusal — 3 studies, 276 ZIs, 9 failures (96.7%); sinus slot — 4 studies (2 standalone), 44 ZIs, 1 failure (97.7%); modified sinus slot — 1 study, 43 ZIs, 4 failures; 9 studies did not report technique.
+**Aggregate results:** 1247 patients, 2919 ZIs placed, 52 failures → **98.22% survival** (follow-up 1–228 months). Surgical technique distribution: intrasinusal (classic Brånemark) — 23 studies, 945 ZIs, 16 failures (98.3%); extrasinusal — 11 studies, 464 ZIs, 4 failures (99.1%); combined intrasinusal+extrasinusal — 3 studies, 276 ZIs, 9 failures (96.7%); sinus slot — 4 studies (2 standalone), 44 ZIs, 1 failure (97.7% [calc]); modified sinus slot — 1 study, 43 ZIs, 4 failures; 9 studies did not report technique.
 
 **Complications (Table 2):** Sinusitis 39 cases (most common); local infection 16; paresthesia 9; fistula at implant level 7. Several studies reported zero complications (Mozzati, Aparicio 2010, etc.).
 
@@ -81,7 +81,7 @@ This PRISMA-compliant systematic review (PROSPERO CRD42020144836) synthesized cl
 | Intrasinusal (classic) | 23 | 945 | 16 | 98.3% | Most used; Brånemark original technique |
 | Extrasinusal | 11 | 464 | 4 | 99.1% | External to sinus; better emergence profile |
 | Intrasinusal + Extrasinusal | 3 | 276 | 9 | 96.7% | Combined approach |
-| Sinus Slot | 4 (2 standalone) | 44 | 1 | 97.7% | Lateral slot; reduced surgical time |
+| Sinus Slot | 4 (2 standalone) | 44 | 1 | 97.7% [calc] | Lateral slot; reduced surgical time |
 | Modified Sinus Slot | 1 | 43 | 4 | 90.7% | Yates 2014; 4 losses in 1st year |
 | Not reported | 9 | — | — | — | — |
 
@@ -113,7 +113,7 @@ This PRISMA-compliant systematic review (PROSPERO CRD42020144836) synthesized cl
 
 ## Clinical Takeaway
 
-**Zygomatic implants achieve 98.2% aggregate survival across 2,919 implants in 1,247 atrophic maxillary patients** (follow-up 1–228 months), making them a highly predictable graftless solution for full-arch rehabilitation. **Survival is consistently high across techniques**: intrasinusal 98.3%, extrasinusal 99.1%, sinus slot 97.7%. The **extrasinusal approach shows the highest survival (99.1%)** and offers prosthetic advantages (improved emergence profile, reduced sinus complications), but requires specific implant designs and surgical expertise. **Sinusitis is the dominant complication (39/52 reported adverse events)** — patients should be counseled on this risk. Technique selection should be guided by **surgeon experience, local anatomy, and prosthetic planning** rather than survival differences alone. The evidence base remains limited by **absence of RCTs, high heterogeneity, and industry sponsorship** — future well-designed comparative trials are needed.
+**Zygomatic implants achieve 98.2% aggregate survival across 2,919 implants in 1,247 atrophic maxillary patients** (follow-up 1–228 months), making them a highly predictable graftless solution for full-arch rehabilitation. **Survival is consistently high across techniques**: intrasinusal 98.3%, extrasinusal 99.1%, sinus slot 97.7% [calc]. The **extrasinusal approach shows the highest survival (99.1%)** and offers prosthetic advantages (improved emergence profile, reduced sinus complications), but requires specific implant designs and surgical expertise. **Sinusitis is the dominant complication (39/52 reported adverse events)** — patients should be counseled on this risk. Technique selection should be guided by **surgeon experience, local anatomy, and prosthetic planning** rather than survival differences alone. The evidence base remains limited by **absence of RCTs, high heterogeneity, and industry sponsorship** — future well-designed comparative trials are needed.
 
 ## Limitations
 
