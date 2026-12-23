@@ -17,19 +17,19 @@ tags: [drug-drug-interaction, elderly, polypharmacy, prescription-safety, geriat
 ## Three-line Summary
 Narrative review (Korean Dental Association Journal 2026 Special Issue) synthesizing real-world dental drug–drug interaction (DDI) epidemiology (40.7% DDI prevalence; 42.7% prescriber recognition; ADR risk approaches 100% at ≥8 concurrent drugs) and age-related pharmacokinetic changes in elderly patients.
 
-Clindamycin carries 15.7× higher ADR rate vs amoxicillin (337.3 vs 21.5 per million); non-selective beta-blocker or TCA users require epinephrine cap at ≤2 cartridges of 1:200,000; age ≥85 or weight <45 kg warrants 50% starting dose ("start low, go slow").
+Clindamycin carries 15.7× [calc] higher ADR rate vs amoxicillin (337.3 vs 21.5 per million); non-selective beta-blocker or TCA users require epinephrine cap at ≤2 cartridges of 1:200,000; age ≥85 or weight <45 kg warrants 50% starting dose ("start low, go slow").
 
 Korean dental prescribers should standardize pre-treatment medication review using a validated DDI-screening tool, substitute clindamycin with safer alternatives in penicillin-allergic elderly patients, and apply a GFR/LFT-based dose-adjustment table for renal/hepatic impairment.
 
 ## 세줄요약
 한국치과의사협회지 2026 Special Issue 서술적 고찰: 실제 임상 치과 DDI 유병률 40.7%, 처방의 인식률 42.7%, 동시 복약 ≥8개 시 부작용 위험 ~100%이고 고령자 약동학적 변화 정리.
 
-클린다마이신 ADR율 아목시실린 대비 15.7배(337.3 vs 21.5/백만); 비선택적 베타차단제·TCA 환자 에피네프린 ≤2 카트리지(1:200,000) 제한; ≥85세 또는 체중 <45 kg는 50% 초기 용량("start low, go slow").
+클린다마이신 ADR율 아목시실린 대비 15.7배 [계산](337.3 vs 21.5/백만); 비선택적 베타차단제·TCA 환자 에피네프린 ≤2 카트리지(1:200,000) 제한; ≥85세 또는 체중 <45 kg는 50% 초기 용량("start low, go slow").
 
 치과 처방 전 DDI 스크리닝 도구 표준화 필요; 페니실린 알레르기 노인에서 클린다마이신 대신 더 안전한 대체 우선; GFR/LFT 기반 용량조절표 적용.
 
 ## Summary
-A Korean Dental Association special-issue narrative review (2026, vol. 64 no. 4) addressing the polypharmacy challenge in geriatric dentistry. Synthesizes real-world DDI epidemiology (40.7% prevalence; 42.7% prescriber recognition; ADR risk approaches 100% at ≥8 concurrent drugs) and proposes drug-class–specific prescribing rules (clindamycin 15.7× more ADRs than amoxicillin; epinephrine cap in beta-blocker/TCA users; GFR-driven dose-interval extension).
+A Korean Dental Association special-issue narrative review (2026, vol. 64 no. 4) addressing the polypharmacy challenge in geriatric dentistry. Synthesizes real-world DDI epidemiology (40.7% prevalence; 42.7% prescriber recognition; ADR risk approaches 100% at ≥8 concurrent drugs) and proposes drug-class–specific prescribing rules (clindamycin 15.7× [calc] more ADRs than amoxicillin; epinephrine cap in beta-blocker/TCA users; GFR-driven dose-interval extension).
 
 ## Key Contributions
 - Quantifies the prescriber–recognition gap in dental DDIs (mean 42.7% correct, warfarin–cimetidine 18.2%)
@@ -61,7 +61,7 @@ Narrative review without systematic search or risk-of-bias appraisal. Synthesize
 | Drug | Rate | Notes |
 |---|---|---|
 | Amoxicillin | 21.5 | Safest dental option |
-| Clindamycin | 337.3 | 15.7× higher; *C. difficile* risk |
+| Clindamycin | 337.3 | 15.7× [calc] higher; *C. difficile* risk |
 | Metronidazole, erythromycin | — | CYP2C9/3A4 inhibition → warfarin INR ↑ |
 
 ### Vasoconstrictor cautions
