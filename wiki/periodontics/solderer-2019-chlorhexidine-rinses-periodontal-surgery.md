@@ -8,17 +8,18 @@ pmid: "30535817"
 source: solderer-2019-chlorhexidine-rinses-periodontal-surgery.md
 category: [periodontics]
 evidence_level: sr
-source_collection: external
-pdf_path: /Users/oracleneo/llm-wiki/papers/solderer-2019-chlorhexidine-rinses-periodontal-surgery.txt
-pdf_filename: solderer-2019-chlorhexidine-rinses-periodontal-surgery.txt
+source_collection: pubmed-text
+text_path: /Users/oracleneo/llm-wiki/papers/solderer-2019-chlorhexidine-rinses-periodontal-surgery.txt
+text_filename: solderer-2019-chlorhexidine-rinses-periodontal-surgery.txt
 tags: [chlorhexidine, surgery, periodontal, implant, mouthwash]
+full_text: false
 ---
 
 ## Three-line Summary
 
 Systematic review (11 studies, 691 titles screened; search cutoff June 2018) of CHX rinse after periodontal or implant surgery vs placebo or lower-concentration/non-staining formulations.
 
-CHX reduces plaque 29–86% and bleeding up to 73% at 1 week vs placebo; no consensus was found on the best formulation, though lower concentrations such as 0.12% looked most promising for limiting side effects; PPD improvement was not observed beyond what mechanical debridement achieved.
+CHX reduces plaque (29–86% after 1 week) and bleeding (up to 73%) vs placebo; no consensus was found on the best formulation, though lower concentrations such as 0.12% looked most promising for limiting side effects; no additional PPD reduction over placebo or control rinses was found.
 
 CHX is a useful chemo-preventive tool for the post-surgical period when oral hygiene is compromised; antidiscoloration additives or herbal extracts may reduce side effects while keeping efficacy.
 
@@ -26,7 +27,7 @@ CHX is a useful chemo-preventive tool for the post-surgical period when oral hyg
 
 치주·임플란트 수술 후 CHX 가글 vs 위약/저농도/비착색 제형을 비교한 SR (11편; 2018년 6월 검색 종료).
 
-수술 후 1주 치태 29–86%·출혈 최대 73% 감소; 최적 제형에 대한 합의는 없고, 0.12% 같은 저농도가 부작용을 줄이는 데 가장 유망; PPD 추가 개선 효과는 없음.
+위약 대비 치태(1주 후 29–86%)와 출혈(최대 73%) 감소; 최적 제형에 대한 합의는 없고, 0.12% 같은 저농도가 부작용을 줄이는 데 가장 유망; PPD 추가 개선 효과는 없음.
 
 CHX는 구강위생이 어려운 술후 기간의 화학적 예방 도구로 쓸 수 있고, 항착색 시스템 (Antidiscoloration System, ADS)이나 허브 추출물 첨가가 효능을 유지하며 부작용을 줄일 가능성이 있음.
 
@@ -48,19 +49,19 @@ CHX는 구강위생이 어려운 술후 기간의 화학적 예방 도구로 쓸
 ## Key Contributions
 
 1. 수술 후 CHX 적응증 명확화 (기계적 위생 제한 기간)
-2. 0.12% 농도 권장 근거 제공
+2. 저농도(예: 0.12%)가 부작용 면에서 유망하다는 정리
 3. ADS 첨가 제형의 부작용 감소 가능성 문서화
 4. PPD 추가 개선 효과 없음 — 기대치 관리 근거
 
 ## Methodology
 
 - **Databases**: Medline, PubMed, Embase, Cochrane (June 2018 cutoff)
-- **Selection**: CHX vs 위약/저농도/비착색 제형; 치주·임플란트 수술 후 RCTs
+- **Selection**: CHX vs 위약/저농도/비착색 제형; 치주·임플란트 수술 후 임상시험
 - **691 → 11 included**
 
 ## Results
 
-- 플라크: 29–86% 감소 (연구별 이질성 높음)
+- 플라크: 29–86% 감소 (1주 후, 위약 대비)
 - 출혈: 최대 73% 감소
 - PPD: 군간 차이 없음
 - 최적 제형: 합의 없음 (저농도 0.12%가 유망)
