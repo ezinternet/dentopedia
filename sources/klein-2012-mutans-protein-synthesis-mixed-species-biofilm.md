@@ -33,7 +33,7 @@ mutans가 혼합균종 바이오필름에서 글루칸 합성(gtfBC, dexA)·산 
 - Funding: NIH R90DE022529, DE16139, P41 RR011823, U01 DE016267. No competing interests declared.
 
 ## 2. Key Contributions
-- First MudPIT-based quantitative proteomics of S. mutans within a 3-species ecological biofilm model.
+- MudPIT-based quantitative proteomics of S. mutans within a 3-species ecological biofilm model.
 - Detected up to 60% of S. mutans UA159 proteome within biofilms.
 - Demonstrated that mixed-species context augments glucan-synthesis (gtfB, gtfC, dexA, gbpB) and acid-tolerance (atpD/F1F0-ATPase, fabM, groEL) protein abundance vs. single-species biofilms (P<0.05).
 - Confirmed sucrose-triggered ecological shift: S. oralis is predominant at 29 h; S. mutans becomes dominant by 115 h after 1% sucrose introduction.
