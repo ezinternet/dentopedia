@@ -3,7 +3,7 @@ title: "Effect of preparation convergence on retention of multiple unit restorat
 authors: Dileep Nag Vinnakota
 year: 2015
 date: 2015-09-01
-doi: 10.4103/0976-237X.161914
+doi: 10.4103/0976-237X.161904
 source: vinnakota-2015-convergence-retention-multiple-unit-invitro.md
 category: [prosthetic-materials/tooth-preparation]
 evidence_level: in-vitro
