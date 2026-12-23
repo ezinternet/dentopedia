@@ -30,7 +30,7 @@ Drill thermal management is a quantitative determinant of osseointegration — a
 드릴 발열 관리는 골유착의 정량적 결정인자로 ~11°C 감소 → 2주 BIC 13.6%p 상승; 제조사 관련 저자(Pippenger) 이해충돌 주의.
 
 ## Summary
-The first preclinical in vivo study to directly link osteotomy thermal exposure to histomorphometric osseointegration outcomes. In a minipig mandibular model, 36 tapered implants were placed using one of four drilling protocols. Novel test drills with optimized design and surface treatment, run with a shortened sequence, produced ~11°C lower peak temperatures and ~5× shorter drilling times than standard drills with conservative sequence. These thermal improvements translated to significantly higher BIC at both 2 and 8 weeks, demonstrating that drill thermal profile is an independent contributor to osseointegration quality — not merely a surrogate.
+A preclinical in vivo study that links osteotomy thermal exposure to histomorphometric osseointegration outcomes. In a minipig mandibular model, 36 tapered implants were placed using one of four drilling protocols. Novel test drills with optimized design and surface treatment, run with a shortened sequence, produced ~11°C lower peak temperatures and less than half the drilling time (4.5 vs 10.3 s) than standard drills with conservative sequence. These thermal improvements translated to significantly higher BIC at both 2 and 8 weeks, demonstrating that drill thermal profile is an independent contributor to osseointegration quality — not merely a surrogate.
 
 ## Key Contributions
 Bridges the in vitro thermal literature (which has long shown drills can exceed 47°C/1 min necrosis threshold) to a histologic outcome (BIC), confirming that the temperature signal is biologically meaningful at the bone-implant interface.
