@@ -37,14 +37,14 @@ CBCT SBA 등급이 스플린트 반응 예측 지표로 활용 가능하나 대�
 
 ## Summary
 
-This exploratory retrospective cohort study (n=109) evaluated whether CBCT-graded condylar subchondral bone alteration (SBA) severity predicts 6-month functional outcomes of 3 mm resilient occlusal splint therapy in patients with DC/TMD-diagnosed unilateral TMJ arthralgia. Baseline SBA grade (mild/moderate/severe) did not differ across groups in age, sex, pain intensity, or pain duration. All groups showed significant within-group improvement in JFLS scores and VAS pain at 6 months (p<0.001 throughout). However, after ANCOVA adjusting for baseline covariates, patients with severe condylar SBAs had significantly worse masticatory limitation improvement (JFLS-M, p=0.027) and overall jaw function sum (p=0.002) compared with mild SBA patients. This is the first study to apply a CBCT-based SBA scoring system to predict splint therapy outcomes in TMJ arthralgia.
+This exploratory retrospective cohort study (n=109) evaluated whether CBCT-graded condylar subchondral bone alteration (SBA) severity predicts 6-month functional outcomes of 3 mm resilient occlusal splint therapy in patients with DC/TMD-diagnosed unilateral TMJ arthralgia. Baseline SBA grade (mild/moderate/severe) did not differ across groups in age, sex, pain intensity, or pain duration. All groups showed significant within-group improvement in JFLS scores and VAS pain at 6 months (p<0.001 throughout). However, after ANCOVA adjusting for baseline covariates, patients with severe condylar SBAs had significantly worse masticatory limitation improvement (JFLS-M, p=0.027) and overall jaw function sum (p=0.002) compared with mild SBA patients. The study applies a CBCT-based SBA scoring system to predict splint therapy outcomes in TMJ arthralgia.
 
 ## Key Contributions
 
-- Establishes CBCT SBA grade as a prognostic variable for occlusal splint therapy response in TMJ arthralgia
+- Suggests CBCT SBA grade as a prognostic factor for occlusal splint therapy response in TMJ arthralgia
 - Provides between-group JFLS data: mild SBA achieves JFLS-M improvement of Δ14.7 vs severe SBA Δ8.6 over 6 months
 - Identifies a rationale for earlier treatment escalation (e.g., arthrocentesis/lavage) in high-SBA-grade patients who show limited functional improvement at 6 months
-- First application of a 4-category CBCT SBA scoring system to functional prognosis in splint therapy context
+- Applies a 4-category CBCT SBA scoring system to functional prognosis in splint therapy context
 
 ## Methodology
 
