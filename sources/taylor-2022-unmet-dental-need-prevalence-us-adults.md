@@ -13,14 +13,14 @@ source_collection: pubmed-text
 비보험 치료 상담의 배경 역학으로 인제스트. 소득·보험 수준별 미충족 치과 수요 유병률을 정량화한 대규모 국가 대표 연구. 기존 [[behavioral-dentistry/communication-relationship/currie-2021-promoting-regular-dental-attendance-problem]] 정기방문 장벽 연구의 역학적 근거 보완.
 
 ## One-line Summary
-Cross-sectional (MEPS 2016, n=25,444 US adults): 6.0% unmet dental need; dental insurance reduced likelihood by 1.7 pp; low-income adults 3.3 pp more likely — cost and coverage are the primary structural determinants.
+Cross-sectional (MEPS 2016, n=21,040 US adults): 6.0% unmet dental need; dental insurance reduced likelihood by 1.7 pp; low-income adults 3.3 pp more likely — cost and coverage are the primary structural determinants.
 
 ## 한줄요약
-단면연구(MEPS 2016, n=25,444 미국 성인): 미충족 치과 수요 유병률 6.0%; 치과보험이 1.7 pp 감소, 저소득 성인이 3.3 pp 더 많음 — 비용·보험이 주요 구조적 결정인자.
+단면연구(MEPS 2016, n=21,040 미국 성인): 미충족 치과 수요 유병률 6.0%; 치과보험이 1.7 pp 감소, 저소득 성인이 3.3 pp 더 많음 — 비용·보험이 주요 구조적 결정인자.
 
 ## Three-line Summary
 
-Nationally representative cross-sectional analysis of the US Medical Expenditure Panel Survey (MEPS) 2016, covering 25,444 adults aged 18 and over, applying the Andersen behavioral model.
+Nationally representative cross-sectional analysis of the US Medical Expenditure Panel Survey (MEPS) 2016, covering 21,040 adults aged 18 and over, applying the Andersen behavioral model.
 
 Self-reported unmet dental need in the past 12 months was 6.0% (95% CI 5.5–6.5) — higher than for medical, prescription or mental health care; dental insurance lowered the probability by 1.7 percentage points (95% CI −2.8 to −0.6), and the income gradient was steep and dose-responsive versus high income (≥400% of the federal poverty line): middle income +2.3 pp, low income +3.3 pp, poor/near-poor +4.2 pp, with smoking, lower education, chronic disease and being unmarried independently raising unmet need.
 
@@ -28,7 +28,7 @@ Hispanic and Black adults paradoxically reported *lower* unmet need than white a
 
 ## 세줄요약
 
-전국 대표성 단면연구 (Cross-sectional Study — 미국 의료비패널조사 (Medical Expenditure Panel Survey, MEPS) 2016, 18세 이상 성인 25,444명, Andersen 행동모형 적용): 지난 12개월간 필요하다고 판단한 치과진료를 받지 못했거나 미뤘다고 자가보고한 **미충족 치과 수요가 6.0%** (95% CI 5.5~6.5)로, 의료·약제·정신건강 등 다른 진료 영역보다 높았다.
+전국 대표성 단면연구 (Cross-sectional Study — 미국 의료비패널조사 (Medical Expenditure Panel Survey, MEPS) 2016, 18세 이상 성인 21,040명, Andersen 행동모형 적용): 지난 12개월간 필요하다고 판단한 치과진료를 받지 못했거나 미뤘다고 자가보고한 **미충족 치과 수요가 6.0%** (95% CI 5.5~6.5)로, 의료·약제·정신건강 등 다른 진료 영역보다 높았다.
 
 치과보험 보유는 미충족 수요 확률을 **1.7 %p 낮췄고** (95% CI −2.8 ~ −0.6), 소득 구배는 가파르고 용량-반응적이었다 — 고소득(연방빈곤선 400% 이상) 대비 중간소득 +2.3 %p, 저소득 +3.3 %p, 빈곤·준빈곤층 **+4.2 %p**. 흡연·낮은 학력·만성질환·미혼도 독립적으로 미충족 수요를 높였다.
 
@@ -49,7 +49,7 @@ Hispanic and Black adults paradoxically reported *lower* unmet need than white a
 
 ## 3. Methodology and Architecture
 - Study design: Cross-sectional; Medical Expenditure Panel Survey (MEPS) 2016, Household Component
-- n=25,444 adults ≥18 years (excluded: under-18, n=9,211)
+- n=21,040 adults ≥18 years (excluded: under-18, n=9,211)
 - Primary outcome: binary self-report of delayed or unmet dental need in preceding 12 months ("unable to get" or "delayed in getting" dental care believed necessary)
 - Theoretical framework: Andersen's Behavioral Model — predisposing (age, sex, race, education, marital, smoking), enabling (income, insurance), need (chronic conditions, health status)
 - Analysis: chi-square + multivariate logit with marginal effects (absolute risk differences, not ORs)
