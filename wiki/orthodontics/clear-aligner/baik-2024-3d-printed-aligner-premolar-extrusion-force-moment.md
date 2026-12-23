@@ -46,7 +46,7 @@ The headline finding is that **attachment presence, not margin geometry, is the 
 
 ## Key Contributions
 
-- First direct force/moment quantification of clear-aligner-driven **premolar extrusion** across a systematic design matrix (margin geometry × attachment).
+- Direct force/moment quantification of clear-aligner-driven **premolar extrusion** across a systematic design matrix (margin geometry × attachment).
 - Pairs force/moment transducer data with DIC surface-strain mapping — linking the aligner's physical deformation pattern to the force it delivers, rather than measuring force alone.
 - Shows margin extension and buccolingual-width reduction (not thickening) are the design changes that meaningfully improve extrusion efficiency — thickening the margin does not help and can hurt.
 - Demonstrates that without attachment, CA extrusion attempts can generate the *opposite* of the intended movement (intrusion), reinforcing the clinical guidance to always use attachments for extrusion.
@@ -80,7 +80,7 @@ The headline finding is that **attachment presence, not margin geometry, is the 
 
 ## Related Papers
 
-- [[orthodontics/clear-aligner/nucera-2022-composite-attachments-clear-aligners-sr]] — SR of composite-attachment effects across CA movement types explicitly notes no prior studies examined extrusion; this bench study is the first direct force/moment evidence filling that specific gap, and confirms attachment is necessary (not just helpful) for extrusion.
+- [[orthodontics/clear-aligner/nucera-2022-composite-attachments-clear-aligners-sr]] — SR of composite-attachment effects across CA movement types explicitly notes no prior studies examined extrusion; this bench study adds direct force/moment evidence on that gap, and confirms attachment is necessary (not just helpful) for extrusion.
 - [[orthodontics/clear-aligner/nakornnoi-2024-aligner-trimline-biomechanics-tooth-movement-sr]] — SR establishing trimline/margin design as a force-delivery determinant (straight/extended margins → higher force/moment and retention); this study's margin-extension and buccolingual-width results are individual-experiment mechanistic support, while also showing margin *thickening* is not equivalent to margin *extension*.
 - [[orthodontics/clear-aligner/cho-2025-clear-aligner-material-force-moment-six-axis-sensor]] — same journal (Korean J Orthod), analogous force/moment transducer bench methodology for a different movement type (labial tipping) and material comparison (thermoplastic vs 3D-printed resin) rather than margin/attachment design.
 - [[orthodontics/clear-aligner/charoenrat-2025-clear-aligner-anterior-open-bite-molar-intrusion-sr-ma]] — clinical SR+MA showing CA achieves anterior open-bite correction largely via incisor *extrusion* (not molar intrusion); this bench study offers a mechanistic explanation of what design factors make that extrusion succeed or fail at the force-delivery level.
