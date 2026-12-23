@@ -17,7 +17,7 @@ source_collection: external
 
 Umbrella review (PROSPERO CRD420251032758) of systematic reviews examining bruxism as a risk factor for implant-supported prosthesis failure, screening 2395 records to identify 8 eligible systematic reviews (5 with meta-analysis), published January 1994–April 2025.
 
-Quality varied widely (2 SRs with perfect AMSTAR scores, 1 with a perfect Glenny et al score); more recent SRs and meta-analyses consistently found bruxism to be an important risk factor, with one meta-analysis reporting an odds ratio of 4.68 for implant failure in bruxers vs non-bruxers.
+Quality varied widely (2 SRs with perfect AMSTAR scores, 1 with a perfect Glenny et al score); more recent SRs and meta-analyses consistently found bruxism to be an important risk factor, with one systematic review reporting an odds ratio of 4.68 for implant failure in bruxers vs non-bruxers.
 
 Clinical implication: bruxism should be treated as a significant risk factor for implant-supported prosthesis failure warranting pre-treatment screening and management; key limitation is substantial heterogeneity across the underlying systematic reviews and inconsistent bruxism-diagnosis criteria among primary studies.
 
@@ -25,7 +25,7 @@ Clinical implication: bruxism should be treated as a significant risk factor for
 
 우산리뷰(Umbrella Review, PROSPERO CRD420251032758) — 이갈이(Bruxism)와 임플란트 지지 보철물 실패의 연관성을 다룬 체계적 문헌고찰(Systematic Review, SR)들을 종합, 2395편 중 8편의 SR(5편은 메타분석(Meta-Analysis, MA) 포함, 1994년 1월~2025년 4월 발표)을 선정.
 
-포함된 SR의 질은 편차가 컸으나(2편이 AMSTAR 만점, 1편이 Glenny et al 만점), 최근 SR·메타분석일수록 이갈이가 임플란트 실패의 유의한 위험 인자임을 일관되게 보고했고, 한 메타분석은 이갈이 환자에서 실패 승산비(Odds Ratio, OR) 4.68을 보고.
+포함된 SR의 질은 편차가 컸으나(2편이 AMSTAR 만점, 1편이 Glenny et al 만점), 최근 SR·메타분석일수록 이갈이가 임플란트 실패의 유의한 위험 인자임을 일관되게 보고했고, 한 체계적 문헌고찰은 이갈이 환자에서 실패 승산비(Odds Ratio, OR) 4.68을 보고.
 
 임상적 의미: 이갈이는 임플란트 지지 보철 실패의 중요한 위험 인자로 다루어 식립 전 스크리닝·관리가 필요하며, 핵심 한계는 원 SR들 간 상당한 이질성(Heterogeneity)과 원저 연구들 간 이갈이 진단기준 불일치이다.
 
@@ -38,9 +38,9 @@ Clinical implication: bruxism should be treated as a significant risk factor for
 - **Retrieval note**: PDF is a saved browser abstract page (Elsevier ScienceDirect/thejpd.org paywalled "Get Access" article view) — full text was not retrievable; this page is built from the structured abstract only. Content is otherwise complete (Statement of problem / Purpose / Materials and methods / Results / Conclusions), so `## 4. Key Results` reflects abstract-level detail, not full-text extraction of individual SR-level data tables.
 
 ## 2. Key Contributions
-- First umbrella review specifically assessing the methodological quality of systematic reviews on bruxism and implant-supported prosthesis failure (prior umbrella reviews on implant failure did not focus on bruxism as the sole exposure).
+- Umbrella review assessing the methodological quality of systematic reviews on bruxism and implant-supported prosthesis failure (prior umbrella reviews on implant failure did not focus on bruxism as the sole exposure).
 - Applies dual quality-appraisal frameworks (AMSTAR + Glenny et al checklist) to the 8 included SRs, exposing wide variance in methodological rigor despite converging conclusions.
-- Synthesizes across 5 meta-analyses to report a pooled directional signal (bruxers at higher failure risk than non-bruxers), with one MA reporting OR 4.68.
+- Synthesizes across 5 meta-analyses to report a pooled directional signal (bruxers at higher failure risk than non-bruxers), with one SR reporting OR 4.68.
 - Registered a priori in PROSPERO (CRD420251032758), strengthening the umbrella review's own methodological credibility.
 
 ## 3. Methodology and Architecture
@@ -56,7 +56,7 @@ Clinical implication: bruxism should be treated as a significant risk factor for
 - Considerable heterogeneity among the 8 included SRs (populations, bruxism-diagnosis criteria, outcome definitions).
 - 2 SRs achieved perfect AMSTAR scores; 1 SR achieved a perfect Glenny et al score (not necessarily the same SR).
 - More recent SRs/meta-analyses more consistently identified bruxism as an important risk factor for implant failure than older ones.
-- One meta-analysis reported OR = 4.68 for implant-supported prosthesis failure in bruxers vs non-bruxers.
+- One systematic review reported OR = 4.68 for implant-supported prosthesis failure in bruxers vs non-bruxers.
 - Bottom line: "Bruxism plays an important role in the failure of implant-supported prostheses."
 
 ## 5. Limitations and Future Work
@@ -73,4 +73,4 @@ Clinical implication: bruxism should be treated as a significant risk factor for
 - **AMSTAR**: A Measurement Tool to Assess Systematic Reviews — a validated instrument scoring the methodological quality of systematic reviews.
 - **Glenny et al checklist**: A dentistry-specific checklist for appraising the quality of systematic reviews in oral health research.
 - **PROSPERO**: International prospective register of systematic reviews, used for a priori protocol registration.
-- **Odds ratio (OR)**: A measure of association; OR 4.68 here means implant failure was 4.68 times more likely among bruxers than non-bruxers in the cited meta-analysis.
+- **Odds ratio (OR)**: A measure of association; OR 4.68 here means implant failure was 4.68 times more likely among bruxers than non-bruxers in the cited systematic review.
