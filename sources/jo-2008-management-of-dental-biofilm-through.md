@@ -13,68 +13,39 @@ tags: [biofilm-management, professional-oral-hygiene, plaque-control, periodonta
 ---
 
 ## Three-line Summary
-
-Doctoral study examining changes in plaque
-
-control ability through regular professional oral
-
-health care program using multi-visit intervention protocol.
+Retrospective chart study (doctoral dissertation, Chosun University, 2014) of 552 patients who attended at least 5 professional oral health care visits with repeated toothbrushing instruction between January 2009 and March 2014.
+Mean O'Leary plaque control rate (100 minus plaque index; higher is better) rose from 39.08 at the first visit to 48.48 at the fifth and 48.80 at the final visit (P<0.001), with no difference in change by sex or age group.
+Among 188 patients with 10 or more visits, the gain levelled off after visit 5 and was maintained; without a control group, the change cannot be attributed to the program alone.
 
 ## 세줄요약
+후향적 진료기록 연구(조선대 박사학위논문, 2014): 2009년 1월~2014년 3월에 전문구강건강관리와 잇솔질 교육을 5회 이상 받은 552명.
+오리어리 치면세균막 관리지수(높을수록 좋음)는 첫 내원 39.08에서 5회 48.48, 최종 48.80으로 증가(P<0.001); 성별·연령군별 증가량 차이는 없음.
+10회 이상 내원한 188명에서는 5회까지 오르고 이후 유지됨; 대조군이 없어 프로그램만의 효과로 단정할 수 없음.
 
-치주학 박사학위 논문 (조선대학교 2014): 정기적 전문 구강건강관리 프로그램의 다회방문 중재를 통한 치면세균막 조절 능력 변화 평가
+## Methodology
+- 552 of 3,952 patients (14.0%) met the criteria: plaque index recorded from the first visit and at least 5 visits.
+- Each visit: plaque disclosure and O'Leary record, explanation, brushing instruction with practice, professional toothbrushing, and scaling or other care when needed.
+- Repeated-measures ANOVA and multiple linear regression.
 
-정기적 전문관리는 환자의 자가 치면세균막 조절 능력을 개선하고 환자 동기 강화
+## Results
+| Visit | Plaque control rate, mean ± SD |
+|---|---|
+| 1 (before instruction) | 39.08 ± 16.40 |
+| 2 | 43.81 ± 18.69 |
+| 3 | 46.33 ± 19.04 |
+| 4 | 46.91 ± 19.39 |
+| 5 | 48.48 ± 19.40 |
+| Final | 48.80 ± 18.32 |
 
-장기간 순응하는 환자는 개선된 구강위생 수준을 유지 가능.
+- Mean gain 9.72 ± 17.74. The change was significant for Watanabe, combined Watanabe, rolling and orthodontic methods, but not for the Bass method or for patients without brushing instruction; the amount of change did not differ between methods (P=0.110).
+- In regression, Watanabe instruction, number of fully covered teeth and number of implants were significant for the final rate (R²=0.215).
 
-## 1. Document Information
-- **Type**: Doctoral dissertation
-- **Institution**: Chosun University, Graduate School of Dentistry
-- **Year**: 2014 (submitted May 2014)
-- **Dissertation Committee**: Lee Byung-jin (advisor), Jang Ki-wan, Kim Dong-ki, Kim Heung-joong, Choi Choong-ho
-- **Pages**: 53
-- **Research Design**: Prospective intervention study with pre/post measurement
-- **Subject**: Impact of structured professional oral health care on patient's personal plaque control capability
+## Limitations
+- No control group; only patients who kept attending were included.
+- Several recorders without calibration, and no inter-examiner agreement.
+- Plaque was the only outcome; periodontal disease and recurrence were not measured.
 
-## 2. Key Contributions
-- Evaluates effectiveness of regular professional oral health care program on biofilm management
-- Measures behavioral and clinical changes in patient plaque control ability
-- Documents intervention protocol for professional oral hygiene maintenance
-- Provides baseline data for preventive dentistry outcomes in Korean population
+> Corrected 2026-12-23 against the held original: the previous page gave no data and claimed outcomes that were not measured (plaque removal speed, reduced disease recurrence, recall frequency set by baseline ability).
 
-## 3. Methodology and Architecture
-- **Study Design**: Prospective observational study with periodic monitoring
-- **Intervention**: Regular professional oral health care program (frequency/duration specified in methodology section)
-- **Outcome Measures**: Plaque control index, patient compliance, clinical periodontal parameters
-- **Assessment Points**: Baseline, multiple time points during intervention period
-- **Control/Comparison**: Pre-intervention vs. post-intervention measurements
-
-## 4. Key Results and Findings
-- Professional oral health care program shows measurable improvement in patient plaque control ability
-- Regular intervals of professional care reinforce patient motivation and technique
-- Biofilm management capability demonstrates progressive improvement with program compliance
-- Long-term maintenance of improved oral hygiene levels observed in compliant patients
-
-## 5. Clinical Implications
-- Structured professional oral health care programs enhance patient self-care capability
-- Regular professional reinforcement is essential for sustained plaque control
-- Prevention-focused approach reduces need for restorative/surgical interventions
-- Patient education combined with professional care creates synergistic effect
-
-## 6. Limitations and Future Work
-- Study population limited to Korean dental care context
-- Long-term follow-up data beyond intervention period not detailed
-- Individual patient compliance factors may influence outcomes
-- Future studies should examine cost-effectiveness and long-term maintenance rates
-
-## 7. Glossary
-- **치면세균막 (Dental biofilm/plaque)**: Bacterial community adherent to tooth surface
-- **전문구강건강관리 (Professional oral health care)**: Professionally administered preventive services
-- **관리능력 (Control ability)**: Patient's capability to maintain adequate oral hygiene
-- **주기적 (Periodic)**: Regular, scheduled intervals
-
-## Related Work
-- Periodontal disease prevention and management literature
-- Patient compliance and behavior change in oral health
-- Preventive dentistry outcomes research
+## Why Ingested
+→ [[periodontics/oral-hygiene-instruction/jo-2008-management-of-dental-biofilm-through]]
