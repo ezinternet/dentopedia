@@ -20,7 +20,7 @@ relations:
 > - **[신규 2026-09] 슈나이더막 물성 — Cluster 0 (Zhai 2018 ex vivo)**: 두께 1.01±0.44mm, 인장강도(elongation) 5.05 N/mm / 탄성계수 27.1 MPa, 천공강도(perforation) 8.57 N/mm / 탄성계수 53.6 MPa, 골부착력(adhesion) 0.052 N/mm — 천공저항이 인장저항의 2배. Mooney-Rivlin C10=0.253, C01=0.026 MPa (비선형 초탄성, R²=0.99). Lin 2025 FEA에서 이 파라미터로 수압법이 오스테오톰 대비 하중 47%↓·von Mises 응력 30%↓ 확인 → 수압법의 낮은 천공률 역학적 근거.
 > - **수리된 천공은 임플란트 식립 금기가 아님** — Soares 2024 SR+MA(130연구)에서 적절히 수리된 SMP의 임플란트 손실 4%(95% CI 2–8%)로 온전막과 통계적 동등, 천공 크기는 손실 예측 안 함(p=0.86); Sala 2024(6,860 임플란트)도 OR 1.35 비유의로 독립 확인.
 > - **격벽(septa)이 지배적 해부학적 위험** — Henriques 2022: 부비동의 33.2%에 격벽(86% 횡방향, 표준 창 절골선을 가로지르는 형태); Yang 2024: 천공 OR 4.03; Nemati 2023 다변량 모델 위험비(Hazard Ratio, HR) 8.07. 약 3개 중 1개 부비동이 수정 접근 필요.
-> - **점액저류낭(Mucous Retention Cyst, MRC)이 단일 최강 SMP 예측인자** — Nemati 2023: HR 27.75로 격벽(8.07)·흡연(25.0)을 같은 모델에서 능가.
+> - **점액저류낭(Mucous Retention Cyst, MRC)은 강한 SMP 위험 신호** — Nemati 2023: HR 27.75(95% CI 8.73–88.23); 흡연 25.0(7.58–82.51)·격벽 8.07(2.93–22.29)과 신뢰구간이 겹쳐 순위는 확정할 수 없음.
 > - **흡연이 지배적 가변 위험** — Wang 2023 SR+MA: OR 1.58(I²=5%, 출판편향 없음)으로 가장 신뢰할 수 있는 가변 위험 추정치. 술전 금연 상담 근거 있음.
 > - 잔존치조골높이(Residual Ridge Height, RRH) 낮을수록 천공 위험↑(Ye 2025: 이상치 제거 후 OR 4.68, pooled SMP율 19.2%); 골막외복합체(Osteomeatal Complex, OMC) 해부(UPSA type 3/4/6·Haller cell)는 술후 부비동염 위험 변수 → CBCT 판독을 동저(sinus floor) 너머 OMC까지 확장.
 > - **수리 재료는 결손 크기로 매칭**: ≤10mm는 혈소판농축피브린(Platelet-Rich Fibrin, PRF; L-PRF/A-PRF/e-PRF)이 1차 seal로 콜라겐과 동등 이상; >10mm는 tack 고정 콜라겐+동시 graft(Tian 2026). 기구는 회전 bur보다 piezoelectric(Lee 2023 NMA: SMP 10%↑마다 임플란트 생존 OR 55%↓).
@@ -100,7 +100,7 @@ Reading: graftless lateral elevation is a defensible option when a long implant 
 
 1. **Repaired SMP is not a contraindication to implant placement.** Soares 2024 (130 studies) and Sala 2024 (29 studies, 6,860 implants) independently find implant loss after repaired SMP is statistically indistinguishable from intact-membrane controls (loss ~4%, OR 1.35 NS).
 2. **Septa are the dominant anatomical risk for SMP.** Henriques 2022: 33% of sinuses harbor septa; Yang 2024: OR 4.03 for perforation; Nemati 2023: HR 8.07 in multivariate model.
-3. **Mucous retention cysts are the single strongest SMP predictor.** Nemati 2023: HR 27.75 — exceeds septa (8.07) and smoking (25.0) in the same multivariate model.
+3. **Mucous retention cysts are a strong SMP signal.** Nemati 2023: HR 27.75 (95% CI 8.73–88.23); its interval overlaps those of smoking (25.0) and septa (8.07), so the order is not established.
 4. **Smoking is the dominant modifiable risk.** Wang 2023 SR+MA: OR 1.58, low heterogeneity (I²=5%), no publication bias — the most reliable modifiable-risk estimate available.
 5. **PRF reliably improves histomorphometric new bone formation in DBBM-augmented sinuses.** Almutairi 2025 SR+MA (MD +7.07%, I²=37%); Motimath 2026 split-mouth RCT (+11.6% absolute). ISQ at loading is not different, so earlier loading cannot be justified on ISQ alone.
 6. **PRF reduces residual graft fraction with striking consistency.** Almutairi 2025: MD −7.93% with I²=0% — zero heterogeneity across 5 RCTs is an unusually strong signal.
@@ -117,7 +117,7 @@ These are working hypotheses from the synthesis, not protocol.
 
 1. **Read the CBCT for septa and floor shape first.** Septum present → OR 4× for perforation (Yang 2024) and HR 8× in a multivariate model (Nemati 2023); ~1 in 3 sinuses harbor septa (Henriques 2022). Plan the window around septa or switch to transcrestal/osseodensification if anatomy permits. Locate the septa relative to the planned osteotomy — 86% are transversely oriented (Henriques 2022), most commonly in the mid-sinus where the window typically sits.
 2. **Extend the CBCT read to RRH, PSAA, and OMC anatomy.** Low RRH (<4 mm) raises perforation OR ≈4.68 after outlier removal (Ye 2025). PSAA intraosseous type in ~63% and diameter >1 mm correlate with closer clearance to the sinus floor — plan the window's superior edge from the individual CBCT (mean ~16 mm from the alveolar crest, SD about 3.5 mm; Gulec 2025). OMC drainage compromise (UPSA types 3/4/6, Haller cells) → pre-SFE ENT consultation (Gulbey 2026).
-3. **Assess and document smoking status.** Smoking OR 1.58 for SMP (Wang 2023). Counsel cessation preoperatively; ensure repair materials (PRF, collagen) are ready before window opening in all smokers. MRC is an even stronger risk (HR 27.75; Nemati 2023) — discuss management options with affected patients.
+3. **Assess and document smoking status.** Smoking OR 1.58 for SMP (Wang 2023). Counsel cessation preoperatively; ensure repair materials (PRF, collagen) are ready before window opening in all smokers. MRC also carries a high risk (HR 27.75; Nemati 2023) — discuss management options with affected patients.
 4. **Thick membrane (<10 mm) is not a contraindication.** Khiabani 2024 confirms membrane normalization after LSFE in the thickened-mucosa group with zero rhinosinusitis. Anticipate greater intraoperative bleeding and resistance to elevation; plan extra hemostatic measures.
 5. **Screen preoperatively for chronic sinusitis.** Use SNOT-20 + ENT referral if symptomatic. Kozuma 2017: ALL 8 complicated cases (infection + implant loss) in a 121-sinus cohort occurred in the chronic-sinusitis-positive subset. Sinus clearance before lateral augmentation is not optional — it surpasses membrane perforation management as an infection-prevention priority.
 6. **Match repair to defect size.** ≤10 mm → PRF (L-PRF, A-PRF, or e-PRF) as primary seal, with collagen if reinforcement is desired; >10 mm → tacked collagen with simultaneous graft per Tian 2026. Technique choice also matters upstream: piezoelectric > rotary bur for SMP prevention (Lee 2023 NMA).
@@ -232,7 +232,7 @@ Three reviews/SR specifically cover lateral-window SFE *without* any grafting ma
 
 **Q2.** 같은 다변량 모형(Nemati 2023)에서 점액저류낭(Mucous Retention Cyst, MRC)의 SMP 위험비는 격벽·흡연보다 높습니까? 이 사실의 임상적 의미를 설명하세요. *(근거: Nemati 2023 HR 비교)*
 
-> **모범답안**: **HR 27.75** — 격벽(HR 8.07)·흡연(HR 25.0)을 능가하는, 같은 모형에서 가장 강한 단일 SMP 예측인자. 임상적 의미: 술전 CBCT에서 MRC를 발견하면 단순 "낭종 있음" 기록이 아니라 **SMP 최고위험 표지**로 분류하고, 낭종을 포함하는 구역에서 막 거상을 더 조심스럽게 진행하거나 낭종 제거 후 재시도를 고려한다. MRC 자체는 임플란트 금기가 아니지만(Maska 2017: 93%에서 MT 있어도 생존율 100%), 천공 위험 관점에서의 스크리닝은 필수다.
+> **모범답안**: **HR 27.75** — 격벽(HR 8.07)·흡연(HR 25.0)보다 점추정치는 높지만 신뢰구간(8.73–88.23)이 겹쳐 순위는 확정할 수 없음. 임상적 의미: 술전 CBCT에서 MRC를 발견하면 단순 "낭종 있음" 기록이 아니라 **SMP 고위험 표지**로 분류하고, 낭종을 포함하는 구역에서 막 거상을 더 조심스럽게 진행하거나 낭종 제거 후 재시도를 고려한다. MRC 자체는 임플란트 금기가 아니지만(Maska 2017: 93%에서 MT 있어도 생존율 100%), 천공 위험 관점에서의 스크리닝은 필수다.
 
 **Q3.** 측방창 거상술 중 7mm 슈나이더막 천공이 발생했습니다. 이 오버뷰의 수리 결정 트리를 적용해 최적 수리법을 결정하고, 수리 후 임플란트 식립 금기 여부를 설명하세요. *(근거: Cluster 1 — ≤10mm 원칙 + Soares 2024)*
 
