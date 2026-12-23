@@ -1,0 +1,12 @@
+TITLE: Does Chlorhexidine Prevent Alveolar Osteitis After Third Molar Extractions? Systematic Review and Meta-Analysis.
+AUTHORS: Rodríguez Sánchez Fabio, Rodríguez Andrés Carlos, Arteagoitia Calvo Iciar
+JOURNAL: Journal of oral and maxillofacial surgery : official journal of the American Association of Oral and Maxillofacial Surgeons 2017;75(5):901-914
+PMID: 28189661
+PMCID: 
+DOI: 10.1016/j.joms.2017.01.002
+
+## ABSTRACT
+PURPOSE: The prevention of alveolar osteitis (AO) in dental extractions remains a controversial issue. Chlorhexidine is one of the most widely studied antiseptics for the prevention of AO. The purpose of this systematic review and meta-analysis was to assess the efficacy and effectiveness of chlorhexidine in the prevention of AO after third molar extractions.
+MATERIALS AND METHODS: The authors searched databases and the references of each article retrieved up to December 2015. Clinical randomized controlled trials (RCTs) using only chlorhexidine were included. The predictor variable was whether chlorhexidine was used in any formulation, concentration, or regimen. The outcome measurement was the incidence of postoperative AO. The authors also recorded variables describing the characteristics of the included studies. Statistical analysis was performed using STATA 12.0. Meta-analysis of binary data was conducted using a fixed-effects model. Risk ratios and 95% confidence intervals (CIs) were estimated. Forest, l'Abbé, and funnel plots were constructed.
+RESULTS: Twenty-three studies published from 1979 to 2015, corresponding to 18 trials (16 parallel-group and 2 split-mouth RCTs), that reported on 2,824 third molar extractions (1,458 in experimental group and 1,366 in control group) were included. The overall relative risk (RR) was 0.53 (95% CI, 0.45-0.62; P < .0001). There was no evidence of heterogeneity (I2 = 9.3%; P = .336 by χ2 test). The number needed to treat was 8 (95% CI, 7-11). There were no relevant differences between chlorhexidine rinse (RR = 0.58; 95% CI, 0.47-0.71) and gel (RR = 0.47; 95% CI, 0.37-0.60). Chlorhexidine did not cause a larger proportion of adverse reactions than placebo.
+CONCLUSION: The use of chlorhexidine, in any formulation, concentration, or regimen, is efficacious and effective in preventing AO in patients who have undergone third molar extraction. Chlorhexidine gel was found to be moderately more efficacious than the rinse formulation.
