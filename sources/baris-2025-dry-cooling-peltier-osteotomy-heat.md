@@ -40,7 +40,7 @@ An in vitro RCT (n=120, bovine rib) compared a closed-loop Peltier-based dry coo
 
 1. **First in vitro evaluation of a Peltier-based dry cooling device** for implant osteotomy — novel closed-loop thermoelectric system with no saline irrigation.
 2. DC demonstrated superior thermal control over SC at high hand pressure, particularly relevant for high-cortical-density sites.
-3. DC preserved significantly more autogenous bone particles (×2.75 more than SC), benefiting autograft availability.
+3. DC preserved significantly more autogenous bone particles (×2.75 [calc] more than SC), benefiting autograft availability.
 4. Establishes that reduced saline irrigation (dry approach) does not compromise thermal safety.
 5. Identifies an inverse relationship between drilling time and temperature increase (r = −0.472).
 
