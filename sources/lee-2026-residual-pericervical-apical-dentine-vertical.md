@@ -44,7 +44,7 @@ Case-control study (44 VRF cases vs.
 
 ## 2. Key Contributions
 
-- First study to focus exclusively on molars when examining the association between residual root dentine and VRF.
+- Focuses exclusively on molars when examining the association between residual root dentine and VRF.
 - Introduces a radiograph-based (periapical film, PA) categorization system for residual pericervical and apical dentine using RCF(or canal)-to-root-width ratio cut-offs derived from 48 reference roots (intact canals + known-instrument-size canals): intact canal, minimum, traditional, excessive.
 - Demonstrates that residual **apical** dentine, not pericervical dentine, is the significant independent radiographic predictor of VRF in molars — contrasting with the pericervical-dentine-preservation emphasis common in prior literature (e.g., Clark and Khademi).
 - Confirms and quantifies cumulative/fatigue-related risk factors: history of re-treatment (reRCT) and long elapsed time since primary root canal treatment (pRCT).
