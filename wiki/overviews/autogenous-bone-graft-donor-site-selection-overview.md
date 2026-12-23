@@ -20,7 +20,7 @@ relations:
 
 > [!summary] 한국어 핵심요약
 > - 9편 종합(공여부 8편[Gapski 2001 하악 정중부 채취 절개 설계 포함] + GBR 대안 맥락 Benic 2014). 질문은 "어떤 이식재를 쓸까"가 아니라 "**골을 어디서 채취할까**" — 기존 오버뷰들이 다루지 않은 공여부(Donor Site) 선택 축.
-> - **1차 위계는 명확하다: 구강내(Intraoral) > 구외(Extraoral)**. 구강내 자가골(IOG)이 장골능(ICG) 대비 전 추적시점(6~120개월) 생존율 우위, 24개월에서 격차 최대(98.2% vs 85.9%, p<0.001, McKenna 2022 SR+MA 23편). Donkiewicz 2021(SR 100편)도 자가골 블록(AUBB) 하위군에서 구강내>구외 유의(p=0.0003) 재확인.
+> - **1차 위계는 명확하다: 구강내(Intraoral) > 구외(Extraoral)**. 구강내 자가골(IOG)이 장골능(ICG) 대비 전 추적시점(6~120개월) 생존율 우위, 24개월 98.2% vs 85.9%(p<0.001, McKenna 2022 SR+MA 23편; 단 구강내 수치는 연구 1편 제외 후 값이며 제외 전 76.3%). Donkiewicz 2021(SR 100편)도 자가골 블록(AUBB) 하위군에서 구강내>구외 유의(p=0.0003) 재확인.
 > - **자가골 vs 동종골은 전체적으로 동등**(96.23% vs 97.66%, p=0.54 NS, Donkiewicz 2021) — 공여부 회피가 우선이면 동종골 블록(ALBB)이 실행 가능한 대안. 단 ALBB도 수직증대·신선동결처리 시 생존율 하락.
 > - **장골능(ICG)은 "열등"이 아니라 "최후 수단"**: Sethi 2020(173명·190그래프트·869임플란트·최장 23년)는 95%±2.7% 장기 생존을 보고 — 대형 결손에서 구강내로 불충분할 때 여전히 유효한 옵션. 공여부 합병증도 혈청종(seroma)뿐, 보행장애·감각이상 보고 없음(McKenna 2022의 "합병증 흔함" 서술과 대비되는 저이환 코호트).
 > - **신흥 프론티어 = 채취가 아니라 재활용**: 상악동 거상 측방골창(lateral bony window)은 원래 버려지거나 재위치되는 조직인데, 이를 인접 광범위 발치와 결손의 자가골 블록으로 전용하면 **추가 공여부 자체가 사라진다**(Park 2022, 4증례, 6개월 재진입 100% 완전 충전).
@@ -33,7 +33,7 @@ relations:
 
 ## Three-line Summary
 
-Synthesis of 9 papers on autogenous bone graft **donor site** selection — a question distinct from graft *material* choice: intraoral sources consistently outperform extraoral (iliac crest) on implant survival at every follow-up point (98.2% vs 85.9% at 24 months, p<0.001, McKenna 2022 SR+MA) and carry far lower donor-site morbidity, while autogenous and allogeneic blocks are broadly equivalent overall (96.23% vs 97.66%, NS, Donkiewicz 2021 SR).
+Synthesis of 9 papers on autogenous bone graft **donor site** selection — a question distinct from graft *material* choice: intraoral sources show higher pooled implant survival than iliac crest at every follow-up point (98.2% vs 85.9% at 24 months, p<0.001, after excluding one study; 76.3% before exclusion; McKenna 2022 SR+MA) and carry far lower donor-site morbidity, while autogenous and allogeneic blocks are broadly equivalent overall (96.23% vs 97.66%, NS, Donkiewicz 2021 SR).
 
 Iliac crest remains a viable last-resort option for large defects intraoral sites cannot supply — Sethi 2020's 25-year, 869-implant cohort reports 95%±2.7% long-term survival with only seroma as donor-site morbidity — but the emerging frontier is not choosing among conventional harvest sites at all: repurposing surgical byproducts (a sinus lateral bony window, a 16-year-old previously-grafted sinus core) as autogenous donor material eliminates the second surgical site entirely, and the retromolar donor site itself heals 89.2% spontaneously by 12 months, supporting sequential re-harvest.
 
@@ -41,7 +41,7 @@ Evidence weight is uneven — the site-hierarchy conclusions rest on strong SR/S
 
 ## 세줄요약
 
-자가골이식 **공여부** 선택(재료 선택과는 다른 축) 9편 종합 — 구강내 공여부가 전 추적시점에서 장골능(구외)보다 임플란트 생존율 우수(24개월 98.2% vs 85.9%, p<0.001, McKenna 2022 SR+MA), 자가골 vs 동종골 블록은 전체적으로 동등(96.23% vs 97.66% NS, Donkiewicz 2021 SR).
+자가골이식 **공여부** 선택(재료 선택과는 다른 축) 9편 종합 — 구강내 공여부가 전 추적시점에서 장골능(구외)보다 임플란트 생존율 우수(24개월 98.2% vs 85.9%, p<0.001, 단 연구 1편 제외 후 값; McKenna 2022 SR+MA), 자가골 vs 동종골 블록은 전체적으로 동등(96.23% vs 97.66% NS, Donkiewicz 2021 SR).
 
 장골능(ICG)은 구강내로 부족한 대형 결손의 최후수단으로 여전히 유효(Sethi 2020, 25년·869임플란트, 생존 95%±2.7%, 합병증은 혈청종뿐)하나, 진짜 신흥 프론티어는 재래식 공여부 사이의 선택이 아니라 **수술 부산물의 재활용** — 상악동 측방골창·16년 전 이식 상악동 골코어를 재채취해 추가 공여부를 아예 없애는 것이며, 후구치 공여부 자체도 12개월에 89.2% 자발 치유돼 순차 재채취 가능성을 시사한다.
 
@@ -69,13 +69,13 @@ At the level of active innovation, four small studies converge on a theme none o
 | 60 mo | 90.0% | 91.5% | <0.001 |
 | 120 mo | 88.8% | 95.2% | <0.001 |
 
-The gap is largest at 24 months (12.3 percentage points) and never reverses. Donor-site morbidity — pain, gait disturbance, sensory disturbance — was consistently higher for ICG; mental-region intraoral harvest carries its own risk of anterior mandibular paresthesia, but this is a lesser burden than iliac harvest's systemic effects (gait, ambulation).
+The gap is largest at 24 months (12.3 percentage points), but only after one study (Johansson 2010) was excluded; with it, intraoral survival was 76.3%, below iliac crest. The 60-month intraoral estimate is very imprecise (95% CI 31.8–99.6%) and the 120-month figures rest on one study per arm. Donor-site morbidity — pain, gait disturbance, sensory disturbance — was consistently higher for ICG; mental-region intraoral harvest carries its own risk of anterior mandibular paresthesia, but this is a lesser burden than iliac harvest's systemic effects (gait, ambulation).
 
 **Donkiewicz 2021** (SR, 100 studies, 10,295 implants) reframes the comparison around block-graft type rather than site alone, and the **overall** result is graft-type equivalence, not site superiority: autogenous bone block (AUBB) 96.23±5.27% vs allogeneic bone block (ALBB) 97.66±2.68%, p=0.54 (NS). But its AUBB subgroup analysis independently reconfirms McKenna's site hierarchy from a different 100-study pool: intraoral donor sites significantly outperform extraoral within the AUBB arm (p=0.0003), and total edentulism (93.92%) underperforms partial edentulism (98.08%, p=0.0002) — likely reflecting reduced residual bone stock and vascularity in the fully edentulous jaw. Immediate implant placement into a fresh AUBB graft underperforms early/delayed placement (91.56% vs 97.60%, p=0.018) — a timing lever independent of donor site.
 
 **Sethi 2020** (retrospective, 173 patients, 190 ICG onlay grafts, 869 implants, up to 23-year follow-up, mean 109 months) supplies the long-term denominator for the ICG arm that McKenna's SR+MA pooled from shorter multi-study data: Kaplan-Meier survival 95%±2.7%, remaining above 92.3% out to 200 months. This is a **low-morbidity** ICG cohort — the only donor-site complication was seroma (11/173 patients); no gait disturbance or sensory loss was reported, in contrast to McKenna's pooled complication profile. The two papers should be read together, not as contradictory: McKenna's pooled ICG morbidity draws on heterogeneous multi-center data across decades and techniques, while Sethi's single-center, single-surgical-team cohort demonstrates that with a stable technique and long institutional experience, ICG morbidity can be minimized even if it is not eliminated as a *possibility*.
 
-**Synthesis of Axis 1**: the intraoral > extraoral survival hierarchy is robust across two independent SR/SR+MA analyses (McKenna 2022, Donkiewicz 2021's AUBB subgroup) and is not an artifact of small-study bias. Iliac crest is not "bad bone" — Sethi's data shows it performs durably over decades — but it carries a morbidity profile (even at its best, seroma; at its more typical, pain/gait/sensory disturbance per McKenna's pool) that intraoral harvest simply does not. The clinical decision is therefore volume-driven: use intraoral sources whenever they can supply sufficient graft volume, and reserve iliac crest for defects that genuinely exceed intraoral capacity.
+**Synthesis of Axis 1**: the intraoral > extraoral survival hierarchy points the same way in two SR/SR+MA analyses (McKenna 2022, Donkiewicz 2021's AUBB subgroup), although McKenna's 24-month result depends on excluding one study. Iliac crest is not "bad bone" — Sethi's data shows it performs durably over decades — but it carries a morbidity profile (even at its best, seroma; at its more typical, pain/gait/sensory disturbance per McKenna's pool) that intraoral harvest simply does not. The clinical decision is therefore volume-driven: use intraoral sources whenever they can supply sufficient graft volume, and reserve iliac crest for defects that genuinely exceed intraoral capacity.
 
 ### Axis 2 — Donor Site Healing and Re-Harvest Feasibility (Daoud 2024)
 
@@ -109,7 +109,7 @@ Advantages specific to this site: no donor-site restoration is required (non-loa
 
 | Paper | Design | n | Key finding | Evidence level |
 |---|---|---|---|---|
-| [[bone-regeneration/mckenna-2022-autogenous-bone-graft-site-implant-survival]] | SR+MA (23 studies, 14 pooled) | 10,295+ implants pooled | IOG survival > ICG at every timepoint (24 mo: 98.2% vs 85.9%, p<0.001); ICG carries greater donor-site morbidity | sr+ma |
+| [[bone-regeneration/mckenna-2022-autogenous-bone-graft-site-implant-survival]] | SR+MA (23 studies, 14 pooled) | see page | IOG survival > ICG at every timepoint (24 mo: 98.2% vs 85.9%, p<0.001, after excluding one study); ICG carries greater donor-site morbidity | sr+ma |
 | [[bone-regeneration/donkiewicz-2021-survival-rates-implants-autogenous-allogeneic]] | SR (100 studies) | 10,295 implants (6861 AUBB / 3434 ALBB) | AUBB ≈ ALBB overall (96.23% vs 97.66%, NS); within AUBB, intraoral > extraoral (p=0.0003) | sr |
 | [[bone-regeneration/sethi-2020-onlay-bone-grafts-iliac-crest-retrospective]] | Retrospective, single center, 25-yr | 173 pts / 190 grafts / 869 implants | ICG survival 95%±2.7% long-term; donor morbidity = seroma only (11/173) | retrospective |
 | [[bone-regeneration/daoud-2024-spontaneous-healing-retromolar-donor-site]] | Prospective cohort, 3D CBCT | 20 pts | Retromolar donor site: 64.5% healed at 6 mo → 89.2% at 12 mo; density 102.5→453.9 HU | prospective |
