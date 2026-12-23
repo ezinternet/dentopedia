@@ -3,7 +3,7 @@ title: "Cone beam computerized tomography evaluation of incisive canal and anter
 authors: Mousumi Panda, Thatapudi Shankar, Anjana Raut, Shruti Dev, Aswini Kumar Kar, Sadanand Hota
 year: 2018
 date: 2018-10-01
-doi: 10.4103/jips.jips_103_18
+doi: 10.4103/jips.jips_167_18
 source: panda-2018-cbct-incisive-canal-anterior-maxillary.md
 category: [immediate-implant/anatomic-assessment]
 evidence_level: cross-sectional
