@@ -125,7 +125,7 @@ Audit-and-feedback (A&F) interventions reduce inappropriate prescribing by 70% (
 | 적응증 | 현재 권고 | 근거 |
 |---|---|---|
 | **IE 고위험군** (인공판막·과거 IE·선천성 청색 심장병·심장이식 후 판막병변) | 침습적 치과시술 전 prophylaxis | 근거강함 — Wilson 2021 AHA, Sperotto 2024 SR-MA (n=1.15M) |
-| IE 중·저위험군 | **권고 안 함** | 근거강함 — Sperotto 2024: 위험 감소 없음 |
+| IE 중·저위험군 | **권고 안 함** | Sperotto 2024: 저위험·불명군 연관 없음, 중간위험군은 자료 부족 |
 | **소아 선천성 심장질환 (CHD)** | 고위험군은 AHA 기준 적용; 일상 구강위생 최적화 강조 | 합의수준 — Loper 2025 SR (GRADE 매우 낮음); 균혈증 감소 OR 0.24이나 IE 예방 직접 근거 부족 |
 | **인공관절** | **루틴 권고 안 함** | 합의수준 — Vidovic-Juras 2024 |
 | **면역저하·항암 화학요법 중** | 개별화 | 합의수준 |
@@ -139,7 +139,7 @@ Audit-and-feedback (A&F) interventions reduce inappropriate prescribing by 70% (
 
 [확인] Wilson 2021 AHA — 2007 가이드라인 변경 없음, 4개 최고위험군만 권고. 2007 완화 이후 VGS(Viridans Group Streptococci)-IE 빈도·치명률 증가 없음.
 
-[확인] Sperotto 2024 SR-MA — 1,152,345 IE cases. 침습적 치과시술 후 항생제 prophylaxis는 **고위험군에서만 IE 위험 유의 감소**. 중·저위험군 무효 → 2017 AHA·NICE 입장 지지.
+[확인] Sperotto 2024 SR-MA — 1,152,345 IE cases. 침습적 치과시술 후 항생제 prophylaxis는 **고위험군에서만 IE 위험 유의 감소**(RR 0.41, 95% CI 0.29–0.57). 저위험·불명군은 연관 없음, 중간위험군은 자료 부족 → AHA·ESC의 고위험군 한정 권고 지지.
 
 [확인] Loper 2025 SR — 소아 CHD 대상 6개 데이터베이스 체계적 검색 결과 3편 증례-대조연구만 적합. 균혈증 감소 OR 0.24 (95% CI 0.14–0.42, I²=0%)이나 IE 예방 직접 근거는 단 1편(n=24,729, ns). 핵심 교훈: 치솔질 같은 일상 행위에서 발생하는 누적 균혈증이 단일 치과 처치보다 클 수 있어 — 일상 구강위생 최적화가 예방 우선 전략.
 
