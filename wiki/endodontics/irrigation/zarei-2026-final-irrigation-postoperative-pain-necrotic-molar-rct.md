@@ -77,7 +77,7 @@ This single-blind, parallel-group RCT (Mashhad University, Iran) randomized 45 p
 
 ## Related Papers
 
-- [[endodontics/irrigation/paixao-2022-sonic-ultrasonic-activation-sr-ma]] — reinforces: SR/MA finding that sonic/ultrasonic activation reduces postoperative pain vs conventional irrigation; this RCT confirms the PUI < CNI direction in necrotic molars.
+- [[endodontics/irrigation/paixao-2022-sonic-ultrasonic-activation-sr-ma]] — in vitro SR/MA of sonic vs ultrasonic activation (smear layer, push-out bond strength); it does not report pain, so this RCT adds the clinical endpoint.
 - [[endodontics/irrigation/orozco-gallego-2025-irrigation-protocols-endodontic-umbrella]] — refines: umbrella review endorsing activation modalities; this trial qualifies that benefit by showing no PUI advantage over an optimized side-vented needle in asymptomatic necrotic molars.
 - [[endodontics/irrigation/kumar-2023-irrigant-activation-working-length-sr-meta-analysis]] — related: activation/working-length context for irrigant delivery efficacy.
 - [[endodontics/irrigation/cheung-2021-irrigant-activation-methods-clinical-review]] — related: clinical review of irrigant activation methods.
