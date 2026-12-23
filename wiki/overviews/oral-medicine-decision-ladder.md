@@ -92,7 +92,7 @@ OLP 진정한 악성변환률은 0.5–1.4%(Gonzalez-Moles 2021; 과거 5%는 �
 
 | Spine paper | Evidence | Key finding |
 |---|---|---|
-| [[oral-medicine/opmd/aguirre-urizar-2021-leukoplakia-malignant-transformation-sr-ma]] | sr+ma | 5y 악성전환 pooled 3.5%. 비균질형 OR 4.1 |
+| [[oral-medicine/opmd/aguirre-urizar-2021-leukoplakia-malignant-transformation-sr-ma]] | sr+ma | 악성전환 pooled 9.8%(95% CI 7.9–11.7, 24편); 여성·비균질형·이형성증이 유의. 더 큰 Pimenta-Barros 2025는 6.64% |
 | [[oral-medicine/opmd/pimenta-barros-2025-leukoplakia-malignant-transformation-sr-ma]] | sr+ma | Pooled MT 6.64% (n=41,231, 55연구, 1934–2024). NHOL RR=4.23, OED RR=2.75, 설측연 MT=12.71%. 시대별 MT 변화 없음(p=0.75) |
 | [[oral-medicine/opmd/sapkota-2024-oral-leukoplakia-recurrence-malignant]] | sr+ma | 수술 후 재발률 22% (80연구, n=7,614). 재발 OL→MT RR=7.39. 레이저 절제+기화 복합이 최적 |
 
