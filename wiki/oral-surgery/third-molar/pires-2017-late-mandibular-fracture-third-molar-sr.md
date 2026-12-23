@@ -15,47 +15,40 @@ tags: []
 
 ## Three-line Summary
 
-Systematic review (Pires et al. 2017; IJOMS; PubMed/Medline/Cochrane) analyzing 124 published case-level reports of late mandibular fracture occurring >24 hours after mandibular third molar extraction — a rare but serious complication at the mandibular angle.
+Systematic review (Int J Oral Maxillofac Surg 2017; PubMed/MEDLINE, LILACS, Embase, Scopus) analysing 124 published cases of late mandibular fracture after third molar removal. Only the abstract is held in this wiki.
 
-Fractures peak at 1–3 weeks postoperatively, occur almost exclusively at the mandibular angle, are triggered by normal mastication in most cases, and are strongly associated with deep horizontal/mesioangular impaction (Pell-Gregory Class III/C), thin lingual plate, large follicular cysts, and aggressive bone removal.
+The typical case was a man over 35 with a tooth in position II/III and B/C, completely impacted in bone, with local bone-like alterations; most late fractures happened in the second to fourth postoperative week, were generally not displaced, and were typically treated non-surgically.
 
-Open reduction and internal fixation (ORIF) provides reliable management with generally favorable outcomes; prevention relies on conservative bone removal, avoidance of aggressive lingual plate levering, and preoperative CBCT risk stratification in high-risk cases.
+Excessive ostectomy and local alterations raise the risk, so conservative bone removal and dietary advice during the first weeks are the practical points.
 
 ## 세줄요약
 
-체계적 문헌고찰(Pires 2017, IJOMS; PubMed·Medline·Cochrane): 하악 제3대구치 발치 24시간 후 발생하는 지연성 하악골 골절 증례 124건 분석 — 드물지만 심각한 합병증.
+체계적 고찰(Int J Oral Maxillofac Surg 2017; PubMed/MEDLINE·LILACS·Embase·Scopus): 제3대구치 발치 후 지연성 하악골 골절 124증례 분석. 이 위키는 초록만 보유한다.
 
-술후 1–3주에 집중 발생; 거의 모두 하악각 부위; 대부분 일상 저작에 의해 유발; 깊은 수평/근심경사 매복(Pell-Gregory Class III/C), 얇은 설측판, 큰 치낭, 과도한 골 제거가 주요 위험 인자.
+전형적 증례는 35세 초과 남성, II/III급·B/C 위치, 완전 골매복, 국소 골 변화 동반이었다. 지연 골절은 대부분 술후 2–4주에 발생했고 대체로 비변위성이었으며 전형적 치료는 비수술적이었다.
 
-관혈적 정복 및 내고정술(ORIF)로 대부분 양호한 결과; 예방은 보존적 골 삭제·설측판 과도 거상 회피·고위험 술전 CBCT 평가로 달성.
+과도한 골삭제 (Ostectomy)와 국소 병변이 위험을 높이므로, 보존적 골삭제와 술후 초기 몇 주의 식이 지도가 실무 요점이다.
 
 ## Summary
-This systematic review (Int J Oral Maxillofac Surg 2017;46(1):46-53) analyzes 124 published cases of late mandibular fracture occurring >24 hours after mandibular third molar extraction. Late mandibular fracture is a rare but serious complication occurring almost exclusively at the mandibular angle. Most cases are triggered by normal masticatory function rather than significant trauma, reflecting underlying structural weakness created by deep impaction removal. Management is predominantly surgical (ORIF) with generally favorable outcomes.
+Systematic review (Int J Oral Maxillofac Surg 2017;46(1):46-53) of 124 published cases of late mandibular fracture after third molar removal. The held document is the abstract; details beyond it are not recorded here.
 
 ## Key Contributions
-- Late mandibular fracture most commonly occurs 1–3 weeks postoperatively (peak risk window)
-- Mandibular angle is the almost exclusive fracture location
-- Deep impaction (horizontal/mesioangular, Pell-Gregory Class III/C) is the strongest risk factor
-- Male predominance due to greater bite force and more frequent deep impactions
-- Aggressive bone removal, thin lingual plate, large follicular cysts, and osteoporosis increase risk
-- ORIF provides reliable fracture management with good outcomes
+- Profile of the typical case: male, over 35 years, positions II/III and B/C, complete bony impaction, local bone-like alterations
+- Timing: mostly the second to fourth postoperative week
+- Usual course: generally not displaced; typical treatment non-surgical
 
 ## Methodology
-- Systematic review of case reports and case series
-- Databases: PubMed, Medline, Cochrane, and others
-- 124 cases compiled from literature
-- Data extracted: demographics, impaction classification, time to fracture, precipitating event, treatment, outcome
-- Qualitative analysis (no meta-analysis due to case-level data)
+- Databases: PubMed/MEDLINE, LILACS, Embase, Scopus
+- 124 published cases analysed; case-level data, no meta-analysis
 
 ## Results
-- **Timing**: Peak at 1–3 weeks postoperatively; nearly all within 4 weeks
-- **Location**: Mandibular angle (virtually all cases)
-- **Gender**: Male predominance
-- **Impaction type**: Horizontal and mesioangular, Class III/C most at risk
-- **Precipitating events**: Normal chewing or minimal trauma in most cases; fracture occurs during routine daily activity
-- **Risk factors**: Deep impaction, large follicular cyst, thin lingual plate, aggressive ostectomy, osteoporosis/osteopenia, prior radiation
-- **Treatment**: ORIF (plates and screws) most common; outcomes generally favorable
-- **Prevention**: Conservative bone removal, avoidance of aggressive levering on thin lingual plate, preoperative CBCT in high-risk cases
+- **Timing**: mostly postoperative weeks 2–4
+- **Patient and tooth**: men over 35; positions II/III and B/C; completely impacted in bone
+- **Fracture and treatment**: generally not displaced; typically managed non-surgically
+- **Risk**: higher with excessive ostectomy and/or local alterations
+- **Prevention**: dietary advice after surgery is part of the authors' message
+
+The abstract gives no fracture-site percentages, trigger events or incidence.
 
 ## Related Papers
 - [[oral-surgery/third-molar/damico-2025-third-molar-surgical-indications-guidelines]] — third molar surgical decision-making and indications
