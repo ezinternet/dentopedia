@@ -24,7 +24,7 @@ In vitro cadaver study (21 human mandibles, 58 implants) comparing osseodensific
 
 OD produced significantly higher insertion torque (34.9 vs 23.6 Ncm, p=0.036) and increased peri-implant bone density on CBCT (p=0.026); IT and ISQ were moderately correlated (ρ=0.527; the abstract does not say this differed by drilling method).
 
-OD yields ~48% more insertion torque and morphologically denser peri-implant bone in cadaveric mandibles; the OD IT value (~35 Ncm) replicates across independent cadaveric designs, suggesting consistent primary stability outcomes.
+OD yields ~48% more [calc] insertion torque and morphologically denser peri-implant bone in cadaveric mandibles; the OD IT value (~35 Ncm) replicates across independent cadaveric designs, suggesting consistent primary stability outcomes.
 
 ## 세줄요약
 
