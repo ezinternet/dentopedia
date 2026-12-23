@@ -20,7 +20,7 @@ relations:
 
 SR+MA (PRISMA 2020, search to September 2025, in vivo human trials only, 555 patients / 685 implants — 343 OD vs 342 standard) with the tightest inclusion criteria to date: counterclockwise OD burs only versus subtractive drilling, explicitly excluding Summers osteotomes and magnetic-mallet densification.
 
-OD raised mean insertion torque (45.75 vs 38.00 N·cm, P<0.001, ~7.75 N·cm difference) and ISQ (random-effects MD 3.24, 95% CI 0.72–5.95, P=0.024); the ISQ gain is statistically significant but clinically modest, and the ~7.75 N·cm torque gain has more clinical relevance by pushing implants into the comfortable immediate-provisionalization range (≥45 N·cm).
+OD raised mean insertion torque (45.75 vs 38.00 N·cm, P<0.001, ~7.75 N·cm [calc] difference) and ISQ (random-effects MD 3.24, 95% CI 0.72–5.95, P=0.024); the ISQ gain is statistically significant but clinically modest, and the ~7.75 N·cm torque gain has more clinical relevance by pushing implants into the comfortable immediate-provisionalization range (≥45 N·cm).
 
 Longitudinal ISQ data were too sparse to assess the stability dip or secondary stability; no survival, MBL, or soft-tissue endpoints — this SR establishes biomechanical surrogate benefits only, and the smaller ISQ effect size (vs earlier reviews that bundled osteotomes) likely reflects the true OD-only effect.
 
@@ -28,7 +28,7 @@ Longitudinal ISQ data were too sparse to assess the stability dip or secondary s
 
 PRISMA 2020 체계적 문헌고찰 + 메타분석 (SR+MA, 검색 2025년 9월까지, 인체 in vivo만, n=555 환자 / 685 임플란트 — 343 OD vs 342 standard): 역대 가장 엄격한 포함기준 — 반시계방향 OD 버만 vs 감산 drilling; Summers 골도자·자기망치 골밀도화 제외.
 
-OD군 삽입 토크 (Insertion Torque) 유의하게 높음(45.75 vs 38.00 N·cm, P<0.001, 약 7.75 N·cm 차이); 임플란트 안정성 지수 (Implant Stability Quotient, ISQ) 무작위효과 평균차 3.24 (95% CI 0.72–5.95, P=0.024) — 통계적 유의이나 임상적으로 작음; 토크 차이가 즉시 임시보철 임계값(≥45 N·cm)에 도달하는 임상적 의미가 더 큼.
+OD군 삽입 토크 (Insertion Torque) 유의하게 높음(45.75 vs 38.00 N·cm, P<0.001, 약 7.75 N·cm [계산] 차이); 임플란트 안정성 지수 (Implant Stability Quotient, ISQ) 무작위효과 평균차 3.24 (95% CI 0.72–5.95, P=0.024) — 통계적 유의이나 임상적으로 작음; 토크 차이가 즉시 임시보철 임계값(≥45 N·cm)에 도달하는 임상적 의미가 더 큼.
 
 종단 ISQ 데이터 부족으로 stability dip·2차 안정성 영향 평가 불가; 생존율·변연골·연조직 결과 없음 — 생역학 대리지표만 확립; 기존 SR보다 작은 ISQ 효과 크기는 osteotome 혼입 제거로 인한 진짜 OD 효과에 더 가까울 가능성.
 
@@ -53,7 +53,7 @@ PRISMA 2020 with English-language search to 11 September 2025 across the standar
 The methodological discipline of excluding Summers osteotome and magnetic-mallet studies is its main improvement over earlier reviews. As a result the effect sizes are *smaller* than Yu 2022 (which pooled OD with osteotome and under-drilling, finding ISQ MD 10.25); the smaller, more precise estimate here is likely closer to the true OD-only effect.
 
 ## Results
-- Insertion torque: OD 45.75 ± 6.55 N·cm | standard 38.00 ± 7.01 N·cm (P < 0.001, ~7.75 N·cm difference).
+- Insertion torque: OD 45.75 ± 6.55 N·cm | standard 38.00 ± 7.01 N·cm (P < 0.001, ~7.75 N·cm [calc] difference).
 - ISQ: random-effects mean difference 3.24 (95% CI 0.72–5.95, P = 0.024).
 - Total: 555 patients, 685 implants (343 OD / 342 standard); 59.2% female where sex reported.
 - Longitudinal ISQ pooling was not feasible due to insufficient comparable data.
@@ -61,7 +61,7 @@ The methodological discipline of excluding Summers osteotome and magnetic-mallet
 
 ## Critical Reading / Living-document Notes
 - The ISQ 95% CI lower bound (0.72) is uncomfortably close to zero — a single excluded outlier or a different subgroup definition could move the conclusion. This is a *statistically* significant but *clinically* small effect.
-- Insertion torque difference of ~7.75 N·cm pushes the OD group from the "borderline acceptable" (≥30 N·cm) range further into the "comfortable for immediate provisionalization" range (≥45 N·cm) — *that* is where the clinical relevance lives, more than the ISQ delta itself.
+- Insertion torque difference of ~7.75 N·cm [calc] pushes the OD group from the "borderline acceptable" (≥30 N·cm) range further into the "comfortable for immediate provisionalization" range (≥45 N·cm) — *that* is where the clinical relevance lives, more than the ISQ delta itself.
 - The exclusion of Summers osteotome from the comparator pool is a real methodological strength but means this SR cannot answer: "Is OD better than the technique I currently use if I currently use osteotome?" — that question still rests on lower-grade direct comparisons (e.g., Slete 2018, Tian 2019).
 - No survival, MBL, or soft-tissue endpoints — clinicians should not infer that the IT/ISQ gain translates 1:1 to outcomes that matter to patients.
 - Industry-linked authorship in many included trials is a recurring confounder across the OD literature. This SR's authors are not (apparently) industry-linked, which is a positive.
