@@ -53,7 +53,7 @@ The discussion synthesizes 11 heterogeneous studies spanning sinus floor elevati
 
 ## Key Contributions
 
-- First SR (per the authors) to specifically synthesize **long-term safety/late-onset complications** of bovine xenografts, rather than short-term volumetric or survival endpoints.
+- Specifically synthesizes **long-term safety/late-onset complications** of bovine xenografts, rather than short-term volumetric or survival endpoints.
 - Applies both **GRADE** (outcome-level certainty) and **ROBINS-I** (study-level risk of bias) frameworks to the same 11-study evidence base, producing a two-axis appraisal rarely seen in prior bovine-xenograft reviews.
 - Integrates evidence across three distinct clinical contexts (sinus augmentation, ARP, ridge augmentation) under one risk-benefit narrative for the same biomaterial class (DBBM), rather than siloing by procedure.
 - Names the "Proteus Phenomenon" (selective publication of early positive findings) as a structural bias explaining why complication data remains sparse relative to efficacy data in the bovine-xenograft literature.
