@@ -33,7 +33,7 @@ source: synthesis
 > - 배경: IAN 감각이상 전체 9.52%(고위험군 14.76%, Thereza-Bussolaro 2026 절대위험률 SR+MA), 영구 손상 <1%, 4–8주 내 96% 자연 회복(Sarikov 2014).
 > - 1단계 영상: 파노라마(OPG) Rood & Shehab 징후 — Othman 2026 DTA SR+MA 기준 유의·안정 징후는 **신경관 편향**(특이도 0.95, LR+ 5.66, 손상확률 ~5%→25%)과 **치근 암화**(DOR 3.92); 백선 단절은 불안정, 나머지 4개는 연관 미입증. 징후는 있을 때 의미, 없을 때 안심 근거 약함(+0.2–2.5%p). 징후 ≥1 → CBCT 고려.
 > - CBCT 효용 단서(2026-11-27): CBCT는 노출 예측 특이도↑(64.4% vs 24.8%, Reia 2021)·술식 변경에 기여하나, RCT MA에서 감각이상 자체는 줄이지 못함(RR 1.23, 0.75–2.02, Del Lhano 2020; Telles-Araújo 2020).
-> - 2단계 CBCT — 신규 고해상도 근거(Thereza-Bussolaro 2026 SR+MA, 18편, GRADE 중-고): ① 피질골 소실(absent cortical bone) OR 9.87 → 절대위험 **15.65%** vs 피질골 정상 0.39%(40배 차이); ② 아령형 신경관(dumbbell-shaped MC) OR 8.25; ③ 설측 위치 OR 3.82 (이전 Li 2022 OR 4.96에서 업데이트). 3가지 동시 → 합산 OR 5.06.
+> - 2단계 CBCT — 신규 고해상도 근거(Thereza-Bussolaro 2026 SR+MA, 18편, GRADE 중-고): ① 피질골 소실(absent cortical bone) OR 9.87 → 절대위험 **15.65%** vs 피질골 정상 0.39%(약 40배 [계산]); ② 아령형 신경관(dumbbell-shaped MC) OR 8.25; ③ 설측 위치 OR 3.82 (이전 Li 2022 OR 4.96에서 업데이트). 3가지 동시 → 합산 OR 5.06.
 > - 위험인자 적층: 나이 >24세(치근 완성으로 신경 근접), 수평 매복, 수련의 시술.
 > - 술식 결정: 피질골 소실·아령형·설측 IAC + 고위험 인자 → 관상절제술(coronectomy) 강적응증; 저위험 → 완전 발치.
 > - 관상절제술 우위(Cervera-Espert 2016 SR+MA): 완전 발치 대비 IAN 감각손실·건성발치창 유의 감소, 동통·감염은 차이 없음.
@@ -302,7 +302,7 @@ Until 2026-11 this subsection rested on a single source: [[oral-surgery/third-mo
 - [[oral-surgery/nerve-injury/sarikov-2014-ian-injury-third-molar-review]] — IAN 손상 유병률·위험인자·회복률 (JOMR 2014)
 - [[oral-surgery/nerve-injury/li-2022-ian-position-nerve-injury-sr-ma]] — IAC 위치(설측 vs 협측) SR+MA; OR 4.96 (Healthcare 2022) *(설측 OR은 Thereza-Bussolaro 2026으로 업데이트됨)*
 - [[oral-surgery/nerve-injury/thereza-bussolaro-2026-cbct-ian-predictive-factors-sr-ma]] — CBCT 8대 예측인자 OR — 피질골 소실 OR 9.87, 아령형 OR 8.25, 설측 OR 3.82 (JADA 2026, 18편, GRADE 중-고)
-- [[oral-surgery/nerve-injury/thereza-bussolaro-2026-ian-risk-cbct-at-risk-sr-ma]] — CBCT별 절대위험률: 전체 9.52%, 피질골 소실 15.65% vs 정상 0.39%(40배 차이) (JOMS 2026, 11편)
+- [[oral-surgery/nerve-injury/thereza-bussolaro-2026-ian-risk-cbct-at-risk-sr-ma]] — CBCT별 절대위험률: 전체 9.52%, 피질골 소실 15.65% vs 정상 0.39%(약 40배 [계산]) (JOMS 2026, 11편)
 - [[oral-surgery/third-molar/cervera-espert-2016-coronectomy-mandibular-third-molar-sr]] — 관상절제술 SR+MA; IAN↓·건성발치창↓ (Med Oral 2016)
 - [[oral-surgery/third-molar/povoa-2021-coronectomy-inferior-alveolar-nerve-sr]] — 관상절제술 2,176례 SR; IAN 0.59% (Healthcare 2021)
 - [[oral-surgery/third-molar/damico-2025-third-molar-surgical-indications-guidelines]] — NICE·AAOMS 가이드라인 검토 (Eng Proc 2025)
