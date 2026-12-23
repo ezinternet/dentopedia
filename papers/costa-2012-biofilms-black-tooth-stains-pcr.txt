@@ -1,0 +1,15 @@
+TITLE: Biofilms of Black Tooth Stains: PCR Analysis Reveals Presence of Streptococcus mutans
+AUTHORS: COSTA Marília Teixeira, DORTA Miriam Leandro, RIBEIRO-DIAS Fátima, PIMENTA Fabiana Cristina
+JOURNAL: Brazilian dental journal
+ID[pmcid]: PMC9121365
+ID[pmcid-ver]: PMC9121365.1
+ID[pmcaid]: 9121365
+ID[pmcaiid]: 9121365
+ID[manuscript-id]: NIHMS1802727
+ID[pmid]: 23306233
+ID[doi]: 10.1590/s0103-64402012000500014
+ID[manuscript-id-alternative]: NIHMS1802727
+ID[manuscript-id-alternative]: HHSPA1802727
+
+## ABSTRACT
+This study investigated the presence of the black-pigmented bacteria Prevotella nigrescens and Prevotella intermedia, the non-black-pigmented bacteria Actinomyces spp and particularly the cariogenic pathogen Streptococcus mutans in the dental biofilms of patients with or without black extrinsic tooth stains, using the multiplex polymerase chain reaction (PCR) technique. Analysis of the dental biofilms of patients with (n=26) or without (n=26) black tooth stains was performed using duplex PCR for the 16S ribosomal RNA gene (P. nigrescens, P. intermedia, Actinomyces spp) and glucosyltransferase-I gene for S. mutans. P. nigrescens and S. mutans were the most frequent bacteria detected in both groups. The least frequently detected were P. intermedia and Actinomyces spp. The similar bacterial composition of dental biofilms of black tooth stains and healthy tooth surfaces indicates that black tooth stains are not free of cariogenic bacteria.
