@@ -46,7 +46,7 @@ The authors explicitly state that the null hypothesis of no difference was **acc
 
 ## Key Contributions
 
-- **First split-mouth histological comparison of *pure sintered* NHA against ABB** in lateral sinus augmentation — previous nanocrystalline-HA evidence used HA embedded in a porous silica-gel matrix, a different material construct.
+- **Split-mouth histological comparison of *pure sintered* NHA against ABB** in lateral sinus augmentation — previous nanocrystalline-HA evidence used HA embedded in a porous silica-gel matrix, a different material construct.
 - Within-patient control removes inter-individual healing variability, the dominant confounder in between-patient graft comparisons.
 - Pairs a histological endpoint (6-month histomorphometry) with a clinical endpoint (implant survival after 12 months of loading) in the same cohort — a combination most sinus histology studies lack.
 - Reports a **powered null result** (24 sinuses/group for effect size 0.6, α = 0.05, power 80%) rather than a superiority claim — the correct evidential shape for the alloplast-vs-xenograft question.
