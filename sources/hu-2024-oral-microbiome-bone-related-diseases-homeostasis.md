@@ -45,7 +45,7 @@ Diagnostic applications of microbiome profiling and therapeutic microbiome modul
 ## 2. Key Contributions
 
 - Introduces "homeostatic medicine" framework for understanding oral-systemic bone relationships.
-- Provides the most detailed coverage of oral microbiome → osteoporosis and osteomyelitis pathways.
+- Provides detailed coverage of oral microbiome → osteoporosis and osteomyelitis pathways.
 - Identifies oral microbiome transplantation as a novel treatment strategy (analogous to FMT for gut).
 - Covers all four major bone-related systemic diseases in one synthesis.
 
