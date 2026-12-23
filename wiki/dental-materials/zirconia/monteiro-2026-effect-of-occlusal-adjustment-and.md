@@ -22,7 +22,7 @@ text_filename: monteiro-2026-effect-of-occlusal-adjustment-and.txt
 > - 4종 단일구조 지르코니아(3Y-TZP: Lava Plus·Cercon hT; 5Y-PSZ: Prettau 4 Anterior·Cercon xT)를 유약 처리 vs 교합조정+연마(GAP) 조건으로 비교
 > - 투명도 (Translucency Parameter, TP): 연마 후 모든 군에서 유약 처리와 통계적으로 유의한 차이 없이 유지(임상적으로 허용 가능)
 > - 접촉각: GAP 조건에서 모든 군 유의하게 증가(소수성↑) — 유약 처리가 소수성 더 낮아 생물막 위험 더 적음
-> - 굴곡강도 (Flexural Strength): 소재에 따라 결과 상이 — Cercon hT 576→856 MPa(+48%), Lava Plus 578→229 MPa(감소), PA·xT 보존
+> - 굴곡강도 (Flexural Strength): 소재에 따라 결과 상이 — Cercon hT 576→856 MPa(+48% [계산]), Lava Plus 578→229 MPa(감소), PA·xT 보존
 > - Cercon hT 강도 증가 원인: 3Y-TZP의 마르텐사이트 변태(Martensitic Transformation)로 압축응력 형성 → 결함 전파 억제
 > - Lava Plus 강도 감소 원인: 연마 중 도입된 표면 결함이 압축응력 구역보다 커 강도 저하
 > - 임상 takeaway: 4종 중 3종(PA·hT·xT)은 구내 연마로 재유약 처리 대체 가능 → 같은 날 합착 가능, 기공소 재내원 불필요
@@ -32,11 +32,11 @@ text_filename: monteiro-2026-effect-of-occlusal-adjustment-and.txt
 
 ## Three-line Summary (EN)
 
-This in-vitro study compared glazed versus polished-after-occlusal-adjustment (GAP) surface conditions across four monolithic zirconia types (two 3Y-TZP: Lava Plus, Cercon hT; two 5Y-PSZ: Prettau 4 Anterior, Cercon xT) for translucency parameter (TP), contact angle, and biaxial flexural strength (n = 10/group, piston-on-three-balls). Polishing maintained TP for all materials (no statistically significant difference from glazed), increased contact angle (reduced wettability) universally, and produced material-specific flexural outcomes: Cercon hT increased ~48% (576→856 MPa), Lava Plus decreased (578→229 MPa), while Prettau 4 Anterior and Cercon xT preserved strength. Intraoral polishing after occlusal adjustment is clinically viable for three of four materials tested, eliminating laboratory reglazing in most cases.
+This in-vitro study compared glazed versus polished-after-occlusal-adjustment (GAP) surface conditions across four monolithic zirconia types (two 3Y-TZP: Lava Plus, Cercon hT; two 5Y-PSZ: Prettau 4 Anterior, Cercon xT) for translucency parameter (TP), contact angle, and biaxial flexural strength (n = 10/group, piston-on-three-balls). Polishing maintained TP for all materials (no statistically significant difference from glazed), increased contact angle (reduced wettability) universally, and produced material-specific flexural outcomes: Cercon hT increased ~48% [calc] (576→856 MPa), Lava Plus decreased (578→229 MPa), while Prettau 4 Anterior and Cercon xT preserved strength. Intraoral polishing after occlusal adjustment is clinically viable for three of four materials tested, eliminating laboratory reglazing in most cases.
 
 ## 세줄요약 (KO)
 
-4종 단일구조 지르코니아(3Y-TZP 2종·5Y-PSZ 2종)를 유약 처리 상태와 교합조정 후 연마 (Glazed + Adjustment + Polishing, GAP) 상태로 비교하여 투명도 (Translucency Parameter, TP), 접촉각, 굴곡강도 (Flexural Strength)를 평가한 체외 실험이다. 연마 후 TP는 모든 군에서 유약 처리와 통계적으로 유의한 차이 없이 유지되었고, 접촉각은 모든 군에서 증가(소수성↑)하였으며, 굴곡강도는 Cercon hT에서 약 48% 상승(576→856 MPa), Lava Plus에서 감소(578→229 MPa), Prettau 4 Anterior와 Cercon xT에서 보존되었다. 임상적으로 대부분의 단일구조 지르코니아 수복물은 재유약 처리 없이 구내 연마로 충분하며, 같은 날 합착이 가능하다.
+4종 단일구조 지르코니아(3Y-TZP 2종·5Y-PSZ 2종)를 유약 처리 상태와 교합조정 후 연마 (Glazed + Adjustment + Polishing, GAP) 상태로 비교하여 투명도 (Translucency Parameter, TP), 접촉각, 굴곡강도 (Flexural Strength)를 평가한 체외 실험이다. 연마 후 TP는 모든 군에서 유약 처리와 통계적으로 유의한 차이 없이 유지되었고, 접촉각은 모든 군에서 증가(소수성↑)하였으며, 굴곡강도는 Cercon hT에서 약 48% [계산] 상승(576→856 MPa), Lava Plus에서 감소(578→229 MPa), Prettau 4 Anterior와 Cercon xT에서 보존되었다. 임상적으로 대부분의 단일구조 지르코니아 수복물은 재유약 처리 없이 구내 연마로 충분하며, 같은 날 합착이 가능하다.
 
 ## Summary
 
@@ -104,7 +104,7 @@ This study directly addresses the clinical question of whether to reglaze or int
 |---|---|---|---|
 | PA (5Y-PSZ) | 410.4 | 333.1 | Preserved (ns) |
 | LP (3Y-TZP) | 577.5 | 228.8 | Decreased ↓ |
-| hT (3Y-TZP) | 576.5 | 856.0 | Increased ↑ (+48%) |
+| hT (3Y-TZP) | 576.5 | 856.0 | Increased ↑ (+48% [calc]) |
 | xT (5Y-PSZ) | 384.5 | 287.1 | Preserved (ns) |
 
 - Interaction material × surface condition p < 0.001
