@@ -107,7 +107,7 @@ Clinical error patterns to avoid: placing UHTZ in posterior high-load sites; "zi
 | Endocrown (post-endo) | **3Y-TZP** 또는 4Y-PSZ | LDS | thickness 충분 시 long-term 우수 |
 
 **오판 패턴**:
-- "투명도 좋아 보이는 UHTZ 를 전체 부위에 사용" — UHTZ 굴곡강도 300-500 MPa. 후방부 stress 에서 파절 위험. [확인]
+- "투명도 좋아 보이는 UHTZ 를 전체 부위에 사용" — UHTZ 는 5Y 수준 강도(3Y의 약 절반)이고, 원문이 제시한 용도는 인레이·온레이·비니어 (Ban 2023). [확인]
 - "지르코니아 = 강하니까 grade 무관" — grade 별 강도 차이 (Hergeröder 2022). 적응증과 grade 매칭이 필수.
 
 ### 축 3 — Thickness-Failure Threshold
