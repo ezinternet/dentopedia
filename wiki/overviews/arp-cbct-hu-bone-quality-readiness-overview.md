@@ -158,7 +158,7 @@ The reframing: after xenograft ARP, CBCT is a **space and anatomy** tool, not a 
 |---|---|---|
 | Is CBCT HU reliable after Bio-Oss ARP? | ❌ No — quality unreliable | Abdulkarim 2021 (retrospective, n=38 xenograft sites) |
 | Is CBCT HU reliable after FDBA ARP? | ✅ Moderate (r≈0.40 with ISQ) | Ivanova 2020 (prospective, n=30, 4 months) |
-| Is CBCT HU reliable after PRF ARP? | ✅ Likely yes (no residual particles) | Ivanova 2020 (FDBA/PRF combined) |
+| Is CBCT HU reliable after PRF ARP? | ⚠️ Plausible, not shown separately | Ivanova 2020 (FDBA/PRF combined; abstract only) |
 | What is the best readiness gate for xenograft ARP? | ISQ at placement; morphology (BCD/BCA) pre-ARP | Abdulkarim 2021; Gan 2023 |
 | What Misch type should be expected at ARP sites? | D3 (75%) or D4 (25%) | Ko 2024 (n=30, DBBM-C) |
 | Does low initial ISQ at ARP sites predict failure? | No — 2° stability compensates by 10 weeks | Ko 2024 |
