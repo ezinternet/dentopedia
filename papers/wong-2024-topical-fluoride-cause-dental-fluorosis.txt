@@ -1,54 +1,15 @@
-Topical fluoride as a cause of dental fluorosis in children
-
-Cochrane Database of Systematic Reviews 2024 (pub3)
+TITLE: Topical fluoride as a cause of dental fluorosis in children.
+AUTHORS: Wong May Chun Mei, Zhang Rui, Luo Bella Weijia, Glenny Anne-Marie, Worthington Helen V, Lo Edward Chin Man
+JOURNAL: The Cochrane database of systematic reviews 2024;6(6):CD007693
+PMID: 38899538
+PMCID: PMC11187792
 DOI: 10.1002/14651858.CD007693.pub3
-PMID: 38899538 | PMC: PMC11187792
 
-AUTHORS: Wong et al.
-Evidence current to: 28 July 2022
-(Update of review first published 2010)
-
-BACKGROUND
-Topical fluoride use has become increasingly common. Excessive fluoride consumption from topical fluorides (toothpaste, mouth rinses, gels, varnishes) in young children could lead to dental fluorosis in permanent teeth. The critical period for fluorosis risk is during permanent tooth mineralization in early childhood.
-
-OBJECTIVES
-To describe the relationship between use of topical fluorides in young children and risk of developing dental fluorosis in permanent teeth.
-
-ELIGIBILITY CRITERIA
-RCTs, quasi-RCTs, cohort studies, case-control studies, cross-sectional surveys comparing fluoride toothpaste/rinses/gels/foams/paint-on solutions/varnishes to different fluoride therapy, placebo, or no intervention. Target population: children under 6 years of age upon topical fluoride introduction.
-
-INCLUDED STUDIES
-43 studies:
-- 3 RCTs
-- 4 cohort studies
-- 10 case-control studies
-- 26 cross-sectional surveys
-
-Risk of bias: 3 RCTs, 1 cohort, 1 case-control, 6 cross-sectional had "some concerns"; remaining observational studies at HIGH risk of bias.
-
-PRIMARY OUTCOME: Percentage prevalence of fluorosis in permanent teeth
-
-COMPARISONS AND RESULTS
-
-1. Age at start of toothbrushing with fluoride toothpaste
-- Starting ≤12 months vs >12 months: RR 0.98 (95% CI 0.81–1.18); 2 cohort studies, 260 children; VERY LOW certainty
-- Starting before vs after 24 months: RR 0.83 (95% CI 0.61–1.13); 1 cohort, 2 cross-sectional; VERY LOW certainty
-- Starting before vs after 4 years: OR 1.60 (95% CI 0.77–3.35); 1 cross-sectional; VERY LOW certainty
-
-2. Frequency of toothbrushing with fluoride toothpaste
-- Brushing <2x/day vs ≥2x/day: 2 case-control studies, 258 children; VERY LOW certainty
-- Evidence very uncertain regarding association with fluorosis
-
-3. Amount of toothpaste used
-- Using >pea-sized amount: some association with fluorosis in some studies, but evidence very uncertain; VERY LOW certainty
-
-4. Fluoride concentration of toothpaste
-- Higher vs lower concentration: studies suggest possible dose-response, but evidence very uncertain
-
-5. Other topical fluorides (varnish, gels, mouth rinses)
-- Very limited and uncertain evidence regarding fluorosis risk
-
-OVERALL CERTAINTY: Very low throughout — the evidence is very uncertain for all comparisons and outcomes.
-
-AUTHORS' CONCLUSIONS
-The evidence regarding the relationship between topical fluoride use in young children and dental fluorosis is very uncertain. We cannot draw firm conclusions about which practices increase or decrease fluorosis risk. The uncertain evidence means practitioners must balance fluoride's caries-preventing benefits against potential fluorosis risk, particularly during early childhood.
+## ABSTRACT
+BACKGROUND: This is an update of a review first published in 2010. Use of topical fluoride has become more common over time. Excessive fluoride consumption from topical fluorides in young children could potentially lead to dental fluorosis in permanent teeth.
+OBJECTIVES: To describe the relationship between the use of topical fluorides in young children and the risk of developing dental fluorosis in permanent teeth.
+SEARCH METHODS: We carried out electronic searches of the Cochrane Oral Health Trials Register, CENTRAL, MEDLINE, Embase, three other databases, and two trials registers. We searched the reference lists of relevant articles. The latest search date was 28 July 2022.
+SELECTION CRITERIA: We included randomized controlled trials (RCTs), quasi-RCTs, cohort studies, case-control studies, and cross-sectional surveys comparing fluoride toothpaste, mouth rinses, gels, foams, paint-on solutions, and varnishes to a different fluoride therapy, placebo, or no intervention. Upon the introduction of topical fluorides, the target population was children under six years of age.
+DATA COLLECTION AND ANALYSIS: We used standard methodological procedures expected by Cochrane and used GRADE to assess the certainty of the evidence. The primary outcome measure was the percentage prevalence of fluorosis in the permanent teeth. Two authors extracted data from all included studies. In cases where both adjusted and unadjusted risk ratios or odds ratios were reported, we used the adjusted value in the meta-analysis.
+MAIN RESULTS: We included 43 studies: three RCTs, four cohort studies, 10 case-control studies, and 26 cross-sectional surveys. We judged all three RCTs, one cohort study, one case-control study, and six cross-sectional studies to have some concerns for risk of bias. We judged all other observational studies to be at high risk of bias. We grouped the studies into five comparisons. Comparison 1. Age at which children started toothbrushing with fluoride toothpaste Two cohort studies (260 children) provided very uncertain evidence regarding the association between children starting to use fluoride toothpaste for brushing at or before 12 months versus after 12 months and the development of fluorosis (risk ratio (RR) 0.98, 95% confidence interval (CI) 0.81 to 1.18; very low-certainty evidence). Similarly, evidence from one cohort study (3939 children) and two cross-sectional studies (1484 children) provided very uncertain evidence regarding the association between children starting to use fluoride toothpaste for brushing before or after the age of 24 months (RR 0.83, 95% CI 0.61 to 1.13; very low-certainty evidence) or before or after four years (odds ratio (OR) 1.60, 95% CI 0.77 to 3.35; very low-certainty evidence), respectively. Comparison 2. Frequency of toothbrushing with fluoride toothpaste Two case-control studies (258 children) provided very uncertain evidence regarding the association between children brushing less than twice per day versus twice or more per day and the development of fluorosis (OR 1.63, 95% CI 0.81 to 3.28; very low-certainty evidence). Two cross-sectional surveys (1693 children) demonstrated that brushing less than once per day versus once or more per day may be associated with a decrease in the development of fluorosis in children (OR 0.62, 95% CI 0.53 to 0.74; low-certainty evidence). Comparison 3. Amount of fluoride toothpaste used for toothbrushing Two case-control studies (258 children) provided very uncertain evidence regarding the association between children using less than half a brush of toothpaste, versus half or more of the brush, and the development of fluorosis (OR 0.77, 95% CI 0.41 to 1.46; very low-certainty evidence). The evidence from cross-sectional surveys was also very uncertain (OR 0.92, 95% CI 0.66 to 1.28; 3 studies, 2037 children; very low-certainty evidence). Comparison 4. Fluoride concentration in toothpaste There was evidence from two RCTs (1968 children) that lower fluoride concentration in the toothpaste used by children under six years of age likely reduces the risk of developing fluorosis: 550 parts per million (ppm) fluoride versus 1000 ppm (RR 0.75, 95% CI 0.57 to 0.99; moderate-certainty evidence); 440 ppm fluoride versus 1450 ppm (RR 0.72, 95% CI 0.58 to 0.89; moderate-certainty evidence). The age at which the toothbrushing commenced was 24 months and 12 months, respectively. Two case-control studies (258 children) provided very uncertain evidence regarding the association between fluoride concentrations under 1000 ppm, versus concentrations of 1000 ppm or above, and the development of fluorosis (OR 0.89, 95% CI 0.52 to 1.52; very low-certainty evidence). Comparison 5. Age at which topical fluoride varnish was applied There was evidence from one RCT (123 children) that there may be little to no difference between a fluoride varnish application before four years, versus no application, and the development of fluorosis (RR 0.77, 95% CI 0.45 to 1.31; low-certainty evidence). There was low-certainty evidence from two cross-sectional surveys (982 children) that the application of topical fluoride varnish before four years of age may be associated with the development of fluorosis in children (OR 2.18, 95% CI 1.46 to 3.25).
+AUTHORS' CONCLUSIONS: Most evidence identified mild fluorosis as a potential adverse outcome of using topical fluoride at an early age. There is low- to very low-certainty and inconclusive evidence on the risk of having fluorosis in permanent teeth for: when a child starts receiving topical fluoride varnish application; toothbrushing with fluoride toothpaste; the amount of toothpaste used by the child; and the frequency of toothbrushing. Moderate-certainty evidence from RCTs showed that children who brushed with 1000 ppm or more fluoride toothpaste from one to two years of age until five to six years of age probably had an increased chance of developing dental fluorosis in permanent teeth. It is unethical to propose new RCTs to assess the development of dental fluorosis. However, future RCTs focusing on dental caries prevention could record children's exposure to topical fluoride sources in early life and evaluate the dental fluorosis in their permanent teeth as a long-term outcome. In the absence of these studies and methods, further research in this area will come from observational studies. Attention needs to be given to the choice of study design, bearing in mind that prospective controlled studies will be less susceptible to bias than retrospective and uncontrolled studies.
