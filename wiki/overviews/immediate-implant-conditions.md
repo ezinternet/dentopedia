@@ -247,7 +247,7 @@ LLM-Wiki `immediate-implant/` 24편 합성. SR+MA 4편 · SR 2편 · RCT 4편 ·
 | 임상 결정 | 강한 결론 (sr+ma·sr·rct) | 보조 (narrative·prospective) | 미해결 |
 |---|---|---|---|
 | 적응증 핵심 위험 3대 | 협측벽 ≤1mm·임플란트 협측 위치·얇은 생체형 (Chen 2009 ITI) | CBCT 사전 평가 필수 (Chappuis 2017) | 두꺼운 협측벽 정량 cutoff |
-| 협측 gap 충전 | gap ≥3mm 이식 시 흡수 유의 감소 (Sanz 2017 RCT) | 자가골 vs 이종골 동등 (Stagnaro 2022 RCT) | gap <2mm 결정 |
+| 협측 gap 충전 | 간극 이식 시 수평 흡수 유의 감소 (Sanz 2017 RCT; 임계값 미보고) | 자가골 vs 이종골 동등 (Stagnaro 2022 RCT) | gap <2mm 결정 |
 | 즉시 임시치관 | 순측 중앙 퇴축 0.87 mm 적음, 생존 유의차 없음 (Pitman 2022 SR+MA) | 환자 만족 100% (Kan 2003) | 비기능부하 기준 정량화 |
 | 연조직 이식 | 복합 이식 PES 최고 (Rondone 2024 SR+MA) | CTG·콜라겐 매트릭스 동등 미확정 | 재료 비교 RCT |
 | 소켓 실드 | 협측 골 −0.5mm 우위 but 합병증 9.5–17% (Gharpure 2022, Ogawa 2022) | 장기 예측성 불명확 | 임상 표준화 |
