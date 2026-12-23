@@ -1666,3 +1666,36 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-12-23 | brizuela-velasco-2015-insertion-torque-isq-micromobility | source-data-issue | Source-fidelity check: 150 µm corresponds to 11.57 N·cm, so no minimum torque follows |
 | 2026-12-23 | ravindran-2010-flapless-implant-surgery-soft-tissue | source-data-issue | Source-fidelity check: papilla index already differed at baseline |
 | 2026-12-23 | simasetha-2021-surface-treatment-lithium-disilicate-bond-strength | source-data-issue | Source-fidelity check: only one of three silanes alone equalled control; group values corrected |
+| 2026-12-23 | nemcovsky-2002-buccal-dehiscence-immediate-delayed-late-maxillary-implant | source-data-issue | Source-fidelity check: "independently predicted" replaced by "associated" (no multivariable analysis) |
+| 2026-12-23 | nemati-2023-membrane-perforation-risk-lateral-sinus | source-data-issue | Source-fidelity check: HR 68.09 lies outside its printed CI; "strongest predictor" softened because CIs overlap |
+| 2026-12-23 | pjetursson-2026-metal-ceramic-all-ceramic-crowns-survival-sr-ma | source-data-issue | Source-fidelity check: monolithic design as "key driver regardless of material" was not the paper's claim |
+| 2026-12-23 | kucukkurt-2025-maxillary-sinus-pathologies-cbct-prevalence | source-data-issue | Source-fidelity check: 68%/47% replaced by 54.8% of patients and 39.5% of sinuses; periodontal disease and regression ORs not reported |
+| 2026-12-23 | matsuura-2024-beyond-microroughness-osteoblast-implant-surfaces | source-data-issue | Source-fidelity check: BIC 45-65% replaced by 45% ± 16% or 50-75% |
+| 2026-12-23 | choi-2015-statistical-validity-insadol-clinical-effectiveness | source-data-issue | Source-fidelity check: low-cost/low-risk framing not from the paper |
+| 2026-12-23 | kaur-2019-evaluation-mandibular-anterior-nutrient | source-data-issue | Source-fidelity check: kappa values not in held text; replaced by the reported statement |
+| 2026-12-23 | schropp-2003-bone-healing-soft-tissue | source-data-issue | Source-fidelity check: 50% and two-thirds figures marked as not verifiable (abstract only held) |
+| 2026-12-23 | martu-2022-odontogenic-sinusitis-diagnosis-treatment-narrative-review | source-data-issue | Source-fidelity check: FESS 96.5% and "67% vs 14%" not in the review; replaced by its own cited figures |
+| 2026-12-23 | durrani-2025-socket-shield-conventional-maxillary-rct | source-data-issue | Source-fidelity check: "longest reported" and "clinically relevant" claims removed |
+| 2026-12-23 | aydin-2026-torque-accuracy-spring-style-dental-torque | source-data-issue | Source-fidelity check: Korean summary said mean; the paper reports the median deviation |
+| 2026-12-23 | lages-2018-isq-insertion-torque-correlation-sr | source-data-issue | Source-fidelity check: r=0.366 is a Spearman coefficient, not a pooled Pearson r |
+| 2026-12-23 | uritu-2025-vasoconstrictor-dental-anesthesia-pregnancy-sr | source-data-issue | Source-fidelity check: "max 2 cartridges" replaced by max 0.04 mg epinephrine; left lateral tilt |
+| 2026-12-23 | shiboski-2016-acr-eular-sjogren-classification-criteria | source-data-issue | Source-fidelity check: sensitivity/specificity 96%/95% with CIs; cohort sizes corrected |
+| 2026-12-23 | barraclough-2011-hazard-ratios-clinicians-biostatistics-primer | source-data-issue | Source-fidelity check: stratified/milestone/RMST advice not in the paper; HR 1.5-3.0 labelled as wiki application |
+| 2026-12-23 | brochado-martins-2025-cbct-outcomes-endodontic-treatment-retreatment | source-data-issue | Source-fidelity check: the similarity was loose CBCT vs loose periapical criteria; "reserve" advice softened |
+| 2026-12-23 | mckenna-2022-autogenous-bone-graft-site-implant-survival | source-data-issue | Source-fidelity check: 24-month 98.2% holds only after excluding one study (76.3% before) |
+| 2026-12-23 | anitua-2021-mucous-cysts-pseudocysts-implants-sr | source-data-issue | Source-fidelity check: study counts, follow-up and failures added (19 studies, 233 implants, 2 failures) |
+| 2026-12-23 | oliva-2023-socket-shield-buccal-bone-preservation-sr | source-data-issue | Source-fidelity check: wrong DOI corrected |
+| 2026-12-23 | marenzi-2026-torque-limiting-devices-accuracy-manufacturers | source-data-issue | Source-fidelity check: 25 Ncm is a bench result, not a clinical threshold |
+| 2026-12-23 | ijoms-2023-arthrocentesis-conservative-tmd-sr-ma | source-data-issue | Source-fidelity check: DOI and authors corrected; databases, GRADE and adverse-event claims removed; pain result borderline |
+| 2026-12-23 | gulmez-2025-impact-of-sintering-speed-and | source-data-issue | Source-fidelity check: 508-568 corrected to 508-569 MPa |
+| 2026-12-23 | raghavan-2025-bone-density-implant-dentistry-review | source-data-issue | Source-fidelity check: HU cut-offs, undersized drilling and osseodensification are not in the paper |
+| 2026-12-23 | barbosa-2021-narrow-implants-one-two-piece-fea | source-data-issue | Source-fidelity check: two-piece cortical stress was lowest, not highest; all groups exceeded limits under angled load |
+| 2026-12-23 | jang-2026-vital-pulp-therapy-busan | source-data-issue | Source-fidelity check: working length is 2-3 mm below the canal orifice, not short of the apex |
+| 2026-12-23 | sayed-2024-the-impact-of-repeated-steam | source-data-issue | Source-fidelity check: "standard ≤5 cycles" is not the authors' advice |
+| 2026-12-23 | almeida-2017-dental-implants-sjogren-syndrome-sr | source-data-issue | Source-fidelity check: 93.7% figure not in the paper |
+| 2026-12-23 | daneshkazemi-2013-clearfil-se-bond-mechanical-thermal | source-data-issue | Source-fidelity check: 6 groups corrected to 7 |
+| 2026-12-23 | regueira-iglesias-2024-salivary-microbiome-periodontitis-diagnostic | source-data-issue | Source-fidelity check: 16 to 200 ASV is about 12-fold, not 3-fold |
+| 2026-12-23 | malament-2021-lithium-disilicate-partial-coverage-109year | source-data-issue | Source-fidelity check: "no debonding" not stated; failures were fracture or large chip, all molars |
+| 2026-12-23 | ali-eldin-2026-giomer-hvgic-class-ii-primary-molars-rct | source-data-issue | Source-fidelity check: giomer was also better on fracture/retention and marginal adaptation at 3 months |
+| 2026-12-23 | giok-2026-factors-implant-failure-umbrella-review | source-data-issue | Source-fidelity check: 25 articles describing 35 associations, not 25 meta-analyses |
+| 2026-12-23 | catella-lawson-2001-cyclooxygenase-inhibitors-aspirin-nejm | source-data-issue | Source-fidelity check: aspirin-first protects only with a single daily ibuprofen dose |
