@@ -15,7 +15,7 @@ source_collection: external
 
 연관성 SR+MA (Healthcare 2022): 11편 포함; 설측(Lingual)
 
-위치가 협측(Buccal) 대비 신경 손상 위험 유의하게 높음.
+위치가 협측(Buccal) 대비 신경 손상 위험 유의하게 높음 (OR 4.96, 95% CI 2.11–11.62, p=0.0002, I²=65%).
 
 ## 세줄요약
 
@@ -23,7 +23,7 @@ source_collection: external
 
 연관성 SR+MA (Healthcare 2022): 11편 포함; 설측(Lingual)
 
-위치가 협측(Buccal) 대비 신경 손상 위험 유의하게 높음.
+위치가 협측(Buccal) 대비 신경 손상 위험 유의하게 높음 (OR 4.96, 95% CI 2.11–11.62, p=0.0002, I²=65%).
 
 ## 1. Document Information
 - **Journal**: Healthcare 2022, 10, 1782
@@ -34,7 +34,7 @@ source_collection: external
 ## 2. Key Contributions
 - Compared IAN injury rates between buccal vs lingual position of inferior alveolar canal (IAC) relative to lower third molar (LM3)
 - Searched PubMed, Cochrane CENTRAL, Web of Science, Journals@Ovid (2009–2021); 1,063 articles screened; 11 studies included
-- Meta-analysis (Review Manager, Cochrane): lingual IAC position significantly associated with higher IAN injury rate
+- Meta-analysis (Review Manager, Cochrane): lingual IAC position significantly associated with higher IAN injury rate (OR 4.96, 95% CI 2.11–11.62, p=0.0002, I²=65%)
 - Provides quantitative basis for pre-surgical risk assessment using CBCT/OPG to determine canal position
 
 ## 3. Methodology
