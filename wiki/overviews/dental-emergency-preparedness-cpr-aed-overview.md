@@ -55,7 +55,7 @@ The evidence base supports a three-pillar preparedness model: (1) simulation-bas
 | [[yoshimine-2025-monitor-feedback-versus-instructor-feedback]] | **RCT** | 34 | 모니터→CC 깊이↑; 교관→CC 속도↑; 하이브리드 필요 | **rct** |
 | [[cangul-2026-knowledge-attitudes-clinical-preparedness-dentists]] | Cross-sectional | 300 | 지식 중앙값 11/16; 역량감 40%; 아나필락시스·HT 위기에 격차 | cross-sectional |
 | [[olus-2026-code-blue-awareness-dental-students]] | Cross-sectional | 186 | 코드블루 인지 70.4%; VVS 잘못 분류 70.5% | cross-sectional |
-| [[aquino-2026-perceived-confidence-managing-medical-emergencies]] | Cross-sectional | 100 | 미준비 82%; EI→진단 준비도 예측(p=0.04) | cross-sectional |
+| [[aquino-2026-perceived-confidence-managing-medical-emergencies]] | Cross-sectional | 100 | 미준비 82%; EI–진단 준비도 연관(p=0.04, 단변량) | cross-sectional |
 | [[gazal-2026-risk-factors-adverse-events-tooth-extraction]] | Narrative review | — | HbA1c<9%, INR≤3.5, BP<180/110 발치 임계값 | narrative-review |
 
 ## Clinical Decision Points
