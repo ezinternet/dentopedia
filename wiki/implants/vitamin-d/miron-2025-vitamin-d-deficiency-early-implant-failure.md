@@ -23,7 +23,7 @@ relations:
 
 ## Three-line Summary
 
-Systematic review (43 studies = 16 animal + 27 human, search to May 2025) — the largest synthesis to date on vitamin D status and dental implant osseointegration, covering both supplementation and surface-coating intervention designs.
+Systematic review (43 studies = 16 animal + 27 human, search to May 2025) on vitamin D status and dental implant osseointegration, covering both supplementation and surface-coating intervention designs.
 
 Vitamin D deficiency is associated with up to a fourfold increase in early implant failures; pre-surgical supplementation improved BIC and osseointegration outcomes in 22 of 27 human studies, including high-risk diabetic patients.
 
@@ -43,7 +43,7 @@ This systematic review (Periodontology 2000, Miron et al. 2025) examined the rel
 
 ## Key Contributions
 
-- Largest synthesis to date in the vitamin D–osseointegration subdomain (43 studies from 151 screened).
+- Synthesis of the vitamin D–osseointegration subdomain (43 studies from 151 screened).
 - Quantifies the deficiency risk: up to fourfold increase in early implant failures.
 - Establishes supplementation as a modifiable pre-operative intervention that improves osseointegration, BIC, and peri-implant bone preservation — even in diabetics.
 - Concordant signal across both animal (13/16 positive) and human (22/27 supportive) evidence.
