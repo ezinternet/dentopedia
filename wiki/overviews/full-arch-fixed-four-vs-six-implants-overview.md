@@ -72,7 +72,7 @@ tags: [full-arch, all-on-four, all-on-six, fixed-complete-denture, implant-numbe
 
 > [!summary] 한국어 핵심요약
 > - **갱신 2026-11-30 (합의 축 문구 정정)**: GCCG Group 1 원 보고서([[implants/full-arch/donos-2026-global-consensus-edentulous-maxilla-group1]])를 인제스트해 보니 WG1_Rec4 원문은 **"최소 4개, 6개 제안(we suggest 6)"**(79% 합의, 근거 일치)이고 "5–6개 선호"가 아니다 — 기존 문구는 Schwarz 총괄 지침 위키 페이지의 의역이었다. 같은 방식으로 WG4_Rec10(원문: 금속-도재 또는 밀링 바+지르코니아, 모놀리식은 캔틸레버 최소 시 조건부)·WG4_Rec12(이상기능 시 '특히' 교합장치, 근거 평가 불가)·WG1_Rec6–8(초기고정 등 조건부 '제안')도 원 보고서 문구로 정정. 결정 규칙의 기본값도 **"해부학이 허락하면 6개"**로 바뀐다 — 두 합의(GCCG·Rapone) 어느 쪽도 5개를 따로 권하지 않고, 비교 근거(Toia RCT·FEA)도 4 vs 6뿐이라 5개는 연구되지 않은 중간값이다. 종합은 [[overviews/edentulous-maxilla-implants-gccg-consensus-overview]].
-> - **갱신 2026-10-11 (미종합 16편 본문 편입 → 총 49편)**: 식립 시기·원위 지지(축 8), 연결부·PEEK 프레임워크(축 9), 디지털 인상(축 10)을 신설하고 관골 임플란트 4편·Gaonkar·Storelli를 기존 축에 편입. 결정 규칙은 불변이나 3가지 보완 — ① 관골 임플란트 장기(평균 8.3년) 임플란트 수준 생존율 95.9% vs 일반 98.7%(Uesugi 2026, p=0.0178), 부비동염이 주된 실패 양상(Fan 2026 28.5%), 구개측 플랫폼 HR 18.2; ② PEEK 프레임워크는 1년·30명 RCT에서 주위 조직 지표가 좋았으나(Aboelez 2026) 적합도는 불량(Emam 2025) — '강성 프레임워크 우선' 원칙 유지; ③ 축성 vs 경사 임플란트 생존율 동등(Gaonkar 2021). Pera 2021·Bagnasco 2024는 동일 코호트의 3년·6년 보고이며 원문 대조 결과 일치(초기 2개 탈락·즉시 재식립; 누적 생존율 97.5–97.7% → 97.2–97.4%), 위키에 있던 '6년 100%'는 전사 오류라 정정.
+> - **갱신 2026-10-11 (미종합 16편 본문 편입 → 총 49편)**: 식립 시기·원위 지지(축 8), 연결부·PEEK 프레임워크(축 9), 디지털 인상(축 10)을 신설하고 관골 임플란트 4편·Gaonkar·Storelli를 기존 축에 편입. 결정 규칙은 불변이나 3가지 보완 — ① 관골 임플란트 장기(평균 8.3년) 임플란트 수준 생존율 95.9% vs 일반 98.7%(Uesugi 2026, p=0.0178), 부비동염이 주된 실패 양상(Fan 2026 28.5%), 구개측 플랫폼 HR 18.2; ② PEEK 프레임워크는 1년·30명 RCT에서 주위 조직 지표가 좋았으나(Aboelez 2026) 적합도는 티타늄 바보다 낮음(Emam 2025, 환자 1명 반복 스캔) — '강성 프레임워크 우선' 원칙 유지; ③ 축성 vs 경사 임플란트 생존율 동등(Gaonkar 2021). Pera 2021·Bagnasco 2024는 동일 코호트의 3년·6년 보고이며 원문 대조 결과 일치(초기 2개 탈락·즉시 재식립; 누적 생존율 97.5–97.7% → 97.2–97.4%), 위키에 있던 '6년 100%'는 전사 오류라 정정.
 > - **갱신 2026-10-06 (서베일런스 2차 +14편 → 총 33편)**: Tier A 9편(재료 SR+MA·베니어 SR·보철 유형 SR+MA·장기 합병증·지르코니아 CAD 임계값·코노메트릭·재료 비교) + Tier B 5편(식립 파라미터·악궁형태·술기 시간·분절형 디지털·지르코니아 높이) 추가. 핵심 결론은 유지되나 실질적 갱신 5가지 — ① 재료 근거 SR+MA 수준 확립(Marinkovic 2026), ② 구체적 CAD 설계 임계값 수치화(Papaspyridakos, Tirone), ③ 코노메트릭 유지 옵션 임상 근거 확보(Biscaro), ④ 임시 vs 최종 보철의 보철 유형(고정 vs 피개의치) SR+MA 비교(Lan 2025), ⑤ 악궁 형태·식립 파라미터의 계획 변수화(Garza, Midha).
 > - **무치악 고정성 풀아치 수복에서 임플란트 4개 vs 6개 결정**을 임상 성적(생존·변연골·합병증), 생체역학(유한요소분석, Finite Element Analysis, FEA), 2개 컨센서스 프로세스로 종합. 핵심 긴장: **생존율은 4개 ≈ 6개, 그러나 합병증·생체역학·합의는 6개 쪽**. 기본값은 **"해부학이 허락하면 6개, 4개는 근거가 받쳐주는 최소치"** (2026-11-30 정정 — 이전 '5–6개'는 Schwarz 페이지 의역에 근거).
 > - **SR+MA 수준 확인 (Shao 2026, 55편)**: 단기(1년) 생존율 All-on-4 99.20% / All-on-6 100%; 장기(≥5년) 98.14% / 97.50% — 모두 비열등. 단 장기 변연골소실(MBL) All-on-4 1.28 mm vs All-on-6 0.94 mm로 5년 이후 분기.
@@ -90,11 +90,11 @@ tags: [full-arch, all-on-four, all-on-six, fixed-complete-denture, implant-numbe
 > - **베니어 설계 (Bishti 2026 SR)**: 전악 3년 성공률 75.56%; 연간 칩핑(Chipping) 6.9%; 교합 접촉은 지르코니아 표면 우선 권고.
 > - **장기 합병증 궤도 (Pelser 2026, 17년)**: Ti-레진(Ti-Resin) HR=4.25(총 합병증), HR=7.11(베니어 파절); 49.5%만 합병증 없이 생존. **재료 선택은 단기 생존뿐 아니라 17년 합병증 누적에 결정적**.
 > - **피개의치 vs 고정성 SR+MA (Lan 2025)**: 임플란트 고정성 피개의치(Implant-supported Overdenture, IOD) ISR 94.5% vs 고정성(Implant-supported Fixed Prosthesis, IFR) 98.5%; 보철 생존율 IOD 85% vs IFR 99.9% — 환자 선호·비용 등 이유로 IOD 선택 시 낮은 보철 생존율 감수해야.
-> - **CAD 설계 임계값 수치화**: Papaspyridakos 2026 — 교차단면적(Cross-Sectional Support Area, CSSA) ≥80mm², 높이 >10mm. Tirone 2025 — 캔틸레버 길이/CSCA 비(CL/CSCA) <0.51, 캔틸레버 길이/원심 임플란트 거리(CL/SAOL) <1.48 → 캔틸레버 골절 0건. **지르코니아 높이 2–6mm 파절 저항력 동등(Cuello de Garcia 2026), 나사 골절 86.7% 지배 → 나사 설계에 집중**.
+> - **CAD 설계 임계값 수치화**: Papaspyridakos 2026 — 교차단면적(Cross-Sectional Support Area, CSSA) ≥80mm², 높이 >10mm. Tirone 2025 — 캔틸레버 길이/CSCA 비(CL/CSCA) <0.51, 캔틸레버 길이/원심 임플란트 거리(CL/SAOL) <1.48 → 캔틸레버 골절 0건. **지르코니아 높이 2–6mm 파절 저항력 동등(Cuello de Garcia 2026), 정하중 시험에서 가장 흔한 파절은 보철 나사**(피로·측방 하중은 시험 안 함).
 > - **코노메트릭(Conometric) 유지 옵션 (Biscaro 2026 + Jacotti 2026)**: 임상 — 코노메트릭 탈부착 9.2% vs 나사 풀림(Screw Loosening) 4.2%, 생존율 동등. 인비트로 — 전달 시간 나사가 빠름, 체크업 시간 코노메트릭이 빠름(All-on-4 30초 vs 9분). **임시보철=나사, 최종보철=코노메트릭 고려**.
 > - **악궁 형태 계획 변수 (Garza 2026)**: V형 하악 MBR 0.91mm vs U형 0.81mm; 하악 임플란트 간격↑=MBR↓(r=−0.70). V형 하악에서 임플란트 간격 최대화 더욱 중요.
 > - **식립 파라미터 임계값 (Midha 2026)**: 실패군 C/AP 비 1.42 vs 대조 0.89; 캔틸레버 14.2 vs 10.4mm; 근원심 각도(Mesiodistal Angulation) 18.4° vs 12.1° — CBCT 기반 보철 주도 계획(Prosthetically Driven Placement)의 근거.
-> - **분절형 디지털 워크플로(Segmented Digital Workflow) (Mijiritsky 2026)**: 14명, 119 임플란트, 3년 ISR/PSR 100%, 생역학 합병증 0건 — 분절형 설계의 응력 분산 가능성.
+> - **분절형 디지털 워크플로(Segmented Digital Workflow) (Mijiritsky 2026)**: 후향 14명, 119 임플란트, 평균 37.7개월, 임플란트·보철 성공 100%, 생역학 합병증 0건, 점막염은 환자의 28.57% — 분절형 설계의 응력 분산 가능성.
 > - **갱신 2026-11-10 (+2편 → 총 51편)**: ① Zhang 2022 후향 코호트(217명·1,222개·보철 271개, 3–13년) — 임플란트·보철 생존, 합병증, 변연골 소실 (Marginal Bone Loss, MBL) 모두 All-on-4와 All-on-6 사이 차이 없음(HR 1.0); 다만 고령·대합 자연치/고정성·흡연·이갈이·긴 캔틸레버·낮은 골밀도·전부 아크릴 임시 보철 같은 고위험 하위군에서는 6개가 더 예측 가능. ② 코크란 SR(Visconti 2026, RCT 2편, 3년) — 관골 임플란트 (Zygomatic Implant)는 골이식 후 일반 임플란트 대비 임플란트 실패를 줄이고(OR 0.23) 재활 기간을 약 444일→1.3일로 단축하나 합병증은 늘림(OR 4.53, 약 80% vs 50%). 결정 규칙은 바뀌지 않음.
 
 ## Three-line Summary
@@ -390,12 +390,12 @@ Laboratory retrospective, 3300 zirconia full-arch cases, 5yr:
 
 ### Cuello de Garcia 2026 (zirconia height — in vitro, null finding)
 **Source**: [[implants/full-arch/cuello-de-garcia-2026-zirconia-height-cantilever-fracture-in-vitro]]
-45 specimens, zirconia height 2/4/6mm over Ti framework:
-- **Fracture resistance 849/862/871N — no significant difference (P>.05)**
-- Dominant failure mode: **prosthetic screw fracture 86.7%** >> zirconia fracture 13.3% >> Ti framework fracture 0%
-- Implication: zirconia height ≥2mm is structurally sufficient; design focus should shift to screw engineering and fixation protocols
+30 specimens, zirconia height 2/4/6 mm over a Ti framework with a 10-mm cantilever, static vertical load:
+- **Fracture load 2,809/2,896/2,892 N — no significant difference (P>.05)**
+- Most frequent failure: **fracture of the prosthetic screw distal to the loading point**; no zirconia fracture or framework deformation occurred
+- Implication: 2-mm zirconia on a rigid Ti framework was as strong as thicker designs under static load; fatigue and lateral loading were not tested
 
-**Axis-5 CAD verdict:** A complete design checklist now exists: (1) CSSA ≥80mm² (Papaspyridakos), (2) prosthetic height >10mm (Papaspyridakos), (3) CL/CSCA <0.51 (Tirone), (4) CL/SAOL <1.48 (Tirone), (5) C/AP ratio <1.0 and cantilever <11mm (Midha), (6) mesiodistal angulation <15° (Midha). These are complementary, not redundant — Papaspyridakos addresses support area, Tirone addresses the cantilever-to-structure ratio, and Midha addresses implant positioning geometry. Zirconia height ≥2mm is adequate; screw failure prevention is more important than veneering thickness.
+**Axis-5 CAD verdict:** A complete design checklist now exists: (1) CSSA ≥80mm² (Papaspyridakos), (2) prosthetic height >10mm (Papaspyridakos), (3) CL/CSCA <0.51 (Tirone), (4) CL/SAOL <1.48 (Tirone), (5) C/AP ratio <1.0 and cantilever <11mm (Midha), (6) mesiodistal angulation <15° (Midha). These are complementary, not redundant — Papaspyridakos addresses support area, Tirone addresses the cantilever-to-structure ratio, and Midha addresses implant positioning geometry. Zirconia height of 2 mm was adequate under static load only, and the screw was the weak point.
 
 ---
 
@@ -464,13 +464,12 @@ SR+MA directly comparing four-implant overdenture (IOD) vs four-implant fixed re
 
 **Implication:** V-shaped mandible patients warrant maximized inter-implant distance and minimized cantilever as primary design targets. The r=−0.70 correlation provides a concrete, modifiable planning variable.
 
-### Mijiritsky 2026 (prospective consecutive, segmented design + digital workflow, 3yr)
+### Mijiritsky 2026 (retrospective, segmented design + digital workflow)
 **Source**: [[implants/full-arch/mijiritsky-2026-segmented-full-arch-digital-workflow-mandible]]
-14 patients, 119 implants, segmented mandibular ISFCDs with full digital workflow (intraoral scan, digital design, milling/printing), mean 36mo:
-- **ISR 100%, PSR 100%**
-- **Zero biomechanical complications** (no framework fractures, screw loosening, or chipping)
-- MBL 0.71mm; peri-implantitis 0.84%
-- Segmented design may reduce single-beam stress concentration; digital manufacturing reduces fit error
+14 patients, 119 immediately placed mandibular implants, two- or three-piece screw-retained prostheses, fully digital workflow, mean follow-up 37.7 ± 22.1 months:
+- **All implants survived and all prostheses were successful; no biomechanical complication**
+- Peri-implantitis in 0.84% of implants (7.14% of patients); peri-implant mucositis in 7.56% of implants (28.57% of patients)
+- Small uncontrolled retrospective series
 
 **Implication:** Segmented full-arch prostheses combined with digital workflow represent a promising alternative to one-piece monolithic designs, particularly for cases where stress distribution is a concern. The 3-year zero-complication result is encouraging but insufficient without longer follow-up or a control group.
 
@@ -478,11 +477,11 @@ SR+MA directly comparing four-implant overdenture (IOD) vs four-implant fixed re
 
 ## Axis 8 — Surgical Timing and Distal Support
 
-### Pellicer-Chover 2014 (single-blind RCT, immediate vs delayed placement, mandible)
+### Pellicer-Chover 2014 (single-blind pilot RCT, immediate vs delayed placement, maxilla or mandible)
 **Source**: [[implants/full-arch/pellicer-chover-2014-single-blind-randomized-clinical-trial]]
-- 15 patients, 144 implants (68 immediate post-extraction vs 76 placed after 6 months), all immediately loaded with full-arch screw-retained prostheses.
-- 12-month MBL 0.54 ± 0.39 mm (immediate) vs 0.66 ± 0.25 mm (delayed), p=0.201; **100% survival in both groups**; no significant difference in any peri-implant health parameter.
-- Immediate placement is equivalent at 1 yr and shortens treatment time; small sample, short follow-up, mandible only.
+- 15 patients, 144 implants (68 immediate post-extraction vs 76 placed after 6 months), loaded with full-arch prostheses 12 weeks (maxilla) or 10 weeks (mandible) after placement.
+- 12-month MBL 0.54 ± 0.39 mm (immediate) vs 0.66 ± 0.25 mm (delayed), p=0.201; **100% survival in both groups**; more crevicular fluid around immediate implants in the maxilla at 6 and 12 months.
+- Immediate placement is equivalent at 1 yr and shortens treatment time; small sample, short follow-up.
 
 ### Rossi 2021 (RCT, split-mouth, 4-mm distal implants vs sinus lift, maxilla)
 **Source**: [[implants/full-arch/rossi-2021-two-year-follow-up-of]]
@@ -511,13 +510,13 @@ SR+MA directly comparing four-implant overdenture (IOD) vs four-implant fixed re
 - **Ti-Zr had more prosthetic complications:** significantly higher incidence of veneer fracture/separation and prosthetic screw loosening; Ti-Zr scored higher on appearance/natural-teeth resemblance, PEEK on cleaning and chewing (Results, abstract).
 - **Tension with the rest of this page:** the decision rule below advises against PEEK/PEKK frameworks (Axis 4/5 FEA and cantilever evidence). This is a 12-month, n=30 trial in an unusual opposing arch (RPD, i.e. light occlusal load); it does not overturn the rigid-framework rule, but it shows PEEK's drawback may be mechanical-load-dependent rather than universal.
 
-### Emam 2025 (RCT, zirconia vs PEEK substructure — scan accuracy and fit)
+### Emam 2025 (one patient, titanium vs PEEK bar — printed superstructure fit)
 **Source**: [[implants/full-arch/emam-2025-evaluation-of-the-marginal-gap]]
-- 20 edentulous patients (10:10), digital impressions (Medit i700); micro-CT measurement.
-- **Marginal gap: zirconia 42.3 ± 12.7 µm vs PEEK 58.9 ± 15.3 µm (p=0.003); 3-D trueness 28.4 vs 41.7 µm (p=0.001)**; scanning time 142 vs 168 s. Both gaps are < 100 µm (clinically acceptable).
-- The opaque zirconia surface scans better than translucent PEEK; delivery-time data only, single scanner, no long-term stability.
+- One edentulous maxilla with four implants received a titanium and a PEEK milled bar; each bar was scanned 10 times (Medit i700).
+- Horizontal marginal gap: titanium 70.99 ± 6.53 µm vs PEEK 101.87 ± 21.51 µm; 3-D trueness (RMS) 124.30 vs 212.60 µm (p < 0.001).
+- n = 10 is repeated scans of a single case, so this is laboratory-type evidence and does not generalize to patients.
 
-**Axis-9 verdict:** Connection type is not a decision variable (one trial, small). PEEK shows a trade-off — better soft-tissue/bone readings (Aboelez, 1 yr) but looser fit/scan accuracy (Emam) and more mechanical risk elsewhere on this page — so rigid zirconia/metal remains the default and PEEK stays a research-grade alternative.
+**Axis-9 verdict:** Connection type is not a decision variable (one trial, small). PEEK shows a trade-off — better soft-tissue/bone readings (Aboelez, 1 yr) but looser fit/scan accuracy than titanium (Emam, one patient, repeated scans) and more mechanical risk elsewhere on this page — so a rigid framework remains the default and PEEK stays a research-grade alternative.
 
 ---
 
@@ -577,7 +576,7 @@ The six dimensions are compatible once framed correctly. **Equivalent survival i
 - **Watch the jaw, not just the number:** the maxilla is the consistent risk signal across all designs.
 
 **Supplementary-evidence implications (added 2026-10-11, 16 papers; none changes the decision rule):**
-- **Material rule needs a footnote, not a reversal:** Aboelez 2026 (PEEK, 12 months, n=30, light opposing load) found better peri-implant readings than Ti-Zr; Emam 2025 found worse fit and scan accuracy for PEEK. "Never PEEK/PEKK" stands as the default for loaded full-arch cases (rigid framework), with PEEK remaining unproven beyond 1 year.
+- **Material rule needs a footnote, not a reversal:** Aboelez 2026 (PEEK, 12 months, n=30, light opposing load) found better peri-implant readings than Ti-Zr; Emam 2025 (one patient, 10 repeated scans per bar) found worse fit and scan accuracy for PEEK than for titanium. "Never PEEK/PEKK" stands as the default for loaded full-arch cases (rigid framework), with PEEK remaining unproven beyond 1 year.
 - **Zygomatic pathway — add long-term counselling:** the 100% survival figures above come from 1–3-yr series; at mean 8.3 yr ZI implant-level survival was 95.9% vs 98.7% for conventional implants (Uesugi), with palatal platform and systemic disease as risk markers and sinusitis as the main failure mode (Fan 28.5%).
 - **Tilting is not the issue:** axial vs tilted implants show equivalent survival (Gaonkar), so the four-implant concept is not penalized by the tilted distal implants.
 - **Workflow choices are non-inferior:** immediate placement (Pellicer), 4-mm distal implants instead of sinus lift (Rossi), either hex connection (Pera/Bagnasco) and a digital instead of conventional impression (Cappare) all gave equivalent short-to-medium-term outcomes — pick by operator experience and patient burden. Narrow-diameter implants are validated only for overdentures (Storelli).
@@ -633,7 +632,7 @@ The six dimensions are compatible once framed correctly. **Equivalent survival i
 - [[implants/full-arch/papaspyridakos-2026-zirconia-full-arch-140-jaws-8yr]] — 140 jaws 8yr: CSSA ≥80mm², height >10mm
 - [[implants/full-arch/tirone-2025-cad-parameters-cantilever-fracture]] — 151 prostheses: CL/CSCA<0.51, CL/SAOL<1.48 → zero cantilever fractures
 - [[implants/full-arch/midha-2026-implant-positioning-prosthetic-failure-case-control]] — case-control: C/AP 1.42 vs 0.89; cantilever 14.2 vs 10.4mm; angulation 18.4° vs 12.1°
-- [[implants/full-arch/cuello-de-garcia-2026-zirconia-height-cantilever-fracture-in-vitro]] — in vitro: zirconia height 2–6mm no difference (P>.05); screw fracture 86.7% dominant
+- [[implants/full-arch/cuello-de-garcia-2026-zirconia-height-cantilever-fracture-in-vitro]] — in vitro: zirconia height 2–6mm no difference (P>.05); screw fracture most frequent, static load only
 
 **Retention systems:**
 - [[implants/full-arch/biscaro-2026-conometric-vs-screw-full-arch]] — clinical 1356 implants: conometric 9.2% vs screw loosening 4.2%; survival equivalent
@@ -644,10 +643,10 @@ The six dimensions are compatible once framed correctly. **Equivalent survival i
 
 **Planning variables:**
 - [[implants/full-arch/garza-2026-arch-morphology-marginal-bone-remodeling]] — prospective 12mo: V-shaped mandible MBR 0.91 vs U-shaped 0.81mm; inter-implant distance r=−0.70
-- [[implants/full-arch/mijiritsky-2026-segmented-full-arch-digital-workflow-mandible]] — prospective 3yr: segmented digital 100% ISR/PSR; 0 biomechanical complications
+- [[implants/full-arch/mijiritsky-2026-segmented-full-arch-digital-workflow-mandible]] — retrospective, mean 37.7 months: segmented digital 100% implant and prosthesis success; no biomechanical complication; mucositis in 28.57% of patients
 
 **Timing and loading** (→ Axis 8):
-- [[implants/full-arch/pellicer-chover-2014-single-blind-randomized-clinical-trial]] — single-blind RCT: immediate vs delayed implants for full-arch mandibular rehabilitation; comparable outcomes
+- [[implants/full-arch/pellicer-chover-2014-single-blind-randomized-clinical-trial]] — single-blind RCT: immediate vs delayed implant placement for full-arch fixed prostheses in either jaw; comparable outcomes
 - [[implants/full-arch/rossi-2021-two-year-follow-up-of]] — 2yr RCT: 4mm distal implants vs sinus lift for full-arch FDP distal support; non-inferior
 - [[implants/full-arch/cattoni-2021-digital-smile-designed-computer-aided]] — RCT 4yr: digital smile design all-on-4 vs traditional workflow; less marginal bone loss (0.83 vs 1.12 mm, p<0.0001) and survival 100% vs 96–98% favoring digital
 
