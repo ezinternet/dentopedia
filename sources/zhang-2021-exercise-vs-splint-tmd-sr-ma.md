@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA comparing exercise therapy to occlusal splints for painful
+SR+MA of 6 RCTs (498 patients: 251 splint, 247 exercise) comparing exercise therapy with occlusal splint therapy for painful TMD; PubMed, Embase and Cochrane CENTRAL to March 1, 2020; trial quality by the PEDro scale.
 
-TMD; found exercise therapy equivalent or superior for pain
+Exercise was not superior to splints for pain (SMD −0.29, 95% CI −0.62 to 0.04, p = 0.08), and maximum mouth opening was equivalent (SMD 0.12, −0.24 to 0.48, p = 0.51), as were laterotrusion and protrusion.
 
-relief and MMO improvement, suggesting it as a viable non-appliance alternative.
+The authors conclude that no high-quality evidence distinguishes the two treatments; few trials entered each pooled analysis.
 
 ## 세줄요약
 
-체계적 고찰 및 메타분석 (SR+MA) comparing exercise therapy to occlusal splints for painful
+통증성 악관절증(Temporomandibular Disorder, TMD)에서 운동치료와 교합안정장치를 비교한 RCT 6편(498명: 장치 251, 운동 247)의 SR+MA; PubMed·Embase·Cochrane CENTRAL을 2020년 3월 1일까지 검색, 연구 질은 PEDro 척도로 평가.
 
-TMD; found exercise therapy equivalent or superior for pain
+통증에서 운동은 장치보다 우월하지 않음(SMD −0.29, 95% CI −0.62~0.04, p = 0.08); 최대개구량(Maximum Mouth Opening, MMO)도 동등(SMD 0.12, −0.24~0.48, p = 0.51), 측방·전방운동도 차이 없음.
 
-relief and MMO improvement, suggesting it as a viable non-appliance alternative.
+저자 결론: 두 치료의 임상 효과를 구분할 고품질 근거는 없음; 각 통합분석에 들어간 연구 수가 적음.
 
 ## 1. Document Information
 - **Journal**: Annals of Palliative Medicine 2021;10(6):6122–6132
@@ -32,40 +32,20 @@ relief and MMO improvement, suggesting it as a viable non-appliance alternative.
 - **Study type**: Systematic review and meta-analysis
 
 ## 2. Key Contributions
-- Head-to-head comparison of exercise therapy vs. occlusal splint therapy (교합안정장치) for painful TMD
-- Quantitative pooling of pain (VAS) and MMO outcomes via meta-analysis
-- Supports exercise therapy as effective and cost-efficient alternative to splint fabrication
-- Highlights patient adherence advantages of exercise-based protocols
+- Head-to-head pooling of exercise therapy vs. occlusal splint therapy for painful TMD: no significant difference for pain or movement
 
 ## 3. Methodology and Architecture
-- Databases: PubMed, Cochrane, EMBASE, Web of Science
-- Inclusion: RCTs with head-to-head or comparative arms (exercise vs. splint)
-- Primary outcomes: pain (VAS/NRS), MMO
-- Secondary: patient satisfaction, recurrence
-- Random-effects meta-analysis; heterogeneity assessed via I²
-- GRADE assessment for certainty of evidence
+- PubMed, Embase, Cochrane CENTRAL to March 1, 2020; English RCTs; PEDro scale; standardized mean differences
 
 ## 4. Key Results and Benchmarks
-- Exercise therapy showed no significant inferiority to occlusal splints for pain reduction (pooled MD near zero, p>0.05)
-- MMO improvement: exercise therapy numerically superior in several trials (pooled mean difference favoring exercise)
-- Patient adherence higher with exercise protocols in most studies
-- Overall certainty of evidence: moderate
-- No serious adverse events reported with either intervention
+- 6 RCTs, 498 patients
+- Pain SMD −0.29 (−0.62 to 0.04), p = 0.08; mouth opening SMD 0.12 (−0.24 to 0.48), p = 0.51
+- Laterotrusion and protrusion: no significant difference
 
 ## 5. Limitations and Future Work
-- Limited number of eligible RCTs
-- Short-to-medium follow-up (≤6 months in most trials)
-- Exercise protocols varied considerably across studies (jaw stretching, Rocabado, Graded Motor Imagery)
-- Long-term comparative data (>12 months) lacking
+- Few trials per pooled outcome; no high-quality evidence to separate the two treatments; more RCTs needed
 
 ## 6. Related Work
 - Zhu et al. (2024) exercise therapy for TMJ internal derangement post-op
 - Zhang et al. (2020) splint SR
 - Singh et al. (2024) Cochrane review occlusal interventions
-
-## 7. Glossary
-- **Exercise therapy**: Structured jaw physiotherapy including range-of-motion exercises, muscle stretching, postural training
-- **Painful TMD**: TMD subtype presenting with myofascial pain and/or arthralgia as primary complaint
-- **VAS** (Visual Analogue Scale): 0–100 mm pain self-report scale
-- **MMO** (하악 최대개구량): Maximum mouth opening in millimeters
-- **MD**: Mean difference (effect size metric in continuous outcome meta-analysis)
