@@ -23,7 +23,7 @@ tags: [dental-materials, zirconia, cad-cam, blank, block, multilayer, sintering,
 > - **블록 위치(네스팅)가 강도를 좌우**: 3Y/5Y 멀티레이어는 디스크 중심부 네스팅 > 상단부(Waldecker 2026 in-vitro, RBFPD 하중 지지능). 5Y 단독 블록은 RBFPD에 하중 안전역 부족. [확인 — in-vitro]
 > - **임상 파절의 상당 기원은 밀링 결함**: as-sintered는 외재적(밀링 gouge·에지 칩), 고연마 시 내재적(기공·결정군집·이물질)으로 전환 — 평균강도↑ but Weibull 계수(신뢰도)↓의 "연마 역설". 제조사별 블랭크 품질(EDS Al·Si·Ca·Fe 오염)이 임상적으로 중요하나 불투명한 변수(Kwon 2024). [확인 — in-vitro]
 > - 소결: 표준 ~8h/≈1500°C, 고속 소결(30–90분)은 임상 신뢰성 미성숙, HIP는 신뢰성↑이나 아직 표준 아님(Cesar 2024). 교합 조정 후 grinding mark 재도입 = 새 응력집중 → 반드시 재연마. [확인]
-> - 임상 선택: 후방 고하중 → 3Y-TZP monolithic, 전치 심미 → 5Y/멀티레이어, 전치 단교 → 4Y/멀티레이어. 어느 블록이든 **최소 교합면 1.5mm**(Ali 2023)와 APC 접착(air-abrasion + MDP)은 불변. [확인]
+> - 임상 선택: 후방 고하중 → 3Y-TZP monolithic, 전치 심미 → 5Y/멀티레이어, 전치 단교 → 4Y/멀티레이어. 어느 블록이든 **제조사 권장 최소 두께** 확보(보유 논문으로 확인된 공통 수치는 없음)와 APC 접착(air-abrasion + MDP)은 공통.
 > - 확신도: 축 2–5 = 재료과학 narrative + in-vitro 중심(근거강함~중간), 축 6 = SR+MA 파생(근거강함). 소결 수축 수치·제조사 스펙·한국 가용성 = [미검증].
 
 ## Three-line Summary
@@ -32,7 +32,7 @@ Sub-overview synthesizing dental zirconia **CAD/CAM blanks (blocks/discs)** — 
 
 A block is a semi-finished pre-sintered puck: it is milled roughly 20–25% oversized and only becomes a restoration after final sintering (~1500°C), so block chemistry (3Y→5Y yttria), internal quality (pores, grain clusters, EDS-detectable contaminants), and nesting position inside the disc all become hidden clinical variables; CAD/CAM milling defects — not intrinsic blank flaws — dominate fracture initiation in as-sintered restorations (Kwon 2024), and composition-gradient multilayer (3Y base + 5Y incisal) is the current clinical standard (Cesar 2024).
 
-Clinical translation: choose block grade by indication (posterior high-load → 3Y-TZP, anterior esthetic → 5Y-PSZ/multilayer, anterior short-span FPD → 4Y-PSZ/multilayer), keep ≥1.5 mm occlusal thickness for every grade (Ali 2023), use the same APC bonding protocol regardless of grade, and re-polish after any chairside adjustment — sintering and blank-quality factors stay lab-side and opaque, so clinician leverage is grade choice, thickness, and finish.
+Clinical translation: choose block grade by indication (posterior high-load → 3Y-TZP, anterior esthetic → 5Y-PSZ/multilayer, anterior short-span FPD → 4Y-PSZ/multilayer), keep the manufacturer's minimum occlusal thickness for the grade (no held paper establishes one common value), use the same APC bonding protocol regardless of grade, and re-polish after any chairside adjustment — sintering and blank-quality factors stay lab-side and opaque, so clinician leverage is grade choice, thickness, and finish.
 
 ## 세줄요약
 
@@ -40,7 +40,7 @@ Clinical translation: choose block grade by indication (posterior high-load → 
 
 블록은 부분소결 반제품 — 약 20–25% 확대 밀링 후 1500°C 소결에서 완성되므로, 이트리아 함량(3Y→5Y)·내부 결함(기공·결정군집·EDS 검출 오염)·디스크 내 네스팅 위치가 모두 숨은 임상 변수다. as-sintered 파절은 밀링 결함이 지배하고(Kwon 2024), 조성경사 멀티레이어(3Y 코어 + 5Y 절연)가 현 표준(Cesar 2024).
 
-임상 번역: 적응증별 grade 선택(후방 고하중 3Y, 전치 심미 5Y/멀티, 전치 단교 4Y), 전 grade 공통 최소 교합면 1.5mm(Ali 2023), 접착 SOP는 grade 무관 APC 동일, 조정 후 재연마. 소결·블랭크 품질은 lab-side 불투명 변수이므로 임상가의 레버는 grade·두께·마감이다.
+임상 번역: 적응증별 grade 선택(후방 고하중 3Y, 전치 심미 5Y/멀티, 전치 단교 4Y), grade별 제조사 권장 최소 두께 확보(공통 수치를 입증한 보유 논문 없음), 접착 SOP는 grade 무관 APC 동일, 조정 후 재연마. 소결·블랭크 품질은 lab-side 불투명 변수이므로 임상가의 레버는 grade·두께·마감이다.
 
 ## Summary
 
@@ -54,7 +54,7 @@ Clinical translation: choose block grade by indication (posterior high-load → 
 4. **네스팅 위치가 강도를 좌우** — 3Y/5Y 멀티레이어는 디스크 중심부 > 상단부; 5Y 단독은 RBFPD 하중 안전역 부족 (Waldecker 2026 in-vitro). [확인 — in-vitro]
 5. **as-sintered 파절 기원은 밀링 결함** — 외재적(밀링 gouge·에지 칩) → 고연마 시 내재적(기공·결정군집·EDS 오염) 전환; 평균강도↑·Weibull 계수↓의 연마 역설 (Kwon 2024). [확인 — in-vitro]
 6. **소결 프로토콜이 곧 신뢰성** — 표준 ≈8h/1500°C; 고속 소결(30–90분)은 일관성 미확립, HIP는 reliability↑이나 비표준 (Cesar 2024). [확인]
-7. **임상가의 레버는 grade·두께·마감** — 블록 화학은 선택으로, 파절은 두께(≥1.5mm)와 마감(재연마)으로 통제; 접착은 grade 무관 APC. [확인]
+7. **임상가의 레버는 grade·두께·마감** — 블록 화학은 선택으로, 파절은 두께(제조사 권장 최소치)와 마감(재연마)으로 통제; 접착은 grade 무관 APC. [확인]
 
 ## Results
 
@@ -163,7 +163,7 @@ Clinical translation: choose block grade by indication (posterior high-load → 
 | RBFPD/IRFPD | 3Y/5Y 멀티레이어(중심 네스팅) | 5Y 단독 | Waldecker 2026 |
 | 이갈이 환자 | grade 무관 monolithic + 교합 보호 | 베니어(칩핑) | Leitão 2022 |
 
-- **두께가 grade보다 앞선다**: 모든 grade 공통 최소 교합면 1.5mm, <1mm 시 파절 급증([[dental-materials/ali-2023-cadcam-restoration-failure-reasons-sr-ma]]). "지르코니아는 강하니 최소삭제 OK"는 오판. [확인]
+- **두께가 grade보다 앞선다**: grade별 제조사 권장 최소 두께를 먼저 확보한다. 종전에 인용한 "공통 1.5mm·<1mm 파절 급증"은 원문([[dental-materials/ali-2023-cadcam-restoration-failure-reasons-sr-ma]])에 없어 삭제했다(2026-12-23).
 - **접착은 grade 불변**: 50µm Al₂O₃ 분사 + MDP 프라이머 + 레진 시멘트(APC). 5Y(cubic)도 MDP 반응성 유지([[dental-materials/zirconia/comba-2021-chemical-bonding-cubic-zirconia]]). SOP 상세는 [[overviews/dental-materials-decision-ladder]] 위임. [확인]
 - **박형 부분피개**: 초박형 0.5mm 멀티레이어는 크라운보다 부분피개가 유리하나 크라운은 ≥1.0mm 필요([[inlay/spitznagel-2025-multilayer-zirconia-partial-coverage-fatigue]]). [확인 — in-vitro]
 
@@ -199,7 +199,7 @@ Clinical translation: choose block grade by indication (posterior high-load → 
 - [[dental-materials/zirconia/kwon-2024-strength-limiting-defects-zirconia-cad-cam]] — 블랭크 결함·연마 역설·EDS 오염 spine
 - [[dental-materials/zirconia/chopra-2024-mechanical-characteristics-zirconia-dentistry]] — 변태강화·LTD·피로 기전
 - [[prosthetic-materials/waldecker-2026-multilayer-zirconia-rbfpd-load-bearing]] — 멀티레이어 네스팅·하중 지지능
-- [[dental-materials/ali-2023-cadcam-restoration-failure-reasons-sr-ma]] — 두께 <1mm 파절 위험
+- [[dental-materials/ali-2023-cadcam-restoration-failure-reasons-sr-ma]] — CAD/CAM 수복물 5·10년 생존·성공률(두께 자료 없음)
 - [[dental-materials/zirconia/comba-2021-chemical-bonding-cubic-zirconia]] — 5Y MDP 결합
 - [[inlay/spitznagel-2025-multilayer-zirconia-partial-coverage-fatigue]] — 박형 멀티레이어 두께×피로
 
@@ -224,7 +224,7 @@ Clinical translation: choose block grade by indication (posterior high-load → 
 
 - [ ] Lab 블록 목록화 — 사용 중인 제조사·grade·확대계수·소결 프로그램 문서화.
 - [ ] 네스팅 SOP — 멀티레이어·고하중 케이스는 중심 네스팅 요청을 lab에 명시.
-- [ ] 두께 protocol — 전 grade 최소 교합면 1.5mm prep 가이드 환자·lab 공유.
+- [ ] 두께 protocol — grade별 제조사 권장 최소 두께 prep 가이드 환자·lab 공유.
 - [ ] chairside 마감 — 교합 조정 후 재연마(연마 kit) 루틴화, 유약 재처리 금지(LTD 비보호).
 - [ ] 고속 소결 여부 확인 — chairside 사용 시 근거 약함 인지, 제조사 프로그램 준수.
 - [ ] 환자 안내 — "블록 grade에 따라 강도·심미 다름" 평어 설명서.
