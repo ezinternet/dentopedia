@@ -70,6 +70,9 @@ Conclusion: Insufficient evidence to definitively state that conservative access
 
 ## 4. Key Results and Benchmarks
 
+- **Reporting discrepancy in the paper**: the abstract states 105 studies screened and 8 included (5 low risk of bias), while the body reports 108 hits and 10 included. This page follows the body.
+
+
 ### Summary of 10 Included Studies (Table 1 in paper)
 
 | Study | Year | Country | n (teeth) | Access Types Tested | Mean Load at Failure (N) | Primary Finding |
