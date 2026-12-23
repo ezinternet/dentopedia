@@ -20,14 +20,14 @@ relations:
 
 > [!summary] 한국어 핵심요약
 > - **핵심 명제**: 일본인 203명, 923임플란트(지그 323 + 컨벤 600) 3-13년 추적 — **지그 생존율 95.9%(임플란트 레벨), 컨벤 98.7%(p=0.0178)**; **구개측 플랫폼 18배 위험(HR 18.2)**, **전신질환 15배 위험(HR 14.9)**
-> - **연구 규모**: 203명(남 108, 여 95), 평균 8.3년 추적, 즉각 부하 all-on-four 프로토콜(Malo + AGA), Nobel Biocare 지그 시스템 3종
+> - **연구 규모**: 203명(남 108, 여 95), 평균 8.3년 [계산] 추적, 즉각 부하 all-on-four 프로토콜(Malo + AGA), Nobel Biocare 지그 시스템 3종
 > - **실패 패턴**: 지그 실패 9명(11개) 중 **6명이 상악동염(67%)** — 구개측/능선 플랫폼 집중; 컨벤 7개 실패(4명)
 > - **다변량 콕스**: 구개측 플랫폼(HR 18.18, p=0.026), 전신질환 보유(HR 14.87, p=0.012) — 실패 건수 적어 탐색적 해석 필요
 > - **임상 시사점**: 구개측 플랫폼 회피(전정/능선 선호), 전신질환(특히 순환기) 환자 철저 관리, 평생 3-6개월 유지관리 필수
 
 ## Three-line Summary
 
-Retrospective cohort of 203 Japanese patients (923 implants: 323 zygomatic + 600 conventional) treated with all-on-four immediate loading (Malo protocol + anatomy-guided approach), followed 3–13 years (mean 8.3 yr); Kaplan-Meier survival with implant/patient-level risk factor analysis (log-rank, Cox regression).
+Retrospective cohort of 203 Japanese patients (923 implants: 323 zygomatic + 600 conventional) treated with all-on-four immediate loading (Malo protocol + anatomy-guided approach), followed 3–13 years (mean 8.3 yr [calc]); Kaplan-Meier survival with implant/patient-level risk factor analysis (log-rank, Cox regression).
 
 ZI implant-level survival 95.9% vs CI 98.7% (p=0.0178); patient-level ZI 94.5% vs CI 97.9% (p=0.16 ns). **Palatal ZI platform: 92.5% survival (HR 18.2, p=0.026)**; vestibular 98.6%, ridge 96.9%. **Systemic disease: patient-level HR 14.9 (p=0.012), implant-level HR not significant**. ZI failures: 11 implants, 6/9 cases sinusitis (67%) — palatal/ridge platforms.
 
@@ -35,7 +35,7 @@ Long-term all-on-four with zygomatic implants shows high but inferior survival v
 
 ## 세줄요약
 
-일본인 203명, 지그+컨벤 923임플란트, all-on-four 즉각부하 3-13년(평균 8.3년) 생존 분석.
+일본인 203명, 지그+컨벤 923임플란트, all-on-four 즉각부하 3-13년(평균 8.3년 [계산]) 생존 분석.
 
 지그 95.9% vs 컨벤 98.7%(임플란트 레벨 유의차); 구개측 플랫폼 92.5%(HR 18.2), 전신질환 환자 HR 14.9; 실패 9명(11개) 중 6명 상악동염(구개/능선 집중).
 
