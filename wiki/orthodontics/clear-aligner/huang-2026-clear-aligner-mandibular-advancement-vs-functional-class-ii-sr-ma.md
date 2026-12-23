@@ -48,7 +48,7 @@ Clinically: in a growing Class II patient with mandibular retrognathism, CAMA is
 
 ## Key Contributions
 
-- First MA to compare CAMA head-to-head against BOTH Twin Block and Herbst for growing skeletal Class II.
+- MA comparing CAMA head-to-head against BOTH Twin Block and Herbst for growing skeletal Class II.
 - Establishes skeletal-orthopedic equivalence across all sagittal and vertical parameters.
 - Quantifies CAMA's lower-incisor torque-control advantage (IMPA MD -0.90°).
 - Confirms CAMA produces true skeletal change vs untreated controls (SNB, ANB).
