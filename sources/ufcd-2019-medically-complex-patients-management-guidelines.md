@@ -70,26 +70,25 @@ Required before invasive/physiologically stressful dental treatment when:
 ### Vasoconstrictors (Section 23) — most referenced
 - Epinephrine 1:100,000 generally safe in controlled CVD patients (limit 2 cartridges = 0.036 mg epi)
 - Absolute contraindications: uncontrolled hyperthyroidism, pheochromocytoma
-- Relative contraindications: unstable angina, recent MI <6 months, uncontrolled arrhythmia, uncontrolled HTN
+- Also contraindicated: unstable/CCS-IV angina, MI or bypass surgery within 30 days, significant arrhythmia, BP ≥180/110, uncontrolled CHF, sulfite sensitivity
 
 ### Anticoagulants (Section 3)
-- Continue warfarin for routine extractions if INR ≤3.5
-- DOACs: generally continue; timing of last dose matters for surgical procedures
-- Local hemostatic measures: tranexamic acid, oxidized cellulose, sutures
+- Warfarin: simple extractions usually need no change unless INR exceeds 3.5–4.0; UFCD student clinics require INR ≤3.0 within 48 h
+- DOACs: consult physician; if interruption is needed, at least 24 h before elective surgery
+- Local hemostatic measures: 5% tranexamic acid, oxidized cellulose, sutures
 
 ### Bisphosphonates / MRONJ (Section 6)
-- Oral BP <3 yrs, no risk factors: proceed normally
-- Oral BP >3 yrs or IV BP: refer/consult; drug holiday consideration
-- Staging: Stage 0–3; invasive procedures in Stage 2–3 = contraindicated without specialist co-management
+- Low-dose drug ≤3 yrs, no risk factors: low risk; surgery may proceed after discussion
+- Low-dose >3 yrs or cancer-dose drug: high risk; no convincing evidence for a drug holiday
 
 ### Diabetes (Section 12)
-- HbA1c ≥9% = poorly controlled; delay elective surgery
+- HbA1c >9% = ASA IV, high risk for dental treatment
 - Hypoglycemia risk: morning appointments; patient must eat; glucose check
 - Metformin: lactic acidosis risk if iodine contrast (dental CBCT with contrast)
 
 ### Hypertension (Section 15)
 - BP >180/110: defer all elective treatment
-- BP 160–179/100–109: defer elective; emergency with caution
+- BP 160–179/100–109: limit vasoconstrictor dose; refer to physician
 - BP <160/100: proceed normally
 
 ## 5. Limitations
