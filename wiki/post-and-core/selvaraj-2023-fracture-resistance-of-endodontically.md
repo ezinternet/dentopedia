@@ -23,7 +23,7 @@ relations:
 
 Systematic review (PRISMA, PROSPERO CRD42021295212) of 18 in-vitro studies on fracture resistance of endodontically treated posterior teeth restored with fiber-reinforced composites (FRC) vs. multiple comparators; meta-analysis precluded by high heterogeneity.
 
-FRC materials (EverX Posterior, Ribbond, Vectris) showed higher fracture resistance than conventional hybrid/nanohybrid composites in 15 of 16 studies (strong evidence); evidence vs. bulk fill was limited/conflicting, vs. fiber posts and inlays moderate, and no data existed for endocrowns.
+FRC materials (EverX Posterior, Ribbond, Vectris) showed higher fracture resistance than conventional hybrid/nanohybrid composites in 15 studies, with no significant difference in 3 (strong evidence as graded by the authors); evidence vs. bulk fill was limited/conflicting, vs. fiber posts and inlays moderate, and no data existed for endocrowns.
 
 Most included studies carry moderate-to-high risk of bias and use static in-vitro loading, limiting direct clinical translation; prospective RCTs comparing FRC to endocrowns and bulk fill are still absent.
 
@@ -37,7 +37,7 @@ FRC(EverX Posterior, Ribbond, Vectris)는 16편 중 15편에서 재래식 하이
 
 ## Summary
 
-This 2023 BMC Oral Health systematic review is the first SR to synthesize in-vitro fracture-resistance evidence specifically for fiber-reinforced composite (FRC) restorations in endodontically treated posterior teeth, searching five databases from January 2000 to May 2023 and including 18 studies (796 initially retrieved). The primary finding is strong evidence — 15 of 16 studies with p<0.05 — that FRC materials (principally EverX Posterior and Ribbond) outperform conventional hybrid and nanohybrid composites in fracture resistance. Evidence against bulk-fill composites was limited and conflicting, while comparisons against fiber posts, ceramic inlays, and amalgam provided only moderate evidence favoring FRC. No study compared FRC-restored teeth to endocrowns. High heterogeneity across tooth type, cavity geometry, fiber placement, and testing parameters precluded meta-analysis; most studies carried moderate-to-high risk of bias, constraining clinical generalizability.
+This 2023 BMC Oral Health systematic review is the first SR to synthesize in-vitro fracture-resistance evidence specifically for fiber-reinforced composite (FRC) restorations in endodontically treated posterior teeth, searching five databases from January 2000 to May 2023 and including 18 studies (796 initially retrieved). The primary finding is strong evidence (15 studies in favor, 3 with no significant difference; the text also gives 16 as the number of comparisons) that FRC materials (principally EverX Posterior and Ribbond) outperform conventional hybrid and nanohybrid composites in fracture resistance. Evidence against bulk-fill composites was limited and conflicting, while comparisons against fiber posts, ceramic inlays, and amalgam provided only moderate evidence favoring FRC. No study compared FRC-restored teeth to endocrowns. High heterogeneity across tooth type, cavity geometry, fiber placement, and testing parameters precluded meta-analysis; most studies carried moderate-to-high risk of bias, constraining clinical generalizability.
 
 ## Key Contributions
 
@@ -60,7 +60,7 @@ This 2023 BMC Oral Health systematic review is the first SR to synthesize in-vit
 
 | Comparison | Studies (n) | Outcome | Evidence Strength |
 |---|---|---|---|
-| FRC vs. conventional hybrid/nanohybrid composite | 16 | FRC > conventional in 15 studies (p<0.05); 3 no significant difference | **Strong** |
+| FRC vs. conventional hybrid/nanohybrid composite | 16 (as printed) | FRC > conventional in 15 studies (p<0.05); 3 no significant difference | **Strong** |
 | FRC vs. bulk fill composite | 5 | Conflicting: 2 FRC>bulk fill, 1 SDR>FRC, 1 no difference | **Limited/Conflicting** |
 | FRC vs. fiber posts | Limited | EverX Posterior > Ribbond (fiber-ribbon type) in packable comparisons | **Moderate** |
 | FRC vs. ceramic inlays | Limited | Moderate evidence for comparable or lower FRC performance | **Moderate** |
