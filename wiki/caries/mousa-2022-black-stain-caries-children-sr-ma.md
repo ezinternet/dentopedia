@@ -41,7 +41,7 @@ The mechanistic interpretation remains open: BS may directly confer protection v
 
 ## Key Contributions
 
-- First meta-analysis quantifying the BS–caries association in children (OR 0.67 for caries likelihood)
+- Meta-analysis quantifying the BS–caries association in children (OR 0.67 for caries likelihood)
 - Provides mean difference estimates for affected teeth (MD −0.98) and surfaces (MD −2.34)
 - Acceptable heterogeneity for primary outcome (I²=37%) supports pooling validity
 - Explicitly articulates competing causal models (direct protection vs shared microbiome origin)
@@ -49,7 +49,7 @@ The mechanistic interpretation remains open: BS may directly confer protection v
 ## Methodology
 
 - Study design: SR+MA; PRISMA-compliant
-- Databases: PubMed, Scopus, Web of Science, and others
+- Databases: PubMed, Web of Science, Scopus, Google Scholar, OpenGrey, EULC, to 31 December 2020; English only
 - Inclusion: observational studies in children comparing caries experience (BS vs non-BS)
 - Studies included: 14
 - Pooling: fixed-effect model for caries likelihood (OR); random-effects for number of teeth and surfaces
