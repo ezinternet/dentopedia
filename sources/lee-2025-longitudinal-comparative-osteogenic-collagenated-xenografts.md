@@ -21,13 +21,13 @@ Provides the first head-to-head preclinical comparison of OCS-B Collagen® (NIBE
 
 Beagle RCT (n=13 dogs, standardized 10×3×4 mm mandibular defects, 3 groups: OCS-B.C / Bio-Oss.C / no graft) comparing two collagenated DBBM products (Korean OCS-B vs Swiss Bio-Oss) by micro-CT, histomorphometry, and RFA across 8, 16, and 48 weeks (24 weeks post-implant).
 Both OCS-B.C and Bio-Oss.C achieved significantly greater BV and BV/TV vs non-treatment at 8 and 16 weeks (p<0.0001), with no statistically significant difference between the two graft materials in any endpoint (BMD, BV, BIC, ISQ) at any timepoint.
-OCS-B.C is non-inferior to Bio-Oss.C for GBR and peri-implant osseointegration in a beagle model, supporting its use as a clinically equivalent Korean alternative to Bio-Oss.
+OCS-B.C performed similarly to Bio-Oss.C for GBR and peri-implant osseointegration in a beagle model, but no formal non-inferiority margin was tested and human equivalence was not shown.
 
 ## 세줄요약
 
 이종골 콜라겐 복합재료 2종(OCS-B Collagen® [NIBEC, 한국] vs Bio-Oss® Collagen [Geistlich, 스위스])을 비글견(n=13) 하악 표준화 결손(10×3×4 mm) 모델에서 미세 컴퓨터단층촬영 (Micro-CT), 조직형태계측 (Histomorphometry), 공명주파수분석 (Resonance Frequency Analysis, RFA)으로 8주·16주·임플란트식립 후 24주 비교 평가한 전임상 대조 연구.
 양군 모두 대조군(무이식) 대비 8·16주 시점에서 골부피 (Bone Volume, BV) 및 BV/TV 유의하게 높았으며(p<0.0001), 두 이종골 이식재 간 골무기질밀도 (Bone Mineral Density, BMD)·BV·골-임플란트 접촉률 (Bone-to-Implant Contact, BIC)·임플란트 안정성 지수 (Implant Stability Quotient, ISQ) 차이 없음.
-OCS-B Collagen®은 Bio-Oss Collagen® 대비 비열등성(non-inferiority) 확인; 한국산 대체 이종골 선택의 임상적 근거 제공.
+OCS-B Collagen®은 Bio-Oss Collagen® 과 유의차 없음(공식 비열등성 검정 아님); 한국산 대체 이종골의 전임상 근거.
 
 ## Document Information
 
@@ -40,7 +40,7 @@ OCS-B Collagen®은 Bio-Oss Collagen® 대비 비열등성(non-inferiority) 확�
 ## Key Contributions
 
 - First controlled in vivo head-to-head comparison of OCS-B Collagen® vs Bio-Oss® Collagen
-- Non-inferiority of Korean DBBM product confirmed across micro-CT, histology, and implant stability
+- No significant difference for the Korean DBBM product across micro-CT, histology, and implant stability
 - Collagen difference documented: Bio-Oss.C uses non-crosslinked porcine collagen; OCS-B.C uses gelation-crosslinked porcine collagen
 - Defect wall height and angle preservation similar in both graft groups vs spontaneous healing
 
@@ -89,6 +89,6 @@ OCS-B Collagen®은 Bio-Oss Collagen® 대비 비열등성(non-inferiority) 확�
 - **DBBM-C**: Deproteinized Bovine Bone Mineral + Collagen composite graft
 - **OCS-B Collagen®**: Korean DBBM-C product by NIBEC (Jincheon, Korea); 90% bovine bone mineral + 10% gelation-crosslinked porcine collagen
 - **Bio-Oss® Collagen**: Swiss DBBM-C product by Geistlich; 90% bovine bone mineral + 10% non-crosslinked porcine collagen
-- **Non-inferiority**: Statistical demonstration that OCS-B.C is not worse than Bio-Oss.C by a clinically meaningful margin
+- **Non-inferiority**: term used by the authors for similar performance; no margin was pre-specified
 - **BV/TV**: Bone volume fraction (bone volume / total volume) — key micro-CT endpoint for bone fill quality
 - **ISQ**: Implant Stability Quotient measured by Osstell resonance frequency analysis device
