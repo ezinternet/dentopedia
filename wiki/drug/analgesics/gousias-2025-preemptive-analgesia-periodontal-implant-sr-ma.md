@@ -15,44 +15,31 @@ tags: [preemptive-analgesia, periodontal-surgery, implant-surgery, SR-MA, NSAIDs
 ---
 
 ## Three-line Summary
-
-SR+MA (18 RCTs, 1,995 titles screened, J Clin Periodontol 2025) evaluating preemptive analgesia vs placebo in periodontal and implant surgery (OFD, gingival augmentation, implant site development, implant placement).
-
-Preemptive analgesia significantly reduced postoperative pain at multiple timepoints (1, 3, 6, 8, 24, and 72 hours) — a positive finding specific to this periodontal/implant surgical context.
-
-This updates the longstanding negative finding for third molar surgery (Costa 2015 meta-analysis) and supports routine preemptive NSAID or APAP use before periodontal and implant procedures.
+Systematic review of 18 placebo-controlled randomized trials (1,008 patients), 7 of them in the meta-analysis, on pre-emptive analgesia for periodontal and implant surgery (J Clin Periodontol 2025). Only the abstract is held.
+Pain reduction peaked at 3 hours (SMD −0.81, 95% CI −1.03 to −0.58) and stayed significant until 8 hours (SMD −0.54, 95% CI −0.79 to −0.28), with moderate certainty (GRADE).
+Pre-emptive medication can reduce pain for up to 8 hours after periodontal and implant surgery; hours 24 and 72 were analyzed, but no benefit is claimed there.
 
 ## 세줄요약
-
-SR+MA (18개 RCT 포함, 1,995편 검색, JCP 2025): 치주·임플란트 수술(OFD, 치은증대술, 임플란트 식립 등)에서 preemptive 진통제 vs 위약 비교.
-
-여러 시점(1·3·6·8·24·72시간)에서 preemptive analgesia가 통증 유의하게 감소 — 치주·임플란트 수술에서 양성 결과.
-
-제3대구치 수술의 부정적 결과(Costa 2015)와 달리, 치주·임플란트 수술에서는 preemptive 진통제(NSAID·APAP) 사전 투여를 지지하는 근거.
-
-## Summary
-Systematic review and meta-analysis specifically for periodontal and implant-related surgical procedures (open flap debridement, gingival augmentation, implant site development, implant placement). Eighteen RCTs included from a screening pool of 1,995 titles. Meta-analysis compared pre-emptive analgesia vs placebo at multiple post-operative timepoints (1, 3, 6, 8, 24, and 72 hours).
-
-The result: preemptive analgesia significantly reduces post-operative pain at multiple timepoints in periodontal/implant surgical contexts. This *updates* the long-standing negative finding for third molar surgery (Costa 2015 meta-analysis) — context matters.
-
-## Key Contributions
-- First periodontal/implant surgery-specific preemptive analgesia SR+MA.
-- Quantifies effect across multiple post-op timepoints.
-- Refines the preemptive analgesia question by surgical specialty — positive in periodontal/implant, negative/equivocal in third molar.
+치주·임플란트 수술의 선제 진통 (Pre-emptive Analgesia)을 위약과 비교한 무작위시험 18편(1,008명)의 체계적 고찰, 메타분석에는 7편 포함(J Clin Periodontol 2025); 초록만 보유.
+통증 감소는 3시간에 가장 컸고(SMD −0.81, 95% CI −1.03~−0.58) 8시간까지 유의함(SMD −0.54, 95% CI −0.79~−0.28); 근거 확실성 중등도 (GRADE).
+치주·임플란트 수술 후 최대 8시간까지 통증을 줄일 수 있음; 24·72시간도 분석했으나 이득이 있다고 보고하지 않음.
 
 ## Methodology
-SR+MA per PRISMA; 18 RCTs included; outcomes pain SMD at 1, 3, 6, 8, 24, 72 h post-op; intervention preemptive analgesia (mostly NSAID, some COX-2, some APAP).
+- 1,995 titles screened. Surgeries: open flap debridement, osseous, mucogingival, unspecified periodontal surgery and implant placement.
+- Drugs: NSAIDs, acetaminophen and corticosteroids, given from 8 hours before to immediately before surgery and postoperatively until 12 hours after the first dose.
+- Pain compared at 1, 3, 6, 8, 24 and 72 hours.
 
 ## Results
-[확인] Preemptive analgesia significantly reduces pain at several post-op timepoints in periodontal/implant surgery (effect sizes in paper).
+| Time | SMD (95% CI) | Study arms | Drug / placebo patients |
+|---|---|---|---|
+| 3 h | −0.81 (−1.03 to −0.58) | 9 | 165 / 96 |
+| 8 h | −0.54 (−0.79 to −0.28) | 7 | 126 / 96 |
 
 ## Limitations
-- Heterogeneity in preemptive drug class, timing, and dose
-- Some periodontal/implant studies underpowered individually
-- Cannot extrapolate to third molar surgery (negative in Costa 2015)
+- The abstract names no preferred drug, dose or timing.
+- The full text is not held.
 
-## Clinical Implication (Korean Practice)
-For Korean periodontal and implant surgery — pre-emptive oral ibuprofen 400mg + APAP 1g 30-60 min before procedure (or as the patient finishes the LA waiting period) is supported by the evidence base. For third molar surgery, pre-emptive dosing has weaker evidence; if dosing pre-emptively for patient convenience, the timing matters less than ensuring the analgesic peak coincides with the post-LA pain emergence.
+> Corrected 2026-12-23 against the held original: the claim of benefit at 24 and 72 hours and an ibuprofen/acetaminophen dosing recommendation were removed; the held abstract supports benefit only up to 8 hours, and 1,995 is the number of titles screened, not patients.
 
 ## Related Papers
 - [[drug/analgesics/costa-2015-preemptive-nsaids-third-molar-pain-meta]] — third molar negative finding.
