@@ -2,7 +2,7 @@
 title: "MRONJ·Antiresorptive Drug Overview"
 authors: synthesis (llm-wiki)
 year: 2026
-date: 2026-05-27
+date: 2026-12-23
 category: [overviews]
 tags: [MRONJ, BRONJ, bisphosphonate, denosumab, romosozumab, antiresorptive, osteoporosis, bone-metastasis, dental-extraction, implant, overview]
 source_papers:
@@ -25,6 +25,13 @@ source_papers:
   - wiki/drug/mronj/pereira-santos-2026-mronj-risk-related-to-dental.md
   - wiki/drug/mronj/wick-2022-risk-factors-associated-with.md
   - wiki/implants/survival/kindaro-2026-parathyroid-hormone-implant-osseointegration-osteoporosis-sr.md
+  - wiki/drug/mronj/kivela-rajamaki-2026-actinomyces-mronj-vs-non-medication-osteonecrosis.md
+  - wiki/drug/mronj/brody-2022-targeted-histology-actinomyces-mronj.md
+  - wiki/drug/mronj/russmueller-2016-mronj-actinomyces-infection-association.md
+  - wiki/drug/mronj/cerrato-2021-actinomyces-mronj-retrospective-literature-review.md
+  - wiki/drug/mronj/panya-2017-culture-pcr-actinomyces-mronj.md
+  - wiki/drug/mronj/schipmann-2013-bone-resorption-inhibitors-actinomyces-51-cases-sr.md
+  - wiki/drug/mronj/de-ceulaer-2014-actinomyces-osteomyelitis-bronj-missing-link.md
 evidence_level: synthesis
 source: synthesis
 agenda: agenda/2026-05-27_drug-overview-split.md
@@ -45,6 +52,7 @@ relations:
 > - AAOMS 2022 update 3대 변경 (Kwon 2023): ① 정의에 면역조절제 (Romosozumab 등) 추가, ② 수술적 치료를 전 stage (1·2·3)로 확대, ③ 술전 약물중단 (drug holiday) 권고 삭제. Drug holiday는 합의 없음, CTX (C-terminal telopeptide) 검사도 위험평가에서 제외.
 > - **한국 2025 포지션 스테이트먼트** (Kim 2025, 한국 5개 학회): 약제별 예방적 drug holiday 명문화 — oral BP 연장 사용 시 2개월 중단, IV zoledronate 6-12개월 중단, Dmab 마지막 주사 3-4개월 후 침습적 시술; 8주 기준 완화 (방사선/임상적 괴사골 확인 시 8주 미충족해도 진단 가능); 전 병기 조기 수술 권고 (Stage 1 보존 치료 시 91.3%가 잔존 노출골). 한국 전국 코호트(60만 명) MRONJ: oral BP 0.10%, Dmab 60mg 0-0.18%.
 > - **Xgeva vs Prolia DRONJ 치료 예후** (Cho 2026, n=178, KNUDH): 치료 성공률 Xgeva 53.8% vs Prolia 85.0% (p=0.027). 고용량 Dmab만이 유일한 독립 예측인자 (OR 5.13, 95%CI 1.19-22.14). MRONJ stage·연령·치료 기간은 유의 예측인자 아님. BP→Prolia 전환군은 Dmab 시작 후 MRONJ 발생 16개월(vs 23개월)로 앞당겨지나 중증도·예후 차이 없음.
+> - **방선균 (Actinomyces)과 MRONJ**: 괴사골 조직검사에서 82~94%로 매우 흔하지만(Cerrato 2021, Kivelä-Rajamäki 2026, Russmueller 2016, Brody 2022), 약물과 무관한 악골괴사에서도 51%라 MRONJ 특이적이지 않음(보정 OR 3.47). 원인인지 이차 집락인지는 미해결. **일상 H&E 판독은 8.93%, 삼중염색은 93.75%, 배양은 5.13%만 검출**(Brody 2022) → 병리 의뢰서에 방선균 의심을 명시. 이를 겨냥한 장기 항생제의 효과를 비교한 연구는 보유 논문에 없음.
 > - Staging: At-risk (무증상) → 0 (비특이 증상, 노출골 없음) → 1 (노출골, 무증상) → 2 (노출골+통증/감염) → 3 (병적골절·누공·하악연 침범). Stage 2–3은 수술적 절제.
 > - 발치 프로토콜: 경구 BP <4년+골다공증은 표준 발치 가능, 그 외 고위험군은 처방의 협진·대안술식 (근관치료 등) 우선·불가피 시 비외상적 발치+1차폐쇄+술후 추적.
 > - 항생제 prophylaxis: 저위험군에서 단일 술전 아목시실린 (Amoxicillin, AMPC) 500mg이 3일 코스와 동등 (Iwata 2025, n=160) — 항생제 내성 (AMR) 회피. 단 고위험군에는 그대로 적용 불가.
@@ -53,7 +61,7 @@ relations:
 
 ## Three-line Summary
 
-Synthesis of 18 papers (SR, position papers, cohorts, narrative) on MRONJ/antiresorptive dental management: dental clearance BEFORE starting antiresorptive therapy is the most effective prevention (Baghalipour 2025 4-tier framework); **route, indication, and cumulative dose jointly stratify MRONJ risk** — [unverified, standard-label dosing, not from the cited MRONJ papers] oral BP (alendronate ~3,640 mg/yr, risedronate ~1,820 mg/yr) < Prolia 120 mg/yr < Xgeva ~1,560 mg/yr (~13× Prolia) < romosozumab 2,520 mg total over its fixed 12-month course; denosumab risk is cumulative-dose-driven — MRONJ 31.2% at ≥32 doses in breast-cancer bone metastasis cohort (Yokoo 2025, ROC AUC 0.83); extraction history OR 4.40, each additional dose adds 4.7% odds; AAOMS 2022 expands surgical treatment to all stages (1–3) and drops the drug-holiday and CTX-testing recommendations (Kwon 2023).
+Synthesis of 26 papers (SR, position papers, cohorts, narrative) on MRONJ/antiresorptive dental management: dental clearance BEFORE starting antiresorptive therapy is the most effective prevention (Baghalipour 2025 4-tier framework); **route, indication, and cumulative dose jointly stratify MRONJ risk** — [unverified, standard-label dosing, not from the cited MRONJ papers] oral BP (alendronate ~3,640 mg/yr, risedronate ~1,820 mg/yr) < Prolia 120 mg/yr < Xgeva ~1,560 mg/yr (~13× Prolia) < romosozumab 2,520 mg total over its fixed 12-month course; denosumab risk is cumulative-dose-driven — MRONJ 31.2% at ≥32 doses in breast-cancer bone metastasis cohort (Yokoo 2025, ROC AUC 0.83); extraction history OR 4.40, each additional dose adds 4.7% odds; AAOMS 2022 expands surgical treatment to all stages (1–3) and drops the drug-holiday and CTX-testing recommendations (Kwon 2023).
 
 Korean 2025 position statement (Kim 2025, 5 societies) codifies drug-specific pre-procedural holidays: oral BP extended use → 2-month holiday; IV zoledronate → 6–12-month holiday; denosumab → 3–4 months after last injection; 8-week diagnostic criterion relaxed; Korean national cohort (n=600,000) MRONJ incidence: oral BP 0.10%, denosumab 60 mg 0–0.18%; Xgeva (high-dose denosumab) vs Prolia (60 mg) treatment success 53.8% vs 85.0% (p=0.027; Cho 2026, n=178).
 
@@ -61,7 +69,7 @@ Implants placed after antiresorptive initiation carry 23% failure (83% MRONJ-rel
 
 ## 세줄요약
 
-약물관련악골괴사(Medication-Related Osteonecrosis of the Jaw, MRONJ) 14편 통합: 예방 1차 전략은 항흡수제 시작 전 치과 클리어런스(Baghalipour 2025 4단계 프레임워크); 데노수맙(Denosumab) 위험은 누적 용량 의존 — 유방암 골전이 코호트 ≥32회 시 MRONJ 31.2%(Yokoo 2025 ROC AUC 0.83); 발치력 OR 4.40; 미국구강악안면외과학회(AAOMS) 2022는 수술 치료를 전 병기로 확대, 약물 중단(drug holiday)·CTX 검사 권고 삭제(Kwon 2023).
+약물관련악골괴사(Medication-Related Osteonecrosis of the Jaw, MRONJ) 26편 통합: 예방 1차 전략은 항흡수제 시작 전 치과 클리어런스(Baghalipour 2025 4단계 프레임워크); 데노수맙(Denosumab) 위험은 누적 용량 의존 — 유방암 골전이 코호트 ≥32회 시 MRONJ 31.2%(Yokoo 2025 ROC AUC 0.83); 발치력 OR 4.40; 미국구강악안면외과학회(AAOMS) 2022는 수술 치료를 전 병기로 확대, 약물 중단(drug holiday)·CTX 검사 권고 삭제(Kwon 2023).
 
 한국 2025 포지션 스테이트먼트(Kim 2025, 5개 학회): 경구 비스포스포네이트(Bisphosphonate, BP) 장기 사용 2개월·정맥 졸레드로네이트(zoledronate) 6–12개월·데노수맙 마지막 주사 3–4개월 후 침습 시술; 한국 전국 코호트(60만명) 경구 BP 0.10%·데노수맙 60mg 0–0.18%; Xgeva vs Prolia 치료 성공률 53.8% vs 85.0%(p=0.027; Cho 2026 n=178).
 
@@ -209,6 +217,22 @@ Implants placed after antiresorptive initiation carry 23% failure (83% MRONJ-rel
 
 [확인] [[drug/mronj/iwata-2024-what-is-the-appropriate-antibiotic]] — 다기관 후향 연구 (일본 10개 병원, n=68 암 적응증 데노수맙 120mg/Xgeva 환자, 173건 발치). **MRONJ 발생률 18.4%** (Iwata 2025 저위험군 대비 크게 높음). 술후 항생제 투여율 91.9%(amoxicillin 78%); 그러나 항생제 종류·용량·기간은 MRONJ 발생과 **통계적 무연관** (p=0.164–1.000). → 고용량 데노수맙 암 환자에서도 "더 긴 항생제 코스 = 더 낮은 MRONJ"가 성립하지 않는다는 실증 데이터. 이 집단의 MRONJ 고위험은 약물 자체의 효과 크기(고용량 Xgeva)에서 기인하며 항생제 전략으로 희석되지 않음.
 
+### 방선균 (Actinomyces) 감염과 항생제 (2026-12-23 추가)
+
+| 연구 | 대상 | 방선균 검출 |
+|---|---|---|
+| [[drug/mronj/kivela-rajamaki-2026-actinomyces-mronj-vs-non-medication-osteonecrosis]] | MRONJ 98명 vs 비약물성 악골괴사 93명 | 85% vs 51% (보정 OR 3.469, 95% CI 1.478–8.141) |
+| [[drug/mronj/brody-2022-targeted-histology-actinomyces-mronj]] | MRONJ 시료 112개 | H&E 8.93% → 삼중염색 93.75%; 배양 2/39 |
+| [[drug/mronj/russmueller-2016-mronj-actinomyces-infection-association]] | MRONJ 111명 | 조직 89%; 배양 7명 |
+| [[drug/mronj/cerrato-2021-actinomyces-mronj-retrospective-literature-review]] | 암환자 MRONJ 101명 (초록) | 82.18% |
+| [[drug/mronj/schipmann-2013-bone-resorption-inhibitors-actinomyces-51-cases-sr]] | 자체 51명 / 문헌 371예 (초록) | 86% / 63.3% |
+| [[drug/mronj/panya-2017-culture-pcr-actinomyces-mronj]] | MRONJ 95명 골 PCR (초록) | 55명 |
+
+- **해석**: [[drug/mronj/de-ceulaer-2014-actinomyces-osteomyelitis-bronj-missing-link]]는 BRONJ를 약물 유발 방선균 골수염으로 보는 가설을 제시했다. 그러나 비약물성 괴사의 절반도 양성이고, 감염성 방사선골괴사에서도 64.5%([[oral-surgery/hansen-2006-actinomyces-infected-osteoradionecrosis]])여서, 죽은 뼈에 흔히 붙는 균이고 골흡수억제제가 그 가능성을 더 높인다는 설명이 자료에 더 맞는다 [inference].
+- **예방 항생제와 구분**: 위 Iwata 자료는 *발치 시 예방*이고 방선균 자료는 *확립된 괴사골의 감염*이다. 단기 예방요법 근거를 치료기간의 근거로 쓰거나 그 반대로 쓰지 않는다 [inference].
+- **치료기간**: Brody·Russmueller는 장기 베타락탐을 제안하지만 비교시험은 아니다. 국내 악골 골수염 코호트에서 재발 9명은 모두 방선균군이었고 6명은 2개월 미만 투여였다([[oral-surgery/choi-2022-machine-learning-actinomycotic-osteomyelitis-jaw]]) — 교란 보정 없는 관찰.
+- **실무**: 부골제거 조직은 병리로 보내고 의뢰서에 "방선균 확인, Gram·PAS·Grocott 염색"을 적는다. 배양 음성은 배제 근거가 되지 않는다.
+
 → 항생제 처방 일반 원칙은 [[drug-antibiotic-stewardship-overview]] 참조.
 
 ---
@@ -322,6 +346,13 @@ Papers that cite this overview but were not yet covered above.
 ### 영상·진단·모니터링
 - [[drug/mronj/moreno-rabie-2023-3d-mronj-risk-oncologic-tooth-extraction]] — 발치 전 CBCT에서 sequestrum·periosteal reaction이 종양학적 MRONJ 위험 신호; denosumab은 조기 방사선 징후 없음; MRONJ incidence 38%/site (oncologic cohort, n=47, case–control)
 - [[drug/mronj/koth-2017-clinical-radiographic-haematological-bisphosphonate-therapy]] — BRONJ vs 비BRONJ 비스포스포네이트 환자 비교: ALP·ESR 상승, panoramic 소견(잔존 발치와·골용해·골경화·하악관 협착), CTX 유의차 없음 — AAOMS 2022 CTX 제외 권고와 부합
+
+### 방선균 (Actinomyces)
+- [[drug/mronj/kivela-rajamaki-2026-actinomyces-mronj-vs-non-medication-osteonecrosis]] — 대조군을 둔 비교: 85% vs 51%
+- [[drug/mronj/brody-2022-targeted-histology-actinomyces-mronj]] — 염색법에 따른 검출률 차이
+- [[drug/mronj/russmueller-2016-mronj-actinomyces-infection-association]] — 111명 코호트 89%
+- [[drug/mronj/cerrato-2021-actinomyces-mronj-retrospective-literature-review]] · [[drug/mronj/schipmann-2013-bone-resorption-inhibitors-actinomyces-51-cases-sr]] · [[drug/mronj/panya-2017-culture-pcr-actinomyces-mronj]] — 다른 코호트와 PCR (초록)
+- [[drug/mronj/de-ceulaer-2014-actinomyces-osteomyelitis-bronj-missing-link]] — 방선균 원인 가설
 
 ### Narrative·교육
 - [[drug/mronj/lee-2023-bisphosphonates-dental-procedures-bronj]] — BP 종류·작용·치과 안전·국소 도포 골유착 촉진
