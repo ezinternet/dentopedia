@@ -23,7 +23,7 @@ relations:
 
 PRISMA/PICOS SR+MA restricted to 7 RCTs with ≥2-year follow-up comparing clinical survival, success, and failure of endodontically treated teeth restored with glass-fiber-reinforced vs metal posts (Medline/Embase/Scopus + hand search from 188 records).
 
-Glass-fiber posts pooled to 92.8% survival vs 78.1% for metal posts — a 14.7-percentage-point gap that did not reach statistical significance (P>.05); no significant difference in success rate, post debonding, or root fracture was detected.
+Glass-fiber posts pooled to 92.8% survival vs 78.1% for metal posts — a 14.7-percentage-point gap [calc] that did not reach statistical significance (P>.05); no significant difference in success rate, post debonding, or root fracture was detected.
 
 Both materials are clinically reliable when a substantial amount of coronal structure is missing and a post is indicated; this RCT-level evidence is consistent with the 15-year Van Landuyt 2025 RCT showing the same non-significant trend favoring fiber posts.
 
@@ -31,13 +31,13 @@ Both materials are clinically reliable when a substantial amount of coronal stru
 
 PRISMA/PICOS SR+MA (RCT 7편, 추적 ≥2년): 유리섬유 포스트 vs 금속 포스트로 수복된 근관치료치의 임상 생존·성공·실패를 비교 (Medline/Embase/Scopus 등 188건 검색).
 
-유리섬유 포스트 생존율 92.8% vs 금속 포스트 78.1% — 14.7%p 차이이나 통계적 유의성 없음 (P>.05); 성공률·포스트 탈락·치근파절 모두 유의차 없음.
+유리섬유 포스트 생존율 92.8% vs 금속 포스트 78.1% — 14.7%p [계산] 차이이나 통계적 유의성 없음 (P>.05); 성공률·포스트 탈락·치근파절 모두 유의차 없음.
 
 치관부 치질 손실이 심하고 포스트가 필요한 상황에서 두 재료 모두 임상적으로 신뢰할 수 있음; 이 RCT 수준 근거는 같은 방향의 비유의적 경향을 보인 Van Landuyt 2025 (15년 RCT)와 일치한다.
 
 ## Summary
 
-This PRISMA/PICOS systematic review and meta-analysis (Tsintsadze 2022) restricted inclusion to randomized controlled trials with ≥2-year follow-up to compare clinical survival, success, and failure of endodontically treated teeth (ETT) restored with glass-fiber-reinforced posts versus metal posts. Across 7 extracted RCTs, glass-fiber posts pooled to 92.8% survival versus 78.1% for metal posts — a 14.7-percentage-point gap that did NOT reach statistical significance. The authors conclude both post materials are clinically reliable when a substantial amount of coronal tooth structure is missing and a post is indicated. Abstract-only ingest (no PMC full text).
+This PRISMA/PICOS systematic review and meta-analysis (Tsintsadze 2022) restricted inclusion to randomized controlled trials with ≥2-year follow-up to compare clinical survival, success, and failure of endodontically treated teeth (ETT) restored with glass-fiber-reinforced posts versus metal posts. Across 7 extracted RCTs, glass-fiber posts pooled to 92.8% survival versus 78.1% for metal posts — a 14.7-percentage-point gap [calc] that did NOT reach statistical significance. The authors conclude both post materials are clinically reliable when a substantial amount of coronal tooth structure is missing and a post is indicated. Abstract-only ingest (no PMC full text).
 
 ## Key Contributions
 
