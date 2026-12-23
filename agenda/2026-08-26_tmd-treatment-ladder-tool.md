@@ -59,7 +59,7 @@ BMJ NMA 2023 (Yao, 233 RCT) 근거:
 - 극단 이질성 caveat: I²=85–98%, SMD 해석 주의 (Fuentes-Barría 2026)
 
 ### Axis 4 — 특수 상황
-- 이갈이: 스플린트·biofeedback 우위 (Minakuchi 2022)
+- 이갈이: biofeedback 특정 지표 유의 감소, 스플린트는 감소 경향 (Minakuchi 2022)
 - OVD 거상 예정: 점진 거상 + TMJ 모니터링 (Wang 2024 — OVD가 교합 상실보다 연골 손상 빠름)
 - 이명 동반: 편측저작 선호 90.7% 동측성 (Ma 2025) → 저작패턴 평가 필수
 - TMJ OA: CT gold standard (κ=0.71 vs 파노라마 0.16) + 보존 우선
