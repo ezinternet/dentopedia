@@ -462,7 +462,7 @@ ISQ 기반 loading 결정은 [[overviews/isq-loading-threshold]] · [[overviews/
 - [[implants/loading-protocol/arghami-2021-immediate-early-loading-hydroxyapatite-coated]]
 
 ### Cross-cutting (general dentistry / review)
-- [[implants/gehrke-2024-implant-dentistry-review-2024]]
+- [[implants/gehrke-2024-implant-dentistry-review-2024]] — intraoral scan body accuracy (systematic review)
 - [[implants/james-2025-future-dental-implants-trends-technologies]]
 - [[implants/padhye-2020-quantitative-edentulous-posterior-maxilla]]
 
