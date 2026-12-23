@@ -23,7 +23,7 @@ Cross-sectional, self-administered questionnaire study (n=176: 3rd-year students
 
 Knowledge of SDM was "less than satisfactory" across all groups; 6 of 7 attitude items differed significantly by educational level, with the least-experienced (D3) students far more likely to agree patients should trust clinicians to decide unilaterally (OR 13.00, p=0.01, CI 2.21–74.30) and that SDM threatens their clinical expertise (OR 4.20, p=0.05, CI 1.98–17.90); one reported D4 estimate (OR 1.17, p=0.02, CI 1.17–14.50) has a point estimate identical to its own confidence-interval lower bound — an internal inconsistency present in the source's own Table 4, reproduced here as printed rather than silently corrected.
 
-Sample size is modest and split four ways (smallest cell D3 n=46), single-institution/single-city, self-reported attitudes rather than observed consultations, and most confidence intervals are very wide — treat point estimates as directional, not precise.
+Sample size is modest and split four ways (smallest cell residents n=35), single-institution/single-city, self-reported attitudes rather than observed consultations, and most confidence intervals are very wide — treat point estimates as directional, not precise.
 
 ## 세줄요약
 
@@ -31,7 +31,7 @@ Sample size is modest and split four ways (smallest cell D3 n=46), single-instit
 
 지식은 전 집단에서 "불충분(less than satisfactory)" 수준이었으나 태도 문항 7개 중 6개가 교육 수준에 따라 유의하게 갈렸다. 경험이 가장 적은 D3 학생은 "환자는 임상의가 대신 모든 결정을 내리도록 믿어야 한다"에 동의할 오즈비(Odds Ratio, OR)가 13.00(p=0.01, CI 2.21–74.30), "SDM이 자신의 임상 전문성을 의심받게 만든다"에 동의할 오즈비가 4.20(p=0.05, CI 1.98–17.90)으로 유의하게 높았다. 보고된 D4 수치 하나(OR 1.17, p=0.02, CI 1.17–14.50)는 점추정치가 신뢰구간(Confidence Interval, CI) 하한과 동일한 원문 자체의 내부 불일치로, 임의 교정 없이 원문 그대로 반영·표기함.
 
-표본은 4개 군으로 쪼개져 다소 작고(최소 셀 D3 n=46), 단일 기관·단일 도시이며, 실제 진료 관찰이 아닌 자기보고 태도이고, 대부분의 신뢰구간이 매우 넓어 점추정치를 정밀값이 아니라 방향성으로만 해석해야 한다.
+표본은 4개 군으로 쪼개져 다소 작고(최소 셀 레지던트 n=35), 단일 기관·단일 도시이며, 실제 진료 관찰이 아닌 자기보고 태도이고, 대부분의 신뢰구간이 매우 넓어 점추정치를 정밀값이 아니라 방향성으로만 해석해야 한다.
 
 ## 1. Document Information
 
@@ -70,7 +70,7 @@ Sample size is modest and split four ways (smallest cell D3 n=46), single-instit
   - "SDM is challenging because patients ask me to decide for them" — D3 more likely to strongly agree (OR 19.50, p=0.01, CI 2.19–173.40).
   - "SDM is unrealistic because it takes too much time" — D3 more likely to strongly agree (OR 6.40, p=0.02, CI 1.20–34.01).
 - **⚠ Source-data anomaly (reproduced, not corrected)**: the "somewhat agree" D4 row for "patients should trust clinicians to make all decisions on their behalf" is printed in the source's Table 4 as **OR 1.17, 95% CI 1.17–14.50** — the point estimate is numerically identical to its own lower confidence bound, which is not a mathematically normal regression output (for OR=1.17 with a lower bound at 1.17, the estimate would sit at the very edge of its own interval). This exact figure also appears in the abstract verbatim, so it is not a one-off typesetting slip local to the table — it is the number the authors reported. Most plausibly a mistyped B-coefficient-to-OR conversion or a transposed digit (β=1.42 is given alongside it, and exp(1.42)=4.14, not 1.17), but the source gives no erratum. Reproduced here exactly as printed; logged as a `source-data-issue` deviation. Do not treat 1.17 as a precise, load-bearing estimate.
-- **Wide CIs generally**: several attitude ORs carry CIs spanning an order of magnitude or more (e.g. 2.21–74.30, 2.19–173.40, 4.50–145.4). With n=176 split across four educational strata (smallest D3 n=46), these are imprecise estimates of direction and rough magnitude, not precise effect sizes.
+- **Wide CIs generally**: several attitude ORs carry CIs spanning an order of magnitude or more (e.g. 2.21–74.30, 2.19–173.40, 4.50–145.4). With n=176 split across four educational strata (smallest: residents n=35), these are imprecise estimates of direction and rough magnitude, not precise effect sizes.
 
 ## 5. Limitations and Future Work
 
