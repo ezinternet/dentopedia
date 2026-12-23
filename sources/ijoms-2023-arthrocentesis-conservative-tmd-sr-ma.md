@@ -1,8 +1,9 @@
 ---
 title: "A systematic review and meta-analysis of randomized controlled trials comparing arthrocentesis with conservative management for painful temporomandibular joint disorder"
-authors: Author et al.
+authors: Thorpe ARDS, Haddad Y, Hsu J
 year: 2023
-doi: 10.1016/j.ijom.2022.10.008
+doi: 10.1016/j.ijom.2022.12.005
+pmid: "36732095"
 category: [tmj]
 pdf_path: /Users/oracleneo/llm-wiki/papers/ijoms-2023-arthrocentesis-conservative-tmd-sr-ma.pdf
 pdf_filename: ijoms-2023-arthrocentesis-conservative-tmd-sr-ma.pdf
@@ -11,53 +12,42 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA of 7 RCTs (448 patients) comparing arthrocentesis
+SR+MA of 7 RCTs (448 patients, 6-month results; MEDLINE and PubMed) comparing arthrocentesis with conservative management for painful temporomandibular joint disorder with restricted opening.
 
-vs. conservative management for painful TMD; arthrocentesis significantly
+Arthrocentesis gave a small gain in maximum mouth opening (+1.12 mm, 95% CI 0.45–1.78, p=0.001, I²=87%); pain reduction was only borderline (−1.09 cm on the VAS, 95% CI −2.19 to 0.01, p=0.05, I²=100%), with a confidence interval that includes zero.
 
-improved MMO (+1.12 mm, p=0.001) with borderline pain benefit.
+The authors state that these differences are unlikely to be clinically relevant; one trial had low, four uncertain and two high risk of bias.
 
 ## 세줄요약
 
-체계적 고찰 및 메타분석 (SR+MA) of 7 무작위 대조 시험 (RCT)s (448 patients) comparing arthrocentesis
+7개 무작위대조시험 (Randomized Controlled Trial, RCT) 체계적 고찰·메타분석(448명, 6개월 결과; MEDLINE·PubMed) — 개구제한을 동반한 통증성 턱관절장애에서 관절천자 (Arthrocentesis) vs 보존적 치료.
 
-대 (vs). 보존적 (Conservative) management for painful TMD; arthrocentesis 유의미한 (Significant)ly
+최대개구량 (Maximum Mouth Opening, MMO)은 관절천자에서 소폭 우세(+1.12 mm, 95% CI 0.45–1.78, p=0.001, I²=87%); 통증 감소는 경계 수준(시각아날로그척도 −1.09 cm, 95% CI −2.19~0.01, p=0.05, I²=100%)으로 신뢰구간이 0을 포함.
 
-improved MMO (+1.12 mm, p=0.001) with borderline pain benefit.
+저자는 이 차이가 임상적으로 의미 있을 가능성이 낮다고 결론; 비뚤림 위험은 낮음 1편·불확실 4편·높음 2편.
 
 ## 1. Document Information
 - **Journal**: International Journal of Oral and Maxillofacial Surgery 2023;52(8):889–896
-- **DOI**: 10.1016/j.ijom.2022.10.008 (PII S0901-5027(22)00488-X)
+- **DOI**: 10.1016/j.ijom.2022.12.005 (PII S0901-5027(22)00488-X)
 - **Study type**: Systematic review and meta-analysis of RCTs
 
 ## 2. Key Contributions
-- First SR+MA specifically comparing 관절천자 (arthrocentesis) to conservative management in RCT designs
-- Quantifies MMO benefit: +1.12 mm (95% CI: 0.46–1.78, p=0.001) favoring arthrocentesis
-- Pain reduction difference was statistically borderline — clinically modest
-- Identifies 7 eligible RCTs totaling 448 patients
-- Informs shared decision-making between conservative and procedural approaches
+- Quantifies the 6-month MMO benefit of 관절천자 (arthrocentesis): +1.12 mm (95% CI 0.45–1.78, p=0.001)
+- Pain reduction borderline; authors consider the differences unlikely to be clinically relevant
 
 ## 3. Methodology and Architecture
-- Search: MEDLINE, Embase, Cochrane CENTRAL, Web of Science
-- Inclusion: RCTs comparing arthrocentesis (with or without lavage) vs. conservative management (splint, physical therapy, medications)
-- Primary outcomes: MMO (mm), pain (VAS/NRS)
-- Random-effects meta-analysis
-- Risk of bias: Cochrane RoB 2.0
-- GRADE certainty assessment
+- Search: MEDLINE and PubMed; 879 records, 7 RCTs, 448 patients
+- Inclusion: painful, restricted mouth opening with 6-month clinical follow-up
+- Random-effects meta-analysis; Cochrane Risk of Bias Tool 2
 
 ## 4. Key Results and Benchmarks
-- **MMO**: Weighted mean difference +1.12 mm (95% CI 0.46–1.78, p=0.001) favoring arthrocentesis
-- **Pain (VAS)**: Statistically significant but borderline clinical relevance; heterogeneity I² moderate-to-high
-- 7 RCTs included; 448 patients total
-- Most studies: moderate risk of bias (blinding inherently limited for procedural arms)
-- Conclusion: arthrocentesis modestly superior to conservative management; clinical significance is debatable
+- **MMO**: +1.12 mm (95% CI 0.45–1.78, p=0.001, I²=87%)
+- **Pain (VAS)**: −1.09 cm (95% CI −2.19 to 0.01, p=0.05, I²=100%)
+- Risk of bias: 1 low, 4 uncertain, 2 high
 
 ## 5. Limitations and Future Work
-- Small number of eligible RCTs (n=7); publication bias possible
-- High procedural variability (number of lavages, injectate volume, anesthetic use)
-- Short follow-up (most ≤6 months)
-- No comparison with arthroscopy or open surgery
-- Future trials should use DC/TMD subtype stratification
+- Only the abstract page is held; trial-level details (comparators, adverse events) cannot be checked
+- Very high heterogeneity and few trials
 
 ## 6. Related Work
 - Zhang et al. (2024) arthrocentesis with injectable agents SR
