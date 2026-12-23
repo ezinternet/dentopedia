@@ -45,7 +45,7 @@ Retrospective single-arm cohort (n=20 single esthetic-zone implants) of a digita
 ## 2. Key Contributions
 
 - Evaluates a distinctive workflow variant: **prefabricated, guide-delivered provisional crown screwed onto a non-antirotational (indexless) 5° Morse taper implant–abutment interface** in the esthetic zone. The non-antirotational design is proposed to allow intraoperative rotational adaptation of the crown so the planned emergence profile/facial contour can be optimally aligned despite minor guided-placement deviations (the standard antirotational index would lock a single — possibly suboptimal — rotation).
-- First focused clinical evidence on this indexless conical-connection immediate provisionalization concept, distinct from conventional antirotational single-crown protocols.
+- Focused clinical evidence on this indexless conical-connection immediate provisionalization concept, distinct from conventional antirotational single-crown protocols.
 - Reports retention, biologic/technical complications, papilla preservation, marginal bone change, and buccal-contour gain at one year of follow-up after definitive crown delivery.
 
 ## 3. Methodology and Architecture
