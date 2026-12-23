@@ -107,7 +107,7 @@ Clinical takeaway: for implant patients with bruxism, use splint as first-line p
 | Spine paper | Evidence | Key finding |
 |---|---|---|
 | [[tmj/valesan-2021-tmd-prevalence-sr-ma]] | sr+ma | TMD pooled 유병률 ~31%; 여성·청년 우세 |
-| [[tmj/minakuchi-2022-sleep-bruxism-management-sr]] | sr | 수면이갈이 — 스플린트·biofeedback 근거 우위, 약물·BTX 보조 |
+| [[tmj/minakuchi-2022-sleep-bruxism-management-sr]] | sr | 수면이갈이 — 스플린트는 SB 횟수 감소 경향(타 스플린트와 차이 없음, 근거 낮음), biofeedback(근거 중등도)·일부 약물·BTX-A는 특정 지표 유의 감소 |
 | [[tmj/zhang-2021-exercise-vs-splint-tmd-sr-ma]] | sr+ma | 운동요법 ≈ 스플린트 (pain·MMO 유의차 없음, RCT 6편) |
 | [[botulinum-toxin/de-la-torre-canales-2024-botulinum-toxin-a-myogenous]] | umbrella (18 high-quality SR) | BoNT-A > placebo, ≈ standard treatment; 근육 부작용 주의 |
 | [[botulinum-toxin/sahin-2024-comparison-effectiveness-botulinum-toxin-dry]] | rct (4-arm, n=80) | BTX·dry needling·약물·manual 12주 NS — 모두 동등 |
@@ -148,7 +148,7 @@ Clinical takeaway: for implant patients with bruxism, use splint as first-line p
 
 | 중재 | 사슬 작용점 | 근거 | 한계·trade-off |
 |---|---|---|---|
-| **교합스플린트** | 하류 완충(힘 재분포) | 이갈이·TMD에서 1차 보호 — Minakuchi 2022, Song 2021 권고 | 순응도 의존; 행동 자체를 못 줄임 |
+| **교합스플린트** | 하류 완충(힘 재분포) | 이갈이에서 1차 보호 — Song 2021 권고; Minakuchi 2022는 SB 횟수 감소 경향만 보고 | 순응도 의존; 이갈이 횟수 감소 근거는 낮음 |
 | **교합조정 (occlusal adjustment)** | 접촉 형상 재형성 | TMD에 이롭다는 근거 없음; 교합 중재 전체 매우 낮은 확실성 — Singh 2024 Cochrane | 비가역; TMD 1차로 부적절 |
 | **BoNT-A** | 상류 근육 힘 생성 차단 | bruxism 통증·이벤트·교합력 감소 보고 다수 — 단 13/14 SR "critically low" — Coelho 2025 | 마스세터 위축, temporalis 보상(Nobre/de-Souza-Nobre 2024), **골유착 손상(Deng 2023)** |
 
