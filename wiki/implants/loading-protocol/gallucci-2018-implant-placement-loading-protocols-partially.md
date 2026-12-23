@@ -16,7 +16,7 @@ superseded_scope: partial
 ---
 
 > [!note] Partially superseded → [[gallucci-2026-current-state-of-evidence-for]]
-> A larger update from the same PROSPERO registration (CRD42017062420) — 140 studies/10,456 implants vs. this page's 69 studies/449 full texts, with formal RoB2/Newcastle-Ottawa quality assessment this page lacked — revises the weighted-survival and evidence-validation figures for all 9 placement×loading combinations (e.g. Type 1B drops 98.2%→91.6%; Type 2-3A gains validated data where this page had none; several CD/CID tiers upgrade to SCV). This page retains standalone value as the origin of the ITI Type 1-4 / A-B-C placement-timing nomenclature the rest of the wiki cites. Prefer the 2026 update for current survival/validation figures. (set 2026-07-25)
+> A larger update from the same PROSPERO registration (CRD42017062420) — 140 studies/10,456 implants vs. this page's 69 studies/449 full texts — revises the weighted-survival and evidence-validation figures for all 9 placement×loading combinations (e.g. Type 1B drops 98.2%→91.6%; Type 2-3A gains validated data where this page had none; several CD/CID tiers upgrade to SCV). This page retains standalone value as the origin of the ITI Type 1-4 / A-B-C placement-timing nomenclature the rest of the wiki cites. Prefer the 2026 update for current survival/validation figures. (set 2026-07-25)
 
 ## Three-line Summary
 
