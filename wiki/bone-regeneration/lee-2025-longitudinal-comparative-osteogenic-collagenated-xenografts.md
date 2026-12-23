@@ -41,13 +41,13 @@ relations:
 
 Beagle controlled study (n=13 dogs, standardized 10×3×4 mm mandibular defects) directly compared OCS-B Collagen® (NIBEC, Korea) vs Bio-Oss® Collagen (Geistlich) by micro-CT, histomorphometry, and resonance frequency analysis at 8, 16, and 48 weeks (24 weeks post-implant).
 Both collagenated xenografts achieved significantly greater bone volume than no-graft control at 8 and 16 weeks (p<0.0001), with no statistically significant difference between the two graft materials on any endpoint — BMD, BV/TV, BIC, or ISQ.
-OCS-B Collagen® is non-inferior to Bio-Oss® Collagen for GBR bone regeneration and peri-implant osseointegration, providing preclinical validation for the Korean DBBM alternative.
+OCS-B Collagen® performed similarly to Bio-Oss® Collagen (no significant difference; no formal non-inferiority margin was tested) for GBR bone regeneration and peri-implant osseointegration, as preclinical support for the Korean DBBM alternative.
 
 ## 세줄요약
 
 비글견(n=13) 하악 표준화 결손(10×3×4 mm) 모델에서 이종골 콜라겐 복합재료 (Collagenated Xenograft) 2종 — OCS-B Collagen® [NIBEC, 한국] vs Bio-Oss® Collagen [Geistlich, 스위스] — 을 미세 컴퓨터단층촬영 (Micro-CT), 조직형태계측 (Histomorphometry), 공명주파수분석 (Resonance Frequency Analysis, RFA)으로 8·16주 및 임플란트식립 후 24주 추적 비교한 전임상 대조 연구.
 양 이종골 이식재 모두 8·16주에 대조군 대비 골부피 (Bone Volume, BV) 및 BV/총부피 (BV/TV) 유의하게 증가(p<0.0001); 두 제품 간 골무기질밀도 (Bone Mineral Density, BMD)·BV·골-임플란트 접촉률 (Bone-to-Implant Contact, BIC)·임플란트 안정성 지수 (Implant Stability Quotient, ISQ) 모두 유의차 없음.
-OCS-B Collagen®의 Bio-Oss Collagen® 대비 비열등성 (Non-Inferiority) 확인 — 골유도골재생 (Guided Bone Regeneration, GBR) 및 임플란트 골유착에서 동등한 임상 결과 기대.
+OCS-B Collagen®의 Bio-Oss Collagen® 과 유의차 없음(비열등성 한계를 설정한 검정은 아님) — 골유도골재생 (Guided Bone Regeneration, GBR) 및 임플란트 골유착에서 비슷한 전임상 결과.
 
 ## Summary
 
@@ -55,7 +55,7 @@ This in vivo study from Seoul National University and NIBEC (Korea) is the first
 
 ## Key Contributions
 
-- Establishes preclinical non-inferiority of OCS-B Collagen® vs Bio-Oss® Collagen across all measured endpoints
+- No significant preclinical difference between OCS-B Collagen® and Bio-Oss® Collagen across all measured endpoints
 - Documents collagen crosslinking difference: OCS-B.C (gelation/crosslinked) vs Bio-Oss.C (non-crosslinked) — no outcome impact detected
 - Confirms both products support effective osseointegration following GBR (BIC and ISQ comparable at 24 wk post-implant)
 - Both DBBM-C products significantly outperform spontaneous healing for BV maintenance at 8 and 16 weeks
