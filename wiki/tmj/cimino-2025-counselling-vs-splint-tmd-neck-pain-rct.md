@@ -42,7 +42,7 @@ The key clinical message is that counselling — a low-cost, risk-free self-mana
 ## Key Contributions
 
 - Demonstrates that adding an occlusal splint (교합안정장치) to counselling does not improve cervical outcomes beyond counselling alone in TMD patients with neck pain
-- First RCT specifically powered to detect between-group cervical differences in this population
+- RCT designed to detect between-group cervical differences in this population
 - Both modalities produce clinically real (if modest) improvement in neck pain VAS (~7–8 mm) and NDI (~3–4 points) over 3 months
 - Supports conservative self-management counselling as first-line treatment for TMD comorbid with neck pain
 - Highlights need for adherence monitoring in splint trials — compliance was not formally measured
