@@ -3,7 +3,7 @@ title: "Validity of the dental operating microscope and selective dentin removal
 authors: Liliana A. Camacho-Aparicio et al.
 year: 2022
 date: 2022-05-04
-doi: 10.4317/jced.58792
+doi: 10.4317/jced.59347
 journal: Journal of Clinical and Experimental Dentistry 14(6):e471-e478
 source: camacho-aparicio-2022-dom-ultrasonic-mb2-maxillary-molar.md
 evidence_level: in-vivo
