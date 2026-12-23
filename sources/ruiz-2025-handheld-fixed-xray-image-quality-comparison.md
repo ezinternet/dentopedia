@@ -42,7 +42,7 @@ In-vitro comparative study (acrylic block + aluminum step-wedge, 2 CMOS sensor s
 
 ## 2. Key Contributions
 
-- First objective, ImageJ-based gray-value quantification (rather than subjective/examiner-rated assessment) comparing handheld portable vs fixed intraoral X-ray equipment across two different CMOS sensor systems (Digora Toto, Snapshot).
+- Objective, ImageJ-based gray-value quantification (rather than subjective/examiner-rated assessment) comparing handheld portable vs fixed intraoral X-ray equipment across two different CMOS sensor systems (Digora Toto, Snapshot).
 - Isolates equipment-intrinsic image-quality effects from operator hand-movement/fatigue by mounting the handheld unit on a stable platform — a methodological control not present in prior subjective-evaluation studies.
 - Demonstrates that noise direction (increase vs decrease with handheld equipment) is sensor-dependent, implicating CMOS sensor sensitivity, image-processing algorithms, scintillator materials, and detector electronics as interacting variables rather than handheld equipment having a uniform noise effect.
 - Provides step-wedge-based objective contrast quantification (% contrast variation formula) as a reusable method for future handheld-vs-fixed comparisons.
