@@ -1,8 +1,8 @@
 ---
 title: "Watanabe Toothpick Method (이쑤시개법) of Toothbrushing — Evidence Synthesis"
-authors: synthesis page (compiled by Claude from 7 wiki entries, ingested 2026-06-19)
+authors: synthesis page (compiled by Claude from 7 toothpick-method wiki entries, ingested 2026-06-19; 4 general brushing-instruction papers added as context 2026-12-24)
 year: 2026
-date: 2026-09-14
+date: 2026-12-24
 category: overviews
 evidence_level: synthesis
 source_collection: internal
@@ -24,7 +24,9 @@ relations:
 > - 두 가지 차별적 기전: ① 인접면(proximal) 치면세균막(dental plaque) 제거력 우수, ② 단순 청소가 아니라 치은 창상치유(wound healing) 자극 — 치은 기저세포 증식 스케일러 대비 약 2.5배↑·섬유아세포 활성화(Lee 2020 인용).
 > - 원전 근거: Morita 1998 RCT(n=20)에서 TPM이 Bass법보다 **인접면** 플라그를 유의하게 더 제거 — 와타나베(T. Watanabe)가 공저자인 명명 논문.
 > - 그러나 기법 비교 근거 자체는 약함: Rajwani 2020 SR(13편)은 "어느 수동 칫솔질법도 우월하다 결론 불가"(이질성 과도), TPM은 13편 중 단 1편(Morita)에서만 검증.
-> - 지도 빈도가 중요: Ishikawa 1995(지역사회)에서 TPM 지도 3회군만 치은 발적·종창 유의 개선, 1회군은 1년 후 무변화 — 반복 교육 > 단일 교육.
+> - 지도 빈도가 중요: Ishikawa 1995(지역사회)에서 TPM 지도 3회군만 치은 발적·종창 유의 개선, 1회군은 1년 후 무변화 — 반복 교육 > 단일 교육(비무작위 비교).
+> - **지도 방식에 대한 맥락 근거(TPM 시험 아님, 2026-12-24 추가)**: 스마트 칫솔·거울 피드백은 아동에서 말로 하는 지도와 같은 수준(플라그 −40.5% vs −40.57%, Jeong 2022), 가상현실(Virtual Reality, VR) 지도는 성인 30명·2주에서 플라그 지수가 더 줄었으나 예비 결과(Kwon 2026). → 도구보다 **반복**이 먼저 [추론].
+> - **환자가 실제로 닦는 시간**: 지도받지 않은 성인의 수동 칫솔질은 평균 87.3초(Thomassen 2026 SR). 치간마다 눌러 넣는 TPM을 이 시간 안에 전악에 하기는 빠듯할 수 있어, 자가 수행을 권할 때는 부위를 정해 주는 편이 현실적 [추론].
 > - 특수·고위험 집단 확장: 2형 당뇨(T2DM) 치주염서 SRP에 TPM 추가 시 치은출혈(BOP) −16.5% vs SRP단독 −7.3%, 혈청 내독소(serum endotoxin) 유의 감소한 유일 군(Lee 2020); 정신질환자 위생프로그램의 한 요소로 플라그 감소(Mun 2013, 단독효과 분리 불가).
 > - 임플란트 주위 점막염(Peri-Implant Mucositis, PIM): TPM은 약제 전달 수단으로 유효하나 **기계적 단독(식염수-TPM)은 12균종 중 5종을 오히려 증가** — 항균제(천연 Cibotium 추출물 또는 클로르헥시딘) 병용 필수(Kim 2025).
 > - 입증된 효과는 대부분 "전문가 시술" 기준(Lee·Kim·Mun 모두 훈련된 술자가 시행) — 환자 자가 수행의 동등성은 미확인, 추가 내원·짧은 추적이 교란.
@@ -35,7 +37,7 @@ relations:
 
 7-paper synthesis (1995–2026) on the Watanabe toothpick method (TPM): a double-row brush technique with a dual mechanism — superior proximal plaque removal and gingival wound-healing stimulation (~2.5× basement-cell proliferation vs scaler); the origin RCT confirms TPM > Bass on proximal plaque (Morita 1998), and benefits extend to diabetic periodontitis (BOP −16.5% vs SRP alone −7.3%, serum endotoxin decreased; Lee 2020 RCT) and peri-implant mucositis as an agent-delivery vehicle (Kim 2025 RCT).
 
-Repeated instruction is essential — 3-session instruction improved gingival outcomes while 1-session showed no change at 1 year (Ishikawa 1995); technique-comparison evidence is weak (no manual technique proven superior in heterogeneous 13-study SR; Rajwani 2020); mechanical TPM alone without antimicrobial increased 5/12 bacterial species in peri-implant mucositis, requiring an antimicrobial agent (Kim 2025).
+Repeated instruction appears important — 3-session instruction improved gingival redness and swelling while 1-session showed no change at 1 year (Ishikawa 1995, non-randomized); technique-comparison evidence is weak (no manual technique proven superior in heterogeneous 13-study SR; Rajwani 2020); mechanical TPM alone without antimicrobial increased 5/12 bacterial species in peri-implant mucositis, requiring an antimicrobial agent (Kim 2025).
 
 Most proven benefits come from professionally delivered TPM, and self-performed equivalence is unconfirmed; critically, the wooden toothpick (an interdental *tool*, not a brushing method) is the naming opposite — vertical technique, >3×/day, >3 years associated with interdental papilla loss and black triangles (El Haddad 2026 cross-sectional, n=69).
 
@@ -79,9 +81,22 @@ The method's distinctive claim is a **dual mechanism**: it is not only a plaque-
 ## Decision Points
 
 1. **Consider TPM when** the goal is interproximal plaque, gingival inflammation/bleeding control, or a healing stimulus — particularly in **bleeding-prone / diabetic** patients and **peri-implant** maintenance.
-2. **Delivery & teaching**: benefit is strongest with **professional delivery and repeated instruction** (Ishikawa: 3× > 1×). Treat self-performed TPM as unproven-equivalent and reinforce technique.
+2. **Delivery & teaching**: benefit is strongest with **professional delivery and repeated instruction** (Ishikawa: 3× > 1×). Treat self-performed TPM as unproven-equivalent and reinforce technique. Because unsupervised manual brushing averages about 87 s, name the sites where the patient should use it rather than asking for the whole mouth [inference].
 3. **Around implants, pair with an antimicrobial** — mechanical TPM alone is insufficient (Kim 2025).
 4. **Do not conflate with wooden toothpicks.** Counsel against frequent/vertical **wooden-toothpick** interdental poking, which is associated with **papilla loss / black triangles** (El Haddad 2026). The brushing method and the wooden tool share a name only.
+
+## Teaching the Method — Context From General Brushing Studies (added 2026-12-24)
+
+None of these four papers tested the toothpick method. They are used only to judge how it might be taught and whether patients can realistically do it.
+
+| Paper | Design | Finding | What it means for TPM [inference] |
+|---|---|---|---|
+| [[periodontics/oral-hygiene-instruction/thomassen-2026-exploring-toothbrushing-duration-among]] | SR, 12 studies, n=1246 | Uninstructed adults brushed manually for **87.3 s** on average (95% CI 68.5–106.1) | A method worked embrasure by embrasure competes with a short real-world brushing time; assign priority sites |
+| [[periodontics/oral-hygiene-instruction/jeong-2022-efficacy-of-tooth-brushing-via]] | RCT, 42 children | Smart brush and mirror feedback vs verbal instruction: plaque −40.5% vs −40.57% (p=0.44) | Technology did not beat a hygienist's explanation |
+| [[periodontics/oral-hygiene-instruction/kwon-2026-effectiveness-virtual-reality-based-toothbrushing]] | RCT, 30 adults, 2 weeks | VR vs one-to-one instruction: plaque index −0.44 vs −0.07 (p=0.012); bleeding unchanged | Promising but very small and short |
+| [[periodontics/oral-hygiene-instruction/saraf-2024-comparative-evaluation-learning-outcome-toothbrushing]] | RCT, 43 preschoolers, 8 days | Cartoon aid vs model: no difference (P=0.965) | Format of the aid mattered little |
+
+Read with Ishikawa 1995, the practical order is: repeat the instruction, choose the sites, and treat gadgets as optional. Whether self-performed TPM holds up at home over months remains untested.
 
 ## Limitations of the Evidence Base
 
@@ -99,3 +114,7 @@ The method's distinctive claim is a **dual mechanism**: it is not only a plaque-
 - [[periodontics/oral-hygiene-instruction/lee-2020-watanabe-toothpick-method-srp-diabetic-periodontitis-rct]] — diabetic periodontitis adjunct (bleeding, endotoxin)
 - [[implants/peri-implantitis/kim-2025-toothpick-method-cibotium-peri-implant-mucositis-rct]] — peri-implant mucositis (agent vehicle)
 - [[interdental-cleaning/el-haddad-2026-toothpick-use-interdental-papilla-loss-cross-sectional]] — wooden-toothpick harm (papilla loss) — naming counterpoint
+- [[periodontics/oral-hygiene-instruction/thomassen-2026-exploring-toothbrushing-duration-among]] — context: real brushing time
+- [[periodontics/oral-hygiene-instruction/jeong-2022-efficacy-of-tooth-brushing-via]] — context: smart-mirror instruction in children
+- [[periodontics/oral-hygiene-instruction/kwon-2026-effectiveness-virtual-reality-based-toothbrushing]] — context: VR instruction in adults
+- [[periodontics/oral-hygiene-instruction/saraf-2024-comparative-evaluation-learning-outcome-toothbrushing]] — context: cartoon aid in preschoolers
