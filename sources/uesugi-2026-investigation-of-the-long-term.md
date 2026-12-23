@@ -16,7 +16,7 @@ tags: [zygomatic-implants, all-on-four, long-term, survival, sinusitis, platform
 
 ## Why Ingested
 
-- All-on-x cohort sweep: largest long-term (3-13 yr) zygomatic + conventional implant cohort (203 patients, 923 implants)
+- All-on-x cohort sweep: long-term (3-13 yr) zygomatic + conventional implant cohort (203 patients, 923 implants)
 - Connects to existing zygomatic/all-on-4 wiki pages: [[implants/full-arch/scocca-2026-zygomatic-implants-head-neck-cancer-sr-ma]] (zygomatic SR), [[implants/full-arch/menchini-fabris-2025-zygomatic-full-arch-3yr]] (3-yr zygomatic), [[implants/full-arch/uesugi-2024-risk-factors-early-failure-all-on-four]] (earlier Uesugi early failure paper), [[implants/full-arch/grandi-2025-zygomatic-hybrid-full-arch-1yr]] (hybrid zygomatic), [[implants/full-arch/gianfreda-2025-trans-sinus-full-arch-sr-ma]] (trans-sinus SR)
 
 ## Three-line Summary
