@@ -18,7 +18,7 @@ tags: [black-stain, caries, actinomyces, iron-sulfur, saliva, pediatric-dentistr
 
 ## Three-line Summary
 
-Narrative review of English-language literature (2001–2014) on black stain (BS) etiology, prevalence, microbiological profile, chemical composition, and caries association — primarily pediatric populations; no formal PRISMA protocol.
+Narrative review of literature (2001–2014; MEDLINE, no language restriction) on black stain (BS) etiology, prevalence, microbiological profile, chemical composition, and caries association — primarily pediatric populations; no formal PRISMA protocol.
 
 BS prevalence ranged 2.4–18% with equal sex distribution; deposits are dominated by low-cariogenic Actinomyces species, with ferric sulfide compounds responsible for dark pigmentation, and patients show elevated salivary calcium and buffering capacity.
 
@@ -38,7 +38,7 @@ Black stain (BS) is an extrinsic dark pigmentation appearing as a line or coales
 
 Prevalence ranges from 2.4% to 18% with roughly equal sex distribution. The microflora of BS deposits is dominated by *Actinomyces* species rather than the cariogenic *Streptococcus mutans* and *Lactobacillus*, conferring lower acidogenic potential than regular dental plaque. Chemically, iron/copper and sulfur compounds (including ferric sulfide) are responsible for the characteristic dark color.
 
-In patients with BS, saliva shows higher calcium concentrations and higher buffering capacity, creating an environment less conducive to demineralization. The majority of reviewed studies confirm that BS is associated with lower caries experience (DMFT/dmft). Contributing factors include dietary habits (vegetables, fruits, dairy products, eggs, soy sauce), iron supplementation, and socioeconomic context.
+In patients with BS, saliva shows higher calcium concentrations and higher buffering capacity, creating an environment less conducive to demineralization. Most reviewed studies associate BS with lower caries experience (DMFT/dmft), but several found no significant association. Contributing factors include dietary habits (vegetables, fruits, dairy products, eggs, soy sauce), iron supplementation, and socioeconomic context.
 
 ## Key Contributions
 
@@ -50,7 +50,7 @@ In patients with BS, saliva shows higher calcium concentrations and higher buffe
 
 ## Methodology
 
-Narrative review. Literature: English-language studies published 2001–2014 reporting on black stain prevalence, etiology, microbiota, or caries association — primarily pediatric populations. No formal PRISMA protocol or risk-of-bias assessment reported.
+Narrative review. Literature: MEDLINE studies published 2001–2014, no language restriction, reporting on black stain prevalence, etiology, microbiota, or caries association — primarily pediatric populations. No formal PRISMA protocol or risk-of-bias assessment reported.
 
 ## Results
 
