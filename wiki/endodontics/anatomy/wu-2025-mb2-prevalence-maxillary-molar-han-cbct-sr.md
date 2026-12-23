@@ -15,7 +15,7 @@ tags: [MB2, CBCT, maxillary-molar, canal-morphology, Han, prevalence]
 
 ## Three-line Summary
 
-SR+MA (14 CBCT studies, 15,639 participants / 35,929 teeth) of second mesiobuccal canal (MB2) prevalence specifically in the Han Chinese population — the largest ethnic group worldwide.
+SR+MA (14 CBCT studies, 15,639 participants / 35,929 teeth) of second mesiobuccal canal (MB2) prevalence specifically in the Han Chinese population.
 
 Pooled MB2 prevalence: 63.7% in maxillary first molars and 23.3% in second molars; males had significantly higher odds in both (OR 1.53 and OR 1.79, respectively), with no left-right laterality difference; heterogeneity was very high (I²>95%).
 
@@ -23,7 +23,7 @@ CBCT is essential for MB2 detection in Han patients, and individualized assessme
 
 ## 세줄요약
 
-SR+MA (14개 CBCT 연구, 15,639명/35,929치아): 한족 상악 대구치에서 제2근심협측 근관(MB2) 유병률 분석 — 세계 최대 민족 집단 대상 전용 분석.
+SR+MA (14개 CBCT 연구, 15,639명/35,929치아): 한족 상악 대구치에서 제2근심협측 근관(MB2) 유병률 분석.
 
 상악 제1대구치 63.7%, 제2대구치 23.3%; 남성이 두 치아형에서 유의하게 높은 오즈비(OR 1.53, 1.79); 좌우 차이 없음; 이질성 매우 높음(I²>95%).
 
@@ -34,7 +34,7 @@ Systematic review and meta-analysis of 14 CBCT-based studies (15,639 participant
 
 ## Key Contributions
 - Population-specific reference: Han Chinese MB2 CBCT prevalence benchmarks
-- First SR+MA showing sex-based differences in MB2 prevalence within Han population
+- SR+MA showing sex-based differences in MB2 prevalence within Han population
 - Confirms CBCT as essential for MB2 detection; supports individualized diagnostic approach
 
 ## Methodology
