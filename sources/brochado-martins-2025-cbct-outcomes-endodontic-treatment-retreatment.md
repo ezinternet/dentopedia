@@ -17,7 +17,7 @@ radiology 카테고리(비판적 정당화). CBCT가 진단가치는 높으나 �
 
 SR+MA (19 studies; PubMed/Embase/WOS to March 2024) evaluating CBCT-assessed periapical healing and prognostic factors after primary endodontic treatment and retreatment.
 
-CBCT healing rates diverged by criteria: 87% (81–91%) under loose and 36% (22–53%) under strict definitions; success rates were 85% (loose) vs 45% (strict), with strict-criteria CBCT results approximating periapical-radiograph loose-criteria outcomes.
+CBCT healing rates diverged by criteria: 87% (81–91%) under loose and 36% (22–53%) under strict definitions; success rates were 85% (loose) vs 45% (strict), with loose-criteria CBCT results similar to loose-criteria periapical-radiograph outcomes.
 
 These findings suggest routine CBCT for outcome follow-up may not be justified and calls for standardized healing criteria before CBCT is adopted as a routine endpoint.
 
@@ -25,7 +25,7 @@ These findings suggest routine CBCT for outcome follow-up may not be justified a
 
 CBCT를 이용한 근관치료·재치료 후 치근단 치유 및 예후인자를 평가한 SR+MA(19편; 2024년 3월까지).
 
-CBCT 치유율은 기준에 따라 크게 달라짐: 느슨한(loose) 기준 87%(81–91%), 엄격한(strict) 기준 36%(22–53%); 성공률은 각 85%·45%이며, strict CBCT 기준이 일반 방사선 loose 기준과 유사한 수치를 보임.
+CBCT 치유율은 기준에 따라 크게 달라짐: 느슨한(loose) 기준 87%(81–91%), 엄격한(strict) 기준 36%(22–53%); 성공률은 각 85%·45%이며, loose 기준의 CBCT는 loose 기준의 치근단 방사선과 유사한 수치를 보임.
 
 이 결과는 루틴 CBCT 추적 평가의 정당성에 의문을 제기하며, CBCT를 표준 추적 지표로 채택하기 전에 치유 기준의 표준화가 필요함을 강조.
 
@@ -41,7 +41,7 @@ Journal of Endodontics 2025;51(6):687-706 · Joao Filipe Brochado Martins, Athin
 PubMed/Embase/WOS(~2024.3), 19편. RoB·GRADE, meta-analysis+meta-regression.
 
 ## 4. Key Results and Benchmarks
-치유율 loose 87%(81-91)/strict 36%(22-53); 성공률 loose 85%/strict 45% [확인]. strict 기준이 치근단 방사선 loose와 유사 - 루틴 CBCT 추적 회의.
+치유율 loose 87%(81-91)/strict 36%(22-53); 성공률 loose 85%/strict 45% [확인]. loose 기준에서 CBCT와 치근단 방사선이 유사 - 루틴 CBCT 추적 회의.
 
 ## 5. Limitations and Future Work
 기준 정의 이질, 관찰연구 포함.
