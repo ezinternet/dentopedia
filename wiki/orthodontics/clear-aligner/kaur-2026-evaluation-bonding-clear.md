@@ -26,10 +26,10 @@ relations:
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - 투명교정장치 부착체(clear aligner attachment)를 심미 보철물에 접합하는 방법을 다룬 최초의 전용 체계 문헌고찰(SR) — 9편 실험실연구, 4가지 재료 유형 포괄
-> - 리튬 디실리케이트(lithium disilicate, LD)와 모놀리식 지르코니아(monolithic zirconia, MZ) 모두에서 불산(hydrofluoric acid, HFA) 에칭 + Filtek Z350 복합레진이 최고 전단결합강도(shear bond strength, SBS)를 산출
+> - 투명교정장치 부착체(clear aligner attachment)를 심미 보철물에 접합하는 방법을 다룬 체계 문헌고찰(SR) — 9편 실험실연구, 4가지 재료 유형 포괄
+> - 리튬 디실리케이트(lithium disilicate, LD)와 모놀리식 지르코니아(monolithic zirconia, MZ) 모두에서 불산(hydrofluoric acid, HFA) 에칭 + Filtek Z350 복합레진을 저자들이 최적 조합으로 결론 — 단, 개별 연구 결과는 엇갈림(Alsaud: LD에서 air abrasion+Z350 21.80 ± 3.86 MPa가 최고; Çokakoğlu: LD+HFA+Monobond Plus가 6.02 MPa로 최저, MZ+air abrasion이 14.20 MPa로 최고)
 > - HFA 최적 농도: 리튬 디실리케이트에서 9.5–9.6%; 3D 프린팅 레진에서 4% (air abrasion이 HFA보다 우세)
-> - 모놀리식 지르코니아에서는 HFA ≥ air abrasion > 레이저 순; 실란(silane) + Superbond C&B 조합이 33.25 ± 4.57 MPa로 가장 높은 수치 보고
+> - 모놀리식 지르코니아에서는 Alhunayni 연구에서 HFA > air abrasion > 레이저 순(다른 연구는 air abrasion 최고); 실란(silane) + Superbond C&B 조합이 33.25 ± 4.57 MPa로 가장 높은 수치 보고
 > - 표면거칠기(surface roughness, Ra) ↑가 결합강도 ↑을 의미하지 않음 — 접착은 다인자(roughness + 표면에너지 + 젖음성 + 화학결합 + 접착제)의 복합결과
 > - 유동형 복합레진(flowable composite)은 충전형(packable, Filtek Z350)에 비해 일관되게 낮은 결합강도 — 부착체 제작 시 packable 우선
 > - 3D 프린팅 보철물: air abrasion + Single Bond Universal (SBU) = 14.84 ± 2.24 MPa; 비스아크릴 복합재: 비열 플라즈마(non-thermal plasma) 처리가 가장 우수
@@ -39,17 +39,17 @@ relations:
 
 ## Three-line Summary
 
-A PRISMA-compliant SR of 9 in vitro studies (2015–2025) evaluated surface treatments and bonding agents for clear aligner attachments on aesthetic crown materials (lithium disilicate, monolithic zirconia, 3D-printed resin, bis-acryl composite). Hydrofluoric acid (HFA) etching combined with Filtek Z350 composite consistently produced the highest shear bond strength (SBS) on both lithium disilicate and monolithic zirconia across included studies. However, surface roughness did not linearly predict bond strength, and narrative synthesis without meta-analysis was required due to substantial study heterogeneity.
+A PRISMA-compliant SR of 9 in vitro studies (2015–2025) evaluated surface treatments and bonding agents for clear aligner attachments on aesthetic crown materials (lithium disilicate, monolithic zirconia, 3D-printed resin, bis-acryl composite). Hydrofluoric acid (HFA) etching combined with Filtek Z350 composite was the authors' preferred protocol for lithium disilicate and monolithic zirconia, although individual studies disagreed (air abrasion gave the highest shear bond strength (SBS) on lithium disilicate in Alsaud and on zirconia in Çokakoğlu). However, surface roughness did not linearly predict bond strength, and narrative synthesis without meta-analysis was required due to substantial study heterogeneity.
 
 ## 세줄요약
 
-투명교정장치 부착체(clear aligner attachment)를 심미 보철물(리튬 디실리케이트·모놀리식 지르코니아·3D 프린팅 레진·비스아크릴)에 접합하는 방법을 다룬 PRISMA 체계 문헌고찰 — 9편 실험실연구(2015–2025). 불산(hydrofluoric acid, HFA) 에칭 + Filtek Z350 복합레진이 리튬 디실리케이트와 모놀리식 지르코니아에서 가장 높은 전단결합강도(shear bond strength, SBS)를 보였으며, 표면거칠기(surface roughness, Ra) 증가가 결합강도 향상을 선형적으로 보장하지 않는다는 점이 강조되었다. 이질성으로 인해 메타분석 불가, 서술적 합성에 그쳤고 모든 근거가 실험실 연구라는 한계가 있다.
+투명교정장치 부착체(clear aligner attachment)를 심미 보철물(리튬 디실리케이트·모놀리식 지르코니아·3D 프린팅 레진·비스아크릴)에 접합하는 방법을 다룬 PRISMA 체계 문헌고찰 — 9편 실험실연구(2015–2025). 불산(hydrofluoric acid, HFA) 에칭 + Filtek Z350 복합레진이 리튬 디실리케이트와 모놀리식 지르코니아에서 저자들이 권고한 조합이나 개별 연구에서는 air abrasion이 더 높은 전단결합강도(shear bond strength, SBS)를 보인 경우도 있었으며, 표면거칠기(surface roughness, Ra) 증가가 결합강도 향상을 선형적으로 보장하지 않는다는 점이 강조되었다. 이질성으로 인해 메타분석 불가, 서술적 합성에 그쳤고 모든 근거가 실험실 연구라는 한계가 있다.
 
 ## Summary
 
 This SR fills a specific clinical gap: adult clear aligner patients who have aesthetic crown restorations (lithium disilicate, monolithic zirconia) need reliable attachment bonding on crown surfaces — not natural enamel. Nine in vitro studies (2015–2025) were identified across Scopus, PubMed, and Web of Science from 260 initial records. Risk of bias assessed with the QUIN tool: 7 low risk, 2 medium risk.
 
-The primary finding is that hydrofluoric acid etching (1 min, ~9.5–9.6%) combined with Filtek Z350 packable composite resin achieves the highest SBS for both lithium disilicate and monolithic zirconia crown materials. Sandblasting (air abrasion with 50 µm Al2O3) is the preferred clinical alternative because HFA requires strict isolation (rubber dam) due to its highly corrosive nature.
+The primary finding is that hydrofluoric acid etching (1 min, ~9.5–9.6%) combined with Filtek Z350 packable composite resin is the authors' recommended protocol for both lithium disilicate and monolithic zirconia. The included studies were not uniform: HFA ranked highest in Fayyadh (LD) and Alhunayni (MZ), whereas air abrasion ranked highest in Alsaud (LD, 21.80 ± 3.86 MPa) and Çokakoğlu (MZ, 14.20 ± 6.26 MPa; LD + HFA was lowest, 6.02 ± 2.19 MPa). Sandblasting (air abrasion with 50 µm Al2O3) is the preferred clinical alternative because HFA requires strict isolation (rubber dam) due to its highly corrosive nature.
 
 A novel finding underscored across studies: bond strength depends not only on surface roughness but on the interaction between surface topography, surface energy, wettability, and chemical bonding mechanisms. Excessive roughness may create voids and stress concentration sites that paradoxically reduce bond strength.
 
@@ -57,8 +57,8 @@ The 3D-printed crown with prefabricated attachment is identified as a promising 
 
 ## Key Contributions
 
-1. **First SR** dedicated to clear aligner attachment bonding on aesthetic crown materials (not natural tooth enamel)
-2. **HFA protocol hierarchy established**: 9.5–9.6% HFA + Filtek Z350 = optimal for LD and MZ; 4% HFA less effective than AA on 3D-printed resin
+1. **Dedicated SR** on clear aligner attachment bonding on aesthetic crown materials (not natural tooth enamel)
+2. **Recommended protocol**: 9.5–9.6% HFA + Filtek Z350 for LD and MZ (authors' conclusion; study rankings were mixed); 4% HFA less effective than AA on 3D-printed resin
 3. **Ra ≠ SBS** (non-linear relationship confirmed): adhesion is multifactorial — roughness alone insufficient predictor
 4. **Packable > flowable**: Filtek Z350 (packable) consistently outperforms flowable variants for attachment fabrication
 5. **Primer selection matters on zirconia**: MDP and Universal primers outperform silane alone; silane + Superbond C&B combination = 33.25 ± 4.57 MPa (highest reported)
@@ -122,7 +122,7 @@ Key: On LD, air abrasion produces the highest Ra but HFA produces the highest SB
 
 ### Clinical Recommendations (from SR)
 
-1. **LD crowns**: Etch with HFA (9.5–9.6%, 1 min) + Filtek Z350 composite → highest SBS; avoid phosphoric acid
+1. **LD crowns**: Etch with HFA (9.5–9.6%, 1 min) + Filtek Z350 composite (authors' recommendation; air abrasion was higher in some studies); avoid phosphoric acid
 2. **Monolithic zirconia**: HFA + Filtek Z350 or silane + Superbond C&B after HFA; sandblasting = clinical alternative; MDP/Universal primers preferred over silane
 3. **3D-printed resin**: Sandblast (50 µm Al2O3) + Single Bond Universal
 4. **All protocols**: Use packable composite (Z350) over flowable; isolate well when using HFA (rubber dam)
