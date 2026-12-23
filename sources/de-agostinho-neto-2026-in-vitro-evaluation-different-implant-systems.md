@@ -25,7 +25,7 @@ In vitro study on fresh low-density bovine ribs comparing three osteotomy system
 
 Nothing reached significance: no differences between cervical/body/apical regions, none between systems on microarchitecture, and none on insertion torque (SIN 35 ± 21.5, VERSAH 43.2 ± 27.1, MAXIMUS 59.6 ± 28.5 N·cm) — though the means ordered MAXIMUS > VERSAH > SIN, a ~70% spread from lowest to highest.
 
-The authors read this as densification approaching a "threshold of utility" in extremely porous bone where trabecular biology, not drill choice, sets primary stability; but with n=5–8/group and SDs of 21–28 N·cm against a 24.6 N·cm mean gap, the study is very likely underpowered — this is a failure to detect a difference, not evidence that none exists.
+The authors read this as densification approaching a "threshold of utility" in extremely porous bone where trabecular biology, not drill choice, sets primary stability; but with n=5–8/group and SDs of 21–28 N·cm against a 24.6 N·cm [calc] mean gap, the study is very likely underpowered — this is a failure to detect a difference, not evidence that none exists.
 
 ## 세줄요약
 
@@ -33,7 +33,7 @@ The authors read this as densification approaching a "threshold of utility" in e
 
 유의차 전무: 경부/체부/근단부 간 차이 없음, 시스템 간 미세구조 차이 없음, 식립 토크도 차이 없음 (SIN 35 ± 21.5, VERSAH 43.2 ± 27.1, MAXIMUS 59.6 ± 28.5 N·cm) — 다만 평균 순서는 MAXIMUS > VERSAH > SIN으로 최저–최고 약 70% 차이.
 
-저자는 이를 극도로 다공성인 골에서 골밀도화가 "유용성의 한계점 (threshold of utility)"에 도달해 드릴 선택보다 해면골 생물학이 1차 안정성을 지배하는 것으로 해석하나, 군당 n=5–8에 표준편차 21–28 N·cm가 평균 격차 24.6 N·cm를 덮는 구조 — **검정력 부족**이 유력하다. "차이를 못 찾았다"이지 "차이가 없다"가 아니다.
+저자는 이를 극도로 다공성인 골에서 골밀도화가 "유용성의 한계점 (threshold of utility)"에 도달해 드릴 선택보다 해면골 생물학이 1차 안정성을 지배하는 것으로 해석하나, 군당 n=5–8에 표준편차 21–28 N·cm가 평균 격차 24.6 N·cm [계산]를 덮는 구조 — **검정력 부족**이 유력하다. "차이를 못 찾았다"이지 "차이가 없다"가 아니다.
 
 ## 1. Document Information
 
@@ -79,7 +79,7 @@ The authors read this as densification approaching a "threshold of utility" in e
 **★ Two reporting problems that must travel with these numbers:**
 
 1. **The abstract's inequality is written backwards.** It reports "no statistically significant differences … (p < 0.05)" — twice. For a null result this must be **p > 0.05**. The Discussion writes it correctly ("…MAXIMUS: 59.6 ± 28.5 N cm; p > 0.05"), which confirms the abstract is the error, not the analysis. (Caveat: the PMC JATS extraction strips italic statistical symbols, so the retrieved text shows "(< 0.05)" and "(= 0.05)" — the leading `p` / `α` is inferred from context and from the Discussion's correctly-signed counterpart.)
-2. **No power analysis, and the design looks underpowered.** With n=5 (micro-CT) / n=8 (torque) per group and SDs of 21.5–28.5 N·cm, an observed 24.6 N·cm SIN→MAXIMUS gap (a ~70% relative difference) still fails to separate. A difference of that size mattering clinically — 35 N·cm sits barely above the 30 N·cm immediate-loading threshold the paper itself cites, while 59.6 N·cm sits comfortably above it — being statistically undetectable is the signature of insufficient n, not of absent effect. Compare [[implants/versah-protocols/de-lima-2026-osseodensification-vs-conventional-drilling-exvivo]], which used a paired design with n=16 and power = 0.80 and *did* separate its groups.
+2. **No power analysis, and the design looks underpowered.** With n=5 (micro-CT) / n=8 (torque) per group and SDs of 21.5–28.5 N·cm, an observed 24.6 N·cm [calc] SIN→MAXIMUS gap (a ~70% relative difference) still fails to separate. A difference of that size mattering clinically — 35 N·cm sits barely above the 30 N·cm immediate-loading threshold the paper itself cites, while 59.6 N·cm sits comfortably above it — being statistically undetectable is the signature of insufficient n, not of absent effect. Compare [[implants/versah-protocols/de-lima-2026-osseodensification-vs-conventional-drilling-exvivo]], which used a paired design with n=16 and power = 0.80 and *did* separate its groups.
 
 ## 5. Limitations and Future Work
 
@@ -112,4 +112,4 @@ The authors read this as densification approaching a "threshold of utility" in e
 - **골 표면적/부피비 (Bone surface/volume ratio, BS/BV)**: micro-CT microarchitecture descriptor — trabecular surface area per unit bone volume. Higher values indicate finer/more-dissected trabecular structure. **Not** a density measure.
 - **미세단층촬영 (micro-Computed Tomography, micro-CT)**: high-resolution 3D X-ray imaging; here 8 μm isotropic voxel on a Skyscan 1172.
 - **유용성의 한계점 (Threshold of Utility)**: this paper's coinage — the point at which bone is so porous that there is insufficient trabecular substance for densification to compact, so the choice of osteotomy instrument stops mattering.
-- **검정력 (Statistical Power)**: probability of detecting a true effect. Not reported here; with n=5–8 and SDs comparable to the group means, power against the observed 24.6 N·cm gap is low — hence "no difference found" ≠ "no difference exists".
+- **검정력 (Statistical Power)**: probability of detecting a true effect. Not reported here; with n=5–8 and SDs comparable to the group means, power against the observed 24.6 N·cm [calc] gap is low — hence "no difference found" ≠ "no difference exists".
