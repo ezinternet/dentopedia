@@ -80,7 +80,7 @@ No statistically significant differences observed among any group (BG0–BG5, TC
 | DSPP | Early | Sporadic ↑ (BG1 d7*) | Sporadic ↑ | Comparable to OM | Comparable to OM |
 | RUNX2 | Early | Sporadic ↑ (BG2 d14*) | Sporadic ↑ (BG3,5 d14*) | Comparable | Comparable |
 | COL1 | Early | No sig change | BG4,5 ↑ d14* | Comparable | Comparable |
-| DMP1 | **Late** | BG2 ↑ d3,7*; BG1 ↓ d7* | BG3–5 ↑ d7*; all BGs ↑ d14* | ↑ d14 only | ↑ d14 only |
+| DMP1 | **Late** | BG2 ↑ d3,7*; BG1 ↓ d7* | BG3–5 ↑ d7*; BG2–5 ↑ d14* | ↑ d14 only | ↑ d14 only |
 | BSP | **Late** | BG2 ↑↑ d3,7* | BG3–5 ↑↑ d3,7* (BG5 highest) | No sig diff vs OM | No sig diff vs OM |
 
 *p<0.05 vs OM group
