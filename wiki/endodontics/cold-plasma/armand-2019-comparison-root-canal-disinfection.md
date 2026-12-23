@@ -15,7 +15,7 @@ tags: [cold-plasma, PDT, photodynamic-therapy, E-faecalis, root-canal-disinfecti
 
 ## Three-line Summary
 
-In vitro study (n=100 extracted single-rooted teeth, 1-week E. faecalis ATCC 29212 biofilm) performing the first direct head-to-head comparison of cold plasma jet (He and He/O₂) versus photodynamic therapy (PDT) for root canal disinfection.
+In vitro study (n=100 extracted single-rooted teeth, 1-week E. faecalis biofilm) performing the first direct head-to-head comparison of cold plasma jet (He and He/O₂) versus photodynamic therapy (PDT) for root canal disinfection.
 
 He/O₂ plasma jet (8 min) achieved the greatest CFU reduction (~5.2 log; from log 5.39 to 0.2) with SEM-confirmed complete biofilm elimination and loss of visible dentinal tubule openings — outperforming PDT (ranked second) and pure He plasma (ranked third), all significantly better than control.
 
@@ -31,7 +31,7 @@ He/O₂ > PDT > He 플라즈마의 항균력 순위와 상아세관 개구부의
 
 ## Summary
 
-This in vitro study by Armand et al. (2019) is the first to directly compare cold atmospheric plasma jet (He and He/O₂) against photodynamic therapy (PDT) for disinfection of E. faecalis-contaminated root canals. One hundred extracted single-rooted human teeth were standardised to 12 mm, sterilised, inoculated with E. faecalis (ATCC 29212), and incubated for one week to establish biofilm. Phase 1 established dose–response for He plasma and He/O₂ plasma (2–8 min exposures). Phase 2 directly compared 8-min He plasma, 8-min He/O₂ plasma, and PDT against a control.
+This in vitro study by Armand et al. (2019) is the first to directly compare cold atmospheric plasma jet (He and He/O₂) against photodynamic therapy (PDT) for disinfection of E. faecalis-contaminated root canals. One hundred extracted single-rooted human teeth were standardised to 12 mm, sterilised, inoculated with E. faecalis, and incubated for one week to establish biofilm. Phase 1 established dose–response for He plasma and He/O₂ plasma (2–8 min exposures). Phase 2 directly compared 8-min He plasma, 8-min He/O₂ plasma, and PDT against a control.
 
 He/O₂ plasma delivered a ~5.2 log CFU reduction — near-complete eradication — while PDT ranked second and pure He plasma ranked third, all significantly outperforming the control. SEM confirmed complete biofilm disappearance and obliteration of dentinal tubule openings in the He/O₂ group. The study concludes He/O₂ plasma is a strong sterilisation method against E. faecalis biofilm and a promising adjunct in endodontic treatment.
 
@@ -48,7 +48,7 @@ He/O₂ plasma delivered a ~5.2 log CFU reduction — near-complete eradication 
 | Parameter | Detail |
 |---|---|
 | Sample | 100 single-rooted human extracted teeth, standardised 12 mm length |
-| Pathogen | E. faecalis ATCC 29212, 1-week biofilm |
+| Pathogen | E. faecalis, 1-week biofilm |
 | Groups (Phase 1) | He plasma: 5 exposure times (0/2/4/6/8 min, n=4/subgroup); He/O₂ plasma: same; PDT: control vs. treatment |
 | Groups (Phase 2) | Control, 8-min He plasma, 8-min He/O₂ plasma, PDT (n=10 each) |
 | Outcome measures | CFU/mL counting (quantitative bactericidal); SEM (structural) |
