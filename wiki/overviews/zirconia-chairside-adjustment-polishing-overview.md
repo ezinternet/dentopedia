@@ -27,7 +27,7 @@ relations:
 > - **버 선택**: **텅스텐카바이드 (tungsten carbide) 버는 가장 매끈하지만 강도를 붕괴**시킴(Kheur 978→496 MPa @1.5 mm, 196 MPa @1.0 mm). 다이아몬드 버는 거칠지만 1.5 mm 잔여두께에서 강도 유지. 저속·무주수 스톤 버는 Lava Esthetic에서 강도↓(Phatphutthitham 508→424 MPa). [확인]
 > - **상변태 (t→m phase transformation)**: 결과가 갈린다 — 미검출(Caglar, Chen, Kheur, Shin, Phuntusuntorn) vs 검출·연마로 감소(Lee, Regulska, Yahyazadehfar, Yoo) vs 연마로 오히려 소실(Wertz). 공통 결론: **연마는 상변태층을 늘리지 않고 줄이거나 그대로 둔다.** 측정법 차이(Wertz: ISO 표준식이 2단계 변태를 놓침)가 불일치 원인 후보. [확인]
 > - **색·투광성**: 연삭 단독은 적포도주 침지 후 임상 허용치 초과(Soares ΔE00 >1.8); **글레이즈가 색안정성 최우수**(Soares, Agar, Sayed ChG, Mazzir 리뷰 9편), 연마는 그 중간. 투광성 (translucency parameter, TP)은 연마로 유지(Monteiro 4종 모두). >100 µm 조정은 외부착색 (extrinsic stain) 손상의 최대 요인(Mazzir). [확인]
-> - **재료별 예외**: 같은 프로토콜이 재료에 따라 반대로 작동 — Monteiro에서 Cercon hT +60%(576→856 MPa) vs **Lava Plus −60%(578→229 MPa)**. 5Y·6Y 고투광 지르코니아는 연마 강화 효과가 작거나 없음(Phuntusuntorn 6Y 무변화). [확인]
+> - **재료별 예외**: 같은 프로토콜이 재료에 따라 반대로 작동 — Monteiro에서 Cercon hT +48%(576→856 MPa) vs **Lava Plus −60%(578→229 MPa)**. 5Y·6Y 고투광 지르코니아는 연마 강화 효과가 작거나 없음(Phuntusuntorn 6Y 무변화). [확인]
 > - **안전·운영**: 20,000 rpm 구내 연마는 치수 손상 임계 5.5 °C 초과(Liu, ≥8 °C/2분) → **≤10,000 rpm 또는 간헐 연마**. 연마키트는 **flash 멸균 10회까지 재사용** 가능(Lunkad, Sayed). [확인]
 > - **임상 순서 제안**: 다이아몬드 버(주수, 미세입자)로 조정 → 지르코니아 전용 2–3단계 연마(단계당 40–60 s, 저속) → 전치부·착색 보철은 조정을 **모두 끝낸 뒤** 글레이즈 고려, 구치부 고하중은 연마로 종료. [미검증 — 이 순서는 위 근거의 종합 추론이며 임상 RCT로 검증된 적 없음]
 > - **[2026-11-22] 유리세라믹은 순서가 반대 (축 6 신설, 실험실 3편)**: 지르코니아 강화 리튬실리케이트 (Zirconia-reinforced Lithium Silicate, ZLS)와 리튬디실리케이트 (Lithium Disilicate, LDS)는 결정화 후 다이아몬드 조정 시 강도가 약 절반으로 떨어졌고(ZLS 232→115 MPa), 연마로 회복되지 않았다 → **결정화 전 조정**(Baroudi 2025). 연마는 지르코니아에서만 뮤탄스균 부착을 줄였고(2.59→0.33–0.74%) LDS에서는 효과가 없었다 → 조정한 LDS는 재글레이즈(Ekpanithanpong 2026). 밀링 버 1세트로 ZLS 32개를 깎아도 변연 간극은 같았다(p=0.117; Avrahami 2026). [확인]
@@ -46,7 +46,7 @@ Glaze remains the most color-stable surface under staining challenge, protocol e
 
 이 종합 페이지는 모놀리식 지르코니아 (Monolithic Zirconia) 체어사이드 교합조정 후 마무리 방법에 관한 보유 40편(실험실 36·서술 리뷰 1·전향 임상 1·RCT 1·실험실 연구 SR 1)을 표면조도 (Ra)·굴곡강도·상변태 (t→m)·색/투광성·실무 프로토콜(키트·회전속도·발열·멸균) 5축으로 정리한다.
 다이아몬드 버 연삭 후 지르코니아 전용 키트 연마는 조도를 글레이즈 수준 이하(Ra ~0.2–0.5 µm)로 되돌리고 강도도 가장 높은 반면, 조정 후 재글레이징은 강도 최저(529 vs 999 MPa), 텅스텐카바이드 버는 표면은 매끈해도 강도 붕괴(978→196 MPa), 포셀린 연마키트는 부적합하다.
-색안정성은 글레이즈가 가장 우수하고 효과는 재료마다 다르며(Lava Plus −60% vs Cercon hT +60%), 어떤 프로토콜도 임상 파절·생존과 연결된 근거가 없다 — 규칙은 "항상 연마, 글레이즈는 심미·착색 케이스에서 조정 완료 후에만".
+색안정성은 글레이즈가 가장 우수하고 효과는 재료마다 다르며(Lava Plus −60% vs Cercon hT +48%), 어떤 프로토콜도 임상 파절·생존과 연결된 근거가 없다 — 규칙은 "항상 연마, 글레이즈는 심미·착색 케이스에서 조정 완료 후에만".
 
 ---
 
@@ -107,7 +107,7 @@ No RCT or clinical cohort in this wiki compares finishing protocols against frac
 
 **Bur type is a strength decision, not just a roughness one.** [[dental-materials/zirconia/kheur-2022-a-comparative-study-on-simulated]]: tungsten-carbide burs gave the smoothest surface (Ra ≈0.40 µm) yet cut strength 978→496 MPa at 1.5 mm residual thickness and to 196 MPa at 1.0 mm, with grinding-direction cracks on SEM; diamond burs roughened (Ra ≈0.81 µm) without significant strength loss at 1.5 mm. Low-speed uncooled stone burs reduced Lava Esthetic strength 508→424 MPa (Phatphutthitham). Zirconia needed ~5× longer grinding than composite for equal removal, and diamond grain rounding/loss is the dominant bur-wear mechanism ([[dental-materials/zirconia/rosentritt-2024-cutting-efficiency-of-diamond-grinders]]) — worn burs are a plausible source of extra heat and flaws [미검증 — inference, not measured].
 
-**Material-specific reversal.** [[dental-materials/zirconia/monteiro-2026-effect-of-occlusal-adjustment-and]] applied one adjust-and-polish protocol to four materials: Cercon hT +~60% (576→856 MPa), Lava Plus −~60% (578→229 MPa), Prettau 4 Anterior and Cercon xT unchanged. The protocol is therefore not material-agnostic; brand-level data should override the general rule where available.
+**Material-specific reversal.** [[dental-materials/zirconia/monteiro-2026-effect-of-occlusal-adjustment-and]] applied one adjust-and-polish protocol to four materials: Cercon hT +~48% (576→856 MPa), Lava Plus −~60% (578→229 MPa), Prettau 4 Anterior and Cercon xT unchanged. The protocol is therefore not material-agnostic; brand-level data should override the general rule where available.
 
 **Composition and sintering context.** Higher yttria (5Y) gives lower absolute strength (508–568 MPa vs 891–1081 MPa for 3Y), and speed sintering did not change strength or translucency ([[dental-materials/zirconia/gulmez-2025-impact-of-sintering-speed-and]]). For veneered zirconia, regenerative heat treatment (900 °C/60 min or 1000 °C/30 min) reset monoclinic content to 0 vol% without hurting veneer adhesion but did not restore smoothness ([[dental-materials/zirconia/candido-2022-effect-of-grinding-and-regenerative]]).
 
