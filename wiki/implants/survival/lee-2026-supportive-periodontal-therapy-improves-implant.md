@@ -72,7 +72,7 @@ Retrospective multicenter cohort at two Korean university hospitals (IRB ERI2301
 
 ## Related Papers
 
-- [[implants/survival/roccuzzo-2022-implants-periodontitis-history-20year-prospective]] — independent confirmation: 20-year prospective cohort reached the same bottom line (periodontitis history + SPT compliance decisive) at 1/13 the sample size; this cohort's larger n tightens the periodontitis estimate (aHR 3.57 vs ~2).
+- [[implants/survival/roccuzzo-2022-implants-periodontitis-history-20year-prospective]] — 20-year prospective cohort (84 patients at 20 years): survival did not differ by periodontitis history alone (p = .29), while non-compliance with supportive care raised implant loss (OR 14.59). It supports the compliance finding here, not the periodontitis-history estimate (aHR 3.57).
 - [[implants/peri-implantitis/mojaver-2025-supportive-peri-implant-therapy-efficacy-sr]] — its 40–70% lower implant loss with risk-based supportive therapy is corroborated at a single aHR by this cohort's compliance gradient.
 - [[overviews/supportive-peri-implant-therapy-maintenance-overview]] — adds the implant-survival endpoint and the etiology-conditional SPT interaction the overview did not carry.
 - [[implants/survival/gurbanov-2024-implants-grafted-nongrafted-sites-sr]] — qualifies that SR's "grafted ≈ non-grafted survival" with indication-confounding evidence: GBR sites carried ~2.4× removal risk attributable to underlying site compromise.
