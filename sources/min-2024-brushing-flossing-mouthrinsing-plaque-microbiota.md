@@ -15,7 +15,7 @@ text_filename: min-2024-brushing-flossing-mouthrinsing-plaque-microbiota.txt
 
 ## Why Ingested
 
-치실 (Flossing)과 구강양치액 (Mouthrinse)의 효과를 플라크 지수(Plaque Index) 같은 임상 지표가 아닌 샷건 메타게놈 시퀀싱(Shotgun Metagenomic Sequencing)을 통한 절대적 세균 정량으로 비교한 최초의 대규모 RCT로, 기존 [[interdental-cleaning/thomassen-2025-airfloss-essential-oils-vs-floss-rct]]에서 임상 지표로만 확인된 에센셜 오일 가글의 우월성을 미생물군집 수준에서 기전적으로 검증한다.
+치실 (Flossing)과 구강양치액 (Mouthrinse)의 효과를 플라크 지수(Plaque Index) 같은 임상 지표가 아닌 샷건 메타게놈 시퀀싱(Shotgun Metagenomic Sequencing)을 통한 절대적 세균 정량으로 비교한 RCT로, 기존 [[interdental-cleaning/thomassen-2025-airfloss-essential-oils-vs-floss-rct]]에서 임상 지표로만 확인된 에센셜 오일 가글의 우월성을 미생물군집 수준에서 기전적으로 검증한다.
 
 ## Three-line Summary
 
@@ -44,7 +44,7 @@ subgingival synergy was seen only with combined flossing+rinsing (BFZ).
 
 ## 2. Key Contributions
 
-- First trial to use **quantitative absolute-abundance metagenomics** (spiked-DNA standard + shotgun sequencing = calculated microbial units, CMU) rather than relative-abundance 16S profiling to measure plaque microbiome response to oral hygiene products
+- Uses **quantitative absolute-abundance metagenomics** (spiked-DNA standard + shotgun sequencing = calculated microbial units, CMU) rather than relative-abundance 16S profiling to measure plaque microbiome response to oral hygiene products
 - Demonstrated that **flossing alone adds no microbiome-level plaque control** supragingival vs. brushing alone (Shannon-Weaver, species richness, total CMU: all ns)
 - Showed **EO mouthrinses reduce diversity, species richness, and total bacterial abundance** significantly at both 4 weeks and 12 weeks (BA > BZ/BFZ)
 - Identified **subgingival synergy** of flossing + rinsing (BFZ) against total bacteria, *P. gingivalis*, and *F. nucleatum*, not seen with either alone
