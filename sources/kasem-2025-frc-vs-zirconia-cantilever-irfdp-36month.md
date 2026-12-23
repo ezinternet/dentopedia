@@ -2,7 +2,7 @@
 title: "Fiber-reinforced composite or zirconia in cantilever fixed dental prosthesis? 36-month follow-up clinical study"
 authors: Kasem AT, Tribst JPM, Abo-Madina M, Al-Zordk W
 year: 2025
-doi: 10.1016/j.jdent.2025.01.001
+doi: 10.1016/j.jdent.2025.105705
 category: [prosthetic-materials]
 pdf_path: /Users/oracleneo/llm-wiki/papers/kasem-2025-frc-vs-zirconia-cantilever-irfdp-36month.pdf
 pdf_filename: kasem-2025-frc-vs-zirconia-cantilever-irfdp-36month.pdf
@@ -30,7 +30,7 @@ RCT(n=40, 36개월): 지르코니아 vs FRC 캔틸레버 IR-FDP — 생존율 97
 - **Authors**: Kasem AT, Tribst JPM, Abo-Madina M, Al-Zordk W
 - **Year**: 2025
 - **Journal**: Journal of Dentistry 2025
-- **DOI**: 10.1016/j.jdent.2025.01.001
+- **DOI**: 10.1016/j.jdent.2025.105705
 - **Study type**: rct
 - **Category**: prosthetic-materials
 
