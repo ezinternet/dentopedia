@@ -25,7 +25,7 @@ Study-type note: FEA(전산 시뮬레이션, in-vitro) — 절대 MPa 값은 모
 
 Von Mises stress at the bone-implant interface was consistently lower for 10 mm than 6 mm implants; step design gave the widest length gap (vertical 188 MPa at 6 mm vs 35.44 MPa at 10 mm; oblique 319.2 vs 96.9 MPa), and step 6 mm was the highest-stress model while step 10 mm was the lowest across all conditions; oblique loads exceeded vertical in every model.
 
-In low-density bone with adequate height, standard-diameter long step implants are biomechanically preferable; crestal microthreads concentrate stress in the thin D4 cortical layer, and standard-diameter short implants did not achieve favorable stress distribution (needing wider diameter or alternative threads).
+In low-density bone with adequate height, standard-diameter long step implants are biomechanically preferable; the authors regard crestal microthreads with acme body threads as a good option, and standard-diameter short implants did not achieve favorable stress distribution (needing wider diameter or alternative threads).
 
 ## 세줄요약
 
@@ -33,7 +33,7 @@ D4 상악 구치부·즉시하중 조건에서 표준직경(3.75 mm) 테이퍼�
 
 골-임플란트 계면 von Mises 응력은 10 mm가 6 mm보다 일관되게 낮았고, 스텝 디자인에서 길이 차가 가장 컸으며(수직 188 vs 35.44 MPa, 사면 319.2 vs 96.9 MPa), 스텝 6 mm가 전 조건 최고·스텝 10 mm가 최저 응력 모델, 사면하중이 수직하중보다 항상 높았다.
 
-저밀도골에 골높이가 충분하면 표준직경 긴 스텝 임플란트가 역학적으로 유리하고, crestal 마이크로스레드는 얇은 D4 피질골에 응력을 집중시키며, 표준직경 짧은 임플란트는 응력 분산이 불리해 광직경·대체 나사 형태가 필요하다.
+저밀도골에 골높이가 충분하면 표준직경 긴 스텝 임플란트가 역학적으로 유리하고, 저자들은 crestal 마이크로스레드 + acme 체부 나사를 좋은 선택으로 보며, 표준직경 짧은 임플란트는 응력 분산이 불리해 광직경·대체 나사 형태가 필요하다.
 
 ## 1. Document Information
 
@@ -71,7 +71,7 @@ D4 상악 구치부·즉시하중 조건에서 표준직경(3.75 mm) 테이퍼�
 - **Length**: 10 mm < 6 mm for stress and strain in every design/load combination. Step 10 mm = lowest-stress model overall; step 6 mm = highest.
 - **Total deformation (micromovement)**: 36.43% (vertical) / 26.9% (oblique) lower for 10 mm vs 6 mm; least for step 10 mm, greatest for step 6 mm.
 - **Load direction**: oblique > vertical stress/strain in all models (oblique loading drives peak cortical stress).
-- Crestal microthreads → stress concentrated in the thin D4 cortical layer where trabecular support is sparse.
+- Crestal microthreads: said to keep strain in the steady-state zone and help preserve marginal bone; not varied in this model.
 
 ## 5. Limitations and Future Work
 
