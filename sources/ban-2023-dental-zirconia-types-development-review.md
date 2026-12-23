@@ -1,5 +1,5 @@
 ---
-title: "Dental Zirconia Types and Development History"
+title: "Development and characterization of ultra-high translucent zirconia using new manufacturing technology"
 authors: Ban S
 year: 2023
 doi: 10.4012/dmj.2022-243
@@ -10,23 +10,21 @@ source_collection: external
 ---
 
 ## Three-line Summary
+Narrative review (Dental Materials Journal 2023; single author, Aichi Gakuin University) describing how ultra-high translucent zirconia (UHTZ) is made with two technologies, "Cyclic CIP" and "Plus Y Technology", and comparing its properties with 3Y, 5Y and lithium disilicate.
 
-Narrative review (Dent Mater J 2023;42(1):1–10) tracing the development of dental zirconia from 3Y-TZP (1998) through multilayer types (M3Y, M5Y) to ultra-high translucent zirconia (UHTZ, 6Y; 2016–2021), covering crystalline phases, stabilizers, and clinical implications.
+In general, higher light transmittance goes with lower flexural strength. UHTZ is equivalent to 6Y in composition and close to lithium disilicate in translucency, yet its biaxial flexural strength is comparable to 5Y and significantly higher than lithium disilicate.
 
-Increasing yttria content raises translucency but reduces flexural strength via a shift from tetragonal to cubic phase, eliminating the stress-induced phase-transformation toughening mechanism that gives 3Y-TZP its high strength.
-
-Clinicians should select zirconia type by clinical site and load requirement: 3Y-TZP for posterior high-load cores, 5Y-PSZ or multilayer for esthetic zones, and UHTZ only where aesthetics dominate and load is minimal.
+The author reports higher chemical durability, less wear of opposing teeth and better discoloration resistance, and presents UHTZ as a new option for inlays, onlays and laminate veneers. Shofu provided the specimens and technical assistance.
 
 ## 세줄요약
+초고투명 지르코니아(Ultra-High Translucent Zirconia, UHTZ)를 "Cyclic CIP"와 "Plus Y Technology" 두 공정으로 만드는 과정과 물성을 3Y·5Y·리튬 디실리케이트와 비교한 서술적 고찰(Dental Materials Journal 2023, 아이치학원대 단독 저자).
 
-서술적 리뷰(Dent Mater J 2023;42(1):1–10) — 3Y-TZP(1998)부터 다층형(M3Y·M5Y)·초투명 지르코니아(UHTZ/6Y; 2016–2021)까지 치과용 지르코니아(Dental Zirconia)의 발전사, 결정상, 안정화제 기전을 정리.
+일반적으로 광투과율이 높을수록 굴곡강도(Flexural Strength)는 낮아짐. UHTZ는 조성은 6Y, 투명도는 리튬 디실리케이트에 가깝지만 이축 굴곡강도는 5Y와 비슷하고 리튬 디실리케이트보다 유의하게 높음.
 
-이트리아 함량 증가 → 투명도↑, 굴곡강도↓: 정방정계→입방정계 상변화로 응력유도 상변환 강화 기전이 소실되는 trade-off.
-
-임상 부위·하중 요구에 따라 지르코니아 종류 선택 필요 — 구치부 고하중 코어: 3Y-TZP, 심미부위: 5Y-PSZ·다층형, 하중 최소 심미 우선: UHTZ.
+저자는 높은 화학적 내구성, 적은 대합치 마모, 우수한 내변색성을 보고하며 인레이·온레이·라미네이트 비니어의 새 선택지로 제시. 시편과 기술 지원은 Shofu 제공.
 
 ## 1. Document Information
-- **Title**: Dental Zirconia Types and Development History
+- **Title**: Development and characterization of ultra-high translucent zirconia using new manufacturing technology
 - **Authors**: Ban S
 - **Year**: 2023
 - **Journal**: Dental Materials Journal 2023;42(1):1-10
@@ -35,31 +33,19 @@ Clinicians should select zirconia type by clinical site and load requirement: 3Y
 - **Category**: dental-materials
 
 ## 2. Key Contributions
-- 3Y-TZP (1998): highest strength/toughness, opaque → core material
-- 5Y-PSZ (2014+): higher translucency, cubic+tetragonal, lower strength
-- Multilayer (M3Y, M5Y, 2015+): gradient translucency for esthetic zones
-- 6Y/UHTZ (2016–2021): ultra-high translucent, mostly cubic, lowest strength
-- Trade-off: yttria content ↑ → translucency ↑, flexural strength ↓
+- UHTZ made with Cyclic CIP and Plus Y Technology: 6Y-equivalent composition, translucency near lithium disilicate, flexural strength comparable to 5Y
+- Proposed as an option for inlays, onlays and laminate veneers
 
 ## 3. Methodology and Architecture
-Narrative review by Ban S (Aichi Gakuin University) summarizing the development history of dental zirconia from 1998 to 2021. Covers evolution from 3Y-HA (conventional TZP, 1998) through high-translucent 3Y-TZP, 5Y-PSZ, multilayer types (M3Y, M5Y, M6Y), to ultra-high translucent zirconia (UHTZ, 2021). Explains crystalline phases (monoclinic, tetragonal, cubic), stabilizers (yttria), stress-induced phase transformation toughening. Discusses trade-off between translucency and strength with increasing yttria content.
+Narrative review with laboratory characterization data; specimens supplied by Shofu.
 
 ## 4. Key Results and Benchmarks
-- 3Y-TZP (1998): highest strength/toughness, opaque → core material
-- 5Y-PSZ (2014+): higher translucency, cubic+tetragonal, lower strength
-- Multilayer (M3Y, M5Y, 2015+): gradient translucency for esthetic zones
-- 6Y/UHTZ (2016–2021): ultra-high translucent, mostly cubic, lowest strength
-- Trade-off: yttria content ↑ → translucency ↑, flexural strength ↓
+- General rule: higher transmittance, lower flexural strength; UHTZ keeps 5Y-level strength
+- Less antagonist wear, higher chemical durability and discoloration resistance reported
+- No MPa ranges per yttria grade are given in the text (strength shown in figures)
 
 ## 5. Limitations and Future Work
-See wiki page for detailed analysis.
+Single author, manufacturer support, no clinical outcome data.
 
 ## 6. Related Work
-See wiki/dental-materials/ban-2023-dental-zirconia-types-development-review.md for wikilinks.
-
-## 7. Glossary
-- CAD/CAM: Computer-Aided Design / Computer-Aided Manufacturing
-- IDS: Immediate Dentin Sealing
-- USPHS: United States Public Health Service criteria
-- FDI: World Dental Federation criteria
-- KM: Kaplan-Meier survival analysis
+See wiki/dental-materials/zirconia/ban-2023-dental-zirconia-types-development-review.md for wikilinks.
