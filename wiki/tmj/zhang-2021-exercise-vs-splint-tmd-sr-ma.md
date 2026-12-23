@@ -20,43 +20,44 @@ tags: [exercise-therapy, occlusal-splint, tmd, meta-analysis, painful-tmd, super
 
 ## Three-line Summary
 
-SR+MA (PubMed, Cochrane, EMBASE, Web of Science; RCTs with direct exercise vs. splint comparison arms; random-effects meta-analysis; GRADE) from Shanghai Ninth People's Hospital comparing exercise therapy to occlusal splint therapy for painful TMD.
+SR+MA of 6 RCTs (498 patients: 251 splint, 247 exercise) comparing exercise therapy with occlusal splint therapy for painful TMD; PubMed, Embase and Cochrane CENTRAL to March 1, 2020; trial quality by the PEDro scale.
 
-Exercise therapy was non-inferior to splints for pain reduction (pooled MD ≈ 0, p>0.05); MMO improvement numerically favored exercise in several analyses; patient adherence was consistently higher with exercise protocols (GRADE moderate overall).
+Exercise was not superior to splints for pain (SMD −0.29, 95% CI −0.62 to 0.04, p = 0.08), and maximum mouth opening was equivalent (SMD 0.12, −0.24 to 0.48, p = 0.51), as were laterotrusion and protrusion.
 
-Exercise therapy is a viable, cost-efficient, appliance-free alternative to splints for painful TMD — challenges the assumption that appliance fabrication is necessary for most patients.
+The authors conclude that no high-quality evidence distinguishes the two treatments; few trials entered each pooled analysis.
 
 ## 세줄요약
 
-SR+MA (상하이 제9인민병원; RCT 직접 비교 포함; 랜덤효과 메타분석; GRADE) — 통증성 악관절증(TMD) 대상 운동치료 vs 교합안정장치 비교.
+통증성 악관절증(Temporomandibular Disorder, TMD)에서 운동치료와 교합안정장치를 비교한 RCT 6편(498명: 장치 251, 운동 247)의 SR+MA; PubMed·Embase·Cochrane CENTRAL을 2020년 3월 1일까지 검색, 연구 질은 PEDro 척도로 평가.
 
-운동치료는 통증 감소에서 교합안정장치와 동등(통합 MD ≈ 0, p>0.05); 하악 최대개구량(MMO) 개선에서 일부 수치적 우위; 환자 순응도는 운동 프로토콜이 지속적으로 높음(GRADE 중등).
+통증에서 운동은 장치보다 우월하지 않음(SMD −0.29, 95% CI −0.62~0.04, p = 0.08); 최대개구량(Maximum Mouth Opening, MMO)도 동등(SMD 0.12, −0.24~0.48, p = 0.51), 측방·전방운동도 차이 없음.
 
-운동치료는 비용 효율적·장치 불필요 대안으로 대부분의 통증성 TMD 환자에게 장치 제작이 필수적이라는 가정에 도전.
+저자 결론: 두 치료의 임상 효과를 구분할 고품질 근거는 없음; 각 통합분석에 들어간 연구 수가 적음.
 
 ## Summary
-This systematic review and meta-analysis from Shanghai Ninth People's Hospital directly compared exercise therapy to 교합안정장치 (Occlusal Splint) therapy for painful 악관절증 (Temporomandibular Disorder, TMD). Pooled analysis demonstrated that exercise therapy was non-inferior to splint therapy for pain reduction (pooled mean difference not significant), and numerically superior in some studies for 하악 최대개구량 (Maximum Mouth Opening, MMO) improvement. Patient adherence was consistently higher with exercise protocols. The results support exercise therapy as a viable, cost-efficient, non-appliance alternative for painful TMD management.
+Head-to-head pooling found no significant difference between exercise and occlusal splints for pain or mandibular movement in painful TMD. This is absence of a detected difference in a small evidence base, not a formal non-inferiority result.
 
 ## Key Contributions
-- Provides head-to-head meta-analytic comparison of two common TMD treatments
-- Exercise therapy shown to be equivalent to splints for pain; potentially superior for function
-- Higher patient adherence with exercise protocols — practical advantage
-- Challenges assumption that appliance fabrication is necessary for most painful TMD patients
+- Pools the direct exercise-vs-splint trials for pain, mouth opening, laterotrusion and protrusion
+- Shows the evidence does not favor either treatment
 
 ## Methodology
-- Databases: PubMed, Cochrane, EMBASE, Web of Science
-- Inclusion: RCTs with direct comparison arms (exercise vs. splint)
-- Primary outcomes: pain (VAS/NRS), MMO (mm)
-- Random-effects meta-analysis; I² for heterogeneity
-- GRADE certainty assessment
+- PubMed, Embase, Cochrane CENTRAL; database start to March 1, 2020; English RCTs; PROSPERO CRD42019138207
+- Quality: Physiotherapy Evidence Database (PEDro) scale; standardized mean differences
 
 ## Results
-- **Pain reduction**: No significant difference between exercise and splint (pooled MD ≈ 0, p>0.05)
-- **MMO improvement**: Favored exercise in several pooled analyses
-- **Patient adherence**: Higher with exercise in most included trials
-- **Overall certainty**: Moderate (GRADE)
-- No serious adverse events with either intervention
-- Follow-up predominantly ≤6 months
+
+| Outcome | SMD (exercise vs splint) | 95% CI | p |
+|---|---|---|---|
+| Pain | −0.29 | −0.62 to 0.04 | 0.08 |
+| Maximum mouth opening | 0.12 | −0.24 to 0.48 | 0.51 |
+| Right laterotrusion | −0.00 | −0.31 to 0.31 | 0.99 |
+| Left laterotrusion | 0.16 | −0.16 to 0.48 | 0.32 |
+| Protrusion | 0.06 | −0.32 to 0.43 | 0.77 |
+
+- Mouth-opening trials with stabilization splints were heterogeneous (I² = 69%).
+
+**Limits**: small number of trials, varied trial quality, English only.
 
 ## Related Papers
 - [[tmj/zhang-2020-occlusal-splint-tmd-rct-sr]] — splint-only SR providing context for splint arm outcomes
