@@ -46,7 +46,7 @@ two-premolar-extraction carries higher risk of lingual bone dehiscence and torqu
 
 ## 2. Key Contributions
 
-- First large-scale (n=281) retrospective comparison of alveolar bone remodeling and root resorption across **three distinct clear aligner extraction protocols** — non-extraction (NE), two-premolar-extraction (TPE) in both arches, and the relatively rare one-lower-incisor-extraction (OLIE) — using CBCT at pre-treatment (T1) and post-treatment (T2).
+- Large-sample (n=281) retrospective comparison of alveolar bone remodeling and root resorption across **three distinct clear aligner extraction protocols** — non-extraction (NE), two-premolar-extraction (TPE) in both arches, and the relatively rare one-lower-incisor-extraction (OLIE) — using CBCT at pre-treatment (T1) and post-treatment (T2).
 - Identifies extraction-protocol-specific patterns of bone height/thickness loss, root resorption, and interproximal contact-to-alveolar-crest (ICP-AC) distance change, providing clinical reference for case selection and periodontal risk assessment before choosing an extraction strategy in CAT.
 - Demonstrates that TPE carries elevated risk of lingual bone dehiscence and torque loss, while OLIE carries elevated risk of open gingival embrasures (OGE) — distinct, protocol-specific complication profiles rather than a single generic "extraction risk."
 - Shows mandibular anterior teeth are more vulnerable to post-treatment bone loss than maxillary anterior teeth across protocols, attributed to the thinner anatomical structure of the mandible.
