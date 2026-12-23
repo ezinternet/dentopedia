@@ -23,7 +23,7 @@ relations:
 
 ## Three-line Summary
 
-Retrospective single-center CBCT cohort (n=281 adults: 186 non-extraction, 59 two-premolar-extraction [TPE], 36 one-lower-incisor-extraction [OLIE]) using pre/post CBCT at 0.3 mm voxel — the first large-scale comparison of alveolar bone remodeling and root resorption across different extraction protocols within clear aligner therapy (not aligner-vs-fixed).
+Retrospective single-center CBCT cohort (n=281 adults: 186 non-extraction, 59 two-premolar-extraction [TPE], 36 one-lower-incisor-extraction [OLIE]) using pre/post CBCT at 0.3 mm voxel — a comparison of alveolar bone remodeling and root resorption across different extraction protocols within clear aligner therapy (not aligner-vs-fixed).
 
 Alveolar bone height/thickness loss was present in all groups including non-extraction; TPE carried a lingual-bone-dehiscence and torque-loss signature (lingual AC-CEJ >2 mm in maxillary incisors/canines, p<0.01); OLIE showed the highest interproximal contact point-to-alveolar-crest (ICP-AC) distances, crossing open-gingival-embrasure risk thresholds (≥6 mm → 44% OGE, ≥7 mm → ≥73%); canine root resorption was greater in both extraction groups than non-extraction (p<0.001).
 
@@ -31,7 +31,7 @@ Mandibular anterior teeth suffered more severe bone loss than maxillary anterior
 
 ## 세줄요약
 
-후향적 단일기관 CBCT 코호트 (n=281 성인: 무발치 186, 소구치발치[TPE] 59, 하악전치발치[OLIE] 36; 0.3 mm voxel 치료 전후 CBCT): 투명교정 내 발치 프로토콜별 치조골 개조 및 치근흡수를 비교한 최초 대규모 연구(투명 vs 고정 비교 아님).
+후향적 단일기관 CBCT 코호트 (n=281 성인: 무발치 186, 소구치발치[TPE] 59, 하악전치발치[OLIE] 36; 0.3 mm voxel 치료 전후 CBCT): 투명교정 내 발치 프로토콜별 치조골 개조 및 치근흡수를 비교한 연구(투명 vs 고정 비교 아님).
 
 모든 군(무발치 포함)에서 치조골 높이·두께 소실 관찰됨; TPE는 설측 골개열·torque 소실 특징(상악 절치·견치 설측 AC-CEJ >2 mm, p<0.01); OLIE는 ICP-AC 가장 높음, open gingival embrasure(OGE) 위험 임계 초과(≥6 mm → 44% OGE, ≥7 mm → ≥73%); 발치 양쪽 군에서 견치 치근흡수가 무발치보다 큼(p<0.001).
 
@@ -45,7 +45,7 @@ Alveolar bone loss (height and/or thickness) was common across all three groups,
 
 ## Key Contributions
 
-- First large-scale (n=281) CBCT comparison of alveolar bone remodeling and root resorption **across different extraction protocols within clear aligner therapy**, rather than aligner-vs-fixed comparisons within one extraction type.
+- Large-sample (n=281) CBCT comparison of alveolar bone remodeling and root resorption **across different extraction protocols within clear aligner therapy**, rather than aligner-vs-fixed comparisons within one extraction type.
 - Characterizes two distinct, protocol-specific complication signatures: TPE → lingual bone dehiscence + torque loss; OLIE → open gingival embrasure risk.
 - Quantifies that mandibular anterior teeth are more vulnerable to post-treatment bone loss than maxillary anterior teeth, regardless of extraction protocol.
 - Provides tissue-level mechanistic data (bone height/thickness, ICP-AC, root length) to inform extraction-protocol selection and periodontal risk counseling in CAT case planning.
