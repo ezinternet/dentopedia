@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-J Prosthet Dent 2011;106(5):305-309 — in vitro study of auxiliary resistance features on short molars (3.0 mm height, 22° TOC, chamfer)
+In vitro study (Ivorine short molar, 22° TOC, 3.0 mm height, chamfer; 3 groups, n=10 each; 45° buccal-to-lingual load, Co-Cr copings, zinc phosphate cement) testing two auxiliary changes for overtapered short molar preparations.
 
-proximal grooves (Grv) and cervical TOC reduction (Rdc 22°→4° in cervical 1.5 mm) both restore resistance form vs Ctrl
+Mean dislodging force was 156.75 (30.96) N with proximal grooves (P=.002 vs control) and 221.06 (27.02) N when TOC was reduced from 22° to 4° in the cervical 1.5 mm (P<.001 vs control); the TOC reduction was significantly more effective than the grooves (P<.001).
 
-proximal grooves achieve 156.75N mean dislodgement force.
+Both changes improve resistance form, but the authors conclude that reducing cervical TOC is the more effective one. Only the abstract is held; it does not state the control-group force.
 
 ## 세줄요약
 
-J Prosthet Dent 2011;106(5):305-309 — 시험관내 (In vitro) study of auxiliary resistance features on short molars (3.0 mm height, 22° TOC, chamfer)
+과도 수렴각의 짧은 대구치 지대치 보완법 2가지를 비교한 시험관 연구(Ivorine 대구치, 총교합수렴각 (Total Occlusal Convergence, TOC) 22°, 높이 3.0 mm, 챔퍼; 3군 각 n=10; 45° 협설 하중, Co-Cr 코핑, 인산아연 시멘트).
 
-proximal grooves (Grv) and cervical TOC reduction (Rdc 22°→4° in cervical 1.5 mm) both restore resistance form vs Ctrl
+평균 탈락력은 인접면 홈 156.75 (30.96) N(대조군 대비 P=.002), 치경부 1.5 mm의 TOC를 22°→4°로 줄인 군 221.06 (27.02) N(P<.001)이었고, TOC 감소가 인접면 홈보다 유의하게 효과적이었다(P<.001).
 
-proximal grooves achieve 156.75N mean dislodgement force.
+두 방법 모두 저항형을 높이지만 저자의 결론은 치경부 TOC 감소가 더 효과적이라는 것이다. 초록만 보유하며 대조군 탈락력 수치는 초록에 없다.
 
 ## 1. Document Information
 - Journal: Journal of Prosthetic Dentistry 2011;106(5):305-309
@@ -31,29 +31,25 @@ proximal grooves achieve 156.75N mean dislodgement force.
 - Group affiliation: University of Manchester
 
 ## 2. Key Contributions
-- Quantifies two practical clinical solutions for resistance failure in short, overtapered preparations
-- Provides force values supporting routine use of proximal grooves
-- Validates cervical-only TOC reduction as alternative when occlusal access limits full TOC correction
+- Compares two modifications for short, overtapered molar preparations
+- Cervical TOC reduction gave significantly more resistance than proximal grooves
 
 ## 3. Methodology and Architecture
-- Single Ivorine tooth prepared with controlled milling: 22° TOC, 3.0 mm occlusocervical height, chamfer finish line
-- 3 groups:
-  - Group Ctrl — control (22° TOC, no auxiliary)
-  - Group Grv — Ctrl + proximal grooves
-  - Group Rdc — TOC reduced from 22° → 4° in cervical 1.5 mm
-- n=10 metal dies/group; Co-Cr copings; zinc phosphate cement
-- Load applied at 45° angle, buccal-to-lingual, universal testing machine
-- Statistics: One-way ANOVA + Bonferroni post-hoc (α = .05)
+- Single Ivorine tooth: 22° TOC, 3.0 mm occlusocervical height, chamfer finish line
+- 3 groups, n=10 metal dies each: Ctrl; Grv (proximal grooves); Rdc (TOC 22°→4° in the cervical 1.5 mm)
+- Co-Cr copings; zinc phosphate cement; 45° buccal-to-lingual load
+- One-way ANOVA + Bonferroni post-hoc
 
 ## 4. Key Results and Benchmarks
-- Group Grv (proximal grooves) — mean force 156.75 N (significantly higher than Ctrl)
-- Group Rdc (cervical TOC reduction) — also significantly higher than Ctrl
-- Both auxiliary features restore resistance form despite poor base TOC
+- Grv: 156.75 (30.96) N, P=.002 vs Ctrl
+- Rdc: 221.06 (27.02) N, P<.001 vs Ctrl
+- Rdc vs Grv: P<.001; authors conclude cervical TOC reduction is more effective
+- The control-group force is not given in the held abstract
 
 ## 5. Limitations and Future Work
 - Single tooth model; Ivorine substrate
-- Zinc phosphate cement (not contemporary)
-- 45° load applied in a single direction; mastication is multi-vector
+- Zinc phosphate cement
+- One load direction
 
 ## 6. Related Work
 - Proussaefs et al. — auxiliary feature efficacy
