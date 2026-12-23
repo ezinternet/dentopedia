@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-In vitro study (n=70, 7 groups) comparing silane surface treatments on HF-etched lithium disilicate: experimental silane + adhesive achieved highest SBS (45.49 MPa), with bonding method mattering more than silane brand.
+In vitro study (n=70, 7 groups) comparing silane surface treatments on HF-etched lithium disilicate; experimental silane + adhesive had the highest SBS (45.49 MPa), not significantly above EXP/SGII (41.38 MPa).
 
-(incomplete)
+Used alone, Kerr Silane Primer did not differ from no treatment (20.17 vs 18.36 MPa), but SGI (25.16) and the experimental silane (32.52) were significantly higher.
 
-(incomplete)
+The authors conclude that prehydrolyzed silane improves bond strength with or without an adhesive; adding the adhesive raises it further.
 
 ## 세줄요약
 
-인 비트로 연구 (n=70, 7그룹): HF 산처리된 리튬 디실리케이트에 대한 실란 처리 비교 — 실험적 순수 실란 + 접착제 조합이 최고 전단결합강도(45.49 MPa)를 보였으며, 실란 종류보다 접착제 추가 여부가 더 중요했다.
+인 비트로 연구 (n=70, 7그룹): HF 산처리된 리튬 디실리케이트의 실란 처리 비교 — 실험적 순수 실란 + 접착제가 최고 전단결합강도(45.49 MPa)였으나 EXP/SGII(41.38 MPa)와 유의차는 없음.
 
-(incomplete)
+실란 단독에서는 Kerr Silane Primer만 무처리와 차이가 없었고(20.17 vs 18.36 MPa), SGI(25.16)와 실험 실란(32.52)은 유의하게 높음.
 
-(incomplete)
+저자 결론: 사전가수분해 실란은 접착제 병용 여부와 관계없이 결합강도를 높이며, 접착제를 추가하면 더 높아짐.
 
 ## 1. Document Information
 
@@ -40,7 +40,7 @@ In vitro study (n=70, 7 groups) comparing silane surface treatments on HF-etched
 
 - Demonstrated that adding an adhesive layer (SGII or Adper Scotchbond Multi-purpose) after silane significantly increases SBS of LDGC to resin cement
 - Showed that pure experimental silane (γ-MPS in water/acetic acid/alcohol) outperforms commercial Kerr Silane Primer alone
-- Confirmed that silane alone (without adhesive) provided minimal improvement over no-treatment control when using KS
+- Kerr Silane Primer alone did not differ from the no-treatment control; SGI alone and EXP alone did
 - Established that SBS values above ~40 MPa are achievable with optimized silane + adhesive protocols
 
 ## 3. Methodology and Architecture
@@ -65,15 +65,15 @@ In vitro study (n=70, 7 groups) comparing silane surface treatments on HF-etched
 |-------|---------------|-----|
 | Control | 18.36 | 0.69 |
 | KS | 20.17 | 1.10 |
-| SGI | 25.58 | — |
-| SGI/SGII | 30.12 | — |
-| EXP | 33.47 | — |
+| SGI | 25.16 | 1.35 |
+| SGI/SGII | 30.03 | 2.80 |
+| EXP | 32.52 | 1.32 |
 | EXP/SGII | 41.38 | 2.17 |
 | EXP/ADP | 45.49 | 3.37 |
 
 - EXP/ADP ≈ EXP/SGII (not significantly different, p≥0.05)
 - Control ≈ KS (not significantly different, p≥0.05)
-- Adding adhesive after silane is the key variable
+- Groups 3–7 were all significantly higher than Control and KS (p < 0.05); SGI/SGII ≈ EXP alone (ns)
 - Failure modes: predominantly adhesive at ceramic–cement interface in low-SBS groups; mixed/cohesive in high-SBS groups
 
 ## 5. Limitations and Future Work
