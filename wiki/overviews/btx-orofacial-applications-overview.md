@@ -25,7 +25,7 @@ tags: [botulinum-toxin, btx, bonta, masseter, tmd, bruxism, gummy-smile, lip-rep
 > - 외측익돌근 (Lateral Pterygoid Muscle, LPM) 주사는 깊고 위험 — 근전도·초음파·3D 프린팅 가이드 등 해부학적 보조 필수. 3D 프린팅 CT 가이드가 EMG 가이드와 효과 동등 (Raafa 2025 RCT). [확인]
 > - 이갈이 (Bruxism): 우산형 검토 (umbrella review) 14편 중 13편이 critically low quality — 통증·이벤트 감소를 보고하나 근거 자체가 약함 (Coelho 2025). [미검증]
 > - **스플린트 vs 보톡스 (2026 신규)**: SR+MA 36편 — 중간 추적(intermediate follow-up)에서 통증 감소 유의차 없음. 단기 빠른 증상완화는 BoNT-A 우위. 기계적 치아보호가 목표라면 교합 안정장치 (Occlusal Splint, OS) 우선 (Aldosari 2026). [중등도 근거]
-> - **수면질 개선 (2026 신규)**: 교근 BoNT-A 후 피츠버그 수면질지수 (Pittsburgh Sleep Quality Index, PSQI) 유의 개선. 수면질 효과가 통증 개선보다 더 지속 — Hira 2026 PSQI 10.0→2.8 (6개월), Ergezen 2026 양호수면 비율 17.5%→60%. [전향적, 대조군 없음]
+> - **수면질 개선 (2026 신규)**: 교근 BoNT-A 후 피츠버그 수면질지수 (Pittsburgh Sleep Quality Index, PSQI) 유의 개선. 6개월까지 유지 — Hira 2026 PSQI 10.0→2.8 (6개월), Ergezen 2026 양호수면 비율 17.5%→60%. [전향적, 대조군 없음]
 > - **하악골 형태 변화 (2026 신규)**: BoNT-A 브럭시즘 치료군은 비치료군 대비 피질골 두께↑·G2/G3 병적 하악각 형태↓ — 파노라마 방사선 증거 (Eberliköse 2026). 과도한 교합력 감소→골 리모델링 가속 추론.
 > - **교근 탄성 회복 (2025 신규)**: 초음파 탄성도검사 (Ultrasound Elastography, USE)로 정량화 — 탄성(shear wave velocity) 6개월에 기준선 복귀; 두께는 6개월에 부분 회복(47%). 탄성↔두께 회복 기전 별개 (Yan 2026).
 > - 흔한 오판: ① "BoNT-A는 안전한 미용 시술" (반복주사 부작용 명확), ② "TMD 통증에 BoNT-A 1차" (표준치료·스플린트 대비 NS), ③ "임플란트 환자에 BoNT-A 무관" (동물 BIC↓). 모두 교정 필요.
@@ -59,7 +59,7 @@ Clinical takeaway: short-term symptom relief and sleep quality gains are real, b
 5. **Masseter BTX 반복 주사 — 마스세터 위축 + temporalis 대상성 비대 + 골밀도 감소 부작용** — Nobre 2024, de-Souza-Nobre 2024, Deng 2023 동물 (BIC↓). [확인]
 6. **교근 탄성(stiffness) 6개월에 기준선 완전 회복; 두께는 6개월에 47% 부분 회복** — Yan 2026 USE. [전향적, 소규모]
 7. **BoNT-A 브럭시즘 치료 → 하악골 피질골 두께↑, G2/G3 병적 하악각 형태↓** — Eberliköse 2026. [후향적, 파노라마]
-8. **수면질 (PSQI) 개선은 통증보다 지속됨** — Hira 2026 PSQI 10.0→2.8 (6mo), Ergezen 2026 양호수면 17.5%→60%. [전향적, 대조군 없음]
+8. **수면질 (PSQI) 개선이 6개월까지 유지됨** (통증보다 오래간다는 비교 근거는 없음) — Hira 2026 PSQI 10.0→2.8 (6mo), Ergezen 2026 양호수면 17.5%→60%. [전향적, 대조군 없음]
 9. **Lateral pterygoid 주사 — 3D-printed needle guide가 EMG-guided와 동등** — Raafa 2025 RCT. [확인]
 10. **종합 안전성 — 수면질 개선·단기 통증 효과 명확하나 반복 주사·위축·임플란트 BIC 영향은 환자 동의 필수** — 통합 [확인]
 
@@ -95,7 +95,7 @@ Clinical takeaway: short-term symptom relief and sleep quality gains are real, b
 | [[botulinum-toxin/minston-2025-effect-pain-following-botulinum-toxin]] | rct pilot (n=45) | Single 100U masseter+temporalis — 2개월 NS (p=0.585) |
 | [[botulinum-toxin/aldosari-2026-occlusal-splints-vs-botulinum-sleep-bruxism-sr-ma]] | sr+ma (36 studies) | OS vs BTX-A 통증 NS (중간추적); BTX-A 단기 빠름; OS 기계적 보호 우선 |
 | [[botulinum-toxin/angelo-2026-incobotulinumtoxina-standardized-protocol-myogenous-tmd]] | retrospective (n=98, 12mo) | Xeomin ~200U 표준화 프로토콜 — VAS 2.44→0.37, 79.6% favorable |
-| [[botulinum-toxin/abdulrahman-2026-botulinum-toxin-myofascial-pain-masseter-temporalis]] | prospective (n=200, 2yr) | VAS 7.99→3.87 2년 유지; 초기 반응은 연령·사회경제 영향, 장기 결과 수렴 |
+| [[botulinum-toxin/abdulrahman-2026-botulinum-toxin-myofascial-pain-masseter-temporalis]] | prospective (n=200, 2yr) | 통증 점수 7.99→3.87 2년 유지; 초기 반응은 연령·사회경제 영향, 2년에는 차이 감소; 대조군 없음 |
 
 **임상 ladder (TMD)**:
 1. **1차** — [[overviews/tmd-management-evidence-ladder]] 의 보존적 (운동·스플린트). BTX 1차 아님.
@@ -150,7 +150,7 @@ Clinical takeaway: short-term symptom relief and sleep quality gains are real, b
 
 | Spine paper | Evidence | Key finding |
 |---|---|---|
-| [[botulinum-toxin/hira-2026-masseter-botulinum-bruxism-severity-pain-sleep]] | prospective (n=80, 6mo) | PSQI 10.0→2.8 (6mo, 지속); BDI 20.8→4.3 (1mo, 부분 회귀); 수면질>통증 지속성 |
+| [[botulinum-toxin/hira-2026-masseter-botulinum-bruxism-severity-pain-sleep]] | prospective (n=80, 6mo) | PSQI 10.0→2.8 (6mo, 지속); 우울척도 BDI 20.8→4.3 (1mo, 부분 회귀); 이갈이 중증도 직접 측정 없음 |
 | [[botulinum-toxin/ergezen-2026-botulinum-toxin-sleep-quality-bruxism]] | prospective (n=40F, awake+sleep bruxism) | 양호수면(PSQI≤5) 17.5%→60% (p<0.001); PSQI 6개 항목 개선(약물 사용 항목은 초록에 없음) |
 | [[botulinum-toxin/ali-2021-botulinum-toxin-occlusal-splints-management]] | rct (3-arm, n=42) | (위) BTX·splint 모두 overdenture 환자 수면질 개선 |
 
