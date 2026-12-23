@@ -42,10 +42,10 @@ This PRISMA-guided systematic review and meta-analysis pooled 16 studies (14 RCT
 
 ## Key Contributions
 
-- Largest pooled synthesis to date restricted specifically to two-stage sinus floor elevation with DBBM ± platelet-derived enhancer, and the first to subgroup by all three enhancer types (PRP, PRF, PRGF) together in one meta-analysis.
+- Pooled synthesis restricted to two-stage sinus floor elevation with DBBM ± platelet-derived enhancer, with subgroups for all three enhancer types (PRP, PRF, PRGF) together in one meta-analysis.
 - Confirms a genuine bone-neoformation benefit (MD=5.92%) robust to sensitivity analysis and with non-significant publication bias.
 - Establishes that residual-graft-volume reduction is an PRF/PRGF-specific effect, not a PRP effect — refines the "platelet concentrate helps" narrative into enhancer-specific guidance.
-- Reconfirms across the largest sample to date that implant stability (RFA) and implant survival are unaffected by platelet-derived adjuncts, regardless of enhancer type, healing interval, or DBBM particle size.
+- Implant stability (RFA) and implant survival were unaffected by platelet-derived adjuncts, regardless of enhancer type, healing interval, or DBBM particle size.
 - Subgroup analysis by healing interval (4/5/6/8 months) and DBBM particle size (0.25–1 mm vs 1–2 mm) narrows down which protocol combinations show the clearest new-bone-formation signal (4-month and 6-month intervals; 0.25–1 mm particle size).
 
 ## Methodology
