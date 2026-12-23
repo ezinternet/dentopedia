@@ -45,7 +45,7 @@ exposure time but not concentration was a significant moderator.
 
 - First SR+MA to use ISO 28,399-aligned eligibility criteria for enamel microhardness studies
 - Applied multilevel random-effects meta-analysis with log-transformed ratio of means (ROM)
-- Demonstrated that the pooled microhardness reduction (ROM = 0.89) does not exceed the 10% threshold considered clinically meaningful
+- Found a pooled microhardness reduction (ROM = 0.89, 95% CI 0.84–0.94) whose point estimate is just past the 10% threshold while the CI straddles it; the authors conclude there is no clear evidence of a clinically meaningful effect
 - Showed exposure time — not peroxide concentration — is the key moderator of enamel damage
 - Concluded that current evidence does not support strict regulatory peroxide concentration limits (e.g., EU 6% cap) on the basis of enamel hardness alone
 
@@ -70,7 +70,7 @@ exposure time but not concentration was a significant moderator.
 | Concentration as moderator | Not significant |
 | Time-course analysis finding | Larger changes at lower concentrations (unexpected direction) |
 
-- The pooled ROM of 0.89 places the reduction just below the 10% threshold, suggesting clinical borderline significance; outlier sensitivity is high
+- The pooled ROM of 0.89 places the reduction (11% [calc]) just past the 10% threshold, with a 95% CI (0.84–0.94) that straddles it, so clinical significance is borderline; outlier sensitivity is high
 - Exposure time was significant but sensitive to a single influential study
 - Concentration did not significantly predict enamel change, undermining rationale for concentration-based regulation
 
