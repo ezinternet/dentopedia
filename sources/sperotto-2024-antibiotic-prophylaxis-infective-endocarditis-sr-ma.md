@@ -16,7 +16,7 @@ JAMA Cardiology 2024 대규모 SR+MA (n=1,152,345 IE cases): 침습적 치과시
 
 후 항생제 예방 — 고위험군에서만 감염성 심내막염 (IE) 위험 유의
 
-감소; 중간/저위험군 효과 없음 → 2017 AHA·NICE 입장 (고위험군 한정 권고) 지지.
+감소(RR 0.41, 95% CI 0.29–0.57); 저위험·불명군 연관 없음, 중간위험군 자료 부족 → AHA·ESC의 고위험군 한정 권고 지지.
 
 ## 세줄요약
 
@@ -24,7 +24,7 @@ JAMA Cardiology 2024 대규모 SR+MA (n=1,152,345 IE cases): 침습적 치과시
 
 후 항생제 예방 — 고위험군에서만 감염성 심내막염 (IE) 위험 유의
 
-감소; 중간/저위험군 효과 없음 → 2017 AHA·NICE 입장 (고위험군 한정 권고) 지지.
+감소(RR 0.41, 95% CI 0.29–0.57); 저위험·불명군 연관 없음, 중간위험군 자료 부족 → AHA·ESC의 고위험군 한정 권고 지지.
 
 ## 1. Document Information
 - Authors: F. Sperotto, K. France, M. Gobbo, et al.
@@ -33,20 +33,19 @@ JAMA Cardiology 2024 대규모 SR+MA (n=1,152,345 IE cases): 침습적 치과시
 - PMC: PMC10999003
 
 ## 2. Key Contributions
-1. Largest evidence synthesis to date on dental antibiotic prophylaxis for IE prevention (1.15M cases).
-2. Risk-stratified findings: high-risk benefit, moderate/low/unknown no benefit.
-3. Settles the AHA 2007/2017 vs older universal-prophylaxis debate empirically.
+1. Evidence synthesis on dental antibiotic prophylaxis for IE prevention (1.15M cases).
+2. Risk-stratified findings: high-risk benefit (pooled RR 0.41, 95% CI 0.29–0.57); no association in low/unknown risk; insufficient data for moderate risk.
+3. Supports the AHA and ESC high-risk-only recommendations.
 
 ## 3. Methodology
 SR+MA across dental procedure populations stratified by IE risk (high vs moderate vs low/unknown).
 
 ## 4. Key Results
-[확인]
 | IE risk group | Antibiotic prophylaxis effect |
 |---|---|
 | High risk | Significant reduction in IE incidence |
-| Moderate risk | No significant effect |
-| Low / unknown risk | No significant effect |
+| Moderate risk | Insufficient data |
+| Low / unknown risk | No association |
 
 ## 5. Limitations
 - Observational evidence base
