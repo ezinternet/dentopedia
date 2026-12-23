@@ -3,7 +3,7 @@ title: "Validity of the dental operating microscope and selective dentin removal
 authors: Liliana A. Camacho-Aparicio, S. Aída Borges-Yáñez, Daniel Estrada, Minerva Azcárraga, Reneé Jiménez, Ricardo González-Plata-R
 year: 2022
 date: 2022-05-04
-doi: 10.4317/jced.58792
+doi: 10.4317/jced.59347
 journal: Journal of Clinical and Experimental Dentistry 14(6):e471-e478
 category: [endodontics/anatomy]
 pdf_path: /Users/oracleneo/llm-wiki/papers/camacho-aparicio-2022-dom-ultrasonic-mb2-maxillary-molar.pdf
