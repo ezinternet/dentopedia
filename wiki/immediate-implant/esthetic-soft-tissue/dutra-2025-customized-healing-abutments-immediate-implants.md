@@ -3,7 +3,7 @@ title: "Effectiveness of customized healing abutments in immediate implants: a r
 authors: Dutra MDZ, De Carli JP, Dallepiane FG, Facenda JC, Da Silva PRP, Dal Bello Y, Dogenski LC, Di Domenico MB, Corazza PH
 year: 2025
 date: 2025-01-01
-doi: 10.1590/1807-3107bor-2025.vol39.0084
+doi: 10.1590/1807-3107bor-2025.vol39.084
 source: dutra-2025-customized-healing-abutments-immediate-implants.md
 category: [immediate-implant/esthetic-soft-tissue]
 evidence_level: rct
