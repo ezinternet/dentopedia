@@ -17,7 +17,7 @@ tags: [methylcobalamin, plcl, nerve-conduit, nerve-regeneration, peripheral-nerv
 
 Animal study (rat, 10 mm sciatic nerve gap) evaluating PLCL nerve guidance conduits loaded with methylcobalamin (MeCbl) at 5%, 15%, and 25% concentrations.
 
-15% MeCbl-PLCL conduit yielded the best outcome: largest axon diameter, thickest myelinated fibers, sustained 21-day drug release, and enhanced Schwann cell proliferation/elongation in vitro.
+15% MeCbl-PLCL conduit yielded the best outcome: largest axon diameter, thickest myelinated fibers, sustained 21-day drug release, and MeCbl films enhanced Schwann cell proliferation/elongation in vitro.
 
 Local sustained delivery of MeCbl via biodegradable PLCL conduit is a viable strategy to enhance peripheral nerve regeneration without systemic supplementation.
 
@@ -33,7 +33,7 @@ Local sustained delivery of MeCbl via biodegradable PLCL conduit is a viable str
 
 Zhang et al. (2020) fabricated poly(D,L-lactide-co-caprolactone) (PLCL) films loaded with methylcobalamin (MeCbl) at three concentrations (5%, 15%, 25% wt%) and rolled them into tubular nerve guidance conduits (NGCs). MeCbl is the active coenzyme form of vitamin B12, known to support Schwann cell function and axonal regeneration.
 
-**In vitro findings**: MeCbl-loaded PLCL films enhanced Schwann cell proliferation and elongation, and Neuro2a neuronal cell proliferation, in a concentration-dependent manner. MeCbl was released sustainably from the films for up to 21 days.
+**In vitro findings**: MeCbl-loaded PLCL films enhanced Schwann cell proliferation and elongation, and Neuro2a neuronal cell proliferation. MeCbl was released sustainably from the films for up to 21 days.
 
 **In vivo findings**: NGCs were implanted to bridge a 10 mm sciatic nerve gap in rats. The 15% MeCbl-PLCL conduit showed the most satisfactory nerve regeneration — the largest axon diameter and thickest myelinated nerve fibers — along with recovery of both motor and sensory function.
 
@@ -43,7 +43,7 @@ The study establishes proof-of-concept for local, controlled MeCbl delivery via 
 
 1. **Fabrication method**: PLCL films loaded with MeCbl rolled and sutured into tubular NGCs — a simple, scalable approach.
 2. **Sustained release**: MeCbl released continuously for 21 days from PLCL, providing a prolonged neurotrophic microenvironment.
-3. **Optimal dose identified**: 15% MeCbl loading balances drug delivery and structural integrity; outperforms 5% and 25% in nerve regeneration metrics.
+3. **Optimal dose identified**: the 15% MeCbl conduit gave the most satisfactory nerve recovery in rats; the abstract gives no reason.
 4. **Dual in vitro/in vivo validation**: Both Schwann cell biology and rat nerve gap model confirm efficacy.
 
 ## Methodology
@@ -58,8 +58,8 @@ The study establishes proof-of-concept for local, controlled MeCbl delivery via 
 | Parameter | Outcome |
 |---|---|
 | In vitro MeCbl release | Sustained up to 21 days |
-| Schwann cell proliferation | Enhanced; optimal at 15% MeCbl |
-| Schwann cell elongation | Enhanced; optimal at 15% MeCbl |
+| Schwann cell proliferation | Enhanced on MeCbl films |
+| Schwann cell elongation | Enhanced on MeCbl films |
 | Neuro2a cell proliferation | Enhanced on MeCbl films |
 | Best in vivo NGC | 15% MeCbl-PLCL |
 | Axon diameter | Largest in 15% group |
