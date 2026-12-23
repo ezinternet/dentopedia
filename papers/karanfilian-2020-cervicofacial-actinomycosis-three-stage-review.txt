@@ -1,0 +1,12 @@
+TITLE: Cervicofacial actinomycosis.
+AUTHORS: Karanfilian Katrice M, Valentin Monica N, Kapila Rajendra, Bhate Chinmoy, Fatahzadeh Mahnaz, Micali Giuseppe, Schwartz Robert A
+JOURNAL: Int J Dermatol 2020;59(10):1185-1190
+ID[pmid]: 32162331
+ID[pmc]: -
+ID[doi]: 10.1111/ijd.14833
+AFFILIATION: Dermatology, Rutgers New Jersey Medical School, Newark, NJ, USA.
+SOURCE: PubMed abstract only (full text not retrieved)
+
+ABSTRACT
+Cervicofacial actinomycosis is an uncommon, chronic, suppurative, and granulomatous bacterial infection. It is often of dental origin and tends to mimic other dental infections, granulomatous disorders, and cancers. The initial diagnostic workup, predicated upon imaging and tissue biopsies, is frequently nonspecific. A definitive diagnosis is usually rendered only after surgical excision and histologic examination of the cervicofacial mass. We propose a classification of three stages: localized infection without sinus involvement, localized infection with sinus involvement, and disseminated infection, to facilitate recognition, diagnosis, and early aggressive treatment. Untreated infection may be life-threatening. Therapy may require long-term antibiotics; however, many cases may also necessitate complete surgical excision.
+
