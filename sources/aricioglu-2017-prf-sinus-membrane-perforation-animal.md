@@ -13,17 +13,17 @@ source_collection: external
 
 Preclinical animal study (42 New Zealand rabbits, 84 maxillary sinuses, split-mouth: 1 cm standardized Schneiderian membrane perforation repaired with collagen membrane, PRF membrane, or left untreated; histology at 1/2/4 weeks).
 
-No statistically significant difference between PRF and collagen membrane at any time point for lymphocyte, fibroblast, vein, or collagen fibril counts; both treated groups showed significantly better healing than untreated controls (p<0.05).
+No statistically significant difference between PRF and collagen membrane at any time point for lymphocyte, fibroblast, vein, or collagen fibril counts; treated sides healed better than untreated controls (significance stated in the held text for the collagen group).
 
-PRF membrane is histologically equivalent to collagen membrane for sinus membrane perforation repair and can serve as an autologous, cost-free alternative; short follow-up (4 weeks) and absence of grafting material limit clinical translation.
+PRF membrane is histologically equivalent to collagen membrane for sinus membrane perforation repair and can serve as an autologous alternative; short follow-up (4 weeks) and absence of grafting material limit clinical translation.
 
 ## 세줄요약
 
 전임상 동물 연구(뉴질랜드 토끼 42마리, 상악동 84개, 1 cm 슈나이더 막 천공에 콜라겐 막·PRF 막·무처치 비교; 1·2·4주 조직학).
 
-PRF 막 vs 콜라겐 막: 림프구·섬유아세포·혈관·콜라겐 섬유 수 모든 시점에서 유의차 없음; 두 처치군 모두 무처치 대조군보다 유의미한 치유 향상(p<0.05).
+PRF 막 vs 콜라겐 막: 림프구·섬유아세포·혈관·콜라겐 섬유 수 모든 시점에서 유의차 없음; 처치 측이 무처치 대조 측보다 양호(보유 본문상 유의성 확인은 콜라겐군).
 
-PRF 막은 콜라겐 막과 조직학적으로 동등 — 자가유래, 비용 무료 대안으로 활용 가능; 4주 단기 관찰·이식재 부재는 임상 외삽 제한.
+PRF 막은 콜라겐 막과 조직학적으로 동등 — 자가유래 대안으로 활용 가능; 4주 단기 관찰·이식재 부재는 임상 외삽 제한.
 
 ## 1. Document Information
 - **Journal**: Journal of Cranio-Maxillofacial Surgery 2017;45(8):1150–1157
@@ -33,7 +33,7 @@ PRF 막은 콜라겐 막과 조직학적으로 동등 — 자가유래, 비용 �
 - **Funding**: Selcuk University Coordinatorship of Scientific Research Projects (10102034)
 
 ## 2. Key Contributions
-- First histological head-to-head comparison of **PRF membrane vs resorbable collagen membrane** for repair of Schneiderian membrane perforations in vivo.
+- Histological head-to-head comparison of **PRF membrane vs resorbable collagen membrane** for repair of Schneiderian membrane perforations in vivo.
 - Establishes PRF as histologically equivalent to collagen membrane at 4-week endpoint.
 - Within-animal contralateral control design: each rabbit serves as its own no-treatment control.
 - Quantifies inflammatory and reparative cell populations (lymphocytes, fibroblasts, veins, collagen fibrils) at three timepoints.
@@ -50,7 +50,7 @@ PRF 막은 콜라겐 막과 조직학적으로 동등 — 자가유래, 비용 �
 - No animal lost, no postoperative infection or wound dehiscence.
 - **PRF vs collagen membrane**: no statistically significant difference at any timepoint for lymphocytes, fibroblasts, veins, or collagen fibrils.
 - **Treated vs control (within group 1, collagen)**: statistically significant improvement in healing parameters (p < .05).
-- **Treated vs control (within group 2, PRF)**: similar pattern of significant improvement.
+- **Treated vs control (within group 2, PRF)**: result not visible in the held text (abstract and snippets).
 - Both materials accelerated organized fibrous repair and reduced inflammatory infiltrate vs untreated control.
 - Collagen fibril density increased over time in both treated sides.
 
