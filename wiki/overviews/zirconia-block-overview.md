@@ -18,7 +18,7 @@ tags: [dental-materials, zirconia, cad-cam, blank, block, multilayer, sintering,
 > [!summary] 한국어 핵심요약
 > - 결론: 지르코니아 블록(CAD/CAM pre-sintered blank/disc)을 **제조 → 화학 설계 → 멀티레이어 → 결함 → 소결 → 임상 선택**의 6축으로 분해한 sub-overview. 기존 두 자매 오버뷰([[overviews/zirconia-material-clinical-overview]] = 재료과학·수명, [[overviews/zirconia-types-clinical-selection]] = grade 선택)가 비워둔 **"블록 단위" 시점**을 채운다.
 > - 블록은 반제품이다: 부분소결(pre-sintered) 상태로 밀링하고 최종 소결(≈1500°C)에서 완제품이 된다. 소결 선형 수축 20–25%(용적 49–57%) → CAM 확대계수(예 1.23×) 입력이 적합도의 관문 [미검증 — 일반 공정 지식·웹 출처].
-> - 화학 설계가 성능을 결정: 이트리아(Y₂O₃)↑ → 입방상(cubic)↑ → 투명도↑·강도↓. 3Y-TZP 900–1200 → 4Y-PSZ 700–900 → 5Y-PSZ 600–700 → 6Y/UHTZ 500–600 MPa (Cesar 2024 spine, Ban 2023 정합). [확인]
+> - 화학 설계가 성능을 결정: 이트리아(Y₂O₃)↑ → 입방상(cubic)↑ → 투명도↑·강도↓. 3Y-TZP 900–1200 → 4Y-PSZ 700–900 → 5Y-PSZ 600–700 → 6Y/UHTZ 500–600 MPa (Cesar 2024 spine; 신공정 UHTZ는 5Y 수준 강도로 보고, Ban 2023). [확인]
 > - 현재 시장 표준은 조성경사형 멀티레이어 블록: 3Y(치경부·구조) + 5Y(절연부) gradient. 구세대 층간 결함은 신규 분말 압축 기술로 해결(Cesar 2024). [확인]
 > - **블록 위치(네스팅)가 강도를 좌우**: 3Y/5Y 멀티레이어는 디스크 중심부 네스팅 > 상단부(Waldecker 2026 in-vitro, RBFPD 하중 지지능). 5Y 단독 블록은 RBFPD에 하중 안전역 부족. [확인 — in-vitro]
 > - **임상 파절의 상당 기원은 밀링 결함**: as-sintered는 외재적(밀링 gouge·에지 칩), 고연마 시 내재적(기공·결정군집·이물질)으로 전환 — 평균강도↑ but Weibull 계수(신뢰도)↓의 "연마 역설". 제조사별 블랭크 품질(EDS Al·Si·Ca·Fe 오염)이 임상적으로 중요하나 불투명한 변수(Kwon 2024). [확인 — in-vitro]
