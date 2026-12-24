@@ -476,6 +476,14 @@ python3 scripts/source-fidelity-check.py {stem} --new
 
 *Why*: 902편을 원문과 대조하니 363편을 고쳐야 했고, 기존 검사는 전부 통과한 페이지들이었다.
 
+## Step 3.6 — 별도 에이전트의 의미 대조 (필수, 2026-12-24 신설)
+
+원문에 있는 숫자를 엉뚱한 뜻으로 쓰면(두 군 값 뒤바뀜, 추적 시점·방향 오류) Step 3.5를 통과한다. 그래서 **페이지를 쓰지 않은 에이전트**(`.claude/agents/ingest-meaning-checker.md`)가 원문과 한 번 더 맞춰본다. 호출 시점은 index.md 줄까지 쓴 뒤, 커밋 전. 순서·기록 방법의 정본은 `ingest-paper` 스킬 Step 7.6.
+
+- 대조 에이전트는 보고만 한다. 수정은 작성 쪽이 원문을 다시 읽고 한다.
+- 결과는 `logs/meaning-check.tsv`(로컬)에 남긴다. 기록이 없으면 `--finish`가 **경고**한다(차단하지 않음).
+- **통과해도 정확하다는 증명은 아니다.** 환자 설명·치료 결정에 쓰는 수치는 원문을 확인한다.
+
 ## Step 4 — Update `index.md` (+ 카테고리 랜딩)
 
 Add a one-line entry under the correct category.
