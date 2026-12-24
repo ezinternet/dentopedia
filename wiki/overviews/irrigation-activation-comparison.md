@@ -298,7 +298,7 @@ GentleWave®(GWS)는 광대역 음향주파수 + 근첨 음압 + 연속 유체�
 
 | Confidence | 출처 | 핵심 결과 |
 |---|---|---|
-| **rct (n=220, 18–45개월)** | [[endodontics/irrigation/wong-2015-treatment-outcomes-single-visit-versus]] | **단회 vs 다회 내원 성공률 동등** (88.9% vs 87.4%, p=0.729), 술후 통증 동등; 단회가 의자시간 ~31분 단축 |
+| **rct (n=220, 18–45개월)** | [[endodontics/irrigation/wong-2015-treatment-outcomes-single-visit-versus]] | **단회 vs 다회 내원 성공률 유의차 없음** (88.9% vs 87.4%, p=0.729), 술후 통증 동등; 단회가 의자시간 ~31분 단축 |
 | **sr+ma (clinical)** | [[endodontics/irrigation/rossi-fedele-2023-irrigation-dressing-apical-periodontitis-sr-ma]] | **단회치료가 Ca(OH)₂ 다회보다 방사선 치유 우수** (RR 1.10, 1.03–1.19); NaOCl 농도·CHX vs NaOCl 7일 통증 NS |
 | **retrospective (585 치아)** | [[endodontics/irrigation/llena-2020-outcome-root-canal-treatments-provided]] | 전체 치유 ~90.6% [calc]; **최종 보철(coronal restoration) 적합도가 완전 치유의 최대 결정 인자** |
 | **retrospective (199 치아)** | [[endodontics/irrigation/artaza-2024-outcome-nonsurgical-root-canal-treatment]] | 큰 근단병소 NaOCl 1회내원: 초치료 89%(loose)/67%(rigid), 재치료 79%/47%; **과거 농양·항생제·≥10mm·누공이 예후 악화**, CBCT 평가 시 치유율 하락 |
