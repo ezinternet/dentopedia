@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Umbrella SR + meta-meta-analysis of 10 SRs (2012–2023) shows KM width < 2 mm is significantly associated with greater mucosal recession (eOR 4.05), higher plaque/gingival indices, and greater marginal bone loss (eOR 1.852), but not with bleeding on probing or pocket depth.
+Umbrella systematic review + quantitative meta-meta-analysis of 10 SRs (2012–2023; Sabri, Wang, Barootchi group) examining peri-implant keratinized mucosa (KM) width significance, using Hedges' g converted to equivalent odds ratios (eOR).
 
-(incomplete)
+KM width <2 mm was significantly associated with worse mucosal recession (eOR 4.05), gingival inflammation (eOR 3.131), plaque scores (eOR 5.34), and marginal bone loss (eOR 1.852), while BOP, pocket depth, and implant survival showed no significant association.
 
-(incomplete)
+Follow-up duration did not moderate outcomes; inadequate KM was associated with those soft- and hard-tissue outcomes, while evidence on BOP, pocket depth, survival and disease prevalence was insufficient or showed no significant association.
 
 ## 세줄요약
 
-10개 SR을 종합한 우산형 체계적 고찰 + 메타-메타분석: 각화점막 폭 < 2 mm는 치은퇴축(eOR 4.05)·치은지수·플라그지수·변연골소실(eOR 1.852) 악화와 유의한 관련이 있으나, 탐침 시 출혈·탐침 깊이와는 유의한 연관성이 없음.
+우산형 체계적 고찰(Umbrella Systematic Review) + 메타-메타분석(Meta-meta-analysis), 10개 SR(2012–2023; Sabri, Wang, Barootchi 그룹): Hedges' g를 동등 오즈비(Equivalent Odds Ratio, eOR)로 변환해 임플란트 주위 각화점막(Keratinized Mucosa, KM) 폭의 임상적 의의를 최고 수준에서 종합.
 
-(incomplete)
+KM <2 mm는 치은 퇴축(eOR 4.05)·치은지수(eOR 3.131)·수정 치태지수(eOR 5.34)·변연골소실(eOR 1.852)과 유의하게 연관됐으며, 탐침 시 출혈(BOP)·탐침 깊이·임플란트 생존율은 유의한 연관 없음.
 
-(incomplete)
+추적 기간이 유의한 결과 조절 변수가 아니었으므로 KM 부족 관련 위험은 시간 의존적이 아니라 지속적이며, 위 연·경조직 지표와는 연관되었으나 BOP·탐침깊이·생존율·질환 유병률은 근거 부족 또는 유의한 연관 없음.
 
 ## 1. Document Information
 
