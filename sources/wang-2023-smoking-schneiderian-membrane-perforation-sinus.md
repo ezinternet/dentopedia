@@ -16,19 +16,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA of 9 studies (n=1424);
+SR+MA (9 studies, 8 retrospective + 1 clinical trial; n=1,424 patients) pooling evidence on smoking as a risk factor for Schneiderian membrane perforation during maxillary sinus floor augmentation.
 
-smoking is significantly associated with Schneiderian membrane perforation during maxillary sinus floor augmentation (OR 1.58, 95% CI 1.10–2.25, I²=5%).
+Smoking significantly increased perforation risk (OR 1.58, 95% CI 1.10–2.25, p<0.05; I²=5%; no publication bias, Egger's p=0.827), representing a ~58% higher odds versus non-smokers.
 
-(incomplete)
+Smoking status should be assessed preoperatively and cessation counseled; smokers undergoing sinus lift should be consented for elevated perforation risk and preparing repair materials in advance is our suggestion [inference].
 
 ## 세줄요약
 
-SR+MA (9편, n=1,424): 흡연 (Smoking)이 상악동거상술 (Maxillary Sinus Floor Augmentation) 시 슈나이더 막 천공 (Schneiderian Membrane Perforation) 위험을 유의하게 증가시킴 — OR 1.58 (95% CI 1.10–2.25, I²=5%).
+SR+MA (9편, n=1,424): 상악동거상술 (Maxillary Sinus Floor Augmentation, SFE) 중 슈나이더 막 천공 (Schneiderian Membrane Perforation, SMP)에 대한 흡연의 위험을 집계한 체계적 고찰.
 
-(incomplete)
+흡연이 천공 위험을 유의하게 증가시킴 (OR 1.58, 95% CI 1.10–2.25; I²=5%; 출판 비뚤림 없음, Egger p=0.827) — 비흡연 대비 약 58% 높은 교차비.
 
-(incomplete)
+수술 전 흡연력을 평가하고 금연을 권고해야 하며, 흡연 환자는 천공 위험 증가에 대한 동의를 받고 PRF·콜라겐 막 등 수복 재료를 미리 준비하는 것이 좋다(해석 [추론]).
 
 ## 1. Document Information
 
@@ -42,7 +42,7 @@ SR+MA (9편, n=1,424): 흡연 (Smoking)이 상악동거상술 (Maxillary Sinus F
 
 ## 2. Key Contributions
 
-1. First SR+MA quantifying smoking as a risk factor specifically for Schneiderian membrane perforation (슈나이더 막 천공, SMP) during maxillary sinus floor augmentation (상악동거상술, SFE).
+1. SR+MA quantifying smoking as a risk factor specifically for Schneiderian membrane perforation (슈나이더 막 천공, SMP) during maxillary sinus floor augmentation (상악동거상술, SFE).
 2. Pooled OR 1.58 (95% CI 1.10–2.25) — a ~58% increase in perforation odds for smokers vs non-smokers.
 3. Low heterogeneity (I²=5%, p=0.39) supports the consistency of this risk signal across studies.
 4. No significant publication bias (Egger's test p=0.827).
