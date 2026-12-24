@@ -19,15 +19,15 @@ Short communication (Clin Oral Implants Res 2016, University of Bologna, single 
 
 STL3 encodes both implant platform position and the full peri-implant mucosal architecture conditioned by the provisional, enabling customized CAD/CAM abutment design and SLA model fabrication without conventional polyvinylsiloxane impressions; proof-of-concept was achieved with no comparative accuracy data reported.
 
-The FDT was the first description of the two-scan + STL superimposition workflow for soft tissue capture, applicable to any esthetic-zone single-tooth implant case where a provisional has conditioned peri-implant mucosa; clinical validation with quantitative accuracy data is still needed.
+The FDT is presented as a novel example of the two-scan + STL superimposition workflow for soft tissue capture, applicable to any esthetic-zone single-tooth implant case where a provisional has conditioned peri-implant mucosa; clinical validation with quantitative accuracy data is still needed.
 
 ## 세줄요약
 
-단신 통신 (Clin Oral Implants Res 2016, 볼로냐대, 상악 전치부 단일 임플란트 증례): 완전 디지털 기법(FDT) 최초 소개 — 스캔바디 구강 내 스캔(임플란트 위치)과 즉시 구강 외 임시수복물 스캔(치은연하 형태 포착)을 최적합 알고리즘으로 중첩해 단일 STL3 파일 생성.
+단신 통신 (Clin Oral Implants Res 2016, 볼로냐대, 상악 전치부 단일 임플란트 증례): 완전 디지털 기법(FDT) 소개 — 스캔바디 구강 내 스캔(임플란트 위치)과 즉시 구강 외 임시수복물 스캔(치은연하 형태 포착)을 최적합 알고리즘으로 중첩해 단일 STL3 파일 생성.
 
 STL3는 임플란트 플랫폼 위치와 임시수복물이 형성한 임플란트 주위 점막 전체 형태를 인코딩해 기존 폴리비닐실록산 인상 없이 맞춤형 CAD/CAM 지대주 설계 및 SLA 모델 제작 가능; 개념 증명 달성, 정량적 정확도 데이터는 미보고.
 
-FDT는 연조직 포착을 위한 2회 스캔 + STL 중첩 워크플로우의 최초 기술로, 임시수복물이 점막을 형성한 모든 심미 구역 단일치 임플란트 증례에 적용 가능하나 임상 검증과 정량적 정확도 데이터가 여전히 필요하다.
+FDT는 연조직 포착을 위한 2회 스캔 + STL 중첩 워크플로우 기술로, 임시수복물이 점막을 형성한 모든 심미 구역 단일치 임플란트 증례에 적용 가능하나 임상 검증과 정량적 정확도 데이터가 여전히 필요하다.
 
 ## Summary
 
