@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Narrative review (Head & Face Medicine 2014) covering definition, pathogenesis, epidemiology (prevalence up to 56%), risk factors (smoking, periodontitis history, systemic disease), and treatment hierarchy (CIST protocol) for peri-implantitis.
+Narrative review (Smeets et al. 2014, Head & Face Medicine) synthesizing definition, epidemiology, microbiology, risk factors, and CIST treatment hierarchy for peri-implant disease, citing among others the 6th European Workshop on Periodontology.
 
-(incomplete)
+Peri-implantitis prevalence is 28–56%; a cited study reports that periodontitis or smoking raises risk up to 4.7-fold, and a cited meta-analysis that smoking adds 0.16 mm/year of bone loss; Staphylococcus aureus had 80% positive predictive value in one cited study.
 
-(incomplete)
+CIST escalation (mechanical → antiseptics → antibiotics → surgery) guides treatment, with resective or regenerative surgery chosen by defect configuration; surgery is more effective than conservative treatment in advanced cases.
 
 ## 세줄요약
 
-서술적 리뷰 (2014): 임플란트 주위염 정의·병인·역학(유병률 최대 56%)·위험인자(흡연·치주염 병력·전신질환)·CIST 치료 프로토콜 체계 정리.
+서술적 리뷰(Smeets et al. 2014, Head & Face Medicine): 제6차 유럽치주학회(EWP) 합의 등을 인용하여 임플란트 주위 질환(점막염·주위염)의 정의·역학·미생물학·위험인자·누적 차단 지지 치료(Cumulative Interceptive Supportive Therapy, CIST) 위계를 종합.
 
-(incomplete)
+임플란트주위염(Peri-implantitis) 유병률 28–56%; 인용 연구에 따르면 치주염 또는 흡연 시 위험 최대 4.7배, 인용 메타분석에서 흡연은 연간 골소실(Marginal Bone Loss) +0.16 mm; 황색포도상구균(Staphylococcus aureus) 양성 예측값 80%(연구 1편).
 
-(incomplete)
+CIST 단계적 치료(기계적 세정→항균제→항생제→외과) 적용 시, 외과 치료는 결손 형태에 따라 절제형 또는 재생형을 선택; 진행된 병소에서는 외과 치료가 보존 치료보다 효과적.
 
 ## 1. Document Information
 
