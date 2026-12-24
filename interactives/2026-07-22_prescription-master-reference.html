@@ -283,7 +283,7 @@ tags: [drug, antibiotics, analgesics, prescription, chairside, reference]
     <p class="meta">2026-07-22 · LLM Wiki drug overview 5종 + 관련 논문 근거 · 모든 수치에 출처 표기</p>
 
     <div class="rules">
-      <div class="rule"><b>① 통증 ≠ 감염</b><span>치수염·국소 근단농양·경증 치관주위염에 항생제는 치료가 아니다. 발수·근관·절개배농(DCDT)이 언제나 1차.</span></div>
+      <div class="rule"><b>① 통증 ≠ 감염</b><span>치수염·경증 치관주위염에 항생제는 치료가 아니다(국소 급성 근단농양은 즉시 처치가 안 될 때 처방). 발수·근관·절개배농(DCDT)이 언제나 1차.</span></div>
       <div class="rule"><b>② 전신징후가 유일한 스위치</b><span>발열 ≥38°C · 개구장애 · 림프절병증 · 확산 봉와직염 · 연하곤란 — 없으면 항생제 없음.</span></div>
       <div class="rule"><b>③ 진통은 Ibu + APAP 교대 (ADA 2024 CPG)</b><span>Ibuprofen 400mg 또는 Naproxen Na 440mg ± APAP 500mg — 비오피오이드 1차. 단순 발치 후 오피오이드·코르티코스테로이드 진통 보조 사용 반대 권고 (ADA 2024 Conditional). NNT ≈1.5.</span></div>
       <div class="rule"><b>④ 쓸 땐 좁게·짧게</b><span>1차는 Amoxicillin. 배농이 되면 좁은 스펙트럼 = 광범위. 술후 24시간 초과 연장은 이득 0.</span></div>
@@ -502,23 +502,23 @@ const CARDS = [
  warn:'<b>근본 치료는 발수(pulpectomy)다.</b> 진통제는 시간을 벌 뿐 — 이 카드의 약제는 DCDT를 대체하지 않는다.',
  rx:'디클로페낙 칼륨 50mg — 즉시\n(6~8시간 강한 진통 필요 시) 케토롤락 고려\n(24시간 지속 커버) 나프록센 또는 노바펜으로 전환\n※ 발수 예약 필수'},
 
-{tab:'endo', g:'근관치료', t:'치수괴사 + 국소 급성 근단농양 (PN-LAAA)', pill:'지연처방 옵션',
+{tab:'endo', g:'근관치료', t:'치수괴사 + 국소 급성 근단농양 (PN-LAAA)', pill:'즉시 처치 불가 시 처방',
  rows:[
-  {l:'항생제', v:'no', vt:'원칙적으로 없음 — 조건부 비권고',
+  {l:'항생제', v:'no', vt:'즉시 처치가 되면 없음',
    dose:'DCDT가 즉시 가능하면 <em>항생제 없음</em>',
-   notes:['ADA 2019: 치수괴사+국소농양 → 항생제 <b>비권고 선호</b>(조건부, 확실성 매우 낮음).',
+   notes:['ADA 2019: 즉시 DCDT가 되면 보조 항생제 <b>비권고</b>(강한 권고, 확실성 매우 낮음).',
           '근거표(Tampi 2019): DCDT 병용 시 24h 통증 MD 0.09(p=0.69), 48h 0.39(p=0.14), 72h 0.12(p=0.59) — <b>전부 비유의</b>. 구강내 종창도 null.'],
    src:['Lockhart 2019 ADA CPG','Tampi 2019 SR+MA'], lvl:'m'},
-  {l:'지연처방', v:'case', vt:'DCDT를 즉시 못 할 때만',
-   dose:'<em>Amoxicillin 500 mg 1일 3회</em> — “악화되면 그때 조제하라”는 <em>지연처방(delayed prescription)</em>',
-   notes:['접근성·야간 등으로 DCDT를 당장 잡을 수 없을 때의 옵션.',
-          '환자 만족도는 지연처방과 즉시처방이 동등(<b>91% vs 86%</b>, 중간 확실성)이면서, DCDT가 성공하면 항생제 위해를 피할 수 있다.'],
+  {l:'즉시 처치 불가', v:'yes', vt:'DCDT를 즉시 못 하면 처방 제안',
+   dose:'<em>Amoxicillin 500 mg 1일 3회</em> 또는 <em>Penicillin VK 500 mg 1일 4회</em>, 3–7일 + 긴급 의뢰',
+   notes:['ADA 2019 권고 2b(조건부, 확실성 매우 낮음): 전신 침범으로 진행할 위험이 있어 처방을 제안.',
+          '지연처방은 국소농양이 아니라 <b>치수괴사+증상성 치근단치주염(PN-SAP)</b>의 선택지다(권고 2a).'],
    src:['Lockhart 2019 ADA CPG'], lvl:'m'},
   {l:'전신징후', v:'yes', vt:'있으면 즉시 적응',
    dose:'발열 ≥38°C · 개구장애 · 림프절병증 · 봉와직염 → <em>DCDT + Amoxicillin</em>, 확산 시 병원 에스컬레이션',
    notes:[], src:['Segura-Egea 2017 ESE'], lvl:'s'}
  ],
- rx:'[즉시 처치 가능] 배농·발수 — 항생제 없음\n[처치 지연 불가피] 아목시실린 500mg 1일 3회 — 지연처방(악화 시에만 조제)\n[전신징후 동반] 아목시실린 + 즉시 배농, 확산 시 병원 전원'},
+ rx:'[즉시 처치 가능] 배농·발수 — 항생제 없음\n[처치 지연 불가피] 아목시실린 500mg 1일 3회(3–7일) 처방 + 긴급 의뢰\n[전신징후 동반] 아목시실린 + 즉시 배농, 확산 시 병원 전원'},
 
 {tab:'endo', g:'근관치료', t:'근관치료 후 예방 항생제', pill:'가장 흔한 과처방',
  rows:[
@@ -747,7 +747,7 @@ const CARDS = [
 {tab:'spec', g:'특수환자', t:'소아', pill:'적응증은 성인과 동일',
  rows:[
   {l:'원칙', v:'no', vt:'전신 침범 시에만',
-   dose:'비가역 치수염·괴사치수·국소농양엔 <em>항생제 없음</em> — 성인과 같은 기준',
+   dose:'비가역 치수염·괴사치수·국소농양은 즉시 처치가 되면 <em>항생제 없음</em>',
    notes:['체중 기반 용량 + 최단 유효 기간 — <b>4 D’s</b>: 옳은 Drug · 옳은 Dose · De-escalation · 옳은 Duration.',
           'IE 예방이 필요한 경우 Amoxicillin <b>50 mg/kg</b>(성인 2 g에 대응), 처치 30–60분 전.'],
    src:['Goel 2020 review','Wilson 2021 AHA'], lvl:'m'},
