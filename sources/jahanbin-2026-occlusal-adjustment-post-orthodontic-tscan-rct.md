@@ -19,19 +19,19 @@ Extends [[occlusion/velasquez-2022-occlusal-analysis-natural-dentition-sr]] (T-S
 
 ## Three-line Summary
 
-Interventional RCT (n=30, Class I extraction cases) — CR-guided occlusal adjustment one month post-debonding produced NO statistically significant difference vs no-adjustment control in T-Scan III occlusal contact intensity or number at 1 or 6 months, only a non-significant trend toward better posterior force distribution.
+Interventional RCT (n=30, Class I four-premolar-extraction orthodontic cases, 15 per arm): centric-relation–guided occlusal adjustment was performed one month after debonding using T-Scan III digital occlusal analysis and canine-guidance equilibration.
 
-(incomplete)
+CR-guided adjustment produced no statistically significant difference vs no-adjustment control in T-Scan III contact intensity or number at 1 or 6 months (all P>0.05); only a non-significant trend toward improved posterior force distribution was observed.
 
-(incomplete)
+Routine post-orthodontic occlusal adjustment does not measurably improve recorded occlusion within 6 months in acceptable Class I extraction cases, possibly because physiologic tooth settling masks an early effect [inference].
 
 ## 세줄요약
 
-중재 RCT (n=30, Class I 발치 케이스) — 디본딩 1개월 후 중심위(CR) 기반 교합조정을 시행해도 비조정 대조군 대비 T-Scan III 교합접촉 강도·개수에서 1·6개월 시점 모두 통계적 유의차 없었고, 후방 힘 분포 개선의 비유의 경향만 관찰됨.
+중재 RCT(n=30, Class I 소구치 4개 발치 교정 케이스, 각 군 15명): 디본딩 1개월 후 중심위(CR) 기반 교합조정을 T-Scan III 디지털 교합분석 + 견치유도 교합평형으로 시행했다.
 
-(incomplete)
+교합조정군과 비조정 대조군 간 T-Scan III 교합접촉 강도·개수 차이는 1·6개월 모두 통계적으로 유의하지 않았으며(전부 P>0.05), 후방 힘 분포 개선의 비유의 경향만 관찰됐다.
 
-(incomplete)
+생리적 치아 정착이 초기 효과를 가렸을 수 있으며 [추론], 이미 양호한 Class I 발치 케이스에서의 정기적 교합조정은 근거가 약하다.
 
 ## 1. Document Information
 
