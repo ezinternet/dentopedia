@@ -15,19 +15,19 @@ This narrative review synthesizes 55 clinical studies on laminate veneer (LV) su
 
 ## Three-line Summary
 
-Narrative review (55 clinical studies, 2000–2023) of laminate veneer clinical performance: silica-based ceramics (feldspathic, LRG, LDS) achieve 72–100% survival across follow-up periods, with dentin exposure, bruxism, and adhesive protocol quality as the key modifiable outcome determinants.
+Narrative review (Nihon University; 55 clinical studies, 2000–April 2023, minimum 3-year follow-up) of silica-based ceramic laminate veneer survival, complications, and modifiable risk factors, covering feldspathic, LRG, LDS, and indirect composite resin materials.
 
-(incomplete)
+Survival decreased with time (≤5y 95–100%, ≤10y 83–100%, >10y 73–95%); immediate dentin sealing (IDS) raised 11-year survival from 81.8% to 96.4%; bruxism without an occlusal splint reduced 8-year survival by 25 percentage points (89.1% with splint vs 63.9% without).
 
-(incomplete)
+No adequately powered clinical trial with ≥3-year follow-up was found for zirconia laminate veneers, and indirect composite resin achieved only 75% survival at 10 years — chipping/fracture and marginal discoloration were frequent before five years, marginal disintegration, retention loss and caries after.
 
 ## 세줄요약
 
-내러티브 리뷰 (55개 임상연구, 2000–2023): 라미네이트 비니어 (Laminate Veneer, LV)의 생존율은 실리카 기반 세라믹(장석도재, 류사이트강화글라스세라믹 (Leucite-Reinforced Glass Ceramic, LRG), 리튬디실리케이트 (Lithium Disilicate Ceramic, LDS))에서 72–100%이며, 상아질 노출·이갈이·접착 프로토콜이 핵심 수정 가능 예후 인자.
+내러티브 리뷰 (일본 Nihon 대학; 2000–2023년 4월, ≥3년 추적 55편): 장석질·LRG·LDS·간접 레진 라미네이트 비니어(Laminate Veneer, LV) 생존율·합병증·수정 가능 위험인자 종합.
 
-(incomplete)
+시간 경과에 따른 생존율 감소: ≤5년 95–100%, ≤10년 83–100%, >10년 73–95%; 즉시 상아질 실링(Immediate Dentin Sealing, IDS) 적용 시 11년 생존율 81.8% → 96.4%; 이갈이(Bruxism) + 교합장치 없이 8년 63.9% vs 장치 사용 89.1%.
 
-(incomplete)
+지르코니아 LV의 ≥3년 임상 연구 없음; 간접 레진 10년 생존율 75% 저조; 5년 전에는 치핑·파절과 변연 착색, 5년 후에는 변연 붕괴·유지 상실·우식이 관찰됨.
 
 ## 1. Document Information
 
