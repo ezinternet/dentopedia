@@ -14,19 +14,19 @@ Biocompatibility evidence (CGIC vs RMGIC) for the GIC cluster; supports [[glass-
 
 ## Three-line Summary
 
-SR of 9 studies finding conventional GIC less cytotoxic than RMGIC, relevant to vital pulp therapy.
+Systematic review of 9 studies (Restor Dent Endod 2024; PROSPERO CRD42023426021; 552 records screened) comparing biocompatibility and cytotoxicity of conventional GIC vs RMGIC on human cells in permanent teeth.
 
-(incomplete)
+Conventional GIC demonstrated lower cytotoxicity than RMGIC across endpoints including cell viability, odontoblastic changes, inflammatory response, and tertiary dentin formation.
 
-(incomplete)
+For vital pulp therapy material selection, conventional GIC is biologically preferable to RMGIC; however, the evidence base is small and long-term in-vivo clinical trials are still needed.
 
 ## 세줄요약
 
-SR of 9 studies finding conventional GIC less cytotoxic than RMGIC, relevant to vital pulp therapy.
+PROSPERO 등록 SR (Restor Dent Endod 2024; 552건 검색 → 9편 포함): 영구치에서 전통 GIC와 RMGIC의 생체적합성·세포독성을 세포생존율·상아아세포 변화·염증반응·3차 상아질 형성 등 지표로 비교.
 
-(incomplete)
+전통 GIC는 RMGIC보다 세포독성이 낮았으며 생체적합성이 더 우수했다.
 
-(incomplete)
+생활치수요법 재료 선택 시 전통 GIC가 생물학적으로 더 적합하나, 소규모 근거 기반의 한계로 장기 in vivo 임상시험이 필요하다.
 
 ## 1. Document Information
 Restor Dent Endod 2024; 49(4): e41. DOI 10.5395/rde.2024.49.e41. Published 2024-11-01. PROSPERO CRD42023426021. Terna Dental College, Navi Mumbai, India.
