@@ -21,19 +21,19 @@ relations:
 
 ## Three-line Summary
 
-Case report (n=1) of subcutaneous facial emphysema following glycine-based subgingival air polishing with a dedicated subgingival nozzle deployed into a 5 mm periodontal pocket during supportive periodontal therapy.
+Case report (abstract only) of subcutaneous facial emphysema after subgingival glycine air polishing of a 5 mm pocket during supportive periodontal therapy.
 
-The patient developed periorbital and right-cheek swelling, required 3-day hospital admission with antibiotic cover, and was discharged with full recovery.
+The patient had periorbital and right-cheek swelling, was admitted and given antibiotics, and was discharged stable after 3 days without further complications.
 
-Subcutaneous emphysema is a rare but serious complication of subgingival air polishing that can occur even at sites without overt signs of infection (no BOP/suppuration); clinicians should adhere strictly to device-specific instructions, avoid over-pressurization in deep pockets, and be prepared for early recognition of swelling or crepitus.
+It can occur even without bleeding or suppuration; follow device instructions and recognise swelling or crepitus early.
 
 ## 세줄요약
 
-증례 보고 (n=1): 지지적 치주치료(Supportive Periodontal Therapy, SPT) 중 글라이신(glycine) 분말을 치은연하 전용 노즐로 5 mm 치주낭에 에어폴리싱 시행 후 피하 안면 기종(Subcutaneous Facial Emphysema, SFE) 발생.
+지지 치주치료 중 5 mm 치주낭의 치은연하 글라이신 에어폴리싱 후 안면 피하기종이 생긴 증례 보고(초록 기반).
 
-안와주위 및 우측 뺨 부종으로 3일 입원·항생제 투여 후 완전 회복.
+안와주위·우측 뺨 부종으로 입원해 항생제를 받았고, 3일 뒤 추가 합병증 없이 안정 상태로 퇴원.
 
-치은연하 에어폴리싱에 의한 피하기종은 드물지만 중증 합병증으로, 출혈탐침(BOP)·분비물 없는 부위에서도 발생 가능; 기기별 지침 엄수·깊은 치주낭 과압 방지·조기 부종·염발음 인식 대비가 필수적이다. (abstract-only — 전문 미확보)
+출혈·분비물이 없는 부위에서도 생길 수 있다; 기기 지침을 지키고 부종·염발음을 일찍 알아차릴 것.
 
 ## Summary
 
