@@ -17,21 +17,23 @@ relations:
 ---
 
 ## Three-line Summary
+
 RCT (registered NCT06604819) comparing ozone gel adjunct vs graftless control in transcrestal sinus floor elevation performed with osteotomes; radiographic bone width and labial plate thickness assessed at 4 months.
 
 Bone width (8.96 vs 8.54 mm) and labial plate thickness (1.89 vs 1.86 mm) did not differ significantly between ozone and graftless groups; both achieved clinically acceptable dimensions.
 
-This useful negative result indicates ozone gel provides no measurable dimensional benefit over a graftless transcrestal approach at the 4-month endpoint, though longer follow-up and larger samples are needed.
+In this small trial (the title says osseodensification, the methods describe osteotomes) ozone gel showed no significant dimensional benefit over a graftless transcrestal approach at the 4-month endpoint, though longer follow-up and larger samples are needed.
 
 ## 세줄요약
+
 무작위 대조 임상시험 (Randomized Controlled Trial, RCT, NCT06604819): 골내세공기를 이용한 경치조골 상악동거상술 (Transcrestal Sinus Floor Elevation) 에서 오존 겔(Ozone Gel) 보조군 vs 무이식 대조군의 4개월 방사선학적 골 폭·협측판 두께 비교.
 
 골 폭 (8.96 vs 8.54 mm)과 협측판 두께 (1.89 vs 1.86 mm) 모두 두 군 간 유의차 없음; 양군 모두 임상적으로 허용 가능한 수치 달성.
 
-오존 겔이 무이식 경치조골 접근 대비 추가적인 골 크기 이점을 제공하지 못한다는 유용한 음성 결과이나, 장기 추적 및 더 큰 표본이 필요함.
+오존 겔이 무이식 경치조골 접근 대비 유의한 골 크기 이점은 확인되지 않았고(제목은 골밀도화, 방법은 osteotome), 장기 추적 및 더 큰 표본이 필요함.
 
 ## Summary
-This RCT evaluates whether an ozone gel adjunct improves peri-implant bone dimensions after transcrestal sinus floor elevation performed with osteotomes. At four months, neither bone width (8.96 vs 8.54 mm) nor labial plate thickness (1.89 vs 1.86 mm) differed significantly between the ozone and graftless groups, with both achieving clinically acceptable values. The result is a useful negative: in this dimensional, short-term endpoint, ozone added no measurable benefit over a graftless transcrestal approach.
+This RCT evaluates whether an ozone gel adjunct improves peri-implant bone dimensions after transcrestal sinus floor elevation performed with osteotomes. At four months, neither bone width (8.96 vs 8.54 mm) nor labial plate thickness (1.89 vs 1.86 mm) differed significantly between the ozone and graftless groups, with both achieving clinically acceptable values. The result is a useful negative: in this dimensional, short-term endpoint, ozone showed no significant benefit over a graftless transcrestal approach.
 
 ## Key Contributions
 - Direct RCT test of ozone gel as a transcrestal sinus-lift adjunct.
