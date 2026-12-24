@@ -19,19 +19,19 @@ Super-Bond(4-META/MMA-TBB)의 치관-치근 파절편 재접착(crown-root fragm
 
 ## Three-line Summary
 
-Case report (n=1, 55-month follow-up): a complicated oblique crown-root fracture of the maxillary left central incisor was treated by immediate fragment reattachment with the Super-Bond C&B (4-META/MMA-TBB) adhesive and a #1.4 fiber post under a M-MIST labial flap, achieving stable restoration, PD <3 mm with negative BoP, no root/bone resorption, and complete periapical cyst healing at 55 months.
+Case report of one 54-year-old patient with an oblique crown-root fracture of a root-treated maxillary left central incisor, treated by immediate fragment reattachment with Super-Bond and a fiber post under a small labial flap.
 
-(incomplete)
+At 55 months the tooth was functional, with negative bleeding on probing, no root or alveolar bone resorption and a healed periapical area; the cyst had been surgically removed a year before the fracture.
 
-(incomplete)
+Reattachment can work when the fragment is intact, the fracture ends only about 1 mm below the crest and moisture is controlled; a single case cannot show that this adhesive is better than others.
 
 ## 세줄요약
 
-증례보고 (n=1, 55개월 추적): 상악 좌측 중절치의 복합 사선형 치관-치근 파절을 M-MIST 순측 소판막 하에서 Super-Bond C&B(4-META/MMA-TBB) 접착제 + #1.4 fiber post로 즉시 파절편 재접착해, 55개월째 무탈착·PD <3 mm·BoP 음성·치근/치조골 흡수 없음·치근단 낭종 완전 치유의 양호한 결과를 얻은 보존적 치료.
+근관치료된 상악 좌측 중절치의 사선형 치관-치근 파절을 가진 54세 환자 1명의 증례보고로, 작은 순측 판막 아래에서 Super-Bond와 파이버 포스트로 파절편을 즉시 재부착했다.
 
-(incomplete)
+55개월에 치아는 기능했고 탐침 시 출혈 음성, 치근·치조골 흡수 없음, 치근단 부위 치유가 확인됐다; 낭종은 파절 1년 전에 이미 수술로 제거된 상태였다.
 
-(incomplete)
+파절편이 온전하고 파절선이 치조정 아래 약 1 mm에 그치며 습기가 조절되면 재부착이 가능하다; 증례 1건으로 이 접착제가 다른 것보다 낫다고 할 수는 없다.
 
 ## 1. Document Information
 
