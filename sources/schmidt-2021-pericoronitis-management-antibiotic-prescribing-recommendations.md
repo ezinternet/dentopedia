@@ -19,19 +19,19 @@ The wiki currently lacks any dedicated pericoronitis page, despite pericoronitis
 
 ## Three-line Summary
 
-Dual-part review (narrative + SR, 11 studies) showing ~75% of dentists prescribe antibiotics for pericoronitis despite evidence that local irrigation/debridement and operculectomy are the appropriate first-line treatments;
+Dual-part paper — narrative evidence synthesis plus SR of 11 studies (2000–2021) — reviewing evidence-based pericoronitis management and surveying actual antibiotic prescribing behavior among dentists.
 
-amoxicillin and metronidazole are most commonly prescribed, and systemic antibiotics should be reserved for infection spread or systemic involvement.
+Local irrigation/debridement is the evidence-based first-line treatment for mild/moderate pericoronitis, with antibiotics reserved for spread of infection or systemic involvement, yet ~75% of surveyed dentists prescribe antibiotics, ranking pericoronitis in the top 1–4 diagnoses for inappropriate antibiotic use.
 
-(incomplete)
+In one cited survey, reasons for prescribing included diagnostic uncertainty (47.3%) and time pressure (30%), and delayed treatment accounted for 72.5% of prescribing; aPDT is an emerging adjunct though evidence is still early-stage.
 
 ## 세줄요약
 
-서술 검토(Part A) + 체계적 문헌고찰(Part B, 11편) 결과, 치과의사의 약 75%가 치관주위염에 항생제를 처방하나 근거 기반 치료는 국소 세척·변연제거 및 판절제술(operculectomy)이며 항생제는 감염 확산·전신 증상 시에만 적용해야 함.
+서술 검토 + 체계적 문헌고찰(11편, 2000–2021): 치관주위염(Pericoronitis)의 근거 기반 1차 치료는 국소 세척·변연제거이며 항생제는 심부감염/전신증상 동반 시에만 적응증.
 
-(incomplete)
+그러나 설문 연구에서 치과의사 약 75%, 환자 코호트에서 50% 이상이 항생제를 투여 — 치과 항생제 과처방의 1~4위 진단으로 반복 등장.
 
-(incomplete)
+인용된 설문 1편의 처방 이유: 진단 불확실성(47.3%)·시간 압박(30%), 처방의 72.5%는 치료 지연 상황; 항균 광역학치료(aPDT)는 저항성 없는 보조요법으로 가능성 있으나 초기 근거 수준.
 
 ## 1. Document Information
 
