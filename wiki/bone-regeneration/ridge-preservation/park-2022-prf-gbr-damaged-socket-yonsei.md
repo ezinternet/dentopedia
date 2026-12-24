@@ -24,7 +24,7 @@ Animal study (beagle dog, 2-wall alveolar defects, 3 groups, 8 weeks): sticky bo
 
 At 8 weeks, micro-CT and histomorphometry showed no significant differences in alveolar ridge area or graft consolidation between sticky-bone groups and GBR; PRF groups modestly elevated osteocalcin, VEGF, and IL-6 at 1 week.
 
-PRF-based sticky bone is non-inferior to collagen-membrane GBR in damaged 2-wall sockets, suggesting it may be a viable lower-cost alternative — though the animal model limits direct clinical translation.
+PRF-based sticky bone did not differ significantly from collagen-membrane GBR (no non-inferiority test) in damaged 2-wall sockets, suggesting it may be a viable lower-cost alternative — though the animal model limits direct clinical translation.
 
 ## 세줄요약
 
@@ -32,7 +32,7 @@ PRF-based sticky bone is non-inferior to collagen-membrane GBR in damaged 2-wall
 
 8주 시점 마이크로 전산화단층촬영 (micro-CT) 및 조직형태계측 결과 치조제 면적·이식재 골화에서 그룹 간 유의한 차이 없음; PRF군은 1주 시점 osteocalcin·혈관내피성장인자 (Vascular Endothelial Growth Factor, VEGF)·IL-6 소폭 상승.
 
-손상된 2벽성 결손에서 sticky bone은 GBR과 동등한 비열등성을 보여 대안적 프로토콜로 유망하나, 동물 모델 결과이므로 직접적인 임상 적용에는 한계가 있다.
+손상된 2벽성 결손에서 sticky bone은 GBR과 유의차가 없어(비열등성 검정은 아님) 대안적 프로토콜로 유망하나, 동물 모델 결과이므로 직접적인 임상 적용에는 한계가 있다.
 
 ## Summary
 
@@ -40,7 +40,7 @@ Park et al. (2022, Yonsei) tested whether platelet-rich fibrin (PRF)-based stick
 
 ## Key Contributions
 
-- Provides direct preclinical evidence that sticky bone (i-PRF + DPBM) performs non-inferiorly to GBR with a collagen membrane in 2-wall defects.
+- Provides direct preclinical evidence that sticky bone (i-PRF + DPBM) did not differ significantly from GBR with a collagen membrane in 2-wall defects.
 - Molecular (qRT-PCR) profiling at 1 week shows PRF modulates bone turnover and angiogenesis markers, but effect size is modest.
 - Solid-PRF compressed membrane as a cover did not significantly augment outcomes beyond sticky bone alone.
 
@@ -60,7 +60,7 @@ Park et al. (2022, Yonsei) tested whether platelet-rich fibrin (PRF)-based stick
 | Osteocalcin (1 wk) | Moderately ↑ | Moderately ↑ | Reference |
 | VEGF / IL-6 (1 wk) | Modestly ↑ | Modestly ↑ | Reference |
 
-**Bottom line**: PRF-based sticky bone is non-inferior to GBR for DPBM consolidation in 2-wall alveolar defects in this animal model.
+**Bottom line**: PRF-based sticky bone did not differ significantly from GBR for DPBM consolidation in 2-wall alveolar defects in this animal model.
 
 ## Related Papers
 
