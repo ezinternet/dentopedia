@@ -87,7 +87,7 @@ tags: []
 - [[implants/peri-implantitis/barclay-2026-implant-maintenance-aftercare]] — Barclay 2026 · narrative-review (Br Dent J, abstract-only): 임플란트 유지·aftercare — 식립 인구 확대에 따라 환자 중심 유지관리 프로토콜 필수, 2018 치주 신분류(peri-implant 질환 최초 포함) 틀 (DOI 10.1038/s41415-026-9524-y)
 - [[implants/peri-implantitis/baima-2022-surface-decontamination-protocols-surgical-periimplantitis]] — Baima 2022 (SR+MA, 16 RCT): 외과적 주위염 표면제염(기계·화학·물리) — 단일 우월 프로토콜 없음(EFP S3 미권고 근거)
 - [[implants/peri-implantitis/ramanauskaite-2023-guided-bone-regeneration-periimplantitis-defects-nma]] — Ramanauskaite 2023 (Network MA): 주위염 골내결손 GBR 재건 효능 비교(Schwarz 그룹)
-- [[implants/peri-implantitis/jervoe-storm-2024-photodynamic-therapy-periodontal-periimplant-diseases]] — Jervøe-Storm 2024 (Cochrane SR): 보조 광역학치료(aPDT) 치주·주위염 — 결과수치 본문 보강 필요 [미검증]
+- [[implants/peri-implantitis/jervoe-storm-2024-photodynamic-therapy-periodontal-periimplant-diseases]] — Jervøe-Storm 2024 (Cochrane SR): 보조 광역학치료(aPDT): 치주염에서 확실성 매우 낮고 임상적으로 중요한 이득 없음, 임플란트주위염 연구는 0편
 - [[implants/peri-implantitis/pujarern-2024-biofilm-removal-implant-airflow-erythritol]] — in-vitro(33 implants): 탄산수소나트륨(40µm) vs 에리스리톨(14µm) 에어폴리싱 — 둘 다 바이오필름 동등 제거(OD 0.130/0.129 vs 대조 0.728), 표면손상 적은 에리스리톨 선호
 - [[implants/peri-implantitis/lee-2025-self-powered-oxygen-microbubble]] — MnO2 도핑 규조토 자가추진 마이크로버블러(SM)로 임플란트 마이크로갭 혐기성 바이오필름 제거; SM+H2O2가 0.2% CHX·3% H2O2 단독 대비 우수, 기계적 안정성 회복·세균 누출 감소 (in vitro/ex vivo, 2025)
 - [[implants/rosa-2024-do-dental-implants-bone-types]] — Meta-analysis (49 studies, 29,905 implants): type IV bone fails 1.5–1.9× more than types I–III; types I and II equivalent; posterior maxilla highest risk
