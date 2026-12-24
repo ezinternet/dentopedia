@@ -264,7 +264,7 @@ NRS (Numeric Rating Scale)를 outcome으로.
 - **과잉처방 우려**: indication 좁게 유지.
 
 → **치과 임상 적용**:
-- 술후 부종 control: Dexamethasone 8 mg(점막하·경구, Canellas 2022 NMA) 또는 4 mg 근육주사(Tamgadge 2025 RCT). Satpathi 2024에는 용량이 없음.
+- 술후 부종 control: Dexamethasone 8 mg(점막하·경구, Canellas 2022 NMA) 또는 4 mg 근육주사(Tamgadge 2025 비무작위 split-mouth). Satpathi 2024에는 용량이 없음.
 - 만성 corticosteroid 복용 환자 침습적 처치: 부신위기 가능성 — 내분비 협진, stress dose 고려 (현재는 routine stress dose는 권고 안 됨, case-by-case).
 
 ---
