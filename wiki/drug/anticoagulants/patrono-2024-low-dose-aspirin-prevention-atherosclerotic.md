@@ -22,7 +22,7 @@ State-of-the-art narrative review (European Heart Journal 2024) synthesizing 30 
 
 Irreversible COX-1 Ser-529 acetylation suppresses platelet thromboxane A2 (cumulative ID50 shift 26 mg → ~3 mg with daily dosing); cardiovascular efficacy in one secondary-prevention dataset: RR 0.52, NNT 10; trade-offs include increased GI bleeding and reduced colorectal adenoma recurrence.
 
-For dental surgery: aspirin continuation is supported for secondary-prevention patients (do not interrupt); primary-prevention patients ≥60 y started after 2022 USPSTF guidance should have their aspirin indication clarified, as bleeding-to-benefit ratio is unfavorable in that group.
+The review does not give dental-surgery advice; weighing continuation against interruption around extractions is an extrapolation [inference].
 
 ## 세줄요약
 
@@ -30,7 +30,7 @@ For dental surgery: aspirin continuation is supported for secondary-prevention p
 
 혈소판 COX-1 Ser-529의 비가역적 아세틸화로 TXA2 억제(매일 투여 시 ID50 26 mg → ~3 mg); 일부 2차예방 데이터 RR 0.52, NNT 10; 위장관 출혈 증가·대장 선종 재발 감소 상충.
 
-치과 수술: 2차예방 환자는 아스피린 지속 지지(중단 불가); 2022 USPSTF 이후 신규 시작 ≥60세 1차예방 환자는 출혈/이득 비율이 불리하므로 처방 근거 재확인 필요.
+치과 수술에 대한 권고는 이 종설에 없으며, 발치 전후 지속·중단 판단은 외삽 [추론].
 
 ## Summary
 
