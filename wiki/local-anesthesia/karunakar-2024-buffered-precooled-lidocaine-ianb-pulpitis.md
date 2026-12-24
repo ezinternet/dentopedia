@@ -21,19 +21,19 @@ relations:
 
 ## Three-line Summary
 
-Double-blind RCT (n=45, 15/group) comparing buffered, precooled, and conventional 2% lidocaine for mandibular molar IANB in symptomatic irreversible pulpitis patients aged 18–45.
+Double-blind RCT (n=45, 15 per group) of buffered, precooled and conventional 2% lidocaine for inferior alveolar nerve block in symptomatic irreversible pulpitis.
 
-Buffered lidocaine achieved 84.2% anesthetic success vs 72.0% precooled vs 36.8% conventional (Chi-square p=0.03), with fastest onset (61.1 s vs 79.6 vs 139.6 s, p<0.001) and longest duration (313.8 vs 278 vs 193.3 min).
+Success favoured buffered then precooled over conventional (84.2/72.0/36.8% in the results; 86.2/78.9/38.9% in the abstract); onset 61.1, 79.6 and 139.6 s; duration 313.8, 278 and 193.3 min.
 
-Buffering approximately doubles IANB success in the "hot tooth" — precooling is a viable middle option, statistically indistinguishable from buffered except for onset; both are far superior to conventional lidocaine.
+Buffering looks helpful, but the reported percentages conflict and do not fit 15 per group, so do not rely on the exact success rates.
 
 ## 세줄요약
 
-이중맹검 RCT(n=45, 군당 15명): 증후성 비가역치수염(SIP) 하악 대구치 IANB에서 buffered·precooled·conventional 2% 리도카인 3군을 비교.
+증상성 비가역적 치수염 하악 대구치의 하치조신경 전달마취에서 완충·예냉·통상 2% 리도카인을 비교한 이중맹검 RCT(n=45, 군당 15).
 
-Buffered 리도카인의 마취 성공률 84.2% vs precooled 72.0% vs conventional 36.8%(Chi-square p=0.03); 발현 최속(61.1초 vs 79.6 vs 139.6, p<0.001), 지속 최장(313.8 vs 278 vs 193.3분).
+성공률은 완충>예냉>통상(결과 표 84.2/72.0/36.8%, 초록 86.2/78.9/38.9%); 발현 61.1·79.6·139.6초, 지속 313.8·278·193.3분.
 
-Buffering은 hot tooth IANB 성공률을 약 2배로 높임 — precooling은 발현 속도 외 buffered와 통계적 차이 없는 차선책; 둘 다 conventional보다 월등.
+완충의 이득은 시사되나 제시된 백분율이 서로 다르고 군당 15명과 맞지 않아 정확한 성공률은 신뢰하기 어렵다.
 
 ## Summary
 
