@@ -20,19 +20,19 @@ relations:
 
 ## Three-line Summary
 
-Retrospective cross-sectional CBCT study (n=1957 maxillary sinuses) investigating associations between osteomeatal complex (OMC) anatomical dimensions and Schneiderian membrane thickening, the largest CBCT dataset specifically linking OMC variations to mucosal pathology.
+Retrospective CBCT study of 1957 maxillary sinuses relating osteomeatal-complex anatomy to sinus membrane thickening.
 
-Ostium width, infundibulum length, and ethmoidal bulla diameter all significantly positively correlated with mucosal thickness; UPSA types 3/4/6 were significantly associated with polypoid thickening and ostium obstruction; 54% of sinuses showed some mucosal thickening.
+Mucosal thickening was present in 54%; ostium width, infundibulum length, bulla diameter and Haller cells were significantly correlated with thickness, concha bullosa was not, and uncinate attachment types 3, 4 and 6 were associated with polypoid thickening and ostium obstruction.
 
-Pre-SFE CBCT assessment should extend beyond sinus floor height to include systematic OMC mapping — particularly UPSA classification — with ENT consultation warranted for types 3/4/6.
+The authors advise evaluating these variations before sinus floor elevation.
 
 ## 세줄요약
 
-후향적 단면 CBCT 연구 (n=1957 상악동): 오스티오메아탈 복합체 (Osteomeatal Complex, OMC) 해부학적 계측(골공 폭, 누두부 길이, 사골포 직경)이 점막 두께 (Mucosal Thickness, MT)와 모두 유의한 양의 상관, 구개돌기 상부 부착 (Uncinate Process Superior Attachment, UPSA) 유형 3·4·6은 폴립성 비후·골공 폐쇄와 유의 연관; 전체 54%에서 점막 비후 확인.
+상악동 1957개의 CBCT로 골구비도복합체(Osteomeatal Complex, OMC) 해부와 점막 비후의 관계를 본 후향 연구.
 
-가장 흔한 점막 비후 패턴은 편평형(23.5%); 남성에서 점막 두께·OMC 치수 모두 유의하게 큼.
+점막 비후 54%; 자연공 폭·누두 길이·사골포 직경·Haller 봉소는 점막 두께와 유의한 상관, 갑개봉소(Concha Bullosa)는 무관; 구상돌기 상부부착 3·4·6형은 폴립성 비후·자연공 폐쇄와 연관.
 
-상악동저 거상술 (Sinus Floor Elevation, SFE) 전 CBCT 평가는 동저 높이·점막 두께에 그치지 않고 OMC 배액 해부학까지 포함해야 하며, UPSA 유형 3·4·6은 이비인후과 협진 고려 기준.
+저자들은 상악동 거상 전에 이 변이를 평가하라고 권한다.
 
 ## Summary
 
@@ -40,11 +40,11 @@ Gulbey and colleagues (2026) retrospectively analyzed CBCT scans from 1957 maxil
 
 ## Key Contributions
 
-- **Large-scale OMC-focused analysis**: n=1957 sinuses — the largest CBCT study specifically linking OMC variations to Schneiderian membrane thickness
-- **OMC drainage anatomy linked to mucosal pathology**: OW, IL, and EBD all significantly positively correlated with MT
+- **Large-scale OMC-focused analysis**: n=1957 sinuses — a large CBCT study linking OMC variations to Schneiderian membrane thickness
+- **OMC drainage anatomy linked to mucosal pathology**: OW, IL, and EBD all significantly correlated with MT
 - **UPSA classification prognostic value**: Types 3, 4, and 6 (orbital, middle turbinate, and skull base attachments) significantly associated with polypoid thickening and ostium obstruction
 - **Sex differences quantified**: MT, IL, OW, and EBD all significantly higher in men
-- **Haller cells (HC)**: significant positive correlation with MT
+- **Haller cells (HC)**: significant correlation with MT
 - **Concha bullosa (CB)**: no significant effect on MT (important negative finding)
 - **Mucosal prevalence benchmark**: 54% overall thickening; flat (23.5%) > polypoid > obstruction
 
@@ -69,9 +69,9 @@ Gulbey and colleagues (2026) retrospectively analyzed CBCT scans from 1957 maxil
 | Overall mucosal thickening | 54% of 1957 sinuses |
 | Flat thickening | 23.5% (most prevalent pattern) |
 | Ostium obstruction ↔ MT >10 mm | Significant association |
-| OW, IL, EBD ↔ MT | All significantly positively correlated |
+| OW, IL, EBD ↔ MT | All significantly correlated |
 | Sex (M > F) | MT, IL, OW, EBD all higher in men |
-| Haller cells | Significant positive correlation with MT |
+| Haller cells | Significant correlation with MT |
 | Concha bullosa | NO significant relationship with MT |
 | UPSA types 3, 4, 6 | Significantly associated with polypoid thickening + ostium obstruction |
 
@@ -81,7 +81,7 @@ Gulbey and colleagues (2026) retrospectively analyzed CBCT scans from 1957 maxil
 
 1. **Thin membrane risk**: Standard SFE perforation risk models focus on membrane thickness <2 mm (fragile) or >2 mm (thickened and adherent). This study adds an upstream cause: compromised OMC drainage independently drives membrane thickening.
 2. **Pre-surgical CBCT checklist expansion**: Practitioners should assess OW, IL, EBD, UPSA type, and Haller cell presence — not only residual bone height and membrane thickness — before SFE planning.
-3. **UPSA types 3/4/6 = red flag**: If UPSA is attached to the orbit floor, middle turbinate, or skull base, polypoid change and ostium obstruction are more likely; ENT consultation may be warranted before SFE.
+3. **UPSA types 3/4/6 = red flag**: If UPSA is attached to the orbit floor, middle turbinate, or skull base, polypoid change and ostium obstruction are more likely; ENT consultation may be warranted before SFE [inference].
 4. **Sex as a covariate**: Male patients have anatomically larger OMC dimensions AND thicker membranes — potentially requiring modified osteotomy approach or pre-operative ENT clearance at higher frequency.
 
 ## Related Papers
