@@ -22,17 +22,17 @@ text_filename: gijbels-2005-dosimetry-digital-panoramic-occupational-exposure.tx
 
 In-vitro phantom dosimetry study measuring occupational scatter radiation at 1 m from 5 digital panoramic units at thyroid and gonadal levels in 5 positions around each unit.
 
-Maximum scatter dose at 1 m was 0.60 μGy per exposure; extrapolating to 500 panoramics/year, annual operator organ dose was 5–15 μSv (thyroid) and 5–40 μSv (gonads); between-machine variation was up to 10-fold.
+Maximum scatter dose at 1 m was 0.60 μGy per exposure; extrapolating to 500 panoramics/year, annual operator organ dose was 5–15 μSv (thyroid) and 5–40 μSv (gonads); machine-to-machine organ doses ranged 0.04–0.53 μGy.
 
-Operator dose at ≥1 m is far below both the occupational limit (20 mSv/year) and the public dose limit (1 mSv/year), supporting that lead aprons are unnecessary for operators standing at distance during panoramic exposures.
+Operator dose at ≥1 m is far below both the occupational limit (20 mSv/year) and the public dose limit (1 mSv/year), supporting that lead aprons are unnecessary for operators standing at distance during panoramic exposures [inference: the abstract itself does not discuss dose limits or aprons].
 
 ## 세줄요약
 
 5종 디지털 파노라마 장치를 대상으로 한 팬텀 직업 산란선량 실험 — 갑상선·생식선 높이에서 장치 주변 5개 위치 1 m 거리 측정.
 
-1 m 거리 최대 산란선량 0.60 μGy/촬영; 연간 500회 외삽 시 술자 갑상선 5–15 μSv, 생식선 5–40 μSv; 장치 간 변동 최대 10배.
+1 m 거리 최대 산란선량 0.60 μGy/촬영; 연간 500회 외삽 시 술자 갑상선 5–15 μSv, 생식선 5–40 μSv; 장치별 장기선량 0.04–0.53 μGy.
 
-1 m 거리 술자 선량은 직업 한도 (20 mSv/년)와 공중 선량 한도 (1 mSv/년) 모두 훨씬 하회 — 파노라마 촬영 시 거리를 유지하는 술자에게 납 앞치마 불필요.
+1 m 거리 술자 선량은 직업 한도 (20 mSv/년)와 공중 선량 한도 (1 mSv/년) 모두 훨씬 하회 — 파노라마 촬영 시 거리를 유지하는 술자에게 납 앞치마가 필요 없다고 볼 수 있음 [추론: 초록은 한도·앞치마를 다루지 않음].
 
 ## Summary
 
@@ -43,7 +43,7 @@ Gijbels et al. measured occupational scatter radiation at 1 m distance from five
 - Provides the first systematic comparison of occupational scatter dose across 5 digital panoramic units
 - Demonstrates that scatter dose at 1 m is ≤0.60 μGy per exposure — 3 orders of magnitude below patient-level dose
 - Annual operator dose at 1 m (500 panoramics/year) is 5–40 μSv — far below both occupational (20 mSv) and public (1 mSv) limits
-- Machine-to-machine variation is up to 10-fold (0.04–0.53 μGy), implying unit selection affects operator dose
+- Machine-to-machine organ doses ranged 0.04–0.53 μGy, implying unit selection affects operator dose
 
 ## Methodology
 
