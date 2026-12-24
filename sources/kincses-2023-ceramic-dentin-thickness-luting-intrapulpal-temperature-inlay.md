@@ -15,19 +15,19 @@ inlay 카테고리 보강. 세라믹 인레이 합착의 치수 열손상 위험
 
 ## Three-line Summary
 
-In-vitro study - intrapulpal temperature rise during ceramic inlay luting depends on ceramic and dentin thickness and the resin-based luting agent (light-cure vs dual-cure);
+In vitro thermocouple study in a mandibular molar measuring pulp temperature during cementation of 2.0–3.5 mm lithium disilicate blocks over 2.5–1.0 mm of dentin with light-cured and dual-cured cements and preheated restorative composite.
 
-thinner ceramic/dentin and certain cements raise pulp thermal risk.
+The exothermic reaction of the luting agents significantly added to the temperature rise in every combination (5.4–7.9 °C); remaining dentin thickness was the main determinant, followed by the luting agent, with ceramic thickness least.
 
-(incomplete)
+The authors conclude the rise may exceed the 5.5 °C threshold regardless of thickness or material, especially with less than 2 mm of remaining dentin; the in vitro model lacks pulpal circulation [inference].
 
 ## 세줄요약
 
-in-vitro - 세라믹 인레이 합착 중 치수내 온도상승은 세라믹·상아질 두께와 레진계 합착제(광중합 vs 이중중합)에 의존;
+하악 대구치에서 상아질 2.5–1.0 mm, 리튬디실리케이트 2.0–3.5 mm 조합에 광중합·이중중합 시멘트와 예열 수복용 레진을 적용해 합착 중 치수 온도를 열전대(Thermocouple)로 측정한 인비트로 연구.
 
-얇은 세라믹/상아질·특정 시멘트가 치수 열위험 증가.
+합착재의 발열반응이 모든 조합에서 온도 상승을 유의하게 키움(5.4–7.9 °C); 영향 크기는 잔존 상아질 두께 > 합착재 > 세라믹 두께 순.
 
-(incomplete)
+저자들은 두께·재료와 무관하게 5.5 °C 역치를 넘을 수 있으며 특히 잔존 상아질 2 mm 미만에서 주의가 필요하다고 결론; 치수 혈류가 없는 모형 [추론].
 
 ## 1. Document Information
 Int J Mol Sci 2023;24:5466 · D. Kincses, D. Jordaki, D. Szebeni, S. Kunsagi-Mate, J. Szalma, E. Lempel · 2023 · DOI: 10.3390/ijms24065466. Study type: in-vitro.
