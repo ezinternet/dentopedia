@@ -14,6 +14,7 @@ tags: [gic, cgic, rmgic, hvgic, preventive-dentistry, restorative]
 ---
 
 ## Three-line Summary
+
 Narrative review (J Dent Sci 2024) updating the clinical evidence for GIC (CGIC, HVGIC, RMGIC) across restorative and preventive dentistry applications following WHO's 2021 Essential Medicines listing and the Minamata Convention's amalgam phase-down.
 
 GIC use as restorative cement, luting cement, and dental sealant is well supported by current evidence; the liner/base indication remains debatable; HVGIC shows superior mechanical properties and durability for Atraumatic Restorative Treatment (ART).
@@ -21,6 +22,7 @@ GIC use as restorative cement, luting cement, and dental sealant is well support
 Although GIC's fluoride release, direct chemical adhesion, and biocompatibility are clinically valuable, the narrative format without quantitative synthesis limits the strength of evidence for each specific indication.
 
 ## 세줄요약
+
 WHO 2021년 필수의약품 등재 및 수은에 관한 미나마타 협약 배경 아래, GIC(CGIC·HVGIC·RMGIC) 임상 적응증별 근거를 정리한 narrative review (J Dent Sci 2024).
 
 수복 시멘트·합착 시멘트·치아 실란트로서의 사용은 근거 충분; 라이너/베이스 적응증은 근거 불충분; HVGIC는 ART에서 기계적 성능·내구성 우수.
