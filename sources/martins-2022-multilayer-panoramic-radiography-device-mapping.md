@@ -15,19 +15,19 @@ radiology 카테고리 파노라마 기하·초점골 이해의 기기 특이 �
 
 ## Three-line Summary
 
-Technical mapping of an OP300 Maxio multilayer panoramic device: all 5 image layers curved (39–51°), maxilla anteriorly displaced vs mandible, layers thicker at mandible.
+In-vitro technical mapping study of the OP300 Maxio multilayer panoramic device using an acrylic plate with 1,156 holes and 20 metal spheres placed in 15 arrangements at maxillary and mandibular levels, measuring magnification and distortion (ImageJ) to define the focal trough for each of 5 image layers.
 
-(incomplete)
+All 5 layers were curved (39–51°); the maxillary anterior region was anteriorly displaced relative to the mandibular region; mandibular layers were thicker than maxillary, and inner layers thinner than outer layers.
 
-(incomplete)
+Understanding the geometric differences between multilayer focal troughs is clinically relevant for selecting the appropriate image layer and avoiding positioning artifacts that can mimic or obscure pathology.
 
 ## 세줄요약
 
-OP300 Maxio 다층 파노라마 초점골(focal trough) 매핑: 5개 영상층 모두 곡선(39~51°), 상악이 하악보다 전방 변위, 하악측 층이 더 두꺼움.
+아크릴 판(1,156개 구멍, 20개 금속구, 15가지 배치)을 이용해 OP300 Maxio 다층 파노라마 기기의 5개 영상층 초점골(Focal Trough)을 확대율·왜곡률(ImageJ) 기준으로 매핑한 체외 연구.
 
-(incomplete)
+5개 층 모두 곡선형(39~51°); 상악 전방부는 하악보다 앞쪽에 위치; 하악측 초점골이 상악보다 두꺼우며, 안쪽 층이 바깥층보다 얇음.
 
-(incomplete)
+다층 파노라마에서 각 층의 기하학적 차이를 이해하면 올바른 층 선택과 자세 허상(Positioning Artifact)으로 인한 오진을 방지할 수 있음.
 
 ## 1. Document Information
 
