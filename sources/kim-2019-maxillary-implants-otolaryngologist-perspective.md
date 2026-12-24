@@ -19,19 +19,19 @@ text_filename: kim-2019-maxillary-implants-otolaryngologist-perspective.txt
 
 ## Three-line Summary
 
-Narrative review from otolaryngologists at Seoul St.
+Narrative review from Korean ENT specialists (Seoul St. Mary's Hospital, 2019) synthesizing a three-component preoperative workup (history, CBCT including ostium, nasal endoscopy) and a CT-based management decision flowchart for maxillary implant candidates.
 
-Mary's Hospital outlining preoperative maxillary sinus assessment, sinus pathology classification, and ENT-dental joint management protocols to reduce post-implant sinusitis (~5% incidence).
+Post-implant sinusitis develops in ~5% of cases; incidental CT findings include mucosal thickening (23.7–28.2%), cysts/polyps (8.9–19.4%), and sinusitis (3.6–6.5%); natural ostium patency is the critical determinant — not merely mucosal thickness.
 
-(incomplete)
+Lesions <1/3–1/2 of sinus height away from the ostium are treated as compatible with implant placement (the authors say clinical evidence for this rule is limited); larger lesions or ostium-blocking pathology require FESS before augmentation.
 
 ## 세줄요약
 
-서울성모병원 이비인후과 전문의 관점에서 상악 임플란트 전 부비동 평가·병리 분류·FESS 적응증을 정리한 서술 리뷰로, 골이식편 탈락에 의한 자연공 차단이 핵심 합병증 기전임을 강조.
+한국 이비인후과 전문의 관점의 서술 리뷰 (서울성모병원, 2019): 3요소 술전 평가 (병력·CBCT·비강내시경) 및 CT 기반 치료 결정 순서도 제시; 자연공 (Natural Ostium) 개통 여부가 핵심 결정 인자.
 
-(incomplete)
+술후 부비동염 발생률 ~5%; CT 우연 발견: 점막비후 23.7–28.2%, 낭종·용종 8.9–19.4%, 부비동염 3.6–6.5%; 자연공 폐쇄 여부가 막 두께보다 중요.
 
-(incomplete)
+상악동 높이 1/3–1/2 미만이고 자연공에서 멀리 위치한 병소는 임플란트 가능(저자들도 이 기준의 임상 근거는 적다고 밝힘); 더 큰 병소나 자연공 폐쇄 유발 병리는 기능적 내시경 부비동 수술 (Functional Endoscopic Sinus Surgery, FESS) 선시행 후 임플란트 고려.
 
 ## 1. Document Information
 
