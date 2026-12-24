@@ -21,7 +21,7 @@ relations:
 > [!summary] 한국어 핵심요약
 > - 핵심 명제: 턱관절장애(Temporomandibular Disorder, TMD) 관리 SR+MA·가이드라인 27편 + 편측저작·과두형태·이명 5편 + TMJ OA 가정운동 전향적 연구 1편 + TMD-MPS 처방·주사 NMA 1편(총 34편)을 10축으로 통합. 보존·비약물 1차, 비가역 교합치료는 최후.
 > - **역학·진단**: pooled 유병률 31%, 여성·청년 우세, biopsychosocial(심리·사회) 요인 중요 (Valesan 2021, OPPERA). 근육형이 가장 흔함(전체의 45%).
-> - **최고 근거 치료(BMJ NMA 2023, Yao, 233 RCT, 59 개입)**: 인지행동치료(CBT)+바이오피드백(위험차 RD 36%), 치료사 보조 하악 가동화(36%), 수기 트리거포인트(32%)가 TOP 3 → "운동·대처 촉진 치료가 일관 최선".
+> - **최고 근거 치료(BMJ NMA 2023, Yao, NMA 153편, 59 개입)**: 인지행동치료(CBT)+바이오피드백(위험차 RD 36%), 치료사 보조 하악 가동화(36%), 수기 트리거포인트(32%)가 TOP 3 → "운동·대처 촉진 치료가 일관 최선".
 > - **스플린트·운동**: 스플린트 vs 운동 통증·개구량 유의차 없음 (Zhang 2021, RCT 6편); 안정화 스플린트는 선택적 추가이며 **BMJ 2023 지침은 만성 TMD 통증에 가역적 교합안정장치를 조건부 비권고**한다. **환자교육·자기관리(Education and Self-Management, ED/SM) 단독**은 다른 비수술 치료보다 단기 통증·삶의질에서 열세일 수 있으나(SMD 0.67·0.61) 전반적 우열은 일관되지 않음 — 모든 근거 very low~low, 저위험 RCT 0편 (Ferland 2026 SR+MA, 47 RCT). 정복성 전방관절원판변위(ADDwR)에서 신규 일체형 단일블록 전방재위치장치(Mono-Block ARS)가 트윈블록보다 관절잡음·편안함 우월하나 둘 다 관절원판을 지속 정복 못 함 (Liu 2026 RCT, n=118).
 > - **교합 중재**: Cochrane 2024(Singh) — 교합 중재 전체 근거 확실성 매우 낮음, 결론 유보; 교합조정의 단독 효과 추정치 없음. "교합조정·교합거상이 TMD 1차"는 오판.
 > - **약물**: 전반 GRADE 낮음 — 관절통엔 NSAIDs/관절강내 스테로이드·히알루론산, 근육통엔 cyclobenzaprine; 비약물과 병행, 단독 만성 사용 지양 (Häggman-Henrikson 2017).
@@ -42,7 +42,7 @@ relations:
 
 Synthesis of 36 TMD papers (27 SR/MA/guidelines + 5 unilateral-chewing/condyle/tinnitus + 1 TMJ OA exercise prospective + 1 MPS NMA + 2 new 2026 NMAs: nonpharmacological myogenic and pharmacological intraarticular) organized into a 10-axis management ladder from epidemiology through conservative/pharmacologic/interventional care to quality-of-life, occlusal vertical dimension, and a chewing-side-preference risk axis.
 
-Highest-certainty active treatments (Yao 2023 BMJ NMA, 233 RCTs, 59 interventions) are CBT+biofeedback and therapist-assisted jaw mobilization (both RD 36%), followed by manual trigger-point therapy (RD 32%); no evidence supports occlusal adjustment (Cochrane 2024 Singh: inconclusive, very low certainty); pharmacotherapy is low-GRADE adjunctive; arthrocentesis stand-alone superiority is not established when comparators are broadened (Valenzuela-Fuenzalida 2026, 32 RCTs, VAS MD −0.25 NS), though i-PRF adjunct is TSA-conclusive (Bader Alzamanan 2026, GRADE moderate); all high-heterogeneity pooled estimates carry the Fuentes-Barría 2026 interpretability caveat.
+Highest-certainty active treatments (Yao 2023 BMJ NMA, 153 trials in the NMA, 59 interventions) are CBT+biofeedback and therapist-assisted jaw mobilization (both RD 36%), followed by manual trigger-point therapy (RD 32%); no evidence supports occlusal adjustment (Cochrane 2024 Singh: inconclusive, very low certainty); pharmacotherapy is low-GRADE adjunctive; arthrocentesis stand-alone superiority is not established when comparators are broadened (Valenzuela-Fuenzalida 2026, 32 RCTs, VAS MD −0.25 NS), though i-PRF adjunct is TSA-conclusive (Bader Alzamanan 2026, GRADE moderate); all high-heterogeneity pooled estimates carry the Fuentes-Barría 2026 interpretability caveat.
 
 For practice: conservative non-pharmacological care (CBT, mobilisation, supervised exercise) is the evidence-based first line; reversible splints are an optional add-on that the BMJ 2023 guideline conditionally recommends against for chronic pain; irreversible occlusal therapy has no supporting evidence and should not be first-line; habitual chewing-side preference correlates with TMD pain side (κ=0.767, RR 4.5) and tinnitus (90.7% vs 76.0%), making it a modifiable behavioral target for every new TMD patient.
 
@@ -50,7 +50,7 @@ For practice: conservative non-pharmacological care (CBT, mobilisation, supervis
 
 TMD 36편(SR+MA·가이드라인 27 + 편측저작·과두·이명 5 + TMJ OA 운동 전향 1 + MPS NMA 1 + 신규 NMA 2: 비약물 근육성·약물 관절내)을 역학·비약물 보존·약물·만성통증 NMA·관절천자·이갈이·BTX·OA·QoL/VD·편측저작 10축으로 정리.
 
-최고 근거 치료(Yao 2023 BMJ NMA, 233 RCT): CBT+운동·하악 가동화(RD 36%)·수기 트리거포인트(32%); 교합 중재는 매우 낮은 확실성으로 결론 유보(Cochrane 2024 Singh); 약물 낮은 근거; 관절천자 단독 우월성 미입증(Valenzuela-Fuenzalida 2026, 32 RCT, VAS p=0.55), i-PRF 부가만 TSA 결정적(Bader Alzamanan 2026, GRADE moderate); 극단 이질성 풀링은 방향만 신뢰(Fuentes-Barría 2026 caveat).
+최고 근거 치료(Yao 2023 BMJ NMA, NMA 153편): CBT+운동·하악 가동화(RD 36%)·수기 트리거포인트(32%); 교합 중재는 매우 낮은 확실성으로 결론 유보(Cochrane 2024 Singh); 약물 낮은 근거; 관절천자 단독 우월성 미입증(Valenzuela-Fuenzalida 2026, 32 RCT, VAS p=0.55), i-PRF 부가만 TSA 결정적(Bader Alzamanan 2026, GRADE moderate); 극단 이질성 풀링은 방향만 신뢰(Fuentes-Barría 2026 caveat).
 
 임상 핵심: 물리치료·운동이 1차, 스플린트는 선택적 추가(BMJ 2023은 만성 통증에 조건부 비권고), 비가역 교합치료는 최후; 습관저작측이 TMD 통증측과 일치(RR 4.5)·이명(동측 90.7%)하므로 편측저작 교정을 보존 치료 항목에 통합한다.
 
@@ -131,7 +131,7 @@ TMD 36편(SR+MA·가이드라인 27 + 편측저작·과두·이명 5 + TMJ OA �
 | Spine paper | Evidence | Key finding |
 |---|---|---|
 | [[tmj/haggman-henrikson-2017-pharmacological-orofacial-pain-sr-ma]] | sr+ma (57 RCT, NMA) | TMD-joint: NSAIDs/IA corticosteroid/hyaluronate; TMD-muscle: cyclobenzaprine; BMS: clonazepam/capsaicin |
-| [[tmj/yao-2023-chronic-tmd-pain-sr-nma-bmj]] | sr+ma (233 RCT, NMA) | 약물 치료 모두 low/very low certainty; 비약물이 우월 |
+| [[tmj/yao-2023-chronic-tmd-pain-sr-nma-bmj]] | sr+ma (NMA 153편) | 약물 치료 모두 low/very low certainty; 비약물이 우월 |
 | [[tmj/ma-2026-comparison-ranking-interventions-tmd]] | sr+ma (14 RCT·674명, 베이지안 NMA, 中) | TMD-근막통증증후군(MPS) 처방·주사 순위: 리도카인주사·허혈성압박 SUCRA 1·2위(91.7%·88.7%)나 BT 직접비교 없이 간접근거뿐 → 매우낮음; PRP·레이저는 낮음; 경구 근이완제(MP)는 BT 대비 유의차 없음 |
 | [[tmj/al-hamed-2026-pharmacological-intraarticular-tmd-nma]] | SR+NMA (23 RCT, 1264명; 7 DB; Cochrane RoB 2.0; CINeMA) | **관절내 TMD 약물 전용 NMA** — 원판변위(Disc Displacement, DD) 소그룹: MESNA·히알루론산(HA) 관절강세척이 단기 + 장기(>3개월) 통증 유의; OA 소그룹: 팔미토일에탄올아미드(PEA)·아보카도-콩 불비누화물 단기 통증, 글루코사민+HA 장기 통증·MMO 개선 — 전반 근거 확실성 낮음~매우낮음; 어떤 약물도 자신있게 권고 불가 |
 
@@ -148,7 +148,7 @@ TMD 36편(SR+MA·가이드라인 27 + 편측저작·과두·이명 5 + TMJ OA �
 
 | Spine paper | Evidence | Key finding |
 |---|---|---|
-| [[tmj/yao-2023-chronic-tmd-pain-sr-nma-bmj]] | sr+ma (233 RCT, 59 개입) | CBT+바이오피드백 (RD 36%), 하악 가동화 (36%), MTrP (32%) TOP 3 |
+| [[tmj/yao-2023-chronic-tmd-pain-sr-nma-bmj]] | sr+ma (NMA 153편, 59 개입) | CBT+바이오피드백 (RD 36%), 하악 가동화 (36%), MTrP (32%) TOP 3 |
 
 **Top 8 interventions (moderate-high certainty)**:
 1. CBT + biofeedback/relaxation — RD 36%
@@ -359,7 +359,7 @@ TMD 36편(SR+MA·가이드라인 27 + 편측저작·과두·이명 5 + TMJ OA �
 - 축 1 역학·진단 = [확인] (SR+MA + OPPERA 코호트)
 - 축 2 비약물 보존 = [확인] (BMJ/Cochrane + 3 SRs); 단 ED/SM 단독·ARS 설계 비교는 [확인](Ferland 2026 모두 very low~low, Liu 2026 open-label·6개월)
 - 축 3 약물 = [확인] (GRADE 낮음; Häggman-Henrikson NMA)
-- 축 4 만성 통증 NMA = [확인] (BMJ 2023, 233 RCTs)
+- 축 4 만성 통증 NMA = [확인] (BMJ 2023, NMA 153 trials)
 - 축 5 arthrocentesis = [확인] — 천자 단독 우월성은 비교군 확장 시 미입증(Valenzuela-Fuenzalida 2026, GRADE very low); i-PRF 부가는 TSA로 결정적(Bader Alzamanan 2026, GRADE moderate); 단 풀링 추정치는 극단적 이질성으로 해석 주의(Fuentes-Barría 2026)
 - 축 6 이갈이 = [확인]
 - 축 7 BTX = [확인] (혼재 → 2026-12-15 De Santana 2026 기준 불응 환자 한정으로 하향)
@@ -380,7 +380,7 @@ TMD 36편(SR+MA·가이드라인 27 + 편측저작·과두·이명 5 + TMJ OA �
 
 **Q1.** 새로 내원한 턱관절장애(TMD) 환자에게 치료 계획을 수립합니다. 이 오버뷰에서 가장 높은 근거 수준의 치료법 상위 3가지와, 교합조정(occlusal adjustment)을 1차 치료로 사용하지 않는 이유를 설명하세요. *(근거: BMJ NMA 2023 Yao + Cochrane 2024 Singh)*
 
-> **모범답안**: 최고 근거 치료 Top 3(Yao 2023 BMJ NMA, 233 RCT): ① **인지행동치료(CBT)+바이오피드백**(RD 36%) ② **치료사 보조 하악 가동화**(RD 36%) ③ **수기 트리거포인트**(RD 32%). 교합조정은 이롭다는 근거가 없다(Cochrane 2024 Singh: 교합 중재 전체 매우 낮은 확실성, 결론 유보) — "교합조정이 TMD 1차"는 오판이다. 비가역 교합 중재는 근거 없이 영구적 치아 손상을 초래할 수 있으므로 보존 치료 실패 후에만 고려한다.
+> **모범답안**: 최고 근거 치료 Top 3(Yao 2023 BMJ NMA, NMA 153편): ① **인지행동치료(CBT)+바이오피드백**(RD 36%) ② **치료사 보조 하악 가동화**(RD 36%) ③ **수기 트리거포인트**(RD 32%). 교합조정은 이롭다는 근거가 없다(Cochrane 2024 Singh: 교합 중재 전체 매우 낮은 확실성, 결론 유보) — "교합조정이 TMD 1차"는 오판이다. 비가역 교합 중재는 근거 없이 영구적 치아 손상을 초래할 수 있으므로 보존 치료 실패 후에만 고려한다.
 
 **Q2.** 3개월간의 보존 치료(물리치료·스플린트) 후에도 턱관절 통증이 지속됩니다. 관절천자(arthrocentesis)를 시행하면 보존 치료보다 통증 감소에 우월한 효과가 있습니까? 최신 근거로 답하세요. *(근거: 관절천자 축 — Valenzuela-Fuenzalida 2026)*
 
