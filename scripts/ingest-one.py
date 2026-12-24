@@ -281,6 +281,14 @@ def cmd_finish(stem: str, force: bool = False):
         subprocess.run([sys.executable, str(REPO / "scripts" / "log-deviation.py"), stem, "step-skipped",
                         f"source-fidelity gate bypassed with --force ({n} errors)"], cwd=str(REPO))
 
+    # 0-c. Independent meaning check — 기록이 없으면 경고만 (ingest-paper Step 7.6)
+    ledger = REPO / "logs" / "meaning-check.tsv"
+    checked = ledger.exists() and any(
+        line.split("\t")[1:2] == [stem] for line in ledger.read_text(encoding="utf-8").splitlines()
+    )
+    if not checked:
+        print("\n  ⚠️  의미 대조 기록 없음 (logs/meaning-check.tsv) — ingest-paper Step 7.6을 확인하세요.")
+
     # 1. Find all files belonging to this stem
     source_file = SOURCES / f"{stem}.md"
     wiki_files = list(WIKI.rglob(f"{stem}.md"))
