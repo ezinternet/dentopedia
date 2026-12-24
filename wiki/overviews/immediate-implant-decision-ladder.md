@@ -219,7 +219,7 @@ Pre-surgical CBCT, ≥2 mm palatal positioning and gap grafting remain the techn
 | [[immediate-implant/primary-stability/sierra-rebolledo-2021-undersized-drilling-immediate-tapered-implants-maxilla]] | rct (n=30) | 축경 드릴링 — IT 약간↑(NS), RFA/ISQ는 통상군 우위; 즉시식립 1차 안정성 유의 개선 못 함 |
 | [[immediate-implant/primary-stability/jang-2025-flapless-immediate-implant-low-primary-stability]] | retrospective (16 imp) | 무피판 + 낮은 1차 안정성(IT<10 Ncm·ISQ<55) → ISQ 42.2→68.7, 65mo 생존 100% |
 | [[immediate-implant/molar-septum/mustakim-2023-immediate-implant-maxillary-molar-guidelines]] | retrospective (148 imp) | 상악 대구치 — ABH A/B/C × septum I/II/III 가이드, 생존 93.1% |
-| [[immediate-implant/gap-grafting/zaki-2021-bone-substitute-materials-immediate-implant-sr-ma]] | sr+ma (20 RCT, 916 sites) | gap 골대체재 — 협측 수평흡수 MD −0.52 mm·심미 +1.49, 실패 RR 0.92 (NS), **합병증 RR 3.50 (1.11–11.1)** |
+| [[immediate-implant/gap-grafting/zaki-2021-bone-substitute-materials-immediate-implant-sr-ma]] | sr+ma (20 RCT, 916 sites) | gap 골대체재 — 협측 수평흡수 MD −0.52 mm·심미 +1.49, 실패 RR 0.92 (NS), **합병증 RR 3.50 (1.11–11.1; 확실성 매우 낮음)** |
 | [[immediate-implant/esthetic-soft-tissue/zadikian-2026-open-healing-immediate-implant-mucosa]] | sr+ma (12편, 4 RCT 풀링) | 개방 치유(무막·무일차봉합 + 비기능 임시치관) vs 일차봉합 — 중안면 점막 NS, 근심 치간유두 우위 (SMD 0.76) |
 | [[implants/mbl/alkimavicius-2026-immediate-implant-depth-4mm-vs-6mm-rct]] | rct (70 imp, 후방; 초록) | 협측 치은연 하방 6 mm vs 4 mm — 1y MBL 0.12 vs 0.54 mm (p<0.001), PD·BOP 동등 |
 | [[immediate-implant/esposito-2026-7mm-5mm-immediate-molar-rct]] | rct (n=39, 다기관; 초록) | 즉시 대구치 7 mm vs 5 mm 직경 — 실패·MBL·PES 차이 없음, 경미 합병증 21.1% vs 0% (p=0.047) |
@@ -409,7 +409,7 @@ Liu 2025 ([[immediate-implant/liu-2025-iip-iipp-classification-surgical-restorat
 - [[immediate-implant/primary-stability/galve-huertas-2026-inverted-body-shift-vs-conical-rct]] — RCT (n=30, 1y): inverted body-shift (Inverta co-axis 12°) vs 통상 conical — 생존 100%, ISQ 62 vs 56–60, MBL·PES 동등; novel macro-design 즉시식립 RCT
 - [[immediate-implant/molar-septum/atieh-2025-pre-extractive-vs-postextractive-immediate-molar]] — SR+MA (4 RCT, 82 임플란트): 발치 전 식립와 형성(pre-extractive) → 즉시 ISQ +3.39, 중심위치 RR 0.05; 3–6mo ISQ 수렴
 - [[immediate-implant/primary-stability/sierra-rebolledo-2021-undersized-drilling-immediate-tapered-implants-maxilla]] — RCT (n=30, 상악 전치 즉시 tapered): 축경 드릴링이 1차 안정성 유의 개선 못 함 — IT 약간↑(NS), RFA/ISQ는 통상군 우위; IT≠RFA surrogate (축 3 primary stability)
-- [[immediate-implant/primary-stability/jang-2025-flapless-immediate-implant-low-primary-stability]] — 후향 (16 무피판 즉시 SLA, IT<10 Ncm·ISQ<55): ISQ 42.2→68.7, 65mo 생존 100% — 낮은 1차 안정성은 절대 금기 아님, 상승 궤적이 핵심 (축 3·축 5)
+- [[immediate-implant/primary-stability/jang-2025-flapless-immediate-implant-low-primary-stability]] — 후향 (16 무피판 즉시 SLA, IT<10 Ncm·ISQ<55): ISQ 42.2→68.7, 65mo 생존 100% — 낮은 1차 안정성은 절대 금기 아님(대조군 없음) (축 3·축 5)
 - [[immediate-implant/aung-2024-tapered-sla-immediate-implant-survival]] — 후향 (49 tapered SLA 골수준, 7.4y): 부위별 5y 생존 93.9% — 하악·소구치 100%, 상악 전치 85.4% 최저, 실패 3건 전부 상악동 병변 (축 2 positional)
 - [[immediate-implant/molar-septum/mustakim-2023-immediate-implant-maxillary-molar-guidelines]] — 후향 (148 즉시 상악대구치): ABH A/B/C × septum I/II/III 가이드, 생존 93.1% (축 2·축 3 molar)
 - [[immediate-implant/anatomic-assessment/najm-2024-immediate-implant-premolar-perforation-cbct]] — CBCT 가상 (716 소구치): 보철주도 84.1% vs 골주도 40.5% 천공, 회피에 평균 18.3° 순측경사 — 술전 CBCT 필수 (축 2 site)
@@ -531,7 +531,7 @@ Liu 2025 ([[immediate-implant/liu-2025-iip-iipp-classification-surgical-restorat
 **Primary stability / Macro-design**:
 - [[immediate-implant/primary-stability/stanley-2020-five-thread-guideline-predicting-primary]] — 5-thread guideline
 - [[immediate-implant/primary-stability/sierra-rebolledo-2021-undersized-drilling-immediate-tapered-implants-maxilla]] — RCT (n=30): 축경 드릴링이 즉시 상악 1차 안정성 유의 개선 못 함 — IT(41.4 vs 38.4 Ncm, NS)와 RFA/ISQ(통상군 우위) dissociation; UD 대개 불필요
-- [[immediate-implant/primary-stability/jang-2025-flapless-immediate-implant-low-primary-stability]] — 후향 (16 무피판 즉시 SLA, IT<10 Ncm·초기 ISQ<55): ISQ 42.2→68.7 상승·65mo 생존 100% — 낮은 1차 안정성도 2차 안정성으로 구제 가능, 상승 궤적이 절대값보다 중요
+- [[immediate-implant/primary-stability/jang-2025-flapless-immediate-implant-low-primary-stability]] — 후향 (16 무피판 즉시 SLA, IT<10 Ncm·초기 ISQ<55): ISQ 42.2→68.7 상승·65mo 생존 100% — 낮은 1차 안정성에서도 ISQ 상승 관찰(대조군 없음)
 - [[immediate-implant/aung-2024-tapered-sla-immediate-implant-survival]] — 후향 (49 tapered SLA 골수준, 평균 7.4y): 즉시식립 5y 부위별 생존 93.9% (하악·소구치 100%, 상악 전치 85.4% 최저); 실패 전부 상악동 병변; SLA 표면 변연골 5y 점진 증가
 - [[immediate-implant/esthetic-soft-tissue/ostman-2020-macro-hybrid-implant-anterior-postextraction]]
 - [[immediate-implant/chu-2020-itrt-platform-switched-subcrestal-angle-correction]]
