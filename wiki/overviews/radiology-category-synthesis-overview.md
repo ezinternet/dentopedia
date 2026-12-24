@@ -212,7 +212,7 @@ Defense strategies: masking test (cover enamel margin — if radiolucency disapp
 | NC prevalence: DM 84%, HTN 66%, periodontitis 52% vs control 20% | [[radiology/hasan-2022-prevalence-nutrient-canals-mandibular]] |
 | NPC length 9.64 mm mean; sex/age-dependent | [[radiology/yadav-2024-nasopalatine-canal-morphology-cbct]] |
 | Non-carious TSR ~26%, false-positive caries ~13% | [[radiology/dioguardi-2025-radiographic-artifacts-caries-diagnosis-sr-ma]] |
-| Panoramic error rate 77.2%, unacceptable 15% | [[radiology/lingam-2023-common-errors-subjective-quality-panoramic]] |
+| Panoramic error rate 77.2% as printed (conflicts with 32.8% error-free), unacceptable 15% | [[radiology/lingam-2023-common-errors-subjective-quality-panoramic]] |
 | PDL widening differential — malignancy exclusion | [[radiology/mortazavi-2016-lesions-associated-with-periodontal-ligament]] |
 | CBCT dose 87 devices: 3–500 µSv | [[radiology/fontenele-2025-cbct-dentistry-clinical-recommendations-indication]] |
 | Contact shielding discontinuation recommendation | [[radiology/benavides-2023-patient-shielding-dentomaxillofacial-radiography]] |
