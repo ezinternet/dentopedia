@@ -15,26 +15,26 @@ source_collection: external
 
 ## Three-line Summary
 
-Human cadaver correlation study (48 stepped-cylinder implants in 4 maxillae/mandibles) relating implant primary stability to CT bone mineral density and histomorphometric parameters of the implant site.
+Ex vivo human cadaver study (48 stepped-cylinder implants in four unfixed maxillae and mandibles) comparing primary stability (resonance frequency analysis [RFA], Periotest, peak insertion torque) with CT bone mineral density and histomorphometry.
 
-(incomplete)
+RFA did not correlate with Periotest or insertion torque, nor with bone mineral density, trabecular bone density (BV/TV) or trabecular bone pattern factor; it did correlate with oral-side bone-to-implant contact (p=0.024) and oral-side crestal cortical height (p=0.002), and Periotest with buccal cortical height (p=0.015).
 
-(incomplete)
+The authors conclude that noninvasive stability measurement still needs improvement to predict the bone at the implant site; four jaws and no healing phase limit inference.
 
 ## 세줄요약
 
-인체 cadaver 상관 연구(stepped-cylinder 임플란트 48개, 상·하악 4구) — 임플란트 일차안정성을 CT 골밀도·식립부 histomorphometric 지표와 상관 분석.
+고정하지 않은 인체 카데바 상·하악 4개에 계단형 원통 임플란트 48개를 식립하고, 1차 안정성(공명주파수분석 (Resonance Frequency Analysis, RFA)·Periotest·최대 식립토크)을 CT 골밀도·조직형태계측과 비교한 체외 연구.
 
-(incomplete)
+RFA는 Periotest·식립토크, 골밀도·해면골 밀도(BV/TV)·골소주 패턴 인자와 상관이 없었고, 설측 골-임플란트 접촉률(p=0.024)·설측 치조정 피질골 높이(p=0.002)와 상관; Periotest는 협측 피질골 높이와 상관(p=0.015).
 
-(incomplete)
+저자들은 비침습 안정성 측정이 임플란트 부위 골 특성을 예측하려면 개선이 필요하다고 결론; 악골 4개, 치유 단계 없음.
 
 ## 1. Document Information
 - Clinical Oral Implants Research 2003;14(5):601–609.
 - DOI: 10.1034/j.1600-0501.2003.00937.x. (Captured from publisher full-text page.)
 
 ## 2. Key Contributions
-- Early, direct correlation of primary stability with both BMD and histomorphometry in human bone.
+- Early direct comparison of stability readings with BMD and histomorphometry in human bone.
 - Uses CT-measured BMD as an objective site descriptor.
 - Foundational reference for stability–bone-quality links underpinning modern ISQ/torque work.
 
@@ -45,7 +45,7 @@ Human cadaver correlation study (48 stepped-cylinder implants in 4 maxillae/mand
 - Correlation of primary stability with BMD and histomorphometry.
 
 ## 4. Key Results and Benchmarks
-- Primary stability correlated with bone mineral density and histomorphometric parameters of implant sites.
+- RFA did not correlate with CT bone mineral density or BV/TV; it correlated with oral-side BIC and crestal cortical height.
 - Establishes the bone-quality basis of measured primary stability.
 
 ## 5. Limitations and Future Work
