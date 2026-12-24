@@ -24,27 +24,27 @@ relations:
 
 ## Three-line Summary
 
-Systematic review (PRISMA 2020, PROSPERO-registered; 5 RCTs, n=554) specifically comparing rotary vs reciprocating NiTi kinematics for postoperative pain after nonsurgical endodontic retreatment — the first SR to focus exclusively on the retreatment context.
+Systematic review (PRISMA 2020, PROSPERO-registered; 5 RCTs, n=554) specifically comparing rotary vs reciprocating NiTi kinematics for postoperative pain after nonsurgical endodontic retreatment focused on the retreatment context.
 
-Rotary and reciprocating systems produced comparable postoperative pain across all five trials; pain was mild, peaked at 24 hours, and declined to minimal by 7–14 days regardless of kinematics, with no significant difference in analgesic consumption.
+Most trials found no significant difference, but one reported higher early postoperative pain with reciprocation; pain was mild, highest within 24 hours and minimal by 7–14 days, with no significant difference in analgesic consumption.
 
 GRADE certainty is low to very low, and instrument selection should be driven by canal anatomy and operator familiarity rather than expected pain differences.
 
 ## 세줄요약
 
-PRISMA 2020 준수, PROSPERO 등록 체계적 문헌고찰(RCT 5편, n=554): 비외과적 재근관치료(non-surgical endodontic retreatment)에서 회전(Rotary)·왕복(Reciprocating) NiTi 기구 운동형식과 술후통 비교를 전담으로 다룬 최초의 SR.
+PRISMA 2020 준수, PROSPERO 등록 체계적 문헌고찰(RCT 5편, n=554): 비외과적 재근관치료(non-surgical endodontic retreatment)에서 회전(Rotary)·왕복(Reciprocating) NiTi 기구 운동형식과 술후통 비교를 전담으로 다룬 SR.
 
-5편 모두 양 군 간 술후통 발생률·강도에 유의한 차이 없음; 통증은 경미하고 24시간 최고, 7–14일이면 미미한 수준으로 감소, 진통제 소비량도 동등.
+대부분의 연구는 유의차 없으나 1편은 왕복 방식의 초기 술후통이 유의하게 높았음; 통증은 경미하고 24시간 내 최고, 7–14일이면 미미한 수준으로 감소, 진통제 소비량도 동등.
 
 GRADE 근거 수준 낮음–매우 낮음이며, 기구 선택은 기대 통증 차이보다 근관 해부 및 술자 숙련도 기준으로 결정해야 한다.
 
 ## Summary
 
-This systematic review (registered PROSPERO CRD420261325110, conducted per PRISMA 2020) is the first to **exclusively** evaluate whether rotary vs reciprocating nickel–titanium kinematics influence postoperative pain in **nonsurgical endodontic retreatment** — a scenario distinct from primary treatment because of filling-material removal and increased apical debris-extrusion risk. Five RCTs (554 participants; 1 Brazil, 4 Türkiye) met inclusion. Because of heterogeneity in pain scales (VAS, NRS, verbal rating, 4-point verbal), follow-up timing, and reporting, only a qualitative synthesis was possible. The bottom line: rotary and reciprocating systems produce **comparable** postoperative pain. Pain peaks within the first 24 h and declines to minimal by 7–14 days regardless of technique, and analgesic (ibuprofen/NSAID) intake is low and comparable. GRADE certainty is **low to very low** (few trials, heterogeneity).
+This systematic review (registered PROSPERO CRD420261325110, conducted per PRISMA 2020) set out to **exclusively** evaluate whether rotary vs reciprocating nickel–titanium kinematics influence postoperative pain in **nonsurgical endodontic retreatment** — a scenario distinct from primary treatment because of filling-material removal and increased apical debris-extrusion risk. Five RCTs (554 participants; 1 Brazil, 4 Türkiye) met inclusion. Because of heterogeneity in pain scales (VAS, NRS, verbal rating, 4-point verbal), follow-up timing, and reporting, only a qualitative synthesis was possible. The bottom line: rotary and reciprocating systems produce **comparable** postoperative pain. Pain peaks within the first 24 h and declines to minimal by 7–14 days regardless of technique, and analgesic (ibuprofen/NSAID) intake is low and comparable. GRADE certainty is **low to very low** (few trials, heterogeneity).
 
 ## Key Contributions
 
-- First retreatment-specific SR on instrumentation kinematics and postoperative pain; explicitly argues primary-treatment evidence cannot be extrapolated to retreatment.
+- Retreatment-specific SR on instrumentation kinematics and postoperative pain; explicitly argues primary-treatment evidence cannot be extrapolated to retreatment.
 - Concludes neither rotary nor reciprocating is definitively superior for postoperative pain after retreatment.
 - Reframes postoperative pain as multifactorial (preoperative status, debris extrusion, apical irritation, operator technique, working length, irrigation, tooth anatomy) — kinematics is only one component; in-vitro extrusion differences do not consistently translate to clinical pain.
 
