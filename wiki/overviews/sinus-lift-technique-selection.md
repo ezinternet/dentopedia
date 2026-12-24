@@ -212,7 +212,7 @@ CBCT RBH 측정
 |---|---|
 | **sr+ma (18 studies)** [[sinus-lift/transcrestal/guo-2020-non-grafted-platelet-concentrations-grafted-transcrestal-sinus]] | TSFE 1년 생존율: **비이식 97% vs 혈소판농축물 99%, 유의차 없음** |
 | **sr+ma (22 studies, 864 implants)** [[sinus-lift/transcrestal/duan-2017-graft-free-maxillary-sinus-floor-elevation-sr-ma]] | 무이식 거상(측방창+경치조골) 동시식립 **생존율 97.9%, 수직 골증대 3.8mm**; VBG 최대 결정인자 = 즉시 돌출 임플란트 길이(PILi, R² 83.9%) |
-| **sr+ma (14 studies, 2,119 sites)** [[sinus-lift/transcrestal/huang-2026-graftless-transcrestal-sinus-membrane-perforation-ma]] | **무이식 경치조골 거상 슈나이더막 천공 1% (95% CI 0–6%)**·12개월 조기실패 1%·술후 부비동염/비출혈 0건; 천공 이질성의 66.9%를 **술식**이 설명(잔존골 높이 무관) — 모터구동 OD 34% vs 전통 OSFE 0% (GRADE 매우 낮음) |
+| **sr+ma (14 studies, 2,119 sites)** [[sinus-lift/transcrestal/huang-2026-graftless-transcrestal-sinus-membrane-perforation-ma]] | **무이식 경치조골 거상 슈나이더막 천공 1% (95% CI 0–6%)**·12개월 조기실패 1%·술후 부비동염/비출혈 0건; 천공 이질성의 66.9%를 **술식**이 설명(잔존골 높이 무관) — 모터구동 OD 34% vs 전통 OSFE 0% (GRADE 낮음~매우 낮음; 논문 내 서술 불일치) |
 | **retrospective (49 implants/26명)** [[sinus-lift/transcrestal/song-2020-tenting-effect-implant-sinus-graftless]] | **임플란트 텐팅 효과** 자체가 신생골 형성 견인 — 정점 상방 골형성 39.1%(텐트형 80.4% 우세), **신생골 높이가 임플란트 돌출길이와 유의한 양의 상관**(p<0.001); 실패 3예 전부 잔존골 1차 안정성 부족 — **이식재가 아니라 1차 안정성이 성패 결정** | 생존 93.5% |
 | **prospective (26개 임플란트/17명, RBH 4–8mm)** [[sinus-lift/transcrestal/manekar-2020-graftless-crestal-sinus-lift-simultaneous]] | **수압식(hydraulic) 무이식 CHSL**(CAS kit) 동시식립 — 1년 생존 **100%**, 골높이 6.5→11.7mm(+5.6mm), 천공 0건; 텐팅된 막 아래 혈병만으로 골형성 — 기계적 텐팅(Song 2020)과 수압 텐팅 두 하위술식 모두 이식재 없이 수렴 | 토크 32Ncm |
 
