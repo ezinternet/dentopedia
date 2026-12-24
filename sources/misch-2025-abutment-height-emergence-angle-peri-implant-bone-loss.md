@@ -19,19 +19,19 @@ text_filename: misch-2025-abutment-height-emergence-angle-peri-implant-bone-loss
 
 ## Three-line Summary
 
-Retrospective radiographic analysis (192 bone-level implants / 119 patients, mean 7.4-yr follow-up) crossing trans-mucosal abutment height (TmAH) × restoration emergence angle (REA) into 4 groups: Short/Wide-Angle (TmAH <2 mm + REA ≥30°) had the greatest MBL (+0.48 mm vs Long/Narrow, p<0.001) and ~4× higher peri-implantitis (OR 4.19 vs Long/Wide, p=0.013);
+Retrospective radiographic analysis (192 bone-level implants, 119 patients, mean 7.4 years) crossing abutment height (cut-off 2 mm) with restoration emergence angle (cut-off 30°) into four groups.
 
-REA was a significant MBL factor ONLY when TmAH <2 mm, and every 1 mm TmAH increase cut odds of any MBL by 37% (OR 0.63, p=0.003).
+Short/Wide had more marginal bone loss (+0.48 mm vs Long/Narrow, p<0.001) and higher peri-implantitis odds than Long/Wide (OR 4.19, p=0.013; vs Long/Narrow OR 4.04, p=0.091); with tall abutments, wide and narrow angles did not differ significantly (+0.08 mm, p=0.444).
 
-(incomplete)
+A taller abutment may limit the bone-loss penalty of a wide emergence angle; the data are retrospective.
 
 ## 세줄요약
 
-후향 방사선 분석(골수준 임플란트 192개·환자 119명, 평균 7.4년 추적)에서 경점막 지대주 높이(TmAH)와 보철 출현각(REA)을 4그룹으로 교차분류 — 짧은 지대주+넓은 각(TmAH <2 mm·REA ≥30°) 그룹이 MBL 최대(+0.48 mm, p<0.001)·임플란트주위염 약 4배(OR 4.19, p=0.013)였고, REA는 TmAH <2 mm일 때만 유의했으며 TmAH 1 mm 증가마다 MBL 발생 odds 37% 감소(OR 0.63, p=0.003).
+골수준 임플란트 192개(119명, 평균 7.4년)의 후향 방사선 분석: 지대주 높이(기준 2 mm)×보철 출현각(기준 30°) 4군.
 
-(incomplete)
+짧은 지대주+넓은 각은 변연골 소실이 더 컸고(긴+좁은 군 대비 +0.48 mm, p<0.001) 임플란트주위염 승산이 긴+넓은 군보다 높았다(OR 4.19, p=0.013; 긴+좁은 군 대비 OR 4.04, p=0.091); 긴 지대주에서는 각도에 따른 유의차가 없었다(+0.08 mm, p=0.444).
 
-(incomplete)
+긴 지대주가 넓은 출현각의 골소실 불리를 줄일 가능성이 있다; 후향 자료라는 한계가 있다.
 
 ## 1. Document Information
 
