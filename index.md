@@ -654,7 +654,7 @@ tags: []
 - [[pdrn/choi-2026-efficacy-prolotherapy-temporomandibular-joint-disorders]] — Retrospective (J Oral Facial Pain Headache 2026, SNUBH, n=66): 보존치료 불응 TMD prolotherapy(dextrose/PDRN) → VAS 4.34→1.00·MMO 31.0→40.8mm (p<0.001), PDRN ≈ dextrose; 무대조·약제 비교는 환자 선택 배정이라 동등성 미입증. TMJ 적응증 첫 human cohort.
 - [[pdrn/pachhapure-2025-mitigating-effect-mechanism-polydeoxyribonucleotide]] — In vitro (Int J Mol Sci 2025): PDRN 100µg/mL이 zoledronic acid 치은섬유아세포(HGF-1) 독성을 TBK1 인산화 억제·p-PKB 회복·ROS 감쇠로 예방·역전; 지연 투여도 효과 → MRONJ 세포보호 기전 근거.
 - [[pdrn/gwak-2021-does-polydeoxyribonucleotide-effect-tendon]] — SR/MA, **비치과 cross-domain** (Medicine 2021): 건/인대 통증 PDRN 주사 SMD −1.43 (P<0.00001), 통증↓하나 기능·근력 무변화; 치과 진통 적응증 외삽 근거(직접 적용은 해석 수준).
-- [[pdrn/kim-2019-efficacy-safety-polydeoxyribonucleotide-knee]] — SR/MA (RCT 5편), **비치과 cross-domain** (Medicine 2019): 슬관절 OA 관절강내 PDRN, HA 대비 1·2개월 통증 우위(4개월 소멸)·기능·안전 동등; PDRN 진통·안전 최고 등급 근거(비치과).
+- [[pdrn/kim-2019-efficacy-safety-polydeoxyribonucleotide-knee]] — SR/MA (RCT 5편), **비치과 cross-domain** (Medicine 2019): 슬관절 OA 관절강내 PDRN, HA 대비 1·2개월 통증 우위(4개월 소멸)·기능·안전 동등; PDRN 진통·안전 근거(비치과).
 - [[pdrn/jeon-2026-pdrn-osteoblast-differentiation-osteoclastogenesis]] — In vitro (MC3T3-E1 + BMM, Marine Drugs 2026): PDRN selectively promotes osteoblast differentiation (Runx2↑, ALP↑, mineralization↑) without affecting osteoclastogenesis; A2A→Wnt/β-catenin→Runx2 mechanism proposed
 - [[pdrn/marenzi-2015-lprf-postextraction-socket-healing-splitmout]] — Prospective split-mouth RCT (n=26, 108 extractions): L-PRF socket filling → pain VAS 3.2 vs 4.1, mHI 4.8 vs 5.1 at 7 days; growth factor release >7 days; practical for private practice
 - [[pdrn/choi-2026-role-pdrn-musculoskeletal-biotherapy-review]] — Narrative review (Int J Mol Sci 2026, Kangwon Natl Univ): PDRN dual mechanism (A2A receptor agonism + nucleotide salvage) → anti-inflammatory, VEGF angiogenesis, collagen synthesis; OA cartilage protection, tendon repair, radiculopathy; mechanism reference for dental regeneration applications (2026)
@@ -3173,7 +3173,7 @@ tags: []
 - [[behavioral-dentistry/motivational-interviewing/rogers-2022-dental-hygienists-motivational-interviewing-perceptions]] — Rogers 2022 · cross-sectional · 위생사 95% MI 사용·98% 효과 인식; TPB 3요소가 사용 예측. efficacy≠implementation
 - [[behavioral-dentistry/motivational-interviewing/anderson-2025-motivational-interviewing-nutritional-counseling-dentistry]] — Anderson 2025 · narrative-review(초록기반) · MI 영양상담; NRACT brief-MI 도구
 - [[behavioral-dentistry/motivational-interviewing/bonetti-2018-general-health-promotion-dental-engage]] — Bonetti 2018 · feasibility · ENGAGE <5분 생활습관 위험전달+signposting; 환자 거부감<10%, GDP 17/18 수용
-- [[behavioral-dentistry/motivational-interviewing/kitsaras-2023-theoretical-methodological-approaches-oral-health-behaviour]] — Kitsaras 2023 · narrative-review(초록기반) · 구강 행동변화 중재의 이론·방법론 지형(COM-B·Behaviour Change Wheel·co-design·기술전달); MI를 더 넓은 설계공간의 한 기법으로 위치
+- [[behavioral-dentistry/motivational-interviewing/kitsaras-2023-theoretical-methodological-approaches-oral-health-behaviour]] — Kitsaras 2023 · narrative-review(초록기반) · 구강 행동변화 중재의 이론·방법론 지형(COM-B·Behaviour Change Wheel·co-design·기술전달); MI와의 연결은 위키 해석 [추론](초록에 MI 언급 없음)
 - [[behavioral-dentistry/motivational-interviewing/aljabaa-2014-interventions-improve-adherence-orthodontic-patients]] — Aljabaa 2014 · sr · 교정환자(12-18세) 순응도 중재 RCT 4편; 보상/award 제외 전부 순응도 개선, 단일 최적법 근거 부족
 
 #### communication-relationship
@@ -3877,7 +3877,7 @@ tags: []
 
 ### drug (added 2026-06-01, batch g — local anesthesia)
 
-- [[local-anesthesia/kalra-2024-buffered-lidocaine-articaine-extraction-rct]] — Geeta Kalra 2024 (J Maxillofac Oral Surg 23:1255) · rct · 4-arm 발치 IANB(n=28): 8.4% NaHCO₃ 완충이 리도카인·아티카인 발현 모두 유의 단축(완충 아티카인 객관 발현 84초 vs 비완충 리도카인 181초, p<0.001), 발치 VAS는 무차(χ²=4.107, p=0.250)
+- [[local-anesthesia/kalra-2024-buffered-lidocaine-articaine-extraction-rct]] — Geeta Kalra 2024 (J Maxillofac Oral Surg 23:1255) · rct · 4-arm 발치 IANB(n=28): 8.4% NaHCO₃ 완충군의 발현이 빠른 경향(쌍별 비교는 일부만 유의)(완충 아티카인 객관 발현 84초 vs 비완충 리도카인 181초, p<0.001), 발치 VAS는 무차(χ²=4.107, p=0.250)
 - [[local-anesthesia/karunakar-2024-buffered-precooled-lidocaine-ianb-pulpitis]] — P. Karunakar 2024 (J Conserv Dent Endod 27:1228) · rct · SIP 하악구치 IANB(n=45): 완충 리도카인 성공 84%(초록 86.2%) > 예냉 72% > 전통 37%; 완충 발현 최단(61.1초)·지속 최장(313.8분), p<0.001
 - [[local-anesthesia/hamad-2025-buffered-lidocaine-infiltration-extraction-rct]] — Shehab A. Hamad 2025 (J Clin Exp Dent 17:e1350) · rct · 상악 후방 발치 침윤(n=100): 완충(pH 7.3)이 전통(pH 4.2) 대비 주사통(VAS 2.8 vs 4.2)·발현(2.3 vs 4.7분)·지속(45.8 vs 36.4분) 우월(전부 p<0.01), 재주사율 NS(4% vs 8%)
 - [[local-anesthesia/gandhi-2022-preheated-buffered-lignocaine-ianb-pulpitis-rct]] — Namita Gandhi 2022 (PeerJ 10:e14187) · rct · SIP 하악 IANB(n=252→241): 가온(42℃)·완충 모두 전통 대비 술중 VAS 대폭↓(1.59·1.69 vs 3.54, p<0.001), 가온≈완충(p=0.183); 가온 주사통 최저(1.35)
@@ -4601,7 +4601,7 @@ tags: []
 - [[bone-regeneration/friedmann-2022-horizontal-augmentation-gbr-dog]] — Friedmann 2022 animal (dog): ribose-crosslinked membrane (no tacking) > non-crosslinked (4-pin fixation) for horizontal augmentation new bone area (p=0.001); DBBM graft [animal]
 - [[implants/ridge-augmentation/song-2017-local-ridge-augmentation-bone-patch]] — Song 2017 · animal (KDA Vol.55 No.10) · 임플란트 주위 탈구 결손에 bone patch(골대체재+콜라겐막 복합체) vs 기존 GBR(무고정/고정) 비교 — 신생골·골부피 동등, 수술 시간 유의 단축; GBR 술식 간소화 근거 [animal]
 - [[bone-regeneration/ridge-preservation/steigmann-2022-socket-buccal-bone-classification]] — Steigmann 2022 narrative review: ST1–ST3 socket buccal bone classification + decision tree; ST1A → no ARP; ST3C → Ti-mesh/PTFE + full flap [narrative-review]
-- [[bone-regeneration/jiang-2020-bmp2-calcium-phosphate-alveolar-orthodontic]] — Jiang 2020 animal (beagle): BMP2-functionalized calcium phosphate graft → 1.61× more new bone than control during orthodontic tooth movement; DBB causes 1.87× more root resorption [animal]
+- [[bone-regeneration/jiang-2020-bmp2-calcium-phosphate-alveolar-orthodontic]] — Jiang 2020 animal (beagle): BMP2-functionalized calcium phosphate graft → 1.61× more new bone than control during orthodontic tooth movement; DBB causes 1.87× more root resorption than control [animal]
 - [[bone-regeneration/benic-2014-horizontal-bone-augmentation-guided-regeneration]] — Benic & Hämmerle 2014 narrative review: 수평 GBR 결손 분류(Class 1–5)·재료선택 위계(콜라겐막+DBBM 표준; 대형결손은 자가골블록; Ti-보강 e-PTFE는 Class 3 지지벽 없을 때); Periodontology 2000 기초 참고문헌 [narrative-review]
 
 ### bone-regeneration — DBBM: modifications, adjuncts, outcomes
