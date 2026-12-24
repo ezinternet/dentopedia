@@ -15,25 +15,25 @@ source_collection: external
 
 ## Three-line Summary
 
-Multicenter RCT (24 mo) — immediate loading of a single median mandibular implant for overdenture retention could NOT be proven noninferior to delayed loading: 9 early failures in the immediate group vs 1 in the delayed group.
+Multicenter RCT (24 months, noninferiority design): loading-protocol RCT of a single midline mandibular implant retaining a complete overdenture — immediate vs delayed loading in edentulous patients.
 
-(incomplete)
+Immediate loading: 9 early implant failures (all within 3 months of loading); delayed loading: 1 failure (pre-loading); noninferiority of immediate loading was NOT confirmed.
 
-(incomplete)
+A single mandibular midline implant should generally be allowed to osseointegrate before loading; the authors advise immediate loading only in exceptional cases.
 
 ## 세줄요약
 
-다기관 RCT(24개월): 하악 정중부 단일 임플란트의 오버덴처 즉시하중은 지연하중에 대해 비열등성이 입증되지 않음 — 즉시군 조기실패 9개 vs 지연군 1개.
+다기관 RCT (24개월, 비열등성 설계): 무치악 환자의 하악 정중부 단일 임플란트 오버덴처 유지를 위한 즉시하중 vs 지연하중 — 이 적응증의 하중 프로토콜 RCT.
 
-(incomplete)
+즉시하중군: 조기 임플란트 실패 9개(모두 하중 후 3개월 이내); 지연하중군: 1개 실패(하중 전); 즉시하중의 비열등성 미입증.
 
-(incomplete)
+하악 정중부 단일 임플란트는 원칙적으로 골유착 후 하중 부여; 저자들은 즉시하중을 예외적인 경우에만 고려하도록 권고.
 
 ## 1. Document Information
 - Journal of Dental Research 2018;97(2):163–170. German multicenter (Kiel et al.). DRKS registered. 24-mo RCT.
 
 ## 2. Key Contributions
-- First RCT on loading protocol for a single mandibular midline implant retaining a complete denture.
+- RCT on loading protocol for a single mandibular midline implant retaining a complete denture.
 - Immediate loading failed the noninferiority test due to clustered early failures.
 
 ## 3. Methodology and Architecture
@@ -46,7 +46,7 @@ Multicenter RCT (24 mo) — immediate loading of a single median mandibular impl
 - Noninferiority of immediate loading survival was NOT confirmed.
 
 ## 5. Limitations and Future Work
-- 24-month horizon; specific indication (single midline mandibular implant + overdenture). Early failure mechanism (insufficient primary stability under immediate load) needs mitigation before recommending.
+- 24-month horizon; specific indication (single midline mandibular implant + overdenture). The cause of the early failures (e.g. insufficient primary stability under immediate load) is not established [inference].
 
 ## 6. Related Work
 - Gallucci 2014 loading consensus; single mandibular implant overdenture series.
