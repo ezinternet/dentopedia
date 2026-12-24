@@ -28,7 +28,7 @@ relations:
 > - **2025–2026 신규 — 임플란토플라스티 vs 티타늄 브러시 (Park 2025 RCT, Yonsei)**: 첫 head-to-head RCT. 티타늄 브러시 (Titanium Brush) 가 임플란토플라스티 (Implantoplasty) 대비 탐침깊이 (Probing Pocket Depth, PPD) 감소에서 비열등 (−3.6 vs −3.3 mm); 치조골 수준 (Marginal Bone Level, MBL) 보존에서 유의하게 우수 (0.0 vs +0.7 mm, p=0.03); 표면처리 시간 45% 단축 (p=0.006); 임플란트 소실 0 vs 2개. → 절제형 외과 시 임플란토플라스티보다 티타늄 브러시 선호 근거.
 > - **2025–2026 신규 — FLIP vs PLIP 임플란토플라스티 범위 (Monje 2026 quasi-RCT, 스페인)**: 병합수술 시 전장 임플란토플라스티 (Full-Length Implantoplasty, FLIP: 치조정상부 + 골내) vs 부분 임플란토플라스티 (Partial-Length Implantoplasty, PLIP: 치조정상부만). FLIP MBL 획득 2.42 vs 1.62 mm (p=0.009), 단 치은퇴축 (Mucosal Recession) 더 큼 (1.84 vs 1.33 mm, p=0.006); 흡연만이 독립 실패 인자 (OR=0.01). 주저자 이해충돌 (버 특허·이식재 후원) — 확증 전까지 추정 자료.
 > - **2025–2026 신규 — 4가지 술식 실제 성적 비교 (Zhou 2026 후향 코호트, 프랑크푸르트, n=406임플란트)**: OFD·임플란토플라스티·재건·병합 전군 티타늄 브러시, 1년 성공률 54.7% — 군간 유의차 없음 (검정력 27%). **술식보다 술자경험 (OR=0.12)·항생제 (OR=4.49)가 강한 성공 예측인자** — 단 항생제는 단일 후향 코호트 결과로, 같은 변수가 임플란트 소실도 예측해(OR=3.13) 적응증 교란 (Confounding by Indication) 가능성이 있고, Ramanauskaite 2026 리뷰는 전신 항생제 이득을 미결로 본다. 장기 성공률 하락: 1년 55% → 5년 27–42%.
-> - 재건 수술: 포위형 (contained) 골내 결손에는 골유도재생술 (GBR) 이 비재건 대비 양호한 결손 충전·골 수준 이득 (Ramanauskaite 2023 NMA); 항균광역학치료 (aPDT) 는 저확실성 보조 (Jervoe-Storm 2024 Cochrane).
+> - 재건 수술: 포위형 (contained) 골내 결손에는 골유도재생술 (GBR) 이 비재건 대비 양호한 결손 충전·골 수준 이득 (Ramanauskaite 2023 NMA); 항균광역학치료 (aPDT) 는 코크란 리뷰에 임플란트주위염 연구가 0편이라 근거 공백 (Jervoe-Storm 2024).
 > - **Hakkers 2026 신규 (단일맹검 RCT, n=52, 1년, 3·4벽 결손)**: 재건 수술(자가골+이종골+콜라겐막)이 개방소파술 대비 방사선학적 MBL 개선(β=−1.65 mm, p<0.001)과 협측 연조직 퇴축 감소(β=−1.68 mm, p<0.001)에서 유의한 이점; 그러나 PPD·BoP·SoP·복합 질환 해소율(양군 모두 약 44%)에 차이 없음 → 방사선학적 개선 ≠ 임상적 질환 해소 (역설). 3벽 결손은 T3–T6 조기 이점, 4벽 결손은 T12에만 이점. 재건 군의 부작용(통증·구강건조·금속 맛·두통) 유의하게 많음 → 환자 상담 필수.
 > - 보철 디자인이 변연골소실 (MBL) 을 유의하게 줄이는 조절 가능 레버 (Lin 2025 AO/AAP SR+MA 93편): 플랫폼 스위칭 (p<0.0001) · 원추형 내부 연결 (p<0.0001) · 어버트먼트 높이 ≥2mm (p<0.0001) · one-abutment-one-time (p<0.0001) · 비스플린트 (p=0.04). [확인]
 > - 중립 (MBL에 무영향): 나사 vs 시멘트 유지 (p=0.51), 치관-임플란트 비 (p=0.32) — 유지 방식은 MBL이 아니라 재제거 용이성 (retrievability)·교합으로 결정한다.
@@ -101,7 +101,7 @@ No single non-surgical adjunct dominates: systemic antibiotics rank highest for 
 
 ## Surgical Treatment: Surface Decontamination
 
-No surgical implant-surface decontamination protocol shows clear superiority (Baima 2022), and adjunctive photodynamic therapy has low-certainty, modest short-term benefit. Full synthesis: [[overviews/peri-implantitis-treatment-modalities-overview]].
+No surgical implant-surface decontamination protocol shows clear superiority (Baima 2022), and the Cochrane review of adjunctive photodynamic therapy found no peri-implantitis trials (Jervoe-Storm 2024). Full synthesis: [[overviews/peri-implantitis-treatment-modalities-overview]].
 
 ## Surgical Treatment: Implantoplasty & Protocol Selection
 
@@ -153,7 +153,7 @@ Surgical:
         Higher adverse event burden with reconstruction — patient counseling required
     Non-contained / horizontal loss → Resective or access surgery
     Surface decontamination: no single superior protocol; combine mechanical + chemical
-    aPDT: low-certainty adjunct
+    aPDT: no peri-implantitis trials in Cochrane review
     Local antibiotic (2% minocycline ointment): adjunct to debridement reduces PD/BoP at 12 wk (Lee 2026 RCT);
       success 20.5% (± metronidazole 31.6%) vs 2.7% debridement alone, extra MTZ benefit only at PPD ≥8 mm (Park 2021 RCT)
 ```
@@ -210,7 +210,7 @@ Papers that cite this overview but were not yet covered above.
 - [[implants/peri-implantitis/park-2025-implantoplasty-vs-titanium-brushes-peri-implantitis-rct]] — Park 2025 RCT (n=30, Yonsei): Ti brush non-inferior PPD, superior MBL (0.0 vs +0.7 mm, p=0.03), faster decontamination (3:01 vs 5:27 min, p=0.006)
 - [[implants/peri-implantitis/monje-2026-flip-vs-plip-implantoplasty-extent-peri-implantitis-rct]] — Monje 2026 quasi-RCT (n=40): FLIP better MBL (2.42 vs 1.62 mm, p=0.009) but more recession; COI
 - [[implants/peri-implantitis/zhou-2026-surgical-protocols-peri-implantitis-cohort]] — Zhou 2026 retrospective cohort (n=406, Frankfurt): OFD/Impl/Rec/Comb no significant 1yr success difference (54.7% overall); antibiotics + surgeon experience stronger predictors than protocol
-- [[implants/peri-implantitis/jervoe-storm-2024-photodynamic-therapy-periodontal-periimplant-diseases]] — aPDT Cochrane SR
+- [[implants/peri-implantitis/jervoe-storm-2024-photodynamic-therapy-periodontal-periimplant-diseases]] — aPDT Cochrane SR (periodontitis evidence; no peri-implantitis study included)
 - [[overviews/gbr-barrier-membrane-exposure-axis]] — GBR broader context
 - [[overviews/implants-clinical-decision-ladder]] — implant decision framework
 - [[overviews/professional-biofilm-management-gbt-air-polishing-overview]] — how to mechanically manage biofilm (GBT/air polishing) across teeth and implants
