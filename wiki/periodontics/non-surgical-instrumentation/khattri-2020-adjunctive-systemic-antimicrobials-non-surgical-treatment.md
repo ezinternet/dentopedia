@@ -19,7 +19,7 @@ Cochrane SR+MA (45 RCTs, search to March 2020) comparing SRP plus systemic antim
 
 Amoxicillin+metronidazole achieved a 16.2% more closed pockets and −0.47 mm CAL at ≥1 year vs SRP alone, but all evidence is very low certainty and most effects fall below or near the MICD; no antibiotic was reliably superior to another.
 
-Systemic antibiotics should not be a routine SRP adjunct given very-low-certainty evidence, marginal clinical gains, and antibiotic stewardship concerns.
+The closed-pocket result is one study of 44 participants and is printed as MD −16.20% although the review reads it as favouring the antibiotics; against routine use given very low certainty and small gains [inference].
 
 ## 세줄요약
 
@@ -27,7 +27,7 @@ Cochrane SR+MA(RCT 45편, 2020년 3월까지): 미치료 만성·공격성 치�
 
 아목시실린+메트로니다졸은 ≥1년에서 폐쇄 포켓 16.2% 추가, CAL −0.47 mm 추가 개선을 보였으나 모든 근거가 매우 낮은 확실성이며 대부분의 효과가 최소 임상 중요 차이(MICD) 이하이거나 근접; 어떤 항생제도 다른 것보다 신뢰할 만하게 우월하지 않음.
 
-매우 낮은 확실성의 근거, 미미한 임상 이득, 항생제 내성 관리 측면에서 전신 항생제는 SRP의 일상적 보조요법으로 권장되지 않는다.
+매우 낮은 확실성의 근거, 미미한 임상 이득, 항생제 내성 관리 측면에서 전신 항생제는 SRP의 일상적 보조요법으로 쓰기에는 근거가 부족하다 [추론]. 폐쇄 포켓 결과는 1개 연구(44명)이며 원문 표기는 MD −16.20%이나 항생제 우위로 해석됨.
 
 ## Summary
 
