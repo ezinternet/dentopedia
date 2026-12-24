@@ -14,19 +14,19 @@ Pretreatment strategy for the difficult eroded-dentin substrate; supports [[resi
 
 ## Three-line Summary
 
-In-vitro: papain deproteinization improves and stabilizes self-etch adhesive µTBS to eroded dentin (notably UBQ), with Raman-confirmed collagen removal.
+In vitro study (artificially eroded dentin ± papain enzyme pretreatment; Clearfil SE Bond 2 and Clearfil Universal Bond Quick; µTBS at 24 h and after 10,000 thermocycles; Raman amide/phosphate ratio and SEM).
 
-(incomplete)
+Papain significantly increased initial µTBS of Clearfil Universal Bond Quick (p<0.05) and slightly increased that of SE Bond 2; both adhesives showed stable µTBS post-thermocycling with papain (p>0.05) vs declining controls; amide-to-phosphate ratio decreased significantly (p<0.05) and hybrid-layer thickness improved.
 
-(incomplete)
+Papain deproteinization dissolves the collagen-rich surface barrier of eroded dentin, improving resin infiltration and hybrid-layer formation — a promising enzymatic pretreatment to overcome bonding challenges specific to erosively altered substrate.
 
 ## 세줄요약
 
-in-vitro — papain 탈단백이 침식상아질에서 self-etch µTBS 향상·안정화(UBQ 유의), Raman으로 collagen 제거 확인.
+In vitro 연구 (인공 침식 상아질 ± papain 효소 전처리; Clearfil SE Bond 2와 Clearfil Universal Bond Quick; 24시간 및 10,000 열순환 후 µTBS; Raman 아미드/인산 비율과 SEM 분석).
 
-(incomplete)
+Papain은 Clearfil Universal Bond Quick의 초기 µTBS를 유의하게 향상(p<0.05)시키고 SE Bond 2를 소폭 향상; 두 접착제 모두 papain 처리 시 열순환 후 µTBS 유지(p>0.05), 아미드/인산 비율 유의 감소(p<0.05), 혼성층 두께 개선.
 
-(incomplete)
+Papain 탈단백은 침식 상아질의 콜라겐 풍부 표면 장벽을 용해해 레진 침투와 혼성층 형성을 개선 — 침식 변형 상아질의 접착 문제를 극복하기 위한 유망한 효소적 전처리법.
 
 ## 1. Document Information
 Scientific Reports 2025; article s41598-025-92975-w. DOI 10.1038/s41598-025-92975-w. Open access. Chulalongkorn University; Tokyo Medical and Dental University.
