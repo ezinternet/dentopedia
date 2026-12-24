@@ -22,11 +22,11 @@ Narrative literature review (Acta Anaesthesiol Scand 2009; single author; abstra
 
 Three convergent evidence streams support the teamwork → patient-safety relationship: (1) critical-incident and adverse-event analyses show teamwork plays a key role in both causation and prevention; (2) provider-perception studies link teamwork and leadership style to quality, safety, and staff well-being; (3) observational performance studies identify communication, coordination, and leadership as the recurring patterns underpinning high clinical performance.
 
-Teamwork is a measurable determinant of safety, not a soft adjunct; leadership style connects team functioning to staff well-being which in turn affects safe care capacity — a chain directly relevant to dental-practice staffing, delegation, and burnout prevention.
+Teamwork is a measurable determinant of safety, not a soft adjunct; leadership style connects team functioning to staff well-being which in turn affects safe care capacity — a chain that may apply to dental-practice [inference] staffing, delegation, and burnout prevention.
 
 ## 세줄요약
 
-서술적 문헌 고찰 (Acta Anaesthesiol Scand 2009; 단일 저자; 초록만 수집; 수술실·중환자실·응급실·외상소생 등 역동적 급성기 의료 영역): 팀워크가 진료의 질과 환자안전의 결정요인임을 확립하는 증거 종합.
+서술적 문헌 고찰 (Acta Anaesthesiol Scand 2009; 단일 저자; 초록만 수집; 수술실·중환자실·응급실·외상소생 등 역동적 급성기 의료 영역): 팀워크가 진료의 질과 환자안전의 결정요인임을 지지하는 증거 종합.
 
 세 갈래 증거가 수렴: ① 비판적 사건·유해사건 분석 — 팀워크는 사고의 원인이자 예방 인자; ② 종사자 인식 연구 — 팀워크·리더십 스타일이 질·안전·직원 웰빙에 연관; ③ 관찰 성능 연구 — 의사소통·조율·리더십이 고성능 임상 팀의 반복되는 패턴.
 
