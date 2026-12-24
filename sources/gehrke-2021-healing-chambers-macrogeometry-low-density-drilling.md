@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-In-vitro polyurethane-block study (120 implants, 2 macrogeometries × 3 osteotomy techniques) showing undersized osteotomy raises insertion torque/stability/pullout only in PCF-20 bone (not PCF-10), while healing-chamber macrogeometry retains more bone on the surface after pullout.
+In-vitro study (120 implants, 2 macrogeometries × 3 osteotomy techniques, n=20/group) in PCF-10 and PCF-20 polyurethane blocks measuring insertion torque, initial stability, pullout resistance, and residual surface bone weight.
 
-(incomplete)
+Undersized osteotomy significantly improved all measured stability values in PCF-20 (denser) blocks while in PCF-10 (lowest-density) blocks it raised insertion torque only slightly and values stayed low (ISQ <50); healing-chamber macrogeometry retained more bone on the implant surface after pullout in both densities.
 
-(incomplete)
+In very low density, undersizing alone may not give adequate primary stability [inference]; the healing chambers held more material on the surface.
 
 ## 세줄요약
 
-시험관내 (In-vitro) 폴리우레탄 블록 실험 (임플란트 120개, 2가지 macrogeometry × 3가지 골절제술 기법, n=20/군) — 저밀도 골 (Type IV)에서 임플란트 일차안정성에 미치는 변수를 격리 평가.
+In-vitro 연구 (임플란트 120개, 2가지 거시형태 × 3가지 골절제 기법, 그룹당 n=20) — PCF-10 및 PCF-20 폴리우레탄 블록에서 삽입 토크, 초기 안정성, 풀아웃 저항, 잔류 표면골 중량 측정.
 
-축소(Undersized) 골절제술은 PCF-20 밀도 골에서만 식립 토크 (Insertion Torque, IT), 공명주파수분석 (Resonance Frequency Analysis, RFA) 안정성, 인발 저항성을 유의하게 상승시키나 PCF-10 (최저밀도)에서는 효과 제한.
+Undersized osteotomy는 PCF-20(고밀도) 블록에서 모든 안정성 지표를 유의하게 향상시켰으나 PCF-10(최저밀도) 블록에서는 삽입 토크가 조금 올랐지만 값이 낮은 수준(ISQ 50 미만); healing chamber 거시형태는 두 밀도 모두에서 풀아웃 후 표면 잔류골 더 많이 유지.
 
-치유실(Healing Chamber) macrogeometry 설계가 인발 후 표면 잔류골을 더 많이 보존하여 macrogeometry가 독립적 보완 변수임을 입증.
+극도로 낮은 골밀도에서는 축소 골삭제만으로 1차 안정성이 부족할 수 있음 [추론]; healing chamber 형태는 표면에 잔류 재료를 더 많이 유지.
 
 ## 1. Document Information
 - J Int Soc Prevent Communit Dent (JISPCD) 2021;11(4):437–447. Published 2021-07-30.
