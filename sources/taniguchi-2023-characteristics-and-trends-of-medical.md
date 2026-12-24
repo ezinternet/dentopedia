@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Descriptive study of all 13,340 closed medical malpractice claims from Japan's Supreme Court (2006–2021): 52.9% settled, 35.3% judged (75.8% favoring physicians), claim volume declining — sharply in OB/GYN after the 2009 no-fault compensation system.
+National descriptive study of all 13,340 closed medical malpractice claims recorded by the Supreme Court of Japan from 2006 to 2021.
 
-(incomplete)
+Settlement ended 52.9% of claims and judgment 35.3%, with the medical side favoured in 75.8% of judgments; claims declined over time, most clearly in obstetrics/gynecology after its compensation system began in 2009.
 
-(incomplete)
+The timing fits an effect of the compensation system but does not prove it, because the study is descriptive; dentistry-specific use of these figures is an extrapolation [inference].
 
 ## 세줄요약
 
-일본 최고재판소 종결 의료소송 전수 13,340건(2006–2021) 기술연구 — 52.9% 합의, 35.3% 판결(이 중 75.8% 의료진 승), 전체 건수 감소세;
+일본 최고재판소에 기록된 2006–2021년 종결 의료소송 13,340건 전체를 분석한 국가 단위 기술연구.
 
-특히 산부인과는 2009년 무과실 보상제 도입 후 급감.
+52.9%는 합의, 35.3%는 판결로 끝났고 판결의 75.8%는 의료진 측에 유리했다; 건수는 줄어드는 추세였으며 2009년 보상제도가 시작된 산부인과에서 가장 뚜렷했다.
 
-(incomplete)
+시기는 보상제도의 효과와 맞아떨어지지만 기술연구라 인과를 증명하지는 못한다; 치과에 적용하는 것은 확대 해석이다 [추론].
 
 ## 1. Document Information
 - PLoS ONE 2023;18(12):e0296155. Research Article. Published 2023-12-18.
