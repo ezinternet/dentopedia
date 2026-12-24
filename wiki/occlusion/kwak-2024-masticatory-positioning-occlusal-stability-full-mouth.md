@@ -22,7 +22,7 @@ Prospective 10-year follow-up case series (n=16 full-mouth rehabilitation patien
 
 CM-H↔MICP concordance remained stable at 63% (10/16) at both recording timepoints (~10 years apart); masticatory-muscle health (CM-H↔CM-S) improved from 69% to 81%, TMJ health (CM-H↔BM) from 6% to 31%, and overall four-movement stomatognathic recovery improved by 19%.
 
-Occlusion reconstructed around the normalized chewing position remains stable over a decade and supports recovery of masticatory-muscle and TMJ function; patients who received occlusal adjustment alongside reconstruction (groups G1/G4) outperformed those who did not (G3).
+In this small uncontrolled series, concordance held and muscle and TMJ measures improved; the orthodontics group without occlusal adjustment (G3) showed no improvement in concordance [inference: group sizes are too small to compare].
 
 ## 세줄요약
 
@@ -30,7 +30,7 @@ Occlusion reconstructed around the normalized chewing position remains stable ov
 
 CM-H↔최대교두감합위(MICP) 일치율은 두 기록 시점 모두 63%(10/16)로 안정적이었으며, 저작근 건강(CM-H↔CM-S)은 69%→81%, 턱관절 건강(CM-H↔BM)은 6%→31%, 4운동 전체 구강악계 회복률은 19% 향상됐다.
 
-저작위 중심으로 재건된 전악 교합은 10년 후에도 안정적으로 유지되며 저작근·TMJ 기능 회복을 지원한다; 교합조정을 병행한 군(G1/G4)이 교합조정 없는 군(G3)보다 CM-H↔MICP 안정성에서 우수했다.
+대조군 없는 소규모 증례군에서 일치율은 유지되고 근육·턱관절 지표는 개선; 교합조정 없는 교정군(G3)은 일치율 개선이 없었으나 군별 인원이 적어 비교는 어렵다 [추론].
 
 ## Summary
 
