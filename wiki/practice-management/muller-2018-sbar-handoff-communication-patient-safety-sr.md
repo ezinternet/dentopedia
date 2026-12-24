@@ -23,7 +23,7 @@ Systematic review of 11 general-healthcare studies (8 before–after, 2 CCTs, 1 
 
 8 of 26 measured outcomes improved significantly; strongest gains were in structured nurse-to-physician telephone hand-offs (unexpected deaths, readmissions, avoidable hospitalisations significantly reduced); 11 more outcomes improved descriptively but without statistical tests.
 
-Overall evidence quality is low (9/11 studies rated weak on EPHPP; no power calculations); MODERATE evidence grade overall — SBAR is a practical dental-team communication template but its safety payoff is still under-evidenced.
+Overall evidence quality is low (9/11 studies rated weak on EPHPP; no power calculations); the authors call the evidence quality low — SBAR is a practical dental-team communication template but its safety payoff is still under-evidenced.
 
 ## 세줄요약
 
@@ -31,7 +31,7 @@ Overall evidence quality is low (9/11 studies rated weak on EPHPP; no power calc
 
 26개 결과 중 8개가 유의하게 개선(간호사→의사 전화인계에서 가장 강; 예기치 못한 사망·재입원·예방 가능 입원 유의 감소)되었고, 11개는 기술적 개선(통계검정 없음).
 
-전반 연구 질이 낮고(11편 중 9편 EPHPP 약함, 검정력 계산 없음) 전체 근거 등급은 중등도 — SBAR는 치과팀 인계에 바로 적용 가능하나 환자안전 개선 효과는 아직 과소입증 상태.
+전반 연구 질이 낮고(11편 중 9편 EPHPP 약함, 검정력 계산 없음) 저자들은 근거 질이 낮다고 평가 — SBAR는 치과팀 인계에 바로 적용 가능하나 환자안전 개선 효과는 아직 과소입증 상태.
 
 ## Summary
 
@@ -41,7 +41,7 @@ SBAR (Situation, Background, Assessment, Recommendation) is a four-part structur
 
 Eleven studies (2006–2016) met inclusion: **8 before–after designs, 2 controlled clinical trials, 1 RCT**, across hospitals (7), nursing homes (3) and a rehabilitation centre (1). SBAR was deployed for three purposes: team communication in general, patient hand-offs (nurse-to-nurse or interprofessional), and structured nurse-to-physician telephone calls (anticoagulation management, patient deterioration).
 
-Across the 11 studies, **26 distinct patient outcomes** were measured: **8 significantly improved** (in 5 studies), **11 were described as improving without any statistical test** (4 before–after studies), **6 were unchanged**, and **1 study reported a descriptive increase** in adverse events (overall falls rose while fall severity fell — plausibly a reporting-awareness artefact). None showed a significant *reduction* in safety. The authors graded this as **MODERATE evidence** for improved patient safety, **strongest when SBAR structures communication over the phone**.
+Across the 11 studies, **26 distinct patient outcomes** were measured: **8 significantly improved** (in 5 studies), **11 were described as improving without any statistical test** (4 before–after studies), **6 were unchanged**, and **1 study reported a descriptive increase** in adverse events (overall falls rose while fall severity fell — plausibly a reporting-awareness artefact). None showed a significant *reduction* in safety. The authors found some evidence of benefit but called evidence quality low, **strongest when SBAR structures communication over the phone**.
 
 The evidence quality is the key caveat: only the single RCT (Field) was rated strong and one CCT (Randmaa) moderate; the remaining 9 studies were weak. No study performed a power calculation, roughly half the outcomes lacked any statistical test, and no study measured communication *process* measures — so the causal chain (SBAR -> better communication -> changed conduct -> better outcome) is asserted rather than demonstrated. The authors caution that unreflected adoption of a tool presumed to "solve" communication may paradoxically stall further improvement.
 
