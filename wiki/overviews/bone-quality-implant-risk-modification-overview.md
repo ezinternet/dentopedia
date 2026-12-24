@@ -191,7 +191,7 @@ The reason this is *not* a clinical recommendation must be stated as plainly as 
 Supporting papers added 2026-06-10 (determinant evidence across the four modification levers):
 
 - [[implants/isq/al-juboori-2024-cortical-thickness-implant-stability-sr]] — SR: thicker cortical bone → higher IT/ISQ (primary + secondary stability); confirms cortical-thickness-dominance thesis.
-- [[implants/isq/nkenke-2003-implant-stability-histomorphometry-cadaver-correlation]] — cadaver: primary stability correlates with CT bone mineral density + histomorphometry (mechanistic anchor).
+- [[implants/isq/nkenke-2003-implant-stability-histomorphometry-cadaver-correlation]] — cadaver: RFA correlated with oral-side cortical height and BIC, not with CT bone mineral density or BV/TV.
 - [[implants/isq/heimes-2023-macrogeometry-primary-stability-implants-narrative-review]] — narrative review: macro-design (diameter/taper/thread/surface) as the design lever.
 
 Supporting papers added 2026-07-10 (the pharmacologic lever and the aging axis):
