@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Clinical case series (2019) demonstrating a chairside customized healing abutment technique for immediate implants to preserve peri-implant soft tissue contours without provisional restorations.
+Clinical technique description with illustrative cases demonstrating chairside fabrication of customized healing abutments (CHA) using PEEK or PMMA blocks placed immediately after extraction and implant insertion.
 
-(incomplete)
+CHA replicating the natural tooth's critical and subcritical contour zones preserved soft tissue architecture from extraction to final prosthesis without provisional restorations or a second surgical stage.
 
-(incomplete)
+The technique is indicated when primary stability is insufficient for immediate loading, offering a staged protocol that maintains the soft-tissue "tunnel" established at extraction.
 
 ## 세줄요약
 
-즉시 임플란트 식립 후 임시 보철 없이 맞춤형 치유 지대주를 이용해 연조직 외형을 보존하는 간소화된 임상 기법을 소개한 케이스 시리즈 (2019).
+발치 후 즉시 PEEK/PMMA 맞춤형 치유 지대주(CHA)를 의장 제작·장착해 연조직 외형을 보존하는 술식을 증례와 함께 제시한 임상 기법 보고.
 
-(incomplete)
+천임계·초임계 외형대를 자연치 형태에 맞추면 임시치관이나 재개방 수술 없이 최종 보철까지 연조직 구조를 유지했다.
 
-(incomplete)
+1차 안정성이 즉시부하 요건에 미달할 때 사용하며, 총 내원 횟수를 줄이면서 연조직 형태를 보존하는 staged 프로토콜로 활용된다.
 
 ## 1. Document Information
 
