@@ -22,7 +22,7 @@ Mouse subcutaneous implantation study (3 groups: unmodified collagen, 40 wt% L-s
 
 40 wt% L-serine incorporation significantly slowed degradation (residual area 2.70 ± 1.45 mm² vs 0.37 ± 0.22 mm² for unmodified, p<0.05) without chemical crosslinking; Bio-Gide remained most persistent (5.64 mm²).
 
-L-serine provides a non-cytotoxic amino-acid-based approach to tuning collagen membrane resorption kinetics, but osteogenic efficacy and defect-specific performance remain to be validated in GBR bone models.
+L-serine provides a non-crosslinking amino-acid-based approach (cytotoxicity was not tested) to tuning collagen membrane resorption kinetics, but osteogenic efficacy and defect-specific performance remain to be validated in GBR bone models.
 
 ## 세줄요약
 
@@ -30,7 +30,7 @@ L-serine provides a non-cytotoxic amino-acid-based approach to tuning collagen m
 
 L-세린 40 wt% 첨가로 분해 유의하게 지연(잔존면적 2.70 vs 0.37 mm², p<0.05); 화학적 가교 없이 약 7배 지속시간 연장; Bio-Gide는 여전히 더 지속적(5.64 mm²).
 
-L-세린은 세포독성 없는 아미노산 기반 흡수 속도 조절법을 제시하나, 골재생(GBR) 모델에서 골유도 효능 검증은 미완.
+L-세린은 화학적 가교를 쓰지 않는 아미노산 기반 흡수 속도 조절법(세포독성은 시험하지 않음)을 제시하나, 골재생(GBR) 모델에서 골유도 효능 검증은 미완.
 
 ## Summary
 
