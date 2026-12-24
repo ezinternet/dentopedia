@@ -66,7 +66,7 @@ Adjacent overviews treat the *procedural* yes/no of these variables: [[overviews
 
 | Study | Type | n / scope | Axis | Core contribution |
 |---|---|---|---|---|
-| [[immediate-implant/gap-grafting/zaki-2021-bone-substitute-materials-immediate-implant-sr-ma]] | sr+ma | 20 RCT / 848 pt | gap (hard) | BSM: horizontal buccal resorption MD −0.52 mm, PES +1.49, failure NS, **complications RR 3.50**. |
+| [[immediate-implant/gap-grafting/zaki-2021-bone-substitute-materials-immediate-implant-sr-ma]] | sr+ma | 20 RCT / 848 pt | gap (hard) | BSM: horizontal buccal resorption MD −0.52 mm, PES +1.49, failure NS, **complications RR 3.50 (very low certainty)**. |
 | [[immediate-implant/gap-grafting/liu-2023-collagen-immediate-implant-soft-hard-tissue-sr-ma]] | sr+ma | 7 RCT / 205 pt | gap (hard) | Collagen + bone graft → better buccal thickness & esthetics vs graft alone; failure/soft-tissue NS. |
 | [[immediate-implant/gap-grafting/elsheikh-2023-prf-xenograft-alloplastic-immediate-implant]] | (gap fillers) | RCT | gap (hard) | Head-to-head PRF vs xenograft vs alloplast as gap fillers. |
 | [[immediate-implant/gap-grafting/sanz-2017-bone-graft-gap-immediate-implant-rct]] | rct | esthetic zone | gap (hard) | Gap grafting preserves buccal contour (anchor RCT). |
