@@ -17,19 +17,19 @@ text_filename: gijbels-2005-dosimetry-digital-panoramic-occupational-exposure.tx
 
 ## Three-line Summary
 
-In-vitro phantom study with 5 digital panoramic units: scatter dose at 1 m from unit was ≤0.60 μGy per exposure;
+In-vitro phantom dosimetry study measuring occupational scatter radiation at 1 m from 5 digital panoramic units at thyroid and gonadal levels in 5 positions around each unit.
 
-500 panoramics/year yields 5–40 μSv annual occupational organ dose to operator.
+Maximum scatter dose at 1 m was 0.60 μGy per exposure; extrapolating to 500 panoramics/year, annual operator organ dose was 5–15 μSv (thyroid) and 5–40 μSv (gonads); machine-to-machine organ doses ranged 0.04–0.53 μGy.
 
-(incomplete)
+Operator dose at ≥1 m is far below both the occupational limit (20 mSv/year) and the public dose limit (1 mSv/year), supporting that lead aprons are unnecessary for operators standing at distance during panoramic exposures [inference: the abstract itself does not discuss dose limits or aprons].
 
 ## 세줄요약
 
-디지털 파노라마 촬영 장비 5종의 팬텀 실험 (이온화실 이용) — 촬영실 외부 1 m 거리에서 산란선량 측정 (최대 0.60 μGy/촬영).
+5종 디지털 파노라마 장치를 대상으로 한 팬텀 직업 산란선량 실험 — 갑상선·생식선 높이에서 장치 주변 5개 위치 1 m 거리 측정.
 
-연간 500회 파노라마 촬영 기준으로 술자(비쌍안 자리)의 갑상선 선량 5–15 μSv, 생식선 선량 5–40 μSv의 추가 직업적 피폭.
+1 m 거리 최대 산란선량 0.60 μGy/촬영; 연간 500회 외삽 시 술자 갑상선 5–15 μSv, 생식선 5–40 μSv; 장치별 장기선량 0.04–0.53 μGy.
 
-장비 종류와 위치에 따라 산란선량 차이 0.04–0.53 μGy/촬영으로 가변적; 직원 방사선방호 기준 설정에 근거 제공.
+1 m 거리 술자 선량은 직업 한도 (20 mSv/년)와 공중 선량 한도 (1 mSv/년) 모두 훨씬 하회 — 파노라마 촬영 시 거리를 유지하는 술자에게 납 앞치마가 필요 없다고 볼 수 있음 [추론: 초록은 한도·앞치마를 다루지 않음].
 
 ## 1. Document Information
 
