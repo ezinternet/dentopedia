@@ -22,30 +22,30 @@ relations:
 
 ## Three-line Summary
 
-First network meta-analysis (52 studies, 23 RCTs) comparing five soft tissue phenotype modification techniques (CTG, ADM, CM bilaminar; APF±FGG/CTG/CM) around dental implants.
+Network meta-analysis (52 studies, 23 RCTs) comparing five soft tissue phenotype modification techniques (CTG, ADM, CM bilaminar; APF±FGG/CTG/CM) around dental implants.
 
-For mucosal thickness gain, CTG and ADM bilaminar are top-ranked; for keratinized mucosa width gain, APF+FGG is the only technique significantly superior to APF alone; both pathways improve probing depth, soft-tissue dehiscence, and plaque index.
+For mucosal thickness gain, CTG and ADM bilaminar are top-ranked; for keratinized mucosa width gain, APF+FGG is the only technique significantly superior to APF alone; keratinized-mucosa augmentation with APF was associated with reduced probing depth, soft-tissue dehiscence, and plaque index, whatever the grafting material.
 
 Clinicians should select the technique based on the primary phenotype goal (thickness vs. width); bilaminar CTG/CM additionally offers marginal bone-level protection.
 
 ## 세줄요약
 
-임플란트 주위 연조직 표현형 변형 기법 5가지를 비교한 최초의 네트워크 메타분석(SR+NMA, 52편, RCT 23편).
+임플란트 주위 연조직 표현형 변형 기법 5가지를 비교한 네트워크 메타분석(SR+NMA, 52편, RCT 23편).
 
-점막두께(MT) 증가는 CTG·ADM 이층술이 최상위 기법, 각화점막폭(KMW) 증가는 APF+FGG만이 APF 단독 대비 유의하게 우월; 두 경로 모두 탐침깊이·dehiscence·플라크지수를 개선.
+점막두께(MT) 증가는 CTG·ADM 이층술이 최상위 기법, 각화점막폭(KMW) 증가는 APF+FGG만이 APF 단독 대비 유의하게 우월; APF를 통한 각화점막폭 증대는 이식재와 무관하게 탐침깊이·dehiscence·플라크지수 감소와 연관.
 
 임상 목표(두께 vs 폭)에 따라 기법을 선택해야 하며, CTG·CM 이층술은 추가로 변연골 보호 효과도 있음.
 
 ## Summary
 
-Tavelli et al. (J Periodontol 2021) conducted the first network meta-analysis (NMA) comparing soft tissue augmentation techniques aimed at modifying the peri-implant soft tissue phenotype (PSP). PSP is defined as the composite of keratinized mucosa width (KMW), mucosal thickness (MT), and supracrestal tissue height (STH). Fifty-two studies were included in qualitative synthesis; 23 RCTs entered the NMA. The evidence was organized along two surgical pathways — bilaminar techniques (for MT) and apically positioned flap (APF) techniques (for KMW) — with separate networks for each. The study established a clear technique hierarchy: for MT gain, connective tissue graft (CTG) and acellular dermal matrix (ADM) bilaminar outperform collagen matrix (CM); for KMW gain, APF with free gingival graft (FGG) is the only technique to significantly exceed APF alone. Clinically, APF-based approaches reduced probing depth, soft tissue dehiscence, and plaque index regardless of the graft used, while bilaminar CTG or CM protected marginal bone levels.
+Tavelli et al. (J Periodontol 2021) conducted a network meta-analysis (NMA) comparing soft tissue augmentation techniques aimed at modifying the peri-implant soft tissue phenotype (PSP). PSP is defined as the composite of keratinized mucosa width (KMW), mucosal thickness (MT), and supracrestal tissue height (STH). Fifty-two studies were included in qualitative synthesis; 23 RCTs entered the NMA. The evidence was organized along two surgical pathways — bilaminar techniques (for MT) and apically positioned flap (APF) techniques (for KMW) — with separate networks for each. The study established a clear technique hierarchy: for MT gain, connective tissue graft (CTG) and acellular dermal matrix (ADM) bilaminar outperform collagen matrix (CM); for KMW gain, APF with free gingival graft (FGG) is the only technique to significantly exceed APF alone. Clinically, APF-based approaches reduced probing depth, soft tissue dehiscence, and plaque index regardless of the graft used, while bilaminar CTG or CM protected marginal bone levels.
 
 **Depth note**: The retrieved PDF is a Wiley Online Library HTML abstract print. Full NMA league tables, SUCRA ranking values, and supplementary forest plots (Tables S1–S8) are not extractable from the available file. All findings above are derived from the structured abstract and conclusions.
 
 ## Key Contributions
 
 - **Established PSP (Peri-implant Soft tissue Phenotype)** as a unified three-component construct (KMW + MT + STH), giving the field a common language
-- **First NMA on peri-implant soft tissue augmentation**: Enables indirect treatment comparisons across a network of 23 RCTs where head-to-head data do not exist
+- **NMA on peri-implant soft tissue augmentation**: Enables indirect treatment comparisons across a network of 23 RCTs where head-to-head data do not exist
 - **Pathway separation**: Bilaminar (MT-focused) vs APF (KMW-focused) as distinct clinical decision trees
 - **Quantified FGG's unique advantage**: FGG is the only add-on to APF that significantly increases KMW beyond APF alone — CTG, CM, and ADM added to APF do not provide incremental KMW benefit
 - **MBL protection via bilaminar CTG/CM**: Provides bone-level justification for connective tissue grafting even when soft tissue esthetics is not the primary concern
