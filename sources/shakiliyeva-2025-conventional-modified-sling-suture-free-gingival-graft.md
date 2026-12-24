@@ -15,19 +15,19 @@ Part of a focused collection on suture techniques & primary wound closure (this 
 
 ## Three-line Summary
 
-Three-month parallel-design RCT (60 enrolled, 52 completed;
+Three-month parallel-design RCT (60 enrolled, 52 completed; 4 groups × n=13) crossing two factors — suture technique (modified sling suture MSS vs conventional CS) and graft technique (gingival unit transfer GUT vs conventional graft CG) — in free gingival graft surgery for mandibular anterior Cairo RT2/RT3 recessions.
 
-4 groups of n=13): in free gingival graft surgery, graft technique mattered more than suture technique — gingival unit transfer (GUT) showed less graft shrinkage than conventional graft (CG) regardless of suture, while the modified sling suture (MSS) gave no advantage and GUT+conventional-suture had the largest keratinized-tissue-width gain.
+CG+MSS shrank significantly more than both GUT groups (other pairs not significant); keratinized-tissue-width gain was significantly higher with GUT+CS than GUT+MSS; the authors nonetheless conclude GUT shrinks less than CG regardless of suture.
 
-(incomplete)
+The paper's conclusions on the modified sling suture are mixed; limited by 3-month follow-up, single operator, and retrospective trial registration.
 
 ## 세줄요약
 
-3개월 평행설계 RCT (60명 등록, 52명 완료;
+하악 전치부 Cairo RT2/RT3 퇴축에서 봉합법(변형 슬링봉합 MSS 대 통상 봉합 CS)과 이식편 기법(치은단위이식 GUT 대 통상이식 CG)을 2×2 교차 비교한 3개월 평행 RCT(등록 60명, 완료 52명; 4군 각 n=13).
 
-4군 각 n=13): 유리치은이식술(FGG)에서 봉합법보다 이식편 기법이 더 중요했음 — 치은단위이식(GUT)이 봉합법과 무관하게 통상이식(CG)보다 이식편 수축이 적었고, 변형 슬링봉합(MSS)은 이점이 없었으며 GUT+통상봉합이 각화조직폭 증가가 가장 컸음.
+CG+MSS가 두 GUT군보다 유의하게 더 수축(다른 쌍은 비유의); 각화조직폭 증가는 GUT+CS가 GUT+MSS보다 유의하게 큼; 저자는 봉합과 무관하게 GUT가 덜 수축한다고 결론.
 
-(incomplete)
+MSS에 대한 저자 결론은 일관되지 않음; 3개월 추적·단일 술자·사후 등록의 한계 있음.
 
 ## 1. Document Information
 
