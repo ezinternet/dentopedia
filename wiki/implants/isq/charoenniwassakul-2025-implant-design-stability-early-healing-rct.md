@@ -17,19 +17,19 @@ tags: [implant-design, ISQ, RFA, stability-dip, early-healing, osseointegration,
 
 ## Three-line Summary
 
-Parallel-arm RCT (85 implants, 66 patients, Chulalongkorn University) comparing Straumann BLX (tapered) vs BL (cylindrical) SLActive implants with 8 time-point ISQ/IST measurements over 6 weeks.
+RCT (abstract only) of 85 implants in 66 patients comparing tapered (BLX, n=45) and cylindrical (BL, n=40) Straumann implants over 6 weeks of healing.
 
-BLX had significantly higher maximum insertion torque at placement (42.35 vs 30.63 N·cm, p<0.001), but cylindrical BL achieved higher ISQ and IST at 6 weeks (ISQ 75.21 vs 72.23, p=0.02); intermediate time points showed no significant differences between designs; a moderate ISQ–IST correlation was confirmed (r=0.56).
+BLX had higher insertion torque (42.35 vs 30.63 N·cm, p < 0.001), but at 6 weeks BL had higher ISQ (75.21 vs 72.23) and IST (79.69 vs 76.06; p = 0.02), with no differences earlier.
 
-Both designs maintained high stability throughout early healing and are suitable for early loading protocols — higher insertion torque for a tapered implant does not predict superior secondary biological stability at 6 weeks.
+Both designs stayed stable during early healing; higher insertion torque did not mean higher stability at 6 weeks, and the 3-point ISQ gap is of uncertain clinical importance [inference].
 
 ## 세줄요약
 
-평행군 RCT(임플란트 85개, 66명, 쭐라롱껀대학교): Straumann BLX(테이퍼형) vs BL(원통형) SLActive 임플란트를 8시점 ISQ/임플란트 안정성 검사(Implant Stability Test, IST)로 6주 비교하였다.
+66명의 임플란트 85개를 6주간 추적해 테이퍼형(BLX, n=45)과 원통형(BL, n=40) Straumann 임플란트를 비교한 RCT(초록 기반).
 
-BLX는 식립 시 최대 삽입 토크 유의하게 높았으나(42.35 vs 30.63 N·cm, p<0.001), 6주 최종 ISQ·IST는 원통형 BL이 더 높았고(ISQ 75.21 vs 72.23, p=0.02); 중간 시점 차이는 없었으며 ISQ–IST 중등도 상관(r=0.56) 확인.
+식립 토크는 BLX가 높았으나(42.35 vs 30.63 N·cm, p < 0.001), 6주에는 BL의 임플란트 안정성 지수(Implant Stability Quotient, ISQ; 75.21 vs 72.23)와 IST(79.69 vs 76.06)가 더 높았다(p = 0.02); 그 전 시점에는 차이가 없었다.
 
-두 디자인 모두 초기 치유 내내 높은 안정성을 유지해 조기 부하에 적합하며 — 테이퍼형의 높은 삽입 토크가 6주 시점의 더 나은 2차 안정성을 예측하지 않는다.
+두 디자인 모두 초기 치유 동안 안정적이었다; 높은 식립 토크가 6주의 더 높은 안정성을 뜻하지는 않았고, ISQ 3점 차이의 임상적 의미는 불확실하다 [추론].
 
 ## Summary
 
