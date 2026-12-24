@@ -16,19 +16,19 @@ NCCL 치료 의사결정("when/why/how")의 임상 표준 review. [[nccl/nascime
 
 ## Three-line Summary
 
-Narrative review (abstract only) concluding NCCL management hinges on understanding multifactorial etiology, that adhesive composite restoration is the "last" option indicated by progression/sensitivity/esthetics, and that performance is adhesive- and operator-dependent (not composite-type-dependent).
+Narrative clinical review (abstract only) on when, why and how to treat noncarious cervical lesions (NCCLs), which it treats as multifactorial and recommends diagnosing with a checklist.
 
-(incomplete)
+Monitoring or intervention depends on lesion progression and on threat to vitality, function and esthetics; an adhesive restoration is the last option, sometimes combined with root coverage surgery.
 
-(incomplete)
+Clinical performance depends mainly on the adhesive system and correct technique, not on composite type; yearly maintenance with margin repolishing can lengthen restoration life.
 
 ## 세줄요약
 
-NCCL 관리는 다인성 병인 이해가 핵심이고 접착 composite 수복은 진행·민감·심미가 있을 때의 "최후" 옵션이며, 성공은 composite 종류가 아니라 접착제와 술자에 좌우된다는 review(초록 기반).
+비우식성 치경부 병소(Noncarious Cervical Lesion, NCCL)를 언제·왜·어떻게 치료할지 다룬 서술적 임상 고찰(초록 기반)로, 병인을 다인자성으로 보고 점검표를 이용한 진단을 권한다.
 
-(incomplete)
+관찰할지 개입할지는 병소의 진행과 치수 생활력·기능·심미에 대한 위협으로 정한다; 접착 수복은 마지막 선택지이며 필요하면 치근피개술과 병행한다.
 
-(incomplete)
+임상 성적은 복합레진 종류보다 접착 시스템과 정확한 술식에 좌우되며, 매년 유지관리와 변연 재연마가 수복물 수명을 늘릴 수 있다.
 
 ## 1. Document Information
 - Int J Esthet Dent 2020;15(1):16-42. PMID 31994534. KU Leuven (Van Meerbeek group). Full text behind Quintessence paywall.
