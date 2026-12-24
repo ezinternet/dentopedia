@@ -25,7 +25,7 @@ In-vitro study comparing marginal fit and 1-week tea-stain color stability of th
 
 The dual-cure Luxatemp Solar had the worst marginal discrepancy (319 µm); Protemp Garant was the only material with clinically noticeable shade change (ΔE=4.33).
 
-SNAP matched auto-cure bis-acryls for both low marginal gap and color stability, showing acrylic provisionals are competitive on these two properties.
+SNAP matched auto-cure bis-acryls for both low marginal gap and color stability, showing the acrylic control was comparable to the auto-cure bis-acryls on these two properties.
 
 ## 세줄요약
 
@@ -33,14 +33,14 @@ In-vitro 연구 (J Prosthodont 2007, 군당 n=10): bis-acryl 3종(Protemp Garant
 
 이중중합 Luxatemp Solar가 변연오차 최대(319 µm), Protemp Garant만 임상적으로 인지되는 색변화(ΔE=4.33); SNAP은 자가중합 bis-acryl과 동등하게 낮은 변연오차·우수한 색안정성.
 
-임시 보철 재료 선택 시 acryl(SNAP)이 변연 적합도·색안정성에서 bis-acryl에 열등하지 않으나 경도에서 약점 있음 — 단기 임시 수복에 합리적 선택.
+임시 보철 재료 선택 시 acryl(SNAP)이 변연 적합·색안정성에서 자가중합 bis-acryl과 비슷했음(경도는 초록에서 평가하지 않음).
 
 > [!note] Abstract-only
 > 이 페이지는 PMC 전문이 없어 **초록 기반**으로 작성됨(full_text: false). Methodology·Results는 초록 수준 상세도까지만.
 
 ## Summary
 
-This laboratory study asked whether the traditional acrylic provisional **SNAP (Parkell, polyethyl methacrylate)** still holds up against newer bis-acryl composites on two clinically important properties — marginal adaptation and color stability. Provisional crowns and discs were made from four materials (SNAP control; auto-cure bis-acryls Protemp Garant and Integrity; dual-cure bis-acryl Luxatemp Solar), and marginal gaps were measured at four engraved reference points while color change was assessed after 1 week of cyclic tea immersion (ΔE). The headline is that the **acrylic control was not the weak link**: SNAP, Protemp Garant, and Integrity all showed similarly low marginal discrepancy, and SNAP was among the materials with no clinically detectable shade change. The two flagged weaknesses belonged to bis-acryls — the **dual-cure Luxatemp Solar fit worst (319 µm)** and **Protemp Garant stained noticeably (ΔE=4.33)**. For the wiki, this is the "SNAP product" evidence anchor, paired with the PMC-fulltext hardness study (Sokhal 2025) that covers the mechanical dimension SNAP tends to lose on.
+This laboratory study asked whether the traditional acrylic provisional **SNAP (Parkell, polyethyl methacrylate)** still holds up against newer bis-acryl composites on two clinically important properties — marginal adaptation and color stability. Provisional crowns and discs were made from four materials (SNAP control; auto-cure bis-acryls Protemp Garant and Integrity; dual-cure bis-acryl Luxatemp Solar), and marginal gaps were measured at four engraved reference points while color change was assessed after 1 week of cyclic tea immersion (ΔE). The headline is that the **acrylic control was not the weak link**: SNAP, Protemp Garant, and Integrity all showed similarly low marginal discrepancy, and SNAP was among the materials with no clinically detectable shade change. The two flagged weaknesses belonged to bis-acryls — the **dual-cure Luxatemp Solar fit worst (319 µm)** and **Protemp Garant stained noticeably (ΔE=4.33)**. For the wiki, this is the "SNAP product" evidence anchor, paired with the PMC-fulltext hardness study (Sokhal 2025) that covers the mechanical dimension (hardness) that this abstract did not test.
 
 ## Key Contributions
 
