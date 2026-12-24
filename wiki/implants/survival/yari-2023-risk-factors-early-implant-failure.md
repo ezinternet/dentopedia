@@ -26,7 +26,7 @@ Retrospective single-center cohort (1323 implants / 738 patients, 4-year span, 5
 
 The strongest predictors were immediate provisional prosthesis (OR 3.42, p=0.019), posterior maxilla (OR 2.96, p=0.006), type IV bone (OR 2.88, p=0.008), periodontal-extraction site (OR 2.53, p=0.004), previously augmented site (OR 2.24, p=0.014), and smoking (OR 1.84, p=0.031).
 
-Narrow-implant diameter showed a bivariate signal (OR 2.32, p=0.012) that vanished on multivariate adjustment — illustrating why single-factor risk estimates can mislead; abstract-only ingest limits full detail.
+Narrow-implant diameter was significant in bivariate analysis (p=0.012) but not after multivariate adjustment (OR 2.32, p=0.068) — illustrating why single-factor risk estimates can mislead; abstract-only ingest limits full detail.
 
 ## 세줄요약
 
@@ -34,7 +34,7 @@ Narrow-implant diameter showed a bivariate signal (OR 2.32, p=0.012) that vanish
 
 가장 강한 예측인자는 즉시 잠정보철(OR 3.42)·후방 상악(OR 2.96)·4형 골(OR 2.88)·치주원인 발치부위(OR 2.53)·기존 골증대 부위(OR 2.24)·흡연(OR 1.84).
 
-협소 직경 임플란트는 이변량에서 유의(OR 2.32, p=0.012)했으나 다변량에서 소실됨 — 단일 인자 위험 추정치의 과대해석을 경계해야 하며, 초록만 수집한 페이지로 세부 데이터 제한.
+협소 직경 임플란트는 이변량에서 유의(p=0.012)했으나 다변량에서는 비유의(OR 2.32, p=0.068) — 단일 인자 위험 추정치의 과대해석을 경계해야 하며, 초록만 수집한 페이지로 세부 데이터 제한.
 
 > Abstract-only ingest (Elsevier, not in PMC) — full text not retrieved; numbers from the PubMed abstract.
 
