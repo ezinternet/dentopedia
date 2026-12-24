@@ -196,7 +196,7 @@ ISQ와 삽입토크(IT)는 보완 지표(상관 r=0.44, I²>90%, Tisci 2026 SR+M
 ## Related Papers (added 2026-06-10)
 
 - [[implants/isq/cappare-2015-initial-bic-insertion-torque-depth-integral-in-vivo]] — in vivo: insertion torque/depth integral correlates with initial BIC (intra-op stability quantification).
-- [[implants/isq/nkenke-2003-implant-stability-histomorphometry-cadaver-correlation]] — cadaver: primary stability ↔ BMD + histomorphometry (foundational correlation).
+- [[implants/isq/nkenke-2003-implant-stability-histomorphometry-cadaver-correlation]] — cadaver: RFA ↔ oral-side cortical height and BIC; no correlation with CT bone mineral density or BV/TV.
 - [[implants/isq/al-juboori-2024-cortical-thickness-implant-stability-sr]] — SR: cortical thickness → higher IT/ISQ (primary + secondary stability).
 - [[implants/isq/rosas-diaz-2023-rfa-mapping-nanostructured-hydroxyapatite]] — prospective case series (n=21): weekly ISQ mapping for nano-HA surface implants over 20 weeks; dip weeks 2–3, recovery by week 8–10; surface-specific trajectory data for nano-HA (SIN-UNITITE).
 - [[implants/isq/fu-2023-implant-stability-marginal-bone-level-pilot]] — prospective pilot (n=156, 2 yr): bone density and IT dominate MBL prediction (r=0.826, 0.794); secondary ISQ negatively correlates with MBL (r=−0.581); secondary ISQ stabilizes after 6 months; primary ISQ has no independent MBL effect.
