@@ -15,19 +15,19 @@ Part of a focused collection on vertical ridge augmentation (VRA). This RCT isol
 
 ## Three-line Summary
 
-Non-inferiority RCT (n=30) of perforated Ti-reinforced d-PTFE mesh alone vs PTFE + collagen membrane (CM) for VRA: non-inferiority of PTFE-alone NOT demonstrated for absolute VBG (4.5 ± 2.1 vs 4.1 ± 2.7 mm), but outcomes were comparable (complication 6.7% both);
+Non-inferiority RCT (n=30) comparing perforated Ti-reinforced d-PTFE mesh alone vs PTFE + collagen membrane (CM) for VRA at 9-month mesh removal.
 
-PTFE+CM showed more type-1 pseudo-periosteum, suggesting CM helps prevent soft-tissue ingrowth.
+PTFE alone failed to demonstrate non-inferiority for absolute vertical bone gain (4.1±2.7 vs 4.5±2.1 mm, PTFE+CM); complication rate 6.7% in both groups; bone density comparable.
 
-(incomplete)
+PTFE+CM produced more type-1 pseudo-periosteum, suggesting the collagen membrane compensates for cell-occlusion loss from mesh perforations; current evidence does not support omitting the CM.
 
 ## 세줄요약
 
-비열등성 RCT (n=30): 천공형 Ti-보강 d-PTFE mesh 단독 vs PTFE+콜라겐막(CM) VRA 비교 — 절대 수직골증가(4.5±2.1 vs 4.1±2.7 mm)에서 PTFE 단독의 비열등성 입증 실패, 다만 합병증(양군 6.7%) 등은 유사.
+비열등성 RCT (n=30): 천공형 Ti-보강 d-PTFE mesh 단독 vs PTFE+콜라겐막(CM) — 9개월 후 VRA 결과 비교.
 
-PTFE+CM에서 type-1 가골막 비율 높아 CM이 연조직 침입 방지에 도움 시사.
+PTFE 단독의 절대 수직골증가 비열등성 입증 실패(4.1±2.7 vs 4.5±2.1 mm); 합병증률 양군 6.7%; 골밀도 동등.
 
-(incomplete)
+PTFE+CM에서 type-1 가골막 발생 더 많아 CM이 연조직 침입을 차단함을 시사 — 현 근거상 CM 생략 지지 불가.
 
 ## 1. Document Information
 
