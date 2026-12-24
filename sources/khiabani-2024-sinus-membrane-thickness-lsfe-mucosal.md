@@ -15,19 +15,19 @@ The current synthesis page [[wiki/overviews/sinus-lift-lateral-2026-synthesis]] 
 
 ## Three-line Summary
 
-Prospective controlled trial (n=40 sinuses, 20 per group) comparing preoperative SM thickness <5 mm vs >5 mm after lateral SFE: thickened mucosa resolves significantly (6.8 → 3.4 mm, p<.001) without rhinosinusitis, and is not a contraindication to LSFE.
+Prospective controlled clinical trial (n=40 patients, 40 unilateral sinuses; Group A <5 mm SMT, n=20; Group B >5–<10 mm SMT, n=20) evaluating sinus health and augmentation outcomes at 6 months after lateral sinus floor elevation (LSFE) with simultaneous implant placement.
 
-(incomplete)
+Thickened-membrane group (B) showed significant SMT reduction from 6.8 to 3.4 mm (p<.001); augmentation adequacy and perforation rates were equivalent between groups; neither group developed rhinosinusitis (0/40); Group B had significantly more intraoperative bleeding (p=.003) and resistance (p=.001).
 
-(incomplete)
+Thickened sinus mucosa up to <10 mm is not a contraindication to LSFE; thickened membranes were thinner at 6 months (before–after observation, not proof of a therapeutic effect).
 
 ## 세줄요약
 
-전향적 대조 임상시험 (n=40 상악동, 각 군 20예): 수술 전 상악동 점막 두께 (Sinus Membrane, SM) <5 mm 대 >5 mm 비교;
+전향적 대조 임상시험 (n=40명, 40개 편측 상악동: <5 mm군 20명, >5 mm–<10 mm군 20명): 측방 상악동저 거상술 (Lateral Sinus Floor Elevation, LSFE) 동시 임플란트 식립 후 6개월 추적.
 
-두꺼운 점막은 수술 후 6개월 유의하게 감소 (6.8→3.4 mm, p<.001)하고 비부비동염 (Rhinosinusitis) 없이 적절히 골증대되므로 측방 상악동저 거상술 (Lateral Sinus Floor Elevation, LSFE)의 금기증이 아님.
+두꺼운 점막군 상악동막 두께 (Sinus Membrane Thickness, SMT) 6.8→3.4 mm 유의 감소 (p<.001); 두 군 간 골증대 충분성·천공률 동등; 비부비동염 (Rhinosinusitis) 0/40; 두꺼운 점막군에서 출혈 (p=.003)·막 거상 저항 (p=.001) 유의하게 큼.
 
-(incomplete)
+술전 상악동 점막 두께 <10 mm는 LSFE 금기증이 아니며, 비후 점막은 6개월 후 얇아졌으나 전후 관찰이므로 치료 효과의 증명은 아님.
 
 ## 1. Document Information
 
@@ -42,7 +42,7 @@ Prospective controlled trial (n=40 sinuses, 20 per group) comparing preoperative
 
 ## 2. Key Contributions
 
-- Provides the first prospective controlled data on whether thickened sinus mucosa (>5 mm) contraindicates LSFE.
+- Provides prospective controlled data on whether thickened sinus mucosa (>5 mm) contraindicates LSFE.
 - Demonstrates that Group B (>5 mm SMT) undergoes significant, clinically favorable SM thickness reduction post-LSFE (6.8 → 3.4 mm, p<.001) — not pathological persistence.
 - Establishes that augmentation adequacy (bone height and length) and membrane perforation rates are statistically similar between thin (<5 mm) and thickened (>5 mm) mucosal groups.
 - Confirms zero rhinosinusitis incidence in both groups at 6 months, challenging the historical contraindication argument.
