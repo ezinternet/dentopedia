@@ -23,7 +23,7 @@ relations:
 
 Narrative conceptual primer (Community Dent Health 2019) applying economic theory to oral health and dental care delivery — no empirical dataset; abstract-only ingest — covering six domains: economic determinants of oral health, demand under asymmetric information, market failure (efficiency and equity), economic evaluation under resource constraints, behavioral demand and supplier-induced provision, and dental workforce planning.
 
-Asymmetric information between patient and provider gives the provider an agency role and creates scope for supplier-induced demand; market failure in oral health care undermines both efficiency (resources not reaching highest-value care) and equity (utilization driven by ability to pay rather than need); economic evaluation allocates constrained resources to maximize oral health gains.
+The abstract names demand under asymmetric information between patient and provider; market failure in oral health care undermines both efficiency (resources not reaching highest-value care) and equity (utilization driven by ability to pay rather than need); economic evaluation allocates constrained resources to maximize oral health gains.
 
 This primer provides the theoretical scaffolding for interpreting empirical practice-management studies (utilization, cost-sharing, workforce regulation) as concrete instances of the demand/supply, market-failure, and workforce-planning concepts it frames.
 
@@ -31,7 +31,7 @@ This primer provides the theoretical scaffolding for interpreting empirical prac
 
 서술적 개념 입문서 (Community Dent Health 2019): 경제학 이론을 구강건강과 치과 진료전달에 적용 — 실증 데이터 없음, 초록만 수집 — 6개 영역 (구강건강의 경제적 결정요인·정보 비대칭 하 수요·시장실패[효율·형평]·자원 제약 하 경제성평가·행동경제학적 수요/공급자 유발 수요·치과 인력 계획).
 
-환자-공급자 간 정보 비대칭(Asymmetric Information)이 의사대리인(agency) 역할을 만들어 공급자 유발 수요(Supplier-Induced Demand) 여지 발생; 구강건강 의료시장 실패 → 효율(고가치 진료 미배분)·형평(지불 능력 기반 이용) 훼손; 경제성 평가가 제한 자원 배분의 방법론.
+환자-공급자 간 정보 비대칭(Asymmetric Information)이 하의 수요를 다루며; 구강건강 의료시장 실패 → 효율(고가치 진료 미배분)·형평(지불 능력 기반 이용) 훼손; 경제성 평가가 제한 자원 배분의 방법론.
 
 이 입문서는 치과경영 실증 연구(이용률·비용분담·인력 규제)를 해석하는 이론적 틀 — 실증 연구들은 이 primer의 수요/공급·시장실패·인력계획 개념의 구체적 사례.
 
@@ -47,7 +47,7 @@ This conceptual primer sets out the principles of economics and applies them to 
 - **Demand and asymmetric information.** Demand for oral health care is examined with particular reference to **asymmetric information** between patient and provider: the patient cannot fully judge the need for or quality of care, so the provider acts as an agent and shapes demand.
 - **Market failure → efficiency and equity.** The paper explains why (oral) health-care markets fail and the implications for **efficiency** (resources not reaching highest-value care) and **equity** (utilisation driven by ability to pay rather than need).
 - **Economic evaluation under resource constraints.** Economic evaluation (e.g., cost-effectiveness analysis) is positioned as the method for allocating constrained resources to maximise oral health gains.
-- **Behavioural aspects & supplier-induced demand.** Both patients' demand for and dental professionals' provision of services have behavioural dimensions; provider agency under asymmetric information creates scope for **supplier-induced demand**.
+- The abstract discusses demand for dental care with particular reference to **asymmetric information** between patient and provider.
 - **Workforce planning.** Outlines methods for planning the dental workforce in ways that reflect system goals rather than supply inertia.
 
 ## Methodology
@@ -58,7 +58,7 @@ Narrative review / conceptual primer. No empirical dataset; the paper organises 
 
 Not applicable — conceptual primer, no quantitative results (abstract-only — full text not retrieved). Conceptual takeaways:
 
-- Demand for dental care is distorted by asymmetric information, giving providers an agency role and creating scope for supplier-induced demand.
+- The abstract discusses demand for dental care with particular reference to asymmetric information between patient and provider.
 - Market failure in oral health care undermines both efficiency and equity.
 - Economic evaluation is the mechanism for choosing among interventions when resources are constrained.
 - Workforce planning should be derived from system goals (need/demand), not supply.
