@@ -26,19 +26,19 @@ relations:
 
 ## Three-line Summary
 
-Single-center prospective cohort (Pisa, n=49 DOAC patients, 136 extractions; 33/49 suspended pre-op mean 28.5 h, 16/49 continued) with 1-week post-operative follow-up.
+Single-center prospective cohort (49 patients on direct oral anticoagulants, DOACs) followed for 1 week after tooth extraction; 33 patients had stopped the drug before surgery (mean 28.48 h) and the rest continued.
 
-Bleeding peaked at 46.9% on post-op day 1 but all episodes were mild and controlled by local measures (gauze ± tranexamic acid); DOAC suspension did not reduce post-operative bleeding at any timepoint; >3 teeth, flap elevation, and osteotomy were the significant procedural drivers.
+Post-operative bleeding peaked on day 1 (23 patients, 46.9%); stopping the DOAC made no significant difference, while flap elevation was associated with more bleeding.
 
-For routine extractions, non-interruption of DOAC plus local hemostasis is supported; rivaroxaban carries higher bleeding frequency and dabigatran the lowest, suggesting drug selection may matter for complex cases.
+The data do not show a bleeding benefit from stopping DOACs before extraction, but the sample was small, stopping was not randomized and timing varied, so decisions stay individual and involve the prescriber [inference].
 
 ## 세줄요약
 
-단일기관 전향 코호트(피사, DOAC 49명·136개 발치; 33/49 술전 평균 28.5시간 중단, 16/49 지속), 술후 1주 추적.
+직접 경구 항응고제(Direct Oral Anticoagulant, DOAC) 복용자 49명을 발치 후 1주간 추적한 단일기관 전향적 코호트; 33명은 수술 전에 약을 중단했고(평균 28.48시간) 나머지는 계속 복용했다.
 
-술후 1일째 출혈률 46.9%로 최고였으나 전부 경미·국소지혈(거즈±트라넥삼산)으로 조절; DOAC 중단은 어떤 시점에서도 술후 출혈을 줄이지 못했으며, 3개 초과 발치·판막거상·골삭제가 유의한 출혈 인자.
+술후 출혈은 1일째 가장 많았다(23명, 46.9%); DOAC 중단 여부에 따른 유의차는 없었고 판막 거상은 더 많은 출혈과 관련됐다.
 
-루틴 발치에서 DOAC 비중단+국소 지혈 전략 지지; 리바록사반은 출혈 빈도 가장 높고 다비가트란 가장 낮아, 복잡한 케이스에서 약제 선택이 중요할 수 있음.
+발치 전 DOAC 중단이 출혈을 줄인다는 근거는 나오지 않았다; 다만 표본이 작고 중단이 무작위 배정이 아니며 시점도 제각각이라, 처방의와 상의해 개별적으로 결정해야 한다 [추론].
 
 ## Summary
 
