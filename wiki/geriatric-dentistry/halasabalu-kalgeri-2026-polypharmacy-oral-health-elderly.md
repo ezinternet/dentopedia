@@ -22,7 +22,7 @@ relations:
 
 ## Three-line Summary
 
-Narrative review (PubMed/Scopus/Web of Science, January 2013–March 2024) synthesizing evidence on polypharmacy (≥5 medications; global prevalence 30–44% in older adults, rising to 44.1% in those ≥65 years) and its oral health consequences in geriatric patients, covering 10 major drug classes.
+Narrative review (PubMed/Scopus/Web of Science, January 2013–March 2024) synthesizing evidence on polypharmacy (≥5 medications; prevalence reaching 44.1% in adults ≥65 in the US data the review cites) and its oral health consequences in geriatric patients, covering 10 major drug classes.
 
 Polypharmacy drives xerostomia/hyposalivation and dysgeusia through distinct class-specific mechanisms (anticholinergics: M3-receptor blockade; β-blockers: Na-K-2Cl cotransporter inhibition; thiazides: carbonic anhydrase inhibition); 38.5% xerostomia prevalence in older special-care dentistry cohorts with a dose-dependent relationship to medication count.
 
@@ -30,7 +30,7 @@ Management should prioritize medication review and deprescribing over prescribin
 
 ## 세줄요약
 
-노인에서 다약제복용(Polypharmacy, 5종 이상; 전 세계 유병률 30–44%, 65세 이상 44.1%)의 구강건강 영향을 정리한 내러티브 리뷰(PubMed/Scopus/Web of Science, 2013년 1월–2024년 3월; 10개 주요 약물군 포괄).
+노인에서 다약제복용(Polypharmacy, 5종 이상; 인용된 미국 자료에서 65세 이상 유병률 44.1%)의 구강건강 영향을 정리한 내러티브 리뷰(PubMed/Scopus/Web of Science, 2013년 1월–2024년 3월; 10개 주요 약물군 포괄).
 
 다약제복용이 약물군별 고유 기전(항콜린제: M3 수용체 차단; 베타차단제: Na-K-2Cl 공동수송체 억제; 티아지드: 탄산탈수효소 억제 등)으로 침분비저하(Hyposalivation)·구강건조증(Xerostomia)·미각이상(Dysgeusia)을 유발; 노인 특수치과 코호트에서 구강건조증 유병률 38.5%, 처방 약물 수와 용량-반응 관계.
 
@@ -38,7 +38,7 @@ Management should prioritize medication review and deprescribing over prescribin
 
 ## Summary
 
-According to PubMed ([DOI 10.3389/fdmed.2026.1758771](https://doi.org/10.3389/fdmed.2026.1758771)), this narrative review synthesizes contemporary evidence (2013–2024 literature search) on how polypharmacy — defined as concurrent use of ≥5 medications, affecting 30–44% of older adults globally — drives oral health deterioration in geriatric patients, with a specific focus on xerostomia and its co-occurring dysgeusia. The review maps ten major drug classes (anticholinergics, ACE inhibitors, β-blockers, calcium channel blockers, tricyclic antidepressants, SSRIs, antipsychotics, antiepileptics, immunosuppressants, NSAIDs, bisphosphonates) to specific oral manifestations and their distinct underlying pharmacological mechanisms in aging tissue, explaining why xerostomia and taste disturbance frequently co-occur with polypharmacy rather than being separately caused. A central clinical recommendation is that management of drug-induced xerostomia should prioritize medication review and deprescribing over pharmacological escalation — the review explicitly cautions against routine use of systemic sialogogues (pilocarpine, cevimeline) in this population, since their evidence base is largely restricted to post-irradiation hyposalivation and Sjögren's syndrome where residual glandular function exists; non-pharmacological measures (saliva substitutes, sugar-free gum, hydration) are favored as first-line given their safety profile in frail elders already burdened by multiple drugs.
+According to PubMed ([DOI 10.3389/fdmed.2026.1758771](https://doi.org/10.3389/fdmed.2026.1758771)), this narrative review synthesizes contemporary evidence (2013–2024 literature search) on how polypharmacy — defined as concurrent use of ≥5 medications, reaching 44.1% of adults ≥65 in the US data it cites — drives oral health deterioration in geriatric patients, with a specific focus on xerostomia and its co-occurring dysgeusia. The review maps ten major drug classes (anticholinergics, ACE inhibitors, β-blockers, calcium channel blockers, tricyclic antidepressants, SSRIs, antipsychotics, antiepileptics, immunosuppressants, NSAIDs, bisphosphonates) to specific oral manifestations and their distinct underlying pharmacological mechanisms in aging tissue, explaining why xerostomia and taste disturbance frequently co-occur with polypharmacy rather than being separately caused. A central clinical recommendation is that management of drug-induced xerostomia should prioritize medication review and deprescribing over pharmacological escalation — the review explicitly cautions against routine use of systemic sialogogues (pilocarpine, cevimeline) in this population, since their evidence base is largely restricted to post-irradiation hyposalivation and Sjögren's syndrome where residual glandular function exists; non-pharmacological measures (saliva substitutes, sugar-free gum, hydration) are favored as first-line given their safety profile in frail elders already burdened by multiple drugs.
 
 Clinically, this reframes xerostomia/dysgeusia in polypharmacy patients as a drug-review problem first, not a sialogogue-prescribing problem, and positions dentists as frontline detectors who should trigger physician/pharmacist medication review rather than independently escalating pharmacotherapy.
 
