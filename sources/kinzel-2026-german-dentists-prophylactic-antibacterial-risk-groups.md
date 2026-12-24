@@ -19,19 +19,19 @@ text_filename: kinzel-2026-german-dentists-prophylactic-antibacterial-risk-group
 
 ## Three-line Summary
 
-Cross-sectional online survey of 537 German dentists (from 1070 participants, ~0.5% of the profession): prophylactic antibacterial-drug (ABD) use is generally restrained but highly inconsistent — a positive trend only in endocarditis-risk and immunosuppression/organ-transplant groups, a negative trend to negative consensus in diabetes and joint-replacement groups;
+Cross-sectional online survey of 537 German dentists (~0.5% of ~101,344 registered) across four medical risk groups (endocarditis risk, joint replacement, diabetes, immunosuppression/organ transplant) using a 6-level frequency scale, Oct 2023–Mar 2024.
 
-amoxicillin is the overwhelming first-line and clindamycin the second-line drug across all four groups.
+Prophylactic antibacterial prescribing is restrained but highly inconsistent: positive trends only for endocarditis-risk and immunosuppression/transplant groups; negative trends to negative consensus for diabetes and joint replacement; the only positive consensus was prosthetic heart valves (72% always prescribe); amoxicillin first-line and clindamycin second-line across all groups.
 
-(incomplete)
+Guidelines are regularly deviated from in practice — almost three-quarters of respondents felt confident despite heterogeneous behavior, and procedures lacking specific guidelines invite precautionary over-administration, highlighting the need for RCT-based guidance.
 
 ## 세줄요약
 
-독일 치과의사 537명 대상 횡단 온라인 설문: 예방적 항균제 (ABD) 처방은 전반적으로 절제돼 있으나 매우 불일치 — 심내막염 위험군·면역억제/장기이식군에서만 양성 trend, 당뇨·관절치환군에서는 음성 trend~음성 consensus였고, 네 군 모두 1차약 아목시실린·2차약 클린다마이신이 압도적이었다.
+독일 치과의사 537명 횡단 온라인 설문(4개 위험군: 심내막염·관절치환·당뇨·면역억제/장기이식; 2023년 10월~2024년 3월): 예방적 항균제(Antibacterial Drug, ABD) 처방은 전반적으로 절제돼 있으나 군간 불일치 뚜렷.
 
-(incomplete)
+심내막염 위험군·면역억제/장기이식군에서만 양성 trend, 당뇨·관절치환군에서는 음성 trend~음성 consensus; 유일한 양성 consensus는 인공판막군(72% 항상 처방); 1차약 아목시실린·2차약 클린다마이신으로 4개 군 모두 동일.
 
-(incomplete)
+가이드라인 준수 편차가 크고 처방 지침이 없는 시술에서 예방적 과처방이 발생 — RCT 기반 지침의 필요성을 독일·이탈리아·스위스·사우디 설문과 일관되게 시사.
 
 ## 1. Document Information
 
@@ -68,7 +68,7 @@ According to PubMed, this summary is based on Kinzel & Seifert, *Int J Dent* 202
 - **Diabetes** (Table 4): most negative-consensus questions of any group. Negative consensus against ABD in type 1 and type 2 DM, oral-mucosa inflammation, mucosal/gingival injury, local anesthetic (Never 84%), PA probing, suture removal. Negative trend for poorly-controlled DM, extraction, periodontal, trauma. Only German guideline (DGZMK + German Diabetes Society) recommends ABD at **implantation** — survey's ambiguous approach deviates.
 - **Immunosuppression / organ transplant** (Table 5): highest compliance after endocarditis. Positive trend for immunosuppressive disease (42/14), immunosuppressive meds (37/16), post-transplant (51/12), and for bone procedures (43/11), extraction (52/12), implantation (46/6). DGZMK S2k guideline recommends ABD before dentoalveolar procedures (single 2 g amoxicillin; 2nd choice 0.6 g clindamycin); not followed for periodontal procedures or trauma.
 - **Drug choice**: amoxicillin first-line, clindamycin second-line in **all four groups** — consistent with guidelines (clindamycin reserved for penicillin allergy).
-- **Confidence**: ~75% feel confident using prophylactic ABD despite heterogeneous behavior (authors note an "anecdotal-evidence trap").
+- **Confidence**: almost three-quarters feel confident using prophylactic ABD despite heterogeneous behavior (authors note an "anecdotal-evidence trap").
 
 ## 5. Limitations and Future Work
 
