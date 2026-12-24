@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Systematic review (17 studies, ≥3-year follow-up) — rough/modified implant surfaces carried higher peri-implantitis recurrence and implant loss after surgical treatment than smooth surfaces;
+Systematic review (17 clinical studies, ≥3-year follow-up) examining whether implant surface characteristics influence long-term outcomes after surgical peri-implantitis treatment, stratified by surface type and surgical approach.
 
-reconstructive approaches did better, but certainty is low.
+Rough/modified surfaces were associated with higher recurrence rates and implant loss compared with smooth/machined surfaces; reconstructive approaches using bone grafts and membranes outperformed non-reconstructive debridement regardless of surface type.
 
-(incomplete)
+The clinical implication is that surface roughness — beneficial for osseointegration — becomes a liability once peri-implantitis is established; the certainty of evidence is low due to heterogeneity, small samples, and crude surface classification.
 
 ## 세줄요약
 
-체계적고찰 (17편, 추적 ≥3년) — 임플란트 표면 특성이 수술적 주위염 (Peri-implantitis) 치료 후 장기 예후에 미치는 영향을 평가.
+수술적 임플란트주위염 치료 후 장기 예후에 임플란트 표면 특성이 미치는 영향을 표면 유형·술식별로 층화 분석한 체계적 문헌고찰(17편, 추적 ≥3년).
 
-거친/개질된 표면이 매끈한 표면보다 임플란트주위염 재발 및 임플란트 상실 위험이 높음.
+거친/변형 표면은 매끈한/기계가공 표면보다 재발률과 임플란트 소실이 높았으며, 골이식 및 차폐막을 사용한 재건적 술식은 표면 유형에 관계없이 비재건적 변연부 청소보다 유리한 결과를 보였다.
 
-재건술식 (골이식+차단막)이 비재건술식보다 유리하나, 근거확실성은 낮음.
+표면 거칠기는 골유착(Osseointegration)에 유리하지만 임플란트주위염 발생 후에는 취약 요인이 됨을 시사하며, 이질성·소표본·조잡한 표면 분류로 인해 근거확실성(GRADE)은 낮다.
 
 ## 1. Document Information
 - Frontiers in Dental Medicine 2025;6:1661369. University of Geneva / Malmö / Bern. Open access.
