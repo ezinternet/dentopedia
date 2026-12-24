@@ -26,7 +26,7 @@ Cross-sectional double-blind study (n=24, DC/TMD-diagnosed chronic unilateral TM
 
 Habitual chewing side matched the TMD-painful side in 15/17 participants (Kappa=0.767, risk estimate 4.5); affected side had steeper CP (50.5° vs 45.5°, P=0.002) and flatter LG (38.0° vs 47.5°, P<0.001); LG was flatter on the affected side in 100% of participants.
 
-By restricting to untreated natural occlusion, the study removes the occlusal-therapy confounder and implicates a self-reinforcing loop (flatter LG → preferential ipsilateral chewing → TMJ overload → CP remodeling); neither CP nor LG recording has sensitivity/specificity to screen for TMD individually.
+By restricting to untreated natural occlusion, the study removes the occlusal-therapy confounder and suggests a possible loop [inference] (flatter LG → preferential ipsilateral chewing → TMJ overload → CP remodeling); the discussion states neither recording showed sensitivity or specificity to detect TMD.
 
 ## 세줄요약
 
@@ -34,7 +34,7 @@ By restricting to untreated natural occlusion, the study removes the occlusal-th
 
 습관저작측이 통증측과 일치(17명 중 15명, Kappa=0.767, 위험 추정치 4.5); 통증측에서 CP 더 가파름(50.5° vs 45.5°, P=0.002), LG 더 평탄(38.0° vs 47.5°, P<0.001); 전원에서 통증측 LG 더 평탄.
 
-교합치료 미수행 표본으로 교란 요인을 제거하고 "평탄 LG → 편측저작 → TMJ 과부하 → CP 리모델링" 자기강화 순환을 시사; CP·LG 기록 자체는 TMD 진단의 단독 감도·특이도 없음.
+교합치료 미수행 표본으로 교란 요인을 제거하고 "평탄 LG → 편측저작 → TMJ 과부하 → CP 리모델링" 자기강화 순환 가능성을 시사 [추론]; CP·LG 기록 자체는 TMD 진단의 단독 감도·특이도 없음.
 
 ## Summary
 
@@ -45,7 +45,7 @@ In patients with chronic, substantial, **unilateral** TMD pain and **clinically 
 - Confirms, in an untreated-occlusion sample, that the **habitual chewing side = TMD-painful side** (Kappa=0.767, risk estimate 4.5).
 - Quantifies sided remodeling: **CP steeper** on the affected side, **LG flatter** on the affected side (flatter in 100% of participants).
 - Introduces **asymmetry indexes (AiCP, AiLG)** and a combined equation that discriminate the affected side and predict the habitual chewing side.
-- Removes the occlusal-therapy confounder that has muddied prior occlusion–TMD studies, strengthening the case for peripheral biodynamic etiology of chronic unilateral TMD.
+- Excludes prior occlusal therapy as a confounder; the cross-sectional design cannot establish causality.
 
 ## Methodology
 
