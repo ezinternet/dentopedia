@@ -20,19 +20,19 @@ Foundational dental health-economics primer anchoring the practice-management th
 
 ## Three-line Summary
 
-Narrative review/primer (Community Dent Health 2019) introducing health-economics principles for oral health: economic determinants, demand under provider–patient asymmetric information, market failure and its efficiency/equity implications, economic evaluation under resource constraints, behavioural aspects of demand and supplier-induced provision, and dental workforce planning.
+Narrative conceptual primer (Community Dent Health 2019) applying economic theory to oral health and dental care delivery — no empirical dataset; abstract-only ingest — covering six domains: economic determinants of oral health, demand under asymmetric information, market failure (efficiency and equity), economic evaluation under resource constraints, behavioral demand and supplier-induced provision, and dental workforce planning.
 
-(incomplete)
+The abstract names demand under asymmetric information between patient and provider; market failure in oral health care undermines both efficiency (resources not reaching highest-value care) and equity (utilization driven by ability to pay rather than need); economic evaluation allocates constrained resources to maximize oral health gains.
 
-(incomplete)
+This primer provides the theoretical scaffolding for interpreting empirical practice-management studies (utilization, cost-sharing, workforce regulation) as concrete instances of the demand/supply, market-failure, and workforce-planning concepts it frames.
 
 ## 세줄요약
 
-치과 보건경제학 개론(narrative review, 2019): 구강건강의 경제적 결정요인, 정보 비대칭(asymmetric information) 하의 의료 수요, 시장 실패(market failure)와 효율·형평 함의, 자원 제약 하 경제성 평가, 수요·공급(공급자 유발 수요 포함)의 행동경제학적 측면, 치과 인력 계획(workforce planning)을 개괄.
+서술적 개념 입문서 (Community Dent Health 2019): 경제학 이론을 구강건강과 치과 진료전달에 적용 — 실증 데이터 없음, 초록만 수집 — 6개 영역 (구강건강의 경제적 결정요인·정보 비대칭 하 수요·시장실패[효율·형평]·자원 제약 하 경제성평가·행동경제학적 수요/공급자 유발 수요·치과 인력 계획).
 
-(incomplete)
+환자-공급자 간 정보 비대칭(Asymmetric Information)이 하의 수요를 다루며; 구강건강 의료시장 실패 → 효율(고가치 진료 미배분)·형평(지불 능력 기반 이용) 훼손; 경제성 평가가 제한 자원 배분의 방법론.
 
-(incomplete)
+이 입문서는 치과경영 실증 연구(이용률·비용분담·인력 규제)를 해석하는 이론적 틀 — 실증 연구들은 이 primer의 수요/공급·시장실패·인력계획 개념의 구체적 사례.
 
 ## 1. Document Information
 
@@ -53,7 +53,7 @@ Narrative review/primer (Community Dent Health 2019) introducing health-economic
 - Centers the **demand for oral health care** on **asymmetric information** between patient and provider — the patient cannot fully judge the need for or quality of care, so the provider's advice shapes demand.
 - Explains **market failure** in (oral) health care and its consequences for **efficiency and equity**.
 - Positions **economic evaluation** as the tool for allocating constrained resources to maximise oral health gains.
-- Highlights the **behavioural** dimension of both patients' demand and dental professionals' provision of services (i.e., supplier-induced demand).
+- Highlights the **behavioural** dimension of both patients' demand and dental professionals' provision of services (the abstract does not use the term supplier-induced demand).
 - Outlines **dental workforce planning** methods aligned with system goals.
 
 ## 3. Methodology and Architecture
@@ -64,7 +64,7 @@ Conceptual/narrative review. No empirical dataset; the paper organizes establish
 
 Not applicable — conceptual primer, no quantitative results. (abstract-only — full text not retrieved.) Key conceptual takeaways:
 
-- Demand for dental care is distorted by **asymmetric information**, giving providers an agency role and creating scope for **supplier-induced demand**.
+- The abstract discusses demand for dental care with particular reference to **asymmetric information** between patient and provider.
 - **Market failure** in oral health care undermines both efficiency (resources not allocated to highest-value care) and equity (access/utilisation skewed by ability to pay rather than need).
 - **Economic evaluation** is the mechanism for choosing among interventions when resources are constrained.
 - **Workforce planning** should be derived from system goals (need/demand) rather than supply inertia.
