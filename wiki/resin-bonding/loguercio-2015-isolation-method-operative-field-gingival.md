@@ -22,7 +22,7 @@ Examiner-blind split-mouth RCT (Oper Dent 2015; 30 patients, 60 NCCL restoration
 
 Rubber dam and cotton roll/retraction cord isolation showed no significant difference in restoration retention (73% vs 73% at 18 months), gingival damage, patient preference (RD 54% vs CR/RC 46%, P=0.86), or chairside time (20.8 vs 21.2 min, P=0.77) at any timepoint.
 
-Cotton roll/retraction cord is a valid alternative to rubber dam for NCCL adhesive restorations when performed by experienced operators; the low 18-month overall retention rate (73%) in this study reflects the one-step adhesive chemistry rather than the isolation method.
+Cotton roll/retraction cord is a valid alternative to rubber dam for NCCL adhesive restorations when performed by experienced operators; the low 18-month overall retention rate (73%) in this study was attributed by the authors to the one-step adhesive tested rather than to the isolation method.
 
 ## 세줄요약
 
@@ -30,7 +30,7 @@ Examiner-blind 분할 구강 RCT(Oper Dent 2015; 환자 30명, 비우식성 치�
 
 러버댐과 코튼롤/견인사 간 수복물 유지율(18개월 73% vs 73%), 치은 손상, 환자 선호도(RD 54% vs CR/RC 46%, P=0.86), 시술 시간(20.8 vs 21.2분, P=0.77) 모두 어느 시점에서도 유의한 차이 없음.
 
-경험 있는 술자가 시행할 경우 코튼롤/견인사는 NCCL 수복의 러버댐 대안으로 유효하며; 이 연구의 낮은 18개월 전체 유지율(73%)은 격리법이 아닌 1단계 접착제의 특성에 기인한다.
+경험 있는 술자가 시행할 경우 코튼롤/견인사는 NCCL 수복의 러버댐 대안으로 유효하며; 저자들은 낮은 18개월 유지율(73%)을 격리법이 아니라 사용한 1단계 접착제 탓으로 해석했다.
 
 ## Summary
 
