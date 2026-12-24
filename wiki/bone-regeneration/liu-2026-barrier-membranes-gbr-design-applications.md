@@ -18,19 +18,19 @@ relations:
 
 ## Three-line Summary
 
-Narrative review (Westlake University / Tianjin Medical University, Bioactive Materials 2026) reframing GBR barrier membranes as "programmable interfaces" against a clinical backdrop of ~26% pooled complication rate and up to 50% ridge width loss within 12 months post-extraction.
+Narrative review proposing that guided bone regeneration (GBR) membranes be designed as programmable interfaces, against a reported complication rate of about 26% and ridge width loss of up to 50% within 12 months of extraction.
 
-Four next-generation material families (polymer composites, biodegradable Mg/Zn alloys, MXene-based systems, citrate polymers) and four structural architectures (bilayer, Janus, gradient, 4D-printed) are synthesized using a three-lens framework: osteoimmune biology, stimuli-responsive materials, and translational bottlenecks.
+It covers four material families (polymer composites, biodegradable Mg/Zn alloys, MXene-based systems, citrate-based polymers) and four structures (bilayer, Janus, gradient, 4D-printed), including their effect on macrophage M1-to-M2 polarization.
 
-Macrophage M1→M2 polarization is established as the central immunological design target; six open mechanistic questions and a near-term agenda integrating AI/ML and microfluidics are outlined, but no clinical data are presented.
+It is a design and research agenda with six open mechanistic questions, not a comparison of clinical results, so it does not support choosing a new membrane today [inference].
 
 ## 세줄요약
 
-서사적 고찰(웨스트레이크대·천진의대, Bioactive Materials 2026): GBR 합병증률 ~26%(100편 SR+MA)·12개월 내 치조제 폭 50% 소실을 배경으로 GBR 막을 '프로그래머블 인터페이스(Programmable Interface)'로 재정의.
+골유도재생술(Guided Bone Regeneration, GBR) 차단막을 프로그래밍 가능한 계면으로 설계하자고 제안하는 서술적 고찰로, 약 26%의 합병증률과 발치 후 12개월 내 최대 50%의 치조제 폭 소실을 배경으로 든다.
 
-차세대 소재 4종(폴리머 복합재·생분해성 Mg/Zn 합금·MXene·시트레이트 폴리머)과 구조설계 4종(이중층·야누스·구배·4D 프린팅)을 골면역생물학·자극반응소재·중개의학 3-렌즈 프레임으로 종합.
+소재 4종(고분자 복합재, 생분해성 Mg/Zn 합금, MXene 계열, 구연산 기반 고분자)과 구조 4종(이중층, 야누스, 경사, 4D 프린팅)을 다루고 대식세포 M1→M2 분극화에 대한 영향도 정리했다.
 
-대식세포 M1→M2 분극화가 차세대 GBR막 설계의 핵심 면역학적 표적; AI/ML·마이크로플루이딕스 통합 향후 과제 제시하나 임상 데이터는 미포함.
+여섯 가지 미해결 기전 질문을 담은 설계·연구 의제이지 임상 성적의 비교가 아니므로, 지금 새 차단막을 고르는 근거로는 쓸 수 없다 [추론].
 
 ## Summary
 
