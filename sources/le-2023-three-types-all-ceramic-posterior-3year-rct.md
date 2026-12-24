@@ -17,19 +17,19 @@ text_filename: le-2023-three-types-all-ceramic-posterior-3year-rct.txt
 
 ## Three-line Summary
 
-Multicenter RCT (n=71, 84 crowns, 3y): high-translucency ZC, ZC+partial buccal veneer, LDS show 98.8% survival with no fractures;
+Multicenter parallel-arm RCT (4 practices, n=71 patients, 84 crowns at 3y) randomizing posterior single crowns to high-translucency monolithic zirconia (ZC), ZC with partial buccal veneer (ZC-V), or lithium disilicate (LDS), evaluated by modified CDA criteria.
 
-ZC and LDS perform equivalently in posterior single crowns.
+All three groups achieved 98.8% combined survival with zero fractures in any arm; no significant differences were found in marginal integrity, surface texture, or anatomical form across materials.
 
-(incomplete)
+ZC-V (partial veneer design) showed no increased fracture risk at 3 years, and patients rated esthetics more favorably than the examining dentists.
 
 ## 세줄요약
 
-다기관 RCT(n=71, 3년): 고투명 지르코니아·부분베니어 ZC·리튬디실리케이트 후방 단관 생존율 98.8%로 동등, 파절 없음.
+다기관 RCT(4개 치과, n=71명, 3년 84개 후방 단관): 고투명 모놀리식 지르코니아(ZC)·부분 협측 베니어 ZC·리튬디실리케이트(LDS) 3군, 수정 CDA 기준 평가.
 
-(incomplete)
+3군 합산 생존율 98.8%, 전군 파절 없음; 변연 완전성·표면 질감·해부학적 형태 모두 군간 유의차 없음.
 
-(incomplete)
+ZC-V(부분 베니어) 3년 파절 없음 — 부분 베니어 설계 타당; 심미 평가는 환자가 검사 치과의사보다 높았음.
 
 ## 1. Document Information
 - **Title**: Clinical Outcome of Three Different Types of Posterior All-Ceramic Crowns
