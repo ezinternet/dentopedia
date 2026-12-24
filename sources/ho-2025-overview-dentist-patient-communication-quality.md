@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Narrative overview (HKU) of dentist–patient communication — covers why it matters (efficiency, less litigation, less anxiety, more adherence/satisfaction), barriers (time, rapport, oral-health illiteracy, language, dentist skill/perception), strategies (patient-centered approach, jargon-free verbal + non-verbal skills), and training (didactic + role-play + interviewing + assessment;
+Narrative overview (Hong Kong; 6 authors; anchored to FDI Vision 2030) of dentist–patient communication organized into four pillars: importance (accurate information transfer, trust, adherence, lower anxiety/litigation), barriers (time, rapport difficulty, patient oral-health illiteracy, language), strategies (patient-centered premise, jargon-free verbal, supportive non-verbal), and training.
 
-MI, open-ended questions, affirmations, reflective listening, summaries).
+The training blueprint combines didactic instruction, role-play, patient interviewing, and ongoing assessment, with motivational interviewing (MI), open-ended questions, affirmations, reflective listening, and summaries named as the core trainable skill set.
 
-(incomplete)
+The paper is descriptive guidance rather than comparative evidence and functions as the operationalization of communication identified by Choi 2024 as the top dentist–patient relationship determinant [inference: this link is made by the wiki].
 
 ## 세줄요약
 
-의사-환자 커뮤니케이션 내러티브 overview(홍콩대) — 중요성(효율·소송감소·불안완화·순응도·만족), 장벽(시간·라포·구강건강 문해력·언어·술자 역량), 전략(환자중심·비전문용어·언어/비언어 스킬), 교육(강의+롤플레이+면담+평가;
+홍콩대 6인 저자의 내러티브 overview(FDI Vision 2030 기반): 치과의사-환자 커뮤니케이션을 중요성(정보 정확 전달·신뢰·순응·불안/소송 감소)·장벽(시간·라포·환자 구강 건강 문해력·언어)·전략(환자중심·비전문용어 언어·지지적 비언어)·교육의 4축으로 정리.
 
-MI·개방형 질문·인정·반영적 경청·요약)을 한 장에 정리.
+교육 청사진: 강의·역할극·환자 면담·지속 평가의 조합이며, 동기면담(Motivational Interviewing, MI)·개방형 질문·확언·반영적 경청·요약이 핵심 훈련 가능 스킬로 명시된다.
 
-(incomplete)
+비교 효과 근거가 아닌 서술적 지침으로, Choi 2024가 식별한 "커뮤니케이션=최상위 치과의사-환자 관계 결정요인"을 실제 운용하는 방법론 문서에 해당한다 [추론: 위키의 연결].
 
 ## 1. Document Information
 - Journal: Dentistry Journal (MDPI) 2025;13(1):31
