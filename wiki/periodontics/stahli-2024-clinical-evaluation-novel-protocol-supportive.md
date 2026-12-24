@@ -19,7 +19,7 @@ Single-centre parallel RCT (n=41 of 59 enrolled; stage I–IV, grade A/B SPC pat
 
 Only SRP showed a statistically significant BoP reduction (14.7%→7.9%, p=0.004); GBM did not reach significance (12.2%→9.0%, p=0.191); final BoP, PPD, recession, treatment time (~42 vs 40 min), and overall satisfaction were comparable; GBM had fewer furcation-involved multirooted teeth at 12 months (p=0.015); SRP had slightly lower pain (p=0.035).
 
-In well-maintained SPC patients GBM and conventional SRP are clinically equivalent; SRP has a marginal pain-perception edge, GBM a furcation-related signal warranting longer follow-up; neither modality is clearly superior for disease-related outcomes.
+In well-maintained SPC patients the two gave broadly similar results (not an equivalence trial; the abstract prints the pain p as 0.347, the text as 0.035); SRP has a marginal pain-perception edge, GBM a furcation-related signal warranting longer follow-up; neither was shown to be superior for disease-related outcomes.
 
 ## 세줄요약
 
@@ -27,7 +27,7 @@ In well-maintained SPC patients GBM and conventional SRP are clinically equivale
 
 SRP만 BoP 유의 감소(14.7%→7.9%, p=0.004); GBM은 유의차 없음(12.2%→9.0%, p=0.191); 최종 BoP·PPD·퇴축·치료시간(~42 vs 40분)·전체 만족도 비슷; GBM은 12개월 시점 치근이개부 병변 치아 수 유의하게 적음(p=0.015); SRP는 통증 점수 약간 낮음(p=0.035).
 
-잘 유지된 SPC 환자에서 GBM과 SRP는 임상적으로 동등하며; SRP는 통증 인식에서 미미한 우위, GBM은 치근이개부 관련 신호를 보여 장기 추적이 필요하다.
+잘 유지된 SPC 환자에서 GBM과 SRP의 결과는 대체로 비슷했으나 동등성 시험은 아니며; SRP는 통증 인식에서 미미한 우위, GBM은 치근이개부 관련 신호를 보여 장기 추적이 필요하다.
 
 ## Summary
 This single-center RCT at the University of Bern compared two subgingival debridement protocols delivered every 6 months during supportive periodontal care (SPC) in well-maintained periodontitis patients (stage I–IV, grade A/B, residual PPD < 6 mm, active treatment ≥3 years earlier). The test protocol, "guided biofilm management" (GBM), used biofilm disclosure, erythritol (14 µm) air-polishing, and a slim ultrasonic tip for calculus, with no hand curettes and no rubber-cup polishing. The control was conventional scaling and root planing (SRP) with hand curettes, ultrasonic scalers, and polishing. Of 59 enrolled, 41 were analyzed at 1 year. Both modalities produced comparable clinical outcomes; the only statistically significant primary-outcome change was a BoP reduction in the SRP group, which the authors attribute largely to a slightly higher (non-significant) SRP baseline rather than true superiority. The authors deliberately use "management" instead of the commercial "guided biofilm therapy (GBT)" term.
@@ -56,7 +56,7 @@ This single-center RCT at the University of Bern compared two subgingival debrid
 - **PROMs**: pain VAS 15 mm (GBM) vs 7.6 mm (SRP), favoring SRP (p=0.035); satisfaction 84.8 vs 97.3 mm, NS (p=0.068).
 - **Treatment time**: 42.4 (GBM) vs 39.6 min (SRP), NS (p=0.118).
 - **Safety**: no harms observed.
-- **Bottom line**: in well-maintained SPC patients, GBM and SRP are clinically equivalent; SRP has a marginal pain-perception edge, GBM a possible furcation-related signal that warrants longer follow-up.
+- **Bottom line**: in well-maintained SPC patients, GBM and SRP gave broadly similar results (not an equivalence trial); SRP has a marginal pain-perception edge, GBM a possible furcation-related signal that warrants longer follow-up.
 
 ## Related Papers
 - [[periodontics/manresa-2018-supportive-periodontal-therapy-cochrane-sr]] — extends: provides a head-to-head modality RCT within the SPC framework whose overall efficacy this Cochrane review establishes.
