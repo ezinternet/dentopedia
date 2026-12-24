@@ -17,31 +17,40 @@ relations:
 ---
 
 ## Three-line Summary
-In-vitro fatigue resistance study testing lithium disilicate onlays with cusp-preserving vs full cuspal-reduction preparation designs on extracted posterior teeth using a chewing simulator.
+In vitro fatigue study of 48 maxillary premolars in six groups restored with lithium disilicate onlays that preserved a 2 mm or 3 mm functional or nonfunctional cusp, against a both-cusps-replaced control, loaded with 10,000 thermocycles and 1.2 million cycles at 70 N.
 
-Cusp-preserving lithium disilicate onlays demonstrated favorable fatigue resistance comparable to or better than full cuspal-reduction designs, supporting a minimally invasive preparation approach.
+Failure was 75% with a preserved 3 mm functional cusp, 12.5% with a 3 mm nonfunctional cusp and 0% in the other four groups including the control; all failures were debonding and no cusp or restoration fractured (functional vs nonfunctional preservation 37.5% vs 6.3%, p=0.04).
 
-The in-vitro design limits direct clinical translation; specific cycle numbers and fracture loads are not confirmed in this summary and should be verified from the full paper.
+Thin remaining cusps did not fracture, but preserving the functional cusp raised debonding, and adding retentive boxes to the 3 mm functional design gave 0% failure; clinical performance was not tested.
 
 ## 세줄요약
-교두 보존형 vs 전교두 삭제형 리튬디실리케이트(Lithium Disilicate, LS) 온레이의 피로저항을 교저작 시뮬레이터로 비교한 인비트로 연구.
+상악 소구치 48개 6개 군의 in vitro 피로 연구: 2 mm 또는 3 mm의 기능교두·비기능교두를 남긴 리튬 디실리케이트(Lithium Disilicate, LDS) 온레이와 양 교두를 덮은 대조군을 열순환 10,000회·70 N 하중 1.2 million 회으로 비교.
 
-교두 보존형 LS 온레이가 양호한 피로저항을 보여 보존적 와동 형성을 생역학적으로 지지함.
+실패율은 3 mm 기능교두 보존 75%, 3 mm 비기능교두 보존 12.5%, 대조군을 포함한 나머지 4개 군 0%였고, 모두 탈락이며 교두·수복물 파절은 없었음(기능교두 vs 비기능교두 보존 37.5% vs 6.3%, p=0.04).
 
-인비트로 설계로 직접적 임상 번역 제한; 구체 수치는 원문 확인 필요.
+얇게 남긴 교두는 파절되지 않았으나 기능교두를 보존하면 탈락이 늘었고, 3 mm 기능교두 설계에 유지 박스를 더한 군은 실패 0%였음. 임상 성적은 평가하지 않음.
 
 ## Summary
-교두 보존형 lithium disilicate 온레이의 피로저항을 평가한 in-vitro. 보존적 온레이 형성의 생역학 근거 — inlay/onlay 카테고리 보강.
+In vitro, lithium disilicate onlays over thin preserved cusps did not fracture the tooth or restoration, but preserving the functional cusp led to more debonding than preserving the nonfunctional cusp.
 
 ## Key Contributions
-- 교두 보존 lithium disilicate 온레이 피로저항 평가.
-- 보존적 온레이 형성 생역학 지지.
+- Compares preserved cusp position (functional vs nonfunctional) and width (2 mm vs 3 mm) under one fatigue protocol.
+- All failures were debonding.
 
 ## Methodology
-In-vitro fatigue resistance testing, 교두 보존 vs 삭제 온레이.
+48 maxillary premolars, six groups; 10,000 thermocycles (5–55°C) and 1.2 million load cycles at 1.4 Hz, 70 N.
 
 ## Results
-교두 보존 온레이가 양호한 피로저항 [확인, 다만 구체적 수치는 미검증]. 보존적 형성 권고.
+| Group | Design | Failure |
+|---|---|---|
+| G1 | 3 mm functional cusp preserved | 75% |
+| G2 | 2 mm functional cusp preserved | 0% |
+| G3 | 3 mm nonfunctional cusp preserved | 12.5% |
+| G4 | 2 mm nonfunctional cusp preserved | 0% |
+| G5 | both cusps replaced (control) | 0% |
+| G6 | G1 plus retentive boxes | 0% |
+
+Functional vs nonfunctional cusp preservation: 37.5% vs 6.3% (p=0.04).
 
 ## Related Papers
 - [[inlay/wang-2025-foundation-restoration-onlay-mandibular-molar-endodontic-fea]] — 온레이 FEA
