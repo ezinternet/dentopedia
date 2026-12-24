@@ -14,19 +14,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Retrospective CBCT study (n=12): IPILFFDP does not significantly alter TMJ morphology at 1 year;
+Retrospective CBCT study (n=12, TMJ-symptom-free patients; 18 TMJ measurement items via Mimics 21.0; 1-year post-loading follow-up) — a quantitative TMJ morphology evaluation before/after immediate implant placement with immediately loaded full-arch fixed dental prostheses (IPILFFDP).
 
-~2 mm VD increase correlates with increased medial joint space.
+No significant bilateral TMJ morphological differences were found at 1 year; posterior joint space significantly increased post-treatment; a mean VD increase of ~2 mm correlated with increased medial joint space; the VD increase was deliberately kept within 5 mm.
 
-(incomplete)
+ACP-guided IPILFFDP showed little TMJ morphological change within 1 year in asymptomatic patients; the 5 mm limit comes from earlier literature (Abduo) and was not tested here, and the small sample and single short follow-up limit generalizability.
 
 ## 세줄요약
 
-후향적 CBCT 연구 (n=12): 즉시식립·즉시부하 전악 보철 1년 후 TMJ 형태에 유의한 변화 없음;
+후향적 CBCT 연구 (n=12, TMJ 무증상; Mimics 21.0으로 18개 항목 계측; 1년 추적) — 즉시식립·즉시부하 전악 고정성 보철(IPILFFDP) 전후 TMJ 형태 정량 평가.
 
-VD 약 2 mm 증가 시 내측 관절강 증가와 상관.
+1년 시점에 유의한 양측 TMJ 형태 변화 없음; 후방 관절강 유의 증가; VD 평균 약 2 mm 상승은 내측 관절강 증가와 유의한 양의 상관; VD 상승은 5 mm 이내로 제한해 시행.
 
-(incomplete)
+무증상 환자에서 ACP 가이드 IPILFFDP는 1년 내 TMJ 형태 보존 — 5 mm 한도는 선행 문헌(Abduo) 기준으로 이 연구에서 검증한 것은 아니며 소규모·단기 추적의 한계.
 
 ## 1. Document Information
 - **Journal**: BMC Oral Health (2024) 24:1392
@@ -52,7 +52,7 @@ VD 약 2 mm 증가 시 내측 관절강 증가와 상관.
 - No significant pre/post differences in condyle volume, surface area, or joint space bilaterally (overall)
 - **Posterior joint space**: significantly increased post-IPILFFDP
 - **VD increase**: ~2 mm average → correlated with medial joint space increase
-- No TMJ-related adverse events reported at 1-year
+- TMJ adverse events were not a reported outcome
 
 ## 5. Limitations and Future Work
 - Small sample (n=12); single-center retrospective; no control group
