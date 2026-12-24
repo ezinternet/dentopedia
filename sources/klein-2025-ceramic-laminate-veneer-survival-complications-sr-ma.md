@@ -15,19 +15,19 @@ Morimoto 2016 SR+MA (장석계/글래스세라믹만 포함)의 후속 근거로
 
 ## Three-line Summary
 
-SR+MA of 29 studies (7,753 veneers, 986 patients): LDS shows highest survival (96.81%) and lowest complication rates at 10.4 years;
+SR+MA (PROSPERO CRD42024568719; 29 studies, 41 arms, 7,753 veneers, 986 patients, 1.0–20.7 years follow-up) covering feldspathic, LRGC, LDS, and zirconia ceramic laminate veneers across 12 countries.
 
-feldspathic and LRGC comparable in survival but higher complication rates;
+Pooled survival at ~10.4 years was equivalent across materials (feldspathic 96.13%, LRGC 93.70%, LDS 96.81%, zirconia 100% at 2.6 y only, no significant between-material difference), but complication rates differed dramatically: technical complications 41.48% (feldspathic) vs 29.87% (LRGC) vs 6.1% (LDS).
 
-zirconia 100% at 2.6 years (insufficient long-term data).
+Authors conclude LDS slightly outperforms the others with lower long-term complication rates (technical 6.1% vs 41.48% for feldspathic, pooled across studies rather than compared head to head [inference]); zirconia lacks long-term data.
 
 ## 세줄요약
 
-SR+MA (29편, 7,753개 비니어): LDS 생존율 96.81%로 최고, 장석계·LRGC와 생존율은 유사하나 합병증 훨씬 낮음;
+SR+MA (PROSPERO CRD42024568719; 29편·7,753개 비니어·986명·1.0–20.7년; 12개국): feldspathic·LRGC·LDS·지르코니아 세라믹 라미네이트 비니어 종합 비교.
 
-지르코니아 2.6년 100% 생존(장기 데이터 부족).
+~10.4년 생존율은 재료 간 유의차 없음 (feldspathic 96.13%·LRGC 93.70%·LDS 96.81%·지르코니아 100% at 2.6y); 기술적 합병증(Technical Complication)은 feldspathic 41.48% > LRGC 29.87% > LDS 6.1%로 현저한 차이.
 
-(incomplete)
+임상적 핵심: 저자 결론은 LDS가 합병증 면에서 다소 우수하다는 것; 연구 간 통합치이며 직접 비교는 아님 [추론]; 지르코니아는 장기 근거 미흡.
 
 ## 1. Document Information
 
