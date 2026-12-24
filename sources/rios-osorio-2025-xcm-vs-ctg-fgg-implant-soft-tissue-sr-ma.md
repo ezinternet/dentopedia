@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA of 17 RCTs: non-crosslinked XCM inferior to CTG for mucosal thickness gain (MD 0.27 mm, P=0.01) but crosslinked XCM (VCMX) equals CTG;
+SR+MA of 17 RCTs comparing xenogeneic collagen matrices (XCM) vs autogenous grafts (CTG/FGG) for mucosal thickness and keratinized mucosa width augmentation at implant sites.
 
-FGG superior to XCM* for keratinized mucosa width (MD 1.47 mm, P=0.0006) at implant sites.
+Non-crosslinked XCM is inferior to CTG for mucosal thickness (MD −0.27 mm, P=0.01), while crosslinked VCMX showed no significant difference from CTG (MD 0.02 mm, P=0.83); FGG exceeds XCM for keratinized mucosa width by 1.47 mm (P=0.0006).
 
-(incomplete)
+Clinicians should distinguish XCM subtypes: VCMX (Fibro-Gide) is a morbidity-sparing option for volume augmentation (equivalence with CTG is not established — see Later Counter-evidence), but FGG remains the gold standard when keratinized mucosa width is the primary goal.
 
 ## 세줄요약
 
-17편 RCT SR+MA: 임플란트 부위 연조직 증대에서 비가교 XCM은 CTG 대비 점막두께 열위(MD 0.27 mm)이나 가교형 VCMX는 CTG와 동등;
+17편 RCT SR+MA — 임플란트 부위 점막두께·각화점막폭 증대를 위한 이종 콜라겐 매트릭스 (XCM, Xenogeneic Collagen Matrix) 대 자가이식(CTG/FGG) 비교 연구.
 
-FGG는 XCM* 대비 각화점막폭 1.47 mm 우위.
+비가교형 XCM은 결합조직이식 (CTG, Connective Tissue Graft) 대비 점막두께 열위(MD −0.27 mm, P=0.01)이나, 가교형 VCMX는 CTG와 유의차 없음(MD 0.02 mm, P=0.83); 유리치은이식 (FGG, Free Gingival Graft)은 각화점막폭 (KMW, Keratinized Mucosa Width) 1.47 mm 우위(P=0.0006).
 
-(incomplete)
+XCM 아형 구분이 임상적으로 필수: VCMX(Fibro-Gide)는 볼륨 증대의 대안이 될 수 있으나(CTG 동등성은 미입증), KMW 확보가 목적이면 FGG가 여전히 표준.
 
 ## 1. Document Information
 
