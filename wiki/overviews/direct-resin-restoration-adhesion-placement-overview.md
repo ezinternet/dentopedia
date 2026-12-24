@@ -107,7 +107,7 @@ Read together: **etching enamel remains the default** — it is cheap, it protec
 - Pure dentinal target (NCCL, deep dentinal margin) → either strategy clinically acceptable; **SE has lower post-op sensitivity** ([[resin-bonding/assis-2023-acid-etching-universal-adhesive-nccl-sr-ma]]). [확인]
 - Universal adhesive **SE mode alone with enamel margins** → avoid as a default; the durable penalty is **enamel-margin discoloration** (14-yr, [[resin-bonding/peumans-2023-hema-free-1step-self-etch-nccl-14year-rct]]) and, with some products, early retention loss (Oza 2022, CUBQ). A retention penalty seen at year 4 ([[resin-bonding/omoto-2025-nccl-adhesion-strategies-4year-rct]]) did not hold at 5 years, and 7.5- and 14-year trials find retention equal. [확인]
 - Expect **retention risk from the lesion, not the protocol**: premolars, heavily sclerotic dentin and deep gingival recession predicted loss at 5 years ([[resin-bonding/omoto-2025-nccl-adhesion-strategies-5year-rct]]). [확인]
-- Once enamel *is* etched, **E&R vs SEE is not a decision worth agonizing over** — 3-year RCT equivalence on every FDI parameter ([[resin-bonding/peumans-2023-universal-adhesive-nccl-3year-rct]]). Spend the attention on etching the enamel, not on choosing between the two etched protocols. [확인]
+- Once enamel *is* etched, **E&R vs SEE is not a decision worth agonizing over** — a 3-year RCT found no significant difference on any FDI parameter ([[resin-bonding/peumans-2023-universal-adhesive-nccl-3year-rct]]). Spend the attention on etching the enamel, not on choosing between the two etched protocols. [확인]
 
 ### 1.3 Hybrid-layer durability and the universal-adhesive checklist
 
