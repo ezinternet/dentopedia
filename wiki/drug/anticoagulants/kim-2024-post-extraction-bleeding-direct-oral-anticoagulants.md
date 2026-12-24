@@ -28,17 +28,17 @@ tags: [doac, dabigatran, rivaroxaban, apixaban, edoxaban, tooth-extraction, post
 
 Korean single-center retrospective cohort (NHIS Ilsan Hospital, 2015–2021; n=293 patients, 414 teeth) comparing post-extraction bleeding between DOAC continuation (n=246) and discontinuation (n=47) groups.
 
-Post-extraction bleeding occurred in 12/246 (4.9%) continued and 0/47 discontinued patients — no statistically significant difference (P=0.122); INR showed no correlation with bleeding between groups (1.15 vs 1.13, P=0.866).
+Post-extraction bleeding occurred in 12 of 246 continued and 0 of 47 discontinued patients (P=0.122), with INR 1.15 vs 1.13 (P=0.866); the abstract prints 8.5% for this 12/246 while the body prints 4.9%.
 
-Continuing DOAC therapy does not significantly increase post-extraction bleeding; local hemostatic management (atraumatic technique, sutures, gelatin sponge, tranexamic acid mouthwash) is decisive, consistent with the international non-interruption consensus.
+Continuing DOAC therapy did not significantly increase post-extraction bleeding in this retrospective study with a small discontinuation group; the authors consider local hemostatic management important.
 
 ## 세줄요약
 
 한국 단일기관 후향 코호트(국민건강보험 일산병원, 2015–2021; 환자 293명·치아 414개): DOAC 유지(246명) vs 중단(47명) 발치 후 출혈 비교.
 
-출혈: 유지군 12/246(4.9%) vs 중단군 0/47(0%), 유의차 없음(P=0.122); INR은 두 군 간 차이 없고(1.15 vs 1.13, P=0.866) 출혈과 무상관.
+출혈: 유지군 246명 중 12명 vs 중단군 47명 중 0명, 유의차 없음(P=0.122); INR 1.15 vs 1.13(P=0.866). 원문은 같은 12/246을 초록에서 8.5%, 본문에서 4.9%로 다르게 표기.
 
-DOAC 유지가 발치 후 출혈을 유의하게 증가시키지 않음; 무외상 술기·봉합·젤라틴 스폰지·트라넥삼산 양치액 등 국소 지혈이 핵심이며, 국제적 비중단 권고와 일치하는 국내 근거.
+DOAC 유지가 발치 후 출혈을 유의하게 증가시키지 않음; 무외상 술기·봉합·젤라틴 스폰지·트라넥삼산 양치액 등 국소 지혈이 중요하다고 저자들은 평가; 중단군이 작은 후향 연구.
 
 ## Summary
 
