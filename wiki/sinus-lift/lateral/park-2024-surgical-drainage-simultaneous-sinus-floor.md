@@ -21,7 +21,7 @@ Case report (n=2 male smokers, ages 55 and 59) with complete unilateral maxillar
 
 Intentional Schneiderian membrane incision (upper-third, #15 blade) during lateral-window MSFA enabled thorough surgical drainage and saline irrigation; simultaneous xenograft and SLA implant placement achieved 100% implant survival and complete sinus clearance at 1 year in both cases.
 
-This technique offers an intraoral-only alternative to FESS for mild CMS when the patient refuses ENT surgery; the long incision (vs prior needle puncture) allows suction in all directions, and graft placement is covered by a Prichard elevator over the perforation without membrane repair.
+In two cases it was an option when FESS was refused (the authors call the follow-up short); the long incision (vs prior needle puncture) allows suction in all directions, and graft placement is covered by a Prichard elevator over the perforation without membrane repair.
 
 ## 세줄요약
 
@@ -29,7 +29,7 @@ This technique offers an intraoral-only alternative to FESS for mild CMS when th
 
 측방창 상악동거상술 (Maxillary Sinus Floor Augmentation, MSFA) 도중 슈나이더 막 (Schneiderian Membrane) 상부 1/3 의도적 절개 (#15 날) → 철저한 흡인 배액 + 생리식염수 세척; 이식재·SLA 임플란트 동시 식립 → 1년 추적 임플란트 생존율 100%, 상악동 병변 완전 소실.
 
-FESS 거부 경증 CMS에서 구강내 배액 단독 대안; 장형 절개가 전방향 흡인 가능; 천공부는 Prichard 거상기로 커버하여 막 수복 없이 이식재 충전.
+2례에서 FESS 거부 시의 선택지였으나 저자도 관찰 기간이 짧다고 함; 장형 절개가 전방향 흡인 가능; 천공부는 Prichard 거상기로 커버하여 막 수복 없이 이식재 충전.
 
 ## Summary
 
