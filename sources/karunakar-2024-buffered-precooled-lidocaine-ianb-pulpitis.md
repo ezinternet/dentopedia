@@ -15,19 +15,19 @@ Symptomatic irreversible pulpitis (SIP)의 "hot tooth" IANB 실패율(literature
 
 ## Three-line Summary
 
-Double-blind RCT (n=45, 15/group), IANB in mandibular molar with symptomatic irreversible pulpitis: buffered 2% lidocaine gave the highest anesthetic success (84.2% per Table 2;
+Double-blind RCT (n=45, 15 per group) of buffered, precooled and conventional 2% lidocaine for inferior alveolar nerve block in symptomatic irreversible pulpitis.
 
-abstract states 86.2%) vs precooled 72.0% (abstract 78.9%) vs conventional 36.8% (abstract 38.9%), with buffered also showing fastest onset (61.1 s vs 79.6 s precooled vs 139.6 s conventional, p<0.001) and longest duration (313.8 min vs 278 vs 193.3 min).
+Success favoured buffered then precooled over conventional (84.2/72.0/36.8% in the results; 86.2/78.9/38.9% in the abstract); onset 61.1, 79.6 and 139.6 s; duration 313.8, 278 and 193.3 min.
 
-(incomplete)
+Buffering looks helpful, but the reported percentages conflict and do not fit 15 per group, so do not rely on the exact success rates.
 
 ## 세줄요약
 
-이중맹검 RCT (n=45, 군당 15명), 증후성 비가역치수염(SIP) 하악 대구치 IANB: buffered 2% 리도카인이 마취 성공률 최고(Table 2 기준 84.2%, 초록은 86.2%) > precooled 72.0%(초록 78.9%) > conventional 36.8%(초록 38.9%);
+증상성 비가역적 치수염 하악 대구치의 하치조신경 전달마취에서 완충·예냉·통상 2% 리도카인을 비교한 이중맹검 RCT(n=45, 군당 15).
 
-buffered가 발현도 가장 빠르고(61.1초 vs 79.6초 vs 139.6초, p<0.001) 지속도 가장 김(313.8분 vs 278분 vs 193.3분).
+성공률은 완충>예냉>통상(결과 표 84.2/72.0/36.8%, 초록 86.2/78.9/38.9%); 발현 61.1·79.6·139.6초, 지속 313.8·278·193.3분.
 
-(incomplete)
+완충의 이득은 시사되나 제시된 백분율이 서로 다르고 군당 15명과 맞지 않아 정확한 성공률은 신뢰하기 어렵다.
 
 ## 1. Document Information
 
