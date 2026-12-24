@@ -17,9 +17,9 @@ tags: []
 
 Animal histomorphometric study (9 Macaca fascicularis, 48 mandibular implants, 3-month loading) comparing unloaded submerged healing, delayed loading, and immediate functional loading.
 
-Both loaded groups showed significantly higher BIC and bone area within threads than unloaded controls; immediate and delayed loading were statistically equivalent (no significant difference).
+Both loaded groups showed significantly higher BIC and bone area within threads than unloaded controls; immediate and delayed loading were not significantly different.
 
-Functional occlusal loading — not healing time alone — appears to drive interface bone quality, supporting the biological feasibility of immediate loading when primary stability is adequate.
+The authors suggest loading itself may be a key factor in osseointegration, supporting the biological feasibility of immediate loading when primary stability is adequate.
 
 ## 세줄요약
 
@@ -27,7 +27,7 @@ Functional occlusal loading — not healing time alone — appears to drive inte
 
 지연부하·즉시부하 양군 모두 무부하 대조군 대비 골-임플란트 접촉률(Bone-to-Implant Contact, BIC) 및 나사산 내 골면적이 유의하게 높았으며, 두 부하군 간 차이는 없었음.
 
-기능적 교합 부하 자체가 계면 골질의 핵심 결정인자 — 초기 안정성이 충분한 경우 즉시부하의 생물학적 타당성을 뒷받침.
+저자들은 부하 자체가 골유착의 핵심 인자일 수 있다고 제안 — 초기 안정성이 충분한 경우 즉시부하의 생물학적 타당성을 뒷받침.
 
 ## Summary
 
@@ -35,8 +35,8 @@ This in vivo animal study compared histomorphometrically the bone-implant interf
 
 ## Key Contributions
 
-1. **Loading stimulates bone formation:** Functional loading (immediate or delayed) significantly increased BIC and BA versus submerged non-loading — direct histomorphometric evidence that mechanical stimulation drives bone apposition at the interface.
-2. **Immediate = delayed loading outcomes:** No significant histomorphometric difference between Groups B and C, supporting the biological feasibility of immediate functional loading when primary stability is adequate.
+1. **Loading stimulates bone formation:** Functional loading (immediate or delayed) significantly increased BIC and BA versus submerged non-loading — histomorphometric support for the idea that mechanical stimulation promotes bone apposition at the interface.
+2. **Immediate vs delayed loading:** No significant histomorphometric difference between Groups B and C, supporting the biological feasibility of immediate functional loading when primary stability is adequate.
 3. **Qualitative histological distinction:** Loaded implants showed compact cortical bone and extensive trabeculae; unloaded implants showed loose connective tissue in cancellous interface — a qualitatively distinct healing environment.
 4. **All implants integrated:** 100% osseointegration across groups (n=48), with no gap at the metal-bone interface under any loading condition tested.
 
@@ -58,7 +58,7 @@ This in vivo animal study compared histomorphometrically the bone-implant interf
 - **Osseointegration rate:** 100% (48/48); no metal-bone interface gap in any group.
 - **Group A (unloaded):** Cancellous bone with loose connective tissue at interface; lower BIC and BA.
 - **Groups B & C (loaded):** Compact cortical bone, thick trabeculae; significantly higher BIC and BA than Group A.
-- **B vs. C:** No significant difference (P <0.05 threshold not exceeded); immediate loading produced equivalent histomorphometric outcomes to delayed loading.
+- **B vs. C:** No significant difference (P <0.05 threshold not exceeded); no significant difference was found between immediate and delayed loading.
 - **Clinical implication:** Occlusal loading — not just healing time — appears to be a key determinant of interface bone quality.
 
 ## Related Papers
