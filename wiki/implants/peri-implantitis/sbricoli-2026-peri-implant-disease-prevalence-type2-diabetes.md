@@ -26,25 +26,25 @@ relations:
 
 ## Three-line Summary
 
-Single-center cross-sectional study (70 subjects, 227 implants; 35 T2DM vs 35 non-DM) using EFP S3 diagnostic criteria to compare peri-implant disease prevalence between well-controlled diabetics and non-diabetics.
+Single-center cross-sectional study (70 subjects, 227 implants; 35 T2DM vs 35 non-DM) using EFP S3 diagnostic criteria to compare peri-implant disease prevalence between patients with and without T2DM.
 
 No statistically significant difference in peri-implant disease (80% vs 77%, p=0.99), mucositis (51% vs 63%, p=0.47), or peri-implantitis (51% vs 43%, p=0.63) at subject or implant level.
 
-The study was underpowered (observed ~50% peri-implantitis vs planned 8%), and 83–94% history-of-periodontitis in both arms likely masked any T2DM-specific effect; metabolic control quality rather than diagnosis per se may be the operative factor.
+The study was underpowered (observed 51% vs 43% peri-implantitis against a planned 8%), and 83–94% history-of-periodontitis in both arms may have masked a T2DM-specific effect [inference]; metabolic control quality rather than diagnosis per se may be the operative factor.
 
 ## 세줄요약
 
-단일기관 횡단연구 (70명·임플란트 227개; 제2형 당뇨 35명 vs 비당뇨 35명) — EFP S3 진단기준을 사용해 조절된 당뇨환자와 비당뇨환자의 임플란트 주위 질환 유병률 비교.
+단일기관 횡단연구 (70명·임플란트 227개; 제2형 당뇨 35명 vs 비당뇨 35명) — EFP S3 진단기준을 사용해 제2형 당뇨 유무에 따른 임플란트 주위 질환 유병률 비교.
 
 임플란트 주위 질환 (80% vs 77%, p=0.99)·점막염 (Mucositis, 51% vs 63%, p=0.47)·주위염 (Peri-implantitis, 51% vs 43%, p=0.63) 모두 피험자 및 임플란트 수준에서 유의차 없음.
 
-검정력 부족(실제 ~50% 주위염 vs 계획 8%) + 양 군 치주염 과거력 83~94%가 당뇨 단독 효과를 가렸을 가능성; 당뇨 진단 자체보다 대사 조절 질이 임상적 결정인자일 수 있음.
+검정력 부족(실제 주위염 51%·43% vs 계획 8%) + 양 군 치주염 과거력 83~94%가 당뇨 단독 효과를 가렸을 가능성; 당뇨 진단 자체보다 대사 조절 질이 임상적 결정인자일 수 있음.
 
 ## Summary
 
 This Italian single-center, cross-sectional, observational study (University of Padua / Castelfranco Veneto Hospital) compared peri-implant disease prevalence between 35 patients with well-controlled, pharmacologically treated type 2 diabetes mellitus (T2DM, HbA1c-confirmed) and 35 non-diabetic patients, all carrying dental implants in function for at least one year. Using the EFP S3 diagnostic definitions (Herrera et al.), the authors found **no statistically significant association** between T2DM and peri-implant mucositis or peri-implantitis at either the subject or implant level.
 
-This contrasts with the conventional framing of diabetes as a major peri-implantitis risk factor, and the authors argue that the **quality of metabolic control** — not the diagnosis itself — is the key determinant. Two important caveats temper the negative finding: the study was **underpowered** (observed peri-implantitis prevalence ~50% in both groups, far above the 8% planning assumption), and a very high history-of-periodontitis rate in both arms (83% diabetic, 94% non-DM) likely acted as a confounder masking any T2DM-specific effect. Plaque control, longer functional loading, and cement-retention (cement remnants) emerged as the operative correlates of disease in this cohort.
+This contrasts with the conventional framing of diabetes as a major peri-implantitis risk factor, and the authors argue that the **quality of metabolic control** — not the diagnosis itself — is the key determinant. Two important caveats temper the negative finding: the study was **underpowered** (observed peri-implantitis prevalence 51% and 43% in both groups, far above the 8% planning assumption), and a very high history-of-periodontitis rate in both arms (83% diabetic, 94% non-DM) likely acted as a confounder masking any T2DM-specific effect. Plaque control, longer functional loading, and cement-retention (cement remnants) emerged as the operative correlates of disease in this cohort.
 
 ## Key Contributions
 
