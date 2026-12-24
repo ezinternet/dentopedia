@@ -15,19 +15,19 @@ radiology 카테고리 보강(피폭 최적화). [[radiology/kang-2024-national-
 
 ## Three-line Summary
 
-SR (5 phantom studies) - scattered radiation dose to the eye lens from dental CBCT ranges 0.103-8.3 mSv, varying with FOV, exposure, dosimeter and scanner;
+Systematic review of 5 phantom studies (PRISMA; 653 records screened, 2010–2022) quantifying scattered radiation dose to the eye lens from dental CBCT examinations.
 
-calls for dose reference levels and optimization.
+Eye lens scatter dose ranged widely from 0.103 to 8.3 mSv (the maximum from one scanner; the others stayed at or below 2.38 mSv), driven by FOV, exposure parameters, dosimeter type, and scanner model, with no standardization across studies.
 
-(incomplete)
+The wide variability and absence of dedicated dose reference levels (DRLs) for eye lens in dental CBCT call for FOV minimization, protocol optimization, and establishment of eye-specific DRLs.
 
 ## 세줄요약
 
-SR(5편, phantom) - 치과 CBCT의 안구 수정체 산란선량 0.103-8.3 mSv, FOV·노출·선량계·스캐너에 따라 변동;
+2010~2022년 팬텀 연구 5편에 대한 체계적 문헌고찰(PRISMA; 653편 → 5편): 치과 CBCT 안구 수정체 산란선량을 정량화.
 
-선량 기준치·최적화 필요.
+안구 수정체 산란선량은 FOV·노출 조건·선량계 종류·스캐너 모델에 따라 0.103~8.3 mSv(최댓값은 한 기종, 나머지는 2.38 mSv 이하)로 광범위하게 변동하며, 연구 간 표준화가 부재.
 
-(incomplete)
+FOV 최소화·프로토콜 최적화·치과 CBCT 전용 안구 선량 기준치(DRL) 수립이 필요하다는 결론.
 
 ## 1. Document Information
 Cureus 2023;15(8):e43113 · Mawya Khafaji, Ghaidaa H. Albadawi · 2023 · DOI: 10.7759/cureus.43113. Study type: sr.
