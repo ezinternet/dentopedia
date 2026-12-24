@@ -17,7 +17,7 @@ tags: [cad-cam, complete-denture, digital-workflow, patient-reported-outcomes, c
 
 PRISMA SR+MA of 11 clinical studies (2012–2022, JOR 2024) compared CAD/CAM-fabricated (milled and 3D-printed) vs conventionally manufactured complete dentures on patient satisfaction, OHRQoL, clinician satisfaction, adjustment visits, and costs.
 
-Patient satisfaction (MD=−0.11, p=0.84) and OHRQoL showed no significant difference; milled CDs were significantly superior in clinician satisfaction (ES=1.42, I²=0%) and produced fewer post-insertion adjustment visits, while CAD/CAM required significantly lower laboratory and total treatment costs (~205 min/case chair time saved).
+Patient satisfaction (MD=−0.11, p=0.84) and OHRQoL showed no significant difference; milled CDs were significantly superior in clinician satisfaction (ES=1.42, I²=0%) and produced fewer post-insertion adjustment visits, while CAD/CAM required significantly lower laboratory and total treatment costs (one included study reported 205 min less clinical time).
 
 High heterogeneity (I² up to 93%) and small sample sizes limit definitive conclusions, but milled systems offer the clearest clinical advantages within the CAD/CAM category.
 
@@ -25,7 +25,7 @@ High heterogeneity (I² up to 93%) and small sample sizes limit definitive concl
 
 PRISMA SR+MA(11편, 2012–2022, JOR 2024)로 CAD/CAM(밀링·3D프린팅) vs 기존 제작 총의치를 환자 만족도, OHRQoL, 임상의 만족도, 조정 내원 횟수, 비용 측면에서 비교하였다.
 
-환자 만족도(MD=−0.11, p=0.84)와 OHRQoL은 유의차 없었으며, 밀링 의치는 임상의 만족도에서 유의하게 우수(ES=1.42, I²=0%)하고 조정 내원 횟수도 적었고, CAD/CAM은 기공비용·총치료비용이 유의하게 낮았다(케이스당 약 205분 절감).
+환자 만족도(MD=−0.11, p=0.84)와 OHRQoL은 유의차 없었으며, 밀링 의치는 임상의 만족도에서 유의하게 우수(ES=1.42, I²=0%)하고 조정 내원 횟수도 적었고, CAD/CAM은 기공비용·총치료비용이 유의하게 낮았다(포함 연구 1편에서 진료시간 205분 단축).
 
 이질성 높음(I² 최대 93%)과 소규모 표본이 확정적 결론을 제한하지만, 밀링 시스템이 CAD/CAM 내에서 가장 명확한 임상적 이점을 보였다.
 
@@ -38,7 +38,7 @@ Key finding: CAD/CAM CDs achieve parity with traditional CDs on patient outcomes
 ## Key Contributions
 
 1. **Manufacturing-method subgrouping**: First SR+MA to distinguish milled vs. 3D printed outcomes — milled CDs outperformed traditional in clinician satisfaction (ES = 1.42; I² = 0%), while 3D printed CDs did not.
-2. **Cost advantage confirmed**: CAD/CAM (both milled and 3D printed) required significantly lower laboratory costs and total treatment costs than traditional workflows; reduced chair time (~205 min/case) offsets higher material costs.
+2. **Cost advantage confirmed**: CAD/CAM (both milled and 3D printed) required significantly lower laboratory costs and total treatment costs than traditional workflows; reduced chair time (205 min in one included study) may offset material costs.
 3. **Patient-outcome parity**: No significant difference in overall patient satisfaction (pooled MD = −0.11; p = .84) or OHRQoL/OHIP scores (pooled ES = 0.39; p = NS) across manufacturing types.
 4. **Adjustment visits**: Milled CDs showed fewer post-insertion adjustment visits; 3D printed CDs were equivalent to traditional.
 5. **Evidence gap**: High heterogeneity (I² up to 93%) and small study sizes limit definitive conclusions — pooled numbers should be interpreted cautiously.
