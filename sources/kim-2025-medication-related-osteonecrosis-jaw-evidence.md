@@ -18,19 +18,19 @@ Ruggiero 2022 (AAOMS)는 미국 기준이라 한국 임상(보험환경·약제 
 
 ## Three-line Summary
 
-Consensus statement by 5 Korean societies providing Korean-adapted evidence-based guidelines for MRONJ prevention, diagnosis, and management — including drug-class-specific prophylactic drug holiday recommendations and advocacy for early surgical intervention across all MRONJ stages.
+Korean 5-society multidisciplinary consensus position statement (2025) developed by systematic review plus 3-round Delphi expert survey, incorporating a 600,000-patient Korean nationwide bisphosphonate cohort (MRONJ prevalence 0.04%).
 
-(incomplete)
+Drug-class-specific prophylactic drug holiday recommendations: oral BP 2 months pre-procedure; IV zoledronate 6–12 months; denosumab 3–4 months post-last-dose; Stage 1 conservative management failed in 91.3% — early surgery now recommended at all stages; CTX explicitly not useful.
 
-(incomplete)
+Korea-specific thresholds (e.g., IV BP holiday benefit only from ≥12 months) differ from AAOMS 2022; teriparatide (6-month adjunct RCT) carries the strongest evidence for MRONJ resolution.
 
 ## 세줄요약
 
-한국 5개 학회 공동 2025 MRONJ 포지션 스테이트먼트 — 약제별 예방적 drug holiday 기준(oral BP 2개월, IV zoledronate 6-12개월, denosumab 수술 3-4개월 전), 전 병기 적극 수술 권고, CTX 무용론 재확인.
+한국 5개 학회 공동 2025 MRONJ 포지션 스테이트먼트 — 체계적 문헌고찰 + 3라운드 델파이 합의, 60만 명 코호트(MRONJ 유병률 0.04%) 포함.
 
-(incomplete)
+약제별 예방적 drug holiday: oral BP 2개월, IV zoledronate 6-12개월, denosumab 마지막 투여 후 3-4개월; Stage 1 보존치료 91.3% 실패 → 전 병기 수술 권장; CTX 비유용 확인.
 
-(incomplete)
+한국 특이 임계값(IV BP 효과 ≥12개월 이후), AAOMS 2022와 차이 있음; teriparatide 6개월 보조 요법이 가장 강한 RCT 근거.
 
 ## 1. Document Information
 
