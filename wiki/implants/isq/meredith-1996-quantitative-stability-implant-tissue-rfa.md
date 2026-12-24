@@ -19,7 +19,7 @@ Landmark 1996 method paper (Bristol group) introducing resonance frequency analy
 
 Transducer resonance frequency correlated strongly with exposed fixture height (r=0.94, p<0.01) and rose as surrounding-material stiffness increased during PMMA polymerisation; in-vivo measurements correlated well with in-vitro findings.
 
-This paper is the conceptual origin of the modern ISQ scale; it reports raw resonance frequency (kHz), not the later normalised 1–100 ISQ value, and does not set clinical loading thresholds.
+This paper is the conceptual origin of the modern ISQ scale; it reports raw resonance frequency (kHz), not the later normalised ISQ value, and does not set clinical loading thresholds.
 
 ## 세줄요약
 
@@ -35,7 +35,7 @@ Before this paper, clinicians judged implant stability with crude, poorly reprod
 
 In an aluminium-block model the resonance frequency correlated strongly with the **height of fixture exposed** (r=0.94, p<0.01), showing RFA is sensitive to effective implant length / marginal support level. To mimic bone maturation during healing, implants were embedded in self-curing **PMMA** and measured during polymerisation; resonance frequency **increased as interfacial stiffness increased**. In-vivo measurements correlated well with the in-vitro results.
 
-This is the **primary-source origin of RFA** and, downstream, of the **Implant Stability Quotient (ISQ)** scale that pervades modern stability/loading decisions. The 1996 paper itself reports raw resonance frequency (kHz), not the later normalised 1–100 ISQ value, and does not set clinical loading thresholds.
+This is the **primary-source origin of RFA** and, downstream, of the **Implant Stability Quotient (ISQ)** scale that pervades modern stability/loading decisions. The 1996 paper itself reports raw resonance frequency (kHz), not the later normalised ISQ value, and does not set clinical loading thresholds.
 
 > Note: the available PDF is the Wiley abstract page. Numbers and claims on this page are grounded in the abstract only; absolute frequency values, sample sizes, and full statistics are not recoverable from this source.
 
