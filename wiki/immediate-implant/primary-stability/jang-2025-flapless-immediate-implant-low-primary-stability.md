@@ -29,7 +29,7 @@ Retrospective case series (n=16 flapless immediate SLA implants in 16 patients; 
 
 Mean ISQ rose significantly from 42.2 ± 7.5 at placement to 68.7 ± 7.6 at impression (~13 weeks, p<0.01; 95% CI 17.2–32.9), and survival was 100% at mean 65.18 months (range 12–128).
 
-Low or absent primary stability at immediate placement is not an absolute contraindication; the rising ISQ trajectory and undersized drilling with near-universal bone grafting rescued secondary stability, but the small single-operator cohort limits generalizability.
+Low or absent primary stability at immediate placement is not an absolute contraindication; ISQ rose with undersized drilling and near-universal grafting (no control group), and the small single-operator cohort limits generalizability.
 
 ## 세줄요약
 
@@ -37,7 +37,7 @@ Low or absent primary stability at immediate placement is not an absolute contra
 
 평균 ISQ가 42.2 ± 7.5에서 68.7 ± 7.6으로 유의하게 상승 (p<0.01; 95% CI 17.2–32.9), 평균 65.18개월 생존율 100%.
 
-초기 안정성이 낮거나 없어도 즉시식립의 절대 금기는 아니며, ISQ 상승 추세가 절대 초기값보다 중요한 임상 신호임을 시사; 다만 소규모 단일술자 코호트의 한계 존재.
+초기 안정성이 낮거나 없어도 즉시식립의 절대 금기는 아니며, ISQ는 상승했으나 대조군이 없어 원인은 알 수 없음; 다만 소규모 단일술자 코호트의 한계 존재.
 
 ## Summary
 
