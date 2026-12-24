@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Randomized single-blinded RCT (n=28 dehiscence sites) comparing dehydrothermally cross-linked collagen membrane (DCM) vs non-cross-linked native collagen membrane (NCM) for peri-implant dehiscence GBR;
+Randomized single-blinded RCT (n=28 peri-implant buccal dehiscence sites) comparing dehydrothermally cross-linked (DCM) with non-cross-linked (NCM) collagen membrane for GBR, with re-entry at 16 weeks.
 
-both gave significant clinical/radiographic improvement at 16 weeks, DCM showed better handling/residual membrane without increased complications.
+Both improved, but defect reduction was significantly smaller with DCM: defect width change 1.7 vs 3.5 mm (p=0.016) and height change 2.9 vs 5.0 mm (p=0.031); exposure was 3 vs 2 sites, and residual membrane leaflets were seen only with DCM.
 
-(incomplete)
+Manipulation scores did not differ (p=0.119) and maintenance of the graft scored worse with DCM (p=0.012); the authors' abstract calls DCM comparably usable with more stable maintenance, which these defect results do not support [inference].
 
 ## 세줄요약
 
-열탈수가교 콜라겐막(DCM)과 비가교 천연막(NCM)을 임플란트 열개결손 GBR에 비교한 단일맹검 RCT(n=28).
+임플란트 협측 열개결손 GBR에서 열탈수가교막(Dehydrothermal Crosslinked Membrane, DCM)과 비가교막(Non-Crosslinked Membrane, NCM)을 비교한 단일맹검 무작위대조시험(n=28), 16주 재진입 평가.
 
-16주에 두 막 모두 임상·방사선 지표 유의 개선, DCM이 조작성·잔존성에서 우수하면서 합병증 증가는 없었음.
+두 군 모두 개선됐으나 결손 감소는 DCM이 유의하게 작음: 결손폭 변화 1.7 vs 3.5 mm(p=0.016), 결손고 변화 2.9 vs 5.0 mm(p=0.031); 노출 3 vs 2부위, 잔존막 조각은 DCM에서만 관찰.
 
-(incomplete)
+조작성 점수는 차이 없고(p=0.119) 이식재 유지 점수는 DCM이 나빴음(p=0.012); 초록은 DCM의 임상 편의성이 유사하고 유지가 더 안정적이라 하나 결손 결과는 이를 뒷받침하지 않음 [추론].
 
 ## 1. Document Information
 - Journal: Journal of Periodontology & Implant Science (J Periodontal Implant Sci) 2015;45(6):229-237
@@ -50,7 +50,7 @@ both gave significant clinical/radiographic improvement at 16 weeks, DCM showed 
 - 5 sites (2 NCM, 3 DCM) had soft-tissue dehiscence + membrane exposure in early healing, but no severe complications in either group.
 - Significant clinical and radiological improvement in all parameters with both membranes.
 - Partially resorbed membrane leaflets observed histologically only in DCM group (slower degradation → longer barrier function).
-- DCM judged comparable-to-better in handling with similar safety profile.
+- DCM defect width and height reduced significantly less than NCM; manipulation similar, maintenance score worse with DCM.
 
 ## 5. Limitations and Future Work
 - Small n; single 16-week timepoint; surrogate (CBCT thickness/density) rather than histomorphometric new-bone quantification.
