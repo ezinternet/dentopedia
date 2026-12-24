@@ -25,11 +25,11 @@ relations:
 
 ## Three-line Summary
 
-Split-mouth RCT in controlled diabetic patients comparing 20-second pre-placement UV photofunctionalization (UVP) vs non-photofunctionalized (NUVP) titanium implants — extends UVP benefit specifically to metabolically compromised patients.
+Split-mouth (sites randomly allocated) RCT in controlled diabetic patients comparing 20-second pre-placement UV photofunctionalization (UVP) vs non-photofunctionalized (NUVP) titanium implants — extends UVP benefit specifically to metabolically compromised patients.
 
 UVP gave significantly higher 3-month ISQ gain (4.40 vs 2.60, P<.029), higher osseointegration index (OSI 1.42 vs 0.84, P=.032), and less 9-month distal crestal bone loss (0.35 vs 0.64 mm, P=.003).
 
-UV photofunctionalization improves early stability, osseointegration speed, and bone preservation in controlled diabetics; abstract-only — exact sample size and implant system not available.
+UV photofunctionalization was associated with better early stability, osseointegration index and crestal bone level in controlled diabetics; abstract-only — exact sample size and implant system not available.
 
 ## 세줄요약
 
@@ -37,7 +37,7 @@ UV photofunctionalization improves early stability, osseointegration speed, and 
 
 UVP군이 3개월 임플란트 안정성 지수 (ISQ) 상승폭(4.40 vs 2.60, P<.029)·골유착지수 (Osseointegration Index, OSI 1.42 vs 0.84, P=.032)에서 유의하게 높고, 9개월 원심 치조정 골소실 (0.35 vs 0.64 mm, P=.003)에서 유의하게 적음.
 
-조절된 당뇨 환자에서 UV 광기능화가 조기 안정성·골유착 속도·골보존을 동시에 개선; 초록만 입수 — 정확한 표본크기 및 임플란트 시스템 미공개.
+조절된 당뇨 환자에서 UV 광기능화가 조기 안정성·골유착지수·치조정골 유지가 더 좋았음; 초록만 입수 — 정확한 표본크기 및 임플란트 시스템 미공개.
 
 ## Summary
 
