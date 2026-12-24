@@ -282,12 +282,12 @@ def check_meta(f: dict, text: str, sq: str, is_pdf: bool):
             hangul = len(re.findall(r"[가-힣]", text[:15000])) > 1500          # page translated the title
             (err if hit < 0.6 and is_pdf and not hangul else warn).append(msg)
     a = re.split(r",|;|&|\band\b|\bet al", f.get("authors", "").lstrip("["))[0]
-    names = [w for w in re.findall(r"[^\W\d_]{2,}", fold(a).lower()) if len(w) > 2] or \
-            re.findall(r"[^\W\d_]{2,}", fold(a).lower())
+    toks = re.findall(r"[^\W\d_]{2,}", a)                           # "Ho JCY": surname Ho, initials JCY
+    names = [fold(w).lower() for w in toks if not w.isupper()] or [fold(w).lower() for w in toks]
     if names:
         h = fold(unicodedata.normalize("NFKC", text)).lower()
         hs = squash(text[:20000])
-        if not any(re.search(rf"\b{re.escape(w)}", h) or (len(w) > 5 and w in hs) for w in names):
+        if not any(re.search(rf"\b{re.escape(w)}" + (r"(?![a-z])" if len(w) < 3 else ""), h) or (len(w) > 5 and w in hs) for w in names):
             # PMC body text often carries no author list; then the name cannot be checked here
             body_author = re.search(r"association|organi[sz]ation|federation|academy|society|ministry|clinic|"
                                     r"committee|council|anonymous|협회|학회|보건|정부|식약", a, re.I)
