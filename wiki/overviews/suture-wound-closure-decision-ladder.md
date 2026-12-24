@@ -157,7 +157,7 @@ In high-tension GBR/augmentation sites, closure engineering determines regenerat
 
 | Confidence | 출처 | n | 결론 | 핵심 수치 |
 |---|---|---|---|---|
-| **sr** | [[suture-wound-closure/plonka-2017-flap-designs-flap-advancement-implant-therapy]] | — (SR) | 막 노출률 6.95–13.1%; **비노출 부위가 노출 부위보다 골증대 약 6배** | 노출 시 bone gain ↓~6× |
+| **sr** | [[suture-wound-closure/plonka-2017-flap-designs-flap-advancement-implant-therapy]] | — (SR) | 막 노출률 6.95–13.1%; **비노출 부위가 노출 부위보다 골증대 약 6배** (2편 메타분석) | 노출 시 bone gain ↓~6× |
 
 전진량 정량 분해(plonka SR) [확인]: 1차 수직절개 +1.1 mm, 2차 +1.9 mm, **골막이완절개(periosteal releasing incision) +5.5 mm** — 즉 대량 전진의 지배 인자는 골막이완절개. 전진 strata: <3 mm(minor) · 3–6 mm(moderate) · ≥7 mm(major).
 
