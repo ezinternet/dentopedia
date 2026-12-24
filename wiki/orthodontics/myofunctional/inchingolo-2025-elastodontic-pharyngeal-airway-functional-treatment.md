@@ -24,7 +24,7 @@ relations:
 
 Retrospective lateral-cephalometric three-arm comparison (n=50 growing Class II children, 6–12 y; Twin Block n=18, RPE n=16, AMCOP n=16) evaluating pharyngeal airway width change (SPAS/MAS/PAS) after functional/orthopedic treatment.
 
-All three appliances produced statistically significant airway enlargement; Twin Block yielded the largest gains (SPAS +2.14 mm, d=1.35), RPE was intermediate (SPAS +1.41 mm, d=0.84), and AMCOP the smallest but still positive (SPAS +0.85 mm, d=0.55); the dose-response pattern scaled with degree of mandibular advancement.
+All three appliances produced statistically significant airway enlargement; Twin Block yielded the largest gains (SPAS +2.14 mm, d=1.35), RPE was intermediate (SPAS +1.41 mm, d=0.84), and AMCOP the smallest but still positive (SPAS +0.85 mm, d=0.55); without an untreated control, growth cannot be separated from appliance effect [inference].
 
 All changes are 2D linear morphological measurements only — no AHI, SpO₂, polysomnography, or CBCT volumetry was performed, so improved airflow or reduced pediatric OSA is not established; results are hypothesis-generating.
 
@@ -32,7 +32,7 @@ All changes are 2D linear morphological measurements only — no AHI, SpO₂, po
 
 성장기 II급 아동 50명(6–12세; Twin Block 18명, RPE 16명, AMCOP 16명)에서 인두기도 폭(SPAS/MAS/PAS) 변화를 비교한 후향적 측방두부방사선 3군 비교 연구.
 
-세 장치 모두 기도를 유의하게 넓혔으며, Twin Block 가장 큼(SPAS +2.14 mm, d=1.35), RPE 중간(SPAS +1.41 mm, d=0.84), AMCOP 가장 작으나 양의 효과(SPAS +0.85 mm, d=0.55); 하악 전방 이동량에 비례한 용량-반응 양상.
+세 장치 모두 기도를 유의하게 넓혔으며, Twin Block 가장 큼(SPAS +2.14 mm, d=1.35), RPE 중간(SPAS +1.41 mm, d=0.84), AMCOP 가장 작으나 양의 효과(SPAS +0.85 mm, d=0.55); 무치료 대조군이 없어 성장 효과와 분리되지 않음 [추론].
 
 모든 변화는 2D 선형 형태학적 측정값으로 AHI·SpO₂·수면다원검사·CBCT 용적 측정 없음 — 기도 기능 개선이나 소아 폐쇄성 수면무호흡증(OSA) 감소는 입증되지 않은 가설 생성 수준.
 
@@ -46,7 +46,7 @@ Clinically: early functional/orthopedic treatment of mandibular retrusion is *as
 
 - First within-cohort, three-arm comparison of mechanistically distinct growing-patient appliances on the same pharyngeal airway parameters.
 - Supplies AMCOP-specific, effect-size–stratified airway benchmarks the elastodontic literature previously lacked.
-- Demonstrates a dose-response pattern: greater mandibular advancement (TB) → greater linear airway change.
+- Shows a between-appliance ordering, not a tested dose-response [inference]: greater mandibular advancement (TB) → greater linear airway change.
 - Explicitly bounds the claim — morphological, not functional; positions 2D cephalometry as a first-level step toward CBCT + sleep studies.
 
 ## Methodology
