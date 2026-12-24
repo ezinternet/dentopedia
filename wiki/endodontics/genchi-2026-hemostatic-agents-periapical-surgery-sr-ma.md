@@ -21,7 +21,7 @@ SR+MA of 10 RCTs and CCTs (388 teeth, ≥12-month follow-up) evaluating six hemo
 
 Pooled hemostatic efficacy was 63 ± 6.6%; global and meta-regression analyses found no significant between-agent differences, but network meta-analysis identified epinephrine and aluminum chloride as superior to collagen (P < .05); no other pairwise differences were significant.
 
-Hemostatic efficacy did not predict periapical surgery prognosis; only smoking showed a near-significant trend (P = .074), suggesting agent choice can be guided by cost and safety profile rather than differential efficacy.
+Hemostatic efficacy did not predict periapical surgery prognosis; only smoking showed a near-significant trend (P = .074), suggesting agent choice can be guided by cost and safety profile rather than differential efficacy [inference].
 
 ## 세줄요약
 
@@ -29,7 +29,7 @@ Hemostatic efficacy did not predict periapical surgery prognosis; only smoking s
 
 전체 지혈 효능 평균 63 ± 6.6%; 글로벌·메타회귀 분석에서는 제제 간 유의차가 없었으나, 네트워크 메타분석에서 에피네프린·알루미늄 클로라이드가 콜라겐보다 유의하게 우수했다(P<.05).
 
-지혈 효능과 예후는 무관했으며, 흡연만이 근접 유의 경향을 보여(P=.074) 임상적 제제 선택은 비용·안전성 기준으로 결정해도 됨을 시사한다.
+지혈 효능과 예후는 무관했으며, 흡연만이 근접 유의 경향을 보여(P=.074) 임상적 제제 선택은 비용·안전성 기준으로 결정해도 됨을 시사한다 [추론].
 
 ## Summary
 
@@ -39,7 +39,7 @@ The pooled hemostatic efficacy was **63 ± 6.6%**. Head-to-head comparisons via 
 
 No relationship was detected between hemostatic efficacy and periapical surgery prognosis. Among patient- and tooth-related variables, only **smoking** showed a trend toward significance (P = .074).
 
-**Clinical bottom line**: All commonly used hemostatic agents perform similarly (~63% efficacy). Collagen appears to be the weakest option per network MA. Agent choice may be guided by cost, availability, and tissue safety profile rather than differential efficacy. Ferric sulfate (황산제이철, Ferric Sulfate) vs. epinephrine (에피네프린, Epinephrine) remains a practical debate unresolved by this SR+MA — neither was significantly different from the other.
+**Clinical bottom line**: All commonly used hemostatic agents perform similarly (~63% efficacy). Collagen appears to be the weakest option per network MA. Agent choice may be guided by cost, availability, and tissue safety profile rather than differential efficacy [inference]. Ferric sulfate (황산제이철, Ferric Sulfate) vs. epinephrine (에피네프린, Epinephrine) remains a practical debate unresolved by this SR+MA — neither was significantly different from the other.
 
 ## Key Contributions
 
