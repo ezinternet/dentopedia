@@ -14,19 +14,19 @@ Anchor narrative review establishing the new glass-ionomer knowledge cluster; un
 
 ## Three-line Summary
 
-Narrative review of current evidence for GIC across restorative and preventive dentistry post-WHO Essential Medicines listing.
+Narrative review (J Dent Sci 2024) updating the clinical evidence for GIC (CGIC, HVGIC, RMGIC) across restorative and preventive dentistry applications following WHO's 2021 Essential Medicines listing and the Minamata Convention's amalgam phase-down.
 
-(incomplete)
+GIC use as restorative cement, luting cement, and dental sealant is well supported by current evidence; the liner/base indication remains debatable; HVGIC shows superior mechanical properties and durability for Atraumatic Restorative Treatment (ART).
 
-(incomplete)
+Although GIC's fluoride release, direct chemical adhesion, and biocompatibility are clinically valuable, the narrative format without quantitative synthesis limits the strength of evidence for each specific indication.
 
 ## 세줄요약
 
-WHO 필수의약품 목록 (Essential Medicines List) 등재 이후 글래스아이오노머시멘트 (Glass Ionomer Cement, GIC)의 임상 근거를 종합 정리한 서술적 총론.
+WHO 2021년 필수의약품 등재 및 수은에 관한 미나마타 협약 배경 아래, GIC(CGIC·HVGIC·RMGIC) 임상 적응증별 근거를 정리한 narrative review (J Dent Sci 2024).
 
-적응증별 분류: 강화형 GIC (High-Viscosity GIC, HVGIC)·복합형 GIC (Resin-Modified GIC, RMGIC)·일반형 GIC (Conventional GIC, CGIC) 및 화학 중합·광중합 특성에 따른 임상 역할 정의.
+수복 시멘트·합착 시멘트·치아 실란트로서의 사용은 근거 충분; 라이너/베이스 적응증은 근거 불충분; HVGIC는 ART에서 기계적 성능·내구성 우수.
 
-근거 충분: 복합수지 시멘트, 결합제, 장애아 돌봄용 치료재 (ART); 근거 미흡: 베이스/라이너 → 향후 임상 근거 필요.
+불소 방출·화학 접착·생체친화성이 임상적 강점이나, 정량적 합성 없는 narrative 형식이 특정 적응증 근거 강도를 제한한다.
 
 ## 1. Document Information
 Journal of Dental Sciences 19 (2024) Suppl., pp. S1–S9. Received 29 Jun 2024; available online 27 Jul 2024. Open access (CC BY-NC-ND). Faculty of Dentistry, University of Hong Kong.
