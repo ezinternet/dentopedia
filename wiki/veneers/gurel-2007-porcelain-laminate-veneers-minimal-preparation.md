@@ -20,11 +20,11 @@ relations:
 
 ## Three-line Summary
 
-Seminal clinical-technique paper (Dent Clin N Am 2007) establishing "minimal tooth preparation by design" — a three-step analog workflow (mock-up → wax-up → APT → silicone index) where the tooth is prepared through the patient-approved aesthetic pre-evaluative temporary (APT) rather than directly on enamel, referencing reduction to the final restorative contour.
+Clinical-technique paper (Dent Clin N Am 2007) establishing "minimal tooth preparation by design" — a three-step analog workflow (mock-up → wax-up → APT → silicone index) where the tooth is prepared through the patient-approved aesthetic pre-evaluative temporary (APT) rather than directly on enamel, referencing reduction to the final restorative contour.
 
 The APT serves both as a patient esthetic/phonetic/functional test drive before irreversible preparation and as the physical preparation guide: the same silicone index is passed to the ceramist so the laboratory reproduces the exact patient-approved contours.
 
-The conceptual contribution — that PLVs are conservative only when case selection, functional evaluation, and this communication chain are respected — became the foundational rationale for all subsequent digital and mock-up-guided minimal-preparation approaches; no quantitative outcome data are reported.
+The message — that PLVs are conservative only when case selection, functional evaluation, and this communication chain are respected; no quantitative outcome data are reported.
 
 ## 세줄요약
 
@@ -32,7 +32,7 @@ The conceptual contribution — that PLVs are conservative only when case select
 
 APT는 비가역적 삭제 전 환자의 심미·발음·기능 사전 평가 수단인 동시에 삭제 가이드; 동일 실리콘 인덱스를 기공소에 전달해 환자 승인 윤곽을 기공물로 재현.
 
-도재 라미네이트 비니어(Porcelain Laminate Veneer, PLV)가 "보존적"이 되려면 증례 선택·기능 평가·소통 체계가 모두 갖춰져야 한다는 원칙 정립 — 이후 디지털 스마일 디자인(Digital Smile Design, DSD)·CAD-CAM 목업 기반 최소삭제의 개념적 토대; 수치적 결과 데이터 없음.
+도재 라미네이트 비니어(Porcelain Laminate Veneer, PLV)가 "보존적"이 되려면 증례 선택·기능 평가·소통 체계가 모두 갖춰져야 한다는 원칙 제시; 수치적 결과 데이터 없음.
 
 ## Summary
 
@@ -46,7 +46,7 @@ Gürel (2007) is the canonical exposition of *minimally invasive porcelain lamin
 - Establishes the **APT (Aesthetic Pre-evaluative Temporary)** as both an evaluation device and a **preparation guide** — prepare *through* the APT.
 - Defines the analog communication chain **mock-up → wax-up → APT → silicone index**, with the same index transferred to the ceramist for outcome fidelity.
 - Embeds **functional evaluation** (occlusal scheme decision, e.g. canine guidance vs splinting) as a prerequisite before any reduction.
-- Provides the conceptual foundation later digitized by Digital Smile Design and CAD-CAM mock-up techniques (3D-DSP), and the basis for "APT-technique" clinical-performance follow-ups.
+- Anticipates the approach later digitized by Digital Smile Design and CAD-CAM mock-up techniques (3D-DSP), and the basis for "APT-technique" clinical-performance follow-ups.
 
 ## Methodology
 
