@@ -19,19 +19,19 @@ ParaPost 제품(티타늄 vented/serrated)을 FRC post와 직접 비교한 fract
 
 ## Three-line Summary
 
-In-vitro fracture-resistance study (108 mandibular premolars, 9 groups × 12): FRC-post groups pooled significantly higher fracture load than ParaPost groups (397.6 vs 265.6 N, P<0.001);
+In-vitro 2×4 factorial study (108 mandibular first premolars, 9 groups × 12) isolating post type (FRC vs titanium ParaPost) from core build-up material (Photo Core, LuxaCore, Core Max II ± bonding agent) on fracture resistance under 45° load.
 
-among the three core build-up materials (Photo Core, LuxaCore, Core Max II) no material was superior.
+Post type was the dominant factor: pooled FRC-post groups averaged 397.6 N vs 265.6 N for ParaPost groups (P<0.001); core material had no significant effect within either post type, and adding a bonding agent to Core Max II yielded only a non-significant gain.
 
-(incomplete)
+In vitro, post type affected fracture resistance more than core material did; clinical fracture risk was not tested.
 
 ## 세줄요약
 
-인비트로 파절저항 연구 (하악 소구치 108개, 9군×12): FRC post군의 통합 파절하중이 ParaPost군보다 유의하게 높음 (397.6 vs 265.6 N, P<0.001);
+인비트로 2×4 요인설계 (하악 소구치 108개, 9군×12): 포스트 종류(FRC vs 티타늄 ParaPost)와 코어 재료(Photo Core, LuxaCore, Core Max II ±접착제)가 45° 하중 파절저항에 미치는 영향을 분리 분석.
 
-3가지 core 재료(Photo Core, LuxaCore, Core Max II) 간 우열은 없음.
+포스트 종류가 결정적 인자: FRC 통합 파절하중 397.6 N vs ParaPost 265.6 N (P<0.001); 각 포스트 내에서 코어 재료 간 유의차 없고, Core Max II에 접착제 추가도 유의미한 증가 없음.
 
-(incomplete)
+실험실 조건에서는 코어 재료보다 포스트 종류가 파절저항에 더 큰 영향을 주었고, 임상 파절 위험은 평가하지 않았다.
 
 ## 1. Document Information
 
