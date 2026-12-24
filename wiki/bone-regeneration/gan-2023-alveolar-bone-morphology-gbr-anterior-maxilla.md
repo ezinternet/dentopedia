@@ -20,7 +20,7 @@ relations:
 
 Single-center retrospective study (n=28 patients, anterior maxilla, delayed single implant + simultaneous GBR with DBBM + resorbable collagen membrane) measuring 3D CBCT graft volume change from immediate postop (T1) to 6 months (T2).
 
-Mean grafted bone resorption was 49.78% at 6 months; only pre-operative CBCT bone morphology predicted resorption: bone concavity depth (BCD) ≥1.03 mm (r=−0.872, p<0.001) and bone concavity angulation (BCA) <155.3° (p<0.001) were associated with significantly lower resorption.
+Mean grafted bone resorption was 49.78% at 6 months; only pre-operative CBCT bone morphology predicted resorption: bone concavity depth (BCD) ≥1.03 mm (r=0.872 as printed, p<0.001) and bone concavity angulation (BCA) <155.3° (p<0.001) were associated with significantly lower resorption.
 
 Conventional clinical variables (age, gender, implant brand, material) showed no predictive value, making pre-op CBCT morphology assessment the actionable tool for case selection and patient counseling in anterior GBR.
 
@@ -28,7 +28,7 @@ Conventional clinical variables (age, gender, implant brand, material) showed no
 
 전방 상악 지연 임플란트+동시 GBR(DBBM+콜라겐막) 28명 후향적 연구 — 수술 직후(T1)~6개월(T2) 3D CBCT로 이식재 체적 변화 측정.
 
-6개월 평균 이식재 흡수율 49.78%; 흡수를 유의하게 예측하는 유일한 인자는 술전 골오목 깊이(Bone Concavity Depth, BCD)≥1.03 mm(r=−0.872, p<0.001)와 골오목 각도(Bone Concavity Angulation, BCA)<155.3°(p<0.001).
+6개월 평균 이식재 흡수율 49.78%; 흡수를 유의하게 예측하는 유일한 인자는 술전 골오목 깊이(Bone Concavity Depth, BCD)≥1.03 mm(r=0.872 원문 표기, p<0.001)와 골오목 각도(Bone Concavity Angulation, BCA)<155.3°(p<0.001).
 
 나이·성별·임플란트 브랜드·재료 등 임상 변수는 예측력 없음 — 술전 CBCT 골형태가 전방 GBR 증례 선택·환자 상담의 핵심 도구임을 시사.
 
@@ -63,7 +63,7 @@ The mean resorption rate of grafted bone (RRGB) at 6 months was **49.78%** — n
 
 | Predictor | r | p |
 |---|---|---|
-| BCD (bone concavity depth) | −0.872 | <0.001 |
+| BCD (bone concavity depth) | 0.872 (as printed) | <0.001 |
 | BCA (bone concavity angulation) | 0.686 | <0.001 |
 | Age, gender, material, angulation, brand | NS | >0.05 |
 
