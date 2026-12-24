@@ -16,14 +16,14 @@ tags: [P-gingivalis, keystone-pathogen, complement, C5aR, TLR2, gingipains, SerB
 ## Three-line Summary
 Narrative review systematically detailing the molecular arsenal of P. gingivalis immune subversion at three levels: (1) epithelial invasion via FimA–β1-integrin with SerB dephosphorylation of NF-κBp65 suppressing CXCL8; (2) gingipain-mediated C3 degradation (all complement pathways blocked) while independently generating C5a; (3) C5aR–TLR2 crosstalk in macrophages suppressing iNOS killing and IL-12/IFN-γ via cAMP-PKA–GSK3β and ERK1/2-IRF-1.
 
-C5aR-knockout mice fail to be colonized by P. gingivalis, develop no dysbiosis, and sustain no bone loss — placing C5aR as the single required host receptor for P. gingivalis-driven periodontal disease; P. gingivalis also regulates ~30% of its expressed proteome depending on niche context (community vs. planktonic vs. epithelial).
+C5aR-knockout mice fail to be colonized by P. gingivalis, develop no dysbiosis, and sustain no bone loss — identifying C5aR as a host receptor required in this mouse model for P. gingivalis-driven periodontal disease; P. gingivalis also regulates ~30% of its expressed proteome depending on niche context (community vs. planktonic vs. epithelial).
 
 These mechanisms collectively allow a quantitatively minor organism to sustain a nutrient-rich inflammatory dysbiosis benefiting the entire community, with C5aR and the complement–TLR2 crosstalk axis identified as high-priority therapeutic targets.
 
 ## 세줄요약
 P. gingivalis 숙주 면역 조작의 분자 기전 3단계 Narrative review: (1) FimA–β1-integrin 침투 + SerB CXCL8 억제; (2) gingipain의 C3 분해(보체 전 경로 차단) + 독자적 C5a 생성; (3) C5aR–TLR2 crosstalk으로 대식세포 iNOS·IL-12/IFN-γ 억제.
 
-C5aR 결핍 마우스는 P. gingivalis 집락화·dysbiosis·골 소실이 모두 차단 → C5aR이 치주질환의 필수 숙주 수용체; P. gingivalis는 서식 맥락(군집/부유/상피)에 따라 단백질체의 ~30%를 차등 조절.
+C5aR 결핍 마우스는 P. gingivalis 집락화·dysbiosis·골 소실이 모두 차단 → 마우스 모델에서 C5aR이 필요; P. gingivalis는 서식 맥락(군집/부유/상피)에 따라 단백질체의 ~30%를 차등 조절.
 
 정량적으로 소수인 P. gingivalis가 공동체 전체에 이익이 되는 영양 풍부한 염증성 dysbiosis를 유지하는 기전이 밝혀지며, C5aR 및 보체–TLR2 crosstalk이 주요 치료 표적으로 확인.
 
