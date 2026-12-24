@@ -19,19 +19,19 @@ text_filename: yu-2023-mandibular-advancement-aligner-vs-functional-class-ii-sr-
 
 ## Three-line Summary
 
-SR+MA (9 controlled trials, n=283): mandibular advancement aligners and traditional functional appliances give comparable skeletal/dental Class II correction (SNA/SNB/ANB/overjet n.s.);
+SR+MA (9 clinical controlled trials, n=283; PubMed/WoS/Embase/Cochrane + four Chinese databases; ROBINS-I appraisal; RevMan 5.4/Stata 17.0) comparing mandibular advancement (MA) clear aligners to traditional functional appliances for skeletal Class II malocclusion in growing patients.
 
-aligners control lower-incisor proclination better (1.94 deg less) but produce less mandibular ramus growth (Co-Go 1.10 mm less).
+SNA, SNB, ANB, mandibular body length (Go-Pog), upper-incisor inclination (U1-SN), and overjet showed no significant difference between MA aligners and functional appliances; aligners controlled lower-incisor labial proclination better (1.94° less) but functional appliances achieved 1.10 mm more mandibular ramus growth (Co-Go).
 
-(incomplete)
+For growing skeletal Class II, MA aligner delivers overjet/ANB correction comparable to conventional functional appliances with better lower-incisor anchorage control, but is weaker at stimulating true ramus/condylar growth — partially superseded by Huang 2026 SR+MA (n=465) which found no significant ramus-growth difference; prefer Huang 2026 for current decisions (abstract-only ingest).
 
 ## 세줄요약
 
-SR+MA(대조연구 9편, n=283): MA aligner와 전통적 functional appliance의 골격·치성 Class II 교정은 유사(SNA/SNB/ANB/overjet 무의미).
+SR+MA (임상 대조연구 9편, n=283; PubMed/WoS/Embase/코크란 + 중국 4개 데이터베이스; ROBINS-I; RevMan 5.4/Stata 17.0): 성장기 환자에서 하악전방유도(MA) 투명교정 vs 전통 기능성장치 비교.
 
-aligner가 하악 전치 순측경사를 더 잘 억제(1.94도 적음)하나 하악지 성장(Co-Go)은 1.10 mm 적음.
+SNA/SNB/ANB/하악체 길이(Go-Pog)/상악절치 경사(U1-SN)/overjet 모두 MA 투명교정 vs 기능성장치 유의차 없음; 투명교정이 하악전치 순측경사 1.94° 더 적게 허용(앵커리지 이점), 기능성장치는 하악지 성장(Co-Go) 1.10 mm 더 유도.
 
-(incomplete)
+성장기 골격성 Class II에서 MA 투명교정은 기능성장치와 동등한 overjet/ANB 교정 + 우수한 하악전치 앵커리지 조절이나 진성 하악지/과두 성장 유도에서 약함 — Huang 2026 SR+MA(n=465)에서 하악지 성장 차이가 유의하지 않아 부분 대체됨; 현재 결정에는 Huang 2026 우선 참조 (초록만 확보).
 
 ## 1. Document Information
 
