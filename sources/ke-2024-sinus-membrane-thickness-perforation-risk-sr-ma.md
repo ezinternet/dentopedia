@@ -19,19 +19,19 @@ Membrane thickness is repeatedly cited as a Schneiderian-membrane perforation ri
 
 ## Three-line Summary
 
-SR+MA of 11 CBCT-based observational studies (1841 lateral sinus lifts): the Schneiderian membrane is significantly thinner in perforation cases (MD −0.91 mm, 95% CI −1.48 to −0.33), but no thickness cutoff (2 / 1.5 / 1 mm) predicts perforation rate — so thickness matters as a continuous trend but offers no clean clinical threshold.
+PROSPERO-registered SR+MA (11 CBCT-based observational studies, 1841 lateral-window sinus lifts, all NOS=7, 2014–2023) testing whether Schneiderian membrane thickness predicts intraoperative perforation.
 
-(incomplete)
+Membrane thickness was significantly lower in perforation cases on the continuous scale (MD −0.91 mm, 95% CI −1.48 to −0.33, I²=94%), yet no thickness cutoff (2 / 1.5 / 1 mm) yielded a significant odds ratio; the authors cite another study reporting a U-shaped relationship, which this meta-analysis did not itself test.
 
-(incomplete)
+Thinner Schneiderian membrane on preoperative CBCT is a continuous risk signal, but no validated cutoff should be used for clinical triage; thickness is one confounded factor among many.
 
 ## 세줄요약
 
-11편 CBCT 관찰연구(측방창 상악동거상술 1841건) SR+MA — 천공 증례에서 슈나이더막(Schneiderian membrane)이 유의하게 더 얇았으나(MD −0.91 mm), 2/1.5/1 mm 어떤 절단값도 천공률과 유의한 관계가 없었다.
+PROSPERO 등록 SR+MA (CBCT 기반 관찰 연구 11편, 측방창 상악동거상술 1841건, 모두 Newcastle-Ottawa Scale 7): 슈나이더막 두께가 천공 예측인자인지 검증.
 
-막 두께는 연속 변수로서의 경향은 있으나 임상에서 쓸 명확한 임계값은 없음.
+연속형 분석에서 천공 증례의 막이 유의하게 더 얇았으나 (MD −0.91 mm, 95% CI −1.48~−0.33, I²=94%), 2·1.5·1 mm 어떤 절단값도 유의 오즈비를 내지 못함 — 저자들은 U자형 관계를 보고한 타 연구를 인용(본 메타분석이 검증한 것은 아님).
 
-(incomplete)
+얇은 막은 연속형 위험 신호이나 임상적으로 활용 가능한 절단값은 없으며, 두께 하나만으로 환자 선별을 결정하지 말 것.
 
 ## 1. Document Information
 
