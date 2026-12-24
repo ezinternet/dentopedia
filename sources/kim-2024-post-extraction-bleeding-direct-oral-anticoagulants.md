@@ -19,19 +19,19 @@ text_filename: kim-2024-post-extraction-bleeding-direct-oral-anticoagulants.txt
 
 ## Three-line Summary
 
-Korean single-center retrospective cohort (NHIS Ilsan Hospital, 2015–2021;
+Korean single-center retrospective cohort (NHIS Ilsan Hospital, 2015–2021; n=293 patients, 414 teeth) comparing post-extraction bleeding between DOAC continuation (n=246) and discontinuation (n=47) groups.
 
-n=293 patients, 414 teeth) — continuing DOAC therapy during tooth extraction did not significantly increase post-extraction bleeding vs discontinuing (12/246 = 4.9% continued vs 0/47 discontinued, P=0.122).
+Post-extraction bleeding occurred in 12 of 246 continued and 0 of 47 discontinued patients (P=0.122), with INR 1.15 vs 1.13 (P=0.866); the abstract prints 8.5% for this 12/246 while the body prints 4.9%.
 
-(incomplete)
+Continuing DOAC therapy did not significantly increase post-extraction bleeding in this retrospective study with a small discontinuation group; the authors consider local hemostatic management important.
 
 ## 세줄요약
 
-한국 단일기관 후향 코호트(국민건강보험 일산병원, 환자 293명·치아 414개) — 발치 시 직접경구항응고제(DOAC) 유지군과 중단군 간 발치 후 출혈에 유의한 차이가 없어(유지군 4.9% vs 중단군 0%, P=0.122), DOAC 중단 없이 발치 가능함을 시사.
+한국 단일기관 후향 코호트(국민건강보험 일산병원, 2015–2021; 환자 293명·치아 414개): DOAC 유지(246명) vs 중단(47명) 발치 후 출혈 비교.
 
-(incomplete)
+출혈: 유지군 246명 중 12명 vs 중단군 47명 중 0명, 유의차 없음(P=0.122); INR 1.15 vs 1.13(P=0.866). 원문은 같은 12/246을 초록에서 8.5%, 본문에서 4.9%로 다르게 표기.
 
-(incomplete)
+DOAC 유지가 발치 후 출혈을 유의하게 증가시키지 않음; 무외상 술기·봉합·젤라틴 스폰지·트라넥삼산 양치액 등 국소 지혈이 중요하다고 저자들은 평가; 중단군이 작은 후향 연구.
 
 ## 1. Document Information
 
