@@ -25,7 +25,7 @@ SR+MA (12 publications, 8 independent studies; Medline/Embase/CENTRAL/Scopus to 
 
 NDIs showed no significant difference from RDIs in implant survival rate or marginal bone loss, yet delivered significantly better patient satisfaction (VAS) and oral health-related quality of life (OHIP).
 
-For elderly and atrophic-ridge patients requiring mandibular overdentures, NDIs are a valid graft-avoidance first-line option combining equivalent biological outcomes with superior patient-reported outcomes.
+For elderly and atrophic-ridge patients requiring mandibular overdentures, NDIs may be an alternative where bone is limited: no significant difference in survival or bone loss, with better patient-reported outcomes.
 
 ## 세줄요약
 
@@ -33,7 +33,7 @@ SR+MA (12편, 독립 연구 8편; Medline/Embase/CENTRAL/Scopus, 2022년 7월까
 
 임플란트 생존율·변연골소실(Marginal Bone Loss, MBL): 두 군 간 유의차 없음; 환자 만족도(Visual Analogue Scale, VAS)·구강건강 관련 삶의 질(Oral Health Impact Profile, OHIP): NDI가 유의하게 우수.
 
-노령·위축 하악 무치악 환자의 피개의치에서 NDI는 생물학적 동등성 + 환자보고결과 우위를 갖춘 최소침습 1차 선택지로 지지.
+노령·위축 하악 무치악 환자의 피개의치에서 NDI는 생존·골소실에 유의차가 없고 환자보고결과가 더 좋아 대안이 될 수 있음.
 
 ## Summary
 
