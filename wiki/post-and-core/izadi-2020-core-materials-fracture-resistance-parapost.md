@@ -25,7 +25,7 @@ In-vitro 2×4 factorial study (108 mandibular first premolars, 9 groups × 12) i
 
 Post type was the dominant factor: pooled FRC-post groups averaged 397.6 N vs 265.6 N for ParaPost groups (P<0.001); core material had no significant effect within either post type, and adding a bonding agent to Core Max II yielded only a non-significant gain.
 
-The clinical implication is clear: when restoring an endodontically treated tooth with a post, the choice of fiber vs metal post drives fracture behavior far more than which composite core material is selected.
+In vitro, post type affected fracture resistance more than core material did; clinical fracture risk was not tested.
 
 ## 세줄요약
 
@@ -33,11 +33,11 @@ The clinical implication is clear: when restoring an endodontically treated toot
 
 포스트 종류가 결정적 인자: FRC 통합 파절하중 397.6 N vs ParaPost 265.6 N (P<0.001); 각 포스트 내에서 코어 재료 간 유의차 없고, Core Max II에 접착제 추가도 유의미한 증가 없음.
 
-임상적 시사점: 근관치료치에 포스트를 식립할 때, 어떤 복합레진 코어를 사용하느냐보다 파이버 vs 금속 포스트 선택이 파절저항을 훨씬 크게 결정한다.
+실험실 조건에서는 코어 재료보다 포스트 종류가 파절저항에 더 큰 영향을 주었고, 임상 파절 위험은 평가하지 않았다.
 
 ## Summary
 
-Izadi et al. (2020) ran a 2×4 factorial in-vitro study (108 mandibular first premolars) to separate two questions: does post type (fiber-reinforced composite vs titanium **ParaPost**, Coltène/Whaledent) matter, and does core build-up material (Photo Core, LuxaCore, Core Max II ± bonding) matter, for fracture resistance of endodontically treated teeth restored under full-metal crowns? Post type mattered strongly: pooled FRC-post groups reached 397.6 N versus 265.6 N for pooled ParaPost groups (P<0.001). Core material did not — no core product was significantly better than another within either post type, and adding a bonding agent to Core Max II gave only a small non-significant gain. The highest single group was FRC + Core Max II with bonding (423.7 N); the lowest was ParaPost + LuxaCore (242.3 N). The clinical implication: the choice between fiber and metal post drives fracture behavior far more than which composite core material is used.
+Izadi et al. (2020) ran a 2×4 factorial in-vitro study (108 mandibular first premolars) to separate two questions: does post type (fiber-reinforced composite vs titanium **ParaPost**, Coltène/Whaledent) matter, and does core build-up material (Photo Core, LuxaCore, Core Max II ± bonding) matter, for fracture resistance of endodontically treated teeth restored under full-metal crowns? Post type mattered strongly: pooled FRC-post groups reached 397.6 N versus 265.6 N for pooled ParaPost groups (P<0.001). Core material did not — no core product was significantly better than another within either post type, and adding a bonding agent to Core Max II gave only a small non-significant gain. The highest single group was FRC + Core Max II with bonding (423.7 N); the lowest was ParaPost + LuxaCore (242.3 N). The clinical implication: the choice between fiber and metal post affected fracture resistance more than which composite core material was used (in vitro).
 
 ## Key Contributions
 
