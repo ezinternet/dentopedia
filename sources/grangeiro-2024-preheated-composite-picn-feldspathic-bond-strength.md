@@ -1,7 +1,7 @@
 ---
 title: "Preheated Composite as an Alternative for Bonding Feldspathic and Hybrid Ceramics: A Microshear Bond Strength Study"
 authors: Manassés Tercio Vieira Grangeiro, Camila da Silva Rodrigues, Natalia Rivoli Rossi, Karina Barbosa Souza, Renata Marques de Melo, Marco Antonio Bottino
-year: 2024
+year: 2023
 doi: 10.3290/j.jad.b4279775
 category: [resin-bonding]
 pdf_path: /Users/oracleneo/llm-wiki/papers/grangeiro-2024-preheated-composite-picn-feldspathic-bond-strength.pdf
@@ -15,23 +15,23 @@ source_collection: external
 
 ## Three-line Summary
 
-In vitro microshear bond strength study (n=180 per material, 12 groups): preheated composite (68°C) achieved highest µSBS to both feldspathic ceramic and PICN;
+In vitro microshear bond strength study (n=180 total, 12 groups; Vita Mark II feldspathic and Vita Enamic PICN; HF etching + Monobond N silane; baseline 24 h vs 5,000 thermocycles 5–55°C) comparing three luting strategies for silica-based ceramics.
 
-thermocycling reduced all groups' bond strength, with preheated composite remaining superior after aging.
+Preheated composite (68°C, Filtek P60) achieved the highest µSBS to both feldspathic ceramic and PICN at baseline and after thermocycling, ahead of resin cement (Multilink N) and flowable composite (Tetric N Ceram), which were similar to each other on feldspathic ceramic; all groups declined significantly after 5,000 cycles.
 
-(incomplete)
+Preheated composite is a viable alternative to conventional resin cement for silica-based ceramic adhesive cementation; flowable composite was lowest on PICN, where the authors do not encourage it.
 
 ## 세줄요약
 
-인 비트로 미세전단결합강도 연구 (재료당 n=180, 12그룹): 예열 복합레진(68°C)이 장석질 도재와 PICN 모두에서 가장 높은 결합강도를 달성했으며, 열순환 후에도 우위 유지;
+In vitro 미세전단결합강도(Microshear Bond Strength, µSBS) 연구(n=180, 12군; Vita Mark II 장석질 도재 및 Vita Enamic PICN; HF 산처리 + Monobond N 실란; 24시간 기저시 vs 열순환 5,000회): 실리카계 도재에 대한 3종 합착 전략 비교.
 
-유동성 복합레진은 모든 조건에서 가장 낮은 값을 보였다.
+예열 복합레진(68°C, Filtek P60)이 장석질 도재와 PICN(폴리머 침윤 세라믹 네트워크, Polymer Infiltrated Ceramic Network, PICN) 모두에서 기저시·열순환 후 최고 µSBS 달성 — 전통 레진 시멘트(Multilink N)와 유동성 복합레진(Tetric N Ceram) 초과; 모든 군에서 5,000 열순환 후 유의한 감소.
 
-(incomplete)
+실리카계 도재 접착 합착에서 예열 복합레진은 전통 레진 시멘트보다 우수한 대안이며, 유동성 복합레진은 PICN에서 최저라 저자들이 권장하지 않음(장석질에서는 레진 시멘트와 비슷).
 
 ## 1. Document Information
 
-- **Journal**: Journal of Adhesive Dentistry, 2023 (published as 2024); 25:159–166
+- **Journal**: Journal of Adhesive Dentistry, 2023 ; 25:159–166
 - **DOI**: 10.3290/j.jad.b4279775
 - **Study type**: In vitro experimental
 - **Institution**: UNESP São José dos Campos, Brazil; Anhanguera University; Federal University of Pelotas
