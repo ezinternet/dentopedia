@@ -307,7 +307,7 @@ tags: []
 - [[implants/isq/huang-2016-influencing-factors-implant-stability-quotient]] — 후향적(단일술자 SICace 329개): 다변량회귀로 T1 ISQ 유의요인 7개·T2 3개 규명(직경·토크만 양쪽 공통)
 - [[implants/isq/quesada-garcia-2012-implant-diameter-localization-prgf-stability]] — 전향적(235개, 12주 ISQ): 좁은 직경·상악 위치는 낮은 ISQ(P<.001/.006), PRGF 사용은 최고 ISQ(P=.011)
 - [[implants/isq/balshi-2005-rfa-immediately-loaded-maxillary-mandibular]] — 전향적(344 Brånemark, 완전 자료 276개, 90d): ISQ dip(70.4→66.4 at 30d)→회복(68.8, 수술 당일보다는 낮음 p=.03); 상악·연질골에서 ISQ 더 낮음, 성별 차이는 수술 당일만; 생존율 98.5%
-- [[implants/isq/kim-2013-implant-stability-retrospective-rfa-isq]] — 후향적(90 Osstem, 72명): ø5mm·하악이 ISQ ~5 유의하게 높음; 길이(10–13mm) 효과 비유의; 모든 군 ISQ 65 초과
+- [[implants/isq/kim-2013-implant-stability-retrospective-rfa-isq]] — 후향적(90 Osstem, 72명): ø5mm·하악이 ISQ ~5 유의하게 높음; 길이(10–13mm) 효과 비유의; 대부분 ISQ 65 이상
 - [[implants/isq/won-2008-smartpeg-sterilization-rfa-implant-stability]] — in-vitro(Osstell SmartPeg): 400회 반복측정·6가지 소독법 후 ISQ 변화 없음; 자기손실 임계 150°C — 임상 autoclave(132°C) 안전
 - [[implants/isq/turkyilmaz-2008-bone-density-implant-stability-success]] — 후향적(300 implants, 111명): CT 골밀도(HU) ↔ 삽입토크 r=0.77·ISQ r=0.88 강한 상관; 실패군 저HU/토크/ISQ(267HU·21.8Ncm·46.5) vs 성공군(645HU·37.2Ncm·67.1), 3년 생존 93.3%
 - [[implants/isq/debruyne-2017-isq-laser-vibrometry-resonance-frequency]] — in-vitro(20 implants): 레이저 도플러 진동측정으로 공명주파수 포착 후 Osstell 알고리즘 재계산 — 간접 vs 직접 ISQ r=0.99, Osstell ISQ 산출 알고리즘 검증
@@ -563,7 +563,7 @@ tags: []
 - [[bone-regeneration/ridge-preservation/park-2022-prf-gbr-damaged-socket-yonsei]] — Park 2022 (Yonsei) 개 실험: sticky bone(PRF+DPBM) ≈ GBR(콜라겐 멤브레인+DPBM) — 8주 신생골 형성 차이 없음; PRF 오히려 osteocalcin·VEGF·IL-6↑ (DOI 10.1111/jcpe.13742)
 - [[bone-regeneration/ridge-preservation/couso-queiruga-2021-post-extraction-dimensional-changes-systematic]] — 체계적 문헌고찰·메타분석 (SR+MA, n=28 연구·20 풀링) — 발치 후 자연치유 시 비대구치는 수평 2.5–2.7 mm, 수직 협측 1.7 mm 흡수되고, 대구치는 수평 3.6 mm 흡수되어 치조제보존술 비교의 기준 수치를 제공한다.
 - [[bone-regeneration/ridge-preservation/lee-2018-flap-management-alveolar-ridge-preservation]] — 체계적 문헌고찰·메타분석 (SR+MA, 11편: RCT 9, CCT 2) — 치조제 보존술에서 판막 거상과 무판막의 골 폭·높이 차이는 유의하지 않으나, 판막 거상은 각화치은 폭을 평균 3.21 mm 더 감소시켜 무판막 접근이 연조직 보존에 유리하다.
-- [[bone-regeneration/lee-2015-dehydrothermal-crosslinked-collagen-membrane-dehiscence-rct]] — Lee 2015 · rct(n=28) · 임플란트 열개결손 GBR에서 열탈수가교막(DCM) vs 비가교막(NCM); 16주 두 막 모두 유의 개선, DCM 분해 지연(잔존막)·양호한 조작성·합병증 증가 없음
+- [[bone-regeneration/lee-2015-dehydrothermal-crosslinked-collagen-membrane-dehiscence-rct]] — Lee 2015 · rct(n=28) · 임플란트 열개결손 GBR에서 열탈수가교막(DCM) vs 비가교막(NCM); 16주 두 막 모두 유의 개선, 단 결손폭·결손고 감소는 DCM이 유의하게 작음(1.7 vs 3.5 mm), 노출은 유사(3 vs 2)
 - [[bone-regeneration/wessing-2016-noncrosslinked-collagen-membrane-dehisced-implant-rct]] — Wessing 2016 · rct · 열개 단일임플란트 GBR 다기관 RCT; 신규 비가교막 creos xenoprotect(CXP) vs 기준막(BG), CXP 골증대량↑·노출↓ 경향(중간결과)
 - [[bone-regeneration/wang-2025-gelatin-polylactic-acid-pla-membrane-gbr-rct]] — Wang 2025 · rct(n=32) · 젤라틴/PLA(GT/PLA) 차폐막 vs 상용 Guidor® PLA막; 6개월 생존 100%, 골흡수·골생성효율·노출·감염 군간 유의차 없음 → GT/PLA 비열등
 - [[bone-regeneration/ridge-preservation/schropp-2003-bone-healing-soft-tissue]] — 전향적 임상·방사선학 추적 (Prospective Clinical-Radiographic Study, n=46) — 단일 소구치/대구치 발치 후 12개월간 치조제 흡수의 약 2/3가 첫 3개월 내 발생하며 협설측 폭은 약 50% 감소하여, 발치 후 치조제 보존술 필요성의 가장 인용도 높은 임상 근거를 제공한다.
