@@ -4427,7 +4427,7 @@ tags: []
 - [[implants/heimes-2023-macrogeometry-primary-stability-implants-narrative-review]] — Heimes 2023 · narrative-review: macrogeometry(직경·테이퍼·나사·거친표면)가 골접촉 면적·일차안정성 결정
 - [[implants/osteotomy-thermal/di-stefano-2018-undersizing-tapping-bic-primary-stability-bovine-histomorphometric]] — Di Stefano 2018 · in-vitro(소 늑골): 토크-깊이 적분이 tapped·undersized 부위에서도 BIC·안정성 반영, undersizing-안정성 선형
 - [[implants/isq/cappare-2015-initial-bic-insertion-torque-depth-integral-in-vivo]] — Capparé 2015 · prospective(in vivo): 순간 토크측정 모터 토크/깊이 적분과 초기 BIC 상관 (webpage capture, 수치 미검증)
-- [[implants/isq/nkenke-2003-implant-stability-histomorphometry-cadaver-correlation]] — Nkenke 2003 · in-vitro(인체 cadaver, 48impl): 일차안정성-CT 골밀도·histomorphometry 상관 (고전 anchor, webpage capture)
+- [[implants/isq/nkenke-2003-implant-stability-histomorphometry-cadaver-correlation]] — Nkenke 2003 · in-vitro(인체 cadaver, 48impl): RFA는 설측 피질골 높이·BIC와 상관, CT 골밀도·BV/TV와는 상관 없음 (webpage capture)
 - [[implants/isq/al-juboori-2024-cortical-thickness-implant-stability-sr]] — Al-Juboori 2024 · sr: 두꺼운 cortical bone이 일차·이차 안정성 모두 향상(IT·ISQ 상승)
 - [[implants/leblebicioglu-kurtulus-2022-fea-implant-design-bone-density-stress]] — Leblebicioğlu Kurtuluş 2022 · in-vitro(FEA): D4 저밀도골·cortical 두께 감소가 임플란트 주위 응력 증가, 나사 설계·지대주 각도가 응력분포 좌우 (webpage capture)
 - [[implants/singh-2024-influence-implant-design-length-stress]] — Singh 2024 · in-vitro(2D FEA): 픽스쳐 길이 6 vs 10 mm 분리 비교, 10 mm가 계면 von Mises 응력 일관 낮음(step 수직 188→35.44 MPa), 사면>수직, D4·즉시하중 (pubmed-text)
