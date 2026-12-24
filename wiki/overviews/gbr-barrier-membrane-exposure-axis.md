@@ -27,7 +27,7 @@ relations:
 > - 통합 명제: GBR 성공은 차폐막을 묻힌 상태로(submerged) 혈류 공급되게 유지하는 데 좌우 — 노출은 막 브랜드보다 연조직·판막 관리가 결정.
 > - **[2026-12-16 보강] 블록 이식에서도 같은 실패 모드**: 상악 동종골 블록 361개 SR+MA에서 실패 9개(2.4%)가 전부 1–2개월 안에, 주로 **조기 막 노출** 때문이었다 (Monje 2014; 수평 증대 4.79 mm, 임플란트 생존 96.9%) — 노출 관리가 입자골 GBR뿐 아니라 블록 증대의 성패도 가른다.
 > - 축1(재료·가교): 화학적 가교 (Cross-linking) 막은 골 증대 이득 없이 노출 ~30% 더 많음(Wessing 2018 SR+MA, 20편) — 비가교 또는 물리적 가교 막 선호.
-> - 가교 "방법"이 문제이지 가교 자체가 문제 아님 — 탈수열 가교 (Dehydrothermal Cross-linking, DHT) 막은 노출 신호 없이 분해만 느림(Lee 2015 RCT).
+> - 가교 "방법"이 문제이지 가교 자체가 문제 아님 — 탈수열 가교 (Dehydrothermal Cross-linking, DHT) 막은 노출 증가는 없었으나 결손 감소가 비가교막보다 작았음(Lee 2015 RCT).
 > - 합성 젤라틴/폴리락트산 (Polylactic Acid, PLA) 막은 상용 PLA 매트릭스에 비열등(6개월 골흡수·골생성·노출·감염 동등) — 저비용 대안(Wang 2025 RCT, 단일치 결손).
 > - 축2(막 구성): 콜라겐 막 이중층은 단일층 대비 이득 없음(Choi 2017); 골이식 + 흡수성 막은 자연치유 대비 수평 −2.19mm·수직 −1.72mm 흡수 감소(Troiano 2018 SR+MA+TSA — **단, 이 논문은 위키에서 Canullo 2021 네트워크 메타분석 (Network Meta-Analysis, NMA)에 의해 supersede 표시됨**; 방향은 뒤집히지 않고 재료 순위가 추가된 것).
 > - 축2 확장 — "막을 한 겹 더" 논쟁은 메쉬 위에서도 반복된다: 천공형 티타늄 강화 dPTFE 메쉬 위 콜라겐막 추가는 SR에서 수직골증가·합병증 차이 없음(Yousefi-Koma 2025, RCT 3편)이나, 정작 핵심 RCT는 콜라겐막 **생략**의 비열등성 입증에 실패(Urban 2025, 4.1 vs 4.5mm) — 현 근거로 생략 지지 불가.
@@ -63,7 +63,7 @@ Across the collagen-membrane, synthetic-membrane, and titanium-mesh literature, 
 
 1. **Chemical cross-linking raises exposure risk without a clear bone-gain payoff.** Wessing 2018 SR+MA (20 controlled studies) found cross-linked membranes exposed ~30% more often than non-cross-linked, while collagen-membrane + particulate lateral GBR was effective overall and simultaneous vs subsequent implant placement gave similar survival. [확인 — SR+MA]
 2. **Non-cross-linked resorbable membranes trend to higher bone gain + lower exposure.** Wessing 2016 multicenter RCT (creos xenoprotect/CXP vs reference) showed a non-significant trend favoring CXP on both bone gain and exposure at dehisced single-implant sites — directionally consistent with Axis-1 proposition 1, but interim. [확인 RCT, but interim/NS]
-3. **Cross-linking by dehydrothermal (physical) route behaves benignly.** Lee 2015 RCT (n=28 dehiscence) found dehydrothermally cross-linked (DCM) vs non-cross-linked (NCM) collagen both improved clinical/CBCT parameters at 16 weeks; DCM showed slower degradation (residual leaflets) **without** the elevated exposure signal attributed to chemically cross-linked membranes — i.e. cross-linking *method* matters, not cross-linking per se. [확인 RCT]
+3. **Dehydrothermal (physical) cross-linking did not raise exposure, but resolved less defect.** Lee 2015 RCT (n=28 dehiscence) found dehydrothermally cross-linked (DCM) vs non-cross-linked (NCM) collagen both improved at 16 weeks; DCM showed residual leaflets and similar exposure (3 vs 2), but significantly smaller reduction of defect width and height than NCM. [확인 RCT]
 4. **A synthetic gelatin/PLA membrane is non-inferior to a commercial PLA matrix.** Wang 2025 RCT (n=32) found GT/PLA vs Guidor® equal on bone resorption, osteogenic efficacy, exposure, and infection at 6 months — a viable low-cost alternative where collagen is the default. [확인 RCT, in single-tooth defects]
 
 ### Axis 2 — Membrane configuration
@@ -90,7 +90,7 @@ Across the collagen-membrane, synthetic-membrane, and titanium-mesh literature, 
 
 | Question | Evidence-based default | Caveat |
 |---|---|---|
-| Cross-linked vs non-cross-linked collagen at dehiscence? | Prefer non-cross-linked (or physically/DHT-cross-linked); avoid chemically cross-linked | Lee 2015: DHT route safe; chemical cross-link = Wessing 2018 exposure penalty |
+| Cross-linked vs non-cross-linked collagen at dehiscence? | Prefer non-cross-linked; avoid chemically cross-linked | Lee 2015: DHT membrane resolved less defect; chemical cross-link = Wessing 2018 exposure penalty |
 | Single vs double membrane layer? | Single layer sufficient | Choi 2017 small pilot |
 | Collagen membrane over a perforated mesh / Ti-reinforced d-PTFE? | Keep it — omission is not yet supported | Yousefi-Koma 2025 SR found no difference, but Urban 2025 RCT failed to show non-inferiority of omitting it |
 | Biggest exposure lever? | Flap/incision design + keratinized tissue, not membrane brand | Park 2007, Lee 2018; Plonka 2017 quantifies the maneuvers |
@@ -106,7 +106,7 @@ Across the collagen-membrane, synthetic-membrane, and titanium-mesh literature, 
 
 - [[bone-regeneration/monje-2014-feasibility-utilizing-allogeneic-bone-blocks]] — allogeneic block SR+MA: 2.4% block failure, all early and mainly from membrane exposure
 - [[bone-regeneration/wessing-2018-gbr-collagen-membranes-particulate-graft-sr-ma]] — anchor SR+MA: cross-linked ~30% more exposure
-- [[bone-regeneration/lee-2015-dehydrothermal-crosslinked-collagen-membrane-dehiscence-rct]] — DHT cross-link safe (Axis 1)
+- [[bone-regeneration/lee-2015-dehydrothermal-crosslinked-collagen-membrane-dehiscence-rct]] — DHT cross-link: similar exposure, less defect reduction (Axis 1)
 - [[bone-regeneration/wessing-2016-noncrosslinked-collagen-membrane-dehisced-implant-rct]] — non-cross-linked trend (Axis 1)
 - [[bone-regeneration/wang-2025-gelatin-polylactic-acid-pla-membrane-gbr-rct]] — synthetic membrane non-inferiority (Axis 1)
 - [[bone-regeneration/ridge-preservation/choi-2017-single-double-layer-collagen-membrane-arp]] — layer configuration (Axis 2)
