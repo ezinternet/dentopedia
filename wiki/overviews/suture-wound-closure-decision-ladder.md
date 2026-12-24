@@ -256,7 +256,7 @@ in-vitro에서 cyanoacrylate 접착력이 입증됐다면, 임상에서 조직�
 
 | Confidence | 출처 | n | 결론 |
 |---|---|---|---|
-| **rct** | [[suture-wound-closure/shakiliyeva-2025-conventional-modified-sling-suture-free-gingival-graft]] | 52 | **변형 sling 봉합은 이식편 수축 이득 없음**; gingival unit transfer(GUT)가 봉합법과 무관하게 수축 적음(p<0.05); GUT+일반봉합이 각화조직폭 증가 최대 |
+| **rct** | [[suture-wound-closure/shakiliyeva-2025-conventional-modified-sling-suture-free-gingival-graft]] | 52 | **변형 sling 봉합은 이식편 수축 이득 없음**; 유의한 수축 차이는 CG+변형 sling vs 두 GUT군(p<0.05), 저자는 GUT가 봉합과 무관하게 덜 수축한다고 결론; GUT+일반봉합이 각화조직폭 증가 최대 |
 | **rct** (pilot, split-mouth) | [[suture-wound-closure/lee-2026-clinical-and-histological-outcomes]] | 19명/38부위 | **공여부(donor site) 드레싱**: 동종 양막-융모막(ACM) vs 콜라겐 드레싱(CLD) — 창상면적·상피화·통증·조직학(상피두께·염증세포·콜라겐밀도) **전 지표 무차이** | 60일 추적, 전부 NS |
 
 **합성 결론** [확인]: 유리치은이식에서 결과를 가르는 건 봉합 기교가 아니라 **이식편 채취·디자인(GUT)**. 1.2의 aghdashi(sling 우월)와 묶으면 일관된 메타-교훈이 도출된다 — **봉합 패턴은 "안정화 도구"일 뿐, 결과의 1차 결정자는 그 위/아래의 조직·창상 조건**이다. 이 결론은 수여부(recipient site)·이식편 자체에 관한 것이고, **공여부(donor site) 드레싱 선택은 별개 축**이다 — lee 2026(pilot split-mouth RCT)은 구개 공여부에서 생물학적 드레싱(ACM)이 표준 콜라겐 드레싱보다 우월하지 않음을(임상·조직학 전 지표 무차이) 보여, "더 비싼/생물학적 재료가 항상 낫다"는 가정에 대한 반증 사례로 기능한다 — 단 파일럿(n=19) 표본은 소소~중등도 차이 검출력이 제한적이다.
