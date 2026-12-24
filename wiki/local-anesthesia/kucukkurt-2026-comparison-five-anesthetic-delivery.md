@@ -23,7 +23,7 @@ Prospective 5-arm single-blind RCT (n=200, 40/arm) comparing five palatal infilt
 
 Post-injection pain showed no clinically meaningful difference across devices (overall p=0.380; all Hedges' g<0.20 below MCID); fear reduction was greatest with PCJ (ΔVAS −2.70, p<0.001 vs CDS); CCLAD produced the largest transient pulse-rate rise (+6.2 bpm vs CDS, p=0.025).
 
-Device selection should be individualized by patient anxiety profile — PCJ or CCLAD for anxious patients, NFI for pronounced needle phobia despite modest benefit on palate, CDS as a low-cost default when skillfully used.
+The authors suggest individualizing device selection by patient anxiety profile — PCJ for anxious patients (CCLAD also raised pulse rate, so use with care), NFI for pronounced needle phobia despite modest benefit on palate, CDS as a low-cost default when skillfully used.
 
 ## 세줄요약
 
@@ -31,7 +31,7 @@ Device selection should be individualized by patient anxiety profile — PCJ or 
 
 술후 통증은 5군 간 임상적으로 유의한 차이 없음(전체 p=0.380, 모든 Hedges' g<0.20 이하); 치과공포 감소 PCJ 최대(ΔVAS −2.70, vs CDS p<0.001); CCLAD가 주사 중 맥박 상승 최대(+6.2 bpm, p=0.025).
 
-기기 선택은 환자 불안 프로파일에 따라 개별화 — PCJ·CCLAD는 불안환자, NFI는 주사침 공포 심한 경우, CDS는 숙련된 경우 저비용 기본 옵션.
+저자 제안: 기기 선택은 환자 불안 프로파일에 따라 개별화 — PCJ는 불안환자(CCLAD는 맥박 상승이 있어 주의), NFI는 주사침 공포 심한 경우, CDS는 숙련된 경우 저비용 기본 옵션.
 
 ## Summary
 
