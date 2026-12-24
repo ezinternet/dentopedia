@@ -15,19 +15,19 @@ This critical review quantifies how much of the canal wall instruments leave unt
 
 ## Three-line Summary
 
-Critical review (Siqueira et al.
+Critical narrative review (Siqueira et al. 2018, Braz Oral Res) integrating micro-CT, histology, and antimicrobial-efficacy data to quantify how much canal wall NiTi instruments miss: ~10–50% in round/small canals and up to 80% in oval/flattened canals, with the apical third disproportionately affected.
 
-2018, Braz Oral Res) explaining why instruments leave substantial canal surface unprepared (~10–50% in round/small canals, up to 80% in oval/flattened canals;
+Residual biofilm on untouched walls survives both mechanical debridement and irrigation (bacteria-positive canals 30–60% after preparation), because files shape the main canal lumen and chemical action must disinfect the recesses.
 
-even higher apically), the resulting biofilm-persistence risk for post-treatment apical periodontitis, and strategies to compensate (adequate apical size, copious/renewed NaOCl, supplementary activation, anatomy-adapted techniques).
+Proposed measures are adequate apical preparation size, large-volume frequently refreshed NaOCl at full working length, supplementary irrigant activation, and anatomy-adapted (reciprocating/supplementary) techniques for oval/C-shaped canals, though the review states there is no consistent clinical evidence that supplementary disinfection approaches predictably lower bacterial load further.
 
 ## 세줄요약
 
-Siqueira 등 (2018, Braz Oral Res) 비평적 종설 — 기구가 근관벽의 상당 부분을 건드리지 못하는 이유(원형/소형 근관 약 10–50%, 타원형/편평 근관 최대 80%, 근단부는 더 높음)와 그로 인한 바이오필름 잔존·치료 후 치근단치주염 위험, 이를 보완하는 전략(적절한 근단부 확대, 충분·교체되는 NaOCl, 보조 세정 활성화, 해부 맞춤 술식)을 정리.
+Siqueira 등 (2018, Braz Oral Res) 비평적 종설: micro-CT·조직학·항균효능 자료를 통합하여 NiTi 기구가 놓치는 근관벽 면적 정량화 — 원형/소형 근관 약 10–50%, 타원형/편평 근관 최대 80%, 근단 1/3이 특히 큼.
 
-(incomplete)
+건드리지 못한 벽의 잔존 바이오필름은 기계적 성형과 세정에도 살아남아(준비 후 세균 양성 30–60%), 기구가 주된 근관강만 성형하므로 화학적 작용이 오목부를 소독해야 하기 때문이다.
 
-(incomplete)
+치료적 개선책: 충분한 근단부 확대 크기, 전장 근관까지의 대량·반복 교환 NaOCl, 보조 세정 활성화, 타원형/C형 근관 맞춤 술식이 제안됨. 다만 보조 소독법이 세균량을 예측 가능하게 더 줄인다는 일관된 임상 근거는 없다고 명시.
 
 ## 1. Document Information
 
