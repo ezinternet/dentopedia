@@ -107,7 +107,7 @@ In high-tension GBR/augmentation sites, closure engineering determines regenerat
 
 | Confidence | 출처 | n | 결론 | 핵심 수치 |
 |---|---|---|---|---|
-| **rct** | [[suture-wound-closure/takadoum-2022-sutureless-socket-technique-third-molars]] | 94 (multicentric) | 모든 결과 동등(통증·부종·trismus·진통제·QoL); sutureless가 수술시간만 단축. **흡연이 합병증 독립 위험 3.65×** | Day-3 pain p=0.904; 흡연 p=0.0244 |
+| **rct** | [[suture-wound-closure/takadoum-2022-sutureless-socket-technique-third-molars]] | 94 (multicentric) | 모든 결과 유의차 없음(통증·부종·trismus·진통제·QoL; 비열등성 검정 아님); sutureless가 수술시간만 단축. **흡연이 합병증 독립 위험 3.65×** | Day-3 pain p=0.904; 흡연 p=0.0244 |
 | **rct** | [[suture-wound-closure/kumar-2022-suture-versus-sutureless-third-molar-impactions]] | 50 | Sutureless(소형 Szmyd flap)가 24h·48h·5일 통증·부종·trismus 유의 감소; 치주·건성치조와 차이 없음 | p<0.001 |
 | **rct** | [[suture-wound-closure/sen-2024-sutureless-multiple-suture-third-molar-inflammation]] | 101 | 통증·부종·설신경 동등; sutureless가 trismus·지연치유 유의 적음 | — |
 
@@ -317,7 +317,7 @@ in-vitro에서 cyanoacrylate 접착력이 입증됐다면, 임상에서 조직�
 
 ## Related Papers
 
-- [[suture-wound-closure/takadoum-2022-sutureless-socket-technique-third-molars]] — sutureless 동등성 multicentric RCT (저장력 맥락의 앵커)
+- [[suture-wound-closure/takadoum-2022-sutureless-socket-technique-third-molars]] — sutureless 유의차 없음 multicentric RCT (저장력 맥락의 앵커)
 - [[suture-wound-closure/kumar-2022-suture-versus-sutureless-third-molar-impactions]] — sutureless 초기 morbidity 우월 (takadoum과 부분 상충)
 - [[suture-wound-closure/sen-2024-sutureless-multiple-suture-third-molar-inflammation]] — sutureless trismus·지연치유 감소
 - [[suture-wound-closure/pachipulusu-2018-primary-secondary-closure-third-molar]] — 이차폐쇄가 통증·부종·개구 우수
