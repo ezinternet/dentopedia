@@ -18,33 +18,35 @@ relations:
 
 ## Three-line Summary
 
-Ex vivo human cadaver correlation study (48 stepped-cylinder implants placed in 4 unfixed maxillae and mandibles) correlating primary implant stability with CT-derived bone mineral density (BMD) and histomorphometric parameters of each implant site.
+Ex vivo human cadaver study (48 stepped-cylinder implants in four unfixed maxillae and mandibles) comparing primary stability (resonance frequency analysis [RFA], Periotest, peak insertion torque) with CT bone mineral density and histomorphometry.
 
-Primary stability correlated with both CT-derived BMD and histomorphometric parameters, grounding the claim that primary stability is a direct read-out of local bone quality.
+RFA did not correlate with Periotest or insertion torque, nor with bone mineral density, trabecular bone density (BV/TV) or trabecular bone pattern factor; it did correlate with oral-side bone-to-implant contact (p=0.024) and oral-side crestal cortical height (p=0.002), and Periotest with buccal cortical height (p=0.015).
 
-Key limitation: small donor count (n=4 jaws) and no healing phase, so findings reflect only the mechanical (primary) stability component and cannot address osseointegration outcomes.
+The authors conclude that noninvasive stability measurement still needs improvement to predict the bone at the implant site; four jaws and no healing phase limit inference.
 
 ## 세줄요약
 
-체외 인체 카데바 연구(고정되지 않은 상·하악 4개 악골에 계단형 실린더 임플란트 48개 식립): CT 유래 골밀도 (Bone Mineral Density, BMD)와 조직형태계측 (Histomorphometry) 지표를 임플란트 1차 안정성 (Primary Stability)과 상관 분석.
+고정하지 않은 인체 카데바 상·하악 4개에 계단형 원통 임플란트 48개를 식립하고, 1차 안정성(공명주파수분석 (Resonance Frequency Analysis, RFA)·Periotest·최대 식립토크)을 CT 골밀도·조직형태계측과 비교한 체외 연구.
 
-1차 안정성은 CT 유래 골밀도 및 조직형태계측 지표 모두와 상관을 보여, 1차 안정성이 국소 골질의 직접적 반영임을 형태학적으로 뒷받침.
+RFA는 Periotest·식립토크, 골밀도·해면골 밀도(BV/TV)·골소주 패턴 인자와 상관이 없었고, 설측 골-임플란트 접촉률(p=0.024)·설측 치조정 피질골 높이(p=0.002)와 상관; Periotest는 협측 피질골 높이와 상관(p=0.015).
 
-주요 한계: 공여자 수 적음(악골 4개)·치유 단계 없음 — 기계적(1차) 안정성만 반영하며 골유착 결과를 직접 평가할 수 없음.
+저자들은 비침습 안정성 측정이 임플란트 부위 골 특성을 예측하려면 개선이 필요하다고 결론; 악골 4개, 치유 단계 없음.
 
 ## Summary
-This foundational ex vivo study establishes the biological substrate of primary stability. Using 48 stepped-cylinder implants placed in four unfixed human maxillae and mandibles, it correlated measured primary stability with CT-derived bone mineral density and histomorphometric parameters of each site. The result grounds the now-standard claim that primary stability is a read-out of local bone quality — the mechanistic anchor beneath modern insertion-torque and ISQ correlation studies. Limitations are the small donor count and absence of any healing phase.
+This ex vivo cadaver study compared three stability measures with CT bone density and histomorphometry around 48 stepped-cylinder implants. RFA did not correlate with bone mineral density or trabecular parameters; it correlated with oral-side bone-to-implant contact and crestal cortical height. The authors conclude that noninvasive stability measurement needs improvement before it can describe the bone at the implant site.
 
 ## Key Contributions
-- Direct correlation of primary stability with both BMD and histomorphometry in human bone.
-- CT-based objective site characterization.
-- Historical/mechanical anchor for stability–bone-quality reasoning.
+- Head-to-head comparison of RFA, Periotest and insertion torque against histomorphometry in human bone.
+- Links stability readings to crestal cortical engagement rather than to CT bone density.
 
 ## Methodology
-Ex vivo human cadaver study; 4 unfixed maxillae/mandibles; 48 stepped cylinder screw implants; BMD by CT; histomorphometric parameters; correlation with primary stability.
+Ex vivo human cadaver study; 4 unfixed maxillae/mandibles; 48 stepped-cylinder screw implants; BMD by CT; BIC, trabecular bone pattern factor, BV/TV and cortical passage height on histology.
 
 ## Results
-- Primary stability correlated with bone mineral density and histomorphometric parameters. (Exact coefficients to verify in full text.) [미검증]
+- RFA vs Periotest (P=0.280) and vs peak insertion torque (P=0.193): no correlation.
+- RFA vs bone mineral density, BV/TV, trabecular bone pattern factor: no correlation.
+- RFA correlated with oral-side BIC (P=0.024) and oral-side crestal cortical height (P=0.002).
+- Periotest correlated with buccal crestal cortical height (P=0.015).
 
 ## Related Papers
 - [[implants/isq/chatvaratthana-2017-cortical-bone-crestal-buccolingual-isq]] — reinforces; cortical thickness–ISQ correlation.
