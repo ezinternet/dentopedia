@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-In vitro study (n=60 implants, polyurethane bone blocks) comparing Osstell Beacon+ (ISQ/RFA) vs Anycheck (IST/DCA): both devices showed similar trends across bone densities and lengths, with Anycheck simpler to use regardless of operator expertise.
+In vitro study of 60 implants (7.3, 10 and 13 mm) in polyurethane blocks of low (15 PCF) and medium (30 PCF) density, comparing Osstell Beacon+ (ISQ) with Anycheck (IST) for expert and non-expert users.
 
-(incomplete)
+Both devices gave higher values in denser blocks and showed similar trends; in low-density blocks stability rose with implant length, while in medium-density blocks there was no significant gain beyond 10 mm.
 
-(incomplete)
+The authors found Anycheck simpler to use regardless of expertise and suggest longer implants may help in poor bone; artificial blocks cannot confirm either point clinically.
 
 ## 세줄요약
 
-인공 골블록(n=60) 체외 연구에서 Osstell Beacon+(ISQ/공명주파수분석)과 Anycheck(IST/감쇠용량분석)는 골밀도·임플란트 길이 변화에 따른 유사한 경향을 보였으며, Anycheck가 측정자 숙련도에 무관하게 사용이 간편했다.
+폴리우레탄 인공골(저밀도 15 PCF, 중밀도 30 PCF)에 임플란트 60개(7.3·10·13 mm)를 식립해 Osstell Beacon+(ISQ)와 Anycheck(IST)를 숙련자·비숙련자 측정으로 비교한 체외 연구.
 
-(incomplete)
+두 기기 모두 고밀도에서 값이 높았고 경향이 비슷했다; 저밀도에서는 길이가 길수록 안정성이 높아졌으나 중밀도에서는 10 mm를 넘으면 유의한 추가 이득이 없었다.
 
-(incomplete)
+저자들은 Anycheck가 숙련도와 관계없이 사용이 간단하고, 골질이 나쁠 때 긴 임플란트가 도움이 될 수 있다고 보았다; 인공골 연구라 임상에서 확인된 것은 아니다.
 
 ## 1. Document Information
 
