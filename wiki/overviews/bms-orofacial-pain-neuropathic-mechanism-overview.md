@@ -55,7 +55,7 @@ relations:
 > - 이 신경스테로이드 축은 폐경 후 여성 호발 BMS의 "성호르몬·신경보호 스테로이드 저하" 가설과 분자 접점을 이룬다 (pathirathna-2005 ↔ jaaskelainen-2018).
 > - 임상적으로 BMS는 말초형(말초 lidocaine 차단·국소 clonazepam 반응)과 중추형(국소치료 무반응, 우울·불안 동반, 선조체 도파민 결핍)으로 나뉘며 개인 내 중첩한다 (jaaskelainen-2018) — 아형이 치료 분기를 결정한다.
 > - 말초형의 객관적 근거: 혀 생검에서 신경섬유밀도 (Intraepithelial Nerve Fiber Density, IENFD) 30~60% 감소 + TRPV1·P2X3·NGF 발현 변화 + Nav1.7 과발현 + 정량감각검사 (Quantitative Sensory Testing, QST) 냉각 역치 이상 (kouri-2024, PRISMA SR).
-> - 기전→치료 다리: 국소 clonazepam(GABA-A 작용제)의 말초형 반응성은 "탈억제 회복" 논리(price-2009)와 직접 연결되고, T-type/neurosteroid 축은 BMS의 새 표적 후보를 시사한다 — 단 말초 Cl⁻·T-type 표적 진통제는 아직 전임상 단계.
+> - 기전→치료 다리: 국소 clonazepam(GABA-A 작용제)의 말초형 반응성은 "탈억제 회복" 논리(price-2009)로 설명해 볼 수 있으나 이 연결은 [추론] (price-2009는 clonazepam·BMS를 다루지 않음)이며, T-type/neurosteroid 축은 BMS의 새 표적 후보를 시사한다 — 단 말초 Cl⁻·T-type 표적 진통제는 아직 전임상 단계.
 > - 2025 병인 통합: canfora-2025는 소섬유 신경병증·삼차신경로 중추감작·에스트로겐 감소·심리 동반질환을 하나의 다인자 모델로 묶고, ICD-11 기반 진단 알고리즘(이차성 원인 체계적 배제 후 1차성 라벨)을 제안한다. 완전한 장기 관해를 달성하는 치료는 현재 없음.
 > - 현행 관리 근거(canfora-2026): 국소 클로나제팜 (Topical Clonazepam) rinse-and-spit이 가장 강한 무작위대조임상시험 (Randomized Controlled Trial, RCT) 근거; 인지행동치료 (Cognitive Behavioral Therapy, CBT)는 심리적 고통 감소; 저용량 삼환계항우울제 (Tricyclic Antidepressant, TCA)·가바펜티노이드는 신경병성 성분 표적. 다학제 병합·아형 맞춤이 가장 효과적.
 > - **근거 확실성 경고 (Cochrane, mcmillan-2016)**: RCT 23편(1,121명)을 GRADE로 평가하면 국소 클로나제팜을 포함한 **모든 개입의 근거가 매우 낮음(⊕⊝⊝⊝)** — 18/23편이 고위험 비뚤림, 대부분 소표본. 단기 이득 신호는 국소 benzodiazepine/clonazepam(2편, 111명)·가바펜틴(1편, 100명) 등, 장기 이득 신호는 국소 clonazepam(1편, 66명)·심리치료(1편, 30명)·캡사이신 가글(1편, 18명). "가장 강한 근거"는 상대적 순위일 뿐 절대적 확실성은 낮다.
@@ -167,7 +167,7 @@ Papers that cite this overview but were not yet covered above.
 
 **Q2.** BMS 환자에게 국소 clonazepam 1mg을 머금게 하는 치료가 이 오버뷰의 기전 논리로 왜 타당합니까? *(근거: price-2009 탈억제 → 국소 GABA-A 회복 논리)*
 
-> **모범답안**: **국소 clonazepam은 탈억제 회복의 논리와 직접 연결된다.** price-2009에 따르면 BMS의 억제 상실은 KCC2↓/NKCC1↑로 Cl⁻ 항상성이 붕괴돼 GABA-A·glycine 억제가 무너진 결과다. 국소 clonazepam은 GABA-A 작용제로 — 머금기(topical swish)로 말초 구강점막·혀의 nociceptor에 직접 작용해 **국소 억제 기능을 일시적으로 회복**시키는 기전이다. 단, 이 오버뷰는 이 논리가 중추형(선조체 도파민 결핍)에는 적용되지 않는다는 아형 구분도 명시한다. BMS 치료 결정은 이 기전 페이지보다 구강내과 decision ladder를 1차로 보라고 명시돼 있다.
+> **모범답안**: **국소 clonazepam은 탈억제 회복의 논리와 직접 연결된다.** price-2009에 따르면 염증·신경손상 후 KCC2↓/NKCC1↑로 GABA-A·glycine 억제가 무너지는데, 이를 BMS에 적용하는 것은 [추론]이다(리뷰는 BMS를 다루지 않음). 국소 clonazepam은 GABA-A 작용제로 — 머금기(topical swish)로 말초 구강점막·혀의 nociceptor에 직접 작용해 **국소 억제 기능을 일시적으로 회복**시키는 기전이다. 단, 이 오버뷰는 이 논리가 중추형(선조체 도파민 결핍)에는 적용되지 않는다는 아형 구분도 명시한다. BMS 치료 결정은 이 기전 페이지보다 구강내과 decision ladder를 1차로 보라고 명시돼 있다.
 
 **Q3.** 삼차신경 치과 처치(마취·발치·근관치료) 후 통증이 지속되는 환자입니다. "외상후 삼차신경병증성 통증(PTNP)이 생겼다"고 진단하려면 이 오버뷰에서 어떤 역학적 사실을 기억해야 합니까? *(근거: korczeniewska-2022 PTNP 진행률)*
 
