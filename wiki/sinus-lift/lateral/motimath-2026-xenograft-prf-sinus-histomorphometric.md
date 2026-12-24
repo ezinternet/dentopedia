@@ -18,11 +18,11 @@ relations:
 
 ## Three-line Summary
 
-Split-mouth prospective RCT (n=30, 60 sinuses) comparing A-PRF+DBBM versus DBBM alone in lateral window sinus augmentation (residual bone height ≤4 mm) with 9-month histomorphometric biopsy.
+Split-mouth prospective RCT (n=30, 60 sinuses) comparing DBBM with A-PRF membranes plus liquid i-PRF versus DBBM alone in lateral window sinus augmentation (residual bone height ≤4 mm) with 9-month histomorphometric biopsy.
 
 A-PRF+DBBM significantly increased new bone formation (42.8% vs 31.2%, p=0.001) and reduced residual graft material (28.4% vs 41.6%, p=0.001); implant survival was 100% in both groups.
 
-A-PRF (low-speed Choukroun protocol, 2700 rpm) should be considered as an adjunct to DBBM in lateral sinus augmentation to enhance bone quality, though all studies use split-mouth designs without long-term implant survival data beyond the graft maturation period.
+The authors advise A-PRF (printed as 2700 rpm, 12 min) as an adjunct to DBBM; this is one split-mouth trial without implant data beyond 9 months.
 
 ## 세줄요약
 
@@ -30,7 +30,7 @@ A-PRF (low-speed Choukroun protocol, 2700 rpm) should be considered as an adjunc
 
 A-PRF+DBBM군은 신생골 유의 증가(42.8 vs 31.2%, p=0.001), 잔류이식재 유의 감소(28.4 vs 41.6%, p=0.001); 양군 임플란트 생존율 100%.
 
-저속 원심분리(2700 rpm) A-PRF는 DBBM와 병용 시 골질 향상 효과가 있으나, 모든 연구가 split-mouth 설계이고 장기 임플란트 생존 데이터는 부족하다.
+저자들은 A-PRF(논문 표기 2700 rpm, 12분)를 DBBM 보조제로 권하지만, split-mouth 시험 1편이며 9개월 이후 임플란트 자료는 없다.
 
 ## Summary
 
