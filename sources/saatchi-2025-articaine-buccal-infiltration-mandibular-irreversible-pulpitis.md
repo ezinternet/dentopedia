@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA (5 RCTs) - 4% articaine buccal infiltration is comparable to 2% lidocaine IANB for mandibular first molars with symptomatic irreversible pulpitis (RR 1.06, 95%CI 0.93-1.20;
+SR+MA of 5 RCTs comparing 4% articaine buccal infiltration (BI) vs 2% lidocaine inferior alveolar nerve block (IANB) for anesthesia of mandibular first molars with symptomatic irreversible pulpitis.
 
-moderate certainty).
+Anesthetic success rate did not differ significantly (RR 1.06, 95% CI 0.93–1.20; I²=24.5%; moderate certainty GRADE), with no significant difference between techniques.
 
-(incomplete)
+Articaine buccal infiltration is a valid IANB alternative for mandibular first molars with irreversible pulpitis, avoiding the deeper injection site — though additional RCTs are still needed.
 
 ## 세줄요약
 
-SR+MA(5 RCT) - 증상성 비가역 치수염 하악 제1대구치에서 4% articaine 협측침윤이 2% lidocaine IANB와 동등(RR 1.06, 95%CI 0.93-1.20;
+증상성 비가역 치수염 하악 제1대구치에서 4% 아티카인(articaine) 협측침윤(Buccal Infiltration, BI) vs 2% 리도카인(lidocaine) 하치조신경전달마취(IANB)를 비교한 5편 무작위대조시험 메타분석.
 
-moderate certainty).
+마취 성공률은 유의한 차이 없음(RR 1.06, 95% CI 0.93–1.20; I²=24.5%; GRADE moderate certainty), 두 기법 간 유의차 없음.
 
-(incomplete)
+비가역 치수염 하악 구치에서 아티카인 협측침윤이 IANB를 대체할 수 있어 깊은 주사 부위 없이 마취 가능하나 추가 무작위대조시험이 필요하다.
 
 ## 1. Document Information
 Clinical Oral Investigations 2025;29:146 · Masoud Saatchi, Golshan Mohammadi, Pedram Iranmanesh, Abbasali Khademi, Alireza Farhad, Vivek Aggarwal, Jafar Kolahi · 2025 · DOI: 10.1007/s00784-025-06229-0. Study type: sr+ma.
