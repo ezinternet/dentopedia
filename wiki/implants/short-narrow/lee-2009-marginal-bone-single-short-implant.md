@@ -15,48 +15,47 @@ tags: [short-implant, marginal-bone, crown-implant-ratio]
 
 ## Three-line Summary
 
-Retrospective Korean study (Yonsei University, n=40 single short implants <10 mm, Brånemark machined-surface system, 1-year follow-up) selected from 389 short implants placed from 2003, comparing marginal bone loss to standard implants (≥10 mm) and assessing crown-to-implant ratio (C:I) effects.
+Retrospective single-operator study (Korea, Gangnam Severance Hospital) comparing 1-year marginal bone change around 40 single short implants (8.5 mm) with 40 single implants of 10 mm or longer (Inplant, Warantec; sandblasted and acid-etched surface), with crown-to-implant ratio also assessed.
 
-Marginal bone loss in short implants was not significantly different from standard implants at 1 year (p>0.05); neither C:I ≤1 nor C:I >1 subgroups showed significant differences in bone loss, suggesting elevated C:I inherent to short implants does not independently accelerate marginal bone resorption in the first year.
+Mean marginal bone loss was 0.04 ± 0.4 mm for short implants versus −0.15 ± 0.55 mm (apposition) for standard implants, a statistically significant difference (p=0.02) although both stayed below 1 mm; the crown-to-implant ratio was higher for short implants (1.29 vs 0.98, p=0.04) but showed no effect on bone loss.
 
-These early single-center machined-surface data provide a historical reference point for short implant outcomes; modern roughened-surface implants and longer follow-up data substantially extend this baseline.
+Small retrospective 1-year data: the authors judge the short-implant loss clinically acceptable, not equal to that of standard implants.
 
 ## 세줄요약
 
-후향 방사선 연구(연세대, n=40 단일 단근 임플란트 <10 mm, Brånemark 기계연마 표면, 2003년부터 식립한 389개 중 선택, 1년 추적): 표준 임플란트(≥10 mm)와 변연골 소실 비교 + 치관-임플란트 비율(Crown-to-Implant ratio, C:I) 영향 분석.
+후향 연구(강남세브란스, 술자 1명): 단일 수복 단(短)임플란트(8.5 mm) 40개와 10 mm 이상 40개(Inplant, Warantec; 샌드블라스트·산부식 표면)의 1년 변연골 변화를 비교하고 치관-임플란트 비율(Crown-to-Implant ratio, C:I)도 분석.
 
-1년 시점 단근 임플란트 변연골 소실이 표준 임플란트와 유의한 차이 없음(p>0.05); C:I ≤1 vs >1 군 모두 골소실 유의차 없음 — 단근 임플란트 고유의 높은 C:I 비가 1년 내 변연골 흡수를 가속하지 않음.
+평균 변연골 소실은 단임플란트 0.04 ± 0.4 mm, 표준 임플란트 −0.15 ± 0.55 mm(골침착)로 통계적으로 유의한 차이(p=0.02)가 있었으나 둘 다 1 mm 미만; C:I는 단임플란트가 높았지만(1.29 vs 0.98, p=0.04) 골소실에는 영향이 없었음.
 
-기계연마 표면 단근 임플란트의 초기 한국 단기 데이터; 현대 거칠기 표면 임플란트 및 장기 추적 연구의 기준점으로 활용.
+소규모 1년 후향 자료; 저자들은 단임플란트의 골소실이 임상적으로 허용 범위라고 보았을 뿐 표준 임플란트와 같다고 한 것은 아님.
 
 ## Summary
 
-This retrospective Korean study from Yonsei University (Kangnam Severance Hospital) evaluated marginal bone level changes in 40 single short implant cases (<10 mm, Brånemark machined-surface system) selected from 389 short implants placed at Yongdong Severance Dental Hospital from 2003. Radiographic marginal bone loss was measured at 1 year using UTHSCSA ImageTool and compared against standard implants (≥10 mm). Additionally, the crown-to-implant (C:I) ratio was calculated and its influence on marginal bone loss was assessed.
-
-Key finding: short implants demonstrated marginal bone changes not significantly different from standard implants at 1 year. C:I ratio subgroup analysis (C:I ≤1 vs. >1) likewise showed no statistically significant differences in bone loss, suggesting that an elevated C:I ratio inherent to short implants does not independently accelerate marginal bone resorption within the first year of loading.
+This retrospective single-operator study from Gangnam (Yongdong) Severance Hospital compared marginal bone change around 40 single short implants (8.5 mm) and 40 single implants of 10 mm or longer (Inplant, Warantec), all opposing natural teeth. Short implants lost a mean 0.04 ± 0.4 mm and standard implants showed −0.15 ± 0.55 mm (apposition); the difference was statistically significant (p=0.02), and both values were below 1 mm. The crown-to-implant (C:I) ratio differed between the groups but did not affect bone loss. The paper's methods describe radiographs at 3 and 9 months, while the tables and conclusion speak of 1 year.
 
 ## Key Contributions
 
-- Early Korean institutional data directly comparing short vs. standard single implant marginal bone behavior at 1 year.
-- C:I ratio analysis on single short implants — clinically important because short implants inherently produce higher C:I ratios in areas of reduced bone height.
-- Provides historical reference for machined-surface Brånemark short implants, enabling comparison with modern roughened-surface short implant outcomes.
+- Korean institutional data comparing marginal bone change around short and standard single implants.
+- C:I ratio analysis on single short implants, restricted to single crowns to exclude a splinting effect.
 
 ## Methodology
 
-- **Design**: Retrospective case selection from 389 short implants placed at single Korean academic center (2003 onwards)
-- **n**: 40 single short implant cases (<10 mm); compared to standard implant controls (≥10 mm)
-- **Implant system**: Brånemark system, machined surface, hexed/headed fixture
-- **Measurement tool**: UTHSCSA ImageTool (0.1 mm calibration); periapical radiographs
-- **C:I ratio groups**: ≤1 vs. >1 (crown length from occlusal surface to bone crest ÷ intrabony implant length)
-- **Statistics**: SAS v8; p<0.05 significance threshold
-- **Convention**: positive values = bone loss; negative values = bone apposition
+- **Design**: retrospective; 80 single implants placed March 2003 to August 2007, at least 1 year of follow-up
+- **Groups**: 40 implants of 8.5 mm vs 40 implants of 10 mm or longer
+- **Implant system**: Inplant (Warantec, Seoul), internal connection, sandblasted and acid-etched surface
+- **Measurement**: periapical radiographs, UTHSCSA ImageTool, baseline at prosthesis delivery
+- **Statistics**: SAS 9.1/13.0 as printed; t-test and one-way ANOVA; significance at 0.05
+- **Sign convention**: positive values = bone loss; negative values = apposition
 
 ## Results
 
-- **Marginal bone loss**: Short implant group showed marginal bone loss not statistically different from standard implant group at 1 year (p > 0.05).
-- **C:I ratio effect**: Neither C:I ≤1 nor C:I >1 subgroups showed significant differences in marginal bone loss (all groups NS).
-- **Bone apposition**: Observed in some cases in both groups (negative values).
-- **Limitation of design**: Single-unit restorations only; splinting effects not evaluable.
+| Outcome | Short (n=40) | Standard (n=40) | p |
+|---|---|---|---|
+| Marginal bone change (mm) | 0.04 ± 0.4 (loss) | −0.15 ± 0.55 (apposition) | 0.02 |
+| Crown-to-implant ratio | 1.29 ± 0.30 | 0.98 ± 0.22 | 0.04 |
+
+- C:I of 1 or less versus above 1: no significant difference in bone loss.
+- The institution's success rate for 8.5 mm implants was 97.1% (11 failures of 374).
 
 ## Related Papers
 
