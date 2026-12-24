@@ -15,23 +15,23 @@ tags: [peri-implantitis, mucositis, risk-factors, treatment, CIST, smoking, peri
 
 ## Three-line Summary
 
-Narrative review (Smeets et al. 2014, Head & Face Medicine) synthesizing definition, epidemiology, microbiology, risk factors, and CIST treatment hierarchy for peri-implant disease, drawn from the 6th European Workshop on Periodontology.
+Narrative review (Smeets et al. 2014, Head & Face Medicine) synthesizing definition, epidemiology, microbiology, risk factors, and CIST treatment hierarchy for peri-implant disease, citing among others the 6th European Workshop on Periodontology.
 
-Peri-implantitis prevalence is 28–56%; smoking combined with periodontitis history increases risk 4.7-fold and adds 0.16 mm/year marginal bone loss; Staphylococcus aureus has 80% positive predictive value for peri-implantitis.
+Peri-implantitis prevalence is 28–56%; a cited study reports that periodontitis or smoking raises risk up to 4.7-fold, and a cited meta-analysis that smoking adds 0.16 mm/year of bone loss; Staphylococcus aureus had 80% positive predictive value in one cited study.
 
-CIST escalation (mechanical → antiseptics → antibiotics → surgery) guides treatment, with resective approaches for supra-alveolar (class II) defects and GBR for intraosseous (class I) defects; early diagnosis is critical as conservative methods are ineffective for advanced disease.
+CIST escalation (mechanical → antiseptics → antibiotics → surgery) guides treatment, with resective or regenerative surgery chosen by defect configuration; surgery is more effective than conservative treatment in advanced cases.
 
 ## 세줄요약
 
-서술적 리뷰(Smeets et al. 2014, Head & Face Medicine): 제6차 유럽치주학회(EWP) 기반으로 임플란트 주위 질환(점막염·주위염)의 정의·역학·미생물학·위험인자·누적 차단 지지 치료(Cumulative Interceptive Supportive Therapy, CIST) 위계를 종합.
+서술적 리뷰(Smeets et al. 2014, Head & Face Medicine): 제6차 유럽치주학회(EWP) 합의 등을 인용하여 임플란트 주위 질환(점막염·주위염)의 정의·역학·미생물학·위험인자·누적 차단 지지 치료(Cumulative Interceptive Supportive Therapy, CIST) 위계를 종합.
 
-임플란트주위염(Peri-implantitis) 유병률 28–56%; 흡연+치주염 과거력 복합 시 위험 4.7배, 연간 골소실(Marginal Bone Loss) +0.16 mm; 황색포도상구균(Staphylococcus aureus) 양성 예측값 80%.
+임플란트주위염(Peri-implantitis) 유병률 28–56%; 인용 연구에 따르면 치주염 또는 흡연 시 위험 최대 4.7배, 인용 메타분석에서 흡연은 연간 골소실(Marginal Bone Loss) +0.16 mm; 황색포도상구균(Staphylococcus aureus) 양성 예측값 80%(연구 1편).
 
-CIST 단계적 치료(기계적 세정→항균제→항생제→외과) 적용 시, 치조골 상부(Class II) 결손은 절제적 접근, 골내(Class I) 결손은 골유도재생술(Guided Bone Regeneration, GBR)이 적응; 진행된 병소는 보존적 치료 효과가 제한적이어서 조기 진단이 핵심이다.
+CIST 단계적 치료(기계적 세정→항균제→항생제→외과) 적용 시, 외과 치료는 결손 형태에 따라 절제형 또는 재생형을 선택; 진행된 병소에서는 외과 치료가 보존 치료보다 효과적.
 
 ## Summary
 
-Smeets et al. (2014) provide a comprehensive narrative overview of peri-implant disease published in Head & Face Medicine. The review distinguishes mucositis (reversible soft-tissue inflammation, up to 80% prevalence) from peri-implantitis (progressive irreversible bone destruction, 28–56% prevalence). The histological basis for susceptibility is explained by peri-implant tissue's reduced vascularity and parallel collagen fiber orientation compared to the natural periodontium. The review identifies the microbial etiology (polymicrobial anaerobic infection; Staphylococcus aureus with high predictive value), major risk factors led by smoking (+4.7× risk when combined with periodontitis history; +0.16 mm/year bone loss), and a four-step CIST treatment escalation from mechanical debridement through regenerative surgery. The authors note that while conservative methods suffice for mucositis and mild peri-implantitis, advanced disease requires surgical intervention — resective for supra-alveolar (class II) defects, regenerative/GBR for intraosseous (class I) defects.
+- Periodontitis or smoking: up to 4.7× risk (cited study); smoking: +0.16 mm/year bone loss (cited meta-analysis)
 
 ## Key Contributions
 
@@ -60,7 +60,7 @@ Narrative review. Literature search strategy not formally reported. Draws on Eur
 - 71.7% antimicrobial resistance rate in 120-patient cohort (Rams)
 
 **Risk factors**
-- Smoking: +0.16 mm/year bone loss; smoking + periodontitis history = 4.7× risk
+- Periodontitis or smoking: up to 4.7× risk (cited study); smoking: +0.16 mm/year bone loss (cited meta-analysis)
 - Periodontitis history: strongest non-smoking risk factor
 - Maxillary implants at significantly higher risk than mandibular
 
@@ -68,8 +68,8 @@ Narrative review. Literature search strategy not formally reported. Draws on Eur
 - Conservative (debridement ± antiseptics ± antibiotics): effective for mucositis and moderate peri-implantitis
 - Er:YAG laser and PDT: viable adjuncts
 - Surgery: more effective than conservative in advanced disease
-  - Resective (osseous recontouring): class II supra-alveolar defects
-  - Regenerative (GBR with bone substitutes/membranes): class I intraosseous defects
+  - Resective (osseous recontouring): chosen by defect configuration (class II supra-alveolar mapping [inference])
+  - Regenerative (GBR with bone substitutes/membranes): chosen by defect configuration (class I intraosseous mapping [inference])
 
 **Histological/molecular**
 - MMP-8 elevated up to 971% in peri-implant vs healthy tissue
