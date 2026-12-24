@@ -14,19 +14,19 @@ Bioactive resins represent a frontier strategy against secondary caries — the 
 
 ## Three-line Summary
 
-Narrative critical review synthesizing strategies for incorporating antimicrobial, remineralizing, and antidegradation bioactivity into resin composites and adhesives to prevent secondary caries, identifying key material vulnerabilities limiting clinical translation.
+Narrative critical review (J Dent Res 2023) of three classes of bioactive dental resin strategies — metallic/metal-oxide nanostructures, polymeric antimicrobials (QAMs, QPEI, MDPB), and mineralizing agents (NACP) — for secondary-caries prevention.
 
-(incomplete)
+High-caries-risk patients have a ~3× higher annual restoration failure rate (4.6% vs 1.6%); combined 5% DMAHDM + 20% NACP composite significantly reduced total CFU and key periopathogens (p<0.05) in multispecies biofilm models.
 
-(incomplete)
+Despite >20 years of bench research, nanoparticle agglomeration, color change, hydrolytic susceptibility, and mechanical property loss continue to block clinical translation; MDPB remains the only commercially available antimicrobial monomer.
 
 ## 세줄요약
 
-Narrative review: 이차 우식 예방을 위한 항균·재광화·항분해 bioactive resin 개발 전략 총괄 — 입자 응집·색상 변화·기계적 물성 저하 등 임상 적용 한계 식별.
+서술적 비판적 고찰(J Dent Res 2023): 이차 우식(Secondary Caries) 예방을 위한 3종 bioactive 레진 전략(금속성 나노입자, 사차암모늄 항균 모노머(QAM), 무기화 촉진제(NACP)) 총괄 검토.
 
-(incomplete)
+고위험 우식 환자의 연간 수복물 실패율 4.6%(저위험 1.6%의 약 3배); 5% DMAHDM + 20% NACP 복합레진은 다종 바이오필름 모델에서 총 CFU 및 주요 치주 병원균을 유의하게 감소(p<0.05).
 
-(incomplete)
+>20년의 실험실 연구에도 입자 응집·색상 변화·가수분해 취약성·기계적 물성 저하가 임상 적용을 막고 있으며, MDPB가 유일한 상용화 항균 모노머.
 
 ## 1. Document Information
 - Journal of Dental Research 2023;102(11):1180–1190. Published online 2023-08-09.
