@@ -20,7 +20,7 @@ relations:
 
 ## Three-line Summary
 
-SR+NMA (MEDLINE/EMBASE/CINAHL/CENTRAL/SCOPUS; 233 RCTs screened, 153 included, n=8,713, 59 interventions; primary outcome: pain RD for ≥1 cm improvement on 10 cm VAS) published in BMJ 2023.
+SR+NMA (MEDLINE/EMBASE/CINAHL/CENTRAL/SCOPUS; 233 eligible trials, 153 in the network meta-analysis, n=8,713, 59 interventions; primary outcome: pain RD for ≥1 cm improvement on 10 cm VAS) published in BMJ 2023.
 
 CBT + biofeedback/relaxation (RD 36%), therapist-assisted jaw mobilization (36%), and manual trigger-point therapy (32%) were the top 3 interventions with moderate-to-high certainty evidence; pharmacological agents showed only low/very-low certainty.
 
@@ -35,7 +35,7 @@ CBT+바이오피드백/이완(RD 36%)·치료사 보조 하악 가동화(36%)·�
 적극적 대처·움직임을 촉진하는 중재가 최우선 — 약물은 보조적 단기 사용 원칙; 이 NMA가 동반 BMJ 가이드라인의 근거.
 
 ## Summary
-The largest and highest-quality network meta-analysis of TMD treatment to date. Screened MEDLINE/EMBASE/CINAHL/CENTRAL/SCOPUS through January 2023; 233 RCTs eligible, 153 included in NMA (n=8,713 participants, 59 interventions). Primary outcome: pain relief (RD for achieving ≥1 cm improvement on 10 cm VAS). High-to-moderate certainty evidence supported 8 interventions. Top performers: CBT+biofeedback/relaxation (RD 36%), therapist-assisted jaw mobilization (36%), manual trigger point therapy (32%). Five additional interventions showed 23–30% RD. Key conclusion: "interventions that promote coping and encourage movement and activity were most effective." Pharmacological agents had only low/very low certainty evidence.
+The largest and highest-quality network meta-analysis of TMD treatment to date. Screened MEDLINE/EMBASE/CINAHL/CENTRAL/SCOPUS through January 2023; 233 trials eligible, 153 included in NMA (n=8,713 participants, 59 interventions). Primary outcome: pain relief (RD for achieving ≥1 cm improvement on 10 cm VAS). High-to-moderate certainty evidence supported 8 interventions. Top performers: CBT+biofeedback/relaxation (RD 36%), therapist-assisted jaw mobilization (36%), manual trigger point therapy (32%). Five additional interventions showed 23–30% RD. Key conclusion: "interventions that promote coping and encourage movement and activity were most effective." Pharmacological agents had only low/very low certainty evidence.
 
 ## Key Contributions
 - Definitive NMA for chronic TMD pain (supersedes older SR+MAs on this topic)
