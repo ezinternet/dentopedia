@@ -14,19 +14,19 @@ food-impaction 카테고리의 장기 전향연구 정점 근거로 인제스트
 
 ## Three-line Summary
 
-7-year prospective study (150 patients, 234 implant-fixed prostheses on 384 implants): PCL occurred in 59.9% of proximal contacts;
+Prospective study with follow-up to 7 years (150 patients, 234 posterior implant-fixed prostheses on 384 implants, 299 proximal contacts), using Kaplan–Meier and Cox regression.
 
-lower adjacent-tooth bone support, maxillary position, and mesial site were significant risk factors.
+Proximal contact loss (PCL), defined as a contact gap over 50 μm, occurred at 179 of 299 contacts (59.9%); mesial contact position, lower bone level of the adjacent tooth and maxillary position were significant factors.
 
-(incomplete)
+PCL should be explained to patients as a common complication and checked at recall, especially at mesial maxillary contacts next to teeth with reduced bone support [inference].
 
 ## 세줄요약
 
-7년 전향연구(150명, IFP 234개/임플란트 384개): 근접접촉 59.9%에서 PCL 발생;
+최대 7년 추적한 전향적 연구(150명, 구치부 임플란트 고정성 보철물 234개/임플란트 384개, 인접접촉 299개)로 Kaplan–Meier와 Cox 회귀를 사용했다.
 
-인접치 골지지 저하·상악 위치·mesial 부위가 유의 위험인자.
+접촉 간극 50 μm 초과로 정의한 인접접촉 상실(Proximal Contact Loss, PCL)은 299개 중 179개(59.9%)에서 발생했다; 근심 접촉, 인접치의 낮은 골 수준, 상악 위치가 유의한 인자였다.
 
-(incomplete)
+PCL은 흔한 합병증으로 미리 설명하고 정기검진에서 확인해야 하며, 골 지지가 줄어든 치아 옆의 상악 근심 접촉은 특히 살펴야 한다 [추론].
 
 ## 1. Document Information
 - Clinical Oral Implants Research 2017;28(12):1501-1508. DOI 10.1111/clr.13018. First published 8 April 2017. Yonsei University.
