@@ -28,7 +28,7 @@ Case report (J Esthet Restor Dent 2025; 23-year-old male, maxillary anterior dia
 
 Adhesive protocol: 10% HF 90 s + 37% phosphoric acid clean + silane on ceramic; 3-step adhesive (Scotchbond Multi-Purpose) + light-cured RelyX Veneer cement under cotton-roll isolation; at 12+ years of follow-up the only finding was subtle marginal staining from gingival recession — zero fracture, secondary caries, pulpitis/necrosis, sensitivity, or repair.
 
-The clinical significance is a real-world demonstration that the ≥50% enamel substrate / ≥70% enamel margin adhesion rule and enamel-limited minimally invasive preparation can sustain feldspathic laminate veneers beyond 12 years with an exceptional biologic and mechanical safety profile; limitation: single case, no comparative data.
+The clinical significance is a real-world demonstration that the ≥50% enamel substrate / ≥70% enamel margin adhesion rule and enamel-limited minimally invasive preparation can sustain feldspathic laminate veneers beyond 12 years in this one patient; limitation: single case, no comparative data.
 
 ## 세줄요약
 
@@ -36,7 +36,7 @@ The clinical significance is a real-world demonstration that the ≥50% enamel s
 
 접착 프로토콜: 세라믹 HF 10% 90초 + 인산 37% 세척 + 실란 → 3-step 접착제(Scotchbond Multi-Purpose) + 광중합 RelyX Veneer 시멘트, 코튼롤 격리; 12년+ 추적에서 치은 퇴축에 의한 미세 변연 착색만 관찰 — 파절·이차 우식·치수 병변·과민·재수복 0건.
 
-임상적 의미: 법랑질 ≥50% 기질·변연 ≥70% 법랑질 접착 원칙과 최소삭제를 준수하면 장석질 라미네이트가 12년 이상 우수한 생물학적·기계적 안전 프로파일 유지 가능; 단, 단일 증례로 일반화 불가.
+임상적 의미: 법랑질 ≥50% 기질·변연 ≥70% 법랑질 접착 원칙과 최소삭제를 준수하면 장석질 라미네이트가 이 환자에서 12년 이상 유지됨; 단, 단일 증례로 일반화 불가.
 
 ## Summary
 
