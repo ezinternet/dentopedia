@@ -19,19 +19,19 @@ GBR 6패널 분류 인터랙티브 도구의 Panel II 근거 논문. 소규모 �
 
 ## Three-line Summary
 
-Retrospective study (n=44, 2 groups) comparing simplified GBR (Bio-collagen + PRF membrane) vs classical GBR (Bio-Oss + Bio-Gide) for posterior Seibert Class I ridge defects: HW gain 1.50 mm vs 1.83 mm at 6 months;
+Retrospective study (abstract only) of 44 posterior Seibert Class I ridge defects: Bio-collagen covered with a PRF membrane (simplified GBR, n=22) vs Bio-Oss plus Bio-Gide (classical GBR, n=22).
 
-comparable contour morphology.
+Mean horizontal width gain at 6 months was 1.50 mm with simplified and 1.83 mm with classical GBR; good (Type A) buccal contour was seen in 14 and 11 sites, and poor (Type C) in 1 and 3.
 
-(incomplete)
+Simplified GBR is a possible option for minor posterior defects, but the abstract gives no between-group p-value, so neither equivalence nor lower cost is shown.
 
 ## 세줄요약
 
-후향적 연구(n=44)에서 Bio-collagen+PRF막(단순화 GBR) vs Bio-Oss+Bio-Gide(고전적 GBR)로 후방 Seibert Class I 치조제 결손 치료: 수평폭경 증가 1.50 vs 1.83mm, 윤곽 형태 유사.
+후방 Seibert Class I 치조제 결손 44개를 다룬 후향적 연구(초록 기반): Bio-collagen을 혈소판 풍부 섬유소(Platelet-Rich Fibrin, PRF) 막으로 덮은 단순화 GBR(n=22)과 Bio-Oss + Bio-Gide의 고전적 GBR(n=22)을 비교했다.
 
-(incomplete)
+6개월 평균 수평 폭 증가는 단순화 1.50 mm, 고전적 1.83 mm였다; 양호한 협측 윤곽(Type A)은 14개와 11개, 불량(Type C)은 1개와 3개였다.
 
-(incomplete)
+작은 후방 결손에서 단순화 GBR은 가능한 선택지이나, 초록에 군간 p값이 없어 동등성이나 비용 절감이 입증된 것은 아니다.
 
 ## 1. Document Information
 
