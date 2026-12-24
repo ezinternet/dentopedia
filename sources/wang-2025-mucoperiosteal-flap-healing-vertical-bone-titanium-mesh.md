@@ -15,19 +15,19 @@ Part of a focused collection on vertical ridge augmentation with titanium mesh, 
 
 ## Three-line Summary
 
-Randomized-block animal study (6 beagle dogs, 4 surgical protocols, ~12 sites/group): a mucoperiosteal flap left open without periosteal releasing incision (PRI) healed over a clean titanium-membrane surface during vertical bone augmentation with the lowest dehiscence (group C 8.3% vs PRI groups 41.67–50%) and a +1.77 mm gain in keratinized gingiva (vs −4.37 mm with PRI + closure, p<.001).
+Randomized-block animal study (6 beagle dogs, 4 protocols, 12 sites per group) on whether flaps over a titanium membrane can heal without a periosteal releasing incision (PRI) in vertical bone augmentation.
 
-(incomplete)
+Without PRI and left unclosed (group C), 1 of 12 wounds failed to close (8.3%) and keratinized gingiva width rose 1.77 mm, whereas it fell 4.37 mm in group B (PRI + closure; p<.001); dehiscence was 50% (A), 41.67% (B) and 8.3% (D: no PRI, closed, no bone graft).
 
-(incomplete)
+Skipping PRI, including open healing over a clean Ti surface, may lower dehiscence and preserve keratinized gingiva; this is short-term animal data requiring human confirmation.
 
 ## 세줄요약
 
-무작위블록 동물 연구 (비글견 6마리, 4개 프로토콜, 군당 약 12부위): 골막이완절개(PRI) 없이 일차봉합을 하지 않은 점막골막피판이 깨끗한 티타늄막 위에서 치유되어 열개율이 가장 낮았고(C군 8.3% vs PRI군 41.67–50%) 각화치은이 +1.77 mm 증가(PRI+봉합군 −4.37 mm, p<.001).
+무작위블록 동물 연구(비글견 6마리, 4개 프로토콜, 군당 12부위): 수직 골증대에서 골막이완절개(Periosteal Releasing Incision, PRI) 없이 티타늄막 위 판막이 치유되는지 검토.
 
-(incomplete)
+PRI 없이 개방한 C군은 12부위 중 1부위만 폐쇄 불완전(8.3%)이었고 각화치은 폭이 1.77 mm 증가, PRI+봉합한 B군은 4.37 mm 감소(p<.001); 열개율은 A 50%, B 41.67%, D(PRI 없이 봉합, 골이식재 없음) 8.3%.
 
-(incomplete)
+PRI를 생략하면(개방 치유 포함) 열개 감소와 각화치은 보존에 유리할 수 있으나, 단기 동물 연구이므로 임상 확인 필요.
 
 ## 1. Document Information
 
