@@ -23,14 +23,14 @@ Prospective 3-arm study (n=126 implants, 123 patients, single center) in RBH ≤
 
 Overall implant survival rate was 96%; Bio-Oss Collagen + CGF achieved the greatest endo-sinus bone gain and lowest total bone resorption, with significantly lower VAS pain scores versus Bio-Oss alone; graft volume was an independent predictor of survival.
 
-Combined Bio-Oss Collagen + CGF is the optimal grafting regimen for OSFE in low-RBH sites, offering both biological (bone gain/MBL) and patient-experience (pain reduction) advantages over xenograft alone or no graft.
+Survival did not differ meaningfully between groups (95.6%, 97.6%, 95% for A, B, C); the advantages of the combination are radiographic and pain measures versus Bio-Oss alone, in a non-randomized comparison.
 
 ## 세줄요약
 전향적 3군 연구(n=126 임플란트, 123명, 단일 센터) — 잔존골높이(Residual Bone Height, RBH) ≤5 mm 골절단기 상악동거상술(Osteotome Sinus Floor Elevation, OSFE) 동시 식립에서 무이식(A군) vs Bio-Oss 단독(B군) vs Bio-Oss Collagen + 농축성장인자(CGF, C군) 비교.
 
 전체 임플란트 생존율(Implant Survival Rate, ISR) 96%; C군(Bio-Oss Collagen + CGF)이 최대 골증가·최저 골흡수, VAS 통증 유의하게 낮음(vs B군, p<0.001); 이식량(D)이 여러 시점에서 ISR 독립 예측인자.
 
-Bio-Oss Collagen + CGF 조합이 저 RBH OSFE 최적 이식 전략 — 골생물학적(골증가·MBL) 및 환자경험(통증 감소) 모두 Bio-Oss 단독 대비 우수.
+생존율은 군 간 비슷(A 95.6%, B 97.6%, C 95%); 병용의 이점은 방사선 지표와 통증(vs Bio-Oss 단독)에 한정되며 무작위 비교가 아님.
 
 ## Summary
 
@@ -38,7 +38,7 @@ Shahood et al. (BMC Oral Health 2024) conducted a prospective 3-arm study in 123
 
 ## Key Contributions
 
-Graft size is an independent predictor of survival (OR 8.06 at D0), and CGF appears to confer both biological (bone gain, MBL) and patient-experience (lower pain) advantages over conventional Bio-Oss alone. This is the first 3-group comparison including CGF+Bio-Oss Collagen for very low RBH (≤5 mm) OSFE.
+Graft size (D) was an independent predictor of survival (OR 8.06 at D0), the collagen + CGF group had radiographic and pain advantages over Bio-Oss alone, while survival was similar across groups (95.6%, 97.6%, 95%). This is a 3-group comparison including CGF+Bio-Oss Collagen for very low RBH (≤5 mm) OSFE.
 
 ## Methodology
 
