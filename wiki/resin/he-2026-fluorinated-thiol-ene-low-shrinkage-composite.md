@@ -21,14 +21,14 @@ relations:
 ---
 
 ## Three-line Summary
-In-vitro and in-vivo (Wistar rat) evaluation of a novel fluorinated methacrylate-thiol-ene composite (DST-1) designed to simultaneously reduce shrinkage stress (via thiol-ene step-growth polymerization, delayed gel point) and bacterial adhesion (via fluorination, low surface free energy).
+In-vitro and in-vivo (Wistar rat) evaluation of a novel fluorinated methacrylate-thiol-ene composite (DST-1) designed to simultaneously reduce shrinkage stress (via thiol-ene step-growth polymerization, delayed gel point [inference]) and bacterial adhesion (via fluorination, low surface free energy).
 
 DST-1 showed significantly lower microleakage in Class II restorations, reduced total and streptococcal adhesion (without altering biofilm metabolic activity), enhanced wear resistance, lower surface roughness, and improved polishability; in-vivo rat testing found no adverse systemic or tissue responses; trade-off was a modest reduction in diametral tensile strength.
 
 Combining low-shrinkage chemistry with anti-adhesion surface properties in one material addresses two key drivers of resin restoration failure (marginal gaps and secondary caries); clinical validation is still needed.
 
 ## 세줄요약
-수축응력 감소(thiol-ene 단계성장 중합으로 gel point 지연)와 세균 부착 억제(fluorination으로 표면자유에너지 저하)를 동시에 구현한 신규 복합레진(DST-1)의 in-vitro + in-vivo(Wistar rat) 평가(J Dent 2026).
+수축응력 감소(thiol-ene 단계성장 중합으로 gel point 지연 [추론])와 세균 부착 억제(fluorination으로 표면자유에너지 저하)를 동시에 구현한 신규 복합레진(DST-1)의 in-vitro + in-vivo(Wistar rat) 평가(J Dent 2026).
 
 DST-1은 2급 수복의 미세누출 유의 감소, 총 세균·연쇄상구균 부착 감소(바이오필름 대사 활성 불변), 우수한 내마모성·낮은 표면조도·향상된 연마성; 전신·조직 독성 없음; 인장강도 소폭 감소.
 
