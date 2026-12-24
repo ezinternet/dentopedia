@@ -20,19 +20,19 @@ relations:
 
 ## Three-line Summary
 
-Retrospective single-clinician/single-technician cohort (Romania; 30 patients, 170 feldspathic ceramic laminate veneers placed 2013–2014, FDI criteria evaluation at 7 years) comparing vertical-prep (n=108) versus no-prep (n=62) across five thickness groups (0.5–2.5 mm).
+Retrospective cohort from one private practice (30 patients, 170 feldspathic veneers placed 2013–2014; one clinician, one technician) comparing vertical preparation (n=108) with no preparation (n=62) over 7 years.
 
-Overall survival was 91.77% (14/170 core fractures); log-rank test found no significant difference between vertical-prep and no-prep (p=0.247) or between thickness groups (p=0.065); 0.5 mm veneers had zero fractures, while thicker veneers (>1.5–2 mm) were paradoxically more fracture-prone due to unsupported ceramic mass; no secondary caries or pulpal necrosis in either group.
+Survival was 91.77% (14 core fractures), with no significant difference by preparation (p=0.247) or thickness group (p=0.065); no 0.5 mm veneer failed, and the authors observed more fractures above 1.5–2 mm.
 
-The clinical implication is that ultra-thin (0.5 mm) feldspathic is the most fracture-resistant thickness and no-prep offers significantly better esthetic, occlusal, caries, and periodontal sub-scores at 7 years than vertical prep, despite equivalent survival curves.
+No-prep veneers had significantly higher FDI scores for anatomical form, occlusal wear, recurrent caries and periodontal response; because 1 means excellent on this scale, that favours vertical preparation on these items, although groups were not randomized.
 
 ## 세줄요약
 
-후향적 단일 술자·단일 기공사 코호트 (루마니아; 30명 170개 장석세라믹 라미네이트 비니어, 2013–2014 시술, 7년 후 FDI 기준 평가): 수직삭제(Vertical Preparation; n=108) vs 무삭제(No-prep; n=62), 5개 두께군(0.5–2.5 mm).
+단일 개인의원 후향적 코호트(30명, 장석계 라미네이트 비니어 170개, 2013–2014년 시술, 술자·기공사 각 1명): 수직삭제(Vertical Preparation, n=108)와 무삭제(No-prep, n=62)를 7년간 비교했다.
 
-전체 생존율 91.77% (코어 파절 14개); 수직삭제 vs 무삭제(p=0.247)·두께군(p=0.065) 모두 생존곡선 유의차 없음; 0.5 mm군 파절 0건, 1.5–2 mm 이상 두께군은 역설적으로 더 파절 취약 (지지 없는 세라믹 질량); 이차 우식·치수 괴사 없음.
+생존율은 91.77%(코어 파절 14개)였고 삭제 방식(p=0.247)과 두께군(p=0.065) 간 유의차는 없었다; 0.5 mm 비니어는 실패가 없었고 1.5–2 mm 초과에서 파절이 더 관찰됐다.
 
-임상적 의미: 0.5 mm 초박형이 가장 파절 저항성 높은 두께; 무삭제는 7년 시점 생존율 동등하면서 심미 해부 형태·교합 마모·우식·치주 반응 FDI 항목에서 수직삭제보다 유의하게 우수.
+무삭제군은 해부학적 형태·교합 마모·재발 우식·치주 반응의 FDI 점수가 유의하게 더 높았는데, 이 척도는 1점이 우수이므로 해당 항목은 수직삭제가 유리하다는 뜻이다; 무작위 배정이 아니라는 한계가 있다.
 
 ## Summary
 
@@ -41,7 +41,7 @@ This retrospective study from a Romanian private practice evaluated 170 feldspat
 ## Key Contributions
 
 1. **Thickness paradox**: 0.5 mm veneers outperformed 1–2.5 mm veneers for fracture outcomes; thicker ceramic without adequate support is more, not less, fracture-prone.
-2. **No-prep advantages**: No-prep veneers scored significantly better at 7 years for esthetic anatomical form (C3, p=0.038), occlusal contour/wear (C6, p<0.001), recurrent caries (C8, p=0.001), and periodontal response (C10, p<0.001).
+2. **No-prep scored worse on four criteria**: No-prep veneers had significantly higher FDI scores (1 = excellent, 5 = needs replacement) at 7 years for esthetic anatomical form (C3, p=0.038), occlusal contour/wear (C6, p<0.001), recurrent caries (C8, p=0.001), and periodontal response (C10, p<0.001).
 3. **Prep vs. no-prep equivalence for survival**: Log Rank test showed no significant difference in survival curves (p=0.247), validating minimally invasive vertical preparation as an alternative.
 4. **Excellent esthetic stability**: Color match/translucency (C2) and marginal adaptation (C5) remained score 1 (excellent) for all veneers in both groups over 7 years.
 5. **Biologic safety**: No secondary caries, no pulpal necrosis; demonstrates biologic compatibility of feldspathic ceramic with adhesive cementation on vital teeth.
@@ -73,7 +73,7 @@ This retrospective study from a Romanian private practice evaluated 170 feldspat
 | Pulpal necrosis | None observed |
 
 **FDI score comparisons at 7 years**:
-- No-prep vs. prep: significantly better C3 (p=0.038), C6 (p<0.001), C8 (p=0.001), C10 (p<0.001)
+- No-prep vs. prep: significantly higher (= worse) C3 (p=0.038), C6 (p<0.001), C8 (p=0.001), C10 (p<0.001). Corrected 2026-12-24: earlier text read this as an advantage. The paper uses "higher" for deterioration from baseline and "lower" for the better 0.5 mm group
 - 0.5 mm vs. ≥1 mm: 0.5 mm significantly better for C1, C4, C6, C8, C10 (all p<0.05)
 - Most failures occurred in the first 6 months post-cementation
 
