@@ -1998,7 +1998,7 @@ tags: []
 - [[resin-bonding/dimitriadi-2019-silane-reactivity-lithium-disilicate-bond-strength]] — Dimitriadi 2019 in-vitro: 13C-NMR shows most universal adhesives contain degraded siloxane silane forms; prehydrolyzed silanol monomer (Calibra Silane) achieves highest bond reliability; HF etching compensates via micromechanical retention
 - [[resin-bonding/simasetha-2021-surface-treatment-lithium-disilicate-bond-strength]] — Simasetha 2021 in vitro: adhesive after silane raised SBS further on HF-etched LDGC; EXP/ADP highest (45.49 MPa); Kerr silane alone ≈ no treatment, but two other silanes alone were significantly higher
 - [[resin-bonding/sagen-2025-composite-porcelain-bond-strength-surface-treatment]] — Sagen 2025 in vitro: for feldspathic porcelain chipping repair, bonding method (separate silane+adhesive >> universal adhesive) dominates over surface treatment (HF ≈ diamond roughening); 50-70% universal adhesive debonding at thermal cycling
-- [[resin-bonding/grangeiro-2024-preheated-composite-picn-feldspathic-bond-strength]] — Grangeiro 2024 in vitro: preheated composite (68°C) achieves highest µSBS to both Vita Mark II feldspathic ceramic and Vita Enamic PICN vs resin cement and flowable composite, at baseline and after thermocycling
+- [[resin-bonding/grangeiro-2024-preheated-composite-picn-feldspathic-bond-strength]] — Grangeiro 2023 in vitro: preheated composite (68°C) achieves highest µSBS to both Vita Mark II feldspathic ceramic and Vita Enamic PICN vs resin cement and flowable composite, at baseline and after thermocycling
 - [[resin-bonding/del-bianco-2025-lithium-disilicate-cleaning-bond-strength]] — Del Bianco 2025 in vitro: after saliva+try-in paste contamination of IPS e.max CAD, Monobond Etch&Prime (self-etching ceramic primer) equals 5% HF re-etching in SBS; water, PA, ethanol, Ivoclean all insufficient
 - [[resin-bonding/moura-2020-hf-concentration-phosphoric-acid-feldspathic-bond]] — Moura 2020 in vitro 3-way factorial: only HF concentration significant (10% > 5%) for Vita Mark II bond strength after 90 days; etching time and phosphoric acid + NaHCO₃ neutralization both non-significant
 - [[resin-bonding/el-azzouni-2026-laser-hydrogen-peroxide-fiber-post-dual-cure]] — In-vitro push-out(Pak J Med Sci 2026, PMC full text): Nd:YVO4 레이저가 과산화수소 대체 가능한 파이버포스트 표면처리; self-adhesive 듀얼큐어 시멘트는 근관 3분획 전반 안정적 결합, conventional 듀얼큐어는 치근단부로 갈수록 저하
@@ -2374,7 +2374,7 @@ tags: []
 - [[inlay/basheer-2026-cadcam-3dprinted-inlays-onlays-veneers-scoping]] — Basheer 2026 · sr · 인레이·온레이·비니어 30편 스코핑, CAD/CAM·3D프린팅 모두 임상허용 변연적합(<120µm), 비니어는 3D프린팅 강점
 - [[inlay/chen-2026-mod-inlay-preparation-material-stress-fea]] — Chen 2026 · in-vitro · MOD 인레이 36모델 FEA: 응력=재료 탄성계수×깊이·폭 상호작용, RBCs 가장 균일·지르코니아 치경부 집중, 깊이4/폭4mm 최소
 - [[inlay/wang-2025-foundation-restoration-onlay-mandibular-molar-endodontic-fea]] — Wang 2025 (FEA, BMC): 근관치료치 온레이 하부 composite foundation — 응력분산↑, 전피개>부분피개, 과도 교합력 주의
-- [[inlay/griffis-2022-tooth-cusp-preservation-lithium-disilicate-onlay-fatigue]] — Griffis 2022 (in-vitro fatigue, JERD): 교두 보존 lithium disilicate 온레이 양호한 피로저항
+- [[inlay/griffis-2022-tooth-cusp-preservation-lithium-disilicate-onlay-fatigue]] — Griffis 2022 (in-vitro fatigue, JERD): 얇게 남긴 교두는 파절되지 않았으나 3 mm 기능교두 보존군 탈락 75%, 유지 박스 추가·양 교두 피개 0%
 - [[inlay/kincses-2023-ceramic-dentin-thickness-luting-intrapulpal-temperature-inlay]] — Kincses 2023 (in-vitro, IJMS): 세라믹 인레이 합착 치수내 온도상승 — 두께·레진시멘트 의존
 - [[inlay/malament-2021-lithium-disilicate-partial-coverage-109year]] — 후향적(n=551, 최대 10.9년): 프레스 LD 인레이/온레이 10년 생존율 95.6%; 온레이 98.3% > 인레이 93.9%; 대구치 위험↑; 유일 실패 = 파절
 - [[inlay/abdulrahman-2021-lithium-disilicate-clinical-success-retrospective]] — 후향적(n=87,203, 5년): LD 4종 — 인레이/온레이 99.4%·베니어 98.6%·FPD 52.9%; 가장 큰 LD 데이터셋
@@ -3516,7 +3516,7 @@ tags: []
 - [[local-anesthesia/ramanathan-2023-efficacy-reliability-single-tooth-anesthesia]] — Ramanathan 2023 (J Maxillofac Oral Surg 23(1):88) · rct · 매복 하악 제3대구치 발치(n=60): WANDSTA 컴퓨터제어 단일치아마취(치주인대내, 4% articaine)가 IANB 대비 발현 2.2분↑빠름(p<0.05), 술후통증/개구제한↓ — 단 장협신경 추가블록 필요율↑(50% vs 23.3%), 발치 시 VAS↑ (abstract-only)
 - [[local-anesthesia/cabral-2026-comparative-efficacy-anesthetic-techniques-periodontal]] — Cabral 2026 (J Indian Soc Periodontol 30(1):94) · rct · 비외과 치주기구조작 통증 비교 RCT(n=76): 컴퓨터제어 침습마취 vs 리도카인/프릴로카인 겔, 통증강도(NRS-11) 동등(NS)하나 보충마취 필요율 겔군 100% vs 컴퓨터제어군 24%(p<0.001)
 - [[local-anesthesia/rizzo-lorenzo-2020-influence-information-computerized-anesthesia-anxiety]] — Rizzo-Lorenzo 2020 (Med Oral Patol Oral Cir Bucal 25:e217) · rct · 상악 제3대구치 발치 The Wand 마취 n=68: 장비 작동원리 사전설명이 불안·통증(VAS) 유의 감소 없음(NS); 재마취율은 불안과 무관, 수술시간과만 유의(p=0.007)
-- [[local-anesthesia/grassi-2017-effectiveness-computer-assisted-anesthetic-implant]] — Grassi 2017 (Oral Implantol (Rome) 10:381) · prospective · 임플란트 수술 STA 컴퓨터제어마취 코호트(n=45): 통증 STA 1.6 vs 기존 CA 7.9/10(p<0.0001), 마취량 절반, 재주사 3례뿐 (abstract-only)
+- [[local-anesthesia/grassi-2017-effectiveness-computer-assisted-anesthetic-implant]] — Grassi 2017 (Oral Implantol (Rome) 10:381) · prospective · 임플란트 수술 STA 컴퓨터제어마취 코호트(n=45): 통증 STA 1.6 vs 기존 CA 7.9/10(p<0.0001), 계획 용량 절반(프로토콜), 재주사 3례 (abstract-only)
 - [[local-anesthesia/garret-bernardin-2017-pain-experience-behavior-management-pediatric]] — Garret-Bernardin 2017 (Pain Res Manag, prospective crossover split-mouth, n=67 소아 7-15세): Wand STA 컴퓨터 제어 마취기가 전통 syringe 대비 통증 VAS↓(P=0.0003), 심박수 증가폭↓(P=0.028), 이완행동↑(P=0.019), 만족도↑(P=0.0003)
 - [[local-anesthesia/al-obaida-2019-comparison-perceived-pain-patients-satisfaction]] — Al-Obaida 2019 (World J Clin Cases 7:2986) · rct · STA vs 전통침윤 수복치료(n=80): 주사통·수축기혈압 NS(p=0.59/0.09), 수복치료 중 STA 통증↓(p<0.001)·만족도·향후선호↑(p=0.04), STA 심박수 전구간↑
 - [[local-anesthesia/khademi-2023-premedication-inferior-alveolar-nerve-block-pulpitis-umbrella]] — Khademi 2023 · sr(umbrella, SR 4편 종합, PMC 풀텍스트) · 비가역 치수염에서 IANB 전 이부프로펜 >400mg 전처치가 마취 성공률 유의 개선(de Geus: 위약 대비 +79%p); 4편 SR 결론 모두 일치해 추가 메타분석 없이 질적 종합 (PMID 37483905, DOI 미등재)
@@ -3594,7 +3594,7 @@ tags: []
 
 **CBCT 선량 최적화·dosimetry**
 - [[radiology/oenning-2019-halve-dose-paediatric-cone-beam-ct]] — Oenning 2019 (phantom+MC, Sci Rep): 70kVp·16mAs·180µm로 소아 CBCT 선량 ~45%↓ 화질유지 (ALADAIP)
-- [[radiology/hidalgo-rivas-2015-low-dose-cbct-anterior-maxilla-children]] — Hidalgo Rivas 2015 (phantom, BJR): 소아 전치부 CBCT 저선량 프로토콜 ~50%↓ (DAP≥127·CNR≥4.8)
+- [[radiology/hidalgo-rivas-2015-low-dose-cbct-anterior-maxilla-children]] — Hidalgo Rivas 2015 (phantom, BJR): 소아 전치부 CBCT 저선량 프로토콜 최대 50%↓ (권고 DAP 146; 최소 수용 DAP≥127·CNR≥4.8)
 - [[radiology/charuakkra-2023-low-dose-cbct-image-dose-comparison]] — Charuakkra 2023 (phantom, DMFR): ULD/LD CBCT 선량 ~6배↓ '수용~양호' 화질; 고관전압 활용
 - [[radiology/ozaki-2021-cbct-effective-dose-monte-carlo-simulation]] — Ozaki 2021 (MC, DMFR): step-and-shoot 5°/10° 충분; 소형 FOV 6회 ≈ 대형 1회 1.2배
 - [[radiology/yeh-2018-estimated-radiation-risk-cancer-dental]] — Yeh 2018 · in-vitro(MC+BEIR-VII) · 교정 CBCT 발암위험(REID) 추정, 소아가 성인 ~2배 (PMC full text)
