@@ -26,7 +26,7 @@ The benign/dysplastic stage is the critical window for reversible intervention v
 
 ## 세줄요약
 
-WHO/Globocan 2020 틀 내에서 구강잠재악성질환(Oral Potentially Malignant Disorder, OPMD) — 백반증·홍반증·OSMF·증식성 우모상 백반증(PVL)·OLP — 의 역학·조직병리·분자생물학을 종합한 내러티브 리뷰 (Frontiers in Pharmacology 2022).
+WHO/Globocan 2020 틀 내에서 구강잠재악성질환(Oral Potentially Malignant Disorder, OPMD) — 백반증·홍반증·OSMF·증식성 우췌상 백반증(PVL)·OLP — 의 역학·조직병리·분자생물학을 종합한 내러티브 리뷰 (Frontiers in Pharmacology 2022).
 
 담배/아레카/알코올이 주요 가역 병인; 구강상피이형성(Oral Epithelial Dysplasia, OED) 등급이 과증식→이형성→상피내암→침윤성암 전환의 핵심 예측인자; 부담은 저HDI 남아시아 인구에 집중.
 
