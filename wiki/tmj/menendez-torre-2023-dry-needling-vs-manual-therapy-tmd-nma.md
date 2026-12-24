@@ -22,7 +22,7 @@ relations:
 
 Systematic review + frequentist random-effects NMA (17 RCTs qualitative, 8 in NMA, n=556, PROSPERO-registered) testing dry needling (DN) vs manual therapy (MT) for myofascial TMD pain; no head-to-head RCT existed, so comparisons are indirect via a five-node network (DN, MT, cognitive therapy, BTX, placebo).
 
-Indirect DN vs MT comparison: MD −0.263 (95% CI −1.517 to 0.992) — non-significant; SUCRA ranking placed MT first (0.932), DN second (0.775), BTX last (0.103); MT and DN both significantly outperformed BTX; I²=65%, publication-bias signal.
+Indirect DN vs MT comparison: MD −0.263 (95% CI −1.517 to 0.992) — non-significant; SUCRA ranking placed MT first, DN second (0.932/0.775 in the abstract but 0.902/0.807 in the body) and BTX last (0.103); MT and DN both significantly outperformed BTX; I²=65%, publication-bias signal.
 
 For myofascial TMD, MT and DN are both reasonable short-term pain options with no proven superiority over each other; the NMA's ranking (MT>DN) should be interpreted with caution given large heterogeneity, funnel asymmetry, and PEDro quality variability.
 
@@ -30,7 +30,7 @@ For myofascial TMD, MT and DN are both reasonable short-term pain options with n
 
 체계적 문헌고찰 + 빈도주의 랜덤효과 네트워크 메타분석 (정성 17 RCT, NMA 8편, n=556, PROSPERO 등록): 건침(DN) vs 도수치료(MT) 직접 비교 RCT 없어 5노드 네트워크(DN·MT·인지치료·BTX·위약) 통한 간접 비교.
 
-DN vs MT 간접 비교: MD −0.263 (95% CI −1.517~0.992) — 유의차 없음; SUCRA 순위 MT 1위(0.932), DN 2위(0.775), BTX 최하위(0.103); MT·DN 모두 BTX 대비 유의하게 우월; I²=65%, 출판 편향 신호.
+DN vs MT 간접 비교: MD −0.263 (95% CI −1.517~0.992) — 유의차 없음; SUCRA 순위 MT 1위·DN 2위(초록 0.932/0.775, 본문 0.902/0.807로 불일치), BTX 최하위(0.103); MT·DN 모두 BTX 대비 유의하게 우월; I²=65%, 출판 편향 신호.
 
 근막성 TMD에서 MT·DN 모두 합리적인 단기 통증 중재이며 서로 간 우월성 없음; 다만 큰 이질성·깔때기 비대칭·PEDro 질 편차를 고려해 SUCRA 순위는 조심스럽게 해석해야 함.
 
