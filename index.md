@@ -3975,7 +3975,7 @@ tags: []
 - [[implants/vertical-ridge-augmentation/jung-2014-preformed-titanium-mesh-peri-implant-bone-regeneration]] — Jung 2014 · prospective · jkaoms 케이스시리즈(n=10): 3D 맞춤 기성 티타늄메쉬+자가골/FDBA(1:1)로 임플란트 주위 열개·천공 결손 GBR — 4개월 core 신생골 양호·노출 30%·12개월 변연골 안정 (DOI 10.5125/jkaoms.2014.40.4.181)
 - [[implants/vertical-ridge-augmentation/merli-2025-tacos-technique-alveolar-ridge-titanium-mesh]] — Merli 2025 · narrative-review · TACOS stepwise protocol for customized-Ti-mesh horizontal+vertical augmentation (technical note, no outcome dataset)
 - [[implants/vertical-ridge-augmentation/kaner-2017-pre-augmentation-soft-tissue-expansion-vertical-bone]] — Kaner 2017 · animal · Split-mouth dog (n=10) — pre-augmentation soft-tissue expansion eliminated flap dehiscence (0 vs 8, p=0.002), more new bone
-- [[implants/vertical-ridge-augmentation/wang-2025-mucoperiosteal-flap-healing-vertical-bone-titanium-mesh]] — Wang 2025 · animal · Beagle (n=6, 4 protocols) — open healing without periosteal releasing incision: lowest dehiscence (8.3%), widened keratinized gingiva
+- [[implants/vertical-ridge-augmentation/wang-2025-mucoperiosteal-flap-healing-vertical-bone-titanium-mesh]] — Wang 2025 · animal · Beagle (n=6, 4 protocols) — without a periosteal releasing incision, open healing failed to close at 1/12 sites (8.3%, vs 41.67–50% dehiscence with PRI) and widened keratinized gingiva
 - [[implants/vertical-ridge-augmentation/kang-2019-sinus-bone-graft-simultaneous-vertical-ridge-augmentation]] — Kang 2019 · retrospective · Simultaneous sinus graft + vertical augmentation (15 pts, 33 implants) — 81.8% survival, high complications (4 mesh exposures); delayed placement recommended
 - [[implants/vertical-ridge-augmentation/sabri-2024-titanium-mesh-bone-augmentation-sr-ma]] — Sabri 2024 · sr+ma · 22편 풀드데이터: 수직 3.36 mm / 수평 3.26 mm 골증대; 전체 합병증률 10.8% (노출 가장 흔함); Ti mesh = collagen membrane 수평증대 성적 동등 (PMID 39283219)
 - [[implants/vertical-ridge-augmentation/abu-mostafa-2022-titanium-mesh-vertical-augmentation-sr]] — Abu-Mostafa 2022 · sr · 8편(2011–2021) VABA SR: 수직 2.56–4.78 mm; 노출률 7.69–66.66%; 4주 이내 조기노출 → 골재생 불충분; 지연노출 → 경미 영향 (DOI 10.5005/jp-journals-10024-3444)
@@ -4176,7 +4176,7 @@ tags: []
 - [[caries/ahovuo-saloranta-2017-pit-fissure-sealants-permanent-teeth]] — Ahovuo-Saloranta 2017 · sr+ma (CD001830.pub5; RCT 38편, 7924명): 레진계 열구전색이 무전색 대비 24개월 교합면 우식 11–51% 감소(OR 0.12, 중등도 확실성)
 - [[caries/kashbour-2020-sealants-versus-fluoride-varnishes-decay]] — Kashbour 2020 · sr+ma (CD003067.pub5; RCT 11편, 3374명): 전색 vs 불소바니시 우열 판정 불가(OR 0.67, I²=84%, 매우 낮은 확실성); 전색+바니시 병용 우수 가능성(OR 0.30)
 - [[caries/chestnutt-2017-fissure-seal-fluoride-varnish-trial]] — Chestnutt 2017 · rct (1016 children, 36mo): 점열구실란트 vs 불소바니시 상아질우식 예방 동등(19.6% vs 17.5%); 프로그램에선 바니시 비용효과적
-- [[caries/urquhart-2019-nonrestorative-treatments-caries-network-meta-analysis]] — Urquhart 2019 · sr+ma (NMA, ADA 지침 근거): 비복원 우식치료 순위화 — SDF·실란트+불소가 병변 정지/역전에 최상위
+- [[caries/urquhart-2019-nonrestorative-treatments-caries-network-meta-analysis]] — Urquhart 2019 · sr+ma (NMA, ADA 지침 근거): 비복원 우식치료 순위화 — 교합·인접면은 실란트/레진침투+NaF 바니시, 치근은 5,000 ppm F, 진행된 공동화 치관부는 38% SDF
 - [[oral-microbiology/buskermolen-2018-saliva-derived-biofilms-gingiva-model]] — Buskermolen 2018 · in-vitro: organotypic 치은 모델 — 타액유래 공생/병원성 바이오필름이 서로 다른 숙주 염증반응 유도(항균제 스크리닝 플랫폼)
 
 ### Overviews (added 2026-06-07)
