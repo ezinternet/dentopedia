@@ -15,19 +15,19 @@ Saline rinsing is widely advised in post-surgical and periodontal wound care but
 
 ## Three-line Summary
 
-In-vitro study (Chulalongkorn, 2016) showing short-term rinsing with 0.9–1.8% NaCl significantly promotes human gingival fibroblast migration and ECM gene expression, with 1.8% being optimal, while having no effect on oral keratinocytes;
+In vitro study (PLOS ONE 2016, Chulalongkorn University) using primary human gingival fibroblasts (hGFs) and oral keratinocytes (hNOKs) exposed 3×/day to 2-minute rinses with 0–7.2% NaCl, assessing migration, proliferation, ECM gene expression, and cytoskeletal reorganization.
 
-Cl⁻ ion identified as the active mediator.
+0.9–1.8% NaCl significantly promoted hGF migration (scratch and transwell assays, p<0.05/0.01) and upregulated COL1 >3-fold, fibronectin, and FAK mRNA at 1.8%; 7.2% NaCl inhibited migration; hNOKs showed no response; Cl⁻ ion (not Na⁺ or osmolarity) was identified as the active mediator by ion-substitution controls.
 
-(incomplete)
+0.9–1.8% saline is a physiologically grounded wound-rinsing agent whose gingival wound-healing benefit is migration-driven via Cl⁻-mediated FAK/focal-adhesion activation; concentrations ≥7.2% are inhibitory, suggesting, in vitro only, a concentration window to test clinically.
 
 ## 세줄요약
 
-In vitro 연구 (쭐라롱콘대, 2016): 단기간 0.9–1.8% NaCl 세척이 인간 치은 섬유아세포(hGF)의 이동 및 세포외기질(ECM) 유전자 발현을 유의하게 촉진 (1.8%가 최적)하며, 구강 각화세포(hNOK)에는 효과 없음;
+In vitro 연구 (PLOS ONE 2016, 출라롱콘대): 1차 인체 치은 섬유아세포(hGF)·구강 각화세포(hNOK)에 0–7.2% NaCl 1일 3회 2분 세척 노출; 이동·증식·세포외기질(ECM) 유전자 발현·세포골격 재구성 평가.
 
-Cl⁻ 이온이 핵심 매개체로 확인됨.
+0.9–1.8% NaCl은 hGF 이동을 유의하게 촉진(p<0.05/0.01)하고 1.8%에서 COL1 >3배·피브로넥틴·FAK mRNA 상향 조절; 7.2%는 이동 억제; hNOK 무반응; 이온 대체 실험에서 Cl⁻ 이온이 핵심 매개체로 확인.
 
-(incomplete)
+0.9–1.8% 생리식염수는 Cl⁻ 매개 FAK/초점 접착 활성화를 통한 이동 촉진으로 치은 창상 치유 효과가 있으며, ≥7.2%는 억제 — 수술 후 세척 농도는 임상 검증이 필요하다(in vitro 결과).
 
 ## 1. Document Information
 
