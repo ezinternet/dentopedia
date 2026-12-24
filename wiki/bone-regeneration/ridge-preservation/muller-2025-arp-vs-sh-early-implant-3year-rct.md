@@ -22,7 +22,7 @@ relations:
 
 Exploratory parallel-group RCT (University of Zurich; n=35, 3 arms: DBBM-C/CM, DBBM-C, spontaneous healing) reporting 3-year profilometric and radiographic outcomes after early implant placement (8 weeks post-extraction, type 2 protocol) — the first study to reach 3-year follow-up for ARP combined with early implant placement.
 
-All groups showed statistically significant but clinically acceptable contour reduction from prosthetic delivery to 3 years (DBBM-C/CM: −0.23 mm, DBBM-C: −0.21 mm, SH: −0.33 mm); between-group differences in marginal bone loss and clinical parameters were not statistically significant; no implant failures or peri-implantitis events occurred.
+All groups showed statistically significant but clinically acceptable contour reduction from prosthetic delivery to 3 years (DBBM-C/CM: −0.23 mm, DBBM-C: −0.21 mm, SH: −0.33 mm); between-group differences in marginal bone loss and clinical parameters were not statistically significant; one implant failed to osseointegrate before the 1-year follow-up and no peri-implantitis developed.
 
 This underpowered exploratory RCT cannot confirm superiority of ARP over spontaneous healing at 3 years when implants are placed early, highlighting that early placement timing may reduce the window in which ARP provides measurable dimensional benefit.
 
@@ -30,7 +30,7 @@ This underpowered exploratory RCT cannot confirm superiority of ARP over spontan
 
 탐색적 3군 RCT (취리히대, n=35: DBBM-C/CM·DBBM-C·자연치유): 조기 임플란트 식립 (발치 8주 후, 제2형) 후 3년 외형 분석 및 방사선 결과 — ARP와 조기 식립을 결합한 최초의 3년 추적 연구.
 
-보철물 장착~3년까지 전 군에서 통계적으로 유의한 외형 감소 (DBBM-C/CM: −0.23 mm, DBBM-C: −0.21 mm, SH: −0.33 mm); 군 간 변연골 소실·임상 지표 차이 비유의; 임플란트 실패·치주염 없음.
+보철물 장착~3년까지 전 군에서 통계적으로 유의한 외형 감소 (DBBM-C/CM: −0.23 mm, DBBM-C: −0.21 mm, SH: −0.33 mm); 군 간 변연골 소실·임상 지표 차이 비유의; 1년 추적 전 임플란트 1개 골유착 실패, 임플란트주위염 없음.
 
 검정력이 부족한 탐색적 RCT로서 조기 식립 시 ARP의 3년 우월성을 확인하지 못했으며, 조기 식립 타이밍 자체가 ARP의 측정 가능한 치수 이익 창을 좁힐 수 있음을 시사한다.
 
@@ -75,7 +75,7 @@ This is the first study to report 3-year outcomes for 치조제보존술 (ARP) c
 
 *P<0.05 within-group (significant reduction from FDPi to FU-3Y)
 
-- No implant failures or peri-implantitis events reported
+- One implant failed to osseointegrate before the 1-year follow-up; no peri-implantitis developed
 - GBR was performed in a subset of patients at implant placement — not stratified in outcome reporting
 
 ## Related Papers
