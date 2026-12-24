@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-State-of-the-art narrative review of 30 years of low-dose aspirin (75–100 mg/day) evidence: irreversible platelet COX-1 acetylation suppresses thromboxane A2, reducing atherothrombosis (e.g., RR 0.52, NNT 10 in one secondary-prevention dataset) while increasing GI bleeding and lowering colorectal adenoma recurrence.
+State-of-the-art narrative review (European Heart Journal 2024) synthesizing 30 years of low-dose aspirin (75–100 mg/day) evidence covering mechanism, pharmacokinetics, cardiovascular efficacy, safety, and chemoprevention; draws on Antiplatelet Trialists' Collaboration (145 trials) and recent RCTs (ASPREE, ARRIVE, ASCEND).
 
-(incomplete)
+Irreversible COX-1 Ser-529 acetylation suppresses platelet thromboxane A2 (cumulative ID50 shift 26 mg → ~3 mg with daily dosing); cardiovascular efficacy in one secondary-prevention dataset: RR 0.52, NNT 10; trade-offs include increased GI bleeding and reduced colorectal adenoma recurrence.
 
-(incomplete)
+The review does not give dental-surgery advice; weighing continuation against interruption around extractions is an extrapolation [inference].
 
 ## 세줄요약
 
-저용량 aspirin(75–100 mg/일)에 관한 30년 근거를 통합한 State-of-the-Art 종설로, 혈소판 COX-1의 비가역적 아세틸화가 thromboxane A2를 억제해 죽상혈전증을 줄이고(일부 2차예방 데이터 상대위험비 0.52, NNT 10) 위장관 출혈을 늘리며 대장 선종 재발을 낮춘다.
+저용량 아스피린(75–100 mg/일)에 관한 30년 근거를 통합한 State-of-the-Art 종설(European Heart Journal 2024): 기전·약동·심혈관 효능·안전성·화학예방 포함; Antiplatelet Trialists' Collaboration(145 RCT)과 ASPREE·ARRIVE·ASCEND 기반.
 
-(incomplete)
+혈소판 COX-1 Ser-529의 비가역적 아세틸화로 TXA2 억제(매일 투여 시 ID50 26 mg → ~3 mg); 일부 2차예방 데이터 RR 0.52, NNT 10; 위장관 출혈 증가·대장 선종 재발 감소 상충.
 
-(incomplete)
+치과 수술에 대한 권고는 이 종설에 없으며, 발치 전후 지속·중단 판단은 외삽 [추론].
 
 ## 1. Document Information
 
