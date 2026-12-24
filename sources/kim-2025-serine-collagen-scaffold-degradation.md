@@ -15,19 +15,19 @@ L-serine incorporation as a degradation modulator in collagen scaffolds — prov
 
 ## Three-line Summary
 
-Animal + in vitro study: incorporating 40 wt% L-serine into bovine collagen scaffolds significantly slows subcutaneous degradation (residual area 2.70 vs 0.37 mm², p<0.05) without chemical crosslinking, though still slower than commercial Bio-Gide (5.64 mm²).
+Mouse subcutaneous implantation study (3 groups: unmodified collagen, 40 wt% L-serine collagen, Bio-Gide) with serial sonography and histology to evaluate in vivo degradation kinetics of L-serine-incorporated Type I bovine collagen scaffolds.
 
-(incomplete)
+40 wt% L-serine incorporation significantly slowed degradation (residual area 2.70 ± 1.45 mm² vs 0.37 ± 0.22 mm² for unmodified, p<0.05) without chemical crosslinking; Bio-Gide remained most persistent (5.64 mm²).
 
-(incomplete)
+L-serine provides a non-crosslinking amino-acid-based approach (cytotoxicity was not tested) to tuning collagen membrane resorption kinetics, but osteogenic efficacy and defect-specific performance remain to be validated in GBR bone models.
 
 ## 세줄요약
 
-동물(피하) + 시험관 연구: L-세린 40 wt% 콜라겐 스캐폴드는 화학적 가교 없이 분해 속도를 유의하게 지연시키나 Bio-Gide보다는 여전히 빠른 흡수 보임.
+마우스 피하 이식 연구(3군: 비변형 콜라겐·40 wt% L-세린 콜라겐·Bio-Gide): 연속 초음파 및 조직학적 분해 속도 평가.
 
-(incomplete)
+L-세린 40 wt% 첨가로 분해 유의하게 지연(잔존면적 2.70 vs 0.37 mm², p<0.05); 화학적 가교 없이 약 7배 지속시간 연장; Bio-Gide는 여전히 더 지속적(5.64 mm²).
 
-(incomplete)
+L-세린은 화학적 가교를 쓰지 않는 아미노산 기반 흡수 속도 조절법(세포독성은 시험하지 않음)을 제시하나, 골재생(GBR) 모델에서 골유도 효능 검증은 미완.
 
 ## 1. Document Information
 
