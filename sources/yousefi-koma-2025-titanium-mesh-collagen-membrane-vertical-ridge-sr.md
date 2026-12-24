@@ -15,19 +15,19 @@ Part of a focused collection on vertical ridge augmentation (VRA). This SR pools
 
 ## Three-line Summary
 
-Systematic review (3 RCTs + 1 case series, 119 patients across 9 articles): adding a collagen membrane on top of titanium meshes or Ti-reinforced PTFE membranes caused no significant difference in vertical bone gain or surgical/healing complication rates, suggesting the collagen membrane may be unnecessary;
+Systematic review (PROSPERO-registered, 3 RCTs + 1 case series, 119 patients) examining whether a collagen membrane over titanium meshes or Ti-reinforced dPTFE membranes improves outcomes in GBR-based VRA.
 
-more RCTs needed.
+Adding a collagen membrane produced no significant difference in vertical bone gain or surgical/healing complication rates across all included studies.
 
-(incomplete)
+Evidence base is small (3 RCTs), precluding a firm recommendation; further RCTs are required before routine CM omission can be adopted in clinical practice.
 
 ## 세줄요약
 
-체계적 문헌고찰(RCT 3편 + 증례군 1편, 9개 논문 119명): 티타늄 mesh 또는 Ti-보강 PTFE 막 위에 콜라겐막을 추가해도 수직골증가나 수술/치유 합병증률에 유의한 차이 없음 — 콜라겐막이 불필요할 수 있으며 추가 RCT 필요.
+PROSPERO 등록 SR(RCT 3편+증례군 1편, 119명): Ti 메시 또는 Ti-보강 dPTFE 막 위 콜라겐막(CM) 추가 여부가 VRA 결과에 미치는 영향 검토.
 
-(incomplete)
+콜라겐막 추가 시 수직골증가 및 수술·치유 합병증률에 유의한 차이 없음.
 
-(incomplete)
+포함 연구가 3개 RCT로 적어 확정 권고 불가 — CM 일상 생략 전 추가 RCT 필요.
 
 ## 1. Document Information
 
