@@ -24,7 +24,7 @@ SR+MA (22 studies: 3 RCT, 6 prospective, 12 retrospective, 1 cohort; 608 patient
 
 Vertical bone gain was statistically equivalent (CTM 5.14 vs TM 6.24 mm, p=0.628, NS); CTM showed significantly greater horizontal bone gain (6.38 vs 3.85 mm, p=0.004); mesh exposure trended lower with CTM (20.3% vs 30.9%) but was not statistically significant (p=0.721).
 
-Customization buys horizontal precision and a non-significant exposure-reduction trend, not more vertical height; the practical advantage of CTM is reduced intraoperative adaptation time and better contour control — the vertical result is mesh-agnostic; evidence is predominantly retrospective.
+Customization was associated with more horizontal gain, not more vertical height; the exposure difference was not significant; shorter adaptation time and better contour control are expected advantages discussed by the authors, not pooled outcomes; vertical gain did not differ significantly; evidence is predominantly retrospective.
 
 ## 세줄요약
 
@@ -32,10 +32,10 @@ SR+MA(22편: RCT 3·전향 6·후향 12·코호트 1; 608명·임플란트 1,318
 
 수직 골증대 통계적 동등(CTM 5.14 vs TM 6.24 mm, p=0.628, NS); CTM이 수평 골증대 유의 우수(6.38 vs 3.85 mm, p=0.004); 메시 노출 CTM 낮은 경향(20.3% vs 30.9%)이나 비유의(p=0.721).
 
-맞춤화는 수평 정밀도와 노출 감소 경향을 가져오지만 수직 높이는 메시 유형과 무관 — CTM의 실질적 이점은 수술 중 적합 시간 단축 및 윤곽 정밀도; 대부분 후향 연구로 근거 수준 제한.
+맞춤형은 수평 증대가 더 컸고 수직은 유의차 없음, 노출 차이도 비유의; 적합 시간 단축·윤곽 정밀도는 저자가 논의한 기대 이점이지 통합 결과가 아님; 대부분 후향 연구로 근거 수준 제한.
 
 ## Summary
-Customization buys precision of fit, not more vertical height: pooled vertical bone gain was statistically equivalent between CTM and TM. Where CTM wins is horizontal gain (significant, +2.5 mm) and a consistent — though underpowered — trend toward fewer exposures and complications. The practical read is that CTM's advantage is reduced intraoperative adaptation/surgical time and better contour control, while the core vertical-augmentation result is mesh-agnostic. Evidence is mostly retrospective (12/22 studies), so the exposure/complication trends should not yet be treated as established.
+Pooled vertical bone gain did not differ significantly between CTM and TM. CTM showed greater horizontal gain (significant, +2.5 mm) and numerically fewer exposures that were not statistically significant. Shorter adaptation time and better contour control are advantages the authors discuss, not pooled results.
 
 ## Key Contributions
 - First meta-analysis directly pooling CTM vs TM ridge-augmentation outcomes.
