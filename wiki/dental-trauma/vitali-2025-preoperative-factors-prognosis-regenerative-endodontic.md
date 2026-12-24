@@ -25,7 +25,7 @@ SR+MA (six databases + grey literature; 20 studies — 13 observational + 7 RCTs
 
 REP clinical/radiographic healing exceeds 81% regardless of pre-operative factors; however, the harder root-development endpoint is factor-sensitive — trauma-related necrosis (vs anatomic anomaly) carries 3.59× root-development failure risk, incisors 1.90×, and pre-existing apical lesions 2.55×.
 
-This is the first synthesis isolating necrosis aetiology (trauma vs anomaly) as a REP prognostic factor; overall GRADE certainty is very low, but the findings are clinically important for counselling patients and choosing irrigation protocols when REP is planned after traumatic necrosis.
+Overall GRADE certainty is very low; using these factors when counselling patients before REP is our suggestion [inference], and the abstract says nothing about irrigation protocols.
 
 ## 세줄요약
 
@@ -33,7 +33,7 @@ SR+MA (6개 데이터베이스 + 회색문헌; 20편 — 관찰연구 13 + RCT 7
 
 REP 임상·방사선학적 치유는 술전 인자와 무관하게 81% 초과; 그러나 치근발육이라는 더 어려운 결과지표는 인자에 민감 — 외상성 치수괴사(vs 해부학적 이상)는 3.59배, 절치 1.90배, 기존 치근단 병소 2.55배의 치근발육 실패 위험.
 
-괴사 원인(외상 vs 이상)을 REP 예후 인자로 분리한 첫 번째 종합 연구; 전체 GRADE 매우 낮음이나, 외상 후 REP 계획 시 환자 상담 및 세정 프로토콜 선택에 임상적으로 중요하다.
+전체 GRADE 매우 낮음; 이 인자들을 REP 전 환자 상담에 참고하는 것은 해석 [추론]이며, 초록에 세정 프로토콜 관련 내용은 없음.
 
 ## Summary
 
@@ -41,7 +41,7 @@ Regenerative endodontic procedures (REPs) revitalize necrotic immature permanent
 
 ## Key Contributions
 
-- First synthesis to isolate aetiology (trauma vs anatomic anomaly) as a prognostic factor for REP root development.
+- Isolates aetiology (trauma vs anatomic anomaly) as a prognostic factor for REP root development.
 - Distinguishes a robust healing endpoint from a factor-sensitive root-development endpoint.
 - Quantifies tooth-type (incisor) and apical-lesion penalties.
 
