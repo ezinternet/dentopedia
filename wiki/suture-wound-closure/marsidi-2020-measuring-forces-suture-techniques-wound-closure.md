@@ -15,7 +15,7 @@ tags: [suture-biomechanics, pulley-suture, wound-tension, dermatologic-surgery]
 
 ## Three-line Summary
 
-Ex-vivo biomechanical bench study (5 suture techniques × 10 reps × 3 operators using a standardized 5 N neoprene wound model with dual force sensors) providing the first quantitative ranking of suture techniques by pulling force.
+Ex-vivo biomechanical bench study (5 suture techniques × 10 reps × 3 operators using a standardized 5 N neoprene wound model with dual force sensors) providing a quantitative ranking of suture techniques by pulling force.
 
 The pulley suture required the least pulling force (3.46 ± 0.61 N) to close a high-tension wound; horizontal mattress required the most (8.11 ± 1.00 N); force transmitted to the wound edge was similar across all techniques (0.80–0.96 N).
 
@@ -23,7 +23,7 @@ The pulley suture is the most mechanically efficient for high-tension wound clos
 
 ## 세줄요약
 
-이중 힘 센서를 이용한 표준화 5 N 네오프렌 창상 모델에서 5가지 봉합법 × 각 10회 × 술자 3명으로 봉합법별 견인력을 처음 정량 비교한 생체외 역학 연구.
+이중 힘 센서를 이용한 표준화 5 N 네오프렌 창상 모델에서 5가지 봉합법 × 각 10회 × 술자 3명으로 봉합법별 견인력을 정량 비교한 생체외 역학 연구.
 
 풀리 봉합이 고장력 창상 폐쇄에 필요한 견인력이 가장 낮았고(3.46±0.61 N), 수평매트리스가 가장 높았으며(8.11±1.00 N), 창상 가장자리에 전달되는 실제 힘은 모든 기법에서 유사(0.80–0.96 N).
 
@@ -35,7 +35,7 @@ Marsidi et al. quantified the pulling force needed to close a standardized 5 N h
 
 ## Key Contributions
 
-- First quantitative ranking of suture techniques by **pulling force** in a standardized high-tension model.
+- Quantitative ranking of suture techniques by **pulling force** in a standardized high-tension model.
 - Pulley < modified pulley < single < vertical mattress < horizontal mattress, by required pulling force.
 - Methodologic contribution: reproducible neoprene wound model + dual force sensors.
 
