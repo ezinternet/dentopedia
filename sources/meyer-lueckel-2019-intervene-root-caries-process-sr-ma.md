@@ -15,19 +15,19 @@ caries 카테고리 보강 + 노년치의학 교차. [[caries/schmidt-2024-root-
 
 ## Three-line Summary
 
-SR+MA (EFCD/ORCA) - for root caries, 5000 ppm F toothpaste, professionally applied chlorhexidine varnish, and silver diamine fluoride arrest lesions better than conventional fluoride;
+SR+MA (EFCD/ORCA workshop) evaluating non-invasive, micro-invasive, and restorative interventions for root caries in older adults, using PRISMA methodology and stratified by intervention type.
 
-for restorations, composites outperform GIC/RMGIC though all show high failure rates.
+5000 ppm F toothpaste, professionally applied chlorhexidine varnish, and SDF arrest root caries lesions better than conventional fluoride; for restorations, composites outperform GIC/RMGIC, but all restorative materials show high annual failure rates.
 
-(incomplete)
+High-concentration fluoride, CHX varnish, and SDF should be first-line non-invasive strategies for root caries; restorative choices should account for the universally elevated failure rates in root caries management.
 
 ## 세줄요약
 
-SR+MA(EFCD/ORCA) - 근관면 우식에서 5000ppm F 치약·전문가 CHX varnish·SDF가 일반 불소보다 우식 정지에 우수;
+SR+MA (EFCD/ORCA 워크샵): 노년 환자 근관면 우식의 비침습·미세침습·수복 개입을 치료 전략별로 PRISMA로 평가.
 
-수복은 composite가 GIC/RMGIC보다 우수하나 전반적 실패율 높음.
+비침습: 5000ppm F 치약·전문가 CHX 바니쉬·SDF가 일반 불소·위약보다 우식 정지 우수; 수복: composite > GIC/RMGIC이나 모든 수복재 연간 실패율 높음.
 
-(incomplete)
+고농도 불소·CHX 바니쉬·SDF를 근관면 우식 1차 비침습 전략으로 활용하고, 수복 시 전반적 높은 실패율을 감안해 재료를 선택해야 한다.
 
 ## 1. Document Information
 Caries Research 2019;53(6):599-608 (EFCD/ORCA workshop) · Hendrik Meyer-Lueckel, Vita Machiulskiene, Rodrigo A. Giacaman · 2019 · DOI: 10.1159/000501588. Study type: sr+ma.
