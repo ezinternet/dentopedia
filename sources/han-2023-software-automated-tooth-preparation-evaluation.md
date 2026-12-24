@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-In-vitro feasibility study (35 mandibular first molars prepared by graduate students) proposing software-based automated evaluation (SAE) of crown tooth preparation via a computational geometric algorithm;
+In-vitro feasibility study (Sci Rep 2023, 35 graduate-student mandibular first molars prepared for single-unit anatomic-contour crowns) validating software-based automated evaluation (SAE) using a computational geometric algorithm for crown tooth preparation quality assessment.
 
-SAE showed perfect intra-rater agreement (vs moderate-to-good for human digitally assisted evaluation) and almost-perfect SAE–DAE inter-rater agreement.
+SAE achieved perfect intra-rater agreement on all criteria (vs moderate-to-good for human digitally assisted evaluation, DAE); SAE–DAE inter-rater agreement was almost-perfect to substantial, with no significant score difference (p>0.05); mean TOC was 26.44° (MD) and 18.60° (BL), occlusal reduction 1.39–1.88 mm per cusp.
 
-(incomplete)
+SAE removes the human-assigned-metric bottleneck of existing digital preparation tools and offers reliable, reproducible objective quantification of TOC and occlusal reduction for dental education feedback and clinical skill assessment.
 
 ## 세줄요약
 
-시험관내 타당성 연구 (대학원생이 형성한 하악 제1대구치 35개, 디지털 스캔) — computational geometric algorithm 기반 소프트웨어 자동 평가 (Software-based Automated Evaluation, SAE)의 신뢰성과 효율성을 검증.
+In-vitro 타당성 연구 (Sci Rep 2023, 대학원생이 형성한 하악 제1대구치 35개): computational geometric algorithm 기반 자동 평가(SAE)로 단일 관 형성치의 품질 평가 타당성 검증.
 
-SAE 평가: crown 형성치의 교합면 삭제량 (Occlusal Reduction, OR)·전체 축면 수렴 (Total Occlusal Convergence, TOC)·변연 너비를 자동 계산; 인간 디지털 보조 평가 (Digitally Assisted Evaluation, DAE)는 moderate–good 내적 일치 (ICC), SAE는 완벽한 일치 (ICC 1.0), SAE–DAE 간 일치도 거의 완벽 (κ 0.95–1.0).
+SAE는 모든 기준에서 완벽한 검사자 내 일치도(DAE의 moderate~good 대비); SAE–DAE 검사자 간 일치도는 거의 완벽~상당 수준이며 점수 차이 비유의(p>0.05); 평균 TOC 26.44°(MD)·18.60°(BL), 교합면 삭제량 큐스프당 1.39–1.88 mm.
 
-형성치 평가의 일관성 문제 (rater 편차)를 computational algorithm으로 해결; 대학 치과 커리큘럼·형성 교육 질 관리에 적용 가능.
+SAE는 기존 디지털 형성 도구의 인간 의존적 측정 병목을 제거하고 TOC·교합면 삭제량의 신뢰성 있는 객관적 정량화를 치과 교육 피드백 및 임상 술기 평가에 제공한다.
 
 ## 1. Document Information
 
