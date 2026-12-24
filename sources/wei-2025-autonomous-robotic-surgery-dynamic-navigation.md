@@ -15,19 +15,19 @@ Robotic vs dynamic navigation 근거군에서 가장 높은 근거수준(RCT). [
 
 ## Three-line Summary
 
-Open-label RCT (40 patients, single tooth) — autonomous robot lowered angular deviation (1.01° vs 1.78°) vs dynamic navigation, but coronal/apical deviation comparable;
+Open-label RCT of 40 patients with a single missing tooth, comparing an autonomous robot (n=20) with dynamic navigation (n=20) using the same optical tracking technology.
 
-robot took longer.
+Angular deviation was lower with the robot (1.01° ± 0.65° vs 1.78° ± 1.15°, p < 0.01), coronal and apical deviations did not differ significantly, and surgery took longer (21.52 vs 14.27 min, p < 0.01).
 
-(incomplete)
+Pain, edema, complications and early implant success were comparable, so the measured gain is angular accuracy in single-tooth cases, without a shown clinical benefit.
 
 ## 세줄요약
 
-공개라벨 RCT(환자 40명·단일치): 동일 추적장치 조건에서 자율로봇이 각도 편차만 유의하게 낮추고(1.01° vs 1.78°) 관상·첨부는 동등, 시술시간은 더 김.
+단일치 결손 환자 40명에서 같은 광학 추적 기술을 쓰는 자율 로봇(n=20)과 동적 내비게이션(n=20)을 비교한 공개 RCT.
 
-(incomplete)
+각도 편차는 로봇이 작았고(1.01° ± 0.65° vs 1.78° ± 1.15°, p < 0.01) 치관부·근단부 편차는 유의차가 없었으며 수술 시간은 로봇이 더 길었다(21.52 vs 14.27분, p < 0.01).
 
-(incomplete)
+통증·부종·합병증·초기 성공률은 비슷했으므로, 확인된 이점은 단일치 증례의 각도 정확도이고 임상적 이득은 입증되지 않았다.
 
 ## 1. Document Information
 - Clinical Oral Implants Research 2025;36(11):1486–1497. First published 20 Aug 2025.
