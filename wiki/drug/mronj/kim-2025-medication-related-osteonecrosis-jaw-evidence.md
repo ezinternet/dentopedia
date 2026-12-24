@@ -64,7 +64,7 @@ Multidisciplinary consensus; systematic literature review (PubMed, Scopus, Web o
 
 **Drug holiday evidence base**: SR (2022): RR 0.73 (95% CI 0.51-1.06) — not statistically significant. Recommendation is precautionary + mechanism-based.
 
-**Therapeutic drug holiday**: Meta-analysis (13 studies) — complete cure 85% with holiday vs 56.4% without. Korean retrospective (n=54): longer holiday (median 9 months) → better post-surgical prognosis. Counter-evidence from Japanese large retrospectives (no benefit at 60-180 days).
+**Therapeutic drug holiday**: Meta-analysis (13 studies) — complete cure 85% with holiday vs 56.4% without.
 
 **Teriparatide**: RCT — 6-month teriparatide 20 µg/day + surgery vs surgery alone → significantly promoted MRONJ resolution. PDRN: preliminary promising data cited.
 
