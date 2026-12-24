@@ -17,17 +17,17 @@ tags: []
 
 Beagle dog experiment (5 dogs, 40 maxillary implants) testing whether progressive orthodontic pre-loading (100→200→300 g, 3 wk each via Ni-Ti springs) before deliberate overloading (supraocclusal crowns × 16 wk) protects against implant loss compared with overloading alone and unloaded controls.
 
-Progressive pre-loading followed by overloading (PL+OL) achieved 87.5% implant success — matching unloaded controls and significantly exceeding overloading-alone (OL) at 67.5%; BIC was significantly higher in both loaded groups vs unloaded, but PL+OL did not increase BIC beyond OL alone (P = 0.225).
+Progressive pre-loading followed by overloading (PL+OL) achieved 87.5% implant success — matching unloaded controls and higher than overloading-alone (OL) at 67.5% (no p-value reported for success); BIC was significantly higher in both loaded groups vs unloaded, but PL+OL did not increase BIC beyond OL alone (P = 0.225).
 
-Progressive loading before overloading confers protective adaptation that reduces overload-induced implant failure risk, even without a measurable histomorphometric BIC benefit — suggesting the mechanism is structural/adaptive rather than purely interface-contact mediated.
+Progressive loading before overloading may protect against overload-induced implant failure [inference], even without a measurable histomorphometric BIC benefit — suggesting the mechanism is structural/adaptive rather than purely interface-contact mediated.
 
 ## 세줄요약
 
 비글 개 5마리(상악 임플란트 40개) 실험: 점진적 정적 부하(100→200→300 g, 각 3주, Ni-Ti 스프링) 전처치 후 과부하(초교합 치관 × 16주)를 가하는 PL+OL군이 과부하 단독(OL)군 및 무부하(UL)군과 비교됐다.
 
-PL+OL군 임플란트 성공률이 87.5%로 무부하 대조군과 동등하며 OL 단독 67.5%를 유의하게 초과했다; BIC는 두 부하군 모두 무부하 대조군보다 유의하게 높았으나, PL+OL이 OL보다 BIC를 더 높이지는 않았다(P = 0.225).
+PL+OL군 임플란트 성공률이 87.5%로 무부하 대조군과 동등하며 OL 단독 67.5%보다 높았다(성공률의 p값은 보고되지 않음); BIC는 두 부하군 모두 무부하 대조군보다 유의하게 높았으나, PL+OL이 OL보다 BIC를 더 높이지는 않았다(P = 0.225).
 
-점진적 부하 전처치는 과부하 유발 임플란트 실패 위험을 줄이는 보호적 적응을 제공하나, 그 기전은 순수한 접촉률(BIC) 향상이 아닌 구조적·적응적 변화로 추정된다.
+점진적 부하 전처치는 과부하 유발 임플란트 실패 위험을 줄이는 보호적 적응을 줄 가능성이 있으나 [추론], 그 기전은 순수한 접촉률(BIC) 향상이 아닌 구조적·적응적 변화로 추정된다.
 
 ## Summary
 
@@ -35,7 +35,7 @@ This 2020 experimental study by Podaropoulos, Trisi, et al. (Int J Oral Maxillof
 
 Five beagle dogs received 40 implants in surgically created edentulous maxillary ridges. Three groups were tested: unloaded controls (UL, n=8), overloading only (OL, n=16) with supraocclusal crowns for 16 weeks, and progressive loading followed by overloading (PL+OL, n=16) using ascending Ni-Ti spring forces (100 g → 200 g → 300 g, 3 weeks each) before identical overloading. Histologic and histomorphometric analysis assessed BIC, peri-implant bone density, and crestal bone resorption.
 
-Both loaded groups showed significantly higher BIC than unloaded controls. However, prior progressive loading did not increase BIC beyond overloading alone (P=.225). Critically, implant success rate in the PL+OL group (87.5%) matched the unloaded controls and significantly exceeded the OL-only group (67.5%), suggesting the progressive loading protocol confers protective adaptation against implant loss without measurable histomorphometric BIC enhancement. Crestal bone resorption was lower in both loaded groups compared with UL controls.
+Both loaded groups showed significantly higher BIC than unloaded controls. However, prior progressive loading did not increase BIC beyond overloading alone (P=.225). Critically, implant success rate in the PL+OL group (87.5%) matched the unloaded controls and was higher than in the OL-only group (67.5%; no p-value reported for success), suggesting the progressive loading protocol may confer protective adaptation against implant loss without measurable histomorphometric BIC enhancement. Crestal bone resorption was lower in both loaded groups compared with UL controls.
 
 ## Key Contributions
 
