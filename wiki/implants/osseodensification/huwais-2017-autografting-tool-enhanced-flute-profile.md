@@ -24,7 +24,7 @@ PCT patent (WO 2017/124079 A1; Huwais IP Holding LLC) disclosing the engineering
 
 The negative rake geometry enables one tool to cut bone clockwise and compress/hydraulically autograft bone counterclockwise; a stopper section creates a piston effect that drives bone slurry into osteotomy walls at >~200 RPM; no clinical or bench measurements are presented — effects are inventor assertions only.
 
-This patent is the design origin document for the entire Densah/Versah bur family; engineering validation lives in the companion bench paper and subsequent animal/clinical SR+MAs.
+This patent describes the Densah/Versah bur design; engineering validation lives in the companion bench paper and subsequent animal/clinical SR+MAs.
 
 ## 세줄요약
 
@@ -32,7 +32,7 @@ PCT 특허(WO 2017/124079 A1; Huwais IP Holding LLC) — Densah/Versah 골밀도
 
 음의 레이크 형상이 동일 도구의 시계방향 = 절삭 / 반시계방향 = 압축·유압 자가이식(hydraulic autograft)을 가능하게 하며, stopper 구간이 피스톤 효과로 >~200 RPM에서 골 슬러리를 골삭제 벽에 주입; 임상·벤치 데이터 없이 발명자 주장만.
 
-이 특허는 Densah/Versah 버 계열 전체의 설계 원천 문서; 공학적 검증은 동반 벤치 논문과 이후 동물·임상 SR+MA에 수록.
+이 특허는 Densah/Versah 버 설계를 기술한 문서; 공학적 검증은 동반 벤치 논문과 이후 동물·임상 SR+MA에 수록.
 
 ## Summary
 
