@@ -90,7 +90,9 @@ Model routing per subagent (from Step 0 table):
 
 ### PHASE 2 — finalize (serial, parent only)
 
-For each returned **ok** paper, one at a time, in order:
+First run Step 7.6 (independent meaning check) for all ok papers in parallel and apply the fixes.
+
+Then, for each returned **ok** paper, one at a time, in order:
 
 ```bash
 cd /Users/oracleneo/llm-wiki
@@ -311,6 +313,21 @@ python3 scripts/source-fidelity-check.py {stem} --new
 lint checks format; this checks content against `papers/{stem}.*` — author, DOI, title, every key number in the three-line summary, every Key Quote. **ERROR → re-read the original and fix the page. Never fix it by rewording around the check.** Own arithmetic: `[calc]` on the line. Own interpretation: `[inference]`. Read the warnings too ("first/largest", "equivalent/non-inferior", numbers outside the summary). `--finish` runs the same check and stops on errors, but the single-paper path does not use `--finish`, so run it here.
 
 A pass does not prove the page is right: a real number with the wrong meaning (e.g. BDI = depression scale, read as bruxism severity) passes. Check what each scale, group and comparator means yourself.
+
+---
+
+### Step 7.6 — Independent meaning check (mandatory, serial AND batch)
+
+Step 7.5 cannot see a real number used with the wrong meaning (swapped groups, wrong follow-up, reversed direction). A second agent that did **not** write the pages checks that.
+
+1. After 7.5 passes, spawn one `ingest-meaning-checker` agent per paper (definition: `.claude/agents/ingest-meaning-checker.md`; if that type is not listed in this session, use a general-purpose agent with `model: sonnet` and tell it to follow that file). Give it the stem, the three paths and the index line — **not** your own reading of the paper.
+2. The author side fixes every `ERROR` after re-reading the original, and tones down every `OVERSTATED`. If you think a finding is wrong, confirm it in the original first.
+3. Re-run Step 7.5. If there was an ERROR, have the checker look at the fixed claims once more.
+4. Record it (local, git-ignored): `printf '%s\t%s\t%s\t%s\n' "$(date +%F)" {stem} {PASS|FIXED} "{errors}/{overstated}" >> logs/meaning-check.tsv`
+
+**Batch mode:** fan-out subagents cannot spawn agents, so the **parent** runs the checkers in parallel after Phase 1 and before `--finish`. `--finish` warns when a stem has no record.
+
+---
 
 **Abstract-only paper (`full_text: false`)** → use the short template in [reference.md](reference.md) for Steps 5 and 6.
 
