@@ -28,7 +28,7 @@ In-vitro bench study of Bicon-type pure Morse taper (1.5°; ≥10 specimens/grou
 
 Locking depth was the dominant determinant of reduced subsidence (r=−0.807) while seating load drove locking force (r=0.963); both factors together support loading the abutment ≥5 times at seating and deferring final occlusal adjustment to prevent late occlusal change.
 
-In taper-lock systems without retention screws, subsidence-driven occlusal drift is a real clinical risk; greater locking depth and larger post diameter simultaneously improve retention and reduce sinking, making them the key design parameters to optimize.
+In taper-lock systems without retention screws, subsidence-driven occlusal drift is a plausible clinical risk suggested by this bench test [inference]; greater locking depth and larger post diameter simultaneously improve retention and reduce sinking, making them the key design parameters to optimize.
 
 ## 세줄요약
 
@@ -36,7 +36,7 @@ In taper-lock systems without retention screws, subsidence-driven occlusal drift
 
 잠금 깊이가 침하 억제의 주요 결정인자(r=−0.807), 시팅 하중이 결합력의 주요 결정인자(r=0.963); 이 두 요인은 시팅 시 ≥5회 가압과 최종 교합조정 지연 프로토콜의 근거.
 
-유지 나사 없는 테이퍼 잠금 시스템에서 침하(Subsidence)로 인한 교합 하강이 실제 임상 문제; 잠금 깊이 증가·기둥경 확대가 유지력 향상과 침하 감소를 동시에 달성하는 핵심 설계 변수.
+유지 나사 없는 테이퍼 잠금 시스템에서 침하(Subsidence)로 인한 교합 하강이 벤치 결과가 시사하는 임상 위험 [추론]; 잠금 깊이 증가·기둥경 확대가 유지력 향상과 침하 감소를 동시에 달성하는 핵심 설계 변수.
 
 ## Summary
 
