@@ -24,7 +24,7 @@ Narrative overview (Hong Kong; 6 authors; anchored to FDI Vision 2030) of dentis
 
 The training blueprint combines didactic instruction, role-play, patient interviewing, and ongoing assessment, with motivational interviewing (MI), open-ended questions, affirmations, reflective listening, and summaries named as the core trainable skill set.
 
-The paper is descriptive guidance rather than comparative evidence and functions as the operationalization of communication as the top dentist–patient relationship determinant identified by Choi 2024.
+The paper is descriptive guidance rather than comparative evidence and functions as the operationalization of communication identified by Choi 2024 as the top dentist–patient relationship determinant [inference: this link is made by the wiki].
 
 ## 세줄요약
 
@@ -32,7 +32,7 @@ The paper is descriptive guidance rather than comparative evidence and functions
 
 교육 청사진: 강의·역할극·환자 면담·지속 평가의 조합이며, 동기면담(Motivational Interviewing, MI)·개방형 질문·확언·반영적 경청·요약이 핵심 훈련 가능 스킬로 명시된다.
 
-비교 효과 근거가 아닌 서술적 지침으로, Choi 2024가 식별한 "커뮤니케이션=최상위 치과의사-환자 관계 결정요인"을 실제 운용하는 방법론 문서에 해당한다.
+비교 효과 근거가 아닌 서술적 지침으로, Choi 2024가 식별한 "커뮤니케이션=최상위 치과의사-환자 관계 결정요인"을 실제 운용하는 방법론 문서에 해당한다 [추론: 위키의 연결].
 
 ## Summary
 If Choi 2024 establishes *that* communication is the top relationship determinant, Ho et al. supply the *how*. The overview organizes dentist–patient communication into four pillars. **Importance**: accurate information transfer, dentist efficiency/confidence, lower occupational stress, fewer complaints/litigation, reduced dental anxiety, trust, adherence, and satisfaction. **Barriers**: time constraints, rapport difficulty, patient oral-health illiteracy, dentist skill/perception, and language. **Strategies**: a patient-centered premise (understand the illness, share decisions, pace to the patient), jargon-free verbal language, and deliberate non-verbal behavior (posture, gestures). **Training**: a structured pedagogy of didactic instruction, role-play, patient interviewing, and ongoing assessment — with MI, open-ended questioning, affirmations, reflective listening, and summaries as the named skill set. It is descriptive guidance, not comparative evidence.
