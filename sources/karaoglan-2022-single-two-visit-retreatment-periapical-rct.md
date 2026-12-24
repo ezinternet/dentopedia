@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-RCT (n=100, single-rooted asymptomatic retreatment teeth with periapical lesions, 24-mo follow-up): single-visit (CHX final irrigation) vs two-visit (Ca(OH)₂ dressing) root canal retreatment showed no significant difference in healing (single-visit 88.6% healed vs two-visit 86.7%, p>.05);
+RCT (n=100, single-rooted asymptomatic root-canal-treated teeth with periapical lesions, 24-month follow-up) comparing single-visit retreatment (2% CHX final irrigation) vs two-visit retreatment (Ca(OH)₂ inter-appointment dressing).
 
-lesion size and pre-op filling length affected outcome.
+Healing did not differ significantly between groups at 24 months (single-visit 88.6% vs two-visit 86.7% healed, p>.05); periapical lesion size and pre-operative root-filling length significantly affected outcome.
 
-(incomplete)
+Single-visit retreatment with CHX final irrigation showed 24-month healing not significantly different from two-visit Ca(OH)₂ protocols, with lesion size as the primary prognostic factor rather than visit number.
 
 ## 세줄요약
 
-RCT (n=100, 근단병소 동반 무증상 단근 재치료치, 24개월 추적): 단일내원(CHX 최종세정) vs 2회내원(Ca(OH)₂ 첩약) 근관 재치료가 치유율에서 유의차 없음(단일내원 88.6% 치유 vs 2회내원 86.7%, p>.05);
+RCT(n=100, 근단병소 동반 무증상 단근 기치료치, 24개월 추적): 단일내원 재치료(2% CHX 최종 세정) vs 2회내원 재치료(수산화칼슘(Calcium Hydroxide, CH) 내원간 첩약) 비교.
 
-병소 크기와 술전 근충 길이가 결과에 영향.
+24개월 치유율 유의차 없음(단일내원 88.6% vs 2회내원 86.7%, p>.05); 근단병소 크기·술전 근충 길이가 결과에 유의한 영향.
 
-(incomplete)
+CHX 최종 세정을 이용한 단일내원 재치료가 Ca(OH)₂ 다회내원과 24개월 치유에서 유의차가 없었으며, 내원 횟수보다 병소 크기가 주요 예후인자.
 
 ## 1. Document Information
 
@@ -66,7 +66,7 @@ At 24 months:
 
 - No statistically significant difference in success rates between groups (p>.05).
 - Size of the periapical lesion and the pre-operative length of the root canal filling had a statistically significant impact on outcome (p<.05).
-- Conclusion: single-visit and two-visit retreatment yield equivalent 24-month healing in asymptomatic teeth with periapical lesions.
+- Conclusion: single-visit and two-visit retreatment showed no significant difference in 24-month healing in asymptomatic teeth with periapical lesions.
 
 ## 5. Limitations and Future Work
 
