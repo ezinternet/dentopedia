@@ -19,19 +19,19 @@ Gutta-percha (GP) points are the obturation gold standard but cannot be autoclav
 
 ## Three-line Summary
 
-In-vitro screen of 315 in-use GP points (2 brands, packages open 1 month) found only 6 (1.9%) contaminated (1 MRSA, 5 MSSA by PCR);
+In vitro analysis of 315 gutta-percha (GP) points of two brands taken from packages already open and in use for 1 month, using culture and PCR for MRSA and MSSA.
 
-a 3% NaOCl 60-s chairside disinfection cleared all six (100%).
+Six points (1.9%) were contaminated, one with MRSA and five with MSSA; immersion in 3% NaOCl for 1 min cleared all six.
 
-(incomplete)
+Contamination was rare but not negligible, so a 1-min NaOCl dip is a simple precaution; longer immersion may reduce GP elasticity, and the disinfection result rests on only six points.
 
 ## 세줄요약
 
-사용 1개월 된 개봉 거타퍼차(GP) 포인트 315개 중 6개(1.9%)만 오염(PCR로 MRSA 1, MSSA 5 확인)됐고, 3% NaOCl 60초 체어사이드 소독으로 6개 전부(100%) 오염이 제거된 in-vitro 연구.
+개봉 후 1개월간 사용 중이던 포장에서 꺼낸 거타퍼차(Gutta-Percha, GP) 포인트 315개(2개 상표)를 배양과 PCR로 MRSA·MSSA에 대해 검사한 체외 분석.
 
-(incomplete)
+6개(1.9%)가 오염됐고 MRSA 1개, MSSA 5개였다; 3% NaOCl에 1분 담그자 6개 모두에서 균이 제거됐다.
 
-(incomplete)
+오염은 드물지만 무시할 수 없으므로 1분 NaOCl 침지는 간단한 예방책이다; 더 오래 담그면 GP 탄성이 줄 수 있고, 소독 결과는 6개만으로 얻은 것이다.
 
 ## 1. Document Information
 
