@@ -19,7 +19,7 @@ Non-inferiority RCT (n=30) comparing perforated Ti-reinforced d-PTFE mesh alone 
 
 PTFE alone failed to demonstrate non-inferiority for absolute vertical bone gain (PTFE alone 4.5±2.1 vs PTFE+CM 4.1±2.7 mm; relative gain 79.2% vs 85.8%); complication rate 6.7% in both groups; bone density comparable.
 
-PTFE+CM produced more type-1 pseudo-periosteum, suggesting the collagen membrane compensates for cell-occlusion loss from mesh perforations; current evidence does not support omitting the CM.
+PTFE+CM more often had type-1 (none or <1 mm) pseudo-periosteum and less lacking bone volume, suggesting the collagen membrane may limit soft-tissue ingrowth; omitting it was not shown to be non-inferior, which is not proof that it is inferior.
 
 ## 세줄요약
 
@@ -27,11 +27,11 @@ PTFE+CM produced more type-1 pseudo-periosteum, suggesting the collagen membrane
 
 PTFE 단독의 절대 수직골증가 비열등성 입증 실패(PTFE 단독 4.5±2.1 vs PTFE+CM 4.1±2.7 mm; 상대 골증대 79.2% vs 85.8%); 합병증률 양군 6.7%; 골밀도 동등.
 
-PTFE+CM에서 type-1 가골막 발생 더 많아 CM이 연조직 침입을 차단함을 시사 — 현 근거상 CM 생략 지지 불가.
+PTFE+CM에서 1형(없음 또는 <1 mm) 가골막이 더 많고 부족 골량이 더 적어 CM이 연조직 침입을 줄일 수 있음을 시사 — 생략의 비열등성은 입증되지 않았으나, 열등하다고 입증된 것도 아님.
 
 ## Summary
 
-This parallel-group non-inferiority RCT addressed a focused clinical question: does a perforated Ti-reinforced dense-PTFE mesh need an overlying collagen membrane (CM) in vertical ridge augmentation? The mesh's perforations enhance graft revascularization but compromise the cell-occlusion principle, prompting the recommendation to add a CM. Thirty patients were randomized to PTFE alone (test) or PTFE + CM (control), with mesh removal and implant placement at 9 months. The primary outcome was absolute vertical bone gain (VBG).
+This parallel-group non-inferiority RCT addressed a focused clinical question: does a perforated Ti-reinforced dense-PTFE mesh need an overlying collagen membrane (CM) in vertical ridge augmentation? The mesh's perforations may enhance graft revascularization but may compromise the cell-occlusion principle, prompting the recommendation to add a CM. Thirty patients were randomized to PTFE alone (test) or PTFE + CM (control), with mesh removal and implant placement at 9 months. The primary outcome was absolute vertical bone gain (VBG).
 
 ## Key Contributions
 
@@ -53,7 +53,7 @@ This parallel-group non-inferiority RCT addressed a focused clinical question: d
 - Effective regeneration rate: 72.3% ± 16.4% (PTFE+CM) vs 69.3% ± 17.9% (PTFE alone).
 - Complication rate: 6.7% in both groups.
 - Type-1 pseudo-periosteum more frequent in PTFE+CM.
-- Conclusion: non-inferiority for absolute VBG not established; both techniques nonetheless gave comparable VBG, complications, and bone density. The higher type-1 pseudo-periosteum and lacking bone volume in PTFE+CM suggest a CM may help prevent soft-tissue ingrowth.
+- Conclusion: non-inferiority for absolute VBG not established; both techniques nonetheless gave comparable VBG, complications, and bone density. Type-1 (none or <1 mm) pseudo-periosteum was more frequent with PTFE+CM, and lacking bone volume was greater with PTFE alone (580.7 ± 264.8 vs 394.0 ± 229.4 mm³, p = 0.048), so a CM may help prevent soft-tissue ingrowth. Note: the paper's abstract and conclusions place the greater lacking bone volume in PTFE+CM, but Table 2 and §3.4.3 show it was greater with PTFE alone.
 
 ## Related Papers
 
