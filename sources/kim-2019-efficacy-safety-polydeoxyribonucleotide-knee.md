@@ -15,19 +15,19 @@ NON-DENTAL cross-domain 근거. 5개 RCT를 합성한 PDRN 관절강내 주사 S
 
 ## Three-line Summary
 
-SR/MA of 5 RCTs: intra-articular PDRN improved knee-OA pain more than hyaluronic acid at 1 and 2 months (P=0.04, 0.02) but not at 4 months;
+Systematic review and meta-analysis of 5 RCTs (MEDLINE/EMBASE/Cochrane through November 2018) comparing intra-articular PDRN versus hyaluronic acid (HA) for knee osteoarthritis pain and function.
 
-function (KOOS/KSS) and adverse events did not differ — PDRN ≈ HA in function and safety.
+PDRN produced significantly better pain relief than HA at 1 month (P=0.04) and 2 months (P=0.02) but not at 4 months; KOOS and KSS function scores and adverse event rates (RR 2.15, P=0.55) were equivalent throughout.
 
-(incomplete)
+It offers RCT-based evidence for a short-term analgesic advantage and benign safety profile, but the domain is non-dental and the benefit window does not exceed 2 months.
 
 ## 세줄요약
 
-RCT 5편 SR/MA.
+슬관절 골관절염에 대한 관절강내 PDRN vs HA(히알루론산) 비교 RCT 5편의 체계적 문헌고찰 및 메타분석(MEDLINE/EMBASE/Cochrane 2018년 11월까지).
 
-관절강내 PDRN이 슬관절 OA 통증을 1·2개월에 HA보다 개선(P=0.04, 0.02), 4개월엔 차이 없음.
+PDRN이 1·2개월 통증에서 HA보다 유의하게 우위(P=0.04, 0.02), 4개월에는 동등; KOOS·KSS 기능 및 이상반응(RR 2.15, P=0.55) 모두 군간 차이 없음.
 
-기능·이상반응은 HA와 동등. 비치과 — 치과 외삽은 해석 수준.
+RCT 5편의 메타분석 근거이나 비치과 영역이며 통증 우위 효과가 2개월을 초과하지 않는 점이 핵심 한계.
 
 ## 1. Document Information
 - Journal: Medicine (Baltimore) 2019;98(39):e17386
@@ -35,7 +35,7 @@ RCT 5편 SR/MA.
 - Search: MEDLINE/EMBASE/Cochrane, 2018-11; comparator = hyaluronic acid (HA)
 
 ## 2. Key Contributions
-- PDRN 관절강내 주사 효능·안전을 RCT 5편으로 합성한 최고 등급 PDRN 임상 근거(비치과).
+- PDRN 관절강내 주사 효능·안전을 RCT 5편으로 합성한 PDRN 임상 근거(비치과).
 - 통증: 초기(1·2개월) HA보다 우위, 4개월엔 소멸 → 단기 진통 우세.
 - 기능·안전: HA와 동등 — PDRN을 HA 대체/병용 옵션으로 위치.
 
