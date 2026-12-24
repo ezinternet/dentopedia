@@ -15,19 +15,19 @@ Part of a recent GBR / ridge-augmentation collection. This 7th ITI Consensus (Gr
 
 ## Three-line Summary
 
-7th ITI Consensus (Group 1, 2 underlying systematic reviews): in healed implant sites a buccal bone wall <1.5 mm predicts worse vertical bone loss and clinical/radiographic outcomes;
+7th ITI Consensus Group 1 report (based on 2 systematic reviews — BBW review of 16 studies and STA review of 15 studies, 447 patients, mean 8-year follow-up) addressing buccal bone wall thickness and soft-tissue augmentation at healed implant sites.
 
-simultaneous GBR over dehiscence defects and soft tissue augmentation (STA) with connective tissue grafts give stable peri-implant outcomes from 1–5 years.
+A buccal bone wall <1.5 mm predicts greater vertical bone loss and worse outcomes (buccal wall thickness itself fell by 0.3–1.8 mm, up to 72 months); simultaneous GBR over buccal dehiscence reduced vertical bone loss; CTG augmentation maintained stable soft tissue margins and keratinized mucosa at 1–5 years, while non-augmented sites showed apical margin migration.
 
-(incomplete)
+The clinically actionable threshold is BBW ≥1.5 mm — requiring approximately a 6.5–7 mm ridge width for a 4 mm implant — with CTG at single esthetic implant sites to prevent apical soft tissue margin migration over 5 years.
 
 ## 세줄요약
 
-7차 ITI 합의문(Group 1, 2개 SR 기반): 치유된 식립부에서 협측 골벽(BBW) <1.5 mm는 더 큰 수직 골소실·불리한 임상/방사선 결과를 예측하며, 열개 결손에 대한 동시 GBR과 결합조직이식(CTG)을 이용한 연조직증대(STA)는 1–5년간 안정적인 임플란트 주위 결과를 제공한다.
+7차 ITI 합의문 Group 1(2개 SR 기반: 협측 골벽 SR 16편, 연조직 증대 SR 15편·447명·평균 8년 추적): 치유된 식립부의 협측 골벽 두께와 연조직 증대술을 다루었다.
 
-(incomplete)
+협측 골벽(Buccal Bone Wall, BBW) <1.5 mm는 더 큰 수직 골소실과 불리한 결과 예측(협측 골벽 두께 자체는 최대 72개월까지 0.3–1.8 mm 감소); 협측 열개 결손 동시 골유도재생술(GBR)이 비치료 대비 골소실 감소; CTG 연조직 증대는 1–5년 연조직 변연 안정 유지, 비증대 부위는 근단 이동 경향.
 
-(incomplete)
+임상적 실행 역치는 BBW ≥1.5 mm(4 mm 임플란트에 ~6.5–7 mm 치조제 폭 필요); 단독 심미 임플란트 부위에 CTG 시행으로 5년에 걸친 연조직 변연 근단 이동을 예방한다.
 
 ## 1. Document Information
 
