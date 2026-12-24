@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Multicenter prospective case–control study (n=58 patients, 71 implants, 1-year loading) found tissue-level short implants exhibited significantly less physiological bone remodeling than subcrestal bone-level short implants in posterior maxilla (PBR T0–T2: 0.30 vs.
+Multicenter prospective case–control study (3 Italian centers, n=58 patients, 71 short implants, 1-year follow-up) comparing tissue-level (5 or 6.5 mm) with bone-level (7 mm, 1 mm subcrestal) short implants of the same fixture morphology in the posterior maxilla.
 
-0.55 mm, p=0.003), with 100% survival in both groups.
+Tissue-level implants showed significantly less physiological bone remodeling than bone-level implants at both healing (T0–T1: 0.11 vs 0.34 mm, p=0.004) and 1-year loading (T0–T2: 0.30 vs 0.55 mm, p=0.003); both groups achieved 100% implant survival with zero complications.
 
-(incomplete)
+Thin vertical mucosa (≤2 mm) was the factor associated with early bone remodeling in both groups; short abutment height (≤2 mm) was associated with loading-phase remodeling in both, and emergence angle >30° only in bone-level implants.
 
 ## 세줄요약
 
-전향적 다기관 케이스-대조 연구(환자 58명, 임플란트 71개, 1년 추적)에서 상악 구치부 단축 임플란트의 변연골 개조량이 조직-수준 임플란트(0.30 mm)에서 골-수준 임플란트(0.55 mm)보다 유의하게 낮았으며(p=0.003), 두 군 모두 100% 생존율 달성.
+다기관 전향 케이스-대조 연구 (Prospective Case-Control, 3개 이탈리아 기관, n=58명, 71개 단축 임플란트, 동일 고정체 형태, 길이·식립 깊이는 상이, 1년 추적): 상악 구치부(잔존 골 높이 4.5–8.0 mm)에서 조직-수준 임플란트 (Tissue-Level, TL) vs 골-수준 임플란트 (Bone-Level, BL) 비교.
 
-(incomplete)
+TL이 생리적 골개조 (Physiological Bone Remodeling, PBR)가 유의하게 적음 — 치유기(T0–T1): 0.11 vs 0.34 mm, p=0.004; 1년(T0–T2): 0.30 vs 0.55 mm, p=0.003; 양 군 100% 생존.
 
-(incomplete)
+얇은 수직 점막(≤2 mm)이 양 군 모두에서 초기 골개조의 유의한 관련 인자; 로딩 단계는 짧은 지대주(≤2 mm)가 양 군에서, 출현각 >30°는 BL에서만 관련.
 
 ## 1. Document Information
 
@@ -42,7 +42,7 @@ Multicenter prospective case–control study (n=58 patients, 71 implants, 1-year
 
 ## 2. Key Contributions
 
-1. **First direct comparison** of bone-level vs. tissue-level short implants in posterior maxilla under identical macro-morphology and connection design — isolating only the implant-abutment junction position as the variable.
+1. **Direct comparison** of bone-level vs. tissue-level short implants in the posterior maxilla with the same fixture morphology; lengths (7 mm vs 5/6.5 mm) and placement depth differed
 2. **Tissue-level implants preserve significantly more crestal bone** at both T1 (0.11 vs. 0.34 mm, p=0.004) and T2 (0.30 vs. 0.55 mm, p=0.003) — a clinically meaningful difference particularly relevant given the limited bony support of short implants.
 3. **Thin mucosa (≤2 mm)** is the dominant predictor of early bone remodeling (T0–T1) in both implant types — more influential than smoking, periodontitis history, insertion torque, or ISQ.
 4. **Short abutments (≤2 mm)** significantly increase bone remodeling from T1–T2 in both implant types; **crown emergence angle >30°** additionally worsens PBR in bone-level (but not tissue-level) implants.
