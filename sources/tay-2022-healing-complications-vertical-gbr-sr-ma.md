@@ -15,19 +15,19 @@ Part of a focused collection on vertical ridge augmentation (VRA). This SR/MA qu
 
 ## Three-line Summary
 
-SR/MA of 31 publications: when membrane exposure (without suppuration) occurs in vertical GBR, the ratio of means of vertical bone gained is 0.65 (95% CI 0.47–0.91) vs uneventful healing (0.62 [0.45–0.85] for abscess without exposure);
+SR+MA of 31 publications on healing complications in vertical GBR, evaluating ratio of means (RoM) of vertical bone gained with vs without complications.
 
-overall healing-complication incidence ~11% site-level and ~10.8% patient-level — uncommon but markedly bone-reducing.
+Healing complications significantly reduce bone gain: membrane exposure RoM 0.65 (95% CI 0.47–0.91); abscess without exposure RoM 0.62 (95% CI 0.45–0.85) vs uneventful healing.
 
-(incomplete)
+Complications are relatively uncommon (site-level ~11%, patient-level ~10.8%), so prevention remains critical as even rare events cause ~35–38% bone-gain penalty.
 
 ## 세줄요약
 
-31편 SR/MA: 수직 GBR에서 막노출(화농 없음) 발생 시 수직골증가량 비(RoM)가 정상 치유 대비 0.65 (95% CI 0.47–0.91), 노출 없는 농양은 0.62 (0.45–0.85) — 치유합병증은 부위/환자 수준 각 약 11%/10.8%로 드물지만 골획득을 크게 감소.
+31편 대상 SR+MA: 수직 GBR의 치유합병증이 골증대량에 미치는 영향을 비(RoM)로 정량화.
 
-(incomplete)
+막노출 시 수직골증가 RoM 0.65 (95% CI 0.47–0.91), 농양(막노출 없음) RoM 0.62 (0.45–0.85) — 정상 치유 대비 약 35–38% 골획득 감소.
 
-(incomplete)
+합병증 발생 자체는 드물지만(부위 11%, 환자 10.8%) 발생 시 골획득 손실이 크므로 예방이 핵심 전략.
 
 ## 1. Document Information
 
