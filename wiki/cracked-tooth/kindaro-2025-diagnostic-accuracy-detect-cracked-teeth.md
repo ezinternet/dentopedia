@@ -24,7 +24,7 @@ Ex vivo STARD/QUADAS-2 diagnostic-accuracy study (n=30 crack-suspected extracted
 
 Fiber-optic transillumination achieved the highest accuracy (65.3%) and sensitivity (68.8%) but poor specificity (53.6%), while high-magnification microscopy (21.25×) and macrophotography had the highest specificity (92.9%) and PPV (96.7%/96.4%); crack location accuracy was poor across all tools (~43–55%); clinical experience improved mean accuracy (64.6% vs 56.8%, p=0.011).
 
-No single visual tool reliably diagnoses or localizes cracks — combine high-sensitivity (transillumination/DIAGNOcam) to rule in with high-specificity (high-mag microscopy/macrophotography) to confirm; transillumination risks overtreatment (~47% false-positive rate in crack-free teeth).
+No single visual tool reliably diagnoses or localizes cracks — [inference] one option is to screen with transillumination and confirm with high-specificity high-mag microscopy or macrophotography; transillumination risks overtreatment (~47% false-positive rate in crack-free teeth).
 
 ## 세줄요약
 
@@ -32,7 +32,7 @@ STARD/QUADAS-2 생체외 진단정확도 연구 (균열 의심 발치 치아 30�
 
 투조가 정확도 최고(65.3%)·민감도 최고(68.8%)이나 특이도 저하(53.6%); 고배율 현미경(21.25×)·매크로촬영은 특이도·PPV 가장 높음(92.9%/96.7%); 모든 도구에서 균열 위치 파악 불량(43–55%); 경험이 정확도 개선(64.6% vs 56.8%, p=0.011).
 
-단일 시각 도구로 균열 진단·위치 파악 불가 — 고민감도 도구(투조/DIAGNOcam)로 발견 후 고특이도 도구(고배율 현미경/매크로촬영)로 확진하는 복합 전략 필요; 투조 단독 사용 시 위양성 과잉치료 주의.
+단일 시각 도구로 균열 진단·위치 파악 불가 — 투조로 선별하고 고특이도 도구(고배율 현미경/매크로촬영)로 확인하는 복합 전략을 고려 [추론]; 투조 단독 사용 시 위양성 과잉치료 주의.
 
 ## Summary
 
