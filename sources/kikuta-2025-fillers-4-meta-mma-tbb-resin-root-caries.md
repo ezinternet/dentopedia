@@ -19,19 +19,19 @@ Super-Bond 4-META/MMA-TBB resin 화학의 성분·물성을 직접 특성화한 
 
 ## Three-line Summary
 
-In-vitro study (DSC + 3-point flexural + shear bond to root dentin) of 3 wt% fillers in 4-META/MMA-TBB resin (Super-Bond chemistry): organic composite filler shortened curing time and raised post-thermocycling dentin bond strength, while bioactive glass (45S5) and aluminosilicate glass prolonged curing and lowered flexural/bond strength — organic composite filler is the most suitable additive.
+In-vitro study (DSC curing time, ISO-4049 flexural strength, shear bond to root dentin with 10,000-cycle thermocycling; n=3–15/group) comparing three 3 wt% fillers — organic composite (OC), 45S5 bioactive glass (BG), aluminosilicate glass (AS) — added to 4-META/MMA-TBB (Super-Bond) resin for root-caries restoration.
 
-(incomplete)
+Organic composite filler (OC) significantly shortened curing time, gave flexural strength below the commercial control (Bondfill SB Plus; not significant for the multi-shade variant only), and gave higher shear bond to root dentin than the other groups after thermocycling (p<0.05); 45S5 bioactive glass prolonged curing and reduced flexural strength, aluminosilicate glass shortened curing but also reduced flexural strength, both had lower post-thermocycling bond strength than OC, and 3 wt% BG produced no detectable hydroxyapatite.
 
-(incomplete)
+Organic composite filler is the most suitable additive for Super-Bond root-caries restoratives in moisture-compromised elderly patients; bioactive glass is detrimental at 3 wt% and should not be used at this load level.
 
 ## 세줄요약
 
-In-vitro 연구(DSC + 3점 굴곡강도 + 근면 상아질 전단접착): 4-META/MMA-TBB(슈퍼본드 화학) 수지에 3 wt% filler를 첨가했을 때, 유기 복합 filler는 경화시간을 단축하고 열순환 후 상아질 접착강도를 높인 반면, 생활성유리(45S5)·알루미노실리케이트 유리는 경화를 지연시키고 굴곡·접착강도를 낮춰 — 노인 root caries 수복에는 유기 복합 filler가 가장 적합.
+인 비트로 연구(DSC 경화시간 + ISO-4049 굴곡강도 + 근면 상아질 전단접착·열순환 10,000회; n=3~15/군) — 4-META/MMA-TBB(슈퍼본드) 수지에 3 wt% filler 3종(유기복합 OC·45S5 생활성유리 BG·알루미노실리케이트 AS) 첨가 후 비교.
 
-(incomplete)
+유기복합 filler(OC)는 경화시간을 유의하게 단축하고 굴곡강도는 상용제(Bondfill SB Plus)보다 낮았고(multi 색상만 유의차 없음), 열순환 후 근면 상아질 전단접착강도는 다른 군보다 유의하게 높음(p<0.05); 45S5 생활성유리는 경화를 지연시키고 알루미노실리케이트는 경화를 단축했으며, 둘 다 굴곡강도 저하·열순환 후 접착강도 열세를 보였고 3 wt% BG는 수산화인회석을 생성하지 못했다.
 
-(incomplete)
+수분 조절이 어려운 노인 root caries 수복에는 유기복합 filler가 최적이며, 3 wt% 생활성유리 첨가는 임상적 이점 없이 물성을 저하시키므로 사용을 지양해야 한다.
 
 ## 1. Document Information
 
