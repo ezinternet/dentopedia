@@ -28,7 +28,7 @@ relations:
 
 ## Three-line Summary
 
-Largest SR+MA on PRF for periodontal intrabony defects (55 RCTs, searches to Oct 2023, 21 comparison categories): adding PRF to OFD produces ~1.3 mm PPD reduction (MD 1.27 mm), ~1.2 mm CAL gain (MD 1.22 mm), and ~1.6 mm radiographic bone fill (MD 1.59 mm) vs OFD alone (all p<0.00001).
+SR+MA on PRF for periodontal intrabony defects (55 RCTs, searches to Oct 2023, 21 comparison categories): adding PRF to OFD produces ~1.3 mm PPD reduction (MD 1.27 mm), ~1.2 mm CAL gain (MD 1.22 mm), and ~1.6 mm radiographic bone fill (MD 1.59 mm) vs OFD alone (all p<0.00001).
 
 Head-to-head, PRF is clinically equivalent to EMD, PRP, bone graft, and barrier membrane; adding PRF to a bone graft yields additional significant gains (~0.59 mm PPD, ~0.57 mm CAL, ~0.63 mm RBF); adding metformin, bisphosphonates, or statins (but not antibiotics or LLLT) to PRF provides further benefit.
 
@@ -36,7 +36,7 @@ PRF is a low-cost autogenous alternative or additive in the intrabony-defect reg
 
 ## 세줄요약
 
-치주 골내결손 PRF 최대 규모 SR+MA (55개 RCT, 2023.10 검색, 21개 비교 범주): OFD에 PRF 추가 시 탐침깊이 ~1.3 mm 감소(MD 1.27 mm)·임상부착수준 ~1.2 mm 획득(MD 1.22 mm)·방사선 골충전 ~1.6 mm 개선(MD 1.59 mm) (모두 p<0.00001).
+치주 골내결손 PRF SR+MA (55개 RCT, 2023.10 검색, 21개 비교 범주): OFD에 PRF 추가 시 탐침깊이 ~1.3 mm 감소(MD 1.27 mm)·임상부착수준 ~1.2 mm 획득(MD 1.22 mm)·방사선 골충전 ~1.6 mm 개선(MD 1.59 mm) (모두 p<0.00001).
 
 직접 비교에서 PRF는 EMD·PRP·골이식재·차폐막과 동등하며, 골이식재에 PRF를 추가하면 추가 개선(~0.59 mm PPD, ~0.57 mm CAL, ~0.63 mm RBF); PRF에 메트포르민·비스포스포네이트·스타틴 추가 시 추가 이점(항생제·LLLT는 효과 없음).
 
