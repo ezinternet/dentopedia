@@ -19,7 +19,7 @@ In vitro study (PLOS ONE 2016, Chulalongkorn University) using primary human gin
 
 0.9–1.8% NaCl significantly promoted hGF migration (scratch and transwell assays, p<0.05/0.01) and upregulated COL1 >3-fold, fibronectin, and FAK mRNA at 1.8%; 7.2% NaCl inhibited migration; hNOKs showed no response; Cl⁻ ion (not Na⁺ or osmolarity) was identified as the active mediator by ion-substitution controls.
 
-0.9–1.8% saline is a physiologically grounded wound-rinsing agent whose gingival wound-healing benefit is migration-driven via Cl⁻-mediated FAK/focal-adhesion activation; concentrations ≥7.2% are inhibitory, defining a therapeutic window for clinical saline rinse recommendations post-surgery.
+0.9–1.8% saline is a physiologically grounded wound-rinsing agent whose gingival wound-healing benefit is migration-driven via Cl⁻-mediated FAK/focal-adhesion activation; concentrations ≥7.2% are inhibitory, suggesting, in vitro only, a concentration window to test clinically.
 
 ## 세줄요약
 
@@ -27,15 +27,15 @@ In vitro 연구 (PLOS ONE 2016, 출라롱콘대): 1차 인체 치은 섬유아�
 
 0.9–1.8% NaCl은 hGF 이동을 유의하게 촉진(p<0.05/0.01)하고 1.8%에서 COL1 >3배·피브로넥틴·FAK mRNA 상향 조절; 7.2%는 이동 억제; hNOK 무반응; 이온 대체 실험에서 Cl⁻ 이온이 핵심 매개체로 확인.
 
-0.9–1.8% 생리식염수는 Cl⁻ 매개 FAK/초점 접착 활성화를 통한 이동 촉진으로 치은 창상 치유 효과가 있으며, ≥7.2%는 억제 — 수술 후 생리식염수 구강 세척 농도에 대한 치료적 근거를 제공한다.
+0.9–1.8% 생리식염수는 Cl⁻ 매개 FAK/초점 접착 활성화를 통한 이동 촉진으로 치은 창상 치유 효과가 있으며, ≥7.2%는 억제 — 수술 후 세척 농도는 임상 검증이 필요하다(in vitro 결과).
 
 ## Summary
 
-This PLOS ONE study from Chulalongkorn University (Bangkok) provided the first controlled mechanistic evidence that short-term saline rinsing stimulates gingival wound healing at the cellular level. Primary human gingival fibroblasts (hGFs) were exposed 3 times daily to 2-minute rinses with 0–7.2% NaCl. Using scratch assays, transwell migration assays, MTT viability tests, RT-PCR, and immunofluorescence, the study demonstrated a concentration-dependent, migration-specific effect: physiological to mildly hypertonic concentrations (0.9–1.8%) enhanced wound closure and fibroblast migration, while proliferation was unaffected. The active moiety was identified as the chloride ion (Cl⁻), not sodium — KCl replicated the NaCl effect, whereas phosphate-based equimolar solutions did not. Mechanistically, 1.8% NaCl upregulated type-I collagen (COL1 >3-fold), fibronectin, and FAK mRNA, and reorganized FAK and F-actin toward focal adhesion clusters and stress fibers consistent with enhanced lamellipodia formation. Human oral keratinocytes (hNOKs) were completely unresponsive, indicating fibroblast-specific chloride sensitivity. The findings provide cellular-level scientific support for the centuries-old practice of saline mouth-rinsing and define a therapeutic window: 0.9–1.8% NaCl is beneficial; ≥7.2% is inhibitory.
+This PLOS ONE study from Chulalongkorn University (Bangkok) provided the first controlled mechanistic evidence that short-term saline rinsing stimulates gingival wound healing at the cellular level. Primary human gingival fibroblasts (hGFs) were exposed 3 times daily to 2-minute rinses with 0–7.2% NaCl. Using scratch assays, transwell migration assays, MTT viability tests, RT-PCR, and immunofluorescence, the study demonstrated a concentration-dependent, migration-specific effect: physiological to mildly hypertonic concentrations (0.9–1.8%) enhanced wound closure and fibroblast migration, while proliferation was unaffected. The active moiety was identified as the chloride ion (Cl⁻), not sodium — KCl replicated the NaCl effect, whereas phosphate-based equimolar solutions did not. Mechanistically, 1.8% NaCl upregulated type-I collagen (COL1 >3-fold), fibronectin, and FAK mRNA, and reorganized FAK and F-actin toward focal adhesion clusters and stress fibers consistent with enhanced lamellipodia formation. Human oral keratinocytes (hNOKs) were completely unresponsive, indicating fibroblast-specific chloride sensitivity. The findings provide cellular-level scientific support for the centuries-old practice of saline mouth-rinsing in vitro: 0.9–1.8% NaCl promoted migration; 7.2% was inhibitory.
 
 ## Key Contributions
 
-- **Optimal concentration window defined**: 0.9–1.8% NaCl promotes hGF migration; 7.2% inhibits it — a U-shaped (bell-shaped) dose–response.
+- **Concentration range in vitro**: 0.9–1.8% NaCl promotes hGF migration; 7.2% inhibits it — a U-shaped (bell-shaped) dose–response.
 - **Mechanism clarified**: Migration promotion is via Cl⁻ ion activating focal adhesion dynamics (FAK/F-actin), not sodium or osmolarity alone.
 - **ECM production stimulated**: >3-fold COL1 mRNA, significant fibronectin and FAK mRNA upregulation at 1.8% NaCl.
 - **Cell-type specificity**: Oral keratinocytes (hNOKs) are unresponsive — consistent with gingival fibroblasts' known phenotypic specialization for rapid, low-scar healing.
