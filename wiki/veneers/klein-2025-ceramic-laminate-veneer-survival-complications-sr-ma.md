@@ -22,7 +22,7 @@ SR+MA (PROSPERO CRD42024568719; 29 studies, 41 arms, 7,753 veneers, 986 patients
 
 Pooled survival at ~10.4 years was equivalent across materials (feldspathic 96.13%, LRGC 93.70%, LDS 96.81%, zirconia 100% at 2.6 y only, no significant between-material difference), but complication rates differed dramatically: technical complications 41.48% (feldspathic) vs 29.87% (LRGC) vs 6.1% (LDS).
 
-The key clinical take-away is that LDS is the preferred material for long-term predictability based on a near-7-fold lower technical complication burden versus feldspathic — the material choice is a complication-prevention decision, not a survival decision; zirconia requires long-term data before routine use.
+Authors conclude LDS slightly outperforms the others with lower long-term complication rates (technical 6.1% vs 41.48% for feldspathic, pooled across studies rather than compared head to head [inference]); zirconia lacks long-term data.
 
 ## 세줄요약
 
@@ -30,7 +30,7 @@ SR+MA (PROSPERO CRD42024568719; 29편·7,753개 비니어·986명·1.0–20.7년
 
 ~10.4년 생존율은 재료 간 유의차 없음 (feldspathic 96.13%·LRGC 93.70%·LDS 96.81%·지르코니아 100% at 2.6y); 기술적 합병증(Technical Complication)은 feldspathic 41.48% > LRGC 29.87% > LDS 6.1%로 현저한 차이.
 
-임상적 핵심: LDS는 feldspathic 대비 기술 합병증 ~7배 낮아 장기 예측성 최우선 재료 — 재료 선택은 생존율이 아닌 합병증 예방의 문제; 지르코니아는 장기 근거 미흡.
+임상적 핵심: 저자 결론은 LDS가 합병증 면에서 다소 우수하다는 것; 연구 간 통합치이며 직접 비교는 아님 [추론]; 지르코니아는 장기 근거 미흡.
 
 ## Summary
 
@@ -80,9 +80,9 @@ No statistically significant difference between feldspathic, LRGC, and LDS (meta
 | LDS | 6.1% | 1.9% | 0.45% |
 | Zirconia | 0% | 0% | 0% (2.6 yr) |
 
-**LDS clinical advantage is in complications, not survival.** The near-7-fold difference in technical complication rate (feldspathic 41.48% vs LDS 6.1%) at 10+ years is the key clinical finding. Marginal discoloration (esthetic) and biological events both favor LDS decisively.
+**LDS clinical advantage is in complications, not survival.** The near-7-fold [calc], cross-study difference in technical complication rate (feldspathic 41.48% vs LDS 6.1%) at 10+ years is the key clinical finding. Marginal discoloration (esthetic) and biological events both favor LDS decisively.
 
-**Clinical bottom line**: For long-term predictability, LDS is the preferred ceramic material for laminate veneers. When esthetics demand feldspathic or LRGC, patients should be counseled on higher complication likelihood requiring maintenance. Zirconia requires more evidence before routine use in long-term treatment planning.
+**Clinical bottom line**: For long-term predictability, the authors state LDS slightly outperforms feldspathic and LRGC in technical and biological complications and may be preferred. When esthetics demand feldspathic or LRGC, patients should be counseled on higher complication likelihood requiring maintenance. Zirconia requires more evidence before routine use in long-term treatment planning.
 
 ## Related Papers
 
