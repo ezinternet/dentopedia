@@ -19,19 +19,19 @@ text_filename: izzetti-2024-doac-bleeding-management-tooth-extraction-prospectiv
 
 ## Three-line Summary
 
-Prospective cohort (n=49 DOAC patients, 136 extractions): ~50% had intra-/early peri-op bleeding peaking day 1 post-op, but all episodes were mild and controlled with local hemostasis;
+Single-center prospective cohort (49 patients on direct oral anticoagulants, DOACs) followed for 1 week after tooth extraction; 33 patients had stopped the drug before surgery (mean 28.48 h) and the rest continued.
 
-DOAC suspension did NOT reduce post-operative bleeding, while >3 teeth, flap elevation, and osteotomy raised bleeding rates.
+Post-operative bleeding peaked on day 1 (23 patients, 46.9%); stopping the DOAC made no significant difference, while flap elevation was associated with more bleeding.
 
-(incomplete)
+The data do not show a bleeding benefit from stopping DOACs before extraction, but the sample was small, stopping was not randomized and timing varied, so decisions stay individual and involve the prescriber [inference].
 
 ## 세줄요약
 
-전향코호트(DOAC 49명·발치 136개): 약 50%에서 술중·초기 술후 출혈(1일째 최고)이 있었으나 모두 경미하고 국소지혈(거즈압박·트라넥삼산)로 조절됐고, DOAC 중단은 술후 출혈을 줄이지 못함.
+직접 경구 항응고제(Direct Oral Anticoagulant, DOAC) 복용자 49명을 발치 후 1주간 추적한 단일기관 전향적 코호트; 33명은 수술 전에 약을 중단했고(평균 28.48시간) 나머지는 계속 복용했다.
 
-3개 초과 발치·판막거상·골삭제가 출혈률을 높임.
+술후 출혈은 1일째 가장 많았다(23명, 46.9%); DOAC 중단 여부에 따른 유의차는 없었고 판막 거상은 더 많은 출혈과 관련됐다.
 
-(incomplete)
+발치 전 DOAC 중단이 출혈을 줄인다는 근거는 나오지 않았다; 다만 표본이 작고 중단이 무작위 배정이 아니며 시점도 제각각이라, 처방의와 상의해 개별적으로 결정해야 한다 [추론].
 
 ## 1. Document Information
 
