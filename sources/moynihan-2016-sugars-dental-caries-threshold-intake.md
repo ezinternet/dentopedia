@@ -14,19 +14,19 @@ Provides the empirical dose-response foundation for the WHO 2015 free-sugars gui
 
 ## Three-line Summary
 
-Narrative review (65 papers, 54 studies;
+Narrative review synthesizing evidence from 54 studies (65 papers, best design: 8 cohort studies) commissioned for the 2015 WHO free-sugars guideline, assessing dose-response between free sugar intake and dental caries across all ages.
 
-8 cohort studies;
+Moderate-quality GRADE evidence supports ≤10% energy intake from free sugars reduces dental caries (e.g., >10%E → 0.9 more decayed surfaces/year in Finnish 10-year-olds, highest vs lowest consumers); low-quality ecologic evidence suggests further benefit below 5%E.
 
-children and adults; all countries) synthesizing the evidence base for the WHO 2015 free-sugars guideline, showing moderate-quality cohort evidence that limiting free sugars to ≤10% of energy intake reduces — but does not eliminate — dental caries, with low-quality ecologic evidence supporting an additional benefit below 5% energy.
+Limiting free sugars reduces but does not eliminate caries; the ≤10%E threshold underpins the WHO guideline — an essential reference for dietary caries-prevention counseling.
 
 ## 세줄요약
 
-Narrative review: WHO 2015 자유당 가이드라인 근거 종합 — 자유당 ≤10% 에너지가 우식 감소(중등도 근거), <5%에서 추가 이득(낮은 근거);
+내러티브 리뷰(54개 연구 65편, 최우선 코호트 8개): WHO 2015 자유당 가이드라인을 위한 자유당-우식 용량-반응 근거 종합.
 
-에너지의 10% 이하에서도 우식이 완전 소실되지는 않음.
+자유당 ≤10%E → 우식 감소(GRADE 중등도; 예: 핀란드 10세 아동의 >10%E 최다 섭취군 연간 0.9 면 추가 우식); <5%E 추가 이득(GRADE 낮음, 생태 자료).
 
-(incomplete)
+≤10%E 제한이 우식을 줄이지만 완전 제거하지는 않음; WHO 가이드라인의 실증적 근거이며 식이 우식예방 상담의 핵심 참고문헌.
 
 ## 1. Document Information
 - Advances in Nutrition 2016;7(1):149–156. Published 2016-01-15. DOI: 10.3945/an.115.009365.
@@ -38,7 +38,7 @@ Narrative review: WHO 2015 자유당 가이드라인 근거 종합 — 자유당
 - Synthesizes the evidence base that informed the March 2015 WHO free-sugars guideline (strong recommendation: ≤10% energy; conditional: <5% energy).
 - Distinguishes "free sugars" (WHO definition: all mono-/disaccharides added by manufacturer/cook/consumer + naturally present in honey, syrups, fruit juices) from intrinsic sugars (no important caries contribution due to fiber, water, protective factors).
 - Documents that 42/50 studies in children and 5/5 studies in adults showed ≥1 positive association between amount of sugars and dental caries.
-- Provides dose-response cohort evidence: highest consumers (>10%E) developed 0.9 more decayed surfaces/year vs. lowest (≤10%E) (Rugg-Gunn et al. 1984); children at 16%E were almost 3× as likely to develop high caries as those at ≤10%E (Rodrigues et al. 1999); each additional 5 g sugars associated with a 1% increase in probability of developing caries (Burt et al. 1988).
+- Provides dose-response cohort evidence: highest consumers (>10%E) developed 0.9 more decayed surfaces/year vs. lowest (≤10%E) (Ruottinen et al. 2004); children at 16%E were almost 3× as likely to develop high caries as those at ≤10%E (Rodrigues et al. 1999); each additional 5 g sugars associated with a 1% increase in probability of developing caries (Burt et al. 1988).
 - Notes that even ≤10%E does not eliminate caries (important caveat for policy framing).
 
 ## 3. Methodology and Architecture
@@ -52,7 +52,7 @@ Narrative review: WHO 2015 자유당 가이드라인 근거 종합 — 자유당
 - 7/8 cohort studies showed lower dental caries with lower sugars intake; dose-response confirmed; GRADE: moderate quality.
 - 5/5 cohort studies enabling ≤10%E vs. >10%E comparison: all showed lower caries at ≤10%E.
 - Ecologic data: lower caries when free sugars <5%E vs. 5–10%E — GRADE: low quality.
-- Rugg-Gunn et al. 1984 (UK, ages 12–14): >10%E → 0.9 more decayed surfaces/year than ≤10%E group.
+- Ruottinen et al. 2004 (Finland, age 10): >10%E → 0.9 more decayed surfaces/year than ≤10%E group.
 - Rodrigues et al. 1999 (Brazil, age 3): 16%E intake → ~3× risk of high caries vs. ≤10%E.
 - Stecksen-Blicks & Gustafsson 1986 (Sweden, age 13): low-caries group ~9.8%E vs. high-caries group 14.5%E.
 - Karjalainen et al. (Finland, age 3): children who developed caries had >10%E intake; caries-free children had ≤10%E.
