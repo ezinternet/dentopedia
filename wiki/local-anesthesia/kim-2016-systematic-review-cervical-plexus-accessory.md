@@ -23,7 +23,7 @@ relations:
 
 Systematic review screening 185 papers (1922–March 2015), retaining 44 on cervical plexus (C1–C4 branches: great auricular, transverse cervical, lesser occipital, supraclavicular nerves) as a source of accessory innervation to the mandible/lower face.
 
-Cervical plexus accessory innervation is a plausible and clinically cited explanation for persistent sensation after technically successful IANB, but evidence quality is poor: 20 LOE-4 and 14 LOE-5 studies dominate, with only 4 LOE-1 (RCT-level) studies.
+Cervical plexus accessory innervation is a plausible and clinically cited explanation for persistent sensation after technically successful IANB, but evidence quality is poor: 20 LOE-4 and 14 LOE-5 studies dominate, with only 4 LOE-1 papers (including a single RCT).
 
 This mechanism is under-studied and should be considered as plausible rather than proven; renewed anatomical investigation of the cervical plexus in the dental context is warranted.
 
@@ -31,7 +31,7 @@ This mechanism is under-studied and should be considered as plausible rather tha
 
 체계적 문헌고찰(185편 스크리닝 → 44편 포함, 1922–2015): 경부신경총(C1–C4 분지: 대이개신경, 횡경부신경, 소후두신경, 쇄골상신경)의 하악·하안면 부가신경 지배를 다룬 문헌 종합.
 
-경부신경총 부가신경 지배는 "성공적인" IANB 이후에도 남는 감각을 설명하는 그럴 듯한 기전이나 근거 수준이 낮음(LOE 4 20편·LOE 5 14편 지배, LOE-1은 4편뿐).
+경부신경총 부가신경 지배는 "성공적인" IANB 이후에도 남는 감각을 설명하는 그럴 듯한 기전이나 근거 수준이 낮음(LOE 4 20편·LOE 5 14편 지배, LOE-1은 4편뿐이며 무작위 대조시험은 1편).
 
 이 기전은 확립되지 않고 추론 수준에 머물러 있으며, 치과 맥락에서 경부신경총 해부에 대한 재연구가 필요하다는 저자 결론.
 
@@ -39,7 +39,7 @@ This mechanism is under-studied and should be considered as plausible rather tha
 
 This systematic review addresses a specific clinical puzzle: why patients sometimes report persistent sensation, pain, or discomfort during mandibular procedures **even after an inferior alveolar nerve block (IANB) that should have been technically successful**. The authors screened 185 papers (1922–March 2015) and retained 44 addressing the **cervical plexus (CP)** as a source of **accessory innervation (AI)** — sensory branches from C1–C4 (great auricular nerve, transverse cervical nerve, lesser occipital, supraclavicular nerves) that may supply parts of the mandible/lower face not covered by the trigeminal (inferior alveolar) distribution.
 
-Using a methodological scoring index (MSI), included studies were graded by level of evidence (LOE 1=highest to 5=lowest). The evidence base skews heavily toward low quality: only 4 LOE-1 (RCT-level) and 1 LOE-2 study exist, versus 20 LOE-4 and 14 LOE-5 (mostly case reports/expert opinion). The authors conclude the mechanism is plausible and clinically relevant but under-studied, and that cervical plexus anatomy itself needs re-examination in the anatomical literature.
+Using a methodological scoring index (MSI), included studies were graded by level of evidence (LOE 1=highest to 5=lowest). The evidence base skews heavily toward low quality: only 4 LOE-1 papers (including a single RCT) and 1 LOE-2 paper exist, versus 20 LOE-4 and 14 LOE-5 (mostly case reports/expert opinion). The authors conclude the mechanism is plausible and clinically relevant but under-studied, and that cervical plexus anatomy itself needs re-examination in the anatomical literature.
 
 ## Key Contributions
 
