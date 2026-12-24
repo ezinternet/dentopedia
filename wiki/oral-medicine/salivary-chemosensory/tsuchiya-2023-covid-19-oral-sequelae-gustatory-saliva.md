@@ -22,7 +22,7 @@ relations:
 
 ## Three-line Summary
 
-Narrative review synthesizing ~90+ studies (>65,000 COVID-19 patients/survivors combined) on persistent oral sequelae after COVID-19 recovery.
+Narrative review of the literature on persistent oral sequelae after COVID-19 recovery.
 
 Gustatory dysfunction (ageusia/dysgeusia) persists in 1–45% of survivors at 3 weeks–12 months; saliva secretory dysfunction (xerostomia/hyposalivation) persists in 2–40%; both correlate with each other across cohorts (geographic gradient for gustatory: East Asia 3.8% vs Middle East 20.6%).
 
@@ -30,7 +30,7 @@ ACE2/TRPV1 co-expression in taste buds and salivary glands plus SARS-CoV-2-induc
 
 ## 세줄요약
 
-내러티브 리뷰(약 90편 이상 연구, 코로나19 환자·완치자 총 6만5천여 명 종합) — 미각장애(ageusia/dysgeusia)와 침분비저하(xerostomia/hyposalivation) 등 구강 후유증의 지속 기간·유병률 종합.
+내러티브 리뷰(코로나19 완치 후 문헌 종합) — 미각장애(ageusia/dysgeusia)와 침분비저하(xerostomia/hyposalivation) 등 구강 후유증의 지속 기간·유병률 종합.
 
 미각장애는 완치 후 3주~12개월 추적에서 1~45%, 침분비저하는 2~40%에서 지속되고 서로 상관관계가 있으며; 지리적 구배(동아시아 3.8% vs 중동 20.6%)가 미각장애에서 뚜렷함.
 
