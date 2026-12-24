@@ -20,19 +20,19 @@ relations:
 
 ## Three-line Summary
 
-In vitro study (n=60 implants in polyurethane bone blocks, 15 vs 30 PCF density, 3 lengths, Seoul National University) comparing Osstell Beacon+ (ISQ) vs Anycheck (IST) across bone densities and implant lengths.
+In vitro study of 60 implants (7.3, 10 and 13 mm) in polyurethane blocks of low (15 PCF) and medium (30 PCF) density, comparing Osstell Beacon+ (ISQ) with Anycheck (IST) for expert and non-expert users.
 
-Both devices showed equivalent directional trends (ISQ R up to 1.000, IST R 0.999 with bone density); in low-density bone longer implants improved both ISQ and IST, whereas in medium-density bone stability plateaued beyond 10 mm.
+Both devices gave higher values in denser blocks and showed similar trends; in low-density blocks stability rose with implant length, while in medium-density blocks there was no significant gain beyond 10 mm.
 
-Anycheck's contact-based method was more operator-independent than Osstell's SmartPeg method; in D3–D4 bone longer implants (>10 mm) meaningfully compensate for poor primary stability.
+The authors found Anycheck simpler to use regardless of expertise and suggest longer implants may help in poor bone; artificial blocks cannot confirm either point clinically.
 
 ## 세줄요약
 
-서울대치과 체외 연구 (n=60, 인공골블록, 밀도 15/30 PCF, 길이 7.3/10/13 mm): Osstell Beacon+ (ISQ) vs Anycheck (IST)를 골밀도·임플란트 길이에 따라 비교하였다.
+폴리우레탄 인공골(저밀도 15 PCF, 중밀도 30 PCF)에 임플란트 60개(7.3·10·13 mm)를 식립해 Osstell Beacon+(ISQ)와 Anycheck(IST)를 숙련자·비숙련자 측정으로 비교한 체외 연구.
 
-두 기기 모두 골밀도와 안정성 간 높은 상관성을 보였고 (R≈1.000/0.999); 저밀도 골에서는 길이 증가가 안정성을 개선했으나, 중밀도 골에서는 10 mm 이상에서 추가 이득이 없었다.
+두 기기 모두 고밀도에서 값이 높았고 경향이 비슷했다; 저밀도에서는 길이가 길수록 안정성이 높아졌으나 중밀도에서는 10 mm를 넘으면 유의한 추가 이득이 없었다.
 
-Anycheck의 직접접촉법이 Osstell보다 측정자 숙련도에 덜 민감하며, D3–D4 저밀도 골 (후방 상악)에서 장임플란트 (>10 mm)가 안정성 부족을 보완한다.
+저자들은 Anycheck가 숙련도와 관계없이 사용이 간단하고, 골질이 나쁠 때 긴 임플란트가 도움이 될 수 있다고 보았다; 인공골 연구라 임상에서 확인된 것은 아니다.
 
 ## Summary
 
