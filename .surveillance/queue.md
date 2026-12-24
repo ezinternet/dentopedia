@@ -2194,3 +2194,57 @@ Found by manual PDF discovery (not the original scout search), 2026-07-25 — sa
       "Early bone regeneration with different polydeoxyribonucleotide formulations in a rabbit calvarial model: a comparative micro-CT and histological study." — Journal of Periodontal & Implant Science (2026, epub 2026-10-12; edat 2026-11-20)
 - [x] PMID 42883322 | in-vivo/in-vitro (mechanism) | OA:PMC PMC13666977 (CC BY) | pdrn | edat 2026/10/07 — INGESTED 2026-11-21 (방법: PMC full text) → wiki/pdrn/jeong-2026-polydeoxyribonucleotide-promotes-longitudinal-bone-growth
       "Polydeoxyribonucleotide Promotes Longitudinal Bone Growth Through the Hepatic JAK2-STAT5/IGF-1 Axis Involving A2A Receptor Signaling." — Molecules (Basel) (2026, epub 2026-10-07)
+- [x] PMID 29407500 | RCT | OA:none | orthodontic-retainer-wire | edat pub 2018 — INGESTED 2026-12-24 (방법: abstract-only) → wiki/orthodontics/gunay-2018-clinical-effectiveness-2-orthodontic-retainer
+      "Clinical effectiveness of 2 orthodontic retainer wires on mandibular arch retention." — Am J Orthod Dentofacial Orthop
+- [x] PMID 27104351 | other | OA:none | orthodontic-retainer-wire | edat pub 2016 — INGESTED 2026-12-24 (방법: abstract-only) → wiki/orthodontics/arnold-2016-torque-resistance-different-stainless-steel
+      "Torque resistance of different stainless steel wires commonly used for fixed retainers in orthodontics." — J Orthod
+- [x] PMID 26057215 | other | OA:none | orthodontic-retainer-wire | edat pub 2015 — INGESTED 2026-12-24 (방법: abstract-only) → wiki/orthodontics/sifakakis-2015-residual-stress-analysis-fixed-retainer
+      "Residual stress analysis of fixed retainer wires after in vitro loading: can mastication-induced stresses produce an unfavorable effect?" — Biomed Tech (Berl)
+- [x] PMID 40946243 | RCT | OA:none | orthodontic-retainer-wire | edat pub 2025 — INGESTED 2026-12-24 (방법: abstract-only) → wiki/orthodontics/johal-2025-comparison-survival-rates-3-methods
+      "A comparison of survival rates using 3 methods of mandibular fixed retainer fabrication: A randomized clinical trial." — Am J Orthod Dentofacial Orthop
+- [x] PMID 41990527 | SR+MA | OA:none | orthodontic-retainer-wire | edat pub 2026 — INGESTED 2026-12-24 (방법: abstract-only) → wiki/orthodontics/alkhawari-2026-comparative-efficacy-rectangular-round-wire
+      "Comparative efficacy of rectangular and round wire fixed orthodontic retainers on tooth alignment, periodontal health, and failure rates: A systematic review and meta-analysis." — Int Orthod
+- [x] PMID 37824794 | SR+MA | OA:PMC PMC10687514 | orthodontic-retainer-wire | edat pub 2023 — INGESTED 2026-12-24 (방법: PMC full text) → wiki/orthodontics/aye-2023-prevalence-failure-fixed-orthodontic-retainers
+      "The prevalence of the failure of fixed orthodontic bonded retainers: a systematic review and meta-analysis." — Eur J Orthod
+- [x] PMID 37219527 | SR | OA:PMC PMC10202160 | orthodontic-retainer-wire | edat pub 2023 — INGESTED 2026-12-24 (방법: abstract-only) → wiki/orthodontics/martin-2023-retention-procedures-stabilising-tooth-position
+      "Retention procedures for stabilising tooth position after treatment with orthodontic braces." — Cochrane Database Syst Rev
+- [x] PMID 42782927 | review | OA:PMC PMC13605150 | orthodontic-retainer-wire | edat pub 2026 — INGESTED 2026-12-24 (방법: PMC full text) → wiki/orthodontics/dridi-2026-wire-syndrome-multistrand-orthodontic-retainers
+      "Wire Syndrome Associated with Multistrand Orthodontic Retainers: A Proposed Etiopathogenic Concept." — Dent J (Basel)
+- [x] PMID 23112930 | in-vitro | OA:PMC PMC3481967 | orthodontic-retainer-wire | edat pub 2012 — INGESTED 2026-12-24 (방법: PMC full text) → wiki/orthodontics/baysal-2012-comparison-three-different-orthodontic-wires
+      "Comparison of three different orthodontic wires for bonded lingual retainer fabrication" — Korean J Orthod
+- [ ] PMID 41331118 | SR+MA | OA:none | orthodontic-retainer-wire | edat pub 2026
+      "Which orthodontic retainer provides the best stabilization? : Systematic review and network meta-analysis." — J Orofac Orthop
+- [ ] PMID 42458363 | SR+MA | OA:PMC PMC13525687 | orthodontic-retainer-wire | edat pub 2026
+      "Effects of different orthodontic retainers on dental arch stability and periodontal health: a systematic review with pairwise meta-analysis and network meta-analysis." — BMC Oral Health
+- [ ] PMID 34301280 | SR+MA | OA:PMC PMC8306281 | orthodontic-retainer-wire | edat pub 2021
+      "What causes failure of fixed orthodontic retention? - systematic review and meta-analysis of clinical studies." — Head Face Med
+- [ ] PMID 31536378 | SR | OA:PMC PMC8087051 | orthodontic-retainer-wire | edat pub 2020
+      "Lower fixed retainers: bonded on all teeth or only on canines? A systematic review." — Angle Orthod
+- [ ] PMID 40713668 | SR | OA:PMC PMC12297862 | orthodontic-retainer-wire | edat pub 2025
+      "Impact of bonding protocols and physical-mechanical properties of composite on durability and failure rate of fixed orthodontic retainers: a systematic review of laboratory studies." — BMC Oral Health
+- [ ] PMID 41239352 | RCT | OA:PMC PMC12619282 | orthodontic-retainer-wire | edat pub 2025
+      "Stability, survival and costs of vacuum-formed retainers versus bonded lingual braided rectangular and multistranded round wire retainers in the mandible of orthodontic patients over a two-year period." — BMC Oral Health
+- [ ] PMID 41005762 | RCT | OA:PMC PMC12746683 | orthodontic-retainer-wire | edat pub 2025
+      "Comparison of treatment stability among maxillary round multi-strand wire, chairside rectangular chain and vacuum formed retainers: a randomized clinical trial." — Angle Orthod
+- [ ] PMID 39011818 | RCT | OA:none | orthodontic-retainer-wire | edat pub 2024
+      "Comparison of chairside rectangular chain retainers and multi-stranded conventional retainers: a randomized controlled trial." — Eur J Orthod
+- [ ] PMID 38394353 | RCT | OA:PMC PMC10888518 | orthodontic-retainer-wire | edat pub 2024
+      "Stability, survival, patient satisfaction, and cost-minimization of CAD/CAM versus conventional multistranded fixed retainers in orthodontic patients: a 2-year follow-up of a two-centre randomized controlled trial." — Eur J Orthod
+- [ ] PMID 37222337 | RCT | OA:PMC PMC10202450 | orthodontic-retainer-wire | edat pub 2023
+      "Comparison between round multi-strand wire and rectangular wire bonded retainers: a randomized clinical trial." — Dental Press J Orthod
+- [ ] PMID 36062600 | RCT | OA:PMC PMC10031634 | orthodontic-retainer-wire | edat pub 2023
+      "CAD/CAM nitinol bonded retainer versus a chairside rectangular-chain bonded retainer: A multicentre randomised controlled trial." — J Orthod
+- [ ] PMID 34384638 | RCT | OA:none | orthodontic-retainer-wire | edat pub 2021
+      "A comparative assessment of failures and periodontal health between 2 mandibular lingual retainers in orthodontic patients. A 2-year follow-up, single practice-based randomized trial." — Am J Orthod Dentofacial Orthop
+- [ ] PMID 34464438 | RCT | OA:PMC PMC8691474 | orthodontic-retainer-wire | edat pub 2022
+      "Comparative assessment of relapse and failure between CAD/CAM stainless steel and standard stainless steel fixed retainers in orthodontic retention patients." — Angle Orthod
+- [ ] PMID 21536204 | other | OA:none | orthodontic-retainer-wire | edat pub 2011
+      "Long-term effectiveness of canine-to-canine bonded flexible spiral wire lingual retainers." — Am J Orthod Dentofacial Orthop
+- [ ] PMID 26827985 | other | OA:none | orthodontic-retainer-wire | edat pub 2016
+      "Inadvertent tooth movement with fixed lingual retainers." — Am J Orthod Dentofacial Orthop
+- [ ] PMID 42413243 | other | OA:none | orthodontic-retainer-wire | edat pub 2026
+      "Diagnosis of wire syndrome: A severity-based classification developed by a Multidisciplinary Working Group." — Int Orthod
+- [ ] PMID 43226223 | RCT | OA:none | orthodontic-retainer-wire | pub 2026 (water-mark 초과라 seen_pmids에는 미등록)
+      "Short-term effects on relapse, periodontal parameters, and failure rate of mandibular fixed retainers (Ortho FlexTech, Flattened Multistrand, and Multistrand): a randomized clinical trial." — Eur J Orthod
+- [ ] PMID 43073537 | RCT | OA:none | orthodontic-retainer-wire | pub 2026 (water-mark 초과라 seen_pmids에는 미등록)
+      "Farklı lingual tutma malzemelerinin diş eti sağlığı üzerindeki etkilerinin değerlendirilmesi." — Clin Oral Investig

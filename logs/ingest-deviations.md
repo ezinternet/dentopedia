@@ -1967,3 +1967,5 @@ Logged by subagents at deviation time. `deviation-audit.py` flags types with ≥
 | 2026-12-23 | armand-2019-comparison-root-canal-disinfection | source-data-issue | Source-fidelity check: strain number not in the held text; removed |
 | 2026-12-23 | borrell-garcia-2025-chromogenic-black-stain-caries-sr-ma | duplicate-distinct | dedup title Jaccard 79% vs mousa-2022; different DOI, authors and pool - distinct paper, ingested |
 | 2026-12-24 | papazoglou-2019-accuracy-complete-arch-implant-impression | abstract-only | user PDF is a PubMed abstract printout; built from abstract with full_text: false |
+| 2026-12-24 | martin-2023-retention-procedures-stabilising-tooth-position | empty-pmc-text | PMC10202160 releases no XML full text; built from abstract |
+| 2026-12-24 | gunay-2018-clinical-effectiveness-2-orthodontic-retainer | abstract-only | paywalled; built from PubMed abstract |

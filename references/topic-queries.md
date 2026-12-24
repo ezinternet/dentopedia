@@ -612,3 +612,18 @@ ptyp: SR, MA, Review
 
 **라우팅**: `wiki/implants/survival/` (실패 OR) 또는 `wiki/oral-surgery/` (출혈·감염) + 오버뷰 `alcohol-extraction-implant-surgery-risk-overview`. **우선 점검**: 기존 `da-rocha-coelho-2021-evaluation-of-the-association`(알코올 null)과 `galarraga-vinueza-2025-peri-implant-disease-risk-factors`(주위염 OR 2.07)가 이미 있으므로, 신규 후보는 **용량 층화 여부**로 먼저 걸러라.
 
+
+### orthodontic-retainer-wire (교정 고정식 유지장치 와이어)
+
+**목적**: 고정식 유지장치 와이어의 종류·물성·실패·와이어 증후군·수리.
+
+**쿼리** (state.json 본문과 동일):
+```
+("bonded retainer"[tiab] OR "bonded retainers"[tiab] OR "fixed retainer"[tiab] OR "fixed retainers"[tiab] OR "lingual retainer"[tiab] OR "lingual retainers"[tiab]) AND (wire*[tiab] OR multistrand*[tiab] OR "CAD/CAM"[tiab] OR "wire syndrome"[tiab])
+```
+
+**ptyp**: 없음(`[]`) — 와이어 물성은 대부분 in-vitro라 RCT·SR로 제한하면 빠진다.
+
+**시드 sweep(2026-12-24)**: 인제스트 9편(전문 3·초록 6), 나머지 후보는 큐에 적립. **공백**: 끊어진 유지장치의 수리 대 교체를 비교한 연구를 찾지 못함.
+
+**라우팅**: `wiki/orthodontics/` + 오버뷰 `orthodontic-fixed-retainer-wire-selection-overview`.

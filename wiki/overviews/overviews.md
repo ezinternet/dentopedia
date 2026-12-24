@@ -2,7 +2,7 @@
 title: "종합 — overviews"
 authors: navigation
 year: 2026
-date: 2026-12-23
+date: 2026-12-24
 doi: N/A
 source: navigation
 category: overviews
@@ -15,20 +15,20 @@ tags: [navigation, category-index, overviews]
 > [!summary] 한국어 핵심요약
 > - **분야**: 종합
 > - **범위**: Synthesis pages spanning multiple categories
-> - **수록 논문**: 411편
+> - **수록 논문**: 412편
 
 ## Three-line Summary
 
 **Scope**: Synthesis pages spanning multiple categories
-**Indexed papers**: 411 papers in `wiki/overviews/`.
+**Indexed papers**: 412 papers in `wiki/overviews/`.
 
 ## 세줄요약
 
 **분야**: 종합
-**수록 논문**: 411편
+**수록 논문**: 412편
 **하위 카테고리**: 없음
 
-## Papers in this Category (411)
+## Papers in this Category (412)
 
 | Paper |
 |---|
@@ -290,6 +290,7 @@ tags: [navigation, category-index, overviews]
 | [[oral-mucositis-cancer-therapy-overview|Cancer-Therapy-Induced Oral Mucositis — Prevention & Management Overview]] |
 | [[oral-surgery-decision-ladder|Oral Surgery — Third Molar·IAN·PRF·Dry Socket·Hemostasis Decision Ladder]] |
 | [[oral-surgery-dry-socket-saline-irrigation-nerve-injury-overview|구강외과 술후 합병증 예방·처치 — 건조치조 CHX, 구강암 수술 세척, 악교정 수술 신경손상]] |
+| [[orthodontic-fixed-retainer-wire-selection-overview|Orthodontic Fixed Retainer Wire — Types, Selection and Repair]] |
 | [[orthodontic-tooth-movement-biology|교정적 치아이동(OTM) 생물학·분자 기전 종합]] |
 | [[osseodensification-clinical-applications|골밀도화 (Osseodensification, OD) 임상 적용 — Fontes Pereira 2023 spine + 4 시나리오 walk-through]] |
 | [[osseodensification-clinical-scenarios-overview|골밀도화 (Osseodensification, OD) — 4개 적용 시나리오 종합 (Sub-antral, Narrow Ridge, Low-Density Bone, Immediate Placement)]] |
