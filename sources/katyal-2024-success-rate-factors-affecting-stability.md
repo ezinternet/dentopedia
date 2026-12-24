@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA (14 studies, n=1683 infrazygomatic crest miniscrews): pooled success 92% (95% CI 87–95%;
+SR+MA of extra-radicular infrazygomatic crest (IZC) miniscrews (14 studies, n=1,683), a site in dense cortical bone near the maxillary first molar that was under-represented in prior inter-radicular miniscrew meta-analyses.
 
-I²=80%), rising to 94% in studies with >100 screws;
+Pooled success was 92% (95% CI 87–95%; I²=80%), rising to 94% in larger studies (n>100); meta-regression found no significant age–success relationship, and most other host/implant/loading factors showed only limited correlation amid high heterogeneity.
 
-no significant age–success relation and only limited correlation for other host/implant factors.
+IZC miniscrews demonstrate favorable and consistent anchorage success, but factor-level conclusions remain low-certainty due to largely low-quality evidence and an 80% heterogeneity.
 
 ## 세줄요약
 
-SR+MA (14편·관골하능 미니스크루 1683개): 통합 성공률 92% (95% CI 87–95%, I²=80%), 표본 >100 연구에서는 94%;
+기존 메타분석에서 미반영된 관골하능(IZC) 외측근 미니스크루만을 대상으로 한 SR+MA (14편, 1,683개).
 
-연령–성공 유의 관계 없음, 기타 숙주·임플란트 인자 상관성은 제한적.
+통합 성공률 92% (95% CI 87–95%, I²=80%), 표본 >100 연구에서는 94%; 연령-성공률 관계 무의미, 기타 숙주·장치·부하 인자도 이질성 높아 상관성 제한적.
 
-(incomplete)
+IZC 부위는 일관되게 높은 정착 성공률을 보이나, 근거 수준이 대부분 낮아 개별 인자 수준의 결론은 저신뢰도임.
 
 ## 1. Document Information
 
@@ -39,7 +39,7 @@ SR+MA (14편·관골하능 미니스크루 1683개): 통합 성공률 92% (95% C
 
 ## 2. Key Contributions
 
-- First dedicated SR+MA of infrazygomatic crest miniscrew (IZC-MSI) success, an extra-radicular site previously underrepresented.
+- SR+MA of infrazygomatic crest miniscrew (IZC-MSI) success, an extra-radicular site previously underrepresented.
 - Pooled success 92%; subgroup/meta-regression on age, sex, implant position, loading.
 - Documents that most candidate stability factors lack robust correlation given current low evidence quality.
 
