@@ -24,29 +24,29 @@ relations:
 
 ## Three-line Summary
 
-SR+MA (14 studies, 4 RCTs + 10 non-randomised cohorts, 1370 patients, 2119 graftless transcrestal sinus-lift sites) — the first meta-analysis isolating Schneiderian membrane perforation rates specific to graftless transcrestal techniques.
+SR+MA (14 studies, 1370 patients, 2119 sites) of Schneiderian membrane perforation in graftless transcrestal sinus elevation.
 
-Pooled perforation incidence was 1% (95% CI 0–6%), early implant failure ≤12 months was 1%, and no postoperative sinusitis or epistaxis was reported; surgical technique explained 66.9% of heterogeneity, with motor-driven osseodensification (OD) at 34% versus conventional osteotome at 0% perforation.
+Pooled perforation was 1% (95% CI 0–6%) and early implant failure 1%; no sinusitis or epistaxis was reported; technique explained 66.9% of heterogeneity (motor-driven OD 34% vs conventional OSFE 0%).
 
-Graftless transcrestal sinus elevation is a low-complication approach overall, but technique selection is critical — conventional osteotome (OSFE) is the safest, while motor-driven OD carries a substantially higher perforation risk requiring training and strict speed/torque adherence (GRADE very low certainty for all outcomes).
+Perforation rates look low but depend on technique; certainty is low to very low (the paper's two GRADE statements disagree).
 
 ## 세줄요약
 
-SR+MA (14편, RCT 4 + 비무작위 10, 환자 1370명, 무이식 경치조골 상악동거상 부위 2119곳) — 무이식 transcrestal 기법에서 슈나이더막(Schneiderian membrane) 천공률만 독립 분석한 최초 메타분석.
+무이식 치조정접근 상악동 거상의 막 천공을 본 SR+MA(14편, 1370명, 2119부위).
 
-통합 천공 발생률 1% (95% CI 0–6%), 12개월 내 조기 임플란트 실패 1%, 술후 부비동염·비출혈 보고 없음; 이질성의 66.9%를 술식(technique)이 설명 — 모터구동 골밀도화(Osseodensification, OD) 34% vs 전통 osteotome(OSFE) 0%.
+천공 통합률 1%(95% CI 0–6%), 조기 실패 1%; 부비동염·비출혈 보고 없음; 이질성의 66.9%를 술식이 설명(모터 구동 골밀도화 34% vs 전통 골도법 0%).
 
-전반적으로 무이식 경치조골 상악동거상은 안전하나, 술식 선택이 결정적 — 기존 osteotome·최소침습(MISE)이 가장 안전하며, 모터구동 OD는 천공 위험이 현저히 높아 교육과 제조사 속도·토크 준수 필수 (GRADE 전 항목 매우 낮은 확실성).
+천공률은 낮아 보이나 술식에 좌우된다; 근거 확실성은 낮음~매우 낮음(논문 안의 GRADE 서술 두 곳이 서로 다름).
 
 ## Summary
 
-According to PubMed ([DOI 10.2340/aos.v85.46021](https://doi.org/10.2340/aos.v85.46021)), this systematic review and meta-analysis (14 studies, 4 RCTs + 10 non-randomised cohorts, 2012–2024; 1370 patients, 2119 crestal sinus-lift sites) is the first to isolate the Schneiderian membrane perforation rate specific to **graftless** transcrestal maxillary sinus floor elevation. The pooled perforation incidence was **1% (95% CI 0–6%)** (raw 95/2119 = 4.48%), early implant failure ≤12 months pooled **1% (95% CI 0–6%)**, and **no** postoperative complications (acute sinusitis, epistaxis) were reported. Subgroup and meta-regression analyses identify surgical technique — not residual bone height (RBH) — as the dominant driver of perforation, with conventional OSFE pooling at 0% but motor-driven osseodensification (OD) at 34%. GRADE certainty was very low (high heterogeneity, imprecision, indirectness).
+According to PubMed ([DOI 10.2340/aos.v85.46021](https://doi.org/10.2340/aos.v85.46021)), this systematic review and meta-analysis (14 studies, 4 RCTs + 10 non-randomised cohorts, 2012–2024; 1370 patients, 2119 crestal sinus-lift sites) isolates the Schneiderian membrane perforation rate specific to **graftless** transcrestal maxillary sinus floor elevation. The pooled perforation incidence was **1% (95% CI 0–6%)** (raw 95/2119 = 4.48%), early implant failure ≤12 months pooled **1% (95% CI 0–6%)**, and **no** postoperative complications (acute sinusitis, epistaxis) were reported. Subgroup and meta-regression analyses identify surgical technique — not residual bone height (RBH) — as the dominant driver of perforation, with conventional OSFE pooling at 0% but motor-driven osseodensification (OD) at 34%. GRADE certainty was very low (high heterogeneity, imprecision, indirectness).
 
 Clinically: graftless transcrestal sinus elevation is a low-perforation, high-early-survival approach with no reported sinusitis/epistaxis — but the safety margin is technique-dependent. Conventional osteotome (OSFE) and minimally invasive (MISE) techniques are the safest; motor-driven OD carries a markedly higher perforation risk and a steep learning curve, so adhere to manufacturer speed/torque limits and obtain training before use. RBH alone does not predict perforation — assess sinus width on CBCT (wide sinuses ~15× higher perforation per Stacchi) and consider a lateral window when anatomy is unfavourable.
 
 ## Key Contributions
 
-- First meta-analysis isolating Schneiderian membrane perforation in **graftless** transcrestal sinus floor elevation (grafted and lateral-window approaches excluded).
+- Meta-analysis isolating Schneiderian membrane perforation in **graftless** transcrestal sinus floor elevation (grafted and lateral-window approaches excluded).
 - Pooled perforation incidence **1% (95% CI 0–6%)** across 14 studies / 2119 sites.
 - Establishes **surgical technique** as the predominant moderator (explains 66.9% of heterogeneity), overshadowing RBH and publication year.
 - Documents favourable safety: early implant failure ≤12 mo **1%** and **zero** reported postoperative sinusitis/epistaxis.
