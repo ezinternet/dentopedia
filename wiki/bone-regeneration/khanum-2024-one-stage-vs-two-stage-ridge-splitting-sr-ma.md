@@ -24,23 +24,23 @@ tags: []
 
 ## Three-line Summary
 
-First PRISMA SR+MA to directly compare one-stage vs two-stage ridge splitting for horizontal alveolar ridge augmentation (11 studies qualitative, 3 in meta-analysis, January 2000–December 2021).
+PRISMA SR+MA directly comparing one-stage vs two-stage ridge splitting for horizontal alveolar ridge augmentation (11 studies qualitative, 3 in meta-analysis, January 2000–December 2021).
 
 Pooled SMD favoured one-stage ridge split (~0.89), but all 11 included studies had moderate-to-high risk of bias, and funnel-plot asymmetry indicated possible publication bias; evidence certainty is low.
 
-The directional signal tilts toward one-stage as the preferred timing strategy but does not invalidate two-stage approaches for high-risk ridges (dense mandibular cortex, narrow width) where controlled fracture risk justifies staging.
+The directional signal tilts toward one-stage as the preferred timing strategy but [inference] does not invalidate two-stage approaches for high-risk ridges (dense mandibular cortex, narrow width) where controlled fracture risk justifies staging.
 
 ## 세줄요약
 
-1단계 vs 2단계 치조제 분할술을 직접 비교한 최초 PRISMA SR+MA(정성 11편, 메타분석 3편, 2000–2021년).
+1단계 vs 2단계 치조제 분할술을 직접 비교한 PRISMA SR+MA(정성 11편, 메타분석 3편, 2000–2021년).
 
 통합 표준화평균차(Standardized Mean Difference, SMD) ~0.89로 1단계 우위; 전체 11편 중-고 비뚤림 위험, 깔때기도 비대칭(출판편향 가능성) — 근거 신뢰도 낮음.
 
-방향성 신호는 1단계 선호를 지지하지만, 하악 고밀도 피질골·극세 치조제 등 위험 증례에서 2단계 접근의 임상적 타당성을 부정하지는 않음.
+방향성 신호는 1단계 선호를 지지하지만, 하악 고밀도 피질골·극세 치조제 등 위험 증례에서 2단계 접근의 임상적 타당성을 부정하지는 않음 [추론].
 
 ## Summary
 
-This systematic review and meta-analysis is the first to directly pool a head-to-head comparison of **one-stage versus two-stage ridge split** procedures for horizontal alveolar ridge augmentation in adults. In the ridge-split technique a narrow alveolar crest is longitudinally sectioned and expanded buccolingually to create width for implant placement and/or grafting. The two approaches differ in timing: the **one-stage** protocol places the implant in the same session as the expansion, whereas the **two-stage** protocol expands first and defers implant placement to a second surgery after healing.
+This systematic review and meta-analysis directly pools a head-to-head comparison of **one-stage versus two-stage ridge split** procedures for horizontal alveolar ridge augmentation in adults. In the ridge-split technique a narrow alveolar crest is longitudinally sectioned and expanded buccolingually to create width for implant placement and/or grafting. The two approaches differ in timing: the **one-stage** protocol places the implant in the same session as the expansion, whereas the **two-stage** protocol expands first and defers implant placement to a second surgery after healing.
 
 Following PRISMA, the authors searched PubMed, Google Scholar, and EBSCO Host (January 2000 – December 2021) for prospective and follow-up studies reporting outcomes as mean ± SD. Eleven studies met eligibility for qualitative synthesis; only three were suitable for meta-analysis. Risk of bias was appraised with the Newcastle–Ottawa Scale (studies) and the JBI checklist (case reports). The pooled standardized mean difference (random-effects model) favoured the one-stage approach by an average of roughly 0.89, leading the authors to conclude that one-stage ridge split is superior to two-stage on comparative analysis. The signal is weakened by the small meta-analysable base, uniformly moderate-to-high risk of bias, poor heterogeneity, and funnel-plot asymmetry indicating possible publication bias.
 
@@ -48,7 +48,7 @@ This page **refines** the staging decision underlying the staged (two-stage) tec
 
 ## Key Contributions
 
-- First SR+MA to **directly compare one-stage vs two-stage ridge split** timing for horizontal ridge augmentation.
+- SR+MA to **directly compare one-stage vs two-stage ridge split** timing for horizontal ridge augmentation.
 - Quantitative direction-of-effect estimate: pooled **SMD favours one-stage (~0.89)** under a random-effects model.
 - Structured RoB appraisal (NOS + JBI) of the small ridge-split comparative evidence base, transparently flagging that all 11 studies were moderate-to-high RoB.
 
