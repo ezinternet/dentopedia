@@ -15,19 +15,19 @@ EFP S3 가이드라인([[periodontics/sanz-2020-treatment-stage-i-iii-periodonti
 
 ## Three-line Summary
 
-Cochrane SR+MA of 45 RCTs: adjunctive systemic antimicrobials (most studied: amoxicillin+metronidazole) added to SRP show only very-low-certainty, mostly clinically marginal benefits on CAL/PD/closed pockets/BOP for non-surgical periodontitis treatment, with no reliable evidence one antibiotic is superior.
+Cochrane SR+MA (45 RCTs, search to March 2020) comparing SRP plus systemic antimicrobials versus SRP alone or versus another antibiotic in adults with untreated chronic or aggressive periodontitis.
 
-(incomplete)
+Amoxicillin+metronidazole achieved a 16.2% more closed pockets and −0.47 mm CAL at ≥1 year vs SRP alone, but all evidence is very low certainty and most effects fall below or near the MICD; no antibiotic was reliably superior to another.
 
-(incomplete)
+The closed-pocket result is one study of 44 participants and is printed as MD −16.20% although the review reads it as favouring the antibiotics; against routine use given very low certainty and small gains [inference].
 
 ## 세줄요약
 
-Cochrane 체계적고찰+메타분석(RCT 45편): SRP에 전신 항생제(가장 많이 연구된 조합은 아목시실린+메트로니다졸)를 추가해도 비외과적 치주염 치료에서 CAL·PD·closed pocket·BOP 개선 효과는 모두 매우 낮은 확실성이며 임상적으로 미미하고, 특정 항생제가 더 우수하다는 신뢰할 만한 근거도 없음.
+Cochrane SR+MA(RCT 45편, 2020년 3월까지): 미치료 만성·공격성 치주염 환자에서 SRP+전신 항생제 대 SRP 단독 또는 항생제 간 비교.
 
-(incomplete)
+아목시실린+메트로니다졸은 ≥1년에서 폐쇄 포켓 16.2% 추가, CAL −0.47 mm 추가 개선을 보였으나 모든 근거가 매우 낮은 확실성이며 대부분의 효과가 최소 임상 중요 차이(MICD) 이하이거나 근접; 어떤 항생제도 다른 것보다 신뢰할 만하게 우월하지 않음.
 
-(incomplete)
+매우 낮은 확실성의 근거, 미미한 임상 이득, 항생제 내성 관리 측면에서 전신 항생제는 SRP의 일상적 보조요법으로 쓰기에는 근거가 부족하다 [추론]. 폐쇄 포켓 결과는 1개 연구(44명)이며 원문 표기는 MD −16.20%이나 항생제 우위로 해석됨.
 
 ## 1. Document Information
 
