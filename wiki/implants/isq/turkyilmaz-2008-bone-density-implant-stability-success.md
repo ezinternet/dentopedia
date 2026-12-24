@@ -19,7 +19,7 @@ Retrospective clinical study (300 Brånemark Mk III TiUnite implants, 111 patien
 
 CT bone density correlated strongly with both insertion torque (r=0.768) and ISQ (r=0.882, both p<0.001); failed implants (n=20) had markedly lower values across all three parameters (267 HU, 21.8 Ncm, 46.5 ISQ) vs successful implants (645 HU, 37.2 Ncm, 67.1 ISQ); site-specific density ranged from 846 HU (anterior mandible) to 403 HU (posterior maxilla).
 
-Preoperative CT-based bone density is an objective tool for anticipating low primary stability; an ISQ of approximately 46.5 discriminates failed implants, supporting CT + ISQ combined risk stratification.
+Preoperative CT-based bone density is an objective tool for anticipating low primary stability; 46.5 ISQ is the mean of the failed implants, not a tested cut-off.
 
 ## 세줄요약
 
@@ -27,7 +27,7 @@ Preoperative CT-based bone density is an objective tool for anticipating low pri
 
 CT 골밀도가 삽입 토크(r=0.768) 및 ISQ(r=0.882, 모두 p<0.001)와 강하게 상관; 실패 임플란트(n=20)는 세 지표 모두 현저히 낮음(267 HU, 21.8 Ncm, 46.5 ISQ vs 성공 645 HU, 37.2 Ncm, 67.1 ISQ); 부위별 골밀도: 하악 전치부 846 HU → 상악 구치부 403 HU.
 
-ISQ ~46.5가 실패 임플란트를 변별하는 임계값으로, 수술 전 CT와 ISQ를 함께 활용한 위험도 분류를 지지한다.
+수술 전 CT 골밀도는 낮은 1차 안정성을 예상하는 데 유용하다; 46.5 ISQ는 실패 임플란트의 평균값이지 검증된 판별 임계값이 아니다.
 
 ## Summary
 
@@ -36,7 +36,7 @@ Turkyilmaz & McGlumphy retrospectively analyzed 300 implants in 111 patients to 
 ## Key Contributions
 
 - Establishes, in a large clinical sample, that **CT bone density (HU) correlates strongly with both insertion torque and ISQ** (r = 0.768 and 0.882 respectively).
-- Shows failed implants are characterized by **low bone density, low insertion torque, and low ISQ** — providing a discriminating ISQ value (~46.5 failed vs ~67 successful).
+- Shows failed implants are characterized by **low bone density, low insertion torque, and low ISQ** — with group means of 46.5 (failed) vs 67.1 (successful) ISQ; these are means, not a tested cut-off.
 - Documents **site-specific bone density** (highest anterior mandible, lowest posterior maxilla) and **sex differences** (lower HU/torque/ISQ in females).
 - Supports preoperative CT for predicting primary stability and modifying treatment plans where bone quality is poor.
 
@@ -63,4 +63,4 @@ Turkyilmaz & McGlumphy retrospectively analyzed 300 implants in 111 patients to 
 
 - [[implants/isq/chatvaratthana-2017-cortical-bone-crestal-buccolingual-isq]] — refines the bone-density → ISQ link to cortical-bone thickness via CBCT
 - [[implants/isq/di-stefano-2021-stability-dental-implants-cortical-bone]] — reinforces cortical bone as the dominant driver of primary stability
-- [[overviews/implants-isq-stability-ladder]] — synthesis page placing this study's ~46.5 (failed) vs ~67 (successful) ISQ rungs on the stability ladder
+- [[overviews/implants-isq-stability-ladder]] — synthesis page placing this study's mean ISQ of 46.5 (failed) and 67.1 (successful) on the stability ladder
