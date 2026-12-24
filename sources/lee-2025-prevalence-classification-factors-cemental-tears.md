@@ -19,19 +19,19 @@ text_filename: lee-2025-prevalence-classification-factors-cemental-tears.txt
 
 ## Three-line Summary
 
-Retrospective cross-sectional study (n=445 teeth, Hong Kong postgraduate endodontic clinic, 2019-2024) finding 5.6% prevalence of cemental tear and four independent risk factors (incisor tooth type, tooth mobility, severe crestal bone loss, adequate root filling quality) on multivariate logistic regression, with PR sensitivity only 0.6 vs CBCT.
+Retrospective cross-sectional study (n=445 teeth from a Hong Kong university postgraduate endodontic clinic, 2019–2024) using combined periapical radiograph + high-resolution small-FOV CBCT to estimate cemental tear prevalence.
 
-(incomplete)
+Prevalence was 5.6% (25/445); multivariate logistic regression identified four independent risk factors: incisor tooth type (molars OR 0.08), tooth mobility (Grade 3 OR 48.27), severe crestal bone loss ≥70% (OR 10.83), and adequate root canal obturation quality (OR 8.38); periapical radiograph sensitivity was only 0.60 vs CBCT.
 
-(incomplete)
+CBCT is the preferred imaging modality because periapical films miss 40% of confirmed cemental tear cases, and the majority of cases (76%) present with extensive apico-marginal bone loss (Class 2/4, Stage C/D) — underscoring the diagnostic challenge in this referral-level population.
 
 ## 세줄요약
 
-홍콩 대학 근관치료 전문 클리닉 후향적 단면 연구(치아 445개)로 시멘트질 열개 유병률 5.6%를 보고하고, 다변량 분석에서 전치부·치아동요도·심한 치조골 소실·적절한 근관충전이 독립적 위험인자임을 확인 — 근관치료 후 만성 문제를 겪는 환자에서 특히 의심해야 함을 시사.
+홍콩 대학 근관치료 전문 클리닉 후향적 단면 연구 (n=445치아, 2019–2024): 치근단 방사선 + 소시야 CBCT 병용으로 시멘트질 열개 유병률 추정.
 
-(incomplete)
+유병률 5.6%(25/445); 다변량 분석에서 전치부(구치 OR 0.08), 치아동요도(3도 OR 48.27), 심한 치조골 소실 ≥70%(OR 10.83), 적절한 근관충전(OR 8.38)이 독립적 위험인자; 치근단 방사선의 민감도는 CBCT 대비 0.60에 불과.
 
-(incomplete)
+치근단 방사선은 확진 증례의 약 40%를 놓쳤고 [calc] 대부분(76%)이 광범위한 치근첨-변연 골소실(Class 2/4, Stage C/D)로 발현돼, 저자들은 정확한 진단에 CBCT가 필수라고 결론.
 
 ## 1. Document Information
 
