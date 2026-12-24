@@ -85,7 +85,7 @@ Finally, **safety is not automatic**: Hussein 2026 reports subcutaneous facial e
 |---|---|---|---|
 | [[periodontics/non-surgical-instrumentation/yein-2026-guided-biofilm-therapy-periodontal-efficacy-sr]] | SR (5 RCTs, n=231) | Periodontitis | GBT not clinically superior to SRD; patient-centered gains only |
 | [[periodontics/non-surgical-instrumentation/cyris-2024-guided-biofilm-therapy-versus-conventional]] | Split-mouth RCT (n=60) | Stage III/IV NSPT | Equivalent pocket closure; GBT 30.3 vs 34.6 min/quadrant |
-| [[periodontics/stahli-2024-clinical-evaluation-novel-protocol-supportive]] | RCT (n=41, 1 yr) | Supportive care | Equivalent; SRP marginal pain edge; GBT furcation signal |
+| [[periodontics/stahli-2024-clinical-evaluation-novel-protocol-supportive]] | RCT (n=41, 1 yr) | Supportive care | Similar (not an equivalence trial); SRP marginal pain edge; GBT furcation signal |
 | [[periodontics/non-surgical-instrumentation/donertas-2026-gbt-subgingival-debridement-gcf-biomarkers]] | RCT (n=80) | Stage 1–2 | GBT lowered GI/PI/GCF IL-1β more (p<0.05) |
 | [[periodontics/non-surgical-instrumentation/lodigkeit-2026-periodontal-instrumentation-enamel-cementum-review]] | Narrative review | Lab (enamel/cementum) | Air polishing least abrasive; hand instruments remove most cementum |
 | [[periodontics/non-surgical-instrumentation/dvorska-2026-mechanical-instrumentation-hard-tissue-sr]] | In-vitro SR | Lab (cementum/dentine) | Hand max loss/stroke (6.0 µm); air polishing max loss/second (8.65 µm) |
