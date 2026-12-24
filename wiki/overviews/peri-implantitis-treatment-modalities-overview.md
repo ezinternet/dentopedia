@@ -22,7 +22,7 @@ relations:
 > - 범위: 점막염 관리(1차 예방), 비수술 보조 요법 순위, 수술 표면 오염 제거, 임플란트플라스티와 프로토콜 선택, 재건 수술(모체의 다섯 절)을 분리한 하위 종합. [확인]
 > - 점막염 관리가 곧 임플란트주위염의 1차 예방이다(Jepsen 2015). 전문가 기계적 치면 제거(PMPR)가 표준이고, 보조제(CHX, 국소 항생제, NaOCl, 프로바이오틱스)는 일관된 추가 이득이 없다(Mauriello 2026, RCT 9편, n=414). Brunello 2026(21편, n=1,068)에서도 기계적 제거만으로 BoP가 줄었고 점막염 해소율은 9–100%였다. [확인]
 > - 비수술 보조 요법 순위(Bai 2024 네트워크 MA, RCT 33편): 단일 보조제가 우세하지 않다. 전신 항생제 + 기계적 제거(SA+MD)가 임플란트주위염의 CAL(SUCRA 87.4%)과 MBL(99.9%)에서 최상위이지만, EFP S3 지침(Herrera 2023)은 일상적 전신 항생제에 반대한다. 프로바이오틱스 + MD는 점막염 PPD에서 1위(100%)지만 통계적으로 유의하지 않아, 네트워크 상위가 입증된 임상 효과는 아니다. [확인]
-> - 수술 표면 오염 제거(Baima 2022 SR+MA, RCT 16편): 기계적, 화학적, 물리적 프로토콜 중 우월한 것이 없다. 항균 광역동 요법은 확실성이 낮고 단기 이득이 작으며 기계적 제거를 대체하지 못한다(Jervoe-Storm 2024 Cochrane). [확인]
+> - 수술 표면 오염 제거(Baima 2022 SR+MA, RCT 16편): 기계적, 화학적, 물리적 프로토콜 중 우월한 것이 없다. 항균 광역동 요법은 코크란 리뷰에 **임플란트주위염 연구가 0편**이라 이 리뷰로는 효과를 말할 수 없다(Jervoe-Storm 2024; 치주염에서도 확실성 매우 낮음). [확인]
 > - 티타늄 브러시 vs 임플란트플라스티(Park 2025 RCT, n=30, 12개월): PPD 감소는 동등했고(−3.6 vs −3.3 mm), 12개월 MBL은 브러시 0.0 vs 임플란트플라스티 +0.7 mm(p=0.03), 시간은 3분 1초 vs 5분 27초(p=0.006)였으며, 임플란트 상실은 0 vs 2였다. 인접 임플란트의 임플란트주위염이 pocket 폐쇄 실패를 예측했다(p=0.033). [확인]
 > - 완전 vs 부분 임플란트플라스티(Monje 2026, quasi-RCT, 40개): 완전 길이(FLIP)가 MBL 이득이 더 컸다(2.42 vs 1.62 mm, p=0.009). 점막 퇴축도 더 컸다(1.84 vs 1.33 mm, p=0.006). 흡연이 독립적 실패 예측이었고, 저자가 사용한 버의 로열티를 받는 이해충돌이 있어 추정 자료로 본다. [확인]
 > - 실제 진료(Zhou 2026, 후향 406개): 1년 성공률은 OFD 62.5%, 임플란트플라스티 58.3%, 재건 55.4%, 복합 48.3%, 전체 54.7%로 군 간 유의하지 않았다(검정력 27%). 집도의 경험과 수술 전 항생제(OR 3.54)가 프로토콜 선택보다 예측력이 컸다. 다만 항생제 쪽은 단일 후향 코호트 결과이고, 같은 항생제 변수가 임플란트 상실도 예측해(OR 3.13) 적응증 교란 (Confounding by Indication) 가능성이 있다. Ramanauskaite 2026 리뷰는 전신 항생제의 이득을 미결로 본다. 5년에는 성공률이 약 27–42%로 떨어진다. [확인]
@@ -124,7 +124,7 @@ The seven adjuncts (each combined with MD, vs MD alone): laser, photobiomodulati
 - EFP S3 guideline's "cannot recommend a specific decontamination method" position is quantitatively supported by this analysis [확인]
 
 Adjunctive aPDT (antimicrobial photodynamic therapy):
-- Jervoe-Storm 2024 (Cochrane SR): low certainty evidence; modest short-term benefit trend; does not replace mechanical debridement [확인]
+- Jervoe-Storm 2024 (Cochrane SR, 50 RCTs): **included no peri-implantitis study** and one very small mucositis study without 6-month data, so it neither supports nor refutes aPDT here. In periodontitis the evidence was very low certainty with no clinically important benefit. Corrected 2026-12-24 after full-text comparison [확인]
 
 ---
 
