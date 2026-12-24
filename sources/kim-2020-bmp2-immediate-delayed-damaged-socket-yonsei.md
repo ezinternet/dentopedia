@@ -19,19 +19,19 @@ Yonsei University preclinical data on BMP-2 timing in damaged sockets — addres
 
 ## Three-line Summary
 
-Beagle dog RCT comparing immediate vs 2-week delayed BMP-2 injection into damaged extraction sockets found significantly greater new bone area with immediate application (10.8 vs 6.3 mm², p=0.043).
+Beagle dog preclinical study (n=5, split-mouth) comparing immediate vs 2-week delayed BMP-2 application in surgically created buccal-bone-defect extraction sockets (4×9 mm) at mandibular premolars, with CBCP as the graft carrier.
 
-(incomplete)
+Immediate BMP-2 application produced significantly greater new bone area than delayed injection (10.8 ± 7.0 vs 6.3 ± 3.1 mm², p=0.043) at sacrifice 2 weeks after the delayed injection; ridge width was comparable between groups.
 
-(incomplete)
+Delayed BMP-2 offered no histomorphometric advantage despite reduced early inflammation, supporting immediate biologics loading as the preferred protocol for BMP-2 with CBCP in damaged socket ridge preservation.
 
 ## 세줄요약
 
-개 실험에서 손상된 발치와에 BMP-2를 즉시 적용한 군이 2주 지연 적용군보다 신생골 면적이 유의하게 컸음 (10.8 vs 6.3 mm², p=0.043).
+Beagle 5마리 분할구강 연구: 하악 소구치에 협측 골 결손 (4×9 mm)을 인위적으로 조성한 손상 발치와에서 CBCP 담체를 이용한 BMP-2 즉시 적용 vs 2주 지연 적용을 비교.
 
-(incomplete)
+즉시 BMP-2 군이 지연 주사 군보다 신생골 면적 유의 우위 (10.8 ± 7.0 vs 6.3 ± 3.1 mm², p=0.043), 치조제 폭경 차이 없음 (NS).
 
-(incomplete)
+지연 적용은 초기 염증 반응은 줄었지만 조직형태학적 이점이 없었으며, 손상 발치와 치조제보존에서 BMP-2는 즉시 적용이 선호된다.
 
 ## 1. Document Information
 
@@ -42,7 +42,7 @@ Beagle dog RCT comparing immediate vs 2-week delayed BMP-2 injection into damage
 
 ## 2. Key Contributions
 
-- First direct head-to-head comparison of timing of BMP-2 application (immediate vs 2-week delay) in a surgically damaged socket model
+- Direct head-to-head comparison of timing of BMP-2 application (immediate vs 2-week delay) in a surgically damaged socket model
 - Demonstrates that delaying BMP-2 injection does not confer an advantage; immediate application produced superior new bone formation
 - Provides preclinical evidence supporting immediate BMP-2 application in alveolar ridge preservation protocols
 
