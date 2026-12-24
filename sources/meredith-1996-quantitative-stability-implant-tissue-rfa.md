@@ -15,19 +15,19 @@ This is the foundational origin paper that introduced **Resonance Frequency Anal
 
 ## Three-line Summary
 
-Landmark in-vitro + in-vivo method paper that first introduced resonance frequency analysis (RFA) for quantifying implant-tissue interface stability;
+Landmark 1996 method paper (Bristol group) introducing resonance frequency analysis (RFA) to implant dentistry via three linked in-vitro and in-vivo experiments using an aluminium-block model and PMMA polymerisation as a bone-maturation proxy.
 
-a small transducer's resonance frequency correlated strongly (r=0.94, p<0.01) with exposed fixture height and rose with surrounding-material stiffness, founding what later became the ISQ scale.
+Transducer resonance frequency correlated strongly with exposed fixture height (r=0.94, p<0.01) and rose as surrounding-material stiffness increased during PMMA polymerisation; in-vivo measurements correlated well with in-vitro findings.
 
-(incomplete)
+This paper is the conceptual origin of the modern ISQ scale; it reports raw resonance frequency (kHz), not the later normalised ISQ value, and does not set clinical loading thresholds.
 
 ## 세줄요약
 
-공명주파수분석 (Resonance Frequency Analysis, RFA)을 임플란트-조직 계면 안정성 정량화에 처음 도입한 기념비적 in-vitro·in-vivo 방법 논문 — 소형 트랜스듀서의 공명주파수가 노출된 고정체 높이와 강한 상관(r=0.94, p<0.01)을 보였고 주변 재료의 강성(stiffness)이 증가하면 함께 상승했으며, 이것이 훗날 임플란트 안정성 지수 (Implant Stability Quotient, ISQ) 척도의 기원이 되었다.
+1996년 브리스톨 연구팀의 기념비적 방법 논문: 알루미늄 블록 모델과 PMMA 중합을 골성숙 프록시로 활용하는 세 가지 체외·생체내 실험으로 공명주파수분석 (Resonance Frequency Analysis, RFA)을 임플란트 치의학에 최초 도입.
 
-(incomplete)
+트랜스듀서 공명주파수는 노출된 고정체 높이와 강한 상관(r=0.94, p<0.01)을 보이고, PMMA 중합 시 주변 재료 강성 증가에 따라 상승; 생체내 측정값은 체외 결과와 잘 일치.
 
-(incomplete)
+현대 임플란트 안정성 지수 (Implant Stability Quotient, ISQ) 척도의 개념적 기원이며, 원 논문은 정규화되지 않은 주파수(kHz) 단위를 사용하고 임상 부하 임계값을 제시하지 않는다.
 
 ## 1. Document Information
 
@@ -70,7 +70,7 @@ The transducer-on-fixture resonance frequency is the single measured output acro
 
 - Primarily a proof-of-concept method paper — small/early experimental scope; clinical thresholds (e.g. loading cut-offs) are not established here.
 - In-vitro models (aluminium block, PMMA) approximate but do not equal living bone behaviour.
-- The raw resonance frequency (kHz) reported here is not yet the normalised 1–100 ISQ scale; that abstraction came in later work.
+- The raw resonance frequency (kHz) reported here is not yet the normalised ISQ scale; that abstraction came in later work.
 - Available PDF is the abstract page only — detailed methods, full results, and discussion are not extractable.
 
 ## 6. Related Work
