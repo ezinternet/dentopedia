@@ -14,17 +14,17 @@ Comprehensive narrative review of the extracellular matrix of dental plaque — 
 
 ## Three-line Summary
 
-Narrative review comprehensively cataloguing the extracellular matrix of dental plaque — carbohydrates (~20% dry weight, including glucans 2–10%), proteins (~40% dry weight), extracellular DNA (eDNA), and lipids — across supragingival caries and subgingival periodontal disease niches.
+Narrative review comprehensively cataloguing the extracellular matrix of dental plaque — carbohydrates (~20% dry weight, including glucans 2–10%), proteins, extracellular DNA (eDNA), and lipids — across supragingival caries and subgingival periodontal disease niches.
 
-Key matrix components include DNABII structural proteins (anti-DNABII immunotherapy disperses biofilms in vivo), P. gingivalis capsular polysaccharides (reduces phagocytosis but required for F. nucleatum coaggregation), and poly-N-acetyl-D-glucosamine as A. actinomycetemcomitans adhesion mediator; the subgingival matrix is chemically distinct and far less characterized than the sucrose-derived supragingival matrix.
+Key matrix components include DNABII structural proteins (anti-DNABII antibodies were effective against A. actinomycetemcomitans biofilms in vitro and in vivo), P. gingivalis capsular polysaccharides (reduces phagocytosis but required for F. nucleatum coaggregation), and poly-N-acetyl-D-glucosamine as A. actinomycetemcomitans adhesion mediator; the subgingival matrix is chemically distinct and far less characterized than the sucrose-derived supragingival matrix.
 
 The EPS matrix is proposed as an underexploited therapeutic target, with DNABII proteins and glucan-degrading enzymes (mutanase, dextranase) identified as particularly actionable entry points for biofilm disruption strategies.
 
 ## 세줄요약
 
-치태 세포외 기질(Extracellular Polymeric Substance, EPS)의 분자 구성을 총괄한 Narrative review — 탄수화물(~20% 건조중량, 글루칸 2–10%), 단백질(~40%), 세포외 DNA(Extracellular DNA, eDNA), 지질 — 상연골상(우식) 및 치은연하(치주) 생태계별 특성 기술.
+치태 세포외 기질(Extracellular Polymeric Substance, EPS)의 분자 구성을 총괄한 Narrative review — 탄수화물(~20% 건조중량, 글루칸 2–10%), 단백질, 세포외 DNA(Extracellular DNA, eDNA), 지질 — 상연골상(우식) 및 치은연하(치주) 생태계별 특성 기술.
 
-주요 성분: DNABII 구조 단백질(항-DNABII 면역치료가 in vivo biofilm 분산 유도), P. gingivalis 협막 다당류(식균 감소 + F. nucleatum 응집에 필수), poly-N-acetyl-D-glucosamine(A. actinomycetemcomitans 부착 매개); 치은연하 기질은 상연골상 기질보다 훨씬 덜 규명됨.
+주요 성분: DNABII 구조 단백질(항-DNABII 항체가 A. actinomycetemcomitans biofilm에 in vitro·in vivo 효과), P. gingivalis 협막 다당류(식균 감소 + F. nucleatum 응집에 필수), poly-N-acetyl-D-glucosamine(A. actinomycetemcomitans 부착 매개); 치은연하 기질은 상연골상 기질보다 훨씬 덜 규명됨.
 
 EPS 기질을 미개발 치료 표적으로 제안 — DNABII 단백질 및 글루칸 분해 효소(mutanase, dextranase)가 바이오필름 분산 전략의 현실적 진입점.
 
@@ -47,9 +47,9 @@ EPS 기질을 미개발 치료 표적으로 제안 — DNABII 단백질 및 글�
 
 ## 4. Key Results and Benchmarks
 - Carbohydrates constitute ~20% of dry weight of supragingival plaque; water-insoluble fraction ~two-thirds; glucans 2–10%, fructans lower amounts.
-- Plaque contains ~80% water and ~40% dry-weight protein (mostly bacterial and salivary origin).
+- The matrix includes proteins of bacterial and salivary origin.
 - Lipoteichoic acids from S. gordonii associate with extracellular glucan polymers and enhance binding of cells to glucan aggregates.
-- DNABII proteins (integration host factor, IHF) are structural components of subgingival matrix; anti-DNABII immunotherapy disperses biofilms in vivo.
+- DNABII proteins (integration host factor, IHF) are structural components of subgingival matrix; anti-DNABII antibodies were effective against A. actinomycetemcomitans biofilms in vitro and in vivo.
 - Extracellular DNA (eDNA) acts as structural scaffold, is susceptible to DNase disruption, and participates in horizontal gene transfer.
 - Capsule of P. gingivalis reduces immune activation but is required for coaggregation with F. nucleatum and synergistic virulence in murine periodontitis models.
 
