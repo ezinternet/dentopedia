@@ -22,7 +22,7 @@ SR+MA (PRISMA/PROSPERO, 5 RCTs, short ≤6 mm vs standard >6 mm single crowns in
 
 Marginal bone loss did not differ between short and standard implants despite the higher crown-to-implant ratio of short implants (MD 0.00, 95% CI −0.10 to 0.11, p=0.94).
 
-Short single crowns are acceptable posteriorly but carry a time-dependent survival penalty — the non-splinted scenario removes the architectural support that multi-unit bridges provide to short implants.
+The authors advise using non-splinted crowns on short implants with caution in the posterior region because long-term survival was lower.
 
 ## 세줄요약
 
@@ -30,7 +30,7 @@ SR+MA(PRISMA/PROSPERO, 5 RCT, short ≤6 mm vs standard >6 mm, 구치부 단일 
 
 높은 크라운-임플란트 비율(Crown-to-Implant ratio)에도 불구하고 변연골소실(MBL)은 두 군 간 차이 없었다(MD 0.00, p=0.94).
 
-구치부 단일 크라운으로서 short implant는 허용되나 시간이 지남에 따라 생존 차이가 나타나며, 스플린트 없는 단독 설계는 다수 연결 보철이 제공하는 구조적 지지를 결여한다.
+저자들은 장기 생존율이 낮으므로 구치부 short implant의 비연결 단일 크라운은 신중히 사용하라고 권고.
 
 ## Summary
 
