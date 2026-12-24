@@ -19,19 +19,19 @@ tags: [nccl, treatment-decision, adhesive-restoration, maintenance, abstract-onl
 
 ## Three-line Summary
 
-KU Leuven narrative clinical review (Int J Esthet Dent 2020; abstract-only ingest) framing NCCL management as a structured when/why/how decision requiring an etiologic checklist before any intervention is considered.
+Narrative clinical review (abstract only) on when, why and how to treat noncarious cervical lesions (NCCLs), which it treats as multifactorial and recommends diagnosing with a checklist.
 
-The intervention threshold is lesion progression, pulp vitality risk, hypersensitivity, or esthetic demand; adhesive composite restoration is the last option (sometimes combined with root coverage); yearly maintenance with margin repolishing prolongs restoration lifespan.
+Monitoring or intervention depends on lesion progression and on threat to vitality, function and esthetics; an adhesive restoration is the last option, sometimes combined with root coverage surgery.
 
-Composite type does not significantly affect clinical NCCL restoration outcome — adhesive system selection and correct operative technique are the determinants; this claim is later operationalized by the same group in a 3-year RCT (Peumans 2023).
+Clinical performance depends mainly on the adhesive system and correct technique, not on composite type; yearly maintenance with margin repolishing can lengthen restoration life.
 
 ## 세줄요약
 
-KU루벤 narrative 임상 review(Int J Esthet Dent 2020; 초록 기반): NCCL 관리를 when/why/how 구조적 의사결정으로 제시 — 중재 전 에티올로지 체크리스트 필수.
+비우식성 치경부 병소(Noncarious Cervical Lesion, NCCL)를 언제·왜·어떻게 치료할지 다룬 서술적 임상 고찰(초록 기반)로, 병인을 다인자성으로 보고 점검표를 이용한 진단을 권한다.
 
-중재 기준: 병변 진행·치수 위험·과민증·심미 요구; 접착 수복은 마지막 선택지(치은퇴축 공존 시 피개수술 병행 가능); 연 1회 변연 연마 유지관리가 수복 수명 연장.
+관찰할지 개입할지는 병소의 진행과 치수 생활력·기능·심미에 대한 위협으로 정한다; 접착 수복은 마지막 선택지이며 필요하면 치근피개술과 병행한다.
 
-수복 성공에 composite 종류 차이는 미미 — 접착제 선택과 정확한 술식이 결정 인자; 이 주장은 동 저자군의 3년 RCT(Peumans 2023)로 후속 검증됨.
+임상 성적은 복합레진 종류보다 접착 시스템과 정확한 술식에 좌우되며, 매년 유지관리와 변연 재연마가 수복물 수명을 늘릴 수 있다.
 
 ## Summary
 This widely cited KU Leuven review addresses the practical decision of when, why, and how to treat NCCLs. It reiterates that NCCLs are multifactorial (biocorrosion, abrasion, possible abfraction) and that diagnosis requires a structured etiologic checklist. The decision to intervene rather than monitor should rest on lesion progression and the degree to which the lesion compromises tooth vitality, function, and esthetics. Adhesive restoration is presented as the last treatment option, sometimes combined with a root-coverage surgical procedure. The review argues that while composite resins are generally indicated for their esthetics and performance, the type of composite does not significantly affect clinical outcome — the adhesive system and correct operative technique do — and that yearly maintenance with margin repolishing prolongs restoration lifespan. This entry is abstract-derived; the full text (Int J Esthet Dent 2020;15(1):16-42) sits behind a Quintessence paywall.
