@@ -26,11 +26,11 @@ Operator risk is not increased when manufacturer instructions are followed, prov
 
 ## 세줄요약
 
-줄1: Aribex NOMAD Pro 2 휴대용 구내 X-ray 팬텀 선량 측정 in-vitro 연구 (RANDO 두부 팬텀, 4000회 모의노출) — 술자 측 산란선 노출 정량화.
+Aribex NOMAD Pro 2 휴대용 구내 X-ray 팬텀 선량 측정 in-vitro 연구 (RANDO 두부 팬텀, 4000회 모의노출) — 술자 측 산란선 노출 정량화.
 
-줄2: 초점 수직면 뒤쪽(술자 위치)에서 산란선 미검출; 관리구역 최대 42 cm, 평균 16.7 cm로 유럽·국제 기준보다 유의하게 작음.
+초점 수직면 뒤쪽(술자 위치)에서 산란선 미검출; 관리구역 최대 42 cm, 평균 16.7 cm로 유럽·국제 기준보다 유의하게 작음.
 
-줄3: 제조사 지침 준수 시 술자 방사선 위험 증가 없음 — 휴대형 구내 X-ray 장비의 직업 방사선 안전성 근거 제공. (초록만 — 전문 미확보)
+제조사 지침 준수 시 술자 방사선 위험 증가 없음 — 휴대형 구내 X-ray 장비의 직업 방사선 안전성 근거 제공. (초록만 — 전문 미확보)
 
 ## Summary
 
