@@ -26,7 +26,7 @@ RCT (n=30 immediate 3.75×13 mm tapered implants, anterior maxilla; 16 conventio
 
 Undersized drilling did not significantly improve primary stability: insertion torque was slightly higher in the UD group (41.36 vs 38.44 Ncm, p=0.654, NS), but RFA/ISQ was consistently higher in the conventional group at all timepoints with no significant between-group ISQ difference.
 
-The IT–ISQ dissociation (higher torque but lower ISQ in UD) likely reflects bone compression/micro-damage from higher torque causing greater early remodeling; mean ISQ never reached 70, supporting occlusal loading delay to ~12 weeks.
+The IT–ISQ dissociation (higher torque but lower ISQ in UD) may reflect bone compression from higher torque causing more early remodeling (authors' hypothesis); mean ISQ never reached 70, and the authors advise occlusal loading only after 12 weeks.
 
 ## 세줄요약
 
@@ -34,7 +34,7 @@ RCT (즉시식립 테이퍼드 임플란트 n=30, 상악 전치부; 통상 드�
 
 축경 드릴링은 1차 안정성을 유의하게 개선하지 못함: 삽입 토크 UD군에서 약간 높았으나(41.36 vs 38.44 Ncm, p=0.654, 비유의), RFA/ISQ는 모든 시점에서 통상군이 더 높고 군간 차이 비유의.
 
-토크-ISQ 해리(UD에서 토크↑·ISQ↓)는 높은 토크에 의한 골 압박·micro-damage 후 조기 개조로 설명 가능; 평균 ISQ 70 미달 — 12주 이후 교합 부하 권장.
+토크-ISQ 해리(UD에서 토크↑·ISQ↓)는 높은 토크에 의한 골 압박·조기 개조로 설명하는 것이 저자 가설; 평균 ISQ 70 미달 — 12주 이후 교합 부하 권장.
 
 ## Summary
 
@@ -44,9 +44,9 @@ The classically expected IT increase with undersizing appeared but was not signi
 
 ## Key Contributions
 
-- First RCT on undersized drilling for **immediate** implant primary stability (prior data were bench/animal/cadaver and a 3-implant case series).
+- RCT on undersized drilling for **immediate** implant primary stability (prior data were bench/animal/cadaver and a 3-implant case series).
 - Demonstrates a clear IT–RFA dissociation: undersizing nudged IT up but RFA stability favored conventional drilling at all timepoints.
-- Practical message: undersized drilling is likely unnecessary for immediate anterior-maxillary implants when adequate bone is present; and because mean ISQ never reached 70, occlusal loading should wait ~12 weeks.
+- Practical message: undersized drilling is likely unnecessary for immediate anterior-maxillary implants when adequate bone is present; and because mean ISQ never reached 70, the authors advise occlusal loading only after 12 weeks.
 
 ## Methodology
 
@@ -67,7 +67,7 @@ The classically expected IT increase with undersizing appeared but was not signi
 - **Insertion torque**: overall median 35, mean 39.80 ± 7.14 Ncm (range 17–75). UD 41.36 ± 18.86 vs CD 38.44 ± 15.99 Ncm — **not significant (p=0.654)**.
 - **ISQ**: range 50.0–79.5; insertion mean 64.83 ± 6.63. **CD higher than UD at every timepoint** (insertion CD 65.50 ± 6.03 vs UD 64.07 ± 7.41); no significant between-group difference.
 - **Trajectory**: repeated-measures ANOVA — progressive, similar ISQ increase in both groups; overall 12-week mean 68.10 ± 6.21 (still lower in UD). Mean ISQ never reached 70.
-- **Conclusion**: undersized drilling does not significantly improve immediate maxillary implant stability during osseointegration; loading should wait ~12 weeks.
+- **Conclusion**: undersized drilling does not significantly improve immediate maxillary implant stability during osseointegration; the authors advise loading after 12 weeks.
 
 ## Related Papers
 
