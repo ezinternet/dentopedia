@@ -19,19 +19,19 @@ text_filename: singh-2026-rotary-reciprocating-kinematics-postoperative-pain-ret
 
 ## Three-line Summary
 
-Systematic review (PRISMA 2020;
+Systematic review (PRISMA 2020, PROSPERO-registered; 5 RCTs, n=554) specifically comparing rotary vs reciprocating NiTi kinematics for postoperative pain after nonsurgical endodontic retreatment focused on the retreatment context.
 
-qualitative synthesis, no MA) of 5 RCTs (n=554) finding rotary and reciprocating NiTi systems produce comparable postoperative pain after nonsurgical endodontic retreatment;
+Most trials found no significant difference, but one reported higher early postoperative pain with reciprocation; pain was mild, highest within 24 hours and minimal by 7–14 days, with no significant difference in analgesic consumption.
 
-pain is mild, peaks at 24 h, and declines over time without consistent dependence on kinematics.
+GRADE certainty is low to very low, and instrument selection should be driven by canal anatomy and operator familiarity rather than expected pain differences.
 
 ## 세줄요약
 
-RCT 5편(n=554)을 정성종합한 체계적 문헌고찰: 비외과적 재근관치료에서 회전(rotary)·왕복(reciprocating) NiTi 시스템 간 술후통 차이는 대체로 없고, 통증은 경미하며 24시간에 최고였다가 시간이 지나며 감소 — kinematics에 일관되게 의존하지 않음.
+PRISMA 2020 준수, PROSPERO 등록 체계적 문헌고찰(RCT 5편, n=554): 비외과적 재근관치료(non-surgical endodontic retreatment)에서 회전(Rotary)·왕복(Reciprocating) NiTi 기구 운동형식과 술후통 비교를 전담으로 다룬 SR.
 
-(incomplete)
+대부분의 연구는 유의차 없으나 1편은 왕복 방식의 초기 술후통이 유의하게 높았음; 통증은 경미하고 24시간 내 최고, 7–14일이면 미미한 수준으로 감소, 진통제 소비량도 동등.
 
-(incomplete)
+GRADE 근거 수준 낮음–매우 낮음이며, 기구 선택은 기대 통증 차이보다 근관 해부 및 술자 숙련도 기준으로 결정해야 한다.
 
 ## 1. Document Information
 
