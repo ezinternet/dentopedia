@@ -15,19 +15,19 @@ Head-to-head histomorphometric comparison of xenograft alone vs xenograft+A-PRF 
 
 ## Three-line Summary
 
-Split-mouth prospective RCT (n=30 patients, 60 sinuses, 9-month follow-up): A-PRF+DBBM vs DBBM alone — A-PRF significantly increased new bone formation (42.8% vs 31.2%, p=0.001) and reduced residual graft (28.4% vs 41.6%, p=0.001) with 100% implant survival in both groups.
+Split-mouth prospective RCT (n=30, 60 sinuses) comparing DBBM with A-PRF membranes plus liquid i-PRF versus DBBM alone in lateral window sinus augmentation (residual bone height ≤4 mm) with 9-month histomorphometric biopsy.
 
-(incomplete)
+A-PRF+DBBM significantly increased new bone formation (42.8% vs 31.2%, p=0.001) and reduced residual graft material (28.4% vs 41.6%, p=0.001); implant survival was 100% in both groups.
 
-(incomplete)
+The authors advise A-PRF (printed as 2700 rpm, 12 min) as an adjunct to DBBM; this is one split-mouth trial without implant data beyond 9 months.
 
 ## 세줄요약
 
-분할구강 전향 RCT (30명 60개 동공, 9개월): A-PRF+DBBM이 DBBM 단독 대비 신생골 유의하게 증가(42.8 vs 31.2%, p=0.001), 잔류이식재 유의하게 감소(28.4 vs 41.6%, p=0.001), 양군 임플란트 생존율 100%.
+분할구강 전향 RCT (30명, 60동공): 측방창 상악동거상술에서 잔류치조골 ≤4 mm 환자에 A-PRF+DBBM vs DBBM 단독을 비교하고 9개월 조직형태계측 생검으로 평가.
 
-(incomplete)
+A-PRF+DBBM군은 신생골 유의 증가(42.8 vs 31.2%, p=0.001), 잔류이식재 유의 감소(28.4 vs 41.6%, p=0.001); 양군 임플란트 생존율 100%.
 
-(incomplete)
+저자들은 A-PRF(논문 표기 2700 rpm, 12분)를 DBBM 보조제로 권하지만, split-mouth 시험 1편이며 9개월 이후 임플란트 자료는 없다.
 
 ## 1. Document Information
 
@@ -106,7 +106,7 @@ Split-mouth prospective RCT (n=30 patients, 60 sinuses, 9-month follow-up): A-PR
 
 ## 7. Glossary
 
-- **A-PRF**: Advanced PRF — Choukroun low-speed protocol (2700 rpm, 12 min); increased growth factor content vs classical PRF
+- **A-PRF**: Advanced PRF — Choukroun protocol (2700 rpm, 12 min); increased growth factor content vs classical PRF
 - **i-PRF**: Injectable PRF — liquid form (700 rpm, 3 min); mixed with particulate graft
 - **DBBM**: Deproteinized bovine bone mineral (Bio-Oss); osteoconductive xenograft
 - **HU**: Hounsfield units — CT bone density measure
