@@ -36,7 +36,7 @@ source_papers:
 > - **코르티코스테로이드+NSAID 병용**: 코르티코스테로이드 단독 대비 통증·개구제한·부종 모두 추가 이점 (Buyukkurt 2006)
 > - **안전성**: 단회 주위수술기 투여 → 감염 위험 증가 없음 (RR 1.004, Dan 2010); 악교정수술(Orthognathic Surgery) 고용량 반복은 무혈성 골괴사·부신억제 위험 다름
 > - **부신위기 프로토콜**: 장기 스테로이드 복용환자는 큰 처치 전 스테로이드 보충 여부를 담당 내과와 결정 (Satpathi 2024는 용량을 제시하지 않으며, 위키에 보충 용량을 뒷받침하는 논문이 없음)
-> - **[2026-12-23 보강] 저용량 근주와 사랑니 밖의 근거**: 술전 덱사메타손 4 mg 근주(split-mouth RCT, 60명; Tamgadge 2025)는 통증(2일 1.2 vs 2.3)·개구량(3.5 vs 2.7 cm)·부종을 함께 개선. 치주수술(SR+MA 6 RCT, 262명; Abusamak 2025)은 0–6시간 NSAID, 48시간 스테로이드가 앞서나 차이는 임상적 최소 차이 미만. 비가역적 치수염에서는 경구 덱사메타손 4 mg이 하치조신경 마취 성공률을 3.6%→39.3%로 올림(디클로페낙 21.4%, 두 약 간 차이 없음; Rodrigues 2024).
+> - **[2026-12-23 보강] 저용량 근주와 사랑니 밖의 근거**: 술전 덱사메타손 4 mg 근주(split-mouth 비무작위 위약대조, 60명; Tamgadge 2025)는 통증(2일 1.2 vs 2.3)·개구량(3.5 vs 2.7 cm)·부종을 함께 개선. 치주수술(SR+MA 6 RCT, 262명; Abusamak 2025)은 0–6시간 NSAID, 48시간 스테로이드가 앞서나 차이는 임상적 최소 차이 미만. 비가역적 치수염에서는 경구 덱사메타손 4 mg이 하치조신경 마취 성공률을 3.6%→39.3%로 올림(디클로페낙 21.4%, 두 약 간 차이 없음; Rodrigues 2024).
 
 ## Three-line Summary
 
@@ -140,7 +140,7 @@ Canellas 2022 NMA — 5종 약물을 직접 비교한 유일한 network analysis
 
 | Paper | Design | Setting | Result |
 |---|---|---|---|
-| [[drug/analgesics/tamgadge-2025-preoperative-dexamethasone-third-molar-pain-swelling-trismus]] | split-mouth RCT, single-blind, 60 patients | third molar, preoperative dexamethasone 4 mg IM vs placebo | VAS day 2 1.2 vs 2.3 and day 7 0.4 vs 1.6 (p<0.001); mouth opening 3.5 vs 2.7 cm (p<0.001); day-7 swelling 2.1 vs 2.8 cm (p=0.04) |
+| [[drug/analgesics/tamgadge-2025-preoperative-dexamethasone-third-molar-pain-swelling-trismus]] | split-mouth, sides not randomised, single-blind, 60 patients | third molar, preoperative dexamethasone 4 mg IM vs placebo | VAS day 2 1.2 vs 2.3 and day 7 0.4 vs 1.6 (p<0.001); mouth opening 3.5 vs 2.7 cm (p<0.001); day-7 swelling 2.1 vs 2.8 cm (p=0.04) |
 | [[drug/analgesics/abusamak-2025-perioperative-anti-inflammatory-periodontal-surgery-sr-ma]] | SR+MA, 6 RCTs, n=262 | periodontal surgery, steroid vs NSAID | NSAID better at 0–6 h, steroid better at 48 h (MD −0.23); swelling and rescue analgesia comparable; differences likely below the clinically important threshold |
 | [[drug/analgesics/yavari-2019-submucosal-corticosteroids-postoperative-pain-rct]] | RCT, n=197 | single-visit root canal treatment, submucosal dexamethasone or betamethasone vs placebo | both reduce postoperative pain; dexamethasone stronger in the first 24 h, betamethasone lasting to 72 h and 7 days |
 | [[drug/analgesics/rodrigues-2024-preemptive-dexamethasone-diclofenac-endodontic-rct]] | RCT | irreversible pulpitis, oral premedication 60 min before nerve block | block success 39.3% (dexamethasone 4 mg), 21.4% (diclofenac 50 mg), 3.6% (placebo), p<.001; no significant difference between the two drugs |
