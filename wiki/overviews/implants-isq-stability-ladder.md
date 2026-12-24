@@ -262,7 +262,7 @@ ISQ와 삽입토크(IT)는 보완 지표(상관 r=0.44, I²>90%, Tisci 2026 SR+M
 - [[implants/isq/balshi-2005-rfa-immediately-loaded-maxillary-mandibular]] — prospective (51명, 344 Brånemark, 90d): ISQ 70.4→66.4(30d 딥)→68.8(90d 회복); 상악·연질골에서 ISQ가 더 낮음; 생존율 98.5% — 첫 2개월간 건드리지 않는 치유를 제안한 근거.
 
 **직경·위치가 ISQ에 미치는 영향**
-- [[implants/isq/kim-2013-implant-stability-retrospective-rfa-isq]] — retrospective (90 Osstem, 72명): ø5mm > ø4mm +5 ISQ, 하악 > 상악 +5 ISQ (p<0.05); 길이(10–13mm) 유의 영향 없음; 전 군 ISQ ≥65 달성 → 직경과 악궁 위치가 길이보다 ISQ에 더 크게 작용.
+- [[implants/isq/kim-2013-implant-stability-retrospective-rfa-isq]] — retrospective (90 Osstem, 72명): ø5mm > ø4mm +5 ISQ, 하악 > 상악 +5 ISQ (p<0.05); 길이(10–13mm) 유의 영향 없음; 대부분 ISQ ≥65 → 직경과 악궁 위치가 길이보다 ISQ에 더 크게 작용.
 
 **SmartPeg 재사용·소독 신뢰성**
 - [[implants/isq/won-2008-smartpeg-sterilization-rfa-implant-stability]] — in vitro (Dankook 2008): 400회 측정·탈부착 + 6종 소독법 후 ISQ 무변화; 자성 소실 임계 150°C — 임상 오토클레이브(132°C/15min) 완전 안전; 제조사 1회 사용 권고는 보수적임을 최초로 실증.
