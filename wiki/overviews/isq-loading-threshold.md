@@ -321,7 +321,7 @@ Papers that cite this overview but were not yet covered above.
 ## Related Papers (added 2026-06-18)
 
 - [[implants/isq/balshi-2005-rfa-immediately-loaded-maxillary-mandibular]] — prospective (51명, 344 Brånemark, 즉시부하 90d): ISQ 70.4→66.4(30d 딥)→68.8(90d 회복); 상악·연질골에서 ISQ가 더 낮음; 생존율 98.5% — 즉시부하 안정성 딥의 대규모 전향적 문서화.
-- [[implants/isq/kim-2013-implant-stability-retrospective-rfa-isq]] — retrospective (90 Osstem, 72명): ø5mm > ø4mm +5 ISQ (p<0.05), 하악 > 상악 +5 ISQ (p<0.05), 길이 10–13mm 유의 영향 없음; 전 군 ISQ ≥65 달성 → 직경·악궁 위치가 길이보다 ISQ 결정에 더 크게 작용.
+- [[implants/isq/kim-2013-implant-stability-retrospective-rfa-isq]] — retrospective (90 Osstem, 72명): ø5mm > ø4mm +5 ISQ (p<0.05), 하악 > 상악 +5 ISQ (p<0.05), 길이 10–13mm 유의 영향 없음; 대부분 ISQ ≥65 → 직경·악궁 위치가 길이보다 ISQ 결정에 더 크게 작용.
 
 ### 신규 추가 (2026-06-26)
 
