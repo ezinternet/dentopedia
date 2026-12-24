@@ -28,7 +28,7 @@ Interventional RCT (n=30, Class I four-premolar-extraction orthodontic cases, 15
 
 CR-guided adjustment produced no statistically significant difference vs no-adjustment control in T-Scan III contact intensity or number at 1 or 6 months (all P>0.05); only a non-significant trend toward improved posterior force distribution was observed.
 
-Routine post-orthodontic occlusal adjustment does not measurably improve recorded occlusion within 6 months in acceptable Class I extraction cases, as ongoing physiologic tooth settling washes out any early effect.
+Routine post-orthodontic occlusal adjustment does not measurably improve recorded occlusion within 6 months in acceptable Class I extraction cases, possibly because physiologic tooth settling masks an early effect [inference].
 
 ## 세줄요약
 
@@ -36,7 +36,7 @@ Routine post-orthodontic occlusal adjustment does not measurably improve recorde
 
 교합조정군과 비조정 대조군 간 T-Scan III 교합접촉 강도·개수 차이는 1·6개월 모두 통계적으로 유의하지 않았으며(전부 P>0.05), 후방 힘 분포 개선의 비유의 경향만 관찰됐다.
 
-교합조정의 초기 효과가 계속되는 생리적 치아 이동으로 6개월 내 소거되므로, 이미 양호한 Class I 발치 케이스에서의 정기적 교합조정은 근거가 약하다.
+생리적 치아 정착이 초기 효과를 가렸을 수 있으며 [추론], 이미 양호한 Class I 발치 케이스에서의 정기적 교합조정은 근거가 약하다.
 
 ## Summary
 
