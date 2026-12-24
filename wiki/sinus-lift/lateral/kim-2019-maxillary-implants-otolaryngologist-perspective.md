@@ -21,7 +21,7 @@ Narrative review from Korean ENT specialists (Seoul St. Mary's Hospital, 2019) s
 
 Post-implant sinusitis develops in ~5% of cases; incidental CT findings include mucosal thickening (23.7–28.2%), cysts/polyps (8.9–19.4%), and sinusitis (3.6–6.5%); natural ostium patency is the critical determinant — not merely mucosal thickness.
 
-Lesions <1/3–1/2 of sinus height not adjacent to the ostium are compatible with implant placement; larger lesions or ostium-blocking pathology require FESS before augmentation.
+Lesions <1/3–1/2 of sinus height away from the ostium are treated as compatible with implant placement (the authors say clinical evidence for this rule is limited); larger lesions or ostium-blocking pathology require FESS before augmentation.
 
 ## 세줄요약
 
@@ -29,7 +29,7 @@ Lesions <1/3–1/2 of sinus height not adjacent to the ostium are compatible wit
 
 술후 부비동염 발생률 ~5%; CT 우연 발견: 점막비후 23.7–28.2%, 낭종·용종 8.9–19.4%, 부비동염 3.6–6.5%; 자연공 폐쇄 여부가 막 두께보다 중요.
 
-상악동 높이 1/3–1/2 미만이고 자연공에서 멀리 위치한 병소는 임플란트 가능; 더 큰 병소나 자연공 폐쇄 유발 병리는 기능적 내시경 부비동 수술 (Functional Endoscopic Sinus Surgery, FESS) 선시행 후 임플란트 고려.
+상악동 높이 1/3–1/2 미만이고 자연공에서 멀리 위치한 병소는 임플란트 가능(저자들도 이 기준의 임상 근거는 적다고 밝힘); 더 큰 병소나 자연공 폐쇄 유발 병리는 기능적 내시경 부비동 수술 (Functional Endoscopic Sinus Surgery, FESS) 선시행 후 임플란트 고려.
 
 ## Summary
 
