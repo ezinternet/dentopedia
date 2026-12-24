@@ -17,7 +17,7 @@ tags: []
 
 Systematic review (PubMed + manual search, English literature 1990–2015) classifying GBR flap designs by required advancement — minor (<3 mm), moderate (3–6 mm), major (≥7 mm) — and mapping incision, release, and suturing techniques to each stratum under the PASS principle.
 
-Periosteal releasing incision contributes the largest single advancement gain (+5.5 mm); membrane exposure (GBR complication rate 6.95–13.1%) reduces bone gain ~6-fold at exposed vs non-exposed sites, and ePTFE exposure drops regeneration from 96.6% to 46.5%.
+In one cited study, cumulative advancement from baseline was 1.1 and 1.9 mm with vertical incisions and 5.5 mm after periosteal release; membrane exposure (GBR complication rate 6.95–13.1%) and a cited meta-analysis of only two studies found 6 times more bone gain at non-exposed sites, and ePTFE exposure drops regeneration from 96.6% to 46.5%.
 
 This review provides the decision framework for selecting flap-advancement technique by required advancement stratum; no meta-analysis was performed given study design heterogeneity.
 
@@ -25,7 +25,7 @@ This review provides the decision framework for selecting flap-advancement techn
 
 1990–2015 영어 문헌을 PubMed+수기 검색해 GBR 피판 디자인을 필요 전진량(소: <3mm, 중: 3–6mm, 대: ≥7mm)으로 분류하고 PASS 원칙에 따라 절개·이완·봉합 기법을 정리한 체계적 문헌고찰.
 
-골막이완절개가 단일 기법 중 전진량 기여가 가장 크고(+5.5mm), 막 노출은 GBR 합병증 6.95–13.1%이며 노출 부위에서 골재생이 ~6배 감소함.
+인용 연구 1편의 누적 전진량은 수직절개 1.1·1.9mm, 골막이완절개까지 5.5mm; 막 노출은 GBR 합병증 6.95–13.1%이며 2편뿐인 메타분석에서 비노출 부위의 골증대가 6배였음.
 
 이 리뷰는 필요 전진량에 따른 피판 기법 선택의 의사결정 프레임워크를 제공하며, 연구 설계 이질성으로 메타분석은 수행하지 않음.
 
@@ -36,7 +36,7 @@ This systematic/comprehensive review provides the organizing framework for the w
 ## Key Contributions
 
 - A practical decision framework: choose flap-advancement technique by required advancement stratum.
-- Quantified advancement contributions (per Park et al.): first vertical incision +1.1 mm, second +1.9 mm, periosteal releasing incision +5.5 mm from baseline.
+- Quantified advancement contributions (per Park et al.): first vertical incision +1.1 mm, second +1.9 mm, periosteal releasing incision 5.5 mm cumulative from baseline.
 - Consolidates the PASS principle and the exposure-vs-regeneration relationship as the rationale for tension-free closure.
 
 ## Methodology
