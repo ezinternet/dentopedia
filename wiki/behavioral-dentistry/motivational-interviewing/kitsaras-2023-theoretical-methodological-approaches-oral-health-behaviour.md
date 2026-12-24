@@ -24,14 +24,14 @@ Narrative review (abstract-only; Community Dent Oral Epidemiol 2023) mapping the
 
 COM-B (Capability, Opportunity, Motivation → Behaviour) and the Behaviour Change Wheel are identified as leading overarching frameworks, but theory proliferation is itself a hazard; co-design with users and stakeholders from the outset is a defining feature of effective interventions.
 
-Motivational interviewing is positioned as one technique within this wider, theory-driven design space — its mixed efficacy across studies reflects imprecise theory selection and delivery-channel mismatch rather than inherent ineffectiveness.
+Technology-based approaches are a major delivery vehicle, and careful selection of user-inclusive, adaptable approaches is advised; the abstract does not evaluate any single technique.
 
 ## 세줄요약
 서술적 리뷰(초록 기반; Community Dent Oral Epidemiol 2023) — 구강보건 행동변화 중재의 이론 선택(설계)·개발·전달 세 결정 단계를 조망하는 개념적 지도.
 
 COM-B 모델(역량·기회·동기→행동)과 행동변화 휠(Behaviour Change Wheel, BCW)이 선도 이론·틀로 제시되나, 이론 과잉 자체가 위험이며 사용자·이해관계자와의 공동설계(Co-design)가 중재 성공의 핵심 조건.
 
-동기면담(Motivational Interviewing, MI)은 이 넓은 이론 기반 설계 공간 안의 한 기법 — 연구마다 효과가 엇갈리는 것은 MI 자체의 실패가 아닌 이론 선택·전달 채널 불일치에서 기인.
+기술 기반 접근이 주요 전달 수단이며, 사용자 참여형의 적응 가능한 접근을 신중히 고를 것을 권고 — 초록은 개별 기법의 효과를 평가하지 않음.
 
 ## Summary
 
@@ -48,7 +48,7 @@ The clinical/research takeaway: with multiple options at each stage, careful, us
 - Names **COM-B** and the **Behaviour Change Wheel** as the leading overarching theory and framework, while warning that theory proliferation is itself a hazard.
 - Establishes **co-design with users and stakeholders from the outset** as a core requirement, not an optional extra.
 - Flags **technology** as a major delivery channel for the field going forward.
-- Frames specific techniques such as motivational interviewing as elements *selected within* a wider, theory-driven design space — useful context for interpreting why MI's measured efficacy is mixed across studies.
+- [inference] Specific techniques such as motivational interviewing (not mentioned in the abstract) can be read as elements selected within a wider, theory-driven design space.
 
 ## Methodology
 - Narrative review / conceptual perspective (confidence: narrative-review); no systematic search protocol reported in the abstract.
@@ -56,8 +56,8 @@ The clinical/research takeaway: with multiple options at each stage, careful, us
 
 ## Results
 - No quantitative effect sizes (conceptual review; abstract-only — full text not retrieved).
-- Bottom line: appropriate intervention design depends on deliberate, fit-checked theory selection (COM-B / Behaviour Change Wheel), early co-design with stakeholders, and a considered delivery channel (increasingly technology). MI is positioned as one technique among many within this space.
+- Bottom line: appropriate intervention design depends on deliberate, fit-checked theory selection (COM-B / Behaviour Change Wheel), early co-design with stakeholders, and a considered delivery channel (increasingly technology). [inference] The wiki reads MI as one technique among many within this space.
 
 ## Related Papers
 - [[behavioral-dentistry/motivational-interviewing/kay-2016-motivational-interviewing-general-dental-practice]] — extends (theory frame): this review supplies the COM-B / Behaviour Change Wheel scaffold above the concrete MI technique Kay describes.
-- [[behavioral-dentistry/motivational-interviewing/cartes-velasquez-2024-motivational-interviewing-preventing-oral-morbidities]] — related: the mixed MI efficacy in this SR+MA exemplifies the "varying results" of theory-borrowing the review highlights.
+- [[behavioral-dentistry/motivational-interviewing/cartes-velasquez-2024-motivational-interviewing-preventing-oral-morbidities]] — related [inference]: the mixed MI efficacy in this SR+MA may exemplify the "varying results" of theory-borrowing the review highlights.
