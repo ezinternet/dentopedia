@@ -15,19 +15,19 @@ CAD-CAM 기반 총의치(디지털 제작) 비교 근거가 wiki에 없어 공�
 
 ## Three-line Summary
 
-SR+MA (73 studies) comparing CAD-CAM (milled/3D-printed) vs conventional complete dentures: milled CDs showed superior flexural strength, surface roughness, and toughness;
+SR+MA of 73 studies (PubMed/Embase/CENTRAL, final search March 2021; kappa 0.897–1.000) comparing milled CAD-CAM, 3D-printed CAD-CAM, and conventionally fabricated complete dentures across mechanical, surface, fit, retention, time-cost, and patient-reported outcomes.
 
-CAD-CAM CDs had better retention and lower chairside time/cost.
+Milled CDs outperformed both conventional and 3D-printed on flexural strength and toughness (p<0.0001), with higher flexural modulus than 3D-printed (p<0.0001) and higher yield strength than injection-molded (p=0.004) and 3D-printed (p=0.001) dentures; 3D-printed CDs showed superior trueness of fit over conventional (p=0.039) but inferior esthetics; CAD-CAM overall showed better retention (p=0.015), less chairside time (p=0.037), and lower cost (p<0.0001).
 
-(incomplete)
+CAD-CAM complete dentures are not inferior to conventional dentures in OHRQoL/satisfaction, and the authors note the digital record can help older adults with limited access to care; choosing milling for mechanical demands and printing for cost or availability is our suggestion [inference].
 
 ## 세줄요약
 
-SR+MA (73개 연구): 밀링 CAD-CAM 총의치는 굴곡강도·표면조도·인성에서 우수하고, CAD-CAM 총의치 전반이 기존 방식보다 유지력이 높으며 의자 시간과 비용이 적게 든다.
+73편 SR+MA (최종 검색 2021년 3월) — 밀링·3D프린팅 CAD-CAM과 기존 총의치를 기계적 특성·표면·적합도·유지력·시간비용·환자보고결과 전 영역에서 비교.
 
-(incomplete)
+밀링 CAD-CAM이 굴곡강도·인성이 우수(p<0.0001), 굴곡탄성계수는 3D프린팅보다(p<0.0001), 항복강도는 사출성형(p=0.004)·3D프린팅(p=0.001)보다 높음; 3D프린팅은 적합도 우수(p=0.039), 심미성 열등; CAD-CAM 전반은 유지력(p=0.015)·의자시간(p=0.037)·비용(p<0.0001)에서 유리.
 
-(incomplete)
+OHRQoL·만족도는 기존과 동등; 디지털 기록 보존은 노인 환자 재내원 제한 시 임상적 장점. 기계적 요구가 높으면 밀링, 비용·가용성 기준이면 3D프린팅이라는 선택은 해석 [추론].
 
 ## 1. Document Information
 
