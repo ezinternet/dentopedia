@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SEM in vitro study (3 groups, n=20) comparing NovaMin (calcium sodium phosphosilicate) and Gluma against control for dentinal tubule occlusion after a single application.
+SEM in vitro study (3 groups, n=20 each: NovaMin, Gluma, untreated control) examining dentinal tubule occlusion after single application on acid-etched human premolar dentin discs.
 
-(incomplete)
+Both NovaMin (calcium sodium phosphosilicate) and Gluma increased tubule occlusion versus control, NovaMin leaving more completely occluded and Gluma more partially occluded tubules, with NovaMin depositing a surface mineral layer and Gluma producing intratubular protein precipitation via distinct mechanisms.
 
-(incomplete)
+Both agents provide morphologically confirmed tubule occlusion after a single application, supporting their clinical use for DH; the study does not assess durability or clinical pain outcomes.
 
 ## 세줄요약
 
-SEM in vitro(3군·각 20): 단회 도포 후 NovaMin(칼슘 소듐 포스포실리케이트)과 Gluma의 상아세관 폐쇄율을 대조군과 비교한 기초 연구.
+SEM in vitro(3군·각 n=20): 산 처리된 인간 소구치 상아질 디스크에 NovaMin·Gluma 단회 도포 후 상아세관 폐쇄 비교.
 
-(incomplete)
+두 제제 모두 대조군 대비 세관 폐쇄율 증가; 완전 폐쇄는 NovaMin, 부분 폐쇄는 Gluma가 많았고, NovaMin은 표면 광화층, Gluma는 세관 내 단백질 침전으로 기전 상이.
 
-(incomplete)
+단회 적용으로 형태학적 세관 폐쇄 확인 — 임상 DH 사용 근거 제공; 내구성·통증 결과 미평가가 주요 한계.
 
 ## 1. Document Information
 - J Periodontal Implant Sci 2013;43(6):269. Korean Academy of Periodontology, Open Access.
