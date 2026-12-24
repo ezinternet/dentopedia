@@ -21,14 +21,14 @@ tags: [motivational-interviewing, mi, oral-health-promotion, gdp, behavior-chang
 ## Three-line Summary
 Systematic review (8 papers, 5 RCTs) drawing the general-dental-practice subset from a larger oral-health-promotion SR, covering papers since 1994 from 20 databases.
 
-All 5 RCTs showed that MI-inclusive interventions positively affected oral health or health behaviour; narrative synthesis only (no meta-analysis), with no comparison of MI training methods.
+All 5 RCTs showed that MI-inclusive interventions positively affected oral health or health behaviour; narrative synthesis only (no meta-analysis).
 
 MI is framed as autonomy support — the clinician accepts the patient's right to choose — and recommended as a trainable, high-value skill for the whole dental team.
 
 ## 세줄요약
 체계적 문헌고찰(Systematic Review, SR) — 더 큰 구강건강증진 SR에서 일반 치과진료(General Dental Practice) 한정 동기면담(Motivational Interviewing, MI) 근거를 추출; 1994년 이후 20개 데이터베이스, 최종 8편(RCT 5편) 포함.
 
-RCT 5편 전부 MI 포함 중재가 구강건강 또는 건강행동에 긍정적 효과 — 정량 메타분석 없이 서술적 종합, MI 훈련 방법 간 비교 없음.
+RCT 5편 전부 MI 포함 중재가 구강건강 또는 건강행동에 긍정적 효과 — 정량 메타분석 없이 서술적 종합.
 
 MI의 본질은 자율성 지지(Autonomy Support) — 환자 선택권을 인정하고 치료적 동맹 구축 — 이며, 치과 팀 전체의 훈련 스킬로 권고됨.
 
