@@ -21,15 +21,15 @@ SR+MA of 81 in vitro studies (9 in synthesis) found peroxide bleaching causes sm
 
 95% CI 0.84–0.94), unlikely to be clinically meaningful;
 
-exposure time was a weak signal that lost significance after excluding one influential study, and concentration was not a significant moderator.
+exposure time was a weak signal that lost significance after excluding one influential study, and the abstract does not state the result for concentration.
 
 ## 세줄요약
 
-81편 인비트로 연구의 SR+MA에서 과산화물 미백은 법랑질 미세경도를 통계적으로 유의하게 소폭 감소시켰으나(ROM = 0.89), 임상적 의미는 불명확하며 노출 시간의 영향은 연구 1편에 좌우되는 약한 신호였다.
+인비트로 연구 81편의 체계적 문헌고찰·메타분석(SR+MA, 정량 합성은 9편)으로, 과산화물 미백 전후의 법랑질 미세경도(Enamel Microhardness) 변화를 평가했다.
 
-(incomplete)
+미세경도는 통계적으로 유의하게 소폭 감소했고(평균비(Ratio of Means, ROM) = 0.89, 95% CI 0.84–0.94), 노출 시간의 영향은 연구 1편에 좌우되는 약한 신호였다.
 
-(incomplete)
+임상적으로 의미 있는 영향의 뚜렷한 근거는 없으나 인비트로 자료라는 한계가 있고, 농도의 조절효과 결과는 초록에 명시되지 않아 전문 확인이 필요하다.
 
 ## 1. Document Information
 
@@ -67,12 +67,12 @@ exposure time was a weak signal that lost significance after excluding one influ
 | tau | 0.074 |
 | Exposure time as moderator | 10× increase → 6.8% decrease in Knoop hardness (p = 0.044) |
 | After exclusion of outlier | Effect non-significant (1.9% decrease; p = NS) |
-| Concentration as moderator | Not significant |
+| Concentration as moderator | Tested; result not stated in the abstract (full text not held) |
 | Time-course analysis finding | Larger changes at lower concentrations (unexpected direction) |
 
 - The pooled ROM of 0.89 places the reduction (11% [calc]) just past the 10% threshold, with a 95% CI (0.84–0.94) that straddles it, so clinical significance is borderline; outlier sensitivity is high
 - Exposure time was significant but sensitive to a single influential study
-- Concentration did not significantly predict enamel change, undermining rationale for concentration-based regulation
+- The abstract does not state whether concentration predicted enamel change; it reports only larger time-course changes at lower concentrations and that evidence does not strongly support strict peroxide limits
 
 ## 5. Limitations and Future Work
 
