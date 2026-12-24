@@ -14,19 +14,19 @@ Bioactivity/remineralization angle for the GIC cluster; links to [[glass-ionomer
 
 ## Three-line Summary
 
-SR of 5 in-vitro studies finding Ca/P-releasing modifications enhance GIC bioactivity, hydroxyapatite formation, pH, and cariostasis.
+PROSPERO-registered SR (Dent Mater J 2024; PubMed, Scopus, WoS; RoBDEMAT bias tool) of 5 in-vitro studies modifying GIC with Ca/P-based compounds (CPP-ACP, nano-hydroxyapatite) to assess bioactivity and remineralization potential.
 
-(incomplete)
+Incorporation of Ca/P ions enhanced GIC bioactivity in all five studies, as the authors report: promoted hydroxyapatite formation, raised local pH, and inhibited cariogenic bacteria; however, CPP-ACP modifications may simultaneously reduce fluoride release.
 
-(incomplete)
+Evidence is limited to in-vitro studies only; no longitudinal clinical data exist to confirm whether Ca/P-modified GIC delivers remineralization benefit in vivo.
 
 ## 세줄요약
 
-SR of 5 in-vitro studies finding Ca/P-releasing modifications enhance GIC bioactivity, hydroxyapatite formation, pH, and cariostasis.
+PROSPERO 등록 SR (Dent Mater J 2024; 5편 in vitro, RoBDEMAT): CPP-ACP·나노 hydroxyapatite 등 칼슘·인산 기반 개질제가 GIC의 생체활성 및 재광화 능력에 미치는 영향을 평가.
 
-(incomplete)
+Ca/P 이온 방출 개질은 hydroxyapatite 형성 촉진, pH 상승, 항우식 세균 억제 효과를 일관되게 나타냈으나, CPP-ACP 첨가는 불소 방출을 감소시킬 수 있다.
 
-(incomplete)
+모든 근거가 in vitro에 국한되어 있어 임상 재광화 효과를 확인하기 위한 장기 임상시험이 필요하다.
 
 ## 1. Document Information
 Dent Mater J 2024; 43(1): 1–10. DOI 10.4012/dmj.2023-132. Published 2024-01-25. Open access. University of Malaya (Biomaterials Technology Research Groups). PROSPERO-registered.
