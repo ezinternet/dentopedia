@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Narrative review (Westlake University / Tianjin Medical University, 2026;
+Narrative review proposing that guided bone regeneration (GBR) membranes be designed as programmable interfaces, against a reported complication rate of about 26% and ridge width loss of up to 50% within 12 months of extraction.
 
-Bioactive Materials) presenting a three-lens framework (osteoimmune biology, stimuli-responsive materials, translational bottlenecks) covering four next-generation material families and four structural architectures for next-generation GBR membranes, with a 26% complication rate of conventional GBR as the clinical motivation.
+It covers four material families (polymer composites, biodegradable Mg/Zn alloys, MXene-based systems, citrate-based polymers) and four structures (bilayer, Janus, gradient, 4D-printed), including their effect on macrophage M1-to-M2 polarization.
 
-(incomplete)
+It is a design and research agenda with six open mechanistic questions, not a comparison of clinical results, so it does not support choosing a new membrane today [inference].
 
 ## 세줄요약
 
-서사적 고찰(웨스트레이크대·천진의대, 2026) — 기존 GBR 합병증률 26%를 배경으로, 골면역생물학·자극반응성 소재·중개의학 병목이라는 3-렌즈 프레임워크로 차세대 GBR 막(폴리머 복합재·생분해성 Mg/Zn 합금·MXene·시트레이트 폴리머)과 4가지 구조설계(이중층·야누스·구배·4D 프린팅)를 체계적으로 정리함.
+골유도재생술(Guided Bone Regeneration, GBR) 차단막을 프로그래밍 가능한 계면으로 설계하자고 제안하는 서술적 고찰로, 약 26%의 합병증률과 발치 후 12개월 내 최대 50%의 치조제 폭 소실을 배경으로 든다.
 
-(incomplete)
+소재 4종(고분자 복합재, 생분해성 Mg/Zn 합금, MXene 계열, 구연산 기반 고분자)과 구조 4종(이중층, 야누스, 경사, 4D 프린팅)을 다루고 대식세포 M1→M2 분극화에 대한 영향도 정리했다.
 
-(incomplete)
+여섯 가지 미해결 기전 질문을 담은 설계·연구 의제이지 임상 성적의 비교가 아니므로, 지금 새 차단막을 고르는 근거로는 쓸 수 없다 [추론].
 
 ## 1. Document Information
 
