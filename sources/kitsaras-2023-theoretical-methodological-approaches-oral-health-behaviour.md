@@ -14,25 +14,25 @@ text_filename: kitsaras-2023-theoretical-methodological-approaches-oral-health-b
 
 ## Why Ingested
 
-Situates motivational interviewing (MI) within the broader theory-and-method landscape of oral-health behaviour change. The wiki holds MI-specific efficacy/uptake papers — [[behavioral-dentistry/motivational-interviewing/kay-2016-motivational-interviewing-general-dental-practice]] and [[behavioral-dentistry/motivational-interviewing/bonetti-2018-general-health-promotion-dental-engage]] — but lacked a meta-level map showing that MI is *one technique within a wider design space* governed by overarching theories (COM-B) and frameworks (Behaviour Change Wheel). This narrative review provides that scaffold: how to *select* a theory, *develop* via co-design, and *deliver* (increasingly via technology). It frames where MI sits and warns that uncritical theory-borrowing from medicine is hazardous.
+Situates motivational interviewing (MI) within the broader theory-and-method landscape of oral-health behaviour change. The wiki holds MI-specific efficacy/uptake papers — [[behavioral-dentistry/motivational-interviewing/kay-2016-motivational-interviewing-general-dental-practice]] and [[behavioral-dentistry/motivational-interviewing/bonetti-2018-general-health-promotion-dental-engage]] — but lacked a meta-level map showing that MI can be read [inference] as one technique within a wider design space governed by overarching theories (COM-B) and frameworks (Behaviour Change Wheel). This narrative review provides that scaffold: how to *select* a theory, *develop* via co-design, and *deliver* (increasingly via technology). The abstract does not mention MI; placing MI inside this frame is the wiki's reading [inference]. It warns that uncritical theory-borrowing from medicine is hazardous.
 
 PubMed abstract-only (PMID 36749671). DOI: [10.1111/cdoe.12817](https://doi.org/10.1111/cdoe.12817).
 
 ## Three-line Summary
 
-Narrative review (Community Dent Oral Epidemiol 2023) mapping the theory/method/delivery landscape of oral-health behaviour change: overarching theories like COM-B and the Behaviour Change Wheel must be chosen with care, interventions should be co-designed with users/stakeholders from the start, and technology is now a major delivery vehicle — MI is one technique within this wider, theory-driven design space.
+Narrative review (abstract-only; Community Dent Oral Epidemiol 2023) mapping the theory, development, and delivery landscape of oral-health behaviour change interventions — a field that has been rapidly importing models from medicine with varying results.
 
-(incomplete)
+COM-B (Capability, Opportunity, Motivation → Behaviour) and the Behaviour Change Wheel are identified as leading overarching frameworks, but theory proliferation is itself a hazard; co-design with users and stakeholders from the outset is a defining feature of effective interventions.
 
-(incomplete)
+Technology-based approaches are a major delivery vehicle, and careful selection of user-inclusive, adaptable approaches is advised; the abstract does not evaluate any single technique.
 
 ## 세줄요약
 
-서술적 리뷰 — 구강보건 행동변화 중재의 이론·방법·전달 전반을 조망한다.
+서술적 리뷰(초록 기반; Community Dent Oral Epidemiol 2023) — 구강보건 행동변화 중재의 이론 선택(설계)·개발·전달 세 결정 단계를 조망하는 개념적 지도.
 
-COM-B 같은 상위 이론과 행동변화 휠(Behaviour Change Wheel) 틀을 신중히 선택해야 하고, 중재는 처음부터 사용자·이해관계자와 공동설계(co-design)해야 하며, 기술 기반 전달이 핵심 수단으로 부상했다.
+COM-B 모델(역량·기회·동기→행동)과 행동변화 휠(Behaviour Change Wheel, BCW)이 선도 이론·틀로 제시되나, 이론 과잉 자체가 위험이며 사용자·이해관계자와의 공동설계(Co-design)가 중재 성공의 핵심 조건.
 
-동기면담(MI)은 이 넓은 이론 기반 설계 공간 안의 한 기법일 뿐이다.
+기술 기반 접근이 주요 전달 수단이며, 사용자 참여형의 적응 가능한 접근을 신중히 고를 것을 권고 — 초록은 개별 기법의 효과를 평가하지 않음.
 
 ## 1. Document Information
 - Journal: Community Dentistry and Oral Epidemiology, 51(1):91–102, 2023 (published 2023-02-07)
@@ -46,7 +46,7 @@ COM-B 같은 상위 이론과 행동변화 휠(Behaviour Change Wheel) 틀을 �
 - Argues that the **proliferation of theories creates dilemmas and hazards** — uncritical theory selection is a real risk, not a neutral default.
 - Elevates **co-design / co-development with users and stakeholders from the outset** as a defining component of successful interventions that oral-health work must implement consistently.
 - Identifies **technology-based approaches** as a major delivery vehicle for the field.
-- Positions specific techniques (e.g. motivational interviewing) as elements selected within a larger design space — design, development, and delivery are distinct decisions.
+- [inference] Specific techniques (e.g. motivational interviewing, not mentioned in the abstract) can be read as elements selected within a larger design space — design, development, and delivery are distinct decisions.
 
 ## 3. Methodology
 - Narrative review / expert synthesis (abstract-only — full text not retrieved); no systematic search protocol reported in the abstract.
