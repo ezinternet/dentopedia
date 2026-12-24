@@ -19,6 +19,7 @@ relations:
 ---
 
 ## Three-line Summary
+
 Prospective comparative study (J Clin Periodontol 2025, single center, 83 patients, 135 implants; r-CAIS n=71 vs d-CAIS n=64) comparing autonomous robotic placement against dynamic navigation using pre/post-CBCT deviation analysis.
 
 The autonomous robot reduced angular deviation by ~55% (1.62° vs 3.61°), platform deviation by ~55% (0.50 vs 1.12 mm), and apical deviation by ~57% (0.58 vs 1.36 mm), all p<0.001, while also shortening combined drilling and placement time (8.3 vs 10.6 min).
@@ -26,6 +27,7 @@ The autonomous robot reduced angular deviation by ~55% (1.62° vs 3.61°), platf
 Allocation was non-randomized, so this large deviation gap may partly reflect operator/tracking differences; the parallel RCT by Wei 2025 using identical trackers in both arms shows a narrower, angular-only robot advantage and should be read alongside these results.
 
 ## 세줄요약
+
 전향 비교연구(J Clin Periodontol 2025, 단일기관, 환자 83명, 임플란트 135개; r-CAIS 71개 vs d-CAIS 64개): CBCT 전후 비교로 자율로봇 vs 동적내비게이션 정확도 비교.
 
 자율로봇이 각도 편차 ~55% 감소(1.62° vs 3.61°), 플랫폼·첨부 편차도 ~55–57% 감소, 모두 p<0.001; 시술 시간도 단축(8.3 vs 10.6분).
