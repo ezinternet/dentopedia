@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Pilot CBCT study (13 patients, RBH <8 mm) of transcrestal sinus elevation by osseodensification with graft, showing significant immediate bone-height gain of 6.65 mm, modest 0.90 mm graft contraction at 12 months, and 100% implant success.
+Prospective pilot CBCT study (13 patients, posterior maxilla, RBH <8 mm) evaluating transcrestal sinus floor elevation using osseodensification burs plus graft material.
 
-(incomplete)
+Immediate bone-height gain was 6.65 ± 1.06 mm over a 5.70 mm preoperative baseline; graft contraction at 12 months was only 0.90 ± 0.49 mm, and all implants achieved 100% success with no correlation between bone height and stability.
 
-(incomplete)
+As an uncontrolled single-arm pilot, findings establish feasibility and effect size but cannot establish comparative superiority over other transcrestal techniques.
 
 ## 세줄요약
 
-CBCT pilot 연구(환자 13명, 잔존골고 <8 mm) — osseodensification+이식재 경치조골 상악동거상으로 즉시 6.65 mm 골고 증가, 12개월째 이식재 수축 0.90 mm, 임플란트 성공률 100%.
+전향적 파일럿 콘빔CT(Cone-Beam CT, CBCT) 연구 (13명, 후방 상악, 잔존골 높이(Residual Bone Height, RBH) <8 mm): 골밀도화 (Osseodensification, OD) 버 + 이식재를 이용한 경치조골 상악동거상술 (Transcrestal Sinus Floor Elevation, TSFE) 평가.
 
-(incomplete)
+즉시 골고 증가 6.65 ± 1.06 mm (기저치 5.70 mm 대비), 12개월 이식재 수축 0.90 ± 0.49 mm, 임플란트 성공률 100%; 골고와 임플란트 안정성 간 상관관계는 없음.
 
-(incomplete)
+대조군이 없는 단일군 파일럿으로 실현 가능성과 효과 크기를 제공하지만, 타 경치조골 술식과의 비교 우위는 확인할 수 없음.
 
 ## 1. Document Information
 - Biomimetics 2024;9(5):276. Published 2024-05-04.
