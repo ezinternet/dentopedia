@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Retrospective CBCT study (n=1957 sinuses) found that osteomeatal complex variations — including ostium width, infundibulum length, ethmoidal bulla diameter, and UPSA types 3/4/6 — are significantly associated with maxillary sinus mucosal thickening and ostium obstruction, with implications for pre-surgical sinus floor elevation risk assessment.
+Retrospective CBCT study of 1957 maxillary sinuses relating osteomeatal-complex anatomy to sinus membrane thickening.
 
-(incomplete)
+Mucosal thickening was present in 54%; ostium width, infundibulum length, bulla diameter and Haller cells were significantly correlated with thickness, concha bullosa was not, and uncinate attachment types 3, 4 and 6 were associated with polypoid thickening and ostium obstruction.
 
-(incomplete)
+The authors advise evaluating these variations before sinus floor elevation.
 
 ## 세줄요약
 
-후향적 CBCT 연구 (n=1957 상악동): 오스티오메아탈 복합체 (Osteomeatal Complex, OMC) 변이 — 골공 폭 (Ostium Width, OW), 누두부 길이 (Infundibulum Length, IL), 사골포 직경 (Ethmoidal Bulla Diameter, EBD), 구개돌기 상부 부착 (Uncinate Process Superior Attachment, UPSA) 유형 3·4·6 — 이 최대상악동 점막 두께 (Mucosal Thickness, MT) 및 골공 폐쇄와 유의하게 연관됨을 입증;
+상악동 1957개의 CBCT로 골구비도복합체(Osteomeatal Complex, OMC) 해부와 점막 비후의 관계를 본 후향 연구.
 
-상악동저 거상술 (Sinus Floor Elevation, SFE) 시술 전 위험 평가 축 확장.
+점막 비후 54%; 자연공 폭·누두 길이·사골포 직경·Haller 봉소는 점막 두께와 유의한 상관, 갑개봉소(Concha Bullosa)는 무관; 구상돌기 상부부착 3·4·6형은 폴립성 비후·자연공 폐쇄와 연관.
 
-(incomplete)
+저자들은 상악동 거상 전에 이 변이를 평가하라고 권한다.
 
 ## 1. Document Information
 
@@ -65,10 +65,10 @@ Retrospective CBCT study (n=1957 sinuses) found that osteomeatal complex variati
 - **Mucosal thickening prevalence**: 54% of sinuses showed some thickening; flat thickening most common (23.5%)
 - **Ostium obstruction**: significantly associated with MT >10 mm (p<0.05)
 - **Sex differences**: MT, IL, OW, and EBD significantly higher in men (p<0.05)
-- **Haller cells (HC)**: significant positive correlation with MT
+- **Haller cells (HC)**: significant correlation with MT
 - **Concha bullosa (CB)**: NO significant relationship with MT
 - **UPSA types 3, 4, 6**: significantly associated with polypoid thickening and ostium obstruction
-- **IL, OW, EBD**: all significantly positively correlated with MT
+- **IL, OW, EBD**: all significantly correlated with MT
 - Conclusion: OMC anatomical variants influence sinus membrane thickness; comprehensive OMC evaluation recommended before SFE planning
 
 ## 5. Limitations and Future Work
