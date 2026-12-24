@@ -223,7 +223,7 @@ SRP 강한 권고; 전신 독시사이클린 추가 PPD 이득 0.2–0.4 mm(소)
 | Paper | Evidence | Key finding |
 |---|---|---|
 | [[periodontics/mucogingival-surgery-apf-fgg-ctg]] | synthesis | APF·FGG·CTG 3술식 분기 기준·임상 적응·한계 종합 |
-| [[suture-wound-closure/shakiliyeva-2025-conventional-modified-sling-suture-free-gingival-graft]] | rct | FGG: 봉합법보다 이식편 기법(GUT)이 수축 감소, GUT+통상봉합이 KT 폭 증가 최대 |
+| [[suture-wound-closure/shakiliyeva-2025-conventional-modified-sling-suture-free-gingival-graft]] | rct | FGG: 변형 sling+통상이식(CG)이 두 GUT군보다 수축 큼, GUT+통상봉합의 KT 폭 증가가 GUT+변형봉합보다 큼 |
 | [[periodontics/barboza-2014-dptfe-membrane-keratinized-tissue-rct]] | rct | d-PTFE 의도노출 막으로 graft-free KT 증대 +6.6~7.1 mm |
 
 ### 축 6b — 초치조상부 조직부착 (Supracrestal Tissue Attachment, STA) 침범과 수복 결정
