@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-RCT (n=50, healed maxillary anterior/premolar sites): immediate loading (IL) and delayed loading (DL) of single-tooth implants gave statistically indistinguishable 5-year survival (100% vs 95.8%), marginal bone loss (−0.50 vs −0.54 mm), papilla index, and PES/WES — IL is as safe as DL esthetically and biologically at 5 years.
+5-year prospective RCT (Malmö; n=50 healed maxillary single-tooth sites, anterior/premolar, IL eligibility ≥30 Ncm) comparing immediate loading (IL, n=24) versus delayed loading (DL, n=23) of BioHorizons Tapered Internal implants in the aesthetic zone.
 
-(incomplete)
+IL and DL showed no significant difference in the 5-year outcomes: survival 100% vs 95.8%, marginal bone loss −0.50 vs −0.54 mm (p=0.782), papilla index, and PES/WES; the DL distal-papilla advantage was significant only at definitive crown placement (1.21 vs 2.09, p=0.002) and was already non-significant at 1 year (p=0.362), and PES improved significantly 1→5 yr in both groups.
 
-(incomplete)
+Smoking (few smokers) — not loading protocol — was the significant factor of marginal bone loss (smokers −1.90 vs non-smokers −0.40 mm, p=0.021); for healed aesthetic-zone single-tooth sites with ≥30 Ncm primary stability, IL gave similar results to DL at 5 years.
 
 ## 세줄요약
 
-무작위대조시험 (RCT, n=50, 치유된 상악 심미영역): 단일치 임플란트의 즉시부하 (Immediate Loading, IL)와 지연부하 (Delayed Loading, DL)는 5년 생존율(100% vs 95.8%), 변연골소실(−0.50 vs −0.54 mm), 치간유두지수, 분홍·백색 심미점수(PES/WES) 모두 통계적 차이가 없어 — IL이 DL만큼 심미적·생물학적으로 안전함을 5년 시점에 입증.
+5년 전향 RCT (말뫼; n=50 치유된 상악 단일치 심미영역, 즉시부하 적격 기준 ≥30 Ncm) — BioHorizons Tapered Internal 임플란트의 즉시부하(IL, n=24) vs 지연부하(DL, n=23) 비교.
 
-(incomplete)
+5년 지표에서 군 간 유의차 없음: 생존율 100% vs 95.8%, 변연골소실(Marginal Bone Loss, MBL) −0.50 vs −0.54 mm (p=0.782), 유두지수·분홍심미점수(PES)/백색심미점수(WES) 모두 비유의; DL의 원심 유두 우위는 최종 보철 장착 시점에만 유의(1.21 vs 2.09, p=0.002)했고 1년에 이미 비유의(p=0.362), 양군 모두 PES 1→5년 유의하게 향상.
 
-(incomplete)
+골소실의 유의한 관련 요인은 흡연(흡연자 수 적음, 흡연자 −1.90 vs 비흡연자 −0.40 mm, p=0.021), 부하 프로토콜 아님; 1차 안정성 충분한 치유 심미영역 단일치에서 IL은 5년 시점에 DL과 비슷한 결과.
 
 ## 1. Document Information
 
