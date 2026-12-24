@@ -23,20 +23,20 @@ Retrospective series (n=36 single-tooth Neoss implants, 36 patients, mean follow
 
 Implant survival was 97.2% (35/36); ISQ improved from 73.2 at placement to 75.8 at abutment surgery; vertical bone height peaked at 9.7 mm at 4–6 months then stabilized to 8.3 mm long-term, representing a net retained gain of 2.4 mm over baseline.
 
-This is one of the longest follow-up datasets for graftless transcrestal SFE, but the single-operator retrospective design limits generalizability.
+The authors present the technique as an option with at least 4 mm of bone below the sinus, but the single-operator retrospective design limits generalizability.
 
 ## 세줄요약
 후향적 증례군 (36명, 36개 Neoss 임플란트, 평균 추적 8.5 ± 2.8년): 골이식 없이 혈병(Blood Clot) + 콜라겐 스펀지만 이용한 경치조골 골내세공기 상악동거상술 (Osteotome Sinus Floor Elevation, OSFE) 시행.
 
 임플란트 생존율 97.2%; 임플란트 안정성 지수 (Implant Stability Quotient, ISQ) 식립 시 73.2 → 지대주 수술 시 75.8; 수직골높이 (Vertical Bone Height, VBH)는 4–6개월에 9.7 mm 최고치 후 장기 8.3 mm로 안정 — 기저치 대비 순증가 2.4 mm 유지.
 
-단일 술자 후향적 설계로 일반화에 한계가 있으나, 무이식 경치조골 OSFE의 가장 장기적인 추적 데이터 중 하나임.
+단일 술자 후향적 설계로 일반화에 한계가 있으나, 저자들은 상악동 하방 골높이 4 mm 이상인 단일 치아 증례의 대안으로 제시.
 
 ## Summary
 
 Volpe et al. (Int J Dentistry 2022) report a retrospective series of 36 single-tooth Neoss implants placed in 36 patients (2006–2014) using transcrestal osteotome SFE without any bone graft. The only adjunct material was a collagen sponge placed sub-membrane to support blood clot organization. RBH eligibility was ≥4 mm. At mean follow-up of 8.5±2.8 years (range 5–13 years), survival was 97.2% (35/36; one failure at year 4). ISQ improved from 73.2±6.2 at placement to 75.8±3.9 at abutment surgery (4–6 months). VBH progressed from 5.9±1.4 mm pre-op to 9.7±1.1 mm at second-stage, settling at 8.3±1.8 mm at long-term, representing a net retained gain of ~2.4 mm.
 
-The study is notable as one of the longest follow-up datasets for graftless transcrestal SFE, demonstrating that osteotome-induced blood clot alone, stabilized by collagen sponge, can sustain clinically meaningful bone formation over a decade.
+The study offers 5–13-year follow-up of graftless transcrestal SFE, reporting that osteotome-induced blood clot alone, stabilized by collagen sponge, can sustain clinically meaningful bone formation over a decade.
 
 ## Key Contributions
 
