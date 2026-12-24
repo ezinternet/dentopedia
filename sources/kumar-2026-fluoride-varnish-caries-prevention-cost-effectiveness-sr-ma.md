@@ -18,19 +18,19 @@ This SR+MA (Kumar 2026, 23 economic evaluations) pools the **cost-effectiveness*
 
 ## Three-line Summary
 
-SR+MA of 23 cost-effectiveness studies (836 screened): pooled incremental net monetary benefit (INMB) of fluoride varnish vs other caries-preventive interventions in children was $124.1 (I²=0%), showing NO significant economic difference — cost-effectiveness of FV remains uncertain in high-income countries from the healthcare provider/payer perspective.
+SR+MA of cost-effectiveness studies (23 of 836 included; abstract only) comparing fluoride varnish (FV) with other caries-preventive interventions in children; only model-based studies from high-income countries were eligible for pooling.
 
-(incomplete)
+The pooled incremental net monetary benefit was $124.1 (I²=0%), with a confidence interval crossing zero, so no significant difference in cost-effectiveness was shown.
 
-(incomplete)
+From the provider/payer perspective in high-income countries the cost-effectiveness of FV remains uncertain; this is an economic result and does not measure caries prevention.
 
 ## 세줄요약
 
-23개 경제성평가 연구 SR+MA (836편 스크리닝): 소아 우식예방에서 불소바니시(FV) vs 다른 예방중재의 통합 증분순화폐편익(INMB)이 $124.1 (I²=0%)로 비용효과 차이 없음 — 고소득국 의료공급자/지불자 관점에서 FV의 비용효과는 불확실.
+소아에서 불소바니시(Fluoride Varnish, FV)와 다른 우식예방 중재의 비용효과를 비교한 연구의 체계적 문헌고찰·메타분석(836편 중 23편 포함, 초록 기반); 통합 분석에는 고소득국의 모형 기반 연구만 들어갔다.
 
-(임상효능이 아닌 경제성 분석)
+통합 증분순화폐편익(Incremental Net Monetary Benefit, INMB)은 $124.1(I²=0%)이고 신뢰구간이 0을 포함해 비용효과의 유의차가 확인되지 않았다.
 
-(incomplete)
+고소득국 의료 제공자·지불자 관점에서 FV의 비용효과는 아직 불확실하다; 경제성 결과이므로 우식예방 효과 자체를 잰 것은 아니다.
 
 ## 1. Document Information
 
