@@ -19,7 +19,7 @@ Retrospective RFA study (90 Osstem US II plus implants, 72 patients, 6 subgroups
 
 Wider diameter (ø5 mm vs ø4 mm) significantly increased ISQ at both time points (surgery: 79.26 vs 74.33; impression: 82.33 vs 77.43, P<.05); mandibular sites showed ~5 ISQ units higher than maxillary sites; implant length (10–13 mm) had no significant effect.
 
-All subgroups achieved ISQ ≥65 at placement (enabling early loading 8–12 weeks), confirming diameter and jaw position — not length — are primary ISQ determinants in the 10–13 mm range.
+Most implants showed ISQ ≥65 at placement, and impressions were taken after about 8 weeks in the mandible and 12 weeks in the maxilla; diameter and jaw, not length (10–13 mm), were associated with ISQ.
 
 ## 세줄요약
 
@@ -27,7 +27,7 @@ All subgroups achieved ISQ ≥65 at placement (enabling early loading 8–12 wee
 
 직경 5 mm가 4 mm보다 유의하게 높은 ISQ(식립 시 79.26 vs 74.33; 인상 시 82.33 vs 77.43, P<.05); 하악이 상악보다 ISQ 약 5단위 높음(P<.05); 길이 10–13 mm 범위에서는 유의한 차이 없음.
 
-전 군에서 식립 시 ISQ ≥65 달성(하악 ~8주, 상악 ~12주 조기부하 가능); 10–13 mm 범위에서는 길이보다 직경과 악궁 위치가 주요 ISQ 결정인자임을 확인.
+대부분의 임플란트가 식립 시 ISQ 65 이상이었고 인상채득은 하악 평균 8주·상악 평균 12주에 시행; 10–13 mm 범위에서는 길이보다 직경과 악궁 위치가 주요 ISQ 결정인자임을 확인.
 
 ## Summary
 
