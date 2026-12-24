@@ -19,19 +19,19 @@ Quantifies the operator-side radiation dose and scatter geometry of a handheld/p
 
 ## Three-line Summary
 
-In-vitro phantom dosimetry of the Aribex NOMAD Pro 2 handheld intraoral X-ray showing operator scatter dose is negligible behind the device and that the control area (max 42 cm, mean 16.7 cm at 4000 simulated exposures) is far smaller than European/international standards specify, provided manufacturer instructions are followed.
+In-vitro phantom dosimetry study (Aribex NOMAD Pro 2 handheld/portable intraoral X-ray, RANDO head phantom, 4000 simulated exposures) assessing occupational radiation exposure for the operating clinician.
 
-(abstract-only — full text not retrieved)
+No scatter was detected on the operator side of a vertical plane through the focal spot; the control area measured a maximum of 42 cm and a mean of 16.7 cm (SD 10.8 cm) — significantly smaller than European and international radiation-protection standards.
 
-(incomplete)
+Operator risk is not increased when manufacturer instructions are followed, providing dosimetric reassurance for clinical use of handheld intraoral X-ray devices. (abstract-only — full text not retrieved)
 
 ## 세줄요약
 
-휴대용 구내 X-ray(Aribex NOMAD Pro 2)의 팬텀 선량 측정 in-vitro 연구 — 술자 뒤쪽 산란선은 측정되지 않았고, 관리구역(최대 42 cm, 4000회 모의노출 평균 16.7 cm)이 유럽·국제 방사선방호 기준보다 훨씬 작아 제조사 지침 준수 시 술자 위험이 증가하지 않음을 입증.
+Aribex NOMAD Pro 2 휴대용 구내 X-ray 팬텀 선량 측정 in-vitro 연구 (RANDO 두부 팬텀, 4000회 모의노출) — 술자 측 산란선 노출 정량화.
 
-(초록만 — 전문 미확보)
+초점 수직면 뒤쪽(술자 위치)에서 산란선 미검출; 관리구역 최대 42 cm, 평균 16.7 cm로 유럽·국제 기준보다 유의하게 작음.
 
-(incomplete)
+제조사 지침 준수 시 술자 방사선 위험 증가 없음 — 휴대형 구내 X-ray 장비의 직업 방사선 안전성 근거 제공. (초록만 — 전문 미확보)
 
 ## 1. Document Information
 
