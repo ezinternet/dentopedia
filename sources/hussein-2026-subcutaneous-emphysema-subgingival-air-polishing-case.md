@@ -18,19 +18,19 @@ Documents a serious safety complication — subcutaneous facial emphysema (SFE) 
 
 ## Three-line Summary
 
-Case report: glycine-based subgingival air polishing with a subgingival nozzle in a 5 mm pocket caused subcutaneous facial emphysema (periorbital + cheek swelling), requiring 3-day hospitalisation and antibiotics, with full recovery.
+Case report (abstract only) of subcutaneous facial emphysema after subgingival glycine air polishing of a 5 mm pocket during supportive periodontal therapy.
 
-(abstract-only — full text not retrieved)
+The patient had periorbital and right-cheek swelling, was admitted and given antibiotics, and was discharged stable after 3 days without further complications.
 
-(incomplete)
+It can occur even without bleeding or suppuration; follow device instructions and recognise swelling or crepitus early.
 
 ## 세줄요약
 
-증례보고: 5 mm 치주낭에 글라이신(glycine) 치은연하 노즐로 air polishing 시행 후 안면 피하기종(subcutaneous facial emphysema)이 발생해 안와주위·뺨 부종으로 3일 입원·항생제 투여 후 완전 회복.
+지지 치주치료 중 5 mm 치주낭의 치은연하 글라이신 에어폴리싱 후 안면 피하기종이 생긴 증례 보고(초록 기반).
 
-치은연하 air polishing의 드물지만 중대한 합병증을 경고.
+안와주위·우측 뺨 부종으로 입원해 항생제를 받았고, 3일 뒤 추가 합병증 없이 안정 상태로 퇴원.
 
-(abstract-only — 전문 미확보)
+출혈·분비물이 없는 부위에서도 생길 수 있다; 기기 지침을 지키고 부종·염발음을 일찍 알아차릴 것.
 
 ## 1. Document Information
 
