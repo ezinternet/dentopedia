@@ -15,19 +15,19 @@ Adds the prosthetic-design risk axis (emergence angle/profile) to the peri-impla
 
 ## Three-line Summary
 
-Systematic review (3 studies, 168–349 implants): a larger implant-abutment emergence angle (>30°) and a convex emergence profile are associated with higher peri-implantitis prevalence / marginal bone loss vs EA <30°, but with only 3 eligible studies causality is unproven and findings must be read with caution.
+Systematic review (ACTA; 1116 titles screened → 3 studies included, 168–349 implants each) on implant-abutment emergence angle (EA) and emergence profile (EP) as risk variables for peri-implant disease.
 
-(incomplete)
+EA >30° was associated with significantly higher peri-implantitis prevalence vs EA <30° in bone-level implants (two studies), and a convex EP was linked to higher prevalence (two studies, one of them only when EA >30°), with no meta-analysis possible given only 3 eligible studies.
 
-(incomplete)
+Evidence supports a restorative bias toward smaller emergence angles and concave/straight profiles — particularly for bone-level implants — to ease hygiene access and limit marginal bone loss, but causality remains unproven.
 
 ## 세줄요약
 
-체계적 문헌고찰(3편, 임플란트 168–349개): 큰 임플란트-지대주 출현각(>30°)과 볼록한 출현윤곽(convex EP)이 작은 각(<30°)보다 임플란트주위염 유병률·변연골소실과 연관.
+체계적 문헌고찰(ACTA; 1116편 검색 → 3편 포함, 각 168–349개 임플란트): 임플란트-지대주 출현각(Emergence Angle, EA)과 출현 윤곽(Emergence Profile, EP)이 임플란트 주위 질환 위험 변수인지 검토.
 
-단 3편뿐이라 인과성은 미확립, 신중 해석 필요.
+골수준(Bone-level) 임플란트에서 EA >30°는 <30° 대비 임플란트주위염(Peri-implantitis) 유병률이 유의하게 높았고(2편), 볼록 EP도 높은 유병률과 연관됐으나(2편, 1편은 EA >30°일 때), 3편만으로 메타분석 불가.
 
-(incomplete)
+보철 설계 측면에서 골수준 임플란트는 작은 출현각과 오목/직선형 윤곽이 구강위생 접근성 개선 및 변연골소실 감소에 유리하나, 인과성은 미확립.
 
 ## 1. Document Information
 
@@ -39,7 +39,7 @@ Systematic review (3 studies, 168–349 implants): a larger implant-abutment eme
 
 ## 2. Key Contributions
 
-- First focused SR isolating implant-abutment **emergence angle (EA)** and **emergence profile (EP)** as peri-implantitis risk variables.
+- Focused SR isolating implant-abutment **emergence angle (EA)** and **emergence profile (EP)** as peri-implantitis risk variables.
 - Synthesises a consistent signal: EA >30° and convex EP → higher peri-implantitis/MBL, especially in bone-level implants.
 
 ## 3. Methodology and Architecture
