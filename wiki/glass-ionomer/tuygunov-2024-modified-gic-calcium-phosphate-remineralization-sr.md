@@ -17,7 +17,7 @@ tags: [gic, calcium, phosphate, remineralization, bioactivity, in-vitro, systema
 
 PROSPERO-registered SR (Dent Mater J 2024; PubMed, Scopus, WoS; RoBDEMAT bias tool) of 5 in-vitro studies modifying GIC with Ca/P-based compounds (CPP-ACP, nano-hydroxyapatite) to assess bioactivity and remineralization potential.
 
-Incorporation of Ca/P ions consistently enhanced GIC bioactivity: promoted hydroxyapatite formation, raised local pH, and inhibited cariogenic bacteria; however, CPP-ACP modifications may simultaneously reduce fluoride release.
+Incorporation of Ca/P ions enhanced GIC bioactivity in all five studies, as the authors report: promoted hydroxyapatite formation, raised local pH, and inhibited cariogenic bacteria; however, CPP-ACP modifications may simultaneously reduce fluoride release.
 
 Evidence is limited to in-vitro studies only; no longitudinal clinical data exist to confirm whether Ca/P-modified GIC delivers remineralization benefit in vivo.
 
