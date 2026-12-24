@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Open-access review arguing that chloride homeostasis in primary afferent (DRG/nociceptor) neurons — set by NKCC1/KCC2 and a large repertoire of Cl⁻ channels (GABA-A, glycine, anoctamin/TMEM16, bestrophin, CLC, CFTR, VRAC) — is a critical, underappreciated driver of nociceptor excitability and sensitization in neuropathic and inflammatory pain.
+Open-access narrative mechanistic review cataloguing the complete chloride-channel repertoire of primary afferent DRG nociceptors (GABA-A, glycine, anoctamin/TMEM16, bestrophin, tweety-homolog, CLC, CFTR, VRAC) and their modulation by inflammatory mediators — extending the spinal chloride framework to the peripheral nervous system.
 
-(incomplete)
+DRG nociceptors maintain unusually high intracellular chloride via NKCC1/KCC2, so chloride-channel activation usually depolarizes these neurons, and whether that excites or inhibits depends on the degree and speed of depolarization.
 
-(incomplete)
+Anoctamin 1 (TMEM16A), a Ca²⁺-activated chloride channel in nociceptors, is discussed as a chloride channel whose regulation by inflammatory mediators may link peripheral chloride homeostasis to clinical pain sensitization.
 
 ## 세줄요약
 
-오픈액세스 리뷰 — 말초 1차 구심신경(DRG/nociceptor)은 NKCC1/KCC2로 세포내 Cl⁻을 높게 유지하며, 여기서 같은 Cl⁻ 통로(GABA-A·glycine·anoctamin 등) 활성화가 척수와 달리 흥분성 탈분극을 일으켜 통각 과민·감작에 기여한다고 정리.
+일차 구심성 DRG nociceptor의 전체 Cl⁻ 통로 목록(GABA-A·glycine·anoctamin/TMEM16·bestrophin·CLC·CFTR·VRAC) 및 염증성 조절인자에 의한 변화를 체계화한 오픈액세스 내러티브 리뷰 — 척수 Cl⁻ 이론을 말초신경계로 확장.
 
-(incomplete)
+DRG nociceptor는 NKCC1/KCC2로 세포 내 Cl⁻ 농도를 높게 유지하므로, Cl⁻ 통로 활성화는 대개 탈분극을 일으키며, 흥분인지 억제인지는 탈분극의 정도·속도에 달림.
 
-(incomplete)
+Ca²⁺ 활성화 Cl⁻ 통로 anoctamin 1(TMEM16A)이 염증성 조절인자의 영향을 받는 통로로 논의되며, 이 Cl⁻ 항상성 변화가 통증 감작과 연결될 수 있음.
 
 ## 1. Document Information
 
