@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-In-vivo clinical trial (n=100 adults): rice-nanogel (RNG) topical anesthetics with 5%/20% lidocaine or prilocaine reduced needle-insertion pain in buccal mucosa below both placebo and commercial gels, with 20% formulations performing best.
+In-vivo clinical efficacy trial (n=100 healthy adults, 25–60 y) testing four rice-nanogel (RNG) topical anesthetic formulations (5%/20% lidocaine HCl or prilocaine HCl) against placebo RNG and three commercial gels for buccal-mucosa needle-insertion pain.
 
-(incomplete)
+All anesthetic RNG groups produced lower needle-stick pain than placebo; 20% formulations outperformed 5% and commercial gels, with patients preferring higher drug-content RNG, attributed to superior mucoadhesion from the modified-rice nanoparticle carrier (485 ± 70 nm).
 
-(incomplete)
+This clinical test of rice-based nanogel as an oral topical-anesthetic vehicle suggests a concentration-dependent benefit and potential to outperform conventional commercial gels, though specific effect-size data are limited in the source.
 
 ## 세줄요약
 
-In-vivo 임상시험(성인 100명): modified rice를 겔화제로 쓴 나노겔(RNG)에 lidocaine·prilocaine 5%/20%를 담은 표면마취제가 협측점막 needle 자입 통증을 위약·상용겔보다 더 낮췄고, 20% 제형이 가장 우수.
+In-vivo 임상시험 (n=100 건강 성인, 25–60세): 변성 쌀 기반 나노겔(RNG)에 5%/20% 리도카인 또는 프릴로카인을 담은 4가지 표면마취제를 위약 RNG·상용겔 3종과 협측 점막 자침 통증으로 비교.
 
-(incomplete)
+모든 마취제 RNG군이 위약보다 낮은 통증; 20% 제형이 5% 및 상용겔보다 우수, 환자 선호도도 고농도 RNG에서 높았으며, 이는 쌀 나노입자(485±70nm)의 우수한 점막부착력에 기인.
 
-(incomplete)
+쌀 기반 나노겔을 구강 표면마취 전달체로 임상 평가한 연구로, 농도 의존적 효과와 상용겔 초과 가능성을 보여주나 구체적 효과 크기 데이터는 원문에 제한적.
 
 ## 1. Document Information
 - Journal: Drug Discoveries & Therapeutics. 2018; 12(1):31-36
@@ -36,7 +36,7 @@ In-vivo 임상시험(성인 100명): modified rice를 겔화제로 쓴 나노겔
 - Type: Original article, in-vivo clinical efficacy study
 
 ## 2. Key Contributions
-- Rice(천연고분자) 기반 나노겔을 mucoadhesive 표면마취 전달체로 처음 임상 적용.
+- Rice(천연고분자) 기반 나노겔을 mucoadhesive 표면마취 전달체로 임상 적용.
 - 동일 약물(LH/PH) 5% vs 20% 농도에 따른 통증 감소 용량반응 제시.
 - RNG가 상용 표면마취 겔(5% lidocaine; 20% benzocaine; benzocaine/butamben/tetracaine 복합)보다 통증 감소·환자 만족 우위.
 
