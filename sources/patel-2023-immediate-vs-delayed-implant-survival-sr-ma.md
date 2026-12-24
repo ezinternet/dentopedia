@@ -15,19 +15,19 @@ The immediate-implant category and the timing-overview need a recent SR+MA that 
 
 ## Three-line Summary
 
-SR+MA (10 studies, 6 RCT + 4 non-randomised;
+PRISMA-compliant SR+MA of 10 comparative studies (6 RCTs, 4 non-randomised; 341 immediate vs 359 delayed implants; search 2014–2022) comparing implant survival between immediate and delayed placement.
 
-341 immediate vs 359 delayed implants) found no significant difference in implant survival between immediate and delayed placement (RR 0.99, 95% CI 0.96–1.02, p≈0.44, I²=0%), with immediate ~97.4% vs delayed ~97.5%.
+No significant difference in survival was found (RR 0.99, 95% CI 0.96–1.02, p=0.44, I²=0%); aggregate survival was 97.4% (immediate) versus 97.5% (delayed), with low heterogeneity; the authors note slightly more failures with immediate placement.
 
-(incomplete)
+Survival may not be the deciding factor [inference] between immediate and delayed placement; the choice should be driven by esthetics, treatment time, complication risk, and patient/site selection rather than survival probability.
 
 ## 세줄요약
 
-체계적 문헌고찰+메타분석 (10편, RCT 6 + 비무작위 4;
+2014–2022년 무작위·비무작위 비교 연구 10편(RCT 6 + 비무작위 4; 즉시 341 vs 지연 359 임플란트)을 종합한 PRISMA 준수 SR+MA.
 
-즉시 341 vs 지연 359 임플란트): 즉시식립과 지연식립 간 임플란트 생존율 차이 없음 (위험비 0.99, 95% CI 0.96–1.02, p≈0.44, I²=0%), 즉시 약 97.4% vs 지연 약 97.5%.
+즉시식립과 지연식립 간 생존율에 유의차 없음(위험비 0.99, 95% CI 0.96–1.02, p=0.44, I²=0%); 총 생존율은 즉시 97.4% vs 지연 97.5%로 이질성은 낮았으나 저자들은 즉시식립에서 실패가 약간 더 많았다고 언급.
 
-(incomplete)
+생존율은 즉시 vs 지연 선택의 결정 요인이 아닐 수 있으므로 [추론], 심미·치료 기간·합병증 위험·환자 및 부위 선택 기준에 따라 프로토콜을 결정해야 한다.
 
 ## 1. Document Information
 
