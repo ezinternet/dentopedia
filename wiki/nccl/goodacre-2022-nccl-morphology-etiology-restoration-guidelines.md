@@ -15,7 +15,7 @@ tags: [nccl, abfraction, sclerotic-dentin, restoration-guidelines]
 
 ## Three-line Summary
 
-Narrative review (PubMed) synthesizing NCCL morphology (saucer vs V-shape), progression, prevalence (9–93% across populations, ≥50 µm/yr height gain in low D/H lesions), etiology (multifactorial: abrasion, acid, GERD, salivary hypofunction; abfraction controversial), and pathophysiology.
+Narrative review (PubMed) synthesizing NCCL morphology (saucer vs V-shape), progression, prevalence (9–93% across populations, over half of low depth/height lesions gained ≥50 µm in height per year), etiology (multifactorial: abrasion, acid, GERD, salivary hypofunction; abfraction controversial), and pathophysiology.
 
 Prevalence increases with age (severe lesions 29.9% at 26–30 yrs vs 42.6% at 46–50 yrs); progression risk factors include low salivary buffering and dietary acid; the D/H ratio distinguishes saucer (mainly height change) from V-shaped lesions (both height and depth increase).
 
@@ -23,7 +23,7 @@ Clinical restorative guidelines include: delay restoration until clinically nece
 
 ## 세줄요약
 
-PubMed narrative review: NCCL 형태(saucer형 vs V자형), 진행(저 D/H 병변 연 ≥50 µm 높이 증가), 유병률(9–93%; 연령증가와 비례), 병인(다인성: 마모·산·GERD·타액기능저하; abfraction 논쟁적), 병태생리 종합.
+PubMed narrative review: NCCL 형태(saucer형 vs V자형), 진행(저 D/H 병변의 절반 이상이 연 50 µm 이상 높이 증가), 유병률(9–93%; 연령과 함께 증가), 병인(다인성: 마모·산·GERD·타액기능저하; abfraction 논쟁적), 병태생리 종합.
 
 유병률은 연령에 따라 증가(중증 병변: 26–30세 29.9% vs 46–50세 42.6%); D/H 비율이 두 형태의 진행 양상을 구분; 저 타액 완충능·식이 산이 진행 위험인자.
 
