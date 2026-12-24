@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Retrospective study (n=28) in anterior maxilla showing bone concavity depth ≥1.03 mm and angulation <155.3° significantly reduce grafted bone resorption rate after simultaneous GBR with DBBM + collagen membrane.
+Single-center retrospective study (n=28 patients, anterior maxilla, delayed single implant + simultaneous GBR with DBBM + resorbable collagen membrane) measuring 3D CBCT graft volume change from immediate postop (T1) to 6 months (T2).
 
-(incomplete)
+Mean grafted bone resorption was 49.78% at 6 months; only pre-operative CBCT bone morphology predicted resorption: bone concavity depth (BCD) ≥1.03 mm (r=0.872 as printed, p<0.001) and bone concavity angulation (BCA) <155.3° (p<0.001) were associated with significantly lower resorption.
 
-(incomplete)
+Conventional clinical variables (age, gender, implant brand, material) showed no predictive value, making pre-op CBCT morphology assessment the actionable tool for case selection and patient counseling in anterior GBR.
 
 ## 세줄요약
 
-전방 상악 동시 GBR+임플란트 28명 후향적 연구 — 술전 CBCT 기반 골형태학적 변수 (골오목 깊이·각도)를 추출하여 GBR 결과를 예측.
+전방 상악 지연 임플란트+동시 GBR(DBBM+콜라겐막) 28명 후향적 연구 — 수술 직후(T1)~6개월(T2) 3D CBCT로 이식재 체적 변화 측정.
 
-골오목 깊이 (Bone Concavity Depth) ≥1.03 mm, 각도 (Bone Concavity Angle) <155.3° 환자에서 이식재 흡수율 (Resorption Rate of Grafted Bone, RRGB) 유의하게 저하 (6개월 평균 RRGB ~50%); 예후 예측 가능한 케이스 선택 변수 제시.
+6개월 평균 이식재 흡수율 49.78%; 흡수를 유의하게 예측하는 유일한 인자는 술전 골오목 깊이(Bone Concavity Depth, BCD)≥1.03 mm(r=0.872 원문 표기, p<0.001)와 골오목 각도(Bone Concavity Angulation, BCA)<155.3°(p<0.001).
 
-성별, 연령, 이식재 종류, 임플란트 각도/브랜드와는 무관한 독립적 예측 인자 확인.
+나이·성별·임플란트 브랜드·재료 등 임상 변수는 예측력 없음 — 술전 CBCT 골형태가 전방 GBR 증례 선택·환자 상담의 핵심 도구임을 시사.
 
 ## 1. Document Information
 
@@ -63,7 +63,7 @@ Retrospective study (n=28) in anterior maxilla showing bone concavity depth ≥1
 
 | Variable | Correlation with RRGB | p-value |
 |---|---|---|
-| BCD | r = −0.872 | <0.001 |
+| BCD | r = 0.872 (as printed) | <0.001 |
 | BCA | r = 0.686 | <0.001 |
 | Gender, age, material, IA, MBGT, BGV, site, brand | Not significant | >0.05 |
 
