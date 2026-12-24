@@ -21,7 +21,7 @@ relations:
 
 ## Three-line Summary
 
-Narrative review (abstract-only) of the centric relation (CR) debate in prosthodontics, responding directly to the "abolish CR" position (Zonnenberg 2021) by reviewing historical and clinical evidence for CR as a jaw reference position.
+Narrative review (abstract-only) of the centric relation (CR) debate in prosthodontics, responding to calls to abolish CR by reviewing historical and clinical evidence for CR as a jaw reference position.
 
 CR is reproducible and clinically validated for diagnostic and full-arch restorative use; no substantive clinical research contradicts this use; the core problem is lack of consensus on CR's definition and recording method, not on the concept itself.
 
@@ -29,7 +29,7 @@ If a different jaw position is used, it should be given a different name — ter
 
 ## 세줄요약
 
-보철학의 중심위 (Centric Relation, CR) 논쟁을 다룬 서술적 리뷰 (초록만) — "CR 폐기" 주장 (Zonnenberg 2021)에 대한 직접 반론.
+보철학의 중심위 (Centric Relation, CR) 논쟁을 다룬 서술적 리뷰 (초록만) — "CR 폐기" 주장에 대한 반론.
 
 CR은 재현 가능하고 진단·전악 보철 재건에 임상적으로 검증된 기준위이며, 이를 반박하는 임상 연구 없음; 문제의 핵심은 개념이 아니라 CR의 정의 및 기록 방법 합의 부재.
 
