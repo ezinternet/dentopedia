@@ -11,23 +11,23 @@ source_collection: external
 
 ## Why Ingested
 
-NON-DENTAL cross-domain 근거. 치과 wiki 전체에서 PDRN의 진통 효과에 대한 최고 등급 근거는 [[wiki/pdrn/kim-2026-efficacy-submucosal-polydeoxyribonucleotide-injection-impacted]] RCT 1편(발치 통증)뿐이다. 본 MSK meta-analysis는 PDRN 주사가 건/인대 통증을 줄이는지를 정량 합성해, 치과 술후 통증·TMJ 적응증의 "PDRN이 실제로 통증을 줄이는가" 외삽 근거로 사용. 단 근골격계 데이터이므로 치과 직접 적용은 [미검증] 수준임을 명시.
+NON-DENTAL cross-domain 근거. 위키의 PDRN 진통 근거 중 SR/MA 수준의 비치과 근거이며 치과 임상 근거는 [[wiki/pdrn/kim-2026-efficacy-submucosal-polydeoxyribonucleotide-injection-impacted]] RCT 1편(발치 통증)뿐이다. 본 MSK meta-analysis는 PDRN 주사가 건/인대 통증을 줄이는지를 정량 합성해, 치과 술후 통증·TMJ 적응증의 "PDRN이 실제로 통증을 줄이는가" 외삽 근거로 사용. 단 근골격계 데이터이므로 치과 직접 적용은 [미검증] 수준임을 명시.
 
 ## Three-line Summary
 
-Meta-analysis (1 RCT + 3 retrospective, MSK): PDRN injection significantly improved tendon/ligament pain (SMD −1.43, 95% CI −1.80 to −1.06, P<0.00001);
+PRISMA-compliant meta-analysis pooling 1 RCT and 3 retrospective studies of PDRN injection for musculoskeletal tendon/ligament pain (databases through January 2020).
 
-rotator-cuff subgroup pain improved but function/strength did not.
+PDRN injection significantly improved pain overall (SMD −1.43, 95% CI −1.80 to −1.06, P<0.00001) and in the rotator-cuff subgroup (SMD −2.34), but shoulder pain-and-disability index and abduction strength did not change.
 
-(incomplete)
+The evidence is in a non-dental domain; dental extrapolation (e.g., TMJ prolotherapy) remains interpretive, and the small study base (n=4, mostly retrospective) limits certainty.
 
 ## 세줄요약
 
-근골격계 PDRN 메타분석(RCT 1 + 후향 3).
+근골격계 건/인대 통증에 대한 PDRN 주사의 PRISMA 준수 메타분석 (RCT 1편 + 후향 연구 3편, 2020년 1월까지 데이터베이스).
 
-PDRN 주사가 건/인대 통증을 유의 개선(SMD −1.43, P<0.00001).
+PDRN 주사가 전체 통증(SMD −1.43, P<0.00001) 및 회전근개 아군(SMD −2.34)에서 유의 개선; 기능(SPADI)·근력은 무변화.
 
-회전근개 아군에서 통증↓하나 기능·근력은 무변화. 비치과 데이터 — 치과 외삽은 해석 수준.
+PDRN 진통 효과의 근거이나 비치과 영역이며 포함 연구 수(4편)가 적어 치과(TMJ 등)로 외삽 시 해석에 주의.
 
 ## 1. Document Information
 - Journal: Medicine (Baltimore) 2021;100
