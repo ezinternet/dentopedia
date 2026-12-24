@@ -14,19 +14,19 @@ Introduces the Polymicrobial Synergy and Dysbiosis (PSD) model — the paradigm-
 
 ## Three-line Summary
 
-Narrative review proposing the PSD model of periodontitis etiology, in which keystone pathogens (exemplified by P.
+Narrative review proposing the PSD (Polymicrobial Synergy and Dysbiosis) model to replace the reductionist "red complex" paradigm — periodontitis results from a synergistic dysbiotic community, with P. gingivalis acting as a keystone pathogen despite comprising <0.01% of total microbiota in mouse gavage experiments.
 
-gingivalis at <0.01% of microbiota) remodel a symbiotic community into a dysbiotic, bone-destructive state through polymicrobial synergy and host immune subversion.
+P. gingivalis triggers dysbiosis via two core mechanisms: CXCL8/IL-8 chemokine paralysis (SerB dephosphorylation) delaying neutrophil recruitment, and C5aR–TLR2 crosstalk disabling macrophage killing; C5aR-knockout mice are completely resistant to P. gingivalis-driven dysbiosis and bone loss.
 
-(incomplete)
+The oral cavity harbors >700 species (~50 per site), far beyond the red complex triad, and the community-sustained inflammatory milieu serves as a nutrient reservoir for inflammophilic bacteria — framing anti-dysbiosis rather than anti-pathogen strategies as the therapeutic priority.
 
 ## 세줄요약
 
-서술적 리뷰 — 치주염의 etiology를 'Red Complex' 특정 병원균 단독 이론에서 벗어나 다균종 시너지·dysbiosis (Polymicrobial Synergy and Dysbiosis, PSD) 모델로 재프레임.
+치주염의 원인을 'red complex' 특정 병원균 패러다임에서 벗어나 다균종 시너지·dysbiosis로 설명하는 PSD (Polymicrobial Synergy and Dysbiosis) 모델 제안 Narrative review — 쥐 실험에서 P. gingivalis는 전체 미생물의 <0.01%만으로도 dysbiosis 유도 가능.
 
-Keystone pathogen (P. gingivalis, 미생물총의 <0.01% 미만)이 공생 미생물군 전체를 dysbiotic 상태로 재편하여 숙주 면역 (보체·TLR2 신호)을 우회, 골 파괴를 주도.
+P. gingivalis의 두 핵심 면역 교란 기전: SerB가 CXCL8을 억제해 호중구 모집 지연(화학적 마비, Chemokine paralysis), C5aR–TLR2 crosstalk으로 대식세포 살균 차단 — C5aR 결핍 마우스는 dysbiosis·골 소실에 완전 저항.
 
-P. gingivalis가 germ-free 쥐에서는 치주염을 유발하지 못하므로 병원성은 개재균(Accessory Pathogen) 공존에 의존 — 숙주-미생물-microbiota 3자 상호작용 패러다임 도입.
+구강에는 >700종(부위당 ~50종)이 존재하고 염증 환경 자체가 염증성 세균의 영양 저장소 역할 — anti-dysbiosis 전략이 anti-pathogen 전략보다 치료적으로 우선시됨을 시사.
 
 ## 1. Document Information
 - Mol Oral Microbiol. 2012;27(6):409–419. NIH Public Access Author Manuscript.
