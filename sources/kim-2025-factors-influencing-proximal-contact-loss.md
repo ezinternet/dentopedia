@@ -14,19 +14,19 @@ food-impaction 카테고리의 한국 임상 retrospective 근거로 인제스�
 
 ## Three-line Summary
 
-Retrospective cast-model study (293 implants from 240 patients): 30.7% of implant sites developed PCL, half by 19.2 months;
+Retrospective cast-model study (293 posterior implants, 240 patients, Korea) evaluating 8 patient/anatomic factors for proximal contact loss (PCL) between fixed implant prostheses and adjacent natural teeth.
 
-a pre-existing interproximal gap between adjacent natural teeth was the strongest factor (logistic OR 2.684;
+PCL occurred in 30.7% of sites (90/293); Kaplan–Meier showed half of all cases emerged by 19.2 months; a pre-existing interproximal gap between adjacent natural teeth was the dominant factor (logistic OR 2.684, P=0.007; GEE OR 3.255, P=0.003).
 
-GEE OR 3.255).
+Pre-existing interproximal gap should be assessed, together with generalized arch gap (significant in univariate testing only), pre-prosthetically; patients with these features warrant early proximal-contact surveillance and heightened recall.
 
 ## 세줄요약
 
-후향 cast model 연구(293 임플란트, 240명): 임플란트 부위 30.7%에서 PCL, 절반이 19.2개월 내 발생;
+후향 cast model 연구(한국, 240명·293 구치부 임플란트): 설치 전·후 인상모형으로 8가지 해부·환자 인자와 PCL(인접 자연치와의 근접접촉 소실) 발생의 관계를 분석.
 
-인접 자연치 간 기존 interproximal gap이 최강 인자(OR 2.684 로지스틱, 3.255 GEE).
+PCL 발생률 30.7%(90/293); Kaplan–Meier에서 절반이 19.2개월 이내 발생; 인접 자연치 간 기존 interproximal gap이 최강 독립인자(logistic OR 2.684, P=0.007; GEE OR 3.255, P=0.003).
 
-(incomplete)
+보철 전 기존 치간 공간을 평가하고 전악 gap(단변량에서만 유의)도 참고해야 하며, 이들 인자가 있는 환자는 조기 접촉 모니터링·단기 리콜이 필요하다.
 
 ## 1. Document Information
 - Journal of the Korean Association of Oral and Maxillofacial Surgeons 2025;51(1):26-32. DOI 10.5125/jkaoms.2025.51.1.26. Seoul National University Bundang Hospital / SNU School of Dentistry.
