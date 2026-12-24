@@ -22,7 +22,7 @@ In-vitro Monte Carlo study (PHITS code) using a step-and-shoot method with a vir
 
 Angular step intervals of 5° (large FOV) and 10° (small FOV) reproduced 1°-step accuracy at reduced computational cost; tiling six small FOVs yielded ~1.2× the effective dose of one equivalent large FOV scan.
 
-This method provides a compute-efficient MC recipe for CBCT dose estimation and demonstrates that multiple small-FOV scans are not necessarily dose-sparing compared to a single large-FOV acquisition.
+Tiling small fields was not dose-sparing in the results, although the abstract's conclusion recommends multiple small-FOV scans for radiation protection, contrary to its own 1.2-fold finding.
 
 ## 세줄요약
 
@@ -30,7 +30,7 @@ This method provides a compute-efficient MC recipe for CBCT dose estimation and 
 
 대형 FOV 5°·소형 FOV 10° 각도 간격이 1° 간격 수준의 정확도를 재현하면서 계산 비용 절감; 소형 FOV 6회 촬영 ≈ 대형 FOV 1회의 약 1.2배 유효선량.
 
-효율적인 MC 선량 추정 레시피를 제공하고, 소형 FOV 반복 촬영이 대형 FOV 1회보다 선량을 줄인다고 볼 수 없음을 실증.
+결과상 소형 FOV 반복은 선량 절감이 아니었으나, 초록 결론은 방사선 방호 관점에서 소형 FOV 여러 번을 권장해 자체 결과(1.2배)와 상충함.
 
 ## Summary
 
