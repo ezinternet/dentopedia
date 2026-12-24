@@ -18,19 +18,19 @@ relations:
 
 ## Three-line Summary
 
-National cross-sectional descriptive study of all 13,340 closed medical malpractice claims recorded by Japan's Supreme Court over 16 years (2006–2021), covering all specialties.
+National descriptive study of all 13,340 closed medical malpractice claims recorded by the Supreme Court of Japan from 2006 to 2021.
 
-Of closed claims, 52.9% settled, 35.3% reached judgment (physicians prevailed in 75.8% of judged cases); overall claim volume declined across the period, with OB/GYN showing the steepest fall after Japan's 2009 no-fault obstetric compensation scheme.
+Settlement ended 52.9% of claims and judgment 35.3%, with the medical side favoured in 75.8% of judgments; claims declined over time, most clearly in obstetrics/gynecology after its compensation system began in 2009.
 
-A system-level no-fault policy can durably reduce litigation volume by specialty — macro East-Asian context showing most claims settle and judged cases lean physician-favorable, directly relevant to dental malpractice insurance and policy planning.
+The timing fits an effect of the compensation system but does not prove it, because the study is descriptive; dentistry-specific use of these figures is an extrapolation [inference].
 
 ## 세줄요약
 
-일본 최고재판소에 기록된 16년간(2006–2021) 종결 의료소송 전수 13,340건 기술연구 — 전 진료과 포함 국가 단위 데이터.
+일본 최고재판소에 기록된 2006–2021년 종결 의료소송 13,340건 전체를 분석한 국가 단위 기술연구.
 
-종결 건 중 52.9% 합의, 35.3% 판결(판결 건의 75.8%는 의료진 승소); 전체 건수 감소 추세, 산부인과는 2009년 무과실 보상제 도입 후 가장 급격히 감소.
+52.9%는 합의, 35.3%는 판결로 끝났고 판결의 75.8%는 의료진 측에 유리했다; 건수는 줄어드는 추세였으며 2009년 보상제도가 시작된 산부인과에서 가장 뚜렷했다.
 
-제도적 무과실 보상제가 특정 진료과 소송 건수를 지속적으로 줄일 수 있음을 실증 — 치과 의료소송 보험 및 정책 기획에 직접 적용 가능한 동아시아 거시 맥락.
+시기는 보상제도의 효과와 맞아떨어지지만 기술연구라 인과를 증명하지는 못한다; 치과에 적용하는 것은 확대 해석이다 [추론].
 
 ## Summary
 Taniguchi and colleagues described every closed medical malpractice claim recorded by Japan's Supreme Court over 16 years (n=13,340), the first national-prevalence picture rather than a high-risk subset. More than half (52.9%) ended in settlement and 35.3% reached judgment, where physicians prevailed in 75.8% of cases. Plastic surgery and OB/GYN tended toward settlement, while psychiatry settled less and produced more patient-unfavorable outcomes. Claim volume fell over the period, with OB/GYN declining most steeply — temporally tied to Japan's 2009 no-fault Obstetrics/Gynecology Medical Compensation System — illustrating how a system-level policy can reshape litigation epidemiology.
