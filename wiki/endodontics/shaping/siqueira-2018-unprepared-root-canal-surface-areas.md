@@ -24,7 +24,7 @@ Critical narrative review (Siqueira et al. 2018, Braz Oral Res) integrating micr
 
 Residual biofilm on untouched walls survives both mechanical debridement and irrigation (bacteria-positive canals 30–60% after preparation), because files shape the main canal lumen and chemical action must disinfect the recesses.
 
-Therapeutic levers are adequate apical preparation size, large-volume frequently refreshed NaOCl at full working length, supplementary irrigant activation, and anatomy-adapted (reciprocating/supplementary) techniques for oval/C-shaped canals.
+Proposed measures are adequate apical preparation size, large-volume frequently refreshed NaOCl at full working length, supplementary irrigant activation, and anatomy-adapted (reciprocating/supplementary) techniques for oval/C-shaped canals, though the review states there is no consistent clinical evidence that supplementary disinfection approaches predictably lower bacterial load further.
 
 ## 세줄요약
 
@@ -32,17 +32,17 @@ Siqueira 등 (2018, Braz Oral Res) 비평적 종설: micro-CT·조직학·항균
 
 건드리지 못한 벽의 잔존 바이오필름은 기계적 성형과 세정에도 살아남아(준비 후 세균 양성 30–60%), 기구가 주된 근관강만 성형하므로 화학적 작용이 오목부를 소독해야 하기 때문이다.
 
-치료적 개선책: 충분한 근단부 확대 크기, 전장 근관까지의 대량·반복 교환 NaOCl, 보조 세정 활성화, 타원형/C형 근관에 대한 해부 맞춤(왕복/보조) 술식.
+치료적 개선책: 충분한 근단부 확대 크기, 전장 근관까지의 대량·반복 교환 NaOCl, 보조 세정 활성화, 타원형/C형 근관 맞춤 술식이 제안됨. 다만 보조 소독법이 세균량을 예측 가능하게 더 줄인다는 일관된 임상 근거는 없다고 명시.
 
 ## Summary
 
-Successful endodontic treatment depends on infection control, and chemomechanical preparation is its most important phase. But instruments physically cannot reach the whole canal wall. Micro-CT studies show **~10–50% of round/small canals** and **10–80% of oval/flattened canals** remain unprepared after instrumentation, with the **apical third worst affected**. The reasons are geometric: a final instrument smaller than the initial canal diameter, curvature concentrating cutting on a subset of walls, and irregular oval/C-shaped/flattened anatomies that round rotary preparation cannot conform to. Histology confirms this directly — instrumented oval incisors retain **predentin and pulp remnants** on walls the file never touched.
+Successful endodontic treatment depends on infection control, and chemomechanical preparation is its most important phase. But instruments physically cannot reach the whole canal wall. Micro-CT studies show **~10–50% of round/small canals** and **10–80% of oval/flattened canals** remain unprepared after instrumentation, with figures often higher in the apical canal. The reasons are geometric: a final instrument smaller than the initial canal diameter, curvature concentrating cutting on a subset of walls, and irregular oval/C-shaped/flattened anatomies that round rotary preparation cannot conform to. Histology confirms this directly — instrumented oval incisors retain **predentin and pulp remnants** on walls the file never touched.
 
 These untouched recesses, isthmuses, and ramifications shelter **biofilm** that survives both mechanical debridement and irrigation. Even with 2.5% NaOCl (a 10²–10⁵-fold bacterial reduction, ~95–99%), bacteria remain detectable in **30–60% of apical-periodontitis canals** after preparation. Because instruments act mainly on the main canal, disinfection of recesses depends chiefly on the **chemical** action of irrigants and medicaments. The review therefore frames the clinical response as a **supplementary-disinfection** problem: enlarge the apical preparation adequately, prepare to full working length, irrigate with large/renewed volumes at sufficient needle depth, add **irrigant activation**, and adopt anatomy-adapted techniques for oval/C-shaped canals.
 
 ## Key Contributions
 
-- Quantifies **unprepared canal surface** as a primary, anatomy-driven cause of persistent infection: round/small ~10–50%, oval/flattened ~10–80%, apical third worst.
+- Quantifies **unprepared canal surface** as a primary, anatomy-driven cause of persistent infection: round/small ~10–50%, oval/flattened ~10–80%, often higher apically.
 - Explains the geometric causes (sub-diameter final file, curvature, non-round morphology) — actionable for instrument/sequence selection.
 - Connects untouched surface to the **biofilm-persistence → post-treatment apical periodontitis** chain, explaining why ~30–60% of canals remain bacteria-positive after preparation.
 - Establishes that, since files mostly shape the main canal, **chemical disinfection (irrigation/activation)** must do the work in recesses — motivating supplementary disinfection protocols.
