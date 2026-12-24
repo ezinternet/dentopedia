@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Animal study (9 Macaca fascicularis monkeys, 48 implants) showing that both immediately loaded and delayed-loaded titanium implants achieved significantly higher BIC and bone area within threads than unloaded submerged implants, with no significant difference between the two loading groups.
+Animal histomorphometric study (9 Macaca fascicularis, 48 mandibular implants, 3-month loading) comparing unloaded submerged healing, delayed loading, and immediate functional loading.
 
-(incomplete)
+Both loaded groups showed significantly higher BIC and bone area within threads than unloaded controls; immediate and delayed loading were not significantly different.
 
-(incomplete)
+The authors suggest loading itself may be a key factor in osseointegration, supporting the biological feasibility of immediate loading when primary stability is adequate.
 
 ## 세줄요약
 
-마카크 원숭이 9마리, 임플란트 48개 대상 조직형태계측 연구: 즉시 기능 부하군과 지연 부하군 모두 무부하 대조군보다 골-임플란트 접촉률(BIC) 및 나사산 내 골면적(BA)이 유의하게 높았으며, 두 부하군 간 유의한 차이는 없었음.
+원숭이 9마리(48개 임플란트)를 대상으로 무부하·지연부하·즉시부하를 비교한 조직형태계측 동물연구.
 
-(incomplete)
+지연부하·즉시부하 양군 모두 무부하 대조군 대비 골-임플란트 접촉률(Bone-to-Implant Contact, BIC) 및 나사산 내 골면적이 유의하게 높았으며, 두 부하군 간 차이는 없었음.
 
-(incomplete)
+저자들은 부하 자체가 골유착의 핵심 인자일 수 있다고 제안 — 초기 안정성이 충분한 경우 즉시부하의 생물학적 타당성을 뒷받침.
 
 ## 1. Document Information
 
