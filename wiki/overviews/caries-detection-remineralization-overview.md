@@ -146,7 +146,7 @@ Clinical takeaway: radiographs alone miss up to 71–100% of incipient occlusal 
 
 ### 신규 추가 (2026-06)
 
-- [[caries/urquhart-2019-nonrestorative-treatments-caries-network-meta-analysis]] — SR + network MA (ADA 가이드라인 근거): 비수복 우식 치료를 표면·치열별로 순위화 — **SDF·sealant+fluoride 병용이 병소 정지·역전에 최상위권** (sr+ma, 2019)
+- [[caries/urquhart-2019-nonrestorative-treatments-caries-network-meta-analysis]] — SR + network MA (ADA 가이드라인 근거): 비수복 우식 치료를 표면·치열별로 순위화 — **부위별 최선이 다름: 교합·인접면 실란트/레진침투+NaF, 치근 5,000 ppm F, 공동화 치관부 38% SDF** (sr+ma, 2019)
 - [[caries/chestnutt-2017-fissure-seal-fluoride-varnish-trial]] — RCT (1016명, 36개월): 제1대구치에서 **치면열구전색 vs 불소바니시 상아질 우식 유의차 없음**(19.6% vs 17.5%); 지역사회 프로그램에선 불소바니시가 비용효과 우위 (rct, 2017)
 
 - [[caries/hajishafiee-2023-ssb-taxation-sugars-caries-umbrella]] — Umbrella review (14 SRs): 20% volumetric SSB tax → free sugars ↓4.0–4.4 g/day → 0.03 fewer carious teeth/adult and 2.7–2.9% ↓ caries occurrence in children over 10y (HIC+LMIC); adds population/fiscal policy dimension to축 3 remineralization upstream prevention (umbrella sr, 2023)
