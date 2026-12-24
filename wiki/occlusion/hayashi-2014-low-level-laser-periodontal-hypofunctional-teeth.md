@@ -24,7 +24,7 @@ Rat experimental study (n=24, 4 groups): bite-raising appliance eliminated molar
 
 Occlusal hypofunction significantly thinned PDL and reduced alveolar bone BMD vs controls; LLL irradiation restored both to control levels and recovered bFGF/VEGF-positive cell counts (P<0.01 by 7 weeks).
 
-Controlled LLL irradiation may recondition hypofunctional periodontium before orthodontic movement, but evidence remains limited to animal models.
+Controlled LLL irradiation may recondition hypofunctional periodontium before orthodontic movement [inference], but evidence remains limited to animal models.
 
 ## 세줄요약
 
@@ -32,7 +32,7 @@ Controlled LLL irradiation may recondition hypofunctional periodontium before or
 
 교합 무자극은 치주인대(PDL) 두께와 치조골 골밀도(BMD)를 유의하게 감소시켰으나, LLL 조사 시 7주차에 이를 대조군 수준으로 회복시키고 bFGF·VEGF 양성세포도 회복했다(P<0.01).
 
-LLL이 교합저기능 치주조직을 교정치료 전 재조건화할 수 있음을 시사하나, 근거는 동물실험 수준에 머물러 있다.
+LLL이 교합저기능 치주조직을 교정치료 전 재조건화할 수 있음을 시사하나 [추론], 근거는 동물실험 수준에 머물러 있다.
 
 ## Summary
 
