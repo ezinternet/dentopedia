@@ -98,7 +98,7 @@ The evidence anchor is **Urquhart 2019**, the ADA-guideline network meta-analysi
 
 ## Related Papers
 
-- [[caries/urquhart-2019-nonrestorative-treatments-caries-network-meta-analysis]] — ADA-guideline NMA anchor (SDF & sealant+fluoride top-ranked)
+- [[caries/urquhart-2019-nonrestorative-treatments-caries-network-meta-analysis]] — ADA-guideline NMA anchor (top agent differs by site: sealant/infiltration + NaF, 5,000 ppm F on roots, 38% SDF for cavitated coronal)
 - [[caries/zheng-2025-silver-diamine-fluoride-vs-varnish-caries-prevention-rct]] — SDF > fluoride varnish for ECC (30-mo RCT)
 - [[caries/chen-2026-root-caries-toothpastes-network-meta-analysis]] — high-fluoride (5000 ppm) first-line for root caries
 - [[caries/yin-2025-arginine-dentifrice-childhood-caries-rct]] — 8% arginine fluoride-free anticaries
