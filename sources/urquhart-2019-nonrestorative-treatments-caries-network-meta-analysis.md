@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR + network meta-analysis (informing the ADA clinical practice guideline) ranking nonrestorative caries treatments — silver diamine fluoride (SDF) and sealant + fluoride combinations rank among the most effective for arresting/reversing lesions.
+SR + NMA (ADA guideline evidence) of multiple parallel and split-mouth RCTs comparing the full range of non- and micro-invasive caries interventions simultaneously across lesion type, surface, and dentition.
 
-(incomplete)
+The NMA favored sealant + 5% NaF varnish (occlusal), resin infiltration + 5% NaF varnish (approximal), and 5,000 ppm F toothpaste or gel (root) at low-to-moderate certainty; study-level data favored biannual 38% silver diamine fluoride for advanced cavitated coronal lesions, with black staining among the adverse events.
 
-(incomplete)
+Clinical implication: the review informs the ADA nonrestorative caries clinical practice guideline, so the choice of agent depends on lesion site and cavitation.
 
 ## 세줄요약
 
-체계적문헌고찰+네트워크 메타분석(ADA 임상진료지침 근거): 비복원 우식치료를 순위화 — 은나노다이아민불소(SDF)와 실란트+불소 조합이 병변 정지·역전에 가장 효과적인 축에 속함.
+SR+네트워크 메타분석(ADA 지침 근거) — 병변 유형·표면·치열별로 비복원 우식 중재법 전체를 동시 비교한 RCT들을 통합.
 
-(incomplete)
+NMA에서는 실란트+5% NaF 바니시(교합면), 레진침투+5% NaF 바니시(인접면), 5,000 ppm 불소 치약·겔(치근)이 가장 효과적(낮음~중등도 확실성); 진행된 공동화 치관부 병변은 개별 연구 자료상 38% 은 디아민 불소(SDF) 연 2회 도포가 최선, 이상반응에 흑색 착색 포함.
 
-(incomplete)
+임상적 의의: 이 리뷰는 ADA 비복원 우식 임상진료지침에 반영되며, 병변 부위와 공동화 여부에 따라 약제를 골라야 함.
 
 ## 1. Document Information
 - Journal of Dental Research 2019;98(1):14–26. ADA Council on Scientific Affairs expert panel. Informs Slayton 2018 JADA guideline.
@@ -42,7 +42,7 @@ SR + network meta-analysis (informing the ADA clinical practice guideline) ranki
 - Outcomes: (1) arrest/reversal of noncavitated and cavitated lesions on primary and permanent teeth; (2) adverse events.
 
 ## 4. Key Results and Benchmarks
-- Multiple agents effective for arresting/reversing lesions; SDF (e.g., 38%) and sealant + fluoride-varnish combinations rank highly across surfaces.
+- Effective agents differ by lesion: sealant or resin infiltration + 5% NaF varnish (occlusal, approximal), 5% NaF varnish (noncavitated facial/lingual), 5,000 ppm F (root), 38% SDF biannually (advanced cavitated coronal).
 - Effectiveness varies by lesion type (noncavitated vs cavitated), dentition, and surface (coronal vs root).
 - Adverse events minor (e.g., SDF staining).
 
