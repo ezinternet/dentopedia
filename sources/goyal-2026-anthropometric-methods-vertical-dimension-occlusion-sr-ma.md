@@ -15,19 +15,19 @@ Provides the missing quantitative layer under the OVD-determination narratives: 
 
 ## Three-line Summary
 
-Systematic review + meta-analysis (13 cross-sectional studies, 3275 participants, 11 anthropometric methods;
+SR+MA of 13 cross-sectional studies (3275 participants, 11 anthropometric methods) on how well body measurements correlate with the standard method of recording vertical dimension of occlusion (VDO).
 
-J Prosthet Dent 2026) finding anthropometric (facial/finger) measurements correlate highly overall with the standard OVD recording method — thumb length strongest overall (r ≈ 0.63 common / 0.57 random), distal outer-canthus–rima-oris strongest in men (≈0.57–0.58), little-finger length strongest in women (≈0.46) — but with very high heterogeneity (I² up to 99%) and high risk of bias in patient selection/index test.
+Thumb length correlated best overall (common effects 0.63, random effects 0.57); the outer canthus–rima oris distance was best in men (0.57 and 0.58) and little finger length in women (0.46), with heterogeneity of 86–99%.
 
-(incomplete)
+These measurements can support VDO recording but should not be the only method [inference]: the correlations are moderate, and most studies had high risk of bias in patient selection and the index test.
 
 ## 세줄요약
 
-체계적 문헌고찰 + 메타분석(13편 단면연구, 3275명, 11개 인체계측법;
+신체 계측값이 표준 교합고경(Vertical Dimension of Occlusion, VDO) 기록법과 얼마나 상관하는지 본 단면연구 13편(3275명, 계측법 11가지)의 체계적 문헌고찰·메타분석.
 
-J Prosthet Dent 2026) — 인체계측(안면·손가락) 측정이 표준 OVD 기록법과 전반적으로 높은 상관;
+전체에서는 엄지 길이의 상관이 가장 높았고(공통효과 0.63, 무작위효과 0.57), 남성은 외안각–구열 거리(0.57, 0.58), 여성은 새끼손가락 길이(0.46)였다; 이질성은 86–99%로 매우 컸다.
 
-전체 최강은 엄지 길이(r≈0.63 고정/0.57 임의), 남성은 외안각–구열 거리(≈0.57–0.58), 여성은 새끼손가락 길이(≈0.46). 단 이질성 매우 높고(I² 최대 99%) 환자선정·index test 비뚤림 위험 높음.
+VDO 기록의 보조 수단은 될 수 있으나 단독으로 쓰지 않는 편이 좋다 [추론]; 상관은 중등도이고 대부분의 연구가 환자 선정과 지표 검사에서 비뚤림 위험이 높았다.
 
 ## 1. Document Information
 
