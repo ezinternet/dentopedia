@@ -15,19 +15,19 @@ Identifies the specific failure origins (strength-limiting defects) in CAD/CAM f
 
 ## Three-line Summary
 
-In vitro fractographic study (n=168 specimens, 7 zirconia materials, 3–5 mol% Y) showing CAM-milling defects dominate as-sintered strength while polishing shifts failure to intrinsic subsurface pores and grain clusters.
+In vitro fractographic study (24 four-point bend specimens per group, 7 commercial CAD/CAM zirconia materials, 3–5 mol% Y, FE-SEM + EDS at fracture origins) comparing as-sintered versus high-polished surface states.
 
-(incomplete)
+CAM-milling defects (surface gouges, edge chips) dominated fracture origins in as-sintered specimens; high-polishing shifted failure to intrinsic flaws (pores, grain clusters, foreign inclusions) — raising mean strength, while Weibull modulus generally decreased (not significantly); two high-translucency 5Y groups were unaffected.
 
-(incomplete)
+EDS identified manufacturing contaminants (Al, Si, Ca, Fe) at fracture origins in some blanks, demonstrating that blank quality variation across manufacturers is a clinically relevant but opaque risk factor.
 
 ## 세줄요약
 
-7종 CAD/CAM 지르코니아(3–5Y) 굴곡강도·파절기원 연구로, as-sintered 시편은 CAM 밀링 결함이, 고연마 시편은 내재 공극·결정립 집합이 파절 기원임을 FE-SEM 파절기술로 규명했다.
+7종 CAD/CAM 지르코니아(3–5Y, 군당 24개 4점 굽힘 시편) as-sintered vs 고연마 상태의 굴곡강도·Weibull 계수·파절기원 FE-SEM+EDS 비교.
 
-(incomplete)
+As-sintered: 밀링 결함(표면 스크래치·에지 칩)이 파절 기원 지배; 고연마 후: 내재 결함(공극·결정립 집합·이물질 개재물)으로 기원 전환 — 평균 강도는 증가, Weibull 계수는 대체로 감소(유의하지 않음); 고투명 5Y 2개 군은 영향 없음.
 
-(incomplete)
+EDS에서 파절기원의 제조 오염물(Al·Si·Ca·Fe) 확인 — 제조사별 블랭크 품질 차이가 임상적으로 중요하나 불투명한 위험 인자.
 
 ## 1. Document Information
 
