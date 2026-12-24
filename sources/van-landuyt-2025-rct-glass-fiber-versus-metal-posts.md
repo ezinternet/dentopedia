@@ -18,19 +18,19 @@ Provides the longest-term (15-year) RCT evidence on the fiber-vs-metal post ques
 
 ## Three-line Summary
 
-15-year RCT (131 patients, 182 restorations): glass-fiber posts trended toward higher success/survival (prefab 59.2%/68.5%) than metal posts (48.0%/53.6%), but post material had NO statistically significant effect;
+15-year RCT (KU Leuven; 131 patients, 182 post-and-single-crown restorations randomized to metal ParaPost XT vs prefabricated or custom glass-fiber posts; 91.6% recall at mean 179.6 months) — a long-term randomized post-material trial.
 
-metal posts failed more by root fracture.
+Kaplan-Meier analysis showed a consistent non-significant trend favoring prefabricated glass-fiber posts (success 59.2%, survival 68.5%) over metal posts (48.0%, 53.6%), but post material had no statistically significant effect on either outcome; metal-post failures occurred more often by root fracture (non-restorable), while fiber-post failures were more repairable.
 
-(incomplete)
+The 15-year failure-mode difference — metal → root fracture, fiber → repairable — is the more clinically actionable finding than the non-significant survival trend, which may favor fiber posts when retrievability matters [inference].
 
 ## 세줄요약
 
-15년 추적 RCT(환자 131명, 수복 182건): 유리섬유 포스트가 금속 포스트보다 성공·생존율이 높은 경향(기성 59.2%/68.5% vs 금속 48.0%/53.6%)이었으나 포스트 재료 자체의 통계적 유의 효과는 없었고, 금속 포스트는 치근파절로 실패하는 비율이 더 높았음.
+15년 추적 RCT (KU Leuven; 환자 131명, 포스트+단관 수복 182건, 금속 ParaPost XT vs 기성·맞춤 유리섬유 포스트 무작위 배정; 평균 179.6개월 시점 91.6% 재참여) — 장기 추적 포스트 재료 무작위 임상연구.
 
-(incomplete)
+카플란-마이어 분석에서 기성 유리섬유 포스트가 비유의적이지만 일관된 경향으로 금속 포스트보다 우위 (성공 59.2%/68.5% vs 48.0%/53.6%); 포스트 재료의 통계적 유의 효과 없음; 금속 포스트는 치근파절(수복 불가)이 더 빈번, 유리섬유 포스트는 수리 가능한 실패가 더 많음.
 
-(incomplete)
+15년 파절 양상 차이 — 금속→치근파절, 섬유→수리 가능 — 가 비유의적 생존율 경향보다 임상적으로 더 중요한 발견이며, 수리 가능성을 중시한다면 섬유 포스트를 고려할 근거가 될 수 있다 [추론].
 
 ## 1. Document Information
 
