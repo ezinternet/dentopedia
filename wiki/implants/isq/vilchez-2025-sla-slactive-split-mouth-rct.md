@@ -24,17 +24,17 @@ relations:
 
 Dual-center split-mouth RCT (n=68, 136 Straumann Bone Level Tapered Roxolid implants, 12 months post-loading) comparing modified SLActive (hydrophilic) vs conventional SLA surface chemistry within the same patients.
 
-Primary outcome MBL change from loading to 12 months was equivalent (−0.04 vs −0.07 mm, p=0.658); ISQ was identical at placement (73.0 vs 72.3, p=0.636) and at 8 weeks (75.5 vs 75.9, p=0.805); post-loading survival was 100% in both groups.
+Loading-to-12-month bone change (primary) did not differ (−0.04 vs −0.07 mm, p=0.658), nor did ISQ; change from baseline to 12 months favoured SLA (MD 0.15 mm, p=0.024), which the authors judged clinically insignificant.
 
-Surface chemistry (SLA vs SLActive) does not meaningfully differentiate ISQ trajectories or peri-implant bone stability at 12 months when implant macrodesign is identical; implant placement factors appear more influential than surface hydrophilicity.
+Surface chemistry made no clinically relevant difference to stability or bone level at 12 months.
 
 ## 세줄요약
 
 이중기관 분할구강 무작위대조시험 (RCT, n=68, Straumann Bone Level Tapered Roxolid 임플란트 136개, 부하 후 12개월): 동일 환자 내에서 변형 SLActive(친수성) vs 기존 SLA 표면화학 비교.
 
-1차 결과(부하→12개월 변연골 소실 변화량) 동등(−0.04 vs −0.07 mm, p=0.658); 임플란트 안정성 지수 (Implant Stability Quotient, ISQ)도 식립 시(73.0 vs 72.3, p=0.636) 및 8주(75.5 vs 75.9, p=0.805) 모두 동등; 부하 후 생존율 양군 100%.
+1차 결과(부하→12개월 골 변화)는 차이 없음(−0.04 vs −0.07 mm, p=0.658), ISQ도 차이 없음; 다만 기저선→12개월 변화는 SLA가 유리했다(평균차 0.15 mm, p=0.024; 저자 판단상 임상적 의미 없음).
 
-임플란트 거시설계가 동일하면 표면화학(SLA vs SLActive)은 ISQ 궤적이나 골 안정성을 유의하게 차별화하지 못하며, 표면 친수성보다 식립 관련 인자가 더 영향력 있음.
+표면 화학 차이는 12개월 안정성과 골 수준에 임상적으로 의미 있는 차이를 만들지 않았다.
 
 ## Summary
 
