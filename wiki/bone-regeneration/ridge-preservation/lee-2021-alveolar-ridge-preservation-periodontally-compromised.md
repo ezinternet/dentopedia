@@ -24,7 +24,7 @@ Retrospective cohort (Seoul National University, n=418 periodontally compromised
 
 ARP cut implant-placement infeasibility from 4.7% to 0.8%, and "no ARP" was an independent multivariable predictor of greater horizontal, vertical, and total bone augmentation need at implant surgery.
 
-This study is specifically relevant to infected/periodontally compromised sockets — the real-world majority of extractions — where ARP is defensible and beneficial rather than over-treatment, qualifying narratives that ARP is routinely unnecessary.
+This study is specifically relevant to infected/periodontally compromised sockets — the real-world majority of extractions — where this retrospective chart analysis suggests ARP may help, with similar implant failure before loading.
 
 ## 세줄요약
 
@@ -32,7 +32,7 @@ This study is specifically relevant to infected/periodontally compromised socket
 
 ARP 시행 시 임플란트 식립 불가율이 4.7%→0.8%로 감소했고, 다변량 모형에서 무ARP가 수평·수직·총 골증대 필요성의 독립 예측인자였다.
 
-이 연구는 실제 임상에서 다수를 차지하는 감염/치주 손상 발치와에 특화되며, ARP가 해당 조건에서 과잉치료가 아닌 정당하고 유익한 중재임을 지지한다.
+이 연구는 실제 임상에서 다수를 차지하는 감염/치주 손상 발치와에 특화되며, 후향 차트 분석이므로 ARP가 도움이 될 수 있음을 시사하며, 부하 전 임플란트 실패는 유사했다.
 
 ## Summary
 
