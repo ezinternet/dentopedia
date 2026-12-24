@@ -22,19 +22,19 @@ relations:
 
 ## Three-line Summary
 
-Systematic review (16 studies, 1227 patients; no meta-analysis) — the first cross-modality synthesis of xerostomia's impact on restorations, implants, periodontal therapy, prostheses, and patient-reported outcomes across Sjögren's, radiation-induced, medication-induced, and other etiologies.
+Systematic review (16 studies, 1227 patients; no meta-analysis) — a cross-modality synthesis of xerostomia's impact on restorations, implants, periodontal therapy, prostheses, and patient-reported outcomes across Sjögren's, radiation-induced, medication-induced, and other etiologies.
 
-Xerostomia roughly doubles–triples restoration failure risk (HR ~2.6–2.9, driven by recurrent caries); implant survival remains >90% average (~94%) in autoimmune xerostomia but is distinctly lower in radiation-induced cases (~86.7% success, Albrektsson criteria, early first-year failures); no major periodontal-therapy penalty was identified.
+Xerostomia roughly doubles–triples restoration failure risk (HR ~2.6–2.9, driven by recurrent caries); implant survival remains >90% average (~94%) in autoimmune xerostomia but is distinctly lower in radiation-induced cases (~86.7% success, Albrektsson criteria, early first-year failures); periodontal therapy may be modestly compromised.
 
-GRADE certainty is low-to-moderate throughout, 10/16 studies have serious risk of bias; in clinical practice, xerostomic patients need high-fluoride regimens and more cautious implant case selection in post-radiotherapy settings.
+GRADE certainty is low-to-moderate throughout, most studies have high to serious risk of bias; in clinical practice, xerostomic patients need high-fluoride regimens and more cautious implant case selection in post-radiotherapy settings.
 
 ## 세줄요약
 
-체계적 문헌고찰 (16편, n=1227; 메타분석 불가) — 구강건조증(Xerostomia)이 보철물·임플란트·치주치료·의치·PRO에 미치는 영향을 쇼그렌·방사선·약물 유발 등 원인별로 비교한 최초 교차 치료방식 종합.
+체계적 문헌고찰 (16편, n=1227; 메타분석 불가) — 구강건조증(Xerostomia)이 보철물·임플란트·치주치료·의치·PRO에 미치는 영향을 쇼그렌·방사선·약물 유발 등 원인별로 비교한 교차 치료방식 종합.
 
-구강건조증은 수복물 실패 HR ~2.6–2.9배 상승(재발 우식 주원인); 임플란트 생존율은 자가면역 원인(쇼그렌)에서 ~94% 유지, 방사선 유발에서 ~86.7%(Albrektsson 기준)로 유의하게 낮고 첫 1년 내 조기 실패; 치주치료 결과 차이는 크지 않음.
+구강건조증은 수복물 실패 HR ~2.6–2.9배 상승(재발 우식 주원인); 임플란트 생존율은 자가면역 원인(쇼그렌)에서 ~94% 유지, 방사선 유발에서 ~86.7%(Albrektsson 기준)로 유의하게 낮고 첫 1년 내 조기 실패; 치주치료는 다소 불리할 수 있음.
 
-GRADE 근거수준 낮음~중등도, 62.5% 연구가 심각 비뚤림; 구강건조증 환자에서 고불소 예방 강화 + 방사선 유발 시 임플란트 증례 선정 신중이 임상 핵심.
+GRADE 근거수준 낮음~중등도, 대부분 연구가 높음~심각 비뚤림; 구강건조증 환자에서 고불소 예방 강화 + 방사선 유발 시 임플란트 증례 선정 신중이 임상 핵심.
 
 ## Summary
 
@@ -44,7 +44,7 @@ Clinically: in xerostomic patients (구강건조증), anticipate higher preventi
 
 ## Key Contributions
 
-- First cross-modality synthesis of xerostomia outcomes across restorations, implants, periodontal therapy, prostheses, and PROs, stratified where possible by etiology.
+- Cross-modality synthesis of xerostomia outcomes across restorations, implants, periodontal therapy, prostheses, and PROs, stratified where possible by etiology.
 - Quantifies the restoration-failure penalty (HR ~2.6–2.9) absent from prior implant-only reviews.
 - Separates the **autoimmune vs radiation** implant story: high survival for Sjögren's, elevated early failure for post-radiotherapy.
 - Provides material guidance (fluoride-releasing GIC) for radiation-induced xerostomia restorations.
@@ -69,7 +69,7 @@ Clinically: in xerostomic patients (구강건조증), anticipate higher preventi
 6. **Periodontal (2 studies, GRADE low)**: Kaur 2018 slower early gingival improvement (mouth-breathers), equalized by 12 weeks; Sparrow 2021 no maintenance-phase difference in probing depth/plaque. **No major long-term periodontal-therapy difference.**
 7. **Patient-reported outcomes (GRADE moderate)**: consistent OHRQoL gains post-implant rehab (Hosseini OHIP-49 47.5→30.4; Maarse OHIP-14 33.7→28.8 over 18 mo), but Sjögren's scores persistently worse than controls.
 8. **Prosthesis retention (very low)**: only Isidor 1999 (n=8) — no implant-retained dentures lost/remade over 2 y.
-9. **Risk of bias / certainty**: 10/16 (62.5%) serious RoB; single RCT high RoB; GRADE low-to-moderate across outcomes.
+9. **Risk of bias / certainty**: most studies high to serious RoB; single RCT high RoB; GRADE low-to-moderate across outcomes.
 
 ## Related Papers
 
