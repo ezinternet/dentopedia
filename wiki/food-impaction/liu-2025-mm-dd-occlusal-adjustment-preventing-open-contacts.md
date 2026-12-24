@@ -23,18 +23,20 @@ relations:
 ---
 
 ## Three-line Summary
-Retrospective single-operator study (124 single-tooth posterior implants, 100 patients, 2–21.5 yr follow-up) testing the MM-DD occlusal adjustment — at crown delivery, selectively relieving the mesial-occlusal surface of the mesial adjacent tooth and the distal-occlusal surface of the distal adjacent tooth so adjacent teeth can drift toward the implant crown.
 
-Open-contact incidence fell from 46.7% (conventional historical control, n=49) to 2.7% (MM-DD, n=75; p<0.001); Kaplan–Meier contact survival was 99.1%/97.5%/96.2% at 5/10/15 yr vs 66.7%/53.3% for controls; food impaction 3.2% vs 86.7%, 5-yr marginal bone change <0.3 vs 0.9 mm (p<0.05).
+Retrospective single-clinician study of 124 single-tooth posterior implants in 100 patients (2–21.5 years), comparing mesial–mesial/distal–distal (MM-DD) occlusal adjustment of adjacent teeth (n=75) with conventional adjustment (n=49).
 
-MM-DD is a preventive, chairside-only protocol applied at crown delivery that harnesses physiologic mesial drift to maintain proximal contacts; benefit was highest in second molars, older patients, and mandibular molars, though prospective RCT validation is still needed.
+Open contacts occurred in 2.7% with MM-DD vs 46.7% with conventional adjustment (p<0.001), and 96.2% of MM-DD contacts were intact at 15 years; food impaction was reported in 86.7% of patients with open contacts vs 3.2% without.
+
+MM-DD is a simple preventive step at crown delivery with a large reported effect, but it was not randomized and came from one clinician, so prospective confirmation is needed.
 
 ## 세줄요약
-단일 술자 후향 연구(124 단일 구치부 임플란트·100명·2–21.5년): crown 장착 시 근심 인접치의 근심교합면과 원심 인접치의 원심교합면을 선택 삭제해 인접치가 임플란트 방향으로 mesial drift하도록 유도하는 MM-DD 교합조정 효과 검증.
 
-Open contact 발생률 46.7%(전통 대조군)→2.7%(MM-DD, p<0.001); KM 접촉 생존율 5/10/15년 99.1/97.5/96.2% vs 대조군 66.7/53.3%; 식편압입 3.2% vs 86.7%, 5년 변연골 소실 <0.3 vs 0.9 mm.
+단일 술자의 후향적 연구(100명, 구치부 단일 임플란트 124개, 2–21.5년)로, 인접치의 근심-근심/원심-원심(MM-DD) 교합조정(n=75)과 통상 조정(n=49)을 비교했다.
 
-MM-DD는 치과의자 단계에서 crown 장착 시 한 번만 시행하는 예방적 교합조정으로, 하악 구치·고령 환자·제2대구치에서 효과가 크나 무작위 대조시험 검증이 필요하다.
+개방 접촉은 MM-DD 2.7% vs 통상 조정 46.7%였고(p<0.001) MM-DD군 접촉의 96.2%가 15년에 유지됐다; 식편압입은 개방 접촉이 있는 환자의 86.7%, 없는 환자의 3.2%에서 보고됐다(두 조정법의 비교가 아님).
+
+크라운 장착 시 할 수 있는 간단한 예방 조치로 보고된 효과는 크지만, 무작위 배정이 아니고 술자가 한 명이라 전향적 확인이 필요하다.
 
 ## Summary
 Open proximal contacts adjacent to posterior implants are common (literature 34–66%, mandible-predominant) and lead to food impaction, peri-implant inflammation, proximal bone loss, and lower satisfaction. The root cause is a biomechanical mismatch: PDL-supported natural teeth keep drifting mesially under function, while an osseointegrated implant is ankylosed and cannot follow — so a gap opens on the implant's adjacent surfaces. Existing management (splinting, periodic recontouring, over-contoured proximal surfaces) is reactive and inconsistent over the long term.
