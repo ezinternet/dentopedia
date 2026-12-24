@@ -123,7 +123,7 @@ Denominator (single source): natural background **3110 µSv/yr ≈ 8.52 µSv/day
 - [[radiology/benchimol-2018-collimation-panoramic-effective-dose-reduction]] — panoramic dose + collimation
 - [[radiology/charuakkra-2023-low-dose-cbct-image-dose-comparison]] — ~6× adult low-dose reduction
 - [[radiology/oenning-2019-halve-dose-paediatric-cone-beam-ct]] — ~45% paediatric reduction (ALADAIP)
-- [[radiology/schindler-2025-panoramic-thyroid-eye-lens-dose]] — organ doses underpinning shielding discontinuation
+- [[radiology/schindler-2025-panoramic-thyroid-eye-lens-dose]] — low organ doses from panoramic (shielding itself not tested)
 - [[radiology/benavides-2023-patient-shielding-dentomaxillofacial-radiography]] — shielding-discontinuation consensus
 - [[radiology/makdissi-2016-effects-device-position-operators-radiation]] — handheld PA operator (not patient) dose
 
