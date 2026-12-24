@@ -18,19 +18,19 @@ tags: [gbr, prf, bio-collagen, ridge-preservation, seibert-class-i, posterior, s
 
 ## Three-line Summary
 
-Retrospective study (n=44, 22 per group) comparing simplified GBR (Bio-collagen + autologous PRF membrane) versus classical GBR (Bio-Oss + Bio-Gide) for posterior Seibert Class I horizontal ridge defects.
+Retrospective study (abstract only) of 44 posterior Seibert Class I ridge defects: Bio-collagen covered with a PRF membrane (simplified GBR, n=22) vs Bio-Oss plus Bio-Gide (classical GBR, n=22).
 
-Simplified GBR produced 1.50 mm horizontal width gain vs 1.83 mm in the classical group at 6-month CBCT; buccal contour Type A (good) was comparable in both groups (64% vs 50% [calc]) and Type C (poor) was lower in the simplified group (5% vs 14%).
+Mean horizontal width gain at 6 months was 1.50 mm with simplified and 1.83 mm with classical GBR; good (Type A) buccal contour was seen in 14 and 11 sites, and poor (Type C) in 1 and 3.
 
-The 0.33 mm [calc] gap in horizontal gain is likely clinically minor for minor posterior ridge defects, suggesting Bio-collagen + PRF is a cost-effective biologic alternative to xenograft + collagen membrane for this indication.
+Simplified GBR is a possible option for minor posterior defects, but the abstract gives no between-group p-value, so neither equivalence nor lower cost is shown.
 
 ## 세줄요약
 
-후향적 연구(n=44, 군당 22명): 후방 Seibert Class I 수평 결손에 단순화 GBR(Bio-collagen + 자가 PRF막) vs 고전적 GBR(Bio-Oss + Bio-Gide)을 비교하였다.
+후방 Seibert Class I 치조제 결손 44개를 다룬 후향적 연구(초록 기반): Bio-collagen을 혈소판 풍부 섬유소(Platelet-Rich Fibrin, PRF) 막으로 덮은 단순화 GBR(n=22)과 Bio-Oss + Bio-Gide의 고전적 GBR(n=22)을 비교했다.
 
-단순화 GBR군의 수평폭경 증가는 1.50 mm로 고전적 GBR군(1.83 mm)보다 0.33 mm [계산] 적었으나, 협측 윤곽 Type A 비율(64% vs 50%)·Type C 비율(5% vs 14%)에서 단순화군이 비열등한 경향을 보였다.
+6개월 평균 수평 폭 증가는 단순화 1.50 mm, 고전적 1.83 mm였다; 양호한 협측 윤곽(Type A)은 14개와 11개, 불량(Type C)은 1개와 3개였다.
 
-두 군 간 차이는 임상적으로 미미하여, 경미한 후방 치조제 결손에는 Bio-collagen + PRF가 이종골 + 콜라겐막의 비용 효과적 대안이 될 수 있음을 시사한다.
+작은 후방 결손에서 단순화 GBR은 가능한 선택지이나, 초록에 군간 p값이 없어 동등성이나 비용 절감이 입증된 것은 아니다.
 
 ## Summary
 
