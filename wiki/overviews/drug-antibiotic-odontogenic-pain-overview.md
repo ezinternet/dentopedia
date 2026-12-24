@@ -23,8 +23,8 @@ source: synthesis
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - **핵심 원칙 하나: 치통 = 감염이 아니다.** 증상성 비가역적 치수염 (Symptomatic Irreversible Pulpitis, SIP), 치수괴사 + 국소농양 (Localized Acute Apical Abscess, LAAA), 치관주위염 (Pericoronitis) — 모두 항생제가 치료가 아니다. 1차 처치는 항상 **결정적 보존 치과치료 (Definitive Conservative Dental Treatment, DCDT): 발수·근관치료·절개배농.** [확인]
-> - **ADA 2019 CPG (Lockhart + Tampi)**: SIP±근단치주염 (Symptomatic Apical Periodontitis, SAP) → 항생제 **강한 비권고 (낮은 확실성)**. 치수괴사 + 국소농양 → 항생제 **조건부 비권고 (매우 낮은 확실성)**. 즉시 DCDT 불가 시에만 **지연처방 (delayed prescription)** 옵션: amoxicillin 500 mg 1일 3회. [확인]
+> - **핵심 원칙 하나: 치통 = 감염이 아니다.** 증상성 비가역적 치수염 (Symptomatic Irreversible Pulpitis, SIP), 치수괴사 + 국소농양 (Localized Acute Apical Abscess, LAAA), 치관주위염 (Pericoronitis) — 항생제는 근본 치료가 아니다 (예외: 즉시 처치가 안 되는 LAAA는 아래 지침처럼 처방 제안). 1차 처치는 항상 **결정적 보존 치과치료 (Definitive Conservative Dental Treatment, DCDT): 발수·근관치료·절개배농.** [확인]
+> - **ADA 2019 CPG (Lockhart + Tampi)**: SIP±근단치주염 (Symptomatic Apical Periodontitis, SAP) → 항생제 **강한 비권고 (낮은 확실성)**. **즉시 DCDT 불가 시**: 치수괴사+SAP는 조건부 비권고(치료가 불가하면 지연처방, delayed prescription), **치수괴사 + 국소 급성 근단농양은 조건부 처방 제안** (amoxicillin 500 mg 1일 3회 또는 penicillin VK 500 mg 1일 4회, 3–7일; 매우 낮은 확실성) + 긴급 의뢰. 즉시 DCDT 가능 시 보조 항생제는 비권고. [확인]
 > - **근관치료 후 예방 항생제**: Shamszadeh 2021 SR+MA (8 RCT, n=690) — 통증 5개 시점 모두 SMD 유의하지 않음 (전부 p>0.05). 근관치료 후 항생제 예방 투여는 근거 없음. [확인]
 > - **유럽 근관치료 항생제 지침 (Segura-Egea 2017, ESE 공식)**: SIP·치수괴사·급성 근단치주염·국소 급성 근단농양 → 항생제 **NO**. 발열(≥38°C)·개구장애 (Trismus)·림프절병증·광범위 봉와직염 동반 시에만 **YES**. 유럽 치과의사 40–86%가 금기 상황에서 처방 중. [확인]
 > - **급성 치성감염 경험적 항생제 (Teoh 2021, SR, n=8편)**: 채택된 거의 모든 요법이 임상 성공; **무항생제와 비교한 무작위 연구 2편은 상반됨**(1편 차이 없음, 1편은 항생제군 증상이 약 2일 짧음; 두 연구 모두 무항생제군 악화 없음). 1차 = 배농·감염원 제거; 항생제는 전신 침범 시에만 보조. 광범위 1차 처방 불필요 — 좁은 스펙트럼 (amoxicillin)으로 충분. [확인]
@@ -36,7 +36,7 @@ source: synthesis
 
 ## Three-line Summary
 
-Synthesis of 10 papers (ADA CPG, 4 SR+MA, 2 SR, 3 narrative reviews) on antibiotic use for dental pain, pulpal/periapical conditions, and odontogenic infections: the unifying principle is that pain is not infection — systemic antibiotics are contraindicated for symptomatic irreversible pulpitis, pulp necrosis with localized abscess, and uncomplicated pericoronitis; definitive conservative dental treatment (DCDT: pulpotomy/pulpectomy/RCT/I&D) is invariably first-line, with antibiotics justified only when infection spreads beyond the periodontium with systemic signs (fever ≥38°C, trismus, lymphadenopathy, cellulitis).
+Synthesis of 10 papers (ADA CPG, 4 SR+MA, 2 SR, 3 narrative reviews) on antibiotic use for dental pain, pulpal/periapical conditions, and odontogenic infections: the unifying principle is that pain is not infection — systemic antibiotics are not indicated for symptomatic irreversible pulpitis or uncomplicated pericoronitis, and for localized acute apical abscess they are suggested only when definitive treatment is not immediately available; definitive conservative dental treatment (DCDT: pulpotomy/pulpectomy/RCT/I&D) is invariably first-line, with antibiotics justified only when infection spreads beyond the periodontium with systemic signs (fever ≥38°C, trismus, lymphadenopathy, cellulitis).
 
 Prophylactic antibiotics do not reduce post-endodontic pain or swelling at any time point (Shamszadeh 2021 SR+MA, 8 RCTs, n=690; all SMDs non-significant), and a US PBRN prospective study (Law 2026, n=1,723) found 1-in-5 post-RCT patients received antibiotics anyway — with sociodemographic equity gaps showing minority patients prescribed more, not because of greater clinical need; European surveys document 40–86% inappropriate prescribing for endodontic conditions (Segura-Egea 2017), and pericoronitis drives inappropriate prescribing for ~75% of dentists (Schmidt 2021 SR, 11 studies).
 
@@ -44,7 +44,7 @@ When genuine odontogenic infection warrants antibiotics, narrow-spectrum (amoxic
 
 ## 세줄요약
 
-10편 (ADA CPG·SR+MA 4·SR 2·narrative 3) 종합: 통합 원칙은 **통증 ≠ 감염** — 증상성 비가역적 치수염 (SIP)·치수괴사 + 국소농양·비복잡 치관주위염에 전신 항생제 금기; 결정적 보존 치과치료 (DCDT: 발수·근관치료·근관형성·절개배농)가 불변의 1차 처치; 항생제는 감염이 치주를 넘어 전신 징후 (발열 ≥38°C·개구장애·림프절병증·봉와직염)를 동반할 때만 정당화.
+10편 (ADA CPG·SR+MA 4·SR 2·narrative 3) 종합: 통합 원칙은 **통증 ≠ 감염** — 증상성 비가역적 치수염 (SIP)·비복잡 치관주위염에는 전신 항생제를 쓰지 않으며, 국소 급성 근단농양은 즉시 처치가 안 될 때만 처방을 제안; 결정적 보존 치과치료 (DCDT: 발수·근관치료·근관형성·절개배농)가 불변의 1차 처치; 항생제는 감염이 치주를 넘어 전신 징후 (발열 ≥38°C·개구장애·림프절병증·봉와직염)를 동반할 때만 정당화.
 
 예방 항생제는 근관치료 후 통증·부종을 어느 시점에서도 유의미하게 감소시키지 않으며 (Shamszadeh 2021 SR+MA, 8 RCT, n=690; 전 시점 SMD 비유의), 미국 PBRN 전향 연구 (Law 2026, n=1,723)에서 5명 중 1명이 근관치료 후 항생제를 받았고 — 소수 인종·저학력 환자에게 과처방되는 형평성 격차 존재; 유럽 치과의사의 40–86%가 근관 치료 상태에서 부적절 처방 (Segura-Egea 2017), 치관주위염에서 ~75%가 항생제 처방 (Schmidt 2021 SR, 11편).
 
@@ -77,12 +77,13 @@ Inflammatory dental pain is driven by chemical mediators (prostaglandins, cytoki
 | Condition | Abbreviation | Antibiotic? | Recommendation strength | Certainty |
 |---|---|---|---|---|
 | Symptomatic irreversible pulpitis ± SAP | SIP±SAP | **NO** — refer for DCDT | Strong | Low |
-| Pulp necrosis + symptomatic AP | PN-SAP | **NO preferred**; delayed Rx if DCDT unavailable | Conditional | Very low |
-| Pulp necrosis + localized acute apical abscess | PN-LAAA | **NO preferred**; delayed Rx if DCDT unavailable | Conditional | Very low |
+| Pulp necrosis + symptomatic AP, no immediate DCDT | PN-SAP | **NO**; delayed Rx if DCDT not feasible | Conditional | Very low |
+| Pulp necrosis + localized acute apical abscess, no immediate DCDT | PN-LAAA | **YES (suggested)**: amoxicillin 500 mg TID or penicillin VK 500 mg QID, 3–7 d + urgent referral | Conditional | Very low |
+| Necrotic conditions with immediate DCDT | PN-SAP / PN-LAAA | **NO** adjunct | Strong | Very low |
 | Any of above + systemic signs | — | DCDT + amoxicillin; escalate if needed | Good Practice | — |
 | Any of above, DCDT immediately available | — | No antibiotic needed | Good Practice | — |
 
-**Delayed prescription option**: When DCDT cannot be arranged immediately (access, after-hours), offer **amoxicillin 500 mg TID** as a delayed prescription — patient fills only if symptoms worsen before the dental appointment. Evidence: patient satisfaction equivalent between delayed and immediate prescribing (91% vs 86%, moderate certainty); antibiotic harms avoided when DCDT succeeds.
+**Delayed prescription option (PN-SAP only; for localized acute apical abscess the guideline suggests prescribing straight away)**: When DCDT cannot be arranged immediately (access, after-hours), offer **amoxicillin 500 mg TID** as a delayed prescription — patient fills only if symptoms worsen before the dental appointment. Evidence: patient satisfaction equivalent between delayed and immediate prescribing (91% vs 86%, moderate certainty); antibiotic harms avoided when DCDT succeeds.
 
 **Harm context (Tampi 2019)**: ~50 million dental antibiotic prescriptions/year in the US, 30–85% potentially inappropriate; ~23,000 US deaths/year from antibiotic-resistant infections; 14% of community-associated *C. difficile* preceded by antibiotic use. Only 3 penicillin RCTs underlie the evidence base — none with amoxicillin, clindamycin, or azithromycin.
 
@@ -258,10 +259,11 @@ Patient presents with dental pain, swelling, or odontogenic infection
                               YES             NO
                                │              │
                                ▼              ▼
-                         DCDT only    DCDT + delayed
-                         No antibiotic prescription option
+                         DCDT only    SIP: no antibiotic
+                         No antibiotic PN-SAP: delayed Rx
+                                      PN-LAAA: prescribe now
                                       (Amoxicillin 500mg TID)
-                                      fill only if needed
+                                      + urgent referral
 
                             Pericoronitis?
                                       │
@@ -295,7 +297,7 @@ Patient presents with dental pain, swelling, or odontogenic infection
 | Claim | Level | Source |
 |---|---|---|
 | SIP: antibiotics ineffective, DCDT first-line | Strong (CPG, SR+MA, narrative review consensus) | Lockhart 2019, Tampi 2019, Segura-Egea 2017 |
-| PN-LAAA: antibiotics not routinely recommended | Moderate (conditional CPG + limited RCTs) | Lockhart 2019, Tampi 2019 |
+| PN-LAAA: no adjunct with immediate DCDT; prescribe if DCDT not immediately available | Very low (conditional CPG) | Lockhart 2019, Tampi 2019 |
 | Post-endodontic prophylaxis: no benefit | Moderate (SR+MA, 8 RCT, n=690) | Shamszadeh 2021 |
 | Drainage = primary for odontogenic infection | Moderate (SR) | Teoh 2021 |
 | Antibiotic versus none after drainage | Low (two conflicting trials in SR: no difference; about 2 days shorter symptoms) | Teoh 2021 |
