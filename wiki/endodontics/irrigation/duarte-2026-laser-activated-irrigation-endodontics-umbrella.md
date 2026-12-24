@@ -18,19 +18,19 @@ tags: [laser-activated-irrigation, PIPS, erbium-laser, Er-YAG, Er-Cr-YSGG, Nd-YA
 
 ## Three-line Summary
 
-Umbrella systematic review (PROSPERO CRD42025599352) of 9 systematic reviews identified from 319 initial records on laser-activated irrigation (LAI) across all major laser systems in clinical endodontics — the first umbrella review for this modality.
+Umbrella review of 9 systematic reviews (search to December 2024) on laser-activated irrigation in endodontics, covering erbium, Nd:YAG and diode lasers.
 
-Erbium lasers (Er:YAG 2940 nm, Er,Cr:YSGG 2780 nm) showed the most consistent evidence for enhanced canal decontamination via photoacoustic/cavitation mechanisms, diode lasers (810–980 nm) provided clinically useful postoperative pain reduction (first 48–72 h) via photobiomodulation, and Nd:YAG (1064 nm) carries a significant microcrack risk at high-energy settings; however, erbium LAI was not consistently superior to passive ultrasonic irrigation (PUI).
+Erbium lasers improved outcomes but were not consistently superior to passive ultrasonic irrigation; diode lasers were linked mainly to less pain in the first 48 to 72 hours; Nd:YAG raised concern about dentinal microcracks.
 
-AMSTAR 2 quality assessment revealed only 1 of 9 included SRs as high quality (4 critically low), and rapid clinical adoption has outpaced the evidence base — LAI remains an adjunct with potential but unproven definitive benefit requiring high-quality RCTs with standardized parameters.
+Only 1 review fully met AMSTAR 2 and 4 were critically low quality, so the authors regard laser irrigation as an adjunct with unproven clinical benefit.
 
 ## 세줄요약
 
-레이저 활성화 세정(LAI)에 관한 319편에서 선별된 9개 체계적 문헌고찰의 첫 Umbrella SR(PROSPERO CRD42025599352).
+근관치료의 레이저 활성화 세정(Laser-Activated Irrigation, LAI)에 관한 체계적 문헌고찰 9편을 모은 우산 고찰(2024년 12월까지 검색)로, 에르븀·Nd:YAG·다이오드 레이저를 다뤘다.
 
-에르븀 레이저(Er:YAG 2940 nm·Er,Cr:YSGG 2780 nm)는 광음향·공동화 메커니즘으로 근관 소독에 가장 일관적 근거; 다이오드 레이저(810–980 nm)는 광생체조절로 48–72시간 술후 통증 감소; Nd:YAG(1064 nm)는 고에너지 설정 시 미세균열 위험 — 에르븀 LAI도 PUI 대비 일관된 우월성 없음.
+에르븀 레이저는 결과를 개선했으나 수동 초음파 세정(Passive Ultrasonic Irrigation, PUI)보다 일관되게 우수하지는 않았고, 다이오드 레이저는 주로 첫 48–72시간의 통증 감소와 관련됐으며, Nd:YAG는 상아질 미세균열 우려가 있었다.
 
-포함 SR 9편 중 AMSTAR 2 고품질은 1편뿐(매우낮음 4편) — 임상 도입이 근거를 앞서나가고 있으며 LAI는 확정적 이득 아직 미입증, 표준화된 파라미터의 고품질 RCT 필요.
+AMSTAR 2를 완전히 충족한 고찰은 1편뿐이고 4편은 질이 매우 낮아, 저자들은 레이저 세정을 임상적 이득이 입증되지 않은 보조 수단으로 본다.
 
 ## Summary
 
