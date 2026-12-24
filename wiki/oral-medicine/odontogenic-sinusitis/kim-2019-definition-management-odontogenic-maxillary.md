@@ -20,9 +20,9 @@ relations:
 
 Narrative review (Kim SM, Seoul National University, 2019) of odontogenic maxillary sinusitis (OMS) covering anatomical basis, etiology, polymicrobial/biofilm microbiology, imaging diagnosis, and surgical management including CLP, FESS, and MESS approaches.
 
-OMS constitutes 30–40% of all chronic maxillary sinusitis (far higher than the historical 10–12%); mean root-to-sinus floor distance is only 1.97 mm; molar region accounts for 47.68% of cases; bacterial biofilm detected in 70% of CRS samples.
+The review states OMS accounts for more than 30–40% of chronic maxillary sinusitis (versus the older 10–12% figure), the mean root-to-sinus distance is 1.97 mm, the molar region is involved in 47.68%, and bacterial biofilm detection of 70% is cited for CRS samples.
 
-Three surgical approaches are compared (CLP causes postoperative maxillary cysts; FESS preserves function but incompletely addresses odontogenic source; MESS offers the best combination); OAF closure algorithm based on defect size is provided.
+It describes CLP, FESS and MESS (praising MESS as efficient and less complicated) but its conclusion favours newer innovative approaches over all three; an oroantral fistula closure algorithm by defect size is given.
 
 ## 세줄요약
 
@@ -30,7 +30,7 @@ Three surgical approaches are compared (CLP causes postoperative maxillary cysts
 
 OMS는 만성 상악동염의 30–40% 차지(과거 인용 10–12%보다 훨씬 높음); 치근-상악동저 평균 거리 1.97 mm; 구치부가 전체 OMS의 47.68%; 세균 생물막이 만성 비부비동염 표본의 70%에서 검출.
 
-세 가지 수술법 비교(CLP는 술후 상악동낭종 발생; FESS는 기능 보존하나 치성 원인 해결 불완전; MESS가 가장 이상적 조합); OAF 결손 크기에 따른 폐쇄 알고리즘 제시.
+세 가지 수술법 비교(CLP는 술후 상악동낭종 발생; FESS는 기능 보존하나 치성 원인 해결 불완전; MESS는 효율적이고 덜 복잡하다고 평가하나 결론에서는 세 술식 모두보다 새로운 접근을 권함); OAF 결손 크기에 따른 폐쇄 알고리즘 제시.
 
 ## Summary
 
