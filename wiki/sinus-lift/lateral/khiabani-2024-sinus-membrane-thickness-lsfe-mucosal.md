@@ -24,7 +24,7 @@ Prospective controlled clinical trial (n=40 patients, 40 unilateral sinuses; Gro
 
 Thickened-membrane group (B) showed significant SMT reduction from 6.8 to 3.4 mm (p<.001); augmentation adequacy and perforation rates were equivalent between groups; neither group developed rhinosinusitis (0/40); Group B had significantly more intraoperative bleeding (p=.003) and resistance (p=.001).
 
-Thickened sinus mucosa up to <10 mm is not a contraindication to LSFE; the procedure itself appears to have a therapeutic normalizing effect on mucosal hypertrophy.
+Thickened sinus mucosa up to <10 mm is not a contraindication to LSFE; thickened membranes were thinner at 6 months (before–after observation, not proof of a therapeutic effect).
 
 ## 세줄요약
 
@@ -32,7 +32,7 @@ Thickened sinus mucosa up to <10 mm is not a contraindication to LSFE; the proce
 
 두꺼운 점막군 상악동막 두께 (Sinus Membrane Thickness, SMT) 6.8→3.4 mm 유의 감소 (p<.001); 두 군 간 골증대 충분성·천공률 동등; 비부비동염 (Rhinosinusitis) 0/40; 두꺼운 점막군에서 출혈 (p=.003)·막 거상 저항 (p=.001) 유의하게 큼.
 
-술전 상악동 점막 두께 <10 mm는 LSFE 금기증이 아니며, 오히려 시술 자체가 점막 비후의 치료적 정상화 효과를 보일 수 있음.
+술전 상악동 점막 두께 <10 mm는 LSFE 금기증이 아니며, 비후 점막은 6개월 후 얇아졌으나 전후 관찰이므로 치료 효과의 증명은 아님.
 
 ## Summary
 
@@ -45,7 +45,7 @@ The authors conclude that thickened sinus mucosa up to <10 mm **should not be co
 ## Key Contributions
 
 - First prospective controlled trial directly comparing <5 mm vs >5 mm SMT groups through LSFE with 6-month CBCT follow-up.
-- Demonstrates significant membrane thickness normalization in the thickened group post-LSFE — the procedure itself appears to have a therapeutic effect on mucosal hypertrophy.
+- Demonstrates significant membrane thickness normalization in the thickened group post-LSFE — a before–after change, not proof of a therapeutic effect.
 - Establishes that membrane perforation rates and augmentation adequacy are equivalent regardless of preoperative SMT.
 - Confirms zero rhinosinusitis incidence in both groups — the key safety concern with operating on an inflamed/thickened sinus.
 - Quantifies the surgical difficulty differential: thickened mucosa causes more intraoperative bleeding (p=.003) and resistance to elevation (p=.001), with a trend toward longer operation time (8.6 vs 12.1 min, p=.097).
