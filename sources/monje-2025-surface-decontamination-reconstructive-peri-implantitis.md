@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Multicenter RCT (58 patients) — adjunctive electrolytic cleaning (GalvoSurge) vs hydrogen peroxide for surface decontamination in reconstructive peri-implantitis therapy: both effective, no significant superiority of either.
+Multicenter RCT (58 patients) comparing adjunctive electrolytic cleaning (GalvoSurge) vs hydrogen peroxide in reconstructive peri-implantitis therapy across crater-like/circumferential intrabony defects.
 
-(incomplete)
+Both arms reduced probing depth (3.15 mm electrolysis, 3.31 mm peroxide); disease resolution at 12 months was 87.5% vs 64.5% (p=0.08), not statistically significant.
 
-(incomplete)
+The authors conclude that electrolysis was about 4 times more effective for disease resolution, which the non-significant primary outcome does not establish [inference].
 
 ## 세줄요약
 
-다기관 RCT(환자 58명): 재건적 임플란트주위염 치료에서 보조 표면오염제거로 전해법(GalvoSurge)과 과산화수소를 비교 — 둘 다 효과적이며 유의한 우열 없음.
+다기관 무작위대조시험(Randomized Controlled Trial, RCT) (환자 58명): 재건적 임플란트주위염(Peri-implantitis) 치료에서 전해세정법(Electrolytic Cleaning, GalvoSurge)과 과산화수소(Hydrogen Peroxide, HP) 보조 표면오염제거를 비교.
 
-(incomplete)
+두 군 모두 탐침깊이 감소(전해세정 3.15 mm, 과산화수소 3.31 mm); 12개월 질환 해소율은 87.5% vs 64.5%(p=0.08)로 통계적 유의차 없음.
 
-(incomplete)
+저자들은 전해세정이 질환 해소에 약 4배 효과적이라 결론지었으나, 1차 결과지표가 비유의하여 확립된 것은 아님 [추론].
 
 ## 1. Document Information
 - Clinical Implant Dentistry and Related Research 2025;27:e70075. Funded by Nobel Biocare (2021-1716). Multicenter (Michigan, UIC Barcelona, Bern, private practices).
