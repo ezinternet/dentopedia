@@ -15,11 +15,11 @@ tags: []
 
 ## Three-line Summary
 
-PRISMA 2020 SR+MA (1,936 screened records, 6 in vitro studies included; light-cured resin cements only) comparing bond strength of lithium disilicate (LDS) versus translucent zirconia (TZ) veneers cemented to enamel or composite-core substrates.
+PRISMA 2020 SR+MA (1,936 screened records, 6 in vitro studies in the quantitative synthesis of 7 eligible; light-cured resin cements only) comparing bond strength of lithium disilicate (LDS) versus translucent zirconia (TZ) veneers cemented to enamel or composite-core substrates.
 
 Pooled bond strength was 25.4 MPa for LDS versus 12.1 MPa for TZ; enamel substrate yielded 21.1 MPa versus composite core 11.3 MPa; meta-regression found an exploratory inverse trend between veneer thickness and bond strength; overall I²=98.2%.
 
-The clinical implication is that LDS + enamel is the highest-bond combination under light-cure protocols, but the high heterogeneity and all-in vitro evidence base mean findings should be treated as exploratory, not directly extrapolated to clinical retention outcomes.
+The clinical implication is that LDS and enamel bonding were each associated with higher strength (the combination itself was not tested [inference]), but the high heterogeneity and all-in vitro evidence base mean findings should be treated as exploratory, not directly extrapolated to clinical retention outcomes.
 
 ## 세줄요약
 
@@ -27,7 +27,7 @@ PRISMA 2020 SR+MA (검색 1,936건 → 6편 인비트로 연구; 광중합 레�
 
 LDS 25.4 MPa vs TZ 12.1 MPa; 법랑질(Enamel) 기질 21.1 MPa vs 복합재 코어(Composite Core) 11.3 MPa; 두께-접착강도 역상관(탐색적); I²=98.2% 고이질성.
 
-LDS + 법랑질 조합이 광중합 프로토콜 하 최고 접착 강도이나, 전량 인비트로·고이질성으로 탐색적 결론에 불과 — 임상 유지율로 직접 외삽 불가.
+LDS와 법랑질이 각각 높은 접착강도와 연관(조합 자체는 비교하지 않음 [추론])되나, 전량 인비트로·고이질성으로 탐색적 결론에 불과 — 임상 유지율로 직접 외삽 불가.
 
 ## Summary
 
@@ -67,7 +67,7 @@ Hajeer et al. (2026) conducted a PRISMA 2020-compliant SR+MA examining bond stre
 
 - Meta-regression: thicker veneer → lower bond strength (inverse trend; exploratory only)
 - Evidence certainty: low (in vitro, high heterogeneity, small n = 64 specimens total)
-- LDS + enamel: highest bond strength combination under light-cured protocol
+- LDS and enamel each associated with higher bond strength (combination not tested directly)
 
 ## Related Papers
 
