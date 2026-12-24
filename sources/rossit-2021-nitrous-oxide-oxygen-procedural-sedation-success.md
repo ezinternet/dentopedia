@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA (19 RCTs, 1293 patients) - nitrous oxide-oxygen inhalation sedation has a pooled success rate of 94.9%;
+SR+MA of 19 RCTs (1,293 dental patients, 1988–2019) quantifying the success rate of nitrous oxide-oxygen (N2O-O2) inhalation sedation.
 
-significantly higher in adults (99.9%) than children (91.9%, p=0.002).
+Pooled success rate was 94.9% (95% CI 88.8–98.9%); adults achieved 99.9% vs children 91.9%, a statistically significant difference (p=0.002).
 
-(incomplete)
+N2O-O2 sedation is highly effective overall, but lower pediatric success rates and heterogeneous success-rate definitions across studies should temper expectations in children.
 
 ## 세줄요약
 
-SR+MA(19 RCT, 1293명) - 아산화질소-산소 흡입진정 성공률 94.9%;
+19편 무작위대조시험(1,293명, 1988–2019년) 체계적 문헌고찰+메타분석으로 아산화질소-산소 흡입진정의 성공률을 정량화.
 
-성인(99.9%)이 소아(91.9%)보다 유의하게 높음(p=0.002).
+통합 성공률 94.9%(95% CI 88.8–98.9%); 성인 99.9% vs 소아 91.9%로 유의한 차이(p=0.002).
 
-(incomplete)
+전반적으로 효과적이나 소아에서는 성공률이 낮고 연구 간 성공 기준 표준화가 필요하다는 한계가 있어 소아 적용 시 기대치를 조정해야 한다.
 
 ## 1. Document Information
 J Dent Anesth Pain Med 2021;21(6):527-545 · Marco Rossit, Victor Gil-Manich, Jose Manuel Ribera-Uribe · 2021 · DOI: 10.17245/jdapm.2021.21.6.527. Study type: sr+ma.
