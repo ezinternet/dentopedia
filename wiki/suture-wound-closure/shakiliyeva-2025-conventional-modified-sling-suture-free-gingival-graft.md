@@ -17,17 +17,17 @@ tags: [free-gingival-graft, sling-suture, gingival-unit-transfer, graft-shrinkag
 
 Three-month parallel-design RCT (60 enrolled, 52 completed; 4 groups × n=13) crossing two factors — suture technique (modified sling suture MSS vs conventional CS) and graft technique (gingival unit transfer GUT vs conventional graft CG) — in free gingival graft surgery for mandibular anterior Cairo RT2/RT3 recessions.
 
-Graft technique dominated outcomes: GUT showed less shrinkage than CG regardless of suture (p<0.05), CG+MSS had the worst shrinkage, and GUT+CS achieved the largest keratinized-tissue-width gain; the modified sling suture conferred no shrinkage advantage over conventional suture.
+CG+MSS shrank significantly more than both GUT groups (other pairs not significant); keratinized-tissue-width gain was significantly higher with GUT+CS than GUT+MSS; the authors nonetheless conclude GUT shrinks less than CG regardless of suture.
 
-In FGG surgery the choice of graft harvest (GUT vs conventional) is a stronger determinant of graft stability than the sling-suture modification; limited by 3-month follow-up, single operator, and retrospective trial registration.
+The paper's conclusions on the modified sling suture are mixed; limited by 3-month follow-up, single operator, and retrospective trial registration.
 
 ## 세줄요약
 
 하악 전치부 Cairo RT2/RT3 퇴축에서 봉합법(변형 슬링봉합 MSS 대 통상 봉합 CS)과 이식편 기법(치은단위이식 GUT 대 통상이식 CG)을 2×2 교차 비교한 3개월 평행 RCT(등록 60명, 완료 52명; 4군 각 n=13).
 
-이식편 기법이 결과를 주도: GUT가 봉합과 무관하게 CG보다 수축 적음(p<0.05), CG+MSS 수축 최대, GUT+CS 각화조직폭 증가 최대; MSS는 이점 없음.
+CG+MSS가 두 GUT군보다 유의하게 더 수축(다른 쌍은 비유의); 각화조직폭 증가는 GUT+CS가 GUT+MSS보다 유의하게 큼; 저자는 봉합과 무관하게 GUT가 덜 수축한다고 결론.
 
-FGG에서 이식편 채취 방법(GUT vs CG)이 봉합법 변형보다 이식편 안정성을 더 강하게 결정; 3개월 추적·단일 술자·사후 등록의 한계 있음.
+MSS에 대한 저자 결론은 일관되지 않음; 3개월 추적·단일 술자·사후 등록의 한계 있음.
 
 ## Summary
 
@@ -53,7 +53,7 @@ This RCT (NCT06197893) crossed two factors in free gingival graft (FGG) surgery 
 - **rVD:** no between-group difference.
 - **Graft shrinkage (ΔGSA):** decreased in all groups vs baseline (p<0.05); **CG+MSS had the greatest shrinkage** at all time points vs both GUT groups (p<0.05).
 - No correlation between graft dimensional change and baseline measurements.
-- **Conclusion:** keratinized tissue obtained successfully with both GUT and CG; regardless of suture, GUT shrinks less than CG; MSS gave no shrinkage benefit.
+- **Conclusion:** keratinized tissue obtained successfully with both GUT and CG; regardless of suture, GUT shrinks less than CG; the authors' conclusion on MSS is mixed (no overall shrinkage benefit in the abstract; recommended with GUT in the body).
 - **Living-document note:** 3-month follow-up only, single center/operator, n=13/group, retrospective trial registration.
 
 ## Related Papers
