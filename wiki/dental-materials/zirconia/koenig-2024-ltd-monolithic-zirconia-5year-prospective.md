@@ -18,19 +18,19 @@ relations:
 
 ## Three-line Summary
 
-5-year prospective follow-up (Koenig 2021 same cohort, n=101 posterior 3Y-TZP monolithic zirconia, Raman + FIB-SEM): LTD progression was statistically significant from baseline to 5 years, with transformation confined to the extreme surface in non-uniform clusters.
+Five-year follow-up of the same cohort (posterior monolithic 3Y-TZP; Raman and FIB-SEM).
 
-Tribological grain pull-out in occlusal areas raises a new concern about sub-micron 3Y-TZP nanoparticle release into the body; the prosthesis fracture rate was 4.5% at 5 years, though the LTD–fracture link was not established; glazing remained non-protective.
+LTD increased significantly from baseline to 5 years but the monoclinic fraction stayed very low and confined to the surface; prosthesis fracture was 4.5% and glazing was not protective.
 
-The slow kinetics and sub-ISO-threshold monoclinic-phase levels suggest 3Y-TZP is clinically serviceable at 5 years, but the nanoparticle biocompatibility question warrants dedicated toxicological research.
+Grain pull-out raises a particle-release question; a link between LTD and fracture was not shown.
 
 ## 세줄요약
 
-Koenig 2021 동일 코호트 5년 추적(n=101, 3Y-TZP 모놀리식 지르코니아, 라만+FIB-SEM): 기저선 → 5년 LTD 통계적으로 유의하게 진행, 단사정 상변환이 최표면에 국한·비균일 분포.
+같은 코호트(구치부 모놀리식 3Y-TZP)의 5년 추적(라만·FIB-SEM).
 
-교합면의 마찰성 그레인 탈락(Grain Pull-out)으로 3Y-TZP 나노입자 체내 유출 가능성 새롭게 제기; 5년 파절률 4.5%(LTD와의 인과관계 미확정); 유약 여전히 보호 효과 없음.
+LTD는 기저선 대비 5년에 유의하게 증가했으나 단사정 분율은 매우 낮고 표면에 국한; 보철 파절 4.5%, 유약은 보호하지 못함.
 
-LTD 진행 느리고 ISO 25% 임계값 미도달 — 5년 임상 사용 가능성 시사, 단 나노입자 생체적합성 추가 독성 연구 필요.
+결정립 탈락은 입자 방출 문제를 제기한다; LTD와 파절의 연관은 입증되지 않았다.
 
 ## Summary
 
@@ -39,7 +39,7 @@ Koenig et al. (2024) reports the 5-year results of the same cohort first describ
 ## Key Contributions
 
 - **LTD confirmed at 5 years**: Statistically significant increase in monoclinic phase from baseline to 5 years
-- **Slow kinetics**: LTD remains at extreme surface, non-uniform — ISO 25% Vm threshold apparently not reached
+- **Slow kinetics**: LTD remains at extreme surface, non-uniform — monoclinic fraction remained very low (abstract)
 - **Grain pull-out + nanoparticles**: Key new finding — tribological grain pull-out may release 3Y-TZP nanoparticles into the body; biocompatibility unknown
 - **Fracture rate**: 4.5% at 5 years (whether LTD-related is uncertain)
 - **Glazing**: Non-protective (consistent with 2-year finding)
@@ -59,7 +59,7 @@ Koenig et al. (2024) reports the 5-year results of the same cohort first describ
 |---|---|
 | LTD progression | Significant increase baseline → 5 years |
 | LTD location | Extreme surface; non-uniform clusters |
-| LTD kinetics | Slow; ISO 25% Vm not exceeded |
+| LTD kinetics | Slow; monoclinic fraction very low (abstract) |
 | Grain pull-out | Present; potential nanoparticle release concern |
 | Fracture rate | 4.5% at 5 years |
 | Glaze protection | None |
