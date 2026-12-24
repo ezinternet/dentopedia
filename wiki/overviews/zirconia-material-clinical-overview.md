@@ -22,7 +22,7 @@ tags: [zirconia, y-tzp, monolithic-zirconia, ltd, low-temperature-degradation, c
 > - 임상 파절 기원은 블록 내재 결함이 아니라 CAD/CAM 밀링 결함: as-sintered 시편은 밀링 gouge·edge chip에서 파절(낮은 평균강도·높은 Weibull), 연마 시 내재 기공·결정군집으로 이동(높은 평균·낮은 Weibull). 어느 표면 상태도 신뢰도가 명확히 우월하지 않음(Kwon 2024).
 > - 베니어 지르코니아 5년 생존율은 금속도재관과 동등(97.6% vs 98.3%, NS)하나 재료 파절률은 10배 높음(2.1% vs 0.2%, p=0.001). chipping은 거의 동일(2.8% vs 2.9%)(Pjetursson 2018, SR 35편 n=5,275).
 > - 모놀리식 지르코니아는 chipping을 완전히 제거하나 근거 기반이 짧음: 생존율 91–100%지만 평균 추적 1.07년, 이질성 I²=93.74%. (Leitão 2022, 첫 SR+MA n=1,657). 이갈이(bruxism)와 모놀리식 지르코니아: Leitão 2022에 실린 이갈이 포함 연구 1편(84개 크라운)에서 변연 완전성 '우수' 비율이 31.6%로 낮았지만 같은 연구의 생존율은 98.8%였다. 근전도로 이갈이를 확진한 3년 RCT(Bömicke 2026, n=109, 교합장치 미사용)에서는 기술적 합병증이 0건이고 생존율 차이도 없었다(95.2% vs 95.8%).
-> - 구강 내 LTD는 실재하며 6개월부터 시작, 5년까지 유의하게 진행: 국소적 비균질 단사정 군집으로 나타나나 5년에도 ISO 25% Vm 역치는 미초과, 파절률 4.5%(LTD 기여 여부는 미해결), 유약(glazing)은 어느 시점에도 보호 효과 없음(Koenig 2021, 2024).
+> - 구강 내 LTD는 실재하며 6개월부터 시작, 5년까지 유의하게 진행: 국소적 비균질 단사정 군집으로 나타나나 5년에도 단사정 분율은 매우 낮음(초록), 파절률 4.5%(LTD 기여 여부는 미해결), 유약(glazing)은 어느 시점에도 보호 효과 없음(Koenig 2021, 2024).
 > - 새 우려 — 나노입자 유출: 교합부 tribological grain pull-out이 고전적 핵형성-성장 LTD와 기전적으로 다르며, 서브마이크론 3Y-TZP 나노입자를 체내로 방출할 가능성. 생체적합성 미해결, 전용 독성학 연구 필요(Koenig 2024).
 > - 구강 내 세라믹 수리는 교체의 최소침습 대안: 베니어 코어 노출 시 50 µm Al₂O₃ 분사+잔존 도재 HF 부식(9.6%, 60초)+silane+MDP 함유 접착제+복합레진. 모놀리식은 sandblasting+MDP만(HF·silane 무효). 결합강도가 수리 수명의 결정 인자(Alqarawi 2022).
 > - 임상 의사결정: 비이갈이 환자 고하중 구치부 단일관 → 모놀리식 3Y-TZP(최대 강도, 단 LTD 감시), 심미 전치-구치부 → 4Y-PSZ 또는 다층(3Y base+5Y top)이 현 시장 표준. 이갈이 환자의 모놀리식 단일관은 3년까지는 비이갈이와 차이가 없었다(Bömicke 2026). 드문 파절을 판정할 검정력은 부족하고 치근 수직파절 2건이 모두 이갈이 환자였으므로 추적은 유지한다.
@@ -71,7 +71,7 @@ CAD/CAM 밀링 결함이 임상 파절의 주된 기원이며, 구강 내 파절
 
 6. **Monolithic zirconia eliminates chipping but faces a short evidence base**: The first SR+MA on monolithic zirconia (MZ) CAD/CAM single crowns (9 studies, n=1,657) reports survival of 91–100%, but mean follow-up is only 1.07 years and heterogeneity is very high (I²=93.74%); the one included study with bruxism patients (Hansen 2018, 84 crowns) had 31.60% marginal-integrity success but 98.81% survival (Leitão 2022). The later EMG-stratified RCT [[dental-materials/zirconia/bomicke-2026-ceramic-crowns-sleep-bruxism-rct]] (n=109, 3 years, no occlusal guards) found zero technical complications and no survival difference by bruxism status.
 
-7. **Intraoral LTD is real, starts at 6 months, and progresses significantly through 5 years**: The Koenig prospective cohort (n=101 posterior 3Y-TZP monolithic prostheses) confirmed LTD onset at 6 months with localized non-uniform monoclinic clusters; at 5 years, LTD progression was statistically significant but remained at the extreme surface (ISO 25% Vm threshold not exceeded); fracture rate was 4.5% and whether LTD contributed is unresolved; glazing offers no protection at any timepoint (Koenig 2021, Koenig 2024).
+7. **Intraoral LTD is real, starts at 6 months, and progresses significantly through 5 years**: The Koenig prospective cohort (n=101 posterior 3Y-TZP monolithic prostheses) confirmed LTD onset at 6 months with localized non-uniform monoclinic clusters; at 5 years, LTD progression was statistically significant but remained at the extreme surface (monoclinic fraction still very low per the abstract); fracture rate was 4.5% and whether LTD contributed is unresolved; glazing offers no protection at any timepoint (Koenig 2021, Koenig 2024).
 
 8. **Grain pull-out from occlusal tribological stress may release 3Y-TZP nanoparticles**: The 5-year Koenig follow-up identified, via FIB-SEM, that tribological grain pull-out in occlusal areas differs mechanistically from classical nucleation-growth LTD, and raises a new concern of sub-micron 3Y-TZP nanoparticle release into the body — biocompatibility is unresolved and requires dedicated toxicological study (Koenig 2024).
 
@@ -215,18 +215,18 @@ The Koenig prospective cohort (NCT02150226, n=101 posterior 3Y-TZP monolithic el
   - **Axial areas**: Classical nucleation-growth t→m transformation, progressing surface-inward
   - **Occlusal areas**: Tribological grain pull-out — distinct mechanism; standard Raman quantification underestimates severity in this zone
 - LTD progression is non-uniform (localized clusters), not a uniform surface transformation
-- ISO 25% monoclinic volume fraction (Vm) threshold not exceeded at 2 years
+- The held 2-year text cites the ISO 13356 25% autoclave limit as background only, not as a clinical threshold
 - **Glazing offers no protection** against LTD
 - No prosthetic failures attributable to LTD at 2 years
 
 **Koenig 2024 (5-year results, same cohort, adds FIB-SEM):**
 - LTD progression from baseline to 5 years is **statistically significant**
-- Transformation remains confined to the extreme surface in non-uniform clusters — ISO threshold apparently not exceeded
+- Transformation remains confined to the extreme surface in non-uniform clusters — monoclinic fraction very low per the 5-year abstract
 - **New key finding**: Tribological grain pull-out may release **sub-micron 3Y-TZP nanoparticles** into the oral cavity and body. Biocompatibility is unknown and requires dedicated toxicological follow-up
 - **Fracture rate at 5 years: 4.5%** — whether LTD contributed to these fractures is not established
 - Glazing remains non-protective (consistent with 2-year data)
 
-**Clinical significance**: LTD in functioning 3Y-TZP restorations is real and progressive — not merely a laboratory artifact from autoclave testing. The ISO threshold not being exceeded at 5 years is partially reassuring for current clinical performance, but the nanoparticle release pathway and its long-term biological consequences are genuinely unresolved. The 4.5% fracture rate at 5 years (Koenig 2024) is substantially higher than the Leitão 2022 SR+MA upper bound of 0–9% (across all 9 studies), and the LTD contribution cannot be excluded.
+**Clinical significance**: LTD in functioning 3Y-TZP restorations is real and progressive — not merely a laboratory artifact from autoclave testing. The very low monoclinic fraction at 5 years is partially reassuring for current clinical performance, but the nanoparticle release pathway and its long-term biological consequences are genuinely unresolved. The 4.5% fracture rate at 5 years (Koenig 2024) is substantially higher than the Leitão 2022 SR+MA upper bound of 0–9% (across all 9 studies), and the LTD contribution cannot be excluded.
 
 ---
 
