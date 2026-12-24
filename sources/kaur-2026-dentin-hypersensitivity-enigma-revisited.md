@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-2026 narrative review — comprehensive overview of dentin hypersensitivity mechanisms (hydrodynamic, direct innervation, neuroplasticity, odontoblast mechanosensory), stepwise diagnosis, and management (home care through biomimetic/nanotech approaches);
+2026 narrative review synthesizing DH mechanisms (hydrodynamic theory, neuroplasticity, TRP channels, odontoblast mechanosensory), exclusion-based diagnosis, and tiered management (home desensitizers → in-office agents → surgery), plus emerging biomimetic/nano approaches.
 
-Triple-C recall framework.
+DH prevalence 1–98% across populations; all four mechanistic theories are integrated; neuroplastic upregulation of TRPV1/Nav/CGRP explains persistent cases despite adequate tubule occlusion; emerging options (nano-HAp, CalBots, self-assembling peptides) remain mostly investigational.
 
-(incomplete)
+DH is a diagnosis of exclusion requiring stepwise escalation; no single agent provides permanent relief, and the Triple-C recall framework (Continue/Change/Cease) is proposed for long-term maintenance.
 
 ## 세줄요약
 
-2026 서사 리뷰 — 상아질 과민증의 기전(수역학설·신경가소성·TRP), 단계적 진단 배제, 가정 요법부터 바이오미메틱·나노기술까지 포괄적 관리 전략 및 Triple-C 유지 체계 정리.
+2026 narrative review: DH 기전(수역학설·신경가소성·TRP채널·오도노블라스트 기계감각), 배제 진단, 가정 → 원내 → 수술 단계별 치료 및 나노·바이오미메틱 최신 동향 종합.
 
-(incomplete)
+유병률 1–98%; 신경가소성(TRPV1/Nav/CGRP 상향)이 충분한 세관 폐쇄 후에도 지속되는 과민증 설명; nano-HAp·CalBots·자기조립 펩타이드는 대부분 시험 단계.
 
-(incomplete)
+DH는 배제 진단 후 단계적 치료 확대; 단일 제제로 완전한 항구적 효과 없으며, Triple-C(Continue/Change/Cease) 재내원 프레임워크로 장기 유지 관리 권고.
 
 ## 1. Document Information
 
