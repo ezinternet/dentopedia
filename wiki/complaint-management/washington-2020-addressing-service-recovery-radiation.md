@@ -14,18 +14,20 @@ tags: [response, service-recovery, management]
 ---
 
 ## Three-line Summary
-Explanatory-sequential mixed-methods project brief (radiation-oncology frontline managers, single institution) using surveys, document review, and interviews to examine service recovery capability.
 
-Effective service recovery required three enablers — consistent performance measurement, structured feedback loops, and frequent leadership training on its relevance; gaps in any single enabler undermined active patient-dissatisfaction handling.
+Mixed-methods project in the radiation oncology department of one cancer center: 12 of 15 eligible frontline managers were surveyed, 11 interviewed, and 33 documents and artifacts reviewed.
 
-Clinical implication: service recovery is a trainable organisational capability, not ad hoc damage control — periodic leadership training cycles are the key leverage point for sustained improvement.
+Most managers could identify the steps of the service recovery protocol (91.7%), but they were less confident about when to start it, especially in complex situations.
+
+The authors stress consistent performance measurement, feedback and frequent leadership training; these are recommendations from one small team, not tested effects on patient outcomes.
 
 ## 세줄요약
-방사선종양학 일선 관리자 대상 단일기관 설문·문서검토·인터뷰 혼합방법 연구 — 서비스 리커버리 역량에 영향하는 요인을 탐색.
 
-효과적 서비스 리커버리의 3대 조건: ① 일관된 성과 측정, ② 구조화된 피드백, ③ 리더십 교육의 정기적 반복 — 어느 하나가 부재해도 불만 환자 적극 대응이 무너졌다.
+한 암센터 방사선종양학과의 혼합방법 연구: 대상 일선 관리자 15명 중 12명 설문, 11명 면담, 문서·자료 33건 검토.
 
-임상 시사: 서비스 리커버리는 우연에 맡길 사안이 아니라 교육 가능한 조직 역량이며, 지속 개선의 핵심 레버는 주기적 리더십 교육 사이클이다.
+관리자 대부분(91.7%)이 서비스 회복(Service Recovery) 절차의 단계는 알고 있었으나, 언제 시작해야 하는지, 특히 복잡한 상황에서는 확신이 낮았다.
+
+저자들은 일관된 성과 측정·피드백·잦은 리더십 교육을 강조한다; 작은 단일 부서에서 나온 권고이며 환자 결과에 대한 효과를 시험한 것은 아니다.
 
 ## Summary
 Washington, Benvengo and Lynch examined how radiation-oncology frontline managers practise service recovery -- actively addressing patient dissatisfaction to salvage the experience -- using surveys, document review, and interviews. They found effective service recovery hinges on consistent performance measurement, feedback, and frequent leadership training on why service recovery matters. The brief positions service recovery as a manageable, trainable organisational capability rather than ad hoc damage control.
