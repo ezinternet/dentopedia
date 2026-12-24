@@ -19,19 +19,19 @@ AMCOP (Cranium-Occluded-Postural Multifunctional Harmonizers) Bio-activators are
 
 ## Three-line Summary
 
-Case series (4 of 38 developing-dentition children, ages 7–10) plus literature review showing AMCOP elastodontic Bio-activators corrected Class I/II/III, deep-bite, open-bite and atypical-swallowing malocclusions with no follow-up fixed appliances, over ~12–20-month active+retention protocols.
+Retrospective case series (4 illustrative cases of 38 treated; ages 7–10) + narrative literature review describing the AMCOP elastodontic Bio-activator family — preformed silicone devices with a free-central-area "elastodontic space" concept — and their interceptive protocol for developing-dentition malocclusions.
 
-(incomplete)
+All 4 cases (Class I deep-bite/atypical swallowing, Class III, Class II deep-bite, skeletal open bite) were corrected without subsequent fixed appliances over ~12–20-month active+retention protocols; the cited 15% correction and 49% improvement figures refer to interceptive orthodontics in general, not to these devices.
 
-(incomplete)
+Evidence weight is low (uncontrolled retrospective case series, 4/38 cases shown; no RCTs exist for meta-analysis); the devices cannot correct tooth rotations or severe skeletal dysmorphosis.
 
 ## 세줄요약
 
-성장기 소아 4명(전체 38명 중, 7–10세) 증례 시리즈 + 문헌고찰로, AMCOP 탄성교정(elastodontic) Bio-activator가 1·2·3급, 과개교합, 개방교합, 비정상 연하를 약 12–20개월 능동+유지 프로토콜로 교정했고 추가 고정장치가 불필요했음을 보고.
+성장기 소아 4명(전체 치료 38명 중, 7–10세) 증례 + 문헌고찰 — AMCOP 탄성교정(elastodontic) Bio-activator 제품군(자유 중앙 공간 개념의 성형 실리콘 장치)과 발육 치열 부정교합에 대한 차단 교정 프로토콜을 기술.
 
-(incomplete)
+4증례(1급 과개교합/비정상 연하, 3급, 2급 과개교합, 골격성 개방교합) 모두 추가 고정 장치 없이 약 12–20개월 능동+유지 프로토콜로 교정; 인용된 교정 15%·개선 49%는 이 장치가 아니라 차단 교정 전반의 수치.
 
-(incomplete)
+비통제 후향적 증례군(4/38 제시), RCT 없어 메타분석 불가한 낮은 근거 수준; 치아 회전이나 심한 골격 이형성 교정은 불가.
 
 ## 1. Document Information
 
