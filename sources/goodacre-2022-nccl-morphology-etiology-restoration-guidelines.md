@@ -14,19 +14,19 @@ NCCL 일괄 ingest(2026-06)의 중심 review. 기존 [[resin-bonding/doshi-2023-
 
 ## Three-line Summary
 
-Narrative review synthesizing NCCL morphology, progression, prevalence (10-90%), multifactorial etiology, and stepwise clinical guidelines for restoration including sclerotic dentin texturing and extended 30-s etching.
+Narrative review (PubMed) synthesizing NCCL morphology (saucer vs V-shape), progression, prevalence (9–93% across populations, over half of low depth/height lesions gained ≥50 µm in height per year), etiology (multifactorial: abrasion, acid, GERD, salivary hypofunction; abfraction controversial), and pathophysiology.
 
-(incomplete)
+Prevalence increases with age (severe lesions 29.9% at 26–30 yrs vs 42.6% at 46–50 yrs); progression risk factors include low salivary buffering and dietary acid; the D/H ratio distinguishes saucer (mainly height change) from V-shaped lesions (both height and depth increase).
 
-(incomplete)
+Clinical restorative guidelines include: delay restoration until clinically necessary; texture sclerotic dentin with fine diamond; bevel enamel margins; 30-second extended etching on sclerotic dentin; light scrubbing adhesive application (20 s); SDF as non-restorative option when caries coexists.
 
 ## 세줄요약
 
-NCCL의 형태·진행·유병률·병인을 종합하고 경화상아질 표면처리·30초 산부식 등 수복 가이드라인을 제시한 narrative review.
+PubMed narrative review: NCCL 형태(saucer형 vs V자형), 진행(저 D/H 병변의 절반 이상이 연 50 µm 이상 높이 증가), 유병률(9–93%; 연령과 함께 증가), 병인(다인성: 마모·산·GERD·타액기능저하; abfraction 논쟁적), 병태생리 종합.
 
-(incomplete)
+유병률은 연령에 따라 증가(중증 병변: 26–30세 29.9% vs 46–50세 42.6%); D/H 비율이 두 형태의 진행 양상을 구분; 저 타액 완충능·식이 산이 진행 위험인자.
 
-(incomplete)
+수복 가이드라인: 임상적 필요 전까지 수복 연기; 경화상아질을 세립 다이아몬드로 텍스처링; enamel bevel; 경화상아질 30초 연장 산부식; 접착제 가벼운 scrubbing 도포(20초); 우식 공존 시 SDF 비수복 옵션.
 
 ## 1. Document Information
 - Journal of Prosthodontics 2023;32(S2):e1-e18 (online 2022). DOI 10.1111/jopr.13585.
