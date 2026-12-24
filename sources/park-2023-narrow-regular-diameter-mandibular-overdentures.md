@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA (12 publications, 8 independent studies) finding narrow-diameter implants for mandibular overdentures match regular-diameter implants on survival and MBL while delivering significantly better patient satisfaction and oral health-related quality of life.
+SR+MA (12 publications, 8 independent studies; Medline/Embase/CENTRAL/Scopus to July 2022) comparing narrow-diameter implants (NDIs) vs regular-diameter implants (RDIs) for mandibular implant-supported overdentures.
 
-(incomplete)
+NDIs showed no significant difference from RDIs in implant survival rate or marginal bone loss, yet delivered significantly better patient satisfaction (VAS) and oral health-related quality of life (OHIP).
 
-(incomplete)
+For elderly and atrophic-ridge patients requiring mandibular overdentures, NDIs may be an alternative where bone is limited: no significant difference in survival or bone loss, with better patient-reported outcomes.
 
 ## 세줄요약
 
-12편 논문(독립 연구 8편) 체계적 고찰·메타분석.
+SR+MA (12편, 독립 연구 8편; Medline/Embase/CENTRAL/Scopus, 2022년 7월까지) — 하악 임플란트 피개의치(Implant-Supported Overdenture)에서 좁은 직경 임플란트(Narrow-Diameter Implant, NDI) vs 표준 직경 임플란트(Regular-Diameter Implant, RDI) 비교.
 
-하악 임플란트 피개의치(mandibular overdenture)에서 좁은 직경 임플란트(NDI)는 정규 직경(RDI)과 생존율·변연골소실(MBL)이 동등했고, 환자 만족도(VAS)와 구강건강 삶의질(OHRQoL)은 유의하게 더 좋았다.
+임플란트 생존율·변연골소실(Marginal Bone Loss, MBL): 두 군 간 유의차 없음; 환자 만족도(Visual Analogue Scale, VAS)·구강건강 관련 삶의 질(Oral Health Impact Profile, OHIP): NDI가 유의하게 우수.
 
-(incomplete)
+노령·위축 하악 무치악 환자의 피개의치에서 NDI는 생존·골소실에 유의차가 없고 환자보고결과가 더 좋아 대안이 될 수 있음.
 
 ## 1. Document Information
 - Journal: Journal of Prosthodontics 2023;32(8):669–678 (first published June 27, 2023)
@@ -36,7 +36,7 @@ SR+MA (12 publications, 8 independent studies) finding narrow-diameter implants 
 
 ## 2. Key Contributions
 - NDI의 mandibular overdenture(MIO) 적응증을 PROM(만족·삶의질) 우위로 정량화.
-- 골량 부족·골증대 회피가 필요한 무치악 하악에서 NDI를 1차 옵션으로 지지.
+- 골량 부족·골증대 회피가 필요한 무치악 하악에서 NDI를 대안으로 제시.
 - ISR·MBL 동등 + PROM 우위 = 최소침습 논거 강화.
 
 ## 3. Methodology and Architecture
