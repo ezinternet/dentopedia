@@ -15,19 +15,19 @@ The ISQ wiki currently contains RFA time-course data predominantly for SLA/CA/UV
 
 ## Three-line Summary
 
-Prospective case series (n=23 implants, 8 patients;
+Prospective observational case series (8 patients, 23 SIN-UNITITE nano-HA surface implants placed, 21 analyzed after 2 failures) performing weekly RFA mapping over 20 weeks to characterize the stability trajectory of nanostructured hydroxyapatite-coated implants.
 
-21 analyzed) mapping ISQ weekly over 20 weeks for nanostructured hydroxyapatite-coated implants (SIN-UNITITE), demonstrating a universal stability dip at weeks 2–3 followed by full recovery to or above baseline by week 8–10.
+All subgroups dipped in the first 3 weeks (the conclusion says weeks 2–3), with full recovery to or above baseline by weeks 8–10; 4.3 mm diameter and ≥40 N-cm insertion torque subgroups had the highest ISQ throughout; mandible dipped at weeks 3–4 while maxilla dipped earlier at week 1; 20-week survival was 91.3%.
 
-(incomplete)
+The primary-to-secondary stability dip was still seen with nano-HA-coated implants, and most subgroups ended near ISQ ~68–74 at week 20; this is a small case series without statistical comparison [inference].
 
 ## 세줄요약
 
-나노구조 하이드록시아파타이트(nano-HA) 코팅 임플란트(SIN-UNITITE) 23개(8명, 21개 분석)에서 20주간 매주 ISQ를 추적한 전향적 증례군 연구로, 식립 후 2–3주에 안정성 저하(dip)가 발생하고 8–10주에 기저치 이상으로 회복됨을 기록.
+전향적 관찰 증례연구(8명, SIN-UNITITE 나노구조 수산화인회석(Nano-HA) 코팅 임플란트 23개 식립·21개 분석): 20주간 주간 RFA 측정으로 새로운 표면 코팅 임플란트의 안정성 궤적을 기록하였다.
 
-(incomplete)
+모든 하위군에서 첫 3주 내 ISQ dip(결론은 2–3주), 8–10주에 기저치 이상 회복; 4.3 mm 직경·삽입 토크 ≥40 N-cm 군이 전기간 최고 ISQ; 상악은 1주에 조기 dip, 하악은 3–4주에 dip; 20주 생존율 91.3%.
 
-(incomplete)
+나노-HA 코팅도 1차→2차 안정성 dip을 없애지 못하며, 소규모 증례연구로 통계 비교 없이 20주에 대체로 ISQ ~68–74에 도달 [추론].
 
 ## 1. Document Information
 
