@@ -24,7 +24,7 @@ relations:
 
 Narrative review (16 in vitro / in vitro–in vivo studies, last 15 years) on how periodontal instrumentation alters enamel and cementum surface roughness and hard-tissue substance loss.
 
-Abrasiveness ranking from highest to lowest: hand instrumentation (cementum loss ≥40 µm, coronal preservation 65%) > ultrasonic scaling (≥20 µm, 84%) > air polishing (≤20 µm, 94%); enamel loss is minimal for all methods (<3 µm for hand/ultrasonic; none for air polishing).
+Cited figures: cementum loss ≥40 µm with hand instruments, ≥20 µm with ultrasonic and ≤20 µm with air polishing, and coronal cementum retained 65%, 84% and 94% (from individual studies); air polishing caused no significant enamel loss.
 
 Air polishing is the least abrasive option for supportive/maintenance therapy but cannot remove calculus; combining it with ultrasonic scaling offers both cementum preservation and calculus removal, though all conclusions carry the caveat of predominantly in vitro evidence.
 
