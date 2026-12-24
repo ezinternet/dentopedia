@@ -19,7 +19,7 @@ text_filename: kim-2020-bmp2-immediate-delayed-damaged-socket-yonsei.txt
 
 Beagle dog preclinical study (n=5, split-mouth) comparing immediate vs 2-week delayed BMP-2 application in surgically created buccal-bone-defect extraction sockets (4×9 mm) at mandibular premolars, with CBCP as the graft carrier.
 
-Immediate BMP-2 application produced significantly greater new bone area than delayed injection (10.8 ± 7.0 vs 6.3 ± 3.1 mm², p=0.043) at the 2-week post-grafting sacrifice; ridge width was comparable between groups.
+Immediate BMP-2 application produced significantly greater new bone area than delayed injection (10.8 ± 7.0 vs 6.3 ± 3.1 mm², p=0.043) at sacrifice 2 weeks after the delayed injection; ridge width was comparable between groups.
 
 Delayed BMP-2 offered no histomorphometric advantage despite reduced early inflammation, supporting immediate biologics loading as the preferred protocol for BMP-2 with CBCP in damaged socket ridge preservation.
 
