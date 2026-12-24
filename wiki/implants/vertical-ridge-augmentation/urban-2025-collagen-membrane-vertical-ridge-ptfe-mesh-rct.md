@@ -17,7 +17,7 @@ tags: [ptfe-mesh, collagen-membrane, pseudo-periosteum, non-inferiority, vbg]
 
 Non-inferiority RCT (n=30) comparing perforated Ti-reinforced d-PTFE mesh alone vs PTFE + collagen membrane (CM) for VRA at 9-month mesh removal.
 
-PTFE alone failed to demonstrate non-inferiority for absolute vertical bone gain (4.1±2.7 vs 4.5±2.1 mm, PTFE+CM); complication rate 6.7% in both groups; bone density comparable.
+PTFE alone failed to demonstrate non-inferiority for absolute vertical bone gain (PTFE alone 4.5±2.1 vs PTFE+CM 4.1±2.7 mm; relative gain 79.2% vs 85.8%); complication rate 6.7% in both groups; bone density comparable.
 
 PTFE+CM produced more type-1 pseudo-periosteum, suggesting the collagen membrane compensates for cell-occlusion loss from mesh perforations; current evidence does not support omitting the CM.
 
@@ -25,7 +25,7 @@ PTFE+CM produced more type-1 pseudo-periosteum, suggesting the collagen membrane
 
 비열등성 RCT (n=30): 천공형 Ti-보강 d-PTFE mesh 단독 vs PTFE+콜라겐막(CM) — 9개월 후 VRA 결과 비교.
 
-PTFE 단독의 절대 수직골증가 비열등성 입증 실패(4.1±2.7 vs 4.5±2.1 mm); 합병증률 양군 6.7%; 골밀도 동등.
+PTFE 단독의 절대 수직골증가 비열등성 입증 실패(PTFE 단독 4.5±2.1 vs PTFE+CM 4.1±2.7 mm; 상대 골증대 79.2% vs 85.8%); 합병증률 양군 6.7%; 골밀도 동등.
 
 PTFE+CM에서 type-1 가골막 발생 더 많아 CM이 연조직 침입을 차단함을 시사 — 현 근거상 CM 생략 지지 불가.
 
@@ -48,7 +48,7 @@ This parallel-group non-inferiority RCT addressed a focused clinical question: d
 
 ## Results
 
-- Absolute VBG: PTFE+CM 4.5 ± 2.1 mm vs PTFE alone 4.1 ± 2.7 mm — non-inferiority of PTFE alone NOT demonstrated.
+- Absolute VBG: PTFE alone 4.5 ± 2.1 mm vs PTFE+CM 4.1 ± 2.7 mm — non-inferiority of PTFE alone NOT demonstrated.
 - Relative VBG: 85.8% ± 10.6% (PTFE+CM) vs 79.2% ± 16.6% (PTFE alone).
 - Effective regeneration rate: 72.3% ± 16.4% (PTFE+CM) vs 69.3% ± 17.9% (PTFE alone).
 - Complication rate: 6.7% in both groups.
