@@ -19,19 +19,19 @@ text_filename: park-2024-surgical-drainage-simultaneous-sinus-floor.txt
 
 ## Three-line Summary
 
-Case report (n=2) demonstrating that intraoral surgical drainage with intentional Schneiderian membrane incision, simultaneous with lateral-window MSFA and implant placement, resolved chronic maxillary sinusitis without FESS, with favorable 1-year outcomes.
+Case report (n=2 male smokers, ages 55 and 59) with complete unilateral maxillary sinus opacification and chronic maxillary sinusitis (CMS) refractory to 2-week antibiotics who refused FESS.
 
-(incomplete)
+Intentional Schneiderian membrane incision (upper-third, #15 blade) during lateral-window MSFA enabled thorough surgical drainage and saline irrigation; simultaneous xenograft and SLA implant placement achieved 100% implant survival and complete sinus clearance at 1 year in both cases.
 
-(incomplete)
+In two cases it was an option when FESS was refused (the authors call the follow-up short); the long incision (vs prior needle puncture) allows suction in all directions, and graft placement is covered by a Prichard elevator over the perforation without membrane repair.
 
 ## 세줄요약
 
-만성 상악동염 환자 2명에서 FESS 없이 측방창 접근 MSFA 도중 구강내 배액(의도적 막 절개)을 동시 시행하여 1년 추적에서 성공적인 임플란트 생존율과 상악동 병변 소실을 보고한 증례 보고.
+증례보고 (n=2, 남성 흡연자 55·59세): 항생제 2주 내성 완전 단측 상악동 혼탁 만성 상악동염 (Chronic Maxillary Sinusitis, CMS) — 기능적 내시경 부비동 수술 (Functional Endoscopic Sinus Surgery, FESS) 거부.
 
-(incomplete)
+측방창 상악동거상술 (Maxillary Sinus Floor Augmentation, MSFA) 도중 슈나이더 막 (Schneiderian Membrane) 상부 1/3 의도적 절개 (#15 날) → 철저한 흡인 배액 + 생리식염수 세척; 이식재·SLA 임플란트 동시 식립 → 1년 추적 임플란트 생존율 100%, 상악동 병변 완전 소실.
 
-(incomplete)
+2례에서 FESS 거부 시의 선택지였으나 저자도 관찰 기간이 짧다고 함; 장형 절개가 전방향 흡인 가능; 천공부는 Prichard 거상기로 커버하여 막 수복 없이 이식재 충전.
 
 ## 1. Document Information
 
