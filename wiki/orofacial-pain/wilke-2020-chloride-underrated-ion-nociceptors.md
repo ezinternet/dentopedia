@@ -20,17 +20,17 @@ relations:
 
 Open-access narrative mechanistic review cataloguing the complete chloride-channel repertoire of primary afferent DRG nociceptors (GABA-A, glycine, anoctamin/TMEM16, bestrophin, tweety-homolog, CLC, CFTR, VRAC) and their modulation by inflammatory mediators — extending the spinal chloride framework to the peripheral nervous system.
 
-DRG nociceptors maintain unusually high intracellular chloride via NKCC1/KCC2, so chloride-channel activation paradoxically depolarizes rather than hyperpolarizes these neurons, making chloride flux a driver of peripheral sensitization in inflammatory and neuropathic pain states.
+DRG nociceptors maintain unusually high intracellular chloride via NKCC1/KCC2, so chloride-channel activation usually depolarizes these neurons, and whether that excites or inhibits depends on the degree and speed of depolarization.
 
-Anoctamin 1 (TMEM16A), a Ca²⁺-activated chloride channel in nociceptors, is highlighted as a key peripheral analgesic target whose regulation by inflammatory mediators links peripheral chloride homeostasis to clinical pain sensitization.
+Anoctamin 1 (TMEM16A), a Ca²⁺-activated chloride channel in nociceptors, is discussed as a chloride channel whose regulation by inflammatory mediators may link peripheral chloride homeostasis to clinical pain sensitization.
 
 ## 세줄요약
 
-줄1: 일차 구심성 DRG nociceptor의 전체 Cl⁻ 통로 목록(GABA-A·glycine·anoctamin/TMEM16·bestrophin·CLC·CFTR·VRAC) 및 염증성 조절인자에 의한 변화를 체계화한 오픈액세스 내러티브 리뷰 — 척수 Cl⁻ 이론을 말초신경계로 확장.
+일차 구심성 DRG nociceptor의 전체 Cl⁻ 통로 목록(GABA-A·glycine·anoctamin/TMEM16·bestrophin·CLC·CFTR·VRAC) 및 염증성 조절인자에 의한 변화를 체계화한 오픈액세스 내러티브 리뷰 — 척수 Cl⁻ 이론을 말초신경계로 확장.
 
-줄2: DRG nociceptor는 NKCC1/KCC2로 세포 내 Cl⁻ 농도를 높게 유지하므로, Cl⁻ 통로 활성화가 역설적으로 탈분극(흥분)을 유도 — 염증·신경병성 통증 상태에서 nociceptor 감작의 핵심 기전.
+DRG nociceptor는 NKCC1/KCC2로 세포 내 Cl⁻ 농도를 높게 유지하므로, Cl⁻ 통로 활성화는 대개 탈분극을 일으키며, 흥분인지 억제인지는 탈분극의 정도·속도에 달림.
 
-줄3: Ca²⁺ 활성화 Cl⁻ 통로 anoctamin 1(TMEM16A)이 말초 진통 표적으로 부각되며, 염증성 조절인자에 의한 Cl⁻ 항상성 변화가 임상 통증 감작을 연결하는 분자 기반임을 강조.
+Ca²⁺ 활성화 Cl⁻ 통로 anoctamin 1(TMEM16A)이 염증성 조절인자의 영향을 받는 통로로 논의되며, 이 Cl⁻ 항상성 변화가 통증 감작과 연결될 수 있음.
 
 ## Summary
 
