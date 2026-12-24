@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Finite element analysis of the mandible showing crestal cortical bone around the implant neck bears the highest stress, and tapered implant bodies produce higher peak von Mises stress than cylindrical bodies across all bone types.
+3D finite element analysis comparing tapered vs cylindrical implant bodies and thread depth in anterior and posterior mandibular bone models.
 
-(incomplete)
+Stress concentrated at the crestal cortical bone around the implant neck in all models; tapered bodies produced higher peak von Mises stress than cylindrical bodies across all bone types; the distribution pattern was the same across models and the 0.25 mm thread depth gave the highest peak stress.
 
-(incomplete)
+Macrogeometry choice is a stability-vs-stress trade-off: taper is often chosen for primary stability (not tested here [inference]) but raised crestal stress, so implant design selection must balance both objectives.
 
 ## 세줄요약
 
-하악 FEA — 임플란트 경부 주위 crestal cortical bone에 최대 응력 집중, tapered body가 cylinder body보다 모든 골종에서 peak von Mises 응력이 높음.
+3D 유한요소분석(Finite Element Analysis, FEA) — 하악 전·후방에서 tapered vs cylindrical 임플란트 형태와 나사산 깊이 비교.
 
-(incomplete)
+모든 모델에서 임플란트 경부의 변연 피질골(crestal cortical bone)에 최대 폰 미세스 응력(von Mises stress) 집중; tapered body가 모든 골 유형에서 cylindrical보다 최대 응력 높음; 분포 패턴은 모든 모델에서 같았고 0.25 mm 나사산 깊이에서 최대 응력이 가장 높음.
 
-(incomplete)
+거시 형태(macrogeometry) 선택은 안정성과 응력의 상충 관계 — taper는 초기 안정성 목적으로 선택되지만(본 연구 미검증 [추론]) 변연골 응력이 높음, 두 목표의 균형이 필요.
 
 ## 1. Document Information
 - Dental Research Journal 2019;16(3):200–207. Open access (Wolters Kluwer – Medknow).
@@ -46,7 +46,7 @@ Finite element analysis of the mandible showing crestal cortical bone around the
 ## 4. Key Results and Benchmarks
 - Highest stresses at crestal cortical bone around the implant neck (all models).
 - Tapered body > cylindrical body in peak von Mises stress, across all bone types.
-- Thread-depth changes modulate the stress pattern.
+- Thread depth changed peak stress (highest at 0.25 mm), not the distribution pattern.
 
 ## 5. Limitations and Future Work
 - FEA assumptions (homogeneous/isotropic, static load); no biological response.
