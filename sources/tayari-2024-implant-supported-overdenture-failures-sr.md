@@ -14,19 +14,19 @@ source_collection: external
 
 ## Three-line Summary
 
-PRISMA systematic review (20 studies: 13 RCTs, 1 prospective CT, 3 prospective, 2 retrospective, 1 cross-sectional;
+PRISMA systematic review of 20 studies (PubMed/Cochrane/LILACS, 2018–2023; 13 RCTs, 1 prospective CT, 5 observational) identifying risk factors for implant-supported overdenture (IOD) failures across implant and prosthetic failure categories.
 
-2018–2023) of implant-supported overdenture failures: variables associated with failure include the patient's general condition, edentulous arch (maxilla vs mandible), number of implants, and loading protocol;
+Key risk factors: maxillary arch (higher implant failure ~5% vs mandibular ~3.3%), fewer than 2 mandibular / 4 maxillary implants, immediate loading (all failures in one trial within 12 weeks), poor systemic health (diabetes/smoking/bisphosphonates), and missing metal-framework reinforcement (one study reported 60–70% prosthetic failure for maxillary prostheses with partial palatal coverage and no framework).
 
-failures are minimized by careful case selection, regular follow-up, and clinician skill.
+The most reasonable maxillary results were reported with four implants, a bar, total palatal coverage and metal reinforcement; a two-implant mandibular design as standard and avoiding immediate loading in compromised hosts are our reading [inference].
 
 ## 세줄요약
 
-체계적 문헌고찰 (20편, 2018–2023): 임플란트 지지 피개의치 실패 위험인자는 전신질환, 상악 vs 하악 악궁, 임플란트 수, 부하 프로토콜이며 — 정기 유지관리와 술자 숙련도로 실패율을 최소화할 수 있다.
+PRISMA 체계적 고찰 (20편, 2018–2023) — 임플란트 피개의치(IOD)의 임플란트 실패와 보철 실패 위험인자를 환자·악궁·임플란트 수·부하 프로토콜·어태치먼트·의치 설계 등 다영역으로 분류.
 
-(incomplete)
+주요 위험인자: 상악 악궁(실패율 ~5% vs 하악 ~3.3%), 임플란트 수 부족(하악<2개/상악<4개), 즉시 부하(1 연구에서 모든 실패가 12주 내 발생), 불량 전신 상태(당뇨·흡연·비스포스포네이트), 금속 보강 없는 설계(상악 부분 구개피개·무보강 의치에서 보철 실패 60–70%, 연구 1편).
 
-(incomplete)
+상악에서는 임플란트 4개+바+전부 구개피개+금속 보강 조합이 가장 무난한 결과; 하악 2임플란트를 표준으로 보고 전신 불량 환자의 즉시 부하를 피하는 것은 해석 [추론].
 
 ## 1. Document Information
 - **Journal**: Journal of Indian Prosthodontic Society 2024;24(2):109–121
@@ -38,7 +38,7 @@ failures are minimized by careful case selection, regular follow-up, and clinici
 ## 2. Key Contributions
 - Maps the **factor landscape** of implant-supported OD failure rather than focusing on a single intervention.
 - Covers RCTs and observational studies, giving a pragmatic view of clinical reality.
-- Reaffirms the McGill / York consensus that mandibular two-implant OD remains a robust default, but qualifies it with risk factors that warrant attention.
+- Reaffirms the McGill / York consensus on mandibular two-implant OD (cited as background), and adds with risk factors that warrant attention.
 
 ## 3. Methodology and Architecture
 - Databases: MEDLINE/PubMed, Cochrane Library, LILACS + manual.
