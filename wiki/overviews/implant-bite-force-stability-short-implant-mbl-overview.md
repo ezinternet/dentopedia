@@ -19,32 +19,32 @@ relations:
 > [!summary] 한국어 핵심요약
 > - **핵심 명제**: 저작력 (Bite Force, BF)과 임플란트 안정성 지수 (Implant Stability Quotient, ISQ)는 정량적 양의 관계 — BF가 높을수록 ISQ가 높으며, 이는 기능적 하중이 골-임플란트 계면을 강화한다는 기계적 자극 이론과 일치한다.
 > - **BF-ISQ 상관 (Mohammed 2026)**: n=80명·235개 즉시 로딩 임플란트, 18개월; Pearson 상관 + 혼합효과 회귀 모두 유의한 양의 관계 확인. 구치부 ISQ > 전치부, 남성 > 여성 (구치부 BF 및 ISQ 모두 p<0.05).
-> - **숏 임플란트 변연골 (Lee 2009)**: n=40개 단근 임플란트 <10 mm, 1년; 표준 임플란트 대비 변연골 소실 유의차 없음(p>0.05); 치관-임플란트 비율 (Crown-to-Implant ratio, C:I) ≤1 vs >1 모두 NS — 높은 C:I 자체가 1년 내 변연골 흡수를 가속하지 않음.
+> - **숏 임플란트 변연골 (Lee 2009)**: 단일 수복 8.5 mm 40개 vs 10 mm 이상 40개, 약 1년; 변연골 변화 0.04 vs −0.15 mm로 **유의한 차이(p=0.02)**, 둘 다 1 mm 미만; 치관-임플란트 비율 (Crown-to-Implant ratio, C:I)은 골소실에 영향 없음.
 > - **두 논문의 재구성**: 임플란트 결과 예측에 있어 "임플란트 길이"보다 "기능적 하중의 안정성(ISQ 궤적)"이 더 직접적인 지표. 하중이 예측 가능하고 안정적이면, 단기 임플란트도 변연골 관점에서 표준 임플란트와 동등하다.
 > - **성별·위치 조절**: 여성 전치부는 BF 낮고 ISQ 낮음 → 즉시 로딩 계획 시 추가 안전 여유 필요. 구치부(교근력 직접 작용)는 BF↑·ISQ↑ 패턴으로 오히려 유리.
 > - **임상 전환점**: 문제는 "숏이냐 장축이냐"가 아니라 "하중 안정성이 확보되는가" — ISQ 모니터링이 임플란트 길이 선택보다 더 직접적인 예후 신호.
 
 ## Three-line Summary
 
-Two-paper synthesis: prospective BF–ISQ cohort (Mohammed 2026, n=80, 235 implants, 18 months) and retrospective short implant MBL study (Lee 2009, n=40 short implants <10 mm, 1 year).
+Two-paper synthesis: prospective BF–ISQ cohort (Mohammed 2026, n=80, 235 implants, 18 months) and retrospective short implant MBL study (Lee 2009, 40 short 8.5 mm vs 40 standard implants, about 1 year).
 
-BF and ISQ are significantly positively correlated across all timepoints, locations, and sex groups; short implants show no greater marginal bone loss than standard implants at 1 year regardless of C:I ratio.
+BF and ISQ are significantly positively correlated across all timepoints, locations, and sex groups; in Lee 2009 short implants lost slightly but significantly more marginal bone than standard implants (0.04 vs −0.15 mm), while C:I ratio had no effect.
 
-Functional load stability — tracked as ISQ trajectory — is a more direct predictor of implant outcome than absolute implant length; elevated C:I inherent to short implants does not independently accelerate early marginal bone resorption.
+Functional load stability — tracked as ISQ trajectory — is a more direct predictor of implant outcome than absolute implant length; an elevated C:I ratio was not linked to more early marginal bone loss in that one study.
 
 ## 세줄요약
 
-두 논문 종합: 저작력 (BF)–ISQ 전향 코호트 (Mohammed 2026, n=80, 235개, 18개월)와 단근 임플란트 변연골 소실 후향 연구 (Lee 2009, n=40개 <10 mm, 1년).
+두 논문 종합: 저작력 (BF)–ISQ 전향 코호트 (Mohammed 2026, n=80, 235개, 18개월)와 단근 임플란트 변연골 소실 후향 연구 (Lee 2009, 8.5 mm 40개 vs 10 mm 이상 40개, 약 1년).
 
-BF-ISQ는 모든 시점·부위·성별에서 유의한 양의 상관; 단근 임플란트는 C:I 비율 무관하게 1년 변연골 소실이 표준 임플란트 대비 유의한 차이 없음.
+BF-ISQ는 모든 시점·부위·성별에서 유의한 양의 상관; 단임플란트의 변연골 소실은 표준보다 조금 컸으나 유의했고(0.04 vs −0.15 mm), C:I 비율은 영향이 없었음.
 
-기능적 하중 안정성 (ISQ 궤적)이 임플란트 길이보다 더 직접적인 예후 지표 — 높은 C:I 그 자체는 초기 변연골 흡수를 가속하지 않음.
+기능적 하중 안정성 (ISQ 궤적)이 임플란트 길이보다 더 직접적인 예후 지표 — 높은 C:I는 이 연구 한 편에서 초기 골소실 증가와 연관되지 않음.
 
 ## Summary
 
-This overview synthesizes two studies that together reframe how functional loading relates to implant outcomes. Mohammed et al. (2026) demonstrated a quantifiable positive relationship between bite force (BF) and implant stability (ISQ) in a prospective 18-month cohort of immediately loaded implants, while Lee et al. (2009) showed that short implants — which inherently carry elevated crown-to-implant (C:I) ratios — do not exhibit accelerated marginal bone loss in their first year of function.
+This overview synthesizes two studies that together reframe how functional loading relates to implant outcomes. Mohammed et al. (2026) demonstrated a quantifiable positive relationship between bite force (BF) and implant stability (ISQ) in a prospective 18-month cohort of immediately loaded implants, while Lee et al. (2009) showed that short implants — which inherently carry elevated crown-to-implant (C:I) ratios — showed slightly but significantly more marginal bone change than standard implants (both below 1 mm), without an effect of C:I ratio.
 
-The shared message is that **stable functional loading** is the operative variable, not implant length per se. When bite force is adequate and the implant achieves reliable osseointegration (rising ISQ trajectory), the bone-implant interface consolidates predictably regardless of whether the implant is short or standard-length. Elevated C:I ratio, a theoretical biomechanical concern with short implants, did not translate into measurable marginal bone harm at 1 year.
+The shared message is that **stable functional loading** is the operative variable, not implant length per se. When bite force is adequate and the implant achieves reliable osseointegration (rising ISQ trajectory), the bone-implant interface consolidates predictably [inference]. Elevated C:I ratio, a theoretical biomechanical concern with short implants, was not associated with bone loss in Lee 2009, although short implants as a group differed from standard ones.
 
 This synthesis complements the existing ISQ overview ([[overviews/implants-isq-stability-ladder]]) by adding bite force as a patient-level modulator of ISQ trajectory, and extends the short implant overview ([[overviews/implant-length-selection-why-not-always-short]]) by addressing the early marginal bone behavior of short implants under real-world functional loading.
 
@@ -83,25 +83,23 @@ The dynamic nature of the correlation — correlation coefficient evolves from V
 
 ### Study Design
 
-Lee et al. (2009) retrospectively selected 40 single-unit short implant cases (<10 mm, Brånemark machined-surface system) from 389 short implants placed at Yonsei University's dental hospital from 2003 onward. Marginal bone loss (MBL) was measured radiographically at 1 year using the UTHSCSA ImageTool (calibrated to 0.1 mm) and compared against standard implant controls (≥10 mm). The C:I ratio (crown length from occlusal surface to bone crest ÷ intrabony implant length) was calculated for each case and patients were stratified into C:I ≤1 vs. C:I >1 subgroups.
+Lee et al. (2009) retrospectively compared 40 single short implants (8.5 mm) with 40 single implants of 10 mm or longer (Inplant, Warantec; sandblasted and acid-etched surface), placed 2003–2007 by one operator, opposing natural teeth.
 
 ### Key Findings
 
 | Comparison | Result | p-value |
 |---|---|---|
-| Short (<10 mm) vs. standard (≥10 mm) MBL at 1 year | Not significantly different | p > 0.05 |
-| C:I ≤1 vs. C:I >1 subgroup MBL difference | Not significantly different | NS (all groups) |
-| Bone apposition (negative MBL values) | Observed in both groups | — |
+| Marginal bone change, short vs standard | 0.04 ± 0.4 mm (loss) vs −0.15 ± 0.55 mm (apposition) | 0.02 |
+| Crown-to-implant ratio, short vs standard | 1.29 vs 0.98 | 0.04 |
+| C:I ≤1 vs >1, bone loss | Not significantly different | NS |
 
 ### The C:I Concern — Theory vs. Data
 
-The theoretical biomechanical argument against short implants is that a high C:I ratio creates an unfavorable lever arm: greater off-axis forces at the bone crest, amplifying bending moments and potentially accelerating crestal bone resorption. Lee (2009) directly tested this — and found no 1-year support for the concern. Neither the short-vs-standard comparison nor the within-short C:I ≤1 vs. >1 stratification reached significance.
-
-**Important caveats**: This was machined-surface Brånemark implants (pre-roughened-surface era), single-unit restorations only (no splinting-effect analysis), and follow-up was limited to 1 year. Modern roughened-surface short implants show even more favorable MBL profiles in later studies (see barausse-2024-4mm-short-implants-posterior-atrophic-8year for 8-year data). The finding should be read as: *in the first year under standard single-unit loading, elevated C:I does not independently accelerate MBL* — not as a statement about decade-long behavior under high parafunctional load.
+A high C:I ratio is a theoretical lever-arm concern. In this study C:I did not affect bone loss, but short implants as a group did differ significantly from standard implants, by an amount the authors judged clinically acceptable (below 1 mm). Caveats: retrospective, small, about 1 year, single crowns only.
 
 ### Clinical Relevance
 
-When bone height is limited and a short implant is indicated, the 1-year MBL data do not support refusing a short implant on the grounds of elevated C:I alone. The decision frame should shift from "will high C:I hurt the bone?" (1-year data: no) to "is functional load stable and predictable?" — which brings the analysis back to ISQ trajectory (Axis 1).
+When bone height is limited, this study does not support refusing a short implant on C:I alone [inference]; it does not show that bone behaviour equals that of standard-length implants.
 
 ---
 
@@ -112,10 +110,10 @@ When bone height is limited and a short implant is indicated, the 1-year MBL dat
 | Posterior, male, high BF | High | High (consistently > anterior) | Low (short or standard: NS difference) | Proceed; ISQ trajectory favorable |
 | Posterior, female, moderate BF | Moderate | Moderate | Low | Proceed; monitor ISQ at 6 months |
 | Anterior, female, lower BF | Lower | Lower | Low (no MBL excess shown) | Caution on immediate loading; consider delayed protocol if ISQ < threshold |
-| Short implant, C:I > 1 | Any | Any | No excess vs. standard at 1 year (Lee 2009) | C:I alone not a contraindication; evaluate residual bone height, primary stability ISQ |
+| Short implant, C:I > 1 | Any | Any | Slightly more bone change than standard, not tied to C:I (Lee 2009) | C:I alone not a contraindication [inference]; evaluate residual bone height, primary stability ISQ |
 | Short implant, low primary ISQ | Low | Low | Uncertain — under-studied | Delay loading; re-measure; supplement with healing protocol |
 
-**Key integration principle**: ISQ trajectory under functional load is the unifying metric. BF positively drives ISQ (Mohammed 2026); short implants achieve ISQ-equivalent outcomes at 1 year despite high C:I (Lee 2009). The clinical question is therefore: *can this implant achieve and maintain adequate ISQ?* — not *is this implant long enough?*
+**Key integration principle**: ISQ trajectory under functional load is the unifying metric. BF positively drives ISQ (Mohammed 2026); Lee 2009 did not measure ISQ. The clinical question is therefore: *can this implant achieve and maintain adequate ISQ?* — not *is this implant long enough?*
 
 ---
 
