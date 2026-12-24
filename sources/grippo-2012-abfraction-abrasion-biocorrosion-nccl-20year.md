@@ -15,19 +15,19 @@ NCCL 병인론의 고전(biocorrosion 용어 제안, pathodynamic schema 원전)
 
 ## Three-line Summary
 
-Landmark narrative review proposing "biocorrosion" to supplant "erosion" and a revised pathodynamic schema in which stress, friction, and biocorrosion interact (with modifying factors) to produce multifactorial NCCLs.
+Narrative review (Grippo, Simring, Coleman) revisiting ~20 years of NCCL research and arguing that "erosion" should be replaced by "biocorrosion" — an umbrella encompassing chemical, biochemical, and electrochemical degradation by endogenous/exogenous acids, proteolytic agents, and piezoelectric effects.
 
-(incomplete)
+The Revised Schema of Pathodynamic Mechanisms frames every NCCL as a case-specific interplay of stress (abfraction), friction (wear), and biocorrosion, modulated by saliva, tongue action, tooth form, microstructure, mobility, and positional prominence — explicitly warning against labeling all NCCLs "abfractions."
 
-(incomplete)
+This is a widely used multifactorial framework for NCCLs [inference]; the archived PDF contains only the abstract and reference list (body text not in the obtained file).
 
 ## 세줄요약
 
-"erosion" 대신 "biocorrosion" 용어를 제안하고 stress·friction·biocorrosion 3기전 상호작용 schema로 NCCL 다인성 병인을 정식화한 고전 narrative review.
+Grippo·Simring·Coleman이 약 20년간의 NCCL 연구를 재검토: "erosion" 대신 내인성/외인성 산·단백분해·압전기 효과를 포괄하는 "biocorrosion" 용어 도입을 제안.
 
-(incomplete)
+Revised Schema of Pathodynamic Mechanisms — 모든 NCCL을 stress(abfraction)·friction(마모)·biocorrosion의 환자 특이적 상호작용으로 규정; 타액·혀·치아 형태·미세구조·이동성·위치가 조절 — "모든 NCCL을 abfraction으로 표기"하는 관행에 명시적 경고.
 
-(incomplete)
+NCCL 다인성 설명에 널리 쓰이는 체계 [추론]; 확보된 PDF에 초록·참고문헌만 수록(본문 미포함).
 
 ## 1. Document Information
 - J Esthet Restor Dent 2012;24(1):10-23. First published 2011-11-17. DOI 10.1111/j.1708-8240.2011.00487.x.
