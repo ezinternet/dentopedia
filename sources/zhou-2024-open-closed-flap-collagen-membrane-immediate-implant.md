@@ -15,19 +15,19 @@ Part of a recent GBR / immediate-implant wound-closure collection. This two-coho
 
 ## Three-line Summary
 
-Two retrospective cohorts (118 patients;
+Retrospective two-cohort study (118 patients; 58 complete closure [CC] vs 60 open healing [OH]) comparing wound-management strategies for collagen-membrane (Bio-Gide) coverage at immediate implant placement with simultaneous GBR.
 
-58 complete closure vs 60 open healing) of immediate implant + simultaneous GBR with Bio-Gide: open healing of the exposed collagen membrane gave bone/soft-tissue outcomes equivalent to flap-released complete closure when initial crestal wound width was ≤6 mm, with less pain/swelling.
+Open healing of the exposed membrane showed no significant difference in vertical/horizontal CBCT bone change and full soft-tissue closure by 16 weeks when initial crestal wound width was ≤6 mm (W16 width 0.1 ± 0.4 mm); wounds ≥7 mm had 5/16 cover-screw exposures at W16, but final restorations were unaffected.
 
-(incomplete)
+The authors consider flap release and tissue grafts unnecessary when the exposed wound is narrow; the ≤6 mm threshold comes from a retrospective comparison.
 
 ## 세줄요약
 
-즉시식립 + 동시 GBR(Bio-Gide) 두 후향적 코호트(118명;
+후향적 두 코호트 (118명; 완전봉합[CC] 58 vs 개방치유[OH] 60): 즉시식립+동시 골유도재생술(Guided Bone Regeneration, GBR) 시 Bio-Gide 콜라겐막 피개 방법 비교.
 
-완전봉합 58 vs 개방치유 60): 초기 치조정 창상폭 ≤6 mm일 때 노출된 콜라겐막의 개방치유가 판막이완 완전봉합과 동등한 골·연조직 결과를 보였고 통증·부종은 더 적었다.
+개방치유군에서 초기 치조정 창상폭 ≤6 mm인 경우 16주에 완전 연조직 폐쇄(W16 폭 0.1 mm)와 CC군과 유의차 없는 CBCT 골 변화; ≥7 mm에서는 5/16에서 덮개나사 노출 발생, 최종 보철에는 영향 없음.
 
-(incomplete)
+창상폭 ≤6 mm에서는 판막이완·결합조직이식 없이 개방치유가 가능하다고 저자는 판단 — ≤6 mm 역치는 후향 비교에서 나온 것.
 
 ## 1. Document Information
 
