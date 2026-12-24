@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA (22 studies: 3 RCT, 6 prospective, 12 retrospective, 1 cohort;
+SR+MA (22 studies: 3 RCT, 6 prospective, 12 retrospective, 1 cohort; 608 patients, 1,318 implants; 4-database search to January 2025) comparing customized CAD/CAM titanium mesh (CTM) vs conventional prefabricated titanium mesh (TM) for alveolar ridge augmentation.
 
-608 patients, 1,318 implants) comparing customized CAD/CAM titanium mesh (CTM) vs conventional titanium mesh (TM) for ridge augmentation;
+Vertical bone gain was statistically equivalent (CTM 5.14 vs TM 6.24 mm, p=0.628, NS); CTM showed significantly greater horizontal bone gain (6.38 vs 3.85 mm, p=0.004); mesh exposure trended lower with CTM (20.3% vs 30.9%) but was not statistically significant (p=0.721).
 
-comparable vertical bone gain (5.14 vs 6.24 mm, NS), significantly greater horizontal gain with CTM (6.38 vs 3.85 mm, P=0.004), and a non-significant trend to less exposure with CTM (20.3% vs 30.9%).
+Customization was associated with more horizontal gain, not more vertical height; the exposure difference was not significant; shorter adaptation time and better contour control are expected advantages discussed by the authors, not pooled outcomes; vertical gain did not differ significantly; evidence is predominantly retrospective.
 
 ## 세줄요약
 
-맞춤형 CAD/CAM 티타늄메쉬(CTM) vs 기성 메쉬(TM)를 비교한 SR+MA(22편, 608명·임플란트 1,318개).
+SR+MA(22편: RCT 3·전향 6·후향 12·코호트 1; 608명·임플란트 1,318개; 4개 데이터베이스, 검색 2025년 1월): 맞춤형 CAD/CAM 티타늄 메시(Customized Titanium Mesh, CTM) vs 기성 메시(TM) 비교.
 
-수직골증대량은 유사(5.14 vs 6.24 mm, NS), 수평골증대는 CTM이 유의하게 우수(6.38 vs 3.85 mm, P=0.004), 막노출은 CTM이 낮은 경향(20.3% vs 30.9%, NS).
+수직 골증대 통계적 동등(CTM 5.14 vs TM 6.24 mm, p=0.628, NS); CTM이 수평 골증대 유의 우수(6.38 vs 3.85 mm, p=0.004); 메시 노출 CTM 낮은 경향(20.3% vs 30.9%)이나 비유의(p=0.721).
 
-(incomplete)
+맞춤형은 수평 증대가 더 컸고 수직은 유의차 없음, 노출 차이도 비유의; 적합 시간 단축·윤곽 정밀도는 저자가 논의한 기대 이점이지 통합 결과가 아님; 대부분 후향 연구로 근거 수준 제한.
 
 ## 1. Document Information
 - Journal: International Journal of Implant Dentistry (Int J Implant Dent) 2025;11:55
