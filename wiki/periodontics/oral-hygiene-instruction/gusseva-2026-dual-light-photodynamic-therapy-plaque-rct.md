@@ -22,7 +22,7 @@ Prospective randomized crossover pilot RCT (n=30 healthy adults aged 20–25, no
 
 Pooled aPDT periods produced −21.2% reduction in Greene-Vermillion plaque score vs baseline (p=0.0001, significant at premolars −18.6% and incisors −20.7%); conventional care alone produced no significant change (−6.5%, p=0.107).
 
-Dual-light home-use aPDT shows proof-of-concept for plaque control as a non-antibiotic, non-staining adjunct even in already-good-hygiene populations, but findings are limited by small pilot size (n=30), 6-week follow-up, retrospective registration, lack of placebo device, and significant conflict of interest (investigator equity in device manufacturer).
+Dual-light home-use aPDT shows proof-of-concept for plaque control as a non-antibiotic, non-staining adjunct even in already-good-hygiene populations, but findings are limited by small pilot size (n=30), 6-week follow-up, comparisons against baseline rather than between groups, baseline imbalance (p=0.026), retrospective registration, lack of placebo device, and significant conflict of interest (investigator equity in device manufacturer).
 
 ## 세줄요약
 
@@ -30,7 +30,7 @@ Dual-light home-use aPDT shows proof-of-concept for plaque control as a non-anti
 
 통합 aPDT 기간에서 Greene-Vermillion 치태 지수 −21.2% (p=0.0001, 소구치 −18.6%·전치 −20.7% 유의); 기존 관리 단독은 유의 변화 없음 (−6.5%, p=0.107).
 
-가정용 이중광 aPDT는 비항생제·비착색 구강 관리 보조 수단으로서 개념 증명이 되나, 파일럿 소규모(n=30)·6주 추적·소급 등록·위약 기기 없음·이해충돌(연구자 제조사 지분) 등 한계가 있다.
+가정용 이중광 aPDT는 비항생제·비착색 구강 관리 보조 수단으로서 개념 증명이 되나, 파일럿 소규모(n=30)·기저치 대비 비교·기저 불균형(p=0.026)·6주 추적·소급 등록·위약 기기 없음·이해충돌(연구자 제조사 지분) 등 한계가 있다.
 
 ## Summary
 
