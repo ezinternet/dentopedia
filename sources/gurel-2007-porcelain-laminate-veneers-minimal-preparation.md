@@ -11,23 +11,23 @@ source_collection: external
 
 ## Why Ingested
 
-This is the seminal articulation of the APT (Aesthetic Pre-evaluative Temporary) / mock-up-guided minimally invasive porcelain laminate veneer (PLV) preparation philosophy — prepare *through* the mock-up so reduction is referenced to the final restorative contour, not the existing (often worn/dark) tooth, thereby preserving enamel. It is the conceptual ancestor of the thickness/preparation criteria synthesized in [[veneers/ali-2023-conventional-minimally-invasive-veneers-sr]] and the no-prep vs conventional debate in [[veneers/chandode-2026-no-preparation-conventional-veneers-clinical-considerations]].
+This is an early articulation of the APT (Aesthetic Pre-evaluative Temporary) / mock-up-guided minimally invasive porcelain laminate veneer (PLV) preparation philosophy — prepare *through* the mock-up so reduction is referenced to the final restorative contour, not the existing (often worn/dark) tooth, thereby preserving enamel. It is the conceptual ancestor of the thickness/preparation criteria synthesized in [[veneers/ali-2023-conventional-minimally-invasive-veneers-sr]] and the no-prep vs conventional debate in [[veneers/chandode-2026-no-preparation-conventional-veneers-clinical-considerations]].
 
 ## Three-line Summary
 
-Clinical technique / narrative paper establishing the Aesthetic Pre-evaluative Temporary (APT) workflow — mock-up → wax-up → APT → silicone index — that lets the clinician prepare porcelain laminate veneer teeth *through* the approved provisional, referencing reduction to the final restorative contour to maximize enamel preservation and patient/laboratory communication.
+Clinical-technique paper (Dent Clin N Am 2007) establishing "minimal tooth preparation by design" — a three-step analog workflow (mock-up → wax-up → APT → silicone index) where the tooth is prepared through the patient-approved aesthetic pre-evaluative temporary (APT) rather than directly on enamel, referencing reduction to the final restorative contour.
 
-(incomplete)
+The APT serves both as a patient esthetic/phonetic/functional test drive before irreversible preparation and as the physical preparation guide: the same silicone index is passed to the ceramist so the laboratory reproduces the exact patient-approved contours.
 
-(incomplete)
+The message — that PLVs are conservative only when case selection, functional evaluation, and this communication chain are respected; no quantitative outcome data are reported.
 
 ## 세줄요약
 
-도재 라미네이트 비니어(Porcelain Laminate Veneer, PLV)의 최소 삭제 철학을 정립한 임상 기법/내러티브 논문 — 목업→왁스업→심미 사전평가 임시수복물(Aesthetic Pre-evaluative Temporary, APT)→실리콘 인덱스 순서로, 기존 치아가 아닌 최종 보철 윤곽을 기준으로 APT를 통과해(through the APT) 삭제하여 법랑질(enamel)을 최대한 보존하고 환자·기공실과의 의사소통을 강화한다.
+임상 기법 논문 (Dent Clin N Am 2007): "설계에 의한 최소 삭제(Minimal Preparation by Design)" 정립 — 목업→왁스업→심미 사전평가 임시수복물(Aesthetic Pre-evaluative Temporary, APT)→실리콘 인덱스의 3단계 아날로그 워크플로우, 기존 치아가 아닌 APT를 통해 삭제.
 
-(incomplete)
+APT는 비가역적 삭제 전 환자의 심미·발음·기능 사전 평가 수단인 동시에 삭제 가이드; 동일 실리콘 인덱스를 기공소에 전달해 환자 승인 윤곽을 기공물로 재현.
 
-(incomplete)
+도재 라미네이트 비니어(Porcelain Laminate Veneer, PLV)가 "보존적"이 되려면 증례 선택·기능 평가·소통 체계가 모두 갖춰져야 한다는 원칙 제시; 수치적 결과 데이터 없음.
 
 ## 1. Document Information
 
