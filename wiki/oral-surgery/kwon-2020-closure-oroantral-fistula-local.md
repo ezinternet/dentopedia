@@ -24,7 +24,7 @@ Narrative review with illustrative case series (Kyung Hee University OMS) descri
 
 Buccal advancement flap is simplest but reduces buccal sulcus depth; buccal fat pad preserves sulcus depth and self-epithelializes in 2–6 weeks; palatal rotational flap provides the most robust tissue for large defects but leaves a raw donor site requiring secondary healing.
 
-Sinusitis must be controlled before fistula closure — the OAF tract acts as drainage and premature closure risks worsening sinus disease; closure within 48 hours of onset achieves the best outcomes.
+Sinusitis must be controlled before fistula closure — the OAF tract acts as drainage and premature closure risks worsening sinus disease; closure within 48 hours of onset is recommended to avoid further complications.
 
 ## 세줄요약
 
@@ -32,7 +32,7 @@ Sinusitis must be controlled before fistula closure — the OAF tract acts as dr
 
 협측 전진 피판은 기술적으로 단순하나 협측 소구 깊이 감소; 협측 지방 패드(Buccal Fat Pad, BFP)는 소구 보존·2–6주 내 자연 재상피화; 구개 회전 피판은 대형 결손에 가장 강건하나 공여부 노출 골 이차치유 필요.
 
-상악동염이 있으면 피판 폐쇄 전 감염 조절 필수(루공은 배농 경로 역할); 발생 48시간 내 폐쇄 시 성공률 최고.
+상악동염이 있으면 피판 폐쇄 전 감염 조절 필수(루공은 배농 경로 역할); 추가 합병증을 피하려면 발생 48시간 내 폐쇄 권장.
 
 ## Summary
 
