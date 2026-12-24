@@ -14,19 +14,19 @@ TMD 물리치료(physiotherapy) 접근 방법을 SR로 정리. [[tmj/haggman-hen
 
 ## Three-line Summary
 
-SR (15 RCTs, PubMed/ScienceDirect/Dialnet/PEDro): physiotherapy — especially combination of manual therapy + therapeutic exercise — is effective for TMD pain, function, and QoL.
+Systematic review (PRISMA, PROSPERO-registered; 15 clinical trials from 656 records; J Clin Med 2023) evaluating all major physiotherapy modalities for temporomandibular disorders in adults.
 
-(incomplete)
+All modalities — manual therapy, therapeutic exercise, photobiomodulation, cervico-mandibular mobilization, and electrotherapy — were effective for reducing TMD pain; combination of manual therapy and therapeutic exercise consistently achieved the best outcomes across multiple studies.
 
-(incomplete)
+Without a pooled meta-analysis, the review supports physiotherapy as a conservative option for TMD pain; a multidisciplinary approach integrating physiotherapy, dentistry, and psychology is recommended for complex cases.
 
 ## 세줄요약
 
-SR (15 RCT): 물리치료, 특히 수기치료+운동치료 병용이 TMD 통증·기능·삶의 질에 효과적.
+성인 TMD에서 주요 물리치료 방식 전체를 평가한 체계적 문헌고찰 (PRISMA, PROSPERO 등록; 656편에서 임상시험 15편 포함; J Clin Med 2023).
 
-(incomplete)
+도수치료·치료적 운동·광생물조절·경부-하악 가동화·전기치료 모두 TMD 통증 감소에 효과적; 도수치료+치료적 운동 병용이 여러 연구에서 가장 일관된 최선 결과.
 
-(incomplete)
+메타분석 없는 고찰이며 물리치료를 TMD의 보존적 선택지로 지지; 복합 증례는 물리치료·치과·심리학 다학제 접근 권고.
 
 ## 1. Document Information
 - **Journal**: Journal of Clinical Medicine 12(12):4156 (2023)
