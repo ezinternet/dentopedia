@@ -45,7 +45,7 @@ tags: []
 - [[implants/peri-implantitis/sbricoli-2026-peri-implant-disease-prevalence-type2-diabetes]] — Sbricoli 2026 · cross-sectional · 제2형 당뇨 vs 비당뇨 임플란트주위염 유병률 유의차 없음(51% vs 43%, 검정력 부족·치주병력 교란)
 - [[implants/peri-implantitis/li-2025-inflammatory-response-dental-implant-surgery]] — Li 2025 · retrospective · T2DM 146명 vs 대조 60명: PI 발생률 43.2%; 6개월 GCF TNF-α 2.8배·IL-6 3.1배·ISQ 65.88 vs 70.88; 고HbA1c·흡연·칫솔질 <1회/일 독립 위험인자
 - [[implants/peri-implantitis/smeets-2014-peri-implantitis-definition-etiology-review]] — Smeets 2014, peri-implantitis definition/etiology/prevention/treatment comprehensive review, prevalence up to 56%
-- [[implants/short-narrow/lee-2009-marginal-bone-single-short-implant]] — Lee 2009, short implant (<10mm) marginal bone changes 1-year follow-up, C:I ratio evaluation (n=40)
+- [[implants/short-narrow/lee-2009-marginal-bone-single-short-implant]] — Lee 2009, 단임플란트 8.5 mm vs 표준 각 40개: 변연골 0.04 vs −0.15 mm(p=0.02, 둘 다 1 mm 미만), C:I 영향 없음 [retrospective]
 - [[implants/survival/esimekara-2022-dental-implants-autoimmune-diseases-sr]] — Esimekara 2022 · sr · **자가면역질환 임플란트** SR(55편/9질환): 생존율 일반인과 동등, 단 2차 Sjögren·미란성 OLP서 peri-mucositis·골소실↑ (DOI 10.1016/j.jormas.2022.01.005)
 - [[implants/survival/aghaloo-2019-systemic-diseases-medications-implant-osseointegration-sr]] — Aghaloo 2019 · sr · ITI 합의 SR: 조절된 전신질환(당뇨·골다공증·RA·HIV)은 골유착 저하 근거 없음; SSRI/PPI 예비적 부정적; 항흡수제 ONJ 주의 (DOI 10.11607/jomi.19suppl.g3)
 - [[implants/survival/almeida-2017-dental-implants-sjogren-syndrome-sr]] — Almeida 2017 · sr · Sjögren 증후군 임플란트 SR(6편): 생존 ~94%(평균 4년)·낮은 MBL·QoL 개선 (DOI 10.1371/journal.pone.0189507)
@@ -1083,7 +1083,7 @@ tags: []
 - [[endodontics/irrigation/tonini-2022-irrigating-solutions-activation-methods-sr]] — SR (RCT 7편): 활성화 기법(PUI, XP-endo, EndoVac)이 기존 주사기 관개 대비 유의하게 우수; NaOCl+HEDP/MTAD 병용은 항균력 추가 이점 없음
 - [[endodontics/irrigation/zhou-2021-xpf-pui-medicament-removal-sr-ma]] — 수산화칼슘(Ca(OH)₂) 잔류 세정 SR+MA(in vitro): 수동초음파세정(PUI) > XP-Endo Finisher 전반적 우세(OR 3.09), 단 NaOCl+EDTA 병용 시 유의차 소실(OR 1.51); PUI 우위는 2주 기간 calcium hydroxide에서 유의.
 - [[endodontics/irrigation/singh-2026-precision-endodontics-nanorobots-targeted-antimicrobial]] — Editorial (JCDE 2026, Shishir Singh): Nanorobot/nanozyme/biodegradable nanoparticle(AgNP·ZnO·chitosan·bioactive glass·PLGA)을 통한 dentinal tubule·apical ramification·isthmus 단위 targeted disinfection 비전; 임상 도달 전 (aspirational), biocompatibility·cytotoxicity·regulatory 미해결.
-- [[endodontics/irrigation/wong-2015-treatment-outcomes-single-visit-versus]] — RCT (n=220): single-visit vs multiple-visit RCT equal in success/pain, single-visit ~31 min faster
+- [[endodontics/irrigation/wong-2015-treatment-outcomes-single-visit-versus]] — RCT (n=220): single-visit vs multiple-visit showed no significant difference in success/pain, single-visit ~31 min faster
 - [[endodontics/irrigation/artaza-2024-outcome-nonsurgical-root-canal-treatment]] — retrospective outcome of nonsurgical RCT/retreatment for large apical periodontitis lesions (89%/79% loose success; ≥10 mm, abscess, sinus tract, CBCT worsen)
 - [[endodontics/irrigation/teja-2025-efficacy-gel-solution-endodontic]] — Teja 2025 · sr(37편) · 용액형 세정제가 젤형보다 항균·스미어층 제거·기구 안전성 전반 우위 — 젤-NaOCl 슬러지가 파일 피로파절 위험 증가; 젤 사용 후 반드시 용액 세정 (DOI 10.14744/eej.2025.97059)
 - [[endodontics/irrigation/asgary-2008-endodontic-treatment-large-periradicular-lesion]] — case report: ~25 mm cyst-like periradicular lesion healed by single-visit non-surgical RCT (9-mo full bony regression)
@@ -2112,10 +2112,10 @@ tags: []
 - [[drug/analgesics/ping-2026-ketorolac-root-canal-pain-sr-ma]] — Ping 2026 · sr+ma · 케토롤락은 근관치료 후 통증 6시간엔 우수(SMD -0.82)·추가진통제 절반(RR 0.50), 12·24시간엔 차이 없음
 - [[drug/analgesics/kelidari-2026-single-dose-oral-postoperative-endodontic-pain-sr-ma]] — Kelidari 2026 · sr+ma · 근관치료 후 단회투여: 즉각진통은 디클로페낙+아세트아미노펜, 12–24h 지속은 노바펜·나프록센 우수
 - [[drug/analgesics/altuhafy-2026-tenoxicam-postoperative-dental-pain-sr]] — Altuhafy 2026 · sr · 치과 술후통 tenoxicam: 위약 우월, 타 NSAID·코르티코스테로이드 동등~우월, rofecoxib보단 열등(9 RCT)
-- [[drug/analgesics/tamgadge-2025-preoperative-dexamethasone-third-molar-pain-swelling-trismus]] — Tamgadge 2025 · rct · 술전 dexamethasone 4mg IM 1회가 사랑니 발치 후 통증·개구제한·부종을 위약 대비 유의 감소(분악 n=60)
+- [[drug/analgesics/tamgadge-2025-preoperative-dexamethasone-third-molar-pain-swelling-trismus]] — Tamgadge 2025 · prospective · 술전 dexamethasone 4mg IM 1회가 위약 대비 통증·개구제한·부종 감소(분악 n=60, 좌우 비무작위)
 - [[drug/analgesics/bakri-2024-prednisolone-prescribing-styles-third-molar]] — Bakri 2024 · rct · 사랑니 발치 후 경구 프레드니솔론 처방 스타일 비교(분악 n=15): 3일 체감용량(5mg)이 단일용량(25mg)보다 개구량·부종 유의 개선, 통증은 차이 없음
 - [[drug/analgesics/almeida-2019-efficacy-corticosteroids-versus-placebo-impacted]] — Almeida 2019 · sr+ma · 사랑니 발치 코르티코스테로이드 vs 위약 SR+MA(17편/730명, 10편 메타분석): 통증(MD -17.38, P=0.002)·개구제한(MD +6.10mm, P<0.00001) 위약 대비 유의 개선, 술전 투여가 술후보다 개구제한에 우월 — 초록만 확보돼 부종 풀링치는 미보고
-- [[drug/analgesics/markiewicz-2008-corticosteroids-reduce-postoperative-morbidity-after-third-molar-surgery]] — Markiewicz 2008 · sr+ma · 코르티코스테로이드 12개 RCT 메타분석(사랑니 발치): 부종·개구제한 조기·후기 모두 유의 감소(SMD 1.4→1.1, WMD 4.1mm→2.7mm), 통증은 유의차 없음(P=.07/.4) — 신규 RCT(Tamgadge 2025)와 통증 결과 상충 ⚠️ superseded by canellas-2022
+- [[drug/analgesics/markiewicz-2008-corticosteroids-reduce-postoperative-morbidity-after-third-molar-surgery]] — Markiewicz 2008 · sr+ma · 코르티코스테로이드 12개 RCT 메타분석(사랑니 발치): 부종·개구제한 조기·후기 모두 유의 감소(SMD 1.4→1.1, WMD 4.1mm→2.7mm), 통증은 유의차 없음(P=.07/.4) — 신규 분악 시험(Tamgadge 2025, 비무작위)와 통증 결과 상충 ⚠️ superseded by canellas-2022
 - [[drug/analgesics/canellas-2022-corticosteroids-third-molar-nma]] — Canellas 2022 · sr+ma(NMA) · 5종 코르티코스테로이드 NMA(61 RCT, 3561명, 사랑니 발치): 덱사메타손 8mg 점막하주사가 부종 최강 감소(−3.58 vs 위약)·술후 1-2일차 통증도 유의 감소(−30.95/−15.25 VAS) — markiewicz-2008 대체, 심각한 부작용 없음 (Br J Oral Maxillofac Surg 2022)
 - [[drug/analgesics/miroshnychenko-2023-corticosteroids-third-molar-acute-pain-sr-ma]] — Miroshnychenko 2023 · sr+ma · ADA 2024 지침 권고 1.5의 근거 SR (RCT 40편, GRADE): 사랑니 외과발치 후 통증에 코르티코스테로이드 추가 시 VAS 0–100에서 6시간 8.79점·24시간 8.89점 감소로 **사전규정 문턱 10점 미달 = trivial** (낮음/매우낮음 확실성), 감염·건성발치와 위험차 0% — 총진통량·전반효능평가는 40편 중 **측정한 연구 0편**. almeida-2019 통증 축 부분대체, canellas-2022 NMA(덱사 8mg 점막하 −30.95 VAS)와는 상충 — 측정시점(6–24h vs 1–2일)·이분법 풀링 차이
 - [[drug/analgesics/dan-2010-corticosteroid-administration-oral-orthognathic-surgery]] — Dan 2010 · sr+ma(초록기반) · 구강외과 코르티코스테로이드 부종·통증 유의감소(둘다 P<.0001), 감염위험증가 없음(RR 1.0041, P=.89); 악교정수술은 methylprednisolone≥85mg IV로 부종 감소, 신경재생 시사(통계미검증)
@@ -3719,7 +3719,7 @@ tags: []
 - [[periodontics/simpson-2022-treatment-periodontitis-glycaemic-control-people]] — Cochrane SR+MA (35 RCTs): subgingival instrumentation lowers HbA1c ~0.43% in diabetics
 - [[periodontics/non-surgical-instrumentation/khattri-2020-adjunctive-systemic-antimicrobials-non-surgical-treatment]] — Cochrane SR+MA (45 RCTs): very-low-certainty, clinically marginal benefit of systemic antibiotics added to SRP
 - [[periodontics/dommisch-2026-management-periodontal-abscesses-endodontic-periodontal]] — SR on managing periodontal abscesses & endodontic-periodontal lesions (drainage + perio therapy; weak/heterogeneous evidence)
-- [[periodontics/stahli-2024-clinical-evaluation-novel-protocol-supportive]] — RCT (n=41, 1y): erythritol air-polishing GBM vs SRP in SPC, clinically equivalent
+- [[periodontics/stahli-2024-clinical-evaluation-novel-protocol-supportive]] — RCT (n=41, 1y): erythritol air-polishing GBM vs SRP in SPC, broadly similar results (not an equivalence trial)
 - [[periodontics/alharbi-2019-management-acute-periodontal-abscess-mimicking]] — case report: acute periodontal abscess mimicking apical abscess, pulp vitality testing for differential diagnosis
 - [[periodontics/john-2017-network-meta-analysis-studies-included]] — NMA of ADA Guideline SRP adjuncts; no adjunct superior, ~0.3 mm CAL gain, ~20% publication-bias inflation
 
@@ -3781,7 +3781,7 @@ tags: []
 
 ### endodontics/visit-protocol (NEW subcategory, added 2026-06-13)
 
-- [[endodontics/irrigation/wong-2015-treatment-outcomes-single-visit-versus]] — Wong 2015 · rct · n=220 teeth, 29개월 추적 — 단일방문 vs 다중방문 성공률 동등(88.9% vs 87.4%); 단일방문 시술시간 유의 단축(62 vs 93분); 예후인자: 상악 위치·술전 근단 치주염 부재
+- [[endodontics/irrigation/wong-2015-treatment-outcomes-single-visit-versus]] — Wong 2015 · rct · n=220 teeth, 29개월 추적 — 단일방문 vs 다중방문 성공률 유의차 없음(88.9% vs 87.4%); 단일방문 시술시간 유의 단축(62 vs 93분); 예후인자: 상악 위치·술전 근단 치주염 부재
 - [[endodontics/visit-protocol/mergoni-2022-single-versus-multiple-visits-cochrane-sr]] — Mergoni 2022 · sr+ma · Cochrane pub4, 47 RCTs, n=5,805 — 방사선학적 실패 동등(RR 0.93, moderate); 단일방문 1주 내 통증 소폭 증가(RR 1.55); 생활치 subgroup 통증 위험 더 높음(RR 2.16)
 - [[endodontics/visit-protocol/schwendicke-2017-single-visit-multiple-visit-rct-sr-ma]] — Schwendicke 2017 · sr+ma · SR+MA+TSA, BMJ Open — 장기 합병증·통증 동등(RR 1.00/0.99); flare-up RR 2.13(TSA 미충족, 결론 유보); 근관내 medication nullifier
 - [[endodontics/visit-protocol/bobba-2026-single-multiple-visit-rct-apical-periodontitis]] — Bobba 2026 · rct · Single- vs multiple-visit RCT, PAI healing in single-rooted teeth w/ apical periodontitis (n=30); no significant difference (93.3% vs 86.7% success at 12mo) (DOI 10.4103/jpbs.jpbs_1567_25)
