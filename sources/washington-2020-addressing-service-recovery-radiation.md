@@ -14,19 +14,19 @@ Introduces 'service recovery' -- the active management practice of salvaging a d
 
 ## Three-line Summary
 
-Mixed-methods project brief on radiation-oncology frontline managers, finding service recovery requires consistent measurement, feedback, and recurring leadership training.
+Mixed-methods project in the radiation oncology department of one cancer center: 12 of 15 eligible frontline managers were surveyed, 11 interviewed, and 33 documents and artifacts reviewed.
 
-(incomplete)
+Most managers could identify the steps of the service recovery protocol (91.7%), but they were less confident about when to start it, especially in complex situations.
 
-(incomplete)
+The authors stress consistent performance measurement, feedback and frequent leadership training; these are recommendations from one small team, not tested effects on patient outcomes.
 
 ## 세줄요약
 
-방사선종양학 일선 관리자 대상 혼합방법 프로젝트 — 서비스 리커버리에는 일관된 측정·피드백·반복 리더십 교육이 필요함을 확인.
+한 암센터 방사선종양학과의 혼합방법 연구: 대상 일선 관리자 15명 중 12명 설문, 11명 면담, 문서·자료 33건 검토.
 
-(incomplete)
+관리자 대부분(91.7%)이 서비스 회복(Service Recovery) 절차의 단계는 알고 있었으나, 언제 시작해야 하는지, 특히 복잡한 상황에서는 확신이 낮았다.
 
-(incomplete)
+저자들은 일관된 성과 측정·피드백·잦은 리더십 교육을 강조한다; 작은 단일 부서에서 나온 권고이며 환자 결과에 대한 효과를 시험한 것은 아니다.
 
 ## 1. Document Information
 - Journal of Patient Experience 2020;7(6):889-895.
