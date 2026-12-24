@@ -19,7 +19,7 @@ tags: []
 
 ## Three-line Summary
 
-PROSPERO-registered PRISMA systematic review (458 records → 14 studies, predominantly case reports and small series) synthesizing the combined clear aligner + temporary anchorage device (TAD/miniscrew) modality — the first SR dedicated to this combination rather than either technique alone.
+PROSPERO-registered PRISMA systematic review (458 records → 14 studies, predominantly case reports and small series) synthesizing the combined clear aligner + temporary anchorage device (TAD/miniscrew) modality — a review of this combination rather than either technique alone.
 
 Combining aligners with TADs improved precision and control for anchorage-demanding movements (molar distalization, intrusion, extrusion, vertical control, impacted-canine traction, dental asymmetry, open bite, and surgery-first cases) by providing skeletal anchorage that aligners alone cannot generate; patient satisfaction was high owing to aligner esthetics/comfort.
 
@@ -27,7 +27,7 @@ Evidence is directional, not confirmatory: ROBINS-I rated only 1/14 studies at l
 
 ## 세줄요약
 
-PROSPERO 등록 PRISMA 체계적 문헌고찰 (458건 → 14편, 대부분 증례보고·소규모 시리즈): 투명교정+임시고정원장치(TAD/미니스크류) 병용을 단독이 아닌 조합으로 다룬 최초 SR.
+PROSPERO 등록 PRISMA 체계적 문헌고찰 (458건 → 14편, 대부분 증례보고·소규모 시리즈): 투명교정+임시고정원장치(TAD/미니스크류) 병용을 조합으로 다룬 SR.
 
 투명교정 단독으로 생성 불가한 골격 고정원을 TAD가 공급해 대구치 distalization·압하·정출·수직조절·매복 견치 견인·치아비대칭·개방교합·surgery-first 케이스에서 정밀도·조절력 향상; 환자 만족도는 투명교정 심미성·편의성 덕에 높음.
 
