@@ -20,7 +20,7 @@ relations:
 
 Narrative review (J Mater Sci Mater Med 2026) mapping past-to-future dental implant surface modification — physical, chemical, and mechanical methods, bio-functionalized surfaces, and emerging stimuli-responsive coatings, 'omics-informed design, and AI-guided translation.
 
-Bio-functionalized surfaces are favored for improving osseointegration and reducing peri-implantitis in healthy and compromised patients; immune response and in vivo validation are highlighted as routinely under-studied gaps.
+The authors state bio-functionalized surfaces can improve osseointegration and reduce peri-implantitis in healthy and compromised patients; immune response and in vivo validation are highlighted as routinely under-studied gaps.
 
 As a narrative review without systematic search, this paper provides an updated failure-cause ↔ surface-strategy framework and frontier map; clinical ranking of interventions requires higher-level evidence.
 
@@ -28,7 +28,7 @@ As a narrative review without systematic search, this paper provides an updated 
 
 내러티브 리뷰(J Mater Sci Mater Med 2026): 치과 임플란트 표면개질 — 물리·화학·기계적 방법, 생기능화 표면, 자극반응형 코팅·오믹스·AI 등 미래 방향까지 과거→미래 구조화.
 
-생기능화 표면이 건강·타협 환자 모두에서 골유착 (Osseointegration) 향상 및 임플란트 주위염 감소에 유리; 면역반응 및 인비보 검증이 만성적 미비 영역.
+생기능화 표면이 건강·타협 환자 모두에서 골유착 (Osseointegration) 향상 및 임플란트 주위염 감소에 기여할 수 있다고 저자는 서술; 면역반응 및 인비보 검증이 만성적 미비 영역.
 
 체계적 검색 없는 서술 고찰 — 실패 원인 ↔ 표면 전략 프레임워크 및 최전선 지도 제공; 중재 간 임상 순위는 상위 근거 필요.
 
