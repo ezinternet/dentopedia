@@ -77,7 +77,7 @@ Treat progressive loading as an optional, low-risk staging strategy for soft bon
 | [[implants/loading-protocol/kishen-2026-clinical-and-biomechanical-determinants-of]] | narrative-review | 72 studies (8 progressive) | Four-protocol framework by bone density, torque, ISQ | PL proposed for type III–IV and grafted bone; no PL-specific numbers | narrative-review |
 | [[implants/loading-protocol/esposito-2013-loading-times-dental-implants-cochrane]] | sr+ma | 26 RCT | Loading-time Cochrane review | "No progressive loading trials identified"; GRADE very low | sr+ma |
 | [[occlusion/podaropoulos-2016-bone-reactions-progressive-static-load-dogs]] | animal | 3 dogs / 24 implants | Escalating orthodontic spring load 100 → 300 g, 9 wk vs unloaded | BIC higher (P = 0.018); no extra crestal resorption | animal |
-| [[occlusion/podaropoulos-2020-progressive-static-load-overloading-dogs]] | animal | 5 dogs / 40 implants | Progressive pre-load before overload vs overload alone | Success 87.5% vs 67.5% | animal |
+| [[occlusion/podaropoulos-2020-progressive-static-load-overloading-dogs]] | animal | 5 dogs / 40 implants | Progressive pre-load before overload vs overload alone | Success 87.5% vs 67.5% (no p-value reported) | animal |
 
 ## Reading the evidence
 
