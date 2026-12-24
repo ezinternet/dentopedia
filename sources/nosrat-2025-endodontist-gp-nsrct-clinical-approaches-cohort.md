@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Prospective cohort (US PBRN PREDICT) showing endodontists were significantly more likely than general dentists to use >5× magnification, rubber dam isolation, NaOCl, and EDTA/H2O2/chlorhexidine irrigation during non-surgical root canal treatment.
+Prospective cohort study (US National Dental PBRN PREDICT Project; 49 endodontists + general dentists; consecutive NSRCT cases) comparing real-world technique choices between specialists and generalists in everyday US dental practice.
 
-(incomplete)
+Endodontists were significantly more likely than general dentists to use >5× magnification, rubber dam isolation, sodium hypochlorite irrigation, and supplemental EDTA/H2O2/chlorhexidine — quantifying a measurable standard-of-care gap in procedural quality.
 
-(incomplete)
+The data serve as a benchmark for continuing-education priorities and clinic protocol development; outcomes data from the same cohort are needed to determine whether these technique differences translate to different patient results.
 
 ## 세줄요약
 
-전향 코호트(미국 PBRN PREDICT): 비외과 근관치료(NSRCT)에서 치과의사(GD) 대비 근관전문의가 >5× 확대경·러버댐·NaOCl·EDTA/H2O2/CHX 세정 사용률이 유의하게 높음.
+미국 전국 치과 PBRN PREDICT 전향 코호트(근관전문의 49명 + 일반치과의사; 연속 NSRCT 증례)에서 전문의와 일반의의 실제 술식 선택을 비교.
 
-(incomplete)
+근관전문의가 일반치과의사보다 >5× 배율 확대경·러버댐 격리·NaOCl 세정·EDTA/H2O2/CHX 보조세정 사용률이 유의하게 높아 처치 질 표준 간 격차를 수치화함.
 
-(incomplete)
+결과 데이터와의 연계 없이는 술식 차이가 환자 예후 차이로 이어지는지 확인 불가; 계속교육 우선순위 및 원내 프로토콜 개발의 벤치마크로 활용 가능.
 
 ## 1. Document Information
 - Int Endod J 2025;58:1408–1419. National Dental PBRN PREDICT Project. Prospective cohort.
