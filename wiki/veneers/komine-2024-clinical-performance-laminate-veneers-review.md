@@ -19,7 +19,7 @@ Narrative review (Nihon University; 55 clinical studies, 2000–April 2023, mini
 
 Survival decreased with time (≤5y 95–100%, ≤10y 83–100%, >10y 73–95%); immediate dentin sealing (IDS) raised 11-year survival from 81.8% to 96.4%; bruxism without an occlusal splint reduced 8-year survival by 25 percentage points (89.1% with splint vs 63.9% without).
 
-No adequately powered clinical trial with ≥3-year follow-up was found for zirconia laminate veneers, and indirect composite resin achieved only 75% survival at 10 years — the dominant failure modes shift from adhesive errors (<5y) to marginal breakdown and caries (>5y).
+No adequately powered clinical trial with ≥3-year follow-up was found for zirconia laminate veneers, and indirect composite resin achieved only 75% survival at 10 years — chipping/fracture and marginal discoloration were frequent before five years, marginal disintegration, retention loss and caries after.
 
 ## 세줄요약
 
@@ -27,7 +27,7 @@ No adequately powered clinical trial with ≥3-year follow-up was found for zirc
 
 시간 경과에 따른 생존율 감소: ≤5년 95–100%, ≤10년 83–100%, >10년 73–95%; 즉시 상아질 실링(Immediate Dentin Sealing, IDS) 적용 시 11년 생존율 81.8% → 96.4%; 이갈이(Bruxism) + 교합장치 없이 8년 63.9% vs 장치 사용 89.1%.
 
-지르코니아 LV의 ≥3년 임상 연구 없음; 간접 레진 10년 생존율 75% 저조; 실패 양상 전환: <5년(접착 오류) → >5년(변연 붕괴·우식).
+지르코니아 LV의 ≥3년 임상 연구 없음; 간접 레진 10년 생존율 75% 저조; 5년 전에는 치핑·파절과 변연 착색, 5년 후에는 변연 붕괴·유지 상실·우식이 관찰됨.
 
 ## Summary
 
@@ -39,7 +39,7 @@ This narrative review from Nihon University (Tokyo, Japan) surveyed 55 clinical 
 - **IDS protocol quantification**: Gresnigt 11y data — with IDS 96.4% survival vs 81.8% without; dentin exposure >50% is a risk category
 - **Bruxism management**: Occlusal device mandatory for bruxism patients; 25-point survival difference at 8y without device
 - **Preparation design evidence**: No-prep variants in feldspathic porcelain show competitive outcomes; overlap designs theoretically protect incisal edge
-- **Failure taxonomy**: Debonding/fracture dominant <5y (adhesive errors); caries/marginal breakdown dominant >5y (marginal integrity issues)
+- **Failure timing**: chipping/fracture and marginal discoloration frequent before five years; marginal disintegration, retention loss and caries after
 - **Evidence gap flagged**: Zero qualifying studies for zirconia LVs and insufficient data for resin-matrix hybrid materials
 
 ## Methodology
@@ -84,7 +84,7 @@ Annual intervention rate (Rinke): rose from 0.6 to 1.78 between 3y and 10y.
 - Abutment: phosphoric acid etching (37–40%) × 15–30 sec; IDS for dentin-exposed teeth
 
 ### Failure Modes
-- **<1 year**: Debonding at 1 week–3 months, fracture at 1 month — attributed to adhesive errors
+- **<1 year**: Debonding at 1 week–3 months, fracture at 1 month — early failures
 - **1–5 years**: Fracture, chipping, endodontic complications
 - **>5 years**: Caries, marginal disintegration, retention loss, shade mismatch, gingival recession
 
