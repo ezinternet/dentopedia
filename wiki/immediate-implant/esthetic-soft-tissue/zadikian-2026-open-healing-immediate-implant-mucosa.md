@@ -22,7 +22,7 @@ SR+MA (12 studies, 431 patients / 438 implants; 4 RCTs pooled) finds that open h
 
 A mesial papilla advantage for open healing was detected (SMD 0.76, 95% CI 0.18–1.34, p=0.01), while distal papilla, marginal bone loss, and implant survival were equivalent between groups.
 
-Evidence is limited to flapless, anterior, intact-buccal-wall cases; majority of studies are case series; follow-up median ~10.6 months; broader generalizability requires higher-quality RCTs.
+Evidence is limited to flapless, anterior, intact-buccal-wall cases; half of the studies are case series; mean follow-up 10.6 months; broader generalizability requires higher-quality RCTs.
 
 ## 세줄요약
 
@@ -30,7 +30,7 @@ Evidence is limited to flapless, anterior, intact-buccal-wall cases; majority of
 
 근심유두 보존은 비폐쇄 치유 군이 유의하게 유리했으며(SMD 0.76, p=0.01), 원심유두·변연골소실(Marginal Bone Loss, MBL)·생존율은 동등했다.
 
-대부분 협측골 온전·전치부·결손 없는 증례에 한정, 추적관찰 중앙값 10.6개월; 타협한 협측벽 및 구치부 케이스엔 외삽 불가.
+대부분 협측골 온전·전치부·결손 없는 증례에 한정, 평균 추적 10.6개월; 타협한 협측벽 및 구치부 케이스엔 외삽 불가.
 
 ## Summary
 
