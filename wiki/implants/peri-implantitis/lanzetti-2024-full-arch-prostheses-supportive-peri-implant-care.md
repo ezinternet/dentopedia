@@ -25,7 +25,7 @@ PRISMA systematic review (11 studies — RCTs/CCTs/cohorts, ≥1-year follow-up;
 
 Evidence was too sparse to derive a definitive recall interval; none of the 11 included studies was at low risk of bias, and sample sizes ranged from 15 to 85 patients (mean age 60.4–68.4 years).
 
-The pragmatic clinical default from available evidence is professional oral hygiene every 6 months and prosthesis removal at least once per year, individualized to patient risk — this represents the first SR specifically addressing full-arch prosthesis recall frequency.
+The pragmatic clinical default from available evidence is professional oral hygiene every 6 months and prosthesis removal at least once per year, individualized to patient risk.
 
 ## 세줄요약
 
@@ -33,7 +33,7 @@ The pragmatic clinical default from available evidence is professional oral hygi
 
 최적 recall 주기를 도출하기에 근거가 너무 부족했으며, 포함된 11편 중 저비뚤림위험 연구는 0편, 표본 크기는 15–85명(평균 나이 60.4–68.4세).
 
-가용 근거에서 도출된 실용적 임상 기본값: 6개월마다 전문 구강위생 + 최소 연 1회 보철 제거, 환자 위험도에 맞게 개별화 — 이는 전악 보철 recall 빈도를 전문적으로 다룬 최초의 체계적 문헌고찰이다.
+가용 근거에서 도출된 실용적 임상 기본값: 6개월마다 전문 구강위생 + 최소 연 1회 보철 제거, 환자 위험도에 맞게 개별화 (근거로 확정된 주기는 아님).
 
 > **Abstract-only ingest** — full text not retrieved (no PMC open access). Summary/Results reflect the structured abstract only.
 
@@ -43,7 +43,7 @@ Full-arch fixed implant prostheses are the hardest reconstruction for a patient 
 
 ## Key Contributions
 
-- First SR addressing the *frequency* of supportive care specifically for full-arch prostheses.
+- SR addressing the *frequency* of supportive care specifically for full-arch prostheses.
 - Converts thin evidence into an actionable clinical default (6-month OH; ≥annual prosthesis removal).
 - Transparently flags low certainty — none of the 11 studies were at low risk of bias.
 
