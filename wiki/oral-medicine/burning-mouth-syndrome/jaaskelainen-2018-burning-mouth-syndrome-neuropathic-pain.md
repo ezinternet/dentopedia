@@ -19,7 +19,7 @@ NeuPSIG (PAIN journal) expert narrative review of primary BMS as a neuropathic p
 
 Neurophysiologic evidence (QST, electrogustatometry, brainstem reflexes, dopamine-PET) identifies two overlapping subtypes: peripheral (responds to topical lidocaine/clonazepam) and central (requires centrally acting therapy, associates with depression/anxiety).
 
-A unifying hypothesis links postmenopausal neuroprotective hormone decline to susceptibility of small fibers and basal ganglia; subtype determination guides therapy selection and should precede empiric treatment choices.
+A unifying hypothesis links postmenopausal neuroprotective hormone decline to susceptibility of small fibers and basal ganglia; identifying the subtype may help choose therapy.
 
 ## 세줄요약
 
@@ -27,7 +27,7 @@ A unifying hypothesis links postmenopausal neuroprotective hormone decline to su
 
 정량감각검사(QST)·전기미각검사·뇌간반사·도파민-PET 등 신경생리 근거가 두 가지 중첩 아형 확인: 말초형(국소 리도카인/클로나제팜 반응)·중추형(중추 작용 약물 필요, 우울/불안 동반 빈번).
 
-폐경 후 신경보호 호르몬 감소 → 소섬유·기저핵 취약성 가설 제시; 아형 판별이 치료 선택을 안내해야 하며 이를 선행하지 않은 경험적 치료는 피해야 함.
+폐경 후 신경보호 호르몬 감소 → 소섬유·기저핵 취약성 가설 제시; 아형 판별이 치료 선택에 도움이 될 수 있음.
 
 ## Summary
 
