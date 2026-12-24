@@ -19,19 +19,19 @@ Adds a post-PCI (percutaneous coronary intervention) clinical dataset directly o
 
 ## Three-line Summary
 
-Prospective study (n=100, recent-PCI patients) — uninterrupted single vs dual antiplatelet therapy showed no significant difference in post-extraction bleeding (complete hemostasis 78% vs 64%, p=0.08);
+Prospective two-arm study (single center, Iran; n=100 patients within 1 year of PCI/coronary stenting) comparing post-extraction bleeding under uninterrupted single antiplatelet therapy (SAPT: aspirin 100 mg, n=50) vs dual antiplatelet therapy (DAPT: aspirin + clopidogrel 75 mg, n=50).
 
-all persistent/delayed bleeding controlled locally.
+Complete hemostasis was achieved in 78% (SAPT) vs 64% (DAPT), with no statistically significant between-group difference (p=0.08); sex, age, underlying disease, number/type of teeth extracted showed no association with bleeding; all persistent and delayed bleeding was controlled with local measures.
 
-(incomplete)
+Tooth extraction — including multiple and surgical procedures — can be performed safely within the first post-PCI year without interrupting single or dual antiplatelet therapy; weighing stent-thrombosis risk from interruption against this bleeding is our reasoning, not measured here [inference].
 
 ## 세줄요약
 
-전향적 연구 (n=100, 최근 PCI 환자) — 단일 vs 이중 항혈소판요법을 중단하지 않은 채 발치 시 출혈에 유의차 없음 (완전지혈 78% vs 64%, p=0.08);
+이란 단일기관 전향 2군 연구(n=100, PCI/관상동맥 스텐트 시술 후 1년 이내): 단일 항혈소판(아스피린 100 mg, n=50) vs 이중 항혈소판(아스피린+클로피도그렐 75 mg, n=50) 유지하 발치 후 출혈 비교.
 
-모든 지속·지연 출혈은 국소 처치로 조절됨.
+완전 지혈: SAPT 78% vs DAPT 64%, 군 간 유의차 없음(p=0.08); 성별·나이·기저질환·발치 수/유형 모두 출혈과 무관; 모든 지속·지연 출혈은 국소 처치로 조절.
 
-(incomplete)
+PCI 후 1년 이내 단순~복잡 다발 발치도 단일/이중 항혈소판제 중단 없이 안전 시행 가능; 중단에 따른 스텐트 혈전증 위험과의 비교는 이 연구에서 측정하지 않은 해석 [추론].
 
 ## 1. Document Information
 
