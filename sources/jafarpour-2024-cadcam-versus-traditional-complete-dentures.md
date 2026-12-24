@@ -15,19 +15,19 @@ This SR+MA from JOR 2024 extends [[wiki/complete-denture/srinivasan-2021-cad-cam
 
 ## Three-line Summary
 
-SR+MA (11 studies) finding CAD/CAM complete dentures comparable to traditional in patient satisfaction and OHRQoL, with milled CDs superior in clinician satisfaction and fewer adjustments, and CAD/CAM requiring significantly lower laboratory and total costs.
+PRISMA SR+MA of 11 clinical studies (2012–2022, JOR 2024) compared CAD/CAM-fabricated (milled and 3D-printed) vs conventionally manufactured complete dentures on patient satisfaction, OHRQoL, clinician satisfaction, adjustment visits, and costs.
 
-(incomplete)
+Patient satisfaction (MD=−0.11, p=0.84) and OHRQoL showed no significant difference; milled CDs were significantly superior in clinician satisfaction (ES=1.42, I²=0%) and produced fewer post-insertion adjustment visits, while CAD/CAM required significantly lower laboratory and total treatment costs (one included study reported 205 min less clinical time).
 
-(incomplete)
+High heterogeneity (I² up to 93%) and small sample sizes limit definitive conclusions, but milled systems offer the clearest clinical advantages within the CAD/CAM category.
 
 ## 세줄요약
 
-SR+MA (11편): CAD/CAM 총의치는 환자 만족도·구강건강관련삶의질에서 전통 의치와 동등하며, 밀링 의치는 임상의 만족도·조정 횟수에서 우수하고 전체 비용은 CAD/CAM이 유의하게 낮음.
+PRISMA SR+MA(11편, 2012–2022, JOR 2024)로 CAD/CAM(밀링·3D프린팅) vs 기존 제작 총의치를 환자 만족도, OHRQoL, 임상의 만족도, 조정 내원 횟수, 비용 측면에서 비교하였다.
 
-(incomplete)
+환자 만족도(MD=−0.11, p=0.84)와 OHRQoL은 유의차 없었으며, 밀링 의치는 임상의 만족도에서 유의하게 우수(ES=1.42, I²=0%)하고 조정 내원 횟수도 적었고, CAD/CAM은 기공비용·총치료비용이 유의하게 낮았다(포함 연구 1편에서 진료시간 205분 단축).
 
-(incomplete)
+이질성 높음(I² 최대 93%)과 소규모 표본이 확정적 결론을 제한하지만, 밀링 시스템이 CAD/CAM 내에서 가장 명확한 임상적 이점을 보였다.
 
 ## 1. Document Information
 
@@ -105,7 +105,7 @@ SR+MA (11편): CAD/CAM 총의치는 환자 만족도·구강건강관련삶의�
 **Costs (3 studies):**
 - Laboratory costs: CAD/CAM significantly lower than traditional (p < .001 in most studies)
 - Total costs: CAD/CAM significantly lower overall
-- Clinical/chair time: CAD/CAM required fewer clinical visits; digital workflow averaged 205 min less chair time per case (Kattadiyil et al.)
+- Clinical/chair time: CAD/CAM required fewer clinical visits; one study (Kattadiyil et al.) reported 205 min less chair time
 - Material costs: higher for digital workflows, but offset by reduced labor/lab costs
 
 ## 5. Limitations and Future Work
