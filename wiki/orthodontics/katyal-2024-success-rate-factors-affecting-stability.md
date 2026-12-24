@@ -18,7 +18,7 @@ relations:
 
 ## Three-line Summary
 
-First dedicated SR+MA of extra-radicular infrazygomatic crest (IZC) miniscrews (14 studies, n=1,683), a site in dense cortical bone near the maxillary first molar that was under-represented in prior inter-radicular miniscrew meta-analyses.
+SR+MA of extra-radicular infrazygomatic crest (IZC) miniscrews (14 studies, n=1,683), a site in dense cortical bone near the maxillary first molar that was under-represented in prior inter-radicular miniscrew meta-analyses.
 
 Pooled success was 92% (95% CI 87–95%; I²=80%), rising to 94% in larger studies (n>100); meta-regression found no significant age–success relationship, and most other host/implant/loading factors showed only limited correlation amid high heterogeneity.
 
@@ -26,7 +26,7 @@ IZC miniscrews demonstrate favorable and consistent anchorage success, but facto
 
 ## 세줄요약
 
-기존 메타분석에서 미반영된 관골하능(IZC) 외측근 미니스크루만을 대상으로 한 최초 SR+MA (14편, 1,683개).
+기존 메타분석에서 미반영된 관골하능(IZC) 외측근 미니스크루만을 대상으로 한 SR+MA (14편, 1,683개).
 
 통합 성공률 92% (95% CI 87–95%, I²=80%), 표본 >100 연구에서는 94%; 연령-성공률 관계 무의미, 기타 숙주·장치·부하 인자도 이질성 높아 상관성 제한적.
 
@@ -38,7 +38,7 @@ This SR+MA isolates the extra-radicular infrazygomatic crest (IZC) miniscrew —
 
 ## Key Contributions
 
-- First dedicated SR+MA of IZC miniscrew success (extra-radicular site).
+- SR+MA of IZC miniscrew success (extra-radicular site).
 - Pooled 92% success with size-stratified subgroup (94% at n>100).
 - Shows age does not significantly affect IZC-MSI success; factor effects largely unconfirmed.
 
