@@ -15,19 +15,19 @@ superseded_by: omoto-2025-nccl-adhesion-strategies-5year-rct
 
 ## Three-line Summary
 
-Split-mouth RCT (50 patients, 200 NCCLs) showing selective enamel etching reduced retention loss for universal adhesive, RMGIC lost more surface luster than composite, and survival curves did not differ among 4 strategies at 4 years (p=0.315).
+4-year prospective, randomized, double-blind split-mouth RCT (50 patients, 200 NCCLs, mean age 61) comparing Scotchbond Universal alone (SBU), with selective enamel etching (E-SBU), resin-modified glass-ionomer (RMGIC), and RMGIC with EDTA pretreatment.
 
-(incomplete)
+Retention survival curves did not differ significantly among the four strategies (p=0.315); however, SBU alone dropped below baseline retention at 4 years while E-SBU did not, and RMGIC/E-RMGIC degraded more in surface luster and texture than composite groups.
 
-(incomplete)
+Selective enamel etching is a retention-preserving step for universal adhesives in NCCLs; EDTA pretreatment of RMGIC provided no clear clinical benefit; all strategies showed increased marginal defects and discoloration over time.
 
 ## 세줄요약
 
-NCCL 200개 4년 split-mouth RCT — selective enamel etching이 universal adhesive 유지력 손실 감소, RMGIC는 광택 손실 더 큼, 4개 전략 간 생존곡선 차이 없음(p=0.315).
+4년 무작위 이중맹검 split-mouth RCT (50명, NCCL 200개, 평균 61세): Scotchbond Universal 단독(SBU), selective enamel etching 병용(E-SBU), RMGIC(Vitremer), RMGIC+EDTA 전처리(E-RMGIC) 4군 비교.
 
-(incomplete)
+4군 유지 생존곡선 간 유의차 없음(p=0.315); SBU 단독은 4년 시점 기저치 대비 유지율 저하가 나타난 반면 E-SBU는 유지됐고, RMGIC/E-RMGIC군의 표면 광택·질감 저하가 복합레진군보다 컸음.
 
-(incomplete)
+Selective enamel etching은 universal adhesive NCCL 수복 시 유지력 보존에 실용적 단계이며, RMGIC에 대한 EDTA 전처리는 임상적 이점 없음; 모든 군에서 시간 경과에 따른 변연부 결함 및 변색 증가가 공통적으로 관찰됨.
 
 ## 1. Document Information
 - Journal of Dentistry 2025;153:105529. DOI 10.1016/j.jdent.2024.105529. Sao Paulo State Univ (UNESP). FAPESP/CAPES funded. Trial reg RBR-655c3z.
