@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA (39 studies, n=~1200) demonstrating that denture adhesives significantly improve retention (SMD 1.34), bite force (SMD 0.98), and masticatory performance (SMD 0.72) in complete denture wearers.
+SR+MA of 39 controlled clinical studies (23 RCTs, 16 non-randomized; search to March 2020) on denture adhesives used with complete dentures.
 
-(incomplete)
+Adhesives improved retention (SMD 1.34, 95% CI 0.89–1.79), bite force (SMD 0.98, 95% CI 0.50–1.47) and masticatory performance (SMD 0.72, 95% CI 0.23–1.22).
 
-(incomplete)
+They are a reasonable aid for complete denture wearers who need more retention, but do not replace correcting an ill-fitting denture [inference].
 
 ## 세줄요약
 
-체계적 문헌고찰 및 메타분석 (39개 연구): 의치접착제는 완전의치 착용자의 유지력(SMD 1.34), 최대교합력(SMD 0.98), 저작효율(SMD 0.72)을 유의하게 향상시킴.
+총의치에 쓰는 의치접착제(Denture Adhesive)를 평가한 대조 임상연구 39편(RCT 23편, 비무작위 16편; 2020년 3월까지 검색)의 체계적 문헌고찰·메타분석.
 
-(incomplete)
+유지력(SMD 1.34, 95% CI 0.89–1.79), 교합력(SMD 0.98, 95% CI 0.50–1.47), 저작 능력(SMD 0.72, 95% CI 0.23–1.22)이 모두 향상됐다.
 
-(incomplete)
+유지력이 더 필요한 총의치 환자에게 쓸 만한 보조 수단이지만, 맞지 않는 의치의 조정을 대신하지는 못한다 [추론].
 
 ## 1. Document Information
 
