@@ -20,19 +20,19 @@ relations:
 
 ## Three-line Summary
 
-SR+MA of 13 cross-sectional studies (3,275 participants, 11 anthropometric methods; J Prosthet Dent 2026) evaluated which facial/finger measurements best correlate with the standard OVD recording method in edentulous or Class I dentate patients.
+SR+MA of 13 cross-sectional studies (3275 participants, 11 anthropometric methods) on how well body measurements correlate with the standard method of recording vertical dimension of occlusion (VDO).
 
-Thumb length was the strongest overall predictor (common-effects r=0.63, random-effects r=0.57), distal outer-canthus to rima-oris was strongest in men (r≈0.57–0.58), and little-finger length was strongest in women (r≈0.46); all findings carry very high heterogeneity (I² up to 99%) and high risk of bias in most studies.
+Thumb length correlated best overall (common effects 0.63, random effects 0.57); the outer canthus–rima oris distance was best in men (0.57 and 0.58) and little finger length in women (0.46), with heterogeneity of 86–99%.
 
-Anthropometric methods can serve as proxies for OVD when direct recording is unavailable, but no single measurement is reliable across all populations, reinforcing the "combine techniques" recommendation from narrative reviews.
+These measurements can support VDO recording but should not be the only method [inference]: the correlations are moderate, and most studies had high risk of bias in patient selection and the index test.
 
 ## 세줄요약
 
-SR+MA(13편 단면연구, 3,275명, 11개 인체계측법; J Prosthet Dent 2026)로 표준 OVD 기록법과 가장 잘 상관하는 안면/손가락 측정법을 무치악 또는 Class I 유치악 환자에서 평가하였다.
+신체 계측값이 표준 교합고경(Vertical Dimension of Occlusion, VDO) 기록법과 얼마나 상관하는지 본 단면연구 13편(3275명, 계측법 11가지)의 체계적 문헌고찰·메타분석.
 
-전체 최강 예측인자는 엄지 길이(공통효과 r=0.63, 무작위효과 r=0.57)였으며, 남성에서는 외안각–구열 거리(r≈0.57–0.58), 여성에서는 새끼손가락 길이(r≈0.46)가 최강이었다; 이질성 매우 높고(I² 최대 99%) 대부분 연구에서 비뚤림 위험 높음.
+전체에서는 엄지 길이의 상관이 가장 높았고(공통효과 0.63, 무작위효과 0.57), 남성은 외안각–구열 거리(0.57, 0.58), 여성은 새끼손가락 길이(0.46)였다; 이질성은 86–99%로 매우 컸다.
 
-인체계측법은 직접 기록이 어려울 때 OVD 대안으로 사용 가능하지만, 집단 간 일반화가 어려워 다중 기법 병용 권고를 뒷받침한다.
+VDO 기록의 보조 수단은 될 수 있으나 단독으로 쓰지 않는 편이 좋다 [추론]; 상관은 중등도이고 대부분의 연구가 환자 선정과 지표 검사에서 비뚤림 위험이 높았다.
 
 ## Summary
 
