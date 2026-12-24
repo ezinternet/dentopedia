@@ -20,19 +20,19 @@ relations:
 
 ## Three-line Summary
 
-Multicenter prospective case–control study (3 Italian centers, n=58 patients, 71 short implants with identical macrogeometry, 1-year follow-up) comparing tissue-level (TL) versus bone-level (BL) short implants in posterior maxilla (4.5–8.0 mm residual height) — only the implant-abutment junction position differed.
+Multicenter prospective case–control study (3 Italian centers, n=58 patients, 71 short implants, 1-year follow-up) comparing tissue-level (5 or 6.5 mm) with bone-level (7 mm, 1 mm subcrestal) short implants of the same fixture morphology in the posterior maxilla.
 
 Tissue-level implants showed significantly less physiological bone remodeling than bone-level implants at both healing (T0–T1: 0.11 vs 0.34 mm, p=0.004) and 1-year loading (T0–T2: 0.30 vs 0.55 mm, p=0.003); both groups achieved 100% implant survival with zero complications.
 
-Thin vertical mucosa (≤2 mm) was the strongest predictor of early bone remodeling in both groups, outweighing smoking, periodontitis, and stability metrics; short abutment height (≤2 mm) and emergence angle >30° additionally predicted loading-phase remodeling in BL implants.
+Thin vertical mucosa (≤2 mm) was the factor associated with early bone remodeling in both groups; short abutment height (≤2 mm) was associated with loading-phase remodeling in both, and emergence angle >30° only in bone-level implants.
 
 ## 세줄요약
 
-다기관 전향 케이스-대조 연구 (Prospective Case-Control, 3개 이탈리아 기관, n=58명, 71개 단축 임플란트, 동일 거시형태·연결부 위치만 상이, 1년 추적): 상악 구치부(잔존 골 높이 4.5–8.0 mm)에서 조직-수준 임플란트 (Tissue-Level, TL) vs 골-수준 임플란트 (Bone-Level, BL) 비교.
+다기관 전향 케이스-대조 연구 (Prospective Case-Control, 3개 이탈리아 기관, n=58명, 71개 단축 임플란트, 동일 고정체 형태, 길이·식립 깊이는 상이, 1년 추적): 상악 구치부(잔존 골 높이 4.5–8.0 mm)에서 조직-수준 임플란트 (Tissue-Level, TL) vs 골-수준 임플란트 (Bone-Level, BL) 비교.
 
 TL이 생리적 골개조 (Physiological Bone Remodeling, PBR)가 유의하게 적음 — 치유기(T0–T1): 0.11 vs 0.34 mm, p=0.004; 1년(T0–T2): 0.30 vs 0.55 mm, p=0.003; 양 군 100% 생존.
 
-얇은 수직 점막(≤2 mm)이 양 군 모두에서 초기 골개조의 가장 강력한 예측인자 — 흡연·치주염·안정성 지표보다 강함; 짧은 지대주(≤2 mm)와 출현각 >30°가 BL에서 로딩 단계 골개조 추가 예측.
+얇은 수직 점막(≤2 mm)이 양 군 모두에서 초기 골개조의 유의한 관련 인자; 로딩 단계는 짧은 지대주(≤2 mm)가 양 군에서, 출현각 >30°는 BL에서만 관련.
 
 ## Summary
 
@@ -42,9 +42,9 @@ The primary outcome was physiological bone remodeling (PBR) measured radiographi
 
 ## Key Contributions
 
-1. First comparative study of BL vs. TL short implants in posterior maxilla using identical implant macro-morphology — confirming that junction position, not implant geometry, drives bone remodeling differences.
+1. Compares BL vs. TL short implants of the same fixture morphology in the posterior maxilla; lengths and placement depth also differed, so junction position is not isolated [inference].
 2. Tissue-level design confers a statistically significant and clinically relevant marginal bone preservation advantage (mean 0.25 mm less PBR at 1 year, p=0.003).
-3. Thin mucosa (≤2 mm) is the single strongest predictor of early bone remodeling (T0–T1) in both implant types, outweighing smoking, periodontitis, insertion torque, ISQ, and bicortical engagement.
+3. Thin mucosa (≤2 mm) was the factor significantly associated with early bone remodeling (T0–T1) in both implant types.
 4. Short prosthetic abutments (≤2 mm) significantly increase bone remodeling during the loading phase (T1–T2) in both types; emergence angle >30° additionally predicts increased remodeling in BL implants only.
 5. Bicortical engagement of the implant apex in the sinus floor significantly improves primary stability (IT and ISQ).
 6. Both implant types achieve 100% survival and zero complications at 1 year in posterior maxilla with 4.5–8.0 mm residual bone height — confirming short implants as a reliable option avoiding sinus augmentation.
