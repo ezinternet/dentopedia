@@ -26,7 +26,7 @@ PRISMA systematic review (13 studies: 5 clinical trials + 8 case-control) of ant
 
 Current literature cannot confirm that antihypertensive-treated patients suffer more xerostomia or hyposalivation than untreated patients; clinical trials gave mixed or non-significant results (one trial found captopril significantly increased parotid flow), while case-control studies more consistently showed lower salivary flow in treated patients — but overall quality was poor-to-fair.
 
-No single antihypertensive class can be identified as most xerogenic, and none of the 13 studies used the Xerostomia Inventory (the only validated tool for medication-induced xerostomia); individual patient assessment is more appropriate than blanket drug-class assumptions.
+No single antihypertensive class can be identified as most xerogenic, and none of the studies assessing xerostomia used the original Xerostomia Inventory (a validated questionnaire); individual patient assessment is more appropriate than blanket drug-class assumptions.
 
 ## 세줄요약
 
@@ -34,7 +34,7 @@ PRISMA 체계적 문헌고찰 (13편: 임상시험 5 + 환자대조군 8) — �
 
 항고혈압제 복용군이 대조군보다 구강건조증/침분비저하가 더 심하다는 결론 불가; 임상시험은 혼재·비유의(캅토프릴은 이하선 침분비 유의 증가), 환자대조군은 대체로 침분비 감소 경향 — 그러나 전반적 방법론 질 낮음~보통.
 
-가장 침분비저하를 일으키는 약물군 특정 불가; 13편 모두 유일한 검증 도구인 Xerostomia Inventory 미사용; 고혈압 환자의 구강건조 호소에는 약물군별 가정보다 개별 환자 평가가 적합.
+가장 침분비저하를 일으키는 약물군 특정 불가; 구강건조감을 평가한 연구 중 원형 Xerostomia Inventory를 쓴 것은 없음; 고혈압 환자의 구강건조 호소에는 약물군별 가정보다 개별 환자 평가가 적합.
 
 ## Summary
 
