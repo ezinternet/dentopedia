@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Prospective (n=58 patients): fluid-dynamic OSFE with 2% cross-linked hyaluronic acid achieves 7.5 mm average bone gain, no failures at 12 months CBCT;
+Prospective multicenter series (n=58 patients/implants, 12-month CBCT) evaluating fluid-dynamic crestal sinus floor elevation (Flusilift device) using 2% cross-linked hyaluronic acid (HA) as the sole sinus fill material with simultaneous implant placement in atrophic posterior maxilla.
 
-wider sinuses gain more bone.
+Mean sinus bone gain was 7.5 mm at 12-month CBCT; all 58 implants achieved primary stability, with 100% survival and no peri-implantitis or complications; wider sinuses correlated with greater bone gain.
 
-(incomplete)
+With no control group, the gain cannot be attributed to HA over blood clot or graft [inference].
 
 ## 세줄요약
 
-전향적(58환자): 2% 교차결합 HA를 이용한 유체역학적 transcrestal SFE — 12개월 CBCT 평균 골이득 7.5mm, 실패 없음;
+전향적 다기관 시리즈(n=58명·임플란트, 12개월 CBCT) — 위축 후방 상악동에서 Flusilift 장치(유체역학적 막 거상) + 2% 교차결합 히알루론산(Hyaluronic Acid, HA) 단독 충전 + 동시 임플란트 식립 평가.
 
-동공 폭 넓을수록 골이득 큼.
+12개월 CBCT 평균 골이득 7.5 mm, 전 58 임플란트 1차 안정성 달성, 생존율 100%, 주위염(peri-implantitis)·합병증 없음; 상악동 폭이 넓을수록 골이득 유의하게 큼.
 
-(incomplete)
+대조군이 없어 골이득을 혈병이나 이식재 대비 HA의 효과로 볼 수는 없음 [추론].
 
 ## 1. Document Information
 - **Journal**: Materials 2025;18:2230
