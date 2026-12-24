@@ -109,7 +109,7 @@ Three lines of clinical evidence validate the paradigm's safety: **Ali (2023)** 
 
 ## Related Papers
 
-- [[veneers/gurel-2007-porcelain-laminate-veneers-minimal-preparation]] — foundational "preparation by design" / APT paradigm
+- [[veneers/gurel-2007-porcelain-laminate-veneers-minimal-preparation]] — "preparation by design" / APT technique
 - [[veneers/coachman-2014-tooth-color-veneer-preparation-design]] — "Do the Math" color-driven P = LT − EV quantification + 3-generation taxonomy
 - [[veneers/cattoni-2016-3d-digital-smile-planning-mockups]] — fully digital 3D-DSP CAD-CAM mock-up as prep guide; 2-yr clinical data
 - [[veneers/ali-2023-conventional-minimally-invasive-veneers-sr]] — SR: minimal-prep equals/exceeds conventional survival
