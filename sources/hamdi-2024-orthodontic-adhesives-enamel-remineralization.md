@@ -19,19 +19,19 @@ text_filename: hamdi-2024-orthodontic-adhesives-enamel-remineralization.txt
 
 ## Three-line Summary
 
-PRISMA/PROSPERO SR of 24 in vitro studies: orthodontic adhesives loaded with bioactive fillers (bioactive glass, n-HAP, n-ACP, n-AFCP, nCaF2) or fluoride-releasing cements significantly remineralize/anti-demineralize enamel around brackets, but evidence is weak (15/24 high risk of bias, heterogeneous, no meta-analysis).
+PRISMA/PROSPERO SR of 24 in vitro/in situ studies evaluating remineralization and anti-demineralization effects of bioactive-filler or fluoride-releasing orthodontic adhesives on bracket-adjacent enamel.
 
-(incomplete)
+Most included studies (hardness, micro-CT, PLM) found significant remineralization with bioactive adhesives vs controls; bioactive glass (BAG), n-HAP, n-ACP, nCaF2 were the main active fillers.
 
-(incomplete)
+Evidence is promising but weak: 15/24 studies high risk of bias, no meta-analysis feasible due to heterogeneity; clinical translation requires studies with >28-day pH cycling and standardized protocols.
 
 ## 세줄요약
 
-교정 접착제에 생체활성 필러(BAG, n-HAP, n-ACP, n-AFCP, nCaF2)나 불소방출을 넣으면 브라켓 주위 법랑질을 재광화/탈회억제한다는 in vitro 24편 SR — 그러나 24편 중 15편 고비뚤림, 이질성 커 메타분석 불가, 근거 약함.
+PRISMA/PROSPERO SR (in vitro 24편): 생체활성 필러(BAG·n-HAP·n-ACP·n-AFCP·nCaF2) 또는 불소방출 교정 접착제의 브라켓 주위 법랑질 재광화·탈회억제 효과 평가.
 
-(incomplete)
+경도·micro-CT·PLM 대부분의 연구에서 실험 접착제가 대조군보다 유의하게 재광화·탈회억제; BAG(솔-겔형), Fuji Ortho LC, Transbond Plus 등이 주요 수행자.
 
-(incomplete)
+근거는 유망하나 약함(15/24 고비뚤림, 이질성으로 메타분석 불가); 임상 적용에는 28일 이상 pH 순환 및 표준화 연구가 필요.
 
 ## 1. Document Information
 - BMC Oral Health 2024;24(1):1446. PMC11603835. DOI 10.1186/s12903-024-05237-y.
