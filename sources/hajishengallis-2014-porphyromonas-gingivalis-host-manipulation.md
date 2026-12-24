@@ -14,19 +14,19 @@ Provides the molecular mechanistic depth underpinning the keystone-pathogen conc
 
 ## Three-line Summary
 
-Narrative review mechanistically dissecting how P.
+Narrative review systematically detailing the molecular arsenal of P. gingivalis immune subversion at three levels: (1) epithelial invasion via FimA–β1-integrin with SerB dephosphorylation of NF-κBp65 suppressing CXCL8; (2) gingipain-mediated C3 degradation (all complement pathways blocked) while independently generating C5a; (3) C5aR–TLR2 crosstalk in macrophages suppressing iNOS killing and IL-12/IFN-γ via cAMP-PKA–GSK3β and ERK1/2-IRF-1.
 
-gingivalis manipulates host immunity — via FimA/SerB invasion of gingival epithelial cells, C5aR–TLR2 crosstalk suppressing iNOS killing and IL-12/IFN-γ immunity, gingipain-mediated complement evasion, and Mfa1–SspA/B interspecies signaling — to function as a keystone pathogen enabling periodontal dysbiosis.
+C5aR-knockout mice fail to be colonized by P. gingivalis, develop no dysbiosis, and sustain no bone loss — identifying C5aR as a host receptor required in this mouse model for P. gingivalis-driven periodontal disease; P. gingivalis also regulates ~30% of its expressed proteome depending on niche context (community vs. planktonic vs. epithelial).
 
-(incomplete)
+These mechanisms collectively allow a quantitatively minor organism to sustain a nutrient-rich inflammatory dysbiosis benefiting the entire community, with C5aR and the complement–TLR2 crosstalk axis identified as high-priority therapeutic targets.
 
 ## 세줄요약
 
-Narrative review: P.
+P. gingivalis 숙주 면역 조작의 분자 기전 3단계 Narrative review: (1) FimA–β1-integrin 침투 + SerB CXCL8 억제; (2) gingipain의 C3 분해(보체 전 경로 차단) + 독자적 C5a 생성; (3) C5aR–TLR2 crosstalk으로 대식세포 iNOS·IL-12/IFN-γ 억제.
 
-gingivalis의 분자적 면역 조작 기전 총정리 — FimA 침투, SerB의 NF-κB p65 탈인산화, C5aR-TLR2 crosstalk으로 iNOS·IL-12 억제, gingipain의 C3 분해로 보체 회피, Mfa1–SspA/B 종간 시그널링으로 keystone pathogen 역할 수행.
+C5aR 결핍 마우스는 P. gingivalis 집락화·dysbiosis·골 소실이 모두 차단 → 마우스 모델에서 C5aR이 필요; P. gingivalis는 서식 맥락(군집/부유/상피)에 따라 단백질체의 ~30%를 차등 조절.
 
-(incomplete)
+정량적으로 소수인 P. gingivalis가 공동체 전체에 이익이 되는 영양 풍부한 염증성 dysbiosis를 유지하는 기전이 밝혀지며, C5aR 및 보체–TLR2 crosstalk이 주요 치료 표적으로 확인.
 
 ## 1. Document Information
 - Eur J Immunol. 2014;44(2):328–338. NIH Public Access Author Manuscript.
