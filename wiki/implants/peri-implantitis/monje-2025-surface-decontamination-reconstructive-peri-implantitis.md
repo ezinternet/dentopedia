@@ -20,24 +20,24 @@ relations:
 
 Multicenter RCT (58 patients) comparing adjunctive electrolytic cleaning (GalvoSurge) vs hydrogen peroxide in reconstructive peri-implantitis therapy across crater-like/circumferential intrabony defects.
 
-Both arms produced significant PPD reduction (~3.2 mm) with comparable disease resolution at 12 months; no statistically significant superiority of either decontamination method.
+Both arms reduced probing depth (3.15 mm electrolysis, 3.31 mm peroxide); disease resolution at 12 months was 87.5% vs 64.5% (p=0.08), not statistically significant.
 
-Device choice in reconstructive peri-implantitis can rest on access, cost, and titanium-release considerations rather than demonstrated efficacy gaps between electrolytic and peroxide methods.
+The authors conclude that electrolysis was about 4 times more effective for disease resolution, which the non-significant primary outcome does not establish [inference].
 
 ## 세줄요약
 
 다기관 무작위대조시험(Randomized Controlled Trial, RCT) (환자 58명): 재건적 임플란트주위염(Peri-implantitis) 치료에서 전해세정법(Electrolytic Cleaning, GalvoSurge)과 과산화수소(Hydrogen Peroxide, HP) 보조 표면오염제거를 비교.
 
-두 군 모두 12개월 탐침깊이(Probing Depth) 감소 ~3.2 mm와 동등한 질환 해소를 보였으며, 어느 방법도 통계적으로 유의한 우위를 보이지 않았다.
+두 군 모두 탐침깊이 감소(전해세정 3.15 mm, 과산화수소 3.31 mm); 12개월 질환 해소율은 87.5% vs 64.5%(p=0.08)로 통계적 유의차 없음.
 
-재건적 임플란트주위염에서 표면제염 방법 선택은 효능 차이보다 술자의 접근성·비용·티타늄 이온 방출 우려 등을 고려해 결정할 수 있다.
+저자들은 전해세정이 질환 해소에 약 4배 효과적이라 결론지었으나, 1차 결과지표가 비유의하여 확립된 것은 아님 [추론].
 
 ## Summary
-This powered multicenter RCT compared two adjunctive surface-decontamination strategies — electrolytic cleaning (GalvoSurge, GS) and hydrogen peroxide (HP) — within reconstructive therapy of peri-implantitis intrabony defects. Across 58 completed patients with reconstructive surgery and supportive therapy, both adjuncts achieved significant and clinically similar probing-depth reduction and disease resolution at 12 months, with no statistically significant superiority of the newer electrolytic device. It directly addresses the unresolved question from earlier decontamination reviews: single-method superiority remains unproven, so device choice can rest on access, cost, and titanium-release considerations rather than demonstrated efficacy gaps.
+This powered multicenter RCT compared two adjunctive surface-decontamination strategies — electrolytic cleaning (GalvoSurge, GS) and hydrogen peroxide (HP) — within reconstructive therapy of peri-implantitis intrabony defects. Across 58 completed patients with reconstructive surgery and supportive therapy, both adjuncts achieved significant and similar probing-depth reduction; disease resolution was 87.5% with electrolysis vs 64.5% with peroxide at 12 months (p=0.08), with no statistically significant superiority of the newer electrolytic device. It directly addresses the unresolved question from earlier decontamination reviews: single-method superiority remains unproven, and the authors' own conclusion favours electrolysis despite the non-significant primary outcome.
 
 ## Key Contributions
 - First powered multicenter RCT of electrolytic vs peroxide adjunct in reconstructive peri-implantitis.
-- Comparable outcomes — no efficacy advantage for the electrolytic device at 12 months.
+- No statistically significant advantage for the electrolytic device at 12 months, though resolution was numerically higher.
 
 ## Methodology
 Multicenter prospective two-arm RCT. 58 completers (HP 31 implants, GS 32 implants), crater-like/circumferential intrabony defects, reconstructive therapy + SPT. Outcomes at T0/6mo/12mo (radiographic T0/T2); primary disease resolution; GEE models with post-hoc power.
@@ -45,7 +45,7 @@ Multicenter prospective two-arm RCT. 58 completers (HP 31 implants, GS 32 implan
 ## Results
 - PPD reduction T0→T2: GS 3.15 mm, HP 3.31 mm (both significant).
 - Baseline-balanced; mean defect depth 3.98 ± 0.91 mm.
-- No significant between-group difference in disease resolution.
+- Disease resolution 87.5% (GS) vs 64.5% (HP), p=0.08; not significant.
 
 ## Related Papers
 - [[implants/peri-implantitis/baima-2022-surface-decontamination-protocols-surgical-periimplantitis]] — refines (provides head-to-head RCT where the SR could not conclude superiority)
