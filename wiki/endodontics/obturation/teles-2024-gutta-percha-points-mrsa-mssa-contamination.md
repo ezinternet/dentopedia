@@ -18,19 +18,19 @@ tags: [gutta-percha, contamination, MRSA, MSSA, staphylococcus-aureus, cross-inf
 
 ## Three-line Summary
 
-In-vitro contamination screen of 315 gutta-percha points from packages in clinical use for 1 month (2 brands, 6 ISO gauges; BHI enrichment culture + chromogenic selective medium + PCR with mecA/MSSA-specific genes) sampling the realistic cross-infection scenario at a university dental clinic.
+In vitro analysis of 315 gutta-percha (GP) points of two brands taken from packages already open and in use for 1 month, using culture and PCR for MRSA and MSSA.
 
-Only 6/315 points (1.9%) were contaminated, PCR-confirmed as 1 MRSA and 5 MSSA; a 3% NaOCl 60-second chairside disinfection protocol cleared all six (100% efficacy with no re-growth).
+Six points (1.9%) were contaminated, one with MRSA and five with MSSA; immersion in 3% NaOCl for 1 min cleared all six.
 
-GP-cone contamination is low but non-negligible given MRSA's nosocomial burden and national high-prevalence context; the 1-minute NaOCl protocol is sufficient and extended immersion (>1 min) risks GP elasticity loss and chloride-crystal formation.
+Contamination was rare but not negligible, so a 1-min NaOCl dip is a simple precaution; longer immersion may reduce GP elasticity, and the disinfection result rests on only six points.
 
 ## 세줄요약
 
-포르투 대학 치과 클리닉에서 1개월 사용 중인 개봉 GP 포인트 315개(2 브랜드, ISO 6게이지)를 BHI 배양·발색 선택 배지·PCR(mecA/MSSA 특이 유전자)로 스크리닝한 in-vitro 감염관리 연구다.
+개봉 후 1개월간 사용 중이던 포장에서 꺼낸 거타퍼차(Gutta-Percha, GP) 포인트 315개(2개 상표)를 배양과 PCR로 MRSA·MSSA에 대해 검사한 체외 분석.
 
-315개 중 6개(1.9%)만 오염됐으며, PCR로 MRSA 1개·MSSA 5개로 확인됐다; 3% NaOCl 60초 진료실 소독으로 6개 전부 제거됐다(100% 효능, 재배양 음성).
+6개(1.9%)가 오염됐고 MRSA 1개, MSSA 5개였다; 3% NaOCl에 1분 담그자 6개 모두에서 균이 제거됐다.
 
-GP 포인트 오염률은 낮으나 MRSA의 원내 부담과 포르투갈의 높은 MRSA 유병률을 고려하면 무시할 수 없으며, 1분 NaOCl 프로토콜로 충분하고 그 이상 침지 시 GP 탄성 손실·염화물 결정 형성의 위험이 있다.
+오염은 드물지만 무시할 수 없으므로 1분 NaOCl 침지는 간단한 예방책이다; 더 오래 담그면 GP 탄성이 줄 수 있고, 소독 결과는 6개만으로 얻은 것이다.
 
 ## Summary
 
