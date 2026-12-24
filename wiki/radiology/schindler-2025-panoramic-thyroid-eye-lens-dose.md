@@ -22,19 +22,19 @@ In-vitro phantom dosimetry study (female Alderson-Rando phantom, 4 panoramic uni
 
 Thyroid equivalent dose ranged 0.30–1.46 µSv and eye lens dose ranged 0.88–4.24 µSv across devices, with significant inter-device differences (Friedman p<0.001); anterior dose distribution follows the fan-beam rotational isocenter trajectory.
 
-Absolute thyroid and eye lens doses from panoramic radiography are very low and device-dependent, providing quantitative context supporting shielding-discontinuation guidance for modern panoramic equipment.
+Absolute thyroid and eye lens doses from panoramic radiography are very low and device-dependent, the study did not test shielding, so any shielding implication is an extrapolation [inference].
 
 ## 세줄요약
 
-줄1: 여성 Alderson-Rando 팬텀을 이용한 파노라마 4기종(Orthophos XG Plus 등) 갑상선·수정체 등가선량 체외 측정 연구 (전리함 + 방사색소 필름).
+여성 Alderson-Rando 팬텀을 이용한 파노라마 4기종(Orthophos XG Plus 등) 갑상선·수정체 등가선량 체외 측정 연구 (전리함 + 방사색소 필름).
 
-줄2: 갑상선 등가선량 0.30~1.46 µSv, 수정체 0.88~4.24 µSv로 기기간 유의한 차이 확인(Friedman p<0.001); 전방부 선량은 회전 등심점 궤적을 따름.
+갑상선 등가선량 0.30~1.46 µSv, 수정체 0.88~4.24 µSv로 기기간 유의한 차이 확인(Friedman p<0.001); 전방부 선량은 회전 등심점 궤적을 따름.
 
-줄3: 파노라마 촬영의 갑상선·수정체 절대 선량은 매우 낮고 기기 의존적이어서, 현대 파노라마 장비에서 차폐대 생략을 지지하는 근거 제공.
+파노라마 촬영의 갑상선·수정체 절대 선량은 매우 낮고 기기 의존적이어서, 차폐 효과는 시험하지 않았으므로 차폐 생략 함의는 외삽 [추론].
 
 ## Summary
 
-Absolute organ doses are very low and device-dependent, reinforcing that thyroid/eye doses from panoramic are small — context for shielding-discontinuation guidance.
+Absolute organ doses are very low and device-dependent, reinforcing that thyroid/eye doses from panoramic are small — possible context for shielding guidance, although the study did not test shielding [inference].
 
 ## Key Contributions
 
@@ -48,7 +48,7 @@ Female Alderson-Rando phantom with 3D-printed slabs; ionization chamber in orbit
 
 ## Results
 
-Absolute organ doses are very low and device-dependent, reinforcing that thyroid/eye doses from panoramic are small — context for shielding-discontinuation guidance.
+Absolute organ doses are very low and device-dependent, reinforcing that thyroid/eye doses from panoramic are small — possible context for shielding guidance, although the study did not test shielding [inference].
 
 ## Related Papers
 
