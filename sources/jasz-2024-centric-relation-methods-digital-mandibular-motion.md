@@ -19,19 +19,19 @@ Centric-relation registration sits at the core of jaw-relation determination for
 
 ## Three-line Summary
 
-Cross-sectional clinical comparison (n=34 dentate, stable MIP) using a KaVo Arcus Digma 2 ultrasound mandibular motion analyser: of 7 centric-relation determination methods, Dawson bimanual manipulation and tongue-tip at the hard/soft-palate border deviated least from MIP (no significant deviation on any axis), while active/passive chin retrusion drove the condyle posteriorly and the gothic-arch tracer captured it anteriorly — all deviations within ±1 mm.
+Cross-sectional study (n=34 dentate TMD-negative subjects, mean age 29 y, Semmelweis University) used a KaVo Arcus Digma 2 ultrasound mandibular motion analyser (50 µm accuracy) to compare 7 centric-relation recording techniques against the MIP reference in 3D coordinates.
 
-(incomplete)
+Dawson bimanual manipulation (method C) and tongue-tip at the hard/soft-palate border (method E) showed no significant deviation from MIP on any axis; gothic-arch tracer and tongue-at-rugae deviated anteriorly, while active/passive chin retrusion deviated posteriorly — the deviations were within ±1 mm (reference was MIP, not a true CR standard).
 
-(incomplete)
+Retrusion methods (F, G) recorded a more posterior position; avoiding them for a physiologic CR is an interpretation [inference].
 
 ## 세줄요약
 
-단면 임상 비교(안정 MIP 가진 유치악 34명)에서 KaVo Arcus Digma 2 초음파 하악운동분석기로 중심위(CR) 결정법 7가지를 비교: Dawson 양수조작법과 혀끝을 경구개·연구개 경계에 두는 방법이 MIP에서 가장 적게 벗어났고(모든 축에서 유의차 없음), 능동·수동 턱 후퇴는 과두를 후방으로, 고딕아치 트레이서는 전방으로 이동시켰다 — 다만 모든 편차는 ±1 mm 이내.
+단면 연구(n=34, 비TMD 유치악, 평균 29세, Semmelweis 대학)에서 KaVo Arcus Digma 2 초음파 하악운동분석기(정확도 50 µm)로 중심위(CR) 결정법 7가지를 MIP 기준 3D 좌표에서 비교하였다.
 
-(incomplete)
+Dawson 양수조작법(C)과 혀끝을 경·연구개 경계에 두는 법(E)이 세 축 모두 MIP와 유의차 없었고, 고딕아치 트레이서·혀끝-구개추벽은 전방 편차, 능동·수동 턱 후퇴는 후방 편차를 보였으며 모든 편차는 ±1 mm 이내였다.
 
-(incomplete)
+후퇴법(F, G)은 더 후방의 위치를 기록했으며, 생리적 CR 채득에서 피해야 한다는 것은 해석이다 [추론].
 
 ## 1. Document Information
 
