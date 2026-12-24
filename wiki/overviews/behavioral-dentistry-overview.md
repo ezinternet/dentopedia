@@ -37,7 +37,7 @@ tags: [behavioral-dentistry, patient-communication, motivational-interviewing, p
 > - (신규 2026-12) **그래도 신호가 남는 곳 — 연습과 단계 맞춤**: 노인 대상 건강행동과정접근 (Health Action Process Approach, HAPA) 단계맞춤 교육은 치태(PCR)만 개선했고 출혈은 같았다(Baumann 2025, n=62). 교정 청소년 대상 앱 + 모형 실습 3회는 치태·치은지수를 크게 낮췄다(Lin 2025). 다만 접촉시간이 약 6배라 교란되어 있다. 심리 요인(자기효능감 등)이 이후 치태·치주를 예측하는지는 비일관적이다(Valeriani 2026, 전향 연구 10편).
 > - (신규 2026-12) **치과불안 ladder 보강** — Wolf 2022 SR+MA(성인 19편): 불안 측정도구가 15종이라 최면 효과는 정량화가 불가능했고, **인지행동치료(Cognitive Behavioral Therapy, CBT, 1회기 포함)가 가장 일관된 1차 선택**이었다. 가상현실 (Virtual Reality, VR) 분산은 이제 RCT 근거가 있다. 소아는 몰입형 VR RCT 22편 전부 양성이지만, 하치조신경 차단 중에는 태블릿과 같거나 더 못했다(Barros-Padilha 2023). 성인 임플란트 수술 교차 RCT(Ghobadi 2024, n=73)에서는 통증 NRS −1.71, STAI-S −3.45, 심박 −10.3이었지만, 헤드셋 때문에 술자 스트레스가 증가했다.
 > - (신규 2026-12) PRO 축: 상악동거상에서 무이식이 이식보다 술후 3·7일 통증이 적고, 치조정접근이 측방창보다 불편감이 적다(Menini 2025 SR+MA, 초록 기반). SDM 교육 공백은 수련 초기부터 시작된다 — 치과 수련생의 SDM 지식은 전 학년 "불충분"이었다(Iyer 2026, n=176).
-> - (신규) MI는 더 큰 행동변화 이론지형의 한 기법 — Kitsaras 2023이 COM-B·행동변화수레바퀴(Behaviour Change Wheel)·co-design을 제시, Aljabaa 2014(교정 순응도 RCT 4편)는 보상/award를 빼면 대부분 중재가 순응도를 개선하나 단일 최적법 근거는 없다고 정리. 환자만족은 5차원(quality·interaction·access·environment·cost)으로 측정(Ebn Ahmady 2015).
+> - (신규) [추론] MI는 더 큰 행동변화 이론지형의 한 기법으로 볼 수 있음 — Kitsaras 2023(초록에 MI 언급 없음)이 COM-B·행동변화수레바퀴(Behaviour Change Wheel)·co-design을 제시, Aljabaa 2014(교정 순응도 RCT 4편)는 보상/award를 빼면 대부분 중재가 순응도를 개선하나 단일 최적법 근거는 없다고 정리. 환자만족은 5차원(quality·interaction·access·environment·cost)으로 측정(Ebn Ahmady 2015).
 
 ## Three-line Summary
 
@@ -84,7 +84,7 @@ The clinical implication is a staged approach: screen for past negative dental e
 | [[behavioral-dentistry/motivational-interviewing/rogers-2022-dental-hygienists-motivational-interviewing-perceptions]] | cross-sectional | 위생사 uptake; TPB 3요소가 사용 예측 |
 | [[behavioral-dentistry/motivational-interviewing/anderson-2025-motivational-interviewing-nutritional-counseling-dentistry]] | narrative-review (n=6, 초록기반) | MI 영양상담; NRACT 도구 |
 | [[behavioral-dentistry/motivational-interviewing/bonetti-2018-general-health-promotion-dental-engage]] | cross-sectional (feasibility) | ENGAGE <5분·signposting; 환자 거부감<10% |
-| [[behavioral-dentistry/motivational-interviewing/kitsaras-2023-theoretical-methodological-approaches-oral-health-behaviour]] | narrative-review (초록기반) | MI를 COM-B·Behaviour Change Wheel·co-design의 한 기법으로 위치 |
+| [[behavioral-dentistry/motivational-interviewing/kitsaras-2023-theoretical-methodological-approaches-oral-health-behaviour]] | narrative-review (초록기반) | COM-B·Behaviour Change Wheel·co-design 지형 제시; MI와의 연결은 [추론] |
 | [[behavioral-dentistry/motivational-interviewing/aljabaa-2014-interventions-improve-adherence-orthodontic-patients]] | sr (4 RCT) | 교정 순응도 — reward 빼면 대부분 개선, 단일 최적법 근거 없음 |
 | [[periodontics/omalley-2026-behavioural-interventions-oral-hygiene]] | sr (Cochrane 2nd update, 25 RCT, n=1,422) | Adult periodontal disease, BCT taxonomy: every clinical outcome very low certainty; SWiM, no pooling — effectiveness cannot be concluded |
 | [[behavioral-dentistry/motivational-interviewing/zhan-2024-motivational-interviewing-periodontal-treatment-outcomes]] | sr+ma (7 RCT, n=474) | MI vs standard oral health instruction in periodontal treatment: no significant difference |
