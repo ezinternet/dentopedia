@@ -10,29 +10,29 @@ source_collection: external
 ---
 
 ## Why Ingested
-[[tmj/bmj-2023-tmd-chronic-pain-management-guideline]] (076227) 기반이 된 SR+NMA (076226). 233 RCT·59 개입을 직접·간접 비교한 가장 크고 강력한 TMD 통증 치료 NMA. [[tmj/haggman-henrikson-2017-pharmacological-orofacial-pain-sr-ma]]의 약물 중심 NMA(2017)를 훨씬 광범위한 59 개입으로 확장.
+[[tmj/bmj-2023-tmd-chronic-pain-management-guideline]] (076227) 기반이 된 SR+NMA (076226). 233편 적격(NMA 153편)·59 개입을 직접·간접 비교한 가장 크고 강력한 TMD 통증 치료 NMA. [[tmj/haggman-henrikson-2017-pharmacological-orofacial-pain-sr-ma]]의 약물 중심 NMA(2017)를 훨씬 광범위한 59 개입으로 확장.
 
 ## Three-line Summary
 
-SR+NMA (233 RCTs, n=8,713, 59 interventions, BMJ 2023): CBT+biofeedback (RD 36%), jaw mobilization (36%), manual trigger point therapy (32%) top 3 for chronic TMD pain;
+SR+NMA (MEDLINE/EMBASE/CINAHL/CENTRAL/SCOPUS; 233 eligible trials, 153 in the network meta-analysis, n=8,713, 59 interventions; primary outcome: pain RD for ≥1 cm improvement on 10 cm VAS) published in BMJ 2023.
 
-movement/coping-promoting therapies consistently best.
+CBT + biofeedback/relaxation (RD 36%), therapist-assisted jaw mobilization (36%), and manual trigger-point therapy (32%) were the top 3 interventions with moderate-to-high certainty evidence; pharmacological agents showed only low/very-low certainty.
 
-(incomplete)
+Interventions that promote coping and active movement dominate the evidence — pharmacotherapy should not be first-line; this NMA underpins the companion BMJ clinical guideline.
 
 ## 세줄요약
 
-SR+NMA (233 RCT, 8,713명, 59 개입): CBT+바이오피드백·하악 가동화·수기 트리거포인트 치료가 만성 TMD 통증 TOP 3;
+SR+NMA (BMJ 2023; RCT 153편 포함, n=8,713, 59개 중재, 1차 결과: VAS 1 cm 개선 위험차(RD)).
 
-운동·대처 촉진 치료 일관 최선.
+CBT+바이오피드백/이완(RD 36%)·치료사 보조 하악 가동화(36%)·수기 트리거포인트 치료(32%) 상위 3개 — 중등-높은 근거 확실성; 약물 치료는 낮은/매우 낮은 수준.
 
-(incomplete)
+적극적 대처·움직임을 촉진하는 중재가 최우선 — 약물은 보조적 단기 사용 원칙; 이 NMA가 동반 BMJ 가이드라인의 근거.
 
 ## 1. Document Information
 - **Journal**: BMJ 383:e076226 (2023)
 - **Study type**: SR + network meta-analysis (PROSPERO CRD42021258567)
 - **Databases**: MEDLINE, EMBASE, CINAHL, CENTRAL, SCOPUS (to May 2021 + Jan 2023 update)
-- **Eligible**: 233 RCTs; **NMA-included**: 153 trials, n=8,713, 59 interventions
+- **Eligible**: 233 trials; **NMA-included**: 153 trials, n=8,713, 59 interventions
 - **Companion paper**: BMJ 2023;383:e076227 (clinical practice guideline)
 
 ## 2. Key Contributions
