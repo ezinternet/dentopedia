@@ -49,7 +49,7 @@ tags: [zirconia, crown, occlusal-efficiency, masticatory, monolithic, veneered, 
 | 1-year 치핑률 | **0%** (Kowar 2026, n=63 FDPs; Pachiou 2026, single crown) | 5% (Kowar 2026) ~ 11.1% (Ti-Ceramic 비교군) |
 | 3-year 생존율 | 91–100% (Leitão 2022 SR+MA, 9 studies, n=1,657) | 97.5% (Pjetursson 2018, SR, 35 studies, n=5,275) |
 | 재료 파절률 | 낮음 (0–4.5% at 5yr, Koenig 2024) | **10배 높음** (2.1% vs 0.2%, p=0.001; Pjetursson 2018) |
-| 오클루지얼 마모 및 LTD 영향 | 진행되나 ISO 25% 임계치 미달; 나노입자 방출 가능성 (Koenig 2024) | 동일하나 베니어 박리가 추가적 실패 모드 |
+| 오클루지얼 마모 및 LTD 영향 | 진행되나 단사정 분율은 매우 낮음(초록); 나노입자 방출 가능성 (Koenig 2024) | 동일하나 베니어 박리가 추가적 실패 모드 |
 
 **핵심 발견:** 모놀리식 지르코니아는 베니어드가 없으므로 치핑(Chipping) 완전 차단이 가능하며, 이로 인해 교작 효율이 저해되는 기술적 합병증이 현저히 적다. 그러나 베니어드 지르코니아는 금속도재관과 생존율이 통계적으로 동등(97.6% vs 98.3%, NS)하지만, 재료 자체 파절률이 10배 높다는 신호가 있다.
 
