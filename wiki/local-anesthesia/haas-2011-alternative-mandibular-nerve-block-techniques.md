@@ -29,7 +29,7 @@ Clinician proficiency in both techniques is recommended to broaden the ability t
 
 ## 세줄요약
 
-표준 IANB에 대한 두 가지 확립된 대안 기법 서술적 리뷰: Gow-Gates 차단(개구위, 하악과두경 근처·정원공 인접 침착)과 Akinosi-Vazirani 폐구위 차단(익돌하악강 충전, 개구 제한 환자에 유용).
+표준 IANB에 대한 두 가지 확립된 대안 기법 서술적 리뷰: Gow-Gates 차단(개구위, 하악과두경 근처·난원공 인접 침착)과 Akinosi-Vazirani 폐구위 차단(익돌하악강 충전, 개구 제한 환자에 유용).
 
 두 기법 모두 모든 하악 치료에 적용 가능하나, 해부학적 변이나 부가신경 지배로 인한 IANB 실패 경험이 있는 환자에 특히 유용 — Gow-Gates는 더 근위부에 침착하여 표준 IANB에서 놓친 부가 분지를 차단할 수 있음.
 
