@@ -17,7 +17,7 @@ tags: []
 
 Retrospective observational study (University of Valencia, 2013–2018) of 585 teeth receiving primary root canal treatment by supervised endodontic postgraduate students, with 1–6 years of follow-up using ESE healing criteria.
 
-Overall complete periapical healing was ~90.9% (532/585); preoperative factors predicting failure included periapical lesion size (healing: 97.4% no radiolucency → 86.2% for 1–4 mm → 47.1% for >4 mm), periodontal probing depth ≥4 mm, and serving as a bridge abutment; the only independent postoperative predictor retained in multivariable analysis was the fit of the coronal restoration.
+Overall complete periapical healing was ~90.6% (530/585 [calc]); preoperative factors predicting failure included periapical lesion size (healing: 97.4% no radiolucency → 86.2% for 1–4 mm → 47.1% for >4 mm), periodontal probing depth ≥4 mm, and serving as a bridge abutment; the only independent postoperative predictor retained in multivariable analysis was the fit of the coronal restoration.
 
 The dominant clinical implication is that endodontic and restorative success are tightly coupled — achieving a technically sound root canal means little without an adequate coronal seal, and large preoperative periapical lesions carry a dramatically worse prognosis that persists regardless of irrigant or technique choices.
 
@@ -25,13 +25,13 @@ The dominant clinical implication is that endodontic and restorative success are
 
 대학원 수련의가 시행한 1차 근관치료 585개 치아(발렌시아대, 2013–2018, 추적 1–6년) 후향 관찰연구.
 
-전체 완전 치유율 약 90.9%(532/585); 술전 치근단 병소 크기(97.4% 무병변 → 47.1% >4mm), 탐침 깊이 ≥4mm, 가공의치 지대치 여부가 예후에 영향; 다변량 분석에서 독립적 술후 예측인자는 코로날 수복물의 적합도뿐.
+전체 완전 치유율 약 90.6%(530/585 [calc]); 술전 치근단 병소 크기(97.4% 무병변 → 47.1% >4mm), 탐침 깊이 ≥4mm, 가공의치 지대치 여부가 예후에 영향; 다변량 분석에서 독립적 술후 예측인자는 코로날 수복물의 적합도뿐.
 
 핵심 임상 시사점: 근관치료와 보철 수복은 불가분 — 기술적으로 완벽한 근관치료도 코로날 씰 불량 시 치유 실패하며, 큰 술전 병소는 세정제·기법 선택에 무관하게 치유율을 급격히 저하시킨다.
 
 ## Summary
 
-This retrospective observational study (University of Valencia, 2013–2018) evaluated 585 teeth that received primary root canal treatment (RCT) by postgraduate endodontics students under specialist supervision, with 1–6 years of follow-up. Healing was defined per European Society of Endodontology (ESE) criteria as the absence of clinical (pain, swelling, sinus tract, mobility) and radiological signs of periapical pathology. Overall complete healing was approximately 90.9% (532/585). Significant predictors were screened by chi-squared test and then entered into separate preoperative and postoperative logistic regression models. The dominant message is that RCT prognosis is driven both by preoperative disease severity and by the **quality of the final coronal restoration** — the only postoperative factor retained in multivariable analysis.
+This retrospective observational study (University of Valencia, 2013–2018) evaluated 585 teeth that received primary root canal treatment (RCT) by postgraduate endodontics students under specialist supervision, with 1–6 years of follow-up. Healing was defined per European Society of Endodontology (ESE) criteria as the absence of clinical (pain, swelling, sinus tract, mobility) and radiological signs of periapical pathology. Overall complete healing was approximately 90.6% (530/585 [calc]). Significant predictors were screened by chi-squared test and then entered into separate preoperative and postoperative logistic regression models. The dominant message is that RCT prognosis is driven both by preoperative disease severity and by the **quality of the final coronal restoration** — the only postoperative factor retained in multivariable analysis.
 
 ## Key Contributions
 
@@ -49,7 +49,7 @@ This retrospective observational study (University of Valencia, 2013–2018) eva
 
 ## Results
 
-- Overall complete healing ≈ 90.9% (532/585 teeth).
+- Overall complete healing ≈ 90.6% (530/585 teeth [calc]).
 - Preoperative factors associated with healing (chi-squared): ASA status (p = 0.01), vitality (p < 0.01), lesion presence/size (p < 0.01), absence of preoperative pain (p = 0.04), positive pulp test, RCT cause (caries/pain/abscess/sinus tract), probing depth <4 mm, absence of mobility.
 - Preoperative logistic regression retained: absence or <4 mm periapical lesion; probing depth <4 mm; RCT cause = caries/pain/abscess/sinus tract; tooth not a bridge abutment.
 - Postoperative factors associated with healing: direct restoration, tooth not supporting a fixed prosthesis, favorable coronal restoration (all p < 0.01).
