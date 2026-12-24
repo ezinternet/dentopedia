@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Animal study (minipig, n=56 TLX implants, 4 groups, 4 and 12 weeks) showing that neither immediate loading nor gap grafting with bovine bone mineral significantly affected BIC or peri-implant soft-tissue dimensions at immediately placed progressive-thread tissue-level implants.
+2×2 factorial split-mouth animal study (14 minipigs, 56 Straumann TLX SLActive Roxolid implants; sacrifice at 4 and 12 weeks) testing whether immediate loading and/or xenograft gap grafting affect osseointegration at immediately placed tissue-level implants.
 
-(incomplete)
+Neither immediate loading nor bovine bone mineral grafting significantly altered BIC (74–84% across all groups at 4 and 12 weeks) or peri-implant soft-tissue dimensions; the only significant finding was a more apical first bone contact in non-grafted than grafted unloaded sites at 12 weeks (p=0.01).
 
-(incomplete)
+Immediate loading of these implants in fresh sockets did not compromise osseointegration in minipigs; gap grafting may keep the first bone contact more coronal without raising total BIC [inference].
 
 ## 세줄요약
 
-미니피그 동물실험(n=56 TLX 임플란트, 4그룹, 4·12주)에서 즉시 하중 여부 및 소뼈유래 골이식재 사용 여부는 즉시식립 임플란트의 골-임플란트 접촉률(BIC) 및 연조직 치유에 유의한 영향을 미치지 않았다.
+2×2 요인 분할구강 동물 실험 (고틴겐 미니피그 14마리, Straumann TLX SLActive Roxolid 56개; 4주·12주 희생): 즉시식립에서 즉시부하 여부 × 소뼈 무기질(Cerabone) 이식 여부가 골유착에 미치는 영향 분석.
 
-(incomplete)
+즉시부하·소뼈 무기질 이식 모두 골-임플란트 접촉률(Bone-to-Implant Contact, BIC)(전 군 74–84%, 4·12주)과 연조직 치수에 유의한 영향 없음; 유일한 유의 결과는 12주 비부하 부위에서 비이식군의 최초 골접촉점이 이식군보다 더 치근단측(p=0.01).
 
-(incomplete)
+미니피그에서 발치와 즉시식립 임플란트의 즉시부하는 골유착을 해치지 않음; 갭 이식은 총 BIC 증가 없이 최초 골접촉점을 더 치관측에 유지할 가능성 [추론].
 
 ## 1. Document Information
 
@@ -43,7 +43,7 @@ Animal study (minipig, n=56 TLX implants, 4 groups, 4 and 12 weeks) showing that
 
 1. First controlled 2×2 factorial histomorphometric study evaluating both loading AND grafting simultaneously at immediately placed progressive-thread tissue-level implants (TLX, Straumann) in a minipig model.
 2. BIC values were high (74.5–83.8% at 4 weeks; 75.5–79.9% at 12 weeks) and statistically indistinguishable across all four groups, supporting safety of both immediate loading and non-grafting protocols for TLX implants.
-3. Grafting under unloaded conditions produced significantly lower first BIC (fBIC) values at 12 weeks vs. non-grafted unloaded sites (p=.01), interpreted as grafting shifting BIC initiation more apically — suggesting grafting may reduce risk of supracrestal rough-surface exposure rather than improving osseointegration per se.
+3. Grafting under unloaded conditions produced significantly lower first BIC (fBIC) values at 12 weeks vs. non-grafted unloaded sites (p=.01): contact was more apical without grafting, so grafting may help keep it coronal [inference]
 4. Junctional epithelium (JE), connective tissue contact (CTC), and biological width (BW) did not differ significantly between any groups at either time point.
 
 ## 3. Methodology and Architecture
@@ -84,7 +84,7 @@ Animal study (minipig, n=56 TLX implants, 4 groups, 4 and 12 weeks) showing that
 | G4: Loaded + Non-grafted | 6 | ~77% | ~77% |
 
 - No statistically significant BIC differences between any groups at 4 or 12 weeks (multivariate mixed regression).
-- fBIC (12 wk): Group 1 (grafted+unloaded) showed significantly lower (more apical) fBIC than Group 2 (non-grafted+unloaded), p=.01 — at buccal and lingual. Grafted+loaded (G3) also trended toward lower fBIC vs. G4 (non-grafted+loaded), not significant.
+- fBIC (12 wk): Group 2 (non-grafted+unloaded) showed significantly higher (more apical) fBIC than Group 1 (grafted+unloaded), p=.01 — at buccal and lingual. Grafted+loaded (G3) also trended toward lower fBIC vs. G4 (non-grafted+loaded), not significant.
 - Soft tissues: No significant differences in JE, CTC, or BW (total, buccal, or lingual) between any groups at 4 or 12 weeks.
 - JE higher buccal vs. lingual; CTC higher lingual vs. buccal — consistent with anatomy.
 - BW ranged 2481–4091 µm (4 wk) and 2501–3802 µm (12 wk) — within the range reported for TL implants in prior canine/minipig studies.
