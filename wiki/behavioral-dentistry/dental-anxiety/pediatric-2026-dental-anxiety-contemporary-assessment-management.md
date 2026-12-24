@@ -24,7 +24,7 @@ Narrative review (Children, MDPI 2026; structured literature search across studi
 
 Multiple validated instruments exist (selection varies by age/cognition/context), and non-pharmacological strategies — tell–show–do, modeling, parental guidance, audiovisual distraction, and immersive VR — are consistently reported as effective for reducing anxiety and improving cooperation; VR/immersive distraction is highlighted as the emerging modern direction.
 
-Structured assessment combined with a multimodal non-pharmacological strategy improves both treatment outcomes and clinical efficiency; this review operates at narrative level and gives no pooled effect sizes, with the VR evidence base still maturing.
+Structured assessment combined with a multimodal non-pharmacological strategy can improve cooperation and clinical efficiency; this review operates at narrative level and gives no pooled effect sizes, with the VR evidence base still maturing.
 
 ## 세줄요약
 
@@ -32,7 +32,7 @@ Structured assessment combined with a multimodal non-pharmacological strategy im
 
 검증 평가도구는 연령·맥락에 따라 선택이 달라지며, tell-show-do·modeling·보호자 안내·시청각 주의분산·몰입형 VR이 불안 감소·협조 향상에 일관되게 효과적; VR·몰입형 기술이 현대적 방향으로 강조됨.
 
-구조화된 평가 + 다중모드 비약물 전략이 치료 결과와 임상 효율 동시 향상; 근거 수준은 서술 종설(통합 효과크기 없음), VR 근거 기반은 성숙 중.
+구조화된 평가 + 다중모드 비약물 전략이 협조와 임상 효율을 높일 수 있음; 근거 수준은 서술 종설(통합 효과크기 없음), VR 근거 기반은 성숙 중.
 
 ## Summary
 This review turns the dental-anxiety subcategory from measurement into **management**. It pairs guidance on selecting validated pediatric anxiety instruments — whose applicability varies by age and cognitive development — with a catalog of non-pharmacological strategies: tell–show–do, modeling, parental guidance, audiovisual distraction, and VR-based immersive distraction, all reported as consistently effective for reducing anxiety and improving cooperation. Its forward-looking emphasis is on **emerging digital/immersive distraction** as a modern direction. The thesis is that structured assessment combined with a multimodal behavioral strategy improves both treatment outcomes and clinical efficiency. As a narrative review it gives no pooled effects, and the VR evidence base is still maturing.
