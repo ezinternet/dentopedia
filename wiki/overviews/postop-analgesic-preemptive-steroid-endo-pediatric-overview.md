@@ -16,7 +16,7 @@ relations:
 
 > [!summary] 한국어 핵심요약
 > - 범위: 선제 진통(모체 4절), 진통 목적 코르티코스테로이드(4-bis), 근관치료 통증(5), 소아(5-bis)를 분리한 하위 종합. 절 번호는 모체 기준을 유지한다. [확인]
-> - 선제 진통은 시술마다 다르다. 제3대구치에서 선제 NSAID는 유의하지 않았다(Costa 2015, RCT 6편, n=420, P=0.2227). 술전 dexamethasone 4 mg 근육주사 1회는 유효했다(Tamgadge 2025, split-mouth n=60): 7일째 VAS 0.4 vs 1.6(p<0.001), 개구량 3.5 vs 2.7 cm(p<0.001), 7일째 부종 2.1 vs 2.8 cm(p=0.04). [확인]
+> - 선제 진통은 시술마다 다르다. 제3대구치에서 선제 NSAID는 유의하지 않았다(Costa 2015, RCT 6편, n=420, P=0.2227). 술전 dexamethasone 4 mg 근육주사 1회는 유효했다(Tamgadge 2025, split-mouth 비무작위 n=60): 7일째 VAS 0.4 vs 1.6(p<0.001), 개구량 3.5 vs 2.7 cm(p<0.001), 7일째 부종 2.1 vs 2.8 cm(p=0.04). [확인]
 > - 치주·임플란트 수술에서는 선제 진통이 술후 8시간까지 통증을 줄였다(3시간 SMD −0.81, 8시간 −0.54; Gousias 2025, RCT 18편·1,008명, 메타분석 7편). 치주수술 후 NSAID는 0–6시간에, 코르티코스테로이드는 48시간에 우월했다(Abusamak 2025, RCT 6편). 임플란트·치주 수술은 술전 30–60분 ibuprofen 400 mg이 합리적이다. [확인]
 > - 코르티코스테로이드는 의도에 따라 근거가 갈린다. 진통만 놓고 보면 SR+MA(Miroshnychenko 2023, RCT 40편)는 위약 대비 6시간 −8.79, 24시간 −8.89(0–100 VAS)로 사전 정의된 10점 기준에 못 미쳤고, ADA는 진통 목적의 추가에 반대한다. 네트워크 MA(Canellas 2022, RCT 61편)에서는 dexamethasone 8 mg 점막하만 1·2일 통증을 줄였다. [확인]
 > - 실무: 통증에는 NSAID ± acetaminophen을 처방하고, 부종이나 개구제한이 걱정되면 dexamethasone을 쓴다. 코르티코스테로이드 + NSAID는 가산적이었다(Buyukkurt 2006). 부종·개구제한 근거는 별도 오버뷰에서 다룬다. [확인]
@@ -46,7 +46,7 @@ Sections 4, 4-bis, 5 and 5-bis of the parent, moved verbatim from [[overviews/dr
 
 [확인] **Costa 2015 Meta** (third molar, 6 RCTs, n=420) — preemptive **NSAID** 효과 **유의하지 않음** (P=0.2227).
 
-[근거중간] **Tamgadge 2025 RCT** (split-mouth single-blind, n=60, 양측 매복 하악 제3대구치) — preemptive **corticosteroid는 third molar에 명확히 유효**. 술전 dexamethasone 4mg 근육주사 1회가 위약 대비 day2·day7 통증(VAS day7 0.4 vs 1.6, p<0.001), 개구량(3.5 vs 2.7 cm, p<0.001), day7 부종(2.1 vs 2.8 cm, p=0.04) 모두 개선, 이상반응 없음. **NSAID-preemptive 무효(Costa)와의 핵심 차이** — 제3대구치 술전 약제는 NSAID가 아니라 corticosteroid가 정답. (Abusamak 2025 약동학 설명과 일치: dexamethasone 발현 3–4h이므로 술전 투여해야 술후 peak를 cover.)
+[근거중간] **Tamgadge 2025** (split-mouth 비무작위, single-blind, n=60, 양측 매복 하악 제3대구치) — preemptive **corticosteroid는 third molar에 유효 신호**. 술전 dexamethasone 4mg 근육주사 1회가 위약 대비 day2·day7 통증(VAS day7 0.4 vs 1.6, p<0.001), 개구량(3.5 vs 2.7 cm, p<0.001), day7 부종(2.1 vs 2.8 cm, p=0.04) 모두 개선, 이상반응 없음. **NSAID-preemptive 무효(Costa)와의 핵심 차이** — 제3대구치 술전 약제는 NSAID가 아니라 corticosteroid가 정답. (Abusamak 2025 약동학 설명과 일치: dexamethasone 발현 3–4h이므로 술전 투여해야 술후 peak를 cover.)
 
 [확인] **Gousias 2025 SR-MA** (J Clin Periodontol, 18 RCT, 1,008 patients; 7 in the meta-analysis) — **치주·임플란트 수술**에서 preemptive analgesia 술후 8시간까지 유의한 통증 감소(3 h SMD −0.81, 8 h −0.54; GRADE moderate).
 
