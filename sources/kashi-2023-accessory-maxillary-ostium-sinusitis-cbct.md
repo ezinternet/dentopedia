@@ -21,19 +21,19 @@ This CBCT study quantifies accessory maxillary ostium (AMO) frequency and — cl
 
 ## Three-line Summary
 
-Cross-sectional CBCT study (n = 244 scans;
+Cross-sectional retrospective CBCT study (n=244 scans, 134 F / 110 M, mean age 34.16 y) comparing accessory maxillary ostium (AMO) and primary maxillary ostium (PMO) findings between maxillary-sinusitis and normal groups.
 
-sinusitis vs normal groups) — AMO presence did NOT correlate with maxillary sinusitis (p = 0.104), but PMO obstruction was significantly more frequent in the sinusitis group (p < 0.001);
+AMO presence showed no significant association with maxillary sinusitis (p=0.104), while PMO obstruction was significantly more frequent in the sinusitis group (p<0.001); paradoxical concha (p<0.001) and bifid concha (p=0.017) were paradoxically more frequent in the normal group; AMO frequency was gender-dependent (p=0.013).
 
-AMO frequency was gender-dependent (p = 0.013).
+[inference] Pre-sinus-lift CBCT should prioritize assessment of PMO/ostiomeatal-complex patency over cataloguing accessory ostia, as PMO obstruction — not AMO — tracks with sinus pathology.
 
 ## 세줄요약
 
-CBCT 단면연구 (n = 244 스캔, 부비동염군 vs 정상군) — 부이관(Accessory Maxillary Ostium, AMO) 존재는 상악동염과 유의한 상관 없음 (p = 0.104)이나, 원발 상악동공(Primary Maxillary Ostium, PMO) 폐쇄는 부비동염군에서 유의하게 더 흔했다 (p < 0.001);
+후향적 CBCT 단면연구 (n=244 스캔, 상악동염군 vs 정상군): 부이관 (Accessory Maxillary Ostium, AMO) 존재와 상악동염 간 유의한 상관 없음 (p=0.104); 원발 상악동공 (Primary Maxillary Ostium, PMO) 폐쇄는 상악동염군에서 유의하게 높음 (p<0.001).
 
-AMO 빈도는 성별에 따라 유의하게 달랐다 (p = 0.013).
+역설적 비갑개 (paradoxical concha, p<0.001)·분기형 비갑개 (bifid concha, p=0.017)은 오히려 정상군에서 흔했고; AMO 빈도는 성별 의존적 (p=0.013).
 
-(incomplete)
+[추론] 부비동 리프트 전 콘빔 전산화 단층촬영 (CBCT)에서는 부이관 목록 작성보다 원발 상악동공 및 오스티오메아탈 복합체 (Osteomeatal Complex, OMC) 개통 여부 평가에 집중해야 함.
 
 ## 1. Document Information
 
