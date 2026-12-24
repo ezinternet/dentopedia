@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Systematic review (8 papers;
+Systematic review (8 papers, 5 RCTs) drawing the general-dental-practice subset from a larger oral-health-promotion SR, covering papers since 1994 from 20 databases.
 
-5 RCTs) of motivational interviewing within general dental practice — all 5 RCTs showed MI-inclusive interventions positively affected oral health and health behaviour;
+All 5 RCTs showed that MI-inclusive interventions positively affected oral health or health behaviour; narrative synthesis only (no meta-analysis).
 
-MI proposed as a high-value addition to the dental team skill set.
+MI is framed as autonomy support — the clinician accepts the patient's right to choose — and recommended as a trainable, high-value skill for the whole dental team.
 
 ## 세줄요약
 
-치과 일반진료에 한정한 MI 체계적 문헌고찰(8편, RCT 5편) — RCT 5편 전부에서 MI 포함 개입이 구강건강·건강행동에 긍정적 효과.
+체계적 문헌고찰(Systematic Review, SR) — 더 큰 구강건강증진 SR에서 일반 치과진료(General Dental Practice) 한정 동기면담(Motivational Interviewing, MI) 근거를 추출; 1994년 이후 20개 데이터베이스, 최종 8편(RCT 5편) 포함.
 
-MI를 치과 팀 스킬셋에 추가할 가치가 있다는 영국발 근거.
+RCT 5편 전부 MI 포함 중재가 구강건강 또는 건강행동에 긍정적 효과 — 정량 메타분석 없이 서술적 종합.
 
-(incomplete)
+MI의 본질은 자율성 지지(Autonomy Support) — 환자 선택권을 인정하고 치료적 동맹 구축 — 이며, 치과 팀 전체의 훈련 스킬로 권고됨.
 
 ## 1. Document Information
 - Journal: British Dental Journal 2016;221(12):785–791
