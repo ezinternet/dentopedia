@@ -19,19 +19,19 @@ text_filename: mohammadpour-2025-antibiotic-prophylaxis-oral-surgery-sr.txt
 
 ## Three-line Summary
 
-Scoping review of 125 studies (25 RCTs, 60 cohort, 40 SRs) mapping antibiotic prophylaxis evidence across oral and maxillofacial surgery: perioperative prophylaxis (≤24 h) is supported for high-risk procedures, but extended postoperative courses beyond 24 h do not reduce SSI rates and increase antimicrobial resistance risk.
+Scoping review (125 studies; 2000–2025) of antibiotic prophylaxis across oral and maxillofacial surgery, organised by four contamination classes.
 
-(incomplete)
+It supports short perioperative courses (≤24 h), reports 60–70% lower infection after third-molar extraction with prophylaxis, and finds no benefit from prolonged courses.
 
-(incomplete)
+Amoxicillin or co-amoxiclav is first-line and clindamycin is for penicillin allergy; about 55% of surgeons still used one week of antibiotics for open mandibular fractures.
 
 ## 세줄요약
 
-구강악안면외과 125편(RCT 25, 코호트 60, SR 40) 스코핑 리뷰: 제3대구치 발치·하악골절·TMJ 치환·복잡 임플란트·두경부종양 절제술에서 항생제 예방투여 (Antibiotic Prophylaxis, AP)가 지지되나, 술후 24시간 초과 연장 투여는 수술부위감염 (Surgical Site Infection, SSI) 감소 효과 없이 항균제 내성 (Antimicrobial Resistance, AMR) 위험만 증가시킨다.
+구강악안면외과 전반의 예방적 항생제를 4등급 오염도로 정리한 스코핑 리뷰(125편, 2000–2025).
 
-(incomplete)
+수술 전후 24시간 이내의 단기 투여를 지지하며, 제3대구치 발치에서 예방 투여로 감염 60–70% 감소, 연장 투여의 추가 이득은 없다고 보고.
 
-(incomplete)
+아목시실린(Amoxicillin)·코아목시클라브가 1차약, 클린다마이신은 페니실린 알레르기용; 개방성 하악골절에 여전히 약 55%가 1주 투여.
 
 ## 1. Document Information
 
@@ -94,8 +94,7 @@ Scoping review of 125 studies (25 RCTs, 60 cohort, 40 SRs) mapping antibiotic pr
 - For clean-contaminated/contaminated: clindamycin + gentamicin (aminoglycoside covers Gram-negatives)
 
 ### Extended Prophylaxis Harms
-- Extended prophylaxis >7 days: markedly higher infection risk (Zosa et al.)
-- Extended prophylaxis >72 h: increased SSI incidence (Delaplain et al.)
+- Extended prophylaxis >7 days: markedly higher infection risk
 - Prolonged courses → delayed infectious complications; AMR emergence
 
 ### Antibiotic Reduction Evidence
