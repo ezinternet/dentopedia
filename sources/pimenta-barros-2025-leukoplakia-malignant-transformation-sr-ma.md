@@ -14,19 +14,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA of 55 studies (n=41,231 with OL): pooled malignant transformation rate 6.64% (95% CI 5.21–8.21);
+SR+MA (Cochrane/JBI CoCoPop; PROSPERO CRD42024574224; MEDLINE/Embase/Web of Science/Scopus, 1934–June 2024; 55 longitudinal cohort studies, n=41,231 oral leukoplakia patients) — a large OL malignant transformation meta-analysis.
 
-non-homogeneous subtype (RR=4.23), epithelial dysplasia (RR=2.75), lateral tongue (RR=2.09), and smoking (RR=1.64) are the strongest MT risk factors.
+Pooled malignant transformation rate (MTR) = 6.64% (95% CI 5.21–8.21); temporally stable across historical eras (p=0.75); non-homogeneous subtype RR=4.23, larger size RR=2.08, epithelial dysplasia RR=2.75, lateral tongue location RR=2.09 (absolute MT 12.71%), smoking RR=1.64.
 
-(incomplete)
+Non-homogeneous morphology had the largest relative risk among the factors pooled (RR=4.23; separate analyses, not a head-to-head comparison with dysplasia [inference]); the authors call biopsy imperative in all cases whatever the dysplasia grade, and advise smokers to quit.
 
 ## 세줄요약
 
-55개 연구 SR+MA(n=41,231): 구강백반증 악성변환율 6.64%;
+대규모 구강백반증(Oral Leukoplakia, OL) 악성변환(Malignant Transformation, MT) SR+MA (PROSPERO CRD42024574224; 55편 종단코호트, n=41,231, 1934–2024년 6월) — Cochrane/JBI CoCoPop 방법론.
 
-비균일형(RR=4.23), 상피이형성(RR=2.75), 설측연(RR=2.09), 흡연(RR=1.64)이 주요 위험인자.
+풀링 MTR 6.64% (95% CI 5.21–8.21); 역사적 시기별 차이 없음(p=0.75); 비균질형(Non-Homogeneous OL, NHOL) RR=4.23, 큰 병소 RR=2.08, 상피이형성(OED) RR=2.75, 설측연 RR=2.09(절대 MT=12.71%), 흡연 RR=1.64.
 
-(incomplete)
+비균질형은 풀링한 위험인자 중 상대위험이 가장 큼(개별 분석이며 이형성과의 직접 비교는 아님 [추론]); 저자들은 이형성 등급과 관계없이 모든 증례에서 조직검사가 필수라 하고 흡연자에게는 금연을 권고.
 
 ## 1. Document Information
 - Journal: Oral Diseases, 2025;31:69–80
