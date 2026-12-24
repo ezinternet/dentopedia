@@ -15,19 +15,19 @@ NaOCl(차아염소산나트륨) 노출 후 저하된 dentin bond strength를 col
 
 ## Three-line Summary
 
-SR+MA (14 in vitro studies, 11/14 low RoB) showing collagen crosslinkers (EDTA, IP6, PA, RA, sodium ascorbate) overall improve bond strength of NaOCl-treated dentin, modulated by NaOCl concentration and exposure duration.
+SR+MA (6 databases, 1,538 records → 14 in vitro studies, 11/14 low risk of bias) evaluating the effect of collagen crosslinkers — EDTA, phytic acid (IP6), proanthocyanidin, rosmarinic acid, sodium ascorbate — on resin-dentin bond strength after NaOCl irrigation.
 
-(incomplete)
+Collagen crosslinkers improved bond strength overall, but without a significant effect after under 1 min or at lower NaOCl concentration; the magnitude of benefit was modulated by NaOCl concentration and exposure duration, with higher/longer NaOCl exposure making crosslinker reconditioning most relevant.
 
-(incomplete)
+At the endodontic-restorative interface, applying a collagen crosslinker after NaOCl irrigation can partially rescue NaOCl-oxidized dentin collagen and restore resin-dentin bond strength — but all evidence is in vitro.
 
 ## 세줄요약
 
-SR+MA(in vitro 14편·11편 low RoB): 콜라겐 가교제(EDTA·IP6·PA·RA·소듐 아스코르베이트)가 NaOCl 처리 상아질의 결합강도를 전반적으로 개선하며, 효과는 NaOCl 농도·노출시간에 의존.
+6개 데이터베이스(1,538건 → 14편 포함, 11/14 비뚤림위험 낮음)를 검색해 NaOCl 처리 상아질에서 콜라겐 가교제(EDTA·phytic acid/IP6·proanthocyanidin·rosmarinic acid·sodium ascorbate)의 레진-상아질 결합강도 효과를 평가한 SR+MA.
 
-(incomplete)
+콜라겐 가교제는 NaOCl 처리 상아질의 결합강도를 전반적으로 개선했으나 1분 미만·저농도에서는 유의한 효과가 없었고, 효과 크기는 NaOCl 농도 및 노출 시간에 의해 조절되어 고농도·장시간 세정 후 재조절이 가장 유효.
 
-(incomplete)
+근관치료-수복 계면에서 NaOCl 세정 후 콜라겐 가교제를 적용하면 산화 손상된 상아질 콜라겐을 부분 회복하고 결합강도를 복원할 수 있으나, 현재 근거는 모두 in vitro 수준이다.
 
 ## 1. Document Information
 - Frontiers in Bioengineering and Biotechnology 2025;13:1547158. Southern Medical University, Guangzhou.
