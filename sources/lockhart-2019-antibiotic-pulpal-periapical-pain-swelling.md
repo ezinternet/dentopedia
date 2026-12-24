@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-ADA evidence-based clinical practice guideline (expert panel, GRADE): for immunocompetent adults, antibiotics should NOT be prescribed for symptomatic irreversible pulpitis ± symptomatic apical periodontitis (strong, low certainty) nor for pulp necrosis with apical periodontitis/localized acute apical abscess (conditional, very low certainty) — definitive conservative dental treatment (pulpotomy/pulpectomy/RCT/I&D) is first-line;
+ADA evidence-based guideline (GRADE) for immunocompetent adults with pulpal or periapical pain and swelling; antibiotics are advised against in most scenarios.
 
-antibiotics only if no immediate access (delayed amoxicillin 500 mg TID) or systemic involvement.
+Without immediate dental treatment: no antibiotics for symptomatic irreversible pulpitis (strong, low certainty) or necrosis with symptomatic apical periodontitis (conditional; delayed prescription if treatment is not feasible), but the panel suggests amoxicillin or penicillin VK for necrosis with localized acute apical abscess (conditional, very low certainty).
 
-(incomplete)
+With immediate definitive treatment, adjunct antibiotics are advised against (strong for necrotic conditions, conditional for pulpitis); systemic involvement or high risk of it warrants antibiotics.
 
 ## 세줄요약
 
-미국치과의사협회 (American Dental Association, ADA) 근거기반 임상진료지침(전문가 패널, GRADE): 면역정상 성인에서 증상성 비가역적 치수염 (Symptomatic Irreversible Pulpitis, SIP) ± 증상성 치근단치주염 (Symptomatic Apical Periodontitis, SAP)에 항생제 처방 금지(강한 권고, 낮은 확실성), 치수괴사+치근단농양에도 비권장(조건부, 매우 낮은 확실성) — 1차 치료는 결정적 보존 치과치료 (Definitive Conservative Dental Treatment, DCDT: 치수절단·치수절제·근관치료·절개배농);
+면역정상 성인의 치수·치근단성 통증/종창에 대한 ADA 근거기반 지침(GRADE); 대부분의 상황에서 항생제를 권하지 않는다.
 
-항생제는 즉시 치료 불가 시(amoxicillin 500 mg 1일 3회 지연처방)나 전신 침범 시에만.
+즉시 치과치료가 안 될 때: 증상성 비가역적 치수염(SIP)은 비처방 권고(강함, 낮은 확실성), 치수괴사+증상성 치근단치주염은 비처방 제안(조건부; 치료가 불가하면 지연처방), 그러나 치수괴사+국소 급성 근단농양은 아목시실린(Amoxicillin) 또는 페니실린 VK 처방을 제안(조건부, 매우 낮음).
 
-(incomplete)
+근본 치료를 즉시 할 수 있으면 보조 항생제를 권하지 않는다(괴사 병태는 강함, 치수염은 조건부); 전신 침범이 있거나 위험이 높으면 항생제를 쓴다.
 
 ## 1. Document Information
 
@@ -56,7 +56,7 @@ antibiotics only if no immediate access (delayed amoxicillin 500 mg TID) or syst
 
 **Recommendation 2a** — Pulp necrosis + symptomatic apical periodontitis (PN-SAP): **suggest do NOT prescribe** (Conditional, very low certainty). Refer for DCDT; if DCDT not feasible, **delayed prescription** oral amoxicillin 500 mg three times daily.
 
-**Recommendation 2b** — Pulp necrosis + localized acute apical abscess (PN-LAAA): higher systemic-progression risk; similar conditional guidance with delayed-prescription option when DCDT unavailable (penicillin allergy → alternative).
+**Recommendation 2b** — Pulp necrosis + localized acute apical abscess (PN-LAAA), DCDT not immediately available: **suggest prescribing** oral amoxicillin 500 mg three times daily or penicillin VK 500 mg four times daily, 3–7 days (Conditional, very low certainty), with urgent referral for DCDT. Rationale: higher risk of systemic progression than PN-SAP.
 
 - **Good Practice Statement**: when immediate DCDT IS available, antibiotics are not indicated for these conditions.
 - Escalate to antibiotics if **systemic involvement** (fever, lymphadenopathy, cellulitis, spreading infection).
