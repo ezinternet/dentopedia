@@ -15,19 +15,19 @@ This 2020 dog study is the direct sequel to [[wiki/occlusion/podaropoulos-2016-b
 
 ## Three-line Summary
 
-Animal RCT (n=5 beagle dogs, 40 implants): progressive orthodontic pre-loading before overloading significantly raised implant success rate (87.5% vs 67.5%) but did not further increase bone-to-implant contact compared with overloading alone.
+Beagle dog experiment (5 dogs, 40 maxillary implants) testing whether progressive orthodontic pre-loading (100→200→300 g, 3 wk each via Ni-Ti springs) before deliberate overloading (supraocclusal crowns × 16 wk) protects against implant loss compared with overloading alone and unloaded controls.
 
-(incomplete)
+Progressive pre-loading followed by overloading (PL+OL) achieved 87.5% implant success — matching unloaded controls and higher than overloading-alone (OL) at 67.5% (no p-value reported for success); BIC was significantly higher in both loaded groups vs unloaded, but PL+OL did not increase BIC beyond OL alone (P = 0.225).
 
-(incomplete)
+Progressive loading before overloading may protect against overload-induced implant failure [inference], even without a measurable histomorphometric BIC benefit — suggesting the mechanism is structural/adaptive rather than purely interface-contact mediated.
 
 ## 세줄요약
 
-동물실험(비글 5마리, 임플란트 40개): 점진적 교정력 전처치 후 과부하 적용 시 임플란트 성공률이 87.5%로 과부하 단독군(67.5%)보다 유의하게 높았으나, 골-임플란트 접촉률(BIC)은 두 군 간 유의한 차이 없음.
+비글 개 5마리(상악 임플란트 40개) 실험: 점진적 정적 부하(100→200→300 g, 각 3주, Ni-Ti 스프링) 전처치 후 과부하(초교합 치관 × 16주)를 가하는 PL+OL군이 과부하 단독(OL)군 및 무부하(UL)군과 비교됐다.
 
-(incomplete)
+PL+OL군 임플란트 성공률이 87.5%로 무부하 대조군과 동등하며 OL 단독 67.5%보다 높았다(성공률의 p값은 보고되지 않음); BIC는 두 부하군 모두 무부하 대조군보다 유의하게 높았으나, PL+OL이 OL보다 BIC를 더 높이지는 않았다(P = 0.225).
 
-(incomplete)
+점진적 부하 전처치는 과부하 유발 임플란트 실패 위험을 줄이는 보호적 적응을 줄 가능성이 있으나 [추론], 그 기전은 순수한 접촉률(BIC) 향상이 아닌 구조적·적응적 변화로 추정된다.
 
 ## 1. Document Information
 
