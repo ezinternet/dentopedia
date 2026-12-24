@@ -28,25 +28,25 @@ relations:
 
 ## Three-line Summary
 
-PRISMA-ScR scoping review (125 studies: 25 RCTs, 60 cohort, 40 SRs; 5 databases 2000–2025) mapping antibiotic prophylaxis across the entire oral and maxillofacial surgery spectrum using a four-tier contamination-risk classification (Type I–IV, SSI rates 1–>25%).
+Scoping review (125 studies; 2000–2025) of antibiotic prophylaxis across oral and maxillofacial surgery, organised by four contamination classes.
 
-Perioperative antibiotic prophylaxis (≤24 h) is supported for third molar extraction (SSI reduction 60–70%), mandibular fractures, TMJ replacement, complex implants, and oncological resections; postoperative courses beyond 24 h do not reduce SSI and are associated with paradoxically increased late-onset infections; extended >7-day prophylaxis showed markedly higher SSI (Zosa et al.).
+It supports short perioperative courses (≤24 h), reports 60–70% lower infection after third-molar extraction with prophylaxis, and finds no benefit from prolonged courses.
 
-Amoxicillin/co-amoxiclav is first-line across most procedures; clindamycin is reserved for penicillin allergy only; ~55% of surgeons still prescribe ≥1 week postoperative antibiotics for open mandibular fractures — a major practice–evidence gap requiring antimicrobial stewardship.
+Amoxicillin or co-amoxiclav is first-line and clindamycin is for penicillin allergy; about 55% of surgeons still used one week of antibiotics for open mandibular fractures.
 
 ## 세줄요약
 
-PRISMA-ScR 스코핑 리뷰(125편: RCT 25·코호트 60·SR 40; 2000–2025): 구강악안면외과(Oral and Maxillofacial Surgery, OMS) 전 영역에 걸친 항생제 예방투여 근거를 4등급 오염도 분류(Type I–IV, 수술부위감염(Surgical Site Infection, SSI) 1–>25%)로 최초 통합.
+구강악안면외과 전반의 예방적 항생제를 4등급 오염도로 정리한 스코핑 리뷰(125편, 2000–2025).
 
-제3대구치 발치(SSI 60–70% 감소)·하악골절·TMJ 치환·복잡 임플란트·두경부종양에서 수술 전후(≤24h) 항생제 예방 지지; 24시간 이후 연장 투여는 SSI 감소 효과 없고 역설적 감염 증가와 연관; >7일 투여에서 만기 SSI 현저히 높음.
+수술 전후 24시간 이내의 단기 투여를 지지하며, 제3대구치 발치에서 예방 투여로 감염 60–70% 감소, 연장 투여의 추가 이득은 없다고 보고.
 
-아목시실린(Amoxicillin)/코아목시클라브(Co-amoxiclav)가 대부분 시술의 1차약; 클린다마이신(Clindamycin)은 페니실린 알레르기 시만 사용; ~55%의 외과의가 개방성 하악골절에 여전히 ≥1주 항생제를 처방 — 항균제 관리 필요성이 큰 임상-근거 괴리.
+아목시실린(Amoxicillin)·코아목시클라브가 1차약, 클린다마이신은 페니실린 알레르기용; 개방성 하악골절에 여전히 약 55%가 1주 투여.
 
 ## Summary
 
 This large-scope scoping review (PRISMA-ScR 2020) searched five major databases (2000–2025) and ultimately included 125 studies — 25 RCTs, 60 cohort studies, and 40 systematic reviews — covering the full spectrum of oral and maxillofacial surgical procedures. Infection rates ranged from 0% to 62% depending on surgery type and wound contamination class. The review proposes a four-tier contamination-risk classification: Type I (clean, 1–4% SSI), Type II (clean-contaminated, 5–15%), Type III (contaminated/oncological, 16–25%), and Type IV (infected/dirty, >25%), with procedure-specific antibiotic recommendations mapped to each class.
 
-The central finding across procedure types is that perioperative antibiotic prophylaxis (administered within 2 h preoperatively and not extending beyond 24 h postoperatively) is adequate for most indications. Multiple RCTs and SRs found no significant advantage of extending postoperative antibiotic prophylaxis beyond 24 h for mandibular fractures, and meta-analytic evidence showed that adding prolonged postoperative courses to standard peri-/perioperative regimens produced no notable reduction in SSI risk. Furthermore, extended prophylaxis >72 h was associated with paradoxically increased SSI incidence (Delaplain et al.) and >7 days with markedly higher late-onset infections (Zosa et al.).
+The central finding across procedure types is that perioperative antibiotic prophylaxis (administered within 2 h preoperatively and not extending beyond 24 h postoperatively) is adequate for most indications. Multiple RCTs and SRs found no significant advantage of extending postoperative antibiotic prophylaxis beyond 24 h for mandibular fractures, and meta-analytic evidence showed that adding prolonged postoperative courses to standard peri-/perioperative regimens produced no notable reduction in SSI risk. The discussion states that extended prophylaxis beyond 7 days increases infection risk.
 
 First-line agents across procedures are amoxicillin (2 g single preoperative dose) and co-amoxiclav (amoxicillin/clavulanic acid), which provide broad coverage against oral flora including Gram-positive cocci and anaerobes. Clindamycin is consistently identified as the appropriate alternative only for penicillin-allergic patients — it is not recommended as routine first-line due to its resistance profile. For contaminated/oncological surgery, broader coverage (ampicillin/sulbactam, piperacillin/tazobactam, cefuroxime + metronidazole) is required to address Gram-negative bacteria as well. The review underscores antimicrobial stewardship (AMS) as an ethical and clinical imperative: excessive antibiotic prescribing is the primary driver of AMR, and maxillofacial surgeons must align practice with evidence-based guidelines rather than habit.
 
@@ -57,7 +57,7 @@ First-line agents across procedures are amoxicillin (2 g single preoperative dos
 3. Strong, cross-procedural evidence that postoperative antibiotic courses beyond 24 h do not reduce SSI and increase AMR risk
 4. Amoxicillin/co-amoxiclav established as first-line across most procedures; clindamycin reserved for penicillin allergy
 5. Identification of evidence gaps: cleft lip/palate surgery and immunocompromised patients lack RCT-level guidance
-6. Survey data showing that real-world practice significantly deviates from guidelines — ~55% of surgeons still prescribe ≥1 week postoperative antibiotics for open mandibular fractures
+6. Survey data showing that real-world practice significantly deviates from guidelines — ~55% of surgeons still prescribe 1 week of postoperative antibiotics for open mandibular fractures
 
 ## Methodology
 
@@ -105,8 +105,7 @@ First-line agents across procedures are amoxicillin (2 g single preoperative dos
 - Third molar infection risk reduction with AP: **60–70%**
 - Implant failure reduction with preoperative amoxicillin: **~2%**
 - Mandibular fractures: 24-h postoperative course equivalent to multi-day (multiple RCTs)
-- Extended prophylaxis >7 days: significantly higher late SSI rate (Zosa et al.)
-- Extended prophylaxis >72 h: increased SSI incidence (Delaplain et al.)
+- Extended prophylaxis >7 days: significantly higher late SSI rate
 
 ## Related Papers
 
