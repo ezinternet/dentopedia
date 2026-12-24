@@ -121,7 +121,7 @@ Five evidence clusters structure this synthesis:
 | [[practice-management/prasad-2012-sms-reminder-dental-attendance-rct]] | rct | n=206, India; SMS vs no reminder: 79.2% vs 35.5% on-time attendance — SMS effective vs no reminder. |
 | [[practice-management/bhatia-2018-pediatric-dental-appointments-no-show-rates-reasons]] | cross-sectional | n=294; 52% no-show; top causes: forgetfulness, child's exams; preferred intervention: dentist phone call day before (48.3%). |
 | [[practice-management/khries-2024-identifying-barriers-pediatric-dental-appointments]] | cross-sectional | n=265; 44% no-show despite 85% insurance; top barriers: social/family commitments (15.5%), forgetfulness (11.2%), staff miscommunication (10.3%). |
-| [[practice-management/samohyl-2021-non-attendance-dental-preventive-care-students]] | cross-sectional | n=515 students; **parental non-attendance = strongest predictor** (maternal AOR 4.19, paternal AOR 3.41); cross-care health-behavior trait. |
+| [[practice-management/samohyl-2021-non-attendance-dental-preventive-care-students]] | cross-sectional | n=515 students; **parental non-attendance = independent predictor** (maternal AOR 4.19, paternal AOR 3.41); cross-care health-behavior trait. |
 
 ### Cluster 4: Teledentistry
 
