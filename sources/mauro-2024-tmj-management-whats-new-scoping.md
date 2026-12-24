@@ -14,19 +14,19 @@ TMD 치료 전체 스펙트럼(비침습·최소침습·수술)을 109개 SR을 
 
 ## Three-line Summary
 
-Scoping review of SRs (109 studies, Dent J 2024): non-invasive (CBT/PT) → minimally invasive (splints/injections/BTX/PRP/acupuncture/laser) → surgery — tiered approach;
+PRISMA-ScR scoping review (Dentistry Journal 2024) of 109 systematic reviews published 2019–2024 across Scopus/PubMed/Embase/Web of Science, mapping all evidence-based TMD treatment categories.
 
-emerging therapies (PRP, ozone, stem cells) show promise.
+The review names cognitive-behavioral therapy, physical therapy and exercises as the first non-invasive steps, then arthrocentesis or intra-articular injections if these fail, with surgery reserved for severe cases; emerging options such as PRP and ozone need more standardized research.
 
-(incomplete)
+This stepped sequence is the authors' conclusion from a scoping map, not a comparison of effect sizes; the included reviews were not graded for certainty [inference].
 
 ## 세줄요약
 
-SR 109편 대상 scoping review: 비침습(CBT·PT)→최소침습(스플린트·주사·BTX·PRP·침·레이저)→수술 단계별 접근;
+PRISMA-ScR 범위 문헌고찰 (Dentistry Journal 2024): 2019–2024년 발표된 체계적 문헌고찰 109편을 대상으로 TMD 치료 모든 영역의 근거를 지도화.
 
-PRP·오존·줄기세포 등 신치료 주목.
+이 리뷰는 인지행동치료·물리치료·운동을 1차 비침습 치료로, 효과가 없으면 관절세정술·관절 내 주사를, 중증에서만 수술을 제시; PRP·오존 등 신생 치료는 표준화된 연구가 더 필요.
 
-(incomplete)
+이 단계적 순서는 범위 문헌고찰에 근거한 저자 결론이며 효과크기 비교가 아님; 포함 문헌의 근거 확실성 등급평가는 없음 [추론].
 
 ## 1. Document Information
 - **Journal**: Dentistry Journal 12(6):157 (2024)
@@ -47,7 +47,7 @@ PRP·오존·줄기세포 등 신치료 주목.
 
 ### Non-invasive (39 articles)
 - CBT + counseling (8): effective for chronic/biopsychosocial TMD
-- Physical therapy + MT + exercise (25): strongest non-invasive evidence
+- Physical therapy + MT + exercise (25): listed among first-line non-invasive options
 - O2O3 oxygen-ozone therapy (5): anti-inflammatory, analgesic
 - Ultrasonic therapy (1)
 
@@ -71,7 +71,7 @@ PRP·오존·줄기세포 등 신치료 주목.
 
 ## 5. Clinical Implication
 최신 TMD 치료 evidence map (2024):
-1. **비침습 1차**: PT + MT + 운동 (가장 강한 근거) + CBT (만성 환자)
+1. **비침습 1차**: PT + MT + 운동 (1차 권고) + CBT (만성 환자)
 2. **최소침습**: 스플린트, IA 히알루론산/코르티코스테로이드, BTX (근육형)
 3. **신흥**: PRP/PRF — 관절 내 재생 가능성; 아직 RCT 부족
 4. **오존 (O2O3)**: 항염·진통 효과; 보조적 사용 가능
