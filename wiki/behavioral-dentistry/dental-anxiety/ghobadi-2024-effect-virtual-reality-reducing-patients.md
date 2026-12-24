@@ -21,7 +21,7 @@ relations:
 
 ## Three-line Summary
 
-Randomized controlled crossover trial (n=73 adults, 215 screened; each patient served as own control across two first-molar implant surgeries, one with Oculus Quest 2 VR, one without; powered to ≥70) — the first RCT of intraoperative VR distraction specifically in adult dental implant surgery.
+Randomized controlled crossover trial (n=73 adults, 215 screened; each patient served as own control across two first-molar implant surgeries, one with Oculus Quest 2 VR, one without; powered to ≥70).
 
 VR significantly reduced experienced pain (NRS −1.71), state anxiety (STAI-S −3.45), dental anxiety (MDAS −4.55), memory vividness (−0.69), and perceived treatment time, confirmed by objective physiology (EMG −14.2, heart rate −10.3, GSR −5.4; all p<0.001); 90.4% of patients wished to reuse VR at future visits.
 
@@ -29,7 +29,7 @@ VR did not affect expected (pre-operative) pain or trait anxiety — confirming 
 
 ## 세줄요약
 
-무작위 대조 교차설계 RCT (n=73 성인, 215명 스크리닝; 환자 자신이 대조군, 제1대구치 임플란트 수술 2회: 1회는 Oculus Quest 2 VR, 1회는 무VR) — 성인 임플란트 수술 중 VR 주의분산을 평가한 최초의 RCT.
+무작위 대조 교차설계 RCT (n=73 성인, 215명 스크리닝; 환자 자신이 대조군, 제1대구치 임플란트 수술 2회: 1회는 Oculus Quest 2 VR, 1회는 무VR).
 
 경험 통증(NRS −1.71)·상태불안(STAI-S −3.45)·치과불안(MDAS −4.55)·기억 생생함·지각 시간 유의 감소; EMG·심박·피부전기반응 모두 객관적으로 확인(모두 p<0.001). 90.4%가 재사용 희망.
 
@@ -37,7 +37,7 @@ VR은 기대 통증·특성불안에는 영향 없음(상황적 기전 확인); 
 
 ## Summary
 
-This is the first randomized controlled trial of intraoperative **virtual reality (VR) distraction in adult dental implant surgery**, a procedure the authors single out as one of the most anxiety-provoking in dentistry. Using a **within-subject crossover design**, 73 patients each underwent two first-molar implant placements — one with an Oculus Quest 2 headset showing natural scenery, one without — so each patient served as their own control, removing between-subject differences in pain threshold and baseline anxiety. Outcomes were measured both by validated questionnaires (STAI, MDAS, NRS) and by objective psychophysiology (EMG, EKG/HRV/heart rate, skin conductance), giving the subjective findings independent corroboration.
+This is a randomized controlled trial of intraoperative **virtual reality (VR) distraction in adult dental implant surgery**, a procedure the authors single out as one of the most anxiety-provoking in dentistry. Using a **within-subject crossover design**, 73 patients each underwent two first-molar implant placements — one with an Oculus Quest 2 headset showing natural scenery, one without — so each patient served as their own control, removing between-subject differences in pain threshold and baseline anxiety. Outcomes were measured both by validated questionnaires (STAI, MDAS, NRS) and by objective psychophysiology (EMG, EKG/HRV/heart rate, skin conductance), giving the subjective findings independent corroboration.
 
 VR significantly lowered **experienced** pain, state anxiety, and dental anxiety, raised satisfaction, and reduced both memory vividness and perceived treatment time. It did **not** affect *expected* (pre-operative) pain or *trait* anxiety — consistent with VR acting on the in-the-moment, situational experience rather than on dispositional traits or pre-formed expectations. The headache for the clinician: **surgeon distress was higher** with VR because the bulky headset obstructed access and visibility, though this eased as the operator habituated. Within this wiki it reinforces the physiological-monitoring RCT logic of [[behavioral-dentistry/dental-anxiety/pandey-2025-monitoring-patient-anxiety-pain-physiological-rct]] and brings adult evidence into an otherwise pediatric-heavy folder.
 
