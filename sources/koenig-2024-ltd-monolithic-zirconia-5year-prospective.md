@@ -18,19 +18,19 @@ relations:
 
 ## Three-line Summary
 
-5-year prospective follow-up (n=101 elements): LTD continues to progress significantly from baseline to 5 years in 3Y-TZP monolithic zirconia;
+Five-year follow-up of the same cohort (posterior monolithic 3Y-TZP; Raman and FIB-SEM).
 
-grain pull-out raises nanoparticle release concern;
+LTD increased significantly from baseline to 5 years but the monoclinic fraction stayed very low and confined to the surface; prosthesis fracture was 4.5% and glazing was not protective.
 
-fracture rate 4.5%; glazing still not protective.
+Grain pull-out raises a particle-release question; a link between LTD and fracture was not shown.
 
 ## 세줄요약
 
-3Y-TZP 모놀리식 지르코니아 5년 전향적 추적 (n=101): LTD 기저치 대비 5년 시점에서 유의하게 증가, 교합면 그레인 탈락으로 나노입자 체내 유입 우려 제기, 파절률 4.5%.
+같은 코호트(구치부 모놀리식 3Y-TZP)의 5년 추적(라만·FIB-SEM).
 
-(incomplete)
+LTD는 기저선 대비 5년에 유의하게 증가했으나 단사정 분율은 매우 낮고 표면에 국한; 보철 파절 4.5%, 유약은 보호하지 못함.
 
-(incomplete)
+결정립 탈락은 입자 방출 문제를 제기한다; LTD와 파절의 연관은 입증되지 않았다.
 
 ## 1. Document Information
 
@@ -74,7 +74,7 @@ fracture rate 4.5%; glazing still not protective.
 - **Grain pull-out**: Tribological stress continues to cause grain pull-out from monoclinic clusters at occlusal areas — now flagged as potential source of nanoparticle release
 - **Fracture rate**: 4.5% at 5 years
 - **Glaze**: Still provides no protection
-- **ISO threshold**: Values remained very low (Vfm low at all timepoints), suggesting ISO 25% Vm threshold not approached; clinical significance of detected LTD uncertain
+- **Monoclinic fraction**: remained very low at all timepoints (abstract); clinical significance of the detected LTD is uncertain
 
 ## 5. Limitations and Future Work
 
