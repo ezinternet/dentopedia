@@ -14,19 +14,19 @@ source_collection: external
 
 ## Three-line Summary
 
-RCT (n=220 teeth, 18–45 mo follow-up): single-visit and multiple-visit non-surgical root canal treatment had statistically equivalent success rates (88.9% vs 87.4%, p=0.729) and postoperative pain, but single-visit took ~31 min less chairside time.
+Parallel-group RCT (University of Hong Kong; n=220 teeth/194 patients; mean follow-up 29.4 ± 9.3 months; 18–45 mo) comparing single-visit vs multiple-visit (calcium hydroxide dressing) primary non-surgical root canal treatment by general dentists using ProTaper Ni-Ti and 5.25% NaOCl.
 
-(incomplete)
+Success rates showed no significant difference (88.9% vs 87.4%, p=0.729); postoperative pain at 7 days and long-term (≥18 months) showed no significant difference; single-visit treatment was 30.9 minutes faster (62.0 vs 92.9 min, p<0.001).
 
-(incomplete)
+Maxillary location (OR 3.16) and absence of preoperative apical periodontitis (OR 4.35) were independent predictors of success; a near-significant trend toward more early pain after single-visit treatment (p=0.055) is worth noting clinically.
 
 ## 세줄요약
 
-RCT (220개 치아, 18–45개월 추적): 단일 내원 vs 다회 내원 비외과적 근관치료는 성공률(88.9% vs 87.4%, p=0.729)과 술후 통증에 유의차가 없었고, 단일 내원이 의자시간을 약 31분 단축시켰다.
+홍콩대 병원 무작위 대조 임상시험(술자 2명)(220개 치아/194명; 평균 추적 29.4개월; 18~45개월) — 단일 내원 vs 다회 내원(수산화칼슘 드레싱 포함) 1차 비외과적 근관치료를 전문의가 아닌 일반치과의가 ProTaper Ni-Ti + 5.25% NaOCl로 시행.
 
-(incomplete)
+성공률 유의차 없음(88.9% vs 87.4%, p=0.729); 7일·장기(18개월 이상) 술후 통증 유의차 없음; 단일 내원이 의자 시간 30.9분 단축(62.0 vs 92.9분, p<0.001).
 
-(incomplete)
+성공 독립 예측인자: 상악 위치(OR 3.16)·술전 치근단 치주염 없음(OR 4.35); 단일 내원 후 초기 통증 증가 경향(p=0.055, 유의차 미달)은 임상적으로 주의 필요.
 
 ## 1. Document Information
 - **Type**: Randomised clinical trial (parallel two-arm, single-centre).
@@ -37,7 +37,7 @@ RCT (220개 치아, 18–45개월 추적): 단일 내원 vs 다회 내원 비외
 
 ## 2. Key Contributions
 - Direct head-to-head RCT comparing single-visit vs multiple-visit primary non-surgical endodontic treatment on three outcomes: success rate, postoperative pain, and chairside time.
-- Demonstrates clinical equivalence of success and pain between the two protocols in a real-world general-dentistry clinic.
+- Found no significant difference in success and pain between the two protocols in a real-world general-dentistry clinic.
 - Quantifies the chairside-time savings of single-visit treatment (~31 min less).
 - Identifies prognostic factors (maxillary location; absence of preoperative apical periodontitis) associated with higher success via logistic regression.
 
