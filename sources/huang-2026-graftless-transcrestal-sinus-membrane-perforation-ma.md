@@ -19,19 +19,19 @@ Quantifies the Schneiderian membrane perforation rate specific to **graftless** 
 
 ## Three-line Summary
 
-SR+MA (14 studies, 2119 graftless transcrestal sinus-lift sites): pooled Schneiderian membrane perforation incidence 1% (95% CI 0–6%), early implant failure ≤12mo 1%, no postoperative sinusitis/epistaxis;
+SR+MA (14 studies, 1370 patients, 2119 sites) of Schneiderian membrane perforation in graftless transcrestal sinus elevation.
 
-subgroup shows motor-driven OD 34% perforation vs conventional osteotome 0% (GRADE very low).
+Pooled perforation was 1% (95% CI 0–6%) and early implant failure 1%; no sinusitis or epistaxis was reported; technique explained 66.9% of heterogeneity (motor-driven OD 34% vs conventional OSFE 0%).
 
-(incomplete)
+Perforation rates look low but depend on technique; certainty is low to very low (the paper's two GRADE statements disagree).
 
 ## 세줄요약
 
-SR+MA (14편, 무이식 경치조골 상악동거상 부위 2119곳): 슈나이더막 천공 발생률 통합 1% (95% CI 0–6%), 12개월 내 조기 임플란트 실패 1%, 술후 부비동염·비출혈 보고 없음.
+무이식 치조정접근 상악동 거상의 막 천공을 본 SR+MA(14편, 1370명, 2119부위).
 
-단 모터구동 골밀도화(OD) 34% 천공 vs 전통 osteotome 0%로 술식 의존성 큼 (GRADE 매우 낮음).
+천공 통합률 1%(95% CI 0–6%), 조기 실패 1%; 부비동염·비출혈 보고 없음; 이질성의 66.9%를 술식이 설명(모터 구동 골밀도화 34% vs 전통 골도법 0%).
 
-(incomplete)
+천공률은 낮아 보이나 술식에 좌우된다; 근거 확실성은 낮음~매우 낮음(논문 안의 GRADE 서술 두 곳이 서로 다름).
 
 ## 1. Document Information
 
@@ -45,7 +45,7 @@ SR+MA (14편, 무이식 경치조골 상악동거상 부위 2119곳): 슈나이�
 
 ## 2. Key Contributions
 
-- First meta-analysis to isolate Schneiderian membrane perforation incidence in **graftless** transcrestal (crestal) maxillary sinus floor elevation, excluding grafted and lateral-window procedures.
+- Meta-analysis isolating Schneiderian membrane perforation incidence in **graftless** transcrestal (crestal) maxillary sinus floor elevation, excluding grafted and lateral-window procedures.
 - Pooled Schneiderian membrane perforation incidence **1% (95% CI 0–6%)** across 14 studies / 2119 sites (raw count 95/2119 = 4.48%).
 - Identifies **surgical technique** as the dominant driver of perforation heterogeneity (explains 66.9% of between-study variance), not residual bone height (RBH) — motor-driven osseodensification (OD) 34% perforation vs conventional OSFE 0%.
 - Confirms favourable secondary outcomes: early implant failure ≤12 months pooled **1%** (95% CI 0–6%), and **no** reported postoperative complications (acute sinusitis, epistaxis).
