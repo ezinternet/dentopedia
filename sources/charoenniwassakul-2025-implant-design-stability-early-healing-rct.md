@@ -18,19 +18,19 @@ ISQ 추적 RCT로 early healing 중 안정성 감소(안정성 감소 구간, St
 
 ## Three-line Summary
 
-RCT (n=85 implants, 66 patients) comparing tapered (BLX) vs cylindrical (BL) Straumann implants over 6-week healing: BLX showed higher insertion torque but BL achieved higher final ISQ (75.2 vs 72.2) at 6 weeks, though both designs maintained high stability throughout.
+RCT (abstract only) of 85 implants in 66 patients comparing tapered (BLX, n=45) and cylindrical (BL, n=40) Straumann implants over 6 weeks of healing.
 
-(incomplete)
+BLX had higher insertion torque (42.35 vs 30.63 N·cm, p < 0.001), but at 6 weeks BL had higher ISQ (75.21 vs 72.23) and IST (79.69 vs 76.06; p = 0.02), with no differences earlier.
 
-(incomplete)
+Both designs stayed stable during early healing; higher insertion torque did not mean higher stability at 6 weeks, and the 3-point ISQ gap is of uncertain clinical importance [inference].
 
 ## 세줄요약
 
-RCT (85개 임플란트, 66명): 테이퍼형(BLX)은 초기 삽입 토크(42.4 N·cm)가 높으나, 6주 후 최종 ISQ는 원통형(BL, 75.2)이 유의하게 높았고(p=0.02), 두 디자인 모두 초기 치유 중 높은 안정성을 유지함.
+66명의 임플란트 85개를 6주간 추적해 테이퍼형(BLX, n=45)과 원통형(BL, n=40) Straumann 임플란트를 비교한 RCT(초록 기반).
 
-(incomplete)
+식립 토크는 BLX가 높았으나(42.35 vs 30.63 N·cm, p < 0.001), 6주에는 BL의 임플란트 안정성 지수(Implant Stability Quotient, ISQ; 75.21 vs 72.23)와 IST(79.69 vs 76.06)가 더 높았다(p = 0.02); 그 전 시점에는 차이가 없었다.
 
-(incomplete)
+두 디자인 모두 초기 치유 동안 안정적이었다; 높은 식립 토크가 6주의 더 높은 안정성을 뜻하지는 않았고, ISQ 3점 차이의 임상적 의미는 불확실하다 [추론].
 
 ## 1. Document Information
 
