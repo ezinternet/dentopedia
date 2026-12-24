@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Prospective study (n=126 implants, 123 patients) showing Bio-Oss Collagen + CGF outperforms no-graft and Bio-Oss alone in OSFE for RBH ≤5 mm: ISR 96%, less MBL, lower pain.
+Prospective 3-arm study (n=126 implants, 123 patients, single center) in RBH ≤5 mm OSFE with simultaneous implant placement comparing no graft (Group A), Bio-Oss alone (Group B), and Bio-Oss Collagen + CGF (Group C) at 1-year functional loading.
 
-(incomplete)
+Overall implant survival rate was 96%; Bio-Oss Collagen + CGF achieved the greatest endo-sinus bone gain and lowest total bone resorption, with significantly lower VAS pain scores versus Bio-Oss alone; graft volume was an independent predictor of survival.
 
-(incomplete)
+Survival did not differ meaningfully between groups (95.6%, 97.6%, 95% for A, B, C); the advantages of the combination are radiographic and pain measures versus Bio-Oss alone, in a non-randomized comparison.
 
 ## 세줄요약
 
-전향적 연구(126임플란트, 123환자): RBH ≤5mm OSFE에서 Bio-Oss Collagen+CGF 조합이 무이식·Bio-Oss 단독 대비 골이득·환자 만족도 우수, 생존율 96%.
+전향적 3군 연구(n=126 임플란트, 123명, 단일 센터) — 잔존골높이(Residual Bone Height, RBH) ≤5 mm 골절단기 상악동거상술(Osteotome Sinus Floor Elevation, OSFE) 동시 식립에서 무이식(A군) vs Bio-Oss 단독(B군) vs Bio-Oss Collagen + 농축성장인자(CGF, C군) 비교.
 
-(incomplete)
+전체 임플란트 생존율(Implant Survival Rate, ISR) 96%; C군(Bio-Oss Collagen + CGF)이 최대 골증가·최저 골흡수, VAS 통증 유의하게 낮음(vs B군, p<0.001); 이식량(D)이 여러 시점에서 ISR 독립 예측인자.
 
-(incomplete)
+생존율은 군 간 비슷(A 95.6%, B 97.6%, C 95%); 병용의 이점은 방사선 지표와 통증(vs Bio-Oss 단독)에 한정되며 무작위 비교가 아님.
 
 ## 1. Document Information
 - **Journal**: BMC Oral Health 2024;24:1515
