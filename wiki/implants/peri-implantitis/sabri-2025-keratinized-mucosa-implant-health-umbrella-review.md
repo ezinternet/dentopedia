@@ -19,7 +19,7 @@ Umbrella systematic review + quantitative meta-meta-analysis of 10 SRs (2012–2
 
 KM width <2 mm was significantly associated with worse mucosal recession (eOR 4.05), gingival inflammation (eOR 3.131), plaque scores (eOR 5.34), and marginal bone loss (eOR 1.852), while BOP, pocket depth, and implant survival showed no significant association.
 
-Follow-up duration did not moderate outcomes, suggesting KM-related risk is persistent rather than time-dependent; the highest-tier evidence confirms inadequate KM as a clinically meaningful risk factor for peri-implant soft- and hard-tissue outcomes.
+Follow-up duration did not moderate outcomes; inadequate KM was associated with those soft- and hard-tissue outcomes, while evidence on BOP, pocket depth, survival and disease prevalence was insufficient or showed no significant association.
 
 ## 세줄요약
 
@@ -27,7 +27,7 @@ Follow-up duration did not moderate outcomes, suggesting KM-related risk is pers
 
 KM <2 mm는 치은 퇴축(eOR 4.05)·치은지수(eOR 3.131)·수정 치태지수(eOR 5.34)·변연골소실(eOR 1.852)과 유의하게 연관됐으며, 탐침 시 출혈(BOP)·탐침 깊이·임플란트 생존율은 유의한 연관 없음.
 
-추적 기간이 유의한 결과 조절 변수가 아니었으므로 KM 부족 관련 위험은 시간 의존적이 아니라 지속적이며, 임플란트 주위 연·경조직 모두에 임상적으로 의미있는 위험인자임이 최고 수준 근거로 확인됨.
+추적 기간이 유의한 결과 조절 변수가 아니었으므로 KM 부족 관련 위험은 시간 의존적이 아니라 지속적이며, 위 연·경조직 지표와는 연관되었으나 BOP·탐침깊이·생존율·질환 유병률은 근거 부족 또는 유의한 연관 없음.
 
 ## Summary
 
@@ -37,11 +37,11 @@ This umbrella systematic review and quantitative meta-meta-analysis synthesises 
 
 ## Key Contributions
 
-- Provides the highest-level evidence synthesis (umbrella review + meta-meta-analysis) on peri-implant KM significance, pooling 10 SRs spanning 2012–2023.
+- Provides an umbrella-level evidence synthesis (umbrella review + meta-meta-analysis) on peri-implant KM significance, pooling 10 SRs spanning 2012–2023.
 - Quantifies effect sizes using Hedges' g converted to eOR, enabling direct clinical interpretation across heterogeneous SRs.
 - Identifies four outcomes significantly worsened by KM < 2 mm: mucosal recession, Gingival Index/mGI, modified Plaque Index, and marginal bone loss.
 - Establishes that BOP, pocket depth, survival, and disease prevalence lack sufficient evidence for a KM-linked association.
-- Demonstrates that follow-up time is not a significant moderator, suggesting KM-related risk is persistent rather than time-dependent.
+- Demonstrates that follow-up time is not a significant moderator.
 - Evidence mapping component visualizes consistency and heterogeneity across prior SRs for rapid synthesis appraisal.
 
 ## Methodology
