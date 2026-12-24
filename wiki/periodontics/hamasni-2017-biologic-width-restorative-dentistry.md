@@ -22,7 +22,7 @@ Cross-sectional clinical study (42 healthy adults, 126 teeth, 504 sites) measuri
 
 Mean clinical biologic width was 1.13 mm (significantly less than Gargiulo's histologic 2.04 mm, p<0.05) and mean sulcus depth was 1.96 mm (significantly greater than 0.69 mm, p<0.05).
 
-The Gargiulo histologic standard substantially overestimates clinical biologic width; site-specific bone-sounding should be used when planning restoration margins rather than applying a fixed 2 mm rule — though this pilot study is limited to a single center in Lebanon with a young healthy population.
+The Gargiulo histologic standard overestimates clinical biologic width; site-specific bone-sounding should be used when planning restoration margins rather than applying a fixed 2 mm rule — though this pilot study is limited to a single center in Lebanon with a young healthy population.
 
 ## 세줄요약
 
