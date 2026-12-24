@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Retrospective RFA study (n=90 implants, 72 patients) showing wider diameter (5 mm > 4 mm) and mandibular placement yield significantly higher ISQ, while implant length (10–13 mm) does not significantly affect stability.
+Retrospective RFA study (90 Osstem US II plus implants, 72 patients, 6 subgroups) measuring ISQ at placement (T1) and before impression taking (T2) to assess diameter, length, and position effects.
 
-(incomplete)
+Wider diameter (ø5 mm vs ø4 mm) significantly increased ISQ at both time points (surgery: 79.26 vs 74.33; impression: 82.33 vs 77.43, P<.05); mandibular sites showed ~5 ISQ units higher than maxillary sites; implant length (10–13 mm) had no significant effect.
 
-(incomplete)
+Most implants showed ISQ ≥65 at placement, and impressions were taken after about 8 weeks in the mandible and 12 weeks in the maxilla; diameter and jaw, not length (10–13 mm), were associated with ISQ.
 
 ## 세줄요약
 
-후향적 RFA 연구(90개 임플란트, 72명): 직경 5 mm가 4 mm보다 ISQ 유의하게 높고, 하악이 상악보다 ISQ 유의하게 높으나, 길이(10–13 mm)는 ISQ에 유의한 영향 없음.
+후향적 RFA 연구(Osstem US II plus 임플란트 90개, 환자 72명, 6군): 식립 시(T1)와 인상채득 전(T2) 임플란트 안정성 지수 (Implant Stability Quotient, ISQ) 측정으로 직경·길이·위치의 영향을 분석.
 
-(incomplete)
+직경 5 mm가 4 mm보다 유의하게 높은 ISQ(식립 시 79.26 vs 74.33; 인상 시 82.33 vs 77.43, P<.05); 하악이 상악보다 ISQ 약 5단위 높음(P<.05); 길이 10–13 mm 범위에서는 유의한 차이 없음.
 
-(incomplete)
+대부분의 임플란트가 식립 시 ISQ 65 이상이었고 인상채득은 하악 평균 8주·상악 평균 12주에 시행; 10–13 mm 범위에서는 길이보다 직경과 악궁 위치가 주요 ISQ 결정인자임을 확인.
 
 ## 1. Document Information
 
