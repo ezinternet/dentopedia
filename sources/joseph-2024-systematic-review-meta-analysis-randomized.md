@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA of 44 RCTs (search 1995–2023): in periodontitis patients with concurrent systemic conditions (diabetes, CVD, RA, pregnancy, etc.), NSPT vs untreated/SGS/OHI controls gave 0.55 mm lower mean PD at 3 months (95%CI −0.69 to −0.41, low/some-concern bias studies), plus reduced CAL and %BOP and increased %PD≤3 mm.
+SR+MA (44 RCTs, 1995–2023) examining NSPT monotherapy vs untreated/supragingival-scaling/OHI controls in periodontitis patients who also had a concurrent systemic condition (diabetes, CVD, RA, CKD, pregnancy, COPD, etc.).
 
-(incomplete)
+NSPT gave 0.55 mm lower mean PD at 3 months (95% CI −0.69 to −0.41, low/some-concern-bias studies) plus reduced CAL, %BOP, and increased %PD ≤3 mm vs controls.
 
-(incomplete)
+NSPT is effective for managing periodontitis even in comorbid populations, which may support routine delivery regardless of systemic status [inference].
 
 ## 세줄요약
 
-RCT 44편 SR+MA(1995–2023 검색): 전신질환(당뇨·심혈관·류마티스·임신 등) 동반 치주염 환자에서 비외과적 치주치료(NSPT)가 무치료/치은연상치석제거/구강위생교육 대조군 대비 3개월째 평균 탐침깊이(PD)를 0.55 mm 더 감소(95%CI −0.69~−0.41)시켰고 CAL·%BOP 감소 및 %PD≤3 mm 증가도 확인 — 전신질환자에서도 NSPT가 효과적임을 입증.
+RCT 44편 SR+MA(1995–2023): 전신질환(당뇨·심혈관·류마티스·만성콩팥병·임신·COPD 등) 동반 치주염 환자에서 NSPT 단독요법 대 무치료/치은연상치석제거/구강위생교육 대조군을 비교.
 
-(incomplete)
+3개월째 평균 탐침깊이(PD) 0.55 mm 추가 감소(95% CI −0.69~−0.41, 낮음/일부우려 비뚤림 연구), CAL·%BOP 감소 및 %PD≤3 mm 증가도 유의.
 
-(incomplete)
+전신질환 동반 환자에서도 NSPT는 치주염 관리에 효과적이며, 일상적 시행을 뒷받침할 수 있음 [추론].
 
 ## 1. Document Information
 
@@ -61,7 +61,7 @@ RCT 44편 SR+MA(1995–2023 검색): 전신질환(당뇨·심혈관·류마티�
 - Trial mix: mostly single-centre (all but 4); follow-up 3 m (25 trials), 6 m (20), 12 m (2), 24 m (1); multinational (Brazil, China, India, Iran, USA, etc.).
 - **Primary outcome (low/some-concern bias studies)**: NSPT group had **0.55 mm lower mean PD at 3 months vs control (95% CI −0.69 to −0.41)**.
 - Across outcomes vs untreated controls, NSPT **reduced mean PD, mean CAL, and %BOP, and increased %PD≤3 mm**.
-- Conclusion: NSPT is an effective procedure for managing periodontitis even in patients with concurrent systemic conditions, supporting its inclusion in care/reimbursement for comorbid populations.
+- Conclusion: NSPT is an effective procedure for managing periodontitis even in patients with concurrent systemic conditions, which may support its inclusion in care for comorbid populations [inference].
 
 ## 5. Limitations and Future Work
 
