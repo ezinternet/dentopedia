@@ -15,65 +15,57 @@ Short implant marginal bone behavior and crown-to-implant (C:I) ratio effects ar
 
 ## Three-line Summary
 
-Retrospective radiographic analysis of 40 single short implants (<10 mm) at Yonsei University found marginal bone loss comparable to standard implants at 1 year, with crown-to-implant ratio showing no statistically significant effect on bone loss.
+Retrospective single-operator study (Korea, Gangnam Severance Hospital) comparing 1-year marginal bone change around 40 single short implants (8.5 mm) with 40 single implants of 10 mm or longer (Inplant, Warantec; sandblasted and acid-etched surface), with crown-to-implant ratio also assessed.
 
-(incomplete)
+Mean marginal bone loss was 0.04 ± 0.4 mm for short implants versus −0.15 ± 0.55 mm (apposition) for standard implants, a statistically significant difference (p=0.02) although both stayed below 1 mm; the crown-to-implant ratio was higher for short implants (1.29 vs 0.98, p=0.04) but showed no effect on bone loss.
 
-(incomplete)
+Small retrospective 1-year data: the authors judge the short-implant loss clinically acceptable, not equal to that of standard implants.
 
 ## 세줄요약
 
-연세대학교 단일 단근 임플란트 40개의 후향적 방사선 분석 결과, 1년 추적 시 변연골 소실이 표준 임플란트와 유사하였으며, 치관-임플란트 비율(C:I ratio)은 골 소실에 유의한 영향을 미치지 않았다.
+후향 연구(강남세브란스, 술자 1명): 단일 수복 단(短)임플란트(8.5 mm) 40개와 10 mm 이상 40개(Inplant, Warantec; 샌드블라스트·산부식 표면)의 1년 변연골 변화를 비교하고 치관-임플란트 비율(Crown-to-Implant ratio, C:I)도 분석.
 
-(incomplete)
+평균 변연골 소실은 단임플란트 0.04 ± 0.4 mm, 표준 임플란트 −0.15 ± 0.55 mm(골침착)로 통계적으로 유의한 차이(p=0.02)가 있었으나 둘 다 1 mm 미만; C:I는 단임플란트가 높았지만(1.29 vs 0.98, p=0.04) 골소실에는 영향이 없었음.
 
-(incomplete)
+소규모 1년 후향 자료; 저자들은 단임플란트의 골소실이 임상적으로 허용 범위라고 보았을 뿐 표준 임플란트와 같다고 한 것은 아님.
 
 ## 1. Document Information
 
 - **Journal**: Implantology (Korean journal), Vol. 13, No. 3, 2009
-- **Institution**: Department of Prosthodontics, Kangnam Severance Hospital, College of Dentistry, Yonsei University, Seoul, Korea
+- **Institution**: Department of Prosthodontics, Gangnam Severance Hospital, College of Dentistry, Yonsei University, Seoul, Korea
 - **Study type**: Retrospective clinical study
-- **Sample**: 40 single short implant cases drawn from 389 short implant cases installed at Yongdong Severance Dental Hospital from 2003
-- **Implant system**: Brånemark system (machined surface, hexed/headed, short fixtures ≤10 mm)
-- **Follow-up**: 1 year post-loading
-- **Software**: UTHSCSA ImageTool for marginal bone measurement; SAS for Windows v8 for statistics
+- **Sample**: 80 single implants (40 of 8.5 mm, 40 of 10 mm or longer), placed March 2003 to August 2007
+- **Implant system**: Inplant (Warantec, Seoul), internal connection, sandblasted and acid-etched surface
+- **Follow-up**: at least 1 year
+- **Software**: UTHSCSA ImageTool for marginal bone measurement; SAS for statistics
 
 ## 2. Key Contributions
 
-1. One of the earlier Korean-language retrospective studies specifically comparing marginal bone level (MBL) changes between short (<10 mm) and standard (≥10 mm) single implants at 1 year.
-2. Evaluated crown-to-implant (C:I) ratio effects on marginal bone loss — a clinically relevant parameter when short implants produce inherently high C:I ratios.
-3. Provides reference data for the Brånemark machined-surface short implant, an older implant design, offering historical context for modern roughened-surface short implant literature.
+1. Compared marginal bone change between short and standard single implants.
+2. Evaluated the crown-to-implant (C:I) ratio in single crowns, avoiding a splinting effect.
 
 ## 3. Methodology and Architecture
 
-- **Patient selection**: 40 single short implant cases selected from 389 short implant cases; compared against standard implant controls.
-- **Measurement**: Marginal bone loss measured on periapical radiographs using UTHSCSA ImageTool calibrated to 0.1 mm increments; measured mesial and distal to the implant.
-- **C:I ratio measurement**: Crown length (from occlusal surface to bone crest) divided by implant length (intrabony portion); grouped into C:I ≤1 vs. C:I >1 sub-groups.
-- **Statistics**: SAS for Windows v8; group comparisons with significance threshold p<0.05.
+- **Patient selection**: single-crown cases opposing natural teeth; one operator for surgery and prosthetics.
+- **Measurement**: periapical radiographs from prosthesis delivery, mesial and distal, UTHSCSA ImageTool.
+- **Statistics**: t-test and one-way ANOVA; significance at 0.05.
 - **Positive values** = bone loss; negative values = bone apposition.
 
 ## 4. Key Results and Benchmarks
 
 | Parameter | Short implant | Standard implant | p-value |
 |---|---|---|---|
-| Marginal bone loss (mm) | mean (SD reported) | mean (SD reported) | NS |
-| Crown-to-implant ratio | mean (SD) | mean (SD) | — |
+| Marginal bone change (mm) | 0.04 ± 0.4 | −0.15 ± 0.55 | 0.02 |
+| Crown-to-implant ratio | 1.29 ± 0.30 | 0.98 ± 0.22 | 0.04 |
 
-- **Marginal bone loss**: Short implants showed marginal bone loss values not statistically different from standard implants at 1-year follow-up (p > 0.05).
-- **C:I ratio subgroup analysis**: Neither the C:I ≤1 group nor C:I >1 group showed statistically significant differences in marginal bone loss within short implants, nor compared to standard implants.
-- **Bone apposition**: Some cases showed bone apposition (negative values), seen in both groups.
-- **Splinting effect**: Authors note that short implants in this series were single-unit restorations, so splinting effects could not be evaluated.
+- **Marginal bone loss**: significantly different between groups, both below 1 mm.
+- **C:I ratio**: no effect on marginal bone loss (≤1 vs >1).
 
 ## 5. Limitations and Future Work
 
-- **Short follow-up (1 year)**: Marginal bone remodeling continues beyond year 1; long-term data needed.
-- **Small sample**: 40 short implant cases; limited statistical power for subgroup analyses.
-- **Machined surface**: Brånemark machined-surface fixtures used — lower BIC than modern roughened surfaces, limiting generalizability to contemporary implants.
-- **Retrospective design**: Selection bias possible; no randomization.
-- **Radiographic measurement only**: No clinical parameters (probing depth, bleeding on probing) reported.
-- **No functional loading data**: Occlusal force, parafunctional habits not controlled.
-- Authors recommend longer follow-up and larger prospective studies.
+- Retrospective, small sample, short follow-up.
+- Radiographic outcome only; no clinical parameters.
+- The methods list radiographs at 3 and 9 months while results are reported as 1 year [inference: a reporting inconsistency].
 
 ## 6. Related Work
 
