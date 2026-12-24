@@ -23,7 +23,7 @@ relations:
 > - 콜라겐 플러그: 치조정 높이는 보존하지만 폭은 보존하지 못한다(Nisar 2020, 분할구강 n=30, 폭 차이 비유의). 수직 보존이 충분한 후방 단일 치아 부위에만 적합하다. [확인]
 > - 이종골 + PRF(Kollati 2019, 분할구강 RCT n=25): 6개월 폭 손실 1.47 vs 2.75 mm. 서서히 흡수되는 입자가 측방 소켓 체적을 채워 높이만이 아니라 폭도 함께 보존한다. [확인]
 > - 개방 치유(Friedmann 2020, 18명 20발치와): 리보스 교차결합 콜라겐 막을 일부러 노출한 채 두어도 20/20이 4개월에 추가 증대 없이 식립되었고, 수직 변화는 0.45 mm(비유의)였다. 판막 전진이 필요 없고 각화 점막 위치가 보존된다. [확인]
-> - 콜라겐 이종골(DBBM-C) ± FGG 봉합(Kim 2024, RCT n=50): 후기(84–180일) 체적이 유지되었고, FGG 봉합의 추가 이득은 치조정 1 mm 수평 차원에 국한되었다(−73.67% 감소, p=0.049). [확인]
+> - 콜라겐 이종골(DBBM-C) ± FGG 봉합(Kim 2024, RCT n=50): 후기(84–180일) 3 mm 하방 폭은 FGG 봉합군 +0.72 mm, 대조군 −0.37 mm, 개방치유군 +0.10 mm였다(p=0.026). 1 mm 하방 폭 감소는 FGG 봉합군 −4.96 mm, 대조군 −9.19 mm(p=0.049). DBBM-C 개방치유 단독의 우위는 확인되지 않았다. [확인]
 > - GBR vs 소켓 실(MacBeth 2022, RCT n=42): 둘 다 수직 높이를 보존했지만 소켓 면적은 GBR이 −4%로 대조군 −13%보다 우수했다. 수평 폭 손실(약 2.2 mm)은 어느 술식도 완화하지 못했다. 소켓 실의 콜라겐 매트릭스는 43%가 부분 분해되었다. [확인]
 > - 3차원 확인: ARP가 치조정 1 mm 수평 폭 손실을 2.03 → 0.86 mm로, 체적 손실을 106.41 → 62.66 mm³로 약 절반으로 줄였다(De Angelis 2022, n=45, 후향). 자연 치유군에서는 무판막이 판막 거상보다 폭을 더 보존했다. [확인]
 > - 잔존 손실: 콜라겐 이종골 ARP 뒤에도 체적이 상악 소구치 약 3%에서 상악 대구치 약 18%까지 줄었고, 80개 중 78개가 추가 증대 없이 식립되었다(Hartmann 2026). 뿌리 체적을 기준으로 삼아 성공을 과대평가할 수 있다. [확인]
@@ -93,17 +93,17 @@ Non-contained sockets received a bone substitute (calcium sulfate or bovine xeno
 
 **Relevance to this overview's thesis**: RCLC open healing is a technique variant, not a new dimensional claim — its measured height/width preservation (0.45 mm vertical change, ~10% area change) sits within the same range as other ARP protocols in Axis 3, and 100% of sites were implant-placeable without augmentation at 4 months, comparable to Hartmann et al. 2026's 78/80 (98%) rate. The distinguishing benefit is procedural: no coronal flap advancement (simpler surgery), and keratinized mucosa is preserved at its original position rather than displaced apically (~4 mm displacement is typical with coronal advancement) — an advantage not captured by the dimensional-preservation metrics that dominate Axis 3. This reframes "membrane exposure" from a complication (as in the general-GBR literature) into an intentional, controlled strategy specific to crosslinked collagen's collagenase resistance.
 
-#### DBBM-C (Collagenated Xenograft) ± FGG Seal: Late-Phase Volume Maintenance (Kim et al. 2024)
+#### DBBM-C (Collagenated Xenograft) ± FGG Seal: Ridge Width (Kim et al. 2024)
 
 Three-arm single-blind RCT (n=50 completed, Seoul National University):
 
-| Group | Volume Δ at 3 mm below crest (84–180 days) | Crestal 1 mm horizontal |
+| Group | Width Δ at 3 mm below crest (84–180 days) | Width Δ at 1 mm (to 84 days) |
 |---|---|---|
-| Spontaneous healing | −2.10% ± 8.37% | reference |
-| DBBM-C (open healing) | +0.72% (maintained) | reference |
-| DBBM-C + FGG seal | maintained | −73.67% ± 32.53% reduction (p=0.049) |
+| Spontaneous healing | −0.37 mm (−2.10%) | −9.19 mm (−73.67%) |
+| DBBM-C (open healing) | +0.10 mm (+0.68%) | −6.73 mm (−62.34%) |
+| DBBM-C + FGG seal | +0.72 mm (+6.05%) | −4.96 mm (−42.75%) |
 
-Late-phase (84–180 day) subperiod analysis favored DBBM-C groups (p=0.026). The FGG seal's additional benefit is localized to the crestal 1 mm horizontal dimension — the zone most clinically critical for esthetic anterior implant positioning. All groups achieved ISQ ≥70 at 180-day implant placement, confirming ARP method does not impair osseointegration.
+Both significant differences (p=0.026 late phase, p=0.049 at 1 mm) are between the FGG-seal group and spontaneous healing; DBBM-C alone was not shown to differ. All groups exceeded ISQ 70 at 180-day implant placement.
 
 Key practical distinction: DBBM-C (collagen-containing mouldable block/syringe form) can be placed without a separate membrane (open healing), simplifying the surgical protocol compared to loose particulate + resorbable membrane.
 
@@ -129,7 +129,7 @@ The only RCT directly comparing **GBR** (Bio-Oss + Bio-Gide membrane, no primary
 
 4. **All sockets remained implant-placeable.** 100% prosthetically driven implant placement with adequate primary stability across all three groups, despite 57–85% dehiscence rates — ARP reduces rather than eliminates the need for secondary augmentation, consistent with Fischer 2022's SR+MA thesis (Axis 5).
 
-**Positioning relative to Kim 2024**: Kim et al. used DBBM-C + FGG seal (a soft-tissue graft over an already-collagen-integrated xenograft block) and showed late-phase volume maintenance with crestal horizontal benefit. MacBeth 2022's SS arm uses a **collagen matrix** (Mucograft Seal, not autogenous FGG) — procedurally simpler but with higher early complication rates. GBR in MacBeth 2022 used loose Bio-Oss + Bio-Gide without primary closure (cross-mattress sutures only), which is a less aggressive version than the full coronal flap advancement in some GBR protocols; its 57% dehiscence rate is high by membrane-GBR standards, likely reflecting this partial-closure approach.
+**Positioning relative to Kim 2024**: Kim et al. used DBBM-C + FGG seal (a soft-tissue graft over an already-collagen-integrated xenograft block) and showed a width benefit over spontaneous healing. MacBeth 2022's SS arm uses a **collagen matrix** (Mucograft Seal, not autogenous FGG) — procedurally simpler but with higher early complication rates. GBR in MacBeth 2022 used loose Bio-Oss + Bio-Gide without primary closure (cross-mattress sutures only), which is a less aggressive version than the full coronal flap advancement in some GBR protocols; its 57% dehiscence rate is high by membrane-GBR standards, likely reflecting this partial-closure approach.
 
 **Note on phenotype selection bias**: MacBeth 2022 enrolled only moderate-to-thick phenotype patients (military adults, predominantly male). This biases toward better outcomes in all groups and toward less horizontal loss than the general population (Tsigarida average buccal thickness < this cohort's 1.04 mm at 5 mm). The horizontal null result may partially reflect this — thin-phenotype patients might show greater inter-group differences.
 
