@@ -25,7 +25,7 @@ Retrospective non-randomized chart review (n=48, 24 ABI vs 24 LIO, SNU Bundang H
 
 Intraosseous lidocaine (LIO) achieved 100% no-supplemental success vs 70.8% for articaine infiltration (P<0.001), with less injection pain (VAS 17.3 vs 32.0), faster onset (91.7% numb at 1 min vs 12.5%), and shorter duration (118.6 vs 231.3 min).
 
-Intraosseous delivery technique — not the anesthetic molecule — drives the dramatic onset and success advantage; shorter duration favors shorter appointments, but the non-randomized design and small sample limit generalizability.
+Drug and delivery route differed together, so the advantage cannot be assigned to the route alone [inference]; shorter duration favors shorter appointments, but the non-randomized design and small sample limit generalizability.
 
 ## 세줄요약
 
@@ -33,7 +33,7 @@ Intraosseous delivery technique — not the anesthetic molecule — drives the d
 
 골내마취(LIO) 추가 마취 없는 성공률 100% vs 협측침윤(ABI) 70.8%(P<0.001); 주사 통증 적음(VAS 17.3 vs 32.0), 발현 빠름(1분 91.7% vs 12.5%), 지속 짧음(118.6 vs 231.3분).
 
-극적인 발현·성공 우위는 마취약제가 아닌 골내 전달 방식이 원인 — 짧은 지속은 단시간 시술에 유리; 비무작위·소표본 설계로 일반화에 한계.
+약제와 전달 방식이 함께 달라 우위를 전달 방식만의 효과라고 할 수 없음 [추론] — 짧은 지속은 단시간 시술에 유리; 비무작위·소표본 설계로 일반화에 한계.
 
 ## Summary
 
@@ -45,7 +45,7 @@ A Korean retrospective comparison (SNU Bundang Hospital, conservative dentistry)
 
 1. First head-to-head ABI vs LIO comparison for single mandibular molar caries (prior work only compared ABI vs lidocaine IANB).
 2. Quantifies a large success-rate gap favoring intraosseous lidocaine (100% vs 70.8%).
-3. Demonstrates that the **delivery technique** (direct intraosseous deposition) — not the anesthetic molecule — drives the fast 1-minute onset.
+3. The LIO group had the faster 1-minute onset; because drug and route differed together, the route alone cannot be credited [inference].
 4. Documents that LIO still produces lower-lip numbness in 83.3% (anesthetic reaches the inferior alveolar/mental nerve even from bone), countering the assumption that intraosseous = no lip numbness.
 
 ## Methodology
