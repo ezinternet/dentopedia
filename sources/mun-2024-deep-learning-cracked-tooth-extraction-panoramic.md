@@ -19,19 +19,19 @@ text_filename: mun-2024-deep-learning-cracked-tooth-extraction-panoramic.txt
 
 ## Three-line Summary
 
-Retrospective single-center AI study: three CNNs (InceptionV3, ResNet50, EfficientNetB0) trained on 418 individual-tooth crops from panoramic radiographs (200 patients, 209 VRF vs 209 normal, 1:1) predicted cracked-tooth (VRF) extraction indication with high sensitivity (90–94%) but low specificity (53–61%), accuracy 72–76%, AUC 0.80–0.82 (ResNet50 best at 0.82).
+Retrospective single-center deep-learning study (200 patients; 418 cropped panoramic tooth images — 209 vertical root fracture [VRF] requiring extraction vs 209 contralateral normal teeth, 1:1; Jan 2019–Apr 2023) training three CNNs (InceptionV3, ResNet50, EfficientNetB0) with ImageNet transfer learning under fivefold cross-validation.
 
-(incomplete)
+All three models behaved as high-sensitivity, low-specificity screeners: sensitivity 90.43–94.26%, specificity 52.63–60.77%, accuracy 72.01–75.84%, AUC 0.80–0.82; ResNet50 was best (AUC 0.82, accuracy 75.84%, F1 79.00).
 
-(incomplete)
+The high-sensitivity/low-specificity pattern suits triage to justify CBCT rather than standalone diagnosis; the main limitations are single-center data, small sample, and the inherent depth-information loss of 2D panoramic imaging for a 3D fracture.
 
 ## 세줄요약
 
-단일기관 후향 AI 연구: 파노라마에서 개별 치아 절편 418개(환자 200명, 수직치근파절 VRF 209 vs 정상 209, 1:1)로 CNN 3종(InceptionV3·ResNet50·EfficientNetB0)을 학습시켜 균열치 발치 적응증을 예측 — 민감도는 높으나(90~94%) 특이도는 낮고(53~61%), 정확도 72~76%, AUC 0.80~0.82(ResNet50가 0.82로 최고).
+단일기관 후향 딥러닝 연구: 파노라마에서 잘라낸 개별 치아 영상 418개(환자 200명; 발치가 필요한 수직치근파절(Vertical Root Fracture, VRF) 209개 vs 정상 209개, 1:1 균형)로 CNN 3종(InceptionV3·ResNet50·EfficientNetB0, ImageNet 전이 학습) 훈련.
 
-(incomplete)
+균열치 발치 적응증 예측: 민감도 90–94%이나 특이도 53–61%로 낮음(정확도 72–76%, F1 76–79, 곡선하면적(AUC) 0.80–0.82; ResNet50가 0.82로 최고; 5겹 교차검증).
 
-(incomplete)
+높은 민감도·낮은 특이도 패턴 → VRF 선별 도구로 유용하나 위양성 많아 단독 진단 부적합 — Cone-Beam Computed Tomography(CBCT) 시행 정당화를 위한 트리아지 보조로 포지셔닝.
 
 ## 1. Document Information
 
