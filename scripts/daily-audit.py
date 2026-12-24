@@ -98,6 +98,8 @@ One content-lint signal (non-blocking, deterministic):
                                (D) legacy frontmatter key confidence: (renamed to
                                evidence_level: 2026-07-15) — invisible to every other
                                audit because consumers read both keys.
+                               (E) leftover '(incomplete)' lines in 세줄요약 (added
+                               2026-12-24; section exists, so (A) passes).
                                No LLM — the deterministic 80% of an ingest-verification gate.
 
 One retraction signal (non-blocking):
