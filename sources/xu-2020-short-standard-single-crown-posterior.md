@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA of 5 RCTs finding short implants (≤6 mm) supporting single crowns in the posterior region have survival comparable to standard implants short-term but significantly poorer long-term (RR 0.94), with no MBL difference.
+SR+MA (PRISMA/PROSPERO, 5 RCTs, short ≤6 mm vs standard >6 mm single crowns in the posterior region, searched to August 2019): short implants matched standard implants for short-term survival (RR 0.99, 95% CI 0.97–1.02, p=0.72) but showed significantly lower long-term survival (RR 0.94, 95% CI 0.90–0.99, p=0.01).
 
-(incomplete)
+Marginal bone loss did not differ between short and standard implants despite the higher crown-to-implant ratio of short implants (MD 0.00, 95% CI −0.10 to 0.11, p=0.94).
 
-(incomplete)
+The authors advise using non-splinted crowns on short implants with caution in the posterior region because long-term survival was lower.
 
 ## 세줄요약
 
-무작위대조시험(RCT) 5편 체계적 고찰·메타분석.
+SR+MA(PRISMA/PROSPERO, 5 RCT, short ≤6 mm vs standard >6 mm, 구치부 단일 크라운, 검색 2019년 8월): 단기 생존율은 차이 없었으나(RR 0.99, p=0.72) 장기 생존율은 short가 유의하게 낮았다(RR 0.94, 95% CI 0.90–0.99, p=0.01).
 
-구치부 단일 크라운(single crown)을 지지하는 짧은 임플란트(≤6mm)는 단기 생존은 표준 임플란트와 같았으나 장기 추적에서 생존이 유의하게 낮았고(RR 0.94, p=.01) 변연골소실(MBL) 차이는 없었다 — 비스플린트 short 단일 크라운은 신중히.
+높은 크라운-임플란트 비율(Crown-to-Implant ratio)에도 불구하고 변연골소실(MBL)은 두 군 간 차이 없었다(MD 0.00, p=0.94).
 
-(incomplete)
+저자들은 장기 생존율이 낮으므로 구치부 short implant의 비연결 단일 크라운은 신중히 사용하라고 권고.
 
 ## 1. Document Information
 - Journal: The Journal of Prosthetic Dentistry, Volume 124, Issue 5, P530-538, November 2020
