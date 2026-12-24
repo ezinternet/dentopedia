@@ -28,7 +28,7 @@ Dual-part paper — narrative evidence synthesis plus SR of 11 studies (2000–2
 
 Local irrigation/debridement is the evidence-based first-line treatment for mild/moderate pericoronitis, with antibiotics reserved for spread of infection or systemic involvement, yet ~75% of surveyed dentists prescribe antibiotics, ranking pericoronitis in the top 1–4 diagnoses for inappropriate antibiotic use.
 
-The evidence-practice gap is driven by diagnostic uncertainty (47.3%), time pressure (30%), and treatment-delay decisions (72.5%); aPDT is an emerging adjunct though evidence is still early-stage.
+In one cited survey, reasons for prescribing included diagnostic uncertainty (47.3%) and time pressure (30%), and delayed treatment accounted for 72.5% of prescribing; aPDT is an emerging adjunct though evidence is still early-stage.
 
 ## 세줄요약
 
@@ -36,7 +36,7 @@ The evidence-practice gap is driven by diagnostic uncertainty (47.3%), time pres
 
 그러나 설문 연구에서 치과의사 약 75%, 환자 코호트에서 50% 이상이 항생제를 투여 — 치과 항생제 과처방의 1~4위 진단으로 반복 등장.
 
-과처방 원인: 진단 불확실성(47.3%)·시간 압박(30%)·치료 지연 결정(72.5%); 항균 광역학치료(aPDT)는 저항성 없는 보조요법으로 가능성 있으나 초기 근거 수준.
+인용된 설문 1편의 처방 이유: 진단 불확실성(47.3%)·시간 압박(30%), 처방의 72.5%는 치료 지연 상황; 항균 광역학치료(aPDT)는 저항성 없는 보조요법으로 가능성 있으나 초기 근거 수준.
 
 ## Summary
 
