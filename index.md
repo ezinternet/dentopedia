@@ -97,7 +97,7 @@ tags: []
 - [[implants/mortazavi-2021-bone-loss-tissue-bone-level-implants]] — Systematic review (38 studies): BL vs TL implant MBL 비교; platform-switching·Morse taper·SLActive가 MBL 감소 핵심; 1년 내 MBL이 전체의 대부분 차지
 - [[implants/survival/moy-2005-dental-implant-failure-rates-risk]] — 코호트(4,680개, 21년): 당뇨 RR 2.75·두경부방사선 RR 2.73·흡연 RR 1.56 유의; 고혈압·심질환·스테로이드 무관; 하악 전치부 최저 실패율(2.89%)
 - [[implants/soft-tissue/thoma-2018-soft-tissue-augmentation-periimplant-health]] — SR+MA: FGG/CTG increases keratinized tissue 3-4mm; KT <2mm → higher plaque, bleeding, MBL; ≥2mm threshold for peri-implant health
-- [[implants/soft-tissue/prpic-2026-emergence-angle-profile-implant-restorations-scoping]] — Prpic 2026 · sr · emergence angle <30°는 변연골흡수 감소에 유리할 수 있으나 근거 불확실, concave profile은 일관되게 연조직 안정과 연관(17편 스코핑)
+- [[implants/soft-tissue/prpic-2026-emergence-angle-profile-implant-restorations-scoping]] — Prpic 2026 · sr · emergence angle <30°는 변연골흡수 감소에 유리할 수 있으나 근거 불확실, concave profile은 포함 연구에서 연조직 안정과 연관(17편 스코핑)
 - [[implants/soft-tissue/strauss-2024-wide-emergence-angle-marginal-bone-loss-junctional-epithelium]] — Strauss 2024 · animal · 개 모델: 보철 emergence angle 넓을수록 MBL↑(80°군 4배)·≥60°는 접합상피 손상, <40° 권고
 - [[implants/soft-tissue/misch-2025-abutment-height-emergence-angle-peri-implant-bone-loss]] — Misch 2025 · retrospective · 골수준 임플란트 192개: REA ≥30°는 지대주 <2mm일 때만 MBL·주위염(~4배) 위험, 지대주 1mm당 MBL odds 37%↓
 - [[implants/soft-tissue/tiskratok-2026-tooth-colored-abutment-peri-implant-soft-tissue-sr]] — SR 136편: 치색 어버트먼트(ZrO₂/PEEK) vs Ti 연조직 반응 — ZrO₂ 세포 부착·생존율 향상·염증·바이오필름 Ti보다 낮음; PEEK는 소수성으로 세포 부착 제한(표면개질 필요)
@@ -2635,14 +2635,14 @@ tags: []
 - [[oral-medicine/immune-mediated/morais-2024-pemphigus-vulgaris-mucous-membrane-pemphigoid-oral-sr]] — Morais 2024 · sr · 자가면역 수포성질환 PV vs MMP(32편): 구강 주병소, PV→협점막·MMP→치은; DIF IgG+ 100%; PV 전신스테로이드·MMP 국소 (DOI 10.1016/j.jormas.2024.101960)
 - [[oral-medicine/salivary-chemosensory/poudel-2026-xerostomia-dental-treatment-outcomes-sr]] — Poudel 2026 · sr · 구강건조증(Sjögren 포함)이 수복물 실패 ~2.6–2.9배(재발우식); 임플란트 생존 >90%(방사선성은 낮음); 16편/1227명 (DOI 10.1186/s12903-026-07815-8)
 - [[oral-medicine/salivary-chemosensory/tsuchiya-2023-covid-19-oral-sequelae-gustatory-saliva]] — Tsuchiya 2023 · narrative-review · 코로나19 완치 후 미각장애 1–45%·침분비저하 2–40% 지속(3주–12개월), 두 증상 상관관계; ACE2/TRPV1 수용체·아연결핍 공통기전 (DOI 10.1159/000531373)
-- [[oral-medicine/salivary-chemosensory/sijan-gobeljic-2020-sjogren-chemosensory-oral-disorders-cross-sectional]] — Šijan Gobeljić 2020 · cross-sectional · 쇼그렌증후군 58명 vs 대조군 55명: 미각이상 dysgeusia 52.6%·설작열감 45.6%·무후각 OR 5.2, 침분비량과의 상관은 약함(별개 염증기전 시사) (DOI 10.1186/s12903-020-01169-5)
+- [[oral-medicine/salivary-chemosensory/sijan-gobeljic-2020-sjogren-chemosensory-oral-disorders-cross-sectional]] — Šijan Gobeljić 2020 · cross-sectional · 쇼그렌증후군 58명 vs 대조군 55명: 미각이상 dysgeusia 52.6%·설작열감 45.6%·무후각 OR 5.2, OHIP-14 악화 동반 (DOI 10.1186/s12903-020-01169-5)
 - [[oral-medicine/salivary-chemosensory/kohli-2023-medication-induced-xerostomia-orofacial-pain]] — 약물 유발 구강건조증-구강안면통증 SR(7편, n=1,029): 양의 연관성 보고(구강건조 점수 7.14 vs 5.04, p<0.001), 타액유량-약물 사용 연관성은 없음, RCT 1편뿐이라 근거 수준 낮음
 - [[oral-medicine/salivary-chemosensory/prado-mel-2022-anticholinergic-activity-xerostomia-xerophthalmia-elderly]] — 65세 이상 항콜린 약물 사용·부담과 구강건조증 SR(10편): 4편에서 사용-구강건조증 유의 연관, 구강건조증 유병률 10.6–59.2%, 안구건조증(5.1–34%)은 근거 부족, 유일한 RCT는 4주 후 침 분비 변화 없음
 - [[oral-medicine/salivary-chemosensory/morelli-2023-radiation-dose-taste-alteration-hnscc]] — Morelli 2023 · prospective · 두경부암 IMRT 환자 31명: 급성 미각이상이 미뢰 선량이 아닌 악하선·이하선 선량과 유의상관(각 p=0.05) — 타액선 손상 매개 기전 시사 (DOI 10.1007/s11547-023-01707-5)
 - [[oral-medicine/salivary-chemosensory/kodama-2020-zinc-deficiency-guidelines-taste-disorders]] — Kodama 2020 · consensus · 일본 아연결핍 진단·치료 가이드라인: 혈청아연 <60μg/dL 결핍 기준, 미각장애 폴라프레진크 150mg/일로 50–82% 호전(효과발현 최소 3개월, 4주 13.6%→24주 58.8%) (DOI 10.3390/ijms21082941)
 - [[oral-medicine/salivary-chemosensory/ramirez-martinez-acitores-2020-antihypertensive-xerostomia-salivary-flow-sr]] — Ramírez Martínez-Acitores 2020 · sr · 항고혈압제 13편(RCT 5·환자대조군 8) 종합: 미각/침분비저하 증가라는 확증적 근거 부족(캅토프릴은 오히려 이하선 분비 증가 보고), 약물군별 특정 불가 (DOI 10.3390/ijerph17072478)
 - [[oral-medicine/opmd/sapkota-2024-oral-leukoplakia-recurrence-malignant]] — SR+MA(80편, n=7,614): 구강백반증(OL) 수술 후 재발률 22%; 레이저 절제+증산 병용 최저; 재발 OL은 악성전환 위험 7.39배 (J Dent Res 2024)
-- [[oral-medicine/opmd/pimenta-barros-2025-leukoplakia-malignant-transformation-sr-ma]] — SR+MA(55편, n=41,231): 구강백반증 악성전환률 pooled 6.64%(95% CI 5.21–8.21); 비균질형(NHOL) RR 4.23·이형성 RR 2.75·측설부 12.71%; 흡연 RR 1.64; 시간 안정적(p=0.75) — OL 악성전환 추정의 최대 SR+MA (2025)
+- [[oral-medicine/opmd/pimenta-barros-2025-leukoplakia-malignant-transformation-sr-ma]] — SR+MA(55편, n=41,231): 구강백반증 악성전환률 pooled 6.64%(95% CI 5.21–8.21); 비균질형(NHOL) RR 4.23·이형성 RR 2.75·측설부 12.71%; 흡연 RR 1.64; 시간 안정적(p=0.75) — OL 악성전환 추정의 대규모 SR+MA (2025)
 - [[oral-medicine/opmd/warnakulasuriya-2020-opmd-comprehensive-review]] — OPMD 전반 포괄 고찰 — 분류, 위험인자, 악성전환율, 관리 전략.
 - [[oral-medicine/opmd/warnakulasuriya-2021-opmd-consensus-nomenclature-who]] — WHO 구강암 협력센터 OPMD 명칭·분류 국제 합의 — 잠재적 악성 장애 표준화.
 - [[oral-medicine/opmd/lorini-2021-opmd-overview-risk-factors-therapies]] — OPMD 위험인자부터 치료까지 개요 — 각 병소별 악성전환 위험도 및 치료 옵션 비교.
@@ -2708,7 +2708,7 @@ tags: []
 - [[oral-medicine/normal-variants/baklouti-2023-whitish-patches-buccal-mucosa-dermoscopy]] — Baklouti 2023 · case-report: 스테로이드 무반응 구강편평태선 오진 사례를 더모스코피(Wickham striae 없음)로 교순증(morsicatio labiorum)으로 재진단 (DOI 10.1002/ccr3.6946)
 
 ## 구강안면통증·통증 신경기전 (Orofacial Pain — Nociception Mechanisms)
-- [[orofacial-pain/price-2009-chloride-regulation-pain-pathway]] — Narrative review: NKCC1/KCC2 음이온 수송체가 GABA-A·glycine 억제를 좌우; 탈억제(disinhibition)성 통각과민·이질통 기전 — topical clonazepam 근거 (2009)
+- [[orofacial-pain/price-2009-chloride-regulation-pain-pathway]] — Narrative review: NKCC1/KCC2 음이온 수송체가 GABA-A·glycine 억제를 좌우; 탈억제(disinhibition)성 통각과민·이질통 기전 (2009)
 - [[orofacial-pain/wilke-2020-chloride-underrated-ion-nociceptors]] — Narrative review: 말초 DRG nociceptor의 높은 세포내 Cl⁻ → Cl⁻ 통로 활성화가 흥분성으로 작용; anoctamin-1 등 통로 repertoire (2020)
 - [[orofacial-pain/pathirathna-2005-t-type-calcium-gaba-neurosteroids]] — Animal(rat) in vivo+in vitro: 5α-환원 신경스테로이드 말초진통은 주로 T-type Ca²⁺ 차단; GABA-A는 증폭 역할 — 폐경 BMS 신경스테로이드 가설 접점 (2005)
 - [[orofacial-pain/kim-2024-trigeminal-sensory-system-orofacial-pain]] — Kim 2024 · narrative-review (Int J Mol Sci): 삼차신경 감각계(삼차신경절 TG·중뇌핵 Me5·주감각핵 Pr5·척수핵 Sp5·부삼차핵 Pa5) 해부·시냅스전달 통합 리뷰 + 4대 구강안면통증(신경병증성통증·삼차신경통·두통·구강작열감증후군 BMS)의 공통 중추감작 기전(Sp5C→Sp5O NMDA/mGluR 의존 LTP, wind-up) — 위키의 개별 이온통로 페이지들을 계통 수준으로 묶는 앵커 (DOI 10.3390/ijms252011306)
@@ -3754,7 +3754,7 @@ tags: []
 
 - [[overviews/canal-shaping-glidepath-niti-fatigue-overview]] — Synthesis 2026-05-29 (갱신 2026-12-13): shaping 17편 종합 — (1) glide path 수동 K-file > rotary transportation, rotary끼리 동등, 단 모든 kinematics가 세균 압출; (2) 본 성형 low-taper TruNatomy 곡관 보존 우위, PTG는 transportation·fatigue 하한; (3) autoclave는 heat-treated NiTi fatigue 비악화·일부 강화 → 재사용은 사용횟수·곡률 기준; (4) 임상 파절률 5편: 통합 2.27%, 회전 vs 왕복 무차이, 대구치·근첨 1/3 집중; (5) Plotino 2020 SR: 글라이드패스 이동↓ 메타분석·파절 무영향, 치관부 사전 확대 파절↓, pathfinder는 수동 탐색 뒤의 사전 확대 파일(De-Deus 2026 사설). 치유·통증 종점 없음
 - [[endodontics/shaping/kim-2021-protaper-waveone-trunatomy-canal-transportation]] — HyeWon Kim 2021 · in-vitro · S-shaped resin block (n=60) — TruNatomy < WaveOne GOLD < ProTaper GOLD transportation; TruNatomy shortest shaping time
-- [[endodontics/shaping/singh-2026-rotary-reciprocating-kinematics-postoperative-pain-retreatment-sr]] — Singh 2026 · sr · RCT 5편(n=554): 재근관치료 술후통은 회전 vs 왕복 NiTi 차이 없음, 경미·시간경과로 감소
+- [[endodontics/shaping/singh-2026-rotary-reciprocating-kinematics-postoperative-pain-retreatment-sr]] — Singh 2026 · sr · RCT 5편(n=554): 재근관치료 술후통은 회전 vs 왕복 NiTi 대부분 차이 없음(1편은 왕복 초기통 높음), 경미·시간경과로 감소
 - [[endodontics/shaping/pui-yii-2021-glide-path-apical-bacteria-extrusion]] — Ng Lim Pui-Yii 2021 · in-vitro · E. faecalis apical extrusion — manual K vs One G vs WaveOne Gold Glider all extrude measurable bacteria (biological side of glide path)
 - [[endodontics/shaping/aflaki-2020-glide-path-pathfile-scoutrace-cbct]] — Sareh Aflaki 2020 · in-vitro · Extracted mandibular molars (n=51, 25-45° curve) — manual SS K > PathFile/Scout RaCe transportation; rotary systems equivalent
 - [[endodontics/shaping/aminsobhani-2022-glide-path-pathfinder-s-canal]] — Mohsen Aminsobhani 2022 · in-vitro · 5-system S-shape comparison (n=100) — manual K-file inferior in all thirds; Scout RaCe/One G/PathFile/GPS equivalent
@@ -3935,7 +3935,7 @@ tags: []
 - [[suture-wound-closure/knoell-2011-basic-lattice-stitch-quantitative-efficacy]] — Knoell 2011 · in-vitro · Basic lattice stitch disperses 54.4% more tissue tension than simple interrupted (p<.005)
 - [[suture-wound-closure/look-2022-novel-superficial-suture-pattern-tensile-strength]] — Look 2022 · in-vitro · Cadaveric human skin — novel Lindeque locking stitch highest dehiscence force (198.6 N) & load-to-failure
 - [[suture-wound-closure/pabst-2024-cyanoacrylate-tissue-adhesive-coronally-advanced-flap]] — Pabst 2024 · in-vitro · Cyanoacrylate adhesive >> sutures for CAF flap stability (5.20 vs 0.88 N; sutures+adhesive 8.50 N, pig mandible)
-- [[suture-wound-closure/shakiliyeva-2025-conventional-modified-sling-suture-free-gingival-graft]] — Shakiliyeva 2025 · rct · FGG: gingival unit transfer reduces graft shrinkage; modified sling suture confers no benefit
+- [[suture-wound-closure/shakiliyeva-2025-conventional-modified-sling-suture-free-gingival-graft]] — Shakiliyeva 2025 · rct · FGG: gingival unit transfer reduces graft shrinkage; benefit of the modified sling suture is unclear
 - [[suture-wound-closure/attia-2023-coronally-advanced-lingual-flap-titanium-mesh]] — Attia 2023 · rct · Coronally advanced lingual flap over Ti-mesh GBR — lingual advancement 3.9→14.4 mm, early exposure 83.3%→0%
 - [[suture-wound-closure/shakibaie-2023-roll-in-envelope-flap-holding-suture]] — Shakibaie 2023 · prospective · Roll-in envelope flap ~3× peri-implant mucosal thickness vs holding-suture, less pain
 - [[suture-wound-closure/plonka-2017-flap-designs-flap-advancement-implant-therapy]] — Plonka 2017 · sr · GBR flap designs classified by required advancement (minor <3 / moderate 3–6 / major ≥7 mm) under PASS principle
@@ -4512,7 +4512,7 @@ tags: []
 ### occlusion — implant loading / overload biology
 - [[occlusion/podaropoulos-2016-bone-reactions-progressive-static-load-dogs]] — Dog histomorphometry: progressive static orthodontic loading (100→300 g, 9 wk) increased BIC vs unloaded controls (P=0.018) without crestal resorption in low-density bone [animal]
 - [[occlusion/romanos-2003-bone-implant-interface-loading-conditions-monkey]] — Histomorphometric animal study (Macaca fascicularis, 48 implants): immediate and delayed loading both increase BIC vs non-loading, no significant difference between loading protocols [animal]
-- [[occlusion/podaropoulos-2020-progressive-static-load-overloading-dogs]] — Beagle (40 implants): progressive static pre-loading before overloading raised implant success to 87.5% vs 67.5% (overload-only) (IJOMI 2020;35:25-38) [animal]
+- [[occlusion/podaropoulos-2020-progressive-static-load-overloading-dogs]] — Beagle (40 implants): progressive static pre-loading before overloading raised implant success to 87.5% vs 67.5% (overload-only; no p-value for success) (IJOMI 2020;35:25-38) [animal]
 - [[occlusion/bueno-2018-cyclically-loaded-implants-loading-sessions]] — Rat tibia: doubling daily cyclic loading sessions (2×) reduces BIC vs unloaded/1× controls — loading-frequency dose-response for peri-implant healing [animal]
 - [[occlusion/fan-2026-fixed-dahl-restorations-localized-tooth-wear-sr-ma]] — Fan 2026 · sr+ma (J Prosthet Dent, abstract-only): 고정성 Dahl 수복(국소 치아마모) 첫 SR+MA(11편) — 간접 연간실패율(0–0.7%) < 직접(0–8.7%); 후방 교합접촉 완전 재형성 통합 86.9% (DOI 10.1016/j.prosdent.2025.12.028)
 - [[occlusion/singh-2026-active-tactile-sensibility-implant-natural-teeth-sr]] — Singh 2026 · sr (J Prosthet Dent, abstract-only): SR 6편 — 단일 임플란트 능동 촉각 역치(10–100µm)는 자연치(<10–50µm)보다 둔감하나 기능·즉시부하·자연치 대합으로 골유착감각 개선 → 임플란트 경(輕)교합 접촉의 생리 근거 (DOI 10.1016/j.prosdent.2025.12.019)
