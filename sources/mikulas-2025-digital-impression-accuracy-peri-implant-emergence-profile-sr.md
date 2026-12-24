@@ -19,19 +19,19 @@ Implant crown 보철의 디지털 워크플로우에서 잇몸 형태(emergence 
 
 ## Three-line Summary
 
-Systematic review (24 studies;
+Systematic review (PROSPERO CRD42023459484; 24 studies — 1 pilot RCT, 2 cross-sectional, 4 cross-over, 12 case reports, 5 dental techniques) comparing digital impression methods for capturing the peri-implant emergence profile (EP) of single implant-supported crowns; meta-analysis not performed due to high heterogeneity.
 
-1 RCT, 2 cross-sectional, 4 cross-over, 12 case reports, 5 dental techniques) finding indirect EP scanning (extraoral scan of the provisional, superimposed) most accurately captures the peri-implant emergence profile, while direct scanning after provisional removal shows considerable soft-tissue collapse (~200–500 μm immediate, up to ~1 mm by 20 min).
+Indirect scanning (extraoral scan of the removed provisional superimposed onto the in-situ scan) most accurately replicates the EP; direct scanning after provisional removal shows significant soft-tissue collapse (~200–500 μm immediately, up to ~1 mm by 20 min) — Ling RCT: direct 1.87 mm vs indirect 0.75 mm labial deviation.
 
-(incomplete)
+Indirect EP scanning approaches conventional elastomeric accuracy and should be preferred over direct scanning for esthetic-zone single crowns; the clinical collapse threshold and standardized protocols remain undefined due to mostly moderate-to-high RoB studies.
 
 ## 세줄요약
 
-체계적 문헌고찰(24편;
+임플란트 지지 단단관의 임플란트 주위 출현형태(Emergence Profile, EP)를 디지털로 캡처하는 방법을 비교한 체계적 문헌고찰(PROSPERO CRD42023459484; 24편 — 파일럿 RCT 1·단면 2·교차 4·증례 12·술식 5); 이질성으로 정량적 메타분석 불가.
 
-RCT 1·단면 2·교차 4·증례 12·술식 5)로, 임플란트 주위 잇몸형태(emergence profile, EP)를 디지털로 옮길 때 간접 스캐닝(임시보철 구외 스캔 중첩)이 가장 정확하고, 임시보철 제거 직후 직접 스캐닝은 연조직 붕괴(즉시 약 200~500 μm, 20분에 최대 약 1 mm)로 정확도가 떨어진다.
+간접 스캐닝(제거한 임시보철 구외 스캔 중첩)이 EP를 가장 정확히 재현; 임시보철 제거 직후 직접 스캐닝은 연조직 붕괴(즉시 약 200–500 μm, 20분 내 최대 약 1 mm) — Ling RCT: 직접 1.87 mm vs 간접 0.75 mm 순순(labial) 편차.
 
-(incomplete)
+간접 스캐닝이 기존 탄성중합체 인상과 동등 수준에 근접해 심미부 단단관에 권장; 임상적 허용 붕괴 기준 및 표준 프로토콜은 아직 미정립.
 
 ## 1. Document Information
 
