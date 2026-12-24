@@ -89,7 +89,7 @@ Finally, **safety is not automatic**: Hussein 2026 reports subcutaneous facial e
 | [[periodontics/non-surgical-instrumentation/donertas-2026-gbt-subgingival-debridement-gcf-biomarkers]] | RCT (n=80) | Stage 1–2 | GBT lowered GI/PI/GCF IL-1β more (p<0.05) |
 | [[periodontics/non-surgical-instrumentation/lodigkeit-2026-periodontal-instrumentation-enamel-cementum-review]] | Narrative review | Lab (enamel/cementum) | Air polishing least abrasive; hand instruments remove most cementum |
 | [[periodontics/non-surgical-instrumentation/dvorska-2026-mechanical-instrumentation-hard-tissue-sr]] | In-vitro SR | Lab (cementum/dentine) | Hand max loss/stroke (6.0 µm); air polishing max loss/second (8.65 µm) |
-| [[periodontics/non-surgical-instrumentation/ifrim-2026-edta-air-polishing-root-surface-sem]] | In-vitro (SEM) | Periodontitis roots | SRP+EDTA fails to clear smear layer; erythritol reduces marks |
+| [[periodontics/non-surgical-instrumentation/ifrim-2026-edta-air-polishing-root-surface-sem]] | In-vitro (SEM) | Periodontitis roots | Smear layer did not differ between protocols; erythritol fewer marks but more cracks |
 | [[periodontics/non-surgical-instrumentation/hussein-2026-subcutaneous-emphysema-subgingival-air-polishing-case]] | Case report | 5 mm pocket | Subcutaneous emphysema after subgingival glycine air polishing |
 | [[implants/peri-implantitis/brunello-2026-nonsurgical-peri-implant-mucositis-sr]] | SR (21 studies, n=1068) | Peri-implant mucositis | Mechanical debridement alone suffices; adjuncts minor at 6 mo |
 | [[implants/peri-implantitis/eraydin-tufek-2026-nonsurgical-peri-implantitis-multiarm-rct]] | 5-arm RCT (80 implants) | Early peri-implantitis | Glycine air abrasion best numerically; no significant superiority |
