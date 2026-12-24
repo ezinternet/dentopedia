@@ -24,7 +24,7 @@ relations:
 
 In-vitro study (DSC curing time, ISO-4049 flexural strength, shear bond to root dentin with 10,000-cycle thermocycling; n=3–15/group) comparing three 3 wt% fillers — organic composite (OC), 45S5 bioactive glass (BG), aluminosilicate glass (AS) — added to 4-META/MMA-TBB (Super-Bond) resin for root-caries restoration.
 
-Organic composite filler (OC) significantly shortened curing time, maintained flexural strength near the commercial control (Bondfill SB Plus), and uniquely increased shear bond to root dentin after thermocycling (p<0.05); 45S5 bioactive glass and aluminosilicate glass prolonged curing, reduced flexural and bond strength, and 3 wt% BG produced no detectable hydroxyapatite.
+Organic composite filler (OC) significantly shortened curing time, gave flexural strength below the commercial control (Bondfill SB Plus; not significant for the multi-shade variant only), and gave higher shear bond to root dentin than the other groups after thermocycling (p<0.05); 45S5 bioactive glass prolonged curing and reduced flexural strength, aluminosilicate glass shortened curing but also reduced flexural strength, both had lower post-thermocycling bond strength than OC, and 3 wt% BG produced no detectable hydroxyapatite.
 
 Organic composite filler is the most suitable additive for Super-Bond root-caries restoratives in moisture-compromised elderly patients; bioactive glass is detrimental at 3 wt% and should not be used at this load level.
 
@@ -32,7 +32,7 @@ Organic composite filler is the most suitable additive for Super-Bond root-carie
 
 인 비트로 연구(DSC 경화시간 + ISO-4049 굴곡강도 + 근면 상아질 전단접착·열순환 10,000회; n=3~15/군) — 4-META/MMA-TBB(슈퍼본드) 수지에 3 wt% filler 3종(유기복합 OC·45S5 생활성유리 BG·알루미노실리케이트 AS) 첨가 후 비교.
 
-유기복합 filler(OC)는 경화시간을 유의하게 단축하고 굴곡강도를 상용제(Bondfill SB Plus)에 가깝게 유지하였으며, 열순환 후 근면 상아질 전단접착강도만 유의하게 증가(p<0.05); 45S5 생활성유리·알루미노실리케이트는 경화 지연·굴곡 및 접착강도 저하를 유발하고 3 wt% BG는 수산화인회석을 생성하지 못했다.
+유기복합 filler(OC)는 경화시간을 유의하게 단축하고 굴곡강도는 상용제(Bondfill SB Plus)보다 낮았고(multi 색상만 유의차 없음), 열순환 후 근면 상아질 전단접착강도는 다른 군보다 유의하게 높음(p<0.05); 45S5 생활성유리는 경화를 지연시키고 알루미노실리케이트는 경화를 단축했으며, 둘 다 굴곡강도 저하·열순환 후 접착강도 열세를 보였고 3 wt% BG는 수산화인회석을 생성하지 못했다.
 
 수분 조절이 어려운 노인 root caries 수복에는 유기복합 filler가 최적이며, 3 wt% 생활성유리 첨가는 임상적 이점 없이 물성을 저하시키므로 사용을 지양해야 한다.
 
@@ -40,7 +40,7 @@ Organic composite filler is the most suitable additive for Super-Bond root-carie
 
 4-META/MMA-TBB resin (the chemically-cured **Super-Bond** chemistry; 4-META = adhesive functional monomer, TBB = tri-n-butylborane initiator) is being repositioned from pure adhesive to a **restorative material for root caries in older adults**, where moisture control is hard (gingival recession, bleeding, cognitive impairment). This in-vitro study asks which reinforcing/bioactive filler best supports that role. Three filler classes were added at a fixed **3 wt%** to base 4-META/MMA-TBB resin and benchmarked against the commercial organic-filler product **Bondfill SB Plus (BSP, Sun Medical)**: organic composite filler (OC), 45S5 bioactive glass (BG), and aluminosilicate glass (AS). Outcomes: curing time, flexural strength, shear bond to root dentin (with thermocycling), and mineralization.
 
-Bottom line: **organic composite filler wins** — it shortens curing (better wet-field handling), keeps flexural strength near BSP, and is the only group whose dentin bond strength *rose* after 10,000-cycle thermocycling. **Bioactive and aluminosilicate glass are detrimental** at this load (slower cure for BG, lower flexural strength, weaker post-thermocycling bond), and 3 wt% BG produced **no detectable hydroxyapatite** in SBF.
+Bottom line: **organic composite filler wins** — it shortens curing (better wet-field handling), gives flexural strength below BSP (not significant for the multi-shade variant), and is the only group whose dentin bond strength *rose* after 10,000-cycle thermocycling. **Bioactive and aluminosilicate glass are detrimental** at this load (slower cure for BG, lower flexural strength, weaker post-thermocycling bond), and 3 wt% BG produced **no detectable hydroxyapatite** in SBF.
 
 ## Key Contributions
 
