@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA of 20 RCTs (848 patients, 916 sites) showing bone-substitute grafting of the immediate-implant gap reduces horizontal buccal bone resorption (MD −0.52 mm) and improves esthetic score (MD +1.49) but increases complications (RR 3.50), with no effect on implant failure (RR 0.92);
+SR+MA of 20 RCTs (848 patients, 916 sites) evaluating bone-substitute material (BSM) grafting of the implant–socket gap at immediate implant placement versus no BSM.
 
-GRADE certainty mostly moderate.
+BSM significantly reduced horizontal buccal bone resorption (MD −0.52 mm, p<0.05) and improved esthetic score (MD +1.49), with no significant effect on implant failure (RR 0.92, low certainty), but more complications (RR 3.50, 1.11–11.1; very low certainty, mostly minor).
 
-(incomplete)
+Gap grafting with BSM preserves buccal bone contour and esthetics without affecting survival, but the complication trade-off should be weighed.
 
 ## 세줄요약
 
-20개 RCT(848명·916부위) SR+MA — 즉시식립 gap에 골대체재를 채우면 수평 협측골 흡수가 줄고(MD −0.52 mm) 심미 점수가 높아지나(MD +1.49) 합병증은 증가하며(RR 3.50), 임플란트 실패율에는 차이가 없었다(RR 0.92).
+SR+MA (RCT 20편, 848명·916부위): 즉시식립 임플란트–소켓 gap에 골대체재(Bone Substitute Material, BSM) 이식 vs 비이식 비교.
 
-(incomplete)
+BSM 이식이 수평 협측골 흡수 감소(MD −0.52 mm)와 심미점수 개선(MD +1.49)에 유의; 임플란트 실패율에는 차이 없음(RR 0.92); 반면 합병증 증가(RR 3.50, 확실성 매우 낮음, 대부분 경미); 심미·골흡수 결과의 확실성은 중등도.
 
-(incomplete)
+즉시식립 gap 이식은 협측골·심미 보존에 유효하나 합병증 증가 상충(trade-off)을 고려해야 하며, gap 이식 결정의 참고 근거.
 
 ## 1. Document Information
 
