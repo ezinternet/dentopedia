@@ -19,19 +19,19 @@ Existing [[immediate-implant/esthetic-soft-tissue/pitman-2022-immediate-implant-
 
 ## Three-line Summary
 
-SR+MA (12 studies, 431 patients / 438 implants;
+SR+MA (12 studies, 431 patients / 438 implants; 4 RCTs pooled) finds that open healing — immediate transmucosal non-occlusal provisionalization + particulate bone graft without barrier membrane or primary flap closure — yields comparable midfacial mucosal stability vs primary flap closure (MML SMD −0.26, 95% CI −0.71 to 0.18, NS; I²=6%).
 
-4 RCTs) finds open healing — immediate transmucosal non-occlusal provisionalization + particulate bone graft without a barrier membrane or primary flap closure — yields limited midfacial mucosal change (MML SMD −0.26, 95% CI −0.71 to 0.18, NS) and comparable papilla/MBL/survival vs primary flap closure.
+A mesial papilla advantage for open healing was detected (SMD 0.76, 95% CI 0.18–1.34, p=0.01), while distal papilla, marginal bone loss, and implant survival were equivalent between groups.
 
-(incomplete)
+Evidence is limited to flapless, anterior, intact-buccal-wall cases; half of the studies are case series; mean follow-up 10.6 months; broader generalizability requires higher-quality RCTs.
 
 ## 세줄요약
 
-체계적 고찰·메타분석(12편, 환자 431명·임플란트 438개, RCT 4편): 즉시식립 시 비폐쇄 치유(차폐막 없이 임시보철/맞춤치유지대주로만 입자형 골이식재를 봉합 없이 덮는 방식, open healing)는 일차봉합 대비 정중협측 점막레벨(Midfacial Mucosal Level, MML) 변화가 미미(SMD −0.26, 유의차 없음)하고 유두·변연골소실·생존율도 동등했다.
+체계적 고찰·메타분석(12편, 환자 431명·임플란트 438개; 풀링 무작위대조시험(Randomized Controlled Trial, RCT) 4편): 즉시식립(Immediate Implant Placement, IIP) 시 비폐쇄 치유(open healing) — 차폐막·일차봉합 없이 임시보철/맞춤 치유지대주만으로 입자형 골이식재를 덮는 방식 — 는 일차봉합 대비 정중협측 점막레벨(Midfacial Mucosal Level, MML) 변화가 미미했다(표준화평균차(Standardized Mean Difference, SMD) −0.26, 유의차 없음; I²=6%).
 
-(incomplete)
+근심유두 보존은 비폐쇄 치유 군이 유의하게 유리했으며(SMD 0.76, p=0.01), 원심유두·변연골소실(Marginal Bone Loss, MBL)·생존율은 동등했다.
 
-(incomplete)
+대부분 협측골 온전·전치부·결손 없는 증례에 한정, 평균 추적 10.6개월; 타협한 협측벽 및 구치부 케이스엔 외삽 불가.
 
 ## 1. Document Information
 
