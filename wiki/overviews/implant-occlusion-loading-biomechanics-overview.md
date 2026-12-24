@@ -97,7 +97,7 @@ Clinical ladder: ①light occlusion as a starting point but re-check at 0.5/3/6/
 | 무치악/총의치 | [[occlusion/zhang-xueyang-2018-occlusion-design-edentulous-implant-prosthesis]] · [[occlusion/bhambhani-2020-choosing-denture-occlusion-systematic-review]] | narrative·sr | 무치악 교합 설계·총의치 교합양식 |
 | 오버덴처 교합양식 head-to-head | [[occlusion/kuriakose-2024-occlusal-schemes-implant-supported-overdentures]] | narrative-review (60명) | 하악 2-임플란트 오버덴처: 균형>설측>단일평면(교합력·저작효율·만족); 단신·검정통계 부재 |
 | 오버덴처 하중중심 재배치 설계 | [[occlusion/diao-2026-centralized-occlusal-scheme-implant-overdentures-edentulous]] | rct crossover (n=5) | 견치 buttress에 정중접촉 추가한 집중교합형: 접촉면적+21%·저작효율+22% vs 균형교합; 가설생성 |
-| 실험적 로딩-골반응(점진/정적) | [[occlusion/podaropoulos-2016-bone-reactions-progressive-static-load-dogs]] · [[occlusion/podaropoulos-2020-progressive-static-load-overloading-dogs]] | animal | 점진 정적 하중이 BIC↑·과부하 저항력↑(성공률 87.5 vs 67.5%) |
+| 실험적 로딩-골반응(점진/정적) | [[occlusion/podaropoulos-2016-bone-reactions-progressive-static-load-dogs]] · [[occlusion/podaropoulos-2020-progressive-static-load-overloading-dogs]] | animal | 점진 정적 하중이 BIC↑·과부하 저항력↑(성공률 87.5 vs 67.5%, p값 미보고) |
 | 실험적 로딩-골반응(즉시/지연) | [[occlusion/romanos-2003-bone-implant-interface-loading-conditions-monkey]] | animal | 즉시·지연 하중 모두 무하중보다 BIC↑, 둘 사이 차이 없음 |
 | 하중 빈도 dose-response | [[occlusion/bueno-2018-cyclically-loaded-implants-loading-sessions]] | animal | 1일 세션 2배 → BIC↓ (고빈도 하중 부적응) |
 | 기능하중 시간(인체 retrieval) | [[implants/surface/gil-2015-progressive-plateau-root-form-osseointegration-retrieval]] · [[implants/baldassarri-2012-mechanical-properties-plateau-root-form]] | retrospective | 하중 시간↑ → BIC·BAFO↑; 주위 골 탄성계수·경도 첫 ~5년 상승 후 안정 |
@@ -168,7 +168,7 @@ Papers that cite this overview but were not yet covered above.
 ### 실험적 로딩-골반응 축 추가 (2026-06-14)
 
 - [[occlusion/podaropoulos-2016-bone-reactions-progressive-static-load-dogs]] — 개 조직형태학: 점진 정적 교정하중(100→300 g, 9주)이 무하중 대비 BIC↑(P=0.018), 치조정 흡수 없음 (animal, 2016)
-- [[occlusion/podaropoulos-2020-progressive-static-load-overloading-dogs]] — beagle 40개: 과부하 전 점진 정적 예비하중이 임플란트 성공률을 87.5% vs 67.5%(과부하-only)로 향상 (animal, 2020)
+- [[occlusion/podaropoulos-2020-progressive-static-load-overloading-dogs]] — beagle 40개: 과부하 전 점진 정적 예비하중이 임플란트 성공률을 87.5% vs 67.5%(과부하-only, p값 미보고)로 높게 나타남 (animal, 2020)
 - [[occlusion/romanos-2003-bone-implant-interface-loading-conditions-monkey]] — Macaca 48개: 즉시·지연 기능하중 모두 무하중보다 BIC↑, 프로토콜 간 차이 없음 (animal, 2003)
 - [[occlusion/bueno-2018-cyclically-loaded-implants-loading-sessions]] — rat 경골: 1일 주기하중 세션 2배 → BIC↓ (하중 빈도 dose-response) (animal, 2018)
 - [[implants/surface/gil-2015-progressive-plateau-root-form-osseointegration-retrieval]] — 인체 retrieval(plateau form, 120일–18년): 기능하중 시간↑ → BIC·BAFO 점진 증가 (retrospective, 2015)
