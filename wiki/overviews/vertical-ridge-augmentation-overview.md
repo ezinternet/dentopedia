@@ -105,7 +105,7 @@ The central clinical principle: VRA failure is driven by barrier exposure/dehisc
 |---|---|---|---|---|
 | [[implants/vertical-ridge-augmentation/cucchi-2024-vertical-ridge-augmentation-peri-implant-bone-loss-sr-ma]] | sr+ma | 42 study (11 RCT) | 술식별 PBL: SBB 0.66 < GBR 1.06 < Onlay 1.31 < Inlay 1.72 < distraction 1.81 mm; pooled 1.38 mm/41mo | 근거강함 |
 | [[implants/vertical-ridge-augmentation/cucchi-2024-ptfe-mesh-ti-mesh-vertical-ridge-rct]] | rct | 48 | CAD/CAM Ti-mesh 합병증 비열등; PTFE 재생률 우위(99.5 vs 87.0%, p=.013); osseointegration ~98% 양군 | 근거강함 |
-| [[implants/vertical-ridge-augmentation/urban-2025-collagen-membrane-vertical-ridge-ptfe-mesh-rct]] | rct | 30 | PTFE 단독 비열등 미입증; PTFE+CM이 type-1 pseudo-periosteum↑ — CM이 연조직 침투 차단 시사 | rct |
+| [[implants/vertical-ridge-augmentation/urban-2025-collagen-membrane-vertical-ridge-ptfe-mesh-rct]] | rct | 30 | PTFE 단독 비열등 미입증; PTFE+CM에서 1형(없음·<1 mm) 가골막↑·부족 골량↓(표 기준; 초록은 반대로 기재) — CM이 연조직 침투 억제 시사 | rct |
 | [[implants/vertical-ridge-augmentation/yousefi-koma-2025-titanium-mesh-collagen-membrane-vertical-ridge-sr]] | sr | 119 (9 article) | mesh/PTFE 위 CM 부가 — 골증대·합병증 차이 없음, CM 불필요 가능성; RCT 추가 필요 | sr |
 | [[implants/vertical-ridge-augmentation/kaner-2017-pre-augmentation-soft-tissue-expansion-vertical-bone]] | animal | 10 beagle | 사전 STE → 열개 0/10 vs 8 (p=.002), 피판 미세순환 보존, 신생골 3.81 vs 1.06 mm² | animal |
 | [[implants/vertical-ridge-augmentation/wang-2025-mucoperiosteal-flap-healing-vertical-bone-titanium-mesh]] | animal | 6 beagle | PRI 없는 개방치유 폐쇄 불완전 8.3% vs PRI군 41.7~50%; 각화치은 +1.77 vs −4.37 mm | animal |
