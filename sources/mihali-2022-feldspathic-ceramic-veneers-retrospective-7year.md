@@ -15,19 +15,19 @@ The veneers category holds several SR/MA papers (klein-2025, morimoto-2016) on s
 
 ## Three-line Summary
 
-Retrospective cohort (n=30 patients, 170 feldspathic ceramic veneers, 7 years) found 91.77% overall survival;
+Retrospective cohort from one private practice (30 patients, 170 feldspathic veneers placed 2013–2014; one clinician, one technician) comparing vertical preparation (n=108) with no preparation (n=62) over 7 years.
 
-fractures occurred at all thicknesses except 0.5 mm, with no significant difference between vertical-prep and no-prep methods.
+Survival was 91.77% (14 core fractures), with no significant difference by preparation (p=0.247) or thickness group (p=0.065); no 0.5 mm veneer failed, and the authors observed more fractures above 1.5–2 mm.
 
-(incomplete)
+No-prep veneers had significantly higher FDI scores for anatomical form, occlusal wear, recurrent caries and periodontal response; because 1 means excellent on this scale, that favours vertical preparation on these items, although groups were not randomized.
 
 ## 세줄요약
 
-후향적 코호트 연구 (30명, 170개 장석세라믹 비니어, 7년): 전체 생존율 (Survival Rate) 91.77%;
+단일 개인의원 후향적 코호트(30명, 장석계 라미네이트 비니어 170개, 2013–2014년 시술, 술자·기공사 각 1명): 수직삭제(Vertical Preparation, n=108)와 무삭제(No-prep, n=62)를 7년간 비교했다.
 
-파절은 0.5 mm를 제외한 모든 두께군에서 발생, 수직삭제 (Vertical Prep) vs.
+생존율은 91.77%(코어 파절 14개)였고 삭제 방식(p=0.247)과 두께군(p=0.065) 간 유의차는 없었다; 0.5 mm 비니어는 실패가 없었고 1.5–2 mm 초과에서 파절이 더 관찰됐다.
 
-무삭제 (No-prep) 간 생존곡선 유의차 없음.
+무삭제군은 해부학적 형태·교합 마모·재발 우식·치주 반응의 FDI 점수가 유의하게 더 높았는데, 이 척도는 1점이 우수이므로 해당 항목은 수직삭제가 유리하다는 뜻이다; 무작위 배정이 아니라는 한계가 있다.
 
 ## 1. Document Information
 
@@ -43,7 +43,7 @@ fractures occurred at all thicknesses except 0.5 mm, with no significant differe
 1. First Romanian private-practice cohort study comparing minimally invasive vertical-prep vs. no-prep feldspathic ceramic veneers over 7 years.
 2. Demonstrates that 0.5 mm feldspathic veneers have zero fracture failures over the observation period, challenging the assumption that ultrathin veneers are more fragile.
 3. Provides thickness-group (0.5/1/1.5/2/2.5 mm) pairwise comparisons using FDI World Dental Federation criteria, showing thicker veneers (>1.5 mm) are paradoxically more susceptible to fracture due to unsupported ceramic mass.
-4. No-prep method produced significantly better FDI scores for esthetic anatomical form (C3), occlusal contour (C6), recurrent caries (C8), and periodontal response (C10) vs. prep method at 7 years.
+4. No-prep method had significantly higher (= worse; 1 is excellent) FDI scores for esthetic anatomical form (C3), occlusal contour (C6), recurrent caries (C8), and periodontal response (C10) vs. prep method at 7 years.
 5. No secondary caries, pulpal necrosis, or marginal adaptation problems observed in either group.
 
 ## 3. Methodology and Architecture
@@ -84,7 +84,7 @@ fractures occurred at all thicknesses except 0.5 mm, with no significant differe
 **Thickness group survival**: No statistically significant difference between five thickness groups (Log Rank p=0.065). Zero failures in the 0.5 mm group.
 
 **FDI scores — prep vs. no-prep** (7-year evaluation):
-- No-prep significantly better for C3 (esthetic anatomical form, p=0.038), C6 (occlusal contour, p<0.001), C8 (recurrent caries, p=0.001), C10 (periodontal response, p<0.001)
+- No-prep significantly higher, i.e. worse on a scale where 1 is excellent, for C3 (esthetic anatomical form, p=0.038), C6 (occlusal contour, p<0.001), C8 (recurrent caries, p=0.001), C10 (periodontal response, p<0.001)
 - No significant difference for other FDI criteria
 
 **Thickness-group FDI comparisons** (7 years):
