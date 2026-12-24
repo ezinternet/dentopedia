@@ -20,28 +20,28 @@ relations:
 
 ## Three-line Summary
 
-PROSPERO-registered SR+MA (27 studies, 18 sinus lift / 9 zygomatic implant) — the first direct comparison of postoperative sinusitis rates between the two most common maxillary atrophy interventions.
+PROSPERO-registered SR+MA (27 studies, 18 sinus lift / 9 zygomatic implant) comparing reported sinusitis rates after two maxillary atrophy interventions.
 
 Pooled sinusitis prevalence: 1.11% after sinus lift vs 3.76% after zygomatic implants overall; technique-level breakdown reveals sinus-slot ZI 21.62% vs extrasinus ZI 0.00%, and lateral-window SFE 1.35% vs transcrestal SFE 0.00%.
 
-The sinus-slot zygomatic technique should be abandoned in favor of extrasinus approaches; transcrestal SFE carries zero pooled sinusitis, and sinusitis risk is driven by the path through or around the sinus, not the procedure itself.
+The extrasinus result favors that approach over sinus-slot [inference]; the 0.00% pooled rate for transcrestal SFE has a 95% CI up to 3.18, and these are pooled single-arm prevalences, not randomized comparisons.
 
 ## 세줄요약
 
-PROSPERO 등록 SR+MA (27편, 상악동거상술 18편/협골임플란트 9편) — 상악골 위축 치료의 두 주요 술식 간 수술 후 부비동염(Sinusitis) 발생률을 최초로 직접 비교.
+PROSPERO 등록 SR+MA (27편, 상악동거상술 18편/협골임플란트 9편) — 상악골 위축 치료의 두 주요 술식 간 수술 후 부비동염(Sinusitis) 발생률을 비교.
 
 상악동거상술(Sinus Floor Elevation, SFE) 후 1.11% vs 협골 임플란트(Zygomatic Implant, ZI) 전체 3.76%; 술식별로 ZI 협골 내막하(Sinus Slot) 21.62% vs 외막법(Extrasinus) 0.00%, 측방창(Lateral Window) SFE 1.35% vs 경치조골(Transcrestal) 0.00%.
 
-협골 내막하(Sinus Slot) 술식은 현대 외막법으로 대체해야 하며; 경치조골 접근은 부비동염 0%, 부비동염 위험은 술식 자체가 아니라 상악동을 통과하거나 우회하는 경로에 의해 결정된다.
+수치상 외막법(extrasinus)이 sinus slot보다 유리 [추론]; 경치조골 접근의 0.00%는 95% CI 상한 3.18이며, 무작위 비교가 아닌 단일군 유병률 통합값.
 
 ## Summary
 
-This PROSPERO-registered meta-analysis (Rocha 2023) is the first to directly compare postoperative sinusitis prevalence between sinus floor elevation (SFE) and zygomatic implant (ZI) placement across 27 studies. The central finding: zygomatic implants carry ~3.4× higher overall sinusitis prevalence than sinus lift procedures (3.76% vs 1.11%), but this aggregate hides dramatic technique-level variation — the sinus slot ZI technique produces 21.62% sinusitis, while the extrasinus ZI approach produces 0.00%, mirroring the 0.00% seen with transcrestal SFE.
+This PROSPERO-registered meta-analysis (Rocha 2023) compares postoperative sinusitis prevalence between sinus floor elevation (SFE) and zygomatic implant (ZI) placement across 27 studies. The central finding: zygomatic implants carry ~3.4× higher overall sinusitis prevalence than sinus lift procedures (3.76% vs 1.11%), but this aggregate hides dramatic technique-level variation — the sinus slot ZI technique produces 21.62% sinusitis, while the extrasinus ZI approach produces 0.00%, mirroring the 0.00% seen with transcrestal SFE.
 
 ## Key Contributions
 
-1. **First direct MA comparison** of sinusitis rates between SFE (all techniques) and ZI (all techniques).
-2. **Technique-level sinusitis rates** quantify that risk is not inherent to the procedure but to the path taken through (or around) the sinus.
+1. **MA comparison** of sinusitis rates between SFE (all techniques) and ZI (all techniques).
+2. **Technique-level sinusitis rates** differ markedly between approaches (pooled single-arm prevalences, not head-to-head comparisons).
 3. The **extrasinus ZI technique** is validated as a low-sinusitis option comparable to transcrestal SFE — critical for severe maxillary atrophy case planning.
 4. The **sinus slot technique** (original Stella-Warner ZI approach) carries unacceptably high sinusitis risk (21.62%) compared to modern alternatives.
 
@@ -78,7 +78,7 @@ This PROSPERO-registered meta-analysis (Rocha 2023) is the first to directly com
 ### Clinical Interpretation
 
 - **SFE is the lower-sinusitis procedure overall** — 1.11% vs 3.76% for ZI.
-- **Extrasinus ZI = zero sinusitis** in pooled data; is now the preferred ZI route in contemporary practice.
+- **Extrasinus ZI = zero sinusitis** in pooled data; favors this route [inference].
 - **Sinus slot ZI must be avoided** where extrasinus or intrasinus approaches are feasible given the 21.62% sinusitis prevalence.
 - **Transcrestal SFE = zero sinusitis** in pooled data; its lower sinus exposure likely explains this.
 - Wide CIs for zero-prevalence subgroups reflect small study numbers; absence of events ≠ proven safety but is directionally reassuring.
