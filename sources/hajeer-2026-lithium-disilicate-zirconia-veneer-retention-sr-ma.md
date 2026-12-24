@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA of 6 in vitro studies (n=64 specimens): light-cured resin cement bond strength was higher for lithium disilicate veneers (25.4 MPa) than translucent zirconia (12.1 MPa), with enamel substrate (21.1 MPa) outperforming composite core (11.3 MPa).
+PRISMA 2020 SR+MA (1,936 screened records, 6 in vitro studies in the quantitative synthesis of 7 eligible; light-cured resin cements only) comparing bond strength of lithium disilicate (LDS) versus translucent zirconia (TZ) veneers cemented to enamel or composite-core substrates.
 
-(incomplete)
+Pooled bond strength was 25.4 MPa for LDS versus 12.1 MPa for TZ; enamel substrate yielded 21.1 MPa versus composite core 11.3 MPa; meta-regression found an exploratory inverse trend between veneer thickness and bond strength; overall I²=98.2%.
 
-(incomplete)
+The clinical implication is that LDS and enamel bonding were each associated with higher strength (the combination itself was not tested [inference]), but the high heterogeneity and all-in vitro evidence base mean findings should be treated as exploratory, not directly extrapolated to clinical retention outcomes.
 
 ## 세줄요약
 
-6편 인비트로 연구 SR+MA: 광중합 레진 시멘트 접착 강도는 리튬 디실리케이트(25.4 MPa)가 고투명 지르코니아(12.1 MPa)보다 높고, 에나멜 기질(21.1 MPa)이 복합재 코어(11.3 MPa)보다 우수.
+PRISMA 2020 SR+MA (검색 1,936건 → 6편 인비트로 연구; 광중합 레진 시멘트 한정): 리튬 디실리케이트(Lithium Disilicate, LDS) vs 고투명 지르코니아(Translucent Zirconia, TZ) 비니어의 접착 강도 비교.
 
-(incomplete)
+LDS 25.4 MPa vs TZ 12.1 MPa; 법랑질(Enamel) 기질 21.1 MPa vs 복합재 코어(Composite Core) 11.3 MPa; 두께-접착강도 역상관(탐색적); I²=98.2% 고이질성.
 
-(incomplete)
+LDS와 법랑질이 각각 높은 접착강도와 연관(조합 자체는 비교하지 않음 [추론])되나, 전량 인비트로·고이질성으로 탐색적 결론에 불과 — 임상 유지율로 직접 외삽 불가.
 
 ## 1. Document Information
 
@@ -68,7 +68,7 @@ SR+MA of 6 in vitro studies (n=64 specimens): light-cured resin cement bond stre
 - **Heterogeneity**: I² = 98.2% (considerable)
 - **Meta-regression**: inverse trend — thicker veneer → lower bond strength (exploratory, limited dataset)
 - **Evidence certainty**: low (in vitro indirect evidence, high heterogeneity, small n)
-- **Overall conclusion**: LDS + enamel substrate combination yields highest bond strength under light-cured protocol
+- **Overall conclusion**: LDS and enamel substrate were each associated with higher bond strength (combination not tested directly) under light-cured protocol
 
 ## 5. Limitations and Future Work
 
