@@ -14,18 +14,18 @@ tags: [inlay, ceramic-inlay, luting, intrapulpal-temperature, resin-cement, in-v
 ---
 
 ## Three-line Summary
-In-vitro thermocouple study (multiple ceramic and dentin thickness combinations) measuring intrapulpal temperature change during photo-activated luting of ceramic inlays with light-cure vs dual-cure resin-based cements.
+In vitro thermocouple study in a mandibular molar measuring pulp temperature during cementation of 2.0–3.5 mm lithium disilicate blocks over 2.5–1.0 mm of dentin with light-cured and dual-cured cements and preheated restorative composite.
 
-Intrapulpal temperature rise was significantly influenced by ceramic thickness, remaining dentin thickness, and luting agent type; thinner ceramic and dentin combined with certain dual-cure cements produced the greatest temperature increases, approaching pulp-injury thresholds.
+The exothermic reaction of the luting agents significantly added to the temperature rise in every combination (5.4–7.9 °C); remaining dentin thickness was the main determinant, followed by the luting agent, with ceramic thickness least.
 
-Clinically, ensuring adequate remaining dentin thickness and selecting appropriate luting agent curing mode are critical to minimizing thermal pulp stress during ceramic inlay cementation.
+The authors conclude the rise may exceed the 5.5 °C threshold regardless of thickness or material, especially with less than 2 mm of remaining dentin; the in vitro model lacks pulpal circulation [inference].
 
 ## 세줄요약
-세라믹·상아질 두께 조합별로 열전대(Thermocouple)를 이용해 세라믹 인레이 광중합 합착 중 치수 내 온도변화를 측정한 인비트로 연구.
+하악 대구치에서 상아질 2.5–1.0 mm, 리튬디실리케이트 2.0–3.5 mm 조합에 광중합·이중중합 시멘트와 예열 수복용 레진을 적용해 합착 중 치수 온도를 열전대(Thermocouple)로 측정한 인비트로 연구.
 
-치수 내 온도상승은 세라믹 두께·잔존 상아질 두께·합착제 유형(광중합 vs 이중중합)에 유의하게 영향받음; 얇은 세라믹+얇은 상아질+특정 이중중합 시멘트에서 온도상승 최대, 치수 손상 역치 근접.
+합착재의 발열반응이 모든 조합에서 온도 상승을 유의하게 키움(5.4–7.9 °C); 영향 크기는 잔존 상아질 두께 > 합착재 > 세라믹 두께 순.
 
-임상적으로, 적절한 잔존 상아질 두께 확보와 합착제 중합 방식 선택이 세라믹 인레이 합착 시 치수 열 손상 최소화의 핵심.
+저자들은 두께·재료와 무관하게 5.5 °C 역치를 넘을 수 있으며 특히 잔존 상아질 2 mm 미만에서 주의가 필요하다고 결론; 치수 혈류가 없는 모형 [추론].
 
 ## Summary
 세라믹 인레이 합착 시 치수내 온도변화를 세라믹·상아질 두께·합착제별로 측정한 in-vitro. 치수 열손상 위험 인자를 정량 — inlay 카테고리 합착 안전 근거.
