@@ -1087,7 +1087,7 @@ tags: []
 - [[endodontics/irrigation/artaza-2024-outcome-nonsurgical-root-canal-treatment]] — retrospective outcome of nonsurgical RCT/retreatment for large apical periodontitis lesions (89%/79% loose success; ≥10 mm, abscess, sinus tract, CBCT worsen)
 - [[endodontics/irrigation/teja-2025-efficacy-gel-solution-endodontic]] — Teja 2025 · sr(37편) · 용액형 세정제가 젤형보다 항균·스미어층 제거·기구 안전성 전반 우위 — 젤-NaOCl 슬러지가 파일 피로파절 위험 증가; 젤 사용 후 반드시 용액 세정 (DOI 10.14744/eej.2025.97059)
 - [[endodontics/irrigation/asgary-2008-endodontic-treatment-large-periradicular-lesion]] — case report: ~25 mm cyst-like periradicular lesion healed by single-visit non-surgical RCT (9-mo full bony regression)
-- [[endodontics/irrigation/llena-2020-outcome-root-canal-treatments-provided]] — Retrospective (585 teeth, 1–6 yr): coronal restoration quality + preoperative status drive RCT periapical healing (~90.9%)
+- [[endodontics/irrigation/llena-2020-outcome-root-canal-treatments-provided]] — Retrospective (585 teeth, 1–6 yr): coronal restoration quality + preoperative status drive RCT periapical healing (~90.6% [calc])
 
 ## 근관치료 — 냉플라즈마 (Endodontics: Cold Plasma)
 - [[endodontics/cold-plasma/muniz-2023-nonthermal-plasma-endodontics-review]] — narrative review: non-thermal plasma types, ROS/RNS mechanisms, antimicrobial efficacy and clinical translation in endodontics
@@ -2228,7 +2228,7 @@ tags: []
 - [[drug/mronj/jkda-2021-60-1-004]] — Review (단국대 통합치의학 최정임, JKDA 2022): BMA(bisphosphonate·denosumab) 복용 환자에서 dental implant가 MRONJ trigger·risk factor 평가 — drug holiday·식립 후 maintenance framework
 - [[local-anesthesia/karm-2023-clinical-practice-guidelines-diagnostic-procedural-sedation]] — Special article (JKDA 2023, SNU 치과마취과 Karm MH): 2022년 한국 진정 가이드라인 해설 — moderate sedation 중심, 15 PICO 권고 (제공자 교육·약물·금식·monitoring·소아 호흡·퇴원), 비마취과 제공자 대상 표준.
 - [[local-anesthesia/hwang-2023-proposal-clinical-guidelines-local-anesthesia-dentistry]] — Position paper (JKDA 2023, 한양대 OMS Hwang KG): 치과 국소마취 한국 임상진료지침 부재 지적, 가이드라인 제정 필요성·검토 영역 명문화 (페어 — Karm 2023 sedation guideline 해설과 동일 호).
-- [[drug/antibiotics/lockhart-2019-antibiotic-pulpal-periapical-pain-swelling]] — ADA 근거기반 가이드라인(GRADE): 면역정상 성인 SIP±SAP 항생제 금지(강한 권고), 치수괴사+치근단농양 비권장(조건부) — 1차는 DCDT(치수절단·근관치료·절개배농); 항생제는 즉시 치료 불가(amoxicillin 500mg TID 지연처방)·전신 침범 시만. 치수염=비감염 원리.
+- [[drug/antibiotics/lockhart-2019-antibiotic-pulpal-periapical-pain-swelling]] — ADA 근거기반 가이드라인(GRADE): 면역정상 성인 치수염 항생제 금지(강한 권고), 즉시 DCDT 불가 시 PN-SAP는 비처방(지연처방 옵션)·**국소 급성 근단농양은 amoxicillin/penicillin VK 처방 제안**(조건부), 즉시 DCDT 가능 시 보조 투여 금지, 전신 침범 시 처방.
 - [[drug/antibiotics/teoh-2021-oral-antibiotic-empirical-acute-dentoalveolar-infections]] — SR (2,994편→8편): 급성 치성감염 경험적 항생제 요법 거의 모두 임상 성공, 무항생제 비교 2편은 상반(차이 없음 / 항생제군 약 2일 단축) → 광범위 1차 처방 불필요·좁은 스펙트럼 동등; 성공의 1차 요인은 배농·감염원 제거(치과 치료).
 - [[drug/antibiotics/vavro-2024-antibiotic-susceptibility-orofacial-infections]] — Vavro 2024 (10년 후향, n=744, Clin Oral Investig): 구강안면감염 경험적 항생제 — amox-clav 내성 4.9%로 최저(clindamycin 25.8%·metronidazole 25.5%·penicillin 15.3%) → 1차 amox-clav 권고, 단 외과적 배농이 우선 (2024)
 - [[drug/antibiotics/chunduri-2012-bacterial-spectrum-orofacial-infections]] — Chunduri 2012 (감수성 연구, n=68, 인도): 구강안면감염 amox-clav 감수성 95–100%(혐기성 100%)·clindamycin 양호, erythromycin 효용 의문 (2012)
@@ -4394,7 +4394,7 @@ tags: []
 #### implants — low-density bone osteotomy & drilling technique
 - [[implants/osteotomy-thermal/tabassum-2021-undersized-axial-compression-primary-stability]] — Tabassum 2021 · animal (goat, 44 implants): 측방(undersized)+축방향(under-depth) 압축 결합 시 식립토크·%BIC 유의 증가, 저밀도골 대체 술식
 - [[implants/osteotomy-thermal/el-kholey-2019-drilling-technique-low-density-bone-sr]] — El-Kholey 2019 · sr (15편): undersized·osteotome·Piezo·OD 4술식 모두 일차안정성↑이나 장기 생존 우월 근거 약함 (일차안정성 ≠ 장기성공)
-- [[implants/osteotomy-thermal/gehrke-2021-healing-chambers-macrogeometry-low-density-drilling]] — Gehrke 2021 · in-vitro (120 implants, polyurethane): undersized는 PCF-20에서만 안정성↑, 최저밀도 PCF-10 한계; healing-chamber macrogeometry가 표면 잔류골 확보
+- [[implants/osteotomy-thermal/gehrke-2021-healing-chambers-macrogeometry-low-density-drilling]] — Gehrke 2021 · in-vitro (120 implants, polyurethane): undersized는 PCF-20에서 안정성↑, PCF-10은 토크 소폭↑에 그치고 낮은 수준; healing-chamber macrogeometry가 표면 잔류골 확보
 
 #### sinus-lift/lateral — short implant vs sinus augmentation
 - [[sinus-lift/lateral/chaware-2021-short-vs-long-implant-sinus-graft-sr-ma]] — Chaware 2021 · sr+ma (22 RCT·667pt·1595 implants): short(graftless) vs long+sinus graft 생존율·변연골흡수 유의차 없음(I²=0%), 합병증 유형만 상이
@@ -4619,7 +4619,7 @@ tags: []
 - [[bone-regeneration/ridge-preservation/alrayyes-2022-prf-socket-preservation-smokers-rct]] — Alrayyes 2022 RCT: A-PRF vs collagen plug in smokers — A-PRF superior healing index (p<0.0001); sticky bone not superior to A-PRF alone; Diagnostics [rct]
 - [[bone-regeneration/ridge-preservation/covani-2022-alveolar-bone-remodeling-collagen-socket]] — Covani 2022 animal (micro-CT): collagen plug −4.6% vs empty socket −58.1% bone volume at 90 days; JCM [animal]
 - [[bone-regeneration/ridge-preservation/nisar-2020-collagen-plug-socket-preservation]] — Nisar 2020 prospective: collagen plug+PRP preserves height (p<0.001) but NOT width — grafting material needed for width maintenance; JODDD [prospective]
-- [[bone-regeneration/ridge-preservation/kim-2024-collagenated-xenograft-arp-rct]] — Kim 2024 RCT: DBBM-C (XenoFlex) maintains volume 84–180 days vs spontaneous healing (p=0.026); FGG seal adds horizontal crestal protection (p=0.049); ISQ ≥70 all groups [rct]
+- [[bone-regeneration/ridge-preservation/kim-2024-collagenated-xenograft-arp-rct]] — Kim 2024 RCT: DBBM-C+FGG 덮개가 자연치유보다 치조제 폭 유지(84–180일 3 mm +0.72 vs −0.37 mm, p=0.026; 1 mm p=0.049); DBBM-C 단독 우위 미확인; 모든 군 ISQ >70 [rct]
 - [[bone-regeneration/ridge-preservation/khehra-2025-arp-xenograft-collagen-membrane-rct]] — Khehra 2025 (Harvard) · rct · DBBM-C 단독 vs DBBM-C + 비가교 콜라겐막 ARP 6개월: 두꺼운 협측골에서 막 추가가 모든 지표(골폭·KTW·신생골조직)에서 이점 없음 → 막 생략 단순화 프로토콜 지지 [PMC 초록전용]
 - [[bone-regeneration/ridge-preservation/wang-2024-simplified-gbr-biocollagen-prf-posterior-ridge]] — Wang 2024 · retrospective · 단순화 GBR(Bio-collagen+PRF막) vs 고전적(Bio-Oss+Bio-Gide) 후방 Seibert Class I(n=44): 수평폭경 증가 1.50 vs 1.83mm; 협측 윤곽 Type A 우세 유사 (DOI 10.1007/s13770-024-00654-0)
 
