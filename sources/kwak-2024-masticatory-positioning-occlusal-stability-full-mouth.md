@@ -15,19 +15,19 @@ Adds a long-term (10-year) human clinical anchor for the centric-relation / ther
 
 ## Three-line Summary
 
-Prospective 10-year follow-up case series (n=16) using an intraoral Gothic arch tracer to set the normalized hard-food chewing position (CM-H) as the therapeutic position for full-mouth rehabilitation;
+Prospective 10-year follow-up case series (n=16 full-mouth rehabilitation patients, 4 groups by TMD status and treatment type) using an intraoral Gothic arch tracer (N-GAT) to set the normalized hard-food chewing position (CM-H) as the therapeutic occlusal position.
 
-63% concordance between CM-H and MICP at both timepoints, with overall stomatognathic recovery improving 19%, supporting long-term stability of chewing-position-centered occlusal reconstruction.
+CM-H↔MICP concordance remained stable at 63% (10/16) at both recording timepoints (~10 years apart); masticatory-muscle health (CM-H↔CM-S) improved from 69% to 81%, TMJ health (CM-H↔BM) from 6% to 31%, and overall four-movement stomatognathic recovery improved by 19%.
 
-(incomplete)
+In this small uncontrolled series, concordance held and muscle and TMJ measures improved; the orthodontics group without occlusal adjustment (G3) showed no improvement in concordance [inference: group sizes are too small to compare].
 
 ## 세줄요약
 
-전악 수복 환자 16명을 약 10년 추적한 전향적 증례군 — 구내 고딕아치 트레이서로 정상화한 단단한 음식 저작위치(CM-H)를 치료위(therapeutic position)로 설정.
+전악 수복 환자 16명(TMD 상태·치료 방법에 따른 4군)을 약 10년 추적한 전향적 증례군 연구: 구내 고딕아치 트레이서(N-GAT)로 정규화한 단단한 음식 저작위치(CM-H)를 치료 교합위로 설정했다.
 
-CM-H와 최대교두감합위(MICP) 일치율이 1차·2차 모두 63%로 유지되고 4가지 운동 전체 일치율은 19% 개선되어, 저작위 중심 교합 재건의 장기 안정성과 구강악계 회복을 임상적으로 뒷받침.
+CM-H↔최대교두감합위(MICP) 일치율은 두 기록 시점 모두 63%(10/16)로 안정적이었으며, 저작근 건강(CM-H↔CM-S)은 69%→81%, 턱관절 건강(CM-H↔BM)은 6%→31%, 4운동 전체 구강악계 회복률은 19% 향상됐다.
 
-(incomplete)
+대조군 없는 소규모 증례군에서 일치율은 유지되고 근육·턱관절 지표는 개선; 교합조정 없는 교정군(G3)은 일치율 개선이 없었으나 군별 인원이 적어 비교는 어렵다 [추론].
 
 ## 1. Document Information
 
