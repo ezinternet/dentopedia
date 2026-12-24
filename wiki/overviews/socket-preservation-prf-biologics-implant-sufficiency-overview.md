@@ -139,7 +139,7 @@ Fischer et al. 2022 measures the *millimeter* sufficiency question; Lee et al. 2
 
 Lee et al. 2021 thus complements Fischer's SR+MA on two fronts: it converts the dimensional benefit into a clinically meaningful endpoint (placement feasibility) with real-world retrospective data, and it specifically rebuts the "ARP is over-treatment" framing for the compromised-socket population — where the downstream benefit is clearest. De Angelis et al. 2022 echoes the same downstream-simplification direction (additional grafting needed 9% ARP vs 26% spontaneous healing) although that trend did not reach significance in its small, non-randomized sample (p=0.11). Strauss et al. 2024 quantifies the same effect prospectively at early placement (additional GBR ~30% with ARP vs 68.4% without), making the feasibility/burden-reduction benefit one of the most consistently reproduced ARP findings across retrospective, RCT, and meta-analytic designs.
 
-A registered RCT in this space — Zhang et al. 2022, a protocol for ARP at severe-periodontitis molar extraction sockets (n=70) — remains in the pipeline with results pending, and will be the first randomized test of ARP benefit specifically in the periodontally-compromised molar socket ([[bone-regeneration/ridge-preservation/zhang-2022-ridge-preservation-molar-extraction-periodontitis]]).
+A registered RCT in this space — Zhang et al. 2022, a protocol for ARP at severe-periodontitis molar extraction sockets (n=70) — remains in the pipeline with results pending, and is designed as a randomized test of ARP benefit specifically in the periodontally-compromised molar socket ([[bone-regeneration/ridge-preservation/zhang-2022-ridge-preservation-molar-extraction-periodontitis]]).
 
 ---
 
