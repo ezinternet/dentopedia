@@ -19,19 +19,19 @@ text_filename: jang-2025-flapless-immediate-implant-low-primary-stability.txt
 
 ## Three-line Summary
 
-Retrospective case series (16 flapless immediate SLA implants, ITV <10 Ncm and mean initial ISQ <55) — mean ISQ rose from 42.2 to 68.7 and survival was 100% at mean 65.18 months, suggesting low/no primary stability is not an absolute contraindication for immediate placement.
+Retrospective case series (n=16 flapless immediate SLA implants in 16 patients; all meeting strict low-stability criteria: insertion torque <10 Ncm AND mean initial ISQ <55; 6 implants produced no measurable ISQ at placement; single center, Inje University).
 
-(incomplete)
+Mean ISQ rose significantly from 42.2 ± 7.5 at placement to 68.7 ± 7.6 at impression (~13 weeks, p<0.01; 95% CI 17.2–32.9), and survival was 100% at mean 65.18 months (range 12–128).
 
-(incomplete)
+Low or absent primary stability at immediate placement is not an absolute contraindication; ISQ rose with undersized drilling and near-universal grafting (no control group), and the small single-operator cohort limits generalizability.
 
 ## 세줄요약
 
-후향 증례군 (16개 무피판 즉시 SLA 임플란트, 식립토크 <10 Ncm·초기 ISQ <55) — 평균 ISQ가 42.2에서 68.7로 상승하고 평균 65.18개월에 생존율 100%로, 낮거나 없는 초기 안정성이 즉시식립의 절대 금기는 아님을 시사.
+후향 증례군 (n=16, 무피판 즉시 SLA 임플란트; 식립토크 <10 Ncm 및 평균 초기 ISQ <55의 엄격한 저안정성 기준; 6개는 식립 시 ISQ 측정 불가; 단일기관 인제대).
 
-(incomplete)
+평균 ISQ가 42.2 ± 7.5에서 68.7 ± 7.6으로 유의하게 상승 (p<0.01; 95% CI 17.2–32.9), 평균 65.18개월 생존율 100%.
 
-(incomplete)
+초기 안정성이 낮거나 없어도 즉시식립의 절대 금기는 아니며, ISQ는 상승했으나 대조군이 없어 원인은 알 수 없음; 다만 소규모 단일술자 코호트의 한계 존재.
 
 ## 1. Document Information
 
@@ -49,7 +49,7 @@ Retrospective case series (16 flapless immediate SLA implants, ITV <10 Ncm and m
 - Directly addresses an under-studied niche: immediately placed implants with **low OR no primary stability** (most literature covers high-stability immediates or low-stability *delayed* placements).
 - Demonstrates 100% survival at mean 65.18 months despite all implants having insertion torque <10 Ncm and mean initial ISQ <55.
 - Quantifies the primary→secondary stability transition: mean ISQ 42.2 → 68.7 over ~13 weeks (Wilcoxon signed-rank, p<0.01; 95% CI of ISQ difference 17.2–32.9, large effect size).
-- Reinforces the clinical principle that the **trend/trajectory** of ISQ (rising) matters more than the absolute initial value.
+- ISQ rose over healing; without a control group this does not show that the trend matters more than the initial value [inference].
 
 ## 3. Methodology and Architecture
 
