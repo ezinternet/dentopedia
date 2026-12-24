@@ -19,19 +19,19 @@ Our intracanal-medicament pages — [[endodontics/irrigation/rossi-fedele-2023-i
 
 ## Three-line Summary
 
-Parallel RCT (n=46, single-canalled symptomatic apical periodontitis) found low-level laser therapy and Calcium Hydroxide intracanal medication gave statistically comparable postoperative pain, percussion pain, and reduction of periapical IL-8 and Substance P (all intergroup p>0.05), supporting LLLT as a single-visit alternative for acute symptom control — but CH's antimicrobial role was not tested.
+First RCT directly comparing LLLT (976 nm diode, 0.5 W, 30 s applied to empty canal) vs Calcium Hydroxide intracanal dressing in 46 patients with single-canalled symptomatic apical periodontitis, with dual primary endpoints of VAS pain and periapical inflammatory biomarkers (IL-8, Substance P by ELISA).
 
-(incomplete)
+No significant intergroup difference was found at any time point — postoperative pain 6/12/24/48 h (all p>0.05), percussion pain at 1 week (p=0.708), IL-8 reduction (p=0.123), or Substance P reduction (p=0.385) — with both groups achieving significant within-group improvement, positioning LLLT as a single-visit alternative for acute symptom control.
 
-(incomplete)
+The critical caveat is that CH's antimicrobial/disinfection role was deliberately not evaluated in this trial, so LLLT cannot be considered a replacement for CH where long-term canal disinfection is the primary goal; the study is also limited by single-canalled-teeth restriction and unblinded participants.
 
 ## 세줄요약
 
-단일근관 증상성 치근단치주염 RCT (n=46)에서 저출력레이저치료 (Low-Level Laser Therapy, LLLT)와 수산화칼슘 (Calcium Hydroxide, CH) 근관내 첩약은 수술후 통증·타진통·치근단 IL-8·물질P 감소가 통계적으로 동등(군간 모두 p>0.05)했고, LLLT가 단일내원 대체 옵션이 될 수 있으나 CH의 항균 역할은 평가하지 않았다.
+단일근관 증상성 치근단치주염 46명에서 LLLT(976 nm 다이오드, 0.5 W, 30초, 빈 근관 적용)와 수산화칼슘 근관내 첩약을 직접 비교한 최초 RCT — VAS 통증과 치근단 염증 표지자(IL-8·Substance P ELISA) 이중 1차 결과지표.
 
-(incomplete)
+모든 시점에서 군간 유의차 없음 — 술후 통증 6/12/24/48시간(모두 p>0.05)·1주 타진통(p=0.708)·IL-8 감소(p=0.123)·Substance P 감소(p=0.385) — 양 군 모두 군내 유의한 호전을 보여 LLLT가 급성 증상 조절 목적의 단일내원 대안으로 정립.
 
-(incomplete)
+핵심 한계: CH의 항균·소독 역할은 이 연구에서 의도적으로 평가하지 않아, 장기 근관 소독이 목적일 때 LLLT가 CH를 대체할 수 없음; 단일근관 치아 한정·피험자 비맹검 등 추가 한계.
 
 ## 1. Document Information
 
