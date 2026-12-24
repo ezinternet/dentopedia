@@ -15,19 +15,19 @@ Provides the foundational large-n (300 implant) clinical evidence that CT bone d
 
 ## Three-line Summary
 
-Retrospective clinical study (300 Brånemark Mk III TiUnite implants, 111 patients) finding strong correlations between CT bone density (HU), insertion torque, and ISQ, with failed implants showing markedly lower values on all three parameters.
+Retrospective clinical study (300 Brånemark Mk III TiUnite implants, 111 patients, 3.7-year mean follow-up) examining CT bone density (HU), insertion torque, and ISQ as predictors of implant success.
 
-(incomplete)
+CT bone density correlated strongly with both insertion torque (r=0.768) and ISQ (r=0.882, both p<0.001); failed implants (n=20) had markedly lower values across all three parameters (267 HU, 21.8 Ncm, 46.5 ISQ) vs successful implants (645 HU, 37.2 Ncm, 67.1 ISQ); site-specific density ranged from 846 HU (anterior mandible) to 403 HU (posterior maxilla).
 
-(incomplete)
+Preoperative CT-based bone density is an objective tool for anticipating low primary stability; 46.5 ISQ is the mean of the failed implants, not a tested cut-off.
 
 ## 세줄요약
 
-후향적 임상연구(임플란트 300개, 환자 111명)로, CT 골밀도(HU)·삽입토크·ISQ 사이에 강한 상관(r=0.76~0.88)을 확인했고, 실패한 임플란트는 세 지표 모두 현저히 낮았다.
+후향적 임상연구 (300개 임플란트, 111명, 평균 추적 3.7년): CT 골밀도 (Hounsfield Unit, HU), 삽입 토크 (Insertion Torque), 임플란트 안정성 지수 (Implant Stability Quotient, ISQ)의 성공 예측력 평가.
 
-(incomplete)
+CT 골밀도가 삽입 토크(r=0.768) 및 ISQ(r=0.882, 모두 p<0.001)와 강하게 상관; 실패 임플란트(n=20)는 세 지표 모두 현저히 낮음(267 HU, 21.8 Ncm, 46.5 ISQ vs 성공 645 HU, 37.2 Ncm, 67.1 ISQ); 부위별 골밀도: 하악 전치부 846 HU → 상악 구치부 403 HU.
 
-(incomplete)
+수술 전 CT 골밀도는 낮은 1차 안정성을 예상하는 데 유용하다; 46.5 ISQ는 실패 임플란트의 평균값이지 검증된 판별 임계값이 아니다.
 
 ## 1. Document Information
 
