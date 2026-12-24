@@ -19,7 +19,7 @@ Non-inferiority RCT (n=30) comparing perforated Ti-reinforced d-PTFE mesh alone 
 
 PTFE alone failed to demonstrate non-inferiority for absolute vertical bone gain (PTFE alone 4.5±2.1 vs PTFE+CM 4.1±2.7 mm; relative gain 79.2% vs 85.8%); complication rate 6.7% in both groups; bone density comparable.
 
-PTFE+CM produced more type-1 pseudo-periosteum, suggesting the collagen membrane compensates for cell-occlusion loss from mesh perforations; current evidence does not support omitting the CM.
+PTFE+CM more often had type-1 (none or <1 mm) pseudo-periosteum and less lacking bone volume, suggesting the collagen membrane may limit soft-tissue ingrowth; omitting it was not shown to be non-inferior, which is not proof that it is inferior.
 
 ## 세줄요약
 
@@ -27,7 +27,7 @@ PTFE+CM produced more type-1 pseudo-periosteum, suggesting the collagen membrane
 
 PTFE 단독의 절대 수직골증가 비열등성 입증 실패(PTFE 단독 4.5±2.1 vs PTFE+CM 4.1±2.7 mm; 상대 골증대 79.2% vs 85.8%); 합병증률 양군 6.7%; 골밀도 동등.
 
-PTFE+CM에서 type-1 가골막 발생 더 많아 CM이 연조직 침입을 차단함을 시사 — 현 근거상 CM 생략 지지 불가.
+PTFE+CM에서 1형(없음 또는 <1 mm) 가골막이 더 많고 부족 골량이 더 적어 CM이 연조직 침입을 줄일 수 있음을 시사 — 생략의 비열등성은 입증되지 않았으나, 열등하다고 입증된 것도 아님.
 
 ## 1. Document Information
 
@@ -59,11 +59,11 @@ PTFE+CM에서 type-1 가골막 발생 더 많아 CM이 연조직 침입을 차�
 - Effective regeneration rate: 72.3% ± 16.4% (PTFE+CM) vs 69.3% ± 17.9% (PTFE alone).
 - Complication rate: 6.7% in both groups.
 - Higher incidence of type-1 pseudo-periosteum in the PTFE+CM group.
-- Conclusion: non-inferiority of PTFE alone for absolute VBG was not established; however, both techniques gave comparable VBG, complication rates, and bone density. The higher type-1 pseudo-periosteum and lacking bone volume in PTFE+CM suggests adding a CM may help prevent soft-tissue ingrowth.
+- Conclusion: non-inferiority of PTFE alone for absolute VBG was not established; however, both techniques gave comparable VBG, complication rates, and bone density. Type-1 (none or <1 mm) pseudo-periosteum was more frequent with PTFE+CM, and lacking bone volume was greater with PTFE alone (580.7 ± 264.8 vs 394.0 ± 229.4 mm³, p = 0.048), so a CM may help prevent soft-tissue ingrowth. Note: the paper's abstract and conclusions place the greater lacking bone volume in PTFE+CM, but Table 2 and §3.4.3 show it was greater with PTFE alone.
 
 ## 5. Limitations and Future Work
 
-- Small sample (n=30); non-inferiority not met but groups numerically comparable — possible underpowering for the chosen margin.
+- Small sample (n=30); non-inferiority not met but groups numerically comparable — possible underpowering for the chosen margin. [inference]
 - Single highly experienced operator; generalizability limited.
 - 9-month mesh-removal timepoint; longer-term peri-implant outcomes not the focus of this report.
 
