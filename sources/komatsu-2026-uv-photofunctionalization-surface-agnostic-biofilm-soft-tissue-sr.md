@@ -18,19 +18,19 @@ This is the newest (2026) and broadest UV photofunctionalization systematic revi
 
 ## Three-line Summary
 
-Systematic review with qualitative synthesis (34 studies: 9 bacterial/biofilm + 13 soft-tissue + 13 clinical) framing UV photofunctionalization as a surface-agnostic, topography-preserving "positive-sum" reactivation technology — most consistently reducing early bacterial attachment/biofilm and enhancing fibroblast/epithelial sealing on Ti (and emerging on zirconia), with the strongest clinical signal being accelerated implant stability development.
+Systematic review with qualitative synthesis (34 studies: 9 bacterial/biofilm + 13 soft-tissue + 13 clinical) spanning titanium and zirconia — covering all three peri-implant health domains across both materials.
 
-(incomplete)
+UV photofunctionalization most consistently reduced early bacterial attachment/biofilm and enhanced fibroblast/epithelial sealing on titanium (emerging evidence on zirconia), with the strongest and most consistent clinical signal being accelerated implant stability development.
 
-(incomplete)
+Reframes UV-PF as a surface-agnostic, topography-preserving "positive-sum" reactivation strategy enabling zone-specific implant design; limited by heterogeneous protocols and absence of pooled effect estimates (abstract-only).
 
 ## 세줄요약
 
-체계적 문헌고찰(정성적 종합, 34편 = 세균/바이오필름 9 + 연조직 13 + 임상 13): UV 광기능화 (Photofunctionalization)를 표면형태를 바꾸지 않는 표면 비의존(surface-agnostic) "포지티브섬" 재활성화 기술로 재개념화 — 티타늄(및 신흥 지르코니아)에서 초기 세균 부착·바이오필름을 가장 일관되게 억제하고 섬유아세포/상피 봉쇄를 향상;
+체계적 문헌고찰 정성적 종합 (34편 = 세균/바이오필름 9 + 연조직 13 + 임상 13, 티타늄·지르코니아 모두 포함) — UV 광기능화 (Photofunctionalization, UV-PF)를 3개 임플란트 주위 건강 영역 × 2개 소재에 걸쳐 통합한 체계적 고찰.
 
-임상에서 가장 일관된 신호는 가속된 임플란트 안정성 발달.
+티타늄에서 초기 세균 부착·바이오필름 억제와 섬유아세포·상피 봉쇄 향상이 가장 일관된 소견(지르코니아는 신흥 근거); 임상에서 가장 일관된 신호는 가속된 임플란트 안정성 발달.
 
-(incomplete)
+UV-PF를 표면형태 보존형 표면 비의존 (surface-agnostic) "포지티브섬" 재활성화 기술로 재개념화, 구역별 표면형태 설계 전략 가능; 이질적 프로토콜·메타분석 없음·초록만 입수된 한계.
 
 ## 1. Document Information
 International Journal of Implant Dentistry, 2026 (published 2026-06-17). DOI 10.1186/s40729-026-00695-1. PMID 42310175. PMCID: none. From the Ogawa group (UCLA Weintraub Center lineage), same group as [[implants/surface/ogawa-2025-3d-theory-osseointegration-material-topography]] and [[implants/surface/park-2025-uv-photofunctionalization-osseointegration-soft-tissue]]. **Abstract-only — full text not retrieved** (pubmed-text branch, `full_text: false`); all content below is at the abstract level.
@@ -38,7 +38,7 @@ International Journal of Implant Dentistry, 2026 (published 2026-06-17). DOI 10.
 ## 2. Key Contributions
 - Reframes UV photofunctionalization (UV-PF) as a **surface-agnostic physicochemical reactivation technology**: it restores high surface energy and favorable surface chemistry *without altering the underlying surface architecture* (topography-preserving).
 - **"Positive-sum" / interface-first** thesis: conventional surface design forces trade-offs (micro-roughness boosts osteoconductivity but raises plaque-retention risk; smooth transmucosal surfaces discourage bacteria but with uncertain soft-tissue integration). UV-PF sidesteps the trade-off by improving interfacial biology independent of topography.
-- First UV-PF SR to jointly evaluate three peri-implant-health domains — bacterial/biofilm, soft-tissue sealing, human clinical — across both **titanium and zirconia**.
+- UV-PF SR jointly evaluating three peri-implant-health domains — bacterial/biofilm, soft-tissue sealing, human clinical — across both **titanium and zirconia**.
 - Clinical translation framing: enables **zone-specific topography selection** (smooth transmucosal + rough endosteal) while maximizing soft-tissue affinity and suppressing early colonization.
 
 ## 3. Methodology and Architecture
