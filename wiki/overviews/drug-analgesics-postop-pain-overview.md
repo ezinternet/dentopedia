@@ -73,7 +73,7 @@ relations:
 > - Opioid는 비-opioid 대비 우월하지 않음 — Feldman 2024 RCT(n=1,815)에서 Hydrocodone+APAP가 Ibuprofen+APAP보다 전 시점 열등. Oxycodone·Codeine·Tramadol은 Network MA에서 위약 동등. ADA opioid-sparing 가이드라인 지지.
 > - 투약 패턴은 **교대(alternate) > 동시(concurrent)** — Gaballah 2025 RCT(n=56)에서 alternate군 rescue 필요율 15% vs concurrent 53%(p=0.002). 각 약물 단일 dose 간격 8h 유지하며 4h마다 진통 들어가는 구조.
 > - Preemptive(술전) **NSAID**는 시술 유형 의존 — 매복 제3대구치엔 효과 약함(Costa 2015 Meta, P=0.22)이라 술후 즉시 first dose가 합리, 임플란트·치주엔 효과 있음(Gousias 2025 SR-MA)이라 술전 30–60분 Ibuprofen 400mg 합리.
-> - 단, **술전 corticosteroid는 매복 제3대구치에서 명확히 유효** — 술전 dexamethasone 4mg 근육주사 1회가 위약 대비 통증·개구량·부종 모두 개선(Tamgadge 2025 split-mouth RCT, n=60, day7 VAS 0.4 vs 1.6 p<0.001). NSAID-preemptive 무효(Costa)와 대비되는, 제3대구치 술전 약제의 핵심 옵션.
+> - 단, **술전 corticosteroid는 매복 제3대구치에서 유효 신호** — 술전 dexamethasone 4mg 근육주사 1회가 위약 대비 통증·개구량·부종 모두 개선(Tamgadge 2025 split-mouth 비무작위 위약대조, n=60, day7 VAS 0.4 vs 1.6 p<0.001). NSAID-preemptive 무효(Costa)와 대비되는, 제3대구치 술전 약제의 핵심 옵션.
 > - **진통 목적 코르티코스테로이드 (2026-09-13 근거 교체)**: ADA 위탁 SR(Miroshnychenko 2023, 40 RCT)에서 위약 대비 통증 감소 6h −8.79·24h −8.89(0–100 VAS) — 사전 지정 무의미 임계치(10점) 미만이라 ADA Rec 1.5 반대 권고의 근거; 약제·용량·경로를 가른 NMA(Canellas 2022, 61 RCT)에선 **덱사메타손 (Dexamethasone) 8mg 점막하만** 술후 1·2일 통증 유의 감소. 이전 판의 앵커였던 Markiewicz 2008(통증 비유의)·Almeida 2019는 각각 대체됨(superseded). 부종·개구제한 목적의 약제·용량·경로 선택은 [[overviews/drug-corticosteroids-perioperative-dentistry-overview]].
 > - 근관치료(Endodontics)는 **시간대 의존 약제 선택** — 즉각(6–8h) 진통은 Diclofenac+APAP(MD −6.28) 또는 Ketorolac(SMD −0.82, rescue RR 0.50)이 최강이나 12–24h엔 위약 수준으로 소실(Kelidari 2026 NMA, Ping 2026 SR-MA); 12–24h 지속엔 Naproxen·Novafen이 우수. 술전 통증 prevalence 81%(Pak 2011) → 술전 통증 있으면 Ibuprofen 600mg(Smith 2017), 비가역 치수염엔 Diclofenac K 50mg(Vatankhah 2023), 심한 통증엔 corticosteroid 보조(Di Spirito 2022).
 > - 이상반응(Adverse Event, AE)에서 NSAID를 "위험"으로 내리지 말 것 — 제3대구치 단회 NSAID 단독이 SUCRA 안전성 최하위지만 **위약이 2위**라 노세보(nocebo, 부정적 기대) 효과가 주된 기전; AE는 경미·일시적 오심 수준(Magesty 2026 NMA, 28 RCT n=5,306, 확실성 매우 낮음~낮음). 효능 우위가 단회 AE를 압도 → NSAID 1차 유지.
@@ -91,7 +91,7 @@ relations:
 
 Synthesis of 47 papers (19 SR+MA/network MA, 3 SR, 6 RCTs, 3 retrospective cohorts, 10 narrative reviews, 6 guideline/consensus documents) on acute dental pain management, anchored by the 2024 ADA clinical practice guideline (Carrasco-Labra 2024, JADA 155:102-117) — the first systematically developed ADA guideline: nonopioid first-line (NSAID alone or + acetaminophen 500 mg) for all scenarios; opioids recommended AGAINST after simple extraction; optional opioid-combination second line reserved for rare inadequate control after surgical extraction (lowest dose, fewest tablets, rarely >3 days); corticosteroids recommended AGAINST as analgesic adjuncts (Conditional, Very Low) because their pooled pain reduction falls below a 10-point triviality threshold (Miroshnychenko 2023 SR, 40 RCTs) — anti-edema and anti-trismus use is out of scope.
 
-Preemptive NSAIDs do not help for impacted third molars (Costa 2015 meta, p=0.22) but benefit implant/periodontal surgery (Gousias 2025 SR+MA); a single preoperative dexamethasone 4 mg IM clearly improves third-molar pain/swelling/trismus (Tamgadge 2025 split-mouth RCT, day-7 VAS 0.4 vs 1.6, p<0.001); endodontic analgesia is time-dependent — diclofenac+APAP or ketorolac dominate at 6–8 h (MD −6.28; SMD −0.82, rescue RR 0.50) but fade by 24 h, where naproxen/Novafen sustain (Kelidari 2026 NMA; Ping 2026 SR+MA).
+Preemptive NSAIDs do not help for impacted third molars (Costa 2015 meta, p=0.22) but benefit implant/periodontal surgery (Gousias 2025 SR+MA); a single preoperative dexamethasone 4 mg IM improved, in one non-randomised trial, third-molar pain/swelling/trismus (Tamgadge 2025 split-mouth non-randomised trial, day-7 VAS 0.4 vs 1.6, p<0.001); endodontic analgesia is time-dependent — diclofenac+APAP or ketorolac dominate at 6–8 h (MD −6.28; SMD −0.82, rescue RR 0.50) but fade by 24 h, where naproxen/Novafen sustain (Kelidari 2026 NMA; Ping 2026 SR+MA).
 
 Single-dose NSAID adverse-event ranking is largely nocebo — plain placebo ranked second-most "harmful" in 28-RCT NMA (Magesty 2026, n=5,306, very-low-to-low certainty) — do not demote NSAIDs from first-line; avoid in renal impairment (NSAID AKI OR 1.98, Gomes 2025) and avoid selective COX-2 inhibitors for implant patients (osseointegration risk).
 
@@ -99,7 +99,7 @@ Single-dose NSAID adverse-event ranking is largely nocebo — plain placebo rank
 
 치과 급성 통증 47편(SR+MA·Network MA 19·SR 3·RCT 6·후향 3·narrative 10·지침·합의 6) 통합: **2024 ADA 공식 CPG**(Carrasco-Labra 2024)가 최초 체계적 지침 — 전 시나리오 비오피오이드 1선(NSAID 단독 또는 + APAP 500mg); 단순 발치는 오피오이드 반대 권고, 외과 발치는 불충분 시에만 오피오이드 2선; 코르티코스테로이드 진통 보조는 반대 권고(통증 감소가 무의미 임계치 미만, Miroshnychenko 2023 SR; 부종·개구제한 목적은 범위 밖); 이부프로펜 (Ibuprofen) 400mg + 아세트아미노펜 (APAP) 병용이 NNT ≈1.5 최강(Miroshnychenko 2023 NMA 82 RCT n=9,095).
 
-술전 NSAID는 제3대구치엔 약함(Costa 2015 p=0.22), 임플란트·치주엔 유효(Gousias 2025 SR+MA); 술전 Dexamethasone 4mg IM은 제3대구치 통증·개구·부종 모두 개선(Tamgadge 2025 split-mouth, day-7 VAS 0.4 vs 1.6 p<0.001, 항염 목적이므로 ADA CPG 범위 밖); 근관치료는 시간대 의존 — Diclofenac+APAP·Ketorolac이 6–8h 최강(SMD −0.82, rescue RR 0.50), Naproxen·Novafen이 24h 지속.
+술전 NSAID는 제3대구치엔 약함(Costa 2015 p=0.22), 임플란트·치주엔 유효(Gousias 2025 SR+MA); 술전 Dexamethasone 4mg IM은 한 비무작위 시험에서 제3대구치 통증·개구·부종 개선(Tamgadge 2025 split-mouth, day-7 VAS 0.4 vs 1.6 p<0.001, 항염 목적이므로 ADA CPG 범위 밖); 근관치료는 시간대 의존 — Diclofenac+APAP·Ketorolac이 6–8h 최강(SMD −0.82, rescue RR 0.50), Naproxen·Novafen이 24h 지속.
 
 단회 NSAID AE 순위는 주로 nocebo(Magesty 2026 NMA n=5,306, 위약이 2위) → NSAID 1차 유지; 신부전(AKI OR 1.98, Gomes 2025)·임플란트 환자(선택적 COX-2 골유착 저해)에선 회피.
 
@@ -113,7 +113,7 @@ Single-dose NSAID adverse-event ranking is largely nocebo — plain placebo rank
 2. **발치 유형이 오피오이드 허용 범위를 가름 (ADA 2024 CPG)** — 단순 발치는 오피오이드 반대 권고; 외과 발치만 불충분 시 2선 옵션(≤3일). 코르티코스테로이드 진통 보조 추가도 반대 권고.
 3. **Opioid는 비-opioid 대비 우월하지 않음** — Feldman 2024 RCT(n=1,815), Watson 2022 SR-MA.
 4. **Acetaminophen·Ibuprofen 교대(alternate) 투약이 동시(concurrent)보다 우월** — Gaballah 2025 RCT.
-5. **Preemptive NSAID 효과는 시술 유형 의존** — third molar엔 약함(Costa 2015), 치주·임플란트엔 유효(Gousias 2025). 반면 **술전 corticosteroid(dexamethasone 4mg)는 third molar에 명확히 유효**(Tamgadge 2025) — 이는 항염·항부종 목적으로 ADA CPG 반대 권고 범위 밖.
+5. **Preemptive NSAID 효과는 시술 유형 의존** — third molar엔 약함(Costa 2015), 치주·임플란트엔 유효(Gousias 2025). 반면 **술전 corticosteroid(dexamethasone 4mg)는 third molar에 유효 신호**(Tamgadge 2025) — 이는 항염·항부종 목적으로 ADA CPG 반대 권고 범위 밖.
 6. **근관치료 진통은 시간대 의존** — 6–8h엔 Diclofenac+APAP·Ketorolac, 24h엔 Naproxen·Novafen(Kelidari 2026, Ping 2026).
 7. **단회 NSAID의 AE 순위는 대부분 nocebo** — 효능 우위가 압도하므로 1차 유지(Magesty 2026).
 8. **NSAID 처방 시 신기능·심혈관·골유착 고려**.
@@ -219,7 +219,7 @@ Metamizole (a pyrazolone) was the single most common cause of SJS/TEN in a 17-ye
 | Alternate > Concurrent 투약 | 중간 (RCT n=56) | Gaballah 2025 |
 | Third molar preemptive 효과 약함 | 중간 (Meta n=420) | Costa 2015 |
 | 치주·임플란트 preemptive 효과 있음 | 중간 (SR 18 RCT, MA 7편; 술후 8시간까지) | Gousias 2025 |
-| 술전 Dexamethasone 4mg이 third molar 통증·부종·개구 개선 | 중간 (split-mouth RCT n=60) | Tamgadge 2025 |
+| 술전 Dexamethasone 4mg이 third molar 통증·부종·개구 개선 | 낮음 (split-mouth 비무작위 n=60) | Tamgadge 2025 |
 | Endo 단회 진통은 시간대 의존 (6–8h Diclofenac+APAP > 24h Naproxen/Novafen) | 중간-강함 (NMA n=347) | Kelidari 2026 |
 | Ketorolac이 endo 6h 통증·rescue(RR 0.50) 우수, 12–24h 소실 | 강함 (SR-MA 7 RCT) | Ping 2026 |
 | 단회 NSAID AE 순위는 nocebo 주도 (NSAID 1차 유지) | 낮음 (NMA n=5,306, 확실성 낮음) | Magesty 2026 |
@@ -259,7 +259,7 @@ Metamizole (a pyrazolone) was the single most common cause of SJS/TEN in a 17-ye
 - [[drug/analgesics/kelidari-2026-single-dose-oral-postoperative-endodontic-pain-sr-ma]] — extends: endo 단회 진통제 시간대별 NMA — 6–8h Diclofenac+APAP, 24h Naproxen/Novafen (sr+ma/NMA, 2026)
 - [[drug/analgesics/ping-2026-ketorolac-root-canal-pain-sr-ma]] — refines: Ketorolac이 endo 6h 통증·rescue(RR 0.50) 우수하나 12–24h 소실 (sr+ma, 2026)
 - [[drug/analgesics/magesty-2026-adverse-events-oral-analgesics-third-molar-nma]] — refines: 제3대구치 단회 NSAID AE 순위는 nocebo 주도 → NSAID 1차 유지 (sr+ma/NMA, 2026)
-- [[drug/analgesics/tamgadge-2025-preoperative-dexamethasone-third-molar-pain-swelling-trismus]] — contradicts/extends: NSAID-preemptive 무효(Costa)와 달리 술전 dexamethasone은 third molar에 유효 (rct, 2025)
+- [[drug/analgesics/tamgadge-2025-preoperative-dexamethasone-third-molar-pain-swelling-trismus]] — contradicts/extends: NSAID-preemptive 무효(Costa)와 달리 술전 dexamethasone은 third molar에 유효 (비무작위, 2025)
 - [[drug/analgesics/altuhafy-2026-tenoxicam-postoperative-dental-pain-sr]] — extends: oxicam 계열 tenoxicam 근거 추가 (대체 NSAID 옵션) (sr, 2026)
 - [[drug/analgesics/breidung-2025-epidemiological-characteristics-prognostic-scoring]] — 17년 SJS/TEN 68례: 메타미졸(피린계) 단일 최다 원인(8건, 사망률 51%) — 피린계 알레르기의 임상적 심각도 근거 (retrospective, 2025)
 - [[drug/analgesics/franco-de-la-torre-2021-analgesic-efficacy-etoricoxib-following-third]] — SR+MA (8 high-quality trials, 6 pooled): etoricoxib 120 mg reduced the number of patients needing rescue analgesia vs ibuprofen 400 mg (p=0.00001), adverse effects no different (§1) (sr+ma, 2021)
