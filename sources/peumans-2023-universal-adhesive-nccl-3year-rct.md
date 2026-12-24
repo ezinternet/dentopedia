@@ -14,19 +14,19 @@ Universal adhesive의 ER vs SEE 적용 모드 비교 3년 RCT. 기존 [[resin-bo
 
 ## Three-line Summary
 
-Split-design RCT (51 patients, 251 NCCLs) showing Clearfil Universal Bond Quick performs equivalently in etch-and-rinse vs self-etch-with-selective-enamel-etching modes at 3 years (success 82.6% vs 83.8%;
+3-year RCT (KU Leuven; 51 patients, 251 NCCLs, 90% recall) comparing Clearfil Universal Bond Quick in etch-and-rinse (ER) vs selective-enamel-etch self-etch (SEE) modes for composite NCCL restoration; FDI criteria assessed at baseline, 1, and 3 years.
 
-retention 87.2% vs 86.3%).
+Overall success rates were 82.6% (ER) vs 83.8% (SEE) and retention 87.2% vs 86.3% — no statistically significant difference on any FDI parameter including marginal staining, marginal adaptation, fracture, or postoperative sensitivity; 38 total failures (19 per group).
 
-(incomplete)
+The ER and SEE modes of a "no-wait" low-HEMA universal adhesive did not differ significantly for NCCL restoration; marginal degradation accumulates slowly but acceptably over 3 years regardless of mode.
 
 ## 세줄요약
 
-NCCL 251개 3년 RCT — Clearfil Universal Bond Quick의 ER 모드와 SEE 모드가 성공률(82.6% vs 83.8%)·유지율(87.2% vs 86.3%)에서 유의차 없음.
+3년 RCT (KU Leuven; 51명, NCCL 251개, 재내원율 90%): Clearfil Universal Bond Quick(CUBQ)의 etch-and-rinse(ER)와 selective-enamel-etch self-etch(SEE) 두 모드를 FDI 기준으로 기저치, 1년, 3년에 평가.
 
-(incomplete)
+전체 성공률 ER 82.6% vs SEE 83.8%, 유지율 87.2% vs 86.3% — 변연착색, 변연적합도, 파절, 술후 과민증 등 모든 FDI 항목에서 두 모드 간 유의차 없음; 총 38개 실패(군당 19개).
 
-(incomplete)
+"No-wait" 저HEMA universal adhesive의 ER·SEE 두 모드는 NCCL 수복에서 유의한 차이가 없으며, 3년에 걸쳐 변연 열화가 완만하게 축적되나 모두 임상적으로 허용 범위 내.
 
 ## 1. Document Information
 - J Adhes Dent 2023;25:133-146. DOI 10.3290/j.jad.b4186751. CC BY 4.0. KU Leuven (BIOMAT, Van Meerbeek group).
