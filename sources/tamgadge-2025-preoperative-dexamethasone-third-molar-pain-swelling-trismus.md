@@ -15,23 +15,23 @@ text_filename: tamgadge-2025-preoperative-dexamethasone-third-molar-pain-swellin
 
 ## Why Ingested
 
-[[drug/analgesics/satpathi-2024-corticosteroids-dentistry-review]]가 치과 코르티코스테로이드 사용을 narrative하게 개괄하는 데 비해, 이 split-mouth RCT는 단일 술전 IM dexamethasone 4 mg가 매복 하악 제3대구치 발치 후 통증·부종·개구제한을 실제 수치로 줄이는지 placebo와 직접 대조해 보강한다. 술전 corticosteroid를 third-molar swelling/trismus 관리 근거로 사용.
+[[drug/analgesics/satpathi-2024-corticosteroids-dentistry-review]]가 치과 코르티코스테로이드 사용을 narrative하게 개괄하는 데 비해, 이 split-mouth 비무작위 시험은 단일 술전 IM dexamethasone 4 mg가 매복 하악 제3대구치 발치 후 통증·부종·개구제한을 실제 수치로 줄이는지 placebo와 직접 대조해 보강한다. 술전 corticosteroid를 third-molar swelling/trismus 관리 근거로 사용.
 
 ## Three-line Summary
 
-Split-mouth single-blind placebo-controlled trial (n=60 bilateral impacted mandibular third molars): a single preoperative 4 mg IM dexamethasone significantly lowered postoperative VAS pain (day 2: 1.2 vs 2.3;
+Split-mouth single-blind placebo-controlled trial without randomisation of sides (n=60, 18–30 years, bilateral impacted mandibular third molars): 4 mg IM dexamethasone before the right side versus sterile water before the left.
 
-day 7: 0.4 vs 1.6, both p<0.001), improved mouth opening (3.5 vs 2.7 cm, p<0.001), and reduced facial swelling by day 7 (2.1 vs 2.8 cm, p=0.04), with no adverse reactions.
+The dexamethasone side had lower VAS pain at day 2 (1.2 vs 2.3) and day 7 (0.4 vs 1.6, both p<0.001), better mouth opening (3.5 vs 2.7 cm, p<0.001) and less swelling at day 7 (2.1 vs 2.8 cm, p=0.04); no adverse reactions were reported.
 
-(incomplete)
+The authors recommend it routinely; side was fixed rather than randomised, only the patient was blinded and it is a single study, so the effect size is uncertain [inference].
 
 ## 세줄요약
 
-split-mouth 단일맹검 위약대조 시험 (n=60, 양측 매복 하악 사랑니): 술전 dexamethasone 4 mg 근육주사 1회가 위약 대비 술후 통증(2일 1.2 vs 2.3, 7일 0.4 vs 1.6, p<0.001), 개구량(3.5 vs 2.7 cm, p<0.001)을 유의하게 개선하고 7일째 부종도 줄였으며(2.1 vs 2.8 cm, p=0.04) 이상반응은 없었다.
+좌우 배정을 무작위화하지 않은 분악(split-mouth) 단일맹검 위약대조 시험(n=60, 18–30세, 양측 매복 하악 사랑니): 우측은 술전 dexamethasone 4 mg 근육주사, 좌측은 멸균수.
 
-(incomplete)
+Dexamethasone 측에서 통증(VAS 2일 1.2 vs 2.3, 7일 0.4 vs 1.6, 모두 p<0.001)과 개구량(3.5 vs 2.7 cm, p<0.001), 7일 부종(2.1 vs 2.8 cm, p=0.04)이 더 좋았고 이상반응 보고 없음.
 
-(incomplete)
+저자들은 상시 투여를 권하지만, 좌우가 고정 배정이고 환자만 눈가림된 단일 연구라 효과 크기는 불확실 [추론].
 
 ## 1. Document Information
 
@@ -40,7 +40,7 @@ split-mouth 단일맹검 위약대조 시험 (n=60, 양측 매복 하악 사랑�
 - **Journal**: Journal of Pharmacy & Bioallied Sciences 2025;18(2):105–107
 - **DOI**: 10.4103/jpbs.jpbs_466_25
 - **PMID**: 42005489 / **PMCID**: PMC13086388
-- **Design**: Split-mouth, single-blind, placebo-controlled clinical trial (RCT-type bilateral design)
+- **Design**: Split-mouth, single-blind, placebo-controlled clinical trial; sides not randomised (right = dexamethasone)
 
 ## 2. Key Contributions
 
