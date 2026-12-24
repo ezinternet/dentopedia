@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Prospective 4-arm RCT (n=28, 7/group), mandibular extraction with IANB: chair-side buffering (0.2 mL 8.4% NaHCO3 into 2 mL cartridge) significantly accelerated onset of all anesthetic milestones (first symptom, lip numbness, subjective, objective) for both 2% lidocaine and 4% articaine;
+Prospective 4-arm RCT (n=28, 7/group) of mandibular extraction IANB comparing all four combinations of buffering (chair-side 8.4% NaHCO₃) × drug (2% lidocaine vs 4% articaine with 1:100,000 adrenaline).
 
-buffered articaine was fastest overall (objective onset 84 s vs 181 s for non-buffered lidocaine), while VAS pain during extraction did not differ across groups (χ²=4.107, p=0.250).
+Onset differed significantly among the four groups at every milestone, though only some pairwise contrasts were significant; buffered articaine was fastest (objective onset 84 s) vs non-buffered lidocaine (181 s, p<0.001); extraction VAS did not differ across groups (χ²=4.107, p=0.250).
 
-(incomplete)
+Buffering tended to accelerate onset but does not reduce intraoperative surgical pain — the benefit is "start sooner," not "hurt less during extraction"; small sample (n=7/arm) limits pairwise conclusion strength.
 
 ## 세줄요약
 
-전향적 4-군 RCT (n=28, 군당 7명), 하악 발치 IANB: chair-side buffering(2 mL 카트리지에 8.4% 중탄산나트륨 0.2 mL 치환)이 2% 리도카인·4% 아티카인 모두에서 마취 발현(첫 증상·입술 마비·주관·객관)을 유의하게 단축;
+전향적 4-군 RCT (n=28, 군당 7명): 하악 발치 IANB — buffering(chair-side 8.4% NaHCO₃) × 약물(2% 리도카인 vs 4% 아티카인/1:100,000 아드레날린) 4가지 조합 동시 비교.
 
-buffered articaine이 가장 빠름(객관적 발현 84초 vs non-buffered lidocaine 181초).
+모든 발현 시점에서 4군 간 유의차가 있었으나 쌍별 비교는 일부만 유의; buffered articaine 최속(객관적 발현 84초) vs non-buffered 리도카인(181초, p<0.001); 발치 중 VAS는 군간 차이 없음(χ²=4.107, p=0.250).
 
-단, 발치 중 VAS 통증은 4군 간 차이 없음(χ²=4.107, p=0.250).
+Buffering은 발현을 단축하는 경향이나 술중 통증 감소 효과 없음 — "더 빨리 마취", "덜 아프게 수술"이 아님; 군당 n=7의 소표본으로 쌍별 비교 신뢰도 제한.
 
 ## 1. Document Information
 
