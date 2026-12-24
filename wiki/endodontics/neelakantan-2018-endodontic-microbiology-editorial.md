@@ -20,7 +20,7 @@ relations:
 
 ## Three-line Summary
 
-Editorial introducing the "Endodontic Microbiology" special issue of Dentistry Journal (2018), authored by Prashant Neelakantan; provides conceptual framing rather than primary data.
+Editorial introducing the "Endodontic Microbiology" special issue of Dentistry Journal (2018), authored by Prasanna Neelakantan; provides conceptual framing rather than primary data.
 
 Pulpal and periradicular infections are defined as biofilm-mediated, with antimicrobial resistance arising from both the structural properties of the biofilm and the dynamics of polymicrobial interactions among its components.
 
@@ -28,7 +28,7 @@ Understanding biofilm biology — EPS matrix, quorum sensing, persistent infecti
 
 ## 세줄요약
 
-Prashant Neelakantan이 작성한 『Dentistry Journal』 2018년 근관치료 미생물학 특집호 서문 사설로, 원자 데이터 없이 개념 정리만을 제공한다.
+Prasanna Neelakantan이 작성한 『Dentistry Journal』 2018년 근관치료 미생물학 특집호 서문 사설로, 원자 데이터 없이 개념 정리만을 제공한다.
 
 치수·치근단 감염은 바이오필름 매개로 규정되며, 항균 저항성은 바이오필름의 구조적 특성과 다균종 상호작용 역학 양쪽에서 비롯된다고 프레임화한다.
 
