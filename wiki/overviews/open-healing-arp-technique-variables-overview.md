@@ -30,7 +30,7 @@ tags: [overview, alveolar-ridge-preservation, open-healing, flapless, suture-tec
 > - **[2026-09-14 신규] 탈회상아질기질(DDM) 6개월 치수 동등·완전흡수 — Benekou 잔존 20.49% 문제를 자가 재료로 해결**(Xu 2026, 단일맹검 RCT n=50, CBCT+생검 n=10): 3개월 초기 수축 DDM 다소 크나 6개월 동등; 조직학 DDM=파골세포성흡수+성숙신생골 vs DBBM=비흡수 잔류. Friedmann SCLC/HA 패턴과 동방향 — 완전흡수 자가재료 RCT 근거.
 > - 근거 한계: Park 그룹 연작은 모두 소규모(n=11~20) 단일기관 RCT — 검정력 한계, 환자중심결과(PROM) 거의 부재, 장기(>5년) 추적 빈약.
 > - 최종 판단은 원장 몫 — ladder는 임상 근거의 외삽이며 PROM 직접 근거는 빈약함.
-> - **[2026-12-23 보강] 막 없는 개방치유의 무작위 근거**: Kim 2024(단일맹검 3군 RCT, 50명 완료, 180일) — 콜라겐 함유 이종골(DBBM-C)을 막 없이 개방치유해도 84–180일 치조제 부피가 유지(+0.72%)된 반면 자연치유는 감소(−2.10%, p=0.026). 유리치은이식(Free Gingival Graft, FGG) 덮개는 치조정 1 mm 하방의 수평 흡수만 추가로 줄임(p=0.049). Jung 2013(4군 RCT, 40명)에서도 덮개 종류(콜라겐 매트릭스 vs 자가 연조직)는 차이 없음 — '덮개의 종류보다 이식재 유무'라는 축 2의 결론과 일치.
+> - **[2026-12-23 보강] 막 없는 개방치유의 무작위 근거**: Kim 2024(단일맹검 3군 RCT, 50명 완료, 180일) — 84–180일 3 mm 하방 폭 변화는 콜라겐 함유 이종골(DBBM-C)+유리치은이식(Free Gingival Graft, FGG) +0.72 mm, DBBM-C 개방치유 +0.10 mm, 자연치유 −0.37 mm(p=0.026; 대조군 vs FGG). 1 mm 하방 흡수도 FGG 군만 대조군보다 유의하게 적음(p=0.049). DBBM-C 개방치유 단독의 우위는 확인되지 않음. Jung 2013(4군 RCT, 40명)에서도 덮개 종류(콜라겐 매트릭스 vs 자가 연조직)는 차이 없음 — '덮개의 종류보다 이식재 유무'라는 축 2의 결론과 일치.
 
 ## Three-line Summary
 
@@ -71,10 +71,10 @@ Graft 압축력은 신호가 갈린다. Cho 2017(RCT, 완료 20)은 더 큰 압�
 
 | Paper | Design | Result |
 |---|---|---|
-| [[bone-regeneration/ridge-preservation/kim-2024-collagenated-xenograft-arp-rct]] | single-blind 3-arm RCT, n=50 completed, 180 days | DBBM-C with open healing (no membrane) or with a free gingival graft seal vs spontaneous healing. Volume at 3 mm below the crest, day 84–180: +0.72% vs −2.10% (p=0.026). The graft seal added a crestal benefit only (horizontal, 1 mm level, p=0.049). ISQ ≥70 in all groups |
+| [[bone-regeneration/ridge-preservation/kim-2024-collagenated-xenograft-arp-rct]] | single-blind 3-arm RCT, n=50 completed, 180 days | DBBM-C with open healing (no membrane) or with a free gingival graft seal vs spontaneous healing. Width at 3 mm, day 84–180: +0.72 mm with the graft seal, +0.10 mm with open healing, −0.37 mm spontaneous (p=0.026, seal vs control). At 1 mm, only the seal group lost significantly less than control (p=0.049). ISQ >70 in all groups |
 | [[bone-regeneration/ridge-preservation/jung-2013-radiographic-evaluation-different-techniques-ridge]] | 4-arm RCT, n=40, 6 months (abstract only) | width change 1 mm below the crest: DBBM-C with collagen matrix −1.2 mm, with soft-tissue punch −1.4 mm, spontaneous healing −3.3 mm, coated β-TCP −6.1 mm; the two covers did not differ |
 
-Together with Khehra 2025 (membrane adds nothing over collagenated xenograft) this gives three randomized trials pointing the same way: once a collagen-containing xenograft fills the socket, the cover is a secondary variable. The exception is the most coronal millimetre, where a soft-tissue seal helped in Kim 2024. That matters mainly in the esthetic zone. Jung 2013 also shows that the graft itself can be the wrong choice: coated β-TCP lost more width than leaving the socket alone. Kim 2024's volume comparison covers the late phase (day 84–180), so it does not show that open healing prevents the early collapse.
+Together with Khehra 2025 (membrane adds nothing over collagenated xenograft) this gives three randomized trials pointing the same way: once a collagen-containing xenograft fills the socket, the cover is a secondary variable. The exception is the most coronal millimetre, where a soft-tissue seal helped in Kim 2024. That matters mainly in the esthetic zone. Jung 2013 also shows that the graft itself can be the wrong choice: coated β-TCP lost more width than leaving the socket alone. Kim 2024's shown benefits belong to the grafted and sealed group, so it does not show that open-healing graft alone beats spontaneous healing.
 
 ### 축 3 — 부위·해부가 결과의 상한을 정한다
 Arroteia 2025(후방부 4군 RCT, n=22/군)에서 graft(±티타늄 막)는 수직 보존을 개선했지만 수평 소실은 전 군에서 유의하게 발생했다 — 후방 발치와에서 협측판 흡수는 술기로 완전히 막지 못한다. Avila-Ortiz 2019(SR+MA, 22 RCT, 9 modality)는 대부분 modality가 자연치유 대비 치수 소실을 줄이지만 단일 우월 modality는 없고 PROM 비교는 불가능하다고 결론 — modality 미세 선택보다 "ARP를 하느냐"가 1차 변수임을 시사. [확인](SR+MA)
