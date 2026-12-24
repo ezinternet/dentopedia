@@ -14,18 +14,20 @@ tags: [proximal-contact-loss, food-impaction, implant-prosthesis, prospective]
 ---
 
 ## Three-line Summary
-7-year prospective study (150 patients, 234 posterior implant-fixed prostheses on 384 implants, 299 proximal contacts, Korea) using Kaplan–Meier and Cox regression to quantify PCL prevalence and identify risk factors.
 
-PCL developed in 59.9% of proximal contacts (179/299); Cox regression identified mesial proximal-contact position, lower adjacent-tooth alveolar bone level, and maxillary jaw position as significant independent predictors.
+Prospective study with follow-up to 7 years (150 patients, 234 posterior implant-fixed prostheses on 384 implants, 299 proximal contacts), using Kaplan–Meier and Cox regression.
 
-The high cumulative PCL rate over 7 years and the role of adjacent-tooth bone support underscore the need for pre-prosthetic periodontal assessment and long-term radiographic follow-up.
+Proximal contact loss (PCL), defined as a contact gap over 50 μm, occurred at 179 of 299 contacts (59.9%); mesial contact position, lower bone level of the adjacent tooth and maxillary position were significant factors.
+
+PCL should be explained to patients as a common complication and checked at recall, especially at mesial maxillary contacts next to teeth with reduced bone support [inference].
 
 ## 세줄요약
-7년 전향 코호트(한국·150명·IFP 234개·299 proximal contact): Kaplan–Meier·Cox 회귀로 PCL 발생률과 위험인자를 장기 추적.
 
-7년간 접촉점의 59.9%(179/299)에서 PCL 발생; Cox 회귀 유의 독립인자: mesial 접촉 위치·인접치 치조골 지지 저하·상악 위치.
+최대 7년 추적한 전향적 연구(150명, 구치부 임플란트 고정성 보철물 234개/임플란트 384개, 인접접촉 299개)로 Kaplan–Meier와 Cox 회귀를 사용했다.
 
-7년간 누적 PCL 59.9%라는 높은 발생률과 인접치 골지지의 역할을 고려해 보철 전 치주 평가와 장기 방사선 추적이 필요하다.
+접촉 간극 50 μm 초과로 정의한 인접접촉 상실(Proximal Contact Loss, PCL)은 299개 중 179개(59.9%)에서 발생했다; 근심 접촉, 인접치의 낮은 골 수준, 상악 위치가 유의한 인자였다.
+
+PCL은 흔한 합병증으로 미리 설명하고 정기검진에서 확인해야 하며, 골 지지가 줄어든 치아 옆의 상악 근심 접촉은 특히 살펴야 한다 [추론].
 
 ## Summary
 This 7-year prospective study followed 150 patients restored with 234 posterior implant-fixed prostheses (IFPs) supported by 384 implants, recruited 2009–2014 and followed to mid-2016. Proximal contact tightness was recorded with calibrated aluminum strips, with proximal contact loss (PCL) defined as a tightness gap exceeding 50 μm. Among 299 proximal contacts, 179 (59.9%) developed PCL. Kaplan–Meier/log-rank analysis identified adjacent-tooth bone level, adjacent-tooth root configuration, proximal-contact position, and jaw position as significant; Cox proportional-hazards regression retained proximal-contact position, adjacent-tooth bone level, and jaw position. The authors conclude that lower alveolar bone support of adjacent teeth, maxillary IFP location, and the mesial site are associated with higher PCL incidence, framing PCL as a multifactorial prosthetic complication.
