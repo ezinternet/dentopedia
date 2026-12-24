@@ -19,19 +19,19 @@ Xerostomia (구강건조증, incl. Sjögren·radiation·medication causes) is th
 
 ## Three-line Summary
 
-Systematic review (16 studies, 1227 patients) showing xerostomia roughly doubles–triples restoration failure (HR ~2.6–2.9, recurrent caries) while implant survival stays >90% except in radiation-induced cases;
+Systematic review (16 studies, 1227 patients; no meta-analysis) — a cross-modality synthesis of xerostomia's impact on restorations, implants, periodontal therapy, prostheses, and patient-reported outcomes across Sjögren's, radiation-induced, medication-induced, and other etiologies.
 
-no major periodontal-therapy penalty;
+Xerostomia roughly doubles–triples restoration failure risk (HR ~2.6–2.9, driven by recurrent caries); implant survival remains >90% average (~94%) in autoimmune xerostomia but is distinctly lower in radiation-induced cases (~86.7% success, Albrektsson criteria, early first-year failures); periodontal therapy may be modestly compromised.
 
-evidence GRADE low-to-moderate, RoB moderate-to-serious.
+GRADE certainty is low-to-moderate throughout, most studies have high to serious risk of bias; in clinical practice, xerostomic patients need high-fluoride regimens and more cautious implant case selection in post-radiotherapy settings.
 
 ## 세줄요약
 
-체계적 문헌고찰 (16편, 환자 1227명) — 구강건조증(Xerostomia)은 보철물(restoration) 실패를 약 2.6~2.9배 높이고(재발우식, recurrent caries) 임플란트 생존율은 방사선유발 외에는 90% 이상 유지되며, 치주치료 결과 차이는 뚜렷하지 않음.
+체계적 문헌고찰 (16편, n=1227; 메타분석 불가) — 구강건조증(Xerostomia)이 보철물·임플란트·치주치료·의치·PRO에 미치는 영향을 쇼그렌·방사선·약물 유발 등 원인별로 비교한 교차 치료방식 종합.
 
-근거수준 GRADE 낮음~중등도, 비뚤림위험 중등도~심각.
+구강건조증은 수복물 실패 HR ~2.6–2.9배 상승(재발 우식 주원인); 임플란트 생존율은 자가면역 원인(쇼그렌)에서 ~94% 유지, 방사선 유발에서 ~86.7%(Albrektsson 기준)로 유의하게 낮고 첫 1년 내 조기 실패; 치주치료는 다소 불리할 수 있음.
 
-(incomplete)
+GRADE 근거수준 낮음~중등도, 대부분 연구가 높음~심각 비뚤림; 구강건조증 환자에서 고불소 예방 강화 + 방사선 유발 시 임플란트 증례 선정 신중이 임상 핵심.
 
 ## 1. Document Information
 
@@ -47,7 +47,7 @@ evidence GRADE low-to-moderate, RoB moderate-to-serious.
 
 ## 2. Key Contributions
 
-- **First cross-modality synthesis** of xerostomia's impact on dental outcomes — restorations, implants, periodontal therapy, prostheses, and patient-reported outcomes (PROs) — across all etiologies (Sjögren's, radiation, medication, systemic disease, mouth-breathing).
+- **Cross-modality synthesis** of xerostomia's impact on dental outcomes — restorations, implants, periodontal therapy, prostheses, and patient-reported outcomes (PROs) — across all etiologies (Sjögren's, radiation, medication, systemic disease, mouth-breathing).
 - **Restoration longevity is the clearest casualty**: two large registry/EHR cohorts (Leinonen 2021; Gomez 2024) show HR ~2.6–2.9 for restoration failure vs controls, driven by **recurrent caries at margins**; 5-year survival ~55% (Sjögren's) vs ~75% (controls) in Gomez.
 - **Material guidance for radiation-induced xerostomia**: fluoride-releasing glass ionomer cements (GIC) outperform composite/amalgam in fluoride non-users; fluoride compliance is itself a strong effect modifier.
 - **Implants remain viable** (~94% survival, moderate certainty) for autoimmune xerostomia, but **radiation-induced xerostomia carries a distinctly higher implant failure risk** (failures within first year; success ~86.7% under Albrektsson criteria).
@@ -75,7 +75,7 @@ evidence GRADE low-to-moderate, RoB moderate-to-serious.
 - **Periodontal (2 studies, GRADE low)**: Kaur 2018 slower early gingival-index improvement in mouth-breathers, equalized by 12 weeks; Sparrow 2021 no difference in probing depth/plaque during maintenance. **No major long-term periodontal-therapy difference.**
 - **PROs (GRADE moderate)**: consistent OHRQoL gains post-implant rehab. Hosseini OHIP-49 47.5→30.4; Maarse OHIP-14 33.7→28.8 over 18 mo; but Sjögren's scores persistently worse than controls.
 - **Prosthesis retention (very low)**: only Isidor 1999 (n=8) — no implant-retained dentures lost/remade over 2 y.
-- **Risk of bias**: 10/16 (62.5%) at serious RoB; single RCT (McComb 2002) high RoB; a few prospective cohorts (Maarse, Hosseini) moderate.
+- **Risk of bias**: most at high to serious RoB; single RCT (McComb 2002) high RoB; a few prospective cohorts (Maarse, Hosseini) moderate.
 
 ## 5. Limitations and Future Work
 
