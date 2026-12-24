@@ -39,7 +39,7 @@ The clinically important caveat is a hand-osteotome–specific morbidity signal 
 
 통합 임플란트 생존율 100% (95% CI 99–100%), 이식 여부·추적기간·임플란트 유형(골수준/연조직수준)·식립 단계(1회/2회) 모두 생존율에 유의한 영향 없음.
 
-단, hand osteotome 사용군에서만 슈나이더막(Schneiderian membrane) 천공 및 현훈(vertigo)/어지럼증이 보고되어, 생존율 지표만으로는 드러나지 않는 술식 의존성 합병증 위험을 시사.
+단, hand osteotome 사용 시 슈나이더막(Schneiderian membrane) 천공률이 더 높고, 현훈(vertigo)·어지럼증은 hand osteotome 연구에서만 보고되어, 생존율 지표만으로는 드러나지 않는 술식 관련 합병증에 주의가 필요.
 
 ## Summary
 
