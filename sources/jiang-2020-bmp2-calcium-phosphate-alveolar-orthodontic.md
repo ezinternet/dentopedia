@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Randomized beagle dog study (n=9, 3 groups) showing BMP2-functionalized biomimetic calcium phosphate (BioCaP) graft produces 1.61× more new bone than control and 1.25× more than DBB during orthodontic tooth movement without obstructing tooth movement.
+Randomized beagle dog study (n=9, 3 groups: empty control, DBB, BioCaP) with maxillary first premolar extraction defects immediately grafted and second premolar orthodontically protracted over 8 weeks using standardized force.
 
-(incomplete)
+BMP2-functionalized biomimetic calcium phosphate (BioCaP) yielded 1.61× more new bone than empty control and 1.25× more than DBB, with 1.92× higher bone mineral density, without slowing orthodontic tooth movement rate; the root resorption index was 1.87× higher with DBB than control, but did not differ significantly between DBB and BioCaP.
 
-(incomplete)
+BioCaP achieves superior bone regeneration during active orthodontic tooth movement without a significant root-resorption penalty, making it a promising graft for combined orthodontic-surgical alveolar defect cases.
 
 ## 세줄요약
 
-개 9마리 3군 무작위 연구 — BMP2 기능화 칼슘인산염(BioCaP) 이식재가 교정적 치아 이동 중 대조군 대비 신생골 형성 1.61배, DBB 대비 1.25배 증가;
+개 9마리 3군 무작위 연구(빈 결손·DBB·BioCaP): 상악 제1소구치 발거 결손을 이식 후 즉시 제2소구치를 8주간 교정력으로 이동(8주 교정적 치아 이동, Orthodontic Tooth Movement, OTM).
 
-OTM 속도에는 영향 없음.
+BMP2 기능화 생체모방 칼슘인산염(Biomimetic Calcium Phosphate, BioCaP)이 대조군 대비 신생골 1.61배·골밀도 1.92배, DBB 대비 신생골 1.25배; OTM 속도 무영향; 치근흡수 지수는 DBB가 대조군의 1.87배였으나 DBB와 BioCaP 사이에는 유의한 차이 없음.
 
-(incomplete)
+BioCaP은 교정이동 중 골재생을 촉진하고 치근흡수를 유의하게 늘리지 않아 교정-외과 병행 증례의 골이식 대안으로 유망; DBB군의 치근흡수 증가는 대조군 대비 소견임.
 
 ## 1. Document Information
 
@@ -40,7 +40,7 @@ OTM 속도에는 영향 없음.
 ## 2. Key Contributions
 
 - Demonstrated BioCaP (BMP2-functionalized biomimetic CaP) promotes alveolar bone healing during orthodontic tooth movement (OTM) without impeding tooth movement
-- BioCaP causes less root resorption than DBB (DBB root resorption 1.87× control; BioCaP similar to control)
+- Root resorption index 1.87× higher with DBB than control; DBB vs BioCaP not significantly different
 - BioCaP achieves 1.92× higher bone mineral density than control and 1.36× higher than DBB
 - BioCaP reduces periodontal inflammation (lower IL-1β in GCF at weeks 4 and 8)
 - BioCaP reduces alveolar bone recession compared to DBB and control
@@ -77,7 +77,7 @@ OTM 속도에는 영향 없음.
 | BioCaP resorption rate | 1.42× higher than DBB | (faster resorption, bone replacement) |
 
 - OTM was not obstructed by BioCaP graft — clinically important for orthodontic application
-- DBB caused significantly more root resorption (rigid, slow-resorbing particles under orthodontic force)
+- DBB caused significantly more root resorption than the empty control (rigid, slow-resorbing particles under orthodontic force)
 - BioCaP's faster resorption (vs DBB) allows progressive bone ingrowth during OTM
 
 ## 5. Limitations and Future Work
