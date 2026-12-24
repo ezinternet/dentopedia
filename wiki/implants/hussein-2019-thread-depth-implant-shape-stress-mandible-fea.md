@@ -17,18 +17,20 @@ relations:
 ---
 
 ## Three-line Summary
+
 3D finite element analysis comparing tapered vs cylindrical implant bodies and thread depth in anterior and posterior mandibular bone models.
 
-Stress concentrated at the crestal cortical bone around the implant neck in all models; tapered bodies produced higher peak von Mises stress than cylindrical bodies across all bone types; thread depth modulated the distribution pattern.
+Stress concentrated at the crestal cortical bone around the implant neck in all models; tapered bodies produced higher peak von Mises stress than cylindrical bodies across all bone types; the distribution pattern was the same across models and the 0.25 mm thread depth gave the highest peak stress.
 
-Macrogeometry choice is a stability-vs-stress trade-off: taper aids primary stability but raises crestal functional stress, so implant design selection must balance both objectives.
+Macrogeometry choice is a stability-vs-stress trade-off: taper is often chosen for primary stability (not tested here [inference]) but raised crestal stress, so implant design selection must balance both objectives.
 
 ## 세줄요약
+
 3D 유한요소분석(Finite Element Analysis, FEA) — 하악 전·후방에서 tapered vs cylindrical 임플란트 형태와 나사산 깊이 비교.
 
-모든 모델에서 임플란트 경부의 변연 피질골(crestal cortical bone)에 최대 폰 미세스 응력(von Mises stress) 집중; tapered body가 모든 골 유형에서 cylindrical보다 최대 응력 높음; 나사산 깊이가 분포 패턴 조절.
+모든 모델에서 임플란트 경부의 변연 피질골(crestal cortical bone)에 최대 폰 미세스 응력(von Mises stress) 집중; tapered body가 모든 골 유형에서 cylindrical보다 최대 응력 높음; 분포 패턴은 모든 모델에서 같았고 0.25 mm 나사산 깊이에서 최대 응력이 가장 높음.
 
-거시 형태(macrogeometry) 선택은 안정성과 응력의 상충 관계 — taper는 초기 안정성 유리하나 변연골 기능 응력 상승, 두 목표의 균형이 필요.
+거시 형태(macrogeometry) 선택은 안정성과 응력의 상충 관계 — taper는 초기 안정성 목적으로 선택되지만(본 연구 미검증 [추론]) 변연골 응력이 높음, 두 목표의 균형이 필요.
 
 ## Summary
 This FEA examines how implant body shape and thread depth distribute load in the mandible. Across all models, stress concentrated at the crestal cortical bone around the implant neck, and tapered bodies generated higher peak von Mises stress than cylindrical bodies in every bone type. This is a useful counterweight to the macrogeometry literature: while taper and aggressive threads help primary stability (Heimes 2023), they can raise functional stress at the crest — so design choice is a trade-off between initial fixation and loading-phase stress, not a pure win. As an idealized in silico model, it informs direction rather than absolute values.
@@ -44,7 +46,7 @@ This FEA examines how implant body shape and thread depth distribute load in the
 ## Results
 - Highest stress at crestal cortical bone around the neck (all models).
 - Tapered > cylindrical in peak von Mises stress, all bone types.
-- Thread depth modulates the pattern.
+- Thread depth changed peak stress (highest at 0.25 mm), not the distribution pattern.
 
 ## Related Papers
 - [[implants/leblebicioglu-kurtulus-2022-fea-implant-design-bone-density-stress]] — reinforces; design × bone-density stress FEA.
