@@ -14,19 +14,19 @@ source_collection: external
 
 ## Three-line Summary
 
-RCT (n=41 SPC patients, 1-year) comparing guided biofilm management (erythritol air-polishing + ultrasonic, no hand instruments) vs conventional scaling and root planing during supportive periodontal care: SRP gave a statistically significant BoP reduction (14.7%→7.9%, p=0.004) while GBM did not (12.2%→9.0%, p=0.191), but final BoP, PPD, recession, treatment time and overall satisfaction were comparable;
+Single-centre parallel RCT (n=41 of 59 enrolled; stage I–IV, grade A/B SPC patients; 1-year follow-up, University of Bern) comparing guided biofilm management (GBM: erythritol air-polishing + slim ultrasonic, no hand curettes) vs conventional SRP during supportive periodontal care at 6-month recall.
 
-GBM had fewer furcation-involved teeth (p=0.015) and SRP scored slightly better on pain (p=0.035).
+Only SRP showed a statistically significant BoP reduction (14.7%→7.9%, p=0.004); GBM did not reach significance (12.2%→9.0%, p=0.191); final BoP, PPD, recession, treatment time (~42 vs 40 min), and overall satisfaction were comparable; GBM had fewer furcation-involved multirooted teeth at 12 months (p=0.015); SRP had slightly lower pain (p=0.035).
 
-(incomplete)
+In well-maintained SPC patients the two gave broadly similar results (not an equivalence trial; the abstract prints the pain p as 0.347, the text as 0.035); SRP has a marginal pain-perception edge, GBM a furcation-related signal warranting longer follow-up; neither was shown to be superior for disease-related outcomes.
 
 ## 세줄요약
 
-RCT (유지치주치료 환자 41명, 1년): 가이드 바이오필름 관리(에리스리톨 에어폴리싱+초음파, 수기기구 미사용) vs 전통적 스케일링·치근활택술(SRP) 비교 — SRP만 BoP가 유의하게 감소(14.7%→7.9%, p=0.004)했고 GBM은 유의차 없음(12.2%→9.0%, p=0.191)이었으나 최종 BoP·PPD·치은퇴축·치료시간·전체 만족도는 비슷;
+1개 기관 병렬 RCT (41명/59명; 1기–4기 grade A/B SPC 환자; 베른 대학; 1년 추적, 6개월 간격 유지): 유도생체막관리(GBM; 에리스리톨 에어폴리싱+슬림 초음파, 수기기구 미사용) vs 전통 SRP 비교.
 
-GBM은 치근이개부 병변 치아 수가 더 적었고(p=0.015) SRP는 통증 점수가 약간 더 좋았다(p=0.035).
+SRP만 BoP 유의 감소(14.7%→7.9%, p=0.004); GBM은 유의차 없음(12.2%→9.0%, p=0.191); 최종 BoP·PPD·퇴축·치료시간(~42 vs 40분)·전체 만족도 비슷; GBM은 12개월 시점 치근이개부 병변 치아 수 유의하게 적음(p=0.015); SRP는 통증 점수 약간 낮음(p=0.035).
 
-(incomplete)
+잘 유지된 SPC 환자에서 GBM과 SRP의 결과는 대체로 비슷했으나 동등성 시험은 아니며; SRP는 통증 인식에서 미미한 우위, GBM은 치근이개부 관련 신호를 보여 장기 추적이 필요하다.
 
 ## 1. Document Information
 - **Type**: Human randomized controlled clinical trial (two parallel groups), 1-year results of a planned 3-year study.
