@@ -14,19 +14,19 @@ MAD와 MMA 수술의 상기도 확장 효과를 CBCT로 3D 비교한 최초 연�
 
 ## Three-line Summary
 
-Retrospective CBCT cohort (n=17 MAD, n=17 MMA, BMI-matched): MAD causes clockwise mandibular rotation and increases superior oropharynx;
+BMI-matched retrospective CBCT cohort (n=17 MAD vs n=17 MMA; T0 to T1 at 6–12 months; 3D upper airway segmentation with ITK-SNAP/3D Slicer) comparing upper airway volume changes from mandibular advancement device vs maxillomandibular advancement surgery.
 
-MMA causes counterclockwise rotation with greater gains across all UA regions.
+Both treatments significantly increased superior oropharynx volume, but MMA showed greater gains and was the only treatment to significantly increase inferior oropharynx volume; MAD produced clockwise mandibular rotation (−3.97°) while MMA produced counterclockwise rotation (+2.40°, p<0.001); greater MAD advancement was inversely correlated with superior oropharynx gain.
 
-(incomplete)
+MAD and MMA expand different airway regions due to opposite mandibular rotation directions; for patients requiring inferior oropharynx expansion (e.g. severe OSA [inference]), MMA offers benefits not achievable with MAD; MAD clockwise rotation increases vertical dimension with potential TMJ loading implications.
 
 ## 세줄요약
 
-후향적 CBCT 코호트 (MAD 17명, MMA 17명, BMI 매칭): MAD는 시계방향 하악 회전으로 상부 구인두 확장;
+BMI 매칭된 후향적 CBCT 코호트 (MAD 17명 vs MMA 17명; T0→T1 6–12개월; ITK-SNAP/3D Slicer 3D 상기도 분절) — 하악전방이동장치(MAD) vs 상·하악 전방이동술(MMA)의 상기도 용적 변화 비교.
 
-MMA는 반시계방향으로 전 상기도 영역에서 더 큰 확장.
+양 치료 모두 상부 구인두 용적 유의하게 증가(MMA > MAD); MMA만 하부 구인두 유의하게 증가; MAD는 시계방향 하악 회전(−3.97°), MMA는 반시계방향(+2.40°, p<0.001); MAD 전진량이 클수록 상부 구인두 증가량이 오히려 역상관.
 
-(incomplete)
+MAD·MMA는 하악 회전 방향이 반대라 상기도 확장 영역이 다름; 하부 구인두 확장이 필요한 경우(예: 중증 OSA [추론]) MAD로 달성 불가; MAD 시계방향 회전은 수직고경 증가로 TMJ 부하에 영향 가능.
 
 ## 1. Document Information
 - **Journal**: BMC Oral Health (2023) 23:436
