@@ -22,7 +22,7 @@ SR+MA (PROSPERO CRD42023458021; 2,108 screened → 7 RCTs, n=474; 6 pooled) of m
 
 Pooled random-effects analysis showed no significant difference between MI and standard instruction for plaque level, bleeding on probing, or gingival inflammation; evidence for attachment loss and probing depth was insufficient.
 
-This is the most current MI-specific periodontal SR+MA (search to May 2023), providing a null quantitative anchor that contrasts with optimistic narrative claims — though the high heterogeneity and bias limit definitive conclusions.
+With searches to May 2023, the authors conclude the evidence is insufficient to support MI as an adjunct; high risk of bias limits firm conclusions.
 
 ## 세줄요약
 
@@ -30,7 +30,7 @@ This is the most current MI-specific periodontal SR+MA (search to May 2023), pro
 
 무작위효과 메타분석 결과 동기면담(Motivational Interviewing, MI)과 표준 구강위생교육 간 치면세균막지수·탐침시출혈(Bleeding on Probing, BoP)·치은염증 모두 유의한 차이 없음; 부착 소실·탐침 깊이는 근거 불충분.
 
-2023년 5월까지 검색을 포함한 가장 최신 치주 특이 MI SR+MA로, 낙관적 서술 주장에 대한 음성 정량 기준점 제공 — 단, 높은 이질성과 비뚤림으로 단정적 결론은 제한.
+2023년 5월까지 검색; 저자는 MI를 보조요법으로 지지할 근거가 불충분하다고 결론 — 비뚤림 위험이 높아 단정은 어려움.
 
 ## Summary
 
@@ -40,7 +40,7 @@ This 2024 systematic review and meta-analysis (PROSPERO CRD42023458021) updated 
 
 - Most current MI-specific periodontal SR+MA, capturing post-2022 RCTs (e.g., Arnett 2022) that earlier reviews missed.
 - Isolates MI delivered without other psychological co-interventions.
-- Provides a negative/null quantitative anchor against optimistic narrative claims of MI benefit.
+- Pooled results show no significant benefit of MI; evidence is insufficient rather than proof of no effect [inference].
 
 ## Methodology
 
