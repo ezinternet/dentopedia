@@ -24,19 +24,19 @@ relations:
 
 ## Three-line Summary
 
-Case report (Case Rep Dent 2025; n=1; 54-year-old woman; oblique crown-root fracture of the maxillary left central incisor with mesial end ~1 mm subgingival; 55-month clinical and radiographic follow-up) of immediate fragment reattachment using Super-Bond C&B (4-META/MMA-TBB) adhesive plus a #1.4 glass fiber post under a M-MIST labial flap.
+Case report of one 54-year-old patient with an oblique crown-root fracture of a root-treated maxillary left central incisor, treated by immediate fragment reattachment with Super-Bond and a fiber post under a small labial flap.
 
-At 55 months: crown margin well-sealed, periodontal health maintained (PD <3 mm, BoP negative), no alveolar bone or root resorption, and complete periapical cyst healing — the longest published clinical anchor for Super-Bond fragment reattachment in crown-root fracture.
+At 55 months the tooth was functional, with negative bleeding on probing, no root or alveolar bone resorption and a healed periapical area; the cyst had been surgically removed a year before the fracture.
 
-Super-Bond's TBB-initiated polymerization is enhanced by moisture and air, making it the adhesive of choice for subgingival fracture lines where conventional adhesives degrade; strict moisture control via M-MIST flap and hemostasis is mandatory for success.
+Reattachment can work when the fragment is intact, the fracture ends only about 1 mm below the crest and moisture is controlled; a single case cannot show that this adhesive is better than others.
 
 ## 세줄요약
 
-증례보고(Case Rep Dent 2025; n=1; 54세 여성; 상악 좌측 중절치 사선형 치관-치근 파절, 근심 파절선 치조정 하 ~1 mm; 55개월 임상·방사선 추적) — M-MIST 순측 소판막 하에서 Super-Bond C&B(4-META/MMA-TBB) + #1.4 유리섬유 포스트로 파절편 즉시 재접착.
+근관치료된 상악 좌측 중절치의 사선형 치관-치근 파절을 가진 54세 환자 1명의 증례보고로, 작은 순측 판막 아래에서 Super-Bond와 파이버 포스트로 파절편을 즉시 재부착했다.
 
-55개월 시점: 크라운 변연 밀봉 양호, 치주 건강(PD <3 mm, BoP 음성), 치조골·치근 흡수 없음, 치근단 낭종 완전 치유 — Super-Bond 파절편 재접착의 현존 최장 임상 추적 결과.
+55개월에 치아는 기능했고 탐침 시 출혈 음성, 치근·치조골 흡수 없음, 치근단 부위 치유가 확인됐다; 낭종은 파절 1년 전에 이미 수술로 제거된 상태였다.
 
-Super-Bond TBB 개시 중합은 수분·공기에 의해 촉진되어 치은하 파절선의 혈액·타액 오염 환경에서도 접착이 가능하며, 성공을 위해 M-MIST 소판막과 지혈제를 이용한 철저한 수분 격리가 필수적이다.
+파절편이 온전하고 파절선이 치조정 아래 약 1 mm에 그치며 습기가 조절되면 재부착이 가능하다; 증례 1건으로 이 접착제가 다른 것보다 낫다고 할 수는 없다.
 
 ## Summary
 
