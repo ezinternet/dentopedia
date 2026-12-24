@@ -11,23 +11,23 @@ source_collection: external
 
 ## Why Ingested
 
-First prospective clinical study with ex vivo monitoring documenting intraoral low-temperature degradation (LTD) in second-generation 3Y-TZP monolithic zirconia prostheses — establishes that LTD occurs in vivo after 6 months and progresses over 2 years, a safety concern not previously confirmed in real intraoral conditions. [[dental-materials/warreth-2020-all-ceramic-restorations-narrative-review]]
+Prospective clinical study with ex vivo monitoring documenting intraoral low-temperature degradation (LTD) in second-generation 3Y-TZP monolithic zirconia prostheses — establishes that LTD occurs in vivo after 6 months and progresses over 2 years, a safety concern not previously confirmed in real intraoral conditions. [[dental-materials/warreth-2020-all-ceramic-restorations-narrative-review]]
 
 ## Three-line Summary
 
-Prospective study (n=101 posterior elements, 2-year ex vivo monitoring): LTD confirmed in 3Y-TZP monolithic zirconia prostheses from 6 months onward;
+Prospective clinical study with ex vivo Raman and SEM monitoring of low-temperature degradation (LTD) in posterior monolithic 3Y-TZP zirconia (101 elements, 2 years).
 
-grain pull-out in occlusal areas;
+LTD appeared at 6 months and increased over time, by nucleation-growth and by occlusal grain pull-out; glazing did not protect.
 
-glazing does not protect; clinical impact remains unknown.
+The clinical impact is unknown; the held text is an abstract-level web page.
 
 ## 세줄요약
 
-전향적 임상연구 (n=101, 2년 추적): 2세대 3Y-TZP 모놀리식 지르코니아에서 6개월 후 LTD 발생 확인, 교합면 그레인 탈락 관찰, 유약(glaze)은 보호 효과 없음;
+구치부 모놀리식 3Y-TZP 지르코니아(101개, 2년)의 저온열화(Low-Temperature Degradation, LTD)를 라만·SEM으로 추적한 전향 연구.
 
-임상적 영향 미확인.
+LTD는 6개월에 나타나 시간에 따라 증가(핵생성-성장 및 교합면 결정립 탈락); 유약은 보호하지 못함.
 
-(incomplete)
+임상적 영향은 아직 모른다; 보유 원문은 초록 수준의 웹페이지다.
 
 ## 1. Document Information
 
@@ -39,7 +39,7 @@ glazing does not protect; clinical impact remains unknown.
 
 ## 2. Key Contributions
 
-- First prospective study with ex vivo Raman spectroscopy and SEM monitoring of intraoral LTD in functioning dental prostheses
+- Prospective study with ex vivo Raman spectroscopy and SEM monitoring of intraoral LTD in functioning dental prostheses
 - Confirms LTD occurs in second-generation 3Y-TZP (translucent zirconia) in vivo — not only in vitro autoclave conditions
 - Documents LTD onset at 6 months, progressive and non-uniform over 2 years
 - Identifies grain pull-out in occlusal areas as distinct from classical LTD nucleation-growth process
