@@ -95,7 +95,7 @@ Surface treatment paradox: grinding and polishing increase FS (900–934 vs 730 
 
 **임상 경과 (Koenig 2021/2024)**: 101개 후방 모놀리식 3Y-TZP 보철 추적:
 - 6개월: LTD 국소 검출 시작
-- 5년: 단사정 군집 유의 증가, 그러나 ISO 6872 25% Vm 역치 미초과
+- 5년: 단사정 군집 유의 증가, 그러나 단사정 분율은 매우 낮음(초록)
 - 5년 파절률 4.5% (LTD 기여 여부 미확정)
 - 유약(Glazing): 어느 시점에서도 LTD 보호 효과 없음
 - 추가 발견: tribological 마모에서 나노입자 유출 가능성 (FIB-SEM)
