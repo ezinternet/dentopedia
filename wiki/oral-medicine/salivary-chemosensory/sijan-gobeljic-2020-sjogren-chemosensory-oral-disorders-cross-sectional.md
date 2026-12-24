@@ -26,7 +26,7 @@ Comparative cross-sectional study (58 primary Sjögren's syndrome patients vs 55
 
 pSS patients showed significantly impaired gustatory function (objective taste score 4.11 vs 6.11, p<0.0001), elevated anosmia risk (OR 5.2), higher dysgeusia (52.6% vs 9.4%) and burning tongue sensation (45.6% vs 0%), all correlating with worse OHIP-14 across all sub-domains; halitosis did not differ.
 
-Salivary flow rate correlates only weakly with chemosensory severity in pSS (suggesting a parallel inflammatory/interferon mechanism, not solely hyposalivation), and only 4% of pSS patients used artificial saliva versus 81% using artificial tears — a striking undertreatment gap.
+A cited earlier study found only a weak correlation between salivary flow and oral disorders (not tested here), and only 4% of pSS patients used artificial saliva versus 81% using artificial tears — a striking undertreatment gap.
 
 ## 세줄요약
 
@@ -34,7 +34,7 @@ Salivary flow rate correlates only weakly with chemosensory severity in pSS (sug
 
 pSS군은 미각 기능 유의하게 저하(객관적 총점 4.11 vs 6.11, p<0.0001), 무후각 위험 높음(OR 5.2), 미각이상 52.6% vs 9.4%, 설작열감 45.6% vs 0% — 모두 OHIP-14 전 하위 영역 저하와 연관; 구취는 차이 없음.
 
-침 유량은 화학감각 기능장애 심각도와 약한 상관만 있음(저침분비 단독이 아닌 인터페론 경로 염증 기전 병행 시사); 인공 타액 사용률은 4% vs 인공 눈물 81% — 구강 영역의 뚜렷한 저치료 격차.
+침 유량과 구강 증상의 약한 상관은 인용한 선행연구의 결과이며 본 연구에서 검증하지 않음; 인공 타액 사용률은 4% vs 인공 눈물 81% — 구강 영역의 뚜렷한 저치료 격차.
 
 ## Summary
 
@@ -48,7 +48,7 @@ Clinically, this reinforces that in autoimmune-driven dry mouth (as opposed to m
 - Quantifies odds ratio for anosmia in pSS (OR 5.2, 95% CI 1.9–14.3) versus matched healthy controls.
 - Demonstrates dysgeusia and burning tongue sensation are markedly elevated in pSS (52.6% and 45.6%) while halitosis is not — dissociating the oral symptom cluster and showing chemosensory/burning-mouth symptoms are Sjögren's-specific in a way halitosis is not.
 - Links impaired chemosensory function to significantly worse oral-health-related quality of life across all four OHIP-14 sub-domains (functional, physical, psychological, social).
-- Highlights that salivary flow rate correlates only weakly with chemosensory dysfunction severity in the cited literature, pointing to a parallel inflammatory (interferon-pathway) mechanism rather than hyposalivation being the sole cause of taste impairment.
+- A cited earlier study found only a weak correlation between salivary secretion and oral disorders (not tested in this study); a parallel inflammatory (interferon-pathway) explanation is [inference].
 
 ## Methodology
 
@@ -67,4 +67,4 @@ Comparative cross-sectional study (single center, Institute of Rheumatology, Uni
 ## Related Papers
 
 - [[oral-medicine/salivary-chemosensory/poudel-2026-xerostomia-dental-treatment-outcomes-sr]] — applies-to: that SR covers xerostomia's impact on dental treatment outcomes (restorations, implants) across etiologies including Sjögren's; this study supplies the underlying chemosensory (taste/smell) symptom burden and OHRQoL data specific to the Sjögren's-etiology subgroup, and shows taste dysfunction correlates only weakly with salivary flow itself.
-- [[oral-medicine/salivary-chemosensory/tsuchiya-2023-covid-19-oral-sequelae-gustatory-saliva]] — contrasts: that review proposes a viral-receptor/zinc-deficiency mechanism co-occurring with hyposalivation in COVID-19; this study's autoimmune (interferon-pathway) mechanism offers a distinct, non-viral pathway to the same taste-dysfunction-plus-xerostomia symptom cluster, useful for differential etiology framing.
+- [[oral-medicine/salivary-chemosensory/tsuchiya-2023-covid-19-oral-sequelae-gustatory-saliva]] — contrasts: that review proposes a viral-receptor/zinc-deficiency mechanism co-occurring with hyposalivation in COVID-19; an autoimmune (interferon-pathway) mechanism for this study's findings [inference] offers a distinct, non-viral pathway to the same taste-dysfunction-plus-xerostomia symptom cluster, useful for differential etiology framing.
