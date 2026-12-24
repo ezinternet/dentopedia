@@ -26,9 +26,9 @@ tags: [centric-relation, jaw-relation, dawson, gothic-arch, mandibular-motion-an
 
 Cross-sectional study (n=34 dentate TMD-negative subjects, mean age 29 y, Semmelweis University) used a KaVo Arcus Digma 2 ultrasound mandibular motion analyser (50 µm accuracy) to compare 7 centric-relation recording techniques against the MIP reference in 3D coordinates.
 
-Dawson bimanual manipulation (method C) and tongue-tip at the hard/soft-palate border (method E) showed no significant deviation from MIP on any axis; gothic-arch tracer and tongue-at-rugae deviated anteriorly, while active/passive chin retrusion deviated posteriorly — all deviations remained within ±1 mm.
+Dawson bimanual manipulation (method C) and tongue-tip at the hard/soft-palate border (method E) showed no significant deviation from MIP on any axis; gothic-arch tracer and tongue-at-rugae deviated anteriorly, while active/passive chin retrusion deviated posteriorly — the deviations were within ±1 mm (reference was MIP, not a true CR standard).
 
-Clinically, non-retrusion methods (A, B, C, D, E) are safe; retrusion methods (F, G) risk a forced posterior seat and should be avoided for capturing a physiologic CR.
+Retrusion methods (F, G) recorded a more posterior position; avoiding them for a physiologic CR is an interpretation [inference].
 
 ## 세줄요약
 
@@ -36,7 +36,7 @@ Clinically, non-retrusion methods (A, B, C, D, E) are safe; retrusion methods (F
 
 Dawson 양수조작법(C)과 혀끝을 경·연구개 경계에 두는 법(E)이 세 축 모두 MIP와 유의차 없었고, 고딕아치 트레이서·혀끝-구개추벽은 전방 편차, 능동·수동 턱 후퇴는 후방 편차를 보였으며 모든 편차는 ±1 mm 이내였다.
 
-임상적으로 비후퇴 방법(A~E)은 안전하며, 후퇴법(F, G)은 강제 후방 과두위를 유발할 수 있어 생리적 CR 포착에는 피해야 한다.
+후퇴법(F, G)은 더 후방의 위치를 기록했으며, 생리적 CR 채득에서 피해야 한다는 것은 해석이다 [추론].
 
 ## Summary
 
