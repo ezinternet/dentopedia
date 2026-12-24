@@ -19,7 +19,7 @@ Systematic review + meta-analysis (12 RCTs; follow-up ≥6 months; published 200
 
 Sustained-release antiseptics (gels/chips/varnish) significantly improved PD reduction, CAL gain, and BOP vs SRP alone (all p=0.001); subgingival antiseptic irrigation showed no significant benefit on any outcome (PD p=0.321, CAL p=0.757, BOP p=0.355).
 
-The delivery vehicle, not the antiseptic agent itself, determines whether an adjunct is effective — sustained-release formulations are the evidence-supported choice; one-time irrigation should be abandoned.
+The evidence supports sustained-release delivery over irrigation; this comes from subgroup results, not a head-to-head comparison of vehicles [inference].
 
 ## 세줄요약
 
@@ -27,7 +27,7 @@ SR+MA(RCT 12편, 추적 ≥6개월, 2000–2019): 만성 치주염 환자에서 
 
 서방형 소독제(겔·칩·바니시)는 SRP 단독 대비 PD 감소·CAL 회복·BOP 개선 모두 유의한 효과(모두 p=0.001); 일회 치은연하 세척은 어떤 지표에도 유의한 추가 효과 없음(PD p=0.321, CAL p=0.757, BOP p=0.355).
 
-소독제의 종류보다 제형(서방형)이 임상 효과를 결정하는 핵심 요소 — 서방형 제제만이 근거 있는 선택이며, 일회 세척은 SRP 보조요법으로 적절하지 않다.
+근거는 서방형 제제를 지지; 다만 하위군 결과이며 제형 간 직접 비교는 아님 [추론].
 
 ## Summary
 Scaling and root planing (SRP) is the cornerstone of nonsurgical periodontal therapy, but its efficacy is limited in deep pockets, intrabony defects, and furcations where mechanical instrumentation is incomplete (up to ~30% of debrided root surface may retain residual calculus). This systematic review with meta-analysis evaluates whether adding chemical antiseptics to SRP improves clinical outcomes. Twelve RCTs (follow-up ≥6 months) published 2000–2019 were pooled, stratified by antiseptic **delivery vehicle**. The central finding is a delivery-dependent effect: **sustained-release antiseptics** (gels, chips, varnish) significantly outperform SRP alone, whereas **subgingival irrigation** with antiseptic solutions does not.
