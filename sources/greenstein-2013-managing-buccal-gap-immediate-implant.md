@@ -16,19 +16,19 @@ source_collection: external
 
 ## Three-line Summary
 
-CE narrative review synthesizing animal and human data on buccal gap management in immediate implant placement, providing 14 clinical guidelines on grafting thresholds, implant positioning, buccal plate thickness, and flap approaches.
+CE narrative review of animal and human data on managing the buccal gap (jumping distance) at immediate implant placement, ending in 14 clinical guidelines.
 
-(incomplete)
+Gaps <2 mm usually fill spontaneously and above 2 mm fill is less predictable; a cited study found three times more recession with buccally than lingually placed implants (1.8 vs 0.6 mm), and deproteinized bovine bone reduced horizontal resorption by about 25%.
 
-(incomplete)
+Grafting limits but does not stop crestal bone loss; position the implant about 2 mm from the buccal plate, and treat the guidelines as narrative-level advice.
 
 ## 세줄요약
 
-즉시식립 후 협측 갭(buccal gap) 관리에 관한 CE 서술 리뷰로, 동물·인체 데이터를 종합해 골이식 임계값·임플란트 위치·협측판 두께·판막 접근법에 대한 14가지 임상 가이드라인을 제시한다.
+즉시식립 시 협측 갭(Jumping Distance) 관리를 다룬 동물·인체 자료의 보수교육(CE) 서술 고찰; 14개 임상 지침으로 정리.
 
-(incomplete)
+갭 <2 mm는 대개 자연히 채워지고 2 mm 초과는 예측성이 떨어진다; 인용 연구에서 협측 식립은 설측보다 퇴축이 3배(1.8 vs 0.6 mm), 탈단백 우골 이식은 수평 흡수를 약 25% 줄였다.
 
-(incomplete)
+이식은 치조정 골소실을 줄일 뿐 막지 못한다; 임플란트는 협측 골판에서 약 2 mm 떨어뜨리며, 지침은 서술 고찰 수준의 권고다.
 
 ## 1. Document Information
 
