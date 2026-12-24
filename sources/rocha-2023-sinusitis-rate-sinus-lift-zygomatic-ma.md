@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA (27 studies: 18 sinus lift, 9 zygomatic implant) comparing pooled sinusitis prevalence: sinus lift 1.11% vs zygomatic implants 3.76%;
+PROSPERO-registered SR+MA (27 studies, 18 sinus lift / 9 zygomatic implant) comparing reported sinusitis rates after two maxillary atrophy interventions.
 
-technique matters — zygomatic sinus slot 21.62%, extrasinus 0.00%, lateral window 1.35%, transcrestal 0.00%.
+Pooled sinusitis prevalence: 1.11% after sinus lift vs 3.76% after zygomatic implants overall; technique-level breakdown reveals sinus-slot ZI 21.62% vs extrasinus ZI 0.00%, and lateral-window SFE 1.35% vs transcrestal SFE 0.00%.
 
-(incomplete)
+The extrasinus result favors that approach over sinus-slot [inference]; the 0.00% pooled rate for transcrestal SFE has a 95% CI up to 3.18, and these are pooled single-arm prevalences, not randomized comparisons.
 
 ## 세줄요약
 
-SR+MA (27편: 상악동거상술 18편, 협골 임플란트 9편) — 상악동거상술 후 부비동염 1.11% 대 협골 임플란트 3.76%;
+PROSPERO 등록 SR+MA (27편, 상악동거상술 18편/협골임플란트 9편) — 상악골 위축 치료의 두 주요 술식 간 수술 후 부비동염(Sinusitis) 발생률을 비교.
 
-술식 의존적: 협골 임플란트 내막하법(Sinus Slot) 21.62% vs 외막법(Extrasinus) 0.00%, 측방창법(Lateral Window) 1.35% vs 경치조골법(Transcrestal) 0.00%.
+상악동거상술(Sinus Floor Elevation, SFE) 후 1.11% vs 협골 임플란트(Zygomatic Implant, ZI) 전체 3.76%; 술식별로 ZI 협골 내막하(Sinus Slot) 21.62% vs 외막법(Extrasinus) 0.00%, 측방창(Lateral Window) SFE 1.35% vs 경치조골(Transcrestal) 0.00%.
 
-(incomplete)
+수치상 외막법(extrasinus)이 sinus slot보다 유리 [추론]; 경치조골 접근의 0.00%는 95% CI 상한 3.18이며, 무작위 비교가 아닌 단일군 유병률 통합값.
 
 ## 1. Document Information
 
