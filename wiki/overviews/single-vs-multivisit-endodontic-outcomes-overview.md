@@ -99,6 +99,6 @@ Because efficacy is equivalent, the decision is driven by **case factors and log
 - [[endodontics/visit-protocol/schwendicke-2017-single-visit-multiple-visit-rct-sr-ma]] — SR+MA+TSA; equivalence with TSA-corrected flare-up signal
 - [[endodontics/visit-protocol/bobba-2026-single-multiple-visit-rct-apical-periodontitis]] — RCT; equivalent PAI healing in primary apical periodontitis
 - [[endodontics/visit-protocol/chaitanya-2024-postoperative-pain-single-multiple-visit-rct]] — RCT; equivalent post-op pain, single-visit healing trend
-- [[endodontics/visit-protocol/karaoglan-2022-single-two-visit-retreatment-periapical-rct]] — RCT; equivalence extended to retreatment
+- [[endodontics/visit-protocol/karaoglan-2022-single-two-visit-retreatment-periapical-rct]] — RCT; no significant difference also in retreatment
 - [[endodontics/irrigation/wong-2015-treatment-outcomes-single-visit-versus]] — related single- vs multiple-visit outcome evidence
 - [[endodontics/irrigation/rossi-fedele-2023-irrigation-dressing-apical-periodontitis-sr-ma]] — contrast point: slight single-visit healing advantage (RR 1.10)
