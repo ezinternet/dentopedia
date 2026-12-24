@@ -19,19 +19,19 @@ This CDHA/ADHA position paper complements the wiki's bioaerosol hazard evidence 
 
 ## Three-line Summary
 
-Consensus position paper (78 studies, 6 databases, 2012–2022) endorsing combined eyewear+mask+face-shield PPE, high/low-volume evacuation + saliva ejector + rubber dam, and appropriate ventilation/filtration to reduce aerosol transmission during dental AGPs;
+CDHA/ADHA joint consensus position paper based on a structured 6-database search (78 studies, January 2012–December 2022) organised around 6 research questions on aerosol-generating procedures (AGPs) in dentistry and dental hygiene.
 
-mouthrinses cut bacterial contamination but show limited effect against SARS-CoV-2.
+Combined eyewear + mask + face shield effectively protects the facial/nasal region; high-volume evacuation, low-volume evacuation, saliva ejector, and rubber dam reduce aerosol beyond the generation site; appropriate ventilation/filtration limits aerosol spread; mouthrinses reduce bacterial contamination but show limited effect against SARS-CoV-2.
 
-(incomplete)
+No pooled effect sizes are provided; the paper is a guidance synthesis not a meta-analysis, and infection-transmission evidence between dental hygienists and patients (especially for SARS-CoV-2) is acknowledged as limited.
 
 ## 세줄요약
 
-CDHA/ADHA 합의 입장문 (78편의 체계적 검토, 6개 DB, 2012–2022) — 치과 에어로졸 발생 술식 (Aerosol-Generating Procedures, AGP)의 감염 전파를 줄이기 위한 제어·완화 방안을 종합.
+CDHA/ADHA 공동 입장문 — 6개 데이터베이스 구조화 검색(78편, 2012년 1월–2022년 12월)을 바탕으로 치과 AGP에서의 감염전파 통제를 6개 연구질문으로 정리.
 
-보안경+마스크+안면보호대 병용, 고/저용량 흡인 장치, 타액흡인기, 러버댐 (Rubber Dam), 그리고 적절한 실내 환기·여과가 에어로졸 전파 위험을 감소.
+보안경+마스크+안면보호대 병용이 안면·비강부를 효과적으로 보호; 고/저용량 흡인·타액흡인기·러버댐이 에어로졸 확산 감소; 적절한 환기·여과가 에어로졸 제한; 구강세척제는 세균 오염은 줄이나 SARS-CoV-2 효과는 제한적.
 
-구강세척제는 세균 오염은 감소시키나 SARS-CoV-2 바이러스에 대한 효과는 제한적.
+수치 효과 크기 미제공(초록 수준 근거), 치위생사-환자 간 SARS-CoV-2 전파 근거 제한적임을 저자가 명시 — 지침 합의문이며 메타분석 아님.
 
 ## 1. Document Information
 
