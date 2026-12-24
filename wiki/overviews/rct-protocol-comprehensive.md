@@ -14,13 +14,13 @@ source: synthesis
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - 핵심 결론: 근관치료 정립 프로토콜은 **5단계** — ①접근와동(Access Cavity) → ②근관형성(Shaping) → ③작업장 측정(Working Length) → ④세정·소독(Irrigation & Activation) → ⑤근관충전(Obturation) — 이 수렴한다. 최종 보철(Coronal Restoration) 밀폐가 최대 예후 인자.
+> - 핵심 결론: 근관치료 정립 프로토콜은 **5단계** — ①접근와동(Access Cavity) → ②근관형성(Shaping) → ③작업장 측정(Working Length) → ④세정·소독(Irrigation & Activation) → ⑤근관충전(Obturation) — 이 수렴한다. 최종 보철(Coronal Restoration) 밀폐가 주요 예후 인자.
 > - **TEC(전통직선접근)가 표준**. MIA(최소침습)는 임상 RCT 없이 잔류 debris↑·근관구 탐지↓·천공 위험↑ — 숙련 술자의 단순 단근관에서만 선택적. 복잡 해부는 유도 근관치료 고려.
 > - **세정이 핵심 병목** — 기구는 근관벽 10–80%를 못 건드리고, 형성 후에도 30–60%가 세균 양성. PUI(수동초음파세정)가 임상 근거 1순위(Orozco-Gallego 2025: 미생물 RD −0.15, 치유 RD −0.09). CNI(일반 주사기) 단독은 절대 금지.
 > - **작업장(WL)은 고정값이 아니라 진단 종속** — 생활치수·무병소는 근첨에서 약간 물러남(RA−1mm), 괴사+근단치주염은 AC 근접(RA−0.5mm). EAL "0"에서 전치 −0.85mm·구치 −0.70mm 권장 (기존 −0.5mm는 AC 미도달).
 > - **근단 개통성(Apical Patency, AP)은 형성 중 유지** — AP 유지 시 장기 치유율 약 2배(Kuzhanchinathan 2024 SR, 5편·4370근관, 5편 중 3편 유의; RCT 1편뿐이라 근거 제한적). 목표는 원래 형태를 존중하는 "해부학적 개통성"이지 근단 너머 강압 삽입("시술적 개통성")이 아님(Ishizaki 2026). 개통성이 술후 통증을 악화시킨다는 우려는 최신 메타분석에서 지지되지 않음.
 > - **근관충전은 AC(방사선 근첨에서 0–2mm short)까지 dense fill, extrusion 없음**. 충전 기법(SC·CLC·WVC·CB)은 24개월 구간에만 CLC·CB가 SC 대비 소폭 우위(β +5.0~+7.5%)였다가 3년 이후 수렴(Mushtaq 2026, GRADE 낮음~매우 낮음) — 술자 숙련도와 해부에 선택.
-> - **최종 보철 적합도가 최대 예후 인자** (Llena 2020) — 세정·충전 품질만큼 중요. coronal leakage가 치유 실패 주원인.
+> - **최종 보철 적합도가 주요 예후 인자** (Llena 2020) — 세정·충전 품질만큼 중요. coronal leakage가 치유 실패 주원인.
 > - 모든 세정제가 상아질을 연화·화학변성시킴 → 농도·시간 절제, 액상 선호. NaOCl+EDTA 사이 반드시 증류수 중간세정 (PCA 침전 방지).
 
 ## Three-line Summary
@@ -33,7 +33,7 @@ Stage 1 (Access): TEC standard for normal anatomy; MIA is conditionally attracti
 
 근관치료 정립 프로토콜 5단계: ①TEC 직선접근(표준) → ②보존적 NiTi 형성(세정 접근로 확보, 기구는 벽의 10–80% 미준비; 해부학적 근단 개통성 유지) → ③EAL 기반 작업장 측정(진단 종속: 전치 −0.85mm·구치 −0.70mm; 괴사+AP는 근첨 근접) → ④NaOCl+PUI+EDTA 세정(활성화 필수, CNI 단독 금지) → ⑤AC까지 dense 충전(extrusion 없음, 기법은 장기 동등).
 
-최종 보철 밀폐가 최대 예후 인자(Llena 2020); 충전 기법은 3년 이후 차이 소멸(Mushtaq 2026); 단회치료로 충분(단회 ≥ 다회; Wong 2015 RCT, Rossi-Fedele 2023 SR+MA).
+최종 보철 밀폐가 주요 예후 인자(Llena 2020); 충전 기법은 3년 이후 차이 소멸(Mushtaq 2026); 단회치료로 충분(단회 ≥ 다회; Wong 2015 RCT, Rossi-Fedele 2023 SR+MA).
 
 ## Thesis
 
@@ -254,15 +254,15 @@ Mushtaq 2026 (SR+MA, **84편·11,965표본**): 기법 간 유의한 차이는 **
 
 ---
 
-## 최종 보철 (Coronal Restoration) — 최대 예후 인자
+## 최종 보철 (Coronal Restoration) — 주요 예후 인자
 
 | 항목 | 근거 |
 |---|---|
-| 최종 보철 적합도가 **치유의 최대 결정 인자** | [[endodontics/irrigation/llena-2020-outcome-root-canal-treatments-provided]] (585치아, 후향) |
+| 최종 보철 적합도가 **치유의 주요 결정 인자** | [[endodontics/irrigation/llena-2020-outcome-root-canal-treatments-provided]] (585치아, 후향) |
 | coronal leakage가 치유 실패 주원인 | Llena 2020 |
 | 세정·충전 품질과 동등한 중요도 | Llena 2020, Ng 2007 |
 
-> 임시 수복도 밀폐 필수 — 근관치료 전후로 **coronal seal이 최대 예후 조절 변수**.
+> 임시 수복도 밀폐 필수 — 근관치료 전후로 **coronal seal이 주요 예후 조절 변수**.
 
 ---
 
@@ -294,7 +294,7 @@ Mushtaq 2026 (SR+MA, **84편·11,965표본**): 기법 간 유의한 차이는 **
 │     → 기법은 술자 숙련도·해부에 선택 (장기 차이 없음)        │
 ├─────────────────────────────────────────────────────────┤
 │  7. 최종 보철 (coronal restoration)                        │
-│     → 밀폐 적합도 = 최대 예후 인자 (Llena 2020)            │
+│     → 밀폐 적합도 = 주요 예후 인자 (Llena 2020)            │
 └─────────────────────────────────────────────────────────┘
 ```
 
@@ -315,7 +315,7 @@ Mushtaq 2026 (SR+MA, **84편·11,965표본**): 기법 간 유의한 차이는 **
 | 인자 | 중요도 | 근거 |
 |---|---|---|
 | **술전 치수/근단 상태** | 지배적 (최상위) | Chugal 2003, Ricucci 2011, Sjogren 1990, Ng 2007 |
-| **최종 보철 적합도** | 최대 조절 변수 | Llena 2020 |
+| **최종 보철 적합도** | 주요 조절 변수 | Llena 2020 |
 | **충전 밀도 (void 없음)** | 유의 | Ng 2007 |
 | **WL 정확도** | 진단 의존적 | Chugal 2003 (1mm당 실패 +14%) |
 | **근단 개통성 유지** | 유의 가능 (장기 치유 ~2배, 근거 제한적) | Kuzhanchinathan 2024 |
@@ -347,7 +347,7 @@ Mushtaq 2026 (SR+MA, **84편·11,965표본**): 기법 간 유의한 차이는 **
 - [[overviews/obturation-length-outcome-overview]] — Stage 5 상세 (WL vs 예후 5편 landmark)
 - [[endodontics/obturation/mushtaq-2026-obturation-techniques-endodontic-outcomes-srma]] — 충전 기법 84편
 - [[overviews/single-vs-multivisit-endodontic-outcomes-overview]] — 단회 vs 다회
-- [[endodontics/irrigation/llena-2020-outcome-root-canal-treatments-provided]] — 최종 보철 = 최대 예후 인자
+- [[endodontics/irrigation/llena-2020-outcome-root-canal-treatments-provided]] — 최종 보철 = 주요 예후 인자
 - [[overviews/endodontics-comprehensive-ladder]] — VPT·재생·균열치 결정 사다리
 - [[overviews/apical-patency-endodontic-outcome-overview]] — Stage 2 상세 (근단 개통성: 해부학적 vs 시술적, 장기 치유 ~2배)
 - [[overviews/canal-shaping-glidepath-niti-fatigue-overview]] — Stage 2 상세 (글라이드패스·곡관 형성·NiTi 순환피로·멸균, bench 근거)
