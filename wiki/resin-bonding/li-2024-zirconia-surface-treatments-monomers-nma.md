@@ -26,19 +26,19 @@ SR and Bayesian network meta-analysis (J Dent Sci Rev 2024; 8,878 records → 77
 
 SIE ranked highest by SUCRA (91.30% immediate, 90.49% aged) and was statistically superior to air abrasion (MD +5.73–6.15 MPa), while no other treatment differed significantly from air abrasion; 10-MDP-containing formulations were superior to all other monomers by 12.15 MPa (95% CI 8.91–15.39, p<0.00001); fine air-abrasion particles (25–53 µm) outperformed coarse (110–150 µm) immediately; gas plasma was no better than no treatment and was significantly worse after aging.
 
-Clinically: condition zirconia with fine alumina air abrasion (25–53 µm) and cement with a 10-MDP-containing primer or cement; silane or HEMA alone add no benefit and may impair MDP durability; SIE is technically optimal but hazardous/non-standard.
+Clinically: condition zirconia with fine alumina air abrasion (25–53 µm) and cement with a 10-MDP-containing primer or cement; silane or HEMA alone add no benefit and may impair MDP durability; SIE ranked top but is technique-sensitive, multi-step and backed by limited evidence.
 
 ## 세줄요약
 
-SR + 베이지안 네트워크 메타분석(J Dent Sci Rev 2024; 8,878편 → in-vitro 77편, 2000–2023) — Y-TZP 지르코니아-레진 접착강도에서 기계적 표면처리와 화학적 접착 단량체의 순위를 즉시·노화 후로 동시 산출한 최초 NMA.
+SR + 베이지안 네트워크 메타분석(J Dent Sci Rev 2024; 8,878편 → in-vitro 77편, 2000–2023) — Y-TZP 지르코니아-레진 접착강도에서 기계적 표면처리와 화학적 접착 단량체의 순위를 즉시·노화 후로 동시 산출한 NMA.
 
-SIE가 SUCRA 1위(즉시 91.30%, 노화 90.49%)로 air abrasion보다 유의하게 우수(MD +5.73–6.15 MPa)하였으나 다른 처리법은 air abrasion과 차이 없음; 10-MDP 함유 제제가 타 단량체 대비 12.15 MPa 유의하게 우수(p<0.00001); 미세 입자(25–53 µm) > 굵은 입자 즉시; 가스 플라즈마는 무처리와 동등, 노화 후 유의하게 열등.
+SIE가 SUCRA 1위(즉시 91.30%, 노화 90.49%)로 air abrasion보다 유의하게 우수(MD +5.73–6.15 MPa)하였으나 다른 처리법은 air abrasion과 차이 없음; 10-MDP 함유 제제가 타 단량체 대비 12.15 MPa 유의하게 우수(p<0.00001); 미세 입자(25–53 µm)는 즉시 강도에서 우세하나 장기 차이는 없음(p=0.52); 가스 플라즈마는 무처리와 동등, 노화 후 유의하게 열등.
 
-임상 표준: 미세 알루미나 공기연마(25–53 µm) + 10-MDP 함유 프라이머/시멘트; 실란·HEMA 단독은 이점 없고 MDP 효과를 저해할 수 있으므로 생략 가능; SIE는 성능 최적이나 위험성·비표준으로 임상 도입 제한.
+임상 표준: 미세 알루미나 공기연마(25–53 µm) + 10-MDP 함유 프라이머/시멘트; 실란·HEMA 단독은 이점 없고 MDP 효과를 저해할 수 있으므로 생략 가능; SIE는 순위가 가장 높으나 술식 민감·다단계이고 근거가 제한적.
 
 ## Summary
 
-According to PubMed ([DOI 10.1016/j.jdsr.2024.05.004](https://doi.org/10.1016/j.jdsr.2024.05.004)), Li et al. (2024) performed the first systematic review and Bayesian network meta-analysis (NMA) to simultaneously rank both mechanical surface treatments and chemical adhesive-monomer combinations for zirconia (Y-TZP)–resin bonding, pooling 77 in-vitro studies (2000–2023). Four Bayesian NMAs (immediate and aged, surface and monomer) plus standard pairwise meta-analyses (SPMA) for three clinically practical sub-questions converged on a clear hierarchy: selective infiltration etching (SIE) and hot etching achieve the highest SUCRA rankings, but only SIE was statistically superior to air abrasion, and both are technique-sensitive/hazardous, leaving air abrasion the practical standard. Chemically, 10-MDP is the dominant determinant — formulations without it are ineffective, and the four 10-MDP-containing formulations do not differ from one another.
+According to PubMed ([DOI 10.1016/j.jdsr.2024.05.004](https://doi.org/10.1016/j.jdsr.2024.05.004)), Li et al. (2024) performed a systematic review and Bayesian network meta-analysis (NMA) to simultaneously rank both mechanical surface treatments and chemical adhesive-monomer combinations for zirconia (Y-TZP)–resin bonding, pooling 77 in-vitro studies (2000–2023). Four Bayesian NMAs (immediate and aged, surface and monomer) plus standard pairwise meta-analyses (SPMA) for three clinically practical sub-questions converged on a clear hierarchy: selective infiltration etching (SIE) and hot etching achieve the highest SUCRA rankings, but only SIE was statistically superior to air abrasion, and both are technique-sensitive/hazardous, leaving air abrasion the practical standard. Chemically, 10-MDP is the dominant determinant — formulations without it are ineffective, and the four 10-MDP-containing formulations do not differ from one another.
 
 Clinically: condition zirconia with **air abrasion using fine alumina (25–53 µm)** and cement/prime with a **10-MDP-containing** primer or resin cement; do not rely on silane or HEMA alone (they add no benefit and may even diminish the 10-MDP effect), and skip gas plasma (no benefit over no treatment). Tribochemical silica coating (Rocatec > CoJet) is a reasonable alternative — both air abrasion and silica coating meaningfully slow the aging-related bond decay that weakens 91.2% of bonds.
 
