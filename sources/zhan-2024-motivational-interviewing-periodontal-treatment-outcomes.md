@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA of 7 RCTs (n=474;
+SR+MA (PROSPERO CRD42023458021; 2,108 screened → 7 RCTs, n=474; 6 pooled) of motivational interviewing (MI) alone vs standard oral health instruction in patients ≥12 years with gingivitis, periodontitis, or peri-implantitis; 5 of 7 trials rated high risk of bias.
 
-6 in meta-analysis) found NO significant difference between motivational interviewing and standard oral health instruction on plaque, bleeding on probing, or gingival inflammation;
+Pooled random-effects analysis showed no significant difference between MI and standard instruction for plaque level, bleeding on probing, or gingival inflammation; evidence for attachment loss and probing depth was insufficient.
 
-evidence insufficient and mostly high risk of bias.
+With searches to May 2023, the authors conclude the evidence is insufficient to support MI as an adjunct; high risk of bias limits firm conclusions.
 
 ## 세줄요약
 
-7개 RCT(n=474, 6편 메타분석)를 종합한 SR+MA로, 동기면담(Motivational Interviewing, MI)이 표준 구강위생교육 대비 치면세균막·탐침시출혈·치은염증에서 유의한 차이를 보이지 않았으며, 근거 수준이 불충분하고 대부분 비뚤림 위험이 높았다.
+체계적 문헌고찰 및 메타분석(Systematic Review and Meta-Analysis, SR+MA; PROSPERO CRD42023458021) — 2,108편 검색 후 RCT 7편(n=474) 포함, 6편 메타분석; 대상 치은염·치주염·임플란트주위염 환자(≥12세); 7편 중 5편이 높은 비뚤림 위험.
 
-(incomplete)
+무작위효과 메타분석 결과 동기면담(Motivational Interviewing, MI)과 표준 구강위생교육 간 치면세균막지수·탐침시출혈(Bleeding on Probing, BoP)·치은염증 모두 유의한 차이 없음; 부착 소실·탐침 깊이는 근거 불충분.
 
-(incomplete)
+2023년 5월까지 검색; 저자는 MI를 보조요법으로 지지할 근거가 불충분하다고 결론 — 비뚤림 위험이 높아 단정은 어려움.
 
 ## 1. Document Information
 
@@ -61,7 +61,7 @@ evidence insufficient and mostly high risk of bias.
 
 ## 5. Limitations and Future Work
 
-- Small number of trials, small total n (474), high heterogeneity in MI protocol/format/duration/follow-up.
+- Small number of trials, small total n (474), variation in MI protocol/format/duration/follow-up.
 - Majority high risk of bias; non-standardised MI delivery and provider training.
 - Authors call for high-quality RCTs with standardised MI interventions before definitive conclusions.
 
