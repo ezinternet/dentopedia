@@ -6,7 +6,7 @@ frontmatter lint(lint.py)이 못 보는 **본문 내용 규칙**을 결정론으
 LLM subagent 없이 스크립트만으로 돌아가는 저비용 signal — daily-audit에 물려
 가시화만 하고 절대 block하지 않는다(저장소의 signal-not-gate 철학 준수).
 
-네 검사:
+다섯 검사:
   A. 필수 섹션      — 이중언어 세줄요약 쌍은 모든 페이지 필수. 유형별 앵커 추가.
   B. 태그 정합성    — heading 끝 대괄호 태그는 '확인' 또는 '미검증' 토큰을 포함해야 함.
                       (복합 변형 '[확인, 다만 수치는 미검증]' 등은 정상 통과)
@@ -17,6 +17,9 @@ LLM subagent 없이 스크립트만으로 돌아가는 저비용 signal — dail
                       **어느 검사에도 안 걸린 채** 새 페이지로 계속 유입된다 —
                       2026-08-15 일괄 정리 시점의 잔여 36개가 전부 개명 이후 생성분,
                       최근 추가 wiki 페이지 120개 중 6개(5%)가 옛 키였다.
+  E. 빈 요약 줄     — 본문에 `(incomplete)`만 있는 줄. 2026-07-05 세줄요약 3문단
+                      일괄 변환(1cdb54afe)이 채우지 못한 자리에 남긴 표시다. 섹션
+                      제목은 있으므로 A를 통과한다 — 2026-12-24 실측 813페이지.
 
 의미 판단(요약↔Results 일치, confidence 정당성 등)은 여기서 하지 않는다 —
 그건 결정론으로 못 잡으므로, 이 검사들이 남긴 잔여 드리프트가 유의미할 때만
@@ -25,7 +28,7 @@ LLM subagent 없이 스크립트만으로 돌아가는 저비용 signal — dail
 Usage:
     python3 scripts/content-lint.py           # full run (signal, exit 0)
     python3 scripts/content-lint.py --quiet    # findings only, no OK lines
-    python3 scripts/content-lint.py --check A  # run only check A|B|C
+    python3 scripts/content-lint.py --check A  # run only check A|B|C|D|E
 """
 
 import os
@@ -171,6 +174,15 @@ def check_d(path: str, fields: dict) -> list[str]:
     return [f"D/LEGACY-FIELD 'confidence: {val}' → 'evidence_level:'로 개명 필요: {path}"]
 
 
+# ── Check E: 채워지지 않은 요약 줄 ───────────────────────────────────
+INCOMPLETE_LINE = re.compile(r"^\(incomplete\)[ \t]*$", re.MULTILINE)
+
+
+def check_e(path: str, body: str) -> list[str]:
+    n = len(INCOMPLETE_LINE.findall(body))
+    return [f"E/INCOMPLETE-SUMMARY '(incomplete)' {n}줄: {path}"] if n else []
+
+
 def page_type(path: str) -> str:
     if path.startswith(SOURCES_DIR + os.sep):
         return "source"
@@ -207,7 +219,7 @@ def iter_pages():
 def main():
     ap = argparse.ArgumentParser(description="LLM Wiki content lint (signal)")
     ap.add_argument("--quiet", action="store_true", help="findings only")
-    ap.add_argument("--check", choices=["A", "B", "C", "D"], help="run only one check")
+    ap.add_argument("--check", choices=["A", "B", "C", "D", "E"], help="run only one check")
     args = ap.parse_args()
 
     only = args.check
@@ -231,9 +243,11 @@ def main():
             findings += check_c(path, fields, source_pmids)
         if only in (None, "D"):
             findings += check_d(path, fields)
+        if only in (None, "E"):
+            findings += check_e(path, body)
 
     # 집계 (검사별)
-    buckets = {"A": 0, "B": 0, "C": 0, "D": 0}
+    buckets = {"A": 0, "B": 0, "C": 0, "D": 0, "E": 0}
     for f in findings:
         buckets[f[0]] += 1
 
@@ -242,7 +256,7 @@ def main():
         f"{status}  content-lint (signal): {n_pages} pages   "
         f"findings: {len(findings)}  [A/sections:{buckets['A']}  "
         f"B/tags:{buckets['B']}  C/cross-tier:{buckets['C']}  "
-        f"D/legacy-field:{buckets['D']}]"
+        f"D/legacy-field:{buckets['D']}  E/incomplete:{buckets['E']}]"
     )
     if findings and not args.quiet:
         print()
