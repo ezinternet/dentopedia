@@ -207,7 +207,7 @@ WHO 협력센터 국제 합의문은 'potentially malignant disorder'를 'pre-ma
 ## Related Papers
 
 ### 백반증 악성전환 (OLK MTR)
-- [[oral-medicine/opmd/pimenta-barros-2025-leukoplakia-malignant-transformation-sr-ma]] — 최신 최대 규모 SR+MA (n=41,231, 6.64%); RR 인자 정량화 — **이 오버뷰의 1차 근거**
+- [[oral-medicine/opmd/pimenta-barros-2025-leukoplakia-malignant-transformation-sr-ma]] — 최신 대규모 SR+MA (n=41,231, 6.64%); RR 인자 정량화 — **이 오버뷰의 1차 근거**
 - [[oral-medicine/opmd/aguirre-urizar-2021-leukoplakia-malignant-transformation-sr-ma]] — Pimenta-Barros 2025의 전신 (SR+MA 24편, 2015–2020, 9.8%)
 - [[oral-medicine/opmd/sapkota-2024-oral-leukoplakia-recurrence-malignant]] — 재발 OLK MTR RR=7.39, 수술 재발률 22%
 
