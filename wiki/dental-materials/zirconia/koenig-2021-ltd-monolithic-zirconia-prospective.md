@@ -20,23 +20,23 @@ tags: [zirconia, LTD, aging, 3Y-TZP, monolithic-zirconia, Raman, prospective]
 
 ## Three-line Summary
 
-First prospective clinical study with ex vivo Raman spectroscopy and SEM monitoring (n=101 posterior 3Y-TZP monolithic zirconia, 4 timepoints over 2 years) confirming that low-temperature degradation (LTD) occurs in functioning intraoral restorations.
+Prospective clinical study with ex vivo Raman and SEM monitoring of low-temperature degradation (LTD) in posterior monolithic 3Y-TZP zirconia (101 elements, 2 years).
 
-LTD onset was detected at 6 months; two distinct mechanisms were identified — classical nucleation-growth in axial areas and tribological grain pull-out in occlusal areas; glazed surfaces provided no protection against LTD.
+LTD appeared at 6 months and increased over time, by nucleation-growth and by occlusal grain pull-out; glazing did not protect.
 
-At 2 years, no prosthetic failures were attributed to LTD and the ISO 25% monoclinic-phase threshold was not exceeded, but the clinical impact remained unknown pending longer follow-up.
+The clinical impact is unknown; the held text is an abstract-level web page.
 
 ## 세줄요약
 
-첫 전향적 임상 연구(n=101, 3Y-TZP 모놀리식 지르코니아, 4회 측정, 2년): 구강 내 기능 중인 보철물에서 저온열화(LTD, Low-Temperature Degradation)가 라만 분광법으로 확인됨.
+구치부 모놀리식 3Y-TZP 지르코니아(101개, 2년)의 저온열화(Low-Temperature Degradation, LTD)를 라만·SEM으로 추적한 전향 연구.
 
-LTD 발생: 6개월부터 시작, 두 가지 기전 — 축면은 핵 성장형, 교합면은 마찰 그레인 탈락형; 유약 처리 표면도 LTD 보호 효과 없음.
+LTD는 6개월에 나타나 시간에 따라 증가(핵생성-성장 및 교합면 결정립 탈락); 유약은 보호하지 못함.
 
-2년 시점에서 LTD로 인한 보철물 파절 없음, ISO 25% 임계값 초과 없음 — 임상적 영향은 장기 추적 필요(5년: Koenig 2024).
+임상적 영향은 아직 모른다; 보유 원문은 초록 수준의 웹페이지다.
 
 ## Summary
 
-Koenig et al. (2021) is the first prospective clinical study to document intraoral low-temperature degradation (LTD) in second-generation translucent 3Y-TZP monolithic zirconia dental prostheses using ex vivo Raman spectroscopy and SEM monitoring. The study enrolled 101 posterior tooth elements (molars and premolars) and monitored for 2 years at four timepoints. LTD began as early as 6 months post-insertion and progressed non-uniformly as localized clusters of monoclinic-transformed grains. The occlusal areas exhibited a distinct mechanism (tribological grain pull-out) from classical axial-area nucleation-growth LTD. Glazing was shown not to protect against LTD. At 2 years, no prosthetic failures were attributed to LTD, but the clinical impact remained unknown. The 5-year results were published in Koenig 2024.
+Koenig et al. (2021) is a prospective clinical study documenting intraoral low-temperature degradation (LTD) in second-generation translucent 3Y-TZP monolithic zirconia dental prostheses using ex vivo Raman spectroscopy and SEM monitoring. The study enrolled 101 posterior tooth elements (molars and premolars) and monitored for 2 years at four timepoints. LTD began as early as 6 months post-insertion and progressed non-uniformly as localized clusters of monoclinic-transformed grains. The occlusal areas exhibited a distinct mechanism (tribological grain pull-out) from classical axial-area nucleation-growth LTD. Glazing was shown not to protect against LTD. At 2 years, no prosthetic failures were attributed to LTD, but the clinical impact remained unknown. The 5-year results were published in Koenig 2024.
 
 ## Key Contributions
 
@@ -67,7 +67,7 @@ Koenig et al. (2021) is the first prospective clinical study to document intraor
 | Occlusal mechanism | Grain pull-out (tribological stress); underestimates Vm |
 | Glaze protection | None |
 | Prosthetic failures from LTD | None reported at 2 years |
-| ISO threshold (25% Vm) | Not exceeded at 2 years |
+| ISO 13356 25% monoclinic limit (autoclave criterion for implants) | Cited as background only; not a clinical threshold |
 
 ## Related Papers
 
