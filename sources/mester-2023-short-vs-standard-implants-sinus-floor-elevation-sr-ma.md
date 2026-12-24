@@ -15,19 +15,19 @@ Short implant vs sinus floor elevation 비교를 ≥5년 장기 RCT로 한정해
 
 ## Three-line Summary
 
-SR+MA of 5 RCTs (≥5-year follow-up) showing no significant difference in implant survival between short implants and standard implants + sinus floor elevation, with significantly lower marginal bone loss and fewer biological complications favoring short implants.
+SR+MA restricted to 5 RCTs with ≥5 years of follow-up comparing short implants versus standard implants plus sinus floor elevation in the atrophic posterior maxilla.
 
-(incomplete)
+Implant survival rate did not differ significantly (RR 0.97, 95% CI 0.94–1.00, p=0.07); short implants showed significantly less marginal bone loss (WMD −0.29 mm, p=0.005) and fewer biological complications (RR 0.46, p=0.03).
 
-(incomplete)
+Short implants are a viable long-term alternative to sinus floor elevation, but the borderline survival signal and small trial count (5 RCTs) require cautious interpretation for the most demanding cases.
 
 ## 세줄요약
 
-≥5년 추적 RCT 5편 메타분석 — short implant vs standard implant+상악동거상술의 생존율 유의차 없음(RR 0.97, p=0.07), 변연골소실은 short implant가 유의하게 적고 생물학적 합병증도 적음.
+후방 상악 위축에서 단임플란트 (Short Implant) vs 표준임플란트 (Standard Implant) + 상악동거상술 (Sinus Floor Elevation, SFE) 비교: ≥5년 추적 무작위대조시험 (Randomized Controlled Trial, RCT) 5편 메타분석.
 
-(incomplete)
+임플란트 생존율 유의차 없음 (상대위험도 (Relative Risk, RR) 0.97, p=0.07); 단임플란트가 변연골소실 (Marginal Bone Loss, MBL) 유의 적음 (WMD −0.29 mm, p=0.005) 및 생물학적 합병증 유의 적음 (RR 0.46, p=0.03).
 
-(incomplete)
+단임플란트는 SFE의 장기적 대안으로 유효하나, 경계선 생존율 신호와 소수 RCT는 고난도 증례에서 신중한 해석 요구.
 
 ## 1. Document Information
 - J Pers Med 2023;13(2):169. Published 2023-01-18.
