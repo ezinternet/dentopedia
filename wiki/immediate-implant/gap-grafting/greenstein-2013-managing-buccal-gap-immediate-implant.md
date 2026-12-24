@@ -16,19 +16,19 @@ tags: [immediate-implant, buccal-gap, buccal-plate, bone-grafting, jumping-dista
 
 ## Three-line Summary
 
-CE narrative review (Greenstein & Cavallaro 2013) synthesizing animal and human experimental data on buccal gap management (jumping distance) in immediate implant placement, producing 14 evidence-based clinical guidelines.
+CE narrative review of animal and human data on managing the buccal gap (jumping distance) at immediate implant placement, ending in 14 clinical guidelines.
 
-Key threshold: gaps <2 mm heal spontaneously; gaps ≥2 mm require grafting with DBBM; buccal plate <1–2 mm warrants hard-tissue augmentation; buccally positioned implants show ~1.8 mm recession vs ~0.6 mm for palatally placed implants.
+Gaps <2 mm usually fill spontaneously and above 2 mm fill is less predictable; a cited study found three times more recession with buccally than lingually placed implants (1.8 vs 0.6 mm), and deproteinized bovine bone reduced horizontal resorption by about 25%.
 
-Clinical implication: implant positioning (2 mm from buccal plate, 1 mm subcrestal) is more important than graft selection; DBBM reduces horizontal resorption by ~25% but does not prevent crestal bone loss.
+Grafting limits but does not stop crestal bone loss; position the implant about 2 mm from the buccal plate, and treat the guidelines as narrative-level advice.
 
 ## 세줄요약
 
-CE 서술 문헌고찰 (Greenstein & Cavallaro 2013) — 동물·인체 데이터 종합으로 즉시식립 시 협측 갭(buccal gap, jumping distance) 관리에 관한 14가지 임상 지침 제시.
+즉시식립 시 협측 갭(Jumping Distance) 관리를 다룬 동물·인체 자료의 보수교육(CE) 서술 고찰; 14개 임상 지침으로 정리.
 
-핵심 임계값: 갭 <2 mm 자연 치유; ≥2 mm DBBM 이식 필요; 협측 골판 <1–2 mm 경조직 증대 권고; 협측 식립 시 퇴축 ~1.8 mm vs 구개측 식립 ~0.6 mm.
+갭 <2 mm는 대개 자연히 채워지고 2 mm 초과는 예측성이 떨어진다; 인용 연구에서 협측 식립은 설측보다 퇴축이 3배(1.8 vs 0.6 mm), 탈단백 우골 이식은 수평 흡수를 약 25% 줄였다.
 
-임상 적용: 이식재 선택보다 임플란트 위치 선정이 더 중요(협측판에서 2 mm 이격, 1 mm 하방 식립); DBBM은 수평 흡수 ~25% 감소하나 치조정 골소실은 예방 불가.
+이식은 치조정 골소실을 줄일 뿐 막지 못한다; 임플란트는 협측 골판에서 약 2 mm 떨어뜨리며, 지침은 서술 고찰 수준의 권고다.
 
 ## Summary
 
