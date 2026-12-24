@@ -261,7 +261,7 @@ Papers that cite this overview but were not yet covered above.
 - [[resin-bonding/kheirkhah-2021-universal-adhesive-silane-porcelain-repair-bond]] — separate silane required with SBU and ABU; FuturaBond exception
 - [[resin-bonding/simasetha-2021-surface-treatment-lithium-disilicate-bond-strength]] — one of three silanes alone ≈ no treatment; an adhesive layer after silane raised LDS bond strength further
 - [[resin-bonding/sagen-2025-composite-porcelain-bond-strength-surface-treatment]] — bonding method dominates over surface treatment for feldspathic repair; universal adhesive debonding failure
-- [[resin-bonding/grangeiro-2024-preheated-composite-picn-feldspathic-bond-strength]] — preheated composite (68°C) as superior luting agent for feldspathic and PICN ceramics
+- [[resin-bonding/grangeiro-2024-preheated-composite-picn-feldspathic-bond-strength]] — preheated composite (68°C) as an alternative luting agent for feldspathic and PICN ceramics (in vitro)
 - [[resin-bonding/del-bianco-2025-lithium-disilicate-cleaning-bond-strength]] — MEP = HF re-etch after try-in contamination; Ivoclean insufficient
 - [[resin-bonding/moura-2020-hf-concentration-phosphoric-acid-feldspathic-bond]] — 10% > 5% HF for feldspathic; etching time and PA neutralization are NS factors
 - [[resin-bonding/dhawan-2026-bonding-total-self-etch-fiberpost]] — tangential: fiber post-to-dentin bonding (SE > TE > SA); not a ceramic bonding paper
