@@ -22,7 +22,7 @@ relations:
 
 ## Three-line Summary
 
-Retrospective cross-sectional record review (n=16,572 outpatient dental records, Lalitpur Nepal tertiary hospital, 2016–2019; WHO-guide-based diagnosis) establishing the first population-level prevalence baseline for oral mucosal lesions (OMLs) and benign normal variants in this population.
+Retrospective cross-sectional record review (n=16,572 outpatient dental records, Lalitpur Nepal tertiary hospital, 2016–2019; WHO-guide-based diagnosis) giving hospital-based baseline figures for oral mucosal lesions (OMLs) and benign normal variants.
 
 21.08% had an OML; 13.96% had a benign normal variant — most commonly frictional keratosis, linea alba (교흔), and Fordyce's granules (포다이스 그래뉼, 8.84% overall); 80.10% of all normal variants were located on the buccal mucosa.
 
@@ -30,7 +30,7 @@ Cross-population Fordyce's granule prevalence varies enormously (1.2–82.8% acr
 
 ## 세줄요약
 
-네팔 라릿푸르 3차 치과병원 외래 환자 16,572명 후향적 단면 기록 검토(2016–2019년; WHO 진단 가이드 기반) — 네팔 최초 구강점막병소·정상 변이 인구 기반 유병률 기준선 수립.
+네팔 라릿푸르 3차 치과병원 외래 환자 16,572명 후향적 단면 기록 검토(2016–2019년; WHO 진단 가이드 기반) — 병원 외래 기록 기반의 구강점막병소·정상 변이 기초 자료(인구 기반 아님).
 
 구강점막병소(OML) 21.08%; 양성 정상 변이 13.96% — 가장 흔한 정상 변이: 마찰성 각화증·교흔(linea alba)·포다이스 그래뉼(8.84%); 정상 변이의 80.10%가 협점막(buccal mucosa)에 위치.
 
@@ -38,11 +38,11 @@ Cross-population Fordyce's granule prevalence varies enormously (1.2–82.8% acr
 
 ## Summary
 
-This large retrospective cross-sectional study from a tertiary dental hospital in Lalitpur, Nepal, screened 16,572 outpatient dental records (2016-2019) to establish the first population-level prevalence baseline for both pathological oral mucosal lesions (OMLs) and benign "normal variant" mucosal findings in this population. Normal variants — findings that should not be mistaken for disease — were present in 13.96% of patients, most commonly frictional keratosis and linea alba (교흔), with Fordyce's granules (포다이스 그래뉼) present in 8.84% overall and peaking at 31.76% of normal variants in the 11-20y age group. Normal variants were more common in males overall and were concentrated on the buccal mucosa (80.10% of all normal-variant findings). The study underscores that reported prevalence of these entities varies enormously across populations (e.g., Fordyce's granules 1.2%-82.8% across studies), meaning clinicians should not use a single global "expected" number but instead recognize the lesion pattern itself as benign.
+This large retrospective cross-sectional study from a tertiary dental hospital in Lalitpur, Nepal, screened 16,572 outpatient dental records (2016-2019) to establish the hospital-based baseline for both pathological oral mucosal lesions (OMLs) and benign "normal variant" mucosal findings in this population. Normal variants — findings that should not be mistaken for disease — were present in 13.96% of patients, most commonly frictional keratosis and linea alba (교흔), with Fordyce's granules (포다이스 그래뉼) present in 8.84% overall and peaking at 31.76% of normal variants in the 11-20y age group. Normal variants were more common in males overall and were concentrated on the buccal mucosa (80.10% of all normal-variant findings). The study underscores that reported prevalence of these entities varies enormously across populations (e.g., Fordyce's granules 1.2%-82.8% across studies), meaning clinicians should not use a single global "expected" number but instead recognize the lesion pattern itself as benign.
 
 ## Key Contributions
 
-- Establishes Nepal's first population-based (non-biopsy-restricted) prevalence data for both OMLs and normal variants.
+- Establishes hospital-record (non-biopsy-restricted) prevalence data from Nepal for both OMLs and normal variants.
 - Quantifies age-, gender-, and site-specific distribution of Fordyce's granules, linea alba, and frictional keratosis as distinct, non-pathological entities.
 - Documents that normal variants cluster overwhelmingly on the buccal mucosa (80.10%), directly relevant to differentiating them from potentially malignant buccal lesions.
 - Highlights wide cross-population variability in normal-variant prevalence, cautioning against over-interpreting any single benchmark figure.
@@ -63,4 +63,4 @@ Cross-sectional retrospective record review at the Dept. of Oral Medicine and Ra
 ## Related Papers
 
 - [[oral-medicine/normal-variants/nautiyal-2024-prevalence-keratosis-oral-cavity]] — refines: drills into frictional/tobacco-pouch keratosis and morsicatio buccarum prevalence specifically, in a separate (South Indian) population.
-- [[oral-medicine/normal-variants/baklouti-2023-whitish-patches-buccal-mucosa-dermoscopy]] — applies-to: illustrates individual-case differentiation of a buccal/labial normal-variant-adjacent lesion (morsicatio) from a pathologic mimic (oral lichen planus), complementing this study's population-level buccal-mucosa localization finding.
+- [[oral-medicine/normal-variants/baklouti-2023-whitish-patches-buccal-mucosa-dermoscopy]] — applies-to: illustrates individual-case differentiation of a buccal/labial normal-variant-adjacent lesion (morsicatio) from a pathologic mimic (oral lichen planus), complementing this study's hospital-based buccal-mucosa localization finding.
