@@ -16,23 +16,23 @@ tags: [tmd, scoping-review, physiotherapy, cbt, ozone, prp, botulinum-toxin, spl
 ## Three-line Summary
 PRISMA-ScR scoping review (Dentistry Journal 2024) of 109 systematic reviews published 2019–2024 across Scopus/PubMed/Embase/Web of Science, mapping all evidence-based TMD treatment categories.
 
-Physical therapy + manual therapy holds the strongest non-invasive evidence; CBT is effective for chronic/biopsychosocial TMD; splints and IA injections are the best-supported minimally invasive options; PRP, O2O3 (ozone), and stem cells are emerging but need more RCTs; surgery is last resort.
+The review names cognitive-behavioral therapy, physical therapy and exercises as the first non-invasive steps, then arthrocentesis or intra-articular injections if these fail, with surgery reserved for severe cases; emerging options such as PRP and ozone need more standardized research.
 
-The 2024 evidence map confirms a tiered approach (PT/CBT → splint/BTX/PRP → arthroscopy > open surgery) and provides the most comprehensive cross-category treatment overview to that date; no original data or GRADE assessment.
+This stepped sequence is the authors' conclusion from a scoping map, not a comparison of effect sizes; the included reviews were not graded for certainty [inference].
 
 ## 세줄요약
 PRISMA-ScR 범위 문헌고찰 (Dentistry Journal 2024): 2019–2024년 발표된 체계적 문헌고찰 109편을 대상으로 TMD 치료 모든 영역의 근거를 지도화.
 
-물리치료·수기치료가 비침습 치료 중 가장 강한 근거; CBT는 만성·생물심리사회적 TMD에 효과적; 스플린트와 관절 내 주사가 최소침습 중 최우수; PRP·O2O3·줄기세포는 유망하나 추가 RCT 필요; 수술은 최후 수단.
+이 리뷰는 인지행동치료·물리치료·운동을 1차 비침습 치료로, 효과가 없으면 관절세정술·관절 내 주사를, 중증에서만 수술을 제시; PRP·오존 등 신생 치료는 표준화된 연구가 더 필요.
 
-2024년 기준 단계적 치료(PT/CBT → 스플린트/BTX/PRP → 관절경 > 개방수술) 체계를 확인하는 가장 포괄적인 교차 카테고리 개요; 원데이터 없음, GRADE 평가 없음.
+이 단계적 순서는 범위 문헌고찰에 근거한 저자 결론이며 효과크기 비교가 아님; 포함 문헌의 근거 확실성 등급평가는 없음 [추론].
 
 ## Summary
-Comprehensive scoping review (PRISMA-ScR) of 109 SRs and MAs published 2019–2024 across Scopus/PubMed/Embase/Web of Science. Categories: 39 non-invasive articles, 120 minimally invasive references (7 sub-categories), 15 surgical articles. Key finding: PT+manual therapy has the strongest non-invasive evidence; multimodal approaches (CBT + PT + splint) are optimal; emerging modalities (PRP, O2O3, stem cells) show promise but need more RCTs. Surgery (arthroscopy > open) remains last resort after conservative failure.
+Comprehensive scoping review (PRISMA-ScR) of 109 SRs and MAs published 2019–2024 across Scopus/PubMed/Embase/Web of Science. Categories: 39 non-invasive articles, 120 minimally invasive references (7 sub-categories), 15 surgical articles. Key finding: PT+manual therapy is listed among first-line non-invasive options; multimodal approaches (CBT + PT + splint) are optimal; emerging modalities (PRP, O2O3, stem cells) show promise but need more RCTs. Surgery (arthroscopy > open) remains last resort after conservative failure.
 
 ## Key Contributions
 - Most comprehensive 2019–2024 evidence map for TMD treatment
-- Physical therapy + MT: consistently strongest non-invasive evidence
+- Physical therapy + MT: consistently listed among first-line non-invasive options
 - CBT and counseling: effective for chronic/biopsychosocial TMD
 - PRP/PRF: emerging regenerative option with growing evidence
 - O2O3 (ozone) therapy: anti-inflammatory/analgesic adjunct
