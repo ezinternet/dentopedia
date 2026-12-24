@@ -49,7 +49,7 @@ relations:
 > - 이 두 축이 실제로 통합되는 해부학적 종착지는 삼차신경척수핵 (Spinal Trigeminal Nucleus, Sp5), 특히 "연수 등쪽뿔"인 Sp5C — 신경병증성통증·삼차신경통·두통·BMS 4개 질환이 이 공유 중추감작 (Central Sensitization) 경로로 수렴한다는 것이 kim-2024의 핵심 주장 (§6).
 > - 외상후 삼차신경병증성 통증 (Post-Traumatic Trigeminal Neuropathic Pain, PTNP)의 **말초** 캐스케이드(케모카인→이온채널변화→위성신경교세포 활성화)는 korczeniewska-2022가 정리 — miR-32-5p가 조절하는 Cav3.2가 §3 신경스테로이드 축의 T-type Ca²⁺ 통로와 동일해 두 번째 수렴점을 이룸(§7). 삼차신경 손상 중 PTNP로 진행하는 비율은 ~3%뿐.
 > - 억제의 방향·세기는 음이온 평형전위 (anion/chloride equilibrium potential, E_Cl)가 좌우하고, 이는 Cl⁻ 축적 수송체 (NKCC1)와 배출 수송체 (KCC2)의 균형으로 정해진다 — KCC2↓ / NKCC1↑이면 GABA-A·glycine 억제가 무너져 통각과민·이질통이 생긴다 (price-2009).
-> - 같은 Cl⁻ 통로라도 위치에 따라 부호가 반대다: 척수 (dorsal horn)에서는 과분극(억제)이지만, 세포내 Cl⁻이 높은 말초 1차 구심신경 (Dorsal Root Ganglion, DRG / nociceptor)에서는 같은 통로 개방이 탈분극(흥분)으로 작용한다 (wilke-2020).
+> - 같은 Cl⁻ 통로라도 위치에 따라 부호가 반대다: 척수 (dorsal horn)에서는 과분극(억제)이지만, 세포내 Cl⁻이 높은 말초 1차 구심신경 (Dorsal Root Ganglion, DRG / nociceptor)에서는 같은 통로 개방이 탈분극으로 작용하며 흥분·억제는 정도와 속도에 달린다 (wilke-2020).
 > - 말초 nociceptor의 Cl⁻ 통로 레퍼토리(GABA-A, glycine, anoctamin/TMEM16A, bestrophin, CLC, CFTR, VRAC)가 흥분·감작의 무시돼온 축이며, anoctamin 1 (TMEM16A)이 대표 흥분성 Ca²⁺-활성 Cl⁻ 통로다 (wilke-2020).
 > - 내인성 조절자인 5α-환원 신경스테로이드 (neurosteroid, 예: allopregnanolone)는 주로 T-type Ca²⁺ 통로 (CaV3.2) 차단으로 강력한 말초 진통을 내고, GABA-A 강화는 단독으로는 진통을 못 내지만 T-type 차단 진통을 증폭한다 (pathirathna-2005).
 > - 이 신경스테로이드 축은 폐경 후 여성 호발 BMS의 "성호르몬·신경보호 스테로이드 저하" 가설과 분자 접점을 이룬다 (pathirathna-2005 ↔ jaaskelainen-2018).
@@ -89,7 +89,7 @@ Synaptic inhibition by GABA-A and glycine receptors is carried by Cl⁻ flux, so
 
 ## 2. Same channel, opposite sign — the peripheral inversion
 
-[[orofacial-pain/wilke-2020-chloride-underrated-ion-nociceptors]] extends the chloride story to primary afferents (DRG/nociceptors), which maintain **unusually high intracellular Cl⁻**. The consequence is a paradox central to orofacial nociception: opening the *same* Cl⁻ channels that hyperpolarize (inhibit) dorsal-horn neurons can **depolarize (excite)** peripheral sensory neurons, depending on the actual Cl⁻ reversal potential. The review catalogs the nociceptor Cl⁻-channel repertoire — GABA-A, glycine, Ca²⁺-activated Cl⁻ channels (anoctamin/TMEM16A, bestrophin, tweety), CLC, CFTR, VRAC — and flags **anoctamin 1 (TMEM16A)** as a prominent excitatory Ca²⁺-activated Cl⁻ channel, with inflammatory mediators directly modulating Cl⁻ flux. Takeaway: chloride is a legitimate analgesic target *in the periphery*, not only centrally.
+[[orofacial-pain/wilke-2020-chloride-underrated-ion-nociceptors]] extends the chloride story to primary afferents (DRG/nociceptors), which maintain **unusually high intracellular Cl⁻**. The consequence is a paradox central to orofacial nociception: opening the *same* Cl⁻ channels that hyperpolarize (inhibit) dorsal-horn neurons can **depolarize** peripheral sensory neurons (excitatory or inhibitory), depending on the actual Cl⁻ reversal potential. The review catalogs the nociceptor Cl⁻-channel repertoire — GABA-A, glycine, Ca²⁺-activated Cl⁻ channels (anoctamin/TMEM16A, bestrophin, tweety), CLC, CFTR, VRAC — and flags **anoctamin 1 (TMEM16A)** as a prominent excitatory Ca²⁺-activated Cl⁻ channel, with inflammatory mediators directly modulating Cl⁻ flux. Takeaway: chloride is a legitimate analgesic target *in the periphery*, not only centrally.
 
 ## 3. Endogenous modulation — neurosteroids and T-type Ca²⁺ channels
 
