@@ -15,19 +15,19 @@ BMS를 말초/중추 신경병성 통증으로 보는 [[oral-medicine/burning-mo
 
 ## Three-line Summary
 
-Narrative review of how cation-chloride cotransporters (NKCC1, KCC2) set the anion equilibrium potential that governs GABA-A/glycine-mediated synaptic inhibition, and how their dysregulation produces disinhibition-driven hyperalgesia and allodynia after inflammation or nerve injury.
+Narrative mechanistic review synthesizing electrophysiology, molecular biology, and behavioral pain pharmacology to modernize Gate Control Theory by establishing that spinal inhibitory strength is governed by the transmembrane chloride gradient — set by the cation-chloride cotransporters NKCC1 (accumulating) and KCC2 (extruding).
 
-(incomplete)
+KCC2 downregulation or NKCC1 upregulation after peripheral inflammation or nerve injury raises intracellular chloride, weakens or reverses GABA-A/glycine inhibition, and produces disinhibition-driven hyperalgesia and allodynia — paralleling chloride dysregulation in epilepsy.
 
-(incomplete)
+The chloride gradient and GABA-A receptors are framed as therapeutic targets, linking this to topical clonazepam responsiveness in burning mouth syndrome is our extrapolation, not a topic of the review [inference].
 
 ## 세줄요약
 
-내러티브 리뷰 — NKCC1·KCC2 음이온 수송체가 결정하는 Cl⁻ 평형전위가 GABA-A·glycine 억제의 방향과 세기를 좌우하며, 이 조절이 깨지면(탈억제) 염증·신경손상 후 통각과민·이질통이 생긴다는 기전을 종합.
+전기생리학·분자생물학·행동통증약리학 통합 내러티브 리뷰 — 척수 억제의 세기가 NKCC1(Cl⁻ 축적)·KCC2(Cl⁻ 배출) 이온수송체가 결정하는 막횡단 Cl⁻ 농도차에 의해 조절됨을 정립하여 관문통제이론을 분자 수준으로 현대화.
 
-(incomplete)
+염증·신경손상 후 KCC2 하향조절 또는 NKCC1 상향조절로 세포 내 Cl⁻ 증가 → GABA-A/glycine 억제 약화 또는 역전 → 탈억제성 통각과민·이질통 발생 (간질과 동일 기전 유사).
 
-(incomplete)
+Cl⁻ 농도차 복원 및 GABA 수용체 표적 진통 전략 제시 — 구강작열감(BMS)의 국소 클로나제팜 반응성과의 연결은 이 리뷰에 없는 외삽 [추론].
 
 ## 1. Document Information
 
