@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Editorial arguing that statistical significance and clinical significance are not the same — a clinically meaningful effect (e.g., reduced microleakage or debris extrusion) can fail to reach p<0.05 from small samples or variability — and that results must be read with effect size, confidence intervals, and clinical relevance, not p-value alone.
+Editorial (JCDE 2026, editor-in-chief) arguing that statistical significance and clinical significance diverge in both directions: a clinically meaningful reduction in microleakage or apical debris extrusion can fail p<0.05 due to small samples or high variability, while a trivially small effect can reach p<0.05 in a large-enough study.
 
-(incomplete)
+The prescription is a six-point interpretive checklist — clinical relevance, biological plausibility, patient-centered outcomes, effect size, confidence intervals, and real-world applicability — with p-value as a complement to, not a replacement for, clinical judgment.
 
-(incomplete)
+The editorial is a short opinion piece without new data; reading a non-significant result from a small dental study as "absence of evidence" rather than "no effect" is our gloss [inference].
 
 ## 세줄요약
 
-Editorial — 통계적 유의성 ≠ 임상적 유의성;
+Editorial (JCDE 2026, 편집장): 통계적 유의성과 임상적 유의성은 양방향으로 불일치 — 소표본·고변동성으로 임상적으로 의미 있는 미세누출·첨단 debris extrusion 감소가 p<0.05 미달 가능; 반대로 충분히 큰 표본에서 임상적으로 사소한 효과도 p<0.05 도달.
 
-표본 부족·변동성 때문에 임상적으로 의미 있는 효과(미세누출·debris extrusion 감소 등)가 p<0.05에 도달하지 못할 수 있으므로, p-value가 아니라 effect size·신뢰구간·임상적 관련성으로 해석해야 한다.
+6가지 p값 너머 해석 기준 제시: 임상 관련성·생물학적 개연성·환자 중심 결과·효과크기·신뢰구간·실세계 적용 가능성 — 통계는 임상 판단을 보완할 뿐 대체 불가.
 
-(incomplete)
+저검력 치과 연구의 비유의 결과는 '효과 없음의 근거'가 아닌 '근거 없음' — 새 자료 없는 짧은 사설.
 
 ## 1. Document Information
 - J Conserv Dent Endod 2026;29:573. Editorial. DOI 10.4103/JCDE.JCDE_504_26.
