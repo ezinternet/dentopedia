@@ -19,19 +19,19 @@ text_filename: duarte-2026-laser-activated-irrigation-endodontics-umbrella.txt
 
 ## Three-line Summary
 
-Umbrella SR of 9 systematic reviews (through Dec 2024) on laser-activated irrigation in endodontics: erbium lasers (Er:YAG, Er,Cr:YSGG) showed the most consistent benefit for canal decontamination, diode lasers for postoperative pain reduction, Nd:YAG lasers carry microcrack risk, and overall evidence quality was predominantly low to critically low by AMSTAR 2.
+Umbrella review of 9 systematic reviews (search to December 2024) on laser-activated irrigation in endodontics, covering erbium, Nd:YAG and diode lasers.
 
-(incomplete)
+Erbium lasers improved outcomes but were not consistently superior to passive ultrasonic irrigation; diode lasers were linked mainly to less pain in the first 48 to 72 hours; Nd:YAG raised concern about dentinal microcracks.
 
-(incomplete)
+Only 1 review fully met AMSTAR 2 and 4 were critically low quality, so the authors regard laser irrigation as an adjunct with unproven clinical benefit.
 
 ## 세줄요약
 
-9개 체계적 문헌고찰을 통합한 Umbrella SR: 에르븀 레이저(Er:YAG, Er,Cr:YSGG)가 근관 오염 제거에 가장 일관된 효과, 다이오드 레이저는 술후 통증 감소에 유효, Nd:YAG 레이저는 상아질 미세균열 위험, 전반적 근거 질은 AMSTAR 2 기준 낮음~매우 낮음.
+근관치료의 레이저 활성화 세정(Laser-Activated Irrigation, LAI)에 관한 체계적 문헌고찰 9편을 모은 우산 고찰(2024년 12월까지 검색)로, 에르븀·Nd:YAG·다이오드 레이저를 다뤘다.
 
-(incomplete)
+에르븀 레이저는 결과를 개선했으나 수동 초음파 세정(Passive Ultrasonic Irrigation, PUI)보다 일관되게 우수하지는 않았고, 다이오드 레이저는 주로 첫 48–72시간의 통증 감소와 관련됐으며, Nd:YAG는 상아질 미세균열 우려가 있었다.
 
-(incomplete)
+AMSTAR 2를 완전히 충족한 고찰은 1편뿐이고 4편은 질이 매우 낮아, 저자들은 레이저 세정을 임상적 이득이 입증되지 않은 보조 수단으로 본다.
 
 ## 1. Document Information
 
