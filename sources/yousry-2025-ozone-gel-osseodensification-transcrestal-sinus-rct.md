@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-RCT (closed/transcrestal sinus lift with osteotome) finding ozone gel adjunct did not significantly increase peri-implant bone width or labial plate thickness vs graftless control at 4 months, though both groups reached acceptable dimensions.
+RCT (registered NCT06604819) comparing ozone gel adjunct vs graftless control in transcrestal sinus floor elevation performed with osteotomes; radiographic bone width and labial plate thickness assessed at 4 months.
 
-(incomplete)
+Bone width (8.96 vs 8.54 mm) and labial plate thickness (1.89 vs 1.86 mm) did not differ significantly between ozone and graftless groups; both achieved clinically acceptable dimensions.
 
-(incomplete)
+In this small trial (the title says osseodensification, the methods describe osteotomes) ozone gel showed no significant dimensional benefit over a graftless transcrestal approach at the 4-month endpoint, though longer follow-up and larger samples are needed.
 
 ## 세줄요약
 
-경치조골(폐쇄형) 상악동거상 RCT — ozone gel 보조제는 무이식 대조군 대비 4개월째 임플란트 주위 골 폭·협측 골판 두께를 유의하게 증가시키지 못함(둘 다 수용 가능 수준).
+무작위 대조 임상시험 (Randomized Controlled Trial, RCT, NCT06604819): 골내세공기를 이용한 경치조골 상악동거상술 (Transcrestal Sinus Floor Elevation) 에서 오존 겔(Ozone Gel) 보조군 vs 무이식 대조군의 4개월 방사선학적 골 폭·협측판 두께 비교.
 
-(incomplete)
+골 폭 (8.96 vs 8.54 mm)과 협측판 두께 (1.89 vs 1.86 mm) 모두 두 군 간 유의차 없음; 양군 모두 임상적으로 허용 가능한 수치 달성.
 
-(incomplete)
+오존 겔이 무이식 경치조골 접근 대비 유의한 골 크기 이점은 확인되지 않았고(제목은 골밀도화, 방법은 osteotome), 장기 추적 및 더 큰 표본이 필요함.
 
 ## 1. Document Information
 - Oral and Maxillofacial Surgery, published online 2025-04-14.
@@ -37,7 +37,7 @@ RCT (closed/transcrestal sinus lift with osteotome) finding ozone gel adjunct di
 ## 2. Key Contributions
 - Tests ozone gel as a biological adjunct in transcrestal sinus elevation with osteotomes.
 - Direct radiographic comparison of bone width and labial plate thickness.
-- Negative (null) result — adjunct adds no measurable dimensional benefit.
+- Negative (null) result — no significant dimensional benefit in this small trial.
 
 ## 3. Methodology and Architecture
 - RCT; closed (transcrestal) sinus floor elevation using osteotomes, implant in posterior maxilla.
