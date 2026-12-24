@@ -25,7 +25,7 @@ tags: [uv-photofunctionalization, biofilm, soft-tissue, zirconia, titanium, surf
 
 ## Three-line Summary
 
-Systematic review with qualitative synthesis (34 studies: 9 bacterial/biofilm + 13 soft-tissue + 13 clinical) spanning titanium and zirconia — the first UV-PF SR to jointly cover all three peri-implant health domains across both materials.
+Systematic review with qualitative synthesis (34 studies: 9 bacterial/biofilm + 13 soft-tissue + 13 clinical) spanning titanium and zirconia — covering all three peri-implant health domains across both materials.
 
 UV photofunctionalization most consistently reduced early bacterial attachment/biofilm and enhanced fibroblast/epithelial sealing on titanium (emerging evidence on zirconia), with the strongest and most consistent clinical signal being accelerated implant stability development.
 
@@ -33,7 +33,7 @@ Reframes UV-PF as a surface-agnostic, topography-preserving "positive-sum" react
 
 ## 세줄요약
 
-체계적 문헌고찰 정성적 종합 (34편 = 세균/바이오필름 9 + 연조직 13 + 임상 13, 티타늄·지르코니아 모두 포함) — UV 광기능화 (Photofunctionalization, UV-PF)를 3개 임플란트 주위 건강 영역 × 2개 소재에 걸쳐 통합한 최초의 체계적 고찰.
+체계적 문헌고찰 정성적 종합 (34편 = 세균/바이오필름 9 + 연조직 13 + 임상 13, 티타늄·지르코니아 모두 포함) — UV 광기능화 (Photofunctionalization, UV-PF)를 3개 임플란트 주위 건강 영역 × 2개 소재에 걸쳐 통합한 체계적 고찰.
 
 티타늄에서 초기 세균 부착·바이오필름 억제와 섬유아세포·상피 봉쇄 향상이 가장 일관된 소견(지르코니아는 신흥 근거); 임상에서 가장 일관된 신호는 가속된 임플란트 안정성 발달.
 
@@ -46,7 +46,7 @@ Its central reframing: UV-PF is a **surface-agnostic physicochemical reactivatio
 
 ## Key Contributions
 - Establishes the **surface-agnostic / topography-preserving** concept for UV-PF as the organizing thesis.
-- First UV-PF SR to jointly span bacterial/biofilm + soft-tissue + clinical domains across **both titanium and zirconia**.
+- UV-PF SR jointly spanning bacterial/biofilm + soft-tissue + clinical domains across **both titanium and zirconia**.
 - Raises the evidence tier from narrative review (Park 2025) to **systematic review** while extending material scope to zirconia.
 - Translates the concept into a **zone-specific topography** clinical strategy.
 
