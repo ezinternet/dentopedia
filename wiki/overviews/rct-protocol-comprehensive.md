@@ -304,7 +304,7 @@ Mushtaq 2026 (SR+MA, **84편·11,965표본**): 기법 간 유의한 차이는 **
 
 | 항목 | 근거 |
 |---|---|
-| 단회 vs 다회 **성공률 동등** (88.9% vs 87.4%, p=0.729) | [[endodontics/irrigation/wong-2015-treatment-outcomes-single-visit-versus]] (RCT, n=220) |
+| 단회 vs 다회 **성공률 유의차 없음** (88.9% vs 87.4%, p=0.729) | [[endodontics/irrigation/wong-2015-treatment-outcomes-single-visit-versus]] (RCT, n=220) |
 | 단회가 Ca(OH)₂ 다회보다 **방사선 치유 소폭 우위** (RR 1.10) | [[endodontics/irrigation/rossi-fedele-2023-irrigation-dressing-apical-periodontitis-sr-ma]] (SR+MA) |
 | 내원간 약제는 선택적 — 농양·대형병소·재치료에 한정 | Ardila 2026, Shunmugavelu 2025 |
 
