@@ -19,19 +19,19 @@ Surface chemistry comparisons (SLActive vs SLA) are frequently cited when discus
 
 ## Three-line Summary
 
-Split-mouth RCT (n=68, 136 implants, 12 months): modified SLActive and conventional SLA Bone Level Tapered Roxolid implants showed no significant difference in ISQ or in the primary outcome (MBL change loading→12 months, 0.04 vs 0.07 mm, p=0.658), with 100% survival after loading in both groups.
+Dual-center split-mouth RCT (n=68, 136 Straumann Bone Level Tapered Roxolid implants, 12 months post-loading) comparing modified SLActive (hydrophilic) vs conventional SLA surface chemistry within the same patients.
 
-(incomplete)
+Loading-to-12-month bone change (primary) did not differ (−0.04 vs −0.07 mm, p=0.658), nor did ISQ; change from baseline to 12 months favoured SLA (MD 0.15 mm, p=0.024), which the authors judged clinically insignificant.
 
-(incomplete)
+Surface chemistry made no clinically relevant difference to stability or bone level at 12 months.
 
 ## 세줄요약
 
-무작위대조 분할구강 임상시험(n=68, 136개 임플란트, 12개월): 변형 SLActive와 기존 SLA 테이퍼형 임플란트 간 ISQ 및 1차 결과(부하 후 12개월 변연골 소실 변화량, 0.04 vs 0.07mm, p=0.658)에 유의한 차이 없음;
+이중기관 분할구강 무작위대조시험 (RCT, n=68, Straumann Bone Level Tapered Roxolid 임플란트 136개, 부하 후 12개월): 동일 환자 내에서 변형 SLActive(친수성) vs 기존 SLA 표면화학 비교.
 
-부하 이후 생존율 두 군 모두 100%.
+1차 결과(부하→12개월 골 변화)는 차이 없음(−0.04 vs −0.07 mm, p=0.658), ISQ도 차이 없음; 다만 기저선→12개월 변화는 SLA가 유리했다(평균차 0.15 mm, p=0.024; 저자 판단상 임상적 의미 없음).
 
-(incomplete)
+표면 화학 차이는 12개월 안정성과 골 수준에 임상적으로 의미 있는 차이를 만들지 않았다.
 
 ## 1. Document Information
 
@@ -48,7 +48,7 @@ Split-mouth RCT (n=68, 136 implants, 12 months): modified SLActive and conventio
 
 1. Level I RCT evidence that modified SLActive and SLA Bone Level Tapered Roxolid implants have equivalent primary outcome — MBL change from loading to 12 months — in matched split-mouth pairs.
 2. ISQ values high and equivalent for both surfaces at placement (SLActive 73.0 ± 10.3 vs SLA 72.3 ± 9.8, p=0.636) and at 8 weeks (75.5 vs 75.9, p=0.805).
-3. Confirms that greatest MBL change occurs during the healing phase (placement→loading), not post-loading, pointing to implant placement factors rather than surface chemistry as the dominant driver.
+3. Confirms that greatest MBL change occurs during the healing phase (placement→loading), not post-loading, consistent with implant placement factors rather than surface chemistry as the dominant driver.
 4. Subgroup signal: modified SLActive performed slightly better in maxillary implants and in soft bone (types III-IV) for MBL changes placement→12 months.
 5. Rigorous split-mouth design eliminates inter-patient confounding; both surfaces placed in the same patient eliminates systemic and host biology differences.
 
