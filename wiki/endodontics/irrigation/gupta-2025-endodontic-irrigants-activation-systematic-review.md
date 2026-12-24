@@ -20,7 +20,7 @@ relations:
 
 Systematic review (PROSPERO CRD420250655029, 2015–2025) mapping two intersecting frontiers: next-generation irrigants (nanoparticle, herbal, photoactivated) and next-generation activation systems (PUI, laser/SWEEPS, multisonic GentleWave, apical negative-pressure EndoVac).
 
-Bench and short-term in vitro data consistently favor novel agents and activation systems over conventional NaOCl/EDTA for biofilm penetration, antimicrobial kill, and smear-layer removal — with activation hierarchy laser > ultrasonic > syringe — but no significant periapical-healing difference was found at 12 months in available RCTs.
+Bench and short-term in vitro data consistently favor novel agents and activation systems over conventional NaOCl/EDTA for biofilm penetration, antimicrobial kill, and smear-layer removal — with activation hierarchy laser > ultrasonic > syringe — but the included RCT with 12-month healing data found no significant difference.
 
 Clinical enthusiasm should be tempered: the compelling in vitro and short-term signals have not yet translated into statistically significant long-term healing outcomes, and the evidence base remains thin and underpowered for the clinical endpoints that matter most.
 
@@ -28,7 +28,7 @@ Clinical enthusiasm should be tempered: the compelling in vitro and short-term s
 
 PROSPERO 등록 체계적 고찰(2015–2025): 신세대 세정제(나노입자·허브·광활성) 및 활성화 시스템(초음파·레이저 SWEEPS·멀티소닉 GentleWave·음압 EndoVac)을 동시에 맵핑.
 
-In vitro·단기 데이터에서는 신세대 세정제·활성화가 기존 NaOCl/EDTA 대비 바이오필름 제거·항균력 우월(활성화 위계: 레이저>초음파>주사기)하나, 이용 가능한 RCT에서 12개월 치근단 치유율 유의차 없음.
+In vitro·단기 데이터에서는 신세대 세정제·활성화가 기존 NaOCl/EDTA 대비 바이오필름 제거·항균력 우월(활성화 위계: 레이저>초음파>주사기)하나, 12개월 치유를 본 포함 RCT에서는 유의차 없음.
 
 체외·단기 이점이 장기 임상 치유 결과로 전환되지 않음 — 근거가 여전히 박약하므로 임상 도입에 신중한 접근 필요.
 
