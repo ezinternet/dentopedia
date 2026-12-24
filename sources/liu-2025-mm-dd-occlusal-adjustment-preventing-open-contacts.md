@@ -19,19 +19,19 @@ text_filename: liu-2025-mm-dd-occlusal-adjustment-preventing-open-contacts.txt
 
 ## Three-line Summary
 
-Retrospective single-practice study (124 single-tooth posterior implants, 100 patients, 2–21.5 yr): the MM-DD occlusal adjustment — selectively relieving the mesial occlusal surface of the mesial adjacent tooth and the distal occlusal surface of the distal adjacent tooth at crown delivery to permit physiologic mesial drift — cut open-contact incidence from 46.7% (conventional control, n=49) to 2.7% (MM-DD, n=75;
+Retrospective single-clinician study of 124 single-tooth posterior implants in 100 patients (2–21.5 years), comparing mesial–mesial/distal–distal (MM-DD) occlusal adjustment of adjacent teeth (n=75) with conventional adjustment (n=49).
 
-p<0.001), with Kaplan–Meier contact survival 99.1%/97.5%/96.2% at 5/10/15 yr.
+Open contacts occurred in 2.7% with MM-DD vs 46.7% with conventional adjustment (p<0.001), and 96.2% of MM-DD contacts were intact at 15 years; food impaction was reported in 86.7% of patients with open contacts vs 3.2% without.
 
-(incomplete)
+MM-DD is a simple preventive step at crown delivery with a large reported effect, but it was not randomized and came from one clinician, so prospective confirmation is needed.
 
 ## 세줄요약
 
-후향 단일 의원 연구(124 단일 구치부 임플란트, 100명, 2–21.5년): crown 장착 시 근심인접치의 근심교합면·원심인접치의 원심교합면을 선택적으로 삭제해 생리적 mesial drift를 허용하는 MM-DD 교합조정으로 open contact를 46.7%(전통적 대조군)→2.7%로 격감(p<0.001), 접촉 생존율 5/10/15년 99.1/97.5/96.2%.
+단일 술자의 후향적 연구(100명, 구치부 단일 임플란트 124개, 2–21.5년)로, 인접치의 근심-근심/원심-원심(MM-DD) 교합조정(n=75)과 통상 조정(n=49)을 비교했다.
 
-(incomplete)
+개방 접촉은 MM-DD 2.7% vs 통상 조정 46.7%였고(p<0.001) MM-DD군 접촉의 96.2%가 15년에 유지됐다; 식편압입은 개방 접촉이 있는 환자의 86.7%, 없는 환자의 3.2%에서 보고됐다(두 조정법의 비교가 아님).
 
-(incomplete)
+크라운 장착 시 할 수 있는 간단한 예방 조치로 보고된 효과는 크지만, 무작위 배정이 아니고 술자가 한 명이라 전향적 확인이 필요하다.
 
 ## 1. Document Information
 
