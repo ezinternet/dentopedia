@@ -25,14 +25,14 @@ relations:
 ## Three-line Summary
 Narrative review (56 studies, PubMed/Scopus/Google Scholar 2000–2024) plus an embedded 148-case, 25-year single-operator retrospective with a matched conventional control (n=102) on open proximal contacts beside posterior implants.
 
-Open-contact incidence in the MM-DD group was 11.5% (vs 38.2% matched control and the reported 34–66% conventional range); food impaction 18.4% vs 76.9% in controls' open-contact cases; subgroup risk highest in mandibular arch, single-unit restorations, and patients <50 years.
+Open-contact incidence in the MM-DD group was 11.5% (vs 38.2% matched control and the reported 34–66% conventional range); food impaction 18.4% (the control figure, 76.9%, is among open-contact cases only, so the two are not directly comparable); subgroup risk highest in mandibular arch, single-unit restorations, and patients <50 years.
 
 MM-DD (remove mesial-of-mesial-tooth and distal-of-distal-tooth occlusal contacts at crown delivery) is a promising preventive concept that leverages mesial drift, but all evidence is retrospective/single-operator without RCT, limiting clinical adoption guidance.
 
 ## 세줄요약
 서술적 리뷰(56편, 2000–2024) + 단일 술자 148 케이스 25년 후향 임상 데이터 및 대조군(n=102): 구치부 임플란트 인접 개방접촉(open contact, PCL)의 원인·위험인자·결과 및 예방 개념 정리.
 
-MM-DD 교합조정(crown 장착 시 근심 인접치의 근심·원심 인접치의 원심 교합접촉 제거)군에서 개방접촉 11.5% vs 대조군 38.2%; 식편압입 18.4% vs 76.9%; 하악·단일 보철물·50세 미만에서 위험 높음.
+MM-DD 교합조정(crown 장착 시 근심 인접치의 근심·원심 인접치의 원심 교합접촉 제거)군에서 개방접촉 11.5% vs 대조군 38.2%; 식편압입 18.4% (대조군 76.9%는 개방접촉 증례 안에서의 비율이라 직접 비교 불가); 하악·단일 보철물·50세 미만에서 위험 높음.
 
 MM-DD는 생리적 mesial drift를 이용한 예방적 교합조정 개념으로 가능성이 있으나 모든 근거가 후향·단일 술자 연구이며 무작위 대조시험이 없어 임상 채택은 신중해야 한다.
 
