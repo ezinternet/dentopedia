@@ -19,7 +19,7 @@ tags: [pdrn, polydeoxyribonucleotide, a2a-receptor, bone-regeneration, soft-tiss
 > - PDRN(폴리데옥시리보뉴클레오티드, Polydeoxyribonucleotide) 치과 적용 22편 종합 spine. 연어/송어 정자 유래 50–1500 kDa DNA fragment. 2026-11-21 서베일런스 신규 3편 반영(TMJ 포함 근골격계 SR · 상용 제형 head-to-head · 비치과 성장판 기전).
 > - 기전은 인과적으로 입증됨 — A2A 아데노신 수용체(항염·혈관신생) + 뉴클레오티드 구제경로(DNA 합성). Bitto 2013에서 A2A 길항제(DMPX)가 효과를 소실시켜 receptor-mediated 확정(단 rat 치주염 모델). 2026-11 신규 Jeong 2026은 **두 번째 길항제 확인**(ZM241385가 간 JAK2-STAT5/IGF-1 축 차단)을 더했으나 **비치과 전신 성장판 모델** — 치과 재생으로 외삽 금지.
 > - 근거가 둘로 갈림: **진통·항염은 human 근거, 재생은 전부 preclinical(animal·in vitro)**. 재생 claim의 human RCT는 0편. 진통 축에 2026-11 신규 근골격계 SR(13,267건 → 38편)이 GRADE low~very low로 보강 — 그룹 내 개선≠그룹 간 효과, 부위·HA 비교군에 따라 상이.
-> - 재생 효과는 **zone-specific·outcome-specific·시간 전엽**: 신생골 면적/비율은 ↑하나 골-임플란트 접촉률(Bone-to-Implant Contact, BIC)·BAFO는 무차이; 효과가 슈나이더막 근접 apical zone에만 국한(Lee 2023 sinus: BIC apical 76.7% vs 55.6%, p=0.038); 초기(2–4주)에 몰리고 종점에서 격차 축소(Ko 2024 ARP·Lim 2025 endosinus).
+> - 재생 효과는 **zone-specific·outcome-specific·시간 전엽**: 신생골 면적/비율은 ↑하나 골-임플란트 접촉률(Bone-to-Implant Contact, BIC)·BAFO는 무차이; 효과가 슈나이더막 근접 apical zone에만 국한(Lee 2023 sinus: BIC apical 76.7% vs 55.6%, p=0.038); 초기에 몰리고 이후 유의차 소멸(Ko 2024 ARP: 신생골 2주만, 혈관 2·4주; Lim 2025 endosinus: 4주).
 > - 연조직: 각화치은(Keratinized Tissue, KT) 높이만 ↑, 부피(volume) gain은 무효(Lee 2024 즉시식립) — 결과 충돌 존재. PDRN의 연조직 가치는 "부피"가 아니라 "각화·치유 질".
 > - Dose·제형은 비선형·비표준 — 많을수록 좋은 게 아님(RUNX2 peak @25 μg/mL, COL1A1 @75 μg/mL; 4mg/mL이 2mg/mL 대비 추가 이득 없음). 2026-11 신규 Lee 2026 제형 head-to-head(토끼 두개골 6 mm 결손, n=16)가 **최초의 상용 3제형 직접 비교**로 표준화 공백을 일부 메웠으나 2·6주 조기 시점·소표본·비임플란트 모델 — PDRN-A 2주 BV/TV 22.85% vs 대조군 18.24%, 6주 25.33% vs 19.33%.
 > - Autograft(SCTG/FGG) 대체는 아직 안 됨 — comparable 데이터는 positive control 결여·KT height 열위·volume 무효라는 단서와 공존.
@@ -55,7 +55,7 @@ PDRN은 salmon/trout sperm 유래 50–1500 kDa DNA fragment로, (1) adenosine �
 
 2. **근거가 둘로 갈림 — 진통은 human, 재생은 preclinical** — 재생 claim(골·연조직)에는 여전히 human RCT 0편으로 전부 animal/in vitro다. 반면 **진통·항염** 축은 human 근거가 쌓였다: Kim 2026(매복 제3대구치 RCT, 술후 통증), Choi 2026(TMJ prolotherapy 66명 retrospective), 그리고 비치과지만 RCT를 합성한 SR/MA 2편(Gwak 2021 건/인대 SMD −1.43; Kim 2019 슬관절 OA, HA 대비 1·2개월 통증 우위·안전 동등). 즉 "PDRN이 통증·염증을 줄인다"는 human·SR 수준, "PDRN이 재생을 일으킨다"는 preclinical 수준. [확인]
 
-3. **재생 효과는 zone-specific·outcome-specific·시간 전엽 — 1차 지표는 안 움직임** — 경조직: new bone area·proportion은 ↑하나 BIC·BAFO 무차이(Lee 2023 dehiscence), 효과가 Schneiderian membrane 근접 apical zone에만 국한(Lee 2023 sinus, BIC apical 76.7% vs 55.6%, p=0.038). 추가로 **시간적 전엽화** — 효과가 초기에 몰리고 종점에서 격차가 줄어든다: Ko 2024(ARP, 신생골·혈관 우위가 2주에 집중), Lim 2025(rabbit endosinus, 유의차 4주에서만, 8주엔 양군 수렴). 연조직: KT height만 ↑, volume gain 무효(Lee 2024 IIP). 21편 중 가장 강한 cross-paper signal. [확인]
+3. **재생 효과는 zone-specific·outcome-specific·시간 전엽 — 1차 지표는 안 움직임** — 경조직: new bone area·proportion은 ↑하나 BIC·BAFO 무차이(Lee 2023 dehiscence), 효과가 Schneiderian membrane 근접 apical zone에만 국한(Lee 2023 sinus, BIC apical 76.7% vs 55.6%, p=0.038). 추가로 **시간적 전엽화** — 효과가 초기에 몰리고 종점에서 격차가 줄어든다: Ko 2024(ARP, 신생골 우위는 2주에만, 신생혈관 우위는 2·4주), Lim 2025(rabbit endosinus, 유의차 4주에서만, 8주엔 양군 수렴). 연조직: KT height만 ↑, volume gain 무효(Lee 2024 IIP). 21편 중 가장 강한 cross-paper signal. [확인]
 
 4. **Dose는 비선형·비표준 — 많을수록 좋은 게 아님** — Lee 2024 in vitro: RUNX2 peak @25 μg/mL, COL1A1 peak @75 μg/mL(marker별 최적 농도 다름). Kim 2025: PDRN 4 mg/mL이 2 mg/mL 대비 추가 이득 없음. 표준 dose·vehicle·timing 미정립. [확인]
 
@@ -65,7 +65,7 @@ PDRN은 salmon/trout sperm 유래 50–1500 kDa DNA fragment로, (1) adenosine �
 
 7. **TMJ는 가장 빠르게 human 근거가 붙는 적응증** — prolotherapy(dextrose vs PDRN)로 TMD에 적용되며, Choi 2026(66명 retrospective)에서 VAS 4.34→1.00·MMO 31.0→40.8 mm(둘 다 p<0.001), PDRN과 dextrose 효능 차이 없음. Ku 2025(narrative)는 PDRN을 "dextrose 동등 효능 + 불편 적음"으로 위치. 단 무대조·후향이라 RCT 부재는 여전. 이 효과는 명제 1·2의 항염·진통 축과 정합(재생이 아니라 통증·기능 개선). [확인]
 
-8. **MRONJ는 카탈로그 언급에서 기전 근거로 격상** — Pachhapure 2025(in vitro)가 PDRN 100 µg/mL이 zoledronic acid의 치은섬유아세포 독성을 TBK1 인산화 억제·p-PKB 회복·ROS 감쇠로 예방·역전함을 보임. 지연 투여도 효과 → 예방뿐 아니라 치료 가설. 단 단일 세포주 in vitro로 동물·임상 미검증. [미검증]
+8. **MRONJ는 카탈로그 언급에서 기전 근거로 격상** — Pachhapure 2025(in vitro)가 PDRN 100 µg/mL이 zoledronic acid의 치은섬유아세포 독성을 TBK1 인산화 억제·p-PKB 부분 회복·ROS 감쇠로 예방·역전함을 보임. 지연 투여도 효과(배양세포) → 예방뿐 아니라 치료 가설. 단 단일 세포주 in vitro로 동물·임상 미검증. [미검증]
 
 9. **제형 표준화 공백이 상용 head-to-head로 일부 메워짐 — 여전히 preclinical** — Lee 2026 JPIS(토끼 n=16, 6 mm 두개골 결손 4개씩, 3종 상용 PDRN 제형 A/B/C + 대조군)가 동일 graft·막·soaking 조건에서 제형을 직접 비교: 2주 BV/TV PDRN-A 22.85%±0.88% vs 대조군 18.24%±3.12%, 6주 PDRN-A 25.33%±2.82%·PDRN-B 23.84%±2.25% vs 대조군 19.33%±1.94%(ANOVA p=0.0019·0.0004), 조직계측 신생골도 PDRN-A 최고. Manfredini 2023이 지적한 "제형 미표준화"에 대한 최초 직접 근거이나, 임플란트·BIC endpoint가 아닌 두개골 결손·2/6주 조기 시점·소표본 — 치과 임상 재생 결론(BIC 무차이)은 바뀌지 않음. [확인] (전임상 수치) / [미검증] (임상 외삽)
 
@@ -95,11 +95,11 @@ PDRN은 salmon/trout sperm 유래 50–1500 kDa DNA fragment로, (1) adenosine �
 | [[pdrn/lee-2023-effect-polydeoxyribonucleotide-early-bone-formation]] | animal (beagle n=6) | 즉시식립+5mm dehiscence, CBCP+PDRN → 2·6주 new bone area·proportion ↑; **BIC·BAFO 무차이** |
 | [[pdrn/lee-2023-impact-polydeoxyribonucleotide-lateral-sinus-elevation]] | animal (beagle n=4) | Lateral sinus, graft+PDRN → **apical zone 한정** BIC 76.7% vs 55.6% (p=0.038); coronal·middle 무차이 |
 | [[pdrn/lee-2023-effect-polydeoxyribonucleotide-early-bone-formation]] | animal (beagle n=6) | IIP dehiscence — 위 참조 (2·6주 new bone ↑, BIC/BAFO 무차이) |
-| [[pdrn/ko-2024-adjunctive-effect-polydeoxyribonucleotide-bone-formation]] | animal (beagle n=8) | ARP socket, graft+막 PDRN soaking → **2주** 신생골·신생혈관 ↑ (시간 전엽) |
+| [[pdrn/ko-2024-adjunctive-effect-polydeoxyribonucleotide-bone-formation]] | animal (beagle n=8) | ARP socket, graft+막 PDRN soaking → **2주** 신생골 ↑, 2·4주 신생혈관 ↑; 4·12주 신생골 유의차 없음 (시간 전엽) |
 | [[pdrn/lim-2025-effects-polydeoxyribonucleotide-pdrn-endosinus]] | animal (rabbit n=18) | Endosinus SFE, PDRN 2mg/mL → new bone 전 시점 ↑하나 **유의는 4주에서만**, 8주 수렴 |
 | [[pdrn/lee-2026-early-bone-regeneration-with-different]] | animal (rabbit n=16, calvarial 6 mm) | **최초 상용 3제형 head-to-head** — 2주 BV/TV PDRN-A 22.85% vs 대조군 18.24%, 6주 PDRN-A 25.33%·PDRN-B 23.84% vs 19.33%(p=0.0019·0.0004); 조직계측 신생골 PDRN-A 최고. 제형 표준화 공백 일부 해소, 임플란트·BIC 아님 |
 
-경조직 결론: PDRN은 초기 신생골 비율과 pristine bone에서 먼 unfavorable zone(apical)을 끌어올리지만, 골유착 자체(BIC/BAFO)는 못 바꾼다. 신규 2편(Ko 2024 ARP·Lim 2025 endosinus)은 이 modifier 효과가 **시간적으로 초기에 몰린다**는 것을 독립 종·접근에서 확인 — 2~4주 우위 후 종점에서 격차 축소. 즉 "graft에 더해 초기 turnover·혈관신생을 가속하는 modifier"이지 osseointegration driver도, 최종 골량 증대도 아니다. 세포 수준에서 이 modifier가 **어느 쪽으로 작동하는지**는 Jeon 2026(MC3T3-E1 osteoblast + 1차 BMM osteoclast 동시 모델)이 분해했다 — PDRN(10·20 μg/mL)은 osteoblast 분화만 선택적으로 강화하고(Runx2·osteocalcin·ALP·광화 ↑) osteoclast 생성·골흡수 기능(TRAP·pit)에는 영향이 없는 **selective anabolic** 작용이며, A2A→Wnt/β-catenin→Runx2 경로는 저자 가설로 이 연구에서 검증되지는 않았다(단 단일 세포주·in vitro 한계). 신규 Lee 2026 JPIS는 여기에 **제형 차원**을 추가한다 — 3종 상용 PDRN을 동일 조건에서 직접 비교해 PDRN-A가 BV/TV·신생골 모두에서 최고였고, "제형·vehicle·dose 미표준화"라는 Manfredini 2023의 지적을 정면으로 다뤘다. 다만 두개골 결손·2/6주 조기 시점·비임플란트 모델이라 **BIC/BAFO 무차이 결론은 흔들리지 않는다** — 제형 간 차이는 초기 신생골 modifier의 크기 차이일 뿐, 골유착 driver가 달라졌다는 뜻이 아니다. [확인] (in vitro 기전·전임상 수치) / [미검증] (임상 외삽)
+경조직 결론: PDRN은 초기 신생골 비율과 pristine bone에서 먼 unfavorable zone(apical)을 끌어올리지만, 골유착 자체(BIC/BAFO)는 못 바꾼다. 신규 2편(Ko 2024 ARP·Lim 2025 endosinus)은 이 modifier 효과가 **시간적으로 초기에 몰린다**는 것을 독립 종·접근에서 확인 — 초기 우위(신생골: Ko 2주, Lim 4주) 후 유의차 소멸. 즉 "graft에 더해 초기 turnover·혈관신생을 가속하는 modifier"이지 osseointegration driver도, 최종 골량 증대도 아니다. 세포 수준에서 이 modifier가 **어느 쪽으로 작동하는지**는 Jeon 2026(MC3T3-E1 osteoblast + 1차 BMM osteoclast 동시 모델)이 분해했다 — PDRN(10·20 μg/mL)은 osteoblast 분화만 선택적으로 강화하고(Runx2·osteocalcin·ALP·광화 ↑) osteoclast 생성·골흡수 기능(TRAP·pit)에는 영향이 없는 **selective anabolic** 작용이며, A2A→Wnt/β-catenin→Runx2 경로는 저자 가설로 이 연구에서 검증되지는 않았다(단 단일 세포주·in vitro 한계). 신규 Lee 2026 JPIS는 여기에 **제형 차원**을 추가한다 — 3종 상용 PDRN을 동일 조건에서 직접 비교해 PDRN-A가 BV/TV·신생골 모두에서 최고였고, "제형·vehicle·dose 미표준화"라는 Manfredini 2023의 지적을 정면으로 다뤘다. 다만 두개골 결손·2/6주 조기 시점·비임플란트 모델이라 **BIC/BAFO 무차이 결론은 흔들리지 않는다** — 제형 간 차이는 초기 신생골 modifier의 크기 차이일 뿐, 골유착 driver가 달라졌다는 뜻이 아니다. [확인] (in vitro 기전·전임상 수치) / [미검증] (임상 외삽)
 
 ### 축 3 — Soft Tissue (연조직·각화치은) — Kyung Hee 연작 + 충돌
 
@@ -135,7 +135,7 @@ cross-domain 결론: 비치과 데이터지만 PDRN 진통 효과의 **가장 �
 
 | Spine paper | Evidence | Key finding |
 |---|---|---|
-| [[pdrn/pachhapure-2025-mitigating-effect-mechanism-polydeoxyribonucleotide]] | in-vitro (HGF-1) | PDRN 100µg/mL이 zoledronic acid 치은섬유아세포 독성 예방·역전 — TBK1↓·p-PKB 회복·ROS↓; 지연 투여도 효과 |
+| [[pdrn/pachhapure-2025-mitigating-effect-mechanism-polydeoxyribonucleotide]] | in-vitro (HGF-1) | PDRN 100µg/mL이 zoledronic acid 치은섬유아세포 독성 예방·역전 — TBK1↓·p-PKB 부분 회복·ROS↓; 지연 투여도 효과(배양세포) |
 
 MRONJ 결론: 카탈로그 언급(Ku 2025)에서 분자기전 근거로 격상. PDRN이 bisphosphonate 점막 독성을 완화하는 경로(TBK1) 제시. 단 단일 세포주 in vitro — 동물·임상 전이 미검증, MRONJ 표준 치료 대체 불가. [미검증]
 
