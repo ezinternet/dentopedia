@@ -15,19 +15,19 @@ The zirconia-bonding pages we hold ([[dental-materials/zirconia/lopes-2023-unive
 
 ## Three-line Summary
 
-8-year RCT (57 patients, 64 cantilever zirconia RBFDPs, mean 61.4 mo) — non-invasive nanostructured alumina coating (NAC) gave retention (88.4%) statistically equivalent to airborne-particle abrasion (89.1%, p=0.99), with 100% prosthesis survival.
+Prospective double-blind RCT (CONSORT, NCT04693949, 57 patients, 64 cantilever 3Y-TZP resin-bonded FDPs, mean 61.4 months follow-up) comparing nanostructured alumina coating (NAC, non-invasive calcination-fired) versus conventional airborne-particle abrasion (APA) as bonding pretreatment.
 
-(incomplete)
+NAC retention (88.4%) did not differ significantly from APA (89.1%, log-rank p=0.99); overall prosthesis survival was 100% in both groups with 6 total debondings (3 per arm); SEM revealed NAC failures concentrated at the NAC–zirconia interface.
 
-(incomplete)
+NAC provides a minimally invasive pretreatment option with retention comparable to APA (mean 61.4 months, up to 8 years), relevant where APA-induced damage is a concern; maxillary central incisors had the lowest retention (79%), though pontic-position differences were not significant.
 
 ## 세줄요약
 
-8년 RCT (환자 57명, 캔틸레버 지르코니아 RBFDP 64개, 평균 61.4개월) — 비침습적 나노구조 알루미나 코팅(NAC) 유지율 88.4%가 분사연마(APA) 89.1%와 통계적으로 동등(p=0.99), 보철물 생존율 100%.
+전향적 이중맹검 RCT(CONSORT, 57명, 캔틸레버 3Y-TZP RBFDP 64개, 평균 61.4개월): 나노구조 알루미나 코팅(NAC, 비침습 소성처리) vs 에어본 입자 연마(APA, 기존법) 사전처리 비교.
 
-(incomplete)
+NAC 유지율 88.4% = APA 89.1%(log-rank p=0.99) 유의차 없음; 양 군 보철물 생존율 100%, 총 탈락 6건(각 3건); SEM상 NAC 파절은 NAC-지르코니아 계면에 집중.
 
-(incomplete)
+NAC = APA 표면 손상이 우려되는 고투명 지르코니아에 쓸 수 있는 비침습적 대안; 상악 중절치가 보철물 위치 중 유지율 최저(79%), 다만 위치별 차이는 유의하지 않음.
 
 ## 1. Document Information
 
@@ -45,9 +45,9 @@ The zirconia-bonding pages we hold ([[dental-materials/zirconia/lopes-2023-unive
 ## 2. Key Contributions
 
 - Provides mid- to long-term (mean 61.4 mo, up to 97.4 mo / ~8 years) clinical RCT evidence for **nanostructured alumina coating (NAC)** as a non-invasive zirconia surface pretreatment alternative to the established airborne-particle abrasion (APA).
-- Demonstrates **clinical equivalence of NAC and APA** for cantilever zirconia RBFDP retention (88.4% vs 89.1%, p=0.99) and survival (100% both groups).
+- Demonstrates **comparable NAC and APA performance** (no significant difference) for cantilever zirconia RBFDP retention (88.4% vs 89.1%, p=0.99) and survival (100% both groups).
 - SEM analysis of debonded restorations identifies the NAC–zirconia interface as the weak link in NAC failures (adhesive delamination), distinguishing it from mixed cohesive–adhesive APA failures.
-- Positions NAC as clinically relevant for damage-prone translucent high-yttria zirconia (4Y/5Y), where APA-induced surface flaws carry unquantified fracture risk.
+- Positions NAC as clinically relevant for damage-prone translucent zirconia [inference for 4Y/5Y; study used 3Y-TZP], where APA-induced surface flaws carry unquantified fracture risk.
 - Largest RCT to date evaluating an alternative zirconia surface modification; provides complementary mid- to long-term evidence alongside Kern's 10–15 year APA-only cohort data.
 
 ## 3. Methodology and Architecture
