@@ -132,10 +132,10 @@ Source: [[resin-bonding/kikuta-2025-fillers-4-meta-mma-tbb-resin-root-caries]]
 | Property | OC (organic composite) | BG (45S5 bioactive glass) | AS (aluminosilicate glass) | BSP (commercial control) |
 |---|---|---|---|---|
 | Curing time | Significantly shorter | ≈ BSP (prolonged vs OC) | Significantly shorter | Reference |
-| Flexural strength | OC_multi: not significantly < BSP | Significantly lower | Significantly lower | Reference |
+| Flexural strength | Below BSP (OC_multi NS; OC_opacious significantly lower) | Significantly lower | Significantly lower | Reference |
 | SBS 24 h (root dentin) | No difference vs BSP | No difference | No difference | Reference |
-| SBS after 10,000 TC | **Significantly increased** (↑) | Significantly decreased (↓) | No change | Significantly decreased (↓) |
-| Hydroxyapatite (SBF 4/8 wk) | Not tested | **Not detected** (GIXRD) | Not tested | Minimal |
+| SBS after 10,000 TC | **Significantly increased** (↑) | Decreased (BG_multi significant; BG_opacious NS) | No change | Significantly decreased (↓) |
+| Hydroxyapatite (SBF 4/8 wk) | Not tested | **Not detected** (GIXRD) | Not tested | Not detected |
 
 BSP = Bondfill SB Plus (Sun Medical); TC = thermocycling; SBS = shear bond strength; SBF = simulated body fluid.
 
