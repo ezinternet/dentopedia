@@ -26,7 +26,7 @@ Technical complications (screw loosening, fracture, restoration detachment) were
 
 ## 세줄요약
 
-SR+MA (36편, NDI 2,741개, <3.75 mm) — 상·하악 구치부 고정성 보철을 지지하는 좁은 직경 임플란트(Narrow-Diameter Implant, NDI)의 생존율·합병증을 체계적으로 종합한 최대 규모 분석.
+SR+MA (36편, NDI 2,741개, <3.75 mm) — 상·하악 구치부 고정성 보철을 지지하는 좁은 직경 임플란트(Narrow-Diameter Implant, NDI)의 생존율·합병증을 체계적으로 종합한 분석.
 
 통합 생존율(Pooled Survival Rate): 상악 97.0%, 하악 96.5%로 악골 위치(p=0.688)·재료·부위 간 유의차 없음; 소구치 97.5%, 대구치 98.6%.
 
@@ -34,11 +34,11 @@ SR+MA (36편, NDI 2,741개, <3.75 mm) — 상·하악 구치부 고정성 보철
 
 ## Summary
 
-The largest synthesis to date on narrow-diameter implants in load-bearing posterior sites (36 trials, 2741 NDIs) directly challenges the traditional restriction of NDIs to the anterior region. Pooled survival was high and indistinguishable between maxilla (97.0%) and mandible (96.5%), and between premolar (97.5%) and molar (98.6%) sites, regardless of implant material. The dominant problems were technical (screw loosening, fracture, restoration detachment, 0–23.5%) rather than biological — though biological complication data were too sparse and heterogeneous to pool, which is the key evidence gap. For posterior fixed prostheses in limited bone, this supports NDIs as a viable graft-avoidance option, with attention to occlusal/technical management.
+A synthesis on narrow-diameter implants in load-bearing posterior sites (36 trials, 2741 NDIs) directly challenges the traditional restriction of NDIs to the anterior region. Pooled survival was high and indistinguishable between maxilla (97.0%) and mandible (96.5%), and between premolar (97.5%) and molar (98.6%) sites, regardless of implant material. The dominant problems were technical (screw loosening, fracture, restoration detachment, 0–23.5%) rather than biological — though biological complication data were too sparse and heterogeneous to pool, which is the key evidence gap. For posterior fixed prostheses in limited bone, this supports NDIs as a viable graft-avoidance option, with attention to occlusal/technical management.
 
 ## Key Contributions
 
-- Largest NDI posterior-FDP dataset (2741 NDIs) — extends NDI indication into load-bearing posterior sites.
+- NDI posterior-FDP dataset (2741 NDIs) — extends NDI indication into load-bearing posterior sites.
 - Demonstrates survival consistency across jaw location, site, and material.
 - Identifies technical (not biological) complications as the main concern; flags the biological-data gap.
 
