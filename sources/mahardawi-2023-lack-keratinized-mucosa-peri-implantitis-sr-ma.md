@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA of 22 studies (n=4,044 patients, 13,265 implants) found that lack of keratinized mucosa is an independent risk factor for peri-implantitis (OR=2.78, 95% CI 2.07–3.74), consistent across multiple subgroup analyses adjusting for case definition, prosthesis type, and maintenance scheme.
+SR+MA (PROSPERO CRD42022319868; 22 studies, 4,044 patients, 13,265 implants; 2006–2021; PubMed + Scopus) examining whether inadequate keratinized mucosa (KM) width increases peri-implantitis risk.
 
-(incomplete)
+The overall pooled OR was 2.78 (95% CI 2.07–3.74; I²=52%), remaining significant across five subgroup analyses: standardized case definition (OR=1.96; I²=0%), fixed prostheses only (OR=2.82), regular maintenance patients (OR=2.08), and confounder-adjusted studies (OR=3.68); KM cutoff definitions of 2 mm, 1 mm, and presence/absence all yielded ORs of 2.73–3.37.
 
-(incomplete)
+KM insufficiency was associated with peri-implantitis even in regularly maintained patients; only cross-sectional studies were pooled (16 of 22), so causation is not established; GRADE certainty is moderate, limited by the cross-sectional design of most included studies.
 
 ## 세줄요약
 
-22편 포함 SR+MA(환자 4,044명, 임플란트 13,265개)에서 각화점막 부족이 주위염의 독립적 위험인자(OR=2.78, 95% CI 2.07–3.74)임을 교란변수 통제 하위군 분석을 통해 일관되게 확인하였다.
+PROSPERO CRD42022319868; 22편 SR+MA(환자 4,044명, 임플란트 13,265개; 2006–2021; PubMed + Scopus) — 각화점막(Keratinized Mucosa, KM) 부족이 임플란트주위염 위험을 증가시키는지 검토.
 
-(incomplete)
+전체 통합 오즈비(Odds Ratio, OR) 2.78(95% CI 2.07–3.74; I²=52%)이었으며, 5가지 하위군 분석에서 모두 유의하게 유지됨: 표준화 진단 기준 하위군(OR=1.96; I²=0%), 고정 보철 한정(OR=2.82), 정기 유지관리 환자(OR=2.08), 교란변수 보정 연구(OR=3.68); KM 기준값 2 mm·1 mm·유무 모두 OR 2.73–3.37.
 
-(incomplete)
+정기 유지관리 환자에서도 KM 부족은 임플란트주위염과 연관; 메타분석은 단면연구 16편만 포함해 인과는 확립되지 않음; GRADE 확실성은 포함 연구 대부분의 단면 설계로 인해 중등도(Moderate).
 
 ## 1. Document Information
 
