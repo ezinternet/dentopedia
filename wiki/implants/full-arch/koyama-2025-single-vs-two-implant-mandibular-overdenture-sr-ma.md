@@ -24,7 +24,7 @@ relations:
 
 PRISMA SR+MA of 17 RCTs (12–60 months follow-up, PROSPERO CRD420250644169) comparing single midline implant (1-IOD) versus two-implant (2-IOD) mandibular overdentures on implant survival and prosthetic complications.
 
-Implant survival was statistically equivalent at 1, 3, and 5 years across all loading-protocol subgroups; however, 1-IOD carried approximately 2× higher risk of denture fracture (5Y RR 2.10), denture remake (5Y RR 2.57), and metal-housing reattachment (5Y RR 2.31), while relining and O-ring replacement were not significantly different.
+Implant survival did not differ significantly at 1, 3, and 5 years across all loading-protocol subgroups; however, 1-IOD carried approximately 2× higher risk of denture fracture (5Y RR 2.10), denture remake (5Y RR 2.57), and metal-housing reattachment (5Y RR 2.31), while relining and O-ring replacement were not significantly different.
 
 The complication disparity without a mobility difference points to reduced structural strength under the single-implant fulcrum as the mechanism — a metal reinforcement framework is recommended for 1-IOD, and this SR updates an earlier finding that had shown better survival for 1-IOD (no longer supported with post-2017 RCTs included).
 
@@ -32,7 +32,7 @@ The complication disparity without a mobility difference points to reduced struc
 
 PRISMA 체계적 문헌고찰 + 메타분석 (SR+MA), 17편 RCT (12–60개월, PROSPERO CRD420250644169): 단일 정중부 임플란트 오버덴처 (1-IOD) vs 2개 임플란트 오버덴처 (2-IOD) 비교.
 
-임플란트 생존율 1·3·5년 모두 동등(로딩 프로토콜 하위군 포함); 그러나 1-IOD에서 의치 파절(5Y RR 2.10)·재제작(5Y RR 2.57)·메탈하우징 재부착(5Y RR 2.31) 모두 약 2배 높음; 리라이닝·O-ring 교체는 차이 없음.
+임플란트 생존율은 1·3·5년 모두 유의한 차이 없음(로딩 프로토콜 하위군 포함); 그러나 1-IOD에서 의치 파절(5Y RR 2.10)·재제작(5Y RR 2.57)·메탈하우징 재부착(5Y RR 2.31) 모두 약 2배 높음; 리라이닝·O-ring 교체는 차이 없음.
 
 이동성 차이 없이 구조 강도 저하(단일 지지점 지렛대 효과)가 파절 기전으로 해석 — 금속 프레임워크 보강 권고; 1-IOD 생존율 우위를 보고한 이전 SR은 최신 RCT 추가 후 근거 소실.
 
@@ -46,7 +46,7 @@ This updates and partly overturns an earlier SR (Ahmed et al.) that had reported
 
 ## Key Contributions
 
-- **Implant survival equivalence**: no significant 1- vs 2-IOD difference at 1Y / 3Y / 5Y, including loading-protocol subgroups.
+- **Implant survival**: no significant 1- vs 2-IOD difference at 1Y / 3Y / 5Y, including loading-protocol subgroups.
 - **Quantified complication penalty for 1-IOD** — denture fracture, denture remake, metal-housing reattachment all ~2× more frequent.
 - **Maintenance parity** on relining and O-ring replacement → points to a structural (not mobility) cause → **metal-framework reinforcement** recommendation.
 - **Updates the literature**: contradicts the earlier higher-survival-for-1-IOD finding once recent RCTs are included.
@@ -79,4 +79,4 @@ This updates and partly overturns an earlier SR (Ahmed et al.) that had reported
 ## Related Papers
 
 - [[implants/short-narrow/park-2023-narrow-regular-diameter-mandibular-overdentures]] — implant *diameter* (narrow vs regular) variable in mandibular overdentures; complements the *number-of-implants* axis here.
-- [[implants/full-arch/liu-2021-immediate-delayed-loading-overdenture-mbl-sr-ma]] — *loading-timing* and MBL in overdentures; this paper's subgroup analysis confirms loading protocol does not change the survival equivalence.
+- [[implants/full-arch/liu-2021-immediate-delayed-loading-overdenture-mbl-sr-ma]] — *loading-timing* and MBL in overdentures; this paper's subgroup analysis confirms loading protocol does not change the no-difference finding for survival.
