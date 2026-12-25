@@ -20,22 +20,22 @@ relations:
 
 ## Three-line Summary
 
-SR+MA (15 candidates → 12 included) pooling the correlation between cortical thickness and orthodontic miniscrew primary stability, providing the first meta-analytic confirmation of this association.
+SR+MA (15 candidates → 12 included) pooling the correlation between cortical thickness and orthodontic miniscrew primary stability.
 
-Pooled correlation was r=0.409 across primary-stability studies and r=0.338 restricted to human studies — a moderate positive association confirming thicker cortex predicts more stable miniscrew placement.
+Pooled correlation was r=0.409 for studies measuring stability by pull-out strength and r=0.338 for human studies — a moderate positive association confirming thicker cortex predicts more stable miniscrew placement.
 
 Cortical thickness becomes an actionable site-selection criterion for anchorage; however, well-designed clinical trials remain scarce, and factor effects at the site level need further study.
 
 ## 세줄요약
 
-피질골 두께와 교정용 미니스크류 일차안정성의 상관관계에 대한 첫 SR+MA (15편 후보→12편 포함).
+피질골 두께와 교정용 미니스크류 일차안정성의 상관관계에 대한 SR+MA (15편 후보→12편 포함).
 
-통합 상관계수 r=0.409(일차안정성 연구 전체), 인간 연구만 r=0.338 — 피질골이 두꺼울수록 미니스크류가 더 안정적임을 메타분석 수준에서 확인.
+통합 상관계수 r=0.409(인발강도로 안정성을 측정한 연구), 인간 연구만 r=0.338 — 피질골이 두꺼울수록 미니스크류가 더 안정적임을 메타분석 수준에서 확인.
 
 피질골 두께가 실용적 부위 선택 기준이 됨; 그러나 잘 설계된 임상시험은 아직 부족하며 부위 수준 인자에 대한 추가 연구가 필요.
 
 ## Summary
-This meta-analysis settles, at SR+MA level, that cortical thickness is positively associated with orthodontic miniscrew primary stability. Pooling 12 studies, it found a moderate correlation (r=0.409 across primary-stability studies; r=0.338 restricted to human studies). The finding turns cortical thickness into an actionable site-selection criterion for anchorage — thicker cortex, more stable miniscrew — while the authors caution that well-designed clinical trials remain scarce. Together with the same group's BMD study and the implant-side cortical-thickness SR, it forms a consistent cross-domain mechanism: cortical bone is the dominant determinant of screw/implant primary stability.
+This meta-analysis settles, at SR+MA level, that cortical thickness is positively associated with orthodontic miniscrew primary stability. Pooling 12 studies, it found a moderate correlation (r=0.409 across pull-out-strength studies; r=0.338 restricted to human studies). The finding turns cortical thickness into an actionable site-selection criterion for anchorage — thicker cortex, more stable miniscrew — while the authors caution that well-designed clinical trials remain scarce. Together with the same group's BMD study and the implant-side cortical-thickness SR, it forms a consistent cross-domain mechanism: cortical bone is the dominant determinant of screw/implant primary stability.
 
 ## Key Contributions
 - Meta-analytic confirmation of the cortical-thickness–stability link for miniscrews.
@@ -46,7 +46,7 @@ This meta-analysis settles, at SR+MA level, that cortical thickness is positivel
 SR+MA; 15 candidates → 12 included; pooled correlation between cortical thickness and miniscrew primary stability; subgroups by measurement type and human studies.
 
 ## Results
-- Pooled r=0.409 (primary-stability studies); r=0.338 (human studies).
+- Pooled r=0.409 (pull-out-strength studies); r=0.338 (human studies).
 - Positive association confirmed; clinical-trial evidence still limited.
 
 ## Related Papers
