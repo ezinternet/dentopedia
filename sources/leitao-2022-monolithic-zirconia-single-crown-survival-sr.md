@@ -11,23 +11,23 @@ source_collection: external
 
 ## Why Ingested
 
-First SR+MA specifically focused on monolithic zirconia (MZ) single crowns with CAD/CAM — fills the gap left by Pjetursson 2018, which explicitly excluded MZ due to insufficient follow-up. Distinguishes MZ from veneered zirconia and provides pooled survival estimates for clinical decision-making. [[dental-materials/warreth-2020-all-ceramic-restorations-narrative-review]]
+SR+MA specifically focused on monolithic zirconia (MZ) single crowns with CAD/CAM — fills the gap left by Pjetursson 2018, which explicitly excluded MZ due to insufficient follow-up. Distinguishes MZ from veneered zirconia and provides pooled survival estimates for clinical decision-making. [[dental-materials/warreth-2020-all-ceramic-restorations-narrative-review]]
 
 ## Three-line Summary
 
-SR+MA of 9 studies (n=594 patients, n=1,657 restorations): monolithic zirconia CAD/CAM single crowns show survival rates 91–100% with high heterogeneity (I²=93.74%);
+SR+MA on monolithic zirconia (MZ) tooth-supported CAD/CAM single crowns (9 studies, 594 patients, 1,657 restorations, PRISMA-compliant, PROSPERO CRD42020166112): survival rates ranged 91–100% across studies.
 
-no correlation between SR and cementation type or follow-up duration.
+Data quality was limited by very short mean follow-up (1.07 years), moderate-only NOS quality for all included studies, and high heterogeneity (I²=93.74%) preventing a precise pooled estimate; veneer chipping does not apply to a monolithic design, although failures/fractures occurred in three studies.
 
-(incomplete)
+The one included study that enrolled patients with bruxism (Hansen 2018, 84 crowns) reported a marginal-integrity success rate of 31.60% although its crown survival was 98.81%; survival did not correlate with cementation type or follow-up duration.
 
 ## 세줄요약
 
-단일 모놀리식 지르코니아 CAD/CAM 크라운 SR+MA (9편, n=594명, n=1,657개): 생존율 91–100%로 임상적 가능성 확인, 이질성 높음(I²=93.74%);
+모놀리식 지르코니아(MZ) CAD/CAM 단관 SR+MA (9편, 594명, 1,657개, PRISMA, PROSPERO CRD42020166112): 생존율 91–100% 범위, 임상적 가능성 확인.
 
-장기 임상 데이터 부족.
+평균 추적기간 1.07년(단기)·전 연구 중등도 NOS·높은 이질성(I²=93.74%)으로 정확한 풀드 추정치 산출 불가; 전장 칩핑은 해당 없으나 3개 연구에서 실패·파절 발생.
 
-(incomplete)
+이갈이 (Bruxism) 환자를 포함한 연구 1편(Hansen 2018, 84개)에서 변연 완전성 성공률이 31.60%였으나 생존율은 98.81%; 생존율과 합착 방식·추적기간 간 유의한 상관 없음.
 
 ## 1. Document Information
 
@@ -39,7 +39,7 @@ no correlation between SR and cementation type or follow-up duration.
 
 ## 2. Key Contributions
 
-- First dedicated SR+MA on monolithic zirconia (MZ) tooth-supported single crowns
+- SR+MA on monolithic zirconia (MZ) tooth-supported single crowns
 - Distinguishes MZ from veneered zirconia (which was the focus of prior SRs including Pjetursson 2018)
 - Highlights scarcity of long-term (>5 year) clinical data on MZ
 - Reports BOP (bleeding on probing) as the primary biological complication metric
