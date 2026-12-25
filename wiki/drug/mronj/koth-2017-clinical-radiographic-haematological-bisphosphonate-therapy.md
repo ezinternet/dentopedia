@@ -24,7 +24,7 @@ Retrospective record review of bisphosphonate-treated patients comparing those w
 
 Alkaline phosphatase and ESR were significantly elevated in BRONJ; radiographic correlates included persisting alveolar socket, osteolysis, bone sclerosis, and mandibular-canal narrowing — but CTX, PTH, calcium, and phosphorus did not differ between groups.
 
-CTX alone is insufficient for MRONJ risk stratification; a combined clinical-radiographic-laboratory picture (ALP, ESR, non-healing socket) should guide clinical suspicion in bisphosphonate patients.
+[inference] CTX alone is unlikely to be enough for MRONJ risk stratification; a combined clinical-radiographic-laboratory picture (ALP, ESR, non-healing socket) should guide clinical suspicion in bisphosphonate patients.
 
 ## 세줄요약
 
@@ -32,7 +32,7 @@ CTX alone is insufficient for MRONJ risk stratification; a combined clinical-rad
 
 ALP·ESR이 BRONJ군에서 유의하게 상승했고, 방사선 소견(잔존 발치와·골용해·골경화·하악관 협착)도 더 흔했으나, CTX·PTH·칼슘·인은 두 군 간 차이 없었다.
 
-CTX 단독 검사는 MRONJ 위험 층화에 불충분하며, ALP·ESR 상승 + 비치유 발치와 + 방사선 소견의 복합적 판단이 비스포스포네이트 환자 관리에 필요하다.
+CTX 단독 검사는 MRONJ 위험 층화에 부족할 것으로 보이며 [추론], ALP·ESR 상승 + 비치유 발치와 + 방사선 소견의 복합적 판단이 비스포스포네이트 환자 관리에 필요하다.
 
 ## Summary
 
@@ -68,7 +68,7 @@ Notably, the resorption marker **CTX** — frequently invoked for MRONJ risk str
 ## Clinical Bottom Line
 
 - In bisphosphonate patients, **raised ALP/ESR plus anaemia/leukocytosis** alongside panoramic signs of **persisting (non-healing) sockets, osteolysis, sclerosis, or mandibular-canal narrowing** should raise suspicion of BRONJ — especially with a recent extraction or smoking history.
-- **CTX alone is insufficient** for risk stratification on this evidence; interpret it within a broader clinical-radiographic picture.
+- [inference] **CTX alone may be insufficient** for risk stratification on this evidence; interpret it within a broader clinical-radiographic picture.
 
 ## Related Papers
 
