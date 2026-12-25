@@ -11,23 +11,23 @@ source_collection: external
 
 ## Why Ingested
 
-기존 [[prosthetic-materials/abutment-screw/hamed-2020-screw-vs-cement-implant-sr]]에서 스크류 유지 vs 시멘트 유지 비교가 주된 논쟁이었으나, 스크류와 시멘트를 모두 사용하지 않는 신규 후크(hook) 유지 방식(HRP)에 대한 FEA 근거가 없었음. 본 연구는 SCRP·SRP·HRP 세 시스템을 동일 조건에서 직접 비교한 최초 FEA 논문으로, HRP의 생역학적 타당성을 뒷받침하는 기초 근거를 제공함.
+기존 [[prosthetic-materials/abutment-screw/hamed-2020-screw-vs-cement-implant-sr]]에서 스크류 유지 vs 시멘트 유지 비교가 주된 논쟁이었으나, 스크류와 시멘트를 모두 사용하지 않는 신규 후크(hook) 유지 방식(HRP)에 대한 FEA 근거가 없었음. 본 연구는 SCRP·SRP·HRP 세 시스템을 동일 조건에서 직접 비교한 FEA 논문으로, HRP의 생역학적 타당성을 뒷받침하는 기초 근거를 제공함.
 
 ## Three-line Summary
 
-3D FEA (n=3 systems, 100N vertical/30° oblique): novel hook-retained prosthesis (HRP) showed lower implant stress (21.33 MPa) than screw-and-cement (SCRP, 32.91 MPa) and comparable to cementless screw-retained (SRP, 21.92 MPa), with similar peri-implant bone stress across all groups.
+3D FEA (ANSYS 2022 R2; 3 single-crown models on NeoBiotech IS-III Ø4.0 × 10 mm; 100 N vertical and oblique loading) comparing SCRP, SRP, and novel screwless hook-retained prosthesis (HRP).
 
-(incomplete)
+HRP produced lower implant fixture stress than SCRP under both loading conditions (21.33 vs 32.91 MPa vertical; 187.50 vs 262.24 MPa oblique) and was nearly identical to SRP; peri-implant bone stress was similar across all three systems.
 
-(incomplete)
+HRP offers a biomechanically viable alternative to SCRP, potentially combining SRP's stress-distribution advantage with freedom from screw-access complications; clinical confirmation is needed.
 
 ## 세줄요약
 
-3D 유한요소분석에서 새로운 후크유지 보철(HRP)의 임플란트 최대 폰미제스 응력(21.33 MPa)이 스크류-시멘트 유지(SCRP, 32.91 MPa)보다 낮고 시멘트리스 스크류유지(SRP, 21.92 MPa)와 유사하여 HRP가 SCRP의 대안으로 타당함을 확인함.
+SCRP·SRP·신규 후크유지 보철(Hook-Retained Prosthesis, HRP)을 비교한 3D 유한요소분석(ANSYS 2022 R2; NeoBiotech IS-III Ø4.0×10 mm; 100 N 수직·사방 하중).
 
-(incomplete)
+HRP는 수직(21.33 vs 32.91 MPa)·사방(187.50 vs 262.24 MPa) 모두에서 SCRP보다 임플란트 고정체 응력이 낮고 SRP와 거의 동등; 주위골 응력은 세 그룹이 비슷.
 
-(incomplete)
+HRP는 SCRP의 생역학적 대안으로 타당하며 스크류 접근홀 없이 SRP의 응력 분산 이점을 가질 수 있으나, 임상적 확인 필요.
 
 ## 1. Document Information
 
@@ -38,9 +38,9 @@ source_collection: external
 
 ## 2. Key Contributions
 
-- First biomechanical study on the novel screwless hook-retained prosthetic (HRP) system
+- Biomechanical study on the novel screwless hook-retained prosthetic (HRP) system
 - Demonstrates HRP generates lower implant fixture stress than SCRP under identical loading conditions
-- Shows peri-implant bone stress is equivalent across all three retention systems
+- Shows peri-implant bone stress is similar across all three retention systems
 - Provides FEA evidence supporting HRP as an alternative to overcome cement- and screw-related complications
 
 ## 3. Methodology and Architecture
