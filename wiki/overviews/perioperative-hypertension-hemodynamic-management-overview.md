@@ -65,7 +65,7 @@ Arterial hypertension is the most common systemic disease among oral-surgery pat
 
 The synthesized thesis has four load-bearing claims:
 
-1. **The intraoperative hemodynamic spike is real, peaks at the surgical act, and recovers fast.** In normotensives, SBP/DBP/HR all rise significantly through injection and peak at extraction, then drop *below* baseline by 5 min postop (Kumari 2025) — but the absolute swing is small (~6 mmHg SBP).
+1. **The intraoperative hemodynamic spike is real, peaks at the surgical act, and recovers fast.** In normotensives, SBP/DBP/HR all rise significantly through injection and peak at extraction, then fall by 5 min postop (SBP and HR below baseline, DBP slightly above; Kumari 2025) — but the absolute swing is small (~6 mmHg SBP).
 2. **Baseline hypertension dominates and amplifies that response.** Hypertensive status, not anesthetic choice or anxiety, is the largest determinant of variability (Perozo 2026, eta²=0.33); hypertensives run ~30 mmHg higher SBP throughout and bleed far more (66.7% vs 9.5%).
 3. **There is now an actionable preoperative cutoff.** Preoperative SBP ≥159 mmHg predicts the need for intraoperative antihypertensive drugs with AUC 0.91 (Yang 2025), the most clinically useful number in this cluster, filling the gap left by ACC/AHA generically labeling dental procedures "low-risk."
 4. **Stable, controlled hypertension does not penalize the durable outcome.** Across 21,066 implants, hypertensives had no higher failure odds than normotensives (Hamadé 2024, OR 1.100, p=0.671) — so the management target is *intraoperative safety*, not long-term osseointegration.
