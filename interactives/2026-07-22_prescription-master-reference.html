@@ -6,7 +6,7 @@ date: 2026-10-31
 status: done
 reviewed: 2026-10-13
 verified: 2026-09-03
-updated: 2026-12-22  # 임플란트 항생제 출처를 Torof 2023 → Esposito 2026으로 정정(원문 대조); aller탭 Azithromycin 내성 주의(Ceccon-Chianca 2026) + spec탭 SCD/혈액질환 카드 신설(Hong 2023·Kale 2023·Temelci 2023·Oren 2021)
+updated: 2026-12-25  # 단회 NSAID 노세보=저자 해석, Milinkovic 2025 유의차 없음(동등 아님), Loper 2025 구강위생 오귀속 정정; 2026-12-22: 임플란트 항생제 출처를 Torof 2023 → Esposito 2026으로 정정(원문 대조); aller탭 Azithromycin 내성 주의(Ceccon-Chianca 2026) + spec탭 SCD/혈액질환 카드 신설(Hong 2023·Kale 2023·Temelci 2023·Oren 2021)
 category: drug
 agenda: agenda/2026-07-22_prescription-master-reference.md
 notes: |
@@ -254,7 +254,7 @@ tags: [drug, antibiotics, analgesics, prescription, chairside, reference]
   var HK='_cr_h_2026_07_22_prescription_master_reference';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261223-v1';
+  const PAGE_VERSION='20261225-v1';
   var VK='prescription_master_reference_ver';
   try{
     var sv=localStorage.getItem(VK);
@@ -381,7 +381,7 @@ const CARDS = [
    src:['Costa 2015 Meta (n=420)','Tamgadge 2025 split-mouth RCT (n=60)','Markiewicz 2008 SR-MA','Almeida 2019 SR-MA','Dan 2010 SR-MA','Bakri 2024 RCT'], lvl:'m'},
   {l:'진통제', v:'yes', vt:'단순 발치와 동일 + day 3까지',
    dose:'<em>Ibuprofen 400 / APAP 1000 교대 q4h</em> — day 3까지 연장',
-   notes:['단회 NSAID 이상반응 순위는 대부분 <b>노세보</b> — NMA에서 약리적으로 불활성인 위약이 “위해” 2위였다. 이 수치로 NSAID를 1차에서 내리지 말 것.'],
+   notes:['단회 NSAID 이상반응 순위는 저자들이 <b>노세보</b> 영향으로 해석한다 — NMA에서 약리적으로 불활성인 위약이 “위해” 2위였다(확실성 매우 낮음~낮음). 이 수치로 NSAID를 1차에서 내리지 말 것.'],
    src:['Magesty 2026 NMA (28 RCT, n=5,306)'], lvl:'w'}
  ],
  rx:'[술전] 덱사메타손 4mg  IM  1회\n[술전] 아목시실린 2g  PO 단회 — 위험인자 있을 때만\n[술후] 이부프로펜 400mg / 아세트아미노펜 1000mg 4시간 교대 × 3일'},
@@ -541,8 +541,8 @@ const CARDS = [
    src:['Botelho 2025 umbrella'], lvl:'w'},
   {l:'국소전달', v:'yes', vt:'깊은 낭은 국소 우선',
    dose:'잔존 낭 <em>≥6 mm</em> 부위 → 국소 전달(Doxycycline gel 등)',
-   notes:['국소 piperacillin+tazobactam 단일 세션 전달 = 전신 Amoxicillin+Metronidazole <b>7일 코스와 6개월 시점 통계적 동등</b>(PPD·CAL·BOP·세균 수 전부).',
-          '전신 코스를 국소 전달로 대체하면 내성 부담을 최소화하면서 효과를 유지 (스튜어드십 5룰 ⑤).'],
+   notes:['국소 piperacillin+tazobactam 단일 세션 전달은 전신 Amoxicillin+Metronidazole <b>7일 코스와 6개월 시점 유의차 없음</b>(PPD·CAL·BOP·세균 수 전부; 동등성 입증 아님).',
+          '국소 전달은 전신 내성 부담을 줄일 수 있는 대안 후보이나, 소규모 1편이라 대체 가능성은 미확정 (스튜어드십 5룰 ⑤).'],
    src:['Milinkovic 2025 RCT (n=38)'], lvl:'w'}
  ]},
 
@@ -786,7 +786,7 @@ const CARDS = [
    notes:['중·저위험군은 <b>권고하지 않는다</b> — SR-MA(IE 1,152,345례)에서 고위험군에서만 유의 감소.',
           '2007년 완화 이후 viridans-IE 빈도·치명률이 증가하지 않았다.',
           '<b>인공관절은 루틴 적응증이 아니다</b>(AAOS/ADA 2012 이후).',
-          '소아 선천성 심장질환에서 균혈증 감소는 확인되나(OR 0.24) IE 예방 직접 근거는 GRADE 매우 낮음 — 일상 구강위생 최적화가 누적 균혈증을 더 줄인다.'],
+          '소아 선천성 심장질환에서 균혈증 감소 연관이 보고됐으나(OR 0.24, Loper 2025) GRADE 매우 낮음 — 일상 구강위생 강조는 Wilson 2021 AHA 권고.'],
    src:['Wilson 2021 AHA','Sperotto 2024 SR-MA (n=1.15M)','Loper 2025 SR','Vidovic-Juras 2024'], lvl:'s'},
   {l:'용량', v:'yes', vt:'단회 · 처치 30–60분 전',
    dose:'<em>Amoxicillin 2 g PO</em> (소아 <em>50 mg/kg</em>) · 페니실린 알레르기 시 <em>Cephalexin 2 g</em> 또는 <em>Azithromycin 500 mg</em> 또는 <em>Doxycycline 100 mg</em>',
@@ -1008,7 +1008,7 @@ const CARDS = [
    ['상악동거상술 술전 예방 유효 / 술후 연장 불필요','<b>낮음</b>','Díaz 2025 umbrella'],
    ['COX-2 selective가 골유착 저해 가능','<b>낮음</b>','Etikala 2019 narrative'],
    ['비선택적 NSAID(이부프로펜·나프록센)도 조기 임플란트 실패 연관 (OR 2.29–2.87)','<b>중간</b>','Chatzopoulos 2025 코호트 (n=12,943 환자·49,997 임플란트); Kumchai 2025 파일럿 RCT (n=12)'],
-   ['단회 NSAID 이상반응 순위는 nocebo 주도','<b>낮음</b>','Magesty 2026 NMA (확실성 매우 낮음~낮음)'],
+   ['단회 NSAID 이상반응 순위는 저자 해석상 nocebo 영향','<b>낮음</b>','Magesty 2026 NMA (확실성 매우 낮음~낮음)'],
    ['Sjögren ACR-EULAR 2016 ≥4점 분류기준','<b>강함</b>','Shiboski 2016 ACR-EULAR consensus (다국적 3 cohort)'],
    ['BMS 단계적 protocol (Clonazepam 국소·아연)','중간','Lee 2024 서울대 retrospective (n=248)'],
    ['ACEI/ARB 치주 영향 비일관적 (판정 불가, 2편)','<b>낮음</b>','Khalilurrahman 2026 SR+MA'],
