@@ -161,7 +161,7 @@ Clinical translation: choose block grade by indication (posterior high-load → 
 | 전치부 short-span FPD | 4Y-PSZ 또는 멀티레이어 | 5Y 단독 | Waldecker 2026 |
 | 후방 장경간 FPD(4 unit+) | 3Y 코어 + 베니어 또는 monolithic 3Y | 5Y 계열 | Saravi 2021 SR+MA |
 | RBFPD/IRFPD | 3Y/5Y 멀티레이어(중심 네스팅) | 5Y 단독 | Waldecker 2026 |
-| 이갈이 환자 | grade 무관 monolithic + 교합 보호 | 베니어(칩핑) | Leitão 2022 |
+| 이갈이 환자 | grade 무관 monolithic + 교합 보호 | 베니어(칩핑) | 임상 판단 (Leitão 2022는 교합 보호·grade별 비교 근거 아님) |
 
 - **두께가 grade보다 앞선다**: grade별 제조사 권장 최소 두께를 먼저 확보한다. 종전에 인용한 "공통 1.5mm·<1mm 파절 급증"은 원문([[dental-materials/ali-2023-cadcam-restoration-failure-reasons-sr-ma]])에 없어 삭제했다(2026-12-23).
 - **접착은 grade 불변**: 50µm Al₂O₃ 분사 + MDP 프라이머 + 레진 시멘트(APC). 5Y(cubic)도 MDP 반응성 유지([[dental-materials/zirconia/comba-2021-chemical-bonding-cubic-zirconia]]). SOP 상세는 [[overviews/dental-materials-decision-ladder]] 위임. [확인]
