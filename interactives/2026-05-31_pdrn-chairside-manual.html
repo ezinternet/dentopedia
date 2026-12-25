@@ -3,6 +3,7 @@
 title: "PDRN Chairside 의사결정 매뉴얼 (원장용)"
 type: interactive
 date: 2026-05-31
+updated: 2026-12-25  # Ko 2024·Lim 2025 시점, Pachhapure 2025 p-PKB 부분 회복 정정
 status: review
 category: soft-tissue
 agenda: agenda/2026-05-31_pdrn-chairside-manual.md
@@ -110,7 +111,7 @@ source_wiki:
   var HK='_cr_h_2026_05_31_pdrn_chairside_manual';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261121-v1';
+  const PAGE_VERSION='20261225-v1';
   var VK='_cr_v_2026_05_31_pdrn_chairside_manual';
   try{
     var sv=localStorage.getItem(VK);
@@ -247,8 +248,8 @@ source_wiki:
   <div class="body">
     <div class="verdict v-cond">판정: 조건부 — graft soaking adjunct로 일관된 동물 신호. 단 효과가 zone·지표 한정 + 초기에 몰림(시간 전엽).</div>
     <table>
-      <tr><td>말할 수 있는 것</td><td>PDRN-soaked graft가 동물에서 <b>new bone area·proportion·vascularization 증가</b>. lateral sinus <b>apical zone BIC 76.7% vs 55.6% (P=0.038)</b>. ARP socket에선 2주 신생골·신생혈관 증가(Ko 2024). <span class="tag t-consensus">합의수준(동물)</span></td></tr>
-      <tr><td>시간 전엽 (신규)</td><td>효과가 <b>초기에 몰리고 종점에서 수렴</b>한다 — rabbit endosinus: 신생골 전 시점 우세하나 <b>유의는 4주에서만, 8주엔 양군 수렴</b>(Lim 2025); ARP: 우위가 <b>2주</b>에 집중(Ko 2024). → PDRN은 최종 골량을 늘리기보다 <b>초기 turnover·혈관신생을 가속</b>하는 modifier. <span class="tag t-strong">근거강함(동물)</span></td></tr>
+      <tr><td>말할 수 있는 것</td><td>PDRN-soaked graft가 동물에서 <b>new bone area·proportion·vascularization 증가</b>. lateral sinus <b>apical zone BIC 76.7% vs 55.6% (P=0.038)</b>. ARP socket에선 2주 신생골, 2·4주 신생혈관 증가(Ko 2024). <span class="tag t-consensus">합의수준(동물)</span></td></tr>
+      <tr><td>시간 전엽 (신규)</td><td>효과가 <b>초기에 몰리고 이후 유의차가 사라진다</b> — rabbit endosinus: 신생골 전 시점 우세하나 <b>유의는 4주에서만, 8주엔 유의차 없음</b>(Lim 2025); ARP: 신생골 우위는 <b>2주에만</b>, 신생혈관은 2·4주(Ko 2024). → PDRN은 최종 골량을 늘리기보다 <b>초기 turnover·혈관신생을 가속</b>하는 modifier. <span class="tag t-strong">근거강함(동물)</span></td></tr>
       <tr><td>말할 수 없는 것</td><td>효과 불균일: sinus <b>coronal/middle zone 무효</b>. IIP dehiscence에선 new bone fraction은 ↑하나 <b>BIC·BAFO(계면 통합) 무효</b>. → "골량 분율"은 개선, "골유착"은 미입증. <span class="tag t-strong">근거강함(동물)</span></td></tr>
       <tr><td>시도 조건</td><td>vehicle = synthetic graft(CBCP 등) 또는 collagen 막 <b>PDRN soaking</b>(Ko 2024는 막까지 10분 soaking). 골 soaking 농도는 동물 연작 공통 <b>2.0 mg/mL</b>(Lim 2023·2025). soaking 시간 표준화는 부재. <span class="tag t-unver">미검증(timing)</span></td></tr>
       <tr><td>Trade-off / 대안</td><td>대안 ① graft 단독(BCP+막) — 근거 충분, 비용↓. ② PDRN soaking 추가 — 초기 골형성·apical zone·혈관신생에 동물 신호, 비용·술식 1단계↑, human 효과 미입증. 어려운 부위(sinus apical, dehiscence, 발치와) 한정 시도가 논리적.</td></tr>
@@ -266,7 +267,7 @@ source_wiki:
   <div class="body">
     <div class="verdict v-hold">판정: 보조 가설 — 기전 근거 격상(in vitro), 단 표준치료 대체 불가.</div>
     <table>
-      <tr><td>말할 수 있는 것 (신규)</td><td>in vitro에서 PDRN 100 µg/mL이 <b>zoledronic acid의 치은섬유아세포(HGF-1) 독성을 예방·역전</b> — TBK1 인산화 억제·p-PKB 회복·ROS 감쇠. <b>지연 투여도 효과</b> → 예방뿐 아니라 치료 가설. <span class="tag t-claude">claude해석(기전)</span></td></tr>
+      <tr><td>말할 수 있는 것 (신규)</td><td>in vitro에서 PDRN 100 µg/mL이 <b>zoledronic acid의 치은섬유아세포(HGF-1) 독성을 예방·역전</b> — TBK1 인산화 억제·p-PKB 부분 회복·ROS 감쇠. <b>지연 투여도 효과(배양세포)</b> → 예방뿐 아니라 치료 가설. <span class="tag t-claude">claude해석(기전)</span></td></tr>
       <tr><td>말할 수 없는 것</td><td>단일 세포주 in vitro뿐 — 동물·human MRONJ 검증 0. 골세포·면역 맥락 미포함. 임상 효과 주장 불가. <span class="tag t-claude">claude해석</span></td></tr>
       <tr><td>시도 조건</td><td>chairside 프로토콜 도출 불가. <b>확립된 단계별 MRONJ 치료를 대체하지 말 것</b>. 보조 가설로만 인지.</td></tr>
       <tr><td>Trade-off / 대안</td><td>표준 MRONJ 프로토콜(단계별 외과·약물·항생)이 1차. PDRN은 점막 치유 보조 가능성의 전임상 신호 단계.</td></tr>
