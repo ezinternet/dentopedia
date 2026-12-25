@@ -19,19 +19,19 @@ Adult counterpart to the pediatric/behavioral-management literature already in t
 
 ## Three-line Summary
 
-Systematic review (BMC Oral Health, 17 RCTs, n=1788) of conscious sedation for dental anxiety during third molar extraction: narrative synthesis only (heterogeneity precluded meta-analysis);
+Systematic review (PRISMA; 125 records → 17 RCTs, n=1,788; 7 crossover/10 parallel; search 1978–March 2019) evaluating whether pharmacological conscious sedation reduces patient-reported dental anxiety during third molar extraction, restricted to patient-reported and stress-hormone outcomes only.
 
-6 studies showed some anxiety improvement, but findings overall inconclusive and conflicting due to non-standardized outcome measures.
+Heterogeneity across 11+ sedative agents, 5 different anxiety scales, and varied assessment timing precluded meta-analysis; narrative synthesis found 6/14 patient-reported studies showed some significant anxiety benefit (especially midazolam dose-response and fentanyl+midazolam±methohexital) and of 3 stress-hormone studies one showed lower cortisol with midazolam and one a renin change with remifentanil — 9 studies were unclear or inconclusive.
 
-(incomplete)
+The evidence is overall inconclusive and conflicting not because conscious sedation lacks effect, but because outcome non-standardization prevents synthesis; a concrete agenda was proposed (validated patient-reported + objective hormone/ANI outcomes, placebo arms, pre-anesthetic assessment timing) and the authors cite earlier work in children in which behavioural/CBT interventions reduced fear long-term.
 
 ## 세줄요약
 
-사랑니 발치 시 치과불안 관리를 위한 의식하 진정(conscious sedation) 체계적 고찰 (BMC Oral Health, RCT 17편·n=1788).
+PRISMA SR(125건 → RCT 17편·n=1,788; 1978–2019년 3월 검색) — 사랑니 발치 모델에서 의식하 진정의 치과불안 감소 효과를 환자보고·스트레스 호르몬 결과로만 평가; 11종 이상의 진정제·5종 불안 척도·다양한 측정 시점으로 메타분석 불가.
 
-이질성으로 메타분석 불가 → 서술적 종합.
+6/14편에서 일부 유의한 불안 이점(미다졸람 용량반응·fentanyl+midazolam±methohexital 병용 특히 효과), 호르몬 연구 3편 중 1편에서 미다졸람이 코르티솔을 낮추고 1편에서 레미펜타닐이 레닌 변화; 9편은 null 또는 불명확 결과.
 
-6편에서 불안 개선 신호가 있었으나, 표준화된 결과 측정의 부재로 전체적으로 결론을 내릴 수 없고 상충됨.
+근거가 결론 불가인 이유는 효과 부재가 아니라 결과 측정 비표준화; 향후 연구는 검증된 환자보고+호르몬/ANI 지표·위약군·마취 전 측정 시점을 표준화해야 하며, 소아 대상 선행연구에서는 CBT 등 행동 중재의 장기 효과가 보고됨.
 
 ## 1. Document Information
 
