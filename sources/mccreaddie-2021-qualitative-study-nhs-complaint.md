@@ -14,19 +14,19 @@ The 'what NOT to do' anchor of the response axis. Its discourse analysis names t
 
 ## Three-line Summary
 
-Discourse analysis of 59 NHS written complaint-responses showing they routinely use non-apologies ('fauxpology') and subjectivise grievances to evade responsibility.
+Qualitative discourse analysis of 59 written NHS complaint-responses (Scotland) from a corpus of 60 anonymised complaints and their responses collected over one month, examining how far responses addressed complainants' grievances.
 
-(incomplete)
+Responses routinely minimised grievances through four discourse strategies: ignoring the labour of complaining, subjectivising complainants' accounts as merely perceptual, attributing failings to unintentionality or exceptionality, and deploying 'fauxpology' ("I am sorry you feel…") that blames the complainant's impressions rather than acknowledging the action.
 
-(incomplete)
+The authors suggest such language may help explain why local complaints remain unresolved (a link this analysis did not test); [inference] the patterns are worth avoiding in dental practice.
 
 ## 세줄요약
 
-NHS 서면 민원 응답 59건 담화분석 — 거짓 사과(fauxpology)와 불만의 주관화로 책임을 회피하는 패턴 규명.
+스코틀랜드 NHS 서면 민원 응답 59건 담화분석: 1개월 수집 60건 익명 민원·응답 코퍼스에서 응답이 불만을 어느 정도 실질적으로 다루는지 언어적으로 분석.
 
-(incomplete)
+응답이 민원을 축소하는 4가지 담화 전략: 민원 제기 노력 무시·민원인 계정의 주관화·부주의/예외 상황으로 과실 완화·'fauxpology'("그렇게 느끼신다니 죄송합니다") 사용으로 책임 회피.
 
-(incomplete)
+저자들은 이런 언어가 지역 민원 미해결의 한 설명이 될 수 있다고 보지만 이 분석에서 검증한 것은 아님; 치과에서도 피할 만한 응답 패턴 [추론].
 
 ## 1. Document Information
 - BMC Health Services Research 2021;21:696. Open access.
@@ -36,7 +36,7 @@ NHS 서면 민원 응답 59건 담화분석 — 거짓 사과(fauxpology)와 불
 - Identifies the 'fauxpology' -- a false/non-apology ('I am sorry you feel...') that blames the complainant's perception.
 - Shows responses construct complainants' accounts as merely subjective.
 - Documents use of unintentionality/exceptionality to mitigate sub-standard care.
-- Explains discursively why many local complaints stay unresolved and escalate to the ombudsman.
+- Proposes a discursive account of why local complaints may stay unresolved (not tested).
 
 ## 3. Methodology and Architecture
 Qualitative discourse analysis. Corpus of 60 anonymised written complaints and their responses from an NHS area in Scotland, collated over one month; this paper analyses the 59 complaint-responses. Discourse-analytic coding of language choices examined how far responses addressed complainants' grievances.
