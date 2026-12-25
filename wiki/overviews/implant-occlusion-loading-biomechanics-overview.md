@@ -93,7 +93,7 @@ Clinical ladder: ①light occlusion as a starting point but re-check at 0.5/3/6/
 | 교합 조정 후 재골유착(증례) | [[occlusion/biel-2022-re-osseointegration-of-a-dental]] | case-report (n=1) | 무균성 동요 하악 임플란트, 교합 조정만으로 8개월 재골유착·21개월 유지; 항암치료 교란 |
 | 교합양식 FEA | [[occlusion/ambili-2024-parafunctional-loading-stress-tooth-implant-fea]] · [[occlusion/yesilyurt-2021-occlusion-concepts-hybrid-abutment-zirconia-fea]] | in-vitro(FEA) | 지지방식·교합개념이 응력분포 좌우 |
 | 보철 구성 위험 | [[occlusion/berzaghi-2025-occlusion-biomechanical-risk-implant-full-arch-narrative]] | narrative | full-arch 캔틸레버·재료·부기능 위험 |
-| 재료 피로 | [[occlusion/packaeser-2025-core-material-occlusal-contact-fatigue-ceramic-crowns]] | in-vitro | 교합접촉 양상이 세라믹 크라운 피로수명 영향 |
+| 재료 피로 | [[occlusion/packaeser-2025-core-material-occlusal-contact-fatigue-ceramic-crowns]] | in-vitro | 교두정 접촉이 지르코니아·LD 크라운 피로저항↑, PICN은 접촉 영향 없음(자연치형 코어 시험) |
 | 무치악/총의치 | [[occlusion/zhang-xueyang-2018-occlusion-design-edentulous-implant-prosthesis]] · [[occlusion/bhambhani-2020-choosing-denture-occlusion-systematic-review]] | narrative·sr | 무치악 교합 설계·총의치 교합양식 |
 | 오버덴처 교합양식 head-to-head | [[occlusion/kuriakose-2024-occlusal-schemes-implant-supported-overdentures]] | narrative-review (60명) | 하악 2-임플란트 오버덴처: 균형>설측>단일평면(교합력·저작효율·만족); 단신·검정통계 부재 |
 | 오버덴처 하중중심 재배치 설계 | [[occlusion/diao-2026-centralized-occlusal-scheme-implant-overdentures-edentulous]] | rct crossover (n=5) | 견치 buttress에 정중접촉 추가한 집중교합형: 접촉면적+21%·저작효율+22% vs 균형교합; 가설생성 |
