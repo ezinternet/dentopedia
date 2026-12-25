@@ -19,7 +19,7 @@ In-vitro 3-way factorial study (Braz Oral Res 2020; n=80 Vita Mark II feldspathi
 
 Of the three variables, only HF concentration reached significance (p=0.02): 10% HF produced higher shear bond strength to feldspathic ceramic than 5% HF; etching time and phosphoric acid + sodium bicarbonate neutralization were both non-significant; cohesive and mixed failures predominated (82.5%), indicating the bond exceeded ceramic fatigue resistance.
 
-Higher HF concentration (10%) is preferable for feldspathic ceramic bonding; extending etching time beyond 60 s provides no added benefit; and phosphoric acid post-etching with NaHCO₃ neutralization is a safe HF-waste-management strategy that does not compromise bond strength.
+Higher HF concentration (10%) is preferable for feldspathic ceramic bonding; extending etching time beyond 60 s provides no added benefit; and phosphoric acid post-etching with NaHCO₃ neutralization did not change bond strength.
 
 ## 세줄요약
 
@@ -27,7 +27,7 @@ Higher HF concentration (10%) is preferable for feldspathic ceramic bonding; ext
 
 3가지 변수 중 HF 농도만 유의미(p=0.02): 10% HF > 5% HF; 에칭 시간·인산 + 탄산수소나트륨 중화는 비유의미; 파절 양상은 응집 및 혼합 파절 82.5% 우세 — 접착강도가 세라믹 피로 저항력을 상회했음을 시사.
 
-장석계 세라믹 접착에는 고농도 HF(10%)가 권장되며; 에칭 60초 이상 연장은 이점 없음; 인산 처리 후 NaHCO₃ 중화는 접착강도에 영향 없어 HF 폐액 처리 방법으로 안전하게 사용 가능하다.
+장석계 세라믹 접착에는 고농도 HF(10%)가 권장되며; 에칭 60초 이상 연장은 이점 없음; 인산 처리 후 NaHCO₃ 중화는 접착강도에 영향이 없었다.
 
 ## Summary
 
@@ -37,7 +37,7 @@ This Brazilian in vitro study from UFRN used a 3-way factorial design to evaluat
 
 - 10% HF concentration > 5% HF for Vita Mark II shear bond strength (only significant factor)
 - Increasing etching time from 60 s to 120 s does not improve (and may slightly harm) bond strength
-- Phosphoric acid post-etching + sodium bicarbonate neutralization does not impair bond strength — safe for HF waste management
+- Phosphoric acid post-etching + sodium bicarbonate neutralization did not change bond strength
 - 90-day water storage protocol provides durability data beyond the common 24-hour testing
 - Cohesive ceramic and mixed failures dominant (82.5%) — indicates bond exceeded ceramic fatigue resistance
 
