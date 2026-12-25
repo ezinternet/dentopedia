@@ -18,19 +18,19 @@ literature-surveillance `primary-pulpotomy-ssc` sweep(2026-06-20) 적립. 위키
 
 ## Three-line Summary
 
-Abstract-only RCT (80 carious primary molars): vs the conventional technique, the Hall technique for preformed metal crowns required less than half the chair time (7.1 vs 17.4 min, p<0.001), caused significantly less child pain (p=0.03), and earned significantly better parental acceptability (ease, duration, satisfaction, all p<0.001).
+Abstract-only RCT (80 carious primary molars) comparing procedural experience outcomes of the Hall technique (HT) vs conventional technique (CT) for preformed metal crown (PMC) placement in children.
 
-(incomplete)
+HT required less than half the chair time vs CT (7.1±2.8 vs 17.4±2.9 min, p<0.001), caused significantly less child pain (p=0.03), and was rated better by parents for ease, duration, satisfaction and willingness to repeat (all p<0.001), but not comfort (p=0.20).
 
-(incomplete)
+HT provides a substantially better procedural experience for both children and parents compared to CT; this abstract-only report did not assess clinical success.
 
 ## 세줄요약
 
-abstract-only RCT(유구치 80개): 전통기법 대비 Hall technique PMC는 시술시간 절반 이하(7.1 vs 17.4분, p<0.001), 아동 통증 유의 감소(p=0.03), 부모 수용성(편의·시간·만족 모두 p<0.001) 유의 우위.
+abstract-only RCT (유구치 80개): 기성 금속관(PMC) 시술 시 Hall technique(HT) vs 전통 삭제 기법(CT) 비교 — 시술 경험 결과 평가.
 
-(incomplete)
+HT 의자 시간 절반 이하(7.1±2.8 vs 17.4±2.9분, p<0.001); 아동 통증 유의 감소(p=0.03); 부모 평가는 편의·소요시간·만족·재선택 의향에서 HT 우위(p<0.001), 편안함은 차이 없음(p=0.20).
 
-(incomplete)
+HT가 시술 경험 면에서 유리; 초록만 확보한 보고이며 임상 성공률은 평가하지 않음.
 
 ## 1. Document Information
 
