@@ -3,6 +3,7 @@
 title: "KM 증대 결정 도구 — 각화점막 위험 판정·술식 선택"
 type: interactive
 date: 2026-09-09
+updated: 2026-12-25  # Mahardawi 2023 '독립적 위험인자 확정' → 연관(횡단연구)으로 정정
 status: done
 category: soft-tissue
 source_wiki:
@@ -140,7 +141,7 @@ section { margin-bottom: 14px; }
   var HK='_cr_h_2026_08_26_km_augmentation_decision_tool';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261121-v1';
+  const PAGE_VERSION='20261225-v1';
   var VK='_cr_v_2026_08_26_km_augmentation_decision_tool';
   try{
     var sv=localStorage.getItem(VK);
@@ -397,7 +398,7 @@ function update() {
   if (kmw < 2 && hasSign) {
     risk = '즉시 증대 권고';
     riskClass = 'level-red';
-    riskSub = `KMW ${kmw}mm < 2mm 역치 + 병적 징후 동반 → 독립적 위험인자 확정 (OR 2.78, Mahardawi 2023)`;
+    riskSub = `KMW ${kmw}mm < 2mm 역치 + 병적 징후 동반 → 임플란트주위염과 연관 (OR 2.78, Mahardawi 2023; 횡단연구 통합이라 인과 미확정)`;
   } else if (kmw < 2 && !hasSign) {
     risk = '증대 고려 · 감시 강화';
     riskClass = 'level-amber';
