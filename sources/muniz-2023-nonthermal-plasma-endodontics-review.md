@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Integrative review (17 studies, 2007–2022) demonstrating non-thermal atmospheric pressure plasma's antimicrobial efficacy against endodontic pathogens (especially E.
+Integrative review (17 in vitro/ex vivo studies, 2007–2022; 4 databases) of non-thermal atmospheric pressure plasma (NTPP) in endodontic root canal disinfection, covering device types (DBD and plasma jet), working gases (He/Ar), exposure modes (direct and plasma-activated liquid), and target pathogens (E. faecalis, C. albicans).
 
-faecalis), with optimal effects at ≥8 min direct exposure, enhanced when combined with conventional irrigants.
+NTPP shows strong antimicrobial activity against E. faecalis and C. albicans, with maximum efficacy at ≥8 min direct exposure; combining NTPP with NaOCl or CHX was generally more effective than either alone, with shorter plasma times; plasma-activated liquid (PAL) delivery is promising but has only 2 supporting studies.
 
-(incomplete)
+Critical limitations are the absence of clinical trials (all evidence is in vitro/ex vivo) and no consensus on optimal gas type, flow rate, electrode distance, or power density, making cross-study comparison unreliable and clinical translation premature.
 
 ## 세줄요약
 
-2007–2022년 17편 통합 리뷰: 비열 대기압 플라즈마(NTPP)는 E.
+17편 in vitro/ex vivo 연구(2007–2022, 4개 데이터베이스) 통합 리뷰: 비열 대기압 플라즈마(NTPP)의 근관 소독 효능을 장치 유형(DBD·플라즈마 제트), 작동 가스(He/Ar), 노출 방식(직접·플라즈마 활성 액체), 주요 병원균(E. faecalis·C. albicans)별로 분석.
 
-faecalis 등 근관 병원균에 강한 살균력(≥8분 직접 노출에서 최대 효과)을 보이며, 기존 세정제와 병용 시 상승 효과가 확인됨.
+직접 노출 ≥8분에서 최대 항균 효과; NaOCl·CHX와 병용이 대체로 단독보다 효과적이며 플라즈마 시간 단축 가능; 플라즈마 활성 액체(PAL)는 가능성 있으나 지지 연구 2편에 불과.
 
-(incomplete)
+임상 시험 전무(전체 in vitro/ex vivo), 최적 가스·유량·전극 거리·출력 밀도 합의 없어 교차 연구 비교가 신뢰하기 어렵고 임상 이전으로 판단된다.
 
 ## 1. Document Information
 
@@ -42,7 +42,7 @@ faecalis 등 근관 병원균에 강한 살균력(≥8분 직접 노출에서 �
 1. First integrative review specifically mapping NTPP device types (DBD, plasma jet) and parameters (gas, distance, exposure time) to endodontic antimicrobial outcomes.
 2. Establishes ≥8 minutes of direct plasma exposure as the threshold for maximum antimicrobial effect.
 3. Identifies plasma-activated liquid (PAL/PAW) as an emerging indirect delivery route with clinical promise but limited data.
-4. Documents synergistic efficacy when NTPP is combined with NaOCl or CHX — same antibacterial endpoint achievable with shorter plasma exposure times.
+4. Reports generally greater efficacy when NTPP is combined with NaOCl or CHX — same antibacterial endpoint achievable with shorter plasma exposure times.
 5. Highlights safety concerns: cytotoxicity at prolonged exposures; need for standardized protocols before clinical adoption.
 
 ## 3. Methodology and Architecture
@@ -71,7 +71,7 @@ faecalis 등 근관 병원균에 강한 살균력(≥8분 직접 노출에서 �
 | C. albicans | Notable antifungal effect; comparable to antibacterial response |
 | Exposure time threshold | ≥8 min for maximum antimicrobial effect in direct mode |
 | Plasma + NaOCl combination | Superior to either alone; shorter plasma time needed |
-| Plasma + CHX combination | Similar synergy; reduced exposure requirement |
+| Plasma + CHX combination | Similar combined effect; reduced exposure requirement |
 | Plasma-activated liquid (PAL) | Only 2 studies; promising but insufficient for conclusions |
 | Cytotoxicity | Concentration/time-dependent; short exposures generally biocompatible |
 | Dentinal tubule penetration | Limited data; direct plasma less effective in tubules vs. canal surface |
