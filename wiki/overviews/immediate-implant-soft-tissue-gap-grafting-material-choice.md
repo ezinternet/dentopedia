@@ -24,20 +24,20 @@ relations:
 > - 결론: 즉시식립의 이식 결정은 해부학적으로 다른 두 축 — ①경조직 gap 골이식과 ②연조직 증대 — 으로 분리해야 하며, 흔히 혼동된다.
 > - 축 1 — gap 골이식(jumping gap): gap ≥2mm일 때 골대체재(Bone Substitute Material, BSM)로 충전 → 수평 협측 흡수 약 MD −0.52mm 감소, 심미점수(PES) +1.49, 생존율 영향 없음(Zaki 2021).
 > - 단, BSM은 전체 합병증을 증가시킴(RR 3.50, 낮은 확실성) → 환자 상담·모니터링 필요(주의 신호).
-> - 콜라겐 병용: 골대체재에 콜라겐을 더하면 협측 두께·심미가 단독 골이식보다 개선(Liu 2023, 7 RCT) — 단 제품 이질성 큼.
+> - 콜라겐 병용: Liu 2023(7 RCT)의 초록은 개선을 말하지만, 결과 절의 직접 비교(콜라겐+이식재 vs 이식재 단독)는 협측 골판 폭에 유의차 없음(2편) — 추가 이득 근거로 쓰기 어려움 [추론].
 > - 축 2 — 연조직 증대(facial mucosa): 자가 결합조직이식(Subepithelial Connective Tissue Graft, SCTG)이 최우수 — 협측 두께 +0.74mm, 변연수준 +0.5mm, PES +0.79, 변연골소실(MBL) −0.11mm(Aldhohrah 2022); Azadi 2025 Bayesian NMA에서도 1순위.
 > - 공여부 회피 시: 이종 콜라겐 기질(xenogeneic collagen matrix, XCM)이 합리적 대안(SCTG와 FSTT/수준 유사, De Angelis 2021) — 단 자가이식이 일관된(비유의) 우위 유지.
 > - **[2026-09-14 신규] XCM 서브타입 구분 필수 — 교차결합(crosslinked) VCMX만 CTG와 동등**(Rios-Osorio 2025, SR+MA, RCT 17편): 비교차결합 XCM은 CTG보다 점막두께 열등(MD −0.27 mm, P=0.01); **교차결합 VCMX(Fibro-Gide)만 CTG와 동등**(MD 0.02 mm, P=0.83); 각화점막 폭은 FGG가 XCM보다 +1.47 mm 우위(P=0.0006). → "콜라겐 기질"로 뭉뚱그리면 임상결과가 달라짐 — 부피 보강은 VCMX, 각화점막 폭 목표는 FGG(또는 SCTG).
 > - CTG는 치은 수준을 '유지'하는 것이지 부피를 '증가'시키는 것이 아님(Torra-Moneny 2024) → 기대치 설정 주의.
 > - 맞춤형 치유지대주(customized healing abutment) 단독은 얇은 부위 중협측 윤곽 유지에 불충분(Fettouh 2024: 퇴축 −1.54mm vs CTG −0.74mm).
 > - 시점: 고심미 우선 증례에서는 즉시식립과 '동시에' 연조직 증대 시행 — 선호 시점은 확립 안 됨(Thoma 2021 EAO 합의).
-> - 임상 takeaway: 이 페이지는 '이식 여부'가 아닌 '어떤 이식재'를 다루는 material-selection 보완 페이지. 얇은 표현형·고심미 요구 → SCTG 1차, gap ≥2mm → 콜라겐 함유 골대체재.
+> - 임상 takeaway: 이 페이지는 '이식 여부'가 아닌 '어떤 이식재'를 다루는 material-selection 보완 페이지. 얇은 표현형·고심미 요구 → SCTG 1차, gap ≥2mm → 골대체재(콜라겐 함유 여부의 우열 근거는 부족 [추론]).
 > - 근거 한계: 자가 vs 대체재 head-to-head 부피 endpoint 부족, BSM 합병증 신호(RR 3.50)는 저확실성 미확인, 경조직+연조직 동시 이식 효과크기 동시 보고 드묾.
 > - **PRF 간극 충전(Pliatkute 2026 SR, 2026-10-28 추가)**: 즉시 식립 간극에 혈소판풍부섬유소 (Platelet-Rich Fibrin, PRF)를 쓰는 근거를 정리한 SR(7편, 초록만 보유)이다. 안정성은 혈병·콜라겐+골대체재보다 약간 높고 골대체재 단독보다는 낮았으며, 재료 간 유의차는 없었다. 간극 재료 결정에서 PRF는 아직 가설 단계다. [확인]
 
 ## Three-line Summary
 
-At immediate implants, two graft decisions must be kept anatomically separate: for the hard-tissue gap, a bone substitute reduces horizontal buccal resorption (MD −0.52 mm, PES +1.49; Zaki 2021 SR+MA, 20 RCTs) with a complication signal (RR 3.50, low certainty), and adding collagen to the graft further improves buccal thickness and esthetics (Liu 2023, 7 RCTs).
+At immediate implants, two graft decisions must be kept anatomically separate: for the hard-tissue gap, a bone substitute reduces horizontal buccal resorption (MD −0.52 mm, PES +1.49; Zaki 2021 SR+MA, 20 RCTs) with a complication signal (RR 3.50, low certainty), while the direct comparison in Liu 2023 (7 RCTs) showed no further buccal-width gain from adding collagen, despite its abstract saying otherwise [inference].
 
 For soft-tissue augmentation, autogenous SCTG is the strongest performer (buccal tissue thickness +0.74 mm, mid-buccal level +0.5 mm, PES +0.79, MBL −0.11 mm; Aldhohrah 2022 SR+MA; ranked #1 in Azadi 2025 Bayesian NMA of 21 RCTs); xenogeneic collagen matrix is a viable donor-site-free alternative; a customized healing abutment alone is insufficient for thin sites (midfacial change −1.54 mm vs CTG −0.74 mm; Fettouh 2024 RCT).
 
@@ -45,7 +45,7 @@ CTG maintains rather than increases the gingival level (RCT-only pooling: MD 0.0
 
 ## 세줄요약
 
-즉시식립 이식 결정은 두 해부학적 축으로 분리해야 한다: **경조직 gap 이식** — 골대체재(BSM)는 수평 협측 흡수 MD −0.52 mm·PES +1.49를 얻으나 합병증을 증가(RR 3.50, 낮은 확실성; Zaki 2021 SR+MA)시키며, 콜라겐 병용 시 협측 두께·심미가 추가 개선된다(Liu 2023, 7 RCT).
+즉시식립 이식 결정은 두 해부학적 축으로 분리해야 한다: **경조직 gap 이식** — 골대체재(BSM)는 수평 협측 흡수 MD −0.52 mm·PES +1.49를 얻으나 합병증을 증가(RR 3.50, 낮은 확실성; Zaki 2021 SR+MA)시키며, 콜라겐 병용의 추가 이득은 Liu 2023 결과 절의 직접 비교에서 확인되지 않는다(초록 서술과 불일치 [추론]).
 
 **연조직 증대** — 자가 SCTG가 최우수(협측두께 +0.74 mm·중협측 수준 +0.5 mm·PES +0.79·MBL −0.11 mm; Aldhohrah 2022 SR+MA; Azadi 2025 NMA 1위); 이종 콜라겐 기질은 공여부 없는 대안; 맞춤 치유지대주 단독은 얇은 부위에 불충분(−1.54 mm vs CTG −0.74 mm; Fettouh 2024 RCT); CTG는 치은 수준을 "유지"하는 것이지 "증가"가 아님(RCT-only MD 0.09 mm, NS; Torra-Moneny 2024).
 
@@ -67,7 +67,7 @@ Adjacent overviews treat the *procedural* yes/no of these variables: [[overviews
 | Study | Type | n / scope | Axis | Core contribution |
 |---|---|---|---|---|
 | [[immediate-implant/gap-grafting/zaki-2021-bone-substitute-materials-immediate-implant-sr-ma]] | sr+ma | 20 RCT / 848 pt | gap (hard) | BSM: horizontal buccal resorption MD −0.52 mm, PES +1.49, failure NS, **complications RR 3.50 (very low certainty)**. |
-| [[immediate-implant/gap-grafting/liu-2023-collagen-immediate-implant-soft-hard-tissue-sr-ma]] | sr+ma | 7 RCT / 205 pt | gap (hard) | Collagen + bone graft → better buccal thickness & esthetics vs graft alone; failure/soft-tissue NS. |
+| [[immediate-implant/gap-grafting/liu-2023-collagen-immediate-implant-soft-hard-tissue-sr-ma]] | sr+ma | 7 RCT / 205 pt | gap (hard) | Collagen + graft vs graft alone: buccal width NS (2 trials); abstract claims a benefit that the results do not show [inference]. |
 | [[immediate-implant/gap-grafting/elsheikh-2023-prf-xenograft-alloplastic-immediate-implant]] | (gap fillers) | RCT | gap (hard) | Head-to-head PRF vs xenograft vs alloplast as gap fillers. |
 | [[immediate-implant/gap-grafting/sanz-2017-bone-graft-gap-immediate-implant-rct]] | rct | esthetic zone | gap (hard) | Gap grafting preserves buccal contour (anchor RCT). |
 | [[immediate-implant/gap-grafting/seyssens-2022-immediate-implant-socket-grafting-sr-ma]] | sr+ma | 15 RCT / n=577 | gap (hard) | Socket grafting cuts horizontal buccal resorption by 0.59 mm (54%) and midfacial recession by 0.58 mm; no gap threshold in the abstract. |
@@ -90,7 +90,7 @@ Adjacent overviews treat the *procedural* yes/no of these variables: [[overviews
 
 **Axis 1 — Hard-tissue gap graft (the jumping gap):**
 1. Gap ≥ 2 mm → graft with a bone substitute. Reduces horizontal buccal resorption (MD −0.52 mm) and improves PES (+1.49) without affecting survival (Zaki 2021). [확인]
-2. Prefer a **collagen-containing** bone substitute — adds buccal-thickness and esthetic benefit over plain graft (Liu 2023). [근거중간]
+2. A collagen-containing bone substitute is an acceptable choice, but its added benefit over plain graft is not established: Liu 2023's direct comparison showed no buccal-width difference. [근거약함]
 3. Weigh the **complication signal**: BSM use raised overall complications (RR 3.50, low certainty) — counsel and monitor (Zaki 2021). [근거약함→주의]
 
 **Axis 2 — Soft-tissue augmentation (facial mucosa):**
