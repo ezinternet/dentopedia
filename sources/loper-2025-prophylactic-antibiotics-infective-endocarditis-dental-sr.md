@@ -15,23 +15,23 @@ text_filename: loper-2025-prophylactic-antibiotics-infective-endocarditis-dental
 
 ## Why Ingested
 
-기존 [[wiki/drug/sperotto-2024-antibiotic-prophylaxis-infective-endocarditis-sr-ma]]는 성인 위주 SR+MA(고위험군 pooled RR 0.41)였으나, 선천성 심장질환(CHD)을 가진 **소아** 환자에서 치과 시술 전 예방적 항생제가 IE를 예방하는지에 대한 별도 SR이 없었음. 본 SR(Loper 2025)은 소아 CHD에 특화된 최초 SR로, GRADE 근거가 매우 낮아 권고 근거가 취약함을 공식 확인한다는 점에서 보완적 근거로 활용.
+기존 [[wiki/drug/sperotto-2024-antibiotic-prophylaxis-infective-endocarditis-sr-ma]]는 성인 위주 SR+MA(고위험군 pooled RR 0.41)였으나, 선천성 심장질환(CHD)을 가진 **소아** 환자에서 치과 시술 전 예방적 항생제가 IE를 예방하는지에 대한 별도 SR이 없었음. 본 SR(Loper 2025)은 소아 CHD에 특화된 SR로, GRADE 근거가 매우 낮아 권고 근거가 취약함을 공식 확인한다는 점에서 보완적 근거로 활용.
 
 ## Three-line Summary
 
-Systematic review of 3 case-control studies (n up to 24,729 CHD children) found very low GRADE evidence that antibiotic prophylaxis prevents infective endocarditis (OR 3.63, ns) or bacteremia (OR 0.24, p<0.05) after dental procedures in pediatric congenital heart disease.
+Systematic review (6 databases through April 2024, PROSPERO-registered) evaluating antibiotic prophylaxis for dental procedures in pediatric patients with congenital heart disease (CHD); only 3 case-control studies met inclusion from 1,774 screened, revealing a stark evidence vacuum.
 
-(incomplete)
+Antibiotic prophylaxis did not significantly prevent infective endocarditis (IE) in the single eligible study (OR 3.63, 95% CI 0.98–13.47 in the results; 3.44, 0.93–12.65 in the abstract; ns; confounding by indication is possible [inference]); prophylaxis did significantly reduce bacteremia (pooled OR 0.24, 95% CI 0.14–0.42, p<0.05; I²=0%); GRADE certainty very low (⊕◯◯◯) for both outcomes.
 
-(incomplete)
+No RCTs exist (ethical barriers insurmountable) — current guideline recommendations for high-risk CHD patients rest on precautionary stance, severity-of-IE consequences, and pathophysiological plausibility rather than empirical RCT-level evidence.
 
 ## 세줄요약
 
-선천성 심장질환(Congenital Heart Disease, CHD) 소아 환자 대상 체계적 문헌고찰(3편 증례-대조연구) — 치과 시술 전 예방적 항생제(Antibiotic Prophylaxis, AP)가 감염성 심내막염(Infective Endocarditis, IE) 예방에 효과적이라는 근거 매우 낮음(GRADE ⊕◯◯◯);
+선천성 심장질환(Congenital Heart Disease, CHD) 소아 대상 체계적 문헌고찰(6개 DB, 2024년 4월까지; 1,774편 선별 후 3편 증례-대조연구 포함): 예방적 항생제(Antibiotic Prophylaxis, AP)의 소아 근거를 정리.
 
-균혈증(bacteremia) 감소에는 유효(OR 0.24, p<0.05)하나 역시 매우 낮은 근거.
+AP가 감염성 심내막염(Infective Endocarditis, IE) 발생을 예방한다는 근거 없음(결과 절 OR 3.63, 초록 3.44, 모두 ns; 1편만 평가); 균혈증(Bacteremia) 감소에는 유의(OR 0.24, p<0.05; I²=0%)하나 균혈증이 IE의 대리지표로서 타당성 미검증 — GRADE 매우 낮음.
 
-(incomplete)
+RCT 수행이 윤리적으로 불가능해 이 인구에서의 현행 가이드라인 권고는 경험적 근거가 아닌 IE 중증도·병태생리적 개연성·전문가 합의에 기반한 예방적 입장임.
 
 ## 1. Document Information
 
@@ -47,7 +47,7 @@ Systematic review of 3 case-control studies (n up to 24,729 CHD children) found 
 
 ## 2. Key Contributions
 
-1. First systematic review focused exclusively on **pediatric** patients with congenital heart disease (CHD) and antibiotic prophylaxis (AP) for dental procedures — prior reviews focused on adults or included children only as subgroups.
+1. Systematic review focused on **pediatric** patients with congenital heart disease (CHD) and antibiotic prophylaxis (AP) for dental procedures — prior reviews focused on adults or included children only as subgroups.
 2. Identified only 3 eligible case-control studies from 1981 screened records — highlighting a critical evidence gap in this pediatric population.
 3. Found **very low GRADE certainty** for both primary outcome (IE) and secondary outcome (bacteremia) — underscoring that current guideline recommendations rest on expert consensus and pathophysiological rationale rather than robust empirical evidence.
 4. Bacteremia meta-analysis (2 studies): AP significantly reduces bacteremia post-extraction (pooled OR 0.24, 95% CI 0.14–0.42, p<0.05; I²=0%).
