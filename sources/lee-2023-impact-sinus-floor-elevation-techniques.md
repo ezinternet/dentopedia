@@ -17,19 +17,19 @@ OMS 상악동거상술 (Sinus Floor Elevation, SFE) 개요의 "예방 축(preven
 
 ## Three-line Summary
 
-SR + NMA (85 studies, 5,551 SFE procedures): rotary burs in LSFE carry the highest SMP risk (SUCRA 0.0745) while reamers in TSFE have the lowest (SUCRA 0.9444);
+Bayesian SR + network meta-analysis (85 studies, 5,551 sinus floor elevation procedures, January 1960–August 2021) simultaneously ranking LSFE and TSFE instrument subtypes by Sinus Membrane Perforation (SMP) risk using SUCRA scores.
 
-each 10% increase in SMP rate reduces implant survival (OR = 0.45, 95% CrI: 0.21–0.71).
+Within LSFE, rotary burs had the highest SMP risk (SUCRA 0.0745); within TSFE, reamer drilling had the lowest (SUCRA 0.9444); each 10% increase in SMP rate was associated with 55% lower implant survival odds (OR=0.45, 95% CrI 0.21–0.71, P<.001) [calc].
 
-(incomplete)
+Reamer-based TSFE had the lowest risk; the held abstract does not name the lowest-risk LSFE method; the quantified SMP-to-survival dose-response makes SMP prevention a direct implant-survival priority.
 
 ## 세줄요약
 
-SR+NMA (85연구, 5,551술식): 측방창에서 회전 버 (Rotary Bur)가 SMP 위험 최고(SUCRA 0.0745), 경치조골에서 리머 (Reamer)가 최저(SUCRA 0.9444);
+베이지안 SR+네트워크 메타분석 (85편, 5,551 상악동저 거상술 [Sinus Floor Elevation, SFE]): 측방창 (Lateral SFE, LSFE)과 경치조골 (Transcrestal SFE, TSFE) 기구 아형을 슈나이더막 천공 (Sinus Membrane Perforation, SMP) 위험으로 동시 순위화.
 
-천공률 10% 증가마다 임플란트 생존율 유의하게 감소(OR 0.45).
+LSFE 내 회전 버 (Rotary Bur) SMP 최고 위험 (SUCRA 0.0745); TSFE 내 리머 (Reamer) 최저 (SUCRA 0.9444); 천공률 10% 증가마다 임플란트 생존 오즈 55% 감소 (OR=0.45, P<.001) [calc].
 
-(incomplete)
+TSFE에서는 리머의 위험이 가장 낮음; 보유 초록에는 LSFE의 최저 위험 기구가 없음; 천공-생존 용량-반응 관계가 정량화됨으로써 SMP 예방이 직접적인 임플란트 생존 전략임을 확립.
 
 ## 1. Document Information
 
