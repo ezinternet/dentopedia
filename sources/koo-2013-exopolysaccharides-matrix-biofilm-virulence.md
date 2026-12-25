@@ -14,19 +14,19 @@ Provides the landmark mechanistic description of EPS-microcolony 3D architecture
 
 ## Three-line Summary
 
-Review of experimental evidence establishing the S.
+Review, drawing on the authors' earlier experiments with fluorescent probes and confocal imaging, describing 3D spatiotemporal EPS development in mixed-species biofilms (S. mutans, S. oralis, A. naeslundii on saliva-coated hydroxyapatite with 1% sucrose), demonstrating three-phase matrix assembly and EPS-enmeshed microcolony formation.
 
-mutans-derived EPS matrix as the principal cariogenic biofilm virulence determinant: Gtf-mediated glucan forms a 3D scaffold creating compartmentalised pH microenvironments (pH 4.5–5.5) at the microcolony/enamel interface that resist neutralisation for >2 hours.
+pH mapping reveals compartmentalised acidic zones (pH 4.5–5.5) at the EPS-microcolony interior and microcolony/enamel interface that resist neutralisation for >2 hours despite a pH 7.0 buffer; gtfB + gtfC deletion abolishes EPS-microcolony complexes and acidic microenvironments and reduces virulence in rodent caries models.
 
-(incomplete)
+The EPS matrix — not acid production alone — is established as the primary cariogenic virulence determinant by creating microenvironments that protect acidogenic bacteria from neutralization, with glucanohydrolase treatment (dismantling the matrix) eliminating the pH gradients.
 
 ## 세줄요약
 
-Review: S.
+혼합균종 바이오필름(S. mutans·S. oralis·A. naeslundii, 1% 수크로스)에서 형광 탐침·공초점 3D 매핑으로 EPS 기질 발달을 시각화한 저자들의 선행 실험을 토대로 한 리뷰 — 표면 EPS → 3D 확장 → microcolony 기반의 3단계 기질 조립 모델 확립.
 
-mutans Gtf 유래 glucan EPS 기질이 3D 바이오필름 scaffold를 형성하고 microcolony/법랑질 계면에 pH 4.5–5.5의 산성 microenvironment를 >2시간 유지 — 우식 바이오필름 독성의 핵심 결정인자.
+EPS-microcolony 내부 및 microcolony/hydroxyapatite 계면에서 pH 4.5–5.5 구획화된 산성 microenvironment 형성; pH 7.0 중화 완충액에도 >2시간 저항 — gtfB+gtfC 결손 돌연변이에서 산성 microenvironment 소실 및 설치류 우식 독성 감소.
 
-(incomplete)
+EPS 기질 자체(산 생성만이 아닌)가 우식성 독성의 핵심 결정인자 — 글루칸 분해효소(Glucanohydrolase) 처리로 기질 해체 시 pH 기울기 소실, 치료 표적으로 확인.
 
 ## 1. Document Information
 - Journal of Dental Research. 2013;92(12):1065–1073. Critical Reviews in Oral Biology & Medicine section. Published December 2013.
