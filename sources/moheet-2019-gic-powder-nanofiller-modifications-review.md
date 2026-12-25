@@ -14,19 +14,19 @@ Materials-science basis for GIC mechanical-property improvement; supports [[glas
 
 ## Three-line Summary
 
-Narrative review of GIC-powder nano-filler modifications concluding nanoparticles generally improve physicomechanical properties.
+Narrative review (Eur J Dent 2019; PubMed/EBSCOhost/ScienceDirect, 2000–2018) of GIC-powder nano-filler modifications across in-vitro and in-vivo studies.
 
-(incomplete)
+Nanoparticle incorporation generally improves GIC physicomechanical properties via increased surface area, surface energy, and better particle distribution — though not all modifications are beneficial, lower filler percentages did better, and none improved moisture sensitivity.
 
-(incomplete)
+Filler design heuristic: prioritize nanoparticles with high chemical affinity for both the GIC matrix and tooth structure to maximize physicochemical benefit.
 
 ## 세줄요약
 
-GIC 분말 나노필러 개질 review — 나노입자가 물성을 대체로 향상.
+서술 리뷰 (Eur J Dent 2019; PubMed·EBSCOhost·ScienceDirect, 2000–2018): GIC 분말에 나노필러를 첨가한 in vitro/in vivo 연구 종합.
 
-(incomplete)
+나노입자 첨가는 표면적·표면 에너지 증가 및 입자 분포 개선을 통해 물성을 대체로 향상시키나, 모든 개질이 이득은 아니며 낮은 첨가 비율이 더 좋았고 수분 민감성은 어느 것도 개선하지 못했다.
 
-(incomplete)
+임상적 설계 원칙: GIC 매트릭스 및 치아 구조 모두에 화학적 친화성이 높은 나노입자를 선택하는 것을 권장한다.
 
 ## 1. Document Information
 European Journal of Dentistry (Thieme) 2019; 13: 470–. DOI 10.1055/s-0039-1693524. Universiti Sains Malaysia; Lincoln University College.
