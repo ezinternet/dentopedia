@@ -13,3 +13,5 @@ python3 "$(git rev-parse --show-toplevel)/scripts/pii-guard.py" --staged || {
     echo "   의도적인 값이면 scripts/pii-allowlist.txt 에 사유와 함께 등재하세요."
     exit 1
 }
+# 새 논문 페이지는 의미 대조 기록이 있어야 커밋된다 (INGEST.md Step 3.6).
+python3 "$(git rev-parse --show-toplevel)/scripts/meaning-check-gate.py" --staged || exit 1
