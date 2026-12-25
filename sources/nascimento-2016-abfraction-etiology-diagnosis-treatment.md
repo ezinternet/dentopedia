@@ -14,19 +14,19 @@ Abfraction에 초점을 둔 임상 의사결정 review. [[nccl/grippo-2012-abfra
 
 ## Three-line Summary
 
-Narrative review concluding abfraction theory is unproven, occlusal adjustment/restoration are not indicated to prevent progression, and asymptomatic lesions should be monitored >=6 months before any invasive procedure.
+Narrative review (University of Florida) concluding that despite decades of FEA and photoelastic modeling, clinical studies have failed to confirm a strong occlusal-loading → cervical-lesion association — the abfraction theory remains unproven — and adopting Grippo's pathodynamic schema.
 
-(incomplete)
+Occlusal adjustment and restoration are not indicated to prevent further tooth loss or halt NCCL progression; asymptomatic, vital, functional teeth should be monitored for ≥6 months; restoration is justified only to replace form/function, relieve hypersensitivity, or address esthetics.
 
-(incomplete)
+Clinical management should begin with personalized risk-factor identification; a combined restorative-surgical approach may be used when gingival recession coexists; OCT evidence suggests dentin demineralization drives early formation while occlusal stress may contribute to progression.
 
 ## 세줄요약
 
-Abfraction 이론은 미입증이며 진행 예방 목적의 교합조정·수복은 적응증이 아니고, 무증상 병변은 침습적 처치 전 6개월 이상 monitoring하라고 결론지은 review.
+플로리다대 narrative review: 수십 년간의 FEA·광탄성 모델링에도 불구하고 임상연구는 교합부하-치경부 병변 강한 연관을 확인하지 못했다고 결론 — abfraction 이론은 미입증 상태이며 Grippo pathodynamic schema를 채택.
 
-(incomplete)
+교합조정·수복은 진행 예방 목적으로 적응증이 아님; 무증상·생활치·기능치는 최소 6개월 monitoring; 수복은 형태/기능 회복·과민증 해소·심미적 요구가 있을 때만 적응.
 
-(incomplete)
+치료는 환자별 위험인자 파악에서 시작; 치은퇴축 공존 시 수복+수술 병합 접근 고려; OCT 근거는 탈광화가 초기 형성을, 교합응력은 진행을 기여함을 시사.
 
 ## 1. Document Information
 - Clinical, Cosmetic and Investigational Dentistry 2016;8:79-87. DOI 10.2147/CCIDE.S63465. Open access (CC BY-NC v3.0).
