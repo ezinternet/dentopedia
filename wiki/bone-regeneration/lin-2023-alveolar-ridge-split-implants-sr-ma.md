@@ -26,7 +26,7 @@ PROSPERO-registered SR+MA (25 studies: 24 observational + 1 RCT, 2010–2023) po
 
 Pooled gained horizontal ridge width was 3.348 mm (95%CI 2.533–4.163, 14 studies) and pooled implant survival was 98.1% (95%CI 96.9–98.9, 17 studies), comparable to implants in native bone; buccal-plate fracture was the most frequent intraoperative complication, escalating sharply for ridge width <3 mm.
 
-ARS yields slightly less width than bone block grafts (~3.63 vs ~4.25 mm) but requires no donor site, allows immediate implant placement, and achieves equivalent survival — supporting it as a first-line option for ridges ≥3 mm wide.
+ARS yields slightly less width than bone block grafts (~3.63 vs ~4.25 mm) but requires no donor site, allows immediate implant placement, and achieves equivalent survival — [inference] making it a reasonable option for ridges ≥3 mm wide.
 
 ## 세줄요약
 
@@ -34,7 +34,7 @@ ARS yields slightly less width than bone block grafts (~3.63 vs ~4.25 mm) but re
 
 통합 수평 골폭 증가 3.348 mm(95%CI 2.533-4.163, 14편), 임플란트 생존율 98.1%(95%CI 96.9-98.9, 17편); 자연골 생존율과 동등; 협측 골판 골절이 주요 술중 합병증, 골폭 <3 mm에서 급증.
 
-ARS는 블록이식보다 골폭 증가 약간 적으나(3.63 vs 4.25 mm), 공여부 불필요·즉시 식립 가능·동등 생존율로 골폭 ≥3 mm 증례의 1차 선택지 지지.
+ARS는 블록이식보다 골폭 증가 약간 적으나(3.63 vs 4.25 mm), 공여부 불필요·즉시 식립 가능·동등 생존율로 골폭 ≥3 mm 증례에서 고려할 만한 선택 [추론].
 
 ## Summary
 
