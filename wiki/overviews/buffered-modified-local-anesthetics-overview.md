@@ -30,7 +30,7 @@ source: synthesis
 > [!summary] 한국어 핵심요약
 > - 핵심 명제: 이 묶음에서 가장 강력한 임상 레버는 약물 분자가 아니라 산-염기 화학(pH)이다. 체어사이드 중탄산나트륨(8.4% Sodium Bicarbonate) 완충이 핵심 변수.
 > - 완충의 최대 효과 지점은 증상성 비가역성 치수염(Symptomatic Irreversible Pulpitis, SIP)의 하악대구치 하치조신경 전달마취(IANB) — 마취 성공률 약 37% → 84%로 거의 2배 (Karunakar 2024).
-> - 반면 건강한 발치 조직(Kalra 2024)에서는 완충이 발현(onset)만 단축할 뿐 발치 통증 VAS·최대 성공률은 변하지 않는다(χ²=4.107, p=0.250). 발현은 항상 움직이는 endpoint, 성공률은 baseline이 나쁠 때만 움직인다.
+> - 반면 건강한 발치 조직(Kalra 2024)에서는 완충이 발현(onset)을 단축했으나(일부 쌍비교만 유의) 발치 통증 VAS는 군간 차이가 없었다(χ²=4.107, p=0.250; 성공률은 비교하지 않음).
 > - 기전: 국소마취제는 약염기로, 이온화 양이온(BH⁺, 수용성)과 비이온화 자유염기(B, 지용성·신경 투과) 평형 상태. 카트리지 pH ~3.5–4.5에서는 대부분 이온화 → 발현 지연·통증. 완충은 주사 전에 자유염기 비율을 높임. 염증 조직은 산성이라 통상 용액의 자유염기 비율이 더 붕괴 → SIP에서 완충 효과 집중.
 > - 가온(~42°C, Gandhi 2022)은 발현·편안함에서 완충과 거의 동등(술후 VAS 1.59 vs 1.69, p=0.183). 예냉(precooling)은 더 약한 3번째 옵션.
 > - 골내마취(Intraosseous, 예: QuickSleeper, Park 2024): 리도카인 골내 100% 무보충 성공 vs 아티카인 협측 침윤 70.8%, 발현 빠르고 지속시간 짧음(118.6 vs 231.3분).
@@ -44,7 +44,7 @@ source: synthesis
 
 ## Three-line Summary
 
-Synthesis of 12 papers on local anesthetic formulation and technique: the dominant clinical lever is acid–base chemistry (pH), not the drug molecule — chair-side 8.4% sodium bicarbonate buffering reliably accelerates onset and reduces injection pain, and in inflamed pulpitis tissue substantially raises IANB success from ~37% to ~84% (Karunakar 2024 RCT), while in healthy extraction tissue it speeds onset but does not change peak success or extraction VAS (Kalra 2024; Hamad 2025).
+Synthesis of 12 papers on local anesthetic formulation and technique: the dominant clinical lever is acid–base chemistry (pH), not the drug molecule — chair-side 8.4% sodium bicarbonate buffering reliably accelerates onset and reduces injection pain, and in inflamed pulpitis tissue substantially raises IANB success from ~37% to ~84% (Karunakar 2024 RCT), while in healthy extraction tissue it speeds onset without a detected change in extraction VAS (Kalra 2024) or reinjection rate (Hamad 2025).
 
 Warming (~42°C) achieves onset/comfort gains nearly equivalent to buffering (Gandhi 2022 RCT, VAS 1.59 vs 1.69, p=0.183); intraosseous delivery (QuickSleeper) achieves 100% success vs buccal infiltration 70.8% for mandibular molars but has shorter duration (Park 2024); articaine vs lidocaine safety is equivalent in pediatric patients (adverse-event RR 1.08, Li 2023 SR+MA); standard for pregnancy is 2% lidocaine + 1:200,000 epinephrine (Zhou 2023); true amide allergy is rare and managed with diphenhydramine (Bina 2018).
 
@@ -54,7 +54,7 @@ Clinical takeaway: healthy tissue → standard solution is adequate (buffering o
 
 12편 종합(완충 RCT 4, SR+MA 2, 약리 리뷰 1, 후향 술기비교 1, 특수집단 리뷰 2, 알러지 증례 1, needle-free 코호트 1): 핵심 임상 레버는 약물 분자가 아닌 산-염기 화학(pH) — 체어사이드 중탄산나트륨(8.4%) 완충이 발현 속도를 일관되게 단축하고, 증상성 비가역성 치수염(SIP)에서 IANB 성공률 ~37% → ~84%로 향상(Karunakar 2024).
 
-건강한 발치 조직에서는 발현만 빨라질 뿐 최대 성공률·VAS 불변(Kalra 2024, Hamad 2025); 가온(~42°C)은 완충과 거의 동등(간디 2022, VAS 1.59 vs 1.69); 골내마취(intraosseous)는 협측 침윤 대비 성공률 100% vs 70.8%(Park 2024); 소아 아티카인 vs 리도카인 안전성 동등(RR 1.08, Li 2023 SR+MA); 임신 표준 = 2% 리도카인 + 1:200,000 에피네프린(Zhou 2023).
+건강한 발치 조직에서는 발현은 빨라지나 발치 VAS(Kalra 2024)·재주사율(Hamad 2025)은 유의차 없음; 가온(~42°C)은 완충과 거의 동등(간디 2022, VAS 1.59 vs 1.69); 골내마취(intraosseous)는 협측 침윤 대비 성공률 100% vs 70.8%(Park 2024); 소아 아티카인 vs 리도카인 안전성 동등(RR 1.08, Li 2023 SR+MA); 임신 표준 = 2% 리도카인 + 1:200,000 에피네프린(Zhou 2023).
 
 임상 결론: 건강 조직 → 통상 용액 충분(완충은 발현·편안함 원할 때 선택); hot tooth(하악 불가역치수염) → 완충 1차; 완충 불가 → 가온 대체; 임신 → 1:200,000 에피네프린, 선택적 술식 14~20주 선호.
 
@@ -66,8 +66,8 @@ The dominant clinical lever in this batch is **acid–base chemistry, not the dr
 
 Reading the 12 papers together gives a clean clinical hierarchy:
 
-1. **Buffering's biggest payoff is in symptomatic irreversible pulpitis (SIP), not routine extraction.** [확인] In SIP mandibular molar IANB, buffered lidocaine roughly *doubles* anesthetic success vs conventional (Karunakar 2024: 84% vs 37%). In healthy extraction tissue, buffering speeds onset but the conventional solution already reaches adequate success, so extraction VAS is unchanged (Kalra 2024: χ²=4.107, p=0.250).
-2. **Buffering reliably cuts onset time and injection pain everywhere.** [확인] Across Kalra 2024, Karunakar 2024, Hamad 2025, Gandhi 2022 the onset and injection-pain advantages are statistically robust regardless of indication.
+1. **Buffering's biggest payoff is in symptomatic irreversible pulpitis (SIP), not routine extraction.** [확인] In SIP mandibular molar IANB, buffered lidocaine roughly *doubles* anesthetic success vs conventional (Karunakar 2024: 84% vs 37%). In healthy extraction tissue, buffering speeds onset but extraction VAS did not differ between groups (Kalra 2024: χ²=4.107, p=0.250; success rate not compared).
+2. **Buffering reliably cuts onset time and injection pain everywhere.** [확인] Karunakar 2024, Hamad 2025 and Gandhi 2022 show both onset and injection-pain advantages; Kalra 2024 supports onset only (some pairwise contrasts significant; injection pain not measured).
 3. **Warming (~42 °C) is roughly equivalent to buffering for onset/comfort; precooling is a weaker third option.** [확인] Gandhi 2022 found preheated ≈ buffered (post-op VAS 1.59 vs 1.69, p=0.183), preheated lowest injection pain. Karunakar 2024 ranked buffered > precooled > conventional.
 4. **Agent swap (articaine) and route change (intraosseous) are parallel levers when infiltration/IANB underperforms.** [확인] Park 2024 shows lidocaine intraosseous reaches 100% no-supplemental success vs 70.8% for articaine buccal infiltration in deep-caries mandibular molars.
 5. **Safety is not the differentiator between articaine and lidocaine in routine pediatric use.** [확인] Li 2023 SR+MA: adverse-event risk equivalent (RR 1.08, 0.54–2.15) — but the equivalence is *conditioned on articaine being used for infiltration*, not block.
@@ -94,7 +94,7 @@ Reading the 12 papers together gives a clean clinical hierarchy:
 | [[local-anesthesia/hamad-2025-buffered-lidocaine-infiltration-extraction-rct]] | DB-RCT, n=100 (50/grp) | Maxillary post. extraction, infiltration | 2.3 vs 4.7 min | VAS 2.8 vs 4.2 | Duration 45.8 vs 36.4 min; reinjection 4% vs 8% (NS) | <0.01 (onset/pain/duration); 0.678 (reinjection) |
 | [[local-anesthesia/kalra-2024-buffered-lidocaine-articaine-extraction-rct]] | RCT, 4-arm, n=28 (7/grp) | Mandibular extraction, IANB | Buffered articaine fastest (obj. 84 s vs 181 s) | Buffered faster onset of numbness | **Extraction VAS NOT different** | <0.001 (onset); 0.250 (VAS) |
 
-[미검증] The Kalra row is the instructive contrast: same buffering chemistry, but because the tissue is healthy and extraction success is already high, the VAS endpoint washes out. Onset is the endpoint that always moves; success only moves when baseline success is poor (pulpitis).
+[미검증] The Kalra row is the instructive contrast: same buffering chemistry, but the extraction VAS endpoint did not differ (success was not compared). Onset is the endpoint that always moves; success only moves when baseline success is poor (pulpitis).
 
 ## 3. Adjacent levers when block/infiltration underperforms
 
