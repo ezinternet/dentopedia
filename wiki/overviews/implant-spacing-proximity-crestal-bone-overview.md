@@ -21,7 +21,7 @@ relations:
 > - **단, n=1**: Morales Schwarz는 단일 케이스(흡연자) + 동물실험 2편 — 가이드라인 변경 근거로는 불충분. **증거의 무게는 여전히 ≥3 mm** 권고를 지지.
 > - **임플란트-자연치 측 (Joshi 2025 SR+MA)**: 11편·1,727명·임플란트 2,000개+. <1.5 mm 근접 시 **인접치 치수/치근단 병변 20–25%** (접촉 케이스), 치간 골소실 최대 4%. 그러나 **임플란트 생존율은 >95%로 일관**.
 > - **위험의 비대칭성**: 임플란트-자연치 근접은 임플란트가 아니라 **옆 치아를 위협**한다 — 임플란트는 살아남지만 인접치 치수가 죽거나 우식이 생긴다.
-> - **임플란트 유형 변수 (Ng 2018)**: <1 mm 근접의 해악은 **골수준 임플란트 (bone-level, BL)** 에서만 유의 (BOP↑, 치간 골소실↑); **조직수준 임플란트 (tissue-level, TL)** 는 근접 영향 없음 — IAJ(임플란트-지대주 연결부) 미세간극이 골 가까이 있느냐가 관건.
+> - **임플란트 유형 변수 (Ng 2018)**: <1 mm 근접의 해악은 **골수준 임플란트 (bone-level, BL)** 에서만 유의 (BOP↑, 치간 골소실↑); **조직수준 임플란트 (tissue-level, TL)** 는 유의한 근접 영향 없음 — IAJ(임플란트-지대주 연결부) 미세간극 위치가 이유일 수 있음 [추론].
 > - **임상 임계값**: 임플란트-임플란트 ≥3 mm (현대 디자인이면 2 mm까지 방어 가능), 임플란트-치근 표면 ≥1.5 mm. 중심-치근 거리로 환산 시 ≥1.5 mm + 임플란트 반경.
 > - **임상 takeaway**: 간격이 부족하면 (1) 임플란트 디자인을 BL→TL 또는 플랫폼스위칭+내부원추형으로 전환하고, (2) 더 좁은 직경 임플란트를 선택하며, (3) 임플란트-자연치 근접 시 인접치 치수 생활력을 사전·사후 모니터링한다.
 
@@ -31,7 +31,7 @@ Synthesis of 4 papers: interproximal crestal bone loss is dominated by horizonta
 
 Implant-to-adjacent-tooth risk is asymmetric: implant survival stays >95% regardless of proximity, but the neighbor tooth suffers — pulpal/periapical pathology in 20–25% of contact cases and interproximal bone loss up to 4% when implant-surface-to-root distance is <1.5 mm (Joshi 2025 SR+MA, 11 studies, 1,727 patients).
 
-The proximity penalty falls mainly on bone-level (BL) implants where the microgap sits near the bone crest; tissue-level (TL) implants show no significant proximity effect at <1 mm distance (Ng 2018, n=98), making implant-type selection a key lever when spatial constraints cannot be avoided.
+The proximity penalty was significant only for bone-level (BL) implants, possibly because the microgap sits near the bone crest [inference]; tissue-level (TL) implants show no significant proximity effect at <1 mm distance (Ng 2018, n=98), making implant-type selection an option to consider when spatial constraints cannot be avoided.
 
 ## 세줄요약
 
@@ -39,7 +39,7 @@ The proximity penalty falls mainly on bone-level (BL) implants where the microga
 
 임플란트-인접치 위험은 비대칭: 임플란트 생존율 >95% 불변이나, 접촉 케이스서 **인접치** 치수/치근단 병변 20–25%·치간 골소실 최대 4% — 임플란트-치근 표면 거리 <1.5 mm 시(Joshi 2025 SR+MA, 11편, 1,727명).
 
-근접 불이익은 골수준(Bone-Level, BL) 임플란트에만 유의(BOP↑·치간 골소실↑); 조직수준(Tissue-Level, TL) 임플란트는 <1 mm에서도 근접 영향 없음(Ng 2018, n=98) — 공간 제약 시 TL 전환이 핵심 대응수단.
+근접 불이익은 골수준(Bone-Level, BL) 임플란트에만 유의(BOP↑·치간 골소실↑); 조직수준(Tissue-Level, TL) 임플란트는 <1 mm에서도 유의한 근접 영향 없음(Ng 2018, n=98) — 공간 제약 시 TL 전환을 고려할 수 있음.
 
 ## Summary
 
@@ -47,7 +47,7 @@ The proximity penalty falls mainly on bone-level (BL) implants where the microga
 
 **Implant-to-implant side.** Tarnow et al. (2000) first quantified the lateral component: ~1.34 mm (mesial) and ~1.40 mm (distal) of horizontal bone loss per implant. With each implant losing ~1.4 mm laterally, two implants must sit ≥2.8 mm apart to keep the zones from overlapping — hence the clinical **≥3 mm inter-implant distance (IID) rule**. Their data show interimplant crestal bone loss of 1.04 mm at IID ≤3 mm versus 0.45 mm at IID >3 mm (~2.3× difference), and because papilla height tracks bone crest height, IID <3 mm predicts papilla loss. **Caveat:** Tarnow's implants were external-hex, non-platform-switched, bone-level fixtures — a pre-modern design. Morales Schwarz et al. (2025) report a single case where two modern implants (internal conical 24° connection, 0.25 mm platform-switching, etched-to-collar surface, ~1.5 mm subcrestal placement, concave abutments) placed at a CBCT-confirmed **1.02 mm IID** maintained bone 1.40 mm coronal to the implant-abutment connection at 10 years, with a recovered papilla. Two supporting animal studies (rabbit, dog) found 1 mm IID equal or superior to wider distances. But this is n=1 in a smoker with imperfect hygiene; the authors themselves state the ≥3 mm guideline cannot be revised on one case. The honest reading: modern connection/platform design *can* defend narrow gaps, but the **weight of evidence still favors ≥3 mm**, with ~2 mm a reasonable modern floor when design factors are optimized and space is constrained.
 
-**Implant-to-tooth side.** Joshi et al. (2025), a PRISMA SR+MA of 11 studies (1,727 patients, >2,000 implants), establishes the analogous tooth-side margin. The defining finding is an **asymmetry of risk**: implant survival stays consistently >95%, but the *adjacent tooth* is what suffers — pulpal/periapical pathology in 20–25% of contact cases (e.g., Kucukkurt 2020: 20.5% RCT, 2.3% extraction, yet 96.4% implant survival) and marginal bone loss/peri-implantitis in up to 4% of closely placed implants (pooled effect size 0.11, 95% CI 0.03–0.22, I²=95%). The recommended safety margin is **≥1.5 mm implant-surface-to-root-surface**. Ng et al. (2018), a key included study (98 patients, 195 implants, 37.8 months), adds the critical implant-type modifier: horizontal distance <1 mm increased BOP and interproximal bone loss **only for bone-level (BL) implants** — tissue-level (TL) implants showed no significant proximity effect. The mechanism mirrors the implant-implant case: in BL implants the IAJ microgap sits at the bone crest, so proximity compounds inflammation; in TL implants the polished collar holds the microgap away from bone, neutralizing the proximity penalty.
+**Implant-to-tooth side.** Joshi et al. (2025), a PRISMA SR+MA of 11 studies (1,727 patients, >2,000 implants), establishes the analogous tooth-side margin. The defining finding is an **asymmetry of risk**: implant survival stays consistently >95%, but the *adjacent tooth* is what suffers — pulpal/periapical pathology in 20–25% of contact cases (e.g., Kucukkurt 2020: 20.5% RCT, 2.3% extraction, yet 96.4% implant survival) and marginal bone loss/peri-implantitis in up to 4% of closely placed implants (pooled effect size 0.11, 95% CI 0.03–0.22, I²=95%). The recommended safety margin is **≥1.5 mm implant-surface-to-root-surface**. Ng et al. (2018), a key included study (98 patients, 195 implants, 37.8 months), adds the critical implant-type modifier: horizontal distance <1 mm increased BOP and interproximal bone loss **only for bone-level (BL) implants** — tissue-level (TL) implants showed no significant proximity effect. A likely mechanism [inference; not in the Ng 2018 abstract] mirrors the implant-implant case: in BL implants the IAJ microgap sits at the bone crest, so proximity compounds inflammation; in TL implants the polished collar holds the microgap away from bone.
 
 ### Spacing thresholds
 
@@ -66,7 +66,7 @@ The proximity penalty falls mainly on bone-level (BL) implants where the microga
 | Two adjacent implants, ample M–D space | Space ≥ 2× Ø + 6 mm | Place at **≥3 mm IID** (Tarnow); standard, safest for papilla |
 | Two adjacent implants, restricted M–D space | Cannot achieve 3 mm | Select narrow-diameter implants + modern connection (internal conical + platform-switching + concave abutment + subcrestal). Down to ~2 mm IID is evidence-supported; 1 mm only as a documented exception (Morales Schwarz), not a default |
 | Implant beside a natural tooth | Need ≥1.5 mm to root surface | Plan implant center ≥ (1.5 mm + radius) from root; verify on CBCT; angulate away from convergent roots |
-| Implant beside a tooth, BL fixture chosen | <1.5 mm unavoidable | Prefer switching to a **TL implant** (Ng 2018: proximity penalty neutralized) or accept higher peri-implant inflammation risk |
+| Implant beside a tooth, BL fixture chosen | <1.5 mm unavoidable | Prefer switching to a **TL implant** (Ng 2018: no significant proximity effect) or accept higher peri-implant inflammation risk |
 | Any close implant-tooth case | Adjacent tooth at risk, not the implant | **Test and document pulp vitality pre-op and at follow-up**; warn patient of 20–25% pulpal-complication risk in true contact cases (Joshi) |
 | Esthetic zone, papilla critical | Bone crest height = papilla height | Maximize IID toward 3 mm; bone crest preservation is the lever for papilla, per Tarnow's bone–papilla coupling |
 
