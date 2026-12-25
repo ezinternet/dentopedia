@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA of 7 RCTs (205 patients, 279 implants) finding that adding collagen to bone-grafting material in the immediate-implant jumping gap significantly improves buccal bone thickness (MD −0.43 mm, 95% CI −0.72 to −0.41) and esthetic score (MD −1.23, 95% CI −1.90 to −0.55), with no difference in implant failure or soft-tissue thickness.
+SR+MA of 7 RCTs (205 patients, 279 implants) isolating the effect of adding collagen to bone-grafting material in the jumping gap of immediate implant placement, using Cochrane ROB 2.0.
 
-(incomplete)
+In the results section, adding collagen to the graft did not significantly change buccal plate width versus graft alone (2 trials, MD 0.11); the buccal-plate (MD 0.27) and esthetic-score (MD 1.23) benefits come from the comparison with no grafting material, and implant failure did not differ.
 
-(incomplete)
+The abstract and conclusion credit collagen with a buccal-thickness (MD 0.43) and esthetic advantage that the paper's own collagen-versus-graft results do not show [inference]; two of seven RCTs had high risk of bias.
 
 ## 세줄요약
 
-7개 RCT(205명·279 임플란트) SR+MA — 즉시식립 jumping gap에 골이식재 + 콜라겐을 병용하면 협측 골두께(MD −0.43 mm)와 심미 점수(MD −1.23)가 유의하게 좋아지고, 임플란트 실패율·연조직 두께에는 차이가 없었다.
+즉시식립 Jumping Gap에 골이식재 단독 대비 골이식재 + 콜라겐 병용 효과를 분석한 RCT 한정 SR+MA(7편, 205명·279 임플란트, Cochrane ROB 2.0 평가).
 
-(incomplete)
+결과 절에서는 콜라겐을 더해도 골이식 단독 대비 협측 골판 폭에 유의차가 없었음(2편, MD 0.11); 협측 골판(MD 0.27)·심미 점수(MD 1.23)의 이득은 이식재를 넣지 않은 경우와의 비교에서 나온 것이며, 임플란트 실패는 차이 없음.
 
-(incomplete)
+초록·결론은 콜라겐의 협측 골두께(MD 0.43)·심미 이득을 말하지만 콜라겐 대 골이식 단독 비교 결과는 이를 보여주지 않음 [추론]; 7편 중 2편은 비뚤림 위험이 높음.
 
 ## 1. Document Information
 
@@ -55,14 +55,14 @@ SR+MA of 7 RCTs (205 patients, 279 implants) finding that adding collagen to bon
 - Included: 7 RCTs, 205 patients, 279 implants (from 580 screened).
 - Implant failure: no significant difference (95% CI 0.17 to 11.84).
 - Soft-tissue thickness: no significant difference.
-- Collagen + bone graft vs comparators → **buccal bone thickness MD −0.43 mm (95% CI −0.72 to −0.41)** favoring collagen.
-- **Esthetic outcome MD −1.23 (95% CI −1.90 to −0.55)** favoring collagen.
+- Grafting (comparison 1, headed "collagen-mixed graft vs no grafting") → buccal plate change MD 0.27 and esthetic score MD 1.23 favoring grafting.
+- Collagen + graft vs graft alone → buccal plate width no significant difference (2 trials, MD 0.11); survival 100% in both. The abstract's collagen advantage (MD 0.43) is not supported by this comparison [inference].
 
 ## 5. Limitations and Future Work
 
 - Small evidence base (7 RCTs, low patient numbers); 2 of 7 at high ROB.
 - Heterogeneity in collagen products and grafting materials.
-- Sign conventions of pooled MDs are confusingly reported in the abstract; direction interpreted as favoring collagen for buccal bone/esthetics.
+- The abstract and results section conflict: the abstract credits collagen with a buccal-thickness and esthetic advantage, while the direct collagen-versus-graft comparison in the results shows no significant buccal-width difference [inference].
 
 ## 6. Related Work
 
