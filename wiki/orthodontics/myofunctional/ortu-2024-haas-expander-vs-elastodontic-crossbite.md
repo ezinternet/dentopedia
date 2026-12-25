@@ -22,19 +22,19 @@ relations:
 
 ## Three-line Summary
 
-Single-centre prospective comparative study (n=64, ages 7–8; 32 Eptamed Equilibrator elastodontic vs 32 Haas rapid palatal expander) in Class I crossbite patients, measuring transverse arch widths (IMW, ICW) by iTero scan at 12 months — the first head-to-head of an elastodontic device against a rigid orthopaedic expander.
+Single-centre prospective comparative study (n=64, ages 7–8; 32 Eptamed Equilibrator elastodontic vs 32 Haas rapid palatal expander) in Class I crossbite patients, measuring transverse arch widths (IMW, ICW) by iTero scan at 12 months ; the paper calls itself observational yet also describes randomisation.
 
-No statistically significant between-device difference in intermolar (IMW) or intercanine (ICW) width gain at 12 months — the two devices were equally effective; IMW increased more than ICW in both groups.
+No statistically significant between-device difference in intermolar (IMW) or intercanine (ICW) width gain at 12 months — no difference was detected; IMW increased more than ICW in both groups.
 
-The elastodontic device is a comfort- and compliance-favourable alternative to a rigid Haas expander for mild maxillary transverse constriction in growing children, but the Haas remains preferred when true skeletal expansion is required.
+The elastodontic device is a comfort- and compliance-favourable alternative to a rigid Haas expander for mild maxillary transverse constriction in growing children; skeletal versus dental expansion was not separated [inference].
 
 ## 세줄요약
 
-단일기관 전향적 비교연구(n=64, 7~8세; Eptamed Equilibrator 탄성교정장치 32명 vs Haas 급속구개확장장치 32명) — Class I 반대교합 환자에서 12개월 후 iTero 스캔으로 대구치간(IMW)·견치간(ICW) 폭경 측정. 경직형 정형장치 대비 탄성교정장치 최초 직접 비교.
+단일기관 전향적 비교연구(n=64, 7~8세; Eptamed Equilibrator 탄성교정장치 32명 vs Haas 급속구개확장장치 32명) — Class I 반대교합 환자에서 12개월 후 iTero 스캔으로 대구치간(IMW)·견치간(ICW) 폭경 측정. 논문은 관찰 연구라 하면서 무작위 배정도 기술해 설계가 불명확.
 
-12개월째 IMW·ICW 증가량에서 두 장치 간 통계적 유의차 없음 — 효과 동등; 양 군 모두 IMW가 ICW보다 더 증가.
+12개월째 IMW·ICW 증가량에서 두 장치 간 통계적 유의차 없음(동등성 검정은 아님); 양 군 모두 IMW가 ICW보다 더 증가.
 
-탄성교정장치는 성장기 경도 상악 횡경 부족에서 Haas 대비 편안함·순응도 면에서 유리한 대안이나, 진성 골격 확장이 필요한 경우에는 Haas 선택.
+탄성교정장치는 성장기 경도 상악 횡경 부족에서 Haas 대비 편안함·순응도 면에서 유리한 대안이나, 골격성 확장과 치성 확장은 구분해 평가하지 않음 [추론].
 
 ## Summary
 
@@ -44,7 +44,7 @@ Clinically: in **mild maxillary transverse constriction** in growing children, a
 
 ## Key Contributions
 
-- First direct head-to-head of an **elastodontic device vs a rigid orthopaedic palatal expander** (Haas) for transverse deficiency in growing patients — a gap the authors explicitly flag.
+- Direct head-to-head of an **elastodontic device vs a rigid orthopaedic palatal expander** (Haas) for transverse deficiency in growing patients — a gap the authors explicitly flag.
 - Establishes **equivalence** on dentoalveolar transverse outcomes (IMW, ICW) at 12 months.
 - Frames elastodontic appliances as a comfort/compliance-favourable, hardware-free option for mild constriction, contrasting **functional (neuromyofascial) expansion** against **skeletal sutural distraction**.
 
@@ -60,7 +60,7 @@ Clinically: in **mild maxillary transverse constriction** in growing children, a
 
 ## Results
 
-- **No statistically significant difference** between Haas and Eptamed groups for IMW or ICW at T0 or T1 — devices equally effective.
+- **No statistically significant difference** between Haas and Eptamed groups for IMW or ICW at T0 or T1 — no difference detected.
 - Baseline groups comparable: sex p = 1, age p = 0.143; IMW and ICW means/SD not different between groups at T0 or T1.
 - After Wilcoxon control for sex and physiological growth, between-group differences depended only on device type.
 - **Intermolar width (IMW) increased more than intercanine width (ICW)** in both groups, attributed to posterior band/anchorage-driven enlargement (concordant with Boysen et al., Petren et al.; opposite to Bjerklin et al.).
