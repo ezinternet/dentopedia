@@ -21,7 +21,7 @@ relations:
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
-> - 핵심 명제: 치아 흑색착색 (Black Stain, BS) — 치경부 1/3에 생기는 외인성 검은 선·점 — 은 병이 아니라 **저(低)우식성 생물막 + 보호적 타액 화학**을 시사하는 양성 현상으로, 우식과 **대체로 역상관**을 보인다. 32편 종합(2026-12-23 방선균·치료 근거 14편, 2026-12-24 착색 성분·역학·치료 12편 추가; 추가분 중 12편은 초록만 확보).
+> - 핵심 명제: 치아 흑색착색 (Black Stain, BS) — 치경부 1/3에 생기는 외인성 검은 선·점 — 은 병이 아니라 **저(低)우식성 생물막 + 보호적 타액 화학**을 시사하는 양성 현상으로, 우식과 **대체로 역상관**을 보인다. 32편 종합(2026-12-23 방선균·치료 근거 14편, 2026-12-24 착색 성분·역학·치료 12편 추가; 추가분 중 11편은 초록만 확보).
 > - **유병률**: 2.4–20% (Żyła 2.4–18%, Al-Shareef 2.4–20%); 대규모 역학에서 취학전 아동 조기흑색착색(Early Black Stain, EBS) 12.10% (Zheng 2023, 282/2,331명); 소아 통합 유병률 9.4% (95% CI 6.6–12.2%, Borrell-Garcia 2025, 5편). 브라질 출생코호트 5세 3.5%(França-Pinto 2012), 5·9·12세 조사 4.7%(Feng 2025). 전 연령 발생.
 > - **착색 기전 — 미확정**: 세균의 황화수소 (H₂S)와 철이 만나 불용성 황화철 (Ferric Sulfide)이 된다는 설이 가장 널리 인용되지만(Żyła 2015), 직접 증거가 엇갈림. Parnas 2013은 흑연 큐렛 시료에서 금속 이온을 찾지 못해 과거의 철 검출을 **금속 기구 오염**으로 해석; Zhang 2017은 티타늄 큐렛 + 질량분석 (ICP-MS)으로 착색의 철이 치태보다 높다고 보고; Ortiz-López 2018에서는 치태 철에 차이가 없음(p = 0.153). 철이 '있다'와 철이 '검은색의 원인이다'는 별개이며 후자는 증명되지 않음.
 > - **우식 역상관 (정량)**: SR+MA에서 BS 아동의 우식 교차비 (Odds Ratio, OR) **0.67** (95% CI 0.54–0.82), 우식치아 평균차 −0.98개·우식면 −2.34면 (Mousa 2022, 14편); 후속 SR+MA도 같은 방향 OR 0.53 (95% CI 0.36–0.78, 5편 통합, 비뚤림 위험 큼; Borrell-Garcia 2025). 성인 영구치에서도 무우식 치아 유의하게 많음 (Çelik 2021, p=0.007), 취학전 dmft 유의 낮음 (Zheng, p<0.01). de Rezende 2019는 유치 평균차 −0.78, 영구치 −0.50(이질성 I² 86%). 세 메타분석은 원 연구가 겹쳐 독립된 확인이 아님.
@@ -34,12 +34,13 @@ relations:
 > - **음용수**: 수돗물·역삼투수 음용이 착색과 연관(스페인 OR 13.1, 95% CI 2.9–58.4, Ortiz-López 2018; 브라질 수돗물 4.4% 대 생수 0.8%, França-Pinto 2012). 추정이 매우 부정확하고 생수로 바꾸면 줄어든다는 시험은 없음. 철분제·흡연·카페인은 무관(Ortiz-López 2018).
 > - **장(腸) 축**: EBS+ 무우식 아동에서 장내 Lactobacillus가 우식군보다 많음 (Zheng 2023, 군당 약 10명) → 전신·숙주 성분은 가설 수준.
 > - **치료**: 1차 = 반복 전문가 초음파 스케일링(재발 흔함). 보조요법은 근거 부족(임상시험 8편 SR, GRADE 낮음~매우 낮음, Boukhancha 2026): *S. salivarius* M18은 3개월 재발 RR 0.43이나 6개월 RR 0.60(유의하지 않음) — 이 수치는 위약 없는 단일 시험(Bardellini 2020, 재발 6/28 대 13/26명)에서 나온 것; 효소 치약은 불소 치약과 차이 없음(Carelli 2024, 예비시험 16명); 광역동치료 (Photodynamic Therapy, PDT)는 재발 지연 없음. 프로바이오틱스에 *A. naeslundii*는 *A. actinomycetemcomitans*보다 덜 반응(Gobbi 2020, Wahba 2025). 과도한 기계적 제거는 법랑질 마모 위험 → 보존적 접근.
+> - **치료 분류 제안 (Zerman 2024, 전문가 제안·미검증)**: A 협측면 착색 / B 설측+협측 / C 우식 동반(치과위생사+소아치과의 협진) / D 재발. D에는 8단계 절차 — 설문, 치열·혀 사진, 전문가 세정(어리거나 협조가 어려우면 에어폴리싱·큐렛), 보호자 손기술 확인과 혀 닦기 1일 1회, 철·단순당 제한, 무색 비결정형 인산칼슘 무스 주 1회, 15일 식이일기, 15일 뒤 재검.
 > - **임상 takeaway**: BS는 **제거 대상 병변이 아니라 낮은 우식위험을 시사하는 소견**(개별 환자의 보증은 아님). 보호자에게 안심시키고, 심미 목적의 스케일링 외 공격적 처치는 피하며, BS 아동이라도 식이·불소 예방의 끈은 놓지 말 것(역상관 ≠ 면역).
 > - **확신도**: 역상관은 방향이 대체로 일치하나 전부 단면·환자-대조군 근거라 중등도; 착색 기전은 **상충**(철의 존재는 가능성 높음, 철이 색소라는 것은 미증명); 미생물 정체(축 3)·인과 방향은 미결(이질성·NGS vs 배양 불일치).
 
 ## Three-line Summary
 
-Synthesis of 32 papers (26 added 2026-12-23 and 2026-12-24, 12 of those abstract-only) on dental black stain (BS), an extrinsic cervical pigmentation that is mostly inversely associated with caries, with prevalence 2.4–20%; the popular ferric sulfide explanation is contested, because one study found no metal once metal curettes were avoided (Parnas 2013) and another confirmed iron with titanium curettes (Zhang 2017).
+Synthesis of 32 papers (26 added 2026-12-23 and 2026-12-24, 11 of those abstract-only) on dental black stain (BS), an extrinsic cervical pigmentation that is mostly inversely associated with caries, with prevalence 2.4–20%; the popular ferric sulfide explanation is contested, because one study found no metal once metal curettes were avoided (Parnas 2013) and another confirmed iron with titanium curettes (Zhang 2017).
 
 Pooled OR for caries is 0.67 (95% CI 0.54–0.82; Mousa 2022 SR+MA, 14 studies); a second SR+MA gives OR 0.53 (Borrell-Garcia 2025) and a third gives mean differences of −0.78 in primary and −0.50 in permanent teeth (de Rezende 2019), all from overlapping observational studies; Actinomyces is raised in stained plaque in several culture, PCR and 16S studies but not in others, and *A. naeslundii* itself points both ways (higher in stain in Heinrich-Weltzien 2014 and Chen 2019, higher in controls in Zhang 2022 and Carelli 2024); a gut-microbiome Lactobacillus signature has been identified in EBS+ caries-free preschoolers.
 
@@ -122,7 +123,34 @@ The central unresolved question is **direction of causation**. Two models compet
 
 ### Treatment and clinical stance
 
-First-line treatment is **repeated professional ultrasonic scaling**; recurrence is common. A systematic review of eight clinical trials found low to very low certainty for every adjunct (Boukhancha 2026). *S. salivarius* M18 lowered recurrence at 3 months (RR 0.43, 95% CI 0.19 to 0.9) but not significantly at 6 months (RR 0.60, 95% CI 0.31 to 1.16), and photodynamic therapy did not delay recurrence (5.2 vs 5.3 months). The M18 figures come from one trial, now held in full: 58 children, no placebo, recurrence in 6 of 28 vs 13 of 26 at 3 months and 9 of 28 vs 14 of 26 at 6 months (Bardellini 2020). They must not be counted twice. A toothpaste with enzymes and lactoferrin did no better than an amine fluoride toothpaste over 14 weeks in a pilot trial of 16; the stain index fell in 86% overall after professional cleaning, and the apparent advantage of electric brushes was not significant (Carelli 2024). Kumar 2025 reports finding no stain-specific management studies, but it missed the Bardellini trial. A treatment-based classification and flowchart exist (Zerman 2024); their content is not in the abstract and no validation is reported. In vitro and in nine children, *A. naeslundii* responded less to probiotics than *A. actinomycetemcomitans* did (Gobbi 2020, Wahba 2025). Virgin coconut oil, peroxide and lactoferrin are only listed in the Al-Shareef review, which advises weighing any treatment against **potential damage to the teeth**. The overarching clinical posture: BS is a benign finding that suggests *lower* caries risk, not a pathology — caregivers should be reassured, removal is esthetic (not therapeutic), and aggressive abrasion is contraindicated. Crucially, the inverse association is *not* immunity: BS children still require dietary counseling and fluoride, because the link is a correlation, not a guarantee.
+First-line treatment is **repeated professional ultrasonic scaling**; recurrence is common. A systematic review of eight clinical trials found low to very low certainty for every adjunct (Boukhancha 2026). *S. salivarius* M18 lowered recurrence at 3 months (RR 0.43, 95% CI 0.19 to 0.9) but not significantly at 6 months (RR 0.60, 95% CI 0.31 to 1.16), and photodynamic therapy did not delay recurrence (5.2 vs 5.3 months). The M18 figures come from one trial, now held in full: 58 children, no placebo, recurrence in 6 of 28 vs 13 of 26 at 3 months and 9 of 28 vs 14 of 26 at 6 months (Bardellini 2020). They must not be counted twice. A toothpaste with enzymes and lactoferrin did no better than an amine fluoride toothpaste over 14 weeks in a pilot trial of 16; the stain index fell in 86% overall after professional cleaning, and the apparent advantage of electric brushes was not significant (Carelli 2024). Kumar 2025 reports finding no stain-specific management studies, but it missed the Bardellini trial. A treatment-based classification and a recurrence protocol have been proposed (Zerman 2024, below), without validation. In vitro and in nine children, *A. naeslundii* responded less to probiotics than *A. actinomycetemcomitans* did (Gobbi 2020, Wahba 2025). Virgin coconut oil, peroxide and lactoferrin are only listed in the Al-Shareef review, which advises weighing any treatment against **potential damage to the teeth**. The overarching clinical posture: BS is a benign finding that suggests *lower* caries risk, not a pathology — caregivers should be reassured, removal is esthetic (not therapeutic), and aggressive abrasion is contraindicated. Crucially, the inverse association is *not* immunity: BS children still require dietary counseling and fluoride, because the link is a correlation, not a guarantee.
+
+### Treatment-based classification and recurrence protocol (Zerman 2024, unvalidated expert proposal)
+
+| Score | Definition | Management proposed |
+|---|---|---|
+| A | pigmented lines or spots on the buccal surface | curettes, polishing paste, caregiver education (from one case, Fig. 1) |
+| B | on both lingual and buccal surfaces | thorough professional removal; caregivers to use floss |
+| C | with concomitant caries | dental hygienist and paediatric dentist; treat caries as well |
+| D | recurrent | 8-point protocol |
+
+For stain without caries the paper asks for a comprehensive hygiene approach managed by a paediatric dentist, whatever the extent. Where lingual-only stain belongs is not stated. [inference]
+
+```
+Score D (recurrent stain)
+ 1. diet and hygiene questionnaire (caregiver)
+ 2. photos of arches and tongue, before and after
+ 3. professional cleaning
+      cooperative child ............ ultrasonic, pumice paste, cups, disks
+      very young / less cooperative  air polishing, curettes, rubber polishing
+ 4. home hygiene instruction; check caregiver skill; tongue brushing once a day
+ 5. limit iron-rich and sugary food and drink; brush afterwards
+ 6. uncoloured amorphous calcium phosphate mousse, once a week at home
+ 7. 15-day food diary
+ 8. re-examine after 15 days: recurrence, plaque, tongue coating, diary, photos
+```
+
+The author argues a 3-month recall is too long for these children and regards probiotics or lactoferrin as usually unnecessary; neither view is backed by comparative data in the paper. Its account of the M18 trial (all differences significant) does not match the 6-month result reported above. [inference]
 
 ## Key Contributions
 
@@ -165,6 +193,6 @@ First-line treatment is **repeated professional ultrasonic scaling**; recurrence
 - [[caries/bardellini-2020-streptococcus-salivarius-m18-black-stains-rct]] — the M18 trial behind the Boukhancha figures
 - [[caries/carelli-2024-enzyme-fluoride-toothpaste-black-stain-pilot]] — enzyme toothpaste pilot; *A. naeslundii* lower in stain
 - [[caries/kumar-2025-chromogenic-bacterial-staining-scoping-review]] — scoping review; Shourie, Koch and Gasparetto scoring systems
-- [[caries/zerman-2024-black-stains-children-classification-flowchart]] — treatment-based classification proposal (abstract only)
+- [[caries/zerman-2024-black-stains-children-classification-flowchart]] — four-score treatment classification and an 8-point recurrence protocol (expert proposal, unvalidated)
 
 <!-- thesis-reviewed: 2026-12-24 -->
