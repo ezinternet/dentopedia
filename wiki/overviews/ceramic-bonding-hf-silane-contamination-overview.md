@@ -33,7 +33,7 @@ relations:
 
 ## Three-line Summary
 
-Nine in vitro studies establish that successful silica-based ceramic bonding depends on a chain of four decisions: HF concentration (feldspathic ceramic requires ≥3%, with 10% optimal for durability after aging; Venturini 2015, Moura 2020); dedicated prehydrolyzed silane primer (most universal adhesives contain inactive siloxane forms — only Calibra Silane contained active silanol monomers by NMR; Dimitriadi 2019) followed by a separate adhesive layer (it raised bond strength beyond silane alone; one of three silanes used alone was no better than the untreated control; Simasetha 2021).
+Nine in vitro studies establish that successful silica-based ceramic bonding depends on a chain of four decisions: HF concentration (feldspathic ceramic requires ≥3%, stable after aging, Venturini 2015; 10% gave higher bond strength than 5%, Moura 2020); dedicated prehydrolyzed silane primer (most universal adhesives contain inactive siloxane forms — only Calibra Silane contained active silanol monomers by NMR; Dimitriadi 2019) followed by a separate adhesive layer (it raised bond strength beyond silane alone; one of three silanes used alone was no better than the untreated control; Simasetha 2021).
 
 After try-in contamination (saliva + silicone paste), only Monobond Etch&Prime or 5% HF re-etch restore bond strength — water, phosphoric acid, ethanol, and Ivoclean are all insufficient (Del Bianco 2025); heated HF (70°C) selectively enhances lithium disilicate bond strength (~18 → ~29 MPa) but provides no benefit for feldspathic ceramic (Leyva del Rio 2021); separate silane is necessary even with silane-containing universal adhesives, with product-specific exceptions (FuturaBond; Sagen 2025).
 
@@ -41,7 +41,7 @@ Clinical takeaway: HF etch → dedicated silane primer → adhesive layer → pr
 
 ## 세줄요약
 
-9편 인 비트로(in vitro) 연구 종합: 실리카 기반 세라믹 접착 성공은 4가지 결정의 연쇄 — ①불산(HF) 농도 ≥3%(장석계는 10% 최적, 노화 내구성 근거; Moura 2020), ②별도 사전가수분해 실란 프라이머(대부분 유니버설 접착제는 비활성 실록산 함유, Calibra Silane만 활성 실라놀; Dimitriadi 2019 NMR), ③실란 후 접착제 레이어(실란 단독보다 더 높음; 단독 실란 3종 중 1종은 무처리와 차이 없음; Simasetha 2021).
+9편 인 비트로(in vitro) 연구 종합: 실리카 기반 세라믹 접착 성공은 4가지 결정의 연쇄 — ①불산(HF) 농도 ≥3%(장석계, 노화 후 안정; Venturini 2015 — 10%가 5%보다 결합강도 높음; Moura 2020), ②별도 사전가수분해 실란 프라이머(대부분 유니버설 접착제는 비활성 실록산 함유, Calibra Silane만 활성 실라놀; Dimitriadi 2019 NMR), ③실란 후 접착제 레이어(실란 단독보다 더 높음; 단독 실란 3종 중 1종은 무처리와 차이 없음; Simasetha 2021).
 
 트라이인(try-in) 오염(타액+실리콘 페이스트) 후 결합강도 회복은 Monobond Etch&Prime 또는 5% HF 재처리만 유효 — 물·인산·에탄올·Ivoclean은 모두 불충분(Del Bianco 2025); 가열 HF(70°C)는 리튬 디실리케이트만 선택적 강화(~18→~29 MPa; Leyva del Rio 2021); 유니버설 접착제에서도 별도 실란 단계 필요(제품 예외 있음; Sagen 2025).
 
@@ -95,7 +95,7 @@ The foundation of silica-based ceramic bonding is adequate HF etching. Three stu
 
 - **Feldspathic ceramic**: Use ≥3% HF; 10% preferred when available. Etching time (60–120 s) does not significantly affect outcome. Heating HF provides no benefit.
 - **Lithium disilicate**: Standard room-temperature HF etching achieves 17–20 MPa range; heated HF (70°C) uniquely elevates this to ~29 MPa. Ceramic-specific etching time (20 s, not 60 s) is appropriate.
-- **Phosphoric acid neutralization post-HF**: Does not impair bond strength (Moura 2020, p>0.05) — clinicians can safely use PA + NaHCO₃ for HF waste management without compromising bond quality.
+- **Phosphoric acid neutralization post-HF**: No significant main effect on bond strength (Moura 2020, p=0.487), but NaHCO₃ was used in all groups, and in the 10% HF/60 s pair the PA group was significantly lower, 8.21 vs 15.35 MPa; the study did not test waste-management safety.
 
 ### 축 2 — 실란 처리 (Silane Application)
 
@@ -188,7 +188,7 @@ All groups declined significantly after 5,000 thermal cycles, but rank order was
   - Heating HF adds no benefit for feldspathic (Leyva del Rio 2021)
 - Lithium disilicate: 9% HF, 20 seconds
   - Heated HF (70°C) significantly improves bond (~29 MPa vs ~18 MPa) if equipment available (Leyva del Rio 2021)
-- Post-HF: Rinse thoroughly. Optional: 37% phosphoric acid + NaHCO₃ neutralization for HF waste management — does NOT impair bond strength (Moura 2020)
+- Post-HF: Rinse thoroughly. 37% phosphoric acid + NaHCO₃ cleaning gave no bond-strength benefit (Moura 2020; after 10% HF for 60 s, the phosphoric acid group was significantly lower)
 
 **Step 2 — Dedicated Silane Primer**
 - Use a prehydrolyzed silane primer (e.g., Calibra Silane or equivalent with confirmed silanol monomer form)
@@ -228,7 +228,7 @@ If restoration has been tried in (saliva + try-in paste contamination):
 
 All nine studies in this overview address **silica-based ceramics** (feldspathic, lithium disilicate, PICN) where HF etching is the foundation. Zirconia (Y-TZP) is chemically inert and cannot be HF-etched; its durable bonding pathway is fundamentally different. [[prosthetic-materials/alammar-2022-zirconia-bonding-durability-clinical-outcomes-sr]] (SR, 24 clinical studies) establishes that the optimal clinical protocol for zirconia-to-tooth/implant bonding is **airborne-particle abrasion (APA) or tribochemical silica coating (TBS APA) + MDP monomer-based primer + MDP or phosphoric ester monomer-based resin cement** — and, importantly, that skipping surface pretreatment did not affect clinical outcomes for certain zirconia restoration types on most abutment surfaces, suggesting that MDP primer chemistry alone can compensate in select scenarios. This directly contrasts with the silica-ceramic axis: here, surface pretreatment (HF etching) is non-negotiable for durable bond strength, while cement type is relatively secondary — for zirconia, the primer chemistry (MDP) is the critical variable, not a surface-acid step.
 
-**Why MDP works on zirconia, and the updated evidence (2023–2025).** The mechanism is now resolved: [[resin-bonding/nagaoka-2017-mdp-zirconia-chemical-interaction-nmr]] used NMR to show 10-MDP bonds zirconia via both ionic (deprotonated P–O⁻ ↔ Zr) and hydrogen bonding, concentration-dependent down to ~1 ppb. Recent meta-analyses refine the protocol: [[resin-bonding/su-2023-mdp-resin-zirconia-bonding-durability-sr-ma]] (72-study MA) confirms MDP-zirconia bonds decline with aging (MD 5.58) and that **MDP + an additional surface treatment beats MDP alone** (MD 10.17); the network MA [[resin-bonding/li-2024-zirconia-surface-treatments-monomers-nma]] (77 studies) ranks fine-particle (25–53 µm) air abrasion + 10-MDP cement highest while gas plasma and silane-alone are ineffective. On cement class, [[resin-bonding/borouziniat-2024-self-adhesive-vs-etch-resin-cement-zirconia-sr-ma]] (SR+MA) found self-adhesive ≈ self-etch cement for zirconia (total-etch inferior). For post-try-in saliva contamination, [[resin-bonding/musharbash-2025-cleaning-agents-contaminated-zirconia]] found air-particle abrasion most effective with Ivoclean/Katana Cleaner/Zirclean as viable chemical alternatives (cf. the silica-ceramic cleaning axis above).
+**Why MDP works on zirconia, and the updated evidence (2023–2025).** NMR evidence supports a chemical mechanism: [[resin-bonding/nagaoka-2017-mdp-zirconia-chemical-interaction-nmr]] used NMR to show 10-MDP bonds zirconia via both ionic (deprotonated P–O⁻ ↔ Zr) and hydrogen bonding, with bond strength concentration-dependent above ~1 ppb (aging not tested). Recent meta-analyses refine the protocol: [[resin-bonding/su-2023-mdp-resin-zirconia-bonding-durability-sr-ma]] (72-study MA) confirms MDP-zirconia bonds decline with aging (MD 5.58) and that **MDP + an additional surface treatment beats MDP alone** (MD 10.17); the network MA [[resin-bonding/li-2024-zirconia-surface-treatments-monomers-nma]] (77 studies) ranks fine-particle (25–53 µm) air abrasion + 10-MDP cement highest while gas plasma and silane-alone are ineffective. On cement class, [[resin-bonding/borouziniat-2024-self-adhesive-vs-etch-resin-cement-zirconia-sr-ma]] (SR+MA) found self-adhesive ≈ self-etch cement for zirconia (total-etch inferior). For post-try-in saliva contamination, [[resin-bonding/musharbash-2025-cleaning-agents-contaminated-zirconia]] found air-particle abrasion most effective with Ivoclean/Katana Cleaner/Zirclean as viable chemical alternatives (cf. the silica-ceramic cleaning axis above).
 
 ---
 
