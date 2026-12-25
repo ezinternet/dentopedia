@@ -61,7 +61,7 @@ Synthesis of 28 papers establishing that odontogenic maxillary sinusitis (OMS) i
 
 Antibiotics alone fail for treatable odontogenic lesions; 90–100% resolution requires concurrent dental source removal (RCT/extraction/periodontal treatment/foreign-body removal) ± FESS — FESS independently achieves 96.5% success but is adjunctive, not a substitute for source control; one-stage dental+ESS achieves ~97% success with recurrence <1–6%. Sinus lavage/irrigation (via extraction socket, lateral or canine-fossa window, inferior-meatal catheter, or implant port) is reported only as a drainage route on top of source control; the sole controlled study (Gang 2021, weakly reported RCT, n=40) shows less early morbidity than Caldwell-Luc after cyst enucleation, and no held paper compares lavage with FESS.
 
-Oroantral fistula (OAF) closure follows a size-and-timing decision tree: <3 mm self-healing → <5 mm primary closure → ≥5 mm flap → >10 mm palatal rotation flap; buccal fat pad (BFP) is superior for medium-large defects (NMA OR 15 vs buccal advancement/palatal flap, Oliva 2024); acute primary closure achieves ~95% vs chronic secondary closure ~67% (Lazow 1999) — timing is the dominant outcome driver.
+Oroantral fistula (OAF) closure follows a size-and-timing decision tree: <3 mm self-healing → <5 mm primary closure → ≥5 mm flap → >10 mm palatal rotation flap; buccal fat pad (BFP) was superior overall (NMA OR 15 vs buccal advancement/palatal flap, not stratified by defect size; Oliva 2024); acute primary closure achieves ~95% vs chronic secondary closure ~67% (Lazow 1999) — timing is the dominant outcome driver.
 
 ## 세줄요약
 
@@ -69,7 +69,7 @@ Oroantral fistula (OAF) closure follows a size-and-timing decision tree: <3 mm s
 
 항생제 단독 실패; 치과적 감염원 제거(근관치료·발치·치주처치·이물 제거) 병행 시에만 90–100% 해소 — FESS(내시경 부비동수술)는 단독 96.5% 성공이나 어디까지나 보조 수단이며, 치과+ESS 동시 진행은 성공률 ~97%(재발률 <1–6%). 상악동 세척(Sinus Irrigation/Lavage — 발치와·측방/견치와 창·하비도 카테터·임플란트 포트)은 감염원 제거 위에 얹는 배액 경로로만 보고되며, 유일한 대조 연구(Gang 2021, 보고 부실 RCT n=40)는 낭종적출 후 칼드웰-뤽(Caldwell-Luc) 대비 조기 이환↓를 보였고 세척 vs FESS 비교 논문은 없다.
 
-구강상악동루(Oroantral Fistula, OAF) 폐쇄는 크기+타이밍 결정: <3 mm 자연치유 / <5 mm 단순봉합 / ≥5 mm 피판; 중대형엔 협측지방패드(BFP) 우위(NMA OR 15, Oliva 2024); 급성 1차 폐쇄 ~95% vs 만성 지연 ~67%(Lazow 1999) — 타이밍이 결과를 좌우한다.
+구강상악동루(Oroantral Fistula, OAF) 폐쇄는 크기+타이밍 결정: <3 mm 자연치유 / <5 mm 단순봉합 / ≥5 mm 피판; 피판 중엔 협측지방패드(BFP) 우위(NMA OR 15, 결손 크기별 분석은 아님, Oliva 2024); 급성 1차 폐쇄 ~95% vs 만성 지연 ~67%(Lazow 1999) — 타이밍이 결과를 좌우한다.
 
 ## Thesis
 
@@ -137,7 +137,7 @@ Oroantral fistula (OAF) closure follows a size-and-timing decision tree: <3 mm s
         │
 4) OAF 동반 시 — 크기·타이밍 기반 폐쇄
         • <3 mm: 자연치유 기대 / <5 mm: 단순봉합 / ≥5 mm: 피판
-        • 중대형 결손: 협측지방패드(BFP) 우선(Oliva NMA, OR 15)
+        • 중대형 결손: 협측지방패드(BFP) 우선(Oliva NMA, OR 15; 크기별 분석은 아님)
         • >10 mm: 구개회전피판 고려(Kwon)
         • 급성 즉시 폐쇄(~95%) ≫ 만성 지연(67%) → 가능한 한 조기 폐쇄(Lazow)
 ```
