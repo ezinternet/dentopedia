@@ -25,7 +25,7 @@ relations:
 > - 스캐폴드 축: 혈소판 농축물(Platelet-Rich Plasma, PRP) / 혈소판풍부 피브린(Platelet-Rich Fibrin, PRF)은 혈병(blood clot) 단독 대비 **상아질 벽 비후(dentinal wall thickening)**에 유의하게 우수; 치근단 치유율(periapical healing)은 두 군 동등.
 > - 스캐폴드 축 세부: PC는 치근 길이 신장(root length increase) 촉진, 혈병은 상아질 벽/근관 단면적 비후 촉진 — 목표 결과에 따른 분기 가능(Li 2026 SR+MA).
 > - 혈병은 단순성·비용·가용성으로 여전히 가장 광범위하게 사용되며 효능이 열등하지 않으므로 임상적으로 합리적 기본값.
-> - 차단재 축: WMTA(White MTA)의 방사선학적 성공률은 pooled 0.99(95% CI 0.96–1.00)로 매우 높으나 변색(tooth discolouration) 발생률 58.33% vs 대안 bioceramic(Biodentine, Totalfill) 7.69% — P=.01로 유의한 차이(Li 2026 SR+MA, GRADE 매우낮음).
+> - 차단재 축: WMTA(White MTA)의 방사선학적 성공률은 pooled 0.99(95% CI 0.96–1.00)로 매우 높으나 변색(tooth discolouration) 발생률 WMTA 58.33% vs Biodentine 7.69% — P=.01로 유의한 차이(연구 1편; Totalfill 비교는 14.30% vs 0%로 유의하지 않음)(Li 2026 SR+MA, GRADE 매우낮음).
 > - 임상 규칙: **전치부·심미 영역(anterior/esthetic zone)**에서는 WMTA 대신 Biodentine 또는 Totalfill을 관교 재료로 우선 선택.
 > - 기존 개요와의 통합: (생존 동등·REP 치근 발육 우위) + (스캐폴드 = PRP/PRF 우위 but 혈병 실용적) + (차단재 = WMTA 효과적 but 전치부 금기 수준 변색 위험) → 완전한 재료 선택 매트릭스 완성.
 > - 전체 GRADE 증거 수준은 매우낮음(very low)~낮음(low)으로 낮아 점추정치 과잉 해석 금지; 특히 Li 2026의 변색 분석은 2편 소규모 연구 기반(67예).
