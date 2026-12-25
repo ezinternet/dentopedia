@@ -40,7 +40,7 @@ This retrospective cross-sectional pilot study from the Chu/Tarnow group measure
 - Adds a **color endpoint (ΔE, CIELAB)** to the flapless immediate-placement cohort series, which previously reported only ridge dimension (Part 1) and mucosal height/thickness (Part 2).
 - Reports a statistically significant inverse correlation between peri-implant soft tissue thickness and ΔE at 2.0 mm below the FGM (r = −0.47), independent of bone grafting.
 - Frames results against published thresholds: ΔE 3.1 ± 1.5 gingival perceptibility (Sailer), 8.06 clinically visible vs 5.34 invisible by spectrophotometry (Benic), 4.1–6.2 acceptability range for pink denture acrylic (Ren), 3.5 for tooth color.
-- Argues that the 5.0 mm site is unlikely to be visible in the smile (smile-line literature), so ΔE at 2.0 mm is the esthetically relevant measurement.
+- Argues that the 5.0 mm site is unlikely to be visible in the smile (smile-line literature), which suggests ΔE at 2.0 mm is the more esthetically relevant measurement [inference].
 
 ## Methodology
 - **Design**: Retrospective cross-sectional comparative cohort (pilot); two of the four Part 1/2 groups retained — PR and BGPR; the No-BGPR and BG groups (no provisional) were excluded because the provisional was considered the driver of ridge/soft-tissue stability.
@@ -61,15 +61,15 @@ This retrospective cross-sectional pilot study from the Chu/Tarnow group measure
 
 - Overall mean ΔE 2.5 at 2.0 mm and 2.2 at 5.0 mm; > 78% (2.0 mm) and > 85% (5.0 mm) of sites below ΔE 3.1 as reported; no site ≥ 8.06.
 - ΔE at 2.0 mm vs mucosal thickness: r = −0.47 (P < .05), independent of grafting; ΔE at 5.0 mm not significantly correlated.
-- Ingest-time recount of the paper's own Table 1 (this wiki's arithmetic): ΔE < 3.1 at 2.0 mm is 16/23 (70%; 17/23 = 74% if 3.1 counts) rather than > 78%; 5.0 mm 19/22 (86%) matches; Table 1 has 45 ΔE values vs "40 sites" in the text; BGPR 5.0 mm mean computes to 2.35 vs reported 2.5.
+- Ingest-time recount of the paper's own Table 1 (this wiki's arithmetic): ΔE < 3.1 at 2.0 mm is 16/23 (70%; 17/23 = 74% if 3.1 counts) rather than > 78%; 5.0 mm 19/22 (86%) matches; Table 1 has 45 ΔE values vs "40 sites" in the text; BGPR 5.0 mm mean computes to 2.35 vs reported 2.5; 43/45 (95.6%) values are ≤ 6.2 vs the stated 98%. [calc]
 
 ## Limitations
 - **Photograph-based** color with Photoshop RGB values converted via an online converter, not spectrophotometry; authors acknowledge this and validate photographs only indirectly via crown-versus-contralateral ΔE < 3.5.
 - **Retrospective, n = 23, pilot** — no multiplicity or clustering concerns stated, subgroup sizes 12 and 11, and the stated power (r = 0.46) is only for a large correlation.
 - **No comparator without a provisional restoration** (No-BGPR and BG groups were excluded), so the claim that provisionalization gives lower ΔE is not tested in this paper; no statistical test of PR vs BGPR ΔE is reported (2.6 vs 2.4 at 2.0 mm; 1.9 vs 2.5 at 5.0 mm).
 - **Measurement timing varied**: photographs taken at least 6 months (text also says 12 months in figure legends) after final restoration; no baseline or longitudinal color.
-- **Internal numeric inconsistencies** (see recount in Section 4): the proportion below ΔE 3.1 at 2.0 mm, the "40 sites" denominator and BGPR 5.0 mm mean do not fully match Table 1. Peri-implant thickness subgroup values (2.62 vs 2.39 mm) show PR thicker than BGPR, opposite in direction to Part 2's grafted-thicker finding, and Table 1 thickness has missing (NA) cases and a 9 mm outlier.
-- **Confounders not controlled**: restoration material (gold-plated ceramo-metal vs all-ceramic), screw vs cement retention, tooth position, phenotype, smoking.
+- **Internal numeric inconsistencies** (see recount under Results): the proportion below ΔE 3.1 at 2.0 mm, the "40 sites" denominator and BGPR 5.0 mm mean do not fully match Table 1. Peri-implant thickness subgroup values (2.62 vs 2.39 mm) show PR thicker than BGPR, opposite in direction to Part 2's grafted-thicker finding, and Table 1 thickness has missing (NA) cases and a 9 mm outlier.
+- **Confounders not controlled** [inference]: restoration material (gold-plated ceramo-metal vs all-ceramic), screw vs cement retention, tooth position, phenotype, smoking.
 - Authors call for further research on esthetic outcomes inclusive of color change relative to treatment rendered and long-term peri-implant soft tissue color stability.
 
 ## Related Papers
