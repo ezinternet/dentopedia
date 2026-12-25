@@ -30,7 +30,7 @@ Frequentist NMA of 28 RCTs (5,306 third-molar extraction patients) comparing 7 a
 
 NSAID monotherapy ranked least safe by SUCRA (86.5%) and placebo ranked second (81.7%); the NSAID+non-opioid+opioid triple combination ranked safest (15.5%).
 
-Very low–low certainty and the high placebo adverse-event rate indicate a predominant nocebo effect rather than true drug harm, so NSAIDs should remain first-line for post-extraction pain.
+Certainty was very low to low; the authors read the high placebo event rate as a predominant nocebo effect and the NSAID signal as likely minor transient events, and keep NSAIDs first-line on efficacy grounds.
 
 ## 세줄요약
 
@@ -38,7 +38,7 @@ Very low–low certainty and the high placebo adverse-event rate indicate a pred
 
 NSAID 단독군이 SUCRA 안전성 최하위(86.5%)였고 위약이 2위(81.7%)였으며, NSAID+비마약성+마약성 3제 병용군이 최상위(15.5%)로 가장 안전했다.
 
-근거 확실성이 매우 낮음~낮음이고 위약군 이상반응도 높아 NSAID의 겉보기 위험은 실제 약물 독성이 아닌 노세보 효과로 해석되며, NSAIDs는 계속 1차 선택약으로 유지되어야 한다.
+근거 확실성이 매우 낮음~낮음이고 위약군 이상반응도 높아 저자들은 위약군의 높은 이상반응을 노세보 효과로, NSAID 신호를 대체로 경미·일시적 사건으로 해석하며 효능을 근거로 NSAID 1차 선택을 유지한다.
 
 ## Summary
 
@@ -50,7 +50,7 @@ The headline ranking is counterintuitive: **NSAID monotherapy** had the highest 
 
 - First safety-focused NMA of single-dose oral analgesics after third molar extraction.
 - SUCRA probabilistic safety ranking of 7 analgesic-class regimens + placebo, graded by CINeMA.
-- Identifies the **nocebo response** as the dominant driver of reported AEs in this acute single-dose setting (high placebo event rate).
+- The authors interpret the **nocebo response** as a predominant driver of reported AEs in this acute single-dose setting (high placebo event rate).
 - Clarifies that NSAID monotherapy's unfavorable AE ranking reflects minor transient events, not the serious GI/CV/renal harms seen with chronic use.
 
 ## Methodology
