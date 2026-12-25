@@ -27,24 +27,24 @@ relations:
 > - 혈병은 단순성·비용·가용성으로 여전히 가장 광범위하게 사용되며 효능이 열등하지 않으므로 임상적으로 합리적 기본값.
 > - 차단재 축: WMTA(White MTA)의 방사선학적 성공률은 pooled 0.99(95% CI 0.96–1.00)로 매우 높으나 변색(tooth discolouration) 발생률 WMTA 58.33% vs Biodentine 7.69% — P=.01로 유의한 차이(연구 1편; Totalfill 비교는 14.30% vs 0%로 유의하지 않음)(Li 2026 SR+MA, GRADE 매우낮음).
 > - 임상 규칙: **전치부·심미 영역(anterior/esthetic zone)**에서는 WMTA 대신 Biodentine 또는 Totalfill을 관교 재료로 우선 선택.
-> - 기존 개요와의 통합: (생존 동등·REP 치근 발육 우위) + (스캐폴드 = PRP/PRF 우위 but 혈병 실용적) + (차단재 = WMTA 효과적 but 전치부 금기 수준 변색 위험) → 완전한 재료 선택 매트릭스 완성.
-> - 전체 GRADE 증거 수준은 매우낮음(very low)~낮음(low)으로 낮아 점추정치 과잉 해석 금지; 특히 Li 2026의 변색 분석은 2편 소규모 연구 기반(67예).
+> - 기존 개요와의 통합: (생존 동등·REP 치근 발육 우위) + (스캐폴드 = PRP/PRF 우위 but 혈병 실용적) + (차단재 = WMTA 효과적 but 전치부에서 고려할 변색 위험) → 완전한 재료 선택 매트릭스 완성.
+> - 전체 GRADE 증거 수준은 매우낮음(very low)~중등도(moderate)로 점추정치 과잉 해석 금지; 특히 Li 2026의 변색 비교는 소규모 연구 2편의 개별 결과(통합 분석 아님, 1편만 유의).
 
 ## Three-line Summary
 
-Two papers (Alqedairi 2026 narrative review; Li 2026 SR+MA, 15 studies, 4 RCTs, PROSPERO CRD420261337704) add material-selection refinements to the established REP framework: PRP/PRF scaffolds outperform blood clot for dentinal wall thickening while periapical healing equivalence is maintained, and White MTA achieves near-perfect radiographic success (pooled 0.99) but carries a 58.33% tooth discolouration rate versus 7.69% for alternative bioceramics (P=.01).
+Two papers (Alqedairi 2026 narrative review; Li 2026 SR+MA, 15 studies, 4 RCTs, PROSPERO CRD420261337704) add material-selection refinements to the established REP framework: PRP/PRF scaffolds outperform blood clot for dentinal wall thickening while periapical healing equivalence is maintained, and White MTA achieves near-perfect radiographic success (pooled 0.99) but carries a 58.33% tooth discolouration rate versus 7.69% for Biodentine in one study (P=.01).
 
 The scaffold finding is nuanced — platelet concentrates (PC) favour root lengthening, blood clot favours dentinal wall/canal-area thickening (Li 2026); combined with Alqedairi's synthesis of two decades of literature, blood clot remains the most widely used scaffold for its simplicity and non-inferior efficacy, while PRP+MTA subgroup analysis shows the strongest superiority signal (OR 7.49, 95% CI 1.16–48.22).
 
-Clinical rule: for posterior/non-esthetic zones WMTA is an effective coronal barrier; for anterior/esthetic teeth, use Biodentine or Totalfill — the discolouration disadvantage of WMTA is now meta-analytically quantified and actionable; overall GRADE certainty is very low, so clinical judgment remains primary.
+Clinical rule: for posterior/non-esthetic zones WMTA is an effective coronal barrier; for anterior/esthetic teeth, prefer Biodentine or Totalfill — the discolouration disadvantage of WMTA was significant in one of two small studies; GRADE certainty ranges from very low to moderate, so clinical judgment remains primary.
 
 ## 세줄요약
 
-Alqedairi 2026(내러티브 리뷰)과 Li 2026(SR+MA, 15편, RCT 4편, PROSPERO CRD420261337704) 두 편으로 기존 재생근관치료(REP) 근거 체계에 재료 선택 두 축 추가: 혈소판 농축물(Platelet Concentrate, PC=PRP/PRF) 스캐폴드는 혈병(blood clot) 대비 상아질 벽 비후(dentinal wall thickening)에 우수, 치근단 치유는 동등; White MTA(WMTA) 방사선학적 성공 pooled 0.99이나 변색률 58.33% vs 대안 bioceramic 7.69%(P=.01).
+Alqedairi 2026(내러티브 리뷰)과 Li 2026(SR+MA, 15편, RCT 4편, PROSPERO CRD420261337704) 두 편으로 기존 재생근관치료(REP) 근거 체계에 재료 선택 두 축 추가: 혈소판 농축물(Platelet Concentrate, PC=PRP/PRF) 스캐폴드는 혈병(blood clot) 대비 상아질 벽 비후(dentinal wall thickening)에 우수, 치근단 치유는 동등; White MTA(WMTA) 방사선학적 성공 pooled 0.99이나 변색률 58.33% vs Biodentine 7.69%(P=.01, 연구 1편).
 
 스캐폴드 세부 분기: PC는 치근 길이 신장 우세, 혈병은 상아질 벽/근관 단면적 비후 우세(Li 2026); PRP+MTA 소그룹이 가장 강한 우위 신호(OR 7.49); 혈병은 단순성·비용으로 여전히 표준 실용 선택.
 
-임상 통합 규칙: 후방부·비심미 영역 WMTA 유효; **전치부·심미 영역 → Biodentine/Totalfill 우선**; 기존 개요(생존 동등·치근 발육 REP 우위)와 합쳐 완전한 재료 선택 매트릭스 완성; GRADE 전체 매우낮음 — 점추정치 과신 금지.
+임상 통합 규칙: 후방부·비심미 영역 WMTA 유효; **전치부·심미 영역 → Biodentine/Totalfill 우선 고려**; 기존 개요(생존 동등·치근 발육 REP 우위)와 합쳐 완전한 재료 선택 매트릭스 완성; GRADE 매우낮음~중등도 — 점추정치 과신 금지.
 
 ## Summary
 
@@ -52,7 +52,7 @@ The existing REP overview ([[overviews/regenerative-endodontics-rep-overview]]) 
 
 1. **Scaffold axis**: PRP (혈소판풍부혈장) and PRF (혈소판풍부 피브린) scaffolds outperform blood clot (혈병) for dentinal wall thickening, while periapical healing equivalence is maintained. The two scaffold types also differ in the dimension of root development they preferentially drive.
 
-2. **Barrier axis**: White MTA (WMTA) delivers near-perfect radiographic success as a coronal barrier or apical plug (pooled 0.99), but carries a clinically meaningful and statistically significant discolouration risk (58.33%) compared to alternative bioceramics such as Biodentine and Totalfill (7.69%, P=.01).
+2. **Barrier axis**: White MTA (WMTA) delivers near-perfect radiographic success as a coronal barrier or apical plug (pooled 0.99), but carries a clinically meaningful and statistically significant discolouration risk (58.33%) compared to Biodentine (7.69%, P=.01, one study; the Totalfill comparison was not significant).
 
 These two axes, layered onto the existing REP-vs-MAP survival equivalence framework, produce a complete material-selection matrix for clinical decision-making in necrotic immature permanent teeth.
 
@@ -100,7 +100,7 @@ White MTA (WMTA) has been the dominant coronal barrier in REP protocols since th
 
 ### Li 2026 SR+MA quantification
 
-The first meta-analytic quantification of this risk:
+Li 2026 tabulates this risk (discolouration was not pooled):
 
 | Outcome | WMTA | Alternative bioceramic | Statistic |
 |---|---|---|---|
@@ -109,7 +109,7 @@ The first meta-analytic quantification of this risk:
 | Tooth discolouration | **58.33%** | **7.69%** (Biodentine) | P=.01, Aly et al. |
 | Tooth discolouration | 14.30% | 0.00% | Not significant, Bartaw et al. |
 
-- 2-study base for discolouration analysis (n=67 total observations)
+- Discolouration rests on two single-study comparisons, only one significant
 - GRADE certainty for WMTA radiographic success: **very low** (risk of bias, imprecision)
 - GRADE certainty for WMTA vs bioceramic clinical success: **moderate** (downgraded only for imprecision)
 
@@ -120,9 +120,9 @@ The first meta-analytic quantification of this risk:
 
 ### Clinical rule
 
-**Posterior/non-esthetic teeth**: WMTA remains effective (pooled success 0.99) — the discolouration, while likely, is clinically acceptable in non-visible zones.
+**Posterior/non-esthetic teeth**: WMTA remains effective (pooled success 0.99) — the discolouration risk is clinically acceptable in non-visible zones.
 
-**Anterior/esthetic teeth (전치부·심미 영역)**: The 58.33% discolouration rate with WMTA is a clinically unacceptable aesthetic risk. Use Biodentine or Totalfill BC RRM as the coronal barrier.
+**Anterior/esthetic teeth (전치부·심미 영역)**: The 58.33% discolouration rate with WMTA (one study) is a relevant aesthetic risk. Prefer Biodentine or Totalfill BC RRM as the coronal barrier.
 
 This is the same zone-based principle already applied to intracanal antibiotic paste selection (TAP staining → DAP preferred in anterior teeth) — now extended to the coronal barrier material.
 
@@ -135,12 +135,12 @@ Combining both axes into a clinical decision table for necrotic immature permane
 | Clinical scenario | Scaffold choice | Coronal barrier | Rationale |
 |---|---|---|---|
 | Posterior tooth, thick walls, standard case | Blood clot | WMTA | Simplest protocol; discolouration acceptable; success 0.99 |
-| Posterior tooth, thin walls (fracture risk priority) | PRP or PRF | WMTA | PRP+MTA subgroup shows strongest dentinal wall thickening signal; discolouration acceptable |
-| Anterior/esthetic tooth, any wall thickness | Blood clot | Biodentine or Totalfill | WMTA discolouration 58.33% — esthetically unacceptable; Biodentine 7.69% |
+| Posterior tooth, thin walls (fracture risk priority) | PRP or PRF | WMTA | PRP+MTA subgroup shows strongest radiographic-success signal; discolouration acceptable |
+| Anterior/esthetic tooth, any wall thickness | Blood clot | Biodentine or Totalfill | WMTA discolouration 58.33% vs Biodentine 7.69% (one study) |
 | Anterior tooth, thin walls (root length priority) | PRP or PRF | Biodentine or Totalfill | Maximize root development AND avoid discolouration |
 | Any tooth — if centrifuge unavailable | Blood clot | Zone-dependent (see above) | Blood clot periapical healing = PC; dentinal wall thickening slightly inferior |
 
-**Notes on GRADE**: All recommendations above carry very-low-to-low GRADE certainty. The discolouration finding (P=.01) is based on 2 studies (n=67). Use clinical judgment and patient preference alongside these estimates.
+**Notes on GRADE**: All recommendations above carry very-low-to-moderate GRADE certainty. The discolouration finding (P=.01) comes from one study; a second was not significant. Use clinical judgment and patient preference alongside these estimates.
 
 ---
 
@@ -156,7 +156,7 @@ The existing overview ([[overviews/regenerative-endodontics-rep-overview]]) esta
 This overview adds:
 
 5. Scaffold refinement within REP: PRP/PRF > blood clot for dentinal wall thickening; overall radiographic success equivalent; PC vs BC scaffold choice diverges by root maturation dimension
-6. Barrier selection: WMTA effective (0.99 success) but 58.33% discolouration → reserve WMTA for posterior zones; use Biodentine/Totalfill for anterior/esthetic teeth
+6. Barrier selection: WMTA effective (0.99 success) but 58.33% discolouration in one study → reserve WMTA for posterior zones; use Biodentine/Totalfill for anterior/esthetic teeth
 
 **Complete decision flow (updated)**:
 
