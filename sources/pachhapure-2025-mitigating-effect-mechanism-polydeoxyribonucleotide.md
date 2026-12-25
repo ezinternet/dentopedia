@@ -15,19 +15,19 @@ chairside 매뉴얼 카드 4(치주·peri-implantitis·TMJ·MRONJ) 중 MRONJ는 
 
 ## Three-line Summary
 
-In vitro (HGF-1 human gingival fibroblasts): PDRN 100 µg/mL prevents and reverses zoledronic acid (50 µM)-induced growth suppression by inhibiting TBK1 phosphorylation, partially restoring p-PKB, and attenuating ROS — a BRONJ-relevant cytoprotective mechanism.
+In vitro mechanistic study on HGF-1 human gingival fibroblasts exposing that zoledronic acid (ZA, 50 µM, 48 h) suppresses growth by inducing TBK1 phosphorylation, reducing p-PKB and p-STAT3, and raising ROS; TBK1 siRNA silencing rescued growth, identifying TBK1 as the toxicity driver.
 
-(incomplete)
+PDRN co-treatment (100 µg/mL) prevented and reversed ZA-induced cytotoxicity by inhibiting TBK1 phosphorylation, partially restoring p-PKB, and attenuating the ZA-induced ROS rise; delayed PDRN addition also reversed growth inhibition in a dose- and time-dependent manner.
 
-(incomplete)
+This provides the first molecular mechanistic account of PDRN cytoprotection in a BRONJ/MRONJ-relevant cell model, with delayed addition reversing growth inhibition in cultured cells only; no clinical evidence.
 
 ## 세줄요약
 
-사람 치은섬유아세포(HGF-1) in vitro.
+HGF-1 인간 치은섬유아세포에서 zoledronic acid(ZA, 50 µM, 48시간)가 TBK1 인산화 증가·p-PKB·p-STAT3 감소·ROS 상승을 통해 성장을 억제하며 TBK1 siRNA 침묵이 성장을 회복시킴(TBK1이 독성 핵심 노드임을 규명).
 
-PDRN 100 µg/mL이 zoledronic acid(50 µM) 유발 성장억제를 예방·역전, TBK1 인산화 억제·p-PKB 부분 회복·ROS 감소로 작용 — BRONJ 관련 세포보호 기전.
+PDRN 100 µg/mL 동시 처리가 ZA 세포독성을 예방·역전(TBK1 억제, p-PKB 부분 회복, ROS 감쇄); 지연 PDRN 추가도 농도·시간 의존적으로 성장억제를 역전.
 
-(incomplete)
+MRONJ 관련 세포 모델에서 PDRN 세포보호의 첫 분자 기전 근거로 지연 투여의 역전 효과는 배양세포 수준이며 임상 근거는 아님.
 
 ## 1. Document Information
 - Journal: Int J Mol Sci 2025;26:11367
