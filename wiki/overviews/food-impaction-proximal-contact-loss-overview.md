@@ -39,7 +39,7 @@ tags: [food-impaction, proximal-contact-loss, interproximal-contact-loss, implan
 > - 유병률은 추적기간에 강하게 의존 — <2년 11–30%, 2–5년 13–65%, >5년 29–83.3%(Abduo 2022).
 > - 방향성: 메타분석 통합치 mesial 44.2% vs distal 27.5%로 mesial이 일관되게 약 1.6–2배 높음(Sheba 2023).
 > - 언제 감시? 조기부터 — Mehanna 2021은 3개월 내, Kim 2025는 절반이 19.2개월 내 PCL 발생. 장착 후 첫 1–2년 유지관리에서 floss·strip으로 mesial 접촉 우선 점검.
-> - 고위험군: 기능기간 길수록, 인접치 골지지·치주상태 나쁠수록, 기존 interproximal gap(OR 2.7–3.3, Kim 2025)·generalized arch gap·plunger cusp 있을수록 위험↑. Liu 2025(BMC, n=206)는 다변량 Cox로 식편압입(HR 2.75)·잔존치조제 높이 차이(residual ridge height discrepancy, HR 2.51)·인접치 중증 골소실 >3/8 root(HR 5.83)를 독립인자로, 인구·행동·보철 변수는 무의미로 확인 — **국소 생체역학·해부가 지배적**.
+> - 고위험군: 기능기간 길수록, 인접치 골지지·치주상태 나쁠수록, 기존 interproximal gap(OR 2.7–3.3, Kim 2025)·generalized arch gap(단변량에서만 유의)·plunger cusp 있을수록 위험↑. Liu 2025(BMC, n=206)는 다변량 Cox로 식편압입(HR 2.75)·잔존치조제 높이 차이(residual ridge height discrepancy, HR 2.51)·인접치 중증 골소실 >3/8 root(HR 5.83)를 독립인자로, 인구·행동·보철 변수는 무의미로 확인 — **국소 생체역학·해부가 지배적**.
 > - mesial vs distal 위험인자가 다르다(Cui 2025, n=204): mesial은 식편압입(OR 4.99)·기능기간·인접치상태·이갈이, distal은 기계적 합병증(mechanical complication, OR 7.04)·임플란트주위염(peri-implantitis)·식편압입·이갈이가 주도.
 > - **결과 축(outcome)**: 개방접촉(Open Proximal Contact, OPC)은 임플란트주위점막염(peri-implant mucositis) 위험지표(RR 1.74, 95% CI 1.06–2.86; Atieh 2026 SR+MA, 5편·4882 임플란트)이나 변연골소실(MBL)·탐침깊이(PPD)·주위염(peri-implantitis)은 비유의 — 좋은 위생 코호트에서는 연조직 염증에 국한될 수 있음.
 > - **우식 연쇄**: PCL은 보철 합병증을 넘어 인접 자연치 인접면 우식(interproximal caries)의 직접 위험인자(Alsaloum 2026) — open embrasure → 식편압입 → cariogenic biofilm → 탈회. 임플란트 함입(infraposition, 성인 ~0.1–0.2 mm/yr 평생 맹출)이 시간에 따라 악화.
@@ -89,7 +89,7 @@ Open contacts raise peri-implant mucositis risk (RR 1.74; Atieh 2026 SR+MA) and 
 ## Clinical Decision Points
 1. **언제 감시하나 — 조기부터.** Mehanna는 3개월 내, Kim 2025는 절반이 19.2개월 내 PCL 발생을 보였다. 장착 후 첫 1–2년 유지관리에서 floss·strip으로 mesial 접촉을 우선 점검한다. [확인]
 2. **어느 면을 의심하나 — mesial 우선.** 모든 근거가 mesial > distal(약 1.6–2배). 단일 임플란트 크라운에서도 근심 접촉 개방을 먼저 확인한다. [확인]
-3. **고위험군 식별 — 국소 생체역학·해부가 지배.** 기능기간 길수록, 인접치 골지지/치주상태 나쁠수록, 환자에게 기존 interproximal gap·generalized arch gap·plunger cusp이 있을수록 위험↑. Liu 2025(Cox)는 다변량에서 **식편압입(HR 2.75)·잔존치조제 높이 차이(HR 2.51)·인접치 중증 골소실 >3/8 root(HR 5.83)**만 독립적으로 살아남고 성별·연령·흡연·이갈이·당뇨·보철형식·악궁은 모두 무의미함을 보였다 — 위험층화는 환자 인구특성이 아니라 국소 해부로 한다. 또한 **mesial/distal은 위험인자가 다르다**(Cui 2025): mesial은 식편압입(OR 4.99)·기능기간·이갈이가, distal은 mechanical complication(OR 7.04)·peri-implantitis(OR 2.39)가 주도 — distal 개방은 보철 합병증/주위염을 함께 의심한다. 이들에서 감시 간격을 좁힌다. [확인]
+3. **고위험군 식별 — 국소 생체역학·해부가 지배.** 기능기간 길수록, 인접치 골지지/치주상태 나쁠수록, 환자에게 기존 interproximal gap·generalized arch gap(Kim 2025, 단변량에서만 유의)·plunger cusp이 있을수록 위험↑. Liu 2025(Cox)는 다변량에서 **식편압입(HR 2.75)·잔존치조제 높이 차이(HR 2.51)·인접치 중증 골소실 >3/8 root(HR 5.83)**만 독립적으로 살아남고 성별·연령·흡연·이갈이·당뇨·보철형식·악궁은 모두 무의미함을 보였다 — 위험층화는 환자 인구특성이 아니라 국소 해부로 한다. 또한 **mesial/distal은 위험인자가 다르다**(Cui 2025): mesial은 식편압입(OR 4.99)·기능기간·이갈이가, distal은 mechanical complication(OR 7.04)·peri-implantitis(OR 2.39)가 주도 — distal 개방은 보철 합병증/주위염을 함께 의심한다. 이들에서 감시 간격을 좁힌다. [확인]
 4. **예방 — proactive 교합조정(MM-DD) 분기.** 종전 근거는 reactive 일변도였으나, MM-DD 교합조정(crown 장착 시 근심인접치의 근심교합면 + 원심인접치의 원심교합면을 선택 삭제해 인접 자연치를 임플란트 쪽으로 drift시켜 접촉을 유지)이 단일 술자·후향(124 임플란트, 최장 21.5년)에서 open contact를 46.7%→2.7%(p<0.001), 접촉 생존율 5/10/15년 99.1/97.5/96.2%로 격감시켰다(Liu 2025). Essix 리테이너도 PCL ~15–50% 감소 보고(Alsaloum 2026). 단 두 근거 모두 RCT가 아니며 MM-DD는 단일 술자 결과 — 적용 시 일반화 한계를 고지한다. [미검증·근거제한]
 5. **개입 옵션과 trade-off (이미 개방된 경우).**
    - (a) 보철 재형성/접촉 추가(composite add-on, 컨택 재설정): 가역적·저침습이나 재발 가능 → 재내원 필요. [미검증]
