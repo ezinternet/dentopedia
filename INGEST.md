@@ -481,7 +481,7 @@ python3 scripts/source-fidelity-check.py {stem} --new
 원문에 있는 숫자를 엉뚱한 뜻으로 쓰면(두 군 값 뒤바뀜, 추적 시점·방향 오류) Step 3.5를 통과한다. 그래서 **페이지를 쓰지 않은 에이전트**(`.claude/agents/ingest-meaning-checker.md`)가 원문과 한 번 더 맞춰본다. 호출 시점은 index.md 줄까지 쓴 뒤, 커밋 전. 순서·기록 방법의 정본은 `ingest-paper` 스킬 Step 7.6.
 
 - 대조 에이전트는 보고만 한다. 수정은 작성 쪽이 원문을 다시 읽고 한다.
-- 결과는 `logs/meaning-check.tsv`(로컬)에 남긴다. 기록이 없으면 `--finish`가 **경고**한다(차단하지 않음).
+- 결과는 `logs/meaning-check.tsv`(로컬)에 남긴다. PASS/FIXED 기록이 없으면 `--finish`가 중단되고, 새 `sources/`·`wiki/` 페이지의 커밋도 pre-commit 훅이 **차단**한다(`scripts/meaning-check-gate.py`, `--force`로 못 넘음). 대조를 실제로 하지 않고 기록만 적지 말 것.
 - **통과해도 정확하다는 증명은 아니다.** 환자 설명·치료 결정에 쓰는 수치는 원문을 확인한다.
 
 ## Step 4 — Update `index.md` (+ 카테고리 랜딩)
