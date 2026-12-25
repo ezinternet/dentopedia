@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA of 5 RCTs + 2 cohorts (191 participants, 400 implants) finding no significant difference in peri-implant MBL between immediate and delayed loading of unsplinted mandibular overdentures (WMD 0.04 mm, 95% CI −0.13 to 0.21), though immediate loading carried a numerically higher implant failure rate (5.03% vs 1.00%).
+SR+MA (5 RCTs + 2 cohort studies, 191 participants, 400 implants, through December 2020) comparing immediate versus delayed loading protocols on marginal bone loss (MBL) around unsplinted mandibular implant-retained overdentures.
 
-(incomplete)
+MBL did not differ significantly between protocols (WMD 0.04 mm, 95% CI −0.13 to 0.21, p>0.05), with the result confirmed in Locator and ball-anchor attachment subgroups; however, immediate loading was associated with a numerically ~5× higher implant failure rate (5.03% vs 1.00%).
 
-(incomplete)
+The authors describe this as the first study to systematically evaluate MBL dedicated to unsplinted mandibular overdentures; the survival trade-off data were not formally pooled, meaning the failure rate difference should be interpreted cautiously but signals a risk–benefit consideration when loading edentulous mandibular implants immediately.
 
 ## 세줄요약
 
-5 RCT + 2 코호트(191명·400 임플란트) SR+MA — 무치악 하악 비연결형 오버덴처에서 즉시 로딩과 지연 로딩 간 임플란트 변연골소실(MBL) 차이는 없었으나(WMD 0.04 mm), 즉시 로딩군 임플란트 실패율이 수치상 더 높았다(5.03% vs 1.00%).
+체계적 문헌고찰 + 메타분석 (SR+MA, 5 RCT + 2 코호트, 191명, 400 임플란트, 2020년 12월까지): 비연결형 하악 임플란트 오버덴처의 즉시 로딩 vs 지연 로딩이 변연골 소실 (Marginal Bone Loss, MBL)에 미치는 영향 비교.
 
-(incomplete)
+MBL은 두 프로토콜 간 유의차 없음(WMD 0.04 mm, 95% CI −0.13~0.21, p>0.05); Locator·볼 어태치먼트 하위군에서도 차이 없음; 단, 즉시 로딩군 임플란트 실패율이 수치상 약 5배 높음(5.03% vs 1.00%).
 
-(incomplete)
+저자들은 비연결형 하악 오버덴처의 MBL을 체계적으로 평가한 첫 연구라고 밝힘; 실패율 차이는 공식 풀링 없음 — 즉시 로딩 시 골소실 비슷하나 실패 위험 증가 가능성을 고려한 위험-이익 판단 필요.
 
 ## 1. Document Information
 
@@ -37,7 +37,7 @@ SR+MA of 5 RCTs + 2 cohorts (191 participants, 400 implants) finding no signific
 
 ## 2. Key Contributions
 
-- First meta-analysis of MBL comparing immediate vs delayed loading specifically in **unsplinted mandibular overdentures**.
+- Authors describe it as the first systematic evaluation of MBL comparing immediate vs delayed loading specifically in **unsplinted mandibular overdentures**.
 - Subgroup analysis by attachment type (Locator vs ball anchor).
 - Quantifies the early implant failure trade-off of immediate loading.
 
