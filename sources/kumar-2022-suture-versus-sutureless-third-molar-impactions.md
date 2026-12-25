@@ -15,19 +15,19 @@ Part of a focused collection on suture techniques and primary wound closure afte
 
 ## Three-line Summary
 
-RCT (n=50, 25 per arm) of suture vs sutureless closure with a small modified Szmyd V-flap after impacted mandibular third molar removal;
+RCT (n=50, 25 per arm) comparing suture vs sutureless closure using a small modified Szmyd V-flap after impacted mandibular third molar removal, with outcomes tracked at 24 h, 48 h, days 5, 7, and 2 weeks.
 
-sutureless significantly reduced early postoperative pain, swelling, and trismus (p<0.001), with no difference in periodontal sequelae or alveolar osteitis.
+Sutureless closure significantly reduced early postoperative pain, swelling, and trismus (p<0.001); no hemorrhage, periodontal sequelae, or alveolar osteitis differed between groups.
 
-(incomplete)
+When a deliberately small flap design is used, sutureless closure provides an early comfort advantage without periodontal or healing penalty; however, single-center n=50 limits generalizability; [inference] it differs from the multicentric Takadoum null result.
 
 ## 세줄요약
 
-작은 변형 Szmyd V자형 판막을 사용한 하악 매복 사랑니 발치에서 봉합 대 무봉합을 비교한 무작위배정 임상시험(n=50, 군당 25명).
+작은 변형 Szmyd V자형 판막을 사용한 하악 매복 사랑니 발치에서 봉합 대 무봉합을 비교한 RCT(n=50, 군당 25명), 24h·48h·5·7일·2주 추적.
 
-무봉합이 초기 통증·부종·개구장애를 유의하게 줄였고(p<0.001), 치주 후유증과 건성발치와(alveolar osteitis)에는 차이가 없었다.
+무봉합군이 초기 통증·부종·개구장애 유의하게 감소(p<0.001); 출혈·치주 후유증·건성발치와 차이 없음.
 
-(incomplete)
+소형 피판 설계와 무봉합 병용 시 초기 불편감 이점을 제공하나 단일기관 소규모 연구로 대규모 다기관 RCT(Takadoum)의 차이 없음 결과와는 다름 [추론].
 
 ## 1. Document Information
 - **Title**: Comparative Evaluation of Suture Versus Sutureless Surgery in Mandibular Third Molar Impactions
