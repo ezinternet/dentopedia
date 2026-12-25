@@ -15,19 +15,19 @@ Prepared as the companion systematic review to the 2021 SEPA/DGI/Osteology Found
 
 ## Three-line Summary
 
-Systematic review with meta-analysis (11 studies, 282 subjects) showing free gingival grafts augment peri-implant keratinized mucosa significantly more than soft tissue substitutes overall (WMD −0.9 mm), though xenogeneic collagen matrices are a viable alternative to CTG and achieve >2 mm gain with reduced surgical morbidity.
+PROSPERO-registered systematic review (11 studies — 5 RCTs, 1 CCT, 5 case series; 282 subjects) comparing soft tissue substitutes vs autogenous grafts for peri-implant keratinized mucosa (KM) augmentation, commissioned for the 2021 SEPA/DGI/Osteology Foundation consensus.
 
-(incomplete)
+Autogenous grafts overall were significantly superior to substitutes for KM gain (WMD −0.9 mm, p=.001), driven by FGG superiority (WMD −1.0 mm vs FGG); xenogeneic collagen matrices alone showed no statistically significant inferiority vs autogenous grafts (WMD −0.8 mm, p=.062) and gained a mean 3.5 mm of KM, while reducing surgical time by ~18.5 min with lower postoperative pain and superior esthetics.
 
-(incomplete)
+Xenogeneic collagen matrix (Mucograft®) is a clinically viable KM augmentation alternative when palatal harvest is unfeasible or declined — it achieves the >2 mm KM threshold associated with peri-implant health, though FGG remains the gold standard for maximum gain.
 
 ## 세줄요약
 
-체계적 문헌고찰 및 메타분석(11개 연구, 282명)에서 자가유리치은이식(FGG)이 연조직 대체재에 비해 임플란트 주위 각화점막 증가량이 유의하게 더 크나(WMD −0.9 mm), 이종 콜라겐 기질(Mucograft®)은 결합조직이식(CTG)과 유사한 결과로 수술 이환율 감소 대안이 될 수 있음.
+PROSPERO 등록 SR(11편: RCT 5·CCT 1·증례연구 5, 282명): 임플란트 주위 각화점막(KM) 증대를 위한 연조직 대체재 vs 자가이식을 비교(2021 SEPA/DGI/Osteology 합의 의뢰).
 
-(incomplete)
+전체적으로 자가이식이 대체재보다 KM 증가에 유의하게 우수(WMD −0.9 mm, p=.001; FGG 비교 시 WMD −1.0 mm); 그러나 이종 콜라겐 기질(XCM)만 분석하면 통계적 열등성 없고(p=.062) 평균 3.5 mm KM 증가, 수술 시간 ~18.5 min 단축·수술 후 통증 감소·미적 결과 우수.
 
-(incomplete)
+XCM(Mucograft®)은 구개 채취가 어렵거나 환자가 거부하는 경우 현실적 KM 증대 대안이며 임플란트 주위 건강 역치(>2 mm KM)를 달성 — FGG는 최대 KM 증가의 금본위이다.
 
 ## 1. Document Information
 
