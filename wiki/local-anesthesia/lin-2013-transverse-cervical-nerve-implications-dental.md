@@ -25,7 +25,7 @@ Fresh cadaver study (n=2) using Sihler's whole-mount nerve-staining technique �
 
 The TCN was found innervating the posterior mandible in 1 of 2 specimens, providing direct anatomical (rather than clinically inferred) evidence that cervical-plexus accessory innervation of the posterior mandible exists in at least some individuals.
 
-This finding supports considering supplemental anesthetic techniques when standard IANB fails for posterior mandibular teeth, and establishes Sihler's staining as the preferred method for studying mandibular accessory nerve anatomy.
+This finding supports considering supplemental anesthetic techniques when standard IANB fails for posterior mandibular teeth; Sihler's staining was able to show these small branches.
 
 ## 세줄요약
 
@@ -33,7 +33,7 @@ This finding supports considering supplemental anesthetic techniques when standa
 
 2례 중 1례에서 TCN이 후방 하악을 지배하는 것으로 직접 해부학적으로 확인 — 임상적 추론이 아닌 직접 해부 근거로, 경부신경총 부가신경 지배가 일부 환자에 존재함을 입증.
 
-이 발견은 후방 하악 IANB 실패 시 보충마취 기법 적용의 해부학적 근거를 제공하며, Sihler's 염색법을 하악 부가신경 해부 연구의 표준 방법으로 확립한다.
+이 발견은 후방 하악 IANB 실패 시 보충마취 기법 적용의 해부학적 근거를 제공하며, Sihler's 염색법으로 이런 작은 분지를 확인할 수 있음을 보였다.
 
 ## Summary
 
