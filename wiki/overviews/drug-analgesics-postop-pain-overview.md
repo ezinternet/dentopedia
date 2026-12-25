@@ -258,7 +258,7 @@ Metamizole (a pyrazolone) was the single most common cause of SJS/TEN in a 17-ye
 
 - [[drug/analgesics/kelidari-2026-single-dose-oral-postoperative-endodontic-pain-sr-ma]] — extends: endo 단회 진통제 시간대별 NMA — 6–8h Diclofenac+APAP, 24h Naproxen/Novafen (sr+ma/NMA, 2026)
 - [[drug/analgesics/ping-2026-ketorolac-root-canal-pain-sr-ma]] — refines: Ketorolac이 endo 6h 통증·rescue(RR 0.50) 우수하나 12–24h 소실 (sr+ma, 2026)
-- [[drug/analgesics/magesty-2026-adverse-events-oral-analgesics-third-molar-nma]] — refines: 제3대구치 단회 NSAID AE 순위는 nocebo 주도 → NSAID 1차 유지 (sr+ma/NMA, 2026)
+- [[drug/analgesics/magesty-2026-adverse-events-oral-analgesics-third-molar-nma]] — refines: 제3대구치 단회 NSAID AE 순위는 저자 해석상 nocebo 영향(근거 매우 낮음~낮음) → NSAID 1차 유지 (sr+ma/NMA, 2026)
 - [[drug/analgesics/tamgadge-2025-preoperative-dexamethasone-third-molar-pain-swelling-trismus]] — contradicts/extends: NSAID-preemptive 무효(Costa)와 달리 술전 dexamethasone은 third molar에 유효 (비무작위, 2025)
 - [[drug/analgesics/altuhafy-2026-tenoxicam-postoperative-dental-pain-sr]] — extends: oxicam 계열 tenoxicam 근거 추가 (대체 NSAID 옵션) (sr, 2026)
 - [[drug/analgesics/breidung-2025-epidemiological-characteristics-prognostic-scoring]] — 17년 SJS/TEN 68례: 메타미졸(피린계) 단일 최다 원인(8건, 사망률 51%) — 피린계 알레르기의 임상적 심각도 근거 (retrospective, 2025)
