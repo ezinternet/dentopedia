@@ -92,5 +92,5 @@ What *does* modulate overeruption in our evidence is **periodontal status** (all
 
 ## Related Papers
 
-- [[occlusion/mao-2024-occlusal-changes-implant-supported-single-crowns]] — occlusal contact change of implant single crowns over time; complementary "loss of contact → drift" theme on the prosthesis side.
+- [[occlusion/mao-2024-occlusal-changes-implant-supported-single-crowns]] — occlusal change of implant single crowns over time on the prosthesis side (relative occlusal force rises after loading).
 - [[occlusion/fan-2026-fixed-dahl-restorations-localized-tooth-wear-sr-ma]] — controlled relative axial tooth movement (Dahl) is the therapeutic inverse of unwanted overeruption.
