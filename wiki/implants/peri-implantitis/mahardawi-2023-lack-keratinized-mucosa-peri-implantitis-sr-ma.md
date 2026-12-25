@@ -20,19 +20,19 @@ relations:
 
 ## Three-line Summary
 
-SR+MA (PROSPERO CRD42022319868; 22 studies, 4,044 patients, 13,265 implants; 2006–2021; PubMed + Scopus) examining whether inadequate keratinized mucosa (KM) width independently increases peri-implantitis risk.
+SR+MA (PROSPERO CRD42022319868; 22 studies, 4,044 patients, 13,265 implants; 2006–2021; PubMed + Scopus) examining whether inadequate keratinized mucosa (KM) width increases peri-implantitis risk.
 
 The overall pooled OR was 2.78 (95% CI 2.07–3.74; I²=52%), remaining significant across five subgroup analyses: standardized case definition (OR=1.96; I²=0%), fixed prostheses only (OR=2.82), regular maintenance patients (OR=2.08), and confounder-adjusted studies (OR=3.68); KM cutoff definitions of 2 mm, 1 mm, and presence/absence all yielded ORs of 2.73–3.37.
 
-KM insufficiency is an independent peri-implantitis risk factor even in regularly maintained patients, contradicting the view that maintenance compensates for tissue deficiency; GRADE certainty is moderate, limited by the cross-sectional design of most included studies.
+KM insufficiency was associated with peri-implantitis even in regularly maintained patients; only cross-sectional studies were pooled (16 of 22), so causation is not established; GRADE certainty is moderate, limited by the cross-sectional design of most included studies.
 
 ## 세줄요약
 
-PROSPERO CRD42022319868; 22편 SR+MA(환자 4,044명, 임플란트 13,265개; 2006–2021; PubMed + Scopus) — 각화점막(Keratinized Mucosa, KM) 부족이 임플란트주위염 위험을 독립적으로 증가시키는지 검토.
+PROSPERO CRD42022319868; 22편 SR+MA(환자 4,044명, 임플란트 13,265개; 2006–2021; PubMed + Scopus) — 각화점막(Keratinized Mucosa, KM) 부족이 임플란트주위염 위험을 증가시키는지 검토.
 
 전체 통합 오즈비(Odds Ratio, OR) 2.78(95% CI 2.07–3.74; I²=52%)이었으며, 5가지 하위군 분석에서 모두 유의하게 유지됨: 표준화 진단 기준 하위군(OR=1.96; I²=0%), 고정 보철 한정(OR=2.82), 정기 유지관리 환자(OR=2.08), 교란변수 보정 연구(OR=3.68); KM 기준값 2 mm·1 mm·유무 모두 OR 2.73–3.37.
 
-정기 유지관리 환자에서도 KM 부족이 독립적 위험인자임이 확인되어 "유지관리가 조직 결손을 보완한다"는 견해와 상반됨; GRADE 확실성은 포함 연구 대부분의 단면 설계로 인해 중등도(Moderate).
+정기 유지관리 환자에서도 KM 부족은 임플란트주위염과 연관; 메타분석은 단면연구 16편만 포함해 인과는 확립되지 않음; GRADE 확실성은 포함 연구 대부분의 단면 설계로 인해 중등도(Moderate).
 
 ## Summary
 
@@ -44,7 +44,7 @@ GRADE evidence certainty: **moderate**, limited by the cross-sectional design of
 
 ## Key Contributions
 
-- Established lack of KM as an **independent** peri-implantitis risk factor via subgroup analysis controlling for peri-implantitis case definition, prosthesis type (fixed only), maintenance regime, and multilevel statistical adjustment for other variables.
+- Showed the association of lack of KM with peri-implantitis persisting via subgroup analysis controlling for peri-implantitis case definition, prosthesis type (fixed only), maintenance regime, and multilevel statistical adjustment for other variables.
 - Showed OR stability across different KM cutoff definitions: 2 mm (OR=2.73), 1 mm (OR=3.37), and presence/absence (OR=3.24).
 - Demonstrated that standardizing peri-implantitis case definitions eliminates inter-study heterogeneity (I²=52% overall → 0% in same-definition subgroup), providing a methodological argument for future study design.
 - Underscored that even patients under regular implant maintenance with inadequate KM carry elevated peri-implantitis risk (OR=2.08), contradicting the view that maintenance compensates for tissue deficiency.
