@@ -15,19 +15,19 @@ Collagen plug + PRP as a simple, low-cost socket preservation approach — split
 
 ## Three-line Summary
 
-Split-mouth prospective study (n=30) comparing collagen plug + PRP vs extraction alone: significant crestal bone height preservation at 3 and 6 months (p<0.001) with collagen plug, but no significant difference in alveolar ridge width.
+Split-mouth prospective study (n=30, 18–30 years, bilateral matching extractions) comparing collagen plug (KOLSPON) saturated with PRP vs extraction alone for socket preservation at 3 and 6 months using RVG (height) and bone calipers (width).
 
-(incomplete)
+Collagen plug + PRP significantly preserved crestal bone height at both time points (p<0.001), but alveolar ridge width showed no significant difference between groups at either time point (p>0.05).
 
-(incomplete)
+The finding that a PRP-saturated collagen plug preserved height but not width indicates it is insufficient as a complete ARP solution; sites requiring both vertical and horizontal maintenance need an additional particulate graft.
 
 ## 세줄요약
 
-분할구강 전향적 연구 (n=30): 콜라겐 플러그+PRP군에서 6개월 치조골 높이 유의하게 보존 (p<0.001), 치조골 폭경은 양군 간 유의차 없음.
+분할구강 전향적 연구 (n=30, 18–30세, 좌우 대칭 발치 부위): RVG (높이) 및 골 캘리퍼 (폭경)로 3·6개월에 콜라겐 플러그 (KOLSPON) + PRP vs 발치단독을 비교.
 
-(incomplete)
+치조정 골높이는 처치군에서 3·6개월 모두 유의하게 보존되었으나 (p<0.001), 치조제 폭경은 양군 간 어느 시점에도 유의차 없었다 (p>0.05).
 
-(incomplete)
+PRP를 적신 콜라겐 플러그가 수직은 보존하나 수평은 보존하지 못한다는 결과는, 수직·수평 모두 보존이 필요한 부위에서 입자형 이식재 추가가 필요함을 시사한다.
 
 ## 1. Document Information
 
@@ -82,7 +82,7 @@ Split-mouth prospective study (n=30) comparing collagen plug + PRP vs extraction
 | Alveolar ridge width (6 months) | no significant change | no significant change | p>0.05 (NS) |
 
 - Collagen plug + PRP significantly preserved crestal bone height in both dimensions
-- Width preservation was not significant — collagen plug alone (without particulate graft) cannot maintain buccal plate volume
+- Width preservation was not significant — PRP-saturated collagen plug (without particulate graft) did not maintain ridge width
 - No complications reported; wound healing uneventful at 10 days
 
 ## 5. Limitations and Future Work
