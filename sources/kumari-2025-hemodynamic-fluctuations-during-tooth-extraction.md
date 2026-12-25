@@ -19,19 +19,19 @@ Adds direct intraoperative hemodynamic time-course data (SBP/DBP/HR/SpO2 measure
 
 ## Three-line Summary
 
-Prospective observational study (n=50 normotensive adults) showing SBP, DBP and HR all rise significantly (P=0.0001) during local-anesthetic injection and tooth extraction under 2% lidocaine + 1:100,000 adrenaline, peaking at extraction and falling below baseline 5 min postoperatively;
+Prospective observational study (n=50 normotensive adults, equal male/female, mean age 45.8 y) measuring SBP, DBP, HR, and SpO2 at 4 timepoints (preop, injection, extraction, 5-min postop) under 2% lidocaine + 1:100,000 adrenaline; hypertensives were excluded.
 
-authors recommend anxiolysis/sedation caution for anxious and hypertensive patients.
+All hemodynamic parameters varied significantly across time (P=0.0001): SBP/DBP/HR peaked at the extraction step (SBP 128 mmHg, HR 84.6 bpm), then fell by 5 min postop, with SBP and HR below baseline (SBP 122 mmHg, HR 76.5 bpm) but DBP slightly above it; SpO2 remained stable (~97–98%); females showed larger BP rises.
 
-(incomplete)
+This normotensive reference curve provides a baseline for estimating the steeper expected response in true hypertensives, supporting the rationale for anxiolysis and intraoperative BP monitoring in at-risk patients.
 
 ## 세줄요약
 
-전향적 관찰연구 (정상혈압 성인 50명): 2% 리도카인 + 1:100,000 아드레날린 하 발치 시 수축기·이완기 혈압과 심박수가 마취주사·발치 단계에서 유의하게 상승(P=0.0001)해 발치 시점에 최고치를 보이고 술후 5분에 기저치 이하로 회복 — 불안·고혈압 환자에서는 진정/항불안제 사용 권고.
+전향적 관찰연구(정상혈압 성인 50명, 남녀 동수, 평균 45.8세) — 2% 리도카인 + 1:100,000 아드레날린 하 발치 시 4시점(술전·주사·발치·술후 5분)에서 SBP·DBP·HR·SpO2 측정; 고혈압 환자 제외.
 
-(incomplete)
+모든 혈역학 지표가 시간에 따라 유의하게 변화(P=0.0001): SBP·DBP·HR은 발치 단계에서 최고치(SBP 128 mmHg, HR 84.6 bpm), 이후 술후 5분에 하강 — SBP·HR은 기저치 아래(SBP 122 mmHg, HR 76.5 bpm), DBP는 기저치보다 약간 높음; SpO2 안정(97–98%); 여성에서 BP 변화폭 더 큼.
 
-(incomplete)
+이 정상혈압 기준 곡선은 고혈압 환자의 더 큰 반응을 추정하는 참고 기준이 되며, 불안 환자·고혈압 환자에서 항불안 처치 및 술중 혈압 모니터링의 근거를 지지한다.
 
 ## 1. Document Information
 
@@ -71,7 +71,7 @@ Overall means (Table 2), all four parameters P=0.0001 across timepoints:
 | HR (bpm) | 80.9±4.18 | 81.1±1.38 | 84.6±4.73 | 76.5±3.76 |
 | SpO2 (%) | 97.5±0.67 | 97.9±0.48 | 98.0±0.53 | 98.1±1.08 |
 
-- **SBP**: rises through injection and extraction, falls below baseline postop; larger swing in females.
+- **SBP**: rises through injection and extraction, falls below baseline postop (DBP stays slightly above); larger swing in females.
 - **DBP**: significant time-variation; greater rise in females.
 - **HR**: peaks at extraction (84.6 bpm), then drops below baseline postop (76.5 bpm); pattern consistent across genders.
 - **SpO2**: clinically stable (~97–98%) throughout, though statistically significant.
