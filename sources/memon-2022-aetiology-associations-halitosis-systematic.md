@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Systematic review (19 studies, 2014–2020) concluding that 80–90% of halitosis is intra-oral in origin, with coated tongue, periodontal disease, and poor oral hygiene as the leading factors.
+Systematic review of 19 empirical studies (2014–2020; 12 cross-sectional, 2 RCTs, 5 case-control) synthesizing the causes and associations of halitosis.
 
-(incomplete)
+Eighty to ninety percent of halitosis originates intra-orally (principally coated tongue, periodontal disease and poor oral hygiene); 10–20% is extra-oral (ENT, H. pylori, systemic disease); VSC chemistry differentiates the source.
 
-(incomplete)
+Coated tongue should be the primary clinical target in halitosis management; dimethyl sulphide elevation signals an extra-oral cause requiring systemic investigation.
 
 ## 세줄요약
 
-체계적 문헌고찰(19편, 2014–2020): 구강 악취의 80–90 %는 구강내 원인(설태·치주질환·구강위생 불량)이며, 10–20 %는 구강외 전신질환에 기인함.
+구취 원인·연관성을 평가한 19편(2014–2020; 횡단 12·RCT 2·환자대조 5) 체계적 문헌고찰.
 
-(incomplete)
+구강내 원인(설태·치주질환·구강위생 불량)이 80–90%를 차지하며, 설태·치주질환·구강위생 불량이 주된 요인; 10–20%는 이비인후과·H. pylori·전신질환 등 구강외 원인.
 
-(incomplete)
+VSC 화학적 특성이 원인 감별 도구: 메탄티올·황화수소 = 구강내, 다이메틸설파이드 상승 = 구강외 기원; 설태 관리가 임상적 1차 목표.
 
 ## 1. Document Information
 
@@ -44,7 +44,7 @@ Systematic review (19 studies, 2014–2020) concluding that 80–90% of halitosi
 
 1. Provides a structured taxonomy of halitosis aetiology: physiologic vs. pathologic (intra-oral vs. extra-oral).
 2. Confirms the 80–90% intra-oral origin figure with contemporary evidence from 2014–2020.
-3. Identifies coated tongue (tongue coating) as the single most consistently cited intra-oral factor across study designs.
+3. Identifies coated tongue (tongue coating) as the a principal intra-oral factor.
 4. Maps extra-oral causes to ENT disorders, gastrointestinal/renal conditions, systemic diseases (Helicobacter pylori, viral hepatitis B, Parkinson's disease, allergic rhinitis).
 5. Notes that VSC chemistry differs by source: methyl mercaptan + hydrogen sulphide → intra-oral; dimethyl sulphide → extra-oral.
 
@@ -63,7 +63,7 @@ Systematic review (19 studies, 2014–2020) concluding that 80–90% of halitosi
 ### Intra-oral factors (80–90% of cases)
 | Factor | Evidence base |
 |---|---|
-| Coated tongue (tongue coating) | Consistently identified across all 3 study designs (cross-sectional, RCT, case-control) |
+| Coated tongue (tongue coating) | Principal intra-oral factor |
 | Periodontal disease | Cross-sectional + case-control; pathogens: *P. gingivalis*, *T. forsythia*, *T. denticola*, *Prevotella* spp. |
 | Poor oral hygiene | Cross-sectional; associated with higher VSC levels |
 | Higher saliva viscosity | Cross-sectional (Komori et al. 2016) |
