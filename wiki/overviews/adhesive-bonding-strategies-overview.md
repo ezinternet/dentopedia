@@ -35,7 +35,7 @@ source_wiki:
 > - **3D 프린팅 크라운 본딩**: 알루미나 분사(airborne particle abrasion) 전처리 시 밀링 재료와 동등한 결합력; HF·실란 추가 시 더 강함 (Kagaoan 2024 SR, 6 in-vitro).
 > - **Stamp technique**: 인택트 교합면을 flowable resin index로 복제 후 와동 형성 → 형태 재현성 향상 (Kim 2026, case report). 미세·협소 와동에 적응, 광범위 MOD엔 부적합.
 > - **유니버설/무HEMA 확장(2026-06)**: HEMA/BPA-free 및 2-step 무HEMA 유니버설 접착제는 Clearfil SE Bond 2 수준 내구성 도달 가능(50k thermocycle); 침식 상아질엔 papain 탈단백이 self-etch µTBS 향상·안정화 (Tang 2024, Tsujimoto 2022, Sirirangsee 2025).
-> - **자가접착 레진시멘트**: MDP/CaF 함유 시멘트가 비-MDP보다 지르코니아 결합 우위 (Mahrous 2020).
+> - **자가접착 레진시멘트**: MDP/CaF 함유 시멘트(TheraCem)가 비-MDP 시멘트(RelyX Unicem)보다 지르코니아 결합 우위 (in vitro, 제품 1:1 비교; Mahrous 2020).
 > - **임상 ladder**: ①러버댐 격리 1순위(오염이 결합력 결정자) → ②시스템 선택(2-step SE는 오염 내성, 3-step E&R은 장기 µTBS 우위) → ③간접수복 전처리(세라믹 HF+실란, 지르코니아 분사+MDP primer, 3D크라운 분사) → ④오염 시 대응(2-step은 maintain, 1-step은 decontamination).
 > - **유니버설 접착제 브랜드 선택 NMA (Karaduman 2026, SR+NMA 82편, 22종)**: 자가산부식(Self-Etch, S-E) 최고 = G2-Bond Universal (G2BU, 표면적 순위 곡선하 면적 (Surface Under the Cumulative Ranking curve, SUCRA) 5.86%); 산부식(Etch-and-Rinse, E-R) 최고 = Zipbond Universal (ZU, SUCRA 6.32%); 노화 후 최저 = G-Premio Bond (G-Premio Bond, GPB), Futurabond U (FU, 전 모드 최저); Clearfil Universal Bond Quick (CUBQ)는 E-R 노화 후 급락(SUCRA 94.17%) — 단기 S-E는 괜찮지만 장기 E-R 주의.
 > - **혼성층(hybrid layer) 품질 → µTBS 직접 예측**: SEM 나노누출(nanoleakage)이 낮을수록 즉각 결합강도(µTBS) 높음 — 2-step 자가부식(Clearfil SE Bond) 최우수, 1-step E&R(Adper Single Bond)은 완전한 콜라겐 노출에도 불구하고 최대 나노누출·최저 결합강도 (Salvio 2013, in-vitro). 2-step SE 우위의 기계론적 확증.
@@ -276,7 +276,7 @@ Papers that cite this overview but were not yet covered above.
 
 자가접착 레진시멘트(지르코니아·간접수복 합착):
 - [[resin/theracem-bisco-product-reference]] — TheraCem(BISCO) 제품 reference
-- [[resin/mahrous-2020-mdp-caf-self-adhesive-resin-cement-microshear]] — MDP/CaF 시멘트가 비-MDP보다 결합 우위. [확인 in-vitro]
+- [[resin/mahrous-2020-mdp-caf-self-adhesive-resin-cement-microshear]] — MDP/CaF 시멘트(TheraCem)가 비-MDP 시멘트(RelyX Unicem)보다 결합 우위. [확인 in-vitro]
 - [[resin/muller-2022-resin-cements-zirconia-bulk-ageing]] — 지르코니아 합착 적층기법·mould·노화 영향. [확인 in-vitro]
 - [[resin/deniz-2025-dual-cure-self-adhesive-cement-cytotoxicity]] — dual-cure 시멘트 세포독성: 광중합<자가중합. [확인 in-vitro]
 
