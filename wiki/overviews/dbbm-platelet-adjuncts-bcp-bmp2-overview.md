@@ -88,7 +88,7 @@ In the unique clinical scenario of alveolar defect grafting during concurrent or
 - GCF IL-1β: significantly lower (anti-inflammatory)
 - DBB root resorption: 1.87× the empty control — a significant safety concern unique to the OTM context
 
-The DBB root resorption signal is the most clinically actionable finding: rigid, non-resorbing DBB particles under orthodontic compressive forces create localized stress concentration at the root-PDL-graft interface, driving external root resorption. Fast-resorbing BioCaP particles are progressively replaced by bone, eliminating this stress concentrator.
+The DBB root resorption signal is the most clinically actionable finding, though from one dog study: BioCaP did not differ significantly from DBB in root resorption, and stress concentration around slow-resorbing particles is only a possible explanation [inference; not stated in Jiang 2020].
 
 This axis currently has one animal study (n=9 beagles, 3 groups); human data do not yet exist for BioCaP.
 
