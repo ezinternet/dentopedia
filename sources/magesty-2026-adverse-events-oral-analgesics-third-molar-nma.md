@@ -19,19 +19,19 @@ Existing analgesics pages emphasize NSAID *efficacy* and serious long-term safet
 
 ## Three-line Summary
 
-Frequentist network meta-analysis of 28 RCTs (5306 third-molar patients): single-dose NSAID monotherapy ranked least safe by SUCRA (86.5%), but very low–low certainty and a high placebo adverse-event rate point to a predominant nocebo effect rather than true NSAID harm.
+Frequentist NMA of 28 RCTs (5,306 third-molar extraction patients) comparing 7 analgesic-class regimens + placebo on medication-related adverse events.
 
-(incomplete)
+NSAID monotherapy ranked least safe by SUCRA (86.5%) and placebo ranked second (81.7%); the NSAID+non-opioid+opioid triple combination ranked safest (15.5%).
 
-(incomplete)
+Certainty was very low to low; the authors read the high placebo event rate as a predominant nocebo effect and the NSAID signal as likely minor transient events, and keep NSAIDs first-line on efficacy grounds.
 
 ## 세줄요약
 
-28개 RCT(5306명, 하악 제3대구치 발치)의 빈도주의 네트워크 메타분석: 단회 경구 NSAID 단독요법이 SUCRA 안전성 순위에서 가장 위험(86.5%)했으나 근거 확실성은 매우 낮음~낮음이고 위약군 이상반응 빈도도 높아, 실제 NSAID 위해보다 노세보(nocebo) 효과가 주된 기전으로 해석됨.
+28개 RCT(5,306명, 하악 제3대구치 발치) 네트워크 메타분석 — 7개 진통제 약물군+위약의 이상반응을 비교한 SUCRA 분석.
 
-(incomplete)
+NSAID 단독군이 SUCRA 안전성 최하위(86.5%)였고 위약이 2위(81.7%)였으며, NSAID+비마약성+마약성 3제 병용군이 최상위(15.5%)로 가장 안전했다.
 
-(incomplete)
+근거 확실성이 매우 낮음~낮음이고 위약군 이상반응도 높아 저자들은 위약군의 높은 이상반응을 노세보 효과로, NSAID 신호를 대체로 경미·일시적 사건으로 해석하며 효능을 근거로 NSAID 1차 선택을 유지한다.
 
 ## 1. Document Information
 
