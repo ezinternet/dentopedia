@@ -1,110 +1,104 @@
 ---
 title: "Medication-related osteonecrosis of the jaw: an evidence-based 2025 position statement from a Korean multidisciplinary task force"
-authors: "Jin-Woo Kim, Sung-Hye Kong, Jae-Young Kim, Mi Kyung Kwak, et al.; The Committee for the Korean Position Paper on MRONJ (5 Korean Societies)"
+authors: "Jin-Woo Kim, Sung-Hye Kong, Jae-Young Kim, Mi Kyung Kwak, Jun-Young Kim, Ji-Hyeon Oh, Hyung-Youl Park, BeomTaek Kim, Young-Kyun Lee, Jeong Joon Han, Moon-Young Kim, Yong Jun Choi, Yong-Dae Kwon, Kwang-Sup Song, Beom-Jun Kim, Sun-Jong Kim, Seung-Hoon Baek, Dong Ock Lee, Han Seok Choi, Ha Young Kim, Tae-Geon Kwon; Committee for the Korean Position Paper on MRONJ"
 year: 2025
 doi: "10.5125/jkaoms.2025.51.6.333"
 pmid: "41466542"
+pmcid: "PMC12766015"
 category: [drug/mronj]
 source_collection: pubmed-text
-full_text: false
-source_url: https://www.jkaoms.org/journal/view.html?doi=10.5125%2Fjkaoms.2025.51.6.333
+full_text: true
+source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12766015/
 text_path: /Users/oracleneo/llm-wiki/papers/kim-2025-medication-related-osteonecrosis-jaw-evidence.txt
 text_filename: kim-2025-medication-related-osteonecrosis-jaw-evidence.txt
 ---
 
 ## Why Ingested
 
-Ruggiero 2022 (AAOMS)는 미국 기준이라 한국 임상(보험환경·약제 접근성·인구집단) 적용에 공백이 있었음. Kim 2025는 한국 5개 학회 공동 다학제 합의로 작성된 최초의 한국형 MRONJ 포지션 스테이트먼트로, 특히 IV zoledronate의 drug holiday 타이밍(≥6-12개월)과 denosumab 수술 전 timing(3-4개월)을 국내 코호트 데이터 기반으로 명확히 제시했다. [[drug/mronj/ruggiero-2022-aaoms-mronj-position-paper-update]]의 한국 임상 적용판이자, [[drug/mronj/kwon-2023-mronj-position-papers-what-changed]]에서 비교 대상이었던 국제 statement들을 통합·한국화한 결정판.
+Ruggiero 2022 (AAOMS)는 고정된 휴약 기간을 제시하지 않아, 한국 5개 학회의 약제별 권고를 보유하기 위해 인제스트. 2026-12-25 PMC 전문으로 교체. → [[drug/mronj/ruggiero-2022-aaoms-mronj-position-paper-update]] · [[drug/mronj/kwon-2023-mronj-position-papers-what-changed]]
 
 ## Three-line Summary
 
-Korean 5-society multidisciplinary consensus position statement (2025) developed by systematic review plus 3-round Delphi expert survey, incorporating a 600,000-patient Korean nationwide bisphosphonate cohort (MRONJ prevalence 0.04%).
+Position statement of five Korean societies (20 experts, literature review and three rounds of formal surveys) on prevention, diagnosis and treatment of medication-related osteonecrosis of the jaw (MRONJ).
 
-Drug-class-specific prophylactic drug holiday recommendations: oral BP 2 months pre-procedure; IV zoledronate 6–12 months; denosumab 3–4 months post-last-dose; Stage 1 conservative management failed in 91.3% — early surgery now recommended at all stages; CTX explicitly not useful.
+Before invasive dental procedures: a 2-month holiday may be considered for alendronate, risedronate or ibandronate (oral or IV) with prolonged use or risk factors; 6–12 months for IV zoledronate (elective); surgery 3–4 months after the last denosumab injection; antiresorptive resumption waits about 6–8 weeks.
 
-Korea-specific thresholds (e.g., IV BP holiday benefit only from ≥12 months) differ from AAOMS 2022; teriparatide (6-month adjunct RCT) carries the strongest evidence for MRONJ resolution.
+In established MRONJ a planned denosumab delay should not exceed 3 months; evidence on therapeutic holidays conflicts, and the holiday advice is consensus rather than trial evidence.
 
 ## 세줄요약
 
-한국 5개 학회 공동 2025 MRONJ 포지션 스테이트먼트 — 체계적 문헌고찰 + 3라운드 델파이 합의, 60만 명 코호트(MRONJ 유병률 0.04%) 포함.
+한국 5개 학회(전문가 20명, 문헌 검토와 3회 설문)의 약물관련 악골괴사(Medication-Related Osteonecrosis of the Jaw, MRONJ) 예방·진단·치료 포지션 스테이트먼트.
 
-약제별 예방적 drug holiday: oral BP 2개월, IV zoledronate 6-12개월, denosumab 마지막 투여 후 3-4개월; Stage 1 보존치료 91.3% 실패 → 전 병기 수술 권장; CTX 비유용 확인.
+침습적 치과 시술 전: alendronate·risedronate·ibandronate(경구·정맥)는 장기 복용이나 위험인자가 있으면 2개월 휴약을 고려, 정맥 zoledronate(선택적 시술)는 6–12개월, 데노수맙(Denosumab)은 마지막 주사 3–4개월 후 시술; 골흡수억제제 재개는 약 6–8주 보류.
 
-한국 특이 임계값(IV BP 효과 ≥12개월 이후), AAOMS 2022와 차이 있음; teriparatide 6개월 보조 요법이 가장 강한 RCT 근거.
+발생한 MRONJ의 치료 중 데노수맙 연기는 3개월을 넘기지 않음; 치료적 휴약의 근거는 상충하며, 휴약 권고는 임상시험이 아닌 합의 수준.
+
+## Key Quotes
+
+- "For patients with prolonged BP therapy or significant risk factors, a drug holiday of 2 months before an invasive dental procedure may be considered." — Recommendations for bisphosphonates
+- "a substantially longer holiday of approximately 6-12 months is recommended before any elective invasive dental procedure" — Recommendations for bisphosphonates
+- "Schedule invasive dental procedures ideally 3-4 months after the last denosumab dose." — Recommendations for denosumab
+- "resumption of BP therapy should be delayed for about 6-8 weeks" — Post-intervention period
+- "should not exceed 3 months from the originally scheduled date" — Recommendations for resumption of therapy
 
 ## 1. Document Information
 
-- **Journal**: J Korean Assoc Oral Maxillofac Surg (JKAOMS) 2025;51(6):333-353
-- **Published**: 2025-12-31
-- **Societies**: Korean Society for Bone and Mineral Research, Korean Association of Oral and Maxillofacial Surgeons, Korean Association of Maxillofacial Plastic and Reconstructive Surgeons, Korean Society of Osteoporosis, Korean Endocrine Society
-- **Method**: Systematic literature review + 3 rounds of formal Delphi-type surveys
-- **Funding/COI**: Not reported in abstract
+- **Journal**: J Korean Assoc Oral Maxillofac Surg 2025;51(6):333-353
+- **DOI**: 10.5125/jkaoms.2025.51.6.333
+- **Institution**: task force of five Korean academic societies
 
 ## 2. Key Contributions
 
-- **Korean drug holiday specificity**: Provides concrete timings tailored to each drug class (not just "may consider" as in AAOMS 2022), including Korean nationwide cohort data showing IV zoledronate risk doesn't appreciably decline until 6 months, significant reduction only ≥12 months
-- **Denosumab timing**: Explicitly recommends scheduling invasive dental procedure 3-4 months after last Dmab dose (bone turnover declining, before rebound fracture risk window at 6-9 months) — clearer than AAOMS 2022
-- **SERM bridge strategy**: Recommends interim raloxifene for high-fracture-risk patients requiring extended Dmab holiday — novel vs AAOMS 2022
-- **Stage 1 surgery advocacy**: Among 92 Stage 1 lesions managed conservatively, 91.3% still had exposed bone and many progressed — supports surgical intervention even at Stage 1
-- **Diagnostic 8-week addendum**: Allows MRONJ diagnosis without the 8-week wait criterion if necrotic bone is confirmed clinically or radiographically
+- Drug-specific prophylactic holiday table, where AAOMS 2022 gives no fixed duration
+- Diagnosis allowed before 8 weeks when necrotic bone is confirmed; Stage 0 retained
+- Resumption rules after MRONJ surgery, including a limit on denosumab delay
 
 ## 3. Methodology and Architecture
 
-- **Design**: Multidisciplinary consensus — systematic literature review + 3-round formal expert survey (Delphi-type)
-- **Population**: Korean clinical context — aging population, Korean insurance/drug formulary environment
-- **Evidence synthesis**: International evidence (AAOMS, JBMR, MASCC) + Korean-specific cohort data (600,000 BP patient nationwide cohort; Korean IV BP timing cohort)
-- **Scope**: Prevention, diagnosis (criteria + staging), epidemiology, pathogenesis, risk factors, drug holidays (prophylactic + therapeutic), treatment modalities, sequential therapy strategies
+- Literature reviews and three rounds of formal surveys; 20 experts from five societies
 
 ## 4. Key Results and Benchmarks
 
-**Epidemiology (Korean data)**:
-- Korean nationwide cohort (600,000 BP patients): 254 MRONJ cases = 0.04% prevalence
-- Oral BPs: 0.10% prevalence, 36.6/100,000 person-years incidence
-- Denosumab (osteoporosis): 0-0.18% prevalence; FREEDOM-extension 10yr 0.3% (5.2/10,000 patient-years)
-- Cancer/bone metastases (zoledronate): 0.7-4.0%; Xgeva: 0.8-2.0%; real-world 5-12.6%
-- BP→Dmab switch: significantly higher risk than monotherapy
+**Prophylactic holiday before invasive dental procedures (Table 3)**
 
-**Drug holiday recommendations (Table 3)**:
-| Drug | Prophylactic holiday | Post-op resumption |
+| Drug | Before the procedure | Healing period after |
 |---|---|---|
-| Oral BP (low risk/short use) | None | 6-8 weeks |
-| Oral BP (prolonged/high risk factors) | 2 months before | 6-8 weeks |
-| IV Zoledronate (elective) | 6-12 months before | 6-8 weeks |
-| Denosumab | 3-4 months after last dose | 6-8 weeks |
+| Alendronate, risedronate, ibandronate (oral and IV) | 2 months, to be considered with long-term use or other systemic risk factors | 6–8 weeks |
+| IV zoledronate (elective procedure) | 6–12 months | 6–8 weeks |
+| Denosumab | operate 3–4 months after the last injection | 6–8 weeks |
 
-**Drug holiday evidence**: SR 2022 RR 0.73 (95% CI 0.51-1.06) — not statistically significant. Korean IV BP cohort: ibandronate risk declines ~90 days; zoledronate not until 6 months, significant ≥12 months.
+Low-risk patients with short BP exposure and no other risk factor: in general no change of regimen; inform about the small long-term risk.
 
-**Prevention**: Pre-treatment dental evaluation reduces MRONJ by 77.3% in cancer patients (meta-analysis cited).
+**Evidence behind prophylactic holidays**: a 2022 systematic review found relative risk 0.73 (95% CI 0.51–1.06), not significant; a 2023 review found no lower incidence with short interruption; one newer study found lower risk with more than 3 months among patients exposed over 2 years. In a Korean nationwide IV BP cohort, risk began to fall about 90 days after ibandronate, and after zoledronate only from 6 months, significant at 1 year or more.
 
-**Conservative vs surgical (Stage 1)**: 91.3% of conservatively managed Stage 1 cases still had exposed bone; many progressed.
+**Therapeutic holiday in established MRONJ**
+- For: patients stopping BP at diagnosis resolved about six months sooner (Hinson); a Korean retrospective study of 54 patients linked a longer holiday (median 9 months) to better surgical prognosis; a meta-analysis of 13 studies reported complete cure 85% with vs 56.4% without.
+- Against: large Japanese retrospective studies found holidays of 60 to 180 days did not improve surgical results; other reports found no resolution from stopping zoledronate or denosumab.
 
-**Therapeutic drug holiday**: Meta-analysis (13 studies) — complete cure 85% with holiday vs 56.4% without. Korean retrospective (54 MRONJ patients): longer holiday (median 9 months) → better surgical prognosis.
+**Resumption after MRONJ surgery (Table 4)**: minimum 6–8 weeks. High risk (oncologic, very high imminent fracture risk): resume promptly after stable soft-tissue cover. Lower-risk osteoporosis: may extend until complete resolution. Denosumab: delay no more than 3 months past the scheduled date (at most 9 months from the last injection).
 
-**CTX**: NOT recommended for MRONJ risk assessment — large-scale studies and meta-analyses show it is not a reliable predictor.
+**Treatment**: surgery should be considered at all stages, including Stage 1, particularly if the lesion persists or affects quality of life. A cited study found exposed bone still present in 91.3% of 92 conservatively managed Stage 1 lesions. Teriparatide has the most robust evidence among adjuncts (randomized trial, 20 µg daily for 6 months with surgery).
 
-**Teriparatide**: Strongest adjunctive evidence — RCT: 6-month teriparatide (20 µg/day) + surgery promoted MRONJ resolution significantly vs surgery alone.
+**Diagnosis**: exposed or probeable bone for more than 8 weeks, or earlier if necrotic bone is confirmed clinically or radiographically; Stage 0 retained; CTX testing not recommended.
+
+**Epidemiology as reviewed**: in osteoporosis, BP prevalence 0.01–0.10%, denosumab 0–0.18%; a 2008 Korean multicentre study of about 600,000 BP users found 254 cases (0.04%); zoledronate for bone metastases 0.7–4.0%.
 
 ## 5. Limitations and Future Work
 
-- Consensus-based; drug holiday recommendations rest on relatively sparse RCT data — the underlying SR (RR 0.73, not significant) does not definitively prove benefit
-- Korean-specific: applicability may differ in non-Asian populations
-- No direct RCT evidence for SERM bridging strategy; proposed based on mechanism
-- Drug holiday duration for denosumab in oncology patients is extrapolated; high fracture risk makes prolonged holiday dangerous
+- Consensus by expert survey; agreement rates and voting are not reported in the full text.
+- Prophylactic holiday evidence is inconclusive; pooled estimate not significant.
+- The abstract states early surgery "across all stages"; the body says it should be considered, and Table 1 says "can be considered" for Stage 1.
+- The Korean, Japanese and pooled studies are reported as the statement cites them; they were not checked here. Supplementary tables are not held.
 
 ## 6. Related Work
 
-- Ruggiero 2022 (AAOMS) — primary international guideline this statement extends to Korean context
-- JBMR/MASCC 2022 position statements — compared and integrated
-- FREEDOM-extension trial — Dmab 10-year incidence data cited
-- Korean nationwide BP cohort — IV BP timing data backbone of zoledronate recommendation
-- Hwang 2023 Korean retrospective (54 MRONJ patients) — drug holiday prognosis data
+- [[drug/mronj/ruggiero-2022-aaoms-mronj-position-paper-update]] — the AAOMS statement this one responds to; AAOMS gives no fixed holiday duration
+- [[drug/mronj/kwon-2023-mronj-position-papers-what-changed]] — how international position papers changed
+- [[drug/mronj/masri-2026-therapeutic-window-timing-dentoalveolar]] — cohort data on timing after denosumab
 
 ## 7. Glossary
 
-- **MRONJ**: Medication-Related Osteonecrosis of the Jaw
-- **BMA**: Bone-Modifying Agent (includes BPs and denosumab)
-- **Stage 0**: Non-specific symptoms without exposed bone (retained in Korean staging)
-- **Drug holiday (prophylactic)**: Pausing antiresorptive before invasive dental procedure
-- **Drug holiday (therapeutic)**: Pausing antiresorptive after MRONJ diagnosis to facilitate healing
-- **SERM**: Selective Estrogen Receptor Modulator (e.g., raloxifene) — proposed interim agent during denosumab holiday to buffer rebound fracture risk
-- **Rebound fracture risk window**: 6-9 months after last Dmab dose — VF risk spikes if holiday extends beyond this
+- **MRONJ**: medication-related osteonecrosis of the jaw
+- **Prophylactic drug holiday**: pausing antiresorptive therapy before an invasive dental procedure
+- **Therapeutic drug holiday**: pausing it after MRONJ diagnosis
+- **SERM**: selective estrogen receptor modulator, a possible interim drug in a long denosumab holiday
