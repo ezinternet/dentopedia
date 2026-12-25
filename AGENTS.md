@@ -70,7 +70,7 @@ OpenCode V2는 `CLAUDE.md`를 대체 파일로 읽지 않습니다 — `AGENTS.m
 그다음 **반드시** `python3 scripts/source-fidelity-check.py {stem} --new` 로 원문과 대조한다.
 ERROR가 있으면 원문을 다시 읽고 고친 뒤 커밋한다 (`## Key Quotes` 양식 포함 — `INGEST.md` Step 3.5).
 
-이어서 **페이지를 쓰지 않은 에이전트**로 원문과 뜻을 한 번 더 대조한다 (`INGEST.md` Step 3.6).
+이어서 **페이지를 쓰지 않은 에이전트**로 원문과 뜻을 한 번 더 대조한다 (`INGEST.md` Step 3.6). 기록이 없으면 새 페이지의 커밋이 차단된다.
 
 ### evidence_level 유효값 (전체 목록 — 이외 값은 lint FAIL)
 
