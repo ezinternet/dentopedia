@@ -22,26 +22,26 @@ relations:
 
 SR+MA of 7 RCTs (205 patients, 279 implants) isolating the effect of adding collagen to bone-grafting material in the jumping gap of immediate implant placement, using Cochrane ROB 2.0.
 
-Adding collagen significantly improved buccal bone thickness (MD −0.43 mm, 95% CI −0.72 to −0.41) and esthetic score (MD −1.23, 95% CI −1.90 to −0.55), with no significant difference in implant failure rate or soft-tissue thickness.
+In the results section, adding collagen to the graft did not significantly change buccal plate width versus graft alone (2 trials, MD 0.11); the buccal-plate (MD 0.27) and esthetic-score (MD 1.23) benefits come from the comparison with no grafting material, and implant failure did not differ.
 
-Grafting the jumping gap with a collagen-containing bone substitute is preferable for buccal-bone and esthetic preservation in immediate implants, though two of seven RCTs had high risk of bias.
+The abstract and conclusion credit collagen with a buccal-thickness (MD 0.43) and esthetic advantage that the paper's own collagen-versus-graft results do not show [inference]; two of seven RCTs had high risk of bias.
 
 ## 세줄요약
 
 즉시식립 Jumping Gap에 골이식재 단독 대비 골이식재 + 콜라겐 병용 효과를 분석한 RCT 한정 SR+MA(7편, 205명·279 임플란트, Cochrane ROB 2.0 평가).
 
-콜라겐 추가군에서 협측 골두께(MD −0.43 mm)와 심미 점수(MD −1.23)가 유의하게 개선되었고, 임플란트 실패율과 연조직 두께는 차이가 없었다.
+결과 절에서는 콜라겐을 더해도 골이식 단독 대비 협측 골판 폭에 유의차가 없었음(2편, MD 0.11); 협측 골판(MD 0.27)·심미 점수(MD 1.23)의 이득은 이식재를 넣지 않은 경우와의 비교에서 나온 것이며, 임플란트 실패는 차이 없음.
 
-콜라겐 함유 이식재 사용이 협측 골 및 심미 보존에 유리하지만, 7편 중 2편은 비뚤림 위험이 높아 근거의 질에 주의가 필요하다.
+초록·결론은 콜라겐의 협측 골두께(MD 0.43)·심미 이득을 말하지만 콜라겐 대 골이식 단독 비교 결과는 이를 보여주지 않음 [추론]; 7편 중 2편은 비뚤림 위험이 높음.
 
 ## Summary
 
-This systematic review and meta-analysis pooled 7 RCTs (205 patients, 279 implants) to isolate the effect of **collagen** when used together with bone-grafting material in the jumping gap of immediate implant placement. Collagen incorporation conferred a significant advantage on buccal bone thickness and pink-esthetic outcomes, while implant failure rate and soft-tissue thickness were unaffected. The authors conclude that grafting the gap with a collagen-containing bone substitute is preferable for hard-tissue and esthetic preservation in immediate implants.
+This systematic review and meta-analysis included 7 RCTs (205 patients, 279 implants) on bone grafting with or without collagen at immediate implant placement. The abstract credits collagen with a buccal-thickness and esthetic advantage, but the results section shows no significant difference in buccal plate width between collagen-containing graft and graft alone; the benefits reported are for grafting versus no grafting [inference]. Treat the paper's collagen conclusion with caution.
 
 ## Key Contributions
 
-- Isolates the collagen variable in immediate-implant gap grafting via an RCT-only meta-analysis.
-- Demonstrates a measurable buccal-bone and esthetic benefit attributable to collagen.
+- Attempts to isolate the collagen variable in immediate-implant gap grafting with RCTs only.
+- The direct collagen-versus-graft comparison did not show a buccal-bone benefit [inference].
 - Shows no failure-rate or soft-tissue-thickness penalty from collagen addition.
 
 ## Methodology
@@ -54,8 +54,8 @@ This systematic review and meta-analysis pooled 7 RCTs (205 patients, 279 implan
 
 - Implant failure: no significant difference (95% CI 0.17–11.84).
 - Soft-tissue thickness: no significant difference.
-- Buccal bone thickness: MD −0.43 mm (95% CI −0.72 to −0.41), favoring collagen.
-- Esthetic score: MD −1.23 (95% CI −1.90 to −0.55), favoring collagen.
+- Collagen + graft vs graft alone: buccal plate width no significant difference (2 trials, MD 0.11); implant survival 100% in both.
+- Versus no grafting (comparison 1): buccal plate MD 0.27, esthetic score MD 1.23 favoring grafting. The abstract's collagen advantage (MD 0.43) conflicts with the results section [inference].
 
 ## Related Papers
 
