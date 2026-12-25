@@ -15,7 +15,7 @@ tags: [cold-plasma, UDP, root-canal-irrigation, NaOCl, endodontics, RCT, PAI, VA
 
 ## Three-line Summary
 
-First prospective parallel-group RCT pilot (n=28, 14 per group, 4-month follow-up, Hallym University Sacred Heart Hospital, Korea) comparing underwater discharge plasma (UDP; PLAZEN RCT® device) to 6% NaOCl as root canal irrigants in adults requiring root canal treatment.
+First prospective parallel-group RCT pilot (30 randomised, 28 analysed, 14 per group, 4-month follow-up, Hallym University Sacred Heart Hospital, Korea) comparing underwater discharge plasma (UDP; PLAZEN RCT® device) to 6% NaOCl as root canal irrigants in adults requiring root canal treatment.
 
 VAS pain scores and PAI periapical healing scores were comparable between groups at 4 months (PAI: UDP 1.66±0.79 vs NaOCl 1.43±0.62, p=0.401); numerically lower clinical success in the UDP group (71.4% vs 92.9%) was non-significant (p=0.326), likely reflecting underpowering (power=0.65); no adverse effects were observed.
 
@@ -23,7 +23,7 @@ UDP generates bactericidal ROS (<40°C) within the aqueous canal environment via
 
 ## 세줄요약
 
-성인 근관치료 환자를 대상으로 한 최초의 수중방전 플라즈마(UDP; PLAZEN RCT®) vs 6% NaOCl 비교 전향적 평행군 RCT 파일럿(n=28, 한국 한림대학교성심병원, 4개월 추적).
+성인 근관치료 환자를 대상으로 한 최초의 수중방전 플라즈마(UDP; PLAZEN RCT®) vs 6% NaOCl 비교 전향적 평행군 RCT 파일럿(30명 배정·28명 분석, 한국 한림대학교성심병원, 4개월 추적).
 
 4개월 시점 VAS 통증·PAI 치근단 치유 모두 두 군 간 유의한 차이 없음(PAI: UDP 1.66±0.79 vs NaOCl 1.43±0.62, p=0.401); UDP 임상 성공률 수치상 낮음(71.4% vs 92.9%)이나 비유의(p=0.326, 통계력 부족); 부작용 없음.
 
