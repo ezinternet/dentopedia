@@ -19,19 +19,19 @@ text_filename: leung-2022-update-on-dental-luting.txt
 
 ## Three-line Summary
 
-Narrative review of dental luting materials covering 7 cement families (zinc oxide eugenol, zinc phosphate, zinc polycarboxylate, GIC, RMGIC, hybrid CaAl/GI, resin cements), classifying them by chemistry/bonding/indication and detailing properties, clinical indications, and recent modifications.
+Narrative review (University of Hong Kong, 2022) classifying 7 dental luting cement families (ZOE/non-eugenol, zinc phosphate, polycarboxylate, GIC, RMGIC, hybrid CaAl/GI, and resin cements) by chemistry, bonding mechanism, and clinical indication.
 
-(incomplete)
+No single cement fulfills every ideal requirement; key trade-offs include resin cements' highest strength but technique sensitivity vs GIC's fluoride release but low flexural strength; dual-cured resin cements may have degree of conversion as low as 10.82% without light curing, requiring up to 120 s illumination.
 
-(incomplete)
+Cement selection must match restoration type: conventional resin for all-ceramic/veneers, self-adhesive resin for general indirect restorations (not veneers/RBBs), and GIC/RMGIC for metal/metal-ceramic where aesthetics are secondary.
 
 ## 세줄요약
 
-치과 luting 재료 7종(산화아연유지놀·인산아연·폴리카르복실레이트·GIC·RMGIC·칼슘알루미네이트하이브리드·레진시멘트)을 화학조성·결합기전·임상적응증으로 분류하고 각 재료의 속성·적응증·최신 개량을 정리한 서술적 종설.
+치과 luting 시멘트 7종(ZOE/non-eugenol, 인산아연, 폴리카르복실레이트, GIC, RMGIC, 하이브리드 CaAl/GI, 레진 시멘트)을 화학조성·결합기전·임상적응증으로 분류한 서술적 종설(홍콩대학교, 2022).
 
-(incomplete)
+모든 이상적 조건을 만족하는 시멘트는 없음; 레진 시멘트는 강도·접착력 최고이나 술식 민감성 있음, GIC는 불소 방출되나 굴곡강도 낮음; 듀얼큐어 레진은 광조사 없이 중합변환율 10.82%까지 낮아져 최대 120초 조사 필요.
 
-(incomplete)
+보철 종류에 따른 시멘트 선택 필요: 전통 레진→전세라믹/비니어, 자접착 레진→일반 간접수복물(비니어·RBB 제외), GIC/RMGIC→금속·금속도재관.
 
 ## 1. Document Information
 
