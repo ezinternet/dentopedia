@@ -21,7 +21,7 @@ Retrospective cohort (n=98 patients, 195 implants, mean 37.8 months) examining h
 
 Horizontal distance <1 mm significantly increased bleeding on probing (BOP) and interproximal radiographic bone loss for bone-level (BL) implants, while tissue-level (TL) implants showed no significant proximity effect at any distance.
 
-When placing BL implants, ≥1 mm horizontal clearance from the adjacent root is necessary to protect interproximal bone; TL implants may tolerate closer proximity because the implant-abutment junction sits coronal to the bone crest.
+When placing BL implants, ≥1 mm horizontal clearance from the adjacent root is necessary to protect interproximal bone; TL implants showed no such effect (the junction position is a likely explanation [inference]).
 
 ## 세줄요약
 
@@ -29,7 +29,7 @@ When placing BL implants, ≥1 mm horizontal clearance from the adjacent root is
 
 수평 거리 <1 mm에서 골수준(Bone-Level, BL) 임플란트에서만 탐침출혈(Bleeding on Probing, BOP) 및 치간 방사선학적 골소실이 유의하게 증가했으며, 조직수준(Tissue-Level, TL) 임플란트는 어느 거리에서도 유의한 영향 없음.
 
-BL 임플란트 식립 시 인접 치근과 최소 ≥1 mm 수평 이격이 치간 골 보호에 필요하며, TL 임플란트는 임플란트-지대주 연결부(Implant-Abutment Junction, IAJ)가 골능 상방에 위치하므로 근접 거리의 영향이 상쇄된다.
+BL 임플란트 식립 시 인접 치근과 최소 ≥1 mm 수평 이격이 치간 골 보호에 필요하며, TL 임플란트에서는 그런 영향이 없었다(임플란트-지대주 연결부 위치가 이유일 수 있음 [추론]).
 
 ## Summary
 
