@@ -44,7 +44,7 @@ relations:
 > - 사람 근거가 갈리는 지점 = **결핍의 중증도**. 양성 신호는 거의 전부 **중증 결핍(<10~20 ng/mL)** + 동반위험(흡연·치주염·당뇨)에 몰려 있다.
 > - 위험 쪽 정량: Mohsen 2024(전향, 143부위) — 조기실패 전체 7%이나 **<10 ng/mL에서 46.2%** vs >30 ng/mL 4.5%·10~30 ng/mL 2.3%; Miron 2025 — 결핍 시 조기실패 **최대 4배**; Dulinska 2025 — 결핍군 임플란트 주위 골소실 유의 증가.
 > - 무효 쪽: Francis 2024(전향, 174 임플란트) — **상관 없음**, 실패한 8건이 오히려 비타민 D가 더 높음(42.5 vs 31.9 ng/mL); Buzatu 2024(7편 human·4450 임플란트) — 전반적 유의 연관 없음(평균 소실 8.37%).
-> - 충돌 해석: 무효 연구는 대체로 **비타민 D 충분한 집단**이라 결핍 신호가 희석됨 — "결핍이 위험"과 "충분군에서 무차이"는 모순이 아니라 *용량-반응의 양 끝*.
+> - 충돌 해석: 무효 연구는 대체로 **비타민 D 충분한 집단**이라 결핍 신호가 희석됨 — "결핍이 위험"과 "충분군에서 무차이"는 모순이 아니라 *서로 다른 농도 구간*을 본 결과(Mohsen 2024는 <10 ng/mL에서만 차이, 용량-반응 아님).
 > - 국소도포라는 다른 경로: Ayyad 2025 RCT(즉시식립 24개, 국소 칼시트리올 겔) — 6개월 탐침깊이·출혈지수·통증·ISQ(80 vs 75)·골밀도(+18.1% vs +6.4%) 모두 유의 우수 (소규모·단일센터, 전신 vs 국소는 별개 질문).
 > - 근거 한계(Tallon 2024 우산형): 메타분석 부재, 선택적 보고, 기준치·용량·결과지표 불일치 — 그래서 "보충하면 좋아진다"는 인과는 아직 약함.
 > - 임상 takeaway: ① 고위험(흡연·당뇨·치주염·재발 실패·중증 골다공증) 환자는 **술전 25(OH)D 선별** ② **중증 결핍(<10~20 ng/mL) 교정 후 식립** ③ 충분군에 루틴 보충은 근거 없음 — 게다가 과잉(>70 ng/mL)은 *적극적 위험*이라 보충의 목표는 정상범위 복귀이지 최대화가 아니다 ④ 비타민 D는 골질·1차 안정성을 대체하지 못함 — [[overviews/bone-quality-implant-risk-modification-overview]]의 위험 축에 *부가* 레버로 본다.
@@ -70,7 +70,7 @@ Pre-surgical 25(OH)D screening and correction of severe deficiency (<10–20 ng/
 
 Vitamin D is biologically tied to bone metabolism (calcium homeostasis, osteoblast differentiation, immunomodulation), so a pro-osseointegration role is mechanistically plausible. This page draws on 11 papers spanning the full evidence ladder, and they do **not** all agree. This page resolves the apparent contradiction.
 
-**The signal is real but conditional.** Across the human studies, the association between low vitamin D and implant failure appears almost exclusively at the **severe-deficiency end** and is amplified by co-morbid risk (smoking, periodontitis, diabetes). Where populations are vitamin-D-replete, no association is detectable. The two "negative" studies and the "positive" studies are therefore best read as opposite ends of a dose–response curve, not as a true conflict.
+**The signal is real but conditional.** Across the human studies, the association between low vitamin D and implant failure appears almost exclusively at the **severe-deficiency end** and is amplified by co-morbid risk (smoking, periodontitis, diabetes). Where populations are vitamin-D-replete, no association is detectable. The two "negative" studies and the "positive" studies are therefore best read as sampling different ranges of vitamin D status, not as a true conflict.
 
 **The curve also has an upper bound.** Duarte 2025 (narrative review) frames the relationship as U-shaped rather than monotonic: excess is its own risk, with hypervitaminosis D (>70 ng/mL) reported at a 21.1-fold increase in peri-implant bone loss. This does not change the deficiency-end reading above, but it does retire the implicit assumption that higher 25(OH)D is simply safer, and it converts "do not routinely supplement" from a null-benefit argument into one with a harm ceiling behind it.
 
