@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Split-mouth RCT (20 patients / 60 teeth, 4 groups) finding 980-nm diode laser alone produced the lowest VAS at 1 month, but no significant between-group difference remained at 3 months.
+RCT (20 patients, 60 cervical hypersensitive teeth, 4 groups: 980-nm diode laser, Gluma, laser+Gluma, untreated control) assessing VAS to cold and air blast over 3 months.
 
-(incomplete)
+Diode laser alone produced the greatest short-term relief (lowest VAS at 1 month, P<0.05 between groups); all active groups converged by 3 months with no significant between-group difference (P>0.05).
 
-(incomplete)
+Laser confers early benefit for DH but superiority over Gluma is not maintained at 3 months; the small sample (n=20) limits generalizability.
 
 ## 세줄요약
 
-RCT(20명·60치, 4군): 980 nm 다이오드 레이저 단독이 1개월 시점 VAS가 가장 낮았으나 3개월에는 군간 유의차 소실.
+RCT(20명·60치, 4군: 980 nm 다이오드 레이저·Gluma·레이저+Gluma·대조군): 3개월간 냉자극·기류 VAS 비교.
 
-(incomplete)
+다이오드 레이저 단독이 1개월에서 가장 낮은 VAS(군간 P<0.05); 3개월에는 모든 활성 군이 수렴하여 군간 유의차 없음(P>0.05).
 
-(incomplete)
+레이저는 초기 DH 완화 우수하나 3개월 장기 우월성 미확인; n=20의 소규모 샘플이 일반화를 제한.
 
 ## 1. Document Information
 - International Dental Journal, 2024. Accepted 20 Mar 2024.
