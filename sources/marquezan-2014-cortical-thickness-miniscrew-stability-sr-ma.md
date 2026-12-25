@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Systematic review + meta-analysis (12 studies) finding a positive association between orthodontic miniscrew primary stability and cortical thickness (pooled r=0.409 for primary-stability studies;
+SR+MA (15 candidates → 12 included) pooling the correlation between cortical thickness and orthodontic miniscrew primary stability.
 
-r=0.338 in human studies).
+Pooled correlation was r=0.409 for studies measuring stability by pull-out strength and r=0.338 for human studies — a moderate positive association confirming thicker cortex predicts more stable miniscrew placement.
 
-(incomplete)
+Cortical thickness becomes an actionable site-selection criterion for anchorage; however, well-designed clinical trials remain scarce, and factor effects at the site level need further study.
 
 ## 세줄요약
 
-체계적 문헌고찰+메타분석(12편) — 미니스크류 일차안정성과 cortical thickness 간 양의 상관(일차안정성 연구 묶음 r=0.409, 인간 연구 r=0.338).
+피질골 두께와 교정용 미니스크류 일차안정성의 상관관계에 대한 SR+MA (15편 후보→12편 포함).
 
-(incomplete)
+통합 상관계수 r=0.409(인발강도로 안정성을 측정한 연구), 인간 연구만 r=0.338 — 피질골이 두꺼울수록 미니스크류가 더 안정적임을 메타분석 수준에서 확인.
 
-(incomplete)
+피질골 두께가 실용적 부위 선택 기준이 됨; 그러나 잘 설계된 임상시험은 아직 부족하며 부위 수준 인자에 대한 추가 연구가 필요.
 
 ## 1. Document Information
 - Angle Orthodontist 2014;84(6):1093–1103.
@@ -44,7 +44,7 @@ r=0.338 in human studies).
 - Subgroups: primary-stability measurement type; human studies.
 
 ## 4. Key Results and Benchmarks
-- Pooled r=0.409 when grouping primary-stability (PS) studies.
+- Pooled r=0.409 when grouping pull-out strength (PS) studies.
 - Pooled r=0.338 in human studies.
 - Positive association between miniscrew primary stability and cortical thickness.
 
