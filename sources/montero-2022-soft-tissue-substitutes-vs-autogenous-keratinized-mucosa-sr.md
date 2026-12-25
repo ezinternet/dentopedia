@@ -149,7 +149,7 @@ Allografts (AlloDerm®) showed the highest individual shrinkage: ~52%. Xenograft
 - High heterogeneity in most meta-analyses (I² often >90%); random-effects estimates require cautious interpretation
 - Seven of 8 porcine collagen matrix studies used Mucograft® only — limited evidence for Mucoderm® and none for other xenografts
 - KM measured by probe/caliper without iodine staining; keratinized attached mucosa (KAM) vs vestibular depth distinctions not consistently evaluated
-- Only one study comparing substitute vs CTG (Lorenzo 2012); the non-inferiority conclusion rests on a single RCT
+- Only one study comparing substitute vs CTG (Lorenzo 2012); the CTG comparison rests on a single RCT
 - Economic costs not evaluated in any included study
 - No long-term (>5 year) RCTs available
 - Controversy remains on whether KM quantity, KAM, or vestibular depth is the key peri-implant health determinant
