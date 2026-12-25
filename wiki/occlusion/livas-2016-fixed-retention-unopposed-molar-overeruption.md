@@ -90,4 +90,4 @@ Like every paper in this cluster, Livas **does not stratify by pulp vitality or 
 
 - [[occlusion/wang-2022-unopposed-molar-overeruption-implant-cbct]] — companion CBCT cohort: overeruption *does* occur (0.43 mm/~9 mo) but mostly < 1 mm.
 - [[occlusion/fan-2026-fixed-dahl-restorations-localized-tooth-wear-sr-ma]] — deliberate relative axial movement (Dahl) — therapeutic counterpart to unwanted overeruption.
-- [[occlusion/mao-2024-occlusal-changes-implant-supported-single-crowns]] — loss/change of occlusal contact over time on the prosthesis side.
+- [[occlusion/mao-2024-occlusal-changes-implant-supported-single-crowns]] — change in relative occlusal force over time on the prosthesis side (it rises on implant crowns).
