@@ -22,7 +22,7 @@ relations:
 
 No significant between-group difference on any modified USPHS parameter at any time point (baseline, 6, 12, 24 months); both groups maintained Alpha scores for retention, gross fracture, and secondary caries throughout.
 
-Plain bulk-fill performs satisfactorily in structurally compromised endodontically treated molars; adding polyethylene-fiber reinforcement provided no measurable clinical advantage at 2 years.
+Plain bulk-fill performs satisfactorily in endodontically treated molars with moderate remaining tooth structure; adding polyethylene-fiber reinforcement provided no measurable clinical advantage at 2 years.
 
 ## 세줄요약
 
@@ -30,7 +30,7 @@ Plain bulk-fill performs satisfactorily in structurally compromised endodontical
 
 기저·6·12·24개월 전 시점에서 모든 modified USPHS 항목의 군간 유의차 없음; 두 군 모두 유지·파절·이차우식에서 Alpha 점수 유지.
 
-구조가 취약한 근관치료 대구치에서도 일반 벌크필은 충분한 성적을 보이며, 폴리에틸렌 섬유강화가 2년 시점에서 측정 가능한 추가 이득을 제공하지 않음.
+잔존 치질이 중등도인 근관치료 대구치에서도 일반 벌크필은 충분한 성적을 보이며, 폴리에틸렌 섬유강화가 2년 시점에서 측정 가능한 추가 이득을 제공하지 않음.
 
 ## Summary
 
