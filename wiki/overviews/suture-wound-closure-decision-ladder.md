@@ -108,7 +108,7 @@ In high-tension GBR/augmentation sites, closure engineering determines regenerat
 | Confidence | 출처 | n | 결론 | 핵심 수치 |
 |---|---|---|---|---|
 | **rct** | [[suture-wound-closure/takadoum-2022-sutureless-socket-technique-third-molars]] | 94 (multicentric) | 모든 결과 유의차 없음(통증·부종·trismus·진통제·QoL; 비열등성 검정 아님); sutureless가 수술시간만 단축. **흡연이 합병증 독립 위험 3.65×** | Day-3 pain p=0.904; 흡연 p=0.0244 |
-| **rct** | [[suture-wound-closure/kumar-2022-suture-versus-sutureless-third-molar-impactions]] | 50 | Sutureless(소형 Szmyd flap)가 24h·48h·5일 통증·부종·trismus 유의 감소; 치주·건성치조와 차이 없음 | p<0.001 |
+| **rct** | [[suture-wound-closure/kumar-2022-suture-versus-sutureless-third-molar-impactions]] | 50 | Sutureless(소형 Szmyd flap)가 통증·부종·trismus 유의 감소(특히 술후 초기); 치주·건성치조와 차이 없음 | p<0.001 |
 | **rct** | [[suture-wound-closure/sen-2024-sutureless-multiple-suture-third-molar-inflammation]] | 101 | 통증·부종·설신경 동등; sutureless가 trismus·지연치유 유의 적음 | — |
 
 **합성 결론** [확인]: 단순 발치와에서 **sutureless는 안전하며 초기 morbidity에서 동등 이상**이다. 단, 효과크기는 작고 multicentric RCT(takadoum)는 완전 동등을 보고하므로, "sutureless가 우월"이 아니라 "**봉합 생략이 손해를 끼치지 않는다**"가 정확한 해석이다. [미검증 — 2 RCT 우월 vs 1 multicentric 동등의 절충]. 흡연자에서는 폐쇄 방식과 무관하게 합병증 risk가 본질적으로 높다(takadoum 3.65×).
