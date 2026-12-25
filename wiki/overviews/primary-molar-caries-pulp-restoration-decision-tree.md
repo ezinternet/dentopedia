@@ -32,7 +32,7 @@ relations:
 > - 치수절단술 술기 보조: **diode laser**는 성공률은 동등하나 치주공간 병적 확대를 유의 감소(Cao 2026, 특히 ZOE 복조 시).
 > - 수복 — 직접: 유구치 II급 와동에서 **고점도 글래스아이오노머(HVGIC, EQUIA Forte) ≈ 지오머(giomer) 주입형 컴포지트** 기능 동등, 지오머는 심미만 우위(Ali Eldin 2026).
 > - 수복 — 크라운: **기성금속관(Stainless Steel Crown, SSC)** 이 표준. **Hall technique(HT, 마취·삭제·우식제거 없이 SSC 봉입)** 가 핵심 — Konukman Turker 2026 RCT서 HT≈modified HT(86.6 vs 92.8%, 24개월), **SSC 적합도(fit)가 성공의 결정 변수**(부적합 시 major failure 40% vs 7.3%).
-> - HT의 환자경험 우위: 전통기법 대비 시술시간 절반(7.1 vs 17.4분)·아동 통증↓·부모 수용성↑(Mohamed 2025).
+> - HT의 환자경험 우위: 전통기법 대비 시술시간 절반(7.1 vs 17.4분)·아동 통증↓·부모 평가↑(편의·시간·만족·재선택; 편안함은 차이 없음)(Mohamed 2025).
 > - 심미 대안 — **기성 지르코니아 크라운(Prefabricated Zirconia Crown, PZC)**: SSC와 성공·유지력 대체로 동등(Chavhan 2026 SR+MA OR 0.96)하나, split-mouth RCT(Muller-Bolla 2025)서 **유지력은 PZC가 유의하게 낮음**(RR 0.95); PZC는 치은건강·심미·부모만족 우위, 단 대합치 마모·비용·기술민감성.
 > - 결정축 요약: 치수상태(가역/비가역)·증상·병소 범위(단면/다면·공동성)·치아(제1 vs 제2유구치)·심미(부모 선호)·아동 협조도·비용. **공동성 다면 우식 = 크라운, 협조 어려운 아동 = Hall, 심미 우선 = 지르코니아/지오머(유지력·비용 감수), 비가역성 치수염 = 펄포토미 고려(근거 약함)**.
 > - 미충족: 비가역성 치수염 펄포토미의 장기·고확실성 RCT 부족, PZC 유지력 개선, modified HT의 major-failure 감소 확증 — 모두 추가 연구 필요.
@@ -82,7 +82,7 @@ The **upstream principle — remove less carious tissue** — is now anchored by
 
 | Comparison | Finding | Evidence |
 |---|---|---|
-| Hall technique (HT, no anaesthesia/prep/caries removal) vs conventional | Faster (7.1 vs 17.4 min), less child pain, better parental acceptability | [[mohamed-2025-conventional-vs-hall-pmc-primary-molars-rct]] |
+| Hall technique (HT, no anaesthesia/prep/caries removal) vs conventional | Faster (7.1 vs 17.4 min), less child pain, better parental ratings (ease, duration, satisfaction, willingness to repeat; comfort NS) | [[mohamed-2025-conventional-vs-hall-pmc-primary-molars-rct]] |
 | HT vs conventional — 12-mo clinical outcomes | Both 100% success and 100% survival (P=1.0, non-inferiority confirmed); HT-induced OVD rise (1.18 mm) self-resolved within 1 month | [[caries/mohamed-2026-preformed-metal-crowns-conventional-vs-hall-rct]] |
 | HT vs modified HT (selective caries removal first) | Equal 24-mo success (86.6% vs 92.8%, NS); **SSC fit decisive** (insufficient → 40% major failure vs 7.3%) | [[konukman-turker-2026-hall-vs-modified-hall-primary-molars-rct]] |
 | Prefabricated zirconia crown (PZC) vs SSC | Comparable retention/success (OR 0.96 NS; RR 0.99) but **PZC retention lower** (RR 0.95) and PZC better gingival health/esthetics | [[chavhan-2026-zirconia-vs-ssc-primary-dentition-sr-ma]]; [[muller-bolla-2025-zirconia-vs-ssc-primary-molars-split-mouth-rct]] |
