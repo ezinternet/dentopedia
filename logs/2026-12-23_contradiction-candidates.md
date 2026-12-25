@@ -7,8 +7,8 @@
 **대상은 키워드에 가장 가까운 링크로 특정한다.** 같은 줄의 나머지 링크는 충돌 표현의 대상이라는 근거가 없어 Tier 2(`AMBIG→`)로 강등된다 — 버리지 않으니 진짜 대상이 강등됐다면 Tier 2에서 찾을 수 있다.
 
 - Tier 1 (대상 지목됨, actionable): **0**
-- Tier 2 (대상 불명/soft, review): **430**
-- (억제됨) 이미 typed 엣지·supersession 포인터가 있어 제외: **410** · 부정문 제외: **261** · 검토·불필요 대장: **445** · 동일 줄 비최근접으로 Tier 2 강등: **38**
+- Tier 2 (대상 불명/soft, review): **450**
+- (억제됨) 이미 typed 엣지·supersession 포인터가 있어 제외: **410** · 부정문 제외: **261** · 검토·불필요 대장: **433** · 동일 줄 비최근접으로 Tier 2 강등: **38**
 
 ## Tier 1 — 판단 후 엣지 달 후보 (page → 지목된 target)
 
@@ -229,6 +229,14 @@
   - **근거 문장**: 1st Global Consensus for Clinical Guidelines (GCCG) 2025 — single-round survey of 116 experts from 43 countries on edentulous maxilla rehabilitation with sinus lift/bone augmentation. Contains dedicated maintenance section with consensus on annual full-mouth pocket charts (85.4%) and intraoral radiographs (78.5%), against routine CBCT (77.7% disagreement). No consensus on panoramic radiographs. Di
   - ▸ 출발(`brunello-2026-global-consensus-maintenance`) 세줄: 2025년 제1차 글로벌 임상 가이드라인 합의(GCCG) 사전 설문조사: 43개국 217명 전문가 대상, 116명 완료(응답률 53.5%). 무치악 상악 재건(상악동거상/골증대 포함) 94개 진술 중 44개(46.8%) 합의, 4개(4.3%) 강력 합의 도출. 유지관리 섹션: 연 1회 전악 포켓 차트(85.4%)와 치근단 방사선(78.5%) 합의, 루틴 CBCT는 반대(77.7%), 파노라마 방사선은 합의 불성립. 향후 연구 필수 아웃컴으로 수술/보철/생물학적 합병증과 변연골소실 강력 합의.
 
+- `benekou-2025-histological-arp-vs-spontaneous-healing-sr-ma` [bone-regeneration/ridge-preservation] (HIGH-no-target, 'contradict' · 반박·충돌)
+  - **근거 문장**: SR+MA of 22 RCTs (n=816) finds no significant overall benefit of ARP on histological new bone formation vs spontaneous healing (MD −5.86%, p=0.15), but PRF/PRP confers +16.28% (p<0.0001), xenograft+membrane yields −22.47% (p=0.003–0.04, reported inconsistently), and the long-term sensitivity result is internally contradictory (negative MD described as favoring ARP).
+  - ▸ 출발(`benekou-2025-histological-arp-vs-spontaneous-healing-sr-ma`) 세줄: 체계적 고찰 및 메타분석 (Systematic Review + Meta-Analysis, SR+MA) — 22개 무작위대조시험 (Randomized Controlled Trial, RCT) (816명; 치조제 보존술 (Alveolar Ridge Preservation, ARP) 505 / 자연치유 311) — 발치 후 생검으로 확인한 조직형태학적 결과(신생골 형성률·결합조직률·잔존이식재율) 비교; PRISMA 2020, 변량효과 모형, GRADE 중간 확실도. 전체 분석에서 ARP vs 자연치유 
+
+- `benekou-2025-histological-arp-vs-spontaneous-healing-sr-ma` [bone-regeneration/ridge-preservation] (HIGH-no-target, 'contradict' · 반박·충돌)
+  - **근거 문장**: - The >3-month sensitivity result is internally contradictory and should not be used to argue for or against delayed implant placement
+  - ▸ 출발(`benekou-2025-histological-arp-vs-spontaneous-healing-sr-ma`) 세줄: 체계적 고찰 및 메타분석 (Systematic Review + Meta-Analysis, SR+MA) — 22개 무작위대조시험 (Randomized Controlled Trial, RCT) (816명; 치조제 보존술 (Alveolar Ridge Preservation, ARP) 505 / 자연치유 311) — 발치 후 생검으로 확인한 조직형태학적 결과(신생골 형성률·결합조직률·잔존이식재율) 비교; PRISMA 2020, 변량효과 모형, GRADE 중간 확실도. 전체 분석에서 ARP vs 자연치유 
+
 - `ne-2022-treatment-dental-erosion-systematic-review` [dental-erosion] (HIGH-no-target, '뒤집' · 뒤집음)
   - **근거 문장**: 포함 연구가 4편이고 방법이 이질적이며 물만 쓴 음성대조군과 획득피막 (acquired pellicle)이 없어 CPP-ACP 신호는 가설 수준이고, '불소는 효과 없음'으로 일반화하면 안 된다. 스태너스불화물 치약을 우위로 본 상위 수준 우산 리뷰 (umbrella review)를 뒤집지 못한다.
   - ▸ 출발(`ne-2022-treatment-dental-erosion-systematic-review`) 세줄: 체계적 문헌고찰 (Systematic Review, SR; 메타분석 없음): 인간 영구치에 국소 항침식제를 적용하고 인공타액 (artificial saliva) 대조군과 비교한 실험실 연구 (in vitro) 4편만 포함 (표본 n = 35, 150, 40, 36; 522편 검색), 비뚤림 위험 (risk of bias) 3편 낮음·1편 높음. 불소 치약 2편은 인공타액 대비 뚜렷한 항침식 효과가 없었고 (브라질 연구에서 Sensodyne Pronamel과 Elmex Erosion Protecti
@@ -297,6 +305,18 @@
 - `correia-2021-porcine-xenograft-vs-autograft-sinus-lift-rct` [sinus-lift/lateral] (HIGH-no-target, 'in contrast to' · 대조)
   - **근거 문장**: - Documents **complete absence of inflammation or foreign-body reaction** at 6 months for a collagenated porcine xenograft, in contrast to inflammatory infiltrates reported for biphasic calcium phosphate, calcium sulphate, coral HA and bioactive glass.
   - ▸ 출발(`correia-2021-porcine-xenograft-vs-autograft-sinus-lift-rct`) 세줄: 삼중맹검 무작위 split-mouth 임상시험 (연속 12명, 상악동 24개; 포르투갈 포르투, 2013–2017): 2단계 측방창 상악동거상술에서 하악 자가골 (Autogenous Bone, AB) 대 콜라겐 함유 돼지 이종골 (Xenograft) Osteobiol MP3를 6개월 CT·천공 생검 조직형태계측으로 비교. 조직높이 증가는 자가골 7.81 ± 2.34 mm vs 이종골 8.71 ± 2.15 mm (p = 0.26; 재료 효과 p = 0.240, 시간 효과 p < 0.001, 상호작용
+
+- `akbari-2022-maxillary-sinus-mucosal-thickening-ridge-height` [sinus-lift/lateral] (HIGH-no-target, 'contradict' · 반박·충돌)
+  - **근거 문장**: Findings contradict Maska 2017 (no ridge-height association), which may reflect population differences (a wiki comparison). The perforation thresholds the paper mentions (lowest risk at 1.5–2 mm; higher below 0.8 or above 3 mm) are cited from earlier literature, not measured here.
+  - ▸ 출발(`akbari-2022-maxillary-sinus-mucosal-thickening-ridge-height`) 세줄: 후향적 콘빔CT(Cone-Beam CT, CBCT) 연구 (임플란트 후보 141명, 240 상악동 — 양측 99·편측 42): 이란 코호트에서 잔존 치조제 높이(Residual Ridge Height)와 슈나이더 막 점막비후(Mucosal Thickening) 상관 분석. 잔존 치조제 높이가 낮을수록 점막이 두꺼웠다(제2소구치 P=0.046, 제1대구치 P=0.012). 점막비후는 남성에서 많았고(P=0.018/0.001), 편평형 53.7%·용종형 12.1%였으며, 개구부 복합체가 막힌 상악동은
+
+- `akbari-2022-maxillary-sinus-mucosal-thickening-ridge-height` [sinus-lift/lateral] (HIGH-no-target, '상충' · 상충)
+  - **근거 문장**: Maska 2017의 연관 없음 결과와 상충 (인구집단 차이 가능성); 천공 위험 기준(1.5–2 mm 최저, 0.8 mm 미만·3 mm 초과 증가)은 이 연구의 측정값이 아니라 저자가 인용한 선행 문헌이다.
+  - ▸ 출발(`akbari-2022-maxillary-sinus-mucosal-thickening-ridge-height`) 세줄: 후향적 콘빔CT(Cone-Beam CT, CBCT) 연구 (임플란트 후보 141명, 240 상악동 — 양측 99·편측 42): 이란 코호트에서 잔존 치조제 높이(Residual Ridge Height)와 슈나이더 막 점막비후(Mucosal Thickening) 상관 분석. 잔존 치조제 높이가 낮을수록 점막이 두꺼웠다(제2소구치 P=0.046, 제1대구치 P=0.012). 점막비후는 남성에서 많았고(P=0.018/0.001), 편평형 53.7%·용종형 12.1%였으며, 개구부 복합체가 막힌 상악동은
+
+- `sartori-2003-msfa-bio-oss-10year-case-report` [sinus-lift/lateral] (HIGH-no-target, '상충' · 상충)
+  - **근거 문장**: Sartori 등(2003)은 단일 환자에서 Bio-Oss 단독 상악동 거상 후 8개월·2년·10년에 동일 부위에서 trephine biopsy를 얻어 histomorphometry를 시행했다. 결과는 골 조직(골수강 포함) 비율이 29.8% → 69.7% → 86.7%로 단조 증가하고, Bio-Oss 입자는 그에 따라 70% → 30% → 13%로 진행성 흡수됐다. 단일 환자라는 결정적 한계가 있으나 10년 시간 trajectory의 인체 데이터는 매우 드물어, Bio-Oss의 "장기적으로 점진 흡수된다" 명제의 historical 근거. 단, Mordenfeld 2010(n=11, 11년 시점)에서는 "Bio-Oss 입자가 흡수되지 않는다"는 반대 결론이 나옴 — 두 논문의 상충은 graft 조성 차이(
+  - ▸ 출발(`sartori-2003-msfa-bio-oss-10year-case-report`) 세줄: 단일 환자 증례보고: Bio-Oss 단독 상악동거상술 (Maxillary Sinus Floor Augmentation, MSFA) 후 8개월·2년·10년 시점 연속 트레핀 생검 (Trephine Biopsy) 조직형태계측 — 인체 장기 MSFA 리모델링 궤적을 기록한 매우 드문 연구. 골조직 (골수강 포함) 비율 29.8% → 69.7% → 86.7%로 단조 증가; Bio-Oss 입자 ~70% → ~30% → ~13%로 점진적 감소 — 10년에 걸친 완만하지만 진행적인 흡수 시사. Mordenfe
 
 - `dima-2026-sinus-plate-augmentation-method-spam` [sinus-lift/lateral] (SOFT→schiavon-2022-bone-lid-technique-lateral-sinus, 'whereas' · 반면(대조))
   - **근거 문장**: - [[sinus-lift/lateral/schiavon-2022-bone-lid-technique-lateral-sinus]] — same donor bone (the lateral window plate) but the opposite destination: the bone lid is repositioned over the antrostomy as a barrier, whereas SPAM re-fixes it laterally as an onlay shield over a xenograft.
@@ -384,6 +404,10 @@
   - **근거 문장**: 단일치아 (single-tooth) 즉시식립 (Immediate Implant Placement, IIP) vs 지연식립 (Delayed Implant Placement, DIP) 비교 근거를 보강하기 위해 인제스트. 기존 [[immediate-implant/mello-2017-immediate-fresh-extraction-vs-delayed-healed-socket-sr-ma]](단일·다수 임플란트 혼합, 생존율·변연골소실·탐침깊이만 평가)와 [[immediate-implant/garcia-sanchez-2022-immediate-vs-delayed-implant-placement-sr-ma]](RCT 중심, 생존율 유의차 없음)가 같은 임상 질문에 상반된 결론을 내고 있어, **단일치아만을 대상으로 하
   - ▸ 출발(`cosyn-2019-immediate-vs-delayed-single-implant-sr-ma`) 세줄: 체계적 문헌고찰+메타분석 (PRISMA; 2018년 5월까지 검색, 2,589개 제목): 무작위대조시험 (Randomized Controlled Trial, RCT) 3편과 비무작위대조연구 (Non-Randomized controlled Study, NRS) 5편, 종료 시점 단일 임플란트 473개(즉시식립 233, 지연식립 240; 추적 12~96개월). 한 RCT는 위험도가 불명확, 나머지는 모두 높음. 즉시식립 생존율(94.9%)이 지연식립(98.9%)보다 유의하게 낮음(실패율 5.1% vs
 
+- `sanz-2017-bone-graft-gap-immediate-implant-rct` [immediate-implant/gap-grafting] (HIGH-no-target, 'contradict' · 반박·충돌)
+  - **근거 문장**: > Corrected 2026-12-23 against the held original: sample size (n=20), 12-month CBCT follow-up, −0.46 vs −0.84 mm, 100% survival and the ≥3 mm gap threshold were removed because they contradict or are absent from the held abstract.
+  - ▸ 출발(`sanz-2017-bone-graft-gap-immediate-implant-rct`) 세줄: 상악 전치부 즉시식립 임플란트와 발치와 내벽 사이 간극에 10% 콜라겐 함유 소유래골 (DBBM-C)을 충전한 효과를 본 무작위 대조시험, 86명(군당 43명); 초록만 보유. 16주 후 협측 수평 치조제 감소는 이식군 1.1 mm(29%), 비이식군 1.6 mm(38%)(P=0.02); 전치부와 얇은 협측 골판에서 차이가 더 큼. 간극 이식은 수평 흡수를 줄이지만 막지는 못함; 이식 여부를 정할 간극 폭 임계값은 초록에 없음.
+
 - `de-oliveira-neto-2019-immediate-dental-implants-placed-into` [immediate-implant/infected-socket] (HIGH-no-target, 'contradict' · 반박·충돌)
   - **근거 문장**: The authors conclude infection is a real failure risk factor, but the CI lower bound is 1.04, all studies are non-randomized two-group designs at unclear-to-high risk of bias, and infected sites were pooled without acute/chronic or endodontic/periodontal stratification — which contradicts later, larger syntheses reporting no survival difference.
   - ▸ 출발(`de-oliveira-neto-2019-immediate-dental-implants-placed-into`) 세줄: SR+MA (PROSPERO CRD42018092156; 2018년 5월까지 7개 DB; 사람 임상연구 8편·임플란트 935개; Cochrane 비뚤림 위험 전반 불명확, 참여자·시술자 눈가림은 전 연구 high risk)로, 항생제 투여·추적 1년 이상·전신질환 없는 환자만 포함해 감염 vs 비감염 발치와 즉시식립을 비교. 감염 부위의 임플란트 실패 위험비 2.99 (95% CI 1.04–8.56, p=0.04, I²=0%), 연구별 생존율 90.8–100%; 변연골 소실(MD −0.03 mm)
@@ -439,8 +463,8 @@
   - ▸ 출발(`implant-placement-protocol-submerged-one-stage-one-piece-overview`) 세줄: 24편(SR+MA 5[우산리뷰 1 포함], SR 3, RCT 10, 전향 코호트 1, 후향 코호트 1, 동물 2, in-vitro·컴퓨터 모델 2) 종합: 생존율에서는 모든 비교(침습식 vs 비침습식, 1단계 vs 2단계, 원-피스 vs 투-피스)가 비유의이며(예외: Troiano 2018은 비침습식 조기 실패 +2%, Giok 2026 우산리뷰가 이 축을 고확실성 실패 인자로 등급화 — 방향 미기재·Troiano 재평가 가능성) 대부분 검정력 부족이라 동등성의 증거가 아니다; 신규 RCT(Pra
 
 - `smoking-tobacco-periodontal-implant-overview` [overviews] (HIGH-no-target, 'Conflicting Evidence' · 상충 결과)
-  - **근거 문장**: ## Early Failure — Conflicting Evidence (updated 2026-07-08)
-  - ▸ 출발(`smoking-tobacco-periodontal-implant-overview`) 세줄: 흡연·담배제품과 치주/임플란트/발치 위험에 관한 인제스트 완료 19편 종합(2026-11-21; 2026-11-22 +1): 기전·미생물(Apatzidou 2022, Chih 2023, Shibli 2024) → 생존/골소실·임플란트주위염 발생(Mustapha 2022, Fan 2024, Calciolari 2026, Reis 2023) → 제품별 MBL 순위(Vámos 2024, Bangiev 2025) → 용량-반응(Naseri 2020) → 금연 효과(Caggiano 2022) → 수술·발치
+  - **근거 문장**: ## Early Failure — Conflicting Evidence (updated 2026-12-23)
+  - ▸ 출발(`smoking-tobacco-periodontal-implant-overview`) 세줄: 흡연·담배제품과 치주/임플란트/발치 위험에 관한 보유 논문 23편 종합(2026-12-23 갱신): 기전·미생물(Apatzidou 2022, Chih 2023, Shibli 2024) → 생존/골소실·임플란트주위염 발생(Mustapha 2022, Fan 2024, Calciolari 2026, Reis 2023) → 제품별 MBL 순위(Vámos 2024, Bangiev 2025) → 용량-반응(Naseri 2020) → 금연 효과(Caggiano 2022) → 수술·발치 합병증(Wang 2023
 
 - `open-healing-arp-technique-variables-overview` [overviews] (HIGH-no-target, '대비되는' · 대비)
   - **근거 문장**: 같은 맥락에서 Friedmann 2026(전향 증례시리즈, 49명 62부위)은 완전 흡수형 재료(SCLC/HA: 당 가교 콜라겐/수산화인회석 스펀지)로 개방치유(봉합만, 막·판막 없음)를 수행해 전 부위 합병증 없이 치유, 72% 추가 증대 불필요, 6개월 이후 재진입에서 이종골 완전 개조(잔여 이종골 0)를 확인했다. 협측골 ≥50% 잔존이 적응증이며, 대조군 없는 증례시리즈로 비교 결론은 불가하나, Benekou의 pooled 잔존 20.49%와 대비되는 **완전흡수 재료의 open-healing 적용 가능성**을 처음 제시한다. [미검증 — 증례시리즈]
@@ -511,6 +535,11 @@
   - **근거 문장**: **A third meta-analysis sides with Bai — Shibli 2026 (abstract-only).** [[implants/peri-implantitis/shibli-2026-systemic-and-local-antibiotics-in]] (pairwise + network MA, 21 studies, 1,718 implants, search to March 2026, surgical and non-surgical) ranked systemic metronidazole + amoxicillin first for PPD and MBL (especially with surgery), metronidazole alone first in non-surgical treatment, and a
   - ▸ 출발(`peri-implantitis-treatment-modalities-overview`) 세줄: 이 하위 종합은 모체 임플란트주위염 종합의 점막염 예방, 비수술 보조 요법, 수술 표면 오염 제거, 임플란트플라스티, 재건, 전신 항생제·장기 내구성 절을 담는다. 점막염에서는 기계적 제거가 중심이고(RCT 1편에서 구강위생교육만으로 36–39%가 해소됐고 전문가 기구치료가 더 보탰다) 약제·기구 보조제는 일관된 이득이 없으며, 우월한 수술 오염 제거 프로토콜은 없고, 티타늄 브러시는 임플란트플라스티에 뒤지지 않으며, 실제 진료의 1년 성공률은 프로토콜과 무관하게 약 55%다. 재건과 연조직 보조
 
+- `nsaid-aspirin-antiplatelet-interaction-overview` [overviews] (SOFT→romano-2025-nsaid-hypersensitivity-classification-diagnosis-wao, 'whereas' · 반면(대조))
+  - **근거 문장**: - [[drug/analgesics/romano-2025-nsaid-hypersensitivity-classification-diagnosis-wao]] [consensus] — World Allergy Organization statement: cross-reactive reactions follow COX-1 inhibition, whereas drug-specific reactions do not. A different axis from platelet inhibition, but it decides whether a selective COX-2 inhibitor is a safe substitute.
+  - ▸ 출발(`nsaid-aspirin-antiplatelet-interaction-overview`) 세줄: 6편(건강인 약력학 RCT 1편, OA+IHD 환자 RCT 1편, 9종 NSAID 인비트로 스크린 1편, 피라졸리논 인비트로 1편, 아스피린 State-of-the-Art 종설 1편, 셀레콕시브 안전성 umbrella SR+MA 1편) 종합: 특정 NSAID는 혈소판 COX-1 소수성 통로를 경쟁적으로 점유해 아스피린의 비가역적 Ser-529/530 아세틸화를 차단함으로써 항혈소판 효과를 소실시킨다. 이 상호작용은 복용 순서 의존적 — 아스피린 먼저(NSAID 2시간 전)면 NSAID가 하루 1회
+  - ▸ 대상(`romano-2025-nsaid-hypersensitivity-classification-diagnosis-wao`) 세줄: 세계알레르기기구 (World Allergy Organization, WAO) 합의 성명서 (2025): 비스테로이드성 소염진통제 (Non-Steroidal Anti-Inflammatory Drugs, NSAIDs) 과민반응의 분류와 일상 진단 갱신. 반응을 COX-1 억제 기반 교차반응형 표현형 (N-ERD, NECD, NIUAA — 기존 NIUA를 대체하는 새 포괄 용어 — 및 혼합형), 약물특이 면역학적 표현형 (SNIUAA IgE 매개, SNIDHR T세포 매개), 새로 추가된 NSAID-음
+
 - `intraoral-scanner-vs-conventional-impression-accuracy-overview` [overviews] (HIGH-no-target, 'Contradict' · 반박·충돌)
   - **근거 문장**: ## 7. Contradictions and caveats
   - ▸ 출발(`intraoral-scanner-vs-conventional-impression-accuracy-overview`) 세줄: 한 연구 그룹이 같은 계열의 3D 중첩 방법으로 13년간 전통 인상과 구강스캐너 (IOS) 정확도를 잰 5편(Ender 2013·2016×2·2019·2026)을 중심으로, 임플란트 인상 SR 1편과 맥락 논문 2편을 더한 8편 종합. 전통 탄성 인상재 전악 정밀도는 내내 10.6–21 µm였고 IOS는 격차를 일부만 좁혔다: 사분악은 2016년에 이미 동등 (전통 18.8 vs 최우수 IOS 21.7 µm, 3중 트레이 58.5 µm는 대부분의 스캐너보다 나쁨), 전악은 2026년에도 전통 인상
@@ -558,6 +587,11 @@
 - `postop-analgesic-first-line-guideline-opioid-route-overview` [overviews] (HIGH-no-target, '상충' · 상충)
   - **근거 문장**: - **Preemptive IV Ibuprofen이 24h opioid 사용 45% 감소** (위약 대비, p<0.001) — 본 overview §4의 "Third molar preemptive NSAID 무효"(Costa 2015, 경구)와 상충하는 것처럼 보이나, 전신마취 하 대수술(비-치과 general surgery) 데이터가 대부분이라 third molar에 직접 외삽 불가 — **투여 경로(IV vs 경구) 자체의 약동학 차이**(빠른 혈중농도 도달)가 두 결과의 방향 차이를 설명할 가능성.
   - ▸ 출발(`postop-analgesic-first-line-guideline-opioid-route-overview`) 세줄: 이 하위 종합은 모체 술후 진통제 종합의 처방 핵심을 담는다: 1차 ibuprofen + acetaminophen 병용, 투약 패턴, ADA 2024 임상 진료지침, 오피오이드 회피, 정맥투여 NSAID. ibuprofen + acetaminophen 병용이 발치 후 가장 효과적인 비오피오이드 요법이고, 두 약물을 교대로 쓰면 구제 약물 사용이 줄었으며, 오피오이드가 이를 능가한 적은 없다. ADA 2024 지침은 단순 발치 후 오피오이드에 반대하고 외과 발치에서 비오피오이드가 듣지 않을 때만 최
+
+- `regenerative-endodontics-rep-overview` [overviews] (SOFT→vitali-2025-preoperative-factors-prognosis-regenerative-endodontic, 'whereas' · 반면(대조))
+  - **근거 문장**: - [[dental-trauma/vitali-2025-preoperative-factors-prognosis-regenerative-endodontic]] [sr+ma, abstract-only] — meta-analysis of 20 studies: healing exceeded 81% whatever the preoperative factor, whereas root development failed more often after trauma-related necrosis than after an anatomic anomaly (3.59×) and with a pre-existing apical lesion (2.55×), at very low certainty. Consent should separat
+  - ▸ 출발(`regenerative-endodontics-rep-overview`) 세줄: 미성숙 영구치 치수괴사 6편 종합: 재생근관치료(Regenerative Endodontic Procedure, REP)/혈관재생과 무기삼산화물집합체 치근단 폐쇄(MTA Apical Plug, MAP)의 생존율(97.8% vs 97.1%)·성공률(91.3% vs 94.6%)은 동등(Torabinejad 2017 SR+MA, LOW 근거); 그러나 치근 신장·상아질 벽 두께 증가는 REP가 유의 우위(Panda 2022·Stefanidou 2024 두 SR+MA 일치). 소독 약제: 수산화칼슘(Cal
+  - ▸ 대상(`vitali-2025-preoperative-factors-prognosis-regenerative-endodontic`) 세줄: SR+MA (6개 데이터베이스 + 회색문헌; 20편 — 관찰연구 13 + RCT 7; Newcastle-Ottawa 및 Cochrane RoB 2 평가; GRADE; 비율 및 RR 메타분석): 재생근관치료(Regenerative Endodontic Procedure, REP) 예후에 영향하는 술전 인자 규명 — 외상은 REP 대상인 미성숙치 치수괴사의 주요 원인. REP 임상·방사선학적 치유는 술전 인자와 무관하게 81% 초과; 그러나 치근발육이라는 더 어려운 결과지표는 인자에 민감 — 외상성 치
 
 - `immediate-implant-decision-ladder` [overviews] (HIGH-no-target, '뒤집' · 뒤집음)
   - **근거 문장**: > - **Tonetti 2017과 반대 방향 결과의 해석 (2026-12-15)**: 무판막·최대 구개측·간극 이식·즉시 임시수복(Flapless Immediate Implant Placement and Provisionalization, FIIPP) 다기관 증례군(Groenendijk 2023, 3년 83명)은 PES 부적절 2%로 Tonetti RCT의 42%와 대조된다. 대조군 없는 선택 증례라 RCT를 뒤집지 않고, Tonetti가 스스로 꼽은 원인(일차봉합 시도·임시수복 없음)을 바꾼 프로토콜에서는 결과가 좋다는 **조건부** 신호로 읽는다.
@@ -608,7 +642,7 @@
   - ▸ 출발(`hypertension-antihypertensive-implant-outcomes-overview`) 세줄: 고품질 SR+MA(Hamadé 2024; 21,066개, 24편) 기준 고혈압 자체는 임플란트 실패 위험을 유의하게 높이지 않으나(OR 1.100, p=0.671), 진짜 임상 신호는 항고혈압약 복용 여부 — 복용군은 3개 독립 코호트에서 일관되게 정상혈압 대조군보다 낮은 실패율(Wu 2016 HR 0.12; Masri 2024 2.29% vs 4.33%, 단 보정 후 p=.059; Chidiac 2026 HR 0.23). 미복용 고혈압이 최악의 상태(Masri 2024 환자 수준 28.6% vs
 
 - `hypertension-antihypertensive-implant-outcomes-overview` [overviews] (HIGH-no-target, 'counterpoint' · 반대 논점)
-  - **근거 문장**: Seki 2020 is the most important counterpoint in this corpus. In a 7-year TiUnite cohort, antihypertensive users and non-users had **identical implant survival (0 losses in both groups)**, yet the antihypertensive group had dramatically higher **peri-implantitis prevalence**: 26.5% vs 4.7% (OR 7.38, p<0.001). Marginal bone loss was also greater.
+  - **근거 문장**: Seki 2020 is the most important counterpoint in this corpus. In a 7-year TiUnite cohort, antihypertensive users and non-users had **identical implant survival (0 losses in both groups)**, yet the antihypertensive group had dramatically higher **peri-implantitis prevalence**: 26.5% vs 4.7% (implant level, OR 7.38; at patient level 30.8% vs 9.1%, not significant). Marginal bone loss was also greater
   - ▸ 출발(`hypertension-antihypertensive-implant-outcomes-overview`) 세줄: 고품질 SR+MA(Hamadé 2024; 21,066개, 24편) 기준 고혈압 자체는 임플란트 실패 위험을 유의하게 높이지 않으나(OR 1.100, p=0.671), 진짜 임상 신호는 항고혈압약 복용 여부 — 복용군은 3개 독립 코호트에서 일관되게 정상혈압 대조군보다 낮은 실패율(Wu 2016 HR 0.12; Masri 2024 2.29% vs 4.33%, 단 보정 후 p=.059; Chidiac 2026 HR 0.23). 미복용 고혈압이 최악의 상태(Masri 2024 환자 수준 28.6% vs
 
 - `vertical-root-fracture-overview` [overviews] (HIGH-no-target, '상충' · 상충)
@@ -811,6 +845,10 @@
 - `osseodensification-clinical-scenarios-overview` [overviews] (HIGH-no-target, '상충' · 상충)
   - **근거 문장**: - **임상 ↔ 전임상 상충**: 임상 pooling은 densification에 유리하나, **전임상 모델(양·돼지·쥐)은 BIC·골통합 이득을 보이지 않는다.**
   - ▸ 출발(`osseodensification-clinical-scenarios-overview`) 세줄: 이 하위 종합은 모체 골밀도화 종합의 4개 적용 시나리오를 담는다: 상악동저 보강, 좁은 치조능, 저밀도골, 즉시식립. 시나리오별 근거 강도가 다르다. 상악동저 경치조골 적용은 근거가 가장 좋지만 낮은 잔존 골에서 천공 위험이 뚜렷하고, 좁은 능선은 골밀도를 제외하면 이득이 취약하며, 저밀도골은 토크는 확실히 오르나 ISQ는 일관되지 않다. 즉시식립은 보유한 OD 단독 합성이 없고, 철회된 HaeNaem CW-OD 연구는 인용하지 않는다.
+
+- `autogenous-bone-graft-donor-site-selection-overview` [overviews] (HIGH-no-target, '대비되는' · 대비)
+  - **근거 문장**: > - **장골능(ICG)은 "열등"이 아니라 "최후 수단"**: Sethi 2020(173명·190그래프트·869임플란트·최장 23년)는 95%±2.7% 장기 생존을 보고 — 대형 결손에서 구강내로 불충분할 때 여전히 유효한 옵션. 공여부 합병증도 혈청종(seroma)뿐, 보행장애·감각이상은 언급 자체가 없음(McKenna 2022의 "합병증 흔함" 서술과 대비되는 저이환 코호트).
+  - ▸ 출발(`autogenous-bone-graft-donor-site-selection-overview`) 세줄: 자가골이식 **공여부** 선택(재료 선택과는 다른 축) 9편 종합 — 구강내 공여부가 전 추적시점에서 장골능(구외)보다 임플란트 생존율 우수(24개월 98.2% vs 85.9%, p<0.001, 단 연구 1편 제외 후 값; McKenna 2022 SR+MA), 자가골 vs 동종골 블록은 전체적으로 동등(96.23% vs 97.66% NS, Donkiewicz 2021 SR). 장골능(ICG)은 구강내로 부족한 대형 결손의 최후수단으로 여전히 유효(Sethi 2020, 25년·869임플란트, 생존 
 
 - `masticatory-performance-measurement-overview` [overviews] (HIGH-no-target, 'contradict' · 반박·충돌)
   - **근거 문장**: The wrinkle worth remembering: **responsiveness is declared in scope but never synthesised per family**, and the two-coloured-wax section contradicts itself on measurement error. So even the best available appraisal cannot tell you the smallest change that matters.
@@ -1020,6 +1058,19 @@
   - **근거 문장**: - [[oral-surgery/fernandes-2015-immunologic-glycemic-postextraction-t2dm]] — prospective case-control (T2DM n=53 vs controls n=29): even with impaired neutrophil function and poor glycemic control, NO increase in postextraction complications — contradicts intuitive expectation; JADA 2015 Vol 146 Issue 8
   - ▸ 출발(`systemic-disease-ckd-ssc-diabetes-osteoporosis-dental-overview`) 세줄: 소아 CKD·당뇨+골다공증(임플란트)·전신경화증 3종의 구강·치과적 영향을 세 편의 서술적 종설(Elhusseiny 2024, Guadarrama Bello 2026, Sharma 2024)로 종합한 합성 개요. 소아 CKD는 타액 완충으로 우식은 적으나 법랑질 형성저하(31–83%)·치은출혈(95.8%)이 두드러지고; 당뇨는 대사 이상(AGE-RAGE·M1 염증)으로 임플란트 통합을 저해하고 골다공증은 골 구조를 악화(BIC·BV/TV 감소)시키나 조절 양호 시 생존율 >90%; 전신경화증은 소
 
+- `bone-regeneration-protocol-ladder` [overviews] (SOFT→brunello-2026-global-consensus-maintenance, 'disagree' · 불일치)
+  - **근거 문장**: - [[bone-regeneration/brunello-2026-global-consensus-maintenance]] [consensus] — survey of 116 experts on the augmented edentulous maxilla: 44 of 94 statements reached consensus, including annual pocket charting and intraoral radiographs; experts disagreed on routine CBCT follow-up.
+  - ▸ 출발(`bone-regeneration-protocol-ladder`) 세줄: 치조제 보존술 (Alveolar Ridge Preservation, ARP) 4축 결정 ladder 종합 — 자연 치유 흡수(수평 −3.79mm, 수직 −1.24~1.67mm, 6개월; 수평 우세), ARP 효과(수평 1.86–2.19mm 감소), 이식재 비교, 차폐막·연조직봉쇄 조합. 이식재 간 임상 차이는 미미(Bio-Oss ≈ 자가골; 단 코팅 β-TCP는 자연치유보다 나빴음, Jung 2013); 2026-12 성분 네트워크 메타분석(Zhang 2026, 확실성 낮음)은 차폐막을 최대 기여
+  - ▸ 대상(`brunello-2026-global-consensus-maintenance`) 세줄: 2025년 제1차 글로벌 임상 가이드라인 합의(GCCG) 사전 설문조사: 43개국 217명 전문가 대상, 116명 완료(응답률 53.5%). 무치악 상악 재건(상악동거상/골증대 포함) 94개 진술 중 44개(46.8%) 합의, 4개(4.3%) 강력 합의 도출. 유지관리 섹션: 연 1회 전악 포켓 차트(85.4%)와 치근단 방사선(78.5%) 합의, 루틴 CBCT는 반대(77.7%), 파노라마 방사선은 합의 불성립. 향후 연구 필수 아웃컴으로 수술/보철/생물학적 합병증과 변연골소실 강력 합의.
+
+- `cervical-composite-isolation-strategy-overview` [overviews] (HIGH-no-target, '상충' · 상충)
+  - **근거 문장**: > - **코드를 무리하게 깊이 넣지 말 것 (역방향 위험)**: Schätzle (2001, 26년 prospective)은 치은연하 충전 마진이 plaque·치은지수(Gingival Index, GI, 7회 조사 전부 p=0.001)·부착소실을 증가시킴을 보고. 격리를 위해 마진을 억지로 치은연하로 만드는 것은 장기 치주 손해가 될 수 있다 — "격리 위해 깊게"와 "치주 위해 얕게"의 상충.
+  - ▸ 출발(`cervical-composite-isolation-strategy-overview`) 세줄: 20편 종합: 치경부 레진 성공의 결정 변수는 치은압배코드(retraction cord)가 아닌 오염·수분 차단(dry field) — Cochrane SR+MA(Miao 2021)에서 러버댐 수분통제가 6개월 NCCL 레진 생존율 향상(OR 2.29, 낮은 근거수준); 코드는 치은연하 마진에서 열구액(GCF)을 막는 여러 수단 중 하나이며 접착 원칙이 목적. 마진 위치가 코드 필요성을 결정: 치은연상 마진 → 코드 불필요; 치은연하 마진에서 GCF가 새는 경우에만 기계적 압배가 의미 있음; 치은
+
+- `cervical-composite-isolation-strategy-overview` [overviews] (HIGH-no-target, '상충' · 상충)
+  - **근거 문장**: 마진 위치가 코드 필요성을 결정: 치은연상 마진 → 코드 불필요; 치은연하 마진에서 GCF가 새는 경우에만 기계적 압배가 의미 있음; 치은연하 충전 마진은 플라크·치은지수(GI)·부착소실을 증가시킴(Schätzle 2001, 26년 전향, 7회 조사 전부 p=0.001) — "격리 위해 깊게"와 "치주 위해 얕게"의 상충.
+  - ▸ 출발(`cervical-composite-isolation-strategy-overview`) 세줄: 20편 종합: 치경부 레진 성공의 결정 변수는 치은압배코드(retraction cord)가 아닌 오염·수분 차단(dry field) — Cochrane SR+MA(Miao 2021)에서 러버댐 수분통제가 6개월 NCCL 레진 생존율 향상(OR 2.29, 낮은 근거수준); 코드는 치은연하 마진에서 열구액(GCF)을 막는 여러 수단 중 하나이며 접착 원칙이 목적. 마진 위치가 코드 필요성을 결정: 치은연상 마진 → 코드 불필요; 치은연하 마진에서 GCF가 새는 경우에만 기계적 압배가 의미 있음; 치은
+
 - `cervical-composite-isolation-strategy-overview` [overviews] (SOFT→fernandez-2026-direct-restorations-longevity-umbrella-review, 'whereas' · 반면(대조))
   - **근거 문장**: **Axis 7 — Material alternatives when retention keeps failing.** In sclerotic NCCLs restored without mechanical preparation, [[resin-bonding/gostemeyer-2021-glass-hybrid-nanocomposite-sclerotic-nccl-18m-rct]] (18-month interim) and its 3-year report [[resin-bonding/schwendicke-2021-glass-hybrid-composite-nccl-3year-rct]] (both abstract-only) found no survival difference between a glass hybrid and 
   - ▸ 출발(`cervical-composite-isolation-strategy-overview`) 세줄: 20편 종합: 치경부 레진 성공의 결정 변수는 치은압배코드(retraction cord)가 아닌 오염·수분 차단(dry field) — Cochrane SR+MA(Miao 2021)에서 러버댐 수분통제가 6개월 NCCL 레진 생존율 향상(OR 2.29, 낮은 근거수준); 코드는 치은연하 마진에서 열구액(GCF)을 막는 여러 수단 중 하나이며 접착 원칙이 목적. 마진 위치가 코드 필요성을 결정: 치은연상 마진 → 코드 불필요; 치은연하 마진에서 GCF가 새는 경우에만 기계적 압배가 의미 있음; 치은
@@ -1032,6 +1083,15 @@
 - `cervical-composite-isolation-strategy-overview` [overviews] (AMBIG→gostemeyer-2021-glass-hybrid-nanocomposite-sclerotic-nccl-18m-rct, 'whereas' · 반면(대조))
   - **근거 문장**: **Axis 7 — Material alternatives when retention keeps failing.** In sclerotic NCCLs restored without mechanical preparation, [[resin-bonding/gostemeyer-2021-glass-hybrid-nanocomposite-sclerotic-nccl-18m-rct]] (18-month interim) and its 3-year report [[resin-bonding/schwendicke-2021-glass-hybrid-composite-nccl-3year-rct]] (both abstract-only) found no survival difference between a glass hybrid and 
   - ▸ 출발(`cervical-composite-isolation-strategy-overview`) 세줄: 20편 종합: 치경부 레진 성공의 결정 변수는 치은압배코드(retraction cord)가 아닌 오염·수분 차단(dry field) — Cochrane SR+MA(Miao 2021)에서 러버댐 수분통제가 6개월 NCCL 레진 생존율 향상(OR 2.29, 낮은 근거수준); 코드는 치은연하 마진에서 열구액(GCF)을 막는 여러 수단 중 하나이며 접착 원칙이 목적. 마진 위치가 코드 필요성을 결정: 치은연상 마진 → 코드 불필요; 치은연하 마진에서 GCF가 새는 경우에만 기계적 압배가 의미 있음; 치은
+
+- `diabetic-patient-immediate-implant-decision` [overviews] (HIGH-no-target, 'contradict' · 반박·충돌)
+  - **근거 문장**: **The contradiction that shapes the answer.** Andrade 2021 (SR+MA, 5 quantitative studies) found **no survival penalty** for immediately *loaded* implants in type 2 DM — even in uncontrolled (high-HbA1c) patients (RR 1.08, 95% CI 0.87–1.33). Taken alone, this reads as "HbA1c is not a gate." But Al-Ansari 2022 — a large meta-analysis (89 studies, 68,290 implants) — reports a real diabetic failure s
+  - ▸ 출발(`diabetic-patient-immediate-implant-decision`) 세줄: 당뇨 환자 즉시식립 가부를 여러 논문으로 종합한 페이지: DM은 절대 금기가 아니며, 결정은 **HbA1c 밴드(<8%/8–9%/≥9%)** 와 **부위(상악은 당뇨 실패 유의, 하악은 비유의)** 로 갈린다 — 두 SR+MA는 단기·하악 생존에선 일치하나 상악·장기 위험에선 충돌한다. 즉시식립(IIP)에 특화한 리(Li) 2026 SR+MA는 혈당조절 수준과 무관하게 생존율이 동등함을 재확인했으나, 변연골소실·탐침출혈은 혈당조절이 나쁠수록 유의하게 악화됨을 보였다. 에베네저 Ebenezer 20
+
+- `diabetic-patient-immediate-implant-decision` [overviews] (SOFT→meza-mauricio-2019-diabetes-implant-failure-peri-implant, 'whereas' · 반면(대조))
+  - **근거 문장**: - [[implants/survival/meza-mauricio-2019-diabetes-implant-failure-peri-implant]] [sr] — umbrella review of 12 systematic reviews: none of the three meta-analyses found a significant difference in implant failure between diabetic and non-diabetic patients, whereas peri-implantitis risk appeared higher. Half of the reviews were critically low quality.
+  - ▸ 출발(`diabetic-patient-immediate-implant-decision`) 세줄: 당뇨 환자 즉시식립 가부를 여러 논문으로 종합한 페이지: DM은 절대 금기가 아니며, 결정은 **HbA1c 밴드(<8%/8–9%/≥9%)** 와 **부위(상악은 당뇨 실패 유의, 하악은 비유의)** 로 갈린다 — 두 SR+MA는 단기·하악 생존에선 일치하나 상악·장기 위험에선 충돌한다. 즉시식립(IIP)에 특화한 리(Li) 2026 SR+MA는 혈당조절 수준과 무관하게 생존율이 동등함을 재확인했으나, 변연골소실·탐침출혈은 혈당조절이 나쁠수록 유의하게 악화됨을 보였다. 에베네저 Ebenezer 20
+  - ▸ 대상(`meza-mauricio-2019-diabetes-implant-failure-peri-implant`) 세줄: 당뇨병(DM)과 임플란트 합병증에 관한 체계적 문헌고찰 12편을 종합한 엄브렐라 리뷰(umbrella review) — MEDLINE/EMBASE/JBI/Cochrane/PROSPERO, 1990~2018년 5월, AMSTAR 2로 방법론적 질 평가. DM 환자의 임플란트 생존율 83.5~100%, 실패율 0~14.3%; "임플란트 실패"를 평가한 메타분석 3편 모두 DM 대 비DM 간 유의한 차이 없음; 반면 임플란트주위염(peri-implantitis, 임플란트 주위 골소실) 위험은 DM에서 
 
 - `pulp-stones-clinical-overview` [overviews] (HIGH-no-target, 'contradict' · 반박·충돌)
   - **근거 문장**: Three SR/MAs report positive associations with cardiovascular disease (OR 3.35), calcified atherosclerotic plaques (OR 1.70) and kidney stones (1.97), but the evidence is observational, confounded and of very low certainty, the kidney-stone finding is contradicted by another SR/MA, and no held paper tested pulp stones as a screening test.
@@ -1076,6 +1136,11 @@
 - `oral-microbiome-biofilm-dysbiosis-synthesis` [overviews] (HIGH-no-target, '반박' · 반박)
   - **근거 문장**: 구강 미생물·바이오필름 논문 42편 통합(2026-12-21 thesis 갱신; Socransky 1998 complex paradigm + Costerton 1999 biofilm paradigm 2개 historical foundation 포함): 3축 — ①매트릭스(EPS/matrixome): glucan이 caries 바이오필름 핵심 virulence, 국소 산성 미세환경(pH 4.5–5.5) 2시간 이상 지속; ②생태(microbiome): ~1,000종·부위당 ~50종, 건강=generalist·질환=specialist(Baker 2024가 종수준 biogeography로 정밀화); ③병인(dysbiosis): 치주염은 keystone pathogen P. gingivalis(<0.01%)가 주도
   - ▸ 출발(`oral-microbiome-biofilm-dysbiosis-synthesis`) 세줄: 구강 미생물·바이오필름 논문 42편 통합(2026-12-21 thesis 갱신; Socransky 1998 complex paradigm + Costerton 1999 biofilm paradigm 2개 historical foundation 포함): 3축 — ①매트릭스(EPS/matrixome): glucan이 caries 바이오필름 핵심 virulence, 국소 산성 미세환경(pH 4.5–5.5) 2시간 이상 지속; ②생태(microbiome): ~1,000종·부위당 ~50종, 건강=gener
+
+- `oral-microbiome-biofilm-dysbiosis-synthesis` [overviews] (SOFT→kniha-2026-zirconia-titanium-microbial-anterior-rct, 'whereas' · 반면(대조))
+  - **근거 문장**: - [[implants/surface/kniha-2026-zirconia-titanium-microbial-anterior-rct]] [rct] — split-mouth RCT (n=20, 12 months): zirconia implants had higher alpha diversity than titanium, whereas beta diversity did not differ. Supragingival samples only.
+  - ▸ 출발(`oral-microbiome-biofilm-dysbiosis-synthesis`) 세줄: 구강 미생물·바이오필름 논문 42편 통합(2026-12-21 thesis 갱신; Socransky 1998 complex paradigm + Costerton 1999 biofilm paradigm 2개 historical foundation 포함): 3축 — ①매트릭스(EPS/matrixome): glucan이 caries 바이오필름 핵심 virulence, 국소 산성 미세환경(pH 4.5–5.5) 2시간 이상 지속; ②생태(microbiome): ~1,000종·부위당 ~50종, 건강=gener
+  - ▸ 대상(`kniha-2026-zirconia-titanium-microbial-anterior-rct`) 세줄: 분할구 무작위대조시험 (Split-mouth RCT, n=20명 완전무치악 하악, 12개월, 16S rRNA 시퀀싱): 지르코니아 (Straumann PURE)와 티타늄 SLactive 오버덴처 임플란트의 상부치은 미생물상 비교(3·6·12개월). 12개월 시점 지르코니아에서 알파 다양성 유의하게 높음(p<0.05), Actinobacteria·레드 컴플렉스 병원균 감소 경향; 베타 다양성 (Beta Diversity)은 두 재료 간 유의한 차이 없음(PERMANOVA NS). 치은연상 샘플링만 
 
 - `cr-co-micp-measurement-chain-verification-overview` [overviews] (HIGH-no-target, 'contradict' · 반박·충돌)
   - **근거 문장**: | Rani 2024 | In vitro (JPBS 3-pp supplement) | 10 records/material, mock prep 46-48 | record **material** | Aluwax 0.939 vs polyether (Ramitec) 0.136, PVS 0.152–0.165 deviation from control — wax ≈6× worse; F(4,45)=261.5, p<0.001; **but** the 3 elastomers are indistinguishable (p=0.90–0.99), contradicting the paper's own "polyether is best"; **unit never stated** |
@@ -1122,13 +1187,13 @@
   - ▸ 출발(`antibiotics-comprehensive-overview`) 세줄: 근관치료·치주치료·구강외과·임플란트를 아우르는 24편 종합: 항생제는 전신 증상 동반 감염에만 적응, 염증성 치수염(SIP)에는 금지 (Lockhart 2019 ADA CPG, Tampi 2019 SR+MA). 치주치료 보조 전신 항생제는 CAL 0.3-0.4mm 개선이나 근거 질 "약함" (Botelho 2025 우산형 고찰); 술전 단일 Amoxicillin 2g이 구강외과 표준, 24시간 초과 연장은 AMR만 증가. 약물 선택: Amoxicillin 1차(치명 0.1/million), Cli
 
 - `conservative-access-cavity-biomechanics-overview` [overviews] (HIGH-no-target, 'contradict' · 반박·충돌)
-  - **근거 문장**: Synthesis of 11 papers (9 core, 2 in-vitro added 2026-12) resolving an apparent contradiction in conservative access cavity (CEC) biomechanics: pooled analyses report a significant fracture-resistance advantage for CEC over traditional endodontic cavities (TEC) — SUCRA 51.4% vs 15.3%, ~562 N difference (Motiwala 2022, 10 molar studies, n=456); SMD 2.61, 95% CI 1.47–3.74, p<0.001 (Mrinalini 2024, 1
+  - **근거 문장**: Synthesis of 11 papers (9 core, 2 in-vitro added 2026-12) resolving an apparent contradiction in conservative access cavity (CEC) biomechanics: pooled analyses report a significant fracture-resistance advantage for CEC over traditional endodontic cavities (TEC) — SUCRA 51.4% (2nd) vs last, ~562 N difference (Motiwala 2022, 10 molar studies, n=456); SMD 2.61, 95% CI 1.47–3.74, p<0.001 (Mrinalini 20
   - ▸ 출발(`conservative-access-cavity-biomechanics-overview`) 세줄: 논문 11편(네트워크 메타분석 1·쌍대 메타분석 2·체계적 고찰 3·통제 체외연구 3, 2026-12 추가 체외연구 2) 종합 — 보존적 접근와동 (Conservative Endodontic Cavity, CEC) 생역학의 겉보기 모순을 해소: 풀링 분석은 CEC가 전통 접근와동 (Traditional Endodontic Cavity, TEC)보다 파절저항이 유의하게 높다고 보고하는 반면(Motiwala 2022 — 누적순위곡선하면적 (Surface Under the Cumulative Ranki
 
 - `nsaid-hypersensitivity-analgesic-selection-overview` [overviews] (SOFT→nsaid-aspirin-antiplatelet-interaction-overview, 'unlike' · 다름)
   - **근거 문장**: - **Aspirin antiplatelet** — [[overviews/nsaid-aspirin-antiplatelet-interaction-overview]] already flags celecoxib as **not** interfering with low-dose aspirin's cardioprotection (unlike ibuprofen/naproxen). So for a **cardiac patient on low-dose aspirin who is NSAID-hypersensitive**, celecoxib is consistent on both axes — provided the aspirin hypersensitivity itself has been phenotyped (a true as
   - ▸ 출발(`nsaid-hypersensitivity-analgesic-selection-overview`) 세줄: 보고된 "NSAID 알러지"·"아스피린 알러지"는 하나의 진단이 아니라 표현형(phenotype) 질문이다 — 병력 3문항과, 애매하면 경구 아스피린 유발검사로 표현형을 정하고, 그 표현형이 다른 NSAID·선택적 COX-2 억제제·아세트아미노펜 중 무엇이 치과 진통에 안전한지를 결정한다. 결정적 갈림길은 교차반응형(화학적으로 무관한 NSAID 2종 이상 반응, 또는 천식·비용종·만성두드러기 환자의 반응 — COX-1 억제·비IgE 기전으로 모든 강력 COX-1 억제제 금기)과 약물특이형(한 가지
-  - ▸ 대상(`nsaid-aspirin-antiplatelet-interaction-overview`) 세줄: 6편(건강인 약력학 RCT 1편, OA+IHD 환자 RCT 1편, 9종 NSAID 인비트로 스크린 1편, 피라졸리논 인비트로 1편, 아스피린 State-of-the-Art 종설 1편, 셀레콕시브 안전성 umbrella SR+MA 1편) 종합: 특정 NSAID는 혈소판 COX-1 소수성 통로를 경쟁적으로 점유해 아스피린의 비가역적 Ser-529/530 아세틸화를 차단함으로써 항혈소판 효과를 소실시킨다. 이 상호작용은 복용 순서 의존적 — 아스피린 먼저(NSAID 2시간 전)면 완전 보존, NSAID
+  - ▸ 대상(`nsaid-aspirin-antiplatelet-interaction-overview`) 세줄: 6편(건강인 약력학 RCT 1편, OA+IHD 환자 RCT 1편, 9종 NSAID 인비트로 스크린 1편, 피라졸리논 인비트로 1편, 아스피린 State-of-the-Art 종설 1편, 셀레콕시브 안전성 umbrella SR+MA 1편) 종합: 특정 NSAID는 혈소판 COX-1 소수성 통로를 경쟁적으로 점유해 아스피린의 비가역적 Ser-529/530 아세틸화를 차단함으로써 항혈소판 효과를 소실시킨다. 이 상호작용은 복용 순서 의존적 — 아스피린 먼저(NSAID 2시간 전)면 NSAID가 하루 1회
 
 - `masticatory-muscle-pain-evidence-synthesis-2026` [overviews] (HIGH-no-target, '뒤집' · 뒤집음)
   - **근거 문장**: > - **결론(thesis)**: 24편은 사다리 순서를 뒤집지 않는다 — 능동치료(도수치료(Manual Therapy, MT)·운동·심리행동) 우선, 장치·전기물리는 보조, 보툴리눔독소 A(Botulinum Toxin Type A, BoNT-A)는 불응 시. 바뀌는 것은 **확실성 수준과 개별 모달리티의 등급**이다.
@@ -1226,6 +1291,11 @@
 - `clear-aligner-indications-limitations` [overviews] (HIGH-no-target, '상충' · 상충)
   - **근거 문장**: > - **상악확장**: 성장기서 CAT 확장은 가능하나 conventional expander 대비 유의 적음(Fonseca-Planells 2026), 확장은 주로 **치조성(dentoalveolar)**, 골격엔 conventional 우위. 성인 예측성 후향코호트(de la Rosa-Gay 2025, 98명·multilevel GLMM) — Invisalign 확장 **오차 0.92 mm·과소확장 72.2%**, 상악·구치·crossbite·대량 계획확장일수록 악화. 성인 SR+MA 최초(xianggang 2026, 6편·233명, GRADE 포함) — 부위별 예측성: **1소구치 80.73%(GRADE high·최고)** > 2소구치 78.74%(GRADE moderate) > 1대구치 71.57%
   - ▸ 출발(`clear-aligner-indications-limitations`) 세줄: 투명교정(Clear Aligner Therapy, CAT) 위키 78편을 효율(착용 프로토콜·개방교합 기전·제품라인별 예측성 포함)·이동특이 한계(발치 Roller Coaster Effect·스피 곡선 성형 실패·전치 3D 정확도·구치 근원심 SR·발치 공간폐쇄 SR+MA 포함)·Class II 전략·Class III camouflage/성장기 증례(수술 후 CAT SR 포함)·생체역학/설계(attachment 재료과학·실측 force/moment·브랜드 VTS 비교 포함)·확장(혼합치열 2년 안
+
+- `ceramic-bonding-hf-silane-contamination-overview` [overviews] (SOFT→kamis-2023-cold-plasma-zirconia-resin-cement-bond, 'whereas' · 반면(대조))
+  - **근거 문장**: - [[dental-materials/zirconia/kamis-2023-cold-plasma-zirconia-resin-cement-bond]] [in-vitro, abstract-only] — in-vitro study: cold plasma alone did not improve resin bond to zirconia, whereas plasma plus a 10-MDP primer did. The primer remains the active step.
+  - ▸ 출발(`ceramic-bonding-hf-silane-contamination-overview`) 세줄: 9편 인 비트로(in vitro) 연구 종합: 실리카 기반 세라믹 접착 성공은 4가지 결정의 연쇄 — ①불산(HF) 농도 ≥3%(장석계는 10% 최적, 노화 내구성 근거; Moura 2020), ②별도 사전가수분해 실란 프라이머(대부분 유니버설 접착제는 비활성 실록산 함유, Calibra Silane만 활성 실라놀; Dimitriadi 2019 NMR), ③실란 후 접착제 레이어(실란 단독보다 더 높음; 단독 실란 3종 중 1종은 무처리와 차이 없음; Simasetha 2021). 트라이인(try
+  - ▸ 대상(`kamis-2023-cold-plasma-zirconia-resin-cement-bond`) 세줄: 냉각 대기압 플라즈마 (Cold Atmospheric Pressure Plasma, CAPP) 단독은 지르코니아-레진시멘트 전단결합강도 (Shear Bond Strength, SBS)를 유의하게 향상시키지 않으나, CAPP + 10-메타크릴로일옥시데실 디하이드로겐 포스페이트 (10-Methacryloyloxydecyl Dihydrogen Phosphate, 10-MDP) 프라이머 조합(PPR)은 대조군 대비 유의하게 높은 SBS를 나타냈다. 샌드블라스팅+프라이머(SPR)와 레이저+플라즈마+프라이머
 
 - `mandibular-third-molar-management-overview` [overviews] (HIGH-far→ghaeminia-2020-surgical-removal-retention-asymptomatic-impacted-wisdom, 'refut' · 반증)
   - **근거 문장**: **Why the prophylactic tier has to be a judgment call (Ghaeminia 2020).** The Cochrane review [[oral-surgery/third-molar/ghaeminia-2020-surgical-removal-retention-asymptomatic-impacted-wisdom]] (4th update; searches to 2019) shows how thin the comparative base is: only two studies have ever compared removal with retention of asymptomatic, disease-free impacted third molars — one RCT (77 adolescent
@@ -1448,7 +1518,7 @@
 - `s41598-021-90142-5` [implants] (SOFT→brizuela-velasco-2015-insertion-torque-isq-micromobility, 'challenges the' · 도전)
   - **근거 문장**: This systematic review directly challenges the widely cited 150 µm "gold standard" micromotion limit by compiling all quantitative in vivo evidence. It reinforces [[implants/isq/brizuela-velasco-2015-insertion-torque-isq-micromobility]] and [[implants/isq/javed-2013-primary-stability-osseointegration-factors-influence]] by showing micromotion thresholds are context-dependent, not universal.
   - ▸ 출발(`s41598-021-90142-5`) 세줄: 25편의 생체 내 연구(인간 1, 동물 24)를 체계적으로 검토하여 마이크로모션 크기와 골유착 결과의 관계를 분석함 (PROSPERO CRD42020196686). 골유착된 임플란트의 평균 마이크로모션은 112±176 µm, 비골유착은 349±231 µm로 유의한 차이(p<0.001)이나, 범위가 15–750 µm vs 30–750 µm로 광범위하게 겹쳐 보편적 임계값은 없음. 임상적 함의: 150 µm '금기준'은 오해이며, HA 코팅·나사설계·공극형상(임플란트 요인)과 부하빈도·휴지기간·관찰기
-  - ▸ 대상(`brizuela-velasco-2015-insertion-torque-isq-micromobility`) 세줄: 체외 연구(n=19, Klockner Essential Cone 임플란트, 소갈비뼈): 같은 시편에서 삽입 토크(IT)·Osstell ISQ·100 N 부하 하 미세운동을 Questar 현미경(2 µm 분해능)으로 동시 측정. 수직 ISQ vs 미세운동: 역 선형(r=0.91, R²≈0.83, p<0.0001), 수평 r=0.86; IT vs 미세운동: 역 지수 곡선(R²=0.78), 30–34 N·cm 임계값 미만 급증; IT vs ISQ: 직접 유의 상관(R²=0.73 수직, 0.62 수평).
+  - ▸ 대상(`brizuela-velasco-2015-insertion-torque-isq-micromobility`) 세줄: 체외 연구(n=19, Klockner Essential Cone 임플란트, 소갈비뼈): 같은 시편에서 삽입 토크(IT)·Osstell ISQ·100 N 부하 하 미세운동을 Questar 현미경(2 µm 분해능)으로 동시 측정. 수직 ISQ vs 미세운동: 역 선형(r=0.91, R²=0.82, p<0.0001), 수평 r=0.86; IT vs 미세운동: 역 지수 곡선(R²=0.78), 30–34 N·cm 임계값 미만 급증; IT vs ISQ: 직접 유의 상관(R²=0.73 수직, 0.62 수평).
 
 - `s41598-021-90142-5` [implants] (AMBIG→javed-2013-primary-stability-osseointegration-factors-influence, 'challenges the' · 도전)
   - **근거 문장**: This systematic review directly challenges the widely cited 150 µm "gold standard" micromotion limit by compiling all quantitative in vivo evidence. It reinforces [[implants/isq/brizuela-velasco-2015-insertion-torque-isq-micromobility]] and [[implants/isq/javed-2013-primary-stability-osseointegration-factors-influence]] by showing micromotion thresholds are context-dependent, not universal.
@@ -1471,10 +1541,6 @@
 - `shibli-2026-systemic-and-local-antibiotics-in` [implants/peri-implantitis] (HIGH-no-target, '상충' · 상충)
   - **근거 문장**: 국소 항생제도 효과가 있으나 전신 요법보다 덜 효과적으로 보였다; 초록에 효과크기·근거확실성·이상반응·내성 자료가 없고, 전신 우선 결론은 Liu 2026(골 이득 없음) 및 상시 전신 항생제를 경계하는 지침과 상충한다.
   - ▸ 출발(`shibli-2026-systemic-and-local-antibiotics-in`) 세줄: 체계적 문헌고찰 + 쌍대·네트워크 메타분석 (Network Meta-Analysis, NMA; 2026년 3월까지; 21편, 임플란트 1,718개; 무작위효과 모형) — 임플란트주위염 (Peri-implantitis) 외과·비외과 치료에서 기계적 변연청결 (Mechanical Debridement, MD)에 전신·국소 항생제를 추가한 효과를 탐침 깊이 (Probing Pocket Depth, PPD)·임상부착수준 (Clinical Attachment Level, CAL)·탐침 시 출혈 (Bleed
-
-- `yin-2025-dual-wavelength-uv-photofunctionalization-tial4v` [implants/surface] (HIGH-no-target, 'contradict' · 반박·충돌)
-  - **근거 문장**: - UV-AC (dual) > UVC (single) for osseointegration — extends and partially contradicts the implicit "UVC sufficient" reading of Houshmand 2023.
-  - ▸ 출발(`yin-2025-dual-wavelength-uv-photofunctionalization-tial4v`) 세줄: In vitro + in vivo 동물 연구 (3D 프린팅 다공성 Ti6Al4V, 쥐 골수 중간엽줄기세포, 토끼 과두부 결손 모델): 4군 — 비처리 대조군, UVC(270 nm), 자외선A (Ultraviolet A, UVA, 365 nm), 복합 파장 UV-AC(270+365 nm) — 15분 조사. 복합 파장 UV-AC가 단일 UVC 또는 UVA보다 골아세포 인산분해효소 (Alkaline Phosphatase, ALP) 활성·친수성·세포 생존성·골-임플란트 접촉률 (Bone-to-Implan
 
 - `jeon-2022-randomized-clinical-trial-evaluate-efficacy` [implants/surface] (HIGH-no-target, 'Contradict' · 반박·충돌)
   - **근거 문장**: - Contradicts the bench-derived notion that a particular optimum Ra (Knabe's 3.43 µm) should drive implant selection.
@@ -1557,7 +1623,7 @@
 
 - `uesugi-2026-investigation-of-the-long-term` [implants/full-arch] (HIGH-no-target, 'contradict' · 반박·충돌)
   - **근거 문장**: 6. **Late failures up to 13 yr** — contradicts "early failure only" assumption; mandates lifelong maintenance
-  - ▸ 출발(`uesugi-2026-investigation-of-the-long-term`) 세줄: 일본인 203명, 지그+컨벤 923임플란트, all-on-four 즉각부하 3-13년(평균 8.3년) 생존 분석. 지그 95.9% vs 컨벤 98.7%(임플란트 레벨 유의차); 구개측 플랫폼 92.5%(HR 18.2), 전신질환 환자 HR 14.9; 실패 11개 중 6개 상악동염(구개/능선 집중). 구개측 플랫폼 회피가 최우선 예방; 전신질환자 평생 집중 관리; 상악동염 주 실패 모드.
+  - ▸ 출발(`uesugi-2026-investigation-of-the-long-term`) 세줄: 일본인 203명, 지그+컨벤 923임플란트, all-on-four 즉각부하 3-13년(평균 8.3년) 생존 분석. 지그 95.9% vs 컨벤 98.7%(임플란트 레벨 유의차); 구개측 플랫폼 92.5%(HR 18.2), 전신질환 환자 HR 14.9; 실패 9명(11개) 중 6명 상악동염(구개/능선 집중). 구개측 플랫폼 회피가 최우선 예방; 전신질환자 평생 집중 관리; 상악동염 주 실패 모드.
 
 - `szabo-2022-all-on-four-tilted-distal-implants-mbl` [implants/full-arch] (HIGH-no-target, 'in contrast to' · 대조)
   - **근거 문장**: Tilted implants carry a measurable MBL premium vs axial in All-on-Four, in contrast to SRs that found no significant difference; absolute values remain clinically acceptable with good hygiene, but disto-approximal surface of posterior maxillary implants is the highest-risk site.
@@ -1710,10 +1776,30 @@
   - **근거 문장**: - 무항생제와 비교한 무작위 연구 2편을 제시: 결과는 상반되나 두 연구 모두 무항생제군의 악화는 없었음.
   - ▸ 출발(`teoh-2021-oral-antibiotic-empirical-acute-dentoalveolar-infections`) 세줄: 체계적 문헌고찰(2,994편 → 8편 포함): 급성 치성감염(농양)에 사용된 amoxicillin·amox-clav·cefalexin·clindamycin·metronidazole 등 다양한 경구 항생제 요법 평가. 채택된 거의 모든 요법이 임상 성공했으며, 무항생제와 비교한 무작위 연구 2편은 상반됨(1편 차이 없음, 1편은 항생제군 증상이 약 2일 짧음); 광범위 1차 경험적 처방을 정당화할 근거 없음. 배농·감염원 제거(근관치료·발치·절개)가 성공의 1차 요인; 건강 환자에서 좁은 스펙트럼 
 
+- `zingel-2025-nsaids-cardiovascular-risk-inflammatory-arthritis` [drug/analgesics] (HIGH-no-target, 'In contrast to' · 대조)
+  - **근거 문장**: In contrast to the general population, most data reviewed do not show increased cardiovascular risk with NSAIDs in RA/AS patients, and NSAIDs may be cardioprotective by reducing the elevated systemic inflammatory burden inherent to these diseases; a few studies do report a small increase (e.g. RR 1.18, 95% CI 1.01–1.38), driven mainly by rofecoxib.
+  - ▸ 출발(`zingel-2025-nsaids-cardiovascular-risk-inflammatory-arthritis`) 세줄: 서술적 고찰 (Atherosclerosis Plus 2026;64:1–8): 오슬로 RA 레지스트리 등 관찰 데이터로 염증성 관절염(RA·AS) 환자에서 NSAIDs의 심혈관 위험 검토. 일반 인구와 달리 RA·AS 환자에서는 검토된 자료 대부분에서 NSAIDs의 심혈관 위험 증가가 뚜렷하지 않고 전신 염증 억제를 통한 심보호 가능성도 제시되나, 일부 연구는 소폭 증가(RR 1.18, 주로 rofecoxib)를 보고함. 치과 처방 실무에서 RA·AS 환자에게 술후 통증 관리를 위한 NSAID 처방
+
 - `miroshnychenko-2023-analgesics-acute-dental-pain` [drug/analgesics] (SOFT→di-spirito-2022-endodontic-pain-management-overview, 'unlike' · 다름)
   - **근거 문장**: - [[drug/analgesics/di-spirito-2022-endodontic-pain-management-overview]] — endodontic pain pharmacologic management overview; complementary adult context where pulpitis pain IS covered, unlike this pediatric review's extraction-only evidence.
   - ▸ 출발(`miroshnychenko-2023-analgesics-acute-dental-pain`) 세줄: - 소아(≤ 12세) 발치 후 급성 치통의 경구 진통제에 관한 체계적 문헌고찰 및 메타분석 (Systematic Review and Meta-Analysis, SRMA): 무작위대조시험 (Randomized Controlled Trial, RCT) 6편(연구당 45–201명, 평균 연령 5.5–9.3세), 2022년 ADA(미국치과협회) 소아 급성 치통 임상지침의 근거. - 이부프로펜과 아세트아미노펜은 위약보다 낫지만 서로 간 차이는 사소했고, 이부프로펜(5 mg/kg)+아세트아미노펜(15 mg/
   - ▸ 대상(`di-spirito-2022-endodontic-pain-management-overview`) 세줄: 체계적 고찰 개요(Healthcare 2022)와 기술적 요인 서술 고찰 통합: 근관 술후통증(환자의 2.5–60%, 6–12시간 최고조) 약물·비약물 관리 포괄. NSAIDs(ibuprofen ± APAP) 1차 약물치료; 코르티코스테로이드(dexamethasone)는 NSAID 보조제로 추가 이득; 술전 예방투여가 술후 반응투여보다 우월. 기구의 근첨 외 이탈·세정액 농도/용량·단일 vs 다회 방문 등 기술적 요인도 통증에 영향; 진통 목적 항생제 사용은 근거 없음.
+
+- `etikala-2019-nsaids-periodontal-implant-therapy-review` [drug/analgesics] (HIGH-no-target, 'conflicting result' · 상충 결과)
+  - **근거 문장**: NSAIDs produce conflicting results for periodontal wound healing (no clear conclusion); selective COX-2 inhibitors could inhibit bone formation around orthopedic implants; human clinical evidence is of poor quality and animal results conflict.
+  - ▸ 출발(`etikala-2019-nsaids-periodontal-implant-therapy-review`) 세줄: 서술적 고찰(Compend 2019; 치주 임상연구 9편 + 동물연구 4편 + 임플란트 인체 임상연구 2편): NSAIDs가 치주 창상 치유 및 임플란트 골유착(Osseointegration)에 미치는 영향 검토. 치주 창상 치유에 대한 NSAIDs 결과 상충(명확한 결론 없음); 선택적 COX-2 억제제는 정형외과 임플란트 주위 골형성을 억제할 수 있음; 인체 근거는 질이 낮고 동물 결과도 상충. 임플란트 시술 후 NSAID 처방 시 골유착 영향 인지 필요; 저자들은 특정 대체약이나 투여 기간을
+
+- `etikala-2019-nsaids-periodontal-implant-therapy-review` [drug/analgesics] (HIGH-no-target, '상충' · 상충)
+  - **근거 문장**: 치주 창상 치유에 대한 NSAIDs 결과 상충(명확한 결론 없음); 선택적 COX-2 억제제는 정형외과 임플란트 주위 골형성을 억제할 수 있음; 인체 근거는 질이 낮고 동물 결과도 상충.
+  - ▸ 출발(`etikala-2019-nsaids-periodontal-implant-therapy-review`) 세줄: 서술적 고찰(Compend 2019; 치주 임상연구 9편 + 동물연구 4편 + 임플란트 인체 임상연구 2편): NSAIDs가 치주 창상 치유 및 임플란트 골유착(Osseointegration)에 미치는 영향 검토. 치주 창상 치유에 대한 NSAIDs 결과 상충(명확한 결론 없음); 선택적 COX-2 억제제는 정형외과 임플란트 주위 골형성을 억제할 수 있음; 인체 근거는 질이 낮고 동물 결과도 상충. 임플란트 시술 후 NSAID 처방 시 골유착 영향 인지 필요; 저자들은 특정 대체약이나 투여 기간을
+
+- `etikala-2019-nsaids-periodontal-implant-therapy-review` [drug/analgesics] (HIGH-no-target, 'conflicting result' · 상충 결과)
+  - **근거 문장**: Narrative literature review addressing two clinical questions: (1) how do NSAIDs affect periodontal wound healing? (2) do NSAIDs affect osseointegration of dental implants? 9 clinical studies on periodontal healing showed conflicting results — no clear conclusion. For dental implant osseointegration, 4 animal studies and 2 human clinical studies were reviewed; selective COX-2 inhibitors could inhi
+  - ▸ 출발(`etikala-2019-nsaids-periodontal-implant-therapy-review`) 세줄: 서술적 고찰(Compend 2019; 치주 임상연구 9편 + 동물연구 4편 + 임플란트 인체 임상연구 2편): NSAIDs가 치주 창상 치유 및 임플란트 골유착(Osseointegration)에 미치는 영향 검토. 치주 창상 치유에 대한 NSAIDs 결과 상충(명확한 결론 없음); 선택적 COX-2 억제제는 정형외과 임플란트 주위 골형성을 억제할 수 있음; 인체 근거는 질이 낮고 동물 결과도 상충. 임플란트 시술 후 NSAID 처방 시 골유착 영향 인지 필요; 저자들은 특정 대체약이나 투여 기간을
+
+- `etikala-2019-nsaids-periodontal-implant-therapy-review` [drug/analgesics] (HIGH-no-target, 'Conflicting result' · 상충 결과)
+  - **근거 문장**: | Implant osseointegration (animal) | 4 studies | Conflicting results |
+  - ▸ 출발(`etikala-2019-nsaids-periodontal-implant-therapy-review`) 세줄: 서술적 고찰(Compend 2019; 치주 임상연구 9편 + 동물연구 4편 + 임플란트 인체 임상연구 2편): NSAIDs가 치주 창상 치유 및 임플란트 골유착(Osseointegration)에 미치는 영향 검토. 치주 창상 치유에 대한 NSAIDs 결과 상충(명확한 결론 없음); 선택적 COX-2 억제제는 정형외과 임플란트 주위 골형성을 억제할 수 있음; 인체 근거는 질이 낮고 동물 결과도 상충. 임플란트 시술 후 NSAID 처방 시 골유착 영향 인지 필요; 저자들은 특정 대체약이나 투여 기간을
 
 - `kim-2026-dental-complications-antithrombotic-korean-cohort` [drug/anticoagulants] (HIGH-no-target, 'contradict' · 반박·충돌)
   - **근거 문장**: Bridged patients and grafted implant sites deserve more haemostatic planning, but the estimates are unstable (41 events) and the paper contradicts itself on implant placement alone and on single antiplatelet therapy.
