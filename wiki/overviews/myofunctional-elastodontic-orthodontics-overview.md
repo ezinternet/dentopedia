@@ -20,7 +20,7 @@ tags: [orthodontics, myofunctional, elastodontic, ef-line, amcop, eptamed, inter
 > - **장치 정체**: 기성(prefabricated) 폴리디메틸실록세인(PDMS)+실리카 점탄성 엘라스토머; 야간+주간 1~2시간 착용. 고정장치 없이 근기능(혀·구순·저작근) 재훈련 + 치아유도 (Inchingolo 2022 AMCOP).
 > - **Class II 시상**: 탄성교정이 SNB↑·ANB↓·overjet 감소 유의(scoping 16편, overjet −2.1~−4.58mm, Ureni 2024)하나 **twin-block 등 전통 기능장치보다 효과 작음**. EQ Series II가 Occlus-o-Guide보다 우세(p=0.0019, Ortu 2021).
 > - **vs 전통장치 동등성**: 고각 Class II서 탄성 bio-activator와 high-pull headgear 모두 SNB 동등 상승(Sfondrini 2026, n=40, retrospective).
-> - **횡적 확장**: 탄성교정 구개확장이 Schwartz plate(Ortu 2025 RCT, n=70)·강성 Haas 확장기(Ortu 2024, n=64)와 **동등**하나 주로 **치조성(dentoalveolar)**; 편의·협조도는 우수.
+> - **횡적 확장**: 탄성교정 구개확장이 Schwartz plate(Ortu 2025 RCT, n=70)·강성 Haas 확장기(Ortu 2024, n=64)와 **비슷(Haas 대비 유의차 없음, 동등성 미검정)**하나 주로 **치조성(dentoalveolar)**; 편의·협조도는 우수.
 > - **구치부 반대교합**: AMCOP가 기능성 구치부 반대교합 교정, 구개대칭 81.1%→92.3%(12개월) vs 대조군 무변화 (Lo Giudice 2023, n=39).
 > - **개방교합·신경근(sEMG)**: AMCOP OPEN 개방교합 증례군서 overbite 0.1→2.2mm·SN-GoGn −2.8°·근활성 지표 개선 — 단 **대조군 없음**(Dipalma 2026, n=9).
 > - **기도**: 인두기도 증가폭 **TB > RPE > AMCOP**(TB SPAS +2.1mm d=1.35 vs AMCOP +0.85mm d=0.55) — 형태적 변화, 기능적 입증 아님 (Inchingolo 2025, n=50).
@@ -32,13 +32,13 @@ tags: [orthodontics, myofunctional, elastodontic, ef-line, amcop, eptamed, inter
 
 Synthesis of 12 wiki papers on myofunctional/elastodontic orthodontics (EF Line, AMCOP, Eptamed Equilibrator, Occlus-o-Guide prefabricated silicone/PDMS bio-activators) across 7 clinical axes — Class II sagittal correction, transverse expansion, posterior crossbite, open bite/neuromuscular balance, airway, and appliance material degradation.
 
-In growing/mixed-dentition patients these appliances achieve measurable interceptive effects: Class II sagittal correction (SNB +0.61°–2.82°, overjet −2.1–4.58 mm; Ureni 2024 scoping, 16 studies), dentoalveolar transverse expansion equivalent to Schwartz plate/Haas expander (Ortu 2024/2025), posterior crossbite correction (81.1%→92.3% palatal symmetry; Lo Giudice 2023), and modest airway gains inferior to twin-block — effects are generally smaller than conventional functional appliances and are primarily dentoalveolar rather than skeletal.
+In growing/mixed-dentition patients these appliances achieve measurable interceptive effects: Class II sagittal correction (SNB +0.61°–2.82°, overjet −2.1–4.58 mm; Ureni 2024 scoping, 16 studies), dentoalveolar transverse expansion comparable to a Schwartz plate (Ortu 2025) and not significantly different from a Haas expander (Ortu 2024), posterior crossbite correction (81.1%→92.3% palatal symmetry; Lo Giudice 2023), and modest airway gains inferior to twin-block — effects are generally smaller than conventional functional appliances and are primarily dentoalveolar rather than skeletal.
 
 The evidence base is weak (mostly retrospective/case series, only one RCT for palatal expansion), appliances degrade structurally by ~6 months (Cui 2024 in-vitro, alkaline saliva worst), and the single Italian research group dominates the literature — warranting caution in severity selection (these appliances should not replace fixed/rigid appliances in skeletal/severe cases).
 
 ## 세줄요약
 
-위키 12편 종합: 탄성교정장치(Elastodontic Appliance, EA — EF Line·AMCOP 등 기성 실리콘 bio-activator)는 성장기·혼합치열 환자의 조기차단(Class II 시상·횡적확장·구치부 반대교합·개방교합)에 측정 가능한 효과를 보임 — Class II: overjet −2.1~−4.58 mm(Ureni 2024, 16편), 횡적 확장: Schwartz plate·Haas 확장기와 동등(Ortu 2024/2025), 반대교합: 구개 대칭 81.1%→92.3%(Lo Giudice 2023, n=39).
+위키 12편 종합: 탄성교정장치(Elastodontic Appliance, EA — EF Line·AMCOP 등 기성 실리콘 bio-activator)는 성장기·혼합치열 환자의 조기차단(Class II 시상·횡적확장·구치부 반대교합·개방교합)에 측정 가능한 효과를 보임 — Class II: overjet −2.1~−4.58 mm(Ureni 2024, 16편), 횡적 확장: Schwartz plate와 비슷(Ortu 2025)·Haas 확장기와 유의차 없음(Ortu 2024), 반대교합: 구개 대칭 81.1%→92.3%(Lo Giudice 2023, n=39).
 
 효과는 주로 치조성이고 골격성 효과는 전통 기능장치보다 작으며, 인두기도 개선 폭은 twin-block < RPE < AMCOP 순(Inchingolo 2025); 장치는 알칼리 타액 환경에서 ~6개월 후 구조 열화로 정기 교체 필요(Cui 2024 in-vitro).
 
@@ -58,7 +58,7 @@ EAs produce mandibular advancement / Class II improvement: the scoping review [[
 
 ### 3. Transverse expansion & posterior crossbite
 
-For transverse deficiency, EAs achieve expansion **comparable to conventional devices but mainly dentoalveolar**: an RCT found elastodontic palatal expansion equivalent to a Schwartz plate with better comfort/compliance ([[orthodontics/myofunctional/ortu-2025-removable-devices-palatal-expansion-rct]], n=70), and a controlled study found no significant intermolar/intercanine difference vs a rigid Haas expander at 12 months ([[orthodontics/myofunctional/ortu-2024-haas-expander-vs-elastodontic-crossbite]], n=64). For functional posterior crossbite, AMCOP restored palatal symmetry (81.1%→92.3% over 12 months) vs no change in controls ([[orthodontics/myofunctional/lo-giudice-2023-elastodontic-functional-posterior-crossbite-palatal]], n=39).
+For transverse deficiency, EAs achieve expansion **comparable to conventional devices but mainly dentoalveolar**: an RCT found elastodontic palatal expansion comparable to a Schwartz plate with better comfort/compliance ([[orthodontics/myofunctional/ortu-2025-removable-devices-palatal-expansion-rct]], n=70), and a controlled study found no significant intermolar/intercanine difference vs a rigid Haas expander at 12 months ([[orthodontics/myofunctional/ortu-2024-haas-expander-vs-elastodontic-crossbite]], n=64). For functional posterior crossbite, AMCOP restored palatal symmetry (81.1%→92.3% over 12 months) vs no change in controls ([[orthodontics/myofunctional/lo-giudice-2023-elastodontic-functional-posterior-crossbite-palatal]], n=39).
 
 ### 4. Vertical dimension & open bite (neuromuscular)
 
@@ -86,7 +86,7 @@ Reasonable to offer EAs for **early interception of mild-to-moderate Class II, f
 |---|---|---|---|---|
 | Appliance/material | Cui 2024 | in-vitro | PDMS+silica viscoelastic; integrity ~6 mo | in-vitro |
 | Class II sagittal | Ureni 2024 · Ortu 2021 · Sfondrini 2026 | 16-study scoping / n=60 / n=40 | overjet↓·SNB↑ but < twin-block; ≈ headgear | low–mod |
-| Transverse/crossbite | Ortu 2025 (RCT) · Ortu 2024 · Lo Giudice 2023 | n=70 / 64 / 39 | ≈ Schwartz/Haas, mainly dentoalveolar | low (1 RCT) |
+| Transverse/crossbite | Ortu 2025 (RCT) · Ortu 2024 · Lo Giudice 2023 | n=70 / 64 / 39 | ≈ Schwartz; NS vs Haas (equivalence not tested), mainly dentoalveolar | low (1 RCT) |
 | Vertical/open bite | Dipalma 2026 | n=9 (no controls) | overbite & EMG gains; exploratory | very low |
 | Airway | Inchingolo 2025 | n=50 | gain TB>RPE>AMCOP, morphological | low |
 | Indications | Inchingolo 2022 · Ronsivalle 2023 · Ortu 2024 | reviews | Class I/II/III, deep/open bite, crossbite | weak |
