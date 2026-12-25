@@ -58,14 +58,14 @@ Perforation size drives both technique selection and expected implant success �
 
 ### Perforation incidence & classification
 - Incidence: 10–60% across studies
-- Fugazzoto & Vlassis classification: Class I (near osteotomy margins, mesiodistal) → Class V (perforation within pre-existing tear); Class V hardest to manage, lowest success
+- Fugazzoto & Vlassis classification: Class I (just below the osteotomy, mesiodistal) → Class V (perforation within a pre-existing perforation); Class V hardest to manage, lowest success
 
 ### Size-stratified repair recommendations (from reviewed studies)
 
 | Perforation size | Primary repair technique | Implant success range |
 |---|---|---|
-| Very small (< about 2 mm) | No repair needed; membrane folds during elevation | Normal |
-| Small (< 5 mm) | Resorbable collagen membrane (Bio-Gide, Bio-Mend) ± suture (6-0 Vicryl) | 97.1% (Hernández-Alfaro); 98.9% in Becker (< 5 and > 5 mm combined) |
+| Small (no cutoff given) | No repair needed; membrane folds during elevation | Not reported |
+| Small (< 5 mm) | Resorbable collagen membrane (Bio-Gide, Bio-Mend) or suture (6-0 Vicryl) | 97.1% (Hernández-Alfaro); 98.9% in Becker (< 5 and > 5 mm combined) |
 | Medium (5–10 mm) | Collagen membrane + lamellar bone (from osteotomy) | 91.9% |
 | Large (> 10 mm) | Lamellar bone ± buccal fat pad; block bone graft | 74.1% |
 | Very large (> 15 mm) | Slow-resorbing collagen membrane (Bio-Mend, 1–2 sheets, pin-fixed) ± PRP; microsurgical suture (8-0) ± fibrin glue; collagen membrane pouch technique | ~100% (small case series) |
