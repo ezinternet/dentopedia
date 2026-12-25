@@ -28,7 +28,7 @@ Narrative review (J Dent Res 2011; abstract-only retrieved; Liu, Tjäderhane, Br
 
 Resin-dentin bond deterioration is driven by two coupled mechanisms: hydrolysis of suboptimally polymerized hydrophilic resin components and collagenolysis of the water-rich, resin-sparse hybrid layer by endogenous MMPs and cysteine cathepsins — with water as the central enabling agent; five experimental strategies are proposed (degree-of-conversion optimization, anti-MMP adhesive monomers, cross-linking agents, ethanol wet-bonding, biomimetic remineralization).
 
-No single strategy overcomes the dentin-bonding durability barrier; combining multiple approaches (e.g., CHX pretreatment + hydrophobic resin coat + high conversion) is the realistic route — a mechanistic rationale that underpins current adjunct clinical practices.
+No single strategy overcomes the dentin-bonding durability barrier; the authors expect that a combination of several of these strategies should overcome the barriers — a mechanistic rationale that underpins current adjunct clinical practices.
 
 ## 세줄요약
 
@@ -36,7 +36,7 @@ No single strategy overcomes the dentin-bonding durability barrier; combining mu
 
 레진-상아질 결합 열화는 친수성 레진 성분의 가수분해와, 물이 많고 레진이 부족한 혼성층에서 내인성 MMP·시스테인 카텝신에 의한 콜라겐 분해라는 두 가지 연동 기전으로 발생하며 수분이 공통 매개체; 5가지 실험 전략(중합도 향상·항-MMP 단량체·교차결합제·에탄올 습윤접착·생체모방 재광화)을 제안.
 
-어떤 단일 전략도 상아질 접착 내구성 한계를 단독으로 극복하지 못하며, 복합 전략 조합(예: CHX 전처리 + 소수성 레진 코트 + 고중합도)이 현실적 방향이다 — 현 보조 임상 술식들의 기계론적 근거.
+어떤 단일 전략도 상아질 접착 내구성 한계를 단독으로 극복하지 못하며, 저자들은 여러 전략의 조합이 한계를 넘을 것으로 본다 — 현 보조 임상 술식들의 기계론적 근거.
 
 ## Summary
 
