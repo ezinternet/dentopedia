@@ -22,7 +22,7 @@ Split-mouth prospective study (n=30, 18–30 years, bilateral matching extractio
 
 Collagen plug + PRP significantly preserved crestal bone height at both time points (p<0.001), but alveolar ridge width showed no significant difference between groups at either time point (p>0.05).
 
-The finding that a collagen plug preserves height but not width indicates it is insufficient as a complete ARP solution; sites requiring both vertical and horizontal maintenance need an additional particulate graft.
+The finding that a PRP-saturated collagen plug preserved height but not width indicates it is insufficient as a complete ARP solution; sites requiring both vertical and horizontal maintenance need an additional particulate graft.
 
 ## 세줄요약
 
@@ -30,7 +30,7 @@ The finding that a collagen plug preserves height but not width indicates it is 
 
 치조정 골높이는 처치군에서 3·6개월 모두 유의하게 보존되었으나 (p<0.001), 치조제 폭경은 양군 간 어느 시점에도 유의차 없었다 (p>0.05).
 
-콜라겐 플러그가 수직은 보존하나 수평은 보존하지 못한다는 결과는, 수직·수평 모두 보존이 필요한 부위에서 입자형 이식재 추가가 필요함을 시사한다.
+PRP를 적신 콜라겐 플러그가 수직은 보존하나 수평은 보존하지 못한다는 결과는, 수직·수평 모두 보존이 필요한 부위에서 입자형 이식재 추가가 필요함을 시사한다.
 
 ## Summary
 
@@ -39,7 +39,7 @@ This split-mouth prospective study evaluated collagen plug (KOLSPON) saturated w
 ## Key Contributions
 
 - Demonstrates height preservation benefit of collagen plug + PRP with a simple, low-cost, widely available technique
-- Exposes the limitation: width is not preserved — collagen plug alone cannot replace buccal plate support
+- Exposes the limitation: width is not preserved — the PRP-saturated collagen plug did not preserve width
 - PRP prepared with minimal blood volume (2 mL) and double centrifugation — practical in routine oral surgery settings
 - Supports collagen plug as the primary coverage strategy while underscoring the need for additional particulate graft for width maintenance
 
