@@ -69,18 +69,18 @@ agenda: agenda/2026-05-27_drug-overview-split.md
 
 > [!summary] 한국어 핵심요약
 > - 치과 항생제 처방의 1차 원칙은 제한 (restrictive) — 25편 (SR+MA 7, umbrella SR 4, SR 3, RCT 2, 지침·합의 2, narrative 2, 처방행태 3, retrospective 2) 종합 결론으로, 권고가 가장 빠르게 좁아지는 영역이다.
-> - 감염성 심내막염 (Infective Endocarditis, IE) 예방적 항생제는 4개 최고위험군 (인공판막·과거 IE·선천성 청색 심장병·심장이식 후 판막병변) 에만 적응 — Wilson 2021 AHA, Sperotto 2024 SR-MA (n=1.15M). Loper 2025 SR은 소아 선천성 심장질환 (Congenital Heart Disease, CHD) 집단에서 균혈증 (Bacteremia) 감소 효과 확인 (OR 0.24)이나 GRADE 근거 수준 매우 낮음 — 일상 구강위생 최적화가 누적 균혈증 감소에 더 기여. [확인]
+> - 감염성 심내막염 (Infective Endocarditis, IE) 예방적 항생제는 4개 최고위험군 (인공판막·과거 IE·선천성 청색 심장병·심장이식 후 판막병변) 에만 적응 — Wilson 2021 AHA, Sperotto 2024 SR-MA (n=1.15M). Loper 2025 SR은 소아 선천성 심장질환 (Congenital Heart Disease, CHD) 집단에서 균혈증 (Bacteremia) 감소 연관 (OR 0.24)을 보고했으나 GRADE 근거 수준 매우 낮음 — 일상 구강위생 강조는 Wilson 2021 AHA 권고. [확인]
 > - 단순 발치 (intact dentition) 에는 예방적 항생제가 dry socket·감염·통증 감소에 효과 없음 → 시행 안 함 (Lodi 2021 Cochrane). [확인]
 > - 치주치료 (Scaling and Root Planing, SRP) 보조 전신 항생제: Botelho 2025 우산형 고찰 (Umbrella Review, 44개 SR, 221개 메타분석) — CAL 0.3–0.4 mm 통계적 개선 있으나 전체 근거 등급 "약함", SR의 65.6%가 방법론적 질 "매우 낮음". 전신 항생제는 중증 치주염에만, 국소 전달 (Local Delivery, LD) 방식이 부위 특이 깊은 치주낭에 우선. [확인]
 > - 상악동거상술 (Sinus Floor Elevation, SFE) 항생제: Díaz 2025 우산형 고찰 (7개 SR/MA, 18,900명+) — 술전 Amoxicillin 2g가 SSI 감소; 술후 연장 투여 추가 효과 없음; 슈나이더막 (Schneiderian Membrane, SM) 천공·광범위 측방 접근·전신질환 등 고위험군에만 항생제 적응. [확인]
 > - 스튜어드십 (Stewardship) 중재: Méndez-Romero 2025 SR+MA (23개 연구) — 감사+피드백 (Audit and Feedback, A&F) 기반 중재가 부적절 처방 70% 감소 (95% CI 33–86%); 교육 단독은 불충분, 디지털 임상 의사결정 지원 (Clinical Decision Support, CDS) 도구가 가장 효과적. [확인]
 > - 구강외과 항생제: Mohammadpour 2025 스코핑 리뷰 (125편) — 수술 전후 24시간 이내 단일 perioperative 투여가 대부분 적응에 충분; 24시간 초과 연장은 수술부위감염 (Surgical Site Infection, SSI) 감소 없이 항균제 내성 (Antimicrobial Resistance, AMR) 위험만 증가. [확인]
-> - 독시사이클린 (doxycycline, DOX) 국소 전달 (BOOST): Aimetti 2025 RCT (n=60) — 수술 2주 전 국소 투여 후 최소침습수술 (Minimally Invasive Surgical Technique, MIST) + EMD + 이종골 병용 시 CAL 4.1 대 3.2 mm, 복합성공률 (NNT=2.73). Milinkovic 2025 RCT — 국소 전달이 7일 전신 코스와 임상 동등; 전신 AMR 부담 최소화 관점에서 국소 전달 우선. [확인-RCT]
+> - 독시사이클린 (doxycycline, DOX) 국소 전달 (BOOST): Aimetti 2025 RCT (n=60) — 수술 2주 전 국소 투여 후 최소침습수술 (Minimally Invasive Surgical Technique, MIST) + EMD + 이종골 병용 시 CAL 4.1 대 3.2 mm, 복합성공률 (NNT=2.73). Milinkovic 2025 RCT (n=38) — 국소 전달과 7일 전신 코스 간 유의차 없음(동등성 입증 아님); 전신 AMR 부담 최소화 관점에서 국소 전달 우선. [확인-RCT]
 > - 소아 독시사이클린 안전성: Rajan 2025 SR+MA (5편, n=162명) — 단기 투여 (중앙값 8.5일) 후 치아 착색 162명 중 1명 (0.62%, 미숙아 신생아); 영구치에서 0%. AAP/CDC 생명위협 적응증 (RMSF 등) 소아 사용 지침 개정 지지. [확인]
 > - 약물 선택: Amoxicillin이 1차 (부작용 21.5/million, 치명률 0.1/million), Clindamycin은 회피 (치명률 2.9/million 최고, 대부분 C. difficile) — Thornhill 2019 NHS 7년 데이터. [확인]
 > - 우리 클리닉 즉시 적용 5룰: ① 단순 발치 예방 처방 폐지 ② 임플란트는 술전 단일 2g만 ③ AP에 광범위 항생제 금지 (근관치료 1차) ④ Clindamycin 1차 회피 ⑤ 치주 깊은 낭에는 국소 전달 항생제 우선 (전신 대신).
 > - **국제 처방 실태 조사 (prescribing-practice surveys) 코러버레이션 (2026 신규 3편)**: 실제 임상에서 가이드라인 대비 과처방이 광범위하다는 근거. 싱가포르 (Low 2026, 치과의사 280명) — 예방적 항생제 (antibiotic prophylaxis) 를 사랑니 발치 후 71.2%·임플란트 식립 전 73.5%가 과처방, 치주·구강외과 적정 처방률 최저 (30.4%·34.0%). 이란/시라즈 (Nazari 2026, 일반의·전공의 103명) — 국소 급성 근단농양에 51.5%·면역저하 환자에 69.9%가 부적절 처방, 지식↔수행 괴리.
-> - 독일 (Kinzel 2026, 치과의사 537명) — 예방 처방은 전반적으로 절제됐으나 불일치: 심내막염 위험군·면역억제군만 양성 trend, 당뇨·관절치환군은 음성 consensus. 네 조사 모두 1차약 아목시실린 (Amoxicillin, AMX), 페니실린 알레르기 시 클린다마이신 (Clindamycin) 선택 — 약물 선택은 가이드라인 준수하나 적응증 판단에서 과처방. 세 조사 공통: 추가 교육 요구 88%대, 가이드라인 배포만으로는 불충분 → 감사+피드백 (Audit and Feedback, A&F)·모바일 앱·임상 의사결정 지원 (Clinical Decision Support, CDS) 필요.
+> - 독일 (Kinzel 2026, 치과의사 537명) — 예방 처방은 전반적으로 절제됐으나 불일치: 심내막염 위험군·면역억제군만 양성 trend, 당뇨·관절치환군은 음성 trend~음성 consensus. 독일·싱가포르의 1차약은 아목시실린 (Amoxicillin, AMX)이나, 이란은 아목시실린+메트로니다졸을 1차로 고른 비율이 70.9%로 약물 선택도 가이드라인에서 벗어남 (Nazari 2026). 싱가포르·이란 조사: 추가 교육 요구 88%대 → 감사+피드백 (Audit and Feedback, A&F)·모바일 앱·임상 의사결정 지원 (Clinical Decision Support, CDS) 필요.
 > - **ADA 가이드라인 증거 기반 (Lockhart 2019 + Tampi 2019)**: 치수염에는 항생제 금지(강한 권고), 즉시 처치가 안 되는 국소 급성 근단농양에는 처방 제안(조건부) — Lockhart 2019; Tampi 2019 SR+MA — 3개 RCT만 포함, 24–72시간 통증 차이는 0–3 척도 MD 0.09–0.39(괴사 치수 2편 통합)·0.00–0.35(치수염 단일 시험)로 모두 비유의; 항생제 내성 연간 23,000명 사망(CDC). [확인]
 > - **근관치료 후 항생제 처방 (Law 2026, 미국 PBRN)**: 153명 치과의사·1,723명 환자 — 19%가 근관치료 후 항생제 복용(가이드라인 대비 과잉); 소수 인종·저학력 환자에게 더 많이 처방(형평성 격차); AP(OR=1.56)·TTP(OR=1.40)가 처방 증가 인자. [확인]
 > - **근관치료 항생제 종합 (Segura-Egea 2017, 유럽 Working Group)**: 60여 년문 종합 — SIP·치수괴사·국소 농양에는 항생제 무효, 배농이 1차; 유럽 치과의사 40-86%가 금기 처방; Amoxicillin 1차, Clindamycin 대체. [확인]
@@ -92,7 +92,7 @@ agenda: agenda/2026-05-27_drug-overview-split.md
 
 Synthesis of 54 papers (16 SR+MA incl. umbrella reviews, 6 SR, 2 RCTs, 4 guidelines/consensus, 8 narrative reviews, 6 cross-sectional prescribing surveys, 5 retrospective, 1 prospective, 1 in silico) on dental antibiotic stewardship: the first principle is restrictive prescribing — infective endocarditis (IE) prophylaxis is limited to the 4 highest-risk cardiac groups (Wilson 2021 AHA; Sperotto 2024 SR+MA n=1.15M); simple extractions in intact dentition need no prophylaxis (Lodi 2021 Cochrane); single perioperative dosing suffices for most oral surgery; >24 h extension raises antimicrobial resistance without reducing infection (Mohammadpour 2025 scoping, 125 papers).
 
-Among drug choices, amoxicillin is first-line (adverse-event rate 21.5/million, fatality 0.1/million) and clindamycin should be avoided (fatality 2.9/million, mostly C. difficile — Thornhill 2019 NHS 7-year data); local antibiotic delivery equals 7-day systemic course in periodontal outcomes while minimizing systemic AMR burden (Milinkovic 2025 RCT; Aimetti 2025 RCT NNT=2.73); prescribing-behavior surveys from Singapore, Iran, and Germany (2026) confirm widespread over-prescribing against guidelines — knowledge–performance gap.
+Among drug choices, amoxicillin is first-line (adverse-event rate 21.5/million, fatality 0.1/million) and clindamycin should be avoided (fatality 2.9/million, mostly C. difficile — Thornhill 2019 NHS 7-year data); local antibiotic delivery did not differ significantly from a 7-day systemic course in periodontal outcomes (Milinkovic 2025 RCT, n=38; not an equivalence trial), and presurgical local doxycycline improved regenerative outcomes (Aimetti 2025 RCT NNT=2.73); prescribing-behavior surveys from Singapore and Iran (2026) show widespread over-prescribing against guidelines, while German prescribing was restrained but inconsistent — knowledge–performance gap.
 
 Audit-and-feedback (A&F) interventions reduce inappropriate prescribing by 70% (95% CI 33–86%; Méndez-Romero 2025 SR+MA, 23 studies); education alone is insufficient; clinical decision support (CDS) tools are most effective; stewardship 5 rules for immediate clinic implementation: (1) no prophylaxis for simple extraction, (2) implant: preoperative single 2 g only, (3) no broad-spectrum antibiotics for apical periodontitis, (4) avoid clindamycin as first-line, (5) deep periodontal pockets: local delivery preferred over systemic.
 
@@ -100,7 +100,7 @@ Audit-and-feedback (A&F) interventions reduce inappropriate prescribing by 70% (
 
 치과 항생제 54편(SR+MA·umbrella 16·SR 6·RCT 2·지침·합의 4·narrative 8·처방행태 단면조사 6·retrospective 5·prospective 1·in silico 1) 통합: 1차 원칙은 제한(restrictive) — 감염성 심내막염(Infective Endocarditis, IE) 예방은 4개 최고위험 심장군만(Wilson 2021·Sperotto 2024 n=1.15M); 단순 발치 예방 처방 효과 없음(Lodi 2021 Cochrane); 구강외과 대부분 술기에 단일 술전 투약으로 충분, 24시간 초과 연장은 항균제 내성(Antimicrobial Resistance, AMR)만 증가(Mohammadpour 2025 125편).
 
-약물 선택: 아목시실린(Amoxicillin) 1차(부작용 21.5/백만·치명 0.1/백만), 클린다마이신(Clindamycin) 회피(치명 2.9/백만, 대부분 C. difficile; Thornhill 2019 NHS 7년); 치주 깊은 낭에는 국소 전달 항생제(Local Delivery, LD)가 7일 전신 코스와 동등하고 전신 AMR 최소화(Milinkovic 2025·Aimetti 2025 RCT NNT=2.73); 싱가포르·이란·독일 2026 처방 행태 조사 — 가이드라인 대비 과처방 광범위, 지식↔수행 괴리.
+약물 선택: 아목시실린(Amoxicillin) 1차(부작용 21.5/백만·치명 0.1/백만), 클린다마이신(Clindamycin) 회피(치명 2.9/백만, 대부분 C. difficile; Thornhill 2019 NHS 7년); 치주 깊은 낭에는 국소 전달 항생제(Local Delivery, LD)가 7일 전신 코스와 유의차 없음(Milinkovic 2025, n=38, 동등성 입증 아님), 수술 전 국소 DOX는 재생 결과 개선(Aimetti 2025 RCT NNT=2.73); 2026 처방 행태 조사 — 싱가포르·이란은 가이드라인 대비 과처방 광범위, 독일은 절제됐으나 불일치, 지식↔수행 괴리.
 
 감사+피드백(Audit and Feedback, A&F) 중재가 부적절 처방 70% 감소(95% CI 33–86%; Méndez-Romero 2025 SR+MA 23편); 교육 단독 불충분; 임상 의사결정 지원(Clinical Decision Support, CDS) 가장 효과적; 즉시 적용 5룰: ①단순 발치 예방 처방 폐지 ②임플란트 술전 단일 2g ③치근단치주염(Apical Periodontitis, AP)에 광범위 항생제 금지 ④클린다마이신 1차 회피 ⑤치주 깊은 낭 국소 전달 우선.
 
@@ -141,7 +141,7 @@ Audit-and-feedback (A&F) interventions reduce inappropriate prescribing by 70% (
 
 [확인] Sperotto 2024 SR-MA — 1,152,345 IE cases. 침습적 치과시술 후 항생제 prophylaxis는 **고위험군에서만 IE 위험 유의 감소**(RR 0.41, 95% CI 0.29–0.57). 저위험·불명군은 연관 없음, 중간위험군은 자료 부족 → AHA·ESC의 고위험군 한정 권고 지지.
 
-[확인] Loper 2025 SR — 소아 CHD 대상 6개 데이터베이스 체계적 검색 결과 3편 증례-대조연구만 적합. 균혈증 감소 OR 0.24 (95% CI 0.14–0.42, I²=0%)이나 IE 예방 직접 근거는 단 1편(n=24,729, ns). 핵심 교훈: 치솔질 같은 일상 행위에서 발생하는 누적 균혈증이 단일 치과 처치보다 클 수 있어 — 일상 구강위생 최적화가 예방 우선 전략.
+[확인] Loper 2025 SR — 소아 CHD 대상 6개 데이터베이스 체계적 검색 결과 3편 증례-대조연구만 적합. 균혈증 감소 OR 0.24 (95% CI 0.14–0.42, I²=0%)이나 IE 예방 직접 근거는 단 1편(CHD 코호트 24,729명에서 뽑은 IE 237건 vs 대조 4,725명, ns). 일상 구강위생을 예방의 우선으로 두는 근거는 이 논문이 아니라 Wilson 2021 AHA 권고.
 
 ---
 
@@ -276,9 +276,9 @@ GRADE 확실성: 항생제의 감염 예방 효과는 **낮음**, 임플란트 �
 - 스웨덴 (Bazsefidpay 2023): Karolinska restrictive 가이드라인 adherence 평가 — 제한적 처방이 임상결과 악화 없음.
 - 싱가포르 (Low 2026): 치과의사 280명 — 예방적 항생제 사랑니 발치 후 71.2%·임플란트 식립 전 73.5% 과처방; 적정 처방률 임상영역별 6.5–97.7% (치주 30.4%·구강외과 34.0% 최저); AMR 기전 지식 부족 (59.3%가 내성균 전파성 미인지).
 - 이란/시라즈 (Nazari 2026): 일반의·전공의 103명 — AAE 지식은 중상이나 임상 수행은 하~중, 두 점수 무상관; 국소 급성 근단농양 51.5%·면역저하 환자 69.9% 부적절 처방; 84.5%가 현행 가이드라인 미인지.
-- 독일 (Kinzel 2026): 치과의사 537명 — 예방 처방은 절제됐으나 불일치; 심내막염·면역억제군만 양성 trend, 당뇨·관절치환군은 음성 consensus; 인공판막에만 유일한 양성 consensus (72% always).
+- 독일 (Kinzel 2026): 치과의사 537명 — 예방 처방은 절제됐으나 불일치; 심내막염·면역억제군만 양성 trend, 당뇨·관절치환군은 음성 trend~음성 consensus; 인공판막에만 유일한 양성 consensus (72% always).
 
-**국제 코러버레이션 (2026-07)**: 세 신규 단면조사가 서로 다른 대륙에서 "가이드라인 대비 실제 과처방" 스튜어드십 갭을 독립 확인한다 — 싱가포르는 사랑니·임플란트 예방 처방 71–74% 과처방 (Low 2026), 이란은 근단농양·면역저하 케이스 51–70% 부적절 처방 (Nazari 2026), 독일은 당뇨·관절치환에서는 절제되나 심내막염·면역억제 적응증에서 처방 이질성이 큼 (Kinzel 2026). 세 조사 모두 1차약 Amoxicillin·2차약(알레르기) Clindamycin 선택은 가이드라인 준수하나 **적응증 판단**에서 과처방이 발생하며, 88%대가 추가 교육을 원하고 가이드라인 배포 단독으로는 불충분함을 지적 (A&F·CDS·모바일 앱 필요) — Méndez-Romero 2025 중재 SR+MA 결론과 정합.
+**국제 코러버레이션 (2026-07)**: 세 신규 단면조사가 서로 다른 나라에서 가이드라인과 실제 처방의 갭을 보여준다 — 싱가포르는 사랑니·임플란트 예방 처방 71–74% 과처방 (Low 2026), 이란은 근단농양·면역저하 케이스 51–70% 부적절 처방 (Nazari 2026), 독일은 당뇨·관절치환에서는 절제되나 심내막염·면역억제 적응증에서 처방 이질성이 큼 (Kinzel 2026). 갭은 주로 **적응증 판단**에서 나오지만, 이란은 아목시실린+메트로니다졸을 1차로 고른 비율이 70.9%로 약물 선택도 벗어났다 (Nazari 2026). 싱가포르·이란 조사에서는 88%대가 추가 교육을 원했고, 가이드라인 배포 단독으로 불충분하다는 지적은 싱가포르 조사의 것이다 (Low 2026) — Méndez-Romero 2025 중재 SR+MA 결론과 정합.
 
 → 한국 치과에는 별도 정량 데이터 부족 [미검증]. 임상에서 "예방 차원" "환자가 원해서" 같은 모호한 적응으로 처방하는 관행이 가장 큰 stewardship 갭.
 
@@ -310,11 +310,11 @@ GRADE 확실성: 항생제의 감염 예방 효과는 **낮음**, 임플란트 �
 - 기전: BOOST → BoP 감소 (100% → 30%) → 창상 초기 치유 지수 (Early Healing Index, EHI) 개선 → 1년 CAL/PPD/골 재생 개선 (다변량 회귀에서 EHI가 독립 예측 인자)
 - 의의: 국소 항균제를 step-2 보조에서 **수술 전 염증 최적화 도구**로 재위치; 전신 AMR 부담 없이 재생 결과 극대화
 
-#### 국소 전달 vs 전신 투여 — 등가성
+#### 국소 전달 vs 전신 투여 — 유의차 없음
 [확인-RCT] Milinkovic 2025 단일 맹검 RCT (n=38, stage III 치주염):
 - 국소 피페라실린+타조박탐 (Piperacillin+Tazobactam, P/T) 단일 세션 전달 vs 전신 Amoxicillin+Metronidazole 7일 코스
-- 6개월 시점 PPD·CAL·BOP·세균 수 모든 지표 **통계적 동등** (p>0.05 between-group)
-- 임상 함의: 전신 항생제 코스를 국소 전달로 대체 가능 — AMR 부담 최소화하면서 치주 효과 유지
+- 6개월 시점 PPD·CAL·BOP·세균 수 모든 지표 **군간 유의차 없음** (p>0.05; 동등성 검정 아님)
+- 임상 함의: 국소 전달은 전신 항생제 코스의 대안 후보 — 전신 AMR 부담을 줄일 수 있으나 소규모 1편이라 대체 가능성은 미확정
 
 #### 소아 독시사이클린 안전성 재평가
 [확인] Rajan 2025 SR+MA (5편, n=162명, 8세 미만, PROSPERO CRD42023494713):
@@ -355,7 +355,7 @@ GRADE 확실성: 항생제의 감염 예방 효과는 **낮음**, 임플란트 �
 | 상악동거상술 술후 연장 불필요 | 낮음 (GRADE, umbrella) | Díaz 2025 |
 | Stewardship 중재 70% 처방 감소 | 낮음 (RCT 2편; pre-post 고이질성) | Méndez-Romero 2025 |
 | 국소 DOX BOOST 치주재생 개선 | 중간 (단일 RCT) | Aimetti 2025 |
-| 국소 vs 전신 항생제 치주 동등 | 낮음 (단일 소규모 RCT) | Milinkovic 2025 |
+| 국소 vs 전신 항생제 치주 결과 유의차 없음 | 낮음 (단일 소규모 RCT) | Milinkovic 2025 |
 | 단기 DOX 소아 치아 착색 위험 낮음 | 낮음 (SR+MA, 5편, n=162) | Rajan 2025 |
 | 인공관절 루틴 prophylaxis 권고 안 함 | 합의 (narrative + AAOS·ADA 입장) | Vidovic-Juras 2024 |
 | 임플란트 술전 단일 2g 조기 실패 감소 (Cochrane pub5, NNT 19) | 중간 (SR+MA, RCT 15편) | Esposito 2026 |
@@ -394,7 +394,7 @@ GRADE 확실성: 항생제의 감염 예방 효과는 **낮음**, 임플란트 �
 
 - [[drug/antibiotics/low-2026-dental-antibiotic-prescribing-practices-singapore]] — Singapore, cross-sectional n=280: appropriate prescribing 6.5–97.7% (periodontal 30.4%·oral surgery 34.0% lowest); 71.2% over-prescribe prophylaxis after third-molar surgery, 73.5% before implants; AMR-mechanism knowledge poor (59.3% unaware resistant bacteria spread easily); 88.2% want more training (cross-sectional, 2026)
 - [[drug/antibiotics/nazari-2026-general-dentists-antibiotic-prescription-endodontic-shiraz]] — Iran/Shiraz, cross-sectional n=103 GDs/residents: moderate-good AAE knowledge but low-moderate performance (uncorrelated); 51.5% inappropriately prescribe for localized acute apical abscess, 69.9% for immunocompromised endodontic patients; 84.5% unaware of current guidelines; residents > GPs (p=0.019) (cross-sectional, 2026)
-- [[drug/antibiotics/kinzel-2026-german-dentists-prophylactic-antibacterial-risk-groups]] — Germany, cross-sectional n=537: prophylaxis restrained but inconsistent — positive trend only for endocarditis-risk & immunosuppression/transplant, negative consensus for diabetes & joint replacement; sole positive consensus = prosthetic heart valve (72% always); amoxicillin first-line / clindamycin second-line across all groups (cross-sectional, 2026)
+- [[drug/antibiotics/kinzel-2026-german-dentists-prophylactic-antibacterial-risk-groups]] — Germany, cross-sectional n=537: prophylaxis restrained but inconsistent — positive trend only for endocarditis-risk & immunosuppression/transplant, negative trend to negative consensus for diabetes & joint replacement; sole positive consensus = prosthetic heart valve (72% always); amoxicillin first-line / clindamycin second-line across all groups (cross-sectional, 2026)
 
 ### 신규 추가 (2026-06)
 
@@ -402,7 +402,7 @@ GRADE 확실성: 항생제의 감염 예방 효과는 **낮음**, 임플란트 �
 - [[drug/antibiotics/feldman-2023-metronidazole-disulfiram-reaction-case-control]] — Retrospective ED case-control (n=36): no documented disulfiram-like reaction in any metronidazole patient (retrospective, 2023)
 - [[drug/antibiotics/orire-2026-revisiting-disulfiram-reaction-alcohol-metronidazole]] — Focused literature review (11 studies): evidence does not strongly support clinically significant disulfiram-like reaction (narrative-review, 2026)
 - [[drug/antibiotics/botelho-2025-antibiotics-periodontal-treatment-umbrella]] — Umbrella review (44 SR, 221 MA): systemic abx CAL gain 0.3–0.4 mm but overall evidence "weak"; stewardship call for mild-moderate periodontitis (sr+ma, 2025)
-- [[drug/antibiotics/loper-2025-prophylactic-antibiotics-infective-endocarditis-dental-sr]] — SR in pediatric CHD: bacteremia reduction OR 0.24 (I²=0%); IE prevention evidence very low GRADE; daily oral hygiene optimization reduces cumulative bacteremia more (sr, 2025)
+- [[drug/antibiotics/loper-2025-prophylactic-antibiotics-infective-endocarditis-dental-sr]] — SR in pediatric CHD: bacteremia reduction OR 0.24 (I²=0%); IE prevention evidence very low GRADE (sr, 2025)
 - [[drug/antibiotics/diaz-2025-antibiotics-sinus-lift-infection-umbrella]] — Umbrella review (7 SR/MA, 18,900+ pts): pre-op Amoxicillin 2g reduces SSI; post-op extension not recommended; high-risk scenarios only (sr+ma, 2025)
 - [[drug/antibiotics/mendez-romero-2025-antibiotic-stewardship-dentistry-sr]] — SR+MA (23 studies): audit+feedback reduces inappropriate prescribing 70%; digital CDS most effective (sr+ma, 2025)
 - [[drug/antibiotics/mohammadpour-2025-antibiotic-prophylaxis-oral-surgery-sr]] — Scoping review (125 studies): perioperative ≤24h sufficient for OMFS; extended courses increase SSI risk (sr, 2025)
@@ -477,7 +477,7 @@ GRADE 확실성: 항생제의 감염 예방 효과는 **낮음**, 임플란트 �
 
 **Q3.** 원내에서 치과 항생제 과처방이 많습니다. 이 오버뷰에 근거해 처방 패턴 개선에 가장 효과적인 시스템 중재는? *(근거: Méndez-Romero 2025 SR+MA)*
 
-> **모범답안**: **감사+피드백(Audit and Feedback, A&F) 기반 중재가 부적절 처방 70% 감소**(95% CI 33–86%; Méndez-Romero 2025 SR+MA 23편)로 가장 강한 근거를 가진다. 교육 단독은 불충분하며, 임상 의사결정 지원(Clinical Decision Support, CDS) 도구 — 전자처방 시스템에 내장된 알림·체크리스트 등 — 이 가장 효과적인 단일 도구다. 2026년 싱가포르·이란·독일 처방 행태 조사 세 건 모두 "추가 교육 요구 88%대, 가이드라인 배포만으로는 불충분"이라는 동일 결론을 냈다. 실행: ① 월별 처방 통계 공유(A&F) ② 처방 시 적응증 체크리스트(CDS) ③ 오버뷰 5룰 원내 게시로 시작.
+> **모범답안**: **감사+피드백(Audit and Feedback, A&F) 기반 중재가 부적절 처방 70% 감소**(95% CI 33–86%; Méndez-Romero 2025 SR+MA 23편)로 가장 강한 근거를 가진다. 교육 단독은 불충분하며, 임상 의사결정 지원(Clinical Decision Support, CDS) 도구 — 전자처방 시스템에 내장된 알림·체크리스트 등 — 이 가장 효과적인 단일 도구다. 2026년 싱가포르·이란 처방 행태 조사에서는 88%대가 추가 교육을 원했고, 싱가포르 조사는 가이드라인 배포만으로는 불충분하다고 지적했다. 실행: ① 월별 처방 통계 공유(A&F) ② 처방 시 적응증 체크리스트(CDS) ③ 오버뷰 5룰 원내 게시로 시작.
 
 ## Evidence Update — Prophylaxis: What Bacteremia Data, Third-Molar Trials and Sinus Surgery Actually Support (2026-11-10)
 
