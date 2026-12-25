@@ -15,23 +15,23 @@ text_filename: nagaoka-2017-mdp-zirconia-chemical-interaction-nmr.txt
 
 ## Why Ingested
 
-This paper supplies the atomic-level mechanistic basis for why 10-MDP-containing primers/cements bond durably to zirconia — the chemistry that downstream clinical comparisons (cleaning protocols, primer head-to-heads) take for granted. It establishes, via ¹H/³¹P MAS NMR + 2D HETCOR, that 10-MDP binds zirconia through both ionic interaction (deprotonated P-O⁻ ↔ partial-positive Zr) AND hydrogen bonding (P=O···Zr-OH / P-OH···Zr-OH), rejecting the prior "ionic-only" hypothesis. It is the zirconia counterpart of the MDP-on-tooth-substrate nanolayering work and underpins [[wiki/resin-bonding/yoshihara-2011-nanolayering-mdp-enamel-dentin]]: both establish that 10-MDP's bonding effectiveness rests on a specific, NMR/TEM-verified chemical interaction with the substrate, not merely on micromechanical retention.
+This paper supplies the atomic-level mechanistic basis for why 10-MDP-containing primers/cements bond chemically to zirconia — the chemistry that downstream clinical comparisons (cleaning protocols, primer head-to-heads) take for granted. It establishes, via ¹H/³¹P MAS NMR + 2D HETCOR, that 10-MDP binds zirconia through both ionic interaction (deprotonated P-O⁻ ↔ partial-positive Zr) AND hydrogen bonding (P=O···Zr-OH / P-OH···Zr-OH), rejecting the prior "ionic-only" hypothesis. It is the zirconia counterpart of the MDP-on-tooth-substrate nanolayering work and underpins [[wiki/resin-bonding/yoshihara-2011-nanolayering-mdp-enamel-dentin]]: both establish that 10-MDP's bonding effectiveness rests on a specific, NMR/TEM-verified chemical interaction with the substrate, not merely on micromechanical retention.
 
 ## Three-line Summary
 
-In-vitro NMR mechanistic study (¹H/³¹P MAS NMR + 2D ¹H→³¹P HETCOR) showing 10-MDP binds zirconia via both ionic (deprotonated P-O⁻ ↔ partial-positive Zr) and hydrogen bonding (P=O / non-deprotonated P-OH ↔ Zr-OH), with concentration-dependent shear bond strength;
+In-vitro solid-state NMR study (¹H/³¹P MAS NMR + 2D ¹H→³¹P HETCOR) on Y-TZP zirconia coated with 10-MDP; first atomic-level resolution of the interaction, with a parallel concentration-dependent shear bond strength arm.
 
-the "ionic-only" hypothesis was rejected.
+10-MDP binds zirconia via two simultaneous mechanisms: ionic bonding (deprotonated P-O⁻ ↔ partial-positive Zr) and hydrogen bonding (P=O / non-deprotonated P-OH ↔ Zr-OH); ~68.6% [calc] of adsorbed species were chemisorbed (48.4% + 20.2%), and SBS increased with concentration above ~1 ppb.
 
-(incomplete)
+The "ionic-only" hypothesis was rejected; this supports a chemical basis for 10-MDP bonding to zirconia; aging durability was not tested in this study.
 
 ## 세줄요약
 
-10-MDP가 지르코니아에 어떻게 결합하는지 핵자기공명(¹H/³¹P MAS NMR + 2D ¹H→³¹P HETCOR)으로 원자 수준에서 규명한 in-vitro 연구.
+In-vitro 고체상태 NMR 연구 (¹H/³¹P MAS NMR + 2D ¹H→³¹P HETCOR): Y-TZP 지르코니아 표면에 흡착된 10-MDP의 결합 기전을 원자 수준에서 최초 규명하고, 병행 전단결합강도(SBS) 실험으로 농도 의존성을 확인.
 
-이온결합(탈양성자화된 P-O⁻ ↔ 부분 양전하 Zr)과 수소결합(P=O·비탈양성자 P-OH ↔ Zr-OH)이 함께 작용하며, 전단결합강도(SBS)는 농도 의존적으로 증가했다.
+10-MDP는 이온결합(탈양성자 P-O⁻ ↔ Zr 부분양전하)과 수소결합(P=O·비탈양성자 P-OH ↔ Zr-OH) 두 경로로 동시에 결합하며, 흡착 분자의 약 68.6% [calc](48.4%+20.2%)가 화학결합형이었고 SBS는 ~1 ppb 이상에서 농도 의존적으로 증가했다.
 
-"이온결합 단독" 가설은 기각되었다.
+"이온결합 단독" 가설은 기각되었다 — 이는 10-MDP가 지르코니아에 화학적으로 결합한다는 근거이며, 노화 내구성은 이 연구에서 검증하지 않았다.
 
 ## 1. Document Information
 
