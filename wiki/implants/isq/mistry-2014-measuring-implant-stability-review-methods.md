@@ -24,7 +24,7 @@ Practitioner-oriented narrative review cataloguing six implant stability measure
 
 Periotest bands (−8 to 0 = loadable; +10 to +50 = insufficient) and RFA/ISQ thresholds (ISQ >49 healed DL; >54 immediately loaded; range 40–80) are compiled from primary sources; no statistical pooling was performed.
 
-No single critical value reliably predicts implant success or failure because bone quality, effective implant length, geometry, and measurement direction all shift readings; RFA/ISQ is the most useful noninvasive option despite SmartPeg costs and cemented-restoration limitations.
+No single critical value reliably predicts implant success or failure because bone quality, effective implant length, geometry, and measurement direction all shift readings; RFA/ISQ is noninvasive but costly and cannot monitor implants carrying cemented restorations.
 
 ## 세줄요약
 
@@ -32,7 +32,7 @@ No single critical value reliably predicts implant success or failure because bo
 
 Periotest 밴드(−8~0 = 부하 가능, +10~+50 = 부적절)와 RFA/ISQ 임계값(ISQ >49 지연부하, >54 즉시부하; 범위 40–80)을 원 문헌에서 정리; 통계적 풀링 없음.
 
-골질·유효 임플란트 길이·형태·측정 방향이 모두 수치에 영향을 주어 단일 임계값으로 성공/실패를 확정할 수 없으며, 비침습적 방법 중 RFA/ISQ가 가장 유용하나 스마트팩 비용과 시멘트 보철 모니터링 불가 등 한계 존재.
+골질·유효 임플란트 길이·형태·측정 방향이 모두 수치에 영향을 주어 단일 임계값으로 성공/실패를 확정할 수 없으며, RFA/ISQ는 비침습적이나 비용이 들고 시멘트 유지 보철이 있는 임플란트는 모니터링 불가.
 
 ## Summary
 
