@@ -18,31 +18,31 @@ relations:
 
 ## Three-line Summary
 
-First network meta-analysis comparing four denture adhesive types (17 RCTs, inception–July 2023, PROSPERO CRD42023451045) across bite force, Kapur's index retention, and OHRQoL in complete denture wearers.
+Network meta-analysis comparing denture adhesive types (17 RCTs, inception–July 2023, PROSPERO CRD42023451045) across bite force, Kapur's index retention, and OHRQoL in complete denture wearers.
 
-Cream adhesives significantly improved incisal bite force (RR=7.63) and both maxillary and mandibular Kapur's retention; powder adhesives significantly improved premolar/molar bite force (RR=36.00) and mandibular retention (Kapur's RR=1.54); strip and cushion adhesives showed no significant benefit for any outcome (moderate GRADE certainty).
+Cream adhesives significantly improved incisal bite force (RR=7.63) and both maxillary and mandibular Kapur's retention; powder adhesives significantly improved premolar/molar bite force (RR=36.00) and mandibular retention (Kapur's RR=1.54); the abstract reports no other statistically significant outcomes; cream also improved premolar/molar bite force (RR=33.66); certainty was moderate (GRADE).
 
-Cream adhesives are the most versatile first-line choice for both retention and bite force; magnets lack sufficient evidence, and masticatory performance/OHRQoL were not significantly improved by any type.
+The authors conclude that cream and powder adhesives improve mandibular retention and premolar/molar bite force in complete denture wearers.
 
 ## 세줄요약
 
-의치접착제 4가지(크림·파우더·스트립·쿠션)를 비교한 최초의 네트워크 메타분석(17개 RCT, 2023년 7월까지, PROSPERO CRD42023451045) — 교합력·Kapur 유지지수·OHRQoL을 평가하였다.
+의치접착제 유형을 비교한 네트워크 메타분석(17개 RCT, 2023년 7월까지, PROSPERO CRD42023451045) — 교합력·Kapur 유지지수·OHRQoL을 평가하였다.
 
-크림 접착제는 절치부 교합력(RR=7.63)과 상·하악 Kapur 유지력을 유의하게 개선하였고, 파우더 접착제는 구치부 교합력(RR=36.00)과 하악 Kapur 유지력(RR=1.54)을 유의하게 개선하였다; 스트립·쿠션은 모든 주요 결과에서 유의한 효과 없음(중등도 GRADE).
+크림 접착제는 절치부 교합력(RR=7.63)과 상·하악 Kapur 유지력을 유의하게 개선하였고, 파우더 접착제는 구치부 교합력(RR=36.00)과 하악 Kapur 유지력(RR=1.54)을 유의하게 개선하였다; 크림은 구치부 교합력(RR=33.66)도 개선; 초록은 그 밖의 유의한 결과를 보고하지 않음(근거 확실성 중등도).
 
-크림 접착제가 유지력·교합력 모두에서 가장 다재다능한 1차 선택이며, 저작능률·OHRQoL은 어떤 접착제 유형도 유의하게 개선하지 못하였다.
+저자 결론: 크림·파우더 접착제는 총의치의 하악 유지력과 구치부 교합력을 개선한다.
 
 ## Summary
 
-This 2024 systematic review with network meta-analysis (NMA) is the first to directly compare different types of denture adhesives (cream, powder, strip, cushion) in complete denture wearers using SUCRA rankings. Searching Scopus, PubMed, and Cochrane CENTRAL from inception to July 2023, 17 RCTs were included in the quantitative synthesis (PROSPERO: CRD42023451045). The NMA found cream adhesives significantly improved bite force (incisal: RR=7.63; premolar/molar: RR=33.66) and denture retention via multiple measures (Kapur's index maxillary RR=0.80; mandibular RR=1.27; reduced dislodgments RR=-5.35). Powder adhesives significantly increased premolar/molar bite force (RR=36.00) and mandibular Kapur's index retention (RR=1.54). Strip and cushion adhesives did not achieve statistical significance for any primary outcome. GRADE assessment rated certainty as moderate for the significant findings. The clinical recommendation is that cream and powder adhesives are effective first-line options for improving complete denture function and retention.
+This 2024 systematic review with network meta-analysis (NMA) compares denture adhesive types in complete denture wearers using SUCRA rankings. Searching Scopus, PubMed, and Cochrane CENTRAL from inception to July 2023, 17 RCTs were included in the quantitative synthesis (PROSPERO: CRD42023451045). The NMA found cream adhesives significantly improved bite force (incisal: RR=7.63; premolar/molar: RR=33.66) and denture retention via multiple measures (Kapur's index maxillary RR=0.80; mandibular RR=1.27; reduced dislodgments RR=-5.35). Powder adhesives significantly increased premolar/molar bite force (RR=36.00) and mandibular Kapur's index retention (RR=1.54). Strip and cushion adhesives did not achieve statistical significance for any primary outcome. GRADE assessment rated certainty as moderate for the significant findings. The clinical recommendation is that cream and powder adhesives are effective first-line options for improving complete denture function and retention.
 
 ## Key Contributions
 
-- First NMA directly comparing adhesive types (cream vs powder vs strip vs cushion) in complete denture wearers
+- NMA comparing denture adhesive types in complete denture wearers
 - SUCRA-based ranking provides clinically actionable hierarchy of adhesive types
 - Confirms cream adhesives as versatile performers (effective for both bite force and retention)
 - Identifies powder adhesives as superior for mandibular Kapur's index retention
-- Demonstrates strip and cushion adhesives lack significant evidence for any tested outcome
+- The abstract reports significant effects only for cream and powder adhesives
 - Moderate GRADE certainty supports clinical use of cream and powder adhesives
 - Extends and refines Shu et al. (2021) which showed general DA efficacy without type-level comparison
 
@@ -52,7 +52,7 @@ This 2024 systematic review with network meta-analysis (NMA) is the first to dir
 - **Databases**: Scopus, PubMed, Cochrane CENTRAL (inception to July 2023)
 - **PROSPERO**: CRD42023451045
 - **Studies included**: 17 RCTs in quantitative analysis
-- **Adhesive types**: Cream, powder, strip, cushion
+- **Adhesive types**: the held text reports results for cream and powder
 - **Key outcomes**: Bite force (incisal; premolar/molar), denture retention (Kapur's index maxillary/mandibular, dislodgment count), masticatory performance, OHRQoL
 - **Ranking method**: SUCRA (Surface Under the Cumulative Ranking)
 - **Evidence quality**: GRADE framework
@@ -69,12 +69,12 @@ This 2024 systematic review with network meta-analysis (NMA) is the first to dir
 | Kapur's index — mandibular | Powder | RR = 1.54 (95% CI: 0.58, 2.49) | 0.002 |
 | Denture dislodgments | Cream | RR = -5.35 (95% CI: -9.93, -0.77) | 0.022 |
 
-**Key negative findings**: Strip and cushion adhesives showed no statistically significant benefit for any primary outcome. No adhesive type achieved significance for masticatory performance or OHRQoL measures.
+**Other outcomes**: the abstract states that no adhesive was statistically significant for the remaining outcomes.
 
 **SUCRA Rankings**:
-- Mandibular retention (Kapur's): Powder > Cream > Strip/Cushion
-- Bite force (incisal): Cream > others
-- Bite force (premolar/molar): Powder and Cream comparably ranked
+- Mandibular retention (Kapur's): powder (RR 1.54) and cream (RR 1.27) both significant
+- Bite force (incisal): cream significant
+- Bite force (premolar/molar): powder and cream both significant
 
 **GRADE certainty**: Moderate for cream and powder adhesive findings on retention and bite force
 
