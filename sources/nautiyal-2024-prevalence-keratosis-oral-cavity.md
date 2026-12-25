@@ -19,19 +19,19 @@ text_filename: nautiyal-2024-prevalence-keratosis-oral-cavity.txt
 
 ## Three-line Summary
 
-Retrospective clinical study of 144,056 South Indian dental patients (2019-2023) identified 5,613 (3.89%) with an innocuous keratotic white lesion — frictional keratosis (71.65%), tobacco pouch keratosis (27.38%), or morsicatio buccarum (0.9%) — all significantly more common in men, distinguishing these benign entities from oral potentially malignant white lesions.
+Retrospective clinical study (DIAS electronic records, Saveetha Dental College Chennai; 144,056 patients screened, June 2019–June 2023; institutional ethics IHEC/SDC/UG-2157/23/OMED/303) comparing three benign keratotic white lesions in the same large cohort.
 
-(incomplete)
+5,613 patients (3.89%) had frictional keratosis (71.65%, mean age 26.3y), tobacco pouch keratosis (27.38%, mean age 44.5y), or morsicatio buccarum (0.9%, mean age 29.3y); all three were significantly more common in men (chi-square p=0.01).
 
-(incomplete)
+All three lesions resolve with elimination of the causative habit (trauma/smokeless tobacco/cheek biting) — a "treat cause first, biopsy only if unresponsive" algorithm is supported, and morsicatio buccarum is framed as mechanistically continuous with linea alba (chronic occlusal-plane friction).
 
 ## 세줄요약
 
-2019-2023년 남인도 치과 환자 144,056명 대상 후향적 연구에서 5,613명(3.89%)이 양성 각화성 백색병소(마찰성 각화증 71.65%, 담배쌈지각화증 27.38%, 교흔/morsicatio buccarum 0.9%)를 보였으며, 모두 남성에서 유의하게 더 흔했고 잠재적 악성 백색병소와 구분되는 양성 소견임을 확인했다.
+후향적 임상연구 (Saveetha Dental College Chennai DIAS 기록; 환자 144,056명 스크리닝, 2019년 6월–2023년 6월) — 같은 대규모 코호트에서 세 가지 양성 각화성 백색 병소 비교.
 
-(incomplete)
+5,613명(3.89%)이 마찰성 각화증(71.65%, 평균 26.3세), 담배쌈지각화증(Tobacco Pouch Keratosis, 27.38%, 평균 44.5세), 또는 교흔(morsicatio buccarum, 0.9%, 평균 29.3세) 보유; 3가지 모두 남성에서 유의하게 더 흔함(p=0.01).
 
-(incomplete)
+3가지 모두 원인 제거(기계적 외상/무연담배/볼 물기)로 소실 — "원인 먼저 제거, 불응 시 조직검사" 알고리즘 지지; morsicatio buccarum은 교합면 만성 마찰인 linea alba의 연장선으로 기전 설명.
 
 ## 1. Document Information
 
