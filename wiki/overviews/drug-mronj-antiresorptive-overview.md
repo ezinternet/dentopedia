@@ -50,7 +50,7 @@ relations:
 > - 데노수맙은 누적 용량 (cumulative dose)이 위험 지표 — 유방암 골전이 cohort에서 ≥32 doses에서 MRONJ 31.2%로 급증 (Yokoo 2025, ROC AUC 0.83). 발치력 OR 4.40, dose 1회 추가마다 odds 4.7% 증가.
 > - 4단계 예방 framework (Baghalipour 2025): 1차 (약물 전 클리어런스, 가장 효과적) → 2차 (약물 중 발치 회피·항생제 prophylaxis) → 3차 (확립된 MRONJ staging 관리) → 4차 (과잉의료화 회피).
 > - AAOMS 2022 update 3대 변경 (Kwon 2023): ① 정의에 면역조절제 (Romosozumab 등) 추가, ② 수술적 치료를 전 stage (1·2·3)로 확대, ③ 술전 약물중단 (drug holiday) 권고 삭제. Drug holiday는 합의 없음, CTX (C-terminal telopeptide) 검사도 위험평가에서 제외.
-> - **한국 2025 포지션 스테이트먼트** (Kim 2025, 한국 5개 학회): 약제별 예방적 drug holiday 명문화 — oral BP 연장 사용 시 2개월 중단, IV zoledronate 6-12개월 중단, Dmab 마지막 주사 3-4개월 후 침습적 시술; 8주 기준 완화 (방사선/임상적 괴사골 확인 시 8주 미충족해도 진단 가능); 전 병기 조기 수술 권고 (Stage 1 보존 치료 시 91.3%가 잔존 노출골). 한국 전국 코호트(60만 명) MRONJ: oral BP 0.10%, Dmab 60mg 0-0.18%.
+> - **한국 2025 포지션 스테이트먼트** (Kim 2025, 한국 5개 학회): 약제별 예방적 drug holiday — alendronate·risedronate·ibandronate(경구·정맥)는 장기 복용·위험인자 시 2개월 중단을 **고려**, IV zoledronate 6-12개월(선택적 시술), Dmab 마지막 주사 3-4개월 후 시술; 시술 후 골흡수억제제 재개는 약 6-8주 보류; MRONJ 치료 중 Dmab 연기는 최대 3개월; 8주 기준 완화 (방사선/임상적 괴사골 확인 시 8주 미충족해도 진단 가능); Stage 1을 포함한 전 병기에서 수술 **고려** (인용된 한 연구에서 Stage 1 보존 치료 92병변의 91.3%가 노출골 잔존). 국내 다기관 연구(BP 약 60만 명) MRONJ 0.04%; 문헌 검토상 골다공증 BP 0.01-0.10%, Dmab 0-0.18%.
 > - **Xgeva vs Prolia DRONJ 치료 예후** (Cho 2026, n=178, KNUDH): 치료 성공률 Xgeva 53.8% vs Prolia 85.0% (p=0.027). 고용량 Dmab만이 유일한 독립 예측인자 (OR 5.13, 95%CI 1.19-22.14). MRONJ stage·연령·치료 기간은 유의 예측인자 아님. BP→Prolia 전환군은 Dmab 시작 후 MRONJ 발생 16개월(vs 23개월)로 앞당겨지나 중증도·예후 차이 없음.
 > - **방선균 (Actinomyces)과 MRONJ**: 괴사골 조직검사에서 82~94%로 매우 흔하지만(Cerrato 2021, Kivelä-Rajamäki 2026, Russmueller 2016, Brody 2022), 약물과 무관한 악골괴사에서도 51%라 MRONJ 특이적이지 않음(보정 OR 3.47). 원인인지 이차 집락인지는 미해결. **일상 H&E 판독은 8.93%, 삼중염색은 93.75%, 배양은 5.13%만 검출**(Brody 2022) → 병리 의뢰서에 방선균 의심을 명시. 이를 겨냥한 장기 항생제의 효과를 비교한 연구는 보유 논문에 없음.
 > - Staging: At-risk (무증상) → 0 (비특이 증상, 노출골 없음) → 1 (노출골, 무증상) → 2 (노출골+통증/감염) → 3 (병적골절·누공·하악연 침범). Stage 2–3은 수술적 절제.
@@ -63,7 +63,7 @@ relations:
 
 Synthesis of 26 papers (SR, position papers, cohorts, narrative) on MRONJ/antiresorptive dental management: dental clearance BEFORE starting antiresorptive therapy is the most effective prevention (Baghalipour 2025 4-tier framework); **route, indication, and cumulative dose jointly stratify MRONJ risk** — [unverified, standard-label dosing, not from the cited MRONJ papers] oral BP (alendronate ~3,640 mg/yr, risedronate ~1,820 mg/yr) < Prolia 120 mg/yr < Xgeva ~1,560 mg/yr (~13× Prolia) < romosozumab 2,520 mg total over its fixed 12-month course; denosumab risk is cumulative-dose-driven — MRONJ 31.2% at ≥32 doses in breast-cancer bone metastasis cohort (Yokoo 2025, ROC AUC 0.83); extraction history OR 4.40, each additional dose adds 4.7% odds; AAOMS 2022 expands surgical treatment to all stages (1–3) and drops the drug-holiday and CTX-testing recommendations (Kwon 2023).
 
-Korean 2025 position statement (Kim 2025, 5 societies) codifies drug-specific pre-procedural holidays: oral BP extended use → 2-month holiday; IV zoledronate → 6–12-month holiday; denosumab → 3–4 months after last injection; 8-week diagnostic criterion relaxed; Korean national cohort (n=600,000) MRONJ incidence: oral BP 0.10%, denosumab 60 mg 0–0.18%; Xgeva (high-dose denosumab) vs Prolia (60 mg) treatment success 53.8% vs 85.0% (p=0.027; Cho 2026, n=178).
+Korean 2025 position statement (Kim 2025, 5 societies) gives drug-specific pre-procedural holidays: alendronate, risedronate or ibandronate (oral or IV) with long use or risk factors → 2 months may be considered; IV zoledronate → 6–12 months before elective procedures; denosumab → operate 3–4 months after the last injection; resumption delayed about 6–8 weeks; denosumab delay during MRONJ treatment no more than 3 months; 8-week diagnostic criterion relaxed; Xgeva (high-dose denosumab) vs Prolia (60 mg) treatment success 53.8% vs 85.0% (p=0.027; Cho 2026, n=178).
 
 Implants placed after antiresorptive initiation carry 23% failure (83% MRONJ-related; Li 2024 SR, 445 implants, mean latency 34 months, posterior mandible most common site) — new implant placement requires case-by-case judgment; pre-extraction antibiotic prophylaxis: single preoperative amoxicillin 500 mg = 3-day course for low-risk patients (Iwata 2025, n=160) — minimizes AMR; 1st-line post-extraction analgesia preference is acetaminophen over NSAIDs (avoid NSAID/COX-2 inhibitors in all antiresorptive patients — osseointegration/healing risk).
 
@@ -71,7 +71,7 @@ Implants placed after antiresorptive initiation carry 23% failure (83% MRONJ-rel
 
 약물관련악골괴사(Medication-Related Osteonecrosis of the Jaw, MRONJ) 26편 통합: 예방 1차 전략은 항흡수제 시작 전 치과 클리어런스(Baghalipour 2025 4단계 프레임워크); 데노수맙(Denosumab) 위험은 누적 용량 의존 — 유방암 골전이 코호트 ≥32회 시 MRONJ 31.2%(Yokoo 2025 ROC AUC 0.83); 발치력 OR 4.40; 미국구강악안면외과학회(AAOMS) 2022는 수술 치료를 전 병기로 확대, 약물 중단(drug holiday)·CTX 검사 권고 삭제(Kwon 2023).
 
-한국 2025 포지션 스테이트먼트(Kim 2025, 5개 학회): 경구 비스포스포네이트(Bisphosphonate, BP) 장기 사용 2개월·정맥 졸레드로네이트(zoledronate) 6–12개월·데노수맙 마지막 주사 3–4개월 후 침습 시술; 한국 전국 코호트(60만명) 경구 BP 0.10%·데노수맙 60mg 0–0.18%; Xgeva vs Prolia 치료 성공률 53.8% vs 85.0%(p=0.027; Cho 2026 n=178).
+한국 2025 포지션 스테이트먼트(Kim 2025, 5개 학회): alendronate·risedronate·ibandronate(경구·정맥)는 장기 복용·위험인자 시 2개월 중단을 고려·정맥 졸레드로네이트(zoledronate) 6–12개월·데노수맙 마지막 주사 3–4개월 후 침습 시술; 문헌 검토상 골다공증 경구 비스포스포네이트(Bisphosphonate, BP) 0.10%·데노수맙 60mg 0–0.18%; Xgeva vs Prolia 치료 성공률 53.8% vs 85.0%(p=0.027; Cho 2026 n=178).
 
 항흡수제 시작 후 식립 임플란트 실패율 23%, 실패의 83%가 MRONJ(Li 2024 SR 445개, 평균 잠복기 34개월, 후방 하악 최다) — 신규 식립은 case-by-case; 발치 전 예방적 항생제: 저위험군 단일 술전 아목시실린 500mg = 3일 코스와 동등(Iwata 2025 n=160); 술후 진통은 아세트아미노펜 우선, NSAID/COX-2 억제제 회피(골유착·치유 저해).
 
@@ -97,17 +97,18 @@ Implants placed after antiresorptive initiation carry 23% failure (83% MRONJ-rel
 
 | 약물 | 작용 | 투여경로 | 투여주기 | **연간 누적량** [미검증] | 적응증 | MRONJ 유병률 | Drug Holiday¹ | 근거 |
 |---|---|---|---|---|---|---|---|---|
-| **알렌드로네이트** (Fosamax 등) | 경구 BP | 경구 | 70mg 주 1회 | **~3,640 mg/년** | 골다공증 | **0.10%** | 2개월 | [[drug/mronj/kim-2025-medication-related-osteonecrosis-jaw-evidence]] |
-| **리제드로네이트** (Actonel 등) | 경구 BP | 경구 | 35mg 주 1회 | **~1,820 mg/년** | 골다공증 | **0.10%** | 2개월 | 상동 |
-| **졸레드로네이트 IV** (Reclast) | IV BP | 정맥 | 5mg 연 1회 | **5 mg/년** | 골다공증 | 중간 | **6–12개월** | 상동 (한국 전국코호트: 위험 감소 ≥12개월 후) |
+| **알렌드로네이트** (Fosamax 등) | 경구 BP | 경구 | 70mg 주 1회 | **~3,640 mg/년** | 골다공증 | **0.10%** (경구 BP 전체) | 2개월 **고려**³ | [[drug/mronj/kim-2025-medication-related-osteonecrosis-jaw-evidence]] |
+| **리제드로네이트** (Actonel 등) | 경구 BP | 경구 | 35mg 주 1회 | **~1,820 mg/년** | 골다공증 | **0.10%** (경구 BP 전체) | 2개월 **고려**³ | 상동 |
+| **졸레드로네이트 IV** (Reclast) | IV BP | 정맥 | 5mg 연 1회 | **5 mg/년** | 골다공증 | 중간 | **6–12개월** | 상동 (국내 IV BP 코호트: 위험 감소는 6개월부터, 유의한 감소는 ≥12개월) |
 | **졸레드로네이트 IV** (Zometa) | IV BP | 정맥 | 4mg 3–4주마다 | **~48–68 mg/년** | 암(골전이) | **최고** | **6–12개월** | 상동 — 골다공증 적응증(Reclast)과 연간량 10배 이상 차이, 혼동 주의 |
-| **Pamidronate** | IV BP | 정맥 | 90mg 3–4주마다 | **~1,170–1,530 mg/년** | 암 | **높음** | 6–12개월 | 상동 |
-| **Prolia** (데노수맙 60mg) | RANKL Ab | 피하 | **6개월** 1회 | **120 mg/년** | 골다공증 | **0–0.18%** | **3–4개월** | [[drug/mronj/cho-2026-clinical-characteristics-osteonecrosis-jaw-related]] |
-| **Xgeva** (데노수맙 120mg) | RANKL Ab | 피하 | **4주** 1회 | **~1,560 mg/년** (약 13회/년) | 종양 골전이 | **0.8–2.0%** (누적 ≥32회 시 31.2%²) | 임플란트 **금기** (종양) | [[drug/mronj/yokoo-2025-denosumab-mronj-breast-cancer-bone]] |
+| **Pamidronate** | IV BP | 정맥 | 90mg 3–4주마다 | **~1,170–1,530 mg/년** | 암 | **높음** | Kim 2025 표에 없음 | — |
+| **Prolia** (데노수맙 60mg) | RANKL Ab | 피하 | **6개월** 1회 | **120 mg/년** | 골다공증 | **0–0.18%** | **3–4개월** | [[drug/mronj/kim-2025-medication-related-osteonecrosis-jaw-evidence]] |
+| **Xgeva** (데노수맙 120mg) | RANKL Ab | 피하 | **4주** 1회 | **~1,560 mg/년** (약 13회/년) | 종양 골전이 | **0.8–2.0%** (누적 ≥32회 시 31.2%²) | 임플란트 **금기** (종양) | [[drug/mronj/kim-2025-medication-related-osteonecrosis-jaw-evidence]] (0.8–2.0%) · [[drug/mronj/yokoo-2025-denosumab-mronj-breast-cancer-bone]] (≥32회) |
 | **로모소주맙** (Evenity) | Sclerostin Ab | 피하 | 210mg 월 1회 ×12 | **2,520 mg** (12개월 고정 코스 총량 — 반복 연간량 아님) | 골다공증 | [확인] AAOMS 2022 신규 추가, 보고 증가 | 미정 (합의 없음) | [[drug/mronj/ruggiero-2022-aaoms-mronj-position-paper-update]] |
 | **국소 BP 도포** | — | 국소 | 1회 | 미미 | 임플란트 표면 | **없음** | 불필요 | [미검증] 골유착 촉진 |
 
 > ¹ Drug Holiday: 한국 5개 학회 2025 포지션 스테이트먼트 기준 [[drug/mronj/kim-2025-medication-related-osteonecrosis-jaw-evidence]]. AAOMS 2022는 합의 불발(동등 의견 분열).
+> ³ Kim 2025 Table 3: 2개월 군은 alendronate·risedronate·**ibandronate(경구와 정맥 모두)**이며 장기 복용이나 다른 전신 위험인자가 있는 환자에서 "고려". 복용 기간이 짧고 다른 위험인자가 없으면 대개 변경 없이 시술. 모든 약제에서 시술 후 약 6–8주 재개 보류.
 > ² Yokoo 2025 ROC 분석: 유방암 골전이 환자 324명, Xgeva 120mg. 누적 ≥32회에서 MRONJ 31.2% (AUC 0.83). **dose 1회 추가마다 odds 4.7% 증가**.
 
 [확인] Yokoo 2025 — 유방암 골전이 환자 324명, Denosumab Xgeva 120mg q4w. MRONJ 31.2%, ROC-derived threshold ≥32 누적 dose (AUC 0.83). 발치력 OR 4.40. **dose 1회 추가마다 MRONJ odds 4.7% 증가**.
@@ -167,7 +168,11 @@ Implants placed after antiresorptive initiation carry 23% failure (83% MRONJ-rel
 2. **수술적 치료 확대**: operative therapy를 진행성 병변에 한정하던 것에서 **전 stage(1·2·3)** 적응으로 전환.
 3. **Drug holiday 삭제**: 수술 전 drug holiday로 MRONJ를 예방한다는 권고가 2022 paper에서 **더 이상 지지되지 않음**. 위 §3 staging의 Stage 1 관리가 "추적"에서 보존적 수술까지 포함하도록 넓어진 것은 이 변경의 반영.
 
-[확인] **Kim 2025 (한국 5개 학회 공동 포지션 스테이트먼트)** — AAOMS 2022의 "합의 없음" 입장을 보완해, 한국 전국 코호트 데이터를 기반으로 약제별 예방적 drug holiday를 구체화. 근거 기반: 한국 IV BP 타이밍 코호트에서 ibandronate는 투여 중단 ~90일부터, zoledronate는 6개월 이후부터 위험 하락, 유의 감소는 ≥12개월 후. 권장 drug holiday — 경구 BP(장기 사용·위험인자 있는 경우): 침습 시술 전 2개월; IV zoledronate: 6-12개월; Denosumab: 마지막 주사 3-4개월 후 시술(골흡수 표지자 하강기·6-9개월 반동 골절 위험 전). 고골절위험 Dmab 환자의 연장 holiday 시: raloxifene (SERM) 간격 채움 전략 제안. 모든 drug class에서 시술 후 6-8주는 재투여 유예. [제해석] Kim 2025의 drug holiday SR 자체는 RR 0.73(95% CI 0.51-1.06)으로 통계적 비유의 — 권장은 기전 추정 + 한국 코호트 기반이며 RCT 수준 근거는 아님.
+[확인] **Kim 2025 (한국 5개 학회 공동 포지션 스테이트먼트)** — AAOMS 2022의 "합의 없음" 입장과 달리, 약동학 원리와 전문가 합의를 기반으로 약제별 예방적 drug holiday를 구체화(국내 IV BP 코호트는 보조 근거). 근거 기반: 한국 IV BP 타이밍 코호트에서 ibandronate는 투여 중단 ~90일부터, zoledronate는 6개월 이후부터 위험 하락, 유의 감소는 ≥12개월 후. 권장 drug holiday — alendronate·risedronate·ibandronate(경구·정맥, 장기 사용·위험인자 있는 경우): 침습 시술 전 2개월 고려; IV zoledronate: 6-12개월; Denosumab: 마지막 주사 3-4개월 후 시술(약효의 골교체 억제가 줄기 시작하고 6-9개월 반동 골절 위험이 오기 전). 고골절위험 Dmab 환자의 연장 holiday 시: raloxifene (SERM) 간격 채움 전략 제안. 모든 drug class에서 시술 후 6-8주는 재투여 유예.
+
+[제해석] **예방적** 휴약에 대해 Kim 2025가 인용한 2022년 체계적 문헌고찰은 RR 0.73(95% CI 0.51-1.06)으로 통계적 비유의 — 권장은 약동학 + 합의 기반이며 RCT 수준 근거는 아님.
+
+**치료적 휴약 (이미 MRONJ가 생긴 경우, Kim 2025)** — 근거가 상충한다. 지지: 국내 후향연구(54명)에서 긴 휴약(중앙값 9개월)이 수술 후 예후 호전과 연관, 13편 메타분석 완치율 85% 대 56.4%. 반대: 일본의 대규모 후향연구에서 60–180일 휴약이 수술 결과를 개선하지 않음. 재개는 수술 후 최소 6–8주 뒤; 고위험(암, 매우 높은 임박 골절위험)은 연조직 피개 확인 후 곧 재개, 골절위험이 낮은 골다공증은 병변 소실까지 연장 고려; **데노수맙 연기는 예정일에서 3개월 이내**(마지막 주사 후 최대 9개월).
 
 [확인] Kwon 2023 (JKDA 한국어 종설) — AAOMS position paper 변천(2007 BRONJ → 2014 MRONJ → 2022 update)을 한국 임상가용으로 정리. 2022 핵심 변경 3가지: ① 면역조절제(Romosozumab 등) 정의에 추가, ② 수술적 치료를 **전 stage(1·2·3)**로 확대(이전엔 진행기 한정), ③ 술전 drug holiday 지지 근거 삭제. 위 Ruggiero 2022 원문 변경점과 동일 — 한국어 1차 anchor로 활용.
 
@@ -187,7 +192,11 @@ Implants placed after antiresorptive initiation carry 23% failure (83% MRONJ-rel
         │                                │
         │                                ▼
         │                  drug holiday 가능 여부 (처방의 결정,
-        │                  AAOMS 합의 없음)
+        │                  AAOMS 합의 없음; Kim 2025:
+        │                  alendronate·risedronate·ibandronate
+        │                  2개월 "고려" / zoledronate 6–12개월 /
+        │                  Dmab 주사 3–4개월 후 시술,
+        │                  재개는 약 6–8주 보류)
         │
         ▼
 대안 우선 검토: 근관·근관재치료·crown lengthening
@@ -311,7 +320,9 @@ Implants placed after antiresorptive initiation carry 23% failure (83% MRONJ-rel
 | RA가 MRONJ 독립 위험인자 | 낮음 (단일 cohort n=98) | Jung 2022 |
 | CBCT 발치 전 sequestrum·periosteal reaction이 pre-clinical MRONJ 신호 (oncologic) | 낮음 (retrospective case–control n=47, borderline p) | Moreno Rabie 2023 |
 | BRONJ군에서 ALP·ESR 상승, panoramic: 잔존 발치와·골용해·골경화·하악관 협착; CTX 유의차 없음 | 낮음 (retrospective, 초록 only) | Koth 2017 |
-| 약제별 drug holiday 타이밍 구체화 (oral BP 2개월, IV zoledronate 6-12개월, Dmab 3-4개월 전 시술) | 합의수준 (한국 5개 학회 consensus) | Kim 2025 |
+| 약제별 drug holiday (alendronate·risedronate·ibandronate 2개월 "고려", IV zoledronate 6-12개월, Dmab 마지막 주사 3-4개월 후 시술; 시술 후 6-8주 재개 보류) | 합의수준 (한국 5개 학회 consensus) | Kim 2025 |
+| MRONJ 치료 중 Dmab 연기는 3개월 이내 | 합의수준 | Kim 2025 |
+| 치료적 휴약의 효과는 상충 (국내 54명·13편 메타분석 지지 vs 일본 후향연구 무익) | 상충 (후향 근거) | Kim 2025 인용 |
 | Xgeva(120mg) DRONJ 치료 성공 53.8% vs Prolia(60mg) 85.0%; 고용량 Dmab만이 유일한 독립 예측인자 (OR 5.13) | 낮음 (단일 기관 retrospective n=178, Xgeva n=13) | Cho 2026 |
 | BP→Dmab 전환은 DRONJ 발생 시점을 앞당기나 중증도·예후에는 영향 없음 | 낮음 (단일 기관 retrospective) | Cho 2026 |
 
@@ -328,7 +339,7 @@ Papers that cite this overview but were not yet covered above.
 ### Position·SR (1차 근거)
 - [[drug/mronj/ruggiero-2022-aaoms-mronj-position-paper-update]] — AAOMS 2022 position update, staging·drug holiday·Romosozumab·CTX
 - [[drug/mronj/kwon-2023-mronj-position-papers-what-changed]] — AAOMS 2007→2014→2022 변천, 2022 3대 변경 해설
-- [[drug/mronj/kim-2025-medication-related-osteonecrosis-jaw-evidence]] — 한국 5개 학회 공동 2025 포지션 스테이트먼트: 약제별 drug holiday 타이밍 구체화, 전 병기 수술 권고, CTX 비권장, teriparatide 최강 근거 (consensus, JKAOMS 2025)
+- [[drug/mronj/kim-2025-medication-related-osteonecrosis-jaw-evidence]] — 한국 5개 학회 공동 2025 포지션 스테이트먼트: 약제별 drug holiday와 재개 시점, 전 병기 수술 고려, CTX 비권장, 보조요법 중 teriparatide 근거가 가장 탄탄 (consensus, JKAOMS 2025)
 - [[drug/mronj/baghalipour-2025-mronj-prevention-management-review]] — 4-level prevention framework
 - [[drug/mronj/li-2024-antiresorptive-implants-mronj-sr]] — 항흡수제 후 임플란트 23% 실패, 83% MRONJ
 - [[drug/mronj/jkda-2021-60-1-004]] — BMA 복용 환자 implant가 MRONJ trigger인가, 4단계 결정 framework (Choi/JKDA 2022)
