@@ -37,12 +37,12 @@
       "q": "교정력 이동(Orthodontic Tooth Movement, OTM) 예정 부위에 DBBM/탈단백 우골(Deproteinized Bovine Bone, DBB) 단독 이식 시 어떤 위험이 있습니까?",
       "opts": [
         "교정 이동 속도가 약 2배 빨라진다",
-        "치근흡수(Root Resorption) 발생이 공백 대조군의 1.87배로 유의하게 증가한다(Jiang 2020)",
+        "개 실험에서 치근흡수(Root Resorption) 지수가 공백 대조군의 1.87배였다(Jiang 2020)",
         "치근흡수 위험은 없으나 골유착 실패율이 높다",
         "OTM 부위에 DBBM을 넣으면 치근흡수가 오히려 억제된다"
       ],
       "ans": 1,
-      "rat": "Jiang 2020(실험, 치조골 교정이동 모델): DBBM/DBB 단독 이식군에서 치근흡수가 공백 대조군의 1.87배로 유의하게 증가. 비흡수성 입자가 교정력 하에서 치근에 물리적 압박을 가하는 것이 기전으로 추정. 이 오버뷰에서 가장 강한 음성 신호 — OTM 예정 부위엔 BMP2 기능화 CaP(BioCaP)가 대안.",
+      "rat": "Jiang 2020(비글 n=9, 8주, 치조골 교정이동 모델): DBB 단독 이식군의 치근흡수 지수가 공백 대조군의 1.87배. BioCaP와 DBB 사이 치근흡수는 유의차 없음. 사람 자료는 없다. 이 오버뷰에서 가장 강한 음성 신호 — OTM 예정 부위엔 BMP2 기능화 CaP(BioCaP)가 대안.",
       "cite": "overviews/dbbm-bone-substitute-overview"
     }
   ]
