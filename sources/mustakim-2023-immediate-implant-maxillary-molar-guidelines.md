@@ -19,19 +19,19 @@ Maxillary-molar immediate placement is uniquely hard (wide socket, poor bone, si
 
 ## Three-line Summary
 
-Single-center retrospective (106 patients / 148 immediate maxillary-molar implants, 26 fully analyzed with 29 tapered-SLA fixtures) proposing a paired classification — alveolar bone height (ABH) Grade A/B/C and interradicular-septum Type I/II/III — to drive socket-lifting, bone-graft, and wide-implant decisions;
+Single-center retrospective study (Seoul National University; 106 patients, 148 immediate maxillary-molar implants; detailed analysis of 26 patients/29 tapered-SLA fixtures) proposing a two-axis case-selection classification: alveolar bone height Grade A/B/C (vertical/sinus decision) crossed with interradicular-septum Type I/II/III (lateral stability/graft decision).
 
-93.10% survival (2 early failures reinstalled), with fluctuating then stable marginal bone (≈0.01–0.03 mm loss after 1 y loading).
+Implant survival was 93.10%; the 2 early failures were salvaged with wider-diameter implants ±sinus lifting, and marginal bone stabilized after 1 year of loading (0.01–0.03 mm loss).
 
-(incomplete)
+The guideline pairs vertical and lateral bone parameters (the 3×3 framing is ours [inference]); limitations include single-center design, mixed implant brands, and a small detailed-analysis cohort.
 
 ## 세줄요약
 
-서울대 단일기관 후향연구(환자 106명·즉시 상악대구치 임플란트 148개, 정밀분석 26명·tapered-SLA 29개)로, 치조골 높이(ABH) A/B/C 등급과 치근간중격(interradicular septum) I/II/III 유형을 짝지어 상악동거상·골이식·광경 임플란트 선택을 결정하는 가이드라인을 제시했고, 생존율 93.10%(조기실패 2개 재식립), 변연골은 변동 후 안정(1년 부하 후 0.01~0.03 mm 소실).
+서울대 단일기관 후향 연구(환자 106명·즉시 상악 대구치 임플란트 148개, 정밀 분석 26명·타이퍼드-SLA 29개): 치조골 높이(ABH, Alveolar Bone Height) A/B/C 등급과 치근간 중격 I/II/III 유형을 짝지어 상악동 거상·골이식·광경 임플란트 선택을 결정하는 3×3 의사결정 체계를 제안하였다.
 
-(incomplete)
+생존율 93.10%; 조기 실패 2건은 광경 임플란트±상악동 거상으로 즉시 재식립하여 기능 유지, 변연골은 1년 부하 후 0.01–0.03 mm 손실로 안정화되었다.
 
-(incomplete)
+수직(상악동) 및 수평(중격) 골 변수를 결합한 상악 대구치 즉시 식립 가이드라인 제안이나, 단일기관·혼합 임플란트·소규모 정밀 분석 코호트라는 한계가 있다.
 
 ## 1. Document Information
 
@@ -45,7 +45,7 @@ Single-center retrospective (106 patients / 148 immediate maxillary-molar implan
 
 ## 2. Key Contributions
 
-1. **A two-axis case-selection scheme** specific to the maxillary molar — the first published combination of (a) **alveolar bone height (ABH)** governing the vertical/apical decision and (b) **interradicular-septum morphology** governing the lateral decision.
+1. **A two-axis case-selection scheme** specific to the maxillary molar — a combination of (a) **alveolar bone height (ABH)** governing the vertical/apical decision and (b) **interradicular-septum morphology** governing the lateral decision.
 2. **ABH classification** (crestal bone → sinus floor): Grade A >8.0 mm (no socket lift), Grade B 6.0–8.0 mm (socket lift for longer implants), Grade C <6.0 mm (socket lift mandatory).
 3. **Interradicular-septum classification**: Type I (septum supports implant, no graft needed), Type II (weak septum, graft required), Type III (septum absent, use wide/ultra-wide implant to engage socket walls).
 4. **Step-by-step protocol** with 8 representative cases, plus two documented salvage (reinstallation) pathways (wide implant ± sinus lifting after early failure).
