@@ -15,29 +15,29 @@ tags: [monolithic-zirconia, CAD-CAM, single-crown, survival, systematic-review, 
 
 ## Three-line Summary
 
-First SR+MA exclusively on monolithic zirconia (MZ) tooth-supported CAD/CAM single crowns (9 studies, 594 patients, 1,657 restorations, PRISMA-compliant, PROSPERO CRD42020166112): survival rates ranged 91–100% across studies.
+SR+MA on monolithic zirconia (MZ) tooth-supported CAD/CAM single crowns (9 studies, 594 patients, 1,657 restorations, PRISMA-compliant, PROSPERO CRD42020166112): survival rates ranged 91–100% across studies.
 
-Data quality was limited by very short mean follow-up (1.07 years), moderate-only NOS quality for all included studies, and high heterogeneity (I²=93.74%) preventing a precise pooled estimate; no chipping was reported (by definition, monolithic design).
+Data quality was limited by very short mean follow-up (1.07 years), moderate-only NOS quality for all included studies, and high heterogeneity (I²=93.74%) preventing a precise pooled estimate; veneer chipping does not apply to a monolithic design, although failures/fractures occurred in three studies.
 
 The one included study that enrolled patients with bruxism (Hansen 2018, 84 crowns) reported a marginal-integrity success rate of 31.60% although its crown survival was 98.81%; survival did not correlate with cementation type or follow-up duration.
 
 ## 세줄요약
 
-모놀리식 지르코니아(MZ) CAD/CAM 단관 첫 SR+MA (9편, 594명, 1,657개, PRISMA, PROSPERO CRD42020166122): 생존율 91–100% 범위, 임상적 가능성 확인.
+모놀리식 지르코니아(MZ) CAD/CAM 단관 SR+MA (9편, 594명, 1,657개, PRISMA, PROSPERO CRD42020166112): 생존율 91–100% 범위, 임상적 가능성 확인.
 
-평균 추적기간 1.07년(단기)·전 연구 중등도 NOS·높은 이질성(I²=93.74%)으로 정확한 풀드 추정치 산출 불가; 칩핑 없음(모놀리식 설계 특성).
+평균 추적기간 1.07년(단기)·전 연구 중등도 NOS·높은 이질성(I²=93.74%)으로 정확한 풀드 추정치 산출 불가; 전장 칩핑은 해당 없으나 3개 연구에서 실패·파절 발생.
 
 이갈이 (Bruxism) 환자를 포함한 연구 1편(Hansen 2018, 84개)에서 변연 완전성 성공률이 31.60%였으나 생존율은 98.81%; 생존율과 합착 방식·추적기간 간 유의한 상관 없음.
 
 ## Summary
 
-Leitão et al. (2022) is the first SR+MA specifically focused on monolithic zirconia (MZ) CAD/CAM tooth-supported single crowns. It fills the gap explicitly noted by Pjetursson 2018, which excluded MZ due to insufficient follow-up data available in 2016. Nine studies comprising 594 patients and 1,657 restorations were included. All studies were rated moderate quality (NOS). Survival rates ranged widely (91–100%), with three studies reporting fractures requiring replacement. High heterogeneity (I²=93.74%) precludes a precise pooled estimate. The very short mean follow-up (1.07 years) means long-term durability remains unproven.
+Leitão et al. (2022) is an SR+MA specifically focused on monolithic zirconia (MZ) CAD/CAM tooth-supported single crowns. It fills the gap explicitly noted by Pjetursson 2018, which excluded MZ due to insufficient follow-up data available in 2016. Nine studies comprising 594 patients and 1,657 restorations were included. All studies were rated moderate quality (NOS). Survival rates ranged widely (91–100%), with three studies reporting fractures requiring replacement. High heterogeneity (I²=93.74%) precludes a precise pooled estimate. The very short mean follow-up (1.07 years) means long-term durability remains unproven.
 
 ## Key Contributions
 
-- First SR+MA exclusively on MZ (not veneered zirconia) tooth-supported SCs
+- SR+MA exclusively on MZ (not veneered zirconia) tooth-supported SCs
 - Demonstrates clinical viability of MZ (SR 91–100%) but highlights data scarcity
-- Shows no chipping (by definition — monolithic, no veneer layer)
+- Veneer chipping does not apply (monolithic, no veneer layer); failures/fractures occurred in three studies
 - BOP mean 29.12% — acceptable biological response
 - Reports low marginal-integrity success (31.60%) in the single study that included bruxism patients (84 crowns, survival 98.81%); this is one study, not a pooled bruxism effect
 - No significant correlation between SR and cementation type or follow-up duration (p>0.05)
