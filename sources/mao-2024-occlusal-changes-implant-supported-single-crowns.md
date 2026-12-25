@@ -15,32 +15,33 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA (RCT/CCT, >=10 patients) - occlusal contacts on implant-supported single crowns change over the first year after loading (relative infraocclusion vs adjacent teeth), supporting periodic occlusal re-checks.
+SR+MA (Charité Berlin; PubMed/Embase/Cochrane, clinical trials with ≥10 patients; meta-analysis of 4 CCTs, 133 posterior implant-supported single crowns with natural antagonists) on relative occlusal force changes after loading.
 
-(incomplete)
+The relative occlusal force on the implant crowns rose over time: control teeth carried significantly more at baseline and 3 months, with no significant difference after half a year, and the change was smaller at 6–12 months than in the first 6 months.
 
-(incomplete)
+Light occlusal contacts set at delivery do not stay as set, supporting periodic occlusal re-checks of implant single crowns [inference].
 
 ## 세줄요약
 
-SR+MA(RCT/CCT, ≥10명) - 임플란트 단관은 부하 후 1년에 걸쳐 교합접촉이 변화(인접치 대비 상대적 저위교합) → 정기 교합 재점검 근거.
+SR+MA(Charité Berlin; PubMed·Embase·Cochrane, 환자 10명 이상 임상시험; 메타분석은 CCT 4편·자연치 대합의 구치부 임플란트 단관 133개)로 부하 후 상대 교합력 변화를 분석.
 
-(incomplete)
+임플란트 단관의 상대 교합력은 시간이 지나며 증가: 기저·3개월에는 대조 치아가 유의하게 높았고 반년 이후에는 유의차 없음; 6~12개월의 변화량은 0~6개월보다 작음.
 
-(incomplete)
+장착 때 가볍게 맞춘 교합접촉은 그대로 유지되지 않으므로 임플란트 단관의 정기 교합 재점검이 필요함 [추론].
 
 ## 1. Document Information
 Journal of Dentistry 2024 (Charite Berlin) · Zhen Mao, Hannah Bleiel, Florian Beuer, Mats Wernfried Heinrich Bose, Maren Soetebeer · 2024 · DOI: 10.1016/j.jdent.2024.105000. Study type: sr+ma.
 
 ## 2. Key Contributions
-- 임플란트 단관 부하 후 교합접촉 변화를 SR+MA로 정량.
+- 임플란트 단관의 상대 교합력(Relative Occlusal Force, ROF) 변화를 SR+MA로 정량.
 - 정기 교합 재점검의 근거 제공.
 
 ## 3. Methodology and Architecture
 PubMed/Embase/Cochrane, RCT/CCT(≥10명) 포함.
 
 ## 4. Key Results and Benchmarks
-부하 후 1년에 걸쳐 임플란트 단관 교합접촉 변화(인접 자연치 대비 상대 저위교합 경향) [확인]. 구체 effect는 본문 보강.
+- 임플란트 단관의 ROF는 부하 후 1년 동안 유의하게 변함(증가); 6~12개월의 변화량은 0~6개월보다 작음.
+- 대조 치아의 ROF는 기저·3개월에 임플란트 단관보다 높았고, 반년 이후에는 유의차 없음.
 
 ## 5. Limitations and Future Work
 포함연구 수·측정법 이질, 단관 한정.
