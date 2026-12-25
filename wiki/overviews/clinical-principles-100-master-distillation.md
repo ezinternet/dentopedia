@@ -199,8 +199,8 @@ The wiki holds 182 `wiki/overviews/` synthesis pages. No clinician re-reads 182 
 32. **Protect interproximal crestal bone with spacing: inter-implant distance ≥3 mm and implant-to-tooth ≥1.5 mm.** 🟡 → [[implant-spacing-proximity-crestal-bone-overview]]
    — 한글: 간격으로 치간 치조정골을 보호하라 — 임플란트간 거리 ≥3mm, 임플란트-치아간 ≥1.5mm.
 
-33. **An osseointegrated implant has no PDL, so occlusal force is neither cushioned nor sensed — design to minimize and distribute load** (light occlusion; expect contacts to drift toward infraocclusion within 6–12 months). ⚪ → [[implant-occlusion-loading-biomechanics-overview]]
-   — 한글: 골유착된 임플란트는 치주인대 (PDL) 가 없어 교합력이 완충되지도 감지되지도 않는다 — 부하를 최소화·분산하도록 설계하라 (light occlusion; 접촉은 6–12개월 내 저교합으로 이동한다).
+33. **An osseointegrated implant has no PDL, so occlusal force is neither cushioned nor sensed — design to minimize and distribute load** (light occlusion; expect relative occlusal force on the implant crown to rise toward natural-tooth levels, mostly within the first 6 months). ⚪ → [[implant-occlusion-loading-biomechanics-overview]]
+   — 한글: 골유착된 임플란트는 치주인대 (PDL) 가 없어 교합력이 완충되지도 감지되지도 않는다 — 부하를 최소화·분산하도록 설계하라 (light occlusion; 임플란트 크라운의 상대 교합력은 주로 첫 6개월에 자연치 수준으로 증가한다).
 
 34. **Intentionally tilted implants (e.g. All-on-4) are clinically equivalent to axial in survival and short-term MBL** despite FEA showing off-axis stress rise — only a modest long-term MBL penalty. 🟡 → [[tilted-axial-implant-angled-abutment-overview]]
    — 한글: 의도적 경사식립 (예: All-on-4) 은 FEA상 축외 응력 상승에도 불구하고 생존과 단기 변연골소실 (MBL) 에서 축방향과 임상적으로 동등하다 — 장기 MBL에만 소폭의 손해가 있다.
