@@ -287,7 +287,7 @@ GentleWave®(GWS)는 광대역 음향주파수 + 근첨 음압 + 연속 유체�
 
 [미검증] 임상 함의:
 - **농도·접촉시간 절제** — 특히 NaOCl 5.25% 장시간 노출 회피 (Padmakumar 2022)
-- **gel 제형보다 액상 선호** — gel 잔류가 접착·밀폐를 방해할 수 있음 (Nascimento 2015), 액상 NaOCl이 근첨 debris도 적음 (Cruz 2014)
+- **gel 제형보다 액상 선호** — gel 잔류물이 최종 세척 후에도 남음 (Nascimento 2015; 용액형과의 비교나 접착·밀폐 영향은 시험하지 않음), 액상 NaOCl이 근첨 debris도 적음 (Cruz 2014)
 - 구연산은·오존올리브오일·글리콜산은 실험 단계 — 표준 임상 미적용 (Padmakumar 2022, Elfarraj 2024)
 
 ---
@@ -424,7 +424,7 @@ GentleWave®(GWS)는 광대역 음향주파수 + 근첨 음압 + 연속 유체�
 
 ## Evidence Update — Coronal Dentin Composition After Irrigation: Raman Characterization
 
-Marques 2025 (in vitro Raman mapping + ATR-FTIR + EDS + SEM, 25 human third molars, 5 irrigation protocol groups) provides the first Raman-imaging characterization of how clinical endodontic irrigation alters **coronal** dentin composition. Key findings: (1) 3% NaOCl alone depletes collagen to near-zero (amide II: 20.39 → 1.67), producing a hypermineralized "ghost mineral" surface — effective disinfection at the cost of organic matrix; (2) EDTA-containing sequences re-expose collagen and open dentinal tubules but shift the Ca/P ratio from native 1.87 to 1.99, a mineralization disturbance; (3) NaOCl/HEDP continuous chelation preserves native Ca/P (1.87) but yields the roughest surface texture. These ultrastructural changes are clinically relevant for the bonding success of root-canal sealers and post cements — a dimension missing from clinical activation-method comparisons (which focus on microbial reduction, not substrate change).
+Marques 2025 (in vitro Raman mapping + ATR-FTIR + EDS + SEM, 25 human third molars, 5 irrigation protocol groups) provides the first Raman-imaging characterization of how clinical endodontic irrigation alters **coronal** dentin composition. Key findings: (1) 3% NaOCl alone sharply depletes collagen (amide II: 20.39 → 1.67), producing a hypermineralized "ghost mineral" surface — effective disinfection at the cost of organic matrix; (2) EDTA-containing sequences re-expose collagen and open dentinal tubules but shift the Ca/P ratio from native 1.87 to 1.99, a mineralization disturbance; (3) NaOCl/HEDP continuous chelation preserves native Ca/P (1.87) but yields the roughest surface texture. These ultrastructural changes are potentially relevant to bonding of the final coronal restoration (bond strength was not tested) — a dimension missing from clinical activation-method comparisons (which focus on microbial reduction, not substrate change).
 
 ## Evidence Update — Final Irrigation Effects on Calcium-Silicate Sealer Penetration & Bond Strength (2026-07)
 
@@ -435,4 +435,4 @@ Two new papers extend §2.2's irrigant-chemistry section from "smear-layer remov
 
 Neither paper changes this page's outcome-level caveat (§2.3/§4: no activation method or irrigant has yet demonstrated a clinical healing benefit) — both are in-vitro/ex-vivo laboratory endpoints, not treatment outcomes.
 
-- [[endodontics/irrigation/marques-2025-irrigation-protocols-coronal-dentin-composition]] — characterizes how NaOCl, EDTA, and HEDP alter coronal dentin chemistry; relevant to post-cementation and sealer adhesion.
+- [[endodontics/irrigation/marques-2025-irrigation-protocols-coronal-dentin-composition]] — characterizes how NaOCl, EDTA, and HEDP alter coronal dentin chemistry; relevant to adhesion of the final coronal restoration.
