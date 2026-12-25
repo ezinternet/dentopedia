@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Review (Journal of Advanced Research) classifying DH desensitization strategies into physical, chemical, and synergistic tubule-sealing approaches, with emphasis on biomimetic mineralization and biomaterials.
+Narrative materials-science review organizing DH desensitization strategies into physical (e.g., laser), chemical (mineralizing/occluding agents), and synergistic tubule-sealing categories, with emphasis on biomimetic mineralization and engineered biomaterials.
 
-(incomplete)
+Tubule sealing is identified as the unifying mechanism; each strategy class is profiled for mechanism and translational limitations; biomimetic mineralization is highlighted as the emerging direction.
 
-(incomplete)
+This review complements clinical narrative reviews by supplying materials-science depth behind tubule-occluding agents, though it lacks clinical outcome data or systematic search methodology.
 
 ## 세줄요약
 
-리뷰: DH 탈감작 전략을 물리·화학·시너지 세관 폐쇄 접근으로 분류하고 생체모방 광화·생체재료를 강조.
+Narrative 재료과학 리뷰: DH 탈감작 전략을 물리(레이저 등)·화학(광화/폐쇄제)·시너지 세관 폐쇄 범주로 분류하고 생체모방 광화·생체재료를 강조.
 
-(incomplete)
+세관 폐쇄가 통일 기전; 각 전략군의 기전과 임상 전환 한계를 정리; 생체모방 광화가 차세대 방향으로 부각.
 
-(incomplete)
+임상 결과 데이터·체계적 검색 방법 미포함 — 임상 리뷰의 재료과학적 배경 지식 보완재로서 가치.
 
 ## 1. Document Information
 - Journal of Advanced Research 2026;84:509–523. Received 23 May 2025 / accepted 21 Sep 2025.
