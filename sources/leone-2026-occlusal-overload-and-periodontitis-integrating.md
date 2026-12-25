@@ -15,19 +15,19 @@ Fan 2018 정의([[occlusion/fan-2018-occlusal-trauma-and-excessive-occlusal]])·
 
 ## Three-line Summary
 
-2026 scoping review integrating mechanistic, animal, and clinical evidence, concluding occlusal trauma is a modifying (not initiating) factor that may exacerbate periodontitis in susceptible patients, with aMMP-8 biomarker integration and selective (not routine) occlusal intervention recommended given modest effect sizes.
+2026 scoping review integrating clinical, animal, and in vitro evidence on the interplay between excessive occlusal loading and periodontal breakdown, with a focus on inflammatory/proteolytic (ECM degradation) mechanisms.
 
-(incomplete)
+Excessive occlusal loading on already-inflamed tissue may accelerate periodontal breakdown through inflammatory and proteolytic pathways; occlusal trauma acts as a modifying (not initiating) factor in susceptible patients; effect sizes in clinical studies are modest.
 
-(incomplete)
+aMMP-8 biomarker–guided occlusal assessment is proposed as an emerging adjunct to identify active destruction objectively, supporting selective (not routine) occlusal intervention.
 
 ## 세줄요약
 
-2026 scoping review — 교합외상은 치주염의 발병원인이 아니라 감수성 환자에서 진행을 악화시킬 수 있는 수식인자;
+교합 과부하와 치주 파괴의 상호작용에 관한 2026년 scoping review로, 임상·동물·in vitro 연구를 통합해 염증/단백분해(ECM 파괴) 기전을 분석했다.
 
-aMMP-8 biomarker 통합과 (효과크기가 작으므로) 일상적이 아닌 선택적 교합개입을 권고.
+기존에 염증이 있는 조직에 교합 과부하가 가해지면 염증·단백분해 경로를 통해 치주 파괴가 가속될 수 있으며, 교합외상은 감수성 환자에서 진행을 악화시키는 수식인자로 작용하고 임상 효과크기는 작다.
 
-(incomplete)
+활성 MMP-8(aMMP-8) 바이오마커 기반 교합 평가가 객관적 파괴 감지의 신흥 보조수단으로 제안되며, 이에 따라 일상적 교합개입보다는 선택적 개입을 권고한다.
 
 ## 1. Document Information
 - Int J Dent 2026;2026:9936924. Review Article (Scoping Review). DOI 10.1155/ijod/9936924.
