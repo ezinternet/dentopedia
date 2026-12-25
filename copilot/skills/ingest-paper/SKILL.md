@@ -325,7 +325,7 @@ Step 7.5 cannot see a real number used with the wrong meaning (swapped groups, w
 3. Re-run Step 7.5. If there was an ERROR, have the checker look at the fixed claims once more.
 4. Record it (local, git-ignored): `printf '%s\t%s\t%s\t%s\n' "$(date +%F)" {stem} {PASS|FIXED} "{errors}/{overstated}" >> logs/meaning-check.tsv`
 
-**Batch mode:** fan-out subagents cannot spawn agents, so the **parent** runs the checkers in parallel after Phase 1 and before `--finish`. `--finish` warns when a stem has no record.
+**Batch mode:** fan-out subagents cannot spawn agents, so the **parent** runs the checkers in parallel after Phase 1 and before `--finish`. Without a PASS/FIXED record, `--finish` stops and the pre-commit hook blocks the commit (`scripts/meaning-check-gate.py`; newly added pages only). Never write the record without running the checker.
 
 ---
 
