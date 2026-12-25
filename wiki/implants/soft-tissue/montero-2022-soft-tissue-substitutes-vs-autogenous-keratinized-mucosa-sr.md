@@ -48,7 +48,7 @@ Two focused PICOS questions were addressed: PICOS #1 compared substitute vs auto
 
 1. **Quantified the KM gap**: Substitutes overall yield 0.9 mm less KM gain than autogenous grafts (WMD −0.9 mm; 95% CI [−1.4; −0.3]; p = .001), driven primarily by FGG superiority (WMD −1.0 mm vs FGG; p < .001).
 
-2. **Xenograft non-inferiority signal**: When only xenografts are compared to autogenous grafts (5 studies), the difference is not statistically significant (WMD −0.8 mm; 95% CI [−1.6; 0.0]; p = .062), supporting clinical use as an alternative.
+2. **Xenograft difference not significant (non-inferiority not tested)**: When only xenografts are compared to autogenous grafts (5 studies), the difference is not statistically significant (WMD −0.8 mm; 95% CI [−1.6; 0.0]; p = .062), supporting clinical use as an alternative.
 
 3. **Collagen matrix vs CTG equivalence**: The sole RCT comparing Mucograft® to CTG (Lorenzo 2012) found no KM difference (WMD 0.0 mm; p = .948) — the most clinically actionable finding for surgeons avoiding palatal harvest.
 
