@@ -1311,7 +1311,7 @@ tags: []
 - [[periodontics/ye-2026-environmental-tobacco-smoke-periodontitis-nonsmokers]] — SR+MA (BMC Oral Health 2026, Ye, 14편/비흡연 성인 115,925명): 간접흡연(ETS) 노출과 치주염 OR 1.47 (95% CI 1.22-1.76), 치아상실은 무관; 코티닌 기반 평가가 자가보고보다 강한 연관성 — 능동 흡연 넘어 간접노출로 위험모델 확장.
 - [[periodontics/jkda-2025-63-11-005]] — Special issue (중앙보훈병원 치주과 송영우, JKDA 2025): 치주치료 EBM 권장사항 + 전신질환(CVD·DM) 연관성 강조 — 한국 임상 적용 framework
 - [[periodontics/host-modulation/lundtorp-olsen-2026-probiotics-nspt-periodontal-db-rct]] — DB-RCT (J Clin Periodontol 2026, PMC OA): probiotics adjunct to NSPT/SRP — PPD, BOP, CAL outcomes
-- [[periodontics/milinkovic-2025-local-systemic-antibiotics-periodontal-rct]] — Milinkovic 2025, RCT (n=38), 국소 피페라실린+타조박탐이 전신 아목시실린+메트로니다졸과 동등한 6개월 NSPT 임상 효과 확인
+- [[periodontics/milinkovic-2025-local-systemic-antibiotics-periodontal-rct]] — Milinkovic 2025, RCT (n=38), 국소 피페라실린+타조박탐이 전신 아목시실린+메트로니다졸과 6개월 NSPT 임상 효과 유의차 없음
 - [[periodontics/aimetti-2025-doxycycline-local-delivery-periodontal-regeneration-rct]] — Aimetti 2025, rct, BOOST 전처치(수술 2주 전 국소 독시사이클린)가 MIST 재생술 결과를 유의하게 개선: CAL 획득 4.1 대 3.2 mm, 복합성공률 83.3% 대 46.7%(NNT=2.73), 방사선 골충전 3.5 대 2.7 mm
 - [[periodontics/oral-hygiene-instruction/axe-2023-impact-manual-toothbrush-design]] — Axe 2023 · in-vitro (로봇칫솔질 시뮬레이션, BMC Oral Health): 강모 직경·경도·절단높이·치간홈 등 수동칫솔 디자인 변수가 치태 제거효능에 미치는 영향 비교 (DOI 10.1186/s12903-023-03518-6)
 - [[periodontics/oral-hygiene-instruction/aykol-sahin-2024-toothbrush-types-orthodontic-gingivitis]] — Aykol-Sahin 2024 · rct (단일맹검, 고정성 교정 치은염 환자 n=36, 3개월) — 총모칫솔(ST-TB)+Solo/원형법이 일반칫솔·교정용칫솔보다 3개월까지 치태(TQHI)·BOP 유의하게 낮게 유지(치은지수는 총모·일반칫솔 모두 교정용보다 낮음); 교정용칫솔의 초기 우위는 3개월에 소멸 (DOI 10.1186/s12903-024-05084-x)
@@ -2107,7 +2107,7 @@ tags: []
 - [[drug/analgesics/romano-2025-nsaid-hypersensitivity-classification-diagnosis-wao]] — Romano 2025 · consensus · WAO 성명서: NSAID 과민반응 분류·진단 갱신 — 교차반응형(N-ERD·NECD·NIUAA[NIUA 대체 신규 포괄용어]·혼합형; COX-1 억제·비IgE)·약물특이형(SNIUAA IgE·SNIDHR T세포)·신규 NEFA/NIFA(음식알레르기 공동인자); 경구 ASA 유발검사가 진단 표준; 교차반응형 대체진통제는 선택적 COX-2(셀레콕시브·에토리콕시브 유발검사 양성률 3.3%, 호흡기반응군 0.13%)·저용량 파라세타몰(≥1g 고용량은 ~20% 반응)
 - [[drug/analgesics/blanca-lopez-2019-nsaid-induced-reactions-classification-prevalence-impact]] — Blanca-Lopez 2019 · narrative-review · NSAID 과민반응 분류·유병률·관리 (스페인 RIRAAF/말라가 그룹): NSAID가 베타락탐 제치고 과민성 약물반응(HDR) 1위 — 4,000건+ DPT 확진 코호트 47.2% vs 항생제 18%; 교차불내성(CI: NERD·NECD·NIUA):선택적반응자(SR: SNIUAA·SNIDR) ≈ 3:1; CI에 검증된 검사 없음 → ASA 약물유발시험(DPT)이 유일; 파라세타몰(최대 ~19%)·선택적 COX-2(~10%)는 무조건 안전한 대체약 아님
 - [[drug/analgesics/li-2019-cross-reactivity-tolerability-celecoxib-nsaid-hypersensitivity]] — Li & Laidlaw 2019 · sr · NSAID 과민반응 환자에서 선택적 COX-2 억제제 유발검사 통합분석(62편/3,218건, Research Letter): 전체 반응률 3.29%(106건, 중증·에피네프린 필요 0건), 호흡기 반응 아형(AERD/AIA/단독 호흡기)은 0.13%(1/753), 멜록시캄은 4.72%(847건)로 더 높음 — 잘 조절되는 천식 동반 저위험 단독 호흡기 반응자는 셀레콕십 무감독 투여 가능, 두드러기·혈관부종·아나필락시스 병력은 감독하 투여 또는 2단계 점증 경구 유발검사, 멜록시캄 전 알레르기 평가, 중증·조절불량 천식은 첫 투여 주의
-- [[drug/analgesics/magesty-2026-adverse-events-oral-analgesics-third-molar-nma]] — Magesty 2026 · sr+ma · 사랑니 발치 단회 경구진통제 NMA: NSAID 단독 이상반응 최다(SUCRA 86.5%), 3제 병용 최저(15.5%), 노세보 주도
+- [[drug/analgesics/magesty-2026-adverse-events-oral-analgesics-third-molar-nma]] — Magesty 2026 · sr+ma · 사랑니 발치 단회 경구진통제 NMA: NSAID 단독 이상반응 최다(SUCRA 86.5%), 3제 병용 최저(15.5%), 저자는 노세보 영향으로 해석(근거 매우 낮음~낮음)
 - [[drug/analgesics/breidung-2025-epidemiological-characteristics-prognostic-scoring]] — Breidung 2025 · retrospective(n=68) · 17년 화상센터 SJS/TEN: **피린계 진통제 메타미졸이 단일 최다 원인약물(8건>알로푸리놀 7건)**, 사망률 51%, 분류트리 AUC 0.88 > SCORTEN 계열
 - [[drug/analgesics/ping-2026-ketorolac-root-canal-pain-sr-ma]] — Ping 2026 · sr+ma · 케토롤락은 근관치료 후 통증 6시간엔 우수(SMD -0.82)·추가진통제 절반(RR 0.50), 12·24시간엔 차이 없음
 - [[drug/analgesics/kelidari-2026-single-dose-oral-postoperative-endodontic-pain-sr-ma]] — Kelidari 2026 · sr+ma · 근관치료 후 단회투여: 즉각진통은 디클로페낙+아세트아미노펜, 12–24h 지속은 노바펜·나프록센 우수
@@ -2937,7 +2937,7 @@ tags: []
 - [[caries/garcia-miralles-2026-sdf-cavitated-primary-molars-sr]] — Garcia-Miralles 2026 · sr · 유구치 와동 우식 SDF RCT SR(2편, 풀링 없음): SDF가 통상수복 대비 단기(≤12mo) 유리 가능성 (DOI 10.1016/j.jdent.2026.106703)
 - [[caries/bani-hani-2026-pediatric-zirconia-crowns-luting-agents-rct]] — Bani-Hani 2026 · rct · 36개월 분할구강 RCT(38명): 소아 지르코니아 크라운 합착 GIC(95.3%) vs 자가접착 레진시멘트(100%) — 유지·치은 유의차 없음 (DOI 10.1016/j.jdent.2026.106762)
 - [[caries/konukman-turker-2026-hall-vs-modified-hall-primary-molars-rct]] — Konukman Turker 2026 · rct(유구치 268, deep caries, 24mo) · Hall technique vs modified HT(바깥 우식 선택제거): 성공률 유의차 없음 86.6% vs 92.8%, modified HT major failure 적음(3.6% vs 10.1%); **HT는 SSC 적합도가 결정적**(부적합 시 major failure 40% vs 7.3%) (DOI 10.1186/s12903-026-07667-2) [위키 첫 Hall/SSC 항목]
-- [[caries/mohamed-2025-conventional-vs-hall-pmc-primary-molars-rct]] — Mohamed 2025 · rct (abstract-only, 유구치 80) · 전통기법 vs Hall PMC: 시술시간 7.1 vs 17.4분(p<0.001), 아동 통증↓(p=0.03), 부모 수용성(편의·시간·만족) 유의 우위(p<0.001) — HT의 환자경험 근거 (DOI 10.1007/s40368-025-01128-0)
+- [[caries/mohamed-2025-conventional-vs-hall-pmc-primary-molars-rct]] — Mohamed 2025 · rct (abstract-only, 유구치 80) · 전통기법 vs Hall PMC: 시술시간 7.1 vs 17.4분(p<0.001), 아동 통증↓(p=0.03), 부모 평가 편의·시간·만족 우위(p<0.001), 편안함은 차이 없음 — HT의 환자경험 근거 (DOI 10.1007/s40368-025-01128-0)
 - [[caries/chavhan-2026-zirconia-vs-ssc-primary-dentition-sr-ma]] — Chavhan 2026 · sr+ma (abstract-only, RCT 7편/700크라운) · 기성 지르코니아 크라운 vs SSC: 유지력 동등(OR 0.96, p=0.93), PZC 치은건강·플라크 우수·부모 심미 만족↑, 단 대합치 마모·비용 고려 (DOI 10.4103/jisppd.jisppd_462_25)
 - [[caries/muller-bolla-2025-zirconia-vs-ssc-primary-molars-split-mouth-rct]] — Muller-Bolla 2025 · rct (abstract-only, 다기관 split-mouth, 210치) · 지르코니아 vs SSC 2년: 성공률 동등(RR 0.99, p=0.350)이나 지르코니아 유지력↓(RR 0.95, p=0.001); 부모 2/3 지르코니아 선호 (DOI 10.1111/ipd.70026)
 - [[caries/chen-2026-zirconia-strip-crowns-primary-anterior-teeth-sr-ma]] — Chen 2026 · sr+ma (PMC 풀텍스트, RCT 9편/1746치, BMC Oral Health) · 유전치 지르코니아관(PZC) vs 스트립관(RCSC): PZC 이차우식↓(RR 0.41)·유지력↑(RR 0.15)·수복실패↓(RR 0.07)·플라크↓(RR 0.08) 우위, RCSC는 대합치 마모 유의하게 적음(RR 7.58) (DOI 10.1186/s12903-026-07759-z)
@@ -3250,7 +3250,7 @@ tags: []
 - [[cracked-tooth/wongkornchaowalit-2026-modified-iowa-index-root-canal-treated-cracked-teeth]] — Wongkornchaowalit 2026 · retrospective (근관치료 균열치 263개, 1–5년): **수정 Iowa 지수** — 성공 82.9%/생존 89.7%, 5년 78.6%; Stage IV-R(치근연장+PD≥5mm) 생존 63.0%; 실패 예측인자 7개(PD≥5mm·치근연장≥3mm·이갈이 시 스플린트 미사용 등) (초록만, DOI 10.1016/j.joen.2025.08.012)
 - [[cracked-tooth/ruan-2026-long-term-survival-endodontically-treated-cracked-teeth-sr-ma]] — Ruan 2026 · sr+ma (15편, 9편 풀링): 근관치료 균열치 **4–5년 생존 82.2%**(I² 89.5%, 확실성 매우 낮음), 10년 54–66%·15년 55%; 깊은 치주낭이 지속 불량인자(aHR 2.48/3.19 — Chan 2025 수치 재인용) (초록만, DOI 10.1016/j.joen.2026.10.002)
 - [[cracked-tooth/wang-2025-crown-vs-porcelain-inlay-cracked-teeth-rct]] — Wang 2025 · rct · 전향 RCT(n=106, 근관치료 후 균열치): 포세린 인레이가 전부피개관보다 성공률·통증·치은지표·저작효율 우수 (abstract-only, 중국어, PMID 40275667·DOI 없음)
-- [[cracked-tooth/liu-2025-restorative-design-materials-stress-cracked-teeth-fea]] — Liu 2025 (FEA, BMC): 균열 대구치 수복 설계×재료 응력·균열진전 — 피개형 설계가 응력 유리
+- [[cracked-tooth/liu-2025-restorative-design-materials-stress-cracked-teeth-fea]] — Liu 2025 (FEA, BMC): 균열 대구치 수복 설계×재료 응력 — e.max CAD가 Lava Ultimate보다 균열 하방 응력 낮음(FEA)
 - [[cracked-tooth/kaur-2026-cracked-tooth-syndrome-umbrella-review]] — Umbrella review (Manipal CDS, JCDE 2026, PROSPERO, AMSTAR-2): 4 SR(30 primary)/CCA 17% — **endo therapy + full cuspal coverage가 최고 prognosis**. 분야 최고 evidence-level
 - [[cracked-tooth/zhang-2024-cracked-teeth-treatment-outcomes-sr-ma]] — Zhang 2024 · sr+ma (abstract-only) · J Dent 27편: 생활치 direct(cuspal coverage 無) vs full-crown 치수합병증 RR 3.2·발치 RR 8.1, 근관치료 균열치 full-crown 無 시 발치 11.3배 → **cuspal coverage 강력 권고**, 무증상은 monitoring 80%(3y) (DOI 10.1016/j.jdent.2024.104843)
 - [[cracked-tooth/gavriil-2025-single-vs-multiple-stage-cracked-teeth-pulp]] — Gavriil 2025 · sr+ma (abstract-only) · J Endod 14 코호트: single vs multiple-stage 치수예후 차이 無, 단 single-stage+간접수복 치수성공 최고·onlay>crown·direct 열등·임시기간 짧을수록 유리; 1y 치아생존 96–100% (DOI 10.1016/j.joen.2025.06.013)
@@ -3480,7 +3480,7 @@ tags: []
 - [[occlusion/bhambhani-2020-choosing-denture-occlusion-systematic-review]] — Bhambhani 2020 (SR): 총의치 교합양식 선택 — 단일 우월 양식 부재
 - [[occlusion/velasquez-2022-occlusal-analysis-natural-dentition-sr]] — Velásquez 2022 (SR, 10편): 디지털 교합분석 > 교합지(주관적) 객관성; 교합외상-치아민감-TMD 연관; 비기능교두 48% 최대접촉력
 - [[occlusion/di-fiore-2022-periimplant-bone-loss-overload-occlusal-analysis]] — Di Fiore 2022 (SR, 492→7편 ROBINS-I): 교합 과부하↔임플란트주위 골소실, 디지털 정량분석; 연관 시사하나 근거 제한
-- [[occlusion/mao-2024-occlusal-changes-implant-supported-single-crowns]] — Mao 2024 (SR+MA, Charité): 임플란트 단관 부하 후 1년 교합접촉 변화(상대 저위교합) → 정기 교합점검 근거
+- [[occlusion/mao-2024-occlusal-changes-implant-supported-single-crowns]] — Mao 2024 (SR+MA, Charité, 메타분석 CCT 4편·133관): 임플란트 단관의 상대 교합력이 부하 후 증가해 6개월 이후 대조치와 유의차 없음 → 정기 교합점검 근거
 - [[occlusion/assoratgoon-2025-occlusal-contact-changes-implant-supported-prostheses]] — Assoratgoon 2025 (SR, 12편, Tohoku): 임플란트 고정성보철 교합접촉 식립 6개월내 변화; 응력·교합력·교합양식 종합
 - [[occlusion/yu-2024-clinical-decision-centric-relation-dentate]] — Yu 2024 · narrative-review (초록만 — PMC에 중문 본문 미수록) · 華西 단일그룹이 중심위 (Centric Relation, CR)의 유치악 적용을 세 질문으로 구조화: TMD 진단·치료의 핵심인가, 교합재건의 기준 악위(建殆位)인가, 교정의 목표 악위인가 — "논쟁이 적은" 상황에 한정한 **예비 결정트리** 제시. **실제 분기 조건은 중문 본문에만 있어 미확보** — 알고리즘 형식이 주는 권위를 근거등급으로 오인 말 것(kattadiyil-2021 BECS와 격이 다름) (DOI 10.7518/hxkq.2024.2024147)
 - [[occlusion/tank-2024-interocclusal-registration-materials-vertical-accuracy-centric-relation]] — Tank 2024 · cross-sectional (n=30, JPBS 부록 3p) · 중심위 교합채득재 4종 수직 정확도 — 좌측 표 기준 MIP 48.05 대비 hard wax +10.43, alu wax +6.23, Jetbite(PVS) +2.19, Luxabite(bis-acryl) +2.06(**단위 미표기**). **순위를 믿지 말 것**: 쌍별로 MIP와 유의차를 보인 건 alu wax 하나뿐이고 수치상 최대인 hard wax조차 무유의 — n=30·SD≈9로 검정력 부족. 방향(왁스 > 엘라스토머 왜곡)만 읽을 것. 개념적 논지가 더 유용: 채득재 위 폐구·제거 행위 자체가 수직 오차를 만든다 (DOI 10.4103/jpbs.jpbs_1125_24)
@@ -4189,7 +4189,7 @@ tags: []
 
 #### immediate-implant — soft tissue / grafting
 - [[immediate-implant/gap-grafting/zaki-2021-bone-substitute-materials-immediate-implant-sr-ma]] — Zaki 2021 · sr+ma (20 RCT·848pt): gap에 골대체재 사용 시 수평 협측골 흡수 감소(MD −0.52mm)·심미 향상(MD +1.49)이나 합병증 증가(RR 3.50, 확실성 매우 낮음), 실패율 유의차 없음
-- [[immediate-implant/gap-grafting/liu-2023-collagen-immediate-implant-soft-hard-tissue-sr-ma]] — Liu 2023 · sr+ma (7 RCT·205pt): jumping gap에 골이식재+콜라겐 병용 시 협측 골두께·심미 유의 향상, 실패율·연조직 두께 차이 없음
+- [[immediate-implant/gap-grafting/liu-2023-collagen-immediate-implant-soft-hard-tissue-sr-ma]] — Liu 2023 · sr+ma (7 RCT·205pt): 초록은 콜라겐 병용의 골·심미 이득을 말하나 결과 절 직접 비교(vs 이식재 단독)는 협측 골판 폭 유의차 없음(2편) — 해석 주의
 - [[immediate-implant/esthetic-soft-tissue/aldhohrah-2022-soft-tissue-augmentation-immediate-delayed-sctg-sr-ma]] — Aldhohrah 2022 · sr+ma (12편): SCTG가 타 처치 대비 협측 조직두께(MD 0.74mm)·치은수준·PES 개선·MBL 감소
 - [[immediate-implant/esthetic-soft-tissue/torra-moneny-2024-connective-tissue-grafts-immediate-implant-sr-ma]] — Torra-Moneny 2024 · sr+ma (5 RCT·245pt): CTG는 협측 치은수준을 '유지'(증가 아님), 유의하진 않으나 유리한 경향(MD 0.09mm)
 - [[immediate-implant/esthetic-soft-tissue/fettouh-2024-soft-tissue-volume-midfacial-gingival-immediate-implant]] — Fettouh 2024 · rct (39부위): 즉시식립+CTG가 중안면 퇴축 최소(−0.74mm)·부피손실 5배 감소; 치유지대주 단독은 윤곽유지 실패(−1.54mm)
@@ -4213,7 +4213,7 @@ tags: []
 
 #### implants — loading protocol / full-arch / tilted
 - [[implants/loading-protocol/benic-2014-loading-protocols-single-implant-crowns-sr-ma]] — Benic 2014 · sr+ma (11 RCT): 단관 즉시 vs 통상 로딩 생존·MBL 5년까지 동등 — 토크 ≥20–45 Ncm 또는 ISQ ≥60–65·동시증대 불필요 조건
-- [[implants/full-arch/liu-2021-immediate-delayed-loading-overdenture-mbl-sr-ma]] — Liu 2021 · sr+ma (5 RCT+2코호트·191pt): 하악 비연결형 오버덴처 즉시 vs 지연 로딩 MBL 동등, 즉시군 실패율 수치상 높음(5.03% vs 1.00%)
+- [[implants/full-arch/liu-2021-immediate-delayed-loading-overdenture-mbl-sr-ma]] — Liu 2021 · sr+ma (5 RCT+2코호트·191pt): 하악 비연결형 오버덴처 즉시 vs 지연 로딩 MBL 유의차 없음, 즉시군 실패율 수치상 높음(5.03% vs 1.00%)
 - [[implants/full-arch/abdunabi-2019-immediately-loaded-maxillary-full-arch-sr]] — Abdunabi 2019 · sr (4 CCT): 무치악 상악 전악 즉시 로딩 — 만족도·합병증 차이 약한 근거만, 메타분석 불가
 - [[implants/full-arch/mehta-2021-tilted-axial-implants-edentulous-maxilla-sr-ma]] — Mehta 2021 · sr+ma (11편): 위축 무치악 상악 즉시 로딩에서 경사 vs 축방향 임플란트 3년 생존(RR 1.00)·MBL 동등 ⚠️ superseded by del-fabbro-2022
 - [[implants/full-arch/lin-2018-clinical-performance-tilted-versus-axial]] — Lin & Eckert 2018 · sr (42편, 데이터 추출은 level I–II): 무치악 경사 vs 수직 임플란트 — 생존율·MBL·보철생존·PROMs 모두 유의차 없음
@@ -4435,7 +4435,7 @@ tags: []
 - [[implants/chang-2024-optimization-implant-design-bone-quality-fea]] — Chang 2024 · in-vitro(FEA 최적화): D3·D4에서 thread depth 증가가 crestal 응력 ~40%·변위 ≥9% 감소(D2는 효과 미미) — 골질별 설계 최적화
 
 #### orthodontics — miniscrew(TAD) primary stability
-- [[orthodontics/marquezan-2012-bmd-primary-stability-miniscrews]] — Marquezan 2012 · in-vitro: cortical BMD만 미니스크류 IT·일차안정성과 상관(r=0.713), CBCT-DEXA 골밀도 강한 상관(r=0.866)
+- [[orthodontics/marquezan-2012-bmd-primary-stability-miniscrews]] — Marquezan 2012 · in-vitro: cortical BMD만 미니스크류 IT(r=0.518)·인발강도(r=0.713)와 상관(소 골편), CBCT-DEXA 골밀도 강한 상관(r=0.866)
 - [[orthodontics/marquezan-2014-cortical-thickness-miniscrew-stability-sr-ma]] — Marquezan 2014 · sr+ma(12편): 미니스크류 일차안정성-cortical thickness 양의 상관(r=0.409, 인간 r=0.338)
 
 ### Overview (added 2026-06-10, batch b)
@@ -4528,7 +4528,7 @@ tags: []
 ## Batch ingest (added 2026-06-14, batch b) — keratinized mucosa & peri-implant soft tissue
 
 ### implants/peri-implantitis — KM as risk factor
-- [[implants/peri-implantitis/mahardawi-2023-lack-keratinized-mucosa-peri-implantitis-sr-ma]] — SR+MA (22 studies, n=13,265 implants): lack of keratinized mucosa is an independent peri-implantitis risk factor (OR=2.78, 95% CI 2.07–3.74) [sr+ma]
+- [[implants/peri-implantitis/mahardawi-2023-lack-keratinized-mucosa-peri-implantitis-sr-ma]] — SR+MA (22 studies, n=13,265 implants): lack of keratinized mucosa is associated with peri-implantitis (cross-sectional data) (OR=2.78, 95% CI 2.07–3.74) [sr+ma]
 - [[implants/peri-implantitis/ravida-2022-keratinized-mucosa-width-peri-implant-disease-sr-ma]] — SR+MA+TSA (9 studies): KMW<2 mm raises plaque index (only TSA-conclusive outcome); MBL/PD/recession underpowered; GRADE very low–low [sr+ma]
 - [[implants/peri-implantitis/zhang-2025-keratinized-mucosa-width-peri-implant-meta-analysis]] — MA (30 studies, ~5,241 implants): KMW≥2 mm reduces plaque/gingival/bleeding index & MBL vs <2 mm; high heterogeneity, robust on sensitivity [sr+ma]
 - [[implants/peri-implantitis/sabri-2025-keratinized-mucosa-implant-health-umbrella-review]] — Umbrella + meta-meta-analysis (10 SRs): KM<2 mm worsens recession (eOR 4.05) & MBL (eOR 1.852); BOP/PD NS (abstract-only source) [sr+ma]
