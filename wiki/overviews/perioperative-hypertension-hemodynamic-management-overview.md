@@ -31,7 +31,7 @@ source: synthesis
 > [!summary] 한국어 핵심요약
 > - 핵심 명제: 고혈압 (Hypertension)은 치과 구강수술 환자에서 가장 흔한 전신질환이며, **기저 혈압 (Blood Pressure, BP) 상태 자체가 수술 중 혈역학 변동의 최대 결정인자**다 (Perozo 2026, eta²=0.33 — 마취제·수술시간·불안보다 영향 큼). 그러나 안정적으로 조절된 고혈압이라도 **장기 임플란트 실패 위험은 정상혈압과 차이 없다** (Hamadé 2024 SR+MA, OR 1.100, p=0.671).
 > - **Hamadé 2024 한계를 채운 후속 2편 (2026-09 추가)**: Hamadé 2024가 명시한 최대 한계 = "포함 연구들의 항고혈압약 복용 여부 미기술". Masri 2024(792환자/2,971임플란트)와 Chidiac 2026(655환자/2,004임플란트, 10yr KM)은 복용 여부로 층화: **복용 고혈압 환자가 정상혈압보다 오히려 낮은 조기실패율** — EIF 2.29% vs 4.33%(p=.01, Masri; 보정 OR 0.618, p=.059 비유의); HR 0.23(p=0.013, Chidiac). 반면 미복용 고혈압은 조율이 가장 높음 — 환자 수준 EIF 28.6%(4/14명). 스타틴(Statin) HR 0.16(95% CI 0.02–1.15, 불확실), SSRI 포함 항우울제 HR 2.17(위험). 임플란트 계획 시 "혈압약 규칙적 복용 여부" 확인이 "고혈압 진단 여부"보다 더 중요한 예측인자.
-> - 발치 중 혈역학 곡선 (Kumari 2025, 정상혈압 50명): 수축기혈압 (Systolic BP, SBP)·이완기혈압 (Diastolic BP, DBP)·심박수 (Heart Rate, HR)가 마취주사→발치 단계에서 유의 상승(P=0.0001), **발치 시점에 최고치**(HR 80.9→84.6 bpm) 후 술후 5분에 기저치 이하로 회복 — 정상혈압에서 SBP 변동 폭은 ~6 mmHg로 작다.
+> - 발치 중 혈역학 곡선 (Kumari 2025, 정상혈압 50명): 수축기혈압 (Systolic BP, SBP)·이완기혈압 (Diastolic BP, DBP)·심박수 (Heart Rate, HR)가 마취주사→발치 단계에서 유의 상승(P=0.0001), **발치 시점에 최고치**(HR 80.9→84.6 bpm) 후 술후 5분에 하강(SBP·HR은 기저치 이하, DBP는 약간 높음) — 정상혈압에서 SBP 변동 폭은 ~6 mmHg로 작다.
 > - 고혈압 환자는 곡선이 훨씬 가파르다 (Perozo 2026): 술전 SBP 159 vs 정상혈압 128, 수술 중 최고 170 vs 136 mmHg.
 > - **술전 SBP ≥159 mmHg = 발치 중 혈압강하제 개입 예측 임계값** (Yang 2025, n=2,059, AUC 0.91, 민감도 84%·특이도 89%) — 가장 실용적인 단일 컷오프.
 > - 발치 중 일과성 신규 심전도 (Electrocardiogram, ECG) 이상이 **37.2%**에서 발생(거의 다 심방·심실 조기수축, 전부 비치명적, 2,059건 중 2건만 중단) → 고령 고혈압군에서 지속 ECG 모니터링 정당화 (Yang 2025).
@@ -76,7 +76,7 @@ The unifying clinical message: screen BP preoperatively, stratify risk, monitor 
 
 ## 1. The intraoperative hemodynamic curve — what BP/HR do during surgery
 
-Kumari 2025 supplies the **normotensive reference curve** (prospective, n=50, 2% lidocaine + 1:100,000 adrenaline). All parameters varied significantly across time (P=0.0001), peaking at the **extraction step (T3), not at needle insertion**, then falling below baseline 5 min postop:
+Kumari 2025 supplies the **normotensive reference curve** (prospective, n=50, 2% lidocaine + 1:100,000 adrenaline). All parameters varied significantly across time (P=0.0001), peaking at the **extraction step (T3), not at needle insertion**, then falling 5 min postop (SBP and HR below baseline, DBP slightly above):
 
 | Parameter | Preop (T1) | Injection (T2) | Extraction (T3) | Postop (T4) |
 |---|---|---|---|---|
@@ -195,7 +195,7 @@ The **risk-factor profile shifted by augmentation approach** (overall incidence 
 
 - [[drug/systemic-disease/perozo-2026-perioperative-hemodynamic-hypertensive-oral-surgery-protocol]] — anchors risk stratification & the 3-phase chairside protocol (defer thresholds, epinephrine cap, NSAID avoidance); supplies the eta²=0.33 "baseline dominates" finding and the 7× hemorrhage signal.
 - [[drug/systemic-disease/yang-2025-tooth-extraction-hypertensive-ecg-monitoring]] — supplies the actionable preoperative SBP ≥159 mmHg cutoff (AUC 0.91), the intraoperative intervention trigger, the 37.2% transient-ECG-abnormality rate, and the distinct predictor sets for BP-intervention vs ECG-abnormality.
-- [[drug/systemic-disease/kumari-2025-hemodynamic-fluctuations-during-tooth-extraction]] — provides the normotensive reference curve (peak at extraction step, postop dip below baseline) against which the hypertensive response is framed; anxiolysis rationale.
+- [[drug/systemic-disease/kumari-2025-hemodynamic-fluctuations-during-tooth-extraction]] — provides the normotensive reference curve (peak at extraction step, postop dip of SBP and HR below baseline) against which the hypertensive response is framed; anxiolysis rationale.
 - [[drug/systemic-disease/liu-2024-perioperative-hypertension-implant-bone-augmentation]] — quantifies perioperative-hypertension incidence (26.77%) and risk factors (male, age ≥60, time >60 min) in implant + bone-augmentation surgery, with risk profile varying by GBR / transalveolar / lateral-window approach (abstract-only caveat).
 - [[implants/survival/hamade-2024-hypertension-dental-implants-sr-ma]] — the durable-outcome anchor: stable hypertension does NOT raise implant failure odds (OR 1.100, NS, 21,066 implants) — separates intraoperative safety from long-term prognosis.
 - [[drug/systemic-disease/masri-2024-early-implant-failure-antihypertensive-medications]] — fills Hamadé's medication-compliance gap: EIF 2.29% (HTN+medicated) vs 4.33% (NT) vs 28.6% patient-level (HTN unmedicated); three-group comparison, 792 pts
