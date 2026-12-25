@@ -81,9 +81,9 @@ Izidoro et al. (2022) and Bicak (2018) both apply the International Society for 
 
 ### Intra-oral (80–90%)
 
-Memon et al. (2022) SR of 19 studies (2014–2020) confirmed that the vast majority of halitosis originates within the mouth. The hierarchy of intra-oral contributors is:
+Memon et al. (2022) SR of 19 studies (2014–2020) reports that the vast majority of halitosis originates within the mouth. The intra-oral contributors (not ranked by the review) are:
 
-1. **Coated tongue (tongue coating)** — the single most consistently reported factor across all study designs. Anaerobic bacteria residing in tongue fissures metabolize sulfur-containing amino acids (cysteine, methionine) into volatile sulfur compounds (VSC).
+1. **Coated tongue (tongue coating)** — a principal factor, and the most common one in the two included RCTs. Anaerobic bacteria residing in tongue fissures metabolize sulfur-containing amino acids (cysteine, methionine) into volatile sulfur compounds (VSC).
 2. **Periodontal disease** — *Porphyromonas gingivalis*, *Treponema denticola*, *Tannerella forsythia*, and *Prevotella* spp. are the primary VSC producers in periodontal pockets.
 3. **Poor oral hygiene** — interproximal debris and subgingival plaque accumulation.
 4. **Reduced salivary flow (xerostomia)** — salivary hypofunction removes the buffering and mechanical clearance of VSC precursors.
