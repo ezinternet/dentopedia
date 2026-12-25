@@ -43,7 +43,7 @@ Critical limitations are the absence of clinical trials (all evidence is in vitr
 2. Establishes ≥8 minutes of direct plasma exposure as the threshold for maximum antimicrobial effect.
 3. Identifies plasma-activated liquid (PAL/PAW) as an emerging indirect delivery route with clinical promise but limited data.
 4. Reports generally greater efficacy when NTPP is combined with NaOCl or CHX — same antibacterial endpoint achievable with shorter plasma exposure times.
-5. Highlights safety concerns: cytotoxicity at prolonged exposures; need for standardized protocols before clinical adoption.
+5. Calls for clinical studies and optimized exposure parameters; describes plasma as having low toxicity to eukaryotic cells.
 
 ## 3. Methodology and Architecture
 
@@ -51,7 +51,7 @@ Critical limitations are the absence of clinical trials (all evidence is in vitr
 
 **NTPP device types covered**:
 - **Dielectric Barrier Discharge (DBD)**: high-voltage discharge between two electrodes, one coated with dielectric material; produces diffuse, large-area plasma.
-- **Plasma jet (OAUGDP / kINPen type)**: flowing noble gas (He, Ar) excited by RF or kHz voltage; generates directed cold plasma plume, suitable for root canal geometry.
+- **Plasma jet**: flowing noble gas (He, Ar) excited by RF or kHz voltage; generates directed cold plasma plume, suitable for root canal geometry.
 - **Microwave plasma jets**: less common; mentioned in passing.
 
 **Exposure modes**:
@@ -67,23 +67,23 @@ Critical limitations are the absence of clinical trials (all evidence is in vitr
 | Endpoint | Finding |
 |---|---|
 | E. faecalis planktonic killing | Significant reduction across all direct-plasma studies |
-| E. faecalis biofilm | 4–6 log reduction possible; older/thicker biofilm more resistant |
+| E. faecalis biofilm | More resistant than planktonic form |
 | C. albicans | Notable antifungal effect; comparable to antibacterial response |
 | Exposure time threshold | ≥8 min for maximum antimicrobial effect in direct mode |
-| Plasma + NaOCl combination | Superior to either alone; shorter plasma time needed |
+| Plasma + NaOCl combination | Generally more effective than either alone; may shorten plasma time |
 | Plasma + CHX combination | Similar combined effect; reduced exposure requirement |
 | Plasma-activated liquid (PAL) | Only 2 studies; promising but insufficient for conclusions |
-| Cytotoxicity | Concentration/time-dependent; short exposures generally biocompatible |
-| Dentinal tubule penetration | Limited data; direct plasma less effective in tubules vs. canal surface |
+| Cytotoxicity | Low toxicity to eukaryotic cells stated; no exposure threshold given |
+| Dentinal tubule penetration | Uneven along the canal; low disinfection at 500–800 µm in one CHX + NTPP study |
 
-**Reactive species implicated**: ROS (H₂O₂, ·OH, O₃, ¹O₂) and RNS (NO, NO₂, ONOO⁻) — damage microbial membranes, DNA, and proteins; do not induce resistance unlike antibiotics.
+**Reactive species implicated**: ROS (H₂O₂, ·OH, O₃, ¹O₂) and RNS (NO, NO₂, ONOO⁻) — damage microbial membranes, DNA, and proteins. Antimicrobial resistance induction is not addressed.
 
 ## 5. Limitations and Future Work
 
 - **No standardization**: wide variation in device type, gas, distance, power density, treatment time across studies — direct comparison impossible.
 - **Mostly in vitro / ex vivo**: no in vivo (animal or human clinical) RCT data in endodontic context.
 - **Few PAL studies**: indirect method has practical delivery advantages but only 2 papers evaluated.
-- **Cytotoxicity boundary unclear**: maximum safe exposure duration not established for periapical tissues.
+- **Safe exposure not addressed**: the review gives no maximum safe exposure duration for periapical tissues.
 - **Canal geometry**: how to deliver plasma to apical third in narrow, curved canals remains unsolved.
 - **Standardization needed** for: generator parameters, working gas, distance, exposure time, combined-protocol sequences.
 
@@ -99,7 +99,7 @@ Critical limitations are the absence of clinical trials (all evidence is in vitr
 |---|---|
 | NTPP | Non-Thermal Atmospheric Pressure Plasma: ionized gas at near-room temperature and atmospheric pressure |
 | DBD | Dielectric Barrier Discharge: plasma generated between two electrodes, one insulated by dielectric material |
-| Plasma jet (OAUGDP) | Flowing-gas plasma plume; kHz or RF excitation; directed application |
+| Plasma jet | Flowing-gas plasma plume; kHz or RF excitation; directed application |
 | ROS | Reactive Oxygen Species: H₂O₂, ·OH, O₃, ¹O₂ — key antimicrobial mediators |
 | RNS | Reactive Nitrogen Species: NO, NO₂, peroxynitrite — synergistic with ROS in microbial killing |
 | PAL / PAW | Plasma-Activated Liquid / Water: irrigant pre-treated by plasma to carry reactive species |
