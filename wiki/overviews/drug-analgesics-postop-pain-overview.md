@@ -76,7 +76,7 @@ relations:
 > - 단, **술전 corticosteroid는 매복 제3대구치에서 유효 신호** — 술전 dexamethasone 4mg 근육주사 1회가 위약 대비 통증·개구량·부종 모두 개선(Tamgadge 2025 split-mouth 비무작위 위약대조, n=60, day7 VAS 0.4 vs 1.6 p<0.001). NSAID-preemptive 무효(Costa)와 대비되는, 제3대구치 술전 약제의 핵심 옵션.
 > - **진통 목적 코르티코스테로이드 (2026-09-13 근거 교체)**: ADA 위탁 SR(Miroshnychenko 2023, 40 RCT)에서 위약 대비 통증 감소 6h −8.79·24h −8.89(0–100 VAS) — 사전 지정 무의미 임계치(10점) 미만이라 ADA Rec 1.5 반대 권고의 근거; 약제·용량·경로를 가른 NMA(Canellas 2022, 61 RCT)에선 **덱사메타손 (Dexamethasone) 8mg 점막하만** 술후 1·2일 통증 유의 감소. 이전 판의 앵커였던 Markiewicz 2008(통증 비유의)·Almeida 2019는 각각 대체됨(superseded). 부종·개구제한 목적의 약제·용량·경로 선택은 [[overviews/drug-corticosteroids-perioperative-dentistry-overview]].
 > - 근관치료(Endodontics)는 **시간대 의존 약제 선택** — 즉각(6–8h) 진통은 Diclofenac+APAP(MD −6.28) 또는 Ketorolac(SMD −0.82, rescue RR 0.50)이 최강이나 12–24h엔 위약 수준으로 소실(Kelidari 2026 NMA, Ping 2026 SR-MA); 12–24h 지속엔 Naproxen·Novafen이 우수. 술전 통증 prevalence 81%(Pak 2011) → 술전 통증 있으면 Ibuprofen 600mg(Smith 2017), 비가역 치수염엔 Diclofenac K 50mg(Vatankhah 2023), 심한 통증엔 corticosteroid 보조(Di Spirito 2022).
-> - 이상반응(Adverse Event, AE)에서 NSAID를 "위험"으로 내리지 말 것 — 제3대구치 단회 NSAID 단독이 SUCRA 안전성 최하위지만 **위약이 2위**라 노세보(nocebo, 부정적 기대) 효과가 주된 기전; AE는 경미·일시적 오심 수준(Magesty 2026 NMA, 28 RCT n=5,306, 확실성 매우 낮음~낮음). 효능 우위가 단회 AE를 압도 → NSAID 1차 유지.
+> - 이상반응(Adverse Event, AE)에서 NSAID를 "위험"으로 내리지 말 것 — 제3대구치 단회 NSAID 단독이 SUCRA 안전성 최하위지만 **위약이 2위**라 노세보(nocebo, 부정적 기대) 효과로 저자들이 해석; AE는 대체로 경미·일시적일 것으로 추정(Magesty 2026 NMA, 28 RCT n=5,306, 확실성 매우 낮음~낮음). 효능 우위가 단회 AE를 압도 → NSAID 1차 유지.
 > - NSAID 안전성: 급성신손상(Acute Kidney Injury, AKI) 독립 위험(OR 1.98, Gomes 2025) → eGFR<60·고령·이뇨제 병용 시 회피하고 APAP 단독으로. 위장관 위험은 단기(≤7일) 사용에선 일반인구 무시 가능.
 > - **[2026-09-14 신규] 임플란트 환자 NSAID — 비선택적도 경계 상향**: Chatzopoulos 2025 대규모 후향코호트 (n=12,943명, 49,997개 임플란트)에서 이부프로펜 (Ibuprofen) 조기 실패 교차비 (Odds Ratio, OR) 2.29–2.87, 나프록센 (Naproxen) OR 2.65 (임플란트 수준; 연령·당뇨·골다공증 보정). 최초 인체 무작위대조시험 (Randomized Controlled Trial, RCT) 파일럿 kumchai-2025 (n=12)에서도 나프록센군 안정성 지수 (Implant Stability Quotient, ISQ) 증가 절반·변연골소실 (Marginal Bone Loss, MBL) ~55% 더 많음 (통계 미유의). 인과관계 미확정이나 **임플란트 식립 후 진통은 APAP ± 최단기 NSAID로 제한; COX-2 selective 및 비선택적 NSAID 7일 초과 사용 모두 자제** 권고로 격상. 기존 "비선택적 단기 안전(Etikala 2019)"은 대규모 코호트 데이터로 약화됨.
 > - **대체 NSAID**: 에토리콕시브 (Etoricoxib) 120mg은 제3대구치 발치 후 ibuprofen 400mg 대비 구제 진통제 필요 환자 수를 유의 감소(p=0.00001), 이상반응 차이 없음(Franco-de la Torre 2021 SR+MA) — 단 선택적 COX-2 억제제라 임플란트 환자 회피 원칙은 동일; tenoxicam은 1일 1회 옵션(Altuhafy 2026).
@@ -93,7 +93,7 @@ Synthesis of 47 papers (19 SR+MA/network MA, 3 SR, 6 RCTs, 3 retrospective cohor
 
 Preemptive NSAIDs do not help for impacted third molars (Costa 2015 meta, p=0.22) but benefit implant/periodontal surgery (Gousias 2025 SR+MA); a single preoperative dexamethasone 4 mg IM improved, in one non-randomised trial, third-molar pain/swelling/trismus (Tamgadge 2025 split-mouth non-randomised trial, day-7 VAS 0.4 vs 1.6, p<0.001); endodontic analgesia is time-dependent — diclofenac+APAP or ketorolac dominate at 6–8 h (MD −6.28; SMD −0.82, rescue RR 0.50) but fade by 24 h, where naproxen/Novafen sustain (Kelidari 2026 NMA; Ping 2026 SR+MA).
 
-Single-dose NSAID adverse-event ranking is largely nocebo — plain placebo ranked second-most "harmful" in 28-RCT NMA (Magesty 2026, n=5,306, very-low-to-low certainty) — do not demote NSAIDs from first-line; avoid in renal impairment (NSAID AKI OR 1.98, Gomes 2025) and avoid selective COX-2 inhibitors for implant patients (osseointegration risk).
+Single-dose NSAID adverse-event ranking is read by its authors as reflecting a nocebo effect — plain placebo ranked second-most "harmful" in 28-RCT NMA (Magesty 2026, n=5,306, very-low-to-low certainty) — do not demote NSAIDs from first-line; avoid in renal impairment (NSAID AKI OR 1.98, Gomes 2025) and avoid selective COX-2 inhibitors for implant patients (osseointegration risk).
 
 ## 세줄요약
 
@@ -101,7 +101,7 @@ Single-dose NSAID adverse-event ranking is largely nocebo — plain placebo rank
 
 술전 NSAID는 제3대구치엔 약함(Costa 2015 p=0.22), 임플란트·치주엔 유효(Gousias 2025 SR+MA); 술전 Dexamethasone 4mg IM은 한 비무작위 시험에서 제3대구치 통증·개구·부종 개선(Tamgadge 2025 split-mouth, day-7 VAS 0.4 vs 1.6 p<0.001, 항염 목적이므로 ADA CPG 범위 밖); 근관치료는 시간대 의존 — Diclofenac+APAP·Ketorolac이 6–8h 최강(SMD −0.82, rescue RR 0.50), Naproxen·Novafen이 24h 지속.
 
-단회 NSAID AE 순위는 주로 nocebo(Magesty 2026 NMA n=5,306, 위약이 2위) → NSAID 1차 유지; 신부전(AKI OR 1.98, Gomes 2025)·임플란트 환자(선택적 COX-2 골유착 저해)에선 회피.
+단회 NSAID AE 순위는 저자 해석상 nocebo 영향(Magesty 2026 NMA n=5,306, 위약이 2위) → NSAID 1차 유지; 신부전(AKI OR 1.98, Gomes 2025)·임플란트 환자(선택적 COX-2 골유착 저해)에선 회피.
 
 ---
 
@@ -115,7 +115,7 @@ Single-dose NSAID adverse-event ranking is largely nocebo — plain placebo rank
 4. **Acetaminophen·Ibuprofen 교대(alternate) 투약이 동시(concurrent)보다 우월** — Gaballah 2025 RCT.
 5. **Preemptive NSAID 효과는 시술 유형 의존** — third molar엔 약함(Costa 2015), 치주·임플란트엔 유효(Gousias 2025). 반면 **술전 corticosteroid(dexamethasone 4mg)는 third molar에 유효 신호**(Tamgadge 2025) — 이는 항염·항부종 목적으로 ADA CPG 반대 권고 범위 밖.
 6. **근관치료 진통은 시간대 의존** — 6–8h엔 Diclofenac+APAP·Ketorolac, 24h엔 Naproxen·Novafen(Kelidari 2026, Ping 2026).
-7. **단회 NSAID의 AE 순위는 대부분 nocebo** — 효능 우위가 압도하므로 1차 유지(Magesty 2026).
+7. **단회 NSAID의 AE 순위는 저자 해석상 nocebo 영향** — 효능 우위가 압도하므로 1차 유지(Magesty 2026).
 8. **NSAID 처방 시 신기능·심혈관·골유착 고려**.
 9. **진통 목적 코르티코스테로이드는 임상적으로 사소** — pooled 통증 감소가 무의미 임계치 미만(Miroshnychenko 2023 SR, ADA Rec 1.5 근거); 예외적으로 dexamethasone 8mg 점막하는 1·2일 통증 유의(Canellas 2022). 부종·개구제한 목적은 [[overviews/drug-corticosteroids-perioperative-dentistry-overview]].
 10. **특수 인구** — 소아 ≤12세는 ibuprofen+APAP 병용(Miroshnychenko 2023 소아 SR+MA), 음주 환자는 NSAID 위장관 출혈·신독성↑·APAP 2g/일 상한(Dominiczak 2025, Becker 2010), 임신 3기 NSAID 회피·APAP 최소용량 최단기간(Kotowska-Rodziewicz 2023, Prada 2025).
@@ -171,7 +171,7 @@ In children, weight-based ibuprofen comes first with acetaminophen added when ne
 
 The NSAID safety checks before prescribing are summarized here; the full evidence for each is in [[overviews/postop-analgesic-nsaid-safety-hypersensitivity-overview]].
 
-- **6-0. Single-dose adverse events**: mostly nocebo, so they are no reason to withhold the first-line NSAID.
+- **6-0. Single-dose adverse events**: attributed by the authors largely to nocebo, so they are no reason to withhold the first-line NSAID.
 - **6-1. Renal**: avoid NSAIDs with eGFR below 60, age over 75, dehydration, or diuretic use.
 - **6-2. Cardiovascular and antiplatelet**: aspirin blockade matters more than baseline cardiovascular risk, and celecoxib's GI advantage does not remove its implant caution.
 - **6-3. GI**: risk is very low for courses of 7 days or less; use a PPI or acetaminophen for ulcer history, warfarin, or corticosteroids.
@@ -222,7 +222,7 @@ Metamizole (a pyrazolone) was the single most common cause of SJS/TEN in a 17-ye
 | 술전 Dexamethasone 4mg이 third molar 통증·부종·개구 개선 | 낮음 (split-mouth 비무작위 n=60) | Tamgadge 2025 |
 | Endo 단회 진통은 시간대 의존 (6–8h Diclofenac+APAP > 24h Naproxen/Novafen) | 중간-강함 (NMA n=347) | Kelidari 2026 |
 | Ketorolac이 endo 6h 통증·rescue(RR 0.50) 우수, 12–24h 소실 | 강함 (SR-MA 7 RCT) | Ping 2026 |
-| 단회 NSAID AE 순위는 nocebo 주도 (NSAID 1차 유지) | 낮음 (NMA n=5,306, 확실성 낮음) | Magesty 2026 |
+| 단회 NSAID AE 순위는 저자 해석상 nocebo 영향 (NSAID 1차 유지) | 낮음 (NMA n=5,306, 확실성 매우 낮음~낮음) | Magesty 2026 |
 | Tenoxicam이 통상 NSAID와 동등~우월 (대체 oxicam 옵션) | 중간 (SR 9 RCT, 정성) | Altuhafy 2026 |
 | 술전 통증 있는 endo에서 Ibuprofen 600 유효 | 강함 (SR-MA) | Smith 2017 |
 | 근관치료 corticosteroid 보조 유효 | 중간 (overview of SRs) | Di Spirito 2022 |
