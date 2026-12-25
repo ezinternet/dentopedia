@@ -24,7 +24,7 @@ Systematic review and network meta-analysis (9 studies, 7 RCTs, n=519 OACs; PRIS
 
 BFP demonstrated statistically significant superiority over both BAF (OR 15, 95% CI 3.52–63.83; p=0.0002) and palatal rotational flap (OR 15.29, 95% CI 2.63–88.93; p=0.002); BAF versus palatal flap showed no significant difference; dental extraction accounted for 76.3% of all OAC etiologies.
 
-Treatment within 24–48 hours achieves 90–95% success — after 48 hours, epithelialization reduces secondary closure success to ~67% and sinusitis develops in 50% within 3 days; BFP is the evidence-based first choice for OAC/OAF closure.
+Figures the authors cite from earlier literature (not pooled here): treatment within 24–48 hours achieves 90–95% success — after 48 hours, epithelialization reduces secondary closure success to ~67% and sinusitis develops in 50% within 3 days; BFP is the evidence-based first choice for OAC/OAF closure.
 
 ## 세줄요약
 
@@ -32,7 +32,7 @@ SR+네트워크 메타분석(9건, 7 RCT, n=519; PRISMA; PubMed·Scopus·Google 
 
 협측 지방 패드(BFP)가 협측 전진 피판(OR 15, p=0.0002) 및 구개 회전 피판(OR 15.29, p=0.002) 대비 유의하게 우수; 협측 전진 피판 vs 구개 피판 차이 없음; 발치가 전체 OAC 원인의 76.3% 차지.
 
-발생 24–48시간 내 치료 시 성공률 90–95%; 48시간 후에는 상피화로 2차 폐쇄 성공률 ~67%로 하락, 3일 내 50%에서 상악동염 발생 — BFP가 OAC/OAF 폐쇄의 근거 기반 1차 선택.
+저자가 인용한 선행 문헌 수치(이 분석의 결과 아님): 발생 24–48시간 내 치료 시 성공률 90–95%; 48시간 후에는 상피화로 2차 폐쇄 성공률 ~67%로 하락, 3일 내 50%에서 상악동염 발생 — BFP가 OAC/OAF 폐쇄의 근거 기반 1차 선택.
 
 ## Summary
 
