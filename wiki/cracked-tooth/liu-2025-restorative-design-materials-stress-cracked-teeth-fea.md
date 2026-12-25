@@ -20,30 +20,30 @@ relations:
 
 In-vitro 3D finite element analysis (FEA) study comparing stress distribution and crack propagation in a cracked mandibular first molar across 4 restorative designs (onlay, overlay, and 2 occlusal-veneer designs) and 2 CAD/CAM materials under simulated occlusal loading.
 
-Cuspal-coverage restorative designs (onlay/overlay) reduced crack-driving stress compared to minimally covered designs; restorative material also modulated stress distribution, with stiffer materials altering the stress pattern in ways that influence crack propagation risk.
+IPS e.max CAD onlay, overlay and occlusal veneer 2 showed lower stress at the lower margin of the crack than Lava Ultimate models, especially under a 225N lateral load; resin-filled occlusal veneer 1 concentrated more stress than veneer 2.
 
-FEA provides biomechanical rationale supporting cuspal-coverage restoration for cracked teeth, but in-vitro simulation cannot fully replicate the clinical viscoelastic response of dentin, adhesive interfaces, and long-term fatigue behavior.
+The authors favour higher elastic-modulus materials for onlay, overlay and occlusal veneer 2 to limit crack propagation; this is a simulation only, without clinical fatigue or adhesive-interface validation.
 
 ## 세줄요약
 
 균열된 하악 제1대구치를 4가지 수복 설계(온레이·오버레이·교합 베니어 2종) × CAD/CAM 재료 2종으로 수복 시 응력분포·균열진전을 비교한 3D 유한요소분석(FEA) 인비트로 연구.
 
-교두 피개형 설계(온레이/오버레이)가 부분 피개 설계보다 균열 유발 응력을 감소시켰으며, 강성이 높은 재료는 응력 분포 패턴 변화로 균열진전 위험에 영향.
+IPS e.max CAD의 온레이·오버레이·교합 베니어 2는 Lava Ultimate 모델보다 균열 하방 응력이 낮았고(특히 225N 측방력), 레진을 채운 교합 베니어 1은 베니어 2보다 응력 집중이 컸음.
 
-교두 피개 수복의 생역학적 근거를 FEA로 뒷받침하지만, 인비트로 시뮬레이션은 상아질·접착 계면의 점탄성 거동과 장기 피로 특성을 완전히 재현하지 못하는 한계가 있다.
+저자들은 균열 진전 억제에 탄성계수가 높은 재료(온레이·오버레이·교합 베니어 2)를 권함; 시뮬레이션 결과이며 임상 피로·접착 계면 검증은 없음.
 
 ## Summary
 균열치 수복 설계(온레이/오버레이/교합베니어)·재료별 응력·균열진전을 FEA로 비교. 균열치 보존수복의 생역학 근거 — cracked-tooth 카테고리 보강.
 
 ## Key Contributions
 - 균열치 수복 설계 4종 × 재료 2종 응력·균열진전 FEA.
-- 교두 피개 설계가 균열 유발 응력 저감.
+- e.max CAD 온레이·오버레이·교합 베니어 2가 Lava Ultimate보다 균열 하방 응력이 낮음.
 
 ## Methodology
 3D FEA, 균열 하악 제1대구치 모델, onlay/overlay/occlusal veneer × 2 CAD/CAM 재료.
 
 ## Results
-수복 설계·재료가 균열치 응력분포·균열진전에 영향; 피개형 설계가 응력 유리 [확인 (FEA 모델 내), 임상 적용은 미검증].
+수복 설계·재료가 균열치 응력분포·균열진전에 영향; 고탄성 재료(e.max CAD)가 응력 유리 [확인 (FEA 모델 내), 임상 적용은 미검증].
 
 ## Related Papers
 - [[cracked-tooth/li-2021-cracked-tooth-syndrome-etiology-review]] — 균열치 병인·관리
