@@ -15,19 +15,19 @@ Part of a TMD physical-therapy ingest batch. The spray-and-stretch / manual-ther
 
 ## Three-line Summary
 
-PICOS/PRISMA systematic review of 28 clinical trials (≥evidence level 1–3) cataloguing intramuscular injection and dry-needling techniques in masticatory muscles for myofascial pain — masseter (65%) and temporalis (27%) dominate, BTX is the most-studied substance, palpation is the main navigation method, and pterygoid (lateral 8%, medial <1%) needling remains scarcely studied and unstandardized.
+PICOS/PRISMA systematic review (PROSPERO 272124) of 28 clinical trials focused on *technique parameters* — not efficacy appraisal — of intramuscular injection and dry needling within masticatory muscles for myofascial orofacial pain (24/28 papers from 2016+).
 
-(incomplete)
+Masseter (65%, 711 cases) and temporalis (27%, 294 cases) dominate; BTX is the most-studied substance (masseter 17/32 trials), followed by local anesthetics, dry needling, and emerging PRP/collagen; navigation is primarily palpation (72.5%), with EMG (11.8%) and MRI-guided instruments rare; pterygoid needling (lateral 8%, medial <1%) is severely understudied.
 
-(incomplete)
+The field lacks standardization; pterygoid needling and non-BTX substances need high-quality trials; dose-related bone loss with BTX, reported in studies the authors cite, warrants monitoring.
 
 ## 세줄요약
 
-근막통증 치료를 위한 저작근 내 주사·드라이니들링 기법을 정리한 임상시험 28편의 체계적 문헌고찰(PICOS/PRISMA) — 교근(65%)·측두근(27%)에 집중, 보툴리눔 독소가 최다 연구 물질, 위치 확인은 촉진(palpation)이 주류이며, 익돌근(외측 8%, 내측 <1%) 니들링은 거의 연구되지 않고 표준화도 안 됨.
+PICOS/PRISMA 체계적 문헌고찰 (PROSPERO 272124): 저작근 근막통 치료를 위한 근육내 주사·드라이니들링의 효능이 아닌 *기법*(표적 근육·물질·용량·위치확인·횟수) 파라미터를 정리한 임상시험 28편 분석 (2016년 이후 86%).
 
-(incomplete)
+교근(65%, 711명)·측두근(27%, 294명) 집중; BTX가 최다 연구 물질(교근 17/32 trials), 국소마취제·드라이니들링·PRP/콜라겐 순; 위치확인은 촉진(72.5%)이 주류, EMG(11.8%)·MRI 유도는 드묾; 익돌근 니들링(외측 8%, 내측 <1%)은 매우 부족하고 미표준화.
 
-(incomplete)
+기법 표준화 부재; 익돌근 니들링과 비-BTX 물질에 대한 고질 시험 필요; 저자가 인용한 선행 연구의 BTX 용량 관련 골손실 가능성 때문에 고용량 환자 모니터링 필요.
 
 ## 1. Document Information
 
