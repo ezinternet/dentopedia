@@ -22,7 +22,7 @@ RCT (n=50, 25 per arm) comparing suture vs sutureless closure using a small modi
 
 Sutureless closure significantly reduced early postoperative pain, swelling, and trismus (p<0.001); no hemorrhage, periodontal sequelae, or alveolar osteitis differed between groups.
 
-When a deliberately small flap design is used, sutureless closure provides an early comfort advantage without periodontal or healing penalty; however, single-center n=50 limits generalizability vs the multicentric Takadoum null result.
+When a deliberately small flap design is used, sutureless closure provides an early comfort advantage without periodontal or healing penalty; however, single-center n=50 limits generalizability; [inference] it differs from the multicentric Takadoum null result.
 
 ## 세줄요약
 
@@ -30,7 +30,7 @@ When a deliberately small flap design is used, sutureless closure provides an ea
 
 무봉합군이 초기 통증·부종·개구장애 유의하게 감소(p<0.001); 출혈·치주 후유증·건성발치와 차이 없음.
 
-소형 피판 설계와 무봉합 병용 시 초기 불편감 이점을 제공하나 단일기관 소규모 연구로 대규모 다기관 RCT(Takadoum)의 차이 없음 결과와 상충하는 점 주의.
+소형 피판 설계와 무봉합 병용 시 초기 불편감 이점을 제공하나 단일기관 소규모 연구로 대규모 다기관 RCT(Takadoum)의 차이 없음 결과와는 다름 [추론].
 
 ## Summary
 A randomized controlled trial of 50 patients with asymptomatic impacted mandibular third molars, split 25/25 into a suture group and a sutureless group, all operated through a small modified Szmyd V-shaped flap. Outcomes (pain, swelling, trismus, hemorrhage, periodontal pocket, alveolar osteitis) were tracked at 24 h, 48 h, day 5, day 7, and 2 weeks. The sutureless group had significantly less pain, swelling, and trismus in the early postoperative period (p<0.001), with no hemorrhage in either group and no difference in periodontal sequelae or alveolar osteitis. The authors frame sutureless surgery with a small flap as less invasive, time-saving, and cost-effective.
