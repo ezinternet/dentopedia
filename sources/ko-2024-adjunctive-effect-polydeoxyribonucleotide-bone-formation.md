@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Beagle ARP (8 dogs, 2/4/12 wk): PDRN-soaked graft+membrane increased new bone at coronal/middle/total positions and new blood vessels at early timepoints (2–4 wk) versus saline-soaked ARP.
+Beagle preclinical study (8 dogs, mandibular premolar alveolar ridge preservation with collagenized alloplastic graft + bilayer collagen membrane soaked in saline vs PDRN; sacrifice at 2/4/12 weeks) evaluating PDRN as an ARP socket adjunct.
 
-(incomplete)
+PDRN-soaked ARP showed greater new bone formation at coronal, middle, and total positions at 2 weeks and a higher count of newly formed blood vessels at both 2 and 4 weeks compared to saline-soaked ARP; no significant histomorphometric difference was found at 4 or 12 weeks.
 
-(incomplete)
+PDRN accelerates early bone formation and angiogenesis in socket-preservation healing — [inference] resembling the early-phase pattern seen in other defect models.
 
 ## 세줄요약
 
-비글 8마리 발치와보존술(ARP).
+비글 8마리의 하악 소구치 발치와에 collagenized alloplastic graft+이중층 콜라겐 멤브레인을 생리식염수 또는 PDRN에 10분 침지 후 적용한 치조제보존술(2/4/12주 희생) 전임상 연구.
 
-PDRN soaking graft+막이 2주 시점 관상·중간·전체 신생골과 2~4주 신생혈관을 saline 대조보다 증가 — 초기 골·혈관신생 가속 패턴.
+PDRN군이 2주 시점 신생골(coronal/middle/total)과 2·4주 시점 신생혈관 수에서 대조군보다 유의하게 우위; 4·12주에는 신생골의 유의한 차이가 없었음.
 
-(incomplete)
+PDRN이 발치와 치유 초기의 골 형성과 혈관 신생을 가속하며 다른 결손 모델의 조기 가속 양상과 비슷함 [추론].
 
 ## 1. Document Information
 - Journal: Journal of Clinical Periodontology 2024;51(8):1034-1043
@@ -36,7 +36,7 @@ PDRN soaking graft+막이 2주 시점 관상·중간·전체 신생골과 2~4주
 
 ## 2. Key Contributions
 - PDRN의 ARP(발치와보존) 적응증 첫 전임상 직접 근거.
-- "초기 골형성·혈관신생 가속" 패턴을 socket 맥락에서 재확인 — sinus·dehiscence 연구와 수렴.
+- "초기 골형성·혈관신생 가속" 패턴을 socket 맥락에서 재확인 — sinus·dehiscence 연구의 조기 가속 양상과 비슷함 [추론].
 - collagen membrane까지 PDRN soaking(10분)하는 적용법 기술.
 
 ## 3. Methodology and Architecture
