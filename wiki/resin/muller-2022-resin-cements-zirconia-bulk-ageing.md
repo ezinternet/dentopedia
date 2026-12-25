@@ -18,7 +18,7 @@ relations:
 
 ## Three-line Summary
 
-In-vitro study (Materials 2022, Zurich) comparing shear bond strength of multiple resin cements to zirconia under four variable conditions: incremental versus bulk build-up, use of a mould, and thermocycling ageing.
+In-vitro study (Materials 2022, Zurich) comparing shear bond strength of multiple resin cements to zirconia under different protocol conditions: incremental versus bulk build-up, use of a mould, and thermocycling ageing.
 
 Build-up technique, mould use, and ageing all influenced zirconia bond strength; TheraCem ranked among the highest performers in dry and several aged conditions among the cements tested.
 
@@ -26,7 +26,7 @@ Application technique variables interact with cement type when bonding to zircon
 
 ## 세줄요약
 
-In-vitro 연구(Materials 2022, 취리히): 복수의 레진 시멘트를 지르코니아에 합착할 때 incremental vs bulk 적층, mould 사용, 열순환(Thermocycling) 노화 4가지 변수가 전단결합강도(Shear Bond Strength, SBS)에 미치는 영향 비교.
+In-vitro 연구(Materials 2022, 취리히): 복수의 레진 시멘트를 지르코니아에 합착할 때 incremental vs bulk 적층, mould 사용, 열순환(Thermocycling) 노화 변수가 전단결합강도(Shear Bond Strength, SBS)에 미치는 영향 비교.
 
 적층 방법·mould 사용·노화 모두 지르코니아 결합강도에 영향; TheraCem은 건조 및 여러 노화 조건에서 비교 시멘트 중 상위 SBS 기록.
 
