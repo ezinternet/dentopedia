@@ -22,7 +22,7 @@ PICOS/PRISMA systematic review (PROSPERO 272124) of 28 clinical trials focused o
 
 Masseter (65%, 711 cases) and temporalis (27%, 294 cases) dominate; BTX is the most-studied substance (masseter 17/32 trials), followed by local anesthetics, dry needling, and emerging PRP/collagen; navigation is primarily palpation (72.5%), with EMG (11.8%) and MRI-guided instruments rare; pterygoid needling (lateral 8%, medial <1%) is severely understudied.
 
-The field lacks standardization; pterygoid needling and non-BTX substances need high-quality trials; dose-related bone loss with repeated/high-dose BTX in the masticatory complex warrants monitoring.
+The field lacks standardization; pterygoid needling and non-BTX substances need high-quality trials; dose-related bone loss with BTX, reported in studies the authors cite, warrants monitoring.
 
 ## 세줄요약
 
@@ -30,7 +30,7 @@ PICOS/PRISMA 체계적 문헌고찰 (PROSPERO 272124): 저작근 근막통 치�
 
 교근(65%, 711명)·측두근(27%, 294명) 집중; BTX가 최다 연구 물질(교근 17/32 trials), 국소마취제·드라이니들링·PRP/콜라겐 순; 위치확인은 촉진(72.5%)이 주류, EMG(11.8%)·MRI 유도는 드묾; 익돌근 니들링(외측 8%, 내측 <1%)은 매우 부족하고 미표준화.
 
-기법 표준화 부재; 익돌근 니들링과 비-BTX 물질에 대한 고질 시험 필요; 반복·고용량 BTX의 저작복합체 골손실 가능성은 고용량 환자 모니터링 필요.
+기법 표준화 부재; 익돌근 니들링과 비-BTX 물질에 대한 고질 시험 필요; 저자가 인용한 선행 연구의 BTX 용량 관련 골손실 가능성 때문에 고용량 환자 모니터링 필요.
 
 ## Summary
 
