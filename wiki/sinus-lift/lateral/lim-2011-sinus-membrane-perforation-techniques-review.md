@@ -31,7 +31,7 @@ Perforation size drives both technique selection and expected implant success �
 
 ## Summary
 
-Sinus floor elevation is a predictable procedure for posterior maxillary implant placement, but membrane perforation is its most frequent complication (incidence 10–60%). This Korean narrative review searched PubMed 1990–2010 and selected 7 clinical studies documenting implant success by perforation repair technique. Key finding: outcome correlates strongly with perforation size. Small perforations (<5 mm) repaired with resorbable collagen membrane achieve 94–99% implant success. Larger perforations (>10 mm) achieve only 74.1%, requiring more complex reconstruction (lamellar bone, buccal fat pad, block graft). Very large (>15 mm) perforations are managed with slow-resorbing membranes ± PRP ± microsurgical suture; only small case series exist. Prevention (piezosurgery, CT planning, round window corners) is emphasized as primary strategy.
+Sinus floor elevation is a predictable procedure for posterior maxillary implant placement, but membrane perforation is its most frequent complication (incidence 10–60%). This Korean narrative review searched PubMed 1990–2010 and selected 7 clinical studies documenting implant success by perforation repair technique. Key finding: in one cited series (Hernández-Alfaro) implant success fell as perforation size rose. Small perforations (<5 mm) repaired with resorbable collagen membrane or suture had 97.1% implant success. Larger perforations (>10 mm) had 74.1%, requiring more complex reconstruction (lamellar bone, buccal fat pad, block graft). Very large (>15 mm) perforations are managed with slow-resorbing membranes ± PRP ± microsurgical suture; only small case series exist. Prevention (piezosurgery, CT planning, round window corners) is emphasized as primary strategy.
 
 ## Key Contributions
 
@@ -52,14 +52,14 @@ Sinus floor elevation is a predictable procedure for posterior maxillary implant
 
 ### Perforation incidence and classification
 - Reported incidence: 10–60% across included studies
-- Fugazzoto & Vlassis Class I–V: Class I (near osteotomy edge, mesiodistal) → Class V (perforation within prior tear); progresses from most manageable to least; success declines with class
+- Fugazzoto & Vlassis Class I–V: Class I (just below the osteotomy, mesiodistal) → Class V (perforation within a pre-existing perforation); progresses from most manageable to least; success declines with class
 
 ### Size-stratified repair and implant success
 
 | Perforation size | Recommended repair | Implant success |
 |---|---|---|
-| Very small (< ~2 mm) | No repair; membrane self-folds | Normal expected |
-| < 5 mm | Resorbable collagen membrane (Bio-Gide or Bio-Mend) ± 6-0 Vicryl suture | 97.1% (Hernández-Alfaro); 98.9% in Becker (< 5 and > 5 mm combined) |
+| Small (no cutoff given) | No repair; membrane folds over during elevation | Not reported |
+| < 5 mm | Resorbable collagen membrane (Bio-Gide or Bio-Mend) or 6-0 Vicryl suture | 97.1% (Hernández-Alfaro); 98.9% in Becker (< 5 and > 5 mm combined) |
 | 5–10 mm | Collagen membrane + lamellar bone from osteotomy | 91.9% |
 | > 10 mm | Lamellar bone ± buccal fat pad; block bone graft | 74.1% |
 | > 15 mm | Slow-resorbing collagen membrane (1–2 sheets, pin-fixed) ± PRP; microsurgical suture (8-0) + fibrin glue; collagen pouch technique | ~100% (case reports only) |
@@ -81,7 +81,7 @@ Sinus floor elevation is a predictable procedure for posterior maxillary implant
 ### Key cautions
 - Suturing risk: thin membrane may enlarge with needle passage; extreme care required
 - Covering sinus floor with collagen membrane may restrict blood supply to graft material (Pikos)
-- Large perforations may require abandoning surgery and waiting ~4 months for re-entry
+- For perforations ≥5 mm, stopping surgery and re-operating after ~4 months can be considered
 
 ## Related Papers
 
