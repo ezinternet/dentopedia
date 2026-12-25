@@ -21,19 +21,19 @@ Source: PubMed Central full text (PMCID PMC10003288), DOI 10.4103/jcd.jcd_320_22
 
 ## Three-line Summary
 
-In-vitro L929 fibroblast MTT/microscopy study (n=36, 4 sealers x 0 h/24 h/7 d) showing calcium-silicate sealers CeraSeal and Bio-C drop from severe cytotoxicity at 0 h to noncytotoxic (>90% viability) by 24 h, while AH Plus stays severely cytotoxic at all time points and MTA-Fillapex remains moderate.
+In-vitro L929 mouse fibroblast MTT assay and phase-contrast microscopy study (n=36 Teflon discs; CeraSeal, Bio-C, MTA-Fillapex, AH Plus tested at 0 h, 24 h, and 7 d after mixing) using ISO 10993-5 extract method and US Pharmacopeia cytotoxicity bands.
 
-(incomplete)
+All four sealers were severely cytotoxic when freshly mixed (0 h, <30% viability); both calcium-silicate sealers (CeraSeal 96.4%, Bio-C 91.4%) recovered to noncytotoxic by 24 h, while AH Plus remained severely cytotoxic throughout (<29% at 7 d) and MTA-Fillapex plateaued at moderate (~60%).
 
-(incomplete)
+CeraSeal showed the best time-dependent biocompatibility profile among all four sealers, which in vitro favours calcium-silicate sealers; the in-vitro limitation of excluding periapical blood washout applies to all groups.
 
 ## 세줄요약
 
-L929 섬유아세포 MTT/현미경 in-vitro 연구(n=36, 4종 실러 x 0시간/24시간/7일): 칼슘실리케이트 실러 CeraSeal·Bio-C는 0시간 심한 세포독성에서 24시간에 무독성(생존율 >90%)으로 회복, AH Plus는 전 기간 심한 독성 유지, MTA-Fillapex는 중등도에 머묾.
+L929 마우스 섬유아세포 MTT 분석·위상차현미경 in-vitro 연구(테플론 디스크 n=36; CeraSeal·Bio-C·MTA-Fillapex·AH Plus, 혼합 후 0시간·24시간·7일 시점)로 ISO 10993-5 추출법을 적용했다.
 
-(incomplete)
+혼합 직후(0시간) 4종 모두 심한 독성(<30%)이었으나, 칼슘실리케이트 실러 CeraSeal(96.4%)·Bio-C(91.4%)는 24시간에 무독성으로 회복한 반면, AH Plus는 전 기간 심한 독성(<29%), MTA-Fillapex는 중등도(~60%)에 머물렀다.
 
-(incomplete)
+CeraSeal이 가장 우수한 시간 의존적 생체적합성을 나타내, 시험관 조건에서 칼슘실리케이트 실러가 유리함을 보여줌.
 
 ## 1. Document Information
 
