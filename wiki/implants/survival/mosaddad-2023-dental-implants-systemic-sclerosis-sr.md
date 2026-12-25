@@ -22,7 +22,7 @@ relations:
 
 ## Three-line Summary
 
-Systematic review of 14 case reports/series (37 systemic-sclerosis patients, 153 implants across multiple countries) — the first comprehensive SR isolating the scleroderma subpopulation for dental implant survival.
+Systematic review of 14 case reports/series (37 systemic-sclerosis patients, 153 implants across multiple countries) — an SR isolating the scleroderma subpopulation for dental implant survival.
 
 Implant survival was 100% in all case reports and 89.2% (95% CI 79.1–95.6) in the single retrospective case series; SSc status showed no discernible negative impact on survival.
 
@@ -30,7 +30,7 @@ Implants are viable for SSc patients but require interdisciplinary risk assessme
 
 ## 세줄요약
 
-전신경화증(Systemic Sclerosis, SSc) 환자 대상 14편(증례보고/증례군) 체계적 고찰(환자 37명·임플란트 153개) — 피부경화증 아집단만을 대상으로 한 최초의 포괄적 체계적 문헌고찰.
+전신경화증(Systemic Sclerosis, SSc) 환자 대상 14편(증례보고/증례군) 체계적 고찰(환자 37명·임플란트 153개) — 피부경화증 아집단만을 대상으로 한 체계적 문헌고찰.
 
 임플란트 생존율은 모든 증례보고에서 100%, 단일 후향적 증례군에서 89.2%(95% CI 79.1–95.6)였으며, SSc 상태 자체는 생존에 뚜렷한 부정적 영향을 보이지 않았다.
 
@@ -38,13 +38,13 @@ Implants are viable for SSc patients but require interdisciplinary risk assessme
 
 ## Summary
 
-According to PubMed ([DOI 10.1002/iid3.812](https://doi.org/10.1002/iid3.812)), this first comprehensive systematic review compiled the available evidence on dental implant survival in patients with systemic sclerosis (SSc / scleroderma), pooling 14 studies (1 retrospective case series and 13 case reports) covering 37 patients and 153 implants across 11 countries. Reported implant survival was 100% in every case report and 89.2% (95% CI 79.1–95.6) in the single case series, and the authors conclude there is scant evidence that SSc has a negative impact on implant survival. The evidence base, however, is exclusively low-level (no control groups, no RCTs, small heterogeneous samples), so a firm recommendation cannot be drawn. The dominant SSc-specific obstacle is progressive microstomia (restricted mouth opening from perioral fibrosis), compounded by xerostomia, disturbed oral vascularity/healing, tooth mobility, and altered bone turnover.
+According to PubMed ([DOI 10.1002/iid3.812](https://doi.org/10.1002/iid3.812)), this systematic review compiled the available evidence on dental implant survival in patients with systemic sclerosis (SSc / scleroderma), pooling 14 studies (1 retrospective case series and 13 case reports) covering 37 patients and 153 implants across 11 countries. Reported implant survival was 100% in every case report and 89.2% (95% CI 79.1–95.6) in the single case series, and the authors conclude there is scant evidence that SSc has a negative impact on implant survival. The evidence base, however, is exclusively low-level (no control groups, no RCTs, small heterogeneous samples), so a firm recommendation cannot be drawn. The dominant SSc-specific obstacle is progressive microstomia (restricted mouth opening from perioral fibrosis), compounded by xerostomia, disturbed oral vascularity/healing, tooth mobility, and altered bone turnover.
 
 Clinically: implants are a viable rehabilitation option for SSc patients and appear to survive well, but only after comprehensive interdisciplinary (dentist + rheumatologist/dermatologist) risk assessment; favor fixed implant-supported restorations over removable dentures, and plan for microstomia (short implants/angled abutments, sectional impressions, commissurotomy or foldable/collapsible prostheses) plus lifelong twice-yearly peri-implant monitoring.
 
 ## Key Contributions
 
-- First systematic review isolating the SSc subpopulation for the dental-implant survival question.
+- Systematic review isolating the SSc subpopulation for the dental-implant survival question.
 - Aggregates a quantitative survival picture (100% case reports; 89.2% case series) from previously scattered single cases.
 - Translates SSc oral pathophysiology into actionable prosthetic/surgical decision logic (fixed > removable; access workarounds for microstomia).
 - Frames the SSc–peri-implant inflammation link (shared vascular dysfunction; hypoxia-driven RANK/RANKL bone dysregulation) as a rationale for stricter maintenance.
