@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Scoping review of 138 RCTs (368 toothpaste formulations) mapping active ingredients, fluoride type, and abrasives in desensitizing toothpastes, with potassium and CSP most common actives and MFP/NaF the dominant fluorides.
+Scoping review (138 RCTs, 368 desensitizing toothpaste formulations from PROSPERO-registered search to Aug 2021) cataloguing active ingredients, fluoride forms, and abrasives used in DH toothpaste trials.
 
-(incomplete)
+Potassium compounds (19%) and calcium sodium phosphosilicate/CSP (10%) were the most frequent actives; sodium monofluorophosphate (29%) and NaF (22%) dominated fluoride forms; silica (23%) the leading abrasive; formulation numbers rose sharply post-2010.
 
-(incomplete)
+This landscape map supports informed product selection but does not rank efficacy — 64% of formulations contained active DH ingredients, and relative effectiveness remains to be established by head-to-head RCTs.
 
 ## 세줄요약
 
-Scoping review(138 RCT·368 제형): 탈감작 치약의 활성성분·불소·연마제를 지도화 — 포타슘 화합물·CSP가 최다 활성성분, MFP·NaF가 주요 불소.
+Scoping review(138 RCT·368 제형, 2021.8까지): DH 탈감작 치약의 활성성분·불소·연마제 유형을 체계적으로 지도화.
 
-(incomplete)
+포타슘 화합물(19%)·CSP(10%) 최다 활성성분; MFP(29%)·NaF(22%) 주요 불소; 실리카(23%) 주요 연마제; 2010년 이후 제형 수 급증.
 
-(incomplete)
+제형 경관 지도 제공이 목적 — 효능 순위 미확립; 64% 제형이 DH 활성성분 포함, 상대적 효과는 직접 비교 RCT로 별도 확인 필요.
 
 ## 1. Document Information
 - J Appl Oral Sci 2022;30:e20210410. PROSPERO CRD42018086815; search to Aug 2021.
