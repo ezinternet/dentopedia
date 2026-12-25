@@ -96,7 +96,7 @@ Oroantral fistula (OAF) closure follows a size-and-timing decision tree: <3 mm s
 | [[oral-medicine/odontogenic-sinusitis/de-corso-2022-sinonasal-complications-dental-disease]] | 치료(FESS) | retrospective (n=262) | FESS 96.5% 성공; 55% 의인성 vs 45% 치성; 동시 처치 58% | retrospective |
 | [[oral-medicine/odontogenic-sinusitis/bisla-2022-odontogenic-infections-maxillary-sinus-changes]] | 진단(CBCT) | cross-sectional (n=213/404동) | 치주골소실(OR 2.2) > 치근단병소 점막비후 예측; 점막변화 49.5% | cross-sectional |
 | [[endodontics/diagnosis/dumitrescu-2021-cbct-periapical-lesions-maxillary-sinus]] | 진단(CBCT) | prospective (n=50/328치) | 근단병소 인접 점막 3.95 vs 1.23 mm; 육아종 50%·낭종 40% | prospective |
-| [[oral-surgery/oliva-2024-oroantral-communication-fistula-treatment-sr-ma]] | OAF 폐쇄 | SR + NMA (9편, n=519) | BFP > 협측전진피판(OR 15)·구개회전피판(OR 15.29) | sr+ma |
+| [[oral-surgery/oliva-2024-oroantral-communication-fistula-treatment-sr-ma]] | OAF 폐쇄 | SR + NMA (9편, n=519) | BFP가 협측전진피판(OR 15)·구개회전피판(OR 15.29)보다 우수(두 피판 간 차이 없음) | sr+ma |
 | [[oral-surgery/kwon-2020-closure-oroantral-fistula-local]] | OAF 폐쇄 | narrative + case series | 크기 기반 알고리즘(<3mm 자연·<5mm 봉합·≥5mm 피판·>10mm 구개) | narrative-review |
 | [[oral-surgery/lazow-1999-oroantral-fistula-flap-procedures]] | OAF 폐쇄 | narrative review | 4단계 크기별 피판 프로토콜; 급성 ~95% vs 만성 67% | narrative-review |
 | [[oral-medicine/odontogenic-sinusitis/kim-2025-treatment-of-non-chronic-odontogenic]] | 세척(발치와) | retrospective case series (n=7) | 급성·아급성 OMS, 원인치/임플란트 제거 후 발치와 19G 천공 세척; 2.7±1.3회로 해소, OAF 0, 전례 코로 세척액 유출(자연공 개존) | case-report |
