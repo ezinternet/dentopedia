@@ -32,18 +32,18 @@ relations:
 > - 다수 임플란트 하악 오버덴처(Liu 2021, SR+MA): MBL 차이 없음(WMD 0.04mm)이나 즉시부하 실패율이 수치상 높음(5.03% vs 1.00%) → 안정성 확인 후 시행.
 > - 상악 full-arch 고정성(Abdunabi 2019, SR): 즉시 vs 조기/통상 동등하나 약한 근거뿐. cross-arch splinting 전제.
 > - 위축 상악 tilted vs axial 즉시부하(Mehta 2021, SR+MA): 3년 생존(RR 1.00)·MBL(MD −0.02) 동등 → 골증대 회피용 경사식립+즉시부하 조합 타당.
-> - 취약 구성 1 — 단일 정중 하악 임플란트 오버덴처(Kern 2018 RCT): 즉시부하 비열등성 입증 실패, 조기실패 9건 전부 3개월 내 집중 → 즉시부하 금기에 가까움, 지연부하 권장. [확인]
+> - 취약 구성 1 — 단일 정중 하악 임플란트 오버덴처(Kern 2018 RCT): 즉시부하 비열등성 입증 실패, 조기실패 9건 전부 3개월 내 집중 → 즉시부하는 예외적인 경우에만(저자 결론), 지연부하 권장. [확인]
 > - 취약 구성 2 — 신선 발치와 즉시식립+즉시 임시보철(Donker 2025, prospective n=30): 1년 생존 90%(조기실패 3), 심미 양호(PES+WES 15.4/20)이나 1차 안정성·발치와 형태·연조직 두께로 증례 선별 필수, 일반화 금지.
 > - 임상 결정: 단관은 안정성 충족+동시 GBR 없으면 즉시부하, 미달이면 통상부하 회귀.
 > - 다수 임플란트 지지 고정성 국소의치(Multiple-unit Fixed Dental Prosthesis, FDP)(Aiquel 2021, SR+MA 14편): 지연식립-즉시부하(Delayed Placement Immediate Loading, DPIL) 97.2% vs 지연식립-지연부하(Delayed Placement Delayed Loading, DPDL) 98.1% — 동등(p=.227); 즉시식립-즉시부하(Immediate Placement Immediate Loading, IPIL)만 90% 미만 유일 해당; GRADE 근거 매우 낮음. 복수 임플란트 연결(cross-arch splinting)이 즉시부하 비열등성을 뒷받침하는 기전으로 추정.
 > - **Cochrane cross-prosthesis 종합(Esposito 2013, SR+MA, 26 RCT, n=1217환자/2120임플란트)**: 즉시·조기 vs 통상 부하 — 보철 실패(RR 1.90) 및 임플란트 실패(RR 1.50) 모두 유의차 없음; MBL 차이 −0.10 mm(통계적 유의·임상적 무의미); 전제조건: 삽입토크 ≥35 Ncm. GRADE 근거 매우 낮음(이질성 높고 비교당 RCT 희소). → 본 overview의 상위 명제(안정성 충족 시 부하 타이밍 비결정 인자)를 가장 포괄적인 Cochrane 수준에서 뒷받침.
 > - 취약 구성 3 — 완전 가이드 수술(fully guided surgery) + 즉시로딩(Ko 2021 RCT, n=72, 187 임플란트): IT >20 Ncm + 임플란트 안정성 지수(Implant Stability Quotient, ISQ) >65 기준을 충족해도 1년 임플란트 생존율 83.4%(ITT) vs 지연로딩(Delayed Loading, DL) 100% (p<0.01); 변연골 소실(Marginal Bone Loss, MBL)은 차이 없음(<0.1 mm). 디지털 가이드 수술이 표준 안정성 임계값을 보장하지 않으며, 가이드 수술 맥락에서 즉시로딩은 별도의 주의가 필요함을 시사.
 > - 공백: 단일 임플란트 오버덴처 즉시부하 RCT 희소, full-arch 장기(>5년) 비교 부재, 로딩 타이밍×골질(D1–D4) 교호작용 미검증, 가이드 수술 특이 실패 기전(누적 위치 오차) 미규명.
-> - 확신도: 단관 즉시부하·단일 오버덴처 금기 = [확인], full-arch·tilted·다수 오버덴처 = [확인], 즉시식립+즉시부하 선별 = [미검증].
+> - 확신도: 단관 즉시부하·단일 오버덴처 즉시부하 제한 = [확인], full-arch·tilted·다수 오버덴처 = [확인], 즉시식립+즉시부하 선별 = [미검증].
 
 ## Three-line Summary
 
-Synthesis of 14 implant-loading papers (6 SR+MA incl. 1 Cochrane, 1 SR, 4 RCTs, 2 prospective, 1 narrative review) across prosthesis types: when primary stability is adequate, the loading protocol label (immediate / early / conventional) is largely NOT a determinant of marginal bone loss or medium-term survival — confirmed for single crowns (Benic 2014 SR+MA), unsplinted mandibular overdentures on multiple implants (Liu 2021 SR+MA), maxillary full-arch fixed prostheses (Abdunabi 2019 SR), tilted vs axial immediately loaded atrophic maxillae (Mehta 2021 SR+MA), and cross-prosthesis (Esposito 2013 Cochrane 26 RCT).
+Synthesis of 14 implant-loading papers (6 SR+MA incl. 1 Cochrane, 1 SR, 4 RCTs, 2 prospective, 1 narrative review) across prosthesis types: when primary stability is adequate, the loading protocol label (immediate / early / conventional) is largely NOT a determinant of marginal bone loss or medium-term survival — confirmed for single crowns (Benic 2014 SR+MA), unsplinted mandibular overdentures on multiple implants (Liu 2021 SR+MA; MBL only, failures numerically higher with immediate loading, 5.03% vs 1.00%), maxillary full-arch fixed prostheses (Abdunabi 2019 SR), tilted vs axial immediately loaded atrophic maxillae (Mehta 2021 SR+MA), and cross-prosthesis (Esposito 2013 Cochrane 26 RCT).
 
 The failure risk concentrates in two vulnerable configurations: a single unsplinted implant immediately loaded under an overdenture (Kern 2018 RCT — noninferiority NOT shown, 9 early failures <3 months) and immediate placement + immediate provisionalization in fresh esthetic-zone sockets (Donker 2025 prospective, 3/30 early failures); for multi-unit splinted FDPs, delayed-placement–immediate-loading equals delayed-placement–delayed-loading (Aiquel 2021 SR+MA, 97.2% vs 98.1%, p=.227).
 
@@ -51,7 +51,7 @@ Clinical bottom line: prosthesis configuration and primary stability — not loa
 
 ## 세줄요약
 
-14편 종합(SR+MA 6[Cochrane 1 포함], SR 1, RCT 4, 전향 2, 서술 리뷰 1): 1차 안정성이 충분하면 로딩 타이밍(즉시/조기/통상)은 변연골소실·중기 생존율의 결정 인자가 아니다 — 단관(Benic 2014), 다수 임플란트 오버덴처(Liu 2021), 상악 full-arch(Abdunabi 2019), 위축 상악 tilted vs axial(Mehta 2021), 교차 보철 Cochrane(Esposito 2013) 모두 동등 확인.
+14편 종합(SR+MA 6[Cochrane 1 포함], SR 1, RCT 4, 전향 2, 서술 리뷰 1): 1차 안정성이 충분하면 로딩 타이밍(즉시/조기/통상)은 변연골소실·중기 생존율의 결정 인자가 아니다 — 단관(Benic 2014), 다수 임플란트 오버덴처(Liu 2021, MBL만; 실패율은 즉시부하가 수치상 높음 5.03% vs 1.00%), 상악 full-arch(Abdunabi 2019), 위축 상악 tilted vs axial(Mehta 2021), 교차 보철 Cochrane(Esposito 2013)에서 유의차 없음.
 
 실패 위험은 두 취약 구성에 집중 — 오버덴처를 지지하는 단일·비연결 임플란트 즉시부하(Kern 2018, 비열등성 입증 실패·9건 조기실패)와 신선 발치와 즉시식립+즉시 임시보철(Donker 2025, 3/30 조기실패); 다수 임플란트 지지 FDP는 DPIL≈DPDL(Aiquel 2021, 97.2% vs 98.1%, p=.227).
 
@@ -88,8 +88,8 @@ Clinical bottom line: prosthesis configuration and primary stability — not loa
 2. **상악 무치악 full-arch 고정성** — 즉시부하가 조기/통상부하와 동등(약한 근거, Abdunabi 2019). 위축 상악에서 **tilted 임플란트도 axial과 동등**하므로(Mehta 2021) 골증대 회피 목적의 경사 식립 + 즉시부하 조합이 타당. 단 full-arch는 다수 임플란트 연결(cross-arch splinting)이 전제. [확인]
 
 3. **하악 오버덴처 — 임플란트 수가 갈림길**
-   - **다수(2개 이상) 임플란트**: 즉시 ≈ 지연부하 MBL 동등하나 즉시부하 실패율이 수치상 높음 → 안정성 확인 후 시행 (Liu 2021). [확인]
-   - **단일 정중 임플란트**: **즉시부하 금기에 가까움** — 비열등성 입증 실패, 조기실패가 3개월 내 집중(Kern 2018). 하중분산 부재가 원인으로 추정. 단일 임플란트 오버덴처는 지연부하 권장. [확인]
+   - **다수(2개 이상) 임플란트**: 즉시 vs 지연부하 MBL 유의차 없으나 즉시부하 실패율이 수치상 높음 → 안정성 확인 후 시행 (Liu 2021). [확인]
+   - **단일 정중 임플란트**: **즉시부하는 예외적인 경우에만** — 비열등성 입증 실패, 조기실패가 3개월 내 집중(Kern 2018). 하중분산 부재가 원인으로 추정. 단일 임플란트 오버덴처는 지연부하 권장. [확인]
 
 4. **다수 임플란트 지지 고정성 국소의치 (multiple-unit FDP, ≥2 implants)** — The only SR+MA restricted to splinted multi-unit FDPs ([[implants/loading-protocol/aiquel-2021-timing-placement-loading-multiple-unit-sr-ma]], 14 studies, 21 cohort groups) found DPIL (97.2%) and DPDL (98.1%) survival statistically equivalent (3-RCT MA p=.227), and IPIL was the sole protocol below 90% survival (90%, n=20); however GRADE certainty is VERY LOW and EP-based protocols (EPIL/EPEL/EPDL) have no adequate representation in the multiple-unit FDP literature. Cross-arch splinting is likely the mechanism for the DPIL non-inferiority result relative to the unsplinted single-overdenture failure mode (Kern 2018 above). [확인 — GRADE very low]
 
@@ -139,7 +139,7 @@ Papers that cite this overview but were not yet covered above.
 확신도 등급:
 - 단관 즉시부하(안정성 충족) = [확인] (Benic SR+MA)
 - full-arch·tilted = [확인] (Abdunabi SR 약근거, Mehta SR+MA)
-- 다수 오버덴처 = [확인] / 단일 오버덴처 금기 = [확인] (Kern RCT)
+- 다수 오버덴처 = [확인] / 단일 오버덴처 즉시부하 제한 = [확인] (Kern RCT)
 - 다수 임플란트 지지 FDP 즉시부하 = [확인 — GRADE very low] (Aiquel SR+MA)
 - 즉시식립+즉시부하 선별 = [미검증] (Donker prospective, 단일군)
 
@@ -156,4 +156,4 @@ Papers that cite this overview but were not yet covered above.
 
 **Q3.** 하악 무치악에 임플란트 1개를 식립하고 오버덴쳐 즉시부하를 계획합니다. 이 오버뷰에서 이 계획의 위험을 설명하세요. *(근거: Kern 2018 RCT — 단일 미연결 임플란트)*
 
-> **모범답안**: 이 오버뷰는 이것을 **취약 구성 1**로 분류하며, **즉시부하에 가장 가까운 금기**로 평가한다. Kern 2018 RCT에서 단일 정중 하악 임플란트 오버덴쳐 즉시부하는 **비열등성 입증에 실패**했으며, **조기실패 9건 전부가 3개월 내에 집중**됐다. 반면 다수 임플란트 지지 오버덴쳐에서는 즉시부하가 지연부하와 동등하다(Liu 2021 SR+MA). 결론: 단일 임플란트 오버덴쳐에는 **지연부하를 권장**한다. 이 오버뷰의 핵심 원칙: cross-arch splinting(복수 임플란트 연결)이 즉시부하 비열등성을 뒷받침하는 핵심 기전이며, 단일·비연결 임플란트는 이 보호 기전이 없다.
+> **모범답안**: 이 오버뷰는 이것을 **취약 구성 1**로 분류하며, **즉시부하는 예외적인 경우에만** 하도록 평가한다. Kern 2018 RCT에서 단일 정중 하악 임플란트 오버덴쳐 즉시부하는 **비열등성 입증에 실패**했으며, **조기실패 9건 전부가 3개월 내에 집중**됐다. 반면 다수 임플란트 지지 오버덴쳐에서는 MBL에 유의차가 없었으나 실패율은 즉시부하가 수치상 높았다(5.03% vs 1.00%, Liu 2021 SR+MA). 결론: 단일 임플란트 오버덴쳐에는 **지연부하를 권장**한다. 이 오버뷰의 핵심 원칙: 고정성 보철에서는 cross-arch splinting(복수 임플란트 연결)이 즉시부하를 뒷받침하는 기전으로 추정되며, 단일 임플란트에는 이 보호 기전이 없다(Liu 2021의 오버덴처는 비연결이라 이 설명에 해당하지 않음).
