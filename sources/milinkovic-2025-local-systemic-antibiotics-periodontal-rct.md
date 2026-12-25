@@ -19,19 +19,19 @@ Fills a direct gap in the wiki's coverage of adjunctive antibiotic strategies du
 
 ## Three-line Summary
 
-Single-blinded RCT (n=38, stage III periodontitis) found that locally delivered piperacillin + tazobactam produced equivalent 6-month reductions in PPD, CAL, BOP, plaque index, and total bacterial count compared to systemic amoxicillin + metronidazole as NSPT adjuncts, with no significant differences in IL-17 or TNF-α expression between groups.
+Single-blinded RCT (n=38, 19 per arm; generalised stage III grade B/C periodontitis, ages 18–40, University of Belgrade; 6-month follow-up) comparing local delivery of piperacillin + tazobactam (Gelcide, single session) vs systemic amoxicillin 500 mg + metronidazole 400 mg TID ×7 days as NSPT adjuncts.
 
-(incomplete)
+Both arms achieved highly significant improvements in PPD, CAL, BOP, plaque index, and ~10-fold bacterial count reduction (all p<0.001 within groups); no statistically significant difference between LA and SA groups for any clinical, microbiological, or immunological outcome at 6 months.
 
-(incomplete)
+A single session of locally delivered piperacillin + tazobactam may be a systemically less burdensome alternative to a 7-day systemic antibiotic course, though replication in larger trials and diverse populations is needed.
 
 ## 세줄요약
 
-단일 맹검 RCT (n=38, 치주염 (Periodontitis) 3기): 비외과적 치주치료 (Non-Surgical Periodontal Therapy, NSPT) 보조 요법으로 국소 피페라실린 + 타조박탐 (Piperacillin + Tazobactam)이 전신 아목시실린 + 메트로니다졸 (Amoxicillin + Metronidazole)과 동등한 탐침 깊이 (Probing Pocket Depth, PPD), 임상 부착 수준 (Clinical Attachment Level, CAL), 탐침 출혈 (Bleeding on Probing, BOP), 총 세균수 감소 효과를 보임.
+단일 맹검 RCT (n=38, 군당 19명; 전신성 3기 grade B/C 치주염, 18–40세, 베오그라드 대학; 6개월 추적): 비외과적 치주치료(NSPT) 보조로 국소 피페라실린+타조박탐(Gelcide, 1회) vs 전신 아목시실린 500 mg+메트로니다졸 400 mg TID 7일 비교.
 
-(incomplete)
+양 군 모두 PPD·CAL·BOP·치면세균막·세균 수(~10배 감소) 유의하게 개선(모두 p<0.001); 6개월 시점에 두 군 간 모든 임상·미생물·면역 지표에서 유의한 차이 없음.
 
-(incomplete)
+국소 피페라실린+타조박탐 1회 투여는 전신 항생제 7일 요법과 유의차가 없어 전신 부담이 적은 대안이 될 수 있으나, 대규모 다기관 연구로 검증이 필요하다.
 
 ## 1. Document Information
 
@@ -47,8 +47,8 @@ Single-blinded RCT (n=38, stage III periodontitis) found that locally delivered 
 ## 2. Key Contributions
 
 1. **First head-to-head RCT** comparing local piperacillin + tazobactam against systemic amoxicillin + metronidazole as NSPT adjuncts in stage III periodontitis.
-2. **Equivalence confirmed**: No statistically significant differences between LA and SA at 6 months for any clinical, microbiological, or immunological parameter.
-3. **Single-delivery local protocol**: One session of local antibiotic delivery achieved outcomes equivalent to a 7-day systemic course, supporting simplified local delivery in settings where systemic antibiotics carry resistance or tolerance concerns.
+2. **No significant difference**: No statistically significant differences between LA and SA at 6 months for any clinical, microbiological, or immunological parameter.
+3. **Single-delivery local protocol**: One session of local antibiotic delivery achieved outcomes not significantly different from a 7-day systemic course, supporting simplified local delivery in settings where systemic antibiotics carry resistance or tolerance concerns.
 4. **Cytokine non-response**: Neither IL-17 nor TNF-α changed significantly with treatment in either group, suggesting GCF cytokine levels do not track short-term clinical improvement.
 5. **Antimicrobial resistance rationale**: Offers a local-delivery alternative consistent with EFP 2020 guideline restrictions on routine systemic antibiotic use in NSPT.
 
@@ -106,7 +106,7 @@ Both groups: p<0.001 for all parameters (baseline vs 6 months).
 - Herrera et al. 2022: adjuvant amoxicillin + metronidazole significant for stage III/IV; benchmark used in SA group
 - Sanz et al. (meta-analysis): adjuvant amoxicillin + metronidazole reduced PPD, CAL, BOP and residual pockets
 - Prior piperacillin + tazobactam study (Kolb et al.): significant pathogen reduction but no PPD/BOP improvement at 6 months with limited pocket protocol — present study's full-mouth disinfection protocol differs
-- Local antimicrobials: previous meta-analyses show limited benefits (tenths of mm gains); present study shows larger equivalent gains possibly due to full-mouth protocol
+- Local antimicrobials: previous meta-analyses show limited benefits (tenths of mm gains); present study shows larger similar gains possibly due to full-mouth protocol
 
 ## 7. Glossary
 
