@@ -20,7 +20,7 @@ relations:
 
 DGI/SEPA/Osteology 2022 consensus report based on 34 statements synthesizing 2 commissioned SRs (n=22 and 10 studies) on keratinized peri-implant mucosa (KPIM) width thresholds and surgical augmentation options.
 
-KPIM < 2 mm is associated with higher peri-implantitis prevalence (10.5–44% vs 5.1–17%), more plaque, mucosal recession, and marginal bone loss; FGG is the standard of care for augmentation, and xenogeneic substitutes are non-inferior to CTG (WMD 0.8 mm, p=0.062) while saving ~18.5 min surgical time.
+KPIM < 2 mm is associated with higher peri-implantitis prevalence (10.5–44% vs 5.1–17%), more plaque, mucosal recession, and marginal bone loss; FGG is the standard of care for augmentation, and xenogeneic substitutes did not differ significantly from autogenous grafts (WMD 0.8 mm, p=0.062) while saving ~18.5 min surgical time.
 
 Measure KPIM with a mm-scaled probe at every follow-up; indicate augmentation when KPIM < 2 mm is accompanied by pathological changes — allogeneic substitutes shrink significantly more (−19.5%) than autogenous grafts and should not be equated with xenografts.
 
@@ -46,7 +46,7 @@ The consensus establishes **KT < 2 mm** as the operative threshold for "inadequa
 - **Mucositis incidence inconclusive**: No consistent evidence that KT width affects peri-implant mucositis incidence; prevalence data are heterogeneous.
 - **Peri-implantitis prevalence difference confirmed**: 10.5%–44% at KT < 2 mm sites vs 5.1%–17% at KT ≥ 2 mm sites across included studies.
 - **FGG standard of care**: Apically positioned flap + autogenous FGG yields 1.5–6.5 mm KPIM gain; graft shrinkage 42%–60% over 12 months.
-- **Xenografts non-inferior to CTG**: No significant difference in KPIM width gain between xenogeneic substitutes and autogenous grafts (WMD = 0.8 mm; p = .062); xenografts gain 3.5 mm on average and reduce surgical time by ~18.5 min.
+- **Xenografts vs autogenous grafts**: No significant difference in KPIM width gain between xenogeneic substitutes and autogenous grafts (WMD = 0.8 mm; p = .062); xenografts gain 3.5 mm on average and reduce surgical time by ~18.5 min.
 - **Allogeneic substitutes show higher shrinkage**: 19.5% greater shrinkage vs autogenous grafts (p = .009) — a distinguishing finding from xenografts.
 - **Routine monitoring mandated**: KPIM width should be measured at every follow-up visit at buccal and lingual aspects using a mm-scaled probe.
 
