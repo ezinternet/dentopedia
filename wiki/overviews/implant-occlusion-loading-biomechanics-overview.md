@@ -81,7 +81,7 @@ Clinical ladder: ①light occlusion as a starting point but re-check at 0.5/3/6/
 |---|---|---|---|
 | 생역학 전제 | [[implants/stilwell-2024-occlusal-considerations-implant-maintenance]] | narrative | PDL 없음 → 충격흡수·고유감각 결여; 연간 교합점검 |
 | 감각 전제(osseoperception) | [[occlusion/singh-2026-active-tactile-sensibility-implant-natural-teeth-sr]] | sr (6편) | 단일 임플란트 능동 촉각 역치 10–100 µm vs 자연치 <10–50 µm (둔감); 골유착감각이 기능부하로 점진 회복, 즉시부하·자연치 대합이 가속 — 약교합의 신경생리 근거 |
-| 접촉 변화 | [[occlusion/mao-2024-occlusal-changes-implant-supported-single-crowns]] · [[occlusion/assoratgoon-2025-occlusal-contact-changes-implant-supported-prostheses]] | sr+ma·sr | 단관·고정성 모두 6-12개월 내 접촉 변동 |
+| 접촉 변화 | [[occlusion/mao-2024-occlusal-changes-implant-supported-single-crowns]] · [[occlusion/assoratgoon-2025-occlusal-contact-changes-implant-supported-prostheses]] | sr+ma·sr | 단관·고정성 모두 6-12개월 내 접촉 변동(Mao 2024: 단관의 상대 교합력이 증가) |
 | 약교합 | [[occlusion/zhang-2022-two-occlusal-patterns-posterior-implant-crowns-prospective]] | prospective (n=50) | light occlusion 힘↓ 그러나 불안정; 장기 추적 필요 |
 | 과부하-골소실 | [[occlusion/di-fiore-2022-periimplant-bone-loss-overload-occlusal-analysis]] | sr (7편) | 연관 시사, 근거 질 낮음 |
 | 과부하-골소실(정량밴드·dual-pathway) | [[occlusion/mojaver-2025-occlusal-overload-peri-implant-health-sr]] | sr (80편, narrative) | MBL 0.65–3.0 mm·임플란트주위염 20–50%; 과부하×biofilm 염증 상승작용(과부하=risk modifier) |
