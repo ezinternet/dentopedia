@@ -101,7 +101,7 @@ Four clinical questions organize the evidence. **(1) Are ultrathin occlusal vene
 - [[veneers/el-sheikh-2024-laser-debonding-ultrathin-occlusal-veneers]] — Er,Cr:YSGG retrieval safe for e.max/zirconia, high-risk for LiSi
 
 **SR — synthesis of the bench evidence**
-- [[veneers/maldonado-2024-cadcam-occlusal-veneers-fatigue-fracture-sr]] — composite ≈ LD fracture; composite fatigue edge; minimum thickness by material
+- [[veneers/maldonado-2024-cadcam-occlusal-veneers-fatigue-fracture-sr]] — composite ≈ LD fracture; composite fatigue edge; optimal thickness 0.5–1.5 mm for both (in vitro)
 
 **Clinical — RCT & retrospective**
 - [[veneers/schlichting-2022-ultrathin-cadcam-occlusal-veneers-dental-erosion]] — RCT, severe erosion; ceramic 100% vs composite 84.7% (NS); IDS protocol
