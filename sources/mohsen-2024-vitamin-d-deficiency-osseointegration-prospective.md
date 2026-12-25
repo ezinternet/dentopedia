@@ -15,23 +15,23 @@ text_filename: mohsen-2024-vitamin-d-deficiency-osseointegration-prospective.txt
 
 ## Why Ingested
 
-Primary prospective evidence with a striking dose-response — early implant failure jumps to 46.2% at serum 25(OH)D <10 ng/mL versus 2.3% (10–30) and 4.5% (>30) — measured alongside RFA/ISQ stability, CBCT bone density, and bone-biopsy histomorphometry. It supplies the patient-level signal that the SRs we hold synthesize, supporting their conclusion that vitamin D deficiency (VDD) raises early implant failure (EDIF) risk. Reinforces [[implants/vitamin-d/miron-2025-vitamin-d-deficiency-early-implant-failure]] and [[implants/vitamin-d/buzatu-2024-vitamin-d-osseointegration-human-studies-sr]]; anchors the RFA/ISQ stability link to [[implants/isq/andersson-2019-rfa-factors-5year-neoss-survival]].
+Primary prospective evidence with a threshold-like signal — early implant failure is to 46.2% at serum 25(OH)D <10 ng/mL versus 2.3% (10–30) and 4.5% (>30) — measured alongside RFA/ISQ stability, CBCT bone density, and bone-biopsy histomorphometry. It supplies the patient-level signal that the SRs we hold synthesize, supporting their conclusion that vitamin D deficiency (VDD) raises early implant failure (EDIF) risk. Reinforces [[implants/vitamin-d/miron-2025-vitamin-d-deficiency-early-implant-failure]] and [[implants/vitamin-d/buzatu-2024-vitamin-d-osseointegration-human-studies-sr]]; anchors the RFA/ISQ stability link to [[implants/isq/andersson-2019-rfa-factors-5year-neoss-survival]].
 
 ## Three-line Summary
 
-Prospective study (143 implant sites / 53 patients, RFA-measured ISQ): overall early implant failure 7%, but 46.2% at serum vitamin D <10 ng/mL vs 4.5% (>30) and 2.3% (10–30 ng/mL);
+Single-center prospective observational study (53 patients, 143 implants, Egypt 2020–2023) testing whether pre-operative serum 25(OH)D category predicts early dental implant failure (EDIF) within 12 weeks.
 
-deficiency also associated with lower CBCT bone density and ISQ and higher immature/mature collagen ratio.
+Overall EDIF was 6.9% (10/143), but 46.2% in the deficient (<10 ng/mL) group vs 2.3% (10–30 ng/mL) and 4.5% (>30 ng/mL) ; only the deficient group differed, and the 10–30 and >30 ng/mL groups did not differ (no dose-response); bone histomorphometry, CBCT density and ISQ also differed across the vitamin D groups.
 
-(incomplete)
+Vitamin D deficiency was the clearest risk signal (age, gender, smoking non-significant; diabetes p=0.051; no multivariable analysis); the 46.2% figure rests on only 6 failures in 13 deficient implants, limiting precision.
 
 ## 세줄요약
 
-전향 연구(임플란트 143부위/환자 53명, 공명주파수분석 ISQ): 전체 조기 임플란트 실패 7%이나 혈청 비타민 D <10 ng/mL군에서 46.2%로 급증(>30: 4.5%, 10–30: 2.3%), 결핍군은 CBCT 골밀도·ISQ 낮고 미성숙/성숙 콜라겐 비율 높음.
+단일기관 전향적 관찰 연구 (53명·임플란트 143개, 이집트 2020–2023) — 수술 전 혈청 25(OH)D 범주가 12주 이내 조기 임플란트 실패 (Early Dental Implant Failure, EDIF)를 예측하는지 검증.
 
-(incomplete)
+전체 EDIF 6.9%(10/143); 결핍군(<10 ng/mL) 46.2% vs 부족군(10–30 ng/mL) 2.3% vs 충분군(>30 ng/mL) 4.5% — 차이는 결핍군에서만 났고 부족군과 충분군 사이에는 없음(용량-반응 아님); 골 조직형태계측·CBCT 골밀도·임플란트 안정성 지수(ISQ)도 비타민 D 군에 따라 차이.
 
-(incomplete)
+비타민 D 결핍이 가장 뚜렷한 위험 신호(나이·성별·흡연은 비유의, 당뇨 p=0.051, 다변량 분석 없음); 46.2% 수치는 13개 임플란트 중 6개 실패에 근거해 신뢰구간이 넓음.
 
 ## 1. Document Information
 
@@ -44,9 +44,9 @@ deficiency also associated with lower CBCT bone density and ISQ and higher immat
 
 ## 2. Key Contributions
 
-- Quantifies a steep, statistically significant dose-response between serum 25(OH)D category and early dental implant failure (EDIF): 46.2% in the deficient (<10 ng/mL) group vs 2.3% (insufficient, 10–30) and 4.5% (sufficient, >30); p=0.0007.
+- Quantifies early dental implant failure (EDIF) by serum 25(OH)D category, with only the deficient group differing: 46.2% in the deficient (<10 ng/mL) group vs 2.3% (insufficient, 10–30) and 4.5% (sufficient, >30); p=0.0007.
 - Links VDD mechanistically to implant outcomes via three measured intermediates in the same patients: lower CBCT bone density, lower RFA/ISQ stability (both placement and 12 weeks), and elevated immature/mature collagen ratio on Masson-trichrome bone biopsies.
-- Shows no significant association of EDIF with age, gender, smoking, or diabetes (HbA1c <6.5) in this cohort — isolating VDD as the dominant risk signal.
+- Shows no significant association of EDIF with age, gender, smoking, or diabetes (HbA1c <6.5) in this cohort — leaving VDD as the clearest risk signal (diabetes p=0.051; no multivariable analysis).
 
 ## 3. Methodology and Architecture
 
