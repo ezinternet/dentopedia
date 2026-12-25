@@ -14,19 +14,19 @@ Provides outcome evidence that a structured complaint-handling *system* (not jus
 
 ## Three-line Summary
 
-Observational study in Chinese grassroots hospitals showing a structured complaint-management system improved satisfaction and reduced complaints;
+Observational study in Chinese grassroots (primary-care) hospitals analyzing verified complaints by department, administrative office, and category using chi-square, Spearman correlation, and univariate logistic regression, followed by implementation of a standardized complaint-handling process.
 
-satisfaction correlated with department and administrative office.
+Patient satisfaction correlated significantly with the department (P=.016) and administrative office (P=.022) involved; logistic regression found "other related complaints" in the administrative office significantly associated with satisfaction (OR=3.321, 95% CI 1.196–9.218, P=.021); the authors report that service quality, patient experience and satisfaction improved and complaints fell after implementation (the abstract gives no before–after figures).
 
-(incomplete)
+A structured complaint-management system with formal regulations may help in resource-limited primary-care settings [inference].
 
 ## 세줄요약
 
-중국 1차 병원 관찰연구 — 구조화된 민원관리 시스템 도입 후 만족도 향상·민원 감소;
+중국 1차(grassroots) 병원 관찰연구: 부서·행정 부서·유형별 민원을 chi-square·스피어만 상관·단변량 로지스틱 회귀로 분석 후 표준화 민원관리 시스템 도입.
 
-만족도는 진료과·행정부서와 상관.
+만족도는 진료과(P=.016)·행정 부서(P=.022)와 유의 상관; 로지스틱: 행정 부서 관련 기타 민원 OR=3.321(95% CI 1.196–9.218, P=.021); 저자들은 도입 후 서비스 질·환자경험·만족도 향상과 민원 감소를 보고(초록에 전후 수치 없음).
 
-(incomplete)
+자원이 제한된 1차 의료기관에서도 체계적 민원관리가 도움이 될 수 있음 [추론].
 
 ## 1. Document Information
 - Medicine (Baltimore) 2024;103(8):e37275. Observational Study.
