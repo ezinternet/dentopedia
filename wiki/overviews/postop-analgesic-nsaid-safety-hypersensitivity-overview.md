@@ -16,7 +16,7 @@ relations:
 
 > [!summary] 한국어 핵심요약
 > - 범위: NSAID 안전성(모체 6절의 6-0~6-7)과 피린계 과민반응(8절)을 분리한 하위 종합. 절 번호는 모체 기준을 유지한다. [확인]
-> - 6-0 단회 투여 이상반응은 대부분 노세보다. 하악 제3대구치 네트워크 MA(Magesty 2026, RCT 28편, n=5,306)에서 NSAID 단독의 안전성 순위는 가장 위험(SUCRA 86.5%)했지만 위약이 2위(81.7%)였다. 불활성 위약이 약물 이상반응을 낼 수 없으므로 저자는 노세보 효과로 해석했다. 이 수치로 NSAID를 1차에서 내리지 않는다. [확인]
+> - 6-0 단회 투여 이상반응은 저자들이 주로 노세보 영향으로 해석한다. 하악 제3대구치 네트워크 MA(Magesty 2026, RCT 28편, n=5,306)에서 NSAID 단독의 안전성 순위는 가장 위험(SUCRA 86.5%)했지만 위약이 2위(81.7%)였다. 불활성 위약이 약물 이상반응을 낼 수 없으므로 저자는 노세보 효과로 해석했다. 이 수치로 NSAID를 1차에서 내리지 않는다. [확인]
 > - 6-1 신기능: ICU 후향 연구(Gomes 2025, n=1,157)에서 NSAID는 급성신손상의 독립 위험이었다(OR 1.98). eGFR 60 미만, 75세 초과, 탈수·이뇨제 병용 환자에서는 NSAID를 피한다. [확인]
 > - 6-2 심혈관·항혈소판: 염증성 관절염 환자에서 NSAID가 심혈관 위험을 늘리지 않았다(Zingel 2025). Celecoxib은 비선택적 NSAID보다 위십이지장궤양 위험이 낮았지만(RR 0.22, moderate, Beaudart 2025 umbrella) 16개 SR 중 14개가 AMSTAR-2 critically low였다. 임플란트 환자에게 위장관 이유로 celecoxib을 고르지 않는다. [확인]
 > - 6-3 위장관: 일반 판매 용량(하루 800–1,200 mg)은 처방 용량보다 위장관 이상반응이 낮고, 7일 이하 단기 사용의 위험은 매우 낮다(Rainsford 2009). 위궤양력, warfarin, corticosteroid 병용 환자에서만 PPI 동반이나 acetaminophen 전환을 고려한다. [확인]
@@ -31,13 +31,13 @@ relations:
 ## Three-line Summary
 
 This sub-overview holds the NSAID safety checks and the pyrazolone hypersensitivity section of the parent postoperative analgesics synthesis.
-Single-dose NSAID adverse events are mostly nocebo and are no reason to withhold the first-line drug, while the real risks sit in chronic or high-risk patients: kidney, cardiovascular, implant osseointegration, alcohol, pregnancy, and interactions.
+Single-dose NSAID adverse events are attributed by the authors largely to nocebo and are no reason to withhold the first-line drug, while the real risks sit in chronic or high-risk patients: kidney, cardiovascular, implant osseointegration, alcohol, pregnancy, and interactions.
 Metamizole was the most common cause of SJS/TEN in a 17-year German series, so a pyrine allergy history may not be mild and should lead to substitution with acetaminophen or ibuprofen.
 
 ## 세줄요약
 
 이 하위 종합은 모체 술후 진통제 종합의 NSAID 안전성 점검과 피린계 과민반응 절을 담는다.
-단회 NSAID 이상반응은 대부분 노세보라서 1차 약물을 보류할 이유가 되지 않고, 진짜 위험은 만성·고위험 환자(신장, 심혈관, 임플란트 골유착, 알코올, 임신, 약물 상호작용)에 있다.
+단회 NSAID 이상반응은 저자 해석상 주로 노세보 영향이라 1차 약물을 보류할 이유가 되지 않고, 진짜 위험은 만성·고위험 환자(신장, 심혈관, 임플란트 골유착, 알코올, 임신, 약물 상호작용)에 있다.
 메타미졸은 독일 17년 자료에서 SJS/TEN의 최다 원인약물이었으므로, 피린계 알레르기력은 경미하지 않을 수 있어 acetaminophen이나 ibuprofen으로 대체한다.
 
 ## Scope
@@ -46,7 +46,7 @@ Sections 6 (6-0 to 6-7) and 8 of the parent, moved verbatim from [[overviews/dru
 
 ## 6. NSAID 안전성 — 처방 전 점검
 
-### 6-0. 단회투여 이상반응은 대부분 nocebo (만성 위해와 구분)
+### 6-0. 단회투여 이상반응은 저자 해석상 주로 nocebo (만성 위해와 구분)
 [근거중간] **Magesty 2026 Network MA** (28 RCT, n=5,306, 하악 제3대구치, 단회 경구) — SUCRA 안전성 순위에서 **NSAID 단독이 가장 위험(86.5%)이나 위약이 2위(81.7%)**. 약리적으로 불활성인 위약이 진짜 약물 AE를 낼 수 없으므로, 저자는 이 패턴을 **노세보(nocebo) 효과**(동의서 위험고지로 증폭된 부정적 기대 + 수술성 prostaglandin 오심을 약물 탓으로 오인)로 해석. 유의한 pairwise는 NSAID 단독 > 타 비-opioid(RR 1.82)·opioid 단독(RR 0.61) 정도이며 확실성은 매우 낮음~낮음. **가장 안전한 조합은 NSAID+비-opioid+opioid 3제(SUCRA 15.5%)**이나 이는 효능 맥락 없는 AE-only ranking.
 
 → 임상 적용 [미검증]: 이 확률적 안전성 수치로 **NSAID를 1차에서 내리지 말 것**. 단회 NSAID AE는 경미·일시적 오심 수준이고 효능 우위(NNT 1.5–3)가 이를 압도. 본 절의 나머지(6-1~6-4)는 **만성·고위험 환자**의 진짜 장기 위해(신·심혈관·골유착)이며 단회 치과 처방에 직접 외삽하면 안 됨.
