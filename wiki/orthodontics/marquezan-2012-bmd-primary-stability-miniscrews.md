@@ -18,15 +18,15 @@ relations:
 
 ## Three-line Summary
 
-Experimental bone-block study investigating which bone compartment governs orthodontic miniscrew primary stability, using both CBCT and DEXA to measure total, cortical, and trabecular bone mineral density (BMD).
+Experimental study on 20 bovine bone blocks investigating which bone compartment governs orthodontic miniscrew primary stability, using both CBCT and DEXA to measure total, cortical, and trabecular bone mineral density (BMD).
 
-CBCT and DEXA BMD were strongly correlated (r=0.866, p<.001); cortical BMD — not trabecular or total BMD — drove insertion torque (r=0.518) and primary stability (r=0.713, p=.001).
+CBCT and DEXA BMD were strongly correlated (r=0.866, p<.001); cortical BMD — not trabecular or total BMD — correlated with insertion torque (r=0.518) and pull-out strength (r=0.713, p=.001).
 
 Cortical bone quality is the dominant site factor for miniscrew anchorage, mirroring the cortical-thickness dependence seen for dental implants; the study used a bone-block model and lacks in vivo loading.
 
 ## 세줄요약
 
-CBCT와 DEXA로 피질골·해면골·전체 골밀도(BMD)를 측정해 교정용 미니스크류 일차안정성의 골 구획별 기여를 규명한 실험 연구.
+CBCT와 DEXA로 피질골·해면골·전체 골밀도(BMD)를 측정해 교정용 미니스크류 일차안정성의 골 구획별 기여를 규명한 소 골편 20개 실험 연구.
 
 CBCT-DEXA 전체 BMD 강한 상관(r=0.866, p<.001); 피질골 BMD만이 식립 토크(r=0.518)·일차안정성(r=0.713, p=.001)과 유의하게 상관 — 해면골·전체 BMD는 무의미.
 
