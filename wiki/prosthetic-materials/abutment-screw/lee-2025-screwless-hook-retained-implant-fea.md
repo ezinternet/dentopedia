@@ -15,34 +15,34 @@ tags: []
 
 ## Three-line Summary
 
-3D FEA (ANSYS 2022 R2; 3 single-crown models on NeoBiotech IS-III Ø4.0 × 10 mm; 100 N vertical and oblique loading) comparing SCRP, SRP, and novel screwless hook-retained prosthesis (HRP) — first biomechanical evaluation of the HRP system.
+3D FEA (ANSYS 2022 R2; 3 single-crown models on NeoBiotech IS-III Ø4.0 × 10 mm; 100 N vertical and oblique loading) comparing SCRP, SRP, and novel screwless hook-retained prosthesis (HRP).
 
-HRP produced lower implant fixture stress than SCRP under both loading conditions (21.33 vs 32.91 MPa vertical; 187.50 vs 262.24 MPa oblique) and was nearly identical to SRP; peri-implant bone stress was equivalent across all three systems.
+HRP produced lower implant fixture stress than SCRP under both loading conditions (21.33 vs 32.91 MPa vertical; 187.50 vs 262.24 MPa oblique) and was nearly identical to SRP; peri-implant bone stress was similar across all three systems.
 
 HRP offers a biomechanically viable alternative to SCRP, potentially combining SRP's stress-distribution advantage with freedom from screw-access complications; clinical confirmation is needed.
 
 ## 세줄요약
 
-SCRP·SRP·신규 후크유지 보철(Hook-Retained Prosthesis, HRP)을 비교한 첫 생역학 연구인 3D 유한요소분석(ANSYS 2022 R2; NeoBiotech IS-III Ø4.0×10 mm; 100 N 수직·사방 하중).
+SCRP·SRP·신규 후크유지 보철(Hook-Retained Prosthesis, HRP)을 비교한 3D 유한요소분석(ANSYS 2022 R2; NeoBiotech IS-III Ø4.0×10 mm; 100 N 수직·사방 하중).
 
-HRP는 수직(21.33 vs 32.91 MPa)·사방(187.50 vs 262.24 MPa) 모두에서 SCRP보다 임플란트 고정체 응력이 낮고 SRP와 거의 동등; 주위골 응력은 세 그룹 모두 동등.
+HRP는 수직(21.33 vs 32.91 MPa)·사방(187.50 vs 262.24 MPa) 모두에서 SCRP보다 임플란트 고정체 응력이 낮고 SRP와 거의 동등; 주위골 응력은 세 그룹이 비슷.
 
 HRP는 SCRP의 생역학적 대안으로 타당하며 스크류 접근홀 없이 SRP의 응력 분산 이점을 가질 수 있으나, 임상적 확인 필요.
 
 ## Summary
 
-This FEA study by Lee et al. (Korea University, 2025) is the first biomechanical evaluation of a novel screwless, hook-retained implant prosthetic system (HRP). Three single-crown retention systems on an identical NeoBiotech IS-III fixture (Ø4.0 × 10 mm, lower second premolar, fully osseointegrated) were simulated under 100 N vertical and 100 N oblique (30°) loading in ANSYS Workbench 2022 R2.
+This FEA study by Lee et al. (Korea University, 2025) is a biomechanical evaluation of a novel screwless, hook-retained implant prosthetic system (HRP). Three single-crown retention systems on an identical NeoBiotech IS-III fixture (Ø4.0 × 10 mm, lower second premolar, fully osseointegrated) were simulated under 100 N vertical and 100 N oblique (30°) loading in ANSYS Workbench 2022 R2.
 
 **Systems compared:**
 - **SCRP** (screw-and-cement-retained): conventional abutment screw + dental cement to retain zirconia crown — most widely used but risks residual cement and retrievability issues
 - **SRP** (cementless screw-retained, "screw-in-screw"): link + link screw retain crown without cement — eliminates cement complications but requires screw access hole
 - **HRP** (screwless hook-retained): novel design with YK abutment + cylinder + hook; crown cemented only to cylinder (not to abutment); no abutment screw, no link screw
 
-Under both loading conditions, HRP generated lower implant fixture stress than SCRP and nearly identical stress to SRP. Peri-implant bone stress and strain were equivalent across all three systems. The authors conclude HRP is a viable biomechanical alternative to SCRP, potentially combining the retrievability advantage of SRP with simplification of screw-related complications.
+Under both loading conditions, HRP generated lower implant fixture stress than SCRP and nearly identical stress to SRP. Peri-implant bone stress and strain were similar across all three systems. The authors conclude HRP is a viable biomechanical alternative to SCRP, potentially combining the retrievability advantage of SRP with simplification of screw-related complications.
 
 ## Key Contributions
 
-- **First FEA data on HRP system**: no prior clinical or laboratory study existed
+- **FEA data on the HRP system** (biomechanical simulation only)
 - **Implant fixture stress advantage**: HRP 21.33 MPa vs SCRP 32.91 MPa under vertical load (−35%)
 - **Bone stress equivalence**: all three systems produced similar peri-implant bone stress (~10.5 MPa vertical; ~31–32 MPa oblique) — HRP does not compromise bone loading
 - **Oblique load advantage preserved**: HRP 187.50 MPa vs SCRP 262.24 MPa at 30° oblique (−28%)
