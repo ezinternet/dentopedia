@@ -20,7 +20,7 @@ tags: [autoimmune, sjogren, systemic-sclerosis, rheumatoid-arthritis, lupus, pem
 > - **임플란트 생존 — 대체로 일반인과 동등**: 9개 자가면역질환 55편 종합(Esimekara 2022)에서 생존율 일반인 수준; 단 **2차 Sjögren·미란성 구강편평태선(erosive OLP)** 에서 peri-mucositis·변연골소실(MBL)↑.
 > - **전신질환 일반 원칙(ITI)**: 조절된 당뇨·골다공증·류마티스관절염(RA)·HIV는 골유착(osseointegration) 저하 근거 없음; SSRI/PPI는 예비적 부정 신호; **항흡수제→약물관련 악골괴사(MRONJ)** 주의 (Aghaloo 2019).
 > - **Sjögren 증후군**: 임플란트 생존 ~94%·삶의질 개선(Almeida 2017); 그러나 **구강건조(xerostomia)가 재발우식·수복물 실패 2.6–2.9배**↑(Poudel 2026) → 예방(불소·타액관리)이 성패 좌우.
-> - **전신경화증(Systemic Sclerosis, scleroderma)**: 임플란트 생존 89–100%, 질환 자체 영향 없음; **소구증(microstomia)** 으로 접근·위생 곤란이 핵심 난제(Mosaddad 2023).
+> - **전신경화증(Systemic Sclerosis, scleroderma)**: 임플란트 생존 89–100%, 질환의 뚜렷한 부정적 영향은 확인되지 않음(대조군 없음); **소구증(microstomia)** 으로 접근·위생 곤란이 핵심 난제(Mosaddad 2023).
 > - **류마티스관절염(RA) ↔ 치주염**: 치주염 환자에서 RA 위험 **69%↑**(OR 1.69, >100만명; Qiao 2020) — 공유 염증·시트룰린화(citrullination, *P. gingivalis*) 기전; 치주치료가 RA 활성도에도 영향 가능.
 > - **전신홍반루푸스(SLE)**: 구강궤양이 가장 흔한 구강증상(경구개 호발), 타액분비저하·Sjögren 동반 흔함(García-Ríos 2022).
 > - **자가면역 수포성질환**: 천포창(Pemphigus Vulgaris, PV)·점막유천포창(Mucous Membrane Pemphigoid, MMP)은 **구강이 주병소**(PV→협점막·MMP→박리성 치은염), 진단은 **직접면역형광(DIF)** (IgG/C3); PV 전신 스테로이드·MMP 국소 치료(Morais 2024).
