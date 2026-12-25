@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-SR+MA (25 studies, 4017 implants) — zirconia implants 10-year cumulative survival 95.1%, low short-term MBL (0.63–2.06 mm);
+SR+MA (25 studies, 4,017 implants, 2,083 patients, search to June 2023) evaluating long-term survival and marginal bone loss of zirconia dental implants.
 
-two-piece and drill-prepared implants survived worse.
+10-year cumulative survival rate was 95.1%; MBL ranged 0.63–2.06 mm (increasing ~0.005 mm/month); two-piece design (p=0.017), drill-prepared coronal (p<0.001), narrow diameter, and discontinued products were associated with significantly lower survival.
 
-(incomplete)
+The review did not compare zirconia with titanium directly; the design differences in survival are subgroup associations.
 
 ## 세줄요약
 
-체계적문헌고찰+메타분석(25편·임플란트 4017개): 지르코니아 임플란트 10년 누적생존율 95.1%, 단기 변연골소실 낮음;
+SR+MA (25편·임플란트 4,017개·환자 2,083명, 검색 2023년 6월) — 지르코니아 임플란트의 장기 생존율과 변연골소실 (Marginal Bone Loss, MBL) 종합.
 
-2-piece·드릴가공형은 생존율 낮음.
+10년 누적생존율 (Cumulative Survival Rate, CSR) 95.1%; MBL 0.63–2.06 mm (월 ~0.005 mm 증가); 2-piece 디자인·드릴가공·협폭경·단종제품에서 생존율 유의하게 낮음.
 
-(incomplete)
+티타늄과 직접 비교한 연구는 아니며, 설계에 따른 생존율 차이는 하위군의 연관성.
 
 ## 1. Document Information
 - Clinical Oral Investigations 2024;28:15 (online 23 Dec 2023). PROSPERO CRD42022342055.
