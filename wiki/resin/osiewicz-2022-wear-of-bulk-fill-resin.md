@@ -19,7 +19,7 @@ In-vitro ACTA three-body wear study (ISO/TS 14569) of 4 bulk-fill composites (SD
 
 Uncovered bulk-fills wore 59–118 µm/200k cycles versus 31 µm for the nanohybrid (Grandio); SDR approached wear levels of temporary materials (118 µm vs ~100 µm for Protemp); Vickers hardness of bulk-fills was substantially lower (40–70 vs 124 for Grandio).
 
-A 0.5–1.0 mm conventional cover layer over any bulk-fill wore essentially the same as the nanohybrid alone (monoblock behavior), confirming that bulk-fills are suitable as base materials but contraindicated as uncoated occlusal surfaces under load.
+A 0.5–1.0 mm conventional cover layer over any bulk-fill wore essentially the same as the nanohybrid alone (monoblock behavior), confirming that bulk-fills are suitable as base materials but not recommended uncovered in stress-bearing or heavy-wear areas.
 
 ## 세줄요약
 
@@ -27,7 +27,7 @@ In-vitro ACTA 삼체 마모시험(ISO/TS 14569): 벌크필 레진 4종(SDR, X-tr
 
 비피복 벌크필 마모량 59–118 µm/200k 회전 vs Grandio 31 µm; SDR은 임시수복재 수준(~118 µm); 비커스 경도도 현저히 낮음(40–70 vs 124).
 
-0.5–1.0 mm 일반 레진 피복 시 벌크필 위의 마모는 나노하이브리드 단독과 동일(monoblock 거동) — 벌크필은 base 재료로는 적합하나 하중 부담 교합면에 비피복 사용은 금기.
+0.5–1.0 mm 일반 레진 피복 시 벌크필 위의 마모는 나노하이브리드 단독과 동일(monoblock 거동) — 벌크필은 base 재료로는 적합하나 하중 부담 교합면에 비피복 사용은 권장되지 않음.
 
 ## Summary
 
