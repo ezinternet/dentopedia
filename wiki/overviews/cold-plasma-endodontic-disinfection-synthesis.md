@@ -128,7 +128,7 @@ UDP was **non-inferior** to NaOCl on short-term pain and radiographic healing wi
 
 ## Related Papers
 
-- [[endodontics/cold-plasma/muniz-2023-nonthermal-plasma-endodontics-review]] — anchor narrative review (17 studies); mechanism, device types, ≥8-min threshold, NaOCl/CHX synergy
+- [[endodontics/cold-plasma/muniz-2023-nonthermal-plasma-endodontics-review]] — anchor narrative review (17 studies); mechanism, device types, ≥8-min threshold, NaOCl/CHX combination more effective
 - [[endodontics/cold-plasma/li-2015-cold-plasma-efaecalis-biofilm-safety]] — 3-week biofilm fully eradicated in 12 min; dentin mechanically unchanged (safety anchor)
 - [[endodontics/cold-plasma/armand-2019-comparison-root-canal-disinfection]] — He/O₂ plasma > PDT > He; ~5.2 log + SEM tubule obliteration
 - [[endodontics/cold-plasma/asnaashari-2022-cap-calcium-hydroxide-triple-antibiotic-efaecalis]] — efficacy hierarchy TAP > CAP > Ca(OH)₂
