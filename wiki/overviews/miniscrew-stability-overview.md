@@ -90,7 +90,7 @@ The clinical decision ladder is: imaging to avoid root contact → midpalatal fi
 | [[orthodontics/mohammed-2018-miniscrew-anatomical-site-failure-sr-ma]] | sr+ma (61편) | Midpalatal 1.3% (0.3–6.0) / 상악 협측 M1–P2 9.2% (7.4–11.4) / 하악 협측 M1–P2 13.5% (7.3–23.6) / Zygomatic 16.4% (4.9–42.5); 치근 접촉 RR 8.7 (5.1–14.7) |
 | [[orthodontics/katyal-2024-success-rate-factors-affecting-stability]] | sr+ma (14편, n=1,683, IZC 특화) | 협골하능선(IZC) pooled 성공률 92% (95% CI 87–95%; 예측구간 66–99%, I²=80%); n>100 연구에서 94% |
 | [[orthodontics/marquezan-2014-cortical-thickness-miniscrew-stability-sr-ma]] | sr+ma (12편) | 피질골 두께–안정성 양의 연관 (r=0.409); 부위 선택 기준 |
-| [[orthodontics/marquezan-2012-bmd-primary-stability-miniscrews]] | in-vitro | 피질골 골밀도(Bone Mineral Density, BMD)(비해면골)가 insertion torque/1차 안정성 결정 (r=0.713) |
+| [[orthodontics/marquezan-2012-bmd-primary-stability-miniscrews]] | in-vitro | 피질골 골밀도(Bone Mineral Density, BMD)(비해면골)가 insertion torque(r=0.518)·인발강도(r=0.713)와 상관 (소 골편) |
 
 **임상 ladder (부위 결정)**:
 1. **Maxillary anterior region** — Midpalatal (1.3%) 우선 — 부착치은 + 무신경혈관 영역.
@@ -148,7 +148,7 @@ The clinical decision ladder is: imaging to avoid root contact → midpalatal fi
 - [[orthodontics/katyal-2024-success-rate-factors-affecting-stability]] — 축 2 IZC 특화: pooled 성공률 92%, n>100 시 94% (sr+ma, 2024)
 - [[orthodontics/valeri-2024-impact-patient-attributes-implant-characteristics]] — 축 1 청년층: 성별·나이 비유의, 고하중→실패↓ (sr+ma, 2024)
 - [[orthodontics/marquezan-2014-cortical-thickness-miniscrew-stability-sr-ma]] — 축 2 보조: 피질골 두께 r=0.409, 부위 선택 기준 (sr+ma, 2014)
-- [[orthodontics/marquezan-2012-bmd-primary-stability-miniscrews]] — 축 2 보조: 피질골 BMD→IT r=0.713 (in-vitro, 2012)
+- [[orthodontics/marquezan-2012-bmd-primary-stability-miniscrews]] — 축 2 보조: 피질골 BMD→IT r=0.518, 인발강도 r=0.713 (in-vitro, 2012)
 
 ### 맥락·주변부 참고
 
