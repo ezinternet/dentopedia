@@ -35,6 +35,14 @@ These rules prevent hallucination and keep every claim traceable. They apply to 
 
 **Ingest is not a Rule-#1 violation — it is a different path.** QMD and PubMed MCP are not exceptions carved out of "no web"; they operate on different axes. QMD is *local retrieval* (indexes only this repo). PubMed MCP / `literature-surveillance` is the *ingest entry point*: it may reach external sources, but only to **acquire** papers, which must then pass the full 3-tier pipeline (`papers/` → `sources/` → `wiki/`) before any claim from them is used in an answer. Never let PubMed text bypass the pipeline to answer a live question.
 
+**임상 질문은 답하기 전 원문 대조 (mandatory, 2026-12-25 사용자 지정)**: 따로 요청받지 않아도 한다.
+
+- **대상**: 결론을 좌우하는 논문의 수치·적응증·금기·우열. 관련 논문 전부가 아니다. 위키와 무관한 질문, 임상이 아닌 질문엔 생략.
+- **방법**: `papers/{stem}.pdf|txt` 원문을 읽고 대조한다. `logs/source-fidelity-ledger.tsv`에 있는 논문의 **세줄요약**은 다시 안 해도 되지만, 본문·오버뷰에서 가져온 내용은 장부에 있어도 원문을 확인한다.
+- **초록만 보유한 논문**: 초록에 적힌 것만으로 답한다. 본문에 있을 법한 내용(방법 세부·하위군 결과·수치·한계·저자 해석)은 추정해서 말하지 않는다 — `[추론]`을 붙여도 안 된다. 물음의 답이 초록에 없으면 "초록에는 없음(본문 미보유)"이라고 말한다. `full_text: false`가 아니어도 보유 파일이 초록뿐이면 같다.
+- **표시**: 답에 원문 확인한 논문 / 요약만 본 논문(원문 없음) / 초록만 보유한 논문을 구분해 적는다.
+- **불일치**: 답에는 원문을 따르고, 어느 페이지가 틀렸는지 알린 뒤 고칠지 묻는다.
+
 ---
 
 ## Output rules (every response)
