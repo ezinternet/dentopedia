@@ -15,19 +15,19 @@ Wiki coverage of occlusal veneers lacked a dedicated in-vitro mechanical perform
 
 ## Three-line Summary
 
-Systematic review (6 in-vitro studies) finding comparable fracture resistance between CAD/CAM composite resin and lithium disilicate occlusal veneers, with two studies showing higher fatigue resistance for composite resin.
+PRISMA systematic review (INPLASY 2021.10.0036; 9 databases, 400 studies identified, 6 in vitro studies included — 3 fracture, 3 fatigue) comparing CAD/CAM composite resin versus CAD/CAM lithium disilicate ceramic occlusal veneers for severely worn posterior teeth.
 
-(incomplete)
+Both material classes exceeded maximum non-parafunctional bite force (424–630 N) in fracture testing (composite 1,018–3,584 N; LDS comparable), with no significant difference after thermomechanical cycling at 0.5 mm; 2 of 3 fatigue studies found composite resin had significantly higher survival than lithium disilicate.
 
-(incomplete)
+All 6 studies carried high or medium risk of bias, meta-analysis was not possible, and evidence does not differentiate between specific CAD/CAM composite brands — the review concludes 0.5–1.5 mm is optimal for both (the composite <1 mm / lithium disilicate 0.7–1.5 mm figures are quoted from an earlier review).
 
 ## 세줄요약
 
-체계적 문헌고찰 (in vitro 연구 6편): CAD/CAM 교합면 비니어에서 레진 복합체와 리튬 디실리케이트 세라믹의 파절저항성(Fracture Resistance)은 동등하며, 피로저항성(Fatigue Resistance)은 2편의 연구에서 레진이 더 우수한 결과를 보임.
+PRISMA 체계적 문헌고찰 (INPLASY 2021.10.0036; 9개 DB·400편 식별·6편 인비트로 포함 — 파절 3, 피로 3): 중증 마모 구치 대상 CAD/CAM 레진 복합재 vs LDS 세라믹 교합면 비니어의 기계적 성능 비교.
 
-(incomplete)
+비교합면 최대 교합력(424–630 N) 대비 파절 하중: 레진 1,018–3,584 N·LDS 동등; 열기계 하중 후 0.5 mm 두께에서 양 재료 유의차 없음; 피로저항성(Fatigue Resistance)은 3편 중 2편에서 레진이 LDS보다 유의하게 높음.
 
-(incomplete)
+6편 전체 고·중등 비뚤림 위험으로 메타분석 불가; 본 리뷰 결론의 적정 두께는 두 재료 모두 0.5–1.5 mm(레진 <1 mm·LDS 0.7–1.5 mm는 이전 리뷰 인용); 특정 CAD/CAM 레진 브랜드 간 구별 불가.
 
 ## 1. Document Information
 
@@ -95,7 +95,7 @@ Systematic review (6 in-vitro studies) finding comparable fracture resistance be
 
 ### Clinical Thresholds
 
-- Minimum recommended thickness: composite resin < 1 mm; lithium disilicate 0.7–1.5 mm
+- Review conclusion: optimal thickness 0.5–1.5 mm for both (composite <1 mm / LDS 0.7–1.5 mm quoted from an earlier review)
 - Maximum bite force (non-parafunctional): 424–630 N
 
 ### Risk of Bias
