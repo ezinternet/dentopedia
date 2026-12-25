@@ -90,7 +90,7 @@ On the topical-versus-injected axis the durable finding is reliability, not pain
 
 | Paper | Design | n | Comparison | Key Finding | Confidence |
 |---|---|---|---|---|---|
-| Khongkhunthian 2018 | In-vivo clinical | 100 (성인) | RNG 5%/20% LH·PH vs 위약 vs 상용겔 | 표면마취 > 위약; 20% > 5%; RNG > 상용겔 | in-vivo |
+| Khongkhunthian 2018 | In-vivo clinical | 100 (성인) | RNG 5%/20% LH·PH vs 위약 vs 상용겔 | 표면마취 > 위약; 20% > 5%; 20% RNG > 상용겔(5%는 VAS 유의차 없음) | in-vivo |
 | Wambier 2017 | SR+MA | 6 RCT | intrapocket 표면겔 vs 주사 (SRP) | 주사 통증강도↓(P=.03)·rescue↓(P<.0001); 통증위험·선호 동등 | sr+ma |
 | Subramanian 2023 | RCT | 40 (소아) | benzocaine 20% vs lignocaine 2% (IANB 전) | benzocaine 우위 (1.2 vs 2.1, P<0.05) | rct |
 | Karkoutly 2024 | RCT (triple-blind) | 45 (소아) | 8% lidocaine vs 20% benzocaine vs 5% EMLA (IANB 전) | 차이 없음 (FLACC/FACES/맥박 NS) | rct |
