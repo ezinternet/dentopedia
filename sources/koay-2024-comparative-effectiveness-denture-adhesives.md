@@ -11,23 +11,23 @@ source_collection: external
 
 ## Why Ingested
 
-기존 [[wiki/complete-denture/shu-2021-systematic-review-meta-analysis-denture-adhesives]]는 의치접착제가 유지력·저작력을 향상시킨다는 것을 보여주었지만, 크림·파우더·스트립·쿠션 등 접착제 유형 간 직접 비교 근거가 없었다. 본 NMA(Koay 2024)는 네트워크 메타분석으로 유형별 효능 순위를 제공해 임상 선택에 직접 활용 가능한 근거를 추가함.
+기존 [[wiki/complete-denture/shu-2021-systematic-review-meta-analysis-denture-adhesives]]는 의치접착제가 유지력·저작력을 향상시킨다는 것을 보여주었지만, 접착제 유형 간 비교 근거가 없었다. 본 NMA(Koay 2024)는 네트워크 메타분석으로 유형별 효능 순위를 제공해 임상 선택에 직접 활용 가능한 근거를 추가함.
 
 ## Three-line Summary
 
-Network meta-analysis of 17 RCTs comparing denture adhesive types (cream, powder, strip, cushion) for complete dentures — cream and powder adhesives most effective for mandibular retention (Kapur's index) and bite force (moderate certainty evidence).
+Network meta-analysis comparing denture adhesive types (17 RCTs, inception–July 2023, PROSPERO CRD42023451045) across bite force, Kapur's index retention, and OHRQoL in complete denture wearers.
 
-(incomplete)
+Cream adhesives significantly improved incisal bite force (RR=7.63) and both maxillary and mandibular Kapur's retention; powder adhesives significantly improved premolar/molar bite force (RR=36.00) and mandibular retention (Kapur's RR=1.54); the abstract reports no other statistically significant outcomes; cream also improved premolar/molar bite force (RR=33.66); certainty was moderate (GRADE).
 
-(incomplete)
+The authors conclude that cream and powder adhesives improve mandibular retention and premolar/molar bite force in complete denture wearers.
 
 ## 세줄요약
 
-17개 RCT 네트워크 메타분석: 크림·파우더 의치접착제가 하악 완전의치 유지력(Kapur 지수)과 구치부 교합력 향상에 가장 효과적임 (중등도 근거).
+의치접착제 유형을 비교한 네트워크 메타분석(17개 RCT, 2023년 7월까지, PROSPERO CRD42023451045) — 교합력·Kapur 유지지수·OHRQoL을 평가하였다.
 
-(incomplete)
+크림 접착제는 절치부 교합력(RR=7.63)과 상·하악 Kapur 유지력을 유의하게 개선하였고, 파우더 접착제는 구치부 교합력(RR=36.00)과 하악 Kapur 유지력(RR=1.54)을 유의하게 개선하였다; 크림은 구치부 교합력(RR=33.66)도 개선; 초록은 그 밖의 유의한 결과를 보고하지 않음(근거 확실성 중등도).
 
-(incomplete)
+저자 결론: 크림·파우더 접착제는 총의치의 하악 유지력과 구치부 교합력을 개선한다.
 
 ## 1. Document Information
 
@@ -45,8 +45,8 @@ Network meta-analysis of 17 RCTs comparing denture adhesive types (cream, powder
 
 ## 2. Key Contributions
 
-- First network meta-analysis (NMA) comparing types of denture adhesives directly against each other using SUCRA rankings
-- Provides head-to-head comparative efficacy of cream, powder, strip, and cushion adhesives
+- Network meta-analysis (NMA) comparing types of denture adhesives using SUCRA rankings
+- Provides comparative efficacy of cream and powder adhesives
 - Uses GRADE approach to assess certainty of evidence across outcomes
 - Identifies cream adhesives as most effective for bite force (both incisal and premolar/molar regions)
 - Identifies powder adhesives as most effective for mandibular retention (Kapur's index)
@@ -58,7 +58,7 @@ Network meta-analysis of 17 RCTs comparing denture adhesive types (cream, powder
 
 **PICO Framework**:
 - Population: Complete denture wearers
-- Intervention: Denture adhesives (cream, powder, strip, cushion)
+- Intervention: Denture adhesives (types compared by NMA; results reported for cream and powder)
 - Comparator: Placebo, no adhesive, or other adhesive types
 - Outcomes: Bite force, denture retention (Kapur's index, dislodgments), masticatory performance, OHRQoL
 
@@ -82,8 +82,6 @@ Network meta-analysis of 17 RCTs comparing denture adhesive types (cream, powder
 **Adhesive Types Compared**:
 1. Cream adhesives (e.g., Fixodent, Protefix, Corega)
 2. Powder adhesives
-3. Strip adhesives
-4. Cushion adhesives
 
 ## 4. Key Results and Benchmarks
 
@@ -108,8 +106,7 @@ Network meta-analysis of 17 RCTs comparing denture adhesive types (cream, powder
 - Mandibular retention (Kapur's): Powder > Cream
 
 **Key Negative Finding**:
-- Strip and cushion adhesives did not achieve statistical significance for any primary outcome
-- No adhesive type was significant for masticatory performance or OHRQoL outcomes
+- The abstract states that no adhesive was statistically significant for the remaining outcomes
 
 **Certainty of Evidence**: Moderate (GRADE) for the significant findings (cream and powder improving mandibular retention and premolar/molar bite force)
 
@@ -120,7 +117,6 @@ Network meta-analysis of 17 RCTs comparing denture adhesive types (cream, powder
 - Limited long-term data (most studies are short-term crossover trials)
 - Most studies do not adequately report on adverse effects
 - Lack of head-to-head RCTs comparing cream vs powder directly
-- Under-representation of strip and cushion adhesive studies
 - Future research needed: long-term RCTs, standardized outcome measurement, patient-centered outcomes (OHRQoL)
 
 ## 6. Related Work
