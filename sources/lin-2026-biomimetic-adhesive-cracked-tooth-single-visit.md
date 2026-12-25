@@ -19,19 +19,19 @@ Our cracked-tooth restorative-design evidence is dominated by comparative trials
 
 ## Three-line Summary
 
-Single case report (n=1): a cracked endodontically treated maxillary first molar restored in one visit with a morphology-driven, minimally invasive lithium-disilicate occlusal veneer (butt-joint proximal margins + hollow-chamfer axial walls) over an SFRC access build-up;
+Single case report (n=1, 36-year-old male): a cracked maxillary first molar (#16) with reversible pulpitis and crack extending into the pulp chamber, treated in one visit due to patient relocation — microscopic RCT followed immediately by morphology-driven preparation technique (MDPT) and bonded lithium-disilicate (IPS e.max Press) occlusal veneer.
 
-complete pain resolution and intact restoration at 15-month follow-up.
+MDPT delivered minimally invasive cuspal-coverage (occlusal 1.0–1.5 mm, butt-joint proximal margins 1.2–1.3 mm, hollow-chamfer axial walls) with SFRC access build-up; complete pain resolution; restoration intact with healthy periapical and periodontal status at 15-month follow-up.
 
-(incomplete)
+Illustrates a viable single-visit conservative workflow for cracked RCT-indicated teeth using anatomy-guided preparation; does not establish superiority over full-coverage crown — single uncontrolled case with short follow-up.
 
 ## 세줄요약
 
-단일 증례 보고 (n=1): 균열이 있는 근관치료 상악 제1대구치를 단일 내원에 형태기반 최소침습 삭제(MDPT) — 근심·원심 butt-joint 변연 + 협·구개측 hollow-chamfer — 로 만든 리튬 디실리케이트 교합 비니어로 수복(단섬유강화복합레진 SFRC로 와동 충전 후 접착).
+단일 증례 보고 (n=1, 36세 남성): 균열이 있고 가역성 치수염이 있는 상악 제1대구치(#16), 균열이 치수강까지 진행 — 환자 이주로 인해 단일 내원에 현미경 근관치료 + MDPT + 리튬 디실리케이트(IPS e.max Press) 교합 비니어 즉시 수복.
 
-15개월 추적에서 통증 완전 소실·수복물 온전.
+MDPT(교합면 1.0–1.5 mm, 근·원심 butt-joint 1.2–1.3 mm, hollow-chamfer 축벽) + SFRC 와동 충전; 통증 완전 소실; 15개월 추적에서 수복물 온전·치주·치근단 건강.
 
-(incomplete)
+균열 치아의 단일 내원 최소침습 수복 워크플로를 실증하나, 단일 비대조 증례·단기 추적으로 전관 크라운 대비 우월성 입증 불가.
 
 ## 1. Document Information
 
