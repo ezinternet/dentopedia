@@ -2165,7 +2165,7 @@ tags: []
 - [[drug/mronj/jung-2022-denosumab-mronj-osteoporosis-5year]] — 후향적코호트(n=98, 골다공증+발치): MRONJ 4.1%; denosumab 단독 vs BP+Dmab 유의차 없음; 류마티스관절염 유일한 유의 위험인자(OR 35.4); 발치 없이도 치주염에서 MRONJ 발생
 - [[drug/mronj/ruggiero-2022-aaoms-mronj-position-paper-update]] — AAOMS 2022 컨센서스: MRONJ 정의·병기 2014 동일; romosozumab 추가; drug holiday 권고 없이 논쟁 중; CTX 더 이상 권장 안 함; denosumab 중단 timing 가이드
 - [[drug/mronj/yokoo-2025-denosumab-mronj-breast-cancer-bone]] — 후향적코호트(n=324, 유방암 골전이): MRONJ 31.2%; ROC 누적 32회 임계치(AUC 0.83); 발치력 OR 4.40; 매 추가 투여당 MRONJ 오즈 4.7% 증가
-- [[drug/mronj/kim-2025-medication-related-osteonecrosis-jaw-evidence]] — 한국 5개 학회 공동 2025 MRONJ 포지션 스테이트먼트: 약제별 예방적 drug holiday (oral BP 2개월·IV zoledronate 6-12개월·Dmab 수술 3-4개월 전), 전 병기 적극 수술, CTX 비권장, teriparatide 근거 최강 (JKAOMS 2025)
+- [[drug/mronj/kim-2025-medication-related-osteonecrosis-jaw-evidence]] — 한국 5개 학회 공동 2025 MRONJ 포지션 스테이트먼트: 약제별 예방적 drug holiday (alendronate·risedronate·ibandronate 2개월 고려·IV zoledronate 6-12개월·Dmab 마지막 주사 3-4개월 후 시술), 재개 6-8주 보류, 치료 중 Dmab 연기 ≤3개월, 전 병기 수술 고려, CTX 비권장 (JKAOMS 2025)
 - [[drug/mronj/cho-2026-clinical-characteristics-osteonecrosis-jaw-related]] — 5년 후향 코호트(n=178 DRONJ, KNUDH 2019-2024): Xgeva 치료 성공 53.8% vs Prolia 85.0%(p=0.027); 고용량 Dmab만 독립 예측인자(OR 5.13); BP→Prolia 전환은 발생 앞당기되 예후 불변 (JKAOMS 2026)
 - [[drug/mronj/li-2024-antiresorptive-implants-mronj-sr]] — SR(8편, 445 임플란트): 항흡수제 시작 후 임플란트 실패율 23%; 실패의 83%가 MRONJ; 평균 잠복기 34개월; 하악 구치부 65%
 - [[drug/anticoagulants/catella-lawson-2001-cyclooxygenase-inhibitors-aspirin-nejm]] — 약동학 교차시험 (건강 지원자): 이부프로펜을 아스피린 앞에 복용 시 혈소판 COX-1 아세틸화 차단; 아스피린 先복용은 이부프로펜 하루 1회일 때만 보호(하루 3회는 차단), 로페콕시브·디클로페낙·아세트아미노펜은 무간섭 (NEJM 2001)
@@ -2926,7 +2926,7 @@ tags: []
 - [[caries/veses-2020-dental-black-plaque-metagenomic-white-plaque]] — Veses 2020 · cross-sectional · 성인 BS 18 vs 백색치태 9명 16S: 풍부도↓, Actinobacteria 3.46배이나 상위 5속에 Actinomyces 없음; 헴 합성 경로↑는 예측치 (DOI 10.1038/s41598-020-72460-2)
 - [[caries/bardellini-2020-streptococcus-salivarius-m18-black-stains-rct]] — Bardellini 2020 · rct · 소아 RCT 58명: M18 3개월 복용 시 재발 6/28 vs 13/26(p=0.02), 6개월 9/28 vs 14/26(p=0.1); 위약 없음 (DOI 10.3290/j.ohpd.a43359)
 - [[caries/carelli-2024-enzyme-fluoride-toothpaste-black-stain-pilot]] — Carelli 2024 · rct · 예비 RCT 16명: 효소 치약 vs 아민불소 치약 차이 없음(착색 지수 감소 86%); A. naeslundii는 착색 치태에서 더 드묾 (DOI 10.1055/s-0043-1761193)
-- [[caries/zerman-2024-black-stains-children-classification-flowchart]] — Zerman 2024 · narrative-review · 소아 BS 치료 기준 분류·관리 흐름도 제안; 분류 내용은 초록에 없음(전문 필요), 검증 자료 없음 (DOI 10.23804/ejpd.2024.2310)
+- [[caries/zerman-2024-black-stains-children-classification-flowchart]] — Zerman 2024 · narrative-review · 소아 BS 치료 분류 A(협측)·B(설·협측)·C(우식 동반)·D(재발) + 재발 8단계 절차(15일 뒤 재검); 전문가 제안, 검증 없음 (DOI 10.23804/ejpd.2024.2310)
 - [[caries/kumar-2025-chromogenic-bacterial-staining-scoping-review]] — Kumar 2025 · sr · 스코핑 리뷰 21편: 유병률 3.1–18.5%(표에는 1.5%도 있음), Shourie·Koch·Gasparetto 분류 정리; 2020 RCT 누락 (DOI 10.1186/s12903-025-05441-4)
 - [[caries/schwendicke-2021-cavitated-dentine-carious-lesions-treatment-nma]] — Schwendicke 2021 · sr+ma · 우식조직 절삭전략 코크란 NMA, 깊은우식서 완전절삭(CR) 실패최다·SE/SW/HT 우수, 유치 HT 우월 (DOI 10.1002/14651858.CD013039.pub2)
 - [[caries/rashed-2022-sealant-vs-fluoride-varnish-caries-prevention-sr-ma]] — Rashed 2022 · sr+ma · 레진 치면열구전색 vs 불소바니시, 제1대구치 우식예방 2년 시점 유의차 없음(RR 0.65); 더 싼 불소바니시 권장 (DOI 10.1155/2022/8635254)
