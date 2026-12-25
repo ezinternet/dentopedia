@@ -33,7 +33,7 @@ Critical limitations are the absence of clinical trials (all evidence is in vitr
 
 Non-thermal atmospheric pressure plasma (NTPP) generates reactive oxygen and nitrogen species (ROS/RNS) at near-room temperature, enabling microbial deactivation without thermal tissue damage. This integrative review screened 279 records and included 17 studies evaluating NTPP in root canal disinfection. The body of evidence is predominantly in vitro and ex vivo.
 
-The two main device categories are **dielectric barrier discharge (DBD)** — generating large-area, diffuse plasma — and **plasma jets** (including OAUGDP/kINPen types) that produce a focused, flowing plasma plume suitable for canal geometry. Helium and argon are the most common working gases.
+The two main device categories are **dielectric barrier discharge (DBD)** — generating large-area, diffuse plasma — and **plasma jets** that produce a focused, flowing plasma plume suitable for canal geometry. Helium and argon are the most common working gases.
 
 **Exposure modes**:
 - *Direct*: plasma plume applied to root canal or dentinal surface (15/17 studies).
@@ -44,21 +44,20 @@ The two main device categories are **dielectric barrier discharge (DBD)** — ge
 **Antimicrobial efficacy against endodontic pathogens**
 - E. faecalis (responsible for ~80% of persistent endodontic infections) was the primary target; significant log reductions reported across all direct-plasma studies.
 - C. albicans also susceptible; antifungal effect comparable to antibacterial response.
-- Biofilm E. faecalis is more resistant than planktonic form; older/thicker biofilms require longer exposure.
+- Biofilm E. faecalis is more resistant than planktonic form.
 
 **Exposure time threshold**
 - Maximum antimicrobial effect achieved at ≥8 minutes of direct exposure.
 - Below this threshold, dose-response is progressive — shorter times yield partial reduction.
 
 **Combination protocols (NTPP + irrigant)**
-- NTPP combined with NaOCl or CHX is superior to either agent alone.
-- The combination allows reduced plasma exposure time — clinically attractive because it shortens procedure length.
-- ROS/RNS from plasma potentiate chemical irrigant penetration or directly complement their mechanisms.
+- NTPP combined with NaOCl or CHX is generally more effective than either agent alone.
+- The combination may reduce the plasma exposure time needed.
 
 **Mechanism: ROS and RNS**
 - Key ROS: H₂O₂, hydroxyl radical (·OH), ozone (O₃), singlet oxygen (¹O₂).
 - Key RNS: nitric oxide (NO), nitrogen dioxide (NO₂), peroxynitrite (ONOO⁻).
-- These species damage microbial membranes, nucleic acids, and proteins without inducing antimicrobial resistance — a critical advantage over antibiotics.
+- These species damage microbial membranes, nucleic acids, and proteins. The review makes no statement about induction of antimicrobial resistance.
 
 **Plasma-activated liquid (PAL)**
 - Only 2 included studies; promising (allows indirect delivery without direct plasma contact with tissue), but insufficient data for protocol recommendations.
@@ -78,12 +77,11 @@ The two main device categories are **dielectric barrier discharge (DBD)** — ge
 ## Results
 
 **Safety / cytotoxicity**
-- Short exposure durations generally biocompatible with periodontal and periapical cells.
-- Prolonged exposure (>10–15 min depending on device) may induce cytotoxic effects.
-- Safe exposure window not yet precisely defined for root canal application.
+- The review describes plasma as having low toxicity to eukaryotic cells (citing earlier work).
+- It gives no cytotoxic exposure threshold and no safe exposure window for root canal application.
 
 **Dentinal tubule penetration**
-- Direct plasma limited at canal surface; penetration into tubule depth (where E. faecalis persists) remains inadequately studied.
+- Effects were uneven along the canal; in one study the CHX + NTPP combination worked best at 0–300 µm, with low disinfection at 500–800 µm.
 
 **PAL**
 - Both PAL studies showed antimicrobial activity; delivery via syringe is technically simpler than direct plasma application in a narrow canal.
