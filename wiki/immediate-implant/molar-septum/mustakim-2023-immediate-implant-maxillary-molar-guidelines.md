@@ -27,7 +27,7 @@ Single-center retrospective study (Seoul National University; 106 patients, 148 
 
 Implant survival was 93.10%; the 2 early failures were salvaged with wider-diameter implants ±sinus lifting, and marginal bone stabilized after 1 year of loading (0.01–0.03 mm loss).
 
-This is the first explicit maxillary-molar IIP guideline pairing vertical and lateral bone parameters in a 3×3 decision matrix; limitations include single-center design, mixed implant brands, and a small detailed-analysis cohort.
+The guideline pairs vertical and lateral bone parameters (the 3×3 framing is ours [inference]); limitations include single-center design, mixed implant brands, and a small detailed-analysis cohort.
 
 ## 세줄요약
 
@@ -35,7 +35,7 @@ This is the first explicit maxillary-molar IIP guideline pairing vertical and la
 
 생존율 93.10%; 조기 실패 2건은 광경 임플란트±상악동 거상으로 즉시 재식립하여 기능 유지, 변연골은 1년 부하 후 0.01–0.03 mm 손실로 안정화되었다.
 
-수직(상악동) 및 수평(중격) 골 변수를 결합한 최초의 상악 대구치 즉시 식립 가이드라인이나, 단일기관·혼합 임플란트·소규모 정밀 분석 코호트라는 한계가 있다.
+수직(상악동) 및 수평(중격) 골 변수를 결합한 상악 대구치 즉시 식립 가이드라인 제안이나, 단일기관·혼합 임플란트·소규모 정밀 분석 코호트라는 한계가 있다.
 
 ## Summary
 
@@ -48,7 +48,7 @@ Using tapered SLA implants (6–10 mm preferred length), atraumatic flapless ext
 
 ## Key Contributions
 
-- First explicit maxillary-molar guideline pairing **ABH grade** (vertical/sinus decision) with **septum type** (lateral/graft decision) — a practical 3×3 decision matrix.
+- Maxillary-molar guideline pairing **ABH grade** (vertical/sinus decision) with **septum type** (lateral/graft decision) — a practical 3×3 decision matrix.
 - Quantified 93.10% survival and a fluctuating-then-stable MBL trajectory over T0–T4 (T0 immediate → T4 1 year post-loading).
 - Documented salvage pathways: immediate reinstallation with wide-diameter implant ± transcrestal sinus lifting after early failure.
 - Reinforced technique anchors: atraumatic flapless extraction, septum/buccal-bone preservation, diamond-bur root separation with irrigation, sub-crestal placement, and 6-month healing before re-entry.
