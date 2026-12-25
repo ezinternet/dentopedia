@@ -18,23 +18,23 @@ pdf_path: null
 
 ## Three-line Summary
 
-SR (42 studies, level I–II): intentionally tilted implants show no difference in survival, marginal bone loss, prosthesis survival, or PROMs versus axially placed implants in edentulous jaws.
+Systematic review (5-database search, 811 records → 42 included studies; data extracted only from level I/II studies) comparing intentionally tilted versus axially positioned implants in edentulous patients on implant survival, marginal bone loss, prosthesis survival, and patient-reported outcomes.
 
-(incomplete)
+No significant differences were found between tilted and axial implants across all four outcomes; however, only one level-II study directly compared the two head-to-head, and heterogeneity precluded meta-analysis — the finding of no difference rests predominantly on indirect evidence.
 
-(incomplete)
+All tilted implants were inclined toward the distal aspect (not buccolingual), and [inference] the findings are relevant to All-on-4 and similar full-arch concepts, with a recognized gap for direct head-to-head RCTs.
 
 ## 세줄요약
 
-체계적 문헌고찰 (42편): 무치악 악궁에서 경사 임플란트(tilted implant)는 수직 임플란트(axial implant)와 생존율·변연골 소실·보철 생존·환자보고결과 모두 유의한 차이 없음.
+체계적 문헌고찰 (5개 데이터베이스, 811편 검색→42편 포함; 데이터 추출은 근거 수준 I·II 연구만): 무치악 환자에서 의도적 경사 임플란트 (Tilted Implant) vs 축방향 임플란트 (Axial Implant) 비교.
 
-(incomplete)
+임플란트 생존율·변연골 소실·보철 생존율·환자보고결과 모두 유의한 차이 없음; 그러나 직접 head-to-head 비교는 수준 II 연구 단 1편으로 근거가 대부분 간접; 이질성으로 메타분석 불가.
 
-(incomplete)
+모든 경사 임플란트는 원심 방향 경사(협설 방향 아님) — All-on-4 등 전악 보철 개념과 관련 [추론]; 직접 비교 RCT의 부재가 핵심 한계.
 
 ## 1. Document Information
 - **Journal**: Clinical Oral Implants Research (Suppl 16)
-- **Study type**: Systematic review (level I–II evidence)
+- **Study type**: Systematic review (data extracted from level I–II studies)
 - **Population**: Edentulous jaws (full arch)
 - **Databases**: 5 electronic databases + manual review
 - **Included studies**: 42 articles (2 level I, 20 level II + 15 level IV, 1 gray lit, 4 prior SR+MA)
