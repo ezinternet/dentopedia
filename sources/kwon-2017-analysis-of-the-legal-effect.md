@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Retrospective analysis of 287 Korean civil court precedents (2000–2015) on aesthetic-surgery disputes, identifying four factors that make a doctor–patient settlement agreement legally binding and showing fee-free reoperations are not credited by courts.
+Retrospective analysis of 287 Korean civil court precedents (2000–2015) on aesthetic-surgery disputes, focusing on 68 cases that contained a doctor–patient covenant not to sue (부제소 합의), to determine when such agreements are legally effective.
 
-(incomplete)
+Only 18 of 68 cases (26.5%) were dismissed on the strength of the agreement; the remaining 50 proceeded to judgment; effectiveness showed no significant association with surgery/complication type, geography, timing, or economic magnitude, and the content of the agreement was what mattered; fee-free reoperations were not considered in setting compensation.
 
-(incomplete)
+A signed settlement agreement does not by itself bar a later claim in Korean law; its enforceability depends on four specific content requirements, and offering free re-treatment as goodwill should not be expected to reduce compensation.
 
 ## 세줄요약
 
-한국 성형수술 민사 판례 287건(2000–2015) 후향 분석 — 의사·환자 합의서가 법적으로 유효해지는 4대 요건을 도출하고, 무상 재수술은 법원이 배상액 산정에서 인정하지 않음을 확인.
+한국 성형수술 민사 판례 287건(2000–2015) 후향 분석 — 부제소 합의(covenant not to sue)가 포함된 68건을 대상으로 합의서의 법적 유효성 결정 요인 분석.
 
-(incomplete)
+68건 중 18건(26.5%)만 합의서로 소 각하; 나머지 50건은 본안 판결 진행; 유효성은 수술·합병증 유형·지역·시기·배상 규모와 유의한 연관 없음 — 합의서 내용이 관건; 무상 재수술은 배상금 산정에 미반영.
 
-(incomplete)
+한국 민법상 서명된 합의서가 후속 소송을 자동 차단하지 않음 — 4가지 내용 요건 충족이 핵심이며, 무료 재치료는 법적 손해 배상 경감으로 인정되지 않는다.
 
 ## 1. Document Information
 - Arch Plast Surg 2017;44(4):283–292. Original Article.
