@@ -19,14 +19,14 @@ relations:
 ## Three-line Summary
 In vitro study (48 single-rooted teeth, 4 groups) using SEM with EDS to determine whether gel-form irrigants — 5.5% NaOCl gel, 2% CHX gel, and 24% EDTA gel — leave detectable residues on dentinal canal walls after instrumentation and a standardized final rinse (6 mL saline + 1 min passive ultrasonic activation).
 
-All three gel formulations left distinct morphological and elemental residue signatures on dentinal walls despite the final ultrasonic rinse, demonstrating that gel-carrier vehicles persist on canal walls in a way that solution-form irrigants are less prone to.
+All three gel formulations left distinct morphological and elemental residue signatures on dentinal walls despite the final ultrasonic rinse; solution-form irrigants were not compared.
 
 The clinical implication is that persistent gel residues may interfere with sealer adhesion and obturation quality, raising concern about the routine use of paste/gel irrigant carriers in the canal — final irrigation protocols must account for gel vehicle removal.
 
 ## 세줄요약
 단근치 48개 4군에서 SEM/EDS로 젤 형태 세정제(5.5% NaOCl gel·2% CHX gel·24% EDTA gel)의 근관벽 잔류물 여부를 평가한 in vitro 연구(최종 세척: 생리식염수 6mL + 1분 수동초음파활성화).
 
-3가지 젤 세정제 모두 최종 초음파 세척 후에도 상아질 벽에 고유한 형태학적·원소분석 잔류물 흔적을 남김 — 용액 형태보다 젤 운반체가 훨씬 쉽게 잔류.
+3가지 젤 세정제 모두 최종 초음파 세척 후에도 상아질 벽에 고유한 형태학적·원소분석 잔류물 흔적을 남김 — 용액 형태 세정제와는 비교하지 않음.
 
 젤 잔류물이 실러 접착 및 충전 품질을 저해할 수 있어, 근관 내 페이스트·젤 형태 세정제 사용 시 최종 세정 프로토콜이 젤 운반체 제거를 반드시 고려해야 함.
 
