@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Korean narrative review (PubMed 1998–2009, 7 studies, n>436 implants) summarizing repair techniques for maxillary sinus membrane perforations by size, with implant success rates ranging 69.6–98.9%.
+Korean narrative review (PubMed 1990–2010, 7 selected clinical studies, >436 implants) summarizing Schneiderian membrane perforation repair techniques in lateral-window sinus lift, stratified by perforation size into four clinical tiers.
 
-(incomplete)
+Perforation incidence ranges 10–60%; in one cited series implant success was 97.1% with perforations <5 mm, 91.9% at 5–10 mm; large perforations (>10 mm) requiring lamellar bone or buccal fat pad graft yield only 74.1%; prevention (piezo, CT planning, rounded window corners) is the primary strategy.
 
-(incomplete)
+Perforation size drives both technique selection and expected implant success — the Fugazzotto–Vlassis Class I–V classification provides a practical repair ladder from most manageable to most complex.
 
 ## 세줄요약
 
-한국 종설(PubMed 1998~2009, 7편, 임플란트 436개 이상): 상악동막 천공 크기별 처치법(교원질막, 층판골, 협부지방대, 봉합술)과 임플란트 성공률(69.6~98.9%) 정리.
+한국 서술 리뷰 (PubMed 1990–2010, 7편 임상 연구, 임플란트 436개 이상): 측방창 상악동거상술 중 슈나이더막 (Schneiderian Membrane) 천공 처치를 크기별 4단계로 체계화.
 
-(incomplete)
+천공 발생률 10–60%; 인용된 한 연구에서 천공 <5 mm의 임플란트 성공률 97.1%, 5–10 mm 91.9%; 대형 (>10 mm) 층판골·협부지방대 필요, 성공률 74.1%; 피에조서저리·CT 계획·둥근 창 모서리로 예방 강조.
 
-(incomplete)
+천공 크기가 술식 선택과 예상 성공률을 결정 — Fugazzotto-Vlassis 1–5등급 분류가 실용적 처치 사다리 제공; 대형 천공은 수술 중단·4개월 후 재진입 고려.
 
 ## 1. Document Information
 
@@ -65,7 +65,7 @@ Korean narrative review (PubMed 1998–2009, 7 studies, n>436 implants) summariz
 | Perforation size | Primary repair technique | Implant success range |
 |---|---|---|
 | Very small (< about 2 mm) | No repair needed; membrane folds during elevation | Normal |
-| Small (< 5 mm) | Resorbable collagen membrane (Bio-Gide, Bio-Mend) ± suture (6-0 Vicryl) | 94.4%–98.9% |
+| Small (< 5 mm) | Resorbable collagen membrane (Bio-Gide, Bio-Mend) ± suture (6-0 Vicryl) | 97.1% (Hernández-Alfaro); 98.9% in Becker (< 5 and > 5 mm combined) |
 | Medium (5–10 mm) | Collagen membrane + lamellar bone (from osteotomy) | 91.9% |
 | Large (> 10 mm) | Lamellar bone ± buccal fat pad; block bone graft | 74.1% |
 | Very large (> 15 mm) | Slow-resorbing collagen membrane (Bio-Mend, 1–2 sheets, pin-fixed) ± PRP; microsurgical suture (8-0) ± fibrin glue; collagen membrane pouch technique | ~100% (small case series) |
