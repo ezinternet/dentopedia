@@ -69,7 +69,7 @@ A single-center prospective observational study (Egypt, 2020–2023) testing whe
 
 ## Related Papers
 
-- [[implants/vitamin-d/miron-2025-vitamin-d-deficiency-early-implant-failure]] — reinforces; this prospective cohort supplies patient-level dose-response data for the VDD→EDIF association the review synthesizes.
+- [[implants/vitamin-d/miron-2025-vitamin-d-deficiency-early-implant-failure]] — reinforces; this prospective cohort supplies patient-level data (deficient group only, no dose-response) for the VDD→EDIF association the review synthesizes.
 - [[implants/vitamin-d/buzatu-2024-vitamin-d-osseointegration-human-studies-sr]] — reinforces; consistent with the SR's human-study conclusion linking low serum vitamin D to impaired osseointegration.
 - [[implants/vitamin-d/werny-2022-vitamin-d-osseointegration-dental-implants-sr]] — related SR on vitamin D and osseointegration; this paper is an individual primary study within that evidence base.
 - [[implants/vitamin-d/tallon-2024-vitamin-d-osseointegration-umbrella-review]] — related umbrella review aggregating the SR-level evidence this study feeds into.
