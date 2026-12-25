@@ -123,7 +123,7 @@ Papers that cite this overview but were not yet covered above.
 
 ## Related Papers
 - [[implants/short-narrow/zhang-2024-narrow-regular-diameter-anterior-maxilla]] — esthetic anterior maxilla; NDI ≈ RDI+graft, fewer soft-tissue dehiscences.
-- [[implants/short-narrow/pachiou-2025-narrow-diameter-implants-fixed-posterior]] — largest posterior fixed-restoration dataset; survival ~97%, technical complications dominate.
+- [[implants/short-narrow/pachiou-2025-narrow-diameter-implants-fixed-posterior]] — posterior fixed-restoration dataset; survival ~97%, technical complications dominate.
 - [[implants/short-narrow/pachiou-2026-narrow-diameter-implants-immediate-loading-sr-ma]] — companion SR+MA from the same group; adds the loading-timing axis (immediate vs early/delayed), no failure penalty, but a very-low-certainty long-term biological-complication signal.
 - [[implants/short-narrow/park-2023-narrow-regular-diameter-mandibular-overdentures]] — mandibular overdentures; equal survival, superior PROMs.
 - [[implants/short-narrow/cao-2023-titanium-zirconium-narrow-diameter-single-crown]] — Ti-Zr single crowns; equal to cpTi, the enabling alloy.
