@@ -100,7 +100,7 @@ Baseline (Table 1) was comparable: age 44.7 ± 8.3 vs 45.1 ± 7.9 y (p = 0.82), 
 ## Related Papers
 
 - [[occlusion/gozen-2025-occlusal-force-distribution-digital-analysis-implant-in-vivo]] — same clinical object (single posterior implant restoration), measured on the occlusal-force/digital-analysis axis; this paper adds the comminution outcome and a longitudinal trajectory.
-- [[occlusion/mao-2024-occlusal-changes-implant-supported-single-crowns]] — SR+MA showing progressive relative infraocclusion of implant single crowns over the first 12 months; complementary read on why the functional trajectory here keeps rising and why occlusal re-checks matter.
+- [[occlusion/mao-2024-occlusal-changes-implant-supported-single-crowns]] — SR+MA showing relative occlusal force on implant single crowns rising over the first 12 months; complementary read alongside the rising functional trajectory here, and on why occlusal re-checks matter.
 - [[occlusion/greenstein-2018-need-replace-missing-second-molar]] — the *whether to replace* decision for a missing posterior tooth; this paper supplies quantitative masticatory-efficiency data for one of the replacement options.
 - [[removable-partial-denture/liang-2015-effects-removable-dental-prostheses-masticatory]] — quantifies masticatory-performance deficit by prosthesis class (28–39% in shortened dental arches, ~50% RPD compensation); useful anchor for judging what a 5.6–7.4 MP%-point difference means.
 - [[removable-partial-denture/koyama-2026-effects-occlusal-contact-loss-preferred]] — randomized crossover showing that losing molar occlusal contact measurably degrades masticatory efficiency; the functional-premise side of this paper's argument.
