@@ -22,7 +22,7 @@ In-vitro micro-shear bond strength study (Int J Periodontics Restorative Dent 20
 
 TheraCem showed significantly higher bond strength on all three substrates: enamel 6.46 vs 3.04 MPa (p=0.002), dentin 10.67 vs 6.46 MPa (p=0.014), and zirconia 39.76 vs 27.04 MPa (p<0.001).
 
-The 10-MDP functional monomer accounts for the durable adhesion to both tooth substrates and zirconia, supporting TheraCem as a preferred choice when cementing MDP-responsive restorations.
+The authors consider TheraCem a promising cement; this is thermocycled in-vitro data without a non-aged baseline, and the role of 10-MDP alone was not isolated [inference].
 
 ## 세줄요약
 
@@ -30,7 +30,7 @@ In-vitro micro-shear 결합강도 연구(Int J Periodontics Restorative Dent 202
 
 TheraCem이 세 기질 모두에서 유의하게 높은 결합강도: 법랑질 6.46 vs 3.04 MPa(p=0.002), 상아질 10.67 vs 6.46 MPa(p=0.014), 지르코니아 39.76 vs 27.04 MPa(p<0.001).
 
-10-MDP(Methacryloyloxydecyl Dihydrogen Phosphate) 기능 모노머가 치아기질 및 지르코니아 내구성 접착의 핵심이며, MDP 반응형 수복물 합착 시 TheraCem 우선 고려 근거.
+저자들은 TheraCem을 유망한 시멘트로 평가; 노화 전 기준값이 없는 열순환 시험관 자료이며 10-MDP(Methacryloyloxydecyl Dihydrogen Phosphate) 단독 효과는 분리되지 않음 [추론].
 
 ## Summary
 This laboratory study measured micro-shear bond strength of a novel 10-MDP, calcium-fluoride–releasing self-adhesive resin cement (TheraCem) versus a non-MDP self-adhesive cement (RelyX Unicem) to enamel, dentin, and zirconia after 5,000 thermocycles. TheraCem showed significantly higher bond strength on all substrates: enamel 6.46 vs 3.04 MPa (p=.002), dentin 10.67 vs 6.46 MPa (p=.014), zirconia 39.76 vs 27.04 MPa (p<.001). The 10-MDP functional monomer is credited for the durable zirconia and tooth-substrate bonding.
