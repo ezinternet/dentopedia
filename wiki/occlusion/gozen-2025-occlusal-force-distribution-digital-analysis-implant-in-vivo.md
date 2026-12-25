@@ -77,6 +77,6 @@ Pre→post % change (region differences p<0.001):
 
 ## Related Papers
 
-- [[occlusion/mao-2024-occlusal-changes-implant-supported-single-crowns]] — SR+MA showing occlusal contacts on implant single crowns drift (relative infraocclusion) over the first year; this in-vivo study supplies the force-distribution mechanism behind that drift.
+- [[occlusion/mao-2024-occlusal-changes-implant-supported-single-crowns]] — SR+MA showing relative occlusal force on implant single crowns rises over the first year after loading; this in-vivo study covers only the before/after change at crown delivery, not that time course.
 - [[occlusion/didier-2026-occlusal-contacts-ios-vs-carbon-paper-concordance]] — IOS vs carbon-paper occlusal-contact concordance in natural dentition; companion digital-occlusal-analysis agreement study (digital vs traditional vs digital-vs-digital here).
 - [[occlusion/velasquez-2022-occlusal-analysis-natural-dentition-sr]] — SR of digital occlusal analysis methods in natural dentition.
