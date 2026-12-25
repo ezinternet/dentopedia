@@ -27,7 +27,7 @@ Randomized controlled preclinical study (5 mongrel dogs, 4 sites/dog: GBR / SCTG
 
 SCTG alone produced the greatest peri-implant mucosa height (MM-IS median 1.99 mm) and greatest thickness at/above the shoulder; GBR contributed bone only below the shoulder; GBR+SCTG combination was the least favorable (MM-IS 1.24 mm), attributed to flap tension from stacked grafts; all between-group differences were non-significant (underpowered).
 
-SCTG owns the coronal soft tissue at immediate implants while GBR is apical-only; stacking GBR+SCTG is not additive and may be counterproductive — providing histometric mechanism for clinical SR/MA preferences but limited by small n and significance.
+SCTG tended to add coronal soft tissue while GBR added bone only below the shoulder, and combining them tended to be less favourable — trends only, with a very small sample and no significant differences.
 
 ## 세줄요약
 
@@ -35,7 +35,7 @@ SCTG owns the coronal soft tissue at immediate implants while GBR is apical-only
 
 결합조직이식(Subepithelial Connective Tissue Graft, SCTG) 단독이 임플란트 어깨 높이·두께 최대(MM-IS 중앙값 1.99 mm); 골유도재생(GBR)은 어깨 하방에서만 효과; GBR+SCTG 병용은 최저(MM-IS 1.24 mm, 판막 긴장 탓); 군 간 차이 모두 비유의(소표본 미검증력).
 
-SCTG는 임플란트 어깨 상방 연조직 빌드업을 담당, GBR은 어깨 하방 골에 한정; GBR+SCTG 병용은 상가효과 없고 오히려 불리 — 임상 SR/MA의 SCTG 선호에 대한 조직계측적 기전을 제공하나 소표본·비유의 한계.
+SCTG는 어깨 상방 연조직을, GBR은 어깨 하방 골을 늘리는 경향이었고 병용은 불리한 경향 — 유의차 없는 소표본의 경향일 뿐.
 
 ## Summary
 
@@ -45,10 +45,10 @@ The directional finding is a **division of labor by vertical level**: SCTG build
 
 ## Key Contributions
 
-- **SCTG owns the coronal soft tissue.** Greatest peri-implant mucosa height (MM-IS median 1.99 mm) and greatest thickness at the shoulder (1.14 mm) and 1 mm above it (0.78 mm).
+- **SCTG tended to add coronal soft tissue (not significant).** Greatest peri-implant mucosa height (MM-IS median 1.99 mm) and greatest thickness at the shoulder (1.14 mm) and 1 mm above it (0.78 mm).
 - **GBR is apical-only.** No mineralized tissue at or coronal to the implant shoulder in nearly all specimens; bone augmentation effective only below the shoulder.
-- **Combination GBR+SCTG is not additive — it was worst.** Lowest mucosa height (MM-IS 1.24 mm) and smallest thickness at the shoulder (0.72 mm), attributed to flap tension/compression over the stacked grafts.
-- Provides the **histometric mechanism** behind clinical SR/MA findings that SCTG stabilizes the mucosal margin and adds volume at IIP.
+- **Combination GBR+SCTG tended to be worst (not significant).** Lowest mucosa height (MM-IS 1.24 mm) and smallest thickness at the shoulder (0.72 mm), attributed to flap tension/compression over the stacked grafts.
+- Offers preclinical trend data [inference] compatible with clinical SR/MA findings that SCTG stabilizes the mucosal margin and adds volume at IIP.
 
 ## Methodology
 
@@ -67,7 +67,7 @@ The directional finding is a **division of labor by vertical level**: SCTG build
 
 ## Related Papers
 
-- [[immediate-implant/esthetic-soft-tissue/seyssens-2021-immediate-implant-connective-tissue-graft-sr-ma]] — clinical SR/MA favoring SCTG at IIP; this canine study supplies the histometric mechanism (coronal soft-tissue build) behind that preference.
+- [[immediate-implant/esthetic-soft-tissue/seyssens-2021-immediate-implant-connective-tissue-graft-sr-ma]] — clinical SR/MA favoring SCTG at IIP; this canine study shows a compatible but non-significant trend.
 - [[immediate-implant/esthetic-soft-tissue/de-angelis-2021-soft-tissue-augmentation-immediate-implant-sr-ma]] — clinical SR/MA on soft-tissue augmentation at IIP; extended here with a within-animal GBR vs SCTG vs combination histologic comparison.
 - [[immediate-implant/esthetic-soft-tissue/rondone-2024-tissue-grafts-immediate-implant-sr-ma]] — more recent SR/MA on tissue grafts at IIP; consistent with SCTG benefit shown histometrically here.
 - [[immediate-implant/gap-grafting/liu-2023-collagen-immediate-implant-soft-hard-tissue-sr-ma]] — SR/MA on combined collagen-based soft + hard tissue management at IIP; contrasts with the non-additive GBR+SCTG signal found here.
