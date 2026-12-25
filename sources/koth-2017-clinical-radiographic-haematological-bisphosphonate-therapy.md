@@ -18,19 +18,19 @@ Extends the MRONJ knowledge base from prevention/management ([[wiki/drug/lee-202
 
 ## Three-line Summary
 
-Retrospective study of bisphosphonate-treated patients: alkaline phosphatase and ESR were significantly higher in the BRONJ group, and BRONJ associated with smoking, tooth extraction, anaemia and leukocytosis plus radiographic persisting alveolar socket, osteolysis, bone sclerosis and mandibular canal narrowing.
+Retrospective record review of bisphosphonate-treated patients comparing those who developed BRONJ against those who did not, using clinical, panoramic/periapical, and haematological/biochemical data.
 
-(incomplete)
+Alkaline phosphatase and ESR were significantly elevated in BRONJ; radiographic correlates included persisting alveolar socket, osteolysis, bone sclerosis, and mandibular-canal narrowing — but CTX, PTH, calcium, and phosphorus did not differ between groups.
 
-(incomplete)
+[inference] CTX alone is unlikely to be enough for MRONJ risk stratification; a combined clinical-radiographic-laboratory picture (ALP, ESR, non-healing socket) should guide clinical suspicion in bisphosphonate patients.
 
 ## 세줄요약
 
-비스포스포네이트 복용 환자 후향연구: BRONJ 군에서 ALP·ESR이 유의하게 높았고, BRONJ는 흡연·발치·빈혈·백혈구증가증 및 방사선 소견(잔존 발치와·골용해·골경화·하악관 협착)과 연관됨.
+비스포스포네이트 복용 환자를 BRONJ 발생군과 비발생군으로 나눈 후향적 기록 검토 — 임상·파노라마/치근단방사선·혈액학·생화학 지표를 포괄 비교.
 
-(incomplete)
+ALP·ESR이 BRONJ군에서 유의하게 상승했고, 방사선 소견(잔존 발치와·골용해·골경화·하악관 협착)도 더 흔했으나, CTX·PTH·칼슘·인은 두 군 간 차이 없었다.
 
-(incomplete)
+CTX 단독 검사는 MRONJ 위험 층화에 부족할 것으로 보이며 [추론], ALP·ESR 상승 + 비치유 발치와 + 방사선 소견의 복합적 판단이 비스포스포네이트 환자 관리에 필요하다.
 
 ## 1. Document Information
 
