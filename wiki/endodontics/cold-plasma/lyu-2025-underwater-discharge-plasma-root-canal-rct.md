@@ -47,8 +47,8 @@ The study concludes that UDP demonstrates short-term clinical efficacy and safet
 ## Key Contributions
 
 1. **First human RCT of UDP** as a root canal irrigant — bridges the gap between extensive in vitro evidence and clinical application.
-2. Demonstrates non-inferiority of UDP for short-term pain (VAS) and radiographic healing (PAI) outcomes vs. the gold-standard irrigant (6% NaOCl).
-3. Validates the **impedance-guided safety system** (>5000 Ω cutoff) in clinical use — no thermal injury across 15 treated cases.
+2. Finds no significant difference between UDP and the gold-standard irrigant (6% NaOCl) in short-term pain (VAS) and radiographic healing (PAI); non-inferiority was not tested.
+3. Uses an **impedance-guided safety system** (>5000 Ω cutoff); no thermal damage was reported, but the cutoff itself was not separately tested.
 4. Documents the PLAZEN RCT® workflow: saline fill → K-file insertion (3 mm short of WL) → plasma activation → NiTi rotary shaping → second plasma discharge before obturation.
 5. Highlights UDP's theoretical advantages: enhanced penetration into anatomically complex areas (isthmuses, lateral canals), lower cytotoxicity than high-concentration NaOCl.
 
@@ -85,7 +85,7 @@ At 4 months, numerically lower but statistically non-significant healing rate in
 
 UDP represents the first plasma-based endodontic irrigant tested in humans. Its mechanism — generating ROS at <40°C in aqueous medium — addresses two classic NaOCl limitations: risk of apical extrusion injury and limited penetration into anatomically inaccessible canal areas. The 4-month pilot data support safety and suggest comparable short-term efficacy, but larger RCTs with microbiological endpoints and ≥1-year follow-up are needed before routine clinical recommendation.
 
-The device (PLAZEN RCT®) is commercially available in Korea; institutional COI should be noted as the study was conducted at Hallym University, which is closely affiliated with the device developer (Dentory, Seoul).
+The device (PLAZEN RCT®) is made by Dentory (Seoul). The authors declare no conflicts of interest; funding came from a Korean government program (MOHW/KHIDI) that evaluates domestic medical devices in hospitals.
 
 ## Related Papers
 
