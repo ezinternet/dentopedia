@@ -27,13 +27,13 @@ relations:
 
 In vitro study (25 human third molars, 5 groups) using confocal Raman mapping, ATR-FTIR, EDS elemental analysis, and SEM to quantify native coronal dentin composition and characterize how four clinical endodontic irrigation protocols alter its organic (collagen/amide), inorganic (phosphate/carbonate apatite, Ca/P), and ultrastructural (tubule/smear-layer) makeup — the first Raman-imaging characterization of post-irrigation coronal dentin.
 
-3% NaOCl alone deproteinizes dentin into a collagen-depleted, hypermineralized "ghost mineral" surface (amide II from 20.39 → 1.67, phosphate 8-fold higher); EDTA-containing sequences re-expose collagen and open tubules but disturb the native Ca/P ratio (1.87 → 1.99); NaOCl/HEDP continuous chelation preserves native Ca/P (1.87) but yields the roughest surface.
+3% NaOCl alone deproteinizes dentin into a collagen-depleted, hypermineralized "ghost mineral" surface (amide II from 20.39 → 1.67, phosphate 1205.87 → 8980.99); EDTA-containing sequences re-expose collagen and open tubules but disturb the native Ca/P ratio (1.87 → 1.99); NaOCl/HEDP continuous chelation preserves native Ca/P (1.87) but yields the roughest surface.
 
 Because coronal dentin is the primary adhesive substrate, these irrigant-induced compositional shifts — altered collagen network, mineral content, Ca/P ratio, and smear-layer pattern — have direct implications for the bonding integrity of the final restoration, even though the irrigation protocols themselves are necessary for disinfection.
 
 ## 세줄요약
 
-사람 관상 상아질의 표준 성분(유기 20wt%·무기 70wt%)을 기준값으로 삼고 4가지 임상 세정 프로토콜의 영향을 공초점 라만·FTIR·EDS·SEM으로 규명한 in vitro 연구(25개 제3대구치, 5군) — 관상 상아질 세정 후 라만 이미징 최초 적용.
+사람 관상 상아질에 대해 4가지 임상 세정 프로토콜의 영향을 공초점 라만·FTIR·EDS·SEM으로 규명한 in vitro 연구(25개 제3대구치, 5군) — 관상 상아질 세정 후 라만 이미징 최초 적용.
 
 NaOCl 3%는 유기질을 선택 분해해 아미드 신호 급감(20.39→1.67)·무기질 과대('유령 광물층') 형성; EDTA 계열은 콜라겐 재노출·상아세관 개방하나 Ca/P 비율 교란(1.87→1.99); NaOCl/HEDP 연속 킬레이션은 Ca/P 보존(1.87)이나 표면 조도 최고.
 
