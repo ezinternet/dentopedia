@@ -56,7 +56,7 @@ tags: [complete-denture, overdenture, CAD-CAM, digital-denture, attachment-syste
 
 ## Three-line Summary
 
-Synthesis of 26 wiki pages on complete dentures and implant-supported overdentures: conventional CD mean longevity is 10.1 years (Taylor 2021 SR+MA); milled CAD/CAM dentures exceed conventional on mechanical properties and retention while patient satisfaction is equivalent across all fabrication methods; IOD implant count (1 vs 2 vs 4) is the most impactful prosthetic decision — 1-IOD carries ~2× the prosthetic complication rate of 2-IOD (Koyama 2025 SR+MA, 17 RCTs).
+Synthesis of 26 wiki pages on complete dentures and implant-supported overdentures: conventional CD mean longevity is 10.1 years (Taylor 2021 SR+MA); milled CAD/CAM dentures exceed conventional on mechanical properties and retention while patient satisfaction is equivalent across all fabrication methods; IOD implant count (1 vs 2 vs 4) is the most impactful prosthetic decision — 1-IOD carries ~2× the rate of denture fracture, remake and housing reattachment of 2-IOD (Koyama 2025 SR+MA, 17 RCTs).
 
 Attachment selection shows LOCATOR minimizes prosthetic complications; magnets carry 7.4× higher complication rates and should be avoided; splinted CAD/CAM milled titanium bar is the strongest-evidence attachment option when bar is chosen; PEEK/BioHPP polymer bars show peri-implantitis signals and should be avoided; SIMO and TIMO mandibular overdentures show comparable implant failure, MBL, and patient satisfaction across 7 SRs (Milić Lemić 2025 umbrella review, AMSTAR-2 all low-to-moderate); splinted bar provides no functional occlusion advantage over unsplinted ball on T-Scan analysis (Refai 2026 parallel RCT, n=36).
 
@@ -64,7 +64,7 @@ Clinical bottom line: denture adhesive cream/powder significantly improves reten
 
 ## 세줄요약
 
-31편 기반 종합: 전통 총의치 평균 수명 10.1년(Taylor 2021); 밀링 CAD/CAM은 기계적 물성·유지력에서 우월하나 환자 만족도·OHRQoL은 세 제작법 동등; IOD 임플란트 수가 가장 큰 보철 결정 변수 — 1-IOD는 2-IOD 대비 보철 합병증 약 2배(Koyama 2025 SR+MA).
+31편 기반 종합: 전통 총의치 평균 수명 10.1년(Taylor 2021); 밀링 CAD/CAM은 기계적 물성·유지력에서 우월하나 환자 만족도·OHRQoL은 세 제작법 동등; IOD 임플란트 수가 가장 큰 보철 결정 변수 — 1-IOD는 2-IOD 대비 의치 파절·재제작·하우징 재부착 약 2배(Koyama 2025 SR+MA).
 
 어태치먼트: LOCATOR가 합병증 최소; 마그넷은 7.4배 높아 비권고; 바(splinted) 선택 시 CAD/CAM 밀링 티타늄 bar가 최강 근거; PEEK·BioHPP 바는 임플란트주위염 신호로 회피.
 
@@ -159,8 +159,8 @@ Single implant-retained mandibular overdentures (SIROs) are a validated, cost-ef
 
 **Direct 1-IOD vs 2-IOD head-to-head (Koyama 2025, 17 RCTs, follow-up 12–60 mo):**
 The strongest direct comparison cleanly dissociates survival from maintenance burden:
-- **Implant survival is identical** at 1Y / 3Y / 5Y, including across loading-protocol subgroups — there is no survival penalty for the single implant.
-- **Prosthetic complications run ~2× higher with 1-IOD**: denture fracture (5Y RR 2.10, 1.21–3.64, p=0.008), new-denture fabrication (5Y RR 2.57, 1.11–5.94, p=0.03), metal-housing reattachment (5Y RR 2.31, 1.03–5.18, p=0.04).
+- **Implant survival did not differ significantly** at 1Y / 3Y / 5Y, including across loading-protocol subgroups.
+- **Three prosthetic complications run ~2× higher with 1-IOD**: denture fracture (5Y RR 2.10, 1.21–3.64, p=0.008), new-denture fabrication (5Y RR 2.57, 1.11–5.94, p=0.03), metal-housing reattachment (5Y RR 2.31, 1.03–5.18, p=0.04).
 - **Relining and O-ring replacement do NOT differ** — the authors read this as evidence the extra fractures stem from reduced *structural strength* under the single-implant fulcrum, not greater denture mobility. Cited FEA: 1-IOD shows ~50% greater total deformation; a **metal framework cuts implant-housing tensile stress by 61.8%** → metal reinforcement is recommended for 1-IOD bases.
 - This **updates and partly overturns** an earlier SR (Ahmed et al.) that had reported *better* implant survival for 1-IOD; once post-2017 RCTs are added, that survival advantage disappears.
 - Cost: 1-IOD ≈ 75% of 2-IOD, but long-term complications + framework reinforcement narrow the gap.
@@ -303,18 +303,16 @@ The retention effect (SMD 1.34) is in the large range, confirming DAs as a conse
 
 ### Type Comparison — Which DA is Best? (Koay 2024, 17 RCTs, NMA)
 
-First network meta-analysis directly comparing adhesive types:
+Network meta-analysis comparing adhesive types (abstract only held):
 
 | Adhesive type | Bite force | Mandibular retention | Evidence |
 |---|---|---|---|
 | Cream | Effective (incisal RR 7.63; premolar/molar RR 33.66) | Effective (RR 1.27) | Moderate GRADE |
-| Powder | Effective (premolar/molar RR 36.00) | **Best** (RR 1.54) | Moderate GRADE |
-| Strip | NS for any outcome | NS | Low |
-| Cushion | NS for any outcome | NS | Low |
+| Powder | Effective (premolar/molar RR 36.00) | Effective (RR 1.54) | Moderate GRADE |
 
-SUCRA rankings: Powder > Cream for mandibular Kapur's retention; Cream > others for incisal bite force; Powder ≈ Cream for premolar/molar bite force.
+No adhesive was statistically significant for the remaining outcomes; the abstract gives no SUCRA ranks and no results for other adhesive types.
 
-**Clinical recommendation**: Cream and powder adhesives are the evidence-based first-line options. Strip and cushion adhesives lack significant support in any outcome category. No adhesive type achieved significance for OHRQoL measures.
+**Clinical recommendation**: Cream and powder adhesives are the types shown to be effective for mandibular retention and premolar/molar bite force.
 
 ---
 
@@ -456,7 +454,7 @@ Arch and implant number:
 │
 ├── MANDIBULAR
 │   ├── Minimum viable → 1 implant (delayed loading, LOCATOR/ball)
-│   │   └── 5y ISR 91.93%; implant survival = 2-IOD (Koyama 2025) but ~2× prosthetic
+│   │   └── 5y ISR 91.93%; implant survival NS vs 2-IOD (Koyama 2025) but ~2× prosthetic
 │   │       complications (fracture/remake/housing) → REINFORCE base with metal framework
 │   │       (FEA: −61.8% housing tensile stress); cost ≈ 75% of 2-IOD; needs frequent maintenance
 │   ├── Limited vertical bone → short (<8 mm) implants are an option instead of grafting
@@ -516,7 +514,7 @@ Patient priority:
 - **Denture stomatitis present**: microwave disinfection (650W, 3 min) OR nystatin topical — equivalent efficacy
 - **Metal-reinforced prosthesis**: no microwave; chemical soak only
 - **Denture age**: counsel on replacement at 8–10 years (mandibular sooner); failure probability exceeds 40% at 10+ years
-- **Denture adhesive**: cream or powder if retention inadequate; strip/cushion lack evidence
+- **Denture adhesive**: cream or powder if retention inadequate
 - **Recall interval**: for IOD patients with peri-implant disease history, 3–4 month intervals; long-term maxillary IOD carries 20%–38.5% peri-implantitis rate at 10 years
 
 ---
@@ -557,7 +555,7 @@ Papers that cite this overview but were not yet covered above.
 - [[complete-denture/bi-2022-attachment-type-implant-number-overdenture]] — attachment × implant number Bayesian NMA
 - [[complete-denture/sutariya-2021-mandibular-implant-supported-overdenture-systematic]] — mandibular IOD attachment comparison SR+MA
 - [[complete-denture/shu-2021-systematic-review-meta-analysis-denture-adhesives]] — DA efficacy: retention SMD 1.34, bite force SMD 0.98
-- [[complete-denture/koay-2024-comparative-effectiveness-denture-adhesives]] — DA type NMA: cream and powder first-line
+- [[complete-denture/koay-2024-comparative-effectiveness-denture-adhesives]] — DA type NMA: cream and powder effective
 - [[complete-denture/schmutzler-2021-cleaning-removable-dental-prostheses-sr]] — cleaning protocols: combined mechanical+chemical more effective than either alone
 - [[complete-denture/sousa-2021-denture-microwave-disinfection-stomatitis-sr-ma]] — microwave disinfection = nystatin for denture stomatitis
 - [[complete-denture/alhajj-2017-occlusal-vertical-dimension-complete-denture-review]] — OVD determination methods taxonomy
