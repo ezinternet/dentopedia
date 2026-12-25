@@ -245,6 +245,13 @@ def cmd_finish(stem: str, force: bool = False):
     """Per-file commit + push + qmd. Mark stem as processed."""
     print(f"\n── finishing ingest for: {stem} ──")
 
+    # 0-a. Independent meaning check — 기록이 없으면 중단. --force로도 넘지 못한다:
+    #      pre-commit 훅도 같은 검사를 하므로, 여기서 멈추지 않으면 커밋만 실패하고
+    #      큐는 처리됨으로 표시된다.
+    if subprocess.run([sys.executable, str(REPO / "scripts" / "meaning-check-gate.py"), stem],
+                      cwd=str(REPO)).returncode != 0:
+        sys.exit(1)
+
     # 0. Content lint gate — commits 전에 검사
     lint_findings = _lint_stem_files(stem)
     if lint_findings:
@@ -280,14 +287,6 @@ def cmd_finish(stem: str, force: bool = False):
         n = r.stdout.count("ERROR ")
         subprocess.run([sys.executable, str(REPO / "scripts" / "log-deviation.py"), stem, "step-skipped",
                         f"source-fidelity gate bypassed with --force ({n} errors)"], cwd=str(REPO))
-
-    # 0-c. Independent meaning check — 기록이 없으면 경고만 (ingest-paper Step 7.6)
-    ledger = REPO / "logs" / "meaning-check.tsv"
-    checked = ledger.exists() and any(
-        line.split("\t")[1:2] == [stem] for line in ledger.read_text(encoding="utf-8").splitlines()
-    )
-    if not checked:
-        print("\n  ⚠️  의미 대조 기록 없음 (logs/meaning-check.tsv) — ingest-paper Step 7.6을 확인하세요.")
 
     # 1. Find all files belonging to this stem
     source_file = SOURCES / f"{stem}.md"
