@@ -14,19 +14,19 @@ Concise clinical review covering the 2017 World Workshop staging/grading classif
 
 ## Three-line Summary
 
-Narrative review synthesising the aetiology, 2017 staging/grading classification, risk factors (smoking OR 3.25–7.28;
+Narrative clinical review (Int Dent J, 2021) applying the 2017 World Workshop staging/grading system to the full periodontitis management continuum in adults, drawing on NHANES prevalence data, epidemiological odds ratios, and RCT meta-analyses.
 
-diabetes OR 2.81–3.43), and treatment sequence (home care → SRP ± systemic antibiotics → surgical therapy → maintenance) for periodontitis.
+Smoking raises bone-loss OR 3.25–7.28 and attachment-loss OR 2.05–4.07; diabetes raises CAL OR 2.81 and bone-loss OR 3.43; adjunctive systemic antibiotics added to SRP give 0.448 mm extra PD reduction and 0.389 mm extra CAL gain at 6 months (28 RCTs), maintained at 12 months.
 
-(incomplete)
+The 2017 staging (I–IV by CAL/bone loss/complexity) and grading (A–C by rate of progression, smoking, HbA1c) framework should guide clinical decision-making from home-care optimisation through SRP, surgical therapy, and regular SPT.
 
 ## 세줄요약
 
-Narrative review: 치주염의 원인·2017 병기/등급 분류·위험인자(흡연·당뇨)·치료 프로토콜(SRP → 수술 → 유지) 총괄.
+종설(Int Dent J, 2021) — 2017 World Workshop 병기(I–IV)/등급(A–C) 분류를 성인 치주염 전체 관리 연속체에 적용; NHANES 유병률·역학 OR·RCT 메타분석 근거 종합.
 
-(incomplete)
+흡연 OR: 치조골손실 3.25–7.28, 부착소실 2.05–4.07; 당뇨 OR: CAL 2.81, 골손실 3.43; SRP 보조 전신 항생제: PD 0.448 mm 추가 감소·CAL 0.389 mm 추가 회복(6개월, RCT 28편), 12개월 유지.
 
-(incomplete)
+2017 병기·등급 분류로 임상 의사결정 구조화: 구강위생 최적화 → 전악 SRP → 재평가 → 수술(재생/절제) → 정기 유지치료의 단계별 프로토콜 적용.
 
 ## 1. Document Information
 - Int Dent J. 2021;71(6):462–476. Published online 19 February 2021.
