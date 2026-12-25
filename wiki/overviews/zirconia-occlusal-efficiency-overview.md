@@ -47,7 +47,7 @@ tags: [zirconia, crown, occlusal-efficiency, masticatory, monolithic, veneered, 
 | 구분 | 모놀리식 지르코니아 (Monolithic Zirconia) | 베니어드 지르코니아 (Veneered Zirconia) |
 |---|---|---|
 | 1-year 치핑률 | **0%** (Kowar 2026, n=63 FDPs; Pachiou 2026, single crown) | 5% (Kowar 2026) ~ 11.1% (Ti-Ceramic 비교군) |
-| 3-year 생존율 | 91–100% (Leitão 2022 SR+MA, 9 studies, n=1,657) | 97.5% (Pjetursson 2018, SR, 35 studies, n=5,275) |
+| 생존율 (추적기간 상이) | 91–100% (평균 1.07년; Leitão 2022 SR+MA, 9 studies, n=1,657) | 97.5% (Pjetursson 2018, SR, 35 studies, n=5,275) |
 | 재료 파절률 | 낮음 (0–4.5% at 5yr, Koenig 2024) | **10배 높음** (2.1% vs 0.2%, p=0.001; Pjetursson 2018) |
 | 오클루지얼 마모 및 LTD 영향 | 진행되나 단사정 분율은 매우 낮음(초록); 나노입자 방출 가능성 (Koenig 2024) | 동일하나 베니어 박리가 추가적 실패 모드 |
 
@@ -141,7 +141,7 @@ LTD는 3Y-TZP 지르코니아가 구강 내 수분과 온도에 장기 노출되
 - Alnazzawi 2026: Plasma vs APA + MDP — MDP is dominant variable
 - Shaikh 2026 SR+MA: plasma vs untreated SMD 3.04; vs sandblasting NS in the primary analysis
 - [[dental-materials/zirconia/bomicke-2026-ceramic-crowns-sleep-bruxism-rct]]: EMG-stratified RCT, 3 years, no guards — no technical complications
-- Leitão 2022: Monolithic ZrC SC SR+MA — survival 91–100%, mean FU 1.07yr, bruxism risk 31.60%
+- Leitão 2022: Monolithic ZrC SC SR+MA — survival 91–100%, mean FU 1.07yr, marginal integrity 31.60% in the one study including bruxers (survival 98.81%)
 - Pjetursson 2018: Veneered Zr vs metal-ceramic SR — 5-yr survival equivalent, but 10× material fracture
 
 ### Selections for Quick Reference
