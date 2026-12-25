@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Prospective cohort (n=80, 18 months) showing that bite force (BF) and implant stability (ISQ) are significantly associated and dynamically co-influenced by time, jaw location (posterior > anterior), and sex (males > females).
+Prospective cohort (n=80 patients, 235 [calc] immediately loaded implants, 18 months, Iraq) measuring concurrent bite force (BF) and ISQ at crown placement, 6 months, and 18 months.
 
-(incomplete)
+Pearson correlation and mixed-effects regression confirmed a significant positive BF–ISQ association; posterior implants showed consistently higher ISQ than anterior; males exhibited significantly higher posterior BF and ISQ than females at all timepoints.
 
-(incomplete)
+BF was associated with ISQ, with time, location and sex influencing the relationship; this cohort does not show that bite force changes stability or give a loading rule [inference].
 
 ## 세줄요약
 
-전향적 코호트 연구 (n=80, 18개월): 교합력 (Bite Force, BF)과 임플란트 안정성 지수 (ISQ)는 유의하게 연관되며, 시간·위치(구치부>전치부)·성별(남>여) 모두가 두 지표에 복합적으로 영향을 미친다.
+전향적 코호트 (n=80명, 235개 [calc] 즉시 로딩 임플란트, 18개월) — 교합력 (Bite Force, BF)과 임플란트 안정성 지수 (Implant Stability Quotient, ISQ)를 식립 당일·6개월·18개월에 동시 측정.
 
-(incomplete)
+Pearson 상관 및 혼합효과 회귀로 BF-ISQ 유의한 양의 관계 확인; 구치부 ISQ > 전치부; 남성이 여성보다 구치부 BF·ISQ 모두 유의하게 높음.
 
-(incomplete)
+교합력은 ISQ와 연관되며 시간·위치·성별이 관계에 영향; 교합력이 안정성을 바꾼다는 증거나 로딩 기준은 아님 [추론].
 
 ## 1. Document Information
 
