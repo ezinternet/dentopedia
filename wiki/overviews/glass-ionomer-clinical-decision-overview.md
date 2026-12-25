@@ -29,50 +29,50 @@ tags: [gic, rmgic, hvgic, cgic, remineralization, biocompatibility, longevity, f
 > - 이 페이지는 글래스아이오노머 시멘트(Glass Ionomer Cement, GIC) 신규 클러스터 8편을 통합해 "GIC를 언제·어떤 형태로 써야 하고 근거가 어디서 약한가"에 답하는 종합이다.
 > - **적응증**: WHO 필수의약품 등재(2021) 이후 GIC는 수복·합착(luting)·소와열구전색(fissure sealant)에 근거가 충분하나, 이장재(liner)·기저재(base)는 논쟁적 (Ge 2024).
 > - **하중부(Class I/II)**: 12편 RCT상 기존 재료와 비교 가능하나(Durrant 2024), GIC의 낮은 파괴인성·내마모성을 고려 — 고교합·대형 와동은 복합레진/아말감 대안 병기.
-> - **소아 유치**: 고점도 GIC(High-Viscosity GIC, HVGIC)와 복합레진이 임상 유의차 없음(Krishnakumar 2024) → moisture control·협조도 문제 상황에서 HVGIC가 합리적.
+> - **소아 유치**: 고점도 GIC(High-Viscosity GIC, HVGIC)와 복합레진이 통계적 유의차 없음(비열등성은 미검정; Krishnakumar 2024) → moisture control·협조도 문제 상황에서 HVGIC가 합리적.
 > - **생체적합성**: 전통 GIC(Conventional GIC, CGIC)가 레진강화형 GIC(Resin-Modified GIC, RMGIC)보다 세포독성이 낮음(Singh 2024) → 치수 인접·생활치수치료(Vital Pulp Therapy, VPT)에는 CGIC 우선. RMGIC는 심미·강도·조작성 우수하나 생체적합성 열세(trade-off).
 > - **longevity**: 근거는 존재하나 underlying SR의 품질(AMSTAR-2/ROBIS)이 낮아(a priori design 부재) 고품질 SR + 장기 RCT 필요 (Panetta 2024 umbrella).
-> - **생체활성 개질**: 칼슘/인산(Ca/P) 개질·나노필러가 생체활성·재광화·물성을 높이나 아직 **in-vitro 수준**으로 임상 효능은 미검증 (Tuygunov 2024, Moheet 2019).
+> - **생체활성 개질**: 칼슘/인산(Ca/P) 개질·나노필러가 생체활성·재광화·물성을 대체로 높이나 아직 **in-vitro 수준**으로 임상 효능은 미검증 (Tuygunov 2024, Moheet 2019).
 > - GIC 소와열구전색의 유지율은 케이스 시리즈상 ~77%로 보고됨 (Mummery 2022).
-> - **임상 결정 4갈래**: ①적응증(직접수복·luting·sealant 지지, liner/base 약함) ②CGIC vs RMGIC(치수 인접 시 CGIC) ③하중부(허용 가능하나 물성 한계) ④유치(HVGIC ≈ composite).
+> - **임상 결정 4갈래**: ①적응증(직접수복·luting·sealant 지지, liner/base 약함) ②CGIC vs RMGIC(치수 인접 시 CGIC) ③하중부(허용 가능하나 물성 한계) ④유치(HVGIC vs composite 유의차 없음).
 > - **갭**: longevity SR 품질, Ca/P·나노필러의 in-vivo 임상 효능, CGIC vs RMGIC 생체적합성의 장기 임상 데이터가 모두 부족.
 
 ## Three-line Summary
 
-Synthesis of 8 glass-ionomer papers: restorative, luting, and sealant indications are well-supported (WHO essential medicines 2021), but liner/base remains contested; Class I/II load-bearing use is RCT-comparable to alternatives, HVGIC ≈ composite in primary teeth, and longevity evidence exists but underlying SR quality (AMSTAR-2/ROBIS) is low (Panetta 2024 umbrella).
+Synthesis of 8 glass-ionomer papers: restorative, luting, and sealant indications are well-supported (WHO essential medicines 2021), but liner/base remains contested; Class I/II load-bearing use is RCT-comparable to alternatives, HVGIC vs composite showed no significant difference in primary teeth, and longevity evidence exists but underlying SR quality (AMSTAR-2/ROBIS) is low (Panetta 2024 umbrella).
 
 Biocompatibility split: conventional GIC (CGIC) shows lower cytotoxicity than resin-modified GIC (RMGIC) across 9 studies (Singh 2024), making CGIC preferred at pulp proximity and for vital pulp therapy; RMGIC offers better esthetics, strength, and handling at the cost of biologic trade-off.
 
-Bioactive modification with calcium-phosphate (Ca/P) nanofiller improves remineralization and mechanical properties (Tuygunov 2024, Moheet 2019), but evidence remains in vitro, so clinical superiority is unconfirmed — leaving the open gaps as long-term in-vivo longevity of modified GICs, CGIC vs RMGIC clinical outcomes, and the liner/base controversy.
+Bioactive modification with calcium-phosphate (Ca/P) nanofiller generally improves remineralization and mechanical properties (Tuygunov 2024, Moheet 2019), but evidence remains in vitro, so clinical superiority is unconfirmed — leaving the open gaps as long-term in-vivo longevity of modified GICs, CGIC vs RMGIC clinical outcomes, and the liner/base controversy.
 
 ## 세줄요약
 
-8편 종합 — WHO 필수의약품(2021) 이후 글래스아이오노머(Glass Ionomer Cement, GIC) 수복·luting·소와열구전색은 근거 충분하나 이장재/기저재는 논쟁; Class I/II 하중부는 12편 RCT상 기존 재료와 비교 가능, 유치에서 고점도 GIC(HVGIC) ≈ 복합레진, longevity 근거는 있으나 하위 SR 품질(AMSTAR-2/ROBIS)이 낮다(Panetta 2024 umbrella review).
+8편 종합 — WHO 필수의약품(2021) 이후 글래스아이오노머(Glass Ionomer Cement, GIC) 수복·luting·소와열구전색은 근거 충분하나 이장재/기저재는 논쟁; Class I/II 하중부는 12편 RCT상 기존 재료와 비교 가능, 유치에서 고점도 GIC(HVGIC)와 복합레진은 유의차 없음, longevity 근거는 있으나 하위 SR 품질(AMSTAR-2/ROBIS)이 낮다(Panetta 2024 umbrella review).
 
 생체적합성 분기: 전통 GIC(CGIC)가 레진강화형 GIC(RMGIC)보다 9편에서 세포독성 낮음(Singh 2024) → 치수 인접·생활치수요법(Vital Pulp Therapy, VPT) 시 CGIC 우선; RMGIC는 심미·강도·조작성 우수하나 생체적합성 열세(trade-off).
 
-칼슘/인산(Ca/P) 개질·나노필러가 생체활성·재광화·물성을 향상시키나 아직 in-vitro 수준이라 임상 효능 미입증 — 개질 GIC의 장기 in-vivo longevity, CGIC vs RMGIC 장기 임상 결과, 이장재/기저재 논쟁이 현재 주요 근거 갭이다.
+칼슘/인산(Ca/P) 개질·나노필러가 생체활성·재광화·물성을 대체로 향상시키나 아직 in-vitro 수준이라 임상 효능 미입증 — 개질 GIC의 장기 in-vivo longevity, CGIC vs RMGIC 장기 임상 결과, 이장재/기저재 논쟁이 현재 주요 근거 갭이다.
 
 ## Thesis
-임상 질문: "GIC를 언제, 어떤 형태(CGIC/HVGIC/RMGIC)로 써야 하며, 어떤 적응증에서 근거가 충분한가?" 현재 best evidence는 (a) 수복·luting·sealant 적응증은 지지되고, (b) 하중부 사용도 RCT상 허용 가능하며, (c) 개질(Ca/P·나노필러)은 물성·생체활성을 높이지만 아직 in-vitro 수준, (d) 재료 longevity·생체적합성 비교는 추가 고품질 연구가 필요하다는 것.
+임상 질문: "GIC를 언제, 어떤 형태(CGIC/HVGIC/RMGIC)로 써야 하며, 어떤 적응증에서 근거가 충분한가?" 현재 best evidence는 (a) 수복·luting·sealant 적응증은 지지되고, (b) 하중부 사용도 RCT상 허용 가능하며, (c) 개질(Ca/P·나노필러)은 물성·생체활성을 대체로 높이지만 아직 in-vitro 수준, (d) 재료 longevity·생체적합성 비교는 추가 고품질 연구가 필요하다는 것.
 
 ## Evidence Map
 | Paper | Design | n | Key Finding | Confidence |
 |---|---|---|---|---|
 | [[glass-ionomer/ge-2024-gic-clinical-application-restorative-preventive]] | Narrative review | — | 수복·luting·sealant 지지; liner/base 논쟁 | narrative-review |
 | [[glass-ionomer/durrant-2024-gic-load-bearing-restorations-sr]] | SR | 12 RCT | 하중부서 기존 재료와 비교 가능 | sr |
-| [[glass-ionomer/krishnakumar-2024-hvgic-composite-primary-teeth-sr]] | SR | 4 trials | 유치 HVGIC≈composite (유의차 없음) | sr |
+| [[glass-ionomer/krishnakumar-2024-hvgic-composite-primary-teeth-sr]] | SR | 4 trials | 유치 HVGIC vs composite 유의차 없음 (비열등성 미검정) | sr |
 | [[glass-ionomer/panetta-2024-gic-longevity-umbrella-review]] | Umbrella | 13 SR | longevity 근거 존재, 품질 낮음 | sr |
 | [[glass-ionomer/tuygunov-2024-modified-gic-calcium-phosphate-remineralization-sr]] | SR (in-vitro) | 5 | Ca/P 개질이 생체활성·재광화 ↑ | sr |
 | [[glass-ionomer/singh-2024-gic-rmgic-biological-response-sr]] | SR | 9 | CGIC < RMGIC 세포독성 | sr |
-| [[glass-ionomer/moheet-2019-gic-powder-nanofiller-modifications-review]] | Narrative review | — | 나노필러로 물성 향상 | narrative-review |
+| [[glass-ionomer/moheet-2019-gic-powder-nanofiller-modifications-review]] | Narrative review | — | 나노필러로 물성 대체로 향상(모든 개질이 이득은 아님) | narrative-review |
 | [[glass-ionomer/mummery-2022-gic-fissure-sealant-case-series]] | Case series | — | GIC-FS 유지율 ~77% | case-report |
 
 ## Clinical Decision Points
 1. 적응증 선택 — 직접수복·luting·fissure sealant는 근거 지지. liner/base는 근거 약함(대안: RMGIC liner 또는 calcium silicate). [확인]
 2. CGIC vs RMGIC, pulp 인접/VPT — 전통 GIC가 세포독성 낮음 → 치수 인접 시 CGIC 우선 고려. trade-off: RMGIC는 심미·강도·조작성 우수하나 생체적합성 열세. [확인]
 3. 하중부(Class I/II) — RCT상 허용 가능하나 GIC의 낮은 fracture toughness·wear resistance 고려. 고교합·대형 와동은 composite/amalgam 대안 병기. [확인]
-4. 소아 유치 — HVGIC와 composite 임상 유의차 없음 → moisture control·협조도·비-AGP 필요 상황에서 HVGIC 합리적. [확인]
+4. 소아 유치 — HVGIC와 composite 통계적 유의차 없음(비열등성 미검정) → moisture control·협조도·비-AGP 필요 상황에서 HVGIC 합리적. [확인]
 
 ## Gaps & Future Research
 - longevity 근거의 underlying SR 품질이 낮음(a priori design 부재) — 고품질 SR + 장기 RCT 필요.
