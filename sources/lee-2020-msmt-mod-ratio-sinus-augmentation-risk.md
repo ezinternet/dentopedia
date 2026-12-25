@@ -19,19 +19,19 @@ text_filename: lee-2020-msmt-mod-ratio-sinus-augmentation-risk.txt
 
 ## Three-line Summary
 
-Retrospective study (n=120) from a Korean tertiary center demonstrating that MSMT/MOD ratio — not MOD alone — significantly differentiates preoperative sinusitis-risk groups and should guide sinus augmentation planning alongside osteomeatal complex assessment.
+Retrospective 11-year cohort (n=120 patients, Seoul St. Mary's Hospital) stratified into three management groups (no antibiotics / preoperative antibiotics / implant after FESS) to examine MSMT, MOD, and the MSMT/MOD ratio as preoperative risk metrics for sinus augmentation.
 
-(incomplete)
+MSMT/MOD ratio significantly differentiated all three groups (A: 0.19, B: 0.39, C: 0.78; all pairings p≤0.003), while MOD alone showed no significant between-group differences; one patient with ostial obstruction had a complication despite a low ratio (0.23); postoperative sinusitis was 1.6%.
 
-(incomplete)
+The MSMT/MOD ratio — the proportion of sinus depth occupied by mucosal disease — separated the management groups, but it was not validated as a predictor of sinusitis; ostial status should be assessed separately.
 
 ## 세줄요약
 
-한국 3차 병원 후향적 연구(n=120)로, 상악동점막두께(MSMT)/자연공-동저 거리(MOD) 비율이 군간 유의한 차이를 보임을 확인;
+11년 후향적 코호트 (n=120, 서울성모병원) 3군 (항생제 없음 / 술전 항생제 / 기능적 내시경 부비동 수술 [FESS] 후 임플란트) 분류: 상악동점막두께 (Maxillary Sinus Mucosal Thickness, MSMT), 자연공-동저 거리 (MOD), MSMT/MOD 비율 검토.
 
-MOD 단독은 유의하지 않으며 MSMT/MOD 비율 및 자연공 상태를 함께 평가해야 함.
+MSMT/MOD 비율이 세 군을 모두 유의하게 구분 (A: 0.19, B: 0.39, C: 0.78; 모든 쌍 p≤0.003); MOD 단독은 군 간 차이 없음; 자연공 폐쇄가 있던 1례는 비율이 낮아도(0.23) 합병증 발생; 술후 부비동염 1.6%.
 
-(incomplete)
+MSMT/MOD 비율은 관리군을 구분했으나 부비동염 예측 지표로 검증된 것은 아니며, 자연공 상태는 별도 평가 필요.
 
 ## 1. Document Information
 
@@ -50,7 +50,7 @@ MOD 단독은 유의하지 않으며 MSMT/MOD 비율 및 자연공 상태를 함
 1. Introduces **MOD** (distance between maxillary sinus ostium and sinus floor) as a measurable CBCT parameter — previously absent from preoperative risk checklists.
 2. Proposes the **MSMT/MOD ratio** as a relative occupancy metric that captures how much of the sinus depth is occupied by mucosal disease — a more sensitive differentiator than absolute MSMT.
 3. Demonstrates that MSMT/MOD ratio stratifies three clinically meaningful groups (no antibiotic, preop antibiotic, implant-after-FESS) with significant between-group differences at all three comparisons.
-4. Highlights that **osteomeatal complex (OMC) status** independently predicts sinusitis: one case with low MSMT/MOD (0.23) but ostium obstruction still developed postoperative sinusitis.
+4. Highlights that **osteomeatal complex (OMC) status** should be checked separately: one case with low MSMT/MOD (0.23) but ostium obstruction still developed postoperative sinusitis.
 5. Reports low postoperative sinusitis rate (1.6% vs. literature mean 5.1%), attributed to systematic dentist–ENT collaboration and preoperative CBCT review.
 
 ## 3. Methodology and Architecture
