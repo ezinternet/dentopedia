@@ -15,7 +15,7 @@ text_filename: gozen-2025-occlusal-force-distribution-digital-analysis-implant-i
 
 ## Why Ingested
 
-[[occlusion/didier-2026-occlusal-contacts-ios-vs-carbon-paper-concordance]]는 IOS vs carbon paper 일치도를 자연치열에서 다뤘고, [[occlusion/mao-2024-occlusal-changes-implant-supported-single-crowns]]는 임플란트 단일치관 교합 변화(저교합화)를 SR+MA로 정리했다. 본 prospective in-vivo 연구(Gözen 2025)는 그 둘을 잇는 미싱 링크 — 단일 구치부 임플란트 수복 전후의 교합력 분포 변화를 **두 디지털 분석 장비(Medit i700 IOS vs OccluSense)로 직접 비교**해, 디지털 교합 분석 도구 선택 근거와 임플란트 수복 후 전악 교합력 재분배 evidence를 동시에 보강한다.
+[[occlusion/didier-2026-occlusal-contacts-ios-vs-carbon-paper-concordance]]는 IOS vs carbon paper 일치도를 자연치열에서 다뤘고, [[occlusion/mao-2024-occlusal-changes-implant-supported-single-crowns]]는 임플란트 단일치관의 부하 후 상대 교합력 증가를 SR+MA로 정리했다. 본 prospective in-vivo 연구(Gözen 2025)는 그 둘을 잇는 미싱 링크 — 단일 구치부 임플란트 수복 전후의 교합력 분포 변화를 **두 디지털 분석 장비(Medit i700 IOS vs OccluSense)로 직접 비교**해, 디지털 교합 분석 도구 선택 근거와 임플란트 수복 후 전악 교합력 재분배 evidence를 동시에 보강한다.
 
 ## Three-line Summary
 
@@ -85,7 +85,7 @@ Pre→post % change (region differences p<0.001):
 ## 6. Related Work
 
 - [[occlusion/didier-2026-occlusal-contacts-ios-vs-carbon-paper-concordance]] — IOS vs carbon-paper occlusal-contact concordance in natural dentition; companion digital-occlusal-analysis agreement study.
-- [[occlusion/mao-2024-occlusal-changes-implant-supported-single-crowns]] — SR+MA of occlusal changes (relative infraocclusion) on implant single crowns; this paper provides the in-vivo force-distribution mechanism.
+- [[occlusion/mao-2024-occlusal-changes-implant-supported-single-crowns]] — SR+MA of occlusal changes (rising relative occlusal force) on implant single crowns after loading; this paper covers only the before/after change at crown delivery.
 - [[occlusion/velasquez-2022-occlusal-analysis-natural-dentition-sr]] — SR of digital occlusal analysis methods in natural dentition.
 
 ## 7. Glossary
