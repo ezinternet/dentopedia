@@ -43,7 +43,7 @@ DGI/SEPA/Osteology 2022 합의 보고서 (34개 성명·2편 SR 기반): KPIM < 
 1. **34 consensus statements** covering: measurement of KPIM, threshold values, associations with peri-implant disease, surgical augmentation techniques, and future research directions.
 2. **8 clinical practice implications** and **13 future research implications** formally approved by all workshop participants.
 3. **KT < 2 mm threshold** established as the operative clinical cutoff: associated with higher biofilm accumulation, BOP/inflammation, mucosal recession, and marginal bone loss (MBL).
-4. **FGG as standard of care** confirmed for KPIM augmentation; xenogeneic substitutes shown to be non-inferior to CTG with lower post-operative morbidity.
+4. **FGG as standard of care** confirmed for KPIM augmentation; xenogeneic substitutes did not differ significantly from autogenous grafts, with lower post-operative morbidity.
 5. Clarifies that KM width beyond 2 mm (up to 11 mm) provides no additional reduction in mucosal inflammation — the threshold effect is at 2 mm.
 
 ## 3. Methodology and Architecture
