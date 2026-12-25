@@ -19,19 +19,19 @@ text_filename: li-2026-white-mta-regenerative-apexification-immature.txt
 
 ## Three-line Summary
 
-Systematic review and meta-analysis (PROSPERO CRD420261337704) of 15 studies (4 RCTs, 2 cohorts, 9 case reports/series) on White MTA (WMTA) and alternative bioceramics in regenerative endodontic procedures (REP) and apexification for immature permanent teeth, finding pooled radiographic success of 0.99 (95% CI 0.96-1.00, very low certainty), a non-significant trend favouring platelet concentrates (PC) over blood clot (BC) scaffolds (OR 3.56, 95% CI 0.87-14.52), and significantly higher tooth discolouration with WMTA versus alternative bioceramics (58.33% vs 7.69%, P=.01).
+SR+MA (PROSPERO CRD420261337704; 15 studies including 4 RCTs) isolating White MTA as a coronal barrier or apical plug in REP and apexification for necrotic immature permanent teeth.
 
-(incomplete)
+Pooled radiographic success was very high (0.99, 95% CI 0.96–1.00; very low GRADE certainty); platelet concentrate vs blood clot scaffold showed no significant difference (OR 3.56), but WMTA carried significantly higher tooth discolouration than alternative bioceramics (58.33% vs 7.69%, P=.01).
 
-(incomplete)
+WMTA remains effective but the discolouration disadvantage is clinically actionable in anterior/esthetic zones, where an alternative bioceramic such as Biodentine or Totalfill may be preferred (the 58.33% vs 7.69% figure comes from one study of Biodentine).
 
 ## 세줄요약
 
-미성숙 영구치의 재생근관치료(REP)·apexification에서 White MTA(WMTA) 및 대체 bioceramic을 다룬 15개 연구(RCT 4, 코호트 2, 증례 9) 체계적 고찰·메타분석으로, 방사선학적 성공률 pooled 0.99(95% CI 0.96-1.00, 근거수준 매우낮음), PC가 BC보다 근단 성숙을 다소 우세하게 하는 경향(OR 3.56, 유의하지 않음), WMTA가 대체 bioceramic 대비 변색 위험이 유의하게 높음(58.33% vs 7.69%, P=.01)을 보고.
+PROSPERO 등록 SR+MA(15편, RCT 4편): 미성숙 영구치 REP·apexification에서 White MTA를 관교/근단 플러그로 사용한 연구만을 대상으로 분석.
 
-(incomplete)
+방사선학적 성공 pooled 0.99(GRADE 매우낮음); 혈소판 농축물 vs 혈병 스캐폴드는 유의차 없음(OR 3.56); WMTA는 대체 bioceramic 대비 치아 변색 위험이 유의하게 높음(58.33% vs 7.69%, P=.01).
 
-(incomplete)
+WMTA는 효과적이나 전치부·심미 영역에서는 변색 위험을 고려해 Biodentine·Totalfill 같은 대체 바이오세라믹을 고려할 수 있다(58.33% vs 7.69%는 Biodentine 연구 1편의 수치).
 
 ## 1. Document Information
 
