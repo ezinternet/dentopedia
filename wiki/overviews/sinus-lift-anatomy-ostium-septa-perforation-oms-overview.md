@@ -19,11 +19,11 @@ relations:
 ---
 
 > [!summary] 한국어 핵심요약
-> - **부이관(Accessory Maxillary Ostium, AMO) ≠ 병리**: CBCT 단면연구(n=244)에서 AMO 존재는 상악동염과 무관(p=0.104); 진짜 문제는 원발 상악동공(Primary Maxillary Ostium, PMO) 폐쇄(p<0.001). 역설적 하비갑·분기형 하비갑은 오히려 정상군에 더 흔함 → 부이관 목록 작성보다 골비강복합체(Osteomeatal Complex, OMC) 개통 여부 평가가 핵심.
-> - **AMO 성별 차이**: AMO 빈도는 성별에 의존(p=0.013) — 정상군에서는 여성에 많고, 상악동염군에서는 남성에 많음. 임상적 의의는 불명확하나 남성 상악동염 환자에서 AMO가 보이면 PMO 폐쇄와 동반 평가 필요.
+> - **부이관(Accessory Maxillary Ostium, AMO) ≠ 병리**: CBCT 단면연구(n=244)에서 AMO 존재는 상악동염과 무관(p=0.104); 진짜 문제는 원발 상악동공(Primary Maxillary Ostium, PMO) 폐쇄(p<0.001). 역설적 비갑개·분기형 비갑개는 오히려 정상군에 더 흔함 → 부이관 목록 작성보다 골비강복합체(Osteomeatal Complex, OMC) 개통 여부 평가가 핵심.
+> - **AMO 성별 차이**: AMO 빈도는 성별에 의존(p=0.013) — 정상군에서는 여성에 많고, 상악동염군에서는 남성에 많음. 임상적 의의는 불명확.
 > - **격벽(Septa)은 천공 위험을 높이나 자연공 침범은 악화시키지 않음**: 격벽군 천공 4/15(26.7%) vs 대조군 0/15; 그러나 1주 누두(Infundibulum) 폐쇄는 오히려 대조군에 많음(5/15 vs 3/15). 9개월에 폐쇄 모두 완전 소실 → 격벽이 있어도 장기 자연공 합병증은 걱정하지 않아도 됨.
-> - **천공 크기가 수리 술식을 결정**: <5mm → 흡수성 콜라겐 막으로 94–99%; 5–10mm → 콜라겐+층판골 91.9%; >10mm → 협부지방대(Buccal Fat Pad) 포함 복합 재건 74.1%; >15mm → 서방형 막±혈소판농축혈장(Platelet-Rich Plasma, PRP). 예방(피에조서저리, CT 계획)이 1차 전략.
-> - **Fugazzotto-Vlassis 분류(Class I–V)**: 등급이 높을수록 수리 난이도 상승·성공률 하락. 대형 천공(>10mm)은 수술 중단 후 4개월 재진입 선택지 고려.
+> - **천공 크기가 수리 술식을 결정**: <5mm → 흡수성 콜라겐 막 또는 봉합으로 임플란트 성공률 97.1%; 5–10mm → 콜라겐+층판골 91.9%; >10mm → 협부지방대(Buccal Fat Pad) 포함 복합 재건 74.1%; >15mm → 서방형 막±혈소판농축혈장(Platelet-Rich Plasma, PRP). 예방(피에조서저리, CT 계획)이 1차 전략.
+> - **Fugazzotto-Vlassis 분류(Class I–V)**: 천공 위치 기준 분류로 등급이 높을수록 수리 난이도 상승·성공률 하락. 5mm 이상 천공은 수술 중단 후 4개월 재진입 선택지 고려.
 > - **중증 치성 상악동염(OMS)의 해부학적 역설**: 원인부위는 자연공 하방 → 자연공 기반 내시경 부비동 수술(Endoscopic Sinus Surgery, ESS)은 해부학적으로 부적합하고 재폐쇄 위험. 하비도 대형 비강-상악동창(Nasoantral Window) + 점막 보존(Caldwell–Luc) + 치근단절제술(Apicoectomy)이 완전 회복 달성.
 > - **보존적 상악동 관리(Conservative Maxillary Sinus Management, CMSM)의 핵심**: ① 슈나이더막 점막 보존(섬모 기능 유지 + 술후 상악동낭종(Postoperative Maxillary Cyst, POMC) 방지), ② 하비도 대형 비강-상악동창(중력 배농 + 장기 개방), ③ 동시 치근단 제거(원인 제거 + 자연치 보존).
 > - **기존 대합성 분리**: [[overviews/sinus-lift-lateral-2026-synthesis]]는 격벽을 OR 4.03 천공 예측인자로, 술후 자연공 폐쇄를 일시적 생리로 다루지만 격벽군 vs 대조군 자연공 비교·AMO 분리·CMSM 술식은 미수록 → 본 페이지가 해당 세부 항목을 보완.
@@ -32,7 +32,7 @@ relations:
 
 Four papers add specific anatomical and procedural detail beyond the existing 37-paper lateral-SFE synthesis: (1) AMO vs PMO distinction on CBCT (n=244), (2) septa-vs-control ostium involvement time-course (n=30, 9-month CBCT), (3) size-stratified perforation repair ladder (narrative review, 7 studies, >436 implants), and (4) severe OMS refractory to antibiotics and endodontics managed with CMSM (n=1 case report).
 
-AMO is not a sinusitis correlate (p=0.104) — PMO obstruction is (p<0.001); septa raise perforation risk (26.7% vs 0%) but paradoxically do not worsen ostium involvement from post-op edema (controls 5/15 vs septa 3/15 at 1 week, both resolved at 9 months); perforation repair success drops sharply from 94–99% (<5 mm, collagen membrane) to 74.1% (>10 mm, lamellar bone ± buccal fat pad); and severe OMS refractory to ESS is anatomically explained by the causative site lying below the natural ostium, with a large nasoantral window providing the correct drainage geometry.
+AMO is not a sinusitis correlate (p=0.104) — PMO obstruction is (p<0.001); septa raise perforation risk (26.7% vs 0%) but paradoxically do not worsen ostium involvement from post-op edema (controls 5/15 vs septa 3/15 at 1 week, both resolved at 9 months); implant success after perforation repair drops from 97.1% (<5 mm, collagen membrane or suture) to 74.1% (>10 mm, lamellar bone ± buccal fat pad); and severe OMS refractory to ESS is anatomically explained by the causative site lying below the natural ostium, with a large nasoantral window providing the correct drainage geometry.
 
 Pre-SFE CBCT should prioritize PMO/OMC patency over AMO cataloguing; septa warrant modified window design but not additional concern about ostium sequelae; perforation repair should be size-matched using the Fugazzotto-Vlassis tier; and severe OMS not resolving with antibiotics + endodontics may need CMSM rather than ESS.
 
@@ -40,7 +40,7 @@ Pre-SFE CBCT should prioritize PMO/OMC patency over AMO cataloguing; septa warra
 
 4편이 기존 37편 합성에 추가하는 해부·술기 세부사항: AMO vs PMO 구분(CBCT, n=244), 격벽군·대조군 자연공 경시 CBCT(n=30, 9개월), 크기별 천공 수리 성공률(서술 리뷰 7편, 임플란트 436개 이상), 항생제·근관치료 무효 중증 OMS의 CMSM 증례(n=1).
 
-AMO는 상악동염 비연관(p=0.104)·PMO 폐쇄가 연관(p<0.001); 격벽은 천공 위험 상승(26.7% vs 0%)이나 자연공 침범 악화 없음(1주 대조군 5/15 vs 격벽군 3/15, 9개월 모두 소실); 천공 수리 성공률은 <5mm 94–99%→>10mm 74.1%로 급락; 중증 OMS는 원인부위가 자연공 하방이므로 ESS 기반 배농은 해부학적 불일치, 대형 하비도 창이 올바른 배농 경로.
+AMO는 상악동염 비연관(p=0.104)·PMO 폐쇄가 연관(p<0.001); 격벽은 천공 위험 상승(26.7% vs 0%)이나 자연공 침범 악화 없음(1주 대조군 5/15 vs 격벽군 3/15, 9개월 모두 소실); 천공 수리 후 임플란트 성공률은 <5mm 97.1%→>10mm 74.1%로 하락; 중증 OMS는 원인부위가 자연공 하방이므로 ESS 기반 배농은 해부학적 불일치, 대형 하비도 창이 올바른 배농 경로.
 
 부비동 리프트 전 CBCT는 PMO·OMC 개통 우선 평가; 격벽은 창 설계 수정 필요이나 자연공 합병증 추가 우려 불필요; 천공 수리는 Fugazzotto-Vlassis 크기 계층에 맞게; 항생제+근관치료로 해결 안 되는 중증 OMS는 ESS 대신 CMSM 고려.
 
@@ -79,7 +79,7 @@ The AMO is an accessory opening in the fontanelle region of the lateral nasal wa
 
 Counterintuitively, two turbinate variants that are often perceived as at-risk anatomy (paradoxical concha, bifid concha) are actually **more common in healthy sinuses**. This cautions against over-reading turbinate morphology as automatically pathogenic.
 
-The gender dependency of AMO (p=0.013) has unclear clinical significance, but the pattern (AMO more frequent in females in the normal group; more frequent in males in the sinusitis group) may suggest that when AMO is encountered in a male patient with sinusitis, it co-occurs with pathological PMO obstruction more often.
+The gender dependency of AMO (p=0.013) has unclear clinical significance; the pattern (AMO more frequent in females in the normal group; more frequent in males in the sinusitis group) is descriptive only.
 
 **Pre-SFE CBCT interpretation rule**: catalogue AMO as an anatomical note but direct risk assessment toward PMO patency and OMC anatomy. A sinus with a visible AMO but a patent PMO is not at elevated sinusitis risk from the AMO itself.
 
@@ -133,8 +133,8 @@ This finding adds time-resolved granularity to the septa section of [[overviews/
 
 | Perforation size | Recommended repair | Implant success |
 |---|---|---|
-| Very small (<~2 mm) | No repair; membrane self-folds over | Normal expected |
-| Small (<5 mm) | Resorbable collagen membrane (Bio-Gide / Bio-Mend) ± 6-0 Vicryl suture | **94–99%** |
+| Small, no cutoff given | No repair; membrane folds over during elevation | Not reported |
+| Small (<5 mm) | Resorbable collagen membrane (Bio-Gide / Bio-Mend) or 6-0 Vicryl suture | **97.1%** |
 | Medium (5–10 mm) | Collagen membrane + lamellar bone from osteotomy site | **91.9%** |
 | Large (>10 mm) | Lamellar bone ± buccal fat pad; block bone graft | **74.1%** |
 | Very large (>15 mm) | Slow-resorbing collagen membrane (1–2 sheets, pin-fixed) ± PRP; microsurgical 8-0 suture + fibrin glue; collagen pouch | ~100% (case reports only, very small n) |
@@ -143,11 +143,11 @@ This finding adds time-resolved granularity to the septa section of [[overviews/
 
 | Class | Description | Manageability |
 |---|---|---|
-| I | Near osteotomy edge, mesiodistal direction | Most manageable |
-| II | Moderate, crossing osteotomy line | Intermediate |
-| III | Large, central | Difficult |
-| IV | Complex / multiple tears | Very difficult |
-| V | Within prior tear / re-entry | Least manageable |
+| I | Just below the osteotomy, mesiodistal | Most manageable |
+| II | Above the osteotomy, central | ↓ |
+| III | Below the osteotomy, mesiodistal | ↓ |
+| IV | Below the osteotomy, central | ↓ |
+| V | Within a pre-existing perforation | Least manageable |
 
 Higher class = more difficult repair and lower expected success. This classification predates size-only cutoffs and provides spatial/situational context that millimeter thresholds alone cannot capture.
 
@@ -164,10 +164,10 @@ Higher class = more difficult repair and lower expected success. This classifica
 
 ### Decision rules
 
-- **<5 mm**: proceed with collagen membrane coverage and complete the graft procedure; 94–99% success.
+- **<5 mm**: proceed with collagen membrane coverage and complete the graft procedure; 97.1% implant success.
 - **5–10 mm**: add lamellar bone from the osteotomy as a structural backing to the collagen; 91.9%.
 - **>10 mm**: consider buccal fat pad graft (available from the same surgical field via a vestibular extension) and/or block graft. Success drops to 74.1% — this outcome should be discussed with the patient.
-- **>15 mm / uncontrollable**: abandon the graft procedure, place temporary membrane coverage, and plan re-entry at approximately 4 months to allow membrane cicatrization.
+- **Re-entry option (≥5 mm)**: stopping the procedure and re-operating after approximately 4 months can be considered.
 - **Suturing caution**: thin Schneiderian membrane may enlarge with needle passage; 8-0 microsurgical suture with fibrin glue is preferred over conventional 6-0 for large perforations.
 
 ### Prevention emphasis
