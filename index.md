@@ -652,7 +652,7 @@ tags: []
 - [[pdrn/lim-2025-effects-polydeoxyribonucleotide-pdrn-endosinus]] — Animal in vivo (Clin Oral Implants Res 2025, Kyung Hee, rabbit n=18): Endosinus 상악동거상술에서 PDRN 2.0mg/mL soaking graft가 2/4/8주 신생골 면적 증가하나 유의는 4주에서만, 8주 양군 수렴 → 시간 전엽 효과.
 - [[pdrn/ku-2025-prolotherapy-temporomandibular-joint-disorders]] — Narrative review (J Korean Assoc Oral Maxillofac Surg 2025, SNUBH Ku): TMJ prolotherapy(dextrose vs PDRN) 기전·프로토콜; PDRN = dextrose 동등 효능 + 불편 적음·간격 짧음; 통증↓·개구↑ 일관, RCT 부재.
 - [[pdrn/choi-2026-efficacy-prolotherapy-temporomandibular-joint-disorders]] — Retrospective (J Oral Facial Pain Headache 2026, SNUBH, n=66): 보존치료 불응 TMD prolotherapy(dextrose/PDRN) → VAS 4.34→1.00·MMO 31.0→40.8mm (p<0.001), PDRN ≈ dextrose; 무대조·약제 비교는 환자 선택 배정이라 동등성 미입증. TMJ 적응증 첫 human cohort.
-- [[pdrn/pachhapure-2025-mitigating-effect-mechanism-polydeoxyribonucleotide]] — In vitro (Int J Mol Sci 2025): PDRN 100µg/mL이 zoledronic acid 치은섬유아세포(HGF-1) 독성을 TBK1 인산화 억제·p-PKB 회복·ROS 감쇠로 예방·역전; 지연 투여도 효과 → MRONJ 세포보호 기전 근거.
+- [[pdrn/pachhapure-2025-mitigating-effect-mechanism-polydeoxyribonucleotide]] — In vitro (Int J Mol Sci 2025): PDRN 100µg/mL이 zoledronic acid 치은섬유아세포(HGF-1) 독성을 TBK1 인산화 억제·p-PKB 회복·ROS 감쇠로 예방·역전; 지연 투여도 효과(배양세포) → MRONJ 세포보호 기전 근거, 임상 근거 아님.
 - [[pdrn/gwak-2021-does-polydeoxyribonucleotide-effect-tendon]] — SR/MA, **비치과 cross-domain** (Medicine 2021): 건/인대 통증 PDRN 주사 SMD −1.43 (P<0.00001), 통증↓하나 기능·근력 무변화; 치과 진통 적응증 외삽 근거(직접 적용은 해석 수준).
 - [[pdrn/kim-2019-efficacy-safety-polydeoxyribonucleotide-knee]] — SR/MA (RCT 5편), **비치과 cross-domain** (Medicine 2019): 슬관절 OA 관절강내 PDRN, HA 대비 1·2개월 통증 우위(4개월 소멸)·기능·안전 동등; PDRN 진통·안전 근거(비치과).
 - [[pdrn/jeon-2026-pdrn-osteoblast-differentiation-osteoclastogenesis]] — In vitro (MC3T3-E1 + BMM, Marine Drugs 2026): PDRN selectively promotes osteoblast differentiation (Runx2↑, ALP↑, mineralization↑) without affecting osteoclastogenesis; A2A→Wnt/β-catenin→Runx2 mechanism proposed
@@ -1864,7 +1864,7 @@ tags: []
 - [[orthodontics/myofunctional/ortu-2025-removable-devices-palatal-expansion-rct]] — Ortu 2025 · rct · 소아 n=70 RCT: 탄성교정(Eptamed Equilibrator) 구개확장이 Schwartz plate와 동등·편의/협조도 우수 (DOI 10.23804/ejpd.2025.2230)
 - [[orthodontics/myofunctional/ortu-2021-elastodontic-overjet-overbite-reduction]] — Ortu 2021 · prospective · Class II 소아 n=60: EQ Series II(Eptamed)가 Occlus-o-Guide보다 12개월 overjet/overbite 감소 우세(p=0.0019), iTero 디지털모델 (DOI 10.1186/s12903-021-01628-7)
 - [[orthodontics/myofunctional/sfondrini-2026-elastodontic-bioactivator-vs-headgear-class-ii]] — Sfondrini 2026 · retrospective · 고각 Class II 소아 n=40: 탄성 bio-activator vs high-pull headgear 모두 SNB 동등 상승, 수직/시상/연조직 안정 (DOI 10.3390/jcm15020804)
-- [[orthodontics/myofunctional/ortu-2024-haas-expander-vs-elastodontic-crossbite]] — Ortu 2024 · prospective · n=64(7–8세): 탄성교정 vs 강성 Haas 확장기 횡적결손 교정 동등, 12개월 IMW/ICW 유의차 없음 (DOI 10.3390/reports7020041)
+- [[orthodontics/myofunctional/ortu-2024-haas-expander-vs-elastodontic-crossbite]] — Ortu 2024 · prospective · n=64(7–8세): 탄성교정 vs 강성 Haas 확장기 횡적결손 교정, 12개월 IMW/ICW 유의차 없음(동등성 검정 아님) (DOI 10.3390/reports7020041)
 - [[orthodontics/myofunctional/inchingolo-2025-elastodontic-pharyngeal-airway-functional-treatment]] — Inchingolo 2025 · retrospective · Class II 소아 n=50 cephalometric: 인두기도 증가 TB>RPE>AMCOP(TB SPAS +2.1mm d=1.35·AMCOP +0.85mm d=0.55), 형태적 변화 (DOI 10.3390/life15121939)
 - [[orthodontics/myofunctional/lo-giudice-2023-elastodontic-functional-posterior-crossbite-palatal]] — Lo Giudice 2023 · retrospective · AMCOP 탄성 활성장치가 기능성 구치부 반대교합 교정, 구개대칭 81.1%→92.3%(12개월) vs 대조군 무변화(n=39) (DOI 10.1186/s12903-023-02731-7)
 - [[orthodontics/myofunctional/dipalma-2026-elastodontic-vertical-skeletal-neuromuscular-balance]] — Dipalma 2026 · retrospective · AMCOP OPEN 개방교합 증례군(n=9 ceph/6 sEMG): overbite 0.1→2.2mm·SN-GoGn −2.8°·IMP +40%, 대조군 없음 (DOI 10.3389/fdmed.2025.1741153)
@@ -2313,7 +2313,7 @@ tags: []
 - [[oral-surgery/third-molar/daly-2022-local-interventions-management-alveolar-osteitis]] — 코크란 SR+MA (RCT 49편, n=6,771): CHX 가글(OR 0.38)·0.2% 발치와 내 젤(OR 0.44)이 건성 발치와 감소(중등도 확실성); 효과는 기저 위험 비례 — 고위험 사랑니 NNT≈7, 일반 발치 NNT 160대; Alvogyl(구)>ZOE 7일째 통증(매우 낮음)
 - [[oral-surgery/third-molar/garola-2021-clinical-management-alveolar-osteitis-systematic]] — SR (임상시험 17편, AO 치료 39개): 통증조절 기준(2일째 VAS≤4/7일째 ≥85% 무통) 충족 53.8%뿐; 성공 = 기본(발치와 세척)+특정(Alveogyl·Neocones·SaliCept·LLLT·PRF); 이질성으로 순위화 불가 — daly의 치료 공백 보완
 - [[oral-surgery/bertollo-2011-drilling-bone-practicality-limitations-complications]] — 정형외과 공학 단행본 챕터(narrative): 골 드릴링 발열 메커니즘 + 골괴사 임계값(47°C/1분·50°C/30초·56°C); 임플란트 osteotomy의 irrigation·feed-rate·bur 기하학 설계 근거 기초. 큰 직경 데이터 다수로 치과 외삽 시 주의
-- [[oral-surgery/oliva-2024-oroantral-communication-fistula-treatment-sr-ma]] — SR+NMA (9건, 7 RCT, n=519): 구강상악동교통·누공(OAC/OAF) 폐쇄에서 협측지방패드(BFP) > 협측전진피판(OR 15) > 구개회전피판(OR 15.29); 즉시 처치(24–48h) 성공률 90–95% (DOI 10.3390/dj12050147)
+- [[oral-surgery/oliva-2024-oroantral-communication-fistula-treatment-sr-ma]] — SR+NMA (9건, 7 RCT, n=519): 구강상악동교통·누공(OAC/OAF) 폐쇄에서 협측지방패드(BFP)가 협측전진피판(OR 15)·구개회전피판(OR 15.29)보다 우수, 두 피판 간 차이 없음; 24–48h 내 90–95%는 인용 문헌 수치 (DOI 10.3390/dj12050147)
 - [[oral-surgery/kwon-2020-closure-oroantral-fistula-local]] — 구강상악동루(OAF) 국소 피판 폐쇄술 서술 고찰: 크기 기반 알고리즘(<3mm 자연치유·<5mm 단순봉합·≥5mm 피판) + 협측전진피판·협측지방패드·구개회전피판(>10mm) 비교 (DOI 10.5125/jkaoms.2020.46.1.58)
 - [[oral-surgery/lazow-1999-oroantral-fistula-flap-procedures]] — 서사 리뷰(1999): OAF 폐쇄 피판 술식 전반(협측·구개·설·측두근·동종이식) + 결손 크기별 4단계 프로토콜; 급성 1차 성공률 ~95% vs 만성 2차 최저 67% (DOI 10.1016/S1043-1810(99)80037-2)
 - [[oral-surgery/shandilya-2025-saline-irrigation-oral-cancer-surgery]] — Shandilya 2025 · 전향적(n=132, 구강 SCC 절제+경부청소술): 수술 후 창상 오염률 55% → 생리식염수 세정 후 7.6%로 유의 감소(p<0.001); 신경주위침윤(PNI)만 오염 예측인자(p=0.037); 이식전이 위험 감소 여부는 평가하지 않음
@@ -3475,7 +3475,7 @@ tags: []
 - [[occlusion/ambili-2024-parafunctional-loading-stress-tooth-implant-fea]] — Ambili 2024 (FEA): 부기능 하중 응력분포 — tooth-implant/implant-implant/tooth-tooth 비교
 - [[occlusion/yesilyurt-2021-occlusion-concepts-hybrid-abutment-zirconia-fea]] — Yesilyurt 2021 (FEA): 교합개념이 hybrid abutment·임플란트 zirconia 보철 응력에 미치는 영향
 - [[occlusion/berzaghi-2025-occlusion-biomechanical-risk-implant-full-arch-narrative]] — Berzaghi/Testori 2025 (narrative): full-arch 임플란트 교합·생역학 위험(캔틸레버·재료·교합양식·부기능)
-- [[occlusion/packaeser-2025-core-material-occlusal-contact-fatigue-ceramic-crowns]] — Packaeser 2025 (in-vitro): 코어 재료×교합접촉 양상이 monolithic 세라믹 크라운 피로수명 좌우
+- [[occlusion/packaeser-2025-core-material-occlusal-contact-fatigue-ceramic-crowns]] — Packaeser 2025 (in-vitro): 접촉 위치는 지르코니아·LD, 코어는 PICN의 피로거동에 영향(재료별 상이)
 - [[occlusion/sippy-2021-condylar-incisal-guidance-canine-group-function-schemes]] — Sippy 2021: 과두·절치유도와 견치유도/군기능 교합양식 상호작용
 - [[occlusion/bhambhani-2020-choosing-denture-occlusion-systematic-review]] — Bhambhani 2020 (SR): 총의치 교합양식 선택 — 단일 우월 양식 부재
 - [[occlusion/velasquez-2022-occlusal-analysis-natural-dentition-sr]] — Velásquez 2022 (SR, 10편): 디지털 교합분석 > 교합지(주관적) 객관성; 교합외상-치아민감-TMD 연관; 비기능교두 48% 최대접촉력
