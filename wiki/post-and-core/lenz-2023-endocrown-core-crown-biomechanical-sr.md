@@ -21,7 +21,7 @@ Systematic review of 31 in-vitro studies across all tooth types (9 molar, 14 pre
 
 Endocrowns showed similar or greater survival under fatigue and monotonic loading in the majority of studies for all tooth types, with more favorable failure modes (reparable adhesive/cohesive failures vs catastrophic root fractures seen with post-retained restorations); endocrowns also generated lower stresses in restorative material for molars/premolars and in luting cement for premolars.
 
-The first SR to include anterior teeth alongside posterior, this review supports post-free endocrown rehabilitation as the biomechanically viable — often preferable — conservative default for severely damaged endodontically treated teeth.
+Covering anterior and posterior teeth, this review supports post-free endocrown rehabilitation as the biomechanically viable — often preferable — conservative default for severely damaged endodontically treated teeth.
 
 ## 세줄요약
 
@@ -29,7 +29,7 @@ The first SR to include anterior teeth alongside posterior, this review supports
 
 대다수 연구에서 엔도크라운이 피로·단조하중 모두에서 유사하거나 더 높은 생존율을 보였고, 파절 양상도 더 유리함 (포스트 유지 수복물의 치명적 치근 파절 vs 수리 가능한 접착/내부 파절); 엔도크라운은 구치·소구치의 수복 재료 및 소구치의 접착 시멘트 응력도 더 낮음.
 
-전치를 포함한 첫 번째 통합 SR로, 포스트 없는 엔도크라운 수복이 심한 손상 근관치료치에서 생체역학적으로 실행 가능하며 — 흔히 더 바람직한 — 보존적 기본 선택지임을 지지한다.
+전치와 구치를 함께 다룬 SR로, 포스트 없는 엔도크라운 수복이 심한 손상 근관치료치에서 생체역학적으로 실행 가능하며 — 흔히 더 바람직한 — 보존적 기본 선택지임을 지지한다.
 
 ## Summary
 
@@ -41,7 +41,7 @@ From a stress analysis perspective, endocrowns generated lower stresses in the r
 
 ## Key Contributions
 
-- Comprehensive SR across all tooth types (anterior + posterior) — first to include anterior teeth alongside molars and premolars
+- Comprehensive SR across all tooth types (anterior + posterior) — includes anterior teeth alongside molars and premolars
 - Demonstrates endocrown superiority in failure mode, not just fracture load
 - Stress-distribution data (FEA + experimental) shows endocrown reduces load on luting interface
 - Supports post-free rehabilitation as the default consideration for severely damaged ETT
