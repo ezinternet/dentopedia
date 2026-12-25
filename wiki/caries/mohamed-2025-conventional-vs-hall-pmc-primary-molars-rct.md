@@ -22,16 +22,16 @@ relations:
 ## Three-line Summary
 Abstract-only RCT (80 carious primary molars) comparing procedural experience outcomes of the Hall technique (HT) vs conventional technique (CT) for preformed metal crown (PMC) placement in children.
 
-HT required less than half the chair time vs CT (7.1±2.8 vs 17.4±2.9 min, p<0.001), caused significantly less child pain (p=0.03), and scored significantly better on all parental acceptability domains (ease, duration, satisfaction: all p<0.001).
+HT required less than half the chair time vs CT (7.1±2.8 vs 17.4±2.9 min, p<0.001), caused significantly less child pain (p=0.03), and was rated better by parents for ease, duration, satisfaction and willingness to repeat (all p<0.001), but not comfort (p=0.20).
 
-HT provides a substantially better procedural experience for both children and parents compared to CT, supporting its use as a first-choice approach in cooperative-challenged young children.
+HT provides a substantially better procedural experience for both children and parents compared to CT; this abstract-only report did not assess clinical success.
 
 ## 세줄요약
 abstract-only RCT (유구치 80개): 기성 금속관(PMC) 시술 시 Hall technique(HT) vs 전통 삭제 기법(CT) 비교 — 시술 경험 결과 평가.
 
-HT 의자 시간 절반 이하(7.1±2.8 vs 17.4±2.9분, p<0.001); 아동 통증 유의 감소(p=0.03); 부모 수용성(편의·소요시간·만족·재선택 의향) 모두 HT 유의 우위(p<0.001).
+HT 의자 시간 절반 이하(7.1±2.8 vs 17.4±2.9분, p<0.001); 아동 통증 유의 감소(p=0.03); 부모 평가는 편의·소요시간·만족·재선택 의향에서 HT 우위(p<0.001), 편안함은 차이 없음(p=0.20).
 
-비협조 아동·어린 소아에서 HT가 아동·부모 모두에게 훨씬 나은 시술 경험을 제공해 PMC 1차 선택지로 지지된다.
+HT가 시술 경험 면에서 유리; 초록만 확보한 보고이며 임상 성공률은 평가하지 않음.
 
 ## Summary
 
@@ -40,7 +40,7 @@ HT 의자 시간 절반 이하(7.1±2.8 vs 17.4±2.9분, p<0.001); 아동 통증
 
 According to PubMed, this RCT (80 carious primary molars) quantifies *why* the Hall technique is so attractive in practice — not survival (covered by [[caries/konukman-turker-2026-hall-vs-modified-hall-primary-molars-rct]]), but the chairside experience. The Hall technique (HT) took **7.1 ± 2.8 min versus 17.4 ± 2.9 min for the conventional technique (CT)** — under half the chair time (p<0.001). Children reported significantly **less pain** with HT (p=0.03), and while parent-rated comfort during the procedure did not differ (p=0.20), parents rated HT significantly better on procedural ease, treatment duration, satisfaction, and willingness to choose it again (all p<0.001). Operator-rated behaviour was comparable (positive: CT 65%, HT 85%).
 
-Clinically, this is the patient-experience case for HT: faster, less painful for the child, and more acceptable to parents — complementing the durability evidence and reinforcing HT as a practical first choice for cooperative-challenged young children. From the same group (Philip) as the companion survival trials.
+Clinically, this is the patient-experience case for HT: faster, less painful for the child, and more acceptable to parents — complementing the durability evidence though this abstract did not assess clinical success. From the same group (Philip) as the companion survival trials.
 
 ## Key Contributions
 
