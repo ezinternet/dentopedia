@@ -15,23 +15,23 @@ text_filename: ortu-2024-haas-expander-vs-elastodontic-crossbite.txt
 
 ## Why Ingested
 
-First head-to-head comparison we hold of an **elastodontic (myofunctional) device versus a rigid orthopaedic palatal expander (Haas)** for transverse maxillary deficiency in growing children — the authors note "there are no articles in the literature comparing the results obtained with elastodontic appliances and traditional orthopaedic appliances." It directly complements the sibling RCT [[wiki/orthodontics/myofunctional/ortu-2025-removable-devices-palatal-expansion-rct]] (removable elastodontic devices for palatal expansion) by adding a rigid-expander control arm, letting the wiki contrast functional vs skeletal expansion mechanisms and their equivalence on dentoalveolar transverse outcomes.
+Head-to-head comparison we hold of an **elastodontic (myofunctional) device versus a rigid orthopaedic palatal expander (Haas)** for transverse maxillary deficiency in growing children — the authors note "there are no articles in the literature comparing the results obtained with elastodontic appliances and traditional orthopaedic appliances." It directly complements the sibling RCT [[wiki/orthodontics/myofunctional/ortu-2025-removable-devices-palatal-expansion-rct]] (removable elastodontic devices for palatal expansion) by adding a rigid-expander control arm, letting the wiki contrast functional vs skeletal expansion mechanisms and their equivalence on dentoalveolar transverse outcomes.
 
 ## Three-line Summary
 
-Single-centre prospective comparative study (n=64, ages 7–8;
+Single-centre prospective comparative study (n=64, ages 7–8; 32 Eptamed Equilibrator elastodontic vs 32 Haas rapid palatal expander) in Class I crossbite patients, measuring transverse arch widths (IMW, ICW) by iTero scan at 12 months ; the paper calls itself observational yet also describes randomisation.
 
-32 elastodontic Equilibrator vs 32 Haas expander) finding **no statistically significant difference** in intermolar (IMW) or intercanine (ICW) width gain at 12 months — the two devices were equally effective, with the elastodontic device offering greater comfort and lower relapse/complication risk.
+No statistically significant between-device difference in intermolar (IMW) or intercanine (ICW) width gain at 12 months — no difference was detected; IMW increased more than ICW in both groups.
 
-(incomplete)
+The elastodontic device is a comfort- and compliance-favourable alternative to a rigid Haas expander for mild maxillary transverse constriction in growing children; skeletal versus dental expansion was not separated [inference].
 
 ## 세줄요약
 
-단일기관 전향적 비교연구(n=64, 7~8세;
+단일기관 전향적 비교연구(n=64, 7~8세; Eptamed Equilibrator 탄성교정장치 32명 vs Haas 급속구개확장장치 32명) — Class I 반대교합 환자에서 12개월 후 iTero 스캔으로 대구치간(IMW)·견치간(ICW) 폭경 측정. 논문은 관찰 연구라 하면서 무작위 배정도 기술해 설계가 불명확.
 
-탄성교정장치 Equilibrator 32명 vs Haas 확장장치 32명)에서 12개월째 상악 대구치간폭경(IMW)·견치간폭경(ICW) 증가량에 **통계적 유의차 없음** — 두 장치 효과는 동등하며, 탄성교정장치가 편안함·재발/합병증 측면에서 유리.
+12개월째 IMW·ICW 증가량에서 두 장치 간 통계적 유의차 없음(동등성 검정은 아님); 양 군 모두 IMW가 ICW보다 더 증가.
 
-(incomplete)
+탄성교정장치는 성장기 경도 상악 횡경 부족에서 Haas 대비 편안함·순응도 면에서 유리한 대안이나, 골격성 확장과 치성 확장은 구분해 평가하지 않음 [추론].
 
 ## 1. Document Information
 
@@ -45,7 +45,7 @@ Single-centre prospective comparative study (n=64, ages 7–8;
 
 ## 2. Key Contributions
 
-- First reported direct comparison of an **elastodontic device** (Eptamed Equilibrator, EQ Series 00) against a **rigid orthopaedic rapid palatal expander** (Haas) for transverse maxillary deficiency in growing patients.
+- Direct comparison of an **elastodontic device** (Eptamed Equilibrator, EQ Series 00) against a **rigid orthopaedic rapid palatal expander** (Haas) for transverse maxillary deficiency in growing patients.
 - Demonstrates **equivalence** of the two devices on dentoalveolar transverse gain (IMW, ICW) at 12 months — the elastodontic device achieves comparable expansion without the metal banded/bonded hardware, painful sutural distraction, or parental activation burden of the Haas.
 - Positions the elastodontic appliance as a comfort/compliance-favourable option for **mild maxillary constriction**, where dentoalveolar (not skeletal) expansion suffices, with claimed lower relapse risk via re-education of perioral/lingual function.
 
@@ -62,7 +62,7 @@ Single-centre prospective comparative study (n=64, ages 7–8;
 
 ## 4. Key Results and Benchmarks
 
-- **No statistically significant difference** between Haas and Eptamed groups in IMW or ICW at either T0 or T1 — the two devices were **equally effective**.
+- **No statistically significant difference** between Haas and Eptamed groups in IMW or ICW at either T0 or T1 — no difference was detected (not an equivalence test).
 - Baseline comparability: sex p = 1, age p = 0.143; IMW and ICW means/SD at T0 and T1 not statistically different between groups.
 - Group differences in IMW/ICW depended only on device type (after Wilcoxon control for sex/physiological growth).
 - **Intermolar width increased more than intercanine width** in both groups — attributed to posterior band anchorage promoting more distal enlargement (consistent with Boysen et al. and Petren et al.).
