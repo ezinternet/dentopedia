@@ -24,7 +24,7 @@ relations:
 
 Retrospective CBCT cross-sectional study (95 patients, 150 healthy maxillary first molars) mapping 3D alveolar bone anatomy: mean buccal plate 1.58 mm, palatal plate 1.34 mm, sinus floor-to-furcation 6.51 mm, and palatal root apex intruded deepest into the sinus (mean −2.2 mm vs MB −0.36 mm and DB +0.32 mm).
 
-The palatal root socket provides the densest and deepest apical anchorage target; approximately 32% of maxillary first molars were classified as contraindicated for immediate implant placement based on residual bone criteria.
+The least apical bone lay between the palatal root and the sinus floor; approximately 32% of maxillary first molars were classified as contraindicated for immediate implant placement based on residual bone criteria.
 
 A 3-tier decision framework (favorable/intermediate/contraindicated) keyed to sinus floor-to-apex, sinus floor-to-furcation, and inter-root distances with explicit numeric thresholds was proposed; healthy-molar-only sampling is the main limitation.
 
@@ -32,7 +32,7 @@ A 3-tier decision framework (favorable/intermediate/contraindicated) keyed to si
 
 후향적 CBCT 단면연구(환자 95명, 건강한 상악 제1대구치 150개): 평균 협측 골판 1.58 mm, 구개측 1.34 mm, 상악동저–치근분지부 6.51 mm이며, 구개측 치근단은 평균 −2.2 mm로 상악동에 가장 깊이 함입(MB −0.36, DB +0.32 mm보다 깊음).
 
-구개측 치근 소켓이 가장 조밀하고 깊은 고정 표적을 제공하며, 잔존골 기준으로 상악 제1대구치의 약 32%가 즉시 식립 금기로 판정되었다.
+치근단 잔존골은 구개측 치근과 상악동저 사이가 가장 적었고, 잔존골 기준으로 상악 제1대구치의 약 32%가 즉시 식립 금기로 판정되었다.
 
 상악동저–치근첨·치근분지부 거리, 치근간 거리에 기반한 3단계 의사결정 체계(양호/중간/금기)를 제안했으나, 건강한 대구치만 표본화한 점이 한계이다.
 
@@ -42,7 +42,7 @@ This CBCT morphometric study maps the 3-dimensional alveolar bone anatomy of 150
 
 ## Key Contributions
 
-- **Palatal root is the deepest sinus intruder** — the per-root vertical relations rank the palatal root apex (−2.2 mm) below MB and DB apices, anatomically grounding why the palatal root socket (deep, dense, central) is the preferred anchorage target for MFM IIP.
+- **Palatal root is the deepest sinus intruder** — the per-root vertical relations rank the palatal root apex (−2.2 mm) below MB and DB apices, which means the least apical bone lies beneath the palatal root; bone density was not measured.
 - **Buccal vs palatal plate asymmetry** — buccal plate is thicker (1.58 mm, 92% ≥1 mm) and a better gap-healing prognosis; the palatal plate is thinner and more often <1 mm.
 - **Socket dimensions** quantified at crest (7.3 × 10.5 mm), explaining the primary-stability challenge of molar IIP.
 - **3-tier decision framework** keyed to SF-to-apex, SF-to-furcation, and inter-root distance, with explicit numeric thresholds and a ~32% contraindication rate.
@@ -81,5 +81,5 @@ Stated prerequisites: ~5 mm residual apical bone height and, for a 4 mm implant,
 
 - [[immediate-implant/molar-septum/deporter-2021-cbct-immediate-maxillary-molar-implant]] — reinforces: CBCT-based residual-bone assessment for maxillary molar IIP; Matsuda supplies the per-root/palatal-root and plate-thickness dimensions behind that planning.
 - [[immediate-implant/molar-septum/milenkovic-2022-interradicular-septum-classification-iip]] — extends: inter-radicular septum classification for IIP anchorage; Matsuda quantifies socket width and inter-root distances that determine septum-based stability.
-- [[immediate-implant/molar-septum/liu-2024-maxillary-immediate-molar-palatal-root-socket]] — reinforces: the deepest/densest palatal root socket as anchorage target; Matsuda's −2.2 mm palatal-apex intrusion underpins that rationale.
+- [[immediate-implant/molar-septum/liu-2024-maxillary-immediate-molar-palatal-root-socket]] — related: palatal root socket as anchorage target; Matsuda's −2.2 mm palatal-apex intrusion marks its sinus constraint [inference].
 - [[immediate-implant/liu-2019-immediate-implant-transalveolar-sinus-elevation]] — relates: transalveolar sinus elevation at immediate maxillary molar sites, addressing the marginal-height "intermediate" cases Matsuda flags.
