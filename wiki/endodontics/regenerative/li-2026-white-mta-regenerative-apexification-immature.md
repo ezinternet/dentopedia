@@ -22,7 +22,7 @@ SR+MA (PROSPERO CRD420261337704; 15 studies including 4 RCTs) isolating White MT
 
 Pooled radiographic success was very high (0.99, 95% CI 0.96–1.00; very low GRADE certainty); platelet concentrate vs blood clot scaffold showed no significant difference (OR 3.56), but WMTA carried significantly higher tooth discolouration than alternative bioceramics (58.33% vs 7.69%, P=.01).
 
-WMTA remains effective but the discolouration disadvantage is clinically actionable in anterior/esthetic zones, where Biodentine or Totalfill should be preferred as the coronal barrier.
+WMTA remains effective but the discolouration disadvantage is clinically actionable in anterior/esthetic zones, where an alternative bioceramic such as Biodentine or Totalfill may be preferred (the 58.33% vs 7.69% figure comes from one study of Biodentine).
 
 ## 세줄요약
 
@@ -30,7 +30,7 @@ PROSPERO 등록 SR+MA(15편, RCT 4편): 미성숙 영구치 REP·apexification�
 
 방사선학적 성공 pooled 0.99(GRADE 매우낮음); 혈소판 농축물 vs 혈병 스캐폴드는 유의차 없음(OR 3.56); WMTA는 대체 bioceramic 대비 치아 변색 위험이 유의하게 높음(58.33% vs 7.69%, P=.01).
 
-WMTA는 효과적이나 전치부·심미 영역에서는 변색 위험을 고려해 Biodentine 또는 Totalfill을 관교 재료로 우선 선택해야 한다.
+WMTA는 효과적이나 전치부·심미 영역에서는 변색 위험을 고려해 Biodentine·Totalfill 같은 대체 바이오세라믹을 고려할 수 있다(58.33% vs 7.69%는 Biodentine 연구 1편의 수치).
 
 ## Summary
 
