@@ -31,7 +31,7 @@ relations:
 
 ## Three-line Summary
 
-Synthesis of two foundational narrative reviews (Koshy 2015; Ballo 2011) providing the mechanistic basis for the Sa 1–2 µm clinical optimum: surface modification taxonomy (additive / subtractive / material-modification) and the four-grade roughness continuum (smooth < 0.5 µm → moderately rough 1.0–2.0 µm optimal → rough > 2.0 µm) explain why SLA at Sa ~1.5–2 µm is the gold standard.
+Synthesis of two foundational narrative reviews (Koshy 2015; Ballo 2011) providing the mechanistic basis for the Sa 1–2 µm clinical optimum: surface modification taxonomy (additive / subtractive / material-modification) and the four-grade roughness continuum (smooth < 0.5 µm → moderately rough 1.0–2.0 µm optimal → rough > 2.0 µm) give the rationale for moderately rough surfaces such as SLA [inference].
 
 The molecular pivot point is the CXCR4/SDF-1α axis: anodically oxidized surfaces upregulate CXCR4 11-fold at 12 h vs machined surfaces, shifting the early inflammatory profile from TNF-α/IL-1β-dominated fibrinous response toward MSC recruitment and accelerated bone formation — the mechanistic WHY behind nanostructured/oxidized surface superiority.
 
@@ -39,7 +39,7 @@ HA coatings provide the highest early BIC via additive topology but carry delami
 
 ## 세줄요약
 
-두 기초 서술 고찰(Koshy 2015; Ballo 2011) 종합 — Sa 1–2 µm 임상 최적범위의 분자적 근거: 표면처리 3분류(첨가형·삭감형·재질변형)와 거칠기 4등급(smooth < 0.5 µm → 중간 거칠기 1.0–2.0 µm 최적 → rough > 2.0 µm) 프레임이 SLA(Sa ~1.5–2 µm)가 표준인 이유를 구조화.
+두 기초 서술 고찰(Koshy 2015; Ballo 2011) 종합 — Sa 1–2 µm 임상 최적범위의 분자적 근거: 표면처리 3분류(첨가형·삭감형·재질변형)와 거칠기 4등급(smooth < 0.5 µm → 중간 거칠기 1.0–2.0 µm 최적 → rough > 2.0 µm) 프레임으로 SLA 같은 중등도 거칠기 표면의 근거를 구조화 [추론].
 
 분자적 핵심은 CXCR4/SDF-1α 축: 양극산화 표면은 machined 대비 12시간에 CXCR4 발현 11배 상향 → 초기 염증 프로파일이 TNF-α/IL-1β 주도 섬유소 반응에서 간엽줄기세포 (MSC) 모집·가속 골형성으로 전환 — 나노구조·산화 표면 우월성의 분자적 WHY.
 
