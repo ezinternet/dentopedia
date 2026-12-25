@@ -26,7 +26,7 @@ Single-blinded RCT (n=38, 19 per arm; generalised stage III grade B/C periodonti
 
 Both arms achieved highly significant improvements in PPD, CAL, BOP, plaque index, and ~10-fold bacterial count reduction (all p<0.001 within groups); no statistically significant difference between LA and SA groups for any clinical, microbiological, or immunological outcome at 6 months.
 
-A single session of locally delivered piperacillin + tazobactam is a viable, systemically less burdensome alternative to a 7-day systemic antibiotic course, consistent with EFP 2020 antimicrobial stewardship guidance, though replication in larger trials and diverse populations is needed.
+A single session of locally delivered piperacillin + tazobactam may be a systemically less burdensome alternative to a 7-day systemic antibiotic course, though replication in larger trials and diverse populations is needed.
 
 ## 세줄요약
 
@@ -34,7 +34,7 @@ A single session of locally delivered piperacillin + tazobactam is a viable, sys
 
 양 군 모두 PPD·CAL·BOP·치면세균막·세균 수(~10배 감소) 유의하게 개선(모두 p<0.001); 6개월 시점에 두 군 간 모든 임상·미생물·면역 지표에서 유의한 차이 없음.
 
-국소 피페라실린+타조박탐 1회 투여는 전신 항생제 7일 요법과 동등한 효과를 보이며 EFP 2020 항생제 관리 지침에 부합하는 전신 부담이 적은 대안이나, 대규모 다기관 연구로 검증이 필요하다.
+국소 피페라실린+타조박탐 1회 투여는 전신 항생제 7일 요법과 유의차가 없어 전신 부담이 적은 대안이 될 수 있으나, 대규모 다기관 연구로 검증이 필요하다.
 
 ## Summary
 
@@ -47,7 +47,7 @@ At 6 months, both groups achieved highly significant improvements in PPD, CAL, B
 ## Key Contributions
 
 1. First RCT directly comparing local piperacillin + tazobactam vs systemic amoxicillin + metronidazole as NSPT adjuncts.
-2. Demonstrated equivalent PPD reduction (primary endpoint) and all secondary clinical/microbiological outcomes at 6 months — null hypothesis not rejected.
+2. Found similar PPD reduction (primary endpoint) and all secondary clinical/microbiological outcomes at 6 months — null hypothesis not rejected.
 3. Showed that full-mouth single-delivery local antibiotic protocol (all pockets ≥4 mm, single visit) can achieve results comparable to a 7-day systemic regimen.
 4. Confirmed GCF IL-17 and TNF-α are not useful markers for monitoring short-term periodontal treatment response.
 5. Provided rationale aligned with EFP 2020 antibiotic-stewardship framework: locally delivered alternatives may reduce systemic antibiotic resistance pressure while preserving clinical efficacy.
