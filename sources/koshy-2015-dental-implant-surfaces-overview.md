@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Narrative overview (2015) of titanium implant surface modification methods — additive (plasma spray, HA coating, calcium phosphate), subtractive (sandblasting, acid etching, anodization), and material-modification (laser, ion implantation) — cataloguing how macro/micro/nanotopography each influence osseointegration.
+Narrative overview (2015) cataloguing titanium implant surface modifications — additive (TPS, HA), subtractive (SLA, acid etching, anodization), and material-modification (laser, ion implantation) — and their macro/micro/nano roughness effects on osseointegration.
 
-(incomplete)
+SLA (sandblasted, large-grit, acid-etched) is a widely described subtractive surface; the review states that the peri-implantitis and ion-leakage risk of high roughness can be prevented by keeping moderate roughness of 1–2 µm; HA coatings provide early bone apposition but carry delamination risk long-term.
 
-(incomplete)
+Clinically, the transmucosal collar benefits from smooth surfaces to minimize plaque; poor bone quality is the main indication for rough-surfaced implants; bioactive coatings (BMP-2, RGD) represent an emerging frontier.
 
 ## 세줄요약
 
-서술 리뷰 (2015): 티타늄 임플란트 표면처리를 첨가형(플라즈마 스프레이, HA 코팅), 삭감형(샌드블라스팅, 산에칭, 양극산화), 재질변형(레이저, 이온주입) 세 축으로 체계화하고, 거시·미시·나노 표면거칠기가 골유착에 미치는 영향을 정리.
+서술 리뷰 (2015): 티타늄 임플란트 표면처리를 첨가형(TPS, HA 코팅), 삭감형(SLA, 산에칭, 양극산화), 재질변형(레이저, 이온주입)으로 체계화하고 거시·미시·나노 표면거칠기가 골유착에 미치는 영향을 정리.
 
-(incomplete)
+SLA(샌드블라스트·산부식)는 대표적 삭감형 표면; 높은 거칠기의 주위염·이온 용출 위험은 1–2 µm의 중등도 거칠기를 유지하면 예방할 수 있다고 기술; HA 코팅은 초기 골 부착에 유리하지만 장기 박리 위험 있음.
 
-(incomplete)
+임상적으로 경점막 칼라는 매끄럽게(플라크 억제), 거친 표면의 주 적응증은 불량한 골질; 성장인자(BMP-2, RGD) 생활성 코팅이 다음 프론티어.
 
 ## 1. Document Information
 
@@ -64,7 +64,7 @@ Narrative literature review drawing on published bench, animal, and clinical stu
 | Rough vs. smooth | Higher removal torque and BIC for rough (Wennerberg 1997, Wilke 1990, Johansson 1990) |
 | Macro Sa > 10 µm | Risk of peri-implantitis ↑; optimal moderate roughness 1–2 µm |
 | TPS | Ra ~7 µm; increases surface area; HA tends to delaminate |
-| SLA | Most widely studied combined approach; Sa ~1.5–2 µm; high BIC |
+| SLA | Combined blasting and acid etching (pits 1–2 µm, craters 20–25 µm) |
 | Anodization | Micropores 0.5–10 µm; Ca/P incorporation; Friatec/Nobel TiUnite |
 | Nanosurface | Altered protein adsorption, fibronectin conformation → improved cell adhesion |
 | HA coating | Promotes early bone apposition but long-term delamination concern |
