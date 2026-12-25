@@ -4,13 +4,11 @@ authors: Stephen J. Chu, Hanae Saito, Maurice A. Salama, David A. Garber, Henry 
 year: 2018
 doi: 10.11607/prd.3571
 category: [immediate-implant/esthetic-soft-tissue]
-source_collection: pubmed-abstract
-full_text: false
+pdf_path: /Users/oracleneo/llm-wiki/papers/chu-2018-flapless-postextraction-socket-implant-placement-part3-color.pdf
+pdf_filename: chu-2018-flapless-postextraction-socket-implant-placement-part3-color.pdf
+source_collection: external
 pmid: "29889914"
 ---
-
-> [!warning] Full text unavailable (2026-12-22)
-> The originally ingested PDF is not held in `papers/` and could not be re-obtained from OA/PMC full-text sources. This page remains a provenance-only record of the earlier ingest; numeric claims here and in the linked wiki page cannot be re-verified against the original (Rule #3) until the PDF is supplied.
 
 ## Why Ingested
 
@@ -34,10 +32,15 @@ Clinical implication: flapless immediate placement with an immediate screw-retai
 
 임상적 의미: 무판막 즉시식립과 즉시 나사고정 임시수복에서 점막 색은 대부분 지각 한계 안이었고 점막이 두꺼울수록 ΔE가 낮았으나, 사진 기반(분광광도계 아님)·n = 23·임시수복 없는 대조군 부재·PR 대 BGPR 유의성 검정 부재로 임시수복이나 골이식 효과로 귀속하기는 어렵다.
 
+## Key Quotes
+- "a sample of 23 patients who received either a provisional restoration alone or with bone grafting" — p. 2
+- "average color difference (ΔE) values for the two groups were 2.6 and 2.4 at 2.0 mm and 1.9 and 2.5 at 5.0 mm" — p. 2
+- "Approximately 80% of the sites were below the visibly perceptible threshold (ΔE = 3.1 ± 1.5)" — p. 2
+
 ## 1. Document Information
 - **Journal**: The International Journal of Periodontics & Restorative Dentistry 2018;38(4):509–516
 - **DOI**: 10.11607/prd.3571
-- **Institution**: New York University College of Dentistry (S.J. Chu, Tarnow; Ashman Department of Periodontology and Implant Dentistry / Prosthodontics); University of Maryland School of Dentistry (Saito, Reynolds); private practice (Salama, Garber, H. Salama); Columbia University (Sarnachiaro, Tarnow)
+- **Institution**: New York University College of Dentistry (S.J. Chu; Ashman Department of Periodontology and Implant Dentistry / Prosthodontics); University of Maryland School of Dentistry (Saito, Reynolds); private practice (Salama, Garber, H. Salama); Columbia University (Sarnachiaro, Tarnow)
 - **Article type**: Retrospective cross-sectional comparative cohort, labelled "pilot study"; Part 3 of the series (Part 1 = Tarnow 2014 ridge dimensional change; Part 2 = Chu 2015 soft tissue height/thickness; Part 1 not held in the wiki)
 - **Competing interests**: authors report none
 - **Note on the PDF**: the last page carries an unrelated Notice of Retraction for a different article (Rizzo et al, IJPRD 2018;38:423–429, transcrestal sinus lift); it has no bearing on this paper.
@@ -46,7 +49,7 @@ Clinical implication: flapless immediate placement with an immediate screw-retai
 - Adds a **color endpoint (ΔE, CIELAB)** to the flapless immediate-placement cohort series, which previously reported only ridge dimension (Part 1) and mucosal height/thickness (Part 2).
 - Reports a statistically significant inverse correlation between peri-implant soft tissue thickness and ΔE at 2.0 mm below the FGM (r = −0.47), independent of bone grafting.
 - Frames results against published thresholds: ΔE 3.1 ± 1.5 gingival perceptibility (Sailer), 8.06 clinically visible vs 5.34 invisible by spectrophotometry (Benic), 4.1–6.2 acceptability range for pink denture acrylic (Ren), 3.5 for tooth color.
-- Argues that the 5.0 mm site is unlikely to be visible in the smile (smile-line literature), so ΔE at 2.0 mm is the esthetically relevant measurement.
+- Argues that the 5.0 mm site is unlikely to be visible in the smile (smile-line literature), which suggests ΔE at 2.0 mm is the more esthetically relevant measurement [inference].
 
 ## 3. Methodology and Architecture
 - **Design**: Retrospective cross-sectional comparative cohort (pilot); two of the four Part 1/2 groups retained — PR and BGPR; the No-BGPR and BG groups (no provisional) were excluded because the provisional was considered the driver of ridge/soft-tissue stability.
@@ -63,7 +66,7 @@ Clinical implication: flapless immediate placement with an immediate screw-retai
 - **Mucosal thickness at 2.0 mm below FGM**: 2.62 mm (PR) vs 2.39 mm (BGPR).
 - **Correlation**: ΔE at 2.0 mm vs peri-implant soft tissue dimension r = −0.47 (P < .05) independent of grafting; ΔE at 5.0 mm not significantly correlated, attributed by the authors to several cases with ΔE > 4.2.
 - **Per-patient table (Table 1)** gives individual values; maxima include ΔE 6.9 (PR, 2.0 mm), 5.9 and 5.3 (BGPR, 2.0 mm), 6.4 and 5.9 (BGPR, 5.0 mm).
-- **Ingest-time recount of Table 1 (this wiki's arithmetic, not the authors')**: group means reproduce the reported PR/BGPR ΔE at 2.0 mm (2.56/2.45) and PR at 5.0 mm (1.94); BGPR at 5.0 mm computes to 2.35 (reported 2.5) and overall at 5.0 mm to 2.14 (reported 2.2). ΔE < 3.1 at 2.0 mm is 16/23 (70%), or 17/23 (74%) if ΔE = 3.1 counts, versus the reported > 78%; at 5.0 mm 19/22 (86%) matches. Table 1 holds 45 ΔE values (the text says "40 sites"); 44/45 are ≤ 6.2, matching the "98% acceptable" statement.
+- **Ingest-time recount of Table 1 (this wiki's arithmetic, not the authors') [calc]**: group means reproduce the reported PR/BGPR ΔE at 2.0 mm (2.56/2.45) and PR at 5.0 mm (1.94); BGPR at 5.0 mm computes to 2.35 (reported 2.5) and overall at 5.0 mm to 2.14 (reported 2.2). ΔE < 3.1 at 2.0 mm is 16/23 (70%), or 17/23 (74%) if ΔE = 3.1 counts, versus the reported > 78%; at 5.0 mm 19/22 (86%) matches. Table 1 holds 45 ΔE values (the text says "40 sites"); 43/45 (95.6%) are ≤ 6.2, which does not match the "98% acceptable" statement.
 - **Authors' conclusion**: > 80% of sites below the perception threshold; thickness correlates with ΔE independent of grafting; provisional restoration with flapless immediate placement associated with favorable ridge dimension, mucosal thickness gain and lower ΔE; long-term color stability needs further study.
 
 ## 5. Limitations and Future Work
@@ -72,7 +75,7 @@ Clinical implication: flapless immediate placement with an immediate screw-retai
 - **No comparator without a provisional restoration** (No-BGPR and BG groups were excluded), so the claim that provisionalization gives lower ΔE is not tested in this paper; no statistical test of PR vs BGPR ΔE is reported (2.6 vs 2.4 at 2.0 mm; 1.9 vs 2.5 at 5.0 mm).
 - **Measurement timing varied**: photographs taken at least 6 months (text also says 12 months in figure legends) after final restoration; no baseline or longitudinal color.
 - **Internal numeric inconsistencies** (see recount in Section 4): the proportion below ΔE 3.1 at 2.0 mm, the "40 sites" denominator and BGPR 5.0 mm mean do not fully match Table 1. Peri-implant thickness subgroup values (2.62 vs 2.39 mm) show PR thicker than BGPR, opposite in direction to Part 2's grafted-thicker finding, and Table 1 thickness has missing (NA) cases and a 9 mm outlier.
-- **Confounders not controlled**: restoration material (gold-plated ceramo-metal vs all-ceramic), screw vs cement retention, tooth position, phenotype, smoking.
+- **Confounders not controlled** [inference]: restoration material (gold-plated ceramo-metal vs all-ceramic), screw vs cement retention, tooth position, phenotype, smoking.
 - Authors call for further research on esthetic outcomes inclusive of color change relative to treatment rendered and long-term peri-implant soft tissue color stability.
 
 ## 6. Related Work
