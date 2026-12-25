@@ -21,7 +21,7 @@ tags: [arp, socket-preservation, dbbm, prf, collagen-plug, xenograft, ridge-pres
 > - **다발골(bundle bone)은 발치 후 필연적으로 소실**된다 — 협측 치조정은 다발골로만 구성되고 혈류가 치주인대(PDL)에서 오므로 발치가 이를 끊는다. 즉시식립 단독으로 막지 못함 (Araújo & Lindhe 2005).
 > - **발치 시 협측골 상태가 이식재 선택보다 강한 예후 예측인자** — Socket Type(ST) 분류(ST1A→ST3C)가 술식을 결정. ST1A(두꺼운 온전 골)는 ARP 이득 미미, ST1B부터 개입 필요 (Steigmann 2022).
 > - **CBCT 골오목(bone concavity) 기하가 GBR 흡수를 독립 예측** — 골오목 깊이(BCD) ≥ 1.03 mm, 각도(BCA) < 155.3°가 낮은 흡수와 상관(둘 다 p < 0.001); 나이·성별·임플란트 brand·재료는 비예측 (Gan 2023).
-> - **콜라겐 플러그 단독은 높이만 보존, 폭경은 못 지킨다** — 그 기전은 공간유지가 아니라 **혈병 안정화·혈관 scaffolding**(플러그는 ~15일에 흡수되나 보호 효과는 90일까지 지속; 토끼 micro-CT −4.6% vs 빈 소켓 −58.1%) (Nisar 2020, Covani 2022).
+> - **콜라겐 플러그+PRP는 높이만 보존, 폭경은 못 지킨다** — 그 기전은 공간유지가 아니라 **혈병 안정화·혈관 scaffolding**(플러그는 ~15일에 흡수되나 보호 효과는 90일까지 지속; 토끼 micro-CT −4.6% vs 빈 소켓 −58.1%) (Nisar 2020, Covani 2022).
 > - **이종골 추가가 보존을 양차원으로 확장** — Cerabone + PRF + 콜라겐 플러그로 폭경 손실 1.47 vs 2.75 mm (Kollati 2019); 콜라겐화 DBBM(DBBM-C)+유리치은이식(FGG) 봉합이 자연치유보다 만기 3 mm 폭 유지·치관부 1 mm 흡수 감소 (Kim 2024; DBBM-C 단독 우위는 미확인).
 > - **흡연자**: A-PRF가 콜라겐 플러그보다 연조직 폐쇄·치유지수 우월(p=0.012); 끈끈한 뼈(sticky bone)는 A-PRF 단독 대비 추가 이득 없음 → **성장인자 성분이 이득의 동력** (Alrayyes 2022).
 > - **임플란트 충분성(중요)**: DBBM ARP는 폭경을 평균 1.13 mm 늘리나(통계적 유의·임상적으로는 작음), 추가 GBR 없이 식립 가능한 확률은 직경별 6–19%(3.25 mm 19% / 4.0 mm 14% / 5.0 mm 6%) — 즉 약 **5명 중 4명은 식립 시 추가 골증대가 여전히 필요** (Fischer 2022).
@@ -48,7 +48,7 @@ tags: [arp, socket-preservation, dbbm, prf, collagen-plug, xenograft, ridge-pres
 
 Multi-paper synthesis (animal landmark, micro-CT, several RCTs, prospective split-mouth, narrative classification, retrospective cohorts, SR+MAs) on alveolar ridge preservation (ARP): ARP reduces but does not eliminate post-extraction ridge loss (untreated: ~50% horizontal, 30–40% vertical within 6–12 months; bundle bone loss is obligate and immediate implant placement alone cannot prevent it).
 
-Socket anatomy (ST classification, bone concavity depth/angle, socket integrity) is a stronger outcome predictor than graft material choice; collagen plug alone preserves height but not width; adding xenograft (DBBM/Bio-Oss Collagen) ± PRF addresses horizontal width (width loss 1.47 vs 2.75 mm with vs without, Kollati 2019); graft material and particle size are largely equivalent for dimension (DBBM ≈ autogenous DDM ≈ Bio-Oss Collagen); biologic efficacy favors rhBMP-2 over L-PRF (Alavi 2024 SR+MA, 29 RCTs); GBR and Socket Seal (collagen matrix) both significantly preserve buccal ridge height vs unassisted healing, but neither prevents horizontal width loss (~2.2 mm, n.s.), and GBR is superior for socket area preservation (−4% vs −13%, p=0.01) and implant dehiscence reduction (57% vs 85%, p=0.03) (MacBeth 2022 RCT, n=42).
+Socket anatomy (ST classification, bone concavity depth/angle, socket integrity) is a stronger outcome predictor than graft material choice; collagen plug + PRP preserves height but not width; adding xenograft (DBBM/Bio-Oss Collagen) ± PRF addresses horizontal width (width loss 1.47 vs 2.75 mm with vs without, Kollati 2019); graft material and particle size are largely equivalent for dimension (DBBM ≈ autogenous DDM ≈ Bio-Oss Collagen); biologic efficacy favors rhBMP-2 over L-PRF (Alavi 2024 SR+MA, 29 RCTs); GBR and Socket Seal (collagen matrix) both significantly preserve buccal ridge height vs unassisted healing, but neither prevents horizontal width loss (~2.2 mm, n.s.), and GBR is superior for socket area preservation (−4% vs −13%, p=0.01) and implant dehiscence reduction (57% vs 85%, p=0.03) (MacBeth 2022 RCT, n=42).
 
 DBBM-based ARP significantly improves ridge width (mean +1.13 mm, SR+MA) but probability of augmentation-free implant placement remains only 6–19% (Fischer 2022); volumetrically 73–98% of sites remain implant-placeable after ARP; the clinical value is reducing defect complexity and GBR scope at implant time, not guaranteeing augmentation-free placement.
 
@@ -56,7 +56,7 @@ DBBM-based ARP significantly improves ridge width (mean +1.13 mm, SR+MA) but pro
 
 다편 종합 — 발치와 보존술(Alveolar Ridge Preservation, ARP)은 발치 후 치조제 손실을 줄이지만 없애지는 못함(무처치 시 수평 ~50%·수직 30–40% 손실; 다발골(bundle bone) 소실은 필연적이며 즉시식립 단독으로도 막지 못함).
 
-소켓 해부(ST 분류·골오목 깊이/각도·소켓 무결성)가 이식재 선택보다 강한 예후 예측인자; 콜라겐 플러그 단독은 높이만 보존·폭경 불충분; 이종골(DBBM/Bio-Oss Collagen) ± PRF 추가로 폭경 개선(Kollati 2019 1.47 vs 2.75 mm); GBR과 소켓씰(SS, 콜라겐 기질) 모두 협측 치조정 높이 유의 보존하나 수평폭경 감소(~2.2 mm)는 두 술식 모두 차이 없음 — GBR이 소켓 단면적 보존(−4% vs 대조 −13%, p=0.01)·임플란트 dehiscence 감소(57% vs 85%, p=0.03)에서 우월(MacBeth 2022 RCT, n=42); 재료·입자크기는 차원 보존에서 등가; 생물학적 보강은 rhBMP-2>L-PRF(Alavi 2024 SR+MA); 두꺼운 협측골에서 콜라겐화 이종골 위 추가 비가교막은 이득 없음(Khehra 2025).
+소켓 해부(ST 분류·골오목 깊이/각도·소켓 무결성)가 이식재 선택보다 강한 예후 예측인자; 콜라겐 플러그+PRP는 높이만 보존·폭경 불충분; 이종골(DBBM/Bio-Oss Collagen) ± PRF 추가로 폭경 개선(Kollati 2019 1.47 vs 2.75 mm); GBR과 소켓씰(SS, 콜라겐 기질) 모두 협측 치조정 높이 유의 보존하나 수평폭경 감소(~2.2 mm)는 두 술식 모두 차이 없음 — GBR이 소켓 단면적 보존(−4% vs 대조 −13%, p=0.01)·임플란트 dehiscence 감소(57% vs 85%, p=0.03)에서 우월(MacBeth 2022 RCT, n=42); 재료·입자크기는 차원 보존에서 등가; 생물학적 보강은 rhBMP-2>L-PRF(Alavi 2024 SR+MA); 두꺼운 협측골에서 콜라겐화 이종골 위 추가 비가교막은 이득 없음(Khehra 2025).
 
 DBBM 기반 ARP는 폭경 평균 +1.13 mm 개선하나 추가 골증대 없는 식립 확률은 6–19%에 불과(Fischer 2022); 체적상 73–98%는 식립 가능; ARP의 임상 가치는 "골증대 회피 보장"이 아니라 결손 복잡도 감소·GBR 범위 축소다.
 
@@ -72,7 +72,7 @@ DBBM 기반 ARP는 폭경 평균 +1.13 mm 개선하나 추가 골증대 없는 �
 
 4. **Pre-operative bone concavity geometry independently predicts GBR resorption outcomes.** Bone concavity depth (BCD) ≥1.03 mm and bone concavity angulation (BCA) <155.3° each correlate with significantly lower graft resorption rates (r = −0.872 and 0.686, respectively; both p<0.001). Age, gender, implant brand, and material are non-predictive (Gan et al. 2023).
 
-5. **Collagen plug alone prevents vertical crest loss but not horizontal width loss.** In a split-mouth prospective study, collagen plug + PRP significantly preserved crestal bone height vs. extraction alone at 3 and 6 months (p<0.001), but did not preserve alveolar ridge width (p>0.05 at all time-points) (Nisar et al. 2020). This dimension-specific limitation is clinically determinative: plug-only strategies are insufficient whenever horizontal ridge volume is required for implant placement.
+5. **Collagen plug + PRP prevents vertical crest loss but not horizontal width loss.** In a split-mouth prospective study, collagen plug + PRP significantly preserved crestal bone height vs. extraction alone at 3 and 6 months (p<0.001), but did not preserve alveolar ridge width (p>0.05 at all time-points) (Nisar et al. 2020). This dimension-specific limitation is clinically determinative: plug strategies without particulate graft are insufficient whenever horizontal ridge volume is required for implant placement.
 
 6. **The primary mechanism of collagen plug benefit is clot stabilization and early vascular scaffolding, not physical space maintenance.** Micro-CT in rabbits (n=36, 6 sacrifice time-points over 90 days) showed collagen plug sockets lost only −4.6% bone volume vs −58.1% in empty controls at 90 days. Critically, the volumetric protection persisted well beyond collagen resorption (~day 15) — the material's value is biological, not structural (Covani et al. 2022).
 
@@ -106,7 +106,7 @@ Post-extraction loss starts with irreversible bundle-bone resorption, and the co
 
 ### Axis 3 — Graft Material Selection and Dimensional Outcomes
 
-Collagen plugs preserve crestal height but not width, whereas particulate grafts with a membrane or sealing extend preservation to both dimensions; no technique prevents all horizontal loss, and residual volume loss runs about 3–18% by site (Hartmann 2026). Graft type, particle size, and open versus closed healing are largely equivalent levers next to socket integrity. Full synthesis: [[overviews/socket-preservation-graft-material-dimensional-outcomes-overview]].
+Collagen plugs (with PRP) preserve crestal height but not width, whereas particulate grafts with a membrane or sealing extend preservation to both dimensions; no technique prevents all horizontal loss, and residual volume loss runs about 3–18% by site (Hartmann 2026). Graft type, particle size, and open versus closed healing are largely equivalent levers next to socket integrity. Full synthesis: [[overviews/socket-preservation-graft-material-dimensional-outcomes-overview]].
 
 ### Axis 4 — PRF Adjunct: Role and Limits
 
@@ -176,7 +176,7 @@ A socket with delayed or absent healing is a diagnostic problem before it is a g
 - [[bone-regeneration/ridge-preservation/steigmann-2022-socket-buccal-bone-classification]] — ST1–ST3 classification and decision tree; primary anatomy-based ARP selection tool
 - [[bone-regeneration/gan-2023-alveolar-bone-morphology-gbr-anterior-maxilla]] — BCD/BCA CBCT predictors; threshold values for graft resorption prediction
 - [[bone-regeneration/ridge-preservation/covani-2022-alveolar-bone-remodeling-collagen-socket]] — micro-CT collagen plug mechanism (clot stabilization, not space maintenance); explains timing of benefit
-- [[bone-regeneration/ridge-preservation/nisar-2020-collagen-plug-socket-preservation]] — collagen plug + PRP: height ✓, width ✗; defines the ceiling of plug-only ARP
+- [[bone-regeneration/ridge-preservation/nisar-2020-collagen-plug-socket-preservation]] — collagen plug + PRP: height ✓, width ✗; defines the ceiling of plug-based ARP without particulate graft
 - [[bone-regeneration/ridge-preservation/kollati-2019-cerabone-prf-socket-preservation-rct]] — Cerabone + PRF + collagen plug RCT; xenograft upgrade extends ARP to bidimensional
 - [[bone-regeneration/ridge-preservation/alrayyes-2022-prf-socket-preservation-smokers-rct]] — A-PRF in smokers; collagen plug insufficient in high-risk population
 - [[bone-regeneration/ridge-preservation/friedmann-2020-rclc-membrane-open-healing-ridge-preservation]] — pilot prospective (n=18 pts, 20 sockets); RCLC (OSSIXPlus) open healing without primary closure — 100% implant-placeable at 4 mo without augmentation, keratinized mucosa preserved at original position; procedural alternative to coronal-advancement closure within Axis 3
@@ -236,9 +236,9 @@ A socket with delayed or absent healing is a diagnostic problem before it is a g
 
 > **모범답안**: **오해를 유발하는 설명이다 — ARP의 가치는 "골증대 회피 보장"이 아니라 결손 복잡도 감소다.** Fischer 2022에서 DBBM ARP는 폭경을 평균 1.13 mm 늘리지만, 추가 GBR 없이 임플란트 식립 가능한 확률은 직경별 6–19%에 그쳤다(3.25 mm 19%, 4.0 mm 14%, 5.0 mm 6%). 즉 **5명 중 약 4명은 식립 시 추가 골증대가 여전히 필요하다.** 이 오버뷰의 환자 동의 틀: ARP의 실제 이득은 ① 무처치 시 발생할 더 큰 결손(수평 ~50%, 수직 30–40% 손실)을 막아 ② 식립 시 골증대의 **범위를 줄이고 복잡도를 낮추는 것** — 이 점을 명확히 설명해야 한다. "추가 골이식이 필요 없다"는 표현은 삭제해야 한다.
 
-**Q2.** 상악 전치부 발치 후 콜라겐 플러그만 넣고 치유시켰습니다. 6개월 후 평가에서 치조정 높이는 유지됐는데 협설 폭이 현저히 줄었습니다. 왜 이런 결과가 나왔고 어떻게 했어야 했습니까? *(근거: Nisar 2020, Covani 2022, Kollati 2019 — 콜라겐 플러그의 한계)*
+**Q2.** 상악 전치부 발치 후 PRP를 적신 콜라겐 플러그만 넣고 치유시켰습니다. 6개월 후 평가에서 치조정 높이는 유지됐는데 협설 폭이 현저히 줄었습니다. 왜 이런 결과가 나왔고 어떻게 했어야 했습니까? *(근거: Nisar 2020, Covani 2022, Kollati 2019 — 콜라겐 플러그의 한계)*
 
-> **모범답안**: **콜라겐 플러그는 높이는 보존하지만 폭경 유지 능력이 없다 — 이종골 추가가 필요했다.** 이 오버뷰에서 콜라겐 플러그의 기전은 공간 유지가 아니라 **혈병 안정화·혈관 scaffolding**이다(플러그는 ~15일에 흡수되지만 보호 효과는 90일까지 지속). 토끼 micro-CT: 협측 부피 손실 −4.6%(플러그) vs −58.1%(빈 소켓)로 높이 보존 효과는 있으나, 폭경 유지 메커니즘은 없다. 이종골 추가 시: Cerabone+PRF+콜라겐 플러그 = 폭경 손실 1.47 vs 2.75 mm(Kollati 2019) — 이종골이 공간유지 역할을 담당한다. 심미부 ARP에서는 **높이 보존(콜라겐 플러그) + 폭경 유지(이종골)** 두 목표를 분리해 재료를 선택해야 한다.
+> **모범답안**: **콜라겐 플러그(+PRP)는 높이는 보존하지만 폭경 유지 능력이 없다 — 이종골 추가가 필요했다.** 이 오버뷰에서 콜라겐 플러그의 기전은 공간 유지가 아니라 **혈병 안정화·혈관 scaffolding**이다(플러그는 ~15일에 흡수되지만 보호 효과는 90일까지 지속). 토끼 micro-CT: 협측 부피 손실 −4.6%(플러그) vs −58.1%(빈 소켓)로 높이 보존 효과는 있으나, 폭경 유지 메커니즘은 없다. 이종골 추가 시: Cerabone+PRF+콜라겐 플러그 = 폭경 손실 1.47 vs 2.75 mm(Kollati 2019) — 이종골이 공간유지 역할을 담당한다. 심미부 ARP에서는 **높이 보존(콜라겐 플러그) + 폭경 유지(이종골)** 두 목표를 분리해 재료를 선택해야 한다.
 
 **Q3.** 상악 전치부 즉시식립 후 1년 뒤 협측 볼록도(buccal convexity)가 불량합니다. 사전에 ARP를 했더라면 이 결과를 피할 수 있었을까요? *(근거: Strauss 2024 — 식립 시 동시 GBR이 최강 인자)*
 
