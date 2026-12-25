@@ -41,8 +41,8 @@ UDP는 임피던스 유도 방전으로 수성 근관 환경 내 40°C 미만에
 ## 2. Key Contributions
 
 1. **First prospective clinical RCT** evaluating underwater discharge plasma (UDP) as a root canal irrigant in human patients.
-2. Demonstrated that UDP achieves **short-term clinical efficacy and safety comparable to 6% NaOCl** — VAS pain and PAI healing outcomes non-inferior at all time points.
-3. Validated **real-time impedance feedback safety mechanism** (cutoff >5000 Ω) that prevents thermal injury; no thermal damage reported in any UDP case.
+2. Demonstrated that UDP achieves **short-term clinical efficacy and safety comparable to 6% NaOCl** — no significant difference in VAS pain or PAI healing (non-inferiority not tested).
+3. Used a **real-time impedance feedback safety mechanism** (cutoff >5000 Ω), not separately tested; no thermal damage reported in any UDP case.
 4. Quantified 4-month healing rates: UDP 71.4% vs. NaOCl 92.9% (p=0.326, not significant) — numerically lower for UDP, warranting larger trials.
 5. Positioned UDP device (PLAZEN RCT®; Dentory, Seoul) as a biocompatible alternative with acceptable safety profile for clinical use.
 
@@ -86,7 +86,7 @@ UDP는 임피던스 유도 방전으로 수성 근관 환경 내 40°C 미만에
 
 **Inter-rater reliability**: Quadratic-weighted κ=0.721 (substantial agreement) for PAI radiographic readings.
 
-**Safety**: No adverse effects or thermal damage reported in UDP group. Impedance feedback system successfully prevented overheating.
+**Safety**: No adverse effects or thermal damage reported in UDP group. The impedance cutoff itself was not separately tested.
 
 ## 5. Limitations and Future Work
 
@@ -104,7 +104,7 @@ UDP는 임피던스 유도 방전으로 수성 근관 환경 내 40°C 미만에
 - Non-thermal plasma (NTP) antimicrobial effects vs. E. faecalis and C. albicans (cited prior in vitro evidence).
 - PAI scoring system: Ørstavik et al. (PAI 1–5 classification).
 - ESE S3 clinical practice guidelines: pain and PAI as core post-treatment outcome parameters.
-- Hallym University / Dentory (Seoul) — device developed and studied at same institution (potential COI).
+- Device: PLAZEN RCT® (Dentory, Seoul). Authors declare no conflicts of interest; funded by a MOHW/KHIDI program evaluating domestic medical devices in hospitals.
 
 ## 7. Glossary
 
