@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Retrospective case series (n=30 sites, 28 patients) comparing implants placed within vs.
+Retrospective case series (30 ARP sites, 28 patients; Seoul, single clinic) comparing implants placed entirely within vs. extending up to 3 mm beyond an ARP graft boundary, with follow-up to 10 weeks post-placement.
 
-beyond ARP boundaries: beyond-ARP group showed higher insertion torque (33.33 vs.
+Extending beyond the ARP boundary nearly doubled insertion torque (33.33 vs. 17.08 Ncm, p=0.018), but 10-week ISQ was not significantly different between groups (80.66 vs. 76.44); a moderate positive torque–ISQ correlation was observed (r=0.415, p=0.023); one of the 30 implants (within-ARP group) failed 2 years after loading.
 
-17.08 Ncm) but equivalent ISQ at 10 weeks (80.66 vs. 76.44).
+ARP grafted sites (DBBM-C + collagen membrane) reached similar 10-week ISQ even when the implant remains entirely within the graft — the initial torque advantage of native bone engagement disappears by 10 weeks, distinguishing primary from secondary stability.
 
 ## 세줄요약
 
-후향적 증례연구(30부위, 28명): ARP 경계 초과 임플란트는 삽입 토크가 높았으나(33.33 대 17.08 Ncm), 10주 ISQ는 두 군 간 유의한 차이 없음(80.66 대 76.44).
+후향적 증례연구(30부위, 28명; 서울 단일 클리닉): 치조제보존술(Alveolar Ridge Preservation, ARP) 이식재 경계 이내 대 경계 외 3 mm까지 임플란트 배치를 10주 추적 비교하였다.
 
-(incomplete)
+경계 초과군의 삽입 토크(IT)가 약 2배 높았으나(33.33 vs. 17.08 Ncm, p=0.018), 10주 ISQ는 유의 차이 없었고(80.66 vs. 76.44), 토크-ISQ 중등도 양의 상관(r=0.415, p=0.023); 30개 중 1개(ARP 경계 이내 군)는 부하 2년 뒤 실패.
 
-(incomplete)
+ARP(DBBM-C + 콜라겐 막) 이식 부위는 원래 골 접촉 없이도 10주 ISQ가 비슷한 수준에 도달 — 10주 시점에 초기 토크 이점이 사라지므로 삽입 토크(1차 안정성)와 ISQ(2차 안정성)를 구분해야 한다.
 
 ## 1. Document Information
 
@@ -78,7 +78,7 @@ beyond ARP boundaries: beyond-ARP group showed higher insertion torque (33.33 vs
 - **Bone quality**: both groups predominantly type 3 (75–72.2%) and type 4 (25–27.8%); no type 1 or 2
 - **Insertion torque–ISQ correlation**: r=0.415, R²=0.172, 95%CI 0.028–0.345, p=0.023 (moderate positive)
 - **Failure**: 1 implant failure in within-ARP group (insertion torque 10 Ncm, ISQ 72.5 at 10w; failed at 2 years after loading)
-- **Survival**: 29/30 implants survived through prosthetic delivery
+- **Survival**: 29/30 implants survived; the one failure (within-ARP group) showed mobility 2 years after prosthesis delivery
 
 ## 5. Limitations and Future Work
 
