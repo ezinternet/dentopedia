@@ -14,19 +14,19 @@ Paediatric HVGIC-vs-composite evidence for the GIC cluster; supports [[glass-ion
 
 ## Three-line Summary
 
-SR of 4 clinical trials finding no significant difference between HVGIC and composite resin in primary-teeth restorations.
+Systematic review of 4 clinical trials (3 RCTs + 1 non-RCT; major databases 2000–2021; children aged 3–13) comparing high-viscosity GIC (HVGIC) vs direct composite resin (CR) for single- and multi-surface cavities in primary teeth.
 
-(incomplete)
+No statistically significant difference between HVGIC and CR was found in any included study; the wider literature reports contradictory durability findings for primary-teeth restorations.
 
-(incomplete)
+The key limitation is the very small evidence base (only 4 trials), preventing definitive material recommendation; non-inferiority was not tested, though HVGIC is a reasonable option [inference] where moisture control and ease of placement are clinical priorities.
 
 ## 세줄요약
 
-SR of 4 임상적 (Clinical) trials finding no significant difference between HVGIC and composite resin in primary-teeth restorations.
+유치 단면·다면 와동에서 HVGIC vs 직접 레진(CR)을 비교한 임상시험 4편(RCT 3편+비무작위 1편; 2000–2021; 3–13세) SR.
 
-(incomplete)
+포함된 모든 연구에서 HVGIC와 CR 간 통계적 유의차 없음; 광범위한 문헌은 유치 수복 내구성에서 상반된 결과를 보고함.
 
-(incomplete)
+임상시험 4편이라는 매우 작은 근거 기반이 핵심 한계; 비열등성은 검정되지 않았으며, 방습·조작 편의가 중요한 환경에서 HVGIC는 고려할 만한 선택 [추론].
 
 ## 1. Document Information
 Int J Clin Pediatr Dent 2024; 17(2): 101–108. DOI 10.5005/jp-journals-10005-2757. Open access (CC BY). Government Dental College & Hospital, Nagpur, India.
