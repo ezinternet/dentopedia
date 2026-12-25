@@ -75,11 +75,11 @@ Material is removed to create microtopography. These are the most clinically dom
 | Method | Roughness | Mechanism |
 |---|---|---|
 | Grit blasting (Al₂O₃, TiO₂) | Sa 0.5–2.0 µm | Mechanical abrasion; peak at Sa ~1.5 µm for removal torque |
-| Acid etching (H₂SO₄/HCl) | < 1 µm | Creates micropits 0.5–3 µm; removes surface oxide contaminants |
+| Acid etching (H₂SO₄/HCl) | < 1 µm | Creates micropits 0.5–2 µm; removes surface oxide contaminants |
 | SLA (combined) | Sa ~1.5–2 µm | Sequential grit-blast then acid-etch; micro + submicro dual scale |
 | Anodization | 0.5–10 µm pores | Electrochemical TiO₂ thickening; incorporates Ca/P; fundamentally changes surface chemistry |
 
-SLA is the dominant clinical surface because the sequential process creates a dual-scale topography: large pits (from blasting, ~10–20 µm) nested with smaller micropits (from acid etching, 1–3 µm). This hierarchical structure maximizes cell contact area across both the cell body (10–20 µm scale) and cell foot processes/filopodia (1–3 µm scale).
+SLA is the dominant clinical surface because the sequential process creates a dual-scale topography: large pits (blast craters, 20–25 µm) nested with smaller micropits (from acid etching, 1–2 µm; Koshy 2015). This hierarchical structure maximizes cell contact area across both the cell body (10–20 µm scale) and cell foot processes/filopodia (micropit scale).
 
 Anodization warrants special attention as it is the only subtractive method that also fundamentally alters surface chemistry: it grows a thick crystalline TiO₂ layer (up to 1000 nm, vs native 2–10 nm amorphous TiO₂) with incorporated Ca and P ions. This chemistry change — not just topography — is the substrate for the CXCR4/SDF-1α molecular findings described in Axis 2.
 
