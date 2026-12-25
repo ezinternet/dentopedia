@@ -19,19 +19,19 @@ text_filename: koyama-2025-single-vs-two-implant-mandibular-overdenture-sr-ma.tx
 
 ## Three-line Summary
 
-SR+MA of 17 RCTs comparing single (1-IOD) vs two (2-IOD) implant mandibular overdentures: no difference in implant survival through 5 years, but denture fracture, denture remake, and metal-housing reattachment are ~2× more frequent with 1-IOD.
+PRISMA SR+MA of 17 RCTs (12–60 months follow-up, PROSPERO CRD420250644169) comparing single midline implant (1-IOD) versus two-implant (2-IOD) mandibular overdentures on implant survival and prosthetic complications.
 
-(incomplete)
+Implant survival did not differ significantly at 1, 3, and 5 years across all loading-protocol subgroups; however, 1-IOD carried approximately 2× higher risk of denture fracture (5Y RR 2.10), denture remake (5Y RR 2.57), and metal-housing reattachment (5Y RR 2.31), while relining and O-ring replacement were not significantly different.
 
-(incomplete)
+The complication disparity without a mobility difference points to reduced structural strength under the single-implant fulcrum as the mechanism — a metal reinforcement framework is recommended for 1-IOD, and this SR updates an earlier finding that had shown better survival for 1-IOD (no longer supported with post-2017 RCTs included).
 
 ## 세줄요약
 
-하악 단일(1-IOD) vs 2개(2-IOD) 임플란트 오버덴쳐를 비교한 17편 RCT SR+MA — 5년까지 임플란트 생존율은 차이 없으나, 의치 파절·재제작·메탈하우징 재부착 같은 보철 합병증은 1-IOD에서 약 2배 더 잦다.
+PRISMA 체계적 문헌고찰 + 메타분석 (SR+MA), 17편 RCT (12–60개월, PROSPERO CRD420250644169): 단일 정중부 임플란트 오버덴처 (1-IOD) vs 2개 임플란트 오버덴처 (2-IOD) 비교.
 
-(incomplete)
+임플란트 생존율은 1·3·5년 모두 유의한 차이 없음(로딩 프로토콜 하위군 포함); 그러나 1-IOD에서 의치 파절(5Y RR 2.10)·재제작(5Y RR 2.57)·메탈하우징 재부착(5Y RR 2.31) 모두 약 2배 높음; 리라이닝·O-ring 교체는 차이 없음.
 
-(incomplete)
+이동성 차이 없이 구조 강도 저하(단일 지지점 지렛대 효과)가 파절 기전으로 해석 — 금속 프레임워크 보강 권고; 1-IOD 생존율 우위를 보고한 이전 SR은 최신 RCT 추가 후 근거 소실.
 
 ## 1. Document Information
 
@@ -48,7 +48,7 @@ SR+MA of 17 RCTs comparing single (1-IOD) vs two (2-IOD) implant mandibular over
 ## 2. Key Contributions
 
 - First MA to update the 1-IOD vs 2-IOD comparison with the most recent RCTs (published since 2017), overturning an earlier SR (Ahmed et al.) that had reported higher implant survival for 1-IOD.
-- Quantifies that **implant survival is equivalent** between 1- and 2-IOD at 1, 3, and 5 years — including across loading-protocol subgroups (immediate/early/conventional).
+- Quantifies that **implant survival does not differ significantly** between 1- and 2-IOD at 1, 3, and 5 years — including across loading-protocol subgroups (immediate/early/conventional).
 - Quantifies the **prosthetic-complication penalty of 1-IOD**: denture fracture (5Y RR 2.10), new denture fabrication (5Y RR 2.57), and metal-housing reattachment (3Y RR 2.29; 5Y RR 2.31) are all ~2× more frequent than 2-IOD.
 - Shows that **relining and O-ring replacement frequencies do NOT differ** between groups, supporting a structural-strength (not mobility) explanation for the extra fractures and a metal-framework reinforcement recommendation for 1-IOD.
 
