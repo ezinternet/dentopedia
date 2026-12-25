@@ -26,7 +26,7 @@ tags: [emergence-profile, critical-contour, subcritical-contour, customized-heal
 > - 실행 장치 2 (azpiazu-flores 2025, case report): **3D 프린팅 출현윤곽 성형체(EPF)**를 규격 티타늄 치유지대주에 장착 — 연조직 성형 + 구강스캐너(IOS) 등록을 동시 수행(scan body 대체), 임시지대주 나사 불필요, 수평골결손 대구치를 협측 이식 없이 심미 수복.
 > - 공유 어휘: 임계/준임계윤곽(Su 2010), dual-zone(Chu 2012)이 core 3편의 공통 언어 — **최종 크라운이 아니라 임시보철·치유지대주가 1차 연조직 성형 도구**라는 합의.
 > - 주변 근거 (han 2025, prospective n=20): dual-thread 상악 심미대 즉시식립 — 성공 85%/생존 100%, ISQ 70일에 >70, **중안면 퇴축 1.86→1.21 개선**, 1년 협측골 두께 −0.34~−0.48mm; 출현윤곽 설계가 아니라 macrodesign·1차안정성 축.
-> - 주변 근거 (lim 2022, animal, 개 5마리): 즉시식립 협측 gap에서 **결합조직이식(SCTG) 단독이 치관측 점막 최우수**(MM-IS 1.99mm), GBR은 견부 하방에만 작용, **GBR+SCTG 병용은 오히려 최저(1.24mm, 비가산적)** — 단 모두 NS(underpowered).
+> - 주변 근거 (lim 2022, animal, 개 5마리): 즉시식립 협측 gap에서 **결합조직이식(SCTG) 단독이 치관측 점막이 가장 두꺼운 경향**(MM-IS 1.99mm), GBR은 견부 하방에만 작용, **GBR+SCTG 병용은 오히려 최저(1.24mm, 비가산적)** — 단 모두 NS(underpowered).
 > - 임상 bottom line: 견부 상방 연조직 두께·출현윤곽은 능동적으로 지지·복제해야 하는 **labile 차원**이고 유두·치은연은 상대적으로 안정 → **osseous가 아니라 connective/맞춤윤곽이 심미대 value-add**.
 > - **신규 SR+MA (rios-osorio 2025, 17편 RCT)**: 이종 콜라겐 매트릭스(XCM)를 비가교/가교로 분리 분석 — **비가교 XCM*은 CTG 대비 점막두께(MT) 열위**(MD −0.27mm, P=0.01)이나 **가교형 VCMX는 CTG와 동등**(MD 0.02mm, P=0.83); 각화점막폭(KMW)은 **FGG가 XCM* 대비 우위**(MD +1.47mm, P=0.0006) — 이전까지 case-level 근거만 있던 "연조직 성형 재료" 축에 최초로 근거강함 등급 자료 추가.
 > - 재료 선택의 임상적 의미: 준임계윤곽(Zone2, gomez-meda) 부위 볼륨 확보에 자가이식(CTG)이 여전히 최우선이나, **가교형 XCM(VCMX)은 공여부 이환 없이 동등한 볼륨 결과**를 낼 수 있어 맞춤 치유지대주·EPF와 병용 시 자가이식 대체 옵션이 됨.
@@ -76,7 +76,7 @@ Five further papers extend this arc along three lines. On the **material-choice 
 
 5a. **The same interim-device principle extends beyond implants — to an ovate pontic over a preserved socket (added 2026-11-24).** Kim et al. (2026) report two anterior cases: an immediate implant with a chairside flowable-resin customized healing abutment left unadjusted for 3 months, and a tooth-supported FDP whose PMMA ovate pontic extended ~3 mm into a grafted socket (0.25 g Bio-Oss + Bio-Gide), modified at 4 weeks. Both showed relatively maintained labial contours on 1-month Exocad superimposition. Assessment was visual, follow-up ~1 month, and both sites were grafted, so contour maintenance cannot be attributed to the components alone. [사례수준]
 
-6. **Connective tissue graft, not bone augmentation, builds mucosa coronal to the implant shoulder — and combining them is not additive.** Lim et al. (2022), a randomized canine histomorphometric study (5 dogs, 4 sites each, immediate narrow implants, 4-month non-submerged healing), ranked mucosal height as SCTG 1.99 > GBR 1.45 > control 1.40 > GBR+SCTG 1.24 mm, with GBR producing mineralized tissue only apical to the shoulder and the combination performing worst. All differences were non-significant (underpowered, 2 implant losses) — a mechanistic signal, not proof, that soft-tissue grafting is the coronal value-add. [동물·NS — 신호 수준]
+6. **Connective tissue graft, rather than bone augmentation, tended to add mucosa coronal to the implant shoulder, and combining them tended to be less favourable (all NS).** Lim et al. (2022), a randomized canine histomorphometric study (5 dogs, 4 sites each, immediate narrow implants, 4-month non-submerged healing), ranked mucosal height as SCTG 1.99 > GBR 1.45 > control 1.40 > GBR+SCTG 1.24 mm, with GBR producing mineralized tissue only apical to the shoulder and the combination performing worst. All differences were non-significant (underpowered, 2 implant losses) — a mechanistic signal, not proof, that soft-tissue grafting is the coronal value-add. [동물·NS — 신호 수준]
 
 7. **Macrodesign-driven primary stability can improve midfacial recession in esthetic-zone immediate placement, but this is design-specific evidence.** Han et al. (2025), a single-arm prospective study of a dual-thread 11° internal-hex implant (n=20, 17 analyzed), reported 85% success / 100% survival, ISQ exceeding 70 by ~70 days, midfacial recession improving 1.86 → 1.21 mm, and 1-year buccal-bone thickness loss of −0.34 to −0.48 mm (gap grafted with bovine bone mineral + collagen membrane). Single-manufacturer, single-arm, 1-year — generalizability open. [prospective 단일군]
 
@@ -97,7 +97,7 @@ Five further papers extend this arc along three lines. On the **material-choice 
 | 즉시식립 당일 무-임시보철 옵션 | Ruales-Carrera 2019 | 1차안정성 부족·재개방 회피 시 chairside CHA로 윤곽 보존 |
 | 디지털 통합 옵션 | Azpiazu-Flores 2025 | 규격 치유지대주 + 3D 프린팅 EPF = 컨디셔닝 + IOS 등록 동시(scan body 대체) |
 | 인상·스캔 타이밍 | Li 2019 | 임시보철 제거 0초에 윤곽 붕괴 → 임시보철 유지 상태 또는 윤곽 복제 scan body로 캡처 |
-| 연조직 vs 골 증대 | Lim 2022 | 견부 상방 점막 확보엔 SCTG(GBR는 견부 하방 한정, 병용은 비가산적) |
+| 연조직 vs 골 증대 | Lim 2022 | 견부 상방 점막은 SCTG가 두꺼운 경향(GBR는 견부 하방 한정, 병용은 불리한 경향; 모두 NS, 개) |
 | 심미대 macrodesign | Han 2025 | 1차안정성 확보 macrodesign이 중안면 퇴축 개선에 기여할 수 있으나 design-specific |
 | 연조직 증대 재료 선택 | Ríos-Osorio 2025 | 볼륨(MT)은 CTG 우선, 단 가교형 XCM(VCMX)은 동등 대체 가능; 각화폭(KMW)은 FGG가 XCM* 대비 우위 유지 |
 | 골 우선 vs 연조직 우선 전략 | Le 2022 · Blašković 2021 | 순측골 결손이 원인이면 GBR(Aesthetic Contour Graft)로 골 우선 교정 시 별도 CTG 불필요할 수 있음; 폰틱 부위도 동일 원리 적용 |
@@ -132,7 +132,7 @@ Papers that cite this overview but were not yet covered above.
 
 **Adjacent — stability & augmentation context**
 - [[immediate-implant/esthetic-soft-tissue/han-2025-immediate-implant-maxillary-esthetic-dual-thread]] — dual-thread macrodesign, esthetic-zone IIP recession/buccal-bone data
-- [[immediate-implant/esthetic-soft-tissue/lim-2022-immediate-implant-gbr-sctg-dog]] — SCTG vs GBR vs combination histology; coronal mucosa is the connective-tissue value-add
+- [[immediate-implant/esthetic-soft-tissue/lim-2022-immediate-implant-gbr-sctg-dog]] — SCTG vs GBR vs combination histology; SCTG tended to add coronal mucosa (all differences NS)
 
 **Graft-material choice — SR+MA tier and surrounding taxonomy**
 - [[implants/soft-tissue/rios-osorio-2025-xcm-vs-ctg-fgg-implant-soft-tissue-sr-ma]] — SR+MA (17 RCTs): crosslinked XCM (VCMX) equals CTG for mucosal thickness, non-crosslinked XCM* inferior; FGG remains superior to XCM* for keratinized width — first SR+MA-tier resolution of the material-choice question this synthesis's core papers left open
