@@ -24,7 +24,7 @@ relations:
 
 Thread design and abutment angulation independently shifted both the magnitude and distribution of stress on bone and implant; all bone types showed peak stress at the crestal cortical layer.
 
-The study extends the cortical-thickness and macrogeometry story from primary stability into the functional loading phase, providing a biomechanical rationale for design selection in low-density sites — limited by idealized static loading and homogeneous material assumptions.
+The study extends the cortical-thickness and macrogeometry story from primary stability into the functional loading phase, providing a biomechanical rationale for design selection in low-density sites — limited by idealized static loading and homogeneous material assumptions, and the abstract also reports that with straight abutments stress decreased as bone density decreased, contrary to its overall conclusion.
 
 ## 세줄요약
 
@@ -32,7 +32,7 @@ The study extends the cortical-thickness and macrogeometry story from primary st
 
 나사산 디자인 및 지대주 각도가 골·임플란트 응력 크기·분포를 독립적으로 변화; 모든 골유형에서 치조정 피질층에서 최고 응력.
 
-초기 안정성에서 이미 알려진 피질골 두께·거시적 설계의 중요성이 기능적 하중 단계까지 연장됨을 보여줌 — 저밀도 부위의 임플란트 설계 선택의 생역학적 근거 제공; 이상화된 정적 하중·균질 재료 가정이 한계.
+초기 안정성에서 이미 알려진 피질골 두께·거시적 설계의 중요성이 기능적 하중 단계까지 연장됨을 보여줌 — 저밀도 부위의 임플란트 설계 선택의 생역학적 근거 제공; 이상화된 정적 하중·균질 재료 가정이 한계이며, 초록에는 직선 지대주에서 골밀도가 낮을수록 응력이 감소했다는 상반된 서술도 있음.
 
 ## Summary
 This finite element study links bone quality to biomechanics: under a 30° oblique 200 N load, peri-implant stress concentrated coronally and rose as trabecular density fell (highest in D4 bone) and as cortical thickness decreased. Thread design and abutment angulation independently shifted stress on both bone and implant. The study extends the cortical-thickness/macrogeometry story from primary stability into the loading phase — the same bone factors that weaken initial fixation also raise functional stress, compounding risk in low-density sites and giving a biomechanical rationale for design selection there. As an in silico model it assumes idealized material behavior and static loading.
