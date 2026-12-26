@@ -18,12 +18,14 @@ source_wiki:
   - wiki/post-and-core/reeh-1989-reduction-tooth-stiffness-result-endodontic.md
   - wiki/post-and-core/carvalho-2020-endodontically-treated-teeth-restoration-adhesive-approach.md
   - wiki/post-and-core/lane-2024-survival-success-rates-endodontically-treated.md
+  - wiki/post-and-core/mously-2024-anterior-endocrowns-alternative-core-crown.md
+  - wiki/post-and-core/lenz-2023-endocrown-core-crown-biomechanical-sr.md
   - wiki/inlay/morimoto-2025-endocrown-overview-systematic-reviews.md
   - wiki/post-and-core/suksaphar-2017-survival-fracture-ett-crown-resin-sr.md
   - wiki/post-and-core/phengudom-2021-survival-fracture-endodontic-anterior.md
   - wiki/post-and-core/intaraprasong-2024-post-endodontic-restorations-survival-fracture-cervical-lesions.md
   - wiki/post-and-core/spielman-2012-restorative-outcomes-endodontically-treated-teeth-pearl-network.md
-verified: 2026-08-25
+verified: 2026-12-25
 notes: |
   verified 2026-07-21: 2026-07-07 커밋(6e4cdb6)은 overview 페이지에 "Evidence Update — Parapost
   Microleakage" 절을 추가했으나, 이는 이미 2026-07-02 같은 날 이 도구보다 9분
@@ -47,6 +49,7 @@ notes: |
   주 실패=유지력 상실, 근거질 낮음·중복 큼). 결정 트리 질문·임계값은 무변화.
   verified 2026-12-01: morimoto-2024 2026-11-24 변경은 source field 경로 수정만; 임상 내용·수치 무변화 — 반영 대상 없음.
 # verified 2026-12-23: Goutam 380.1 N은 원문 표기값(군 평균으로 계산하면 397.4 N), 결론 방향 동일; Lane 2024 정정 항목은 미사용, 변경 불필요
+# updated 2026-12-25: 전치부 엔도크라운 문구를 원문대로 조건부로 정정 (Mously 2025: ferrule 있으면 PCC가 더 높은 연구 있음, 엔도크라운 우위는 ferrule 없을 때; Lenz 2023은 초록만). 결정 트리 질문·임계값은 무변화.
 ---
 -->
 <!DOCTYPE html>
@@ -163,7 +166,7 @@ notes: |
   var HK='_cr_h_2026_07_02_parapost_decision_placement';
   var THRESHOLD=30*60*1000;
   /* OPERATIONS.md §7 — 콘텐츠 업데이트 시 PAGE_VERSION 범프 */
-  const PAGE_VERSION='20261201-v1';
+  const PAGE_VERSION='20261225-v1';
   var VK='parapost_decision_placement_ver';
   try{
     var sv=localStorage.getItem(VK);
@@ -270,22 +273,29 @@ const RESULTS = {
   nopost: {
     cls:"nopost", tag:"포스트 생략 / 엔도크라운",
     h:"포스트 없이 진행 또는 엔도크라운 고려",
-    p:"충분한 치질과 ferrule이 남으면 포스트의 독립적 이득이 거의 없다. 전향 임상 8편 중 7편에서 포스트 효과 없음 (Naumann 2017). ferrule이 있으면 전치부 엔도크라운이 post-core-crown과 파절저항 동등 이상이며 실패가 복구 가능하다 (Mously 2025; Lenz 2023).",
+    p:"충분한 치질과 ferrule이 남으면 포스트의 독립적 이득이 거의 없다. 전향 임상 8편 중 7편에서 포스트 효과 없음 (Naumann 2017). 엔도크라운은 포스트 없는 대안이지만 전치부에서는 ferrule에 따라 결과가 갈린다 — 아래 전치부 항목 참고.",
     blocks:[
-      { h:"권고", items:["포스트 생략 후 직접 코어 + 크라운, 또는 엔도크라운(리튬디실리케이트)","ferrule 1.5–2 mm 보존을 최우선으로"] },
+      { h:"권고", items:["포스트 생략 후 직접 코어 + 크라운, 또는 구치부라면 엔도크라운(세라믹·간접 레진)","ferrule 1.5–2 mm 보존을 최우선으로"] },
       { h:"수복 범위 — 크라운 vs 온레이 vs 직접레진 (손상 최소~중등도 시)", items:[
         "구치부: 온레이 생존율이 full crown과 단중기(2–3년) 범위에서 중첩 — 치질 삭제량 감소가 명백한 이점 (Lane 2024 SR, 11편). 장기(5–10년) 데이터는 crown 중심이라 비교 근거 약함.",
         "구치부 최대 3면 손상: 직접레진 vs 크라운 생존율 동등 (91.9–100% vs 94–100%, Suksaphar 2017 SR, n=623)",
         "전치부는 전체적으로 크라운(99.1%) &gt; 직접레진(90.4%, P&lt;0.01) — 단 위험인자(치경부벽 &lt;3벽 HR 8.95, 치근두께-근관폭비 &lt;1:1:1 HR 12.98, 구치부 지지소실 HR 9.05, 이갈이 HR 19.37) 없으면 레진도 크라운과 동등 (Phengudom 2021, n=263)",
         "post 필요성은 크라운 재료(접착 세라믹 vs PFM)와도 무관하지 않다 — 접착 세라믹은 post-free가 파국적 파절을 줄인다는 in-vitro 보고, PFM RCT는 post 식립군 성공률이 더 높음 (Carvalho 2018, narrative)"
       ] },
+      { h:"전치부 엔도크라운 vs 포스트-코어-크라운 (실험실 근거)", items:[
+        "파절저항은 대부분의 연구에서 비슷하다 (Mously 2025, in-vitro/FEA 12편). Lenz 2023(in-vitro 31편, 초록만)도 전치·소구치·대구치 모두 다수 연구에서 비슷하거나 더 높다고 보고했다 — 임상 생존율이 아니다.",
+        "ferrule이 있을 때: 포스트-코어-크라운이 더 높았던 연구가 있다 (견치 1550.9 vs 950.8 N, Mously 2025 수록).",
+        "ferrule이 없을 때: Mously 저자들은 엔도크라운이 우수하다고 결론 냈다. 단 탈락이 더 잦고, 견치 연구 1편에서는 엔도크라운이 피로시험 중 전부 실패했다.",
+        "실패 양상: 엔도크라운이 복구 가능한 경우가 더 많았으나 반대 결과도 2편 있다.",
+        "임상: 1년 RCT 1편(24명)에서 파절 차이는 유의하지 않았고, 저자들은 전치부에 여전히 포스트-코어-크라운을 권고했다 (Mously 2025에서 인용)."
+      ] },
       { h:"구치부 엔도크라운 — 리뷰 9편 종합 (2026-11 추가)", items:[
-        "세라믹·간접 레진 엔도크라운의 5년 생존·성공률은 포스트를 쓴 통상 크라운과 비슷하다 (Morimoto 2025, SR 9편 overview).",
+        "세라믹·간접 레진 엔도크라운의 5년 생존·성공률은 포스트를 쓴 통상 크라운과 비슷하다 (Morimoto 2025, SR 9편 overview, 초록만). 반면 Fathi 2022 umbrella는 엔도크라운 91.4% vs 통상 크라운 98.3%로 보고해(치아 부위 구분 없음) 결론은 엇갈린다.",
         "주된 실패는 유지력 상실 — 대구치·소구치 비율이 비슷. 실패가 접착에서 오므로 접착 프로토콜과 남은 법랑질이 성패를 가른다.",
-        "한계: 포함 SR의 방법론적 질이 낮고 1차 연구가 크게 겹친다 — 리뷰 9편은 독립 확인 9번이 아니다. 지르코니아·금속 엔도크라운과 환자보고결과 (PROMs) 근거는 없다."
+        "한계: 포함 SR의 방법론적 질이 낮고 1차 연구가 크게 겹친다 — 리뷰 9편은 독립 확인 9번이 아니다. 지르코니아·금속 엔도크라운 근거는 제한적이고, 환자보고결과 (PROMs)를 다룬 리뷰는 없다."
       ] }
     ],
-    cites:["Naumann 2017 (SR, 7/8편 포스트 무효)","Alenezi 2024 (포스트 이득은 치질소실 조건부)","Mously 2025 · Lenz 2023 (엔도크라운)","Morimoto 2025 (엔도크라운 SR 9편 overview)","Reeh 1989 (생역학 앵커, 근관치료 ~5%·MOD ~63% 강성저하)","Lane 2024 · Suksaphar 2017 (온레이·직접레진 vs 크라운 SR)","Phengudom 2021 · Intaraprasong 2024 (전치부 위험인자 계층화)","Carvalho 2018 (post 필요성은 크라운 재료 의존)"]
+    cites:["Naumann 2017 (SR, 7/8편 포스트 무효)","Alenezi 2024 (포스트 이득은 치질소실 조건부)","Mously 2025 (전치부 엔도크라운, in-vitro/FEA) · Lenz 2023 (초록만, in-vitro)","Morimoto 2025 (엔도크라운 SR 9편 overview)","Reeh 1989 (생역학 앵커, 근관치료 ~5%·MOD ~63% 강성저하)","Lane 2024 · Suksaphar 2017 (온레이·직접레진 vs 크라운 SR)","Phengudom 2021 · Intaraprasong 2024 (전치부 위험인자 계층화)","Carvalho 2018 (post 필요성은 크라운 재료 의존)"]
   },
   fiberStrong: {
     cls:"", tag:"파이버 포스트 (강력 권장)",
