@@ -13,7 +13,7 @@ source_collection: external
 
 구치부 부분 피개
 
-수복물(인레이, 온레이, 엔도크라운)
+수복물(온레이, 교합면 비니어, 부분 크라운)
 
 생존율 범위 고찰: 재료별·디자인별 분석.
 
@@ -21,7 +21,7 @@ source_collection: external
 
 구치부 부분 피개
 
-수복물(인레이, 온레이, 엔도크라운)
+수복물(온레이, 교합면 비니어, 부분 크라운)
 
 생존율 범위 고찰: 재료별·디자인별 분석.
 
@@ -36,7 +36,7 @@ source_collection: external
 
 ## 2. Key Contributions
 - 5년 생존율: 세라믹 인레이/온레이 93–96%, 레진 복합체 88–94%
-- 엔도크라운(endocrown): 근관치료 후 구치부 적용 5년 생존율 92–95%
+- 엔도크라운(endocrown): 이 리뷰에서 다루지 않음
 - 재료, 치수 준비 디자인, 접착 프로토콜이 생존율 결정 요인
 
 ## 3. Methodology and Architecture
@@ -52,4 +52,4 @@ source_collection: external
 - [[inlay/wang-2022-onlays-vs-full-crowns-posterior-sr-ma]] — related
 
 ## 7. Glossary
-endocrown: 엔도크라운(근관치료 후 단일 수복); scoping review: 스코핑 리뷰; partial coverage: 부분 피개
+scoping review: 스코핑 리뷰; partial coverage: 부분 피개
