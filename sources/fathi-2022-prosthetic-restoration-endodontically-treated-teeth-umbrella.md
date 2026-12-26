@@ -21,7 +21,7 @@ The `post-and-core` category already holds several primary SR+MA on individual v
 
 Umbrella review (AMSTAR2-appraised; 14 SR/MA pooling 118 studies, >10,971 samples) of prosthetic restoration success/survival/failure on endodontically treated (ET) teeth.
 
-Single crowns and endocrowns showed the most reliable outcomes (endocrown 5-yr success ~94% in some analyses vs conventional crown 5-yr survival ~98.3%); fiber posts had a higher success rate than metal posts in low-risk-of-bias reviews, while root-fracture rates between fiber and metal posts were similar; fixed/removable prostheses success (78%/66%) trailed single crowns.
+Single crowns and endocrowns showed the most reliable outcomes (5-yr survival: endocrown 91.4% vs conventional crown 98.3%; 5-yr endocrown success is given as ~77% vs ~94% for crowns in the results but as 94% in the discussion); fiber posts had a higher success rate than metal posts in low-risk-of-bias reviews, while root-fracture rates between fiber and metal posts were similar; fixed/removable prostheses success (78%/66%) trailed single crowns.
 
 Only 9 of 14 included S/M-R were low risk of bias (41.5%), and marked heterogeneity across pooled studies means the umbrella review's conclusions (favoring single crowns/endocrowns and fiber posts) should be treated as moderate-confidence, hypothesis-supporting evidence rather than definitive practice guidance.
 
@@ -29,7 +29,7 @@ Only 9 of 14 included S/M-R were low risk of bias (41.5%), and marked heterogene
 
 우산리뷰(umbrella review, AMSTAR2 평가; SR/MA 14편, 원저 118편·표본 10,971명 초과 통합) — 근관치료치아(Endodontically Treated Teeth, ET teeth) 보철 수복의 성공률·생존률·실패율 종합.
 
-단일크라운(single crown)과 엔도크라운(endocrown)이 가장 안정적 결과를 보였고(엔도크라운 5년 성공률 약 94% vs 통상 크라운 5년 생존율 약 98.3%), 저위험편향(low risk of bias) 리뷰에서는 섬유포스트(fiber post)가 금속포스트(metal post)보다 성공률이 높았으며 치근 파절률(root fracture rate)은 두 재료 간 유사, 고정성/가철성 보철물의 성공률(78%/66%)은 단일크라운에 못 미쳤다.
+단일크라운(single crown)과 엔도크라운(endocrown)이 가장 안정적 결과를 보였고(5년 생존율 엔도크라운 91.4% vs 통상 크라운 98.3%; 엔도크라운 5년 성공률은 결과에서 약 77%(크라운 약 94%), 고찰에서는 94%로 원문 안에서 불일치), 저위험편향(low risk of bias) 리뷰에서는 섬유포스트(fiber post)가 금속포스트(metal post)보다 성공률이 높았으며 치근 파절률(root fracture rate)은 두 재료 간 유사, 고정성/가철성 보철물의 성공률(78%/66%)은 단일크라운에 못 미쳤다.
 
 포함된 SR/MA 14편 중 저위험편향은 9편(41.5%)에 불과하고 연구 간 이질성(heterogeneity)이 커, 단일크라운·엔도크라운·섬유포스트를 선호하는 결론은 확정적 임상지침이 아니라 중등도 신뢰도의 가설 지지 근거로 받아들여야 한다.
 
