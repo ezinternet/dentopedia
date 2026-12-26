@@ -14,32 +14,35 @@ tags: []
 ---
 
 ## Three-line Summary
-Scoping review (broad clinical study inclusion) mapping 5-year survival rates of posterior partial coverage restorations by material type across ceramic, resin composite, and hybrid materials.
+Scoping review (search to February 2024; 31 clinical studies: 13 RCTs, 18 non-randomised) of posterior partial coverage restorations — onlays, occlusal veneers and partial crowns; inlays, direct composites and cast restorations excluded.
 
-Ceramic inlays/onlays showed 5-year survival of 93–96% (lithium disilicate highest); endocrowns are not reported in this review; resin composite partial coverage 88–94% — ceramic performance is comparable to full crowns.
+Survival ranges across individual studies were 83.1–100% at 1–3 years, 83–100% at 4–6 years and 80–100% at 7–11.7 years; the review pools no estimate and draws no material ranking or full-crown comparison.
 
-An adhesive protocol is essential for all partial coverage restorations; the scoping methodology limits quantitative meta-analytic comparisons but confirms ceramic as the first-choice material.
+Definitions of survival and failure, evaluation methods and statistics differed between studies, so the figures are not directly comparable; ceramic fracture and retention loss were the usual reasons for failure.
 
 ## 세줄요약
-구치부 부분피개 수복물 재료별 5년 생존율을 광범위한 임상연구 포함 기준으로 매핑한 스코핑 리뷰.
+구치부 부분피개 수복물(온레이·교합면 비니어·부분 크라운) 임상연구 31편(RCT 13편, 비무작위 18편)의 범위 고찰. 인레이·직접 컴포지트·주조 수복물은 제외.
 
-세라믹 인레이/온레이 5년 생존율 93–96%(리튬디실리케이트 최고); 엔도크라운 결과는 이 리뷰에 없음; 복합레진 부분피개 88–94% — 세라믹은 풀크라운과 동등한 성적.
+개별 연구의 생존율 범위는 1–3년 83.1–100%, 4–6년 83–100%, 7–11.7년 80–100%. 통합 추정치, 재료 간 우열, 풀크라운 비교는 없음.
 
-모든 부분피개 수복에 접착 프로토콜이 필수; 스코핑 설계로 정량적 메타분석 불가하나 세라믹 제1선택 재료임을 확인.
+생존·실패 정의와 평가·통계 방법이 연구마다 달라 수치를 직접 비교하기 어렵고, 주된 실패 원인은 세라믹 파절과 탈락.
 
 ## Summary
-Scoping review of survival rates of posterior partial coverage restorations by material type.
+Scoping review mapping what clinical evidence exists on posterior partial coverage restorations, how outcomes were defined and measured, and drop-outs and follow-up.
 
 ## Key Contributions
-- Ceramic inlays/onlays: 5-year survival 93–96%; lithium disilicate highest
-- Endocrowns: not covered (included types are onlays, occlusal veneers and partial crowns)
-- Resin composite partial coverage: 88–94%; lower than ceramic
+- Short-term (1–3 y) survival 83.1–100%; mid-term (4–6 y) 83–100%; long-term (7–11.7 y) 80–100% (ranges across studies, not pooled)
+- After 15 years (single studies): 89.5% for leucite-reinforced glass ceramic and lithium disilicate partial crowns; 78.1% and 42.9% for feldspathic partial crowns with and without selective enamel etching
+- Lithium disilicate after 3 years: 100% on vital teeth; 93.5–100% on non-vital teeth. Long-term data on non-vital teeth are lacking; no head-to-head vital vs non-vital comparison
+- Most common mechanical failures: fracture and loss of retention; biological: endodontic complications and secondary caries
+- Thinner restorations showed higher fracture rates, though only a few studies compared thicknesses directly
+- Six RCTs compared two different ceramic materials and might be suitable for meta-analysis
 
 ## Methodology
-Scoping review; broad clinical study inclusion.
+MEDLINE, Scopus, CENTRAL, ClinicalTrials.gov and ICTRP from inception to February 2024 (PRISMA-ScR). Clinical studies with mean follow-up of at least 12 months and at least 10 patients.
 
 ## Results
-Ceramic partial coverage restorations excellent 5-year survival comparable to full crowns. Adhesive protocol essential for all.
+The authors conclude that definitions of survival and failure, complication classifications and workflows varied, and that RCTs comparing ceramic materials are available for systematic review and meta-analysis. Correction (2026-12-26): earlier versions gave "93–96% ceramic inlay/onlay, 88–94% resin composite" five-year survival and "comparable to full crowns". None of this is in the review; replaced from the PDF.
 
 ## Related Papers
 - [[inlay/wang-2022-onlays-vs-full-crowns-posterior-sr-ma]] — related
