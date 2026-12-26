@@ -78,7 +78,7 @@ Firm conclusions are precluded by low methodological quality in most SRs, very h
 
 ## Related Work
 
-- prott-2025-partial-coverage-restorations-posterior-scoping: Scoping review mapping 5-year survival of posterior partial coverage restorations including endocrowns by material type
+- prott-2025-partial-coverage-restorations-posterior-scoping: Scoping review mapping 5-year survival of posterior partial coverage restorations by material type (endocrowns not covered)
 
 ## Glossary
 
