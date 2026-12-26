@@ -75,7 +75,7 @@ This scoping review (Arksey & O'Malley framework, PRISMA-ScR reporting) maps the
 
 ## Related Papers
 
-- [[inlay/prott-2025-partial-coverage-restorations-posterior-scoping]] — sibling scoping review, survival-rate axis (ceramic inlays/onlays 5-yr 93–96%); complements this method-axis map.
+- [[inlay/prott-2025-partial-coverage-restorations-posterior-scoping]] — sibling scoping review, clinical survival axis (onlays, occlusal veneers, partial crowns; study ranges 80–100%, not pooled); complements this method-axis map.
 - [[inlay/sirikatitham-2026-fracture-resistance-partial-coverage-scoping]] — sibling scoping review, fracture-by-prep-design axis; reinforces material/strength findings here.
 - [[inlay/lim-2023-milled-vs-3d-printed-inlays-accuracy]] — primary study included in this review; head-to-head milled vs 3D-printed inlay accuracy.
 - [[inlay/bresser-2023-intracoronal-restorations-longevity-sr-ma]] — longevity SR+MA of intracoronal restorations, clinical-survival counterpart to the in-vitro evidence here.
