@@ -87,7 +87,7 @@ Inlay/onlay 카테고리 wiki 13편을 합쳐 4축으로 정리: ①장기 임�
 | [[inlay/hofsteenge-2023-preparation-design-fracture-strength-disilicate-inlay]] | in-vitro+FEA (n=64) | LiDiSi 4 디자인(UI/EI/RO/EO) — Overlay(EO) 파절강도 우위; IDS 사전 권고 |
 | [[inlay/kermanshah-2020-fracture-load-inlay-retained-ceramic-fdp]] | in-vitro (n=64, 5K thermocycle) | 지르코니아 IRFPD 672N(전통 FDP 동등) vs 지르코니아강화 리튬실리케이트 391N |
 | [[inlay/wang-2022-onlays-vs-full-crowns-posterior-sr-ma]] | sr+ma | 후방부 — 온레이/부분관 vs 풀크라운 3년 생존·성공·파절 유의차 없음 (치질 보존 수치는 인용값) |
-| [[inlay/prott-2025-partial-coverage-restorations-posterior-scoping]] | scoping review | 인레이/온레이/엔도크라운 생존 범위 — 재료·디자인별 분석 |
+| [[inlay/prott-2025-partial-coverage-restorations-posterior-scoping]] | scoping review | 온레이·교합면 비니어·부분 크라운 생존 범위 — 재료·디자인별 분석 (인레이·엔도크라운 제외) |
 | [[inlay/sirikatitham-2026-fracture-resistance-partial-coverage-scoping]] | scoping review (34 in-vitro) | 후방 PCR 파절저항 load-threshold map — 대구치에서 MOD box가 anatomic overlay 대비 파절하중↓·파절양상 악화(소구치는 효과 미미), 교합두께↑ 유리, 모든 디자인이 최대교합력 상회(소구치 392N·대구치 602N) |
 
 **임상 ladder (와동 결정)**:
@@ -119,7 +119,7 @@ Inlay/onlay 카테고리 wiki 13편을 합쳐 4축으로 정리: ①장기 임�
 
 Papers that cite this overview but were not yet covered above.
 
-- [[post-and-core/mously-2024-anterior-endocrowns-alternative-core-crown]] [sr] — systematic review of 12 in-vitro and finite element studies of anterior endocrowns: fracture resistance was broadly comparable with post-core crowns and failures were more repairable, but debonding was more frequent without a ferrule. No clinical data.
+- [[post-and-core/mously-2024-anterior-endocrowns-alternative-core-crown]] [sr] — systematic review of 12 in-vitro and finite element studies of anterior endocrowns: fracture resistance was comparable with post-core crowns in most studies, though higher for post-core crowns with a ferrule in some; failures were more repairable in most studies, and debonding was more frequent without a ferrule. No clinical data.
 
 ## Related overviews
 
