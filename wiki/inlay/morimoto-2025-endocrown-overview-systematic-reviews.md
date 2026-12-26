@@ -91,4 +91,4 @@ However, the evidence base has critical structural weaknesses: most SRs rated **
 
 ## Related Papers
 
-- [[inlay/prott-2025-partial-coverage-restorations-posterior-scoping]] — Scoping review mapping 5-year survival of posterior partial coverage restorations (inlays, onlays, endocrowns) by material type; complementary material-level breakdown
+- [[inlay/prott-2025-partial-coverage-restorations-posterior-scoping]] — Scoping review mapping 5-year survival of posterior partial coverage restorations by material type (endocrowns not covered); complementary material-level breakdown
