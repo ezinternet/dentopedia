@@ -104,7 +104,7 @@ grade별 제조사 권장 최소 교합면 두께 확보(공통 1.5 mm를 입증
 | 전치부 short-span FPD (3 unit) | **4Y-PSZ** 또는 **multilayer** | layered 3Y core | 균형 |
 | 단일체 후방부 + 심미 요구 | **multilayer M3Y/M5Y** | monolithic 4Y | 치경부 opacity + 교합부 translucency |
 | Implant abutment crown | **3Y-TZP** (강도 우선) | 4Y-PSZ | screw 채널·구치부 stress |
-| Endocrown (post-endo) | **3Y-TZP** 또는 4Y-PSZ | LDS | thickness 충분 시 long-term 우수 |
+| Endocrown (post-endo) | **3Y-TZP** 또는 4Y-PSZ | LDS | 장기 근거 없음 — 지르코니아 엔도크라운 근거는 제한적 (Morimoto 2025), 보유 임상자료는 2년 n=20 (Badawy 2025) |
 
 **오판 패턴**:
 - "투명도 좋아 보이는 UHTZ 를 전체 부위에 사용" — UHTZ 는 5Y 수준 강도(3Y의 약 절반)이고, 원문이 제시한 용도는 인레이·온레이·비니어 (Ban 2023). [확인]
