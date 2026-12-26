@@ -21,7 +21,7 @@ Brings the modern minimally-invasive alternative (endocrown) into the new `post-
 
 PRISMA systematic review (12 in-vitro/FEA studies, narrative — no meta-analysis, 1307 records screened) specifically comparing endocrowns vs post-core-crown restorations for anterior endodontically treated teeth with severe coronal loss.
 
-Endocrowns delivered broadly comparable fracture resistance with more repairable failures (but more debonding without a ferrule), while post-core-crowns with a ferrule resisted higher loads and failed more catastrophically; ferrule (1–2 mm) was the dominant fatigue-resistance factor regardless of technique; lithium disilicate yielded the best biomechanics, while zirconia's high modulus drove catastrophic root fractures; recommended intracanal extension is 3–5 mm.
+Endocrowns delivered broadly comparable fracture resistance with more repairable failures (but more debonding without a ferrule), while post-core-crowns with a ferrule resisted higher loads and failed more catastrophically; the authors rate endocrowns superior only when no ferrule is present; ferrule (1–2 mm) was the dominant fatigue-resistance factor regardless of technique; lithium disilicate yielded the best biomechanics, while zirconia's high modulus drove catastrophic root fractures; recommended intracanal extension is 3–5 mm.
 
 The post's role is framed as core retention, not tooth reinforcement — but the one available 1-year RCT found no gross-fracture difference and still recommended post-core-crown for anterior ETT, so clinical evidence base remains thin.
 
@@ -29,7 +29,7 @@ The post's role is framed as core retention, not tooth reinforcement — but the
 
 PRISMA 체계적 문헌고찰 (인비트로/FEA 12편, 서술적·메타분석 불가, 1307건 검색): 심한 치관 손상 전치부 근관치료치에서 엔도크라운과 포스트-코어-크라운(PCC)의 생체역학적 성능을 비교.
 
-엔도크라운은 대체로 비슷한 파절저항과 더 수리 가능한 파절 양상(페룰 없으면 탈락 증가), 페룰 있는 PCC는 더 높은 파절저항이나 치명적 파절이 많음; 페룰(1–2 mm)이 재료·술식과 무관하게 피로저항의 결정인자; 리튬디실리케이트 최적, 지르코니아의 높은 탄성계수는 치명적 치근파절 유발; 근관 내 연장 3–5 mm 권장.
+엔도크라운은 대체로 비슷한 파절저항과 더 수리 가능한 파절 양상(페룰 없으면 탈락 증가), 페룰 있는 PCC는 더 높은 파절저항이나 치명적 파절이 많음; 저자들이 엔도크라운 우위로 결론 낸 것은 페룰이 없을 때뿐; 페룰(1–2 mm)이 재료·술식과 무관하게 피로저항의 결정인자; 리튬디실리케이트 최적, 지르코니아의 높은 탄성계수는 치명적 치근파절 유발; 근관 내 연장 3–5 mm 권장.
 
 포스트의 역할은 치아 강화가 아닌 코어 유지로 재정의되나 — 유일한 1년 RCT에서 두 군 간 파절 차이 없었고 전치부 ETT에는 여전히 PCC를 권고하여, 임상근거는 아직 부족하다.
 
@@ -49,7 +49,9 @@ Systematic review (PRISMA, QUIN risk-of-bias), *International Dental Journal* (2
 
 ## 4. Key Results and Benchmarks
 
-- Most studies: endocrowns ≈ or > post-core-crown (PCC) fracture resistance; endocrown failures more repairable, PCC failures more catastrophic (vertical root fracture).
+- Endocrown vs post-core-crown (PCC). Fracture resistance was comparable in most studies, but not uniformly. PCC was higher in two studies, especially with a ferrule (canines: 1550.9 vs 950.8 N; De Souza 284.5 vs 274.5 N, not significant); lithium disilicate endocrowns were higher in one (915.9 N vs 580–647 N for fiber-post groups). Without a ferrule, endocrowns beat PCC in one incisor study (541/512 vs 380 N), but all ferrule-less canine endocrowns failed during fatigue in another.
+- Failure pattern: endocrowns more repairable in four studies (e.g. central incisors 42% vs 0%); two studies favored PCC (Güngör: tooth fracture in 10/10 and 7/10 endocrowns, none with posts; Silva-Souza: endocrown failures mostly irreparable).
+- Authors' conclusion: comparable performance overall; endocrowns superior to PCC in the absence of a ferrule. Two of four FEA studies favored PCC when at least two ferrule walls remain.
 - Ferrule (1-2 mm) dominant for fatigue resistance regardless of material/technique; without ferrule, endocrown with 3 mm intracanal extension gave best stress distribution.
 - Lithium disilicate (flexural ~400 MPa, toughness 3.3 MPa·m^1/2) best biomechanics; resin nano-ceramic ~7% fewer catastrophic failures (lower modulus); zirconia highest fracture resistance but rigid (210 GPa vs dentin 18.6 GPa) → root stress → catastrophic failures.
 - Intracanal extension 3-5 mm; deeper (5-6 mm) raises pull-out bond strength but may worsen marginal gap. Long posts (10 mm) gave most non-repairable fractures.
