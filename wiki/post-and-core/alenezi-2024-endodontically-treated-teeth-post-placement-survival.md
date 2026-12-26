@@ -55,6 +55,6 @@ Four-component search strategy (ETT, fixed prosthesis, post restoration, surviva
 
 ## Related Papers
 
-- [[post-and-core/mously-2024-anterior-endocrowns-alternative-core-crown]] — conservative no-post / endocrown alternative; biomechanically finds no post benefit when ferrule is present (contrasting framing).
+- [[post-and-core/mously-2024-anterior-endocrowns-alternative-core-crown]] — anterior endocrown alternative; in vitro comparable to post-core-crowns in most studies, with some favoring post-core-crowns when a ferrule is present.
 - [[post-and-core/al-dabbagh-2024-circumferential-ferrule-fiber-posts-survival]] — the survival benefit of a post must be read alongside ferrule, the stronger predictor.
 - [[post-and-core/tsintsadze-2022-survival-rates-glass-fiber-metal-posts]] — once a post is indicated, which material.
