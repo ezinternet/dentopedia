@@ -58,5 +58,5 @@ Prospective study, 92 patients, 170 Astra Tech OsseoSpeed implants [calc]. Two-s
 
 ## Related Papers
 - [[sinus-lift/lateral/ramirez-fernandez-2017-implant-stability-biological-hydroxyapatites-sinus]] — ISQ T0/T2/T3 with HA grafts
-- [[sinus-lift/lateral/del-fabbro-2025-sinus-augmentation-materials-lateral-approach]] — graft material survival equivalence
+- [[sinus-lift/lateral/del-fabbro-2025-sinus-augmentation-materials-lateral-approach]] — no clear survival difference between graft materials (descriptive)
 - [[implants/isq/sennerby-2008-implant-stability-resonance-frequency-analysis]] — RFA principles

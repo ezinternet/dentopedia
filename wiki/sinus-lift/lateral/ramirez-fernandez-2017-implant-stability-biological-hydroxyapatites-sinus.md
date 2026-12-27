@@ -53,6 +53,6 @@ Randomized split-mouth study (10 patients, 60 implants, two-stage protocol) meas
 
 ## Related Papers
 - [[sinus-lift/lateral/jelusic-2014-assessment-implant-stability-sinus-lift]] — ISQ at 4 mo equals native bone
-- [[sinus-lift/lateral/del-fabbro-2025-sinus-augmentation-materials-lateral-approach]] — graft material survival equivalence
+- [[sinus-lift/lateral/del-fabbro-2025-sinus-augmentation-materials-lateral-approach]] — no clear survival difference between graft materials (descriptive)
 - [[sinus-lift/lateral/allurkar-2025-implant-stability-residual-bone-macrodesign]] — RBH + macro-design effect at placement
 - [[implants/isq/sennerby-2008-implant-stability-resonance-frequency-analysis]] — RFA principles + stability dip

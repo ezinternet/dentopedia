@@ -56,6 +56,6 @@ Two-center retrospective case series on the reamer-drilling lateral window appro
 - Confirm septa presence on CBCT; if present, plan modified window or use piezo regardless of technique.
 
 ## Related Papers
-- [[sinus-lift/lateral/yang-2024-sinus-septa-wall-thickness-perforation-risk]] — SR+MA confirming septa and lateral wall thickness as risk factors.
+- [[sinus-lift/lateral/yang-2024-sinus-septa-wall-thickness-perforation-risk]] — SR+MA: septa as a perforation risk factor (very low certainty); lateral wall thickness results conflicting.
 - [[sinus-lift/lateral/soares-2024-sinus-membrane-perforation-repair-review]] — perforation repair outcomes.
 - [[sinus-lift/lateral/diaz-olivares-2021-schneiderian-membrane-perforation-sinus-lift]] — perforation management protocols.

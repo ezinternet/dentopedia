@@ -24,7 +24,7 @@ relations:
 > - **범위**: 측방창 상악동거상술 (Lateral Window Sinus Floor Elevation, LSFE)에서 골창(antrostomy) 크기·수직 위치·수평 위치 계획에 관한 보유 근거 종합. 술전 콘빔CT (Cone-Beam CT, CBCT) 기반 개인화 계획의 세 축(크기·높이·전후)을 각각 지배하는 인자를 정리한다. [확인]
 > - **크기: 천공 위험인자 아님** — Alalshaikh 2024 SR+MA는 창 크기가 슈나이더막 천공 (Schneiderian Membrane Perforation, SMP) 에 영향을 주지 않음을 확인했다. [확인] 그러나 작은 창은 생물학적 이점(조직학적 골성숙↑)이 있고(Sun 2026 Avila-Ortiz 인용), 임상 트렌드도 최소화 방향이다(Scaini 2025). [확인]
 > - **수직 위치: PSAA가 결정인자** — 창 높이 >11 mm에서 골내형 (intraosseous) 후상치조동맥 (Posterior Superior Alveolar Artery, PSAA) 비율이 유의하게 증가한다(χ²=19.11, p=0.004; Urechescu 2026). 치조정 기준 PSAA 위치는 평균 ~16 mm지만 표준편차가 약 3.5 mm라 안전 한계로 쓸 수 없다(Gulec 2025). [확인]
-> - **수평 위치: 중격이 결정인자** — 상악동 중격 (Maxillary Sinus Septa) 유병률 33.2%(Henriques 2022, 22,460 상악동 SR+MA). 86%가 횡방향으로 표준 창 절개선을 가로지른다. 중격 위에 창을 걸면 천공 위험 OR 4.03(Yang 2024). [확인]
+> - **수평 위치: 중격이 결정인자** — 상악동 중격 (Maxillary Sinus Septa) 유병률 33.2%(Henriques 2022, 22,460 상악동 SR+MA). 86%가 횡방향으로 표준 창 절개선을 가로지른다. 중격이 있으면 천공 위험 OR 4.03(Yang 2024, 근거 확실성 매우 낮음). [확인]
 > - **측벽 두께: 기구 선택 기준** — 측방창 측벽 두께 (Lateral Wall Thickness, LWT) ≥1.25 mm는 리머 드릴 접근의 안전 임계값(Monje 2016). 얇은 측벽에서는 피에조전기 기구 (piezoelectric device) 로 전환한다. [확인]
 > - **실용 순서**: CBCT에서 ① 중격 유무·위치(수평 창 디자인), ② PSAA 위치·유형·직경(수직 창 높이 계획), ③ 측벽 두께(기구 선택) 순으로 판독한다. [미검증 — 이 순서 자체는 추론]
 > - **한계**: 창 치수의 최적값을 비교한 RCT 없음; 모든 수직 위험 데이터는 후향적 CBCT; 창 크기–골성숙 연관은 단일 소규모 비교 증례군.
@@ -55,7 +55,7 @@ Individualized preoperative CBCT reading — septum location first, then PSAA po
 | [[sinus-lift/lateral/urechescu-2026-psaa-localization-lateral-window-sinus]] | Retrospective CBCT | 1152 sinuses | 4-class vertical window framework; PSAA risk |
 | [[sinus-lift/lateral/gulec-2025-psaa-cbct-maxillary-sinus-anatomy]] | Retrospective CBCT | 510 sinuses | PSAA distances to landmarks; diameter risk |
 | [[sinus-lift/lateral/henriques-2022-maxillary-sinus-septa-prevalence-sr-ma]] | SR+MA | 22,460 sinuses | Septa prevalence, orientation, distribution |
-| [[sinus-lift/lateral/yang-2024-sinus-septa-wall-thickness-perforation-risk]] | SR+MA | 2,168 lateral SFEs | Septa → perforation OR 4.03; wall thickness |
+| [[sinus-lift/lateral/yang-2024-sinus-septa-wall-thickness-perforation-risk]] | SR+MA | 2,168 lateral SFEs | Septa → perforation OR 4.03 (very low certainty); wall thickness inconclusive |
 | [[sinus-lift/lateral/monje-2016-sinus-membrane-perforation-reamer-drilling]] | Dual-center retrospective | — | Lateral wall thickness ≥1.25 mm safe threshold |
 
 No RCT comparing specific window dimensions exists in this wiki.
@@ -155,7 +155,7 @@ Yang 2024 (SR+MA, 10 studies, 2,168 lateral SFEs): septa presence carries **OR 4
 
 Monje 2016 (reamer-drill technique, dual-center retrospective): **≥1.25 mm** lateral wall thickness is the safe-zone threshold for the reamer approach (12.5% overall SMP). [확인]
 
-Yang 2024 also confirmed lateral wall thickness as a significant perforation predictor (limited evidence, 3 studies). [확인]
+Yang 2024 found the lateral wall thickness studies conflicting and drew no conclusion on it (3 studies). [확인]
 
 Abullais 2024 (n=150 sinuses): females had significantly greater lateral wall thickness in both premolar and molar regions (p=0.018/0.032); facial index type had no significant correlation — confirming CBCT measurement is mandatory regardless of gross facial morphology. [확인]
 

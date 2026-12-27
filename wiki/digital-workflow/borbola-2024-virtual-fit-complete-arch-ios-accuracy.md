@@ -63,5 +63,5 @@ In vitro comparative study. N=4 maxillary arch models with tooth abutments; each
 ## Related Papers
 - [[digital-workflow/ender-2026-complete-arch-accuracy-six-ios]] — reinforces (Primescan top-tier in dentate complete-arch; this study adds 7-way comparison with virtual-fit method and positions Primescan 2nd)
 - [[digital-workflow/vitai-2023-intraoral-scanner-complete-arch-sr-network-ma]] — refines (SR+NMA placed Primescan/TRIOS 3 top cluster; this study adds Mediti700 and EmeraldS as comparators and distinguishes trueness vs precision rankings)
-- [[digital-workflow/buhl-2025-intraoral-scanner-full-arch-accuracy-invitro]] — reinforces (consistent complete-arch accuracy range 50–100 µm for top-tier IOS)
+- [[digital-workflow/buhl-2025-intraoral-scanner-full-arch-accuracy-invitro]] — reinforces (consistent complete-arch accuracy range 30.5–95.0 µm across seven IOSs)
 - [[overviews/primescan-clinical-performance-overview]] — extends (7-way comparison data; Primescan 2nd in virtual-fit marginal gap; EmeraldS as emerging competitor)

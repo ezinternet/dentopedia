@@ -64,6 +64,6 @@ Mean ISQ (±SD) by group — D1 (dense) bone: NP/RP/WP at 10mm = 70.8±0.83 / 75
 
 ## Related Papers
 
-- [[implants/isq/stoilov-2023-macrodesign-length-diameter-bone-quality-isq]] — 2023 in-vitro PU-foam study reinforcing this paper's core finding (bone quality modulates the relative importance of length/diameter/macro-design), while additionally identifying diameter as the single strongest ISQ predictor overall and tapered macro-design as an independent stability driver not tested here.
+- [[implants/isq/stoilov-2023-macrodesign-length-diameter-bone-quality-isq]] — 2023 in-vitro PU-foam study reinforcing this paper's core finding (bone quality modulates the relative importance of length/diameter/macro-design), with density, diameter and length all raising insertion torque (the regression was on torque, not ISQ) and tapered macro-design as an independent stability driver not tested here.
 - [[implants/isq/ayub-2025-implant-macro-geometry-primary-stability-low-density]] — related low-density-bone macro-geometry and primary stability evidence.
 - [[implants/isq/al-jetaily-2010-osstell-periotest-implant-stability-in-vitro]] — related in-vitro Osstell-based ISQ methodology comparison.

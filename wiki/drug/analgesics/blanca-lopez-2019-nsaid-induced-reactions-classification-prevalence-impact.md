@@ -91,7 +91,7 @@ Narrative review / expert perspective. No systematic search, no PRISMA flow, no 
 
 ## Related Papers
 
-- [[drug/analgesics/kotowska-rodziewicz-2023-nsaids-role-dentistry-review]] — NSAIDs in dentistry: mechanism, WHO step-1 role, contraindications and alternatives; efficacy/mechanism companion to this hypersensitivity framework.
+- [[drug/analgesics/kotowska-rodziewicz-2023-nsaids-role-dentistry-review]] — NSAIDs in dentistry: mechanism, WHO step-1 role, adverse effects and contraindications; efficacy/mechanism companion to this hypersensitivity framework.
 - [[drug/analgesics/becker-2010-pain-management-part-1]] — dental pain-management pharmacology overview.
 - [[drug/antibiotics/thornhill-2019-adverse-reactions-oral-antibiotics-dentists]] — adverse reactions to oral antibiotics prescribed by dentists; the drug class NSAIDs displaced as the leading cause of hypersensitivity drug reactions.
 - [[drug/analgesics/carrasco-labra-2024-pharmacologic-management-acute-dental-pain-guideline]] — ADA acute dental pain ladder; the CI vs SR read-out determines which rung is safe when a patient reports a "painkiller allergy."

@@ -67,6 +67,6 @@ Clinically: preoperative CBCT should triage perforation risk by **membrane thick
 
 - [[sinus-lift/lateral/nemati-2023-membrane-perforation-risk-lateral-sinus]] — companion risk-factor synthesis for lateral-window perforation; this MA reinforces its predictor set with pooled effect sizes.
 - [[sinus-lift/lateral/diaz-olivares-2021-schneiderian-membrane-perforation-sinus-lift]] — perforation incidence and management overview; consistent membrane-thickness / septa risk theme.
-- [[sinus-lift/lateral/yang-2024-sinus-septa-wall-thickness-perforation-risk]] — anatomic (septa + wall thickness) perforation risk, corroborating two of the significant factors here.
+- [[sinus-lift/lateral/yang-2024-sinus-septa-wall-thickness-perforation-risk]] — septa as a perforation risk factor (very low certainty); lateral wall thickness results conflicting.
 - [[sinus-lift/lateral/wang-2023-smoking-schneiderian-membrane-perforation-sinus]] — smoking as a perforation risk factor, corroborating the 1.6× smoking effect.
 - [[sinus-lift/lateral/sala-2024-sinus-perforation-outcomes-sr-ma]] — outcomes following membrane perforation (downstream of the risk factors quantified here).

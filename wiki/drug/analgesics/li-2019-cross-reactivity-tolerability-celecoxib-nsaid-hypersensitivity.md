@@ -87,7 +87,7 @@ Updated systematic electronic MEDLINE search with a prespecified strategy, captu
 ## Related Papers
 
 - [[drug/analgesics/beaudart-2025-celecoxib-safety-musculoskeletal-sr-ma]] — umbrella review of celecoxib **gastrointestinal / cardiovascular / renal** safety in musculoskeletal disease; this paper extends the celecoxib safety picture to a different axis (**hypersensitivity cross-reactivity**) and a different population (NSAID-allergic patients).
-- [[drug/analgesics/kotowska-rodziewicz-2023-nsaids-role-dentistry-review]] — dentistry NSAID review that lists NSAID contraindications and names COX-2 inhibitors as the alternative for "NSAID intolerance"; this paper refines that qualitative advice with the actual cross-reaction rates and a risk-stratification algorithm.
+- [[drug/analgesics/kotowska-rodziewicz-2023-nsaids-role-dentistry-review]] — dentistry NSAID review that lists aspirin-induced asthma among NSAID risks; this paper adds the actual cross-reaction rates and a risk-stratification algorithm.
 - [[drug/analgesics/pozzi-2011-pain-management-dentists-ibuprofen]] — ibuprofen as the default dental analgesic; celecoxib is the agent that substitutes for it when a non-selective NSAID must be avoided.
 - [[overviews/drug-analgesics-postop-pain-overview]] — post-operative analgesic selection synthesis; the NSAID-allergic patient is one of its branch points.
 - Romano et al. 2025, WAO position paper on NSAID hypersensitivity classification and diagnosis (`romano-2025-nsaid-hypersensitivity-classification-diagnosis-wao`, ingested in the same batch) — the current diagnostic framework for the 5 phenotypes this paper stratifies on.

@@ -69,7 +69,7 @@ Preclinical evidence only. The paper gives the dose of the commercial MZ complex
 - An earlier canine study of the same combination is cited, so this is not the first in vivo report.
 
 ## Related Papers
-- [[periodontics/host-modulation/kim-2018-magnoliae-cortex-zea-mays-modulate]] — Direct in vitro mechanistic prequel from SNU group; same drug combination on P. gingivalis-stimulated RAW 264.7 macrophages
+- [[periodontics/host-modulation/kim-2018-magnoliae-cortex-zea-mays-modulate]] — Direct in vitro mechanistic prequel from SNU group; same drug combination on Pam3CSK4-stimulated human gingival fibroblasts and THP-1 cells
 - [[evidence-appraisal/choi-2015-statistical-validity-insadol-clinical-effectiveness]] — Critical appraisal of Insadol (Zea mays L. unsaponifiable fraction) human clinical trials; flags methodological concerns
 - [[periodontics/host-modulation/hong-2019-randomized-double-blind-placebo-controlled-multicenter]] — Different host-modulating periodontal adjunct combination (CELC = vitamin C/E + lysozyme + carbazochrome) tested in proper human RCT
 - [[drug/analgesics/etikala-2019-nsaids-periodontal-implant-therapy-review]] — host-modulation periodontal therapy context (NSAID category)

@@ -126,9 +126,9 @@ Given the extremely high HR for MRC (27.75) and smoking (25), these patients sho
 ## Related Papers
 
 - [[sinus-lift/lateral/manor-2024-cbct-prognostic-factors-sinus-perforation]] — retrospective CBCT case-control identifying trend-level risk features (septa, MRC, concave floor); Nemati 2023 provides the quantified HR values manor-2024 lacked.
-- [[sinus-lift/lateral/yang-2024-sinus-septa-wall-thickness-perforation-risk]] — 2024 SR+MA confirming septa (OR ~4) and lateral wall thickness as perforation predictors; includes this Nemati 2023 paper as a primary study.
+- [[sinus-lift/lateral/yang-2024-sinus-septa-wall-thickness-perforation-risk]] — 2024 SR+MA linking septa to perforation (OR ~4, very low certainty), with conflicting lateral wall thickness results; includes this Nemati 2023 paper as a primary study.
 - [[sinus-lift/lateral/wang-2023-smoking-schneiderian-membrane-perforation-sinus]] — SR+MA on smoking and Schneiderian membrane perforation; HR 25 here consistent with MA-level pooled estimate.
-- [[sinus-lift/lateral/diaz-olivares-2021-schneiderian-membrane-perforation-sinus-lift]] — SR+MA on perforation management; shows implant survival unaffected when perforation is properly repaired — provides outcome context for this risk paper.
+- [[sinus-lift/lateral/diaz-olivares-2021-schneiderian-membrane-perforation-sinus-lift]] — SR+MA on perforation management; no significant survival difference overall, but failure rises with perforation size — provides outcome context for this risk paper.
 - [[sinus-lift/lateral/munakata-2021-sinus-membrane-thickness-edentulous-cbct]] — CBCT cohort showing 50% of edentulous sinuses have membrane thickness < 0.8 mm; contextualizes the thin-membrane risk subgroup.
 - [[sinus-lift/lateral/altayar-2023-cbct-maxillary-sinus-septa-yemeni]] — CBCT anatomy study on septa prevalence and morphology; complements septa HR data from this paper.
 - [[sinus-lift/pseudocyst/]] — MRC/pseudocyst management overview; HR 27.75 for MRC is directly relevant to pre-SFE cyst decision framework.

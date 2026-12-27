@@ -42,7 +42,7 @@ tags: [masticatory-muscles, masseter, temporalis, medial-pterygoid, lateral-pter
 > - **설골상근의 두 얼굴**: 저작 초기엔 개구량과 정상관(개구 기능), 연한 음식 후기엔 개구량 대비 활성이 올라가고 작업측 우세(p < 0.001) — 혀로 **식괴를 모으는 기능**. 혀 압력에 비례해 활성↑(최대 개구 대비 0.247 → 1.112) (Sasa 2022).
 > - **외측익돌근 상두 (superior head, SLPM) — 가장 큰 미해결 지점**: 교과서는 "폐구·이 악물기 때 원판 안정화, 하두와 반대 시기". 위키엔 **사람 상두 근전도가 0편**. 해부부터 갈린다 — 원판 직접 부착 0/10 (Christo 2005) vs 40/40 (Matsunaga 2009) vs 3유형 (과두+원판관절낭 55.5%, Antonopoulou 2012) vs 원판+관절낭 60% (Ok 2026). 생체 MRI에선 부착 유형이 원판변위와 무관 (Alqhtani 2022).
 > - **모델의 반론은 가설일 뿐**: 범용 근골격 모델에서 상두가 부분 개구 근력 비중 50.28%로 최대 (Kim 2026) — 그러나 상세 결과 1명, 사후 품질기준, 스케일링 없는 남성 CT 모델, 저자 스스로 "검증 안 된 모델 생성 가설". 또 다른 모델은 외측익돌근을 빼도 개구 약 36.8 mm 추정 (Tüz 2022, 초록만). **모델 둘 다 근전도 교과서를 뒤집을 무게가 없다.**
-> - **근육 간 보상**: 교근에 보톡스 (botulinum toxin, BoNT-A)를 반복하면 측두근 (temporalis) 두께·근전도가 오르고 12명 중 7명에서 측두근 통증 (de Souza Nobre 2024 RCT), 저작 효율은 모든 추적 시점에서 저하 (Nobre 2024). 저작근은 **하나를 줄이면 다른 하나가 일을 떠맡는 계통**이다.
+> - **근육 간 보상**: 교근에 보톡스 (botulinum toxin, BoNT-A)를 놓으면 측두근 (temporalis) 두께가 3개월에 늘고, 2회 주사군만 6개월까지 유지되며 근전도는 2회군 우측에서만 증가, 12명 중 7명에서 측두근 통증 (de Souza Nobre 2024 RCT), 저작 효율은 모든 추적 시점에서 저하 (Nobre 2024). 저작근은 **하나를 줄이면 다른 하나가 일을 떠맡는 계통**이다.
 > - **기능 이상의 운동학 지문**: 관절 내장증 (internal derangement)은 주기가 길고(0.929 vs 0.751 s) 개구가 작고 변동이 크다 (Radke 2019). 만성 편측 TMD는 습관 저작측과 통증측이 15/17 일치 (Santana-Mora 2021).
 > - **임상 takeaway**: ①환자 교육용 "근육 순서"는 교과서 그대로 써도 방향은 맞지만 **% 숫자는 단순화**라고 밝힐 것 ②외측익돌근 상두를 겨냥한 주사·술식은 "원판을 당기는 근육"이라는 전제부터 불확실 ③교근 보톡스는 측두근 보상까지 설명할 것 ④저작 측 비대칭은 근전도보다 **습관측·통증측 문진**이 먼저.
 > - **근거 수준 주의**: 실측 근전도 3편 중 저작 과제는 Sasa 1편뿐(표면 근전도, 설골상근은 묶음 측정). 근내 근전도는 발화 과제 5명. 모델 2편은 비검증. 해부는 고령 사체 소표본.
@@ -117,7 +117,7 @@ Reading: the textbook picture (superior head active in closing and clenching, pu
 | Muscle | Measured in held pages | Still textbook |
 |---|---|---|
 | Masseter | working > balancing, harder food higher ([[tmj/sasa-2022-suprahyoid-masseter-emg-chewing-bolus-formation]]); BoNT-A suppresses EMG and chewing performance ([[botulinum-toxin/nobre-2024-exploring-botulinum-toxin-impact-masseter]]) | layer anatomy, % activation by phase |
-| Temporalis | compensatory thickness (p < 0.02) and EMG (p < 0.01) rise after repeated masseter BoNT-A, 7/12 temporalis pain ([[botulinum-toxin/de-souza-nobre-2024-temporalis-muscle-changes-following]]) | phase timing, anterior vs posterior fibres, rest tone |
+| Temporalis | thickness rises at 3 months in both groups and persists at 6 months only after two masseter BoNT-A injections (p < 0.02); EMG rises only on the right side in the two-injection group (p < 0.01), 7/12 temporalis pain ([[botulinum-toxin/de-souza-nobre-2024-temporalis-muscle-changes-following]]) | phase timing, anterior vs posterior fibres, rest tone |
 | Medial pterygoid | peaks at closing onset, out of phase with inferior LPT ([[tmj/murray-2022-lateral-medial-pterygoid-intramuscular-emg-speech-jaw-movement]]) — speech | power-stroke magnitude, laterotrusion role |
 | Lateral pterygoid, inferior | peaks at opening onset ([[tmj/murray-2022-lateral-medial-pterygoid-intramuscular-emg-speech-jaw-movement]]) — speech; depth 30.9 mm via mandibular notch ([[botulinum-toxin/bae-2025-ultrasonographic-assessment-lateral-pterygoid-muscle]]) | chewing-cycle recording |
 | Lateral pterygoid, superior | none (see section 4) | closing-phase stabilizer, reciprocal with inferior head |

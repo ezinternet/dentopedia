@@ -50,4 +50,4 @@ Split-mouth in vivo study comparing tapered vs cylindrical implants in 30 patien
 
 ## Related Papers
 - [[implants/isq/stoilov-2023-macrodesign-length-diameter-bone-quality-isq]] — in vitro: tapered (TE) > parallel in all bone densities
-- [[sinus-lift/lateral/allurkar-2025-implant-stability-residual-bone-macrodesign]] — sinus RBH 6-9mm: tapered macro-design optimal
+- [[sinus-lift/lateral/allurkar-2025-implant-stability-residual-bone-macrodesign]] — bovine rib, RBH 6 and 9 mm: ISQ differed across designs, highest mean with the Tapered Effect implant; no pairwise tests

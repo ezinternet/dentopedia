@@ -54,6 +54,6 @@ Retrospective multicenter chart review across 7 Italian centers. Population: 430
 
 ## Related Papers
 - [[sinus-lift/transcrestal/guo-2020-non-grafted-platelet-concentrations-grafted-transcrestal-sinus]] — refines: graftless/PC-TSFE shows 97–99% survival, but this study shows wide-sinus + perforation subgroups still fail at RBH ≤5 mm.
-- [[sinus-lift/lateral/diaz-olivares-2021-schneiderian-membrane-perforation-sinus-lift]] — extends: perforation per se does not lower survival when repairable; here unrepaired/width-driven perforation predicts early failure.
+- [[sinus-lift/lateral/diaz-olivares-2021-schneiderian-membrane-perforation-sinus-lift]] — extends: no significant survival difference for perforation overall, though failure rises with perforation size; here unrepaired/width-driven perforation predicts early failure.
 - [[sinus-lift/lateral/yang-2024-sinus-septa-wall-thickness-perforation-risk]] — complements: adds bucco-palatal width to the septa/lateral-wall thickness perforation risk set.
 - [[overviews/sinus-lift-technique-selection]] — anchors the CBCT pre-op risk checklist.

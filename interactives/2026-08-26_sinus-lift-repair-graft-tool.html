@@ -259,7 +259,7 @@ section { margin-bottom: 14px; }
   <div class="prf-box" id="prfBox">
     <div class="prf-box-title">PRF 부가 효과 (Cluster 5 핵심)</div>
     <div class="prf-row">
-      <div><span class="prf-pro">✓ 신생골 +7–12%</span> (조직학 일관 개선)<br><span class="prf-pro">✓ 잔존 graft 감소</span><br><span class="prf-pro">✓ e-PRF sole barrier: 100% 생존 (Estrin 2025, 31개)</span></div>
+      <div><span class="prf-pro">✓ 신생골 +7–12%</span> (조직학 일관 개선)<br><span class="prf-pro">✓ 잔존 graft 감소</span><br><span class="prf-pro">✓ e-PRF를 창 차폐막으로 사용한 증례군 (Estrin 2025, 31개)</span></div>
       <div><span class="prf-con">✗ ISQ 이득 없음</span> (Scarano 2016 — 조기부하 불가)<br><span class="prf-con">✗ 생존율 우위 미확인</span><br><span style="color:var(--muted);">→ 조직학적 보조; 로딩 프로토콜 변경 불가</span></div>
     </div>
   </div>
@@ -283,7 +283,7 @@ section { margin-bottom: 14px; }
     </div>
     <div class="ev-badge accent">
       <strong>e-PRF 100% 생존</strong>
-      <span>sole barrier (xenogenic 대체)<br>Estrin 2025, 22환자·31임플란트</span>
+      <span>측방창 차폐막 (증례군, 천공 수복은 1례)<br>Estrin 2025, 22환자·31임플란트</span>
     </div>
     <div class="ev-badge amber">
       <strong>HR 27.75</strong>
@@ -347,8 +347,8 @@ function update() {
     } else if (prf === 'yes') {
       rCard.classList.add('card-green');
       rVal.textContent = 'PRF (L-PRF / A-PRF / e-PRF)';
-      rSub.textContent = `≤10 mm 천공 → PRF seal 1차. A-PRF: 1주 완전재형성, 신생골 > 콜라겐 (p<0.0001, Xin 2020). e-PRF 단독 barrier 가능 (Estrin 2025, 31임플란트 100% 생존).`;
-      rRef.textContent = 'Xin 2020 RCT · Estrin 2025 전향 multicenter · Pinto 2018 · Malzoni 2021';
+      rSub.textContent = `≤10 mm 천공 → PRF seal 1차. A-PRF: 1주 완전재형성, 신생골 > 콜라겐 (p<0.0001, Xin 2020). e-PRF 천공 수복은 1례뿐 (Estrin 2025, 증례군).`;
+      rRef.textContent = 'Xin 2020 RCT · Estrin 2025 증례군 · Pinto 2018 · Malzoni 2021';
     } else {
       rCard.classList.add('card-accent');
       rVal.textContent = '콜라겐 막 (대안)';

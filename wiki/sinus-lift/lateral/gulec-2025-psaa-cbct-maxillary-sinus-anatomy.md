@@ -104,7 +104,7 @@ This finding diverges from prior hypotheses suggesting the PSAA might mechanical
 
 ## Related Papers
 
-- [[sinus-lift/lateral/yang-2024-sinus-septa-wall-thickness-perforation-risk]] — SR+MA showing septa and wall thickness as perforation risk factors; this paper extends the risk framework to PSAA vascular anatomy
+- [[sinus-lift/lateral/yang-2024-sinus-septa-wall-thickness-perforation-risk]] — SR+MA: septa as a perforation risk factor (very low certainty); lateral wall thickness results conflicting; this paper extends the risk framework to PSAA vascular anatomy
 - [[sinus-lift/lateral/turker-2026-maxillary-sinus-septa-perforation-risk]] — CBCT-based septum risk classification; PSAA adds a complementary vascular axis
 - [[sinus-lift/lateral/manor-2024-cbct-prognostic-factors-sinus-perforation]] — CBCT prognostic factors for Schneiderian membrane perforation; PSAA not included in that model
 - [[sinus-lift/lateral/altayar-2023-cbct-maxillary-sinus-septa-yemeni]] — Septa prevalence in a different ethnic cohort; parallel CBCT anatomical characterization approach

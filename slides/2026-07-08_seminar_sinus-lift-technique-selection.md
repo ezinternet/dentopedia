@@ -85,7 +85,7 @@ CBCT RBH 측정
 - **Sirinirund 2025 SR** (36편, 2,732 MSFA): 최소침습 경치조골·측방창 모두 충분한 거상, 술식별 결과 없음
 - **Decker 2024 SR** (25년 scoping, 37편): TSFE 4 modalities, 5년 추적 유효
 - **Shalash 2023 prospective** (n=16): RBH 4–7mm에서 OD-TSFE 가능, 평균 거상 4.42mm, 1년 100%
-- **Toledano 2022 SR+MA** (14 RCT, 901 implant): 단임플란트(≤6mm) = 표준+거상 동등, MBL 더 적음
+- **Toledano 2022 SR+MA** (14 RCT, 901 implant): 단임플란트(≤6mm) vs 표준+거상 생존율 유의차 없음, MBL 더 적음
 
 [관용적 기준] — 5mm 임계값은 Sirinirund 2025가 검증한 값이 아니다. 3–4mm 회색지대는 RCT 미해결.
 
@@ -127,7 +127,7 @@ CBCT RBH 측정
 
 ## Slide 9 — 축③: 천공 — 뚫렸는지가 아니라 *봉합되는지*가 결과를 정한다
 
-- **Diaz-Olivares 2021 SR+MA**: 천공률 30.6%; **봉합 후 생존 97.68% vs 무손상 98.88% — 유의차 없음**
+- **Diaz-Olivares 2021 SR+MA**: 천공률 30.6%; **봉합 후 생존 97.68% vs 무손상 98.88% — 유의차 없음**, 단 천공이 클수록 실패율 상승(>10 mm 최대 25.14%)
 - **Lim 2026 animal**: 대천공(≥10mm) 후 8주 재시도 시 신생골 유의 감소 (5.8 vs 10.5 mm², p<0.05)
 
 > 결론: 천공 자체는 재앙이 아니다. **봉합 가능 여부**가 결정.
@@ -162,9 +162,9 @@ CBCT RBH 측정
 
 ## Slide 12 — 축④: 이식재 — 종류는 결과에 영향 없다
 
-- **Del Fabbro 2025 SR** (49 RCT): DBBM·자가골·합성 HA/β-TCP 단기 생존 **동등** (84.6–100%)
+- **Del Fabbro 2025 SR** (49 RCT): DBBM·자가골·합성 HA/β-TCP 단기 생존 **뚜렷한 차이 없음** (84.6–100%, 메타분석 없음)
 - **Jelusic 2014 prospective** (n=170): β-TCP vs HA+β-TCP — 4mo ISQ 동등 (p=0.789)
-- **결정화도 (Crystallinity)↑ → ISQ 회복 더 빠름** (Ramirez-Fernandez 2017)
+- **우골 유래골이 돈골 유래골보다 3개월 ISQ 높음** 73.5 vs 67.0 (Ramirez-Fernandez 2017, 10명 split-mouth RCT)
 - 경치조골 "graft 무용론" 강화: Sansupakorn 2024 RCT — OSFE에 BCP 추가해도 ISQ 이득 없음 (p=0.56)
 
 > 선택 기준은 생존율이 아니라 **흡수 프로파일·비용**. [근거강함] (측방창·저 RBH 외삽은 주의)
@@ -181,7 +181,7 @@ CBCT RBH 측정
 
 ## Slide 14 — 거상을 *피하는* 선택지
 
-- **Toledano 2022 SR+MA** (14 RCT, 901 implant): RBH 5–7mm에서 **단임플란트(≤6mm) = 표준+거상 동등**, MBL은 오히려 더 적음
+- **Toledano 2022 SR+MA** (14 RCT, 901 implant): RBH 5–7mm에서 **단임플란트(≤6mm)와 표준+거상의 생존율 유의차 없음**, MBL은 0.11–0.23 mm 더 적음(임상적 의미는 작을 수 있음)
 
 > 거상은 목적이 아니라 수단. RBH 5–7mm의 단일치 결손이면 "안 하는 것"도 근거 있는 선택. 5년 이상 장기 격차는 미해결.
 

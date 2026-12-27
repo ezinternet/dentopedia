@@ -50,7 +50,7 @@ relations:
 > - ③ 저온 대기압 플라즈마 (Cold Atmospheric Plasma, CAP) = 노화 fixture·저초기 ISQ·짧은 fixture. Kim 2025 코호트 ISQ 78.97→83.74(8주)·dip 없음이나 단일군 비대조 [확인].
 > - ③ 의 한계: Stacchi 2025 대조 RCT는 양군 모두 21일 dip이었고 플라즈마군이 60·90일에만 유의 — "dip 제거"가 아니라 "초기 안정성 가속"으로 읽어야 함 [확인].
 > - ④ 골밀도화 (Osseodensification, OD) = D3/D4 + 상악동거상 동시식립 1순위. 식립 직후 ISQ 72.7±3.1 vs 63.3±12(p=0.037), OD는 dip 없고 대조군은 2–3주 dip [확인]. 단 상악동 외 일반 식립에선 6개월 생존 동등(Mello-Machado 2021) [확인].
-> - ⑤ 테이퍼 매크로디자인 + 고 삽입 토크 (Insertion Torque, IT) = 하악·D1/D2의 조기부하용 — Andreatta 2020에서 IT>40 Ncm로 96% 충족, dip 없이 1년 생존 100% [확인].
+> - ⑤ 테이퍼 매크로디자인 + 고 삽입 토크 (Insertion Torque, IT) = 조기부하용 — Andreatta 2020(후향, 48개)에서 IT >40 Ncm이 96%, dip 없이 1년 생존 100%. 부하 기준은 IT >30 Ncm + ISQ >60 [확인].
 > - 부위 축 결정적 차이: 상악 즉시식립은 2–4주 dip 발생(GEE b=−2.607, p=0.009), 하악은 dip 없이 단조 증가(24주 81.47 vs 78.23, p=0.018) → 하악엔 dip 대응 처리 불필요 [확인].
 > - 반증 2가지: SLA vs SLActive 직접 비교 RCT(Vílchez 2025, n=68)는 ISQ 궤적·12개월 변연골 소실 동등 → 친수성 이점은 절대값이 아니라 D3/D4·가속부하 한정 [확인]; 나노 수산화인회석 (Hydroxyapatite, HA) 코팅은 dip을 없애지 못함(Rosas-Diaz 2023) [확인].
 > - 주의: 플라즈마·UV-PF 모두 최종 plateau 상승이나 장기 하중 생존은 미입증; 고 IT를 ISQ 대용으로 쓰지 말 것 [확인].
@@ -87,7 +87,7 @@ Two counterweights prevent over-treatment: the first direct SLA-vs-SLActive RCT 
 | Scenario | Dip pattern [확인] | Recommended treatment | Evidence anchor |
 |---|---|---|---|
 | **Maxillary immediate molar** | 2–4 week dip (GEE b=−2.607, p=0.009) [확인] | ① Hydrophilic surface + septal-bone engagement | [[immediate-implant/primary-stability/witoonkitvanich-2025-immediate-implant-stability-maxilla-mandible]] |
-| **Mandibular immediate molar** | **No dip**, monotonic rise to 24 weeks (81.47 vs 78.23, p=0.018) [확인] | No dip-directed treatment — ⑤ tapered + IT criterion for early loading | Same trial + [[implants/isq/andreatta-2020-simplified-loading-protocol-neoss-1year]] |
+| **Mandibular immediate molar** | **No dip**, monotonic rise to 24 weeks (81.47 vs 78.23, p=0.018) [확인] | No dip-directed treatment — ⑤ tapered + IT criterion for early loading | Same trial; tapered + IT + ISQ criterion from [[implants/isq/andreatta-2020-simplified-loading-protocol-neoss-1year]] (retrospective, not specific to mandibular molars) |
 | **Fresh extraction socket** | Artificially low ISQ (~57 vs healed ~72) [확인] | ① Proactive hydrophilic (12-week +3.5, p=0.021) + **IT ≥35 Ncm as primary criterion** | [[immediate-implant/primary-stability/vandenbogaerde-2016-two-surfaces-fresh-sockets-immediately-loaded]], [[overviews/isq-loading-threshold]] |
 | **Transcrestal sinus elevation (simultaneous)** | — | **④ OD first-line** (placement ISQ ~10 higher) | [[overviews/isq-loading-threshold]]; Starch-Jensen 2025 SR+MA |
 | **Aged fixture** (packaged ≥6 months) | Potentially deepened dip [확인] | ② UV-PF or ③ plasma — chairside re-activation immediately before placement | [[overviews/implant-surface-comparison]] §1; [[overviews/plasma-surface-treatment-dental-implants]] |

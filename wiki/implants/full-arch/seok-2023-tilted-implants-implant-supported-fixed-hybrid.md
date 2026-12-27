@@ -125,6 +125,6 @@ This retrospective review asks whether the two features that made fixed hybrid p
 - [[implants/full-arch/mehta-2021-tilted-axial-implants-edentulous-maxilla-sr-ma]] — All-on-4-type equivalence (RR 1.00 survival, MD −0.02 mm MBL); narrower, maxilla-only, partially superseded.
 - [[implants/full-arch/de-araujo-nobre-2025-mandibular-all-on-four-20-25yr]] — longest All-on-4 follow-up in the wiki; 20-year MBL 1.71 mm vs this cohort's 1.80 mm at 10.5 years, a useful absolute-magnitude cross-check.
 - [[implants/full-arch/gaonkar-2021-survival-rates-of-axial-and]] — SR concluding tilted implants are at least equivalent in survival, matching this page's survival but not its MBL claim.
-- [[implants/isq/tisci-2026-isq-it-mbl-survival-sr-ma]] — SR+MA: ISQ not an independent predictor of MBL or survival; this page claims secondary ISQ is prognostic, the same tension in a much smaller dataset.
+- [[implants/isq/tisci-2026-isq-it-mbl-survival-sr-ma]] — SR+MA: ISQ not established as an independent predictor of MBL or survival; this page claims secondary ISQ is prognostic, the same tension in a much smaller dataset.
 - [[implants/full-arch/uesugi-2026-investigation-of-the-long-term]] — long-term all-on-four cohort attributing late failure to anatomy and systemic disease rather than angulation — a caution against causal reading of angulation here.
 - [[implants/full-arch/full-arch]] — category index for full-arch / edentulous-jaw rehabilitation.

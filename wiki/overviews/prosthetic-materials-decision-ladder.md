@@ -21,7 +21,7 @@ tags: [prosthetic-materials, zirconia, lithium-disilicate, screw-vs-cement, over
 > - 핵심 명제: 보철 재료 결정을 4축 — 단관 재료 (리튬디실리케이트 (Lithium Disilicate, LDS) vs 지르코니아 vs 도재용착주조관 (PFM))·나사 vs 시멘트 유지·오버덴쳐 어태치먼트·지대주 (abutment) 디자인 — 으로 구조화. prosthetic-materials 32편 spine.
 > - 축 1 단관 재료: 단일체 (monolithic) LDS 5년 생존 98.5%로 최고, 지르코니아·PFM 97.1%로 유사. 단일체 디자인이 베니어 (veneered) 대비 칩핑·파절 (chipping/fracture) 유의 감소 (Pjetursson 2026 SR+MA, 64편 11,560 crowns). [확인]
 > - 단관 ladder: 전치부 심미 → 단일체 LDS (e.max) 또는 4Y-PSZ, 구치부 강도 → 단일체 3Y-TZP 또는 4Y-PSZ, 3-unit 브릿지 → 단일체 3Y-TZP (Waltenberger 2025 S3 명시), 전악 → 3Y-TZP 또는 PFM.
-> - 축 2 나사 vs 시멘트: 1차 권장은 나사 유지 — 시멘트 잔류 (excess cement)로 인한 임플란트주위염 (peri-implantitis) 회피 + 회수 가능. 나사가 6개월 변연골소실 (MBL) SMD −0.63 낮고 합병증 46% 감소 (Tomar 2025). 단 나사풀림 (loosening) 18% (적정토크 35 Ncm·교합조정으로 감소).
+> - 축 2 나사 vs 시멘트: 1차 권장은 나사 유지 — 시멘트 잔류 (excess cement)로 인한 임플란트주위염 (peri-implantitis) 회피 + 회수 가능. 나사가 6개월 변연골소실 (MBL) SMD −0.63 낮고 1–5년은 유의차 없음 (Tomar 2025; 합병증 결과는 논문 내 모순). 단 나사풀림 (loosening) 18% (적정토크 35 Ncm·교합조정으로 감소).
 > - 시멘트 적응증: 나사 접근구가 심미 부담 (전치부 각진 지대주)이고 지대주가 충분히 retentive (≥4mm height)하며 시멘트 마진이 치은연상 (epigingival)일 때.
 > - 축 3 오버덴쳐 어태치먼트: 하악 무치악은 2 implant + 볼 (ball) 어태치먼트가 1차 (합병증 최소, McGill consensus 합치). 좁은 악간공간은 로케이터 (Locator), 환자만족 우선은 텔레스코픽 (단 MBL 큼). 자석 (magnet)은 열위로 회피.
 > - 상악 오버덴쳐: 4 implant vs 6 implant 생존·합병증·만족도 모두 유의차 없음 (NS) — 환자 부담·외과시간 고려 시 4 implant + splinted bar가 합리적 (DiFrancesco 2021). [확인]
@@ -31,7 +31,7 @@ tags: [prosthetic-materials, zirconia, lithium-disilicate, screw-vs-cement, over
 
 ## Three-line Summary
 
-Synthesis of 32 prosthetic-materials papers across 4 axes: (1) single-crown material — monolithic lithium disilicate (LDS) leads at 98.5% 5-year survival (Pjetursson 2026 SR+MA, 64 studies, 11,560 crowns), monolithic design reduces chipping vs veneered; zirconia and PFM at 97.1%; (2) screw vs cement retention — screw is the default (6-month MBL SMD −0.63 lower, ~46% fewer complications, Tomar 2025).
+Synthesis of 32 prosthetic-materials papers across 4 axes: (1) single-crown material — monolithic lithium disilicate (LDS) leads at 98.5% 5-year survival (Pjetursson 2026 SR+MA, 64 studies, 11,560 crowns), monolithic design reduces chipping vs veneered; zirconia and PFM at 97.1%; (2) screw vs cement retention — screw is the default (6-month MBL SMD −0.63 lower, NS at 1–5 years; Tomar 2025).
 
 (3) Overdenture attachments — mandibular 2-implant ball attachment has fewest prosthetic complications (≈½ of locator/magnet); maxillary 4 vs 6 implants are equivalent in survival/complications/satisfaction (DiFrancesco 2021 SR+MA, 15 studies); (4) abutment design — titanium or Ti-base is the primary choice (consistent stress distribution, FEA Ziada 2025); realistic taper convergence 10–22° (Tiu 2015).
 
@@ -41,7 +41,7 @@ Two common misjudgments: "veneered ceramic is esthetically superior" (monolithic
 
 보철재료 4축 — ①단관 재료: 단일체(monolithic) 리튬디실리케이트(Lithium Disilicate, LDS) 5년 생존 98.5% 최고(Pjetursson 2026 SR+MA, 11,560 crowns); 지르코니아·PFM 97.1% 유사; 단일체가 베니어(veneered) 대비 칩핑(chipping) 유의 감소.
 
-②나사(screw) vs 시멘트 유지: 나사 유지가 기본값(6개월 변연골소실(Marginal Bone Loss, MBL) 0.63 SMD 낮음·합병증 ~46% 감소, Tomar 2025); ③하악 오버덴쳐: 2 implant + 볼 어태치먼트가 합병증 최소; 상악 4 vs 6 implant 생존·합병증·만족도 모두 무차이(DiFrancesco 2021).
+②나사(screw) vs 시멘트 유지: 나사 유지가 기본값(6개월 변연골소실(Marginal Bone Loss, MBL) 0.63 SMD 낮음·1–5년 유의차 없음, Tomar 2025); ③하악 오버덴쳐: 2 implant + 볼 어태치먼트가 합병증 최소; 상악 4 vs 6 implant 생존·합병증·만족도 모두 무차이(DiFrancesco 2021).
 
 ④지대주(abutment) 디자인: 티타늄 또는 Ti-base가 응력 분포 일관(Ziada 2025 FEA), 수렴각(Taper of Convergence) 현실적으로 10–22°; 오판 패턴: "베니어=심미 우월"(단일체 칩핑↓·심미 차이 미미)·"상악 6 implant=더 안전"(4 vs 6 NS).
 
@@ -51,7 +51,7 @@ Two common misjudgments: "veneered ceramic is esthetically superior" (monolithic
 
 핵심 명제 5개:
 1. **단일체 리튬 디실리케이트 5y 생존 98.5% — 단관 최고. 지르코니아·PFM 97.1% 유사. 단일체 디자인이 베니어 대비 칩핑 유의 감소** — Pjetursson 2026 SR+MA (64편, 11,560 crowns). [확인]
-2. **임플란트 단관 screw vs cement — 6mo screw MBL 0.63 SMD 낮음. 장기 동등. screw 합병증 46% 감소** — Tomar 2025 SR+MA (7편, 334 implants, 3-10y). [확인]
+2. **임플란트 단관 screw vs cement — 6mo screw MBL 0.63 SMD 낮음. 1–5년 유의차 없음** (합병증 RR 0.54는 논문 내 모순으로 인용하지 않음) — Tomar 2025 SR+MA (7편, 334 implants, 3-10y). [확인]
 3. **하악 임플란트 overdenture — ball attachment 보철 합병증 ½ (vs locator·magnet). 변연골 차이 없음** — Sutariya 2021 SR+MA (RCT 6편), Aung 2025 SR+MA (MDI). [확인]
 4. **상악 overdenture 4 implant vs 6 implant — 임플란트·보철 생존, 합병증, 환자만족도 모두 NS** — DiFrancesco 2021 SR+MA (15편, 1-10y). [확인]
 5. **DGI/DGZMK S3 — 단관 LDS/지르코니아 권고 (3y 생존 96-97%). 단위 브릿지·전악 수복은 3Y-TZP만 근거 충분** — Waltenberger 2025 S3 가이드라인. [확인]
@@ -74,7 +74,7 @@ Two common misjudgments: "veneered ceramic is esthetically superior" (monolithic
 **임상 ladder (단관)**:
 1. **전치부 단관 (심미 우선)** → 단일체 LDS (e.max) 또는 4Y-PSZ. PFM 후순위.
 2. **구치부 단관 (강도 우선)** → 단일체 3Y-TZP 또는 4Y-PSZ. PFM 대체 가능.
-3. **임플란트 단관 (소구치)** → Hosseini 2022 RCT 따라 Zr·metal 모두 가능. 심미 우선이면 Zr 권장.
+3. **임플란트 단관 (소구치)** → Hosseini 2022 RCT 따라 Zr·metal 모두 가능(5년 크라운 생존 100% vs 97%). 단 골소실 기준 성공은 전장도재군이 낮았음(77.4% vs 93.7%). 심미 우선이면 Zr 권장.
 4. **단위 브릿지 (3-unit)** → 단일체 3Y-TZP (Waltenberger 2025 S3 명시).
 5. **전악 수복** → 3Y-TZP 또는 PFM. Polymer-infiltrated ceramic 금기.
 
@@ -84,7 +84,7 @@ Two common misjudgments: "veneered ceramic is esthetically superior" (monolithic
 
 | Spine paper | Evidence | Key finding |
 |---|---|---|
-| [[prosthetic-materials/abutment-screw/tomar-2025-cement-vs-screw-zirconia-crown-sr-ma]] | sr+ma (7편 334 imp, 3-10y) | Screw 6mo MBL SMD −0.63 낮음. 장기 NS. 합병증 46% ↓ |
+| [[prosthetic-materials/abutment-screw/tomar-2025-cement-vs-screw-zirconia-crown-sr-ma]] | sr+ma (7편 334 imp, 3-10y) | Screw 6mo MBL SMD −0.63 낮음. 장기 NS. 합병증 RR 0.54는 논문 내 모순 |
 | [[prosthetic-materials/abutment-screw/hamed-2020-screw-vs-cement-implant-sr]] | sr (12편) | 생존 동등. 생물학적 합병증 cement↑, 기계적 합병증 screw↑ |
 | [[prosthetic-materials/abutment-screw/khurshid-2025-screw-vs-cement-crown-complications]] | prospective (100명 12mo) | Screw loosening 18% > cement 4%. 변연·시멘트 용해 cement↑ |
 | [[prosthetic-materials/abutment-screw/kim-2019-astra-implant-dissection-solutions]] | narrative-review | Astra형 연결부 깊이와 나사 풀림에 대한 의견 글 — 깊은 연결 + 부하 후 재조임 권고, 토크 수치·환자 자료 없음 |
@@ -205,7 +205,7 @@ Two common misjudgments: "veneered ceramic is esthetically superior" (monolithic
 
 **Q2.** 임플란트 단관 수복을 시멘트 유지로 계획하고 있습니다. 이 오버뷰에서 시멘트 유지가 나사 유지보다 적합한 경우는 어떤 조건입니까? *(근거: Tomar 2025 + 시멘트 적응증)*
 
-> **모범답안**: 이 오버뷰는 **나사 유지를 기본값(default)**으로 제시한다(Tomar 2025: 6개월 MBL SMD −0.63 낮음·합병증 46% 감소). 시멘트가 적합한 예외적 조건은 3가지가 동시 충족될 때다: ① 나사 접근구가 심미 부담이 되는 경우(전치부에서 나사구가 절단연·협면에 위치) ② 지대주(abutment) 높이가 충분히 유지력을 제공하는 경우(≥4mm) ③ 시멘트 마진이 **치은연상(epigingival)**으로 설계 가능한 경우. 세 조건 중 하나라도 충족 안 되면 나사 유지로 돌아간다. 시멘트 유지의 핵심 위험은 잔류 시멘트에 의한 임플란트주위염으로, 마진이 치은 하방에 위치할수록 이 위험이 급증한다.
+> **모범답안**: 이 오버뷰는 **나사 유지를 기본값(default)**으로 제시한다(Tomar 2025: 6개월 MBL SMD −0.63 낮음, 1–5년 유의차 없음). 시멘트가 적합한 예외적 조건은 3가지가 동시 충족될 때다: ① 나사 접근구가 심미 부담이 되는 경우(전치부에서 나사구가 절단연·협면에 위치) ② 지대주(abutment) 높이가 충분히 유지력을 제공하는 경우(≥4mm) ③ 시멘트 마진이 **치은연상(epigingival)**으로 설계 가능한 경우. 세 조건 중 하나라도 충족 안 되면 나사 유지로 돌아간다. 시멘트 유지의 핵심 위험은 잔류 시멘트에 의한 임플란트주위염으로, 마진이 치은 하방에 위치할수록 이 위험이 급증한다.
 
 **Q3.** 하악 완전 무치악 환자에게 임플란트 오버덴쳐를 계획합니다. 임플란트 수와 어태치먼트 종류 선택 원칙은 무엇입니까? *(근거: McGill consensus + 어태치먼트 비교)*
 

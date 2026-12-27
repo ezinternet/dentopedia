@@ -70,7 +70,7 @@ relations:
 > - 친수성 표면은 ISQ 절대값을 올리는 게 아니라 D3/D4 골에서 stability dip을 제거해 조기 부하 시기를 앞당김(Canullo 2024 prospective: 친수성 T45 74.97 vs 기존 중등도 거친 표면 73.44, p<0.05).
 > - 생물학적 노화는 4주가 아닌 6개월까지 지속 — 포장 후 6개월 이상 보관 임플란트는 골유착 손실 가능, UV-PF로 역전.
 > - 샌드블라스팅(Sandblasting) vs 머신드(Machined) 직접 비교 RCT SR+MA(Czumbel 2019, 7 RCT, 722임플란트): 샌드블라스팅이 실패율을 1년 80%(RR=0.20, I²=0%), 5년 74%(RR=0.26, I²=0%) 감소. 단 변연골소실(MBL)은 두 표면 간 유의차 없음 — **표면 거칠기는 실패율을 낮추지만 변연골 유지에는 영향을 주지 않는다**는 핵심 분리(Dissociation).
-> - 거칠기 최적: 메조+마이크로+나노 계층형(Hierarchical) 표면이 이론적 최적(Hasegawa 2020 in-vivo).
+> - 거칠기 최적: 메조+마이크로+나노 계층형(Hierarchical) 표면은 쥐 2주 push-in 값이 높았음(Hasegawa 2020, BIC 미측정).
 > - 골밀도화(Osseodensification, OD)는 표면처리가 아니라 osteotomy 기법 — Densah burs로 측방 골 압축, 표면처리와 보완 관계; TSFE에서 ISQ 우위(Starch-Jensen 2025 SR+MA).
 > - 근거 갱신(2026-06): UV-PF 임상 SR+MA가 등장(Lang 2022, 임상 7편/734임플란트) — 골유착 속도지수(OSI, MD=2.13)·2개월 안정성은 유의 상승하나 다른 시점·MBL은 비유의(I²≤99%, high RoB); SLA vs SLActive 직접 비교 split-mouth RCT도 등장(Vílchez 2025, n=68) — ISQ 궤적·12개월 MBL 동등.
 > - **근거 갱신(2026-08) — 중요 정정**: TCP/HA 코팅이 골전도(Osteoconduction)를 개선한다는 이 오버뷰의 기존 우호적 서술은 **대형동물 15편 메타분석(Damerau 2021)으로 뒤집힘** — 이미 거친(rough) 비코팅 티타늄 대비 TCP/HA 코팅은 BIC 유의 우위 없음, HA는 오히려 14일차에 유의하게 낮음(−6.94%p, p=.001). 기존에 인용한 yamada-2012(단일 쥐 연구)와 정면 상충(contradicts) — **작은 표본 단일 연구가 큰 표본 메타분석에 뒤집힌 사례**.
@@ -299,7 +299,7 @@ LLM-Wiki `implants/surface/` 35편+ (2026-06까지 15편+횡단인용 3편; 2026
 | D3/D4 골 표면 | **친수성·생체활성이 dip 제거** (Canullo 2024 prospective) | UV-PF가 ISQ +21.9 (Hirota 2020 prospective) | D3/D4 표면 비교 RCT |
 | UV-PF 적응증 | 복잡증례 7년 100% (Hirota 2020); **OSI MD=+2.13 (Lang 2022 SR+MA)**; 당뇨 host RCT (Krishna 2025) | 노화 역전 기전 (Iwasa 2011 in-vitro); 표면 비의존 biofilm/연조직 SR (Komatsu 2026) | 표준화 다기관 RCT (절대 안정성·MBL pooled 비유의) |
 | 표면 기전 핵심 | **탄화수소 제거 = 양전하 회복** (Hayashi 2014, Minamikawa 2016) | 친수성은 부차적 | 임상 효능 정량화 |
-| 거칠기 최적 | 메조+마이크로+나노 계층 (Hasegawa 2020 in-vivo) | 나노 HA (Yamada 2012 animal); **나노는 8-12주면 수렴 (Șerbănescu 2025 SR)** | 인체 BIC 직접 측정, 장기 나노-대-마이크로 RCT |
+| 거칠기 최적 | 메조+마이크로+나노 계층 (Hasegawa 2020, 쥐 2주 push-in, BIC 미측정) | 나노 HA (Yamada 2012 animal); **나노는 8-12주면 수렴 (Șerbănescu 2025 SR)** | 인체 BIC 직접 측정, 장기 나노-대-마이크로 RCT |
 | **TCP/HA 코팅 효능 (2026-08 정정)** | — | **비유의, HA는 14일 유의 열세 (Damerau 2021 SR+MA 15편)** — yamada-2012와 contradicts | 코팅 vs 거칠기 상대 기여도 분리 RCT |
 | **Mg/Ag 코팅 효능 (2026-08 신규)** | — | Mg BIC 유의(Alenezi 2026, Z=4.38); Ag BIC 유의·약함(Alenezi 2025, Z=2.01) — 전부 동물 | 인체 RCT 전무 |
 | 6주 부하 가능성 | 친수성 테이퍼 97.56% (Kim 2016 RCT) | 골질만 ISQ 예측 (RCT 결과) | D3/D4 부하 protocol |

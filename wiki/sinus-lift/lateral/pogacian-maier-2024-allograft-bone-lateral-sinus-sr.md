@@ -72,7 +72,7 @@ Caveats: the Discussion swaps the comparator pairs for the two pooled outcomes r
 
 ## Related Papers
 
-- [[sinus-lift/lateral/del-fabbro-2025-sinus-augmentation-materials-lateral-approach]] — larger RCT SR with equivalent implant survival across DBBM, autogenous and synthetic grafts; this SR extends the same "no survival difference" message to allograft vs autogenous bone, with weaker evidence.
+- [[sinus-lift/lateral/del-fabbro-2025-sinus-augmentation-materials-lateral-approach]] — larger RCT SR with no clear survival difference across DBBM, autogenous and synthetic grafts; this SR extends the same "no survival difference" message to allograft vs autogenous bone, with weaker evidence.
 - [[bone-regeneration/abushama-2025-xenograft-allograft-bone-graft-implant]] — xenograft vs allograft SR across indications; consistent finding of no clear difference.
 - [[sinus-lift/lateral/thomas-2026-alloplastic-biologic-grafts-sinus-sr]] — graft-class new-bone-formation hierarchy in sinus augmentation including allograft.
 - [[sinus-lift/lateral/shah-2022-survival-rate-dental-implant-placed]] — approach-independent implant survival, cited by the authors.

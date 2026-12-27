@@ -71,5 +71,5 @@ Cochrane intervention review. Cochrane Oral Health Group register, CENTRAL, MEDL
 
 - [[drug/analgesics/watson-2022-acetaminophen-codeine-ibuprofen-third-molar-sr-ma]] — later network meta-analysis extending this review to include codeine and other analgesics
 - [[drug/analgesics/gaballah-2025-ibuprofen-paracetamol-concurrent-alternate-rct]] — RCT comparing concurrent vs alternate ibuprofen/paracetamol dosing post–third-molar extraction
-- [[drug/analgesics/kotowska-rodziewicz-2023-nsaids-role-dentistry-review]] — broader narrative review of NSAIDs in dentistry covering ibuprofen 400–600 mg as first-line for post-extraction pain
+- [[drug/analgesics/kotowska-rodziewicz-2023-nsaids-role-dentistry-review]] — broader narrative review of NSAIDs in dentistry recommending an NSAID combined with paracetamol first after extraction
 - [[drug/analgesics/canellas-2022-corticosteroids-third-molar-nma]] — companion NMA on corticosteroids for third-molar surgery; complementary pharmacologic strategy

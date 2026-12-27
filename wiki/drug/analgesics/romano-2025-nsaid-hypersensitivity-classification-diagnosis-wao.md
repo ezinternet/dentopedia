@@ -122,7 +122,7 @@ A patient labelled "NSAID/aspirin allergic" needs phenotyping. For the cross-rea
 
 ## Related Papers
 
-- [[drug/analgesics/kotowska-rodziewicz-2023-nsaids-role-dentistry-review]] — extends: this Statement deepens that review's AERD contraindication / alternative-agent table into a full phenotype-and-diagnosis framework.
+- [[drug/analgesics/kotowska-rodziewicz-2023-nsaids-role-dentistry-review]] — extends: this Statement deepens that review's brief mention of aspirin-induced asthma into a full phenotype-and-diagnosis framework.
 - [[overviews/drug-analgesics-postop-pain-overview]] — refines: qualifies the overview's generic "aspirin-allergic → acetaminophen / COX-2 selective" advice with phenotype-specific and challenge-verified selection.
 - [[drug/analgesics/carrasco-labra-2024-pharmacologic-management-acute-dental-pain-guideline]] — refines: the ADA acute dental pain guideline's alternative-analgesic recommendation, narrowed by hypersensitivity phenotype.
 - [[overviews/nsaid-aspirin-antiplatelet-interaction-overview]] — COX-1 selectivity and mechanism context (different clinical axis: antiplatelet interaction).
