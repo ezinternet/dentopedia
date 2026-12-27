@@ -12,54 +12,59 @@ source_collection: external
 
 ## Why Ingested
 
-The EFP/AO consensus SR+MA that supplies the 9-modality ARP taxonomy underpinning [[overviews/socket-preservation-arp-overview]], and the "ARP is effective" position that [[overviews/bone-regeneration-socket-biology-and-arp-critique]] weighs against the Cochrane downgrade. Pairs with [[atieh-2021-interventions-replacing-missing-teeth]] as the two anchor syntheses on ARP efficacy.
+The SR+MA (prepared for the XV European Workshop in Periodontology) that supplies the 9-modality ARP taxonomy underpinning [[overviews/socket-preservation-arp-overview]], and the "ARP is effective" position that [[overviews/bone-regeneration-socket-biology-and-arp-critique]] weighs against the Cochrane downgrade. Pairs with [[atieh-2021-interventions-replacing-missing-teeth]] as two syntheses on ARP efficacy.
 
 ## Three-line Summary
 
-EFP/AO Workshop SR+MA (J Clin Periodontol 2019; 22 RCTs, 25 articles) systematically classifying alveolar ridge preservation into 9 distinct treatment modalities and comparing each to spontaneous socket healing in randomized controlled trials.
+SR+MA (J Clin Periodontol 2019) of 22 RCTs comparing alveolar ridge preservation (ARP) with extraction alone, sorted into nine modalities; meta-analysis was possible for all bone substitutes together and for five single modalities.
 
-All modalities significantly reduced horizontal and vertical ridge dimensional loss vs spontaneous healing; no single modality demonstrated head-to-head superiority; xenograft/allograft with socket sealing had the most evidence; PROMs were too sparsely reported for pooled analysis.
+Bone substitutes as a group reduced horizontal loss by 1.99 mm (95% CI 1.54–2.44), mid-buccal vertical loss by 1.72 mm (0.96–2.48) and mid-lingual vertical loss by 1.16 mm (0.81–1.52). By modality, both horizontal and mid-buccal benefit was significant only for allogenic and composite particulate grafts with socket sealing. Implant success, survival and marginal bone loss were not substantially different between groups.
 
-ARP is effective and should be offered to patients; choice of modality cannot be definitively ranked from current evidence, and standardized outcome reporting in future RCTs is urgently needed.
+The authors say ARP should be considered when limiting ridge reduction is a priority, and that no single modality can be called superior. Evidence quality was average to low, with no study at low risk of bias.
 
 ## 세줄요약
 
-EFP/AO 워크샵 SR+MA (J Clin Periodontol 2019; RCT 22편, 25 논문) — 치조제보존술(ARP)을 9가지 처치 양식으로 분류하여 각각을 자연 치유 대조군과 무작위대조시험 수준에서 비교.
+치조제 보존술(ARP)과 발치만 한 경우를 비교한 RCT 22편의 SR+MA(J Clin Periodontol 2019). 술식을 9가지로 나눴고, 메타분석은 골대체재 전체와 개별 술식 5가지에서만 가능했다.
 
-모든 양식이 자연 치유 대비 수평·수직 치수 소실을 유의하게 감소; 단일 우위 양식 없음; 이종/동종골+소켓 밀폐(Socket Sealing)가 근거 가장 풍부; 환자보고결과(PROM)는 분석에 충분치 않음.
+골대체재 전체로는 수평 소실을 1.99 mm(95% CI 1.54–2.44), 협측 중앙 수직 소실을 1.72 mm(0.96–2.48), 설측 중앙 수직 소실을 1.16 mm(0.81–1.52) 줄였다. 개별 술식에서 수평과 협측 중앙 수직이 모두 유의한 것은 동종골과 복합 입자골에 소켓 실링을 한 경우뿐이다. 임플란트 성공·생존과 변연골 소실은 군 간에 큰 차이가 없었다.
 
-ARP는 효과적이며 환자에게 제공돼야 함; 최적 양식 순위는 현재 근거로 결정 불가 — 향후 표준화된 결과 보고 체계의 RCT 필요.
+저자는 치조제 감소를 줄이는 것이 우선일 때 ARP를 고려해야 한다고 하며, 단일 우월 술식은 없다고 본다. 근거의 질은 보통에서 낮음이고 비뚤림 위험이 낮은 연구는 없었다.
 
 ## 1. Document Information
-- **Journal**: Journal of Clinical Periodontology 2019;46(Suppl 21):195–223 (EFP/AO Consensus Workshop)
+- **Journal**: Journal of Clinical Periodontology 2019;46(Suppl 21):195–223
 - **Type**: Systematic review with random-effects meta-analyses
 - **Corrigendum**: J Clin Periodontol 47(1):129 (Dec 2019)
-- **Funding**: EFP/AO joint workshop support
+- **Funding**: career support to the first author from the American Academy of Periodontology Foundation; authors declare industry relationships
 
 ## 2. Key Contributions
-- Defines and tabulates **9 ARP treatment modalities** (BBP+SS, BBG/PC+SS, CPBP+SS, AG+SS, AP±SS, ABDP, cell therapy, etc.), providing a usable taxonomy.
-- Restricted to RCTs and at least two studies per comparison → addresses earlier criticism of mixing study designs.
-- Includes patient-reported outcome measures (PROMs) — though scarce reporting in primary studies limits MA.
-- Anchors the **2019 EFP/AO consensus** position that ARP is effective.
+
+- Nine-modality classification of ARP; meta-analysis for all bone substitutes and for particulate bovine, bovine/porcine with collagen, composite, allogenic and alloplastic grafts.
+- Reports implant-related and patient-reported outcomes alongside dimensions.
 
 ## 3. Methodology
-- Comprehensive database + grey literature + hand search.
-- 3,003 records → 1,789 after de-duplication → 25 articles (22 RCTs) included.
-- Two independent reviewers screened and extracted.
-- Random-effects MA performed where ≥2 studies in the same modality reported the same outcome at 3–6 mo.
-- 9 ARP modalities compared to spontaneous socket healing (control).
+
+- MEDLINE (PubMed), Scopus, Cochrane Library and Web of Science; 22 RCTs in 25 articles.
+- Two independent reviewers; random-effects meta-analysis for six comparisons.
 
 ## 4. Key Results and Benchmarks
-- Most modalities significantly reduce horizontal and vertical dimensional loss vs control.
-- Network of comparisons does **not** establish a single superior modality; xenograft/allograft + socket sealing are most evidence-rich.
-- PROMs (pain, swelling, patient satisfaction) reported in too few trials for meaningful pooled analysis.
-- Authors' conclusion: "ARP is an effective therapy to attenuate the dimensional reduction of the alveolar ridge that normally takes place after tooth extraction."
+
+| ARP with bone substitute vs extraction alone | Less loss (MD) |
+|---|---|
+| Horizontal | 1.99 mm (95% CI 1.54–2.44) |
+| Vertical, mid-buccal | 1.72 mm (0.96–2.48) |
+| Vertical, mid-lingual | 1.16 mm (0.81–1.52) |
+
+- By modality: allogenic (AG+SS) and composite (CPBP+SS) grafts with socket sealing were significant horizontally and mid-buccally. Bovine/porcine with collagen (BBG/PC+SS) was not significant vertically (p = 0.32), nor were alloplasts (p = 0.14). Cell therapy, rhBMP-2 and autologous blood-derived products allowed no conclusion.
+- One study: with allograft, horizontal reduction was 1.29 mm when buccal bone was >1 mm and 3.22 mm when it was ≤1 mm.
+- Implant placement was feasible in 55–100% after ARP and 33.3–66% of controls, and additional grafting was needed less often.
+- Implant success, survival and marginal bone loss were not substantially different.
 
 ## 5. Limitations and Future Work
-- Substantial between-study heterogeneity (different socket morphology, defect classifications, follow-up periods).
-- Few trials specify defect type (intact vs dehisced buccal plate) — clinically critical variable.
-- Short follow-up (3–6 mo) for most outcomes; long-term implant survival data scarce.
-- Need for standardized core outcome set in future ARP RCTs.
+
+- Risk of bias high in 12 studies, unclear in 10, low in none; evidence quality average to low.
+- The effect of an existing alveolar defect could not be determined.
+- Authors declare industry relationships.
+- The Atieh 2021 Cochrane review rated the certainty of ARP evidence as very low.
 
 ## 6. Related Work
 - [[bone-regeneration/ridge-preservation/avila-ortiz-2014-alveolar-ridge-preservation-systematic-review]] — same first author's earlier MA (focused on socket filling vs extraction alone).

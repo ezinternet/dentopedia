@@ -14,28 +14,29 @@ tags: [AI, machine-learning, deep-learning, implant-planning, diagnosis, digital
 ---
 
 ## Three-line Summary
-Narrative review (Cureus 2023, Saudi Arabia) covering ML, DL, and ANN applications in implant dentistry across diagnosis, treatment planning, image analysis, and implant placement guidance.
 
-Deep learning image analysis enhances implant placement precision and reduces risk by optimizing esthetics, while AI-driven data analytics enable patient-specific treatment strategies with improved success rates.
+Narrative review (Cureus 2023) of artificial intelligence (AI) in implant dentistry: image-based diagnosis and planning, detection of implant type and brand, outcome prediction, implant design with finite element analysis, and robotic surgery.
 
-Limited standardization across AI models and absence of a single clinical guideline warrant caution before widespread clinical adoption of AI-driven implant workflows.
+The review describes AI as a possible aid to planning precision and brand identification. It also reports that measuring bone height and width by AI has met with limited success, and that outcome prediction rests on single articles with very limited follow-up.
+
+The authors want long-term clinical studies with more implants and brands before AI is fully integrated into practice.
 
 ## 세줄요약
-서사 리뷰 (Cureus 2023, 사우디아라비아): ML·DL·ANN을 활용한 임플란트 치의학 진단, 치료계획, 영상 분석, 식립 가이드 전반을 다룬 리뷰.
 
-딥러닝 영상 분석이 임플란트 식립 정밀도를 높이고 위험을 줄이며 심미성을 최적화하고, AI 기반 데이터 분석이 환자별 치료 전략과 성공률 향상을 가능하게 한다.
+임플란트 분야의 인공지능(AI)을 정리한 서술적 종설(Cureus 2023). 영상 진단과 치료계획, 임플란트 종류·브랜드 식별, 결과 예측, 유한요소해석을 이용한 디자인, 로봇 수술을 다룬다.
 
-AI 모델 간 표준화 부족과 단일 임상 지침의 부재로 인해 AI 기반 임플란트 워크플로우의 광범위한 임상 도입에 주의가 필요하다.
+AI가 치료계획의 정밀도와 브랜드 식별에 도움이 될 수 있다고 본다. 한편 AI로 골 높이와 폭을 재는 일은 성과가 제한적이었고, 결과 예측은 추적이 매우 짧은 개별 논문 수준이라고 적었다.
+
+저자는 임상에 전면 도입하기 전에 더 많은 임플란트와 브랜드를 포함한 장기 연구가 필요하다고 한다.
 
 ## Summary
-Narrative review (Saudi Arabia) on AI transformation in implant dentistry. Covers ML, DL, and ANN applications for diagnostics, treatment planning, and patient-specific strategies. AI promises personalized, efficient oral healthcare but lacks standardized clinical validation.
+
+Narrative review (Cureus 2023) of artificial intelligence (AI) in implant dentistry: image-based diagnosis and planning, detection of implant type and brand, outcome prediction, implant design with finite element analysis, and robotic surgery. The review describes AI as a possible aid to planning precision and brand identification. It also reports that measuring bone height and width by AI has met with limited success, and that outcome prediction rests on single articles with very limited follow-up.
 
 ## Key Contributions
-- AI applications: diagnosis, treatment planning, image analysis, implant placement guidance
-- **DL image analysis**: enhances precision of implant placement; reduces risks; optimizes esthetics
-- **AI-driven data analytics**: patient-specific treatment strategies; improved success rates
-- Promise: personalized, efficient oral healthcare transformation
-- Limitation: limited standardization across AI models; no single clinical guideline
+
+- Areas covered: diagnosis and planning from images, implant type and brand detection, outcome prediction, implant design with finite element analysis, robotic surgery.
+- States where evidence is thin: bone measurement and outcome prediction.
 
 ## Related Papers
 - [[digital-workflow/saeed-2023-robotic-artificial-intelligence-implant-dentistry]] — robotics + AI; concurrent review

@@ -20,41 +20,48 @@ relations:
 
 ## Three-line Summary
 
-SR+MA (5 RCTs/controlled studies, 501 implants, 241 participants, 1–5-year observation; PRISMA; 798 screened) comparing tissue-level (TL) vs bone-level (BL) implants for peri-implantitis incidence, implant failure, probing depth (PPD), and marginal bone level (MBL).
+SR+MA (5 trials, 501 implants, 241 participants, 1–5 years) comparing tissue-level (TL) with bone-level (BL) implants.
 
-TL implants showed lower peri-implantitis (RR 0.59; 95% CI 0.14–2.48; p=0.47) and failure rates (RR 0.59; 95% CI 0.07–4.69; p=0.62) than BL, but neither difference was statistically significant; PPD and MBL changes also did not differ significantly at 12 or 24 months.
+Peri-implantitis (RR 0.59, 95% CI 0.14–2.48) and implant failure (RR 0.59, 95% CI 0.07–4.69) did not differ significantly. Marginal bone level change did not differ at 12 or 24 months; at 60 months it favoured BL, from one study (MD 0.81 mm, 95% CI 0.60–1.02). Probing depth did not differ significantly.
 
-TL may offer a marginal peri-implant health advantage suggested by the consistent RR direction, but the current evidence base is limited to 5 studies with high heterogeneity — no definitive design preference can be made on peri-implantitis grounds alone.
+Certainty was low for peri-implantitis and failure and very low for 12-month bone level. Peri-implantitis definitions were not standardized and follow-up was short, so the data do not favour either design.
 
 ## 세줄요약
 
-SR+MA (RCT/대조연구 5편, 임플란트 501개, 241명, 1–5년; PRISMA; 798건 검색) — 조직수준(TL) vs 골수준(BL) 임플란트의 임플란트 주위염 발생률·실패율·PPD·MBL 비교.
+조직수준(TL)과 골수준(BL) 임플란트를 비교한 SR+MA(5편, 임플란트 501개, 241명, 1–5년).
 
-TL이 임플란트 주위염(RR 0.59; p=0.47)·실패율(RR 0.59; p=0.62) 모두 낮지만 통계적 유의차 없음; 12·24개월 PPD·MBL 변화도 유의차 없음.
+임플란트 주위염(RR 0.59, 95% CI 0.14–2.48)과 임플란트 실패(RR 0.59, 95% CI 0.07–4.69)는 유의차가 없었다. 변연골 변화도 12·24개월에는 차이가 없었고, 60개월에는 연구 1편에서 BL이 유리했다(MD 0.81 mm, 95% CI 0.60–1.02). 탐침깊이도 유의차가 없었다.
 
-RR 방향의 일관성이 TL의 미미한 이점을 시사하나, 5편·높은 이질성의 제한된 근거 — 임플란트 주위염 기준만으로 설계 선호 결론 불가.
+근거 확실성은 주위염과 실패가 낮음, 12개월 변연골이 매우 낮음이다. 주위염 정의가 표준화되지 않았고 추적이 짧아 어느 디자인이 낫다고 할 수 없다.
 
 ## Summary
-SR+MA comparing tissue-level (TL) vs bone-level (BL) dental implants for peri-implantitis incidence and survival. 5 studies, 501 implants, 241 participants, 1–5 year observation. TL implants showed lower rates of peri-implantitis (RR 0.59) and implant failure (RR 0.59), but differences were not statistically significant. TL and BL demonstrate comparable outcomes.
+
+SR+MA (5 trials, 501 implants, 241 participants, 1–5 years) comparing tissue-level (TL) with bone-level (BL) implants. Peri-implantitis (RR 0.59, 95% CI 0.14–2.48) and implant failure (RR 0.59, 95% CI 0.07–4.69) did not differ significantly. Marginal bone level change did not differ at 12 or 24 months; at 60 months it favoured BL, from one study (MD 0.81 mm, 95% CI 0.60–1.02). Probing depth did not differ significantly.
 
 ## Key Contributions
-- Most recent SR+MA (2025) on TL vs BL peri-implantitis outcomes
-- 5 studies, 501 implants, 241 participants
-- TL: peri-implantitis RR 0.59 (95% CI 0.14–2.48, p=0.47) — NS
-- TL: failure RR 0.59 (95% CI 0.07–4.69, p=0.62) — NS
-- No significant differences in PPD or MBL changes at 12 and 24 months
-- Clinical suggestion: TL may have marginal advantage for peri-implant health
+
+- Pools peri-implantitis, failure, probing depth and marginal bone level for tissue-level versus bone-level implants, with GRADE certainty.
 
 ## Methodology
 SR+MA following PRISMA. 798 studies identified; 5 RCTs/controlled studies included. Population: adult patients receiving TL or BL implants. Outcomes: peri-implantitis incidence, implant failure, probing pocket depth (PPD), marginal bone level changes. Meta-analysis: random-effects model; relative risk (RR) for binary outcomes.
 
 ## Results
-- TL peri-implantitis: RR 0.59 (95% CI 0.14–2.48, p=0.47) — not significant
-- TL failure: RR 0.59 (95% CI 0.07–4.69, p=0.62) — not significant
-- PPD: no significant differences at 12 or 24 months
-- MBL changes: no significant differences
-- Comparable survival within 1–5 years
-- Limited number of RCTs; high heterogeneity
+
+| Outcome (TL vs BL) | Effect | Heterogeneity / certainty |
+|---|---|---|
+| Peri-implantitis | RR 0.59 (95% CI 0.14–2.48; p = 0.47) | I² = 0%; low |
+| Implant failure | RR 0.59 (95% CI 0.07–4.69; p = 0.62) | I² = 0%; low |
+| Marginal bone level, 12 months | Not significant | I² = 92%; very low |
+| Marginal bone level, 24 months | MD 0.05, not significant | — |
+| Marginal bone level, 60 months | MD 0.81 mm (95% CI 0.60–1.02) in favour of BL | One study |
+| Probing depth, 12 months | Not significant | I² = 43% |
+
+- The text counts one TL failure and two BL failures, while Table 2 shows none in the TL groups.
+
+## Limitations
+
+- Five trials, short follow-up, no standardized definition of peri-implantitis (one trial used one).
+- Moderate to substantial heterogeneity for bone level and probing depth; trial registration unclear or absent.
 
 ## Related Papers
 - [[implants/mbl/cosola-2020-bone-tissue-level-radiological-sr]] — SR on BL vs TL radiological MBL outcomes

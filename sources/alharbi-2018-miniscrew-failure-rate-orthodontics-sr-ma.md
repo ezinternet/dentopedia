@@ -7,23 +7,27 @@ category: [orthodontics]
 pdf_path: /Users/oracleneo/llm-wiki/papers/alharbi-2018-miniscrew-failure-rate-orthodontics-sr-ma.pdf
 pdf_filename: alharbi-2018-miniscrew-failure-rate-orthodontics-sr-ma.pdf
 source_collection: external
+full_text: false
 ---
+
+
+abstract-only — publisher landing/abstract page, full text not retrieved
 
 ## Three-line Summary
 
-SR+MA of 46 studies (16 RCTs + 30 prospective cohorts; ~3,250 miniscrews; search to July 2017; Eur J Orthod 2018;40(5):519–530) reporting the pooled failure rate and risk factors for orthodontic miniscrews used as temporary anchorage devices.
+SR+MA (Eur J Orthod 2018), held as abstract only, of 16 RCTs and 30 prospective cohorts on orthodontic miniscrew failure.
 
-Overall miniscrew failure rate was 13.5% (95% CI 11.5–15.9%); only gingival tissue type (keratinized vs mobile mucosa) and smoking were statistically significant risk factors; diameter, length, design, patient age, and jaw of insertion were non-significant.
+The pooled failure rate was 13.5% (95% CI 11.5–15.9) in about 3,250 miniscrews from 41 studies. Gingival type and smoking had a statistically significant effect; the abstract does not say which gingival type did worse. Diameter, length, design, patient age and jaw had minimal effect.
 
-High heterogeneity (I²) across studies limits conclusions; miniscrew placement in keratinized gingiva and avoiding smoking are the two clinically modifiable risk-reduction strategies.
+The authors call the failure rate acceptably low, and ask for caution because of high heterogeneity and unbalanced groups.
 
 ## 세줄요약
 
-SR+MA(RCT 16편 + 전향코호트 30편, 총 46편; 미니스크류 약 3,250개; 2017년 7월까지 검색; Eur J Orthod 2018): 교정용 미니스크류(TAD)의 전체 실패율 및 위험인자 합산.
+교정용 미니스크류 실패를 다룬 RCT 16편과 전향 코호트 30편의 SR+MA(Eur J Orthod 2018). 초록만 보유.
 
-전체 미니스크류 실패율 13.5%(95% CI 11.5–15.9%); 통계적으로 유의한 위험인자는 치은 조직 유형(각화 vs 유동성 점막)과 흡연만; 직경·길이·디자인·환자 연령·삽입 악골은 비유의.
+41편, 약 3,250개의 합산 실패율은 13.5%(95% CI 11.5–15.9). 치은 유형과 흡연의 영향이 통계적으로 유의했지만, 어느 치은에서 나쁜지는 초록에 없다. 직경, 길이, 디자인, 나이, 악궁의 영향은 작았다(minimal effect).
 
-연구 간 높은 이질성(I²)으로 결론 제한; 각화치은 부위 식립 및 금연이 임상적으로 조절 가능한 위험 감소 전략.
+저자는 실패율이 받아들일 만큼 낮다고 보면서도, 이질성이 크고 군 크기가 불균형하므로 주의해서 해석하라고 한다.
 
 ## 1. Document Information
 - **Journal**: European Journal of Orthodontics, Volume 40, Issue 5, October 2018, Pages 519–530
@@ -34,9 +38,8 @@ SR+MA(RCT 16편 + 전향코호트 30편, 총 46편; 미니스크류 약 3,250개
 - **Databases**: Cochrane Database of Systematic Reviews, MEDLINE, Scopus, Ovid; plus grey literature and hand search
 
 ## 2. Key Contributions
-- Provides a pooled failure rate estimate for orthodontic miniscrews across RCTs and prospective cohort studies
-- Identifies statistically significant risk factors (gingival tissue type, smoking) vs non-significant factors (diameter, length, design, patient age, jaw of insertion)
-- Establishes that miniscrews have an "acceptably low" failure rate of 13.5% with 95% CI 11.5–15.9%
+
+- Pooled failure rate for orthodontic miniscrews, with an assessment of patient and screw factors.
 
 ## 3. Methodology and Architecture
 - **Eligibility**: RCTs and prospective cohort studies (PCSs), English language, reporting failure rate of miniscrews used as orthodontic anchorage, diameter <2 mm
@@ -47,22 +50,18 @@ SR+MA(RCT 16편 + 전향코호트 30편, 총 46편; 미니스크류 약 3,250개
 - **Subgroup and sensitivity analyses** performed for robustness
 
 ## 4. Key Results and Benchmarks
-- **Overall failure rate**: 13.5% (95% CI 11.5–15.9%)
-- **Statistically significant risk factors**:
-  - Gingival tissue type (keratinized vs mobile mucosa) — significant effect
-  - Smoking — significant effect
-- **Non-significant risk factors**:
-  - Miniscrew diameter, length, and design — minimal effect
-  - Patient age — minimal effect
-  - Jaw of insertion (maxilla vs mandible) — minimal effect
-- **Heterogeneity**: High I² across studies; results should be interpreted with caution
-- **Publication bias**: Assessed but detailed results not reported in abstract
+
+| Factor | Effect in the abstract |
+|---|---|
+| Type of gingiva | Statistically significant (direction not given) |
+| Smoking | Statistically significant |
+| Diameter, length, design, patient age, jaw | "Minimal effect" |
+
+- Overall failure 13.5% (95% CI 11.5–15.9), about 3,250 miniscrews, 41 studies.
 
 ## 5. Limitations and Future Work
-- High level of heterogeneity among included studies
-- Unbalanced group sizes across studies
-- High-quality RCTs with large sample sizes needed to confirm findings
-- Abstract-level access only; full quantitative subgroup data not available
+
+Abstract only. The authors note high heterogeneity and unbalanced groups in the included studies.
 
 ## 6. Related Work
 - Mohammed et al. 2018 (same group) — site-specific failure rates by anatomical location

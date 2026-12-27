@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Ex-vivo CBCT study (n=51 extracted mandibular first/second molars, 25–45° curvature, 3 groups of 17) comparing canal transportation after glide path preparation by manual SS K-files vs PathFile vs Scout RaCe rotary systems.
+In vitro CBCT study of 51 extracted mandibular molars (mesiobuccal canals, severe 25–45° curvature) comparing canal transportation after glide path preparation with manual stainless-steel K-files, PathFile or Scout RaCe.
 
-Manual SS K-files caused significantly greater canal transportation at the 3 mm and 9 mm levels compared to both rotary systems (p < 0.05); PathFile and Scout RaCe showed no statistically significant difference between them.
+Manual files transported canals more at 3 mm from the apex (0.135 vs 0.058 and 0.041 mm) and at 9 mm (0.064 vs 0.011 and 0.011 mm). At 6 mm the three groups did not differ (P = 0.15). PathFile and Scout RaCe did not differ significantly.
 
-Both rotary glide path systems preserve canal geometry better than manual instrumentation in curved canals, though the small sample (n=51) and limited CBCT resolution compared to micro-CT are key limitations.
+The authors ask for caution in applying the result clinically. Mean differences were below or near the 0.1 mm accuracy of the CBCT software.
 
 ## 세줄요약
 
-Ex-vivo CBCT 연구(n=51, 하악 1·2대구치 25–45° 만곡, 각 군 17개): manual SS K-파일 대 PathFile 대 Scout RaCe rotary 시스템으로 글라이드패스 형성 후 근관 이동(transportation) 비교.
+발거한 하악 대구치 51개(근심협측 근관, 25–45° 고도 만곡)에서 글라이드패스를 수동 스테인리스 K파일, PathFile, Scout RaCe로 만든 뒤 근관 변위를 CBCT로 비교한 체외 연구.
 
-Manual SS K-파일이 3 mm·9 mm level에서 두 rotary 시스템보다 유의하게 더 큰 이동 유발(p < 0.05); PathFile vs Scout RaCe 간 유의차 없음.
+수동 파일이 치근단 3 mm(0.135 대 0.058, 0.041 mm)와 9 mm(0.064 대 0.011, 0.011 mm)에서 변위가 더 컸다. 6 mm에서는 세 군 차이가 없었다(P = 0.15). PathFile과 Scout RaCe는 유의차가 없었다.
 
-만곡 근관에서 두 rotary 글라이드패스 시스템은 manual보다 근관 형태 보존이 우수하나, 소규모(n=51)·단일 만곡 유형·CBCT 해상도 한계가 있음.
+저자는 임상 적용에 주의를 요구한다. 평균 차이는 CBCT 소프트웨어 정확도 0.1 mm보다 작거나 비슷한 수준이다.
 
 ## 1. Document Information
 - Frontiers in Dentistry 17:30 (2020)
@@ -35,9 +35,9 @@ Manual SS K-파일이 3 mm·9 mm level에서 두 rotary 시스템보다 유의�
 - CC-BY-NC 4.0
 
 ## 2. Key Contributions
-- 자연치(human dentin) 기반 glide path transportation 비교
-- 3·6·9 mm level별 transportation 측정 (CBCT pre/post)
-- Manual instrumentation의 부정적 결과 명확화
+
+- Extracted teeth rather than resin blocks.
+- Transportation measured at 3, 6 and 9 mm from the apex.
 
 ## 3. Methodology and Architecture
 - 51 extracted mandibular 1st/2nd molars, mesiobuccal root, 25-45° curvature
@@ -46,14 +46,18 @@ Manual SS K-파일이 3 mm·9 mm level에서 두 rotary 시스템보다 유의�
 - Kruskal-Wallis + Friedman, p<0.05
 
 ## 4. Key Results and Benchmarks
-- Manual SS: 3 mm + 9 mm level transportation 유의 더 큼 (vs rotary, p<0.05)
-- PathFile vs Scout RaCe: NS 차이
+
+| Mean transportation (mm) | Manual K-file | PathFile | Scout RaCe | Between groups |
+|---|---|---|---|---|
+| 3 mm | 0.135 | 0.058 | 0.041 | Manual higher (P = 0.004 and P = 0.0006) |
+| 6 mm | 0.088 | 0.052 | 0.047 | P = 0.15 |
+| 9 mm | 0.064 | 0.011 | 0.011 | Manual higher (P < 0.05) |
 
 ## 5. Limitations and Future Work
-- 51 표본 작음
-- CBCT voxel resolution micro-CT 대비 낮음
-- Operator 숙련도 표준화 미명시
-- 한 가지 root만 — single curvature
+
+- In vitro; the authors urge caution in clinical generalization.
+- CBCT software accuracy was 0.1 mm, close to the size of the differences.
+- Only severely curved canals (25–45°); 17 per group, one calibrated operator.
 
 ## 6. Related Work
 - [[endodontics/shaping/aminsobhani-2022-glide-path-pathfinder-s-canal]] — 5 pathfinders S-block transportation

@@ -7,23 +7,27 @@ category: [drug/anticoagulants]
 pdf_path: /Users/oracleneo/llm-wiki/papers/yokoyama-2013-nsaids-antiplatelet-aspirin-interaction.pdf
 pdf_filename: yokoyama-2013-nsaids-antiplatelet-aspirin-interaction.pdf
 source_collection: external
+full_text: false
 ---
+
+
+abstract-only — publisher landing/abstract page, full text not retrieved
 
 ## Three-line Summary
 
-In vitro study using steady-state plasma concentrations of nine NSAIDs
+In vitro study (J Clin Pharm Ther 2013), held as abstract only, of how nine NSAIDs affect the antiplatelet effect of aspirin, using platelet-rich plasma, collagen-induced aggregation and NSAID concentrations seen after usual doses.
 
-ibuprofen and mefenamic acid (but not the other seven) significantly reduce aspirin's antiplatelet effect when added before aspirin
+Ibuprofen and mefenamic acid interfered with aspirin when added before it (the abstract gives 48.1% and 22.7%). The other NSAIDs did not significantly affect aspirin in either order, and none of the nine did when added after aspirin. Naproxen and flurbiprofen had significant antiplatelet effects of their own.
 
-naproxen and flurbiprofen have their own independent antiplatelet effects.
+The abstract does not list the nine drugs, and it contains no clinical or safety data.
 
 ## 세줄요약
 
-In vitro study using steady-state plasma concentrations of nine NSAIDs
+NSAID 9종이 아스피린의 항혈소판 효과에 미치는 영향을 본 체외 연구(J Clin Pharm Ther 2013). 초록만 보유. 혈소판풍부혈장에서 콜라겐으로 응집을 유도하고, 통상 용량에서 나타나는 NSAID 농도를 썼다.
 
-ibuprofen and mefenamic acid (but not the other seven) significantly reduce aspirin's antiplatelet effect when added before aspirin
+이부프로펜과 메페남산은 아스피린보다 먼저 넣으면 간섭했다(초록 수치 48.1%와 22.7%). 나머지 NSAID는 어느 순서에서도 유의한 영향이 없었고, 아스피린을 먼저 넣으면 9종 모두 영향이 없었다. 나프록센과 플루르비프로펜은 자체 항혈소판 효과가 유의했다.
 
-naproxen and flurbiprofen have their own independent antiplatelet effects.
+초록에는 9종의 이름이 모두 나오지 않으며 임상·안전성 자료도 없다.
 
 ## 1. Document Information
 - **Journal**: Journal of Clinical Pharmacy and Therapeutics 2013;38(1):12–15
@@ -32,53 +36,25 @@ naproxen and flurbiprofen have their own independent antiplatelet effects.
 - **Corresponding author**: Yasuhiko Yamada, Tokyo University of Pharmacy and Life Sciences
 - **Study type**: In vitro pharmacodynamic screen
 
-## 2. Key Contributions
-- Comprehensive in vitro screen of nine clinically available NSAIDs for aspirin interaction at steady-state therapeutic plasma concentrations
-- Confirmed ibuprofen as the primary interactor (48.1% reduction in aspirin's antiplatelet effect when ibuprofen added before aspirin)
-- Identified mefenamic acid as a second interactor (22.7% reduction)
-- Found that celecoxib, loxoprofen, indomethacin, diclofenac, etodolac, meloxicam, and others do not significantly interfere
-- Distinguished two separate properties: (1) interference with aspirin vs. (2) independent antiplatelet activity; naproxen and flurbiprofen have the latter but not the former
-- Confirmed timing dependence: no NSAID altered aspirin's effect when aspirin was given before the NSAID
-
 ## 3. Methodology and Architecture
-- **Model**: In vitro platelet-rich plasma (PRP) from human volunteers
-- **NSAID selection**: Nine NSAIDs studied at steady-state plasma concentrations reflecting standard clinical doses (concentrations derived from published pharmacokinetic data: Japanese interview forms)
-- **Aspirin concentration**: EC50 (50% effective concentration) previously estimated in vitro for aspirin in this model
-- **Aggregation assay**: Collagen-induced platelet aggregation rate in PRP
-- **Four conditions for each NSAID**:
-  1. NSAID alone
-  2. Aspirin alone
-  3. Aspirin added first, then NSAID
-  4. NSAID added first, then aspirin
-- **NSAIDs tested**: Aspirin (reference), ibuprofen, naproxen, flurbiprofen, loxoprofen, indomethacin, diclofenac, etodolac, mefenamic acid, meloxicam
+
+- Platelet-rich plasma in vitro; aggregation induced by collagen; aspirin at its EC50.
+- Four conditions: NSAID alone, aspirin alone, aspirin before NSAID, aspirin after NSAID.
+- NSAIDs at steady-state plasma concentrations reported after usual doses.
 
 ## 4. Key Results and Benchmarks
-- **Ibuprofen before aspirin**: 48.1% reduction in aspirin's antiplatelet effect (significant)
-- **Mefenamic acid before aspirin**: 22.7% reduction (significant)
-- **Other seven NSAIDs before aspirin**: No significant effect on aspirin's antiplatelet activity
-- **Any NSAID after aspirin**: No significant interference (timing-dependent)
-- **Naproxen alone**: Significant antiplatelet effect at clinical plasma concentrations (independent of aspirin)
-- **Flurbiprofen alone**: Significant antiplatelet effect at clinical plasma concentrations (independent of aspirin)
-- **Interpretation**: Naproxen and flurbiprofen may maintain platelet inhibition through their own reversible COX-1 binding, but this is distinct from blocking aspirin's irreversible acetylation
-- The steric hindrance mechanism (occupation of COX-1 active site before aspirin arrives) is confirmed as the mechanism for the ibuprofen and mefenamic acid interactions
+
+- Ibuprofen and mefenamic acid interfered with aspirin when added before it. "The rate of platelet aggregation was reduced by 48.1% and 22.7%, respectively." The wording does not say these are percent losses of aspirin's effect.
+- None of the nine NSAIDs altered the aspirin effect when added after aspirin.
+- Naproxen and flurbiprofen: significant antiplatelet effects of their own.
+- The other NSAIDs had no effect in either order. The abstract does not name them.
 
 ## 5. Limitations and Future Work
-- In vitro model; plasma concentrations are estimated from published PK data, not directly measured in subjects
-- Collagen as sole aggregation stimulus; AA-induced aggregation not used (less direct for COX pathway)
-- Only one concentration per NSAID (steady-state Cmax); dose-response relationship not explored
-- No in vivo validation
-- Mefenamic acid is less commonly used clinically; the magnitude of its interference (22.7%) is lower than ibuprofen (48.1%)
+
+Abstract only. In vitro model without clinical outcomes; the list of drugs and their individual results are not in the abstract.
 
 ## 6. Related Work
 - Catella-Lawson 2001: first human RCT; ibuprofen interference confirmed; diclofenac safe
 - Renda 2006: RCT in IHD patients; celecoxib confirmed safe
 - Hohlfeld 2008: dipyrone/pyrazolinone class interference via MAA
 - Schuijt 2009 (cited in paper): diclofenac and aspirin interaction study in healthy volunteers
-
-## 7. Glossary
-- **Steady-state plasma concentration**: The drug concentration reached after repeated dosing when absorption equals elimination; used here as a clinically relevant test concentration
-- **Collagen-induced aggregation**: Platelet aggregation triggered by collagen exposure; requires TXA2 production via COX-1 pathway; aspirin suppresses this
-- **Mefenamic acid**: Fenamate-class NSAID; rarely used in dentistry but available in Japan and some Asian markets
-- **Naproxen**: Propionic acid NSAID; own antiplatelet effect at therapeutic concentrations but does not block aspirin acetylation in this model
-- **Flurbiprofen**: Propionic acid NSAID; similar profile to naproxen in this study
-- **EC50**: Half-maximal effective concentration; the aspirin concentration producing 50% inhibition in vitro, used as reference

@@ -93,7 +93,7 @@ tags: []
 - [[implants/rosa-2024-do-dental-implants-bone-types]] — SR+MA(49편, 29,905개): IV형 골 실패 위험이 I형 대비 1.92배, II형 1.89배, III형 1.50배; IV형에서 thread·cortical drill 비권장
 - [[implants/short-narrow/saenz-ravello-2023-short-implants-compared-to-regular]] — 우산 고찰+메타(하악 구치부, 15편·595개): 짧은 임플란트(5–6.6 mm)가 1년 실패만 적고(RR 0.33) 3·5·8년은 차이 없음; MBL은 유리, 생물학적 합병증은 6–8.5 mm에서만 전 시점 감소; 근거 대부분 낮음~매우 낮음
 - [[implants/di-stefano-2021-stability-dental-implants-cortical-bone]] — Systematic review (13 studies): cortical bone thickness positively correlates with primary stability (ISQ, IT); bicortical anchorage = highest stability; MBL correlation inconclusive
-- [[implants/short-narrow/yu-2021-extra-short-vs-longer-implants-ma]] — Meta-analysis (21 RCTs, 2576 implants): extra-short implants (≤6mm) equivalent survival at 1–3yr; 5yr gap disappears with bone augmentation; 68% fewer biological complications
+- [[implants/short-narrow/yu-2021-extra-short-vs-longer-implants-ma]] — SR+MA RCT 21편(≤6 vs ≥8 mm): 1·3년 생존 차이 없음, 5년은 임플란트 단위 RR 0.970(초단 불리)·환자 단위 유의차 없음; MBL −0.22 mm, 생물학적 합병증 RR 0.321(골증대 비교군 한정, 5년엔 비유의)
 - [[implants/mortazavi-2021-bone-loss-tissue-bone-level-implants]] — Systematic review (38 studies): BL vs TL implant MBL 비교; platform-switching·Morse taper·SLActive가 MBL 감소 핵심; 1년 내 MBL이 전체의 대부분 차지
 - [[implants/survival/moy-2005-dental-implant-failure-rates-risk]] — 코호트(4,680개, 21년): 당뇨 RR 2.75·두경부방사선 RR 2.73·흡연 RR 1.56 유의; 고혈압·심질환·스테로이드 무관; 하악 전치부 최저 실패율(2.89%)
 - [[implants/soft-tissue/thoma-2018-soft-tissue-augmentation-periimplant-health]] — SR+MA: FGG/CTG increases keratinized tissue 3-4mm; KT <2mm → higher plaque, bleeding, MBL; ≥2mm threshold for peri-implant health
@@ -111,7 +111,7 @@ tags: []
 - [[implants/rocha-2016-platform-switching-crestal-bone-3year-rct]] — 다기관 RCT(n=63, 135 임플란트, 3년): PS 0.28 mm vs PM 0.68 mm(p=0.002); 하악 후방부 PS 우위
 - [[implants/messias-2019-platform-switching-mbl-5year-rct]] — 등가성 RCT 5년(n=60, 128 임플란트): 생존율 96.6%; PS MBL 0.23 mm 낮음(p=0.025); 비동등 선언 ⚠️ superseded by juan-montesinos-2022
 - [[implants/cosola-2020-bone-tissue-level-radiological-sr]] — SR(20편 질적/17편 정량, 2933 임플란트): BL·TL 생존율 >90%; 방사선적 MBL 그룹간 유의차 없음
-- [[implants/atieh-2025-tissue-vs-bone-level-peri-implantitis-sr-ma]] — SR+MA(5편, 501 임플란트, 2025): TL 치주염 RR 0.59·실패 RR 0.59 — 유의차 없음; TL·BL 임상결과 유사
+- [[implants/atieh-2025-tissue-vs-bone-level-peri-implantitis-sr-ma]] — SR+MA 5편 501개: TL vs BL 임플란트 주위염 RR 0.59·실패 RR 0.59 모두 유의차 없음; MBL 12·24개월 차이 없음, 60개월은 1편에서 BL 유리(MD 0.81 mm); 근거 확실성 낮음
 - [[implants/solderer-2025-tissue-level-implant-bone-loss-factors]] — 후향적(n=106, 1년/59개 3년): TL 임플란트 MBL 1년 0.93 mm·3년 1.04 mm; 흡연·치료 악궁이 주요 위험인자
 - [[implants/desai-2013-platform-switching-bone-loss-review]] — 서술적 단보(2013): 플랫폼 스위칭 메커니즘 개요 — 미세간극 이동·응력 분산을 통한 변연골 보존 원리
 - [[implants/peri-implantitis/ayoub-2021-peri-implantitis-one-piece-implant-protocol]] — 증례시리즈: 원피스 임플란트 치주염 프로토콜 — 다이오드레이저·알부민 동종골·스티키본·PRF 복합 적용
@@ -369,7 +369,7 @@ tags: []
 - [[implants/isq/stoilov-2023-macrodesign-length-diameter-bone-quality-isq]] — In vitro PU foam(10–35 PCF): 골밀도·직경·길이가 삽입토크를 높임(각 p<0.001); 목표 토크 25–50 Ncm는 테이퍼형 13/40군, 평행형 8/40·9/40군; 10 PCF에서는 모두 미달
 - [[implants/isq/tisci-2026-isq-it-mbl-survival-sr-ma]] — SR+MA (48편, 상관 합성 20편): ISQ–삽입토크 중등도 상관(r=0.44, I²>90%, GRADE 매우 낮음); ISQ를 MBL·생존율의 독립 예측인자로 볼 근거 불충분
 - [[implants/isq/zix-2008-osstell-periotest-implant-stability-clinical]] — 임상시험(213 임플란트, 65명): **Osstell ISQ vs Periotest PTV** 직접 비교 — ISQ 57.66±8.19, PTV -5.08±2.02; 상관 -0.64; ICC Osstell 0.99 vs Periotest 0.88 — **Osstell이 더 정밀**; 임플란트 직경은 두 기법 모두 유의, 길이는 무관.
-- [[implants/isq/al-jetaily-2010-osstell-periotest-implant-stability-in-vitro]] — 인비트로(n=49, 아크릴 큐브·실리콘·자가중합 레진 인터페이스): Osstell ISQ vs Periotest PTV — 양자 모두 인터페이스 차이·노출 단계 검출, RFA 기반 Osstell이 SD 작고 강성 변화 추적에 더 신뢰성; 임상 외삽은 골 모델 부재로 주의
+- [[implants/isq/al-jetaily-2010-osstell-periotest-implant-stability-in-vitro]] — In vitro 아크릴 모델(49개): Osstell·Periotest 모두 계면과 노출 정도 구분, ISQ 70.43→52.14(노출 0→6 mm); 계면 경화 실험은 Osstell만 측정(r=0.986); 실패·부하 자료 없음
 - [[implants/isq/song-2026-tapered-straight-implants-immediate-loading-3year]] — RCT 3yr follow-up (n=28, 61 implants, posterior): tapered vs straight immediate loading; TI patient survival 95.8% vs SI 78.3% (NS); protocol failures 4 vs 13; MBL equivalent (<1 mm)
 - [[implants/isq/ko-2024-arp-implant-vertical-positioning-isq]] — 후향적 증례연구(30부위, 28명): ARP 경계 초과군 삽입 토크 높음(33.33 대 17.08 Ncm), 10주 ISQ는 양 군 유의차 없음(80.66 대 76.44); 삽입 토크-ISQ 중등도 상관(r=0.415)
 - [[implants/isq/naughton-2023-safemount-osstell-transducer-torque-isq]] — In vitro PU foam(56개, 7종 임플란트, D1–D4): 수동 조임이 6 Ncm 정확토크 대비 ISQ 유의하게 낮음(계수 −2.05, p<.001); SafeMount·플라스틱 마운트는 대조군과 유의차 없음; 골밀도 ISQ 변이 36% 지배
@@ -527,7 +527,7 @@ tags: []
 - [[immediate-implant/ickroth-2025-immediate-implant-intact-nonintact-sockets]] — Systematic review (20 studies, 525 implants): BBT 1.10–3.18mm intact vs 1.18–3.00mm non-intact; survival >90–100% both; low evidence quality for non-intact sockets
 - [[bone-regeneration/tallarico-2025-peri-implantitis-guided-bone-regeneration-case]] — 증례보고(2025): 치주임플란트염 실패→CAD/CAM 티타늄메시 GBR 9개월→완전가이드 재식립→지르코니아; 완전 디지털 워크플로우
 - [[bone-regeneration/ridge-preservation/kim-2020-extraction-socket-preservation]] — Kim 2020 · narrative-review · 발치와 보존술(ESP) 종설: 1년 내 치조제 폭 ~50% 감소(5–7mm), 소켓 I–IV 분류, ESP는 성공률·변연골소실 불변·이식재가 자연치유 방해 가능, 식립은 4개월 후, 협측골벽 ≤1mm가 핵심 적응
-- [[bone-regeneration/ayoub-2018-ridge-splitting-horizontal-augmentation-case]] — 증례보고(스플릿마우스): 위축 상악 수평골 부족 시 변형 치조골 분리술 — 피에조서저리·스티키본·알부민 동종골 동시식립
+- [[bone-regeneration/ayoub-2018-ridge-splitting-horizontal-augmentation-case]] — 증례보고(1명, 양측): 치조제 분할 1단계(3.04→5.68 mm, 식립 중 순측골 파절) vs 2단계(2.7→4.52 mm, 식립 연기); 저자는 심한 결손에 2단계 선호
 - [[bone-regeneration/enislidis-2006-staged-ridge-splitting-implant-mandible]] — Enislidis 2006 · case-report (n=5, 17 임플란트, abstract-only) · 2단계 하악 ridge-split — 협측 corticotomy로 녹색골절(greenstick) 위치 사전결정, 협측분절 골막 유경피판 유지; 전 분절 계획대로 골절·6개월 전 임플란트 안정
 - [[bone-regeneration/simion-1992-jawbone-enlargement-split-crest-gtr]] — Simion 1992 · case-report (n=5, abstract-only) · split-crest 고전 원전 — 치조제 길이방향 분할로 녹색골절 유발+끌 확장+즉시식립+e-PTFE(GTR); 폭 1–4mm 증가(상악↑), 분할면 골재생 조직학 확인
 - [[bone-regeneration/lin-2023-alveolar-ridge-split-implants-sr-ma]] — Lin 2023 · sr+ma (25편: 24 obs+1 RCT) · 치조제 분리술(ARS) 합산 수평폭 증가 3.348mm, 임플란트 생존 98.1%; narrow crest 신뢰성 있는 수평증대법 [PMC full text]
@@ -581,13 +581,13 @@ tags: []
 - [[bone-regeneration/ridge-preservation/signoriello-2025-dbbm-calcium-sulphate-socket-preservation]] — 후향적(베로나 n=24, 4mo): Bio-Oss + CaSO₄(CalMatrix) 50:50 vs Bio-Oss 단독 — 생활골 62.5% vs 31.25%, 무세포골 5% vs 32.91% (p<0.05 both); 빠르게 흡수되는 carrier가 초기 신생골 질 개선.
 - [[bone-regeneration/rogova-2025-histomorphometric-non-decalcified-bone-substitute-sr]] — SR(119편, 2015–2024, Varna): 비탈회 plastic-embedded 골재생 histomorphometry 방법론 map — 동물 rat>rabbit>sheep>dog; toluidine blue 우세; 신생골·잔존 graft·MAR(calcein green) 지표 중심.
 - [[bone-regeneration/ridge-preservation/tan-2012-post-extractional-alveolar-dimensional-changes]] — SR(20편 human, EAO consensus): 발치 6mo 자연치유 시 수평 −3.79 mm > 수직 협측 −1.24 mm; 비율 수평 29–63%, 수직 11–22%; ARP 비교의 baseline 수치.
-- [[bone-regeneration/ridge-preservation/avila-ortiz-2019-alveolar-ridge-preservation-interventions]] — SR+MA(22 RCT, EFP/AO consensus): ARP 9개 modality 분류, 자연치유 대비 유의 효과; "단일 우월 재료 없음" ⚠️ 재료 순위는 canullo-2021로 대체됨 (EFP/AO 모달리티 프레임·PROM은 여전히 유효)
+- [[bone-regeneration/ridge-preservation/avila-ortiz-2019-alveolar-ridge-preservation-interventions]] — ARP SR+MA RCT 22편: 골대체재 전체 수평 1.99·협측 수직 1.72·설측 수직 1.16 mm 보존; 술식별로는 동종골·복합 입자골+실링만 수평·수직 모두 유의; 임플란트 결과는 차이 없음; 근거 질 보통~낮음
 - [[bone-regeneration/ridge-preservation/canullo-2021-arp-biomaterials-dimensional-nma]] — SR+NMA(88 RCT, 2805명): 이종골(XG)·동종골(AG) 치수 보존 최상위; 혈소판 농축물 신생골 형성 최상위; 치수 보존↔골형성 trade-off 발견 (Clin Oral Investig 2021)
 - [[bone-regeneration/caponio-2023-platelet-concentrates-bone-formation-arp]] — SR+MA+TSA (8 RCTs·255발치와·10–24주 조직형태계측): 혈소판 농축물(L-PRF/P-PRP)이 자연치유 대비 신생골 형성 유의 향상(SMD=1.77, 95% CI 1.47–2.06); PC 유형 간 차이 없음(p=0.71); TSA 결론 확정(6편에서 RIS 도달)
 - [[bone-regeneration/ridge-preservation/atieh-2021-interventions-replacing-missing-teeth]] — Cochrane update .pub3(16 RCT, 524 site): xenograft 폭 −1.18 mm·높이 −1.35 mm, **GRADE certainty "very low"로 강등** (2015 moderate → 2021 very low); 결론: ARP 효과의 임상적 의미 불확실.
 - [[bone-regeneration/ridge-preservation/del-fabbro-2022-sealing-materials-post-extraction]] — SR+NMA(12 RCT, IAO consensus): 발치와 sealing 재료 ranking — 자가 연조직 graft가 horizontal preservation SUCRA 1위; collagen membrane·d-PTFE·ADM 서로 동등.
 - [[bone-regeneration/ridge-preservation/majzoub-2019-influence-different-grafting-materials]] — SR(40 RCT, 재료군별 weighted mean): 수평 흡수 allograft 1.52 mm ≈ xenograft 1.47 mm < alloplast 2.31 mm; 재료 간 임상 차이 미미.
-- [[bone-regeneration/ridge-preservation/adams-2022-clinical-evidence-alveolar-ridge-preservation]] — Narrative review + 2 case report(BDJ 2022): 통계적 dimensional preservation ≠ 환자 중심 benefit; 5–13년 후 xenograft 만성 실패(fibrous encapsulation·peri-implantitis 양상) 사례 제시; ARP 적응증 좁히기 권고.
+- [[bone-regeneration/ridge-preservation/adams-2022-clinical-evidence-alveolar-ridge-preservation]] — BDJ 서술적 종설+증례 2건: ARP는 치수 감소를 줄이나(수평 1.18, 수직 1.35 mm) 추가 증대 필요 유의차 없음(RR 0.68), 신생골 우월 이식재 없음; 저자 결론은 뚜렷한 임상적 이득 없음
 - [[bone-regeneration/ridge-preservation/park-2016-hidden-x-suture-ridge-preservation]] — Jung-Chul Park 2016 (JPIS) · rct(n=14) · open-healing ARP 봉합법: hidden X suture가 기존 X suture보다 협측 KT 폭·치조제 보존 우수; X suture는 MGJ 설측 1.56mm 이동 vs hidden X 협측 0.25mm. Park 그룹 open-healing 연작 출발점
 - [[bone-regeneration/park-2007-incision-location-guided-bone-regeneration-human]] — Park & Wang 2007 (J Periodontol) · prospective(25명/29결손) · 절개선 위치·판막 생존이 막노출 좌우; 1개월 내 미재피개 부위 계속 노출, 막 없는 이식 판막이 막 피개보다 인접 KG 폭 너머 1.6mm 더 생존(P=0.002). 노출을 막 재료가 아닌 판막설계 축에서 설명
 - [[bone-regeneration/ridge-preservation/choi-2017-single-double-layer-collagen-membrane-arp]] — Ho-Keun Choi 2017 (JPIS) · rct pilot(n=11 대구치) · open-healing ARP 콜라겐 막 단층 vs 이중층 → 수평·수직 보존·치유 차이 없음(폭 −1.7 vs −1.8mm), 둘 다 적합
@@ -751,7 +751,7 @@ tags: []
 - [[immediate-implant/infected-socket/li-2025-immediate-implant-periodontitis-short-term-retrospective]] — Jinan Univ 후향 연구 (FCIMB 2025, n=95/234 implants, 평균 58.6세, 2018 AAP/EFP 분류 사용): 치주염 환자 systematic 치주 치료 없이 즉시 식립 + Bio-Oss/Bio-Gide — 1년 생존율 97.86%; Stage IV·Grade C에서 유의하게 낮은 생존 (Kaplan-Meier).
 - [[immediate-implant/esthetic-soft-tissue/nassani-2025-immediate-vs-delayed-implant-bony-defect-commentary]] — 10년 RCT(40명, 협측 결손 ≥5 mm) 논평, 요약만 보유: 즉시식립+골이식 vs 치조제 보존 후 지연식립, 변연골 변화 −0.71 vs −0.36 mm(p=0.063), 심미·만족도 유의차 없음
 - [[immediate-implant/esthetic-soft-tissue/azadi-2025-soft-tissue-grafting-immediate-implant-bayesian-nma]] — SR + Bayesian NMA (21 RCT, BMC Oral Health 2025;25:183): 즉시식립 연조직 이식재 비교 — CTG만 STT 유의 증가; SUCRA: CTG MIBL/KTW/STT/PH/MGML 우위, 단층 이종 콜라겐 매트릭스 PES 우위; 그래프 종류 간 차이 대부분 없음.
-- [[immediate-implant/esthetic-soft-tissue/bajaj-2025-cgf-enriched-bone-graft-iipp-rct]] — RCT (n=40, 12개월, Nagpur): 상악 심미부 IIPP jump space에 CGF 강화 골이식재 vs 비사용 — RW/VD-distal/JS/RA/Testori 심미점수 시험군 유의 우위. Dent Med Probl 2025;62(3):449.
+- [[immediate-implant/esthetic-soft-tissue/bajaj-2025-cgf-enriched-bone-graft-iipp-rct]] — IIPP RCT(군당 20, 12개월): CGF+DFDBA vs 빈 간극, 협측 간극 2.34→0.43 vs 2.20→1.45 mm; 치조제 폭은 기저부터 시험군이 넓어(9.97 vs 8.57 mm) 해석 제한; PD·출혈·통증·만족도 차이 없음
 - [[immediate-implant/loading-protocol/botros-2025-early-conventional-loading-immediate-molar]] — RCT (n=27/30, Cairo): 구치부 즉시식립 + atraumatic flapless + 가이드 수술 6주(G1) vs 3개월(G2) 부하 — 생존 100%·ISQ 차이 없음; 6주 조기부하 가능. Int J Implant Dent 2025;11:39.
 - [[immediate-implant/esthetic-soft-tissue/dutra-2025-customized-healing-abutments-immediate-implants]] — RCT (n=31, Brazil/UPF, Braz Oral Res 2025;39:e084): 즉시식립 시 customized healing abutment (CHA) vs PTFE 차폐막+우골이식 — 유두 변화 대조군 유의하게 더 큼 (CHA가 유두 보존 우수).
 - [[immediate-implant/esthetic-soft-tissue/elgendi-2025-peri-implant-soft-tissue-conditioning]] — RCT (Cairo Univ, BMC Oral Health 2025;25:83): 상악 구치부 즉시식립 22개(군당 11), 맞춤 PEEK socket sealing abutment(SSA) vs 티타늄 기성 치유지대주 — 1년까지 modified PES·환자 만족도 SSA 우위(P<0.001).
@@ -1273,7 +1273,7 @@ tags: []
 - [[periodontics/jepsen-2018-periodontal-manifestations-of-systemic-diseases]] — Jepsen 2018 · consensus · 2017 WW workgroup 3 — 전신질환 치주발현 + 치은점막·교합력·보철인자 1999 분류 업데이트 (DOI 10.1002/JPER.17-0733)
 - [[periodontics/sharma-2014-endodontic-periodontal-microsurgery-for-combined]] — Sharma 2014 · narrative-review · 복합 endo-perio 병변 미세수술(근관 미세수술+골이식+차폐막+유두보존 1차폐쇄) (DOI 10.4103/0972-0707.144571)
 - [[periodontics/caton-2018-classification-scheme-periodontal-periimplant-diseases]] — Caton 2018 (2017 World Workshop, AAP/EFP): 현행 치주·임플란트주위 질환 분류 — 치주염 stage I-IV·grade A-C, 주위 건강/점막염/주위염 정의
-- [[periodontics/barboza-2014-dptfe-membrane-keratinized-tissue-rct]] — Eliane Barboza 2014 (Implant Dent) · rct · 의도적 노출 d-PTFE 막이 임플란트 전 각화치은(KT) 폭 증가 — 시험군 +6.6~7.1mm vs 대조군 +1.4~2.5mm (60·90일); 막을 KT 증대 도구로 재해석
+- [[periodontics/barboza-2014-dptfe-membrane-keratinized-tissue-rct]] — RCT(하악 구치부 발치와 30개): 노출 d-PTFE 차단막 KT 증가 60일 7.06 vs 2.46 mm, 90일 6.6 vs 1.40 mm; 협측+설측 합산(발치와 위 포함) 값이며 한쪽 KT 폭이 아님; 90일 추적
 - [[periodontics/mucogingival-surgery-apf-fgg-ctg]] — concept · 치주성형 술식 APF·FGG·CTG 구분과 적응증 — 각화치은 충분→APF / 폭 증대→FGG / 치근피개·심미→CTG; 인터랙티브 술식 추천기 연결
 - [[periodontics/miron-2024-prf-furcation-defects-sr-ma]] — Miron 2024 · sr+ma · 21 RCT·2급 치근이개부·786명, OFD에 PRF 추가 시 PPD 1.73 mm·VCAL 1.42 mm 개선, PRF 단독은 골이식/콜라겐막/PRP/rhBMP2와 동등, 소분자(메트포르민·비스포스포네이트·스타틴)·양막 추가로 추가 개선 (I²≈85–94%) · DOI 10.1111/prd.12583
 - [[periodontics/miron-2024-autogenous-platelet-concentrates-intrabony-defects]] — Miron 2024 · sr+ma · PRF 골내결손 55 RCT: OFD 대비 PPD 1.27mm·CAL 1.22mm·RBF 1.59mm↑, PRF≈EMD/PRP/graft/membrane, graft+PRF·biomolecule(메트포르민/비스포스포네이트/스타틴) 추가이득 · DOI 10.1111/prd.12598
@@ -1566,8 +1566,8 @@ tags: []
 - [[dental-materials/bhagwat-2025-amalgam-composite-posterior-longevity-sr]] — SR(Cureus 2025, 1990–2024): 아말감 중앙생존 >16년 vs 레진 ~11년; 최신 연구에서 격차 축소; 이차우식이 레진 주요 실패 원인
 - [[dental-materials/al-sulimman-2025-composite-amalgam-failure-risk-sr-ma]] — SR+MA(Int Dent J 2025, 13편): RR 0.96(0.68–1.34) 유의차 없음; 실패비율 아말감 0–50%·레진 0–62.7%; 정의 이질성 높음
 - [[dental-materials/saravi-2021-cadcam-all-ceramic-fdp-clinical-sr-ma]] — SR+MA(Materials 2021): CAD/CAM 전부도재 FPD; 지르코니아 프레임 파절 드묾; 베니어 칩핑 주요 합병증; LD 장경간 FPD 파절↑
-- [[dental-materials/almashaan-2023-lithium-disilicate-survival-sr]] — SR(Medicina 2023, 2006–2022): LDS 단관 5년 생존율 ≥90%(PFM 대등); 장경간 FPD 파절↑; 장기 데이터 부족
-- [[dental-materials/zirconia/aswal-2023-cadcam-zirconia-lithium-disilicate-crowns-sr-ma]] — SR+MA(Cureus 2023, 13편/1,598개): CAD/CAM vs PFM — 생물학적·기술적 합병증 NS; 심미합병증 OR 16.88(p<0.00001)
+- [[dental-materials/almashaan-2023-lithium-disilicate-survival-sr]] — LDS 전부피개 보철 SR 25편: 생존율 5년 95–100%, 10년 71.4–100%; 3본 브리지는 단일관보다 유의하게 낮음(15년 48.6%, 6년 62.7% vs PFM 94.7%); PFM 비교 연구 2편뿐, 근거 수준 낮음
+- [[dental-materials/zirconia/aswal-2023-cadcam-zirconia-lithium-disilicate-crowns-sr-ma]] — SR+MA 13편 1,598개: CAD/CAM(ZrO2·LDS) 심미 합병증 OR 16.88(5편, I² 73%, 변연 변색 최다), 생물학적·기술적 합병증 유의차 없음; 대조군은 PFM·열가압·금관 혼합, 대부분 비니어 세라믹
 - [[dental-materials/zirconia/lolos-2025-zirconia-restorations-5year-retrospective]] — 후향적 5년(Medicina 2025, 루마니아): ZrO₂ 단관 vs FPD — FPD 칩핑 빈도↑; 변연 적합성 양 군 양호; 전반적 고생존율
 - [[dental-materials/huettig-2021-flowability-tear-strength-dental-impression]] — In vitro (14 elastomers): PE best flowability; PVS best tear strength; VXSE best hydrophilicity; no single superior material; select by clinical condition
 - [[dental-materials/zirconia/oh-2016-zirconia-core-fitness-four-bur-types]] — In vitro: torpedo & deep chamfer burs → superior marginal/internal fitness for CAD/CAM zirconia; shoulder bur → 90% full-seating failure; clinically unacceptable
@@ -1700,7 +1700,7 @@ tags: []
 - [[digital-workflow/park-2023-deep-learning-implant-size-classification]] — retrospective(Sci Rep 2023;13:16856): VGG16 DL+k-means++ 치근단 임플란트 직경·길이 분류(9그룹) — DL 정확도 >0.994·AUC >0.975; 기록 없는 임플란트 식별 임상 잠재성
 - [[digital-workflow/chi-2026-deep-learning-periapical-radiograph-quality]] — retrospective(Sci Rep 2026, 3594 PA): ResNet50 DL 치근단 방사선 6가지 품질결함 분류 — AUC 0.924–1.000; 자동 품질평가·재촬영 감소·방사선 피폭 최소화
 - [[digital-workflow/saeed-2023-robotic-artificial-intelligence-implant-dentistry]] — 서술적 고찰(Cureus 2023, 사우디): 로보틱스+AI 임플란트 — 로봇 식립 정밀도↑; AI 진단·계획·설계 최적화; 윤리·비용 과제 상존
-- [[digital-workflow/altalhi-2023-artificial-intelligence-impact-dental-implantology]] — 서술적 고찰(Cureus 2023, 사우디): AI(ML·DL) 임플란트 — 이미지 분석 식립 정밀도↑·환자별 전략; 개인화·효율적 구강의료 전망
+- [[digital-workflow/altalhi-2023-artificial-intelligence-impact-dental-implantology]] — AI 임플란트 서술적 종설(Cureus 2023): 영상 진단·계획, 브랜드 식별, FEA 디자인, 로봇 수술; 골 높이·폭 측정은 성과 제한적, 결과 예측은 근거 매우 적음; 장기 임상 연구 필요
 - [[digital-workflow/srinivasan-2025-artificial-intelligence-dental-implants-review]] — 서술적 고찰(IJDM 2025;7(4):120, Chettinad): AI 임플란트 임상 적용 총론 — 진단·계획·합병증 관리; 정확성·신속성·정밀성; 비용·규제·해석불가 한계; 추가 임상시험 필요
 - [[digital-workflow/alkadi-2023-intraoral-scanner-accuracy-factors]] — 스코핑 리뷰 (Diagnostics 2023): IOS 정확도는 스캐너 종류·술자 경험·스캔 방식·표면 재료·수분의 영향; 전악이 부분 악궁보다 편차 큰 경향, 재스캔은 정확도 저하
 - [[digital-workflow/ciocan-2024-intraoral-scanners-comparison-four-in-vitro]] — In vitro (Diagnostics 2024): 4 IOS head-to-head on a dentate full arch — MAD 112–127 µm, difference between systems <26 µm; all within the authors' 200 µm threshold
@@ -1885,7 +1885,7 @@ tags: []
 - [[orthodontics/keilig-2016-in-vivo-measurements-pdl]] — In vivo (n=5) 구강 내 측정장치로 PDL 시간의존적 탄성계수 정량: E=0.9 MPa(5.0 s) ~ 1.2 MPa(0.1 s); FEM 개인별 피팅 (DOI 10.1016/j.aanat.2015.08.004)
 - [[orthodontics/feller-2015-periodontal-cytoskeleton-ecm-orthodontic]] — 교정적 치아이동 시 PDL 세포골격(actin)·ECM(fibronectin·collagen) 생체역학 — integrin 기계신호 전달.
 - [[orthodontics/nanda-2012-orthodontic-force-biological-response-review]] — 교정력에 대한 PDL·치조골 반응 요약 — 신경전달물질·사이토카인·cathepsin K·MMP 역할.
-- [[orthodontics/alharbi-2018-miniscrew-failure-rate-orthodontics-sr-ma]] — SR+MA (46편, n=3,250): 교정용 미니스크류 전체 실패율 13.5%; 각화치은·흡연만 유의한 위험인자, 직경·나이·악골 위치 비유의.
+- [[orthodontics/alharbi-2018-miniscrew-failure-rate-orthodontics-sr-ma]] — SR+MA(초록만 보유): 미니스크류 실패율 13.5%(95% CI 11.5–15.9, 약 3,250개); 치은 유형·흡연 유의(방향은 초록에 없음), 직경·길이·디자인·나이·악궁은 영향 작음; 이질성 높음
 - [[orthodontics/mohammed-2018-miniscrew-anatomical-site-failure-sr-ma]] — SR+MA (61편): 부위별 실패율 — 정중구개 1.3% (최저) ~ 광대뼈지지부 16.4% (최고); 치근 접촉 시 실패 위험비 8.7배.
 - [[orthodontics/jahanbin-2025-reused-miniscrew-stability-sr-ma]] — SR+MA (19편): 재사용 미니스크류 체외 토크 유의차 없음; 임상 실패율 유의하게 높음 (RR 0.46); 멸균·술기·해부 영향.
 - [[orthodontics/jkda-2023-61-6-003]] — Retrospective (가천대 길병원 교정과, JKDA 2023, n=438, 570 cases): 한국 매복치 환자 분포·상악 매복 견치 견인 성공률·치료기간 인자
@@ -1978,7 +1978,7 @@ tags: []
 - [[resin-bonding/magne-2007-ids-supports-delayed-restoration-placement]] — in vitro µTBS(JPD 2007, Magne lab, 50 molars · OptiBond FL + SE Bond): IDS 모든 군(2/7/12주) >45 MPa 차이 없음; DDS SE Bond 1.81 MPa로 SE 사용 시 IDS 필수; provisional 12주까지 bond 보존 → lab 지연 안전 마진
 - [[resin-bonding/josic-2022-ids-postoperative-sensitivity-sr-ma]] — SR+MA(JERD 2022, Breschi lab, 4 clinical trials · 2 정량): IDS vs DDS POS 차이 P>.05 (baseline·2년), GRADE very-low/low; **"IDS does NOT reduce POS"** — alghauli-2025와 직접 충돌
 - [[resin-bonding/alghauli-2025-clinical-benefits-immediate-dentin-sealing]] — SR+MA(JPD 2025, 11 clinical studies): IDS는 complication ↓ · survival 96.4–100% vs 81.8–96.7% · POS intensity·incidence ↓ (P<.05); 단 POS 결론은 josic-2022(no diff)와 정면 배치 — 결론 미정
-- [[resin-bonding/abo-alazm-2022-ids-universal-adhesive-pulp-pressure]] — in vitro µTBS + permeability(Eur J Dent 2022, 50 third molars · iBOND SE vs GLUMA Bond Universal · simulated pulp pressure 1주): IDS > DDS at 24h·6mo (P<.05); MDP함유 GLUMA > MDP-free iBOND; 두 adhesive 모두 6mo Weibull strength ↓; dentin permeability 유의 감소
+- [[resin-bonding/abo-alazm-2022-ids-universal-adhesive-pulp-pressure]] — In vitro: IDS > DDS(24h·6mo, 두 접착제 모두), 유니버설(GLUMA, 자가부식 모드) > 자가부식(iBOND); 6개월 강도 저하는 IDS에서도 발생; 제품 1종씩이라 MDP 효과로 일반화 불가
 - [[resin-bonding/etiennot-2025-mdp-saliva-contaminated-dentin]] — in-vitro µTBS: 타액 오염 상아질에서 CSE2(2-step)는 추가 처치 없이 양호, KC를 쓰면 오히려 최저(44.1 vs 58.7 MPa); CUBQ(유니버설)는 KC·CSE2 primer 오염 제거 권고; 수세 단계 없음
 - [[resin-bonding/kagaoan-2024-additively-manufactured-crown-bond-sr]] — SR(J Dent 2024, 6편 in vitro): 3D 프린팅(주로 광경화 레진) 크라운 결합강도 = 밀링 크라운 동등; 알루미나 샌드블라스팅 가장 권장; 임상연구 부재가 한계
 - [[resin-bonding/clearfil-se-bond-product-reference]] — 제품 reference: Clearfil SE Bond / SE Bond 2(2-step SE, 10-MDP) — SE 카테고리 사실상 gold-standard 대조군 종합
@@ -2171,7 +2171,7 @@ tags: []
 - [[drug/anticoagulants/catella-lawson-2001-cyclooxygenase-inhibitors-aspirin-nejm]] — 약동학 교차시험 (건강 지원자): 이부프로펜을 아스피린 앞에 복용 시 혈소판 COX-1 아세틸화 차단; 아스피린 先복용은 이부프로펜 하루 1회일 때만 보호(하루 3회는 차단), 로페콕시브·디클로페낙·아세트아미노펜은 무간섭 (NEJM 2001)
 - [[drug/anticoagulants/hohlfeld-2008-pyrazolinone-aspirin-antiplatelet-pharmacology]] — 인비트로: 메타미졸(디피론) 활성대사체 MAA가 COX-1 Ser-530 수소결합 → 아스피린 아세틸화 차단; 피라졸리논 계열 전체 동일 기전 (J Thromb Haemost 2008)
 - [[drug/anticoagulants/renda-2006-celecoxib-ibuprofen-aspirin-antiplatelet]] — 위약 대조 무작위(아스피린 복용 OA·IHD 24명, 7일, 초록만 보유): 이부프로펜 600 mg TID는 아스피린의 항혈소판 작용 방해(TXB2 1.65→19.13 ng/mL), 세레콕시브는 방해 없음; 심혈관 사건은 미보고
-- [[drug/anticoagulants/yokoyama-2013-nsaids-antiplatelet-aspirin-interaction]] — 인비트로 9종 NSAIDs: 이부프로펜(-48.1%)·메페남산(-22.7%)만 아스피린 앞 복용 시 항혈소판 효과 감소; 나프록센·플루르비프로펜은 자체 항혈소판 효과 (J Clin Pharm Ther 2013)
+- [[drug/anticoagulants/yokoyama-2013-nsaids-antiplatelet-aspirin-interaction]] — In vitro NSAID 9종(초록만 보유): 이부프로펜·메페남산만 아스피린보다 먼저 노출될 때 항혈소판 효과를 간섭, 아스피린을 먼저 넣으면 간섭 없음; 나프록센·플루르비프로펜은 자체 항혈소판 효과
 - [[drug/antibiotics/lodi-2021-antibiotics-tooth-extraction-cochrane-sr]] — 코크란 SR (CD003811.pub3): 발치 후 항생제 → 감염 합병증·건성와·통증·부종·개구장애 감소; 건강 환자 루틴 사용은 부작용·내성 고려 (Cochrane 2021)
 - [[drug/systemic-disease/shiboski-2016-acr-eular-sjogren-classification-criteria]] — 원발성 쇼그렌증후군(pSS) 2016 ACR-EULAR 분류기준 — 항-SSA/Ro 항체 가중치 최고, 민감도 96%.
 - [[drug/systemic-disease/franceschini-2017-sjogren-2016-acr-eular-criteria-commentary]] — 2016 ACR/EULAR pSS 기준 변경 해설 — 침샘 생검 유지, 안구건조 증상 단독 항목 삭제, 바이오마커 중심 전환.
@@ -2460,7 +2460,7 @@ tags: []
 - [[endodontics/vpt/cao-2026-diode-laser-pulpotomy-sr-ma]] — Cao 2026 · sr+ma (abstract-only) · diode laser 펄포토미: 임상·방사선 성공 타법과 동등(p>0.05)이나 치주공간 병적 확대 유의 감소(p<0.05, ZOE 복조 시 강화); 파장 무관 (DOI 10.1186/s12903-026-08519-9)
 - [[endodontics/xiao-2026-pulpotomy-vs-pulpectomy-equivocal-primary-molars]] — Xiao 2026 · retrospective (PMC 풀텍스트, PSM 코호트, 312치/156쌍) · 유치 대구치 치수상태 애매(equivocal) 시 pulpotomy vs pulpectomy: 24개월 생존율 pulpotomy 86.4% vs pulpectomy 67.1%(p<0.001); 무증상치에서 pulpotomy 실패위험↓(HR 0.42, p=0.002), 유증상치는 차이 없음(HR 0.88, p=0.41) (DOI 10.1186/s12903-025-07635-2)
 - [[endodontics/hasan-2026-rgdent-chx-caoh2-efaecalis-invitro]] — Hasan 2026 · in-vitro (PMC 풀텍스트, 치아 60개·21일 E. faecalis 모델) · 근관 내 투약제 항균효과: CHX(4.94 logCFU 감소)·RG-Dent(4.77) 모두 Ca(OH)₂(3.69) 대비 유의하게 우수(d>4, p<0.001); 적용기간 2일 vs 7일 차이 없음(p=.78) — Ca(OH)₂ 단독 의존 재고 필요 (DOI 10.1186/s12903-026-08268-9)
-- [[endodontics/vpt/aapd-2025-vital-pulp-therapy-permanent-teeth-guideline]] — AAPD 2025 영구치 VPT 최초 가이드라인 — 비가역 치수염도 VPT 고려 가능, MTA/Biodentine DPC·절단 1차 재료.
+- [[endodontics/vpt/aapd-2025-vital-pulp-therapy-permanent-teeth-guideline]] — AAPD 2025 영구치 VPT 지침: DPC는 CS가 Ca(OH)2보다 권고(36개월 88% vs 70%, 제품 순위 없음), 비가역성 치수염 치수절단술은 지혈·PPI 없음이 조건(5년 78%, 1편), 외상 노출은 DPC(43%)보다 치수절단술
 - [[endodontics/vpt/smail-faugeron-2018-pulp-treatment-primary-teeth-cochrane]] — 유치 광범위 우식 치수 치료 코크란 리뷰 — MTA 치수절단 성공률 ~93%, FC 85–92%, IPC 유효.
 - [[endodontics/najjar-2019-caoh2-iodoform-vitapex-vs-zoe-pulpectomy-sr-ma]] — Najjar 2019 · sr+ma (PMC 풀텍스트, SR 15편/메타분석 10편) · 유치 발수 근관충전재 Ca(OH)₂/iodoform(비타펙스) vs ZOE: 6·12개월 임상·방사선 성공률 유의차 없음, 단 ≥18개월에서 ZOE 유의 우세 — 탈락 임박치는 비타펙스, 그 외는 ZOE 권장 (DOI 10.1002/cre2.173)
 - [[endodontics/vpt/hatipoglu-2025-direct-pulp-capping-nmr-rct]] — RCT + NMR Bayesian (J Dent 2025): Biodentine DPC OR 4.41, MTA OR 3.02 vs Ca(OH)₂; 추적 36개월; 비가역 치수염 포함 서브분석 유의
@@ -2756,7 +2756,7 @@ tags: []
 - [[tmj/singh-2024-occlusal-interventions-tmd-cochrane-sr]] — Cochrane SR: 57 RCT 교합 중재 전 비교 매우 낮은 확실성, 결론 유보; 교합조정 단독 추정치 없음 (Cochrane 2024)
 - [[tmj/ijoms-2023-arthrocentesis-conservative-tmd-sr-ma]] — SR+MA(7 RCT, 448명): 관절천자(Arthrocentesis) MMO +1.12mm 유의 개선(p=0.001); 임상적 차이는 제한적 (IJOMS 2023)
 - [[tmj/zhang-2024-arthrocentesis-injectable-agent-tmd-sr]] — NMA (RCT 40편, 1,904관절): 관절천자 병용 주사제 순위 1위는 1개월 HA+PRP·3개월 i-PRF·6개월 이상 BMAC; 세 약제 간 유의차 없음 (BMC Oral Health 2024)
-- [[tmj/zhu-2024-exercise-therapy-tmj-derangement-sr]] — SR: 악관절 내장증(TMJ Internal Derangement) 수술 후 조기 운동치료가 MMO·통증 유의 개선 (J Oral Rehabil 2024)
+- [[tmj/zhu-2024-exercise-therapy-tmj-derangement-sr]] — SR 5편(RCT 2·준실험 3, 초록만 보유): TMJ 내장증 술후 스트레칭 운동(술후 1–5주 시작, 1–6개월) 후 개구량·통증 유의한 호전; 합산 불가, 시작 시기 비교 없음
 - [[tmj/zhu-2020-btx-painful-tmd-sr-ma]] — SR+MA(20 RCT): 보툴리눔독소(BTX-A)가 근막통에서 위약 대비 4·24주 통증 감소; MMO 개선 없음; 실제 출판 2024, Saini 2024와 상충
 - [[tmj/saini-2024-botulinum-toxin-tmd-sr-ma]] — SR+MA: RCT 14편(395명), 저자 결론은 BTX가 위약보다 낫지 않음(통증·개구량·교합력); Zhu 2020 (출판 2024)과 상반 (PLoS ONE 2024)
 - [[tmj/ma-2026-comparison-ranking-interventions-tmd]] — Ma 2026 (中 간쑤중의약대학, BMC Oral Health) · sr+ma(베이지안 NMA, 14 RCT·674명) · TMD-근막통증증후군(MPS) 처방·주사 중재 순위: 리도카인주사·허혈성압박 SUCRA 1·2위(91.7%·88.7%)이나 기본치료 직접비교 없이 간접근거뿐 → 근거 매우낮음; PRP·레이저는 근거 낮음; 근이완제 단독은 유의차 없음
@@ -2993,7 +2993,7 @@ tags: []
 - [[immediate-implant/anatomic-assessment/kan-2011-sagittal-root-position-immediate-implant-anterior]] — Kan SRP Class I–IV CBCT classification, 600 anterior teeth: I 81.1%, II 6.5%, III 0.7%, IV 11.7% (IV = IIPP contraindication) (2011)
 - [[immediate-implant/molar-septum/smith-2013-classification-molar-extraction-immediate-implant]] — Richard B. Smith 2013 · narrative-review · Classification of Molar Extraction Sites for Immediate Dental Implant Placement: Technical Note
 - [[immediate-implant/loading-protocol/esposito-2015-immediate-loading-vs-delayed-anterior-rct]] — Marco Esposito 2015 · rct · Immediate loading of post-extractive versus delayed placed single implants in the anterior maxilla: outcome of a pragmatic multicenter randomised controlled trial 1-year after loading
-- [[immediate-implant/anatomic-assessment/altarawneh-2018-bone-dimensions-anterior-maxilla-cbct]] — Sandra AlTarawneh 2018 · cross-sectional · Assessment of Bone Dimensions in the Anterior Maxilla: A Cone Beam Computed Tomography Study
+- [[immediate-implant/anatomic-assessment/altarawneh-2018-bone-dimensions-anterior-maxilla-cbct]] — CBCT 120명(초록만 보유): 상악 전치 순측골 평균 0.40–0.74 mm, 구개측이 유의하게 두꺼움, CEJ–순측 골정 평균 2.16 mm
 - [[immediate-implant/anatomic-assessment/panda-2018-cbct-incisive-canal-anterior-maxillary]] — Mousumi Panda 2018 · cross-sectional · CBCT 300명 — 절치관 직경 2.12 mm·길이 10.66 mm, 상악 전치부 골 두께 평균 8.36 mm(비극 10.94, 하부 순측 치조골 7.16)
 - [[immediate-implant/anatomic-assessment/dossantos-2019-buccal-bone-root-inclination-alveolar-cbct]] — Joana Gomes dos Santos 2019 · cross-sectional · 상악 1,463치 CBCT — 치관쪽 협측골 50%가 0.6 mm 미만, 협측골 >1 mm는 중절치 12.5%·견치 14.9%·제1소구치 9.5%
 - [[immediate-implant/anatomic-assessment/petaibunlue-2019-anterior-arch-root-position-angulation]] — Suweera Petaibunlue 2019 · cross-sectional · Influence of the anterior arch shape and root position on root angulation in the maxillary esthetic area
@@ -3033,7 +3033,7 @@ tags: []
 
 ### prosthetic-materials (added 2026-05-24)
 
-- [[prosthetic-materials/abutment-screw/ziada-2025-abutment-material-stress-distribution-fea]] — Ahmed Ziada 2025 · in-vitro · Influence of different customized abutment materials on stress distribution of different internal implant-abutment connections: finite element analysis
+- [[prosthetic-materials/abutment-screw/ziada-2025-abutment-material-stress-distribution-fea]] — FEA: 경사 하중에서 티타늄 지대주가 부품 응력 최저, 피질골 압축응력 S(Ti) 59.3 vs H(Co-Cr) 99.06 MPa; 경사 하중 시 모든 재료에서 피질골 변형률이 안전 한계 초과; 두 연결 방식은 유사
 - [[prosthetic-materials/chan-2026-fea-cad-cam-zirconia-3d-printed-hybrid]] — Wan Wan Chan 2026 · in-vitro · Comparative finite element analysis of stress distribution of different implant-supported crown and abutment materials
 - [[prosthetic-materials/abutment-screw/ren-2024-morse-taper-abutment-subsidence-locking-force]] — Bihui Ren 2024 · in-vitro · pure Morse taper (Bicon-type, 1.5°) implant-abutment locking force & abutment subsidence ("sinking-down"): subsidence ↓ with locking depth (r=−0.807, strongest) & post diameter & wall thickness, ↑ with seating load (r=0.645); locking force ↑ with load (r=0.963); recommends ≥5 seating loadings + delayed final occlusal adjustment
 - [[prosthetic-materials/abutment-screw/velez-2020-implant-connection-abutment-design-screw]] — Vélez 2020 · in-vitro (120 implants) · screw-retained 11° Morse-taper vs external-hex, abutment screw torqued 10/20/30 Ncm + thermo-/cyclic loading: marginal misfit lowest with Morse taper (pooled 1.25 vs 1.92 µm) & ↓ as torque ↑, best at 30 Ncm (~0.6 µm) but **no significant 20→30 Ncm gain** → tighten to manufacturer value, don't exceed (system-specific; wiki's Astra guide kim-2019 = 35 Ncm)
@@ -3756,7 +3756,7 @@ tags: []
 - [[endodontics/shaping/kim-2021-protaper-waveone-trunatomy-canal-transportation]] — HyeWon Kim 2021 · in-vitro · S-shaped resin block (n=60) — TruNatomy < WaveOne GOLD < ProTaper GOLD transportation; TruNatomy shortest shaping time
 - [[endodontics/shaping/singh-2026-rotary-reciprocating-kinematics-postoperative-pain-retreatment-sr]] — Singh 2026 · sr · RCT 5편(n=554): 재근관치료 술후통은 회전 vs 왕복 NiTi 대부분 차이 없음(1편은 왕복 초기통 높음), 경미·시간경과로 감소
 - [[endodontics/shaping/pui-yii-2021-glide-path-apical-bacteria-extrusion]] — Ng Lim Pui-Yii 2021 · in-vitro · E. faecalis apical extrusion — manual K vs One G vs WaveOne Gold Glider all extrude measurable bacteria (biological side of glide path)
-- [[endodontics/shaping/aflaki-2020-glide-path-pathfile-scoutrace-cbct]] — Sareh Aflaki 2020 · in-vitro · Extracted mandibular molars (n=51, 25-45° curve) — manual SS K > PathFile/Scout RaCe transportation; rotary systems equivalent
+- [[endodontics/shaping/aflaki-2020-glide-path-pathfile-scoutrace-cbct]] — In vitro CBCT(하악 대구치 51개, 25–45° 고도 만곡): 글라이드패스 변위는 수동 K파일이 3·9 mm에서 더 큼(0.135 vs 0.058/0.041 mm), 6 mm는 차이 없음; PathFile과 Scout RaCe 유의차 없음
 - [[endodontics/shaping/aminsobhani-2022-glide-path-pathfinder-s-canal]] — Mohsen Aminsobhani 2022 · in-vitro · 5-system S-shape comparison (n=100) — manual K-file inferior in all thirds; Scout RaCe/One G/PathFile/GPS equivalent
 - [[endodontics/glide-path/kim-2017-efficiency-niti-glide-path-preparation]] — Hyeon-Cheol Kim 2017 · in-vitro (KDA Vol.55 No.10) · Dentalike 인공 치아에서 PathFile/One G/ProGlider 글라이드 패스 파일 비교 — ProGlider 삭제량 최다(p<0.05), WaveOne 본성형 시 토크·스트레스 군간 차이 없음; 인공 치아 근관 크기 편차로 해석 주의 [in-vitro]
 - [[endodontics/shaping/whitbeck-2015-edta-preparations-rotary-canal-instrumentation]] — in-vitro micro-CT: 17% EDTA transportation=saline, RC-Prep는 유의하게 적은 transportation; chelator는 apical transportation 증가시키지 않음 (2015)
