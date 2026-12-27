@@ -22,6 +22,8 @@ source_papers:
 tags: [overview, placement-timing, immediate-implant, delayed-implant, ridge-preservation, ARP, ITI-type, decision-framework]
 ---
 
+# Overview: Implant Placement Timing — Immediate vs Delayed & Ridge Preservation
+
 > [!summary] 한국어 핵심요약
 > - 이 페이지는 발치 후 식립 **시점(timing)** 결정을 두 축으로 통합한다: ① 즉시(Type 1) vs 조기(Type 2/3) vs 지연(Type 4) 시점 스펙트럼(ITI Chen & Buser 분류), ② **즉시식립(Immediate Implant Placement, IIP) vs 치조제보존 후 지연식립(Alveolar Ridge Preservation, ARP)** 의 직접 비교.
 > - **핵심 명제**: 선택된 증례에서 임플란트 **생존율은 시점에 무관**하다 — Patel 2023 SR+MA(10편, 700 임플란트)에서 즉시 97.4% vs 지연 97.5%, 위험비(Risk Ratio, RR) 0.99 (95% CI 0.96–1.02, I²=0%). 따라서 결정은 생존이 아니라 **변연골소실(Marginal Bone Loss, MBL)·심미·합병증·치료시간 trade-off**로 내린다.

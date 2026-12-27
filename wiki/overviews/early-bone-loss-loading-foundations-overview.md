@@ -20,6 +20,8 @@ relations:
     target: bone-quality-implant-risk-modification-overview
 ---
 
+# 초기 골소실·하중 역학 기초 고찰 — 1992–2005 다섯 편 종합 (Early Bone Loss & Loading Mechanics: Foundational Reviews)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

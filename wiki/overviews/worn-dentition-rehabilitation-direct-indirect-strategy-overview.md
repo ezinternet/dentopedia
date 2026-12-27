@@ -18,6 +18,8 @@ relations:
     target: tooth-wear-vdo-space-creation-overview
 ---
 
+# Worn Dentition Rehabilitation — Direct vs Indirect Minimally Invasive Strategy
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [dental-materials, zirconia, cad-cam, blank, block, multilayer, sintering, shrinkage, milling-defects, manufacturing, overview]
 ---
 
+# 지르코니아 블록 — 제조·결함·소결·선택 종합 (CAD/CAM Blank)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

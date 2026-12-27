@@ -13,6 +13,8 @@ source_collection: internal
 tags: [VPT, vital-pulp-therapy, direct-pulp-capping, pulpotomy, MTA, Biodentine, calcium-hydroxide, Endoseem, ESE, decision-ladder, tertiary-dentin, reactionary-dentin, reparative-dentin, dentin-bridge, patient-age, irreversible-pulpitis, histology]
 ---
 
+# 생활치수요법(VPT) — 적응증·재료·술식 의사결정 ladder
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

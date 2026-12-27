@@ -52,6 +52,8 @@ evidence_level: synthesis
 source: synthesis
 ---
 
+# Non-Surgical Periodontal Therapy Overview
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

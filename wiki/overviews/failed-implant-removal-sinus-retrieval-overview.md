@@ -25,6 +25,8 @@ source_papers:
 tags: [implant-explantation, thermoexplantation, ian-injury, implant-retrieval, counter-torque, trephine, piezosurgery, implant-displacement, maxillary-sinus, caldwell-luc, fess, reimplantation]
 ---
 
+# Overview: Failed/Displaced Dental Implant Removal — Technique Selection & Maxillary Sinus Retrieval
+
 > [!summary] 한국어 핵심요약
 > - **주제 2갈래**: (1) 실패 임플란트를 **어떻게 뽑나** (explantation 기법 선택), (2) 상악동에 **빠진** 임플란트를 어떻게 **원인 관리·제거**하나. 5편을 하나로 묶은 이유 — 두 갈래가 "제거(retrieval)"라는 공통 실행 문제를 공유.
 > - **일반 explantation 기법 서열** (Shenoy scoping review 388편, Solderer narrative review): 역토크 래칫 기법 (Counter-Torque Ratchet Technique, CTRT)이 가장 덜 침습적 → **1차 선택**; 잔존 골유착 **4 mm**가 CTRT-단독 임계값, 제거토크 **>200 Ncm**면 trephine 병용. Trephine bur가 실전에서 가장 흔하지만 골을 희생.

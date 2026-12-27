@@ -18,6 +18,8 @@ relations:
     target: full-arch-fixed-four-vs-six-implants-overview
 ---
 
+# 상악 무치악 재활 — 1차 GCCG 글로벌 컨센서스 시리즈 종합 (Edentulous Maxilla: 1st Global Consensus for Clinical Guidelines)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

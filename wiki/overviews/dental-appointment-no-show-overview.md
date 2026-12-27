@@ -21,6 +21,8 @@ source_papers:
 tags: [no-show, non-attendance, practice-management, appointment, reminder, sms, access-barriers, overview]
 ---
 
+# Overview: Dental Appointment No-Shows & Non-Attendance
+
 > [!summary] 한국어 핵심요약
 > - **결론(thesis)**: 치과 미내원(No-show / Did-Not-Attend, DNA)은 무작위 사고가 아니라 **예측 가능한 환자·행동·사회적 패턴**이다. 보험이 작동하는 세팅에서는 비용(cost)보다 **망각·일정·가족 행동**이 핵심 동인이며, 가장 효과적 대책은 "차단(block)"이 아니라 **선별(flag) → 리마인더(reminder) → 슬롯 설계(slot design)**의 운영 사다리다.
 > - **2026-12 갱신 — 모든 노쇼의 임상적 대가가 같지는 않다**: 저위험 성인에서는 24개월·위험기반 리콜이 6개월 리콜과 우식·치은출혈·구강건강 삶의 질 (Oral Health Impact Profile, OHIP-14)에서 거의 차이가 없었다(Fee 2020 Cochrane SR, RCT 2편·n=1,736, 초록 기반·소아는 매우 낮은 확실성). 반면 국내 두 대학병원 임플란트 3,555개 코호트에서는 지지치주치료 (Supportive Periodontal Therapy, SPT) 순응 불량이 임플란트 제거의 독립 위험인자였다(aHR 2.35; 단변량에서 연 1회 HR 12.56·불규칙 HR 4.26 vs 연 2–3회, Lee 2026). → 노쇼 추적 강도는 **환자의 임상 위험도**로 차등화해야 한다. 이 페이지의 "한국 데이터 없음" 공백을 SPT 영역에서 처음 부분적으로 메운다.

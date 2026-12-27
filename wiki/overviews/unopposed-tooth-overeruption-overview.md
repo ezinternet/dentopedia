@@ -54,6 +54,8 @@ relations:
     note: "The deliberate inverse of this page's natural experiment: Dahl restorations remove posterior occlusal contact on purpose. SR+MA (11 studies) — complete posterior occlusal re-establishment 86.9% (partial 10.0%, none 0.6%) over 1–25.4 months, age a non-significant moderator. Highest-grade human evidence bearing on how completely and how fast a contact-free posterior tooth re-erupts."
 ---
 
+# 대합치 없는 치아의 정출(과맹출) — 역학·기전·임상결정 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -14,6 +14,8 @@ tags: [drug, pharmacology, hub, decision-ladder, overview]
 agenda: agenda/2026-05-27_drug-overview-split.md
 ---
 
+# Drug Category Hub — Clinical Decision Ladder
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

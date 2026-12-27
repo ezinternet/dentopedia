@@ -22,6 +22,8 @@ source_papers:
 tags: [osseointegration, foundations, history, surface-topography, sla, slactive, bic, titanium-zirconia, minipig-model, sponsorship-bias, evidence-quality, anchor, overview]
 ---
 
+# Osseointegration 기초 & 임플란트 근거품질 — 정착 생물학과 할인계수
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

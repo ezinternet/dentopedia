@@ -38,6 +38,8 @@ source_papers:
   - wiki/implants/full-arch/strauss-2026-global-consensus-survey-short-zygomatic-implants.md
 ---
 
+# Overview: Short Implant vs Sinus Augmentation in the Atrophic Posterior Maxilla — Decision Synthesis
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

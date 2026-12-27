@@ -30,6 +30,8 @@ source_wiki:
   - wiki/resin-bonding/alencar-2023-edta-diamond-bur-dentin-pretreatment-nccl-rct.md
 ---
 
+# 치경부 레진 격리 전략: dry field가 목적, 코드는 수단 — 격리·마진위치·열구액·탈락 위험인자 종합
+
 > [!summary] 한국어 핵심요약
 > - **핵심 명제**: 치경부(치경부 병소, Class V/NCCL) 레진 충전에서 결정 변수는 *치은압배코드(retraction cord)* 자체가 아니라 **오염·수분 차단(dry field)** 이다. 코드는 열구액(치은열구액, Gingival Crevicular Fluid, GCF)을 막는 여러 수단 중 하나일 뿐, 그 자체가 목적이 아니다.
 > - **격리가 생존율을 실제로 바꾼다 (최고등급)**: Cochrane 체계적 문헌고찰+메타분석(Miao 2021)은 러버댐(rubber dam)이 코튼롤 대비 6개월 NCCL 직접 레진 생존율을 높임 — **OR 2.29 (95% CI 1.05–4.99, 낮은 근거수준)**. "수분·미생물 통제는 접착 수복 성공의 전제"가 이 리뷰의 핵심 문장.

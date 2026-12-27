@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [burnout, mental-health, wellbeing, dentists, dcp, hygienists, mbi, professional-wellbeing, overview, korea, china, dental-nurse, icd-11, burnout-definition]
 ---
 
+# 치과의사·DCP 번아웃·정신건강 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

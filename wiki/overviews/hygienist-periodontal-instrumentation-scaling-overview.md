@@ -6,6 +6,8 @@ date: 2026-12-24
 tags: [periodontal-instrumentation, dental-hygienist, scaling-root-planing, non-surgical-periodontal-therapy, ergonomics, musculoskeletal-disorder, ultrasonic-scaler, aerosol, infection-control, overview]
 ---
 
+# Overview: Hygienist-Delivered Scaling & Periodontal Instrumentation — Effectiveness, Operator Ergonomics, Aerosols, and Chairside Safety
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

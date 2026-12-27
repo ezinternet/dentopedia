@@ -12,6 +12,8 @@ relations:
     target: drug-analgesics-postop-pain-overview
 ---
 
+# 술후 진통 — NSAID 안전성과 피린계 과민반응 종합 (NSAID Safety Checks & Pyrazolone Hypersensitivity)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

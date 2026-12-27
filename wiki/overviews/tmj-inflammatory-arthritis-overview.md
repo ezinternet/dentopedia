@@ -17,6 +17,8 @@ source_papers:
 tags: [tmj, inflammatory-arthritis, juvenile-idiopathic-arthritis, rheumatoid-arthritis, psoriatic-arthritis, ultrasonography, mri, condylar-damage, facial-asymmetry, total-joint-replacement, multidisciplinary, overview]
 ---
 
+# Overview: Inflammatory Arthritis of the TMJ (JIA · RA · PsA) — Silent Disease, Unstable Imaging, Empty Treatment Evidence
+
 > [!summary] 한국어 핵심요약
 > - **다루는 것**: 자가면역·염증성 관절염이 턱관절(Temporomandibular Joint, TMJ)을 침범한 경우 — 소아특발성관절염 (Juvenile Idiopathic Arthritis, JIA)·류마티스관절염 (Rheumatoid Arthritis, RA)·건선관절염 (Psoriatic Arthritis, PsA). 위키의 다른 TMJ 오버뷰는 근막통·스플린트·관절강세척·퇴행성 골관절염 (Osteoarthritis, OA) 축을 덮지만 **염증성 축은 없었다** — 기전·진단·치료가 모두 다른 별개 질환군이다.
 > - **핵심 테제 — 임상의가 평소 이어 쓰는 세 고리가 여기서는 각각 끊어져 있다**: ①증상→질환 ②영상→질환 ③전신 활성도→관절, 그리고 ④치료반응→구조. 넷 다 어긋나므로 **증상으로 선별할 수도, 초음파로 확진할 수도, 혈액지표로 추적할 수도, 영상으로 치료성공을 확인할 수도 없다.**

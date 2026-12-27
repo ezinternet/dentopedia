@@ -12,6 +12,8 @@ evidence_level: synthesis
 source: synthesis
 ---
 
+# Dental Anesthesia·Sedation — Korean Clinical Guideline Status Overview
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

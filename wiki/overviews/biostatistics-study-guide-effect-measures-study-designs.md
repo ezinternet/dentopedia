@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [evidence-appraisal, biostatistics, odds-ratio, risk-ratio, hazard-ratio, study-design, rct, cohort, systematic-review, meta-analysis, nnt, grade, overview]
 ---
 
+# 통계공부 — 효과측정치(OR·RR·HR)와 연구 디자인 계층 레퍼런스
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

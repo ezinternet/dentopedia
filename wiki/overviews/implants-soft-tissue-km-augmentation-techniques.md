@@ -24,6 +24,8 @@ relations:
     target: overviews/keratinized-mucosa-peri-implant-health-overview
 ---
 
+# Peri-Implant KM Augmentation — Surgical Technique Selection Guide
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

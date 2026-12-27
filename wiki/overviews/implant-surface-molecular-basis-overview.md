@@ -18,6 +18,8 @@ relations:
     target: ballo-2011-dental-implant-surfaces-physicochemical-biological
 ---
 
+# 임플란트 표면 분자 기전 기초 — Sa 최적 범위의 생물학적 근거 및 표면처리 분류
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -24,6 +24,8 @@ evidence_level: synthesis
 source: synthesis
 ---
 
+# Sinus Lift ISQ Trajectory and Loading Timing: Evidence Synthesis
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

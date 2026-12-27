@@ -43,6 +43,8 @@ relations:
     target: arbildo-vega-2025-short-vs-standard-implants-edentulous-umbrella-review
 ---
 
+# Overview: Late/Established Implant Failure & Marginal Bone Loss — Risk Factor Synthesis
+
 > [!summary] 한국어 핵심요약
 > - **범위**: 이 오버뷰는 *골유착 이후(after osseointegration)* — 이미 하중을 받는 정착 임플란트의 실패·변연골소실(Marginal Bone Loss, MBL) 위험인자를 다룬다. 로딩 전 실패는 [[overviews/early-implant-failure-risk-prevention-overview]] 참고 (상호보완 관계).
 > - **큰 그림(giok-2026, 25편 메타분석·35개 연관성 우산리뷰)**: "확증(convincing)" 등급은 단 하나도 없다. 흡연만 관찰근거 최고등급(highly suggestive)이고, 산화(anodized) 표면은 RCT·관찰 근거 모두에서 일관 지지되는 유일한 요인.

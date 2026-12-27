@@ -18,6 +18,8 @@ relations:
     target: cosola-2020-bone-tissue-level-radiological-sr
 ---
 
+# 조직수준 vs 골수준 임플란트 — 변연골·주위염·연조직·생존 결과 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

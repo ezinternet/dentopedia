@@ -10,6 +10,8 @@ evidence_level: synthesis
 source: synthesis
 ---
 
+# 근관 접근와동 설계 결정 트리 — TEC vs MIA vs 유도 근관치료
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

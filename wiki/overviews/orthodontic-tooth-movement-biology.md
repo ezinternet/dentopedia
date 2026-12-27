@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [orthodontics, otm, tooth-movement, pdl, rankl, opg, bone-remodeling, biology, overview]
 ---
 
+# 교정적 치아이동(OTM) 생물학·분자 기전 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

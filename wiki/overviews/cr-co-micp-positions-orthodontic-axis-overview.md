@@ -11,6 +11,8 @@ relations:
     target: cr-co-micp-reference-position-debate
 ---
 
+# CR/CO-MIP 위치 논쟁 — 신경근육 위치·기능 정의 위치·Yu 결정 트리·교정 축 종합 (Neuromuscular Position, Function-Defined Position, Yu Decision Tree & Orthodontic Axis)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

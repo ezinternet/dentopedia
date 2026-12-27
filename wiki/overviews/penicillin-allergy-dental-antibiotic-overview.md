@@ -42,6 +42,8 @@ relations:
     target: diaz-2025-antibiotics-sinus-lift-infection-umbrella
 ---
 
+# Penicillin Allergy Countermeasures in Dentistry — The Label, the Cross-Reactivity Myth, and the Fall of Clindamycin
+
 > [!summary] 한국어 핵심요약
 > - **결론 (thesis)**: 페니실린 알레르기 (Penicillin Allergy) 환자를 만났을 때 진짜 1차 문제는 알레르기가 아니라 **"알레르기 라벨"** 이고, 수십 년간의 반사적 대체약이던 클린다마이신 (Clindamycin)은 이제 틀린 답이다. 대책은 ① 라벨 평가 → ② 세팔로스포린 (Cephalosporin) 재검토 → ③ 마크로라이드 (Macrolide) → ④ 클린다마이신은 최후 수단, 이 순서다.
 > - **라벨 ≠ 알레르기**: 인구의 약 10%가 페니실린 알레르기를 보고하나 (Ramsey 2022; 다른 보유 논문은 10–20%로 기재) 그 대다수는 진성 알레르기가 아니다 — **검사하면 80–99%가 알레르기 아님으로 확인**된다 (Salgado-Peralvo 2021). [확인]

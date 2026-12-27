@@ -13,6 +13,8 @@ relations:
     target: overviews/implants-clinical-decision-ladder
 ---
 
+# RPD vs Implant vs FPD vs SDA — Partially Dentate Selection Decision
+
 > [!summary] 한국어 핵심요약
 >
 > **결론/Thesis:** 대구치 결손에서 가철성 국소의치 (Removable Partial Denture, RPD) vs 단축치열 (Shortened Dental Arch, SDA) 전략은 15년 무작위 임상시험에서 보철 성공률로 구별되지 않았다 — 결정의 축은 보철 수명이 아니라 **환자 인자 (비용·순응·치열 범위)** 다.

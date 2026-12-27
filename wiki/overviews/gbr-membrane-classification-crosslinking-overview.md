@@ -16,6 +16,8 @@ relations:
     target: gbr-barrier-membrane-overview
 ---
 
+# GBR 차폐막 — 분류와 가교화 전략 종합 (Membrane Classification & Crosslinking Strategy)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

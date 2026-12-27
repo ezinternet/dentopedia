@@ -74,6 +74,8 @@ relations:
     target: farronato-2020-implant-abutment-connection-buccal-zenith-rct
 ---
 
+# Abutment Design & Emergence Profile → Peri-Implant Tissue Overview (지대주 디자인·출현윤곽 → 임플란트주위 조직 종합)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

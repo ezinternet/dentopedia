@@ -15,6 +15,8 @@ source_wiki:
   - wiki/endodontics/neelakantan-2018-endodontic-microbiology-editorial.md
 ---
 
+# Endodontic Endotoxins (LPS) & LTA: Role in Infection and Removal by Treatment — 6-paper synthesis
+
 > [!summary] 한국어 핵심요약
 > - **핵심 명제**: 근관 감염의 병태생리는 살아있는 세균뿐 아니라 세포벽 독성인자 — 그람음성 내독소 LPS(Lipopolysaccharide)와 그람양성 LTA(Lipoteichoic Acid, 지질테이코산) — 가 함께 구동한다. 현 치료는 이들을 **유의하게 감소시키나 완전히 제거하지는 못한다(persistent-endotoxin problem).**
 > - **임상 상관(Godoi 2025)**: 재근관치료 근단치주염 40치 전부(100%)에서 LPS(평균 5.1 EU/mL)·LTA(평균 537.5 pg/mL) 검출. LPS가 높을수록 근단 골흡수 병소(Periapical Radiolucency)가 크고 증상(Signs/Symptoms)이 동반.

@@ -23,6 +23,8 @@ relations:
     target: karkoutly-2024-topical-anesthetics-lidocaine-benzocaine-emla-ianb
 ---
 
+# Overview: Topical Anesthetics for Injection and Needle-Stick Pain
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

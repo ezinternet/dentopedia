@@ -16,6 +16,8 @@ relations:
     target: dbbm-bone-substitute-overview
 ---
 
+# DBBM 혈소판 유래 보조제·BCP 비교·BMP2 기능화 종합 (Platelet Adjuncts, BCP vs DBBM & BMP2-Functionalized Calcium Phosphate)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

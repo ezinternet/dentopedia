@@ -44,6 +44,8 @@ relations:
     target: park-2024-horizontal-vertical-positioning-single-implants-healed-sites
 ---
 
+# Esthetic-Zone Implant Depth — From 3D Position Planning to Emergence-Profile Transfer (심미부 임플란트 깊이 — 3차원 식립 계획에서 출현윤곽 전달까지)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -13,6 +13,8 @@ source_collection: internal
 tags: [smoking, tobacco, cigarette, e-cigarette, vaping, waterpipe, smokeless-tobacco, network-meta-analysis, product-gradient, smoke-free-tobacco, environmental-tobacco-smoke, ETS, secondhand-smoke, periodontitis, implant-failure, MBL, peri-implantitis, peri-implant-microbiota, cessation, dose-response, sinus-perforation, extraction, dry-socket, alveolar-osteitis, PRF]
 ---
 
+# 흡연·담배제품 — 치주·임플란트·발치 위험 종합 (Smoking & Tobacco Products: Periodontal, Implant & Extraction Risk)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

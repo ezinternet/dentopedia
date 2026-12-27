@@ -10,6 +10,8 @@ source_collection: synthesis
 tags: [implant-angulation, placement-direction, anatomic-constraints, CBCT, anterior-maxilla, premolar, posterior-mandible, posterior-maxilla, IAC, sinus-membrane, LPP, CPDU, safe-angle, ILAA, nonaxial-loading, MBL]
 ---
 
+# Implant Placement Direction & Anatomic Constraints — Region-by-Region Framework (식립방향·해부학적 제약 종합)
+
 > [!summary] 한국어 핵심요약
 > - **결론(bottom line)**: 임플란트 식립 방향은 지역별로 제한 해부구조가 다르고, 각 제한은 CBCT에서만 계량화된다 — 임상 추정과 2D 방사선으로는 불충분.
 > - **전치부 상악** (fettouh 2026): 발치와 팔라탈 경사면이 드릴을 협측으로 밀어 →  *Safe Angle Concept* + plateau-drill 2-guide로 팔라탈 위치 유지; 각도 편차 4.56° 달성 시 26/26 safe angle 내 식립·직선 지대주.

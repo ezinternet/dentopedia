@@ -16,6 +16,8 @@ relations:
     target: high-insertion-torque-primary-stability-crestal-bone-overview
 ---
 
+# 고삽입토크 — 즉시 부하 예외·ISQ 비대리성·토크를 읽을 수 없는 영역 종합 (Immediate-Loading Exception, IT–ISQ Decoupling & the No-Torque Regime)
+
 > [!summary] 한국어 핵심요약
 > - 범위: 모체의 Key Contributions 5–7(즉시 부하 예외, IT가 ISQ 대리가 아닌 이유, 토크를 읽을 수 없는 세 번째 영역)을 분리한 하위 종합. 번호는 모체 기준을 유지한다. [확인]
 > - 즉시 부하 예외: Lemos 데이터에서 신호가 보이는 하위군은 즉시 부하이고 낮은 IT가 더 나빴다. 해로움은 지연 부하(Marconcini, Faot는 3개월 부하) 결과다. 즉시 부하된 고IT 임플란트의 3년 치조정 골을 측정한 보유 논문은 없고, 이것이 모체에서 가장 의사결정에 중요한 공백이다. [확인]

@@ -18,6 +18,8 @@ relations:
     target: rios-osorio-2025-xcm-vs-ctg-fgg-implant-soft-tissue-sr-ma
 ---
 
+# Immediate Implant Grafting — Soft-Tissue & Gap Material Choice (CTG vs Substitute vs Bone-Substitute)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -10,6 +10,8 @@ tags: [overview, tmj, tmj-dislocation, tmj-luxation, condylar-dislocation, acute
 source: synthesis
 ---
 
+# TMJ Dislocation — Acute Reduction and Recurrence Prevention (10 papers: 1 CPG, 1 international consensus, 3 SR/mapping, 4 cohorts, 1 teaching model)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

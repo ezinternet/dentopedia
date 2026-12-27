@@ -23,6 +23,8 @@ relations:
     target: garcia-miralles-2026-sdf-cavitated-primary-molars-sr
 ---
 
+# Non-Restorative Caries Management — Topical Fluoride, SDF & Chemical Arrest: Evidence Synthesis
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

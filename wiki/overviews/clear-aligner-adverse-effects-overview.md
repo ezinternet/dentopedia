@@ -34,6 +34,8 @@ relations:
     target: samulak-2026-cbct-anterior-root-resorption-ca-vs-fa-sr-ma
 ---
 
+# 투명교정 부작용 종합 — 자주 보고되는 부작용(AE)과 치근흡수·통증의 정량화
+
 > [!summary] 한국어 핵심요약
 > - **부작용(AE) 지형**: 가역적 투명교정(removable aligner)의 부작용은 통증·치근흡수가 가장 자주 연구되고, 치주변화·백색병소(White Spot Lesion, WSL)·발음변화·구취·TMD 증상·수면 중 악물기까지 폭넓게 보고됨 — 34편 종합 SR(Ronchi Lemos 2026)
 > - **통증은 예측 가능한 곡선**: 삽입/교체 후 **24시간 내 정점 → 3일째 감소 → 1주째 최소화**. 임상가가 "1~3일은 참았다가 지나간다"고 미리 안내할 수 있는 신뢰할 해석 (Ronchi Lemos 2026)

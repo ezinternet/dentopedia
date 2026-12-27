@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [endodontics, anatomy, canal-morphology, cbct, micro-ct, prevalence, radix-entomolaris, dens-invaginatus, mb2, overview]
 ---
 
+# 근관 형태·해부 변이 유병률 종합 (Root-canal Morphology & Anatomical-variant Prevalence)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

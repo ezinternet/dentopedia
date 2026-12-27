@@ -68,6 +68,8 @@ relations:
 tags: [full-arch, all-on-four, all-on-six, fixed-complete-denture, implant-number, marginal-bone-level, survival, finite-element-analysis, framework-material, cantilever, cost-effectiveness, technical-complications, biological-complications, global-consensus, screw-retained, edentulous, maxilla, mandible, bone-quality, monolithic-zirconia, long-term, maintenance, bruxism, zygomatic-implant, trans-sinus, atrophic-maxilla, conometric, overdenture, veneering, CAD-design, segmented-prosthesis, arch-morphology, implant-positioning, zirconia-height]
 ---
 
+# 고정성 풀아치: 임플란트 4개 vs 6개 — 임상·생체역학 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -19,6 +19,8 @@ evidence_level: synthesis
 source: synthesis
 ---
 
+# Dental Radiographic Artifacts — A Taxonomy Across Panoramic and Intraoral (PA) Imaging: Ghost Images, Geometry Errors, Receptor/Scanning Artifacts, and Disease-Mimicking Optical Effects
+
 > [!summary] 한국어 핵심요약
 > - **결론(요지)**: 치과 방사선 artifact는 원인 기전에 따라 **4계열** — ① 기하/자세(geometry) ② 유령상(ghost) ③ 수용체·스캐닝(receptor/scanning) ④ 해석적·광학(optical) — 으로 나뉜다. 앞 셋은 "**영상이 잘못 찍힌 것**"(재촬영·피폭 문제), 넷째는 "**정상을 병으로 오인**"(과진단·과치료 문제)이다.
 > - **파노라마 자세오류(Positioning Error)는 예외가 아니라 규칙**: 2,629장 감사에서 무오류는 32.8%뿐, 77.2%가 오류 1개 이상, 진단 불가(diagnostically unacceptable) ~15%로 권고 기준(≤10%) 초과 (Lingam 2023).

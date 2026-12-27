@@ -16,6 +16,8 @@ relations:
     target: clear-aligner-indications-limitations
 ---
 
+# 투명교정 안전성·치주·저작근·TMJ 종합 (Clear Aligner: Root & Bone Safety, Periodontal Health, Masticatory & TMJ)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

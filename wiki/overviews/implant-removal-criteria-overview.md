@@ -30,6 +30,8 @@ relations:
     target: zhou-2026-surgical-protocols-peri-implantitis-cohort
 ---
 
+# Overview: Dental Implant Removal — Criteria, Decision Framework, and Evidence Gaps
+
 > [!summary] 한국어 핵심요약
 > - **핵심 이분법 먼저**: "실패 중(Failing) — 치료한다" vs "실패(Failed) — 뽑는다". 이 분류가 치료계획의 출발점 (Hong 2024 플로우차트).
 > - **절대 발거 기준 (Hard Criteria)**: ① 임플란트 동요(Mobility) — 골유착 (Osseointegration) 완전 소실, 즉각 발거; ② 임플란트 골절 (Implant Fracture) — 제거·대체 외 선택지 없음; ③ 골소실 ≥⅔ 임플란트 길이 AND/OR 동요 — Cafferata 2025 PI-X 군 포함 기준, 임상에서 널리 준용.

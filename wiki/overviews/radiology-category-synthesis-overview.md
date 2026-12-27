@@ -13,6 +13,8 @@ source_collection: internal
 tags: [radiology, cbct, panoramic, dose-optimization, anatomy, bifid-mandibular-canal, nutrient-canal, nasopalatine-canal, artifact, differential-diagnosis, pdl-widening, image-quality, overview]
 ---
 
+# Dental Radiology — Category Synthesis Overview
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -37,6 +37,8 @@ relations:
     target: nsaid-osseointegration-impairment-overview
 ---
 
+# NSAID·아스피린 알러지 환자의 치과 진통제 선택 — 표현형이 결정한다 (교차반응형 vs 약물특이형)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

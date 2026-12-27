@@ -22,6 +22,8 @@ source_papers:
 tags: [treatment-planning, clinical-decision-making, practice-variation, extraction-vs-retention, tooth-preservation, intentional-replantation, autotransplantation, immediate-implant, artificial-intelligence, shared-decision-making, publication-bias, outcome-calibration, adoption-barriers, referral, overview]
 ---
 
+# Overview: Treatment-Planning Variability — Why the Same Tooth Gets a Different Plan, and Whether Evidence or AI Can Fix It
+
 > [!summary] 한국어 핵심요약
 > - **이 페이지가 던지는 질문**: 위키의 182개 결정 사다리(decision ladder) 오버뷰는 전부 *"술자가 근거를 읽고 결정한다"*를 가정한다. 그런데 **같은 치아를 두고 술자마다 다른 계획이 나온다면**, 그 사다리들은 무엇 위에 서 있는가.
 > - **핵심 소견 — 치아의 운명은 치아보다 술자로 더 잘 예측된다**: 근관치료 후 근단주위염 치아의 표준 방사선사진을 본 431명에서 일반의(GDP) 발치율 17.03% vs 근관전문의(E) 5.3% (일반의 OR 4.37·학생 OR 4.41, 둘 다 p<0.001). **독립 재현됨** — 저자들이 인용한 선행 연구(Rodríguez)도 5.63% vs 14.69%로 거의 같은 **약 3배 격차** (Dufey-Portilla 2026).

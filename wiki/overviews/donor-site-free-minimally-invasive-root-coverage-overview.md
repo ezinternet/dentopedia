@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [gingival-recession, root-coverage, pinhole-surgical-technique, pst, vista, tunnel-technique, xenogeneic-collagen-matrix, chorion-membrane, collagen-membrane, platelet-rich-fibrin, connective-tissue-graft, acellular-dermal-matrix, rhpdgf-bb, long-term-stability, patient-reported-outcomes, minimally-invasive, donor-site-morbidity, keratinized-tissue-width, overview]
 ---
 
+# 공여부 없는 최소침습 치근피개 — 구개를 피하는 대가는 각화조직과 약 10%p의 피개율이다 (Donor-Site-Free and Minimally Invasive Root Coverage: Pinhole, VISTA, and Graft Substitutes)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

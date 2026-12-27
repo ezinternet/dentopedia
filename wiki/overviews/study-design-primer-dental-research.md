@@ -10,6 +10,8 @@ evidence_level: synthesis
 tags: [evidence-appraisal, study-design, rct, cohort, case-control, cross-sectional, sr-ma, evidence-hierarchy, critical-appraisal, overview]
 ---
 
+# Study Design Primer for Dental Research Readers
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

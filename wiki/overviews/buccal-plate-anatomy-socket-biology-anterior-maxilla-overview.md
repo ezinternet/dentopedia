@@ -21,6 +21,8 @@ sources:
   - wiki/bone-regeneration/ridge-preservation/ulm-2022-bundle-bone-perforation-socket-healing.md
 ---
 
+# Buccal Plate Anatomy, Socket Healing Biology, and Soft Tissue Masking: Foundations for Anterior Maxillary Implant Planning
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

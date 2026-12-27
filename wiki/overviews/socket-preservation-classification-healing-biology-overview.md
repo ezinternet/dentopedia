@@ -18,6 +18,8 @@ relations:
     target: sabri-2022-single-rooted-extraction-socket-classification
 ---
 
+# 발치와 보존술(ARP) — 소켓 분류·해부 예측·치유 생물학 종합 (Socket Classification, Anatomical Predictors & Healing Biology)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

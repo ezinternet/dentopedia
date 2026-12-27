@@ -26,6 +26,8 @@ relations:
     target: versah-immediate-implant-placement-protocol
 ---
 
+# Versah Densah® 제조사 프로토콜 5종 — 술기 선택 의사결정 지도 (protocol-selection map)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -29,6 +29,8 @@ relations:
     target: jiang-2024-orofacial-pain-sleep-biobank
 ---
 
+# TMD Pain — Etiologic Associations (Sleep · Tooth Loss · Extraction) & Treatment Modalities (LLLT · TENS · Prolotherapy · Joint Replacement)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

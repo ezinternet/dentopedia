@@ -16,6 +16,8 @@ relations:
     target: socket-preservation-arp-overview
 ---
 
+# 발치와 보존술(ARP) — PRF·생물제제·임플란트 충분성·대구치 부위 종합 (PRF, Biologics, Implant Sufficiency & Molar Sites)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

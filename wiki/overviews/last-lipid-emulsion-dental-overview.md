@@ -18,6 +18,8 @@ evidence_level: synthesis
 source_collection: synthesis
 ---
 
+# Local Anesthetic Systemic Toxicity (LAST) and Lipid Emulsion Rescue in Dental Practice
+
 > [!summary] 한국어 핵심요약
 > - **LAST(국소마취제 전신독성)** 는 치과 진료실 심정지의 주요 원인; 침묵의 위험 — 발현 즉시 인지 못 하면 5–15분 내 심정지로 진행
 > - **발현 순서**: 구강주위 마비·금속맛·이명 → 흥분·경련 → CNS 억제 → 심부정맥·저혈압 → **심정지** (뷰피바카인 (Bupivacaine)은 표준 심폐소생술에 저항적)

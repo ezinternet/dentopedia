@@ -13,6 +13,8 @@ relations:
     target: tmj-dislocation-reduction-recurrence-overview
 ---
 
+# TMJ 탈구 — 재발 위험인자·진단 영상·의인성 비율 종합 (Who Recurs, Diagnosis & Imaging, Iatrogenic Share)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

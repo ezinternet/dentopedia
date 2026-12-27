@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [immediate-implant, type-1, iipp, socket-shield, esthetic-zone, loading, decision-ladder, overview]
 ---
 
+# Immediate Implant Placement — Decision Ladder (Type 1 vs 2/3/4, IIPP, Socket Shield)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

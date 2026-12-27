@@ -33,6 +33,8 @@ source_wiki:
   - infection-control/zhao-2020-oral-hygiene-care-critically-ill-vap-sr-ma
 ---
 
+# 치과 감염관리 — 멸균·수관·에어로졸 종합 (Dental Infection Control: Sterilization / Waterlines / Aerosols)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

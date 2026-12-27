@@ -44,6 +44,8 @@ relations:
     target: canfora-2026-burning-mouth-syndrome-management-review
 ---
 
+# BMS·구강안면통증 신경병성 기전 종합 (Burning Mouth Syndrome / Orofacial Neuropathic Pain — Molecular Mechanism Synthesis)
+
 > [!summary] 한국어 핵심요약
 > - 일차성 구강작열감증후군 (Burning Mouth Syndrome, BMS)은 신경병성 통증이며, 그 분자 substrate는 "억제 상실(탈억제, disinhibition)" + "말초 소섬유 과흥분(peripheral nociceptor hyperexcitability)" 두 축으로 수렴한다.
 > - 이 두 축이 실제로 통합되는 해부학적 종착지는 삼차신경척수핵 (Spinal Trigeminal Nucleus, Sp5), 특히 "연수 등쪽뿔"인 Sp5C — 신경병증성통증·삼차신경통·두통·BMS 4개 질환이 이 공유 중추감작 (Central Sensitization) 경로로 수렴한다는 것이 kim-2024의 핵심 주장 (§6).

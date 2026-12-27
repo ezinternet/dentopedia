@@ -29,6 +29,8 @@ source_papers:
 tags: [masticatory-muscles, masseter, temporalis, medial-pterygoid, lateral-pterygoid, suprahyoid, digastric, electromyography, chewing-cycle, working-side, balancing-side, jaw-kinematics, functional-anatomy, overview]
 ---
 
+# Overview: Masticatory Muscle Functional Activation — Which Muscle Works When in Opening, Closing and the Chewing Cycle, and How Much of the Textbook Sequence Is Actually Measured
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

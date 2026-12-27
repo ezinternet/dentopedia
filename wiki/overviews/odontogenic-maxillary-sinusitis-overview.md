@@ -36,6 +36,8 @@ source_papers:
 tags: [overview, odontogenic-maxillary-sinusitis, oms, oroantral-fistula, fess, cbct, source-control, sinus-lift, membrane-perforation, prevention, ent-collaboration, felisati-grading, sinus-irrigation, sinus-lavage]
 ---
 
+# Overview: Odontogenic Maxillary Sinusitis (OMS) — Diagnosis → Source Control → FESS Sequencing → OAF Closure
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

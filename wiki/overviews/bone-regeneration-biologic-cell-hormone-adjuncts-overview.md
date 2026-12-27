@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [bone-regeneration, biologics, cell-therapy, rhbmp-2, prp, l-prf, stem-cells, buccal-fat-pad, melatonin, pth, growth-hormone, p-15, photobiomodulation, scaffold, adjunct]
 ---
 
+# 골재생 보조제 — 생물학적 제제·세포·호르몬·물리 자극 종합 (Biologic, Cell, Hormone & Physical Adjuncts in Alveolar Bone Regeneration)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

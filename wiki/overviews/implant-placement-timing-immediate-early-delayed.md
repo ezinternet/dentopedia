@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [overview, placement-timing, immediate-implant, early-placement, delayed-implant, ITI-type, esthetic-zone, decision-framework]
 ---
 
+# Implant Placement Timing — Immediate vs Early vs Delayed (ITI Type 1–4)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

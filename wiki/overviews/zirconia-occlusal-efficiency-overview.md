@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [zirconia, crown, occlusal-efficiency, masticatory, monolithic, veneered, LTD, surface-treatment]
 ---
 
+# Zirconia Crowns and Occlusal Efficiency — Clinical Evidence Overview
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

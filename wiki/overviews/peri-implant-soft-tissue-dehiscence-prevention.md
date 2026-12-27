@@ -10,6 +10,8 @@ tags: [overview, peri-implant, soft-tissue-dehiscence, PSTD, mucosal-recession, 
 source: synthesis
 ---
 
+# Peri-Implant Soft Tissue Dehiscence (PSTD) Prevention & Management — Synthesis
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -16,6 +16,8 @@ relations:
     target: clear-aligner-indications-limitations
 ---
 
+# 투명교정 vs 고정장치 효능·이동 정확도·가속 보조 종합 (Clear Aligner: Efficacy, Movement Accuracy & Accelerated Adjuncts)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

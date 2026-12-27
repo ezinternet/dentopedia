@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [gingival-recession, root-coverage, connective-tissue-graft, de-epithelialized-gingival-graft, coronally-advanced-flap, mcaf, tunnel-technique, platelet-rich-fibrin, rhpdgf-bb, collagen-matrix, multiple-gingival-recessions, long-term-stability, patient-reported-outcomes, dentinal-hypersensitivity, esthetics, nccl, combined-defect, overview]
 ---
 
+# 치근피개 수술 — 이식재가 피개를 정하고 보조재는 이환율을 정한다 (Root Coverage Surgery: Graft, Adjunct, and What Patients Actually Value)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

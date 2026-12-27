@@ -24,6 +24,8 @@ relations:
     target: liao-2026-collagen-crosslinkers-resin-dentin-interface-sr-ma
 ---
 
+# 레진-상아질 결합 내구성·열화(Resin-Dentin Bond Durability & Degradation) 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

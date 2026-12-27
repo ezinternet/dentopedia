@@ -22,6 +22,8 @@ relations:
     target: misch-2025-abutment-height-emergence-angle-peri-implant-bone-loss
 ---
 
+# Misch 논문 종합 — 골질·설계·교합·크라운높이·생존 정의 (1993–2025)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

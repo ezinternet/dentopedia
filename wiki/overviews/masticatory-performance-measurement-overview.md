@@ -26,6 +26,8 @@ relations:
     target: removable-partial-denture/liang-2015-effects-removable-dental-prostheses-masticatory
 ---
 
+# Masticatory Performance Is Not One Number — why the measurement instrument, not the material, decides what a 'chewing efficiency' claim means
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

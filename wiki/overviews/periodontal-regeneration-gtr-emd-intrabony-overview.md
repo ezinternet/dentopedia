@@ -41,6 +41,8 @@ relations:
     target: overviews/periodontal-regenerative-platelet-concentrates-overview
 ---
 
+# Periodontal Regeneration with GTR and EMD — Intrabony Defects, Combination Therapy, Biologic Alternatives and Long-Term Durability
+
 > [!summary] 한국어 핵심요약
 > - **결론**: 골내결손 (intrabony defect) 재생술은 개방 판막 소파술 (Open Flap Debridement, OFD)보다 **1년 시점에서 확실히 낫다**. 그러나 "무엇을 더 얹을수록 좋다"는 직관과 "장기적으로도 OFD보다 낫다"는 주장은 보유 근거로 지지되지 않는다.
 > - **법랑기질유도체 (Enamel Matrix Derivative, EMD) 단독 vs OFD**: RCT 67편 SR+MA에서 골내결손 임상부착수준 (Clinical Attachment Level, CAL) +1.14 mm, 치주낭 깊이 (Probing Pocket Depth, PPD) +1.00 mm 추가 개선 (Miron 2026 전문: 이 비교 20 RCT, I² 87%, GRADE 매우 낮음). [확인]

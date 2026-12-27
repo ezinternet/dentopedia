@@ -41,6 +41,8 @@ source_wiki:
 tags: [complete-denture, overdenture, CAD-CAM, digital-denture, attachment-system, denture-adhesive, overdenture-failure, cad-cam-bar, single-implant-overdenture]
 ---
 
+# Complete Dentures & Implant-Supported Overdentures — Digital Fabrication, Implant Loading, Attachment Systems, and Maintenance Overview
+
 > [!summary] 한국어 핵심요약
 > - **총의치 수명**: 전통 총의치(Complete Denture, CD)의 가중평균 수명은 10.1년(상악 10.3년, 하악 8.6년); 실패율은 2년 5% → 10년 이상 41%로 증가 (Taylor 2021). 하악이 더 빠르게 실패하는 이유는 잔류치조제 흡수(Residual Ridge Resorption, RRR)가 더 심하기 때문.
 > - **디지털 vs 전통 제작**: 밀링(Milling) CAD/CAM 의치는 굴곡강도·표면조도에서 우수하고, 유지력도 전통보다 높다(p=0.015). 3D 프린팅은 적합 정밀도에서 우수하지만 유지력이 전통보다 낮을 수 있다(Avelino 2024). 환자 만족도·OHRQoL은 세 방법 모두 동등. 디지털 워크플로우는 의자 시간 205–233분 절감, 비용도 낮으나 보더 몰딩 인상(Border-Molded Impression)과 시적 의치 단계 생략 시 유지력 상실(37.5%)·재제작(31.3%) 위험 증가.

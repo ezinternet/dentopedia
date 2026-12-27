@@ -23,6 +23,8 @@ evidence_level: synthesis
 source: synthesis
 ---
 
+# 치조제 분할·확장술 기법 선택 종합 (Alveolar Ridge Split / Expansion — Technique Selection Overview): one-stage vs two-stage, split vs GBR vs OD, outcomes & complications
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

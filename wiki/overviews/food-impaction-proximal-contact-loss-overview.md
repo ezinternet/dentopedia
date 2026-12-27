@@ -30,6 +30,8 @@ source_papers:
 tags: [food-impaction, proximal-contact-loss, interproximal-contact-loss, implant-prosthesis, overview]
 ---
 
+# Overview: Food Impaction / Proximal Contact Loss between Implant Prostheses and Adjacent Teeth
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

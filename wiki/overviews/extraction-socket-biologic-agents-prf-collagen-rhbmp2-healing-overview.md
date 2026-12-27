@@ -16,6 +16,8 @@ relations:
     target: bone-regeneration-socket-biology-and-arp-critique
 ---
 
+# Extraction Socket Biologic Agents — PRF, Collagen, and rhBMP-2 for Early Healing and Dimensional Preservation
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

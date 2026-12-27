@@ -10,6 +10,8 @@ tags: [overview, sinus-pathology, CBCT, prevalence, mucosal-thickening, antrolit
 source: synthesis
 ---
 
+# Overview: Incidental Maxillary Sinus Pathology on CBCT — Prevalence Spectrum, Antrolith Deep-Dive, and Implant/Sinus-Lift Triage
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

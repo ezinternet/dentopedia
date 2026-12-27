@@ -39,6 +39,8 @@ relations:
     target: del-fabbro-2022-full-arch-tilted-axial-implants-sr-ma
 ---
 
+# Overview: Severe Jaw Atrophy — the Graftless Rehabilitation Ladder (숏·경사·관골·골막하 임플란트)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

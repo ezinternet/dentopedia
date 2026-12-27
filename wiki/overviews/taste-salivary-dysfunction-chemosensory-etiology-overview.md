@@ -28,6 +28,8 @@ relations:
     target: oral-medicine/salivary-chemosensory/amiri-2025-drug-induced-tongue-disorders-a
 ---
 
+# 미각·타액 기능장애의 병인 지도 — 미뢰가 아니라 타액선·아연을 먼저 의심하라
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

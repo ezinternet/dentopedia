@@ -23,6 +23,8 @@ source_papers:
   - wiki/local-anesthesia/gong-2026-articaine-lidocaine-dental-anesthesia-meta-analysis.md
 ---
 
+# Maxillary Anesthesia — Textbook Innervation vs Anatomic Variants, and What the Clinical Trials Say (상악 마취 — 교과서 신경지배 vs 해부학적 변이, 임상시험 근거)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

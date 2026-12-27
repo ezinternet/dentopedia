@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [endodontics, postoperative-pain, flare-up, irrigation-activation, niti-kinematics, working-length, lllt, overview]
 ---
 
+# 근관치료 후 통증(Post-endodontic Pain) — 시술 변수별 근거 종합 (Post-operative Pain in Endodontics)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

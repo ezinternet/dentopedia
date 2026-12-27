@@ -26,6 +26,8 @@ evidence_level: synthesis
 source: synthesis
 ---
 
+# 하악 제3대구치 발치 전 IAN 위험 평가 & 술식 선택 프로토콜
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

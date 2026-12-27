@@ -34,6 +34,8 @@ relations:
     target: overviews/pdl-periapical-pain-mechanism-overview
 ---
 
+# PDL Tissue Engineering & Biomimetic Implants — From Ligaplants to Stem Cell Biology
+
 > [!summary] 한국어 핵심요약
 > - **핵심 명제 (2026-12 갱신)**: 골유착 (Osseointegration) 임플란트는 치주인대 (Periodontal Ligament, PDL)가 없어 ①충격흡수 ②고유감각 (Proprioception) ③교정 치아이동 (Orthodontic Tooth Movement, OTM)이 약하거나 없다. 단 이 결손은 **이분법이 아니라 정도의 문제**다 — 감각은 "없음"이 아니라 골지각 (Osseoperception)으로 일부 대체되고(부하된 임플란트 주위 신경섬유 밀도 ↑, Huang 2014 SR), 촉각 민감도는 자연치의 **약 1/8** 수준이다(Sadowsky 2019). PDL 재건은 남은 격차를 메우려는 시도이며, 현재 사람에게 쓰이는 유일한 "PDL 보존" 경로는 조직공학이 아니라 **소켓실드 (Socket Shield Technique, SST)** 다.
 > - **수치 정정**: 이전 판의 "이동 50–200 μm·25–100 μm", "100 μN 감지", "PDL 두께 0.15–0.38 mm", "10년 생존 >95%", 기능 기준의 "≥25 μm·≤1 g·3개월 ≥1 mm", 배양 조건 "≥37°C/<32°C"·"2–4주"는 위키가 보유한 논문에 근거가 없어 삭제했다 (Rule #4).

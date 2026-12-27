@@ -31,6 +31,8 @@ agenda: agenda/2026-07-10_implant-fpd-retention-material-survival-matrix.md
 tags: [prosthetic-materials, implants, survival, complications]
 ---
 
+# Overview: Implant-Supported Fixed Prosthesis — Retention Type, Abutment Design, and Material Selection for Survival & Complication Outcomes
+
 > [!summary] 한국어 핵심요약
 > - 결론(bottom line): 임플란트 지지 고정성 보철에서 유지 방식(나사 vs 시멘트)·재료(금속도재 vs 지르코니아 vs 리튬디실리케이트)·중간 지대주 유무는 **생존율(survival)에는 거의 영향이 없고**, **합병증의 "종류"만 바꾼다** — 이것이 17편을 관통하는 단일 최대 소견.
 > - 나사 유지형(Screw-Retained, SR) vs 시멘트 유지형(Cement-Retained, CR): 생존율 동일(Hamed 2020 SR). 대신 CR은 생물학적 합병증(임플란트주위염·시멘트 잔류·점막염) 多, SR은 기계적 합병증(나사 풀림) 多 — Khurshid 2025 RCT에서 나사풀림 18% vs 4%(p=0.032), 변연 간격 8% vs 20%, 시멘트 용해 2% vs 14%(둘 다 p<0.05).

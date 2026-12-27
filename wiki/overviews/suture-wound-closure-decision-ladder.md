@@ -43,6 +43,8 @@ relations:
     target: kumar-2022-suture-versus-sutureless-third-molar-impactions
 ---
 
+# Suture & Wound Closure — Tension-Stratified Decision Ladder (low-tension socket vs high-tension augmentation)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

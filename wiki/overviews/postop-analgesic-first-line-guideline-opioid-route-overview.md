@@ -12,6 +12,8 @@ relations:
     target: drug-analgesics-postop-pain-overview
 ---
 
+# 술후 진통 — 1차 처방·투약 패턴·ADA 2024 지침·오피오이드 회피·IV NSAID 종합 (First-Line Regimen, Dosing Pattern, ADA 2024 CPG, Opioid Avoidance & IV NSAIDs)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

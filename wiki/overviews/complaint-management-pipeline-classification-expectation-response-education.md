@@ -33,6 +33,8 @@ source_papers:
 tags: [overview, complaint-management, patient-experience, dental]
 ---
 
+# Overview: Patient Complaint Management — Classification → Expectation → Response → Education
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

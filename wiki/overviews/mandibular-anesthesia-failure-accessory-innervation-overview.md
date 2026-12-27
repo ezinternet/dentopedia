@@ -18,6 +18,8 @@ relations:
     target: mandibular-anesthesia-efficacy-ladder
 ---
 
+# 왜 하치조신경전달마취(IANB)는 실패하는가 — 해부학적 실패 원인과 부신경지배 지도
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

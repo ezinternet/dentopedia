@@ -18,6 +18,8 @@ relations:
     target: li-2026-white-mta-regenerative-apexification-immature
 ---
 
+# 미성숙 영구치 REP 지지체·차단재 선택 — PRP/PRF vs 혈병, WMTA vs 바이오세라믹 변색 위험
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

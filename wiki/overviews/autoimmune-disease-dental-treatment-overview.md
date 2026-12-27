@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [autoimmune, sjogren, systemic-sclerosis, rheumatoid-arthritis, lupus, pemphigus, dental-implant, periodontitis, xerostomia, oral-medicine, overview, sle, behcet, salivary-leptin]
 ---
 
+# 자가면역질환 환자의 치과치료(Autoimmune Disease & Dental Treatment) 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

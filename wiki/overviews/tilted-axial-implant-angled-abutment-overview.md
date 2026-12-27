@@ -10,6 +10,8 @@ source_collection: synthesis
 tags: [implants, tilted-implant, angled-abutment, all-on-4, fea]
 ---
 
+# Tilted vs Axial Implants & Angled Abutments — Marginal Bone, Survival & Biomechanics (경사식립·각도지대주 종합)
+
 > [!summary] 한국어 핵심요약
 > - **결론(bottom line)**: 해부학적 한계(상악동·이공)를 피하려 의도적으로 기울인 경사식립 (tilted placement)은 SR/MA 근거에서 변연골 (marginal bone, MBL)·생존율 모두 수직식립 (axial placement)과 **임상적으로 동등**하다 — 골이식을 피할 수 있는 검증된 기법 (Del Fabbro 2014, 2022; Lin 2018).
 > - **핵심 긴장(key tension)**: 그러나 유한요소분석 (Finite Element Analysis, FEA)은 각도가 커질수록·축외 하중 (off-axis loading)일수록 응력이 비례 증가함을 일관되게 보여준다 (Murat 2025, Bilgi-Ozyetim 2025, Erdogdu 2024, Chi 2024). **in-vitro 응력 ↔ 임상 동등성의 간극**이 이 페이지의 주제다.

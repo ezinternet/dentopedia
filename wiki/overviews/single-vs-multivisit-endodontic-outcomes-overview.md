@@ -14,6 +14,8 @@ source_wiki:
   - wiki/endodontics/visit-protocol/karaoglan-2022-single-two-visit-retreatment-periapical-rct.md
 ---
 
+# Single- vs Multiple-Visit Endodontics: Healing & Pain Outcomes — 5-paper synthesis
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

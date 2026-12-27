@@ -22,6 +22,8 @@ source_wiki:
   - wiki/drug/analgesics/romano-2025-nsaid-hypersensitivity-classification-diagnosis-wao.md
 ---
 
+# NSAID–아스피린 항혈소판 상호작용 — COX-1 통로 경쟁·복용순서 규칙·약제 안전성 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

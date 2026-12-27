@@ -12,6 +12,8 @@ source_papers:
 tags: [health-economics, cost-sharing, demand, workforce, supplier-induced-demand, practice-management, overview]
 ---
 
+# Overview: Dental Health Economics — Demand, Cost-Sharing & Workforce
+
 > [!summary] 한국어 핵심요약
 > - **핵심 명제**: 치과 진료시장은 경제학적으로 비정상적인 시장이다 — 정보 비대칭(asymmetric information), 공급자 유발 수요(Supplier-Induced Demand, SID), 시장 실패(market failure)가 동시에 작동한다. 그래서 가격·제도 같은 단순한 레버(lever)를 당겨도 직관과 다르게 반응한다.
 > - **Listl 2019(narrative review)**가 이론 틀을 제공한다: 구강건강의 경제적 결정요인, 정보 비대칭 하 수요, 시장 실패 → 효율(efficiency)·형평(equity) 함의, 자원 제약 하 경제성 평가, 행동경제학적 수요·공급, 치과 인력 계획(workforce planning).

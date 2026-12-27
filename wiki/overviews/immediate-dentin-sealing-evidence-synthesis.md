@@ -27,6 +27,8 @@ relations:
     target: reis-2024-biomimetic-restorative-myths-narrative
 ---
 
+# 즉시 상아질 밀봉 (Immediate Dentin Sealing, IDS) 근거 종합 — in-vitro 강함 vs 임상 POS 논쟁
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

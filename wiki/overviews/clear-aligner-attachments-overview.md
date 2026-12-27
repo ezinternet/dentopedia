@@ -34,6 +34,8 @@ relations:
     target: clear-aligner-indications-limitations
 ---
 
+# 투명교정 어태치먼트 종합 — 재료·전달 정확도·이동유형별 기여·대구치 원심이동
+
 > [!summary] 한국어 핵심요약
 > - **핵심 명제**: 어태치먼트(Composite Attachment)는 "있느냐 없느냐"가 가장 큰 변수다. 유무 비교에서는 이동 발현·장치 유지력이 일관되게 개선되지만(Jedlinski 2023 SR 26편·Nucera 2022 SR 임상 5편), **어떤 형태의 어태치먼트냐**(최적화형 vs 재래형)는 임상 정확도 차이로 아직 입증되지 않았다(Muthuswamy Pandian 2025 SR+MA)
 > - **이동유형별 기여**: 전치 치근 토크(Root Torque)·회전(Rotation)·근원심 이동·후방 고정원(Anchorage)에서 이득이 가장 뚜렷, 압하(Intrusion)는 근거 약함, 정출(Extrusion)·후방 협설 확장은 당시 연구 없음(Nucera 2022)

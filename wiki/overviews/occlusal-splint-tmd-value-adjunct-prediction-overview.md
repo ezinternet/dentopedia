@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [tmd, tmj, occlusal-splint, stabilization-splint, michigan-splint, cad-cam-splint, counselling, self-management, manual-therapy, ultrasound, exercise, myofascial-pain, neck-pain, disc-displacement, addwor, arthralgia, cbct, subchondral-bone, jfls, prognosis, response-prediction, stepwise-escalation, overview]
 ---
 
+# 교합 안정장치(스플린트)의 TMD 내 실제 위치 — 부가가치·병용·반응예측 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

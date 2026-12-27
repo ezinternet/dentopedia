@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [inlay, onlay, partial-coverage, lithium-disilicate, e-max, cad-cam, 3d-printed, fracture, overview]
 ---
 
+# 리튬디실리케이트 Inlay/Onlay/부분피개 — 임상 근거 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

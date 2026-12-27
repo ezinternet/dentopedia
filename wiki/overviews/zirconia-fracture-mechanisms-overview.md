@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [zirconia, fracture, LTD, transformation-toughening, CAD-CAM, chipping, fatigue, overview, 3Y-TZP, 4Y-PSZ]
 ---
 
+# 지르코니아 파절 기전 종합 — 왜 가장 강한 치과 세라믹이 부러지는가
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -28,6 +28,8 @@ relations:
     target: periodontics/hamasni-2017-biologic-width-restorative-dentistry
 ---
 
+# Supracrestal Tissue Attachment (Biologic Width) on Teeth — Dimensions, Violation Threshold, and Re-establishment after Crown Lengthening (치아 초치조상부 조직부착 — 치수·침범 기준·치관연장 후 재형성)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

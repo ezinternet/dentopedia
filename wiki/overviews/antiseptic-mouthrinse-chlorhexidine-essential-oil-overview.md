@@ -18,6 +18,8 @@ relations:
     target: james-2017-chlorhexidine-mouthrinse-adjunctive-gingival
 ---
 
+# 항균 가글 화학적 치면세균막 조절 종합 — 클로르헥시딘 vs 에센셜오일
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

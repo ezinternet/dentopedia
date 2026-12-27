@@ -16,6 +16,8 @@ relations:
     target: saatchi-2025-articaine-buccal-infiltration-mandibular-irreversible-pulpitis
 ---
 
+# 하악 마취 효율 ladder — IANB·articaine 침윤·보충주사·진정 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -16,6 +16,8 @@ evidence_level: synthesis
 source: synthesis
 ---
 
+# 약물 유발 구강건조증: 약제 기전·다약제복용·구강 결과·임상 관리 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -10,6 +10,8 @@ evidence_level: synthesis
 tags: [evidence-appraisal, critical-appraisal, checklist, rct, cohort, case-control, sr-ma, consort, strobe, prisma, amstar, grade, overview]
 ---
 
+# Critical Appraisal Checklists for Dental Literature
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

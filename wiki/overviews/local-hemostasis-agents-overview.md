@@ -29,6 +29,8 @@ evidence_level: synthesis
 source: synthesis
 ---
 
+# Local Hemostatic Agents in Dentistry — Context-Dependent Selection Overview
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

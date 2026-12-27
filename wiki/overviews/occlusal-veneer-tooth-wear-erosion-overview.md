@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [occlusal-veneer, table-top, tooth-wear, dental-erosion, minimally-invasive, lithium-disilicate, cadcam-composite, fracture-resistance, minimum-thickness, surface-conditioning, immediate-dentin-sealing, overview]
 ---
 
+# 교합면 비니어(Table-top) — 마모·침식 수복: 재료·두께·접착·수리 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

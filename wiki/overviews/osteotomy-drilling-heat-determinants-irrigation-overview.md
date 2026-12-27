@@ -50,6 +50,8 @@ relations:
     target: chauhan-2018-biomechanical-factors-heat-generation-osteotomy
 ---
 
+# Overview: Osteotomy Drilling Heat — Modifiable Determinants Ranked, and the Osseointegration Consequence
+
 > [!summary] 한국어 핵심요약
 > - **핵심 질문**: 임플란트 골절제(osteotomy) 드릴링 발열을 실제로 좌우하는 변수는 무엇이며, 무엇을 통제하면 가장 효율적이고, 그 통제가 골유착(osseointegration)이라는 생물학적 결과를 실제로 바꾸는가.
 > - **임계값 앵커**: 골괴사(thermal osteonecrosis) 역치는 47°C/1분 — 정형외과 교차검증에서도 ~50°C로 재확인됨(Timon). 이 선을 넘기지 않는 것이 모든 프로토콜의 목표.

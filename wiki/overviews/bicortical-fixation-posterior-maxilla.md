@@ -59,6 +59,8 @@ relations:
     target: wiki/implants/short-narrow/lombardi-2025-bone-level-tissue-level-short-implants-maxilla
 ---
 
+# Bicortical Fixation in the Posterior Maxilla: Evidence Synthesis
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

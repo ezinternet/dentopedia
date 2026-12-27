@@ -55,6 +55,8 @@ relations:
     target: puisys-2015-influence-mucosal-tissue-thickening-crestal-bone
 ---
 
+# Abutment Designs the Seal, Crown Designs the Mucosa — an 8-Point Evidence Checklist (지대주는 seal을, 크라운은 건강한 점막을 설계한다 — 8개 항목 근거 점검)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

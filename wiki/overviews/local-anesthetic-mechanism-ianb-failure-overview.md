@@ -5,6 +5,8 @@ evidence_level: synthesis
 tags: [local-anesthesia, lidocaine, articaine, IANB, symptomatic-irreversible-pulpitis, anesthetic-failure, supplemental-injection, mechanism, pH, sodium-channel]
 ---
 
+# Local Anesthetic Mechanism and IANB Failure in Inflamed Pulp: A Synthesis
+
 > [!summary] 한국어 핵심요약
 >
 > - **기전**: 리도카인은 아미드계 국소마취제로, 비이온형(B, 지질 용해)이 신경막을 통과한 뒤 세포 내에서 이온형(BH⁺)으로 전환되어 Na⁺ 채널을 차단한다.

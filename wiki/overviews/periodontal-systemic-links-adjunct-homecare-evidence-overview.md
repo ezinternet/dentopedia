@@ -26,6 +26,8 @@ relations:
     target: botelho-2022-umbrella-review-oral-systemic
 ---
 
+# Periodontal Care — Systemic Links (Diabetes · Oral-Systemic) & Adjunct/Home-Care Evidence (Probiotics · Resveratrol · Toothpaste)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

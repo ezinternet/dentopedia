@@ -36,6 +36,8 @@ relations:
     target: odontogenic-maxillary-sinusitis-overview
 ---
 
+# Overview: Maxillary Sinus Lavage / Irrigation — Routes, Step-Level Protocols, Indications and Evidence Limits
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

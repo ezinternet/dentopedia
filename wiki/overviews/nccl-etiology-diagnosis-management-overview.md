@@ -91,6 +91,8 @@ relations:
     target: alencar-2023-edta-diamond-bur-dentin-pretreatment-nccl-rct
 ---
 
+# Overview: 비우식성 치경부 병소(NCCL) — 병인·진단·관찰 vs 수복 의사결정
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

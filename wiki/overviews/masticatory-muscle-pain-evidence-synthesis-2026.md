@@ -10,6 +10,8 @@ tags: [overview, tmd, myogenous-tmd, myofascial-pain, masticatory-muscle-pain, e
 source: synthesis
 ---
 
+# Masticatory (Myogenous) Muscle Pain — 2026 Evidence Update Layer over the Existing TMD Ladders (24 SR/MA/NMA)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -20,6 +20,8 @@ relations:
     target: cucchi-2024-ptfe-mesh-ti-mesh-vertical-ridge-rct
 ---
 
+# GBR Barrier Membranes — Exposure as the Central Failure Mode (material · configuration · flap design · mesh)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

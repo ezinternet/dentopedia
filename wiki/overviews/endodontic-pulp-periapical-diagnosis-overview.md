@@ -29,6 +29,8 @@ relations:
     target: yamamoto-silva-2017-chondroblastic-osteosarcoma-mimicking-periapical-abscess
 ---
 
+# Overview: Endodontic Pulp & Periapical Diagnosis
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

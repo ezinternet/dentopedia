@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [dental-materials, zirconia, 3y-tzp, 4y-psz, 5y-psz, uhtz, monolithic, translucency, flexural-strength, decision-ladder, overview]
 ---
 
+# Zirconia Types — 3Y vs 4Y vs 5Y vs UHTZ Clinical Selection
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

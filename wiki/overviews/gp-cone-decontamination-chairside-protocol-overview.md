@@ -21,6 +21,8 @@ relations:
     target: aucinaite-2025-naocl-chx-gutta-percha-cone-decontamination-sr
 ---
 
+# 거타퍼차 콘 진료실 소독 프로토콜 종합 (Gutta-Percha Cone Chairside Decontamination)
+
 > [!summary] 한국어 핵심요약
 > - **바텀라인**: 거타퍼차(gutta-percha, GP) 콘은 열가소성이라 고압증기멸균(autoclave)·건열멸균이 불가능하다 — 개봉 후 취급·에어로졸·핀셋 접촉으로 오염되므로 근관충전(obturation) 직전 **화학적 진료실 소독(chairside decontamination)이 무조건 필요**하다. 표준 프로토콜은 **차아염소산나트륨(Sodium Hypochlorite, NaOCl) 1분 침적 + 헹굼**.
 > - **실제 오염률은 낮지만 무시할 수 없다**: 사용 중 GP 콘 오염률은 표본 방식에 따라 **1.9%(MRSA/MSSA 표적 스크리닝, Teles) ~ 22.9%(전체 세균 배양, Bracciale)**. 낮아도 검출균에 병원성 메티실린내성 황색포도상구균(Methicillin-Resistant Staphylococcus aureus, MRSA)이 포함돼 위험이 0은 아니다.

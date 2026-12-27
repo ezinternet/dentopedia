@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [bone-regeneration, arp, ridge-preservation, gbr, socket-seal, graft, membrane, decision-ladder, overview]
 ---
 
+# Bone Regeneration — ARP & GBR Protocol Ladder
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -22,6 +22,8 @@ source_papers:
 tags: [flapless, flapped, crestal-bone-loss, marginal-bone-loss, implant-failure, minimally-invasive, postoperative-pain, overview]
 ---
 
+# Flapless vs Flapped Implant Surgery — Failure, Crestal Bone & Soft-Tissue Outcomes Overview
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

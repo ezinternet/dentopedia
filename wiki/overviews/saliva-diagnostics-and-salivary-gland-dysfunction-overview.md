@@ -17,6 +17,8 @@ source_wiki:
   - wiki/drug/systemic-disease/shiboski-2016-acr-eular-sjogren-classification-criteria.md
 ---
 
+# Saliva & the Salivary Gland: Diagnostic Medium and Secretory Dysfunction — Overview
+
 > [!summary] 한국어 핵심요약
 > - **핵심 논지**: 침(saliva)은 임상적으로 두 얼굴을 가진다 — ① **내용물(content)**을 읽는 *진단 매체*(무엇이 들어있나)와 ② **유량(flow)**이 고장 나는 *분비 기능*(얼마나 나오나). 이 종합은 두 축을 하나의 지도로 묶는다.
 > - **축 A — 침 진단(saliva diagnostics)**: 혈장 단백질체의 **20~30%가 침과 중첩**되어 침은 전신 상태의 '거울'. 3-pillar = 살리바오믹스(salivaomics)·침 엑소좀학(exosomics)·침 액체생검(liquid biopsy) — [[nonaka-2023-saliva-diagnostics-salivaomics-exosomics-liquid-biopsy]].

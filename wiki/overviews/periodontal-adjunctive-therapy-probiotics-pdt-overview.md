@@ -21,6 +21,8 @@ evidence_level: synthesis
 tags: [probiotics, aPDT, NSPT, SRP, adjunctive-therapy, periodontal-treatment, subgingival-irrigation, clean-and-seal, NaOCl, hyaluronic-acid]
 ---
 
+# Overview: Periodontal Adjunctive Therapy — Probiotics, aPDT, and NSPT Augmentation
+
 > [!summary] 한국어 핵심요약
 >
 > - **핵심 메시지**: 비수술치주치료(Non-Surgical Periodontal Therapy, NSPT)에 대한 모든 보조요법(adjunct)은 6–12개월 임상부착수준(Clinical Attachment Level, CAL) 이득 면에서 서로 우열이 없으며, 추가 이득은 평균 ~0.3 mm에 불과하다 (존 2017 네트워크 메타분석, NMA; 9종 보조요법, RCT 61편).

@@ -26,6 +26,8 @@ relations:
     target: dental-imaging-radiation-dose-optimization-overview
 ---
 
+# Overview: Dental Radiographic Effective Doses as Natural-Background Equivalents
+
 > [!summary] 한국어 핵심요약
 > - **핵심 메시지**: 치과 방사선 검사의 유효선량 (Effective Dose, µSv)을 "자연방사선 (Natural Background Radiation) 며칠분"으로 환산하면 일반 구내·파노라마 촬영은 **수 시간~2일**, 대형 시야 콘빔CT (Cone-Beam CT, CBCT)도 최대 **약 46일** 수준이다 — 즉 진단 이득 대비 매우 낮은 위험이라는 게 보유 근거의 결론.
 > - **배경 기준값**: 우리가 보유한 논문 중 자연방사선 연간 선량을 명시한 것은 lee-2021 하나뿐 — **연 3110 µSv** (≈ 하루 8.52 µSv). 이 값을 분모로 모든 환산을 했고, 출처는 전부 lee-2021로 귀속.

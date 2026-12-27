@@ -16,6 +16,8 @@ relations:
     target: high-insertion-torque-primary-stability-crestal-bone-overview
 ---
 
+# 고삽입토크 — 부호 반전·용량-반응 역설·치조정 손상·Lemos 무효 결과 종합 (Torque Sign Flip, Dose-Response Paradox, Crestal Harm & Lemos Null)
+
 > [!summary] 한국어 핵심요약
 > - 범위: 모체의 Key Contributions 1–4(토크 부호 반전, Faot G3 역설, 치조정·하악 손상, Lemos 무효 결과)를 분리한 하위 종합. 번호는 모체 기준을 유지한다. [확인]
 > - 같은 토크 값이 뼈에 따라 반대 부호의 예후를 갖는다. 위축 하악의 ø2.9 mm 협소 임플란트(Faot)에서 ≥45 Ncm는 뜻밖에 좋은 뼈를 만났다는 표지이고(G4 생존 95%, 유일하게 양의 MBL 변화 +0.29 mm 비유의), 치유된 치밀골(Aldahlawi, Marconcini)에서 50–55 Ncm 초과는 이미 적절한 뼈에 압박을 강제한 용량이다(MBL 0.95 vs 0.18 mm, 실패 6건 모두 고토크군). [확인]

@@ -16,6 +16,8 @@ relations:
     target: valenzuela-fuenzalida-2026-arthrocentesis-vs-other-modalities-tmd-sr-ma
 ---
 
+# TMD/TMJ 관리 — 진단·보존·중재 종합 ladder
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

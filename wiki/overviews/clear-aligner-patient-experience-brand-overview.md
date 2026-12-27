@@ -23,6 +23,8 @@ relations:
     target: clear-aligner-indications-limitations
 ---
 
+# Clear Aligner Patient Experience, Compliance & Brand Comparison — Evidence Synthesis
+
 > [!summary] 한국어 핵심요약
 > - **이 오버뷰가 다루는 것**: 투명교정 (Clear Aligner Therapy, CAT) 환자 경험 (환자보고결과·순응도·만족도·통증·구강건강관련 삶의 질) + 브랜드별 재료·색안정성·바이오필름·가상치료계획 차이 — 13편 종합. 임상 효능·적응증은 [[overviews/clear-aligner-indications-limitations]] 참조.
 > - **순응도 현실 격차**: 얼라이너 사용자의 45–50%만 하루 22시간 이상 착용한다는 문헌 인용치(AlGhafli 2026)가 있고, 자가보고 평균은 21.8시간/일(Patil 2026)이다. **정정(2026-12-22)**: 이전 판의 "완전 순응 36% (Chong 2025)"는 그 리뷰의 결과가 아니라 서론에서 인용한 단일 후향 연구 수치였다. **임상 함의: 착용 권장은 쉽지만 달성은 드물다**.

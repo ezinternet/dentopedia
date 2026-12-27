@@ -24,6 +24,8 @@ relations:
     target: aiquel-2021-timing-placement-loading-multiple-unit-sr-ma
 ---
 
+# 임플란트 로딩 프로토콜 — 보철 구성·1차 안정성에 따른 즉시·조기·통상 부하 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

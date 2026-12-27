@@ -10,6 +10,8 @@ tags: [overview, tmd, myofascial-pain, myogenous-tmd, physical-therapy, manual-t
 source: synthesis
 ---
 
+# Conservative Physical-Therapy Modalities for Myofascial / Myogenous TMD — Comparative Evidence & Decision Tree (2026 Synthesis)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

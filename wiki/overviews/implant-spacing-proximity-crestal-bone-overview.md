@@ -13,6 +13,8 @@ relations:
     target: morales-schwarz-2025-1mm-interimplant-distance-10year-case
 ---
 
+# Implant Spacing & Proximity → Interproximal Crestal Bone (임플란트 간격·근접 → 치간 치조정골 종합)
+
 > [!summary] 한국어 핵심요약
 > - **핵심 명제**: 치간 치조정골 (interproximal crestal bone) 유지는 수직 위치가 아니라 **수평 간격 (horizontal spacing)** 이 지배한다. 인접 임플란트 사이 거리든 임플란트-자연치 거리든, 간격이 부족하면 측방 골소실 (lateral bone loss) 영역이 겹치면서 치조정골이 무너진다.
 > - **3 mm 룰의 기원 (Tarnow 2000)**: 각 임플란트에서 약 1.4 mm의 측방 골소실이 발생하므로 두 영역이 겹치지 않으려면 임플란트간 거리 (inter-implant distance, IID) ≥3 mm 필요. IID ≤3 mm → 치조정 골소실 1.04 mm vs >3 mm → 0.45 mm (약 2.3배 차이).

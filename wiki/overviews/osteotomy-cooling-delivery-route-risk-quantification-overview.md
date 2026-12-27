@@ -26,6 +26,8 @@ relations:
     target: kapse-2022-thermal-effect-operatory-room-temperature-surgical
 ---
 
+# Overview: Osteotomy Cooling Is a Delivery Problem — Irrigation Route, Dry Cooling, and Quantified Risk Hierarchy Once Cooling Is Present
+
 > [!summary] 한국어 핵심요약
 > - **핵심 질문**: 선행 overview는 "차가운 관주(irrigation)가 1순위"까지 정했다. 이 페이지는 그 다음을 묻는다 — 냉각을 *어떤 경로로, 얼마나* 전달해야 하고, 냉각이 이미 있을 때 남은 변수(깊이·직경·확장 단계·rpm)는 서로 얼마나 센가.
 > - **관주 유무는 이분법이 아니라 최대 효과 크기**: 소 늑골 피질골 확장 골삭제 120편(Paeßens 2025, 열화상 계면 측정)에서 **관주 없음의 OR 177.5**(임계온도 ≥47°C), 확장 단계 Δ1.4 vs Δ0.8 mm는 OR 9.9, 속도 +400 rpm당 OR 4.9. 200 rpm 무관주도 시편의 80~100%가 47°C 초과 → "저속이면 무관주도 안전"은 다시 반박됨(Gökçe-Uçkun 2025와 같은 방향).

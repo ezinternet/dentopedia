@@ -16,6 +16,8 @@ relations:
     target: clear-aligner-indications-limitations
 ---
 
+# 투명교정 환자 기대·동의·PRO·순응도 종합 (Clear Aligner: Patient Expectations, Consent & Patient-Reported Outcomes)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

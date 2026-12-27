@@ -19,6 +19,8 @@ evidence_level: synthesis
 source: synthesis
 ---
 
+# 석회화 근관 탐색 단계별 전략 — 적응증 판단부터 가이드·외과까지
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

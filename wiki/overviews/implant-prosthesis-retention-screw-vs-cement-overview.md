@@ -10,6 +10,8 @@ source_collection: synthesis
 tags: [prosthetic-materials, screw-retained, cement-retained, scrp, retention, cementless-screw-retained, digital-workflow, sr+ma, zirconia]
 ---
 
+# Implant Prosthesis Retention — Screw vs Cement vs SCRP (임플란트 보철 유지 — 나사·시멘트·SCRP 종합)
+
 > [!summary] 한국어 핵심요약
 > - **핵심 명제**: 임플란트 단일 크라운 유지 방식은 나사유지 (screw-retained) · 시멘트유지 (cement-retained) · 혼합 나사시멘트유지 (Screw-and-Cement-Retained Prosthesis, SCRP)의 3분 결정이며, 어느 하나도 모든 조건을 만족하지 못하는 절충(trade-off)이다.
 > - **나사유지**의 강점은 회수성 (retrievability)과 점막하 잔류시멘트 (residual cement) 없음(임플란트주위염 위험 회피)이지만, 나사접근홀 (Screw Access Hole, SAH)이 협측/심미부에 노출되면 적용이 어렵다.

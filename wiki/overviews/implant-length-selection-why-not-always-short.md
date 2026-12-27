@@ -36,6 +36,8 @@ relations:
     target: implants-clinical-decision-ladder
 ---
 
+# Overview: Implant Length Selection — Why Not Always Place a Short Implant?
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

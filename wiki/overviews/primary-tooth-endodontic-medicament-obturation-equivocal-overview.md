@@ -18,6 +18,8 @@ relations:
     target: xiao-2026-pulpotomy-vs-pulpectomy-equivocal-primary-molars
 ---
 
+# 소아 유치 근관 처치 3축 — 치근단 매복제·충전재·진단 불명확 치수 처치 결정
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

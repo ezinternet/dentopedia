@@ -10,6 +10,8 @@ evidence_level: synthesis
 tags: [evidence-appraisal, ebm, ebd, biostatistics, sr-ma-methodology, critical-appraisal, overview]
 ---
 
+# Evidence Appraisal Toolkit for the Clinical Dentist
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

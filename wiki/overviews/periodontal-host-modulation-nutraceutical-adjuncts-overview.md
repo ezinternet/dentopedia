@@ -20,6 +20,8 @@ evidence_level: synthesis
 tags: [host-modulation, nutraceutical, omega-3, CoQ10, vitamin-C, ASU, melatonin, doxycycline, MMP, periodontal-adjunct, NSPT, type-2-diabetes]
 ---
 
+# Periodontal Host-Modulation & Nutraceutical Adjuncts — Omega-3, CoQ10, Antioxidant Vitamins, ASU & MMP-Inhibition Synthesis (치주 숙주조절·영양보조제 종합)
+
 > [!summary] 한국어 핵심요약
 >
 > - **핵심 메시지**: 기계적 치주치료(비수술 SRP·PMPR 또는 수술)에 더하는 숙주조절·영양보조제(오메가-3, 코엔자임Q10(CoQ10), 항산화 비타민, 아보카도-대두 불검화물(ASU), 매트릭스 분해효소 억제제(MMP-inhibitor))는 통계적으로 검출되긴 하나 임상부착수준(Clinical Attachment Level, CAL)·치주낭깊이(Probing Pocket Depth, PPD) 이득이 대부분 **1 mm 미만**이고 근거 확실성이 **low~very low**다. 마케팅이 근거를 앞서간 영역.

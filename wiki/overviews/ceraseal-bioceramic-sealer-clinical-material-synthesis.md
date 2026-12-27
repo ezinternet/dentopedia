@@ -30,6 +30,8 @@ source_papers:
   - wiki/endodontics/sarilaksmi-2026-intact-mta-sealer-gutta-percha-surface-modification.md
 ---
 
+# Overview: Ceraseal (Premixed Calcium-Silicate Bioceramic Sealer) — Clinical Outcomes × Material/Biocompatibility Synthesis
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

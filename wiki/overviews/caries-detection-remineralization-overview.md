@@ -16,6 +16,8 @@ relations:
     target: hajishafiee-2023-ssb-taxation-sugars-caries-umbrella
 ---
 
+# 우식 탐지·백색반점·재광화·근관거리(root caries) 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

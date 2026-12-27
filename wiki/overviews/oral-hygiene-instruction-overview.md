@@ -46,6 +46,8 @@ evidence_level: synthesis
 source: synthesis
 ---
 
+# Oral Hygiene Instruction Overview
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

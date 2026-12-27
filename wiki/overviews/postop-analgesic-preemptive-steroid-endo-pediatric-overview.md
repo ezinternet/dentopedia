@@ -12,6 +12,8 @@ relations:
     target: drug-analgesics-postop-pain-overview
 ---
 
+# 술후 진통 — 선제 진통·코르티코스테로이드·근관치료 통증·소아 종합 (Preemptive Analgesia, Corticosteroids for Pain, Endodontic Pain & Pediatric Patients)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

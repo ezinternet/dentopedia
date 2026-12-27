@@ -16,6 +16,8 @@ relations:
     target: complete-denture-ovd-determination-overview
 ---
 
+# 고딕아치 트레이싱·악간관계(중심위) 기록 — 술식별 재현성·정확도·디지털화 종합
+
 > [!summary] 한국어 핵심요약
 > - **주제**: 고딕아치 트레이싱(Gothic Arch Tracing, GAT = arrow-point tracing)을 중심으로 한 **수평 악간관계 = 중심위(Centric Relation, CR) 기록** 술식 18편(complete-denture 17 + occlusion Kwak)의 재현성·정확도·디지털화 종합. 수직 차원(OVD)은 [[complete-denture-ovd-determination-overview]]가 담당 — 이 페이지는 그 **수평 짝**.
 > - **3대 술식 계열** (de Moraes Melo Neto 2021): ① 유도법(guided: 양손조작 Bimanual·턱끝유도 Chin-point) ② 도해법(graphic: 구내/구외 고딕아치) ③ 생리법(physiologic: 삼킴 Swallowing·혀 위치). 임상 선택은 이 3계열 안에서 이뤄진다.

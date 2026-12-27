@@ -28,6 +28,8 @@ source_wiki:
 tags: [halitosis, VSC, organoleptic, probiotics, PDT, periodontitis, OHRQoL, H-pylori, drug-induced, epidemiology, ISBOR, bioreactor, classification, detection]
 ---
 
+# Halitosis — Etiology, Measurement, Systemic Associations, and Management Overview
+
 > [!summary] 한국어 핵심요약
 > - **핵심 결론**: 구취(Halitosis)는 전 세계 성인 약 31.8%에서 발생하는 흔한 구강 문제로, 80–90%는 구강내(설태·치주염·구강위생 불량), 10–20%는 구강외(이비인후과·소화기·약물) 원인에서 비롯된다.
 > - **주요 수치**: 유병률 31.8% (95% CI 24.6–39.0%, n=13 인구기반 연구; Silva 2017); 치주염 환자에서 구취 위험 약 4배 증가 (OR 4.05–4.52; Wang 2024, Silva 2017); H. pylori 감염 시 구취 위험 2.85배, 제균 성공 후 83% 감소(RR 0.17; Dou 2016).

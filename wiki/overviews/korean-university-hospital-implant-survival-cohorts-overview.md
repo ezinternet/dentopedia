@@ -32,6 +32,8 @@ relations:
     target: systemic-host-risk-factors-implant-survival-overview
 ---
 
+# Dental Implant Survival in Korean University-Hospital Cohorts — Long-Term Survival, Failure Modes & Risk Factors (2011–2026)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

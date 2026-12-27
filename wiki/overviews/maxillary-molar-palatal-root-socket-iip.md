@@ -26,6 +26,8 @@ relations:
     target: deporter-2021-cbct-immediate-maxillary-molar-implant
 ---
 
+# Maxillary Molar Immediate Implant — Palatal Root Socket Anchorage (Decision Synthesis)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

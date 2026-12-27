@@ -21,6 +21,8 @@ relations:
     target: banihani-2021-minimal-intervention-primary-teeth-carious-umbrella-review
 ---
 
+# Carious Primary Molar — Pulp Therapy & Restoration Decision Tree: Evidence Synthesis
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

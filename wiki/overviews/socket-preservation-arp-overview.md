@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [arp, socket-preservation, dbbm, prf, collagen-plug, xenograft, ridge-preservation, bundle-bone, overview]
 ---
 
+# 발치와 보존술(ARP) — 분류·재료 선택·치유기전·임플란트 충분성 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -48,6 +48,8 @@ source_papers:
   - cracked-tooth/gioti-2026-symptomatic-cracked-tooth-management-survey
 ---
 
+# 수직치근파절 (Vertical Root Fracture, VRF) 종합 — 정의·역학·위험인자·영상진단 사다리·AI·처치 결정
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

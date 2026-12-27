@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [cold-plasma, cap, ntpp, non-thermal-plasma, underwater-discharge-plasma, root-canal-disinfection, e-faecalis, biofilm, ros, rns, naocl, chx, calcium-hydroxide, triple-antibiotic-paste, endodontics, overview]
 ---
 
+# 냉대기압 플라즈마(CAP) 근관소독 종합 (Cold Atmospheric Plasma / Non-Thermal Plasma for Root Canal Disinfection)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

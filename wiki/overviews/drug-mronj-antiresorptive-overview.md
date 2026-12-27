@@ -42,6 +42,8 @@ relations:
     target: koth-2017-clinical-radiographic-haematological-bisphosphonate-therapy
 ---
 
+# MRONJ·Antiresorptive Drug Overview
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

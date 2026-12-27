@@ -13,6 +13,8 @@ source_collection: internal
 tags: [recurrent-aphthous-stomatitis, ras, aphthous-ulcer, oral-ulcer, minor-aphthous, major-aphthous, herpetiform, topical-corticosteroid, colchicine, thalidomide, low-level-laser-therapy, omega-3, nutritional-deficiency, pfapa, behcet, autoinflammation, oral-medicine, overview]
 ---
 
+# 재발성 아프타성 구내염 (Recurrent Aphthous Stomatitis, RAS) — 분류·치료 사다리·증후군 중첩 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

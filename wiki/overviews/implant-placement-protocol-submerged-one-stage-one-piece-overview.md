@@ -44,6 +44,8 @@ relations:
     target: liu-2021-clinical-radiographic-performance-one-piece
 ---
 
+# 임플란트 식립 프로토콜 — submerged vs non-submerged, 1-stage vs 2-stage, one-piece vs two-piece 및 micromotion 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

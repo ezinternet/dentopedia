@@ -15,6 +15,8 @@ source_wiki:
   - wiki/occlusion/romanos-2003-bone-implant-interface-loading-conditions-monkey.md
 ---
 
+# 임플란트 안정성 지수 (Implant Stability Quotient, ISQ) 부하 결정 임계값 — Confidence 등급별 매트릭스
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

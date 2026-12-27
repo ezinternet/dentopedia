@@ -15,6 +15,8 @@ evidence_level: synthesis
 source: synthesis
 ---
 
+# 구강 면역매개성 점막질환 — 천포창·유천포창·탈락성 치은염·다형홍반·GvHD·SLE 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

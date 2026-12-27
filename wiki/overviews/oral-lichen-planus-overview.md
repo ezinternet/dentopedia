@@ -13,6 +13,8 @@ source_collection: internal
 tags: [oral-lichen-planus, olp, corticosteroid, topical-corticosteroid, clobetasol, tacrolimus, calcineurin-inhibitor, systemic-comorbidity, sentinel-disease, immune-mediated, erosive-olp, oral-medicine, cochrane, overview]
 ---
 
+# 구강편평태선 (Oral Lichen Planus, OLP) — 진단·치료·전신연관 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -23,6 +23,8 @@ relations:
     note: "that overview flags plasma as early-stability acceleration rather than demonstrated dip elimination (Stacchi 2025 both arms dipped at 21 d), narrowing this cluster's 'no dip' claim from the uncontrolled Kim 2025 cohort"
 ---
 
+# Plasma Surface Treatment of Dental Implants — Evidence Synthesis
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

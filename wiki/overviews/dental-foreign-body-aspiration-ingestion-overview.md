@@ -49,6 +49,8 @@ relations:
     target: dental-medical-emergencies-preparedness-overview
 ---
 
+# Dental Foreign-Body Aspiration & Ingestion — Frequency, Objects, Management Branches, Prevention, and Where the Evidence Stops
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -30,6 +30,8 @@ source_papers:
 tags: [primescan, primescan-2, ios, intraoral-scanner, accuracy, trueness, precision, digital-workflow, cerec, dentsply-sirona, clinical-decision]
 ---
 
+# Overview: Primescan (CEREC) Clinical Performance and Decision Guide
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

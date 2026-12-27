@@ -47,6 +47,8 @@ relations:
     target: cho-2026-prf-bone-regeneration-mechanisms-scoping-review
 ---
 
+# Autologous Platelet Concentrates (PRF/PRP/CGF) Across Periodontal Regeneration — Furcation, Intrabony, Root Coverage Synthesis
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

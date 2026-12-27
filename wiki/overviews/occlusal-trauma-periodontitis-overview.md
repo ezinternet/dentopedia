@@ -16,6 +16,8 @@ source_papers:
 tags: [overview, occlusion, periodontitis, occlusal-trauma, mri, digital-occlusal-analysis]
 ---
 
+# Overview: Occlusal Trauma & Periodontitis
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

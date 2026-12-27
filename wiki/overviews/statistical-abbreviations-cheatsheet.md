@@ -13,6 +13,8 @@ source_collection: internal
 tags: [statistics, cheatsheet, abbreviations, biostatistics, critical-appraisal, p-value, confidence-interval, effect-size, meta-analysis, survival-analysis, diagnostic-accuracy]
 ---
 
+# Statistical Abbreviations Cheatsheet for Dental Literature
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

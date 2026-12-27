@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [dental-erosion, erosive-tooth-wear, etw, enamel, demineralization, titratable-acidity, ph, soft-drinks, citrus, profilometry, prevention, overview]
 ---
 
+# 치아침식(ETW) 병인·산성 챌린지·예방 종합 (Dental Erosion: Etiology / Acid Challenge / Prevention)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

@@ -10,6 +10,8 @@ tags: [degree-of-conversion, light-curing-unit, curing-distance, exposure-mode, 
 source_collection: synthesis
 ---
 
+# Light-Curing Parameters and Degree of Conversion — Distance, Exposure Mode, and Indirect-Restoration Attenuation
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

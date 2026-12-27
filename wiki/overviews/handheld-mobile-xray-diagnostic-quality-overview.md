@@ -16,6 +16,8 @@ relations:
     target: ruiz-2025-handheld-fixed-xray-image-quality-comparison
 ---
 
+# 휴대형 치과 X선 장치 진단 품질 — 요양원 임상 수행 능력 및 고정식 대비 영상 특성
+
 > [!summary] 한국어 핵심요약
 > - **결론**: 핸드헬드 (handheld) X선 장치는 요양원 방문진료 (domiciliary care) 환경에서 진단적으로 적합한 영상을 제공하지만, 고정식 (fixed) 장치와 비교해 밝기 (brightness) 높고 대비 (contrast) 낮은 체계적 차이를 보임 — 임상가는 이를 인지하고 영상 해석 시 window/level 설정을 조정해야 함
 > - **임상 수행 능력**: Nomad Pro 2로 촬영한 127장 중 80% 결함 없음, 치근단 (periapical) 골 구조 진단 가능 86%, 시야각 적합 84% — 독일 표준 기준 충족

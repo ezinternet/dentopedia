@@ -38,6 +38,8 @@ relations:
     target: clear-aligner-indications-limitations
 ---
 
+# Invisalign + iTero: 디지털 워크플로우와 이동 정확도 종합
+
 > [!summary] 한국어 핵심요약
 > - **iTero는 Align Technology 생태계의 전용 스캐너** — 교정의 중 디지털 사용자의 86%가 선택(Christopoulou 2022); 도입 시 Invisalign 시작 건수 +20.71% 증가(Mackay 2017, ITS, 제조사 데이터 — 연관성 수준)
 > - **학습곡선**: iTero는 TRIOS보다 학습속도 빠르지만 평균 스캔 시간은 더 길고, TRIOS는 학습곡선이 느리지만 숙련 후 스캔 시간이 일정함 (Christopoulou 2022)

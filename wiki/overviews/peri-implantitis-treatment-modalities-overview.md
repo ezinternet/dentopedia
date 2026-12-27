@@ -16,6 +16,8 @@ relations:
     target: peri-implantitis-management-overview
 ---
 
+# 임플란트주위염 — 치료 방식 종합 (Mucositis Prevention, Non-Surgical Adjuncts, Surgical Decontamination, Implantoplasty & Reconstruction)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

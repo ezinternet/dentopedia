@@ -13,6 +13,8 @@ source_collection: synthesis
 tags: [behavioral-dentistry, motivational-interviewing, mi, patient-communication, attendance, decision-ladder, overview]
 ---
 
+# Behavioral Dentistry — MI·환자 커뮤니케이션·정기검진 Attendance Decision Ladder
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

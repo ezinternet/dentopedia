@@ -52,6 +52,8 @@ relations:
     target: kumar-2021-marginal-bone-level-changes-meta-analysis
 ---
 
+# Platform Switching — Marginal Bone Preservation Evidence Synthesis (플랫폼 스위칭·변연골 보존 근거 종합)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

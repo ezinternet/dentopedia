@@ -20,6 +20,8 @@ relations:
     target: trigeminal-injury-neuropathic-pain-cascade-overview
 ---
 
+# 삼차신경통·외상후 삼차신경병증 종합 (Trigeminal Neuralgia & Post-traumatic Trigeminal Neuropathy)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

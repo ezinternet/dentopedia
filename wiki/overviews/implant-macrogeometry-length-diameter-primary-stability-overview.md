@@ -32,6 +32,8 @@ relations:
     target: barikani-2013-implant-length-diameter-primary-stability
 ---
 
+# Implant Macrogeometry (Length · Diameter · Insertion Torque) → Primary Stability / ISQ — Determinant Synthesis
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

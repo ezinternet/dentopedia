@@ -10,6 +10,8 @@ source_collection: synthesis
 tags: [oral-surgery, third-molar, impaction, pericoronitis, extraction-indication, corticosteroids, alveolar-osteitis, platelet-rich-fibrin, orthodontic-molar-extraction]
 ---
 
+# Mandibular Third Molar — Impaction Pathology, Extraction Indication & Management (하악 사랑니 — 매복 병리·발치 적응증·관리 종합)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

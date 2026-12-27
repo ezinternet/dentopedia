@@ -16,6 +16,8 @@ source_wiki:
   - wiki/complete-denture/satin-2023-occlusal-vertical-dimension-transfer-cad-cam-dentures.md
 ---
 
+# Complete-Denture Occlusal Vertical Dimension (OVD): Determination, Validity & Consequences — 7-paper synthesis
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

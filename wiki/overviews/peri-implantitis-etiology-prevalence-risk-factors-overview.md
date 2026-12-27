@@ -16,6 +16,8 @@ relations:
     target: peri-implantitis-management-overview
 ---
 
+# 임플란트주위염 — 병인·유병률·보철 설계·외과 위치 위험인자 종합 (Etiology, Prevalence & Risk Factors)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

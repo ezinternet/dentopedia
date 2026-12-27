@@ -16,6 +16,8 @@ evidence_level: synthesis
 source: synthesis
 ---
 
+# 근관충전 길이와 예후: 근거 기반 종합 (Obturation Length & Treatment Outcome)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

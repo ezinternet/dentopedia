@@ -182,6 +182,8 @@ relations:
     target: liu-2025-maxillary-molar-distalization-invisalign-adult
 ---
 
+# 투명교정(Clear Aligner) 적응증·한계 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

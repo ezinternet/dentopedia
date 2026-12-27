@@ -16,6 +16,8 @@ relations:
     target: ponzo-2024-presbygeusia-narrative-review
 ---
 
+# 노년 환자 전신 건강 지표 — 악력(grip strength) 사망 예측력과 미각저하(presbygeusia)
+
 > [!summary] 한국어 핵심요약
 > - **핵심 명제**: 노인 치과 환자에서 악력(Grip Strength, GS)과 미각저하(Presbygeusia)는 각각 독립적이지만 보완적인 전신 건강 지표다 — 하나는 사망률 예측 바이오마커, 다른 하나는 영양·삶의 질 저하의 감각적 뿌리.
 > - **악력 — 규모**: PURE 코호트(n=139,691, 17개국, Leong 2015)와 UK Biobank(n=502,293, Celis-Morales 2018)는 서로 다른 인구에서 동일한 핵심 결과를 제시 — 악력 5 kg 감소당 전사망 위험비(Hazard Ratio, HR) 1.16.

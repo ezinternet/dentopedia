@@ -90,6 +90,8 @@ evidence_level: synthesis
 source: synthesis
 ---
 
+# 상악동거상술 (Sinus Lift) 술식 선택 — 잔존골 높이별 알고리듬과 위험인자 매트릭스
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

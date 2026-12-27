@@ -13,6 +13,8 @@ source_papers:
 tags: [tmj, tmd, retrodiscal-tissue, bilaminar-zone, disc-displacement, ADDWOR, adaptive-remodeling, biomechanics, innervation, T2-mapping, contralateral-joint, overview]
 ---
 
+# Overview: The Retrodiscal Tissue in TMJ Disc Displacement — Not a Brake, but the Compartment That Adapts, Hurts, and Shows Up on MRI
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

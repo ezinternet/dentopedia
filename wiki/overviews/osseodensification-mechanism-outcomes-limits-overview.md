@@ -12,6 +12,8 @@ relations:
     target: osseodensification-clinical-applications
 ---
 
+# 골밀도화 (Osseodensification, OD) — 메커니즘·결과 매트릭스·spine SR 한계 종합 (Mechanism, Outcome Matrix & Evidence Limits)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

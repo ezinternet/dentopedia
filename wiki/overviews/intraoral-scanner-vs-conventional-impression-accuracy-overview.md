@@ -23,6 +23,8 @@ source_papers:
   - wiki/digital-workflow/papazoglou-2019-accuracy-complete-arch-implant-impression.md
 ---
 
+# Intraoral Scanner vs Conventional Impression Accuracy — The Ender Series 2013–2026 and Implant Impression Technique (구강스캐너 vs 전통 인상 정확도 — Ender 연구 13년 시계열과 임플란트 인상 술식)
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

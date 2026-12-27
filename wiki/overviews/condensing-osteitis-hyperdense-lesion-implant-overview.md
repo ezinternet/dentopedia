@@ -10,6 +10,8 @@ papers:
   - implants/survival/kim-2026-dental-implant-osteoporosis-osteosclerosis
 ---
 
+# Implant Placement in Condensing Osteitis and Hyperdense Jaw Lesions: Evidence and Protocol
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

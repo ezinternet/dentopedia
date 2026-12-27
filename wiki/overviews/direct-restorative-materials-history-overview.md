@@ -14,6 +14,8 @@ relations:
     target: ge-2024-gic-clinical-application-restorative-preventive
 ---
 
+# 치과 직접충전재 발달사 — Silicate·Amalgam에서 Composite·Glass Ionomer·Bioactive까지 (Overview)
+
 > [!summary] 한국어 핵심요약
 > - **큰 그림**: 직접충전재(direct restorative material)의 역사는 세 흐름이 얽혀 있다 — ① 심미·수복 흐름(silicate → PMMA → 복합레진(composite resin)), ② 구치부 내구성 흐름(아말감(amalgam)의 100년 지배와 퇴장), ③ 생리활성·불소 흐름(글래스아이오노머(Glass Ionomer, GIC) → alkasite → bioactive resin).
 > - **창시 도약**: Bowen의 **Bis-GMA (1962 특허)** + Buonocore의 **산부식(acid-etch)** 이 심미 직접수복의 출발점. 이전 PMMA 아크릴(1950s)은 수축·독성·약함으로 실패.

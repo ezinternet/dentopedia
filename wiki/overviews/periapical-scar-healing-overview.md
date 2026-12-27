@@ -8,6 +8,8 @@ evidence_level: synthesis
 tags: [periapical-scar, endodontic-failure-differential, surveillance, scar-healing]
 ---
 
+# Periapical Scar Healing: Diagnosis, Epidemiology, and Surveillance
+
 > [!summary] 한국어 핵심요약
 > - 치근단 반흔 (Periapical Scar, PS)은 치근단 염증 병소가 정상 골 재생 대신 치밀 섬유콜라겐 조직 (Fibrous Collagenous Tissue)으로 치유되는 양성 대안 경로 — 치료 실패가 아님
 > - 유병률: 외과적 계열 ~9% (Grung 1990, n=477); 생검 계열 1.6% (Lee 2021, n=445); 외과·비외과 합산 보고 2.5–12% (Kasperek 2023)

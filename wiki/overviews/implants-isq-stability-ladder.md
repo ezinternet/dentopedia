@@ -35,6 +35,8 @@ relations:
     note: "clinical, two-time-point extension of the RFA-vs-DCA device comparison first tested in vitro by Lee 2024 — same device pair, immediate flapless molars"
 ---
 
+# Implant Stability Quotient (ISQ / RFA) — Measurement·Threshold·Loading Decision Ladder
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

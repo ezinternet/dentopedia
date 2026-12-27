@@ -18,6 +18,8 @@ relations:
 tags: [root-analogue-implant, rai, custom-implant, immediate-implant, cad-cam, additive-manufacturing, dmls, zirconia-implant, titanium-implant, marginal-bone-loss, esthetics, soft-tissue, forced-orthodontic-extrusion, fracture, experimental]
 ---
 
+# 근관유사 임플란트 (Root-Analogue Implants, RAI) — 근거·재료·적응증 종합
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

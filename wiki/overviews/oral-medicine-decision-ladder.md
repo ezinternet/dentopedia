@@ -24,6 +24,8 @@ relations:
     target: damario-2025-recurrent-aphthous-stomatitis-treatments-review
 ---
 
+# Oral Medicine — OPMD·OLP·BMS·OMS Decision Ladder
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약

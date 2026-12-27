@@ -21,6 +21,8 @@ source_wiki:
   - wiki/local-anesthesia/becker-2012-local-anesthetics-pharmacological-considerations.md
 ---
 
+# 치과 논문에 자주 쓰이는 단위 레퍼런스 (Common Units in Dental Research) — 빈도순 + 임계값 매트릭스
+
 ## 한국어 핵심요약
 
 > [!summary] 한국어 핵심요약
