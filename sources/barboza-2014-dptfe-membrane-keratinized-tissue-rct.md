@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-RCT (n not specified in abstract) evaluating intentionally exposed nonexpanded d-PTFE membranes versus control for keratinized tissue (KT) augmentation prior to implant placement.
+RCT of 30 mandibular posterior extraction sockets (30 patients) comparing an intentionally exposed dense PTFE (d-PTFE) membrane, removed at 28 days, with no membrane, measuring keratinized tissue (KT) before implant placement.
 
-Test group gained 7.06 ± 2.63 mm KT at 60 days and 6.6 ± 2.84 mm at 90 days, versus control 2.46 ± 1.59 mm and 1.40 ± 1.40 mm — a clinically significant difference.
+KT was measured across the ridge as buccal plus lingual tissue. It increased by 7.06 ± 2.63 mm at 60 days and 6.6 ± 2.84 mm at 90 days with the membrane, versus 2.46 ± 1.59 and 1.40 ± 1.40 mm without. Absolute KT differed between groups at 60 and 90 days (P < 0.05) and not at baseline (P = 0.60).
 
-d-PTFE membranes used as an open-healing barrier predictably augment KT width before implant placement, offering a lower-morbidity alternative to soft-tissue grafting.
+These gains include tissue formed over the healed socket and are not a one-sided KT width. There was no soft tissue graft arm, and follow-up ended at 90 days.
 
 ## 세줄요약
 
-비노출 d-PTFE 막의 의도적 노출(open-healing)이 임플란트 식립 전 각화치은(KT) 증대에 미치는 효과를 평가한 RCT.
+하악 구치부 발치와 30개(30명)에서 의도적으로 노출시킨 고밀도 PTFE(d-PTFE) 차단막(28일에 제거)과 차단막 없는 경우를 비교하고, 임플란트 식립 전 각화조직(KT)을 잰 RCT.
 
-시험군 KT 증가: 60일 7.06 ± 2.63 mm, 90일 6.6 ± 2.84 mm; 대조군: 60일 2.46 mm, 90일 1.40 mm로 유의한 차이.
+KT는 협측과 설측을 합쳐 치조제를 가로질러 쟀다. 차단막군은 60일 7.06 ± 2.63 mm, 90일 6.6 ± 2.84 mm 늘었고 대조군은 2.46 ± 1.59, 1.40 ± 1.40 mm 늘었다. 군 간 KT 절대값은 60일과 90일에 유의하게 달랐고(P < 0.05) 처음에는 차이가 없었다(P = 0.60).
 
-d-PTFE 막의 개방치유 사용이 임플란트 전 KT를 예측 가능하게 증가시켜 연조직이식 대비 낮은 이환율의 대안이 된다.
+이 증가분에는 아문 발치와 위에 생긴 조직이 포함되므로 한쪽 KT 폭으로 읽으면 안 된다. 연조직 이식군은 없고 추적은 90일까지다.
 
 ## 1. Document Information
 - Journal: Implant Dentistry 2014;23(3):289–294
@@ -36,22 +36,29 @@ d-PTFE 막의 개방치유 사용이 임플란트 전 KT를 예측 가능하게 
 - DOI: 10.1097/ID.0000000000000060
 
 ## 2. Key Contributions
-- Quantifies KT gain from an intentionally exposed (open-healing) d-PTFE membrane
-- Positions a barrier membrane as a soft-tissue (KT) augmentation tool, not only GBR
-- RCT-level evidence for a low-morbidity alternative to grafting for KT
+
+- KT gain after open healing with an exposed d-PTFE membrane, against a no-membrane control.
 
 ## 3. Methodology and Architecture
-- Design: RCT, test (d-PTFE membrane) vs control.
-- Outcome: increase in zone of keratinized tissue at 60 and 90 days.
+
+- 30 patients, 15 sockets per group, mandibular posterior teeth; smokers and patients with systemic disease excluded.
+- No biomaterial in sockets with intact walls; membrane removed at 28 days.
+- KT at baseline: buccal plus lingual. At follow-up: from the buccal to the lingual mucogingival line.
 
 ## 4. Key Results and Benchmarks
-- Test group KT increase: 7.06 ± 2.63 mm (60 d), 6.6 ± 2.84 mm (90 d).
-- Control group KT increase: 2.46 ± 1.59 mm (60 d), 1.40 ± 1.40 mm (90 d).
-- Conclusion: nonexpanded d-PTFE can predictably increase KT zone in preparation for implant placement.
+
+| KT gain (buccal plus lingual) | d-PTFE | Control |
+|---|---|---|
+| 60 days | 7.06 ± 2.63 mm | 2.46 ± 1.59 mm |
+| 90 days | 6.6 ± 2.84 mm | 1.40 ± 1.40 mm |
+
+- The significance test compared absolute KT at each time, not the gains. Baseline means were 11.13 and 8.6 mm (P = 0.60).
+- No unusual pain, abscess, swelling or allergic reaction was reported.
 
 ## 5. Limitations and Future Work
-- Small clinical trial; short follow-up (90 d).
-- KT measured short-term; long-term stability not reported.
+
+- Small trial, 90 days; no soft tissue graft comparison.
+- The measure includes tissue over the healed socket.
 
 ## 6. Related Work
 - [[bone-regeneration/ridge-preservation/park-2016-hidden-x-suture-ridge-preservation]] — KT preservation via suture technique in ARP

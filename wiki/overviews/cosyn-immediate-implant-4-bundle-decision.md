@@ -136,7 +136,7 @@ Cosyn 4편은 *각 변수의 독립 효과*만 평가한다. 4변수 모두 동�
 
 **Stagnaro-Borgia 2022 (rct)** — SG 자가골 (결절) vs 이종골 1년. 치조제 두께 변화 <0.5 mm로 두 재료 유의차 없음 (n=31). → SG의 *재료 선택*은 결과에 큰 차이 없음 — 술자 친숙도·환자 부담 기준으로 선택. [확인]
 
-**Bajaj 2025 (rct, n=40, 12mo)** — SG (CGF-enriched bone graft) + IP. 시험군이 RW·VD·JS·RA·Testori 심미점수 모두 유의 우위. → SG + IP 조합 effect 강화. [확인]
+**Bajaj 2025 (rct, n=40, 12mo)** — SG (CGF-enriched bone graft) + IP. 협측 간격이 더 많이 메워짐(2.34→0.43 vs 2.20→1.45 mm), 12개월 폭(4 mm 지점) 9.80 vs 8.22 mm, Testori 8.49 vs 7.96 (p = 0.048). 단 시험군은 처음부터 치조제가 넓고(9.97 vs 8.57 mm, p = 0.002) 협측골이 두꺼워 폭 결과의 해석이 제한되고, CGF와 이식재 효과를 나눌 수 없음. → SG + IP에 유리한 신호이나 확증은 아님. [확인]
 
 **Azadi 2025 (NMA, 21 RCT)** — 연조직 graft material 직접·간접 비교. CTG는 STT 증가에서만 유의; SUCRA 순위 CTG가 MIBL/KTW/STT/PH/MGML 1위. 단층 이종 콜라겐 매트릭스가 PES 1위. → *CTG의 우위가 통계적으로는 marginal*; thin biotype이 아니면 이종 collagen matrix로 대체 가능. [확인]
 

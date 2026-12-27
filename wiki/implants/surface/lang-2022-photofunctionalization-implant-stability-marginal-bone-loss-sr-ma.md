@@ -93,7 +93,7 @@ This is the first evidence-based synthesis of the **clinical** effects of UV pho
 Photofunctionalization significantly accelerates the *rate* of establishing implant stability (OSI) and improves absolute stability at 2 months; effects at other timepoints and on MBL are non-significant. Qualitatively, the benefit is largest in poor-quality bone and complex/staged cases.
 
 ## Related Papers
-- [[implants/isq/seol-2017-uv-implant-resonance-frequency-early-loading]] — reinforces: single-cohort case reports of rapid early ISQ rise without a stability dip; this SR+MA gives meta-analytic backing to that early-stability signal (significant OSI).
+- [[implants/isq/seol-2017-uv-implant-resonance-frequency-early-loading]] — related: uncontrolled case reports with mixed early ISQ courses (some sites rose, others fell); the pooled OSI result here does not rest on them.
 - [[implants/surface/hirota-2020-uv-photofunctionalization-dental-implant-7year]] — reinforces: 7-year prospective clinical UV-PF data (ISQ +21.9 in complex cases); consistent with the OSI/stability findings here.
 - [[implants/surface/plasma/pesce-2020-photo-plasma-activation-titanium-sr-ma]] — extends: earlier SR+MA pooling photo- AND plasma-activation together; Lang isolates UV photofunctionalization alone.
 - [[implants/surface/park-2025-uv-photofunctionalization-osseointegration-soft-tissue]] — narrative synthesis of UV-PF across bone/soft-tissue/bacterial interfaces.

@@ -15,48 +15,49 @@ tags: [osseodensification, RCT, double-blind, low-quality-bone, D3, D4, healing-
 
 ## Three-line Summary
 
-Double-blind RCT (n=16 patients, 55 implants) comparing osseodensification (OD, Densah CCW healing-chamber) vs standard undersized drilling in Misch D3/D4 low-quality bone sites.
+Double-blind RCT (55 implants) comparing osseodensification (OD) with conventional drilling in low-quality (D3/D4) maxillary bone. The abstract gives 16 subjects, but the Results and Table 2 give 30 participants (14 OD, 16 conventional).
 
-OD significantly raised insertion torque (39.0±6.4 vs 32.0±3.4 Ncm, p<0.001), but ISQ at placement (67.1 vs 65.5) and at 6 months (74.0 vs 73.3) and implant survival were equivalent between groups (p>0.05 for all).
+Insertion torque was higher with OD (39.0 ± 6.4 vs 32.0 ± 3.4 Ncm, p < 0.001). ISQ did not differ significantly at placement (67.1 vs 65.5) or 6 months (74.0 vs 73.3). Implant survival at 6 months was 100% in both groups; success, defined by stability allowing immediate restoration, was 96.6% vs 86.6% (p < 0.001).
 
-OD is a viable alternative for low-density bone — it increases insertion torque but not ISQ or survival; the small patient count (n=16) inflates precision due to clustering.
+Four implants in the conventional group and one in the OD group were excluded after randomization because of low torque and replaced with wider implants, which affects the torque and ISQ comparison. No equivalence test was performed.
 
 ## 세줄요약
 
-이중맹검 무작위대조시험 (Randomized Controlled Trial, RCT), n=16명/55 임플란트 — Misch D3/D4 저밀도골에서 골밀도화 (Osseodensification, OD) vs 표준 언더사이즈 드릴링 비교.
+저밀도(D3/D4) 상악골에서 골밀도화(Osseodensification, OD)와 일반 드릴링을 비교한 이중눈가림 RCT(임플란트 55개). 초록은 16명이라 적었지만 결과와 표 2는 30명(OD 14명, 일반 16명).
 
-OD군 삽입토크 유의하게 높음 (39.0±6.4 vs 32.0±3.4 Ncm, p<0.001); 임플란트 안정성 지수 (Implant Stability Quotient, ISQ)는 식립 시(67.1 vs 65.5) 및 6개월 (74.0 vs 73.3) 모두 동등(p>0.05), 생존율도 동등.
+삽입토크는 OD가 높았다(39.0 ± 6.4 대 32.0 ± 3.4 Ncm, p < 0.001). ISQ는 식립 시(67.1 대 65.5)와 6개월(74.0 대 73.3) 모두 유의차 없음. 6개월 생존율은 양군 100%, 즉시 수복이 가능한 안정성으로 정의한 성공률은 96.6% 대 86.6%(p < 0.001).
 
-OD는 저밀도골에서 실용적 대안이나 ISQ·생존율 우월성 없음; 환자 16명의 군집 효과로 정밀도 과대평가 가능 — 장기 추적 부재.
+무작위배정 뒤 낮은 토크 때문에 일반군 4개, OD군 1개가 더 굵은 임플란트로 바뀌며 제외되어 토크·ISQ 비교에 영향을 준다. 동등성 검정은 하지 않았다.
 
 ## Summary
-This double-blind RCT compared osseodensification (OD, Densah burs CCW, osteotomy wider than implant core — the "healing chamber" preparation) against standard undersized drilling in 16 patients with Misch D3 or D4 bone quality. Across 55 implants (G1 OD n = 29; G2 standard n = 26), insertion torque, ISQ at placement, ISQ at 6 months, and survival were assessed.
 
-Insertion torque was significantly higher with OD (39.0 ± 6.4 vs 32.0 ± 3.4 Ncm, p < 0.001). ISQ values were statistically indistinguishable between groups at both timepoints (placement 67.1 vs 65.5; 6 months 74.0 vs 73.3; p > 0.05 both). Within both groups, ISQ rose significantly from placement to 6 months (p < 0.001), consistent with successful secondary stability. Survival at 6 months was equivalent. Authors conclude OD enables the healing-chamber concept in low-quality bone "without reduction in implant stability." Practically, the data support equivalence on ISQ/survival with a modest IT advantage — not a decisive superiority claim.
-
-## Key Contributions
-- First double-blind RCT comparing OD vs standard undersized drilling specifically in D3/D4 bone.
-- OD raises insertion torque (~7 Ncm) but does not change ISQ at placement or 6 months.
-- Both groups achieve similar successful osseointegration (significant within-group ISQ gain) and equivalent 6-month survival.
-- Supports OD as a viable alternative — not a clear winner — for low-quality bone implant placement.
+Double-blind RCT (55 implants) comparing osseodensification (OD) with conventional drilling in low-quality (D3/D4) maxillary bone. The abstract gives 16 subjects, but the Results and Table 2 give 30 participants (14 OD, 16 conventional). Insertion torque was higher with OD (39.0 ± 6.4 vs 32.0 ± 3.4 Ncm, p < 0.001). ISQ did not differ significantly at placement (67.1 vs 65.5) or 6 months (74.0 vs 73.3). Implant survival at 6 months was 100% in both groups; success, defined by stability allowing immediate restoration, was 96.6% vs 86.6% (p < 0.001).
 
 ## Methodology
-Sixteen patients with D3 or D4 bone (Misch classification) were randomized; outcome assessor and patient blinded (surgeon unblinded by necessity). G1: Densah burs in CCW, osteotomy intentionally wider than implant core (healing-chamber). G2: standard undersized drilling (final drill narrower than implant thread). Outcomes: insertion torque (Ncm) and ISQ at placement, ISQ + survival at 6 months. Comparisons by independent-sample t-test between groups; paired test within groups; significance at p < 0.05.
+
+- Randomized, described as double-blind; who was blinded is not stated beyond the CBCT evaluator having no contact with patients.
+- Maxillary sites (premolar, canine, central incisor) with D3/D4 bone.
+- G1: OD (Densah burs, counterclockwise). G2: conventional drilling. 55 implants (29 and 26).
+- Implants above 30 Ncm with ISQ above 60 received immediate non-occluding provisionals.
+- Outcomes: insertion torque, ISQ at placement and 6 months, survival, success.
 
 ## Results
-- Insertion torque: G1 39.0 ± 6.4 Ncm vs G2 32.0 ± 3.4 Ncm, p < 0.001.
-- ISQ at placement: G1 67.1 ± 3.2 vs G2 65.5 ± 2.7, p > 0.05.
-- ISQ at 6 months: G1 74.0 ± 3.6 vs G2 73.3 ± 3.2, p > 0.05.
-- Within-group ISQ gain placement → 6 months: significant in both groups (p < 0.001).
-- 6-month implant survival: equivalent between groups (p > 0.05).
+
+| Outcome | OD | Conventional | p |
+|---|---|---|---|
+| Insertion torque | 39.0 ± 6.4 Ncm | 32.0 ± 3.4 Ncm | < 0.001 |
+| ISQ at placement | 67.1 ± 3.2 | 65.5 ± 2.7 | > 0.05 |
+| ISQ at 6 months | 74.0 ± 3.6 | 73.3 ± 3.2 | > 0.05 |
+| Survival at 6 months | 100% | 100% | > 0.05 |
+| Success (stability allowing immediate restoration) | 96.6% | 86.6% | < 0.001 |
+
+- ISQ rose from placement to 6 months in both groups (p < 0.001).
 
 ## Limitations
-- Only 16 patients despite 55 implants — multiple implants per patient introduces clustering; reported precision is optimistic.
-- Short follow-up (6 months); no MBL or long-term survival.
-- Surgeon unblinded by necessity; outcome bias possible at IT recording.
-- "Healing chamber" gap inferred from drilling geometry, not directly measured radiographically or histologically.
-- IT difference (~7 Ncm) is statistically significant but the clinically relevant ISQ — more correlated with osseointegration outcome — was identical between groups.
-- Living-document note: the abstract's headline ("OD enables the healing chamber without reduction in stability") is supported by ISQ equivalence; the simultaneous IT increase is interesting but somewhat at odds with the "healing chamber = gap = lower IT" rationale and deserves cautious interpretation.
+
+- Participant number is inconsistent: 16 in the abstract, 30 in the Results and Table 2.
+- Five implants with low torque (4 conventional, 1 OD) were excluded after randomization.
+- 6-month follow-up; no equivalence or non-inferiority design; several implants per patient.
 
 ## Related Papers
 - [[implants/osseodensification/huwais-2017-novel-osseous-densification-osteotomy-primary-stability]] — origin of OD concept.

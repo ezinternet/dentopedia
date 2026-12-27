@@ -81,7 +81,7 @@ ISQ와 삽입토크(IT)는 보완 지표(상관 r=0.44, I²>90%, Tisci 2026 SR+M
 
 핵심 명제 4개:
 1. **ISQ ≥70 (식립 시) 또는 ≥65 (4-6주 healing 후) — early/immediate loading 임계** — Andersson 2019 + Bavetta 2024 (본 sub-cat의 spine). [확인]
-2. **Osstell vs Periotest 상관성 우수, 임상에서 호환 가능. Osstell 1차 추천 (수치 직관적)** — Al-Jetaily 2010, Zix 2008. Anycheck(IST/DCA)도 Osstell과 같은 상승 궤적을 그리며 즉시 구치에서 골유착 후 일치도 92.3%에 도달하나, 일치한계 ≈±10 때문에 **상호교환 불가·동일 기기 종단 추적** — Lee 2024(체외) → Cha 2026(임상, 즉시 구치 2시점). [확인]
+2. **Osstell을 1차로. 체외 실험에서 Osstell이 단단한·무른 계면 모두에서 더 믿을 만했고, Periotest는 안정성이 낮을수록 신뢰도가 올라감** — Al-Jetaily 2010(체외, 실패·부하 자료 없음), Zix 2008. Anycheck(IST/DCA)도 Osstell과 같은 상승 궤적을 그리며 즉시 구치에서 골유착 후 일치도 92.3%에 도달하나, 일치한계 ≈±10 때문에 **상호교환 불가·동일 기기 종단 추적** — Lee 2024(체외) → Cha 2026(임상, 즉시 구치 2시점). [확인]
 3. **Cortical bone 두께·macro-design (tapered·platform)이 ISQ의 주 결정인자. 길이·직경은 상대적으로 약함** — Chatvaratthana 2017, Nandini 2022, Shiffler 2016. 반대 신호: Stoilov 2023(인공골)은 직경·길이가 삽입토크를 크게 높였고 디자인 효과는 작았다. [확인]
 4. **SmartPeg 조임 토크의 영향은 엇갈린다 — 2–11 Ncm에서 차이 없음(Kästel 2019), 손조임이 6 Ncm보다 평균 2.05점 낮음(Naughton 2023).** 마운트 사용으로 일정하게 조이면 충분하다. [확인]
 

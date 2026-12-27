@@ -7,23 +7,27 @@ category: [drug/anticoagulants]
 pdf_path: /Users/oracleneo/llm-wiki/papers/renda-2006-celecoxib-ibuprofen-aspirin-antiplatelet.pdf
 pdf_filename: renda-2006-celecoxib-ibuprofen-aspirin-antiplatelet.pdf
 source_collection: external
+full_text: false
 ---
+
+
+abstract-only — publisher landing/abstract page, full text not retrieved
 
 ## Three-line Summary
 
-Placebo-controlled RCT in 24 OA + stable IHD patients on aspirin 100 mg: ibuprofen
+Placebo-controlled randomized study in 24 patients with osteoarthritis and stable ischemic heart disease taking aspirin 100 mg daily, given celecoxib 200 mg twice daily, ibuprofen 600 mg three times daily or placebo for 7 days.
 
-600 mg TID significantly raised serum TXB2 and platelet aggregation (aspirin effect abolished); celecoxib
+Ibuprofen raised median serum TXB2 to 19.13 ng/mL (range 1–47.5; baseline 1.65; p < 0.001) and increased platelet aggregation, showing interference with aspirin. Celecoxib did not interfere with platelet COX-1 inhibition, despite comparable COX-2 suppression ex vivo.
 
-200 mg BID had no effect on platelet COX-1 inhibition despite equivalent COX-2 suppression.
+Outcomes were laboratory measures over 7 days. The abstract reports no cardiovascular events and did not study acetaminophen or dental patients. Based on the abstract only.
 
 ## 세줄요약
 
-Placebo-controlled 무작위 대조 시험 (RCT) in 24 OA + stable IHD patients on aspirin 100 mg: ibuprofen
+안정형 허혈성 심질환이 있고 아스피린 100 mg을 매일 복용하는 골관절염 환자 24명에게 세레콕시브 200 mg 1일 2회, 이부프로펜 600 mg 1일 3회, 위약을 7일간 준 위약 대조 무작위 연구.
 
-600 mg TID significantly raised serum TXB2 and platelet aggregation (aspirin effect abolished); celecoxib
+이부프로펜은 혈청 TXB2 중앙값을 19.13 ng/mL(범위 1–47.5, 기저 1.65, p < 0.001)로 올리고 혈소판 응집을 늘려 아스피린 작용을 방해했다. 세레콕시브는 COX-2 억제 정도가 비슷했지만 혈소판 COX-1 억제를 방해하지 않았다.
 
-200 mg BID had no effect on platelet COX-1 inhibition despite equivalent COX-2 suppression.
+7일간의 검사 수치 결과다. 초록에는 심혈관 사건이 보고되지 않았고 아세트아미노펜이나 치과 환자는 연구 대상이 아니었다. 초록만 보유.
 
 ## 1. Document Information
 - **Journal**: Clinical Pharmacology & Therapeutics 2006;80:264–74
@@ -31,42 +35,24 @@ Placebo-controlled 무작위 대조 시험 (RCT) in 24 OA + stable IHD patients 
 - **First published**: 02 September 2006
 - **Study type**: Placebo-controlled, randomized study
 
-## 2. Key Contributions
-- Translated the Catella-Lawson 2001 findings from healthy volunteers to a real clinical population: patients with both OA (requiring analgesics) and stable IHD (requiring aspirin for cardioprotection)
-- Confirmed ibuprofen 600 mg TID interferes with aspirin 100 mg daily in this high-risk population
-- Demonstrated that celecoxib 200 mg BID, despite achieving equivalent COX-2 suppression (≥70% inhibition of LPS-stimulated PGE2), does NOT interfere with platelet COX-1 inhibition by aspirin
-- Provided detailed pharmacodynamic data: serum TXB2 levels, platelet aggregation (AA-induced and ADP-induced), and platelet function analyzer (PFA-100) occlusion time
-
 ## 3. Methodology and Architecture
-- **Population**: 24 patients on long-term aspirin 100 mg daily for IHD (stable), also diagnosed with osteoarthritis
-- **Design**: Placebo-controlled, randomized, three-arm crossover
-- **Interventions**: 
-  - Celecoxib 200 mg twice daily for 7 days
-  - Ibuprofen 600 mg three times daily for 7 days
-  - Placebo for 7 days
-- **Primary outcome**: Serum TXB2 (index of platelet COX-1 activity)
-- **Additional outcomes**: 
-  - Platelet aggregation (arachidonic acid–induced and ADP-induced)
-  - PFA-100 time to form occlusive thrombus (platelet function analyzer)
-  - Urinary 11-dehydro-TXB2 (index of systemic thromboxane biosynthesis)
-  - LPS-stimulated PGE2 generation (COX-2 activity ex vivo)
+
+- 24 patients with osteoarthritis and stable ischemic heart disease on aspirin 100 mg daily.
+- Placebo-controlled, randomized: celecoxib 200 mg twice daily, ibuprofen 600 mg three times daily, or placebo for 7 days. The abstract does not describe a crossover.
+- Serum TXB2, platelet aggregation, PFA-100, urinary 11-dehydro-TXB2, LPS-stimulated PGE2.
 
 ## 4. Key Results and Benchmarks
-- **Ibuprofen group, day 7 (before morning dose)**: median serum TXB2 19.13 ng/mL [range 1–47.5] — significantly elevated vs baseline 1.65 ng/mL [0.55–79.8] (p < .001)
-- **Ibuprofen group, 24 h after aspirin co-administration**: serum TXB2 22.28 ng/mL [4.9–44.4] — still significantly elevated (p < .001)
-- **Ibuprofen group**: significant increase in AA-induced platelet aggregation (p < .01), ADP-induced aggregation (p < .05), and decrease in PFA-100 occlusion time (p < .01)
-- **Celecoxib group**: serum TXB2 and platelet aggregation not significantly different from placebo — full aspirin antiplatelet effect preserved
-- **Placebo group**: baseline aspirin inhibition maintained throughout 7 days
-- **COX-2 inhibition**: ibuprofen ≥80% and celecoxib ≥70% suppression of LPS-PGE2 (comparable at steady state)
-- **Urinary 11-dehydro-TXB2**: not significantly affected in either drug group (reflecting systemic, not just platelet, TXB2 production)
-- Conclusion: COX-2 selectivity is the key determinant of whether an NSAID interferes with aspirin's platelet COX-1 inhibition
+
+- Ibuprofen: median TXB2 19.13 ng/mL (range 1–47.5) on day 7 vs 1.65 at baseline (p < 0.001); aggregation higher with arachidonic acid (p < 0.01) and ADP (p < 0.05); PFA-100 occlusion time shorter (p < 0.01).
+- Celecoxib: no interference with aspirin's inhibition of platelet COX-1.
+- COX-2 inhibition: at least 70% with celecoxib and at least 80% with ibuprofen.
+- Urinary 11-dehydro-TXB2 did not change significantly.
 
 ## 5. Limitations and Future Work
-- Small sample (n=24); limited statistical power for secondary outcomes
-- 7-day treatment; longer co-administration not assessed
-- Patients were already on chronic aspirin; the interaction may differ for patients initiating aspirin concurrently
-- Ibuprofen dose (600 mg TID) is at the higher therapeutic range; lower doses may behave differently
-- Only one COX-2 inhibitor (celecoxib) tested
+
+- Laboratory outcomes only; 24 patients, 7 days; no cardiovascular events.
+- Two drugs tested; findings do not extend to other analgesics.
+- Only the abstract is held.
 
 ## 6. Related Work
 - Catella-Lawson 2001 (NEJM): foundational human pharmacodynamic study; ibuprofen vs. rofecoxib/diclofenac/APAP

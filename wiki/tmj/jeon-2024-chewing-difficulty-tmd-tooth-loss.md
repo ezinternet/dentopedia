@@ -75,4 +75,4 @@ This cross-sectional study from Pusan National University Hospital (Korea) compa
 ## Related Papers
 
 - [[tmj/pigozzi-2021-quality-of-life-tmd-sr-ma]] — SR+MA showing TMD patients have significantly worse quality of life than asymptomatic controls (SMD 0.59–1.06 across subtypes); this study's SRI/ISI findings add stress- and sleep-specific granularity to that QoL burden, though without an asymptomatic control arm.
-- [[tmj/valesan-2021-tmd-prevalence-sr-ma]] — SR+MA establishing 1.5–2× female predominance in painful TMD globally; this study's TMD group (77.4% women) is consistent with that pattern and extends it to stress/insomnia outcomes.
+- [[tmj/valesan-2021-tmd-prevalence-sr-ma]] — SR+MA of TMJ-disorder prevalence (31.1% in adults); its abstract reports no sex comparison, so it does not explain the 77.4% women in this study's TMD group.

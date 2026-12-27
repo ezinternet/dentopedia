@@ -15,30 +15,23 @@ tags: [short-implants, bone-augmentation, atrophic-mandible, marginal-bone-loss,
 
 ## Three-line Summary
 
-Umbrella review (phase 1: 21 SRs/MAs via AMSTAR-2) + meta-analysis (phase 2: 15 primary studies, 281 patients, 595 implants; 1–8 years) comparing short implants (<10 mm) in native bone vs regular implants (≥10 mm) placed after bone augmentation in the atrophic posterior mandible.
+Umbrella review (21 systematic reviews) plus meta-analysis of 15 reports (14 RCT reports and one cohort, mostly repeated follow-ups of a few Italian private-practice cohorts; 281 patients, 595 implants) comparing short implants (5 to 6.6 mm) with regular implants (9 to 15 mm) in augmented posterior mandible.
 
-Short implants may reduce implant failure at 1 year, MBL at 3/5/8 years, and biological complications at all time points vs regular implants placed after augmentation; patients also tended to prefer short implants; prosthetic complications did not differ.
+Implant failure was lower with short implants at 1 year only (RR 0.33, low certainty), with no difference at 3, 5 or 8 years (very low certainty) or overall (RR 0.70, 0.43–1.13). Marginal bone loss at 3, 5 and 8 years favoured short implants. Biological complications were lower at all time points for 6 to 8.5 mm implants, but not at 3 and 5 years for 4 to <6 mm implants.
 
-GRADE certainty is very low to low throughout — conclusions are provisional; the primary studies carry high risk of bias and short implant definitions vary (4–10 mm), but the findings support short implants as a valid graft-avoidance first-line option in atrophic posterior mandible.
+The authors say the evidence only partially supports short implants and advise weighing patient needs. Risk of bias was high in the primary studies.
 
 ## 세줄요약
 
-우산형 리뷰(Umbrella Review; 1단계: SR/MA 21편 AMSTAR-2 평가) + 메타분석(2단계: 1차 연구 15편, 환자 281명, 임플란트 595개; 추적 1–8년) — 위축 하악 구치부에서 단임플란트(Short Implant, <10 mm, 자연골) vs 표준 임플란트(Regular Implant, ≥10 mm, 골증대 후) 비교.
+위축된 하악 구치부에서 짧은 임플란트(5–6.6 mm)와 골증대 후 일반 임플란트(9–15 mm)를 비교한 우산 고찰(체계적 고찰 21편)과 메타분석(15편: RCT 보고 14편·코호트 1편, 대부분 이탈리아 개원가 몇 개 코호트의 반복 추적, 281명, 595개).
 
-단임플란트가 1년 임플란트 실패·3/5/8년 변연골소실(Marginal Bone Loss, MBL)·전 기간 생물학적 합병증 감소 경향; 환자 선호도도 단임플란트 우호; 보철적 합병증은 차이 없음.
+임플란트 실패는 1년에만 짧은 임플란트가 적었고(RR 0.33, 확실성 낮음) 3·5·8년(확실성 매우 낮음)과 전체(RR 0.70, 0.43–1.13)에서는 차이가 없었다. 변연골 소실은 3·5·8년에 짧은 쪽이 유리했다. 생물학적 합병증은 6–8.5 mm에서는 전 시점에 적었지만, 4–6 mm 미만에서는 3년과 5년에 차이가 없었다.
 
-GRADE 근거 수준 매우 낮음–낮음 — 결론은 잠정적; 1차 연구 비뚤림 위험 높고 단임플란트 정의(4–10 mm) 불일치하나, 위축 하악구치부에서 골증대 회피 1차 선택지로 단임플란트를 지지.
+저자는 근거가 부분적으로만 짧은 임플란트를 지지한다며 환자 요구를 따져 정하라고 한다. 일차 연구의 비뚤림 위험이 높다.
 
 ## Summary
-Umbrella review + meta-analysis comparing **short implants (<10 mm)** placed in native bone vs. **regular implants (≥10 mm)** placed after bone augmentation (BA) in the atrophic posterior mandible. Based on 595 implants and 281 patients from 15 primary studies (all Italian RCTs/cohort), short implants may offer comparable or superior outcomes with less morbidity.
 
-## Key Contributions
-- Short implants **may reduce implant failure** at 1-year vs. regular+BA
-- Short implants **may reduce MBL** at 3, 5, and 8 years
-- Short implants **likely reduce biological complications** at all follow-up timepoints
-- Bone height correlates with MBL and complication rate — lower native bone = worse outcomes for both groups
-- Patients tend to **prefer short implants** (less surgery, faster recovery, lower cost)
-- Overall evidence certainty: **very low to low** (GRADE) — conclusions are provisional
+Umbrella review (21 systematic reviews) plus meta-analysis of 15 reports (14 RCT reports and one cohort, mostly repeated follow-ups of a few Italian private-practice cohorts; 281 patients, 595 implants) comparing short implants (5 to 6.6 mm) with regular implants (9 to 15 mm) in augmented posterior mandible. Implant failure was lower with short implants at 1 year only (RR 0.33, low certainty), with no difference at 3, 5 or 8 years (very low certainty) or overall (RR 0.70, 0.43–1.13). Marginal bone loss at 3, 5 and 8 years favoured short implants. Biological complications were lower at all time points for 6 to 8.5 mm implants, but not at 3 and 5 years for 4 to <6 mm implants.
 
 ## Methodology
 - **Design**: Umbrella review (phase 1: 21 SR/MAs via AMSTAR-2) + meta-analysis of 15 primary studies (phase 2)
@@ -49,19 +42,26 @@ Umbrella review + meta-analysis comparing **short implants (<10 mm)** placed in 
 
 ## Results Summary
 
-| Outcome | Short vs. Regular+BA | Certainty |
+| Outcome (short vs regular in augmented bone) | Result | GRADE certainty |
 |---|---|---|
-| Implant failure (1 yr) | Favors short | Very low |
-| MBL (3, 5, 8 yr) | Favors short | Low |
-| Biological complications (1–8 yr) | Favors short | Low |
-| Patient preference | Favors short | Low |
-| Prosthetic complications | No difference | Very low |
+| Implant failure, 1 year | RR 0.33, favours short | Low |
+| Implant failure, 3 years | No difference | Very low |
+| Implant failure, 5 years | RR 1.18 (0.50–2.79) | Very low |
+| Implant failure, 8 years | RR 1.69 (0.42–6.78) | Very low |
+| Implant failure, all pooled | RR 0.70 (0.43–1.13), p = 0.14 | — |
+| Biological complications, 6–8.5 mm | Lower at 1, 3, 5, 8 years | Moderate |
+| Biological complications, 4 to <6 mm | 3 years RR 0.66 (0.39–1.09); 5 years RR 0.77 (0.42–1.42) | Very low |
+| Marginal bone loss, 3, 5, 8 years | Favours short | — |
+| Prosthetic complications | No difference | — |
 
-## Clinical Takeaways
-- In atrophic posterior mandible, **short implants are a valid first-line alternative** to BA + regular implants
-- Avoids BA morbidity (complication rate for GBR: 5.8–27.3%; bone blocks: 2.5–100%)
-- Lower bone height → worse prognosis for both groups; consider patient selection carefully
-- Short implant definition inconsistency (4–10 mm) makes direct comparisons across studies difficult
+- Patient preference for short implants comes from one split-mouth RCT (20 patients, 1 month after loading); no reasons and no cost data were reported.
+- Meta-regression: greater basal bone height was associated with less bone loss and fewer biological complications around regular implants in augmented bone.
+
+## Limitations
+
+- The 15 reports come from about six patient cohorts, all in private practice in Italy.
+- High risk of bias in primary studies; most included reviews rated low or critically low.
+- Only 5 to 6.6 mm short implants were tested.
 
 ## Related Papers
 - [[implants/rosa-2024-do-dental-implants-bone-types]] — bone quality classification and implant survival by bone type

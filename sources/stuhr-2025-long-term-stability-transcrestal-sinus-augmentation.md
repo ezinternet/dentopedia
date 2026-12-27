@@ -13,29 +13,22 @@ source_collection: external
 
 ## Three-line Summary
 
-Narrative review (Periodontology 2000): synthesizes TSFE foundational principles,
+Narrative review (Periodontology 2000) of the long-term stability of transcrestal sinus floor elevation (TSFE), based on a three-database search with two reviewers and 14 long-term studies of 3–10 years.
 
-treatment planning, surgical execution, postoperative management, emerging technologies.
+Long-term studies averaged 96.01% implant survival and an overall marginal bone level change of 0.97 mm. The review names residual bone height, sinus morphology and graft material as the key determinants. Membrane perforation is reported at 0–17%, and early implant failure was 2.8% in one multicenter study with residual bone height of 5 mm or less.
 
-Provides **standardized TSFE outcome-reporting checklist** for clinicians and researchers.
+It proposes checklists for clinical planning and for outcome reporting. There is no meta-analysis.
 
 ## 세줄요약
 
-Narrative review (Periodontology 2000): synthesizes TSFE foundational principles,
+치조정 접근 상악동 거상술(TSFE)의 장기 안정성을 정리한 서술적 종설(Periodontology 2000). 데이터베이스 3개를 두 명이 검색했고 3–10년 장기 연구 14편을 표로 모았다.
 
-treatment planning, 외과적 (Surgical) execution, postoperative management, emerging technologies.
+장기 연구의 평균 임플란트 생존율은 96.01%, 전체 변연골 변화는 0.97 mm다. 핵심 결정 요인으로 잔존골 높이, 상악동 형태, 이식재 특성을 꼽는다. 막 천공은 0–17%, 잔존골 5 mm 이하를 다룬 다기관 연구의 초기 실패는 2.8%.
 
-Provides **standardized TSFE outcome-reporting checklist** for clinicians and researchers.
+임상 계획용과 결과 보고용 체크리스트를 제안한다. 메타분석은 하지 않았다.
 
 ## 1. Document Information
 University of Michigan group (Stuhr, Saleh, Testori, Wang, Decker). Companion to Decker 2024 scoping review. Open-access.
-
-## 2. Key Contributions
-- Comprehensive synthesis of TSFE evolution since 1980s introduction
-- Examines osteotome-mediated bone condensation and controlled sinus floor fracture as primary stability mechanisms
-- Addresses treatment planning, surgical execution, postoperative management
-- Reviews emerging technologies and materials
-- **Proposes standardized clinical and outcome-reporting checklist** for TSFE
 
 ## 3. Methodology / Scope
 - Narrative review
@@ -43,19 +36,22 @@ University of Michigan group (Stuhr, Saleh, Testori, Wang, Decker). Companion to
 - Synthesis of long-term stability factors
 
 ## 4. Key Points
-- TSFE = minimally invasive alternative to lateral window
-- Osteotome condensation increases peri-implant bone density → enhanced primary stability
-- Long-term stability depends on:
-  - Patient selection (RBH, anatomy, systemic health)
-  - Surgical execution (membrane management, depth control)
-  - Postoperative management
-  - Graft material choice (or no graft)
-- Proposed standardized outcome reporting will improve research consistency
+
+| Item | Value |
+|---|---|
+| Average implant survival, long-term studies | 96.01% |
+| Overall marginal bone level change | 0.97 mm |
+| Membrane perforation | 0–17% |
+| Early implant failure (one multicenter study, residual bone ≤ 5 mm) | 2.8% |
+
+- Key determinants named in the conclusion: residual bone height, sinus morphology, graft material characteristics.
+- A flat sinus floor may need an additional 2 mm of graft height.
+- Other complications discussed: benign paroxysmal positional vertigo, implant displacement, graft infection and sinusitis.
 
 ## 5. Limitations
-- Narrative review, not SR+MA
-- Subjective synthesis
-- Checklist requires validation
+
+- Narrative synthesis, no meta-analysis.
+- The proposed checklists have not been validated.
 
 ## 6. Related Work
 - Decker 2024 — sibling scoping review

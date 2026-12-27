@@ -16,34 +16,23 @@ tags: [masseter-hypertrophy, masseter, masticatory-performance, ultrasound, emg,
 
 ## Three-line Summary
 
-Triple-blinded RCT (n=26 Brazilian women, ages 25–50, Merz II–V) receiving 75 U abobotulinumtoxinA per masseter at baseline; at 3 months randomized to second BoNT-A (G2, n=12) vs saline (G1, n=10), with masseter US thickness, surface EMG, masticatory performance (ViewGum colorimetric VOH), and Merz prominence tracked to 6 months.
+Triple-blind RCT in 26 women with masseter hypertrophy (Merz II–V). All received 75 U abobotulinumtoxinA per masseter at baseline; at 3 months they were randomized to saline (G1, 10 completers) or a second dose (G2, 12 completers) and followed to 6 months.
 
-A single injection caused transient masseter thinning and EMG suppression that recovered by 6 months; a second injection produced persistent left-masseter thinning (G2 < G1 at 6 mo, p<0.02) and sustained EMG suppression bilaterally (p<0.005 right, p<0.044 left) without any additional Merz aesthetic benefit beyond month 1; masticatory performance (VOH) was significantly worse than baseline in both groups at every follow-up (p<0.03).
+At 6 months the left masseter was thinner in G2 (p < 0.02) with no group difference on the right, and EMG was lower in G2 on both sides (p < 0.005 right, p < 0.044 left). Masticatory performance was worse than baseline at every follow-up in both groups (p < 0.03), with no difference between groups.
 
-Clinical implication: single low-dose session is the rational default for aesthetic masseter hypertrophy — the second injection adds persistent functional cost (muscle atrophy, chewing impairment) without incremental cosmetic gain; counsel patients on masticatory efficiency loss before any injection, and pair with the temporalis companion paper when discussing whole-system trade-offs.
+Prominence at rest improved in both groups; prominence on contraction improved only in G2. G2 was better at 1 month only, before the second injection was given, so that difference cannot be credited to it. The dose was the same regardless of severity, and rest-position ultrasound data were partly lost.
 
 ## 세줄요약
 
-삼중맹검 RCT(n=26 브라질 여성, Merz II–V) — baseline 양측 교근 75U abobotulinumtoxinA 주사 후 3개월째 재주사(G2) vs 생리식염수(G1) 무작위 배정; 교근 두께(초음파), EMG, 저작효율(ViewGum VOH), Merz 돌출도를 6개월까지 추적.
+교근비대(Merz II–V) 여성 26명 삼중눈가림 RCT. 전원 교근당 아보보툴리눔톡신A 75 U를 맞고, 3개월에 식염수(G1, 완료 10명) 또는 2차 주사(G2, 완료 12명)로 무작위배정해 6개월까지 추적.
 
-단회 주사는 교근 두께·EMG를 일시적으로 감소시켰다 6개월에 회복; 재주사는 좌측 교근 두께 지속 감소(G2 < G1, p<0.02) 및 양측 EMG 지속 억제(오른쪽 p<0.005, 왼쪽 p<0.044)를 유발했으나 Merz 미적 개선은 1개월 이후 G1과 동등; 양 군 모두 전 추적 시점에서 저작효율(VOH) 유의 저하(p<0.03).
+6개월에 좌측 교근은 G2가 더 얇았고(p < 0.02) 우측은 군간 차이가 없었다. 근전도는 양측 모두 G2가 낮았다(우 p < 0.005, 좌 p < 0.044). 저작 효율은 두 군 모두 매 시점 기저치보다 나빴고(p < 0.03) 군간 차이는 없었다.
 
-임상 의미: 미용 목적 교근비대에는 단회 저용량이 합리적 기본 전략 — 재주사는 미적 추가 이득 없이 기능 비용(근위축·저작장애)만 더함; 모든 환자에게 주사 전 저작효율 저하를 상담하고 측두근 동반 논문과 함께 교합계 전체 영향을 설명해야 함.
+안정 시 돌출은 두 군 모두 개선됐고, 수축 시 돌출은 G2만 개선됐다. G2가 더 나았던 시점은 1개월뿐인데 이는 2차 주사 전이라 재주사 효과로 볼 수 없다. 중증도와 무관하게 같은 용량을 썼고 안정 시 초음파 자료 일부가 유실됐다.
 
 ## Summary
-Companion paper to [[botulinum-toxin/de-souza-nobre-2024-temporalis-muscle-changes-following]] — same 26-woman cohort, same protocol, same randomization. This paper reports the masseter-side primary outcomes (thickness, EMG, masticatory performance, prominence).
 
-Twenty-six Brazilian women (25–50 y, Merz II–V) received 75 U abobotulinumtoxinA per masseter at baseline; at 3 months they were randomized to either saline (G1, n=11) or a second identical BoNT-A dose (G2, n=12). Masseter thickness, EMG, masticatory performance (bicolor-gum color-mixing test), and Merz prominence were tracked at 1, 3, and 6 months.
-
-A single injection caused **transient** masseter thinning and EMG suppression that largely recovered by 6 months. A second injection produced **persistent** thinning (left masseter G2 < G1 at 6 mo, p<0.02), persistently suppressed EMG (G1 > G2 at 6 mo bilaterally, p<0.005 right, p<0.044 left), and identical masticatory-performance loss to G1 across all follow-ups. Subjective masseter-prominence improvement (Merz) was achieved equally by both groups by 3–6 months, so the second injection delivered no incremental aesthetic gain beyond month 1.
-
-The headline trade-off: **multiple injections produce functional adverse effects in the masseter without delivering a clear additional aesthetic benefit**.
-
-## Key Contributions
-- Demonstrates **decoupling of subjective aesthetic benefit from objective muscle changes**: Merz scores improve in both groups but only G2 shows lasting structural/functional cost.
-- Quantifies **masticatory-performance loss** with an objective, validated colorimetric method (ViewGum VOH); both groups remained significantly impaired at 6 mo (p<0.03).
-- Provides masseter-side numbers (thickness in mm, EMG in μV) that are directly usable for clinical counselling.
-- Pairs with the temporalis companion paper to show that the *masticatory-system whole* — not just the injected muscle — must be considered.
+Triple-blind RCT in 26 women with masseter hypertrophy (Merz II–V). All received 75 U abobotulinumtoxinA per masseter at baseline; at 3 months they were randomized to saline (G1, 10 completers) or a second dose (G2, 12 completers) and followed to 6 months. At 6 months the left masseter was thinner in G2 (p < 0.02) with no group difference on the right, and EMG was lower in G2 on both sides (p < 0.005 right, p < 0.044 left). Masticatory performance was worse than baseline at every follow-up in both groups (p < 0.03), with no difference between groups.
 
 ## Methodology
 - Identical design to the temporalis companion paper. Brief recap:
@@ -89,12 +78,12 @@ The headline trade-off: **multiple injections produce functional adverse effects
 - G2: significant improvement at all follow-ups in both rest (p<0.02) and contracted (p<0.0001).
 - Inter-group: G2 superior only at 1 mo (rest p<0.020; contracted p<0.036).
 
-## Clinical Implications
-- **Single low-dose session is the rational default for aesthetic MH** if the goal is appearance; subjective Merz benefit at 3–6 mo is equivalent to the multiple-injection regimen at much lower functional cost.
-- **Repeated injections** carry persistent masseter thinning, sustained EMG suppression, and equally impaired masticatory mixing — discuss explicitly with the patient before any "maintenance" injection.
-- **Masticatory performance was reduced in both groups** even after a single injection — patients should be warned about reduced chewing efficiency for several months regardless of dose strategy.
-- Pair the masseter outcomes here with the temporalis findings (compensatory hypertrophy + temporalis pain in repeated injections) when counselling: the whole masticatory system, not just the target muscle, changes.
-- For MH patients who also have TMD/myofascial pain or bruxism, BoNT-A may still be defensible as therapeutic; for pure aesthetics in healthy chewers, the risk-benefit is less favorable than commonly assumed.
+## Limitations
+
+- Same dose regardless of severity of hypertrophy.
+- Part of the rest-position ultrasound data was lost and not reported.
+- Women only; 22 completers; 6-month follow-up (3 months after the second injection).
+- No TMD or bruxism group was studied.
 
 ## Related Papers
 - [[botulinum-toxin/de-souza-nobre-2024-temporalis-muscle-changes-following]] — same cohort, temporalis outcomes. Read together to understand the masseter↓ / temporalis↑ trade-off.

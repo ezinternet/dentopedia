@@ -7,23 +7,27 @@ category: sinus-lift/transcrestal
 pdf_path: /Users/oracleneo/llm-wiki/papers/mccrea-2012-trans-socket-sinus-floor-elevation.pdf
 pdf_filename: mccrea-2012-trans-socket-sinus-floor-elevation.pdf
 source_collection: external
+full_text: false
 ---
+
+
+abstract-only — publisher landing/abstract page, full text not retrieved
 
 ## Three-line Summary
 
-Case series (n=10) reporting a trans-socket osteotome approach: maxillary extraction socket
+Case series of 10 cases with planned maxillary extractions, with periapical radiolucency or infection close to the sinus floor and more than 5 mm of available bone depth at every site.
 
-even with apical radiolucency or infection
+All sockets were prepared 1 to 2 mm below the sinus floor and implants were placed immediately with high primary stability. No bone substitutes were used.
 
-used as the conduit to penetrate or fracture the sinus floor for immediate implant placement with bicortical fixation, without bone substitute, achieving high primary stability when residual bone depth >5 mm.
+The abstract reports no follow-up, sinusitis, implant survival or radiographic outcome, so it does not show that the technique is safe in infected sockets. Based on the abstract only.
 
 ## 세줄요약
 
-Case series (n=10) reporting a trans-socket osteotome approach: maxillary extraction socket
+발치 예정 상악 치아 10증례의 증례군. 모두 상악동저 가까이에 치근단 방사선투과상(또는 감염)이 있었고 가용 골 깊이는 전 부위 5 mm 초과.
 
-even with apical radiolucency or infection
+모든 발치와를 상악동저 아래 1–2 mm까지 형성한 뒤 임플란트를 즉시 식립했고 초기 안정성이 높았다. 골대체재는 쓰지 않았다.
 
-used as the conduit to penetrate or fracture the sinus floor for immediate implant placement with bicortical fixation, without bone substitute, achieving high primary stability when residual bone depth >5 mm.
+초록에는 추적 기간, 상악동염, 임플란트 생존, 방사선 결과가 없어 감염 발치와에서의 안전성을 보여 주지 않는다. 초록만 보유.
 
 ## 1. Document Information
 - **Journal**: Clinical Advances in Periodontics, Volume 2, Issue 2, pp. 80–87
@@ -33,36 +37,21 @@ used as the conduit to penetrate or fracture the sinus floor for immediate impla
 - **Single author**: Shane J. McCrea
 - **Setting**: Private practice, UK
 
-## 2. Key Contributions
-- First clinical and radiologic report (per author) describing **trans-socket transcrestal sinus floor elevation through an infected/radiolucent maxillary socket** at the time of extraction.
-- Demonstrates that **periapical infection is not an absolute contraindication** to immediate implant + transcrestal sinus floor manipulation, provided the socket is thoroughly debrided and ≥5 mm bone remains apical to the sinus floor.
-- Achieves bicortical fixation by intentionally penetrating/fracturing the sinus cortical floor with the implant apex.
-- Uses **no bone substitute** — relies on blood clot and elevated Schneiderian membrane for healing.
-
 ## 3. Methodology and Architecture
-- Consecutive case series, 10 patients.
-- Inclusion: planned extraction of a maxillary tooth with periapical radiolucency/infection in close proximity to sinus floor; ≥5 mm bone depth below sinus floor at planned implant site.
-- Surgical sequence:
-  1. Atraumatic extraction and thorough socket curettage/debridement.
-  2. Osteotome osteotomy through the socket, 1–2 mm below sinus floor.
-  3. Intentional penetration/fracture of sinus floor with osteotome to elevate Schneiderian membrane.
-  4. Immediate placement of implant with apex engaging the elevated sinus cortex (bicortical fixation).
-  5. No graft material introduced.
-- Follow-up: clinical and radiographic, with outcome reported per case.
+
+- Case series, 10 cases with maxillary teeth planned for extraction.
+- Radiolucency (or infection) close to the sinus floor; available bone depth above 5 mm at all sites.
+- Sockets prepared 1 to 2 mm below the sinus floor; immediate implant placement without bone substitutes.
 
 ## 4. Key Results and Benchmarks
-- All 10 implants achieved high primary stability sufficient for immediate placement.
-- Bicortical engagement (crestal + sinus floor) recorded in all cases.
-- No reported acute sinusitis or implant failures in the included case series follow-up.
-- Healing occurred without sinus floor grafting — radiographic bone gain around implant apex observed in serial radiographs (qualitative).
-- Demonstrates that prior periapical infection, after debridement, did not preclude osseointegration in this small series.
+
+- Implants were placed immediately with high primary stability.
+- No follow-up, survival, sinusitis or radiographic result is given in the abstract.
 
 ## 5. Limitations and Future Work
-- Small, single-operator, uncontrolled case series — no comparator.
-- No standardised long-term survival or peri-implant marginal bone loss data quantitatively analysed.
-- "Infected" socket criteria not microbiologically standardised; selection bias toward chronic, contained periapical lesions.
-- Bicortical engagement carries theoretical risk of Schneiderian membrane perforation, implant displacement, or maxillary sinusitis if technique mismanaged.
-- Generalisability limited without subsequent RCT or prospective cohort confirmation.
+
+- 10 cases, no comparator.
+- Only the abstract is held; surgical detail and outcomes are not available here.
 
 ## 6. Related Work
 - Summers 1994 — osteotome transcrestal sinus floor elevation original technique.

@@ -18,29 +18,23 @@ relations:
 
 ## Three-line Summary
 
-Single-blind split-mouth RCT (24 patients, 48 implants): vacuum plasma activation (Plasma X Motion device) applied chairside immediately before insertion vs untreated contralateral controls, with ISQ monitored from placement through 90 days.
+Single-blind split-mouth RCT (24 patients, 48 implants) of vacuum plasma activation (Plasma X Motion) just before insertion versus untreated controls, on a nanostructured calcium-incorporated surface, with ISQ at placement and at 7, 14, 21, 28, 42, 60 and 90 days.
 
-Plasma yielded significantly higher ISQ at 60 days (P=0.04) and 90 days (P=0.03); both arms showed the typical stability dip nadir at 21 days; insertion torque was unchanged (P=0.86) and all 48 implants osseointegrated without adverse events.
+Test implants started lower (ISQ 74.8 vs 77.1) and were 1.9 points higher at 60 days (75.9 vs 74.0, P = 0.04) and 0.7 points higher at 90 days (77.2 vs 76.5, P = 0.03). Both groups were lowest at 21 days; insertion torque did not differ (P = 0.86) and all implants integrated without adverse events.
 
-The absolute ISQ difference was described as limited and the benefit emerged only at later timepoints — a real but modest effect; results are device-specific and the small n (24) warrants replication.
+The differences are small, and the 90-day P value is hard to reconcile with the reported means and SDs (about 8.5). Loading and long-term survival were not evaluated, and the authors limit the findings to this implant surface.
 
 ## 세줄요약
 
-줄1: 단일맹검 split-mouth RCT(24명, 48 임플란트): 진공 플라즈마(Plasma X Motion) chairside 식립 직전 처리 vs 반대측 무처리 대조, 식립 직후~90일 ISQ 추적.
+식립 직전 진공 플라즈마 처리(Plasma X Motion)와 무처리를 비교한 단일눈가림 분할구강 RCT(24명, 48개, 칼슘 결합 나노구조 표면). ISQ는 식립 시와 7, 14, 21, 28, 42, 60, 90일에 측정.
 
-줄2: 플라즈마군이 60일(P=0.04)·90일(P=0.03)에 유의하게 높은 ISQ; 양군 모두 21일 dip; 식입토크 차이 없음(P=0.86); 48개 전부 골유착·부작용 없음.
+처리군은 시작 값이 낮았고(74.8 대 77.1), 60일에 1.9(75.9 대 74.0, P = 0.04), 90일에 0.7(77.2 대 76.5, P = 0.03) 높았다. 두 군 모두 21일에 가장 낮았다. 삽입토크는 차이가 없었고(P = 0.86) 전부 부작용 없이 골유착했다.
 
-줄3: ISQ 절대차는 작고 이점이 후기 시점에서만 나타남 — 실재하나 효과 크기 제한적; 장치 특이적이며 소규모(n=24)라 반복 검증 필요.
+차이가 작고, 90일 P값은 보고된 평균과 표준편차(약 8.5)로는 설명하기 어렵다. 부하와 장기 생존은 평가하지 않았으며 저자는 이 표면에 한정된 결과라고 적었다.
 
 ## Summary
 
-The strongest human evidence in the cluster. A proper controlled split-mouth RCT shows vacuum plasma yields a more favourable early ISQ recovery curve, reaching significance at 60 and 90 days — but the authors are explicit that the absolute ISQ gap is small and both arms osseointegrated predictably. So: real, controlled, but modest.
-
-## Key Contributions
-
-- Controlled human RCT (split-mouth) of pre-insertion plasma — fills the clinical gap.
-- Full early ISQ trajectory; significance at 60/90 d.
-- **Device parameters (added 2026-08-10) directly answer "how long does a vacuum plasma cycle take for a commercial chairside device":** the MegaGen Plasma X Motion runs a **~50-second** cycle under deep vacuum (<10 torr / <13 mbar) with a 3 kV dielectric barrier discharge (DBD) and no external gas — a fundamentally different design from [[implants/surface/plasma/becker-2019-lpp-app-plasma-proinflammatory-cytokines]]'s LPP arm (argon-filled chamber, 15 min, Diener Femto PCCE). "Vacuum" alone does not predict treatment duration — discharge design (DBD vs low-power glow discharge) does.
+Single-blind split-mouth RCT (24 patients, 48 implants) of vacuum plasma activation (Plasma X Motion) just before insertion versus untreated controls, on a nanostructured calcium-incorporated surface, with ISQ at placement and at 7, 14, 21, 28, 42, 60 and 90 days. Test implants started lower (ISQ 74.8 vs 77.1) and were 1.9 points higher at 60 days (75.9 vs 74.0, P = 0.04) and 0.7 points higher at 90 days (77.2 vs 76.5, P = 0.03). Both groups were lowest at 21 days; insertion torque did not differ (P = 0.86) and all implants integrated without adverse events.
 
 ## Methodology
 
@@ -49,11 +43,21 @@ The strongest human evidence in the cluster. A proper controlled split-mouth RCT
 
 ## Results
 
-- All 48 osseointegrated; no adverse events. Insertion torque NS (P=0.86).
-- Both arms dipped, lowest ISQ at 21 d.
-- Plasma significantly higher ISQ at 60 d (P=0.04) and 90 d (P=0.03); absolute difference limited.
+| Time | Control ISQ (SD) | Plasma ISQ (SD) | P |
+|---|---|---|---|
+| Placement | 77.1 (9) | 74.8 (10.5) | — |
+| 60 days | 74.0 (9) | 75.9 (8.9) | 0.04 |
+| 90 days | 76.5 (8.2) | 77.2 (8.8) | 0.03 |
 
-**Boundary (living-document):** small n (24); significance only at later timepoints; absolute effect small; single device.
+- Lowest ISQ at 21 days in both groups. Insertion torque did not differ (P = 0.86).
+- All 48 implants integrated; no adverse events over 90 days.
+- Only the plasma group had 60- and 90-day values above its own baseline.
+
+## Limitations
+
+- 24 patients, 90 days; no loading or survival outcome (restoration after 4 months).
+- The reported P values are not easily explained by the tabulated means and SDs.
+- Tested on one surface (AnyRidge, Xpeed) with one device; the authors advise against generalizing.
 
 ## Related Papers
 

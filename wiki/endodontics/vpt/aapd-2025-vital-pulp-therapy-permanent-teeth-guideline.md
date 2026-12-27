@@ -15,33 +15,52 @@ tags: []
 
 ## Three-line Summary
 
-First standalone AAPD 2025 consensus guideline dedicated to vital pulp therapy (VPT) in permanent teeth — covering DPC, partial pulpotomy, and full pulpotomy across mature and immature permanent teeth, based on a systematic literature review.
+AAPD 2025 evidence-based guideline (Pediatr Dent 47(5):299–311) on vital pulp therapy (VPT) in permanent teeth: indirect pulp treatment, direct pulp capping (DPC), partial and full pulpotomy, and caries removal.
 
-Expanded indication: VPT may be considered even for symptomatic irreversible pulpitis in select permanent teeth; MTA/Biodentine are first-choice materials for DPC (≥90% 5-year success in mature teeth) and full pulpotomy (80–90% success), avoiding root canal treatment in appropriate cases.
+Calcium silicate cement (CS) is recommended over calcium hydroxide for DPC (36-month success 88% vs 70%), without ranking products. Pulpotomy is an option in irreversible pulpitis when bleeding is controlled and there is no periapical involvement (PPI); it is not indicated with uncontrolled bleeding or PPI. Five-year full pulpotomy success was 78% in one study. After traumatic exposure, pulpotomy is recommended over DPC (partial 93%, full 89%, DPC 43%).
 
-The guideline marks a paradigm shift toward pulp preservation in permanent teeth that previously would have been routinely referred for root canal treatment, contingent on accurate pre-treatment pulpal diagnosis and adequate coronal seal.
+Selective caries removal is recommended over nonselective removal, sodium hypochlorite over saline for DPC, and nonstaining CS in esthetic areas. Many pulpotomy recommendations are conditional with low or very low certainty.
 
 ## 세줄요약
 
-영구치 VPT 전용 최초 AAPD 2025 합의 가이드라인 — 체계적 문헌 고찰 기반; 성숙·미성숙 영구치의 DPC·부분 치수절단·완전 치수절단 포함.
+영구치 생활치수치료(VPT)에 대한 AAPD 2025 근거기반 지침(Pediatr Dent 47(5):299–311). 간접치수치료, 직접치수복조(DPC), 부분·전체 치수절단술, 우식 제거를 다룬다.
 
-확대된 적응증: 선택적 영구치에서 증상성 비가역 치수염에도 VPT 고려 가능; DPC(성숙치 5년 성공률 ≥90%)·완전 치수절단(80–90%)의 1차 재료로 MTA/Biodentine 권고.
+DPC에는 수산화칼슘보다 칼슘실리케이트 시멘트(CS)를 권고하며(36개월 성공률 88% 대 70%) 제품 간 우선순위는 두지 않았다. 비가역성 치수염에서도 지혈이 되고 치근단 병변(PPI)이 없으면 치수절단술을 고려할 수 있지만, 지혈이 안 되거나 PPI가 있으면 적응증이 아니다. 전체 치수절단술의 5년 성공률은 연구 1편에서 78%다. 외상성 노출에는 DPC보다 치수절단술을 권고한다(부분 93%, 전체 89%, DPC 43%).
 
-종전에 근관치료로 의뢰되던 영구치에서 치수 보존으로의 패러다임 전환을 공식화하며, 정확한 술전 치수 진단과 충분한 관상부 밀폐가 전제 조건.
+우식은 비선택적 제거보다 선택적 제거를, DPC 세척은 식염수보다 차아염소산나트륨을, 심미 부위에는 변색되지 않는 CS를 권고한다. 치수절단술 권고의 상당수는 조건부이고 근거 확실성이 낮거나 매우 낮다.
 
 ## Summary
-First standalone AAPD guideline on vital pulp therapy for permanent teeth: indications, protocols, and outcomes.
+
+AAPD 2025 evidence-based guideline (Pediatr Dent 47(5):299–311) on vital pulp therapy (VPT) in permanent teeth: indirect pulp treatment, direct pulp capping (DPC), partial and full pulpotomy, and caries removal. Calcium silicate cement (CS) is recommended over calcium hydroxide for DPC (36-month success 88% vs 70%), without ranking products. Pulpotomy is an option in irreversible pulpitis when bleeding is controlled and there is no periapical involvement (PPI); it is not indicated with uncontrolled bleeding or PPI. Five-year full pulpotomy success was 78% in one study. After traumatic exposure, pulpotomy is recommended over DPC (partial 93%, full 89%, DPC 43%).
 
 ## Key Contributions
-- First AAPD guideline dedicated to VPT in permanent teeth
-- Expanded indication: VPT may be considered for symptomatic irreversible pulpitis in select permanent teeth
-- MTA/Biodentine: first-choice materials for DPC and pulpotomy in permanent teeth
+
+- Covers indirect pulp treatment, DPC, partial and full pulpotomy and caries removal in permanent teeth, with GRADE strength and certainty.
 
 ## Methodology
 Evidence-based guideline; systematic literature review.
 
 ## Results
-Mature permanent tooth DPC with MTA: 5-year success ≥90%. Full pulpotomy for irreversible pulpitis: 80–90% success. Avoids root canal treatment in select cases.
+
+| Topic | Finding or recommendation |
+|---|---|
+| DPC material | CS over calcium hydroxide (strong); 36-month success 88% vs 70% |
+| DPC irrigant | Sodium hypochlorite over saline (strong); 83% vs 67% |
+| Pulpotomy, 24 months | Full 95%, partial 88% |
+| Full pulpotomy in irreversible pulpitis | 78% at 5 years (107/137, one study); 82% without and 66% with PPI |
+| Contraindication | Irreversible pulpitis with uncontrolled bleeding, or PPI due to infection (strong, moderate) |
+| Traumatic exposure | Pulpotomy over DPC; partial 93%, full 89%, DPC 43% |
+| Caries removal | Selective over nonselective (strong, high); nonselective for symptomatic or extremely deep caries (strong, moderate) |
+| Hemostasis | Pulpotomy when bleeding stops within six minutes (conditional, low) |
+| Esthetic areas | Nonstaining CS (strong, high); discoloration 83% with MTA vs 0% with Biodentine |
+
+- "No prioritization was assigned to the listed agents."
+- No DPC study included only teeth with irreversible pulpitis.
+
+## Limitations
+
+- Non-English studies were limited to Spanish, Portuguese and Chinese; risk of bias varied across studies.
+- Many recommendations are conditional with low or very low certainty.
 
 ## Related Papers
 - [[endodontics/vpt/aapd-2024-vital-pulp-therapy-primary-teeth-guideline]] — related

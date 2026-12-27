@@ -1,48 +1,63 @@
 ---
 title: "Assessment of Bone Dimensions in the Anterior Maxilla: A Cone Beam Computed Tomography Study"
-authors: Sandra AlTarawneh, Abeer AlHadidi, Murad Shaqman, Ahmad A Hamdan
+authors: Sandra AlTarawneh, Abeer AlHadidi, Ahmad AS Hamdan, Murad Shaqman, Emad Habib
 year: 2018
 doi: 10.1111/jopr.12675
 category: [immediate-implant]
 pdf_path: /Users/oracleneo/llm-wiki/papers/altarawneh-2018-bone-dimensions-anterior-maxilla-cbct.pdf
 pdf_filename: altarawneh-2018-bone-dimensions-anterior-maxilla-cbct.pdf
 source_collection: external
+full_text: false
 ---
+
+
+abstract-only — publisher landing/abstract page, full text not retrieved
 
 ## Three-line Summary
 
-Retrospective cross-sectional CBCT study (anterior maxillary canine-to-canine; single center, Jordan; Journal of Prosthodontics 2018) measuring buccal and palatal bone thickness at multiple apicocoronal levels in a Middle Eastern population.
+CBCT study of 120 subjects, held as abstract only, measuring labial and palatal bone thickness around maxillary anterior teeth.
 
-Buccal plate thickness was <1 mm in the majority of teeth measured at multiple levels; palatal bone was generally thicker; statistically significant variation was found by tooth position.
+Mean labial thickness was 0.40–0.74 mm depending on tooth and level: coronal, middle and apical thirds were 0.73, 0.69 and 0.60 mm at the central incisor, 0.70, 0.61 and 0.49 mm at the lateral incisor, and 0.74, 0.53 and 0.40 mm at the canine. Palatal bone was significantly thicker. The mean distance from the cementoenamel junction (CEJ) to the labial crest was 2.16 mm.
 
-Confirms that immediate implant placement in the anterior maxilla typically encounters a thin buccal plate; single-center design and CBCT voxel-size limitations reduce sub-millimeter precision.
+The authors conclude that CBCT helps in planning immediate implants and in deciding whether bone augmentation is needed.
 
 ## 세줄요약
 
-후향적 단면 CBCT 연구 (상악 전치부 견치-견치; 요르단 단일 기관; Journal of Prosthodontics 2018) — 중동 인구의 전치부 순면·구개면 골 두께를 여러 수직적 수준에서 측정.
+120명의 CBCT로 상악 전치부 순측·구개측 골 두께를 잰 연구. 초록만 보유.
 
-다수의 치아에서 다수 수준의 순면 골 두께 <1 mm; 구개면 골이 일반적으로 더 두꺼움; 치아 위치별 유의한 변동 있음.
+순측골 평균 두께는 치아와 높이에 따라 0.40–0.74 mm였다. 치관·중간·치근단 1/3 순으로 중절치 0.73, 0.69, 0.60 mm, 측절치 0.70, 0.61, 0.49 mm, 견치 0.74, 0.53, 0.40 mm. 구개측 골이 유의하게 두꺼웠고, 백악법랑경계(CEJ)에서 순측 골정까지는 평균 2.16 mm였다.
 
-상악 전치부 즉시 식립 시 대부분 얇은 순면 골판을 예상해야 함; 단일 기관·CBCT 복셀 크기 제한으로 1 mm 이하 정밀도 감소.
+저자는 CBCT가 즉시식립 계획과 골증대 필요 여부 판단에 도움이 된다고 결론지었다.
 
 ## 1. Document Information
 - **Title:** Assessment of Bone Dimensions in the Anterior Maxilla: A Cone Beam Computed Tomography Study
-- **Authors:** Sandra AlTarawneh, Abeer AlHadidi, Murad Shaqman, Ahmad A Hamdan
+- **Authors:** Sandra AlTarawneh, Abeer AlHadidi, Ahmad AS Hamdan, Murad Shaqman, Emad Habib
 - **Year:** 2018
 - **DOI:** 10.1111/jopr.12675
 - **Study type:** cross-sectional
 
 ## 2. Key Contributions
-Adds Middle-East population CBCT data on anterior maxillary bone dimensions; reinforces clinical default that immediate implant in this zone usually faces a thin buccal plate.
+
+- Mean labial bone thickness by tooth and root third for maxillary anterior teeth.
 
 ## 3. Methodology and Architecture
-Retrospective CBCT measurements of buccal/palatal bone thickness at multiple levels on maxillary canine-to-canine teeth.
+
+CBCT volumes of 120 subjects; labial and palatal bone measured at maxillary anterior teeth.
 
 ## 4. Key Results and Benchmarks
-Buccal plate <1 mm in the majority of teeth measured. Palatal bone generally thicker. Statistically significant tooth-position variability.
+
+| Mean labial thickness (mm) | Coronal third | Middle third | Apical third |
+|---|---|---|---|
+| Central incisor | 0.73 | 0.69 | 0.60 |
+| Lateral incisor | 0.70 | 0.61 | 0.49 |
+| Canine | 0.74 | 0.53 | 0.40 |
+
+- Palatal bone was significantly thicker than labial bone.
+- Mean CEJ to mid-labial crest distance: 2.16 mm.
 
 ## 5. Limitations and Future Work
-Cross-sectional; single-center; CBCT voxel size limits sub-millimeter precision.
+
+Abstract only: population, setting and study limitations are not stated.
 
 ## 6. Related Work
 - [[immediate-implant/anatomic-assessment/shafizadeh-2021-alveolar-bone-thickness-healthy-sr]]

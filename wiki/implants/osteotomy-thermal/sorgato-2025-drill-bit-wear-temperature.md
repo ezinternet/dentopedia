@@ -15,25 +15,23 @@ tags: [drill-wear, osteotomy, heat-generation, SEM, TiN-coating, drill-replaceme
 
 ## Three-line Summary
 
-CNC-controlled in vitro study (PLOS ONE 2025; two proprietary drill protocols, 150 holes each in synthetic bone without irrigation) isolating drill-bit wear (tracked by SEM TiN-coating loss) as the independent variable for intraosseous temperature rise and hole-geometry deviation.
+CNC-controlled in vitro study (PLOS ONE 2025) of two drill protocols in synthetic bone without irrigation. Wear was followed by SEM for 150 holes per set; temperature and its correlation with wear were evaluated for the first 50 holes only.
 
-Drill-bit wear correlated directly and progressively with peak intraosseous drilling temperature as TiN coating was lost; hole-geometry deviation was only weakly affected by wear, while implantation-phase temperature and torque remained in acceptable ranges.
+Drill wear correlated with temperature rise, although the rise was not steady from hole to hole. Several drill steps were already critical at first use (9.13–11.60 K at hole 1), and the highest rises at hole 50 were 14.78 K and 15.16 K, against thresholds of 8 K for cell damage and 10 K for osseointegration. Hole geometry was only weakly affected.
 
-Strict adherence to manufacturer drill-replacement protocols (typically ~25–30 uses) is essential since heat rise begins before that limit; clinical absolute temperatures are not directly applicable because the study intentionally omitted irrigation.
+The authors warn that exceeding the manufacturer's recommended number of uses significantly raised temperature. Absolute temperatures do not transfer to irrigated clinical drilling.
 
 ## 세줄요약
 
-CNC 통제 인비트로 연구 (PLOS ONE 2025; 2개 드릴 프로토콜, 각 150 hole, 합성골, 의도적 irrigation 미사용) — TiN 코팅 손실(SEM)로 드릴 마모를 추적하며 온도 상승 및 홀 형상과의 관계를 분리.
+합성골에서 주수 없이 두 드릴 프로토콜을 CNC로 시험한 체외 연구(PLOS ONE 2025). 마모는 세트당 150홀까지 SEM으로 봤지만, 온도와 마모-온도 상관은 처음 50홀만 평가.
 
-드릴 마모(TiN 코팅 손실)와 골내 최고 온도 상승이 직접 정비례; 홀 형상 편차는 마모에 약하게만 반응; 임플란트 삽입 단계의 온도·토크는 허용 범위 유지.
+드릴 마모와 온도 상승은 상관이 있었으나 홀마다 꾸준히 오르지는 않았다. 일부 드릴 단계는 첫 사용부터 임계치를 넘었고(1홀 9.13–11.60 K), 50홀에서 최고 상승은 14.78 K와 15.16 K였다. 기준은 세포 손상 8 K, 골유착 10 K. 홀 형태는 마모의 영향이 약했다.
 
-제조사 권장 교체 기준(통상 25–30회)의 엄격한 준수가 필수 — 그 이전부터 이미 마모·발열 진행; irrigation 미사용으로 임상 절대온도 직접 적용 불가.
+저자는 제조사 권장 사용 횟수를 넘기면 온도 상승이 유의하게 커진다고 경고한다. 주수를 하는 임상에 절대 온도를 그대로 적용할 수는 없다.
 
 ## Summary
-A CNC-controlled in vitro experiment (PLOS ONE 2025) quantified the relationship between drill bit wear and intraosseous temperature rise in implant osteotomy. Two proprietary drill protocols (AT, PT) were each used for 150 holes — 5–6× the manufacturer-recommended life — with no irrigation, to isolate wear as the independent variable. Temperature was recorded with three thermocouples (1.5/7/12 mm depths). Wear was tracked by SEM with TiN-coating loss as the marker. Tool wear correlated directly with peak temperature rise during drilling; geometric deviation of the hole was much less responsive to wear. The implantation phase itself stayed within acceptable temperature/torque ranges.
 
-## Key Contributions
-Provides clean quantitative evidence that drill wear, isolated from coolant and operator factors, drives temperature rise — supporting strict adherence to drill replacement protocols.
+CNC-controlled in vitro study (PLOS ONE 2025) of two drill protocols in synthetic bone without irrigation. Wear was followed by SEM for 150 holes per set; temperature and its correlation with wear were evaluated for the first 50 holes only. Drill wear correlated with temperature rise, although the rise was not steady from hole to hole. Several drill steps were already critical at first use (9.13–11.60 K at hole 1), and the highest rises at hole 50 were 14.78 K and 15.16 K, against thresholds of 8 K for cell damage and 10 K for osseointegration. Hole geometry was only weakly affected.
 
 ## Methodology
 - Synthetic bone block (human bone characteristics).
@@ -45,17 +43,20 @@ Provides clean quantitative evidence that drill wear, isolated from coolant and 
 - Implantation phase: torque + temperature recorded.
 
 ## Results
-| Variable | Correlation with wear | Notes |
-|---|---|---|
-| Peak drilling temperature | Strong, direct | Increases progressively with TiN loss |
-| Hole geometry deviation | Weak | Geometry tolerant of wear |
-| Implantation temperature | Stayed in acceptable range | Wear primarily affects drilling phase |
-| Implantation torque | Acceptable range | — |
 
-## Clinical Implications
-- 제조사 권장 사용 횟수(보통 20–30회) 준수가 — 절대 안전 마진이 아닌 — 점진적 발열 위험 통제 수단. 권장치 직전부터도 마모는 진행 중.
-- 본 연구는 의도적으로 irrigation 미사용 — 임상 절대온도는 직접 적용 불가; 그러나 마모-발열 인과관계는 유효.
-- High-volume 임상에서 drill 교체 로그 유지 권장 — 사용 횟수 추적이 thermal safety 인자.
+| Variable | Finding |
+|---|---|
+| Drilling temperature (holes 1–50) | Correlated with wear (Pearson); not monotonic, for example PT1 7.57 K at hole 40 and 6.72 K at hole 50 |
+| First use | Several steps already critical: 9.13–11.60 K at hole 1 |
+| Hole 50 | Highest rises 14.78 K (AT3) and 15.16 K (PT3) |
+| Reference thresholds | 8 K cell damage, 10 K osseointegration |
+| Hole geometry (holes 1–50) | Weakly related to wear |
+| Implantation phase | Temperature and torque within acceptable ranges |
+
+## Limitations
+
+- No irrigation, synthetic bone, two drill systems.
+- The wear and temperature link is a correlation over successive holes.
 
 ## Related Papers
 - [[implants/osteotomy-thermal/bernabeu-mira-2020-bone-heating-drilling-implant]] — 50회 drilling에서 점진적 온도 상승 동일 관찰

@@ -40,7 +40,7 @@ tags: [primescan, primescan-2, ios, intraoral-scanner, accuracy, trueness, preci
 > - **조명 조건**: 치과 진료실 조명(2500 lx/4100 K)에서 최적(guo-2026). 어두운 환경(0 lx)에서도 TRIOS 4보다 색조 측정 견고성 우위. **진료실 조명을 프라임스캔의 색온도(4100 K)에 맞출 것**.
 > - **포스트 준비 공간(post preparation)**: TRIOS 4보다 유의하게 높은 진도성·정밀도(wildhagen-2026). IOS 포스트 디지털 인상 첫 타당성 증거. 깊이 10 mm는 양호, 12 mm에서 정확도 감소 — 임상 적용 시 깊이 10 mm 이하 목표 권장.
 > - **삭제 형태(preparation design) 의존성**: 단순 교합 비니어(partial occlusal veneer)에서 가장 양호(sanioglu-2026). **전부 비니어(buccal + palatal) 준비에서 최대 오차(62.3 µm)** — 이 디자인에서는 TRIOS 5가 우위. 단면 삭제는 프라임스캔 유리.
-> - **전악 in vitro 벤치마크**: buhl-2025에서 Primescan trueness 30.5 µm(구강스캐너 7종 30.5–95.0, 통상 인상 24.5). vitai-2023 SR+NMA에서 TRIOS 3와 함께 전악 상위 클러스터.
+> - **전악 in vitro 벤치마크**: buhl-2025에서 Primescan trueness 30.5 µm(구강스캐너 7종 30.5–95.0, 통상 인상 24.5). vitai-2023 SR+NMA는 스캐너를 악궁 유형에 맞춰 고르라고 결론(보유 페이지 기준 특정 기종 우위로 인용하지 않음; 확실성 낮음, 대부분 in vitro).
 > - **고정식 교정 장치 환경**: schlenz-2022에서 최속 스캔(92–115 s), 전통 알지네이트 대비 정확도 우위.
 > - **임상 의사결정 분기**: ① 단순 단일치 왕관 → 프라임스캔 우선 선택 ② 전부 비니어 구개측 준비 → TRIOS 계열 고려 ③ 포스트 준비 → 프라임스캔 가능(**8 mm 이하**; 10 mm 이상 주의) ④ 완전궁(유치열) → 프라임스캔 2위(42 µm, borbola-2024); EmeraldS·Mediti700도 동등 ⑤ **무치악 경간 길이 증가 → TRIOS 3 유리** (mayer-2025: R²=0.892 프라임스캔 더 민감); 완전 무치악 → SPG 우선.
 > - **완전궁 7-way 비교(가상적합법, borbola-2024)**: 프라임스캔 변연 간격 2위(42 µm); MAE 정밀도 2그룹; EmeraldS·Mediti700이 新 경쟁자로 등장 — 단일 IOS에 의존 말 것.
@@ -77,7 +77,7 @@ For the majority of single- and multi-unit restorative scenarios, Primescan deli
 |---|---|---|---|---|---|
 | [[digital-workflow/ender-2026-complete-arch-accuracy-six-ios]] | Prospective in vivo | 10 patients | Complete arch | Trueness **41 µm** (best of 6 IOS) | prospective |
 | [[digital-workflow/buhl-2025-intraoral-scanner-full-arch-accuracy-invitro]] | In vitro | — | Complete arch | Primescan trueness 30.5 µm (7 IOS 30.5–95.0 µm; conventional 24.5 µm) | in-vitro |
-| [[digital-workflow/vitai-2023-intraoral-scanner-complete-arch-sr-network-ma]] | SR + NMA | — | Complete arch | TRIOS 3 & Primescan top trueness cluster | sr+ma |
+| [[digital-workflow/vitai-2023-intraoral-scanner-complete-arch-sr-network-ma]] | SR + NMA | — | Complete arch | Accuracy depends on arch type; no single device recommended; low certainty, almost all in vitro | sr+ma |
 | [[digital-workflow/singh-2025-intraoral-scanners-accuracy-umbrella-review]] | Umbrella review (10 SRs) | — | Full arch + clinical | TRIOS 3 & Primescan most reliable for dentate complete-arch scans (source NMA rated critically low; no overall ranking); IOS generally saves time & improves comfort | sr |
 | [[digital-workflow/guo-2026-lighting-conditions-ios-accuracy-clinical]] | Prospective in vivo | 10 volunteers | Lighting conditions | Optimal at 2500 lx/4100 K; robust under 0 lx | prospective |
 | [[digital-workflow/sanioglu-2026-preparation-design-ios-trueness]] | In vitro | 9 designs | Crown preparation geometry | Preparation design >> scanner type; worst: anterior palatal veneer (62.3 µm) | in-vitro |

@@ -62,7 +62,7 @@ relations:
 > - 안정성은 피질골 맞물림 현상 — 치조정 피질골 두께(Crestal Cortical Thickness)가 가장 강한 ISQ 예측인자이며, 깊은 해면골(6~9mm)은 얇은 피질을 대체하지 못함(Chatvaratthana 2017, Di Stefano 2021).
 > - 연질골 수정 레버(stackable): 언더드릴링/골밀도화(Osseodensification, OD), 테이퍼 매크로디자인, 길이보다 직경(Diameter > Length), 생체활성·친수성 표면, 지연 부하 — 연질골에서는 길이의 효과가 줄어 직경이 더 믿을 만한 요인일 수 있음(Stoilov 2023, 인공골; 드릴링 프로토콜은 시험하지 않음).
 > - 재료·설계·술식은 함께 작동하는 세 축 — D3/D4에서는 단일 인자로 부족(Khaohoen 2023, 119편 narrative): 밀도별 생존 D-I 97.6% → D-IV 88.8%, 저밀도 형태 레시피(원추형·직경 ≥4 mm·reverse-buttress·작은 pitch·깊은 thread), 티타늄(Titanium)=표준·PEEK는 응력차폐↓이나 골유착↓·지르코니아(Zirconia)는 저온열화(LTD), 거친 표면이 연질골에서 생존 우수(97.1%).
-> - OD는 삽입 토크(Insertion Torque, IT)를 올리지만(39 vs 32 Ncm) ISQ·6개월 생존은 동등 — 생존 업그레이드가 아닌 안정성 보존 옵션(Mello-Machado 2021 RCT, n=16).
+> - OD는 삽입 토크(Insertion Torque, IT)를 올리지만(39 vs 32 Ncm) ISQ는 유의차 없고 6개월 생존은 두 군 모두 100%(동등성 검정 아님) — 생존 업그레이드가 아닌 안정성 보존 옵션(Mello-Machado 2021 RCT, n=16).
 > - 표면 레버: 연질골에서 생체활성 표면이 T30/T45 ISQ dip을 제거해 45일 부하 가능(Canullo 2024).
 > - 부하 결정: 얇은 치조정 피질·낮은 ISQ → 지연 부하 기본; ISQ < ~65에서 조기 부하 강행 금지.
 > - 전신·병적 골은 같은 축의 시간·생물학적 확장: 골다공증(Osteoporosis)은 단기 생존은 건강군과 유사하나 장기 82.6~94.1%(5~10년)로 감소; 골경화성 병변은 과열·병변내 실패 위험 추가(Kim 2026).
@@ -112,7 +112,7 @@ The Misch classes are tied to CT Hounsfield-unit ranges (D1 >1250, D2 850–1250
 | [[implants/raghavan-2025-bone-density-implant-dentistry-review]] | narrative | Classification + protocol map | Misch D1–D4 by location and initial BIC; wider/longer implants, thread design, longer healing, progressive loading in soft bone | [확인] |
 | [[implants/isq/stoilov-2023-macrodesign-length-diameter-bone-quality-isq]] | in-vitro | Macro-design × density | Density, diameter and length raised insertion torque (regression on torque, not ISQ); tapered advantage small; target 25–50 Ncm reached in 13/40 tapered vs 8–9/40 parallel groups; none at 10 PCF | [확인] |
 | [[implants/premnath-2012-stress-distribution-bone-density-fea]] | in-vitro (FEA) | Stress × density | Bone stress higher with threaded, but implant-body stress higher with cylindrical in D1–D3 (lower only in D4); cylindrical suggested for soft bone | [미검증] |
-| [[implants/osseodensification/mello-machado-2021-osseodensification-low-quality-bone-rct]] | rct (16 pts/55 impl) | Soft-bone drilling lever | OD vs conventional: IT 39 vs 32 Ncm (p<.001), ISQ equivalent, survival equal at 6mo | [확인(소표본)] |
+| [[implants/osseodensification/mello-machado-2021-osseodensification-low-quality-bone-rct]] | rct (16 pts/55 impl) | Soft-bone drilling lever | OD vs conventional: IT 39 vs 32 Ncm (p<.001), ISQ not significantly different, 100% survival in both arms at 6 mo (no equivalence test) | [확인(소표본)] |
 | [[implants/isq/canullo-2024-bioactive-surface-poor-bone-isq-stability]] | prospective | Soft-bone surface lever | In poor bone, bioactive surface avoids the T30/T45 ISQ dip → enables 45-day loading | [확인] |
 | [[implants/munjal-2015-implants-low-density-bone-d3d4]] | prospective (n=14) | D3/D4 outcome | 92.3% survival at 12mo, MBL not significant | [미검증(소표본)] |
 | [[implants/survival/kim-2026-dental-implant-osteoporosis-osteosclerosis]] | narrative-review (30 studies) | Systemic/pathologic extension | Osteoporosis short 97.9–100% → long 82.6–94.1%; sclerotic lesion-dependent | [확인] |
@@ -162,7 +162,7 @@ The reason this is *not* a clinical recommendation must be stated as plainly as 
 
 - "More cancellous bone depth compensates for thin cortex." — No: 6–9 mm deep cancellous bone does not substitute for crestal cortical engagement (Chatvaratthana 2017). [확인]
 - "Longer implant fixes soft bone." — In soft foam the effect of length on insertion torque fell, while that of diameter held (Stoilov 2023, in vitro). [확인]
-- "Osseodensification guarantees better outcomes in D4." — It raises insertion torque, but ISQ (more correlated with osseointegration) was equal to conventional; survival equal at 6 mo on a 16-patient RCT (Mello-Machado 2021). Treat as a stability-preservation option, not a survival upgrade. [확인(소표본)]
+- "Osseodensification guarantees better outcomes in D4." — It raises insertion torque, but ISQ (more correlated with osseointegration) did not differ significantly from conventional; survival was 100% in both arms at 6 mo in a small RCT without an equivalence test (Mello-Machado 2021). Treat as a stability-preservation option, not a survival upgrade. [확인(소표본)]
 - "Osteoporosis = high implant failure." — Short-term comparable to healthy; the risk is long-term and bone-quality-driven, separate from drug/MRONJ risk (Kim 2026). [확인]
 - "Old age is itself a contraindication / a bone-quality diagnosis." — No. Issa 2026 concludes increased age alone does not contraindicate implants or regeneration; the aging effect on osseointegration specifically has barely been studied. Age raises biological plausibility of impaired healing, not a measured risk figure. [확인]
 - "Teriparatide/PTH can be used to improve osseointegration in osteoporotic patients." — Not supported. Every study in Kindaro 2026 is an animal model; no human data exist. The consistent preclinical BIC/removal-torque gains are a hypothesis, and prescribing on them would invert the evidence hierarchy this wiki runs on. [미검증]
@@ -225,4 +225,4 @@ Supporting papers added 2026-08-31 (classification methodology):
 
 **Q3.** OD(골밀도화, Osseodensification)를 Type IV 골에 적용하면 생존율이 올라갑니까? *(근거: Mello-Machado 2021 RCT)*
 
-> **모범답안**: **생존율이 올라간다는 근거는 없다.** 이 오버뷰는 OD에 대해 정확하게 정의한다: Mello-Machado 2021 RCT(n=16)에서 OD는 삽입 토크를 유의하게 올리지만(39 vs 32 Ncm) **ISQ와 6개월 생존율은 통상 드릴링과 동등**하다. 즉 OD는 "**생존 업그레이드가 아닌 안정성 보존 옵션**"이다. OD의 임상적 가치는 연질골에서 과도한 삭제 없이 초기 안정성을 얻는 것 — 생존율을 높인다는 주장은 이 오버뷰의 근거가 지지하지 않는다. 이 점을 환자 상담 시 정직하게 설명해야 한다.
+> **모범답안**: **생존율이 올라간다는 근거는 없다.** 이 오버뷰는 OD에 대해 정확하게 정의한다: Mello-Machado 2021 RCT(n=16)에서 OD는 삽입 토크를 유의하게 올리지만(39 vs 32 Ncm) **ISQ는 통상 드릴링과 유의차가 없고 6개월 생존율은 두 군 모두 100%**였다(소표본, 동등성 검정 아님). 즉 OD는 "**생존 업그레이드가 아닌 안정성 보존 옵션**"이다. OD의 임상적 가치는 연질골에서 과도한 삭제 없이 초기 안정성을 얻는 것 — 생존율을 높인다는 주장은 이 오버뷰의 근거가 지지하지 않는다. 이 점을 환자 상담 시 정직하게 설명해야 한다.

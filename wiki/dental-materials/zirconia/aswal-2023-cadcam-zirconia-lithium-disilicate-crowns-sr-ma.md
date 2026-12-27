@@ -1,6 +1,6 @@
 ---
 title: "Clinical Outcomes of CAD/CAM (Lithium disilicate and Zirconia) Based and Conventional Full Crowns and Fixed Partial Dentures: A Systematic Review and Meta-Analysis"
-authors: Gunjan S. Aswal, Renu Rawat, Dhara Dwivedi, Nitin Prabhakar, Vandana Sharma
+authors: Gunjan S. Aswal, Renu Rawat, Dhara Dwivedi, Nitin Prabhakar, Vinod Kumar
 year: 2023
 date: 2023-04-14
 doi: 10.7759/cureus.37888
@@ -14,29 +14,29 @@ tags: [cadcam, zirconia, lithium-disilicate, metal-ceramic, crown, fpd, esthetic
 ---
 
 ## Three-line Summary
-SR+MA (Cureus 2023; 13 studies, 1,598 restorations, 1,161 patients; mean follow-up 3.6 years) comparing CAD/CAM (zirconia and lithium disilicate) to conventional PFM full crowns and FDPs, using RevMan5 random-effects model for biological, technical, and esthetic complications.
 
-Esthetic complications (color mismatch, surface roughness) were significantly higher in CAD/CAM restorations (OR 16.88, 95% CI 7.59–37.56, p<0.00001); biological (OR 1.17) and technical (OR 1.14) complications were not significantly different from PFM.
+SR+MA (Cureus 2023; 13 studies, 1,598 restorations, 1,161 patients, mean follow-up 3.6 years) comparing CAD/CAM zirconia and lithium disilicate restorations with conventional crowns and fixed partial dentures, whose controls mix metal-ceramic, heat-pressed ceramic and gold.
 
-Survival rates were comparable at mean 3.6 years; esthetic shortfall of CAD/CAM vs PFM is the key clinical disadvantage, though variation in esthetic complication definitions across studies limits interpretation.
+Esthetic complications were higher with CAD/CAM (OR 16.88, 95% CI 7.59–37.56; five studies, I² = 73%), and marginal discoloration was the most frequent. Biological (OR 1.17) and technical (OR 1.14) complications did not differ significantly. No pooled survival comparison between CAD/CAM and conventional was reported.
+
+The evidence applies mostly to veneered ceramics; only one study of monolithic zirconia was included. The abstract calls the outcomes similar, while the discussion says conventional restorations performed better.
 
 ## 세줄요약
-CAD/CAM(지르코니아·리튬 디실리케이트) vs 전통 도재-금속관(Porcelain-Fused-to-Metal, PFM) 크라운 및 FPD SR+MA(Cureus 2023; 13편, 수복물 1,598개, 환자 1,161명; 평균 추적 3.6년); RevMan5 랜덤효과 모델로 생물학적·기술적·심미적 합병증 분석.
 
-심미 합병증(색조 불일치, 표면 거칠기)은 CAD/CAM에서 유의하게 높음(OR 16.88, 95% CI 7.59–37.56, p<0.00001); 생물학적(OR 1.17) 및 기술적(OR 1.14) 합병증은 PFM과 비유의.
+CAD/CAM 지르코니아·리튬 디실리케이트 수복물과 전통 방식의 관·고정성 보철을 비교한 SR+MA(Cureus 2023, 13편, 수복물 1,598개, 1,161명, 평균 추적 3.6년). 대조군에는 금속도재, 열가압 세라믹, 금관이 섞여 있다.
 
-평균 3.6년 생존율은 동등하나, 심미 합병증이 CAD/CAM의 핵심 임상 단점이며 연구 간 심미 합병증 정의 차이가 해석을 제한함.
+심미 합병증은 CAD/CAM이 많았고(OR 16.88, 95% CI 7.59–37.56, 5편, I² = 73%), 가장 흔한 것은 변연 변색이었다. 생물학적(OR 1.17), 기술적(OR 1.14) 합병증은 유의차가 없었다. CAD/CAM과 전통 방식의 생존율을 합산해 비교한 결과는 없다.
+
+근거는 대부분 비니어링한 세라믹에 해당하며 단일구조 지르코니아 연구는 1편뿐이다. 초록은 결과가 비슷하다고 하고, 고찰은 전통 방식이 더 좋았다고 적어 서로 다르다.
 
 ## Summary
-Systematic review and meta-analysis (13 studies, 1,598 restorations, 1,161 patients; mean follow-up 3.6 years) comparing CAD/CAM (zirconia and lithium disilicate) to conventional metal-ceramic (PFM) full crowns and FPDs. Primary outcome: biological, technical, and esthetic complications. Meta-analysis using RevMan5 random-effects model.
 
-Biological complications (OR 1.17, 95% CI 0.64–2.17) and technical complications (OR 1.14, 95% CI 0.86–1.52) were not significantly different. Esthetic complications (color mismatch, surface roughness) were significantly higher in CAD/CAM restorations: OR 16.88 (95% CI 7.59–37.56, p<0.00001). Survival and success rates were comparable between CAD/CAM and conventional.
+SR+MA (Cureus 2023; 13 studies, 1,598 restorations, 1,161 patients, mean follow-up 3.6 years) comparing CAD/CAM zirconia and lithium disilicate restorations with conventional crowns and fixed partial dentures, whose controls mix metal-ceramic, heat-pressed ceramic and gold. Esthetic complications were higher with CAD/CAM (OR 16.88, 95% CI 7.59–37.56; five studies, I² = 73%), and marginal discoloration was the most frequent. Biological (OR 1.17) and technical (OR 1.14) complications did not differ significantly. No pooled survival comparison between CAD/CAM and conventional was reported.
 
 ## Key Contributions
-- Esthetic complications are the principal disadvantage of CAD/CAM restorations vs PFM: color mismatch and surface roughness after adjustment are predominant
-- Biological and technical complication rates: statistically equivalent between CAD/CAM and PFM
-- Survival rates: comparable at mean 3.6 years follow-up
-- Esthetic complication definition varied across studies (patient-reported vs clinician-rated) — limits interpretation
+
+- Pools biological, technical and esthetic complications of CAD/CAM versus conventionally made restorations.
+- Marginal discoloration was the most frequent esthetic complication.
 
 ## Methodology
 - **Design**: SR+MA (PICOS); Cochrane RoB for RCTs; Newcastle-Ottawa for cohorts
@@ -46,11 +46,19 @@ Biological complications (OR 1.17, 95% CI 0.64–2.17) and technical complicatio
 
 ## Results
 
-| Outcome | OR | 95% CI | Significance |
+| Outcome (CAD/CAM vs conventional) | OR | 95% CI | Note |
 |---|---|---|---|
-| Biological complications | 1.17 | 0.64–2.17 | NS |
-| Technical complications | 1.14 | 0.86–1.52 | NS |
-| **Esthetic complications** | **16.88** | **7.59–37.56** | **p<0.00001** |
+| Biological complications | 1.17 | 0.64–2.17 | Not significant |
+| Technical complications | 1.14 | 0.86–1.52 | Not significant |
+| Esthetic complications | 16.88 | 7.59–37.56 | p < 0.00001; five studies, I² = 73% |
+
+- Survival and success were pooled for single crowns versus fixed partial dentures, not for CAD/CAM versus conventional.
+
+## Limitations
+
+- Mostly veneered zirconia and lithium disilicate; one study on monolithic zirconia.
+- Comparators were mixed, and not all studies used the same (USPHS) criteria.
+- The abstract ("similar clinical outcomes") and discussion (conventional better) disagree.
 
 ## Related Papers
 - [[dental-materials/ceramic/saravi-2021-cadcam-all-ceramic-fdp-clinical-sr-ma]] — CAD/CAM all-ceramic FDP SR+MA

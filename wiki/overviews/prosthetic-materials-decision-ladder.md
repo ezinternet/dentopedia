@@ -20,12 +20,12 @@ tags: [prosthetic-materials, zirconia, lithium-disilicate, screw-vs-cement, over
 > [!summary] 한국어 핵심요약
 > - 핵심 명제: 보철 재료 결정을 4축 — 단관 재료 (리튬디실리케이트 (Lithium Disilicate, LDS) vs 지르코니아 vs 도재용착주조관 (PFM))·나사 vs 시멘트 유지·오버덴쳐 어태치먼트·지대주 (abutment) 디자인 — 으로 구조화. prosthetic-materials 32편 spine.
 > - 축 1 단관 재료: 단일체 (monolithic) LDS 5년 생존 98.5%로 최고, 지르코니아·PFM 97.1%로 유사. 단일체 디자인이 베니어 (veneered) 대비 칩핑·파절 (chipping/fracture) 유의 감소 (Pjetursson 2026 SR+MA, 64편 11,560 crowns). [확인]
-> - 단관 ladder: 전치부 심미 → 단일체 LDS (e.max) 또는 4Y-PSZ, 구치부 강도 → 단일체 3Y-TZP 또는 4Y-PSZ, 3-unit 브릿지 → 단일체 3Y-TZP (Waltenberger 2025 S3 명시), 전악 → 3Y-TZP 또는 PFM.
+> - 단관 ladder: 전치부 심미 → 단일체 LDS (e.max) 또는 4Y-PSZ, 구치부 강도 → 단일체 3Y-TZP 또는 4Y-PSZ, 3-unit 브릿지 → 단일체 3Y-TZP (Waltenberger 2025 S3 명시), 전악 → 금속도재(PFM)가 기준, 3Y-TZP는 가능하나 근거 불충분·합병증 많음 (Waltenberger 2025).
 > - 축 2 나사 vs 시멘트: 1차 권장은 나사 유지 — 시멘트 잔류 (excess cement)로 인한 임플란트주위염 (peri-implantitis) 회피 + 회수 가능. 나사가 6개월 변연골소실 (MBL) SMD −0.63 낮고 1–5년은 유의차 없음 (Tomar 2025; 합병증 결과는 논문 내 모순). 단 나사풀림 (loosening) 18% (적정토크 35 Ncm·교합조정으로 감소).
 > - 시멘트 적응증: 나사 접근구가 심미 부담 (전치부 각진 지대주)이고 지대주가 충분히 retentive (≥4mm height)하며 시멘트 마진이 치은연상 (epigingival)일 때.
 > - 축 3 오버덴쳐 어태치먼트: 하악 무치악은 2 implant + 볼 (ball) 어태치먼트가 1차 (합병증 최소, McGill consensus 합치). 좁은 악간공간은 로케이터 (Locator), 환자만족 우선은 텔레스코픽 (단 MBL 큼). 자석 (magnet)은 열위로 회피.
 > - 상악 오버덴쳐: 4 implant vs 6 implant 생존·합병증·만족도 모두 유의차 없음 (NS) — 환자 부담·외과시간 고려 시 4 implant + splinted bar가 합리적 (DiFrancesco 2021). [확인]
-> - 축 4 지대주 디자인: 1차 선택은 티타늄 (Ti) 또는 Ti-base (응력분포 일관, Ziada 2025 유한요소분석 (FEA)). 지르코니아 지대주는 전치부 심미용이나 고하중 부위 회피. 지대주 삭제 수렴각 (TOC)은 현실적으로 10–22° (Tiu 2015).
+> - 축 4 지대주 디자인: 1차 선택은 티타늄 (Ti) 또는 Ti-base (사면하중 응력이 가장 낮음, Ziada 2025 유한요소분석 (FEA)). 지르코니아 지대주는 전치부 심미용이나 고하중 부위 회피. 지대주 삭제 수렴각 (TOC)은 현실적으로 10–22° (Tiu 2015).
 > - 오판 패턴: ① "베니어가 심미 우월" (단일체가 칩핑 유의 감소·심미 차이 미미), ② "상악 6 implant가 더 안전" (4 vs 6 NS).
 > - 근거 한계: 축 1–3은 [확인] (다수 SR+MA), 축 4 지대주·삭제는 [확인] (FEA·단면연구·narrative 혼합).
 
@@ -33,7 +33,7 @@ tags: [prosthetic-materials, zirconia, lithium-disilicate, screw-vs-cement, over
 
 Synthesis of 32 prosthetic-materials papers across 4 axes: (1) single-crown material — monolithic lithium disilicate (LDS) leads at 98.5% 5-year survival (Pjetursson 2026 SR+MA, 64 studies, 11,560 crowns), monolithic design reduces chipping vs veneered; zirconia and PFM at 97.1%; (2) screw vs cement retention — screw is the default (6-month MBL SMD −0.63 lower, NS at 1–5 years; Tomar 2025).
 
-(3) Overdenture attachments — mandibular 2-implant ball attachment has fewest prosthetic complications (≈½ of locator/magnet); maxillary 4 vs 6 implants are equivalent in survival/complications/satisfaction (DiFrancesco 2021 SR+MA, 15 studies); (4) abutment design — titanium or Ti-base is the primary choice (consistent stress distribution, FEA Ziada 2025); realistic taper convergence 10–22° (Tiu 2015).
+(3) Overdenture attachments — mandibular 2-implant ball attachment has fewest prosthetic complications (≈½ of locator/magnet); maxillary 4 vs 6 implants are equivalent in survival/complications/satisfaction (DiFrancesco 2021 SR+MA, 15 studies); (4) abutment design — titanium or Ti-base is the primary choice (lowest stress under oblique loading, FEA Ziada 2025); realistic taper convergence 10–22° (Tiu 2015).
 
 Two common misjudgments: "veneered ceramic is esthetically superior" (monolithic reduces chipping with minimal esthetic difference) and "6 implants are safer than 4 for maxillary overdentures" (outcomes equivalent).
 
@@ -43,7 +43,7 @@ Two common misjudgments: "veneered ceramic is esthetically superior" (monolithic
 
 ②나사(screw) vs 시멘트 유지: 나사 유지가 기본값(6개월 변연골소실(Marginal Bone Loss, MBL) 0.63 SMD 낮음·1–5년 유의차 없음, Tomar 2025); ③하악 오버덴쳐: 2 implant + 볼 어태치먼트가 합병증 최소; 상악 4 vs 6 implant 생존·합병증·만족도 모두 무차이(DiFrancesco 2021).
 
-④지대주(abutment) 디자인: 티타늄 또는 Ti-base가 응력 분포 일관(Ziada 2025 FEA), 수렴각(Taper of Convergence) 현실적으로 10–22°; 오판 패턴: "베니어=심미 우월"(단일체 칩핑↓·심미 차이 미미)·"상악 6 implant=더 안전"(4 vs 6 NS).
+④지대주(abutment) 디자인: 티타늄 또는 Ti-base가 사면하중 응력 최저(Ziada 2025 FEA), 수렴각(Taper of Convergence) 현실적으로 10–22°; 오판 패턴: "베니어=심미 우월"(단일체 칩핑↓·심미 차이 미미)·"상악 6 implant=더 안전"(4 vs 6 NS).
 
 ## Summary
 
@@ -54,7 +54,7 @@ Two common misjudgments: "veneered ceramic is esthetically superior" (monolithic
 2. **임플란트 단관 screw vs cement — 6mo screw MBL 0.63 SMD 낮음. 1–5년 유의차 없음** (합병증 RR 0.54는 논문 내 모순으로 인용하지 않음) — Tomar 2025 SR+MA (7편, 334 implants, 3-10y). [확인]
 3. **하악 임플란트 overdenture — ball attachment 보철 합병증 ½ (vs locator·magnet). 변연골 차이 없음** — Sutariya 2021 SR+MA (RCT 6편), Aung 2025 SR+MA (MDI). [확인]
 4. **상악 overdenture 4 implant vs 6 implant — 임플란트·보철 생존, 합병증, 환자만족도 모두 NS** — DiFrancesco 2021 SR+MA (15편, 1-10y). [확인]
-5. **DGI/DGZMK S3 — 단관 LDS/지르코니아 권고 (3y 생존 96-97%). 단위 브릿지·전악 수복은 3Y-TZP만 근거 충분** — Waltenberger 2025 S3 가이드라인. [확인]
+5. **DGI/DGZMK S3 — 단관 LDS/지르코니아 권고 (3y 생존 96-97%). 구치부 3–4단위 브릿지는 3Y-TZP. 전악은 3Y-TZP도 근거 불충분이고 금속도재가 기준** — Waltenberger 2025 S3 가이드라인. [확인]
 
 ## Results
 
@@ -120,7 +120,7 @@ Two common misjudgments: "veneered ceramic is esthetically superior" (monolithic
 | Spine paper | Evidence | Key finding |
 |---|---|---|
 | [[prosthetic-materials/chan-2026-fea-cad-cam-zirconia-3d-printed-hybrid]] | in-vitro (FEA) | CAD/CAM Zr crown + 3D-printed hybrid abutment — custom abutment 응력 −90%, Ti-base −27% |
-| [[prosthetic-materials/abutment-screw/ziada-2025-abutment-material-stress-distribution-fea]] | in-vitro (FEA) | Internal connection × abutment material — Ti가 일관된 응력 분포. Co-Cr·Zr 비교 |
+| [[prosthetic-materials/abutment-screw/ziada-2025-abutment-material-stress-distribution-fea]] | in-vitro (FEA) | Internal connection × abutment material — 사면하중에서 Ti 응력 최저(축하중은 항상 최저 아님). Co-Cr·Zr 비교 |
 | [[prosthetic-materials/tooth-preparation/tiu-2015-clinical-tooth-preparations-measuring-sr]] | sr (23편) | 권장 TOC 1960s 2-5° → 현재 10-22°. 권장값은 구강 외에서 달성되기 더 쉬움(초록) |
 | [[prosthetic-materials/tooth-preparation/abdulla-2018-convergence-all-ceramic-crowns-dubai-practice]] | cross-sectional | All-ceramic prep TOC 평균 MD 21° |
 | [[prosthetic-materials/habibzadeh-2024-full-ceramic-rbfdp-sr]] | sr (14편 3-10y) | RBFDP 생존 76-100%. Cantilever > fixed-fixed. e.max ZirCAD 등 |
@@ -130,7 +130,7 @@ Two common misjudgments: "veneered ceramic is esthetically superior" (monolithic
 | [[prosthetic-materials/ghodsi-2023-resin-cement-partial-coverage-sr]] | sr (68편) | PCR (inlay·onlay·veneer·endocrown) cement 선택 — 금속 PCR self/dual, 얇은 세라믹 light-cure |
 
 **임상 ladder (abutment·prep)**:
-1. **임플란트 abutment 1st choice** — Ti or Ti-base. 응력 분포 일관 (Ziada 2025 FEA).
+1. **임플란트 abutment 1st choice** — Ti or Ti-base. 사면하중 응력 최저 (Ziada 2025 FEA).
 2. **Zr abutment** — 전치부 심미 우선. FEA가 cortical bone 응력 우려 → high-load 부위 회피.
 3. **CAD/CAM Zr crown + hybrid abutment** — Chan 2026 FEA가 우수. 신기술 옵션.
 4. **Crown prep TOC** — 10-22° (Tiu 2015). 1960s 2-5°는 비현실적.

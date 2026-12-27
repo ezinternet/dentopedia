@@ -56,4 +56,4 @@ Retrospective study evaluating long-term outcomes of Osstem CA (calcium-modified
 ## Related Papers
 - [[implants/surface/kim-2020-sa-implant-acid-etched-alumina-long-term]] — same group, SA surface: 94.8% survival; comparison baseline
 - [[implants/surface/kim-2016-hydrophilic-tapered-implant-6week-12week-loading]] — hydrophilic surface early loading: 6wk ≈ 12wk in maxilla
-- [[implants/isq/seol-2017-uv-implant-resonance-frequency-early-loading]] — UV-functionalized surface (contact angle ≈ 0°): no stability dip
+- [[implants/isq/seol-2017-uv-implant-resonance-frequency-early-loading]] — UV-functionalized surface (contact angle ≈ 0°): uncontrolled cases, early ISQ rose in some sites and fell in others

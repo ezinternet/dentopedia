@@ -13,7 +13,7 @@ source_collection: external
 
 Network meta-analysis (NMA) of 40 RCTs (1,904 TMJs; search to 29 July 2024; PROSPERO CRD42024563975) ranking agents injected with TMJ arthrocentesis for pain (VAS) and unassisted maximum opening (UMO).
 
-By SUCRA the authors name HA+PRP best at 1 month, i-PRF at 3 months and BMAC at ≥6 months; hyaluronic acid (HA) alone ranked mid-table (51.6% for pain at 1 month, 29.1% at 3 months) and corticosteroid low (18.3% for pain, 0% for opening at ≥6 months).
+By SUCRA the authors name HA+PRP best at 1 month, i-PRF at 3 months and BMAC at ≥6 months; hyaluronic acid (HA) alone ranked mid-table for pain at 1 month (51.6%) but last at 3 months (29.1%, below placebo at 33.5%) and corticosteroid low (18.3% for pain, 0% for opening at ≥6 months).
 
 Read these as rankings, not proof of superiority: at 3 months only i-PRF beat placebo/lavage, the authors found no significant overall difference among the three top agents, and drug types, doses, HA molecular weight and PRP preparation were pooled.
 
@@ -21,7 +21,7 @@ Read these as rankings, not proof of superiority: at 3 months only i-PRF beat pl
 
 악관절 관절강세척 (Arthrocentesis) 병용 주사제를 비교한 네트워크 메타분석 (Network Meta-Analysis, NMA) — RCT 40편, 악관절 1,904개, 통증 (VAS)과 무보조 최대개구량 (Unassisted Maximum Opening, UMO) 평가.
 
-누적순위곡선하면적 (Surface Under the Cumulative Ranking Curve, SUCRA) 기준 저자가 꼽은 최상위는 1개월 히알루론산 (Hyaluronic Acid, HA)+혈소판풍부혈장 (Platelet-Rich Plasma, PRP), 3개월 주입형 혈소판농축섬유소 (Injectable Platelet-Rich Fibrin, i-PRF), 6개월 이상 골수흡인농축물 (Bone Marrow Aspirate Concentrate, BMAC); HA 단독은 중위권, 코르티코스테로이드 (Corticosteroid, CS)는 하위권.
+누적순위곡선하면적 (Surface Under the Cumulative Ranking Curve, SUCRA) 기준 저자가 꼽은 최상위는 1개월 히알루론산 (Hyaluronic Acid, HA)+혈소판풍부혈장 (Platelet-Rich Plasma, PRP), 3개월 주입형 혈소판농축섬유소 (Injectable Platelet-Rich Fibrin, i-PRF), 6개월 이상 골수흡인농축물 (Bone Marrow Aspirate Concentrate, BMAC); HA 단독은 1개월 통증에서 중위권이지만 3개월에는 최하위(29.1%, 위약 33.5%보다 낮음), 코르티코스테로이드 (Corticosteroid, CS)는 하위권.
 
 순위일 뿐 우월성 증명은 아님: 3개월에 위약·세척보다 유의하게 나은 것은 i-PRF뿐이고, 상위 세 약제 사이에 전체적으로 유의한 차이는 없었으며, 약제 종류·용량·제조법을 묶어 분석했다.
 

@@ -15,46 +15,53 @@ tags: [isq, osstell, periotest, rfa, implant-stability, in-vitro, calibration]
 
 ## Three-line Summary
 
-In vitro acrylic-cube study (n=49 implants, 3 sub-experiments) comparing Osstell (ISQ/RFA) vs Periotest (PTV) across simulated fibrous encapsulation, progressive crestal bone loss (0–6 mm exposure), and time-dependent interface stiffening.
+In vitro study of 49 implants in acrylic cubes comparing Osstell (ISQ) and Periotest (PTV) across hard and soft interfaces and 0–6 mm of implant exposure; interface hardening was followed with Osstell only.
 
-Both systems detected interface differences and graded horizontal exposure (P<0.001); Osstell was more reliable (smaller SDs) and uniquely tracked progressive stiffening (r=0.986), with ISQ declining monotonically from ~70 to ~52 across 0–6 mm exposure; ISQ <55 aligned with the published failure-risk threshold.
+Both devices separated hard from soft interfaces (ISQ 70.43 vs 53.95) and graded exposure (P < 0.001). ISQ fell from 70.43 to 64.14, 59.47 and 52.14 at 0, 2, 4 and 6 mm. ISQ also rose with resin curing time (r = 0.986).
 
-Supports the clinical ISQ interpretation framework for loading decisions; absolute ISQ values in acrylic cannot be extrapolated to heterogeneous trabecular bone in vivo.
+The authors conclude that Osstell was more reliable in hard and soft interfaces, while Periotest reliability increased as stability fell. The study has no failure or loading data.
 
 ## 세줄요약
 
-in vitro 아크릴 큐브 연구 (n=49 임플란트, 3개 부분실험) — Osstell (임플란트 안정성 지수/공명주파수분석, ISQ/RFA) vs Periotest (PTV)를 섬유성 피막, 점진적 수평 노출 (0–6 mm), 계면 경화 시나리오에서 비교.
+아크릴 블록에 심은 임플란트 49개로 Osstell(ISQ)과 Periotest(PTV)를 비교한 체외 연구. 단단한/무른 계면과 0–6 mm 노출에서 두 기기를 비교했고, 계면 경화 실험은 Osstell로만 측정했다.
 
-양 시스템이 인터페이스 차이와 수평 노출 단계 모두 검출(P<0.001); Osstell이 표준편차 더 작고(신뢰성 우수), 계면 경화도 추적 유일(r=0.986); ISQ는 0→6 mm 노출에서 ~70→~52로 단조 감소, ISQ <55가 실패 위험 구간과 일치.
+두 기기 모두 단단한 계면과 무른 계면(ISQ 70.43 대 53.95), 노출 정도를 구분했다(P < 0.001). ISQ는 노출 0, 2, 4, 6 mm에서 70.43, 64.14, 59.47, 52.14였다. 레진이 굳는 시간에 따라 ISQ도 올랐다(r = 0.986).
 
-임상 ISQ 해석 프레임워크(부하 결정)를 지지; 균질 아크릴에서 측정한 절대 ISQ 수치는 이질적인 해면골 in vivo 조건으로 외삽 불가.
+저자는 단단한·무른 계면에서 Osstell의 신뢰성이 더 높다고 결론지었고, Periotest는 안정성이 낮아질수록 신뢰성이 올라갔다고 적었다. 실패나 부하 자료는 없다.
 
 ## Summary
-This in-vitro acrylic-cube study by Al-Jetaily and Al-Dosari directly compared the two leading implant-stability quantification systems — Osstell (resonance frequency analysis, ISQ) and Periotest (electronic percussion, PTV) — across three controlled scenarios designed to mimic the principal clinical failure modes: fibrous encapsulation, progressive crestal bone loss, and bone-interface stiffening over time. Forty-nine fixtures were embedded in acrylic cubes and tested in (1) hard vs soft interface, (2) four levels of horizontal fixture exposure (0, 2, 4, 6 mm), and (3) a hardening autopolymerizing resin interface.
 
-Both systems were sensitive to interface changes and to bone-loss simulation (P < 0.001), but Osstell stood out on two fronts. First, its within-group standard deviations in hard and soft interfaces were smaller than Periotest's (Osstell SD 0.0 / 0.24 vs Periotest SD 0.24 / 0.28). Second, only Osstell tracked the time-dependent stiffening of the resin interface with a near-perfect correlation (r = 0.986) — an analogue of secondary stability development. Importantly, the soft-interface mean ISQ of 53.95 ± 0.24 sat just below Sennerby's published ISQ < 55 failure-risk threshold, supporting the clinical decision rule.
-
-For everyday clinical use, this paper underwrites the standard ISQ interpretation: values around 70 reflect a well-integrated implant, values dropping toward and below 55 signal failure risk, and progressive crestal bone loss produces a roughly monotonic ISQ decline (here, 70 → 52 across 0 → 6 mm exposure). It does not, however, substitute for in-vivo validation, and the absolute ISQ values produced in a homogeneous acrylic block cannot be extrapolated to heterogeneous trabecular bone.
+Head-to-head of two stability devices in a controlled acrylic model with three parts: hard versus soft interface (14 implants), exposure of 0, 2, 4 and 6 mm (28 implants), and a curing resin interface (7 implants, Osstell only). The soft-interface ISQ of 53.95 was noted by the authors to coincide with Sennerby's observation; the study itself did not test a failure threshold.
 
 ## Key Contributions
-- Quantified ISQ–PTV correspondence in a controlled model: ISQ 70.0 at hard contact, ISQ 53.95 at soft interface — bridging the two scales clinically.
-- Showed monotonic ISQ decline (70.4 → 64.1 → 57.5 → 52.1) with each 2 mm increment of horizontal fixture exposure; PTV mirrored this (−3.52 → +4.33).
-- Osstell uniquely tracked progressive interface stiffening over 28 min (r = 0.986) — a mechanistic analogue of secondary stability development.
-- Confirmed ISQ < 55 as a meaningful risk zone (matches Sennerby's published threshold and Osstell manufacturer's ISQ < 50 cutoff).
-- Osstell was more reliable overall in hard and soft interfaces (lower SDs); Periotest's reliability paradoxically improved at low stability — a likely sensor-saturation artifact.
+
+- ISQ and PTV measured on the same implants under controlled loss of contact.
+- ISQ followed curing of a resin interface over time; Periotest was not tested in this part.
 
 ## Methodology
-Forty-nine implant fixtures were placed in acrylic cubes. Part I tested 14 fixtures (7 hard, 7 soft polyvinyl siloxane). Part II divided 28 fixtures into four exposure groups (0, 2, 4, 6 mm horizontal exposure, n = 7 each). Part III placed 7 fixtures in autopolymerizing acrylic resin and measured ISQ across 28 minutes as it cured. Each fixture was measured with both Osstell (Smartpeg, ISQ 1–100) and Periotest (PTV scale). Group means, SDs, and Pearson correlations (exposure–PTV, exposure–ISQ, hardening time–stiffness) were computed. Significance threshold P < 0.001 for the main comparisons.
+
+- 49 implants in acrylic cubes. Part I: 7 hard and 7 soft (polyvinyl siloxane) interfaces. Part II: exposure of 0, 2, 4, 6 mm, n = 7 each. Part III: 7 implants in autopolymerizing resin, ISQ every minute for 30 min.
+- Part I t-test, Part II one-way ANOVA, Spearman's rho for correlations.
 
 ## Results
-- **Hard vs soft interface (Part I)**: ISQ 70.0 ± 0.0 vs 53.95 ± 0.24; PTV −3.52 ± 0.39 vs significantly higher; both P < 0.001.
-- **Horizontal exposure (Part II, 0/2/4/6 mm)**:
-  - Mean ISQ: 70.43 / 64.14 / 57.47 / 52.14 (r = −0.946 with exposure)
-  - Mean PTV: −3.52 / −1.14 / +1.28 / +4.33 (r = +0.967 with exposure)
-- **Hardening interface (Part III, 28 min)**: ISQ rose monotonically; r = 0.986 between Osstell readings and resin stiffness change.
-- **Reliability (SD across Part II groups, 0/2/4/6 mm)**:
-  - Osstell: 0.00 / 0.24 / 0.40 / 0.32
-  - Periotest: 0.39 / 0.00 / 0.00 / 0.14
+
+| Condition | ISQ (SD) | PTV (SD) |
+|---|---|---|
+| Hard interface / 0 mm exposure | 70.43 (0.00) | −3.52 (0.39) |
+| Soft interface | 53.95 (0.24) | 5.7 (0.28) |
+| 2 mm exposure | 64.14 (0.24) | −1.14 (0.00) |
+| 4 mm exposure | 59.47 (0.41) | 1.28 (0.00) |
+| 6 mm exposure | 52.14 (0.32) | 4.33 (0.14) |
+
+- Correlation with exposure: PTV r = 0.967, ISQ r = −0.946.
+- Curing time and ISQ: r = 0.986.
+- The 4 mm ISQ is 59.47 in the text and Table 2, and 57.47 in Figure 2.
+
+## Limitations
+
+- Homogeneous acrylic; absolute values do not transfer to bone.
+- Periotest was not tested for interface hardening, so the devices cannot be compared on that point.
+- The authors link the Periotest result to standardised height, angulation and distance of the handpiece.
 
 ## Related Papers
 - [[implants/isq/sennerby-2008-implant-stability-resonance-frequency-analysis]] — RFA principles and the ISQ < 55 risk threshold confirmed here

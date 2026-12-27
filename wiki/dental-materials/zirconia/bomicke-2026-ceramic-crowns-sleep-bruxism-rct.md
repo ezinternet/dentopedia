@@ -87,6 +87,6 @@ Sleep bruxism (SB) is widely presumed to increase occlusal loads and risk cerami
 ## Related Papers
 
 - [[dental-materials/zirconia/leitao-2022-monolithic-zirconia-single-crown-survival-sr]] — reinforces: pooled monolithic zirconia single-crown survival SR; this RCT adds the bruxism-stratified, no-guard subset.
-- [[dental-materials/zirconia/aswal-2023-cadcam-zirconia-lithium-disilicate-crowns-sr-ma]] — extends: SR+MA comparing zirconia vs LiDi crowns; this trial adds a head-to-head under an occlusal-overload risk factor.
+- [[dental-materials/zirconia/aswal-2023-cadcam-zirconia-lithium-disilicate-crowns-sr-ma]] — extends: SR+MA comparing CAD/CAM zirconia and LiDi restorations with conventional ones; this trial adds a head-to-head under an occlusal-overload risk factor.
 - [[dental-materials/zirconia/koenig-2024-ltd-monolithic-zirconia-5year-prospective]] — related: longer-term prospective monolithic zirconia clinical performance.
 - [[occlusion/fan-2018-occlusal-trauma-and-excessive-occlusal]] — applies-to: occlusal-overload/trauma framework that motivates the bruxism-as-risk hypothesis tested here.

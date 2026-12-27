@@ -10,50 +10,52 @@ evidence_level: sr+ma
 pdf_path: /Users/oracleneo/llm-wiki/papers/valesan-2021-tmd-prevalence-sr-ma.pdf
 pdf_filename: valesan-2021-tmd-prevalence-sr-ma.pdf
 source_collection: external
+full_text: false
 tags: [prevalence, tmd, epidemiology, meta-analysis, disc-displacement]
 ---
 
+
+abstract-only — publisher landing/abstract page, full text not retrieved
+
 ## Three-line Summary
 
-SR+MA (largest TMD prevalence synthesis at publication) of population-based studies using standardized diagnostic criteria (RDC/TMD or DC/TMD), examining global TMD epidemiology.
+SR+MA (Clin Oral Investig 2021), held as abstract only, of 21 observational studies on the prevalence of temporomandibular joint disorders (TMJD) in the general population, diagnosed with RDC/TMD or DC/TMD.
 
-Pooled prevalence: any TMD sign/symptom ~31%; painful TMD ~11–13%; disc displacement ~30%; all analyses showed high heterogeneity (I²>80%).
+In adults and the elderly, TMJD was 31.1%, disc displacement 19.1% and degenerative joint disease 9.8%. In children and adolescents the figures were 11.3%, 8.3% and 0.4%. The most prevalent disorder was disc displacement with reduction (25.9% and 7.4%).
 
-Women had 1.5–2× higher rates of painful TMD than men; peak age group was 20–45 years; disc displacement was frequently asymptomatic.
+Risk of bias was low in 10 studies, moderate in 7 and high in 4. The abstract reports no sex difference, peak age, painful TMD estimate or heterogeneity.
 
 ## 세줄요약
 
-SR+MA: 표준 진단기준(RDC/TMD·DC/TMD) 기반 인구집단 연구를 대상으로 한 TMD 세계 유병률 통합 분석.
+일반 인구의 턱관절장애(TMJD) 유병률을 RDC/TMD 또는 DC/TMD로 진단한 관찰연구 21편의 SR+MA(Clin Oral Investig 2021). 초록만 보유.
 
-통합 유병률: TMD 징후·증상 전체 약 31%, 통증성 TMD 약 11–13%, 관절원판 변위 약 30%; 모든 분석에서 높은 이질성(I²>80%).
+성인·노인은 TMJD 31.1%, 관절원판 변위 19.1%, 퇴행성 관절질환 9.8%. 소아·청소년은 각각 11.3%, 8.3%, 0.4%. 가장 흔한 것은 정복성 관절원판 변위(25.9%와 7.4%).
 
-여성이 남성보다 통증성 TMD 1.5–2배 높음; 호발 연령 20–45세; 관절원판 변위의 상당수는 무증상.
+비뚤림 위험은 낮음 10편, 중간 7편, 높음 4편. 초록에는 성별 차이, 호발 연령, 통증성 TMD 추정치, 이질성이 없다.
 
 ## Summary
-This systematic review and meta-analysis published in Clinical Oral Investigations (2021) provides the largest epidemiological synthesis of 악관절증 (Temporomandibular Disorder, TMD) prevalence globally. Pooled data showed approximately 31% prevalence for any TMD sign or symptom in the general population. Painful TMD (myofascial pain and/or arthralgia) affected approximately 11–13%. Disc displacement prevalence was approximately 30%, though many cases are asymptomatic. Women showed 1.5–2× higher rates of painful TMD versus men. Peak prevalence was in the 20–45 year age group. High heterogeneity (I²>80%) across included studies reflects variation in diagnostic criteria and sampling methods.
 
-## Key Contributions
-- Largest prevalence SR+MA for TMD at time of publication
-- Distinguishes painful TMD (clinically important) from disc displacement (often asymptomatic)
-- Quantifies sex disparity: female predominance in painful TMD
-- Establishes age distribution: predominantly 20–45 years
-- Provides epidemiological foundation for TMD treatment research and resource planning
+SR+MA (Clin Oral Investig 2021), held as abstract only, of 21 observational studies on the prevalence of temporomandibular joint disorders (TMJD) in the general population, diagnosed with RDC/TMD or DC/TMD. In adults and the elderly, TMJD was 31.1%, disc displacement 19.1% and degenerative joint disease 9.8%. In children and adolescents the figures were 11.3%, 8.3% and 0.4%. The most prevalent disorder was disc displacement with reduction (25.9% and 7.4%).
 
 ## Methodology
-- Databases: PubMed, Embase, Cochrane, Lilacs
-- Inclusion: population-based cross-sectional/cohort studies; standardized TMD diagnosis (RDC/TMD or DC/TMD preferred)
-- Primary: prevalence of any TMD sign/symptom
-- Secondary: subtype-specific prevalence, sex and age distribution
-- Random-effects meta-analysis; inverse-variance weighting
-- Meta-regression for moderators (age, sex, diagnostic criteria)
+
+- Five main electronic databases and three grey literature sources; 21 of 2,741 articles included.
+- Observational studies using RDC/TMD or DC/TMD; two blinded reviewers; Joanna Briggs Institute checklist for risk of bias; meta-analysis in R.
 
 ## Results
-- **Any TMD sign/symptom**: ~31% pooled prevalence
-- **Painful TMD** (myofascial + arthralgia): ~11–13%
-- **Disc displacement** (with and without reduction): ~30%
-- **Sex**: Women 1.5–2× more likely to have painful TMD
-- **Age**: Peak 20–45 years; lower in children and elderly
-- High heterogeneity (I²>80%) across all analyses
+
+| | Adults/elderly | Children/adolescents |
+|---|---|---|
+| TMJD | 31.1% | 11.3% |
+| Disc displacement | 19.1% | 8.3% |
+| Degenerative joint disease | 9.8% | 0.4% |
+| Disc displacement with reduction | 25.9% | 7.4% |
+
+- Risk of bias: low 10, moderate 7, high 4.
+
+## Limitations
+
+Abstract only: the abstract states no limitations and no heterogeneity values.
 
 ## Related Papers
 - [[tmj/bmj-2023-tmd-chronic-pain-management-guideline]] — uses prevalence data for burden framing

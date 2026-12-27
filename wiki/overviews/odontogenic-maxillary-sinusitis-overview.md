@@ -90,7 +90,7 @@ Oroantral fistula (OAF) closure follows a size-and-timing decision tree: <3 mm s
 | Paper | 축 | Design | Key finding | Confidence |
 |---|---|---|---|---|
 | [[oral-medicine/odontogenic-sinusitis/kim-2019-definition-management-odontogenic-maxillary]] | 인식·기전 | narrative review | OMS = 만성 상악동염의 30–40%; 다균·생물막; CLP/FESS/MESS 비교 | narrative-review |
-| [[oral-medicine/odontogenic-sinusitis/psillas-2020-odontogenic-maxillary-sinusitis-comprehensive-review]] | 인식·개요 | narrative review | 단측 상악동염 ~30% 치성; 발치·치성감염·OAF 주원인; 치과+ESS 병행 표준 | narrative-review |
+| [[oral-medicine/odontogenic-sinusitis/psillas-2020-odontogenic-maxillary-sinusitis-comprehensive-review]] | 인식·개요 | narrative review | 단측 상악동염 ~30% 치성; 발치·치성감염·OAF 주원인; 치과 치료 후 증상이 남으면 내시경 부비동 수술(ESS); 순서에 합의 없음 | narrative-review |
 | [[oral-medicine/odontogenic-sinusitis/martu-2022-odontogenic-sinusitis-diagnosis-treatment-narrative-review]] | 인식·진단·치료 | narrative review | 상악동염의 10–14%(최대 40%)·단측의 75%가 치성; 의인성 55.97%; 치성 감염 발견: CBCT 67%, 초기 방사선사진의 86%는 놓침 | narrative-review |
 | [[oral-medicine/orlandi-2016-international-consensus-statement-allergy-rhinology]] | 범위 경계(일반 RS 지침) | international consensus (ICAR:RS) | 치성 ARS 근거등급 C, OAF 유일 독립 예측인자; 일반 CRS: 비강 스테로이드 A·식염수 세척 B | consensus |
 | [[oral-medicine/odontogenic-sinusitis/lin-2024-odontogenic-maxillary-sinusitis-expert-consensus]] | 진단·분류 | expert consensus | 단측 상악동 혼탁 45–72% 치성; 표준 분류·다학제 알고리즘 | consensus |

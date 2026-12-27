@@ -51,5 +51,5 @@ RCT comparing 6-week (early) vs 12-week (conventional) loading of hydrophilic ta
 
 ## Related Papers
 - [[implants/surface/kim-2022-ca-implant-superhydrophilic-surface-long-term]] — CA surface long-term: same Korean group, same institution
-- [[implants/isq/seol-2017-uv-implant-resonance-frequency-early-loading]] — UV hydrophilic surface: even faster early loading (1–4 weeks)
+- [[implants/isq/seol-2017-uv-implant-resonance-frequency-early-loading]] — UV hydrophilic surface: loading at 1 week to 2 months in uncontrolled cases
 - [[implants/isq/andreatta-2020-simplified-loading-protocol-neoss-1year]] — IT>40Ncm criterion for 6–8wk loading

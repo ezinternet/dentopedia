@@ -15,31 +15,34 @@ tags: []
 
 ## Three-line Summary
 
-3D finite element analysis comparing peri-implant stress across two internal connection designs (star tube-in-tube vs Morse+internal hex) × four customized abutment materials (titanium, Co-Cr, Co-Cr-S, zirconia) under axial (200 N) and oblique (100 N at 45°) loading.
+3D finite element analysis of two internal implant-abutment connections (star-shaped tube-in-tube, S; hybrid Morse taper with internal hex, H) with four customized abutment materials (titanium, Co-Cr, Co-Cr-S, zirconia) under axial (200 N) and oblique (100 N at 45°) loading.
 
-Stresses concentrated in crestal cortical bone and were higher under oblique than axial loading; titanium abutments produced the lowest and most stable von Mises stress across all connection–load combinations (peak oblique Co-Cr 99.06 MPa vs titanium lower).
+Under oblique loading titanium had the lowest stress in implant, abutment and screw, and peak compressive stress in cortical bone was 59.3 MPa with S (Ti) versus 99.06 MPa with H (Co-Cr). Under axial loading titanium was not always lowest. The two connections showed similar stress patterns.
 
-Titanium remains the safest abutment material for stress minimization; FEA assumptions limit direct clinical translation, and the finding should be validated in biomechanical bench or clinical studies.
+Oblique loading produced cortical strain above the safe limit (over 6000 με) with every material, titanium included. These are model results without clinical outcomes.
 
 ## 세줄요약
 
-3D 유한요소분석(Finite Element Analysis, FEA): 내부 연결부 두 종류(star tube-in-tube vs Morse+내부 헥스) × 맞춤 어버트먼트 재료 4종(티타늄·Co-Cr·Co-Cr-S·지르코니아) 조합에서 축 방향(200 N) 및 사선(100 N, 45°) 하중 하 변연부 응력 분포 비교.
+임플란트-지대주 내부 연결 2종(별 모양 tube-in-tube S, 모스테이퍼+내부 육각 H)과 맞춤 지대주 재료 4종(티타늄, Co-Cr, Co-Cr-S, 지르코니아)을 축방향 200 N, 경사 100 N(45°)에서 비교한 3차원 유한요소해석.
 
-응력은 치조정 피질골에 집중되고 사선 하중 > 축 방향; 티타늄 어버트먼트가 모든 연결부·하중 조합에서 가장 낮고 안정적인 폰 미제스(von Mises) 응력 (사선 하중 Co-Cr 최대 99.06 MPa vs 티타늄 더 낮음).
+경사 하중에서는 임플란트·지대주·나사 응력이 티타늄에서 가장 낮았고, 피질골 최대 압축응력은 S(Ti) 59.3 MPa, H(Co-Cr) 99.06 MPa였다. 축방향에서는 티타늄이 항상 가장 낮지는 않았다. 두 연결 방식의 응력 양상은 비슷했다.
 
-응력 최소화 측면에서 티타늄이 가장 안전한 어버트먼트 재료이나, FEA 가정(선형 탄성·이상화 기하·마이크로갭 제외)의 한계로 임상 해석 시 주의 필요.
+경사 하중에서는 티타늄을 포함한 모든 재료에서 피질골 변형률이 안전 한계를 넘었다(6000 με 초과). 모델 계산이며 임상 결과는 없다.
 
 ## Summary
-3D finite element analysis comparing peri-implant and implant-component stresses across two internal connection geometries and four abutment materials under axial and oblique loading.
 
-## Key Contributions
-Provides FEA evidence ranking abutment-material × connection combinations for implant-supported single crowns, useful when prosthetic material is a free design parameter.
+3D finite element analysis of two internal implant-abutment connections (star-shaped tube-in-tube, S; hybrid Morse taper with internal hex, H) with four customized abutment materials (titanium, Co-Cr, Co-Cr-S, zirconia) under axial (200 N) and oblique (100 N at 45°) loading. Under oblique loading titanium had the lowest stress in implant, abutment and screw, and peak compressive stress in cortical bone was 59.3 MPa with S (Ti) versus 99.06 MPa with H (Co-Cr). Under axial loading titanium was not always lowest. The two connections showed similar stress patterns.
 
 ## Methodology
 3D FEA. Two implant-abutment connections (S = star tube-in-tube; H = Morse + hex). Four abutment materials. Axial 200 N and oblique 100 N @45° loads. Principal stresses and von Mises analyzed.
 
 ## Results
-Stresses concentrated in crestal cortical bone. Oblique loading > axial. Highest oblique stress 99.06 MPa (H Co-Cr). Titanium abutments consistently lowest stress. Peak implant von Mises 135 MPa (S Co-Cr oblique).
+
+- Stress concentrated in crestal cortical bone and was higher under oblique than axial loading.
+- Oblique: peak cortical compressive stress 99.06 MPa in H (Co-Cr) and 59.297 MPa in S (Ti); peak implant von Mises 135 MPa in S (Co-Cr).
+- Titanium was lowest for oblique implant, abutment and screw von Mises stress. Axial screw stress was lowest with H (zirconia, 47.494 MPa), and axial cortical strain with H (Co-Cr) and H (Co-Cr-S).
+- Oblique loading gave cortical strain above 6000 με, over the safe threshold for all connections and materials.
+- The two connections showed similar stress patterns.
 
 ## Limitations
 FEA assumptions (linear elasticity, idealized geometry, no microgaps); single bone-model. Not a clinical outcome study.

@@ -46,10 +46,10 @@ relations:
 > - 골질 밴드: D1/D2는 임플란트 안정성 지수 (Implant Stability Quotient, ISQ) 72–80으로 딥 위험 낮음; D4는 58–65, 실패 위험 1.5~1.9배 [확인].
 > - ① 친수성·생체활성 나노표면 = 가장 넓은 적응증 — D3/D4 + 상악 + 신선 발치와. Canullo 2024에서 저밀도골 dip 제거(T0 74.57→T45 74.97, 기존 중등도 거친 표면 77.12→73.44, p<0.05), 180일 지연부하 0 vs 6건 [확인].
 > - ① 의 신선발치와 근거: proactive 친수성 표면이 2주 dip은 얕고 회복이 빨라 12주 ISQ +3.5±4.6 vs 대조 −0.3±5.6(p=0.021), 3년 변연골 소실 동등·생존 95.5% [확인].
-> - ② 자외선 광기능화 (UV Photofunctionalization, UV-PF) = D4·위축골·노화 fixture·복잡증례 1순위. Seol 2017 dip 없이 2주 내 69→81, Hirota 2020 복잡증례 ISQ +21.9·7년 100%, Lang 2022 골유착 속도지수 (Osseointegration Speed Index, OSI) MD=+2.13(p=0.007) [확인].
+> - ② 자외선 광기능화 (UV Photofunctionalization, UV-PF) = D4·위축골·노화 fixture·복잡증례 1순위. Seol 2017 증례 보고(대조군 없음)는 69→81 상승 예와 82→76, 85→79 하락 예가 함께 있음, Hirota 2020 복잡증례 ISQ +21.9·7년 100%, Lang 2022 골유착 속도지수 (Osseointegration Speed Index, OSI) MD=+2.13(p=0.007) [확인].
 > - ③ 저온 대기압 플라즈마 (Cold Atmospheric Plasma, CAP) = 노화 fixture·저초기 ISQ·짧은 fixture. Kim 2025 코호트 ISQ 78.97→83.74(8주)·dip 없음이나 단일군 비대조 [확인].
 > - ③ 의 한계: Stacchi 2025 대조 RCT는 양군 모두 21일 dip이었고 플라즈마군이 60·90일에만 유의 — "dip 제거"가 아니라 "초기 안정성 가속"으로 읽어야 함 [확인].
-> - ④ 골밀도화 (Osseodensification, OD) = D3/D4 + 상악동거상 동시식립 1순위. 식립 직후 ISQ 72.7±3.1 vs 63.3±12(p=0.037), OD는 dip 없고 대조군은 2–3주 dip [확인]. 단 상악동 외 일반 식립에선 6개월 생존 동등(Mello-Machado 2021) [확인].
+> - ④ 골밀도화 (Osseodensification, OD) = D3/D4 + 상악동거상 동시식립 1순위. 식립 직후 ISQ 72.7±3.1 vs 63.3±12(p=0.037), OD는 dip 없고 대조군은 2–3주 dip [확인]. 단 상악동 외 일반 식립에선 6개월 생존이 두 군 모두 100%로 차이가 없었다(Mello-Machado 2021) [확인].
 > - ⑤ 테이퍼 매크로디자인 + 고 삽입 토크 (Insertion Torque, IT) = 조기부하용 — Andreatta 2020(후향, 48개)에서 IT >40 Ncm이 96%, dip 없이 1년 생존 100%. 부하 기준은 IT >30 Ncm + ISQ >60 [확인].
 > - 부위 축 결정적 차이: 상악 즉시식립은 2–4주 dip 발생(GEE b=−2.607, p=0.009), 하악은 dip 없이 단조 증가(24주 81.47 vs 78.23, p=0.018) → 하악엔 dip 대응 처리 불필요 [확인].
 > - 반증 2가지: SLA vs SLActive 직접 비교 RCT(Vílchez 2025, n=68)는 ISQ 궤적·12개월 변연골 소실 동등 → 친수성 이점은 절대값이 아니라 D3/D4·가속부하 한정 [확인]; 나노 수산화인회석 (Hydroxyapatite, HA) 코팅은 dip을 없애지 못함(Rosas-Diaz 2023) [확인].
@@ -100,7 +100,7 @@ Two counterweights prevent over-treatment: the first direct SLA-vs-SLActive RCT 
 | ① | Hydrophilic / bioactive nano-surface | **D3·D4 + maxilla + fresh socket** (broadest indication) | prospective + RCT [확인] |
 | ② | UV photofunctionalization | **D4·atrophic·aged fixture·complex case** | SR+MA (OSI MD=2.13) but I²≤99% [확인] |
 | ③ | Cold atmospheric plasma | **Aged fixture·low initial ISQ·short fixture** (early acceleration, not dip elimination) | 2 RCTs + cohort, longest 90 days [확인] |
-| ④ | Osseodensification | **D3/D4 + simultaneous sinus elevation** (a surgical technique, not a surface) | SR+MA; 6-month survival equivalent in Mello-Machado 2021 [확인] |
+| ④ | Osseodensification | **D3/D4 + simultaneous sinus elevation** (a surgical technique, not a surface) | SR+MA; 6-month survival 100% in both arms in Mello-Machado 2021 [확인] |
 | ⑤ | Tapered macro-design + high-IT protocol | **Mandible·D1/D2** (sites without a dip) | 1-year prospective [확인] |
 
 ## 4. Interpretation cautions

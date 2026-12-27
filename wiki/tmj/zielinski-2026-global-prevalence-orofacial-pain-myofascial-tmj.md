@@ -45,7 +45,7 @@ According to PubMed ([DOI](https://doi.org/10.17219/dmp/214271)), this meta-anal
 
 - Pooled global prevalence across five orofacial pain categories in one analysis.
 - Documents that ICOP cannot yet be applied directly to the epidemiologic literature; calls for standardized criteria and reporting guidelines.
-- Relative to [[tmj/valesan-2021-tmd-prevalence-sr-ma]] (TMD signs/symptoms, painful TMD ~11–13%, disc displacement), this paper separates myofascial from TMJ pain and adds dentoalveolar and cranial-nerve categories; it is not restricted to RDC/TMD or DC/TMD-based population studies.
+- Relative to [[tmj/valesan-2021-tmd-prevalence-sr-ma]] (TMJ disorders, disc displacement, degenerative joint disease), this paper separates myofascial from TMJ pain and adds dentoalveolar and cranial-nerve categories; it is not restricted to RDC/TMD or DC/TMD-based population studies.
 
 ## Methodology
 
@@ -65,4 +65,4 @@ Interpret with caution: substantial methodological heterogeneity across included
 
 ## Related Papers
 
-- [[tmj/valesan-2021-tmd-prevalence-sr-ma]] — prior TMD prevalence SR+MA; its painful-TMD estimate (~11–13%) is consistent with the 11.95% myofascial-plus-TMJ figure here. No supersession: different scope, and this paper is abstract-only.
+- [[tmj/valesan-2021-tmd-prevalence-sr-ma]] — prior SR+MA of TMJ-disorder prevalence (31.1% in adults); it gives no painful-TMD estimate comparable with the 11.95% myofascial-plus-TMJ figure here. No supersession: different scope, and this paper is abstract-only.

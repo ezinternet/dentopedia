@@ -14,26 +14,29 @@ tags: [glide-path, pathfile, scout-race, transportation, cbct, manual-file]
 ---
 
 ## Three-line Summary
-Ex-vivo pre/post CBCT study (n=51 extracted mandibular molars, mesiobuccal canals, 25–45° curvature) comparing canal transportation at three apico-coronal levels after glide-path preparation with manual stainless-steel K-files, PathFile rotary, or Scout RaCe rotary systems in natural dentin.
 
-Manual K-files produced significantly larger canal transportation at 3 mm and 9 mm from the apex (p<0.05) compared to either rotary system; PathFile and Scout RaCe were statistically equivalent to each other.
+In vitro CBCT study of 51 extracted mandibular molars (mesiobuccal canals, severe 25–45° curvature) comparing canal transportation after glide path preparation with manual stainless-steel K-files, PathFile or Scout RaCe.
 
-The natural-dentin substrate increases clinical generalizability over resin-block studies, supporting a preference for rotary glide-path systems in moderately to severely curved canals.
+Manual files transported canals more at 3 mm from the apex (0.135 vs 0.058 and 0.041 mm) and at 9 mm (0.064 vs 0.011 and 0.011 mm). At 6 mm the three groups did not differ (P = 0.15). PathFile and Scout RaCe did not differ significantly.
+
+The authors ask for caution in applying the result clinically. Mean differences were below or near the 0.1 mm accuracy of the CBCT software.
 
 ## 세줄요약
-발치된 하악 대구치 근심협측(MB) 근관(n=51, 25–45° 만곡도) 대상 Ex-vivo 3차원 전산화단층촬영(CBCT) 비교 연구 — 수기 스테인리스스틸 K-file, PathFile 회전형, Scout RaCe 회전형 글라이드패스(Glide Path) 3군 비교.
 
-K-file은 치근단 3 mm 및 9 mm 수준에서 두 회전형 시스템보다 유의하게 큰 근관 이동(Canal Transportation) 유발(p<0.05); PathFile vs Scout RaCe 간 유의차 없음.
+발거한 하악 대구치 51개(근심협측 근관, 25–45° 고도 만곡)에서 글라이드패스를 수동 스테인리스 K파일, PathFile, Scout RaCe로 만든 뒤 근관 변위를 CBCT로 비교한 체외 연구.
 
-자연 상아질 기질 사용으로 레진 블록보다 임상적 외삽(External Validity) 우수 — 중등도~고도 만곡 근관에서 회전형 글라이드패스 기구 사용 지지.
+수동 파일이 치근단 3 mm(0.135 대 0.058, 0.041 mm)와 9 mm(0.064 대 0.011, 0.011 mm)에서 변위가 더 컸다. 6 mm에서는 세 군 차이가 없었다(P = 0.15). PathFile과 Scout RaCe는 유의차가 없었다.
+
+저자는 임상 적용에 주의를 요구한다. 평균 차이는 CBCT 소프트웨어 정확도 0.1 mm보다 작거나 비슷한 수준이다.
 
 ## Summary
-Pre/post CBCT comparison of three glide-path techniques in moderately to severely curved mesiobuccal canals of mandibular molars. Manual stainless-steel K-files caused more apical and coronal transportation than either PathFile or Scout RaCe rotary systems, while the two rotary systems performed equivalently.
+
+In vitro CBCT study of 51 extracted mandibular molars (mesiobuccal canals, severe 25–45° curvature) comparing canal transportation after glide path preparation with manual stainless-steel K-files, PathFile or Scout RaCe. Manual files transported canals more at 3 mm from the apex (0.135 vs 0.058 and 0.041 mm) and at 9 mm (0.064 vs 0.011 and 0.011 mm). At 6 mm the three groups did not differ (P = 0.15). PathFile and Scout RaCe did not differ significantly.
 
 ## Key Contributions
-- Natural-dentin substrate (not resin) — generalizable to clinical canals
-- Three-level (3-, 6-, 9-mm) transportation quantification
-- Practical implication: rotary glide path preferable over manual for curved canals
+
+- Extracted teeth rather than resin blocks.
+- Transportation measured at 3, 6 and 9 mm from the apex.
 
 ## Methodology
 - Design: in vitro CBCT pre/post
@@ -42,14 +45,18 @@ Pre/post CBCT comparison of three glide-path techniques in moderately to severel
 - Statistics: Kruskal-Wallis between groups, Friedman within groups; α=0.05
 
 ## Results
-- Manual SS K-file: significantly higher transportation at 3 mm and 9 mm from apex (p<0.05)
-- PathFile vs Scout RaCe: not statistically different
+
+| Mean transportation (mm) | Manual K-file | PathFile | Scout RaCe | Between groups |
+|---|---|---|---|---|
+| 3 mm | 0.135 | 0.058 | 0.041 | Manual higher (P = 0.004 and P = 0.0006) |
+| 6 mm | 0.088 | 0.052 | 0.047 | P = 0.15 |
+| 9 mm | 0.064 | 0.011 | 0.011 | Manual higher (P < 0.05) |
 
 ## Limitations
-- Modest sample (n=51 across 3 groups)
-- CBCT voxel resolution lower than micro-CT
-- Operator standardization not detailed
-- Single root, single curvature range
+
+- In vitro; the authors urge caution in clinical generalization.
+- CBCT software accuracy was 0.1 mm, close to the size of the differences.
+- Only severely curved canals (25–45°); 17 per group, one calibrated operator.
 
 ## Related Papers
 - [[endodontics/shaping/aminsobhani-2022-glide-path-pathfinder-s-canal]] — five pathfinders compared in S-shaped blocks

@@ -10,18 +10,20 @@ source_collection: external
 ---
 
 ## Three-line Summary
-3D finite element analysis (BMC Oral Health 2025, DOI 10.1186/s12903-025-07122-8) comparing stress distribution in cortical bone, implant, and components across two internal connection geometries (S = star tube-in-tube; H = Morse + hex) and four abutment materials under axial (200 N) and oblique (100 N, 45°) loading.
 
-Stress concentrated in crestal cortical bone and was greater under oblique than axial loading; titanium abutments consistently generated the lowest stress values; the highest oblique cortical stress was 99.06 MPa (H Co-Cr) and peak implant von Mises stress 135 MPa (S Co-Cr oblique).
+3D finite element analysis of two internal implant-abutment connections (star-shaped tube-in-tube, S; hybrid Morse taper with internal hex, H) with four customized abutment materials (titanium, Co-Cr, Co-Cr-S, zirconia) under axial (200 N) and oblique (100 N at 45°) loading.
 
-Titanium abutments are the most stress-favorable material across both connection geometries; oblique loading is the clinically relevant worst-case scenario — however FEA assumptions (linear elasticity, idealized geometry, no microgaps, single bone model) limit direct clinical extrapolation.
+Under oblique loading titanium had the lowest stress in implant, abutment and screw, and peak compressive stress in cortical bone was 59.3 MPa with S (Ti) versus 99.06 MPa with H (Co-Cr). Under axial loading titanium was not always lowest. The two connections showed similar stress patterns.
+
+Oblique loading produced cortical strain above the safe limit (over 6000 με) with every material, titanium included. These are model results without clinical outcomes.
 
 ## 세줄요약
-3D 유한요소분석(BMC Oral Health 2025): 2가지 내부연결 기하구조(S=스타 튜브인튜브; H=모르스+육각)와 4가지 지대주 재료를 축방향(200 N) 및 사방향(100 N, 45°) 하중에서 피질골·임플란트·구성요소 응력분포 비교.
 
-응력은 치조정 피질골에 집중되고 사방향이 축방향보다 큰 응력 유발; 티타늄 지대주가 두 연결형 모두에서 가장 낮은 응력 — 최고 사방향 피질골 응력 99.06 MPa(H Co-Cr), 최고 임플란트 von Mises 응력 135 MPa(S Co-Cr 사방향).
+임플란트-지대주 내부 연결 2종(별 모양 tube-in-tube S, 모스테이퍼+내부 육각 H)과 맞춤 지대주 재료 4종(티타늄, Co-Cr, Co-Cr-S, 지르코니아)을 축방향 200 N, 경사 100 N(45°)에서 비교한 3차원 유한요소해석.
 
-티타늄 지대주가 응력 분산 측면에서 가장 유리하며, 임상적으로 편심 하중(사방향)이 더 큰 위험을 초래 — 단 FEA의 선형탄성·이상화 가정으로 임상 직접 적용에는 주의가 필요.
+경사 하중에서는 임플란트·지대주·나사 응력이 티타늄에서 가장 낮았고, 피질골 최대 압축응력은 S(Ti) 59.3 MPa, H(Co-Cr) 99.06 MPa였다. 축방향에서는 티타늄이 항상 가장 낮지는 않았다. 두 연결 방식의 응력 양상은 비슷했다.
+
+경사 하중에서는 티타늄을 포함한 모든 재료에서 피질골 변형률이 안전 한계를 넘었다(6000 με 초과). 모델 계산이며 임상 결과는 없다.
 
 ## 1. Document Information
 - **Title:** Influence of different customized abutment materials on stress distribution of different internal implant-abutment connections: finite element analysis
@@ -30,14 +32,16 @@ Titanium abutments are the most stress-favorable material across both connection
 - **DOI:** 10.1186/s12903-025-07122-8
 - **Study type:** in-vitro
 
-## 2. Key Contributions
-Provides FEA evidence ranking abutment-material × connection combinations for implant-supported single crowns, useful when prosthetic material is a free design parameter.
-
 ## 3. Methodology and Architecture
 3D FEA. Two implant-abutment connections (S = star tube-in-tube; H = Morse + hex). Four abutment materials. Axial 200 N and oblique 100 N @45° loads. Principal stresses and von Mises analyzed.
 
 ## 4. Key Results and Benchmarks
-Stresses concentrated in crestal cortical bone. Oblique loading > axial. Highest oblique stress 99.06 MPa (H Co-Cr). Titanium abutments consistently lowest stress. Peak implant von Mises 135 MPa (S Co-Cr oblique).
+
+- Stress concentrated in crestal cortical bone and was higher under oblique than axial loading.
+- Oblique: peak cortical compressive stress 99.06 MPa in H (Co-Cr) and 59.297 MPa in S (Ti); peak implant von Mises 135 MPa in S (Co-Cr).
+- Titanium was lowest for oblique implant, abutment and screw von Mises stress. Axial screw stress was lowest with H (zirconia, 47.494 MPa), and axial cortical strain with H (Co-Cr) and H (Co-Cr-S).
+- Oblique loading gave cortical strain above 6000 με, over the safe threshold for all connections and materials.
+- The two connections showed similar stress patterns.
 
 ## 5. Limitations and Future Work
 FEA assumptions (linear elasticity, idealized geometry, no microgaps); single bone-model. Not a clinical outcome study.

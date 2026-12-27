@@ -86,7 +86,7 @@ PF sites began with significantly lower FD than control sites (1.075 vs 1.113, p
 
 - [[implants/surface/hirota-2020-uv-photofunctionalization-dental-implant-7year]] — reinforces: 7-yr prospective UV-PF clinical/ISQ outcomes; this RCT adds an FA-based imaging surrogate of the same bone-quality benefit.
 - [[implants/surface/plasma/pesce-2020-photo-plasma-activation-titanium-sr-ma]] — reinforces: SR+MA of photo/plasma Ti activation; this patient-level RCT is consistent primary evidence of the osseointegration signal.
-- [[implants/isq/seol-2017-uv-implant-resonance-frequency-early-loading]] — extends: UV-PF stability readout via ISQ (stability dip absent); this paper provides a parallel radiographic (FD) readout where ISQ was not collected.
+- [[implants/isq/seol-2017-uv-implant-resonance-frequency-early-loading]] — extends: UV-PF stability readout via ISQ (uncontrolled cases; some sites rose, others dipped); this paper provides a parallel radiographic (FD) readout where ISQ was not collected.
 - [[implants/surface/park-2025-uv-photofunctionalization-osseointegration-soft-tissue]] — comprehensive UV-PF narrative review (bone/soft-tissue/bacterial interfaces).
 - [[implants/surface/ogawa-2025-3d-theory-osseointegration-material-topography]] — D3 time/aging theory explaining why PF reverses Ti biological aging.
 - [[overviews/plasma-surface-treatment-dental-implants]] — domain synthesis of plasma/UV surface activation.

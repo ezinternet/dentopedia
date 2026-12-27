@@ -95,7 +95,7 @@ Clinical takeaway: socket-defect-driven decision tree — intact 4-wall socket �
 | Spine paper | Evidence | Key finding |
 |---|---|---|
 | [[bone-regeneration/ridge-preservation/avila-ortiz-2014-alveolar-ridge-preservation-systematic-review]] | sr+ma | ARP vs 자연치유 — 협설폭 +1.89 mm, 협측높이 +2.07 mm 보존 |
-| [[bone-regeneration/ridge-preservation/avila-ortiz-2019-alveolar-ridge-preservation-interventions]] | sr+ma (22 RCT, EFP consensus) | 대부분 modality 자연치유 대비 dimensional loss 감소 |
+| [[bone-regeneration/ridge-preservation/avila-ortiz-2019-alveolar-ridge-preservation-interventions]] | sr+ma (22 RCT, EFP consensus) | 골이식재 전체로는 수평 1.99·협측 수직 1.72 mm 덜 소실; 재료별로 유의한 것은 동종골·복합 입자+소켓 봉쇄뿐 |
 | [[bone-regeneration/ridge-preservation/bassir-2018-alveolar-ridge-preservation-meta-analysis]] | sr+ma (21편) | 수평 흡수 1.86 mm 감소. 골 결손 형태·창상 폐쇄 영향 |
 | [[bone-regeneration/ridge-preservation/troiano-2018-bone-graft-membrane-ridge-preservation]] | sr+ma + TSA (7편) | 동종/이종골 + 흡수성 막 조합 — 수평 폭 2.19 mm 감소 |
 | [[bone-regeneration/ridge-preservation/atieh-2015-alveolar-ridge-preservation-cochrane-review]] | sr+ma (Cochrane, 8 RCT) | 이종골 ARP — 높이 −2.60 mm, 폭 −1.97 mm 소실 감소 (중등도 근거) |

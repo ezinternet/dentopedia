@@ -15,38 +15,48 @@ tags: [keratinized-tissue, d-ptfe, membrane, soft-tissue-augmentation, open-heal
 
 ## Three-line Summary
 
-RCT of an intentionally exposed (open-healing) nonexpanded dense-PTFE (d-PTFE) membrane for keratinized-tissue (KT) augmentation before implant placement, comparing the membrane against a no-membrane control.
+RCT of 30 mandibular posterior extraction sockets (30 patients) comparing an intentionally exposed dense PTFE (d-PTFE) membrane, removed at 28 days, with no membrane, measuring keratinized tissue (KT) before implant placement.
 
-At 60 and 90 days, the d-PTFE membrane group gained significantly more KT width (test: +7.06 ± 2.63 mm at 60 days, +6.6 ± 2.84 mm at 90 days) versus control (+2.46 ± 1.59 mm; +1.40 ± 1.40 mm).
+KT was measured across the ridge as buccal plus lingual tissue. It increased by 7.06 ± 2.63 mm at 60 days and 6.6 ± 2.84 mm at 90 days with the membrane, versus 2.46 ± 1.59 and 1.40 ± 1.40 mm without. Absolute KT differed between groups at 60 and 90 days (P < 0.05) and not at baseline (P = 0.60).
 
-The d-PTFE membrane provides a graft-free, low-morbidity option for pre-implant KT augmentation, though long-term KT stability was not reported.
+These gains include tissue formed over the healed socket and are not a one-sided KT width. There was no soft tissue graft arm, and follow-up ended at 90 days.
 
 ## 세줄요약
 
-임플란트 식립 전 각화치은(Keratinized Tissue, KT) 증대를 목적으로 의도적으로 노출시킨 비확장형 밀도폴리테트라플루오로에틸렌(d-PTFE) 막과 대조군(막 없음)을 비교한 RCT.
+하악 구치부 발치와 30개(30명)에서 의도적으로 노출시킨 고밀도 PTFE(d-PTFE) 차단막(28일에 제거)과 차단막 없는 경우를 비교하고, 임플란트 식립 전 각화조직(KT)을 잰 RCT.
 
-60일·90일 시점에서 d-PTFE 막 군이 대조군보다 KT 폭 유의 증가(시험군: 60일 +7.06 ± 2.63 mm, 90일 +6.6 ± 2.84 mm; 대조군: +2.46 ± 1.59, +1.40 ± 1.40 mm).
+KT는 협측과 설측을 합쳐 치조제를 가로질러 쟀다. 차단막군은 60일 7.06 ± 2.63 mm, 90일 6.6 ± 2.84 mm 늘었고 대조군은 2.46 ± 1.59, 1.40 ± 1.40 mm 늘었다. 군 간 KT 절대값은 60일과 90일에 유의하게 달랐고(P < 0.05) 처음에는 차이가 없었다(P = 0.60).
 
-d-PTFE 막은 이식 없이 저이환율로 KT를 증대할 수 있는 임플란트 전 처치 옵션이나, 장기적 KT 안정성은 보고되지 않았다.
+이 증가분에는 아문 발치와 위에 생긴 조직이 포함되므로 한쪽 KT 폭으로 읽으면 안 된다. 연조직 이식군은 없고 추적은 90일까지다.
 
 ## Summary
-Barrier membranes are usually framed as GBR tools, but this RCT shows an intentionally exposed nonexpanded d-PTFE membrane substantially increases the keratinized-tissue zone before implant placement — a low-morbidity alternative to soft-tissue grafting for KT.
+
+An intentionally exposed d-PTFE membrane over fresh mandibular posterior sockets gave more keratinized tissue across the ridge than healing without a membrane, up to 90 days.
 
 ## Key Contributions
-- KT gain quantified from an open-healing exposed d-PTFE membrane
-- Membrane reframed as a soft-tissue (KT) augmentation device
-- RCT evidence for a graft-free KT option
+
+- KT gain after open healing with an exposed d-PTFE membrane, against a no-membrane control.
 
 ## Methodology
-- RCT, test (d-PTFE) vs control; KT zone increase at 60 and 90 days.
+
+- 30 patients, 15 sockets per group, mandibular posterior teeth; smokers and patients with systemic disease excluded.
+- No biomaterial in sockets with intact walls; membrane removed at 28 days.
+- KT at baseline: buccal plus lingual. At follow-up: from the buccal to the lingual mucogingival line.
 
 ## Results
-- Test: +7.06 ± 2.63 mm (60 d), +6.6 ± 2.84 mm (90 d).
-- Control: +2.46 ± 1.59 mm (60 d), +1.40 ± 1.40 mm (90 d).
-- Conclusion: d-PTFE predictably increases KT zone pre-implant.
+
+| KT gain (buccal plus lingual) | d-PTFE | Control |
+|---|---|---|
+| 60 days | 7.06 ± 2.63 mm | 2.46 ± 1.59 mm |
+| 90 days | 6.6 ± 2.84 mm | 1.40 ± 1.40 mm |
+
+- The significance test compared absolute KT at each time, not the gains. Baseline means were 11.13 and 8.6 mm (P = 0.60).
+- No unusual pain, abscess, swelling or allergic reaction was reported.
 
 ## Limitations
-- Small sample, short (90-day) follow-up; long-term KT stability not reported.
+
+- Small trial, 90 days; no soft tissue graft comparison.
+- The measure includes tissue over the healed socket.
 
 ## Related Papers
 - [[bone-regeneration/ridge-preservation/park-2016-hidden-x-suture-ridge-preservation]] — KT preservation by suture technique in ARP

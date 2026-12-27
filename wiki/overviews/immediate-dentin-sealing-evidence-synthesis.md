@@ -98,7 +98,7 @@ IDS is defensible as routine practice for indirect restorations (inlay, onlay, v
 | 층 | outcome | 방향 | 근거 수준 | 핵심 논문 |
 |---|---|---|---|---|
 | **in-vitro** | µTBS (결합강도) | IDS > DDS, 일관 | **[확인]** SR+MA 21편 | Hardan 2022, Magne 2005/2007, Abo-Alazm 2022 |
-| in-vitro | 상아질 투과도(permeability) | IDS에서 유의 감소 | [확인 in-vitro] | Abo-Alazm 2022 |
+| in-vitro | 상아질 투과도(permeability) | 접착제 도포 후 도말층보다 유의 감소(두 접착제 간 차이 없음) | [확인 in-vitro] | Abo-Alazm 2022 |
 | in-vitro | 6개월 노화(Weibull) | IDS도 강도 감소 — 노화 불가피 | [확인 in-vitro] | Abo-Alazm 2022 |
 | **임상** | survival·complication | IDS 우위(survival 96.4–100% vs 81.8–96.7%) | [확인] SR+MA 11편 | Alghauli 2025 |
 | 임상 | **POS(술후과민)** | **충돌** — 감소 vs 차이없음 | **[확인, 미해결]** | Alghauli 2025 ↔ Josic 2022 |
@@ -160,7 +160,7 @@ IDS is defensible as routine practice for indirect restorations (inlay, onlay, v
 
 | 변수 | 권장 | 근거 |
 |---|---|---|
-| Adhesive 종류 | 3-step E&R(OptiBond FL) 또는 MDP-함유 universal | Hardan 2022(E&R 최대 효과), Abo-Alazm 2022(MDP>non-MDP) |
+| Adhesive 종류 | 3-step E&R(OptiBond FL) 또는 MDP-함유 universal | Hardan 2022(E&R 최대 효과), Abo-Alazm 2022(MDP 함유 제품 값이 높았으나 종류당 1개 제품 비교) |
 | Resin liner | DBA + filled flowable resin 병용 | Magne 2005, Hardan 2022((접착제+flowable) 최대 효과) |
 | 시행 시점 | 삭제 직후, **인상 채득 전** | Magne 2005 정의 |
 | 임시 기간 | 최대 ~12주까지 bond 유지 | Magne 2007 |

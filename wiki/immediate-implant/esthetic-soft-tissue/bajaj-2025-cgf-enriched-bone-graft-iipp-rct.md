@@ -15,39 +15,51 @@ tags: ['IIPP', 'CGF', 'jump space', 'esthetic zone', 'bone graft']
 
 ## Three-line Summary
 
-RCT (n=40, 12 months, Dental & Medical Problems 2025) comparing immediate implant placement with provisionalization (IIPP) in the maxillary esthetic zone with vs without concentrated growth factor (CGF)-enriched bone graft in the jump space.
+RCT (Dent Med Probl 2025; 20 implants per group, 12 months) of immediate implant placement and provisionalization (IIPP) in the maxillary esthetic zone, comparing an allograft (DFDBA) enriched with concentrated growth factor (CGF) in the jump space with an empty gap.
 
-The CGF group showed significantly better hard-tissue preservation at 12 months: ridge width (4 mm from crest 9.80 ± 0.89 mm), vertical dimension-distal (1.35 ± 0.43 mm), jump-space mesial/distal/buccal dimensions, ridge area, and Testori esthetic score (p<0.05 for all).
+The buccal gap closed more with the graft (2.34 to 0.43 mm vs 2.20 to 1.45 mm), and adjusted 12-month ridge width at 4 mm was larger (9.80 vs 8.22 mm). The test group already had a wider ridge at baseline (9.97 vs 8.57 mm, p = 0.002) and thicker buccal bone (2.28 vs 1.46 mm at the crest). Testori esthetic score was slightly higher (8.49 vs 7.96, p = 0.048).
 
-Short follow-up (12 months), single center, and absence of long-term data limit conclusions; CGF adds autologous growth factors but the relative contribution of grafting vs CGF cannot be separated.
+Plaque, bleeding, probing depth, gingival thickness, pain and satisfaction did not differ. The baseline imbalance limits the ridge width result, and the effect of CGF cannot be separated from that of the graft.
 
 ## 세줄요약
 
-RCT (n=40, 12개월, Dent Med Prob 2025): 상악 심미부 즉시식립+즉시임시치아(IIPP) 시 jump space에 CGF 강화 골이식재 사용(시험, n=20) vs 무이식(대조, n=20) 비교.
+상악 심미 부위 즉시식립·즉시임시수복(IIPP)에서 점프 스페이스에 농축성장인자(CGF)를 섞은 동종골(DFDBA)을 넣은 군과 비워 둔 군을 비교한 RCT(Dent Med Probl 2025, 군당 20개, 12개월).
 
-12개월 기준 시험군에서 치조제 폭(4 mm 계측 9.80 ± 0.89 mm)·VD-distal(1.35 ± 0.43 mm)·JS mesial/distal/buccal·RA·Testori 심미점수 모두 유의하게 우수(p<0.05).
+협측 간극은 이식군이 더 많이 메워졌고(2.34→0.43 mm 대 2.20→1.45 mm), 보정한 12개월 치조제 폭(4 mm 지점)도 더 넓었다(9.80 대 8.22 mm). 다만 이식군은 시작부터 치조제가 넓고(9.97 대 8.57 mm, p = 0.002) 협측골이 두꺼웠다(골정 2.28 대 1.46 mm). Testori 심미 점수는 조금 높았다(8.49 대 7.96, p = 0.048).
 
-추적 12개월·단일 센터로 장기 근거 부족; 이식재 효과와 CGF 효과 분리 불가 — 추가 RCT 필요.
+치태, 출혈, 탐침깊이, 치은 두께, 통증, 만족도는 차이가 없었다. 기저 불균형 때문에 치조제 폭 결과는 제한적으로 봐야 하고, CGF 효과를 골이식 효과와 나눌 수 없다.
 
 ## Summary
-RCT evaluating CGF (concentrated growth factor)-enriched bone graft in the jump space of immediate implant placement with provisionalization (IIPP) in the maxillary esthetic zone. 40 immediate implants placed with (test) or without (control) CGF-enriched graft. Clinical (mPI, mSBI, PD, GT, TS) and CBCT-based hard-tissue measures (CBH, BBT, RW, VD, JS, RA) at baseline, 6 mo, 12 mo. VAS for pain and satisfaction.
+
+RCT (Dent Med Probl 2025; 20 implants per group, 12 months) of immediate implant placement and provisionalization (IIPP) in the maxillary esthetic zone, comparing an allograft (DFDBA) enriched with concentrated growth factor (CGF) in the jump space with an empty gap. The buccal gap closed more with the graft (2.34 to 0.43 mm vs 2.20 to 1.45 mm), and adjusted 12-month ridge width at 4 mm was larger (9.80 vs 8.22 mm). The test group already had a wider ridge at baseline (9.97 vs 8.57 mm, p = 0.002) and thicker buccal bone (2.28 vs 1.46 mm at the crest). Testori esthetic score was slightly higher (8.49 vs 7.96, p = 0.048).
 
 ## Key Contributions
-- 핵심 데이터는 Results 섹션 참조.
-- 자세한 contribution은 원문 Introduction/Discussion 참고.
+
+- Compares a CGF-enriched DFDBA graft with no graft in the jump space during IIPP.
+- Reports CBCT, clinical, esthetic and patient-reported outcomes to 12 months.
 
 ## Methodology
 40 patients with single failing tooth in maxillary esthetic zone randomized to CGF-enriched bone graft (test, n=20) or no graft (control, n=20) in jump space during IIPP. Provisional restoration placed immediately. CBCT at baseline and 12 mo; clinical evaluations at baseline, 6 mo, 12 mo. VAS for patient-reported pain and satisfaction.
 
 ## Results
-- RW change at 4 mm from crest: 9.80 ± 0.89 mm (test favorable, highly significant).
-- VD-distal: 1.35 ± 0.43 mm (test).
-- JS reduction: mesial 0.38 ± 0.34 mm, distal 0.25 ± 0.34 mm, buccal 0.42 ± 0.39 mm (all test favorable).
-- RA reduction: mesial 0.63 ± 0.48 mm², buccal 0.19 ± 0.47 mm² (test).
-- Testori esthetic score (TS): significant test-group advantage (p<0.05).
 
-## Clinical Relevance
-IIPP 시 jump space CGF 강화 골이식재 사용 시 12개월 시점 hard-tissue 보존과 심미 결과 모두 유의하게 향상. 단기 데이터지만 자가 혈액유래 + 골이식 조합의 단일 RCT 근거. 장기 추적 필요.
+| Measure | CGF + DFDBA | No graft |
+|---|---|---|
+| Buccal jump space, baseline to 12 months | 2.34 to 0.43 mm | 2.20 to 1.45 mm |
+| Adjusted jump space remaining at 12 months: mesial / distal / buccal | 0.38 / 0.25 / 0.42 mm | 0.89 / 0.98 / 1.46 mm |
+| Ridge width at 4 mm, baseline to 12 months | 9.97 to 9.93 mm | 8.57 to 8.10 mm |
+| Adjusted ridge width at 4 mm, 12 months | 9.80 mm | 8.22 mm |
+| Adjusted radiolucent area at 12 months: mesial / buccal | 0.63 / 0.19 mm² | 1.22 / 0.98 mm² |
+| Testori esthetic score | 8.49 | 7.96 (p = 0.048) |
+
+- Distal radiolucent area did not differ (p = 0.115).
+- Plaque index, sulcus bleeding, probing depth, gingival thickness, pain and satisfaction did not differ.
+
+## Limitations
+
+- Baseline imbalance: ridge width at 4 mm (p = 0.002) and buccal bone thickness (p < 0.001) favoured the test group.
+- The abstract calls 9.80 mm a change in ridge width; Table 5 shows it is the adjusted 12-month value.
+- Small single trial, 12 months; no arm with graft but without CGF.
 
 ## Related Papers
 - [[immediate-implant/gap-grafting/seyssens-2022-immediate-implant-socket-grafting-sr-ma]] — socket grafting general SR+MA

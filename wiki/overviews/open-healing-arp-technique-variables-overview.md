@@ -21,10 +21,10 @@ tags: [overview, alveolar-ridge-preservation, open-healing, flapless, suture-tec
 > - 노출 치유(Open-healing) 치조제 보존술(Alveolar Ridge Preservation, ARP)의 술기 변수(판막·봉합·막 층수·압축력)를 큰 그림과 엮은 종합.
 > - 핵심 명제: 골 치수의 큰 결과는 graft+개방치유 프로토콜과 부위 해부가 좌우하고, 미세 술기는 대체로 등가다. 술기 선택이 실제로 움직이는 건 연조직(각화치은).
 > - 축 1(연조직): 판막거상 vs 무판막은 골 폭·높이 차이 없음(NS)이나, 판막거상이 각화치은폭(KGW)을 평균 3.21 mm 더 소실(Lee 2018 SR+MA) → 무판막/개방치유 우선.
-> - 봉합: hidden X suture가 기존 X suture보다 협측 각화치은(KT) 보존 우수(Park 2016, X −1.56 vs hidden X +0.25 mm); 노출 d-PTFE 막 자체가 KT 증대 도구(Barboza 2014, +6.6~7.1 mm).
+> - 봉합: hidden X suture가 기존 X suture보다 협측 각화치은(KT) 보존 우수(Park 2016, X −1.56 vs hidden X +0.25 mm); 노출 d-PTFE 막 자체가 KT 증대 도구(Barboza 2014, +6.6~7.1 mm; 협측+설측 합이며 치유된 소켓 위 조직 포함, 90일).
 > - 축 2(graft 미세변수): 막 층수는 단층 ≈ 이중층으로 무의미(Choi 2017); 압축력은 신호 불일치 — Cho 2017은 압축력↑→신생골↑이나 Lee 2020은 DBBM 5N ≈ 30N 차이 없음. "압축력↑→신생골↑"은 보편법칙 아닌 조건부 신호.
 > - 축 3(부위·해부가 상한): 후방 발치와는 무이식 시 치조정 폭 약 3 mm 소실, 이종골 이식군은 유지(Arroteia 2025; 2026-12-27 정정); 단일 우월 modality 없고 "ARP를 하느냐"가 1차 변수(Avila-Ortiz 2019 SR+MA).
-> - 축 4(비판적 균형추): 통계적 치수 보존 ≠ 환자 이득 — 5~13년 후 xenograft 실패 증례로 무차별 적용 경계, 적응증 축소 논거(Adams 2022). Benekou 2025(SR+MA, 22 RCT, 816명)가 조직학 데이터로 이를 층위화: 이종골+막은 신생골 −22.47%(잔존이종골 20.49%가 공간 차지), PRF/PRP는 +16.28% — 재료 선택이 결과를 가른다. >3개월 생검 민감도 분석은 논문 해석과 부호가 모순되어 방향을 판단할 수 없음.
+> - 축 4(비판적 균형추): 통계적 치수 보존 ≠ 환자 이득 — ARP 후 늦은 이식재 실패 증례(12개월, 10년 이상)로 무차별 적용 경계, 적응증 축소 논거(Adams 2022). Benekou 2025(SR+MA, 22 RCT, 816명)가 조직학 데이터로 이를 층위화: 이종골+막은 신생골 −22.47%(잔존이종골 20.49%가 공간 차지), PRF/PRP는 +16.28% — 재료 선택이 결과를 가른다. >3개월 생검 민감도 분석은 논문 해석과 부호가 모순되어 방향을 판단할 수 없음.
 > - 축 1 신규: Friedmann 2026(case-series, 49명 62부위) — SCLC/HA 스펀지 개방치유(봉합만, 막 없음); 협측골 ≥50% 잔존 적응증에서 전 부위 합병증 없이 치유, 72% 추가 증대 불필요, 완전 이종골 개조(잔여 이종골 0) — Benekou 2025의 pooled 잔존 20.49%와 대조되는 완전흡수 재료.
 > - 임상 ladder: 무판막/개방치유 우선, hidden X suture, 흡수성 콜라겐막(층수 자유) or SCLC/HA(막 없음, 협측골 ≥50% 전제), 과도한 압축 불필요, 후방·얇은 협측판은 수평 소실 예상하고 상담, 무차별 적용 회피; 이종골 선택 시 잔존이식재 trade-off 상담 포함.
 > - **[2026-09-14 신규] 콜라겐막 내장 이종골 단독 ≈ 막 추가 — 두꺼운 협측골에서 별도 막 생략 가능**(Khehra 2025, 병렬 RCT n=20, Harvard HSDM): BG 단독 vs BG+비가교 콜라겐막, 각화조직폭(KTW 4.80 vs 4.80 mm, p=0.999)·수평골폭·수직골변화·신생골(25.8 vs 27.9%, p=0.803) 전 지표 NS — BG 내장 콜라겐이 충분한 생물학적 장벽. 축 2 연장.
@@ -36,19 +36,19 @@ tags: [overview, alveolar-ridge-preservation, open-healing, flapless, suture-tec
 
 ## Three-line Summary
 
-Synthesis of open-healing alveolar ridge preservation (ARP) technique variables — flap vs flapless, suture design, membrane layers, and graft compressive force: bone-dimension outcomes (width, height) are statistically equivalent between flap and flapless approaches (Lee 2018 SR+MA, 11 studies, NS); the one outcome that technique genuinely moves is keratinized gingiva width (KGW) — flap elevation costs −3.21 mm KGW vs flapless (WMD −3.21, 95% CI −4.10 to −2.33, p<0.00001), while hidden X suture outperforms X suture (+0.25 vs −1.56 mm KT, Park 2016 RCT) and exposed d-PTFE membrane gains +6.6–7.1 mm KT vs +1.4–2.5 mm controls (Barboza 2014 RCT).
+Synthesis of open-healing alveolar ridge preservation (ARP) technique variables — flap vs flapless, suture design, membrane layers, and graft compressive force: bone-dimension outcomes (width, height) are statistically equivalent between flap and flapless approaches (Lee 2018 SR+MA, 11 studies, NS); the one outcome that technique genuinely moves is keratinized gingiva width (KGW) — flap elevation costs −3.21 mm KGW vs flapless (WMD −3.21, 95% CI −4.10 to −2.33, p<0.00001), while hidden X suture outperforms X suture (+0.25 vs −1.56 mm KT, Park 2016 RCT) and exposed d-PTFE membrane gains +6.6–7.1 mm KT vs +1.4–2.5 mm controls, measured across the ridge (buccal + lingual) to 90 days (Barboza 2014 RCT).
 
 Graft micro-variables (membrane layers, compressive force) are largely equivalent: single vs double collagen membrane layer shows no dimensional difference (Choi 2017 pilot RCT); compressive force evidence conflicts (Cho 2017: higher pressure → more bone vs Lee 2020: DBBM at 5N vs 30N NS), confirming that "more compression = more bone" is a conditional, not universal, signal.
 
-The evidence base is mostly small, single-center RCTs (n=11–20, Park group) lacking patient-reported outcomes; Adams 2022 argues "statistical dimensional preservation ≠ patient benefit" based on xenograft failure cases at 5–13 years; Benekou 2025 (SR+MA, 22 RCTs, n=816) supplies histomorphometric RCT data: overall ARP vs spontaneous healing NS on new bone (MD −5.86%, p=0.15), but xenograft+membrane is −22.47% (residual graft 20.49% occupies socket space) while PRF/PRP is +16.28%; Friedmann 2026 (case series, n=49/62 sites) reports complete SCLC/HA xenograft remodeling with open healing (suture only, no membrane), 72% augmentation-free, contrasting with that residual graft burden — the clinical ladder (flapless, hidden X suture, absorbable collagen membrane or SCLC/HA for membrane-free option with ≥50% buccal bone, avoid excessive compression, anticipate horizontal loss at posterior sites, avoid indiscriminate application) is a direction signal, not a strong confirmation.
+The evidence base is mostly small, single-center RCTs (n=11–20, Park group) lacking patient-reported outcomes; Adams 2022 concludes that ARP has no clear clinical benefit (no significant reduction in further augmentation, RR 0.68, p = 0.39) and reports two late graft failures (12 months after restoration; at least ten years after ARP); Benekou 2025 (SR+MA, 22 RCTs, n=816) supplies histomorphometric RCT data: overall ARP vs spontaneous healing NS on new bone (MD −5.86%, p=0.15), but xenograft+membrane is −22.47% (residual graft 20.49% occupies socket space) while PRF/PRP is +16.28%; Friedmann 2026 (case series, n=49/62 sites) reports complete SCLC/HA xenograft remodeling with open healing (suture only, no membrane), 72% augmentation-free, contrasting with that residual graft burden — the clinical ladder (flapless, hidden X suture, absorbable collagen membrane or SCLC/HA for membrane-free option with ≥50% buccal bone, avoid excessive compression, anticipate horizontal loss at posterior sites, avoid indiscriminate application) is a direction signal, not a strong confirmation.
 
 ## 세줄요약
 
-Open-healing(개방치유) 치조제 보존술(Alveolar Ridge Preservation, ARP) 술기 변수 종합: 판막거상 vs 무판막은 골 폭·높이가 동등(Lee 2018 SR+MA, NS)하나 각화치은폭(Keratinized Gingiva Width, KGW)은 판막거상에서 −3.21 mm 더 소실(p<0.00001) → 무판막/개방치유 우선; hidden X suture가 기존 X suture보다 협측 KT 보존 우수(+0.25 vs −1.56 mm, Park 2016 RCT), d-PTFE 노출막은 KT +6.6–7.1 mm 증가 도구(Barboza 2014 RCT).
+Open-healing(개방치유) 치조제 보존술(Alveolar Ridge Preservation, ARP) 술기 변수 종합: 판막거상 vs 무판막은 골 폭·높이가 동등(Lee 2018 SR+MA, NS)하나 각화치은폭(Keratinized Gingiva Width, KGW)은 판막거상에서 −3.21 mm 더 소실(p<0.00001) → 무판막/개방치유 우선; hidden X suture가 기존 X suture보다 협측 KT 보존 우수(+0.25 vs −1.56 mm, Park 2016 RCT), d-PTFE 노출막은 치조제를 가로질러 잰(협측+설측) KT +6.6–7.1 mm 증가(Barboza 2014 RCT).
 
 graft 미세변수는 대체로 등가: 막 단층 vs 이중층 골 보존 차이 없음(Choi 2017 파일럿 RCT); 압축력은 신호 충돌(Cho 2017 vs Lee 2020) → 과도한 압축 불필요; 후방 발치와는 무이식이면 치조정 폭이 약 3 mm 줄고 이종골 이식군은 유지(Arroteia 2025) → 이식 여부를 술전 상담에 포함.
 
-비판적 균형추 — Adams 2022: 통계적 치수 보존이 환자 이득과 일치하지 않는 증례(5–13년 후 이물 실패) 근거로 무차별 ARP 적용 경계; 근거는 대부분 소규모 단일기관 RCT(n=11–20)이고 PROM 거의 없음 → 적응증은 좁게, clinical ladder는 방향 신호로 사용.
+비판적 균형추 — Adams 2022: 통계적 치수 보존이 환자 이득과 일치하지 않는 증례(수복 12개월 뒤, ARP 10년 이상 뒤 실패) 근거로 무차별 ARP 적용 경계; 근거는 대부분 소규모 단일기관 RCT(n=11–20)이고 PROM 거의 없음 → 적응증은 좁게, clinical ladder는 방향 신호로 사용.
 
 ## Summary
 이 페이지는 Jung-Chul Park(박정철) 그룹이 변수를 하나씩 분리해 검증한 open-healing ARP 연작(봉합·막 층수·graft 압축력)을, 더 넓은 ARP 효능·비판·부위 근거와 엮어 "무엇이 결과를 좌우하는가"로 재정렬한다. Open-healing은 발치와에 graft + 흡수성 막을 넣되 1차 봉합 없이 막을 의도적으로 노출시켜 치유시키는 최소침습 접근이다.
@@ -60,7 +60,7 @@ graft 미세변수는 대체로 등가: 막 단층 vs 이중층 골 보존 차�
 ### 축 1 — 술기가 실제로 움직이는 것은 골이 아니라 연조직(KT)
 무판막(flapless)·개방치유가 ARP의 연조직 lever다. Lee 2018(SR+MA, 11편)에서 판막거상 vs 무판막은 골 폭·높이 차이가 없었고(NS), 결정적 차이는 각화치은(keratinized gingiva width, KGW) — 판막거상이 무판막보다 평균 3.21 mm 더 소실(WMD −3.21, 95% CI −4.10~−2.33, p<0.00001). 즉 골 치수는 거의 동일하니 연조직 보존이 술식 선택의 기준이 된다.
 
-같은 방향의 술기 근거가 셋 더 쌓인다. Park 2016(RCT, n=14)에서 hidden X suture는 기존 X suture 대비 협측 KT를 유의하게 더 보존했고, 점막치은경계(MGJ)를 설측으로 끌지 않았다(X suture −1.56 mm vs hidden X +0.25 mm). Barboza 2014(RCT)는 의도적으로 노출시킨 d-PTFE 막 자체가 KT를 +6.6~7.1 mm 증가(대조군 +1.4~2.5 mm)시켜, 노출막을 KT 증대 도구로 재해석했다. Ionescu 2022(전향, n=104·135발치)는 무판막 개방치유(DBBM+노출 콜라겐막)로 5년 임플란트 생존 98.5%·성공 94.8%, CBCT 3D 치조제 보존을 입증해 개방치유 프로토콜 자체의 임상 타당성을 뒷받침했다. [확인]
+같은 방향의 술기 근거가 셋 더 쌓인다. Park 2016(RCT, n=14)에서 hidden X suture는 기존 X suture 대비 협측 KT를 유의하게 더 보존했고, 점막치은경계(MGJ)를 설측으로 끌지 않았다(X suture −1.56 mm vs hidden X +0.25 mm). Barboza 2014(RCT)는 의도적으로 노출시킨 d-PTFE 막 자체가 치조제를 가로질러 잰 KT(협측+설측 합, 치유된 소켓 위 조직 포함)를 90일까지 +6.6~7.1 mm 늘렸다(대조군 +1.4~2.5 mm). 한쪽 KT 폭이 그만큼 늘었다는 뜻은 아니며 연조직 이식과 비교하지도 않았다. Ionescu 2022(전향, n=104·135발치)는 무판막 개방치유(DBBM+노출 콜라겐막)로 5년 임플란트 생존 98.5%·성공 94.8%, CBCT 3D 치조제 보존을 입증해 개방치유 프로토콜 자체의 임상 타당성을 뒷받침했다. [확인]
 
 ### 축 2 — Graft-side 미세 변수는 대체로 등가, 압축력 신호는 불일치
 막 층수는 무의미했다. Choi 2017(무작위 파일럿, n=11 대구치)에서 콜라겐 막 단층(SL) vs 이중층(DL)은 수평·수직 보존과 치유에서 차이 없음(폭 감소 SL −1.7 vs DL −1.8 mm) — 둘 다 적합.
@@ -79,10 +79,10 @@ Graft 압축력은 신호가 갈린다. Cho 2017(RCT, 완료 20)은 더 큰 압�
 Together with Khehra 2025 (membrane adds nothing over collagenated xenograft) this gives three randomized trials pointing the same way: once a collagen-containing xenograft fills the socket, the cover is a secondary variable. The exception is the most coronal millimetre, where a soft-tissue seal helped in Kim 2024. That matters mainly in the esthetic zone. Jung 2013 also shows that the graft itself can be the wrong choice: coated β-TCP lost more width than leaving the socket alone. Kim 2024's shown benefits belong to the grafted and sealed group, so it does not show that open-healing graft alone beats spontaneous healing.
 
 ### 축 3 — 부위·해부가 결과의 상한을 정한다
-Arroteia 2025(후방부 4군 RCT, n=22/군)에서 graft(±티타늄 막)는 수직 보존을 개선했고 치조정 폭도 유지했다(MFGG+XG −1.0, TM+XG +0.9 mm, 비유의). 폭이 유의하게 준 것은 무이식군뿐이다(USH −3.4, MFGG −2.9 mm). 초록의 "전 군 수평 감소"는 본문·표와 어긋난다(2026-12-27 정정). Avila-Ortiz 2019(SR+MA, 22 RCT, 9 modality)는 대부분 modality가 자연치유 대비 치수 소실을 줄이지만 단일 우월 modality는 없고 PROM 비교는 불가능하다고 결론 — modality 미세 선택보다 "ARP를 하느냐"가 1차 변수임을 시사. [확인](SR+MA)
+Arroteia 2025(후방부 4군 RCT, n=22/군)에서 graft(±티타늄 막)는 수직 보존을 개선했고 치조정 폭도 유지했다(MFGG+XG −1.0, TM+XG +0.9 mm, 비유의). 폭이 유의하게 준 것은 무이식군뿐이다(USH −3.4, MFGG −2.9 mm). 초록의 "전 군 수평 감소"는 본문·표와 어긋난다(2026-12-27 정정). Avila-Ortiz 2019(SR+MA, 22 RCT, 9 modality)는 골이식재 전체로는 자연치유보다 치수 소실이 적지만(수평 1.99 mm), 재료별로 수평·협측 수직 모두 유의한 것은 소켓을 봉쇄한 동종골·복합 입자 이식뿐이고 단일 우월 modality는 없으며 PROM 비교는 불가능하다고 결론 — modality 미세 선택보다 "ARP를 하느냐"가 1차 변수임을 시사. [확인](SR+MA)
 
 ### 축 4 — "통계적 치수 보존 ≠ 환자 이득"
-Adams 2022(BDJ, narrative review + 2 증례)는 수정주의적 균형추다. 5~13년 후 xenograft가 섬유 포함·만성 감염·peri-implantitis 양상으로 실패한 자가 진료 증례를 제시하며, 통계적 dimensional preservation이 장기 환자 이득으로 자동 환원되지 않는다고 경고한다. 근거 등급은 낮지만(증례) Atieh Cochrane의 "very low certainty"와 결이 맞아 적응증 축소의 논거로 인용 가치가 있다. [미검증]
+Adams 2022(BDJ, narrative review + 2 증례)는 수정주의적 균형추다. ARP 뒤 늦게 실패한 증례 2건(수복 12개월 뒤 누공, ARP 10년 이상 뒤 의뢰된 peri-implantitis)을 제시하고, 치수 보존은 있으나 추가 골증대 필요는 유의하게 줄지 않아(RR 0.68, p = 0.39) 뚜렷한 임상 이득이 보이지 않는다고 결론짓는다. 근거 등급은 낮지만(증례) Atieh Cochrane의 "very low certainty"와 결이 맞아 적응증 축소의 논거로 인용 가치가 있다. [미검증]
 
 Benekou 2025(SR+MA, 22 RCT, n=816; PRISMA 2020, GRADE 중간)는 이 관점에 조직학적 RCT 데이터를 더한다. 전체 분석에서 ARP vs 자연치유의 신생골 형성 차이는 유의하지 않았다(MD −5.86%, p=0.15, I²=98%). 그러나 **재료 아군이 방향을 가른다**: PRF/PRP 아군은 ARP 유리(+16.28%, p<0.0001); 이종골+콜라겐막 아군은 오히려 불리(−22.47%, p값은 초록 0.003·본문 0.04로 불일치) — pooled 잔존이식재 20.49%가 신생골 공간을 점유한 결과. >3개월 생검 민감도 분석은 MD −16.30%(p<0.00001, I²=51%)로, 논문은 ARP에 유리하다고 적었지만 논문 자체의 부호 정의로는 자연치유 쪽이라 방향을 판단할 수 없다. Adams 2022의 "xenograft 장기 실패" 경고와 결이 맞지만 층위화를 더한다 — 이종골 자체가 문제가 아니라 **서서히 흡수되는 이종골이 골 공간을 잠근다**는 기전 설명이 추가된다. [확인 — SR+MA]
 

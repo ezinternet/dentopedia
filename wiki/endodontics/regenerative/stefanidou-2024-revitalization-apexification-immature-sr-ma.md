@@ -15,35 +15,41 @@ tags: [revitalization, apexification, immature-teeth, root-length, dentin-wall-t
 
 ## Three-line Summary
 
-SR+MA (Cureus 2024, Lithuanian University) searching 4 databases and comparing revitalization versus apexification in necrotic immature permanent teeth, with root length increase and dentinal wall thickness as primary outcomes.
+SR+MA (Cureus 2024) of six studies (3 RCTs, 3 retrospective; 260 teeth) comparing revitalization with apexification in necrotic immature permanent teeth, limited to changes in root length and dentin wall thickness.
 
-Revitalization was statistically significantly superior to apexification for both root length increase and dentinal wall thickness increase; survival and success rates were similar between the two groups.
+Revitalization gave greater root length gain (MD 5.91%, 95% CI 2.39–9.43; MD 2.43 mm, 95% CI 2.05–2.80) and greater dentin wall thickness gain (MD 10.94%, 95% CI 7.01–14.88; MD 0.16 mm, 95% CI 0.07–0.25). Survival and success were not analysed.
 
-These findings corroborate and strengthen Panda 2022, confirming revitalization's biological root-development advantage as consistent across independent SR+MA analyses.
+The authors regard both procedures as credible treatment options and caution that anesthetic, irrigant, antibiotic paste and treatment protocols differed between studies.
 
 ## 세줄요약
 
-SR+MA(Cureus 2024, 리투아니아 대학)로 4개 데이터베이스를 검색하여 미성숙 비활력치에서 revitalization 대 apexification을 치근 길이 및 상아질 벽 두께를 1차 결과로 비교.
+미성숙 영구치의 치수괴사에서 재생치료(revitalization)와 근단형성술(apexification)을 비교한 SR+MA(Cureus 2024). 6편(RCT 3, 후향 3), 260치이며 평가 항목은 치근 길이와 상아질 벽 두께 변화뿐이다.
 
-치근 길이와 상아질 벽 두께 모두 revitalization이 통계적으로 유의하게 우위; 생존율과 성공율은 두 군 간 유사.
+재생치료가 치근 길이(MD 5.91%, 95% CI 2.39–9.43; 2.43 mm, 95% CI 2.05–2.80)와 상아질 벽 두께(MD 10.94%, 95% CI 7.01–14.88; 0.16 mm, 95% CI 0.07–0.25)를 더 늘렸다. 생존율과 성공률은 분석하지 않았다.
 
-Panda 2022의 결론을 독립적으로 재확인하며, revitalization의 치근 발육 이점이 SR+MA 수준에서 일관되게 확립됨을 뒷받침한다.
+저자는 두 술식 모두 믿을 만한 선택지로 보며, 연구마다 마취제·세척액·항생제 페이스트·술식이 달랐다는 점을 한계로 들었다.
 
 ## Summary
-Cureus 2024. Lithuanian Univ. 4 DB 검색. 미성숙 비활력치 치근 발육(root length, dentin wall thickness) 비교 1차 outcome.
 
-## Key Contributions
-- 치근 길이: revitalization > apexification (통계적 유의)
-- 상아질 벽 두께: revitalization > apexification (통계적 유의)
-- Panda 2022 결론 지지 및 강화
+SR+MA (Cureus 2024) of six studies (3 RCTs, 3 retrospective; 260 teeth) comparing revitalization with apexification in necrotic immature permanent teeth, limited to changes in root length and dentin wall thickness. Revitalization gave greater root length gain (MD 5.91%, 95% CI 2.39–9.43; MD 2.43 mm, 95% CI 2.05–2.80) and greater dentin wall thickness gain (MD 10.94%, 95% CI 7.01–14.88; MD 0.16 mm, 95% CI 0.07–0.25). Survival and success were not analysed.
 
 ## Methodology
 PubMed, ScienceDirect, Google Scholar, Embase; immature necrotic teeth; root length + dentin wall thickness as primary outcomes
 
 ## Results
-- 치근 길이 증가: revitalization 유의 우위
-- 상아질 벽 두께 증가: revitalization 유의 우위
-- 생존율·성공율: 양 군 유사
+
+| Outcome (revitalization minus apexification) | % | mm |
+|---|---|---|
+| Root length | 5.91 (95% CI 2.39–9.43; p = 0.0010; 4 studies) | 2.43 (95% CI 2.05–2.80; p < 0.00001; 2 studies) |
+| Dentin wall thickness | 10.94 (95% CI 7.01–14.88; p < 0.00001) | 0.16 (95% CI 0.07–0.25; p = 0.0007) |
+
+- Apexification also had some positive effect on root length. In one included study (Awies) the root length gain was numerically larger with apexification (6.17% vs 5.00%).
+- Survival and success rates were not outcomes of this review; the paper only cites earlier reviews that found them equal.
+
+## Limitations
+
+- Six studies, half of them retrospective.
+- Differences in anesthetic, irrigant concentration, antibiotic paste and treatment protocols.
 
 ## Related Papers
 - [[endodontics/regenerative/panda-2022-regenerative-apexification-immature-teeth-sr-ma]] — 생존·성공률은 같은 방향, 치근 길이 차이는 Panda에서 비유의(I² 98%)인 SR+MA

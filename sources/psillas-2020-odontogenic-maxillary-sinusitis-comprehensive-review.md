@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Comprehensive narrative review covering anatomy, epidemiology, etiology, bacteriology, diagnosis, and treatment of odontogenic maxillary sinusitis (OMS)
+Narrative review of odontogenic maxillary sinusitis (OMS): anatomy, epidemiology, etiology, bacteriology, diagnosis and treatment.
 
-surgical treatment combining dental surgery with endoscopic sinus surgery (ESS) is the standard
+About 30% of unilateral maxillary sinusitis is given as odontogenic in the abstract, while the diagnosis section says more than 70%. In a cited review of 674 patients the cause was iatrogenic in 65.7%, apical periodontal pathology in 25.1% and marginal periodontitis in 8.3%; first molars were most often involved (35.6%).
 
-multidisciplinary ENT + dental team is essential.
+Treatment starts with appropriate antibiotics (amoxicillin-clavulanate preferred) and the dental source. Endoscopic sinus surgery (ESS) is recommended if symptoms persist, especially with a blocked osteomeatal complex and mucosal thickening above half the sinus height. Many authors favour managing both together, but the review states there is no consensus on the treatment plan.
 
 ## 세줄요약
 
-Comprehensive narrative review covering anatomy, epidemiology, etiology, bacteriology, diagnosis, and treatment of odontogenic maxillary sinusitis (OMS)
+치성 상악동염(Odontogenic Maxillary Sinusitis, OMS)의 해부, 역학, 원인, 세균, 진단, 치료를 다룬 서술적 고찰.
 
-외과적 (Surgical) treatment combining dental surgery with endoscopic sinus surgery (ESS) is the standard
+편측 상악동염 중 치성의 비율은 초록에서 약 30%, 진단 부분에서는 70% 초과로 적혀 논문 안에서 다르다. 인용된 674명 고찰에서 원인은 의인성 65.7%, 치근단 병소 25.1%, 변연 치주염 8.3%였고 제1대구치가 가장 많았다(35.6%).
 
-multidisciplinary ENT + dental team is essential.
+치료는 적절한 항생제(아목시실린-클라불란산 선호)와 치성 원인 처치로 시작한다. 증상이 지속되면 내시경 부비동 수술(Endoscopic Sinus Surgery, ESS)을 권하며, 특히 개구비도단위가 막히고 점막 비후가 상악동 높이의 절반을 넘을 때다. 동시 치료를 지지하는 저자가 많지만 치료 계획에 합의는 없다고 적었다.
 
 ## 1. Document Information
 - **Journal**: Journal of Dental Sciences 2021;16:474–481 (available online 22 August 2020)
@@ -31,13 +31,6 @@ multidisciplinary ENT + dental team is essential.
 - **Institution**: 1st Academic ENT Department, Aristotle University of Thessaloniki, AHEPA Hospital, Greece; School of Dentistry, Aristotle University of Thessaloniki
 - **Study type**: Narrative review
 - **Search**: PubMed, Scopus, Cochrane Library, Web of Science, ScienceDirect; articles after 2000; search period January 2018 – January 2019
-
-## 2. Key Contributions
-- Synthesized current evidence on OMS from a dual ENT and dental perspective
-- Quantified epidemiologic burden: approximately 30% of unilateral maxillary sinusitis cases may have dental pathology; incidence up to 51.8% by Maillet et al.
-- Characterized the anatomical basis: maxillary second molar roots are in closest proximity to the sinus floor, followed by first molar, third molar, second premolar, first premolar
-- Identified the most common etiologies: dentoalveolar surgery, odontogenic infection, oroantral fistula (OAF), dental implants, foreign body (root canal filling material)
-- Provided evidence for the multidisciplinary treatment mandate: ENT for sinus disease + dental for causative tooth/implant
 
 ## 3. Methodology and Architecture
 - Bibliographic search: PubMed, Scopus, Cochrane Library, Web of Science, ScienceDirect
@@ -47,48 +40,30 @@ multidisciplinary ENT + dental team is essential.
 
 ## 4. Key Results and Benchmarks
 
-### Anatomy
-- Maxillary sinus reaches full development at 12–14 years (permanent tooth eruption); average volume 15–20 mL
-- Second molar roots in closest proximity to sinus floor; followed by first molar, third molar, second premolar, first premolar
-- Alveolar bone thins with age → mucoperiosteum (Schneiderian membrane) may be the only barrier
-- Sinus pneumatization can cause premolars, canines, and third molars to protrude into sinus
-
-### Epidemiology
-- Before 1970s: ~10–12% of OMS cases attributed to odontogenic infections
-- Maillet et al.: incidence up to 51.8%
-- Patel and Ferguson: approximately 30% of unilateral maxillary sinusitis has dental etiology
-- Incidence has increased with widespread use of FESS (functional endoscopic sinus surgery)
-
-### Etiology
-- **Most common**: Dentoalveolar surgery / odontogenic infection → Schneiderian membrane perforation
-- **Troeltzsch et al.**: Dentoalveolar surgical intervention with subsequent oroantral fistula (OAF) formation
-- Other causes: dental implants (displacement into sinus, peri-implantitis), root canal treatment (overfilling with material entering sinus), apical periodontitis, periodontal disease
-- Periapical infections of the maxillary posterior teeth can migrate through alveolar bone → sinus
+### Epidemiology and etiology
+- Share of unilateral maxillary sinusitis that is odontogenic: close to 30% in the abstract and epidemiology section, more than 70% in the diagnosis section; up to 51.8% in one cited study.
+- 674-patient review: iatrogenic 65.7%, apical periodontal pathology 25.1%, marginal periodontitis 8.3%.
+- Teeth involved: first molar 35.6%, second molar 22%, third molar 17.4%, second premolar 14.4%.
+- Root proximity to the sinus floor, closest first: second molar, first molar, third molar, second premolar, first premolar.
 
 ### Bacteriology
-- OMS flora differs from rhinogenic sinusitis: mixed aerobic-anaerobic; includes streptococci, anaerobes, gram-negative rods
-- Unlike non-odontogenic sinusitis, OMS is frequently polymicrobial and includes anaerobic species from the oral cavity
+- Mixed aerobic and anaerobic flora. Main aerobes in chronic OMS: *S. aureus* and *S. pneumoniae*; *H. influenzae* and *M. catarrhalis* were not found (one cited study, 12 patients).
 
 ### Diagnosis
-- History of dental treatment in posterior maxilla
-- Unilateral nasal symptoms (congestion, discharge, foul odor)
-- CT: unilateral maxillary opacification, presence of periapical pathology, displaced dental material
-- CBCT: superior spatial resolution for dental relationship to sinus floor
-- Nasal endoscopy: mucosal thickening, pus in middle meatus
+- Unilateral nasal symptoms with a history of posterior maxillary dental treatment; CT or CBCT for the dental source.
+- Anterior rhinoscopy or flexible nasolaryngoscopy can be used.
 
 ### Treatment
-- **Principle**: Eliminate the dental cause + restore sinus drainage
-- **Dental surgery**: Extraction, endodontic treatment, implant removal, repair of OAF
-- **ESS (functional endoscopic sinus surgery)**: Middle meatus antrostomy for drainage; removal of infected/necrotic tissue
-- Combined dental + ESS preferred; dental surgery alone may be insufficient if mucosal changes established
-- Multidisciplinary team (ENT + oral surgeon/dentist) mandated for optimal outcomes
-- **Antibiotic therapy**: Adjunctive; not definitive treatment
+- Appropriate antibiotics initially; amoxicillin with clavulanate is preferred. OMS is often refractory to initial antibiotics.
+- Treat the dental source first when it is clear.
+- ESS if symptoms persist after antibiotics and dental treatment, especially with a blocked osteomeatal complex and mucosal thickening above half the sinus height.
+- For implant-related OMS: antibiotics first, ESS if it persists.
+- Many authors support concomitant dental and sinus management; 33% in one cited series resolved with sinus surgery alone.
 
 ## 5. Limitations and Future Work
-- Narrative (not systematic) review; no pooled quantitative analysis
-- Heterogeneous primary literature with variable diagnostic criteria
-- Limited comparative data on dental-only vs. combined dental + ESS outcomes
-- No standardized classification system for OMS severity used across included studies
+
+- Narrative review without quality appraisal.
+- The authors state that there is no consensus on the treatment plan.
 
 ## 6. Related Work
 - Lin 2024 (Int J Oral Sci): expert consensus on multidisciplinary OMS treatment; more recent and structured guidelines

@@ -11,23 +11,23 @@ source_collection: external
 
 ## Why Ingested
 
-[[resin-bonding/magne-2005-ids-improves-bond-strength-indirect]] 등 Magne lab 초기 IDS evidence는 OptiBond FL (3-step E&R)과 SE Bond (Clearfil) 한정. 본 study는 현재 임상의 dominant adhesive class인 **universal adhesive (GLUMA Bond Universal, iBOND SE)**에서 IDS 효과를 평가, 추가로 **simulated pulp pressure** 조건 하에 testing — vital tooth의 dentinal fluid transudation 변수 반영. 임상 vital abutment 시뮬레이션으로서 가치.
+[[resin-bonding/magne-2005-ids-improves-bond-strength-indirect]] 등 Magne lab 초기 IDS evidence는 OptiBond FL (3-step E&R)과 SE Bond (Clearfil) 한정. 본 study는 **유니버설 접착제(GLUMA Bond Universal, 자가부식 모드)**와 자가부식 접착제(iBOND Self Etch)에서 IDS 효과를 평가, 추가로 **simulated pulp pressure** 조건 하에 testing — vital tooth의 dentinal fluid transudation 변수 반영. 임상 vital abutment 시뮬레이션으로서 가치.
 
 ## Three-line Summary
 
-In vitro microtensile bond-strength and dentin-permeability study (Eur J Dent 2022; Egypt; 50 human third molars) comparing immediate dentin sealing (IDS) vs delayed dentin sealing (DDS) with two universal adhesives (iBOND SE vs GLUMA Bond Universal) under simulated pulp pressure.
+In vitro study (50 human third molars) of immediate (IDS) versus delayed dentin sealing (DDS) with a self-etch adhesive (iBOND Self Etch) and a universal adhesive used in self-etch mode (GLUMA Bond Universal), under simulated pulp pressure, measuring microtensile bond strength at 24 hours and 6 months and dentin permeability.
 
-IDS produced significantly higher µTBS than DDS for both adhesives at 24 h and 6 months (p<0.05); GLUMA Bond Universal (MDP-containing) outperformed iBOND SE in both IDS and DDS groups; Weibull characteristic strength decreased for both adhesives from 24 h to 6 months; dentin permeability was significantly reduced by both adhesives with no significant difference between them.
+IDS exceeded DDS for both adhesives at both times. At 24 hours it was 26.2 vs 18.6 MPa with iBOND and 33.7 vs 24.8 MPa with GLUMA; at 6 months 17.1 vs 11.2 and 23.5 vs 17.7 MPa. Bond strength fell over 6 months even with IDS. Both adhesives reduced permeability compared with the smear layer, without a difference between them.
 
-IDS benefit extends to universal adhesives under simulated vital-tooth conditions; MDP-containing adhesives perform better than non-MDP counterparts, but both suffer long-term strength degradation — reinforcing the case for IDS even with modern universal adhesives.
+The authors attribute the higher GLUMA values to its 10-MDP, but only one product of each type was tested and they differ in other components.
 
 ## 세줄요약
 
-In vitro 미세인장결합강도 및 상아세관 투과성 연구 (Eur J Dent 2022; 이집트; 사람 제3대구치 50개): 즉시 상아질 봉쇄 (Immediate Dentin Sealing, IDS) vs 지연 상아질 봉쇄 (Delayed Dentin Sealing, DDS)를 2종 만능 접착제(iBOND SE vs GLUMA Bond Universal)로 모사 치수 압력 하에 비교.
+사람 제3대구치 50개로 즉시 상아질 봉쇄(IDS)와 지연 봉쇄(DDS)를 비교한 체외 연구. 자가부식 접착제(iBOND Self Etch)와 자가부식 모드로 쓴 유니버설 접착제(GLUMA Bond Universal)를 모의 치수압에서 시험해 24시간·6개월 미세인장 결합강도와 상아질 투과도를 쟀다.
 
-IDS가 양 접착제 모두에서 24h·6mo 미세인장결합강도 유의 우수 (p<0.05); 인산기 함유 단량체 (10-Methacryloyloxydecyl dihydrogen phosphate, MDP) 함유 GLUMA Bond Universal > iBOND; 바이블 특성 강도 (Weibull characteristic strength)는 24h→6mo 양 군 모두 감소; 투과성은 양 군 유의 감소, 군간 차이 없음.
+두 접착제 모두 두 시점에서 IDS가 DDS보다 높았다. 24시간은 iBOND 26.2 대 18.6, GLUMA 33.7 대 24.8 MPa, 6개월은 17.1 대 11.2, 23.5 대 17.7 MPa였다. IDS를 해도 6개월 사이 결합강도는 떨어졌다. 두 접착제 모두 도말층 상태보다 투과도를 낮췄고 서로 차이는 없었다.
 
-IDS 효과는 만능 접착제에서도 확인; MDP 함유 접착제가 비함유보다 우수하나 장기 강도 저하는 피할 수 없음 → 현대 만능 접착제에서도 IDS 적용 지지.
+저자는 GLUMA가 더 높은 이유를 10-MDP로 설명하지만, 유형별로 제품 하나씩만 시험했고 두 제품은 다른 성분도 다르다.
 
 ## 1. Document Information
 
@@ -38,11 +38,9 @@ DOI: 10.1055/s-0041-1735442.
 
 ## 2. Key Contributions
 
-1. **Universal adhesive에서 IDS 효과 확인** — Magne lab의 OptiBond FL·SE Bond 결과 외삽 가능성 보강.
-2. **Simulated pulp pressure** 조건 — vital tooth의 dentinal fluid 영향 반영 (extracted tooth 일반 µTBS의 제한 보완).
-3. **GLUMA Bond Universal (MDP 함유) > iBOND (UDMA·4-META·glutaraldehyde, MDP 없음)** — MDP의 chemical bonding 기여 시사.
-4. **6mo aging 후 두 adhesive 모두 Weibull strength ↓** — IDS도 long-term degradation은 피하지 못함.
-5. **Permeability 유의 감소** — IDS의 POS 메커니즘 (dentinal fluid 차단) 일관 증거.
+1. IDS had higher bond strength than DDS with both a self-etch and a universal adhesive (self-etch mode).
+2. Six-month degradation occurred even with IDS.
+3. Both adhesives reduced dentin permeability in separate discs.
 
 ## 3. Methodology and Architecture
 
@@ -56,17 +54,17 @@ DOI: 10.1055/s-0041-1735442.
 
 ## 4. Key Results and Benchmarks
 
-- IDS vs DDS: 두 adhesive 모두 IDS µTBS 유의 高 (P<.05) at 24h·6mo.
-- GLUMA Bond Universal > iBOND SE at IDS·DDS 모두.
-- Weibull characteristic strength: 두 adhesive 모두 24h → 6mo 유의 감소.
-- Dentin permeability: 두 adhesive 모두 유의 감소, between-adhesive 차이 없음.
+| µTBS (MPa) | DDS 24 h | IDS 24 h | DDS 6 mo | IDS 6 mo |
+|---|---|---|---|---|
+| iBOND Self Etch | 18.6 | 26.2 | 11.2 | 17.1 |
+| GLUMA Bond Universal | 24.8 | 33.7 | 17.7 | 23.5 |
+
+- Permeability was measured on 10 separate dentin discs (etched, smear layer, adhesive) with no IDS or DDS arm; both adhesives reduced it, without a difference between them.
 
 ## 5. Limitations and Future Work
 
-- In-vitro, extracted tooth + simulated pulp pressure (true vital condition 근사).
-- 두 adhesive만 (universal class 일반화 제한).
-- 6mo cap → long-term aging 미평가.
-- Cement type 1종 (RelyX Unicem) — cement-adhesive interaction 미평가.
+- One self-etch and one universal product, the latter in self-etch mode only.
+- Laboratory model; no clinical outcome.
 
 ## 6. Related Work
 

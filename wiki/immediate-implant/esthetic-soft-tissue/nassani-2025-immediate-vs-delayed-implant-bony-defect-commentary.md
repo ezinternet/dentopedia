@@ -7,57 +7,56 @@ doi: 10.1038/s41432-025-01152-5
 journal: Evid Based Dent 26:80-82
 source: nassani-2025-immediate-vs-delayed-implant-bony-defect-commentary.md
 category: [immediate-implant/esthetic-soft-tissue]
-evidence_level: rct
+evidence_level: narrative-review
 pdf_path: /Users/oracleneo/llm-wiki/papers/nassani-2025-immediate-vs-delayed-implant-bony-defect-commentary.pdf
 pdf_filename: nassani-2025-immediate-vs-delayed-implant-bony-defect-commentary.pdf
 source_collection: external
+full_text: false
 tags: [immediate-implant, delayed-implant, bony-defect, aesthetic-zone, buccal-wall, RCT-commentary, UMCG, GBR, delayed-provisionalization]
 ---
 
+
+abstract-only — publisher landing/abstract page, full text not retrieved
+
 ## Three-line Summary
 
-EBD 2025 critical commentary on the Meijer et al. JPeriodontol 2025 10-year RCT (UMCG, n=40) randomising esthetic-zone sockets with buccal bony defects ≥5 mm to immediate implant placement + GBR + delayed provisionalization versus ridge preservation then delayed placement.
+Evidence-Based Dentistry commentary on a 10-year RCT (n = 40, one surgeon and one prosthodontist) comparing immediate placement with bone grafting and delayed provisionalization against ridge preservation and delayed placement in aesthetic-zone sockets with a buccal defect of at least 5 mm.
 
-Both groups showed acceptable 10-year CBCT and clinical outcomes, challenging the teaching that an intact buccal wall is an absolute prerequisite for immediate implant placement.
+Marginal bone level change (primary outcome) was −0.71 ± 0.59 mm with immediate and −0.36 ± 0.39 mm with delayed placement (p = 0.063). Clinical performance, aesthetics and patient satisfaction did not differ significantly.
 
-Immediate placement in buccal-defect sockets is defensible with GBR and delayed provisionalization; this does NOT validate immediate provisionalization in defect sockets, which requires separate evidence.
+Only the structured summary is visible; the commentator's own appraisal is behind a paywall. Smokers, periodontitis, poor oral hygiene and ASA II or above were excluded.
 
 ## 세줄요약
 
-EBD 2025 비판적 해설 — Meijer 등 JPeriodontol 2025 10년 RCT(UMCG, n=40) — 협측골 결손 ≥5 mm 심미부 즉시식립+GBR+지연 프로비저널라이제이션 vs 능선 보존 후 지연 식립 무작위 비교.
+심미부위에서 협측 골결손이 5 mm 이상인 발치와를 대상으로 골이식 동반 즉시식립(지연 임시보철)과 치조제 보존술 후 지연식립을 비교한 10년 RCT(40명, 외과의 1명·보철의 1명)에 대한 Evidence-Based Dentistry 논평.
 
-두 군 모두 10년 CBCT·임상 결과 허용 가능 — "협측골벽 완전 보존이 즉시식립의 절대 전제조건"이라는 기존 교의 약화.
+변연골 변화(1차 결과)는 즉시군 −0.71 ± 0.59 mm, 지연군 −0.36 ± 0.39 mm(p = 0.063). 임상 결과, 심미, 환자 만족도도 유의차가 없었다.
 
-협측 결손 발치와에서 즉시식립은 GBR+지연 프로비저널라이제이션 조건으로 타당; 결손 발치와에서의 즉시 프로비저널라이제이션은 이 연구로 검증되지 않아 별도 근거 필요.
+요약 부분만 열람 가능하며 논평자의 평가는 유료 본문에 있다. 흡연, 치주질환, 불량한 구강위생, ASA II 이상은 제외됐다.
 
 ## Summary
-Evidence-Based Dentistry critical commentary on the Meijer et al. JPeriodontol 2025 10-year RCT (University Medical Center Groningen). The original RCT enrolled 40 patients with a failing tooth in the aesthetic region and a buccal bony defect of **≥5 mm** — historically considered a contraindication to immediate implant placement.
 
-Patients were randomized to:
-- **Immediate Group**: immediate implant placement with bone grafting and delayed provisionalization
-- **Delayed Group**: ridge preservation followed by delayed implant placement and provisionalization
-
-Ten-year CBCT and clinical outcomes were acceptable in both groups. The commentary's framing: an intact buccal wall is **not absolute prerequisite** for immediate implant placement in the aesthetic zone — provided the protocol uses GBR and delayed provisionalization rather than immediate provisionalization.
-
-## Key Contributions
-- 10-year RCT — rare and high-evidence-level data for the immediate implant + bony defect indication.
-- Refines the long-standing teaching that intact buccal wall is required for immediate placement.
-- Specifies the protocol elements that make the broader indication safe (GBR + delayed provisionalization).
+Evidence-Based Dentistry commentary on a 10-year RCT (n = 40, one surgeon and one prosthodontist) comparing immediate placement with bone grafting and delayed provisionalization against ridge preservation and delayed placement in aesthetic-zone sockets with a buccal defect of at least 5 mm. Marginal bone level change (primary outcome) was −0.71 ± 0.59 mm with immediate and −0.36 ± 0.39 mm with delayed placement (p = 0.063). Clinical performance, aesthetics and patient satisfaction did not differ significantly.
 
 ## Methodology (Original RCT)
-UMCG single-center; 10-year follow-up; n=40 patients with failing tooth + buccal bony defect ≥5 mm; randomized; CBCT outcome assessment.
+
+- Trial summarized: randomized, n = 40, failing tooth in the aesthetic zone with a buccal bony defect of at least 5 mm, 10-year follow-up.
+- Immediate group: immediate placement with bone grafting and delayed provisionalization. Delayed group: ridge preservation, then delayed placement and provisionalization.
+- CBCT was used preoperatively to assess palatal bone availability.
+- Excluded: poor oral hygiene, inadequate mesio-distal space, periodontal disease, smoking, ASA score II or above.
 
 ## Results (Original RCT)
-[확인] 10-year outcomes acceptable in both groups; immediate + GBR + delayed provisionalization viable for ≥5 mm buccal defects.
+
+| Outcome at 10 years | Immediate | Delayed | p |
+|---|---|---|---|
+| Marginal bone level change (primary) | −0.71 ± 0.59 mm | −0.36 ± 0.39 mm | 0.063 |
+
+- No significant differences in clinical performance, aesthetics or patient satisfaction.
 
 ## Limitations
-- Original RCT single-center
-- n=40
-- Delayed provisionalization protocol — does NOT validate immediate + immediate provisionalization in defect sockets
-- Aesthetic zone only
 
-## Clinical Implication (Korean Practice)
-For Korean implant practice: in carefully selected aesthetic-zone cases with ≥5 mm buccal defect, immediate implant + GBR + **delayed** provisionalization is a defensible long-term option per this 10-year RCT. Do **not** extrapolate to immediate provisionalization in these defect cases — that requires separate evidence.
+- Commentary preview only; the trial itself and the commentator's appraisal are not held.
+- n = 40, one surgeon and one prosthodontist, strict exclusions.
 
 ## Related Papers
 - Meijer et al. JPeriodontol 2025;96:151-163 (original RCT).

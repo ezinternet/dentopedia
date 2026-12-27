@@ -25,10 +25,10 @@ source_wiki:
 > - 위험 stratification: 임플란트주위 점막염 43–46% / 임플란트주위염 21–22% 유병률, 치주염력과 흡연이 두 질환 모두의 강한 위험인자 (Galarraga-Vinueza 2025 SR-MA, n=13,030). [확인]
 > - 흡연은 조기 실패 교차비 (OR) 2.59(임플란트 단위; 환자 단위 코호트 2.00)이고, Type IV 골은 다른 골질보다 실패 위험 1.5–1.9배 (Rosa 2024 SR-MA). [확인]
 > - 위험 tier: Low (비흡연·당화혈색소 HbA1c<7·협측골두께 BBT≥1mm·Type I–III) = 표준, Moderate = 강화 유지치료 (SPT) + 적응 case 술전 amox 2g, High (흡연+치주염+불량 위생) = 연기 권고.
-> - 디자인 — 짧은 임플란트 (short, ≤6mm) 는 5–8년 장기 RCT (Sivolella 2025, Barausse 2024) 에서 골증대+긴 임플란트 대비 비열등~우세하며 합병증 68% 적음 → 골증대 회피 가능하면 우선. [확인]
+> - 디자인 — 짧은 임플란트 (short, ≤6mm) 는 골증대+긴 임플란트와 견줘 1–3년 생존에 유의차가 없고, 생물학적 합병증은 골증대 비교군에서 적었다 (Yu 2021 RR 0.321, 5년에는 비유의). 5년 생존은 임플란트 단위로 긴 쪽이 높았다 (RR 0.970; 환자 단위 비유의). 8년 자료는 Barausse 2024. → 골증대를 피할 수 있으면 유력한 대안. [확인]
 > - 플랫폼 스위칭 (platform switching) 은 변연골소실 (MBL) 을 0.255–0.49mm 유의하게 줄이고 5년 RCT에서도 유지 (Messias 2019). [확인]
 > - 신규 축 — 드릴 열응력: 표준 sequence + 관주 (irrigation) 미준수 시 임계값 47°C/1분 초과 가능, 누적 드릴 사용·guided sleeve가 열 분산 방해. OD는 저속 드릴링+관주 보존으로 결과적으로 thermal-friendly. [확인 기전 / 미검증 임상]
-> - 조직수준 (Tissue-Level) vs 골수준 (Bone-Level): TL이 임플란트주위염에 보호적 경향 (RR 0.59, NS) 이나 MBL은 연결부 종류·biotype에 더 좌우 — 단일 변수로 결정 어려움 (Atieh 2025). [확인]
+> - 조직수준 (Tissue-Level) vs 골수준 (Bone-Level): 임플란트주위염 발생에 유의차 없음 (RR 0.59, 95% CI 0.14–2.48), MBL도 12·24개월 유의차 없음 — 단일 변수로 결정 어려움 (Atieh 2025). [확인]
 > - 연조직: 각화점막 (Keratinized Tissue, KT) ≥ 2mm 유지가 임플란트주위 건강의 임계값, <2mm 시 유리치은이식 (FGG)/결합조직이식 (CTG) 추가 (Thoma 2018). [확인]
 > - 임플란트주위염 치료 ladder: 점막염 (BoP+, 골소실 없음) → 비외과 (기계적 debridement + CHX) → 재평가, 임플란트주위염 (BoP+, 골소실 ≥2mm) → 비외과 1차 (adjunct 항생제로 PPD 0.6–1.15mm 추가) → 미해소 시 외과 (절제형 또는 재생형).
 > - 연결부 선택: 내부 연결 (Internal Connection, IC) 특히 모스 테이퍼 (Morse taper) 가 외부 육각형 (External Hexagon, EH) 대비 마이크로갭 (microgap) 이 치조정 골에서 멀어져 세균 오염 감소 + 나사 안정성 우수 — 플랫폼 스위칭과 조합 시 변연골소실 (MBL) 최소화 (Seong 2016 대한치과의사협회지 서술리뷰). [확인]
@@ -58,11 +58,11 @@ Peri-implantitis management follows a stepwise ladder: mucositis (BoP+, no bone 
 1. **Peri-implant mucositis 43–46% / peri-implantitis 21–22% prevalence — 치주염력과 흡연이 두 질환 모두의 강한 위험인자** — Galarraga-Vinueza 2025 SR-MA (102편 n=13,030), Derks 2015 SR-MA, Carra 2023 EFP/AAP. [확인]
 2. **Type IV 골에서 실패 위험 1.5–1.9배** — Rosa 2024 SR-MA (49편, 29,905 implants). [확인]
 3. **흡연은 임플란트 조기 실패 OR 2.59. dose-dependent** — Fan 2024 SR-MA (32편, 59,246 implants), Naseri 2020 SR-MA. [확인]
-4. **Short implants (≤6mm) — 5–8y 장기 RCT에서 augmentation+long과 비열등 또는 우세. 합병증 68% 적음.** — Yu 2021 SR-MA (21 RCT), Saenz-Ravello 2023 umbrella, **Sivolella 2025 5y RCT (n=비열등)**, **Barausse 2024 8y RCT**. [확인]
+4. **Short implants (≤6mm) — augmentation+long과 1–3y 생존 유의차 없음. 5y는 임플란트 단위에서 long이 높음(RR 0.970). 생물학적 합병증은 골증대 비교군에서 적으나(RR 0.321) 5y엔 비유의.** — Yu 2021 SR-MA (21 RCT), Saenz-Ravello 2023 umbrella, Sivolella 2025 (후향 코호트 34명 56개, 긴 임플란트와 비교하지 않음), **Barausse 2024 8y RCT**. [확인]
 5. **Platform switching이 변연골소실 0.255–0.49mm 유의하게 감소. 5y RCT에서도 유지.** — Strietzel 2015 SR-MA (22편), **Messias 2019 5y RCT**. [확인]
 6. **각화 점막 ≥ 2mm 유지가 peri-implant 건강의 임계값.** — Thoma 2018 SR-MA. [확인]
-7. **(신규) Drill thermal stress가 osseointegration 실패의 underappreciated 변수 — 표준 drill sequence + irrigation 미준수 시 47°C 초과 노출 가능. Osseodensification은 thermal 부담을 일부 낮춤.** — **Sorgato 2025, Saxena 2024, Bento 2023 SR-MA, Marzorati 2026 SR-MA**. [확인]
-8. **(신규) Tissue-level vs Bone-level 비교 — peri-implantitis 발생률 trend는 TL 보호적 (RR 0.59, NS) 이나 MBL은 connection type·biotype에 더 좌우. 단일 변수 결정 어려움.** — **Atieh 2025 SR-MA (5편 n=501), Solderer 2025 cohort, Mortazavi 2021 narrative**. [확인]
+7. **(신규) Drill thermal stress가 osseointegration 실패의 underappreciated 변수 — 표준 drill sequence + irrigation 미준수 시 47°C 초과 노출 가능. Osseodensification은 thermal 부담을 일부 낮춤.** — **Sorgato 2025 (무주수 합성골 실험), Saxena 2024, Bento 2023 SR-MA, Marzorati 2026 SR-MA**. [확인]
+8. **(신규) Tissue-level vs Bone-level 비교 — peri-implantitis 발생률 유의차 없음 (RR 0.59, 95% CI 0.14–2.48; 확실성 낮음), MBL은 12·24개월 유의차 없음. 단일 변수 결정 어려움.** — **Atieh 2025 SR-MA (5편 n=501), Solderer 2025 cohort, Mortazavi 2021 narrative**. [확인]
 
 ---
 
@@ -126,15 +126,15 @@ Risk Tier 결정
 
 | Spine paper | Evidence | Key finding |
 |---|---|---|
-| [[implants/short-narrow/yu-2021-extra-short-vs-longer-implants-ma]] | sr-ma (21 RCT) | ≤6mm vs ≥8mm: 1·3y 동등, 5y longer 우세 RR 0.97, augmentation+long 시 동등 |
-| [[implants/short-narrow/saenz-ravello-2023-short-implants-compared-to-regular]] | umbrella | 위축 하악구치 — short <10mm가 augmentation+표준 대비 합병증·MBL·실패 감소 |
+| [[implants/short-narrow/yu-2021-extra-short-vs-longer-implants-ma]] | sr-ma (21 RCT) | ≤6mm vs ≥8mm: 1·3y 동등, 5y longer 우세 RR 0.97(임플란트 단위; 환자 단위·augmentation 하위군은 비유의) |
+| [[implants/short-narrow/saenz-ravello-2023-short-implants-compared-to-regular]] | umbrella | 위축 하악구치 — short <10mm가 augmentation+표준 대비 1년 실패 감소(RR 0.33, 근거 낮음; 3·5·8년은 차이 없음), MBL·합병증도 적음(합병증 이점은 6–8.5 mm) |
 | [[implants/short-narrow/zhang-2024-short-vs-long-implants-sinus]] | sr-nma (17편 n=1,751) | 상악동 거상 — short 4–8mm가 단순 protocol |
-| [[implants/short-narrow/sivolella-2025-extra-short-5-6mm-implants-5year]] | prospective 5y | 5–6mm short 5y 생존 양호 — long-term confirmation |
+| [[implants/short-narrow/sivolella-2025-extra-short-5-6mm-implants-5year]] | retrospective cohort 5y | 34명 56개. 비교군은 부하 방식이며 긴 임플란트와 비교하지 않음 |
 | [[implants/short-narrow/barausse-2024-4mm-short-implants-posterior-atrophic-8year]] | RCT 8y | 4mm short 후방 위축 8y outcome — augmentation 비열등 |
 | [[implants/short-narrow/anitua-2022-short-vs-longer-implants-single-crown]] | retrospective | 단일 crown short도 안전 |
 | [[implants/short-narrow/hockova-2025-short-implants-microvascular-free-flaps]] | case-series | Microvascular free flap 재건부 short implant — atrophic·complex 적응 확장 |
 
-[확인] **이전 ladder가 5y longer 약간 우세를 강조했으나, Sivolella 2025·Barausse 2024 장기 RCT로 위축부 short implant는 합병증·비용·환자 morbidity 측면에서 일관되게 우세**. Augmentation 회피가 가능하면 우선.
+[확인] **이전 ladder가 5y longer 약간 우세를 강조했으나, Barausse 2024 8y RCT와 Yu 2021을 함께 보면 위축부 short implant는 골증대에 따르는 합병증을 줄이는 대안**(5년 이후 생존 우위는 확인되지 않음; Sivolella 2025는 비교 연구가 아님). Augmentation 회피가 가능하면 먼저 검토.
 
 ### 2-B. Platform switching — 5y RCT 확인
 
@@ -518,7 +518,7 @@ ISQ 기반 loading 결정은 [[overviews/isq-loading-threshold]] · [[overviews/
 
 **Q1.** 상악 구치부 잔존 치조골 고도(Residual Bone Height, RBH) 5mm인 환자가 상악동 거상술을 꺼립니다. 이 오버뷰에서 단기 임플란트(short implant)로 대체하는 근거와 한계를 설명하세요. *(근거: 핵심 명제 4 — Sivolella 2025 · Barausse 2024)*
 
-> **모범답안**: 이 오버뷰는 **단기 임플란트(≤6mm)가 5–8년 RCT에서 골증대+긴 임플란트 대비 비열등~우세하며 합병증 68% 적음**을 명시한다(Yu 2021 SR+MA 21 RCT; Sivolella 2025 5y RCT; Barausse 2024 8y RCT). RBH 5mm에서 ≤6mm 임플란트 식립이 가능하므로 골증대 회피 옵션을 우선 제시하는 것이 이 오버뷰의 권고 방향이다. 한계: Type IV 골(상악 구치부에 흔함) 실패 RR 1.5–1.9배이므로, 위험 계층화 후 초기 안정성(초기 토크·ISQ)을 추가 점검한다.
+> **모범답안**: 이 오버뷰는 **짧은 임플란트(≤6mm)가 골증대+긴 임플란트와 1–3년 생존에 유의차가 없고 생물학적 합병증은 적다**고 정리한다(Yu 2021 SR+MA 21 RCT, RR 0.321, 5년에는 비유의; 8년은 Barausse 2024). 5년 생존은 임플란트 단위로 긴 쪽이 높았다(RR 0.970). RBH 5mm에서 ≤6mm 임플란트 식립이 가능하므로 골증대 회피 옵션을 우선 제시하는 것이 이 오버뷰의 권고 방향이다. 한계: Type IV 골(상악 구치부에 흔함) 실패 RR 1.5–1.9배이므로, 위험 계층화 후 초기 안정성(초기 토크·ISQ)을 추가 점검한다.
 
 **Q2.** 흡연자(15 갑년)이고 구강 위생이 불량한 환자에게 임플란트를 계획합니다. 이 오버뷰의 위험 계층화(risk stratification)에서 해당 환자의 티어와 프로토콜을 설명하세요. *(근거: 축 1 — 위험 티어 Low/Moderate/High)*
 

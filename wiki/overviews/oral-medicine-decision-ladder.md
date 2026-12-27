@@ -74,7 +74,7 @@ OLP 악성전환율은 2.28%(95% CI 1.49–3.20, 고품질 10편 통합; Gonzale
 2. **OLP (Oral Lichen Planus) 악성전환율 2.28% (95% CI 1.49–3.20, 고품질 10편 통합)** — Gonzalez-Moles 2021 SR. [확인] (2026-12-27 정정: 기존 0.5–1.4%는 원문에 없음)
 3. **OPMD 명칭·분류는 WHO 2020 consensus 표준화** — Warnakulasuriya 2021 WHO consensus. [확인]
 4. **BMS 1차 치료 — clonazepam 국소(RCT 근거), CBT는 보완, TCA는 신중히. 치료 간 우열 근거는 부족. ICD-11에서 BMD로 재명명 합의** — Canfora 2026 review, Chmieliauskaite 2020 Delphi. [확인]
-5. **단측 상악동 혼탁의 30-72%가 치성 원인 (OMS). 치과+ENT 다학제 + ESS 병행 표준** — Lin 2024 expert consensus, Psillas 2020 review. [확인]
+5. **단측 상악동 혼탁의 30-72%가 치성 원인 (OMS). 치과+ENT 다학제로 치료** — Lin 2024 expert consensus. Psillas 2020 review는 ESS의 시기·순서에 합의가 없다고 적음. [확인]
 6. **(2026-12) BMS의 어떤 치료도 확실성이 매우 낮다** — Cochrane 23 RCT 전부 ⊕⊝⊝⊝ (McMillan 2016). 치료 사다리는 유지하되 환자에게 "완치 보장 없음"을 설명하고, 비약물 관리부터 시작한다 (Lee 2024 코호트). [확인]
 7. **(2026-12) 이 페이지는 허브다** — 구강점막염·미각/타액·신경병성 통증·정상 변이·면역매개 질환·OMS·BMS 기전은 각자 전용 overview가 있으며, 여기서는 분기와 핵심 수치만 둔다. [확인]
 

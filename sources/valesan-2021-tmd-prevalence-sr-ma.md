@@ -7,57 +7,52 @@ category: [tmj]
 pdf_path: /Users/oracleneo/llm-wiki/papers/valesan-2021-tmd-prevalence-sr-ma.pdf
 pdf_filename: valesan-2021-tmd-prevalence-sr-ma.pdf
 source_collection: external
+full_text: false
 ---
+
+
+abstract-only — publisher landing/abstract page, full text not retrieved
 
 ## Three-line Summary
 
-SR+MA on TMD prevalence
+SR+MA (Clin Oral Investig 2021), held as abstract only, of 21 observational studies on the prevalence of temporomandibular joint disorders (TMJD) in the general population, diagnosed with RDC/TMD or DC/TMD.
 
-pooled global prevalence approximately 31% for any TMD sign/symptom, with higher rates in women and younger adults
+In adults and the elderly, TMJD was 31.1%, disc displacement 19.1% and degenerative joint disease 9.8%. In children and adolescents the figures were 11.3%, 8.3% and 0.4%. The most prevalent disorder was disc displacement with reduction (25.9% and 7.4%).
 
-provides epidemiological foundation for TMD research and resource planning.
+Risk of bias was low in 10 studies, moderate in 7 and high in 4. The abstract reports no sex difference, peak age, painful TMD estimate or heterogeneity.
 
 ## 세줄요약
 
-체계적 고찰 및 메타분석 (SR+MA) on TMD prevalence
+일반 인구의 턱관절장애(TMJD) 유병률을 RDC/TMD 또는 DC/TMD로 진단한 관찰연구 21편의 SR+MA(Clin Oral Investig 2021). 초록만 보유.
 
-pooled global prevalence approximately 31% for any TMD sign/symptom, with higher rates in women and younger adults
+성인·노인은 TMJD 31.1%, 관절원판 변위 19.1%, 퇴행성 관절질환 9.8%. 소아·청소년은 각각 11.3%, 8.3%, 0.4%. 가장 흔한 것은 정복성 관절원판 변위(25.9%와 7.4%).
 
-provides epidemiological foundation for TMD research and resource planning.
+비뚤림 위험은 낮음 10편, 중간 7편, 높음 4편. 초록에는 성별 차이, 호발 연령, 통증성 TMD 추정치, 이질성이 없다.
 
 ## 1. Document Information
 - **Journal**: Clinical Oral Investigations 2021;25:441–453
 - **DOI**: 10.1007/s00784-020-03710-w
 - **Study type**: Systematic review and meta-analysis
 
-## 2. Key Contributions
-- Largest SR+MA on global TMD (악관절증) prevalence at time of publication
-- Pools data from population-based studies using standardized diagnostic criteria
-- Stratifies prevalence by TMD subtype (myofascial, disc displacement, arthralgia)
-- Examines sex and age distribution of TMD prevalence
-- Provides evidence base for understanding TMD burden
-
 ## 3. Methodology and Architecture
-- Comprehensive database search (PubMed, Embase, Cochrane, Lilacs)
-- Inclusion: cross-sectional and cohort studies with population-based sampling; standardized TMD diagnosis
-- Primary outcome: prevalence of any TMD sign or symptom
-- Secondary: subtype-specific prevalence (pain vs. disc displacement vs. arthralgia)
-- Random-effects meta-analysis with inverse-variance weighting
-- Meta-regression for age, sex, diagnostic criteria
+
+- Five main electronic databases and three grey literature sources; 21 of 2,741 articles included.
+- Observational studies using RDC/TMD or DC/TMD; two blinded reviewers; Joanna Briggs Institute checklist for risk of bias; meta-analysis in R.
 
 ## 4. Key Results and Benchmarks
-- **Any TMD sign/symptom**: pooled prevalence ~31% (95% CI varies by subtype)
-- **Painful TMD** (myofascial pain + arthralgia): ~11–13% in general population
-- **Disc displacement**: ~30% (includes asymptomatic disc displacement)
-- **Female predominance**: women 1.5–2× more likely to have painful TMD than men
-- **Peak age**: 20–45 years
-- Heterogeneity was high (I² >80%) reflecting variability in diagnostic criteria and populations
+
+| | Adults/elderly | Children/adolescents |
+|---|---|---|
+| TMJD | 31.1% | 11.3% |
+| Disc displacement | 19.1% | 8.3% |
+| Degenerative joint disease | 9.8% | 0.4% |
+| Disc displacement with reduction | 25.9% | 7.4% |
+
+- Risk of bias: low 10, moderate 7, high 4.
 
 ## 5. Limitations and Future Work
-- High heterogeneity due to mixed diagnostic systems (RDC/TMD, DC/TMD, clinical criteria)
-- Many older studies use non-validated criteria
-- Publication bias toward clinical/specialty populations (overestimation risk)
-- Population-based studies underrepresent elderly and children
+
+Abstract only: the abstract states no limitations and no heterogeneity values.
 
 ## 6. Related Work
 - BMJ 2023 guideline references epidemiology for burden estimation

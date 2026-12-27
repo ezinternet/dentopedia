@@ -51,7 +51,7 @@ ISQ increased from initial to 67.4 at 3 mo and 71.0 at 6 mo, with stable bone he
 - **ISQ**: 67.4 at 3 mo; 71.0 at 6 mo.
 - **Healing**: uneventful; CBCT at 2 mo showed good osseointegration trajectory.
 - **Restoration**: zirconia-ceramic crown delivered at 3 mo.
-- **6-mo follow-up**: bone height stable, no peri-implant pathology.
+- **6-mo follow-up**: bone height stable, ISQ 71.0.
 
 ## 5. Limitations and Future Work
 - Single case — no statistical inference.
@@ -61,7 +61,7 @@ ISQ increased from initial to 67.4 at 3 mo and 71.0 at 6 mo, with stable bone he
 
 ## 6. Related Work
 - Summers 1994 — osteotome transcrestal technique.
-- Tatum 1986; Boyne & James 1980 — lateral window foundations.
+- Tatum (procedure first developed in 1977); Boyne & James 1980 — lateral window foundations.
 - Choukroun — PRF protocol.
 - Ayubian Markazi 2018 — retrospective series of combined immediate + transcrestal lift.
 - Liu 2019 — RCT comparing immediate vs delayed with transcrestal lift.

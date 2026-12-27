@@ -57,6 +57,6 @@ In vitro comparative study. Maxillary complete-arch model with central incisor i
 
 ## Related Papers
 - [[digital-workflow/ender-2026-complete-arch-accuracy-six-ios]] — refines (Primescan best in dentate; this study shows the ranking reverses when edentulous spans are introduced)
-- [[digital-workflow/vitai-2023-intraoral-scanner-complete-arch-sr-network-ma]] — refines (TRIOS 3 superiority emerges specifically in edentulous-span conditions not captured by SR+NMA of dentate studies)
+- [[digital-workflow/vitai-2023-intraoral-scanner-complete-arch-sr-network-ma]] — refines (TRIOS 3 superiority emerges specifically in edentulous-span conditions a scenario the SR+NMA did not analyse by span length)
 - [[digital-workflow/borbola-2024-virtual-fit-complete-arch-ios-accuracy]] — reinforces (both confirm Primescan's acceptable dentate performance; together highlight the edentulous-span as the boundary condition)
 - [[overviews/primescan-clinical-performance-overview]] — refines (new Clinical Decision Point: edentulous span → prefer TRIOS 3)

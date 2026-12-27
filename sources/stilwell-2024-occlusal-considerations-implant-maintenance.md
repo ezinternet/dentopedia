@@ -11,24 +11,34 @@ source_collection: external
 
 ## Three-line Summary
 
-BDJ 2024;236(10):773: narrative overview of occlusal checks for
+British Dental Journal narrative review (2024) of occlusal considerations when maintaining implants and their restorations.
 
-implant maintenance — hardware complications (fracture 0.5%), biological
+The author locates occlusal risk mainly in the restoration. Reported ten-year complications are ceramic chipping (20.31%), abutment and screw loosening (5.3%), occlusal screw loosening (2.57%) and loss of cement retention (2.06%); implant fracture is rare (about 0.5%). For biological complications, the review finds little unbiased evidence that occlusal overload or bruxism is a cause.
 
-complications (MBL, peri-implantitis), 4-step annual occlusal assessment protocol.
+It proposes a four-step annual check (patient input, restoration integrity, occlusal scheme and additional protection, spatial changes). In bruxism it considers a hard occlusal splint prudent, and indicates one when active bruxism occurs with force-related complications.
 
 ## 세줄요약
 
-BDJ 2024;236(10):773: narrative overview of occlusal checks for
+임플란트와 보철물 유지관리에서 교합을 어떻게 볼지 정리한 British Dental Journal 서술적 종설(2024).
 
-implant maintenance — hardware complications (fracture 0.5%), biological
+교합력의 위험은 주로 보철물 쪽에 있다고 본다. 10년 합병증은 도재 파절(chipping) 20.31%, 지대주·나사 풀림 5.3%, 교합면 나사 풀림 2.57%, 시멘트 유지 상실 2.06%이고 임플란트 파절은 약 0.5%로 드물다. 교합 과부하나 이갈이가 생물학적 합병증의 원인이라는 편향 없는 근거는 거의 없다고 적었다.
 
-complications (MBL, peri-implantitis), 4-step annual occlusal assessment protocol.
+매년 4단계 점검(환자 의견, 보철물 상태, 교합 양식과 추가 보호, 공간 변화)을 제안한다. 이갈이가 있으면 단단한 스플린트를 고려하는 것이 신중하다고 하며, 활동성 이갈이와 교합력에 의한 합병증이 함께 있을 때 적응증으로 본다.
 
 ## 1. Key Results
-- Implant fracture rate: ~0.5% (rare); occlusal overload risk is real but uncommon
-- Osseointegration biophysics differ from PDL: no shock absorption, reduced proprioception
-- Hardware complication risks: screw loosening, component fracture, restoration fracture
-- Biological risks: bone loss, peri-implantitis from occlusal overload
-- 4-step occlusal check: patient input + restoration integrity + occlusal scheme + protection + spatial changes
-- Parafunction: major risk factor — requires additional protection (e.g., splint)
+
+| Complication over ten years (cited) | Rate |
+|---|---|
+| Ceramic chipping | 20.31% |
+| Abutment and screw loosening | 5.3% |
+| Occlusal screw loosening | 2.57% |
+| Loss of cement retention | 2.06% |
+| Implant fracture | about 0.5% (no period stated) |
+
+- Biological complications: "there is little unbiased evidence to support a cause-and-effect relationship" with occlusal overload, or that bruxism is a risk factor.
+- Four-step annual check: patient input, restoration integrity, occlusal scheme and additional protection, spatial changes.
+- Splint: considered prudent in bruxism; indicated with active bruxism and force-induced complications. An existing hard appliance or Essix-type guard may suffice.
+
+## Limitations
+
+- Narrative review; no systematic search or quantitative synthesis.

@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Systematic review without meta-analysis (Medicina 2023; PubMed/EMBASE/Google Scholar, January 2006–August 2022) evaluating survival and complication rates of complete-coverage lithium disilicate fixed prostheses on natural tooth abutments versus non-LDS alternatives.
+Systematic review (Medicina 2023) of 25 prospective studies (6 RCTs) on survival of tooth-supported complete-coverage lithium disilicate (LDS) crowns and bridges, without meta-analysis.
 
-LDS single crowns show 5-year survival rates comparable to or exceeding PFM (>90%); LDS FPDs have higher fracture risk for longer spans than metal-ceramic FPDs; main complications are chipping/fracture and secondary caries.
+Survival was 95–100% at 5 years and 71.4–100% at 10 years. Three-unit bridges survived significantly less than single crowns; one study had 48.6% at 15 years. Only two studies compared LDS with PFM; in one, three-unit LDS bridges had 62.7% survival against 94.7% for PFM at 6 years.
 
-No meta-analysis was possible due to study heterogeneity; cementation protocols and tooth preparation designs were not standardized across included studies, limiting direct comparisons.
+The authors consider LDS more suited to single crowns than to longer spans, and call long-term survival compared with PFM and zirconia debatable. The evidence level is low.
 
 ## 세줄요약
 
-체계적 문헌고찰 (메타분석 없음; 2006–2022 문헌; 자연치 지대치 위 LDS 완전 피개 고정성 보철물의 생존율·합병증 평가).
+자연치 지지 전부피개 리튬 디실리케이트(LDS) 관·교의치의 생존을 다룬 전향 연구 25편(RCT 6)의 체계적 문헌고찰(Medicina 2023). 메타분석은 하지 않았다.
 
-LDS 단관은 5년 생존율 PFM과 동등 이상(>90%); 다단 가교 LDS FPD는 금속도재 FPD보다 파절 위험 높음; 주요 합병증은 칩핑/파절·이차 우식.
+생존율은 5년 95–100%, 10년 71.4–100%. 3본 브리지는 단일관보다 생존율이 유의하게 낮았고 한 연구에서는 15년 48.6%였다. PFM과 비교한 연구는 2편뿐이며, 그중 하나에서 3본 LDS 브리지의 6년 생존율은 62.7%, PFM은 94.7%였다.
 
-연구 이질성으로 메타분석 불가; 접착 프로토콜·치아 삭제 디자인 비표준화로 직접 비교 제한.
+저자는 LDS가 긴 보철보다 단일관에 더 맞는다고 보고, PFM·지르코니아와 비교한 장기 생존은 논란의 여지가 있다고 한다. 근거 수준은 낮다.
 
 ## 1. Document Information
 - **Journal**: Medicina 2023, 59, 95
@@ -32,27 +32,30 @@ LDS 단관은 5년 생존율 PFM과 동등 이상(>90%); 다단 가교 LDS FPD�
 - **Study type**: Systematic review (no meta-analysis)
 
 ## 2. Key Contributions
-- Focused question: survival and complication rates of LDS complete-coverage fixed prostheses vs non-LDS (primarily PFM)
-- Literature search: PubMed/MEDLINE, EMBASE, Google Scholar, ClinicalTrials.gov; January 2006–August 2022
-- LDS single crowns: survival rates generally favorable; comparable to or exceeding PFM for single-unit restorations
-- LDS bridges (FPDs): higher fracture risk for longer spans vs single crowns; limited evidence
-- PFM remains reference standard; LDS advantageous in esthetics and avoidance of metal framework
+
+- Collects prospective survival data for LDS crowns and bridges on natural teeth.
+- Shows how little direct comparison exists: two studies against PFM and three against zirconia.
 
 ## 3. Methodology
 - **Inclusion**: Prospective clinical studies; LDS fixed bridges and crowns; natural teeth as abutments; English language
-- **Exclusion**: In vitro studies; case reports; single-tooth restorations without comparison group
 - **Outcomes**: Survival rate, complications (fracture, debonding, endodontic complications)
 
 ## 4. Key Results
-- LDS single crowns: 5-year survival rates comparable to PFM (>90%)
-- LDS FPDs: greater fracture risk than metal-ceramic FPDs for multi-unit spans
-- Main complications: chipping/fracture of LDS material; secondary caries at margins
-- No meta-analysis performed due to study heterogeneity
+
+| Outcome | Value |
+|---|---|
+| Survival 5 years | 95–100% |
+| Survival 10 years | 71.4–100% |
+| Three-unit LDS, 15 years (one study) | 48.6% |
+| Three-unit LDS vs PFM, 6 years (one study) | Survival 62.7% vs 94.7%; complications 46% vs 11% |
+
+- Three-unit bridges had significantly lower survival than single crowns over 5 and 10 years.
+- No clear trend in complication type; biological and mechanical complications were equally likely.
 
 ## 5. Limitations
-- No meta-analysis; qualitative synthesis only
-- Heterogeneous follow-up periods (range not specified)
-- Variations in cementation protocols and tooth preparation designs not standardized
+
+- 6 RCTs and 19 non-randomized studies; eight had no comparison group. Overall risk of bias moderate (ROBINS-I).
+- Most studies did not go beyond 5 years. No meta-analysis; low level of evidence.
 
 ## 6. Related Work
 - Aswal et al. 2023 (CAD/CAM zirconia and LDS crowns/FPDs SR+MA, Cureus)

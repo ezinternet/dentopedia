@@ -15,30 +15,28 @@ tags: [lithium-disilicate, lds, emax, survival-rate, fixed-prosthesis, crown, fp
 
 ## Three-line Summary
 
-Systematic review (Medicina 2023; PubMed/MEDLINE, EMBASE, Google Scholar, ClinicalTrials.gov; January 2006–August 2022; prospective clinical studies; natural-tooth abutments) of survival and complication rates for complete-coverage fixed lithium disilicate (LDS) prostheses versus non-LDS (predominantly PFM).
+Systematic review (Medicina 2023) of 25 prospective studies (6 RCTs) on survival of tooth-supported complete-coverage lithium disilicate (LDS) crowns and bridges, without meta-analysis.
 
-LDS single crowns demonstrated ≥90% 5-year survival rates generally comparable to or exceeding PFM; long-span LDS FDPs (>3 units) showed significantly higher fracture risk than metal-ceramic alternatives.
+Survival was 95–100% at 5 years and 71.4–100% at 10 years. Three-unit bridges survived significantly less than single crowns; one study had 48.6% at 15 years. Only two studies compared LDS with PFM; in one, three-unit LDS bridges had 62.7% survival against 94.7% for PFM at 6 years.
 
-LDS is preferred for esthetic single-unit restorations; PFM remains the reference standard for multi-unit bridges; main complications were chipping/fracture and marginal secondary caries.
+The authors consider LDS more suited to single crowns than to longer spans, and call long-term survival compared with PFM and zirconia debatable. The evidence level is low.
 
 ## 세줄요약
 
-체계적 문헌고찰(Medicina 2023; PubMed/EMBASE/Google Scholar/ClinicalTrials.gov; 2006–2022년; 전향적 임상연구; 자연치 지대치): 전부피개 고정성 리튬 디실리케이트(Lithium Disilicate, LDS) 보철물의 생존율·합병증을 PFM 등 비-LDS와 비교.
+자연치 지지 전부피개 리튬 디실리케이트(LDS) 관·교의치의 생존을 다룬 전향 연구 25편(RCT 6)의 체계적 문헌고찰(Medicina 2023). 메타분석은 하지 않았다.
 
-LDS 단관(Single Crown): 5년 생존율 ≥90%로 PFM과 동등 또는 우수; 장경간 LDS 고정성 치아보철물(Fixed Dental Prosthesis, FDP, >3단위): PFM 대비 파절 위험 유의하게 높음.
+생존율은 5년 95–100%, 10년 71.4–100%. 3본 브리지는 단일관보다 생존율이 유의하게 낮았고 한 연구에서는 15년 48.6%였다. PFM과 비교한 연구는 2편뿐이며, 그중 하나에서 3본 LDS 브리지의 6년 생존율은 62.7%, PFM은 94.7%였다.
 
-LDS는 심미성 필요한 단관 수복에 적합; 다단위 브릿지에서는 PFM이 여전히 기준; 주요 합병증: 파절·칩핑 및 변연 이차우식.
+저자는 LDS가 긴 보철보다 단일관에 더 맞는다고 보고, PFM·지르코니아와 비교한 장기 생존은 논란의 여지가 있다고 한다. 근거 수준은 낮다.
 
 ## Summary
-Systematic review addressing survival and complication rates of complete-coverage fixed lithium disilicate (LDS) prostheses compared to non-LDS (predominantly PFM). Search: PubMed/MEDLINE, EMBASE, Google Scholar, ClinicalTrials.gov; January 2006–August 2022. Inclusion: prospective clinical studies; LDS fixed crowns and bridges; natural teeth as abutments.
 
-LDS single crowns demonstrate favorable survival rates generally comparable to or exceeding PFM at 5-year follow-up. Long-span LDS FPDs show significantly higher fracture risk than metal-ceramic FPDs. PFM remains the reference standard for multi-unit prostheses; LDS preferred for esthetic single-unit restorations. No meta-analysis performed due to study heterogeneity.
+Systematic review (Medicina 2023) of 25 prospective studies (6 RCTs) on survival of tooth-supported complete-coverage lithium disilicate (LDS) crowns and bridges, without meta-analysis. Survival was 95–100% at 5 years and 71.4–100% at 10 years. Three-unit bridges survived significantly less than single crowns; one study had 48.6% at 15 years. Only two studies compared LDS with PFM; in one, three-unit LDS bridges had 62.7% survival against 94.7% for PFM at 6 years.
 
 ## Key Contributions
-- LDS single crowns: 5-year survival comparable to PFM (generally >90%)
-- LDS FPDs >3 units: fracture risk significantly higher than metal-ceramic alternatives — not recommended for long-span
-- LDS primary advantages: superior esthetics, metal-free; no galvanic sensitivity
-- Main complications: chipping/fracture of LDS material; marginal secondary caries
+
+- Collects prospective survival data for LDS crowns and bridges on natural teeth.
+- Shows how little direct comparison exists: two studies against PFM and three against zirconia.
 
 ## Methodology
 - **Databases**: PubMed/MEDLINE, EMBASE, Google Scholar, ClinicalTrials.gov
@@ -47,10 +45,21 @@ LDS single crowns demonstrate favorable survival rates generally comparable to o
 - **Outcomes**: Survival rate, fracture/chipping, secondary caries, debonding
 
 ## Results
-- LDS single crowns: ≥90% 5-year survival (qualitative synthesis)
-- LDS FPDs: higher fracture risk for >3-unit spans
-- Debonding and secondary caries: comparable to PFM
-- No meta-analysis; 14–16 studies included (qualitative)
+
+| Outcome | Value |
+|---|---|
+| Survival 5 years | 95–100% |
+| Survival 10 years | 71.4–100% |
+| Three-unit LDS, 15 years (one study) | 48.6% |
+| Three-unit LDS vs PFM, 6 years (one study) | Survival 62.7% vs 94.7%; complications 46% vs 11% |
+
+- Three-unit bridges had significantly lower survival than single crowns over 5 and 10 years.
+- No clear trend in complication type; biological and mechanical complications were equally likely.
+
+## Limitations
+
+- 6 RCTs and 19 non-randomized studies; eight had no comparison group. Overall risk of bias moderate (ROBINS-I).
+- Most studies did not go beyond 5 years. No meta-analysis; low level of evidence.
 
 ## Related Papers
 - [[dental-materials/zirconia/aswal-2023-cadcam-zirconia-lithium-disilicate-crowns-sr-ma]] — esthetic OR 16.88 in CAD/CAM SR+MA

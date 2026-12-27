@@ -7,7 +7,11 @@ category: [implants]
 pdf_path: /Users/oracleneo/llm-wiki/papers/neiva-2018-effects-osseodensification-astra-tx-ev.pdf
 pdf_filename: neiva-2018-effects-osseodensification-astra-tx-ev.pdf
 source_collection: external
+full_text: false
 ---
+
+
+abstract-only — publisher landing/abstract page, full text not retrieved
 
 ## Why Ingested
 
@@ -17,19 +21,19 @@ Astra TX/EV 임플란트 시스템에 OD를 적용했을 때의 ISQ·토크 결�
 
 ## Three-line Summary
 
-Conference e-poster abstract (Clinical Oral Implants Research Vol 29 Suppl
+Conference abstract (6 sheep, iliac bone, 36 implants per system, 6 weeks) comparing regular drilling with Densah burs run clockwise and counterclockwise (osseodensification) for Astra TX and EV implants.
 
-S17) reporting sheep iliac-bone study comparing osseodensification (Densah CCW), Densah
+Densah drills gave substantially higher insertion torque and RFA than regular drilling in both systems. BIC and BAFO differed little between protocols for TX but showed a large difference in favour of Densah for EV, and EV exceeded TX in all protocols.
 
-clockwise, and standard subtractive drilling on Astra TX and EV implant systems.
+No numerical values are given and results for clockwise and counterclockwise use are not separated. The authors conclude that osseodensification raises torque and RFA.
 
 ## 세줄요약
 
-Conference e-poster abstract (Clinical Oral Implants Research Vol 29 Suppl
+양 6마리 장골에서 일반 드릴링과 Densah 버의 시계·반시계(골밀도화, Osseodensification) 사용을 Astra TX·EV 임플란트(시스템당 36개, 6주)로 비교한 학회 초록.
 
-S17) reporting sheep iliac-bone study comparing osseodensification (Densah CCW), Densah
+두 시스템 모두 Densah 드릴이 일반 드릴링보다 삽입토크와 RFA가 상당히 높았다. BIC·BAFO는 TX에서 프로토콜 간 차이가 작았고 EV에서는 Densah 쪽이 크게 높았으며, 모든 프로토콜에서 EV가 TX보다 높았다.
 
-clockwise, and standard subtractive drilling on Astra TX and EV implant systems.
+수치는 제시되지 않았고 시계·반시계 방향 결과도 나뉘어 있지 않다. 저자 결론은 골밀도화가 토크와 RFA를 높인다는 것.
 
 ## 1. Document Information
 - **Title:** Effects of osseodensification on Astra TX and EV implant systems
@@ -38,17 +42,21 @@ clockwise, and standard subtractive drilling on Astra TX and EV implant systems.
 - **DOI:** 10.1111/clr.329_13358
 - **Study type:** animal
 
-## 2. Key Contributions
-Macrogeometry × osteotomy-protocol interaction effect: Astra EV (newer, more aggressive thread) benefits substantially from OD on BIC/BAFO; the older TX system does not. Suggests OD efficacy is implant-design dependent, not universal.
-
 ## 3. Methodology and Architecture
 6 male sheep, 3 implants of each type (TX, EV) bilaterally in iliac bone, n=36/system. Three osteotomy protocols per implant: regular drilling (R) with 2.0/3.2/3.8 mm twist drills; Densah CW (2.0/2.8/3.8 mm multifluted, clockwise); Densah CCW (osseodensification). IT and RFA at placement, 6-week healing, histology.
 
 ## 4. Key Results and Benchmarks
-Densah protocols showed substantially higher IT and RFA than R, independent of implant system. TX: minimal difference between R and Densah on BIC/BAFO. EV: large advantage for Densah over R on BIC/BAFO. EV > TX across all protocols on BIC/BAFO. Histology: autogenous bone chip debris in trabecular spaces and in contact with implant in OD groups, rarely with R.
+
+- Insertion torque and RFA: substantially higher with Densah drills than regular drilling, both systems.
+- BIC and BAFO, TX: minimal difference between protocols. EV: large difference in favour of Densah.
+- EV exceeded TX in all protocols.
+- Autogenous bone chips were seen in trabecular spaces and in contact with implants in the Densah groups, rarely with regular drilling.
 
 ## 5. Limitations and Future Work
-Conference abstract — no peer-reviewed full paper. Small n (6 animals). Sheep ilium model, not jaw bone. No quantitative values (IT, RFA, BIC%) reported in abstract — qualitative only. 6-week timepoint only; no long-term outcome. No statistical detail beyond "substantially higher".
+
+- Conference abstract with no numerical values.
+- Clockwise and counterclockwise Densah results are not reported separately.
+- 6 animals, iliac bone, 6 weeks.
 
 ## 6. Related Work
 - [[implants/huwais-2017-novel-osseous-densification-osteotomy-primary-stability]]

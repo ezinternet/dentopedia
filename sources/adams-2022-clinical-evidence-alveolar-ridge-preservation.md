@@ -12,54 +12,53 @@ source_collection: external
 
 ## Why Ingested
 
-Provides the skeptical counterweight that [[overviews/bone-regeneration-socket-biology-and-arp-critique]] needs — documents late xenograft failure (5–13 yr) and argues statistical dimensional preservation does not equal patient-centred benefit, contradicting the ARP-positive SR/MA pool in [[overviews/socket-preservation-arp-overview]]. Re-frames Carmagnola histology and the commercial drivers behind routine ARP.
+Provides the skeptical counterweight that [[overviews/bone-regeneration-socket-biology-and-arp-critique]] needs — reports two late graft failures (12 months after restoration, and at least ten years after ARP) and argues that dimensional preservation has not been shown to give clinical benefit, against the ARP-positive SR/MA pool in [[overviews/socket-preservation-arp-overview]].
 
 ## Three-line Summary
 
-Narrative review + 2 case reports (BDJ 2022): skeptical critique of routine ARP by a UK restorative dentist, documenting late xenograft failure (5–13 years) with fibrous encapsulation and peri-implantitis-like presentation.
+BDJ narrative review by a single author (Cardiff University) with two case reports of late graft failure, asking whether alveolar ridge preservation (ARP) has clinical benefit over extraction alone.
 
-Statistical dimensional preservation in existing SR/MA pools does not consistently translate to patient-centred benefit (implant survival, esthetics at 5+ years), and the $663M BSM market creates commercial pressure for universal ARP.
+Cited reviews show less dimensional loss with ARP (1.18 mm horizontal, 1.35 mm vertical) but no significant reduction in the need for further augmentation (RR 0.68, p = 0.39), and no graft material gave significantly more new bone than extraction alone. The author found no RCT comparing aesthetics, implant failure or peri-implant bone change. Case 1 developed a sinus tract 12 months after restoration; Case 2 had peri-implantitis at least ten years after ARP.
 
-Limit ARP to specific indications (Type 2/3 socket, >50% buccal plate loss) rather than routine use; two illustrated cases demonstrate that non-integrated xenograft can present as chronic peri-implantitis years after initial integration.
+The author concludes there does not appear to be a clear clinical benefit of ARP and calls for large, clinically relevant RCTs.
 
 ## 세줄요약
 
-서술적 리뷰 + 사례보고 2편(BDJ 2022): 영국 개원의의 이종골 ARP 장기 실패(5–13년, 섬유성 피막·만성 감염) 사례를 중심으로 일상적 ARP 사용에 회의적 관점을 제시.
+발치만 한 경우보다 치조제 보존술(ARP)이 임상적으로 이로운지 따진 단독 저자(Cardiff 대학)의 BDJ 서술적 종설. 후기 이식 실패 증례 2건 포함.
 
-기존 SR/MA에서 통계적으로 유의한 치조제 보존이 임플란트 생존율·심미 결과(5년 이상)로 이어진다는 근거는 불충분하며, 663백만 달러 BSM 시장의 상업적 압력이 근거 없는 일상적 사용을 부추길 수 있음.
+인용한 리뷰에서 ARP는 치수 감소를 줄였지만(수평 1.18 mm, 수직 1.35 mm) 추가 골증대 필요는 유의하게 줄지 않았고(RR 0.68, p = 0.39), 발치만 한 경우보다 신생골이 유의하게 많은 이식재도 없었다. 심미, 임플란트 실패, 주위골 변화를 비교한 RCT는 찾지 못했다. 증례 1은 보철 12개월 뒤 누공이 생겼고, 증례 2는 ARP 후 10년 이상 지나 임플란트 주위염을 보였다.
 
-Type 2·3 소켓, 협측골판 >50% 소실 등 특정 적응증에 한정해 사용을 권고 — 이종골이 초기 통합 후에도 만성 주위염 유사 병변으로 재발할 수 있음을 인지해야 함.
+저자는 ARP의 뚜렷한 임상적 이득은 없어 보인다며 임상적으로 의미 있는 대규모 RCT가 필요하다고 결론짓는다.
 
 ## 1. Document Information
 - **Journal**: British Dental Journal 2022;233(6):471–476 (Sept 23 2022)
-- **Author**: Single-author UK restorative dentist (private practice)
+- **Author**: Single author, Senior Clinical Lecturer in Dental Implantology, Cardiff University
 - **Type**: Narrative review with embedded case reports
-- **Audience**: General/restorative dentists in NHS/private UK context
 
 ## 2. Key Contributions
-- Skeptical counterweight to ARP-positive SR/MA literature — surfaces clinical experience that **xenograft can fail late (5–13 years) with fibrous encapsulation, chronic inflammation, and peri-implantitis-like presentation**.
-- Documents 2 illustrated cases:
-  - Case 1: Xenograft ARP → implant at 11 → 12 mo draining sinus, non-integrated graft debrided.
-  - Case 2: ARP ≥10 yrs prior → 21 peri-implantitis presentation → non-integrated graft discovered, debrided.
-- Highlights global BSM market ($663M in 2020, projected 11.4% CAGR 2021–2028) and notes that 29% of all bone-graft use is now ARP — commercial pressure context.
-- Re-frames Carmagnola 2003 histology (7-mo Bio-Oss core biopsies: lamellar bone 26±23.7%, residual graft 21±20%, contact 40±37%) as evidence of variable integration.
+
+- Separates dimensional outcomes from clinical outcomes, which RCTs have not compared.
+- Describes two late failures with non-integrated graft found at surgery.
+- Cites a bone substitute market of $663M, of which ARP is 29%.
 
 ## 3. Methodology
 - Narrative literature review (not systematic) of recent SRs and case series.
-- Two case reports from author's private practice with serial radiographs and intraoperative photos.
+- Two case reports (Case 2 was referred to the author) with serial radiographs and intraoperative photos.
 - Histology of debrided material in one case: "inflamed mucosa and granulation tissue; calcified material of unclear nature."
 
 ## 4. Key Results and Benchmarks
-- Notes that despite statistically significant dimensional preservation, systematic reviews fail to demonstrate clear patient-centred clinical benefit (e.g., implant survival, aesthetic outcome at 5+ years).
-- Late xenograft failure presents as: peri-implantitis with non-integrated graft, fibrous encapsulation, chronic infection.
-- Rodriguez & Nowzari 2019 case series cited: long-term xenograft complications up to 13 years.
-- Recommends: limit ARP to specific indications (Type 2/3 socket per Elian, >50% buccal plate loss per Jung), do not use ARP universally.
+
+- Dimensional benefit in cited reviews: 1.18 mm horizontal and 1.35 mm vertical.
+- Further augmentation: RR 0.68, p = 0.39.
+- New bone: no material significantly exceeded extraction alone; eight RCTs had significantly less (Bio-Oss 22.5% less, FDBA 22.0% less).
+- Case 1: ARP in 2012, sinus tract 12 months after restoration, non-integrated graft debrided.
+- Case 2: referred to the author, ARP at least ten years earlier, peri-implantitis. Histology showed inflamed mucosa and granulation tissue with calcified material of unclear nature.
+- Cited background, not the author's recommendation: Elian et al. (ARP for Type 2 sockets), Jung et al. (>50% buccal bone loss when early placement is contraindicated), and a xenograft series with complications up to 13 years.
 
 ## 5. Limitations and Future Work
-- Single-author narrative review — selection bias toward skeptical conclusions.
-- 2 case reports cannot estimate failure rates.
-- Histology of Case 2 inconclusive ("calcified material of unclear nature").
-- No prospective cohort data on long-term graft fate after ARP.
+
+- Single-author narrative review with two cases; failure rates cannot be estimated.
+- Histology in one case only, and it did not identify the calcified material.
 
 ## 6. Related Work
 - [[bone-regeneration/ridge-preservation/atieh-2021-interventions-replacing-missing-teeth]] — Cochrane with "very low" certainty, similar skepticism formalized.

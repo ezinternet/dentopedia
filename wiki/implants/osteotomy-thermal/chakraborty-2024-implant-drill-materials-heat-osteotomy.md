@@ -54,8 +54,8 @@ Frames the drill-material-versus-heat question as currently unanswerable from ex
 
 ## Related Papers
 - [[implants/osteotomy-thermal/bernabeu-mira-2020-bone-heating-drilling-implant]] — material (SS vs DLC) and design (straight vs twisted) compared head-to-head
-- [[implants/osteotomy-thermal/marenzi-2018-micromorphological-structure-implant-drills]] — surface microstructure of implant drills predicts heat/wear
-- [[implants/osteotomy-thermal/sorgato-2025-drill-bit-wear-temperature]] — direct wear–temperature correlation across 150 holes
+- [[implants/osteotomy-thermal/marenzi-2018-micromorphological-structure-implant-drills]] — surface roughness of new implant drills from several manufacturers (heat and wear not measured)
+- [[implants/osteotomy-thermal/sorgato-2025-drill-bit-wear-temperature]] — wear followed to 150 holes and temperature to 50, in synthetic bone without irrigation
 - [[implants/osteotomy-thermal/aquilanti-2023-heat-generation-initial-osteotomy]] — rotary vs piezo-insert temperature comparison
 - [[implants/osteotomy-thermal/heuzeroth-2021-thermal-exposure-osteotomy-osseointegration]] — in vivo link from drill thermal profile to BIC
 - [[implants/osteotomy-thermal/saxena-2024-guided-implant-drilling-bone-temperature]] — guided vs non-guided drilling heat SR
