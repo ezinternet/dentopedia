@@ -62,7 +62,7 @@ AAPD 2025가 비가역 치수염에도 VPT 고려를 허용하고, 유치는 MTA
 | Spine paper | Evidence | Key finding |
 |---|---|---|
 | [[endodontics/vpt/hatipoglu-2025-direct-pulp-capping-nmr-rct]] | sr+ma (NMR, 21 RCT n=1733) | DPC 6 재료 — Biodentine OR 4.41, MTA OR 3.02 vs Ca(OH)₂ |
-| [[endodontics/vpt/fasoulas-2023-pulpotomy-direct-pulp-capping-sr-ma]] | sr+ma | DPC/pulpotomy — Biodentine·MTA > Ca(OH)₂ |
+| [[endodontics/vpt/fasoulas-2023-pulpotomy-direct-pulp-capping-sr-ma]] | sr+ma | DPC/pulpotomy — MTA > Ca(OH)₂ (DPC OR 3.10, 성숙치 OR 3.34); NMA 불가로 Biodentine 순위 없음 |
 | [[endodontics/vpt/duncan-2019-ese-deep-caries-exposed-pulp-position]] | consensus (ESE) | 치수 보존 우선. Biodentine·MTA 1차 권고. Ca(OH)₂ 대체 |
 | [[endodontics/vpt/kundzina-2017-mta-vs-calcium-hydroxide-dpc-rct]] | rct (3y, 70명) | 성인 구치 우식 DPC — MTA 생존율 우위 |
 | [[endodontics/vpt/chailertvanitkul-2014-ch-mta-partial-pulpotomy-rct]] | rct (소아 84편) | Partial pulpotomy — MTA 방향성 우위 |

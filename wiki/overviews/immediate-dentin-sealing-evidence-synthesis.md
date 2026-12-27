@@ -112,7 +112,7 @@ IDS is defensible as routine practice for indirect restorations (inlay, onlay, v
 - [[resin-bonding/magne-2007-ids-supports-delayed-restoration-placement|Magne 2007]] (50 molars, 10 groups): **IDS는 provisional 12주까지 µTBS >45 MPa 유지**, 시점 간 차이 없음 → **lab 지연(임시 기간) 동안 bond 보존** = 임상적 안전 마진. DDS는 SE Bond에서 1.81 MPa로 매우 낮음.
 
 ### 3-2. SR+MA 정량화
-- [[resin-bonding/hardan-2022-immediate-dentin-sealing-sr-ma|Hardan 2022 SR+MA (21편, in-vitro)]] [확인, in-vitro]: IDS가 **즉시·노화 모두에서** DDS 대비 결합강도 우세. 효과 최대는 **3-step etch-and-rinse(E&R) 또는 (접착제 + flowable resin) 조합**.
+- [[resin-bonding/hardan-2022-immediate-dentin-sealing-sr-ma|Hardan 2022 SR+MA (21편, in-vitro)]] [확인, in-vitro]: IDS가 **즉시·노화 모두에서** DDS 대비 결합강도 우세. 단 노화 후 우세는 **3-step etch-and-rinse(E&R) 또는 (접착제 + flowable resin) 조합에서만** 유의했다(2-step SE·universal은 즉시 강도만).
 
 ### 3-3. Universal adhesive 시대로 확장
 - [[resin-bonding/abo-alazm-2022-ids-universal-adhesive-pulp-pressure|Abo-Alazm 2022]] (50 molars, 모의 치수압 1주 + 6개월 노화) [확인, in-vitro]:

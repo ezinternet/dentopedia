@@ -1,12 +1,12 @@
 ---
-title: "Malignant transformation of oral lichen planus"
-authors: Chiang, et al.
+title: "Oral Lichen Planus: risk factors of malignant transformation and follow up. Ten years retrospective study"
+authors: Zotti F, Nocini R, Capocasale G, Bertossi D, Fior A, Peretti M, Manfrin E, Albanese M
 year: 2021
 date: 2021-07-01
-doi: null
+doi: 10.4317/jced.57688
 source: chiang-2021-lichen-planus-malignant-transformation-review.md
 category: [oral-medicine/opmd]
-evidence_level: narrative-review
+evidence_level: retrospective
 pdf_path: /Users/oracleneo/llm-wiki/papers/chiang-2021-lichen-planus-malignant-transformation-review.pdf
 pdf_filename: chiang-2021-lichen-planus-malignant-transformation-review.pdf
 source_collection: external
@@ -15,33 +15,49 @@ tags: []
 
 ## Three-line Summary
 
-Narrative review of oral lichen planus (OLP) malignant transformation focusing on risk predictors and clinical surveillance protocols.
+Retrospective cohort of 100 patients with oral lichen planus (OLP) confirmed clinically and histologically by the modified WHO 2003 criteria (Verona, 2008–2018, mean follow-up 7 years 6 months); lichenoid lesions and lichenoid dysplasia were excluded.
 
-Erosive/atrophic OLP subtypes carry the highest transformation risk (~1% under strict criteria); tobacco and alcohol co-exposure amplifies malignant potential.
+Malignant transformation occurred in 8 of 100 (4 squamous cell carcinomas, 4 carcinomas in situ) after a mean of 31.62 ± 18.26 months, and 4 of the 8 appeared after 4 years.
 
-6-month surveillance combining clinical and histological evaluation is recommended for early detection and intervention.
+Only location on the tongue margin was significant (OR 3.55, 95% CI 1.03–12.25, P=0.04); erythematous lesions (OR 2.48) and smoking (OR 3.29) were not, alcohol could not be analyzed, and the authors advise lifelong follow-up.
 
 ## 세줄요약
 
-구강 편평태선(OLP) 악성전환 위험인자·감시 프로토콜에 초점을 맞춘 내러티브 리뷰.
+수정 WHO 2003 기준으로 임상·조직 모두 확진된 구강편평태선 (Oral Lichen Planus, OLP) 환자 100명의 후향적 코호트(베로나, 2008–2018, 평균 추적 7년 6개월)이며 태선양 병소와 태선양 이형성은 제외했다.
 
-미란형·위축형 OLP 아형이 악성전환 위험 가장 높음(엄격 기준 적용 시 ~1%); 흡연·음주 병용이 위험 증폭.
+악성전환은 100명 중 8명(편평세포암 4, 상피내암 4), 평균 31.62±18.26개월이었고 8건 중 4건은 4년 이후에 나타났다.
 
-조기 발견을 위해 임상 검사와 조직학적 평가를 병행한 6개월 주기 추적이 권고됨.
+유의한 위험인자는 혀 변연 위치뿐이었고(OR 3.55, 1.03–12.25, P=0.04) 홍반성 병소(OR 2.48)와 흡연(OR 3.29)은 비유의, 음주는 분석하지 못했으며 저자들은 평생 추적을 권한다.
 
 ## Summary
-Review of OLP malignant transformation focusing on risk predictors and clinical surveillance protocols.
+A single-center cohort that applied strict diagnostic criteria and still found 8% transformation, higher than the pooled estimates from systematic reviews. The count includes carcinoma in situ, and the sample is 100 patients with 8 events, so the rate and odds ratios are imprecise.
+
+> [!warning] 2026-12-27 correction
+> The file name says "Chiang ... review", but the held paper is Zotti et al., a retrospective study. Earlier versions of this page described a narrative review with "~1% under strict criteria", highest risk in erosive/atrophic types and tobacco–alcohol co-exposure. None of that is a finding of this paper.
 
 ## Key Contributions
-- Erosive/atrophic OLP subtype highest transformation risk
-- 6-month surveillance with clinical and histological evaluation recommended
-- Tobacco/alcohol co-exposure amplifies risk
+- Long observation (5–10 years) in patients diagnosed by both clinical and histological criteria.
+- Half of the transformations came after 4 years, which argues against stopping follow-up early.
+- Tongue margin location was the only significant risk factor.
 
 ## Methodology
-Narrative review.
+Retrospective review of 100 histologically confirmed OLP cases collected January 2008 to December 2018, with at least two follow-up visits a year. Toluidine blue was used on changed lesions to plan further biopsies. Odds ratios with chi-square tests.
 
 ## Results
-MTR approximately 1% with strict criteria. Regular surveillance critical for early detection.
+| Factor | OR (95% CI) | P |
+|---|---|---|
+| Tongue margin | 3.55 (1.03–12.25) | 0.04 |
+| Erythematous lesion | 2.48 (0.83–7.14) | 0.10 |
+| Smoking (9 smokers of 100) | 3.29 (0.58–18.37) | 0.18 |
+| Alcohol | Not analyzable (nobody reported drinking) | — |
+
+- 8/100 transformed: 4 confirmed OSCC and 4 carcinomas in situ among 21 patients who had an additional biopsy.
+- One case arose within 6 months in a patient with chronic prosthetic trauma; the rest at 12 months or later.
+- Lesions: 61% white, 39% mixed white/red.
+
+## Limitations
+- Eight events, wide confidence intervals, single center.
+- No usable alcohol data.
 
 ## Related Papers
-- [[oral-medicine/opmd/gonzalez-moles-2021-lichen-planus-malignant-transformation-sr]] — related
+- [[oral-medicine/opmd/gonzalez-moles-2021-lichen-planus-malignant-transformation-sr]] — pooled estimate from high-quality studies, much lower than this cohort

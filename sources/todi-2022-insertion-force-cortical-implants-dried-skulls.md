@@ -53,7 +53,7 @@ Provides anatomic mechanical guidance for cortical implant anchorage, but dried-
 - Authors noted need for further human/clinical correlation.
 
 ## 6. Related Work
-- [[implants/isq/al-juboori-2024-cortical-thickness-implant-stability-sr]] — clinical multicenter outcomes for immediately loaded basal implants.
+- [[implants/isq/al-juboori-2024-cortical-thickness-implant-stability-sr]] — SR on cortical thickness and implant stability.
 - [[implants/short-narrow/monje-2013-short-implants-posterior-atrophic-mandible]] — atrophic-jaw implant strategy context (different design/outcome focus).
 
 ## 7. Glossary

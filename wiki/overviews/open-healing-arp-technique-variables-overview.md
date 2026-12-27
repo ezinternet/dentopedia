@@ -21,7 +21,7 @@ tags: [overview, alveolar-ridge-preservation, open-healing, flapless, suture-tec
 > - 축 1(연조직): 판막거상 vs 무판막은 골 폭·높이 차이 없음(NS)이나, 판막거상이 각화치은폭(KGW)을 평균 3.21 mm 더 소실(Lee 2018 SR+MA) → 무판막/개방치유 우선.
 > - 봉합: hidden X suture가 기존 X suture보다 협측 각화치은(KT) 보존 우수(Park 2016, X −1.56 vs hidden X +0.25 mm); 노출 d-PTFE 막 자체가 KT 증대 도구(Barboza 2014, +6.6~7.1 mm).
 > - 축 2(graft 미세변수): 막 층수는 단층 ≈ 이중층으로 무의미(Choi 2017); 압축력은 신호 불일치 — Cho 2017은 압축력↑→신생골↑이나 Lee 2020은 DBBM 5N ≈ 30N 차이 없음. "압축력↑→신생골↑"은 보편법칙 아닌 조건부 신호.
-> - 축 3(부위·해부가 상한): 후방 발치와는 graft로도 수평 소실 불가피(Arroteia 2025); 단일 우월 modality 없고 "ARP를 하느냐"가 1차 변수(Avila-Ortiz 2019 SR+MA).
+> - 축 3(부위·해부가 상한): 후방 발치와는 무이식 시 치조정 폭 약 3 mm 소실, 이종골 이식군은 유지(Arroteia 2025; 2026-12-27 정정); 단일 우월 modality 없고 "ARP를 하느냐"가 1차 변수(Avila-Ortiz 2019 SR+MA).
 > - 축 4(비판적 균형추): 통계적 치수 보존 ≠ 환자 이득 — 5~13년 후 xenograft 실패 증례로 무차별 적용 경계, 적응증 축소 논거(Adams 2022). Benekou 2025(SR+MA, 22 RCT, 816명)가 조직학 데이터로 이를 층위화: 이종골+막은 신생골 −22.47%(잔존이종골 20.49%가 공간 차지), PRF/PRP는 +16.28% — 재료 선택이 결과를 가른다. >3개월 생검 민감도 분석은 논문 해석과 부호가 모순되어 방향을 판단할 수 없음.
 > - 축 1 신규: Friedmann 2026(case-series, 49명 62부위) — SCLC/HA 스펀지 개방치유(봉합만, 막 없음); 협측골 ≥50% 잔존 적응증에서 전 부위 합병증 없이 치유, 72% 추가 증대 불필요, 완전 이종골 개조(잔여 이종골 0) — Benekou 2025의 pooled 잔존 20.49%와 대조되는 완전흡수 재료.
 > - 임상 ladder: 무판막/개방치유 우선, hidden X suture, 흡수성 콜라겐막(층수 자유) or SCLC/HA(막 없음, 협측골 ≥50% 전제), 과도한 압축 불필요, 후방·얇은 협측판은 수평 소실 예상하고 상담, 무차별 적용 회피; 이종골 선택 시 잔존이식재 trade-off 상담 포함.
@@ -44,7 +44,7 @@ The evidence base is mostly small, single-center RCTs (n=11–20, Park group) la
 
 Open-healing(개방치유) 치조제 보존술(Alveolar Ridge Preservation, ARP) 술기 변수 종합: 판막거상 vs 무판막은 골 폭·높이가 동등(Lee 2018 SR+MA, NS)하나 각화치은폭(Keratinized Gingiva Width, KGW)은 판막거상에서 −3.21 mm 더 소실(p<0.00001) → 무판막/개방치유 우선; hidden X suture가 기존 X suture보다 협측 KT 보존 우수(+0.25 vs −1.56 mm, Park 2016 RCT), d-PTFE 노출막은 KT +6.6–7.1 mm 증가 도구(Barboza 2014 RCT).
 
-graft 미세변수는 대체로 등가: 막 단층 vs 이중층 골 보존 차이 없음(Choi 2017 파일럿 RCT); 압축력은 신호 충돌(Cho 2017 vs Lee 2020) → 과도한 압축 불필요; 후방 발치와는 graft로도 수평 소실 불가피(Arroteia 2025) → 술전 상담에 포함.
+graft 미세변수는 대체로 등가: 막 단층 vs 이중층 골 보존 차이 없음(Choi 2017 파일럿 RCT); 압축력은 신호 충돌(Cho 2017 vs Lee 2020) → 과도한 압축 불필요; 후방 발치와는 무이식이면 치조정 폭이 약 3 mm 줄고 이종골 이식군은 유지(Arroteia 2025) → 이식 여부를 술전 상담에 포함.
 
 비판적 균형추 — Adams 2022: 통계적 치수 보존이 환자 이득과 일치하지 않는 증례(5–13년 후 이물 실패) 근거로 무차별 ARP 적용 경계; 근거는 대부분 소규모 단일기관 RCT(n=11–20)이고 PROM 거의 없음 → 적응증은 좁게, clinical ladder는 방향 신호로 사용.
 
@@ -77,7 +77,7 @@ Graft 압축력은 신호가 갈린다. Cho 2017(RCT, 완료 20)은 더 큰 압�
 Together with Khehra 2025 (membrane adds nothing over collagenated xenograft) this gives three randomized trials pointing the same way: once a collagen-containing xenograft fills the socket, the cover is a secondary variable. The exception is the most coronal millimetre, where a soft-tissue seal helped in Kim 2024. That matters mainly in the esthetic zone. Jung 2013 also shows that the graft itself can be the wrong choice: coated β-TCP lost more width than leaving the socket alone. Kim 2024's shown benefits belong to the grafted and sealed group, so it does not show that open-healing graft alone beats spontaneous healing.
 
 ### 축 3 — 부위·해부가 결과의 상한을 정한다
-Arroteia 2025(후방부 4군 RCT, n=22/군)에서 graft(±티타늄 막)는 수직 보존을 개선했지만 수평 소실은 전 군에서 유의하게 발생했다 — 후방 발치와에서 협측판 흡수는 술기로 완전히 막지 못한다. Avila-Ortiz 2019(SR+MA, 22 RCT, 9 modality)는 대부분 modality가 자연치유 대비 치수 소실을 줄이지만 단일 우월 modality는 없고 PROM 비교는 불가능하다고 결론 — modality 미세 선택보다 "ARP를 하느냐"가 1차 변수임을 시사. [확인](SR+MA)
+Arroteia 2025(후방부 4군 RCT, n=22/군)에서 graft(±티타늄 막)는 수직 보존을 개선했고 치조정 폭도 유지했다(MFGG+XG −1.0, TM+XG +0.9 mm, 비유의). 폭이 유의하게 준 것은 무이식군뿐이다(USH −3.4, MFGG −2.9 mm). 초록의 "전 군 수평 감소"는 본문·표와 어긋난다(2026-12-27 정정). Avila-Ortiz 2019(SR+MA, 22 RCT, 9 modality)는 대부분 modality가 자연치유 대비 치수 소실을 줄이지만 단일 우월 modality는 없고 PROM 비교는 불가능하다고 결론 — modality 미세 선택보다 "ARP를 하느냐"가 1차 변수임을 시사. [확인](SR+MA)
 
 ### 축 4 — "통계적 치수 보존 ≠ 환자 이득"
 Adams 2022(BDJ, narrative review + 2 증례)는 수정주의적 균형추다. 5~13년 후 xenograft가 섬유 포함·만성 감염·peri-implantitis 양상으로 실패한 자가 진료 증례를 제시하며, 통계적 dimensional preservation이 장기 환자 이득으로 자동 환원되지 않는다고 경고한다. 근거 등급은 낮지만(증례) Atieh Cochrane의 "very low certainty"와 결이 맞아 적응증 축소의 논거로 인용 가치가 있다. [미검증]
@@ -98,7 +98,7 @@ Benekou 2025(SR+MA, 22 RCT, n=816; PRISMA 2020, GRADE 중간)는 이 관점에 �
 | 봉합 | hidden X suture(노출막 고정) | Park 2016: 협측 KT 보존·MGJ 협측 유지. n=14 소규모 |
 | 막 | 흡수성 콜라겐막 노출, 층수는 자유; **BG 등 콜라겐 내장 이종골 사용 시 두꺼운 협측골 전제로 별도 막 생략 가능** | Choi 2017: 단층 ≈ 이중층. Khehra 2025: BG 단독 ≈ BG+막(n=20, 두꺼운 협측골) |
 | Graft 압축 | 과도한 압축 불필요 | Lee 2020: 5 N ≈ 30 N(DBBM 대구치). Cho 2017의 force↑→bone↑는 조건부 |
-| 부위 판단 | 후방·협측판 얇은 곳은 수평 소실 예상하고 상담 | Arroteia 2025: 후방 수평 소실 불가피 |
+| 부위 판단 | 후방은 무이식 시 폭 소실을 예상하고 이식 권유·상담 | Arroteia 2025: 무이식군 −3 mm 안팎, 이식군 유지 |
 | 재료 선택 | 이종골+막 사용 시 잔존이식재 trade-off 상담 포함; ≥50% 협측골 잔존 시 SCLC/HA 막 없는 개방치유 선택지; DDM(자가 완전흡수)이 DBBM과 6개월 동등(의자 옆 처리 가능) | Benekou 2025: 이종골+막 −22.47% 신생골, 잔존 20.49%; Friedmann 2026: SCLC/HA 완전 개조, 72% 추가증대 불필요; Xu 2026 RCT: DDM ≈ DBBM 6개월 치수 동등·완전흡수 |
 | 적응증 | 무차별 적용 회피, 환자 이득 기준 | Adams 2022·Benekou 2025: 재료별 조직학 이득 차이 명확; Avila-Ortiz: 단일 우월 modality 없음 |
 
@@ -131,7 +131,7 @@ Papers that cite this overview but were not yet covered above.
 - [[periodontics/barboza-2014-dptfe-membrane-keratinized-tissue-rct]] — 노출 d-PTFE → KT 증대 (축 1)
 - [[bone-regeneration/ridge-preservation/ionescu-2022-open-healing-flapless-ridge-preservation]] — 개방치유 프로토콜 5년 임상 타당성 (축 1)
 - [[bone-regeneration/ridge-preservation/lee-2018-flap-management-alveolar-ridge-preservation]] — 판막 vs 무판막 SR+MA, KGW가 차이 (축 1)
-- [[bone-regeneration/ridge-preservation/arroteia-2025-alveolar-ridge-preservation-posterior-rct]] — 후방부 RCT, 수평 소실 불가피 (축 3)
+- [[bone-regeneration/ridge-preservation/arroteia-2025-alveolar-ridge-preservation-posterior-rct]] — 후방부 RCT, 이식군은 폭 유지·무이식군은 유의 소실 (축 3)
 - [[bone-regeneration/ridge-preservation/avila-ortiz-2019-alveolar-ridge-preservation-interventions]] — 9 modality SR+MA, 단일 우월 없음 (축 3)
 - [[bone-regeneration/ridge-preservation/adams-2022-clinical-evidence-alveolar-ridge-preservation]] — 통계적 보존 ≠ 환자 이득 (축 4)
 - [[bone-regeneration/ridge-preservation/benekou-2025-histological-arp-vs-spontaneous-healing-sr-ma]] — SR+MA 22 RCT 조직형태학: 전체 NS; PRF/PRP +16.28%; 이종골+막 −22.47% (재료 선택이 결정 변수)

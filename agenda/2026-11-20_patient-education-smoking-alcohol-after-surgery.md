@@ -20,7 +20,7 @@ output:
 
 # Input
 
-- wiki/overviews/smoking-tobacco-periodontal-implant-overview.md — 용량-반응(Naseri 2020), 금연 효과(Caggiano 2022), 주위염 발생(Reis 2023), 발치 합병증(Heng 2007), 전자담배
+- wiki/overviews/smoking-tobacco-periodontal-implant-overview.md — 용량-반응(Naseri 2020), 과거흡연자 위험(Kim 2026), 주위염 발생(Reis 2023), 발치 합병증(Heng 2007), 전자담배
 - wiki/overviews/alcohol-extraction-implant-surgery-risk-overview.md — 과음 OR 2.78·주위염 OR 2.07, 가역성(Döring 2025, 마우스), 간경변 출혈, 금단
 - wiki/oral-surgery/heng-2007-smoking-postextraction-complications-female-inmates.md
 - wiki/implants/survival/naseri-2020-smoking-levels-implant-failure-sr-ma.md

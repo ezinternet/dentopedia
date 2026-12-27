@@ -76,7 +76,7 @@ For adults who have completed active periodontal therapy, evidence converges fro
 | High risk (smoking, DM, residual pockets, non-compliance) | 3 months | EFP S3 Grade A; Farooqi 2015; Wang 2026 |
 | Moderate risk | 3–6 months | EFP S3 Grade A; Wang 2026 |
 | Low risk | 6–12 months | EFP S3 Grade A; Wang 2026 |
-| Approaching 12 months | Significant tooth loss increase | Farooqi 2015 |
+| Approaching 12 months | More tooth loss than at 5.5 months in one cohort; no difference for 4.4 vs 6.7 months in another | Farooqi 2015 |
 
 The **EFP S3 Clinical Practice Guideline** (evidence from 17 prospective cohorts) issues a **Grade A strong recommendation** for structured risk-based SPT in Stage I–IV periodontitis patients following active therapy ([[periodontics/non-surgical-instrumentation/matthews-2024-dental-scaling-polishing-adults-rapid-review]]).
 

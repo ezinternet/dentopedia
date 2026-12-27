@@ -84,7 +84,7 @@ lower than zirconia; bonding requires acid etching, sandblasting, or laser etchi
 ## 6. Related Work
 - Adjacent to Pjetursson 2026 (metal-ceramic vs all-ceramic crown survival SR/MA)
 - Complements Habibzadeh 2024 (ZirCAD for RBFDP)
-- Aligns with Laumacher 2025 (lithium disilicate single crown overview)
+- Aligns with Laumbacher 2025 (lithium disilicate single crown overview)
 
 ## 7. Glossary
 - **ZLS (Zirconia-Reinforced Lithium Silicate, 지르코니아 강화 리튬실리케이트)**: Glass-ceramic with 8–12% ZrO₂ in lithium metasilicate matrix

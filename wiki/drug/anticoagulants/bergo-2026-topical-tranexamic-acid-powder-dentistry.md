@@ -85,7 +85,7 @@ The practical value is access. Tablets are far cheaper than intravenous preparat
 
 ## Related Papers
 
-- [[drug/anticoagulants/inchingolo-2024-anticoagulation-therapy-dental-practice-sr]] — refines: that SR positions TXA mouthwash as the first-line local hemostatic; this review refines the recommendation to the formulation layer, showing that crushed-tablet powder and paste can substitute where commercial mouthwash is unavailable.
+- [[drug/anticoagulants/inchingolo-2024-anticoagulation-therapy-dental-practice-sr]] — refines: that SR lists TXA mouthwash among several effective local hemostatic measures; this review refines the recommendation to the formulation layer, showing that crushed-tablet powder and paste can substitute where commercial mouthwash is unavailable.
 - [[oral-surgery/dinkova-2025-local-hemostasis-oral-surgery-review]] — refines: adds dose (250–500 mg), vehicle (saline paste), and carrier (resorbable sponge, Gelfoam, cotton wool) granularity to the general local-hemostasis toolkit for oral surgery.
 - [[drug/anticoagulants/lu-2018-warfarin-antiplatelet-dental-extraction-management]] — extends: Lu 2018 is one of the ten included studies (Gelfoam impregnated with TXA powder, antiplatelet n=183 / VKA n=60); this review aggregates it into a formulation-level synthesis across coagulopathy types.
 - [[drug/anticoagulants/moldovan-2023-anticoagulant-oral-surgery-bleeding-sr]] — SR on anticoagulant oral-surgery bleeding; same "continue therapy with local hemostasis" conclusion reached here across a wider set of coagulopathies.

@@ -30,7 +30,7 @@ molar position + poor periodontal status of adjacent tooth = significant risk fa
 - Overall PCL rate 53.7% — more than half of long-term implants
 - Mesial PCL 65.6% >> distal PCL 28.3%
 - Significant risk factors (P<0.05): molar region placement; adjacent tooth plaque, mobility, BOP, pocket depth ≥4mm
-- No implant-related factors significantly associated after multivariable analysis
+- Among implant factors only location was significant (posterior 61.0% vs anterior 13.8%, P = 0.003); no multivariable analysis
 
 ## 2. Clinical Implications
 - PCL is common in long-term implants — must be monitored at maintenance visits

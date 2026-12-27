@@ -1,9 +1,9 @@
 ---
 title: "Is oral lichen planus a potential malignant disorder?: A critical appraisal"
-authors: Kaur, et al.
+authors: Desai RS, Shirsat PM, Bansal SP, Fukate CA
 year: 2022
 date: 2022-01-01
-doi: 10.1111/odi.13787
+doi: 10.4103/jomfp.jomfp_72_22
 source: kaur-2022-oral-lichen-planus-malignant-disorder-appraisal.md
 category: [oral-medicine/opmd]
 evidence_level: narrative-review
@@ -15,33 +15,37 @@ tags: []
 
 ## Three-line Summary
 
-Critical appraisal narrative commentary challenging the classification of oral lichen planus (OLP) as an oral potentially malignant disorder (OPMD), based on literature analysis of diagnostic misclassification sources.
+Letter to the editor (J Oral Maxillofac Pathol 2022) asking whether oral lichen planus (OLP) should still be classed as an oral potentially malignant disorder (OPMD); it contains no new data or pooled analysis.
 
-Dysplastic lichenoid lesions (which can mimic OLP histologically) are frequently misclassified as true OLP in epidemiological studies, inflating malignant transformation rate (MTR) estimates; WHO-criteria-only studies show MTR substantially lower than reported.
+It cites recent malignant transformation rates of 0.44–2.28% and argues that published rates are exaggerated by insufficient diagnostic criteria, diagnosis without biopsy and inaccurate follow-up.
 
-True OLP MTR is likely <1% under strict WHO histopathological criteria — rigorous confirmation is essential before OPMD classification and the associated surveillance burden is assigned to the patient.
+The authors ask for a rethink of the OPMD label and recommend psychological counseling, because telling patients about cancer risk causes cancerophobia.
 
 ## 세줄요약
 
-구강편평태선(Oral Lichen Planus, OLP)을 구강잠재악성질환(Oral Potentially Malignant Disorder, OPMD)으로 분류하는 근거의 한계를 문헌 분석으로 비판한 내러티브 논평.
+구강편평태선 (Oral Lichen Planus, OLP)을 구강잠재악성질환 (Oral Potentially Malignant Disorder, OPMD)으로 계속 분류해야 하는지 묻는 편집자 서한(J Oral Maxillofac Pathol 2022)으로, 새 자료나 통합분석은 없다.
 
-이형성 태선양 병소가 조직학적으로 OLP와 혼동되어 역학연구에서 자주 오분류되고, 이로 인해 악성전환율(Malignant Transformation Rate, MTR) 추정치가 과대산출됨; WHO 기준 적용 연구만 선별하면 MTR 현저히 낮아짐.
+최근 보고된 악성전환율로 0.44–2.28%를 인용하고, 불충분한 진단기준·생검 없는 진단·부정확한 추적이 전환율을 부풀렸다고 주장한다.
 
-진정한 OLP MTR은 엄격한 WHO 조직병리 기준 적용 시 <1% 가능성 — 조직병리 확진 없이 OPMD 낙인과 추적 부담을 환자에게 부과하는 것은 부적절.
+저자들은 OPMD 분류를 재고하자고 제안하며, 암 위험 설명이 암 공포를 일으키므로 심리 상담이 필요하다고 권한다.
 
 ## Summary
-Critical appraisal of evidence classifying OLP as OPMD, highlighting diagnostic misclassification leading to inflated transformation rates.
+An opinion letter. Its main argument is that oral squamous cell carcinoma can look like OLP clinically, may be treated with steroids without a biopsy, and is then counted as a transformed OLP once a later biopsy shows cancer.
+
+> [!warning] 2026-12-27 correction
+> This page used to state "true MTR <1% under strict WHO criteria" and blame misclassified dysplastic lichenoid lesions. Neither statement is in the letter. The authors and DOI were also wrong (listed as Kaur; the DOI belonged to a cited reference).
 
 ## Key Contributions
-- Dysplastic lichenoid lesions misclassified as OLP inflate MTR estimates
-- WHO-criteria-only studies show MTR substantially lower than reported
-- Rigorous histopathological confirmation essential before OPMD classification
+- Quotes recent transformation rates of 0.44–2.28% from three systematic reviews.
+- Lists sources of overestimation: insufficient criteria, clinical diagnosis without biopsy, inaccurate follow-up.
+- Notes that steroid use, diabetes, tobacco and alcohol may themselves contribute to malignant change.
+- Points out the emotional burden of the "potentially malignant" label.
 
 ## Methodology
-Critical letter/commentary with literature analysis.
+Letter to the editor; no search strategy, no data.
 
 ## Results
-True OLP MTR likely <1% when strict diagnostic criteria applied. Misdiagnosis risk must be accounted for in epidemiological studies.
+None of its own. Use [[oral-medicine/opmd/gonzalez-moles-2021-lichen-planus-malignant-transformation-sr]] for transformation rates.
 
 ## Related Papers
 - [[oral-medicine/opmd/gonzalez-moles-2021-lichen-planus-malignant-transformation-sr]] — related

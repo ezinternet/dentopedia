@@ -51,7 +51,7 @@ MEDLINE/OVID, EMBASE, Cochrane CENTRAL searched to May 2024 (updated March 2025)
 - Predominantly implant-based (not patient-based) denominators — risk of non-independence within patients.
 
 ## Clinical Implication (Korean Practice)
-For Korean implantology informed consent, this is now the best single citation covering three linked outcomes at once: smokers face roughly 60% lower implant-level survival odds (OR 0.40), 0.64mm greater expected crestal bone loss, and elevated peri-implantitis risk. Structured cessation counselling (5 As) should be documented as part of the consent process, consistent with [[implants/survival/caggiano-2022-smoking-cessation-periodontal-peri-implant-sr]]. For patients using e-cigarettes/smoke-free tobacco instead of cigarettes, be transparent that quantitative implant-risk data does not yet exist — do not imply vaping is implant-safe.
+For Korean implantology informed consent, this is now the best single citation covering three linked outcomes at once: smokers face roughly 60% lower implant-level survival odds (OR 0.40), 0.64mm greater expected crestal bone loss, and elevated peri-implantitis risk. Structured cessation counselling (5 As) should be documented as part of the consent process; note that [[implants/survival/caggiano-2022-smoking-cessation-periodontal-peri-implant-sr]] found no implant data on the effect of quitting. For patients using e-cigarettes/smoke-free tobacco instead of cigarettes, be transparent that quantitative implant-risk data does not yet exist — do not imply vaping is implant-safe.
 
 ## Related Papers
 - [[implants/survival/naseri-2020-smoking-levels-implant-failure-sr-ma]] — dose-response by cigarettes/day; refines the mechanism behind this SR's pooled OR.

@@ -15,44 +15,45 @@ tags: [drilling, heat-generation, internal-factors, external-factors, ex-vivo-me
 
 ## Three-line Summary
 
-Narrative mini-review (In Vivo 2021) on heat generation during medical and dental bone drilling: categorizes factors into internal (drill diameter, shape, material, rotational speed, feed rate, depth) and external (cooling/irrigation method, bone density, anatomy), and compares three temperature measurement methods (thermocouple, IR thermography, fiber optic).
+Mini-review (In Vivo 2021) on heat from medical and dental bone drilling, grouping factors as internal (drill diameter, flutes, angles, alloy or coating, wear), external (speed and feed rate, energy, cooling, depth, method) and patient-specific (bone mineral density).
 
-Cites the 47°C/1 min osteonecrosis threshold; presents preliminary inflammatory tissue-reaction data from inadequate drilling; argues that measurement instruments are not interchangeable — hidden source of heterogeneity across the drilling literature.
+Evidence is ambiguous for most factors, including diameter, speed and internal versus external cooling; clearer trends are more heat with worn drills, deeper drilling and denser bone. Pyrometry gives accurate point values and thermography an overview.
 
-Advocates for standardized ex vivo measurement protocols to improve reproducibility and reduce animal experimentation; clinical message: thermal control requires simultaneous management of both internal (drill design) and external (irrigation) factors; neither alone is sufficient.
+Preliminary histology showed more inflammation and fibrosis after high-heat drilling; the authors call for standardized ex vivo measurement.
 
 ## 세줄요약
 
-내러티브 미니 리뷰 (In Vivo 2021): 의료·치과 골 드릴링 발열 발생 요인을 internal (drill 직경·형상·재질·회전속도·이송속도·깊이)과 external (냉각/관류·골밀도·해부)로 분류; 온도 측정법 3종 비교(열전대·IR 열화상·광섬유).
+의료·치과 골 드릴링 발열을 다룬 미니 리뷰 (In Vivo 2021). 내부 요인(드릴 직경·홈·각도·합금/코팅·마모), 외부 요인(회전속도/이송속도·에너지·냉각·깊이·술식), 환자 요인(골밀도)으로 나눈다.
 
-47°C/1분 골괴사(osteonecrosis) 임계값 인용; 부적절한 드릴링에 의한 초기 염증 조직반응 데이터 제시; 측정 기기 비호환성이 기존 문헌 이질성의 숨은 원인임을 지적.
+직경, 속도, 내부 대 외부 냉각 등 대부분은 연구 결과가 엇갈린다. 마모된 드릴, 깊은 드릴링, 높은 골밀도에서 발열이 크다는 경향은 비교적 뚜렷하다. 측정은 고온계가 한 점의 정확한 값, 열화상이 전체 분포에 적합하다.
 
-표준화된 ex vivo 측정 프로토콜 도입으로 재현성 향상·동물실험 감소 주장; 임상 메시지: 발열 통제는 drill 설계(internal)와 관류(external) 양쪽 동시 관리가 필요 — 어느 한쪽만으로는 불충분.
+예비 조직 소견에서 고열 드릴링 후 염증과 섬유화가 많았고, 저자들은 표준화된 ex vivo 측정을 제안한다.
 
 ## Summary
-A narrative mini-review categorizing the heat-generating factors of medical and dental bone drilling into internal (drill-side) and external (environment-side) families, comparing temperature measurement methods (thermocouple, IR thermography, fiber optic), and presenting preliminary inflammatory tissue-reaction data from inadequate drilling. Argues for standardized ex vivo measurement protocols to improve reproducibility and reduce animal experimentation.
+A narrative mini-review categorizing the heat-generating factors of medical and dental bone drilling into internal (drill), external (procedure) and patient-specific factors, comparing pyrometry with thermography, and presenting preliminary inflammatory tissue-reaction data from inadequate drilling. Argues for standardized ex vivo measurement protocols to improve reproducibility and reduce animal experimentation.
 
 ## Key Contributions
-Clean internal/external factor framework that other SRs implicitly use. Methodological discussion of measurement-tool comparability — often the hidden source of heterogeneity in the field.
+Factor framework (internal, external, patient) and a short comparison of two non-contact temperature measurement methods.
 
 ## Methodology
 - Narrative literature review.
 - Factor categorization (internal vs external).
-- Comparison of thermocouple vs IR thermography vs fiber optic.
+- Comparison of pyrometry vs thermography (Table I); thermocouples and finite element simulation mentioned.
 - Preliminary inflammatory tissue reaction data.
 
 ## Results — Factor Framework
 | Family | Variables |
 |---|---|
-| Internal | Drill diameter, shape, material, speed, feed, intermittence, depth |
-| External | Cooling method, irrigation flow/temperature, bone density, anatomy |
-| Measurement | Thermocouple, IR thermography, fiber optic — not interchangeable |
+| Internal | Drill diameter, flutes, clearance and point angles, alloy/coating, wear |
+| External | Drilling speed/feed rate, energy, cooling, depth, method (sequential, template) |
+| Patient | Bone mineral density |
+| Measurement | Pyrometry (accurate point values), thermography (overview); thermocouples |
 
 47°C threshold cited; clinical consequences enumerated (implant loss, fractures, repeat surgery, healthcare cost).
 
 ## Clinical Implications
 - 발열 통제는 internal·external 양쪽 동시 — drill 선택만으로 또는 irrigation만으로 부족.
-- 문헌 비교 시 측정도구가 다르면 절대값 직접 비교 불가 — 본인 임상 도입 시 도구 동질성 확인.
+- 문헌 비교 시 측정도구가 다르면 절대값을 그대로 비교하지 않는 것이 안전하다. [추론]
 - 표준 ex vivo 측정 protocol 도입이 향후 메타분석 가능성 결정.
 
 ## Related Papers

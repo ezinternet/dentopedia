@@ -38,7 +38,7 @@ source_wiki:
 - wiki/dental-materials/genc-2025-cleaning-protocols-zirconia-bond-strength.md — 6세정법 SBS 정량 (Sandblasting+Ivoclean 9.3 MPa, IPA 3.04 MPa)
 - wiki/dental-materials/al-akhali-2025-zirconia-cleaning-bonding-duration.md — 150일 후 Ivoclean 내구성 우수, Katana Cleaner 금기
 - wiki/dental-materials/awad-2022-mdp-cleaner-contaminated-zirconia.md — MDP 함유 세정제 (Clearfil Ceramic Primer Plus) 이중기능
-- wiki/dental-materials/comba-2021-chemical-bonding-cubic-zirconia.md — 5Y-PSZ도 MDP 반응성 유지
+- wiki/dental-materials/comba-2021-chemical-bonding-cubic-zirconia.md — 큐빅 지르코니아 접착법 4종 모두 열순환 후 유의 감소 (2026-12-27 정정)
 - wiki/dental-materials/opatragoon-2024-primer-applications-zirconia-bond.md — 프라이머 1회 도포 충분
 - wiki/dental-materials/shokry-2022-zirconia-crown-primer-cement-retention.md — Panavia V5+CCP Plus 매칭 최우수
 - wiki/dental-materials/kwon-2026-self-adhesive-resin-cement-zirconia.md — SARC 비교 (TheraCem > Clearfil SA > RelyX U200)

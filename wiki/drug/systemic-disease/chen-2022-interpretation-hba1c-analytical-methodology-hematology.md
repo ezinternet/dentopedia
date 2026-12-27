@@ -15,31 +15,33 @@ tags: [hba1c, interference, anemia, ckd, hemoglobinopathy, drug-interference, de
 
 ## Three-line Summary
 
-Narrative review (Exp Ther Med 2022, Kunming Medical Univ., PubMed/Embase/Web of Science/Cochrane/CNKI) systematizing HbA1c interference across 3 axes: method-specific Hb variants/derivatives, biochemical glycation rate differences, and RBC lifespan changes.
+Narrative review (Exp Ther Med 2022) that classifies interference with glycated hemoglobin (HbA1c) into method-specific effects, altered glycation rate, and altered red blood cell (RBC) lifespan.
 
-Shortened RBC lifespan (hemolytic anemia, G6PD deficiency, transfusion <3 months, late pregnancy, EPO) falsely lowers HbA1c; prolonged lifespan (iron-deficiency anemia, B12/folate deficiency, splenectomy) falsely raises it; drug interferences (high-dose aspirin, vitamin C, dapsone, antiretrovirals) are also cataloged by direction.
+HbA1c reads low in stage 4–5 chronic kidney disease (CKD) (about 1.5% below glycated albumin), on dialysis, after erythropoietin (about 0.7% lower), with dapsone and in hemolysis; it can read high in iron or vitamin B12 deficiency and after splenectomy, although a meta-analysis found no effect of iron deficiency.
 
-Before relying on HbA1c for pre-extraction/pre-implant diabetic risk stratification, screen for conditions that invalidate it (CKD, iron-deficiency anemia, HbE in Southeast Asians, recent transfusion) and use alternative biomarkers (fructosamine, glycated albumin, 1,5-AG, CGM TIR) when discordance occurs.
+The authors advise against using HbA1c in stage 4–5 CKD and name glycated albumin and fructosamine as the alternatives when RBC lifespan is abnormal, noting that both reflect only the previous 2 weeks.
 
 ## 세줄요약
 
-서술적 고찰(Exp Ther Med 2022, Kunming Medical Univ) — PubMed·Embase·Web of Science·Cochrane·CNKI 검색 기반으로 HbA1c 간섭을 3축(① 측정법 특이 변이체·유도체 ② 생화학적 글리케이션 속도 ③ 적혈구 수명 변화)으로 체계화; 측정법(IEC·BAC·CE·IA·효소법) × Hb 변이체 교차표로 각 조건별 위양성·위음성 방향을 카탈로그화.
+당화혈색소 (Glycated Hemoglobin, HbA1c)에 대한 간섭을 측정법 특이 간섭, 당화 속도 변화, 적혈구 수명 변화로 나눈 서술적 고찰 (Exp Ther Med 2022).
 
-적혈구 수명 단축(용혈성빈혈·G6PD 결핍·수혈 3개월 내·임신 말기·EPO 치료)→HbA1c 위낮음; 수명 연장(철 결핍빈혈·B12/엽산결핍·비장절제)→위높음; 약물 간섭(아스피린 고용량·비타민C·dapsone·항레트로바이러스제)도 정리; 불일치 시 대안 지표(fructosamine·glycated albumin·1,5-AG·CGM TIR) 사용 권고.
+만성콩팥병 (Chronic Kidney Disease, CKD) 4–5기(당화알부민 대비 약 1.5% 낮음)·투석·에리스로포에틴 치료(약 0.7% 감소)·dapsone·용혈에서는 실제보다 낮게 나오고, 철·비타민 B12 결핍과 비장절제 후에는 높게 나올 수 있으나 철결핍은 영향이 없다는 메타분석도 있다.
 
-발치·임플란트 전 당뇨 위험 평가 시 CKD·철결핍빈혈·동남아 HbE 분포·수혈 이력 등이 있으면 HbA1c 단독 판단을 지양하고 손가락 채혈 혈당 또는 대안 지표로 검증해야 한다.
+CKD 4–5기에는 HbA1c를 쓰지 말고, 적혈구 수명이 비정상이면 당화알부민 (Glycated Albumin, GA)이나 fructosamine을 쓰라고 권하며 둘 다 최근 2주만 반영한다고 밝혔다.
 
 ## Summary
-The Chen 2022 review proposes a **three-axis interference framework** for HbA1c interpretation: (1) **methodological** — Hb variants and HbF/derivative interference specific to each detection method (IEC, BAC, CE, IA, enzymatic); (2) **biochemical** — variable glycation rates of Hb variants vs HbA producing bias particularly in affinity chromatography; (3) **hematological** — RBC lifespan changes from hemolysis, transfusion, iron deficiency, splenectomy, CKD/uremia, and erythropoietin therapy. The paper systematically catalogs the **direction of bias** (falsely low vs falsely high HbA1c) for each interfering condition and emphasizes that clinical HbA1c must be reconciled with fingerstick capillary glucose or alternative biomarkers (fructosamine, glycated albumin, 1,5-anhydroglucitol, CGM-derived TIR) when discordance with clinical picture occurs.
+
+The review argues that HbA1c has to be read at three levels at once: the **method** (Hb variants, HbF and derivatives behave differently on ion exchange, boronate affinity, capillary electrophoresis and immunoassay), the **glycation rate** of the variant, and the **RBC lifespan**. When any of these is abnormal it recommends glucose criteria for diagnosis (as the American Diabetes Association does) and glycated albumin or fructosamine for follow-up.
+
+> [!warning] 2026-12-27 correction
+> This page used to say that HbA1c is falsely **high** in dialysis patients and to recommend 1,5-anhydroglucitol and CGM time-in-range. The paper says the opposite for CKD stage 4–5 and dialysis (HbA1c falls), and it names only glycated albumin and fructosamine. Entries on pregnancy, folate, transfusion timing, G6PD and hereditary spherocytosis were removed because the paper does not discuss them.
 
 ## Key Contributions
-- **Three-axis interference framework** as conceptual structure for HbA1c interpretation in clinical practice.
-- **Method × variant cross-tabulation**: each Hb variant (S, C, D, E, HbF, HbA2 elevation) mapped to interference direction on each detection method.
-- **RBC lifespan effect quantified by direction**:
-  - Shortened RBC lifespan → falsely LOW HbA1c: hemolytic anemia, hereditary spherocytosis, G6PD deficiency, recent blood loss, transfusion <3 months ago, pregnancy (last trimester), erythropoietin therapy, advanced liver disease.
-  - Prolonged RBC lifespan → falsely HIGH HbA1c: iron deficiency anemia, vitamin B12/folate deficiency, splenectomy.
-- **Drug interference catalog**: aspirin (HbCarb-like elevation), vitamin C and E (variable by method), dapsone/ribavirin (hemolysis → falsely low), iron therapy initiation (paradoxical drop from RBC turnover normalization), HIV antiretrovirals.
-- **Alternative biomarker guidance**: when HbA1c unreliable, use fructosamine (2–3 wk), glycated albumin (2–4 wk), 1,5-anhydroglucitol (1–2 wk), or CGM-derived time-in-range.
+
+- Three-axis framework (method, glycation rate, RBC lifespan) for reading a discordant HbA1c.
+- Shows that one condition can act on several axes at once (hemoglobinopathy, HbF, iron deficiency anemia, chronic renal disease).
+- Table III lists the expected size and direction of each interference.
+- Alternative tests: glycated albumin and fructosamine, each covering only the previous 2 weeks.
 
 ## Methodology
 - Narrative review across PubMed, Embase, Web of Science, Cochrane, CNKI.
@@ -49,42 +51,34 @@ The Chen 2022 review proposes a **three-axis interference framework** for HbA1c 
 - No PRISMA flow diagram, no risk-of-bias assessment, no quantitative pooling — narrative synthesis only.
 
 ## Results
-**Diagnostic and reference standards confirmed**:
-- Reference range: 4–6% (20–42 mmol/mol)
-- Diabetes diagnosis: ≥6.5% (≥48 mmol/mol)
-- High risk: 5.7–6.4% (39–46 mmol/mol)
-- NGSP-IFCC conversion: NGSP (%) = 0.09148 × IFCC (mmol/mol) + 2.152
 
-**Conditions that falsely LOWER HbA1c (consider alternative biomarker)**:
-- Hemolytic anemia, hereditary spherocytosis, G6PD deficiency
-- Recent blood loss or transfusion (<3 months)
-- Pregnancy (last trimester — increased erythropoiesis)
-- Erythropoietin therapy
-- Chronic liver disease
-- Certain Hb variants on specific methods
+**Conditions that LOWER HbA1c**
+- **CKD stage 4–5**: possible decrease of 0.7–1.5%. HbA1c was about 1.5% lower than glycated albumin in chronic renal failure. Usable for tracking therapy only in stages 1–3
+- **Dialysis**: shortens RBC lifespan and lowers HbA1c
+- **Erythropoietin**: about 0.7% decrease in 15 patients with type 2 diabetes and CKD 3B/4
+- Sickle cell disease (HbA1c not usable), sickle trait (about 0.3% decrease)
+- HbF 15–30%: 1–2% decrease with immunoassay or boronate affinity
+- Dapsone (clinically significant); sulfasalazine, antiretrovirals, ribavirin through hemolysis
+- Chronic liver disease, splenomegaly, rheumatoid arthritis
+- High-dose vitamins C and E: possible decrease, evidence conflicting
 
-**Conditions that falsely RAISE HbA1c**:
-- Iron deficiency anemia (prolonged RBC lifespan + glycation buildup)
-- Vitamin B12 or folate deficiency
+**Conditions that can RAISE HbA1c**
+- Iron deficiency (statistically but not clinically significant; one meta-analysis found no effect) and vitamin B12 deficiency
 - Splenectomy
-- Uremia/CKD (HbCarb formation from urea-derived cyanate)
-- Chronic high-dose aspirin (acetylated Hb on certain methods)
-- Hyperbilirubinemia, hypertriglyceridemia (assay interference)
+- Long-term high-dose aspirin (acetylated Hb on some charge-based assays); 200 mg/day for 4 months had no clinically relevant effect
+- High HbF on ion-exchange chromatography (peak overlap)
 
-**Method-specific resilience**:
-- **Enzymatic method**: largely variant-independent → preferred in mixed-variant populations.
-- **BAC**: variant-blind but cannot distinguish HbA1c from total glycated Hb.
-- **IEC/IA**: most affected by HbF and variants.
+**Direction varies**: carbamylated Hb in uremia can bias ion-exchange results either way; the effect was statistically but not clinically significant.
+
+**Method choice**: with suspected interference, repeat the measurement on an instrument with a different analytical principle. Boronate affinity is not affected by carbamylated or acetylated Hb. In 114 Korean patients with rare variants, unacceptable results ranged from 7% (immunoassay) and 16% (capillary electrophoresis) to 51–89% (three ion-exchange systems).
 
 ## Clinical Implications for Dentistry
-- **Before relying on HbA1c for diabetic surgical risk stratification**, screen for conditions that invalidate the test:
-  - CKD patient on dialysis — HbA1c falsely high from HbCarb; use glycated albumin instead.
-  - Iron-deficient elderly — HbA1c falsely high; verify with fingerstick or fructosamine.
-  - Patient post-transfusion (<3 months) — HbA1c falsely low; defer interpretation.
-  - Pregnancy — HbA1c falsely low in 3rd trimester; use 1,5-AG or self-monitoring.
-- **Population context**: for Southeast Asian patients (HbE common), African descent (HbS/C), Mediterranean/Indian (HbS) — note that IEC and IA methods may produce variant-induced bias; if testing chairside, prefer enzymatic POC device.
-- **Discordance protocol**: when HbA1c contradicts fingerstick or clinical impression, treat HbA1c as suspect; do not delay urgent extraction in clearly symptomatic infection based on isolated high HbA1c.
-- **Compounds with diabetic patients receiving anticoagulants/antiplatelets**: chronic high-dose aspirin may elevate HbA1c on some assays — see [[overviews/drug-anticoagulant-antiplatelet-perioperative-overview]] for parallel medication context.
+
+- **Dialysis or stage 4–5 CKD**: HbA1c underestimates glycemia. A "good" value (for example under 7%) does not show good control before implant surgery; ask for glycated albumin or recent glucose records. [inference]
+- **Erythropoietin or dapsone**: same direction, falsely reassuring. [inference]
+- **Iron or B12 deficiency, splenectomy**: HbA1c may overestimate glycemia; do not refuse surgery on HbA1c alone. [inference]
+- **Low-dose aspirin**: no clinically relevant effect, so no adjustment is needed.
+- **Discordance**: when HbA1c does not match glucose readings, repeat with a different method or use glycated albumin or fructosamine.
 
 ## Related Papers
 - [[weykamp-2013-hba1c-review-analytical-clinical-aspects]] — earlier analytical methodology foundation; this paper extends it to hematology axis.

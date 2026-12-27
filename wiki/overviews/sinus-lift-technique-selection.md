@@ -178,7 +178,7 @@ CBCT RBH 측정
 | **sr (n=36 studies)** | [[sinus-lift/transcrestal/sirinirund-2025-minimally-invasive-sinus-augmentation-review]] | ≥5mm = VSA, <5mm = LSA | 2,732 MSFA |
 | **sr (25-year scoping)** | [[sinus-lift/transcrestal/decker-2024-clinical-radiographic-transcrestal-sinus-augmentation]] | TSFE 4 modalities, 5년 추적 | 37 papers |
 | **prospective(n=16)** | [[sinus-lift/transcrestal/shalash-2023-crestal-sinus-elevation-densah-oblique]] | RBH 4–7mm에서 OD-TSFE 가능; 거상 4.42mm | 1년 100% |
-| **case-report** | [[sinus-lift/transcrestal/liu-2018-endoscopically-controlled-flapless-transcrestal-sinus]] | RBH 3.5mm에서도 내시경 보조 TSFE 가능 (특수기법) | 식립 ISQ 72.6 |
+| **case-report** | [[sinus-lift/transcrestal/liu-2018-endoscopically-controlled-flapless-transcrestal-sinus]] | RBH 3.5mm에서도 내시경 보조 TSFE 가능 (특수기법) | ISQ 8주 72.6·12주 76.6 (식립 당일 미보고) |
 | **sr+ma (n=14 RCTs)** | [[sinus-lift/lateral/toledano-2022-short-versus-standard-implants-sinus]] | 단임플란트(≤6mm) = 표준+거상 동등; MBL 더 적음 | 901 implants |
 | **sr+ma (17편, n=1,259 implants)** | [[sinus-lift/lateral/shah-2022-survival-rate-dental-implant-placed]] | 직접법(측방창) vs 간접법(치조정/골절단기·풍선·피에조) **formal head-to-head 생존율 비교** — 96.9%(337개) vs 97.0%(922개), 통계적 유의차 없음 | 6+13 studies, I²=0% |
 | **retrospective (n=11)** | [[sinus-lift/transcrestal/cho-2024-crestal-sinus-augmentation-limited-bone]] | **RBH <3mm에서도 전용 경치조골 키트로 TSFE 가능** — 골높이 2.1→8.8mm(+6.7mm, p<0.001), 천공 건수 미보고, 2단계(CBCT 평균 202일, 치유 평균 225.5일); 기존 "<3mm=측방창 표준" 문턱을 도전하나 소규모·대조군·임플란트 생존데이터 부재 | 서울성모병원 |

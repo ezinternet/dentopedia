@@ -95,7 +95,7 @@ The authors found Anycheck simpler to use regardless of expertise and suggest lo
 ## 6. Related Work
 
 - Al-Jetaily & Al-Dosari (2010): compared Osstell vs Periotest in vitro — this study extends to Anycheck (DCA)
-- Kastel et al. (2019): SmartPeg torque variability affects ISQ reliability — consistent with Osstell inter-examiner variability here
+- Kastel et al. (2019): SmartPeg hand torque of 2–11 Ncm did not change ISQ, so torque does not explain the Osstell inter-examiner variability seen here
 - Chatvaratthana et al. (2017): ISQ correlated with cortical bone thickness — this study deliberately excluded cortical bone to isolate density/length
 - Turkyilmaz & McGlumphy (2008): ISQ increased with bone density — confirmed here in controlled model
 

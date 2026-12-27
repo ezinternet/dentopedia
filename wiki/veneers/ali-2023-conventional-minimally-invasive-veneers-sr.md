@@ -15,19 +15,19 @@ tags: []
 
 ## Three-line Summary
 
-PRISMA systematic review (8 databases, 4 comparative studies included) comparing conventional veneers (CVs, 0.3–1.0 mm) to minimal/no-preparation veneers (MPVs, 0.2–0.5 mm) across esthetics, longevity, periodontal health, microleakage, marginal fit, and color stability.
+PRISMA systematic review (4 studies) comparing conventional veneers (CVs, 0.3–1.0 mm) with minimal or no-preparation veneers (MPVs, 0.2–0.5 mm) on survival, microleakage, marginal fit and color stability.
 
-MPVs demonstrated equal or superior survival rates and longer mean success periods versus CVs, contradicting the review's hypothesis of CV superiority; ultra-thin contact-lens type feldspathic porcelain (0.2–0.3 mm) showed favorable outcomes across most dimensions.
+The survival advantage of MPVs rests on **one clinical dataset** (Smielak et al., 186 veneers in 35 patients, nine years; 100% for MPVs); the other studies are a 4-case series and two laboratory studies on margins and color.
 
-MPVs offer a viable long-term restorative option with clinically meaningful patient advantages (no anesthesia, no temporaries, preserved enamel) when case selection and preparation technique are optimized, though only 4 heterogeneous studies limit definitive conclusions.
+The review itself warns that Smielak et al. is retrospective with possible selection bias, so equal or better survival of MPVs is a plausible signal, not a pooled finding.
 
 ## 세줄요약
 
-PRISMA 체계적 문헌고찰 (8개 데이터베이스, 4편 비교 연구): 통상 비니어(Conventional Veneer, CV; 0.3–1.0 mm)와 최소/무삭제 비니어(Minimally/No-Preparation Veneer, MPV; 0.2–0.5 mm)를 심미성·수명·치주 건강·미세누출·변연적합도·색 안정성 6개 차원에서 비교.
+통상 비니어 (Conventional Veneer, CV; 0.3–1.0 mm)와 최소/무삭제 비니어 (MPV; 0.2–0.5 mm)의 생존·미세누출·변연적합도·색 안정성을 비교한 PRISMA 체계적 고찰(4편).
 
-초박형 contact-lens형 장석질 도재 MPV(0.2–0.3 mm)가 생존율과 성공 기간에서 CV와 동등 이상 — 기존 CV 우위 가설 반박; 미세누출·변연적합도·색 안정성은 술식과 재료에 따라 차이.
+MPV의 생존 우위는 **임상 자료 1편**(Smielak 등, 35명 186개, 9년; MPV 100%)에서만 나온다. 나머지는 4례 증례 시리즈 1편과 변연·색을 본 실험실 연구 2편이다.
 
-MPV는 법랑질 보존·마취 불필요·임시수복 불필요라는 환자 이점이 있으며 증례 선택과 술식 최적화 시 장기적으로 유효한 수복 선택지 — 단, 4편 이질적 연구는 결론 일반화를 제한.
+저자들도 Smielak 자료가 후향적이고 선택 편향 가능성이 있다고 적었다. MPV가 동등 이상이라는 말은 가능성 있는 신호이지 통합 추정치가 아니다.
 
 ## Summary
 
@@ -36,7 +36,7 @@ Ali (2023) conducted a PRISMA-compliant systematic review using 8 databases (Pub
 ## Key Contributions
 
 - Synthesized comparative evidence for CV vs MPV across 6 clinical outcome dimensions
-- Refuted the prior assumption of CV superiority: MPVs showed equal or better outcomes in survival and longevity
+- Reports better survival and longevity for MPVs, based on one clinical dataset (Smielak et al., 186 veneers, 35 patients, nine years)
 - Defined thickness criteria: MPV 0.2–0.5 mm (feldspathic) vs CV 0.3–1.0 mm; ultra-thin MPV 0.2–0.3 mm
 - Highlighted no-anesthesia and no-temporary advantages of genuine MPVs
 - Identified feldspathic porcelain as the substrate of choice for true ultra-thin MPVs
@@ -56,8 +56,8 @@ Ali (2023) conducted a PRISMA-compliant systematic review using 8 databases (Pub
 
 | Outcome Domain | Conventional Veneer | Minimal/No-Prep Veneer |
 |---|---|---|
-| Survival rate | Baseline | Higher (MPV advantage) |
-| Mean success period | Baseline | Extended (MPV advantage) |
+| Survival rate | Lower | Higher — one clinical study only (100% MPV, nine years) |
+| Mean success period | Shorter | Longer — same single study |
 | Microleakage | Varies by technique | Favorable in some MPV studies |
 | Marginal fit | Depends on preparation | Acceptable for ultra-thin types |
 | Color stability | Material-dependent | Feldspathic MPV maintains integrity |
@@ -66,7 +66,8 @@ Ali (2023) conducted a PRISMA-compliant systematic review using 8 databases (Pub
 
 - **Preparation thickness**: MPV 0.2–0.5 mm; CV 0.3–1.0 mm; contact-lens MPV 0.2–0.3 mm
 - **Substrate of choice for MPV**: feldspathic porcelain (allows ultrathin fabrication, HF-etchable)
-- **Limitations**: 4 studies only; heterogeneous methodologies; genuine no-prep evidence scarce
+- **Inconsistency in the review**: Table 2 labels Smielak et al. "in vitro" with 186 patients, while Table 3 and the Discussion describe 186 veneers in 35 patients followed clinically.
+- **Limitations**: 4 studies only (one case series of 4, one clinical cohort, two laboratory studies); heterogeneous methodologies; genuine no-prep evidence scarce
 
 ## Related Papers
 

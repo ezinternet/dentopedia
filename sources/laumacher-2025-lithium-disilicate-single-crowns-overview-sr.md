@@ -1,6 +1,6 @@
 ---
 title: "Clinical outcomes and complications of tooth- and implant-supported lithium (di)silicate based single crowns: an overview of systematic reviews"
-authors: Harald Laumacher, Konstantin J. Scholz, Helge Knüttel, Martin Rosentritt
+authors: Harald Laumbacher, Konstantin J. Scholz, Helge Knüttel, Martin Rosentritt
 year: 2025
 doi: 10.1016/j.jdent.2025.106004
 category: ['prosthetic-materials']
@@ -11,23 +11,23 @@ source_collection: external
 
 ## Three-line Summary
 
-리튬 디실리케이트 단일치 보철(치아·임플란트
+Overview of 28 systematic reviews (65 primary clinical studies) on tooth- and implant-supported lithium (di)silicate single crowns.
 
-지지) 임상 결과 SR들에
+Survival of tooth-supported crowns was 95.5–100% below 3 years, 93.8–100% at 3–5 years and 83.5–100% beyond 5 years; implant-supported crowns reached 79.7–100% at 3–5 years, with a single long-term study at 93.8%.
 
-대한 개요 고찰(umbrella review).
+Veneered crowns chipped about twice as often as monolithic ones in two clinical studies, while one meta-analysis of implant crowns found the difference clinically irrelevant; long-term data remain limited.
 
 ## 세줄요약
 
-리튬 디실리케이트 단일치 보철(치아·임플란트
+치아지지·임플란트지지 리튬 (디)실리케이트 단관에 관한 체계적 고찰 28편(1차 임상연구 65편)의 개요.
 
-지지) 임상 결과 SR들에
+치아지지 생존율은 3년 미만 95.5–100%, 3–5년 93.8–100%, 5년 초과 83.5–100%였다. 임플란트지지는 3–5년 79.7–100%였고 장기 자료는 1편(93.8%)뿐이다.
 
-대한 개요 고찰(umbrella review).
+베니어형은 단일구조보다 칩핑이 약 2배였으나(임상 2편), 임플란트 단관 메타분석 1편에서는 차이가 임상적으로 무의미했다. 장기 근거는 제한적이다.
 
 ## 1. Document Information
 - **Title**: Clinical outcomes and complications of tooth- and implant-supported lithium (di)silicate based single crowns: an overview of systematic reviews
-- **Authors**: Harald Laumacher, Konstantin J. Scholz, Helge Knüttel, Martin Rosentritt
+- **Authors**: Harald Laumbacher, Konstantin J. Scholz, Helge Knüttel, Martin Rosentritt
 - **Year**: 2025
 - **Journal**: Journal of Dentistry
 - **DOI**: 10.1016/j.jdent.2025.106004
@@ -35,15 +35,17 @@ source_collection: external
 - **Category**: prosthetic-materials
 
 ## 2. Key Contributions
-- 치아 지지 LD 단관 5년 생존율 95–98%
-- 임플란트 지지 LD 단관: 기계적 합병증(chipping) 빈도 치아 지지보다 낮음
-- 단일층(monolithic) LD: veneering 필요 없어 기계적 강도 유리
+
+- Tooth-supported survival: 95.5–100% (< 3 y), 93.8–100% (3–5 y), 83.5–100% (> 5 y)
+- Implant-supported survival: 100% (< 3 y), 79.7–100% (3–5 y), 93.8% (> 5 y, one study)
+- Veneered chipping about twice that of monolithic in two clinical studies; clinically irrelevant in one implant meta-analysis
 
 ## 3. Methodology and Architecture
 기존 SR들에 대한 포괄적 검색 및 질적 합성.
 
 ## 4. Key Results and Benchmarks
-LD 전관 5년 생존율 약 96–98%. Chipping: veneer 방식 더 많음. 임플란트 지지 LD 근거 증가 중.
+
+See section 2. Long-term success on teeth 71.0–86.4%; antagonist enamel wear minimal.
 
 ## 5. Limitations and Future Work
 포함 SR들의 이질성; 장기(>10년) 자료 부족.

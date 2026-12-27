@@ -15,7 +15,7 @@ text_filename: mtalsi-2026-pulpotomy-symptomatic-irreversible-pulpitis-mature-um
 
 ## Why Ingested
 
-기존 [[wiki/endodontics/vpt/aapd-2025-vital-pulp-therapy-permanent-teeth-guideline]]가 증상성 비가역 치수염(symptomatic irreversible pulpitis)에서도 치수절단술(pulpotomy)을 선택적으로 고려할 수 있다고 명시했으나, 그 근거의 강건성(evidence robustness)은 불명확했다. 본 umbrella review(Mtalsi 2026)는 2018–2022년 사이 발표된 11편의 체계적 문헌고찰(SR)을 AMSTAR 2로 메타평가하여, 그 근거 대부분이 "critically low"~"low" 품질(moderate 1편)임을 드러내 신중한 해석을 요구한다. 재료 위계(Biodentine·MTA·CEM > CH)는 [[wiki/endodontics/vpt/fasoulas-2023-pulpotomy-direct-pulp-capping-sr-ma]]의 베이지안 네트워크 메타분석 결론과 일치해 이를 보강한다.
+기존 [[wiki/endodontics/vpt/aapd-2025-vital-pulp-therapy-permanent-teeth-guideline]]가 증상성 비가역 치수염(symptomatic irreversible pulpitis)에서도 치수절단술(pulpotomy)을 선택적으로 고려할 수 있다고 명시했으나, 그 근거의 강건성(evidence robustness)은 불명확했다. 본 umbrella review(Mtalsi 2026)는 2018–2022년 사이 발표된 11편의 체계적 문헌고찰(SR)을 AMSTAR 2로 메타평가하여, 그 근거 대부분이 "critically low"~"low" 품질(moderate 1편)임을 드러내 신중한 해석을 요구한다. 재료 위계(Biodentine·MTA·CEM > CH)는 [[wiki/endodontics/vpt/fasoulas-2023-pulpotomy-direct-pulp-capping-sr-ma]]의 쌍별 분석(MTA > CH, 성숙치 OR 3.34)과 MTA 부분에서 방향이 같다.
 
 ## Three-line Summary
 Umbrella review (PRISMA/PROSPERO CRD42024500772, Cureus 2026) of 11 systematic reviews (2018–2022, from 332 initial hits) on pulpotomy for symptomatic irreversible pulpitis in mature permanent teeth, appraised with AMSTAR 2.
@@ -69,7 +69,7 @@ Umbrella review(PRISMA/PROSPERO CRD42024500772, Cureus 2026): 332편 중 선별�
 
 ## 6. Related Work
 - Aligns with AAE (2021) and European Society of Endodontology (ESE, 2019) recommendations recognizing pulpotomy as viable under well-defined clinical conditions — see [[wiki/endodontics/vpt/aapd-2025-vital-pulp-therapy-permanent-teeth-guideline]] for the most recent (2025) consensus guideline extending this to permanent-tooth VPT broadly.
-- Material hierarchy (Biodentine/MTA/CEM > CH) is corroborated by the Bayesian network meta-analysis in [[wiki/endodontics/vpt/fasoulas-2023-pulpotomy-direct-pulp-capping-sr-ma]].
+- Material hierarchy (Biodentine/MTA/CEM > CH) is corroborated for MTA vs CH only by the pairwise meta-analysis (no network analysis was possible) in [[wiki/endodontics/vpt/fasoulas-2023-pulpotomy-direct-pulp-capping-sr-ma]].
 - Complements single-study prospective data on MTA pulpotomy in mature adult teeth, e.g. [[wiki/endodontics/vpt/taha-2017-mta-pulpotomy-mature-permanent-carious]].
 
 ## 7. Glossary

@@ -79,4 +79,4 @@ Lack of control groups, small samples, retrospective DOAC evidence, few acenocou
 - [[drug/anticoagulants/moldovan-2023-anticoagulant-oral-surgery-bleeding-sr]] — SR reaching the same continue-plus-local-hemostasis conclusion
 - [[drug/anticoagulants/madrid-2009-anticoagulants-oral-implant-therapy-sr]] — earlier SR on continuing oral anticoagulants for implants and extractions
 - [[drug/anticoagulants/dou-2025-bleeding-dentoalveolar-doac-vka-sr-ma]] — SR+MA quantifying DOAC/VKA bleeding versus controls, consistent with the guideline's raised-risk DOAC statement
-- [[drug/anticoagulants/inchingolo-2024-anticoagulation-therapy-dental-practice-sr]] — uses a looser INR threshold (3.5) than this guideline's 2.2/3 statements
+- [[drug/anticoagulants/inchingolo-2024-anticoagulation-therapy-dental-practice-sr]] — cites one study that suggested a temporary INR target of 3.0 or 4.0; it sets no cut-off of its own

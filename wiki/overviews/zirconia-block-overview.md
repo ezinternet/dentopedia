@@ -164,7 +164,7 @@ Clinical translation: choose block grade by indication (posterior high-load → 
 | 이갈이 환자 | grade 무관 monolithic + 교합 보호 | 베니어(칩핑) | 임상 판단 (Leitão 2022는 교합 보호·grade별 비교 근거 아님) |
 
 - **두께가 grade보다 앞선다**: grade별 제조사 권장 최소 두께를 먼저 확보한다. 종전에 인용한 "공통 1.5mm·<1mm 파절 급증"은 원문([[dental-materials/ali-2023-cadcam-restoration-failure-reasons-sr-ma]])에 없어 삭제했다(2026-12-23).
-- **접착은 grade 불변**: 50µm Al₂O₃ 분사 + MDP 프라이머 + 레진 시멘트(APC). 5Y(cubic)도 MDP 반응성 유지([[dental-materials/zirconia/comba-2021-chemical-bonding-cubic-zirconia]]). SOP 상세는 [[overviews/dental-materials-decision-ladder]] 위임. [확인]
+- **접착은 grade 불변**: 50µm Al₂O₃ 분사 + MDP 프라이머 + 레진 시멘트(APC). 단 큐빅 지르코니아에서는 시험한 접착법 4종 모두 10,000회 열순환 후 강도가 유의하게 떨어졌다([[dental-materials/zirconia/comba-2021-chemical-bonding-cubic-zirconia]]). SOP 상세는 [[overviews/dental-materials-decision-ladder]] 위임. [확인]
 - **박형 부분피개**: 초박형 0.5mm 멀티레이어는 크라운보다 부분피개가 유리하나 크라운은 ≥1.0mm 필요([[inlay/spitznagel-2025-multilayer-zirconia-partial-coverage-fatigue]]). [확인 — in-vitro]
 
 ### 근거 한계 · 미검증
@@ -200,7 +200,7 @@ Clinical translation: choose block grade by indication (posterior high-load → 
 - [[dental-materials/zirconia/chopra-2024-mechanical-characteristics-zirconia-dentistry]] — 변태강화·LTD·피로 기전
 - [[prosthetic-materials/waldecker-2026-multilayer-zirconia-rbfpd-load-bearing]] — 멀티레이어 네스팅·하중 지지능
 - [[dental-materials/ali-2023-cadcam-restoration-failure-reasons-sr-ma]] — CAD/CAM 수복물 5·10년 생존·성공률(두께 자료 없음)
-- [[dental-materials/zirconia/comba-2021-chemical-bonding-cubic-zirconia]] — 5Y MDP 결합
+- [[dental-materials/zirconia/comba-2021-chemical-bonding-cubic-zirconia]] — 큐빅 지르코니아 접착 내구성(열순환)
 - [[inlay/spitznagel-2025-multilayer-zirconia-partial-coverage-fatigue]] — 박형 멀티레이어 두께×피로
 
 ### Related overviews

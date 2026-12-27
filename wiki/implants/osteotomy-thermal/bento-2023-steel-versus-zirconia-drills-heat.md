@@ -15,22 +15,22 @@ tags: [zirconia-drill, steel-drill, heat-generation, drill-material, systematic-
 
 ## Three-line Summary
 
-SR+MA (10 in vitro studies, PRISMA; inverse-variance pooling) comparing zirconia (Zr) vs stainless-steel (SS) implant drills on bone temperature variation during osteotomy preparation.
+Systematic review and meta-analysis (10 in vitro studies, 4 pooled) comparing zirconia and stainless-steel implant drills on bone temperature variation during osteotomy.
 
-Zirconia drills produced significantly lower bone temperature variation than stainless-steel drills across pooled in vitro data; the difference is statistically significant though all evidence is in vitro.
+Pooled mean difference was 0.50 °C in favor of zirconia (95% CI 0.11–0.90, P = 0.01, I² = 0%); of the 10 studies, 3 favored zirconia, 5 found no difference and 2 favored steel.
 
-This material-pair signal qualifies (rather than contradicts) the broader chakraborty-2024 "drill material inconclusive" SR — both conclusions are compatible — but clinical translation requires zirconia drill fracture toughness and wear data before adoption.
+A half-degree difference is statistically significant but too small to choose a drill by; durability of zirconia drills was not settled and all data are in vitro.
 
 ## 세줄요약
 
-SR+MA(Saudi Dent J 2024, PRISMA, 10편 in vitro): 지르코니아(Zr) drill vs 스테인리스스틸(SS) drill의 골내 온도 변화를 역분산(Inverse-variance) 풀링으로 비교.
+지르코니아 드릴과 스테인리스강 드릴의 골 온도 변화를 비교한 체계적 고찰·메타분석(in vitro 10편, 이 중 4편만 통합).
 
-지르코니아 drill이 SS drill보다 골내 온도 변화 유의하게 낮음(풀링 후 통계적 유의); 모든 근거는 in vitro.
+통합 평균차는 지르코니아 쪽이 0.50 °C 낮았다(95% CI 0.11–0.90, P = 0.01, I² = 0%). 개별 10편은 지르코니아 유리 3편, 차이 없음 5편, 강 드릴 유리 2편으로 갈린다.
 
-chakraborty-2024의 "drill 재질 결론 불가"와 양립 가능한 특정 material pair 신호 — 임상 적용 전 지르코니아 drill의 파절 강도·마모 거동 별도 검토 필요.
+0.5 °C 차이는 통계적으로 유의하지만 드릴 선택 근거로는 작다. 지르코니아 드릴 내구성은 정리되지 않았고 모두 in vitro 자료다.
 
 ## Summary
-Ten in vitro studies comparing zirconia vs stainless-steel implant drills were pooled by inverse-variance meta-analysis. Zirconia drills produced significantly lower bone temperature variation than steel drills during implant site preparation. The result is in apparent tension with the broader chakraborty-2024 SR conclusion that "drill material vs heat" is inconclusive — but the disagreement narrows when restricted to this specific material pair under in vitro conditions.
+Ten in vitro studies compared zirconia with stainless-steel implant drills; four had enough data for the fixed-effect meta-analysis. Zirconia drills produced a 0.50 °C lower bone temperature variation. The result is in apparent tension with the broader chakraborty-2024 SR conclusion that "drill material vs heat" is inconclusive — but the disagreement narrows when restricted to this specific material pair under in vitro conditions.
 
 ## Key Contributions
 Quantitative pooled estimate for a specific drill-material question (Zr vs SS) — provides the meta-analytic anchor missing from the broader chakraborty SR.
@@ -38,16 +38,17 @@ Quantitative pooled estimate for a specific drill-material question (Zr vs SS) �
 ## Methodology
 - PRISMA-compliant SR + meta-analysis.
 - PubMed/MEDLINE, Embase, Cochrane through January 2023.
-- 10 in vitro studies included.
+- 10 in vitro studies included, 4 pooled.
 - JBI critical appraisal for quasi-experimental studies.
 - Inverse-variance pooling of bone temperature variation.
 
 ## Results
-- Pooled effect: Zr drill < SS drill bone ΔT, statistically significant.
+- Pooled effect (4 studies): Zr drill lower by 0.50 °C (95% CI 0.11–0.90; P = 0.01; I² = 0%, fixed effect).
+- Individual studies: 3 favor zirconia, 5 show no difference, 2 favor steel.
 - All evidence in vitro; clinical translation limited.
 
 ## Clinical Implications
-- 동일 디자인·동일 marrow조건에서 재질만 비교했을 때 zirconia가 thermal 면에서 우수 가능성. 단, 임상 적용 시 zirconia drill의 fracture toughness, 비용, 마모 거동, 재사용성 별도 검토 필요.
+- 동일 디자인·동일 marrow조건에서 재질만 비교했을 때 zirconia가 약 0.5 °C 낮음 — 임상적으로 의미 있는 크기로 보기 어렵다. [추론] 또한 임상 적용 시 zirconia drill의 fracture toughness, 비용, 마모 거동, 재사용성 별도 검토 필요.
 - chakraborty-2024와 충돌이 아니라 — chakraborty는 일반 "material" 불가, 본 연구는 specific pair에서 유의. 두 결론 양립 가능.
 - in vivo 검증 부재 — 임상 의사결정의 단일 근거로 사용 부적절.
 

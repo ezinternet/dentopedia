@@ -61,7 +61,7 @@ Two common misjudgments: "veneered ceramic is esthetically superior" (monolithic
 | Spine paper | Evidence | Key finding |
 |---|---|---|
 | [[prosthetic-materials/pjetursson-2026-metal-ceramic-all-ceramic-crowns-survival-sr-ma]] | sr+ma (64편 11,560 crowns) | 단일체 LDS 5y 98.5% (최고). Zr·PFM 97.1%. 단일체 > 베니어 (chipping↓) |
-| [[prosthetic-materials/laumacher-2025-lithium-disilicate-single-crowns-overview-sr]] | sr | LDS 5y 95-98%. 임플란트 지지 LDS 근거 증가 |
+| [[prosthetic-materials/laumacher-2025-lithium-disilicate-single-crowns-overview-sr]] | sr | 치아지지 LDS 3–5y 93.8–100%, >5y 83.5–100%. 임플란트지지 3–5y 79.7–100% |
 | [[prosthetic-materials/tajti-2023-monolithic-zirconia-metal-ceramic-implant-crowns-sr-ma]] | sr+ma | 구치부 임플란트 단관 — 단일체 Zr vs PFM 도재 치핑 OR 0.17 (Zr 우위) |
 | [[prosthetic-materials/gseibat-2025-zirconia-metal-ceramic-posterior-5year-rct]] | rct (5y) | 디지털 Zr vs PFM 후방 — 생존 동등, Zr 칩핑 없음 |
 | [[prosthetic-materials/hosseini-2022-zirconia-metal-implant-premolar-5year-rct]] | rct (5y) | 소구치 임플란트 — Zr-based vs metal-based 동등, Zr 칩핑 없음 |

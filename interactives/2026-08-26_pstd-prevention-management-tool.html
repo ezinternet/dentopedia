@@ -325,7 +325,7 @@ h1 { font-size: 20px; font-weight: 700; margin-bottom: 2px; color: var(--accent)
     <!-- Smoke alert -->
     <div class="smoke-alert" id="smokeAlert">
       <p>⛔ <strong>현재 흡연 — 식립 ≥6개월 전 금연 강력 권고</strong><br>
-      Caggiano 2022 SR: 금연 효과는 시간 의존; ≥6mo 금연이 peri-implant 결과 개선. 금연 거부 시 수술 보류 또는 강화 SPT 계획.
+      6개월은 운영 기준이며 기간을 검증한 보유 근거는 없음. 한국 전국 코호트(Kim 2026): 실패 HR 현재흡연 1.59, 과거흡연 1.16(비유의). 금연 거부 시 수술 보류 또는 강화 SPT 계획.
       </p>
     </div>
 
@@ -385,7 +385,7 @@ h1 { font-size: 20px; font-weight: 700; margin-bottom: 2px; color: var(--accent)
         <div class="badge teal">CTG+IIP → midfacial 퇴축 0.41 mm 감소 (Seyssens 2021)</div>
         <div class="badge blue">VST PES 12.78 vs GBR 11.56 p=0.03 (Ebrahim 2026)</div>
         <div class="badge purple">KT 증대 3–4 mm (FGG/CTG, Thoma 2018 SR+MA)</div>
-        <div class="badge green">금연 ≥6mo → peri-implant 결과 개선 (Caggiano 2022)</div>
+        <div class="badge green">금연 권고 — 과거흡연자 실패 HR 1.16, 비유의 (Kim 2026)</div>
         <div class="badge orange">KMW &lt;2mm → 퇴축 eOR 4.05 · mPI eOR 5.34 · MBL eOR 1.852 (Sabri 2025 umbrella · BoP/PD: NS)</div>
         <div class="badge">KMW ≥2mm 보호 — 10편 SR 전체 일관 (Fathi 2025 umbrella, narrative)</div>
       </div>
@@ -513,7 +513,7 @@ function buildProtocol(tier, timing, socketType, ktw, biotype, bone, smoking) {
     items.push(protoItem('mod', '📋', '식립 전', pre));
   } else {
     let pre = '<strong>식립 전 FGG 강력 권고</strong> — KT 증대 4–8주 후 식립.';
-    if (smoking === 'current') pre += ' <strong>금연 ≥6개월 필수</strong> (Caggiano 2022).';
+    if (smoking === 'current') pre += ' <strong>금연 ≥6개월 권고</strong> (운영 기준).';
     if (sysFlags.has('dm')) pre += ' HbA1c 7.0% 미만 조절 후 식립.';
     items.push(protoItem('high', '📋', '식립 전', pre));
   }

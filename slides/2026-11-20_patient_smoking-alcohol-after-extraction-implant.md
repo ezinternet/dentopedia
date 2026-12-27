@@ -9,7 +9,7 @@ source_wiki:
   - wiki/overviews/smoking-tobacco-periodontal-implant-overview.md
   - wiki/overviews/alcohol-extraction-implant-surgery-risk-overview.md
   - wiki/implants/survival/naseri-2020-smoking-levels-implant-failure-sr-ma.md
-  - wiki/implants/survival/caggiano-2022-smoking-cessation-periodontal-peri-implant-sr.md
+  - wiki/implants/survival/kim-2026-association-between-smoking-and-the.md
   - wiki/oral-surgery/heng-2007-smoking-postextraction-complications-female-inmates.md
   - wiki/implants/survival/boroomand-2026-alcohol-consumption-dental-implant-failure-sr-ma.md
   - wiki/implants/survival/doring-2025-postoperative-abstinence-restores-osseointegration.md
@@ -88,8 +88,8 @@ lang: ko
 
 # 줄이기보다 **끊는 것**이 답입니다
 
-담배를 **끊은 분들**은 임플란트 실패와 뼈 손실이
-**피우지 않는 분들 수준으로 줄어들었습니다.**
+담배를 **끊은 분들**의 임플란트 실패 위험은
+**피우지 않는 분들과 뚜렷한 차이가 없었습니다.**
 
 - 줄이기만 해도 도움은 되지만, 가장 큰 효과는 금연입니다
 - 수술은 금연을 시작하기 좋은 계기입니다
@@ -97,7 +97,7 @@ lang: ko
 > 금연 도움이 필요하시면 말씀해 주세요. 보건소 금연클리닉도 안내해 드립니다.
 
 <!--
-근거: Caggiano 2022 SR — 전향 연구에서 금연 시 실패율·MBL이 비흡연자 수준으로 감소. 과거 흡연력에 따른 개인 위험은 남을 수 있음.
+근거: Kim 2026 한국 전국 코호트(23,573명, 관찰연구) — 임플란트 실패 HR 현재흡연 1.59(1.20–2.09), 과거흡연 1.16(0.94–1.45, 비유의). (2026-12-27 정정: 이전에 인용한 Caggiano 2022에는 임플란트 자료가 없음)
 금연클리닉 안내 문구는 병원 실정에 맞게 수정하세요.
 -->
 

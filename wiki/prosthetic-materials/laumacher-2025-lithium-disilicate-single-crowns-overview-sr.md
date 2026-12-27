@@ -1,6 +1,6 @@
 ---
-title: "Clinical outcomes of lithium (di)silicate single crowns: overview of systematic reviews"
-authors: Harald Laumacher, Konstantin J. Scholz, Helge Knüttel, Martin Rosentritt
+title: "Clinical outcomes and complications of tooth- and implant-supported lithium (di)silicate based single crowns: an overview of systematic reviews"
+authors: Harald Laumbacher, Konstantin J. Scholz, Helge Knüttel, Martin Rosentritt
 year: 2025
 date: 2025-01-01
 doi: 10.1016/j.jdent.2025.106004
@@ -15,33 +15,35 @@ tags: []
 
 ## Three-line Summary
 
-Umbrella review of systematic reviews (Journal of Dentistry 2025) synthesizing clinical outcomes of tooth- and implant-supported lithium disilicate (LD) single crowns from multiple prior SRs.
+Overview of 28 systematic reviews (65 primary clinical studies) on tooth- and implant-supported lithium (di)silicate single crowns.
 
-Tooth-supported LD single crowns showed 5-year survival of 95–98%; monolithic LD eliminates veneering-related chipping, and implant-supported LD evidence is growing with outcomes comparable to conventional ceramics.
+Survival of tooth-supported crowns was 95.5–100% below 3 years, 93.8–100% at 3–5 years and 83.5–100% beyond 5 years; implant-supported crowns reached 79.7–100% at 3–5 years, with a single long-term study at 93.8%.
 
-LD is a reliable first-choice material for single crowns; monolithic design is preferred to avoid chipping complications, though implant-supported LD evidence remains more limited than tooth-supported data.
+Veneered crowns chipped about twice as often as monolithic ones in two clinical studies, while one meta-analysis of implant crowns found the difference clinically irrelevant; long-term data remain limited.
 
 ## 세줄요약
 
-기존 체계적 문헌고찰들을 종합한 개요 리뷰(Journal of Dentistry 2025)로, 치아지지 및 임플란트지지 리튬 디실리케이트(Lithium Disilicate, LD) 단단관의 임상 결과를 정리.
+치아지지·임플란트지지 리튬 (디)실리케이트 단관에 관한 체계적 고찰 28편(1차 임상연구 65편)의 개요.
 
-치아지지 LD 단단관 5년 생존율 95–98%; 모놀리식 LD는 베니어 관련 칩핑을 제거하며, 임플란트지지 LD 근거도 증가하여 기존 세라믹과 유사한 결과.
+치아지지 생존율은 3년 미만 95.5–100%, 3–5년 93.8–100%, 5년 초과 83.5–100%였다. 임플란트지지는 3–5년 79.7–100%였고 장기 자료는 1편(93.8%)뿐이다.
 
-LD는 단단관의 신뢰할 만한 1차 선택 재료이며 모놀리식 디자인이 권장되나, 임플란트지지 LD의 장기 근거는 치아지지보다 부족함.
+베니어형은 단일구조보다 칩핑이 약 2배였으나(임상 2편), 임플란트 단관 메타분석 1편에서는 차이가 임상적으로 무의미했다. 장기 근거는 제한적이다.
 
 ## Summary
 Umbrella review synthesizing systematic reviews on clinical outcomes of tooth- and implant-supported lithium disilicate single crowns.
 
 ## Key Contributions
-- Tooth-supported LD single crowns: 5-year survival 95–98% across studies
-- Implant-supported LD crowns: lower chipping than veneered options; evidence growing
-- Monolithic LD: mechanically superior to feldspathic veneered ceramics
+
+- Tooth-supported survival: 95.5–100% (< 3 y), 93.8–100% (3–5 y), 83.5–100% (> 5 y); one life-table analysis gives 97.9% at 5 y and 96.7% at 11 y.
+- Implant-supported survival: 100% (< 3 y), 79.7–100% (3–5 y), 93.8% (> 5 y, one study).
+- Monolithic designs reduce, but do not remove, chipping.
 
 ## Methodology
 Systematic search of existing systematic reviews.
 
 ## Results
-LD crowns perform excellently at 5 years. Monolithic single-layer LD eliminates veneering-related chipping. Implant-supported LD: comparable outcomes to conventional ceramics.
+
+Excellent short- and medium-term survival on teeth and implants, close to metal-ceramic crowns, with minimal antagonist enamel wear. Common technical problems are fracture (chipping or bulk) and loss of retention; implant crowns add screw or abutment loosening. Long-term success on teeth ranged from 71.0% to 86.4%.
 
 ## Related Papers
 - [[dental-materials/ceramic/almashaan-2023-lithium-disilicate-survival-sr]] — related

@@ -30,7 +30,7 @@ relations:
 > - **"픽스쳐의 강성"이 아니다.** 티타늄의 탄성계수는 식립 당일이나 6개월 뒤나 동일한데 ISQ는 그 사이 올라간다. ISQ를 움직이는 것은 픽스쳐가 아니라 **임플란트-골 시스템의 굽힘 강성(bending stiffness)** 이다.
 > - **강성의 3분해** (Debruyne 2017): 임플란트-스마트펙(SmartPeg) 복합체 강성 / 주변골 강성 / 골-임플란트 계면 강성. 임상 공명주파수분석(Resonance Frequency Analysis, RFA)에서 변하는 것은 뒤의 둘뿐이다.
 > - **ISQ 결정 3대 인자** (Sennerby 2008): 골의 기계적 특성 / 임플란트-골 접촉 강도 / 유효 노출 길이(Effective Length, EL). EL↑ → ISQ↓. 셋 중 어느 것도 "티타늄이 얼마나 단단한가"가 아니다.
-> - **주파수 ≠ 진폭 (이 페이지의 중심 명제).** 공진주파수가 높다는 것은 더 **빠르게** 진동한다는 뜻이지 더 **많이** 흔들린다는 뜻이 아니다. Bhandarkar 2023의 2자유도(2-DOF) 모델은 강성↑ → 공진주파수↑ **그리고 공진점 미세변위(micro-displacement)↓** 를 동시에 낸다 — 단단한 임플란트는 **빠르고 작게** 떨고, 무른 임플란트는 **느리고 크게** 흔들린다.
+> - **주파수 ≠ 진폭 (이 페이지의 중심 명제).** 공진주파수가 높다는 것은 더 **빠르게** 진동한다는 뜻이지 더 **많이** 흔들린다는 뜻이 아니다. 측방력 벤치 실험(Pagliani 2013·Sennerby 2015)에서 ISQ가 높을수록 측방 변위가 **작았다** — 단단한 임플란트는 **빠르고 작게** 떨고, 무른 임플란트는 **느리고 크게** 흔들린다.
 > - **실측 대역** (Debruyne 2017): 공명주파수(Resonance Frequency, RF) 약 5.0 kHz(저 ISQ Straumann) ~ 8.6 kHz(고 ISQ Ankylos). 초당 5,000~8,600회 왕복 — 눈에도 손끝에도 감지되지 않는다. ISQ 측정이 "흔들어보기"와 근본적으로 다른 검사인 이유.
 > - **ISQ는 kHz가 아니다.** Osstell 비공개 4차 다항식 `ISQ = e·f⁴ + d·f³ + c·f² + b·f + a`로 변환한 값(계수는 영업비밀)이므로 "ISQ 1점 = 몇 Hz" 같은 선형 환산은 성립하지 않는다. 단 레이저 도플러 진동측정법(Laser Doppler Vibrometry, LDV)으로 RF를 독립 포착해 같은 알고리즘에 넣은 값이 기기 직접값과 r=0.990 — **변환 알고리즘 자체는 검증되었다** (Debruyne 2017).
 > - **기전이 설명하는 관찰 ① — 치조정 지배**: 치조정 피질골 두께 r=0.885, 6·9 mm 깊이와 해면골은 전 깊이 무상관 (Chatvaratthana 2017, 전향 n=19). 굽힘 강성은 지지점 근처가 지배하기 때문이며, 원 논문 스스로 "RFA는 전체 골량이 아니라 변연골 강성을 잰다"로 결론한다.
@@ -47,7 +47,7 @@ Mechanism synthesis of 4 spine papers (Meredith 1996 origin in-vitro/in-vivo; Se
 
 The chain is stiffness → resonance frequency → ISQ, but the stiffness is that of the implant–bone *system* (Debruyne's three entities: implant–SmartPeg complex, surrounding bone, bone–implant interface; Sennerby's three determinants: bone mechanical properties, implant–bone contact strength, effective length), never the titanium fixture's own modulus — which does not change while ISQ climbs; measured RF runs ~5.0–8.6 kHz and is converted to ISQ by a proprietary 4th-order polynomial validated at r=0.990 against independent laser-Doppler capture.
 
-Frequency is not amplitude: a higher resonance frequency means faster vibration, and Bhandarkar's model shows stiffer systems simultaneously exhibit *lower* micro-displacement at the resonance peak — so ISQ must never be read as a mobility test (Nedir 2004: Osstell could not reliably identify mobile implants; stability determinable only at ISQ ≥47).
+Frequency is not amplitude: a higher resonance frequency means faster vibration, and bench tests show implants with higher ISQ move *less* under a lateral force (Pagliani 2013, Sennerby 2015) — so ISQ must never be read as a mobility test (Nedir 2004: Osstell could not reliably identify mobile implants; stability determinable only at ISQ ≥47).
 
 ## 세줄요약
 
@@ -55,7 +55,7 @@ Frequency is not amplitude: a higher resonance frequency means faster vibration,
 
 사슬은 강성 → 공명주파수 → ISQ이나 그 강성은 임플란트-골 **시스템**의 것이지(Debruyne 3분해: 임플란트-SmartPeg 복합체·주변골·골-임플란트 계면 / Sennerby 3대 인자: 골 기계적 특성·임플란트-골 접촉 강도·유효 노출 길이) 티타늄 픽스쳐 자체의 탄성계수가 아니다 — 후자는 ISQ가 상승하는 동안 변하지 않는다; 실측 RF는 약 5.0–8.6 kHz이고 비공개 4차 다항식으로 ISQ 변환되며 그 알고리즘은 독립 레이저 포착 대비 r=0.990으로 검증되었다.
 
-주파수는 진폭이 아니다 — 공진주파수가 높다는 것은 빠른 진동을 뜻하며, Bhandarkar 모델에서 강성이 높은 시스템은 공진점 미세변위가 오히려 **더 작다**; 따라서 ISQ를 동요도 검사로 읽으면 안 된다 (Nedir 2004: Osstell은 동요 임플란트를 신뢰성 있게 감별 못함, 안정성 판정은 ISQ ≥47에서만 가능).
+주파수는 진폭이 아니다 — 공진주파수가 높다는 것은 빠른 진동을 뜻하며, 벤치 실험에서 ISQ가 높은 임플란트는 측방력에 오히려 **덜 움직였다**(Pagliani 2013, Sennerby 2015); 따라서 ISQ를 동요도 검사로 읽으면 안 된다 (Nedir 2004: Osstell은 동요 임플란트를 신뢰성 있게 감별 못함, 안정성 판정은 ISQ ≥47에서만 가능).
 
 ## Summary
 
@@ -67,7 +67,7 @@ The clinical payoff is not academic. Three of the ladder's headline observations
 
 **Stiffness → resonance frequency → ISQ.**
 
-For a mass–spring system the natural frequency rises with stiffness `k` and falls with mass `m` (`f = (1/2π)√(k/m)`). Bhandarkar 2023 instantiates exactly this for a dental implant as a **2-degree-of-freedom mass–spring–damper model**, with `k` and `c` derived from finite element analysis (FEA) of an implant embedded in cortical + trabecular bone, swept 5–15 kHz in MATLAB with FFT extraction of the resonance peak. The model recovers a clinically typical implant's resonance frequency inside that band and reproduces the clinical observation: better bone quality and higher bone-to-implant contact (BIC) → higher resonance frequency → higher ISQ.
+For a mass–spring system the natural frequency rises with stiffness `k` and falls with mass `m` (`f = (1/2π)√(k/m)`). Bhandarkar 2023 instantiates exactly this for a dental implant as a **2-degree-of-freedom mass–spring–damper model**, with `k` and `c` derived from finite element analysis (FEA) of an implant embedded in cortical + trabecular bone, swept 5–15 kHz in MATLAB with FFT extraction of the resonance peak. The model gives resonance at 7028 Hz (angular) and 9248 Hz (translational), inside the published range. It used one fixed set of stiffness values, so it does not itself test how frequency changes with bone quality (corrected 2026-12-27).
 
 Meredith 1996 established the same chain empirically and is its origin: implants embedded in self-curing PMMA and measured *during polymerisation* showed resonance frequency **rising as the surrounding material stiffened** — a bench proxy for bone maturation — with in-vivo measurements correlating well with the in-vitro data.
 
@@ -93,7 +93,7 @@ This is the distinction the whole page exists to make, and it is the one clinici
 
 They are orthogonal axes. Tightening a guitar string (stiffness↑) raises its **pitch**; plucking it harder raises its **loudness** and leaves pitch untouched. Osstell excites the SmartPeg with magnetic pulses and reads the frequency at which it rings — it listens to pitch, not volume. `f = (1/2π)√(k/m)` contains no amplitude term.
 
-And the relationship is not merely "independent" — Bhandarkar 2023 reports that at the resonance peak, higher stiffness yields **lower** micro-displacement. [[implants/isq/sennerby-2015-two-different-implant-designs-drilling]] empirically confirms this direction from the bench side: applying a standardized 15 N lateral force to the same implants after RFA measurement shows that higher ISQ co-occurs with **lower lateral displacement (μm)** and lower flex constant (μm/N). Critically, this correlation collapsed between implant designs in high-density bone — bone quality dominated fixture geometry when stiffness was already high. So:
+And the relationship is not merely "independent" — vibration mechanics predicts smaller displacement in a stiffer system [inference], and [[implants/isq/sennerby-2015-two-different-implant-designs-drilling]] shows this direction on the bench: applying a standardized 15 N lateral force to the same implants after RFA measurement shows that higher ISQ co-occurs with **lower lateral displacement (μm)** and lower flex constant (μm/N). Critically, this correlation collapsed between implant designs in high-density bone — bone quality dominated fixture geometry when stiffness was already high. So:
 
 | System | Vibration speed | Vibration amplitude |
 |---|---|---|
@@ -129,7 +129,7 @@ The `f = (1/2π)√(k/m)` framing and the beam/fulcrum language are **general vi
 
 ## Added 2026-12-23 — direct displacement evidence and the size of measurement noise
 
-**Displacement, measured rather than modelled.** Two bench studies test the Bhandarkar prediction (stiffer system, smaller displacement):
+**Displacement, measured rather than modelled.** Two bench studies test the mechanical prediction (stiffer system, smaller displacement):
 
 | Paper | Set-up | Result |
 |---|---|---|
@@ -148,7 +148,7 @@ With Sennerby 2015 this makes three independent bench confirmations. It does not
 - **ISQ below ~47 is not a finer-grained measurement of "worse."** Nedir 2004 found stability reliably determinable only at ISQ ≥47 — below that the reading is not a smaller value on the same scale, it is out of the instrument's competent range.
 - **ISQ does not read apical bone.** Chatvaratthana 2017's null results at 6 and 9 mm are not underpowering; they are what the mechanism predicts. Do not use ISQ to reason about apical engagement.
 - **ISQ across device generations is not comparable.** Older wired Osstell devices underestimate ISQ by ~9–10 units versus Mentor/IDx; systematic reviews cannot pool them uncorrected (Debruyne 2017).
-- **A high ISQ does not license inference about bone quality on its own.** The three stiffness entities are summed in one number; the same ISQ can arise from different combinations. Bhandarkar 2023 explicitly supports interpreting ISQ with bone-quality context rather than in isolation.
+- **A high ISQ does not license inference about bone quality on its own.** The three stiffness entities are summed in one number; the same ISQ can arise from different combinations. ISQ should therefore be read with bone-quality context rather than in isolation. [inference]
 
 ## Related overviews
 
@@ -164,7 +164,7 @@ With Sennerby 2015 this makes three independent bench confirmations. It does not
 **기전 spine (mechanism spine)**
 - [[implants/isq/meredith-1996-quantitative-stability-implant-tissue-rfa]] — origin of RFA (Bristol): exposed-height r=0.94, PMMA-polymerisation stiffness → frequency rise, in-vivo concordance; reports raw kHz, sets no thresholds
 - [[implants/isq/sennerby-2008-implant-stability-resonance-frequency-analysis]] — the RFA inventor's own synthesis: three ISQ determinants including EL; stability dip
-- [[implants/isq/bhandarkar-2023-rfa-mathematical-modeling-implant-stability]] — 2-DOF mass-spring-damper model, FEA-derived k and c, 5–15 kHz sweep + FFT: stiffness↑ → resonance↑ and micro-displacement↓
+- [[implants/isq/bhandarkar-2023-rfa-mathematical-modeling-implant-stability]] — 2-DOF mass-spring-damper model, FEA-derived k and c, 5–15 kHz sweep + FFT: resonance 7028 Hz (angular) and 9248 Hz (translational); stiffness not varied
 - [[implants/isq/debruyne-2017-isq-laser-vibrometry-resonance-frequency]] — LDV-captured RF through the Osstell algorithm vs direct IDx: r=0.990; three stiffness entities; RF ~5.0–8.6 kHz; cross-generation ~9–10 ISQ bias
 - [[implants/isq/sennerby-2015-two-different-implant-designs-drilling]] — bench study (bovine bone, n=18 pairs) simultaneously measuring RFA + direct lateral displacement (15 N, μm) + flex constant (μm/N): empirical bridge confirming that higher ISQ co-occurs with lower fixture lateral displacement; correlation collapsed in high-density bone
 
@@ -177,7 +177,7 @@ With Sennerby 2015 this makes three independent bench confirmations. It does not
 
 **측정 신뢰도 (measurement reliability — mechanism-adjacent)**
 - [[implants/isq/zix-2008-osstell-periotest-implant-stability-clinical]] — Osstell ICC 0.99 vs Periotest 0.88; RFA is the more precise of the two
-- [[implants/isq/kastel-2019-smartpeg-torque-isq-rfa]] — SmartPeg torque ≥10 Ncm required; the SmartPeg is part of the measured system, not a neutral probe
+- [[implants/isq/kastel-2019-smartpeg-torque-isq-rfa]] — no ISQ difference between 2–11 Ncm hand and 5 Ncm machine tightening; the SmartPeg is part of the measured system, not a neutral probe
 
 확신도 등급:
 - 기전 4편의 개별 내용 = [확인] (본 세션에서 각 wiki 페이지 직접 판독).

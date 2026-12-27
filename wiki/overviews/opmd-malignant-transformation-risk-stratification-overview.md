@@ -28,7 +28,7 @@ source: synthesis
 > - **홍반증(Erythroplakia)**: MTR ~33%; 단독 또는 백반증과 혼합 발현 — 발견 즉시 생검 필수, 외과적 절제 1차.
 > - **백반증(Oral Leukoplakia, OLK)** — 가장 흔한 OPMD: 최신 SR+MA (Pimenta-Barros 2025, n=41,231, 55편): **풀링 MTR 6.64%** (95% CI 5.21–8.21); 비균질형(NHOL) RR=4.23 (가장 강한 임상 예측인자), 이형성 RR=2.75, 설측연 부위 절대 MTR=12.71%, 흡연 RR=1.64. MTR은 90년간 역사적으로 불변(p=0.75) — 치료 발전에도 자연경과는 변하지 않는다.
 > - **재발 OLK (Sapkota 2024)**: 재발성 OLK MTR RR=7.39 — 절제 후 재발하면 악성전환 위험이 7배 이상; 수술 후 재발률 22%(풀링).
-> - **OLP (구강편평태선)**: 엄격 WHO 기준 + 조직병리 확진 + ≥5년 추적 연구만 포함 시(Gonzalez-Moles 2021): **실제 MTR 0.5–1.4%** — 기존 ~5% 추정치는 진단 오분류로 과대추정된 것; Kaur 2022도 <1% 확인. 미란성/위축성 아형이 망상형보다 위험 높음.
+> - **OLP (구강편평태선)**: 엄격 WHO 기준 + 조직병리 확진 + ≥5년 추적 연구만 포함 시(Gonzalez-Moles 2021): **실제 MTR 0.5–1.4%** — 기존 ~5% 추정치는 진단 오분류로 과대추정된 것; 엄격 기준 단일기관 코호트(Zotti 2021, 100명, 평균 7.5년)에서는 상피내암 포함 8%로 더 높았고 절반이 4년 이후 발생. 미란성/위축성 아형이 망상형보다 위험 높음.
 > - **OSF(구강점막하섬유증)**: MTR 7–30% (Lorini 2021); 주요 원인 아레카넛; 개구도(Mouth Opening) <35mm 시 외과적 개입.
 > - **이형성(Epithelial Dysplasia, OED)**: 등급이 MTR 예측 핵심; OED RR=2.75(OLK에서), 고도 이형성은 절제 적응증.
 > - **진단 오류의 비대칭 위험**: OLP 과진단은 MTR을 부풀린다(실제 0.5–1.4% vs 문헌 평균 ~5%); OLK NHOL 과소진단은 추적 부족을 유발. **정확한 형태 분류 + 생검이 위험층화의 전제**.
@@ -118,8 +118,8 @@ WHO 협력센터 국제 합의문은 'potentially malignant disorder'를 'pre-ma
 | 연구 | 기준 | MTR |
 |---|---|---|
 | Gonzalez-Moles 2021 | 엄격 (조직병리 확진 + ≥5y FU, 23편) | **0.5–1.4%** |
-| Kaur 2022 | 엄격 WHO 기준 | **<1%** |
-| Chiang 2021 | 역사 종합 | ~1–2% |
+| Desai 2022 (서한) | 인용한 최근 SR들 | 0.44–2.28% (자체 분석 없음) |
+| Zotti 2021 (후향 코호트, n=100) | 임상+조직 확진(수정 WHO 2003), 평균 7.5년 추적 | 8% (편평세포암 4 + 상피내암 4), 4건은 4년 이후 |
 
 > **MTR 불일치의 원인은 진단 기준이다.** 엄격 기준에서는 0.5–1.4%로 낮다 — 차이는 OLP 진단 오분류(특히 증식성 우모상 백반증의 OLP 오진). **임상 함의**: OLP의 실제 MTR은 낮으나 미란형/위축형은 추적 필요.
 
@@ -197,7 +197,7 @@ WHO 협력센터 국제 합의문은 'potentially malignant disorder'를 'pre-ma
 | MTR 90년간 역사적 불변 (p=0.75) | 중간 (SR+MA) | Pimenta-Barros 2025 |
 | 재발 OLK MTR RR=7.39 | 낮음 (SR, 이질성 높음) | Sapkota 2024 |
 | OLP 실제 MTR 0.5–1.4% (엄격 기준) | 중간 (SR, 고품질 연구만) | Gonzalez-Moles 2021 |
-| OLP MTR <1% (WHO 기준) | 낮음 (SR, 단일 그룹) | Kaur 2022 |
+| OLP MTR 8%, 절반이 4년 이후; 혀 변연 OR 3.55 | 낮음 (단일기관 후향, 전환 8건) | Zotti 2021 |
 | 홍반증 MTR ~33% | 낮음 (내러티브) | Kumari 2022 |
 | OSF MTR 7–30% | 낮음 (내러티브) | Lorini 2021 |
 | WHO 9개 OPMD 분류 | 전문가 합의 | Warnakulasuriya 2021 |
@@ -213,8 +213,8 @@ WHO 협력센터 국제 합의문은 'potentially malignant disorder'를 'pre-ma
 
 ### OLP 악성전환 (OLP MTR)
 - [[oral-medicine/opmd/gonzalez-moles-2021-lichen-planus-malignant-transformation-sr]] — 고품질 연구만, 실제 MTR 0.5–1.4% 재산정 — **OLP MTR 1차 근거**
-- [[oral-medicine/opmd/kaur-2022-oral-lichen-planus-malignant-disorder-appraisal]] — WHO 기준 MTR <1% 확인
-- [[oral-medicine/opmd/chiang-2021-lichen-planus-malignant-transformation-review]] — 역사적 OLP MTR 종합
+- [[oral-medicine/opmd/kaur-2022-oral-lichen-planus-malignant-disorder-appraisal]] — Desai 2022 서한: OPMD 분류 재고 주장, 인용 전환율 0.44–2.28% (2026-12-27 정정: "<1%"는 원문에 없음)
+- [[oral-medicine/opmd/chiang-2021-lichen-planus-malignant-transformation-review]] — Zotti 2021 후향 코호트(n=100): 악성전환 8%, 유의 인자는 혀 변연뿐 (2026-12-27 정정)
 
 ### OPMD 분류·병인
 - [[oral-medicine/opmd/warnakulasuriya-2021-opmd-consensus-nomenclature-who]] — WHO 합의, 9개 OPMD, 3단계 위험 — **분류체계 기반**

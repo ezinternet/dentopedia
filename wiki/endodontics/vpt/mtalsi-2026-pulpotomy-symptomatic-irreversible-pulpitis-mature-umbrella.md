@@ -51,6 +51,6 @@ PRISMA-guided umbrella review, PROSPERO-registered (CRD42024500772). Five-databa
 
 ## Related Papers
 - [[endodontics/vpt/aapd-2025-vital-pulp-therapy-permanent-teeth-guideline]] — the AAPD's 2025 consensus guideline that already extends VPT indications to select symptomatic irreversible pulpitis cases in permanent teeth; this umbrella review supplies the underlying (but methodologically weak) systematic-review evidence base behind that expanded indication.
-- [[endodontics/vpt/fasoulas-2023-pulpotomy-direct-pulp-capping-sr-ma]] — Bayesian network meta-analysis confirming the same material hierarchy (Biodentine/MTA > calcium hydroxide) using only RCT-level data, reinforcing this umbrella review's qualitative material ranking with quantitative pooling.
+- [[endodontics/vpt/fasoulas-2023-pulpotomy-direct-pulp-capping-sr-ma]] — pairwise meta-analysis of 21 RCTs supporting MTA > calcium hydroxide (OR 2.94; strong only for DPC and mature teeth). Its planned network analysis was not possible, so it does not support a ranking of Biodentine.
 - [[endodontics/vpt/taha-2017-mta-pulpotomy-mature-permanent-carious]] — a primary prospective study (52 mature permanent molars) demonstrating ~80% short-term MTA pulpotomy success in adults, one of the data points feeding into several of the 11 SRs synthesized here.
 - [[overviews/vital-pulp-therapy-decision-ladder]] — cross-paper synthesis of VPT decision thresholds across materials and pulp diagnoses; this umbrella review's material-hierarchy and quality-appraisal findings are a natural update input.

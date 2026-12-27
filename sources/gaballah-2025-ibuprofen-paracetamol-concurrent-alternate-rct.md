@@ -15,7 +15,7 @@ RCT (n=56): alternate ibuprofen 400mg / paracetamol 1000mg every 4h
 
 for 48h is superior to concurrent dosing every 8h for
 
-post-3rd molar extraction pain; 85% vs 53% required rescue medication (p=0.002).
+post-3rd molar extraction pain; 15% (alternate) vs 53% (concurrent) required rescue medication (p=0.002).
 
 ## 세줄요약
 

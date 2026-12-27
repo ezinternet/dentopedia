@@ -33,7 +33,7 @@ relations:
 
 Retrospective cohort of 28 consecutive patients receiving 112 quad zygomatic implants (ZIs) as rescue therapy for failed maxillary full-arch rehabilitations (2006–2024); mean follow-up 8.2±4.1yr; 113 failed conventional implants removed, 48 ZIs placed immediately into explantation sockets; all immediate loading.
 
-ZI survival 98.2% (2 late removals); implant success 93.5%; prosthetic success 96.4%; sinusitis 28.5% (8 patients, mean 5.92yr postop) — all medically managed without implant loss; soft tissue recession 9.8%; oroantral/facial fistula each 0.9%.
+ZI survival 98.2% (2 late removals); implant success 93.5%; prosthetic success 96.4%; sinusitis 28.5% (8 patients): 6 resolved with medication, 2 needed functional endoscopic sinus surgery (FESS), no implant loss; soft tissue recession 9.8%; oroantral/facial fistula each 0.9%.
 
 QZP provides a reliable and predictable salvage option for failed full-arch cases despite higher sinusitis rates; immediate loading enables immediate function; long-term outcomes support clinical viability of zygomatic rescue approach.
 
@@ -41,7 +41,7 @@ QZP provides a reliable and predictable salvage option for failed full-arch case
 
 실패한 상악 전악 재활 28명에 Quad Zygoma 112개 식립, 평균 8.2년 추적; 113개 실패 임플란트 제거·48개 즉시 발거와 식립; 전례 즉시 부하.
 
-생존율 98.2%, 성공율 93.5%, 보철 성공 96.4%; 상악동염 28.5%(모두 약물 치료로 해결, 임플란트 소실 없음); 연조직 퇴축 9.8%, 누공 각 0.9%.
+생존율 98.2%, 성공율 93.5%, 보철 성공 96.4%; 상악동염 28.5%(8명 중 6명 약물, 2명은 내시경 부비동 수술 필요, 임플란트 소실 없음); 연조직 퇴축 9.8%, 누공 각 0.9%.
 
 QZP는 실패 전악 재활의 신뢰할 수 있는 구조 옵션; 상악동염 빈도 높으나 생존 영향 없음; 즉시 부하로 즉시 기능 회복.
 
@@ -71,7 +71,7 @@ QZP는 실패 전악 재활의 신뢰할 수 있는 구조 옵션; 상악동염 
 
 | Complication | Frequency | Notes |
 |---|---|---|
-| Sinusitis | 28.5% (8/28 patients) | Mean 5.92yr postop; all medically managed, no ZI loss |
+| Sinusitis | 28.5% (8/28 patients) | 6 medication, 2 FESS; no ZI loss. Mean onset 5.2 ± 4.7 yr in the text, 5.92 yr in the abstract |
 | Soft tissue recession | 9.8% of cases | |
 | Oroantral fistula | 0.9% of implants | |
 | Facial fistula | 0.9% of implants | |
@@ -96,7 +96,7 @@ QZP는 실패 전악 재활의 신뢰할 수 있는 구조 옵션; 상악동염 
 
 ## Clinical Interpretation
 
-The Quad Zygoma Protocol demonstrates excellent long-term survival (98.2%) and success (93.5%) as a rescue therapy for catastrophic maxillary full-arch failure due to advanced peri-implantitis. The 28.5% sinusitis rate is higher than typical zygomatic implant series (12–21%), likely reflecting the rescue context (explantation sockets, compromised sinus biology, microbial contamination from peri-implantitis). Critically, **all sinusitis cases resolved with medical management without implant loss**, consistent with ITI consensus that sinusitis does not compromise zygomatic implant survival when properly managed.
+The Quad Zygoma Protocol demonstrates excellent long-term survival (98.2%) and success (93.5%) as a rescue therapy for catastrophic maxillary full-arch failure due to advanced peri-implantitis. The 28.5% sinusitis rate is higher than typical zygomatic implant series (12–21%), likely reflecting the rescue context (explantation sockets, compromised sinus biology, microbial contamination from peri-implantitis). **All sinusitis cases resolved without implant loss, but 2 of 8 needed FESS** (the abstract says all were managed medically; the Results section does not agree), consistent with ITI consensus that sinusitis does not compromise zygomatic implant survival when properly managed.
 
 Immediate placement into fresh explantation sockets (42.8%) is a distinctive feature of this rescue protocol — socket remodeling and thorough debridement are critical. The high insertion stability (>35 Ncm in 94.7%) enabled 100% immediate loading, providing immediate functional and psychosocial rehabilitation.
 

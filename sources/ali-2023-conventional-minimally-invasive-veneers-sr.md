@@ -15,19 +15,19 @@ source_collection: external
 
 ## Three-line Summary
 
-PRISMA-compliant systematic review (4 comparative studies, 8 databases) comparing conventional veneers (CVs, 0.3–1.0 mm reduction) vs. minimal/no-preparation veneers (MPVs, 0.2–0.5 mm) across esthetics, longevity, marginal fit, microleakage, color stability, and patient satisfaction.
+PRISMA systematic review (4 studies) comparing conventional veneers (CVs, 0.3–1.0 mm) with minimal or no-preparation veneers (MPVs, 0.2–0.5 mm) on survival, microleakage, marginal fit and color stability.
 
-MPVs showed higher survival rates and longer mean success periods than CVs; color stability, microleakage, and marginal fit were preparation-technique and material-dependent (feldspathic MPVs preferred for ultra-thin 0.2–0.3 mm cases); no anesthesia or temporaries required with MPVs.
+The survival advantage of MPVs rests on **one clinical dataset** (Smielak et al., 186 veneers in 35 patients, nine years; 100% for MPVs); the other studies are a 4-case series and two laboratory studies on margins and color.
 
-The hypothesis that CVs outperform MPVs was rejected by the available evidence; however, only 4 studies were included with diverse methodologies, and the dearth of true no-prep veneer RCTs limits the strength of this conclusion.
+The review itself warns that Smielak et al. is retrospective with possible selection bias, so equal or better survival of MPVs is a plausible signal, not a pooled finding.
 
 ## 세줄요약
 
-PRISMA 준수 체계적 문헌고찰(4편 비교연구, 8개 DB): 전통적 비니어(CV, 0.3–1.0mm 삭제) vs 최소삭제/무삭제 비니어(MPV, 0.2–0.5mm) 비교; 심미성·수명·변연적합도·미세누출·색 안정성·환자 만족도 평가.
+통상 비니어 (Conventional Veneer, CV; 0.3–1.0 mm)와 최소/무삭제 비니어 (MPV; 0.2–0.5 mm)의 생존·미세누출·변연적합도·색 안정성을 비교한 PRISMA 체계적 고찰(4편).
 
-MPV가 생존율·평균 성공 기간에서 CV보다 우수; 색 안정성·미세누출·변연적합도는 준비 방식 및 재료 의존적(초박형 0.2–0.3mm는 장석도자기 MPV 선호); MPV는 마취·임시 수복 불필요.
+MPV의 생존 우위는 **임상 자료 1편**(Smielak 등, 35명 186개, 9년; MPV 100%)에서만 나온다. 나머지는 4례 증례 시리즈 1편과 변연·색을 본 실험실 연구 2편이다.
 
-CV가 MPV보다 우수하다는 가설은 기각됐으나, 포함 연구 4편에 이질적 방법론이 혼재하고 진정한 무삭제 비니어 RCT 자체가 드물어 결론의 강도는 제한적.
+저자들도 Smielak 자료가 후향적이고 선택 편향 가능성이 있다고 적었다. MPV가 동등 이상이라는 말은 가능성 있는 신호이지 통합 추정치가 아니다.
 
 ## 1. Document Information
 
@@ -41,7 +41,7 @@ CV가 MPV보다 우수하다는 가설은 기각됐으나, 포함 연구 4편에
 ## 2. Key Contributions
 
 - Synthesized 4 comparative assessments of CVs vs MPVs across esthetics, longevity, periodontal health, patient satisfaction, microleakage, marginal fit, color stability
-- Found MPVs had enhanced survival rates and extended mean success periods
+- Reports enhanced survival and longer success for MPVs, from one clinical dataset (Smielak et al., 186 veneers, 35 patients, nine years)
 - Highlighted that meticulous patient management and optimal preparation technique are critical for successful outcomes
 - Identified that MPV thickness ranges 0.2–0.5 mm (feldspathic porcelain preferred substrate) vs CV thickness 0.3–1.0 mm
 - Noted no-prep veneers often eliminate need for anesthesia and temporary restorations
@@ -59,7 +59,7 @@ CV가 MPV보다 우수하다는 가설은 기각됐으나, 포함 연구 4편에
 
 ## 4. Key Results and Benchmarks
 
-- **MPV advantages**: higher survival rates, longer mean success periods vs CVs
+- **MPV advantages**: higher survival and longer success vs CVs in a single clinical study; the other three are a 4-case series and two laboratory studies
 - **Microleakage**: varied by preparation technique; MPVs showed favorable microleakage characteristics in some studies
 - **Marginal fit**: depended on preparation technique — ultrathin/contact lens MPVs showed acceptable margins
 - **Color stability**: material properties and fabrication method interaction significant; feldspathic MPVs maintained color integrity

@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Mini-review (in vivo 2021, 35:3011–3017) categorizing internal (drill properties, parameters) and
+Mini-review (In Vivo 2021) on heat from medical and dental bone drilling, grouping factors as internal (drill diameter, flutes, angles, alloy or coating, wear), external (speed and feed rate, energy, cooling, depth, method) and patient-specific (bone mineral density).
 
-external (cooling, irrigation, bone) factors influencing heat development during medical/dental drilling,
+Evidence is ambiguous for most factors, including diameter, speed and internal versus external cooling; clearer trends are more heat with worn drills, deeper drilling and denser bone. Pyrometry gives accurate point values and thermography an overview.
 
-plus a discussion of standardized ex vivo measurement methods to reduce animal experimentation.
+Preliminary histology showed more inflammation and fibrosis after high-heat drilling; the authors call for standardized ex vivo measurement.
 
 ## 세줄요약
 
-미니 리뷰 (in vivo 2021): 의료·치과 시추 시 열 발생에 영향을 미치는 내부(시추기 특성·매개변수) 및 외부(냉각·관수·골) 요인 분류
+의료·치과 골 드릴링 발열을 다룬 미니 리뷰 (In Vivo 2021). 내부 요인(드릴 직경·홈·각도·합금/코팅·마모), 외부 요인(회전속도/이송속도·에너지·냉각·깊이·술식), 환자 요인(골밀도)으로 나눈다.
 
-표준화된 ex vivo 측정 방법을 통해 동물실험 감소 제안
+직경, 속도, 내부 대 외부 냉각 등 대부분은 연구 결과가 엇갈린다. 마모된 드릴, 깊은 드릴링, 높은 골밀도에서 발열이 크다는 경향은 비교적 뚜렷하다. 측정은 고온계가 한 점의 정확한 값, 열화상이 전체 분포에 적합하다.
 
-임계값 47°C, 드릴 직경·형태·재료가 주요 내부 요인, 교정된 측정 프로토콜 필요.
+예비 조직 소견에서 고열 드릴링 후 염증과 섬유화가 많았고, 저자들은 표준화된 ex vivo 측정을 제안한다.
 
 ## 1. Document Information
 - Journal: in vivo, 2021;35:3011–3017
@@ -38,8 +38,8 @@ plus a discussion of standardized ex vivo measurement methods to reduce animal e
 
 ## 3. Methodology and Architecture
 - Narrative review of literature on drilling-induced heat in bone.
-- Categorization: internal factors (drill diameter, shape, material, speed, depth, feed, intermittence) vs external factors (cooling, irrigation, bone density, anatomy).
-- Comparison of temperature measurement methods: thermocouples, IR thermography, fiber optic sensors.
+- Categorization: internal factors (drill diameter, flutes, angles, alloy/coating, wear), external factors (speed/feed rate, energy, cooling, depth, method) and patient factors (bone density).
+- Comparison of temperature measurement methods: pyrometry vs thermography (Table I); thermocouples mentioned.
 - Brief preliminary in vivo data on tissue inflammation.
 
 ## 4. Key Results and Benchmarks
@@ -59,6 +59,6 @@ plus a discussion of standardized ex vivo measurement methods to reduce animal e
 - Timon 2019 — orthopedic perspective on thermal osteonecrosis.
 
 ## 7. Glossary
-- **Internal factors**: drill-side variables (geometry, material, speed, feed).
-- **External factors**: environment-side variables (irrigation, bone, anatomy).
+- **Internal factors**: drill-side variables (geometry, alloy/coating, wear).
+- **External factors**: environment-side variables (speed/feed rate, energy, cooling, depth, method).
 - **Ex vivo**: outside the living organism but using biological tissue (e.g., excised bovine bone).

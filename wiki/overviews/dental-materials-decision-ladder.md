@@ -22,7 +22,7 @@ relations:
 > - 결론: 치과 보철·수복 재료 결정을 4축(①지르코니아 접착 ②CAD/CAM vs 도재금속관(PFM) ③아말감 vs 복합레진 ④시멘트 선택)으로 분해한 결정 ladder. 각 축에 spine paper와 임계값 명시.
 > - 축 1 — APC 프로토콜(Air-abrade·Prime·Cement): 50 µm Al₂O₃ 저압(1-2 bar) sandblasting → 시적 후 타액 오염 시 Ivoclean 세정 → MDP 함유 프라이머(primer) 1회 → MDP/자가접착 시멘트.
 > - 시적 후 타액 오염: sandblasting+Ivoclean SBS 9.3 MPa vs 이소프로필알코올(IPA) 단독 3.04 MPa(Genc 2025). 인산 부식·물/알코올 단독은 부족 → 전용 세정제 또는 재-sandblasting 필요.
-> - 5년 부분안정화 지르코니아(5Y-PSZ)도 MDP 화학결합 유지 — cubic phase가 접착 약점이 아님(Comba 2021). "산 부식으로 표면 활성화"는 오판.
+> - 큐빅 지르코니아(5Y-PSZ 계열): MDP는 cubic에도 결합한다고 보고되나(Comba 2021 고찰의 인용), 실험에서는 10,000회 열순환 후 전 군이 유의하게 감소 — 초기 강도만 보고 "약점 없음"으로 단정하지 말 것(2026-12-27 정정). "산 부식으로 표면 활성화"는 오판.
 > - 축 2 — CAD/CAM 전부도재 단관은 PFM과 생존율 대등, 심미 합병증은 OR 16.88로 우위(Aswal 2023, 13편 1,598 수복물). 장경간 FPD는 지르코니아 우위.
 > - **[2026-12-16 갱신] 다수 유닛 FPD 재료 순위 (Romandini 2026 SR+MA, 5년 생존 2,132개)**: 베니어 지르코니아 92.9% · 도재금속 91.3% · 모놀리식 지르코니아 87.9% · 리튬 디실리케이트 (Lithium Disilicate, LDS) 82.5% — **LDS만 도재금속보다 유의하게 낮음**, LDS 프레임 파절 5년 >10%; 모놀리식 지르코니아는 칩핑 최소. 재료 무관 5년 무합병증률 71.0% → 다수 유닛 FPD는 LDS 금지, 지르코니아(베니어 또는 모놀리식) 또는 도재금속.
 > - 두께: 재료별 제조사 권장 최소 두께 확보(공통 임계값을 입증한 보유 논문 없음). "지르코니아는 강해서 두께 무관"은 오판.
@@ -34,7 +34,7 @@ relations:
 
 ## Three-line Summary
 
-Synthesis/decision-ladder page decomposing dental material decisions into 4 axes: (1) zirconia bonding APC protocol — air-abrasion (50 µm Al₂O₃, 1-2 bar) → Ivoclean after try-in contamination (SBS 9.3 MPa vs IPA alone 3.04 MPa, Genc 2025) → MDP-containing primer → MDP/self-adhesive cement; 5Y-PSZ retains MDP reactivity — cubic phase is not a bonding weakness (Comba 2021); (2) CAD/CAM all-ceramic single crowns are clinically equivalent to PFM for survival and show OR 16.88 advantage for esthetic complications (Aswal 2023 SR+MA, 13 studies / 1,598 restorations).
+Synthesis/decision-ladder page decomposing dental material decisions into 4 axes: (1) zirconia bonding APC protocol — air-abrasion (50 µm Al₂O₃, 1-2 bar) → Ivoclean after try-in contamination (SBS 9.3 MPa vs IPA alone 3.04 MPa, Genc 2025) → MDP-containing primer → MDP/self-adhesive cement; MDP is reported to bond to cubic zirconia too, but all four systems tested on cubic zirconia lost bond strength significantly after 10,000 thermocycles (Comba 2021); (2) CAD/CAM all-ceramic single crowns are clinically equivalent to PFM for survival and show OR 16.88 advantage for esthetic complications (Aswal 2023 SR+MA, 13 studies / 1,598 restorations).
 
 (3) Posterior amalgam vs composite: amalgam superiority is not established — a real-world cohort found fewer composite failures (11.87% vs 17.38%, Tobias 2024, 668,952 restorations, non-randomized); SR+MA shows no statistically significant difference (RR 0.96, Al-Sulimman 2025); polished monolithic zirconia causes less enamel wear than glazed zirconia or feldspathic porcelain (Aljomard 2022 SR+MA / Shah 2024 umbrella); (4) cement selection: self-adhesive cement is appropriate for standard abutments (height ≥4 mm); adhesive resin cement + primer is required for short abutments (<4 mm), inlays, and onlays; abutment height–retention correlation r=0.95 (Soleimani 2026 in-vitro).
 
@@ -42,7 +42,7 @@ Clinical bottom line: operator skill, isolation, and adhesive protocol fidelity 
 
 ## 세줄요약
 
-4축 결정 ladder: (1) 지르코니아 접착 APC — air-abrasion → Ivoclean(시적 오염 시, SBS 9.3 vs IPA 3.04 MPa, Genc 2025) → MDP primer → MDP/자가접착 시멘트; 5Y-PSZ도 MDP 반응성 유지(Comba 2021); (2) CAD/CAM 전부도재 단관은 PFM과 생존율 동등, 심미 합병증 OR 16.88로 우위(Aswal 2023 SR+MA).
+4축 결정 ladder: (1) 지르코니아 접착 APC — air-abrasion → Ivoclean(시적 오염 시, SBS 9.3 vs IPA 3.04 MPa, Genc 2025) → MDP primer → MDP/자가접착 시멘트; 큐빅 지르코니아는 4개 접착법 모두 열순환 후 유의 감소(Comba 2021); (2) CAD/CAM 전부도재 단관은 PFM과 생존율 동등, 심미 합병증 OR 16.88로 우위(Aswal 2023 SR+MA).
 
 (3) 아말감 vs 복합레진: 아말감 우월 미확정 — big data는 레진 실패가 더 적음(11.87% vs 17.38%, Tobias 2024, 수복 668,952개, 비무작위), SR+MA 통계적 차이 없음(RR 0.96); 폴리싱 단일체 지르코니아는 유약 처리·장석질 도재보다 법랑질 마모 적음; (4) 시멘트: 표준 abutment(≥4mm)는 자가접착 합리적, 짧은 abutment(<4mm)·인레이/온레이는 adhesive resin + primer 필수.
 
@@ -54,7 +54,7 @@ Clinical bottom line: operator skill, isolation, and adhesive protocol fidelity 
 
 핵심 명제 5개:
 1. **지르코니아 시적 후 타액 오염은 sandblasting + Ivoclean이 최우수 세정** — Silva 2022 SR+MA, Genc 2025 (SBS 9.3 MPa vs IPA 3.04 MPa). [확인]
-2. **5Y-PSZ도 MDP 반응성 유지 — 5Y-PSZ ≠ 접착 약점** — Comba 2021 in vitro. [확인]
+2. **큐빅 지르코니아 접착은 노화에 약하다 — 4개 접착법 모두 10,000회 열순환 후 유의 감소(8.08–14.53 MPa), 군간 최고는 Signum Zirconia Bond** — Comba 2021 in vitro. MDP가 cubic에도 결합한다는 서술은 고찰의 인용이다. [확인]
 3. **CAD/CAM 전부도재 단관 임상성적 PFM 대등, 심미는 OR 16.88로 우위** — Aswal 2023 SR+MA (13편 1,598 수복물), Lolos 2025 5y retrospective. [확인]
 4. **아말감 vs 복합레진 후방부 — 아말감 우월은 확정되지 않음: SR+MA 차이 없음(RR 0.96), big data는 레진 실패가 더 적음(11.87% vs 17.38%)** — Al-Sulimman 2025, Tobias 2024 (비무작위). [확인]
 5. **연마 단일체 지르코니아 대합치 enamel wear는 임상 허용 수준. 유약 처리는 오히려 wear 증가** — Aljomard 2022 SR+MA, Shah 2024 umbrella, Steiner 2024 in vitro. [확인]
@@ -82,7 +82,7 @@ Clinical bottom line: operator skill, isolation, and adhesive protocol fidelity 
 | [[dental-materials/zirconia/genc-2025-cleaning-protocols-zirconia-bond-strength]] | in-vitro (n=105) | Sandblasting+Ivoclean 9.3 MPa, IPA 3.04 MPa, 물 단독 최저 |
 | [[dental-materials/zirconia/al-akhali-2025-zirconia-cleaning-bonding-duration]] | in-vitro (150d, 37,500 thermocycle) | Ivoclean·알코올 장기 내구성 우수. **Katana Cleaner 금기** |
 | [[dental-materials/zirconia/awad-2022-mdp-cleaner-contaminated-zirconia]] | in-vitro | MDP 함유 세정제 (Clearfil Ceramic Primer Plus) 이중기능 — 세정 + primer |
-| [[dental-materials/zirconia/comba-2021-chemical-bonding-cubic-zirconia]] | in-vitro | 5Y-PSZ도 MDP 반응성 유지. cubic phase ≠ 접착 약점 |
+| [[dental-materials/zirconia/comba-2021-chemical-bonding-cubic-zirconia]] | in-vitro | 큐빅 지르코니아 접착법 4종 모두 열순환 후 유의 감소; Signum만 유의하게 높음 |
 | [[dental-materials/zirconia/opatragoon-2024-primer-applications-zirconia-bond]] | in-vitro | MDP primer 1회 도포 충분. 2-3회 추가 효과 없음 |
 | [[dental-materials/zirconia/lopes-2023-universal-adhesives-zirconia-long-term]] | in-vitro (12mo) | 모든 universal adhesive 12개월 65% bond 감소 — 장기 internal stability 한계 |
 
@@ -186,7 +186,7 @@ Clinical bottom line: operator skill, isolation, and adhesive protocol fidelity 
 - [[dental-materials/zirconia/genc-2025-cleaning-protocols-zirconia-bond-strength]] — 세정 6종 SBS
 - [[dental-materials/zirconia/al-akhali-2025-zirconia-cleaning-bonding-duration]] — 장기 내구성
 - [[dental-materials/zirconia/awad-2022-mdp-cleaner-contaminated-zirconia]] — MDP 세정제 이중기능
-- [[dental-materials/zirconia/comba-2021-chemical-bonding-cubic-zirconia]] — 5Y-PSZ MDP 반응성
+- [[dental-materials/zirconia/comba-2021-chemical-bonding-cubic-zirconia]] — 큐빅 지르코니아 접착 4종, 열순환 후 전 군 감소
 - [[dental-materials/zirconia/opatragoon-2024-primer-applications-zirconia-bond]] — primer 1회 충분
 - [[dental-materials/zirconia/lopes-2023-universal-adhesives-zirconia-long-term]] — 장기 65% 감소
 - [[dental-materials/zirconia/aswal-2023-cadcam-zirconia-lithium-disilicate-crowns-sr-ma]] — CAD/CAM vs PFM

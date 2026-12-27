@@ -59,7 +59,7 @@ SRP 강한 권고; 전신 독시사이클린 추가 PPD 이득 0.2–0.4 mm(소)
 2. **EFP S3 guideline — 행동변화 → SRP ± 보조 → 외과 → SPT의 step-wise 표준** — Sanz 2020 (stage I-III), Herrera 2022 (stage IV). [확인]
 3. **SRP가 비수술 치료 강한 권고. 전신 doxycycline 추가 PPD 0.2-0.4 mm 감소 (효과 작음)** — Smiley 2015 가이드라인. [확인]
 4. **골내 결손 재생술이 OFD보다 PPD·CAL 유의 우위** — Stavropoulos 2021 NMA (30 RCT, 3-20y). [확인] **단, "병용이 단독 우위"는 GTR + 이식재에 한정된 간접 비교 결론이다.** EMD 축의 직접 비교(RCT 메타분석)에서는 EMD + 골이식이 EMD 단독보다 CAL·PD를 개선하지 못했다(CAL +0.05 mm, PD +0.27 mm, 비유의; 방사선 충만만 +0.80 mm — Hasuike 2024; Miron 2026 전문은 CAL +0.33 mm로 미미·근거 확실성 매우 낮음). 장기(≥5년) OFD 대비 우위도 미확정(Wang 2025, 전문). [확인]
-5. **SPT 3-6개월 cadence가 치아 보존에 유리. 일률적 권고 근거 부족 — 환자 위험 stratification 필요** — Manresa 2018 Cochrane, Farooqi 2015 SR. [확인]
+5. **SPT 3-6개월 cadence는 관찰 연구에서 대체로 유리하나 결과가 엇갈린다. 일률적 권고 근거 부족 — 환자 위험 stratification 필요** — Manresa 2018 Cochrane, Farooqi 2015 SR. [확인]
 6. **급성 치주농양 — 배농·debridement 1차, 항생제는 전신증상·확산 시 보조; 괴사성 치주질환 — 숙주 면역상태로 분류; 치수치주복합병변 — 파절·천공 여부 + 치주염 동반 여부로 분류 (예후·치료 결정인자)** — Herrera 2018 (2017 World Workshop). [확인]
 7. **복합 치수치주병변의 외과 처치 — 근관 미세수술 + 동시 골이식·차폐막·유두보존 피판으로 1차 폐쇄 달성이 핵심** — Sharma 2014 narrative review. [확인]
 8. **전신질환의 치주 발현(혈액질환·약물·유전·당뇨·심혈관 등)은 2017 World Workshop workgroup-3 분류에서 독립축으로 인정; 치은점막 상태·외상성 교합력·보철/치아 관련 인자도 포함** — Jepsen 2018. [확인]
@@ -185,7 +185,7 @@ SRP 강한 권고; 전신 독시사이클린 추가 PPD 이득 0.2–0.4 mm(소)
 | Spine paper | Evidence | Key finding |
 |---|---|---|
 | [[periodontics/manresa-2018-supportive-periodontal-therapy-cochrane-sr]] | sr (Cochrane) | 전문의 vs 비전문의·항균 보조·광치료 등 비교 RCT 극히 제한 |
-| [[periodontics/farooqi-2015-periodontal-maintenance-recall-interval-sr]] | sr (8편 코호트) | 3-6mo 단기 주기 → 치아보존 유리. 일률적 권고 근거 부족 |
+| [[periodontics/farooqi-2015-periodontal-maintenance-recall-interval-sr]] | sr (8편 코호트) | 결과 엇갈림(정기 내원 유리 2·차이 없음 2·반대 1). 일률적 권고 근거 부족 |
 | [[periodontics/jung-2019-periodontitis-spt-disease-progression-sr]] | sr (17편 5-15y) | 10/14 연구 CAL 손실 ≤ 0.5mm 안정. 구강위생불량·흡연·SPT 불순응이 진행 예측 |
 | [[periodontics/oral-hygiene-instruction/cho-2018-professional-mechanical-tooth-cleaning-preventive-maintenance-interval]] | prospective (한국, n=33) | 자가관리 미확립 시 **1개월 주기**가 실증적으로 뒷받침됨 — 4주 PMTC로 개선된 치면세균막·치은지수가 3개월째 유의 악화(치면세균막 −11.24, p<0.05), 6개월째 부분 회복만; 설문 54.5%가 1개월 선호 |
 | [[periodontics/oral-hygiene-instruction/choi-2017-dental-plaque-control-oral-hygiene-education-korea-sr]] | sr (한국 문헌 22편, 1990–2015) | 국내 PMPR+구강위생교육 최적 규격 = **1–2주 간격 4–5회 방문**; 착색제 기반 개별교육이 구두·모형교육보다 우수(PHP +24.1 vs +2.8); 국내 문헌엔 RCT 부재가 근거수준 한계 |
@@ -265,7 +265,7 @@ SRP 강한 권고; 전신 독시사이클린 추가 PPD 이득 0.2–0.4 mm(소)
 |---|---|---|
 | [[kim-2024-peri-implant-diseases-consensus-korean-academy-periodontology]] | consensus (KDA) | KDA peri-implant disease 합의안. Mucositis 43%, peri-implantitis 22% |
 | [[implants/peri-implantitis/kim-2025-management-peri-implantitis-perspectives]] | narrative-review | 2017 World Workshop + 2024 KDA 합의 기반 분류·치료 종설 |
-| [[implants/peri-implantitis/grusovin-2022-antibiotics-non-surgical-peri-implantitis-ma]] | sr+ma (6 RCT) | 비외과 peri-implantitis 항생제 adjunct — 국소 PPD −0.6 mm, BOP −0.15, 전신 PPD −1.15 mm |
+| [[implants/peri-implantitis/grusovin-2022-antibiotics-non-surgical-peri-implantitis-ma]] | sr+ma (6 RCT) | 비외과 peri-implantitis 항생제 adjunct — 국소(2편) PPD −0.6 mm, 전신(4편) PPD −1.15 mm; 저자 결론은 일상적 사용 권고 불가 |
 
 **임상 ladder** — [[overviews/implants-clinical-decision-ladder]] 축 4 참조 (peri-implantitis 처치는 implants overview에서 단일하게 다룸).
 

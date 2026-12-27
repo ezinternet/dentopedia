@@ -15,28 +15,28 @@ cortical bone thickness가 일차·이차 안정성에 미치는 영향을 종�
 
 ## Three-line Summary
 
-Systematic review synthesizing studies on the relationship between cortical bone thickness and primary and secondary dental implant stability (measured by insertion torque and ISQ).
+Systematic review of 6 studies (209 patients, 418 implants; 2019–June 2024) on cortical bone thickness and the primary and secondary stability of bone-level implants.
 
-Thicker cortical bone was consistently associated with higher insertion torque and higher ISQ values at placement (primary stability), as well as with better secondary stability during the osseointegration phase.
+ISQ showed no significant correlation with cortical bone measures at baseline or at follow-up (P > 0.05), while insertion torque did; ISQ and insertion torque correlated strongly at insertion (P < 0.001) but not at 2 and 6 months.
 
-Cortical bone thickness is a key determinant of implant stability; preoperative CBCT assessment of cortical thickness should inform implant site preparation planning, especially in low-density bone.
+The authors conclude that thicker cortical bone goes with better primary stability and call a link with secondary stability only a possibility that needs more research.
 
 ## 세줄요약
 
-체계적 문헌고찰 — 피질골(cortical bone) 두께와 임플란트 일차·이차 안정성(삽입 토크, ISQ) 관계를 종합.
+피질골 두께와 골수준 임플란트의 일차·이차 안정성을 본 연구 6편(환자 209명, 임플란트 418개; 2019–2024년 6월)의 체계적 고찰 (Systematic Review, SR).
 
-두꺼운 피질골은 식립 시 높은 삽입 토크 및 ISQ(일차 안정성 향상)와 일관되게 연관되었으며, 골유착 단계의 이차 안정성과도 관련됨.
+임플란트 안정성 지수 (Implant Stability Quotient, ISQ)는 식립 시점과 추적 시점 모두 피질골 지표와 유의한 상관이 없었고(P > 0.05) 삽입 토크만 관련됐다. ISQ와 삽입 토크는 식립 시 강하게 상관했으나(P < 0.001) 2·6개월에는 아니었다.
 
-피질골 두께는 임플란트 안정성의 핵심 결정 인자로, 특히 저밀도 골에서 임플란트 오스테오토미 계획 수립 시 술전 CBCT로 피질골 두께를 평가해야 함.
+저자 결론은 피질골이 두꺼운 부위의 일차 안정성이 더 좋다는 것까지이며, 이차 안정성과의 관계는 추가 연구가 필요한 가능성으로만 남겼다.
 
 ## 1. Document Information
 - J Oral Maxillofac Res (JOMR) 2024;15(4):e2. Accepted 2024-12-30.
 - DOI: 10.5037/jomr.2024.15402. Open access.
 
 ## 2. Key Contributions
-- Synthesizes cortical-thickness–stability evidence across primary and secondary stability.
-- Links cortical thickness to both insertion torque and ISQ.
-- Provides an implant-side counterpart to the miniscrew cortical-thickness literature.
+
+- Cortical bone relates to insertion torque; ISQ correlation not significant at baseline or follow-up.
+- Secondary stability: "may be a possibility", more research needed.
 
 ## 3. Methodology and Architecture
 - Systematic review; electronic databases.
@@ -44,8 +44,11 @@ Cortical bone thickness is a key determinant of implant stability; preoperative 
 - Qualitative synthesis.
 
 ## 4. Key Results and Benchmarks
-- Thicker cortical bone → higher insertion torque and higher ISQ (better primary stability).
-- Cortical thickness also associated with secondary (osseointegration-phase) stability.
+
+- 6 studies, 209 patients, 418 implants.
+- ISQ vs cortical bone: no significant correlation at baseline or secondary assessment (P > 0.05).
+- ISQ vs insertion torque: P < 0.001 at insertion; 0.059 (2 months), 0.817 (6 months), 0.029 (12 months).
+- Conclusion: thicker cortical bone goes with better primary stability.
 
 ## 5. Limitations and Future Work
 - Heterogeneous measurement of cortical thickness (CBCT vs histology).

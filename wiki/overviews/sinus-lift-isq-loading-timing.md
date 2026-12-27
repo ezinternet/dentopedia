@@ -33,7 +33,7 @@ source: synthesis
 > - 안정성 딥(stability dip)은 상악동 케이스에서도 발생 — 증대부는 Type IV 골이라 1차 안정성이 낮을 수 있고, 2-4주 딥 구간에는 부하 금지, 3-4주 후 ISQ 재측정.
 > - 2단계 측창법 (Lateral Sinus Approach, LSA): 6개월 이식재 치유 후 식립 → 식립 직후 ISQ 60 초반(즉시부하 불가) → 우골유래골 (Bovine Bone Mineral, BBM)군은 3개월에 ISQ 73(부하 가능), 합성골 (β-TCP)군은 6개월 대기(Ramirez-Fernandez 2017).
 > - 식립 4개월이면 이식재 종류 무관 비증대 자연골과 통계적 동등(p=0.789, Jelusic 2014).
-> - 치조정접근 상악동 거상 (Transcrestal Sinus Floor Elevation, TSFE) 동시식립: 식립 즉시 ISQ ≥70이면 12주(3개월) 조기부하 가능(Liu 2018, RBH 3.5mm에서 ISQ 72.6), 60대면 추가 대기.
+> - 치조정접근 상악동 거상 (Transcrestal Sinus Floor Elevation, TSFE) 동시식립: 부하는 식립 당일 값이 아니라 8–12주 재측정 ISQ로 정한다. Liu 2018(n=1, RBH 3.5 mm)은 8주 72.6, 12주 76.6을 확인한 뒤 14주에 보철했고 식립 당일 ISQ는 보고하지 않았다(2026-12-27 정정).
 > - 골밀도화 (Osseodensification, OD) 술식(TSMEOD)은 골내세공기 (osteotome)보다 ISQ 유의하게 높임(Starch-Jensen 2025 SR+MA, Low GRADE) — **단 Better 2026 우산 리뷰가 이 메타분석의 AMSTAR 2 신뢰도를 MODERATE→LOW로 재평가**해 "유망하나 확정 아님"으로 한정됨.
 > - Better 2026 우산 리뷰 (메타분석 30편, AMSTAR 2 HIGH 0편): 짧은 임플란트 대 거상·치조정접근 대 측방접근·TSFE 기법 간 비교 모두 임플란트 생존율 95–100%, **생존율로 기법 순위를 매길 수 없음**.
 > - 양성 돌발성 체위성 현훈 (Benign Paroxysmal Positional Vertigo, BPPV): 주로 망치 타격식 osteotome에서 보고(30편 중 4편 MA만 다룸) — 사건 수 적고 정의 불일치라 인과 아닌 시사적 신호; 술식 선택 시 환자 설명 항목.
@@ -47,7 +47,7 @@ source: synthesis
 
 Synthesis of 12 held wiki papers (2 umbrella reviews, 2 SR/MA, 1 RCT, 3 prospective, 2 narrative reviews, 1 in-vitro, 1 case report; 1 retracted paper excluded) answering "when can a post-sinus-lift implant be loaded" from ISQ (Implant Stability Quotient) trajectories across two-stage lateral-window and transcrestal simultaneous-placement protocols.
 
-Two-stage lateral-window placement starts at ISQ ~60s (not immediately loadable) and reaches ISQ ≥73 at 3 months with bovine bone mineral (BBM) or at 6 months with β-TCP; by 4 months all graft types statistically equal ungrafted natural bone (p=0.789, Jelusic 2014); transcrestal simultaneous placement with insertion ISQ ≥70 permits 12-week early loading (Liu 2018 RBH 3.5 mm ISQ 72.6); osseodensification significantly raises ISQ over osteotome technique (Starch-Jensen 2025 SR+MA, Low GRADE), but the Better 2026 umbrella of 30 meta-analyses re-rates that review to LOW AMSTAR 2 confidence and finds 95–100% survival with no technique ranking, while short implants (Vetromilla 2021 umbrella) are a survival-equivalent alternative to lifting in low RBH.
+Two-stage lateral-window placement starts at ISQ ~60s (not immediately loadable) and reaches ISQ ≥73 at 3 months with bovine bone mineral (BBM) or at 6 months with β-TCP; by 4 months all graft types statistically equal ungrafted natural bone (p=0.789, Jelusic 2014); after transcrestal simultaneous placement one case was restored at 14 weeks once ISQ reached 72.6 at 8 and 76.6 at 12 weeks (Liu 2018, RBH 3.5 mm; placement ISQ not reported); osseodensification significantly raises ISQ over osteotome technique (Starch-Jensen 2025 SR+MA, Low GRADE), but the Better 2026 umbrella of 30 meta-analyses re-rates that review to LOW AMSTAR 2 confidence and finds 95–100% survival with no technique ranking, while short implants (Vetromilla 2021 umbrella) are a survival-equivalent alternative to lifting in low RBH.
 
 ISQ loading thresholds: <60 → delayed loading (4–6 months additional observation); 60–70 → early loading with close monitoring; >70 → immediate/early loading acceptable; serial ISQ tracking is more informative than any single reading, and a stability dip at 2–4 weeks requires re-measurement before loading — overall evidence is moderate-or-lower, so per-patient ISQ measurement governs final decisions.
 
@@ -55,7 +55,7 @@ ISQ loading thresholds: <60 → delayed loading (4–6 months additional observa
 
 12편 종합(우산 리뷰 2, SR/MA 2, RCT 1, 전향적 3, 서술적 리뷰 2, in-vitro 1, 증례보고 1; 철회 1편 제외) — 2단계 측창법 및 치조정접근 상악동 거상 (TSFE) 동시식립에서 임플란트 안정성 지수(Implant Stability Quotient, ISQ) 궤적과 부하 시기.
 
-2단계 측창법: 식립 직후 ISQ 60 초반(즉시부하 불가) → 소뼈 유래 골(BBM)군 3개월 ISQ ≥73 부하 가능, β-TCP군은 6개월 대기; 4개월이면 이식재 종류 무관 비증대 자연골과 통계적 동등(p=0.789); TSFE 동시식립은 초기 ISQ ≥70 시 12주 조기부하 가능(Liu 2018 잔존골고(RBH) 3.5 mm에서 ISQ 72.6); 골밀도화(Osseodensification)가 골내세공기(osteotome)보다 ISQ 유의하게 높으나(Starch-Jensen 2025, 낮은 GRADE) Better 2026 우산 리뷰가 그 신뢰도를 LOW로 재평가·생존율 95–100%로 기법 순위 불가; 낮은 RBH에서는 짧은 임플란트가 생존율 동등한 거상 대안(Vetromilla 2021).
+2단계 측창법: 식립 직후 ISQ 60 초반(즉시부하 불가) → 소뼈 유래 골(BBM)군 3개월 ISQ ≥73 부하 가능, β-TCP군은 6개월 대기; 4개월이면 이식재 종류 무관 비증대 자연골과 통계적 동등(p=0.789); TSFE 동시식립은 8주 72.6·12주 76.6 확인 후 14주에 보철한 1례가 있음(Liu 2018, 잔존골고(RBH) 3.5 mm, 식립 당일 ISQ 미보고); 골밀도화(Osseodensification)가 골내세공기(osteotome)보다 ISQ 유의하게 높으나(Starch-Jensen 2025, 낮은 GRADE) Better 2026 우산 리뷰가 그 신뢰도를 LOW로 재평가·생존율 95–100%로 기법 순위 불가; 낮은 RBH에서는 짧은 임플란트가 생존율 동등한 거상 대안(Vetromilla 2021).
 
 ISQ 부하 임계값: <60 → 지연부하(4–6개월 추가 관찰), 60–70 → 조기부하+면밀 모니터링, >70 → 즉시/조기부하 고려; 안정성 딥(stability dip) 2–4주 구간 부하 금지·재측정; 전체 근거는 중등도 이하라 개별 환자 ISQ 직접 측정이 결정 원칙.
 
@@ -71,7 +71,7 @@ ISQ 부하 임계값: <60 → 지연부하(4–6개월 추가 관찰), 60–70 �
 |---|---|---|
 | < 60 | 지연 부하 (4–6개월 추가 관찰) | Oh 2008 |
 | 60–70 | 조기 부하 가능 + 면밀한 모니터링 | Oh 2008 |
-| > 70 | 즉시/조기 부하 고려 가능 | Oh 2008, Liu 2018 |
+| > 70 | 즉시/조기 부하 고려 가능 | Oh 2008 |
 
 > **주의**: 단일 ISQ 값보다 **경시적 추적(serial ISQ)** 이 중요. 상승 추세 = 골유착 진행, 하강 = 조기 경보 (Sennerby 2008)
 
@@ -120,12 +120,12 @@ ISQ
 
 | 술식 | 식립 ISQ | 부하 시기 | 조건 |
 |---|---|---|---|
-| TSFE + PRF (내시경) | **72.6** (Liu 2018, RBH 3.5mm) | **12주** | ISQ >70 확인 필수 |
+| TSFE + PRF (내시경) | 미보고 — 8주 **72.6**, 12주 76.6 (Liu 2018, RBH 3.5mm, n=1) | **14주** 보철 (12주 인상) | 부하 전 ISQ >70 재확인 |
 | TSMEOD (osseodensification) | **>70 유의하게 높음** | 12주 목표 가능 | Starch-Jensen 2025 SR+MA — AMSTAR 2 LOW로 재평가(Better 2026) |
 | HaeNaem CW-OD (경치조 간접) | ISQ 미보고 — 4mo CBCT 골고↑ 확인 | 데이터 없음 | Changrani 2024 (n=12, RCBH 6–8mm, 무이식) — **RETRACTED/철회됨, 인용 금지**; ISQ 미측정 + 철회로 부하 시기 권고 도출 불가 [근거 무효] |
 | Osteotome TSFE | ISQ ↑ but < TSMEOD | 12–16주 | TSMEOD보다 낮음 |
 
-**핵심**: TSFE는 동시식립이므로 식립 즉시 ISQ가 70 이상이면 12주(3개월) 조기부하 가능. ISQ 60대이면 2단계와 마찬가지로 추가 대기.
+**핵심**: TSFE 동시식립에서 "식립 즉시 ISQ 70 이상이면 12주 부하"는 위키 운영 기준이며 Liu 2018이 뒷받침하지 않는다(2026-12-27 정정). 8–12주에 ISQ를 다시 재고 70 이상일 때 부하한다. ISQ 60대이면 2단계와 마찬가지로 추가 대기.
 
 > **Qualification (2026-11-24) — OD > osteotome ISQ claim**: [[sinus-lift/transcrestal/better-2026-umbrella-review-meta-analyses-transcrestal-sinus-floor-elevation]] (umbrella of 30 TSFE meta-analyses, 2015–April 2026; AMSTAR 2: 0 HIGH / 9 MODERATE / 11 LOW / 10 CRITICALLY LOW) re-rates [[sinus-lift/transcrestal/starch-jensen-2025-transcrestal-sinus-osseodensification-meta-analysis]] from MODERATE to LOW confidence, so the TSMEOD ISQ and complication advantage should be read as *promising, not settled*. The umbrella also finds implant survival 95–100% across short implants vs SFE, transcrestal vs lateral, and within-TSFE technique comparisons, with no technique showing a clear survival advantage — survival cannot rank techniques. ISQ superiority therefore remains a surrogate-level argument for OD, not an outcome-level one. Appraisal caveats of the umbrella itself: not prospectively registered, English only, extraction not fully duplicated, narrative synthesis (no new pooled estimate).
 >
@@ -155,7 +155,7 @@ ISQ
 | **Osseodensification 술식** | ISQ ↑ (vs osteotome/lateral) — 근거 신뢰도 LOW로 재평가, 생존율 차이 없음 | Starch-Jensen 2025; Better 2026 |
 | **이식재 결정화도 ↑ (BBM)** | 3개월 ISQ 더 빨리 상승 | Ramirez-Fernandez 2017 |
 | **이식재 종류 (β-TCP vs HA)** | 4개월 이후 ISQ 차이 없음 | Jelusic 2014 |
-| **PRF (무이식)** | 동시식립 시 ISQ 72.6 가능 | Liu 2018 (n=1) |
+| **PRF (무이식)** | 동시식립 8주 후 ISQ 72.6 | Liu 2018 (n=1) |
 | **피질골 두께 ↑** | ISQ ↑ | di-Stefano 2021 |
 | **i-PRF (경치조골 간접법)** | 6개월 ISQ ~70–75 (무이식·정맥혈 대비 유의↑) | Ragher 2025 (n=64, 4-arm RCT) |
 | **NovaBone 합성골 (경치조골 간접법)** | 6개월 ISQ ~76 — i-PRF와 동등(NS) | Ragher 2025 (n=64, 4-arm RCT) |

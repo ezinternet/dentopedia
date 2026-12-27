@@ -46,5 +46,5 @@ Retrospective cohort (Kyung Hee University, 2014–2020) evaluating predictors o
 ## Related Papers
 - [[bone-regeneration/ridge-preservation/atieh-2015-alveolar-ridge-preservation-cochrane-review]] — ARP evidence base; dimensional benefits
 - [[bone-regeneration/ridge-preservation/avila-ortiz-2014-alveolar-ridge-preservation-systematic-review]] — ARP SR+MA; graft + membrane optimal
-- [[bone-regeneration/ridge-preservation/arroteia-2025-alveolar-ridge-preservation-posterior-rct]] — posterior ARP RCT; horizontal loss in all groups
+- [[bone-regeneration/ridge-preservation/arroteia-2025-alveolar-ridge-preservation-posterior-rct]] — posterior ARP RCT; crestal width kept with xenograft, lost without it
 - [[bone-regeneration/ridge-preservation/pezzella-2026-beta-tcp-alveolar-ridge-preservation-sr]] — β-TCP for ARP; material choice context

@@ -41,7 +41,7 @@ relations:
 > - 이 페이지는 임플란트 안정성 지수(Implant Stability Quotient, ISQ)/공명주파수분석(Resonance Frequency Analysis, RFA)의 의사결정 3축 — 측정 도구·임계값·영향 변수 — 을 정리한 `implants/isq/` 40편의 spine이다.
 > - **방법의 기원**: RFA는 Meredith 1996이 임플란트-조직 계면 안정성 정량화 기법으로 최초 도입했고(ISQ 척도의 개념적 뿌리), Nedir 2004가 식립 시 ISQ(≥49 지연/≥54 즉시부하)로 골유착 유지를 예측 가능함을 보였다 — 현 임계값 ladder의 역사적 토대.
 > - **임계값**: 식립 시 ISQ ≥ 70 또는 4–6주 healing 후 ISQ ≥ 65가 조기/즉시 부하(early/immediate loading)의 임계 (Andersson 2019 + Bavetta 2024). [확인]
-> - **측정 도구**: Osstell과 Periotest는 상관성이 우수해 임상 호환 가능하나, 수치가 직관적인 **Osstell(1–100)을 1차 추천**. SmartPeg는 토크 ≥ 10 Ncm로 표준화해야 정확 (Kastel 2019).
+> - **측정 도구**: Osstell과 Periotest는 상관성이 우수해 임상 호환 가능하나, 수치가 직관적인 **Osstell(1–100)을 1차 추천**. SmartPeg는 마운트로 약 4–6 Ncm에 맞춰 조인다: 손조임이 6 Ncm보다 평균 2점 낮았다는 보고(Naughton 2023)와 2–11 Ncm에서 차이가 없었다는 보고(Kästel 2019)가 있다. 기존 "≥10 Ncm"는 원문 근거가 없어 2026-12-27 삭제.
 > - **영향 변수**: 피질골(cortical bone) 두께와 macro-design(tapered·platform)이 ISQ의 주 결정인자이고, 임플란트 길이·직경의 영향은 상대적으로 약하다 (Stoilov 2023, Chatvaratthana 2017). 단, **직경**은 T2(2차 안정성) ISQ에서 시스템 독립적 일반 예측인자 (β=+3.4~+4.2, Huang 2017 n=557 다변량 회귀).
 > - **치조정 피질골의 지배**: 치조정에서 3mm 이내 피질골 두께만 ISQ와 강한 상관 (r=0.885); 6·9mm 깊이와 해면골은 무관 (Chatvaratthana 2017 전향적, n=19). CBCT 식립 전 평가로 ISQ 예측 가능.
 > - **기기 대안**: Anycheck(IST/감쇠용량분석 Damping Capacity Analysis, DCA)가 Osstell(ISQ/RFA)과 동등한 골밀도·길이 반응을 보이며 측정자 독립적 — SmartPeg 수기조임 변동이 없어 비전문가도 일관된 값 획득 (Lee 2024 체외, n=60).
@@ -59,7 +59,7 @@ relations:
 
 ## Three-line Summary
 
-Decision-ladder synthesis of ~40 ISQ/RFA papers across 3 axes: (1) measurement device — Osstell (ISQ 1–100) recommended over Periotest for interpretability, SmartPeg torque ≥10 Ncm required for accuracy; Anycheck (DCA) is a valid operator-independent alternative; (2) loading threshold — ISQ ≥70 at placement OR ≥65 after 4–6 weeks is the early/immediate-loading cutoff, with immediate loading additionally requiring IT ≥35 Ncm (ISQ from Andersson 2019 n=745; IT from Bavetta 2019); Type IV bone normally runs ISQ 58–65 — do not auto-delay. In immediate flapless single molars, ISQ–IST agreement rose from 69.2% at placement to 92.3% at impression yet limits of agreement stayed ≈±10 — the DCA device is comparable but not interchangeable, so use the same device for longitudinal monitoring (Cha 2026 retrospective n=52).
+Decision-ladder synthesis of ~40 ISQ/RFA papers across 3 axes: (1) measurement device — Osstell (ISQ 1–100) recommended over Periotest for interpretability, SmartPeg tightened with a mount at about 4–6 Ncm (Naughton 2023; Kästel 2019 found no torque effect within 2–11 Ncm); Anycheck (DCA) is a valid operator-independent alternative; (2) loading threshold — ISQ ≥70 at placement OR ≥65 after 4–6 weeks is the early/immediate-loading cutoff, with immediate loading additionally requiring IT ≥35 Ncm (ISQ from Andersson 2019 n=745; IT from Bavetta 2019); Type IV bone normally runs ISQ 58–65 — do not auto-delay. In immediate flapless single molars, ISQ–IST agreement rose from 69.2% at placement to 92.3% at impression yet limits of agreement stayed ≈±10 — the DCA device is comparable but not interchangeable, so use the same device for longitudinal monitoring (Cha 2026 retrospective n=52).
 
 Cortical bone thickness at <3 mm depth is the dominant ISQ determinant (r=0.885; Chatvaratthana 2017 prospective n=19); tapered design and wider diameter (+3.4 to +4.2 per mm diameter at secondary stability; Huang 2017 n=557 multivariate regression) matter more than implant length; CBCT cortical-thickness assessment before placement allows ISQ prediction and loading-decision planning.
 
@@ -67,7 +67,7 @@ ISQ and insertion torque (IT) are complementary, not interchangeable — their c
 
 ## 세줄요약
 
-ISQ/RFA 40편 의사결정 ladder 3축: (1) 측정 도구 — Osstell(ISQ 1–100, 직관적) 1차 권장, SmartPeg 토크 ≥10 Ncm 표준화 필수, Anycheck(DCA)는 측정자 독립적 대안; (2) 임계값 — 식립 시 ISQ ≥70 또는 4–6주 후 ≥65가 조기/즉시 부하 기준, 즉시 부하는 추가로 IT ≥35 Ncm 필요(ISQ는 Andersson 2019 n=745, IT는 Bavetta 2019); Type IV 골은 ISQ 58–65가 정상분포 — 자동 지연 결정 금지. 즉시 플랩리스 단일 구치에서 ISQ–IST 일치도는 식립 69.2%→인상 92.3%로 개선되나 일치한계는 ≈±10 유지 — **비교 가능하나 상호교환 불가, 종단 추적은 동일 기기** (Cha 2026 후향적 n=52).
+ISQ/RFA 40편 의사결정 ladder 3축: (1) 측정 도구 — Osstell(ISQ 1–100, 직관적) 1차 권장, SmartPeg는 마운트로 약 4–6 Ncm에 조임(Naughton 2023; Kästel 2019는 2–11 Ncm에서 차이 없음), Anycheck(DCA)는 측정자 독립적 대안; (2) 임계값 — 식립 시 ISQ ≥70 또는 4–6주 후 ≥65가 조기/즉시 부하 기준, 즉시 부하는 추가로 IT ≥35 Ncm 필요(ISQ는 Andersson 2019 n=745, IT는 Bavetta 2019); Type IV 골은 ISQ 58–65가 정상분포 — 자동 지연 결정 금지. 즉시 플랩리스 단일 구치에서 ISQ–IST 일치도는 식립 69.2%→인상 92.3%로 개선되나 일치한계는 ≈±10 유지 — **비교 가능하나 상호교환 불가, 종단 추적은 동일 기기** (Cha 2026 후향적 n=52).
 
 피질골 두께(3 mm 이내)가 ISQ의 지배적 결정인자(r=0.885, Chatvaratthana 2017 전향적 n=19); 테이퍼 디자인·넓은 직경(직경 1 mm당 2차 안정성 ISQ +3.4~+4.2, Huang 2017 n=557 다변량)이 임플란트 길이보다 더 중요; CBCT로 식립 전 피질골 두께 평가 시 ISQ 예측 가능.
 
@@ -81,7 +81,7 @@ ISQ와 삽입토크(IT)는 보완 지표(상관 r=0.44, I²>90%, Tisci 2026 SR+M
 1. **ISQ ≥70 (식립 시) 또는 ≥65 (4-6주 healing 후) — early/immediate loading 임계** — Andersson 2019 + Bavetta 2024 (본 sub-cat의 spine). [확인]
 2. **Osstell vs Periotest 상관성 우수, 임상에서 호환 가능. Osstell 1차 추천 (수치 직관적)** — Al-Jetaily 2010, Zix 2008. Anycheck(IST/DCA)도 Osstell과 같은 상승 궤적을 그리며 즉시 구치에서 골유착 후 일치도 92.3%에 도달하나, 일치한계 ≈±10 때문에 **상호교환 불가·동일 기기 종단 추적** — Lee 2024(체외) → Cha 2026(임상, 즉시 구치 2시점). [확인]
 3. **Cortical bone 두께·macro-design (tapered·platform)이 ISQ의 주 결정인자. 길이·직경은 상대적으로 약함** — Chatvaratthana 2017, Stoilov 2023, Nandini 2022, Shiffler 2016. [확인]
-4. **SmartPeg torque (≥10 Ncm) 측정 정확도에 영향. 표준 torque 적용 필수** — Kastel 2019. [확인]
+4. **SmartPeg 조임 토크의 영향은 엇갈린다 — 2–11 Ncm에서 차이 없음(Kästel 2019), 손조임이 6 Ncm보다 평균 2.05점 낮음(Naughton 2023).** 마운트 사용으로 일정하게 조이면 충분하다. [확인]
 
 ## Results
 
@@ -91,7 +91,7 @@ ISQ와 삽입토크(IT)는 보완 지표(상관 r=0.44, I²>90%, Tisci 2026 SR+M
 |---|---|---|
 | [[implants/isq/al-jetaily-2010-osstell-periotest-implant-stability-in-vitro]] | in-vitro | Osstell·Periotest 상관성 — 임상 호환 가능 |
 | [[implants/isq/zix-2008-osstell-periotest-implant-stability-clinical]] | clinical | Osstell·Periotest 임상 비교 |
-| [[implants/isq/kastel-2019-smartpeg-torque-isq-rfa]] | in-vitro | SmartPeg torque ≥10 Ncm 표준 |
+| [[implants/isq/kastel-2019-smartpeg-torque-isq-rfa]] | in-vitro | 손조임 2–11 Ncm vs 기계 5 Ncm: ISQ 차이 없음 |
 | [[implants/isq/bhandarkar-2023-rfa-mathematical-modeling-implant-stability]] | in-vitro | RFA 수학적 모델링 |
 | [[implants/isq/won-2008-smartpeg-sterilization-rfa-implant-stability]] | in-vitro | SmartPeg 400회 반복 측정·6종 소독법 후 ISQ 변화 없음; 자성 소실 임계 150°C — 임상 오토클레이브(132°C) 안전 |
 | [[implants/isq/lee-2024-primary-implant-stability-isq-devices-invitro]] | in-vitro (n=60, polyurethane 15/30 PCF) | Osstell Beacon+(ISQ/RFA) vs Anycheck(IST/DCA): 동등한 골밀도·길이 반응 (R up to 1.000 ISQ, 0.999 IST); **Anycheck가 측정자 독립적** (표준 토크 고정); 저밀도골 길이 연장 효과 확인, 중밀도골 10mm 이상 부가 효과 없음 |
@@ -104,7 +104,7 @@ ISQ와 삽입토크(IT)는 보완 지표(상관 r=0.44, I²>90%, Tisci 2026 SR+M
 **SmartPeg 재사용·소독 신뢰성 (Won 2008, in vitro)**: 400회 반복 측정·부착-탈착, 오토클레이브(132°C/15min)·UV·고온오일·끓는물·H₂O₂+알코올·진공건열(138°C/5min) 6종 소독 후 ISQ 유의한 변화 없음. 자성 소실(임플란트 안정성 측정 불가)은 150°C 이상에서만 발생 → 임상 소독 프로토콜에서 SmartPeg 재사용 안전. 제조사 1회 사용 권고는 보수적.
 
 **임상 ladder (도구 선택)**:
-1. **표준 chairside** — Osstell IDx 또는 Beacon. SmartPeg 토크 표준 (≥10 Ncm).
+1. **표준 chairside** — Osstell IDx 또는 Beacon. SmartPeg는 SafeMount 또는 플라스틱 마운트로 조임(약 4–6 Ncm).
 2. **여러 방향 측정** — 근·원·협·설 4방향. 1방향만 평균과 ≥10 차이 시 재측정.
 3. **Periotest** — 가능하나 음수 출력 (-8~+50). Osstell ISQ (1-100)이 직관적.
 4. **SmartPeg 재사용** — 오토클레이브(132°C) 반복 소독 후 ISQ 신뢰성 유지 (Won 2008). 150°C 초과 건열만 주의.
@@ -197,7 +197,7 @@ ISQ와 삽입토크(IT)는 보완 지표(상관 r=0.44, I²>90%, Tisci 2026 SR+M
 
 - [[implants/isq/cappare-2015-initial-bic-insertion-torque-depth-integral-in-vivo]] — in vivo: insertion torque/depth integral correlates with initial BIC (intra-op stability quantification).
 - [[implants/isq/nkenke-2003-implant-stability-histomorphometry-cadaver-correlation]] — cadaver: RFA ↔ oral-side cortical height and BIC; no correlation with CT bone mineral density or BV/TV.
-- [[implants/isq/al-juboori-2024-cortical-thickness-implant-stability-sr]] — SR: cortical thickness → higher IT/ISQ (primary + secondary stability).
+- [[implants/isq/al-juboori-2024-cortical-thickness-implant-stability-sr]] — SR (6 studies): cortical thickness → primary stability (insertion torque); ISQ correlation not significant.
 - [[implants/isq/rosas-diaz-2023-rfa-mapping-nanostructured-hydroxyapatite]] — prospective case series (n=21): weekly ISQ mapping for nano-HA surface implants over 20 weeks; dip weeks 2–3, recovery by week 8–10; surface-specific trajectory data for nano-HA (SIN-UNITITE).
 - [[implants/isq/fu-2023-implant-stability-marginal-bone-level-pilot]] — prospective pilot (n=156, 2 yr): bone density and IT dominate MBL prediction (r=0.826, 0.794); secondary ISQ negatively correlates with MBL (r=−0.581); secondary ISQ stabilizes after 6 months; primary ISQ has no independent MBL effect.
 

@@ -29,8 +29,8 @@ ingested_date: "2026-10-07"
 
 ## Three-line Summary
 
-Retrospective cohort study (Clin Oral Implants Res 2026, n=28 patients, 112 zygomatic implants, mean follow-up 8.2±4.1 years, 2006–2024) evaluating Quad Zygoma Protocol as rescue therapy for failed full-arch maxillary implant rehabilitation due to advanced peri-implantitis. Zygomatic implant survival was 98.2% and prosthetic success 96.4%; sinusitis developed in 28.5% of patients at a mean of 5.92 years postoperatively but all cases were successfully managed medically without implant loss. The Quad Zygoma Protocol is supported as a predictable rescue option despite a high sinusitis burden requiring long-term surveillance.
+Retrospective cohort study (Clin Oral Implants Res 2026, n=28 patients, 112 zygomatic implants, mean follow-up 8.2±4.1 years, 2006–2024) evaluating Quad Zygoma Protocol as rescue therapy for failed full-arch maxillary implant rehabilitation due to advanced peri-implantitis. Zygomatic implant survival was 98.2% and prosthetic success 96.4%; sinusitis developed in 28.5% of patients (8); 6 were treated with medication and 2 needed functional endoscopic sinus surgery, without implant loss (the abstract says all were managed medically). The Quad Zygoma Protocol is supported as a predictable rescue option despite a high sinusitis burden requiring long-term surveillance.
 
 ## 세줄요약
 
-후향적 코호트(Clin Oral Implants Res 2026, n=28명, 광대뼈 임플란트 112개, 평균 추적 8.2±4.1년, 2006–2024) — 진행된 임플란트 주위염으로 실패한 상악 전악 임플란트 재활의 Quad Zygoma Protocol 구조 치료 평가. 광대뼈 임플란트 생존율 98.2%·보철 성공률 96.4%; 부비동염은 술 후 평균 5.92년에 28.5%에서 발생했으나 전 증례 약물 치료만으로 해결(임플란트 손실 없음). 높은 부비동염 발생률에도 예측 가능한 구조 치료법으로 지지; 장기 감시 필수.
+후향적 코호트(Clin Oral Implants Res 2026, n=28명, 광대뼈 임플란트 112개, 평균 추적 8.2±4.1년, 2006–2024) — 진행된 임플란트 주위염으로 실패한 상악 전악 임플란트 재활의 Quad Zygoma Protocol 구조 치료 평가. 광대뼈 임플란트 생존율 98.2%·보철 성공률 96.4%; 부비동염은 28.5%(8명)에서 발생해 6명은 약물, 2명은 내시경 부비동 수술(FESS)로 해결됐다(임플란트 손실 없음). 높은 부비동염 발생률에도 예측 가능한 구조 치료법으로 지지; 장기 감시 필수.
