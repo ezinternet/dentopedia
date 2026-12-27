@@ -91,5 +91,5 @@ This Angle Orthodontist systematic review and meta-analysis (Serafin, Boccalari,
 
 - [[orthodontics/clear-aligner/bruni-2024-clear-aligner-maxillary-expansion-mixed-dentition]] — extends: prospective n=40 Invisalign First mixed dentition; this SR+MA synthesizes broader evidence and adds mandibular arch data
 - [[orthodontics/clear-aligner/fonseca-planells-2026-clear-aligner-maxillary-expansion-growing]] — reinforces: SR+MA comparing CA vs conventional expanders in growing patients; confirms CA expansion is predominantly dentoalveolar and less effective than conventional expanders
-- [[orthodontics/clear-aligner/gazzani-2026-mixed-dentition-2year-stability]] — reinforces: prospective Invisalign First stability data confirms treatment gains are maintained, lending clinical relevance to the predictability estimates here
+- [[orthodontics/clear-aligner/gazzani-2026-mixed-dentition-2year-stability]] — reinforces: retrospective Invisalign First stability data (n=20, no control) suggest treatment gains are maintained, lending clinical relevance to the predictability estimates here
 - [[orthodontics/clear-aligner/de-la-rosa-gay-2025-expansion-predictability-clear-aligner]] — refines: adult retrospective n=98 Invisalign; complements mixed dentition data with adult population, showing posterior maxilla weakness is consistent across age groups

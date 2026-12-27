@@ -1,6 +1,6 @@
 ---
 title: "Practical Guide for Anticoagulant and Antiplatelet Reversal in Clinical Practice."
-authors: Aldhaeefi M, Badreldin HA, Alshaya A, Alqahtani T, Alshaya O, Al Yami MS, Al Harbi S, Al Sulaiman K, Alrashed M, Alshennawi M, Alkathiri A, Aljabri A, Almohammed OA
+authors: Aldhaeefi M, Badreldin HA, Alsuwayyid F, Alqahtani T, Alshaya O, Al Yami MS, Bin Saleh K, Al Harbi SA, Alshaya AI
 year: 2023
 source: aldhaeefi-2023-practical-guide-for-anticoagulant-and.md
 category: [drug/anticoagulants]

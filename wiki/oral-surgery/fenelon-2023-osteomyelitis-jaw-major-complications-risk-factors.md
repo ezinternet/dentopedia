@@ -17,7 +17,7 @@ tags: [osteomyelitis, jaw, alcohol, smoking, malnutrition, implant-related, comp
 
 Retrospective cohort of 54 histologically confirmed jaw osteomyelitis cases over 20 years at a single university hospital, testing which factors predict major complications or a refractory course.
 
-Alcohol habit (41.2% vs 10.8%, p = 0.025), smoking (p = 0.018), malnutrition (p = 0.027), and implant-induced osteomyelitis (p = 0.003) were associated with major complications (17/54, 31.5%), while clinical bone exposure predicted treatment failure (p = 0.030).
+Alcohol habit (present in 41.2% of complicated vs 10.8% of uncomplicated cases, p = 0.025), smoking (p = 0.018), malnutrition (p = 0.027), and implant-induced osteomyelitis (p = 0.003) were associated with major complications (17/54, 31.5%), while clinical bone exposure predicted treatment failure (p = 0.030).
 
 Alcohol is one of four pre-treatment flags for a complicated course of jaw osteomyelitis — with the important caveat that the study is small, single-centre, and never separates alcohol from the smoking and malnutrition it travels with.
 
@@ -25,7 +25,7 @@ Alcohol is one of four pre-treatment flags for a complicated course of jaw osteo
 
 후향적 코호트 (악골 골수염 54명, 20년, 단일 대학병원): 주요 합병증 및 불응성 경과의 위험인자 분석.
 
-음주 습관 (41.2% 대 10.8%, p = 0.025), 흡연 (p = 0.018), 영양실조 (p = 0.027), 임플란트 유발 골수염 (p = 0.003)이 주요 합병증 (17/54, 31.5%)과 연관됐고, 임상적 골 노출은 치료 실패를 예측 (p = 0.030).
+음주 습관 (합병증군의 41.2% 대 비합병증군의 10.8%, p = 0.025), 흡연 (p = 0.018), 영양실조 (p = 0.027), 임플란트 유발 골수염 (p = 0.003)이 주요 합병증 (17/54, 31.5%)과 연관됐고, 임상적 골 노출은 치료 실패를 예측 (p = 0.030).
 
 음주는 합병증 경과를 시사하는 4가지 술전 표지 중 하나 — 다만 소규모·단일기관이며 음주를 흡연·영양실조와 분리하지 못했다는 점이 결정적 한계.
 
@@ -36,7 +36,7 @@ Fifty-four patients with histologically confirmed osteomyelitis of the jaw, trea
 ## Key Contributions
 
 - **Moves alcohol from aetiology to prognosis.** Earlier literature listed alcohol as a predisposing factor for *developing* jaw osteomyelitis; this study associates it with *complications once the disease exists*.
-- **Gives absolute contrasts, not just p-values**: 41.2% vs 10.8% for major complications.
+- **Gives absolute contrasts, not just p-values**: an alcohol habit in 41.2% of complicated vs 10.8% of uncomplicated cases.
 - **Defines implant-induced osteomyelitis as an aggressive subtype** — 41.2% of complicated cases followed recent implant placement (p = 0.003), consistent with the wider literature on implant-associated OMJ.
 - **Separates two different prognostic questions** — who gets a complication, and who fails treatment — and finds different predictors for each.
 
@@ -64,7 +64,7 @@ Fifty-four patients with histologically confirmed osteomyelitis of the jaw, trea
 
 ## Clinical Reading
 
-- **Ask about drinking before jaw surgery, and document it.** In this series a documented alcohol habit more than tripled the proportion of patients who went on to a fracture, deep neck abscess, or fistula.
+- **Ask about drinking before jaw surgery, and document it.** In this series 7 of 11 patients with a documented alcohol habit (63.6%) had a fracture, deep neck abscess, or fistula versus 10 of 43 without (23.3%), about 2.7 times (calculated from Table 2; unadjusted).
 - **Do not separate it from smoking and nutrition.** All three were significant, all three cluster in the same patients, and the study reports no multivariable model — treat them as one "host reserve" cluster rather than three independent levers.
 - **Implant-related osteomyelitis deserves a lower threshold for escalation.** 41.2% of complicated cases followed recent implant placement; a non-healing implant site in a drinker is not a wait-and-see situation.
 - **Bone exposure is the visible failure flag.** If the bone is exposed, the course tends to be refractory regardless of the habit history.

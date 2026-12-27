@@ -88,7 +88,7 @@ Context quoted by the authors from other studies: in a review of 43 odontogenic 
 - Evidence weight is low (n=7, uncontrolled), so it should not replace the ENT-dental algorithms of [[oral-medicine/odontogenic-sinusitis/lin-2024-odontogenic-maxillary-sinusitis-expert-consensus]].
 
 ## Related Papers
-- [[oral-medicine/odontogenic-sinusitis/albu-2025-treatment-landscape-odontogenic-sinusitis]] — review reporting frequent FESS need in implant-related disease and ~97% success with one-stage dental plus ESS; this series narrows that to non-chronic cases where socket lavage may spare FESS.
+- [[oral-medicine/odontogenic-sinusitis/albu-2025-treatment-landscape-odontogenic-sinusitis]] — review reporting frequent FESS need in implant-related disease and ~97% success with one-stage dental plus ESS (fistula, infected-graft and implant cases; case series); this series narrows that to non-chronic cases where socket lavage may spare FESS.
 - [[oral-medicine/odontogenic-sinusitis/lin-2024-odontogenic-maxillary-sinusitis-expert-consensus]] — consensus algorithm the authors position socket lavage against.
 - [[sinus-lift/lateral/park-2024-surgical-drainage-simultaneous-sinus-floor]] — independent intraoral intentional-drainage-and-irrigation approach to avoid FESS (n=2).
 - [[sinus-lift/lateral/nam-2014-fess-intraoral-implant-related-sinusitis]] — contrasting case with obstructed ostium needing FESS plus intraoral surgery.

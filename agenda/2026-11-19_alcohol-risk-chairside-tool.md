@@ -37,7 +37,7 @@ output:
 - wiki/implants/survival/doring-2025-…md — 수술 시점 금주 = 회복 (정형외과 모델)
 - wiki/oral-surgery/rech-2021-…sr.md — 간경변 출혈 0–8.9%
 - wiki/oral-surgery/medina-2018-…md — 190내원/333치아, 혈소판 P=0.026, R²=0.16
-- wiki/oral-surgery/fenelon-2023-…md — 골수염 주요합병증 41.2% vs 10.8%
+- wiki/oral-surgery/fenelon-2023-…md — 골수염 음주자 비율: 합병증군 41.2% vs 비합병증군 10.8%
 - wiki/drug/systemic-disease/desai-2023-…md — 금단 = 수술 위험
 
 # Output

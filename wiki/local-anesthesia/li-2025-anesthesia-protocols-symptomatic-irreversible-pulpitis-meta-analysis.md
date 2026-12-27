@@ -29,17 +29,17 @@ tags:
 
 SR+MA of 16 RCTs (Front Dent Med 2025; PROSPERO CRD42025638427) comparing anesthetic protocols for symptomatic irreversible pulpitis (SIP) in mandibular teeth — the most clinically challenging anesthesia scenario in dentistry.
 
-Modified protocols (articaine, supplemental infiltration, volume increase, additives) achieve 3.34× higher success than conventional IANB with 2% lidocaine (OR = 3.34; 95% CI: 2.49–4.48; high-quality evidence; I² = 0%); IANB outperforms buccal infiltration (OR = 4.03); 4% articaine shows highest success (OR = 4.18, moderate certainty) followed closely by 2% lidocaine (OR = 3.94, moderate certainty).
+Modified protocols (articaine, supplemental infiltration, volume increase, additives) raise the odds of success versus conventional IANB with 2% lidocaine (odds ratio 3.34, not a 3.34-fold success rate; 95% CI: 2.49–4.48; high-quality evidence; I² = 0%); in subgroup analysis IANB outperforms buccal infiltration (OR = 4.03); 4% articaine shows highest success (OR = 4.18, moderate certainty) followed closely by 2% lidocaine (OR = 3.94, moderate certainty).
 
-The empirical evidence that the clinical default (2% lidocaine IANB alone) is systematically suboptimal for SIP — the failure rate of 12–65% is not random noise but a systematic limitation that modified protocols overcome.
+The empirical evidence that the clinical default (2% lidocaine IANB alone) is systematically suboptimal for SIP — the paper's introduction cites IANB failure rates of 12–65% from earlier studies (background, not its own pooled result), and modified protocols improve the odds of success.
 
 ## 세줄요약
 
 16개 RCT SR+MA (Front Dent Med 2025) — 하악 치아 증상성 비가역성 치수염 (Symptomatic Irreversible Pulpitis, SIP) 국소마취 (Local Anesthesia, LA) 프로토콜 비교; 임상적으로 가장 어려운 마취 시나리오.
 
-변형 프로토콜 (아티카인·보조 침윤·용량 증가·첨가제)은 표준 하악 신경 차단 (Inferior Alveolar Nerve Block, IANB) 2% 리도케인 대비 3.34배 성공률 (OR = 3.34; 95% CI: 2.49–4.48; 고질 증거; I² = 0%); IANB > 협측 침윤 (Buccal Infiltration, BI) (OR = 4.03); 4% 아티카인 가장 높은 성공 (OR = 4.18, 중간 확신) — 2% 리도케인 (OR = 3.94)과 CI 겹침.
+변형 프로토콜 (아티카인·보조 침윤·용량 증가·첨가제)은 표준 하악 신경 차단 (Inferior Alveolar Nerve Block, IANB) 2% 리도케인 대비 성공 오즈 상승 (교차비 OR = 3.34, 성공률이 3.34배라는 뜻이 아님; 95% CI: 2.49–4.48; 고질 증거; I² = 0%); IANB > 협측 침윤 (Buccal Infiltration, BI) (OR = 4.03); 4% 아티카인 가장 높은 성공 (OR = 4.18, 중간 확신) — 2% 리도케인 (OR = 3.94)과 CI 겹침.
 
-2% 리도케인 단독 IANB의 SIP 실패율 12–65%는 우연이 아닌 체계적 한계이며, 변형 프로토콜로 극복 가능함을 입증.
+2% 리도케인 단독 IANB는 SIP에서 차선임을 시사 — 실패율 12–65%는 이 논문의 통합값이 아니라 서론에서 인용한 선행 연구 범위.
 
 ## Study Design
 
@@ -76,7 +76,7 @@ Note: CI ranges overlap between articaine and lidocaine — no statistically sig
 
 ## Clinical Significance
 
-- Conventional treatment (OR denominator) = IANB with 2% lidocaine alone: failure rate ~12–65%
+- Conventional treatment (OR denominator) = IANB with 2% lidocaine alone: failure rate ~12–65% (background range cited in the introduction, not a pooled result of this review)
 - Modified protocols achieve OR 3.34–4.18 — a profound improvement in SIP management
 - Articaine mechanism: thiophene ring → higher lipid solubility → better tissue penetration; in acute pulpitis, diffusion advantage partially counteracted by "bone barrier collapse—high clearance—low threshold blockage" triple effect
 - Practical implication: consider articaine BI after IANB for SIP, or supplemental IOI/ILI
@@ -90,6 +90,7 @@ Egger test P = 0.461 > 0.05 → no significant publication bias; funnel plot sym
 - **Stated — certainty**: the articaine estimate (OR 4.18) was downgraded to moderate certainty for imprecision (only 5 studies, wide CI) and the 2% lidocaine estimate (OR 3.94) for minor inconsistency (one trial found no difference); the two agents' CIs overlap, so "articaine highest" is not a statistically established superiority.
 - **Comparator and pooling (editorial observation)**: the denominator "conventional treatment" is IANB with 2% lidocaine alone, while the pooled "modified protocols" arm combines many different interventions (supplemental infiltration, volume changes, adjuvants such as mannitol, bupivacaine, intraligamentary/intrapulpal routes), so OR 3.34 is an average across non-equivalent strategies, not an estimate for any one protocol.
 - **Trial size and geography**: included trials are small (roughly 15–56 per arm, one with 152) and several subgroup estimates are country-based (Iran, US, India); country subgroups are not independent of intervention type.
+- **Internal inconsistency**: the abstract says "fourteen RCTs" and "3.62 times"; the body analyses 16 RCTs with OR 3.34.
 - **Two pooled values reported**: random-effects OR 3.34 and fixed-effect OR 3.79 both appear in the held text; the abstract's headline is 3.34.
 - **Outcome**: success is defined clinically (adequate pain control, stable vital signs, no marked stress response) rather than by a uniform objective test.
 

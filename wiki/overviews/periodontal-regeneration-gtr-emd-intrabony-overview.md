@@ -107,7 +107,7 @@ The newly ingested evidence changes three parts of the wiki's earlier picture, w
 | PRF in class II furcation | [[periodontics/host-modulation/miron-2024-prf-furcation-defects-sr-ma]] | PRF + OFD VCAL +1.42 mm; PRF ≈ graft ≈ membrane | 21 RCTs, <12-mo follow-up |
 | Pre-surgical site preparation | [[periodontics/host-modulation/aimetti-2025-doxycycline-local-delivery-periodontal-regeneration-rct]] | Doxycycline before MIST + EMD + xenograft: CAL 4.1 vs 3.2 mm, NNT 2.73 | Single RCT, non-smokers |
 | Alloplast standalone | [[periodontics/jafari-2026-clinical-efficacy-of-bioactive-glass]]; [[periodontics/jasser-2021-effectiveness-beta-tricalcium-phosphate-comparison]] | Bioactive glass CAL MD 1.49 mm; β-TCP > debridement, ≈ or < auto/allograft | Small, heterogeneous; cannot be ranked against GTR/EMD |
-| Tissue-engineering frontier | [[periodontics/host-modulation/liu-2019-periodontal-bone-ligament-cementum-regeneration]] | Bone + PDL + cementum triad regenerated in animal models; clinical use limited to grafts and collagen membranes | Preclinical to early clinical |
+| Tissue-engineering frontier | [[periodontics/host-modulation/liu-2019-periodontal-bone-ligament-cementum-regeneration]] | Bone + PDL + cementum triad regenerated in animal models; clinical use limited to grafts, collagen membranes and several 3D-bioprinted materials | Preclinical to early clinical |
 
 ## Where the Evidence Agrees
 

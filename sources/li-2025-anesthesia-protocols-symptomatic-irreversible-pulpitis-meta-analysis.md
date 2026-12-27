@@ -38,7 +38,7 @@ relations:
 
 SR+MA of 16 RCTs (Front Dent Med 2025; PROSPERO CRD42025638427) comparing anesthetic protocols for symptomatic irreversible pulpitis (SIP) in mandibular teeth — the most clinically challenging anesthesia scenario in dentistry.
 
-Modified protocols (articaine, supplemental infiltration, volume increase, additives) achieve 3.34× higher success than conventional IANB with 2% lidocaine (OR = 3.34; 95% CI: 2.49–4.48; high-quality evidence; I² = 0%); IANB outperforms buccal infiltration (OR = 4.03); 4% articaine shows highest success (OR = 4.18, moderate certainty) followed closely by 2% lidocaine (OR = 3.94, moderate certainty).
+Modified protocols (articaine, supplemental infiltration, volume increase, additives) raise the odds of success versus conventional IANB with 2% lidocaine (odds ratio 3.34, not a 3.34-fold success rate; 95% CI: 2.49–4.48; high-quality evidence; I² = 0%); in subgroup analysis IANB outperforms buccal infiltration (OR = 4.03); 4% articaine shows highest success (OR = 4.18, moderate certainty) followed closely by 2% lidocaine (OR = 3.94, moderate certainty).
 
 Provides the empirical evidence that the clinical default (2% lidocaine IANB alone) is systematically suboptimal for SIP — the failure rate of 12–65% is not random noise but a systematic limitation that modified protocols overcome.
 
@@ -46,7 +46,7 @@ Provides the empirical evidence that the clinical default (2% lidocaine IANB alo
 
 16개 RCT SR+MA (Front Dent Med 2025) — 하악 치아 증상성 비가역성 치수염 (SIP) 국소마취 프로토콜 비교; 임상적으로 가장 어려운 마취 시나리오.
 
-변형 프로토콜(아티카인·보조 침윤·용량 증가·첨가제)은 표준 IANB 2% 리도케인 대비 3.34배 성공률 (OR = 3.34; 95% CI: 2.49–4.48; 고질 증거; I² = 0%); IANB > 협측 침윤 (OR = 4.03); 4% 아티카인 가장 높은 성공 (OR = 4.18, 중간 확신) — 2% 리도케인 (OR = 3.94)과 CI 겹침.
+변형 프로토콜(아티카인·보조 침윤·용량 증가·첨가제)은 표준 IANB 2% 리도케인 대비 성공 오즈 상승 (교차비 OR = 3.34, 성공률이 3.34배라는 뜻이 아님; 95% CI: 2.49–4.48; 고질 증거; I² = 0%); IANB > 협측 침윤 (OR = 4.03); 4% 아티카인 가장 높은 성공 (OR = 4.18, 중간 확신) — 2% 리도케인 (OR = 3.94)과 CI 겹침.
 
 2% 리도케인 단독 IANB의 SIP 실패율 12–65%는 우연이 아닌 체계적 한계이며, 변형 프로토콜로 극복 가능함을 입증.
 
@@ -93,7 +93,7 @@ Egger test P = 0.461 > 0.05 → no significant publication bias; funnel plot sym
 
 ## Clinical Significance
 
-- "Conventional treatment" (OR denominator) = IANB with 2% lidocaine alone: failure rate ~12–65%
+- "Conventional treatment" (OR denominator) = IANB with 2% lidocaine alone: failure rate ~12–65% (background range the paper cites from earlier studies, not its own pooled result)
 - Modified protocols achieve OR 3.34–4.18 — a profound improvement in SIP management (Results)
 - Articaine mechanism: thiophene ring → higher lipid solubility → better tissue penetration; BUT in acute pulpitis, diffusion advantage partially counteracted by "bone barrier collapse—high clearance—low threshold blockage" triple effect
 - Practical implication: consider articaine BI after IANB for SIP, or supplemental IOI/ILI

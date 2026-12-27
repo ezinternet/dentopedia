@@ -105,7 +105,7 @@ Three propositions organise the evidence:
 | [[oral-medicine/odontogenic-sinusitis/lin-2024-odontogenic-maxillary-sinusitis-expert-consensus]] | Framework | expert consensus | Dental cause elimination + ESS drainage in a multidisciplinary algorithm; no lavage route recorded on our page | consensus |
 | [[oral-medicine/odontogenic-sinusitis/kim-2019-definition-management-odontogenic-maxillary]] | Comparator morbidity | narrative review | Caldwell-Luc: postoperative maxillary cyst, paresthesia, sinus wall sclerosis | narrative-review |
 | [[sinus-lift/lateral/kim-2019-maxillary-implants-otolaryngologist-perspective]] | Ostial patency | narrative review (ENT) | Natural-ostium patency, not mucosal thickness, is the decision variable | narrative-review |
-| [[oral-medicine/odontogenic-sinusitis/albu-2025-treatment-landscape-odontogenic-sinusitis]] | Framework | narrative review | One-stage dental + ESS ~97% success; implant-related ODS ~79% needed ESS (Kim n=19) | narrative-review |
+| [[oral-medicine/odontogenic-sinusitis/albu-2025-treatment-landscape-odontogenic-sinusitis]] | Framework | narrative review | One-stage dental + ESS ~97% success (fistula/infected graft/implant cases; case series); implant-related ODS ~79% needed ESS (Kim n=19) | narrative-review |
 | [[oral-medicine/odontogenic-sinusitis/craig-2022-odontogenic-sinusitis-state-art]] | Scope boundary | narrative review (ENT) | Topical saline irrigation unstudied in odontogenic sinusitis | narrative-review |
 | [[sinus-lift/lateral/kozuma-2017-chronic-sinusitis-sinus-augmentation-infection]] | Risk: implants into a diseased sinus | retrospective cohort, 109 patients / 121 sinuses | Pre-op chronic sinusitis strongest predictor of infection and implant loss after lateral augmentation (p=0.007 each); 8/121 sinuses (6.6%) complicated | retrospective |
 | [[sinus-lift/pseudocyst/shenoy-2013-maxillary-antrolith-recurrent-sinusitis-case]] | Risk: retained bone fragments | case report, n=1 | Antrolith around bone chips left by Caldwell-Luc ~30 years earlier; recommends thorough cavity irrigation at ESS | case-report |
@@ -353,7 +353,7 @@ Unilateral sinusitis with a dental / iatrogenic source confirmed
 - [[oral-medicine/odontogenic-sinusitis/lin-2024-odontogenic-maxillary-sinusitis-expert-consensus]] — consensus algorithm with ESS drainage
 - [[oral-medicine/odontogenic-sinusitis/kim-2019-definition-management-odontogenic-maxillary]] — Caldwell-Luc morbidity; CLP/FESS/MESS comparison
 - [[sinus-lift/lateral/kim-2019-maxillary-implants-otolaryngologist-perspective]] — ostium patency as decision variable
-- [[oral-medicine/odontogenic-sinusitis/albu-2025-treatment-landscape-odontogenic-sinusitis]] — one-stage dental + ESS ~97%; implant-related ~79% ESS (Kim n=19)
+- [[oral-medicine/odontogenic-sinusitis/albu-2025-treatment-landscape-odontogenic-sinusitis]] — one-stage dental + ESS ~97% (fistula/infected graft/implant cases); implant-related ~79% ESS (Kim n=19)
 - [[oral-medicine/odontogenic-sinusitis/craig-2022-odontogenic-sinusitis-state-art]] — topical saline irrigation unstudied in odontogenic sinusitis
 - [[sinus-lift/lateral/kozuma-2017-chronic-sinusitis-sinus-augmentation-infection]] — pre-op chronic sinusitis predicts infection and implant loss after lateral augmentation
 - [[sinus-lift/pseudocyst/shenoy-2013-maxillary-antrolith-recurrent-sinusitis-case]] — retained bone chips as antrolith nidus; irrigation at ESS

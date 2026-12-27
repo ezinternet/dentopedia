@@ -12,7 +12,7 @@ pmid: "37510830"
 
 ## Why Ingested
 
-The sweep's remaining open question was whether heavy drinking worsens the *infectious* complications of jaw surgery, not just healing and bleeding. This 20-year series is the wiki's only page that puts alcohol habit into a complication model for jaw osteomyelitis, and it does so with an effect large enough to change a consent conversation: 41.2% of drinkers had a major complication versus 10.8% of non-drinkers. It also documents implant-induced osteomyelitis as a distinct aggressive subtype, which ties the page back to the implant category.
+The sweep's remaining open question was whether heavy drinking worsens the *infectious* complications of jaw surgery, not just healing and bleeding. This 20-year series is the wiki's only page that puts alcohol habit into a complication model for jaw osteomyelitis, and it does so with an effect large enough to change a consent conversation: an alcohol habit was present in 41.2% of complicated cases versus 10.8% of uncomplicated ones, i.e. 7/11 drinkers (63.6%) versus 10/43 non-drinkers (23.3%) had a major complication. It also documents implant-induced osteomyelitis as a distinct aggressive subtype, which ties the page back to the implant category.
 
 → [[oral-surgery/fenelon-2023-osteomyelitis-jaw-major-complications-risk-factors]]
 
@@ -44,7 +44,7 @@ Clinical bone exposure predicted a refractory course (p = 0.030) while a dental 
 ## 2. Key Contributions
 
 - **Puts alcohol into a complication model, not just an aetiology list.** Prior literature named alcohol as a predisposing factor for *developing* osteomyelitis; this study associates it with *major complications* once the disease exists (p = 0.025).
-- **Quantifies the contrast in absolute terms**: 41.2% of patients with an alcohol habit had a major complication versus 10.8% without.
+- **Quantifies the contrast in absolute terms**: an alcohol habit was present in 41.2% (7/17) of complicated versus 10.8% (4/37) of uncomplicated cases; read the other way, 7/11 drinkers (63.6%) versus 10/43 non-drinkers (23.3%) had a major complication (calculated from Table 2).
 - **Identifies implant-induced osteomyelitis as an aggressive subtype** (p = 0.003; 41.2% of complicated cases were implant-related), tying the page to the implant literature.
 - **Separates predictors of complication from predictors of refractory course** — alcohol/smoking/malnutrition/implant aetiology for the former; bone exposure for the latter.
 
