@@ -101,6 +101,6 @@ Clinical bottom line: NAC provides a minimally invasive pretreatment with mid- t
 ## Related Papers
 
 - [[dental-materials/zirconia/lopes-2023-universal-adhesives-zirconia-long-term]] — extends: bench-level universal-adhesive durability data validated here by clinical long-term retention outcomes.
-- [[dental-materials/zirconia/comba-2021-chemical-bonding-cubic-zirconia]] — reinforces: in-vitro chemical bonding strategies for translucent/cubic zirconia, confirmed clinically by NAC matching APA at 8 years.
+- [[dental-materials/zirconia/comba-2021-chemical-bonding-cubic-zirconia]] — in-vitro contrast: four bonding systems on cubic zirconia all lost strength after thermocycling; this trial adds 8-year clinical data on a different surface treatment.
 - [[dental-materials/zirconia/leitao-2022-monolithic-zirconia-single-crown-survival-sr]] — relationship: zirconia restoration survival evidence for single crowns; present paper covers a different prosthesis class (minimally invasive cantilever RBFDP).
 - [[dental-materials/zirconia/kosmac-1999-grinding-sandblasting-flexural-strength-zirconia]] — relationship: documents APA-induced zirconia surface damage — the mechanistic rationale why non-abrasive NAC is clinically desirable.

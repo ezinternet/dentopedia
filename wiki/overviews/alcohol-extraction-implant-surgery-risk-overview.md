@@ -202,4 +202,4 @@ The one place it does make a judgement is the bleeding panel, because two held s
 - [[overviews/systemic-host-risk-factors-implant-survival-overview]] — the parent risk-stratification hub; alcohol was absent from it before this synthesis.
 - [[overviews/peri-implantitis-risk-assessment-overview]] — where the OR 2.07 now sits among the other peri-implantitis indicators.
 - [[implants/survival/fan-2024-smoking-early-implant-failure-sr-ma]] — the smoking equivalent; the two habits should be compared, not ranked from memory.
-- [[implants/survival/caggiano-2022-smoking-cessation-periodontal-peri-implant-sr]] — cessation evidence for smoking; note that alcohol has no equivalent cessation literature in this wiki.
+- [[implants/survival/caggiano-2022-smoking-cessation-periodontal-peri-implant-sr]] — smoking-cessation SR (natural teeth only, no implant data); alcohol has no cessation literature in this wiki either.

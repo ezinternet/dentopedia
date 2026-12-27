@@ -55,7 +55,7 @@ agenda: agenda/2026-05-27_drug-overview-split.md
 > - DM 임플란트 의사결정 임계: HbA1c <7.0% 정상 준함 / 7.0–9.0% 식립 가능+모니터링 강화+CHX 양치 / >9.0% 연기·내과 협진 우선.
 > - **HbA1c dose-response 정량화** (Abichandani 2026, n=782, 5.6년): HbA1c ≥8% → 5년 실패율 8.1%(vs <7%=3.2%), 임플란트 주위염(Peri-Implantitis, PI) 26.0%(vs 12.1%) — 8% 이상에서 비선형 위험 급증. 시간가변 HbA1c 모델링으로 근거의 정밀도 향상.
 > - **GLP-1 수용체 작용제(GLP-1 Receptor Agonist, GLP-1RA) 임플란트 함의** (Ahmad 2025 내러티브 리뷰): 엑세나타이드·리라글루타이드가 혈당 강하와 독립적으로 임플란트 주위 골형성 촉진·치주 염증 억제(Wnt/β-catenin). 유일 임상연구: GLP-1RA군 임플란트 주위 골소실 인슐린·메트포민 대비 유의 감소(p<0.01). 세마글루타이드(Semaglutide) 복용 환자 증가 → 타액저하 주의([[drug/systemic-disease/mawardi-2023-semaglutide-associated-hyposalivation-case-series]]).
-> - HbA1c 함정: Hb 변이·빈혈·용혈·수혈·만성신부전(CKD)에서 위양/위음 가능(Chen 2022, Weykamp 2013). HbA1c 단독 신뢰 금지, 공복·random glucose 병행. eAG(mg/dL) = 28.7 × A1C − 46.7(Nathan 2008).
+> - HbA1c 함정: Hb 변이·빈혈·용혈·수혈·만성신부전(CKD)에서 위양/위음 가능(Chen 2022, Weykamp 2013). 특히 **CKD 4–5기·투석·EPO 치료는 HbA1c가 실제보다 낮게**(0.7–1.5%) 나오므로 "7% 미만"을 조절 양호로 읽지 말고 당화알부민 등으로 확인(Chen 2022). HbA1c 단독 신뢰 금지, 공복·random glucose 병행. eAG(mg/dL) = 28.7 × A1C − 46.7(Nathan 2008).
 > - DDI: 고령 환자 DDI 보유율 40.7%, 처방자 인식률 42.7%(Pyo 2026). 대표 major DDI = Epinephrine + β-blocker. Major DDI는 31–60세 + 심혈관(CVD) 환자 집중(Colibasanu 2025).
 > - **항고혈압약(Antihypertensive, AHT)·스타틴(Statin)과 임플란트 결과** (Chidiac 2026·Masri 2024): 복용 고혈압 환자 임플란트 실패율이 정상혈압 대조군보다 **오히려 낮음** — 10년 위험비(Hazard Ratio, HR) 0.23(p=0.013, Chidiac 2026), 조기임플란트실패(Early Implant Failure, EIF) 2.29% vs 정상혈압 4.33%(p=.01, Masri 2024; 단 보정 OR 0.618, p=.059로 유의성 소실). 스타틴 HR 0.16은 95% CI 0.02–1.15·실패 1건이라 불확실. 미복용 고혈압이 조율 최고 — 환자수준 EIF 28.6%(14명 중 4명). SSRI 포함 항우울제 HR 2.17(위험). Carlos 2024(소규모 n=57): 혼란변수 주의.
 > - Vasoconstrictor: 1:200,000 에피네프린이 1:80,000과 진통 동등하면서 혈역학적으로 더 안전(Karm 2017 RCT n=51) → CVD·고혈압·갑상선항진증 포함 1차 선택. 비선택적 β-blocker(Propranolol) 복용 시 희석+용량 minimize+BP/HR 모니터링.
@@ -158,7 +158,7 @@ Clinical decision thresholds: HbA1c <7.0% proceed normally; 7.0–9.0% proceed w
 [확인] **Nathan 2008** — eAG (mg/dL) = 28.7 × A1C − 46.7 (R²=0.84). HbA1c를 estimated Average Glucose로 환산.
 
 → **임상 적용** [미검증]:
-- CKD·만성 빈혈·수혈 환자에서 **HbA1c 위양/위음 가능** — 공복 혈당·random glucose도 같이 확인.
+- CKD·만성 빈혈·수혈 환자에서 **HbA1c 위양/위음 가능** — 공복 혈당·random glucose도 같이 확인. CKD 4–5기·투석은 낮게 나오는 쪽(Chen 2022).
 - HbA1c 7.0%만 단독 신뢰 금지. 환자가 SMBG (self-monitoring blood glucose) 기록 있으면 함께 검토.
 
 ---

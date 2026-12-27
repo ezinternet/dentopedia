@@ -64,7 +64,7 @@ VST panel: Type II socket + 심미부위 → VST vs open-flap GBR 비교 (Ebrahi
 - MREC 23.1%
 - CTG IIP midfacial 퇴축 0.41mm 감소 (Seyssens 2021)
 - VST PES 12.78 vs GBR 11.56 p=0.03 (Ebrahim 2026)
-- 금연 효과: ≥6mo 전 금연 권고 (Caggiano 2022)
+- 금연: ≥6mo 전 금연은 운영 기준 (Caggiano 2022에는 임플란트 자료·기간 기준 없음, 2026-12-27 정정)
 
 ## 라우터
 - `2026-08-26_km-augmentation-decision-tool.html` — KM 증대 술식 선택

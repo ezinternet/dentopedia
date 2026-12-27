@@ -37,8 +37,8 @@ Long-term benefit of IDS largest with 3-step etch-and-rinse adhesives combined w
   - 2-step EAR: NS for immediate, NS for aged
   - 3-step EAR: ↑ bond strength for both immediate and aged
   - 1-step SE: NS for immediate
-  - 2-step SE: ↑ bond strength
-  - Universal: ↑ bond strength
+  - 2-step SE: ↑ immediate only
+  - Universal: ↑ immediate only
 - Flowable resin + adhesive combination significantly enhances aged bond strength
 - Supports 3-step EAR + flowable resin as the most reliable IDS protocol for long-term bond stability
 
@@ -58,8 +58,8 @@ Long-term benefit of IDS largest with 3-step etch-and-rinse adhesives combined w
 | 2-step EAR | NS (p=0.07) | NS |
 | 3-step EAR | IDS superior | IDS superior (p<0.001) |
 | 1-step SE | NS (p=0.15) | NS |
-| 2-step SE | IDS superior | IDS superior |
-| Universal | IDS superior | IDS superior |
+| 2-step SE | IDS superior | No significant advantage |
+| Universal | IDS superior | No significant advantage |
 | Adhesive + flowable resin layer | IDS superior | IDS superior (p=0.01) |
 
 ## 5. Limitations and Future Work

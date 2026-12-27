@@ -24,7 +24,7 @@ tags: [dental-materials, zirconia, 3y-tzp, 4y-psz, 5y-psz, uhtz, monolithic, tra
 > - FPD 베니어 칩핑이 5년 실데이터 최다 합병증(Lolos 2025) → monolithic으로 회피 가능. Connector 단면: 후방부 4mm², 전치부 9mm²(3Y 기준).
 > - 축④ 대합치 마모: 단일체 Zr 마모는 임상 허용, 연마(polishing) < 유약(glazing)의 역설 — 유약 표면이 첫 layer 마모 후 거친 표면 노출(Steiner 2024). Zr < 금속도재·장석도재, 단 **LDS보다 적지 않음**(León Velastegui 2022: Zr 0.2574 vs LDS 0.0189 μm; Lawson 2014 연마 시 대등). Grade 간 차이는 표면처리에 비해 작음. 상세·교정 근거는 [[overviews/zirconia-antagonist-enamel-wear-overview]].
 > - 임상: 모든 grade 시적 후 occlusal 조정 → 연마 마감(유약 회피), 인계받은 유약 보철 조정부는 재폴리싱.
-> - 축⑤ 접착: 모든 grade 공통 APC(Air-abrasion 50µm Al₂O₃ 1-2 bar + MDP primer + resin cement). 5Y-PSZ도 cubic이지만 hydroxyl group 노출로 MDP 화학결합 유지(Comba 2021) — "5Y는 cubic이라 MDP 약하다"는 오판. 상세 SOP는 ladder 축 1 위임.
+> - 축⑤ 접착: 모든 grade 공통 APC(Air-abrasion 50µm Al₂O₃ 1-2 bar + MDP primer + resin cement). MDP는 표면 hydroxyl group에 결합하므로 cubic에도 결합한다고 보고된다(Comba 2021 고찰). 단 같은 연구에서 큐빅 지르코니아의 4개 접착법 모두 10,000회 열순환 후 유의하게 감소했다. 상세 SOP는 ladder 축 1 위임.
 > - 한국 가용성: Katana(STML/UTML, 전치부 1순위), IPS e.max ZirCAD(Prime 3Y/5Y 조성 그라디언트·MT Multi 4Y/5Y·MT 4Y·LT 3Y), BruxZir(수입 monolithic 3Y/4Y), 국산(DDS·HASS 등 3Y-TZP 후방부).
 > - 다층 지르코니아 (Bakitian 2026 SR, 실험실 58편): 조성 그라디언트가 셰이드 그라디언트보다 대체로 유리하나 확정적 우월성 없음 — multilayer 강도는 제품 설계에 따라 다름.
 > - 확신도: 축①~④ = 근거강함(재료과학·SR+MA·umbrella·5y), 축⑤ 접착 = 합의수준(in vitro 중심, 임상 RCT 부족), 한국 가용성 = 미검증.
@@ -34,7 +34,7 @@ tags: [dental-materials, zirconia, 3y-tzp, 4y-psz, 5y-psz, uhtz, monolithic, tra
 
 Sub-overview decomposing dental zirconia grade selection (3Y-TZP, 4Y-PSZ, 5Y-PSZ, 6Y/UHTZ) into 5 axes: crystallography and the strength–translucency trade-off, grade × indication matrix, thickness–fracture threshold, antagonist enamel wear, and adhesion/surface treatment; yttria ↑ = translucency ↑ but strength ↓ (measured 3Y 1133 vs 5Y 562 MPa, Hergeröder 2022; UHTZ reported at 5Y-level strength, Ban 2023), with grade × indication: posterior FPD/high-load → 3Y, anterior single crown → 5Y-PSZ/multilayer, anterior short-span FPD → 4Y-PSZ.
 
-Keep the manufacturer's minimum occlusal thickness for each grade (no held paper establishes a common 1.5 mm minimum); polishing beats glazing for antagonist wear (glazing leaves rough surface after first layer wears; Steiner 2024); all grades use the same APC bonding protocol (air-abrasion + MDP primer + resin cement), with 5Y-PSZ retaining MDP chemical bonding despite its cubic-dominant phase (Comba 2021 in vitro).
+Keep the manufacturer's minimum occlusal thickness for each grade (no held paper establishes a common 1.5 mm minimum); polishing beats glazing for antagonist wear (glazing leaves rough surface after first layer wears; Steiner 2024); all grades use the same APC bonding protocol (air-abrasion + MDP primer + resin cement); on cubic zirconia all four bonding systems tested lost strength significantly after 10,000 thermocycles (Comba 2021 in vitro).
 
 Clinical error patterns to avoid: placing UHTZ in posterior high-load sites; "zirconia is strong so minimal prep is fine"; assuming 5Y-PSZ bonds poorly because it is cubic; re-glazing after intraoral occlusal adjustment instead of polishing.
 
@@ -44,7 +44,7 @@ Clinical error patterns to avoid: placing UHTZ in posterior high-load sites; "zi
 
 grade별 제조사 권장 최소 교합면 두께 확보(공통 1.5 mm를 입증한 보유 논문 없음); 대합치 마모는 연마(polishing) < 유약(glazing) 역설 — 유약층 마모 후 거친 면 노출(Steiner 2024); 지르코니아 마모량 < 금속도재·장석도재(Aljomard 2022 SR+MA, Shah 2024 umbrella), LDS와는 대등하거나 LDS가 더 적음(León Velastegui 2022 via Shah 2024; Lawson 2014).
 
-접착: 모든 grade 공통 APC(air-abrasion + MDP primer + resin cement); 5Y-PSZ는 cubic 우세이지만 MDP 화학결합 유지(Comba 2021 in vitro); UHTZ를 전 부위에 쓰거나 "Zr 강하니 최소삭제 OK"는 오판 — 임상 결정은 적응증 → 두께 → 표면처리 순으로 판단한다.
+접착: 모든 grade 공통 APC(air-abrasion + MDP primer + resin cement); 큐빅 지르코니아는 4개 접착법 모두 열순환 후 유의 감소(Comba 2021 in vitro); UHTZ를 전 부위에 쓰거나 "Zr 강하니 최소삭제 OK"는 오판 — 임상 결정은 적응증 → 두께 → 표면처리 순으로 판단한다.
 
 ## Summary
 
@@ -53,7 +53,7 @@ grade별 제조사 권장 최소 교합면 두께 확보(공통 1.5 mm를 입증
 핵심 명제 5개:
 1. **Yttria 함량 ↑ → 투명도 ↑, 강도 ↓ — trade-off 는 결정상 비율 (tetragonal vs cubic) 로 설명** — Ban 2023 narrative-review. [확인]
 2. **실측 굴곡강도 3Y 1133 vs 5Y 562 MPa** — Hergeröder 2022. UHTZ는 5Y와 비슷 (Ban 2023). 후방부 FPD 는 3Y, 전치부 단관 monolithic 은 5Y/UHTZ. [확인]
-3. **5Y-PSZ (cubic phase 우세) 도 MDP 화학결합 유지 — 접착 약점 아님. CoJet + 실란 + MDP primer 가 6mo 안정성 최고** — Comba 2021 in-vitro. [확인]
+3. **큐빅 지르코니아 접착은 노화에 약하다 — 4개 접착법 모두 10,000회 열순환 후 유의 감소, Signum Zirconia Bond만 상대적으로 높음(14.53 MPa)** — Comba 2021 in-vitro. CoJet+MDP 병용군이나 3Y 비교는 없다. [확인]
 4. **단일체 지르코니아 대합치 enamel 마모는 임상 허용 수준. 연마 < 유약 처리 (역설). Zr < 금속도재·장석도재 (LDS보다 적지는 않음)** — Aljomard 2022 SR+MA + Shah 2024 umbrella; 2026-12-09 교정, [[overviews/zirconia-antagonist-enamel-wear-overview]]. [확인]
 5. **두께는 grade 별 제조사 권장 최소치를 확보한다** — 공통 1.5 mm 기준과 <1 mm 파절 급증은 보유 논문으로 확인되지 않음. [미검증]
 
@@ -77,7 +77,7 @@ grade별 제조사 권장 최소 교합면 두께 확보(공통 1.5 mm를 입증
 |---|---|---|
 | [[dental-materials/zirconia/ban-2023-dental-zirconia-types-development-review]] | narrative-review (Dental Mat J 2023) | **UHTZ 제조기술(Cyclic CIP·Plus Y)과 물성** + 발전사. Y₂O₃ stabilizer + 결정상 (monoclinic·tetragonal·cubic) 메커니즘. T-M phase transformation toughening 원리 |
 | [[dental-materials/zirconia/miyazaki-2013-current-status-zirconia-restoration-review]] | narrative-review (J Prosthodont Res 2013) | Y-TZP · Ce-TZP 비교. CAD/CAM 가공·도재 결합·레진 결합·표면처리·대합치 마모·임상 결과 종합 |
-| [[dental-materials/zirconia/comba-2021-chemical-bonding-cubic-zirconia]] | in-vitro | **5Y-PSZ (cubic 우세) 도 MDP 반응성 유지**. CoJet + silane + MDP 프라이머 6mo 가장 안정. Cubic phase 가 chemical bonding 약화시키지 않음 |
+| [[dental-materials/zirconia/comba-2021-chemical-bonding-cubic-zirconia]] | in-vitro | **4개 접착법 모두 열순환 후 유의 감소**. Signum Zirconia Bond만 유의하게 높음. 3Y 비교·CoJet+MDP 병용군 없음 |
 
 **Grade × 결정상·임상 위치** (강도는 실측치만 표기: Hergeröder 2022; UHTZ는 Ban 2023):
 | Grade | Yttria | 주 결정상 | 굴곡강도 (MPa) | 투명도 | 임상 위치 |
@@ -162,7 +162,7 @@ grade별 제조사 권장 최소 교합면 두께 확보(공통 1.5 mm를 입증
 
 | Spine paper | Evidence | Key finding |
 |---|---|---|
-| [[dental-materials/zirconia/comba-2021-chemical-bonding-cubic-zirconia]] | in-vitro | **5Y-PSZ MDP 반응성 유지**. CoJet + silane + MDP primer 6mo 가장 안정. Cubic phase 가 약점 아님 |
+| [[dental-materials/zirconia/comba-2021-chemical-bonding-cubic-zirconia]] | in-vitro | **4개 접착법 모두 열순환 후 유의 감소**. Signum Zirconia Bond만 유의하게 높음 |
 | [[dental-materials/ceramic/blatz-2018-resin-bonding-high-strength-ceramics-review]] | narrative-review | APC concept 원전 — Air-abrade · Prime · Cement. Grade 무관 적용 |
 
 **임상 ladder — grade 별 접착 차이**:
@@ -171,7 +171,7 @@ grade별 제조사 권장 최소 교합면 두께 확보(공통 1.5 mm를 입증
 3. **UHTZ (6Y+)**: 동일 protocol. 단 두께 부족 시 air-abrasion 후 잔여 두께 < 1 mm 우려 — 검토 필요.
 4. **Multilayer (M3Y/M5Y)**: 도재 측 sandblasting 회피 — gradient 부위 균질 처리.
 
-**오판 패턴**: "5Y-PSZ 는 cubic 이라 MDP 약하다" — Comba 2021 반박. Cubic 도 hydroxyl group 노출되어 MDP 반응. [확인]
+**오판 패턴**: "5Y-PSZ 는 cubic 이라 MDP 가 안 붙는다" — cubic 에도 결합한다는 보고가 있다(Comba 2021 고찰의 인용). 반대로 "약점이 없다"도 과장이다: 같은 연구에서 큐빅 지르코니아 접착은 열순환 후 전 군이 유의하게 감소했고 3Y와의 비교는 없었다. [확인]
 
 ### 축 2 보강 — 2026 임상 결과 데이터 (grade 비층화)
 
@@ -213,7 +213,7 @@ Papers that cite this overview but were not yet covered above.
 
 - [[dental-materials/zirconia/ban-2023-dental-zirconia-types-development-review]] — grade 발전사·결정학 spine
 - [[dental-materials/zirconia/miyazaki-2013-current-status-zirconia-restoration-review]] — 종합 review
-- [[dental-materials/zirconia/comba-2021-chemical-bonding-cubic-zirconia]] — 5Y-PSZ MDP 결합
+- [[dental-materials/zirconia/comba-2021-chemical-bonding-cubic-zirconia]] — 큐빅 지르코니아 접착 내구성
 - [[dental-materials/ali-2023-cadcam-restoration-failure-reasons-sr-ma]] — CAD/CAM 수복물 생존·성공률 SR+MA (Lampl 2023)
 - [[dental-materials/zirconia/lolos-2025-zirconia-restorations-5year-retrospective]] — 5y retrospective
 - [[dental-materials/zirconia/aswal-2023-cadcam-zirconia-lithium-disilicate-crowns-sr-ma]] — CAD/CAM vs PFM SR+MA

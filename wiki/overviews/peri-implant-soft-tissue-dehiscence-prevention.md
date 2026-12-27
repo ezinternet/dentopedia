@@ -28,7 +28,7 @@ source: synthesis
 > - 서베일런스(2026-11-24): 2021–2026 PubMed 우산리뷰 검색 — 신규 umbrella 없음; Cochrane 연조직 증대 overview(PMID 40662426)는 프로토콜 단계 → 추후 재확인.
 > - 즉시식립 CTG: midfacial 퇴축 0.41 mm 감소(95% CI 0.21–0.61); 저자는 thin biotype 등 고위험에서 고려하라고 권고(Seyssens 2021); 단 CTG vs 이종 콜라겐 매트릭스 우위는 통계적으로 marginal(Azadi 2025 NMA) → thin biotype 아니면 콜라겐 매트릭스 대체 가능.
 > - 해부학적 근간: 협측 골판(Facial Bone Wall) <1mm → 발치 후 흡수 → 협측 점막 지지 상실 → 퇴축 → PSTD(Martins 2024); 따라서 연조직 술식 + 골 보존 술식 결합 필요.
-> - 흡연: 금연은 시간 의존 효과 — 식립 ≥6개월 전 금연 권고(Caggiano 2022).
+> - 흡연: 금연은 권하되 "식립 6개월 전"이라는 기간은 위키 운영 기준이다. Caggiano 2022에는 임플란트 자료도 기간 기준도 없다(2026-12-27 정정).
 > - 위험 분류 → 술식: LOW(표준 식립, CTG optional) / MOD(CTG 또는 콜라겐 매트릭스 + SG mandatory + palatal-biased position) / HIGH(식립 전 FGG로 KT 증대 → CTG + SG + GBR).
 > - 기존 PSTD 관리: ≤1mm 관찰+위생, 1~3mm CTG 보강, ≥3mm + 협측 골 결손 → 보철 제거 + GBR + 재수복.
 > - **점막 두께 기준의 전향 근거 (2026-12-23 추가)**: 5년 코호트(Tavelli 2026, 133개)에서 변연 3 mm 하방 점막 두께 2.01 mm가 연조직 변연 안정의 절단값이었다. 단일 기관, 외부 검증 없음.
@@ -62,7 +62,7 @@ Clinical algorithm: LOW risk → standard placement ± CTG; MOD → CTG or xenog
 | implants/peri-implantitis/berglundh-2018-peri-implant-diseases-conditions-consensus | consensus | 2017 World Workshop case definition |
 | implants/peri-implantitis/herrera-2023-prevention-treatment-peri-implant-efp | consensus | EFP S3 guideline — 13 SR 기반 전주기 프로토콜 |
 | implants/peri-implantitis/carra-2023-primordial-primary-prevention-peri-implant-sr-ma | sr+ma | Primordial + primary prevention 효과 |
-| implants/survival/caggiano-2022-smoking-cessation-periodontal-peri-implant-sr | sr | 금연이 peri-implant 결과 개선 |
+| implants/survival/caggiano-2022-smoking-cessation-periodontal-peri-implant-sr | sr | 자연치 7편, 결과 엇갈림; 임플란트 자료 0건 |
 | immediate-implant/martins-2024-facial-bone-wall-immediate-implant-esthetic | sr | facial bone wall ↔ recession 직접 연결 |
 | implants/peri-implantitis/sabri-2025-keratinized-mucosa-implant-health-umbrella-review | umbrella SR + meta-meta-analysis (abstract-only held) | KMW <2 mm → recession eOR 4.05, mPI 5.34, GI 3.131, MBL 1.852; BoP/PD NS |
 | implants/peri-implantitis/fathi-2025-keratinized-mucosa-implant-health-umbrella-review | umbrella SR (narrative, 10 SRs) | KMW ≥2 mm protective across all 10 SRs; FGG/CTG/XCM indication mapping |
@@ -163,7 +163,7 @@ Follow-up time was not a significant moderator — the KM-related risk is persis
 - 치주염 사전 관리 → peri-implant 결과 개선
 - 구강위생 강화 → 점막염 예방
 
-**Caggiano 2022 (sr)** — 금연이 치주 + peri-implant 결과 모두 개선. Cessation 효과는 시간경과 의존 — *식립 ≥6개월 전 금연 권고*.
+**Caggiano 2022 (sr)** — 포함 7편이 모두 자연치이고 결과가 엇갈렸다. 임플란트 주위 자료는 없다. *식립 ≥6개월 전 금연*은 이 논문의 권고가 아니라 위키 운영 기준이다(2026-12-27 정정).
 
 **Berglundh 2018 (consensus)** — 2017 World Workshop case definition. 임상에서 PSTD 진단과 disease (점막염·임플란트 주위염) 진단을 *명확히 구분*해야 함.
 
@@ -241,7 +241,7 @@ Causal chain: Thin facial bone wall → 발치 후 bundle bone 흡수 → 협측
 |---|---|---|---|
 | 전치부 신규 식립 + thin biotype + KT <2 mm | 식립 *전* FGG → 4–8wk healing → IIP + CTG + SG | 즉시 CTG (동시) + collagen matrix overlay | Thoma 2018 + Seyssens 2021; FGG first-line for KMW gain — [[implants/peri-implantitis/fathi-2025-keratinized-mucosa-implant-health-umbrella-review]] |
 | 전치부 신규 식립 + thick biotype + intact wall | 표준 IIP + SG (jump space ≥2 mm); CTG optional | 이종 collagen matrix (CTG 대체) | Azadi 2025 (SUCRA) |
-| 흡연 환자 | ≥6mo 금연 권고 후 식립 | 금연 거부 시 식립 보류 또는 강화 SPT | Caggiano 2022 |
+| 흡연 환자 | ≥6mo 금연 권고 후 식립 | 금연 거부 시 식립 보류 또는 강화 SPT | 운영 기준(직접 근거 없음); 현재흡연 HR 1.59·과거흡연 1.16 비유의는 Kim 2026 |
 | 기존 임플란트 PSTD 1–3 mm | CTG (multi-island 또는 SCTG) | Vestibular incision subperiosteal tunnel access (VISTA) | Tavelli 2025 |
 | 기존 임플란트 PSTD ≥3 mm + 협측 결손 | 보철 제거 → GBR → 6mo healing → 재수복 | (보철 유지 case는) free gingival overlay | Herrera 2023 EFP S3 |
 
@@ -271,7 +271,7 @@ Papers that cite this overview but were not yet covered above.
 - PSTD는 *기대 가능한 자연 진행*. 환자 동의 시 prevalence 46%를 사전 고지.
 - *식립 전 KT 평가*가 가장 cost-effective 예방 — KT <2 mm 시 식립 전 FGG 권고 (umbrella-level association: recession eOR 4.05, Sabri 2025; FGG first-line, Fathi 2025). "강력" 수준은 KT <2 mm + 다른 PSTD 위험인자 동반(HIGH tier)에 한정 — 증대가 PSTD를 예방한다는 중재 근거는 아직 없음 (Cluster 2b).
 - 즉시식립에서 thin biotype은 CTG 동반이 *standard add-on*. Thick biotype은 이종 collagen matrix로 대체 가능.
-- 흡연 환자는 ≥6mo 금연 권고가 evidence-based; 거부 시 SPT 강화.
+- 흡연 환자에게 금연을 권한다. 6개월이라는 기간을 뒷받침하는 보유 논문은 없다; 거부 시 SPT 강화.
 - 기존 PSTD 1–3 mm는 CTG로 회복 가능; ≥3 mm + 협측 골 결손은 보철 제거 + GBR 필요.
 - AO/AAP 2025 + EFP S3 2023 두 consensus가 *prevention-first*를 명시.
 

@@ -12,35 +12,43 @@ source_collection: external
 
 ## Three-line Summary
 
-Systematic review (Dentistry Journal 2022) of PRISMA-compliant studies evaluating the effect of smoking cessation on periodontal and peri-implant clinical indices.
+Systematic review (PRISMA, Dent J 2022; 7 of 916 records included, ROBINS-I) comparing ex-smokers with current smokers and non-smokers for periodontal and peri-implant parameters.
 
-Smoking cessation improves periodontal indices and peri-implant outcomes compared with continued smoking; the degree and timing of recovery are time-dependent after cessation, with heterogeneity across included cessation interventions.
+Findings around natural teeth were contrasting: some studies showed shallower probing depths and less attachment loss in ex-smokers than in current smokers, others showed no difference, and no meta-analysis was possible.
 
-Clinically, patients should be counselled on smoking cessation before and after implant placement; benefits on peri-implant health become apparent over time but individual risk from past smoking history persists.
+No data were found on dental implants or on radiographic bone levels, so the review does not show that quitting improves implant outcomes and gives no cessation interval.
 
 ## 세줄요약
 
-PRISMA 체계적 문헌고찰(Dent J 2022): 흡연 중단(Smoking Cessation)이 치주·임플란트주위 임상 지표에 미치는 효과를 분석.
+과거흡연자를 현재흡연자·비흡연자와 비교해 치주·임플란트 주위 지표를 본 체계적 고찰(PRISMA, Dent J 2022; 916편 중 7편 포함, ROBINS-I).
 
-흡연 중단은 지속 흡연에 비해 치주 지표 및 임플란트주위 결과를 개선하며, 회복의 정도와 시기는 금연 후 시간에 비례하나 중재 방법 간 이질성이 높음.
+자연치 결과는 서로 엇갈렸다. 일부 연구에서 과거흡연자의 탐침깊이·부착소실이 현재흡연자보다 나았지만 차이가 없다는 연구도 있었고 메타분석은 하지 못했다.
 
-임플란트 식립 전후 금연 상담이 필요하며, 과거 흡연력은 임플란트 예후에 지속적 위험요인으로 남는다.
+임플란트 주위 자료와 방사선 골 수준 자료는 한 건도 없어, 금연이 임플란트 결과를 개선한다는 근거나 금연 기간 기준으로 쓸 수 없다.
 
-## 2. Key Contributions
-- 흡연 중단의 peri-implant 효과 SR.
-- Cessation benefit timing characterized.
+## Key Quotes
+- "Reported findings on clinical and crevicular periodontal parameters around natural teeth were contrasting" — Abstract
+- "No data on radiographic parameters were retrieved" — Abstract
+- "No data were retrieved concerning periodontal parameters around dental implants" — Conclusions
 
-## 3. Methodology
-PRISMA SR of smoking cessation studies in periodontal/peri-implant health context.
+## 1. Document Information
+- Dentistry Journal 2022, 10(9):162; DOI 10.3390/dj10090162
+- Systematic review, 7 studies, ROBINS-I, no meta-analysis
 
-## 4. Key Results
-[확인] Cessation improves periodontal indices and peri-implant outcomes vs continued smoking; degree of recovery time-dependent.
+## 2. Key Results
+- **Probing depth**: lower in ex-smokers and non-smokers than in current smokers in two studies (Costa, Beklen); no difference in two (Karaaslan, Liu).
+- **Attachment loss**: greater in current smokers in Costa et al.; similar across groups in Karaaslan et al.
+- **Tooth loss**: higher in current and ex-smokers than in non-smokers; Costa et al. found it highest in ex-smokers, possibly because they were older. Dietrich et al. described a decline toward about 20 years after quitting.
+- **Plaque**: no significant difference between groups in two studies.
+- **Dental implants**: no data. **Radiographic parameters**: no data.
+- **Response to periodontal treatment in ex-smokers**: no relevant data.
 
-## 5. Limitations
-- Heterogeneous cessation interventions
-- Self-report bias in cessation status
+## 3. Limitations
+Heterogeneous designs and exposures, no randomized trials, time since quitting rarely reported.
 
-## 6. Related Work
-- [[implants/fan-2024-smoking-early-implant-failure-sr-ma]] — smoking OR.
-- [[implants/naseri-2020-smoking-levels-implant-failure-sr-ma]] — dose.
+## 4. Related Work
+- [[implants/survival/fan-2024-smoking-early-implant-failure-sr-ma]] — smoking OR.
+- [[implants/survival/naseri-2020-smoking-levels-implant-failure-sr-ma]] — dose.
 - [[periodontics/apatzidou-2022-cigarette-smoking-periodontal-implant-review]] — mechanism.
+
+> 2026-12-27: rewritten against the held PDF.

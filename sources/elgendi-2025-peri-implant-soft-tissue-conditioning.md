@@ -12,19 +12,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Cairo Univ RCT (BMC Oral Health 2025;25:83): 구치부 즉시식립(n=각 군 미상) CAD-CAM socket sealing abutment (SSA, CBCT+scan 기반 pre-milling) vs 표준 케어.
+RCT (Cairo University, 20 patients, 22 immediate implants in the maxillary premolar and molar area, 11 per group) comparing customized CAD-CAM PEEK socket sealing abutments (SSA) with stock titanium healing abutments after flapless extraction and guided placement.
 
-해부학적으로 형성된 healing abutment는 큰 후방 발치와(무피판 밀폐 곤란)와 부적합 socket anatomy에서 emergence profile 형성·연조직 conditioning 동시 달성.
+Total modified pink esthetic score was higher with SSA at crown insertion, 6 months and 1 year (all P < 0.001), and patients were more satisfied at both visits (P < 0.001).
 
-대규모 설명/수치 부재(초록 기준); SSA 군에서 peri-implant soft tissue conditioning 및 emergence profile 우수 경향.
+The benefit concerns soft-tissue profile over one year in a small sample; the SSA was made in advance by an indirect digital workflow, not milled chairside.
 
 ## 세줄요약
 
-Cairo Univ RCT (n=미상, 구치부 즉시식립): CAD-CAM socket sealing abutment (SSA) vs 표준 관리.
+카이로대 RCT(20명, 상악 소구치·대구치 즉시식립 22개, 군당 11개): 무피판 발치와 가이드 식립 후 맞춤 CAD-CAM PEEK 발치와 밀폐 지대주 (Socket Sealing Abutment, SSA)와 티타늄 기성 치유지대주를 비교.
 
-CBCT+scan 기반 pre-surgery 설계·chairside 밀링 SSA로 무피판 상황에서 emergence profile·연조직 conditioning 동시 달성.
+수정 분홍 심미 점수 (modified Pink Esthetic Score, PES) 총점은 보철 장착 시·6개월·1년 모두 SSA가 높았고(모두 P < 0.001), 환자 만족도도 두 시점에서 높았다(P < 0.001).
 
-상세 수치 부족(초록 기준); 디지털 워크플로우 연계 immediate implant 신기술.
+소규모 1년 연조직 형태 결과이며, SSA는 간접 디지털 방식으로 미리 제작한 것이고 체어사이드 밀링이 아니다.
 
 ## 1. Document Information
 - **Title**: Peri-implant soft tissue conditioning of immediate posterior implants by CAD-CAM socket sealing abutments: a randomized clinical trial
@@ -39,13 +39,15 @@ CBCT+scan 기반 pre-surgery 설계·chairside 밀링 SSA로 무피판 상황에
 Anatomically formed healing abutments were proposed to address large posterior extraction sockets that are hard to seal without flap reflection, irregular socket anatomy unsuitable for stock healing abutments, and high occlusal stresses precluding temporary implant-supported provisional. RCT compared CAD-CAM socket sealing abutments to standard care during immediate posterior implant placement.
 
 ## 3. Methodology
-Cairo Univ. RCT, CAD-CAM SSA designed pre-surgery from CBCT + scan and milled chairside; placed at immediate implant placement of posterior sites. Soft-tissue architecture and emergence profile evaluated.
+
+Twenty patients, 22 maxillary premolar/molar immediate implants, 11 per group; PEEK SSA (indirect digital workflow) vs stock titanium healing abutment; modified PES at 0, 6 and 12 months after crown insertion; satisfaction at 1 week and 1 year.
 
 ## 4. Key Results
-(자세한 수치는 본문 참조 — abstract 기준: SSA 군에서 peri-implant soft tissue conditioning과 emergence profile 형성이 우수.)
+
+Total modified PES higher with SSA at every time point (P < 0.001); satisfaction higher at both time points (P < 0.001); no implant failures.
 
 ## 5. Clinical Relevance
-구치부 immediate implant에서 큰 socket·해부학적 부적합 케이스에 CAD-CAM SSA가 mucoperiosteal flap 없이 sealing과 emergence profile 형성 동시 달성 가능. 디지털 워크플로우 연계.
+구치부 immediate implant에서 CAD-CAM SSA가 mucoperiosteal flap 없이 sealing과 emergence profile 형성 동시 달성 가능. 디지털 워크플로우 연계.
 
 ## 6. Related Work
 - [[immediate-implant/esthetic-soft-tissue/dutra-2025-customized-healing-abutments-immediate-implants]] — 전치부 CHA RCT — 같은 컨셉 단순 가공 버전

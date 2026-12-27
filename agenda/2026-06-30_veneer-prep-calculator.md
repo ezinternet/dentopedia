@@ -29,7 +29,7 @@ output_wiki:
 - wiki/veneers/gurel-2007-porcelain-laminate-veneers-minimal-preparation.md — "prepare through the APT" 패러다임·법랑질 보존
 - wiki/veneers/cattoni-2016-3d-digital-smile-planning-mockups.md — 디지털 목업 가이드(부가 맥락)
 - wiki/veneers/chandode-2026-no-preparation-conventional-veneers-clinical-considerations.md — 무삭제 적응증/금기
-- wiki/veneers/ali-2023-conventional-minimally-invasive-veneers-sr.md — MPV 0.2–0.5mm 생존 동등 이상
+- wiki/veneers/ali-2023-conventional-minimally-invasive-veneers-sr.md — MPV 0.2–0.5mm 생존 동등 이상 신호(임상 자료 1편)
 - wiki/veneers/el-mowafy-2018-glass-ceramic-veneer-materials-narrative-review.md — 상아질 변연 노출 ~10× 실패(법랑질 confinement 경고)
 
 # Output

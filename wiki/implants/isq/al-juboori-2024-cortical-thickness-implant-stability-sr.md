@@ -21,33 +21,44 @@ relations:
 ---
 
 ## Three-line Summary
-Systematic review synthesizing studies on cortical bone thickness and dental implant stability (insertion torque, ISQ) at both primary and secondary stability phases.
 
-Thicker cortical bone was consistently associated with higher insertion torque and higher ISQ values across included studies, confirming its role as a key determinant of both primary and secondary implant stability.
+Systematic review of 6 studies (209 patients, 418 implants; 2019–June 2024) on cortical bone thickness and the primary and secondary stability of bone-level implants.
 
-Clinical implication: pre-operative CBCT assessment of crestal cortical thickness can predict stability outcomes; sites with thin cortical bone warrant modified protocols or implant design selection.
+ISQ showed no significant correlation with cortical bone measures at baseline or at follow-up (P > 0.05), while insertion torque did; ISQ and insertion torque correlated strongly at insertion (P < 0.001) but not at 2 and 6 months.
+
+The authors conclude that thicker cortical bone goes with better primary stability and call a link with secondary stability only a possibility that needs more research.
 
 ## 세줄요약
-체계적 문헌고찰 — 피질골 두께와 임플란트 일차·이차 안정성(삽입 토크, ISQ)의 관계를 종합한 SR.
 
-두꺼운 피질골은 포함된 연구 전반에서 높은 삽입 토크와 높은 ISQ와 일관되게 연관되어 일차·이차 안정성 모두의 핵심 결정 인자임을 확인.
+피질골 두께와 골수준 임플란트의 일차·이차 안정성을 본 연구 6편(환자 209명, 임플란트 418개; 2019–2024년 6월)의 체계적 고찰 (Systematic Review, SR).
 
-임상적 의미: 술 전 CBCT로 치조정 피질골 두께를 평가하면 안정성 결과를 예측할 수 있으며, 피질골이 얇은 부위는 프로토콜 수정이나 임플란트 디자인 선택이 필요하다.
+임플란트 안정성 지수 (Implant Stability Quotient, ISQ)는 식립 시점과 추적 시점 모두 피질골 지표와 유의한 상관이 없었고(P > 0.05) 삽입 토크만 관련됐다. ISQ와 삽입 토크는 식립 시 강하게 상관했으나(P < 0.001) 2·6개월에는 아니었다.
+
+저자 결론은 피질골이 두꺼운 부위의 일차 안정성이 더 좋다는 것까지이며, 이차 안정성과의 관계는 추가 연구가 필요한 가능성으로만 남겼다.
 
 ## Summary
-This systematic review consolidates the evidence that cortical bone thickness is a key determinant of dental implant stability. Across studies, thicker cortical bone was associated with higher insertion torque and ISQ — i.e., better primary stability — and also with secondary, osseointegration-phase stability. It mirrors, on the implant side, the well-established cortical-thickness dependence seen in orthodontic miniscrews, and reinforces the older cadaver correlation work linking bone quality to measured stability. The main caveats are heterogeneous cortical-thickness measurement and confounding by overall density and implant macrogeometry.
+
+The review supports cortical thickness as a factor in primary stability, mostly through insertion torque. The ISQ evidence is inconsistent inside the paper: the conclusion mentions higher ISQ, but the one study that correlated CBCT cortical measures with ISQ (Feng et al., 22 patients, 65 implants) found no significant correlation at placement or at 3 months.
+
+> [!warning] 2026-12-27 correction
+> This page used to say that thicker cortical bone was "consistently" associated with higher ISQ and was a key determinant of secondary stability. The abstract reports no significant ISQ correlation, and the authors describe the secondary-stability link only as a possibility.
 
 ## Key Contributions
-- SR-level synthesis of cortical thickness vs primary and secondary stability.
-- Ties cortical thickness to both insertion torque and ISQ.
-- Implant-side counterpart to the miniscrew cortical-thickness literature.
+
+- Separates insertion torque (related to cortical bone contact) from ISQ (not significantly related).
+- Shows that ISQ and insertion torque agree at placement and diverge during healing.
+- ISQ also varied with ridge width, bone density, implant diameter and native versus grafted bone.
 
 ## Methodology
-Systematic review; studies relating cortical bone thickness to primary/secondary implant stability (insertion torque, ISQ); qualitative synthesis.
+
+MEDLINE (PubMed), ClinicalKey and Cochrane Library, 1 January 2019 to 21 June 2024; 160 screened, 28 read in full, 6 included; Cochrane risk of bias tool; qualitative synthesis.
 
 ## Results
-- Thicker cortical bone → higher insertion torque and ISQ (better primary stability).
-- Association also with secondary stability.
+
+- Cortical bone vs ISQ: not significant at baseline or secondary assessment (P > 0.05).
+- Insertion torque vs cortical bone-to-implant contact area: P = 0.006 (Feng et al.).
+- ISQ vs insertion torque: P < 0.001 at insertion; P = 0.059 at 2 months, 0.817 at 6 months, 0.029 at 12 months.
+- ISQ higher in native than grafted bone at baseline (P = 0.011), 8 weeks (P = 0.013) and 12 weeks (P < 0.001).
 
 ## Related Papers
 - [[implants/isq/nkenke-2003-implant-stability-histomorphometry-cadaver-correlation]] — reinforces; cadaver BMD/histomorphometry–stability.

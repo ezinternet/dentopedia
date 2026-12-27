@@ -118,7 +118,7 @@ No significant difference among groups at 7 days (p=0.5). No adverse events repo
 ## Related Papers
 
 - [[endodontics/vpt/kundzina-2017-mta-vs-calcium-hydroxide-dpc-rct]] — extends: this RCT adds iRoot BP Plus as the third arm to the MTA vs CH comparison Kundzina established; also differs in CH formulation (Calxyl vs Dycal), which may explain why CH performed similarly to MTA here vs Kundzina's 3-year divergence
-- [[endodontics/vpt/fasoulas-2023-pulpotomy-direct-pulp-capping-sr-ma]] — reinforces: SR+MA context for DPC success rates in permanent teeth; this RCT's 88.9% at 12 months is consistent with the SR's overall 83% benchmark
+- [[endodontics/vpt/fasoulas-2023-pulpotomy-direct-pulp-capping-sr-ma]] — reinforces: SR+MA in permanent teeth finding MTA > calcium hydroxide for DPC (OR 3.10), a difference this RCT did not detect
 - [[endodontics/vpt/hatipoglu-2025-direct-pulp-capping-nmr-rct]] — related: another recent DPC RCT examining capping materials in mature teeth; compare success rates and prognostic factor analysis
 - [[endodontics/vpt/komora-2024-comparison-bioactive-material-failure-rates]] — related: compares bioactive capping materials; this 3-way RCT provides higher-level evidence than the retrospective approach
 - [[endodontics/vpt/pusa-2025-clinical-success-vital-pulp-therapy]] — related: VPT clinical success data; compare prognostic factors across studies

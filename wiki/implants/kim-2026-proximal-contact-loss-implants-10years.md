@@ -19,7 +19,7 @@ Cross-sectional study (JPIS 2026, n=142 implants, 101 patients, Pusan National U
 
 PCL was present in 53.7% of long-term implants, with mesial contacts more affected than distal (65.6% vs 28.3%); molar region placement and poor periodontal condition of adjacent teeth (plaque, mobility, BOP, pocket depth ≥4 mm) were significant risk factors (P<0.05).
 
-PCL is a prevalent long-term complication requiring systematic monitoring, with periodontal health of adjacent teeth as the key modifiable risk factor; no implant-related factors were independently significant after multivariable analysis.
+PCL is a prevalent long-term complication requiring systematic monitoring, with periodontal health of adjacent teeth as the key modifiable risk factor; only univariable tests (chi-square, Fisher) were used, and among implant factors only posterior position was associated (61.0% vs 13.8%, P = 0.003).
 
 ## 세줄요약
 
@@ -27,7 +27,7 @@ PCL is a prevalent long-term complication requiring systematic monitoring, with 
 
 PCL 53.7%, 근심 접촉 소실이 원심보다 많음(65.6% vs 28.3%); 구치부 임플란트 위치·인접치 치주 상태 불량(치태·동요도·탐침 시 출혈·포켓 깊이 ≥4 mm)이 유의한 위험인자(P<0.05).
 
-PCL은 매우 흔한 장기 합병증으로 체계적 모니터링 필요; 인접치 치주 건강이 유일한 수정 가능한 위험인자 — 임플란트 자체 관련 인자는 다변량 분석에서 유의하지 않음.
+PCL은 매우 흔한 장기 합병증으로 체계적 모니터링 필요; 인접치 치주 상태가 관리할 수 있는 관련 인자다. 단변량 검정(카이제곱·Fisher)만 했고, 임플란트 인자 중에는 구치부 위치만 유의했다(61.0% 대 13.8%, P = 0.003).
 
 ## Summary
 Cross-sectional study (Pusan National University Dental Hospital) evaluating proximal contact loss (PCL) in implants functioning >10 years. PCL occurred in more than half of long-term implants, predominantly on the mesial side, with molar location and poor periodontal condition of adjacent teeth as significant risk factors.
@@ -39,7 +39,7 @@ Cross-sectional study (Pusan National University Dental Hospital) evaluating pro
 - **Significant risk factors** (P<0.05):
   - Molar region implant placement
   - Adjacent tooth: plaque accumulation, mobility, BOP, pocket depth ≥4mm
-- No implant-related factors independently significant after multivariable analysis
+- Among implant factors only location was significant (posterior 61.0% vs anterior 13.8%, P = 0.003); no multivariable analysis was done
 
 ## Clinical Implications
 - PCL is a **highly prevalent long-term complication** — systematic monitoring required

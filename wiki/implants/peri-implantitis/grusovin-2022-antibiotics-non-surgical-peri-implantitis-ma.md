@@ -15,19 +15,19 @@ tags: []
 
 ## Three-line Summary
 
-SR and meta-analysis of 6 RCTs evaluating local or systemic antibiotic adjuncts to non-surgical debridement in peri-implantitis.
+Systematic review and meta-analysis of 6 RCTs (2 local, 4 systemic) on antibiotics added to non-surgical debridement for peri-implantitis.
 
-Local antibiotics improved PPD (−0.6 mm), BOP (−0.15), and success rate (RR 9.89), while systemic antibiotics improved only PPD (−1.15 mm) and PAL (−1.10 mm) with no significant success-rate or bone-level change.
+Local antibiotics improved probing depth (0.6 mm), bleeding and resolution (RR 9.89, 95% CI 2.39–40.84); systemic antibiotics improved probing depth (1.15 mm) and attachment level (1.10 mm) but not bone level or resolution. Resolution was 20–30% with local and 2–65% with systemic antibiotics.
 
-Disease resolution rates remain low (~20–30%) even with local adjunctive antibiotics, confirming non-surgical management alone is insufficient for most peri-implantitis cases.
+The authors conclude that adjunctive antibiotics **cannot be routinely recommended**: few, small, heterogeneous studies with uncertain or high risk of bias, plus antibiotic resistance.
 
 ## 세줄요약
 
-비외과적 peri-implantitis 치료에서 항생제 보조요법을 평가한 6편 RCT의 SR+MA.
+임플란트 주위염 비외과 치료에 항생제를 더한 RCT 6편(국소 2편, 전신 4편)의 체계적 고찰·메타분석.
 
-국소 항생제는 PPD(−0.6 mm), BOP(−0.15), 성공률(RR 9.89) 모두 유의하게 개선한 반면, 전신 항생제는 PPD(−1.15 mm)·PAL(−1.10 mm)만 개선하고 성공률·골수준 변화는 유의하지 않았다.
+국소 항생제는 탐침 깊이(0.6 mm), 출혈, 해소율(RR 9.89, 95% CI 2.39–40.84)을 개선했고, 전신 항생제는 탐침 깊이(1.15 mm)와 부착 수준(1.10 mm)만 개선했으며 골 수준과 해소율은 차이가 없었다. 해소율은 국소 20–30%, 전신 2–65%.
 
-국소 항생제 보조 시에도 병소 해소율이 약 20–30%에 그쳐, 대부분의 임플란트 주위염에서 비외과적 관리만으로는 불충분하다는 점을 뒷받침한다.
+저자 결론은 항생제 보조를 **일상적으로 권할 수 없다**는 것이다. 연구가 적고 이질적이며 비뚤림 위험이 불확실하거나 높고, 내성 문제도 있다.
 
 ## Summary
 Cochrane-style SR+MA of 6 RCTs evaluating local vs systemic antibiotic adjuncts to non-surgical peri-implantitis therapy. Reports differential efficacy between routes.
@@ -39,7 +39,7 @@ Quantifies that local antibiotics yield broader success-rate gains than systemic
 SR of RCTs comparing antibiotic adjunct (local or systemic) vs non-surgical debridement alone in peri-implantitis. Outcomes: success rate, MBL, PPD, PAL, BOP, peri-implantitis resolution.
 
 ## Results
-Local antibiotics: PPD -0.6 mm (CI 0.42–0.78), BOP -0.15 (CI 0.10–0.19), success RR 9.89 (CI 2.39–40.84). Systemic antibiotics: PPD -1.15 mm (CI 0.31–1.99), PAL -1.10 mm (CI 0.13–2.08); no significant bone-level or success change. Resolution ~20–30% with local adjunct.
+Local antibiotics: PPD -0.6 mm (CI 0.42–0.78), BOP -0.15 (CI 0.10–0.19), success RR 9.89 (CI 2.39–40.84). Systemic antibiotics: PPD -1.15 mm (CI 0.31–1.99), PAL -1.10 mm (CI 0.13–2.08); no significant bone-level or success change. Resolution ~20–30% with local (2 RCTs) and 2–65% with systemic adjuncts. Authors: adjunctive antibiotics cannot be routinely recommended.
 
 ## Limitations
 Only 6 RCTs eligible. Heterogeneous antibiotic regimens and debridement protocols. Short follow-up in most studies.

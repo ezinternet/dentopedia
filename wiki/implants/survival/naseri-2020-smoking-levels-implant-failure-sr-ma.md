@@ -61,7 +61,7 @@ The held file is the publisher's abstract page; estimates for lower consumption 
 ## Related Papers
 - [[implants/survival/fan-2024-smoking-early-implant-failure-sr-ma]] — early failure OR 2.59 (32 studies).
 - [[implants/survival/mustapha-2022-smoking-dental-implants-sr-ma]] — Mustapha SR+MA.
-- [[implants/survival/caggiano-2022-smoking-cessation-periodontal-peri-implant-sr]] — cessation effect.
+- [[implants/survival/caggiano-2022-smoking-cessation-periodontal-peri-implant-sr]] — cessation SR (natural teeth only; no implant data).
 - [[periodontics/apatzidou-2022-cigarette-smoking-periodontal-implant-review]] — mechanism review.
 - [[implants/survival/calciolari-2026-tobacco-smoking-smoke-free-products]] — 2026 SR+MA (45 studies) pooling survival/CBL/peri-implantitis; broader outcome set than this dose-response-focused SR.
 - [[overviews/smoking-tobacco-periodontal-implant-overview]] — synthesis of the full smoking/tobacco-periodontal-implant evidence cluster.

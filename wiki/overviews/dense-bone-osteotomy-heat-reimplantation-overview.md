@@ -23,7 +23,7 @@ tags: [dense-bone, sclerotic-bone, D1-bone, thermal-osteonecrosis, heat-generati
 > - **기전 재구성**: D1 치밀골 실패는 통념(1차 안정성 부족)과 달리 실제로는 **드릴링 발열에 의한 열괴사(thermal osteonecrosis)**가 핵심 위험기전 — D1은 오히려 전체 생존율이 가장 높은 골질(97.6%, Khaohoen)이지만 발열 관리 실패 시에만 위험이 커지는 구조.
 > - **임계 온도**: 47°C/1분(치과) ~ 50°C(정형외과 교차검증, Timon) — **외부 관주(irrigation)가 단일 가장 중요한 완화변수**.
 > - **발열 결정인자는 다인자적**: drill 형상·마모·간헐(peck) drilling·관주 온도·골밀도·속도·하중이 상호작용(Chauhan). D1 치밀골에서 모든 요인이 증폭됨.
-> - **재질보다 마모관리**: drill **재질**(세라믹 vs 금속) 효과는 결론 불가(Chakraborty)이나 **drill 마모**는 발열의 일관된 예측인자 — 교체주기 준수가 재질 선택보다 우선. 지르코니아 drill이 스테인리스보다 발열 낮다는 특정 재질쌍 신호도 있음(Bento, in vitro 한정).
+> - **재질보다 마모관리**: drill **재질**(세라믹 vs 금속) 효과는 결론 불가(Chakraborty)이나 **drill 마모**는 발열의 일관된 예측인자 — 교체주기 준수가 재질 선택보다 우선. 지르코니아 drill이 스테인리스보다 발열 낮다는 특정 재질쌍 신호도 있으나 차이는 0.5 °C(Bento, in vitro 4편 통합).
 > - **기법 간 비교**: 전통 회전 drilling이 laser·피에조·osteotome·osseodensification(OD)보다 미세균열·발열·%BIC 모두 열등하나, **회전수·냉각·하중이 적절하면 drilling도 대안과 동등**(Kosior) — 기법 교체보다 프로토콜 관리가 우선.
 > - **피에조 trade-off**: 술후 통증은 줄이나 골내 온도는 회전 drilling보다 **더 높음**(Jain) — 치밀골·구치부 같은 고열부하 상황엔 오히려 전통 회전(신품 drill+철저 냉각+간헐)이 안전할 수 있음.
 > - **가이드수술 주의**: 슬리브가 외부 관주를 막아 발열↑ — full-guided라면 냉각(~10°C) 식염수 + 800–1200 rpm + peck drilling, **특히 D1 치밀골·깊은 구치부에서 위험 최대**(Saxena).
@@ -67,7 +67,7 @@ No single paper in this wiki tests the intersection — dense posterior-mandibul
 | [[implants/osteotomy-thermal/chakraborty-2024-implant-drill-materials-heat-osteotomy]] | SR (PICO) | 11 in vitro studies | Drill material vs heat inconclusive; drill wear (not material) is the consistent predictor | sr |
 | [[implants/osteotomy-thermal/saxena-2024-guided-implant-drilling-bone-temperature]] | SR | 11 studies | Guide sleeves block irrigation → higher peak temp; chilled (~10°C) saline + 800–1200 rpm + peck drilling mitigate, esp. D1/deep posterior sites | sr |
 | [[implants/osteotomy-thermal/jain-2024-heat-generation-pain-piezosurgery-drilling]] | SR | 9 studies | Piezosurgery ↓ postop pain but ↑ intraosseous temperature vs conventional rotary — trade-off | sr |
-| [[implants/osteotomy-thermal/bento-2023-steel-versus-zirconia-drills-heat]] | SR+MA | 10 in vitro studies | Zirconia drills → significantly lower bone temperature variation than steel (in vitro) | sr+ma |
+| [[implants/osteotomy-thermal/bento-2023-steel-versus-zirconia-drills-heat]] | SR+MA | 10 in vitro studies (4 pooled) | Zirconia drills 0.50 °C lower than steel; individual studies mixed | sr+ma |
 | [[implants/survival/solderer-2019-removal-failed-dental-implants-revisited]] | Narrative Q&A review | 34 studies (of 3,997 screened) | Reimplantation survival: 88.7% (1 prior failure), 85% (2 prior failures); 2nd attempt 71–100%, 3rd attempt 50–100%; cluster effect → screen systemic/genetic factors | narrative-review |
 | [[implants/khaohoen-2023-biomaterials-dental-implants-bone-density-narrative-review]] | Narrative review | 119 studies (7 with D1–D4 clinical data) | D1 bone has highest overall survival (97.6% vs D4 88.8%) — density alone does not predict failure | narrative-review |
 

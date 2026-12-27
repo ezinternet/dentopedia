@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Engineering in-silico study (2-degree-of-freedom mathematical model + FEA) of a dental implant under electromagnetic RFA, using MATLAB FFT analysis across 5–15 kHz to extract resonance frequencies and maximum micro-displacements.
+Engineering study building a two-degree-of-freedom (angular and translational) model of a dental implant with fixed stiffness and damping values from finite element analysis, swept over 5–15 kHz in MATLAB.
 
-Higher stiffness (denser cortical bone, greater BIC) → higher resonance frequency → higher ISQ → lower micro-displacement; the 2-DOF model reproduced measured RFA behavior closely enough to validate the electromagnetic RFA (Osstell/Penguin) principle.
+Resonance peaks were 7028 Hz (angular, 7.44 × 10⁻⁹ rad) and 9248 Hz (translational, 1.48 × 10⁻¹¹ m), in the range of published measurements; the angular mode has the lower resonance frequency.
 
-Model is theoretical with no clinical correlation data; simplified bone model does not address non-linear viscoelastic trabecular behavior; findings must be integrated with clinical ISQ validation literature.
+Stiffness and bone quality were not varied and no ISQ was calculated, so the paper does not show that higher stiffness raises frequency or lowers displacement; it states that link only as background.
 
 ## 세줄요약
 
-공학 인-실리코 연구(2자유도 수학 모델 + 유한요소분석) — 전자기 공명주파수분석(Resonance Frequency Analysis, RFA) 하에서 임플란트를 5–15 kHz MATLAB FFT 분석으로 공명 주파수와 최대 미세변위 추출.
+유한요소분석으로 정한 고정 강성·감쇠값을 넣어 임플란트의 각운동과 병진운동 2자유도 (2-DOF) 모델을 만들고 MATLAB에서 5–15 kHz를 훑은 공학 연구.
 
-골 강성↑(치밀 피질골, 높은 골-임플란트 접촉률(Bone-to-Implant Contact, BIC)) → 공명 주파수↑ → ISQ↑ → 미세변위↓; 2자유도 모델이 전자기 RFA(Osstell/Penguin) 원리를 충분히 재현하여 타당성 검증.
+공진점은 각운동 7028 Hz(7.44 × 10⁻⁹ rad), 병진운동 9248 Hz(1.48 × 10⁻¹¹ m)로 기존 측정 보고 범위 안이며, 각운동의 공진주파수가 더 낮았다.
 
-임상 상관 데이터 없는 이론 모델; 단순화된 골 모델(비선형 점탄성 해면골 반영 불가); 임상 ISQ 검증 문헌과 통합 필요.
+강성이나 골질을 바꿔 보지 않았고 ISQ도 계산하지 않았다. 따라서 강성이 높으면 주파수가 오르고 변위가 준다는 것을 이 논문이 보인 것은 아니며, 배경 설명으로만 언급한다.
 
 ## 1. Document Information
 - **Journal**: e-Prime — Advances in Electrical Engineering, Electronics and Energy, Vol 6 (2023) 100314
@@ -41,15 +41,14 @@ Model is theoretical with no clinical correlation data; simplified bone model do
 
 ## 3. Methodology and Architecture
 - **Geometry / FEA**: implant model (likely Ti-6Al-4V) embedded in cortical and trabecular bone; FEA used to compute stiffness (k) and damping (c) values.
-- **2-DOF model**: implant top mass + abutment-coupling mass; springs and dampers represent peri-implant bone.
+- **2-DOF model**: angular and translational motion; fixed springs and dampers represent peri-implant bone.
 - **Excitation**: electromagnetic forcing across 5–15 kHz swept input in MATLAB; output micro-displacement plotted in time and frequency domain via FFT.
 - **Outputs**: resonance frequency (f_r), maximum micro-displacement amplitude, and frequency-response curves.
 
 ## 4. Key Results and Benchmarks
-- **Input frequency band 5–15 kHz** captures the principal resonance peak of a typical dental implant.
-- Resonance frequency from the 2-DOF model maps to the ISQ (Implant Stability Quotient) scale used clinically.
-- Higher stiffness (denser cortical bone, more BIC) → higher resonance frequency → higher ISQ; lower micro-displacement at the resonance peak.
-- The 2-DOF model reproduces measured behavior closely enough to validate the magnetic RFA principle.
+
+- Angular resonance 7028.29 Hz (7.44 × 10⁻⁹ rad); translational 9247.75 Hz (1.48 × 10⁻¹¹ m).
+- Comparison with literature values only. Stiffness was fixed; ISQ not computed.
 
 ## 5. Limitations and Future Work
 - In-vitro / theoretical: no clinical RFA correlation data here; readers must integrate with clinical RFA validation (Osstell papers).

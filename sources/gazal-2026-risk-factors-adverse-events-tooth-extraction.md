@@ -84,7 +84,7 @@ Narrative review of adverse event risks during tooth extraction across five majo
 
 ## Related Work
 
-- [[drug/anticoagulants/inchingolo-2024-anticoagulation-therapy-dental-practice-sr]] — SR on anticoagulation therapy in dental practice; INR thresholds and DOAC guidance
+- [[drug/anticoagulants/inchingolo-2024-anticoagulation-therapy-dental-practice-sr]] — SR on anticoagulation therapy in dental practice; procedure-risk stratification
 - [[drug/mronj/ufcd-2019-medically-complex-patients-management-guidelines]] — institutional protocol covering warfarin INR thresholds and medically complex dental patient management
 - [[drug/anticoagulants/yong-2022-dapt-dental-extraction-umbrella-review]] — umbrella review of bleeding complications in dental extraction for anticoagulated patients
 - [[drug/anticoagulants/gupta-2022-dental-management-cardiovascular-disease]] — CVD dental management framework

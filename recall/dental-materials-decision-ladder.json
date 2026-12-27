@@ -11,12 +11,12 @@
       "q": "지르코니아 접착의 APC 프로토콜과 '산 부식으로 표면 활성화'라는 통념은?",
       "opts": [
         "인산 부식이 지르코니아 접착의 핵심이다",
-        "APC(Air-abrade 50µm Al₂O₃ 저압 → Prime MDP primer → Cement MDP/자가접착)가 표준; '산 부식 활성화'는 오판 — 5Y-PSZ도 MDP 화학결합 유지(Comba 2021)",
+        "APC(Air-abrade 50µm Al₂O₃ 저압 → Prime MDP primer → Cement MDP/자가접착)가 표준; '산 부식 활성화'는 오판",
         "지르코니아는 접착이 불가능하다",
         "sandblasting은 불필요하다"
       ],
       "ans": 1,
-      "rat": "APC 프로토콜: 50µm Al₂O₃ 저압(1–2 bar) sandblasting → MDP 함유 primer → MDP/자가접착 시멘트. '산 부식 활성화'는 오판 — 5Y-PSZ도 MDP 화학결합 유지, cubic phase가 접착 약점 아님(Comba 2021). 시적 후 타액 오염 시 Ivoclean 세정(SBS 9.3 vs IPA 단독 3.04 MPa, Genc 2025).",
+      "rat": "APC 프로토콜: 50µm Al₂O₃ 저압(1–2 bar) sandblasting → MDP 함유 primer → MDP/자가접착 시멘트. '산 부식 활성화'는 오판 — 큐빅 지르코니아 접착은 4개 방법 모두 열순환 후 유의하게 감소(Comba 2021). 시적 후 타액 오염 시 Ivoclean 세정(SBS 9.3 vs IPA 단독 3.04 MPa, Genc 2025).",
       "cite": "overviews/dental-materials-decision-ladder"
     },
     {

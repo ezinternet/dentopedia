@@ -78,7 +78,7 @@ This 69-slide clinical lecture, presented in Busan on April 12, 2026, outlines a
 - Severe pulp stone: abundant enlargement + irrigation
 
 ## Related Papers
-- [[endodontics/vpt/fasoulas-2023-pulpotomy-direct-pulp-capping-sr-ma]] — SR+MA supporting pulpotomy over direct capping; contextualizes success rates cited in this lecture
+- [[endodontics/vpt/fasoulas-2023-pulpotomy-direct-pulp-capping-sr-ma]] — SR+MA on capping materials (MTA > calcium hydroxide); it does not compare pulpotomy with direct capping
 - [[endodontics/vpt/taha-2017-mta-pulpotomy-mature-permanent-carious]] — MTA pulpotomy RCT data referenced as evidence base
 - [[endodontics/vpt/duncan-2019-ese-deep-caries-exposed-pulp-position]] — ESE position on pulp exposure management; foundational guideline
 - [[endodontics/vpt/aapd-2025-vital-pulp-therapy-permanent-teeth-guideline]] — AAPD 2025 guideline: international consensus on VPT in permanent teeth

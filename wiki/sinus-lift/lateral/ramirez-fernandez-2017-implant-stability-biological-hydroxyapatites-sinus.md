@@ -53,7 +53,7 @@ Split-mouth prospective (10 patients, 60 implants, two-stage). **Reports quantif
 - For **two-stage protocol**: expect baseline ISQ ~63, mid-healing (3 mo) ~67–74, loading-ready (6 mo) ~73–75
 - **HA with higher crystallinity** preferred when faster early loading is goal
 - Combine with [[sinus-lift/lateral/allurkar-2025-implant-stability-residual-bone-macrodesign]]: macro-design (TE) raises baseline ISQ; graft chemistry shapes mid-healing slope
-- For one-stage with immediate placement, baseline ISQ likely lower; cf. [[sinus-lift/transcrestal/liu-2018-endoscopically-controlled-flapless-transcrestal-sinus]] (ISQ 72.6 at placement with PRF + immediate)
+- For one-stage with immediate placement, baseline ISQ likely lower; cf. [[sinus-lift/transcrestal/liu-2018-endoscopically-controlled-flapless-transcrestal-sinus]] (PRF + immediate placement; ISQ 72.6 at 8 weeks, placement value not reported)
 
 ## Caveats
 - n=10 (small)

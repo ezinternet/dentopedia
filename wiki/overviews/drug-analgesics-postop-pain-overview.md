@@ -81,7 +81,7 @@ relations:
 > - **[2026-09-14 신규] 임플란트 환자 NSAID — 비선택적도 경계 상향**: Chatzopoulos 2025 대규모 후향코호트 (n=12,943명, 49,997개 임플란트)에서 이부프로펜 (Ibuprofen) 조기 실패 교차비 (Odds Ratio, OR) 2.29–2.87, 나프록센 (Naproxen) OR 2.65 (임플란트 수준; 연령·당뇨·골다공증 보정). 최초 인체 무작위대조시험 (Randomized Controlled Trial, RCT) 파일럿 kumchai-2025 (n=12)에서도 나프록센군 안정성 지수 (Implant Stability Quotient, ISQ) 증가 절반·변연골소실 (Marginal Bone Loss, MBL) ~55% 더 많음 (통계 미유의). 인과관계 미확정이나 **임플란트 식립 후 진통은 APAP ± 최단기 NSAID로 제한; COX-2 selective 및 비선택적 NSAID 7일 초과 사용 모두 자제** 권고로 격상. 기존 "비선택적 단기 안전(Etikala 2019)"은 대규모 코호트 데이터로 약화됨.
 > - **대체 NSAID**: 에토리콕시브 (Etoricoxib) 120mg은 제3대구치 발치 후 ibuprofen 400mg 대비 구제 진통제 필요 환자 수를 유의 감소(p=0.00001), 이상반응 차이 없음(Franco-de la Torre 2021 SR+MA) — 단 선택적 COX-2 억제제라 임플란트 환자 회피 원칙은 동일; tenoxicam은 1일 1회 옵션(Altuhafy 2026).
 > - **소아(≤12세)**: ibuprofen ≈ APAP(차이 사소), **ibuprofen 5mg/kg + APAP 15mg/kg 병용**이 APAP 단독보다 통증 강도 중요 감소(MD −0.75, 중등도 확실성), APAP+코데인 이득은 사소, 이상반응은 전 비교에서 매우 낮은 확실성(Miroshnychenko 2023 소아 SR+MA, 6 RCT). 12–17세 오피오이드는 극도 주의(ADA 2024).
-> - **음주 환자**: 규칙적 ibuprofen 복용 + 음주 시 상부위장관 출혈 위험 약 2.7배(Kaufman 1999, Dominiczak 2025 리뷰 인용)·신독성 강화 → 복용 기간 금주 상담; APAP로 바꾸더라도 만성 알코올 사용자의 1일 상한은 4g이 아니라 **2g**(Becker 2010).
+> - **음주 환자**: NSAID 복용 + 음주 시 궤양·위장관 출혈 위험과 신독성 증가(Dominiczak 2025 서술 고찰, 효과크기 없음; 기존 "2.7배"는 원문에 없어 2026-12-27 삭제) → 복용 기간 금주 상담; APAP로 바꾸더라도 만성 알코올 사용자의 1일 상한은 4g이 아니라 **2g**(Becker 2010).
 > - **임신**: 3기 NSAID는 태아 동맥관 조기 폐쇄 때문에 회피 → APAP(Kotowska-Rodziewicz 2023; Aliabadi 2022도 APAP 1차), 즉시 필요한 치과 처치는 임신 중 언제든 가능(ACOG 2013)하므로 원인 치료가 우선. APAP–자녀 신경발달장애 연관 SR(Prada 2025: 46편 중 27편 양성, 최대 코호트의 형제 대조 분석에선 null로 약화)은 인과 미확립 — 저자 최종 권고대로 **최소 유효용량·최단 기간**.
 > - **환자 소통**: ADA RESPITE 환자용 유인물(발치·치통)은 술자 지침과 약물·용량이 같고 0–10 통증척도·회복일 타임라인·진통 지속시간 막대·'확정치료 전까지' 배너를 더함 — 한국 적용 시 비오피오이드 사다리와 소통 설계만 옮기고 미국형 오피오이드 단계는 제외.
 > - 처치별 매트릭스: 단순발치·매복치는 Opioid X + Ibuprofen/APAP alternate, 임플란트·치주는 술전 preemptive 추가, 근관치료(술전 통증)는 Ibuprofen 600 기반 + Diclofenac K 대안.
@@ -237,7 +237,7 @@ Metamizole (a pyrazolone) was the single most common cause of SJS/TEN in a 17-ye
 | Dexamethasone 8mg 점막하만 술후 1·2일 통증 유의 | 중간 (NMA 61 RCT, 초록 기반) | Canellas 2022 |
 | Etoricoxib 120mg이 ibuprofen 400mg 대비 구제 진통 필요↓ | 중간 (SR+MA, 6 pooled) | Franco-de la Torre 2021 |
 | 소아 ≤12세 ibuprofen+APAP 병용 > APAP 단독 (MD −0.75) | 중간 (SR+MA 6 RCT, moderate certainty) | Miroshnychenko 2023 (pediatric) |
-| 음주 + NSAID 위장관 출혈·신독성 증가 | 낮음 (narrative review, 인용 case-control) | Dominiczak 2025 |
+| 음주 + NSAID 위장관 출혈·신독성 증가 | 낮음 (narrative review, 효과크기 없음) | Dominiczak 2025 |
 | 임신 3기 NSAID 회피, APAP 대안 | 낮음 (narrative review) | Kotowska-Rodziewicz 2023, Aliabadi 2022 |
 | 산전 APAP–신경발달장애 연관 (인과 미확립, 최소용량·최단기간 권고) | 낮음 (관찰연구 정성 SR) | Prada 2025 |
 | 진통 천장 ibuprofen 400mg·APAP 1,000mg | 낮음 (narrative CE review) | Becker 2010 |
@@ -302,7 +302,7 @@ Metamizole (a pyrazolone) was the single most common cause of SJS/TEN in a 17-ye
 - [[drug/analgesics/chatzopoulos-2025-nsaid-early-dental-implant-failure-cohort]] — 후향코호트 n=12,943: 이부프로펜·나프록센 → 조기 임플란트 실패 OR 2.3–2.9 (보정 후, 인과 미확정)
 - [[drug/analgesics/kumchai-2025-naproxen-implant-osseointegration-pilot-rct]] — 최초 인체 RCT 파일럿 n=12: 나프록센군 ISQ 증가↓·MBL↑ (통계 미유의)
 - [[drug/analgesics/gomes-2025-nsaids-kidney-toxicity-icu-retrospective]] — NSAID AKI OR 1.98
-- [[drug/analgesics/dominiczak-2025-nsaid-alcohol-interaction-review]] — narrative review of the NSAID–alcohol interaction: CYP2E1 induction and ADH competition, additive GI mucosal injury (cited ibuprofen + alcohol upper-GI bleeding RR 2.7) and enhanced nephrotoxicity (§6-5) (narrative-review, 2025)
+- [[drug/analgesics/dominiczak-2025-nsaid-alcohol-interaction-review]] — narrative review of the NSAID–alcohol interaction: CYP2E1 induction and ADH competition, additive GI mucosal injury and enhanced nephrotoxicity (§6-5) (narrative-review, 2025)
 - [[drug/analgesics/zingel-2025-nsaids-cardiovascular-risk-inflammatory-arthritis]] — RA·AS 환자 NSAID CV 위험 서술고찰: 대체로 증가 없음, 단 일부 연구는 소폭 증가(RR 1.18)
 - [[drug/analgesics/beaudart-2025-celecoxib-safety-musculoskeletal-sr-ma]] — Celecoxib umbrella review: GI 안전 우수(moderate), CV·신장 비열등(low certainty), 14/16 SR critically low
 

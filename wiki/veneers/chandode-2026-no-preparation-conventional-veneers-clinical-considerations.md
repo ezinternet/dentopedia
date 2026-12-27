@@ -63,7 +63,7 @@ Narrative/clinical-considerations review of peer-reviewed studies; representativ
 
 ## Related Papers
 
-- [[veneers/ali-2023-conventional-minimally-invasive-veneers-sr]] — SR finding MPVs ≥ CVs on survival; this review reinforces it with indication boundaries
+- [[veneers/ali-2023-conventional-minimally-invasive-veneers-sr]] — SR reporting better MPV survival from one clinical study; this review reinforces it with indication boundaries
 - [[veneers/klein-2025-ceramic-laminate-veneer-survival-complications-sr-ma]] — survival/complication SR+MA the quoted ranges lean on
 - [[veneers/gonzalez-martin-2024-ultrathin-feldspathic-veneer-sem-etching]] — bench basis for the enamel-bonding emphasis
 - [[veneers/reis-2025-minimally-invasive-feldspathic-laminate-12year-followup]] — a 12+ yr clinical exemplar of the enamel-limited MPV the review endorses

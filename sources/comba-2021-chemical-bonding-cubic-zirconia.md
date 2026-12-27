@@ -10,24 +10,33 @@ source_collection: external
 ---
 
 ## Three-line Summary
+In vitro shear-bond test (Materials 2021) of 128 cubic zirconia discs (Katana STML) in 4 groups: silica coating (CoJet) + silane + Optibond FL, Signum Zirconia Bond, Z-Prime Plus, and All-Bond Universal, before and after 10,000 thermocycles.
 
-In vitro study (Materials 2021;14:3920) evaluating chemical bonding stability to cubic 5Y-PSZ zirconia using MDP primer, silane, and tribochemical silica coating (CoJet) combinations with aging (water storage and thermocycling).
+Initial bond strength did not differ between groups (21.99–25.73 MPa); after thermocycling every group fell significantly (8.20, 14.53, 9.31 and 8.08 MPa) and only Signum Zirconia Bond stayed significantly higher.
 
-MDP primer alone significantly improved bond strength over untreated controls; CoJet tribochemical silica coating + silane + MDP achieved the highest bond-strength stability at 6 months; aging degraded bonds more in non-combined treatments.
-
-Cubic (5Y-PSZ) zirconia responds to chemical bonding strategies similarly to tetragonal zirconia, supporting the use of combined surface-treatment protocols to maximize durable adhesion.
+10-MDP-based systems gave no better initial bond than silica coating, and no technique tested was stable under aging; the study had no untreated control, no combined silica coating + MDP group and no 3Y-TZP comparison.
 
 ## 세줄요약
+큐빅 지르코니아 (Cubic Zirconia, Katana STML) 디스크 128개를 4군(CoJet 실리카 코팅+실란+Optibond FL, Signum Zirconia Bond, Z-Prime Plus, All-Bond Universal)으로 나눠 열순환 10,000회 전후 전단접착강도를 본 인비트로 연구(Materials 2021).
 
-인비트로 연구(Materials 2021;14:3920): 고투명 입방형(cubic, 5Y-PSZ) 지르코니아에 MDP 프라이머·실란·CoJet 트리보케미컬 실리카 코팅 조합의 접착강도 안정성을 노화 처리(수분 저장·온도순환) 후 평가.
+초기 강도는 군간 차이가 없었고(21.99–25.73 MPa), 열순환 후 전 군이 유의하게 떨어졌으며(8.20·14.53·9.31·8.08 MPa) Signum Zirconia Bond만 유의하게 높았다.
 
-MDP 프라이머 단독도 대조군 대비 접착강도 유의 향상; CoJet + 실란 + MDP 조합이 6개월 후 최고 안정성; 단독 처리군은 노화 시 접착 저하 더 심함.
+10-MDP 계열은 초기 강도에서 실리카 코팅보다 낫지 않았고 노화에 안정적인 방법은 없었다. 무처리 대조군, 실리카 코팅+MDP 병용군, 3Y-TZP 비교는 없다.
 
-입방형 5Y-PSZ도 정방형 지르코니아와 유사하게 화학 접착에 반응 — 복합 표면처리 프로토콜을 통해 내구성 있는 접착 확보 가능.
+## Key Quotes
+- "10-MDP-based bonding systems showed no improvement in initial bond strength compared with tribochemical treatment" — Abstract
+- "All chemical bonding techniques tested in this study were influenced by thermocycling" — Abstract
+- "after thermocycling, Signum Zirconia Bond maintained significantly higher bond strength than other treatments" — Discussion
 
 ## 1. Key Results
-- Cubic 5Y-PSZ zirconia tested (high-translucency type)
-- Chemical treatments: MDP primer, silane, combination with tribochemical silica coating
-- CoJet + silane + MDP: highest bond strength stability at 6 months
-- MDP primer alone: significant improvement over untreated
-- Aging (water storage, thermocycling): bond degradation greater in non-combined treatments
+| Group | Before (MPa) | After 10,000 cycles (MPa) |
+|---|---|---|
+| CoJet + silane + Optibond FL | 21.99 ± 4.98 | 8.20 ± 1.86 |
+| Signum Zirconia Bond | 25.21 ± 5.45 | 14.53 ± 4.23 |
+| Z-Prime Plus | 25.73 ± 5.05 | 9.31 ± 4.31 |
+| All-Bond Universal | 23.12 ± 5.14 | 8.08 ± 1.45 |
+
+## 2. Limitations
+In vitro; no untreated control, no combined silica coating + MDP group, no 3Y-TZP group; only one group was air-abraded.
+
+> 2026-12-27: rewritten against the held PDF.

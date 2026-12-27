@@ -22,7 +22,7 @@ source_collection: synthesis
 > - 순수 상아질(dentin) 표적(NCCL·깊은 상아질 변연)은 두 전략 모두 임상 허용, SE가 술후 민감 더 낮음(Assis 2023).
 > - 유니버설 접착제 결합강도 향상: 매트릭스 금속단백분해효소 (Matrix Metalloproteinase, MMP) 억제(클로르헥시딘 2% 세척)·능동 도포·선택적 상아질 산부식·다층 도포·소수성 레이어·에탄올 습윤 접착(Hardan 2021, 모두 p≤0.02) — 단축 도포·접착 직전 탈감작제는 결합강도 저하.
 > - **단, 이 중 두 항목은 임상에서 무너졌다 (2026-12-15 갱신)**: 클로르헥시딘(Chlorhexidine, CHX) 전처리 — SR+MA(RCT/CCT 11편, 최대 4년)에서 유지·술후과민·2차우식 모두 효과 없음(위험차 RD 0.00–0.01, I²=0%, Bourgi 2026); 에탄올 습윤 접착 (Ethanol-Wet Bonding Technique, EWBT) — 6년 RCT에서 친수성 접착제엔 이득 없고 소수성 레진 단독엔 유지율 48.7%로 해로움(Souza 2026). 둘 다 "bench 결합강도 ≠ 임상 수명"의 실례 — 일상 프로토콜에 넣지 말 것.
-> - 즉시 상아질 봉쇄 (Immediate Dentin Sealing, IDS)는 간접 수복 한정(3-step EAR·2-step SE에서만 효과), 직접 수복엔 비적용 — 임상 전환(술후 민감·수명 개선)은 미입증(Reis 2024 비판).
+> - 즉시 상아질 봉쇄 (Immediate Dentin Sealing, IDS)는 간접 수복 한정(노화 후까지 남는 효과는 3-step EAR 또는 접착제+유동성 레진에서만), 직접 수복엔 비적용 — 임상 전환(술후 민감·수명 개선)은 미입증(Reis 2024 비판).
 > - 축 2 충전 — 벌크필(bulk-fill)과 적층충전(incremental)은 9 RCT MA·12 RCT 네트워크 메타분석(NMA)·우산형 리뷰 모두에서 ≥24개월 임상 동등(Zailai 2025 실패 RR 0.82, Chaple-Gil 2026 차이 없음). NCCL에서는 6년 RCT까지 동등(유지 85.7–91.4%, p=0.961; de Oliveira-Correia 2026) — 단 비교합면이라 아래의 교합면 마모 문제는 답하지 못한다.
 > - **단, 이 동등성엔 조건이 붙는다** — 비피복 벌크필은 나노하이브리드의 2–4배로 마모된다(59–118 µm vs 31 µm/200k회, SDR은 임시재 수준; Osiewicz 2022 in-vitro). 0.5–1.0 mm 통상 레진으로 덮으면 마모가 나노하이브리드 단독과 같아진다(monoblock). 즉 **피복은 유동성 벌크필만의 각주가 아니라 모든 벌크필에 걸리는 조건**이며, 동등성 RCT가 24개월에서 멈춘다는 점과 함께 읽어야 한다.
 > - 근관치료 (Endodontically Treated Tooth, ETT) 대구치도 벌크필 적용 범위 안 — 24개월 RCT(n=240)에서 폴리에틸렌 섬유강화는 일반 벌크필 대비 추가 이득 0(Metwaly 2024).
@@ -135,7 +135,7 @@ Ethanol-wet bonding on the list above has the same fate. [[resin-bonding/souza-2
 
 ### 1.4 Immediate Dentin Sealing (IDS) — indirect only, with caveats
 
-For indirect restorations (inlay/onlay/overlay), [[resin-bonding/hardan-2022-immediate-dentin-sealing-sr-ma]] (21 in vitro) shows IDS > DDS bond strength, **but only for 3-step EAR and 2-step SE — not for 2-step EAR or 1-step SE**. Adding a flowable resin layer over the adhesive amplifies aged bond strength.
+For indirect restorations (inlay/onlay/overlay), [[resin-bonding/hardan-2022-immediate-dentin-sealing-sr-ma]] (21 in vitro) shows IDS > DDS bond strength, **but not for 2-step EAR or 1-step SE, and after aging only for 3-step EAR or adhesive + flowable resin** (2-step SE and universal adhesives lost the advantage).
 
 The clinical-translation question is unresolved: [[overviews/reis-2024-biomimetic-restorative-myths-narrative]] argues clinical RCTs do not show IDS reduces post-op sensitivity or improves longevity ([[resin-bonding/samartzi-2021-immediate-dentin-sealing-review]] is the BRD-positive narrative counterpart). For *direct* restorations IDS is not applicable — this section exists to mark the boundary; the full in-vitro-vs-clinical argument lives in [[overviews/immediate-dentin-sealing-evidence-synthesis]].
 

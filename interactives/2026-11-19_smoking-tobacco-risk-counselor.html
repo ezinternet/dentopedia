@@ -177,7 +177,7 @@ notes: |
         <tr><td>임플란트주위염 발생</td><td><span class="tag t-md">중등도</span></td><td>Reis 2023(abstract-only): 환자 RR 2.79, 임플란트 RR 2.04(CI 주의), GRADE 중등도.</td></tr>
         <tr><td>조기 실패</td><td><span class="tag t-unc">불일치</span></td><td>Fan 2024 OR 2.59, Yari 2023 OR 1.84 등 지지 vs Wåhlberg 2025 OR 1.61(95% CI 0.88–2.94, NS). 조기 합병증은 OR 2.30으로 유의.</td></tr>
         <tr><td>용량-반응</td><td><span class="tag t-md">SR+MA</span></td><td>Naseri 2020(abstract-only): 20개비/일 초과에서 RR 2.45(임플란트)·4.0(환자), vs 비흡연. 그보다 적은 양의 수치는 없음.</td></tr>
-        <tr><td>금연 효과</td><td><span class="tag t-ok">전향 근거</span></td><td>Caggiano 2022: 금연 시 실패율/MBL이 비흡연자 수준에 근접.</td></tr>
+        <tr><td>금연 효과</td><td><span class="tag t-ok">관찰 근거</span></td><td>Kim 2026(한국 전국 코호트): 실패 HR 현재흡연 1.59, 과거흡연 1.16(비유의). Caggiano 2022 SR에는 임플란트 자료 없음.</td></tr>
         <tr><td>상악동 막 천공</td><td><span class="tag t-md">SR+MA</span></td><td>Wang 2023: OR 1.58 (95% CI 1.10–2.25).</td></tr>
         <tr><td>발치/건성발치와</td><td><span class="tag t-unc">뉘앙스</span></td><td>Taberner-Vallverdú 2017: 흡연 합의된 유의 위험인자 아님(포함 연구 기준), CHX/PRP 유익 가능. Asmael 2018: 흡연자 PRF 연조직 치유 개선, AO/통증/상피화 NS.</td></tr>
         <tr><td>간접흡연(ETS)</td><td><span class="tag t-md">SR+MA</span></td><td>Ye 2026: 비흡연자 치주염 OR 1.47 (코티닌 측정 연구 OR 1.85, 자가보고 1.19).</td></tr>
@@ -218,7 +218,7 @@ notes: |
     // exposure summary
     if(s==='light'){ addPill('현재 흡연 <10/일','p-mod'); addPoint('용량-반응: 임플란트 실패 위험은 하루 개비 수가 늘수록 커집니다(Naseri 2020). 이 구간의 수치는 보유 근거에 없으므로 배수로 말하지 말고, “소량이라 안전하다”고도 하지 마세요.'); }
     else if(s==='heavy'){ addPill('현재 흡연 ≥10/일','p-high'); addPoint('용량-반응: 20개비/일 초과에서 실패 RR 임플란트 단위 <b>2.45</b> (95% CI 1.42–4.22), 환자 단위 <b>4.0</b> (2.72–5.89) (Naseri 2020, abstract-only). 다량 흡연은 생존/골소실·임플란트주위염 위험을 더 높입니다.'); }
-    else if(s==='former'){ addPill('과거 흡연·현재 금연','p-low'); addPoint('금연 효과: 전향 근거에서 금연자의 실패율·변연골 소실(MBL)이 비흡연자 수준에 근접(Caggiano 2022). 금연 유지가 중요합니다.'); }
+    else if(s==='former'){ addPill('과거 흡연·현재 금연','p-low'); addPoint('금연 효과: 한국 전국 코호트에서 과거흡연자의 실패 위험은 비흡연자와 유의한 차이가 없었음(HR 1.16, 0.94–1.45; Kim 2026, 관찰연구). 금연 유지가 중요합니다.'); }
     else if(s==='ets'){ addPill('간접흡연(ETS) 노출','p-mod'); addPoint('비흡연자도 환경담배연기(ETS) 노출 시 치주염 위험 증가: OR <b>1.47</b> (95% CI 1.22–1.76), 코티닌 측정 연구 OR 1.85 (Ye 2026).'); }
     else if(s==='ecig'){ addPill('전자담배/베이핑','p-unc'); addPoint('전자담배는 임플란트주위 임상/면역 지표에서 불리 신호(PD·골소실·IL-1β 증가, BOP 감소 보고, Guney 2024, abstract-only·이질성 높음·GRADE 낮음)가 있으나, “안전한 대안”으로 단정할 근거는 없습니다(Calciolari 2026 메타분석 불가, La Rosa 2026).'); addPoint('⚠ <b>Gould 2026 SR</b>: 전자담배 사용자의 치주·임플란트주위 치료 결과가 궐련 흡연자 수준으로 불량 — 대안 담배 전환을 “더 안전하다”고 상담하지 마세요.'); addPoint('⚠ <b>BOP 역설</b>: 흡연·전자담배의 니코틴은 혈관수축을 유발해 BOP를 감소시킵니다. BOP↓는 건강 신호가 아닌 허위음성일 수 있습니다 — BOP↓ ≠ 건강. 탐침깊이·MBL·방사선 사진으로 종합 판단하세요.'); }
     else if(s==='smokeless'){ addPill('무연담배','p-unc'); addPoint('무연담배/전자담배 등 대체 니코틴 제품의 임플란트 생존·골소실에 대한 결론적 근거는 부족합니다(Calciolari 2026: 연구 소수·이질적). “안전한 대안”으로 권고할 수 없습니다.'); }
@@ -251,9 +251,9 @@ notes: |
     para('안내드릴 내용은 연구 근거를 바탕으로 한 일반적 위험 정보이며, 개인 상태에 따라 달라질 수 있습니다.');
     if(s==='light' || s==='heavy'){
       para('현재 흡연은 임플란트 실패·변연골 소실·임플란트주위염 위험을 높일 수 있습니다. 흡연량이 적어도 위험이 0이 되지는 않으며(하루 10개비 미만에서도 실패 위험 약 1.5배 보고), 많이 피울수록 위험이 커지는 경향이 있습니다(Naseri 2020).');
-      if(wantDose) para('담배를 줄이는 것도 도움이 될 수 있지만, 연구에서는 완전히 끊었을 때 임플란트 예후가 비흡연자에 가깝게 좋아지는 결과가 보고되었습니다(Caggiano 2022). 가능하다면 치료 전후 금연을 목표로 잡는 것이 가장 좋습니다.');
+      if(wantDose) para('담배를 줄이는 것도 도움이 될 수 있지만, 한국인 2만 3천여 명을 본 연구에서 담배를 끊은 분들의 임플란트 실패 위험은 피우지 않는 분들과 뚜렷한 차이가 없었고, 현재 피우는 분들은 약 1.6배였습니다(Kim 2026). 가능하다면 치료 전후 금연을 목표로 잡는 것이 가장 좋습니다.');
     } else if(s==='former'){
-      para('현재 금연 상태를 유지하시는 것은 임플란트·치주 예후에 매우 중요합니다. 과거 흡연자라도 금연을 유지하면 실패율과 뼈 소실이 비흡연자 수준에 가까워질 수 있다는 보고가 있습니다(Caggiano 2022).');
+      para('현재 금연 상태를 유지하시는 것은 임플란트·치주 예후에 매우 중요합니다. 한국인 대규모 연구에서 과거 흡연자의 임플란트 실패 위험은 비흡연자와 뚜렷한 차이가 없었습니다(Kim 2026).');
     } else if(s==='ets' || (s==='never' && wantETS)){
       para('본인이 담배를 피우지 않더라도, 가족이나 직장에서 간접흡연(환경담배연기)에 노출되면 비흡연자에서도 치주염 위험이 높아질 수 있습니다(Ye 2026). 생활 환경 노출을 줄이는 것이 도움이 됩니다.');
     } else if(s==='ecig' || s==='smokeless' || wantAlt){

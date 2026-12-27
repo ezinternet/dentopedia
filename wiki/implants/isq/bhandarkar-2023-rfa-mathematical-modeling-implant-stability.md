@@ -15,24 +15,26 @@ tags: [RFA, ISQ, mathematical-modeling, FEA, electromagnetic, micro-displacement
 
 ## Three-line Summary
 
-Engineering in-vitro study building a two-degree-of-freedom (2-DOF) mass-spring-damper mathematical model of a dental implant with stiffness and damping derived from FEA, using MATLAB/FFT across 5–15 kHz electromagnetic excitation.
+Engineering study building a two-degree-of-freedom (angular and translational) model of a dental implant with fixed stiffness and damping values from finite element analysis, swept over 5–15 kHz in MATLAB.
 
-The model recovers the implant's resonance frequency and micro-displacement within the 5–15 kHz band; resonance frequency rises with peri-implant stiffness (better bone quality / higher BIC → higher resonance → higher ISQ), mirroring clinical observations.
+Resonance peaks were 7028 Hz (angular, 7.44 × 10⁻⁹ rad) and 9248 Hz (translational, 1.48 × 10⁻¹¹ m), in the range of published measurements; the angular mode has the lower resonance frequency.
 
-This is a theoretical validation of the electromagnetic RFA/ISQ principle, not a clinical study; it provides the engineering framework explaining why ISQ behaves as it does and lays the ground for next-generation stability devices.
+Stiffness and bone quality were not varied and no ISQ was calculated, so the paper does not show that higher stiffness raises frequency or lowers displacement; it states that link only as background.
 
 ## 세줄요약
 
-FEA 도출 강성·감쇠를 이용한 2자유도(2-DOF) 질량-스프링-감쇠기 수학적 모델을 구성하고, MATLAB/FFT를 통해 5–15 kHz 전자기 가진(加振)에서 임플란트의 공진주파수와 미세변위를 산출하는 공학 인비트로 연구.
+유한요소분석으로 정한 고정 강성·감쇠값을 넣어 임플란트의 각운동과 병진운동 2자유도 (2-DOF) 모델을 만들고 MATLAB에서 5–15 kHz를 훑은 공학 연구.
 
-모델이 5–15 kHz 대역 내에서 임상 임플란트의 공진주파수를 회수하며, 골유착 접촉면 강성 증가(고품질 골·높은 BIC) → 공진주파수 상승 → ISQ 상승의 임상 관찰을 이론적으로 재현하였다.
+공진점은 각운동 7028 Hz(7.44 × 10⁻⁹ rad), 병진운동 9248 Hz(1.48 × 10⁻¹¹ m)로 기존 측정 보고 범위 안이며, 각운동의 공진주파수가 더 낮았다.
 
-전자기 RFA/ISQ 원리의 공학적 검증으로, 임상 연구가 아니라 ISQ가 왜 그렇게 거동하는지를 설명하는 이론 프레임워크이다 — 차세대 안정성 측정 기기 개발의 기반이 된다.
+강성이나 골질을 바꿔 보지 않았고 ISQ도 계산하지 않았다. 따라서 강성이 높으면 주파수가 오르고 변위가 준다는 것을 이 논문이 보인 것은 아니며, 배경 설명으로만 언급한다.
 
 ## Summary
-Resonance Frequency Analysis (RFA) underpins the clinical Implant Stability Quotient (ISQ) used in commercial devices like Osstell. Understanding **why** ISQ behaves as it does — and what its limits are — requires an engineering model of the implant–bone system. This 2023 paper by Bhandarkar and colleagues (Dr. Vishwanath Karad MIT World Peace University, Pune) builds a **two-degree-of-freedom (2-DOF) mathematical model** of a dental implant under electromagnetic excitation, with stiffness and damping derived from finite element analysis (FEA).
 
-By sweeping an input frequency from 5–15 kHz in MATLAB and applying Fast Fourier Transform, the authors extract the resonance frequency and corresponding maximum micro-displacement. The model demonstrates that the resonance frequency rises with peri-implant stiffness (denser cortical bone, more bone-to-implant contact), mirroring the empirical clinical observation that ISQ rises with primary stability and over osseointegration. The work provides an engineering validation of the electromagnetic RFA principle that clinicians rely on every day.
+A numerical model of an implant under electromagnetic excitation (MIT World Peace University, Pune). It yields one resonance frequency per motion and compares them with values from other papers. The authors read the lower angular resonance as a sign that the implant is more prone to angular displacement.
+
+> [!warning] 2026-12-27 correction
+> Earlier versions said the model shows resonance frequency rising and micro-displacement falling with stiffness, and that it supports reading ISQ with bone quality. The study used one fixed set of stiffness values and reported no such comparison.
 
 ## Key Contributions
 - A reproducible **2-DOF mathematical framework** for analyzing electromagnetic RFA signals.
@@ -40,16 +42,16 @@ By sweeping an input frequency from 5–15 kHz in MATLAB and applying Fast Fouri
 - Bridges engineering (FEA, vibration theory) and clinical practice (ISQ measurement).
 
 ## Methodology
-- **2-DOF mass-spring-damper model** with implant-top mass and abutment coupling; stiffness (k) and damping (c) derived from FEA of an implant embedded in cortical+trabecular bone.
-- Electromagnetic excitation simulated across 5–15 kHz input in MATLAB.
-- Output: micro-displacement vs time → FFT → frequency-domain resonance peak.
+
+- Two degrees of freedom: angular and translational motion of the implant system.
+- Stiffness (35.33 × 10⁶ N/m axial, 7.60 × 10⁶ N/m in the second direction) and damping from finite element analysis; not varied.
+- Input 5–15 kHz in MATLAB; output converted by fast Fourier transform.
 
 ## Results
-- The 2-DOF model recovers the principal resonance frequency of a clinically-typical dental implant within the 5–15 kHz band.
-- Resonance frequency correlates positively with stiffness — i.e., better bone quality and higher BIC → higher resonance frequency → higher ISQ; lower micro-displacement at the resonance peak.
-- The model supports clinical observations that ISQ should be interpreted with bone-quality context (Huang 2020) rather than in isolation.
 
-Clinical implication: this is **not** a paper to change practice tomorrow, but it explains why Osstell-style RFA measurements behave as they do, and provides a framework engineers can extend to refine next-generation stability devices.
+- Angular: 7028.29 Hz, 7.44 × 10⁻⁹ rad.
+- Translational: 9247.75 Hz, 1.48 × 10⁻¹¹ m.
+- Agreement judged against published values (roughly 2–11 kHz); no experiment of its own and no ISQ output.
 
 ## Related Papers
 - [[implants/isq/zix-2008-osstell-periotest-implant-stability-clinical]] — clinical RFA vs Periotest comparison; Osstell more precise.

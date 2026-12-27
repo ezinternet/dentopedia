@@ -68,7 +68,7 @@ Clinical practice implications: healthcare providers should assess patient risk 
 - [[drug/anticoagulants/catella-lawson-2001-cyclooxygenase-inhibitors-aspirin-nejm]] — establishes ibuprofen-aspirin antiplatelet interaction; different interaction axis (NSAID-aspirin vs NSAID-alcohol)
 - [[overviews/nsaid-aspirin-antiplatelet-interaction-overview]] — covers NSAID antiplatelet interactions; complementary but distinct clinical concern
 - [[drug/analgesics/blanca-lopez-2019-nsaid-induced-reactions-classification-prevalence-impact]] — NSAID hypersensitivity classification; alcohol mentioned as triggering factor in NSAID hypersensitivity
-- Kaufman et al. Am J Gastroenterol 1999;94:3189-96 — case-control study (N=4,169) of aspirin/ibuprofen and UGIB at various alcohol consumption levels; not yet ingested
+- Kaufman et al. Am J Gastroenterol 1999;94:3189-96 — case-control study (N=4,169) of aspirin/ibuprofen and UGIB at various alcohol consumption levels; not cited by this review and not held in the wiki
 - [[overviews/nsaid-hypersensitivity-analgesic-selection-overview]] — clinical analgesic selection framework; NSAID-alcohol interaction relevant to patient risk assessment
 - Weathermon & Crabb. Alcohol Res Health 1999;23:40-54 — foundational review on alcohol-medication pharmacokinetic/pharmacodynamic classification; not yet ingested
 

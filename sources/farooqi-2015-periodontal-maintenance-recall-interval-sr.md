@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Periodontal maintenance (PM) recall interval 최적화 SR (JEBDP 2015, MEDLINE/EMBASE/PubMed until April 2014, 1,095 abstracts screened): 8개 cohort 연구 포함, RCT 제로 — 주요 근거 격차.
+Systematic review of 8 cohort studies (no RCT found) on the recall interval for periodontal maintenance after active therapy.
 
-Compliant patients (3–6개월 주기): 치아 보존 우수 vs 부정기·미준수 (12개월 주기에 가까워질수록 치아 소실 증가); 특정 주기를 모든 환자에게 권고할 RCT 근거 부족.
+Results conflict: two studies found fewer teeth lost with regular visits (0.12 vs 0.36 teeth per year at mean intervals of 5.5 vs 11.6 months), two found no difference between shorter and longer than 6 months, and one found more extractions in patients who kept 3–4 month visits.
 
-Observational (cohort) 만, PM interval 표준화 없음, 우식/치주질환 위험도별 최적 주기 미규정, 저자 접촉 제한적 응답 (missing data).
+The authors call the evidence for one fixed interval weak and suggest exploring risk-based intervals.
 
 ## 세줄요약
 
-치주유지치료 주기 최적화 SR: 8개 cohort, RCT 없음 (주요 격차).
+적극적 치주치료 후 유지치료 주기를 다룬 코호트 8편의 체계적 고찰(RCT 없음).
 
-3–6개월 순응 군 치아 보존 우수 vs 부순응(12개월 주기) 소실 증가; 모든 환자 최적 주기 RCT 근거 부족.
+결과가 엇갈린다. 2편은 정기 내원군의 치아 상실이 적었고(평균 5.5개월 대 11.6개월에서 연 0.12개 대 0.36개), 2편은 6개월 전후로 차이가 없었으며, 1편은 3–4개월 주기를 잘 지킨 군에서 발치가 오히려 많았다.
 
-관찰 연구, 표준화 없음, 위험도별 미규정, 응답 제한.
+저자들은 모든 환자에게 같은 주기를 권할 근거가 약하다고 보고 위험도 기반 주기를 검토하자고 제안한다.
 
 ## Why Ingested
 
@@ -39,7 +39,7 @@ Observational (cohort) 만, PM interval 표준화 없음, 우식/치주질환 �
 - First systematic review specifically focused on optimal recall interval for periodontal maintenance (PM)
 - Only 8 cohort studies met inclusion criteria; zero RCTs found — highlights major evidence gap
 - All 8 studies assessed PM compliance with recommended 3–6 month interval as primary focus
-- Shorter PM intervals (3–6 months) associated with more tooth retention
+- Shorter PM intervals (3–6 months) associated with more tooth retention in some studies, no difference or the converse in others
 - In 2 studies reporting mean recall intervals by group: significant tooth loss differences when interval neared 12 months
 - Conclusion: evidence for prescribing a specific PM interval is weak; further RCTs or large electronic database evaluations needed
 
@@ -51,8 +51,9 @@ Observational (cohort) 만, PM interval 표준화 없음, 우식/치주질환 �
 - **Exclusion**: Studies without PM recall intervals; RCTs not found
 
 ## 4. Key Results
-- Compliant patients (RC, 3–6 months): better tooth retention vs erratic/non-compliant
-- Non-compliant patients: progressively more tooth loss as interval extended toward 12 months
+- Fewer teeth lost with regular visits: Costa (0.12 vs 0.36 per year; 5.5 vs 11.6 months), Checchi
+- No significant difference: Ng (4.4 vs 6.7 months), Seirafi
+- More extractions with regular 3–4 month visits: Miyamoto (p < 0.001)
 - No RCT evidence exists to define an optimal PM interval for all patient risk levels
 
 ## 5. Limitations

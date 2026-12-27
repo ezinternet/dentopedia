@@ -205,7 +205,7 @@ Risk Tier 결정
 
 | Spine paper | Evidence | Key finding |
 |---|---|---|
-| [[implants/osteotomy-thermal/bento-2023-steel-versus-zirconia-drills-heat]] | sr-ma (10편 in vitro) | 지르코니아 drill bone heat 유의 낮음 |
+| [[implants/osteotomy-thermal/bento-2023-steel-versus-zirconia-drills-heat]] | sr-ma (10편 in vitro) | 지르코니아 drill이 0.5 °C 낮음(4편 통합; 개별 연구 엇갈림) |
 | [[implants/osteotomy-thermal/sorgato-2025-drill-bit-wear-temperature]] | in vitro | Drill wear 누적이 temperature 상승 — 사용 횟수 제한 근거 |
 | [[implants/osteotomy-thermal/saxena-2024-guided-implant-drilling-bone-temperature]] | in vitro | Guided drilling 시 sleeve가 heat dispersion 방해 가능 |
 | [[implants/osteotomy-thermal/jain-2024-heat-generation-pain-piezosurgery-drilling]] | clinical | Piezo vs conventional 통증·heat 비교 |

@@ -56,7 +56,7 @@ Epidemiologic: periodontitis risk ~2-6x; peri-implantitis risk significantly ele
 ## Related Papers
 - [[implants/survival/fan-2024-smoking-early-implant-failure-sr-ma]] — clinical OR.
 - [[implants/survival/naseri-2020-smoking-levels-implant-failure-sr-ma]] — dose-response.
-- [[implants/survival/caggiano-2022-smoking-cessation-periodontal-peri-implant-sr]] — cessation effect.
+- [[implants/survival/caggiano-2022-smoking-cessation-periodontal-peri-implant-sr]] — cessation SR (natural teeth only; contrasting findings).
 - [[implants/peri-implantitis/galarraga-vinueza-2025-peri-implant-disease-risk-factors]] — peri-implant disease risk.
 - [[implants/peri-implantitis/derks-2015-peri-implant-health-disease-epidemiology]] — epidemiology.
 - [[implants/survival/calciolari-2026-tobacco-smoking-smoke-free-products]] — 2026 SR+MA quantifying survival/CBL/peri-implantitis, updates the clinical evidence this review's mechanisms explain.

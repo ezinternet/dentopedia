@@ -116,7 +116,7 @@ drug 카테고리 75편을 5개 임상 결정축별 sub-overview로 분할한 �
 - NSAID CV 안전 (Zingel 2025): 염증성 관절염 자체는 NSAID CV 위험 안 높임 [[drug-analgesics-postop-pain-overview]] 6-2절
 
 ### Theme C — 고령자·CKD·다약제
-- HbA1c 신뢰도 ↓ (CKD·빈혈 → 위양/위음)
+- HbA1c 신뢰도 ↓ (CKD 4–5기·투석 → 실제보다 낮게; 빈혈 → 종류에 따라 위양/위음)
 - NSAID 회피 (AKI OR 1.98)
 - DDI 40.7%, β-blocker + epinephrine major
 - Polypharmacy 점검 — 약물 list 매번 update

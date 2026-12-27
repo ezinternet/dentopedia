@@ -66,7 +66,7 @@ The hinge is **reversible vs irreversible pulpitis** (plus signs of infection: s
 | Scenario | Option | Evidence |
 |---|---|---|
 | Deep caries, no/limited exposure, vital | Selective excavation / IPC; pulpotomy if exposed — **prefer less carious-tissue removal**: conventional complete removal (CR) fails more than selective excavation (SE) in primary deep lesions (Schwendicke 2021 NMA, CR-vs-SE OR 4.43) and one-step selective removal cuts pulp-exposure risk 77% (Banihani 2021, RR 0.24) | [[aapd-2024-vital-pulp-therapy-primary-teeth-guideline]]; [[smail-faugeron-2018-pulp-treatment-primary-teeth-cochrane]]; [[caries/schwendicke-2021-cavitated-dentine-carious-lesions-treatment-nma]]; [[caries/banihani-2021-minimal-intervention-primary-teeth-carious-umbrella-review]] |
-| Carious pulp exposure, vital | **Pulpotomy with calcium silicate cement (MTA or Biodentine), preferred over DPC**; formocresol only conditionally (24 mo: MTA 94% vs FC 86%); if DPC is done, the medicament made no difference | [[aapd-2024-vital-pulp-therapy-primary-teeth-guideline]]; [[fasoulas-2023-pulpotomy-direct-pulp-capping-sr-ma]] (material > technique) |
+| Carious pulp exposure, vital | **Pulpotomy with calcium silicate cement (MTA or Biodentine), preferred over DPC**; formocresol only conditionally (24 mo: MTA 94% vs FC 86%); if DPC is done, the medicament made no difference | [[aapd-2024-vital-pulp-therapy-primary-teeth-guideline]] |
 | **Irreversible pulpitis** (no swelling/periapical) | **Pulpotomy as alternative to pulpectomy** — no significant difference, but very low certainty | [[chawla-2026-pulpotomy-vs-pulpectomy-primary-teeth-sr-ma]] (RR clinical 1.06, radiographic 1.35, NS, 2 studies); [[philip-2026-pulpotomy-irreversible-pulpitis-primary-teeth-call-for-action]] (95–100% success, calls for guideline revision) |
 | Pulpotomy technique adjunct | **Diode laser** — equal success, less pathologic periodontal-space widening | [[cao-2026-diode-laser-pulpotomy-sr-ma]] |
 
@@ -107,7 +107,7 @@ Pulp status (reversible vs irreversible) · symptoms/infection signs · lesion e
 Pulp therapy:
 - [[endodontics/vpt/aapd-2024-vital-pulp-therapy-primary-teeth-guideline]] — AAPD 2024 primary-tooth VPT guideline (MTA 1st-line pulpotomy)
 - [[endodontics/vpt/smail-faugeron-2018-pulp-treatment-primary-teeth-cochrane]] — Cochrane pulp treatment in primary teeth
-- [[endodontics/vpt/fasoulas-2023-pulpotomy-direct-pulp-capping-sr-ma]] — pulpotomy vs DPC (material > technique)
+- [[endodontics/vpt/fasoulas-2023-pulpotomy-direct-pulp-capping-sr-ma]] — permanent teeth only: MTA > calcium hydroxide; no pulpotomy vs DPC comparison, not evidence for primary molars
 - [[endodontics/vpt/chawla-2026-pulpotomy-vs-pulpectomy-primary-teeth-sr-ma]] — pulpotomy vs pulpectomy, irreversible pulpitis (NS, very low certainty)
 - [[endodontics/vpt/philip-2026-pulpotomy-irreversible-pulpitis-primary-teeth-call-for-action]] — narrative: 95–100% success, guideline-revision call
 - [[endodontics/vpt/cao-2026-diode-laser-pulpotomy-sr-ma]] — diode laser pulpotomy (equal success, less PDL widening)

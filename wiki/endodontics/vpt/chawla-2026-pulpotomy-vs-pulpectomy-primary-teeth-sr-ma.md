@@ -66,4 +66,4 @@ SR+MA; 6-database search to April 2025; primary teeth with irreversible pulpitis
 - [[endodontics/vpt/aapd-2024-vital-pulp-therapy-primary-teeth-guideline]] — AAPD VPT primary teeth guideline
 - [[endodontics/vpt/smail-faugeron-2018-pulp-treatment-primary-teeth-cochrane]] — Cochrane pulp treatment primary teeth
 - [[caries/konukman-turker-2026-hall-vs-modified-hall-primary-molars-rct]] — Hall technique / SSC for primary molars (companion)
-- [[endodontics/vpt/fasoulas-2023-pulpotomy-direct-pulp-capping-sr-ma]] — pulpotomy vs DPC SR+MA
+- [[endodontics/vpt/fasoulas-2023-pulpotomy-direct-pulp-capping-sr-ma]] — SR+MA of capping materials for pulpotomy or DPC

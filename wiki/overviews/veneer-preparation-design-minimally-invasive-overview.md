@@ -23,7 +23,7 @@ tags: [veneer, laminate-veneer, preparation-design, minimally-invasive, mock-up,
 > - 정량 사례(A2→A1): 중앙·절단 1/3 삭제량 **0mm**(법랑질 무손상), 협면 0.2~0.5mm만, 최종 리튬디실리케이트(Lithium Disilicate, LDS) ~0.3mm — 추가부피가 충분하면 P가 0으로 붕괴(=진정한 무삭제).
 > - 패러다임 진화 3세대: ① depth-guide 세대(고정깊이 버를 치아에 직접 — 과삭제 경향) → ② 실리콘 인덱스 세대(왁스업+freehand) → ③ **목업/APT 세대(권장)** → 이후 디지털화.
 > - 아날로그→디지털(Cattoni 2016, 3D Digital Smile Planning, 3D-DSP): 석고모형·수기 왁스업 체인 제거, 안면 2D 사진 + 구내 STL 스캔 융합 → CAD-CAM 밀링 PMMA 목업을 prep guide로; 108 PLV 2년 추적 합병증 미미(파절 1·과민 2·치은퇴축 1, 탈락/치핑/미세누출 0), 목업 만족도 85.7%.
-> - 생존 검증(Ali 2023 SR): 최소삭제 비니어(MPV 0.2~0.5mm)가 전통 삭제(CV 0.3~1.0mm) 대비 동등 또는 우수 — 초박형 contact-lens형은 마취·임시치 불필요.
+> - 생존 검증(Ali 2023 SR): 최소삭제 비니어(MPV 0.2~0.5mm)가 전통 삭제(CV 0.3~1.0mm)보다 오래 갔다. 단 생존 자료는 포함 4편 중 임상 1편(35명 186개, 9년)뿐 — 초박형 contact-lens형은 마취·임시치 불필요.
 > - 무삭제 vs 통상 적응증(Chandode 2026): 둘 다 91~100% 생존(무삭제 ~97% vs 통상 ~92%, 법랑질 본딩 시 무삭제 성공률 ≤97.4%); **무삭제 부적응 = 내인성 변색·부정정렬·큰 형태 수정**(overcontour 위험) → 경쟁이 아닌 상호보완.
 > - 장기 단일사례 실증(Reis 2025): 법랑질 한정 ~0.2mm 치경부 삭제 + <0.5mm 장석 라미네이트가 12년+ 추적에서 파절·우식·과민·재수복 0.
 > - 절단연 피개(incisal coverage) 디자인은 생존율에 무관(Albanesi 2016, OR 1.25, NS) → 심미·교합 기준 선택 가능, 삭제 디자인 자유도 확대.
@@ -34,7 +34,7 @@ tags: [veneer, laminate-veneer, preparation-design, minimally-invasive, mock-up,
 
 Synthesis of 8 papers establishing the mock-up/APT-guided "preparation by design" paradigm: rather than preparing on the existing tooth, the clinician first designs the final restorative contour, then reduces through a patient-approved provisional, referencing the depth to the planned ceramic position; reduction depth is quantified region-by-region as P = LT − EV (ceramic thickness minus added volume), which collapses to 0 when additive wax-up volume equals or exceeds ceramic thickness.
 
-This paradigm evolved from Gürel (2007) analog APT through Coachman (2014) color-math to Cattoni (2016) fully digital 3D-DSP (2D facial photo + intraoral STL → CAD-CAM PMMA mock-up as prep guide; 108 PLVs, 2-yr follow-up, marginal complications minimal); survival data (Ali 2023 SR, Reis 2025 12-yr case, Chandode 2026, Albanesi 2016) confirm minimal/no-prep equals or exceeds conventional preparation.
+This paradigm evolved from Gürel (2007) analog APT through Coachman (2014) color-math to Cattoni (2016) fully digital 3D-DSP (2D facial photo + intraoral STL → CAD-CAM PMMA mock-up as prep guide; 108 PLVs, 2-yr follow-up, marginal complications minimal); survival data (Ali 2023 SR, Reis 2025 12-yr case, Chandode 2026, Albanesi 2016) suggest that minimal/no-prep is at least equal to conventional preparation (Ali rests on one clinical dataset).
 
 The single non-negotiable constraint across all designs is enamel-confined margins — dentin exposure carries ~10× failure penalty (El-Mowafy 2018), making enamel preservation the purpose of minimal preparation, not reduction for its own sake.
 
@@ -42,7 +42,7 @@ The single non-negotiable constraint across all designs is enamel-confined margi
 
 8편 종합(전향 임상 1·SR 1·SR+MA 1·내러티브 3·증례 2): 최소침습 비니어 삭제는 목업/APT를 통과해 최종 보철 형태 기준으로 시행하며 삭제량은 기질-목표색 차이로 정량화(P = LT − EV); 추가부피 ≥ 도재두께이면 P = 0(진정한 무삭제).
 
-패러다임 진화: 아날로그 APT(Gürel 2007) → 색 수식(Coachman 2014) → 디지털 CAD-CAM 목업(Cattoni 2016, 108 PLV 2년); 생존 근거(Ali SR·Reis 12년·Chandode·Albanesi)는 법랑질 한정 변연을 지키는 한 최소/무삭제가 통상 삭제와 동등 이상임을 확인.
+패러다임 진화: 아날로그 APT(Gürel 2007) → 색 수식(Coachman 2014) → 디지털 CAD-CAM 목업(Cattoni 2016, 108 PLV 2년); 생존 근거(Ali SR·Reis 12년·Chandode·Albanesi)는 법랑질 한정 변연을 지키는 한 최소/무삭제가 통상 삭제와 동등 이상임을 시사(Ali SR의 생존 자료는 임상 1편).
 
 모든 삭제 디자인의 비협상 전제는 법랑질 한정 변연 — 상아질 노출은 실패율 ≈10배(El-Mowafy 2018); 최소침습의 목적은 삭제량 자체가 아니라 법랑질 보존이다.
 
@@ -56,7 +56,7 @@ The unifying thesis, originating with **Gürel (2007)**, is "**minimal tooth pre
 
 **Cattoni et al. (2016)** digitized the entire chain: a fully digital 3D Digital Smile Planning (3D-DSP) workflow fuses 2D facial photographs with an intraoral STL scan, mills a PMMA mock-up by CAD-CAM, and uses it directly as the position guide for enamel-confined preparation — eliminating the analog stone-model/hand-wax-up/silicone-key sequence.
 
-Three lines of clinical evidence validate the paradigm's safety: **Ali (2023)** (SR) found minimal-prep veneers equal or superior to conventional in survival; **Reis (2025)** documented a 12-year failure-free minimally invasive feldspathic case; **Chandode (2026)** mapped the no-prep/conventional indication boundary; and **Albanesi (2016)** (SR+MA) showed the incisal-coverage design choice does not affect survival — widening latitude in prep design. Across all of them the single non-negotiable constraint is **enamel-confined margins**: dentin-margin exposure carries roughly a 10× failure penalty (El-Mowafy 2018, from Gürel's 580-veneer 12-year data), which is precisely *why* minimal preparation matters — its purpose is enamel preservation, not reduction for its own sake.
+Three lines of clinical evidence validate the paradigm's safety: **Ali (2023)** (SR) reports better survival for minimal-prep veneers, from one clinical dataset; **Reis (2025)** documented a 12-year failure-free minimally invasive feldspathic case; **Chandode (2026)** mapped the no-prep/conventional indication boundary; and **Albanesi (2016)** (SR+MA) showed the incisal-coverage design choice does not affect survival — widening latitude in prep design. Across all of them the single non-negotiable constraint is **enamel-confined margins**: dentin-margin exposure carries roughly a 10× failure penalty (El-Mowafy 2018, from Gürel's 580-veneer 12-year data), which is precisely *why* minimal preparation matters — its purpose is enamel preservation, not reduction for its own sake.
 
 ### The core procedural paradigm — "prepare through the mock-up"
 
@@ -79,7 +79,7 @@ Three lines of clinical evidence validate the paradigm's safety: **Ali (2023)** 
 1. **Reduction depth is governed by the substrate-to-target color difference, not the tooth alone.** P = LT − EV, applied per region (Coachman 2014). In the A2→A1 case, middle and incisal thirds required **0 mm** reduction; buccal 0.2–0.5 mm; final LDS ~0.3 mm. [case-report]
 2. **Color-change magnitude sets the strategy.** 1–2 shade tones → thin ~0.3 mm laminate, often near-zero prep; ≥3 tones or markedly dark substrate → more invasive prep and intrasulcular margin extension to hide the color transition (Coachman 2014). [case-report]
 3. **The mock-up/APT works as the preparation guide, analog or digital.** Gürel (2007) established the analog mock-up→wax-up→APT→silicone-index chain; Cattoni (2016) showed a CAD-CAM PMMA mock-up performs the same role with low 2-year complications (108 PLVs: 1 fracture, 2 sensitivities, 1 recession; 0 debonding/chipping/microleakage). [narrative / prospective n=28]
-4. **Minimal-prep veneers (0.2–0.5 mm) equal or exceed conventional (0.3–1.0 mm) in survival.** Ali (2023), SR of 4 comparative studies, refuting prior assumption of conventional superiority; ultra-thin contact-lens feldspathic types add no-anesthesia / no-temporary benefits. [SR — no comparative RCT]
+4. **Minimal-prep veneers (0.2–0.5 mm) equal or exceed conventional (0.3–1.0 mm) in survival.** Ali (2023), SR of 4 studies of which one has clinical survival data (186 veneers, 35 patients, nine years); ultra-thin contact-lens feldspathic types add no-anesthesia / no-temporary benefits. [SR — no comparative RCT]
 5. **No-prep and conventional are complementary, not competing; indication is enamel- and case-driven.** Both survive 91–100% (no-prep ~97% vs conventional ~92%; no-prep success ≤97.4% when enamel-bonded). No-prep is contraindicated for intrinsic discoloration, malalignment, or major morphology change (overcontour risk) (Chandode 2026). [narrative review]
 6. **Incisal-coverage design does not affect survival.** OR 1.25 (NS), 8 studies (Albanesi 2016); choose incisal extension on esthetic/occlusal grounds, not prognosis — expanding prep-design freedom. [SR+MA]
 7. **Enamel-confined margins are the non-negotiable success condition.** Dentin-margin exposure ≈ 10× failure rate (El-Mowafy 2018, from Gürel 580 veneers/12 yr); long-term enamel-limited cases survive without failure (Reis 2025, 12+ yr). [narrative / case-report]
@@ -104,7 +104,7 @@ Three lines of clinical evidence validate the paradigm's safety: **Ali (2023)** 
 
 - The two foundational technique papers are a **narrative** (Gürel; here only abstract + section snippets, paywalled) and a **case report** (Coachman) — high conceptual influence, low evidence weight; no comparative trial tests P = LT − EV against freehand prep.
 - Cattoni is a **single-arm prospective series** (n=28, 2 yr, proprietary equipment, no control, no quantitative enamel-preservation metric).
-- The survival validation (Ali 2023) rests on only 4 heterogeneous comparative studies; **genuine no-prep evidence remains scarce** versus minimal-prep.
+- The survival validation (Ali 2023) rests on one clinical study among 4 heterogeneous ones; **genuine no-prep evidence remains scarce** versus minimal-prep.
 - No study quantifies how accurately "preparing through the mock-up" actually limits dentin exposure in routine hands — the enamel-preservation claim is mechanistic, not directly measured at scale.
 
 ## Related Papers
@@ -112,7 +112,7 @@ Three lines of clinical evidence validate the paradigm's safety: **Ali (2023)** 
 - [[veneers/gurel-2007-porcelain-laminate-veneers-minimal-preparation]] — "preparation by design" / APT technique
 - [[veneers/coachman-2014-tooth-color-veneer-preparation-design]] — "Do the Math" color-driven P = LT − EV quantification + 3-generation taxonomy
 - [[veneers/cattoni-2016-3d-digital-smile-planning-mockups]] — fully digital 3D-DSP CAD-CAM mock-up as prep guide; 2-yr clinical data
-- [[veneers/ali-2023-conventional-minimally-invasive-veneers-sr]] — SR: minimal-prep equals/exceeds conventional survival
+- [[veneers/ali-2023-conventional-minimally-invasive-veneers-sr]] — SR: minimal-prep survival advantage from one clinical study
 - [[veneers/chandode-2026-no-preparation-conventional-veneers-clinical-considerations]] — no-prep vs conventional indication boundary
 - [[veneers/reis-2025-minimally-invasive-feldspathic-laminate-12year-followup]] — 12-yr failure-free minimally invasive feldspathic case
 - [[veneers/albanesi-2016-incisal-coverage-ceramic-laminate-veneer-sr-ma]] — incisal-coverage design does not affect survival (prep-design latitude)

@@ -21,7 +21,7 @@ tags: [veneer, laminate-veneer, feldspathic, lithium-disilicate, zirconia, survi
 > - 생존율(Klein 2025, 29편·7,753 비니어, 최대 20.7년): 장석(Feldspathic) 96.13%, LRGC 93.70%, 리튬디실리케이트(Lithium Disilicate, LDS) 96.81%, 지르코니아 100%(단 2.6년).
 > - LDS 선호 이유는 생존이 아니라 합병증 — 10.4년 기술적 합병증이 장석 41.48% vs LDS 6.1%(약 7배 차이); 생물학적 합병증도 동일 gradient.
 > - 절단연 피개(Incisal Coverage) 유무는 생존율에 유의한 영향 없음(OR 1.25, NS) — 심미·교합 기준으로 선택(Albanesi 2016).
-> - 최소침습(0.2~0.5mm) 비니어가 전통적 삭제(0.3~1.0mm)와 동등 또는 우수(Ali 2023) — 초박형 contact-lens형은 마취·임시치관 불필요.
+> - 최소침습(0.2~0.5mm) 비니어가 전통적 삭제(0.3~1.0mm)와 동등 이상이라는 신호가 있다(Ali 2023; 생존 자료는 포함 4편 중 임상 1편뿐) — 초박형 contact-lens형은 마취·임시치관 불필요.
 > - 단 가장 강력한 실패 예측인자는 상아질 변연 노출 — 법랑질 한정 변연 대비 실패율 10배(El-Mowafy 2018, Gurel 580 비니어 12년) → 법랑질 confinement는 비협상.
 > - 제작기법(Sorensen 1992·Sim 1993): 백금박(Platinum Foil)이 변연 적합 최우수(단 overcontour 대가) > refractory die > cast ceramic.
 > - 제작기법이 HF 에칭 시간을 결정 — 백금박 120초, refractory die 90초(9.6% HF); 150초는 추가 이득 없음(Gonzalez-Martin 2024 SEM) → 기공 처방을 술자에게 통보 필요.
@@ -43,7 +43,7 @@ tags: [veneer, laminate-veneer, feldspathic, lithium-disilicate, zirconia, survi
 
 Synthesis of 22 papers (6 SR+MA, 3 SR/scoping, 1 consensus, 5 narrative reviews, 3 in-vitro, 1 prospective, 2 retrospective, 1 case report; recounted 2026-12-09): all ceramic veneer materials achieve statistically similar long-term survival (93–97%; feldspathic 96.13%, LDS 96.81%, LRGC 93.70%, zirconia 100% at 2.6 yr — Klein 2025, 29 studies, 7,753 veneers), but LDS is preferred for its dramatically lower complication burden (10-yr technical complications 6.1% vs feldspathic 41.48%).
 
-Dentin margin exposure is the single strongest failure predictor (≈10× vs enamel-confined margins; El-Mowafy 2018), and incisal coverage design does not significantly affect survival (OR 1.25 NS; Albanesi 2016); minimal prep (0.2–0.5 mm) equals or exceeds conventional prep (0.3–1.0 mm) in survival (Ali 2023).
+Dentin margin exposure is the single strongest failure predictor (≈10× vs enamel-confined margins; El-Mowafy 2018), and incisal coverage design does not significantly affect survival (OR 1.25 NS; Albanesi 2016); minimal prep (0.2–0.5 mm) appears at least equal to conventional prep (0.3–1.0 mm) in survival, on one clinical dataset (Ali 2023).
 
 Fabrication technique determines optimal HF etching time (platinum foil 120 s, refractory die 90 s at 9.6% HF; Gonzalez-Martin 2024 SEM); LDS bond strength 25.4 MPa vs transparent zirconia 12.1 MPa (Hajeer 2026 in-vitro); enamel-confined adhesive margin is the non-negotiable prerequisite for all minimally invasive approaches.
 
@@ -51,7 +51,7 @@ Fabrication technique determines optimal HF etching time (platinum foil 120 s, r
 
 22편 종합(SR+MA 6편 포함): 모든 세라믹 비니어 재료의 장기 생존율은 통계적으로 유사(93–97%; feldspathic 96.13%, LDS 96.81%, LRGC 93.70%)하나 LDS가 합병증 부담 가장 낮음(10년 기술적 합병증 6.1% vs 장석 41.48%; Klein 2025, 29편·7,753 비니어).
 
-상아질 변연 노출이 실패율 ≈10배(El-Mowafy 2018); 절단연 피개 디자인은 생존율에 영향 없음(OR 1.25 NS; Albanesi 2016); 최소삭제(0.2–0.5 mm)가 전통적 삭제(0.3–1.0 mm)와 동등 이상(Ali 2023) — 법랑질 한정 변연이 모든 최소침습 접근의 비협상 전제조건.
+상아질 변연 노출이 실패율 ≈10배(El-Mowafy 2018); 절단연 피개 디자인은 생존율에 영향 없음(OR 1.25 NS; Albanesi 2016); 최소삭제(0.2–0.5 mm)가 전통적 삭제(0.3–1.0 mm)와 동등 이상이라는 신호(Ali 2023, 임상 자료 1편) — 법랑질 한정 변연이 모든 최소침습 접근의 비협상 전제조건.
 
 제작기법이 HF 에칭 시간을 결정(백금박 120초·refractory die 90초; Gonzalez-Martin 2024 SEM); LDS 결합강도 25.4 MPa vs 투명 지르코니아 12.1 MPa(Hajeer 2026 in-vitro); 제작기법 정보를 기공사로부터 확인 후 에칭 프로토콜 적용 필요.
 
@@ -69,7 +69,7 @@ The evidence converges on a counterintuitive but practically important finding: 
 
 3. **Incisal coverage does not significantly alter veneer survival.** Albanesi et al. (2016), in the only SR+MA focused exclusively on this question (8 studies, 1,145 screened), found survival of 88% with vs 91% without incisal coverage, with an OR of 1.25 (95% CI crosses 1.0; not significant). Morimoto et al. (2016) independently reported the same OR in their broader SR+MA. Clinicians may therefore choose incisal extension based on esthetic and occlusal rationale, not survival prognosis. [확인]
 
-4. **Minimally invasive veneers (0.2–0.5 mm) demonstrate equal or superior survival to conventional preparations (0.3–1.0 mm).** Ali (2023), a SR of 4 comparative studies, found MPVs showed higher survival rates and longer mean success periods than CVs, refuting the prior assumption of conventional preparation superiority. Ultra-thin contact-lens feldspathic veneers (0.2–0.3 mm) additionally eliminate anesthesia and temporization steps. [확인 — 4편 연구, 비교 RCT 없음]
+4. **Minimally invasive veneers (0.2–0.5 mm) demonstrate equal or superior survival to conventional preparations (0.3–1.0 mm).** Ali (2023), a SR of 4 studies, reports higher survival and longer success for MPVs, but only one included study has clinical survival data (Smielak et al., 186 veneers, 35 patients, nine years); the others are a 4-case series and two laboratory studies. Ultra-thin contact-lens feldspathic veneers (0.2–0.3 mm) additionally eliminate anesthesia and temporization steps. [확인 — 임상 생존 자료 1편, 비교 RCT 없음]
 
 5. **Dentin margin exposure is the single most powerful clinical failure predictor, conferring 10× higher failure rate than enamel-confined margins.** El-Mowafy et al. (2018) synthesized this finding from Gurel et al. (580 veneers, 12 years). This penalty applies regardless of material, reaffirming enamel preservation as the cornerstone of preparation philosophy. [확인 — narrative review level]
 
@@ -144,7 +144,7 @@ Ali (2023), SR of 4 comparative studies, compared conventional veneers (CV; 0.3�
 
 | Outcome | Conventional Veneer | Minimal/No-Prep Veneer |
 |---|---|---|
-| Survival rate | Baseline reference | Equal or superior (MPV advantage) |
+| Survival rate | Baseline reference | Higher in the one clinical study |
 | Mean success period | Baseline | Extended |
 | Microleakage | Technique-dependent | Favorable in some MPV studies |
 | Marginal fit | Standard | Acceptable for ultrathin types |
@@ -242,7 +242,7 @@ Rojas-Rueda et al. (2025), a narrative review of 8 case reports (1980–2024, si
 If a patient presents with healthy enamel and adequate tooth structure for conservative preparation, LDS is the preferred ceramic material based on Klein et al. (2025). Not because it survives meaningfully better than feldspathic or LRGC (survival differences are non-significant), but because its 10-year technical complication rate (6.1%) is approximately 7-fold lower than feldspathic (41.48%). Over a decade, this translates to substantially fewer unplanned appointments, repairs, and re-cementations. When esthetics demand the superior translucency of feldspathic (e.g., very thin preparations on already-transparent anterior teeth), patients should be counseled explicitly on the higher complication burden.
 
 **Thread 2 — Preparation invasiveness vs enamel confinement trade-off:**
-The evidence from Ali (2023) argues against reflexive conventional preparation — MPVs (0.2–0.5 mm) perform equal to or better than CVs. The non-negotiable constraint, however, is enamel confinement: El-Mowafy (2018), citing Gurel et al.'s 580-veneer 12-year dataset, identifies a 10× failure rate penalty for dentin-margin exposure. The clinical implication is that preparation depth should be conservative but depth is secondary to margin location: a 0.3 mm preparation that accidentally breaks into dentin at the cervical is worse than a 0.5 mm preparation that remains entirely in enamel. Case selection (sufficient enamel available) is the upstream gating decision for minimally invasive veneer therapy.
+Ali (2023) gives a limited signal against reflexive conventional preparation — in the one clinical study it includes, MPVs (0.2–0.5 mm) outlived CVs. The non-negotiable constraint, however, is enamel confinement: El-Mowafy (2018), citing Gurel et al.'s 580-veneer 12-year dataset, identifies a 10× failure rate penalty for dentin-margin exposure. The clinical implication is that preparation depth should be conservative but depth is secondary to margin location: a 0.3 mm preparation that accidentally breaks into dentin at the cervical is worse than a 0.5 mm preparation that remains entirely in enamel. Case selection (sufficient enamel available) is the upstream gating decision for minimally invasive veneer therapy.
 
 **Thread 3 — Fabrication prescription and HF etching coordination:**
 Gonzalez-Martin et al. (2024) established that platinum foil and refractory die surfaces are not interchangeable at the same etching time. When prescribing to a dental laboratory, the technique used must be communicated back to the clinician so the correct etching protocol is applied at cementation (120 s platinum foil, 90 s refractory die, with 9.6% HF; 150 s adds no benefit). Sorensen (1992) and Sim (1993) confirm that platinum foil remains the gold standard for marginal fit despite its overcontouring trade-off — a relevant consideration when marginal integrity is the priority over pure contour accuracy.
@@ -270,7 +270,7 @@ Papers that cite this overview but were not yet covered above.
 - [[veneers/maroiu-2026-zirconia-vs-lds-veneers-partial-coverage-3year-retrospective]] — 3-year retrospective, 50 zirconia (lithium-silicate-modified) vs 50 LDS veneers/partial-coverage restorations; survival 100% both, debonding 12% vs 0%; clinical counterpart to Hajeer's bond-strength gap
 - [[veneers/hajeer-2026-lithium-disilicate-zirconia-veneer-retention-sr-ma]] — in-vitro SR+MA on LDS vs zirconia bond strength under light-cured cement; quantifies the adhesion advantage (25.4 vs 12.1 MPa) and substrate effect (enamel 21.1 vs composite 11.3 MPa)
 - [[veneers/rojas-rueda-2025-bonding-protocols-lithium-disilicate-veneers]] — narrative review of 8 case reports + 1 two-year case; procedural HF/silane/adhesive/rubber-dam bonding sequence for LDS veneers (HF 20 s for LDS); qualitative only, complements Hajeer's in-vitro bond strengths with the clinical step-by-step
-- [[veneers/ali-2023-conventional-minimally-invasive-veneers-sr]] — SR comparing conventional vs minimally invasive preparation; MPV equal or superior by survival; defines the ultra-thin (0.2–0.3 mm) category
+- [[veneers/ali-2023-conventional-minimally-invasive-veneers-sr]] — SR comparing conventional vs minimally invasive preparation; MPV survival advantage from one clinical study; defines the ultra-thin (0.2–0.3 mm) category
 - [[veneers/sorensen-1992-porcelain-veneer-marginal-fidelity-techniques]] — foundational in-vitro study establishing platinum foil's marginal fidelity advantage and demonstrating tooth–cement interface as the microleakage locus
 - [[veneers/sim-1993-porcelain-veneer-fit-fabrication-techniques]] — four-way in-vitro fabrication hierarchy (platinum foil > refractory die > cast ceramic 0.5 mm > cast ceramic 1.0 mm; p < .001)
 - [[veneers/el-mowafy-2018-glass-ceramic-veneer-materials-narrative-review]] — narrative synthesis covering clinical workflow, the 10× dentin-margin failure penalty, and material evolution from feldspathic to CAD/CAM

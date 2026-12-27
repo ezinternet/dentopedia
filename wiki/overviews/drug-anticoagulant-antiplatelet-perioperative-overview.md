@@ -78,7 +78,7 @@ agenda: agenda/2026-05-27_drug-overview-split.md
 > - **VKA(와파린)**: 국제정상화비율(International Normalized Ratio, INR) ≤ 3.5면 중단 없이 처치 + 트라넥삼산(Tranexamic Acid, TXA) 양치액; 3.5–4.0은 선택적 연기·처방의 상담; > 4.0은 모든 선택적 처치 연기. 처치 24–72시간 전 INR 확인.
 > - **DOAC(직접경구항응고제, 리바록사반·아픽사반·에독사반·다비가트란)**: 단순 발치(1–3치)는 변경 없이 지속, 임플란트·다수 발치·골수술만 당일 아침 용량 생략 후 지혈 확인 시 재복용 — 이 침습 시술군에서는 처방의와 합의해 **전날 아침 마지막 복용(약 1–2일 중단)**도 근거 있는 대안(Mahé 2025, 2026-12 추가). 다비가트란은 신부전(CrCl < 50) 주의.
 > - **항혈소판제**: 아스피린·클로피도그렐 단독은 **절대 중단 금지**, 이중 항혈소판요법(Dual Antiplatelet Therapy, DAPT)은 반드시 심장내과 협진(스텐트 혈전증 위험).
-> - **1차 국소 지혈제는 TXA 4.8% 양치액** (출혈 50–60% 감소, 10 mL × 2분 양치 1일 4회 7일, 삼키지 않도록 지도; 단 DOAC 환자 조기 출혈에는 위약과 차이 없음 — Ockerman 2021). 산화셀룰로오스·젤라틴 스폰지·피브린 실란트·봉합+압박이 보조.
+> - **1차 국소 지혈제는 TXA 4.8% 양치액** (출혈 50–60% 감소, 10 mL × 2분 양치 1일 4회 7일은 위키 운영 용법 — 4.8% 농도의 근거는 WWOM 2007의 술후 2일 요법, 1일 4회 7일은 Inchingolo 2024 인용 연구(농도 미기재); 삼키지 않도록 지도; 단 DOAC 환자 조기 출혈에는 위약과 차이 없음 — Ockerman 2021). 산화셀룰로오스·젤라틴 스폰지·피브린 실란트·봉합+압박이 보조.
 > - **NSAID ↔ 아스피린 상호작용**(치과의가 잘 놓치는 지점): 이부프로펜은 아스피린의 항혈소판 효과를 무력화 → 술후 진통은 **아세트아미노펜 우선**. 셀레콕시브(COX-2)와 아세트아미노펜은 아스피린에 영향 없음.
 > - **특수 상황**: JAK2 변이 만성골수증식질환은 혈액내과 협진 + 양방향 모니터링; 허혈성 뇌졸중 이차예방 환자는 한국 가이드라인상 항혈전제 지속(단순 발치 = low-risk procedure).
 > - 아스피린 1차 예방 환자도 이미 복용 중이면 중단 금지 원칙 동일 적용 (USPSTF 2022).
@@ -181,7 +181,7 @@ Beyond the interrupt-or-not question, three axes now carry practical weight: app
 - 브리징(헤파린 교체): 단순 발치에서는 **시행하지 않음**
   - **[2026-12] 약한 관찰 신호**: [[drug/anticoagulants/kim-2026-dental-complications-antithrombotic-korean-cohort]] (한국 후향, 연세대 치과병원 2015–2019 심혈관질환자 n=1,878) — 와파린 + 헤파린 브리징(노출 40명) 술후 출혈 보정 OR 9.837 (95% CI 1.276–15.062; *점추정이 CI 로그 중점 약 4.4에서 크게 벗어나 표준 로지스틱 구간과 맞지 않음*). 같은 논문의 건강보험 표본코호트(National Health Insurance Service–National Sample Cohort, NHIS-NSC)에서도 브리징 OR 7.734(3.795–15.762)이나 *결과 변수가 전신 출혈인지 혈전인지 본문에 명시되지 않음*. 주의: 술후 출혈 **41건에 모수 약 20개**(모수당 약 2건), INR·브리징 프로토콜 미보고, 브리징을 받는 환자가 애초 고위험군(적응증 교란). → 브리징 회피 원칙과 같은 방향이지만, 브리징을 *피하면* 출혈이 준다는 검정은 아니다. 권고 변경 없음.
 - 원 출처: [[drug/anticoagulants/aframian-2007-management-dental-patients-taking-common]] (WWOM IV 2007 consensus, 초록 전용) — INR ≤3.5 단순 발치 무중단·INR >3.5 처방의 의뢰·저용량 아스피린(≤100 mg/일) 무중단 권고의 기준점. 단 TXA 4.8% 양치액은 **술후 2일 요법**으로 권고해 이 overview의 7일 프로토콜(1일 4회×7일)과 기간이 다르고, DOAC 이전 시대라 DOAC에는 적용 범위 밖.
-- **[2026-12] 더 보수적인 최신 지침**: [[drug/anticoagulants/valenzuela-mencia-2024-clinical-practice-guideline-coagulation-disorders]] (스페인 구강외과학회 SECIB CPG 2024, 15 PICO) — 쿠마린 환자의 발치 후 출혈은 **INR ≤2.2에서 건강인과 유사**, **INR >3 또는 다수 발치는 근거가 없으므로 처방의에게 연락**(Grade C; 나머지 권고는 거의 Grade D). 위 표의 3.5 컷오프는 WWOM 2007 합의(Aframian)와 Inchingolo 2024에 기대고 있어 두 기준이 공존한다. **실무 절충: INR 3.0–3.5이면서 다수 발치·골수술이면 처방의 연락을 기본으로**, 단일 단순 발치는 3.5까지 진행. (이 절충은 두 출처를 합친 판단이지 어느 한 논문의 권고가 아니다.)
+- **[2026-12] 더 보수적인 최신 지침**: [[drug/anticoagulants/valenzuela-mencia-2024-clinical-practice-guideline-coagulation-disorders]] (스페인 구강외과학회 SECIB CPG 2024, 15 PICO) — 쿠마린 환자의 발치 후 출혈은 **INR ≤2.2에서 건강인과 유사**, **INR >3 또는 다수 발치는 근거가 없으므로 처방의에게 연락**(Grade C; 나머지 권고는 거의 Grade D). 위 표의 3.5 컷오프는 WWOM 2007 합의(Aframian)에 기대고 있어 두 기준이 공존한다(Inchingolo 2024에는 3.5 기준이 없다 — 2026-12-27 정정. 3.5–4.0과 >4.0을 나눈 단계는 이 위키의 운영 기준이다). **실무 절충: INR 3.0–3.5이면서 다수 발치·골수술이면 처방의 연락을 기본으로**, 단일 단순 발치는 3.5까지 진행. (이 절충은 두 출처를 합친 판단이지 어느 한 논문의 권고가 아니다.)
 - **2일 중단 신호**: VKA RCT NMA에서 2일 중단이 지속보다 출혈이 적었으나(OR 0.30, Boccatonda 2023) 혈전 위험 미측정·비뚤림 불명확 — §1 표 참조. 결정은 처방의 몫이고 브리징은 여전히 하지 않는다.
 - Warfarin 환자 발치와에 **TXA 적신 젤라틴 스폰지**: 3중맹검 분악 RCT([[drug/anticoagulants/kaddah-2024-tranexamic-acid-gelfoam-warfarin]], n=30, INR 2.0–3.5) — 3–7일 **통증**이 식염수 스폰지보다 낮았다. 지혈 시간·치유는 평가·보고되지 않았으므로 이 시험을 지혈 근거로 쓰지 말 것(2026-12-09 정정).
 
@@ -368,7 +368,7 @@ trough 예약은 DOAC 전용 SR([[drug/anticoagulants/yefet-2025-direct-oral-ant
 
 | 지혈제 | 근거 | 효과 | 적응 |
 |---|---|---|---|
-| **TXA 4.8% 양치액** | [확인] (1993–2024) | 출혈 50–60% 감소; 항혈전제 환자 NMA에서 출혈 사건을 유의하게 줄인 유일한 제제(OR 0.27, 0.10–0.69, GRADE 중등도) | 모든 항응고·항혈소판 환자 — 단 DOAC 조기 출혈엔 위약과 동등(아래) |
+| **TXA 4.8% 양치액** | 서술적 고찰 (Dinkova 2025) + NMA | 출혈 50–60% 감소(Dinkova 2025); 항혈전제 환자 NMA에서 출혈 사건을 유의하게 줄인 유일한 제제(OR 0.27, 0.10–0.69, GRADE 중등도) | 모든 항응고·항혈소판 환자 — 단 DOAC 조기 출혈엔 위약과 동등(아래) |
 | **산화셀룰로오스 (Oxidized Cellulose, Surgicel)** | [확인] | 표준 85% 이상 지혈 | 루틴 발치 |
 | **젤라틴 스폰지 (Gelatin Sponge, Gelaspon)** | [확인] | 표준 지혈 | 루틴 발치 |
 | **피브린 실란트 (Fibrin Sealant)** | [확인] 고위험 환자 | 70–90% 감소 | 항응고 고위험·다수 발치 |
@@ -484,7 +484,7 @@ TXA 제형(양치액·분말·병용·거즈), 제제 간 head-to-head 비교, �
 |---|---|---|
 | VKA 중단 vs 지속: 출혈 차이 없음 | 낮음 (SR 7편, 이질성 높음) | Moldovan 2023 |
 | 브리징 요법 불필요 | 낮음 (SR 2편) | Moldovan 2023 |
-| DOAC 단순 발치 지속 | 중간 (SR 25편 + 코호트) | Inchingolo 2024, Kim 2024, Izzetti 2024 |
+| DOAC 단순 발치 지속 | 중간 (SR 25편 + 코호트) | Inchingolo 2024(저위험 처치에 한함; 임플란트·큰 골이식은 "일시 중단이 필요한 경우가 많다"고 기술), Kim 2024, Izzetti 2024 |
 | DOAC 중단해도 출혈 안 줄어듦 | 낮음~중간 (코호트 2편; Mahé 2025 전향 n=523은 반대 신호 — §1·§2-2-2) | Kim 2024, Izzetti 2024 |
 | Continue vs interrupt DOAC 둘 다 허용 (minimal-risk) | 매우 낮음~낮음 (SR+MA, RCT만 보면 NS) | Xiang 2026 |
 | DOAC vs VKA 출혈 21% 낮음, dabigatran 특이적 | 매우 낮음 (SR+MA 29편, 관찰연구만; Mahé 2025는 반대 방향) | Dou 2025 |
@@ -517,7 +517,7 @@ TXA 제형(양치액·분말·병용·거즈), 제제 간 head-to-head 비교, �
 | [2026-12] 헤파린 브리징 와파린(OR 9.837)·골이식 동반 임플란트(OR 10.521)에서 술후 출혈↑ — 기존 권고와 방향만 일치, 권고 변경 없음 | 매우 낮음 (후향, 출혈 41건·임플란트 4건, 초록-본문 모순·표 오류, Lee 2024와 환자 중복 가능) | Kim 2026 |
 | [2026-12] 혈우병: 인자 30–50% 교정, IANB는 교정 필수, TXA가 인자 절약 | 낮음 (SR 23편, RCT 3) | Kumar 2026 |
 | [2026-12] 신기능 저하 시 에녹사파린 항-Xa가 21.5시간 후에도 치료 범위 | 매우 낮음 (증례 1, 초록) | Lauer 2019 |
-| TXA 양치액 효과 50–60% | 중간 (SR) | Inchingolo 2024 |
+| TXA 양치액 효과 50–60% | 낮음 (서술적 고찰) | [[oral-surgery/dinkova-2025-local-hemostasis-oral-surgery-review]] (2026-12-27 정정: Inchingolo 2024에는 이 수치가 없음) |
 | Ibuprofen이 Aspirin 항혈소판 효과 차단 | 강함 (RCT + 약역학) | Catella-Lawson 2001, Renda 2006, Yokoyama 2013 |
 | Acetaminophen은 Aspirin 효과 무영향 | 강함 | Hohlfeld 2008 |
 
@@ -639,7 +639,7 @@ Papers that cite this overview but were not yet covered above.
 - [[drug/anticoagulants/lee-2024-postop-bleeding-anticoagulants-dentoalveolar-cohort]] — 후향 코호트(n=537, 연세대): 전체 출혈 6.5% 전원 국소 조절; AF OR=6.051·VKA OR=3.679 최대 위험; 발치+골이식·다수 임플란트·상악이 시술 위험인자; DOAC≈항혈소판<VKA. (retrospective, 2024)
 
 ### SR·가이드라인 (1차 근거)
-- [[drug/anticoagulants/inchingolo-2024-anticoagulation-therapy-dental-practice-sr]] — SR 25편: VKA·DOAC·항혈소판 중단 불필요; TXA 1차 지혈
+- [[drug/anticoagulants/inchingolo-2024-anticoagulation-therapy-dental-practice-sr]] — SR 25편(통합분석 없음): 저위험 처치는 유지 + 국소 지혈; 임플란트·큰 골이식·광범위 수술은 일시 중단이 필요한 경우가 많다고 기술. INR 3.5·TXA 4.8%·DOAC 아침 생략은 이 논문에 없음
 - [[drug/anticoagulants/moldovan-2023-anticoagulant-oral-surgery-bleeding-sr]] — SR 7편: 지속 vs 중단 vs 브리징 출혈 차이 없음
 - [[drug/anticoagulants/shah-2022-perioperative-antiplatelet-therapy-sr-ma]] — SR-MA: 항혈소판 perioperative 중단 vs 지속 비교
 - [[drug/anticoagulants/lu-2018-warfarin-antiplatelet-dental-extraction-management]] — Warfarin + 항혈소판 동시 복용 환자 발치 관리

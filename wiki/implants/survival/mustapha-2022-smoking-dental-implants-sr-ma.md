@@ -50,7 +50,7 @@ PRISMA SR+MA; pooled effect sizes for smoker vs non-smoker.
 ## Related Papers
 - [[implants/survival/fan-2024-smoking-early-implant-failure-sr-ma]] — early failure OR 2.59.
 - [[implants/survival/naseri-2020-smoking-levels-implant-failure-sr-ma]] — dose-response.
-- [[implants/survival/caggiano-2022-smoking-cessation-periodontal-peri-implant-sr]] — cessation effect.
+- [[implants/survival/caggiano-2022-smoking-cessation-periodontal-peri-implant-sr]] — cessation SR (natural teeth only; no implant data).
 - [[periodontics/apatzidou-2022-cigarette-smoking-periodontal-implant-review]] — mechanism.
 - [[implants/survival/moy-2005-dental-implant-failure-rates-risk]] — classic Moy cohort.
 - [[overviews/smoking-tobacco-periodontal-implant-overview]] — synthesis of the full smoking/tobacco-periodontal-implant evidence cluster.

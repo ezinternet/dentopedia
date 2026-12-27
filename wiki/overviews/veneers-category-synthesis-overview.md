@@ -262,7 +262,7 @@ When in doubt: Beuer 2025 consensus (SSRD/SEPES/PROSEC) recommends a "minimality
 |---|---|---|
 | Ceramic veneer survival (long-term) | SR+MA, 29 studies (Klein 2025, max 20.7 yr) | Device/protocol heterogeneity |
 | LDS vs feldspathic complications | SR+MA (Klein 2025) | Observational; no RCT comparing materials directly |
-| Minimal prep vs conventional survival | SR (Ali 2023, 4 studies) | No RCT; short follow-up |
+| Minimal prep vs conventional survival | SR (Ali 2023, 4 studies) | No RCT; clinical survival data from one study only |
 | No-prep vs conventional | Clinical review (Chandode 2026) | Observational |
 | LDS vs zirconia bond strength | SR+MA (Hajeer 2026, 6 in-vitro studies) | 100% in vitro, I²=98.2% |
 | Occlusal veneer — material comparison | RCT (Schlichting 2022, n=11) + retrospective | Very small samples |

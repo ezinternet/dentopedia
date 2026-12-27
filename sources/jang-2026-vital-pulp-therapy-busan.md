@@ -79,7 +79,7 @@ This is a clinical expert lecture, not a primary research study.
 - Single presenter's technique — may not represent consensus protocol
 
 ## 6. Related Work
-- [[endodontics/vpt/fasoulas-2023-pulpotomy-direct-pulp-capping-sr-ma]] — SR+MA on pulpotomy vs direct pulp capping outcomes
+- [[endodontics/vpt/fasoulas-2023-pulpotomy-direct-pulp-capping-sr-ma]] — SR+MA on capping materials in pulpotomy or direct pulp capping (MTA > calcium hydroxide)
 - [[endodontics/vpt/taha-2017-mta-pulpotomy-mature-permanent-carious]] — MTA pulpotomy RCT in mature permanent teeth
 - [[endodontics/vpt/duncan-2019-ese-deep-caries-exposed-pulp-position]] — ESE position statement on deep caries and pulp exposure
 - [[endodontics/vpt/aapd-2025-vital-pulp-therapy-permanent-teeth-guideline]] — AAPD guideline for VPT in permanent teeth

@@ -20,7 +20,7 @@ Key gap: insufficient knowledge of appropriate indications drives overuse; early
 
 ## 세줄요약
 소아 치의학 항생제 처방 관행·적응증·용량·지침 준수 현황을 2000–2019년 문헌으로 종합한 내러티브 리뷰 (Narrative Review).
-전 지구적 항생제 소비량 (Antibiotic Consumption)은 2000–2015년 65% 증가(21.1→34.8억 규정 1일 용량 (Defined Daily Dose, DDD)); 치과의사는 전체 처방의 7–11% 담당; 외래 처방 약 1/3이 불필요.
+전 지구적 항생제 소비량 (Antibiotic Consumption)은 2000–2015년 65% 증가(21.1→34.8 십억(billion) 규정 1일 용량 (Defined Daily Dose, DDD)); 치과의사는 전체 처방의 7–11% 담당; 외래 처방 약 1/3이 불필요.
 핵심 간극: 적절한 적응증 인식 부족이 과다 사용을 유발하며, 소아 조기 노출은 장내 미생물 불균형 (Dysbiosis)·비만·칸디다 중복감염·법랑질 결손·위장 장애로 이어짐.
 
 ## Summary

@@ -1,6 +1,6 @@
 ---
-title: "Influence of the Applied Torque on Resonance Frequency Analysis (RFA)-based Implant Stability Measurements"
-authors: Kästel I, Neugebauer J, Linke H, Kroll M, Zöller JE
+title: "Does the manual insertion torque of smartpegs affect the outcome of implant stability quotients (ISQ) during resonance frequency analysis (RFA)?"
+authors: Kästel I, de Quincey G, Neugebauer J, Sader R, Gehrke P
 year: 2019
 doi: 10.1186/s40729-019-0195-1
 journal: International Journal of Implant Dentistry 5:42

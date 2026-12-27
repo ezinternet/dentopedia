@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Narrative review (Exp Ther Med 2022) cataloging HbA1c interference across methodological, biochemical, and hematological axes — Hb variants (S, C, D, E, HbF), RBC-lifespan alterations, and drugs (aspirin, dapsone, vitamins C/E) assessed against five detection methods (IEC, BAC, CE, IA, enzymatic).
+Narrative review (Exp Ther Med 2022) that classifies interference with glycated hemoglobin (HbA1c) into method-specific effects, altered glycation rate, and altered red blood cell (RBC) lifespan.
 
-Conditions falsely lowering HbA1c include hemolytic anemia, recent transfusion, and erythropoietin therapy; conditions falsely elevating it include iron deficiency, B12/folate deficiency, uremia (HbCarb), and high-dose aspirin; diagnostic cutoff remains ≥6.5% (≥48 mmol/mol).
+HbA1c reads low in stage 4–5 chronic kidney disease (CKD) (about 1.5% below glycated albumin), on dialysis, after erythropoietin (about 0.7% lower), with dapsone and in hemolysis; it can read high in iron or vitamin B12 deficiency and after splenectomy, although a meta-analysis found no effect of iron deficiency.
 
-Clinicians should always reconcile a discordant HbA1c with fructosamine or time-in-range; NGSP-IFCC conversion is NGSP (%) = 0.09148 × IFCC (mmol/mol) + 2.152.
+The authors advise against using HbA1c in stage 4–5 CKD and name glycated albumin and fructosamine as the alternatives when RBC lifespan is abnormal, noting that both reflect only the previous 2 weeks.
 
 ## 세줄요약
 
-서사적 고찰(Exp Ther Med 2022): HbA1c 간섭을 방법론적(Hb 변이체, HbF, 분석법별 특이성), 생화학적(당화율 변이), 혈액학적(적혈구 수명 변화 — 용혈빈혈·수혈·에리스로포에틴·CKD) 세 축으로 분류하고, 5가지 검출법(IEC·BAC·CE·IA·효소법)별 간섭 패턴을 정리.
+당화혈색소 (Glycated Hemoglobin, HbA1c)에 대한 간섭을 측정법 특이 간섭, 당화 속도 변화, 적혈구 수명 변화로 나눈 서술적 고찰 (Exp Ther Med 2022).
 
-HbA1c를 위음성으로 낮추는 상태: 용혈빈혈·수혈(<3개월)·임신 후기·에리스로포에틴; 위양성으로 높이는 상태: 철결핍빈혈·B12/엽산결핍·요독증(HbCarb)·고용량 아스피린; 당뇨 진단 기준은 ≥6.5%(≥48 mmol/mol).
+만성콩팥병 (Chronic Kidney Disease, CKD) 4–5기(당화알부민 대비 약 1.5% 낮음)·투석·에리스로포에틴 치료(약 0.7% 감소)·dapsone·용혈에서는 실제보다 낮게 나오고, 철·비타민 B12 결핍과 비장절제 후에는 높게 나올 수 있으나 철결핍은 영향이 없다는 메타분석도 있다.
 
-임상에서 HbA1c가 임상상과 불일치하면 과당아민(fructosamine, 2–3주 평균) 또는 CGM-유도 time-in-range로 교차 확인해야 하며, NGSP–IFCC 환산식은 NGSP = 0.09148 × IFCC + 2.152.
+CKD 4–5기에는 HbA1c를 쓰지 말고, 적혈구 수명이 비정상이면 당화알부민 (Glycated Albumin, GA)이나 fructosamine을 쓰라고 권하며 둘 다 최근 2주만 반영한다고 밝혔다.
 
 ## 1. Document Information
 - **Title**: Interpretation of HbA1c lies at the intersection of analytical methodology, clinical biochemistry and hematology (Review)
@@ -38,9 +38,9 @@ HbA1c를 위음성으로 낮추는 상태: 용혈빈혈·수혈(<3개월)·임�
 ## 2. Key Contributions
 - Establishes the **three-axis interference framework** (methodological × biochemical × hematological) as the conceptual structure for HbA1c interpretation in clinical practice.
 - Provides systematic catalog of **method-specific vs variant-specific interference**: each Hb variant (S, C, D, E, HbF, HbA2 elevation) cross-tabulated against detection method (IEC, CE, AC, IA, enzymatic).
-- Reviews **non-variant interference**: carbamylated Hb (CKD/uremia), acetylated Hb (high-dose aspirin), glycated lysines, posttranslational modifications.
-- Catalogs **drug interferences**: aspirin, vitamins C and E, dapsone, sulfasalazine, HIV antiretrovirals, iron supplementation.
-- Quantifies **RBC lifespan effect**: shortened lifespan (hemolytic anemia, recent transfusion, post-pregnancy, splenomegaly, erythropoietin therapy) → falsely low HbA1c; prolonged lifespan (iron deficiency anemia, B12/folate deficiency, splenectomy) → falsely high HbA1c.
+- Reviews **Hb derivatives**: carbamylated Hb (uremia) and acetylated Hb (high-dose aspirin).
+- Catalogs **drug effects**: aspirin, vitamins C and E, dapsone, sulfasalazine, antiretrovirals, ribavirin.
+- Describes the **RBC lifespan effect**: shortened lifespan (hemolysis, dialysis, erythropoietin) lowers HbA1c; prolonged lifespan (iron or B12 deficiency, splenectomy) raises it.
 
 ## 3. Methodology and Architecture
 - **Search terms**: HbA1c methods, HbA1c interferences, HbA1c interpretation, hemoglobin A glycosylated, glycated hemoglobin, hemoglobin variant, fetal hemoglobin, Hb derivatives, carbamylated hemoglobin, acetylated hemoglobin, aspirin, vitamins C and E, dapsone, sulfasalazine, HIV, iron deficiency anemia.
@@ -54,25 +54,24 @@ HbA1c를 위음성으로 낮추는 상태: 용혈빈혈·수혈(<3개월)·임�
 - **Diagnostic cutoff (since 2010)**: ≥6.5% (≥48 mmol/mol) diabetes; 5.7–6.4% (39–46 mmol/mol) high-risk/prediabetes.
 - **NGSP-IFCC conversion**: NGSP (%) = 0.09148 × IFCC (mmol/mol) + 2.152.
 - **Hb composition in adults**: HbA (α2β2) 95–98%, HbA2 (α2δ2) ~2%, HbF (α2γ2) trace.
-- **Conditions falsely lowering HbA1c**: hemolytic anemia, hereditary spherocytosis, G6PD deficiency, recent blood loss, transfusion (<3 months), pregnancy (last trimester), post-erythropoietin therapy, chronic liver disease, certain Hb variants on specific methods.
-- **Conditions falsely elevating HbA1c**: iron deficiency anemia, vitamin B12/folate deficiency, splenectomy, uremia (HbCarb), high-dose aspirin (acetylated Hb), hyperbilirubinemia, hypertriglyceridemia.
+- **Conditions lowering HbA1c**: CKD stage 4–5 (0.7–1.5%; about 1.5% below glycated albumin), dialysis, erythropoietin (about 0.7%), sickle cell disease, HbF 15–30% on immunoassay/BAC (1–2%), dapsone and other hemolytic drugs, chronic liver disease, splenomegaly, rheumatoid arthritis.
+- **Conditions raising HbA1c**: iron deficiency (not clinically significant; one meta-analysis found no effect), vitamin B12 deficiency, splenectomy, long-term high-dose aspirin on charge-based assays, high HbF on IEC. Carbamylated Hb biases IEC in either direction and was not clinically significant.
 - **Method-specific sensitivities**:
   - IEC: variants visible (interference), HbF interferes.
   - BAC: variant-blind (insensitive but also less specific).
   - IA: HbF reduces HbA1c by ~1%; variants affect epitope recognition.
   - Enzymatic: largely variant-independent.
 - **Drug interferences quantified**:
-  - Aspirin >100 mg/day chronic — possible HbCarb-like elevation on some methods.
-  - Vitamin C >1 g/day — variable effect by method.
-  - Dapsone, ribavirin — hemolysis → falsely low.
-  - Iron therapy initiation — HbA1c paradoxical fall (RBC turnover normalization).
+  - Aspirin 200 mg/day for 4 months — no clinically relevant increase; acetylated Hb matters only with long-term high doses.
+  - Vitamins C and E, high dose — possible decrease (vitamin E >400 mg/day, about 0.35%), evidence conflicting.
+  - Dapsone, ribavirin, sulfasalazine, antiretrovirals — hemolysis, lower HbA1c.
 
 ## 5. Limitations and Future Work
 - Narrative review without systematic search reporting (no PRISMA flow, no risk-of-bias assessment).
 - Heterogeneity in primary studies (in vitro, case reports, observational) precludes quantitative pooling.
 - Several drug/disease interferences reported as "inconsistent and difficult to explain" — mechanisms unresolved.
-- Future direction: alternative biomarkers when HbA1c unreliable — fructosamine (2–3 week average), glycated albumin (2–4 weeks), 1,5-anhydroglucitol (1–2 weeks), CGM-derived time-in-range.
-- Authors emphasize that clinicians should **always reconcile HbA1c with concurrent fingerstick or fructosamine** when discordance with clinical picture occurs.
+- Alternatives named by the authors: glycated albumin and fructosamine, both limited to the previous 2 weeks.
+- For abnormal RBC lifespan the authors cite the American Diabetes Association advice to diagnose diabetes by glucose criteria.
 
 ## 6. Related Work
 - **Weykamp 2013** [[weykamp-2013-hba1c-review-analytical-clinical-aspects]] — earlier analytical-clinical review, foundational structure.
@@ -87,11 +86,10 @@ HbA1c를 위음성으로 낮추는 상태: 용혈빈혈·수혈(<3개월)·임�
 - **Amadori rearrangement**: irreversible isomerization of Schiff base to 1-amino-1-deoxyfructose (stable ketoamine).
 - **HbA0**: Non-glycated hemoglobin (or glycated at sites other than β-chain N-terminal valine).
 - **HbA1a/b**: Minor fast-eluting Hb fractions (fructose-1,6-bisphosphate, glucose-6-phosphate, pyruvate adducts).
-- **HbCarb**: Carbamylated Hb — formed from urea-derived cyanate; elevated in CKD/uremia.
+- **HbCarb**: Carbamylated Hb, formed from urea-derived isocyanic acid; more common in uremia.
 - **HbF**: Fetal hemoglobin (α2γ2) — γ-chain has terminal glycine (not valine), reducing glycation; elevated in β-thalassemia.
 - **BAC**: Boronate Affinity Chromatography.
 - **CE**: Capillary Electrophoresis.
 - **IEC**: Ion Exchange Chromatography (cation-exchange variant for HbA1c).
 - **NGSP / IFCC**: standardization programs (US-centric vs international); related by NGSP = 0.09148 × IFCC + 2.152.
 - **Fructosamine**: glycated serum proteins — alternative marker, 2–3 week average glycemia.
-- **CGM / TIR**: Continuous Glucose Monitoring / Time-in-Range — alternative when HbA1c unreliable.

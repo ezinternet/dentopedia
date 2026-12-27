@@ -73,7 +73,7 @@ The clinical decision framework centers on three validated cut-offs that determi
 
 ## Related Papers
 
-- [[drug/anticoagulants/inchingolo-2024-anticoagulation-therapy-dental-practice-sr]] — SR on anticoagulation in dental practice; INR guidance; this paper extends coverage to multi-comorbidity safety ladder
+- [[drug/anticoagulants/inchingolo-2024-anticoagulation-therapy-dental-practice-sr]] — SR on anticoagulation in dental practice; this paper extends coverage to multi-comorbidity safety ladder
 - [[drug/mronj/ufcd-2019-medically-complex-patients-management-guidelines]] — institutional protocol for medically complex dental patients; warfarin INR and DOAC thresholds
 - [[drug/anticoagulants/yong-2022-dapt-dental-extraction-umbrella-review]] — umbrella review of bleeding complications for DAPT patients undergoing dental extraction
 - [[drug/anticoagulants/gupta-2022-dental-management-cardiovascular-disease]] — CVD dental management; anticoagulants and vasoconstrictor protocols

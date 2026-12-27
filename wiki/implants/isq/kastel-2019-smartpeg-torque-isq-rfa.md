@@ -1,6 +1,6 @@
 ---
-title: "Influence of the Applied Torque on Resonance Frequency Analysis (RFA)-based Implant Stability Measurements"
-authors: Kästel I, Neugebauer J, Linke H, Kroll M, Zöller JE
+title: "Does the manual insertion torque of smartpegs affect the outcome of implant stability quotients (ISQ) during resonance frequency analysis (RFA)?"
+authors: Kästel I, de Quincey G, Neugebauer J, Sader R, Gehrke P
 year: 2019
 date: 2019-01-01
 doi: 10.1186/s40729-019-0195-1
@@ -20,19 +20,19 @@ relations:
 
 ## Three-line Summary
 
-In vitro PU-foam study (4 implant types, 3 SmartPeg types) comparing hand tightening (2–11 Ncm) vs machine tightening (2–6 Ncm) for RFA measurement reliability.
+In vitro study in three cow ribs (D1 bone, 30 XiVE S implants, SmartPeg type 45, 4 examiners) comparing hand tightening (2–11 Ncm) with a 5 Ncm mechanical device for RFA.
 
-SmartPeg tightening torque had no significant effect on ISQ readings (p=0.343 mesial, p=0.890 buccal), remaining consistent across all four implant types tested.
+ISQ did not differ between hand and machine tightening (mesial p = 0.343, buccal p = 0.890); one extra Ncm lowered ISQ by less than 0.1.
 
-Hand-tightening of SmartPegs is clinically reliable and interchangeable with machine tightening for RFA/ISQ measurement; no torque-control device is needed.
+Hand tightening gave reliable ISQ values in this setup; the study tested one implant system in dense bone and does not support any minimum torque such as 10 Ncm.
 
 ## 세줄요약
 
-체외 폴리우레탄 폼 연구(임플란트 4종, 스마트팩 3종): 수동 조임(2–11 Ncm)과 기계 조임(2–6 Ncm) 간 임플란트 안정성 지수 (Implant Stability Quotient, ISQ) 차이 없음(근심 p=0.343, 협측 p=0.890).
+소 늑골 3개(D1 골질)에 XiVE S 임플란트 30개를 심고 SmartPeg type 45를 술자 4명이 손으로 조인 경우(2–11 Ncm)와 5 Ncm 기계 조임을 비교한 체외 연구.
 
-4가지 임플란트 시스템 전 군에서 조임 방법에 따른 ISQ 차이 없이 일관된 결과 확인.
+임플란트 안정성 지수 (Implant Stability Quotient, ISQ)는 두 방법 간 차이가 없었고(근심 p = 0.343, 협측 p = 0.890), 1 Ncm 증가당 ISQ 감소는 0.1 미만이었다.
 
-임상에서 스마트팩 수동 조임은 공명주파수분석 (Resonance Frequency Analysis, RFA) 측정의 신뢰성을 충족하며, 별도의 토크 조절 장치 없이도 재현성 있는 측정이 가능하다.
+이 조건에서 손조임은 신뢰할 만했다. 한 가지 임플란트와 치밀골만 시험했으며, 10 Ncm 같은 최소 토크를 요구하는 근거는 아니다.
 
 ## Summary
 In vitro bovine rib study (30 XiVE S implants, D1 bone, 4 examiners) evaluating whether SmartPeg tightening torque affects ISQ readings. Hand tightening ranged 2–11 Ncm (mean 5.3), machine tightening fixed at 5 Ncm. **No significant effect of tightening torque on ISQ** (mesial p=0.343, buccal p=0.890). Per-Ncm increase in torque: ISQ decreased only 0.09 (mesial) and 0.02 (buccal) — clinically negligible. Null hypothesis rejected.

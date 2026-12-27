@@ -14,36 +14,42 @@ tags: [pulpotomy, DPC, Biodentine, MTA, calcium-hydroxide, RCT, meta-analysis]
 ---
 
 ## Three-line Summary
-Bayesian NMA of RCTs (Ghent University, Clin Exp Dent Res 2023) comparing materials for direct pulp capping (DPC) and pulpotomy in carious pulp exposures of permanent teeth, with 4-database search including clinical trial registries.
+Systematic review and meta-analysis of 21 randomized controlled trials (RCTs) comparing capping materials for direct pulp capping (DPC) or pulpotomy in carious permanent teeth (Ghent University, Clin Exp Dent Res 2023).
 
-Biodentine and MTA were significantly superior to calcium hydroxide (Ca(OH)₂) for DPC/pulpotomy success; pulpotomy trended toward higher overall success than DPC.
+Network meta-analysis was planned but not possible because of clinical and statistical heterogeneity; in pairwise analysis mineral trioxide aggregate (MTA) outperformed calcium hydroxide (CH) overall (OR 2.94, 95% CI 1.93–4.49), with strong evidence for DPC (OR 3.10, 1.66–5.79) and mature teeth (OR 3.34, 1.81–6.17).
 
-Calcium hydroxide should no longer be the default capping agent — bioceramic materials (Biodentine, MTA) are the evidence-based first choice for VPT in carious exposures.
+The result for immature teeth was inconclusive (OR 2.22, 0.13–36.67); GRADE certainty was moderate for DPC and mature teeth and low to very low elsewhere, and no material ranking or pulpotomy-versus-DPC comparison was produced.
 
 ## 세줄요약
-Bayesian NMA(겐트 대학, Clin Exp Dent Res 2023): 우식 치수 노출 영구치의 DPC·치수절단술 재료를 4개 DB + 임상시험 레지스트리 검색 RCT만으로 비교.
+우식 영구치의 직접치수복조 (Direct Pulp Capping, DPC)와 치수절단술 재료를 비교한 무작위대조시험 (Randomized Controlled Trial, RCT) 21편의 체계적 고찰·메타분석 (겐트 대학, Clin Exp Dent Res 2023).
 
-Biodentine과 MTA가 수산화칼슘(Calcium Hydroxide, Ca(OH)₂) 대비 유의하게 우월한 성공률을 보였으며, 치수절단술이 DPC보다 전반적으로 높은 성공률 경향을 나타냄.
+네트워크 메타분석은 이질성 때문에 수행하지 못했고, 쌍별 분석에서 MTA가 수산화칼슘 (Calcium Hydroxide, CH)보다 우월했다(전체 OR 2.94, 1.93–4.49; DPC OR 3.10, 1.66–5.79; 성숙치 OR 3.34, 1.81–6.17).
 
-수산화칼슘은 더 이상 기본 첩약재로 권장되지 않으며, 생체활성 세라믹 재료(Biodentine, MTA)가 근거 기반 1차 선택이다.
+미성숙치는 결론을 내릴 수 없었고(OR 2.22, 0.13–36.67), GRADE는 DPC·성숙치에서 중등도, 나머지는 낮음~매우 낮음이며, 재료 순위나 치수절단술 대 DPC 비교는 제시하지 않았다.
 
 ## Summary
-Clin Exp Dent Res 2023. Ghent University 그룹. 4 DB + 임상시험 레지스트리 검색; RCT only; Bayesian NMA 포함; 우식 노출 영구치 DPC 및 pulpotomy 재료 비교.
+The review set out to rank capping materials by network meta-analysis and could not. The only comparison with usable pooled evidence is MTA against CH.
+
+> [!warning] 2026-12-27 correction
+> Earlier versions called this a Bayesian network meta-analysis in which Biodentine and MTA both beat CH and pulpotomy tended to beat DPC. The paper did not run the network analysis. For Biodentine the discussion only says it "seemed to perform better" than CH, and pulpotomy and DPC were not compared with each other. Cite Komora 2024, Hatipoglu 2025 or Elmsmari 2026 for material ranking.
 
 ## Key Contributions
-- Biodentine, MTA > Ca(OH)₂ 성공률 (유의)
-- Pulpotomy > DPC: 전반적 성공률 높은 경향
-- NMA 접근으로 간접 비교 포함
+- MTA > CH, with strong evidence only for DPC and for mature teeth.
+- Documents why trials of vital pulp therapy materials are hard to pool (pulpal diagnosis, tooth type, root maturation, outcome definition).
 
 ## Methodology
-4 DB + 2 clinical trial registries; RCT only; ≥2 capping agents compared; Bayesian NMA
+Four databases and two trial registries up to February 28, 2021; RCTs comparing two or more capping agents; primary outcome clinical and radiographic success; risk of bias moderate overall; GRADE.
 
 ## Results
-- Biodentine vs Ca(OH)₂: 유의 우위
-- MTA vs Ca(OH)₂: 유의 우위
-- Pulpotomy vs DPC: 성공률 경향적 우위 (일부 분석)
+| MTA vs CH | OR (95% CI) | GRADE |
+|---|---|---|
+| All treatments | 2.94 (1.93–4.49) | — |
+| DPC | 3.10 (1.66–5.79) | Moderate |
+| Mature teeth | 3.34 (1.81–6.17) | Moderate |
+| Immature teeth | 2.22 (0.13–36.67) | Low to very low |
+| Mixed maturation | 1.11 (0.17–7.11) | Low to very low |
 
 ## Related Papers
-- [[endodontics/vpt/hatipoglu-2025-direct-pulp-capping-nmr-rct]] — NMR 2025 (추적 기간 보정)
+- [[endodontics/vpt/hatipoglu-2025-direct-pulp-capping-nmr-rct]] — network meta-regression of DPC RCTs
 - [[endodontics/vpt/kundzina-2017-mta-vs-calcium-hydroxide-dpc-rct]] — MTA vs Ca(OH)₂ RCT
-- [[endodontics/vpt/duncan-2019-ese-deep-caries-exposed-pulp-position]] — ESE 권고
+- [[endodontics/vpt/duncan-2019-ese-deep-caries-exposed-pulp-position]] — ESE position statement

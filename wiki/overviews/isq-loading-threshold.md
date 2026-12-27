@@ -95,7 +95,7 @@ Oh & Chang (2008, in-vivo, 한국 임상 가이드) 는 부하 시기를 다음�
 | **sr+ma** | [[implants/isq/tisci-2026-isq-it-mbl-survival-sr-ma]] | 48 studies (20 quant) | ISQ는 1차 안정성 보조 지표; 단독으로 MBL·생존 예측 부족 | ISQ–IT r=0.44, I²>90% |
 | **sr+ma** | [[implants/rosa-2024-do-dental-implants-bone-types]] | 49 studies, 29,905 implants | 골질이 ISQ·생존 결정; type IV 실패 RR 1.92 | D1 72–80, D4 58–65 |
 | **sr** | [[implants/isq/di-stefano-2021-stability-dental-implants-cortical-bone]] | 13 studies | 피질골 두께 → ISQ 양의 상관 (r=0.84) | 양측피질고정 최고 |
-| **sr** | [[implants/isq/al-juboori-2024-cortical-thickness-implant-stability-sr]] | SR | 두꺼운 피질골 → **1차·2차 안정성 모두** 향상 (IT·ISQ↑); di-Stefano 2021·Nkenke 2003 재확인, 측정법 이질성이 한계 | 피질 두께가 핵심 결정인자 |
+| **sr** | [[implants/isq/al-juboori-2024-cortical-thickness-implant-stability-sr]] | SR | 6편·418개: 두꺼운 피질골 → **1차 안정성** 향상(주로 삽입 토크); ISQ 상관은 식립·추적 모두 비유의; 2차 안정성은 가능성만 제시 | 피질 두께로 ISQ를 예측하지 말 것 |
 | **prospective(n=19)** | [[implants/isq/chatvaratthana-2017-cortical-bone-crestal-buccolingual-isq]] | 19 implants (Conelog, posterior) | **치조정 피질골 두께 r=0.885**로 ISQ의 단일 최강 예측인자; 3mm 깊이만 유의, 6·9mm 무관; 해면골 무상관 | 3mm 이내 피질골 지배 |
 | **retrospective(n=557)** | [[implants/isq/huang-2017-multivariate-regression-isq-prediction]] | 557 implants (2 brands, 2 surgeons) | T1 일반 예측인자: 골이식 여부 (β=−4~−5); T2 일반 예측인자: 직경 (β=+3.4~+4.2); 길이·성별·연령·골질 T2에서 NS | 직경과 골이식이 시스템 독립적 ISQ 인자 |
 | **retrospective(n=745)** | [[implants/isq/andersson-2019-rfa-factors-5year-neoss-survival]] | 745 implants, 5yr | **ISQ < 70 at placement = 유의한 실패 예측 (p<0.05)** | **<70 위험, <75 주의, ≥75 저위험** |
@@ -277,9 +277,9 @@ T0(식립) 63.8 → T2(3mo) 73.5 → T3(6mo) 74.65 [BBM 이식]
 |---|---|---|
 | Osstell Mentor 신뢰성 | ICC=0.97 (탁월), 단회 측정 충분 | [[implants/isq/herrero-climent-2013-osstell-isq-reliability-icc]] (cross-sectional) |
 | Osstell vs Osseo 100 | r>0.95, 호환 가능 | [[implants/isq/bavetta-2024-isq-osstell-osseo-device-comparison]] (prospective) |
-| SmartPeg type I vs II | 동등 | Herrero-Climent 2013, Kastel 2019 in-vitro |
+| SmartPeg type I vs II | 동등 | Herrero-Climent 2013 |
 | 측정 방향 (협설 vs 근원심) | 임상적 유의차 없음 | Herrero-Climent 2013 |
-| 조임 토크 (수기 vs 기계) | ISQ에 영향 없음 | Kastel 2019 in-vitro |
+| 조임 토크 (수기 vs 기계) | 엇갈림: 차이 없음 / 손조임이 2.05점 낮음 | Kästel 2019 / Naughton 2023 (둘 다 in-vitro) |
 | **Osstell Beacon+(ISQ) vs Anycheck(IST)** | 동등한 경향 (골밀도·길이 반응); Anycheck가 측정자 독립적 (표준 토크 고정) | [[implants/isq/lee-2024-primary-implant-stability-isq-devices-invitro]] (in-vitro, n=60, polyurethane) |
 
 **실무**: SmartPeg 한 번 체결, 협설 측정 한 번이면 충분. 4방향 평균 의무 아님.
@@ -329,7 +329,7 @@ Papers that cite this overview but were not yet covered above.
 - [[implants/isq/charoenniwassakul-2025-implant-design-stability-early-healing-rct]] — refines: BLX(테이퍼) vs BL(원통) RCT (85임플란트, 6주 dense RFA). 테이퍼 IT 우세(42.4 vs 30.6 Ncm)지만 6주 ISQ는 원통형이 더 높음(75.2 vs 72.2, p=0.02) — IT≠ISQ 임상 재확인 (rct, 2025).
 - [[implants/isq/kwon-2026-thread-depth-guided-immediate-implant-isq-rct]] — refines: thread depth RCT(54개). 깊은 thread → IT↑이나 종단 ISQ·12개월 MBL 동등, 각도편차 오히려↑(p=0.029) — 거시디자인으로 IT만 올려도 ISQ·정확도 이득은 없음 (rct, 2026).
 - [[implants/isq/song-2026-tapered-straight-implants-immediate-loading-3year]] — extends: 테이퍼 vs 직선 즉시부하 3년 RCT(61임플란트). 테이퍼 복합 실패 현저히 적음(4 vs 13), MBL <1mm 동등 — 즉시부하 시나리오에서 테이퍼 매크로디자인 유리 (rct, 2026).
-- [[implants/isq/al-juboori-2024-cortical-thickness-implant-stability-sr]] — reinforces: 피질골 두께 SR — 두꺼운 피질골이 1차·2차 안정성 모두 향상(IT·ISQ↑); di-Stefano 2021·Nkenke 2003 재확인 (§2.1) (sr, 2024).
+- [[implants/isq/al-juboori-2024-cortical-thickness-implant-stability-sr]] — 피질골 두께 SR(6편) — 1차 안정성(삽입 토크)과 관련, ISQ 상관은 비유의, 2차 안정성은 미확정 (§2.1) (sr, 2024).
 - [[implants/surface/lang-2022-photofunctionalization-implant-stability-marginal-bone-loss-sr-ma]] — reinforces: UV-PF 임상 SR+MA — OSI MD=+2.13(p=0.007)으로 "표면처리는 임계값 도달 속도를 높인다" 명제를 정량 확증, 절대 ISQ·MBL pooled은 비유의 (§2.4) (sr+ma, 2022).
 
 **갱신 메모 (2026-06-26)**: 이번 갱신은 본 overview의 두 핵심 thesis를 **2025–2026 RCT/SR+MA로 직접 보강**한다 — (1) "ISQ≠IT, 둘 다 측정하라"(§2.2): 거시디자인 RCT 3편(Monje·Kwon·Song)이 테이퍼·깊은 thread가 IT는 올려도 ISQ는 보장 못 함을 임상에서 재확인. (2) "표면처리는 임계값이 아니라 도달 속도를 바꾼다"(§2.4): Lang 2022 SR+MA가 OSI로 속도 효과를 정량화하고, Vílchez 2025 RCT가 좋은 골에서 SLA≈SLActive ISQ 동등을 보임. 6대 원칙·임계값은 불변, 근거 등급만 상승.

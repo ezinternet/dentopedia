@@ -244,7 +244,7 @@ function calculate(e){
 
   // Drill 재질
   if (mat === 'steel') score += 5;
-  else if (mat === 'zirconia') { score -= 5; refs.push('Bento 2023 SR-MA: zirconia drill heat 유의 낮음'); }
+  else if (mat === 'zirconia') { score -= 5; refs.push('Bento 2023 SR-MA: zirconia drill 0.5°C 낮음(in vitro, 연구 간 엇갈림)'); }
   else if (mat === 'dlc') score -= 3;
 
   // Drill 누적 사용
@@ -289,7 +289,7 @@ function calculate(e){
     headline = `주의 — heat 위험 중간 (score ${score.toFixed(0)}/100)`;
     rationale = 'Thermal stress 누적 가능성. Protocol 강화 권고.';
     protocol = [];
-    if (mat === 'steel' && bt <= 2) protocol.push('Zirconia drill 고려 (Bento 2023 — heat 유의 낮음)');
+    if (mat === 'steel' && bt <= 2) protocol.push('Zirconia drill은 선택 사항 (Bento 2023 — 차이 0.5°C, in vitro)');
     if (useRatio >= 0.4) protocol.push(`Drill bit 교체 검토 — 현 ${use}/${max} 사용`);
     if (rpm === 'high') protocol.push('RPM 낮춤 — OD 시 1000 RPM이 최저 발열 (Soldatos 2024)');
     if (!intIrr) protocol.push('Internal + external 이중 irrigation 권고');

@@ -33,7 +33,7 @@ tags: [navigation, category-index, opmd]
 | Paper |
 |---|
 | [[aguirre-urizar-2021-leukoplakia-malignant-transformation-sr-ma|Malignant transformation of oral leukoplakia: Systematic review and meta-analysis of the last 5 years]] |
-| [[chiang-2021-lichen-planus-malignant-transformation-review|Malignant transformation of oral lichen planus]] |
+| [[chiang-2021-lichen-planus-malignant-transformation-review|Oral Lichen Planus: risk factors of malignant transformation and follow up. Ten years retrospective study]] |
 | [[gonzalez-moles-2021-lichen-planus-malignant-transformation-sr|An appraisal of highest quality studies reporting malignant transformation of oral lichen planus]] |
 | [[kaur-2022-oral-lichen-planus-malignant-disorder-appraisal|Is oral lichen planus a potential malignant disorder?: A critical appraisal]] |
 | [[kumari-2022-opmd-etiology-pathogenesis-transformation|Oral Potentially Malignant Disorders: Etiology, Pathogenesis, and Transformation Into Oral Cancer]] |
