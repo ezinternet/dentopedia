@@ -8,38 +8,48 @@ category: [implants]
 pdf_path: /Users/oracleneo/llm-wiki/papers/fan-2024-smoking-early-implant-failure-sr-ma.pdf
 pdf_filename: fan-2024-smoking-early-implant-failure-sr-ma.pdf
 source_collection: external
+full_text: false
 ---
+
+abstract-only — publisher landing/abstract page, full text not retrieved
 
 ## Three-line Summary
 
-SR+MA (J Dent 2024;151:105396, PubMed/Embase/Scopus/WoS/Cochrane through June 2024, 32 observational studies, n=59,246 implants / 14,115 patients, 1994–2024): 흡연과 조기 임플란트 실패 연관성 정량화.
+Systematic review and meta-analysis of 32 observational studies (1994–2024; search to June 2024; 59,246 implants, 14,115 patients) on smoking and early dental implant failure, defined as failure before abutment connection.
 
-Implant level: OR 2.59 (95% CI 2.08–3.23) — 흡연자의 조기 실패 위험 2.6배 증가; 환자 단위에서도 유의한 증가 패턴; 21개 cohort 메타분석 (implant level).
+Per implant, smoking raised the odds of early failure (OR 2.59, 95% CI 2.08–3.23, 21 cohort studies); per patient the odds ratio was lower (OR 2.00, 95% CI 1.43–2.80, cohort studies; 1.59, 95% CI 1.28–1.97, three case-control studies).
 
-Observational 근거; "early failure" 정의 이질성; 흡연량-반응 관계 부분적 분석 (별도 SR); 인과성 확인 불가.
+When counselling an individual smoker, the patient-level estimate (about 2-fold odds) is the applicable one, not the implant-level 2.59; the authors conclude that cessation is a crucial factor in reducing early failure risk.
 
 ## 세줄요약
 
-가장 큰 흡연-조기 실패 SR+MA: 59,246 임플란트, 14,115 환자 (1994-2024 observational).
+흡연과 조기 임플란트 실패(지대주 연결 전 실패)의 연관을 본 관찰연구 32편(1994–2024, 임플란트 59,246개, 환자 14,115명)의 체계적 문헌고찰·메타분석 (Systematic Review and Meta-Analysis, SR+MA).
 
-OR 2.59 (95% CI 2.08-3.23) — 흡연자 조기 실패 2.6배 증가 (implant level); 환자 단위도 유의.
+임플란트 단위 오즈비 (Odds Ratio, OR)는 2.59 (95% CI 2.08–3.23, 코호트 21편), 환자 단위는 이보다 낮은 2.00 (95% CI 1.43–2.80, 코호트)과 1.59 (95% CI 1.28–1.97, 환자-대조군 3편)이다.
 
-Observational; "early" 정의 이질; 인과성 미확인.
-
-## 2. Key Contributions
-1. 가장 큰 흡연-조기 임플란트 실패 SR+MA (n=59,246 임플란트).
-2. OR 2.59 (95% CI 2.08-3.23) — 정량적 anchor.
-3. Implant-level + patient-level 분석.
+흡연 환자 개인에게 설명할 때는 임플란트 단위 2.59가 아니라 환자 단위 추정치(오즈 약 2배)를 쓴다. 저자들은 금연이 조기 실패 위험을 줄이는 핵심 요인이라고 결론지었다.
 
 ## 3. Methodology
-PubMed/Embase/Scopus/WoS/Cochrane through June 2024; observational studies on smoking and early implant failure; 21 cohort studies for MA at implant level.
+
+PubMed, Embase, Scopus, Web of Science and CENTRAL from inception to June 2024; observational clinical studies; cohort and case-control studies pooled separately.
 
 ## 4. Key Results
-[확인] Implant level: OR 2.59 (2.08-3.23) for early failure in smokers vs non-smokers. Patient-level data also significant.
+
+| Unit / design | OR (95% CI) |
+|---|---|
+| Implant level, 21 cohort studies | 2.59 (2.08–3.23) |
+| Patient level, cohort studies | 2.00 (1.43–2.80) |
+| Patient level, 3 case-control studies | 1.59 (1.28–1.97) |
+| Maxilla, 3 studies | 5.90 (2.38–14.66) |
+| Mandible, 3 studies | 3.76 (1.19–11.87) |
+
+The maxillary and mandibular intervals overlap.
 
 ## 5. Limitations
-- Observational
-- "Early failure" definition varies
+
+- Only the publisher's abstract page is held; study-level data, subgroup results and the authors' limitations could not be read.
+- All included studies are observational.
+- The abstract counts 32 included studies but thirty cohort plus three case-control studies in the patient-level analyses; it does not explain the difference.
 
 ## 6. Related Work
 - [[implants/naseri-2020-smoking-levels-implant-failure-sr-ma]] — dose-response.

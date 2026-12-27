@@ -78,7 +78,7 @@ For the majority of single- and multi-unit restorative scenarios, Primescan deli
 | [[digital-workflow/ender-2026-complete-arch-accuracy-six-ios]] | Prospective in vivo | 10 patients | Complete arch | Trueness **41 µm** (best of 6 IOS) | prospective |
 | [[digital-workflow/buhl-2025-intraoral-scanner-full-arch-accuracy-invitro]] | In vitro | — | Complete arch | Trueness 50–100 µm; posterior error accumulation | in-vitro |
 | [[digital-workflow/vitai-2023-intraoral-scanner-complete-arch-sr-network-ma]] | SR + NMA | — | Complete arch | TRIOS 3 & Primescan top trueness cluster | sr+ma |
-| [[digital-workflow/singh-2025-intraoral-scanners-accuracy-umbrella-review]] | Umbrella review (10 SRs) | — | Full arch + clinical | TRIOS 3 & Primescan top; IOS saves time & improves comfort | sr |
+| [[digital-workflow/singh-2025-intraoral-scanners-accuracy-umbrella-review]] | Umbrella review (10 SRs) | — | Full arch + clinical | TRIOS 3 & Primescan most reliable for dentate complete-arch scans (source NMA rated critically low; no overall ranking); IOS generally saves time & improves comfort | sr |
 | [[digital-workflow/guo-2026-lighting-conditions-ios-accuracy-clinical]] | Prospective in vivo | 10 volunteers | Lighting conditions | Optimal at 2500 lx/4100 K; robust under 0 lx | prospective |
 | [[digital-workflow/sanioglu-2026-preparation-design-ios-trueness]] | In vitro | 9 designs | Crown preparation geometry | Preparation design >> scanner type; worst: anterior palatal veneer (62.3 µm) | in-vitro |
 | [[digital-workflow/wildhagen-2026-accuracy-ios-post-preparations]] | In vitro µ-CT | 20 teeth | Post space | Superior vs TRIOS 4; depth-dependent; 10 mm better than 12 mm | in-vitro |

@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-치주염 기왕력 환자 임플란트 건강 SR+MA (Dent
+Systematic review and meta-analysis (Dent J 2024; 5 databases, searched June 2024; 10,775 records, 18 studies: 8 qualitative only, 10 comparative studies pooled) of implants in patients with a history of periodontitis versus periodontally healthy patients.
 
-J 2024): 10,775편 검색, 8편 정성적·10편 정량적
+A history of periodontitis was associated with higher odds of peri-implantitis (OR 4.80, p < 0.05), lower implant survival (OR 0.60, p < 0.05), greater mean peri-implant bone loss (0.77 mm) and greater mean pocket depth (0.56 mm).
 
-분석; 치주염 기왕력 → 골유착 실패·치주위임플란트염(Peri-implantitis) 위험 유의하게 증가.
+The pooled studies are prospective or retrospective observational comparisons using the Armitage 1999 classification, so the odds ratios describe association; they are not risk ratios.
 
 ## 세줄요약
 
-치주염 기왕력 환자 임플란트 건강 SR+MA (Dent
+체계적 고찰·메타분석 (Dent J 2024; 5개 데이터베이스, 2024년 6월 검색; 10,775건 중 18편, 정성 분석만 8편, 비교연구 10편 통합): 치주염 기왕력 환자와 치주 건강 환자의 임플란트 결과 비교.
 
-J 2024): 10,775편 검색, 8편 정성적·10편 정량적
+치주염 기왕력은 임플란트 주위염 (Peri-implantitis) 오즈비 (Odds Ratio, OR) 4.80, 생존 OR 0.60, 평균 골소실 0.77 mm 증가, 평균 탐침깊이 0.56 mm 증가와 연관됨(모두 p < 0.05).
 
-분석; 치주염 기왕력 → 골유착 실패·치주위임플란트염(Peri-implantitis) 위험 유의하게 증가.
+통합된 연구는 Armitage 1999 분류를 쓴 전향·후향 관찰 비교연구이므로 연관성을 보여 주며, 4.80은 위험이 4.8배라는 뜻이 아니라 오즈비다.
 
 ## 1. Document Information
 - **Journal**: Dentistry Journal 2024, 12, 240
@@ -31,32 +31,29 @@ J 2024): 10,775편 검색, 8편 정성적·10편 정량적
 - **Published**: 29 July 2024
 - **Study type**: Systematic review + meta-analysis
 
-## 2. Key Contributions
-- Primary outcomes: peri-implantitis incidence, implant survival rate
-- Secondary outcomes: mean pocket depth, mean peri-implant bone loss
-- History of periodontitis significantly increases peri-implantitis risk (~4.8× higher odds vs non-periodontitis patients)
-- Implant survival rate also reduced in treated-periodontitis patients vs healthy patients
-- Search conducted across 5 databases: MEDLINE, Embase, ScienceDirect, LILACS, Cochrane Library (June 2024)
-
 ## 3. Methodology
-- **Databases**: MEDLINE, Embase, ScienceDirect, LILACS, Cochrane Library; supplemented by manual search
-- **Search date**: June 2024
-- **Inclusion**: Studies evaluating implant health outcomes in patients with history of treated periodontitis vs periodontally healthy controls
-- **Qualitative analysis**: 8 studies; **Quantitative synthesis**: 10 studies
-- Screened from 10,775 potentially eligible articles
+
+- MEDLINE, Embase, ScienceDirect, LILACS, Cochrane Library plus manual search (June 2024)
+- 10,775 records; 8 studies in the qualitative synthesis (no healthy comparison group) and 10 in the meta-analysis (5 prospective, 4 retrospective, 1 retrospective case-control)
+- Periodontitis classified with the Armitage 1999 system in the included studies
 
 ## 4. Key Results
-| Outcome | Result |
-|---|---|
-| Peri-implantitis risk | ~4.8× higher in treated-periodontitis patients (statistically significant) |
-| Implant survival | Reduced in periodontitis history vs healthy |
-| Mean pocket depth | Increased in periodontitis history patients |
-| Mean peri-implant bone loss | Greater in periodontitis history patients |
+
+| Outcome | Comparison | Pooled result |
+|---|---|---|
+| Peri-implantitis | Periodontitis history vs healthy | OR 4.80, p < 0.05 |
+| Peri-implantitis | Aggressive vs healthy | OR 6.00, p < 0.05 |
+| Peri-implantitis | Chronic vs healthy | OR 4.55, p < 0.05 |
+| Implant survival | Periodontitis history vs healthy | OR 0.60, p < 0.05 |
+| Mean peri-implant bone loss | Periodontitis history vs healthy | 0.77 mm greater, p < 0.05 |
+| Mean pocket depth | Periodontitis history vs healthy | 0.56 mm greater, p < 0.05 |
+
+Osseointegration failure was not a pooled outcome.
 
 ## 5. Limitations
-- Heterogeneity in periodontitis classification and treatment protocols across included studies
-- Limited control for SPT compliance, smoking, and systemic disease as confounders
-- Most studies retrospective; few RCTs available
+
+- Observational comparisons only; no randomized trials of this exposure
+- Eight of the 18 studies had no healthy comparison group
 
 ## 6. Related Work
 - Meseli et al. 2016 (SRP outcomes by probing depth, JIUFD)

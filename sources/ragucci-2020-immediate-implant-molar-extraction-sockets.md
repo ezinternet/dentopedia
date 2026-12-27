@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Systematic review + meta-analysis of immediate implant placement in
+Systematic review and meta-analysis of immediate implants in molar extraction sockets, updating an earlier review by Atieh and colleagues.
 
-molar extraction sockets. Pooled survival rates are comparable to
+One-year survival was 96.6% (95% CI 93.5–99.7), success 93.3% and marginal bone loss 1.29 ± 0.24 mm; versus healed sites, survival did not differ significantly (OR 0.41, 0.13–1.30, p = .131; four studies) but bone loss was 0.31 mm greater (p < .001).
 
-delayed placement when primary stability and septum-driven positioning are achieved.
+Survival was 84.1% with immediate loading and 97.7% with delayed loading (p = .007), and bone loss was larger where buccal bone was absent (1.56 versus 0.56 mm); the lack of a significant survival difference does not establish equivalence.
 
 ## 세줄요약
 
-체계적 고찰 (Systematic Review, SR) + 메타분석 (Meta-analysis, MA) of immediate 임플란트 (Implant) placement in
+체계적 고찰·메타분석: 대구치 발치와 즉시식립 결과 (Atieh 등의 이전 고찰을 갱신).
 
-molar extraction sockets. Pooled 생존율 (Survival rate)s are comparable to
+1년 생존율 96.6% (95% CI 93.5–99.7), 성공률 93.3%, 변연골 소실 1.29 ± 0.24 mm; 치유된 부위와 비교해 생존은 유의차가 없었지만 (OR 0.41, 0.13–1.30, p = .131; 4편) 골소실은 0.31 mm 더 큼 (p < .001).
 
-delayed placement when primary stability and septum-driven positioning are achieved.
+즉시부하 생존율은 84.1%, 지연부하는 97.7% (p = .007)이고 협측골이 없으면 골소실이 더 큼 (1.56 대 0.56 mm); 유의차가 없다는 것이 동등하다는 뜻은 아님.
 
 ## 1. Document Information
 - **Title:** Immediate implant placement in molar extraction sockets: a systematic review and meta-analysis
@@ -32,17 +32,26 @@ delayed placement when primary stability and septum-driven positioning are achie
 - **DOI:** 10.1186/s40729-020-00235-5
 - **Study type:** sr+ma
 
-## 2. Key Contributions
-First major SR+MA quantifying molar-IIP outcomes; establishes survival benchmarks (~97%) and identifies inter-radicular septum anchorage as a key technique variable.
-
 ## 3. Methodology and Architecture
-Systematic literature search; pooled survival and complication rates; subgroup analyses by site (maxillary vs mandibular) and protocol.
+
+Systematic search with random-effects meta-analysis; subgroup analyses included loading protocol, number of surgical stages and presence of buccal bone.
 
 ## 4. Key Results and Benchmarks
-Pooled implant survival ~97–98%, comparable to delayed protocols. Heterogeneity moderate; complication rates dominated by primary stability failures rather than late biology.
+
+| Outcome | Result |
+|---|---|
+| 1-year survival | 96.6% (93.5–99.7) |
+| Success | 93.3% |
+| Marginal bone loss | 1.29 ± 0.24 mm |
+| Survival vs healed sites | OR 0.41 (0.13–1.30), p = .131 |
+| Bone loss vs healed sites | 0.31 mm greater (0.15–0.46), p < .001, I² 15.2% |
+| Survival, immediate vs delayed loading | 84.1% vs 97.7%, p = .007 |
+| Bone loss, buccal bone absent vs present | 1.56 vs 0.56 mm |
 
 ## 5. Limitations and Future Work
-Heterogeneity in implant systems and surgical protocols. Limited long-term (>5 yr) data.
+
+- Only four studies compare with healed sites; the survival confidence interval is wide
+- The authors' conclusion is limited to selected scenarios
 
 ## 6. Related Work
 - [[immediate-implant/molar-septum/smith-2013-classification-molar-extraction-immediate-implant]]

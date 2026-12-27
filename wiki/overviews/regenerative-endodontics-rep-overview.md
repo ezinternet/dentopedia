@@ -21,7 +21,7 @@ tags: [REP, regenerative-endodontics, revitalization, apexification, MTA-apical-
 > - 핵심 명제: 치근단이 열린 미성숙 영구치의 치수괴사에는 재생근관치료(Regenerative Endodontic Procedures, REP, =revitalization/혈관재생)가 선호되며, 치근 발육 잠재력 보존이 1차 임상 목표.
 > - 핵심 구분 — 근관충전(Apexification: Ca(OH)₂, MTA apical plug=MAP)은 근단 장벽만 형성하고 치근 발육은 정지(벽이 얇은 채 유지) vs REP는 치근 신장+상아질 벽 비후를 재개(파절 위험 감소).
 > - 생존율·성공률은 REP ≈ MAP로 동등: 생존 97.1%(MAP) vs 97.8%(REP), 성공 94.6% vs 91.3%, 모두 유의차 없음(Torabinejad 2017 SR+MA). 단 근거 수준은 LOW(증례군·후향 위주).
-> - 치근 발육은 REP > MAP: 치근 길이 증가·상아질 벽 두께 증가 모두 revitalization이 apexification보다 유의하게 우위(Panda 2022, Stefanidou 2024 두 SR+MA 일치).
+> - 치근 발육은 REP > MAP: Stefanidou 2024는 치근 길이·상아질 벽 두께 모두 revitalization 우위로 보고했으나, Panda 2022에서는 치근 길이 차이가 유의하지 않았고(MD 1.98, 95% CI −0.36–4.32, I² 98%) 벽 두께는 통합하지 않았다.
 > - 임상 함의: 외상·우식으로 괴사된 미성숙 영구치 소아에서 구조적 치근 완성이 목표라면 REP가 생물학적으로 우월한 선택.
 > - 치근단치주염(apical periodontitis)이 있어도 REP는 여전히 유효 — 충분한 소독이 결정 인자이며, 병변 단독으로 REP 부적격이 되지 않음(Meschi 2023).
 > - 소독 프로토콜: 1.5% NaOCl(1세션, 세균량 유의 감소)+17% EDTA(2세션, smear layer 제거). 공통 세균총 — Fusobacterium nucleatum, Treponema denticola, Enterococcus faecalis(Sellami 2023).
@@ -32,7 +32,7 @@ tags: [REP, regenerative-endodontics, revitalization, apexification, MTA-apical-
 
 ## Three-line Summary
 
-Synthesis of 6 REP papers covering necrotic immature permanent teeth: REP/revitalization and MTA apical plug (MAP) show equivalent survival (97.8% vs 97.1%) and success (91.3% vs 94.6%) in a 2017 SR+MA (Torabinejad), but REP is significantly superior for root elongation and dentin wall thickening in two independent SR+MAs (Panda 2022, Stefanidou 2024).
+Synthesis of 6 REP papers covering necrotic immature permanent teeth: REP/revitalization and MTA apical plug (MAP) show equivalent survival (97.8% vs 97.1%) and success (91.3% vs 94.6%) in a 2017 SR+MA (Torabinejad), while root development is contested: Stefanidou 2024 favours REP for root elongation and wall thickening, but Panda 2022 found no significant difference in root length (MD 1.98, 95% CI −0.36 to 4.32) and did not pool wall thickness.
 
 Disinfection protocol: 1.5% NaOCl + 17% EDTA; intracanal medicament CH ≈ TAP (both 97% 1-year success, Alovisi 2026 SR+MA) — both superior to DAP (84.2%); blood-clot scaffold is standard; LPRF scaffold is NOT recommended (2/14 retreatments + persistent apical periodontitis at 3 years vs 0/controls).
 
@@ -40,7 +40,7 @@ Clinical rule: choose REP over MAP for children with immature necrotic permanent
 
 ## 세줄요약
 
-미성숙 영구치 치수괴사 6편 종합: 재생근관치료(Regenerative Endodontic Procedure, REP)/혈관재생과 무기삼산화물집합체 치근단 폐쇄(MTA Apical Plug, MAP)의 생존율(97.8% vs 97.1%)·성공률(91.3% vs 94.6%)은 동등(Torabinejad 2017 SR+MA, LOW 근거); 그러나 치근 신장·상아질 벽 두께 증가는 REP가 유의 우위(Panda 2022·Stefanidou 2024 두 SR+MA 일치).
+미성숙 영구치 치수괴사 6편 종합: 재생근관치료(Regenerative Endodontic Procedure, REP)/혈관재생과 무기삼산화물집합체 치근단 폐쇄(MTA Apical Plug, MAP)의 생존율(97.8% vs 97.1%)·성공률(91.3% vs 94.6%)은 동등(Torabinejad 2017 SR+MA, LOW 근거); 치근 발육은 엇갈린다: Stefanidou 2024는 REP 우위, Panda 2022는 치근 길이 유의차 없음(벽 두께는 통합 안 함).
 
 소독 약제: 수산화칼슘(Calcium Hydroxide, CH)≈삼제항생제 페이스트(Triple Antibiotic Paste, TAP)(1년 성공률 동등·이제항생제 페이스트(Double Antibiotic Paste, DAP) 84.2% 대비 우월, Alovisi 2026 SR+MA); 표준 스캐폴드(scaffold)=혈병(blood clot); 백혈구풍부 피브린(Leukocyte-Platelet Rich Fibrin, LPRF) 비권장(14례 중 2례 재치료·3년 치근단치주염 지속 vs 대조군 완전치유).
 
@@ -78,13 +78,13 @@ Evidence level: LOW (predominantly case series/retrospective). [확인 for the f
 
 ## Root Development: REP > MAP
 
-Both Panda 2022 and Stefanidou 2024 report the same conclusion:
+Panda 2022 and Stefanidou 2024 agree on survival but not on root measurements:
 
-- **Root length increase**: revitalization significantly > apexification (p statistically significant, both SR+MA)
-- **Dentin wall thickness increase**: revitalization significantly > apexification (p statistically significant, both SR+MA)
+- **Root length increase**: revitalization significantly > apexification in Stefanidou 2024; not significant in Panda 2022 (MD 1.98, 95% CI −0.36 to 4.32; I² 98%)
+- **Dentin wall thickness increase**: revitalization significantly > apexification in Stefanidou 2024; Panda 2022 did not pool it for this comparison
 - Survival/success rates: no significant difference
 
-Clinical implication: for a child with an immature traumatized or carious necrotic permanent tooth, REP is the biologically superior choice when the primary goal is structural root completion. [확인]
+Clinical implication: for a child with an immature traumatized or carious necrotic permanent tooth, REP can be considered when the primary goal is further root development, but the pooled evidence for that advantage is inconsistent (Panda 2022 vs Stefanidou 2024). [확인]
 
 ---
 

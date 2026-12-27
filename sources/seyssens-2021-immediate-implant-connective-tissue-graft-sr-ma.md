@@ -8,7 +8,10 @@ category: [immediate-implant/esthetic-soft-tissue]
 pdf_path: /Users/oracleneo/llm-wiki/papers/seyssens-2021-immediate-implant-connective-tissue-graft-sr-ma.pdf
 pdf_filename: seyssens-2021-immediate-implant-connective-tissue-graft-sr-ma.pdf
 source_collection: external
+full_text: false
 ---
+
+abstract-only — publisher landing/abstract page, full text not retrieved
 
 ## Three-line Summary
 
@@ -16,7 +19,7 @@ SR+MA (5 RCTs + 3 non-randomized studies, 409 single immediate implants: 246 wit
 
 CTG gave 0.41 mm less vertical midfacial soft-tissue change (95% CI 0.21–0.61, p<0.001), and the risk of ≥1 mm midfacial asymmetry was about 12 times lower (RR 12.10, 95% CI 2.57–56.91); PES, marginal bone level and probing depth did not differ.
 
-The authors make a moderate (GRADE) recommendation to consider CTG when recession risk is elevated (thin biotype, buccal bone <0.5 mm); only one RCT was at low risk of bias.
+By GRADE the authors make a moderate recommendation for CTG after immediate placement; separately, they advise considering it when recession risk is elevated (thin biotype, buccal bone <0.5 mm). Only one RCT was at low risk of bias.
 
 ## 세줄요약
 
@@ -24,7 +27,7 @@ The authors make a moderate (GRADE) recommendation to consider CTG when recessio
 
 CTG군의 순측 중앙 수직 연조직 변화가 0.41 mm 적었고 (95% CI 0.21–0.61, p<0.001) 1 mm 이상 비대칭 위험은 약 12배 낮았다 (RR 12.10, 95% CI 2.57–56.91); 핑크 심미 점수 (Pink Esthetic Score, PES)·변연골·탐침깊이는 차이 없음.
 
-저자는 퇴축 위험이 높을 때(얇은 치은, 협측골 0.5 mm 미만) CTG를 고려하라고 중등도(GRADE)로 권고했으며, 비뚤림 위험이 낮은 RCT는 1편뿐이다.
+저자는 즉시식립 후 CTG 사용을 중등도(GRADE)로 권고했고, 이와 별도로 퇴축 위험이 높을 때(얇은 치은, 협측골 0.5 mm 미만) 고려하라고 했다. 비뚤림 위험이 낮은 RCT는 1편뿐이다.
 
 ## 1. Document Information
 - **Title**: Immediate implant placement with or without connective tissue graft: A systematic review and meta-analysis

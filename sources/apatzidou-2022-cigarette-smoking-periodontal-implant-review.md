@@ -8,42 +8,41 @@ category: [periodontics]
 pdf_path: /Users/oracleneo/llm-wiki/papers/apatzidou-2022-cigarette-smoking-periodontal-implant-review.pdf
 pdf_filename: apatzidou-2022-cigarette-smoking-periodontal-implant-review.pdf
 source_collection: external
+full_text: false
 ---
+
+abstract-only — publisher landing/abstract page, full text not retrieved
 
 ## Three-line Summary
 
-Narrative review (Periodontology 2000, 2022) synthesizing mechanistic and epidemiological evidence on how cigarette smoking drives periodontal disease and impairs implant treatment outcomes.
+Narrative review (Periodontology 2000, 2022) of how cigarette smoking relates to periodontal disease and to the outcomes of periodontal and implant therapy.
 
-Smoking disrupts neutrophil function, elevates MMPs, shifts the subgingival microbiome (deep sequencing), and impairs wound healing; periodontitis risk ~2–6×, peri-implantitis risk significantly elevated.
+It attributes the effect to altered inflammatory and host responses, changes in the subgingival microbial community and compromised tissue healing, and notes inferior treatment outcomes in smokers.
 
-Most comprehensive mechanism-focused reference for the smoking–periodontium axis; limited by heterogeneous epidemiological sources and narrative (not systematic) methodology.
+It also reviews harms of passive smoking and the advantages of cessation, and says dentists should recommend quitting; the abstract gives no risk estimates.
 
 ## 세줄요약
 
-서술적 고찰(Periodontology 2000, 2022) — 흡연이 호중구 기능 장애·MMP 증가·치주미생물군 변화·창상치유 저해를 통해 치주질환과 임플란트 결과에 미치는 영향을 기전·역학 통합 정리.
+흡연이 치주질환과 치주·임플란트 치료 결과에 미치는 영향을 정리한 서술적 문헌고찰 (Narrative Review) (Periodontology 2000, 2022).
 
-흡연 시 치주염 위험 ~2–6배, 임플란트 주위염 위험 유의 증가; 심부 시퀀싱으로 잇솔하 미생물군 변화 입증.
+기전으로 염증·숙주 반응의 교란, 치은연하 세균 군집의 변화, 조직 치유력 저하를 들고, 흡연자의 치료 결과가 더 나쁘다고 정리했다.
 
-메커니즘 기반의 핵심 참고 문헌이나 서술적 고찰이며 이질적 역학 데이터를 포함하는 한계.
-
-## 2. Key Contributions
-- Mechanism-focused review (가장 인용되는 흡연-치주 mechanism reference).
-- Local + systemic pathways 통합.
-- Deep sequencing/bioinformatics 적용 subgingival microbiome 변화.
+간접흡연의 해로움과 금연의 이점도 다루며 치과의사가 금연을 권해야 한다고 했다. 위험도 수치는 초록에 없다.
 
 ## 3. Methodology
-Narrative review with mechanistic + epidemiologic synthesis (Periodontology 2000 format).
+
+Narrative review; the abstract describes no search strategy.
 
 ## 4. Key Results
-[확인]
-- Smoking → ↑ neutrophil dysfunction, ↑ MMPs, ↓ wound healing
-- Subgingival microbiome shift (deep sequencing data)
-- Tissue homeostasis imbalance
-- Periodontitis 위험 ~2-6x, peri-implantitis 위험 유의 증가
+
+- Mechanisms named: perturbed inflammatory and host responses, altered subgingival microbial communities, compromised healing
+- Inferior treatment outcome noted in smokers
+- Potential harm from passive smoking; advantages of cessation; dentists should recommend quitting and inform smokers of the effects on periodontal status and implant outcomes
 
 ## 5. Limitations
-- Narrative review
-- Heterogeneous source data
+
+- Only the publisher's abstract page is held; study-level data, subgroup results and the authors' limitations could not be read.
+- No odds ratios, relative risks or named mediators appear in the abstract.
 
 ## 6. Related Work
 - [[implants/fan-2024-smoking-early-implant-failure-sr-ma]] — clinical OR.

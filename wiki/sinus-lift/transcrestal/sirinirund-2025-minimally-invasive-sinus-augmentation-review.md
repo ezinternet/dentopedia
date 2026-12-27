@@ -16,40 +16,35 @@ tags: [minimally-invasive, vsa, lsa, sinus-lift, endoscope, digital-planning, ba
 
 ## Three-line Summary
 
-Systematic review (36 studies, 2,732 maxillary sinus floor augmentations) classifying minimally invasive vertical (VSA) and lateral (LSA) sinus augmentation techniques and summarizing their outcomes.
+Systematic review (36 studies, 2,732 sinus augmentations: 27 vertical, 8 lateral, 1 both) describing minimally invasive vertical (VSA) and lateral (LSA) sinus augmentation techniques.
 
-VSA is recommended for residual bone height ≥5 mm and LSA for <5 mm; stopper-drills, balloon, hydraulic, endoscope, and microscope techniques all achieved adequate bone gain and implant success across included studies.
+Overall, minimally invasive VSA and LSA achieved sufficient augmentation and implant success, but results are not given per technique; perforation was not reported in 15 of 36 studies, and was 23.73% in one endoscope-assisted LSA study.
 
-Perforation rates were mostly unreported, limiting direct comparison of morbidity; the RBH 5 mm threshold is a practical decision boundary, not a high-certainty evidence cutoff, as direct technique comparisons remain scarce.
+The 5 mm residual bone height figure is background prevalence data in the introduction, not a selection rule from this review; 21 non-randomized studies were at critical risk of bias.
 
 ## 세줄요약
 
-최소침습 수직(Vertical Sinus Augmentation, VSA) 및 측방(Lateral Sinus Augmentation, LSA) 상악동 거상 기법을 분류하고 결과를 종합한 체계적 고찰(36연구, 2,732 상악동거상술(Maxillary Sinus Floor Augmentation, MSFA)).
+체계적 고찰 (36편, 상악동거상 2,732건: 수직 27편, 측방 8편, 둘 다 1편): 최소침습 수직 (Vertical Sinus Augmentation, VSA)·측방 (Lateral Sinus Augmentation, LSA) 거상 기법을 정리.
 
-잔존 골 높이(Residual Bone Height, RBH) ≥5 mm는 VSA, <5 mm는 LSA 권고; 스토퍼 버, 풍선, 수압, 내시경, 현미경 등 모든 최소침습기법에서 충분한 골증량·임플란트 성공 달성.
+전체적으로 충분한 거상과 임플란트 성공을 얻었다고 하지만 기법별 결과는 없음; 천공은 36편 중 15편이 보고하지 않았고, 내시경 LSA 연구 한 편에서는 23.73%.
 
-천공률이 대부분 미보고되어 이환율 직접 비교 불가; RBH 5 mm 기준치는 근거 기반 결정치가 아닌 실용적 경계 — 기법 간 직접 비교 연구가 부족함.
+잔존골 5 mm는 서론의 유병률 설명에 나온 값이지 이 고찰이 낸 술식 선택 기준이 아님; 비무작위 연구 21편은 비뚤림 위험이 critical.
 
 ## Summary
-SR (36연구, 2732 MSFA). 최소 침습 VSA·LSA 기법 분류·기술. **잔존 골 ≥5mm: VSA; <5mm: LSA**. 모든 최소 침습 기법에서 충분한 골증량 및 임플란트 성공 달성. 천공 발생률 대부분 미보고.
 
-## 잔존 골높이별 술식 선택
+Descriptive review of modified drills, balloon, hydraulic, digital-guided, endoscopic and microscope-assisted approaches. Vertical techniques were also used below 5 mm of residual height in some included studies.
 
-| 잔존 골높이 | 술식 | 최소 침습 기법 |
-|---|---|---|
-| ≥5mm | VSA | 스토퍼 회전기, 수압, 내시경, 현미경 |
-| <5mm | LSA | 소창, 디지털 가이드 |
+## Results
 
-## 최소 침습 VSA 기법
-- **스토퍼 회전기**: 깊이 제한 → 맹목적 조작 개선
-- **풍선/수압**: 막 박리 정밀화
-- **내시경/현미경**: 막 실시간 확인, 천공 조기 발견
-- **디지털 계획**: 가이드 기반 정밀 식립
+- Study mix: 2 RCTs, 10 prospective cohorts, 5 retrospective studies, 19 case series/reports
+- Membrane perforation: not reported in 15 of 36 studies; 23.73% in an endoscope-assisted LSA study
+- Balloon VSA: 2 of 28 procedures aborted because of perforation; also used in a staged approach at ≤ 4 mm
+- LSA guides do not reduce window size or flap extension
 
-## Clinical Relevance
-- 최소 침습화 → 이환율↓, 합병증↓ 가능성 (직접 비교 연구 부족)
-- 내시경/현미경 병용: 천공 즉시 확인 가능
-- 잔존 골 경계(5mm) 기준으로 VSA/LSA 결정
+## Limitations
+
+- 21 studies at critical risk of bias
+- No per-technique outcomes; comparative studies with defined outcomes are needed
 
 ## Related Papers
 - [[sinus-lift/lateral/starch-jensen-2017-sinus-floor-augmentation-treatment-modalities]] — 술식 선택 기준

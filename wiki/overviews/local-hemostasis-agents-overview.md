@@ -114,7 +114,7 @@ Head-to-head 근거는 작지만 일관된다 — 이중항혈소판요법 환�
 | 제형 | 프로토콜 | 근거 | 쓰는 상황 |
 |---|---|---|---|
 | **4.8% 양치액** | 10 mL × 2분, 1일 4회, 7일 (삼키지 않도록 지도; 위키 운영 용법) | 출혈 50–60%↓ — [[oral-surgery/dinkova-2025-local-hemostasis-oral-surgery-review]] (서술적 고찰); 4.8%·술후 2일 요법 — [[drug/anticoagulants/aframian-2007-management-dental-patients-taking-common]]; 1일 4회 7일 — [[drug/anticoagulants/inchingolo-2024-anticoagulation-therapy-dental-practice-sr]] (농도 미기재) | 기본 1차 |
-| **분쇄정제 분말/페이스트** | 정제 **250–500 mg** 분쇄 + 생리식염수 페이스트 → 흡수성 스폰지에 적셔 발치와 충전 | scoping review 10편, 전부 항응고 **중단 없이** 지혈 성공 — [[drug/anticoagulants/bergo-2026-topical-tranexamic-acid-powder-dentistry]] | 순응도 낮은 환자, 즉시 지혈, 양치액 미비 |
+| **분쇄정제 분말/페이스트** | 정제 **250–500 mg** 분쇄 + 생리식염수 페이스트 → 흡수성 스폰지에 적셔 발치와 충전 | scoping review 10편, 전부 지혈 성공(항응고제 **중단 없음**은 해당 약물 연구에 한정) — [[drug/anticoagulants/bergo-2026-topical-tranexamic-acid-powder-dentistry]] | 순응도 낮은 환자, 즉시 지혈, 양치액 미비 |
 | **젤라틴 스폰지 + TXA 병용** | 표준 방식 **없음** (동시/순차/불명) | scoping review 16편, 이질성 과다로 프로토콜 제시 불가 — [[drug/anticoagulants/octavian-2026-gelatin-sponge-tranexamic-acid-anticoagulated]] | 관행은 흔하나 근거는 "유망" 수준 |
 | **즉시사용 TXA 거즈** | 2.5%(w/v) ≡ 5%, 1분 내 87% 방출, 180일 안정 | **전임상만** (시험관·건강 지원자 혈액) — [[drug/anticoagulants/sitthikornvanich-2026-tranexamic-acid-gauze-hemostatic-oral-surgery]] | 아직 임상 적용 근거 없음 |
 
@@ -194,7 +194,7 @@ Head-to-head 근거는 작지만 일관된다 — 이중항혈소판요법 환�
 
 ### TXA 제형
 - [[drug/anticoagulants/inchingolo-2024-anticoagulation-therapy-dental-practice-sr]] — SR 25편: TXA 양치액·접착제·피브린 스펀지 등 국소 지혈이 유효하다고 정리, 감소율 수치는 없음. (sr, 2024)
-- [[drug/anticoagulants/bergo-2026-topical-tranexamic-acid-powder-dentistry]] — scoping review 10편: 분쇄정제 분말 250–500 mg 페이스트, 전편 항응고 중단 없이 지혈 성공. (sr, 2026)
+- [[drug/anticoagulants/bergo-2026-topical-tranexamic-acid-powder-dentistry]] — scoping review 10편: 분쇄정제 분말 250–500 mg 페이스트, 전편 지혈 성공(약 중단 없음은 항응고·항혈소판 연구에 한정). (sr, 2026)
 - [[drug/anticoagulants/octavian-2026-gelatin-sponge-tranexamic-acid-anticoagulated]] — scoping review 16편: 젤라틴 스폰지+TXA 병용, 이질성 과다로 표준 프로토콜 제시 불가. (sr, 2026)
 - [[drug/anticoagulants/kumar-2026-dental-management-hemophilia-sr]] — SR 23편: 혈우병 치과관리에서 TXA(경구·IV·국소)가 응고인자 추가 주사 필요성 감소; 인자교정 표준 30–50%; 침윤마취 안전·IANB는 인자교정 필수. (sr, 2026)
 

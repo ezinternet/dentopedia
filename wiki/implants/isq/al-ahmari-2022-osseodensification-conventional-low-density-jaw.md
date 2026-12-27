@@ -10,41 +10,48 @@ evidence_level: prospective
 pdf_path: /Users/oracleneo/llm-wiki/papers/al-ahmari-2022-osseodensification-conventional-low-density-jaw.pdf
 pdf_filename: al-ahmari-2022-osseodensification-conventional-low-density-jaw.pdf
 source_collection: external
+full_text: false
 tags: [implants, isq, osseodensification, low-density-bone, split-mouth]
 relations:
   - type: refines
     target: althobaiti-2023-osseodensification-conventional-drilling-isq-sr
 ---
 
+abstract-only — publisher landing/abstract page, full text not retrieved
+
 ## Three-line Summary
 
-Split-mouth prospective clinical study (20 patients, 40 implants, low-density jaw bone) directly comparing osseodensification (Densah) vs conventional drilling with the patient as their own control.
+Split-mouth in vivo study (20 patients aged 40–59, 40 implants) comparing osseodensification (Densah burs) with conventional drilling in low-density jaw bone, followed for 1 year.
 
-Osseodensification showed a significant advantage only in immediate post-operative bone density; primary/secondary stability, plaque index, BOP, pocket depth, and marginal bone loss showed no statistically significant differences.
+Bone density immediately after surgery was significantly higher with osseodensification; primary and secondary stability, plaque index, bleeding, pocket depth and marginal bone loss did not differ significantly.
 
-A human controlled counterpoint to OD-favorable pooled literature; the authors' conclusion ("better primary stability") is more favorable than the null stability results warrant — interpret the data, not the abstract.
+The abstract's conclusion that osseodensification gave better primary stability does not match its own results; with 20 patients and no values reported, the non-significant finding does not show that the techniques are equivalent.
 
 ## 세줄요약
 
-Split-mouth 전향적 임상 연구 (20명·임플란트 40개, 저밀도 악골) — 골밀도화 (Osseodensification, OD·Densah) vs 통상 드릴링을 환자 자기 대조 설계로 직접 비교.
+저밀도 악골에서 골밀도화 (Osseodensification, OD, Densah 버)와 통상 드릴링을 비교하고 1년 추적한 분할구강 (split-mouth) 생체 연구(40–59세 20명, 임플란트 40개).
 
-OD가 유의하게 우수한 결과는 수술 직후 CBCT 골밀도뿐; 1차/2차 안정성·치태지수 (PI)·출혈탐침 (BOP)·탐침깊이 (PD)·변연골소실 (MBL) 모두 유의차 없음.
+수술 직후 골밀도만 OD군이 유의하게 높았고, 일차·이차 안정성, 치태지수, 출혈, 치주낭 깊이, 변연골 소실은 유의한 차이가 없었다.
 
-OD 우호적 풀링 문헌에 대한 인체 대조 반례; 저자의 결론("더 나은 1차 안정성")은 실제 null 안정성 결과보다 긍정적으로 서술 — 초록이 아닌 데이터를 해석해야 함.
+OD의 일차 안정성이 더 좋다는 초록의 결론은 초록의 결과와 맞지 않는다. 다만 20명 규모에 수치도 없어, 유의차가 없다는 결과를 동등하다는 뜻으로 읽을 수는 없다.
 
 ## Summary
-Split-mouth in vivo clinical study in low-density jaw bone comparing osseodensification (Densah) vs conventional drilling. The only significant OD advantage was immediate post-op bone density; stability and peri-implant clinical endpoints did not differ significantly.
 
-## Key Contributions
-Provides a human controlled counterpoint to the OD-favorable pooled literature: when stability is measured directly in a split-mouth design, OD's advantage largely fails to reach significance (only density). Important for bounding OD claims.
+Split-mouth in vivo study (20 patients aged 40–59, 40 implants) comparing osseodensification (Densah burs) with conventional drilling in low-density jaw bone, followed for 1 year. Bone density immediately after surgery was significantly higher with osseodensification; primary and secondary stability, plaque index, bleeding, pocket depth and marginal bone loss did not differ significantly.
 
 ## Methodology
 20 patients, 40 split-mouth implants (age 40–59). OD side: Densah kit; conventional side: standard burs. Outcomes: primary stability, plaque index, BOP, pocket depth, CBCT bone density, marginal bone loss.
 
 ## Results
-- Bone density: significantly higher with OD immediately post-op.
-- Primary/secondary stability, PI, BOP, PD, MBL: no significant difference.
-- Note: the authors' conclusion ("better primary stability") reads more favorably than the null stability results — interpret with caution.
+
+- Bone density immediately after surgery: significantly in favour of osseodensification
+- Primary and secondary stability, plaque index, bleeding on probing, pocket depth, marginal bone loss: not significantly different
+- The authors' conclusion states better primary stability with osseodensification, which the results as reported do not show
+
+## Limitations
+
+- Only the publisher's abstract page is held; study-level data, subgroup results and the authors' limitations could not be read.
+- No effect sizes, confidence intervals or p-values are given in the abstract; 20 patients.
 
 ## Related Papers
 - [[implants/isq/althobaiti-2023-osseodensification-conventional-drilling-isq-sr]] — OD ISQ systematic review (OD-favorable)

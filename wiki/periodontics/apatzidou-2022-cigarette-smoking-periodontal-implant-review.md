@@ -11,47 +11,46 @@ evidence_level: narrative-review
 pdf_path: /Users/oracleneo/llm-wiki/papers/apatzidou-2022-cigarette-smoking-periodontal-implant-review.pdf
 pdf_filename: apatzidou-2022-cigarette-smoking-periodontal-implant-review.pdf
 source_collection: external
+full_text: false
 tags: [smoking, periodontitis, peri-implantitis, mechanism, host-response, microbiome, MMPs, Periodontology-2000]
 ---
 
+abstract-only — publisher landing/abstract page, full text not retrieved
+
 ## Three-line Summary
 
-Periodontology 2000 narrative review (Apatzidou 2022) synthesizing the mechanisms by which cigarette smoking disrupts periodontal and peri-implant tissue homeostasis, including impaired neutrophil function, elevated MMPs (especially MMP-8), subgingival microbial community shifts, and compromised wound healing.
+Narrative review (Periodontology 2000, 2022) of how cigarette smoking relates to periodontal disease and to the outcomes of periodontal and implant therapy.
 
-Epidemiologic context: smoking confers ~2–6× increased periodontitis risk and significantly elevated peri-implantitis risk; the review provides the mechanistic explanation for these clinical associations via inflammatory, microbiome, and tissue-repair pathways.
+It attributes the effect to altered inflammatory and host responses, changes in the subgingival microbial community and compromised tissue healing, and notes inferior treatment outcomes in smokers.
 
-As a narrative review, findings are not quantitatively pooled; it serves primarily as a mechanism-focused complement to clinical SR/MA evidence on smoking and implant failure.
+It also reviews harms of passive smoking and the advantages of cessation, and says dentists should recommend quitting; the abstract gives no risk estimates.
 
 ## 세줄요약
 
-Periodontology 2000 narrative review (Apatzidou 2022) — 흡연이 치주조직 및 임플란트주위 조직 항상성을 손상시키는 기전(중성구 기능 저하, MMP-8 상승, 치주미생물군 변화, 창상 치유 장애)을 종합.
+흡연이 치주질환과 치주·임플란트 치료 결과에 미치는 영향을 정리한 서술적 문헌고찰 (Narrative Review) (Periodontology 2000, 2022).
 
-역학적 맥락: 흡연은 치주염 위험 약 2–6배, 임플란트주위염 위험 유의하게 증가시키며, 이 리뷰는 그 임상적 연관성의 기전적 근거를 제공.
+기전으로 염증·숙주 반응의 교란, 치은연하 세균 군집의 변화, 조직 치유력 저하를 들고, 흡연자의 치료 결과가 더 나쁘다고 정리했다.
 
-narrative review로서 결과를 수치 풀링하지 않았으며, 흡연·임플란트 실패에 관한 임상 SR/MA 문헌의 기전적 보완재로서의 의의가 크다.
+간접흡연의 해로움과 금연의 이점도 다루며 치과의사가 금연을 권해야 한다고 했다. 위험도 수치는 초록에 없다.
 
 ## Summary
-Periodontology 2000 narrative review providing the mechanism-focused complement to the clinical SR cluster (Naseri/Mustapha/Fan/Caggiano). Integrates inflammatory + host-response perturbation, subgingival microbial community shifts (using deep sequencing and bioinformatics), and compromised tissue healing into a coherent picture of how cigarette smoking damages the periodontal and peri-implant tissue homeostasis.
 
-## Key Contributions
-- Mechanism-focused (one of the most-cited reviews on smoking-periodontal mechanism).
-- Modern microbiome data integration.
-- Local + systemic pathway synthesis.
+Narrative review (Periodontology 2000, 2022) of how cigarette smoking relates to periodontal disease and to the outcomes of periodontal and implant therapy. It attributes the effect to altered inflammatory and host responses, changes in the subgingival microbial community and compromised tissue healing, and notes inferior treatment outcomes in smokers.
 
 ## Methodology
-Narrative review structured around mechanisms; supplementary epidemiologic context.
+
+Narrative review; the abstract describes no search strategy.
 
 ## Results
-[확인] Mechanism summary:
-- Neutrophil function impaired
-- MMPs (especially MMP-8) elevated
-- Subgingival microbial community shifts
-- Wound healing compromised → impaired tissue regeneration
-Epidemiologic: periodontitis risk ~2-6x; peri-implantitis risk significantly elevated.
+
+- Mechanisms named: perturbed inflammatory and host responses, altered subgingival microbial communities, compromised healing
+- Inferior treatment outcome noted in smokers
+- Potential harm from passive smoking; advantages of cessation; dentists should recommend quitting and inform smokers of the effects on periodontal status and implant outcomes
 
 ## Limitations
-- Narrative (not systematic)
-- Source data heterogeneity inherent to reviews
+
+- Only the publisher's abstract page is held; study-level data, subgroup results and the authors' limitations could not be read.
+- No odds ratios, relative risks or named mediators appear in the abstract.
 
 ## Related Papers
 - [[implants/survival/fan-2024-smoking-early-implant-failure-sr-ma]] — clinical OR.

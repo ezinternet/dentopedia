@@ -15,25 +15,23 @@ tags: [guided-surgery, osteotomy, heat-generation, irrigation, thermal-necrosis,
 
 ## Three-line Summary
 
-Systematic review (Cureus 2024; 11 studies, 2010–2024; PubMed/EBSCOhost/Google Scholar; PRISMA 548→11) — the first focused SR on bone temperature changes specifically during guided vs non-guided implant osteotomy.
+Systematic review (Cureus 2024; 11 in-vitro or animal-bone studies, 2010–2024) of bone temperature during guided versus non-guided implant drilling; no meta-analysis was possible.
 
-Guide sleeves obstruct external irrigation flow, elevating peak bone temperature in guided drilling vs non-guided across all 11 studies; temperatures mostly remained below the 47°C/1-min necrosis threshold, but documented threshold breaches occurred at 1500–2000 RPM; chilled saline (10°C) was the most consistent mitigation strategy.
+Most studies found more heat with surgical guides, but not all comparisons were significant (Jeong 2013: p = .839 at 3 mm and .142 at 6 mm), and Barrak 2018 reported temperatures above the necrosis threshold at both 1500 and 2000 RPM.
 
-In full-guided implant surgery, use chilled (~10°C) irrigation saline, limit RPM to 800–1200 range, and apply peck drilling — particularly in D1 dense bone and deep posterior osteotomies where sleeve blockage of irrigation is most critical.
+Cooled saline lowered temperature; for fully guided drilling through metal sleeves the authors suggest 400–800 RPM with cooled irrigation. No included study was in living patients.
 
 ## 세줄요약
 
-체계적 고찰(SR; Cureus 2024; 11편, 2010–2024; PRISMA 548→11) — 가이드(Guided) vs 비가이드(Non-guided) 임플란트 골삭제 중 골온도 변화에 특화된 첫 번째 SR.
+체계적 고찰 (Cureus 2024; 시험관 또는 동물골 연구 11편, 2010–2024): 가이드와 비가이드 임플란트 드릴링의 골 온도 비교; 메타분석은 하지 못함.
 
-가이드 슬리브(Guide Sleeve)가 외부 관주(External Irrigation) 차단 → 전체 11편에서 가이드 드릴링이 비가이드보다 최고 골온도 높음; 대부분 괴사 역치(47°C/1분) 미만이나, 1500–2000 RPM 가이드 조건에서 역치 초과 사례 기록; 냉각 식염수(Chilled Saline, 10°C)가 가장 일관된 완화책.
+대부분의 연구에서 가이드 사용 시 열이 더 났지만 모든 비교가 유의한 것은 아니며 (Jeong 2013: 3 mm p = .839, 6 mm p = .142), Barrak 2018은 1500·2000 RPM 모두에서 괴사 역치를 넘었다고 보고.
 
-풀가이드(Full-guided) 임플란트 수술 시: 약 10°C 냉각 관주 식염수 사용, RPM 800–1200 범위 유지, 간헐 드릴링(Peck Drilling) 적용 — D1 치밀골·깊은 구치부 osteotomy에서 슬리브 관주 차단 위험 최대.
+차가운 식염수가 온도를 낮춤; 금속 슬리브를 쓰는 완전 가이드 드릴링에는 400–800 RPM과 냉각 관주를 제안. 환자 대상 연구는 없음.
 
 ## Summary
-Eleven studies (2010–2024) on guided vs. non-guided implant osteotomy temperature were synthesized. The recurring mechanism: metal/plastic guide sleeves obstruct external irrigation, raising peak bone temperatures. In most included studies, peak temperatures remained below the 47°C/1 min necrosis threshold, but at least one study (Barrak 2018) reported necrotic-threshold breaches at 1500 and 2000 RPM in guided settings. Modifiable mitigators identified: chilled irrigation (10°C consistently lowered peaks), drill diameter, drill length, drilling speed.
 
-## Key Contributions
-First focused systematic review on the guided-drilling heat penalty, separating mechanism (sleeve-irrigation interference) from mitigation (chilled saline, speed, geometry).
+Guides can block irrigation and raise drilling temperature, but the size and significance of the effect vary among the eleven laboratory studies. Eight had moderate risk of bias.
 
 ## Methodology
 - PubMed, EBSCOhost, Google Scholar (2010–2024).
@@ -41,19 +39,17 @@ First focused systematic review on the guided-drilling heat penalty, separating 
 - Data extracted: bone model, drill/RPM, diameter/depth, irrigation type/temperature, study conclusion.
 
 ## Results
-| Variable | Guided vs. non-guided signal | Practical impact |
-|---|---|---|
-| Peak temperature | Guided ≥ non-guided across all studies | Routinely +0.5–5°C |
-| 47°C threshold breach | Rare but documented (Barrak 2018) | High-speed guided drilling = risk |
-| Chilled saline (10°C) | Consistently lowers peak | Strongest mitigation |
-| Irrigation volume↑ | No consistent benefit | Volume alone insufficient |
-| Drill diameter/length | Modulate heat | Bigger/longer = more friction |
 
-## Clinical Implications
-- 풀가이드(full-guided) surgery 시 냉장 saline(약 10°C) irrigation 우선 고려.
-- 고속 회전(>1500 RPM)은 가이드 setting에서 위험성↑ — 800–1200 RPM 범위 + 충분한 cooling 권장.
-- Sleeve가 막힐 수 있는 후방 구치부·깊은 osteotomy에서 간헐 drilling + 외부 추가 cooling 의식적으로 적용.
-- D1 dense bone에서 효과 특히 중요 — 마찰열 절대량이 큼.
+- Most studies: more heat with guided drilling; Jeong 2013 non-significant at both depths, and most Bulloch comparisons and the 2.2 mm Frösch comparison also non-significant
+- Barrak 2018: 1500 and 2000 RPM both exceeded the necrosis threshold
+- Cooled saline (10 °C) reduced temperature
+- Suggested for fully guided drilling with metal sleeves: 400–800 RPM with cooled irrigation
+
+## Limitations
+
+- All studies in vitro or in animal bone; none in patients
+- Heterogeneous models, drills and irrigation; no meta-analysis
+- Moderate risk of bias in 8 of 11 studies
 
 ## Related Papers
 - [[implants/osteotomy-thermal/heuzeroth-2021-thermal-exposure-osteotomy-osseointegration]] — guided drilling in minipig, novel drill + PF reduces peak T below 47°C

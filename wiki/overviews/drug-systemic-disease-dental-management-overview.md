@@ -89,7 +89,7 @@ Clinical decision thresholds: HbA1c <7.0% proceed normally; 7.0–9.0% proceed w
 
 치과 외래의 전신질환 동반률은 비-치과 기관 기준 약 12% (Kim 2000 한국 일반병원), 실제 dental clinic은 고령화로 더 높을 것. 21편 paper (SR-MA 2, SR 2, narrative·guideline 6, classification·criteria 3, cohort·retrospective 5, RCT 1, consensus·position 2)를 통합한 임상 적용 4축 + 한국 마취·진정 표준화 맥락:
 
-1. **DM**: HbA1c 기반 조절도 평가 → 조절 환자는 임플란트 contraindicaion 아님, 비조절 시 OR 1.78 실패. 최신 후속 SR(Shahi 2026)이 post-2022 근거를 갱신 중.
+1. **DM**: HbA1c 기반 조절도 평가 → 조절 환자는 임플란트 contraindicaion 아님, 비조절 시 OR 1.78 실패. Shahi 2026 SR(서술적 종합, 메타분석 없음)은 HbA1c 구간별 생존율을 ≤7% 95–100%, 7–8% 92–98%, >8% 85–94%로 보고.
 2. **DDI**: 평균 65세 이상 환자 40.7% DDI 보유, 처방자 인식률 42.7%. **Epinephrine + β-blocker가 대표적 major DDI**.
 3. **Vasoconstrictor**: 1:200,000 epinephrine이 1:80,000과 진통효능 동등하면서 혈역학 안전 (Karm 2017). 임신 시 1:100,000–200,000 epinephrine만 안전 (Uritu 2025).
 4. **HbA1c 해석**: Hb 변이·빈혈·CKD에서 위양/위음 가능 (Chen 2022, Weykamp 2013).
@@ -137,7 +137,7 @@ Clinical decision thresholds: HbA1c <7.0% proceed normally; 7.0–9.0% proceed w
 - 술후 perioperative 항생제 + Chlorhexidine (CHX) 양치액이 outcome 개선
 - **조절 DM은 임플란트 contraindication 아님**
 
-[미검증] **Shahi 2026 SR** (BMC Oral Health, article-in-press) — Al-Ansari 2022 SR-MA의 직접 후속으로 post-2022 DM 임플란트 근거를 갱신. 현재 unedited 버전이라 pooled estimate는 final PDF 확정 대기 — 본 overview의 주 수치는 Al-Ansari 2022 OR 1.78을 유지하고, 정식 출판 후 재감사(re-audit) 대상. [미검증] 정량 결론은 final 버전에서 변동 가능.
+[미검증] **Shahi 2026 SR** (BMC Oral Health, article-in-press) — 임상·전임상 54편을 서술적으로 종합했고 메타분석은 불가능했다고 밝혀 pooled estimate가 없다. 보고 생존율은 HbA1c ≤7% 95–100%, 7–8% 92–98%, >8% 85–94%이며, 조절된 환자의 생존율이 비당뇨인과 비슷하다는 근거의 확실성은 낮다(GRADE). 본 overview의 주 수치는 Al-Ansari 2022 OR 1.78을 유지한다. 미편집 게재예정본이라 최종본 확인이 필요하다.
 
 [prospective/case-control] **Maftei 2021** (n=86: 45 healthy vs 41 T2DM, paired pre/post-extraction) — [[drug/systemic-disease/maftei-2021-salivary-markers-hba1c-type2-diabetes-extraction]] showed that salivary RANKL was a near-perfect non-invasive predictor of HbA1c >6.5% (AUC 0.999, cut-off 15 pg/mL), and that three months after tooth extraction HbA1c fell significantly in the DM group (7.98% → 7.62%, p=0.05) alongside a drop in TNF-α, with post-extraction total oxidant status (TOS) positively correlating with HbA1c (r=+0.777) and total antioxidant capacity (TAC) negatively (r=−0.475). Single-center case-control; associations not causality — the HbA1c drop cannot be attributed to extraction alone.
 
@@ -401,7 +401,7 @@ Papers that cite this overview but were not yet covered above.
 ### Diabetes Mellitus
 - [[implants/survival/al-ansari-2022-diabetes-mellitus-dental-implants-sr-ma]] — DM 임플란트 실패 OR 1.78 SR-MA
 - [[implants/survival/wagner-2022-diabetes-mellitus-dental-implants-sr]] — 조절 DM = 정상 동등 SR
-- [[implants/survival/shahi-2026-implant-outcomes-diabetes-mellitus-sr]] — DM implant outcome 최신 SR(2026 in-press), al-ansari 후속·정량 결과 재확인 보류
+- [[implants/survival/shahi-2026-implant-outcomes-diabetes-mellitus-sr]] — DM implant outcome 최신 SR(2026 in-press), 서술적 종합 54편, 메타분석 없음
 - [[drug/systemic-disease/maftei-2021-salivary-markers-hba1c-type2-diabetes-extraction]] — T2DM 발치 전후 타액 8종 마커·HbA1c case-control; RANKL AUC 0.999, 발치 후 HbA1c·TNF-α 유의 감소
 
 ### HbA1c 해석

@@ -16,41 +16,47 @@ tags: [antibiotic-overprescription, apical-periodontitis, endodontics, AMR, stew
 
 ## Three-line Summary
 
-SR+MA (University of Seville, Antibiotics 2024) of cross-sectional and prescribing studies quantifying antibiotic overprescription by dentists in the management of apical periodontitis across multiple countries and practice settings.
+Systematic review and meta-analysis (University of Seville, Antibiotics 2024) of 39 cross-sectional surveys estimating the percentage of dentists who say they would prescribe antibiotics in apical periodontitis (AP) and apical abscess.
 
-Pooled data show antibiotic prescription rates for apical periodontitis substantially exceed ESE/AAE guideline-indicated thresholds, which restrict antibiotics to cases with systemic involvement; endodontic/surgical management is the primary intervention.
+Pooled prescribing percentages were 25.8% (95% CI 19.2–32.3) for symptomatic AP, 31.5% (25.4–37.7) for asymptomatic AP with sinus tract, 47.7% (39.0–56.4) for acute apical abscess with no or mild symptoms, and 88.8% (86.8–90.8) for acute abscess with moderate or severe symptoms, the scenario in which antibiotics are indicated.
 
-The wide gap between professional society guidelines and real-world practice represents a significant antimicrobial resistance risk; Korean private-clinic prescribing patterns follow the same over-prescription trend identified in pooled international data.
+Endodontists prescribed more appropriately than general dentists (17.5%, 25.4%, 48.3% and 96.8%); certainty is low (GRADE) with I² of 97–99%, and the data are self-reported survey answers, not dispensing records.
 
 ## 세줄요약
 
-SR+MA(Univ Sevilla, Antibiotics 2024)로, 여러 국가의 치과의사 항생제 처방 연구를 종합하여 근첨치주염(Apical Periodontitis, AP) 치료에서 항생제 과잉처방 실태를 정량화.
+체계적 고찰·메타분석 (세비야대, Antibiotics 2024): 단면 설문 39편으로 근첨치주염 (Apical Periodontitis, AP)과 근첨농양에서 항생제를 처방하겠다고 답한 치과의사 비율을 통합.
 
-풀링 데이터는 ESE/AAE 가이드라인(전신 침범 시에만 허용)을 크게 초과하는 광범위한 항생제 처방을 보였으며, 1차 치료는 근관치료·수술이어야 한다.
+증상성 AP 25.8% (95% CI 19.2–32.3), 누공이 있는 무증상 AP 31.5% (25.4–37.7), 증상이 없거나 가벼운 급성 농양 47.7% (39.0–56.4), 항생제 적응증인 중등도 이상 증상의 급성 농양 88.8% (86.8–90.8).
 
-가이드라인과 임상 현실의 큰 괴리는 항균제 내성(Antimicrobial Resistance, AMR) 위험을 높이며, 한국 치과의원 처방 패턴도 국제 과처방 추세와 동일한 양상을 보인다.
+근관치료 전문의는 17.5%·25.4%·48.3%·96.8%로 더 적절했음; 근거 확실성은 낮고(GRADE low) I² 97–99%이며, 실제 처방 기록이 아니라 자기보고 설문이다.
 
 ## Summary
-SR+MA documenting the systematic over-prescription of antibiotics by dentists for apical periodontitis (AP). The professional society consensus (ESE, AAE) is clear: AP without systemic involvement is treated by endodontic/surgical management of the source, not by systemic antibiotics. Yet pooled prescribing rates show widespread antibiotic use across countries and practice settings.
 
-## Key Contributions
-- Quantifies overprescription specifically in the endodontic AP indication.
-- Confirms the gap between ESE/AAE guidelines and field practice.
-- Directly relevant to Korean dental practice — same pattern observed in private clinic prescribing.
+The review pooled 39 cross-sectional questionnaire studies. In situations where antibiotics are not indicated (symptomatic AP, asymptomatic AP with sinus tract, acute abscess with no or mild symptoms) about 26%, 32% and 48% of dentists would still prescribe them, while only 89% would do so when they are indicated.
 
 ## Methodology
-SR+MA of cross-sectional/prescribing studies of dentists' antibiotic choice in AP indication.
+
+- 39 cross-sectional survey studies; random-effects meta-analysis; Newcastle–Ottawa Scale; GRADE
+- Outcome: percentage of dentists prescribing antibiotics per clinical scenario
 
 ## Results
-[확인] Antibiotic prescription rate for AP exceeds guideline-indicated threshold by a wide margin in pooled data.
+
+| Scenario | All dentists (95% CI) | Endodontists |
+|---|---|---|
+| Symptomatic AP | 25.8% (19.2–32.3) | 17.5% |
+| Asymptomatic AP with sinus tract | 31.5% (25.4–37.7) | 25.4% |
+| Acute apical abscess, no/mild symptoms | 47.7% (39.0–56.4) | 48.3% |
+| Acute apical abscess, moderate/severe symptoms (antibiotics indicated) | 88.8% (86.8–90.8) | 96.8% |
 
 ## Limitations
-- Heterogeneity in study designs and prescribing definitions
-- Self-report bias in prescribing data
-- "Appropriate" indication varies slightly across guidelines
+
+- Low certainty (GRADE); I² 97–99%
+- Self-reported survey answers; 11 studies had response rates below 50%
+- 14 studies were 10 or more years old
 
 ## Clinical Implication
-For Korean dental practice: when treating symptomatic AP (or chronic AP requiring retreatment), the first-line intervention is *endodontic management* — pulp removal, irrigation, intra-canal medication, root canal obturation, or apical surgery as appropriate. Antibiotics indicated only for systemic involvement (fever, cellulitis, lymphadenopathy, swelling threatening airway, immunocompromised host) per ESE 2018 / AAE 2017 positions.
+
+Antibiotics are reserved for immunocompromised patients, systemic involvement, or progressive and spreading infection; they are not a substitute for endodontic treatment in AP without these features.
 
 ## Related Papers
 - [[drug/analgesics/di-spirito-2022-endodontic-pain-management-overview]] — endodontic pain.

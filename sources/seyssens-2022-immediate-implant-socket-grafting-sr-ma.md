@@ -8,7 +8,10 @@ category: [immediate-implant]
 pdf_path: /Users/oracleneo/llm-wiki/papers/seyssens-2022-immediate-implant-socket-grafting-sr-ma.pdf
 pdf_filename: seyssens-2022-immediate-implant-socket-grafting-sr-ma.pdf
 source_collection: external
+full_text: false
 ---
+
+abstract-only — publisher landing/abstract page, full text not retrieved
 
 ## Three-line Summary
 

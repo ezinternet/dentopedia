@@ -88,7 +88,7 @@ Jafari and colleagues (Odontology 2026) pooled the clinical efficacy of bioactiv
 ## Related Papers
 
 - [[periodontics/jasser-2021-effectiveness-beta-tricalcium-phosphate-comparison]] — parallel alloplast (β-TCP) SR+MA in the same periodontal intrabony-defect indication; older, mostly non-randomized evidence base, and it explicitly cannot rank grafts against one another.
-- [[periodontics/host-modulation/stavropoulos-2021-periodontal-regeneration-intrabony-nma]] — 30-RCT Bayesian NMA of regenerative modalities in intrabony defects; grafting/GTR/EMD all beat OFD, with no clear hierarchy among modalities — the modality-level frame this BG estimate slots into.
+- [[periodontics/host-modulation/stavropoulos-2021-periodontal-regeneration-intrabony-nma]] — 30-RCT Bayesian NMA of regenerative modalities in intrabony defects; most regenerative options beat OFD, with no clear hierarchy among modalities — the modality-level frame this BG estimate slots into.
 - [[periodontics/mahintach-2026-ha-vs-emd-intrabony-defects-sr-ma]] — another non-graft regenerative biomaterial (hyaluronic acid) SR+MA in the same surgical indication.
 - [[bone-regeneration/haugen-2026-bone-grafts-everything-you-need]] — narrative review classifying BG among alloplasts on the osteogenesis/osteoinduction/osteoconduction triad and mapping periodontal intrabony/furcation defects as an indication.
 - [[bone-regeneration/zhao-2021-bone-grafts-substitutes-dentistry-review]] — material-taxonomy review placing BG in the synthetic family and stating that synthetic substitutes satisfy only the osteoconductivity criterion, with no periodontal effect sizes.

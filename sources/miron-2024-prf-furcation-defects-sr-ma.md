@@ -15,7 +15,7 @@ text_filename: miron-2024-prf-furcation-defects-sr-ma.txt
 
 ## Why Ingested
 
-Adds furcation-specific regenerative evidence to the wiki's periodontal regeneration base. The intrabony-defect NMA [[wiki/periodontics/stavropoulos-2021-periodontal-regeneration-intrabony-nma]] ranks biologics/grafts/membranes for **intrabony** defects but leaves furcations open; this Miron 2024 SR+MA (21 RCTs, all class II furcations) fills that indication and quantifies where PRF sits versus OFD, bone graft, collagen membrane, PRP and rhBMP2. It also supplies the regenerative counterpart to the prognostic picture in [[wiki/periodontics/nibali-2016-tooth-loss-furcation-involvement-sr-ma]] (furcation-involved molars lose teeth faster) by showing which adjuncts convert class II furcations toward class I. Ingested as one of a set of Miron/Moraschini/Barootchi autologous-platelet-concentrate SR/MAs.
+Adds furcation-specific regenerative evidence to the wiki's periodontal regeneration base. The intrabony-defect NMA [[wiki/periodontics/stavropoulos-2021-periodontal-regeneration-intrabony-nma]] compares biologics/grafts/membranes for **intrabony** defects but leaves furcations open; this Miron 2024 SR+MA (21 RCTs, all class II furcations) fills that indication and quantifies where PRF sits versus OFD, bone graft, collagen membrane, PRP and rhBMP2. It also supplies the regenerative counterpart to the prognostic picture in [[wiki/periodontics/nibali-2016-tooth-loss-furcation-involvement-sr-ma]] (furcation-involved molars lose teeth faster) by showing which adjuncts convert class II furcations toward class I. Ingested as one of a set of Miron/Moraschini/Barootchi autologous-platelet-concentrate SR/MAs.
 
 ## Three-line Summary
 

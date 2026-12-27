@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Systematic review (Cureus 2024, 11 studies, 2010–2024): guided implant drilling generates significantly higher bone temperatures
+Systematic review (Cureus 2024; 11 in-vitro or animal-bone studies, 2010–2024) of bone temperature during guided versus non-guided implant drilling; no meta-analysis was possible.
 
-than non-guided osteotomy due to metal sleeves blocking irrigation, but in most reports peak temperatures
+Most studies found more heat with surgical guides, but not all comparisons were significant (Jeong 2013: p = .839 at 3 mm and .142 at 6 mm), and Barrak 2018 reported temperatures above the necrosis threshold at both 1500 and 2000 RPM.
 
-remain below the 47°C/1 min necrosis threshold when irrigation, drill geometry, and speed are appropriately managed.
+Cooled saline lowered temperature; for fully guided drilling through metal sleeves the authors suggest 400–800 RPM with cooled irrigation. No included study was in living patients.
 
 ## 세줄요약
 
-체계적 고찰 (Systematic Review, SR) (Cureus 2024, 11 studies, 2010–2024): guided implant drilling generates significantly higher bone temperatures
+체계적 고찰 (Cureus 2024; 시험관 또는 동물골 연구 11편, 2010–2024): 가이드와 비가이드 임플란트 드릴링의 골 온도 비교; 메타분석은 하지 못함.
 
-than non-guided osteotomy due to metal sleeves blocking irrigation, but in most reports peak temperatures
+대부분의 연구에서 가이드 사용 시 열이 더 났지만 모든 비교가 유의한 것은 아니며 (Jeong 2013: 3 mm p = .839, 6 mm p = .142), Barrak 2018은 1500·2000 RPM 모두에서 괴사 역치를 넘었다고 보고.
 
-remain below the 47°C/1 min necrosis threshold when irrigation, drill geometry, and speed are appropriately managed.
+차가운 식염수가 온도를 낮춤; 금속 슬리브를 쓰는 완전 가이드 드릴링에는 400–800 RPM과 냉각 관주를 제안. 환자 대상 연구는 없음.
 
 ## 1. Document Information
 - Journal: Cureus 16(9):e70216, September 2024
@@ -32,11 +32,6 @@ remain below the 47°C/1 min necrosis threshold when irrigation, drill geometry,
 - Open access (CC-BY)
 - 548 initial hits → 11 included after PRISMA screening
 
-## 2. Key Contributions
-- Synthesizes head-to-head evidence on guided vs. non-guided osteotomy heat generation.
-- Identifies the sleeve-irrigation interference mechanism as the principal driver of higher temperatures in guided surgery.
-- Catalogs modifiable factors that mitigate guided-drilling heat: irrigation temperature, drill length/diameter, drilling speed.
-
 ## 3. Methodology and Architecture
 - Databases: PubMed, EBSCOhost, Google Scholar (2010–2024).
 - MeSH terms + Boolean operators.
@@ -44,18 +39,17 @@ remain below the 47°C/1 min necrosis threshold when irrigation, drill geometry,
 - Tabulated by: bone model, drill type/RPM, diameter/depth, irrigation type/temperature, conclusion.
 
 ## 4. Key Results and Benchmarks
-- Across studies: guided drilling temperature > non-guided drilling, by ~1°C to clinically meaningful margins depending on protocol.
-- Most studies: peak temperatures stayed below 47°C necrosis threshold.
-- Exception: Barrak 2018 — both 1500 and 2000 RPM under guided setting exceeded necrotic threshold.
-- Cooled saline (10°C) consistently reduces peak temperature regardless of guided/non-guided technique.
-- Irrigation volume increase did not always translate to lower temperature.
-- Drill diameter, length, speed, and irrigation temperature all modulate the guided heat penalty.
+
+- Most studies: more heat with guided drilling; Jeong 2013 non-significant at both depths, and most Bulloch comparisons and the 2.2 mm Frösch comparison also non-significant
+- Barrak 2018: 1500 and 2000 RPM both exceeded the necrosis threshold
+- Cooled saline (10 °C) reduced temperature
+- Suggested for fully guided drilling with metal sleeves: 400–800 RPM with cooled irrigation
 
 ## 5. Limitations and Future Work
-- No meta-analysis due to study heterogeneity.
-- All in vitro / ex vivo (bovine ribs, polyurethane foam, pig ribs, synthetic blocks) — no in vivo or RCT in humans.
-- Guide sleeve geometry, material, and irrigation type heterogeneous across studies.
-- Future: standardized comparison protocols; in vivo validation; engineered sleeves that permit better coolant flow.
+
+- All studies in vitro or in animal bone; none in patients
+- Heterogeneous models, drills and irrigation; no meta-analysis
+- Moderate risk of bias in 8 of 11 studies
 
 ## 6. Related Work
 - Eriksson & Albrektsson — 47°C/1 min necrosis threshold.

@@ -47,10 +47,10 @@ In vitro bovine rib (type-IV bone mimic), 160 specimens, 4 RBH × 4 Straumann ma
 ## Clinical Relevance
 - For sinus lift cases with RBH 6–9 mm, **tapered/apically-condensing macro-design** preferred to maximize placement ISQ
 - Below 4 mm RBH (LSA range): macro-design effect smaller; bone graft consolidation determines later ISQ
-- Combine with [[sinus-lift/transcrestal/sirinirund-2025-minimally-invasive-sinus-augmentation-review]]: RBH ≥5 mm → VSA; <5 mm → LSA
+- Combine with [[sinus-lift/transcrestal/sirinirund-2025-minimally-invasive-sinus-augmentation-review]]: technique inventory only; that review does not test an RBH cut-off for choosing VSA or LSA
 
 ## Related Papers
 - [[implants/isq/sennerby-2008-implant-stability-resonance-frequency-analysis]] — ISQ determined by bone quality + BIC + exposed length
 - [[implants/isq/di-stefano-2021-stability-dental-implants-cortical-bone]] — cortical thickness ↔ ISQ
 - [[sinus-lift/lateral/ramirez-fernandez-2017-implant-stability-biological-hydroxyapatites-sinus]] — clinical ISQ trajectory after sinus lift
-- [[sinus-lift/transcrestal/sirinirund-2025-minimally-invasive-sinus-augmentation-review]] — RBH threshold for technique choice
+- [[sinus-lift/transcrestal/sirinirund-2025-minimally-invasive-sinus-augmentation-review]] — minimally invasive technique inventory (no tested RBH threshold)

@@ -28,7 +28,7 @@ source_wiki:
 > - Type IV 보정 수단: 친수성/생체활성 표면이 안정성 딥 (stability dip) 제거 (Canullo 2024), 골밀도화 (Osseodensification, OD)가 Type IV에서 ISQ 상승 최대 (Fontes-Pereira 2023).
 > - 표면처리의 역할: "임계값 자체가 내려간다"가 아니라 "임계값 도달 속도가 빨라진다"가 정확. OD의 ISQ 우위는 일반식립에서 일시적 (3개월에 소멸)이나, 상악동거상 동시식립에서는 확실 (Starch-Jensen 2025 SR+MA).
 > - 안정성 딥: 1차 (기계적) 안정성과 2차 (생물학적) 안정성 사이 2–4주 하락 구간. 즉시부하 Brånemark에서 ISQ 70.4→66.4(30일)→68.8(90일) 딥-회복이 전향적으로 문서화됨 (Balshi 2005, n=344). ISQ 값 자체는 상악과 연질골에서 더 낮음. 전통 SLA·D3/D4 골에서 명확하나 생체활성 나노표면·친수성 표면에서는 거의 없음. 식립시 단일값보다 2–4주 후속 공진주파수분석 (RFA)이 더 신뢰성 높음.
-> - 거시디자인(macro-design) 보강 (2025–2026 RCT 3편): 테이퍼·깊은 thread는 삽입토크(IT)는 올려도 ISQ를 올린다는 보장 없음 — BLX(테이퍼) IT 우세에도 6주 ISQ는 BL(원통형)이 더 높음(Charoenniwassakul 2025), thread depth↑는 종단 ISQ·MBL 동등에 정확도만 악화(Kwon 2026); 단 즉시부하 3년 추적은 테이퍼가 복합 실패 더 적음(Song 2026). 고-IT를 ISQ 대용으로 쓰지 말 것.
+> - 거시디자인(macro-design) 보강 (2025–2026 RCT 3편): 테이퍼·깊은 thread는 삽입토크(IT)는 올려도 ISQ를 올린다는 보장 없음 — BLX(테이퍼) IT 우세에도 6주 ISQ는 BL(원통형)이 더 높음(Charoenniwassakul 2025), thread depth↑는 종단 ISQ·골높이 유의차 없이 각도 정확도만 악화(Kwon 2026); 단 즉시부하 3년 추적은 테이퍼가 복합 실패 더 적음(Song 2026). 고-IT를 ISQ 대용으로 쓰지 말 것.
 > - 표면처리 신근거 (2022·2025): UV-PF 임상 SR+MA(Lang 2022)가 골유착 속도지수(OSI) MD=+2.13으로 "도달 속도 가속"을 정량 확증(절대 ISQ·MBL pooled은 비유의); SLA vs SLActive 직접 비교 RCT(Vílchez 2025)는 ISQ 궤적·12개월 MBL 동등 → 친수성 ISQ 효과는 D3/D4·가속부하 한정.
 > - 신선 발치와: ISQ가 인공적으로 낮음 (~57 vs 치유골 ~72, Bavetta 2019) → IT 값 (ITV) ≥35 Ncm을 1차 기준으로.
 > - ISQ 예측인자 (Huang 2017, 557 임플란트 다변량 회귀): T1 ISQ의 일반 예측인자는 **골이식 필요 여부**(계수 −4~−5), T2 ISQ의 일반 예측인자는 **임플란트 직경**(계수 +3.4~+4.2). 길이·성별·연령·골질·치유 단계는 T2에 유의하지 않음. 직경 ≥5mm가 2차 안정성을 확보하는 설계 근거.
@@ -95,7 +95,7 @@ Oh & Chang (2008, in-vivo, 한국 임상 가이드) 는 부하 시기를 다음�
 | Confidence | 출처 | n | 결론 | 임계값 |
 |---|---|---|---|---|
 | **sr+ma** | [[implants/isq/tisci-2026-isq-it-mbl-survival-sr-ma]] | 48 studies (20 quant) | ISQ는 1차 안정성 보조 지표; 단독으로 MBL·생존 예측 부족 | ISQ–IT r=0.44, I²>90% |
-| **sr+ma** | [[implants/rosa-2024-do-dental-implants-bone-types]] | 49 studies, 29,905 implants | 골질이 ISQ·생존 결정; type IV 실패 RR 1.92 | D1 72–80, D4 58–65 |
+| **sr+ma** | [[implants/rosa-2024-do-dental-implants-bone-types]] | 49 studies, 29,905 implants | type IV 실패 RR 1.92 (대 type I) | ISQ는 고찰에서 3개 연구를 인용한 값: type I 72–80, IV 58–65 (통합값 아님) |
 | **sr** | [[implants/isq/di-stefano-2021-stability-dental-implants-cortical-bone]] | 13 studies | 피질골 두께 → ISQ 양의 상관 (r=0.84) | 양측피질고정 최고 |
 | **sr** | [[implants/isq/al-juboori-2024-cortical-thickness-implant-stability-sr]] | SR | 6편·418개: 두꺼운 피질골 → **1차 안정성** 향상(주로 삽입 토크); ISQ 상관은 식립·추적 모두 비유의; 2차 안정성은 가능성만 제시 | 피질 두께로 ISQ를 예측하지 말 것 |
 | **prospective(n=19)** | [[implants/isq/chatvaratthana-2017-cortical-bone-crestal-buccolingual-isq]] | 19 implants (Conelog, posterior) | **치조정 피질골 두께 r=0.885**로 ISQ의 단일 최강 예측인자; 3mm 깊이만 유의, 6·9mm 무관; 해면골 무상관 | 3mm 이내 피질골 지배 |
@@ -117,18 +117,18 @@ Oh & Chang (2008, in-vivo, 한국 임상 가이드) 는 부하 시기를 다음�
 | **prospective(n=48)** | [[implants/isq/andreatta-2020-simplified-loading-protocol-neoss-1year]] | **IT >40 Ncm → 6–8주 부하 가능 (ISQ trajectory 무관)** | 96% 달성, 0 실패 |
 | **rct(n=100)** | [[implants/isq/konuklu-2026-five-osteotomy-protocols-isq-rct]] | 모든 군 baseline ISQ>80, IT>30 Ncm; 300rpm 중속 드릴링이 3개월 ISQ 최고 | T4 ISQ p<0.05 |
 | **rct(n=85, BLX vs BL)** | [[implants/isq/charoenniwassakul-2025-implant-design-stability-early-healing-rct]] | 테이퍼(BLX) IT 우세(42.4 vs 30.6 Ncm)지만 **6주 ISQ는 원통형(BL)이 더 높음**(75.2 vs 72.2, p=0.02) — IT↑이 ISQ↑를 보장하지 않음 | 6주 dense RFA |
-| **rct(n=54, thread depth)** | [[implants/isq/kwon-2026-thread-depth-guided-immediate-implant-isq-rct]] | 깊은 thread depth → IT↑(≥40Ncm 비율↑)이나 **종단 ISQ·12개월 MBL 동등**, 오히려 각도편차↑(p=0.029, 하악 대구치 최악) | 즉시식립 가이드 |
+| **rct(n=54, thread depth)** | [[implants/isq/kwon-2026-thread-depth-guided-immediate-implant-isq-rct]] | 깊은 thread depth → IT 수치상 높으나 비유의(p=0.062; ≥40 Ncm 14/18 대 12/18 대 8/18), **종단 ISQ·12개월 골높이 유의차 없음**, 오히려 각도편차↑(p=0.029, 하악 대구치 최악) | 즉시식립 가이드 |
 | **rct(n=28, 61임플란트, 3yr)** | [[implants/isq/song-2026-tapered-straight-implants-immediate-loading-3year]] | 테이퍼 self-tapping이 즉시부하 복합 실패 현저히 적음(4 vs 13), 환자단위 생존 95.8 vs 78.3%(NS); MBL <1mm 동등 | 구치부 즉시부하 |
 | **retrospective(n=41)** | [[implants/isq/bavetta-2019-insertion-torque-isq-immediate-loading-extraction-socket]] | **신선 발치와에서 ISQ 단독 부족; ITV ≥35 Ncm 우선** | 발치와 ISQ 57.6 vs 치유골 72.9 |
 | **prospective** | [[implants/isq/lee-2011-isq-loading-protocol-prediction]] | ISQ ≥65 at placement → 조기/즉시부하 예측 가능 | 5개월, IT–ISQ 상관 확인 |
 
 **합성 결론** [확인]: **즉시부하는 ISQ ≥70 + IT ≥35 Ncm 양조건 충족 시 안전.** ISQ ≥65 만으로도 조기부하 후보지만 IT 보조 필수. 신선 발치와에서는 ISQ가 인공적으로 낮게 나오므로 ITV를 1차 기준으로.
 
-**macro-design 보강** [확인 — 2026 RCT 3편]: **테이퍼·깊은 thread 같은 거시디자인은 IT를 올리지만 ISQ를 올린다는 보장은 없다.** BLX(테이퍼)는 IT 우세에도 6주 ISQ는 BL(원통형)보다 낮았고(Monje/Charoenniwassakul 2025), thread depth를 깊게 해도 종단 ISQ·MBL은 동등하며 위치 정확도만 악화됐다(Kwon 2026). 이는 ISQ–IT가 r=0.44로 비교 불가하다는 Tisci 2026 SR+MA를 임상 RCT 수준에서 재확인 — **고-IT를 ISQ 대용으로 쓰지 말 것**. 단 테이퍼는 즉시부하 3년 추적에서 복합 실패가 더 적어(Song 2026), 1차 안정성 확보·즉시부하 시나리오에서는 여전히 유리.
+**macro-design 보강** [확인 — 2026 RCT 3편]: **테이퍼·깊은 thread 같은 거시디자인은 IT를 올리지만 ISQ를 올린다는 보장은 없다.** BLX(테이퍼)는 IT 우세에도 6주 ISQ는 BL(원통형)보다 낮았고(Monje/Charoenniwassakul 2025), thread depth를 깊게 해도 종단 ISQ·골높이에 유의차가 없었고 위치 정확도만 악화됐다(Kwon 2026). 이는 ISQ–IT가 r=0.44로 비교 불가하다는 Tisci 2026 SR+MA를 임상 RCT 수준에서 재확인 — **고-IT를 ISQ 대용으로 쓰지 말 것**. 단 테이퍼는 즉시부하 3년 추적에서 복합 실패가 더 적어(Song 2026), 1차 안정성 확보·즉시부하 시나리오에서는 여전히 유리.
 
 ### 2.3 골질별 ISQ 기준값 (Bone Quality-Specific)
 
-Lekholm-Zarb 분류 기반. [[implants/rosa-2024-do-dental-implants-bone-types]] 에서 발췌, [[implants/isq/bavetta-2024-isq-osstell-osseo-device-comparison]] prospective 데이터로 보강.
+Lekholm-Zarb 분류 기반. [[implants/rosa-2024-do-dental-implants-bone-types]] 의 고찰이 인용한 3개 연구(Barewal·Andersson·Sennerby) 값으로 통합 추정치가 아님, [[implants/isq/bavetta-2024-isq-osstell-osseo-device-comparison]] prospective 데이터로 보강.
 
 | 골질 (Lekholm-Zarb) | 부위 | ISQ 평균 범위 | 부하 결정 권고 |
 |---|---|---|---|
@@ -230,7 +230,7 @@ CBCT 치조정 피질골 두께 평가  ← Chatvaratthana 2017 prospective
 └─ IT <25 Ncm: 지연부하 (12주 이상)
 
 주의: 발치와 ISQ는 인공적으로 낮음 (~57 vs 치유골 ~72) — Bavetta 2019
-경조직+연조직 이식 동반 시 ISQ 향상 + 심미 결과 우수 — Rondone 2024 SR+MA
+경조직+연조직 이식: 협측 골 두께·점막 수준은 유리, PES 차이 없음, ISQ는 이식재 간 비교뿐이며 차이 없음 — Rondone 2024 SR+MA
 ```
 
 근거: Bavetta 2019 (retrospective) · Rondone 2024 (SR+MA) · Balshi 2005 (prospective n=344): 즉시부하 30일 stability dip 최저점 → 첫 2개월은 건드리지 않는 치유 권장(저자 제안), 상악·연질골에서 ISQ 자체가 낮음

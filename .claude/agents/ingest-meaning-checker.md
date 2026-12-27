@@ -23,8 +23,11 @@ Input (from the caller): the original (`papers/{stem}.pdf` or `.txt`), the sourc
 - overstatement: causation from observational data, one study's figure generalised, a subgroup result stated for all, a safety claim the paper never reports
 - anything not in the original that is not marked `[inference]`/`[추론]` or `[calc]`/`[계산]`
 - English and Korean summaries saying different things
+- omission: the primary outcome, the main limitation, or a harm / opposite-direction result left out so that a clinician would be misled
+- the original contradicting itself (abstract vs table, text vs figure): follow the table or Results, and report it as `SOURCE-CONFLICT`, not as a page error, unless the page picked the side the data do not support
 
 ## Report (do not edit any file)
-One row per problem: `ERROR|OVERSTATED` · file and line · page says · original says (verbatim quote + page or table number).
+One row per problem: `ERROR|OVERSTATED|OMISSION|SOURCE-CONFLICT` · severity · file and line · page says · original says (verbatim quote + page or table number).
+Severity: `HIGH` = would change a clinical decision or reverses / invents a main result; `MID` = a wrong or misattributed finding, number, design or author that a reader would repeat; `LOW` = wording, metadata, a detail that changes nothing. Do not raise a row to fill the list.
 Do not list claims that match. If you could not check something (unreadable table, figure-only value), list it under `UNCHECKED`.
-Last line, exactly: `VERDICT: PASS` (no ERROR) or `VERDICT: FAIL` — then `errors=N overstated=N unchecked=N`.
+Last line, exactly: `VERDICT: PASS` (no ERROR) or `VERDICT: FAIL` — then `errors=N overstated=N omissions=N unchecked=N high=N mid=N low=N`.

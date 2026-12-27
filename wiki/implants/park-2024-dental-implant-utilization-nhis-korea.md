@@ -15,31 +15,34 @@ tags: []
 
 ## Three-line Summary
 
-Retrospective analysis of Korean NHIS Health Checkup Cohort (n=63,880, age 75 at baseline) examining claimed dental implant utilization rates across three national insurance coverage phases using the Anderson behavioral model and fully-adjusted logistic regression.
+Analysis of the Korean NHIS Health Checkup Cohort (n = 63,880) comparing claimed dental implant use across three phases of insurance coverage with the Andersen behavioral model.
 
-Utilization rose from 3.4% (Phase 1) to 6.3% (Phase 2) to 7.0% (Phase 3); higher coverage phase conferred ~1.9× implant odds, and patients attending annual oral examinations were ~2× more likely to receive an implant.
+Use rose from 3.4% to 6.3% to 7.0%; in the fully adjusted model a later phase (about 1.9 times) and an annual oral examination (OR 2.019) were associated with implant use, while region (OR 1.067, p = .067) and insurance type were not significant.
 
-Significant regional, insurance-type, and disability disparities observed in early phases attenuated by Phase 3, suggesting coverage expansion progressively reduced access inequities — with implications for dental policy.
+Disparities did not shrink steadily: some widened from Phase 1 to Phase 2, and the income gap was still significant in Phase 3 (5.2% versus 7.8%); the model explains little variance (R² 2.5%) and cannot isolate the effect of coverage.
 
 ## 세줄요약
 
-국민건강보험공단(National Health Insurance Service, NHIS) 건강검진 코호트 후향 분석(n=63,880, 75세 기준) — 안더슨 행동모델(Anderson Behavioral Model) 기반 3단계 급여 시행 시기별 임플란트 청구 이용률 비교.
+국민건강보험공단 건강검진 코호트 (n = 63,880) 분석: 앤더슨 행동모델로 보험 급여 3단계별 임플란트 청구 이용률 비교.
 
-이용률 Phase 1 3.4% → Phase 2 6.3% → Phase 3 7.0%로 지속 상승; 후기 Phase 적용 환자의 임플란트 시술 오즈(Odds) 약 1.9배↑; 연 1회 구강검진 수진자 임플란트 시술 가능성 약 2배↑.
+이용률은 3.4%, 6.3%, 7.0%로 증가; 보정 모형에서 후기 단계 (약 1.9배)와 연간 구강검진 (OR 2.019)이 이용과 연관됐고, 지역 (OR 1.067, p = .067)과 보험 종류는 유의하지 않음.
 
-초기 Phase에서 유의했던 지역·보험종류·장애 격차가 Phase 3에서 감소(p>0.05) → 급여 확대가 접근 불평등을 완화하는 정책적 근거; 단일 연령(75세) 코호트·청구 자료 한계 있음.
+격차가 꾸준히 줄지는 않았음: 일부는 1단계에서 2단계로 가며 커졌고 소득 격차는 3단계에도 유의함 (5.2% 대 7.8%); 설명력이 낮아 (R² 2.5%) 급여 확대의 효과라고 단정할 수 없음.
 
 ## Summary
-Population-level analysis of claimed dental implant utilization in South Korea using NHIS Health Checkup Cohort. Anderson behavioral model applied. Subjects: 63,880 (covered since 2014, age 75 baseline).
 
-## Key Contributions
-Quantifies how Korean NHIS implant coverage has shifted utilization patterns over phases and which patient factors (region, insurance type, disability, oral exam habit) predict use — directly informs policy.
+Claimed implant use rose across the three coverage phases. Regional, insurance-type and disability differences were not significant in Phase 3 by crude comparison, but income differences persisted.
 
 ## Methodology
 Retrospective analysis of NHIS claims. Three coverage phases compared. Fully-adjusted logistic regression on demographic/access variables.
 
 ## Results
-Utilization rose 3.4% → 6.3% → 7.0% across phases. Significant regional/insurance/disability differences in early phases (p<0.05) — attenuated by Phase 3 (p>0.05). Higher phase: implant odds 1.9×. Annual oral exam attenders: 2× more likely to receive implant.
+
+- Use: 3.4% (Phase 1), 6.3% (Phase 2), 7.0% (Phase 3)
+- Fully adjusted: later phase about 1.9 times; annual oral examination OR 2.019 (1.767–2.307); no disability OR 1.177 (p = .001)
+- Not significant after adjustment: region OR 1.067 (p = .067) and insurance type
+- Insurance type by phase: p = .562, < .001, .909
+- Income gap in Phase 3 still significant (5.2% versus 7.8%)
 
 ## Limitations
 Single-cohort age (75); administrative-claims data does not capture clinical case selection. Policy environment changes confound time-trend interpretation.

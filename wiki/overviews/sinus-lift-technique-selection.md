@@ -177,7 +177,7 @@ CBCT RBH 측정
 | Confidence | 출처 | RBH 권고 | n |
 |---|---|---|---|
 | **narrative-review (foundational)** | [[sinus-lift/lateral/starch-jensen-2017-sinus-floor-augmentation-treatment-modalities]] | LSA <5mm, VSA/osteotome 5–8mm | — |
-| **sr (n=36 studies)** | [[sinus-lift/transcrestal/sirinirund-2025-minimally-invasive-sinus-augmentation-review]] | ≥5mm = VSA, <5mm = LSA | 2,732 MSFA |
+| **sr (n=36 studies)** | [[sinus-lift/transcrestal/sirinirund-2025-minimally-invasive-sinus-augmentation-review]] | 최소침습 VSA·LSA 모두 충분한 거상(술식별 결과 없음); 5mm는 서론의 유병률 자료로 선택 기준 아님 | 2,732 MSFA |
 | **sr (25-year scoping)** | [[sinus-lift/transcrestal/decker-2024-clinical-radiographic-transcrestal-sinus-augmentation]] | TSFE 4 modalities, 5년 추적 | 37 papers |
 | **prospective(n=16)** | [[sinus-lift/transcrestal/shalash-2023-crestal-sinus-elevation-densah-oblique]] | RBH 4–7mm에서 OD-TSFE 가능; 거상 4.42mm | 1년 100% |
 | **case-report** | [[sinus-lift/transcrestal/liu-2018-endoscopically-controlled-flapless-transcrestal-sinus]] | RBH 3.5mm에서도 내시경 보조 TSFE 가능 (특수기법) | ISQ 8주 72.6·12주 76.6 (식립 당일 미보고) |
@@ -355,7 +355,7 @@ Molnar 2022는 골개(bone lid) 계열을 콜라겐 막과 무작위로 직접 �
 
 | 임상 결정 | 강한 결론 (sr+ma·sr·rct) | 보조 근거 (prospective·narrative) | 미해결 영역 |
 |---|---|---|---|
-| RBH 기준 술식 선택 | 5mm = 결정 임계값 (Sirinirund 2025 SR n=2,732); **직접 vs 간접 head-to-head 생존율 무차이 96.9% vs 97.0%** (Shah 2022 SR+MA, 17편/1,259개); **장기 생존 >97% 재확인** (Derbishi 2026 SR+MA; 경치조골 실패 적음은 환자선택 편향) | OD로 4mm까지 TSFE 가능 (Shalash 2023) | 3–4mm 회색지대 RCT |
+| RBH 기준 술식 선택 | 5mm는 관용적 기준(Sirinirund 2025는 이 기준을 검증하지 않음); **직접 vs 간접 head-to-head 생존율 무차이 96.9% vs 97.0%** (Shah 2022 SR+MA, 17편/1,259개); **장기 생존 >97% 재확인** (Derbishi 2026 SR+MA; 경치조골 실패 적음은 환자선택 편향) | OD로 4mm까지 TSFE 가능 (Shalash 2023) | 3–4mm 회색지대 RCT |
 | TSFE 술기 선택 | **OD > 오스테오톰** (Starch-Jensen 2025 SR+MA) | 풍선·수압·내시경 = 모두 유효 (Sirinirund 2025) | OD vs 풍선 직접 비교 |
 | 이식재 종류 | **모두 동등** (Del Fabbro 2025 SR; Jelusic 2014) | 결정화도↑ → ISQ 회복 빠름 | 장기(>5년) 데이터 |
 | 차폐막 사용 | **루틴 사용 근거 없음** (Starch-Jensen 2019 SR+MA, RCT-only); 4.3년 CBCT 코호트도 무차이 (Park 2024) | ~~Wallace 2003 메타회귀는 반대(막 피개→생존율↑)였으나 RCT-only 재검증에서 미재현~~ — 근거 반전 사례 | — |

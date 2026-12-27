@@ -10,8 +10,11 @@ evidence_level: sr
 pdf_path: /Users/oracleneo/llm-wiki/papers/laumbacher-2021-zirconia-prosthetic-restorations-long-term-sr.pdf
 pdf_filename: laumbacher-2021-zirconia-prosthetic-restorations-long-term-sr.pdf
 source_collection: external
+full_text: false
 tags: [zirconia, crown, FDP, chipping, veneering, monolithic, implant, survival-rate, long-term]
 ---
+
+abstract-only — publisher landing/abstract page, full text not retrieved
 
 ## Three-line Summary
 
@@ -19,7 +22,7 @@ Overview of 38 systematic reviews (~10,000 zirconia restorations, 2006–2021) c
 
 5-year survival was satisfactory across all restoration types (tooth-supported SC 91.2–95.9%; implant-supported SC 97.1–97.6%; FDPs 89.4–100%); chipping of the veneering ceramic was the most frequent technical complication.
 
-Monolithic zirconia design addresses the dominant chipping problem; the long-term effect of hard zirconia on the masticatory system and opposing dentition remains insufficiently studied.
+The authors say chipping could be overcome by adapted design or monolithic restorations, but reviews of clinical studies on this are rare; the long-term effect of hard zirconia on the masticatory system and opposing dentition remains insufficiently studied.
 
 ## 세줄요약
 
@@ -27,14 +30,14 @@ Monolithic zirconia design addresses the dominant chipping problem; the long-ter
 
 5년 생존율 전반적으로 양호(치아지지 단관 91.2–95.9%, 임플란트지지 단관 97.1–97.6%, FDP 89.4–100%); 베니어 도재 치핑이 가장 흔한 기술적 합병증.
 
-모놀리식 디자인으로 치핑 문제 해결 가능하나, 단단한 지르코니아가 교합계·대합치에 미치는 장기 영향은 여전히 불명확.
+저자들은 설계 조정이나 모놀리식 수복으로 치핑을 극복할 수 있다고 보지만 이를 다룬 임상 문헌고찰은 드물며, 단단한 지르코니아가 교합계·대합치에 미치는 장기 영향은 여전히 불명확.
 
 ## Summary
-An overview (summary) of 38 systematic reviews encompassing approximately 10,000 zirconia-based prosthodontic restorations, covering both tooth-supported (TS) and implant-supported (IS) single crowns (SCs) and fixed dental prostheses (FDPs). Five-year survival rates were satisfactory across all restoration types. **Chipping of the veneering ceramic** was the most frequent technical complication, followed by framework fracture and loss of retention. The authors conclude that chipping can be overcome by adapted design or monolithic fabrication, though clinical systematic reviews on monolithic zirconia specifically were rare at time of publication. The impact of wear-resistant zirconia on the masticatory system (TMJ, opposing teeth) remains unclear.
+An overview (summary) of 38 systematic reviews encompassing approximately 10,000 zirconia-based prosthodontic restorations, covering both tooth-supported (TS) and implant-supported (IS) single crowns (SCs) and fixed dental prostheses (FDPs). Five-year survival rates were satisfactory across all restoration types. **Chipping of the veneering ceramic** was the most frequent technical complication, followed by framework fracture and loss of retention. The authors conclude that chipping could be overcome by adapted design or monolithic fabrication, though clinical systematic reviews on monolithic zirconia specifically were rare at time of publication. The impact of wear-resistant zirconia on the masticatory system (TMJ, opposing teeth) remains unclear.
 
 ## Key Contributions
 - Synthesizes evidence from 38 SRs (2006–2021) into a single overview for all zirconia restoration types
-- Identifies chipping as the dominant technical complication — and confirms that monolithic design addresses this
+- Identifies chipping as the dominant technical complication ; monolithic design is proposed as a remedy but rarely tested in reviewed clinical studies
 - Raises an important unanswered question: long-term effects of hard zirconia on the masticatory system
 - Notes that bruxism patients are insufficiently studied in the literature
 - Highest interrater reliability for study selection (Cohen's kappa = 0.917)

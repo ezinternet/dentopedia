@@ -35,7 +35,7 @@ Stage 1 (Access): TEC standard for normal anatomy; MIA is conditionally attracti
 
 근관치료 정립 프로토콜 5단계: ①TEC 직선접근(표준) → ②보존적 NiTi 형성(세정 접근로 확보, 기구는 벽의 10–80% 미준비; 해부학적 근단 개통성 유지) → ③EAL 기반 작업장 측정(진단 종속: 전치 −0.85mm·구치 −0.70mm; 괴사+AP는 근첨 근접) → ④NaOCl+PUI+EDTA 세정(활성화 필수, CNI 단독 금지) → ⑤AC까지 dense 충전(extrusion 없음, 기법은 장기 동등).
 
-최종 보철 밀폐가 주요 예후 인자(Llena 2020); 충전 기법은 3년 이후 차이 소멸(Mushtaq 2026); 단회치료로 충분(단회 ≥ 다회; Wong 2015 RCT, Rossi-Fedele 2023 SR+MA).
+최종 보철 밀폐가 주요 예후 인자(Llena 2020); 충전 기법은 3년 이후 차이 소멸(Mushtaq 2026); 다회 내원 우위의 근거 없음(Wong 2015 RCT; Rossi-Fedele 2023의 단회 우위 RR 1.10은 한 편을 빼면 비유의).
 
 ## Thesis
 
@@ -182,7 +182,7 @@ crown ←───────────────────────�
 
 | 세정액 | 역할 | 비고 |
 |---|---|---|
-| **NaOCl 1–6%** | 유기질 용해 + 항균 | 농도 간 임상 차이 없음 (Rossi-Fedele 2023); 단독 사용 시 무기질 제거 불가 |
+| **NaOCl 1–6%** | 유기질 용해 + 항균 | 농도 간 유의차 없음, 근거는 1편뿐 (Rossi-Fedele 2023); 단독 사용 시 무기질 제거 불가 |
 | **EDTA 17%** | 도말층·무기질 제거 (표준) | 성장인자 방출 최우수 (Fortea 2024) |
 | **HEDP 9–18%** | NaOCl과 양립 킬레이트제 | smear 형성 자체 예방 |
 | **7% 말레산** | 근첨 도말층 제거 우위 | 1–3분 한정 (침식 제한; Rao 2025) |
@@ -198,7 +198,7 @@ crown ←───────────────────────�
 | **TAPC / 나노** | 48–72h 통증 완화 | 빠른 진통 |
 | **Ledermix** | 급성 통증 | 최속 진통 |
 
-> 내원간 약제는 농양·대형병소·재치료(E. faecalis 의심)에 **선택적** — 단회치료로 충분 (Wong 2015, Rossi-Fedele 2023).
+> 내원간 약제는 농양·대형병소·재치료(E. faecalis 의심)에 **선택적** — 다회 내원 우위의 근거 없음 (Wong 2015, Rossi-Fedele 2023).
 
 #### 4-4. 임상 세정 프로토콜 (10단계)
 
@@ -307,7 +307,7 @@ Mushtaq 2026 (SR+MA, **84편·11,965표본**): 기법 간 유의한 차이는 **
 | 항목 | 근거 |
 |---|---|
 | 단회 vs 다회 **성공률 유의차 없음** (88.9% vs 87.4%, p=0.729) | [[endodontics/irrigation/wong-2015-treatment-outcomes-single-visit-versus]] (RCT, n=220) |
-| 단회가 Ca(OH)₂ 다회보다 **방사선 치유 소폭 우위** (RR 1.10) | [[endodontics/irrigation/rossi-fedele-2023-irrigation-dressing-apical-periodontitis-sr-ma]] (SR+MA) |
+| 단회가 Ca(OH)₂ 다회보다 **방사선 치유 소폭 우위** (RR 1.10; 3편, 한 편을 빼면 비유의) | [[endodontics/irrigation/rossi-fedele-2023-irrigation-dressing-apical-periodontitis-sr-ma]] (SR+MA) |
 | 내원간 약제는 선택적 — 농양·대형병소·재치료에 한정 | Ardila 2026, Shunmugavelu 2025 |
 
 ---

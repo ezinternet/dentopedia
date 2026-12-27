@@ -71,7 +71,7 @@ Most common shared limitations across the 20 included SRs: survival/success defi
 
 ## Related Papers
 
-- [[endodontics/regenerative/panda-2022-regenerative-apexification-immature-teeth-sr-ma]] — individual SR+MA showing RET > apexification for root length/dentin wall thickness; consistent with this umbrella review's discussion of RET's "near-exclusive" advantage on those two parameters.
+- [[endodontics/regenerative/panda-2022-regenerative-apexification-immature-teeth-sr-ma]] — individual SR+MA in which the root-length difference was not significant (I² 98%) and wall thickness was not pooled; it does not confirm the "near-exclusive" RET advantage discussed in this umbrella review.
 - [[endodontics/regenerative/torabinejad-2017-ret-mta-apical-plug-sr-ma]] — earlier SR+MA (survival/success only, no root-development endpoints); exemplifies the type of individual SR this umbrella review pools and quality-grades.
 - [[endodontics/regenerative/stefanidou-2024-revitalization-apexification-immature-sr-ma]] — independent, later SR+MA reinforcing the same root-development superiority pattern; postdates this umbrella review, so not itself among the 20 pooled SRs but corroborates its discussion.
 - [[endodontics/regenerative/wei-2022-regenerative-endodontic-expert-consensus]] — expert consensus perspective on RET indications/protocol, complementary to this review's evidence-quality focus.

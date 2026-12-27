@@ -7,27 +7,40 @@ category: [dental-materials/zirconia]
 pdf_path: /Users/oracleneo/llm-wiki/papers/steiner-2024-zirconia-conditioning-glazing-enamel-wear.pdf
 pdf_filename: steiner-2024-zirconia-conditioning-glazing-enamel-wear.pdf
 source_collection: external
+full_text: false
 ---
+
+abstract-only — publisher landing/abstract page, full text not retrieved
 
 ## Three-line Summary
 
-Clin Oral Investig 2024;28:128: 6 groups 3Y-TZP (glazed on rough/sintered/polished, unglazed polished/106μm/46μm), 10,000 cycles — only polishing prevents wear
+In vitro chewing simulation (60 3Y-TZP specimens in six groups of 10; extracted molars as antagonists; 10,000 cycles, 49 N) on how the zirconia surface before glazing affects enamel wear.
 
-glazing over rough surface does NOT mitigate wear
+Antagonist volume loss was lowest with polishing alone (0.4 ± 0.2 mm³), followed by glazed polished (1.4 ± 0.5), natural enamel control (1.6 ± 0.7) and 46-µm-finished (1.7 ± 0.6); glazed as-sintered (3.5 ± 0.9), glazed 106-µm-finished (3.8 ± 1.1) and unglazed 106-µm-finished zirconia (4.6 ± 2.5) wore more.
 
-polishing alone = least antagonist volume loss (0.4mm³).
+The surface under the glaze influences wear: polishing before glazing gave acceptable wear, but polishing alone performed better.
 
 ## 세줄요약
 
-Clin Oral Investig 2024;28:128: 6 groups 3Y-TZP (glazed on rough/sintered/polished, unglazed polished/106μm/46μm), 10,000 cycles — only polishing prevents wear
+글레이징 전 지르코니아 표면 상태가 대합 법랑질 마모에 미치는 영향을 본 체외 저작 시뮬레이션(3Y-TZP 시편 60개, 6군×10개, 발치 대구치 대합, 10,000회, 49 N).
 
-glazing over rough surface does NOT mitigate wear
+대합치 부피 손실은 연마 단독(0.4 ± 0.2 mm³)이 가장 적었고, 연마 후 글레이징 1.4 ± 0.5, 자연 법랑질 대조군 1.6 ± 0.7, 46 µm 버 마감 1.7 ± 0.6 순이었다. 소결면 글레이징 3.5 ± 0.9, 106 µm 마감 후 글레이징 3.8 ± 1.1, 106 µm 마감 무글레이징 4.6 ± 2.5는 더 컸다.
 
-polishing alone = least antagonist volume loss (0.4mm³).
+글레이즈 아래 표면이 마모에 영향을 준다. 글레이징 전 연마로 마모는 허용 수준이 되지만 연마 단독이 더 낫다.
 
 ## 1. Key Results
-- 60 specimens; 6 surface conditions; 10,000 cycles 49N; 3D volumetric scan
-- Volume loss order (most→least): rough Zr (4.6mm³) > glazed rough (3.8mm³) > glazed sintered (3.5mm³) > 46μm finish (1.7mm³) ≈ control (1.6mm³) > glazed polished (1.4mm³) > polished alone (0.4mm³)
-- Key finding: glazing over rough surface does NOT reduce wear to same level as polishing
-- Only polishing (sole treatment) achieves minimal antagonist wear
-- Surface condition UNDER the glaze determines enamel wear
+
+| Zirconia surface | Antagonist volume loss (mm³) |
+|---|---|
+| Polished only | 0.4 ± 0.2 |
+| Polished, then glazed | 1.4 ± 0.5 |
+| Natural enamel (control) | 1.6 ± 0.7 |
+| 46-µm-grit diamond-finished | 1.7 ± 0.6 |
+| As-sintered, glazed | 3.5 ± 0.9 |
+| 106-µm-grit diamond-finished, glazed | 3.8 ± 1.1 |
+| 106-µm-grit diamond-finished | 4.6 ± 2.5 |
+
+## Limitations
+
+- Only the publisher's abstract page is held; study-level data, subgroup results and the authors' limitations could not be read.
+- In vitro; no pairwise p-values are given in the abstract.

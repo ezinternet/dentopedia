@@ -7,7 +7,10 @@ category: [prosthetic-materials]
 pdf_path: /Users/oracleneo/llm-wiki/papers/laumbacher-2021-zirconia-prosthetic-restorations-long-term-sr.pdf
 pdf_filename: laumbacher-2021-zirconia-prosthetic-restorations-long-term-sr.pdf
 source_collection: external
+full_text: false
 ---
+
+abstract-only — publisher landing/abstract page, full text not retrieved
 
 ## Three-line Summary
 
@@ -15,7 +18,7 @@ Overview SR of 38 systematic reviews (~10,000 zirconia restorations) showing sat
 
 5-year survival for tooth- and implant-supported zirconia crowns and FDPs, with
 
-chipping of veneering ceramic as the predominant technical complication, addressable by monolithic design.
+chipping of veneering ceramic as the predominant technical complication; monolithic design is proposed as a remedy, but reviews of clinical studies on it are rare.
 
 ## 세줄요약
 
@@ -23,7 +26,7 @@ Overview SR of 38 systematic reviews (~10,000 zirconia restorations) showing sat
 
 5-year survival for tooth- and implant-supported zirconia crowns and FDPs, with
 
-chipping of veneering ceramic as the predominant technical complication, addressable by monolithic design.
+chipping of veneering ceramic as the predominant technical complication; monolithic design is proposed as a remedy, but reviews of clinical studies on it are rare.
 
 ## 1. Document Information
 - **Journal**: Journal of Dentistry, Volume 111, August 2021, Article 103723

@@ -137,7 +137,7 @@ The headline trade-off. Reported complication rates diverge by review scope and 
 - **Overall complication rate**: 3.81% (Oliva 2023 sr) — 9.5% (Ogawa 2022 sr).
 - **Shield-specific** (exposure / fracture / migration): **5–17%** (Gharpure 2022 sr+ma).
 - **Complication taxonomy** (Lin 2022): shield mobility, infection, internal/external exposure, coronal/apical migration, apical resorption.
-- **Complication-free survival**: 90.5% (Ogawa 2022).
+- **Reporting caveat**: 25 of the 26 complications in Ogawa 2022 came from a single 128-case series (19.5% there), so the pooled 9.5% probably understates the true rate; it is not a survival figure.
 - **≥5-year series**: 0/10 complications at mean 58 months (Bäumer 2017). With n=10 this cannot exclude a 5–17% shield-specific rate (the upper 95% bound for 0/10 is ~31%), so it does not lower the consent figures above.
 - **Attribution (qualitative only)**: Cosola 2026 (qualitative SR, abstract-only) reports SST mobility/exposure as infrequent and mostly attributed to surgical error or poor case selection — no rates given; consistent with the operator-dependence noted below, not a new estimate.
 

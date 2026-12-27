@@ -15,39 +15,43 @@ tags: [diabetes-mellitus, dental-implant, hba1c, systemic-disease, peri-implanti
 
 ## Three-line Summary
 
-Systematic review (BMC Oral Health 2026, article-in-press, Tabriz University group) updating post-2022 evidence on dental implant outcomes in patients with diabetes mellitus; multidisciplinary authorship spanning endodontics, periodontics, and oral medicine.
+Systematic review (BMC Oral Health 2026, unedited article in press) of 54 clinical and preclinical studies on implant outcomes in diabetes; meta-analysis was not feasible, so the synthesis is narrative.
 
-Full quantitative findings (pooled estimates, outcome metrics) are pending the final edited publication — refer directly to the PDF for numbers; the review follows a transparent peer-review model.
+Reported survival was 95–100% with HbA1c at or below 7%, 92–98% at 7–8% and 85–94% above 8%; crestal bone loss rose from below 1.5 mm to above 2 mm over the same bands, and one 663-patient study found 92.2% versus 93.2% survival at 36 months.
 
-This SR serves as the most current successor to the 2022 Al-Ansari SR+MA and is the evolving clinical-decision anchor for HbA1c-stratified implant candidacy in diabetic patients; re-audit this wiki page once the final edited version is released.
+Implants can succeed in well-controlled diabetes, while poor control increases complications and failure; certainty for comparable survival in well-controlled patients is low (GRADE).
 
 ## 세줄요약
 
-SR(BMC Oral Health 2026, article-in-press, 타브리즈의과대학 그룹) — 2022년 이후 당뇨 환자 임플란트 결과에 관한 근거를 업데이트하는 최신 체계적 고찰; 근관치료·치주·구강내과 다학제 저자진.
+체계적 고찰 (BMC Oral Health 2026, 편집 전 게재 승인본): 당뇨와 임플란트 결과에 관한 임상·전임상 연구 54편; 메타분석이 불가능해 서술적으로 종합.
 
-정량적 결과(풀링 추정치·결과 지표)는 최종 편집본 발행 전이므로 PDF 직접 참조; BMC 투명 동료심사 모델 적용.
+보고된 생존율은 당화혈색소 (HbA1c) 7% 이하 95–100%, 7–8% 92–98%, 8% 초과 85–94%이고 변연골 소실은 1.5 mm 미만에서 2 mm 초과로 커짐; 663명 연구의 36개월 생존율은 92.2% 대 93.2%.
 
-2022년 Al-Ansari SR+MA의 후속 최신 근거로서 HbA1c 층화 임플란트 적응증 결정의 핵심 문서; 최종 편집본 발행 후 이 위키 페이지 재감사 필요.
+조절이 잘 되는 당뇨에서는 임플란트가 성공할 수 있고 조절이 나쁘면 합병증과 실패가 늘어남; 잘 조절된 환자의 생존율이 비슷하다는 근거의 확실성은 낮음 (GRADE low).
 
 ## Summary
-2026 systematic review on dental implant outcomes in diabetes mellitus patients, currently available as an unedited "article in press" version. Successor to the 2022 SR/MA by Al-Ansari and the team's clinical decision-making anchor for diabetic implant candidates. Full quantitative findings require the final edited PDF, which the wiki body will be updated against once published.
 
-## Key Contributions
-- Most current SR on DM and dental implant outcomes
-- Successor evidence to the 2022 Al-Ansari MA
-- Multidisciplinary authorship (endodontics, periodontics, oral medicine)
+The full text is available in the unedited version. Findings are ranges reported across studies, not pooled estimates.
 
 ## Methodology
-- Systematic review (Tabriz University of Medical Sciences group)
-- Article-in-press, unedited version — full methodology to be confirmed against final PDF
+
+Systematic review of 54 studies published until 2025; narrative synthesis with GRADE; meta-analysis judged not viable because of heterogeneity.
 
 ## Results
-- Pooled estimates and outcome metrics: refer to the PDF directly
-- BMC Oral Health Transparent Peer Review model — peer review reports will be published with the final article
+
+| HbA1c | Implant survival | Crestal bone loss |
+|---|---|---|
+| ≤ 7% | 95–100% in most studies | < 1.5 mm |
+| 7–8% | 92–98% | 1.5–2.5 mm |
+| > 8% | 85–94%, higher early failure risk | > 2 mm |
+
+- Marginal bone loss over 5–10 years (one study): type 1 −2.28 mm, type 2 −1.47 mm, no diabetes −0.91 mm
+- One multicenter study (n = 663): 92.2% survival with type 2 diabetes versus 93.2% without at 36 months
 
 ## Limitations
-- Unedited version: content, results, and conclusions may change before final publication
-- Re-audit this wiki page once the edited version is released
+
+- No meta-analysis; varying definitions of success and glycemic control; possible publication bias
+- Unedited accepted manuscript; wording may change
 
 ## Related Papers
 - [[implants/survival/al-ansari-2022-diabetes-mellitus-dental-implants-sr-ma]] — direct predecessor MA (2022)

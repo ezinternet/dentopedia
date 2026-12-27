@@ -10,37 +10,45 @@ evidence_level: in-vitro
 pdf_path: /Users/oracleneo/llm-wiki/papers/kosmac-1999-grinding-sandblasting-flexural-strength-zirconia.pdf
 pdf_filename: kosmac-1999-grinding-sandblasting-flexural-strength-zirconia.pdf
 source_collection: external
+full_text: false
 tags: [Y-TZP, sandblasting, grinding, flexural-strength, Weibull-modulus, monoclinic-phase, surface-treatment]
 ---
 
+abstract-only — publisher landing/abstract page, full text not retrieved
+
 ## Three-line Summary
-In vitro study (Dent Mater 1999, fine- and coarse-grained Y-TZP) comparing grinding versus sandblasting on flexural strength, Weibull modulus, and monoclinic-phase transformation — foundational paper cited >700 times.
 
-Sandblasting significantly increased flexural strength via compressive residual stress and produced the maximum monoclinic-phase content and deepest transformed zone; grinding increased critical defect size and reduced Weibull modulus (reliability).
+Laboratory study (sixty discs from each of two Y-TZP materials, fine- and coarse-grained; ten per group) on how grinding and sandblasting change biaxial flexural strength and reliability.
 
-All surface treatments reduced Weibull modulus, meaning sandblasting strengthens zirconia on average but also increases strength variability — a key clinical reliability consideration.
+Sandblasting significantly increased strength in both materials, whereas coarse (150 µm) high-speed diamond grinding lowered mean strength and reliability; every surface treatment lowered the Weibull modulus.
+
+The authors suggest sandblasting ground zirconia surfaces, since grinding may cause substantial strength degradation; the strength gain from sandblasting comes with lower reliability.
 
 ## 세줄요약
-in-vitro(Dent Mater 1999): 미세립·조립 Y-TZP × 연삭/사블라스팅 — 굴곡강도·Weibull 계수·단사정 상변환 비교, 700회 이상 피인용 기초 논문.
 
-사블라스팅: 압축 잔류응력으로 굴곡강도 유의 증가 + 최대 단사정 상변환 + 최대 변환층 깊이; 연삭: 임계 결함 크기 증가 + Weibull 계수 감소(신뢰도 저하).
+미세립·조대립 이트리아 안정화 지르코니아 (Y-TZP) 두 재료(재료당 시편 60개, 군당 10개)에서 연삭과 샌드블라스팅이 이축 굽힘강도와 신뢰도에 미치는 영향을 본 체외 연구.
 
-모든 표면 처리가 Weibull 계수를 낮춤 — 사블라스팅은 평균 강도 높이지만 강도 변동성도 증가시켜 임상 신뢰도 고려 필수.
+샌드블라스팅은 두 재료 모두에서 강도를 유의하게 높였고, 거친(150 µm) 고속 다이아몬드 연삭은 평균 강도와 신뢰도를 낮췄다. 모든 표면처리가 와이불 계수 (Weibull Modulus)를 낮췄다.
+
+연삭은 강도를 크게 떨어뜨릴 수 있어 저자들은 연삭한 면의 샌드블라스팅을 제안한다. 다만 샌드블라스팅의 강도 증가는 신뢰도 저하를 동반한다.
 
 ## Summary
-Foundational study demonstrating that sandblasting strengthens Y-TZP through compressive stress and phase transformation, while grinding increases surface defect size and reduces reliability (Weibull modulus). Cited >700 times.
 
-## Key Contributions
-- Sandblasting: significantly increases flexural strength in both fine and coarse grained Y-TZP
-- Grinding: significantly different from control for fine-grained only; reduces Weibull modulus
-- All surface treatments: reduce Weibull modulus (reliability decreases)
-- Sandblasting: largest monoclinic phase content + deepest transformed zone depth (TZD)
-- Grinding: moderate monoclinic phase; largest critical defect size
+Laboratory study (sixty discs from each of two Y-TZP materials, fine- and coarse-grained; ten per group) on how grinding and sandblasting change biaxial flexural strength and reliability. Sandblasting significantly increased strength in both materials, whereas coarse (150 µm) high-speed diamond grinding lowered mean strength and reliability; every surface treatment lowered the Weibull modulus.
 
-## Mechanism
-- Sandblasting → compressive residual stress → crack propagation inhibited → strength ↑
-- But Weibull ↓ = more variability in strength → clinical reliability concern
-- Clinically: sandblasting strengthens but creates surface damage layer
+## Results
+
+- As-sintered fine vs coarse grain: no difference in mean strength
+- Fine-grained material: both wet and dry grinding differed significantly from control
+- Coarse (150 µm) high-speed diamond grinding lowered mean strength and reliability
+- Sandblasting significantly increased strength in both materials, at the expense of lower reliability
+- All surface treatments reduced the Weibull modulus
+- Monoclinic phase and transformed zone depth were highest after sandblasting; mean critical defect size was highest after grinding
+
+## Limitations
+
+- Only the publisher's abstract page is held; study-level data, subgroup results and the authors' limitations could not be read.
+- Laboratory discs; the abstract page gives no strength values.
 
 ## Related Papers
 - [[dental-materials/zirconia/ramos-2016-grinding-heat-treatment-zirconia-flexural]] — grinding + heat treatment reverses monoclinic phase

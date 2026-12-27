@@ -21,53 +21,49 @@ tags: [Cochrane, single-dose, postoperative-pain, NNT, ibuprofen, acetaminophen,
 
 ## Three-line Summary
 
-Cochrane overview synthesizing multiple Cochrane SRs (Moore 2015, CD008659) comparing single-dose oral analgesics for acute postoperative pain, primarily in dental extraction populations, using the NNT framework.
+Cochrane overview of single-dose oral analgesic reviews (Moore 2015, CD008659) in adults with established moderate or severe acute postoperative pain; benefit is expressed as NNT versus placebo for at least 50% pain relief over 4–6 hours.
 
-Ibuprofen + APAP combination reached NNT ~1.5 (most effective); ibuprofen 400 mg alone NNT ~2.5; APAP + codeine ~2.2; codeine 60 mg alone NNT ~12 and tramadol 75 mg NNT ~9 — both essentially indistinguishable from placebo.
+Lowest NNTs: ibuprofen 400 mg + paracetamol 1000 mg 1.5, ibuprofen 200 mg + paracetamol 500 mg 1.6 (95% CI 1.5–1.8); ibuprofen 400 mg alone 2.5, paracetamol 1000 mg 3.6, and codeine 60 mg 12 (8.4–18; RR 1.5, 1.3–1.7), a weak but statistically significant effect.
 
-NSAID + APAP combination is the standard first-line single-dose regimen for acute dental pain; opioid monotherapy is poor analgesic practice, and forms the anchoring evidence for the 2022 ADA opioid-sparing guidelines.
+NNTs are indirect comparisons against placebo without formal drug-versus-drug statistics, cover a single dose only, and say nothing about repeated dosing or pre-emptive use; adverse events are covered in a separate overview.
 
 ## 세줄요약
 
-Cochrane overview (Moore 2015, CD008659): 주로 발치 후 통증 집단을 대상으로 단회 경구 진통제 비교, NNT(50% 통증 완화 4–6시간) 프레임워크 사용.
+코크란 개관 (Moore 2015, CD008659): 이미 중등도 이상인 성인 급성 술후 통증에서 단회 경구 진통제의 효과를 위약 대비 치료필요수 (Number Needed to Treat, NNT; 4–6시간 50% 이상 완화)로 비교.
 
-이부프로펜+APAP 병용 NNT ~1.5(최고 효과); 이부프로펜 400 mg 단독 ~2.5; APAP+코데인 ~2.2; 코데인 60 mg 단독 ~12·트라마돌 75 mg ~9(사실상 위약 수준).
+NNT는 이부프로펜 400 mg+아세트아미노펜 (Acetaminophen, APAP) 1000 mg 1.5, 200 mg+500 mg 1.6 (95% CI 1.5–1.8), 이부프로펜 400 mg 2.5, APAP 1000 mg 3.6, 코데인 60 mg 12 (8.4–18; RR 1.5)로 코데인은 약하지만 위약보다 유의하게 나음.
 
-NSAID+APAP 병용이 급성 치과 통증 단회 표준 1차 요법; 마약 단독 사용은 부적절 — 2022 ADA 오피오이드 감량 가이드라인의 근거.
+약물끼리의 통계 비교가 아니라 각각 위약과 비교한 값이고 단회 투여만 다루므로, 반복 투여나 선제 투여의 근거로 쓸 수 없음; 이상반응은 다른 개관에서 다룸.
 
 ## Summary
-Cochrane overview synthesizing multiple single-drug Cochrane SRs of single-dose oral analgesics for acute postoperative pain (mostly dental extraction populations). Uses the NNT framework — number of patients who must be treated for one to achieve ≥50% pain relief at 4-6 hours vs placebo.
 
-The clinical bottom line is now well-established: **NSAID + APAP combination is the most effective single-dose strategy**. Ibuprofen + APAP (200/500 or 400/1000) reaches NNT ~1.5 — meaning nearly every patient gets meaningful relief. Ibuprofen 400mg alone NNT ~2.5. APAP 1000mg alone NNT ~3.5-4. Weak opioids as monotherapy are remarkably ineffective: codeine 60mg NNT ~12 (essentially indistinguishable from placebo in many patients); tramadol 75mg NNT ~9.
-
-This is the anchoring evidence behind the 2022 ADA acute dental pain guidelines and the broader shift away from opioids in dental pain management.
-
-## Key Contributions
-- Establishes NNT framework as the standard for comparing acute analgesics.
-- Quantifies ibuprofen + APAP combination superiority.
-- Demonstrates that opioid monotherapy is poor pain control — they look good only because they're often combined with APAP.
+Overview of Cochrane reviews using a common design: single oral dose, established moderate or severe acute pain, mostly after third molar extraction. Results are ranked by NNT against placebo.
 
 ## Methodology
 Overview of multiple Cochrane SRs; primary outcome ≥50% pain relief over 4-6 h vs placebo, expressed as NNT.
 
 ## Results
-| Drug | NNT (≥50% relief 4-6h) |
+
+| Drug (single dose) | NNT vs placebo |
 |---|---|
-| Ibuprofen 200mg + APAP 500mg | ~1.5 |
-| Ibuprofen 400mg + APAP 1000mg | ~1.5 |
-| Ibuprofen 400mg alone | ~2.5 |
-| APAP 1000mg + codeine 60mg | ~2.2 |
-| APAP 1000mg alone | ~3.5-4 |
-| Codeine 60mg alone | ~12 |
-| Tramadol 75mg alone | ~9 |
+| Ibuprofen 400 mg + paracetamol 1000 mg | 1.5 |
+| Etoricoxib 180/240 mg | 1.5 |
+| Etoricoxib 120 mg | 1.8 (1.7–2.0) |
+| Ibuprofen 200 mg + paracetamol 500 mg | 1.6 (1.5–1.8) |
+| Paracetamol 800–1000 mg + codeine 60 mg | 2.2 |
+| Ibuprofen 400 mg | 2.5 |
+| Paracetamol 1000 mg | 3.6 |
+| Paracetamol 600–650 mg + codeine 60 mg | 3.9 |
+| Codeine 60 mg | 12 (8.4–18) |
+
+Tramadol figures (50 mg 9.1; 100 mg 4.6) come from non-Cochrane data flagged for possible publication bias. The overview has no NNT for tramadol 75 mg alone.
 
 ## Limitations
-- Mostly third molar / postoperative dental pain populations
-- Single-dose only — does not address sustained 24-72h dosing
-- 2015 evidence base; minor refinements since
 
-## Clinical Implication (Korean Practice)
-First-line acute dental pain (post-extraction, post-endodontic, post-implant): **ibuprofen 400mg + APAP 1g** PO at the time of anesthesia wear-off or pre-emptively, then ibuprofen 400mg q6h alternating with APAP 1g q6h (in healthy adults without contraindications). Avoid codeine/tramadol monotherapy. Reserve combination opioid (APAP + oxycodone 10mg) for the small subset where NSAID-APAP is inadequate and the bleeding/CV risk profile permits.
+- Single dose only; repeated dosing and pre-emptive dosing are not addressed
+- No statistical comparison between drugs
+- Mostly third molar extraction pain
+- Adverse events are reported in a companion overview
 
 ## Related Papers
 - [[drug/analgesics/miroshnychenko-2023-dental-extraction-pain-network-meta]] — dental extraction-specific NMA.

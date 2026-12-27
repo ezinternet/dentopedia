@@ -7,7 +7,10 @@ category: [implants/isq]
 pdf_path: /Users/oracleneo/llm-wiki/papers/al-ahmari-2022-osseodensification-conventional-low-density-jaw.pdf
 pdf_filename: al-ahmari-2022-osseodensification-conventional-low-density-jaw.pdf
 source_collection: external
+full_text: false
 ---
+
+abstract-only — publisher landing/abstract page, full text not retrieved
 
 ## Why Ingested
 
@@ -15,36 +18,36 @@ OD 안정성 우위가 일관되다는 흐름([[implants/isq/althobaiti-2023-oss
 
 ## Three-line Summary
 
-Split-mouth in vivo study (20 patients, 40 implants, low-density jaw bone) comparing osseodensification (Densah) vs conventional drilling.
+Split-mouth in vivo study (20 patients aged 40–59, 40 implants) comparing osseodensification (Densah burs) with conventional drilling in low-density jaw bone, followed for 1 year.
 
-Immediate post-operative bone density was significantly higher with OD; however, primary stability, secondary stability, plaque index, BOP, pocket depth, and marginal bone loss showed no significant difference between groups.
+Bone density immediately after surgery was significantly higher with osseodensification; primary and secondary stability, plaque index, bleeding, pocket depth and marginal bone loss did not differ significantly.
 
-Caution: OD does not consistently confer a measurable stability advantage in low-density bone in this human controlled trial — useful counterweight to OD-favorable pooled SR/MA evidence.
+The abstract's conclusion that osseodensification gave better primary stability does not match its own results; with 20 patients and no values reported, the non-significant finding does not show that the techniques are equivalent.
 
 ## 세줄요약
 
-분악(split-mouth) 인체 임상연구 (환자 20명, 임플란트 40개, 저밀도 악골) — 골밀도화(Osseodensification, OD) vs 표준 드릴링 비교.
+저밀도 악골에서 골밀도화 (Osseodensification, OD, Densah 버)와 통상 드릴링을 비교하고 1년 추적한 분할구강 (split-mouth) 생체 연구(40–59세 20명, 임플란트 40개).
 
-술 직후 골밀도는 OD에서 유의하게 높았으나, 1차·2차 안정성, 플라크지수(PI), 탐침 시 출혈(BOP), 탐침 깊이(PD), 변연골 소실(MBL) 모두 양 군 간 유의차 없음.
+수술 직후 골밀도만 OD군이 유의하게 높았고, 일차·이차 안정성, 치태지수, 출혈, 치주낭 깊이, 변연골 소실은 유의한 차이가 없었다.
 
-저밀도 골에서 OD가 일관되게 안정성 우위를 보인다는 SR+MA 결론을 제한하는 임상 반례 — OD 적응 범위를 신중히 평가해야 함을 시사.
+OD의 일차 안정성이 더 좋다는 초록의 결론은 초록의 결과와 맞지 않는다. 다만 20명 규모에 수치도 없어, 유의차가 없다는 결과를 동등하다는 뜻으로 읽을 수는 없다.
 
 ## 1. Document Information
 - Technology and Health Care 2022. doi 10.3233/THC-220048. Split-mouth in vivo clinical study.
-
-## 2. Key Contributions
-- A controlled human split-mouth design where OD's much-touted stability advantage was largely null — useful counterweight against OD-favorable pooled evidence.
 
 ## 3. Methodology and Architecture
 - 20 patients (40 split-mouth implants), age 40–59. OD side: Densah bur kit (20 implants); conventional side: standard burs (20 implants). Outcomes: primary stability, plaque index, BOP, pocket depth, CBCT bone density and marginal bone loss.
 
 ## 4. Key Results and Benchmarks
-- Bone density: significantly higher with OD immediately post-op.
-- Primary and secondary stability, PI, BOP, PD, marginal bone loss: NO significant difference between groups.
-- Conclusion (authors): OD gave better primary stability in low-density bone and improved peri-implant density — but the quantitative stability endpoints did not reach significance per the results statement.
+
+- Bone density immediately after surgery: significantly in favour of osseodensification
+- Primary and secondary stability, plaque index, bleeding on probing, pocket depth, marginal bone loss: not significantly different
+- The authors' conclusion states better primary stability with osseodensification, which the results as reported do not show
 
 ## 5. Limitations and Future Work
-- Small n; conclusion language is more OD-favorable than the null stability results support (interpret cautiously); single operator/center.
+
+- Only the publisher's abstract page is held; study-level data, subgroup results and the authors' limitations could not be read.
+- No effect sizes, confidence intervals or p-values are given in the abstract; 20 patients.
 
 ## 6. Related Work
 - OD ISQ SR: althobaiti-2023; OD osteotomy SR+MA: inchingolo-2021; OD animal RCT: arpudaswamy-2025.

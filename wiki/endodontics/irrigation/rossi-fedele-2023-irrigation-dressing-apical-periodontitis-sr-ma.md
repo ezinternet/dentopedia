@@ -14,50 +14,44 @@ tags: [apical-periodontitis, calcium-hydroxide, single-visit, multi-visit, nacl,
 ---
 
 ## Three-line Summary
-Systematic review and meta-analysis of clinical RCTs (≥12 months follow-up) evaluating irrigation and intracanal dressing protocols specifically for apical periodontitis — comparing single-visit vs multi-visit with Ca(OH)₂, high vs low NaOCl concentration, and CHX vs NaOCl.
 
-Single-visit root canal treatment achieved significantly higher radiographic healing than multi-visit treatment with Ca(OH)₂ dressing (RR 1.10, 95% CI 1.03–1.19); neither NaOCl concentration comparisons nor CHX vs NaOCl showed significant differences for postoperative pain at 7 days.
+Systematic review and meta-analysis (Rossi-Fedele & Rödig, Int Endod J 2023; Scopus, PubMed, Embase) of irrigants and intracanal dressings in apical periodontitis; tooth survival was the critical outcome.
 
-The clinical takeaway challenges the entrenched multi-visit Ca(OH)₂ dogma: routine Ca(OH)₂ dressing cannot be justified on healing grounds for AP cases based on current pooled evidence, and the choice of irrigant (CHX vs NaOCl, high vs low concentration) matters less than the decision to avoid unnecessary multi-visit sequencing.
+Single-visit treatment gave more teeth with a normal periodontal ligament space than multi-visit treatment with calcium hydroxide (RR 1.10, 95% CI 1.03–1.19, p = .007), but this rests on three trials in asymptomatic teeth, one of which carries 77.2% of the weight; without it the result is not significant (GRADE moderate).
+
+Sodium hypochlorite concentration and chlorhexidine versus hypochlorite did not differ, each based on a single trial or on 7-day pain only, so equivalence is not shown.
 
 ## 세줄요약
-치근단 치주염 치료를 위한 세정·근관내 약제 프로토콜을 비교한 임상 RCT(추적 12개월 이상)의 체계적 문헌고찰·메타분석 — 단회 vs 다회(+Ca(OH)₂), NaOCl 고농도 vs 저농도, CHX vs NaOCl 비교.
 
-단회 근관치료가 Ca(OH)₂ 다회 내원 대비 방사선학적 치유율 유의하게 우수(RR 1.10, 95% CI 1.03–1.19); NaOCl 농도 차이나 CHX vs NaOCl에서 7일 술후 통증 유의차 없음.
+체계적 고찰·메타분석 (Rossi-Fedele & Rödig, Int Endod J 2023; Scopus·PubMed·Embase): 근첨치주염 (Apical Periodontitis, AP)의 근관 세척제와 근관내 약제; 핵심 결과변수는 치아 생존.
 
-기존 다회 Ca(OH)₂ 패러다임에 도전하는 핵심 임상 메시지: 현재 통합 근거에서 일반 치근단 치주염 증례에 Ca(OH)₂ 첩약 정당화 불가, 세정제 선택(CHX vs NaOCl, 농도)보다 불필요한 다회 내원 회피가 더 중요.
+1회 치료가 수산화칼슘 다회 치료보다 정상 치주인대강 회복이 많았음 (RR 1.10, 95% CI 1.03–1.19, p = .007); 그러나 무증상 치아 대상 3편뿐이고 한 편이 가중치 77.2%를 차지하며 그 편을 빼면 유의하지 않음 (GRADE moderate).
+
+차아염소산나트륨 (NaOCl) 농도 간, 클로르헥시딘 (Chlorhexidine, CHX) 대 NaOCl 비교는 차이가 없었지만 각 1편 또는 7일 통증 자료뿐이라 동등성을 보인 것은 아님.
 
 ## Summary
-Systematic review and meta-analysis of clinical RCTs evaluating irrigation and intracanal dressing protocols for apical periodontitis (AP). Single-visit root canal treatment achieved significantly higher radiographic healing rates compared to multi-visit treatment with Ca(OH)₂ dressing (RR 1.10, 95% CI 1.03–1.19). Neither NaOCl concentration comparisons nor CHX vs. NaOCl comparisons demonstrated significant differences for postoperative pain at 7 days. Published in International Endodontic Journal Supplement 3, 2023.
 
-## Key Contributions
-- **Single-visit superiority confirmed**: RR 1.10 (95% CI 1.03–1.19) for AP healing vs. multi-visit + Ca(OH)₂
-- Ca(OH)₂ intracanal dressing provides no pooled healing benefit over direct obturation in single-visit treatment
-- High vs. low NaOCl concentration: **no significant difference** for healing or postoperative pain
-- CHX vs. NaOCl: **no significant difference** for 7-day pain scores
-- Clinical message: Irrigation protocol choice matters less than technique quality; multi-visit with Ca(OH)₂ is not superior for healing
+The pooled healing advantage of single-visit treatment is small and fragile. Irrigant comparisons are too sparse to support a preference.
 
 ## Methodology
-- **Study type**: SR+MA; clinical RCTs
-- **Population**: Patients with radiographically confirmed AP; ≥12 months follow-up for healing outcomes
-- **Outcomes**: Radiographic healing (primary); postoperative pain (secondary)
-- **Statistical**: Random-effects; relative risk (RR) for healing; mean difference for pain
+
+- Scopus, PubMed, Embase (searched 19 July 2021)
+- Clinical trials in teeth with apical periodontitis
+- Fixed-effect meta-analysis; GRADE
 
 ## Results
 
-### Healing (radiographic, ≥12 months)
-| Comparison | RR | 95% CI | Interpretation |
-|---|---|---|---|
-| Single-visit vs. multi-visit + Ca(OH)₂ | **1.10** | **1.03–1.19** | Single-visit superior |
-| High vs. low NaOCl concentration | NS | — | No difference |
+| Comparison | Outcome | Result |
+|---|---|---|
+| Single-visit vs multi-visit with Ca(OH)₂ | Normal periodontal ligament space (strict criteria) | RR 1.10 (1.03–1.19), 3 trials, I² 0%; one trial weighs 77.2% |
+| High vs low NaOCl concentration | Healing | No significant difference (single trial) |
+| CHX vs NaOCl; NaOCl concentrations | Pain at 7 days | No significant difference |
 
-### Postoperative pain (7 days)
-| Comparison | Result |
-|---|---|
-| CHX vs. NaOCl | NS |
-| High vs. low NaOCl | NS |
+## Limitations
 
-**Clinical takeaway**: The single-visit approach is both non-inferior and marginally superior for AP healing. Ca(OH)₂ dressing cannot be justified on healing grounds for routine AP cases based on current pooled evidence.
+- The single-visit result loses significance when the dominant trial is removed
+- Asymptomatic apical periodontitis only for that comparison
+- One trial per irrigant comparison
 
 ## Related Papers
 - [[endodontics/irrigation/tonini-2022-irrigating-solutions-activation-methods-sr]] — irrigating solutions and activation methods SR

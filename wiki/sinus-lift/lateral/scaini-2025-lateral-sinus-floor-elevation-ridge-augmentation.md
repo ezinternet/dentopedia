@@ -16,40 +16,44 @@ tags: [sinus-lift, lateral-window, dsp, digital-planning, systemic-conditions, p
 
 ## Three-line Summary
 
-Narrative state-of-the-art review of lateral-window sinus floor elevation (LSFE) with ridge augmentation, covering indications, patient selection, digital surgical planning (DSP), instrumentation, grafting materials, complications, and postoperative management.
+Narrative review of lateral-window sinus floor elevation covering systemic conditions, difficulty scoring, digital planning, instruments and postoperative care.
 
-Smoking increases complications but is not a contraindication; chronic sinusitis is an absolute contraindication; diabetes and antiresorptive medications require modified protocols; piezo is preferred over rotary for lower soft-tissue injury risk.
+Smoking is linked to lower implant survival (RR 1.87, 95% CI 1.35–2.58); osteoporosis is not a contraindication; radiotherapy advice depends on dose; preoperative chronic sinusitis adds a point to the difficulty score, while acute rhinosinusitis is a temporary contraindication with ENT referral.
 
-Preoperative CBCT + DSP is recommended for complex cases; smaller lateral windows and standardized postoperative antibiotic + steroid + decongestant regimens reduce morbidity, but evidence-based ranking of graft materials remains inconclusive.
+CBCT is described as the standard for planning any sinus elevation; there are no precise guidelines for postoperative medication, so drug choice is empirical.
 
 ## 세줄요약
 
-내러티브 최신 현황 리뷰: 측방창 상악동거상술 (Lateral Window Sinus Floor Elevation, LSFE) 적응증·환자 선택·디지털 수술 계획 (Digital Surgical Planning, DSP)·기구·이식재·합병증·술후 관리 포괄.
+서술적 고찰: 측방창 상악동거상술의 전신 상태, 난이도 평가, 디지털 계획, 기구, 술후 관리를 정리.
 
-흡연은 합병증 증가이나 금기 아님; 만성 상악동염은 절대 금기; 당뇨·항흡수제 복용자는 변형 프로토콜 적용; 피에조가 연조직 손상↓로 선호.
+흡연은 임플란트 생존 저하와 연관 (RR 1.87, 95% CI 1.35–2.58); 골다공증은 금기가 아니며 방사선 치료는 선량별로 다름; 만성 부비동염은 난이도 점수 1점, 급성 비부비동염은 일시적 금기로 이비인후과 의뢰.
 
-수술 전 콘빔 전산화 단층촬영 (Cone-Beam CT, CBCT) + DSP 권장; 작은 측창과 표준화된 항생제·스테로이드·비충혈제거제 병용이 이환율 감소에 기여하나 이식재 근거 기반 서열은 아직 불명확.
+콘빔 전산화단층촬영 (Cone-Beam CT, CBCT)은 모든 상악동거상 계획의 표준으로 서술; 술후 약물은 정확한 지침이 없어 경험적으로 결정.
 
 ## Summary
-측창 상악동 거상술 현 state-of-the-art 종합 리뷰. 전신 상태별 위험도, DSP 디지털 수술 계획, 수술 기법(piezo vs 회전기), 이식재, 합병증 관리, 술후 처치까지 포괄. **흡연 합병증↑이나 금기 아님; 만성 상악동염은 금기**.
 
-## 전신 상태별 임상 대응
-
-| 전신 상태 | 위험 | 대응 |
-|---|---|---|
-| 흡연 (heavy) | 합병증↑, MBL↑ | 주의, 환자 고지 |
-| 당뇨 | 감염·골대사 이상 | 혈당 조절 후 시행 |
-| 항흡수제 | MRONJ 위험 | 전문의 협진 |
-| 방사선 병력 | 골괴사 | HBO 고려 |
-| 만성 상악동염 | **금기** | 이비인후과 선처치 |
-
-## DSP 프로토콜
-CBCT → 구강 스캔 → 가상 왁스업 → 가이드 임플란트 식립
+Expert synthesis of patient-related and technical factors that affect lateral-window sinus elevation. Smaller windows and flaps, not a particular drug regimen, are credited with lower morbidity.
 
 ## Clinical Relevance
-- Piezo: 연조직 손상↓, 천공 위험↓ → 선호 기구
-- 더 작은 창 트렌드 → 이환율↓, 골재생 공간 확보
-- 술후: 항생제 + 스테로이드 + 비충혈제거제 표준
+
+Digital planning starts from CBCT, intraoral scan and virtual wax-up. Osteoconductive grafts are considered preferable. Piezoelectric instruments are described as gentler on the membrane.
+
+## Results
+
+| Condition | What the review says |
+|---|---|
+| Smoking | RR 1.87 (1.35–2.58) for effect on implant survival; more marginal bone loss |
+| Osteoporosis | Not a contraindication; allow longer healing and careful preparation |
+| Antiresorptive or antiangiogenic drugs | MRONJ risk; follow AAOMS guidance |
+| Radiotherapy < 50 Gy | Standard precautions |
+| Radiotherapy 65–74 Gy | Implants advised against unless hyperbaric oxygen is used |
+| Radiotherapy 75–120 Gy | Implants not recommended |
+| Chronic sinusitis | One point in the difficulty score |
+| Acute rhinosinusitis | Temporary contraindication; ENT consultation |
+
+## Limitations
+
+- Narrative review; postoperative drug advice is empirical by the authors' own account
 
 ## Related Papers
 - [[sinus-lift/transcrestal/sirinirund-2025-minimally-invasive-sinus-augmentation-review]] — 최소 침습 기법 분류

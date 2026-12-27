@@ -1,6 +1,6 @@
 ---
 title: "An appraisal of highest quality studies reporting malignant transformation of oral lichen planus"
-authors: Miguel Ángel González-Moles, Pablo Ramos-García, Crispian Scully
+authors: Miguel Ángel González-Moles, Pablo Ramos-García, Saman Warnakulasuriya
 year: 2021
 date: 2020-12-03
 doi: 10.1111/odi.13741
@@ -10,38 +10,45 @@ evidence_level: sr
 pdf_path: /Users/oracleneo/llm-wiki/papers/gonzalez-moles-2021-lichen-planus-malignant-transformation-sr.pdf
 pdf_filename: gonzalez-moles-2021-lichen-planus-malignant-transformation-sr.pdf
 source_collection: external
+full_text: false
 tags: []
 ---
 
+abstract-only — publisher landing/abstract page, full text not retrieved
+
 ## Three-line Summary
 
-Systematic review (PubMed/Medline) restricting analysis to 23 high-quality studies with histopathologically confirmed oral lichen planus (OLP) meeting WHO/Li modification criteria and ≥5-year follow-up, to correct inflated MTR estimates caused by diagnostic misclassification in earlier literature.
+Critical review of 89 papers on malignant transformation of oral lichen planus (OLP; to November 2020), pooling only the ten papers in the top quartile of methodological quality.
 
-True malignant transformation rate (MTR) is 0.5–1.4% — substantially lower than earlier ~5% estimates; median time to transformation ~5 years; erosive/atrophic subtypes carry higher transformation risk.
+The pooled proportion with malignant transformation in these high-quality papers was 2.28% (95% CI 1.49–3.20).
 
-Rigorous histopathological confirmation is essential before classifying OLP as high malignant-risk; the practical implication is that routine surveillance intensity should be calibrated to subtype (erosive/atrophic > reticular).
+The authors observe that the reported proportion is higher, not lower, in methodologically strict research, and propose criteria for future follow-up studies.
 
 ## 세줄요약
 
-조직병리학적 확진 + WHO/Li 기준 충족 + 최소 5년 추적이라는 엄격 포함기준으로 고품질 연구 23편만 선별한 체계적 문헌고찰 — 기존 과대추정 교정 목적.
+구강 편평태선 (Oral Lichen Planus, OLP)의 악성 변화를 다룬 논문 89편(2020년 11월까지) 가운데 방법론 질 상위 25%인 10편만 통합한 비판적 문헌고찰.
 
-진정한 구강편평태선(Oral Lichen Planus, OLP) 악성전환율(MTR) 0.5–1.4% — 기존 ~5% 추정치보다 현저히 낮음; 중앙 전환소요기간 ~5년; 미란성/위축성 아형에서 위험 더 높음.
+고품질 10편의 통합 악성 변화 비율은 2.28% (95% CI 1.49–3.20)였다.
 
-진단 오분류가 MTR을 과대추정하므로 조직병리 확진 필수; 임상적으로 추적 강도는 미란성/위축성 > 망상형 순으로 차등 적용 필요.
+저자들은 방법론이 엄격한 연구일수록 악성 변화 비율이 낮아지는 것이 아니라 더 높다고 관찰했고, 향후 추적 연구의 기준을 제안했다.
 
 ## Summary
-Systematic review restricting analysis to histopathologically confirmed OLP studies meeting WHO/Li criteria, recalculating true malignant transformation rate.
 
-## Key Contributions
-- Strict inclusion: histopathologically confirmed OLP + minimum 5-year follow-up
-- True MTR 0.5–1.4% — substantially lower than earlier estimates (~5%)
-- Erosive/atrophic subtypes carry higher transformation risk
+Critical review of 89 papers on malignant transformation of oral lichen planus (OLP; to November 2020), pooling only the ten papers in the top quartile of methodological quality. The pooled proportion with malignant transformation in these high-quality papers was 2.28% (95% CI 1.49–3.20).
 
 ## Methodology
-PubMed/Medline systematic search; WHO + Li modification criteria applied.
+
+89 papers ranked with an adapted QUIPS tool; the upper quartile (10 papers) was analysed.
 
 ## Results
-23 high-quality studies included. Pooled MTR 0.5–1.4%. Median time to transformation ~5 years.
+
+- Pooled malignant transformation: 2.28% (95% CI 1.49–3.20), 10 papers
+- The proportion of malignancy is higher in research carried out under strict methodological criteria
+
+## Limitations
+
+- Only the publisher's abstract page is held; study-level data, subgroup results and the authors' limitations could not be read.
+- Time to transformation and risk by clinical subtype are not reported in the abstract.
 
 ## Related Papers
 - [[oral-medicine/opmd/kaur-2022-oral-lichen-planus-malignant-disorder-appraisal]] — related

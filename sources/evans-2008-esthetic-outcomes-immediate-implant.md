@@ -7,34 +7,37 @@ category: [immediate-implant/esthetic-soft-tissue]
 pdf_path: /Users/oracleneo/llm-wiki/papers/evans-2008-esthetic-outcomes-immediate-implant.pdf
 pdf_filename: evans-2008-esthetic-outcomes-immediate-implant.pdf
 source_collection: external
+full_text: false
 ---
+
+abstract-only — publisher landing/abstract page, full text not retrieved
 
 ## Three-line Summary
 
-Retrospective case series evaluating esthetic outcomes of 42 consecutive non-adjacent single-unit immediate implants with mean 18.9-month follow-up (range 6–50 months) in Clinical Oral Implants Research 2008. Primary outcome was crown height change (midfacial recession). Participants included both buccal-platform and lingual-platform immediate placements.
+Retrospective review of 42 non-adjacent single-unit immediate implant restorations (mean time in function 18.9 months, range 6–50).
 
-Mean crown height change was 0.9±0.78 mm (p=0.000, highly significant). Buccal shoulder positioning demonstrated 3-fold greater recession (1.8±0.83 mm) compared to lingual shoulder (0.6±0.55 mm, p=0.000), making shoulder location the dominant esthetic risk factor. Thin biotype showed trend toward more recession (1.0±0.9 mm) but not statistically significant (p=0.187) compared to thick biotype (0.7±0.57 mm).
+Mean marginal tissue recession was 0.9 ± 0.78 mm (P=0.000); implants with a buccal shoulder position showed 1.8 ± 0.83 mm versus 0.6 ± 0.55 mm with a lingual position (P=0.000), while thin versus thick biotype (1.0 vs 0.7 mm) did not differ significantly (P=0.187).
 
-Implant shoulder position (buccal versus lingual) is the key esthetic risk factor determining midfacial recession after immediate implant placement. Lingual or palatal positioning provides strong protection. Immediate implant placement demands precise three-dimensional positioning and careful case selection, particularly in anterior esthetic zones where recession is most visible.
+A buccal shoulder position was associated with three times more recession; the authors conclude that immediate placement needs very careful case selection and high surgical skill, and call for long-term prospective studies.
 
 ## 세줄요약
 
-42개 연속 단일 단위 즉시식립의 심미 결과 평가 후향적 사례집합 (COIR 2008), mean 18.9개월 추적(6~50개월). 주요 결과: crown height change(midfacial recession). 협측·구개측 platform 위치 모두 포함.
+인접하지 않은 단일 즉시식립 임플란트 수복 42개의 후향적 분석(평균 기능 기간 18.9개월, 범위 6–50개월).
 
-Crown height change 평균 0.9±0.78 mm (p=0.000). 협측 shoulder 위치는 구개측(0.6±0.55 mm)보다 3배 더 큰 퇴축(1.8±0.83 mm, p=0.000)으로 shoulder 위치가 심미 위험도 핵심. 얇은 생체형은 퇴축 경향(1.0±0.9 mm)이나 두꺼운 생체형(0.7±0.57 mm)과 통계적 유의 아님(p=0.187).
+평균 변연 연조직 퇴축은 0.9 ± 0.78 mm(P=0.000)였다. 임플란트 어깨가 협측에 치우친 경우 1.8 ± 0.83 mm, 설측인 경우 0.6 ± 0.55 mm(P=0.000)였고, 얇은 치은과 두꺼운 치은(1.0 대 0.7 mm)은 유의한 차이가 없었다(P=0.187).
 
-임플란트 shoulder 위치(협측 vs 구개측)가 즉시식립 후 협측 퇴축을 결정하는 핵심 심미 위험도. 구개측/구개 위치는 강력한 보호. 즉시식립은 정밀한 3D 위치결정 및 신중한 사례 선택 필수, 특히 퇴축이 눈에 띄는 전방 심미 부위.
+협측 어깨 위치는 3배 많은 퇴축과 연관되었다. 저자들은 즉시식립에 매우 신중한 증례 선택과 높은 술기가 필요하며 장기 전향 연구가 필요하다고 결론지었다.
 
 ## 1. Key Results
-- 42 non-adjacent single-unit immediate implants; mean function 18.9 months (range 6–50 months)
-- Implant platform: 4.1mm or 4.8mm diameter
-- Crown height change (recession): 0.9±0.78mm highly significant (p=0.000)
-- Buccal shoulder position: 1.8±0.83mm recession vs lingual shoulder: 0.6±0.55mm (p=0.000) — 3× more
-- Thin biotype: 1.0±0.9mm vs thick biotype: 0.7±0.57mm (NS, p=0.187)
-- No difference between implant systems (p=0.837)
 
-## 2. Clinical Implications
-- Shoulder position (buccal vs lingual) is dominant esthetic risk factor
-- Lingual/palatal implant positioning strongly protective against recession
-- Thin biotype = trend toward more recession but not statistically significant
-- Immediate implant placement demands precise 3D positioning and careful case selection
+| Factor | Recession (mm) | P |
+|---|---|---|
+| All sites | 0.9 ± 0.78 | 0.000 |
+| Buccal vs lingual shoulder position | 1.8 ± 0.83 vs 0.6 ± 0.55 | 0.000 |
+| Thin vs thick biotype | 1.0 ± 0.9 vs 0.7 ± 0.57 | 0.187 |
+| Implant system | no difference | 0.837 |
+
+## Limitations
+
+- Only the publisher's abstract page is held; study-level data, subgroup results and the authors' limitations could not be read.
+- Retrospective, 42 implants; no multivariable analysis is described in the abstract, so shoulder position cannot be ranked above other factors.

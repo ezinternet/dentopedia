@@ -10,32 +10,42 @@ evidence_level: sr+ma
 pdf_path: /Users/oracleneo/llm-wiki/papers/aljomard-2022-enamel-wear-monolithic-zirconia-sr-ma.pdf
 pdf_filename: aljomard-2022-enamel-wear-monolithic-zirconia-sr-ma.pdf
 source_collection: external
+full_text: false
 tags: [zirconia, monolithic, enamel-wear, SR-MA, polishing, glazing, in-vitro-review]
 ---
 
+abstract-only — publisher landing/abstract page, full text not retrieved
+
 ## Three-line Summary
-SR+MA (J Esthet Restor Dent 2022) of in vitro studies on enamel wear against monolithic zirconia: 25 articles met SR criteria; 3 were included in meta-analysis (standardized conditions: 50 N, 240,000–250,000 cycles).
 
-Antagonist enamel wear against monolithic zirconia is within statistically accepted clinical levels; polished monolithic zirconia causes less enamel wear than glazed zirconia; surface texture is the essential determinant of wear outcome.
+Systematic review of in vitro studies (25 articles; search to May 2020) on enamel wear against monolithic zirconia; three studies were pooled (50 N, 240,000–250,000 cycles, equivalent to 1 year of mastication).
 
-The evidence base is predominantly in vitro and heterogeneous, limiting direct clinical translation; RCTs with standardized methods are needed to confirm these findings in vivo.
+Enamel wear against monolithic zirconia was within the accepted level and lower than that caused by feldspathic porcelain; polished zirconia caused less enamel wear than glazed zirconia.
+
+Final surface texture plays an essential role in wear; the evidence is laboratory-only and the abstract gives no effect size or p-value for polished versus glazed.
 
 ## 세줄요약
-단일체 지르코니아(Monolithic Zirconia) 대합치 에나멜 마모에 관한 인비트로 연구 SR+MA(J Esthet Restor Dent 2022): 25편이 SR 기준 충족; 3편이 메타분석 포함(표준조건: 50 N, 240,000–250,000 사이클).
 
-단일체 지르코니아 대합 에나멜 마모는 통계적으로 임상 허용 수준; 연마(Polished) 단일체 지르코니아가 유약(Glazed) 지르코니아보다 에나멜 마모 적음; 표면 질감이 마모 결과의 핵심 결정인자.
+단일구조 지르코니아 (Monolithic Zirconia)에 대한 법랑질 마모를 본 체외 연구 25편의 체계적 문헌고찰(2020년 5월까지 검색). 3편을 메타분석했다(50 N, 240,000–250,000회, 저작 1년 상당).
 
-근거가 주로 이질적인 인비트로 연구에 국한되어 직접적인 임상 적용에 한계 있으며, 표준화된 방법을 적용한 RCT가 필요.
+법랑질 마모는 허용 수준 안이었고 장석계 도재보다 적었으며, 연마한 표면이 글레이징한 표면보다 마모가 적었다.
+
+최종 표면 질감이 마모에 중요한 역할을 한다. 근거는 체외 연구뿐이고, 연마 대 글레이징의 효과 크기나 p값은 초록에 없다.
 
 ## Summary
-Systematic review and meta-analysis of in vitro studies on enamel wear against monolithic zirconia. 25 articles met SR criteria; 3 included in meta-analysis (standardized at 50N, 240–250k cycles). Concludes enamel wear is within accepted levels, and polished surface causes less wear than glazed.
 
-## Key Contributions
-- Meta-analysis criteria: 50N vertical load; 240,000–250,000 cycles (≈1 year in vivo)
-- Result: enamel wear vs monolithic Zr = within statistically accepted level
-- Polished monolithic Zr: less enamel wear than glazed
-- Surface texture is essential determinant of wear outcome
-- Evidence base: predominantly in vitro — clinical RCTs needed
+Systematic review of in vitro studies (25 articles; search to May 2020) on enamel wear against monolithic zirconia; three studies were pooled (50 N, 240,000–250,000 cycles, equivalent to 1 year of mastication). Enamel wear against monolithic zirconia was within the accepted level and lower than that caused by feldspathic porcelain; polished zirconia caused less enamel wear than glazed zirconia.
+
+## Results
+
+- Enamel wear against monolithic zirconia: within the accepted level; lower than feldspathic porcelain
+- Polished monolithic zirconia: less enamel wear than glazed
+- 3,968 records → 25 studies in the review, 3 in the meta-analysis
+
+## Limitations
+
+- Only the publisher's abstract page is held; study-level data, subgroup results and the authors' limitations could not be read.
+- In vitro studies only.
 
 ## Related Papers
 - [[dental-materials/zirconia/shah-2024-enamel-wear-zirconia-umbrella-review]] — umbrella review confirming polished Zr ≤ natural enamel

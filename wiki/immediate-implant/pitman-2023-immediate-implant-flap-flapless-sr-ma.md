@@ -10,6 +10,7 @@ evidence_level: sr+ma
 pdf_path: /Users/oracleneo/llm-wiki/papers/pitman-2023-immediate-implant-flap-flapless-sr-ma.pdf
 pdf_filename: pitman-2023-immediate-implant-flap-flapless-sr-ma.pdf
 source_collection: external
+full_text: false
 tags: ['flapless', 'mucoperiosteal flap', 'IIP', 'buccal soft tissue', 'esthetic']
 relations:
   - type: reinforces
@@ -19,13 +20,15 @@ relations:
 > [!warning] Correction (2026-12-22)
 > Re-read against the published abstract. Earlier versions gave no numbers and claimed a soft-tissue volume benefit and "operator-dependent" differences. The abstract reports one significant pooled benefit (horizontal buccal bone) and says clinical and aesthetic outcomes were underreported.
 
+abstract-only — publisher landing/abstract page, full text not retrieved
+
 ## Three-line Summary
 
 SR+MA of 5 RCTs (140 patients, 140 single immediate implants; flapless 68, flap 72; 6–12 months of follow-up; search to June 2022) comparing flapless with flap surgery; four of the five RCTs involved (nearly) intact alveoli.
 
 Flapless surgery preserved more horizontal buccal bone (mean difference 0.48 mm, 95% CI 0.13–0.84, p=0.007); implant survival did not differ (RR 1.00, 95% CI 0.93–1.07).
 
-Clinical relevance is unclear: clinical and aesthetic outcomes were underreported, three of the five RCTs were at high risk of bias, and the result does not address sockets with buccal defects.
+Clinical relevance is unclear: clinical and aesthetic outcomes were underreported, three of the five RCTs were at high risk of bias, and four of the five RCTs involved (nearly) intact alveoli, so evidence for sockets with buccal defects is lacking in the abstract.
 
 ## 세줄요약
 
@@ -33,7 +36,7 @@ Clinical relevance is unclear: clinical and aesthetic outcomes were underreporte
 
 무피판이 수평 협측 골을 0.48 mm 더 보존했고 (95% CI 0.13–0.84, p=0.007), 임플란트 생존율은 차이가 없었다 (RR 1.00, 95% CI 0.93–1.07).
 
-임상·심미 결과 보고가 부족해 임상적 의미는 불분명하고, 5편 중 3편은 비뚤림 위험이 높으며, 협측 결손이 있는 발치와에는 적용할 수 없다.
+임상·심미 결과 보고가 부족해 임상적 의미는 불분명하고, 5편 중 3편은 비뚤림 위험이 높으며, 5편 중 4편이 (거의) 온전한 발치와를 다뤄 협측 결손이 있는 발치와에 대한 근거는 초록에 없다.
 
 ## Summary
 Pitman et al. (Cosyn group) isolated the effect of raising a mucoperiosteal flap at single immediate implants. On CBCT, flapless surgery left about half a millimetre more horizontal buccal bone. Survival was the same. Vertical buccal bone and pain could not be pooled, although the available studies pointed towards flapless surgery.
@@ -55,7 +58,7 @@ PubMed, Web of Science, Embase, Cochrane plus manual search to June 2022; 1,029 
 | Clinical and aesthetic parameters | Underreported; no conclusion |
 
 ## Clinical Relevance
-Supports flapless placement when the socket is intact. The abstract gives no comparison for sockets with buccal defects, so a "raise a flap when the defect is ≥2 mm" rule cannot be attributed to this paper.
+Flapless surgery preserved more buccal bone, but the authors call the clinical relevance unclear because clinical and aesthetic outcomes were underreported. The abstract gives no comparison for sockets with buccal defects, so a "raise a flap when the defect is ≥2 mm" rule cannot be attributed to this paper.
 
 ## Related Papers
 - [[immediate-implant/esthetic-soft-tissue/seyssens-2021-immediate-implant-connective-tissue-graft-sr-ma]] — Cosyn 시리즈 — CTG

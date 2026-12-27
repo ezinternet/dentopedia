@@ -61,7 +61,7 @@ source: synthesis
 > - 필수 주의: NaOCl과 EDTA/CHX/QMix 직접 접촉 금지(파라클로로아닐린 PCA 침전) — 사이에 증류수 중간세정 1회 필수.
 > - 모든 세정제가 상아질을 연화·화학변성시킴(Agarwal 2024 SR+MA 44편) → 농도·접촉시간 절제, gel보다 액상 선호.
 > - 내원간(between-visit) 약제는 별개 축이자 선택적 도구(농양·대형병소·재치료): 수산화칼슘(CH)이 1차 표준(~99.5% 미생물 감소·항염), 항생제 페이스트(TAP)는 E. faecalis 표적·통증용(Ardila 2026, Shunmugavelu 2025).
-> - 결과 수준: 단회 vs 다회 내원 치유율 동등~단회 우위(Wong 2015 RCT, Rossi-Fedele 2023); 최종 보철(coronal restoration) 적합도가 주요 예후 인자(Llena 2020); 어떤 활성화·신규 세정제도 outcome-level 임상 이득은 아직 미입증(Gupta 2025, Boutsioukis 2022).
+> - 결과 수준: 단회 vs 다회 내원 치유율은 유의차 없음(Wong 2015 RCT) 또는 단회 소폭 우위(Rossi-Fedele 2023, 3편·한 편을 빼면 비유의); 최종 보철(coronal restoration) 적합도가 주요 예후 인자(Llena 2020); 어떤 활성화·신규 세정제도 outcome-level 임상 이득은 아직 미입증(Gupta 2025, Boutsioukis 2022).
 > - **최종세정 × 실러 침투 (2026-07 신규)**: Gómez-González 2026 (SR, PRISMA/OSF 등록, in-vitro 21편) — 칼슘실리케이트 실러(CSS)의 상아세관 침투에 대한 최종세정 프로토콜 영향을 종합. NaOCl·17% EDTA가 가장 많이 연구되었고 침투 개선과 대체로 연관되나, **연구간 이질성이 커 특정 세정제·활성화법의 우위를 확정할 수 없음** — §2.2의 EDTA/HEDP 분업 원칙을 실러 침투라는 새 종점으로 확인하되 outcome-level 결론은 아님(침투는 임상 성공의 대리지표일 뿐, 상관성 미검증).
 > - **HEDP 제품의 실러 결합강도 정량화 (2026-07 신규)**: Kamath 2025 (ex-vivo, 60개 치아, POBS+FTIR) — all-in-one 지속적 킬레이션 제품 Dual Rinse HEDP가 Triton·식염수 대비 AH Plus·CeraSeal 모두에서 밀어내기 결합강도(push-out bond strength) 최고(p<0.001); FTIR상 유·무기질 보존도 최고 — §2.2 "HEDP는 NaOCl 양립·smear 예방"(Fortea 2024) 소견에 **실러 접착력이라는 임상 밀접 종점의 수치**를 처음 더함.
 
@@ -236,7 +236,7 @@ GentleWave®(GWS)는 광대역 음향주파수 + 근첨 음압 + 연속 유체�
 | 단독 사용 | 무기질 제거 불가 → 킬레이트제 병용 필수 | Mohammadi 2019 |
 | 작업 원리 | 근관 내 NaOCl 용량 **≤30 μL** 추정 → 유리염소 빠르게 소진, **잦은 교체(replenishment)가 농도보다 중요** | [[endodontics/irrigation/boutsioukis-2022-irrigants-irrigation-methods-status-directions]] |
 
-[확인] NaOCl 농도 선택은 임상 결과에 큰 영향 없음 (Rossi-Fedele 2023, Boutsioukis 2022). 단독 사용 시 도말층 무기질 제거 안 됨 (Mohammadi 2019).
+[확인] NaOCl 농도 간 임상 결과 차이는 보고되지 않았으나 근거가 적어 동등은 미입증 (Rossi-Fedele 2023, Boutsioukis 2022). 단독 사용 시 도말층 무기질 제거 안 됨 (Mohammadi 2019).
 
 [확인] Boutsioukis & Arias-Moliz 2022의 패러다임 재정의 — **기구조작(instrumentation)은 세정액 접근로 확보, 실제 소독은 세정액이 수행.** 근관 내 세정액 용량이 ≤30 μL로 매우 작아 유리염소가 수분 내 소진되므로, NaOCl 농도를 올리는 것보다 **자주 새 용액으로 교체**하는 것이 실효 농도 유지에 결정적이다. 위생사 실무로는 '한 번 많이' 보다 '자주 갈아주기'.
 
@@ -301,12 +301,12 @@ GentleWave®(GWS)는 광대역 음향주파수 + 근첨 음압 + 연속 유체�
 | Confidence | 출처 | 핵심 결과 |
 |---|---|---|
 | **rct (n=220, 18–45개월)** | [[endodontics/irrigation/wong-2015-treatment-outcomes-single-visit-versus]] | **단회 vs 다회 내원 성공률 유의차 없음** (88.9% vs 87.4%, p=0.729), 술후 통증 동등; 단회가 의자시간 ~31분 단축 |
-| **sr+ma (clinical)** | [[endodontics/irrigation/rossi-fedele-2023-irrigation-dressing-apical-periodontitis-sr-ma]] | **단회치료가 Ca(OH)₂ 다회보다 방사선 치유 우수** (RR 1.10, 1.03–1.19); NaOCl 농도·CHX vs NaOCl 7일 통증 NS |
+| **sr+ma (clinical)** | [[endodontics/irrigation/rossi-fedele-2023-irrigation-dressing-apical-periodontitis-sr-ma]] | **단회치료가 Ca(OH)₂ 다회보다 방사선 치유 우수** (RR 1.10, 1.03–1.19; 3편, 한 편이 77.2%, 빼면 비유의); NaOCl 농도·CHX vs NaOCl 비교는 각 1편 또는 7일 통증뿐이라 동등 미입증 |
 | **retrospective (585 치아)** | [[endodontics/irrigation/llena-2020-outcome-root-canal-treatments-provided]] | 전체 치유 ~90.6% [calc]; **최종 보철(coronal restoration) 적합도가 완전 치유의 최대 결정 인자** |
 | **retrospective (199 치아)** | [[endodontics/irrigation/artaza-2024-outcome-nonsurgical-root-canal-treatment]] | 큰 근단병소 NaOCl 1회내원: 초치료 89%(loose)/67%(rigid), 재치료 79%/47%; **과거 농양·항생제·≥10mm·누공이 예후 악화**, CBCT 평가 시 치유율 하락 |
 | **case-report (n=1)** | [[endodontics/irrigation/asgary-2008-endodontic-treatment-large-periradicular-lesion]] | ~25mm 낭종양 병소가 **약물 없이 1회내원 정방향 근관치료만으로 9개월 완전 치유** (누공 2주 소실) |
 
-[확인] Wong 2015 RCT와 Rossi-Fedele 2023 SR+MA를 함께 읽으면: **단회·다회 내원의 성공률은 동등하거나 단회가 약간 우위**, 따라서 다회 방문(Ca(OH)₂ 드레싱)의 정당화는 약함. Artaza 2024·Asgary 2008은 큰 병소도 적절한 NaOCl 화학기계적 처치 + 1회내원으로 치유 가능함을 보이나, Artaza 2024는 농양·대형 병소·누공이 있으면 예후가 떨어짐을 정량화.
+[확인] Wong 2015 RCT와 Rossi-Fedele 2023 SR+MA를 함께 읽으면: **다회 내원이 더 낫다는 근거는 없고**, 단회 우위도 시험 한 편에 크게 의존해 확정되지 않음. Artaza 2024·Asgary 2008은 큰 병소도 적절한 NaOCl 화학기계적 처치 + 1회내원으로 치유 가능함을 보이나, Artaza 2024는 농양·대형 병소·누공이 있으면 예후가 떨어짐을 정량화.
 
 [확인] Llena 2020 — **세정·근관충전 품질만큼 최종 보철 적합도가 치유를 좌우**. 세정을 완벽히 해도 coronal leakage가 있으면 실패 → 위생사·술자 단계에서 임시·최종 수복 밀폐 강조.
 
@@ -362,9 +362,9 @@ GentleWave®(GWS)는 광대역 음향주파수 + 근첨 음압 + 연속 유체�
 | Ca(OH)₂ 제거 | PUI > XPF, NaOCl+EDTA 시 동등 (Zhou SR+MA) | — | — |
 | 킬레이트제 선택 | EDTA 17% 최우수, HEDP 양립성 (Fortea SR) | 말레산 근첨 우위 (Rao scoping), herbal 미성숙 (Teja SR) | 말레산 임상 RCT |
 | 상아질 손상 | 전 세정제 미세경도↓ (Agarwal SR+MA), NaOCl 유기질/EDTA 무기질 (Elfarraj SR) | gel 잔류 (Nascimento), 농도↓ 권장 (Padmakumar) | 임상 파절률 연관성 |
-| 단회 vs 다회 | **성공률 동등** (Wong 2015 RCT), 단회 치유 우위 (Rossi-Fedele SR+MA) | 큰 병소도 1회 가능 (Artaza 후향, Asgary 증례) | 농양·대형병소 RCT |
+| 단회 vs 다회 | **성공률 유의차 없음** (Wong 2015 RCT), 단회 치유 소폭 우위는 불안정 (Rossi-Fedele SR+MA, 3편) | 큰 병소도 1회 가능 (Artaza 후향, Asgary 증례) | 농양·대형병소 RCT |
 | 예후 인자 | — | 최종 보철 적합도 (Llena 후향), 농양·≥10mm·누공 악화 (Artaza) | — |
-| NaOCl 농도 | 1–6% 동등 (Rossi-Fedele) | 상아질 보호 시 농도↓ (Padmakumar, Agarwal) | — |
+| NaOCl 농도 | 농도 간 유의차 없음, 1편뿐 (Rossi-Fedele) | 상아질 보호 시 농도↓ (Padmakumar, Agarwal) | — |
 | QMix 활용 | E. faecalis 우수 (Lim SR) | 단일 최종 세정 (Shalavi), NaOCl 혼합 금지 | 임상 RCT 부족 |
 
 ---
@@ -397,7 +397,7 @@ GentleWave®(GWS)는 광대역 음향주파수 + 근첨 음압 + 연속 유체�
 7. **증류수 중간 세정 필수** — NaOCl과 EDTA/CHX/QMix 직접 접촉 시 PCA 침전 (Shalavi 2021)
 8. **상아질 보호 — 농도·시간 절제, 액상 우선** — 전 세정제가 상아질 연화 (Agarwal 2024, Padmakumar 2022), gel 잔류 회피 (Nascimento 2015)
 9. **내원간 약제는 선택적** — 농양·대형병소·재치료(E. faecalis)에 한정; CH가 1차 표준(~99.5%·항염), TAP는 표적·통증용 (Ardila 2026, Shunmugavelu 2025)
-10. **단회치료로 충분** — 다회 Ca(OH)₂ 대비 성공률 동등~우위 (Wong 2015 RCT, Rossi-Fedele 2023)
+10. **단회치료로 충분** — 다회 Ca(OH)₂ 대비 성공률 유의차 없음 (Wong 2015 RCT; Rossi-Fedele 2023의 단회 우위는 불안정)
 11. **최종 수복 밀폐가 치유 좌우** — coronal restoration 적합도가 주요 예후 인자 (Llena 2020); 단 어떤 활성화·신규 세정제도 outcome-level 이득은 아직 미입증 (Gupta 2025, Boutsioukis 2022)
 
 ---

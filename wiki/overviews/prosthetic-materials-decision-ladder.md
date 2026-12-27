@@ -68,7 +68,7 @@ Two common misjudgments: "veneered ceramic is esthetically superior" (monolithic
 | [[prosthetic-materials/gseibat-2025-zirconia-metal-ceramic-posterior-5year-rct]] | rct (5y) | 디지털 Zr vs PFM 후방 — 생존 동등, Zr 칩핑 없음 |
 | [[prosthetic-materials/hosseini-2022-zirconia-metal-implant-premolar-5year-rct]] | rct (5y) | 소구치 임플란트 — Zr-based vs metal-based 동등, Zr 칩핑 없음 |
 | [[prosthetic-materials/waltenberger-2025-zirconia-implant-dentistry-guideline]] | consensus (DGI/DGZMK S3) | 단관 LDS/Zr 권고. 단위 브릿지·전악 — 3Y-TZP만 근거 충분 |
-| [[prosthetic-materials/laumbacher-2021-zirconia-prosthetic-restorations-long-term-sr]] | sr (38 SR overview) | ~10,000 Zr restorations — 5y 양호. 베니어 칩핑이 주 합병증. 단일체 해결 |
+| [[prosthetic-materials/laumbacher-2021-zirconia-prosthetic-restorations-long-term-sr]] | sr (38 SR overview) | ~10,000 Zr restorations — 5y 양호. 베니어 칩핑이 주 합병증. 단일체로 줄일 수 있다는 것은 저자 의견(임상 SR 드묾) |
 | [[prosthetic-materials/manziuc-2023-zls-ceramic-digital-dentistry-review]] | narrative-review | ZLS (지르코니아 강화 리튬실리케이트) — LDS 강도↑, Zr 투명도↓ 중간 절충형 |
 
 **임상 ladder (단관)**:

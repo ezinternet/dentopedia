@@ -15,33 +15,38 @@ tags: []
 
 ## Three-line Summary
 
-RCT comparing flapless immediate implant placement with versus without xenograft filling of the buccal gap at anterior and premolar sites, assessing buccal bone level changes at 6 and 12 months.
+Randomized trial of flapless immediate implants in anterior and premolar sites with (n = 14) versus without (n = 13) xenograft in the buccal gap; buccal bone was measured at 24 hours and again at 4–6 months.
 
-The xenograft-filled group showed significantly less buccal bone resorption at both 6 and 12 months, with no implant failures in either group.
+Buccal bone height change did not differ between groups (−1.30 ± 2.38 mm versus −1.66 ± 2.67 mm; P = 0.72); the authors conclude that xenograft failed to prevent buccal bone resorption.
 
-Even with a flapless approach that preserves blood supply and soft tissue contour, xenograft filling of the buccal gap provides additional hard-tissue protection; the combined approach (flapless + graft) appears optimal.
+The groups were unbalanced at baseline (1.92 versus 0.95 mm, P = 0.02) and small, and every site was flapless, so the trial cannot show whether a flapless approach itself is beneficial.
 
 ## 세줄요약
 
-전치부 및 소구치 부위에서 무피판 즉시 식립 시 협측 간격의 이종골(Xenograft) 충전 유무를 비교한 RCT(6·12개월 추적).
+무작위 임상시험: 전치·소구치 무피판 즉시식립에서 협측 간격 이종골 (Xenograft) 이식군 (n = 14)과 비이식군 (n = 13) 비교; 식립 24시간과 4–6개월에 협측골 측정.
 
-이종골 충전군에서 6개월·12개월 모두 협측 골 흡수가 유의하게 적었으며, 양 군 모두 임플란트 실패는 없었다.
+협측골 높이 변화는 두 군 간 차이가 없었음 (−1.30 ± 2.38 mm 대 −1.66 ± 2.67 mm; P = 0.72); 이종골이 협측골 흡수를 막지 못했다는 것이 저자 결론.
 
-혈류와 연조직 윤곽을 보존하는 무피판 술식에서도 협측 간격 골이식이 경조직 보호에 추가적으로 기여하므로, 무피판 + 이식의 병합 접근이 최적으로 판단된다.
+표본이 작고 기저치가 불균형 (1.92 대 0.95 mm, P = 0.02)하며, 모든 부위가 무피판이라 무피판 술식 자체의 이점은 이 연구로 알 수 없음.
 
 ## Summary
-RCT assessing flapless immediate implant placement with vs without xenograft filling on buccal bone level at 6 and 12 months.
 
-## Key Contributions
-- Flapless approach preserves blood supply and soft tissue contour
-- Xenograft filling group: significantly less buccal bone resorption at 6 and 12 months
-- Both groups: no implant failures reported
+Both groups were placed flapless; only the graft differed. The graft gave no significant protection of buccal bone height at 4–6 months. There is no 12-month assessment.
 
 ## Methodology
-RCT; anterior and premolar sites; flapless immediate implant.
+
+RCT; anterior and premolar sites; flapless immediate implants; xenograft (n = 14) versus no graft (n = 13); imaging at 24 hours and 4–6 months.
 
 ## Results
-Xenograft filling beneficial even with flapless approach. Flapless technique reduces tissue trauma. Combined approach (flapless + graft) optimal.
+
+- Buccal bone height change: −1.30 ± 2.38 mm (graft) versus −1.66 ± 2.67 mm (no graft), P = 0.72
+- Within-group change: P = 0.06 and P = 0.04
+- Baseline imbalance: 1.92 versus 0.95 mm, P = 0.02
+
+## Limitations
+
+- Small sample, baseline imbalance, 4–6 months of follow-up
+- No flap-elevation comparison group
 
 ## Related Papers
 - [[immediate-implant/gap-grafting/sanz-2017-bone-graft-gap-immediate-implant-rct]] — related

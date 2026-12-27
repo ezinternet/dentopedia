@@ -250,7 +250,7 @@ Papers that cite this overview but were not yet covered above.
 - [[bone-regeneration/ridge-preservation/ucer-2023-extraction-socket-augmentation-platelet-rich-fibrin]] — PRF + 골이식
 - [[bone-regeneration/ayoub-2018-ridge-splitting-horizontal-augmentation-case]] — ridge split case
 - [[bone-regeneration/tallarico-2025-peri-implantitis-guided-bone-regeneration-case]] — peri-implantitis GBR digital
-- [[bone-regeneration/ridge-preservation/couso-queiruga-2021-post-extraction-dimensional-changes-systematic]] — 시간별 흡수 곡선 SR+MA (correct stem)
+- [[bone-regeneration/ridge-preservation/couso-queiruga-2021-post-extraction-dimensional-changes-systematic]] — 치아 부위별 흡수량 SR+MA (correct stem)
 
 ### pipeline (registered trial — results pending)
 

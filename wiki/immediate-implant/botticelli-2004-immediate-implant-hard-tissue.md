@@ -53,5 +53,5 @@ Prospective human in-vivo study (18 subjects, 21 immediate implants) with 4-mont
 | Gap fill | — | Complete woven bone |
 
 ## Related Papers
-- [[immediate-implant/araujo-2005-ridge-alterations-immediate-implant-dog]] — animal study confirming same finding (bundle bone resorption)
+- [[immediate-implant/araujo-2005-ridge-alterations-immediate-implant-dog]] — animal study confirming the same finding (buccal wall resorption)
 - [[bone-regeneration/ridge-preservation/araujo-2005-dimensional-ridge-alterations-tooth-extraction]] — extraction-only controls

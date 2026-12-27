@@ -383,7 +383,7 @@ footer{text-align:center;color:var(--muted);font-size:14px;margin-top:24px}
       if(si.reg!=="ant"){
         A4.push('<div class="info"><b>소켓쉴드(SST)는 이 부위의 술식이 아니다.</b> SST 근거는 <b>심미부(전치)</b> 협측 plate 보존에서 나왔다. '+si.n+'에서는 해당하지 않는다.</div>');
       } else A4.push(exp
-        ? '<div class="warn"><b>소켓쉴드(SST) — 숙련자 한정 선택지.</b> 합병증 9.5%, 합병증 없는 생존 90.5%, 근거수준 낮음(Ogawa 2022, 20편 288명). Gharpure 2022는 협측골 MD −0.5mm 우위·합병증 5–17%. <b>합병증 사전 동의 필수</b>이며 국내 학회 공식 인정 절차는 없다. <span class="cite">[확인]</span></div>'
+        ? '<div class="warn"><b>소켓쉴드(SST) — 숙련자 한정 선택지.</b> 합병증 9.5%(274건 중 26건, 이 중 25건이 한 연구에서 나와 과소보고 가능), 근거수준 낮음(Ogawa 2022, 20편 288명). Gharpure 2022는 협측골 MD −0.5mm 우위·합병증 5–17%. <b>합병증 사전 동의 필수</b>이며 국내 학회 공식 인정 절차는 없다. <span class="cite">[확인]</span></div>'
         : '<div class="stop"><b>소켓쉴드(SST)는 이 케이스에서 권하지 않는다</b> — 숙련자 한정 술식이다. 합병증 9.5%(Ogawa 2022). 협측 보존이 critical하고 다른 선택지가 어려운 경우에만, 숙련 조건에서 고려한다.</div>');
     }
     document.getElementById("a4").innerHTML=A4.join("");

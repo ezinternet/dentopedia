@@ -24,7 +24,7 @@ tags: [dental-materials, zirconia, 3y-tzp, 4y-psz, 5y-psz, uhtz, monolithic, tra
 > - 축② 적응증: 후방부 단관·장경간 FPD → 3Y-TZP(강도), 전치부 단관 → 5Y-PSZ 또는 multilayer M5Y(투명도), 전치부 short-span FPD → 4Y-PSZ. "투명한 UHTZ를 전 부위에"는 오판(후방부 stress에서 파절).
 > - 축③ 두께: grade별 제조사 권장 최소 두께 확보. 공통 최소치(1.5mm)나 <1mm 파절 급증을 입증한 보유 논문은 없음(2026-12-23 원문 대조로 정정). "Zr는 강하니 minimal prep OK"는 오판.
 > - FPD 베니어 칩핑이 5년 실데이터 최다 합병증(Lolos 2025) → monolithic으로 회피 가능. Connector 단면: 후방부 4mm², 전치부 9mm²(3Y 기준).
-> - 축④ 대합치 마모: 단일체 Zr 마모는 임상 허용, 연마(polishing) < 유약(glazing)의 역설 — 유약 표면이 첫 layer 마모 후 거친 표면 노출(Steiner 2024). Zr < 금속도재·장석도재, 단 **LDS보다 적지 않음**(León Velastegui 2022: Zr 0.2574 vs LDS 0.0189 μm; Lawson 2014 연마 시 대등). Grade 간 차이는 표면처리에 비해 작음. 상세·교정 근거는 [[overviews/zirconia-antagonist-enamel-wear-overview]].
+> - 축④ 대합치 마모: 단일체 Zr 마모는 임상 허용, 연마(polishing) < 유약(glazing)의 역설 — 유약 아래 표면 상태가 마모를 좌우하며 연마 단독이 최저(Steiner 2024). Zr < 금속도재·장석도재, 단 **LDS보다 적지 않음**(León Velastegui 2022: Zr 0.2574 vs LDS 0.0189 μm; Lawson 2014 연마 시 대등). Grade 간 차이는 표면처리에 비해 작음. 상세·교정 근거는 [[overviews/zirconia-antagonist-enamel-wear-overview]].
 > - 임상: 모든 grade 시적 후 occlusal 조정 → 연마 마감(유약 회피), 인계받은 유약 보철 조정부는 재폴리싱.
 > - 축⑤ 접착: 모든 grade 공통 APC(Air-abrasion 50µm Al₂O₃ 1-2 bar + MDP primer + resin cement). MDP는 표면 hydroxyl group에 결합하므로 cubic에도 결합한다고 보고된다(Comba 2021 고찰). 단 같은 연구에서 큐빅 지르코니아의 4개 접착법 모두 10,000회 열순환 후 유의하게 감소했다. 상세 SOP는 ladder 축 1 위임.
 > - 한국 가용성: Katana(STML/UTML, 전치부 1순위), IPS e.max ZirCAD(Prime 3Y/5Y 조성 그라디언트·MT Multi 4Y/5Y·MT 4Y·LT 3Y), BruxZir(수입 monolithic 3Y/4Y), 국산(DDS·HASS 등 3Y-TZP 후방부).
@@ -36,7 +36,7 @@ tags: [dental-materials, zirconia, 3y-tzp, 4y-psz, 5y-psz, uhtz, monolithic, tra
 
 Sub-overview decomposing dental zirconia grade selection (3Y-TZP, 4Y-PSZ, 5Y-PSZ, 6Y/UHTZ) into 5 axes: crystallography and the strength–translucency trade-off, grade × indication matrix, thickness–fracture threshold, antagonist enamel wear, and adhesion/surface treatment; yttria ↑ = translucency ↑ but strength ↓ (measured 3Y 1133 vs 5Y 562 MPa, Hergeröder 2022; UHTZ reported at 5Y-level strength, Ban 2023), with grade × indication: posterior FPD/high-load → 3Y, anterior single crown → 5Y-PSZ/multilayer, anterior short-span FPD → 4Y-PSZ.
 
-Keep the manufacturer's minimum occlusal thickness for each grade (no held paper establishes a common 1.5 mm minimum); polishing beats glazing for antagonist wear (glazing leaves rough surface after first layer wears; Steiner 2024); all grades use the same APC bonding protocol (air-abrasion + MDP primer + resin cement); on cubic zirconia all four bonding systems tested lost strength significantly after 10,000 thermocycles (Comba 2021 in vitro).
+Keep the manufacturer's minimum occlusal thickness for each grade (no held paper establishes a common 1.5 mm minimum); polishing beats glazing for antagonist wear (the surface beneath the glaze determines wear, and polishing alone was lowest; Steiner 2024); all grades use the same APC bonding protocol (air-abrasion + MDP primer + resin cement); on cubic zirconia all four bonding systems tested lost strength significantly after 10,000 thermocycles (Comba 2021 in vitro).
 
 Clinical error patterns to avoid: placing UHTZ in posterior high-load sites; "zirconia is strong so minimal prep is fine"; assuming 5Y-PSZ bonds poorly because it is cubic; re-glazing after intraoral occlusal adjustment instead of polishing.
 
@@ -44,7 +44,7 @@ Clinical error patterns to avoid: placing UHTZ in posterior high-load sites; "zi
 
 치과용 지르코니아 grade 선택 5축 sub-overview: 이트리아 함량 ↑ = 투명도 ↑·강도 ↓(실측 3Y 1133 vs 5Y 562 MPa, Hergeröder 2022; UHTZ는 5Y 수준 강도로 보고, Ban 2023); grade × 적응증 매트릭스 — 후방부 FPD/고하중 → 3Y-TZP, 전치부 단관 → 5Y-PSZ/multilayer, 전치부 단교 → 4Y-PSZ.
 
-grade별 제조사 권장 최소 교합면 두께 확보(공통 1.5 mm를 입증한 보유 논문 없음); 대합치 마모는 연마(polishing) < 유약(glazing) 역설 — 유약층 마모 후 거친 면 노출(Steiner 2024); 지르코니아 마모량 < 금속도재·장석도재(Aljomard 2022 SR+MA, Shah 2024 umbrella), LDS와는 대등하거나 LDS가 더 적음(León Velastegui 2022 via Shah 2024; Lawson 2014).
+grade별 제조사 권장 최소 교합면 두께 확보(공통 1.5 mm를 입증한 보유 논문 없음); 대합치 마모는 연마(polishing) < 유약(glazing) 역설 — 유약 아래 표면 상태가 마모를 좌우(Steiner 2024); 지르코니아 마모량 < 금속도재·장석도재(Aljomard 2022 SR+MA, Shah 2024 umbrella), LDS와는 대등하거나 LDS가 더 적음(León Velastegui 2022 via Shah 2024; Lawson 2014).
 
 접착: 모든 grade 공통 APC(air-abrasion + MDP primer + resin cement); 큐빅 지르코니아는 4개 접착법 모두 열순환 후 유의 감소(Comba 2021 in vitro); UHTZ를 전 부위에 쓰거나 "Zr 강하니 최소삭제 OK"는 오판 — 임상 결정은 적응증 → 두께 → 표면처리 순으로 판단한다.
 
@@ -141,9 +141,9 @@ grade별 제조사 권장 최소 교합면 두께 확보(공통 1.5 mm를 입증
 
 | Spine paper | Evidence | Key finding |
 |---|---|---|
-| [[dental-materials/zirconia/aljomard-2022-enamel-wear-monolithic-zirconia-sr-ma]] | sr+ma (25 편, MA 3편) | **단일체 Zr 대합치 enamel 마모 임상 허용**. 연마 < 유약. 표면 거칠기가 dominant determinant. Grade 간 차이는 표면처리에 비해 작음 |
+| [[dental-materials/zirconia/aljomard-2022-enamel-wear-monolithic-zirconia-sr-ma]] | sr+ma (25 편, MA 3편) | **단일체 Zr 대합치 enamel 마모 임상 허용**. 연마 < 유약. 최종 표면 상태가 핵심. 초록에 효과크기 없음(실험실 연구만) |
 | [[dental-materials/zirconia/shah-2024-enamel-wear-zirconia-umbrella-review]] | sr (umbrella, 4 SR) | 연마 Zr 마모율은 break-in 후 자연 enamel 수준으로 감소(León Velastegui) — 단 Solá-Ruíz 2020 SR+MA는 시간 경과에 따라 마모 증가 보고. 연마 < 유약. 장석도재 8.9149 > Zr 0.2574 > LDS 0.0189 μm. 이질성 큼 (MA 불가) |
-| [[dental-materials/zirconia/steiner-2024-zirconia-conditioning-glazing-enamel-wear]] | in-vitro | **Glazing 이 오히려 wear ↑**. 유약 표면이 매끄러워 보이지만 마모 시 거친 표면 노출. 연마 maintenance 가 우수 |
+| [[dental-materials/zirconia/steiner-2024-zirconia-conditioning-glazing-enamel-wear]] | in-vitro | **연마 단독이 최저(0.4 mm³), 연마 후 유약은 1.4로 자연치(1.6)와 비슷, 거친 면·소결면 위 유약은 3.5–3.8**. 유약 표면이 매끄러워 보이지만 마모 시 거친 표면 노출. 연마 maintenance 가 우수 |
 | [[dental-materials/zirconia/badawy-2025-enamel-wear-zirconia-endocrowns-2year]] | prospective (2y) | Endocrown wear — 임상 허용 범위 |
 
 **임상 ladder — 보철 마무리**:
@@ -152,9 +152,9 @@ grade별 제조사 권장 최소 교합면 두께 확보(공통 1.5 mm를 입증
 3. 대합치가 자연치 (특히 노인 환자 enamel 얇음) → 연마 더 엄격. Aljomard 2022 의 연마 protocol.
 4. 대합치가 도재·LDS → wear couple 동등. Zr 의 wear 이점 작음.
 
-**Aljomard 2022 의 함의**: Grade 간 차이는 마모량에서 작음. Polishing protocol 이 dominant. [확인]
+**Aljomard 2022 의 함의**: 연마면이 유약면보다 마모가 적고 최종 표면 상태가 핵심이다. grade 간 비교는 초록에 없다. [확인]
 
-**오판 패턴**: "유약이 매끄러워서 마모 적다" — Shah 2024 + Steiner 2024 직접 반박. 유약이 첫 layer 마모 후 거친 표면 노출. [확인]
+**오판 패턴**: "유약이 매끄러워서 마모 적다" — Shah 2024 + Steiner 2024 반박. 유약 아래 표면이 거칠면 마모가 크고, 연마 단독이 가장 적다. [확인]
 
 ### 축 5 — Adhesion · Surface Treatment (grade 별 차이)
 

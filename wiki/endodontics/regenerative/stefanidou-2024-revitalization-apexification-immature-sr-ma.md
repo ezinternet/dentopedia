@@ -46,5 +46,5 @@ PubMed, ScienceDirect, Google Scholar, Embase; immature necrotic teeth; root len
 - 생존율·성공율: 양 군 유사
 
 ## Related Papers
-- [[endodontics/regenerative/panda-2022-regenerative-apexification-immature-teeth-sr-ma]] — 동일 방향 SR+MA
+- [[endodontics/regenerative/panda-2022-regenerative-apexification-immature-teeth-sr-ma]] — 생존·성공률은 같은 방향, 치근 길이 차이는 Panda에서 비유의(I² 98%)인 SR+MA
 - [[endodontics/regenerative/torabinejad-2017-ret-mta-apical-plug-sr-ma]] — RET vs MAP 생존

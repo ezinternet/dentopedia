@@ -49,7 +49,7 @@ lang: ko
 > 모든 술식 임플란트 생존율 **97–99% 동등** — 선택은 생존율이 아니라 침습·합병증·비용으로 한다.
 > RBH ≥5mm → 경치조골 (Transcrestal, TSFE), <5mm → 측방창 (Lateral, LSA). 골밀도화 (Osseodensification, OD) 도입 시 4mm까지 TSFE 확장.
 
-[근거강함] · Sirinirund 2025 SR (n=2,732), Starch-Jensen 2025 SR+MA
+[관용적 기준] · Starch-Jensen 2025 SR+MA (Sirinirund 2025는 5mm 기준을 검증하지 않음)
 
 ---
 
@@ -82,12 +82,12 @@ CBCT RBH 측정
 
 ## Slide 5 — 축①: RBH 근거
 
-- **Sirinirund 2025 SR** (36편, 2,732 MSFA): ≥5mm = 경치조골, <5mm = 측방창
+- **Sirinirund 2025 SR** (36편, 2,732 MSFA): 최소침습 경치조골·측방창 모두 충분한 거상, 술식별 결과 없음
 - **Decker 2024 SR** (25년 scoping, 37편): TSFE 4 modalities, 5년 추적 유효
 - **Shalash 2023 prospective** (n=16): RBH 4–7mm에서 OD-TSFE 가능, 평균 거상 4.42mm, 1년 100%
 - **Toledano 2022 SR+MA** (14 RCT, 901 implant): 단임플란트(≤6mm) = 표준+거상 동등, MBL 더 적음
 
-[근거강함] — 5mm 임계값은 SR 수준 근거. 3–4mm 회색지대는 RCT 미해결.
+[관용적 기준] — 5mm 임계값은 Sirinirund 2025가 검증한 값이 아니다. 3–4mm 회색지대는 RCT 미해결.
 
 ---
 

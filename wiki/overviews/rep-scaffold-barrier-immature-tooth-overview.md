@@ -151,7 +151,7 @@ Combining both axes into a clinical decision table for necrotic immature permane
 The existing overview ([[overviews/regenerative-endodontics-rep-overview]]) established:
 
 1. REP ≈ MAP for survival (97.8% vs 97.1%) and success (91.3% vs 94.6%), LOW evidence (Torabinejad 2017 SR+MA)
-2. REP > MAP for root elongation and dentinal wall thickening (Panda 2022, Stefanidou 2024, two independent SR+MAs)
+2. REP > MAP for root elongation and dentinal wall thickening in Stefanidou 2024; Panda 2022 found no significant root-length difference (MD 1.98, 95% CI −0.36 to 4.32) and did not pool wall thickness
 3. Disinfection: CH ≈ TAP (both ~97% 1-year success) > DAP (84.2%), Alovisi 2026 SR+MA — equal efficacy → prefer CH (no crown discolouration risk)
 4. LPRF scaffold: NOT recommended (2/14 retreatments + persistent periapical periodontitis at 3 years)
 
@@ -188,7 +188,7 @@ Intracanal medicament?
 - [[overviews/regenerative-endodontics-rep-overview]] — parent synthesis: REP vs MAP survival/success equivalence, disinfection protocol, LPRF scaffold warning; this overview extends it with scaffold-type and barrier-material axes
 - [[endodontics/regenerative/alqedairi-2026-regenerative-endodontic-procedures-immature]] — narrative review (Cureus 2026): biological mechanisms, scaffold comparison, clinical protocol, 2-decade outcome synthesis
 - [[endodontics/regenerative/li-2026-white-mta-regenerative-apexification-immature]] — SR+MA (PROSPERO CRD420261337704; 15 studies, 4 RCTs): WMTA radiographic success 0.99, PC vs BC OR 3.56, WMTA discolouration 58.33% vs Biodentine 7.69% (P=.01)
-- [[endodontics/regenerative/panda-2022-regenerative-apexification-immature-teeth-sr-ma]] — SR+MA: REP superior to apexification for root length and dentinal wall thickness with similar survival/success; foundational evidence for Axis 1 scaffold interpretation
+- [[endodontics/regenerative/panda-2022-regenerative-apexification-immature-teeth-sr-ma]] — SR+MA: similar survival/success; root-length gain not significantly different (I² = 98%), wall thickness not pooled; foundational evidence for Axis 1 scaffold interpretation
 - [[endodontics/regenerative/torabinejad-2017-ret-mta-apical-plug-sr-ma]] — SR+MA: REP vs MTA apical plug survival/success equivalence; earlier WMTA evidence base
 - [[endodontics/regenerative/stefanidou-2024-revitalization-apexification-immature-sr-ma]] — companion SR+MA on revitalization vs apexification outcomes; adds scaffold-type granularity context
 
