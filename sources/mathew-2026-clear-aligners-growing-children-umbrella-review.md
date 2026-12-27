@@ -75,7 +75,7 @@ Umbrella review (JBI methodology, 6 SRs from 1,609 records): CA in growing patie
 - Fonseca Planells 2026 — SR+MA on CA maxillary expansion in growing patients, confirms dentoalveolar predominance, skeletal inferiority vs conventional expanders
 - Bruni 2024 — prospective, Invisalign First mixed-dentition expansion accuracy (40 children, 8.7 yr mean)
 - Serafin 2026 — SR+MA on Invisalign First mixed-dentition expansion predictability
-- Gazzani 2026 — prospective 2-year Invisalign First stability in mixed dentition
+- Gazzani 2026 — retrospective 2-year Invisalign First stability in mixed dentition
 - Yassir 2022 — umbrella review of 18 SRs on CA therapy broadly, noting limited skeletal and long-term evidence
 
 ## 7. Glossary

@@ -172,7 +172,7 @@ Aceclofenac's benefit was statistically significant only in the articaine group 
 
 ### 4.4 Modified Protocol Success vs Conventional IANB
 
-[확인] Li 2025 SR+MA: modified protocols (articaine substitution, supplemental infiltration, volume increase, additives) achieve **OR = 3.34** (95% CI: 2.49–4.48; I² = 0%) compared to conventional IANB with 2% lidocaine alone — a 3.34-fold improvement.
+[확인] Li 2025 SR+MA: modified protocols (articaine substitution, supplemental infiltration, volume increase, additives) achieve **OR = 3.34** (95% CI: 2.49–4.48; I² = 0%) compared to conventional IANB with 2% lidocaine alone — an odds ratio, not a 3.34-fold success rate.
 
 ---
 
@@ -180,7 +180,7 @@ Aceclofenac's benefit was statistically significant only in the articaine group 
 
 | Intervention | Evidence | Key number | Paper |
 |---|---|---|---|
-| Conventional IANB failure rate in SIP | SR+MA (16 RCTs) | 12–65% failure | [[local-anesthesia/li-2025-anesthesia-protocols-symptomatic-irreversible-pulpitis-meta-analysis]] |
+| Conventional IANB failure rate in SIP | Background range cited in the paper's introduction (not pooled) | 12–65% failure | [[local-anesthesia/li-2025-anesthesia-protocols-symptomatic-irreversible-pulpitis-meta-analysis]] |
 | Modified protocol vs conventional IANB | SR+MA | OR = 3.34 | [[local-anesthesia/li-2025-anesthesia-protocols-symptomatic-irreversible-pulpitis-meta-analysis]] |
 | Mepivacaine vs articaine IANB (SIP) | RCT n=330 | 35.8% vs 41.2% (NS) | [[local-anesthesia/habib-2022-ianb-mepivacaine-articaine-symptomatic-irreversible-pulpitis]] |
 | ABI vs IO vs PDL vs rIANB | RCT n=182 | 84% > 68% > 48% > 32% | [[local-anesthesia/kanaa-2012-supplementary-techniques-failed-ianb-irreversible-pulpitis]] |

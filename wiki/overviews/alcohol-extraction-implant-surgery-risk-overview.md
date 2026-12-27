@@ -39,7 +39,7 @@ relations:
 > - **결론 4 — 기전은 두 갈래다.** ①골형성: 래트에서 음주 **기간**이 길수록 직접 골-임플란트 접촉률 (Bone-to-Implant Contact, BIC)이 낮아지고 결손은 치근단부에 집중된다. ②숙주면역: 메타분석이 드는 기전은 호중구·대식세포·T세포 기능 저하 → 주위염 취약.
 > - **결론 5 — 가역성 근거가 하나 있다.** 마우스에서 수술 **직후** 음주를 끊으면 임플란트 주위 골형성과 계면 강도가 대조군 수준으로 회복됐다. 단 이는 정형외과(경골) 모델이고, **"수술 전 며칠 금주"를 정당화하지는 않는다** — 실험의 금주는 수술 시점에 시작됐다.
 > - **결론 6 — 출혈은 생각보다 안 난다.** 간경변 환자 190내원/333치아에서 술중 비정상출혈 6.31%·술후 12건이었고 **전부 국소지혈로 조절**됐다. 7편 SR도 출혈 0–8.9%. 혈소판 >16,000/mm³·국제정상화비 (International Normalized Ratio, INR) <3이면 술전 수혈이 필요하지 않다는 것이 두 연구의 결론이다. 혈소판 **수**는 출혈의 16%만 설명한다(기능이 문제).
-> - **결론 7 — 감염 합병증에서는 음주가 유의하다.** 악골 골수염 54명에서 주요 합병증이 음주군 41.2% vs 비음주군 10.8% (p=0.025). 단 흡연(p=0.018)·영양실조(p=0.027)와 같은 표 안에 있고 다변수 보정이 없어 **세 변수를 한 덩어리("숙주 예비력")로 읽어야 한다**.
+> - **결론 7 — 감염 합병증에서는 음주가 유의하다.** 악골 골수염 54명에서 음주 습관은 합병증군의 41.2%, 비합병증군의 10.8%에서 확인됐다 (p=0.025). 뒤집어 계산하면 주요 합병증은 음주자 7/11(63.6%) vs 비음주자 10/43(23.3%)이다. 단 흡연(p=0.018)·영양실조(p=0.027)와 같은 표 안에 있고 다변수 보정이 없어 **세 변수를 한 덩어리("숙주 예비력")로 읽어야 한다**.
 > - **결론 8 — 술전에 물어야 하는 것은 치유가 아니라 금단이다.** 과량 음주력은 알코올 금단 증후군 (Alcohol Withdrawal Syndrome, AWS) 위험이며, 술후 합병증·재원기간·비용을 올린다. 치과에서 할 일은 프로토콜 시행이 아니라 **선별과 의뢰**다.
 > - **결론 9 — 가장 큰 근거 공백: 건성발치와 (Dry Socket, Alveolar Osteitis).** 발치 후 최대 흔한 합병증인데, 건성발치와 위험인자 문헌(36편 확인)은 **음주를 변수로 측정하지 않는다** — 흡연·경구피임제·난발치가 지배적이다. "음주가 건성발치와를 늘린다"는 이 위키는 **주장할 수 없다**.
 > - **실행 요약**: (a) 음주는 "예/아니오"가 아니라 **양·패턴**으로 문진 (b) 과량군은 흡연과 같은 자리에 두고 술전 상담 (c) 간경변 병력은 INR·혈소판 확인 + 국소지혈 계획, 수혈 기본값 아님 (d) 과량 음주력은 금단 위험으로 보고 의뢰 (e) "가벼운 음주가 임플란트를 보호한다"는 어떤 형태로도 환자에게 말하지 않는다.
@@ -96,7 +96,7 @@ Alcohol does not have one dental effect; it has three, and they are managed diff
 | **Implant failure** | Heavy drinking OR 2.78 (2.08–3.91); overall OR 0.87 (0.50–1.51) | Ask about amount; heavy drinkers are a risk group |
 | **Peri-implantitis** | OR 2.07 (1.49–2.85), I² = 0.0%, 3 studies | Same conversation, later timepoint; maintenance matters more |
 | **Extraction bleeding (cirrhosis)** | 0–8.9% events, all locally controlled | Local haemostasis plan; not a transfusion decision |
-| **Jaw osteomyelitis complications** | 41.2% vs 10.8% (p = 0.025) | Host-reserve flag before aggressive jaw surgery |
+| **Jaw osteomyelitis complications** | Alcohol habit in 41.2% of complicated vs 10.8% of uncomplicated cases (p = 0.025) | Host-reserve flag before aggressive jaw surgery |
 | **Post-operative withdrawal** | Direction only (↑ complications, LOS, cost) | Screen and refer; this is a medical problem |
 
 The clinical error to avoid is answering "is alcohol a problem?" as a single yes/no. A patient can be at negligible bleeding risk, meaningful failure risk, and serious withdrawal risk at the same time.

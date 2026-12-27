@@ -21,7 +21,7 @@ text_filename: atieh-2026-open-proximal-contacts-peri-implant-diseases.txt
 
 SR+MA (PROSPERO-registered; 5 non-randomized observational studies, 4882 implants, 1050 with open proximal contact, 24–84 months follow-up) specifically designed to quantify the association between open proximal contacts (OPC) adjacent to implant restorations and peri-implant disease outcomes.
 
-OPC significantly increased peri-implant mucositis risk (RR 1.74, 95% CI 1.06–2.86, P=0.03; +182 cases/1000); however, MBL change (MD 0.07 mm), PPD change (MD 0.11 mm), and peri-implantitis (RR 1.63, P=0.12) were all non-significant; OPC prevalence increased over time (~50% of contacts lost by 9 years).
+OPC significantly increased peri-implant mucositis risk (RR 1.74, 95% CI 1.06–2.86, P=0.03; +182 cases/1000; single study, Latimer, not pooled); however, MBL change (MD 0.07 mm), PPD change (MD 0.11 mm), and peri-implantitis (RR 1.63, P=0.12) were all non-significant; OPC prevalence increased over time (~50% of contacts lost by 9 years).
 
 OPC is a risk indicator for peri-implant mucositis but not yet confirmed to cause peri-implantitis or bone loss; low-to-very-low certainty (GRADE) from observational designs limits causal inference, highlighting the need for longitudinal controlled studies.
 
@@ -29,7 +29,7 @@ OPC is a risk indicator for peri-implant mucositis but not yet confirmed to caus
 
 SR+MA(PROSPERO 등록; 비무작위 관찰연구 5편·임플란트 4882개·개방근위접촉(Open Proximal Contact, OPC) 1050개·추적 24–84개월) — 임플란트 보철 인접 OPC와 임플란트 주위 질환 결과의 연관성 정량화.
 
-OPC가 임플란트 주위 점막염(peri-implant mucositis) 위험을 유의하게 증가시킴(RR 1.74, 95% CI 1.06–2.86, P=0.03; +182건/1000); 그러나 변연 골 소실(Marginal Bone Loss, MBL) 변화(MD 0.07 mm), 탐침 깊이(Probing Pocket Depth, PPD) 변화(MD 0.11 mm), 임플란트 주위염(RR 1.63, P=0.12)은 모두 비유의; OPC 유병률은 시간에 따라 증가(9년에 약 50% 소실).
+OPC가 임플란트 주위 점막염(peri-implant mucositis) 위험을 유의하게 증가시킴(RR 1.74, 95% CI 1.06–2.86, P=0.03; +182건/1000; 통합값이 아니라 Latimer 단일 연구 값); 그러나 변연 골 소실(Marginal Bone Loss, MBL) 변화(MD 0.07 mm), 탐침 깊이(Probing Pocket Depth, PPD) 변화(MD 0.11 mm), 임플란트 주위염(RR 1.63, P=0.12)은 모두 비유의; OPC 유병률은 시간에 따라 증가(9년에 약 50% 소실).
 
 OPC는 점막염의 위험 지표이나 주위염·골 소실에 대한 인과관계는 미확인; GRADE 낮음-매우 낮음의 관찰연구 근거로 인과 추론에 한계가 있어 종단적 대조 연구가 필요.
 

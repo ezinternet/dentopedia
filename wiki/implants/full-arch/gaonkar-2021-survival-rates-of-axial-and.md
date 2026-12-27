@@ -1,6 +1,6 @@
 ---
 title: "Survival rates of axial and tilted implants in the rehabilitation of edentulous jaws using the All-on-four™ concept: A systematic review."
-authors: "Gaonkar, Sneha Harishchandra; Aras, Meena Ajay; Chitre, Vidya"
+authors: "Gaonkar, Sneha Harishchandra; Aras, Meena Ajay; Chitre, Vidya; Mascarenhas, Kennedy; Amin, Bhavya; Rajagopal, Praveen"
 year: 2021
 date: 2021-02-01
 doi: "10.4103/jips.jips_100_20"
@@ -38,7 +38,7 @@ relations:
 
 ## Summary
 
-This systematic review evaluated the survival rates of axial and tilted implants in the rehabilitation of edentulous jaws using the All-on-4 concept. A comprehensive search across MEDLINE, PMC, Google Scholar, Embase, and Cochrane CENTRAL yielded 380 articles, with 25 studies meeting inclusion criteria (minimum 1-year follow-up, human studies, clinical trials reporting survival rates and bone levels). The review included 14 prospective and 11 retrospective studies, encompassing over 7,000 implants. No RCTs were identified.
+This systematic review evaluated the survival rates of axial and tilted implants in the rehabilitation of edentulous jaws using the All-on-4 concept. A comprehensive search across MEDLINE, PMC, Google Scholar, Embase, and Cochrane CENTRAL yielded 380 articles, with 25 studies meeting inclusion criteria (minimum 1-year follow-up, human studies, clinical trials reporting survival rates and bone levels). The review included 14 prospective and 11 retrospective studies; the paper gives no total implant count. No RCTs were identified.
 
 ## Key Contributions
 
@@ -59,7 +59,7 @@ This systematic review evaluated the survival rates of axial and tilted implants
 | **Inclusion Criteria** | Clinical trials, ≥1 year follow-up, human studies, survival rates, bone levels reported |
 | **Exclusion Criteria** | Systematic reviews, case reports, biomechanical/FEA studies, >4 implants, zygomatic/pterygoid implants |
 | **Studies Included** | 25 (14 prospective, 11 retrospective) |
-| **Total Implants** | >7,000 across studies |
+| **Total Implants** | Not stated in the paper |
 | **Follow-up Range** | 12–132 months |
 | **Quality Assessment** | Independent evaluation by two authors |
 

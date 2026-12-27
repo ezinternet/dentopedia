@@ -1,8 +1,14 @@
 ---
 title: "Assessment of clinical readiness, knowledge and attitude, regarding Basic Life Support (BLS) and cardiopulmonary resuscitation (CPR) skill among dentists practicing in Saudi Arabia"
 authors:
-  - Khattak M
-  - "[et al.]"
+  - Khattak O
+  - Ehsan A
+  - Khalid AA
+  - Iqbal A
+  - Chaudhary FA
+  - Baig MN
+  - Alsharari T
+  - Memon MR
 year: 2026
 date: 2026-01-01
 doi: 10.7717/peerj.21098

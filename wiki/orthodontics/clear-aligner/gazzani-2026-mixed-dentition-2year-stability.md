@@ -6,7 +6,7 @@ date: 2026-07-21
 doi: "10.3390/children13020298"
 source: gazzani-2026-mixed-dentition-2year-stability.md
 category: orthodontics/clear-aligner
-evidence_level: prospective
+evidence_level: retrospective
 source_collection: pubmed-text
 full_text: true
 pmid: "41749653"
