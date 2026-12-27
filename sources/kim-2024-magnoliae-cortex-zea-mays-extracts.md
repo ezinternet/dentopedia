@@ -12,19 +12,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Two-month canine RCT (n=10 beagles, 5 per arm) demonstrating that oral combined Magnoliae cortex 40 mg
+Randomized placebo-controlled experiment in 10 beagles (5 per arm) with 8-week ligature-induced periodontitis: oral Magnoliae Cortex 40 mg + Zea mays L. 20 mg (MZ) daily for 2 months vs empty capsule.
 
-+ Zea mays L. extract 20 mg in ligature-induced periodontitis improves GI, PPD, CAL, and BoP
+MZ improved gingival index (4 and 8 weeks), probing depth and clinical attachment loss (8 weeks) and bleeding on probing (4 weeks) vs placebo (all p<0.05), and reduced tissue TNF-α. Blood tests stayed within reference ranges. Of the T-cell changes only lower CD8+ at 8 weeks was significant.
 
-versus vehicle and significantly suppresses tissue TNF-α expression; in vivo confirmation of the in-vitro Magnoliae+Zea mays anti-inflammatory effect.
+With 5 dogs per arm and partial funding from the manufacturer (Dongkook Pharmaceutical), the study does not establish an effect in people.
 
 ## 세줄요약
 
-Two-month canine 무작위 대조 시험 (RCT) (n=10 beagles, 5 per arm) demonstrating that oral combined Magnoliae cortex 40 mg
+비글 10마리(군당 5마리), 8주 결찰 유도 치주염 모델의 무작위 위약 대조 실험: 후박(Magnoliae Cortex) 40 mg + 옥수수(Zea mays L.) 20 mg(MZ)을 2개월간 매일 경구 투여, 대조는 빈 캡슐.
 
-+ Zea mays L. extract 20 mg in ligature-induced periodontitis improves GI, PPD, CAL, and BoP
+MZ는 위약보다 치은 지수(4·8주), 치주낭 깊이와 임상부착소실(8주), 탐침 시 출혈(4주)을 개선했고(모두 p<0.05) 조직 TNF-α를 줄였다. 혈액검사는 참고 범위 안. T세포 변화 중에는 8주의 CD8+ 감소만 유의했다.
 
-대 vehicle and 유의미한 (Significant)ly suppresses tissue TNF-α expression; 생체내 (In vivo) confirmation of the in-vitro Magnoliae+Zea mays anti-inflammatory effect.
+군당 5마리이고 제조사(동국제약)가 일부 지원한 연구로, 사람에서의 효과를 입증하지는 않는다.
 
 ## 1. Document Information
 - Authors: Se Eun Kim¹², Sun Young Hwang¹, Yong Ho Park³, William C. Davis⁴ (Washington State Univ), Kun Taek Park⁵ (Inje Univ, corresponding ktpark@inje.ac.kr)
@@ -32,13 +32,7 @@ Two-month canine 무작위 대조 시험 (RCT) (n=10 beagles, 5 per arm) demonst
 - Journal: BMC Veterinary Research 2024;20:437
 - DOI: 10.1186/s12917-024-04243-0
 - Open Access (Creative Commons BY 4.0)
-- Funding/sponsor: not detailed in extracted text; product is the Korean Insadol-family extract combination
-
-## 2. Key Contributions
-- First in vivo (canine model) demonstration of safety, periodontal clinical efficacy, and immune-modulating activity (CD4+/CD8+ T cells, TNF-α tissue expression) of the Magnoliae cortex (소엽 후박) + Zea mays L. (옥수수 불검화 추출물) combination at lower dose (40 + 20 mg/day) proportional to body weight, over 2 months.
-- Establishes molecular signature: significantly reduced tissue TNF-α expression in MZ group vs control; trends for IL-1β, IL-6, IL-17, IL-8 reduction.
-- Provides safety data: CBC and serum chemistry remained within reference ranges throughout 8-week dosing (only a single transient ↓K⁺ in 1 dog pre-induction).
-- Links in vitro mechanism (Kim 2018, JPIS) to in vivo clinical effect in a periodontitis model that resembles human disease.
+- Funding: partly supported by Dongkook Pharmaceutical, which also provided the capsules
 
 ## 3. Methodology and Architecture
 - Subjects: 10 beagle dogs, ligature-induced periodontitis model
@@ -60,17 +54,19 @@ Two-month canine 무작위 대조 시험 (RCT) (n=10 beagles, 5 per arm) demonst
   - CAL (MZ vs control): baseline 2.40/2.38 → 8 wk **1.39 vs 1.82** (significant)
   - BoP (MZ vs control): baseline 0.81/0.81 → 4 wk 0.63 vs 0.78 (p < 0.05 between groups at 4 wk PM)
   - PI: no significant between-group difference at any time point
-- Immune: CD4+ higher and CD8+ lower in MZ group; significantly differed only at 8 wk PM
+- Immune: CD4+ higher and CD8+ lower in the MZ group; only the CD8+ difference at 8 weeks was significant
 - Tissue cytokines: TNF-α expression significantly lower in MZ group; IL-1β, IL-6, IL-17, IL-8 trended lower
 
 ## 5. Limitations and Future Work
-- Very small sample (n = 5 per arm)
-- Animal model (beagles) with ligature-induced periodontitis — not naturally occurring disease
-- 8-week dosing — short relative to clinical periodontal therapy timescales
-- Blinding of clinical index assessor not explicitly described
-- Mechanism inferred from cytokine expression; no direct anti-microbial assessment in this trial (unlike Kim 2018 in vitro work)
-- Effects of mechanical plaque removal (e.g., professional scaling) not co-administered, which differs from human clinical practice where these drugs are adjunct to SRP
-- Industry/Inje University context — replication by independent group not yet established
+
+- Five dogs per arm, ligature-induced model, 8 weeks.
+- Partly supported by Dongkook Pharmaceutical, which also manufactured and provided the capsules.
+- The abstract implies that both CD4+ and CD8+ differences were significant at 8 weeks; Results and Discussion state that only CD8+ was.
+- An earlier canine study of the same combination is cited, so this is not the first in vivo report.
+
+## Clinical Relevance
+
+Preclinical evidence only. The paper gives the dose of the commercial MZ complex used as an adjuvant in human periodontitis as 105 to 210 mg three times a day; it does not test efficacy in people.
 
 ## 6. Related Work
 - Kim 2018 (JPIS) — in vitro Magnoliae cortex + Zea mays L. modulation of P. gingivalis-induced inflammation in RAW 264.7 macrophages (mechanistic prequel to this paper)
@@ -81,7 +77,7 @@ Two-month canine 무작위 대조 시험 (RCT) (n=10 beagles, 5 per arm) demonst
 - Choi 2015 — critical methodological appraisal of the Insadol clinical-effectiveness evidence base in humans
 
 ## 7. Glossary
-- Magnoliae cortex: bark of Magnolia officinalis stems and roots; active phenolics honokiol & magnolol
+- Magnoliae cortex: bark of Magnolia obovata; active phenolics honokiol & magnolol
 - Zea mays L. extract: corn-derived extract; in periodontal context refers to titrated unsaponifiable fraction (active ingredient of Insadol)
 - Honokiol/magnolol: bioactive phenolic compounds from Magnoliae cortex with documented TNF-α, NF-κB, MAPK inhibition
 - PI/GI/PPD/CAL/BoP: standard clinical periodontal indices (plaque/gingival/pocket depth/clinical attachment loss/bleeding on probing)

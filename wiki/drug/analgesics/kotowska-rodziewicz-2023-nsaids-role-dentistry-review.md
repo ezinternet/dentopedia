@@ -16,22 +16,23 @@ tags: [NSAIDs, ibuprofen, COX-inhibitor, pain, analgesic, anti-inflammatory, oro
 
 ## Three-line Summary
 
-Narrative review (Med Sci Monitor 2023) covering preclinical and clinical NSAID evidence across all dental specialties including conservative, oral surgery, periodontics, orthodontics, and oral medicine.
+Narrative review of nonsteroidal anti-inflammatory drugs (NSAIDs) across dental fields: conservative dentistry and endodontics, oral surgery, orthodontics, temporomandibular disorders, periodontics and oral mucosal disease.
 
-NSAIDs are the WHO first-line drugs for orofacial pain/inflammation and act beyond COX inhibition via NF-κB suppression, iNOS inhibition, and oxidative stress reduction; ibuprofen 400–600 mg is the most evidence-based dental analgesic.
+After extraction the review names oral NSAIDs combined with paracetamol as the drugs of choice. For orthodontic pain it recommends paracetamol, because NSAIDs may slow tooth movement. Around implant procedures it advises considering other analgesics, with particular caution for selective COX-2 inhibitors, because of effects on osseointegration.
 
-Topical NSAIDs (benzydamine, diclofenac) are a promising future direction to preserve efficacy while avoiding systemic GI, renal, and cardiovascular side effects.
+Topical forms may reduce systemic adverse effects, but their efficacy remains debated. The review cites cardiovascular, gastrointestinal and bleeding risks.
 
 ## 세줄요약
 
-서술적 고찰 (Med Sci Monitor 2023): 보존·구외과·치주·교정·구강내과 등 전 진료과에서 NSAIDs의 전임상·임상 근거 정리.
+비스테로이드성 소염진통제(Nonsteroidal Anti-Inflammatory Drugs, NSAIDs)의 치과 분야별 사용에 대한 서술적 고찰: 보존·근관, 구강외과, 교정, 턱관절, 치주, 구강점막 질환.
 
-NSAIDs는 WHO 1차 치과 진통소염제; COX 억제 외 NF-κB·iNOS·산화스트레스 추가 기전 작용; 이부프로펜 400–600 mg이 가장 근거 있는 치과용 진통제.
+발치 후 통증에는 경구 NSAID와 파라세타몰(paracetamol) 병용을 선택약으로 제시. 교정 통증에는 NSAID가 치아 이동을 늦출 수 있어 파라세타몰을 권고. 임플란트 시술에서는 골유착에 대한 영향 때문에 다른 진통제를 고려하고 선택적 COX-2 억제제는 특히 주의하라고 함.
 
-국소 NSAIDs(benzydamine·diclofenac)는 전신 GI·신장·심혈관 부작용 없이 효능을 유지하는 미래 방향으로 제시됨.
+국소 제형은 전신 부작용을 줄일 수 있으나 효과는 논쟁 중. 심혈관·위장관·출혈 위험을 함께 다룬다.
 
 ## Summary
-Narrative review covering NSAIDs in all dental specialties. NSAIDs are the **WHO first-line drugs** for orofacial pain and inflammation. Used across all dental fields. Additional anti-inflammatory mechanisms beyond COX inhibition identified. Topical NSAIDs (benzydamine, diclofenac) represent a promising direction to avoid systemic side effects.
+
+Narrative review of nonsteroidal anti-inflammatory drugs (NSAIDs) across dental fields: conservative dentistry and endodontics, oral surgery, orthodontics, temporomandibular disorders, periodontics and oral mucosal disease. After extraction the review names oral NSAIDs combined with paracetamol as the drugs of choice. For orthodontic pain it recommends paracetamol, because NSAIDs may slow tooth movement. Around implant procedures it advises considering other analgesics, with particular caution for selective COX-2 inhibitors, because of effects on osseointegration.
 
 ## NSAID Mechanisms
 
@@ -43,43 +44,28 @@ Secondary:  NF-kB inhibition → ↓ TNF-α, IL-6, IL-1β
             ↓ Oxidative stress
 ```
 
-## Clinical Applications by Specialty
+## Results
 
-| Dental Field | Indication | Preferred NSAID |
-|---|---|---|
-| Conservative / Endodontics | Pulpitis, post-instrumentation pain | Ibuprofen 400–600mg q6h |
-| Oral Surgery | Post-extraction pain (1st line) | Ibuprofen 400–600mg; ketorolac IM for severe |
-| Periodontics | PGE2-mediated bone resorption (experimental) | Experimental — mostly preclinical |
-| Orthodontics | Post-activation bracket pain | Ibuprofen 400mg; timing 1h pre-activation |
-| Oral Medicine | Aphthous ulcers, mucositis | Topical benzydamine; triamcinolone |
-| Oncology/Orofacial Pain | Cancer pain, facial neuralgia | Part of WHO analgesic ladder (Step 1) |
+| Field | What the review states |
+|---|---|
+| Endodontics | Ibuprofen is discussed at 400–600 mg; a benefit of preoperative dosing is not confirmed |
+| Extraction | Oral NSAID plus paracetamol; for severe third-molar pain, ibuprofen 400–600 mg with paracetamol 650 mg and hydrocodone 10 mg every 6 h for 24–48 h, then ibuprofen 400–600 mg with paracetamol 500 mg every 6 h |
+| Implants | Other analgesics should be considered, particularly in long-term NSAID users; even single doses of selective COX-2 inhibitors may interfere with osseointegration. In one cited cohort implant failure was 44% with perioperative NSAIDs vs 38% without |
+| Orthodontics | Paracetamol recommended; NSAIDs may slow tooth movement |
+| Temporomandibular disorders | Additional measure only; standard oral doses of ibuprofen or diclofenac |
+| Periodontics | One cited RCT (n = 15) of flurbiprofen 50 mg twice daily for 2 months reported less bone loss |
+| Topical use | Benzydamine in pericoronitis was more effective than oral diclofenac or flurbiprofen; diclofenac rinse relieved pain after minor surgery. Overall efficacy is debated |
 
-## Common Dental NSAIDs
+Cautions raised in the review: cardiovascular events (myocardial infarction, stroke), gastrointestinal bleeding (higher with glucocorticoids or bisphosphonates), more intraoperative bleeding with preoperative ibuprofen, ibuprofen–aspirin interaction, worsening of erosive lichen planus, and aspirin in children (Reye syndrome).
 
-| Drug | Class | Dose | Notes |
-|---|---|---|---|
-| Ibuprofen | Non-selective COX-1/2 | 400–600mg q6–8h | Most evidence; OTC available |
-| Diclofenac | Preferential COX-2 | 50mg q8h | Less GI effect |
-| Naproxen | Non-selective | 250–500mg q12h | Longer half-life |
-| Ketorolac | Non-selective | 10mg PO / 30mg IM | Short-term only; severe acute pain |
-| Celecoxib | Selective COX-2 | 200mg q12–24h | ↓ GI risk; ↑ cardiovascular risk |
-| Benzydamine | Topical | Rinse/spray | Mucositis; anti-inflammatory + local anesthetic |
+## Limitations
 
-## Contraindications / Cautions
+- Narrative review without systematic selection or quality grading.
+- Many statements rest on single cited studies.
 
-| Condition | NSAID Risk | Alternative |
-|---|---|---|
-| AERD (Aspirin-exacerbated asthma) | Bronchospasm | Acetaminophen; consider COX-2 selective |
-| Active GI ulcer | GI bleed ↑ | Add PPI; or COX-2 selective |
-| CKD (GFR <30) | ↓ Renal perfusion (prostaglandin-dependent) | Acetaminophen |
-| Anticoagulant therapy | ↑ Bleeding (↓ platelet COX-1 + GI irritation) | Acetaminophen; short course only |
-| CVD / Hypertension | ↓ Antihypertensive effect (ACE-I, diuretics) | Acetaminophen; monitor BP |
-| Pregnancy (3rd trimester) | Premature ductus arteriosus closure | Avoid; acetaminophen |
+## Clinical Relevance
 
-## Topical NSAIDs — Future Direction
-- **Benzydamine (Tantum Verde)**: mucositis, post-extraction pain, aphthous ulcers — well-established
-- **Diclofenac gel/rinse**: experimental for periodontal pocket application
-- Advantage: avoids systemic GI, renal, cardiovascular, antiplatelet side effects
+Useful as an overview of field-specific cautions. Check doses and contraindications against current drug references before prescribing.
 
 ## Related Papers
 - [[drug/anticoagulants/gupta-2022-dental-management-cardiovascular-disease]] — NSAIDs ↓ antihypertensive effect; interaction with epinephrine

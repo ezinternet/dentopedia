@@ -11,30 +11,25 @@ source_collection: external
 
 ## Three-line Summary
 
-Case report of single-patient clinical outcome following indirect (transcrestal) sinus floor elevation using a novel hydraulic lift system for atraumatic membrane elevation. Patient was a 58-year-old female with severely atrophic posterior maxilla scheduled for single-implant rehabilitation of the right maxillary first molar region. Used alloplastic phosphosilicate putty graft material combined with simultaneous implant placement to maximize functional restoration in a compromised anatomical site.
+Case report (58-year-old woman, right maxillary second molar site, residual bone height 4 mm) of transcrestal sinus elevation with a hydraulic lift system, calcium phosphosilicate putty and a simultaneous 4.5 × 11 mm implant.
 
-Preoperative cone-beam computed tomography (CBCT) guided surgical planning in the context of residual ridge atrophy. Hydraulic lift device delivered saline pressure through a crestal osteotomy to atraumatically elevate the Schneiderian membrane while avoiding iatrogenic perforation. Phosphosilicate putty graft (bone substitute) was delivered into the augmented subantral space, and implant was placed with reported achievement of primary stability. Postoperative course described as uneventful with normal healing progression.
+The sinus was elevated to 8 mm. At 5 months the panoramic radiograph was described as showing an 11 mm gain from crest to sinus floor, a figure that probably reflects total height given the 4 mm start. A screw-retained crown was delivered and the 2-month review was satisfactory.
 
-Case report design provides no statistical power or control group for outcome comparison. Long-term implant survival and radiographic bone level stability data not provided; only immediate postoperative outcome reported. Outcome dependent on individual operator skill and specific device selection. Hydraulic lift approach theoretically offers advantages of controlled elevation force and lower perforation risk, but clinical efficacy requires comparative effectiveness trials against standard osteotome or piezo techniques.
+The report does not state whether the membrane perforated or give stability values. The authors note that the technique is blind and is indicated only with at least 4–6 mm of residual height.
 
 ## 세줄요약
 
-독립적(경치조골) 상악동거상술의 단일 환자 사례: hydraulic lift system 사용 및 alloplastic phosphosilicate putty 이식, 동시 식립. 58세 여성, 우측 상악 후방 위축 상악, 제1대구치 부위 식립 계획.
+증례보고(58세 여성, 상악 우측 제2대구치 부위, 잔존골 높이 4 mm): 유압식 거상 기구와 칼슘 포스포실리케이트 퍼티를 이용한 치조정 상악동거상 및 4.5 × 11 mm 임플란트 동시 식립.
 
-Preoperative CBCT 수술 계획. Hydraulic lift는 경 osteotomy를 통해 식염수 압력으로 Schneiderian 막 무외상 거상(천공 회피). Phosphosilicate putty 이식, 일차 안정성 달성 보고. 술후 경과 미병 정상 치유.
+상악동을 8 mm까지 거상. 5개월 파노라마에서 골정에서 상악동저까지 11 mm 증가로 기술했으나, 시작이 4 mm였던 점을 보면 증가량이 아니라 총 높이일 가능성이 크다. 나사 유지형 크라운을 장착했고 2개월 검진은 만족스러웠다고 함.
 
-사례보고는 통계 무력, 대조군 없음. 장기 임플란트 생존·방사선학 MBL 데이터 미보유(술직후만). Operator 경험·기기 선택 의존. Hydraulic lift 이론상 거상력 조절·천공 위험↓ 장점이나 표준 osteotome/piezo와 비교 효과 RCT 필요.
+막 천공 여부와 안정성 수치는 보고하지 않았다. 저자들은 보이지 않는 상태로 하는 술식이며 잔존골 높이가 최소 4–6 mm일 때만 적응된다고 밝혔다.
 
 ## 1. Document Information
 - **Journal**: Journal of Clinical and Translational Research 2022; 8(2): 86–92
 - **Type**: Case report
 - **Institution**: Sri Ramakrishna Dental College, Coimbatore, Tamil Nadu, India
 - **Study type**: Single-patient case report (in-vivo clinical)
-
-## 2. Key Contributions
-- Demonstrates an indirect (crestal) sinus floor elevation using a **hydraulic pressure lift** system that delivers saline to atraumatically elevate the Schneiderian membrane through the osteotomy.
-- Combines hydraulic elevation with an **alloplastic phosphosilicate putty** graft and **simultaneous implant placement** in a residual ridge of limited height.
-- Argues the hybrid approach offers the controlled-elevation advantages of lateral window with lower morbidity and lower perforation rate of the crestal approach.
 
 ## 3. Methodology and Architecture
 - Patient: 58-year-old female, partially edentulous, atrophic posterior maxilla, planned single-implant rehabilitation of right maxillary first molar region.
@@ -46,15 +41,17 @@ Preoperative CBCT 수술 계획. Hydraulic lift는 경 osteotomy를 통해 식�
 - Conventional healing period followed by screw-retained prosthesis.
 
 ## 4. Key Results and Benchmarks
-- Successful simultaneous implant placement reported without sinus membrane perforation.
-- Postoperative healing uneventful; implant integrated and prosthesis delivered.
-- Reported reduction in perforation risk and minimal bone loss vs. classical osteotome technique (per author discussion of literature; not a controlled comparison in this case).
-- Quantitative ISQ / radiographic bone gain values not reported in the abstract; full results require detailed read.
+
+- Residual bone height 4 mm, crest width 8.9 mm (CBCT).
+- Sinus elevated up to 8 mm; implant 4.5 × 11 mm placed simultaneously.
+- 5 months: "11 mm gain in vertical height from the crest of the ridge to the floor of the sinus"; wiki reading: with 4 mm at baseline and 8 mm of elevation, this fits total height rather than gain.
+- Screw-retained metal-ceramic prosthesis; review 2 months later satisfactory.
+- Not reported: perforation status, ISQ, insertion torque.
 
 ## 5. Limitations and Future Work
-- Single-case design — no statistical inference, no control group.
-- Outcome dependent on operator experience and device selection.
-- Long-term (>5 yr) implant survival and bone stability not reported.
+
+- Single case without comparison.
+- The authors describe the procedure as blind, with a possibility of error, and limit it to residual height of at least 4–6 mm.
 
 ## 6. Related Work
 - Summers 1994 — osteotome-mediated transcrestal sinus elevation (origin).

@@ -14,39 +14,45 @@ tags: [transcrestal, hydraulic-sinus-lift, alloplast, simultaneous-implant, post
 ---
 
 ## Three-line Summary
-Case report (n=1, 58-year-old female, atrophic right posterior maxilla) of transcrestal (indirect) sinus floor elevation using a hydraulic saline-pressure lift system with alloplastic phosphosilicate putty graft and simultaneous implant placement.
 
-No intraoperative membrane perforation occurred; implant achieved osseointegration and prosthesis was delivered successfully; the technique is proposed as lower-risk for membrane perforation compared to the classical Summers osteotome approach.
+Case report (58-year-old woman, right maxillary second molar site, residual bone height 4 mm) of transcrestal sinus elevation with a hydraulic lift system, calcium phosphosilicate putty and a simultaneous 4.5 × 11 mm implant.
 
-This single case illustrates a hydraulic transcrestal lift protocol but cannot support efficacy claims; comparative data vs osteotome on perforation rate or bone gain are absent, and evidence must come from controlled studies.
+The sinus was elevated to 8 mm. At 5 months the panoramic radiograph was described as showing an 11 mm gain from crest to sinus floor, a figure that probably reflects total height given the 4 mm start. A screw-retained crown was delivered and the 2-month review was satisfactory.
+
+The report does not state whether the membrane perforated or give stability values. The authors note that the technique is blind and is indicated only with at least 4–6 mm of residual height.
 
 ## 세줄요약
-위축된 우측 상악 구치부(58세 여성, n=1)에서 유압식 생리식염수 압력 거상 장치와 인산규소염 퍼티 이식, 동시 임플란트 식립을 보고한 경치조골 접근 증례보고.
 
-술 중 슈나이더 막 천공 없이 거상 완료; 임플란트 골유착 및 보철 장착 성공; 유압 거상이 Summers 오스테오톰보다 막 천공 위험이 낮다고 제안됨.
+증례보고(58세 여성, 상악 우측 제2대구치 부위, 잔존골 높이 4 mm): 유압식 거상 기구와 칼슘 포스포실리케이트 퍼티를 이용한 치조정 상악동거상 및 4.5 × 11 mm 임플란트 동시 식립.
 
-단일 증례로 효능을 주장할 수 없으며, 오스테오톰 대비 천공률이나 골증대량 비교 데이터가 없으므로 임상 권고는 대조 연구 결과를 기다려야 한다.
+상악동을 8 mm까지 거상. 5개월 파노라마에서 골정에서 상악동저까지 11 mm 증가로 기술했으나, 시작이 4 mm였던 점을 보면 증가량이 아니라 총 높이일 가능성이 크다. 나사 유지형 크라운을 장착했고 2개월 검진은 만족스러웠다고 함.
+
+막 천공 여부와 안정성 수치는 보고하지 않았다. 저자들은 보이지 않는 상태로 하는 술식이며 잔존골 높이가 최소 4–6 mm일 때만 적응된다고 밝혔다.
 
 ## Summary
-Felix et al. report a single case of a 58-year-old partially edentulous female with limited residual bone height in the right posterior maxilla, treated with **transcrestal (indirect) maxillary sinus floor elevation** using a **hydraulic lift device** that uses controlled saline pressure to atraumatically elevate the Schneiderian membrane. Alloplastic phosphosilicate putty was used as the graft, and an implant was placed simultaneously. The authors position the technique as combining the controlled elevation of the lateral-window approach with the lower morbidity and reduced perforation rate of the crestal approach.
 
-## Key Contributions
-- Illustrates a hybrid hydraulic-pressure transcrestal technique with simultaneous implant placement in atrophic posterior maxilla.
-- Describes step-by-step protocol from CBCT planning through prosthesis delivery.
-- Argues for lower perforation risk vs. classical osteotome (Summers) technique.
+Case report (58-year-old woman, right maxillary second molar site, residual bone height 4 mm) of transcrestal sinus elevation with a hydraulic lift system, calcium phosphosilicate putty and a simultaneous 4.5 × 11 mm implant. The sinus was elevated to 8 mm. At 5 months the panoramic radiograph was described as showing an 11 mm gain from crest to sinus floor, a figure that probably reflects total height given the 4 mm start. A screw-retained crown was delivered and the 2-month review was satisfactory.
 
 ## Methodology
 - CBCT-based assessment of residual ridge height and sinus floor.
 - Crestal osteotomy, careful breach of the sinus floor.
 - Saline-pressure (hydraulic) elevation of the Schneiderian membrane through the osteotomy.
 - Alloplastic phosphosilicate putty placed into the elevated space.
-- Simultaneous implant placement with primary stability achieved.
+- Simultaneous implant placement; primary stability was not reported.
 - Standard healing, then screw-retained prosthesis.
 
 ## Results
-- No intraoperative perforation reported.
-- Implant integrated; prosthesis delivered; uneventful early healing.
-- Quantitative bone-gain and ISQ values not provided in the abstract preview.
+
+- Residual bone height 4 mm, crest width 8.9 mm (CBCT).
+- Sinus elevated up to 8 mm; implant 4.5 × 11 mm placed simultaneously.
+- 5 months: "11 mm gain in vertical height from the crest of the ridge to the floor of the sinus"; wiki reading: with 4 mm at baseline and 8 mm of elevation, this fits total height rather than gain.
+- Screw-retained metal-ceramic prosthesis; review 2 months later satisfactory.
+- Not reported: perforation status, ISQ, insertion torque.
+
+## Limitations
+
+- Single case without comparison.
+- The authors describe the procedure as blind, with a possibility of error, and limit it to residual height of at least 4–6 mm.
 
 ## Related Papers
 - [[sinus-lift/transcrestal/farina-2023-minimal-invasiveness-transcrestal-sinus-elevation]] — systematic review of minimally invasive transcrestal SFE.

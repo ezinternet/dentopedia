@@ -31,7 +31,7 @@ The short follow-up, absence of a non-immediate comparator, and omission of pre-
 단기 추적·비교군 없음·사전 치주 치료 생략이라는 한계가 있으며, Stage IV/Grade C는 즉시 식립 전 치주 치료가 먼저 이루어져야 한다.
 
 ## Summary
-Retrospective short-term clinical evaluation of immediate implant placement in periodontitis patients **without** prior systematic periodontal treatment. Anchored on the 2018 AAP/EFP classification (Stage I-IV by CBCT marginal bone loss; Grade A-C by annual bone loss rate, smoking, diabetes). All implants placed after atraumatic extraction with Bio-Oss + Bio-Gide augmentation as needed. Twelve-month follow-up.
+Retrospective short-term clinical evaluation of immediate implant placement in periodontitis patients **without** prior systematic periodontal treatment. Anchored on the 2018 AAP/EFP classification (Stage by CBCT, no Stage I patients in the sample, marginal bone loss; Grade A-C by annual bone loss rate, smoking, diabetes). All implants placed after atraumatic extraction with Bio-Oss + Bio-Gide augmentation as needed. Twelve-month follow-up.
 
 Findings:
 - Overall 1-year implant survival 97.86%
@@ -57,6 +57,7 @@ Retrospective; n=95 / 234 implants; Jinan Univ Stomatological Hospital 2017-2022
 | Stage IV / Grade C survival | Significantly lower (p<0.05) |
 | mSBI / mPLI | Significant Stage diff (p=0.002, 0.007); Grade NS |
 | PPD | NS between groups |
+| MBL | Stage II 0.63, III 0.79, IV 0.97 mm (p=0.001); Grade NS |
 
 ## Limitations
 - Retrospective, single-center, China
@@ -65,7 +66,7 @@ Retrospective; n=95 / 234 implants; Jinan Univ Stomatological Hospital 2017-2022
 - No control arm (non-immediate placement comparator)
 
 ## Clinical Implication (Korean Practice)
-For Korean implant practice in periodontitis patients: short-term survival is favorable in Stage I-III / Grade A-B cases when immediate placement is technically feasible with appropriate grafting. Stage IV / Grade C should be treated periodontally before consideration of any immediate placement.
+For Korean implant practice in periodontitis patients: short-term survival is favorable in Stage II-III / Grade A-B cases when immediate placement is technically feasible with appropriate grafting. Stage IV / Grade C should be treated periodontally before consideration of any immediate placement.
 
 ## Related Papers
 - [[implants/peri-implantitis/carra-2023-primordial-primary-prevention-peri-implant-sr-ma]] — primordial prevention (treat periodontitis first).

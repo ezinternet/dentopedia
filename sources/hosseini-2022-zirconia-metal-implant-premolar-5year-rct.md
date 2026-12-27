@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-소구치부 임플란트 지지 단관:
+RCT (36 patients, 75 implant crowns; 30 patients with 63 crowns at 5 years) of all-ceramic (AC, veneered zirconia, n = 31) vs metal-ceramic (MC, n = 32) single crowns.
 
-지르코니아 어버트먼트+지르코니아 크라운 vs
+Implant survival was 100%; crown and abutment survival 100% (AC) vs 97% (MC). Marginal bone loss did not differ significantly (0.3 vs −0.1 mm, p = .056), but implant success based on marginal bone loss was 77.4% (AC) vs 93.7% (MC). Technical complications numbered one in AC (3.2%) and four in MC (12.5%).
 
-금속 어버트먼트+세라믹 크라운 5년 RCT.
+Marginal adaptation was better for MC. Aesthetic and patient-reported outcomes were similar. The study was not a non-inferiority trial.
 
 ## 세줄요약
 
-소구치부 임플란트 지지 단관:
+RCT(36명, 임플란트 크라운 75개, 5년 시점 30명 63개): 전부도재(All-Ceramic, AC, 도재 전장 지르코니아 31개)와 금속도재(Metal-Ceramic, MC, 32개) 단일 크라운 비교.
 
-지르코니아 어버트먼트+지르코니아 크라운 vs
+임플란트 생존율은 100%, 크라운·지대주 생존율은 AC 100%, MC 97%. 변연골 소실은 유의차가 없었지만(0.3 대 −0.1 mm, p = .056), 변연골 소실 기준 임플란트 성공률은 AC 77.4%, MC 93.7%. 기술적 합병증은 AC 1건(3.2%), MC 4건(12.5%).
 
-금속 어버트먼트+세라믹 크라운 5년 RCT.
+변연 적합은 MC가 더 좋았고 심미·환자 보고 결과는 비슷했다. 비열등성 시험은 아니다.
 
 ## 1. Document Information
 - **Title**: A 5-year randomized controlled trial comparing zirconia-based versus metal-based implant-supported single-tooth restorations in the premolar region
@@ -34,19 +34,28 @@ source_collection: external
 - **Study Type**: rct
 - **Category**: prosthetic-materials
 
-## 2. Key Contributions
-- 지르코니아 기반군: MBL 비열등(non-inferior to metal-based)
-- 기계적 합병증: 지르코니아군에서 크라운 칩핑 없음
-- 환자 만족도 두 군 유사
-
 ## 3. Methodology and Architecture
 RCT; 50명; 5년 추적; Copenhagen 대학.
 
 ## 4. Key Results and Benchmarks
-5년 생존율: 지르코니아 96% vs 금속 기반 96%. MBL: 두 군 유사(-1.1mm). 지르코니아 기반: 어버트먼트 파절 0건.
+
+| Outcome (5 years) | All-ceramic (n = 31) | Metal-ceramic (n = 32) |
+|---|---|---|
+| Implant survival | 100% | 100% |
+| Crown and abutment survival | 100% | 97% |
+| Marginal bone loss | 0.3 mm (SD 1.1) | −0.1 mm (SD 0.4); p = .056 |
+| Success based on marginal bone loss | 77.4% | 93.7% |
+| Technical complications | 1 (3.2%, veneering ceramic fracture) | 4 (12.5%) |
+| Marginal adaptation | Worse | Better (significant) |
+| Peri-implant mucositis | 34.4% | 22.6% |
+
+- Aesthetic and patient-reported outcomes did not differ significantly.
 
 ## 5. Limitations and Future Work
-소구치 단일 위치; 단일기관.
+
+- 30 of 36 patients were available at 5 years; no non-inferiority design.
+- The all-ceramic crowns were veneered, not monolithic zirconia.
+- Supported by the implant manufacturer (Astra Tech).
 
 ## 6. Related Work
 - [[prosthetic-materials/tajti-2023-monolithic-zirconia-metal-ceramic-implant-crowns-sr-ma]] — related

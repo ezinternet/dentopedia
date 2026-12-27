@@ -11,19 +11,19 @@ source_collection: external
 
 ## Three-line Summary
 
-Systematic review and meta-analysis of 13 clinical studies showing
+Systematic review and meta-analysis (13 RCTs pooled, 11 of them in non-carious cervical lesions; follow-up 6–36 months) of etch-and-rinse (E&R) vs self-etch (SE) use of universal adhesives.
 
-that etch-and-rinse mode for universal adhesives provides superior retention,
+E&R had better retention (OR 0.35, 95% CI 0.18–0.71, p=0.003), marginal adaptation (OR 0.49, 95% CI 0.36–0.67) and less marginal staining (OR 0.49, 95% CI 0.36–0.66), without notable heterogeneity. Secondary caries and postoperative sensitivity did not differ.
 
-marginal adaptation, and marginal staining compared to self-etch mode.
+The result applies mainly to non-carious cervical lesions; there was no separate analysis of other cavities and no data beyond 36 months.
 
 ## 세줄요약
 
-체계적 고찰 (Systematic Review, SR) and 메타분석 (Meta-analysis, MA) of 13 임상적 (Clinical) studies showing
+체계적 문헌고찰·메타분석(합성 RCT 13편 중 11편이 비우식성 치경부 병소, 추적 6–36개월): 유니버설 접착제의 산부식-세척(Etch-and-Rinse, E&R)과 자가부식(Self-Etch, SE) 방식 비교.
 
-that etch-and-rinse mode for universal adhesives provides superior retention,
+E&R이 유지율(OR 0.35, 95% CI 0.18–0.71, p=0.003), 변연 적합(OR 0.49, 95% CI 0.36–0.67), 변연 착색(OR 0.49, 95% CI 0.36–0.66)에서 우수하고 뚜렷한 이질성은 없음. 이차우식과 술후 민감도는 차이 없음.
 
-marginal adaptation, and marginal staining compared to self-etch mode.
+결과는 주로 비우식성 치경부 병소(Non-Carious Cervical Lesion, NCCL)에 해당한다. 다른 와동을 따로 분석하지 않았고 36개월을 넘는 자료는 없다.
 
 ## 1. Document Information
 - **Journal**: Annals of Palliative Medicine, Vol 10, No 5, May 2021, pp. 5462–5473
@@ -31,12 +31,6 @@ marginal adaptation, and marginal staining compared to self-etch mode.
 - **Institution**: Department of Stomatology, Zhongshan Hospital, Xiamen University, Xiamen, China
 - **Search period**: January 2000 – March 2020
 - **Databases**: PubMed, Cochrane Library, Embase
-
-## 2. Key Contributions
-- First meta-analysis specifically comparing etch-and-rinse vs self-etch application modes of universal adhesives using clinical (not in vitro) outcomes
-- Demonstrates clinically meaningful superiority of etch-and-rinse mode for retention, marginal adaptation, and marginal staining
-- Confirms no significant difference in secondary caries or postoperative sensitivity between modes
-- Provides evidence-based guidance for clinician adhesive strategy selection
 
 ## 3. Methodology and Architecture
 - **Design**: Systematic review with meta-analysis (PRISMA)
@@ -48,23 +42,21 @@ marginal adaptation, and marginal staining compared to self-etch mode.
 - **Statistical measure**: Odds ratio (OR) with 95% confidence intervals
 
 ## 4. Key Results and Benchmarks
-| Outcome | OR (etch-and-rinse vs self-etch) | 95% CI | p-value |
-|---|---|---|---|
-| Retention rate (favoring E&R) | 0.35 | 0.18–0.71 | 0.003 |
-| Marginal adaptation (favoring E&R) | 0.49 | 0.36–0.67 | <0.001 |
-| Marginal staining (favoring E&R) | 0.49 | 0.36–0.66 | <0.001 |
-| Secondary caries | No significant difference | — | — |
-| Postoperative sensitivity | No significant difference | — | — |
 
-- Etch-and-rinse mode showed significantly better enamel bond strength versus self-etch (consistent with prior in vitro meta-analyses by Rosa et al., Cuevas-Suárez et al., Elkaffas et al.)
-- Very low incidence rate of secondary caries in both groups
+| Outcome | OR (E&R vs SE) | 95% CI | p | I² |
+|---|---|---|---|---|
+| Loss of retention | 0.35 | 0.18–0.71 | 0.003 | 22% |
+| Marginal adaptation | 0.49 | 0.36–0.67 | <0.001 | 0% |
+| Marginal staining | 0.49 | 0.36–0.66 | <0.001 | 0% |
+| Secondary caries | No significant difference | — | — | — |
+| Postoperative sensitivity | No significant difference | — | — | — |
+
+- Unfavorable retention events: 18/763 (2.4%) with E&R vs 58/759 (7.6%) with SE.
 
 ## 5. Limitations and Future Work
-- Heterogeneity across included studies (different adhesive products, substrates, clinical contexts)
-- Most studies focused on Class V NCCL restorations; generalizability to other cavity types limited
-- Long-term (>5-year) clinical data remains sparse
-- Publication bias not fully excluded
-- Need for standardized clinical outcome reporting across trials
+
+- 11 of the 13 pooled trials treated non-carious cervical lesions; only two treated Class I or II cavities.
+- Last assessment ranged from 6 to 36 months.
 
 ## 6. Related Work
 - Rosa et al. — meta-analysis on enamel/dentin bond strength of universal adhesives

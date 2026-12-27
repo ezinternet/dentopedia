@@ -17,7 +17,7 @@ source_collection: external
 
 Retrospective cohort study (47 patients, 73 plasma-treated implants, single-arm, no control group) using the ACTILINK Reborn non-thermal atmospheric pressure plasma device applied chairside immediately before implant placement (June 2023–October 2024).
 
-Mean ISQ increased progressively from 78.97±5.52 at placement to 83.74±4.36 at week 8 (p<0.001) with no stability dip observed; subgroup analysis showed the greatest relative gains in implants with lower initial ISQ, mandibular sites, shorter fixtures, and higher insertion torque.
+Mean ISQ increased progressively from 78.97±5.52 at placement to 83.74±4.36 at week 8 (p<0.001) with no stability dip observed; subgroup analysis showed the greatest relative gains in implants with lower initial ISQ, mandibular sites, and shorter fixtures. Higher-torque implants had higher ISQ throughout, but the largest gain was in the lowest-torque group (35–44 Ncm), contrary to the abstract.
 
 The absence of a control group means the "no dip" finding and ISQ trajectory cannot be causally attributed to plasma treatment; RCT confirmation is required before clinical protocol adoption.
 
@@ -25,7 +25,7 @@ The absence of a control group means the "no dip" finding and ISQ trajectory can
 
 단일군 후향 코호트(환자 47명, 임플란트 73개, 대조군 없음): 2023년 6월~2024년 10월, 식립 직전 ACTILINK Reborn 비열 대기압 플라즈마를 chairside 적용했다.
 
-ISQ 평균이 식립 시 78.97±5.52에서 8주 83.74±4.36으로 점진 상승(p<0.001)하고 stability dip이 관찰되지 않았으며, 초기 ISQ 낮은 군·하악·짧은 fixture·높은 식입토크 임플란트에서 상대 이득이 컸다.
+ISQ 평균이 식립 시 78.97±5.52에서 8주 83.74±4.36으로 점진 상승(p<0.001)하고 stability dip이 관찰되지 않았으며, 초기 ISQ 낮은 군·하악·짧은 fixture에서 상대 이득이 컸다. 식립 토크가 높은 군은 ISQ 값 자체가 높았고, 증가폭은 초록 설명과 달리 최저 토크군(35–44 Ncm)이 가장 컸다.
 
 대조군 없는 후향 설계로 인해 "stability dip 소실"과 ISQ 상승을 플라즈마 효과로 인과적으로 귀속할 수 없으며, 임상 프로토콜 도입 전 RCT 확인이 필요하다.
 
@@ -52,7 +52,8 @@ ISQ 평균이 식립 시 78.97±5.52에서 8주 83.74±4.36으로 점진 상승(
 - No stability dip; uneventful healing.
 - Mean ISQ 78.97±5.52 (placement) → 83.74±4.36 (week 8), p<0.001.
 - Greatest relative gains in lower-initial-stability implants; very stable implants changed little.
-- Mandibular sites, shorter fixtures, higher insertion torque → greater gains.
+- Mandibular sites and shorter fixtures had greater gains.
+- Insertion torque (all implants ≥35 Ncm): higher-torque implants had higher ISQ throughout (35–44 Ncm 75.14 → 82.60, 45–59 Ncm 79.66 → 83.87, ≥60 Ncm 80.43 → 85.14). The table shows the largest gain in the lowest-torque group, while the abstract attributes greater gains to higher torque.
 
 ## 5. Limitations and Future Work
 

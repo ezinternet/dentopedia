@@ -15,48 +15,48 @@ tags: [tSFE, lSFE, RCT, morbidity, VAS-pain, sinus-lift, postoperative]
 ---
 
 ## Three-line Summary
-RCT (29 transcrestal [tSFE] vs 28 lateral [lSFE] sinus floor elevation; RBH 3–6 mm; same xenograft + simultaneous implant placement) comparing postoperative morbidity over 14 days.
 
-On day 0, lSFE was less painful than tSFE (due to osteotome impact forces); over days 1–14, tSFE produced significantly less swelling, bruising, nasal discharge, and functional limitation (eating, speaking, mouth opening, work disruption).
+RCT (29 transcrestal [tSFE] vs 28 lateral [lSFE] sinus floor elevations; residual bone height 3–6 mm; xenograft and simultaneous implant) comparing postoperative morbidity over 14 days.
 
-When RBH 3–6 mm permits tSFE, this approach is recommended over lSFE on morbidity grounds, though patients should be warned about sharper day-of pain; lSFE patients should be counseled about a 1–2 week recovery with visible swelling.
+Pain on the day of surgery was lower after lSFE (p = 0.041) and similar afterwards; pain was low in both groups (VAS <15). tSFE had less swelling (days 1–11), bruising (days 0–11) and nasal discharge or bleeding (days 5, 7 and 8), and less severe functional limitation on specific days.
+
+Only the lSFE group received an intramuscular dexamethasone injection, the questionnaire was not validated, and willingness to repeat the surgery did not differ.
 
 ## 세줄요약
-잔존골높이(RBH) 3–6 mm에서 경치조골(tSFE) vs 측방창(lSFE) 상악동거상(동일 이종골+동시 임플란트)의 14일간 이환율을 비교한 RCT(tSFE 29명 vs lSFE 28명).
 
-수술 당일(day 0)은 lSFE 통증이 낮았으나, 1–14일 동안 tSFE에서 부종·타박·비강 분비물·기능 제한(식사·발음·개구·업무)이 유의하게 적었음.
+RCT(치조정 접근 tSFE 29 대 측방 접근 lSFE 28, 잔존골 높이 3–6 mm, 이종골 이식과 동시 식립): 14일간 술후 불편 비교.
 
-RBH 3–6 mm에서 tSFE 선택 시 전반적 이환율이 낮아 환자 수용성이 높으나, 수술 당일 더 강한 통증을 예고해야 하며 lSFE는 1–2주 부종 회복 기간을 상담 시 안내해야 한다.
+수술 당일 통증은 lSFE가 낮았고(p = 0.041) 이후는 비슷했으며 두 군 모두 통증이 낮음(VAS <15). tSFE는 부종(1–11일), 멍(0–11일), 비강 분비물·출혈(5·7·8일)이 적었고 기능 제한도 특정 날짜에 더 가벼웠다.
+
+lSFE군만 덱사메타손 근육주사를 받았고, 설문지는 타당도가 검증되지 않았으며, 같은 수술을 다시 받을 의향은 차이가 없었다.
 
 ## Summary
-RCT, 29 tSFE vs 28 lSFE, RBH 3-6 mm, same xenograft + simultaneous implant. **Day 0: lSFE less painful**; **days 1-14: tSFE less swelling, bruising, nasal discharge, less functional limitation**. tSFE = overall more tolerable.
 
-## Morbidity Comparison
-
-| Outcome | tSFE | lSFE | Winner |
-|---|---|---|---|
-| Pain (VAS, day 0) | Higher | Lower | **lSFE** |
-| Pain (VAS, days 1-14) | Similar | Similar | tie |
-| Swelling | Less | More | **tSFE** |
-| Bruising | Less | More | **tSFE** |
-| Nasal discharge/bleeding | Less | More | **tSFE** |
-| Swallowing limitation | Less | More | **tSFE** |
-| Eating, speaking, mouth opening | Less limited | More limited | **tSFE** |
-| Work/school disruption | Less | More | **tSFE** |
-
-## Why the Day-0 Reversal?
-tSFE involves osteotome impacts transmitted to the sinus floor → acute mechanical discomfort during the procedure. lSFE uses a window approach with less impact transmission. But the **lateral window means larger tissue trauma**, hence more swelling/bruising in the days that follow.
+RCT (29 transcrestal [tSFE] vs 28 lateral [lSFE] sinus floor elevations; residual bone height 3–6 mm; xenograft and simultaneous implant) comparing postoperative morbidity over 14 days. Pain on the day of surgery was lower after lSFE (p = 0.041) and similar afterwards; pain was low in both groups (VAS <15). tSFE had less swelling (days 1–11), bruising (days 0–11) and nasal discharge or bleeding (days 5, 7 and 8), and less severe functional limitation on specific days.
 
 ## Clinical Relevance
-- For patient morbidity: **tSFE preferred** when RBH 3-6 mm allows it
-- Set patient expectation: tSFE = "sharper but briefer" day-of pain
-- lSFE → counsel patients about 1-2 week recovery with visible swelling
-- Both techniques achieve adequate vertical augmentation for implant placement (subject of other reviews)
+
+At 3–6 mm of residual bone height, tSFE caused fewer visible postoperative signs, with slightly more pain on the day of surgery. The trial reports morbidity only and does not recommend one technique for all cases.
 
 ## Caveats
-- RBH 3-6 mm range — at the lower edge of tSFE indication
-- Same xenograft + simultaneous protocol — does not isolate graft or staging variables
-- 14-day morbidity window only
+
+- Dexamethasone 8 mg was injected only in the lSFE group; graft amount (1,975 vs 420 mg), releasing incisions and duration also differed.
+- The questionnaire had no prior validation or reliability assessment.
+- 57 patients, residual bone height 3–6 mm, 14-day morbidity outcome.
+
+## Results
+
+| Outcome | Finding |
+|---|---|
+| Pain, day 0 | Lower with lSFE (p = 0.041) |
+| Pain, days 1–14 | Similar; mean VAS <15 in both groups |
+| Swelling | Less with tSFE, days 1–11 |
+| Bruising | Less with tSFE, days 0–11 |
+| Nasal discharge or bleeding | Less with tSFE, days 5, 7 and 8 |
+| Functional limitation | Less severe with tSFE only on specific days (for example speaking on day 4, eating on days 3 and 7) |
+| Willingness to repeat surgery | No significant difference |
+
+- The authors note that tSFE may require higher analgesic doses and explain the pain difference at least in part by the tSFE technique used.
 
 ## Related Papers
 - [[sinus-lift/transcrestal/stuhr-2025-long-term-stability-transcrestal-sinus-augmentation]] — TSFE long-term + checklist
