@@ -32,7 +32,7 @@ relations:
 > - **기대-경험 격차 위험** (Nemec 2026, n=82, 빈): 치료 전 기대가 천장 수준 — 예측가능성 8.6/10, 고정식 교정 동등 효과 9.5/10. 결과 질을 위해 비용·기간·보조장치를 양보하려는 의향은 극히 낮음(≤2.6/10). 저자들이 인용한 선행 연구 1편에서 **54.8%가 치료 중 불만을 보고**한 점과 함께 읽으면: informed consent에서 기대 calibration이 필수.
 > - **우식 예방 강점 — 백색반점 (White Spot Lesion, WSL)**: CA 11.7% vs FA 31.7%(p=0.008, Patil 2026) — 치태지수도 CA 우위(6개월 1.2 vs 1.8, p<0.001). 우식 고위험 환자에서 CA 선택의 근거.
 > - **브랜드별 색안정성 (Kobkiatkawin 2025, 4브랜드, in vitro)**: PETG 계열(Beforedent·Käse) > ClearCorrect(PETG외층/PU코어 3층) > Invisalign(폴리우레탄, TPU) 순으로 커피 착색에 취약. 임상 허용치 ΔE*>3.3 기준 Invisalign은 커피 6·12시간 모두 초과, ClearCorrect는 12시간에만 초과. **커피·차 섭취 시 장치 제거가 전 브랜드에서 필수**.
-> - **브랜드별 바이오필름 (Pasaoglu Bozkurt 2024, 6브랜드, in vitro)**: 120시간 이후 일부 쌍에서만 차이: ClearCorrect > Smartee(120·168·240h), Graphy > Smartee(168h), Graphy > Invisalign(두 균 함께, 120·168h). 6브랜드 전체 순위는 보고 없음. 모든 브랜드에서 착용시간 증가 → 바이오필름 증가. 교체 주기 준수가 브랜드보다 중요.
+> - **브랜드별 바이오필름 (Pasaoglu Bozkurt 2024, 6브랜드, in vitro)**: 120시간 이후 일부 쌍에서만 차이: ClearCorrect > Smartee(120·168·240h), Graphy > Smartee(168h), Graphy > Invisalign(두 균 함께, 120·168h). 6브랜드 전체 순위는 보고 없음. 모든 브랜드에서 착용시간 증가 → 바이오필름 증가. 교체 주기 준수를 강조 [추론].
 > - **브랜드별 가상치료계획 차이 (Telles 2025, 4브랜드, 동일 환자 10명)**: 교정장치 수(ClearCorrect 최소 19.7개 vs 3M Clarity 최다 32.7개), 어태치먼트 수, 견치 Class I 달성 계획(ClearCorrect 15% vs 3M Clarity 70%)에서 유의한 브랜드 간 차이(p<0.05). **VTS ≠ 실제 결과 — 임상의 검토·수정이 필수**.
 > - **복잡 케이스**: PAR 감소 CA=FA 동등; FA가 발치 케이스에서 치료기간 유의 단축(Hamid 2026). 복잡케이스 CA 성공 전제는 정밀 스테이징·어태치먼트·탄성체·높은 순응도.
 
@@ -40,7 +40,7 @@ relations:
 
 Synthesis of 13 papers (1 scoping review, 1 narrative review, 2 systematic reviews, 5 observational PRO studies, 3 in vitro/brand studies, 1 bonding evaluation) on patient experience, compliance, and brand comparison for clear aligner therapy: literature cited in one review puts adherence to ≥22h/day at 45–50% of aligner users; the OHRQoL trajectory follows a 3-phase model (adaptation → stabilization → recovery) with CA favoured over FA for early comfort in 65–75% of studies; OHIP-14 converges between modalities at treatment completion.
 
-Brand-level evidence shows meaningful material-dependent differences in coffee staining (PETG > PU, Invisalign exceeds ΔE*>3.3 at 6h), biofilm formation (120h+ differences; Smartee lowest, Graphy highest), and virtual setup planning quality (canine Class I: ClearCorrect 15% vs 3M Clarity 70%), none of which are captured in efficacy-focused studies.
+Brand-level evidence shows meaningful material-dependent differences in coffee staining (PETG > PU, Invisalign exceeds ΔE*>3.3 at 6h), biofilm formation (three pairwise differences from 120 h; no overall brand ranking reported), and virtual setup planning quality (canine Class I: ClearCorrect 15% vs 3M Clarity 70%), none of which are captured in efficacy-focused studies.
 
 Patient expectations start near-ceiling (predictability 8.6/10, outcome equivalence to braces 9.5/10) while 54.8% in one earlier study cited by the authors reported dissatisfaction during treatment — the expectation-experience gap requires proactive informed consent management.
 
@@ -48,7 +48,7 @@ Patient expectations start near-ceiling (predictability 8.6/10, outcome equivale
 
 13편 종합 — 환자경험·순응도·브랜드 비교: 얼라이너 사용자의 ≥22h 준수 45–50%(문헌 인용), OHRQoL 3단계 궤적(초기→안정화→회복), CA가 연구 65–75%에서 초기 편안함 우세, OHIP-14는 치료 완료 시 수렴.
 
-브랜드 차이: 커피 착색 PETG 계열 우수(Invisalign TPU 6h부터 임상 허용치 초과), 바이오필름 120h 이후 Graphy>Invisalign>Smartee, VTS 견치 Class I 달성 계획 ClearCorrect 15% vs Invisalign 65%.
+브랜드 차이: 커피 착색 PETG 계열 우수(Invisalign TPU 6h부터 임상 허용치 초과), 바이오필름은 120h 이후 세 쌍만 차이(ClearCorrect>Smartee, Graphy>Smartee, Graphy>Invisalign; 전체 순위 없음), VTS 견치 Class I 달성 계획 ClearCorrect 15% vs Invisalign 65%.
 
 기대 천장(예측가능성 8.6/10, FA 동등 효과 9.5/10) + 선행 연구 1편의 치료 중 불만 54.8% — informed consent에서 기대 calibration이 핵심.
 
@@ -223,15 +223,17 @@ CA의 초기 OHRQoL 저하폭은 8–12%(FA 청소년 35%·성인 48%). 연구 6
 
 브랜드 간 차이는 120시간(5일) 이후부터 통계적으로 유의하게 발현.
 
-| 브랜드 | 상대 순위 (120–240h) | 주요 소견 |
-|---|---|---|
-| Smartee (중국) | **최저 ✓** | 전 시점·전 균종 일관 최저 |
-| Invisalign | 중하위 | Graphy 대비 낮음 (혼합균 120–168h) |
-| 3M Clarity / Orthero | 중위 | 유의차 없음 |
-| ClearCorrect | 중상위 | > Smartee (120·168·240h, p<0.05) |
-| Graphy (한국) | **최고 ✗** | > Smartee (168h); > Invisalign 혼합균 (120·168h) |
+| 초록이 보고한 비교 | 유의한 시점 (p<0.05) |
+|---|---|
+| ClearCorrect > Smartee | 120·168·240h |
+| Graphy > Smartee | 168h |
+| Graphy > Invisalign (두 균 함께) | 120·168h |
 
-**임상 함의**: Invisalign이 가장 나쁜 바이오필름 브랜드가 아니다. 교체 주기(7–14일) 준수 자체가 브랜드 선택보다 바이오필름 제어에 더 중요하다.
+3M Clarity와 Orthero의 개별 결과, 6개 브랜드 전체 순위는 초록에 없다(본문 미보유).
+
+**임상 함의**: 이 세 쌍의 차이만으로 브랜드를 고르거나 피할 근거는 되지 않는다. 저자 결론은 모든 재료에서 바이오필름이 늘었고 장기간 사용할수록 집락 위험이 커진다는 것이다. 교체 주기 준수와 세척을 강조한다 [추론].
+
+> 정정(2026-12-27): 이전 판의 "Smartee 최저 · Graphy 최고"를 포함한 6브랜드 순위표는 초록에 없는 내용이라 삭제했다.
 
 ### §6-4. 가상치료계획 차이 (Telles 2025, 파일럿, n=10)
 

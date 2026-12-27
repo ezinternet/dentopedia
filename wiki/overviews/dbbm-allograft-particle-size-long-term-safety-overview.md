@@ -100,7 +100,7 @@ The nine axes above operate at the tissue/histomorphometric level (new bone %, r
 
 Papers that cite this overview but were not yet covered above.
 
-- [[sinus-lift/lateral/krennmair-2024-maxillary-sinus-augmentation-with-anorganic]] [rct, abstract-only] — split-mouth RCT (22 sinuses analysed): small (0.25–1 mm) and large (1–2 mm) DBBM particles gave the same new bone at 6 months (25.5% vs 23.6%, P = .640). Particle size does not need to drive sinus graft choice.
+- [[sinus-lift/lateral/krennmair-2024-maxillary-sinus-augmentation-with-anorganic]] [rct, abstract-only] — split-mouth RCT (22 sinuses analysed): small (0.25–1 mm) and large (1–2 mm) DBBM particles gave the same new bone at 6 months (25.5% vs 23.6%, P = .640). Bone-to-graft contact was higher with small particles (27.9% vs 19.9%, P = .021). With 11 patients, similar new bone is supportive, not proof of equivalence.
 
 ## Related Overviews
 

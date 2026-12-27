@@ -12,7 +12,7 @@ pmcid: ~
 
 ## Why Ingested
 
-No held paper provided CSSA (Cross-Sectional Surface Area) threshold values for predicting fracture risk in monolithic zirconia full-arch prostheses from a large private practice dataset. This fills the critical design-parameter gap with statistically significant connector CSSA and posterior prosthetic space thresholds (≥80mm², >10mm height) for fracture prevention.
+No held paper provided connector CSSA (Cross-Sectional Surface Area) data for fractured vs non-fractured monolithic zirconia full-arch prostheses. This paper reports significant group-mean differences in CSSA and posterior prosthetic space, and the authors recommend ≥80mm² and >10mm on that basis (not a tested cut-off).
 
 [[implants/full-arch/papaspyridakos-2026-zirconia-full-arch-140-jaws-8yr]]
 ## Three-line Summary
@@ -21,7 +21,7 @@ Retrospective study of 140 monolithic zirconia full-arch IFCDPs (digital workflo
 
 95.7% survival (mean 3yr, range 1–8yr); non-fractured maxillary CSSA 80.5mm² vs fractured 62.5mm² (Δ17.9mm², p<0.001); mandibular: 79.4 vs 54mm² (Δ25.4mm², p<0.001); posterior height non-fractured maxillary 10.58 vs fractured 9mm (p=0.018); mandibular: 11.89 vs 9.55mm (p<0.001).
 
-Clinical thresholds: connector CSSA ≥80mm² and posterior prosthetic space >10mm during CAD design to prevent fracture in monolithic zirconia IFCDPs.
+Author recommendation from group means (not a tested cut-off): connector CSSA at least 80mm² and posterior prosthetic space >10mm during CAD design.
 
 ## 세줄요약
 
@@ -29,7 +29,7 @@ Clinical thresholds: connector CSSA ≥80mm² and posterior prosthetic space >10
 
 생존율 95.7%; 비골절군 CSSA 80.5mm²/골절군 62.5mm²(상악), 79.4/54mm²(하악)(모두 p<0.001); 높이 10.58/9mm(상악), 11.89/9.55mm(하악).
 
-CAD 설계 임계값: 커넥터 CSSA ≥80mm², 후방 높이 >10mm.
+저자 권고(군간 평균 비교 기반, 검증된 절단값 아님): 커넥터 CSSA ≥80mm², 후방 높이 >10mm.
 
 ## 1. Document Information
 
@@ -43,10 +43,10 @@ CAD 설계 임계값: 커넥터 CSSA ≥80mm², 후방 높이 >10mm.
 
 ## 2. Key Contributions
 
-- Largest single private practice dataset for monolithic zirconia full-arch (140 jaws, up to 8yr)
-- First study to define CSSA threshold ≥80mm² as the fracture-prevention design target for both maxilla and mandible
-- Posterior prosthetic space >10mm threshold with statistical significance for both arches
-- 95.7% survival from a private practice setting (vs academic centers) adds generalizability
+- 140 monolithic zirconia full-arch prostheses from private practice, up to 8yr follow-up
+- Compares connector CSSA between non-fractured and fractured prostheses; the authors recommend ≥80mm² for both arches
+- Posterior prosthetic space also differed significantly in both arches; the authors recommend >10mm
+- 95.7% survival in a private practice setting
 - Equal maxillary and mandibular fracture distribution (3+3)
 
 ## 3. Methodology
@@ -70,21 +70,21 @@ CAD 설계 임계값: 커넥터 CSSA ≥80mm², 후방 높이 >10mm.
 - **Survival rate**: 95.7%
 - **Mean follow-up**: 3yr (range 1–8yr)
 
-### CSSA Thresholds
+### CSSA — group means
 
 | Arch | Non-fractured CSSA | Fractured CSSA | Difference | p-value |
 |---|---|---|---|---|
 | Maxilla | 80.5 mm² | 62.5 mm² | **Δ17.9 mm²** | <0.001 |
 | Mandible | 79.4 mm² | 54.0 mm² | **Δ25.4 mm²** | <0.001 |
 
-### Posterior Prosthetic Space Thresholds
+### Posterior Prosthetic Space — group means
 
 | Arch | Non-fractured height | Fractured height | Difference | p-value |
 |---|---|---|---|---|
 | Maxilla | 10.58 mm | 9.00 mm | **Δ1.58 mm** | 0.018 |
 | Mandible | 11.89 mm | 9.55 mm | **Δ2.34 mm** | <0.001 |
 
-### Design Thresholds (Recommended)
+### Design Values Recommended by the Authors
 
 - Connector CSSA: **≥80 mm²**
 - Posterior prosthetic space (linear height): **>10 mm**

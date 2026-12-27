@@ -90,7 +90,7 @@ tags: [full-arch, all-on-four, all-on-six, fixed-complete-denture, implant-numbe
 > - **베니어 설계 (Bishti 2026 SR)**: 전악 3년 성공률 75.56%; 연간 칩핑(Chipping) 6.9%; 교합 접촉은 지르코니아 표면 우선 권고.
 > - **장기 합병증 궤도 (Pelser 2026, 17년)**: Ti-레진(Ti-Resin) HR=4.25(총 합병증), HR=7.11(베니어 파절); 49.5%만 합병증 없이 생존. **재료 선택은 단기 생존뿐 아니라 17년 합병증 누적에 결정적**.
 > - **피개의치 vs 고정성 SR+MA (Lan 2025)**: 임플란트 고정성 피개의치(Implant-supported Overdenture, IOD) ISR 94.5% vs 고정성(Implant-supported Fixed Prosthesis, IFR) 98.5%; 보철 생존율 IOD 85% vs IFR 99.9% — 환자 선호·비용 등 이유로 IOD 선택 시 낮은 보철 생존율 감수해야.
-> - **CAD 설계 임계값 수치화**: Papaspyridakos 2026 — 교차단면적(Cross-Sectional Support Area, CSSA) ≥80mm², 높이 >10mm. Tirone 2025 — 캔틸레버 길이/CSCA 비(CL/CSCA) <0.51, 캔틸레버 길이/원심 임플란트 거리(CL/SAOL) <1.48 → 캔틸레버 골절 0건. **지르코니아 높이 2–6mm 파절 저항력 동등(Cuello de Garcia 2026), 정하중 시험에서 가장 흔한 파절은 보철 나사**(피로·측방 하중은 시험 안 함).
+> - **CAD 설계 임계값 수치화**: Papaspyridakos 2026 — 커넥터 단면적 (Cross-Sectional Surface Area, CSSA) ≥80mm², 높이 >10mm (군간 평균 비교에 근거한 저자 권고, 검증된 절단값 아님). Tirone 2025 — 캔틸레버 길이/원심 커넥터 단면적(CL/CSCA) <0.51, 캔틸레버 길이/나사 접근구 길이(CL/SAOL) <1.48을 지켜 제작 → 캔틸레버 골절 0건(대조군 없음). **지르코니아 높이 2–6mm 파절 저항력 동등(Cuello de Garcia 2026), 정하중 시험에서 가장 흔한 파절은 보철 나사**(피로·측방 하중은 시험 안 함).
 > - **코노메트릭(Conometric) 유지 옵션 (Biscaro 2026 + Jacotti 2026)**: 임상 — 코노메트릭 탈부착 9.2% vs 나사 풀림(Screw Loosening) 4.2%, 생존율 동등. 인비트로 — 전달 시간 나사가 빠름, 체크업 시간 코노메트릭이 빠름(All-on-4 30초 vs 9분). **임시보철=나사, 최종보철=코노메트릭 고려**.
 > - **악궁 형태 계획 변수 (Garza 2026)**: V형 하악 MBR 0.91mm vs U형 0.81mm; 하악 임플란트 간격↑=MBR↓(r=−0.70). V형 하악에서 임플란트 간격 최대화 더욱 중요.
 > - **식립 파라미터 임계값 (Midha 2026)**: 실패군 C/AP 비 1.42 vs 대조 0.89; 캔틸레버 14.2 vs 10.4mm; 근원심 각도(Mesiodistal Angulation) 18.4° vs 12.1° — CBCT 기반 보철 주도 계획(Prosthetically Driven Placement)의 근거.
@@ -367,19 +367,19 @@ Laboratory retrospective, 3300 zirconia full-arch cases, 5yr:
 
 ## Axis 5 — CAD Design Thresholds: Quantified Failure Prevention
 
-### Papaspyridakos 2026 (140 jaws, 8yr zirconia — cross-sectional support area)
+### Papaspyridakos 2026 (140 jaws, 8yr zirconia — connector cross-sectional surface area)
 **Source**: [[implants/full-arch/papaspyridakos-2026-zirconia-full-arch-140-jaws-8yr]]
 140 jaws, 8yr follow-up, monolithic zirconia full-arch; 95.7% survival:
-- **CSSA (Cross-Sectional Support Area) ≥80mm²** — threshold below which fracture risk increases substantially
-- **Prosthetic height >10mm** — minimum for adequate zirconia cross-section
-- Both thresholds were derived from failed cases and are now actionable pre-delivery design checks
+- **Connector CSSA (Cross-Sectional Surface Area) ≥80mm²** — author recommendation; mean CSSA was 80.5 vs 62.5 mm² (maxilla) and 79.4 vs 54 mm² (mandible) in non-fractured vs fractured prostheses (both p<0.001)
+- **Posterior prosthetic height >10mm** — author recommendation; means 10.58 vs 9 mm (maxilla, p=0.018) and 11.89 vs 9.55 mm (mandible, p<0.001)
+- Only 6 of 140 prostheses fractured; the figures are group means, not a tested cut-off
 
 ### Tirone 2025 (151 prostheses — cantilever CAD ratios)
 **Source**: [[implants/full-arch/tirone-2025-cad-parameters-cantilever-fracture]]
-151 prostheses, retrospective CAD analysis identifying fracture-free cantilever parameter zones:
-- **CL/CSCA < 0.51** (cantilever length / cross-sectional area at implant level) → zero cantilever fractures
-- **CL/SAOL < 1.48** (cantilever length / sum of axial implant offsets) → zero cantilever fractures
-- 5 Type I fractures remained outside these thresholds — confirming their discriminative value
+151 prostheses in 117 patients, retrospective; designs were modified until they met previously established cut-offs, so there was no group outside the cut-offs:
+- **CL/CSCA < 0.51** (cantilever length / distal cross-sectional connector area)
+- **CL/SAOL < 1.48** (cantilever length / screw access opening length)
+- No type II (cantilever) fracture occurred; 5 type I fractures (between the most posterior screw access openings, not involving them) occurred although the cut-offs were met, so the ratios do not address mid-span fracture and their discriminative value was not tested
 
 ### Midha 2026 (implant positioning — case-control)
 **Source**: [[implants/full-arch/midha-2026-implant-positioning-prosthetic-failure-case-control]]
@@ -395,7 +395,7 @@ Laboratory retrospective, 3300 zirconia full-arch cases, 5yr:
 - Most frequent failure: **fracture of the prosthetic screw distal to the loading point**; no zirconia fracture or framework deformation occurred
 - Implication: 2-mm zirconia on a rigid Ti framework was as strong as thicker designs under static load; fatigue and lateral loading were not tested
 
-**Axis-5 CAD verdict:** A complete design checklist now exists: (1) CSSA ≥80mm² (Papaspyridakos), (2) prosthetic height >10mm (Papaspyridakos), (3) CL/CSCA <0.51 (Tirone), (4) CL/SAOL <1.48 (Tirone), (5) C/AP ratio <1.0 and cantilever <11mm (Midha), (6) mesiodistal angulation <15° (Midha). These are complementary, not redundant — Papaspyridakos addresses support area, Tirone addresses the cantilever-to-structure ratio, and Midha addresses implant positioning geometry. Zirconia height of 2 mm was adequate under static load only, and the screw was the weak point.
+**Axis-5 CAD verdict:** A complete design checklist now exists: (1) CSSA ≥80mm² (Papaspyridakos), (2) prosthetic height >10mm (Papaspyridakos), (3) CL/CSCA <0.51 (Tirone), (4) CL/SAOL <1.48 (Tirone), (5) C/AP ratio <1.0 and cantilever <11mm (Midha), (6) mesiodistal angulation <15° (Midha). These are complementary, not redundant — Papaspyridakos addresses connector cross-section, Tirone addresses the cantilever-to-structure ratio, and Midha addresses implant positioning geometry. Zirconia height of 2 mm was adequate under static load only, and the screw was the weak point.
 
 ---
 
