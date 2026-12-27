@@ -18,11 +18,13 @@ relations:
     target: zyla-2015-black-stain-dental-caries-review
 ---
 
+> abstract-only — full text not retrieved
+
 ## Three-line Summary
 
 2025 narrative review (Eur J Oral Sci; abstract-only) synthesizing etiology, microbiology, salivary biochemistry, epidemiology, and treatment of bacterially-derived dental black stain (BS).
 
-Actinomyces spp. are the most abundant species in most studies; the authors attribute the stain to oral bacteria and iron-ion deposition in altered saliva; prevalence 2.4–20% across all ages/genders; individuals with BS show elevated salivary iron, pH, Na, Cu, Ca/P and reduced flow rate, correlating with an inverse caries association.
+Actinomyces spp. are the most abundant species in most studies; the authors attribute the stain to oral bacteria and iron-ion deposition in altered saliva; prevalence 2.4–20% across all ages/genders; individuals with BS show elevated salivary iron, pH, Na, Cu, Ca/P and reduced flow rate, and most authors report low caries incidence.
 
 First-line treatment is repeated professional ultrasonic scaling; alternatives include PDT, virgin coconut oil, peroxide therapy, lactoferrin and oral probiotics; any treatment should be balanced against potential damage to the teeth.
 
@@ -36,34 +38,18 @@ First-line treatment is repeated professional ultrasonic scaling; alternatives i
 
 ## Summary
 
-Dental black stain (BS) is an external cervical discoloration appearing as dark lines or incomplete coalescent spots on the cervical third of teeth. This 2025 narrative review synthesizes contemporary evidence on the etiology, microbiology, salivary biochemistry, epidemiology, and treatment of bacterially-derived black stain.
+Dental black stain (BS) is an external cervical discoloration appearing as dark lines or incomplete coalescent spots on the cervical third of teeth. This 2025 narrative review summarises the etiology, microbiology, salivary biochemistry, epidemiology, and treatment of bacterially-derived black stain.
 
-The authors' best interpretation is that oral bacteria lead to deposition of iron ions in patients with altered salivary composition. The hydrogen sulfide → ferric sulfide step often quoted for black stain comes from [[caries/zyla-2015-black-stain-dental-caries-review]], not from this abstract. Individuals with black stain show distinctively altered salivary profiles: higher iron, sodium, copper, and calcium/phosphate concentrations; elevated pH; and reduced salivary flow. The elevated pH and calcium/phosphate [inference] could underlie the well-documented inverse association between black stain and dental caries.
+The authors' best interpretation is that oral bacteria lead to deposition of iron ions in patients with altered salivary composition. The hydrogen sulfide → ferric sulfide step often quoted for black stain comes from [[caries/zyla-2015-black-stain-dental-caries-review]], not from this abstract. Individuals with black stain show distinctively altered salivary profiles: higher iron, sodium, copper, and calcium/phosphate concentrations; elevated pH; and reduced salivary flow. Most authors report low caries incidence with black stain.
 
 Prevalence is 2.4–20%, with equal gender distribution and occurrence across all age groups. Treatment is primarily repeated professional ultrasonic scaling. Alternatives include photodynamic therapy, virgin coconut oil, peroxide therapy, lactoferrin, and oral probiotics. All treatments must be balanced against potential damage to the teeth.
-
-## Key Contributions
-
-- Interprets the cause as oral bacteria plus deposition of iron ions in patients with altered saliva
-- Confirms Actinomyces spp. as the most consistently dominant organisms in black stain biofilm across studies
-- Documents salivary chemistry signature: elevated iron, sodium, copper, Ca/P; higher pH; lower flow rate
-- Synthesizes inverse caries association
-- Lists alternative treatments to repeated ultrasonic cleaning
-- Advises balancing any treatment against potential damage to the teeth
-
-## Methodology
-
-- Study design: Narrative review (no systematic protocol, no PRISMA)
-- Scope: Bacterial-origin black stain only
-- Covered domains: clinical presentation, epidemiology, microbiology, salivary biochemistry, treatment options
-- No formal risk-of-bias assessment; evidence synthesis is qualitative
 
 ## Results
 
 | Variable | Finding |
 |---|---|
 | Prevalence | 2.4–20%; both genders equally; all ages |
-| Chief organism | Actinomyces spp. (most abundant across microbiome studies) |
+| Chief organism | Actinomyces spp. (most abundant in most studies) |
 | Caries relationship | Inverse — black stain → lower caries incidence |
 | Salivary iron | ↑ in BS individuals |
 | Salivary pH | ↑ in BS individuals |
@@ -72,6 +58,10 @@ Prevalence is 2.4–20%, with equal gender distribution and occurrence across al
 | Proposed cause | Oral bacteria → iron-ion deposition, with altered saliva |
 | First-line treatment | Repeated ultrasonic professional cleaning |
 | Alternatives | PDT, virgin coconut oil, peroxide therapy, lactoferrin, probiotics |
+
+## Wiki Inference
+
+Higher salivary pH and calcium/phosphate could help explain the low caries incidence, but the abstract does not make that link. [inference]
 
 ## Related Papers
 
