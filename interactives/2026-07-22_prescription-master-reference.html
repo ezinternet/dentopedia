@@ -403,9 +403,9 @@ const CARDS = [
    src:['Inchingolo 2024 SR','Bergo 2026 scoping','Al-Suliman 2025 split-mouth'], lvl:'m'},
   {l:'진통제', v:'case', vt:'Aspirin 환자는 APAP 우선',
    dose:'Aspirin 복용 중이면 <em>Acetaminophen 우선</em> (Aspirin 항혈소판 효과 무영향)',
-   notes:['Ibuprofen이 꼭 필요하면 복용 타이밍 조절 — Aspirin 8시간 전 또는 30분 후.',
+   notes:['Ibuprofen이 꼭 필요하면 복용 타이밍 조절 — 속방형 Aspirin 복용 8시간 전 또는 30분 후 (FDA 2006, Ibuprofen 400mg 1회 기준). 장용정 Aspirin은 권고 시간이 없어 Acetaminophen을 쓴다.',
           'Celecoxib는 이 상호작용에서 비교적 안전 (단, 임플란트 환자에겐 COX-2 selective 회피).'],
-   src:['항응고·항혈소판 overview §4'], lvl:'m'}
+   src:['항응고·항혈소판 overview §4','FDA 2006'], lvl:'m'}
  ],
  rx:'트라넥삼산 4.8% 양치액 — 10mL 2분 함수, 1일 4회, 7일 (뱉을 것)\n발치와: 산화셀룰로오스 충전 + 봉합/압박\n진통: 아세트아미노펜 1000mg q6h (아스피린 복용 시 우선)'},
 
@@ -732,8 +732,8 @@ const CARDS = [
           '심내막염 예방적 항생제는 AHA 최고위험군 심장질환 환자에 한정, 임신 자체가 적응증 아님.'],
    src:['ACOG 2013'], lvl:'s'},
   {l:'진통제', v:'case', vt:'APAP 1차',
-   dose:'<em>Acetaminophen 1차</em> · <em>Ibuprofen은 임신 후기(≥30주) 금기</em>',
-   notes:[], src:['Drug 결정 사다리 Theme D'], lvl:'m'},
+   dose:'<em>Acetaminophen 1차</em> · <em>Ibuprofen은 임신 20주 이후 회피, 30주 이후 금기</em>',
+   notes:['20주 이후: 태아 신기능 저하·양수과소증. 30주 이후: 태아 동맥관 조기 폐쇄 위험이 더해짐.'], src:['Drug 결정 사다리 Theme D','FDA 2020'], lvl:'m'},
   {l:'항생제', v:'yes', vt:'페니실린계 안전',
    dose:'<em>Penicillin · Amoxicillin · Cephalosporin · Clindamycin 안전</em> / <em>Tetracycline · Fluoroquinolone 금기</em>',
    notes:[], src:['Drug 결정 사다리 Theme D'], lvl:'m'},
@@ -742,7 +742,7 @@ const CARDS = [
    notes:['국내 일부 제제에 Felypressin이 포함되어 있으므로 <b>제품 성분을 반드시 확인</b>한다.'],
    src:['Uritu 2025 SR','Drug 결정 사다리 한국 조정 ④'], lvl:'m'}
  ],
- rx:'진통 — 아세트아미노펜 1차 (이부프로펜은 임신 30주 이후 금기)\n항생 — 아목시실린/세팔로스포린/클린다마이신 가능, 테트라사이클린·퀴놀론 금기\n마취 — 리도카인 + 1:200,000 에피네프린만 (펠리프레신 함유 제제 확인 후 배제)'},
+ rx:'진통 — 아세트아미노펜 1차 (이부프로펜은 임신 20주 이후 회피, 30주 이후 금기)\n항생 — 아목시실린/세팔로스포린/클린다마이신 가능, 테트라사이클린·퀴놀론 금기\n마취 — 리도카인 + 1:200,000 에피네프린만 (펠리프레신 함유 제제 확인 후 배제)'},
 
 {tab:'spec', g:'특수환자', t:'소아', pill:'적응증은 성인과 동일',
  rows:[

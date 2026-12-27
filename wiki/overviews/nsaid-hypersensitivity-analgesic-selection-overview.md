@@ -234,7 +234,7 @@ Two adjacent data points bound the alternatives. On gastrointestinal tolerabilit
 - [[drug/analgesics/romano-2025-nsaid-hypersensitivity-classification-diagnosis-wao]] — WAO 2025 Statement: classification + routine diagnosis (consensus)
 - [[drug/analgesics/blanca-lopez-2019-nsaid-induced-reactions-classification-prevalence-impact]] — classification, prevalence, impact, management (narrative review)
 - [[drug/analgesics/li-2019-cross-reactivity-tolerability-celecoxib-nsaid-hypersensitivity]] — pooled COX-2 challenge safety (systematic review, 3,218 challenges)
-- [[drug/analgesics/kotowska-rodziewicz-2023-nsaids-role-dentistry-review]] — NSAIDs in dentistry, AERD/contraindication table
+- [[drug/analgesics/kotowska-rodziewicz-2023-nsaids-role-dentistry-review]] — NSAIDs in dentistry; mentions aspirin-induced asthma, no alternatives table
 - [[drug/analgesics/becker-2010-pain-management-part-1]] — dental analgesic pharmacology; leukotriene-shunt pseudoallergy; nonopioid ceilings
 - [[drug/analgesics/carrasco-labra-2024-pharmacologic-management-acute-dental-pain-guideline]] — ADA 2024 acute dental pain CPG; NSAID-contraindicated path
 - [[drug/analgesics/beaudart-2025-celecoxib-safety-musculoskeletal-sr-ma]] — celecoxib GI/CV/renal safety (umbrella review)

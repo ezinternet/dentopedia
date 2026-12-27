@@ -408,8 +408,8 @@ TXA 제형(양치액·분말·병용·거즈), 제제 간 head-to-head 비교, �
 
 | NSAID | Aspirin 효과 차단? | 권고 |
 |---|---|---|
-| Ibuprofen | [확인] 차단 | Aspirin 복용 8h 전 또는 30min 후 |
-| Naproxen | [확인] 부분 차단 | 동일 |
+| Ibuprofen | [확인] 차단 | 속방형 aspirin 복용 8h 전 또는 30min 후(400 mg 1회 기준, [FDA 2006](https://www.fda.gov/media/76636/download)); 장용정은 권고 시간 없음 |
+| Naproxen | [확인] 부분 차단 | 권고 시간 없음. FDA는 다른 비선택 NSAID도 간섭할 수 있다고 봄([FDA 2006](https://www.fda.gov/media/76636/download)) |
 | Celecoxib (COX-2) | [확인] 거의 무영향 | 비교적 안전 |
 | Acetaminophen | [확인] 무영향 | 1차 선택 가능 |
 | Diclofenac | [미검증] 영향 작다는 보고 | 단기 사용 |

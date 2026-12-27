@@ -143,9 +143,9 @@ OLP 악성전환율은 2.28%(95% CI 1.49–3.20, 고품질 10편 통합; Gonzale
 **임상 ladder (BMS)**:
 1. **진단 — 2차 원인 제거** → 빈혈·당뇨·갑상선·SS·Candida·치과 보철 적합도 + 약물 부작용 검토. **혈청 아연 포함** (Lee 2024: ≤70 μg/dL 19.35%).
 1-b. **(2026-12) 비약물 관리 먼저** → 악습관·이갈이 조절 + 타액대체제 + 상담만으로 첫 방문 후 NRS 유의 감소 (Lee 2024). 완치를 보장하는 치료가 없다는 점을 설명 (McMillan 2016 Cochrane: 전 개입 매우 낮은 확실성).
-2. **1차 약물** → Clonazepam 1 mg 국소 (입에 머금기) TID 2-3w. 국소 반응이 없으면 중추형 가능성 → 저용량 TCA·CBT 쪽으로 (Jääskeläinen 2018 아형 분기).
+2. **1차 약물** → Clonazepam 1 mg 국소: 통증 부위에 3분 머금고 뱉기(Canfora 2026), 하루 3회·14일은 원 시험의 용법(Gremeau-Richard 2004, [DOI](https://doi.org/10.1016/j.pain.2003.12.002); 위키 미인제스트, PubMed 초록으로만 확인). 국소 반응이 없으면 중추형 가능성 → 저용량 TCA·CBT 쪽으로 (Jääskeläinen 2018 아형 분기).
 3. **CBT** — 심리·정서 요소 큰 환자.
-4. **저용량 TCA** — Amitriptyline 10-25 mg HS 또는 nortriptyline. 만성 신경병증 통증 처치 원칙.
+4. **저용량 TCA** — Amitriptyline 10-25 mg HS 또는 nortriptyline (용량은 보유 논문에 근거 없음 [미검증]; Canfora 2026은 TCA를 신중히 처방하라고 함). 만성 신경병증 통증 처치 원칙.
 5. **호르몬 보충** — 폐경 후 여성 + 부인과 협진.
 
 ### 축 5 — RAS (Recurrent Aphthous Stomatitis)

@@ -386,7 +386,7 @@ function calculate(e){
     let avoidNSAID = false, reasonAvoid = [];
 
     // NSAID 회피 조건
-    if (preg === 'pregnant' && age >= 0) { avoidNSAID = true; reasonAvoid.push('임신 (특히 30주 이상)'); }
+    if (preg === 'pregnant' && age >= 0) { avoidNSAID = true; reasonAvoid.push('임신 (FDA 2020: 20주 이후 회피, 30주 이후는 태아 동맥관 조기 폐쇄 위험 추가)'); }
     if (egfr !== null && egfr < 60) { avoidNSAID = true; reasonAvoid.push(`eGFR ${egfr} < 60 — Gomes 2025 NSAID AKI OR 1.98`); }
     if (age >= 75) { avoidNSAID = true; reasonAvoid.push('고령 ≥75'); }
     if (ulcer) { avoidNSAID = true; reasonAvoid.push('위궤양·GI 출혈력 (비-임플란트 시술이면 Celecoxib 대안 검토 가능 — GI 궤양 RR 0.22 moderate, 임플란트엔 COX-2 selective 회피 유지)'); }
@@ -401,9 +401,9 @@ function calculate(e){
       rec=firstLine; why=`NSAID 회피 — ${reasonAvoid.join(', ')}.`;
     } else if (aspirinInteract) {
       lvl='yellow';
-      firstLine = 'Acetaminophen 1차 → Celecoxib 또는 Ibuprofen 복용 타이밍 조절 (Aspirin 8h 전 또는 30min 후)';
+      firstLine = 'Acetaminophen 1차 → Celecoxib 또는 Ibuprofen 복용 타이밍 조절 (속방형 Aspirin 복용 8h 전 또는 30min 후, 장용정 Aspirin은 권고 시간 없음)';
       rec=firstLine;
-      why='Aspirin 항혈소판 효과 보호 — Catella-Lawson 2001, Renda 2006, Yokoyama 2013.';
+      why='Aspirin 항혈소판 효과 보호 — Catella-Lawson 2001, Renda 2006, Yokoyama 2013. 복용 간격은 FDA 2006 안내(Ibuprofen 400mg 1회 기준, 속방형 저용량 Aspirin). 장용정 Aspirin은 FDA가 간격을 권고하지 못했고, 2·7·12시간 뒤 Ibuprofen에서도 효과가 약해졌으므로 Acetaminophen을 쓴다. Ibuprofen을 하루 여러 번 쓰는 처방도 피한다.';
     } else if (proc === 'impacted_third') {
       rec=firstLine + ' + 술전 Dexamethasone 4mg IM 1회 (주사 여건 없으면 3일 경구 프레드니솔론 테이퍼 대안)';
       why='매복 third molar는 NSAID-preemptive 효과 약함 (Costa 2015 Meta, P=0.22) → 술전 NSAID 대신 술전 Dexamethasone 4mg IM 1회 권장 (Tamgadge 2025 split-mouth RCT, n=60: day7 VAS 0.4 vs 1.6, 개구량·부종 모두 개선). 코르티코스테로이드 계층 근거(4편 일관): Markiewicz 2008 SR-MA(12 RCT) — 부종(SMD 1.4 조기/1.1 후기)·개구제한(WMD 4.1mm 조기/2.7mm 후기) 유의 개선이나 통증은 비유의(WMD 0.4–0.5 VAS, P=.07/.4); Almeida 2019 SR-MA(17편, 10편 pooled)도 동일 패턴; Dan 2010 SR-MA(구강악안면·악교정술 포괄)는 부종·통증 유의 감소, 감염 위험 증가 없음(RR 1.004). 즉 CS의 항부종·개구제한 효과는 다중 SR-MA에서 일관되나 통증 감소만 기대해 단독 처방하는 근거는 약함. 주사 여건 없는 경우 대안: Bakri 2024 RCT(n=15, split-mouth, 위약군 없음) — 3일 경구 프레드니솔론 테이퍼(5mg tid→bid→qd)가 단회 25mg보다 개구량·부종 유의 우수(통증은 무차이) — n=15로 근거 약함. 술후 진통은 즉시 first dose. Opioid 금지.';
