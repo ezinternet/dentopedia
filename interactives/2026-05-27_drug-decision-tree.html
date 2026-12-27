@@ -401,7 +401,7 @@ function calculate(e){
       rec=firstLine; why=`NSAID 회피 — ${reasonAvoid.join(', ')}.`;
     } else if (aspirinInteract) {
       lvl='yellow';
-      firstLine = 'Acetaminophen 1차 → Celecoxib (Ibuprofen은 1회에 한해 Aspirin 복용 2시간 후)';
+      firstLine = 'Acetaminophen 1차 → Celecoxib 또는 Ibuprofen 복용 타이밍 조절 (속방형 Aspirin 복용 8h 전 또는 30min 후, 장용정 Aspirin은 권고 시간 없음)';
       rec=firstLine;
       why='Aspirin 항혈소판 효과 보호 — Catella-Lawson 2001, Renda 2006, Yokoyama 2013. 복용 간격은 FDA 2006 안내(Ibuprofen 400mg 1회 기준, 속방형 저용량 Aspirin). 장용정 Aspirin은 FDA가 간격을 권고하지 못했고, 2·7·12시간 뒤 Ibuprofen에서도 효과가 약해졌으므로 Acetaminophen을 쓴다. Ibuprofen을 하루 여러 번 쓰는 처방도 피한다.';
     } else if (proc === 'impacted_third') {

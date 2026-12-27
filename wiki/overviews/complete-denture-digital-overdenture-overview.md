@@ -208,6 +208,8 @@ Factors the review associates with implant-supported overdenture failure (narrat
 | Insufficient implant number | Fewer implants → higher per-implant load |
 | Immediate loading | Evidence conflicting; in one trial all failures occurred within the first 12 weeks |
 | Poor systemic health (diabetes, smoking) | Elevated implant failure |
+| Head-and-neck radiotherapy | Implant success 86.2% vs 95.2% without radiotherapy (Zarzar 2023; not from Tayari 2024) — [[overviews/systemic-host-risk-factors-implant-survival-overview]] |
+| Bisphosphonates / antiresorptives | No significant pooled effect on implant failure; MRONJ risk concentrated in IV use of 45–60 months or more and cancer indications (Dahiya 2024; not from Tayari 2024) |
 | Absence of metal framework | Maxillary partial coverage without metal: 60%–70% prosthetic failure; with metal + total palatal: 8.33% (one study, implant failure 18.9%) |
 | Locator attachment (maxillary) | Higher peri-implantitis incidence than bar in some studies |
 | Natural dentition antagonist (maxillary IOD only) | Elevates maxillary IOD failure risk |

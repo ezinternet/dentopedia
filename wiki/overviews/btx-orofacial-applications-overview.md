@@ -22,7 +22,7 @@ tags: [botulinum-toxin, btx, bonta, masseter, tmd, bruxism, gummy-smile, lip-rep
 > - 거미스마일 (Gummy Smile, 과도한 치은노출): BoNT-A로 통합 -3.22mm (2주), -2.70mm (3개월) 유의 감소하나 6개월에 효과 감쇠 (Rojo-Sanchis 2023 SR+MA). 발현 2주, 정점 (peak) 3개월. [확인]
 > - 거미스마일 지속성: 단일 BoNT-A는 6개월에 회귀 — 입술재위치술 (Lip Repositioning) 병용 또는 정기 재주사 시 지속 우위 (Adel 2023, 5.12 → 0mm). [확인]
 > - 근원성 턱관절장애 (Temporomandibular Disorder, TMD)·근막통증: 위약 (placebo) 대비 우월성은 엇갈리고(Zhu 2020 (출판 2024) 유리, Saini 2024 비유의), 표준치료 (스플린트·dry needling·약물) 대비 동등 또는 유의차 없음 (NS) (Zhu 2020 (출판 2024), Sahin 2024). 따라서 BoNT-A는 TMD 1차 치료가 아닌 2차 (보존치료 비반응 시).
-> - 교근 (Masseter) 반복주사의 명확한 trade-off: 효과 (두께·근전도 (EMG) 감소)는 분명하나 교근 두께 감소(Nobre 2024; 두께의 군간 차이는 6개월 좌측에서만 유의)가 따른다. 골밀도는 이 연구가 재지 않았다, 측두근 (Temporalis) 두께는 1회·2회 주사군 모두 3개월에 늘고 6개월 유지는 2회군만 (de-Souza-Nobre 2024). [확인]
+> - 교근 (Masseter) 반복주사의 명확한 trade-off: 효과 (두께·근전도 (EMG) 감소)는 분명하나 교근 두께 감소(Nobre 2024; 두께의 군간 차이는 6개월 좌측에서만 유의)가 따른다. 골밀도는 이 연구가 재지 않았다. 측두근 (Temporalis) 두께는 1회·2회 주사군 모두 3개월에 늘고 6개월 유지는 2회군만 (de-Souza-Nobre 2024). [확인]
 > - 임플란트 영향: BoNT-A 유발 마비가 골-임플란트 접촉률 (Bone-to-Implant Contact, BIC)↓·골량 (BV/TV)↓ — 단 동물 데이터 (Deng 2023, rat). 사람 임상 근거는 [미검증]이나 잠재 위험으로 임플란트 환자에서 신중.
 > - 외측익돌근 (Lateral Pterygoid Muscle, LPM) 주사는 깊고 위험 — 근전도·초음파·3D 프린팅 가이드 등 해부학적 보조 필수. 3D 프린팅 CT 가이드가 EMG 가이드와 효과 동등 (Raafa 2025 RCT). [확인]
 > - 이갈이 (Bruxism): 우산형 검토 (umbrella review) 14편 중 13편이 critically low quality — 통증·이벤트 감소를 보고하나 근거 자체가 약함 (Coelho 2025). [미검증]
@@ -104,7 +104,7 @@ Clinical takeaway: short-term symptom relief and sleep quality gains are real, b
 2. **2차 (보존 비반응)** — BTX-A 또는 dry needling. 양자 효과 동등. OS와 통증 감소 동등 (Aldosari 2026 SR+MA).
 3. **제제 선택** — Xeomin(incobotulinumtoxinA) 표준화 프로토콜(~200U)도 12개월 충분한 효과 (Angelo 2026).
 4. **용량** — Masseter 25–50 IU/side, temporalis 20–30 IU/side. 단일 vs 반복 의사결정 필요.
-5. **재평가** — 3개월 + 6개월. 반복 주사 시 마스세터 위축·골밀도 영향 고려. 2년까지 지속 효과 (Abdulrahman 2026).
+5. **재평가** — 3개월 + 6개월. 반복 주사 시 교근 위축과 골 영향 가능성(근거 엇갈림) 고려. 2년까지 지속 효과 (Abdulrahman 2026).
 6. **목표 구분** — 통증 감소: OS=BTX-A. 치아 기계적 보호(교합력·마모): OS 우선.
 
 ### 축 3 — Masseter Hypertrophy & Bruxism (효과 vs 부작용 trade-off)
@@ -140,10 +140,10 @@ Clinical takeaway: short-term symptom relief and sleep quality gains are real, b
 | Spine paper | Evidence | Key finding |
 |---|---|---|
 | [[botulinum-toxin/deng-2023-osseointegration-titanium-implants-botox-induced]] | animal | (위에서 인용) BTX 골유착 부정 영향 |
-| [[botulinum-toxin/nobre-2024-exploring-botulinum-toxin-impact-masseter]] | rct | (위) 골밀도 감소 + 위축 |
+| [[botulinum-toxin/nobre-2024-exploring-botulinum-toxin-impact-masseter]] | rct | (위) 교근 두께 감소 (골밀도는 재지 않음) |
 
 **오판 패턴 — 흔한 오해**:
-- "BTX는 안전한 미용 시술" — 반복 주사 시 마스세터 위축·temporalis 보상·골밀도 감소 명확. [확인]
+- "BTX는 안전한 미용 시술" — 반복 주사 시 교근 두께 감소·측두근 두께 증가가 보고됨. 골 영향은 엇갈린다: 동물에서 BIC↓(Deng 2023), 사람에서는 하악 피질골 두께↑(Eberliköse 2026, 소규모). [확인]
 - "TMD pain BTX 1차" — Saini/Zhu/Sahin/Aldosari 모두 standard treatment·OS 대비 NS 또는 동등. 1차 아님. [확인]
 - "임플란트 환자에 BTX 무관" — 동물 데이터 BIC↓; 사람 임상 부족하나 잠재 위험. [미검증]
 - "두께가 회복되면 재주사 타이밍" — 탄성이 더 적절한 기능 회복 지표 (Yan 2026). [소규모 전향적]
